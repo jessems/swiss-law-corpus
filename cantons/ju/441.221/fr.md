@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "441.221"
 title: "Ordonnance concernant les bibliothèques et la promotion de la lecture publique"
 lang: "fr"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/46783/fr"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/46788/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8794"
 format: "pdf"
 ---
@@ -17,11 +17,11 @@ publique
 du 27 octobre 1987
 
 Le Gouvernement de la République et Canton du Jura,
-vu les articles 18 et 19 de la loi du 9 novembre 1978 sur l'école primaire1),
+vu les articles 18 et 19 de la loi du 9 novembre 1978 sur l'école primaire 1),
 vu les articles 2, 4, 7, 10, alinéa 2, 11 et suivants de la loi du 9 novembre
 1978 sur l'encouragement des activités culturelles2),
 vu les articles 74, lettre e, et 76, lettre e, du décret d'organisation du
-Gouvernement et de l'administration cantonale du 25 octobre 199016),17)
+Gouvernement et de l'administration cantonale du 25 octobre 1990 16),17)
 arrête :
 
 CHAPITRE PREMIER : Généralités
@@ -69,9 +69,7 @@ Département
 
 Art. 6 1 Le Département est chargé plus particulièrement d'assurer le bon
 fonctionnement du réseau de bibliothèques.
-2
-
-A cette fin, il veille à la réalisation des objectifs suivants :
+2 A cette fin, il veille à la réalisation des objectifs suivants :
 
 a) cohésion et complémentarité des divers efforts consentis en matière de
 promotion de la lecture publique;
@@ -86,34 +84,31 @@ Coordination
 
 Art. 74) 1 Le Gouvernement nomme une commission de coordination dont les
 tâches sont les suivantes :
-elle soumet aux autorités cantonales et communales des stratégies visant à
+ elle soumet aux autorités cantonales et communales des stratégies visant à
 développer le secteur des bibliothèques et à promouvoir la lecture dans le
 canton du Jura;
-elle incite les autorités politiques à prendre en compte les changements
+ elle incite les autorités politiques à prendre en compte les changements
 technologiques, culturels et sociaux et à soutenir l'adaptation des
 bibliothèques à ces évolutions;
-elle veille à améliorer le bon fonctionnement des institutions existantes, à
+ elle veille à améliorer le bon fonctionnement des institutions existantes, à
 intensifier la coopération à tous les niveaux et à favoriser les actions en
 faveur de la lecture;
-elle produit les statistiques cantonales en matière de bibliothèques;
-elle veille à développer la formation continue des bibliothécaires et promeut
+ elle produit les statistiques cantonales en matière de bibliothèques;
+ elle veille à développer la formation continue des bibliothécaires et promeut
 la recherche fondamentale en matière de lecture et de documentation;
-elle aide la Bibliothèque cantonale à remplir sa mission de centre de service
+ elle aide la Bibliothèque cantonale à remplir sa mission de centre de service
 et d'information à l'égard des autres bibliothèques et centres documentaires;
-elle est renseignée et consultée sur toutes les questions relatives à la lecture
+ elle est renseignée et consultée sur toutes les questions relatives à la lecture
 publique et à la diffusion de l'information.
-2
+2 La commission de coordination est composée de neuf membres; elle est
 
-La commission de coordination est composée de neuf membres; elle est
 représentative des bibliothèques et de leurs usagers.
 
 2
 
 441.221
 
-3
-
-En font partie d'office :
+3 En font partie d'office :
 
 a)10) pour l'Office de la culture, le bibliothécaire cantonal, qui en assume la
 vice-présidence;
@@ -129,14 +124,13 @@ et les usagers des bibliothèques.18)
 4
 
 A l'exception des membres d'office, les membres de la commission sont
-désignés pour la législature et rééligibles deux fois consécutivement.20)
-4bis
+désignés pour la législature et rééligibles deux fois consécutivement. Le
+Gouvernement peut renommer des membres plus de deux fois pour des
+motifs justifiés.20)24)
+4bis Sous réserve de l'alinéa 3, lettre a, ci-dessus, la commission se constitue
 
-Sous réserve de l'alinéa 3, lettre a, ci-dessus, la commission se constitue
 elle-même.11)
-5
-
-La Bibliothèque cantonale assume le secrétariat de la commission.
+5 La Bibliothèque cantonale assume le secrétariat de la commission.
 
 CHAPITRE II : Activités spécifiques à l'Etat en matière de bibliothèques
 et de lecture publique
@@ -146,22 +140,18 @@ rattachement,
 direction14)
 
 Art. 8 1 La Bibliothèque cantonale jurassienne a son siège à Porrentruy.
-2
+2 Elle est rattachée à l'Office de la culture 12) qui en assume l'organisation et la
 
-Elle est rattachée à l'Office de la culture12) qui en assume l'organisation et la
 gestion.
-3
+3 Le bibliothécaire cantonal en est le directeur. 15)
 
 Missions
-
-Le bibliothécaire cantonal en est le directeur.15)
 
 Art. 914) 1 La Bibliothèque cantonale jurassienne assume une double
 mission : elle est un établissement d'étude et de culture générale et le lieu de
 mémoire du patrimoine intellectuel jurassien.
-2
+2 Bibliothèque d'étude et de culture, elle met à la disposition de la population
 
-Bibliothèque d'étude et de culture, elle met à la disposition de la population
 des ressources documentaires et des instruments de travail intéressant tous
 les domaines de l'activité humaine pour encourager l'information, la formation
 et la recherche.
@@ -170,9 +160,8 @@ et la recherche.
 
 441.221
 
-3
+3 Bibliothèque patrimoniale, elle recueille, conserve et met en valeur toutes les
 
-Bibliothèque patrimoniale, elle recueille, conserve et met en valeur toutes les
 publications, sous quelque forme qu'elles se présentent, intéressant le Jura et
 les Jurassiens, en particulier :
 a) les publications émanant des autorités jurassiennes;
@@ -203,16 +192,14 @@ La Bibliothèque cantonale jurassienne peut, avec l'accord
 Gouvernement, s'associer à d'autres bibliothèques de caractère régional.
 Coopération
 
+du
+
 Art. 11 1 La Bibliothèque cantonale jurassienne coopère avec les institutions
 cantonales, suisses et étrangères qui lui sont semblables par leurs buts et
 leurs activités.
-2
+2 …13)
 
 Coordination
-
-du
-
-…13)
 
 Art. 1214) 1 La Bibliothèque cantonale jurassienne assume pour le canton du
 Jura l'ensemble des tâches de coordination avec les réseaux RBNJ et RERO.
@@ -220,10 +207,9 @@ Jura l'ensemble des tâches de coordination avec les réseaux RBNJ et RERO.
 
 Elle gère les opérations liées à l'établissement de la partie jurassienne du
 catalogue des réseaux RBNJ et RERO.
+3 Elle
 
-3
-
-Elle coordonne et assume le suivi des unités documentaires qui existent
+coordonne et assume le suivi des unités documentaires qui existent
 dans les services de l'administration.
 
 4
@@ -250,22 +236,18 @@ b) composition
 
 Art. 14 1 La commission de la Bibliothèque cantonale jurassienne se
 compose de neuf membres.
-2
-
-En font partie d'office :
+2 En font partie d'office :
 
 a) le chef de l'Office de la culture12), qui en assume la présidence;
 b) deux représentants de la Ville de Porrentruy, proposés par le Conseil
 municipal;
 c) deux représentants de la Société jurassienne d'Emulation, proposés par le
 Comité directeur.
-3
+3 A l'exception du président, les membres de la commission sont désignés
 
-A l'exception du président, les membres de la commission sont désignés
 pour une période législative et sont rééligibles deux fois consécutivement.14)
-4
+4 Le bibliothécaire cantonal assume le secrétariat de la commission. Il a voix
 
-Le bibliothécaire cantonal assume le secrétariat de la commission. Il a voix
 consultative.14)
 SECTION 2 : Bibliothèques placées sous l'autorité immédiate de l'Etat
 Missions
@@ -277,9 +259,8 @@ placés sous l'autorité immédiate de l'Etat peuvent organiser une bibliothèqu
 
 Ce type de bibliothèque regroupe une collection d'usuels ainsi que des
 ouvrages relatifs aux formations dispensées ou aux disciplines concernées.
-3
+3 Le Service de l'information et de la communication est chargé des achats
 
-Le Service de l'information et de la communication est chargé des achats
 d'ouvrages pour l'ensemble des services administratifs.
 
 5
@@ -291,9 +272,8 @@ accès
 
 Art. 1618) 1 Les techniques bibliothéconomiques appliquées dans l'ensemble
 des bibliothèques visées par l'article 15 sont harmonisées.
-2
+2 Dans la mesure où il est admis, l'accès du public à ces bibliothèques se fait
 
-Dans la mesure où il est admis, l'accès du public à ces bibliothèques se fait
 en général par le prêt entre bibliothèques (PEB).
 Bibliothèque des
 écoles
@@ -308,7 +288,6 @@ aux élèves.
 
 Dans certains cas, des établissements voisins peuvent s'unir pour ne
 constituer qu'une seule bibliothèque.
-
 b) gestion
 
 Art. 18 La gestion de la bibliothèque d'une école moyenne supérieure est
@@ -327,17 +306,15 @@ Lectures suivies
 
 Art. 20 1 La pratique dite des "lectures suivies" est encouragée dans toutes
 les classes de la scolarité obligatoire.
-2
+2 Le Département conclut des accords assurant aux écoles jurassiennes la
 
-Le Département conclut des accords assurant aux écoles jurassiennes la
 libre mise à disposition de services de lectures suivies organisés dans
 d'autres cantons.
 3
 
-Le Service de l'enseignement de la préscolarité et de la scolarité obligatoire
-est chargé de la promotion des lectures suivies dans les écoles jurassiennes.
-Le Gouvernement peut confier cette tâche à une institution spécialisée (haute
-école, etc.).18)
+Le Service de l'enseignement25) est chargé de la promotion des lectures
+suivies dans les écoles jurassiennes. Le Gouvernement peut confier cette
+tâche à une institution spécialisée (haute école, etc.).18)
 
 6
 
@@ -354,9 +331,8 @@ Art. 21 1 Dans les communes centres et relais, l'Etat, sous réserve de l'articl
 23, encourage la création et le maintien de bibliothèques publiques et de
 bibliothèques de jeunes gérées par une commune, un syndicat de communes
 ou une organisation de droit privé.
-2
+2 Cet encouragement porte sur les frais de construction, de transformation et
 
-Cet encouragement porte sur les frais de construction, de transformation et
 d'équipement des bibliothèques publiques ainsi que sur les dépenses
 annuelles liées à l'acquisition et à l'entretien des ouvrages.
 Subventions de
@@ -365,25 +341,19 @@ a) taux
 
 Art. 22 1 L'encouragement de l'Etat aux bibliothèques publiques se manifeste
 par des subventions qui sont calculées conformément aux dispositions du
-décret réglant l'octroi de subventions pour installations scolaires5) et de
+décret réglant l'octroi de subventions pour installations scolaires 5) et de
 l'ordonnance sur les installations scolaires6).
 
 b) supplément
 
-2
+2 Une subvention supplémentaire de 10 à 20 % peut être accordée s'il est
 
-Une subvention supplémentaire de 10 à 20 % peut être accordée s'il est
 démontré que la bibliothèque est fréquentée par plus de 20 % d'utilisateurs
 domiciliés dans d'autres communes.
-
 c) montants
 limites
 
-3
-
-Les dépenses annuelles liées à l'acquisition et à l'entretien des ouvrages ne
-sont subventionnées que jusqu'à concurrence d'un montant de trois francs par
-habitant et pour autant qu'elles dépassent un franc par habitant.
+3 Les dépenses annuelles liées à l'acquisition et à l'entretien des ouvrages ne
 
 Conditions de
 l'octroi de
@@ -391,18 +361,19 @@ subventions
 
 Art. 23 1 Ont droit aux subventions les bibliothèques dont le fonctionnement
 est conforme aux directives du Département.
-2
 
-Ces directives portent notamment sur les techniques bibliothéconomiques,
+sont subventionnées que jusqu'à concurrence d'un montant de trois francs par
+habitant et pour autant qu'elles dépassent un franc par habitant.
+
+2 Ces directives portent notamment sur les techniques bibliothéconomiques,
+
 sur l'ouverture au public, sur le fonds d'ouvrages et sur son renouvellement,
 sur la conception et l'aménagement des locaux.
 Décision et
 financement
 
-Art. 24 1 Les subventions sont allouées par le Service de l'enseignement.18)
-2
-
-Celui-ci requiert le préavis du délégué aux affaires culturelles.
+Art. 24 1 Les subventions sont allouées par le Service de l'enseignement. 18)
+2 Celui-ci requiert le préavis du délégué aux affaires culturelles.
 
 7
 
@@ -432,29 +403,24 @@ Ces bibliothèques regroupent les ouvrages destinés aux maîtres et aux
 illustrer ou à compléter le programme des diverses disciplines enseignées et
 des ouvrages relevant de la littérature pour la jeunesse.
 
-2
+2 L'ampleur de la décharge d'enseignement est fixée par des directives du
 
-L'ampleur de la décharge d'enseignement est fixée par des directives du
 Département.
-3
+3 Ces directives fixent les conditions auxquelles une personne ne faisant pas
 
-Ces directives fixent les conditions auxquelles une personne ne faisant pas
 partie du corps enseignant de l'établissement considéré peut assumer la
 responsabilité de la bibliothèque d'une école primaire ou secondaire.
-
 Subventions
 
 Art. 27 1 L'Etat subventionne les frais de construction, de transformation et
 d'équipement des bibliothèques scolaires ainsi que les dépenses annuelles
 liées à l'acquisition et à l'entretien des ouvrages.
-2
+2 Ces subventions sont calculées conformément aux dispositions du décret
 
-Ces subventions sont calculées conformément aux dispositions du décret
 réglant l'octroi de subventions pour installations scolaires et de l'ordonnance
 sur les installations scolaires.
-3
+3 Les dépenses annuelles liées à l'acquisition et à l'entretien des ouvrages ne
 
-Les dépenses annuelles liées à l'acquisition et à l'entretien des ouvrages ne
 sont subventionnées que jusqu'à concurrence d'un montant de 300 francs par
 classe et pour autant qu'elles dépassent 100 francs par classe.
 Cas particulier
@@ -476,9 +442,8 @@ subventions
 Art. 29 1 Les subventions de l'Etat aux bibliothèques scolaires ne sont
 accordées que dans la mesure où les directives du Département sont
 respectées.
-2
+2 Ces directives portent notamment sur les techniques bibliothéconomiques,
 
-Ces directives portent notamment sur les techniques bibliothéconomiques,
 sur l'accès des élèves à la bibliothèque, sur l'acquisition et le renouvellement
 des ouvrages, sur la conception et l'aménagement des locaux.
 Décision et
@@ -504,13 +469,9 @@ Art. 32 1 L'Etat participe annuellement aux frais de fonctionnement du
 Bibliobus de l'Université populaire jurassienne sous la forme d'une
 subvention. Les modalités de celle-ci sont réglées par la loi sur les
 subventions23).21)
-1bis
+1bis …22)
+2 Cet appui n'est garanti que dans la mesure où les conditions suivantes sont
 
-…22)
-
-2
-
-Cet appui n'est garanti que dans la mesure où les conditions suivantes sont
 remplies :
 a) le Bibliobus répond aux demandes des communes et des écoles;
 b) le budget annuel du Bibliobus a été ratifié préalablement par le
@@ -527,9 +488,7 @@ Art. 34 1 Le Service de la formation des niveaux secondaire II et tertiaire gèr
 les subventions dues au Bibliobus. Il peut verser des avances allant jusqu'à
 80 % de la subvention en cours d'exercice, le solde étant versé après le
 bouclement des comptes.9)18)
-2
-
-Celui-ci requiert le préavis du délégué aux affaires culturelles.
+2 Celui-ci requiert le préavis du délégué aux affaires culturelles.
 
 9
 
@@ -541,13 +500,9 @@ d'exploitation
 
 Art. 35 1 Les responsables des bibliothèques remplissent, à la fin de chaque
 année civile, la formule officielle pour requérir la subvention cantonale.
-2
+2 Les pièces justificatives doivent être jointes à la formule officielle.
+3 Les demandes de subvention doivent être adressées jusqu'au 31 mars de
 
-Les pièces justificatives doivent être jointes à la formule officielle.
-
-3
-
-Les demandes de subvention doivent être adressées jusqu'au 31 mars de
 l'année suivante au Service de l'enseignement, respectivement au Service de
 la formation des niveaux secondaire II et tertiaire.18)
 Subvention
@@ -569,9 +524,8 @@ droit en vigueur
 
 Art. 38 1 L'ordonnance du 13 juillet 1982 concernant la Bibliothèque
 cantonale jurassienne est abrogée.
-2
+2 L'ordonnance du 6 décembre 1978 concernant les subventions en faveur
 
-L'ordonnance du 6 décembre 1978 concernant les subventions en faveur
 des bibliothèques communales est abrogée.
 Entrée en
 vigueur
@@ -592,63 +546,46 @@ Le chancelier : Joseph Boinay
 
 Voir actuellement art. 64 de la loi scolaire du 20 décembre 1990, en vigueur depuis le 1er
 août 1991 (RSJU 410.11)
-2)
-RSJU 443.1
-3)
-Nouvelle dénomination selon le décret d'organisation du Gouvernement et de
+2) RSJU 443.1
+3) Nouvelle dénomination selon le décret d'organisation du Gouvernement et de
 l'administration cantonale du 25 octobre 1990, en vigueur depuis le 15 janvier 1991 (RSJU
 172.111)
-4)
-Nouvelle teneur selon le ch. I de l'ordonnance du 5 octobre 1999, en vigueur depuis le 1er
+4) Nouvelle teneur selon le ch. I de l'ordonnance du 5 octobre 1999, en vigueur depuis le 1 er
 novembre 1999
-5)
-RSJU 410.316
-6)
-RSJU 410.316.1
-7)
-Nouvelle dénomination selon le décret d'organisation du Gouvernement et de
+5) RSJU 410.316
+6) RSJU 410.316.1
+7) Nouvelle dénomination selon le décret d'organisation du Gouvernement et de
 l'administration cantonale du 25 octobre 1990, en vigueur depuis le 15 janvier 1991. Il a
 été tenu compte de cette modification dans toute la présente ordonnance (RSJU 172.111).
-8)
-Abrogé par le ch. I de l'ordonnance du 23 février 1999, en vigueur depuis le 1er mars 1999
-9)
-Nouvelle teneur selon le ch. I de l'ordonnance du 3 octobre 2000, en vigueur depuis le
+8) Abrogé par le ch. I de l'ordonnance du 23 février 1999, en vigueur depuis le 1 er mars 1999
+9) Nouvelle teneur selon le ch. I de l'ordonnance du 3 octobre 2000, en vigueur depuis le
 3 octobre 2000
-10)
-Nouvelle teneur selon le ch. l de l'ordonnance du 16 septembre 2003, en vigueur depuis le
+10) Nouvelle teneur selon le ch. l de l'ordonnance du 16 septembre 2003, en vigueur depuis le
 15 octobre 2003
-11)
-Introduit par le ch. l de l'ordonnance du 16 septembre 2003, en vigueur depuis le
+11) Introduit par le ch. l de l'ordonnance du 16 septembre 2003, en vigueur depuis le
 15 octobre 2003
-12)
-Nouvelle dénomination selon la modification du décret d’organisation du Gouvernement et
-de l’administration cantonale du 28 août 2002, en vigueur depuis le 1er janvier 2003 (RSJU
-172.111)
-13)
-Abrogé(e) par le ch. l de l'ordonnance du 24 janvier 2006
-14)
-Nouvelle teneur selon le ch. l de l'ordonnance du 24 janvier 2006
-15)
-Introduit par le ch. l de l'ordonnance du 24 janvier 2006
-16)
-RSJU 172.111
-17)
-Introduit dans le préambule par le ch. l de l'ordonnance du 19 février 2008
-18)
-Nouvelle teneur selon le ch. l de l'ordonnance du 19 février 2008
-19)
-Introduit par le ch. l de l'ordonnance du 19 février 2008
-20)
-Nouvelle teneur selon le ch. XI de l'ordonnance du 29 mai 2012 modifiant les actes
+12) Nouvelle dénomination selon la modification du 28 août 2002 du décret d’organisation du
+Gouvernement et de l’administration cantonale, en vigueur depuis le 1er janvier 2003
+(RSJU 172.111)
+13) Abrogé(e) par le ch. l de l'ordonnance du 24 janvier 2006
+14) Nouvelle teneur selon le ch. l de l'ordonnance du 24 janvier 2006
+15) Introduit par le ch. l de l'ordonnance du 24 janvier 2006
+16) RSJU 172.111
+17) Introduit dans le préambule par le ch. l de l'ordonnance du 19 février 2008
+18) Nouvelle teneur selon le ch. l de l'ordonnance du 19 février 2008
+19) Introduit par le ch. l de l'ordonnance du 19 février 2008
+20) Nouvelle teneur selon le ch. XI de l'ordonnance du 29 mai 2012 modifiant les actes
 législatifs liés à la prolongation de la législature, en vigueur depuis le 1er juillet 2012
-21)
-Nouvelle teneur selon le ch. I de l'ordonnance du 2 décembre 2014, en vigueur depuis le
+21) Nouvelle teneur selon le ch. I de l'ordonnance du 2 décembre 2014, en vigueur depuis le
 1er janvier 2015
-22)
-Abrogé par le ch. I de l'ordonnance du 2 décembre 2014, en vigueur depuis le 1er janvier
+22) Abrogé par le ch. I de l'ordonnance du 2 décembre 2014, en vigueur depuis le 1 er janvier
 2015
-23)
-RSJU 621
+23) RSJU 621
+24) Nouvelle teneur selon le ch. I de l'ordonnance du 26 janvier 2016, en vigueur depuis le
+1er janvier 2016
+25) Nouvelle dénomination selon l'article 68, lettre a, du décret d’organisation du
+Gouvernement et de l’administration cantonale, en vigueur depuis le 1er août 2012 (RSJU
+172.111)
 
 11
 
