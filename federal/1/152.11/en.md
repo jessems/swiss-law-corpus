@@ -4,8 +4,8 @@ sr: "152.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/371"
 title: "Verordnung vom 8. September 1999 zum Bundesgesetz über die Archivierung (Archivierungsverordnung, VBGA)"
 lang: "en"
-version: "2015-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/371/20150201/en/pdf-a/fedlex-data-admin-ch-eli-cc-1999-371-20150201-en-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/371/20160101/en/pdf-a/fedlex-data-admin-ch-eli-cc-1999-371-20160101-en-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,15 +16,16 @@ provided for information purposes only and has no legal force.
 Ordinance
 to the Federal Act on Archiving
 (Archiving Ordinance)
-of 8 September 1999 (Status as of 1 February 2015)
-
-Please note: this translation does not yet include the amendments of 01.01.2016
+of 8 September 1999 (Status as of 1 January 2016)
 
 The Swiss Federal Council,
 based on Article 24 of the Archiving Act of 26 June 19981 (the Act),
 ordains:
 
-Chapter 1: General Provisions
+Chapter 1
+
+General Provisions
+
 Art. 1
 
 Subject matter
@@ -83,7 +84,10 @@ for the production and management of documents fit for archiving.
 of 13 July 19992 apply to the federal bodies as per Art. 1 paragraph 1 letters b, c and
 e of the Act.
 
-Chapter 2: Safekeeping of Documents
+Chapter 2
+
+Safekeeping of Documents
+
 Art. 4
 
 Commencement of obligation to offer documents to the Federal
@@ -182,15 +186,15 @@ justified on the basis of their documents.
 3
 
 Amended by No IV 2 of the Ordinance of 26 Sept. 2003 on the Formal Revision of
-Federal Legislation, in force since 1 Aug. 2008 (AS 2007 4477,
-2008 3452).
+Federal Legislation, in force since 1 Aug. 2008 (AS 2007 4477, 2008 3452).
 
 3
 
 152.11
-Art. 8
 
 Fundamental Rights
+
+Art. 8
 
 Assurance of uniform archiving practice
 (Archiving Act, Art. 4 paras. 3 – 5)
@@ -219,8 +223,12 @@ Where orders are performed under private law, the body placing the order shall
 govern the archiving of the documents beforehand by contract after agreement with
 the Federal Archives.
 
-Chapter 3: Access to Archive Records
-Section 1: General
+Chapter 3
+Section 1
+
+Access to Archive Records
+General
+
 Art. 10
 
 Principles
@@ -283,7 +291,10 @@ other aids allowing access to the archive records by enumerating or describing t
 shall only be published after expiry of the retention period. Before such expiry,
 publication shall only be permitted in accordance with Articles 11 and 13 of the Act.
 
-Section 2: Retention Periods
+Section 2
+
+Retention Periods
+
 Art. 13
 
 Calculation of retention period
@@ -356,7 +367,10 @@ may amend or supplement this list. The most recent list in each case shall be he
 the Federal Archives and shall be publicly accessible. The updated appendix shall be
 published in the Official Record each year.
 
-Section 3: Applications to the Authority
+Section 3
+
+Applications to the Authority
+
 Art. 15
 
 Consultation applications in general
@@ -393,12 +407,15 @@ this effect shall suffice.
 
 Archiving Ordinance
 
-152.11
+Section 4
 
-Section 4: Decision by the Authority
+Decision by the Authority
+
 Art. 17
 
 Authority to issue a ruling
+
+152.11
 
 In terms of the Act and of this Ordinance, the competent authority shall have power
 to rule on access to all documents written or received by it.
@@ -457,7 +474,10 @@ AS 1999 2858
 
 Fundamental Rights
 
-Section 5: Data Protection; Procedure
+Section 5
+
+Data Protection; Procedure
+
 Art. 20
 
 Right to information
@@ -504,7 +524,10 @@ tially accept and application. An appealable ruling shall be issued on request.
 of 20 December 19685. The procedure under Article 15 paragraph 1 of the Act is
 reserved.
 
-Chapter 4: Commercial Use of Archive Records
+Chapter 4
+
+Commercial Use of Archive Records
+
 Art. 23
 
 Commercial use of archive records by the Federal Archives
@@ -568,7 +591,10 @@ records
 The ownership of archive records may not be transferred unless the archives are
 available in two or more identical copies and the copies are no longer needed.
 
-Chapter 5: Final Provisions
+Chapter 5
+
+Final Provisions
+
 Art. 26
 
 Repeal of current legislation
@@ -616,9 +642,11 @@ Annex 110
 
 List of Federal Bodies
 (Art. 1 para. 1 let. b–d ArchA)
+
 a. Administrative units of the central Federal Administration:
 In accordance with the Annex to the Government and Administration Organisation
 Ordinance of 25 November 199811.
+
 b. Administrative units of the decentralised Federal Administration:
 The Federal Chancellery
 –
@@ -675,11 +703,11 @@ Safety Investigation of Transportation Incidents, in force since 1 Feb. 2015
 (AS 2015 215).
 SR 172.010.1
 The name of the administrative unit has been modified in application of Art. 16 para. 3 of
-the Publications Ordinance of 17 Nov. 2004 (SR 170.512.1).
+the Publications Ordinance of 17 Nov. 2004 (AS 2004 4937).
 The name of the administrative unit has been modified in application of Art. 16 para. 3 of
-the Publications Ordinance of 17 Nov. 2004 (SR 170.512.1).
+the Publications Ordinance of 17 Nov. 2004 (AS 2004 4937).
 The name of the administrative unit was modified in application of Art. 16 para. 3 of the
-Publications Ordinance of 17 Nov. 2004 (SR 170.512.1) on 1 Jan. 2013.
+Publications Ordinance of 17 Nov. 2004 (AS 2004 4937) on 1 Jan. 2013.
 
 11
 
@@ -715,9 +743,10 @@ Military Units
 
 d. Swiss Diplomatic and Consular Representations
 e. Federal Appeals and Arbitration Commissions
-–
 
 12
+
+–
 
 Federal Arbitration Commission for the Exploitation of Copyrights and Related Rights
 
@@ -736,9 +765,10 @@ Archiving Ordinance
 Annex 215
 (Art. 2 para. 2)
 
-List of Autonomous Institutions and similar
-Institutions of the Confederation
+List of Autonomous Institutions and similar Institutions of
+the Confederation
 (Art. 1 para. 1 let. e ArchA)
+
 a. Institutions with independent archives:
 –
 
@@ -802,9 +832,9 @@ Swiss Federal Institute of Metrology METAS
 
 Amended by No. I of the FDHA Ordinance of 30 Nov. 2002 (AS 2003 2). Revised in
 accordance with Annex No. 3 of the Ordinance of 12 Nov. 2008 on the Swiss Federal
-Nuclear Safety Inspectorate, in force since 1 Jan. 2009 (AS 2008 5747) and Annex No 1
-of the Ordinance of 21 Nov. 2012 on the Swiss Federal Institute of Metrology, in force
-since 1 Jan. 2013 (AS 2012 6887).
+Nuclear Safety Inspectorate (AS 2008 5747) and Annex No 1 of the Ordinance of
+21 Nov. 2012 on the Swiss Federal Institute of Metrology, in force since 1 Jan. 2013
+(AS 2012 6887).
 
 13
 
@@ -819,20 +849,21 @@ List of Archive Records with Extended Retention Periods
 (Art. 12 para. 1 ArchA)
 –
 
-Archive records subject to a 50-year retention period in accordance with Article 12 paragraph 1 ArchA and Article 14 paragraph 5 ArchO.
+Archive records subject to a 50-year retention period in accordance with
+Article 12 paragraph 1 ArchA and Article 14 paragraph 5 ArchO.
 
 –
 
 The list may be amended or extended by the Federal Department of Home
-Affairs. The up-to-date list shall be held by the Federal Archives and is accessible to the public. The updated Annex shall be published annually in the Official
-Compilation.
+Affairs. The up-to-date list shall be held by the Federal Archives and is accessible to the public. The updated Annex shall be published annually in the
+Official Compilation.
 
-The current list is not available in English. For further information, please
-consult the list in the German, French or Italian versions of the ArchO.
+The current list is not translated. For further information, please consult the
+list in the German version of the ArchO.
 
 16
 
 14
 
-Amended by No I of the FDHA Ordinance of 6 Nov. 2014, in force since 1 Jan. 2015
-(AS 2014 3773).
+Amended by No I of the FDHA Ordinance of 22 Sept. 2015, in force since 1 Jan. 2016
+(AS 2015 3785).
