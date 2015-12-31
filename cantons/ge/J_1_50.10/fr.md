@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 1 50.10"
 title: "Contrat-type de travail de la floriculture"
 lang: "fr"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/173701/fr"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/173702/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31266"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Tableau historique
 du 13 décembre 2011 (a)
 (Entrée en vigueur : 1 er janvier 2012)
 
-Etat au 1 er janvier 2014
+Etat au 1 er janvier 2016
 
 LA CHAMBRE DES RELATIONS COLLECTIVES DE TRAVAIL,
 vu les articles 359 à 360 du Code des obligations (CO), 1, alinéa 1, lettre c, de la loi concernant la Chambre des relations collectives de travail, du 29 avril 1999,
