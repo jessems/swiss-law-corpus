@@ -4,8 +4,8 @@ sr: "916.407"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/743"
 title: "Ordinanza del 10 novembre 2004 concernente l'assegnazione di contributi ai costi per l'eliminazione dei sottoprodotti di origine animale"
 lang: "it"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/743/20140101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-743-20140101-it-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/743/20160101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-743-20160101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,12 +13,13 @@ format: "pdf"
 Ordinanza
 concernente l’assegnazione di contributi ai costi
 per l’eliminazione dei sottoprodotti di origine animale
-del 10 novembre 2004 (Stato 1° gennaio 2014)
+del 10 novembre 2004 (Stato 1° gennaio 2016)
 
 Il Consiglio federale svizzero,
 visti gli articoli 45a capoverso 3 e 53 capoverso 1 della legge del 1° luglio 19661 sulle
 epizoozie,2
 ordina:
+
 Art. 1
 
 Contributi
@@ -58,9 +59,7 @@ se la banca dati sul traffico di animali ha ricevuto la notifica di macellazione
 dell’animale e se all’atto della notifica di macellazione:
 
 RU 2004 4925
-1
 RS 916.40
-2
 Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
 (RU 2013 4003).
 3
@@ -76,6 +75,8 @@ Introdotta dal n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2
 7
 Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
 (RU 2013 4003).
+1
+2
 
 1
 
@@ -116,13 +117,13 @@ Art. 310
 
 Versamento e compensazione dei contributi
 
-1 Il gestore della banca dati sul traffico di animali stila un conteggio e versa i contri-
+1 Il gestore della banca dati sul traffico di animali stila un conteggio e versa i con-
 
-buti. Può compensare tali contributi con emolumenti dovuti all’azienda in virtù
-dell’ordinanza del 16 giugno 200611 sugli emolumenti per il traffico di animali.
+tributi. Può compensare tali contributi con emolumenti esigibili in virtù
+dell’ordinanza del 28 ottobre 201511 sugli emolumenti per il traffico di animali.12
 2 Al momento del loro versamento, i contributi destinati ai macelli vengono ridotti di
 un importo pari alle tasse di macellazione che questi ultimi riscuotono secondo
-l’articolo 38a dell’ordinanza del 27 giugno 199512 sulle epizoozie.13
+l’articolo 38a dell’ordinanza del 27 giugno 199513 sulle epizoozie.14
 
 Art. 4
 
@@ -130,11 +131,7 @@ Rimedi giuridici
 
 1 Chi non è d’accordo con il conteggio dei contributi o delle tasse di macellazione può
 
-chiedere entro 30 giorni all’Ufficio federale dell’agricoltura di emanare una decisione.14
-2 Il
-
-ricorso contro tale decisione è retto dalle disposizioni generali concernenti
-l’organizzazione giudiziaria.15
+chiedere entro 30 giorni all’Ufficio federale dell’agricoltura di emanare una decisione.15
 
 8
 9
@@ -152,20 +149,24 @@ RS 916.441.22
 Nuovo testo giusta il n. III dell’O del 26 ott. 2011, in vigore dal 1° gen. 2012
 (RU 2011 5475).
 RS 916.404.2
+Nuovo testo giusta l’art. 7 cpv. 2 dell’O del 28 ott. 2015 emolumenti per il traffico di
+animali, in vigore dal 1° gen. 2016 (RU 2015 4577).
 RS 916.401
 Introdotto dal n. I dell’O del 15 mar. 2013, in vigore dal 1° gen. 2014 (RU 2013 947).
 Nuovo testo giusta il n. I dell’O del 15 mar. 2013, in vigore dal 1° gen. 2014
 (RU 2013 947).
-Nuovo testo giusta il n. II 103 dell’O dell’8 nov. 2006 concernente l’adeguamento di
-ordinanze del Consiglio federale alla revisione totale dell’organizzazione giudiziaria
-federale, in vigore dal 1° gen. 2007 (RU 2006 4705).
 
 Assegnazione di contributi ai costi per l’eliminazione dei sottoprodotti
 di origine animale. O
 
 916.407
 
-3 …16
+2 Il
+
+ricorso contro tale decisione è retto dalle disposizioni generali concernenti
+l’organizzazione giudiziaria.16
+
+3 …17
 
 Art. 5
 
@@ -186,6 +187,11 @@ La presente ordinanza entra in vigore il 1° gennaio 2005.
 
 16
 
+17
+
+Nuovo testo giusta il n. II 103 dell’O dell’8 nov. 2006 concernente l’adeguamento di
+ordinanze del Consiglio federale alla revisione totale dell’organizzazione giudiziaria
+federale, in vigore dal 1° gen. 2007 (RU 2006 4705).
 Abrogato dal n. II 103 dell’O dell’8 nov. 2006 concernente l’adeguamento di ordinanze del
 Consiglio federale alla revisione totale dell’organizzazione giudiziaria federale, con
 effetto dal 1° gen. 2007 (RU 2006 4705).
