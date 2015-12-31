@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "162.320"
 title: "Verordnung betreffend vorzeitige Pensionierung von Mitarbeiterinnen und Mitarbeitern des Kantons Basel-Stadt"
 lang: "de"
-version: "2006-05-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/162.320/versions/3202/show_as_json"
+version: "2016-01-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/162.320/versions/4766/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4595"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung betreffend vorzeitige Pensionierung von Mitarbeiterinnen und Mitarbeitern des Kantons Basel-Stadt
 
-Vom 15. August 2006 (Stand 1. Mai 2006)
+Vom 15. August 2006 (Stand 1. Januar 2016)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
@@ -23,10 +23,11 @@ beschliesst:
 
 ###### § 1 Geltungsbereich
 
-<sup>1</sup> In dieser Verordnung werden ausschliesslich folgende Bereiche betreffend vorzeitiger Pensionierung von Mitarbeiterinnen und Mitarbeitern des Kantons Basel-Stadt geregelt:
+<sup>1</sup> In dieser Verordnung werden folgende Bereiche betreffend vorzeitiger Pensionierung von Mitarbeiterinnen und Mitarbeitern des Kantons Basel-Stadt geregelt: \*
 
-- a) auf Veranlassung des Arbeitgebers sowie[^2]
-- b) im gegenseitigen Einvernehmen.
+- a) \* auf Veranlassung des Arbeitgebers, [^2]
+- b) \* in gegenseitigem Einvernehmen sowie
+- c) \* auf Veranlassung der Mitarbeiterin oder des Mitarbeiters.
 
 ###### § 2 Vorzeitige Pensionierung auf Veranlassung des Arbeitgebers
 
@@ -36,17 +37,23 @@ beschliesst:
 
 <sup>3</sup> Weigert sich die Mitarbeiterin bzw. der Mitarbeiter, sich vorzeitig pensionieren zu lassen, so verfügt die zuständige Behörde die vorzeitige Pensionierung.
 
-###### § 3 Vorzeitige Pensionierung im gegenseitigen Einvernehmen
+###### § 3 Vorzeitige Pensionierung in gegenseitigem Einvernehmen \*
 
 <sup>1</sup> Es findet keine Stellenaufhebung statt. Es liegen jedoch Gründe vor, die für eine einvernehmliche Auflösung des Arbeitsverhältnisses sprechen.
 
-<sup>2</sup> Die Höhe der Einmaleinlage des Arbeitgebers richtet sich nach dem fehlenden Deckungskapital. Dabei gelten als Minimaleinlagen 25%, im Maximum 75% des jeweiligen Wertes.
+<sup>2</sup> Die Höhe der Einmaleinlage des Arbeitgebers berechnet sich gemäss § 35 Abs. 3 Personalgesetz. Dabei gelten als Minimaleinlagen 25%, im Maximum 75% des jeweiligen Wertes. \*
 
-<sup>3</sup> Die Anstellungsbehörde ist verpflichtet, diesbezügliche Verhandlungen zu führen und das Ergebnis im Antrag an die zuständige Behörde zu begründen.
+<sup>3</sup> Die Anstellungsbehörde ist verpflichtet, diesbezügliche Verhandlungen zu führen und das Ergebnis im Antrag an die gemäss § 6 dieser Verordnung zuständige Behörde zu begründen. \*
 
-###### § 4 Kriterien für eine vorzeitige Pensionierung im gegenseitigen Einvernehmen
+###### § 3a \* Vorzeitige Pensionierung auf Veranlassung der Mitarbeiterin oder des Mitarbeiters
 
-<sup>1</sup> Als Kriterien, die eine vorzeitige Pensionierung rechtfertigen sowie für die Bemessung der Einmaleinlage massgebend sein können, gelten insbesondere:
+<sup>1</sup> Jede Mitarbeiterin bzw. jeder Mitarbeiter kann sich ab Vollendung des 58. Altersjahres vorzeitig pensionieren lassen. Sie bzw. er hat dabei ein Kündigungsschreiben an die Anstellungsbehörde zu richten.
+
+<sup>2</sup> Die für eine Teilpensionierung erforderliche Pensumreduktion bedarf der Zustimmung der Anstellungsbehörde. Diese entscheidet über den entsprechenden Antrag unter Berücksichtigung der betrieblichen Bedürfnisse.
+
+###### § 4 Kriterien für eine vorzeitige Pensionierung in gegenseitigem Einvernehmen \*
+
+<sup>1</sup> Als Kriterien, die eine vorzeitige Pensionierung in gegenseitigem Einvernehmen rechtfertigen sowie für die Bemessung der Einmaleinlage massgebend sein können, gelten insbesondere: \*
 
 - a) das Alter / das Dienstalter,
 - b) die Leistungen / die Qualität der Arbeit,
@@ -54,7 +61,7 @@ beschliesst:
 - d) der Nutzen der vorzeitigen Pensionierung für den Arbeitgeber,
 - e) gesundheitliche Belastung durch die Arbeitsbedingungen (z.B. Schichtdienst).
 
-<sup>2</sup> Das Mindestalter richtet sich nach § 30 des Gesetzes betreffend die Pensionskasse Basel-Stadt.
+<sup>2</sup> Das Mindestalter richtet sich nach § 35 Abs. 2 Personalgesetz. \*
 
 ###### § 5 Vereinbarung
 
@@ -75,7 +82,7 @@ beschliesst:
 
 <sup>1</sup> Über die vorzeitige Pensionierung einer Mitarbeiterin oder eines Mitarbeiters auf Veranlassung des Arbeitgebers und im gegenseitigen Einvernehmen entscheidet der Regierungsrat, wenn er oder eine Departementsvorsteherin bzw. ein Departementsvorsteher Anstellungsbehörde ist. In den übrigen Fällen entscheidet die Departementsvorsteherin bzw. der Departementsvorsteher.
 
-<sup>2</sup> Der Zentrale Personaldienst (ZPD) erstattet dem Regierungsrat jährlich Bericht über die vorzeitigen Pensionierungen.
+<sup>2</sup> HR Basel-Stadt[^3] erstattet dem Regierungsrat jährlich Bericht über die vorzeitigen Pensionierungen.
 
 ###### § 7 Antrag an den Regierungsrat oder an die Departementsvorsteherin bzw. den Departementsvorsteher
 
@@ -90,7 +97,7 @@ beschliesst:
 
 <sup>2</sup> Dem Antrag als integrierender Bestandteil beizulegen sind die Berechnungen der Pensionskasse Basel-Stadt und – im Falle der Pensionierung im gegenseitigen Einvernehmen – die Vereinbarung mit der Mitarbeiterin bzw. dem Mitarbeiter.
 
-Diese Verordnung ist zu publizieren; sie wird rückwirkend per 1. Mai 2006 wirksam.[^3]
+Diese Verordnung ist zu publizieren; sie wird rückwirkend per 1. Mai 2006 wirksam.[^4]
 
 KB 19.08.2006
 
@@ -99,13 +106,36 @@ KB 19.08.2006
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 15.08.2006 | 01.05.2006 | Erlass | Erstfassung | KB 19.08.2006 |
+| 22.12.2015 | 01.01.2016 | § 1 Abs. 1 | geändert | KB 30.12.2015 |
+| 22.12.2015 | 01.01.2016 | § 1 Abs. 1, lit. a) | geändert | KB 30.12.2015 |
+| 22.12.2015 | 01.01.2016 | § 1 Abs. 1, lit. b) | geändert | KB 30.12.2015 |
+| 22.12.2015 | 01.01.2016 | § 1 Abs. 1, lit. c) | eingefügt | KB 30.12.2015 |
+| 22.12.2015 | 01.01.2016 | § 3 | Titel geändert | KB 30.12.2015 |
+| 22.12.2015 | 01.01.2016 | § 3 Abs. 2 | geändert | KB 30.12.2015 |
+| 22.12.2015 | 01.01.2016 | § 3 Abs. 3 | geändert | KB 30.12.2015 |
+| 22.12.2015 | 01.01.2016 | § 3a | eingefügt | KB 30.12.2015 |
+| 22.12.2015 | 01.01.2016 | § 4 | Titel geändert | KB 30.12.2015 |
+| 22.12.2015 | 01.01.2016 | § 4 Abs. 1 | geändert | KB 30.12.2015 |
+| 22.12.2015 | 01.01.2016 | § 4 Abs. 2 | geändert | KB 30.12.2015 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 15.08.2006 | 01.05.2006 | Erstfassung | KB 19.08.2006 |
+| § 1 Abs. 1 | 22.12.2015 | 01.01.2016 | geändert | KB 30.12.2015 |
+| § 1 Abs. 1, lit. a) | 22.12.2015 | 01.01.2016 | geändert | KB 30.12.2015 |
+| § 1 Abs. 1, lit. b) | 22.12.2015 | 01.01.2016 | geändert | KB 30.12.2015 |
+| § 1 Abs. 1, lit. c) | 22.12.2015 | 01.01.2016 | eingefügt | KB 30.12.2015 |
+| § 3 | 22.12.2015 | 01.01.2016 | Titel geändert | KB 30.12.2015 |
+| § 3 Abs. 2 | 22.12.2015 | 01.01.2016 | geändert | KB 30.12.2015 |
+| § 3 Abs. 3 | 22.12.2015 | 01.01.2016 | geändert | KB 30.12.2015 |
+| § 3a | 22.12.2015 | 01.01.2016 | eingefügt | KB 30.12.2015 |
+| § 4 | 22.12.2015 | 01.01.2016 | Titel geändert | KB 30.12.2015 |
+| § 4 Abs. 1 | 22.12.2015 | 01.01.2016 | geändert | KB 30.12.2015 |
+| § 4 Abs. 2 | 22.12.2015 | 01.01.2016 | geändert | KB 30.12.2015 |
 
 [^1]: SG 162.100.
 [^2]: Softwarebedingte, redaktionelle Einfügung von Gliederungsziffern und -buchstaben.
-[^3]: Publiziert am 19. 8. 2006.
+[^3]: Die Bezeichnung der Verwaltungseinheit wurde gemäss § 7 Abs. 3 des Publikationsgesetzes vom 19. Oktober 2016 angepasst; RRB vom 16. 10. 2018.
+[^4]: Publiziert am 19. 8. 2006.
