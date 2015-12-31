@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/267"
 title: "Code de procédure pénale suisse du 5 octobre 2007 (Code de procédure pénale, CPP)"
 short: "CPP"
 lang: "fr"
-version: "2015-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/267/20150101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2010-267-20150101-fr-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/267/20160101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2010-267-20160101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Code de procédure pénale suisse
 312.0
 
 (Code de procédure pénale, CPP)
-du 5 octobre 2007 (Etat le 1er janvier 2015)
+du 5 octobre 2007 (Etat le 1er janvier 2016)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu l’art. 123, al. 1, de la Constitution1,
@@ -518,8 +518,8 @@ qui concernent la compétence du
 Tribunal pénal fédéral sont réservées.
 Art. 24
 
-Juridiction fédérale en matière de crime organisé, de financement
-du terrorisme et de criminalité économique
+Juridiction fédérale en matière de crime organisé, de financement du
+terrorisme et de criminalité économique
 
 1 Les infractions visées aux art. 260ter, 260quinquies, 305bis, 305ter et 322ter à 322septies
 
@@ -685,8 +685,8 @@ Art. 32
 
 Procédure pénale
 
-For en cas d’infractions commises à l’étranger
-ou en cas d’incertitude sur le lieu de commission
+For en cas d’infractions commises à l’étranger ou en cas
+d’incertitude sur le lieu de commission
 
 1 Si l’infraction a été commise à l’étranger ou s’il n’est pas possible de déterminer
 
@@ -975,8 +975,8 @@ sont tranchés définitivement par l’autorité de recours de ce canton.
 autorités de différents cantons sont tranchés par le Tribunal pénal fédéral.
 
 Section 2
-Actes de procédure accomplis à la demande de la Confédération
-ou d’un autre canton
+Actes de procédure accomplis à la demande de la Confédération ou
+d’un autre canton
 Art. 49
 
 Principes
@@ -3362,8 +3362,8 @@ un intérêt prépondérant de la poursuite pénale l’exige impérativement.
 
 Art. 153
 
-Mesures spéciales visant à protéger les victimes d’infractions
-contre l’intégrité sexuelle
+Mesures spéciales visant à protéger les victimes d’infractions contre
+l’intégrité sexuelle
 
 1 La victime d’une infraction contre l’intégrité sexuelle peut exiger d’être entendue
 par une personne du même sexe.
@@ -3825,7 +3825,7 @@ e.48 art. 3c, al. 4, de la loi du 3 octobre 1951 sur les stupéfiants49.
 52
 
 RS 311.0
-Nouvelle teneur selon le ch. 2 de l’annexe à l’AF du 27 sept. 2013 (Conv. de Lanzatote),
+Nouvelle teneur selon le ch. 2 de l’annexe à l’AF du 27 sept. 2013 (Conv. de Lanzarote),
 en vigueur depuis le 1er juil. 2014 (RO 2014 1159; FF 2012 7051).
 Erratum de la CdR de l’Ass. féd. du 19 sept. 2011, publié le 4 oct. 2011 (RO 2011 4487).
 RS 812.121
@@ -3962,8 +3962,8 @@ dirigée contre celle-ci, ainsi que ses collaborateurs.
 
 Art. 179
 
-Audition par la police des personnes appelées à donner
-des renseignements
+Audition par la police des personnes appelées à donner des
+renseignements
 
 1 La police interroge en qualité de personnes appelées à donner des renseignements
 
@@ -5124,8 +5124,8 @@ l’art. 227, lorsqu’il y a eu détention provisoire préalable.
 
 Art. 230
 
-Libération de la détention pour des motifs de sûreté durant
-la procédure de première instance
+Libération de la détention pour des motifs de sûreté durant la
+procédure de première instance
 
 1 Durant la procédure de première instance, le prévenu et le ministère public peuvent
 
@@ -5146,8 +5146,8 @@ ministère public, le tribunal des mesures de contrainte statue.
 
 Art. 231
 
-Détention pour des motifs de sûreté consécutive au jugement
-de première instance
+Détention pour des motifs de sûreté consécutive au jugement de
+première instance
 
 1 Au moment du jugement, le tribunal de première instance détermine si le prévenu
 
@@ -5180,8 +5180,8 @@ Art. 232
 
 312.0
 
-Détention pour des motifs de sûreté pendant la procédure
-devant la juridiction d’appel
+Détention pour des motifs de sûreté pendant la procédure devant la
+juridiction d’appel
 
 1 Si des motifs de détention n’apparaissent que pendant la procédure devant la
 
@@ -6093,20 +6093,7 @@ et 90, al. 1;
 e.
 
 f.75 loi du 3 octobre 1951 sur les stupéfiants76: art. 19, al. 2, et 20, al. 2;
-g.
 
-loi du 7 octobre 1983 sur la protection de l’environnement77: art. 60, al. 1,
-let. g à i, m et o;
-
-h.
-
-loi fédérale du 13 décembre 1996 sur le contrôle des biens78: art. 14, al. 2;
-
-i.79
-
-loi du 17 juin 2011 sur l’encouragement du sport80: art. 22, al. 2;
-
-j.81 loi fédérale du 24 mars 1995 sur les bourses82: art. 40 et 40a.
 66
 67
 68
@@ -6122,9 +6109,21 @@ j.81 loi fédérale du 24 mars 1995 sur les bourses82: art. 40 et 40a.
 78
 79
 80
-81
 
-Nouvelle teneur selon le ch. 2 de l’annexe à l’AF du 27 sept. 2013 (Conv. de Lanzatote),
+g.
+
+loi du 7 octobre 1983 sur la protection de l’environnement77: art. 60, al. 1,
+let. g à i, m et o;
+
+h.
+
+loi fédérale du 13 décembre 1996 sur le contrôle des biens78: art. 14, al. 2;
+
+i.79
+
+loi du 17 juin 2011 sur l’encouragement du sport80: art. 22, al. 2;
+
+Nouvelle teneur selon le ch. 2 de l’annexe à l’AF du 27 sept. 2013 (Conv. de Lanzarote),
 en vigueur depuis le 1er juil. 2014 (RO 2014 1159; FF 2012 7051).
 RS 311.0
 A l’entrée en vigueur de la loi du 28 sept. 2012 sur les épidémies (FF 2012 7543),
@@ -6144,9 +6143,6 @@ RS 946.202
 Introduite par l’art. 34 ch. 2 de la LF du 17 juin 2011 sur l’encouragement du sport, en
 vigueur depuis le 1er oct. 2012 (RO 2012 3953; FF 2009 7401).
 RS 415.0
-Rectifié par la Commission de rédaction de l’Ass. féd. (art. 58, al. 1, LParl; RS 171.10).
-Introduit par le ch. II 4 de la LF du 28 sept. 2012, en vigueur depuis le 1er mai 2013
-(RO 2013 1103; FF 2011 6329).
 
 83
 
@@ -6154,6 +6150,8 @@ Introduit par le ch. II 4 de la LF du 28 sept. 2012, en vigueur depuis le 1er ma
 
 Procédure pénale
 
+j.81 loi du 19 juin 2015 sur l’infrastructure des marchés financiers82: art. 154 et
+155.
 3 Lorsque le jugement d’une infraction relevant d’une juridiction militaire est délé-
 
 gué à une juridiction civile, la surveillance de la correspondance par poste et télécommunication peut également être ordonnée aux fins de poursuivre les infractions
@@ -6202,7 +6200,26 @@ des raisons particulières l’exigent.
 l’une des personnes mentionnées aux art. 170 à 173 pourrait refuser de témoigner
 doivent être retirées du dossier de la procédure pénale et immédiatement détruites;
 elles ne peuvent pas être exploitées.
+
+81
+
+82
+83
+
+84
+
+Rectifié par la Commission de rédaction de l’Ass. féd. (art. 58, al. 1, LParl; RS 171.10).
+Introduit par le ch. II 4 de la LF du 28 sept. 2012 (RO 2013 1103; FF 2011 6329).
+Nouvelle teneur selon le ch. 4 de l’annexe à la L du 19 juin 2015 sur l’infrastructure des
+marchés financiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
+RS 958.1
+RS 322.1
+
+Code de procédure pénale
+
 Art. 272
+
+312.0
 
 Régime de l’autorisation et autorisation-cadre
 
@@ -6213,19 +6230,7 @@ l’autorisation du tribunal des mesures de contrainte.
 
 pondance par télécommunication change de raccordement à intervalles rapprochés,
 le tribunal des mesures de contrainte peut exceptionnellement autoriser que chaque
-raccordement identifié utilisé par cette personne soit surveillé sans nouvelle autori82
-83
-
-84
-
-RS 954.1
-RS 322.1
-
-Code de procédure pénale
-
-312.0
-
-sation (autorisation-cadre). Le ministère public soumet chaque mois, ainsi qu’après
+raccordement identifié utilisé par cette personne soit surveillé sans nouvelle autorisation (autorisation-cadre). Le ministère public soumet chaque mois, ainsi qu’après
 la levée de la surveillance, un rapport à l’approbation du tribunal des mesures de
 contrainte.
 3 Lorsque la surveillance d’un raccordement faisant l’objet d’une autorisation-cadre
@@ -6277,18 +6282,9 @@ pour l’autorisation de surveillance.
 2 Le tribunal des mesures de contrainte statue dans les cinq jours à compter du
 
 moment où la surveillance a été ordonnée ou les renseignements fournis, en indiquant brièvement les motifs de sa décision. Il peut autoriser la surveillance à titre
-provisoire, assortir l’autorisation de conditions ou encore demander que le dossier
-soit complété ou que d’autres éclaircissements soient apportés.
-3 Le tribunal des mesures de contrainte communique immédiatement sa décision au
-
-ministère public et au service chargé de la surveillance de la correspondance par
-poste et télécommunication au sens de l’art. 2 de la loi fédérale du 6 octobre 2000
-sur la surveillance de la correspondance par poste et télécommunication85.
 84
-85
 
 RS 311.0
-RS 780.1
 
 85
 
@@ -6296,6 +6292,13 @@ RS 780.1
 
 Procédure pénale
 
+provisoire, assortir l’autorisation de conditions ou encore demander que le dossier
+soit complété ou que d’autres éclaircissements soient apportés.
+3 Le tribunal des mesures de contrainte communique immédiatement sa décision au
+
+ministère public et au service chargé de la surveillance de la correspondance par
+poste et télécommunication au sens de l’art. 2 de la loi fédérale du 6 octobre 2000
+sur la surveillance de la correspondance par poste et télécommunication85.
 4 L’autorisation indique expressément:
 
 a.
@@ -6350,19 +6353,7 @@ Informations recueillies lors d’une surveillance non autorisée
 doivent être immédiatement détruits. Les envois postaux doivent être immédiatement remis à leurs destinataires.
 2 Les informations recueillies lors de la surveillance ne peuvent être exploitées.
 
-Art. 278
-
-Découvertes fortuites
-
-1 Si, lors d’une surveillance, d’autres infractions que celles qui ont fait l’objet de
-
-l’ordre de surveillance sont découverts, les informations recueillies peuvent être
-utilisées à l’encontre du prévenu lorsqu’une surveillance aurait pu être ordonnée aux
-fins de la poursuite de ces actes.
-1bis Si, lors d’une surveillance au sens de l’art. 3 de la loi fédérale du 6 octobre 2000
-sur la surveillance de la correspondance par poste et télécommunication86, des
-
-86
+85
 
 86
 
@@ -6370,8 +6361,19 @@ RS 780.1
 
 Code de procédure pénale
 
+Art. 278
+
 312.0
 
+Découvertes fortuites
+
+1 Si, lors d’une surveillance, d’autres infractions que celles qui ont fait l’objet de
+
+l’ordre de surveillance sont découvertes, les informations recueillies peuvent être
+utilisées à l’encontre du prévenu lorsqu’une surveillance aurait pu être ordonnée aux
+fins de la poursuite de ces actes.
+1bis Si, lors d’une surveillance au sens de l’art. 3 de la loi fédérale du 6 octobre 2000
+sur la surveillance de la correspondance par poste et télécommunication86, des
 infractions sont découvertes, les informations recueillies peuvent être utilisées aux
 conditions fixées aux al. 2 et 3. 87
 2 Les informations concernant une infraction dont l’auteur soupçonné ne figure pas
@@ -6412,6 +6414,21 @@ cela est indispensable pour protéger des intérêts publics ou privés prépond
 postale peuvent interjeter recours conformément aux art. 393 à 397. Le délai de
 recours commence à courir dès la réception de la communication.
 
+86
+87
+88
+
+RS 780.1
+Introduit par le ch. II 7 de l’annexe à la LF du 19 mars 2010 sur l’organisation des autorités pénales, en vigueur depuis le 1er janv. 2011 (RO 2010 3267; FF 2008 7371).
+Nouvelle teneur selon le ch. II 7 de l’annexe à la LF du 19 mars 2010 sur l’organisation
+des autorités pénales, en vigueur depuis le 1er janv. 2011 (RO 2010 3267; FF 2008 7371).
+
+87
+
+312.0
+
+Procédure pénale
+
 Section 2
 
 Autres mesures techniques de surveillance
@@ -6421,10 +6438,6 @@ Art. 280
 Buts
 
 Le ministère public peut utiliser des dispositifs techniques de surveillance aux fins:
-
-87
-88
-
 a.
 
 d’écouter ou d’enregistrer des conversations non publiques;
@@ -6437,16 +6450,6 @@ sont pas publics ou qui ne sont pas librement accessibles;
 c.
 
 de localiser une personne ou une chose.
-
-Introduit par le ch. II 7 de l’annexe à la LF du 19 mars 2010 sur l’organisation des autorités pénales, en vigueur depuis le 1er janv. 2011 (RO 2010 3267; FF 2008 7371).
-Nouvelle teneur selon le ch. II 7 de l’annexe à la LF du 19 mars 2010 sur l’organisation
-des autorités pénales, en vigueur depuis le 1er janv. 2011 (RO 2010 3267; FF 2008 7371).
-
-87
-
-312.0
-
-Procédure pénale
 
 Art. 281
 
@@ -6499,7 +6502,14 @@ seraient excessivement difficiles.
 2 La poursuite d’une observation ordonnée par la police au-delà d’un mois est sou-
 
 mise à l’autorisation du ministère public.
+
+88
+
+Code de procédure pénale
+
 Art. 283
+
+312.0
 
 Communication
 
@@ -6509,8 +6519,6 @@ communique à la personne qui a été observée les motifs, le mode et la durée
 l’observation.
 2 La communication est différée ou il y est renoncé aux conditions suivantes:
 
-88
-
 a.
 
 les informations recueillies ne sont pas utilisées à des fins probatoires;
@@ -6519,8 +6527,6 @@ b.
 
 cela est indispensable pour protéger des intérêts publics ou privés prépondérants.
 
-Code de procédure pénale
-
 Section 4
 
 Surveillance des relations bancaires
@@ -6528,8 +6534,6 @@ Surveillance des relations bancaires
 Art. 284
 
 Principe
-
-312.0
 
 A la demande du ministère public, le tribunal des mesures de contrainte peut autoriser la surveillance des relations entre une banque ou un établissement similaire et un
 prévenu, dans le but d’élucider des crimes ou des délits.
@@ -6568,6 +6572,12 @@ informées ultérieurement conformément à l’art. 279, al. 1 et 2.
 
 vent interjeter recours conformément aux art. 393 à 397. Le délai de recours commence à courir dès la réception de l’information.
 
+89
+
+312.0
+
+Procédure pénale
+
 Section 589
 
 Investigation secrète
@@ -6586,19 +6596,6 @@ Conditions
 1 Le ministère public peut ordonner une investigation secrète aux conditions sui-
 
 vantes:
-89
-90
-
-Précédemment avant l’art. 286.
-Introduit par le ch. I de la LF du 14 déc. 2012 sur l’investigation secrète et les recherches
-secrètes, en vigueur depuis le 1er mai 2013 (RO 2013 1051; FF 2012 5167 5183).
-
-89
-
-312.0
-
-Procédure pénale
-
 a.
 
 des soupçons laissent présumer que l’une des infractions visées à l’al. 2 a été
@@ -6627,7 +6624,34 @@ a.91 CP92: art. 111 à 113, 122, 124, 129, 135, 138 à 140, 143, al. 1, 144, al.
 ch. 2, 310, 322ter, 322quater et 322septies;
 b.94 loi fédérale du 16 décembre 2005 sur les étrangers95: art. 116, al. 3, et 118,
 al. 3;
+
+89
+90
+91
+92
+93
+94
+95
+
+90
+
+Précédemment avant l’art. 286.
+Introduit par le ch. I de la LF du 14 déc. 2012 sur l’investigation secrète et les recherches
+secrètes, en vigueur depuis le 1er mai 2013 (RO 2013 1051; FF 2012 5167 5183).
+Nouvelle teneur selon le ch. 2 de l’annexe à l’AF du 27 sept. 2013 (Conv. de Lanzarote),
+en vigueur depuis le 1er juil. 2014 (RO 2014 1159; FF 2012 7051).
+RS 311.0
+A l’entrée en vigueur de la loi du 28 sept. 2012 sur les épidémies (FF 2012 7543),
+l’art. 231, ch. 1, devient art. 231.
+Nouvelle teneur selon le ch. II 7 de l’annexe à la LF du 19 mars 2010 sur l’organisation
+des autorités pénales, en vigueur depuis le 1er janv. 2011 (RO 2010 3267; FF 2008 7371).
+RS 142.20
+
+Code de procédure pénale
+
 c.
+
+312.0
 
 loi fédérale du 22 juin 2001 relative à la Convention de La Haye sur
 l’adoption et aux mesures de protection de l’enfant en cas d’adoption internationale96: art. 24;
@@ -6645,40 +6669,6 @@ g.
 loi du 13 décembre 1996 sur le contrôle des biens102: art. 14, al. 2;
 
 h.103 loi du 17 juin 2011 sur l’encouragement du sport104: art. 22, al. 2.
-
-91
-
-Nouvelle teneur selon le ch. 2 de l’annexe à l’AF du 27 sept. 2013 (Conv. de Lanzatote),
-en vigueur depuis le 1er juil. 2014 (RO 2014 1159; FF 2012 7051).
-92
-RS 311.0
-93
-A l’entrée en vigueur de la loi du 28 sept. 2012 sur les épidémies (FF 2012 7543),
-l’art. 231, ch. 1, devient art. 231.
-94
-Nouvelle teneur selon le ch. II 7 de l’annexe à la LF du 19 mars 2010 sur l’organisation
-des autorités pénales, en vigueur depuis le 1er janv. 2011 (RO 2010 3267; FF 2008 7371).
-95
-RS 142.20
-96
-RS 211.221.31
-97
-Nouvelle teneur selon le ch. II de la LF du 16 mars 2012, en vigueur depuis le
-1er fév. 2013 (RO 2013 295; FF 2011 5495).
-98
-RS 514.51
-99
-RS 732.1
-100 Erratum de la CdR de l’Ass. féd. du 19 sept. 2011, publié le 4 oct. 2011 (RO 2011 4487).
-101 RS 812.121
-102 RS 946.202
-
-90
-
-Code de procédure pénale
-
-312.0
-
 3 Lorsque le jugement d’une infraction relevant d’une juridiction militaire est délé-
 
 gué à une juridiction civile, l’investigation secrète peut également être ordonnée aux
@@ -6710,6 +6700,41 @@ Art. 288
 Identité d’emprunt et garantie de l’anonymat
 
 1 La police dote l’agent infiltré d’une identité d’emprunt.106
+
+96
+97
+98
+99
+100
+101
+102
+103
+104
+105
+106
+
+RS 211.221.31
+Nouvelle teneur selon le ch. II de la LF du 16 mars 2012, en vigueur depuis le
+1er fév. 2013 (RO 2013 295; FF 2011 5495).
+RS 514.51
+RS 732.1
+Erratum de la CdR de l’Ass. féd. du 19 sept. 2011, publié le 4 oct. 2011 (RO 2011 4487).
+RS 812.121
+RS 946.202
+Introduite par l’art. 34 ch. 2 de la LF du 17 juin 2011 sur l’encouragement du sport, en
+vigueur depuis le 1er oct. 2012 (RO 2012 3953; FF 2009 7401).
+RS 415.0
+RS 322.1
+Nouvelle teneur selon le ch. I de la LF du 14 déc. 2012 sur l’investigation secrète et les
+recherches secrètes, en vigueur depuis le 1er mai 2013 (RO 2013 1051; FF 2012 5167
+5183).
+
+91
+
+312.0
+
+Procédure pénale
+
 2 Le ministère public peut garantir à l’agent infiltré que son identité véritable ne sera
 pas dévoilée, même lors d’une procédure devant un tribunal au cours de laquelle il
 comparaît à titre de personne appelée à donner des renseignements ou de témoin.107
@@ -6727,14 +6752,6 @@ de contrainte.
 2 Le ministère public transmet dans les 24 heures au tribunal des mesures de con-
 
 trainte:
-
-103
-104
-105
-106
-
-107
-
 a.
 
 la décision ordonnant l’investigation secrète;
@@ -6743,23 +6760,6 @@ b.
 
 un exposé des motifs accompagné des pièces nécessaires à l’octroi de
 l’autorisation.
-
-Introduite par l’art. 34 ch. 2 de la LF du 17 juin 2011 sur l’encouragement du sport, en
-vigueur depuis le 1er oct. 2012 (RO 2012 3953; FF 2009 7401).
-RS 415.0
-RS 322.1
-Nouvelle teneur selon le ch. I de la LF du 14 déc. 2012 sur l’investigation secrète et les
-recherches secrètes, en vigueur depuis le 1er mai 2013 (RO 2013 1051; FF 2012 5167
-5183).
-Nouvelle teneur selon le ch. I de la LF du 14 déc. 2012 sur l’investigation secrète et les
-recherches secrètes, en vigueur depuis le 1er mai 2013 (RO 2013 1051; FF 2012 5167
-5183).
-
-91
-
-312.0
-
-Procédure pénale
 
 3 Le tribunal des mesures de contrainte rend une décision dans les cinq jours à
 
@@ -6796,7 +6796,19 @@ Instructions avant la mission
 
 Le ministère public donne les instructions nécessaires à la personne de contact et à
 l’agent infiltré avant le début de la mission.
+107
+
+92
+
+Nouvelle teneur selon le ch. I de la LF du 14 déc. 2012 sur l’investigation secrète et les
+recherches secrètes, en vigueur depuis le 1er mai 2013 (RO 2013 1051; FF 2012 5167
+5183).
+
+Code de procédure pénale
+
 Art. 291
+
+312.0
 
 Personne de contact
 
@@ -6829,13 +6841,6 @@ Art. 292
 Obligations de l’agent infiltré
 
 1 L’agent infiltré accomplit sa mission en se conformant aux instructions.
-
-92
-
-Code de procédure pénale
-
-312.0
-
 2 Il rend compte de manière complète et régulière à la personne de contact.
 
 Art. 293
@@ -6864,6 +6869,17 @@ Interventions lors de la poursuite de délits en matière de stupéfiants
 L’agent infiltré qui agit dans le cadre d’une investigation secrète dûment autorisée
 n’est pas punissable en vertu des art. 19 et 20 à 22 de la loi du 3 octobre 1951 sur les
 stupéfiants108.
+
+108
+
+RS 812.121
+
+93
+
+312.0
+
+Procédure pénale
+
 Art. 295
 
 Montants nécessaires à la conclusion d’un marché fictif
@@ -6893,17 +6909,6 @@ secrète aurait pu être ordonnée pour établir ces nouveaux faits.
 2 Le ministère public rend sans délai une décision ordonnant l’investigation secrète
 
 et engage la procédure d’autorisation.
-
-108
-
-RS 812.121
-
-93
-
-312.0
-
-Procédure pénale
-
 Art. 297
 
 Fin de la mission
@@ -6944,9 +6949,15 @@ informe le prévenu qu’il a fait l’objet d’une investigation secrète.
 communication ou d’y renoncer aux conditions suivantes:
 a.
 
+94
+
 les éléments recueillis ne sont pas utilisés à des fins probatoires;
 
+Code de procédure pénale
+
 b.
+
+312.0
 
 cela est indispensable à la protection d’intérêts publics ou privés prépondérants.
 
@@ -6970,19 +6981,7 @@ des transactions fictives ou en donnant l’illusion de vouloir conclure de tell
 agents affectés aux recherches secrètes ne sont pas munis d’une identité
 d’emprunt au sens de l’art. 285a. Leur identité véritable et leur fonction figurent
 dans les dossiers de procédure et sont divulguées lors d’auditions.
-
-109
-
-94
-
-Introduite par le ch. I de la LF du 14 déc. 2012 sur l’investigation secrète et les recherches
-secrètes, en vigueur depuis le 1er mai 2013 (RO 2013 1051; FF 2012 5167 5183).
-
-Code de procédure pénale
-
 Art. 298b
-
-312.0
 
 Conditions
 
@@ -7003,8 +7002,8 @@ jusqu’alors n’ont pas abouti ou l’investigation, à défaut de recherches 
 soumise à l’autorisation du ministère public.
 Art. 298c
 
-Qualités requises de l’agent affecté aux recherches secrètes
-et modalités d’exécution
+Qualités requises de l’agent affecté aux recherches secrètes et
+modalités d’exécution
 
 1 L’art. 287 s’applique par analogie aux qualités requises de l’agent affecté aux
 
@@ -7012,6 +7011,17 @@ recherches secrètes. Il est exclu d’affecter des personnes au sens de l’art
 let. b, à des recherches secrètes.
 2 Les art. 291 à 294 s’appliquent par analogie à la subordination, aux tâches et aux
 obligations du policier affecté aux recherches secrètes et de la personne de contact.
+
+109
+
+Introduite par le ch. I de la LF du 14 déc. 2012 sur l’investigation secrète et les recherches
+secrètes, en vigueur depuis le 1er mai 2013 (RO 2013 1051; FF 2012 5167 5183).
+
+95
+
+312.0
+
+Procédure pénale
 
 Art. 298d
 
@@ -7043,12 +7053,6 @@ recherches secrètes ne soit pas exposé inutilement à des dangers.
 4 L’art. 298, al. 1 et 3, s’applique par analogie à la communication adressée à la
 
 personne visée.
-
-95
-
-312.0
-
-Procédure pénale
 
 Titre 6
 Chapitre 1
@@ -7102,6 +7106,12 @@ Droit de dénoncer
 1 Chacun a le droit de dénoncer des infractions à une autorité de poursuite pénale,
 
 par écrit ou oralement.
+96
+
+Code de procédure pénale
+
+312.0
+
 2 L’autorité de poursuite pénale informe le dénonciateur, à sa demande, sur la suite
 
 qu’elle a donnée à sa dénonciation.
@@ -7122,14 +7132,7 @@ membres d’autres autorités.
 3 Les personnes qui ont le droit de refuser de déposer ou de témoigner selon les
 
 art. 113, al. 1, 168, 169 et 180, al. 1, ne sont pas soumises à l’obligation de dénoncer.
-
-96
-
-Code de procédure pénale
-
 Art. 303
-
-312.0
 
 Poursuites sur plainte et poursuites soumises à autorisation
 
@@ -7153,7 +7156,7 @@ dans ce dernier cas, elle est consignée au procès-verbal.
 aux mêmes exigences de forme.
 Art. 305110
 
-Information sur l’aide aux victimes et annonce des cas
+Information de la victime et annonce des cas111
 
 1 Lors de la première audition, la police ou le ministère public informent de manière
 
@@ -7169,11 +7172,27 @@ b.
 
 la possibilité de solliciter diverses prestations relevant de l’aide aux victimes;
 
+110
+
+Nouvelle teneur selon le ch. II 7 de l’annexe à la LF du 19 mars 2010 sur l’organisation
+des autorités pénales, en vigueur depuis le 1er janv. 2011 (RO 2010 3267; FF 2008 7371).
+111 Nouvelle teneur selon le ch. I 3 de la LF du 26 sept. 2014 sur le droit de la victime à être
+informée, en vigueur depuis le 1er janv. 2016 (RO 2015 1623; FF 2014 863 885).
+
+97
+
+312.0
+
+Procédure pénale
+
 c.
 
 le délai pour introduire une demande d’indemnisation et de réparation
-morale.
+morale;
 
+d.112 le droit prévu à l’art. 92a CP de demander à être informée sur les décisions
+et les faits se rapportant à l’exécution d’une peine ou d’une mesure par la
+personne condamnée.
 3 La police ou le ministère public communiquent les nom et adresse de la victime à
 un centre de consultation pour autant que celle-ci y consente.
 4 Les al. 1 à 3 s’appliquent par analogie aux proches de la victime.
@@ -7192,17 +7211,6 @@ Tâches de la police
 faisant, elle se fonde sur les dénonciations, les directives du ministère public ou ses
 propres constatations.
 2 La police doit notamment:
-
-110
-
-Nouvelle teneur selon le ch. II 7 de l’annexe à la LF du 19 mars 2010 sur l’organisation
-des autorités pénales, en vigueur depuis le 1er janv. 2011 (RO 2010 3267; FF 2008 7371).
-
-97
-
-312.0
-
-Procédure pénale
 
 a.
 
@@ -7237,6 +7245,17 @@ conduit lui-même, dans la mesure du possible, les premières auditions importan
 et les constatations qu’elle a faites et les transmet immédiatement après ses investigations au ministère public avec les dénonciations, les procès-verbaux, les autres
 pièces, ainsi que les objets et les valeurs mis en sûreté.
 4 Elle peut renoncer à faire rapport aux conditions suivantes:
+
+112
+
+98
+
+Introduite par le ch. I 3 de la LF du 26 sept. 2014 sur le droit de la victime à être
+informée, en vigueur depuis le 1er janv. 2016 (RO 2015 1623; FF 2014 863 885).
+
+Code de procédure pénale
+
+312.0
 
 a.
 
@@ -7273,12 +7292,6 @@ Art. 309
 Ouverture
 
 1 Le ministère public ouvre une instruction:
-
-98
-
-Code de procédure pénale
-
-312.0
 
 a.
 
@@ -7320,6 +7333,12 @@ b.
 
 qu’il existe des empêchements de procéder;
 
+99
+
+312.0
+
+Procédure pénale
+
 c.
 
 que les conditions mentionnées à l’art. 8 imposent de renoncer à l’ouverture
@@ -7353,12 +7372,6 @@ d’investigations complémentaires. Il lui donne à cet effet des directives é
 charge la police d’effectuer des interrogatoires, les participants à la
 procédure jouissent des droits accordés dans le cadre des auditions effectuées par le
 ministère public.
-99
-
-312.0
-
-Procédure pénale
-
 Art. 313
 
 Administration de preuves en relation avec des conclusions civiles
@@ -7396,6 +7409,12 @@ d.
 lorsqu’une décision dépend de l’évolution future des conséquences de
 l’infraction.
 
+100
+
+Code de procédure pénale
+
+312.0
+
 2 Dans le cas visé à l’al. 1, let. c, la suspension est limitée à trois mois; elle peut être
 
 prolongée une seule fois de trois mois.
@@ -7427,13 +7446,7 @@ Art. 316
 vies sur plainte, le ministère public peut citer le plaignant et le prévenu à une
 audience dans le but d’aboutir à un arrangement à l’amiable. Si le plaignant fait
 défaut, la plainte est considérée comme retirée.
-100
-
-Code de procédure pénale
-
-312.0
-
-2 Si une exemption de peine au titre de réparation selon l’art. 53 CP111 entre en ligne
+2 Si une exemption de peine au titre de réparation selon l’art. 53 CP113 entre en ligne
 
 de compte, le ministère public cite le lésé et le prévenu à une audience dans le but
 d’aboutir à une réparation.
@@ -7456,6 +7469,17 @@ Audition finale
 Dans les procédures préliminaires importantes et complexes, le ministère public
 entend le prévenu une dernière fois avant de clore l’instruction et l’invite à
 s’exprimer sur les résultats de celle-ci.
+
+113
+
+RS 311.0
+
+101
+
+312.0
+
+Procédure pénale
+
 Art. 318
 
 Clôture
@@ -7488,8 +7512,6 @@ Motifs de classement
 
 1 Le ministère public ordonne le classement de tout ou partie de la procédure:
 
-111
-
 a.
 
 lorsqu’aucun soupçon justifiant une mise en accusation n’est établi;
@@ -7497,14 +7519,6 @@ lorsqu’aucun soupçon justifiant une mise en accusation n’est établi;
 b.
 
 lorsque les éléments constitutifs d’une infraction ne sont pas réunis;
-
-RS 311.0
-
-101
-
-312.0
-
-Procédure pénale
 
 c.
 
@@ -7541,6 +7555,13 @@ Ordonnance de classement
 1 La forme et le contenu général de l’ordonnance de classement sont régis par les
 
 art. 80 et 81.
+
+102
+
+Code de procédure pénale
+
+312.0
+
 2 Le ministère public lève dans l’ordonnance de classement les mesures de con-
 
 trainte en vigueur. Il peut ordonner la confiscation d’objets et de valeurs patrimoniales.
@@ -7582,16 +7603,9 @@ Approbation et moyens de recours
 1 La Confédération et les cantons peuvent disposer que les ordonnances de classe-
 
 ment doivent être approuvées par un premier procureur ou par un procureur général.
-
-102
-
-Code de procédure pénale
-
-312.0
-
 2 Les parties peuvent attaquer l’ordonnance de classement dans les dix jours devant
-l’autorité de recours.
 
+l’autorité de recours.
 Art. 323
 
 Reprise de la procédure préliminaire
@@ -7624,6 +7638,12 @@ Principes
 
 considère que les soupçons établis sur la base de l’instruction sont suffisants et
 qu’une ordonnance pénale ne peut être rendue.
+103
+
+312.0
+
+Procédure pénale
+
 2 L’acte d’accusation n’est pas sujet à recours.
 
 Art. 325
@@ -7671,12 +7691,6 @@ Autres informations et propositions
 1 Le ministère public communique au tribunal les informations et les propositions
 
 suivantes pour autant qu’elles ne ressortent pas de l’acte d’accusation:
-103
-
-312.0
-
-Procédure pénale
-
 a.
 
 le nom des parties plaignantes ainsi que leurs éventuelles conclusions civiles;
@@ -7721,6 +7735,10 @@ Notification de l’acte d’accusation
 1 Le ministère public notifie sans retard l’acte d’accusation ainsi qu’un éventuel
 
 rapport final:
+104
+
+Code de procédure pénale
+
 a.
 
 aux prévenus dont le lieu de résidence est connu;
@@ -7728,6 +7746,8 @@ aux prévenus dont le lieu de résidence est connu;
 b.
 
 aux parties plaignantes;
+
+312.0
 
 c.
 
@@ -7760,10 +7780,6 @@ Examen de l’accusation, suspension et classement
 
 1 La direction de la procédure examine:
 
-104
-
-Code de procédure pénale
-
 a.
 
 si l’acte d’accusation et le dossier sont établis régulièrement;
@@ -7775,8 +7791,6 @@ si les conditions à l’ouverture de l’action publique sont réalisées;
 c.
 
 s’il existe des empêchements de procéder.
-
-312.0
 
 2 S’il apparaît lors de cet examen ou plus tard durant la procédure qu’un jugement au
 
@@ -7801,6 +7815,12 @@ prend sans retard les dispositions nécessaires pour procéder aux débats.
 2 Si le tribunal est collégial, la direction de la procédure met le dossier en circula-
 
 tion.
+105
+
+312.0
+
+Procédure pénale
+
 3 La direction de la procédure informe la victime de ses droits si les autorités de
 
 poursuite pénale ne l’ont pas encore fait; l’art. 305 est applicable par analogie.
@@ -7834,12 +7854,6 @@ Débats préliminaires
 1 La direction de la procédure peut citer les parties à une audience préliminaire, dans
 
 le but de régler les questions d’organisation.
-105
-
-312.0
-
-Procédure pénale
-
 2 Elle peut citer les parties avant les débats à une audience de conciliation en appli-
 
 cation de l’art. 316.
@@ -7865,6 +7879,13 @@ tions, le tribunal peut autoriser le ministère public à compléter l’accusat
 quer indûment la procédure, de modifier la compétence du tribunal ou s’il se révèle
 qu’il y a eu complicité ou participation à l’infraction. Dans ces cas, le ministère
 public ouvre une procédure préliminaire.
+
+106
+
+Code de procédure pénale
+
+312.0
+
 4 Le tribunal ne peut fonder son jugement sur une accusation modifiée ou complétée
 
 que si les droits de partie du prévenu et de la partie plaignante ont été respectés. Il
@@ -7899,13 +7920,6 @@ assisté d’un greffier.
 3 La direction de la procédure peut ordonner qu’un juge suppléant assiste aux débats
 
 dès le début, pour remplacer, le cas échéant, un membre défaillant du tribunal.
-
-106
-
-Code de procédure pénale
-
-312.0
-
 4 Si le tribunal doit connaître d’une infraction contre l’intégrité sexuelle, il doit, à la
 
 demande de la victime, comprendre au moins une personne du même sexe que celleci. Devant le juge unique, il peut être dérogé à cette règle, lorsque l’infraction implique des victimes des deux sexes.
@@ -7936,6 +7950,12 @@ par défaut sont applicables.
 5 Si, en cas de défense d’office ou de défense obligatoire, le défenseur ne comparaît
 
 pas, les débats sont ajournés.
+107
+
+312.0
+
+Procédure pénale
+
 Art. 337
 
 Ministère public
@@ -7968,11 +7988,6 @@ personnellement.
 3 Si la partie plaignante ou le tiers visé par une mesure de confiscation ne compa-
 
 raissent pas personnellement, ils peuvent se faire représenter ou présenter des propositions écrites.
-107
-
-312.0
-
-Procédure pénale
 
 Section 2
 
@@ -8015,6 +8030,13 @@ la scission des débats en deux parties.
 3 Après avoir entendu les parties présentes, le tribunal statue immédiatement sur les
 
 questions préjudicielles.
+
+108
+
+Code de procédure pénale
+
+312.0
+
 4 Si les parties soulèvent des questions incidentes durant les débats, le tribunal les
 
 traite comme des questions préjudicielles.
@@ -8056,13 +8078,6 @@ Auditions
 1 La direction de la procédure ou un membre du tribunal désigné par celle-ci procède
 
 aux auditions.
-
-108
-
-Code de procédure pénale
-
-312.0
-
 2 Les autres membres du tribunal et les parties peuvent faire poser des questions
 
 complémentaires par l’intermédiaire de la direction de la procédure ou, avec son
@@ -8089,6 +8104,13 @@ que dans la première partie, il ne traitera que de la question des faits et, da
 la seconde, que de celle de la culpabilité et des conséquences d’une déclaration de culpabilité ou d’un acquittement.
 
 2 La décision de scinder les débats n’est pas sujette à recours.
+
+109
+
+312.0
+
+Procédure pénale
+
 3 Lorsque la procédure est scindée, la situation personnelle du prévenu ne peut faire
 
 l’objet des débats que dans le cas d’une déclaration de culpabilité, à moins qu’elle
@@ -8121,13 +8143,6 @@ Appréciation juridique divergente
 Lorsque le tribunal entend s’écarter de l’appréciation juridique que porte le ministère
 public sur l’état de fait dans l’acte d’accusation, il en informe les parties présentes et
 les invite à se prononcer.
-
-109
-
-312.0
-
-Procédure pénale
-
 Art. 345
 
 Clôture de la procédure probatoire
@@ -8156,7 +8171,7 @@ la partie plaignante;
 
 c.
 
-les tiers visés par une mesure de confiscation au sens des art. 69 à 73 CP112;
+les tiers visés par une mesure de confiscation au sens des art. 69 à 73 CP114;
 
 d.
 
@@ -8164,7 +8179,17 @@ le prévenu ou son défenseur.
 
 2 Les parties ont droit à une deuxième plaidoirie.
 
+114
+
+110
+
+RS 311.0
+
+Code de procédure pénale
+
 Art. 347
+
+312.0
 
 Fin des plaidoiries
 
@@ -8198,17 +8223,7 @@ l’appréciation juridique qu’en fait le ministère public.
 2 Il prend en compte les preuves administrées durant la procédure préliminaire et
 lors des débats.
 
-112
-
-110
-
-RS 311.0
-
-Code de procédure pénale
-
 Art. 351
-
-312.0
 
 Prononcé et notification du jugement
 
@@ -8234,6 +8249,13 @@ Conditions
 1 Le ministère public rend une ordonnance pénale si, durant la procédure prélimi-
 
 naire, le prévenu a admis les faits ou que ceux-ci sont établis et que, incluant une
+
+111
+
+312.0
+
+Procédure pénale
+
 éventuelle révocation d’un sursis ou d’une libération conditionnelle, il estime suffisante l’une des peines suivantes:
 a.
 
@@ -8253,7 +8275,7 @@ une peine privative de liberté de six mois au plus.
 
 2 Chacune de ces peines peut être ordonnée conjointement à une mesure au sens des
 
-art. 66 et 67e à 73 CP113.114
+art. 66 et 67e à 73 CP115.116
 3 Les peines prévues à l’al. 1, let. b à d, peuvent être ordonnées conjointement si la
 
 totalité de la peine prononcée n’excède pas une peine privative de liberté de six
@@ -8263,9 +8285,6 @@ Art. 353
 Contenu et notification de l’ordonnance pénale
 
 1 L’ordonnance pénale contient les informations suivantes:
-
-113
-114
 
 a.
 
@@ -8282,17 +8301,6 @@ les faits imputés au prévenu;
 d.
 
 les infractions commises;
-
-RS 311.0
-Nouvelle teneur selon le ch. 1 de l’annexe à la LF du 13 déc. 2013 sur l’interdiction d’exercer une
-activité, l’interdiction de contact et de l’interdiction géographique, en vigueur depuis le 1er janv. 2015
-(RO 2014 2055; FF 2012 8451).
-
-111
-
-312.0
-
-Procédure pénale
 
 e.
 
@@ -8329,7 +8337,19 @@ renvoyées au procès civil.
 3 L’ordonnance pénale est immédiatement notifiée par écrit aux personnes et aux
 
 autorités qui ont qualité pour former opposition.
+
+RS 311.0
+Nouvelle teneur selon le ch. 1 de l’annexe à la LF du 13 déc. 2013 sur l’interdiction d’exercer une
+activité, l’interdiction de contact et de l’interdiction géographique, en vigueur depuis le 1er janv. 2015
+(RO 2014 2055; FF 2012 8451).
+
+112
+
+Code de procédure pénale
+
 Art. 354
+
+312.0
 
 Opposition
 
@@ -8380,13 +8400,7 @@ d.
 
 de porter l’accusation devant le tribunal de première instance.
 
-112
-
-Code de procédure pénale
-
 Art. 356
-
-312.0
 
 Procédure devant le tribunal de première instance
 
@@ -8409,6 +8423,12 @@ accessoires, le tribunal statue par écrit, à moins que l’opposant ne demande
 7 Si des ordonnances pénales portant sur les mêmes faits ont été rendues contre
 
 plusieurs personnes, l’art. 392 est applicable par analogie.
+
+113
+
+312.0
+
+Procédure pénale
 
 Section 2
 
@@ -8443,12 +8463,6 @@ peut demander l’exécution d’une procédure simplifiée au ministère public
 2 La procédure simplifiée est exclue lorsque le ministère public requiert une peine
 
 privative de liberté supérieure à cinq ans.
-113
-
-312.0
-
-Procédure pénale
-
 Art. 359
 
 Ouverture de la procédure
@@ -8486,6 +8500,12 @@ e.
 
 la révocation des sanctions prononcées avec sursis ou la libération de
 l’exécution d’une sanction;
+
+114
+
+Code de procédure pénale
+
+312.0
 
 f.
 
@@ -8531,13 +8551,7 @@ si sa déposition concorde avec le dossier.
 3 Si nécessaire, il interroge également les autres parties présentes.
 4 Il n’y pas d’administration des preuves.
 
-114
-
-Code de procédure pénale
-
 Art. 362
-
-312.0
 
 Jugement ou rejet
 
@@ -8567,6 +8581,13 @@ oralement et par écrit dans le dispositif. Cette décision n’est pas sujette 
 4 Les déclarations faites par les parties dans la perspective de la procédure simplifiée
 
 ne sont pas exploitables dans la procédure ordinaire qui pourrait suivre.
+
+115
+
+312.0
+
+Procédure pénale
+
 5 En déclarant appel du jugement rendu en procédure simplifiée, une partie peut faire
 
 valoir uniquement qu’elle n’accepte pas l’acte d’accusation ou que le jugement ne
@@ -8601,13 +8622,6 @@ adresse au tribunal le dossier correspondant ainsi que sa proposition.
 2 Dans les autres cas, le condamné ou une autre personne qui y est habilitée peut
 
 demander par écrit que la procédure soit introduite; la demande est motivée.
-
-115
-
-312.0
-
-Procédure pénale
-
 3 Le tribunal examine si les conditions de la décision judiciaire ultérieure sont réu-
 
 nies, complète le dossier si nécessaire ou fait exécuter d’autres investigations par la
@@ -8624,6 +8638,10 @@ Décision
 
 notifie sa décision immédiatement et oralement.
 
+116
+
+Code de procédure pénale
+
 Chapitre 4
 Section 1
 
@@ -8633,6 +8651,8 @@ Conditions et exécution
 Art. 366
 
 Conditions
+
+312.0
 
 1 Si le prévenu, dûment cité, ne comparaît pas aux débats de première instance, le
 
@@ -8671,10 +8691,6 @@ procédure jusqu’à ce que le prévenu comparaisse à la barre.
 
 procédure de première instance.
 
-116
-
-Code de procédure pénale
-
 Section 2
 
 Nouveau jugement
@@ -8682,8 +8698,6 @@ Nouveau jugement
 Art. 368
 
 Demande de nouveau jugement
-
-312.0
 
 1 Si le jugement rendu par défaut peut être notifié personnellement au condamné,
 
@@ -8695,7 +8709,13 @@ de participer aux débats.
 3 Le tribunal rejette la demande lorsque le condamné, dûment cité, fait défaut aux
 
 débats sans excuse valable.
+
+117
+
+312.0
 Art. 369
+
+Procédure pénale
 
 Procédure
 
@@ -8736,12 +8756,6 @@ Rapport avec l’appel
 contre un jugement rendu par défaut parallèlement à sa demande de nouveau jugement ou au lieu de celle-ci. Il doit en être informé conformément à l’art. 368, al. 1.
 2 Un appel n’est recevable que si la demande de nouveau jugement a été rejetée.
 
-117
-
-312.0
-
-Procédure pénale
-
 Chapitre 5
 Section 1
 
@@ -8752,13 +8766,24 @@ Art. 372
 
 Conditions et compétence
 
-1 Si un cautionnement préventif prévu à l’art. 66 CP115 ne peut être ordonné dans le
+1 Si un cautionnement préventif prévu à l’art. 66 CP117 ne peut être ordonné dans le
 
 cadre de la procédure pénale engagée contre le prévenu, une procédure indépendante
 est engagée.
 2 Si le prévenu est en détention parce qu’il risque de passer à l’acte ou de récidiver,
 
 le cautionnement préventif n’est pas ordonné.
+
+117
+
+118
+
+RS 311.0
+
+Code de procédure pénale
+
+312.0
+
 3 La demande en ouverture d’une procédure indépendante est présentée au ministère
 
 public du lieu où la menace a été proférée ou de celui où l’intention de récidive a été
@@ -8770,7 +8795,7 @@ Procédure
 1 Le ministère public interroge les personnes concernées, puis transmet le dossier au
 
 tribunal des mesures de contrainte. Celui-ci ordonne les mesures prévues à l’art. 66
-CP116. La personne concernée peut recourir devant l’autorité de recours contre la
+CP118. La personne concernée peut recourir devant l’autorité de recours contre la
 décision ordonnant la mise en détention.
 2 La personne menacée dispose des mêmes droits que la partie plaignante. Elle peut
 
@@ -8796,24 +8821,9 @@ Conditions et procédure
 
 1 Si le prévenu est irresponsable et que la punissabilité au sens de l’art. 19, al. 4, ou
 
-263 CP117 n’entre pas en ligne de compte, le ministère public demande par écrit au
+263 CP119 n’entre pas en ligne de compte, le ministère public demande par écrit au
 tribunal de première instance de prononcer une mesure au sens des art. 59 à 61, 63,
-
-115
-116
-117
-
-118
-
-RS 311.0
-RS 311.0
-RS 311.0
-
-Code de procédure pénale
-
-312.0
-
-64, 67, 67b ou 67e CP, sans prononcer le classement de la procédure pour irresponsabilité du prévenu.118
+64, 67, 67b ou 67e CP, sans prononcer le classement de la procédure pour irresponsabilité du prévenu.120
 2 Pour tenir compte de l’état de santé du prévenu ou pour protéger sa personnalité, le
 
 tribunal de première instance peut:
@@ -8833,7 +8843,22 @@ s’exprimer sur la réquisition du ministère public et sur ses prétentions ci
 4 Pour le surplus, les dispositions régissant la procédure de première instance sont
 
 applicables.
+118
+119
+120
+
+RS 311.0
+RS 311.0
+Nouvelle teneur selon le ch. 1 de l’annexe à la LF du 13 déc. 2013 sur l’interdiction
+d’exercer une activité, l’interdiction de contact et de l’interdiction géographique, en
+vigueur depuis le 1er janv. 2015 (RO 2014 2055; FF 2012 8451).
+
+119
+
+312.0
 Art. 375
+
+Procédure pénale
 
 Prononcé
 
@@ -8869,18 +8894,6 @@ une procédure indépendante sont séquestrés.
 2 Si les conditions de la confiscation sont remplies, le ministère public rend une
 
 ordonnance de confiscation; il donne à la personne concernée l’occasion de s’exprimer.
-118
-
-Nouvelle teneur selon le ch. 1 de l’annexe à la LF du 13 déc. 2013 sur l’interdiction
-d’exercer une activité, l’interdiction de contact et de l’interdiction géographique, en
-vigueur depuis le 1er janv. 2015 (RO 2014 2055; FF 2012 8451).
-
-119
-
-312.0
-
-Procédure pénale
-
 3 Si les conditions ne sont pas réunies, il prononce le classement de la procédure et
 restitue les objets ou les valeurs patrimoniales à l’ayant droit.
 4 La procédure d’opposition est régie par les dispositions sur l’ordonnance pénale.
@@ -8894,6 +8907,10 @@ Le ministère public ou le tribunal statue également sur les demandes du lésé
 sur l’allocation en sa faveur des objets et des valeurs patrimoniales confisqués.
 L’art. 267, al. 3 à 6, est applicable par analogie.
 
+120
+
+Code de procédure pénale
+
 Titre 9
 Chapitre 1
 
@@ -8903,6 +8920,8 @@ Dispositions générales
 Art. 379
 
 Dispositions applicables
+
+312.0
 
 Sauf disposition spéciale, les dispositions générales du présent code s’appliquent par
 analogie à la procédure de recours.
@@ -8938,13 +8957,7 @@ b.
 
 lorsqu’il a délégué l’instruction et le jugement d’une affaire pénale aux autorités cantonales.
 
-120
-
-Code de procédure pénale
-
 Art. 382
-
-312.0
 
 Qualité pour recourir des autres parties
 
@@ -8956,9 +8969,20 @@ tion d’une décision a qualité pour recourir contre celle-ci.
 la mesure prononcée.
 3 Si le prévenu, le condamné ou la partie plaignante décèdent, leurs proches au sens
 
-de l’art. 110, al. 1, CP119 peuvent, dans l’ordre de succession, interjeter recours ou
+de l’art. 110, al. 1, CP121 peuvent, dans l’ordre de succession, interjeter recours ou
 poursuivre la procédure à condition que leurs intérêts juridiquement protégés aient
 été lésés.
+
+121
+
+RS 311.0
+
+121
+
+312.0
+
+Procédure pénale
+
 Art. 383
 
 Fourniture de sûretés
@@ -9012,16 +9036,6 @@ supplémentaire, le mémoire ne satisfait toujours pas à ces exigences, l’aut
 recours n’entre pas en matière.
 3 La désignation inexacte d’une voie de recours est sans effet sur sa validité.
 
-119
-
-RS 311.0
-
-121
-
-312.0
-
-Procédure pénale
-
 Art. 386
 
 Renonciation et retrait
@@ -9045,7 +9059,14 @@ dossier.
 3 La renonciation et le retrait sont définitifs, sauf si la partie a été induite à faire sa
 
 déclaration par une tromperie, une infraction ou une information inexacte des autorités.
+
+122
+
+Code de procédure pénale
+
 Art. 387
+
+312.0
 
 Effet suspensif
 
@@ -9096,14 +9117,7 @@ les pièces relatives à l’administration des preuves ne semblent pas fiables.
 3 L’autorité de recours administre, d’office ou à la demande d’une partie, les preuves
 
 complémentaires nécessaires au traitement du recours.
-
-122
-
-Code de procédure pénale
-
 Art. 390
-
-312.0
 
 Procédure écrite
 
@@ -9126,6 +9140,12 @@ Art. 391
 Décision
 
 1 Lorsqu’elle rend sa décision, l’autorité de recours n’est pas liée:
+
+123
+
+312.0
+
+Procédure pénale
 
 a.
 
@@ -9175,12 +9195,6 @@ Recevabilité et motifs de recours
 
 1 Le recours est recevable:
 
-123
-
-312.0
-
-Procédure pénale
-
 a.
 
 contre les décisions et les actes de procédure de la police, du ministère
@@ -9215,6 +9229,13 @@ Art. 394
 Irrecevabilité du recours
 
 Le recours est irrecevable:
+
+124
+
+Code de procédure pénale
+
+312.0
+
 a.
 
 lorsque l’appel est recevable;
@@ -9261,13 +9282,6 @@ attaquée et la renvoie à l’autorité inférieure qui statue.
 
 instructions au ministère public ou à l’autorité pénale compétente en matière de
 contraventions quant à la suite de la procédure.
-
-124
-
-Code de procédure pénale
-
-312.0
-
 4 Si elle constate un déni de justice ou un retard injustifié, elle peut donner des
 instructions à l’autorité concernée en lui impartissant des délais pour s’exécuter.
 
@@ -9293,6 +9307,12 @@ a.
 
 violation du droit, y compris l’excès et l’abus du pouvoir d’appréciation, le
 déni de justice et le retard injustifié;
+
+125
+
+312.0
+
+Procédure pénale
 
 b.
 
@@ -9336,12 +9356,6 @@ c.
 
 ses réquisitions de preuves.
 
-125
-
-312.0
-
-Procédure pénale
-
 4 Quiconque attaque seulement certaines parties du jugement est tenu d’indiquer
 
 dans la déclaration d’appel, de manière définitive, sur quelles parties porte l’appel, à
@@ -9382,6 +9396,13 @@ Examen préalable
 
 première instance qui sont attaquées, la direction de la procédure de la juridiction
 d’appel invite la partie à préciser sa déclaration et lui fixe un délai à cet effet.
+
+126
+
+Code de procédure pénale
+
+312.0
+
 2 La direction de la procédure transmet sans délai une copie de la déclaration d’appel
 
 aux autres parties.
@@ -9413,10 +9434,6 @@ Effet de l’appel
 L’appel suspend la force de chose jugée du jugement attaqué dans les limites des
 points contestés.
 
-126
-
-Code de procédure pénale
-
 Section 2
 
 Procédure
@@ -9424,8 +9441,6 @@ Procédure
 Art. 403
 
 Entrée en matière
-
-312.0
 
 1 La juridiction d’appel rend par écrit sa décision sur la recevabilité de l’appel lors-
 
@@ -9457,6 +9472,13 @@ Etendue de l’examen
 1 La juridiction d’appel n’examine que les points attaqués du jugement de première
 
 instance.
+
+127
+
+312.0
+
+Procédure pénale
+
 2 Elle peut également examiner en faveur du prévenu des points du jugement qui ne
 
 sont pas attaqués, afin de prévenir des décisions illégales ou inéquitables.
@@ -9498,11 +9520,6 @@ si seuls des points de droit doivent être tranchés;
 b.
 
 si seules les conclusions civiles sont attaquées;
-127
-
-312.0
-
-Procédure pénale
 
 c.
 
@@ -9516,7 +9533,7 @@ si seuls des frais, des indemnités ou la réparation du tort moral sont attaqu�
 
 e.
 
-si seules des mesures au sens des art. 66 à 73 CP120 sont attaquées.
+si seules des mesures au sens des art. 66 à 73 CP122 sont attaquées.
 
 2 Avec l’accord des parties, la direction de la procédure peut en outre ordonner la
 
@@ -9539,6 +9556,16 @@ Art. 407
 Défaut des parties
 
 1 L’appel ou l’appel joint est réputé retiré si la partie qui l’a déclaré:
+
+122
+
+128
+
+RS 311.0
+
+Code de procédure pénale
+
+312.0
 
 a.
 
@@ -9579,16 +9606,6 @@ Annulation et renvoi
 
 impossible de remédier en procédure d’appel, la juridiction d’appel annule le jugement attaqué et renvoie la cause au tribunal de première instance pour qu’il soit
 procédé à de nouveaux débats et pour qu’un nouveau jugement soit rendu.
-120
-
-128
-
-RS 311.0
-
-Code de procédure pénale
-
-312.0
-
 2 La juridiction d’appel détermine les actes de procédure qui doivent être répétés ou
 
 complétés.
@@ -9618,6 +9635,11 @@ b.
 
 si la décision est en contradiction flagrante avec une décision pénale rendue
 postérieurement sur les mêmes faits;
+129
+
+312.0
+
+Procédure pénale
 
 c.
 
@@ -9628,7 +9650,7 @@ comme preuve; si la procédure pénale ne peut être exécutée, la preuve peut
 
 2 La révision pour violation de la Convention du 4 novembre 1950 de sauvegarde
 
-des droits de l’homme et des libertés fondamentales (CEDH)121 peut être demandée
+des droits de l’homme et des libertés fondamentales (CEDH)123 peut être demandée
 aux conditions suivantes:
 a.
 
@@ -9657,17 +9679,6 @@ Forme et délai
 
 diction d’appel. Les motifs de révision doivent être exposés et justifiés dans la
 demande.
-
-121
-
-RS 0.101
-
-129
-
-312.0
-
-Procédure pénale
-
 2 Les demandes de révision visées à l’art. 410, al. 1, let. b, et 2, doivent être dépo-
 
 sées dans les 90 jours à compter de la date à laquelle la personne concernée a eu
@@ -9690,7 +9701,18 @@ parties et l’autorité inférieure à se prononcer par écrit.
 
 apporter au dossier et arrête des mesures provisoires, pour autant que cette décision
 n’incombe pas à la direction de la procédure en vertu de l’art. 388.
+
+123
+
+130
+
+RS 0.101
+
+Code de procédure pénale
+
 Art. 413
+
+312.0
 
 Décision
 
@@ -9733,12 +9755,6 @@ Conséquences de la nouvelle décision
 1 Si la nouvelle décision condamne le prévenu à une peine plus lourde, la peine déjà
 
 subie est déduite de la nouvelle.
-130
-
-Code de procédure pénale
-
-312.0
-
 2 Si le condamné est acquitté ou que sa peine est réduite, ou si la procédure est
 
 classée, le montant des amendes ou des peines pécuniaires perçu en trop lui est
@@ -9757,6 +9773,13 @@ Champ d’application
 
 Les dispositions du présent titre s’appliquent à toutes les procédures prévues par le
 présent code.
+
+131
+
+312.0
+
+Procédure pénale
+
 Art. 417
 
 Frais résultant d’actes de procédure viciés
@@ -9799,11 +9822,6 @@ rendu la procédure notablement plus difficile;
 c.
 
 provoqué une décision annulée dans une procédure de révision.
-131
-
-312.0
-
-Procédure pénale
 
 Art. 421
 
@@ -9836,6 +9854,12 @@ Définition
 1 Les frais de procédure se composent des émoluments visant à couvrir les frais et
 
 des débours effectivement supportés.
+132
+
+Code de procédure pénale
+
+312.0
+
 2 On entend notamment par débours:
 
 a.
@@ -9865,7 +9889,7 @@ Principes
 1 Les frais de procédure sont mis à la charge de la Confédération ou du canton qui a
 
 conduit la procédure; les dispositions contraires du présent code sont réservées.
-2 et 3 … 122
+2 et 3 … 124
 
 Art. 424
 
@@ -9884,20 +9908,10 @@ Sursis et remise
 L’autorité pénale peut accorder un sursis pour le paiement des frais de procédure.
 Elle peut réduire ou remettre les frais compte tenu de la situation de la personne
 astreinte à les payer.
-122
-
-132
-
-Abrogés par le ch. II 7 de l’annexe à la LF du 19 mars 2010 sur l’organisation des autorités pénales, avec effet au 1er janv. 2011 (RO 2010 3267; FF 2008 7371).
-
-Code de procédure pénale
-
 Art. 426
 
-312.0
-
-Frais à la charge du prévenu et des parties dans le cadre
-d’une procédure indépendante en matière de mesures
+Frais à la charge du prévenu et des parties dans le cadre d’une
+procédure indépendante en matière de mesures
 
 1 Le prévenu supporte les frais de procédure s’il est condamné. Font exception les
 
@@ -9909,6 +9923,8 @@ s’il a, de manière illicite et fautive, provoqué l’ouverture de la procéd
 plus difficile la conduite de celle-ci.
 3 Le prévenu ne supporte pas les frais:
 
+124
+
 a.
 
 que la Confédération ou le canton ont occasionnés par des actes de procédure inutiles ou erronés;
@@ -9917,6 +9933,14 @@ b.
 
 qui sont imputables aux traductions rendues nécessaires du fait qu’il est
 allophone.
+
+Abrogés par le ch. II 7 de l’annexe à la LF du 19 mars 2010 sur l’organisation des autorités pénales, avec effet au 1er janv. 2011 (RO 2010 3267; FF 2008 7371).
+
+133
+
+312.0
+
+Procédure pénale
 
 4 Les frais de l’assistance judiciaire gratuite de la partie plaignante ne peuvent être
 mis à la charge du prévenu que si celui-ci bénéficie d’une bonne situation financière.
@@ -9964,13 +9988,6 @@ public, la Confédération ou le canton supportent en règle générale les frai
 
 en rapport avec un retrait de la plainte requiert l’assentiment de l’autorité qui a
 ordonné le classement. Elle ne doit pas avoir d’effets préjudiciables pour la Confédération ou le canton.
-
-133
-
-312.0
-
-Procédure pénale
-
 Art. 428
 
 Frais dans la procédure de recours
@@ -9993,6 +10010,13 @@ la modification de la décision est de peu d’importance.
 3 Si l’autorité de recours rend elle-même une nouvelle décision, elle se prononce
 
 également sur les frais fixés par l’autorité inférieure.
+
+134
+
+Code de procédure pénale
+
+312.0
+
 4 S’ils annulent une décision et renvoient la cause pour une nouvelle décision à
 
 l’autorité inférieure, la Confédération ou le canton supportent les frais de la procédure de recours et, selon l’appréciation de l’autorité de recours, les frais de la procédure devant l’autorité inférieure.
@@ -10039,13 +10063,6 @@ Réduction ou refus de l’indemnité ou de la réparation du tort moral
 1 L’autorité pénale peut réduire ou refuser l’indemnité ou la réparation du tort moral
 
 dans les cas suivants:
-
-134
-
-Code de procédure pénale
-
-312.0
-
 a.
 
 le prévenu a provoqué illicitement et fautivement l’ouverture de la procédure
@@ -10072,6 +10089,13 @@ pénale lui alloue une juste indemnité et réparation du tort moral.
 2 En cas de détention provisoire et de détention pour des motifs de sûreté, le prévenu
 
 a droit à une indemnité ou à une réparation du tort moral lorsque la détention a
+
+135
+
+312.0
+
+Procédure pénale
+
 excédé la durée autorisée et que la privation de liberté excessive ne peut être imputée sur les sanctions prononcées à raison d’autres infractions.
 3 Le prévenu n’a pas droit aux prestations mentionnées à l’al. 2 s’il:
 
@@ -10120,11 +10144,6 @@ elle obtient gain de cause;
 b.
 
 le prévenu est astreint au paiement des frais conformément à l’art. 426, al. 2.
-135
-
-312.0
-
-Procédure pénale
 
 2 La partie plaignante adresse ses prétentions à l’autorité pénale; elle doit les chiffrer
 
@@ -10143,6 +10162,10 @@ moral. L’art. 433, al. 2, est applicable par analogie.
 
 clair, le ministère public peut les régler déjà au stade de la procédure préliminaire.
 
+136
+
+Code de procédure pénale
+
 Section 3
 
 Dispositions spéciales
@@ -10150,6 +10173,8 @@ Dispositions spéciales
 Art. 435
 
 Prescription
+
+312.0
 
 Les prétentions en indemnités et en réparation du tort moral envers la Confédération
 ou le canton se prescrivent par dix ans à compter du jour où la décision est entrée en
@@ -10176,10 +10201,6 @@ révision. S’il a subi une peine ou une mesure privative de liberté, il a ég
 à une réparation du tort moral et à une indemnité dans la mesure où la privation de
 liberté ne peut être imputée sur des sanctions prononcées à raison d’autres infractions.
 
-136
-
-Code de procédure pénale
-
 Titre 11
 Chapitre 1
 
@@ -10189,8 +10210,6 @@ Entrée en force
 Art. 437
 
 Entrée en force
-
-312.0
 
 1 Les jugements et les autres décisions de clôture contre lesquels un moyen de
 
@@ -10212,6 +10231,13 @@ lorsque l’autorité de recours n’entre pas en matière sur le recours ou le 
 3 Les décisions contre lesquelles aucun moyen de recours n’est recevable selon le
 
 présent code entrent en force le jour où elles sont rendues.
+
+137
+
+312.0
+
+Procédure pénale
+
 Art. 438
 
 Constatation de l’entrée en force
@@ -10239,15 +10265,12 @@ Exécution des peines et des mesures
 
 Confédération et les cantons désignent les autorités compétentes pour
 l’exécution des peines et des mesures et règlent la procédure; les réglementations
-spéciales prévues par le présent code et par le CP123 sont réservées.
+spéciales prévues par le présent code et par le CP125 sont réservées.
 
 2 L’autorité d’exécution édicte un ordre d’exécution de peine.
 3 Les décisions entrées en force fixant des peines et des mesures privatives de liberté
 
 sont exécutées immédiatement dans les cas suivants:
-
-123
-
 a.
 
 il y a danger de fuite;
@@ -10259,13 +10282,6 @@ il y a mise en péril grave du public;
 c.
 
 le but de la mesure ne peut pas être atteint d’une autre manière.
-RS 311.0
-
-137
-
-312.0
-
-Procédure pénale
 
 4 Pour mener à bien l’ordre d’exécution de la peine, l’autorité d’exécution peut
 
@@ -10292,7 +10308,18 @@ l’ordonnance pénale.
 3 Le tribunal décide de manière définitive si le condamné doit rester en détention
 
 jusqu’au début de l’exécution de la peine ou de la mesure.
+
+125
+
+138
+
+RS 311.0
+
+Code de procédure pénale
+
 Art. 441
+
+312.0
 
 Prescription de la peine
 
@@ -10307,14 +10334,14 @@ L’autorité décide de l’effet suspensif du recours.
 indemnité et à une réparation du tort moral; l’art. 431 est applicable par analogie.
 Art. 442
 
-Exécution des décisions sur le sort des frais de procédure
-et des autres prestations financières
+Exécution des décisions sur le sort des frais de procédure et des
+autres prestations financières
 
 1 Le recouvrement des frais de procédure, des peines pécuniaires, des amendes et
 
 des autres prestations financières découlant d’une procédure pénale est régi par les
 dispositions de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la
-faillite124.
+faillite126.
 2 Les créances portant sur les frais de procédure se prescrivent par dix ans à compter
 
 du jour où la décision sur les frais est entrée en force. L’intérêt moratoire se monte
@@ -10325,24 +10352,13 @@ des prestations financières.
 4 Les autorités pénales peuvent compenser les créances portant sur des frais de
 
 procédure avec les indemnités accordées à la partie débitrice dans la même procédure pénale et avec des valeurs séquestrées.
-
-124
-
-138
-
-RS 281.1
-
-Code de procédure pénale
-
 Art. 443
-
-312.0
 
 Exécution des décisions portant sur des prétentions civiles
 
 Dans la mesure où le jugement porte sur des conclusions civiles, il est exécuté
 conformément au droit de procédure civile applicable au lieu de l’exécution et à la
-loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite125.
+loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite127.
 Art. 444
 
 Publications officielles
@@ -10350,8 +10366,20 @@ Publications officielles
 La Confédération et les cantons désignent les autorités chargées des publications
 officielles.
 
+126
+127
+
+RS 281.1
+RS 281.1
+
+139
+
+312.0
+
 Titre 12
 Chapitre 1
+
+Procédure pénale
 
 Dispositions finales
 Dispositions d’exécution
@@ -10394,17 +10422,6 @@ Droit applicable
 
 poursuivent selon le nouveau droit, à moins que les dispositions qui suivent en
 disposent autrement.
-
-125
-
-RS 281.1
-
-139
-
-312.0
-
-Procédure pénale
-
 2 Les actes de procédure ordonnés ou accomplis avant l’entrée en vigueur du présent
 
 code conservent leur validité.
@@ -10420,6 +10437,10 @@ dispositions qui suivent en disposent autrement.
 
 l’autorité de recours de ce canton; ceux qui opposent des autorités de cantons différents ou des autorités cantonales et des autorités fédérales sont tranchés par le Tribunal pénal fédéral.
 
+140
+
+Code de procédure pénale
+
 Section 2
 
 Débats de première instance et procédures spéciales
@@ -10427,6 +10448,8 @@ Débats de première instance et procédures spéciales
 Art. 450
 
 Débats de première instance
+
+312.0
 
 Lorsque les débats ont été ouverts avant l’entrée en vigueur du présent code, ils se
 poursuivent selon l’ancien droit devant le tribunal de première instance compétent
@@ -10455,10 +10478,6 @@ favorable.
 eût été compétent selon le présent code pour prononcer le jugement dans le cadre de
 la procédure par défaut.
 
-140
-
-Code de procédure pénale
-
 Section 3
 
 Procédure de recours
@@ -10466,8 +10485,6 @@ Procédure de recours
 Art. 453
 
 Décisions rendues avant l’entrée en vigueur du présent code
-
-312.0
 
 1 Les recours formés contre les décisions rendues avant l’entrée en vigueur du pré-
 
@@ -10489,10 +10506,15 @@ première instance après l’entrée en vigueur du présent code.
 
 instance selon l’ancien droit, après l’entrée en vigueur du présent code, par une
 autorité judiciaire supérieure à celle de première instance.
+141
+
+312.0
+
+Procédure pénale
 
 Section 4
-Opposition contre les ordonnances pénales; procédure introduite
-par la partie plaignante
+Opposition contre les ordonnances pénales; procédure introduite par la
+partie plaignante
 Art. 455
 
 Opposition contre les ordonnances pénales
@@ -10507,13 +10529,7 @@ cantonal étaient pendantes devant un tribunal de première instance avant l’e
 vigueur du présent code, elles se poursuivent jusqu’à la clôture de la procédure de
 première instance selon l’ancien droit, devant le tribunal compétent jusqu’alors.
 
-141
-
-312.0
-
-Procédure pénale
-
-Section 5126
+Section 5128
 Disposition transitoire de la modification du 28 septembre 2012
 Art. 456a
 Les auditions accomplies dans le cadre des procédures en cours après l’entrée en
@@ -10527,13 +10543,13 @@ Art. 457
 1 Le présent code est sujet au référendum.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1er janvier 2011127
+Date de l’entrée en vigueur: 1er janvier 2011129
 
-126
+128
 
 Introduite par le ch. I 2 de la LF du 28 sept. 2012 (Disp. relatives à la rédaction des
 procès-verbaux), en vigueur depuis le 1er mai 2013 (RO 2013 851; FF 2012 5281 5293).
-127 ACF du 31 mars 2010
+129 ACF du 31 mars 2010
 
 142
 
@@ -10549,17 +10565,17 @@ I
 Sont abrogées:
 1.
 
-la loi fédérale du 15 juin 1934 sur la procédure pénale fédérale128;
+la loi fédérale du 15 juin 1934 sur la procédure pénale fédérale130;
 
 2.
 
-la loi fédérale du 20 juin 2003 sur l’investigation secrète129.
+la loi fédérale du 20 juin 2003 sur l’investigation secrète131.
 
 II
 Les lois fédérales mentionnées ci-après sont modifiées comme suit:
-…130
+…132
 
-128
+130
 
 [RS 3 295; RO 1971 777 ch. III 4, 1974 1857 annexe ch. 2, 1978 688 art. 88 ch. 4, 1979
 1170, 1992 288 annexe ch. 15 2465 annexe ch. 2, 1993 1993, 1997 2465 app. ch. 7,
@@ -10567,8 +10583,8 @@ Les lois fédérales mentionnées ci-après sont modifiées comme suit:
 2 3308, 2003 2133 annexe ch. 9, 2004 1633 ch. I 4, 2005 5685 annexe ch. 19, 2006 1205
 anexe ch. 10, 2007 6087, 2008 1607 annexe ch. 1 4989 annexe 1 ch. 6 5463 annexe ch. 3,
 2009 6605 annexe ch. II 3]
-129 [RO 2004 1409, 2006 2197 annexe ch. 29 5437 art. 2 ch. 2, 2007 5437 annexe ch. II 6]
-130 Les mod. peuvent être consultées au RO 2010 1881.
+131 [RO 2004 1409, 2006 2197 annexe ch. 29 5437 art. 2 ch. 2, 2007 5437 annexe ch. II 6]
+132 Les mod. peuvent être consultées au RO 2010 1881.
 
 143
 
@@ -10582,8 +10598,8 @@ Annexe 2
 Dispositions de coordination
 1. Coordination de l’art. 305, al. 2, let. b, CPP avec la nouvelle LAVI
 Quel que soit l’ordre dans lequel le code de procédure pénale du 5 octobre 2007
-(CPP) et la loi du 23 mars 2007 sur l’aide aux victimes (nouvelle LAVI)131 entrent
-en vigueur132, à l’entrée en vigueur de la seconde de ces lois, ou à leur entrée en
+(CPP) et la loi du 23 mars 2007 sur l’aide aux victimes (nouvelle LAVI)133 entrent
+en vigueur134, à l’entrée en vigueur de la seconde de ces lois, ou à leur entrée en
 vigueur simultanée, l’art. 305, al. 2, let. b, CPP est modifié comme suit:
 …
 
@@ -10592,7 +10608,7 @@ Quel que soit l’ordre dans lequel le CPP et la nouvelle LAVI entrent en vigueu
 l’entrée en vigueur de la seconde de ces lois, ou à leur entrée en vigueur simultanée,
 le ch. 9 de l’annexe 1 du CPP devient caduc et la nouvelle LAVI est modifiée conformément au ch. 10 de l’annexe 1 du CPP.
 
-3. Coordination de la procédure pénale militaire du 23 mars 1979133
+3. Coordination de la procédure pénale militaire du 23 mars 1979135
 (annexe 1, ch. 12, CPP) avec la nouvelle LAVI
 Quel que soit l’ordre dans lequel le CPP et la nouvelle LAVI entrent en vigueur, à
 l’entrée en vigueur de la seconde de ces lois, ou à leur entrée en vigueur simultanée,
@@ -10600,9 +10616,9 @@ les art. 84a, 104, al. 3, et 118, al. 2 du ch. 12 de l’annexe 1 du CPP ont la 
 suivante:
 …
 
-131
-132
 133
+134
+135
 
 144
 
@@ -10642,7 +10658,8 @@ Dénomination et organisation des autorités pénales ....................Art. 1
 Section 2 Autorités de poursuite pénale
 Police ............................................................................................Art. 15
 Ministère public ............................................................................Art. 16
-Autorités pénales compétentes en matière de contraventions ..............................................................................................Art. 17
+Autorités pénales compétentes en matière de
+contraventions...............................................................................Art. 17
 
 Section 3 Tribunaux
 Tribunal des mesures de contrainte ..............................................Art. 18
@@ -10729,7 +10746,8 @@ Motifs de récusation ..........................................................
 Déclaration obligatoire .................................................................Art. 57
 Récusation demandée par une partie ............................................Art. 58
 Décision ........................................................................................Art. 59
-Conséquences de la violation des dispositions sur la récusation.............................................................................................Art. 60
+Conséquences de la violation des dispositions sur la
+récusation ......................................................................................Art. 60
 
 Chapitre 7 Direction de la procédure
 Autorité investie de la direction de la procédure ..........................Art. 61
@@ -10856,7 +10874,8 @@ Section 4 Action civile
 Dispositions générales ............................................................... Art. 122
 Calcul et motivation ................................................................... Art. 123
 Compétence et procédure .......................................................... Art. 124
-Sûretés pour les dépenses occasionnées par les conclusions civiles ................................................................................ Art. 125
+Sûretés pour les dépenses occasionnées par les
+conclusions civiles ..................................................................... Art. 125
 Décision ..................................................................................... Art. 126
 
 Chapitre 4 Conseil juridique
@@ -11042,7 +11061,8 @@ Arrestation par la police.......................................................
 Arrestation par des particuliers .................................................. Art. 218
 Procédure appliquée par la police .............................................. Art. 219
 
-Section 4 Détention provisoire et détention pour des motifs de sûreté; dispositions générales
+Section 4 Détention provisoire et détention pour des
+motifs de sûreté; dispositions générales
 Définitions ................................................................................. Art. 220
 Conditions .................................................................................. Art. 221
 Voies de droit ............................................................................. Art. 222
@@ -11137,7 +11157,8 @@ Principe .......................................................................
 Restrictions ................................................................................ Art. 264
 Obligation de dépôt.................................................................... Art. 265
 Exécution ................................................................................... Art. 266
-Décision concernant les objets et valeurs patrimoniales séquestrés ...................................................................................... Art. 267
+Décision concernant les objets et valeurs patrimoniales
+séquestrés ................................................................................... Art. 267
 Séquestre en couverture des frais .............................................. Art. 268
 
 Chapitre 8 Mesures de surveillance secrètes
@@ -11207,7 +11228,7 @@ Droit de dénoncer .............................................................
 Obligation de dénoncer...............................................................Art. 302
 Poursuites sur plainte et poursuites soumises à autorisation ......Art. 303
 Forme de la plainte pénale ..........................................................Art. 304
-Information sur l’aide aux victimes et annonce des cas .............Art. 305
+Information de la victime et annonce des cas .............................Art. 305
 157
 
 312.0
@@ -11306,7 +11327,8 @@ Prononcé et notification du jugement .........................................A
 Procédure pénale
 
 Titre 8 Procédures spéciales
-Chapitre 1 Procédure de l’ordonnance pénale et procédure en matière de contraventions
+Chapitre 1 Procédure de l’ordonnance pénale et
+procédure en matière de contraventions
 Section 1 Procédure de l’ordonnance pénale
 Conditions .................................................................................. Art. 352
 Contenu et notification de l’ordonnance pénale ........................ Art. 353
@@ -11464,7 +11486,8 @@ Prescription ...................................................................
 Indemnité et réparation du tort moral dans la procédure de
 recours ........................................................................................Art. 436
 
-Titre 11 Entrée en force et exécution des décisions pénales
+Titre 11 Entrée en force et exécution des décisions
+pénales
 Chapitre 1 Entrée en force
 Entrée en force ............................................................................Art. 437
 Constatation de l’entrée en force ................................................Art. 438
@@ -11514,8 +11537,8 @@ procédure introduite par la partie plaignante
 Opposition contre les ordonnances pénales ............................... Art. 455
 Procédures introduites par la partie plaignante .......................... Art. 456
 
-Section 5 Disposition transitoire de la modification du
-28 septembre 2012
+Section 5 Disposition transitoire de la modification du 28
+septembre 2012
 ................................................................................................. Art. 456a
 
 Chapitre 4 Référendum et entrée en vigueur
