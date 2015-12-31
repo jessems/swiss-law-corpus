@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "812.113"
 title: "Verordnung über die spitalexterne Kranken- und Gesundheitspflege"
 lang: "de"
-version: "2008-01-01"
-source: "https://ar.clex.ch/api/de/texts_of_law/812.113/versions/409/show_as_json"
+version: "2016-01-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/812.113/versions/1046/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1910"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die spitalexterne Kranken- und Gesundheitspflege
 
 (Spitex-Verordnung)
 
-vom 11.12.2007 (Stand 01.01.2008)
+vom 11.12.2007 (Stand 01.01.2016)
 
 Der Regierungsrat von Appenzell Ausserrhoden,
 
@@ -87,7 +87,7 @@ verordnet:
 
 ###### Art. 7 Spitex-Organisationen
 
-<sup>1</sup> Spitex-Organisationen im Sinn dieser Verordnung sind Institutionen, die von der Gemeinde anerkannt sind. Sie verfügen über eine Bewilligung des Departements Gesundheit.
+<sup>1</sup> Spitex-Organisationen im Sinn dieser Verordnung sind Institutionen, die von der Gemeinde anerkannt sind. Sie verfügen über eine Bewilligung des Departements Gesundheit und Soziales. \*
 
 # (3.) III. Finanzierung
 
@@ -121,9 +121,9 @@ verordnet:
 
 <sup>5</sup> Der leistungsbezogene Kantonsbeitrag für Leistungen der Stützpunkt-Leitungen der Spitex-Organisationen beträgt einen Drittel der ausgewiesenen Kosten der Stützpunkt-Leitung gemäss Kostenrechnung der jeweiligen Spitex-Organisation.
 
-<sup>6</sup> Die Kantonsbeiträge nach Abs. 3 <sup>bis</sup> 5 werden nur ausgerichtet, wenn die Kosten ausgewiesen sind.
+<sup>6</sup> Die Kantonsbeiträge nach Abs. 3 bis 5 werden nur ausgerichtet, wenn die Kosten ausgewiesen sind.
 
-<sup>7</sup> Die gesamten Kantonsbeiträge aus Abs. 3 <sup>bis</sup> 5 entsprechen im Total maximal einem Drittel des effektiven Aufwandüberschusses der ordentlichen Rechnung der jeweiligen Spitex-Organisation. Zur Ermittlung des Aufwandüberschusses werden die Kantons- und Gemeindebeiträge des Vorjahres miteinbezogen.
+<sup>7</sup> Die gesamten Kantonsbeiträge aus Abs. 3 bis 5 entsprechen im Total maximal einem Drittel des effektiven Aufwandüberschusses der ordentlichen Rechnung der jeweiligen Spitex-Organisation. Zur Ermittlung des Aufwandüberschusses werden die Kantons- und Gemeindebeiträge des Vorjahres miteinbezogen.
 
 <sup>8</sup> Die nicht durch die Patientinnen und Patienten, durch Eigenleistungen der Spitex-Organisationen gemäss Art. 9 Abs. 1 lit. b und durch Kantonsbeiträge gedeckten Kosten werden durch die Gemeinden übernommen.
 
@@ -138,13 +138,13 @@ verordnet:
 - a) die Dienste allen Einwohnerinnen und Einwohnern zur Verfügung stehen;
 - b) keine Erträge aus Stiftungen und Fonds mehr erhältlich sind;
 - c) die Koordination mit Angeboten anderer Spitex-Organisationen sichergestellt ist;
-- d) die Rechnung ordnungsgemäss geführt, die Richtlinien des Departements Gesundheit eingehalten und die Beiträge ordnungsgemäss geltend gemacht werden.
+- d) \* die Rechnung ordnungsgemäss geführt, die Richtlinien des Departements Gesundheit und Soziales eingehalten und die Beiträge ordnungsgemäss geltend gemacht werden.
 
 <sup>3</sup> Spitex-Organisationen, deren Eigenkapital zwei Jahresausgaben übersteigt, wird der errechnete Kantonsbeitrag um die die zwei Jahresausgaben übersteigende Summe gekürzt.
 
 ###### Art. 11 Verfahren
 
-<sup>1</sup> Die Beitragsgesuche sind mit dem Jahresbericht, der Jahresrechnung, dem Revisorenbericht, der Kostenrechnung gemäss Richtlinie des Departements Gesundheit und dem Voranschlag für das kommende Jahr bis Ende März beim Spitex Kantonalverband einzureichen.
+<sup>1</sup> Die Beitragsgesuche sind mit dem Jahresbericht, der Jahresrechnung, dem Revisorenbericht, der Kostenrechnung gemäss Richtlinie des Departements Gesundheit und Soziales und dem Voranschlag für das kommende Jahr bis Ende März beim Spitex Kantonalverband einzureichen. \*
 
 <sup>2</sup> Der Spitex Kantonalverband prüft die Gesuche und leitet sie bis Ende Mai an die Gemeinden sowie an das Amt für Soziale Einrichtungen weiter.
 
@@ -163,7 +163,7 @@ verordnet:
 
 ###### Art. 13 Verfahren
 
-<sup>1</sup> Die Beitragsgesuche sind bis jeweils 15. Oktober beim Spitex-Kantonalverband einzureichen.
+<sup>1</sup> Die Beitragsgesuche sind bis jeweils 15. Oktober beim Spitex Kantonalverband einzureichen.
 
 <sup>2</sup> Dieser prüft die Gesuche und leitet die Unterlagen bis 15. November an das Amt für Soziale Einrichtungen weiter.
 
@@ -182,12 +182,18 @@ Lf. Nr. / Abl. 1064
 | Beschluss | Inkrafttreten | Element | Änderung | Lf. Nr. / Abl. |
 |---|---|---|---|---|
 | 11.12.2007 | 01.01.2008 | Erlass | Erstfassung | 1064 |
+| 11.05.2015 | 01.01.2016 | Art. 7 Abs. 1 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 10 Abs. 2, d) | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 11 Abs. 1 | geändert | 1287 / 2015, S. 588 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Lf. Nr. / Abl. |
 |---|---|---|---|---|
 | Erlass | 11.12.2007 | 01.01.2008 | Erstfassung | 1064 |
+| Art. 7 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 10 Abs. 2, d) | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 11 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
 
 [^1]: KV (bGS 111.1)
 [^2]: bGS 811.1
