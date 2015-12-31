@@ -4,8 +4,8 @@ sr: "941.213"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/243"
 title: "Verordnung des EJPD vom 16. April 2004 über nichtselbsttätige Waagen (NSWV)"
 lang: "de"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/243/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-243-20130101-de-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/243/20160101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-243-20160101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung des EJPD
 
 941.213
 
-vom 16. April 2004 (Stand am 1. Januar 2013)
+vom 16. April 2004 (Stand am 1. Januar 2016)
 
 Das Eidgenössische Justiz- und Polizeidepartement (EJPD),
 gestützt auf die Artikel 5 Absatz 2, 8 Absatz 2, 11 Absatz 2, 24 Absatz 3 und 33 der
@@ -35,8 +35,7 @@ Nichtselbsttätige Waagen unterstehen dieser Verordnung, wenn sie verwendet werd
 a.
 
 Bestimmung der Masse im Handel und Geschäftsverkehr sowie im Hinblick
-auf die Erstellung von Gutachten für gerichtliche Zwecke und die Anwendung von Rechtsvorschriften, namentlich zur Berechnung einer Gebühr,
-eines Zolles, einer Abgabe, einer Zulage, einer Strafe, eines Entgelts, einer
+auf die Erstellung von Gutachten für gerichtliche Zwecke und die Anwendung von Rechtsvorschriften, namentlich zur Berechnung einer Gebühr, eines Zolles, einer Abgabe, einer Zulage, einer Strafe, eines Entgelts, einer
 Entschädigung oder ähnlicher Zahlungen;
 
 b.
@@ -50,12 +49,6 @@ c.
 Bestimmung des Preises entsprechend der Masse für den Verkauf in offenen
 Verkaufsstellen und bei der Herstellung von Fertigpackungen.
 
-Art. 3
-
-Begriffe
-
-In dieser Verordnung gelten als:
-
 AS 2004 2093
 1
 SR 941.210
@@ -65,9 +58,13 @@ Fassung gemäss Ziff. I 8 der V des EJPD vom 7. Dez. 2012 (Neue gesetzliche Grun
 1
 
 941.213
+Art. 3
 
 Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
 
+Begriffe
+
+In dieser Verordnung gelten als:
 a.
 
 Waage: Messmittel, das die Masse eines Körpers durch Einwirken der
@@ -139,11 +136,10 @@ Luftdichte
 
 1,2 kg/m3.
 
-2 Die
+2 Die Messabweichung der bei der Prüfung oder Nacheichung verwendeten Ge-
 
-Messabweichung der bei der Prüfung oder Nacheichung verwendeten
-Gewichtstücke oder Prüflasten darf bei der jeweiligen Belastung höchstens ein
-Drittel der Fehlergrenze der zu prüfenden Waage betragen.
+wichtstücke oder Prüflasten darf bei der jeweiligen Belastung höchstens ein Drittel
+der Fehlergrenze der zu prüfenden Waage betragen.
 Art. 6
 
 Waagen der Genauigkeitsklasse
@@ -156,13 +152,14 @@ und Kehricht verwendet werden.
 
 2
 
-Nichtselbsttätige Waagen
+Nichtselbsttätige Waagen. V des EJPD
 
 941.213
 
-2 In anderen Fällen dürfen Waagen der Genauigkeitsklasse
-nur mit Bewilligung des Eidgenössischen Instituts für Metrologie (METAS)3 verwendet werden.
-Das METAS kann die Bewilligung namentlich im Bereich der Verkehrsüberwachung oder im Handel mit billigen Massengütern erteilen.4
+2 In
+
+anderen Fällen dürfen Waagen der Genauigkeitsklasse
+nur mit Bewilligung des Eidgenössischen Instituts für Metrologie (METAS)3 verwendet werden. Das METAS kann die Bewilligung namentlich im Bereich der Verkehrsüberwachung oder im Handel mit billigen Massengütern erteilen.4
 
 2. Abschnitt: Inverkehrbringen
 Art. 7
@@ -203,12 +200,6 @@ tung keine Feder zum Ausgleich der aufgebrachten Last benutzt, bedürfen im Fall
 der Wahl des Verfahrens nach Absatz 1 Buchstabe a nur der Konformitätserklärung
 gestützt auf die Qualitätssicherung der Produktion nach Anhang 3 Ziffer 2 oder der
 Prüfung der Produkte nach Anhang 3 Ziffer 3.
-Art. 9
-
-Konformitätsbewertungsstellen
-
-Stellen, welche die Konformitätsbewertungsverfahren nach Artikel 8 durchführen,
-müssen nachweisen, dass sie die Kriterien nach Anhang 4 erfüllen.
 
 3
 
@@ -217,15 +208,24 @@ müssen nachweisen, dass sie die Kriterien nach Anhang 4 erfüllen.
 
 Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
 Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
-Fassung gemäss Ziff. I der V des EJPD vom 2. Okt 2006 (AS 2006 4189).
-Fassung gemäss Ziff. I der V des EJPD vom 2. Okt 2006 (AS 2006 4189).
+Fassung gemäss Ziff. I der V des EJPD vom 2. Okt. 2006, in Kraft seit 30. Okt. 2006
+(AS 2006 4189).
+Fassung gemäss Ziff. I der V des EJPD vom 2. Okt. 2006, in Kraft seit 30. Okt. 2006
+(AS 2006 4189).
 
 3
 
 941.213
-Art. 10
+Art. 96
 
 Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
+
+Konformitätsbewertungsstellen
+
+Konformitätsbewertungsstellen müssen nachweisen, dass sie die Voraussetzungen
+nach Artikel 25 der Akkreditierungs- und Bezeichnungsverordnung vom 17. Juni
+19967 (AkkBV) erfüllen.
+Art. 10
 
 Konformitätserklärung
 
@@ -239,7 +239,7 @@ durchgeführt worden sind.
 Englisch abgefasst sein.
 3 Sie muss mindestens folgende Angaben enthalten:
 
-a.6 Name und Adresse der Herstellerin oder ihrer in der Schweiz niedergelassenen Vertreterin, welche die Konformitätserklärung ausstellt, und Name und
+a.8 Name und Adresse der Herstellerin oder ihrer in der Schweiz niedergelassenen Vertreterin, welche die Konformitätserklärung ausstellt, und Name und
 Funktion der Person, welche die Konformitätserklärung unterzeichnet;
 b.
 
@@ -279,11 +279,23 @@ Herstellung des letzten Exemplars zu laufen.
 
 Englisch abgefasst sein. Sie können in einer anderen Sprache abgefasst sein, sofern
 die zu ihrer Beurteilung erforderlichen Auskünfte in einer schweizerischen Amtssprache oder in Englisch erteilt werden.
-3 Sie müssen mindestens Folgendes enthalten:
-
 6
+7
+8
 
 4
+
+Fassung gemäss Ziff. I der V des EJPD vom 25. Nov. 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 5849).
+SR 946.512
+Fassung gemäss Ziff. I der V des EJPD vom 2. Okt. 2006, in Kraft seit 30. Okt. 2006
+(AS 2006 4189).
+
+Nichtselbsttätige Waagen. V des EJPD
+
+941.213
+
+3 Sie müssen mindestens Folgendes enthalten:
 
 a.
 
@@ -298,13 +310,7 @@ c.
 
 die für das jeweilige Konformitätsbewertungsverfahren notwendige Dokumentation.
 
-Fassung gemäss Ziff. I der V des EJPD vom 2. Okt 2006 (AS 2006 4189).
-
-Nichtselbsttätige Waagen
-
 Art. 12
-
-941.213
 
 Melde- und Informationspflicht
 
@@ -335,7 +341,7 @@ Kennzeichnung von zusätzlichen Einrichtungen
 Sind an einer nichtselbsttätigen Waage zusätzliche Einrichtungen angebracht oder ist
 die Waage an Einrichtungen angeschlossen, die keinem Konformitätsbewertungsverfahren nach Artikel 8 unterzogen wurden, so muss jede dieser Einrichtungen mit dem Symbol nach Anhang 5 Ziffer 2 versehen sein.
 
-3. Abschnitt:7 Pflichten der Verwenderin
+3. Abschnitt:9 Pflichten der Verwenderin
 Art. 15
 
 Waagen für die Verwendung nach Art. 2 Bst. a und c
@@ -343,6 +349,18 @@ Waagen für die Verwendung nach Art. 2 Bst. a und c
 1 Die Verwenderin ist dafür verantwortlich, dass die von ihr verwendete Waage den
 
 rechtlichen Anforderungen entspricht.
+
+9
+
+Fassung gemäss Ziff. I der V des EJPD vom 2. Okt. 2006, in Kraft seit 30. Okt. 2006
+(AS 2006 4189).
+
+5
+
+941.213
+
+Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
+
 2 Sie muss der zuständigen kantonalen Vollzugsbehörde jede Inbetriebnahme einer
 
 Waage melden und ihr jederzeit Auskunft über die von ihr verwendeten Waagen
@@ -359,17 +377,6 @@ rechtlichen Anforderungen entspricht.
 2 Sie muss der zuständigen Vollzugsbehörde jederzeit Auskunft über die von ihr
 
 verwendeten Waagen geben können.
-
-7
-
-Fassung gemäss Ziff. I der V des EJPD vom 2. Okt 2006 (AS 2006 4189).
-
-5
-
-941.213
-
-Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
-
 3 Sie muss dafür sorgen, dass die von ihr verwendeten Waagen vorschriftsgemäss in
 
 Stand gehalten werden.
@@ -377,18 +384,18 @@ Stand gehalten werden.
 4. Abschnitt: Kontrollen der Waagen nach dem Inverkehrbringen
 Art. 17
 
-Marktüberwachung8
+Marktüberwachung10
 
-1 Nichtselbsttätige Waagen unterstehen der Marktüberwachung.9
+1 Nichtselbsttätige Waagen unterstehen der Marktüberwachung.11
 2 Im Rahmen der Marktüberwachung kontrollieren die zuständigen Vollzugsorgane,
 
-ob die in Verkehr gebrachten oder in Betrieb genommenen Waagen den Vorschriften dieser Verordnung entsprechen.10
+ob die in Verkehr gebrachten oder in Betrieb genommenen Waagen den Vorschriften dieser Verordnung entsprechen.12
 3 Die Kontrollen erfolgen in Form von Stichproben oder auf Grund begründeter
 
 Hinweise, dass eine Waage den Vorschriften nicht entspricht.
 4 Die Kontrollen können bei der Verwenderin, Herstellerin oder Importeurin statt-
 
-finden.11
+finden.13
 Art. 18
 
 Nacheichung, Gültigkeit der Eichung
@@ -396,16 +403,29 @@ Nacheichung, Gültigkeit der Eichung
 1 Nichtselbsttätige Waagen, welche für die Zwecke von Artikel 2 Buchstaben a und
 
 c verwendet werden, müssen nach Anhang 7 Ziffer 1 der Messmittelverordnung
-vom 15. Februar 2006 periodisch nachgeeicht werden.12
-2 Die Nacheichung der nichtselbsttätigen Waagen hat zu erfolgen:
+vom 15. Februar 2006 periodisch nachgeeicht werden.14
 
-8
-9
 10
 11
 12
+13
+14
 
 6
+
+Fassung gemäss Ziff. I 8 der V des EJPD vom 7. Dez. 2012 (Neue gesetzliche Grundlagen im Messwesen), in Kraft seit 1. Jan. 2013 (AS 2012 7183).
+Fassung gemäss Ziff. I 8 der V des EJPD vom 7. Dez. 2012 (Neue gesetzliche Grundlagen im Messwesen), in Kraft seit 1. Jan. 2013 (AS 2012 7183).
+Fassung gemäss Ziff. I 8 der V des EJPD vom 7. Dez. 2012 (Neue gesetzliche Grundlagen im Messwesen), in Kraft seit 1. Jan. 2013 (AS 2012 7183).
+Fassung gemäss Ziff. I der V des EJPD vom 2. Okt. 2006, in Kraft seit 30. Okt. 2006
+(AS 2006 4189).
+Fassung gemäss Ziff. I der V des EJPD vom 2. Okt. 2006, in Kraft seit 30. Okt. 2006
+(AS 2006 4189).
+
+Nichtselbsttätige Waagen. V des EJPD
+
+941.213
+
+2 Die Nacheichung der nichtselbsttätigen Waagen hat zu erfolgen:
 
 a.
 
@@ -427,21 +447,8 @@ Märkten verwendet werden,
 c.
 
 alle drei Jahre für:
-Fassung gemäss Ziff. I 8 der V des EJPD vom 7. Dez. 2012 (Neue gesetzliche Grundlagen im Messwesen), in Kraft seit 1. Jan. 2013 (AS 2012 7183).
-Fassung gemäss Ziff. I 8 der V des EJPD vom 7. Dez. 2012 (Neue gesetzliche Grundlagen im Messwesen), in Kraft seit 1. Jan. 2013 (AS 2012 7183).
-Fassung gemäss Ziff. I 8 der V des EJPD vom 7. Dez. 2012 (Neue gesetzliche Grundlagen im Messwesen), in Kraft seit 1. Jan. 2013 (AS 2012 7183).
-Fassung gemäss Ziff. I der V des EJPD vom 2. Okt 2006 (AS 2006 4189).
-Fassung gemäss Ziff. I der V des EJPD vom 2. Okt 2006 (AS 2006 4189).
-
-Nichtselbsttätige Waagen
-
-1.
-2.
-
-941.213
-
-Laufgewichtswaagen über 5 t,
-selbsteinspielende und halbselbsteinspielende Waagen, die in landwirtschaftlichen Betrieben verwendet werden;
+1. Laufgewichtswaagen über 5 t,
+2. selbsteinspielende und halbselbsteinspielende Waagen, die in landwirtschaftlichen Betrieben verwendet werden;
 
 d.
 
@@ -484,9 +491,16 @@ Waage den Vorschriften nicht entspricht, so informiert das METAS die für das
 Inverkehrbringen verantwortliche Person über das Ergebnis und gibt ihr Gelegenheit
 zur Stellungnahme. Hierauf ordnet das METAS geeignete Massnahmen an und
 räumt für deren Befolgung eine angemessene Frist ein. Es kann insbesondere das
+
+7
+
+941.213
+
+Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
+
 weitere Inverkehrbringen verbieten, den Rückruf, die Beschlagnahme oder die
-Einziehung verfügen sowie die von ihm getroffenen Massnahmen veröffentlichen.13
-2 Das METAS informiert:14
+Einziehung verfügen sowie die von ihm getroffenen Massnahmen veröffentlichen.15
+2 Das METAS informiert:16
 
 a.
 
@@ -503,32 +517,20 @@ anlässlich der Nachschau eine Waage oder deren Verwendung den
 Vorschriften nicht, so veranlasst das zuständige Vollzugsorgan zweckdienliche
 Massnahmen, um den rechtmässigen Zustand wieder herzustellen.
 
-13
-14
-
-Fassung gemäss Ziff. I 8 der V des EJPD vom 7. Dez. 2012 (Neue gesetzliche Grundlagen im Messwesen), in Kraft seit 1. Jan. 2013 (AS 2012 7183).
-Fassung gemäss Ziff. I 8 der V des EJPD vom 7. Dez. 2012 (Neue gesetzliche Grundlagen im Messwesen), in Kraft seit 1. Jan. 2013 (AS 2012 7183).
-
-7
-
-941.213
-
-Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
-
 4 Stellt sich im Rahmen der Marktüberwachung oder der Nachschau heraus, dass
 
 eine Waage nicht den Vorschriften entspricht, so werden die Verstösse gemäss den
-Strafbestimmungen der Artikel 20–24 des Messgesetzes vom 17. Juni 201115, der
-Artikel 23–30 des Bundesgesetzes vom 6. Oktober 199516 über die technischen
-Handelshemmnisse und von Artikel 248 des Strafgesetzbuches17 sanktioniert.18
-Art. 2119
+Strafbestimmungen der Artikel 20–24 des Messgesetzes vom 17. Juni 201117, der
+Artikel 23–30 des Bundesgesetzes vom 6. Oktober 199518 über die technischen
+Handelshemmnisse und von Artikel 248 des Strafgesetzbuches19 sanktioniert.20
+Art. 2121
 
 Kontrollgebühr
 
 Wird im Rahmen der Marktüberwachung oder der Nachschau ein Verstoss gegen die
 Vorschriften dieser Verordnung aufgedeckt, so erhebt die Kontrollbehörde eine
 Gebühr nach Zeitaufwand nach der Eichgebührenverordnung vom 23. November
-200520.
+200522.
 
 5. Abschnitt: Schlussbestimmungen
 Art. 22
@@ -537,9 +539,36 @@ Art. 22
 
 1 Nichtselbsttätige Waagen, die gemäss der Wiegegeräteverordnung vom 15. August
 
-198621 zugelassen wurden, können noch bis zum 30. April 2009 in Verkehr gebracht
+198623 zugelassen wurden, können noch bis zum 30. April 2009 in Verkehr gebracht
+
+15
+16
+17
+18
+19
+20
+21
+22
+23
+
+8
+
+Fassung gemäss Ziff. I 8 der V des EJPD vom 7. Dez. 2012 (Neue gesetzliche Grundlagen im Messwesen), in Kraft seit 1. Jan. 2013 (AS 2012 7183).
+Fassung gemäss Ziff. I 8 der V des EJPD vom 7. Dez. 2012 (Neue gesetzliche Grundlagen im Messwesen), in Kraft seit 1. Jan. 2013 (AS 2012 7183).
+SR 941.20
+SR 946.51
+SR 311.0
+Fassung gemäss Ziff. I 8 der V des EJPD vom 7. Dez. 2012 (Neue gesetzliche Grundlagen im Messwesen), in Kraft seit 1. Jan. 2013 (AS 2012 7183).
+Fassung gemäss Ziff. I 8 der V des EJPD vom 7. Dez. 2012 (Neue gesetzliche Grundlagen im Messwesen), in Kraft seit 1. Jan. 2013 (AS 2012 7183).
+SR 941.298.1
+[AS 1986 2013, 2002 2136, 2004 2119. AS 2006 1545 Art. 11]
+
+Nichtselbsttätige Waagen. V des EJPD
+
+941.213
+
 und der Ersteichung nach Anhang 5 Ziffer 2 der Messmittelverordnung vom
-15. Februar 2006 unterzogen werden.22
+15. Februar 2006 unterzogen werden.24
 2 Nichtselbsttätige Waagen, die nach Absatz 1 erstgeeicht wurden und nichtselbsttä-
 
 tige Waagen, die vor dem Inkrafttreten dieser Verordnung geeicht wurden, dürfen
@@ -550,35 +579,22 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Mai 2004 in Kraft.
 
-15
-16
-17
-18
-19
-20
-21
-22
+24
 
-8
+Fassung gemäss Ziff. I der V des EJPD vom 2. Okt. 2006, in Kraft seit 30. Okt. 2006
+(AS 2006 4189).
 
-SR 941.20
-SR 946.51
-SR 311.0
-Fassung gemäss Ziff. I 8 der V des EJPD vom 7. Dez. 2012 (Neue gesetzliche Grundlagen im Messwesen), in Kraft seit 1. Jan. 2013 (AS 2012 7183).
-Fassung gemäss Ziff. I 8 der V des EJPD vom 7. Dez. 2012 (Neue gesetzliche Grundlagen im Messwesen), in Kraft seit 1. Jan. 2013 (AS 2012 7183).
-SR 941.298.1
-[AS 1986 2013, 2002 2136, 2004 2119. AS 2006 1545 Art. 11]
-Fassung gemäss Ziff. I der V des EJPD vom 2. Okt 2006 (AS 2006 4189).
+9
 
 941.213
 
-Nichtselbsttätige Waagen
+Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
 
-Anhang 123
+Anhang 125
 (Art. 6 und 7 Abs. 1)
 
 Grundlegende Anforderungen an nichtselbsttätige Waagen
-Die Terminologie ist die der Internationalen Organisation für gesetzliches Messwesen (OIML24).
+Die Terminologie ist die der Internationalen Organisation für gesetzliches Messwesen (OIML26).
 
 Vorbemerkung
 Für Waagen, die mehrere Anzeige- oder Druckeinrichtungen enthalten oder an
@@ -609,20 +625,21 @@ Präzisionswaagen
 Handelswaagen
 Grobwaagen
 
-23
-24
+25
+26
 
-Bereinigt gemäss Ziff. II 1 der V des EJPD vom 2. Okt 2006 (AS 2006 4189).
+10
+
+Bereinigt gemäss Ziff. II 1 der V des EJPD vom 2. Okt 2006, in Kraft seit 30. Okt. 2006
+(AS 2006 4189).
 OIML: Organisation Internationale de Métrologie Légale, Paris.
 Vocabulaire international des termes de métrologie légale (VIML), Ausgabe 2000.
 Auskunft über OIML-Dokumente erteilt das Eidgenössische Institut für Metrologie
 (METAS), Lindenweg 50, 3003 Bern-Wabern.
 
-9
-
 941.213
 
-Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
+Nichtselbsttätige Waagen. V des EJPD
 
 Die Klassen sind in Tabelle 1 definiert.
 Genauigkeitsklassen
@@ -713,11 +730,9 @@ Ausgenommen sind Waagen der Genauigkeitsklasse I mit d < 10–4 g, für die
 e = 10–3 g ist.
 
 3
-
-Einstufung
-
 3.1
 
+Einstufung
 Waagen mit einem Wägebereich
 Waagen mit einer Hilfsanzeigeeinrichtung werden in die Klasse I oder II
 eingestuft. Für diese Waagen ist die Mindestlast der Tabelle 1 zu entnehmen,
@@ -733,11 +748,11 @@ Wägebereiche in verschiedene Genauigkeitsklassen, so muss die Waage den
 strengsten Vorschriften genügen. Die Wägebereiche müssen auf der Waage
 angegeben sein.
 
-10
+11
 
 941.213
 
-Nichtselbsttätige Waagen
+Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
 
 3.3
 
@@ -853,11 +868,11 @@ Bei der Anwendung der Verfahren nach Artikel 8 darf der Anzeigefehler die
 Fehlergrenze nach Tabelle 3 nicht übersteigen. Bei digitaler Anzeige ist der
 Anzeigefehler um den Auf- bzw. Abrundungsfehler zu korrigieren.
 
-11
+12
 
 941.213
 
-Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
+Nichtselbsttätige Waagen. V des EJPD
 
 4.2
 
@@ -938,11 +953,11 @@ Batteriebetriebene Waagen müssen ein Absinken der Betriebsspannung
 unter den geforderten Mindestwert anzeigen und unter diesen Bedingungen
 entweder weiterhin korrekt funktionieren oder sich selbsttätig ausschalten.
 
-12
-
-Nichtselbsttätige Waagen
+13
 
 941.213
+
+Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
 
 7.4
 
@@ -1004,11 +1019,11 @@ Missbrauchs müssen so klein wie möglich gehalten werden. Teile, die von
 der Bedienungsperson nicht ausgebaut oder justiert werden dürfen, müssen
 entsprechend gesichert sein.
 
-13
+14
+
+Nichtselbsttätige Waagen. V des EJPD
 
 941.213
-
-Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
 
 8.6
 
@@ -1030,7 +1045,7 @@ normalen Verwendungsbedingungen leicht ablesbar sein.
 
 Die Bezeichnungen und Symbole der in Artikel 4 genannten Einheiten
 müssen den Vorschriften der Einheitenverordnung vom 23. November
-199425 genügen.
+199427 genügen.
 
 9.3
 
@@ -1063,9 +1078,7 @@ einem Neigungsanzeiger auszustatten, deren Empfindlichkeit die einwandfreie Aufs
 12
 
 Nullstellen
-Die Waagen können Nullstelleinrichtungen haben. Diese müssen eine
-genaue Nullstellung bewirken und dürfen keine falschen Messergebnisse
-verursachen.
+Die Waagen können Nullstelleinrichtungen haben. Diese müssen eine genaue Nullstellung bewirken und dürfen keine falschen Messergebnisse verursachen.
 
 13
 
@@ -1074,15 +1087,15 @@ Waagen können eine oder mehrere Taraeinrichtungen sowie eine Taraeingabeeinrich
 Die Taraeingabeeinrichtung muss die fehlerfreie Berechnung des Nettowerts
 gewährleisten.
 
-25
-
-14
+27
 
 SR 941.202
 
-Nichtselbsttätige Waagen
+15
 
 941.213
+
+Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
 
 14
 
@@ -1108,8 +1121,7 @@ sichtbar sein, dass sie der Kunde oder die Kundin sicher ablesen kann.
 
 Bei preisrechnenden Waagen sind andere Funktionen als das Wägen und
 Berechnen der Preise pro Artikel nur dann zulässig, wenn alle Angaben über
-sämtliche Vorgänge deutlich, unmissverständlich und übersichtlich auf
-einem Bon oder Etikett für den Kunden oder die Kundin ausgedruckt werden.
+sämtliche Vorgänge deutlich, unmissverständlich und übersichtlich auf einem Bon oder Etikett für den Kunden oder die Kundin ausgedruckt werden.
 
 14.5
 
@@ -1140,29 +1152,30 @@ Preisauszeichnungswaagen
 Preisauszeichnungswaagen müssen dieselben Anforderungen erfüllen wie
 preisanzeigende Waagen für offene Verkaufsstellen, soweit diese Anforderungen auf die betreffende Waage zutreffen. Der Ausdruck eines Preisetiketts muss unterhalb einer Mindestlast unmöglich sein.
 
-15
+16
+
+Nichtselbsttätige Waagen. V des EJPD
+
+941.213
+Anhang 2
+(Art. 7 Abs. 2)
+
+Harmonisierte Normen für nichtselbsttätige Waagen
+
+Europäische Norm EN 45501:199228
+Metrologische Aspekte nichtselbsttätiger Waagen
+
+28
+
+Die in diesem Anhang aufgeführten Normen können bei der Schweizerischen NormenVereinigung (SNV), 8400 Winterthur, www.snv.ch bezogen werden.
+
+17
 
 941.213
 
 Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
 
-Anhang 2
-(Art. 7 Abs. 2)
-
-Harmonisierte Normen für nichtselbsttätige Waagen
-Europäische Norm EN 45501:199226
-Metrologische Aspekte nichtselbsttätiger Waagen
-
-26
-
-16
-
-Die in diesem Anhang aufgeführten Normen können bei der Schweizerischen NormenVereinigung (SNV), 8400 Winterthur, www.snv.ch bezogen werden.
-
-Nichtselbsttätige Waagen
-
-941.213
-Anhang 327
+Anhang 329
 (Art. 8)
 
 Konformitätsbewertungsverfahren für nichtselbsttätige Waagen
@@ -1172,17 +1185,14 @@ Bauartprüfung (Modul B)
 
 1.1
 
-Die Bauartprüfung ist das Verfahren, mit dem eine Konformitätsbewertungsstelle prüft und bescheinigt, dass eine für die geplante Produktion
-repräsentative Waage (Baumuster) den Bestimmungen dieser Verordnung
-entspricht.
+Die Bauartprüfung ist das Verfahren, mit dem eine Konformitätsbewertungsstelle prüft und bescheinigt, dass eine für die geplante Produktion repräsentative Waage (Baumuster) den Bestimmungen dieser Verordnung entspricht.
 
 1.2
 
 Das Gesuch um Bauartprüfung darf von der Herstellerin oder ihrer in der
 Schweiz ansässigen Bevollmächtigten nur bei einer einzigen Konformitätsbewertungsstelle eingereicht werden.
 Das Gesuch muss enthalten:
-– Name und Adresse der Gesuchstellerin und, sofern das Gesuch von
-einer Bevollmächtigen gestellt wird, dessen Name und Adresse,
+– Name und Adresse der Gesuchstellerin und, sofern das Gesuch von einer Bevollmächtigen gestellt wird, dessen Name und Adresse,
 – eine schriftliche Erklärung, dass das Gesuch nicht bei einer anderen
 Konformitätsbewertungsstelle eingereicht wurde,
 – die technischen Bauunterlagen nach Ziffer 6.
@@ -1217,19 +1227,20 @@ wo die Herstellerin sich für die Anwendung derselben entschieden hat, tatsächl
 1.4
 
 Entspricht das Baumuster den Bestimmungen dieser Verordnung, so stellt
-die Konformitätsbewertungsstelle der Gesuchstellerin das Bauartzulassungszertifikat aus. Dieses Zertifikat enthält das Endergebnis der Prüfung, gegebenenfalls die Voraussetzungen für ihre Gültigkeit, die erforderlichen Anga-
+die Konformitätsbewertungsstelle der Gesuchstellerin das Bauartzulassungs-
 
-27
+29
 
-Bereinigt gemäss Ziff. II 1 und 2 der V des EJPD vom 2. Okt 2006 (AS 2006 4189).
+18
 
-17
+Bereinigt gemäss Ziff. II 1 und 2 der V des EJPD vom 2. Okt 2006, in Kraft seit
+30. Okt. 2006 (AS 2006 4189).
+
+Nichtselbsttätige Waagen. V des EJPD
 
 941.213
 
-Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
-
-ben zur Identifizierung der zugelassenen Waagen und erforderlichenfalls eine Beschreibung ihrer Funktionsweise. Die relevanten technischen Unterlagen wie Zeichnungen und Schemata sind dem Zertifikat beizufügen.
+zertifikat aus. Dieses Zertifikat enthält das Endergebnis der Prüfung, gegebenenfalls die Voraussetzungen für ihre Gültigkeit, die erforderlichen Angaben zur Identifizierung der zugelassenen Waagen und erforderlichenfalls eine Beschreibung ihrer Funktionsweise. Die relevanten technischen Unterlagen wie Zeichnungen und Schemata sind dem Zertifikat beizufügen.
 Das Zertifikat gilt für zehn Jahre ab dem Datum seiner Ausstellung; weitere
 Verlängerungen um jeweils zehn Jahre sind möglich.
 Bei grundlegenden Änderungen der Konstruktion einer der Waagen, wie auf
@@ -1237,8 +1248,7 @@ Grund des Einsatzes neuer Techniken, kann die Gültigkeit des Zertifikats auf
 zwei Jahre begrenzt oder um drei Jahre verlängert werden.
 1.5
 
-Die Konformitätsbewertungsstelle stellt allen Staaten, mit denen die Schweizerische Eidgenossenschaft ein Abkommen über die gegenseitige Anerkennung von Konformitätsbewertungen abgeschlossen hat (Vertragsstaaten),
-regelmässig ein Verzeichnis mit folgenden Angaben zur Verfügung:
+Die Konformitätsbewertungsstelle stellt allen Staaten, mit denen die Schweizerische Eidgenossenschaft ein Abkommen über die gegenseitige Anerkennung von Konformitätsbewertungen abgeschlossen hat (Vertragsstaaten), regelmässig ein Verzeichnis mit folgenden Angaben zur Verfügung:
 – eingegangene Gesuche um Bauartprüfung,
 – ausgestellte Bauartzulassungszertifikate,
 – abgelehnte Gesuche um Bauartzulassungszertifikat,
@@ -1269,17 +1279,16 @@ für die Produktion (Modul D)
 
 Die Konformitätserklärung gestützt auf die Qualitätssicherung für die Produktion ist das Verfahren, mit der die Herstellerin erklärt, dass die betreffenden Waagen gegebenenfalls mit dem Baumuster der Waage, wie es im Bauartzulassungszertifikat nach Ziffer 1 beschrieben ist, übereinstimmen und
 den für sie geltenden Anforderungen dieser Verordnung entsprechen.
-Die Herstellerin oder ihre Bevollmächtigte bringt an jeder Waage das Konformitätskennzeichen sowie die in Anhang 5 vorgesehenen Aufschriften an
-und stellt eine schriftliche Konformitätserklärung aus.
 
-18
-
-Nichtselbsttätige Waagen
+19
 
 941.213
 
-Das Konformitätskennzeichen ist durch die Kennnummer der für die Überwachung nach Ziffer 2.4 zuständigen Konformitätsbewertungsstelle zu
-ergänzen.
+Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
+
+Die Herstellerin oder ihre Bevollmächtigte bringt an jeder Waage das Konformitätskennzeichen sowie die in Anhang 5 vorgesehenen Aufschriften an
+und stellt eine schriftliche Konformitätserklärung aus.
+Das Konformitätskennzeichen ist durch die Kennnummer der für die Überwachung nach Ziffer 2.4 zuständigen Konformitätsbewertungsstelle zu ergänzen.
 2.2
 
 Die Herstellerin hat in angemessener Weise ein Qualitätssicherungssystem
@@ -1307,8 +1316,7 @@ Mit dem Qualitätssicherungssystem muss sichergestellt werden, dass die
 Waagen mit dem Baumuster, wie es im Bauartzulassungszertifikat beschrieben ist, übereinstimmen und den für sie geltenden Anforderungen dieser
 Verordnung entsprechen.
 Alle Elemente, Anforderungen und Bestimmungen, die die Herstellerin
-zugrunde gelegt hat, werden systematisch in Form von schriftlichen Ausführungen über Konzepte, Verfahren und Anweisungen festgehalten. Diese
-Dokumentation über das Qualitätssicherungssystem muss ein angemessenes
+zugrunde gelegt hat, werden systematisch in Form von schriftlichen Ausführungen über Konzepte, Verfahren und Anweisungen festgehalten. Diese Dokumentation über das Qualitätssicherungssystem muss ein angemessenes
 Verständnis der die Qualitätssicherung betreffenden Programme, Pläne,
 Handbücher und Aufzeichnungen gewährleisten.
 Die Dokumentation muss insbesondere eine angemessene Beschreibung
@@ -1322,24 +1330,22 @@ durchgeführt werden sowie deren Häufigkeit;
 
 2.3.3
 
-Die Konformitätsbewertungsstelle prüft und bewertet das Qualitätssicherungssystem, um festzustellen, ob es die Anforderungen nach Ziffer 2.3.2
-erfüllt. Bei Qualitätssicherungssystemen, in denen die entsprechenden harmonisierten Normen angewendet werden, geht sie davon aus, dass diese
-Anforderungen erfüllt sind.
+20
 
-19
+Die Konformitätsbewertungsstelle prüft und bewertet das Qualitätssicherungssystem, um festzustellen, ob es die Anforderungen nach Ziffer 2.3.2 erfüllt. Bei Qualitätssicherungssystemen, in denen die entsprechenden har-
+
+Nichtselbsttätige Waagen. V des EJPD
 
 941.213
 
-Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
-
+monisierten Normen angewendet werden, geht sie davon aus, dass diese Anforderungen erfüllt sind.
 Die Konformitätsbewertungsstelle teilt ihre Entscheidung der Herstellerin
 mit und informiert die übrigen Konformitätsbewertungsstellen. Die Mitteilung an die Herstellerin enthält das Endergebnis der Prüfung und im Falle
 der Ablehnung eine Begründung der Entscheidung.
 2.3.4
 
 Die Herstellerin oder ihre Bevollmächtigte informiert die Konformitätsbewertungsstelle, die das Qualitätssicherungssystem anerkannt hat, über jede
-Aktualisierung des Qualitätssicherungssystems im Zusammenhang mit
-Änderungen beispielsweise durch neue Technologien und neue Qualitätskonzepte.
+Aktualisierung des Qualitätssicherungssystems im Zusammenhang mit Änderungen beispielsweise durch neue Technologien und neue Qualitätskonzepte.
 
 2.3.5
 
@@ -1359,8 +1365,7 @@ aus dem anerkannten Qualitätssicherungssystem ordnungsgemäss nachkommt.
 Die Herstellerin muss einer Konformitätsbewertungsstelle zu Inspektionszwecken den Zutritt zu Fertigungs-, Inspektions-, Prüfungs- und Lagerräumen ermöglichen. Er muss der Konformitätsbewertungsstelle alle erforderlichen Informationen zur Verfügung stellen, insbesondere
 – die Dokumentation über das Qualitätssicherungssystem,
 – die technischen Bauunterlagen nach Ziffer 6,
-– die Aufzeichnung über die Qualitätssicherung, wie beispielsweise
-Inspektionsberichte, Test- und Kalibrierdaten, Berichte über die Qualifikation des betreffenden Personals.
+– die Aufzeichnung über die Qualitätssicherung, wie beispielsweise Inspektionsberichte, Test- und Kalibrierdaten, Berichte über die Qualifikation des betreffenden Personals.
 Die Konformitätsbewertungsstelle führt regelmässig Audits durch, um sich
 zu vergewissern, dass die Herstellerin das Qualitätssicherungssystem fortführt und anwendet; sie fertigt für die Herstellerin einen Auditbericht an.
 Ferner kann die Konformitätsbewertungsstelle auch ohne Voranmeldung
@@ -1380,21 +1385,19 @@ Prüfung der Produkte (Modul F)
 Die Prüfung der Produkte ist das Verfahren, mit dem die Herstellerin oder
 ihre in der Schweiz ansässige Bevollmächtigte gewährleistet und erklärt,
 dass die nach Ziffer 3.3 geprüften Waagen gegebenenfalls der im Bauartzulassungszertifikat beschriebenen Bauart entsprechen und die für sie geltenden Anforderungen dieser Verordnung erfüllen.
+21
+
+941.213
+
+Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
 
 3.2
 
 Die Herstellerin oder ihre in der Schweiz ansässige Bevollmächtigte trifft
-alle erforderlichen Massnahmen, damit der Fertigungsprozess gegebenen-
-
-20
-
-Nichtselbsttätige Waagen
-
-941.213
-
-falls die Übereinstimmung der Waagen mit der im Bauartzulassungszertifikat beschriebenen Bauart und mit den jeweiligen Anforderungen dieser Verordnung gewährleistet. Die Herstellerin oder ihre in der Schweiz ansässige
+alle erforderlichen Massnahmen, damit der Fertigungsprozess gegebenenfalls die Übereinstimmung der Waagen mit der im Bauartzulassungszertifikat beschriebenen Bauart und mit den jeweiligen Anforderungen dieser Verordnung gewährleistet. Die Herstellerin oder ihre in der Schweiz ansässige
 Bevollmächtigte bringt an jeder Waage das Konformitätskennzeichen an und
 stellt die schriftliche Konformitätserklärung aus.
+
 3.3
 
 Die Konformitätsbewertungsstelle nimmt die entsprechenden Prüfungen und
@@ -1433,9 +1436,7 @@ Einzelprüfung (Modul G)
 4.1
 
 Die Einzelprüfung ist das Verfahren, mit dem die Herstellerin oder ihre in
-der Schweiz ansässige Bevollmächtigte sicherstellt und erklärt, dass die
-betreffende Waage, die im Allgemeinen für eine bestimmte Anwendung
-konstruiert ist und für welche die Bescheinigung nach Ziffer 4.2 ausgestellt
+der Schweiz ansässige Bevollmächtigte sicherstellt und erklärt, dass die betreffende Waage, die im Allgemeinen für eine bestimmte Anwendung konstruiert ist und für welche die Bescheinigung nach Ziffer 4.2 ausgestellt
 wurde, die Anforderungen dieser Verordnung erfüllt. Die Herstellerin oder
 ihre Bevollmächtigte bringt die Konformitätskennzeichen an der Waage an
 und stellt eine schriftliche Konformitätserklärung aus.
@@ -1449,18 +1450,19 @@ Die Konformitätsbewertungsstelle bringt die Kennnummer an der Waage,
 deren Übereinstimmung mit den Anforderungen festgestellt worden ist, an
 oder lässt diese anbringen und stellt eine schriftliche Konformitätsbescheinigung über die durchgeführten Prüfungen aus.
 
+22
+
+Nichtselbsttätige Waagen. V des EJPD
+
+941.213
+
 4.3
 
 Die in Ziffer 6 bezeichneten technischen Bauunterlagen dienen dazu, die
 Übereinstimmung der Waage mit den Anforderungen dieser Verordnung zu
-21
-
-941.213
-
-Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
-
 prüfen und die Konstruktion, Fertigung- und Funktionsweise der Waage zu
 erklären. Die Unterlagen sind der Konformitätsbewertungsstelle zur Verfügung zu stellen.
+
 4.4
 
 Die Herstellerin oder ihre Bevollmächtigte muss auf Verlangen die Konformitätsbescheinigungen der Konformitätsbewertungsstelle vorlegen können.
@@ -1471,12 +1473,9 @@ Gemeinsame Bestimmungen
 
 5.1
 
-Die Konformitätserklärung gestützt auf die Qualitätssicherung für die Produktion, die Prüfung der Produkte und die Einzelprüfung müssen in der
-Regel am Verwendungsort der Waage durchgeführt werden. Sie können im
-Betrieb der Herstellerin oder an einem anderen Ort durchgeführt werden,
-wenn die Beförderung der Waage zum Verwendungsort nicht ihre Zerlegung
-und die Inbetriebnahme am Verwendungsort keinen erneuten Zusammenbau
-oder sonstige technische Arbeiten erfordern, durch die die Anzeigegenauigkeit der Waage beeinträchtigt werden kann, und wenn die Erdbeschleunigung am Verwendungsort berücksichtigt wird oder wenn die Anzeigegenauigkeit der Waage nicht durch Änderungen der Erdbeschleunigung beeinflusst wird.
+Die Konformitätserklärung gestützt auf die Qualitätssicherung für die Produktion, die Prüfung der Produkte und die Einzelprüfung müssen in der Regel am Verwendungsort der Waage durchgeführt werden. Sie können im Betrieb der Herstellerin oder an einem anderen Ort durchgeführt werden, wenn
+die Beförderung der Waage zum Verwendungsort nicht ihre Zerlegung und
+die Inbetriebnahme am Verwendungsort keinen erneuten Zusammenbau oder sonstige technische Arbeiten erfordern, durch die die Anzeigegenauigkeit der Waage beeinträchtigt werden kann, und wenn die Erdbeschleunigung am Verwendungsort berücksichtigt wird oder wenn die Anzeigegenauigkeit der Waage nicht durch Änderungen der Erdbeschleunigung beeinflusst wird.
 
 5.2
 
@@ -1502,17 +1501,17 @@ Die Herstellerin oder ihre Bevollmächtigte muss auf Verlangen die Konformitäts
 
 5.3.3
 
-22
-
 Die Herstellerin, die in der ersten Stufe die Konformitätserklärung gestützt
 auf die Qualitätssicherung für die Produktion gewählt hat, darf für die zweite
-Stufe entweder dasselbe Verfahren benutzen oder die Prüfung der Produkte
-wählen.
 
-Nichtselbsttätige Waagen
+23
 
 941.213
 
+Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
+
+Stufe entweder dasselbe Verfahren benutzen oder die Prüfung der Produkte
+wählen.
 5.3.4
 
 Die Konformitätszeichen sind nach Beendigung der zweiten Stufe zusammen mit der Kennnummer der Konformitätsbewertungsstelle, die bei der
@@ -1538,24 +1537,23 @@ Bauelemente, Baugruppen, Schaltkreise und andere relevante Teile;
 der Waage erforderlichen Beschreibungen und Erläuterungen;
 – eine Liste der Normen nach Artikel 7 Absatz 2, die vollständig oder
 teilweise angewendet wurden, sowie Beschreibungen der gewählten
-Lösungsansätze zur Erfüllung der grundlegenden Anforderungen,
-soweit die Normen nach Artikel 7 Absatz 2 nicht angewendet wurden;
+Lösungsansätze zur Erfüllung der grundlegenden Anforderungen, soweit die Normen nach Artikel 7 Absatz 2 nicht angewendet wurden;
 – die Ergebnisse von Konstruktionsberechnungen und Prüfungen;
 – die Prüfberichte;
 – die Bauartzulassungszertifikate und die entsprechenden Prüfergebnisse
 in Bezug auf Waagen mit Bauteilen, die denen der Bauunterlagen entsprechen.
 
-23
+24
+
+Nichtselbsttätige Waagen. V des EJPD
 
 941.213
-
-Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
-
 Anhang 4
 (Art. 9)
 
 Kriterien, die von den bezeichneten Konformitätsbewertungsstellen zur Durchführung der Aufgaben im Zusammenhang mit
 den Konformitätsbewertungsverfahren zu erfüllen sind
+
 1
 
 Die Konformitätsbewertungsstellen müssen über das erforderliche Personal,
@@ -1579,18 +1577,17 @@ Konformitätsbewertungsverfahren geheim halten (Berufsgeheimnis).
 5
 
 Für den Fall, dass die Haftpflicht der Stellen nicht durch eine staatliche
-Behörde gedeckt wird, müssen die Stellen eine Haftpflichtversicherung
-abgeschlossen haben.
+Behörde gedeckt wird, müssen die Stellen eine Haftpflichtversicherung abgeschlossen haben.
 
 Die Einhaltung der Anforderungen nach den Ziffern 1 und 2 wird durch die zuständige Bezeichnungsbehörde regelmässig überprüft.
 
-24
+25
 
 941.213
 
-Nichtselbsttätige Waagen
+Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
 
-Anhang 528
+Anhang 530
 (Art. 13, Abs. 1)
 
 Konformitätskennzeichen und zusätzliche erforderliche
@@ -1606,7 +1603,9 @@ CH
 b.
 c.
 
-28
+30
+
+26
 
 Das Symbol muss eine Mindesthöhe von 5 mm aufweisen.
 – Die Kennnummer(n) der Konformitätsbewertungsstelle(n), die die
@@ -1635,20 +1634,21 @@ Form: dT = …;
 – Tragfähigkeit, sofern sie von Max abweicht, in der Form: Lim …;
 – gegebenenfalls besondere Temperaturgrenzen in der Form:
 … °C / … °C;
-– gegebenenfalls Verhältnis zwischen Gewichtsschale und Lastträger.
 
-Bereinigt gemäss Ziff. II 1 der V des EJPD vom 2. Okt 2006 (AS 2006 4189).
+Bereinigt gemäss Ziff. II 1 der V des EJPD vom 2. Okt 2006, in Kraft seit 30. Okt. 2006
+(AS 2006 4189).
 
-25
+Nichtselbsttätige Waagen. V des EJPD
+
+–
 
 941.213
 
-Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
+gegebenenfalls Verhältnis zwischen Gewichtsschale und Lastträger.
 
 1.2
 
-An den Waagen sind geeignete Einrichtungen zum Anbringen des Konformitätskennzeichens und der Aufschriften vorzusehen. Sie müssen so
-beschaffen sein, dass sich die Kennzeichen und Aufschriften nicht entfernen
+An den Waagen sind geeignete Einrichtungen zum Anbringen des Konformitätskennzeichens und der Aufschriften vorzusehen. Sie müssen so beschaffen sein, dass sich die Kennzeichen und Aufschriften nicht entfernen
 lassen, ohne beschädigt zu werden, und dass die Kennzeichen und Aufschriften bei normaler Gebrauchslage der Waage sichtbar sind. Das Kennzeichen und die Aufschriften sind einander deutlich zugeordnet an der Waage anzubringen.
 
 1.3
@@ -1658,8 +1658,7 @@ können, es sei denn, dass es sich nicht entfernen lässt, ohne zerstört zu wer
 
 1.4
 
-Die Angaben Max, Min, e und d müssen zusätzlich in der Nähe der
-Gewichtsanzeige angebracht sein.
+Die Angaben Max, Min, e und d müssen zusätzlich in der Nähe der Gewichtsanzeige angebracht sein.
 
 1.5
 
@@ -1688,4 +1687,10 @@ Das Symbol für die Kennzeichnung von zusätzlichen Einrichtungen nach
 Artikel 14 besteht aus einem Quadrat mit einer Kantenlänge von mindestens
 25 mm, das als schwarzen Aufdruck den Grossbuchstaben M auf rotem Hintergrund trägt und diagonal durchkreuzt ist.
 
-26
+27
+
+941.213
+
+28
+
+Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe

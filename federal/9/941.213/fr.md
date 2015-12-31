@@ -4,8 +4,8 @@ sr: "941.213"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/243"
 title: "Ordonnance du DFJP du 16 avril 2004 sur les instruments de pesage à fonctionnement non automatique (OIPNA)"
 lang: "fr"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/243/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-243-20130101-fr-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/243/20160101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-243-20160101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ non automatique
 
 941.213
 
-du 16 avril 2004 (Etat le 1er janvier 2013)
+du 16 avril 2004 (Etat le 1er janvier 2016)
 
 Le Département fédéral de justice et police (DFJP),
 vu les art. 5, al. 2, 8, al. 2, 11 al. 2, 24, al. 3, et 33 de l’ordonnance du
@@ -57,11 +57,6 @@ c.
 
 la détermination du prix en fonction de la masse pour la vente directe au public et la confection de préemballages.
 
-Art. 3
-
-Définitions
-
-Dans la présente ordonnance, on entend par:
 RO 2004 2093
 1
 RS 941.210
@@ -72,9 +67,13 @@ en métrologie), en vigueur depuis le 1er janv. 2013 (RO 2012 7183).
 1
 
 941.213
+Art. 3
 
 Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
 
+Définitions
+
+Dans la présente ordonnance, on entend par:
 a.
 
 instrument de pesage: instrument de mesure servant à déterminer la masse
@@ -146,7 +145,6 @@ masse volumique de l’air
 
 être entachés d’une erreur supérieure à un tiers de l’erreur maximale4 tolérée de
 l’instrument de pesage à vérifier applicable pour la charge en question.
-
 3
 4
 
@@ -157,7 +155,7 @@ Nouvelle expression selon le ch. II 1 de l’O du DFJP du 2 oct. 2006, en vigueu
 Nouvelle expression selon le ch. II 1 de l’O du DFJP du 2 oct. 2006, en vigueur depuis le
 30 oct. 2006 (RO 2006 4189).
 
-Instruments de pesage à fonctionnement non automatique
+Instruments de pesage à fonctionnement non automatique. O du DFJP
 
 Art. 6
 
@@ -227,14 +225,15 @@ Nouvelle teneur selon le ch. I de l’O du DFJP du 2 oct. 2006, en vigueur depui
 3
 
 941.213
-Art. 9
+Art. 97
 
 Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
 
 Organismes d’évaluation de la conformité
 
-Les organismes qui exécutent les procédures d’évaluation de la conformité visées à
-l’art. 8 doivent prouver qu’ils satisfont aux critères fixés à l’annexe 4.
+Les organismes qui exécutent les procédures d’évaluation de la conformité doivent
+prouver qu’ils satisfont aux critères visés à l’art. 25 de l’ordonnance du 17 juin 1996
+sur l’accréditation et la désignation (OAccD)8.
 Art. 10
 
 Déclaration de conformité
@@ -292,9 +291,21 @@ de la date de fabrication du dernier exemplaire.
 la Suisse ou en anglais. Elle peut être formulée dans une autre langue dans la mesure
 où les renseignements nécessaires à l’évaluation sont donnés dans une des langues
 officielles de la Suisse ou en anglais.
-3 Elle doit comprendre au moins:
+
+7
+8
 
 4
+
+Nouvelle teneur selon le ch. I de l’O du DFJP du 25 nov. 2015, en vigueur depuis le
+1er janv. 2016 (RO 2015 5849).
+RS 946.512
+
+Instruments de pesage à fonctionnement non automatique. O du DFJP
+
+941.213
+
+3 Elle doit comprendre au moins:
 
 a.
 
@@ -305,11 +316,7 @@ b.
 les mesures prises pour assurer la conformité de l’instrument de pesage avec
 les exigences essentielles;
 
-Instruments de pesage à fonctionnement non automatique
-
 c.
-
-941.213
 
 les documents nécessaires à la procédure concernée d’évaluation de la conformité.
 
@@ -366,20 +373,18 @@ trument de pesage et il doit être en tout temps en mesure d’informer celle-ci
 des instruments de pesage qu’il utilise.
 3 Il est responsable de ce que la vérification ultérieure soit effectuée dans les délais.
 
+5
+
+941.213
 Art. 16
+
+Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
 
 Instruments de pesage utilisés pour les buts visés à l’art. 2, let. b
 
 1 L’utilisateur est responsable de la conformité de l’instrument de pesage utilisé avec
 
 les exigences légales.
-
-5
-
-941.213
-
-Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
-
 2 Il doit être en tout temps en mesure d’informer l’autorité compétente au sujet des
 
 instruments de pesage qu’il utilise.
@@ -391,15 +396,15 @@ Section 4
 Contrôles des instruments de pesage après leur mise sur le marché
 Art. 17
 
-Surveillance du marché7
+Surveillance du marché9
 
 1 Les instruments de pesage à fonctionnement non automatique sont soumis à la
 
-surveillance du marché.8
+surveillance du marché.10
 2 Dans le cadre de la surveillance du marché, les organes d’exécution compétents
 
 contrôlent si les instruments de pesage qui ont été mis sur le marché ou mis en
-service répondent aux prescriptions de la présente ordonnance.9
+service répondent aux prescriptions de la présente ordonnance.11
 3 Les contrôles se font de manière aléatoire ou sur la base d’une présomption fondée
 
 selon laquelle un instrument de pesage ne répond pas aux prescriptions.
@@ -414,30 +419,22 @@ Vérification ultérieure, durée de validité de la vérification
 
 visées à l’art. 2, let. a et c sont soumis périodiquement à une vérification ultérieure
 selon l’annexe 7, ch. 1, de l’ordonnance du 15 février 2006 sur les instruments de
-mesure. 10
+mesure.12
 2 La vérification ultérieure des instruments de pesage à fonctionnement non automa-
 
 tique doit avoir lieu:
+a.
 
-7
-8
 9
 10
+11
+12
 
 6
-
-a.
 
 tous les six mois pour les instruments de pesage destinés à imprimer la quantité, le prix unitaire et le prix de vente sur les préemballages aléatoires, à
 l’exception des balances de comptoir avec imprimante qui ne servent
 qu’occasionnellement au pesage de préemballages aléatoires;
-
-b.
-
-tous les ans pour:
-1. les instruments de pesage servant au contrôle des préemballages dans
-les stations de remplissage et d’étiquetage;
-2. les pèse-essieux utilisés pour les contrôles routiers de la police;
 
 Nouvelle teneur selon le ch. I 8 de l’O du DFJP du 7 déc. 2012 (Nouvelles bases légales
 en métrologie), en vigueur depuis le 1er janv. 2013 (RO 2012 7183).
@@ -448,23 +445,23 @@ en métrologie), en vigueur depuis le 1er janv. 2013 (RO 2012 7183).
 Nouvelle teneur selon le ch. I de l’O du DFJP du 2 oct. 2006 en vigueur depuis le
 30 oct. 2006 (RO 2006 4189).
 
-Instruments de pesage à fonctionnement non automatique
-
-3.
-4.
-5.
-6.
-7.
+Instruments de pesage à fonctionnement non automatique. O du DFJP
 
 941.213
 
-les instruments de pesage stationnaires utilisés pour la réception du lait;
-les instruments de pesage utilisés en lieu humide dans les entreprises
+b.
+
+tous les ans pour:
+1. les instruments de pesage servant au contrôle des préemballages dans
+les stations de remplissage et d’étiquetage;
+2. les pèse-essieux utilisés pour les contrôles routiers de la police;
+3. les instruments de pesage stationnaires utilisés pour la réception du lait;
+4. les instruments de pesage utilisés en lieu humide dans les entreprises
 (abattoirs, entreprises chimiques);
-les instruments de pesage à équilibre automatique ou semi-automatique
+5. les instruments de pesage à équilibre automatique ou semi-automatique
 utilisés dans les marchés publics;
-les instruments de pesage continuellement chargés, montés sur un véhicule;
-les instruments de pesage installés dans un transpalette ou dans un chariot de manutention;
+6. les instruments de pesage continuellement chargés, montés sur un véhicule;
+7. les instruments de pesage installés dans un transpalette ou dans un chariot de manutention;
 
 c.
 
@@ -511,18 +508,12 @@ Art. 20
 
 Mesures administratives
 
-1 Lorsque la surveillance du marché révèle qu’un instrument de pesage à fonction-
+1 Lorsque la surveillance du marché révèle qu’un instrument de pesage à fonc-
 
-nement non automatique ne répond pas aux prescriptions légales, METAS le notifie
-à la personne responsable de la mise sur le marché et lui donne l’occasion de prendre
-position. METAS ordonne les mesures appropriées et accorde un délai convenable
-pour leur mise en œuvre. Il peut en particulier interdire toute mise sur le marché,
-ordonner le rappel, la confiscation ou la saisie, ou encore publier les mesures qu’il a
-arrêtées.11
-11
-
-Nouvelle teneur selon le ch. I 8 de l’O du DFJP du 7 déc. 2012 (Nouvelles bases légales
-en métrologie), en vigueur depuis le 1er janv. 2013 (RO 2012 7183).
+tionnement non automatique ne répond pas aux prescriptions légales, METAS le
+notifie à la personne responsable de la mise sur le marché et lui donne l’occasion de
+prendre position. METAS ordonne les mesures appropriées et accorde un délai
+convenable pour leur mise en œuvre. Il peut en particulier interdire toute mise sur le
 
 7
 
@@ -530,7 +521,9 @@ en métrologie), en vigueur depuis le 1er janv. 2013 (RO 2012 7183).
 
 Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
 
-2 METAS informe:12
+marché, ordonner le rappel, la confiscation ou la saisie, ou encore publier les
+mesures qu’il a arrêtées.13
+2 METAS informe:14
 
 a.
 
@@ -549,15 +542,15 @@ prend les mesures appropriées pour restaurer la conformité à la loi.
 4 Lorsque la surveillance du marché ou l’inspection générale révèlent qu’un instru-
 
 ment de pesage ne répond pas aux prescriptions légales, les infractions sont sanctionnées selon les dispositions pénales prévues aux art. 20 à 24 de la loi fédérale du
-17 juin 2011 sur la métrologie13, aux art. 23 à 30 de la loi fédérale du 6 octobre 1995
-sur les entraves techniques au commerce14 et à l’art. 248 du code pénal15.16
-Art. 2117
+17 juin 2011 sur la métrologie15, aux art. 23 à 30 de la loi fédérale du 6 octobre 1995
+sur les entraves techniques au commerce16 et à l’art. 248 du code pénal17.18
+Art. 2119
 
 Emolument de contrôle
 
 Si la surveillance du marché ou l’inspection générale révèlent que les prescriptions
 de la présente ordonnance ont été enfreintes, l’autorité de contrôle perçoit un émolument calculé d’après la durée du travail, conformément à l’ordonnance du
-23 novembre 2005 sur les émoluments de vérification18.
+23 novembre 2005 sur les émoluments de vérification20.
 
 Section 5
 
@@ -570,11 +563,8 @@ Dispositions transitoires
 1 Les instruments de pesage à fonctionnement non automatique qui ont été approu-
 
 vés conformément à l’ordonnance du DFJP du 15 août 1986 sur les instruments de
-pesage19 peuvent encore être mis sur le marché et présentés à la vérification initiale
-définie à l’annexe 5, ch. 2, de l’ordonnance du 15 février 2006 sur les instruments de
-mesure jusqu’au 30 avril 2009.20
+pesage21 peuvent encore être mis sur le marché et présentés à la vérification initiale
 
-12
 13
 14
 15
@@ -583,9 +573,12 @@ mesure jusqu’au 30 avril 2009.20
 18
 19
 20
+21
 
 8
 
+Nouvelle teneur selon le ch. I 8 de l’O du DFJP du 7 déc. 2012 (Nouvelles bases légales
+en métrologie), en vigueur depuis le 1er janv. 2013 (RO 2012 7183).
 Nouvelle teneur selon le ch. I 8 de l’O du DFJP du 7 déc. 2012 (Nouvelles bases légales
 en métrologie), en vigueur depuis le 1er janv. 2013 (RO 2012 7183).
 RS 941.20
@@ -597,13 +590,13 @@ Nouvelle teneur selon le ch. I 8 de l’O du DFJP du 7 déc. 2012 (Nouvelles bas
 en métrologie), en vigueur depuis le 1er janv. 2013 (RO 2012 7183).
 RS 941.298.1
 [RO 1986 2013, 2002 2136, 2004 2119. RO 2006 1545 art. 11]
-Nouvelle teneur selon le ch. I de l’O du DFJP du 2 oct. 2006 en vigueur depuis le
-30 oct. 2006 (RO 2006 4189).
 
-Instruments de pesage à fonctionnement non automatique
+Instruments de pesage à fonctionnement non automatique. O du DFJP
 
 941.213
 
+définie à l’annexe 5, ch. 2, de l’ordonnance du 15 février 2006 sur les instruments de
+mesure jusqu’au 30 avril 2009.22
 2 Les instruments de pesage à fonctionnement non automatique visés à l’al. 1 ayant
 
 subi la vérification initiale et les instruments de pesage à fonctionnement non automatique qui ont été vérifiés avant l’entrée en vigueur de la présente ordonnance peuvent continuer à être présentés à la vérification ultérieure.
@@ -613,18 +606,23 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er mai 2004.
 
+22
+
+Nouvelle teneur selon le ch. I de l’O du DFJP du 2 oct. 2006 en vigueur depuis le
+30 oct. 2006 (RO 2006 4189).
+
 9
 
 941.213
 
 Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
 
-Annexe 121
+Annexe 123
 (art. 6 et 7, al. 1)
 
-Exigences essentielles pour les instruments de pesage
-à fonctionnement non automatique
-La terminologie utilisée est celle de l’Organisation internationale de métrologie légale (OIML22).
+Exigences essentielles pour les instruments de pesage à
+fonctionnement non automatique
+La terminologie utilisée est celle de l’Organisation internationale de métrologie légale (OIML24).
 
 Remarque préliminaire
 Pour les instruments de pesage qui comportent ou qui sont connectés à plus d’un
@@ -632,9 +630,9 @@ dispositif indicateur ou imprimeur, les exigences essentielles sont applicables 
 et indélébile les résultats de la pesée et qui est accessible aux deux parties concernées par la mesure. Les exigences essentielles ne sont pas applicables pour les dispositifs qui répètent uniquement les résultats de la pesée et qui ne peuvent pas influencer le fonctionnement correct de l’instrument.
 Cependant, pour les instruments de pesage utilisés pour la vente directe au public,
 les dispositifs d’affichage et d’impression pour le vendeur et le client doivent répondre aux exigences essentielles.
+
 Prescriptions métrologiques
 1
-
 Unités de mesure
 Sont autorisées les unités de mesure fixées à l’art. 4.
 
@@ -653,23 +651,22 @@ spéciale
 fine
 moyenne
 ordinaire
-Les spécifications de ces classes figurent au tableau 1.
-21
-22
+23
+24
 
 10
 
 Mise à jour selon le ch. II 1 de l’O du DFJP du 2 oct. 2006 en vigueur depuis le
 30 oct. 2006 (RO 2006 4189).
-OIML: Organisation Internationale de Métrologie Légale, Paris.
-Vocabulaire international des termes de métrologie légale (VIML), édition 2000.
-Des renseignements sur les documents de l’OIML peuvent être obtenus auprès
-de l’Institut fédéral de métrologie (METAS), Lindenweg 50, 3003 Berne-Wabern.
+OIML: Organisation Internationale de Métrologie Légale, Paris. Vocabulaire international des termes de métrologie légale (VIML), édition 2000. Des renseignements sur les
+documents de l’OIML peuvent être obtenus auprès de l’Institut fédéral de métrologie
+(METAS), Lindenweg 50, 3003 Berne-Wabern.
 
 941.213
 
-Instruments de pesage à fonctionnement non automatique
+Instruments de pesage à fonctionnement non automatique. O du DFJP
 
+Les spécifications de ces classes figurent au tableau 1.
 Classes d’exactitude
 Tableau 1
 Classe
@@ -689,7 +686,7 @@ Nombre maximal
 
 I
 
-0,001 g e
+0,001 g  e
 
 100 e
 
@@ -699,8 +696,7 @@ I
 
 II
 
-0,001 g e  0,05 g
-0,1 g  e
+0,001 g  e  0,05 g
 
 20 e
 50 e
@@ -714,7 +710,7 @@ II
 III
 
 0,1 g e  2 g
-5ge
+5 g e
 
 20 e
 20 e
@@ -725,15 +721,17 @@ III
 10 000
 10 000
 
+5 g e
+
 10 e
 
 100
 
 1 000
 
-IIII
+0,1 g e
 
-5 g e
+IIII
 
 La portée minimale est réduite à 5 e pour les instruments des classes II et III
 servant à déterminer un tarif de transport.
@@ -761,9 +759,11 @@ Font exception les instruments de la classe I avec d < 10–4 g, pour lesquels
 e = 10–3 g.
 
 3
-3.1
 
 Classification
+
+3.1
+
 Instruments à une seule étendue de pesage
 Les instruments équipés d’un dispositif indicateur auxiliaire doivent appartenir aux classes I ou II. Pour ces instruments, les limites minimales de portée pour ces deux classes sont tirées du tableau 1 par remplacement dans la
 colonne 3 de l’échelon de vérification (e) par l’échelon réel (d).
@@ -774,14 +774,13 @@ Si d < 10–4 g, la portée maximale de la classe I peut être inférieure à
 
 Instruments à étendues de pesage multiples
 Chaque étendue de pesage est classée conformément au ch. 3.1. Si les étendues de pesage se situent dans différentes classes de précision, l’instrument
-devra répondre aux prescriptions les plus sévères. Les étendues de pesage
-
 11
 
 941.213
 
 Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
 
+devra répondre aux prescriptions les plus sévères. Les étendues de pesage
 multiples sont autorisées, pourvu qu’elles soient clairement indiquées sur
 l’instrument.
 3.3
@@ -797,28 +796,19 @@ Les instruments à échelons multiples ne doivent pas être équipés d’un dis
 
 Chaque étendue partielle de pesage i des instruments à échelons multiples
 est définie:
-–
-–
-–
-
-par son échelon de vérification ei:
-par sa portée maximale Maxi:
-par sa portée minimale Mini:
+– par son échelon de vérification ei:
+– par sa portée maximale Maxi:
+– par sa portée minimale Mini:
 où:
-
-–
-–
-–
 
 e(i+1) > ei
 Maxr = Max
 Mini = Max(i–1)
 Min1 = Min
 
-i = 1,2, … r,
-i = numéro de l’étendue partielle de pesage,
-r = nombre total des étendues partielles de pesage.
-
+– i = 1,2, … r,
+– i = numéro de l’étendue partielle de pesage,
+– r = nombre total des étendues partielles de pesage.
 Toutes les portées sont des portées de charge nette, indépendamment de la
 charge de tare utilisée.
 3.3.3
@@ -840,8 +830,9 @@ Portée minimale
 
 
 
-Nombre minimal* Nombre maximal
-n = Maxi/ e(i+1)
+Nombre d’échelons de vérification
+Nombre minimal*n Nombre maximal
+= Maxi/ e(i+1)
 n = Maxi/ ei
 
 I
@@ -888,18 +879,14 @@ IIII
 
 1 000
 
-*
+* Pour i = r on applique la colonne correspondante du tableau 1, e étant remplacé
+par er
 
 12
 
-Nombre d’échelons de vérification
-
-Pour i = r on applique la colonne correspondante du tableau 1, e étant remplacé
-par er
+Instruments de pesage à fonctionnement non automatique. O du DFJP
 
 941.213
-
-Instruments de pesage à fonctionnement non automatique
 
 4
 
@@ -935,8 +922,6 @@ II
 III
 IIII
 
-5
-
 0  m  50 000 e
 0  m  5 000 e
 0  m  500 e
@@ -958,13 +943,13 @@ IIII
 2 000 e < m  10 000 e
 200 e < m  1 000 e
 
+5
 Les résultats de pesée d’un instrument doivent être répétés et reproduits par
 les autres dispositifs indicateurs utilisés par l’instrument et selon les autres
 méthodes d’équilibrage utilisées.
 Les résultats de pesée doivent être suffisamment insensibles aux changements de l’emplacement de la charge sur le dispositif récepteur de charge.
 
 6
-
 L’instrument devra réagir aux petites variations de charge par rapport à
 l’échelon de vérification.
 
@@ -984,7 +969,6 @@ l’intervalle de température spécifié par le fabricant. La valeur de cet int
 5 °C pour un instrument de classe I;
 15 °C pour un instrument de classe II;
 30 °C pour un instrument de classe III ou IIII.
-
 13
 
 941.213
@@ -1018,9 +1002,7 @@ Dans d’autres conditions que dans celles fixées aux ch. 7.1 à 7.5, les instr
 
 Conception et construction
 8
-
 Prescriptions générales
-
 8.1
 
 La conception et la construction des instruments doivent être telles que ces
@@ -1033,7 +1015,8 @@ En cas de perturbations, les instruments électroniques ne doivent pas présente
 les mettre en évidence.
 En cas de détection automatique d’un défaut significatif, les instruments
 électroniques doivent émettre un signal d’alarme visuel ou sonore qui doit
-persister jusqu’à ce que l’utilisateur prenne des mesures correctives ou jusqu’à disparition du défaut.
+persister jusqu’à ce que l’utilisateur prenne des mesures correctives ou
+jusqu’à disparition du défaut.
 
 8.3
 
@@ -1042,14 +1025,15 @@ de ces instruments.
 Les dispositifs électroniques numériques doivent toujours exercer un contrôle adéquat du fonctionnement correct du processus de mesure, du dispositif indicateur et de tout le stockage et le transfert de données.
 En cas de détection automatique d’une erreur de durabilité significative, les
 instruments électroniques doivent émettre un signal visuel ou sonore qui
-persiste jusqu’à ce que l’utilisateur prenne des mesures correctives ou jusqu’à disparition de l’erreur.
 
 14
 
-Instruments de pesage à fonctionnement non automatique
+Instruments de pesage à fonctionnement non automatique. O du DFJP
 
 941.213
 
+persiste jusqu’à ce que l’utilisateur prenne des mesures correctives ou
+jusqu’à disparition de l’erreur.
 8.4
 
 Des équipements extérieurs ne peuvent être connectés à un instrument de
@@ -1080,7 +1064,7 @@ normales d’utilisation.
 9.2
 
 Les noms et les symboles des unités visées à l’art. 4 doivent être conformes
-aux prescriptions de l’ordonnance du 23 novembre 1994 sur les unités23.
+aux prescriptions de l’ordonnance du 23 novembre 1994 sur les unités25.
 
 9.3
 
@@ -1114,13 +1098,14 @@ Mise à zéro
 Les instruments peuvent être équipés de dispositifs de mise à zéro. Le fonctionnement de ces dispositifs doit permettre une mise à zéro précise, et ne
 doit pas être la cause de résultats de mesure incorrects.
 
-23
+25
 
 RS 941.202
 
 15
 
 941.213
+
 13
 
 Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
@@ -1132,8 +1117,9 @@ L’utilisation du dispositif de prédétermination de la tare doit garantir la 
 
 14
 
-Prescriptions additionnelles applicables aux instruments pour la vente
-directe au public dont la capacité maximale ne dépasse pas 100 kg
+Prescriptions additionnelles applicables aux instruments pour la
+vente directe au public dont la capacité maximale ne dépasse pas
+100 kg
 
 14.1
 
@@ -1196,22 +1182,20 @@ prix doit être impossible en dessous d’une portée minimale.
 
 16
 
+Instruments de pesage à fonctionnement non automatique. O du DFJP
+
 941.213
-
-Instruments de pesage à fonctionnement non automatique
-
 Annexe 2
 (art. 7, al. 2)
 
-Normes harmonisées pour instruments de pesage
-à fonctionnement non automatique
-Norme européenne EN 45501:199224
+Normes harmonisées pour instruments de pesage à
+fonctionnement non automatique
+Norme européenne EN 45501:199226
 Aspects métrologiques des instruments de pesage à fonctionnement non automatique
 
-24
+26
 
-Les normes mentionnées peuvent être obtenues auprès de l’Association suisse
-de normalisation (ASN), Bürglistrasse 29, 8400 Winterthur.
+Les normes mentionnées peuvent être obtenues auprès de l’Association suisse de normalisation (ASN), Bürglistrasse 29, 8400 Winterthur.
 
 17
 
@@ -1219,11 +1203,11 @@ de normalisation (ASN), Bürglistrasse 29, 8400 Winterthur.
 
 Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
 
-Annexe 325
+Annexe 327
 (art. 8)
 
-Procédures d’évaluation de la conformité pour instruments
-de pesage à fonctionnement non automatique
+Procédures d’évaluation de la conformité pour instruments de
+pesage à fonctionnement non automatique
 1
 
 Examen de type (Module B)
@@ -1266,8 +1250,7 @@ effectue ou fait effectuer les examens et/ou les essais appropriés pour vérifi
 1.3.4
 
 effectue ou fait effectuer les examens et/ou les essais appropriés pour vérifier, lorsque le fabricant a choisi d’appliquer les normes visées à l’art. 7,
-al. 2, que celles-ci ont été réellement appliquées, en assurant ainsi la
-conformité aux exigences essentielles.
+al. 2, que celles-ci ont été réellement appliquées, en assurant ainsi la conformité aux exigences essentielles.
 
 1.4
 
@@ -1276,14 +1259,14 @@ l’organisme d’évaluation de la conformité délivre au demandeur un certifi
 d’approbation de type. Ce certificat contient les conclusions de l’examen, les
 conditions (le cas échéant) de sa validité, les données nécessaires à l’identification de l’instrument approuvé et, si nécessaire, une description de son
 
-25
+27
 
 18
 
 Mise à jour selon le ch. II 2 de l’O du DFJP du 2 oct. 2006 en vigueur depuis le
 30 oct. 2006 (RO 2006 4189).
 
-Instruments de pesage à fonctionnement non automatique
+Instruments de pesage à fonctionnement non automatique. O du DFJP
 
 941.213
 
@@ -1318,16 +1301,13 @@ Le demandeur informe l’organisme d’évaluation de la conformité qui a déli
 approuvé.
 Les modifications apportées au type approuvé doivent en outre recevoir
 l’approbation de l’organisme d’évaluation de la conformité qui a délivré le
-certificat d’approbation de type lorsque des changements influent sur la
-conformité aux exigences essentielles de la présente ordonnance ou sur les
-conditions prescrites pour l’utilisation de l’instrument. Cette approbation
-supplémentaire est donnée sous la forme d’un additif au certificat original
+certificat d’approbation de type lorsque des changements influent sur la conformité aux exigences essentielles de la présente ordonnance ou sur les conditions prescrites pour l’utilisation de l’instrument. Cette approbation supplémentaire est donnée sous la forme d’un additif au certificat original
 d’approbation de type.
 
 2
 
-Déclaration de conformité au type sur la base de l’assurance
-de la qualité de la production (Module D)
+Déclaration de conformité au type sur la base de l’assurance de
+la qualité de la production (Module D)
 
 2.1
 
@@ -1372,7 +1352,8 @@ Le système d’assurance de la qualité doit assurer la conformité des instrum
 (aux) l’exigence(s) de la présente ordonnance qui s’y appliquent.
 Tous les éléments, toutes les exigences et les dispositions adoptés par le
 fabricant doivent faire l’objet d’une documentation systématique et ordonnée prenant la forme de règles, de procédures et d’instructions écrites. Cette
-documentation du système d’assurance de la qualité doit permettre une bonne compréhension des programmes, des plans, des manuels et des procèsverbaux relatifs à la qualité.
+documentation du système d’assurance de la qualité doit permettre une
+bonne compréhension des programmes, des plans, des manuels et des procès-verbaux relatifs à la qualité.
 Cette documentation doit comporter en particulier une description adéquate:
 – des objectifs de qualité et d’organisation, des responsabilités et des pouvoirs de la direction en ce qui concerne la qualité du produit,
 – du processus de fabrication, des techniques de contrôle et d’assurance
@@ -1385,7 +1366,7 @@ la qualité.
 
 20
 
-Instruments de pesage à fonctionnement non automatique
+Instruments de pesage à fonctionnement non automatique. O du DFJP
 
 2.3.3
 
@@ -1446,13 +1427,14 @@ Vérification du produit (Module F)
 La vérification du produit est la procédure par laquelle le fabricant ou son
 mandataire établi en Suisse assure et déclare que les instruments qui ont été
 soumis aux dispositions du ch. 3.3 sont conformes, le cas échéant, au type
-décrit dans le certificat d’examen de type et remplissent les exigences applicables de la présente ordonnance.
+
 21
 
 941.213
 
 Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
 
+décrit dans le certificat d’examen de type et remplissent les exigences applicables de la présente ordonnance.
 3.2
 
 Le fabricant prend toutes les mesures nécessaires pour que le procédé de
@@ -1509,21 +1491,20 @@ conformité.
 L’organisme d’évaluation de la conformité examine l’instrument de pesage
 et effectue les essais appropriés, définis dans la ou les normes applicables visées à l’art. 7, al. 2, ou des essais équivalents en vue de la vérification de sa
 conformité aux exigences applicables de la présente ordonnance.
-L’organisme d’évaluation de la conformité appose ou fait apposer son numéro d’identification sur l’instrument de pesage dont la conformité aux exigences a été constatée et établit une attestation écrite de conformité relative
-aux essais effectués.
 
 22
 
-Instruments de pesage à fonctionnement non automatique
+Instruments de pesage à fonctionnement non automatique. O du DFJP
 
 941.213
 
+L’organisme d’évaluation de la conformité appose ou fait apposer son numéro d’identification sur l’instrument de pesage dont la conformité aux exigences a été constatée et établit une attestation écrite de conformité relative
+aux essais effectués.
 4.3
 
 La documentation technique relative à la conception de l’instrument de pesage visée au ch. 6 a pour but de permettre l’évaluation de la conformité aux
-exigences de la présente ordonnance, ainsi que la compréhension de la
-conception, de la fabrication et du fonctionnement de l’instrument. Elle doit
-être accessible à l’organisme d’évaluation de la conformité.
+exigences de la présente ordonnance, ainsi que la compréhension de la conception, de la fabrication et du fonctionnement de l’instrument. Elle doit être
+accessible à l’organisme d’évaluation de la conformité.
 
 4.4
 
@@ -1567,19 +1548,20 @@ La partie qui a effectué la première étape de la procédure délivre pour cha
 nécessaires à l’identification de l’instrument et spécifiant les examens et les
 essais qui ont été effectués.
 La partie qui effectue la deuxième étape de la procédure effectue les examens et les essais qui n’ont pas encore été réalisés.
-Le fabricant ou son mandataire doit être en mesure de présenter sur demande
-les attestations de conformité de l’organisme d’évaluation de la conformité.
 
-5.3.3
-
-Le fabricant qui a choisi la déclaration de conformité au type sur la base de
-l’assurance de la qualité de la production à la première étape peut, pour la
-deuxième étape, soit utiliser la même procédure, soit décider d’utiliser la vérification.
 23
 
 941.213
 
 Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
+
+Le fabricant ou son mandataire doit être en mesure de présenter sur demande
+les attestations de conformité de l’organisme d’évaluation de la conformité.
+5.3.3
+
+Le fabricant qui a choisi la déclaration de conformité au type sur la base de
+l’assurance de la qualité de la production à la première étape peut, pour la
+deuxième étape, soit utiliser la même procédure, soit décider d’utiliser la vérification.
 
 5.3.4
 
@@ -1618,15 +1600,15 @@ ceux du projet.
 
 24
 
-Instruments de pesage à fonctionnement non automatique
+Instruments de pesage à fonctionnement non automatique. O du DFJP
 
 941.213
 Annexe 4
 (art. 9)
 
-Critères à remplir par les organismes d’évaluation
-de la conformité pour l’accomplissement des tâches relatives
-aux procédures d’évaluation de la conformité
+Critères à remplir par les organismes d’évaluation de la
+conformité pour l’accomplissement des tâches relatives aux
+procédures d’évaluation de la conformité
 1
 
 Les organismes doivent disposer du personnel, des moyens et de l’équipement nécessaires.
@@ -1664,13 +1646,19 @@ Annexe 5
 (art. 13, al. 1)
 
 Marque de conformité et indications supplémentaires
-nécessaires pour les instruments de pesage à fonctionnement
-non automatique
+nécessaires pour les instruments de pesage à fonctionnement non
+automatique
 1
-1.1
 
 Marques et inscriptions
-a. – La marque de conformité constituée par le symbole suivant:
+
+1.1
+
+a.
+
+–
+
+La marque de conformité constituée par le symbole suivant:
 
 CH
 
@@ -1704,10 +1692,11 @@ forme: T = – …;
 – l’échelon de tare, s’il est différent de d sous la forme: dT = …;
 – la charge limite, si elle est différente de Max sous la forme:
 Lim …;
-– le cas échéant, les limites particulières de température sous la forme: … °C / … °C;
+– le cas échéant, les limites particulières de température sous la
+forme: … °C / … °C;
 – le cas échéant, le rapport entre récepteur de poids et de charge.
 
-Instruments de pesage à fonctionnement non automatique
+Instruments de pesage à fonctionnement non automatique. O du DFJP
 
 941.213
 
@@ -1750,8 +1739,8 @@ conformité.
 
 2
 
-Symbole pour dispositifs n’ayant pas subi de procédure d’évaluation
-de la conformité
+Symbole pour dispositifs n’ayant pas subi de procédure
+d’évaluation de la conformité
 Le symbole pour le marquage de dispositifs complémentaires conformément
 à l’art. 14 est constitué par la lettre M en majuscule d’imprimerie noire sur
 un fond carré rouge d’au moins 25 mm de côté, le tout barré par les deux
