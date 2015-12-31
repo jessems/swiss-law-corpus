@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "861.41"
 title: "Verordnung zum Sozialhilfegesetz"
 lang: "de"
-version: "2015-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/861.41/versions/1372/show_as_json"
+version: "2016-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/861.41/versions/1512/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20984"
 format: "lexwork"
 ---
@@ -15,11 +15,11 @@ Verordnung<br>zum Sozialhilfegesetz
 
 (Sozialhilfeverordnung)
 
-Vom 20. Dezember 1983 (Stand 1. Januar 2015)
+Vom 20. Dezember 1983 (Stand 1. Januar 2016)
 
 Der Regierungsrat des Kantons Zug,
 
-in Vollziehung des Gesetzes über die Sozialhilfe im Kanton Zug (Sozialhilfegesetz, SHG) vom 16. Dezember 1982[^1], gestützt auf § 47 Bst. d der Kantonsverfassung[^2],
+in Vollziehung des Gesetzes über die Sozialhilfe im Kanton Zug (Sozialhilfegesetz, SHG) vom 16. Dezember 1982[^1], gestützt auf § 47 Abs. 1 Bst. d der Kantonsverfassung[^2], \*
 
 beschliesst:
 
@@ -92,11 +92,13 @@ beschliesst:
 | 90 Prozent | 564 Franken |
 | 100 Prozent | 600 Franken |
 
-<sup>4</sup> Für Erwerbstätige zwischen dem vollendeten 16. und dem vollendeten 25. Altersjahr betragen die Einkommensfreibeträge die Hälfte des Betrags nach Abs. 3.
+<sup>4</sup> Für Erwerbstätige bis zum vollendeten 25. Altersjahr betragen die Einkommensfreibeträge die Hälfte des Betrags nach Abs. 3. \*
 
 ###### § 9b \* Integrationszulage während der Dauer von Lehrverhältnissen
 
-<sup>1</sup> Zwischen dem vollendeten 16. und dem vollendeten 25. Altersjahr wird während der Dauer eines Lehrverhältnisses eine Integrationszulage ausbezahlt.
+<sup>1</sup> Bis zum vollendeten 25. Altersjahr wird während der Dauer eines Lehrverhältnisses eine Integrationszulage ausbezahlt.
+
+\*
 
 <sup>2</sup> Die Integrationszulage beträgt:
 
@@ -107,26 +109,16 @@ beschliesst:
 
 ###### § 9c \* Integrationszulage für Nichterwerbstätige
 
-<sup>1</sup> Nichterwerbstätige, die namentlich an einem Integrations-, Beschäftigungs- oder Qualifikationsprogramm teilnehmen oder ein Praktikum absolvieren (Integrationsleistung), erhalten eine Integrationszulage.
+<sup>1</sup> Nichterwerbstätige, die namentlich an einem Integrations-, Beschäftigungs- oder Qualifikationsprogramm teilnehmen oder ein Praktikum absolvieren oder die sich besonders um ihre soziale Integration bemühen, erhalten eine Integrationszulage. \*
 
 <sup>2</sup> Die Integrationszulage beträgt:
 
-- a) mindestens 150 Franken und höchstens 300 Franken monatlich;
-- b) für Nichterwerbstätige zwischen dem vollendeten 16. und dem vollendeten 25. Altersjahr die Hälfte des Betrags nach Abs. 2 Bst. a.
+- a) \* mindestens 100 Franken und höchstens 300 Franken monatlich;
+- b) \* für Nichterwerbstätige bis zum vollendeten 25. Altersjahr die Hälfte des Betrags nach Abs. 2 Bst. a.
 
-###### § 9d \* Integrationszulage für nichterwerbstätige Alleinerziehende
+###### § 9d \* …
 
-<sup>1</sup> Alleinerziehende, die wegen ihrer Betreuungsaufgaben weder eine Erwerbstätigkeit ausüben noch eine Integrationsleistung erbringen können, erhalten eine Integrationszulage von 200 Franken monatlich.
-
-<sup>2</sup> Die Zulage wird bis zum vollendeten 3. Altersjahr des Kindes ausgerichtet.
-
-<sup>3</sup> Bei nachweislich erhöhtem Betreuungsaufwand des Kindes wird die Zulage bis maximal zum vollendeten 6. Altersjahr ausgerichtet.
-
-###### § 9e \* Minimale Integrationszulage
-
-<sup>1</sup> Nichterwerbstätige, die trotz nachgewiesenen Bemühungen nicht in der Lage sind, eine Integrationsleistung zu erbringen, erhalten eine minimale Integrationszulage von 100 Franken monatlich.
-
-<sup>2</sup> Für Nichterwerbstätige zwischen dem vollendeten 16. und dem vollendeten 25. Altersjahr beträgt die minimale Integrationszulage 50 Franken monatlich.
+###### § 9e \* …
 
 ###### § 9f \* Berücksichtigung der Integrationszulagen
 
@@ -277,12 +269,21 @@ GS 22, 437
 | 23.09.2014 | 01.01.2015 | Titel 2.2. | eingefügt | GS 2014/053 |
 | 23.09.2014 | 01.01.2015 | § 9h | eingefügt | GS 2014/053 |
 | 23.09.2014 | 01.01.2015 | Titel 2.3. | eingefügt | GS 2014/053 |
+| 15.12.2015 | 01.01.2016 | Ingress | geändert | GS 2015/066 |
+| 15.12.2015 | 01.01.2016 | § 9a Abs. 4 | geändert | GS 2015/066 |
+| 15.12.2015 | 01.01.2016 | § 9b Abs. 1 | geändert | GS 2015/066 |
+| 15.12.2015 | 01.01.2016 | § 9c Abs. 1 | geändert | GS 2015/066 |
+| 15.12.2015 | 01.01.2016 | § 9c Abs. 2, a) | geändert | GS 2015/066 |
+| 15.12.2015 | 01.01.2016 | § 9c Abs. 2, b) | geändert | GS 2015/066 |
+| 15.12.2015 | 01.01.2016 | § 9d | aufgehoben | GS 2015/066 |
+| 15.12.2015 | 01.01.2016 | § 9e | aufgehoben | GS 2015/066 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 20.12.1983 | 01.01.1984 | Erstfassung | GS 22, 437 |
+| Ingress | 15.12.2015 | 01.01.2016 | geändert | GS 2015/066 |
 | § 1 | 09.12.1998 | 01.01.1999 | Titel geändert | GS 26, 251 |
 | § 1 Abs. 2 | 09.12.1998 | 01.01.1999 | geändert | GS 26, 251 |
 | § 1 Abs. 3 | 27.11.2007 | 01.01.2008 | aufgehoben | GS 29, 475 |
@@ -302,10 +303,17 @@ GS 22, 437
 | § 9 | 23.09.2014 | 01.01.2015 | Titel geändert | GS 2014/053 |
 | Titel 2.1. | 23.09.2014 | 01.01.2015 | eingefügt | GS 2014/053 |
 | § 9a | 23.09.2014 | 01.01.2015 | eingefügt | GS 2014/053 |
+| § 9a Abs. 4 | 15.12.2015 | 01.01.2016 | geändert | GS 2015/066 |
 | § 9b | 23.09.2014 | 01.01.2015 | eingefügt | GS 2014/053 |
+| § 9b Abs. 1 | 15.12.2015 | 01.01.2016 | geändert | GS 2015/066 |
 | § 9c | 23.09.2014 | 01.01.2015 | eingefügt | GS 2014/053 |
+| § 9c Abs. 1 | 15.12.2015 | 01.01.2016 | geändert | GS 2015/066 |
+| § 9c Abs. 2, a) | 15.12.2015 | 01.01.2016 | geändert | GS 2015/066 |
+| § 9c Abs. 2, b) | 15.12.2015 | 01.01.2016 | geändert | GS 2015/066 |
 | § 9d | 23.09.2014 | 01.01.2015 | eingefügt | GS 2014/053 |
+| § 9d | 15.12.2015 | 01.01.2016 | aufgehoben | GS 2015/066 |
 | § 9e | 23.09.2014 | 01.01.2015 | eingefügt | GS 2014/053 |
+| § 9e | 15.12.2015 | 01.01.2016 | aufgehoben | GS 2015/066 |
 | § 9f | 23.09.2014 | 01.01.2015 | eingefügt | GS 2014/053 |
 | § 9g | 23.09.2014 | 01.01.2015 | eingefügt | GS 2014/053 |
 | Titel 2.2. | 23.09.2014 | 01.01.2015 | eingefügt | GS 2014/053 |
