@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "751.221"
 title: "Verordnung über die Gebühren im Strassenverkehr"
 lang: "de"
-version: "2013-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/751.221/versions/1067/show_as_json"
+version: "2016-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/751.221/versions/1492/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20262"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Gebühren im Strassenverkehr
 
-Vom 13. Dezember 2005 (Stand 1. Januar 2013)
+Vom 13. Dezember 2005 (Stand 1. Januar 2016)
 
 Der Regierungsrat des Kantons Zug,
 
@@ -106,7 +106,7 @@ beschliesst:
 
 - 6.1. Die Prüfungsgebühren werden nach dem zeitlichen Aufwand festgelegt. Der Stundenansatz beträgt:
   -  Führerprüfung: Fr. 120.–
-  -  Fahrzeugprüfung: Fr. 160.–
+  -  Fahrzeugprüfung: Fr. 174.–
 - 6.2. Das Strassenverkehrsamt setzt die Dauer der Führer- und Fahrzeugprüfungen im Rahmen der interkantonalen Richtlinien fest.
 - 6.3. Theoretische Führerprüfungen Gebühr für:
   -  Gruppenweise Theorieprüfung (alle Kategorien und Zusatztheorien) pro Person: Fr. 40.–
@@ -236,6 +236,7 @@ GS 28, 571
 | 06.11.2012 | 01.01.2013 | Ziff. 10 Abs. 1, 10.4. | eingefügt | GS 31, 667 |
 | 06.11.2012 | 01.01.2013 | Ziff. 11 Abs. 1, 11.3. | aufgehoben | GS 31, 667 |
 | 06.11.2012 | 01.01.2013 | Ziff. 11 Abs. 1, 11.4. | aufgehoben | GS 31, 667 |
+| 25.08.2015 | 01.01.2016 | Ziff. 6 Abs. 1, 6.1., b) | geändert | GS 2015/055 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -256,6 +257,7 @@ GS 28, 571
 | Ziff. 5 Abs. 1, 5.1. | 06.11.2012 | 01.01.2013 | geändert | GS 31, 667 |
 | Ziff. 5 Abs. 1, 5.22. | 06.11.2012 | 01.01.2013 | eingefügt | GS 31, 667 |
 | Ziff. 6 Abs. 1, 6.1., b) | 06.11.2012 | 01.01.2013 | geändert | GS 31, 667 |
+| Ziff. 6 Abs. 1, 6.1., b) | 25.08.2015 | 01.01.2016 | geändert | GS 2015/055 |
 | Ziff. 6 Abs. 1, 6.6., b) | 06.11.2012 | 01.01.2013 | geändert | GS 31, 667 |
 | Ziff. 6 Abs. 1, 6.7. | 06.11.2012 | 01.01.2013 | aufgehoben | GS 31, 667 |
 | Ziff. 10 Abs. 1, 10.4. | 06.11.2012 | 01.01.2013 | eingefügt | GS 31, 667 |
