@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "642.21"
 title: "LOI sur l'estimation fiscale des immeubles"
 lang: "fr"
-version: "2009-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/5fc66b5b-bf99-4d5e-8ef8-2f2f7cf8d4b0/html"
+version: "2016-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/0a219d5e-a19b-41aa-9547-bab50806667a/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21673"
 format: "portal-html"
 ---
@@ -73,9 +73,9 @@ décrète
 - a. pour les immeubles non agricoles, lorsque la valeur vénale est connue ;
 - b. pour les immeubles agricoles, lorsque la valeur de rendement est établie.
 
-<sup>3</sup> La commission de district est constituée de 3 membres et un suppléant. Elle se compose d'un président, d'un collaborateur du Registre foncier et d'un représentant de la commune du lieu de situation de l'immeuble.
+<sup>3</sup> La commission de district est constituée de 3 membres. Elle se compose d'un président, d'un collaborateur du Registre foncier et d'un représentant de la commune du lieu de situation de l'immeuble. Le président peut être remplacé par un président suppléant.
 
-<sup>4</sup> Le Conseil d'Etat nomme le président, le président suppléant et le collaborateur du Registre foncier. La municipalité intéressée nomme le troisième membre.
+<sup>4</sup> Le Conseil d'Etat nomme le président, le ou les présidents suppléants et le collaborateur du Registre foncier. La municipalité intéressée nomme le troisième membre.
 
 <sup>5</sup> Le Conseil d'Etat peut déléguer la tâche d'estimation fiscale, dévolue au conservateur, au conservateur adjoint ou à un substitut du Registre foncier.
 
@@ -83,7 +83,7 @@ décrète
 
 ###### Art. 6[^8]
 
-<sup>1</sup> Une commission des installations techniques, désignée par le Conseil d'Etat, est chargée de l'estimation des installations prévues à l'article premier, lettre b), de l'estimation des grandes exploitations industrielles ainsi que des fabriques et usines importantes. Elle comprend un président, deux membres et un suppléant. Un des membres est l'inspecteur du Registre foncier qui en assure le secrétariat.
+<sup>1</sup> Une commission des installations techniques, désignée par le Conseil d'Etat, est chargée de l'estimation des installations prévues à l'article premier, lettre b), de l'estimation des grandes exploitations industrielles ainsi que des fabriques et usines importantes. Elle comprend un président, deux membres et un suppléant. Un des membres est le directeur du Registre foncier qui en assure le secrétariat.
 
 ###### Art. 7[^9]
 
