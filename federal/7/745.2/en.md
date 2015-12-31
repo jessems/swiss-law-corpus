@@ -4,8 +4,8 @@ sr: "745.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/565"
 title: "Bundesgesetz vom 18. Juni 2010 über die Sicherheitsorgane der Transportunternehmen im öffentlichen Verkehr (BGST)"
 lang: "en"
-version: "2011-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/565/20111001/en/pdf-a/fedlex-data-admin-ch-eli-cc-2011-565-20111001-en-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/565/20160101/en/pdf-a/fedlex-data-admin-ch-eli-cc-2011-565-20160101-en-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,13 +16,12 @@ provided for information purposes only and has no legal force.
 Federal Act
 on the Security Units of Public Transport Companies
 (PTSA)
-of 18 June 2010 (Status as of 1 October 2011)
-
-Please note: this translation does not yet include the amendments of 1.1.2016
+of 18 June 2010 (Status as of 1 January 2016)
 
 The Federal Assembly of the Swiss Confederation,
-based on Art. 57 para. 2, 87 and 92 of the Federal Constitution,1
-and having considered the report of the Transport and Telecommunications Committee of the National Council of 3 November 20092,
+based on Articles 57 paragraph 2, 87 and 92 of the Federal Constitution,1
+and having considered the report of the Transport and Telecommunications
+Committee of the National Council of 3 November 20092,
 and the Federal Council report of 27 January 20103,
 decrees:
 
@@ -56,6 +55,10 @@ operation of their services.
 2 There are two types of security unit: a security service and the Transport Police.
 3 The Transport Police differ from a security service in the following respects:
 
+a.
+
+additional tasks (Art. 3 para. 2);
+
 AS 2011 3961
 1
 SR 101
@@ -73,10 +76,6 @@ SR 745.1
 745.2
 
 Public Transport
-
-a.
-
-additional tasks (Art. 3 para.2);
 
 b.
 
@@ -156,7 +155,7 @@ restraints may be used where a person has been arrested for a felony or misdemea
 
 2
 
-Security Units of Public Transport Companies
+Security Units of Public Transport Companies. Federal Act
 
 745.2
 
@@ -215,6 +214,24 @@ police authorities may also disclose personal data to the Transport Police
 without the consent of the person concerned in order to avert an imminent and
 serious threat.
 
+2bis The police authorities shall disclose personal data to the Transport Police if the
+person concerned was required to disclose his or her identity.8
+
+6
+7
+8
+
+SR 364
+SR 235.1
+Inserted by Annex No 5 of the Federal Act of 26 Sept. 2014, in force since 1 Jan. 2016
+(AS 2015 3205; BBl 2013 7185).
+
+3
+
+745.2
+
+Public Transport
+
 3 The
 
 police authorities shall inform the Transport Police at their request as to
@@ -223,18 +240,6 @@ whether a specified person is to be handed over to them.
 4 If requesting assistance from security units, they shall disclose to them all infor-
 
 mation necessary for the purpose.
-6
-7
-
-SR 364
-SR 235.1
-
-3
-
-745.2
-
-Public Transport
-
 5 Security units shall forward to the competent federal and cantonal police authori-
 
 ties all information in their possession relating to criminal offences.
@@ -259,18 +264,16 @@ Art. 10
 
 Ex officio prosecution
 
-Offences contrary to the Swiss Criminal Code8 committed against security personnel
+Offences contrary to the Swiss Criminal Code9 committed against security personnel
 acting in the course of their duties shall be prosecuted ex officio.
 Art. 11
 
 Repeal and amendment of existing law
 
-1 The Federal Act of 18 February 18789
-
-on the Administration of the Railways
+1 The Federal Act of 18 February 187810 on the Administration of the Railways
 
 Police is repealed.
-2 ...10
+2 …11
 
 Art. 12
 
@@ -279,16 +282,16 @@ Referendum and commencement
 1 This Act is subject to the optional referendum.
 2 The Federal Council shall determine the commencement date.
 
-Commencement date: 1. October 201111
+Commencement date: 1. October 201112
 
-8
 9
 10
 11
+12
 
 4
 
 SR 311.0
-AS 3 422 and BS 7 27; AS 1958 335, 1986 1974
+[AS 3 422 and BS 7 27; AS 1958 335, 1986 1974]
 The amendments may be consulted under AS 2011 3961.
 Federal Council Decree of 17 Aug. 2011

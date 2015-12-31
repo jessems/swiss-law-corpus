@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/565"
 title: "Bundesgesetz vom 18. Juni 2010 über die Sicherheitsorgane der Transportunternehmen im öffentlichen Verkehr (BGST)"
 short: "BGST"
 lang: "de"
-version: "2011-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/565/20111001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-565-20111001-de-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/565/20160101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-565-20160101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Bundesgesetz
 über die Sicherheitsorgane der Transportunternehmen
 im öffentlichen Verkehr
 (BGST)
-vom 18. Juni 2010 (Stand am 1. Oktober 2011)
+vom 18. Juni 2010 (Stand am 1. Januar 2016)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 57 Absatz 2, 87 und 92 der Bundesverfassung1,
@@ -23,6 +23,7 @@ nach Einsicht in den Bericht der Kommission für Verkehr und Fernmeldewesen des
 Nationalrates vom 3. November 20092
 und in die Stellungnahme des Bundesrates vom 27. Januar 20103,
 beschliesst:
+
 Art. 1
 
 Gegenstand und Geltungsbereich
@@ -53,6 +54,15 @@ Sicherheitsorgane
 
 der Infrastruktur und der Fahrzeuge sowie zur Gewährleistung eines ordnungsgemässen Betriebs erforderlich ist, unterhalten die Transportunternehmen Sicherheitsorgane.
 2 Es gibt zwei Arten von Sicherheitsorganen: den Sicherheitsdienst und die Transportpolizei.
+3 Die Transportpolizei unterscheidet sich vom Sicherheitsdienst:
+
+a.
+
+durch zusätzliche Aufgaben (Art. 3 Abs. 2);
+
+b.
+
+durch zusätzliche Befugnisse (Art. 4 Abs. 2);
 
 AS 2011 3961
 1
@@ -71,16 +81,6 @@ SR 745.1
 745.2
 
 Personenbeförderung
-
-3 Die Transportpolizei unterscheidet sich vom Sicherheitsdienst:
-
-a.
-
-durch zusätzliche Aufgaben (Art. 3 Abs. 2);
-
-b.
-
-durch zusätzliche Befugnisse (Art. 4 Abs. 2);
 
 c.
 
@@ -154,16 +154,18 @@ lichst rasch der Polizei zu übergeben.
 4 Beansprucht eine Person die Transportleistung unrechtmässig, so ist die vorläufige
 
 Festnahme nur zulässig, wenn die Person sich nicht ausweisen kann und die verlangte Sicherheit nicht leistet.
+5 Polizeilicher Zwang darf nur ausgeübt werden, soweit dies für das Anhalten, die
+
+Kontrolle, die Wegweisung oder die vorläufige Festnahme erforderlich ist. Wird
+eine Person wegen Begehung eines Verbrechens oder Vergehens vorläufig fest-
+
 2
 
 Sicherheitsorgane der Transportunternehmen im öffentlichen Verkehr. BG
 
 745.2
 
-5 Polizeilicher Zwang darf nur ausgeübt werden, soweit dies für das Anhalten, die
-
-Kontrolle, die Wegweisung oder die vorläufige Festnahme erforderlich ist. Wird
-eine Person wegen Begehung eines Verbrechens oder Vergehens vorläufig festgenommen und der Polizei übergeben, so sind Handschellen oder Fesselungsbänder
+genommen und der Polizei übergeben, so sind Handschellen oder Fesselungsbänder
 zulässig.
 6 Soweit
 
@@ -217,7 +219,15 @@ logisch von den übrigen Datenbearbeitungssystemen der Organisation zu trennen.
 3 Im Übrigen gelten die Bestimmungen des Bundesgesetzes vom 19. Juni 19927 über
 
 den Datenschutz, insbesondere die Artikel 16–25bis und 27.
+Art. 7
 
+Zusammenarbeit mit den Polizeibehörden
+
+1 Die Polizeibehörden können der Transportpolizei Personendaten bekanntgeben,
+
+wenn die Bekanntgabe im Interesse der betroffenen Person ist und diese der
+Bekanntgabe zugestimmt hat oder aus den Umständen auf ein Einverständnis
+geschlossen werden kann.
 6
 7
 
@@ -227,20 +237,15 @@ SR 235.1
 3
 
 745.2
-Art. 7
 
 Personenbeförderung
 
-Zusammenarbeit mit den Polizeibehörden
-
-1 Die Polizeibehörden können der Transportpolizei Personendaten bekanntgeben,
-
-wenn die Bekanntgabe im Interesse der betroffenen Person ist und diese der
-Bekanntgabe zugestimmt hat oder aus den Umständen auf ein Einverständnis
-geschlossen werden kann.
 2 Sie können der Transportpolizei auch ohne Einverständnis der betroffenen Person
 
 Personendaten bekanntgeben, um eine schwere unmittelbare Gefahr abzuwenden.
+2bis Die Polizeibehörden geben der Transportpolizei Personendaten bekannt, wenn
+
+die Person zur Angabe ihrer Identität verpflichtet war.8
 3 Sie teilen der Transportpolizei auf Anfrage mit, ob eine bestimmte Person der
 
 Polizei zuzuführen ist.
@@ -275,23 +280,26 @@ Art. 10
 
 Verfolgung von Amtes wegen
 
-Nach dem Strafgesetzbuch8 strafbare Handlungen werden von Amtes wegen verfolgt, wenn sie gegen Personen, die mit Sicherheitsaufgaben betraut sind, während
+Nach dem Strafgesetzbuch9 strafbare Handlungen werden von Amtes wegen verfolgt, wenn sie gegen Personen, die mit Sicherheitsaufgaben betraut sind, während
 deren Dienstausübung begangen werden.
 Art. 11
 
 Aufhebung und Änderung bisherigen Rechts
 
-1 Das Bundesgesetz vom 18. Februar 18789 betreffend Handhabung der Bahnpolizei
+1 Das Bundesgesetz vom 18. Februar 187810 betreffend Handhabung der Bahnpoli-
 
-wird aufgehoben.
-2 …10
+zei wird aufgehoben.
+2 …11
 
 8
 9
 10
+11
 
 4
 
+Eingefügt durch Anhang Ziff. 5 des BG vom 26. Sept. 2014, in Kraft seit 1. Jan. 2016
+(AS 2015 3205; BBl 2013 7185).
 SR 311.0
 [BS 7 27; AS 1958 335 Art. 96 Abs. 1 Ziff. 8 und Abs. 3, 1986 1974 Art. 53 Ziff. 5,
 2010 1881 Anhang 1 Ziff. II 23]
@@ -308,9 +316,9 @@ Referendum und Inkrafttreten
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Inkrafttreten: 1. Oktober 201111
+Inkrafttreten: 1. Oktober 201112
 
-11
+12
 
 BRB vom 17. Aug. 2011
 
