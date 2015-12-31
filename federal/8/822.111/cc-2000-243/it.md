@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/243"
 title: "Ordinanza 1 del 10 maggio 2000 concernente la legge sul lavoro (OLL 1)"
 short: "OLL 1"
 lang: "it"
-version: "2014-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/243/20140601/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-243-20140601-it-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/243/20160101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-243-20160101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernente la legge sul lavoro
 822.111
 
 (OLL 1)
-del 10 maggio 2000 (Stato 1° giugno 2014)
+del 10 maggio 2000 (Stato 1° gennaio 2016)
 
 Il Consiglio federale svizzero,
 visto l’articolo 40 della legge del 13 marzo 19641 sul lavoro (legge, LL);
@@ -127,7 +127,7 @@ Abrogato dall’art. 22 dell’O del 28 set. 2007 sulla protezione dei giovani l
 con effetto dal 1° gen. 2008 (RU 2007 4959).
 Introdotto dal n. I dell’O del 7 apr. 2004, in vigore dal 1° gen. 2005 (RU 2004 2411).
 
-LF sul lavoro. O 1
+Legge sul lavoro. O 1
 
 822.111
 
@@ -258,10 +258,10 @@ ordinanze.
 4
 
 La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16
-cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1). Di detta mod.
-è tenuto conto in tutto il presente testo.
+cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937). Di detta
+mod. è tenuto conto in tutto il presente testo.
 
-LF sul lavoro. O 1
+Legge sul lavoro. O 1
 
 Art. 11
 
@@ -327,8 +327,7 @@ Art. 14
 
 Tutela dei lavoratori
 
-Servizio di picchetto
-a. Principio
+Servizio di picchetto a. Principio
 (art. 6, 9–31 e 36 LL)
 
 1 Nel servizio di picchetto il lavoratore, al di fuori del lavoro normale, si tiene pronto
@@ -387,7 +386,7 @@ ziato sui singoli giorni feriali e per i singoli lavoratori o gruppi di lavorato
 
 6
 
-LF sul lavoro. O 1
+Legge sul lavoro. O 1
 
 Art. 17
 
@@ -481,8 +480,8 @@ dell’articolo 20a capoverso 1 della legge.
 
 Art. 21
 
-Giorno di riposo settimanale o giorno di riposo compensativo
-per il lavoro domenicale e il lavoro nei giorni festivi
+Giorno di riposo settimanale o giorno di riposo compensativo per il
+lavoro domenicale e il lavoro nei giorni festivi
 (art. 18–20 LL)
 
 1 In linea di principio, il giorno di riposo settimanale è la domenica.
@@ -516,7 +515,7 @@ Prolungamento con compensazione
 di quattro ore al massimo purché essa non venga superata nella media semestrale:
 8
 
-LF sul lavoro. O 1
+Legge sul lavoro. O 1
 
 822.111
 
@@ -652,7 +651,7 @@ salvo l’articolo 20 capoverso 3 della legge.
 
 10
 
-LF sul lavoro. O 1
+Legge sul lavoro. O 1
 
 822.111
 
@@ -822,7 +821,7 @@ della legge è ammesso purché:10
 Nuovo testo giusta il n. I dell’O del 30 giu. 2010, in vigore dal 1° ago. 2010
 (RU 2010 3111).
 
-LF sul lavoro. O 1
+Legge sul lavoro. O 1
 
 822.111
 
@@ -904,8 +903,8 @@ Tutela dei lavoratori
 Sezione 7: Supplemento salariale e tempo di riposo supplementare
 Art. 31
 
-Supplemento salariale e tempo di riposo supplementare
-in caso di lavoro notturno
+Supplemento salariale e tempo di riposo supplementare in caso di
+lavoro notturno
 (art. 17b cpv. 2 LL)
 
 1 Svolge lavoro notturno regolare o periodico il lavoratore occupato durante 25 notti
@@ -968,7 +967,7 @@ residenza, indennità di economia domestica né indennità per figli.
 
 14
 
-LF sul lavoro. O 1
+Legge sul lavoro. O 1
 
 822.111
 
@@ -1020,8 +1019,8 @@ riposo compensativo legale.
 
 Art. 35
 
-Rinuncia alla rotazione delle squadre in caso di lavoro diurno
-e di lavoro notturno
+Rinuncia alla rotazione delle squadre in caso di lavoro diurno e di
+lavoro notturno
 (art. 25 cpv. 3 LL)
 
 È possibile rinunciare alla rotazione delle squadre se:
@@ -1108,7 +1107,7 @@ se il lavoratore non è esposto ad attività gravose dal profilo fisico, psichic
 
 16
 
-LF sul lavoro. O 1
+Legge sul lavoro. O 1
 
 822.111
 
@@ -1278,7 +1277,7 @@ e.
 i giorni, notti od ore permessi, l’orario permesso, la durata del riposo e le
 pause da osservare, la rotazione delle squadre ed eventuali deroghe;
 
-LF sul lavoro. O 1
+Legge sul lavoro. O 1
 
 822.111
 
@@ -1402,7 +1401,7 @@ questione dia il suo consenso.
 
 20
 
-LF sul lavoro. O 1
+Legge sul lavoro. O 1
 
 822.111
 
@@ -1439,8 +1438,8 @@ Capitolo 5: Protezione speciale delle donne
 Sezione 1: Occupazione durante la maternità
 Art. 60
 
-Durata del lavoro e dell’allattamento in caso di gravidanza
-e di maternità
+Durata del lavoro e dell’allattamento in caso di gravidanza e di
+maternità
 (art. 35 e 35a LL)
 
 1 Le donne incinte e le madri allattanti non possono assolutamente essere occupate
@@ -1546,7 +1545,7 @@ Nuovo testo giusta il n. I dell’O del 30 apr. 2014, in vigore dal 1° giu. 201
 Nuovo testo giusta il n. I dell’O del 30 apr. 2014, in vigore dal 1° giu. 2014
 (RU 2014 999).
 
-LF sul lavoro. O 1
+Legge sul lavoro. O 1
 
 822.111
 
@@ -1608,7 +1607,7 @@ e i provvedimenti connessi con la gravidanza e la maternità.
 20
 
 La designazione dell’unità amministrativa è stata adattata in applicazione
-dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1),
+dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937),
 con effetto dal 1° gen. 2013. Di detta mod. è tenuto conto in tutto il presente testo.
 RS 832.30
 RS 822.113
@@ -1688,7 +1687,7 @@ Nuovo testo giusta il n. I dell’O del 30 apr. 2014, in vigore dal 1° giu. 201
 Nuovo testo giusta il n. I dell’O del 30 apr. 2014, in vigore dal 1° giu. 2014
 (RU 2014 999).
 
-LF sul lavoro. O 1
+Legge sul lavoro. O 1
 
 822.111
 
@@ -1696,8 +1695,8 @@ Capitolo 6: Obblighi particolari del datore di lavoro e del lavoratore
 Sezione 1: Regolamento aziendale
 Art. 67
 
-Regolamento aziendale stabilito per convenzione
-o emanato dal datore di lavoro
+Regolamento aziendale stabilito per convenzione o emanato dal
+datore di lavoro
 (art. 37 LL)
 
 1 La delegazione dei lavoratori è eletta liberamente se l’elezione è avvenuta secondo
@@ -1718,8 +1717,8 @@ ai lavoratori.
 Sezione 2: Ulteriori obblighi nei confronti dei lavoratori
 Art. 69
 
-Comunicazione degli orari di lavoro e delle disposizioni
-di protezione
+Comunicazione degli orari di lavoro e delle disposizioni di
+protezione
 (art. 47 cpv. 1 LL)
 
 1 I lavoratori vanno chiamati a partecipare alla pianificazione degli orari di lavoro
@@ -1812,7 +1811,7 @@ la durata (giornaliera e settimanale) del lavoro effettivamente svolto, inclusi
 il lavoro compensativo e il lavoro straordinario nonché la loro posizione
 sull’arco della giornata;
 
-LF sul lavoro. O 1
+Legge sul lavoro. O 1
 
 d.
 
@@ -1856,6 +1855,99 @@ scadenza della loro validità.
 mentari, sempreché sia necessario per l’adempimento dei loro compiti. Se necessario
 ai fini dell’inchiesta, l’autorità competente può disporne. Al termine dell’inchiesta,
 essi vanno restituiti al datore di lavoro.
+Art. 73a26
+
+Rinuncia alla registrazione della durata del lavoro
+(art. 46 LL)
+
+1 Le parti sociali possono prevedere, in un contratto collettivo di lavoro, che gli
+
+elenchi e gli atti non contengano i dati di cui all’articolo 73 capoverso 1 lettere c–e
+nonché h se i lavoratori interessati:
+a.
+
+dispongono di un’ampia autonomia nel loro lavoro e sono prevalentemente
+liberi di stabilire i propri orari di lavoro;
+
+b.
+
+percepiscono un reddito annuo lordo, bonus compresi, superiore a 120 000
+franchi, ridotto proporzionalmente in caso di impiego a tempo parziale; e
+
+c.
+
+hanno convenuto individualmente in forma scritta che rinunciano alla registrazione della durata del lavoro.
+
+2 L’importo di cui al capoverso 1 lettera b è adeguato all’evoluzione dell’importo
+
+massimo del guadagno assicurato secondo la LAINF.
+3 La convenzione di cui al capoverso 1 lettera c può essere revocata ogni anno dal
+
+lavoratore o dal datore di lavoro.
+4 Il contratto collettivo di lavoro deve essere sottoscritto dalla maggioranza delle
+
+organizzazioni rappresentative dei lavoratori, in particolare del settore o
+dell’azienda, e prevedere quanto segue:
+a.
+
+26
+
+misure specifiche per garantire la protezione della salute e l’osservanza della
+durata del riposo stabilita per legge;
+Introdotto dal n. I dell’O del 4 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4809).
+
+27
+
+822.111
+b.
+
+Tutela dei lavoratori
+
+l’obbligo del datore di lavoro di designare un servizio interno preposto alle
+questioni concernenti la durata del lavoro.
+
+5 Il datore di lavoro tiene a disposizione delle autorità d’esecuzione e di vigilanza il
+
+contratto collettivo di lavoro, le convenzioni di rinuncia individuali e un elenco dei
+lavoratori che hanno rinunciato alla registrazione della durata del lavoro e nel quale
+è riportato anche il loro reddito annuo lordo.
+Art. 73b27
+
+Registrazione semplificata della durata del lavoro
+(art. 46 LL)
+
+1 La rappresentanza dei lavoratori di un settore o di un’azienda o, in sua assenza, la
+
+maggioranza dei lavoratori di un’azienda può convenire con il datore di lavoro che,
+per i lavoratori liberi di stabilire in misura significativa i propri orari di lavoro,
+debba essere registrata unicamente la durata giornaliera del lavoro effettivamente
+svolto. In caso di lavoro notturno e domenicale vanno inoltre documentati l’inizio e
+la fine degli impieghi.
+2 La convenzione deve prevedere quanto segue:
+
+a.
+
+le categorie di lavoratori a cui si applica la registrazione semplificata della
+durata del lavoro;
+
+b.
+
+disposizioni speciali concernenti l’osservanza delle disposizioni sulla durata
+del lavoro e del riposo;
+
+c.
+
+una procedura paritetica per verificare l’osservanza della convenzione.
+
+3 Nelle aziende che occupano meno di 50 lavoratori la registrazione semplificata
+
+della durata del lavoro secondo il capoverso 1 può anche essere convenuta individualmente in forma scritta tra il datore di lavoro e il lavoratore. Nella convenzione
+vanno menzionate le disposizioni sulla durata del lavoro e del riposo vigenti. Deve
+inoltre essere svolto e documentato annualmente un colloquio di fine anno concernente l’onere lavorativo.
+4 Nonostante l’esistenza di una simile convenzione, i lavoratori interessati sono
+liberi di registrare i dati di cui all’articolo 73 capoverso 1 lettere c–e. Il datore di
+lavoro mette a disposizione uno strumento adeguato a tale scopo.
+
 Art. 74
 
 Attestato d’età
@@ -1869,6 +1961,16 @@ delle autorità d’esecuzione e di vigilanza.
 di nascita o di origine o, per gli stranieri nati fuori della Svizzera, dalla competente
 autorità di polizia.
 
+27
+
+28
+
+Introdotto dal n. I dell’O del 4 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4809).
+
+Legge sul lavoro. O 1
+
+822.111
+
 Capitolo 7: Attribuzioni e organizzazione delle autorità
 Sezione 1: Confederazione
 Art. 75
@@ -1878,22 +1980,11 @@ Segreteria di Stato dell'economia
 
 1 La SECO è il servizio della Confederazione preposto alla protezione dei lavoratori.
 
-Esso esplica in particolare i seguenti compiti:26
+Esso esplica in particolare i seguenti compiti:28
 a.
-
-26
 
 controlla e coordina l’applicazione della legge da parte dei Cantoni e vigila
 sull’uniformità dell’applicazione del diritto;
-
-Nuovo testo giusta il n. I dell’O del 24 apr. 2002, in vigore dal 1° giu. 2002
-(RU 2002 1347).
-
-27
-
-822.111
-
-Tutela dei lavoratori
 
 b.
 
@@ -1935,7 +2026,7 @@ nelle amministrazioni pubbliche;
 j.
 
 applica la procedura di approvazione dei piani giusta gli articoli 7 e 8 della
-legge nell’ambito del coordinamento della procedura federale giusta l’articolo 62a – 62c della legge federale del 21 marzo 199727 sull’organiz-zazione
+legge nell’ambito del coordinamento della procedura federale giusta l’articolo 62a – 62c della legge federale del 21 marzo 199729 sull’organiz-zazione
 del Governo e dell’Amministrazione.
 
 2 Sempreché lo esigano i compiti di cui al capoverso 1, la SECO ha accesso a tutte le
@@ -1947,7 +2038,20 @@ parzialmente taluni compiti di un Cantone quando per mancanza di personale, di
 mezzi o della necessaria formazione, il Cantone non è in grado di assolverli.
 4 La SECO può prescrivere moduli uniformi per domande, permessi e approvazioni.
 
-Art. 7628
+28
+29
+
+Nuovo testo giusta il n. I dell’O del 24 apr. 2002, in vigore dal 1° giu. 2002
+(RU 2002 1347).
+RS 172.010
+
+29
+
+822.111
+
+Tutela dei lavoratori
+
+Art. 7630
 Art. 77
 
 Decisioni della SECO e misure sostitutive
@@ -1962,23 +2066,11 @@ legale. In caso di pericolo imminente, egli può emanare decisioni a titolo prev
 misure preventive vanno confermate e motivate successivamente. Al datore di
 lavoro va impartito un termine entro il quale deve ristabilire l’ordine legale e darne
 conferma.
-27
-28
-
-28
-
-RS 172.010
-Abrogato dal n. I dell’O del 6 lug. 2011, con effetto dal 1° ago. 2011 (RU 2011 3381).
-
-LF sul lavoro. O 1
-
-822.111
-
 3 Se entro il termine legale, il datore di lavoro non ottempera alle decisioni o alle
 
 misure imposte, la SECO adotta le misure che si impongono a spese del datore di
 lavoro e pronuncia le sanzioni penali appropriate.
-4 …29
+4 …31
 
 Art. 78
 
@@ -1999,6 +2091,12 @@ Compiti
 1 Sempreché l’esecuzione della legge e delle ordinanze non sia riservata alla Confe-
 
 derazione, essa spetta alle autorità cantonali le quali devono in particolare:
+
+30
+31
+
+30
+
 a.
 
 eseguire controlli nelle aziende sull’osservanza delle prescrizioni della legge
@@ -2015,6 +2113,13 @@ c.
 informare i datori di lavoro, i lavoratori, le loro organizzazioni nonché altre
 organizzazioni professionali e servizi interessati su questioni d’attualità e
 relativi sviluppi.
+Abrogato dal n. I dell’O del 6 lug. 2011, con effetto dal 1° ago. 2011 (RU 2011 3381).
+Abrogato dal n. IV 37 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del
+diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
+
+Legge sul lavoro. O 1
+
+822.111
 
 2 I Cantoni provvedono affinché:
 
@@ -2037,21 +2142,9 @@ d.
 le condizioni di assunzione di tali persone conferiscano loro la sicurezza
 indispensabile all’esercizio dell’attività e garantiscano la loro indipendenza.
 
-3 La SECO emana direttive circa il livello qualitativo della formazione e del perfezionamento professionale e il numero delle persone preposte alla vigilanza da im-
-
-29
-
-Abrogato dal n. IV 37 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del
-diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
-
-29
-
-822.111
-
-Tutela dei lavoratori
-
-piegare per ogni Cantone in funzione del numero delle aziende, dei compiti legali da
+3 La SECO emana direttive circa il livello qualitativo della formazione e del perfezionamento professionale e il numero delle persone preposte alla vigilanza da impiegare per ogni Cantone in funzione del numero delle aziende, dei compiti legali da
 adempiere e della loro complessità.
+
 Art. 80
 
 Comunicazioni e rapporti
@@ -2091,7 +2184,18 @@ dell’anno di riferimento.
 4 L’autorità cantonale trasmette alla SECO una copia dei permessi concernenti la
 
 durata del lavoro da essa rilasciati e lo informa delle decisioni e dei provvedimenti
-presi conformemente agli articoli 51 capoversi 2 e 3, 52 e 53 della legge.30
+presi conformemente agli articoli 51 capoversi 2 e 3, 52 e 53 della legge.32
+
+32
+
+Nuovo testo giusta il n. I dell’O del 24 apr. 2002, in vigore dal 1° giu. 2002
+(RU 2002 1347).
+
+31
+
+822.111
+
+Tutela dei lavoratori
 
 Sezione 3: Commissione federale del lavoro
 Art. 81
@@ -2113,26 +2217,11 @@ le associazioni padronali e dei lavoratori, entrambe con sette membri;
 
 d.
 
-le organizzazioni femminili con un membro.31
+le organizzazioni femminili con un membro.33
 
 2 La presidenza è assunta dal direttore della Direzione del lavoro della SECO o dal
 
 suo supplente.
-
-30
-31
-
-30
-
-Nuovo testo giusta il n. I dell’O del 24 apr. 2002, in vigore dal 1° giu. 2002
-(RU 2002 1347).
-Nuovo testo giusta il n. I dell’O del 6 lug. 2011, in vigore dal 1° ago. 2011
-(RU 2011 3381).
-
-LF sul lavoro. O 1
-
-822.111
-
 3 I membri sono eletti per la corrispondente durata del periodo amministrativo appli-
 
 cabile alle autorità federali.
@@ -2152,6 +2241,7 @@ Obbligo del segreto
 (art. 44 LL)
 
 1 L’obbligo del segreto giusta l’articolo 44 della legge riguarda anche le autorità di
+
 vigilanza e di esecuzione della legge, i membri della Commissione federale del
 lavoro, i periti e gli ispettori specializzati ai quali si ricorre.
 2 Se si ricorre a periti e a ispettori specializzati, questi vanno resi attenti per scritto al
@@ -2166,6 +2256,17 @@ Comunicazione di dati personali degni di particolare protezione
 
 stanze, non è evidentemente al corrente della comunicazione di dati che la riguardano, è necessario notificarle la comunicazione e l’effettiva estensione dei suoi dati
 personali, accordandole inoltre l’opportunità di esprimersi in merito.
+33
+
+32
+
+Nuovo testo giusta il n. I dell’O del 6 lug. 2011, in vigore dal 1° ago. 2011
+(RU 2011 3381).
+
+Legge sul lavoro. O 1
+
+822.111
+
 2 È possibile rinunciare ad accordare il diritto di essere ascoltato prima della comunicazione dei dati qualora sussista il pericolo che vengano lesi i diritti o importanti
 interessi di terzi o che venga impedito l’adempimento di compiti legali, oppure se,
 entro i termini, l’interessato non si manifesta o è introvabile.
@@ -2182,15 +2283,10 @@ viene presupposto se la comunicazione dei dati è molto urgente per il destinata
 avviene nell’interesse della persona in questione e una sua presa di posizione non
 giungerebbe entro il termine utile.
 
-31
-
-822.111
 Art. 84
 
-Tutela dei lavoratori
-
-Comunicazione in caso di dati personali non degni
-di particolare protezione
+Comunicazione in caso di dati personali non degni di particolare
+protezione
 (art. 44a LL)
 
 1 La comunicazione generale di dati personali non degni di particolare protezione è
@@ -2201,14 +2297,17 @@ personali non degni di particolare protezione, qualora si possa far valere un in
 pubblico o un interesse privato superiore.
 
 Sezione 2: Sistemi di informazione e di documentazione
-Art. 8532
+Art. 8534
 
 Sistema di informazione e di documentazione della Confederazione
-(art. 44b LL e. 96 LAINF)
+(art. 44b LL e 96 LAINF)
 
 1 La SECO, nell’ambito della sua attività di vigilanza e di esecuzione, gestisce un
 
 sistema automatizzato di informazione e di documentazione per:
+
+34
+
 a.
 
 i permessi concernenti la durata del lavoro;
@@ -2227,6 +2326,15 @@ d.
 la banca dati inerente all’esecuzione, gestita dalla Commissione federale di
 coordinamento per la sicurezza sul lavoro (CFSL), che contiene in particolare dati sull’attività d’ispezione degli organi d’esecuzione della legge e
 della LAINF;
+
+Nuovo testo giusta il n. I dell’O del 6 mag. 2009, in vigore dal 1° giu. 2009
+(RU 2009 2399).
+
+33
+
+822.111
+
+Tutela dei lavoratori
 
 e.
 
@@ -2258,20 +2366,9 @@ la data di registrazione nel sistema e la data di cancellazione.
 
 a.
 
-32
-
-32
-
 i piani, le descrizioni dei piani, le approvazioni dei piani e i permessi
 d’esercizio nell’ambito della procedura di cui all’articolo 7 capoverso 4 della
 legge;
-
-Nuovo testo giusta il n. I dell’O del 6 mag. 2009, in vigore dal 1° giu. 2009
-(RU 2009 2399).
-
-LF sul lavoro. O 1
-
-822.111
 
 b.
 
@@ -2286,7 +2383,7 @@ d.
 le decisioni, le valutazioni dei rischi, le perizie, le denunce e le sentenze
 penali.
 
-Art. 8633
+Art. 8635
 
 Sistemi di informazione e di documentazione dei Cantoni
 (art. 44b LL)
@@ -2310,7 +2407,7 @@ c.
 i piani, le descrizioni dei piani, le approvazioni dei piani e i permessi
 d’esercizio.
 
-Art. 8734
+Art. 8736
 
 Scambio di dati e sicurezza dei dati
 (art. 44 cpv. 2, 44a e 44b LL)
@@ -2322,8 +2419,21 @@ l’adempimento dei loro compiti legali. L’autorità cantonale comunica immedi
 2 Le autorità della Confederazione e dei Cantoni possono connettere i loro sistemi
 
 automatizzati di informazione e di documentazione.
-3 Esse si accordano reciprocamente, laddove esista una simile connessione, l’accesso
+35
+36
 
+34
+
+Nuovo testo giusta il n. I dell’O del 6 mag. 2009, in vigore dal 1° giu. 2009
+(RU 2009 2399).
+Nuovo testo giusta il n. I dell’O del 6 mag. 2009, in vigore dal 1° giu. 2009
+(RU 2009 2399).
+
+Legge sul lavoro. O 1
+
+822.111
+
+3 Esse si accordano reciprocamente, laddove esista una simile connessione, l’accesso
 nella procedura di richiamo a tutti i dati non degni di una particolare protezione.
 4 La SECO e i Cantoni prendono le misure necessarie affinché i terzi non autorizzati
 
@@ -2341,20 +2451,7 @@ la gestione spetta all’autorità cantonale competente.
 della loro validità, sempreché non debbano essere consegnati all’Archivio federale.
 Tale scadenza non vale per i dati resi anonimi, elaborati per scopi di pianificazione,
 ricerca o statistica.
-33
-34
-
-Nuovo testo giusta il n. I dell’O del 6 mag. 2009, in vigore dal 1° giu. 2009
-(RU 2009 2399).
-Nuovo testo giusta il n. I dell’O del 6 mag. 2009, in vigore dal 1° giu. 2009
-(RU 2009 2399).
-
-33
-
-822.111
 Art. 89
-
-Tutela dei lavoratori
 
 Protezione dei dati
 (art. 16 cpv. 2 LPD, art. 44-46 LL)
@@ -2372,32 +2469,29 @@ informazione è disciplinata dalla legge del 19 giugno 1992 sulla protezione dei
 Capitolo 9: Disposizioni finali
 Sezione 1: Diritto previgente: abrogazione
 Art. 91
-L’ordinanza 1 del 14 gennaio 196635 concernente la legge sul lavoro è abrogata.
+L’ordinanza 1 del 14 gennaio 196637 concernente la legge sul lavoro è abrogata.
+
+37
+
+[RU 1966 85, 1969 81 n. II lett. E n. 1 376, 1972 800, 1974 1817, 1977 2367, 1978 1707,
+1979 643, 1989 2483, 2000 187 art. 22 cpv. 1 n. 8]
+
+35
+
+822.111
+
+Tutela dei lavoratori
 
 Sezione 2: Disposizioni transitorie
 Art. 92
 
-Permessi concernenti la durata del lavoro rilasciati in virtù
-del diritto anteriore
+Permessi concernenti la durata del lavoro rilasciati in virtù del diritto
+anteriore
 
 I permessi concernenti la durata del lavoro rilasciati in virtù del diritto anteriore
 rimangono in vigore fino alla loro scadenza, tuttavia la più tardi fino al 31 marzo
 2003.
-Art. 9336
-
-35
-36
-
-34
-
-[RU 1966 85, 1969 81 n. II lett. E n. 1 376, 1972 800, 1974 1817, 1977 2367, 1978 1707,
-1979 643, 1989 2483, 2000 187 art. 22 cpv. 1 n. 8]
-Abrogato dal n. IV 37 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del
-diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
-
-LF sul lavoro. O 1
-
-822.111
+Art. 9338
 
 Sezione 3: Entrata in vigore
 Art. 94
@@ -2406,47 +2500,62 @@ Art. 94
 
 (art. 83–91) entrano in vigore contemporaneamente alla legge federale del 24 marzo
 2000 concernente l’istituzione e l’adeguamento di basi legali per il trattamento di
-dati personali37.
+dati personali39.
 
-37
+38
+39
 
+36
+
+Abrogato dal n. IV 37 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del
+diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
 RU 2000 1891. Questa L è entrata in vigore il 1° set. 2000.
 
-35
+822.111
+
+Legge sul lavoro. O 1
+
+Allegato
+(art. 28 cpv. 4)
+
+Indispensabilità tecnica o economica del lavoro notturno o
+domenicale per singoli processi lavorativi
+Per i seguenti processi lavorativi, il lavoro notturno o domenicale regolare o periodico è ritenuto indispensabile nella misura indicata:
+
+1. Lavorazione del latte:
+lavoro notturno e domenicale per prendere in consegna, trattare e trasformare il latte
+e per i relativi lavori di filtratura.
+
+2. Molitura:
+lavoro notturno per il servizio degli impianti di molitura.
+
+3. Fabbricazione di paste alimentari:
+lavoro notturno per gli impianti di produzione automatizzati, inclusi quelli di essiccazione.
+
+4. Confezione di prodotti di panetteria e di pasticceria:
+lavoro notturno per la produzione.
+
+5. Fabbricazione della birra:
+lavoro notturno e domenicale per la masteria e per il processo di fermentazione.
+
+6. Fabbricazione di carta, di cartone e di cellulosa:
+lavoro notturno per l’intera produzione dei prodotti di base.
+
+7. Tipografie:
+lavoro notturno e lavoro domenicale per stampare i quotidiani e i settimanali.
+
+37
 
 822.111
 
 Tutela dei lavoratori
 
-Allegato
-(art. 28 cpv. 4)
-
-Indispensabilità tecnica o economica del lavoro notturno
-o domenicale per singoli processi lavorativi
-Per i seguenti processi lavorativi, il lavoro notturno o domenicale regolare o periodico è ritenuto indispensabile nella misura indicata:
-1. Lavorazione del latte:
-lavoro notturno e domenicale per prendere in consegna, trattare e trasformare il latte
-e per i relativi lavori di filtratura.
-2. Molitura:
-lavoro notturno per il servizio degli impianti di molitura.
-3. Fabbricazione di paste alimentari:
-lavoro notturno per gli impianti di produzione automatizzati, inclusi quelli di essiccazione.
-4. Confezione di prodotti di panetteria e di pasticceria:
-lavoro notturno per la produzione.
-5. Fabbricazione della birra:
-lavoro notturno e domenicale per la masteria e per il processo di fermentazione.
-6. Fabbricazione di carta, di cartone e di cellulosa:
-lavoro notturno per l’intera produzione dei prodotti di base.
-7. Tipografie:
-lavoro notturno e lavoro domenicale per stampare i quotidiani e i settimanali.
 8. Lavorazione di materie plastiche e fabbricazione di fogli mediante
-stampaggio a iniezione, soffiatura, estrusione, inclusi i processi di affinamento
-direttamente connessi:
+stampaggio a iniezione, soffiatura, estrusione, inclusi i processi di
+affinamento direttamente connessi:
 lavoro notturno per tutti i processi di fabbricazione diretti.
+
 9. Processi lavorativi chimici, chimico-fisici e biologici:
-
-36
-
 –
 
 lavoro notturno e domenicale per processi che motivi tecnici impediscono di
@@ -2455,10 +2564,6 @@ interrompere;
 –
 
 lavoro notturno e domenicale per l’esecuzione di esperimenti tecnici o scientifici di lunga durata;
-
-LF sul lavoro. O 1
-
-822.111
 
 –
 
@@ -2489,15 +2594,23 @@ nobilitazione direttamente connessi.
 lavoro notturno e domenicale per tutti i processi di macerazione e di calcinazione e
 la sorveglianza degli impianti di flusso delle materie prime e di deflusso dei prodotti
 finiti.
+
 12. Industria ceramica (laterizi, fabbricazione della ceramica e della
 porcellana):
 lavoro notturno e domenicale per processi di cottura e di essiccazione.
+
 13. Metallurgia:
 lavoro notturno
 –
 
+38
+
 per il servizio dei forni elettrici di fusione, dei forni di preriscaldamento e
 degli impianti direttamente connessi;
+
+Legge sul lavoro. O 1
+
+822.111
 
 –
 
@@ -2513,21 +2626,24 @@ per la saldatura di grandi pezzi che motivi tecnici impediscono di interrompere;
 per il servizio degli impianti di pressofusione e di estrusione;
 
 lavoro notturno e domenicale per il servizio degli impianti di trattamento termico.
+
 14. Trafori e gallerie:
 lavoro notturno e domenicale per lavori di avanzamento e di sicurezza.
+
 15. Orologeria:
 lavoro domenicale parziale per la verifica dei movimenti d’orologeria meccanici e
 automatici, per la successiva regolazione e per l’esame dei cronometri.
 
-37
-
-822.111
-
-Tutela dei lavoratori
-
 16. Industria elettronica:
 lavoro notturno e domenicale per la produzione di circuiti integrati (microelettronica).
+
 17. Vetreria:
 lavoro notturno e domenicale per la trasformazione del materiale grezzo in vetro.
 
-38
+39
+
+822.111
+
+40
+
+Tutela dei lavoratori
