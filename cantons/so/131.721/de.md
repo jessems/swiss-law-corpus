@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "131.721"
 title: "Verordnung zum Gesetz über den direkten Finanzausgleich"
 lang: "de"
-version: "2010-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/131.721/versions/3701/show_as_json"
+version: "2016-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/131.721/versions/4447/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32120"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung zum Gesetz über den direkten Finanzausgleich
 
 (Finanzausgleichsverordnung)
 
-Vom 01.04.2003 (Stand 01.01.2010)
+Vom 01.04.2003 (Stand 01.01.2016)
 
 Der Regierungsrat des Kantons Solothurn
 
@@ -362,6 +362,8 @@ beschliesst:
 
 # 3. Übergangs- und Schlussbestimmungen
 
+## 3.1. Übergangsbestimmungen\*
+
 ###### § 35 Anspruch auf Investitionsbeiträge nach altem Recht (§ 98<sup>bis</sup> Abs. 2 FAG)
 
 <sup>1</sup> Gesuche, welche bis 31. Dezember 2003 bei der zuständigen Stelle eingereicht werden, werden nach altem Recht behandelt, sofern eine vollständige Schlussabrechnung bis 31. Dezember 2006 vorliegt.
@@ -376,6 +378,14 @@ beschliesst:
 
 <sup>1</sup> Die Änderungen wurden in den entsprechenden Erlassen nachgeführt.
 
+## 3.2. Übergangsbestimmungen zur Teilrevision vom 16. Dezember 2014\*
+
+###### § 37<sup>bis</sup>\* Geltungsbereich
+
+<sup>1</sup> Mit dem Inkraftreten der Verordnung über den Finanz- und Lastenausgleich der Einwohnergemeinden (Finanz- und Lastenausgleichsverordnung, FILAV EG) vom 16. Dezember 2014[^6] hat die vorliegende Verordnung für die Einwohnergemeinden keine Geltung mehr.
+
+## 3.3. Schlussbestimmungen\*
+
 ###### § 38 Inkrafttreten der Finanzausgleichsverordnung
 
 <sup>1</sup> Diese Verordnung tritt mit Ausnahme von § 12 Absatz 1 am 1. Januar 2004 in Kraft.\*
@@ -388,7 +398,7 @@ beschliesst:
 
 ###### § 38<sup>bis</sup>\* Aufhebung des bisherigen Rechts
 
-<sup>1</sup> Die Verordnung zum Gesetz über den direkten Finanzausgleich vom 28. Januar 1986[^6] ist aufgehoben.
+<sup>1</sup> Die Verordnung zum Gesetz über den direkten Finanzausgleich vom 28. Januar 1986[^7] ist aufgehoben.
 
 Die Einspruchsfrist ist am 26. Juni 2003 unbenutzt abgelaufen.
 
@@ -405,6 +415,10 @@ GS 98, 93
 | 21.10.2003 | 01.01.2004 | § 38 Abs. 2 | geändert | - |
 | 21.10.2003 | 01.01.2004 | § 38<sup>bis</sup> | eingefügt | - |
 | 07.09.2010 | 01.01.2010 | § 24<sup>bis</sup> | eingefügt | - |
+| 16.12.2014 | 01.01.2016 | Titel 3.1. | eingefügt | GS 2014, 70 |
+| 16.12.2014 | 01.01.2016 | Titel 3.2. | eingefügt | GS 2014, 70 |
+| 16.12.2014 | 01.01.2016 | § 37<sup>bis</sup> | eingefügt | GS 2014, 70 |
+| 16.12.2014 | 01.01.2016 | Titel 3.3. | eingefügt | GS 2014, 70 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -412,6 +426,10 @@ GS 98, 93
 |---|---|---|---|---|
 | Erlass | 01.04.2003 | 01.01.2004 | Erstfassung | GS 98, 93 |
 | § 24<sup>bis</sup> | 07.09.2010 | 01.01.2010 | eingefügt | - |
+| Titel 3.1. | 16.12.2014 | 01.01.2016 | eingefügt | GS 2014, 70 |
+| Titel 3.2. | 16.12.2014 | 01.01.2016 | eingefügt | GS 2014, 70 |
+| § 37<sup>bis</sup> | 16.12.2014 | 01.01.2016 | eingefügt | GS 2014, 70 |
+| Titel 3.3. | 16.12.2014 | 01.01.2016 | eingefügt | GS 2014, 70 |
 | § 38 Abs. 1 | 21.10.2003 | 01.01.2004 | geändert | - |
 | § 38 Abs. 2 | 21.10.2003 | 01.01.2004 | geändert | - |
 | § 38<sup>bis</sup> | 21.10.2003 | 01.01.2004 | eingefügt | - |
@@ -421,4 +439,5 @@ GS 98, 93
 [^3]: BGS 711.41.
 [^4]: BGS 131.1.
 [^5]: BGS 131.722.
-[^6]: GS 90, 340 (BGS 131.721).
+[^6]: BGS 131.731.
+[^7]: GS 90, 340 (BGS 131.721).
