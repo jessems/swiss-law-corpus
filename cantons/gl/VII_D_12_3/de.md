@@ -3,1399 +3,643 @@ jurisdiction: "GL"
 number: "VII D/12/3"
 title: "Verordnung über die Gebühren im Strassenverkehr und in der Schifffahrt"
 lang: "de"
-version: "2014-09-01"
-source: "https://www.lexfind.ch/tolv/36496/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/36499/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7272"
 format: "pdf"
 ---
 
 VII D/12/3
 Verordnung über die Gebühren im Strassenverkehr und
-in der Schifffahrt *
-Vom 8. Juli 2004 (Stand 1. September 2014)
+in der Schifffahrt
+(Strassen- und Schifffahrtsgebührenverordnung, StrGebV)
+Vom 17. November 2015 (Stand 1. Januar 2016)
 
-(Erlassen vom Regierungsrat am 8. Juli 2004)
+Der Regierungsrat,
+gestützt auf Artikel 11 Absatz 2 des Einführungsgesetzes zum Bundesgesetz über den Strassenverkehr 1) und Artikel 8 des Einführungsgesetzes zum
+Bundesgesetz über die Binnenschifffahrt2),
+verordnet:
 
 1. Allgemeines
 Art. 1
 
-Grundsatz
+Grundsätze
 
 1
 
-Die Gebühren haben die Kosten für die amtlichen Verrichtungen im Zusammenhang mit dem Strassenverkehr zu decken.
+Die Gebühren haben die Kosten für die Dienstleistungen im Zusammenhang mit dem Strassenverkehr und der Schifffahrt zu decken.
+2
+Die einzelne Gebühr muss in einem angemessenen Verhältnis zu den
+Kosten einer Leistung stehen.
+3
+Der Gebührenpflicht unterliegen die in dieser Verordnung aufgeführten
+Dienstleistungen des Strassenverkehrs- und Schifffahrtsamts.
+4
+Invalide sind von der Bezahlung von Prüfungsgebühren und Abklärungen
+für die Verkehrszulassung befreit, nicht aber von den Gebühren für Ausweise und Bewilligungen.
 Art. 2
 
-Rechnungsstellung, Bezahlung
+Prüfungsgebühren
 
 1
 
-Gebühren werden in der Regel mit Rechnung erhoben.
+Die Gebühren für die Prüfung von Fahrzeugführerinnen und -führern sowie
+von Fahrzeugen bemessen sich nach dem für die entsprechende Dienstleis tung nötigen Zeitaufwand.
 2
-Für die Bezahlung gilt eine Frist von 30 Tagen.
+Das Strassenverkehrs- und Schifffahrtsamt legt den entsprechenden
+Norm-Zeitaufwand für die Dienstleistungen fest und macht eine Zusammenstellung derselben in der jeweils geltenden Fassung in angemessener Weise
+bekannt. Wo keine einheitliche Dauer normiert ist, gilt die effektiv benötigte
+Zeit.
 3
-Gebühren können auch durch Vorauszahlung, Barzahlung oder Nachnahmezustellung erhoben werden.
-4
-Der geschuldete Betrag ist auf einmal und in einem Betrag zu bezahlen.
-Art. 3
+Der Stundenansatz beträgt für:
+a.
+Führerprüfungen:
+120 Fr.
+b.
+Fahrzeugprüfungen:
+158 Fr.
 
-Zahlungsverzug
+1)
+2)
 
-1
+GS VII D/11/1
+GS VII D/4/1
 
-Bei Zahlungsverzug wird nach erfolgter Mahnung das Betreibungsverfahren eingeleitet.
-2
-Weitere Dienstleistungen des Strassenverkehrs- und Schifffahrtsamtes
-werden erst nach Begleichung des geschuldeten Betrages und nur gegen
-Barzahlung erbracht.
-3
-Der Halter hat nebst dem geschuldeten Betrag auch die entsprechenden
-Bearbeitungs- und Entzugsgebühren zu entrichten.
-Art. 4
-
-Verrechnung, Rückerstattung, Verjährung
-
-1
-
-Guthaben können mit allfälligen Forderungen verrechnet und zurückerstattet werden, wenn das Guthaben nach Abzug der Spesen mehr als 10 Franken beträgt.
-2
-Noch nicht zurückbezahlte Guthaben innerhalb der gleichen Schildnummer
-werden bei der nächsten Rechnungsstellung verrechnet.
-3
-Forderungen und Guthaben verjähren fünf Jahre nach Ablauf des Kalenderjahres, in dem sie fällig wurden.
-Art. 5
-
-Barauslagen, Kostenvorschuss
-
-1
-
-Entstandene Kosten für medizinische oder verkehrspsychologische Gutachten, Strafregisterauszüge usw. können der betroffenen Person auferlegt
-werden. Zudem kann ein angemessener Kostenvorschuss erhoben werden.
-SBE IX/3 150
+SBE 2015 52
 
 1
 
 VII D/12/3
-2. Strassenverkehr
-Art. 6
+Art. 3
 
-Führerausweise und Fahrerkarten Digitaler Fahrtenschreiber
-(DFS) *
+Anderweitige Gebühren
 
 1
 
-Für Führerausweise werden Gebühren wie folgt erhoben (alle Tarifbeträge
-in Fr.):
-1.
-Ausstellung Führerausweis im Kreditkartenformat (FAK)
-65.—
-2.
-Ersatz FAK in Folge Verlust oder Änderungen irgendwelcher Art 45.—
-3.
-Lernfahrausweis
-80.—
-4.
-Lernfahrausweis stornieren
-30.—
-5. * ……
-6.
-Internationaler Führerausweis
-60.—
-7.
-Bewilligung Führung Mofa vor 14. Altersjahr
-40.— bis 120.—
-8.
-Umschreibung eines ausländischen Führerausweises (inkl. Gesuchund Ausweisprüfung)
-100.— bis 400.—
-9. * Fahrerkarte DFS (nur in Verbindung mit FAK erhältlich)
-30.—
+Für Expertisen, Bescheinigungen, aufwändigere Abklärungen, Kanzleiarbeiten sowie ausserhalb des Strassenverkehrs- und Schifffahrtsamts erbrachte Dienstleistungen beträgt der Stundenansatz 120 Franken.
+Art. 4
+
+Zahlungsmodalität, Fälligkeit
+
+1
+
+Gebühren werden durch Barzahlung einkassiert.
+2
+Das Strassenverkehrs- und Schifffahrtsamt entscheidet über die Zulassung
+anderer Zahlungsarten.
+3
+Die Fälligkeit bei Bezahlung mit Rechnung tritt innert 30 Tagen seit Zustellung der Rechnung ein.
+Art. 5
+
+Säumigkeit, Mahnwesen
+
+1
+
+Säumige Gebührenschuldner werden unter Ansetzung einer Nachfrist gemahnt. Nach Ablauf der zweiten Nachfrist werden, wo das Bundesrecht es
+zulässt, die Kontrollschilder eingezogen und die Betreibung unter Kostenfolge eingeleitet.
+2
+Für die Ausstellung der zweiten Mahnung ist vom Schuldner eine Mahngebühr von 30 Franken geschuldet.
+3
+Weitere Dienstleistungen des Strassenverkehrs- und Schifffahrtsamts werden erst nach Begleichung des geschuldeten Betrags und nur gegen Barzahlung erbracht.
+Art. 6
+
+Verjährung
+
+1
+
+Ansprüche aus dieser Verordnung verjähren innert drei Jahren seit der Fälligkeit der Gebührenforderung.
 Art. 7
+1
+
+Barauslagen, Kostenvorschuss
+
+Entstandene Kosten und Barauslagen können der Person übertragen werden, die diese verursacht oder veranlasst hat.
+2
+Das Strassenverkehrs- und Schifffahrtsamt kann von einer Person, welche
+eine Dienstleistung beansprucht, einen Vorschuss für die aufzuerlegenden
+Gebühren erheben, wenn sie mit der Bezahlung von rechtskräftig geschuldeten Abgaben im Verzug ist oder der begründete Verdacht besteht, dass
+die Gebühr nicht bezahlt wird.
+
+2
+
+VII D/12/3
+2. Strassenverkehr
+Art. 8
+
+Führerausweise
+
+1
+
+Für das Ausstellen von Führerausweisen werden folgende Gebühren erhoben:
+a.
+Führerausweis im Kreditkartenformat (FAK):
+55 Fr.
+b.
+Ersatz FAK infolge Verlusts oder Änderungen:
+30 Fr.
+c.
+Lernfahrausweis:
+50 Fr.
+d.
+Gesuchsbearbeitung Lernfahrausweis:
+25 Fr.
+e.
+Internationaler Führerausweis:
+40 Fr.
+f.
+Umschreiben ausländischer Führerausweis inklusive Gesuchs- und
+Ausweisprüfung:
+100 bis 400 Fr.
+Art. 9
 
 Führerprüfungen
 
 1
 
-Für Führerprüfungen werden Gebühren wie folgt erhoben:
-1.
-Theorieprüfungen inkl. Zusatztheorie
+Für das Durchführen von Führerprüfungen werden folgende Gebühren erhoben:
 a.
-Gruppenprüfung alle Kategorien
-b.
-Einzelprüfung
-2.
-Erklärungen / Einsicht negative Theorieprüfungen
-3.
-Fahrprüfungen, Kontrollfahrten
-a.
-Kategorie A, A1
-b.
-Kategorie B/BE, B1, C1, C1E, D1E/DE, F
-c.
-Kategorie C, D1, CE
-d.
-Kategorie D
-e.
-Kategorie M
-4.
-Bewilligung / Bestätigung
-a.
-Bewilligung Ablegen Führerprüfung in anderem Kanton
-b.
-Bestätigung bestandene Führerprüfung
-Art. 8
-1
-
-30.—
-120.—
-30.—
-80.—
-120.—
-180.—
-240.—
-60.—
-30.—
-30.—
-
-Administrativmassnahmen
-
-Für Administrativmassnahmen im Strassenverkehr und der Schifffahrt werden Gebühren wie folgt erhoben: *
+Theorie:
 1.
-Verweigerung, Entzug oder Aberkennung von Ausweisen sowie Fahrverbot
-200.—
+Gruppenprüfung:
+30 Fr.
 2.
-Verwarnung
-100.—
-3.
-Änderung einer Massnahme
-100.— bis 200.—
-4.
-Überprüfung Fahrtauglichkeit, Anordnung von Auflagen
-100.—
-5.
-Verkehrsunterricht zur Nachschulung
-180.— bis 300.—
-6.
-Anordnung medizinische/verkehrspsychologische Gutachten
-60.—
-2
-
-VII D/12/3
-7.
-8.
-
-Aufgebot ärztliche Kontrolluntersuchung
-Kanzlei- und Ausstellungsgebühren
-
-Art. 9
-
-30.—
-40.— bis 400.—
-
-Fahrlehrer
-
-1
-
-Für Fahrlehrerzulassungen werden Gebühren wie folgt erhoben:
-1.
-Abklärungen für Ausbildungszulassung
-240.—
-2.
-Fahrlehrerprüfung: Ansätze Interkantonale Prüfungskommission Tarif
+Einzelprüfung:
+120 Fr.
+b.
+Bestätigung bestandene Führerprüfung:
+30 Fr.
 Art. 10
 
 Fahrzeugausweise
 
 1
 
-Für Fahrzeugausweise werden Gebühren wie folgt erhoben:
+Für das Ausstellen von Fahrzeugausweisen werden folgende Gebühren erhoben:
+a.
+Motorfahrrad, Elektrovelo:
 1.
-Fahrzeugausweis
+Fahrzeugausweis:
+30 Fr.
 2.
-Mofa-Fahrzeugausweis
-3.
-Ersatzfahrzeuge
-a.
-Ausweis bis 30 Tage
+Vignette:
+4 Fr.
 b.
-Verlängerung
+andere Fahrzeuge:
+50 Fr.
 c.
-Jahresbewilligung
-4.
-Tageszulassung
-a.
-Ausweis
-b.
-Versicherungsprämie
-c.
-Steueranteil pro Tag
-5.
-Kollektiv-Fahrzeugausweis
-6.
-Technische Beschreibung über Fahrzeuge je Std.
-7.
-Versicherungswechsel je Ausweis
-Art. 11
+Ersatz Fahrzeugausweis infolge Verlusts oder Änderungen:
+30 Fr.
+d.
+Ersatzfahrzeuge:
+1.
+Fahrzeugausweis bis 30 Tage:
+50 Fr.
+2.
+Jahresbewilligung:
+300 Fr.
+e.
+Tageszulassung:
+1.
+Ausweis:
+50 Fr.
+2.
+Steueranteil pro Tag:
+10 Fr.
+f.
+Fahrzeugausweis Kollektiv oder für Export:
+50 Fr.
+g.
+Versicherungswechsel je Ausweis:
+30 Fr.
+2
+Für den Export von Fahrzeugen, für Motorfahrräder und für Tagesschilder
+werden Versicherungsprämien erhoben, die sich nach der bevorschussten
+Haftpflichtversicherungsprämie richten.
 
-60.—
-30.—
-70.—
-40.—
-300.—
-60.—
-Tarif
-10.—
-60.—
-120.—
-40.—
+3
+
+VII D/12/3
+Art. 11
 
 Fahrzeugprüfungen
 
 1
 
-Für Fahrzeugprüfungen werden Gebühren wie folgt erhoben:
-1.
-Personenwagen
+Für das Prüfen von Fahrzeugen werden neben der allgemeinen Gebühr
+gemäss Artikel 2 Absatz 3 Buchstabe b folgende Gebühren erhoben:
 a.
-nicht typengenehmigte Fahrzeuge/Chassis
+Verarbeitung ausserkantonale Fahrzeugprüfung:
+20 Fr.
 b.
-1. Inverkehrsetzung mit EU-Gesamtübereinstimmung
+Zuschlag dezentrale Fahrzeugprüfung:
+15 Fr.
 c.
-typengenehmigte Fahrzeuge; 1. Inverkehrsetzung
+Ermitteln Berechtigung für einen ökologischen Rabatt bei fehlender
+Energieeffizienzkategorie für Personenwagen:
+30 Fr.
 d.
-Halterwechsel/periodische Prüfung
-2.
-Lieferwagen
-a.
-nicht typengenehmigte Fahrzeuge/Chassis
-b.
-typengenehmigte Fahrzeuge; 1. Inverkehrsetzung
-c.
-Halterwechsel/periodische Prüfung
-3.
-Kleinbus
-a.
-nicht typengenehmigte Fahrzeuge/Chassis
-b.
-typengenehmigte Fahrzeuge; 1. Inverkehrsetzung
-c.
-Halterwechsel/periodische Prüfung
-4.
-Wohnmobil bis 3500 kg
-a.
-nicht typengenehmigte Fahrzeuge/Chassis
-b.
-typengenehmigte Fahrzeuge; 1. Inverkehrsetzung
-c.
-Halterwechsel/periodische Prüfung
-
-180.—
-126.—
-63.—
-63.—
-240.—
-120.—
-90.—
-240.—
-120.—
-90.—
-240.—
-120.—
-90.—
-3
-
-VII D/12/3
-5.
-Lastwagen
-5.a. Lastwagen bis 7500 kg
-a.
-nicht typengenehmigte Fahrzeuge/Chassis
-b.
-typengenehmigte Fahrzeuge; 1. Inverkehrsetzung
-c.
-Halterwechsel/periodische Prüfung
-5.b. Lastwagen über 7500 kg
-a.
-nicht typengenehmigte Fahrzeuge/Chassis
-b.
-typengenehmigte Fahrzeuge; 1. Inverkehrsetzung
-c.
-Halterwechsel/periodische Prüfung
-6.
-Gesellschaftswagen
-a.
-nicht typengenehmigte Fahrzeuge/Chassis
-b.
-typengenehmigte Fahrzeuge; 1. Inverkehrsetzung
-c.
-Halterwechsel/periodische Prüfung
-7.
-Motoreinachser, gewerblich
-a.
-nicht typengenehmigte Fahrzeuge/Chassis
-b.
-typengenehmigte Fahrzeuge; 1. Inverkehrsetzung
-c.
-Halterwechsel/periodische Prüfung
-8.
-Motorkarren, gewerblich
-a.
-nicht typengenehmigte Fahrzeuge/Chassis
-b.
-typengenehmigte Fahrzeuge; 1. Inverkehrsetzung
-c.
-Halterwechsel/periodische Prüfung
-9.
-Sattelmotorfahrzeug
-a.
-nicht typengenehmigte Fahrzeuge/Chassis
-b.
-typengenehmigte Fahrzeuge; 1. Inverkehrsetzung
-c.
-Halterwechsel/periodische Prüfung
-10. Sattelschlepper, ohne Auflieger
-10.a. Sattelschlepper, ohne Auflieger leicht
-a.
-nicht typengenehmigte Fahrzeuge/Chassis
-b.
-typengenehmigte Fahrzeuge; 1. Inverkehrsetzung
-c.
-Halterwechsel/periodische Prüfung
-10.b. Sattelschlepper, ohne Auflieger schwer
-a.
-nicht typengenehmigte Fahrzeuge/Chassis
-b.
-typengenehmigte Fahrzeuge; 1. Inverkehrsetzung
-c.
-Halterwechsel/periodische Prüfung
-11. Traktor, gewerblich
-a.
-nicht typengenehmigte Fahrzeuge/Chassis
-b.
-typengenehmigte Fahrzeuge; 1. Inverkehrsetzung
-c.
-Halterwechsel/periodische Prüfung
-12. übrige Motorwagen
-12.a. übrige Motorwagen bis 3500 kg
-a.
-nicht typengenehmigte Fahrzeuge/Chassis
-b.
-typengenehmigte Fahrzeuge; 1. Inverkehrsetzung
-c.
-Halterwechsel/periodische Prüfung
-
-4
-
-300.—
-180.—
-120.—
-360.—
-240.—
-120.—
-360.—
-240.—
-120.—
-120.—
-90.—
-60.—
-180.—
-120.—
-60.—
-300.—
-270.—
-270.—
-150.—
-120.—
-90.—
-240.—
-180.—
-180.—
-180.—
-90.—
-60.—
-180.—
-120.—
-90.—
-
-VII D/12/3
-12.b. übrige Motorwagen über 3500 kg
-a.
-nicht typengenehmigte Fahrzeuge/Chassis
-b.
-typengenehmigte Fahrzeuge; 1. Inverkehrsetzung
-c.
-Halterwechsel/periodische Prüfung
-13. Arbeitskarren
-13.a. Arbeitskarren leicht
-a.
-nicht typengenehmigte Fahrzeuge/Chassis
-b.
-typengenehmigte Fahrzeuge; 1. Inverkehrsetzung
-c.
-Halterwechsel/periodische Prüfung
-13.b. Arbeitskarren schwer
-a.
-nicht typengenehmigte Fahrzeuge/Chassis
-b.
-typengenehmigte Fahrzeuge; 1. Inverkehrsetzung
-c.
-Halterwechsel/periodische Prüfung
-14. Arbeitsmaschine
-14.a. Arbeitsmaschine leicht
-a.
-nicht typengenehmigte Fahrzeuge/Chassis
-b.
-typengenehmigte Fahrzeuge; 1. Inverkehrsetzung
-c.
-Halterwechsel/periodische Prüfung
-14.b. Arbeitsmaschine schwer
-a.
-nicht typengenehmigte Fahrzeuge/Chassis
-b.
-typengenehmigte Fahrzeuge; 1. Inverkehrsetzung
-c.
-Halterwechsel/periodische Prüfung
-15. Dreirädriges Motorrad
-a.
-nicht typengenehmigte Fahrzeuge/Chassis
-b.
-typengenehmigte Fahrzeuge; 1. Inverkehrsetzung
-c.
-Halterwechsel/periodische Prüfung
-16. Kleinmotorrad
-a.
-nicht typengenehmigte Fahrzeuge/Chassis
-b.
-typengenehmigte Fahrzeuge; 1. Inverkehrsetzung
-c.
-Halterwechsel/periodische Prüfung
-17. Motorrad mit Seitenwagen
-a.
-nicht typengenehmigte Fahrzeuge/Chassis
-b.
-typengenehmigte Fahrzeuge; 1. Inverkehrsetzung
-c.
-Halterwechsel/periodische Prüfung
-18. Motorrad, alle übrigen
-a.
-nicht typengenehmigte Fahrzeuge/Chassis
-b.
-typengenehmigte Fahrzeuge; 1. Inverkehrsetzung
-c.
-Halterwechsel/periodische Prüfung
-19. Arbeitsanhänger
-19.a. Arbeitsanhänger leicht (bis 3500 kg)
-a.
-nicht typengenehmigte Fahrzeuge/Chassis
-b.
-typengenehmigte Fahrzeuge; 1. Inverkehrsetzung
-c.
-Halterwechsel/periodische Prüfung
-
-240.—
-210.—
-180.—
-180.—
-120.—
-90.—
-210.—
-150.—
-120.—
-180.—
-120.—
-90.—
-360.—
-240.—
-180.—
-120.—
-60.—
-60.—
-90.—
-60.—
-50.—
-120.—
-60.—
-60.—
-90.—
-60.—
-50.—
-120.—
-60.—
-60.—
-
-5
-
-VII D/12/3
-19.b. Arbeitsanhänger schwer (über 3500 kg)
-a.
-nicht typengenehmigte Fahrzeuge/Chassis
-150.—
-b.
-typengenehmigte Fahrzeuge; 1. Inverkehrsetzung
-120.—
-c.
-Halterwechsel/periodische Prüfung
-90.—
-20. Sportgeräteanhänger
-a.
-nicht typengenehmigte Fahrzeuge/Chassis
-120.—
-b.
-typengenehmigte Fahrzeuge; 1. Inverkehrsetzung
-90.—
-c.
-Halterwechsel/periodische Prüfung
-60.—
-21. Personentransportanhänger
-a.
-nicht typengenehmigte Fahrzeuge/Chassis
-240.—
-b.
-typengenehmigte Fahrzeuge; 1. Inverkehrsetzung
-180.—
-c.
-Halterwechsel/periodische Prüfung
-90.—
-22. Anhänger am Motorrad
-a.
-nicht typengenehmigte Fahrzeuge/Chassis
-90.—
-b.
-typengenehmigte Fahrzeuge; 1. Inverkehrsetzung
-60.—
-c.
-Halterwechsel/periodische Prüfung
-60.—
-23. Sattelanhänger
-23.a. Sattelanhänger bis 10'000 kg GG
-a.
-nicht typengenehmigte Fahrzeuge/Chassis
-240.—
-b.
-typengenehmigte Fahrzeuge; 1. Inverkehrsetzung
-120.—
-c.
-Halterwechsel/periodische Prüfung
-80.—
-23.b. Sattelanhänger über 10'000 kg GG
-a.
-nicht typengenehmigte Fahrzeuge/Chassis
-300.—
-b.
-typengenehmigte Fahrzeuge; 1. Inverkehrsetzung
-180.—
-c.
-Halterwechsel/periodische Prüfung
-80.—
-24. Sachentransportanhänger
-24.a. Sachentransportanhänger leicht
-a.
-nicht typengenehmigte Fahrzeuge/Chassis
-120.—
-b.
-typengenehmigte Fahrzeuge; 1. Inverkehrsetzung
-90.—
-c.
-Halterwechsel/periodische Prüfung
-60.—
-24.b. Sachentransportanhänger schwer
-a.
-nicht typengenehmigte Fahrzeuge/Chassis
-240.—
-b.
-typengenehmigte Fahrzeuge; 1. Inverkehrsetzung
-120.—
-c.
-Halterwechsel/periodische Prüfung
-120.—
-25. Ausnahmeanhänger
-a.
-nicht typengenehmigte Fahrzeuge/Chassis
-nach Aufwand
-b.
-typengenehmigte Fahrzeuge; 1. Inverkehrsetzung nach Aufwand
-c.
-Halterwechsel/periodische Prüfung
-80.—
-26. Wohnanhänger
-a.
-nicht typengenehmigte Fahrzeuge/Chassis
-120.—
-b.
-typengenehmigte Fahrzeuge; 1. Inverkehrsetzung
-90.—
-c.
-Halterwechsel/periodische Prüfung
-60.—
-27. Landwirtschaftliche Arbeitskarren
-a.
-nicht typengenehmigte Fahrzeuge/Chassis
-120.—
-6
-
-VII D/12/3
-b.
-typengenehmigte Fahrzeuge; 1. Inverkehrsetzung
-90.—
-c.
-Halterwechsel/periodische Prüfung
-60.—
-28. Landwirtschaftliche Motoreinachser (+ Anhänger)
-a.
-nicht typengenehmigte Fahrzeuge/Chassis
-90.—
-b.
-Halterwechsel/periodische Prüfung
-60.—
-29. Landwirtschaftliche Kombinationsfahrzeuge
-a.
-nicht typengenehmigte Fahrzeuge/Chassis
-120.—
-b.
-typengenehmigte Fahrzeuge; 1. Inverkehrsetzung
-60.—
-c.
-Halterwechsel/periodische Prüfung
-60.—
-30. Landwirtschaftliche Motorkarren
-a.
-nicht typengenehmigte Fahrzeuge/Chassis:
-120.—
-b.
-typengenehmigte Fahrzeuge; 1. Inverkehrsetzung
-90.—
-c.
-Halterwechsel/periodische Prüfung
-60.—
-31. Landwirtschaftliche Traktoren
-a.
-nicht typengenehmigte Fahrzeuge/Chassis
-180.—
-b.
-typengenehmigte Fahrzeuge; 1. Inverkehrsetzung
-90.—
-c.
-Halterwechsel/periodische Prüfung
-60.—
-32. Landwirtschaftliche Anhänger
-a.
-nicht typengenehmigte Fahrzeuge/Chassis
-180.—
-b.
-typengenehmigte Fahrzeuge; 1. Inverkehrsetzung
-90.—
-c.
-Halterwechsel/periodische Prüfung
-60.—
+Kontrolle und Erfassung Prüfbericht bei Selbstabnahme:
+25 Fr.
+e.
+Kontrolle und Erfassung Anhängerkupplung bei Selbstabnahme: 20 Fr.
 2
-Technische Änderungen
-33.a. Erstellung Prüfberichte
-je Std. 120.—
-33.b. Anhängerkupplung
-30.—
-33.c. Felgenprüfung pro angebrochene Viertelstunde
-30.—
-33.d. Felgenprüfung asa-Blatt
-25.—
-33.e. Fahrwerk pro angebrochene Viertelstunde
-30.—
-33.f. Waaggebühr
-15.—
+Für Amtshandlungen ausserhalb der üblichen Bearbeitungsfristen oder
+Terminvereinbarungen wird ein Dringlichkeitszuschlag von 20 Franken bis
+zur vollen Grundgebühr berechnet.
 3
-Dringlichkeitsgebühr
-34. Dringlichkeitszuschlag für Amtshandlungen ausserhalb der üblichen
-Bearbeitungsfristen oder Terminvereinbarungen: 20.— Fr. bis zur vollen Grundgebühr
-4
-Nachkontrolle
-35. Je Beanstandung (höchstens Grundgebühr)
-mindestens 15.—
-5
-Motorfahrräder
-36.a. Prüfung vor 1. Zulassung oder Einzelprüfung
-60.—
-36.b. Nachkontrolle pro Beanstandung (max. 60 Fr.)
-10.—
-6
-Ausbleibegebühr
-37. Bei Nichterscheinen oder verspäteter Abmeldung ist die entsprechende Teil- oder Nachprüfungsgebühr als Ausbleibegebühr zu entrichten.
-7
-Auswärtige Fahrzeugprüfung
-38. Zuschlag
-15.—
-8
-Invaliden-Fahrzeuge sind gebührenfrei.
-
-7
-
-VII D/12/3
+Bei Nichterscheinen oder verspäteter Abmeldung ist die entsprechende
+Gebühr als Ausbleibegebühr zu entrichten.
 Art. 12
+1
 
 Kontrollschilder
 
-1
-
-Für Kontrollschilder werden Gebühren wie folgt erhoben:
-1.
-Kontrollschilder Paar (Einlösung)
-40.—
-2.
-Kontrollschild einzeln
-25.—
-3.
-Kontrollschilder für provisorische Immatrikulation
-60.—
-4.
-Ersatz von Kontrollmarken
-10.—
-5.
-Depotgebühr für ein Jahr
-30.—
-6.
-Für ein max. weiteres Jahr zusätzlich
-50.—
-7.
-Übertragung von Kontrollschildern
+Das Strassenverkehrs- und Schifffahrtsamt kann besondere Kontrollschilder durch eine spezielle Preisgestaltung den Kunden zum Gebrauch überlassen.
+2
+Kontrollschilder werden auf Kosten des Fahrzeughalters oder der Fahrzeughalterin ersetzt.
+3
+Kontrollschilder werden nach der Schilderdeponierung für ein Jahr auf den
+Namen des Fahrzeughalters oder der Fahrzeughalterin reserviert. Eine
+kostenpflichtige Verlängerung vor Ablauf der Deponierungsfrist für ein weiteres Jahr ist auf Wunsch möglich.
+4
+Für Kontrollschilder werden im Weiteren folgende Gebühren erhoben:
 a.
-unter Ehepartnern
-160.—
+Kontrollschilder Paar:
+40 Fr.
 b.
-für ein- bis dreistellige Kontrollschilder
-1000.— bis 2000.—
+Kontrollschild einzeln:
+1.
+Motorfahrrad, Elektrovelo:
+20 Fr.
+2.
+übrige Fahrzeugarten:
+25 Fr.
 c.
-in allen übrigen Fällen
-300.—
-8.
-Kaution für Tagesschilder
-100.— bis 500.—
-9.
-Ausschreibung zur Fahndung im Ripol
-30.—
+Kontrollschilder Export oder Zoll inklusive Kontrollmarke:
+60 Fr.
+d.
+Depotgebühr bei Hinterlegung des Kontrollschilds:
+25 Fr.
+e.
+Verlängerung Deponierung um ein Jahr:
+50 Fr.
+f.
+Übertragung weisser Kontrollschilder von Motorfahrzeugen:
+1.
+unter Ehepartnern oder innerhalb eingetragener Partnerschaften,
+ausgenommen bei Todesfall:
+100 Fr.
+2.
+ein- bis dreistellige Kontrollschilder:
+500 bis 1500 Fr.
+3.
+übrige Kontrollschilder:
+200 Fr.
+4.
+Motorradschilder:
+100 Fr.
+g.
+Kontrollschilder Spezialserie:
+50 bis 10 000 Fr.
+h.
+Kaution für Tagesschilder:
+100 bis 500 Fr.
+i.
+Ausschreibung im automatisierten Polizeifahndungssystem (RIPOL):
+30 Fr.
+4
+
+VII D/12/3
 Art. 13
 
 Entscheide
 
 1
 
-Für Entscheide im Zusammenhang mit der Verkehrszulassung von Fahrzeugen werden Gebühren wie folgt erhoben:
-1.
-Ablehnung der Verkehrszulassung
-120.—
-2.
-Verwarnung wegen missbräuchlicher Verwendung
-120.—
-3.
-Verwendungsverbote nach Artikel 110 Absatz 1 VZV
-120.—
-4.
-Entzug von Ausweisen und Kontrollschildern
-50.— bis 200.—
+Für Entscheide im Zusammenhang mit Verkehrszulassungen von Fahrzeugen werden folgende Gebühren erhoben:
+a.
+Ablehnung der Verkehrszulassung:
+120 Fr.
+b.
+Verwarnung wegen missbräuchlicher Verwendung:
+120 Fr.
+c.
+Verwendungsverbote nach Artikel 110 Absatz 1 VZV 1):
+120 Fr.
+d.
+Entzug von Ausweisen und Kontrollschildern:
+50 bis 200 Fr.
 Art. 14
+
+Bewilligungen
+
 1
 
-Sonderbewilligungen
-
-Für Sonderbewilligungen werden Gebühren wie folgt erhoben:
+Für Bewilligungen werden folgende Gebühren erhoben:
+a.
+Sonderbewilligungen:
 1.
-Sonderbewilligungen
-a. * Einzelbewilligung (im Sinne von Art. 78 ff. VRV) 50.— bis 2000.—
-b.
-Jahresbewilligung
-100.— bis 2000.—
+Einzelbewilligung nach Artikel 78 ff. VRV2)
+50 bis 2000 Fr.
 2.
-Werkinterner Verkehr
-a.
-Gesuchsprüfung, Reisekosten
-Zeitaufwand
-b.
-Bewilligung
-100.— bis 500.—
+Jahresbewilligung:
+100 bis 2000 Fr.
 3.
-Selbstabnahme von Fahrzeugen
-a.
-Gesuchsprüfung, Reisekosten, Betriebskontrollen, Ausbildung
-Personal usw.
-Zeitaufwand
-b.
-Bewilligung
-50.—
-c.
-Kontrolle und Erfassung des Prüfberichtes
-25.—
-d.
-Kontrolle und Erfassung Anhängerkupplung
-20.—
+Bewilligung werkinterner Verkehr:
+100 bis 500 Fr.
 4.
-Ausbildung von Lastwagenführerauszubildenden
-a.
-Gesuchsprüfung
-Zeitaufwand
+ARV 1-Bewilligung3):
+20 Fr.
 b.
-Bewilligung
-120.—
-5.
-Gesuchsprüfung, Reisekosten, Betriebskontrollen bei Kollektivfahrzeugausweisen (ohne Ausweis und Kontrollschilder)
-Zeitaufwand
-
-8
-
-VII D/12/3
-6.
-7.
-8.
-9.
-
-ARV-Bewilligungen
-a.
-Gesuchsprüfung, Reisekosten, Betriebskontrollen Zeitaufwand
-b.
-Bewilligung
-50.—
-Bewilligungen anderer Art
-80.— bis 500.—
-Entzug von Bewilligungen
-120.— bis 500.—
-Ausstellung administrativer Verfügungen
-50.— bis 200.—
-
-Art. 15 *
+Fahrzeugprüfung im Ausland:
+75 Fr.
+c.
+Ablegen Führerprüfung in anderem Kanton:
+30 Fr.
+d.
+Führen Motorfahrrad vor dem 14. Altersjahr:
+40 Fr.
+e.
+Tagesbewilligung für Weiterausbildungs-Kurs:
+30 Fr.
+f.
+anderweitige Bewilligungen:
+50 bis 500 Fr.
+g.
+Entzug von Bewilligungen:
+120 bis 500 Fr.
+2
+Die Gebühren für die Bewilligung für die Selbstabnahme von Fahrzeugen,
+den Kollektivausweis in Verbindung mit Händlerschildern und die periodische Betriebskontrolle sowie die Ausbildung von Lastwagenführern richten
+sich nach Artikel 3.
+Art. 15
 
 Rückzug
 
 1
 
-Bei Rückzug von Anträgen auf eine Dienstleistung wird die bereits erbrachte Leistung nach Zeitaufwand verrechnet.
+Bei einem Rückzug von Anträgen auf eine Dienstleistung wird die bereits
+erbrachte Leistung nach Zeitaufwand verrechnet.
 Art. 16
 
-Verschiedene Dienstleistungen
+Anderweitige Dienstleistungen
 
 1
 
-Gutachten, Expertisen, Bescheinigungen, Abklärungen, Auskünfte, Aufforderungen usw. sowie Dienstleistungen ausserhalb des Strassenverkehrsund Schifffahrtsamtes werden nach Zeitaufwand verrechnet. Der Stundenansatz beträgt 120 Franken.
-2
-Abklärungen für die Verkehrszulassung von invaliden Personen erfolgen
-kostenlos.
-Art. 17
-
-Kanzleigebühr
-
-1
-
-Die Kanzleigebühren betragen für:
-1.
-Fotokopien
+Es werden folgende Gebühren für anderweitige Dienstleistungen erhoben:
 a.
-Grundgebühr
-5.—
+Bestätigung Prüfbericht:
+10 Fr.
 b.
-pro Seite
-—.50
-2.
-Beglaubigte Kopien von Prüfberichten
-10.—
-3.
-Polizeiaufträge (Zustellung von Verfügungen und Einzug von Ausweisen und Kontrollschildern)
-120.—
-4.
-Bearbeitungsgebühr für Betreibung, Pfändung, Pfandverwertung, Konkurs (ohne Verfahrenskosten)
-100.—
-5.
-Nichteinlösen einer Nachnahme
-20.—
-6.
-Nachforschungen wegen nicht zustellbaren Postsendungen
-40.—
-7.
-Strafregisterauszüge
-20.—
-8.
-Mahngebühr
-30.—
-9.
-Abzug bei Rückzahlungen
-10.—
-10. Zustellgebühren
+Zustellung Verfügung, Einzug Ausweis und Kontrollschilder durch Polizei:
+170 Fr.
+c.
+Bearbeitung Betreibung, Pfändung, Pfandverwertung und Konkurs, je
+ohne Verfahrenskosten:
+50 Fr.
+d.
+Kanzlei:
 nach Aufwand
-Art. 18
 
-Ausgabe Kontrollschilder
+1)
+2)
+3)
 
-1
+Verkehrszulassungsverordnung, SR 741.51.
+Verkehrsregelnverordnung, SR 741.11.
+Chauffeurverordnung, SR 822.221.
 
-Kontrollschilder dürfen nur vom Strassenverkehrs- und Schifffahrtsamt bezogen werden und bleiben mit Ausnahme der befristeten Schilder Eigentum
-des Staates.
-2
-Das Strassenverkehrs- und Schifffahrtsamt kann besondere Kontrollschilder durch eine spezielle Preisgestaltung den Kunden zum Gebrauch überlassen.
-9
+5
 
 VII D/12/3
-3
-
-Kontrollschilder werden auf Kosten des Fahrzeughalters ersetzt.
-Kontrollschilder werden in der Regel für ein Jahr auf den Namen der Kun den deponiert. Die Verlängerung für max. ein weiteres Jahr ist möglich.
-5
-Die Übertragung von Kontrollschildern ist frei. Das Strassenverkehrs- und
-Schifffahrtsamt kann dafür eine Entschädigung verlangen.
-4
-
 3. Schifffahrt
-Art. 19
+Art. 17
+
+Führer- und Schiffsausweise
+
 1
+
+Für das Ausstellen von Führer- und Schiffsausweisen werden folgende Gebühren erhoben:
+a.
+Führerausweis:
+60 Fr.
+b.
+Änderung oder Duplikat Führerausweis:
+60 Fr.
+c.
+Internationaler Führerausweis:
+60 Fr.
+d.
+Umschreiben ausländischer Führerausweis inklusive Gesuchs- und
+Ausweisprüfung:
+100 Fr.
+e.
+Schiffsausweis:
+60 Fr.
+f.
+Änderung oder Duplikat Schiffsausweis:
+60 Fr.
+g.
+Versicherungswechsel Schiffsausweis:
+60 Fr.
+Art. 18
+
+Führerprüfungen
+
+1
+
+Für das Durchführen von Führerprüfungen werden folgende Gebühren erhoben:
+a.
+Theorie:
+1.
+Gruppenprüfung:
+30 Fr.
+2.
+Einzelprüfung:
+120 Fr.
+b.
+Bestätigung bestandene Führerprüfung:
+30 Fr.
+Art. 19
 
 Schiffsprüfungen
 
+1
+
+Für das Prüfen von Schiffen werden folgende Gebühren erhoben:
+a.
 Motorschiffe zum Personentransport:
 1.
-bis 4.41 kW Motorleistung
-42.—
+bis 4,41 Kilowatt Motorleistung:
 2.
-bis 18.38 kW Motorleistung
-60.—
+bis 18,38 Kilowatt Motorleistung:
 3.
-bis 36.77 kW Motorleistung
-78.—
+bis 36,77 Kilowatt Motorleistung:
 4.
-bis 73.55 kW Motorleistung
-102.—
+bis 73,55 Kilowatt Motorleistung:
 5.
-bis 147.10 kW Motorleistung
-132.—
+bis 147,10 Kilowatt Motorleistung:
 6.
-über 147.10 kW Motorleistung
-156.—
+über 147,10 Kilowatt Motorleistung:
+b.
+Schiffe zum Gütertransport:
+1.
+Motorlastschiffe bis 100 Tonnen Fassungsvermögen:
+2.
+Motorlastschiffe bis 200 Tonnen Fassungsvermögen:
+3.
+Motorlastschiffe über 200 Tonnen Fassungsvermögen:
+4.
+Lastschiffe ohne Motor:
+5.
+Motorschiffe zum Schleppen oder für Spezialtransporte:
+c.
+Segelschiffe mit einer Segelfläche bis 10 Quadratmeter:
+1.
+ohne Motor:
+2.
+mit Aussenbordmotor:
+3.
+mit Innenbordmotor:
+d.
+Segelschiffe mit einer Segelfläche bis 20 Quadratmeter:
+1.
+ohne Motor:
+6
+
+42 Fr.
+60 Fr.
+78 Fr.
+102 Fr.
+132 Fr.
+156 Fr.
+240 Fr.
+300 Fr.
+360 Fr.
+72 Fr.
+120 Fr.
+30 Fr.
+42 Fr.
+54 Fr.
+48 Fr.
+
+VII D/12/3
+2.
+mit Aussenbordmotor:
+60 Fr.
+3.
+mit Innenbordmotor:
+72 Fr.
+e.
+Segelschiffe mit einer Segelfläche bis 50 Quadratmeter:
+1.
+ohne Motor:
+72 Fr.
+2.
+mit Aussenbordmotor:
+90 Fr.
+3.
+mit Innenbordmotor:
+102 Fr.
+f.
+Segelschiffe mit einer Segelfläche über 50 Quadratmeter:
+1.
+ohne Motor:
+102 Fr.
+2.
+mit Aussenbordmotor:
+120 Fr.
+3.
+mit Innenbordmotor:
+18 Fr.
+g.
+Ruderschiffe:
+18 Fr.
 2
-Schiffe zum Gütertransport
-7.
-Motorlastschiffe bis 100 Tonnen Fassungsvermögen
-240.—
-8.
-Motorlastschiffe bis 200 Tonnen Fassungsvermögen
-300.—
-9.
-Motorlastschiffe über 200 Tonnen Fassungsvermögen
-360.—
-10. Lastschiffe ohne Motor
-72.—
+Für das Prüfen von Schiffen in der Werft oder an Land wird ein Zuschlag
+von 120 Franken pro Stunde berechnet.
 3
-Motorschiffe zum Schleppen oder für Spezialtransporte
-11. Motorschiffe zum Schleppen oder für Spezialzwecke
-120.—
+Für Amtshandlungen ausserhalb der üblichen Bearbeitungsfristen oder
+Terminvereinbarungen wird ein Dringlichkeitszuschlag von 20 Franken bis
+zur vollen Grundgebühr berechnet.
 4
-Segel- und Ruderschiffe
-12.a. Segelschiffe mit einer vermessenen Segelfläche bis 10 m² Segelfläche
-1.
-ohne Motor
-30.—
-2.
-mit Aussenbordmotor
-42.—
-3.
-mit Innenbordmotor
-54.—
-12.b. bis 20 m² Segelfläche
-1.
-ohne Motor
-48.—
-2.
-mit Aussenbordmotor
-60.—
-3.
-mit Innenbordmotor
-72.—
-12.c. bis 50 m² Segelfläche
-1.
-ohne Motor
-72.—
-2.
-mit Aussenbordmotor
-90.—
-3.
-mit Innenbordmotor
-102.—
-12.d. über 50 m² Segelfläche
-1.
-ohne Motor
-102.—
-2.
-mit Aussenbordmotor
-120.—
-3.
-mit Innenbordmotor
-132.—
-13. Ruderschiffe
-18.—
+Bei Nichterscheinen oder verspäteter Abmeldung ist die entsprechende
+Gebühr als Ausbleibegebühr zu entrichten.
+Art. 20
 
-10
+Bewilligungen
 
-VII D/12/3
-5
-
-Weitere Gebühren
-14. Prüfung von Schiffen in der Werft oder an Land (Zuschlag): je Stunde
-120.— Fr.
-15. Dringlichkeitszuschlag für Amtshandlungen ausserhalb der üblichen
-Bearbeitungsfristen oder Terminvereinbarungen: 20.— Fr. bis zur vollen Grundgebühr
-16. Ausbleibegebühr: Bei Nichterscheinen oder verspäteter Abmeldung ist
-die entsprechende Teil- oder Nachprüfungsgebühr als Ausbleibegebühr zu entrichten.
-Art. 20 *
 1
 
-Schiffsführerprüfung
+Für Bewilligungen werden folgende Gebühren erhoben:
+a.
+Sonderbewilligungen:
 1.
-Kategorie A
-a.
-Fahren
-b.
-Theorie
+Versuchsfahrten und nautische Veranstaltungen: 85 bis 360 Fr.
 2.
-Zusatzprüfung zu Kat. A, beschränkt auf Kat. D
-a.
-Fahren
-b.
-Theorie
+Sondertransporte:
+60 bis 720 Fr.
 3.
-Kategorie B
-a.
-Fahren
-b.
-Theorie
+Startgassen:
+720 Fr.
 4.
-Kategorie C
-a.
-Fahren
-b.
-Theorie
+Personentransporte mit Güterschiffen:
+60 bis 3000 Fr.
 5.
-Kategorie D
-a.
-Fahren
+Kollektivbewilligungen:
+96 Fr.
 b.
-Theorie
-6.
-Einzeltheorieprüfung
-7.
-Übrige Kategorien nach Aufwand, Fahren
+Ausnahmebewilligungen:
+1.
+Schleppen von mehr als zwei Wasserskifahrern und von Flugkörpern:
+60 Fr.
+2.
+Transport wassergefährdender Flüssigkeiten und Güter: 300 Fr.
+3.
+Herabsetzung des Mindestalters zur Schiffsführerprüfung: 60 Fr.
+4.
+Zulassung von Teilnehmern ohne Ausweis an nautischen Veranstaltungen:
+36 Fr.
+c.
+anderweitige Bewilligungen:
+72 bis 420 Fr.
+Art. 21
 
-120.—
-30.—
-120.—
-30.—
-je Std. 120.—
-30.—
-je Std. 120.—
-30.—
-120.—
-30.—
-120.—
-je Std. 120.—
+Anderweitige Dienstleistungen
 
-Art. 21 *
 1
 
-Ausweise
-1.
-Schiffsführer- oder Schiffsausweis
-60.—
-2.
-Internationaler Führerausweis
-60.—
-3.
-Bewilligung Ablegen Schiffsführerprüfung in anderem Kanton
-30.—
-4.
-Versicherungswechsel, Änderungen oder Duplikat eines Schiffsführeroder Schiffsausweises
-60.—
-5.
-Entzug des Schiffsausweises
-120.—
-6.
-Umschreiben ausländischer Schiffsführerausweis
-100.—
+Für anderweitige Dienstleistungen werden sinngemäss die in Artikel 16 genannten Gebühren erhoben.
 
-11
+7
 
 VII D/12/3
+4. Administrativmassnahmen
 Art. 22
 1
 
-Besondere Bewilligungen
+Für das Anordnen von Administrativmassnahmen im Strassenverkehr und
+der Schifffahrt werden folgende Gebühren erhoben:
 a.
-Sonderbewilligungen
-1.
-Bewilligung von Versuchsfahrten und nautischen Veranstaltungen
-85.— bis 360.—
-2.
-Bewilligung von Startgassen
-720.—
-3.
-Bewilligung von Sondertransporten
-60.— bis 720.—
-4.
-Bewilligung von Personentransporten mit Güterschiffen 60.— bis
-3000.—
-5.
-Kollektivbewilligungen
-96.—
+Verweigerung, Entzug oder Aberkennung von Ausweisen sowie Fahrverbot:
+200 Fr.
 b.
-Ausnahmebewilligungen
-1.
-Schleppen von mehr als zwei Wasserskifahrern und von Flugkörpern
-60.—
-2.
-Transport wassergefährdender Flüssigkeiten und Güter
-300.—
-3.
-Herabsetzung des Mindestalters zur Schiffsführerprüfung 60.—
-4.
-Zulassung von Teilnehmern ohne Ausweis an nautischen Veranstaltungen
-36.—
+Verwarnung:
+100 Fr.
 c.
-Zusätzliche Bewilligungen
-72.— bis 420.—
-
-4. Schlussbestimmungen
-Art. 23
-
-Aufhebung bisherigen Rechts
-
-1
-
-Der Gebührentarif für den Strassenverkehr vom 18. März 2003 wird auf gehoben.
-2
-Der Gebührentarif für den Schiffsverkehr vom 1. April 2003 wird aufgehoben.
-Art. 24
-1
-
-Inkrafttreten
-
-Diese Verordnung tritt am 1. Juli 2004 in Kraft. *
-
-12
-
-VII D/12/3
-
-Änderungstabelle - Nach Beschluss
-Beschluss
-
-Inkrafttreten
-
-Element
-
-Änderung
-
-SBE Fundstelle
-
-19.12.2006
-
-01.01.2007
-
-Art. 6
-
-Sachüberschrift geänd.
-
-SBE X/3 158
-
-19.12.2006
-
-01.01.2007
-
-Art. 6 Abs. 1, 9.
-
-eingefügt
-
-SBE X/3 158
-
-18.12.2007
-
-01.01.2008
-
-Art. 6 Abs. 1, 5.
-
-aufgehoben
-
-SBE X/6 432
-
-18.12.2007
-
-01.01.2008
-
-Art. 8 Abs. 1
-
-geändert
-
-SBE X/6 432
-
-18.12.2007
-
-01.01.2008
-
-Art. 14 Abs. 1, 1., a.
-
-geändert
-
-SBE X/6 432
-
-18.12.2007
-
-01.01.2008
-
-Art. 15
-
-totalrevidiert
-
-SBE X/6 432
-
-18.12.2007
-
-01.01.2008
-
-Art. 20
-
-totalrevidiert
-
-SBE X/6 432
-
-18.12.2007
-
-01.01.2008
-
-Art. 21
-
-totalrevidiert
-
-SBE X/6 432
-
-22.04.2014
-
-01.09.2014
-
-Erlasstitel
-
-geändert
-
-SBE 2014 27
-
-22.04.2014
-
-01.09.2014
-
-Art. 24 Abs. 1
-
-geändert
-
-SBE 2014 27
-
-13
-
-VII D/12/3
-
-Änderungstabelle - Nach Artikel
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-SBE Fundstelle
-
-Erlasstitel
-
-22.04.2014
-
-01.09.2014
-
-geändert
-
-SBE 2014 27
-
-Art. 6
-
-19.12.2006
-
-01.01.2007
-
-Sachüberschrift geänd.
-
-SBE X/3 158
-
-Art. 6 Abs. 1, 5.
-
-18.12.2007
-
-01.01.2008
-
-aufgehoben
-
-SBE X/6 432
-
-Art. 6 Abs. 1, 9.
-
-19.12.2006
-
-01.01.2007
-
-eingefügt
-
-SBE X/3 158
-
-Art. 8 Abs. 1
-
-18.12.2007
-
-01.01.2008
-
-geändert
-
-SBE X/6 432
-
-Art. 14 Abs. 1, 1., a.
-
-18.12.2007
-
-01.01.2008
-
-geändert
-
-SBE X/6 432
-
-Art. 15
-
-18.12.2007
-
-01.01.2008
-
-totalrevidiert
-
-SBE X/6 432
-
-Art. 20
-
-18.12.2007
-
-01.01.2008
-
-totalrevidiert
-
-SBE X/6 432
-
-Art. 21
-
-18.12.2007
-
-01.01.2008
-
-totalrevidiert
-
-SBE X/6 432
-
-Art. 24 Abs. 1
-
-22.04.2014
-
-01.09.2014
-
-geändert
-
-SBE 2014 27
-
-14
+Änderung Massnahme:
+100 bis 200 Fr.
+d.
+Überprüfung Fahrtauglichkeit, Anordnung Auflage:
+100 Fr.
+e.
+Verkehrsunterricht zur Nachschulung:
+180 bis 300 Fr.
+f.
+Anordnung medizinisches oder verkehrspsychologisches Gutachten:
+60 Fr.
+g.
+Kanzlei und Ausfertigung:
+nach Aufwand
+
+8
