@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "511.2"
 title: "Zivilschutzgesetz"
 lang: "de"
-version: "2005-01-01"
-source: "https://ar.clex.ch/api/de/texts_of_law/511.2/versions/257/show_as_json"
+version: "2016-01-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/511.2/versions/1000/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2100"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Zivilschutzgesetz
 
-vom 13.09.2004 (Stand 01.01.2005)
+vom 13.09.2004 (Stand 01.01.2016)
 
 Der Kantonsrat des Kantons Appenzell A.Rh.,
 
@@ -35,13 +35,13 @@ beschliesst:
 
 <sup>2</sup> Er sorgt für die Zusammenarbeit mit Bund, anderen Kantonen und dem angrenzenden Ausland. Er kann dafür Vorschriften erlassen und Verträge abschliessen.
 
-###### Art. 3 Departement Sicherheit und Justiz
+###### Art. 3 Departement Inneres und Sicherheit \*
 
-<sup>1</sup> Das Departement Sicherheit und Justiz sorgt für die Einsatzbereitschaft der kantonalen Zivilschutzorganisation und bestimmt die personellen Besetzungen des Zivilschutzkommandos.
+<sup>1</sup> Das Departement Inneres und Sicherheit sorgt für die Einsatzbereitschaft der kantonalen Zivilschutzorganisation und bestimmt die personellen Besetzungen des Zivilschutzkommandos. \*
 
 <sup>2</sup> Es regelt die Zuständigkeiten und Aufgabenteilungen mit den Gemeinden und den Partnerorganisationen im Bevölkerungsschutz[^4].
 
-<sup>3</sup> Das Departement Sicherheit und Justiz ist die zuständige Behörde, wenn nicht im Gesetz eine abweichende Regelung vorgesehen ist. Es kann Aufgaben an das Amt für Militär und Bevölkerungsschutz delegieren.
+<sup>3</sup> Das Departement Inneres und Sicherheit ist die zuständige Behörde, wenn nicht im Gesetz eine abweichende Regelung vorgesehen ist. Es kann Aufgaben an das Amt für Militär und Bevölkerungsschutz delegieren. \*
 
 ###### Art. 4 Amt für Militär und Bevölkerungsschutz
 
@@ -219,12 +219,18 @@ Lf. Nr. / Abl. 886
 | Beschluss | Inkrafttreten | Element | Änderung | Lf. Nr. / Abl. |
 |---|---|---|---|---|
 | 13.09.2004 | 01.01.2005 | Erlass | Erstfassung | 886 |
+| 11.05.2015 | 01.01.2016 | Art. 3 | Titel geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 3 Abs. 1 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 3 Abs. 3 | geändert | 1287 / 2015, S. 588 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Lf. Nr. / Abl. |
 |---|---|---|---|---|
 | Erlass | 13.09.2004 | 01.01.2005 | Erstfassung | 886 |
+| Art. 3 | 11.05.2015 | 01.01.2016 | Titel geändert | 1287 / 2015, S. 588 |
+| Art. 3 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 3 Abs. 3 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
 
 [^1]: Bevölkerungs- und Zivilschutzgesetz (BZG; SR 520.1))
 [^2]: SR 520.1 ff.
