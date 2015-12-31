@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "920.110"
 title: "Kantonale Waldverordnung"
 lang: "it"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/40005/it"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/40006/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7772"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 920.110
 
 Ordinanza cantonale sulle foreste (OCFo)
-del 3 dicembre 2012 (stato 1 gennaio 2013)
+del 3 dicembre 2012 (stato 1 gennaio 2016)
 
 emanata dal Governo il 3 dicembre 2012
 visti l'art. 45 cpv. 1 della Costituzione cantonale 1) e gli art. 9, 14 cpv. 1, 25, 35, 42 e
@@ -86,17 +86,25 @@ Per progetti di grande portata con notevole impiego del bosco e lunga durata, co
 l'assistenza specialistica dell'Ufficio, può essere costituito un fondo di compensazione per i dissodamenti riferiti al progetto.
 2
 Gli interessi sul capitale confluiscono nel fondo.
+Art. 8a *
+Fondo di compensazione per i dissodamenti
+1
+Nel fondo di compensazione per i dissodamenti confluiscono versamenti di compensazione conformemente all'articolo 8 della legge cantonale sulle foreste
+dell'11 giugno 2012, nonché mezzi derivati dal rimboschimento compensativo in
+caso di permessi di dissodamento con compenso in natura.
+2
+Questi mezzi vanno destinati ai provvedimenti per la conservazione della foresta,
+nonché al prefinanziamento di progetti di rimboschimento compensativo.
 
+2
+
+920.110
 2. Procedura d'accertamento del carattere forestale
 Art. 9
 Base per l'accertamento del carattere forestale
 1
 Per l'accertamento del carattere forestale sono determinanti le direttive approvate
 dal Dipartimento.
-
-2
-
-920.110
 Art. 10
 Coordinamento con la pianificazione delle utilizzazioni
 1
@@ -131,6 +139,10 @@ Approvazione del progetto
 La procedura per l'approvazione di progetti si svolge a livello di progetto preliminare.
 2
 I progetti di cura della foresta e le riserve forestali non sono sottoposti alla procedura di approvazione del progetto.
+
+3
+
+920.110
 Art. 14
 Progetto preliminare
 1
@@ -143,15 +155,19 @@ c)
 conferma vincolante del committente.
 2
 L'Ufficio dispone la pubblicazione sul Foglio ufficiale cantonale.
-
-3
-
-920.110
 Art. 15
 Calcolo del sussidio cantonale
 1
-Per il calcolo del sussidio cantonale, l'Ufficio allestisce una chiave di valutazione.
-Vanno considerati in particolare il tipo di progetto, l'importanza del progetto, le diffi coltà tecniche, nonché la capacità finanziaria dei richiedenti e l'assunzione delle spese residue da parte loro.
+Per il calcolo del sussidio cantonale, l'Ufficio allestisce una chiave di valutazione. *
+2
+I criteri determinanti in caso di opere di protezione sono l'indice dei danni potenziali e lo stato della gestione integrale dei rischi dei comuni, nonché l'efficacia del
+progetto. *
+3
+I criteri determinanti in caso di vie d'accesso forestali sono la quota di superficie di
+bosco di protezione dei comuni e l'efficacia del progetto. Per quanto riguarda l'assegnazione dei mezzi, alla sistemazione e all'ampliamento delle strade forestali esistenti viene dato maggiore peso rispetto alla nuova costruzione di strade forestali. *
+4
+Per progetti che vengono cofinanziati dalla Confederazione il sussidio si situa tra il
+55 e l'80 per cento. Per progetti di urbanizzazione, finanziati unicamente dal Cantone, viene concesso un sussidio tra il 35 e il 50 per cento. *
 
 4. Foresta e pianificazione del territorio
 Art. 16
@@ -176,6 +192,9 @@ Il permesso di dissodamento necessario per costruzioni e impianti non forestali 
 consenso dell'Ufficio necessario per piccole costruzioni e impianti non forestali vanno richiesti anche se per il progetto di costruzione non è necessaria un'autorizzazione
 secondo il diritto in materia di pianificazione del territorio.
 
+4
+
+920.110
 5. Protezione della foresta
 5.1. DANNI ALLA FORESTA, UTILIZZAZIONI NOCIVE E
 SOSTANZE PERICOLOSE PER L'AMBIENTE
@@ -186,10 +205,6 @@ Danni alla foresta
 1
 Si è in presenza di danni alla foresta quando alberi e arbusti sono direttamente o in direttamente influenzati dall'uomo, da organismi e virus o da eventi naturali in modo
 tale che non sono più garantite le funzioni della foresta.
-
-4
-
-920.110
 Art. 20
 2. Vigilanza
 1
@@ -218,6 +233,10 @@ Art. 23
 1
 In caso di eventi straordinari con grande produzione di legname, l'Ufficio stabilisce
 le priorità e i provvedimenti per la raccolta del legname e l'eliminazione dei danni.
+
+5
+
+920.110
 Art. 24
 Utilizzazioni nocive
 1
@@ -236,9 +255,6 @@ Sostanze pericolose per l'ambiente
 L'Ufficio è competente per il rilascio dell'autorizzazione per l'impiego di prodotti
 fitosanitari e fertilizzanti nella foresta.
 
-5
-
-920.110
 5.2. CIRCOLAZIONE DI VEICOLI A MOTORE
 Art. 26
 Concetto di strada forestale
@@ -267,7 +283,11 @@ Art. 30
 Boschi pascolati e selve
 1
 I boschi pascolati sono superfici boschive che servono anche alla pascolazione.
+6
+
+920.110
 2
+
 Le selve sono zone boscate di castagni e noci che servono contemporaneamente al
 ricavo di legna, frutta e fieno oppure come pascoli.
 Art. 31
@@ -284,11 +304,7 @@ Art. 32
 Sfruttamento del legno
 1
 La martellatura è eseguita dall'ingegnere forestale regionale. Egli può delegare questo compito al competente forestale di settore.
-6
-
-920.110
 2
-
 Il legname deve essere abbattuto secondo le istruzioni del forestale di settore. Nel
 caso di esecuzioni di lavori a cottimo e di tagli a ceppaia le prescrizioni di taglio
 vanno stabilite in un contratto scritto.
@@ -315,8 +331,12 @@ Le riserve forestali speciali sono foreste nelle quali, con interventi forestali
 Art. 35
 2. Delimitazione di riserve forestali
 1
-Le riserve forestali vengono di regola delimitate nel quadro dei piani di sviluppo
-forestale.
+Le riserve forestali di protezione vengono di regola delimitate nel quadro dei piani
+di sviluppo forestale. *
+
+7
+
+920.110
 Art. 36
 3. Regolamentazioni nelle riserve forestali
 1
@@ -336,9 +356,6 @@ La formazione di base deve abilitare gli operai forestali a eseguire in modo sic
 a regola d'arte i lavori con il legno.
 2
 L'offerta di perfezionamento professionale mira ad ampliare e a consolidare la for mazione di base.
-7
-
-920.110
 Art. 38
 
 Formazione di base obbligatoria
@@ -369,7 +386,11 @@ Conferma
 1
 La frequenza dei corsi e le valutazioni degli operai forestali vengono confermate
 per iscritto dall'Ufficio.
+8
+
+920.110
 2
+
 La conferma li autorizza a svolgere interventi professionali nei lavori di raccolta
 del legname nel Cantone dei Grigioni e a frequentare corsi di perfezionamento.
 3
@@ -387,12 +408,7 @@ Il Cantone si assume i costi residui, al massimo però il 50 per cento dei costi
 corsi, per la formazione e il perfezionamento professionale di operai forestali domi ciliati nel Cantone.
 2
 I costi residui risultano dopo deduzione del contributo federale, nonché dopo considerazione di ricavi dei corsi e di altri contributi.
-
-8
-
-920.110
 3
-
 I costi della valutazione supplementare da parte dell'Ufficio sono a carico del candidato.
 Art. 44
 
@@ -416,6 +432,9 @@ I collaboratori responsabili del Cantone, dei comuni o degli enti forestali resp
 Essi possono ordinare la sospensione dei lavori se viene riscontrata la presenza di
 operai forestali privi del necessario attestato attivi nel taglio di legname o nell'esbo sco. Per il datore di lavoro non ne risulta alcun diritto a un indennizzo.
 
+9
+
+920.110
 8. Accordi di prestazioni, informazione e denuncia penale
 Art. 47
 Accordo di prestazioni
@@ -429,10 +448,6 @@ Informazione
 1
 Il Cantone provvede a informare opportunamente le autorità, i proprietari di foreste, nonché l'opinione pubblica sulle funzioni e lo stato della foresta, nonché
 sull'economia forestale e del legno.
-
-9
-
-920.110
 Art. 49
 
 Denuncia penale
@@ -461,6 +476,10 @@ Disposizioni d'attuazione concernenti l'accertamento del carattere forestale del
 c)
 Disposizioni d'attuazione concernenti il rapporto di servizio per i sottoispettori
 forestali del 27 novembre 1995 (CSC 920.140).
+
+10
+
+920.110
 Art. 52
 
 Disposizioni transitorie
@@ -476,49 +495,122 @@ I depositi forestali di privati, versati prima del 1996, possono essere svincola
 dall'Ufficio, se non vi è più alcun obbligo in sospeso.
 2
 I depositi forestali di enti di diritto pubblico versati prima del 1996 vengono svincolati dall'Ufficio. Ciò a condizione che i mezzi finanziari vengano impiegati con formemente alla decisione di deposito per rimboschimenti compensativi o per migliorie forestali.
+Art. 53a *
+3. Calcolo del sussidio cantonale
+1
+In caso di progetti per i quali il committente ha consegnato all'Ufficio una dichiara zione di costruzione giuridicamente vincolante prima dell'entrata in vigore del nuovo
+diritto, per il calcolo del sussidio cantonale valgono le aliquote di sussidio più vantaggiose per il committente.
 Art. 54
 Entrata in vigore
 1
 La presente ordinanza entra in vigore il 1° gennaio 2013.
 
-10
+11
 
 920.110
 
 Tabella modifiche - Secondo decisione
 Decisione
 03.12.2012
+08.09.2015
+08.09.2015
+08.09.2015
+08.09.2015
+08.09.2015
+08.09.2015
+08.09.2015
+
+12
 
 Entrata in vigore
 01.01.2013
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 
 Elemento
 atto normativo
+Art. 8a
+Art. 15 cpv. 1
+Art. 15 cpv. 2
+Art. 15 cpv. 3
+Art. 15 cpv. 4
+Art. 35 cpv. 1
+Art. 53a
 
 Cambiamento
 prima versione
+introduzione
+modifica
+introduzione
+introduzione
+introduzione
+modifica
+introduzione
 
 Rimando AGS
--
-
-11
+2015-034
+2015-034
+2015-034
+2015-034
+2015-034
+2015-034
+2015-034
 
 920.110
 
 Tabella modifiche - Secondo articolo
 Elemento
 atto normativo
-
-12
+Art. 8a
+Art. 15 cpv. 1
+Art. 15 cpv. 2
+Art. 15 cpv. 3
+Art. 15 cpv. 4
+Art. 35 cpv. 1
+Art. 53a
 
 Decisione
 03.12.2012
+08.09.2015
+08.09.2015
+08.09.2015
+08.09.2015
+08.09.2015
+08.09.2015
+08.09.2015
 
 Entrata in vigore
 01.01.2013
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 
 Cambiamento
 prima versione
+introduzione
+modifica
+introduzione
+introduzione
+introduzione
+modifica
+introduzione
 
 Rimando AGS
--
+2015-034
+2015-034
+2015-034
+2015-034
+2015-034
+2015-034
+2015-034
+
+13

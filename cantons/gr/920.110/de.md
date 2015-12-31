@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "920.110"
 title: "Kantonale Waldverordnung"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/40005/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/40006/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7772"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 920.110
 
 Kantonale Waldverordnung (KWaV)
-Vom 3. Dezember 2012 (Stand 1. Januar 2013)
+Vom 3. Dezember 2012 (Stand 1. Januar 2016)
 
 Gestützt auf Art. 45 Abs. 1 der Kantonsverfassung1), Art. 9, 14 Abs. 1, 25, 35, 42
 und 56 Abs. 2 des kantonalen Waldgesetzes2)
@@ -87,7 +87,18 @@ Für Grossprojekte mit erheblicher Waldbeanspruchung und langer Zeitdauer kann
 ein projektbezogener Rodungsersatzfonds unter fachlicher Betreuung des Amtes eingerichtet werden.
 2
 Die Kapitalzinsen fliessen in den Fonds.
+Art. 8a *
+Rodungsersatzfonds
+1
+In den Rodungsersatzfonds fliessen Ausgleichszahlungen gemäss Artikel 8 des
+kantonalen Waldgesetzes vom 11. Juni 2012 sowie Mittel aus Rodungsersatz bei Rodungsbewilligungen mit Realersatz.
+2
+Diese Mittel sind für Walderhaltungsmassnahmen sowie für die Vorfinanzierung
+von Rodungsersatzprojekten zu verwenden.
 
+2
+
+920.110
 2. Waldfeststellungsverfahren
 Art. 9
 Grundlage für die Waldfeststellung
@@ -99,12 +110,7 @@ Koordination mit der Nutzungsplanung
 1
 Die Nutzungspläne mit den eingetragenen Waldgrenzen werden nach Massgabe
 von Artikel 13 der kantonalen Raumplanungsverordnung vom 24. Mai 2005 öffentlich aufgelegt und bekannt gegeben.
-
 2
-
-920.110
-2
-
 Im Publikationstext zur öffentlichen Auflage ist darauf hinzuweisen, dass:
 a)
 der Zonenplan die Waldgrenzen im Sinn von Artikel 13 des eidgenössischen
@@ -139,6 +145,9 @@ Vorprojekt
 Das Vorprojekt stützt sich auf:
 a)
 den Waldentwicklungsplan;
+3
+
+920.110
 b)
 den Grundsatzentscheid des Amtes;
 c)
@@ -148,12 +157,17 @@ Das Amt veranlasst die Ausschreibung im Kantonsamtsblatt.
 Art. 15
 Bemessung des Kantonsbeitrags
 1
-Für die Bemessung des Kantonsbeitrags erstellt das Amt einen Bewertungsschlüssel. Zu berücksichtigen sind insbesondere die Projektart, die Bedeutung des Projekts,
-die technischen Schwierigkeiten sowie die Finanzkraft der Gesuchstellenden und deren Restkostenbelastung.
-
+Für die Bemessung des Kantonsbeitrags erstellt das Amt einen Bewertungsschlüssel. *
+2
+Massgebende Kriterien bei Schutzbauten sind der Schadenpotentialindex und der
+Stand des integralen Risikomanagements der Gemeinden sowie die Projektwirksamkeit. *
 3
+Massgebende Kriterien bei Walderschliessungen sind der Anteil der Schutzwaldfläche der Gemeinden und die Projektwirksamkeit. Bei der Mittelzuteilung werden die
+Instandsetzung und der Ausbau bestehender Waldstrassen stärker gewichtet als der
+Neubau von Waldstrassen. *
+4
+Für Projekte, welche vom Bund mitfinanziert werden, beträgt der Subventionsbeitrag 55 bis 80 Prozent. Für Erschliessungsprojekte, die ausschliesslich der Kanton finanziert, wird ein Beitrag von 35 bis 50 Prozent gewährt. *
 
-920.110
 4. Wald und Raumplanung
 Art. 16
 Forstliche Kleinbauten und Kleinanlagen
@@ -171,6 +185,9 @@ Art. 18
 1
 Die für nichtforstliche Bauten und Anlagen erforderliche Rodungsbewilligung beziehungsweise die für nichtforstliche Kleinbauten und Kleinanlagen nötige Zustimmung des Amtes sind auch dann einzuholen, wenn das Bauvorhaben keiner Bewilligung nach Raumplanungsrecht bedarf.
 
+4
+
+920.110
 5. Schutz des Waldes
 5.1. WALDSCHÄDEN, NACHTEILIGE NUTZUNGEN UND
 UMWELTGEFÄHRDENDE STOFFE
@@ -192,12 +209,7 @@ Art. 21
 3. Waldbrände und Löschkosten
 1
 Das Amt gewährleistet einen Warndienst für Brände im Wald.
-
-4
-
-920.110
 2
-
 Es unterstützt die Waldeigentümerinnen und Waldeigentümer bei der Bekämpfung
 von Waldbränden.
 3
@@ -220,6 +232,10 @@ Art. 23
 1
 Bei ausserordentlichen Ereignissen mit grossem Holzanfall bestimmt das Amt die
 Prioritäten und Massnahmen für die Holzernte und die Schadensbehebung.
+
+5
+
+920.110
 Art. 24
 Nachteilige Nutzungen
 1
@@ -243,10 +259,6 @@ Als Waldstrassen gelten Strassen, für deren Bau oder Ausbau Bund oder Kanton
 Forstbeiträge entrichtet haben.
 2
 Unbefestigte Erdwege gelten als Waldboden.
-
-5
-
-920.110
 Art. 27
 Ausnahmen vom Fahrverbot
 1
@@ -267,7 +279,12 @@ Art. 30
 Weidwälder und Selven
 1
 Weidwälder sind Waldflächen, die auch der Beweidung dienen.
+
+6
+
+920.110
 2
+
 Selven sind Edelkastanien- oder Nussbaumbestockungen, die gleichzeitig der
 Holz-, Frucht- und Heugewinnung oder als Weide dienen.
 Art. 31
@@ -290,10 +307,6 @@ Das Holz ist nach Anleitung der Revierförsterin oder des Revierförsters zu sch
 Das Revierforstamt hat das genutzte Holz mengenmässig zu erfassen.
 4
 Das Amt überprüft die Erreichung der Waldpflegeziele.
-
-6
-
-920.110
 Art. 33
 Absatzförderung
 1
@@ -310,7 +323,12 @@ Waldformen, Lebensgemeinschaften oder Tier- und Pflanzenarten gefördert werden.
 Art. 35
 2. Ausscheidung von Waldreservaten
 1
-Waldreservate werden in der Regel im Rahmen der Waldentwicklungspläne ausgeschieden.
+Naturwaldreservate werden in der Regel im Rahmen der Waldentwicklungspläne
+ausgeschieden. *
+
+7
+
+920.110
 Art. 36
 3. Regelungen in Waldreservaten
 1
@@ -336,9 +354,6 @@ Obligatorische Grundausbildung
 Das Amt organisiert die obligatorische Grundausbildung und bestimmt die Lernziele.
 2
 Die obligatorische Grundausbildung erfolgt in Zusammenarbeit mit den Berufsverbänden und interessierten Organisationen.
-7
-
-920.110
 Art. 39
 2. Kursangebot
 1
@@ -360,7 +375,12 @@ Bestätigung
 1
 Kursbesuche und Bewertungen werden den Waldarbeiterinnen und Waldarbeitern
 durch das Amt schriftlich bestätigt.
+
+8
+
+920.110
 2
+
 Die Bestätigung berechtigt sie zum gewerbsmässigen Einsatz bei Holzerntearbeiten
 im Kanton Graubünden sowie zum Besuch von Weiterbildungskursen.
 3
@@ -386,10 +406,6 @@ Fehlende Ausbildung
 1. Grundsatz
 1
 Für die Holzhauerei und die Holzbringung dürfen nur Waldarbeiterinnen und Waldarbeiter eingesetzt werden, welche entsprechend ausgebildet sind.
-
-8
-
-920.110
 Art. 45
 2. Ausnahmen
 1
@@ -407,6 +423,9 @@ Sie können die Einstellung der Arbeiten anordnen, wenn Waldarbeiterinnen oder
 Waldarbeiter ohne die erforderliche Bestätigung bei Holzhauerei- oder Holzbringungsarbeiten angetroffen werden. Daraus entsteht der Arbeitgeberin oder dem
 Arbeitgeber kein Anspruch auf Entschädigung.
 
+9
+
+920.110
 8. Leistungsvereinbarungen, Information und Strafanzeige
 Art. 47
 Leistungsvereinbarung
@@ -431,11 +450,7 @@ Art. 50
 2. Geringfügige Widerhandlungen
 1
 Geringfügige Widerhandlungen gegen die Forstgesetzgebung erledigt das Amt, indem es die Wiederherstellung anordnet und durchsetzt.
-9
-
-920.110
 2
-
 Im Wiederholungsfall sind auch Bagatellfälle zur Anzeige zu bringen.
 
 9. Schlussbestimmungen
@@ -452,6 +467,10 @@ Ausführungsbestimmungen betreffend Waldfeststellung vom 27. November
 c)
 Ausführungsbestimmungen betreffend Dienstverhältnis der Revierförster vom
 27. November 1995 (BR 920.140).
+
+10
+
+920.110
 Art. 52
 
 Übergangsbestimmungen
@@ -468,49 +487,123 @@ durch das Amt freigegeben werden, sofern keine offenen Verpflichtungen mehr best
 Forstdepositen öffentlich-rechtlicher Körperschaften, welche vor 1996 hinterlegt
 wurden, werden durch das Amt freigegeben. Voraussetzung hierfür ist, dass die finanziellen Mittel gemäss Depositenverfügung für Rodungsersatzmassnahmen oder
 für Forstverbesserungen verwendet werden.
+Art. 53a *
+3. Bemessung des Kantonsbeitrags
+1
+Für Projekte, bei denen die Bauherrschaft vor Inkrafttreten des neuen Rechts dem
+Amt eine rechtsverbindliche Bauerklärung abgegeben hat, gelten für die Bemessung
+des Kantonsbeitrags die für die Bauherrschaft vorteilhafteren Subventionsansätze.
 Art. 54
 Inkrafttreten
 1
 Diese Verordnung tritt auf den 1. Januar 2013 in Kraft.
 
-10
+11
 
 920.110
 
 Änderungstabelle - Nach Beschluss
 Beschluss
 03.12.2012
+08.09.2015
+08.09.2015
+08.09.2015
+08.09.2015
+08.09.2015
+08.09.2015
+08.09.2015
+
+12
 
 Inkrafttreten
 01.01.2013
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 
 Element
 Erlass
+Art. 8a
+Art. 15 Abs. 1
+Art. 15 Abs. 2
+Art. 15 Abs. 3
+Art. 15 Abs. 4
+Art. 35 Abs. 1
+Art. 53a
 
 Änderung
 Erstfassung
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
 
 AGS Fundstelle
--
-
-11
+2015-034
+2015-034
+2015-034
+2015-034
+2015-034
+2015-034
+2015-034
 
 920.110
 
 Änderungstabelle - Nach Artikel
 Element
 Erlass
-
-12
+Art. 8a
+Art. 15 Abs. 1
+Art. 15 Abs. 2
+Art. 15 Abs. 3
+Art. 15 Abs. 4
+Art. 35 Abs. 1
+Art. 53a
 
 Beschluss
 03.12.2012
+08.09.2015
+08.09.2015
+08.09.2015
+08.09.2015
+08.09.2015
+08.09.2015
+08.09.2015
 
 Inkrafttreten
 01.01.2013
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 
 Änderung
 Erstfassung
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
 
 AGS Fundstelle
--
+2015-034
+2015-034
+2015-034
+2015-034
+2015-034
+2015-034
+2015-034
+
+13

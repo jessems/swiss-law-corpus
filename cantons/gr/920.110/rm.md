@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "920.110"
 title: "Kantonale Waldverordnung"
 lang: "rm"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/40005/rm"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/40006/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7772"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 920.110
 
 Ordinaziun chantunala davart il guaud (OCG)
-dals 03-12-2012 (versiun dals 01-01-2013)
+dals 03-12-2012 (versiun dals 01-01-2016)
 
 sa basond sin l'art. 45 al. 1 da la constituziun chantunala 1), sin ils art. 9, 14 al. 1, 25,
 35, 42 e 56 al. 2 da la lescha chantunala davart il guaud 2),
@@ -95,17 +95,26 @@ po vegnir manà in fond da cumpensaziun per runcadas che sa referescha al projec
 quai sut la tgira tecnica-professiunala da l'uffizi.
 2
 Ils tschains da chapital van a favur dal fond.
+Art. 8a *
+Fond da cumpensaziun per runcadas
+1
+En il fond da cumpensaziun per runcadas van ils pajaments da gulivaziun tenor
+l'artitgel 8 da la lescha chantunala davart il guaud dals 11 da zercladur 2012 sco er
+ils meds finanzials or da la cumpensaziun da runcada en cas da permissiuns da
+runcar cun cumpensaziun reala.
+2
+Quests meds finanzials ston vegnir duvrads per mesiras a favur dal mantegniment
+dal guaud sco er per la prefinanziaziun da projects da cumpensaziun per runcadas.
 
+2
+
+920.110
 2. Procedura da determinaziun dal guaud
 Art. 9
 Basa per la determinaziun dal guaud
 1
 Per determinar il guaud èn decisivas las directivas ch'èn vegnidas approvadas dal
 departament.
-
-2
-
-920.110
 Art. 10
 Coordinaziun cun la planisaziun d'utilisaziun
 1
@@ -149,6 +158,10 @@ preliminar.
 2
 Ils projects da guaud ed ils reservats da guaud n'èn betg suttamess a la procedura
 d'approvaziun dal project.
+
+3
+
+920.110
 Art. 14
 Project preliminar
 1
@@ -161,17 +174,24 @@ c)
 il consentiment impegnativ da las patrunas e dals patruns da construcziun.
 2
 L'uffizi procura per la publicaziun en il fegl uffizial dal chantun.
-
-3
-
-920.110
 Art. 15
 Calculaziun da la contribuziun chantunala
 1
-Per calcular la contribuziun chantunala fa l'uffizi ina clav da valitaziun.
-Resguardads ston vegnir en spezial il gener dal project, l'impurtanza dal project, las
-difficultads tecnicas sco er la forza finanziala da las petentas e dals petents e lur
-grevezza sin fundament dals custs restants.
+Per calcular la contribuziun chantunala fa l'uffizi ina clav da valitaziun. *
+2
+Ils criteris decisivs en cas d'ovras da protecziun èn l'index dal potenzial da donns
+ed il stadi dal manaschament integral da las ristgas da las vischnancas sco er
+l'efficacitad dal project. *
+3
+Ils criteris decisivs en cas d'averturas dal guaud èn la part da la surfatscha dal
+guaud da protecziun da las vischnancas e l'efficacitad dal project. Cun attribuir ils
+meds finanzials vegni dà dapli paisa a la reparatura ed a l'amplificaziun da vias da
+guaud existentas che a la construcziun da vias da guaud novas. *
+4
+Per projects che vegnan confinanziads da la confederaziun, importa la contribuziun
+da subvenziun 55 fin 80 pertschient. Per projects d'avertura che vegnan finanziads
+exclusivamain dal chantun, vegn concedida ina contribuziun da 35 fin 50
+pertschient. *
 
 4. Guaud e planisaziun dal territori
 Art. 16
@@ -190,6 +210,10 @@ annexas, pitgas, fuclars, sendas da sport e sendas instructivas, conducts sutter
 chamonas da guetta, plazzas da pavlar, chamonas d'avieuls, pitgas per tegnair a bass
 conducts sur terra sco er per lung da vias e da viafiers, rempars da torrents e
 collecturs da gera.
+
+4
+
+920.110
 Art. 18
 2. princips da procedura
 1
@@ -210,10 +234,6 @@ Donns da guaud
 Donns da guaud datti, sche bostgs e chaglias dal guaud vegnan influenzads
 directamain u indirectamain da l'uman, d'organissems e da virus u d'eveniments da la
 natira uschè ferm, che las funcziuns dal guaud n'èn betg pli garantidas.
-
-4
-
-920.110
 Art. 20
 2. surveglianza
 1
@@ -243,6 +263,9 @@ u dals proprietaris da guaud negligents.
 3
 Sche l'adempliment persistent da la funcziun da protecziun pretenda quai, valan ils
 alineas 1 e 2 da questa disposiziun er per reservats da guaud.
+5
+
+920.110
 Art. 23
 5. eveniments extraordinaris
 1
@@ -266,9 +289,6 @@ silo e chaussas sumegliantas.
 L'uffizi è cumpetent per conceder la permissiun da duvrar meds per proteger las
 plantas e ladims en il guaud.
 
-5
-
-920.110
 5.2. TRAFFIC MOTORISÀ
 Art. 26
 Noziun da la via da guaud
@@ -296,6 +316,9 @@ Princip
 1
 La regiuvinaziun natirala dal guaud cun avunda spezias da bostgs confurmas al lieu
 sto vegnir garantida.
+6
+
+920.110
 Art. 30
 Guauds da pastgira e selvas
 1
@@ -315,10 +338,6 @@ geneticas.
 La producziun da semenza forestala da multiplicaziun sco semenza, chaglias
 selvadias, plantinas e chaussas sumegliantas per intents commerzials è permessa mo
 cun il consentiment da la proprietaria u dal proprietari da guaud sco er da l'uffizi.
-
-6
-
-920.110
 Art. 32
 Utilisaziun da la laina
 1
@@ -353,11 +372,15 @@ natiral dal guaud.
 Reservats da guaud spezials èn guauds, en ils quals vegnan promovidas – cun
 intervenziuns forestalas – furmas da guaud, biocenosas u spezias d'animals e da
 plantas spezialas.
+
+7
+
+920.110
 Art. 35
 2. determinaziun da reservats da guaud
 1
-Ils reservats da guaud vegnan determinads per regla en il rom dals plans per il
-svilup dal guaud.
+Ils reservats da guaud natiral vegnan determinads per regla en il rom dals plans per
+il svilup dal guaud. *
 Art. 36
 3. regulaziuns en ils reservats da guaud
 1
@@ -369,9 +392,6 @@ cunzunt las finamiras da protecziun, las responsabladads, las mesiras da protecz
 da mantegniment e l'import da la contribuziun chantunala en il rom d'in contract da
 servitut.
 
-7
-
-920.110
 7. Scolaziun e furmaziun supplementara da las lavurantas e dals
 lavurants da guaud
 Art. 37
@@ -406,6 +426,10 @@ Sche las finamiras da l'instrucziun n'èn betg vegnidas cuntanschidas, po vegnir
 dumandada ina valitaziun definitiva tar l'uffizi entaifer il termin dad 1 onn. Las
 persunas spezialisadas èn en quest cas las expertas ed ils experts da l'examen final da
 l'emprendissadi forestal. L'uffizi decida davart la realisaziun da la valitaziun.
+
+8
+
+920.110
 Art. 41
 Conferma 1. curs frequentads
 1
@@ -417,10 +441,6 @@ lavurs da racolta da laina en il chantun Grischun e da frequentar curs da furmaz
 supplementara.
 3
 Las confermas d'auters chantuns vegnan renconuschidas.
-
-8
-
-920.110
 Art. 42
 2. scolaziun equivalenta
 1
@@ -459,6 +479,10 @@ cumenzà cun la lavur.
 2
 Per l'agen basegn dastgan vegnir utilisads maximalmain 30 meters cubic laina per
 persuna senza scolaziun da basa minimala e per onn.
+
+9
+
+920.110
 Art. 46
 Controlla
 1
@@ -471,9 +495,6 @@ scuntran tar lavurs da taglialaina u da racolta da laina lavurantas u lavurants 
 guaud che n'han betg la conferma necessaria. Da quai na resulta nagin dretg
 d'indemnisaziun per la patruna u il patrun.
 
-9
-
-920.110
 8. Cunvegnas da prestaziun, infurmaziun e denunzia penala
 Art. 47
 Cunvegna da prestaziun
@@ -506,6 +527,9 @@ ordinar e cun exequir la restituziun.
 2
 En cas da recidiva ston vegnir denunziads er cas da bagatella.
 
+10
+
+920.110
 9. Disposiziuns finalas
 Art. 51
 Aboliziun dal dretg vertent
@@ -520,10 +544,6 @@ disposiziuns executivas tar la determinaziun dal guaud dals 27 da november
 c)
 disposiziuns executivas tar la relaziun da servetsch dals selviculturs da revier
 dals 27 da november 1995 (DG 920.140).
-
-10
-
-920.110
 Art. 52
 
 Disposiziuns transitoricas
@@ -542,6 +562,13 @@ Ils deposits forestals da corporaziuns da dretg public ch'èn vegnids fatgs avan
 l'onn 1996 vegnan dads libers da l'uffizi. La premissa per quest intent è ch'ils meds
 finanzials vegnian duvrads tenor la disposiziun da deposits a favur da mesiras
 alternativas per cumpensar la runcada u a favur da meglieraziuns forestalas.
+Art. 53a *
+3. calculaziun da la contribuziun chantunala
+1
+Per projects, tar ils quals il patrun da construcziun ha fatg ina decleraziun da
+construcziun giuridicamain lianta avant l'entrada en vigur dal dretg nov, valan – per
+calcular la contribuziun chantunala – las tariffas da subvenziun ch'èn pli
+avantagiusas per il patrun da construcziun.
 Art. 54
 Entrada en vigur
 1
@@ -554,37 +581,105 @@ Questa ordinaziun entra en vigur il 1. da schaner 2013.
 Tabella da las modificaziuns - tenor conclus
 Conclus
 03-12-2012
+08-09-2015
+08-09-2015
+08-09-2015
+08-09-2015
+08-09-2015
+08-09-2015
+08-09-2015
 
 12
 
 Entrada en vigur
 01-01-2013
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
 
 Element
 relasch
+Art. 8a
+Art. 15 al. 1
+Art. 15 al. 2
+Art. 15 al. 3
+Art. 15 al. 4
+Art. 35 al. 1
+Art. 53a
 
 Modificaziun
 emprima versiun
+integraziun
+midada
+integraziun
+integraziun
+integraziun
+midada
+integraziun
 
 Publicaziun en la CUL
--
+2015-034
+2015-034
+2015-034
+2015-034
+2015-034
+2015-034
+2015-034
 
 920.110
 
 Tabella da las modificaziuns - tenor element
 Element
 relasch
+Art. 8a
+Art. 15 al. 1
+Art. 15 al. 2
+Art. 15 al. 3
+Art. 15 al. 4
+Art. 35 al. 1
+Art. 53a
 
 Conclus
 03-12-2012
+08-09-2015
+08-09-2015
+08-09-2015
+08-09-2015
+08-09-2015
+08-09-2015
+08-09-2015
 
 Entrada en vigur
 01-01-2013
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
 
 Modificaziun
 emprima versiun
+integraziun
+midada
+integraziun
+integraziun
+integraziun
+midada
+integraziun
 
 Publicaziun en la CUL
--
+2015-034
+2015-034
+2015-034
+2015-034
+2015-034
+2015-034
+2015-034
 
 13
