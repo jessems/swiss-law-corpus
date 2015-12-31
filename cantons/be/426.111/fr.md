@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "426.111"
 title: "Naturschutzverordnung"
 lang: "fr"
-version: "2012-07-01"
-source: "https://www.lexfind.ch/tolv/117317/fr"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/117326/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21349"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance
 sur la protection de la nature (OPN)
-du 10.11.1993 (état au 01.07.2012)
+du 10.11.1993 (état au 01.01.2016)
 
 Le Conseil-exécutif du canton de Berne,
 vu l’article 62 de la loi du 15 septembre 1992 sur la protection de la nature 1) et
@@ -63,9 +63,9 @@ RSB 426.11
 1993 d 653 | f 684
 2)
 
-2
-
 426.111
+
+2
 
 g
 
@@ -199,9 +199,9 @@ participation. Elles doivent être portées à la connaissance de la Direction d
 l'économie publique sous la forme d'un procès-verbal des entretiens, d'un
 procès-verbal de l'assemblée ou d'un rapport de participation. Les procèsverbaux des entretiens ne sont pas publics. *
 
-4
-
 426.111
+
+4
 
 4
 
@@ -224,8 +224,11 @@ le début et la fin du délai de mise à l'enquête ainsi que
 d
 la possibilité de former opposition et les personnes habilitées à le faire.
 2
-La décision de mise sous protection selon l'article 40 de la loi est publiée dans
-la Feuille officielle du Jura bernois et dans la feuille officielle d'avis. *
+La publication dans la Feuille officielle cantonale et dans la feuille officielle
+d’avis faisant référence à la décision de mise sous protection au sens de
+l’article 40 de la loi doit indiquer la désignation de la zone ou le numéro des
+parcelles concernées. La décision est publiée dans son intégralité en ligne sur
+le site du SPN. *
 Art. 10
 Liste des réserves naturelles et des objets naturels protégés
 1
@@ -242,27 +245,27 @@ Art. 11
 Zones de protection d'espèces
 1
 En plus des réserves naturelles, la Direction de l'économie publique peut
-arrêter des prescriptions particulières visant la protection d'espèces animales et
-végétales dans certaines zones.
+arrêter des prescriptions particulières visant la protection d'espèces animales
+et végétales dans certaines zones.
 2
 
-Les dispositions particulières de la législation sur la chasse et sur la protection
-du gibier et des oiseaux, ainsi que sur la pêche, sont réservées.
+Les dispositions particulières de la législation sur la chasse et sur la
+protection du gibier et des oiseaux, ainsi que sur la pêche, sont réservées.
 Art. 12
 Voies d'eau
 1
 Les cours d'eau ne doivent pas être canalisés ou recouverts; dans la mesure
 du possible, leurs rives naturelles doivent être conservées et les cours d'eau
 canalisés ou recouverts remis à l'air libre.
-2
-
-Les endiguements et les corrections de voies d'eau doivent être exécutés de
-la manière la plus écologique possible.
 
 5
 
 426.111
 
+2
+
+Les endiguements et les corrections de voies d'eau doivent être exécutés de
+la manière la plus écologique possible.
 3
 
 Les détails sont réglés dans la loi fédérale sur la protection des eaux 1), la loi
@@ -306,12 +309,7 @@ Entretien des haies et des bosquets
 1
 Un entretien et une utilisation des haies et des bosquets en rapport avec le
 but de la protection, en particulier l'éclaircissage périodique, sont autorisés.
-2
 
-Le recépage d'au maximum la moitié d'une haie ou d'un bosquet est autorisé
-dans une période de trois ans, mais il ne peut être entrepris une nouvelle fois
-qu'au plus tôt cinq ans après. Les arbres de plus grande taille doivent être
-conservés le plus longtemps possible.
 1)
 2)
 3)
@@ -320,10 +318,16 @@ RS 814.20
 RS 923.0
 RSB 751.11
 
-6
-
 426.111
 
+6
+
+2
+
+Le recépage d'au maximum la moitié d'une haie ou d'un bosquet est autorisé
+dans une période de trois ans, mais il ne peut être entrepris une nouvelle fois
+qu'au plus tôt cinq ans après. Les arbres de plus grande taille doivent être
+conservés le plus longtemps possible.
 Art. 17
 Entretien de la végétation des rives
 1
@@ -338,13 +342,13 @@ Incendie du couvert végétal
 Il est interdit de mettre le feu aux talus, aux lisières des champs et aux
 pâturages.
 
-3 Protection des espèces
+3 Diversité des espèces *
 3.1 Protection de la flore indigène
 Art. 19
 Plantes phanérogames et cryptogames totalement protégées
 1
-Les plantes phanérogames et cryptogames mentionnées dans l'appendice 1.1
-sont totalement protégées.
+Les plantes phanérogames et cryptogames mentionnées dans l'appendice
+1.1 sont totalement protégées.
 2
 
 a
@@ -371,13 +375,12 @@ Autres plantes phanérogames
 Il est interdit de cueillir en grande quantité toutes les autres espèces de
 plantes phanérogames. La cueillette est limitée à un bouquet de moyenne
 grandeur.
-2
-
-Les articles 22 et 24 sont réservés. *
 
 7
+2
 
 426.111
+Les articles 22 et 24 sont réservés. *
 
 3.2 Récolte de plantes
 Art. 22
@@ -390,8 +393,8 @@ fréquente à l'endroit même ou dans les abords immédiats. *
 2
 
 Les plantes sont cueillies avec soin, en respectant les espèces et les plantes
-voisines. Il est interdit d'arracher la terre en surface, de déraciner inutilement ou
-d'utiliser des instruments comme le peigne à myrtilles. *
+voisines. Il est interdit d'arracher la terre en surface, de déraciner inutilement
+ou d'utiliser des instruments comme le peigne à myrtilles. *
 Art. 23
 1
 …*
@@ -430,17 +433,15 @@ charges n'est pas garanti.
 Le déterrage de racines de gentiane jaune jusqu'à concurrence de 100 kg par
 personne et par saison est possible sans autorisation spéciale.
 
-8
-
 426.111
+
+8
 
 3.3 Protection de la faune indigène
 Art. 25
 Espèces animales protégées
 1
-Outre les mammifères et les oiseaux mentionnés dans la législation sur la
-chasse, les espèces citées dans l'appendice 2 sont considérées comme
-protégées.
+Les espèces citées dans l’appendice 2 sont considérées comme protégées. *
 Art. 26
 Dispositions de protection
 1
@@ -483,8 +484,8 @@ plus de cinq jours ou si des animaux sont régulièrement soignés, une
 autorisation pour la garde et les soins au sens du premier alinéa est requise. *
 4
 
-Les dispositions particulières de la législation sur la chasse et sur la protection
-du gibier et des oiseaux sont réservées.
+Les dispositions particulières de la législation sur la chasse ainsi que sur la
+protection des animaux, du gibier et des oiseaux sont réservées. *
 
 9
 
@@ -522,6 +523,16 @@ Les dispositions de protection de l'article 26 ne sont pas applicables aux
 animaux, aux œufs, aux larves ni aux pupes dont il est prouvé qu'ils
 proviennent d'élevages ou de régions dans lesquelles ils ne sont pas protégés.
 
+3.4 Promotion *
+Art. 29a *
+1
+Le SPN promeut la diversité des espèces en accordant une attention
+particulière aux espèces menacées.
+2
+
+Il prend ce faisant en compte les observations qui sous-tendent la Liste des
+espèces prioritaires au niveau national.
+
 4 Dispositions diverses
 Art. 30
 Surveillance de la protection de la nature
@@ -536,8 +547,13 @@ les gardes-faune et
 c
 les gardes-pêche de l'Etat.
 2
-Les membres de la surveillance de la protection de la nature sont des organes
-des autorités de poursuite pénale.
+Les membres de la surveillance de la protection de la nature sont des
+organes des autorités de poursuite pénale.
+
+426.111
+
+10
+
 Art. 31
 Constatation
 1
@@ -545,11 +561,6 @@ La personne désirant entreprendre une intervention technique dans un
 biotope, la collectivité ou les personnes habilitées à recourir peuvent faire
 constater par l'autorité compétente (art. 43 de la loi) si le biotope est digne de
 protection.
-
-10
-
-426.111
-
 2
 
 Si le biotope s'avère digne de protection, et si, pour cette raison, la personne
@@ -560,7 +571,8 @@ défaut d'une telle procédure.
 3
 
 Si nécessaire, l'autorité compétente décide des mesures provisoires de
-sauvegarde et de conservation et engage la procédure de mise sous protection.
+sauvegarde et de conservation et engage la procédure de mise sous
+protection.
 Art. 32
 Observation des intérêts de la protection de la nature
 1
@@ -596,6 +608,10 @@ développer la prise de conscience des menaces subies par la nature et à
 afficher un comportement responsable,
 la recherche scientifique en vue de l'acquisition de données de base.
 
+11
+
+426.111
+
 Art. 34
 Conseils aux communes
 1
@@ -607,40 +623,34 @@ dans le domaine de la protection de la nature. *
 En plus de modèles d'inventaires, ces deux services mettent à la disposition
 des communes des guides pour les relevés afin d'encourager l'établissement
 d'inventaires de zones et d'objets dignes de protection d'importance locale.
-
-11
-
-426.111
-
 Art. 35
-Commission de la protection de la nature
+Commission spécialisée de la biodiversité *
 1
-Le Conseil-exécutif nomme pour une période de fonction de quatre ans une
-Commission de la protection de la nature de onze membres au maximum, et en
-désigne le président ou la présidente. La commission se compose de
-spécialistes qui s'occupent de questions de la protection de la nature.
-L'Université de Berne et les organisations de protection couvrant l'ensemble du
-canton doivent être représentées équitablement.
+La Direction de l’économie publique nomme onze membres au plus qui
+forment la Commission spécialisée de la biodiversité pour une période de
+fonction de quatre ans et en désigne le président ou la présidente. La
+commission est composée d’experts externes à l’administration qui traitent de
+questions ayant trait à la biodiversité. *
 2
 
-La Commission de la protection de la nature prend position du point de vue
-scientifique sur des questions de principe et d'importance cantonale concernant
-la protection de la nature.
+La Commission spécialisée de la biodiversité, en sa qualité d’experte, prend
+position à l’attention de l’Office de l’agriculture et de la nature sur des questions
+d’importance cantonale relevant de l’exécution en matière de protection de la
+nature, d’agroécologie et de qualité du paysage. *
 3
 
-Elle s'occupe de déceler à temps les menaces et de contrôler l'efficacité à
-long terme de la protection de la nature. A ce propos, elle peut proposer des
-conceptions et des programmes au SPN et conseiller ce dernier dans leur
-application. *
+Le SPN et l’Inforama sont chacun représentés au sein de la commission par
+un membre ayant voix consultative. Cette dernière peut également recourir à
+d’autres experts internes à l’administration. *
 4
 
-La commission désigne le membre qui s'occupe du secrétariat. Le canton
-prend en charge les frais administratifs.
+Le SPN assure le secrétariat. *
+
 5
 
-L'indemnisation des membres de la commission est réglée par l'ordonnance
-concernant les indemnités journalières et de déplacement des membres de
-commissions cantonales.
+L’indemnisation des membres de la commission est réglée par l’ordonnance
+du 2 juillet 1980 concernant les indemnités journalières et de déplacement des
+membres des commissions cantonales1). *
 Art. 36
 Contributions en faveur d'organisations
 1
@@ -648,25 +658,40 @@ Les subventions pour le soutien d'organisations exerçant des activités dans
 l'intérêt de la protection de la nature peuvent être octroyées dans le cadre des
 crédits disponibles
 a
+b
+c
+1)
 
 si les buts de l'organisation sont orientés sur ceux de la législation sur la
 protection de la nature;
-b
 si l'organisation a son siège dans le canton de Berne et qu'elle dispose
 des structures nécessaires;
-c
 si des personnes possédant les connaissances nécessaires font partie de
 cette organisation.
+RSB 152.256
+
+426.111
+
+12
+
 2
+
 A la demande de subvention adressée au SPN seront annexés les statuts de
 l'organisation, le nom des personnes de la direction, ainsi qu'un résumé des
 activités entreprises dans l'intérêt de la protection de la nature durant les deux
 dernières années. *
+Art. 36a * Traitement d’objets découverts
+1
+Les objets découverts importants au plan des sciences naturelles sont
+présentés au Musée d’histoire naturelle de la commune bourgeoise de Berne
+afin d’être documentés. La décision définitive quant au traitement de ces objets
+incombe au SPN.
+2
 
-12
-
-426.111
-
+Dans le cas de météorites, une indemnité équitable au sens de l’article 724
+du Code civil suisse du 10 décembre 1907 (CC) 1) dépend en particulier de la
+grandeur de l’objet découvert et peut consister, en cas d’entente, en la remise
+d’une partie de l’objet à la personne qui l’a trouvé.
 Art. 37
 Effets à long terme et contrôle d'efficacité
 1
@@ -689,6 +714,10 @@ Entrée en vigueur
 La présente ordonnance entre en vigueur le 1er janvier 1994.
 
 Berne, le 10 novembre 1993
+
+1)
+
+RS 210
 
 Au nom du Conseil-exécutif,
 le vice-président: Annoni
@@ -738,6 +767,9 @@ Décision
 06.06.2012
 06.06.2012
 06.06.2012
+11.11.2015
+11.11.2015
+11.11.2015
 
 Entrée en
 vigueur
@@ -779,6 +811,9 @@ vigueur
 01.07.2012
 01.07.2012
 01.07.2012
+01.01.2016
+01.01.2016
+01.01.2016
 
 Elément
 
@@ -824,6 +859,9 @@ Art. 33 al. 1
 Art. 34 al. 1
 Art. 35 al. 3
 Art. 36 al. 2
+Art. 9 al. 2
+Titre 3
+Art. 25 al. 1
 
 première version
 titre modifié
@@ -854,6 +892,9 @@ modifié
 modifié
 modifié
 abrogé
+modifié
+modifié
+modifié
 modifié
 modifié
 modifié
@@ -902,8 +943,87 @@ modifié
 12-50
 12-50
 12-50
+15-97
+15-97
+15-97
+
+426.111
+Décision
+11.11.2015
+11.11.2015
+11.11.2015
+11.11.2015
+11.11.2015
+11.11.2015
+11.11.2015
+11.11.2015
+11.11.2015
+11.11.2015
+11.11.2015
+11.11.2015
 
 14
+Entrée en
+vigueur
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+
+Elément
+
+Modification
+
+Référence ROB
+
+Art. 27 al. 4
+Titre 3.4
+Art. 29a
+Art. 35
+Art. 35 al. 1
+Art. 35 al. 2
+Art. 35 al. 3
+Art. 35 al. 4
+Art. 35 al. 5
+Art. 36a
+Annexe 1
+Annexe 2
+
+modifié
+introduit
+introduit
+titre modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+Contenu modifié
+Contenu modifié
+
+15-97
+15-97
+15-97
+15-97
+15-97
+15-97
+15-97
+15-97
+15-97
+15-97
+15-97
+15-97
+
+15
 
 426.111
 
@@ -923,10 +1043,12 @@ Art. 9
 Art. 9 al. 1
 Art. 9 al. 2
 Art. 9 al. 2
+Art. 9 al. 2
 Art. 10 al. 1
 Art. 10 al. 2
 Art. 13 al. 3
 Art. 15 al. 1
+Titre 3
 Art. 21 al. 2
 Art. 22 al. 1
 Art. 22 al. 2
@@ -938,8 +1060,12 @@ Art. 23 al. 3
 Art. 24 al. 1
 Art. 24 al. 3
 Art. 24 al. 3
+Art. 25 al. 1
 Art. 27 al. 1
 Art. 27 al. 3
+Art. 27 al. 4
+Titre 3.4
+Art. 29a
 Art. 30 al. 1, a
 Art. 32 al. 3
 Art. 33 al. 1
@@ -947,9 +1073,6 @@ Art. 33 al. 1
 Art. 33 al. 1
 Art. 33 al. 1
 Art. 34 al. 1
-Art. 35 al. 3
-Art. 36 al. 2
-Annexe 1
 
 10.11.1993
 06.06.2012
@@ -962,10 +1085,12 @@ Annexe 1
 24.01.1996
 24.01.1996
 25.08.2010
+11.11.2015
 06.06.2012
 06.06.2012
 06.06.2012
 24.01.1996
+11.11.2015
 24.01.1996
 24.01.1996
 24.01.1996
@@ -977,8 +1102,12 @@ Annexe 1
 06.06.2012
 24.01.1996
 06.06.2012
+11.11.2015
 06.06.2012
 06.06.2012
+11.11.2015
+11.11.2015
+11.11.2015
 26.02.2003
 06.06.2012
 11.12.1996
@@ -986,9 +1115,6 @@ Annexe 1
 22.11.2003
 06.06.2012
 06.06.2012
-06.06.2012
-06.06.2012
-24.01.1996
 
 Entrée en
 vigueur
@@ -1003,10 +1129,12 @@ vigueur
 01.04.1996
 01.04.1996
 01.11.2010
+01.01.2016
 01.07.2012
 01.07.2012
 01.07.2012
 01.04.1996
+01.01.2016
 01.04.1996
 01.04.1996
 01.04.1996
@@ -1018,8 +1146,12 @@ vigueur
 01.07.2012
 01.04.1996
 01.07.2012
+01.01.2016
 01.07.2012
 01.07.2012
+01.01.2016
+01.01.2016
+01.01.2016
 01.05.2003
 01.07.2012
 01.01.1998
@@ -1027,9 +1159,6 @@ vigueur
 01.01.2004
 01.07.2012
 01.07.2012
-01.07.2012
-01.07.2012
-01.04.1996
 
 Modification
 
@@ -1052,6 +1181,8 @@ modifié
 modifié
 modifié
 modifié
+modifié
+modifié
 introduit
 titre modifié
 modifié
@@ -1065,6 +1196,8 @@ modifié
 modifié
 modifié
 modifié
+introduit
+introduit
 modifié
 modifié
 modifié
@@ -1072,7 +1205,6 @@ modifié
 modifié
 modifié
 modifié
-Contenu modifié
 
 1993 d 653 | f 684
 12-50
@@ -1085,10 +1217,12 @@ Contenu modifié
 96-23
 96-23
 10-68
+15-97
 12-50
 12-50
 12-50
 96-23
+15-97
 96-23
 96-23
 96-23
@@ -1100,8 +1234,12 @@ Contenu modifié
 12-50
 96-23
 12-50
+15-97
 12-50
 12-50
+15-97
+15-97
+15-97
 03-29
 12-50
 97-11
@@ -1109,495 +1247,571 @@ Contenu modifié
 03-97
 12-50
 12-50
+
+426.111
+
+16
+
+Elément
+
+Décision
+
+Art. 35
+Art. 35 al. 1
+Art. 35 al. 2
+Art. 35 al. 3
+Art. 35 al. 3
+Art. 35 al. 4
+Art. 35 al. 5
+Art. 36 al. 2
+Art. 36a
+Annexe 1
+Annexe 1
+Annexe 2
+
+11.11.2015
+11.11.2015
+11.11.2015
+06.06.2012
+11.11.2015
+11.11.2015
+11.11.2015
+06.06.2012
+11.11.2015
+24.01.1996
+11.11.2015
+11.11.2015
+
+Entrée en
+vigueur
+01.01.2016
+01.01.2016
+01.01.2016
+01.07.2012
+01.01.2016
+01.01.2016
+01.01.2016
+01.07.2012
+01.01.2016
+01.04.1996
+01.01.2016
+01.01.2016
+
+Modification
+
+Référence ROB
+
+titre modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+Contenu modifié
+Contenu modifié
+Contenu modifié
+
+15-97
+15-97
+15-97
 12-50
+15-97
+15-97
+15-97
 12-50
+15-97
 96-23
+15-97
+15-97
 
 1
 
 426.111-A1
 
-Annexe 1: Plantes phanérogames et cryptogames protégées
-(état au 01.04.1996)
+Appendice 1
+aux articles 19, alinéa 1, et 20, alinéa 1
 
-1.1 Espèces totalement protégées dans tout le canton (art. 19, 1er
-al.)
-Les espèces marquées d'un * sont protégées par le droit fédéral dans toute la
-Suisse (ordonnance du 16. 1. 1991 sur la protection de la nature et du paysage1, art. 20, 1er al.)
-Appendice
-1.1
-1.1
-1.1
-1.1
-1.1
-1.1
-1.1
-1.1
-1.1
-1.1
-1.1
-1.1
-1.1
-1.1
-1.1
-1.1
-1.1
-1.1
-1.1
-1.1
-1.1
-1.1
-1.1
-1.1
-1.1
-1.1
-1.1
-1.1
-1.1
+(état au 01.01.2016)
+Plantes phanérogames et cryptogames protégées
+
+1.1 Espèces totalement protégées dans tout le canton (art. 19, al. 1)
+Sont protégées les plantes visées à l’article 20, alinéa 1 en relation avec
+l’annexe 2 à l’ordonnance fédérale du 16 janvier 1991 sur la protection de la
+1
+nature et du paysage (OPN) , ainsi que les plantes désignées ci-après:
+o
+
+N
+
+nom français
+
+nom scientifique
+
+1
+
+Clématite des Alpes
+
+Clematis alpina
+
+2
+
+Saxifrage cotylédon
+
+Saxifraga cotyledon
+
+3
+
+Daphné lauréole, Laurier des bois
+
+Daphne laureola
+
+4
+
+Cranson des Pyrénées
+
+Cochlearia pyrenaica
+
+5
+
+Trientalis d’Europe
+
+Trientalis europaea
+
+6
+
+Cyclamen d’Europe, Cyclamen pourpre
+
+Cyclamen purpurascens
+
+7
+
+Hottonie des marais, Millefeuille aquatique
+
+Hottonia palustris
+
+8
+
+Œillet des Chartreux
+
+Dianthus carthusianorum s.l.
+
+9
+
+Petite centaurée rouge
+
+Centaurium erythraea
+
+10
+
+Petite centaurée élégante
+
+Centaurium pulchellum
+
+11
+
+Gentiane ponctuée
+
+Gentiana punctata
+
+12
+
+Gentiane à calice renflé
+
+Gentiana utriculosa
+
+13
+
+Aster amelle
+
+Aster amellus
+
+14
+
+Aster linosyris
+
+Aster linosyris
+
+15
+
+Etoile des Alpes, Leontopodium des Alpes
+
+Leontopodium alpinum
+
+16
+
+Stemmacanthe rhapontique
+
+Stemmacantha rhapontica s.l.
 
 1
 
 RS 451.1
 
-no
-1
 2
-3
-4
-5
-6
-7
-8
-9
-10
-11
-12
-13
-14
-15
-16
+
+426.111-A1
+o
+
+N
+
+nom français
+
+nom scientifique
+
 17
+
+Scorzonère d’Autriche
+
+Scorzonera austriaca
+
 18
-19
-20
-21
-22
-23
-24
-25
-26
-27
-28
-29
 
-nom français
-Langue-de-cerf
-Nénuphar blanc
-Nénuphar jaune
-Ancolie des Alpes
-Clématite des Alpes
-Dauphinelle élevée
-Pavot occidental
-Saxifraga cotylédon
-Rossolis, toutes les espèces
-Sorbier domestique, cormier
-Panicaut des Alpes
-Laurier des bois
-Daphné des Alpes
-Daphné camélée
-Cranson des Pyrénées
-Androsaces, toutes les espèces
-Trientalis d'Europe
-Cyclamen pourpre
-Millefeuille aquatique
-illet de Grenoble
-illet des Chartreux
-illet superbe
-Petite centaurée rouge
-Petite centaurée élégante
-Gentiane ponctuée
-Gentiane pneumonanthe
-Gentiane à calice renflé
-Eritriche nain
-Tête-de-dragon
-
-nom scientifique
-Phyllitis scolopendrium *
-Nymphaea alba *
-Nuphar lutea *
-Aquilegia alpina *
-Clematis alpina
-Delphinium elatum *
-Papaver occidentale * (P. alpinum ssp.)
-Saxifraga halleri (S. cotyledon)
-Drosera, toutes les espèces
-Sorbus domestica *
-Eryngium alpinum *
-Daphne laureola
-Daphne alpina *
-Daphne cneorum *
-Cochlearia pyrenaica (C. officinalis ssp. alpina)
-Androsace *, toutes les espèces
-Trientalis europaea
-Cyclamen purpurascens
-Hottonia palustris
-Dianthus gratianopolitanus *
-Dianthus carthusianorum
-Dianthus superbus *
-Centaurium erythraea
-Centaurium pulchellum
-Gentiana punctata
-Gentiana pneumonanthe *
-Gentiana utriculosa
-Eritrichium nanum *
-Dracocephalum ruyschiana *
-
-2
-1.1
-1.1
-1.1
-1.1
-1.1
-1.1
-1.1
-1.1
-1.1
-1.1
-1.1
-1.1
-1.1
-1.1
-1.1
-1.1
-1.1
-1.1
-1.1
-1.1
-
-426.111-A1
-30
-31
-32
-33
-34
-35
-36
-37
-38
-39
-40
-41
-42
-43
-44
-45
-46
-47
-48
-49
-
-Aster amelle
-Aster linosyris
-Etoile-des-Alpes
-Genépi blanc
-Genépi noir
-Centaurée rhapontique
-Scorsonère d'Autriche
 Sagittaire à feuilles en flèche
-Petite massette
-Paradisie faux-lis
-Lis martagon
-Lis orangé
-Fritillaire pintade, damier
-Muscari à houppe
-Tulipe sauvage
-Nivéole d'été
-Iris jaune
-Iris de Sibérie
-Orchidées, toutes les espèces
-Stipe pennée, plumet
 
-Aster amellus
-Aster linosyris
-Leontopodium alpinum
-Artemisia mutellina *
-Artemisia genipi *
-Rhaponticum scariosum
-Scorsonera austriaca
 Sagittaria sagittifolia
-Typha minima
-Paradisea liliastrum *
-Lilium martagon *
-Lilium bulbiferum *
-Fritillaria meleagris *
+
+19
+
+Muscari à toupet, Muscari à houppe
+
 Muscari comosum
-Tulipa sylvestris *
-Leucojum aestivum *
-Iris pseudacorus *
-Iris sibirica *
-Orchidaceae *, toutes les espèces
-Stipa pennata
 
-1.2 Espèces partiellement protégées (art. 20)
-Cueillette de 5 plantes autorisée, pour autant que l'espèce soit fréquente dans
-la zone concernée
-Appendice
-1.2
-1.2
-1.2
-1.2
-1.2
-1.2
-1.2
-1.2
-1.2
-1.2
-1.2
-1.2
-1.2
-1.2
+20
 
-no
-50
-51
-52
-53
-54
-55
-56
-57
-58
-59
-60
-61
-62
-63
+Stipe pennée, Plumet
 
-1.2
+Stipa pennata agg.
 
-64
+1.2 Espèces partiellement protégées dans tout le canton (art. 20, al. 1)
+o
+
+N
 
 nom français
-Ancolie vulgaire
-Ancolie noirâtre
-Anémone à fleurs de narcisse
-Pulsatille soufrée
-Pulsatille des Alpes
-Pulsatille du printemps
-Hépatique à trois lobes
-Houx
-Dentaire à cinq folioles
-Dentaire à sept folioles
-Primevère auricule
-Primevère hérissée
-Trèfle d'eau
-Swertie vivace
-Gentiane, toutes les espèces sauf
-la gentiane jaune, et pour autant
-qu'elle ne soit pas totalement
-protégée
 
 nom scientifique
+
+1
+
+Ancolie commune, Ancolie vulgaire
+
 Aquilegia vulgaris
-Aquilegia atrata
-Anemone narcissiflora
-Pulsatilla apiifolia (P. sulphurea)
-Pulsatilla alpina
-Pulsatilla vernalis
-Hepatica nobilis
-Ilex aquifolium
-Dentaria pentaphylla
-Dentaria heptaphylla
-Primula auricula
-Primula hirsuta
-Menyanthes trifoliata
-Swertia perennis
-Gentiana, toutes les espèces sauf gentiana lutea, et
-pour autant qu'elle ne soit pas totalement protégée
 
-3
-
-426.111-A1
-
-1.2
-1.2
-1.2
-1.2
-1.2
-1.2
-1.2
-
-65
-66
-67
-68
-69
-70
-71
-
-1.2
-
-72
-
-1.2
-1.2
-1.2
-1.2
-1.2
-1.2
-
-73
-74
-75
-76
-77
-78
-
-1.2
-
-79
-
-Gentiane, toutes les espèces
-Digitale à grandes fleurs
-Aster des Alpes
-Arnica
-Carline sans tige
-Anthéricum à fleurs de lis
-Anthéricum rameux
-Muscari, toutes les espèces sauf
-muscari à houppe
-Muguet de mai
-Scille à deux feuilles
-Herbe-à-neuf-chemises
-Perce-neige (sauvage)
-Nivéole du printemps
-Linaigrette, toutes les espèces
-Massette, toutes les espèces sauf
-petite massette
-
-Gentianella, toutes les espèces
-Digitalis grandiflora
-Aster alpinus
-Arnica montana
-Carlina acaulis
-Anthericum liliago
-Anthericum ramosum
-Muscari, toutes les espèces sauf Muscari comosum
-Convallaria majalis
-Scilla bifolia
-Allium victorialis
-Galanthus nivalis
-Leucojum vernum
-Eriophorum, toutes les espèces
-Typha, toutes les espèces sauf Typha minima
-
-1
-
-426.111-A2
-
-Annexe 2: Espèces animales protégées (art. 25)
-(état au 01.01.1994)
-
-Les espèces marquées d'un * sont protégées par le droit fédéral dans toute la
-Suisse (ordonnance du 16. 1. 1991 sur la protection de la nature et du paysage,
-art. 20, 2e al.)
-
-A
-1
 2
+
+Ancolie noirâtre
+
+Aquilegia atrata
+
 3
+
+Anémone à fleurs de narcisse
+
+Anemone narcissiflora
+
 4
+
+Pulsatille des Alpes, y c. Pulsatille souffrée
+
+Pulsatilla alpina s.l.
+
 5
 
-B
+Pulsatille du printemps
 
-Vertébrés
-Outre les mammifères protégés cités dans la législation sur la chasse, sont protégés:
-les gliridés (y compris le muscardin), les chauves-souris* (toutes les espèces), le
-hérisson*, tous les soricidés;
-la protection des oiseaux est réglée par la législation sur la chasse;
-tous les reptiles * (serpents, lézards, orvets, tortues);
-tous les batraciens * (grenouilles, sonneurs, crapauds, salamandres, tritons);
-la protection des poissons, cyclostomes et écrevisses est réglée par la législation sur
-la pêche.
+Pulsatilla vernalis
 
-Invertébrés
+6
 
-1 Insectes
-Fourmis rousses * (le groupe)
-Lucane cerf-volant *
-Dorcardion fuligineux *
-Mante religieuse *
-Toutes les libellules *
-Ascalaphes *
-Les papillons diurnes, les espèces suivantes:
-apollon *
-semi-apollon *
-grand porte-queue, machaon *
-flambé *
-aurore *
-carte géographique *
-solitaire *
-grand mars changeant *
-petit sylvain *
-tabac d'Espagne *
-gamma *
-moiré des Sudètes *
-morio *
+Hépatique à trois lobes
 
-Formica (rufa, aquilonia, lugubris, polyctena, pratensis, truncorum)
-Lucanus cervus
-Dorcardion fuliginator
-Mantis religiosa
-Odonata
-Ascalaphus sp.
-Lepidoptera, les espèces suivantes:
-Parnassius apollo
-Parnassius mnemosyne
-Papilio machaon
-Iphiclides podalirius
-Anthocharis cardamines
-Araschnia levana
-Colias palaeno
-Apatura iris
-Limenitis camilla
-Argynnis paphia
-Polygonia c-album
-Erebia sudetica
-Nymphalis antiopa
+Hepatica nobilis
 
-2
-grande tortue *
-nacré de la canneberge *
-satyre oedipe *
-mélibée *
-ermite *
-petit porte-queue *
-azuré des mouillères *
-azuré du serpolet *
-azuré de la sanguisorbe *
-azuré des paluds *
-damier de la succise *
-cuivré des marais *
+7
+
+Houx
+
+Ilex aquifolium
+
+8
+
+Dentaire à cinq folioles
+
+Cardamine pentaphyllos
+
+9
+
+Dentaire à sept folioles
+
+Cardamine heptaphylla
+
+10
+
+Primevère auricule
+
+Primula auricula
+
+11
+
+Primevère à gorge blanche, Primevère hérissée
+
+Primula hirsuta
+
+12
+
+Trèfle d’eau, Ményanthe trifolié
+
+Menyanthes trifoliata
+
+13
+
+Swertie vivace
+
+Swertia perennis
+
+14
+
+Gentiane, toutes les espèces sauf la gentiane
+
+Gentiane, toutes les espèces sauf la gentiana lutea, et
+
+jaune, et pour autant qu’elle ne soit pas totalement pour autant qu’elle ne soit pas totalement protégée
+protégée
+15
+
+Digitale à grandes fleurs
+
+Digitalis grandiflora
+
+16
+
+Aster des Alpes
+
+Aster alpinus
+
+17
+
+Arnica, Arnica des montagnes
+
+Arnica montana
+
+18
+
+Carline blanche, Carline caulescente
+
+Carlina acaulis ssp. caulescens
+
+19
+
+Anthéric à fleurs de lis, Anthéricum à fleurs de lis
+
+Anthericum liliago
+
+20
+
+Anthéric rameux, Anthéricum rameux
+
+Anthericum ramosum
+
+3
+
+426.111-A1
+o
+
+N
+
+nom français
+
+nom scientifique
+
+21
+
+Muscari, toutes les espèces sauf Muscari à
+
+Muscari, toutes les espèces sauf Muscari comosum
+
+houppe
+22
+
+Muguet, Muguet de mai
+
+Convallaria majalis
+
+23
+
+Scille à deux feuilles
+
+Scilla bifolia
+
+24
+
+Ail victoriale, Herbe à neuf chemises
+
+Allium victorialis
+
+25
+
+Perce-neige, Galanthe des neiges
+
+Galanthus nivalis
+
+26
+
+Nivéole du printemps
+
+Leucojum vernum
+
+27
+
+Linaigrette, toutes les espèces sauf la linaigrette
+
+Eriophorum, toutes les espèces sauf Eriophorum gracile
+
+grêle (protégée par l’OPN)
+
+Roth (protégée par l’OPN)
+
+Massettes, toutes les espèces sauf la petite mas-
+
+Typha, toutes les espèces sauf Typha minima et Typha
+
+sette et la massette de Shuttleworth (protégées
+
+shuttle-worthii (protégées par l’OPN)
+
+28
+
+par l’OPN)
+
+1
 
 426.111-A2
-Nymphalis polychloros
-Boloria aquilonaris
-Coenonympha oedippus
-Coenonympha hero
-Chazara briseis
-Everes argiades
-Maculinea alcon
-Maculinea arion
-Maculinea teleius
-Maculinea nausithous
-Eurodryas aurinia
-Lycaena dispar
 
-2 Mollusques
-Escargot des vignes (escargot de Bourgogne)
+Appendice 2
+à l’article 25
+
+(état au 01.01.2016)
+
+Espèces animales protégées
+2.1 Sont protégées les espèces animales visées à l’article 20, alinéa 2 en relation avec
+l’annexe 3 à l’OPN, ainsi que les espèces animales désignées ci-après:
+1
+
+Gliridés (toutes les espèces,
+y compris le Muscardin)
+
+Gliridae, sp.
+
+2
+
+Soricidés (toutes les espèces)
+
+Soricidae, sp.
+
+3
+
+Hérisson commun
+
+Erinaceus europaeus L.
+
+4
+
+Escargot de Bourgogne
 
 Helix pomatia
+
+5
+
+Libellules (toutes les espèces)
+
+Odonata, alle Arten
+
+6
+
+Machaon
+
+Papilio machaon
+
+7
+
+Flambé
+
+Iphiclides podalirius
+
+8
+
+Aurore
+
+Anthocharis cardamines
+
+9
+
+Carte géographique
+
+Araschnia levana
+
+10
+
+Solitaire
+
+Colias palaeno
+
+11
+
+Grand Mars changeant
+
+Apatura iris
+
+12
+
+Petit Sylvain
+
+Limenitis camilla
+
+13
+
+Tabac d’Espagne
+
+Argynnis paphia
+
+14
+
+C-blanc
+
+Polygonia c-album
+
+15
+
+Morio
+
+Nymphalis antiopa
+
+16
+
+Grande Tortue
+
+Nymphalis polychloros
+
+17
+
+Nacré de la canneberge
+
+Boloria aquilonaris
+
+18
+
+Azuré du trèfle
+
+Cupido argiades
+
+2.2 Sont réservées
+a la protection des mammifères et des oiseaux telle qu’assurée par la législation sur la
+chasse et
+b la protection des poissons, cyclostomes et écrevisses telle qu’assurée par la législation
+sur la pêche.
 
 1
 
