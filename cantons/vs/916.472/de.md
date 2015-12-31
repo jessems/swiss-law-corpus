@@ -3,298 +3,748 @@ jurisdiction: "VS"
 number: "916.472"
 title: "Reglement betreffend die Kosten und Entschädigungen im Bereich Veterinärwesen"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/93661/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/93665/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18617"
 format: "pdf"
 ---
 
 916.472
--1-
 
 Reglement
-betreffend die Kosten und Entschädigungen im
-Bereich Veterinärwesen
-vom 10. Februar 2010
+betreffend die Kosten und Entschädigungen
+im Bereich Veterinärwesen
+vom 10.02.2010 (Stand 01.01.2016)
+
 Der Staatsrat des Kantons Wallis
-eingesehen das Bundesgesetz über Lebensmittel und Gebrauchsgegenstände
-vom 9. Oktober 1992 (LMG);
-eingesehen das kantonale Gesetz betreffend die Anwendung des
-Bundesgesetzes über Lebensmittel und Gebrauchsgegenstände vom 21. Mai
+eingesehen das Bundesgesetz über Lebensmittel und Gebrauchsgegenstände vom 9. Oktober 1992 (LMG);
+eingesehen das kantonale Gesetz betreffend die Anwendung des Bundesgesetzes über Lebensmittel und Gebrauchsgegenstände vom 21. Mai
 1996;
 eingesehen das eidgenössische Tierschutzgesetz vom 16. Dezember 2005
 (TSchG);
-eingesehen das kantonale Gesetz welches das eidgenössische Tierschutzgesetz
-vollzieht vom 14. November 1984;
-eingesehen das eidgenössische Tierseuchengesetz vom 1. Juli 1966 (TSG);
-eingesehen das kantonale Ausführungsgesetz zum eidgenössischen
-Tierseuchengesetz vom 13. November 2008;
-eingesehen die eidgenössische Verordnung vom 24. Januar 2007 über die
-Aus-, Weiter- und Fortbildung der Personen im öffentlichen Veterinärdienst;
-eingesehen die kantonale Verordnung über die Haltung und die Schlachtung
-von Tieren. vom 11. Dezember 1996;
-eingesehen die Artikel 88 ff. des Gesetzes vom 6. Oktober 1976 über das
-Verwaltungsverfahren und die Verwaltungsrechtspflege;
-eingesehen das Gesetz betreffend den Tarif der Kosten und Entschädigungen
-vor Gerichts- oder Verwaltungsbehörden vom 14. Mai 1998;
+eingesehen das kantonale Gesetz welches das eidgenössische Tierschutzgesetz vollzieht vom 14. November 1984;
+eingesehen das eidgenössische Tierseuchengesetz vom 1. Juli 1966
+(TSG);
+eingesehen das kantonale Ausführungsgesetz zum eidgenössischen Tierseuchengesetz vom 13. November 2008;
+eingesehen die eidgenössische Verordnung über die Aus-, Weiter- und
+Fortbildung der Personen im öffentlichen Veterinärdienst vom 24. Januar
+2007;
+eingesehen die kantonale Verordnung über die Haltung und die Schlachtung von Tieren. vom 11. Dezember 1996;
+eingesehen die Artikel 88 und fortfolgenden des Gesetzes über das Verwaltungsverfahren und die Verwaltungsrechtspflege vom 6. Oktober 1976;
+eingesehen das Gesetz betreffend den Tarif der Kosten und Entschädigungen vor Gerichts- oder Verwaltungsbehörden vom 14. Mai 1998;
 auf Antrag des Departements für Finanzen, Institutionen und Gesundheit,
 beschliesst:
-Art. 1
+
+* Änderungstabellen am Schluss des Erlasses
+
 1
-Das vorliegende Reglement setzt die erhobenen Gebühren und Auslagen
-sowie die Entschädigungen fest, die durch die verschiedenen für den Bereich
-des Veterinärwesens zuständigen Organe ausbezahlt werden, namentlich:
-a) der Staatsrat des Kantons Wallis durch die Departemente und die
-Dienststellen;
-b) die Gemeindebehörden;
-c) die amtlichen und nicht amtlichen Tierärzte;
-d) die kantonale, kommunale und interkommunale Polizei;
-e) die durch das Veterinäramt beauftragten Personen.
-2
-Der Tarif der Gebühren und Entschädigungen ist durch Punkte bestimmt,
-ausser für die Tarife, die bereits in anderen Gesetzen in Franken festgelegt
-wurden. Der Richtwert von einem Punkt (Tierarzt Tarif) ist auf einen Franken
-festgelegt, wenn das vorliegende Reglement in Kraft tritt. Dieser Tarif wird
-automatisch am 1. Januar jeden Jahres angepasst, gemäss dem Index der
 
 916.472
--2Konsumentenpreise (IKP).
+Art. 1
+Das vorliegende Reglement setzt die erhobenen Gebühren und Auslagen
+sowie die Entschädigungen fest, die durch die verschiedenen für den Bereich des Veterinärwesens zuständigen Organe ausbezahlt werden, namentlich:
+1
+
+a)
+
+der Staatsrat des Kantons Wallis durch die Departemente und die
+Dienststellen;
+b)
+die Gemeindebehörden;
+c)
+die amtlichen und nicht amtlichen Tierärzte;
+d) * die amtlichen Fachassistenten;
+e) * die kantonale, kommunale und interkommunale Polizei;
+f) * die durch das Veterinäramt beauftragten Personen.
+Der Tarif der Gebühren und Entschädigungen ist durch Punkte bestimmt,
+ausser für die Tarife, die bereits in anderen Gesetzen in Franken festgelegt
+wurden. Der Richtwert von einem Punkt (Tierarzt Tarif) ist auf einen Franken festgelegt, wenn das vorliegende Reglement in Kraft tritt. Dieser Tarif
+wird automatisch am 1. Januar jeden Jahres angepasst, gemäss dem Index der Konsumentenpreise (IKP).
+2
+
 Art. 2
+
 Erhobene Gebühren im Bereich Tierschutz
-Erhobene Gebühren für alle speziellen Leistungen, die Mehrarbeit verursacht
-haben
-a) Erstellung von Bewilligungen /Stunde
-80 Pkt.
-b) Kontrollen /Stunde
-80 Pkt.
-c) Erstellung eines Rapportes /Stunde
-80 Pkt.
-d) Intervention/Stunde
-80 Pkt.
-Art. 3 1
 
-Erhobene Gebühren
-Lebensmittel
+Erhobene Gebühren für alle speziellen Leistungen, die Mehrarbeit verursacht haben:
+1
 
-und
+a) *
+b) *
+c) *
+d) *
 
-Entschädigungen
+Erstellung von Bewilligungen/Stunde
+Kontrollen/Stunde
+Erstellung eines Rapportes/Stunde
+Intervention/Stunde
 
-im
+Art. 3
 
-Bereich
+132 Pkt.
+132 Pkt.
+132 Pkt.
+132 Pkt.
 
-3.1 Erhobene Gebühren für die Schlachttier- und Fleischuntersuchung
-(gemäss Art. 63 und 64 VSFK)
-Tierkontrolle vor und nach der Schlachtung:
-a) Grundgebühr pro Besuch der Schlachtanlage
-Fr. 20.-b) Tier der Rindergattung, älter als 6 Wochen
-Fr. 12.-c) Tier der Rindergattung, jünger als 6 Wochen
-Fr.
-8.-d) Schaf, Ziege
-Fr.
-5.-e) Schwein
-Fr.
-8.-f) Ferkel
-Fr.
-3.-g) Pferd
-Fr. 12.-h) anderes Schlachtvieh
-Fr.
-8.-i) Klauenzuchtwild
-Fr.
-8.-j) Wildschwein
-Fr.
-8.-3.2 Erhobene Gebühren für Leistungen, Kontrollen und
-120 Pkt. / Stunde
-spezielle Bewilligungen im Sinne von Art. 45 Abs. 2
-Bst. b bis e des Lebensmittelgesetzes vom 9. Oktober
-1992
-Art. 3a 1
+Erhobene Gebühren im Bereich Lebensmittel
+
+Erhobene Gebühren für die Schlachttier- und Fleischuntersuchung (gemäss Art. 63 und 64 Verordnung über das Schlachten und die Fleischkontrolle vom 16. Dezember 2016, VSFK). Tierkontrolle vor und nach der
+Schlachtung: *
+1
+
+a)
+
+Grundgebühr pro Besuch der Schlachtanlage
+
+b)
+c)
+
+Tier der Rindergattung, älter als 6 Wochen
+Tier der Rindergattung, jünger als 6 Wochen
+
+2
+
+Fr. 20
+Fr. 12
+Fr. 8
+
+916.472
+d) *
+e) *
+f) *
+g) *
+h) *
+i) *
+j) *
+k) *
+
+Schaf, Ziege
+Schwein
+Ferkel
+Pferd
+anderes Schlachtvieh
+Klauenzuchtwild
+Wildschwein
+Aufgehoben
+
+Fr. 5
+Fr. 8
+Fr. 3
+Fr. 12
+Fr. 8
+Fr. 8
+Fr. 8
+
+Erhobene Gebühren für Leistungen, Kontrollen und spezielle Bewilligungen im Sinne von Artikel 45 Absatz 2 Buchstabe b bis e des Lebensmittelgesetzes vom 9. Oktober 1992: 132 Pkt./Stunde. *
+2
+
+Entschädigungen für amtliche Kontrollen der Tiere im Schlachthof, vor und
+nach der Schlachtung: *
+3
+
+a)
+b)
+
+Amtstierarzt/Stunde
+Fachassistent/Stunde
+
+Art. 3a *
+
+100 Pkt.
+40 Pkt.
 
 Gebühren für die Tätigkeiten des Veterinäramtes in Anwendung
 des Veterinärgesetzes vom 16. Juni 2011
-pro Stunde 120 Pkt.
-Tierärztliche Praxisbewilligung 500 Pkt.
+
+Gebühren für die Tätigkeiten des Veterinäramtes in Anwendung des Veterinärgesetzes:
+1
+
+a)
+b)
+
+pro Stunde
+Tierärztliche Praxisbewilligung
 
 Art. 4
-4.1
-4.2
+1
+
+120 Pkt.
+500 Pkt.
 
 Erhobene Gebühren und Entschädigungen im Bereich Tierseuchen
-Grundgebühr pro Betrieb
-26 Pkt.
-Besondere Verrichtungen
-Die unten aufgeführten Gebühren beinhalten die Identifizierung der
-Tiere, die Verfassung der Berichte inkl. elektronische, die
-Verpackung und den Versand der Berichte und des erhobenen
-Materials.
-Bei grossräumigen Interventionen in einer Region wird ein
+
+Grundgebühr pro Betrieb: 26 Pkt.
+
+Besondere Verrichtungen. Die unten aufgeführten Gebühren beinhalten
+die Identifizierung der Tiere, die Verfassung der Berichte inkl. elektronische,
+die Verpackung und den Versand der Berichte und des erhobenen Materials. Bei grossräumigen Interventionen in einer Region wird ein besonderer
+Tarif erlassen:
+2
+
+a)
+
+Blutentnahme:
+1.
+Rindvieh (ausgenommen der unter 2. aufgeführten Arten) pro Tier
+
+8 Pkt.
+
+3
 
 916.472
--3besonderer Tarif erlassen.
-Blutentnahme
-a) Rindvieh (ausgenommen der unter b aufgeführten Arten)
-8 Pkt.
-pro Tier
-b) Mutterkühe, Maststiere (in Freilaufhaltung), Zuchtstiere
-15 Pkt.
-und Büffel (ab 12 Monate) pro Tier
-c) Schweine pro Tier
-15 Pkt.
-d) Ziegen, Schafe, Wild, Lamas pro Tier
-8 Pkt.
-e) Geflügel pro Tier
-9 Pkt.
-4.2.2 Blutentnahme in den Schlachthöfen (sämtliche
-8 Pkt.
+2.
+
+b)
+c)
+d)
+e)
+f)
+g)
+h)
+i)
+j)
+
+k)
+
+Mutterkühe, Maststiere (in Freilaufhaltung),
+Zuchtstiere und Büffel (ab 12 Monate) pro
+Tier
+3.
+Schweine pro Tier
+4.
+Ziegen, Schafe, Wild, Lamas pro Tier
+5.
+Geflügel pro Tier
+Blutentnahme in den Schlachthöfen (sämtliche
 Tierkategorien) pro Tier
-4.2.3 Milchprobe
-6 Pkt.
-4.2.4 Nachgeburtsentnahme
-18 Pkt.
-4.2.5 Kotentnahme
-8 Pkt.
-4.2.6 Tuberkulinisierung inkl. Nachkontrolle pro Tier
+Milchprobe
+Nachgeburtsentnahme
+Kotentnahme
+Tuberkulinisierung inkl. Nachkontrolle pro Tier
+
 10 Pkt.
-4.2.7 subkutane oder intramuskuläre Injektion
 4 Pkt.
-4.2.8 Entnahme von Organen, Fleischproben in Schlachthöfen
 12 Pkt.
-pro Tier
-4.2.9 Entnahme von Hirnproben mittels Löffel (BSE, TSE)
 12 Pkt.
-pro Tier
-4.2.10 Autopsie inkl. Probeentnahmen
-Kleinvieh
 40 Pkt.
-Grossvieh
 80 Pkt.
-4.2.11 Wartezeit verursacht durch mangelhafte Vorbereitung oder 148 Pkt.
-zuwenig Personal und Infrastruktur pro Stunde
-4.2.1
 
-Art. 5 1
-5.1
-
-5.2
-
-5.3
+148 Pkt.
 
 Entschädigungen Tierärzte und Fachexperten
-Für amtliche Verrichtungen auf Verlangen des Kantonstierarztes
-Besondere Verrichtungen (praktische Verrichtungen)
+
+Für amtliche Verrichtungen auf Verlangen des Kantonstierarztes:
+
+a) * Besondere Verrichtungen (praktische Verrichtungen) pro Stunde:
+b)
+Bildungskurs:
+1.
 pro Stunde
+2.
+pro Halbtag (<4h15)
+3.
+pro ganzer Tag (8h30)
+c) * Verschiedenes:
+1.
+Reisezeit
+4
+
+8 Pkt.
+6 Pkt.
+18 Pkt.
+8 Pkt.
+
+subkutane oder intramuskuläre Injektion
+Entnahme von Organen, Fleischproben in
+Schlachthöfen pro Tier
+Entnahme von Hirnproben mittels Löffel (BSE,
+TSE) pro Tier
+Autopsie inkl. Probeentnahmen:
+1.
+Kleinvieh
+2.
+Grossvieh
+Wartezeit verursacht durch mangelhafte Vorbereitung oder zuwenig Personal und Infrastruktur
+pro Stunde
+
+Art. 5 *
+1
+
+15 Pkt.
+15 Pkt.
+8 Pkt.
+9 Pkt.
+
 148 Pkt.
-pro Halbtag (< 4h15)
-350 Pkt.
-pro ganzer Tag (8h30)
-560 Pkt.
-Bildungskurs
-pro Stunde
 70 Pkt.
-pro Halbtag (< 4h15)
 210 Pkt.
-pro ganzer Tag (8h30)
 390 Pkt.
-Verschiedenes
-a) Bescheinigungen, Bewilligungen, spezielle
-80 Pkt. / Stunde
-Berichte
-b) Reisezeit
-70 Pkt. / Stunde
-c) Portokosten
-gemäss Quittung
+70 Pkt. /Stunde
 
 916.472
--41
+2.
+Art. 5a *
+1
 
-Art. 5a
-Entschädigungen Fachassistenten
-Für amtliche Verrichtungen auf Verlangen des Kantonstierarztes
-5a.1 Besondere Verrichtungen (praktische Verrichtungen)
-pro Stunde 40 Pkt.
-pro Halbtag (<4h15) 160 Pkt.
-pro ganzer Tag (8h30) 280 Pkt.
-5a.2 Bildungskurs
-pro Halbtag (<4h15) 120 Pkt.
-pro ganzer Tag (8h30) 200 Pkt.
-5a.3 Verschiedenes
-a) Bescheinigungen, Bewilligungen, spezielle Berichte / Stunde 30 Pkt.
-b) Reisezeit / Stunde 30 Pkt.
-c) Portokosten gemäss Quittung
-Art. 6 1
-Andere Funktionen
-6.1
-a) Kantonale Bieneninspektoren, Schätzungs-Experten im
-Bereich Seuchen:
-pro Stunde
-pro Halbtag (< 4h15)
+b)
+
+c)
+
+Entschädigungen Fachassistenten und Schätzungs-Experten
+im Bereich Seuchen
+
+Besondere Verrichtungen (praktische Verrichtungen) pro Stunde
+Bildungskurs:
+1.
+pro Halbtag (<4h15)
+2.
 pro ganzer Tag (8h30)
+Verschiedenes:
+1.
+Reisezeit/Stunde
+2.
+Portokosten
+
+Art. 6 *
 
 40 Pkt.
-140 Pkt.
-230 Pkt.
+120 Pkt.
+200 Pkt.
+30 Pkt.
+gemäss Quittung
 
-b) Regionale Inspektoren und Hilfsbieneninspektoren
-pro Stunde
-pro Halbtag (< 4h15)
+Andere Funktionen
+
+Andere Funktionen:
+
+a)
+b)
+c)
+2
+
+gemäss Quittung
+
+Für amtliche Verrichtungen auf Verlangen des Kantonstierarztes:
+
+a)
+
+1
+
+Portokosten
+
+Kantonale Bieneninspektor und Adjunkt: pro
+Stunde
+Regionale Inspektoren und Hilfsbieneninspektoren: pro Stunde
+Mietglieder der Interventionsmannschaft: pro
+Stunde
+
+50 Pkt.
+40 Pkt.
+30 Pkt.
+
+Bildungskurs:
+
+a)
+b)
+
+pro Halbtag (<4h15)
 pro ganzer Tag (8h30)
 
-30 Pkt.
+Art. 7
+
 120 Pkt.
 200 Pkt.
 
-6.2 Bildungskurs
-pro Halbtag (<4h15) 120 Pkt.
-pro ganzer Tag (8h30) 200 Pkt.
-Art. 7
-7.1
-
-7.2
-7.3
-
 Allgemeine Bestimmungen
-Entschädigungen für alle speziellen Leistungen die Mehrarbeit
-verursacht haben
-a) Erstellung von Bewilligungen / Stunde
-80 Pkt.
-b) Kontrollen / Stunde
-80 Pkt.
-c) Erstellung eines Rapportes / Stunde
-80 Pkt.
-d) Intervention / Stunde
-80 Pkt.
-Reisekosten pro km
-0.70 Rp.
-Die Entschädigungen werden pro Stunde berechnet, aber Maximum
-bis zur Entschädigung pro Halbtag, gegebenenfalls pro Tag
+
+Entschädigungen für alle speziellen Leistungen die Mehrarbeit verursacht
+haben:
+1
+
+a) *
+b) *
+c) *
+d) *
+2
+
+Erstellung von Bewilligungen/Stunde
+Kontrollen/Stunde
+Erstellung eines Rapportes/Stunde
+Intervention/Stunde
+
+132 Pkt.
+132 Pkt.
+132 Pkt.
+132 Pkt.
+
+Reisekosten pro Kilometer: 0.70 Rappen.
+5
 
 916.472
--5Art. 8
+3
+
+…*
+
+Art. 8
+
 Schlussbestimmungen
+
+Das vorliegende Reglement hebt das Reglement betreffend die Kosten
+und Entschädigungen im Bereich Veterinärwesen vom 13. April 2005 auf.
 1
-Das vorliegende Reglement hebt das Reglement betreffend die Kosten und
-Entschädigungen im Bereich Veterinärwesen vom 13. April 2005 auf.
-2
+
 Das vorliegende Reglement, im Amtsblatt veröffentlicht, tritt am 1. Januar
 2010 in Kraft.
-So beschlossen im Staatsrat zu Sitten, den 10. Februar 2010.
-Der Präsident des Staatsrates: Claude Roch
-Der Staatskanzler: Henri v. Roten
-Titel und Änderungen
-Reglement betreffend die Kosten und
-Entschädigungen im Bereich
-Veterinärwesen vom 10. Februar 2010
-1
-Änderung vom 2. Oktober 2013
+2
 
-Powered by TCPDF (www.tcpdf.org)
+6
 
-Veröffentlichung
+916.472
 
-Inkrafftreten
-01.01.10
+Änderungstabelle - Nach Beschluss
+Beschluss
+10.02.2010
+02.10.2013
+02.10.2013
+02.10.2013
+02.10.2013
+02.10.2013
+02.10.2013
+02.10.2013
+02.10.2013
+02.10.2013
+02.10.2013
+02.10.2013
+02.10.2013
+02.10.2013
+12.08.2015
+12.08.2015
+12.08.2015
+12.08.2015
+12.08.2015
+12.08.2015
+12.08.2015
+12.08.2015
+12.08.2015
+12.08.2015
+12.08.2015
+12.08.2015
+12.08.2015
+12.08.2015
+12.08.2015
+12.08.2015
+12.08.2015
+12.08.2051
 
-Abl. Nr. 41/2013
+Inkrafttreten
+01.01.2010
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 
-01.01.14
+Element
+Erlass
+Art. 3 Abs. 1
+Art. 3 Abs. 1, d)
+Art. 3 Abs. 1, e)
+Art. 3 Abs. 1, f)
+Art. 3 Abs. 1, g)
+Art. 3 Abs. 1, h)
+Art. 3 Abs. 1, i)
+Art. 3 Abs. 1, j)
+Art. 3 Abs. 1, k)
+Art. 3a
+Art. 5
+Art. 5a
+Art. 6
+Art. 1 Abs. 1, d)
+Art. 1 Abs. 1, f)
+Art. 2 Abs. 1, a)
+Art. 2 Abs. 1, b)
+Art. 2 Abs. 1, c)
+Art. 2 Abs. 1, d)
+Art. 3 Abs. 2
+Art. 3 Abs. 3
+Art. 5 Abs. 1, a)
+Art. 5 Abs. 1, c)
+Art. 5a
+Art. 6
+Art. 7 Abs. 1, a)
+Art. 7 Abs. 1, b)
+Art. 7 Abs. 1, c)
+Art. 7 Abs. 1, d)
+Art. 7 Abs. 3
+Art. 1 Abs. 1, e)
+
+Änderung
+Erstfassung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+eingefügt
+totalrevidiert
+eingefügt
+totalrevidiert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+totalrevidiert
+totalrevidiert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+
+Quelle Publikation
+BO/Abl. 12/2010
+BO/Abl. 41/2013
+BO/Abl. 41/2013
+BO/Abl. 41/2013
+BO/Abl. 41/2013
+BO/Abl. 41/2013
+BO/Abl. 41/2013
+BO/Abl. 41/2013
+BO/Abl. 41/2013
+BO/Abl. 41/2013
+BO/Abl. 41/2013
+BO/Abl. 41/2013
+BO/Abl. 41/2013
+BO/Abl. 41/2013
+BO/Abl. 34/2015
+BO/Abl. 34/2015
+BO/Abl. 34/2015
+BO/Abl. 34/2015
+BO/Abl. 34/2015
+BO/Abl. 34/2015
+BO/Abl. 34/2015
+BO/Abl. 34/2015
+BO/Abl. 34/2015
+BO/Abl. 34/2015
+BO/Abl. 34/2015
+BO/Abl. 34/2015
+BO/Abl. 34/2015
+BO/Abl. 34/2015
+BO/Abl. 34/2015
+BO/Abl. 34/2015
+BO/Abl. 34/2015
+BO/Abl. 34/2015
+
+7
+
+916.472
+
+Änderungstabelle - Nach Artikel
+Element
+Erlass
+Art. 1 Abs. 1, d)
+Art. 1 Abs. 1, e)
+Art. 1 Abs. 1, f)
+Art. 2 Abs. 1, a)
+Art. 2 Abs. 1, b)
+Art. 2 Abs. 1, c)
+Art. 2 Abs. 1, d)
+Art. 3 Abs. 1
+Art. 3 Abs. 1, d)
+Art. 3 Abs. 1, e)
+Art. 3 Abs. 1, f)
+Art. 3 Abs. 1, g)
+Art. 3 Abs. 1, h)
+Art. 3 Abs. 1, i)
+Art. 3 Abs. 1, j)
+Art. 3 Abs. 1, k)
+Art. 3 Abs. 2
+Art. 3 Abs. 3
+Art. 3a
+Art. 5
+Art. 5 Abs. 1, a)
+Art. 5 Abs. 1, c)
+Art. 5a
+Art. 5a
+Art. 6
+Art. 6
+Art. 7 Abs. 1, a)
+Art. 7 Abs. 1, b)
+Art. 7 Abs. 1, c)
+Art. 7 Abs. 1, d)
+Art. 7 Abs. 3
+
+8
+
+Beschluss
+10.02.2010
+12.08.2015
+12.08.2051
+12.08.2015
+12.08.2015
+12.08.2015
+12.08.2015
+12.08.2015
+02.10.2013
+02.10.2013
+02.10.2013
+02.10.2013
+02.10.2013
+02.10.2013
+02.10.2013
+02.10.2013
+02.10.2013
+12.08.2015
+12.08.2015
+02.10.2013
+02.10.2013
+12.08.2015
+12.08.2015
+02.10.2013
+12.08.2015
+02.10.2013
+12.08.2015
+12.08.2015
+12.08.2015
+12.08.2015
+12.08.2015
+12.08.2015
+
+Inkrafttreten
+01.01.2010
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2016
+01.01.2016
+01.01.2014
+01.01.2014
+01.01.2016
+01.01.2016
+01.01.2014
+01.01.2016
+01.01.2014
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+
+Änderung
+Erstfassung
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+eingefügt
+eingefügt
+totalrevidiert
+geändert
+geändert
+eingefügt
+totalrevidiert
+totalrevidiert
+totalrevidiert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+
+Quelle Publikation
+BO/Abl. 12/2010
+BO/Abl. 34/2015
+BO/Abl. 34/2015
+BO/Abl. 34/2015
+BO/Abl. 34/2015
+BO/Abl. 34/2015
+BO/Abl. 34/2015
+BO/Abl. 34/2015
+BO/Abl. 41/2013
+BO/Abl. 41/2013
+BO/Abl. 41/2013
+BO/Abl. 41/2013
+BO/Abl. 41/2013
+BO/Abl. 41/2013
+BO/Abl. 41/2013
+BO/Abl. 41/2013
+BO/Abl. 41/2013
+BO/Abl. 34/2015
+BO/Abl. 34/2015
+BO/Abl. 41/2013
+BO/Abl. 41/2013
+BO/Abl. 34/2015
+BO/Abl. 34/2015
+BO/Abl. 41/2013
+BO/Abl. 34/2015
+BO/Abl. 41/2013
+BO/Abl. 34/2015
+BO/Abl. 34/2015
+BO/Abl. 34/2015
+BO/Abl. 34/2015
+BO/Abl. 34/2015
+BO/Abl. 34/2015
