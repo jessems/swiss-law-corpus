@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "180.111"
 title: "Verordnung über die Arbeitsverhältnisse des Staatspersonals"
 lang: "de"
-version: "2015-04-01"
-source: "https://www.lexfind.ch/tolv/73311/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/73313/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14497"
 format: "pdf"
 ---
@@ -125,8 +125,8 @@ die Gestaltung der eigenen Tätigkeit und des Arbeitsplatzes ein.
 Personalsen im Arbeitsverhältnis zum Kanton stehen und dürfen nicht dem kommission
 Regierungsrat oder einem seiner Mitglieder direkt unterstellt sein.
 Fünf weitere Mitglieder, von denen mindestens eines im Arbeitsverhältnis zum Kanton stehen muss, werden vom VöPS verbindlich
-vorgeschlagen. Ein Personalverband inkl. VöPS kann nur eine
-Vertreterin oder einen Vertreter abordnen. Die Kommission konstituiert sich selbst.
+vorgeschlagen. Ein Personalverband inkl. VöPS kann nur eine Vertreterin oder einen Vertreter abordnen. Die Kommission konstituiert
+sich selbst.
 2
 Die Personalkommission ist Verhandlungspartnerin des Regierungsrates in allgemeinen Personalangelegenheiten. Sie hält regelmässige Sitzungen ab, die bei kantonalen Mitarbeiterinnen und
 Mitarbeitern als Arbeitszeit gelten. Die Vorsteherin oder der Vorsteher des Finanzdepartementes und das Personalamt nehmen in
@@ -186,11 +186,9 @@ Anstellungsbefugnis
 
 1 Der Regierungsrat ist zuständig für die Anstellung der Mitarbeiterinnen und Mitarbeiter der Verwaltung in den Lohnbändern 10 bis
 17 sowie von Personen, die keinem Lohnband zugeordnet sind,
-2)
-aber eine vergleichbare Tätigkeit ausüben.
+aber eine vergleichbare Tätigkeit ausüben. 2)
 2 Das zuständige Departement bzw. die Staatskanzlei stellt im Einvernehmen mit dem Personalamt an
-2)
-a) Mitarbeiterinnen und Mitarbeiter in den Lohnbändern 1 bis 9;
+a) Mitarbeiterinnen und Mitarbeiter in den Lohnbändern 1 bis 9; 2)
 b) Aushilfskräfte und nebenberufliches Personal ohne öffentliche
 Funktionen.
 3 Vorbehalten bleiben besondere Regelungen, insbesondere für
@@ -255,14 +253,11 @@ verzichtet werden, eine kürzere oder eine längere Probezeit bis zu
 sechs Monaten vereinbart werden.
 3 Bei der Übernahme einer anderen Funktion beim Kanton gilt
 grundsätzlich keine Probezeit. Aus besonderen Gründen kann eine
-2)
-Probezeit vereinbart werden.
+Probezeit vereinbart werden. 2)
 4 Die vereinbarte Probezeit kann im Einvernehmen nachträglich bis
-2)
-auf gesamthaft sechs Monate verlängert werden.
+auf gesamthaft sechs Monate verlängert werden. 2)
 5 Bei einer effektiven Verkürzung der Probezeit infolge Krankheit,
-Unfall oder Erfüllung einer nicht freiwillig übernommenen gesetzli2)
-chen Pflicht, wird die Probezeit entsprechend verlängert.
+Unfall oder Erfüllung einer nicht freiwillig übernommenen gesetzlichen Pflicht, wird die Probezeit entsprechend verlängert. 2)
 6 Vorbehalten bleiben besondere Regelungen. 2)
 
 § 14
@@ -276,10 +271,8 @@ Frist von sieben Tagen gekündigt werden, soweit im Arbeitsvertrag
 keine längere Frist bis höchstens 30 Tage vereinbart worden ist.
 Wird die Probezeit verlängert, beträgt die Kündigungsfrist während
 der Verlängerung 30 Tage. Die Kündigungsfrist beträgt auch 30
-Tage, wenn bei der Übernahme einer anderen Funktion eine Pro2)
-bezeit vereinbart wird.
-2 Nach Ablauf der Probezeit kann das Arbeitsverhältnis unter Ein2)
-haltung der folgenden Fristen gekündigt werden
+Tage, wenn bei der Übernahme einer anderen Funktion eine Probezeit vereinbart wird. 2)
+2 Nach Ablauf der Probezeit kann das Arbeitsverhältnis unter Einhaltung der folgenden Fristen gekündigt werden 2)
 a) bei Mitarbeiterinnen und Mitarbeitern in den Lohnbändern 1 bis
 11 und Personen, die keinem Lohnband zugeordnet sind, im
 ersten Dienstjahr zwei Monate, ab dem zweiten Jahr drei Monate; im Arbeitsvertrag kann eine längere Frist bis höchstens
@@ -371,8 +364,7 @@ AHV-Rentenalters in den Ruhestand treten.
 vorzeitig in den Ruhestand versetzen, sofern sie Anspruch auf eine
 Übergangsrente nach Abs. 1 haben.
 3
-Eine allfällige Abfindung gemäss § 18 wird um die Übergangsren13)
-te gekürzt.
+Eine allfällige Abfindung gemäss § 18 wird um die Übergangsrente gekürzt. 13)
 1
 
 § 18
@@ -403,11 +395,8 @@ a) eine angebotene zumutbare Anstellung nicht annimmt;
 b) bei der Stellensuche die zumutbaren Anstrengungen nicht unternimmt;
 c) das Rücktrittsalter gemäss den Bestimmungen über die Pensionskasse erreicht hat.
 4 Der Barwert der Abfindung wird auf Wunsch der Mitarbeiterin oder
-des Mitarbeiters vom Arbeitgeber gemäss Art. 24 des Vorsorgereglementes der Kantonalen Pensionskasse als Einlage auf das
-persönliche Altersguthaben bei der Kantonalen Pensionskasse
-einbezahlt. Die Höhe dieses Barwertes wird mit dem Zinssatz der
-Altersguthaben der Aktiv-Versicherten der Kantonalen Pensions14)
-kasse berechnet.
+des Mitarbeiters vom Arbeitgeber gemäss Art. 24 des Vorsorgereglementes der Kantonalen Pensionskasse als Einlage auf das persönliche Altersguthaben bei der Kantonalen Pensionskasse einbezahlt. Die Höhe dieses Barwertes wird mit dem Zinssatz der Altersguthaben der Aktiv-Versicherten der Kantonalen Pensionskasse
+berechnet. 14)
 5 Kommt es wegen Stellenabbau zur Kündigung einer grösseren
 Zahl von Arbeitsverhältnissen, können in einem Sozialplan zusätzliche oder andere Leistungen vorgesehen werden.
 § 19
@@ -415,11 +404,9 @@ Zahl von Arbeitsverhältnissen, können in einem Sozialplan zusätzliche oder an
 Der Arbeitgeber entrichtet ohne Anrechnung von Versicherungs- Lohnzahlung im
 leistungen den vollen Lohn für den laufenden Monat und die vier Todesfall
 dem Todesmonat folgenden Monate, wenn die Mitarbeiterin oder
-2)
-der Mitarbeiter folgende Personen hinterlässt
+der Mitarbeiter folgende Personen hinterlässt 2)
 a) die Ehegattin, eingetragene Partnerin oder ständige Lebenspartnerin bzw. den Ehegatten, eingetragenen Partner oder
-6)
-ständigen Lebenspartner;
+ständigen Lebenspartner; 6)
 b) Kinder, für die ein Anspruch auf Kinder- oder Ausbildungszulage besteht;
 c)
 andere Personen, gegenüber denen die Mitarbeiterin oder der
@@ -428,8 +415,7 @@ erfüllt hat.
 2 Unter mehreren anspruchsberechtigten Personen wird die Lohnzahlung in der Regel zu gleichen Teilen aufgeteilt.
 3
 Bei Mitarbeiterinnen und Mitarbeitern im Stundenlohn ist für die
-Berechnung der in den letzten zwölf Monaten bezogene Lohn
-massgebend.
+Berechnung der in den letzten zwölf Monaten bezogene Lohn massgebend.
 
 Schaffhauser Rechtsbuch 1997
 
@@ -468,10 +454,8 @@ höchstens aber der Departementsvorsteherin oder dem Departementsvorsteher vorge
 Für die Gerichte sowie die Anstalten gelten diese Bestimmungen
 sinngemäss.
 
-§ 22
+§ 22 11)
 Vorschlagswesen
-
-11)
 
 1
 Die Mitarbeiterinnen und Mitarbeiter können konkrete Vorschläge
@@ -590,8 +574,7 @@ Schaffhauser Rechtsbuch 1997
 Personalverordnung
 
 lungsbehörde ist, wird die Bewilligung durch die Departementsvorsteherin oder den Departementsvorsteher im Einvernehmen mit
-2)
-dem zuständigen Personaldienst erteilt.
+dem zuständigen Personaldienst erteilt. 2)
 § 30
 Für die vermögensrechtliche Verantwortung der Mitarbeiterinnen Vermögensrechtliche
 und Mitarbeiter gelten die Vorschriften des Haftungsgesetzes.
@@ -600,14 +583,12 @@ Verantwortung
 Kantons Versicherungen abschliessen.
 1
 
-4. Abschnitt
-§ 31
+4. Abschnitt:
 
 Arbeitszeit, Überzeit, Feiertage,
 Ferien und Urlaub
 
-8)
-
+§ 31 8)
 Die wöchentliche Sollarbeitszeit der vollamtlichen Mitarbeiterinnen Arbeitszeit 8)
 und Mitarbeiter beträgt 42 Stunden. Soweit es der Dienstbetrieb zulässt, kann täglich eine bezahlte Pause von maximal 15 Minuten im
 Arbeitsumfeld erfolgen. Pausen sind im Übrigen unbezahlt.
@@ -617,9 +598,8 @@ ein bestimmtes Modell besteht nicht.
 In Schichtbetrieben oder in Bereichen bzw. für Funktionen, bei
 denen der Diensteinsatz aus betriebsorganisatorischen Gründen
 festgelegt werden muss, wird nach festen Arbeitszeiten gearbeitet.
-Die Arbeitszeit wird mittels Dienstreglementen, Schicht- oder
-Einsatzplänen bestimmt. Die Mitarbeiterinnen und Mitarbeiter sind
-an die festgelegten Arbeitszeiten gebunden.
+Die Arbeitszeit wird mittels Dienstreglementen, Schicht- oder Einsatzplänen bestimmt. Die Mitarbeiterinnen und Mitarbeiter sind an
+die festgelegten Arbeitszeiten gebunden.
 4 Der Regierungsrat legt jährlich auf Antrag des Finanzdepartementes zusätzliche Freitage fest, welche durch tägliche Mehrarbeit
 kompensiert werden.
 5 Vorbehalten bleiben besondere Arbeitszeitmodelle oder Weisungen über die Arbeitszeit mit Zustimmung des zuständigen Departementes bzw. des Obergerichtes oder der Staatskanzlei für bestimmte Bereiche oder Personenkategorien, insbesondere für 24Stunden-Betriebe und Lehrpersonen. Die selbständigen öffentlichrechtlichen Anstalten können eigene Modelle vorsehen. Diese sollen sich soweit als möglich an den allgemeinen Regelungen orientieren.
@@ -635,20 +615,17 @@ Schaffhauser Rechtsbuch 1997
 
 Personalverordnung
 
-§ 31a
 Teilzeitarbeit
 
-9)
-
-1
 Die Anstellungsbehörde kann bewilligte Stellen in Teilzeitstellen
 aufteilen, wenn es die dienstlichen Verhältnisse zulassen.
 2 Ein Anspruch auf Änderung des Beschäftigungsgrades besteht
 nicht.
 
-9)
+§ 31a 9)
+1
 
-§ 31b
+§ 31b 9)
 Jobsharing
 
 1 Eine Stelle kann auf zwei oder mehr Personen aufgeteilt werden,
@@ -659,7 +636,7 @@ welche für die Aufgabenerfüllung gemeinsam verantwortlich sind.
 getrennter Verantwortung, Stellvertretung sowie Voraussetzungen
 zur Beendigung des Jobsharing.
 
-§ 31c
+§ 31c 9)
 Telearbeit
 
 1 Telearbeit liegt vor, wenn Mitarbeiterinnen und Mitarbeiter ihre
@@ -669,14 +646,10 @@ erbringen.
 3 Die Mitarbeiterinnen und Mitarbeiter sind für eine optimale Leistungserbringung verantwortlich. Sie tragen gemeinsam mit den
 Vorgesetzten die Verantwortung für eine optimale Planung und Organisation der Telearbeit und regeln deren wesentliche Bedingungen schriftlich.
 
-§ 32
+§ 32 8)
 Ansprechzeiten 8)
 
 14
-
-9)
-
-8)
 
 1 Die Dienststellen legen Ansprechzeiten fest, während der sie erreichbar sein sollen. Während dieser Zeiten ist die Auskunfts- und
 Funktionsbereitschaft für die Öffentlichkeit und den internen Betrieb
@@ -702,32 +675,29 @@ Genehmigung des Regierungsrates bzw. des Obergerichtes.
 1 Als Feiertage gelten Neujahr, Berchtoldstag, Karfreitag, Oster- Feiertage
 montag, 1. Mai, Auffahrt, Pfingstmontag, 1. August, Weihnachtstag
 und Stephanstag.
-2 Vor diesen Feiertagen wird für Mitarbeiterinnen und Mitarbeiter,
-welche am betreffenden Nachmittag arbeiten, der Arbeitsschluss
-ohne Lohneinbusse um eine Stunde, d. h. frühestens auf 15.00
-Uhr, vorverlegt. Für Teilzeitbeschäftigte wird die Stunde anteilmässig gewährt. Die bei den Krankenanstalten und bei der Polizei im
-unregelmässigen Dienst beschäftigten Personen, die am Nachmittag vor einem Feiertag arbeiten müssen, haben Anspruch auf eine
-entsprechende Zeitgutschrift.
-3
-Feiertage, die in die Ferien fallen, können nachbezogen werden.
+2 Für die Tage vor hohen Feiertagen gemäss Art. 2 des Ruhetagsgesetzes (Karfreitag und Weihnachtstag) erhalten Vollzeitbeschäftigte eine Zeitgutschrift von zwei Stunden. Davon ausgenommen
+sind Samstage und Sonntage. Teilzeitbeschäftigten wird die Zeit
+anteilmässig gewährt. 15)
+3 Feiertage, die in die Ferien fallen, können nachbezogen werden.
 Dagegen können sie bei Krankheit, Unfall oder Urlaub nicht geltend
 gemacht werden.
-4
-Vorbehalten bleiben besondere Regelungen.
+4 Vorbehalten bleiben besondere Regelungen.
 
-§ 34
-
-8)
-
-1
-Überstunden können nur kompensiert werden, wenn sie von der Überstundenzuständigen Vorgesetzten oder dem zuständigen Vorgesetzten im arbeit
+§ 34 8)
+1 Überstunden können nur kompensiert werden, wenn sie von der
+Überstundenzuständigen Vorgesetzten oder dem zuständigen Vorgesetzten im arbeit
 Voraus angeordnet oder nachträglich genehmigt worden sind. Die
 Kompensation erfolgt grundsätzlich mit Freizeit von gleicher Dauer.
-2 Sofern angeordnete oder genehmigte Überstundenarbeit innerhalb eines Jahres nicht mit Freizeit kompensiert werden kann, wird
+2
+Sofern angeordnete oder genehmigte Überstundenarbeit innerhalb eines Jahres nicht mit Freizeit kompensiert werden kann, wird
 sie mit einem Stundenansatz von 1/150 des Bruttomonatslohnes
 (ohne Sozialzulagen und ohne Spesenvergütungen) entschädigt.
 Der Regierungsrat kann bei ausserordentlich lange andauernder
 Überstundenarbeit ausnahmsweise eine Pauschalvergütung beschliessen.
+3
+Es werden höchstens 180 Überstunden im Kalenderjahr vergütet.
+4 Mitarbeiterinnen und Mitarbeiter ab Lohnband 12 oder mit einem
+Jahresgrundlohn über Fr. 130'000.-- haben grundsätzlich keinen
 
 Schaffhauser Rechtsbuch 1997
 
@@ -739,34 +709,27 @@ Schaffhauser Rechtsbuch 1997
 
 Personalverordnung
 
-Es werden höchstens 180 Überstunden im Kalenderjahr vergütet.
-Mitarbeiterinnen und Mitarbeiter ab Lohnband 12 oder mit einem
-Jahresgrundlohn über Fr. 130'000.-- haben grundsätzlich keinen
 Anspruch auf Kompensation oder Entschädigung von Überstunden.
 Im Einverständnis mit der vorgesetzten Stelle kann eine Kompensation durch Ersatzfreizeit im möglichen Rahmen erfolgen. Sofern
 in besonderen Fällen regelmässig oder während längerer Zeit
 Überstundenarbeit geleistet werden muss, ohne dass die Möglichkeit der Kompensierung durch Ersatzfreizeit besteht, kann der Regierungsrat eine angemessene Vergütung zusprechen.
 5 Die von teilzeitbeschäftigten Mitarbeiterinnen und Mitarbeitern geleistete Mehrarbeit bis zu einem vollen Arbeitspensum gibt keinen
 Anspruch auf Überstundenentschädigung.
-3
-4
-
 § 35
 Ferienanspruch
 
 1 Der jährliche Ferienanspruch der vollamtlichen Mitarbeiterinnen
 und Mitarbeiter beträgt
-a) 24 Tage bis zum Kalenderjahr, in dem das 49. Altersjahr voll7)
-endet wird;
-b) 28 Tage vom Kalenderjahr an, in dem das 50. Altersjahr vollen7)
-det wird;
+a) 24 Tage bis zum Kalenderjahr, in dem das 49. Altersjahr vollendet wird; 7)
+b) 28 Tage vom Kalenderjahr an, in dem das 50. Altersjahr vollendet wird; 7)
 c) 32 Tage vom Kalenderjahr an, in dem das 60. Altersjahr vollendet wird.
 2 Die Ferien sollen der Erholung dienen und sind in der Regel zusammenhängend und im Verlauf des betreffenden Dienstjahres zu
 beziehen. Im Kalenderjahr nicht bezogene Ferien müssen spätestens im ersten Viertel des folgenden Jahres nachgeholt werden.
 Die Vorgesetzten legen den Zeitpunkt der Ferien im Einvernehmen
 mit den Mitarbeiterinnen und Mitarbeitern fest, wobei auf die Interessen des Arbeitgebers Rücksicht zu nehmen ist.
 3 Während der Dauer eines unbezahlten Urlaubes entsteht kein Ferienanspruch.
-4 Vorbehalten bleiben besondere Regelungen, insbesondere für
+4
+Vorbehalten bleiben besondere Regelungen, insbesondere für
 Lehrpersonen und die Krankenanstalten.
 
 § 36
@@ -780,6 +743,10 @@ Ferien anteilmässig berechnet.
 2
 Ordnungsgemäss durch ärztliches Zeugnis gemeldete Krankheit
 oder Unfall unterbricht die Ferien, wenn der Erholungszweck vereitelt wird.
+3
+Übersteigt die Abwesenheit infolge von Militärdienst oder anderen
+Dienstleistungen, bezahltem Urlaub, Krankheit, Unfall oder
+Schwangerschaft im Kalenderjahr drei Monate oder dauert sie zusammenhängend mehr als drei Monate, so reduziert sich der Feri-
 
 Schaffhauser Rechtsbuch 1997
 
@@ -787,11 +754,8 @@ Personalverordnung
 
 180.111
 
-3 Übersteigt die Abwesenheit infolge von Militärdienst oder anderen
-Dienstleistungen, bezahltem Urlaub, Krankheit, Unfall oder
-Schwangerschaft im Kalenderjahr drei Monate oder dauert sie zusammenhängend mehr als drei Monate, so reduziert sich der Ferienanspruch für jeden weiteren ganzen Monat Abwesenheit um je
+enanspruch für jeden weiteren ganzen Monat Abwesenheit um je
 einen Zwölftel.
-
 § 37
 1 Eine finanzielle Abgeltung der Ferien ist nur möglich, wenn die Finanzielle
 für
@@ -805,8 +769,7 @@ bezogener
 2)
 2 Der Ferienanspruch ist mit der Lohnzahlung bei Krankheit oder Ferien
 Unfall vollumfänglich abgegolten, wenn im Anschluss an die Lohnzahlung das Arbeitsverhältnis aus diesen Gründen aufgelöst wird.
-3 Zuviel bezogene Ferien werden auf das Ende des Arbeitsverhält3)
-nisses mit dem Lohn verrechnet.
+3 Zuviel bezogene Ferien werden auf das Ende des Arbeitsverhältnisses mit dem Lohn verrechnet. 3)
 
 § 38
 Sofern der Dienstbetrieb es zulässt, kann die 13. Monatsrate des Umwandlung
@@ -828,6 +791,9 @@ c) der Regierungsrat, wenn der bezahlte Urlaub länger als 19 Tage dauert;
 d) die Krankenanstalten.
 2 Zuständig für die Bewilligung von unbezahltem Urlaub sind
 a) die Dienststellenleiterin oder der Dienststellenleiter und die Gerichtspräsidentin oder der Gerichtspräsident bis vier Monate;
+b) die Anstellungsbehörde, wenn der unbezahlte Urlaub länger als
+vier Monate dauert;
+c) die Krankenanstalten.
 
 Schaffhauser Rechtsbuch 1997
 
@@ -839,33 +805,28 @@ Schaffhauser Rechtsbuch 1997
 
 Personalverordnung
 
-b) die Anstellungsbehörde, wenn der unbezahlte Urlaub länger als
-vier Monate dauert;
-c) die Krankenanstalten.
 3 Durch den Urlaub erfährt das Arbeitsverhältnis keinen Unterbruch.
 Den Personaldiensten ist die Dauer des Urlaubs mitzuteilen. Während eines unbezahlten Urlaubes ruhen die gegenseitigen Pflichten
 aus dem Arbeitsverhältnis.
-4 Der Urlaub ist in der Regel unbezahlt. Die Zubilligung der teilweisen oder vollen Lohnzahlung richtet sich nach den §§ 48 ff.
+4
+Der Urlaub ist in der Regel unbezahlt. Die Zubilligung der teilweisen oder vollen Lohnzahlung richtet sich nach den §§ 48 ff.
 5 Während eines unbezahlten Urlaubes läuft die Versicherung bei
 der Kantonalen Pensionskasse nach Wahl der Mitarbeiterin oder
 des Mitarbeiters unverändert oder nur als Risikoversicherung weiter. Die unbezahlt beurlaubte Person bezahlt für die Zeit des Urlaubes sowohl die persönliche Prämie wie auch die Arbeitgeberprämie
 und allfällige Einkaufsleistungen an die Pensionskasse. Ebenso ist
 sie für den rechtzeitigen Abschluss der Abredeversicherung gemäss Bundesgesetz über die Unfallversicherung zuständig und hat
 für die Prämien aufzukommen.
-6
-Hat das Arbeitsverhältnis vor Beginn des Urlaubes mindestens
+6 Hat das Arbeitsverhältnis vor Beginn des Urlaubes mindestens
 fünf Jahre gedauert, so übernimmt der Arbeitgeber die Arbeitgeberprämien an die Pensionskasse für längstens sechs Monate. Bei
 Nichtwiederaufnahme der Arbeit müssen die Beiträge durch die
 Mitarbeiterin oder den Mitarbeiter zurückerstattet werden. Der Regierungsrat kann in besonderen Fällen vorsehen, während eines
 unbezahlten Urlaubes bis sechs Monate oder darüber die Arbeitgeber- wie auch die Arbeitnehmerprämien an die Pensionskasse
-14)
-zu übernehmen.
-§ 39a
+zu übernehmen. 14)
+
+§ 39a 10)
 Auszeit
 
 18
-
-10)
 
 1 Die Mitarbeiterinnen und Mitarbeiter können ab dem 10. Dienstjahr in einer Periode von jeweils fünf Jahren einmal einen Urlaub
 von zwei Wochen am Stück als Auszeit beziehen. Ein längerer Urlaub oder weitere Auszeiten können gewährt werden, wenn es die
@@ -876,8 +837,7 @@ Jahr vor Beginn.
 nicht statt.
 3 Die Auszeit ist grundsätzlich unbezahlt. Für einen ganz oder teilweise bezahlten Urlaub können Stunden aus einem positiven Zeitsaldo, Überstunden sowie der 13. Monatslohn oder eine allfällige
 Jubiläumsgabe verwendet werden.
-4
-Die Zuständigkeit richtet sich nach § 39.
+4 Die Zuständigkeit richtet sich nach § 39.
 
 Schaffhauser Rechtsbuch 1997
 
@@ -896,14 +856,12 @@ und von eigenen Kindern
 b) Tod eines Elternteils
 2 Tage
 c) Tod von Grosseltern, Geschwistern und Schwiegereltern 1 Tag
-6)
-d) eigener Heirat oder Eintragung der Partnerschaft
+d) 6) eigener Heirat oder Eintragung der Partnerschaft
 2 Tage
 Heirat oder Eintragung der Partnerschaft der eigenen Kinder,
 von Geschwistern oder eines Elternteils
 1 Tag
-7)
-e) Geburt eines eigenen Kindes (für den Vater)
+e) 7) Geburt eines eigenen Kindes (für den Vater)
 5 Tage
 f) Umzug mit eigenem Haushalt (möblierte Zimmer
 gelten nicht als Haushalt) sowie Mithilfe beim Umzug
@@ -946,7 +904,7 @@ Schaffhauser Rechtsbuch 1997
 
 Personalverordnung
 
-5. Abschnitt
+5. Abschnitt:
 
 Arbeitsverhinderung, Krankheit
 und Unfall, Schwangerschaft
@@ -1047,12 +1005,6 @@ Lohnzahlung
 bei Schwangerschaft und
 Mutterschaft
 
-Lohnzahlung
-während Militärund anderen
-Dienstpflichten
-
-22
-
 Personalverordnung
 
 § 44
@@ -1062,12 +1014,10 @@ Arbeitsverhältnis bis zur Niederkunft über neun Monate gedauert
 hat. Hat das Arbeitsverhältnis weniger als neun Monate gedauert,
 besteht Anspruch auf zwei Monate Lohnzahlung und Leistungen im
 Ausmass der Mutterschaftsentschädigung gemäss EO. Die Berechnung der Leistungen richtet sich nach § 43 bzw. der EO. Der
-Arbeitgeber bevorschusst die Taggeldleistungen der EO. Diese fal2)
-len dem Arbeitgeber zu.
+Arbeitgeber bevorschusst die Taggeldleistungen der EO. Diese fallen dem Arbeitgeber zu. 2)
 2 Der bezahlte Schwangerschafts- bzw. Mutterschaftsurlaub beginnt in der Regel zwei Wochen vor dem errechneten Tag der Niederkunft. Die Vorgesetzte oder der Vorgesetzte kann der Mitarbeiterin ausnahmsweise gestatten, bis längstens zur Niederkunft zu
 arbeiten. Die Krankenanstalten und das Erziehungsdepartement für
-Lehrpersonen legen den Beginn des bezahlten Schwangerschafts2)
-bzw. Mutterschaftsurlaubes in eigener Kompetenz fest.
+Lehrpersonen legen den Beginn des bezahlten Schwangerschaftsbzw. Mutterschaftsurlaubes in eigener Kompetenz fest. 2)
 3 Freie Tage, die in die Zeit des Schwangerschafts- bzw. Mutterschaftsurlaubes fallen, können nicht nachbezogen werden.
 4 Das Arbeitsverhältnis kann von der Mitarbeiterin unter Einhaltung
 der ordentlichen Kündigungsfrist auf das Ende des bezahlten Urlaubes aufgelöst werden.
@@ -1079,25 +1029,32 @@ Ausgenommen bleiben kurze, freiwillige bezahlte Einsätze im Interesse des Arbei
 1
 
 § 45
+Lohnzahlung
+während Militärund anderen
+Dienstpflichten
+
+22
+
 1 Während des obligatorischen Militärdienstes wird der volle Lohn
 ausgerichtet. Vorbehalten bleibt § 46.
-2
-Als obligatorischer Militärdienst gilt jede Dienstleistung, zu welcher der Mitarbeiter auf Grund des Bundesrechtes verpflichtet werden kann, einschliesslich Kaderschulen und Beförderungsdienste.
+2 Als obligatorischer Militärdienst gilt jede Dienstleistung, zu welcher der Mitarbeiter auf Grund des Bundesrechtes verpflichtet werden kann, einschliesslich Kaderschulen und Beförderungsdienste.
 Dem Militärdienst gleichstellt sind der Zivildienst, der Zivilschutzdienst und der Feuerwehrdienst.
 3 Mitarbeiterinnen, die in der Armee, im Rotkreuzdienst oder im Zivilschutz Dienst leisten, haben ebenfalls Anspruch auf den vollen
 Lohn.
-4 Bei gleichwertigen Einsätzen im Dienst der Allgemeinheit, insbesondere bei Rettungs- oder Hilfsdiensten (Bevölkerungsschutz),
+4
+Bei gleichwertigen Einsätzen im Dienst der Allgemeinheit, insbesondere bei Rettungs- oder Hilfsdiensten (Bevölkerungsschutz),
 auch im Ausland, können die vorstehenden Bestimmungen sinngemäss angewendet werden.
-5 Die Erwerbsausfallentschädigung fällt bis zur Höhe der Lohnzahlung an den Arbeitgeber.
+
 Schaffhauser Rechtsbuch 1997
 
 Personalverordnung
 
 180.111
 
+5 Die Erwerbsausfallentschädigung fällt bis zur Höhe der Lohnzahlung an den Arbeitgeber.
+
 § 46
-1
-Die während der Rekrutenschule, dem Zivildienst und während Voraussetzung
+1 Die während der Rekrutenschule, dem Zivildienst und während Voraussetzung
 der Beförderungsdienste vorgesehenen Lohnanteile werden nur für Lohnzahlung
 gewährt, wenn sich die Mitarbeiterin oder der Mitarbeiter unterschriftlich verpflichtet, mindestens während der doppelten Zeit des
 geleisteten Militärdienstes im bisherigen Arbeitsverhältnis zu bleiben. Erfolgt der Austritt aus dem Staatsdienst vorzeitig, so ist der
@@ -1112,11 +1069,11 @@ vorgesetzten Stelle frühzeitig zu melden. Diese ist dafür verantwortlich, dass
 1 Das Finanzdepartement schliesst zur Durchführung der obligato- Unfallrischen Unfallversicherung der Mitarbeiterinnen und Mitarbeiter ei- versicherung
 nen Vertrag mit einem anerkannten Versicherer ab, soweit die Versicherung nicht der Schweizerischen Unfallversicherungsanstalt
 unterliegt.
-2 Es kann Zusatzversicherungen abschliessen oder anbieten.
+2
+Es kann Zusatzversicherungen abschliessen oder anbieten.
 3 Die Mitarbeiterinnen und Mitarbeiter tragen die Hälfte der Prämien
 für die Nichtberufsunfallversicherung gemäss dem jeweils tiefsten
-12)
-Ansatz der eingesetzten Versicherer.
+Ansatz der eingesetzten Versicherer. 12)
 4 Vorbehalten bleiben besondere Regelungen in den Krankenanstalten mit Zustimmung des Regierungsrates.
 
 Schaffhauser Rechtsbuch 1997
@@ -1151,8 +1108,7 @@ Arbeitgebers an der Weiterbildung der Mitarbeiterin oder des Mitarbeiters. Folge
 von Arbeitgeber und Mitarbeiterin oder
 Mitarbeiter;
 - Interessengrad 3: Weiterbildung im vorwiegend oder ausschliesslich privaten Interesse der Mitarbeiterin oder des Mitarbeiters.
-4 Der Besuch von externen Weiterbildungsveranstaltungen während der Arbeitszeit ist von der dafür zuständigen Vorgesetzten
-oder dem Vorgesetzten zu bewilligen.
+4 Der Besuch von externen Weiterbildungsveranstaltungen während der Arbeitszeit ist von der dafür zuständigen Vorgesetzten oder dem Vorgesetzten zu bewilligen.
 
 § 49
 Kostenübernahme
@@ -1244,8 +1200,7 @@ In-Kraft-Treten
 Diese Verordnung tritt am 1. Januar 2005 in Kraft.
 Alle mit ihr in Widerspruch stehenden Bestimmungen sind aufgehoben.
 3 Sie ersetzt insbesondere die gleichlautende Verordnung vom 24.
-4)
-Februar 1987. ...
+Februar 1987. ... 4)
 4 Vom neuen Recht redaktionell abweichende personalrechtliche
 Bestimmungen und Bezeichnungen in weiteren Erlassen sind bis
 zu einer allfälligen Anpassung im Sinne des neuen Rechtes auszulegen.
@@ -1293,6 +1248,8 @@ ersten Jahr nach Inkrafttreten kann nicht garantiert werden.
 1. April 2015 (Amtsblatt 2015, S. 423).
 14) Fassung gemäss RRB vom 17. Februar 2015, in Kraft getreten am
 1. April 2015 (Amtsblatt 2015, S. 423).
+15) Fassung gemäss RRB vom 8. September 2015, in Kraft getreten am
+1. Januar 2016 (Amtsblatt 2015, S. 1278).
 
 Schaffhauser Rechtsbuch 1997
 
