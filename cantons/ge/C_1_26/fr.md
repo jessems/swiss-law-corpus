@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 26"
 title: "Loi sur la Haute école spécialisée de Suisse occidentale – Genève"
 lang: "fr"
-version: "2014-04-01"
-source: "https://www.lexfind.ch/tolv/171398/fr"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/171399/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31032"
 format: "pdf"
 ---
@@ -152,15 +152,15 @@ du 21 décembre 1973.
 2 Le Conseil d’Etat fixe le traitement des membres du conseil de direction par voie d’arrêté.
 Art. 19 Statut des enseignantes et enseignants, des collaboratrices et collaborateurs de l’enseignement et de la recherche et statut du personnel administratif et technique
 1 Les enseignantes et enseignants ainsi que les collaboratrices et collaborateurs de l’enseignement et de la recherche sont soumis aux dispositions de la loi sur l’instruction publique,
-du 6 novembre 1940, et de la loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l’Etat, du pouvoir judiciaire et des établissements
-hospitaliers, du 21 décembre 1973.
+du 17 septembre 2015, et de la loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l’Etat, du pouvoir judiciaire et des établissements
+hospitaliers, du 21 décembre 1973.(1)
 2 Le personnel administratif et technique est soumis aux dispositions de la loi générale relative au personnel de l’administration cantonale, du pouvoir judiciaire et des établissements
 publics médicaux, du 4 décembre 1997, et de la loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l’Etat, du pouvoir judiciaire et des
 établissements hospitaliers, du 21 décembre 1973, et de leurs règlements d’application.
 3 Pour ce qui a trait au personnel de la HES-SO Genève, les compétences qui appartiennent au Conseil d’Etat, respectivement à l’office du personnel, à teneur de la loi sur l’instruction
-publique, du 6 novembre 1940, de la loi générale relative au personnel de l’administration cantonale, du pouvoir judiciaire et des établissements publics médicaux, du 4 décembre 1997,
-et de la loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l’Etat, du pouvoir judiciaire et des établissements hospitaliers, du 21 décembre
-1973, sont transférées aux organes de la HES-SO Genève selon les modalités définies par le règlement interne sur le personnel.
+publique, du 17 septembre 2015, de la loi générale relative au personnel de l’administration cantonale, du pouvoir judiciaire et des établissements publics médicaux, du 4 décembre
+1997, et de la loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l’Etat, du pouvoir judiciaire et des établissements hospitaliers, du 21
+décembre 1973, sont transférées aux organes de la HES‑SO Genève selon les modalités définies par le règlement interne sur le personnel.(1)
 4 Le rapport d’emploi des personnes engagées au sein de la HES-SO Genève pour exercer des activités temporaires est soumis au droit privé lorsque ces dernières sont liées à des
 fonds extérieurs, publics ou privés; la HES-SO Genève favorise leur engagement prioritaire au titre des alinéas 1 et 2.
 5 La HES-SO Genève encourage la formation continue et le développement de la carrière des membres du personnel.
@@ -409,10 +409,17 @@ C 1 26
 
 L sur la Haute école spécialisée de Suisse occidentale – Genève
 
-Modification : néant
-
 Date d'adoption
-29.08.2013
 
 Entrée en vigueur
+
+29.08.2013
+
 01.04.2014
+
+17.09.2015
+
+01.01.2016
+
+Modifications :
+1. n.t. : 19/1, 19/3
