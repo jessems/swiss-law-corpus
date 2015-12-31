@@ -3,15 +3,15 @@ jurisdiction: "SO"
 number: "126.3"
 title: "Gesamtarbeitsvertrag"
 lang: "de"
-version: "2015-08-01"
-source: "https://www.lexfind.ch/tolv/77987/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/77994/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15653"
 format: "pdf"
 ---
 
 126.3
 Gesamtarbeitsvertrag (GAV)
-vom 25. Oktober 2004 (Stand 1. August 2015)
+vom 25. Oktober 2004 (Stand 1. Januar 2016)
 
 zwischen dem Kanton Solothurn
 vertreten durch den Regierungsrat
@@ -3393,7 +3393,7 @@ Grund-
 
 Personal
 
-Schulen1)
+Schulen
 
 lohn in
 Fr.
@@ -3402,16 +3402,16 @@ LK 31
 
 LK 30
 LK
-292)
+291)
 
 LK
-283)
+282)
 
 LK
-276)
+275)
 
 LK
-268)
+267)
 
 1
 
@@ -3429,8 +3429,6 @@ LK
 )
 8
 )
-9
-)
 2
 
 - Oberrichter/in (max. LK 31)
@@ -3441,7 +3439,7 @@ LK
 - Chef/in Amt für Finanzen
 - Hauptabteilungsleiter/in
 - Oberstaatsanwalt/anwältin
-- Chef/in Finanzkontrolle4)
+- Chef/in Finanzkontrolle3)
 - Departementssekretär/in I
 - Hauptabteilungsleiter/in
 - OberstaatsanwaltStellvertreter/in
@@ -3476,23 +3474,22 @@ LK
 - Oberarzt/ärztin
 
 - Schulleiter/in
-Mittel- und Berufsschule5)
+Mittel- und Berufsschule4)
 
 102'509
 
 - Oberarzt/ärztin
 
 - Schulleiter/in
-Mittel- und Berufsschule7)
+Mittel- und Berufsschule6)
 
 97'834
 
 - Schulleiter/in
-Mittel- und Berufsschule9)
+Mittel- und Berufsschule8)
 
 93'330
 
-Spaltenüberschrift Fassung vom 26. Juni 2012.
 LK 29 Spalte 1 (Personal der Verwaltung) Fassung vom 5. Juni 2012.
 LK 28 Spalte 1 (Personal der Verwaltung) Fassung vom 5. Juni 2012.
 Eingefügt am 26. September 2006.
@@ -3525,7 +3522,7 @@ Grund-
 
 Personal
 
-Schulen1)
+Schulen
 
 lohn in
 Fr.
@@ -3651,7 +3648,7 @@ Grund-
 
 Personal
 
-Schulen1)
+Schulen
 
 lohn in
 Fr.
@@ -3784,7 +3781,7 @@ Grund-
 
 Personal
 
-Schulen1)
+Schulen
 
 lohn in
 
@@ -3930,7 +3927,7 @@ Grund-
 
 Personal
 
-Schulen1)
+Schulen
 
 lohn in
 
@@ -4054,7 +4051,7 @@ Grund-
 
 Personal
 
-Schulen1)
+Schulen
 
 lohn in
 Fr.
@@ -4168,7 +4165,7 @@ Grund-
 
 Personal
 
-Schulen1)
+Schulen
 
 lohn in
 Fr.
@@ -4245,11 +4242,11 @@ Der jährliche Grundlohn basiert auf dem Landesindex der Konsumentenpreise vom M
 Durch die Beifügung des Buchstabens a bei einer Lohnklasse wird der
 Grundlohn um einen Drittel der Differenz zur nächst höheren Lohnklasse
 erhöht.
-§ 243. 2Grundlohn für soziales und medizinisches Personal
+§ 243.2) Grundlohn für soziales und medizinisches Personal
 Der Grundlohn für soziales und medizinisches Personal beträgt für Mitarbeitende mit Stellenantritt vor dem 1. Januar 2016 105% der Beträge nach
 § 239 GAV. Für Mitarbeitende mit Stellenantritt ab dem 1. Januar 2016
 wird der Grundlohn gemäss § 239 GAV festgelegt.
-§ 244. Erfahrungsanstiege für soziales und medizinisches Personal
+§ 244.3) Erfahrungsanstiege für soziales und medizinisches Personal
 Die ersten 10 Erfahrungsanstiege für soziales und medizinisches Personal
 mit Stellenantritt vor dem 1. Januar 2016 betragen 3%, die weiteren Erfahrungsanstiege je 2.5%. Für Mitarbeitende mit Stellenantritt ab dem
 1. Januar 2016 gilt der Erfahrungszuschlag nach § 133 GAV.
@@ -6488,6 +6485,7 @@ pro Jahr Anspruch auf eine Kleiderentschädigung von 200 Franken.
 d) die Abwarte der staatlichen Gebäude und der Postbote des Amthauses
 in Solothurn haben Anspruch auf eine jährliche Kleiderentschädigung
 von 150 Franken.
+e) die Staatschauffeure haben Anspruch auf eine jährliche Kleiderentschädigung im Umfang von 4.80 Franken pro Arbeitstag.2)
 2
 Die Auszahlung der Kleiderentschädigungen erfolgt jeweils mit dem Dezember-Lohn.
 1
@@ -6507,8 +6505,12 @@ b) dem Obergerichtsweibel:
 1
 
 )
+)
+
+2
 
 § 329bis eingefügt am 3. Dezember 2007.
+§ 330 Absatz 1 Buchstabe e angefügt am 25. Januar 2016.
 
 101
 
@@ -6613,7 +6615,7 @@ kann.
 Lehrbeauftragte und Stellvertretende werden befristet angestellt.
 
 D. Auflösung des Anstellungsverhältnisses
-§ 339.2 Kündigungsfristen und -termine (§ 57 VSG; BGS 413.111)
+§ 339.2) Kündigungsfristen und -termine (§ 57 VSG; BGS 413.111)
 1
 Die Kündigung ist grundsätzlich nur auf Ende eines Schuljahres möglich.
 Erfolgt die Kündigung infolge Pensionierung, kann sie auch auf Ende eines
@@ -6749,16 +6751,14 @@ sicherzustellen.
 126.3
 2
 
-Das Departement für Bildung und Kultur setzt, wo immer möglich, einen
-Stellvertreter oder eine Stellvertreterin ein, wenn der Unterricht mehr als
-drei Schultage ausfiele, und zwar vom zweiten Tag der Absenz an.
+…1)
 
-c. Weiterbildung1)
-§ 349.2) Weiterbildung (§ 67 Abs. 1 VSG)
+c. Weiterbildung2)
+§ 349.3) Weiterbildung (§ 67 Abs. 1 VSG)
 1
 Die kantonale Aufsichtsbehörde und die Schulleitungen können die
 Lehrpersonen sowohl während der Schulzeit als auch während der unterrichtsfreien Zeit zu obligatorischen Weiterbildungskursen und veranstaltungen verpflichten. Die Schulleitungen holen vorgängig das
-Einverständnis der kantonalen Aufsichtsbehörde ein.3)
+Einverständnis der kantonalen Aufsichtsbehörde ein.4)
 2
 Die Weiterbildung ist zwischen den Lehrpersonen und der Schulleitung
 zu planen und zu vereinbaren.
@@ -6772,7 +6772,7 @@ Die Weiterbildung der Lehrpersonen soll nach Möglichkeit in der unterrichtsfrei
 a. Arbeitszeit
 
 1. Arbeitszeit
-§ 350.4) Gesamtarbeitszeit
+§ 350.5) Gesamtarbeitszeit
 1
 Die jährliche Gesamtarbeitszeit der Lehrpersonen entspricht grundsätzlich jener der Arbeitnehmenden des Kantons. Die Wochenarbeitszeit der
 Lehrpersonen wird jedoch mit Rücksicht auf die unterschiedliche Belastung
@@ -6791,9 +6791,12 @@ c) Arbeit ohne Präsenzverpflichtung wie Unterrichtsvorbereitung, Auswertung des
 )
 4
 )
+5
+)
 2
 3
 
+§ 348 Absatz 2 aufgehoben am 12. Januar 2016.
 Titel Fassung vom 9. Mai 2011.
 § 349 Fassung vom 9. Mai 2011.
 § 349 Absatz 1 Fassung vom 26. Juni 2012.
@@ -8922,11 +8925,11 @@ Inkrafttreten GAV am 1. Januar 2005 (§ 21).4)
 
 )
 )
+3
 )
 4
 )
 2
-3
 
 Titel XI aufgehoben am 8. Juni 2010.
 Titel A aufgehoben am 8. Juni 2010.
@@ -8963,6 +8966,8 @@ Bst. d);
 - 17. Februar 2015 am 1. Februar 2015;
 - 17. Februar 2015 am 1. August 2015;
 - 11. August 2015 am 1. August 2015;
-- 18. August 2015 am 1. August 2015.
+- 18. August 2015 am 1. August 2015;
+- 25. Januar 2016 am 1. November 2015;
+- 12. Januar 2016 am 1. Januar 2016.
 
 151
