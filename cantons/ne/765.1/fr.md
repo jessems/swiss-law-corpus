@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "765.1"
 title: "Loi sur les transports publics"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/58976/fr"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/58977/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11166"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ sur les transports publics (LTP)
 
 Etat au
 er
-1 janvier 2011
+1 janvier 2016
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 sur la proposition du Conseil d'Etat, du 14 août 1996,
@@ -66,9 +66,7 @@ autorisations ou des mandats de prestations cantonaux.
 
 Transport autorisé
 
-1
-
-Art. 4 Le transport des personnes par automobile, soumis à autorisation
+Art. 4 1Le transport des personnes par automobile, soumis à autorisation
 cantonale par le droit fédéral, est régi par la présente loi.
 2
 
@@ -97,11 +95,9 @@ moyens de transport.
 Conception
 directrice
 
-1
-
-Art. 6 La conception directrice établit les principes fondamentaux de la
-politique cantonale en matière de transports publics, pour atteindre le but et
-les objectifs poursuivis par la présente loi.
+Art. 6 1La conception directrice établit les principes fondamentaux de la
+politique cantonale en matière de transports publics, pour atteindre le but et les
+objectifs poursuivis par la présente loi.
 2
 
 Les mesures proposées tiennent compte:
@@ -186,11 +182,9 @@ présente loi et désigne le département compétent;
 i) il encourage les compagnies de transports publics à se regrouper.
 Département
 
-1
-
-Art. 12 Le département désigné par le Conseil d'Etat (ci-après: le
-département) exerce les attributions qui lui sont conférées par la présente loi
-et ses dispositions d'exécution.
+Art. 12 1Le département désigné par le Conseil d'Etat (ci-après: le
+département) exerce les attributions qui lui sont conférées par la présente loi et
+ses dispositions d'exécution.
 2
 
 Il a notamment pour tâches:
@@ -206,6 +200,7 @@ lignes de transport par automobiles, par trolleybus et par bateaux, ainsi
 que pour les installations de transport par câbles;
 – les projets de construction des entreprises, dont l'approbation est de la
 compétence fédérale;
+
 3
 
 765.1
@@ -234,38 +229,30 @@ Art. 152) Le Conseil est notamment chargé de:
 a) proposer une politique globale en matière de transports permettant
 d'atteindre les buts et les objectifs de la présente loi;
 b) donner son avis sur les problèmes en matière de transports, notamment sur
-la création, la modification ou la suppression de moyens de transports et
-sur les projets d'investissements qui y sont liés;
+la création, la modification ou la suppression de moyens de transports et sur
+les projets d'investissements qui y sont liés;
 c) donner son préavis sur la définition des prestations et les horaires;
 d) contribuer à l'élaboration de la conception directrice et du plan directeur
 "tous modes de transports".
-3)
-
-1
 
 Conférences
 régionales des
 transports
 1. Principe
 
-Art. 15a
-Il est institué des conférences régionales des transports
+Art. 15a3) 1Il est institué des conférences régionales des transports
 composées de représentants des communes.
 
 2. Rôle
 
-Art. 15b
-Les conférences régionales participent activement à la
+Art. 15b4) 1Les conférences régionales participent activement à la
 planification des prestations des transports publics, sur la base de leurs
-connaissances des besoins des différents types de clients et de leurs motifs
-de déplacement.
+connaissances des besoins des différents types de clients et de leurs motifs de
+déplacement.
 
 2
 
 Le Conseil d'Etat en fixe le nombre et règle leur organisation.
-4)
-
-1
 
 2
 
@@ -274,15 +261,16 @@ intéressant la région.
 
 CHAPITRE 3
 Offres et commande des prestations
+5)
+
 Trafic régional
+
+Art. 16 L'offre des prestations du trafic régional et la procédure de
+commande, ainsi que la procédure d'établissement de l'horaire, sont régies par
+les dispositions de la législation fédérale.
 
 Trafic local
 
-5)
-
-Art. 16 L'offre des prestations du trafic régional et la procédure de
-commande, ainsi que la procédure d'établissement de l'horaire, sont régies
-par les dispositions de la législation fédérale.
 Art. 16a6) 1L'offre des prestations du trafic local est définie d'un commun
 accord entre le canton et les communes concernées.
 2
@@ -342,7 +330,7 @@ L'offre de transport sur les lacs de Neuchâtel et de Morat est indemnisée au
 titre de trafic régional.
 2. Trafic local
 
-Art. 19 1Pour l'offre du trafic local, l'Etat indemnise les entreprises des coûts
+Art. 198) 1Pour l'offre du trafic local, l'Etat indemnise les entreprises des coûts
 non couverts planifiés, conformément à la présente loi.
 2
 
@@ -353,6 +341,11 @@ servent à la desserte capillaire de localités.
 Une ligne de trafic voyageurs assure une telle desserte lorsqu'elle a de brefs
 intervalles entre les points d'arrêt, soit à l'intérieur d'une localité, soit, sans
 discontinuité, entre des localités voisines.
+4
+
+Les entreprises de transports publics doivent demander l'approbation de l'Etat
+avant toute acquisition de moyen de production dépassant un volume
+d'investissement total de 3.000.000 francs.
 3. Crédits
 
 Art. 20 Les indemnités à la charge de l'Etat sont inscrites au budget de
@@ -364,15 +357,40 @@ d'excursion
 Art. 21 Le trafic d'excursion ne donne pas lieu à indemnisation, sous réserve
 de l'article 40.
 
+Contribution au
+Fonds
+d'infrastructure
+ferroviaire national
+
+Art. 21a9) L'Etat contribue conjointement avec les communes à la contribution
+cantonale au Fonds d'infrastructure ferroviaire national (FIF).
+
 Contributions
 d'investissement:
 1. Principe
 
 Art. 22 Pour le trafic régional, l'Etat peut contribuer, avec ou sans la
 participation de la Confédération, aux investissements consentis par les
-entreprises à titre d'améliorations techniques ou d'adoption d'un autre mode
-de transport.
+entreprises à titre d'améliorations techniques ou d'adoption d'un autre mode de
+transport.
 
+7)
+8)
+9)
+
+er
+
+Introduit par L du 31 août 2004 (FO 2004 N° 70) avec effet au 1 janvier 2005
+er
+er
+Teneur selon L du 1 décembre 2015 (FO 2015 N° 50) avec effet au 1 janvier 2016
+er
+er
+Introduit par L du 1 décembre 2015 (FO 2015 N° 50) avec effet au 1 janvier 2016
+
+5
+
+765.1
 2. Formes
 
 Art. 23 Les contributions d'investissement consistent à octroyer ou à
@@ -387,18 +405,10 @@ applicables par analogie.
 
 4. Crédits
 
-7)
-
-er
-
-Introduit par L du 31 août 2004 (FO 2004 N° 70) avec effet au 1 janvier 2005
-
-5
-
-765.1
 Art. 25 Sur la base de la planification établie par le département, le Conseil
 d'Etat soumet au Grand Conseil un rapport à l'appui d'une demande de crédit
 d'engagement pour les contributions d'investissement à charge de l'Etat.
+
 5. Conditions et
 charges
 
@@ -414,8 +424,8 @@ Art. 27 1L'Etat et les communes peuvent exiger le remboursement de leur
 contribution d'investissement:
 a) si les conditions auxquelles la contribution était subordonnée n'ont pas été
 remplies ou l'ont été insuffisamment, notamment si, sans l'autorisation
-préalable du Conseil d'Etat, le montant n'a pas été utilisé conformément à
-la destination prévue;
+préalable du Conseil d'Etat, le montant n'a pas été utilisé conformément à la
+destination prévue;
 b) si, sans l'autorisation préalable du Conseil d'Etat, les installations ou les
 véhicules, dont l'acquisition a été financée au moyen de la contribution, ont
 été aliénés ou si, d'une autre façon, le droit d'en disposer librement a été
@@ -430,56 +440,46 @@ Le Conseil d'Etat décide du montant à restituer.
 
 Publicité
 
-8)
-
-Art. 27a Les vitres latérales des véhicules des entreprises de transports
+Art. 27a10) Les vitres latérales des véhicules des entreprises de transports
 neuchâteloises subventionnées doivent rester libres d'inscriptions publicitaires
 sur 70% de leur surface au moins.
 
 CHAPITRE 5
 Répartition financière
-Section 1: Trafic régional et local 9)
-Répartition entre
-la Confédération
-et le canton
+Section 1: Trafic régional et local 11)
+Répartition entre la Art. 28 La part à verser par le canton pour l'indemnisation des coûts non
+Confédération et le couverts planifiés et pour les contributions d'investissement dans le trafic
+canton
 
-Art. 28 La part à verser par le canton pour l'indemnisation des coûts non
-couverts planifiés et pour les contributions d'investissement dans le trafic
 régional est régie par les dispositions de la législation fédérale et par la
 présente loi.
 
-Répartition entre
-l'Etat et les
-communes
-
-Art. 2910) 1L’Etat prend en charge 46% de la part cantonale de la subvention
-(indemnité) concernant le trafic régional; le solde est supporté à raison de 50%
-par l’Etat et de 50% par les communes selon la répartition prévue à l’article
-suivant.
-
-8)
+10)
 
 Introduit par L du 22 novembre 2000 (FO 2000 N° 92) et modifié par L du 2 décembre 2008
 (FO 2008 N° 56)
-9)
+11)
 er
 Teneur selon L du 31 août 2004 (FO 2004 N° 70) avec effet au 1 janvier 2005
-10)
-er
-Teneur selon L du 31 août 2004 (FO 2004 N° 70) avec effet au 1 janvier 2005 et L du
-6 novembre 2007 (FO 2007 N° 86)
 
 6
 
 765.1
+Répartition entre
+l'Etat et les
+communes
+
+Art. 2912) 1L'Etat prend en charge 60% de la part cantonale de la subvention
+(indemnité) concernant le trafic régional et local; le solde de 40% est supporté
+par les communes selon la répartition prévue à l'article suivant.
 2
 
-La part cantonale de la subvention (indemnité) concernant le trafic local est
-supportée à raison de 50% par l’Etat et de 50% par les communes selon la
-répartition prévue à l’article suivant.
+La part cantonale au fonds d'infrastructure ferroviaire est supportée à raison
+de 60% par l'Etat et 40% par les communes. La répartition entre les
+communes se fait selon la répartition prévue à l'article suivant.
 Clé de répartition
 
-Art. 3011)
+Art. 3013)
 suit:
 
 1
@@ -507,18 +507,16 @@ afin d'assurer leurs engagements courants.
 Elles sont effectuées par l'Etat et par les communes, en proportion de la part
 qui leur incombe selon la loi.
 
-Section 2: Trafic local12)
-13)
+Section 2: Trafic local14)
 Montant
-Art. 32
+Art. 3215)
 déterminant des
 coûts planifiés non
 couverts
-
 Montant de
 l'indemnité
 
-Art. 3314)
+Art. 3316)
 
 Section 3: Communauté tarifaire
 But
@@ -526,8 +524,8 @@ But
 Art. 34 Le but d'une communauté tarifaire est d'encourager et de faciliter
 l'accès aux transports publics en offrant un titre de transport unique pour un
 déplacement empruntant plusieurs lignes ou de permettre d'utiliser les
-différentes lignes concernées, lorsqu'il existe plusieurs parcours possibles
-pour un même déplacement.
+différentes lignes concernées, lorsqu'il existe plusieurs parcours possibles pour
+un même déplacement.
 
 Constitution
 
@@ -537,35 +535,38 @@ convention adoptée par le Conseil d'Etat et par les entreprises concernées.
 
 Des conventions peuvent être passées avec les cantons voisins et la région
 frontalière française.
-Répartition des
-coûts
 
-Art. 3615) 1L'Etat et les communes subventionnent, sous forme d'indemnité,
-les entreprises pour les coûts non couverts découlant de l'application de la
-convention.
-
-11)
+12)
 
 er
 
-Teneur selon L du 31 août 2004 (FO 2004 N° 70) avec effet au 1 janvier 2005
+Teneur selon L du 31 août 2004 (FO 2004 N° 70) avec effet au 1 janvier 2005, L du
 er
-Abrogé par L du 31 août 2004 (FO 2004 N° 70) avec effet au 1 janvier 2005
+6 novembre 2007 (FO 2007 N° 86) et L du 1 décembre 2015 (FO 2015 N° 50) avec effet au
+er
+1 janvier 2016
 13)
 er
-Abrogé par L du 31 août 2004 (FO 2004 N° 70) avec effet au 1 janvier 2005
+Teneur selon L du 31 août 2004 (FO 2004 N° 70) avec effet au 1 janvier 2005
 14)
 er
 Abrogé par L du 31 août 2004 (FO 2004 N° 70) avec effet au 1 janvier 2005
 15)
-Teneur selon L du 26 mars 2001 (FO 2001 N° 26), du 31 août 2004 (FO 2004 N° 70) avec
 er
-effet au 1 janvier 2005 et L du 2 décembre 2008 (FO 2008 N° 56)
-12)
+Abrogé par L du 31 août 2004 (FO 2004 N° 70) avec effet au 1 janvier 2005
+16)
+er
+Abrogé par L du 31 août 2004 (FO 2004 N° 70) avec effet au 1 janvier 2005
 
 7
 
 765.1
+Répartition des
+coûts
+
+Art. 3617) 1L'Etat et les communes subventionnent, sous forme d'indemnité,
+les entreprises pour les coûts non couverts découlant de l'application de la
+convention.
 2
 
 Le montant de la subvention est pris en charge à 50% par l'Etat et à 50% par
@@ -583,23 +584,31 @@ prestations.
 Section 4: Nouvelle ligne
 Indemnité
 
-Art. 3716) 1Lorsqu'une nouvelle ligne de transport public est créée et qu'elle
+Art. 3718) 1Lorsqu'une nouvelle ligne de transport public est créée et qu'elle
 correspond aux besoins, l'Etat peut accorder une indemnité couvrant les coûts
-non couverts de cette ligne.
+non couverts de cette ligne. Il pourra, s'il le juge nécessaire, exiger au
+préalable l'établissement d'une étude d'opportunité.
 2
 
-Dans ce cas, l'indemnité est accordée pour une période d'essai de trois ans
-au plus.
+L'indemnité est accordée pour une période d'essai de trois ans au plus.
+
 3
 
 Si l'essai est concluant au terme de cette période, l'indemnité est accordée
 conformément aux dispositions de la présente loi et, en cas de participation de
 la Confédération, à celles de la législation fédérale.
+4
+
+Les critères de performance minimaux des lignes à l'essai seront fixés par le
+Conseil d'Etat. Pour les pôles de développement d'intérêt cantonal et les pôles
+spécifiques d'intérêt cantonal et régional définis selon le plan directeur
+cantonal, les intérêts de développement économique seront considérés.
 Répartition
 
-Art. 3817) Le montant de la subvention, sous forme d'indemnité versée par le
-canton pendant la période d'essai, est pris en charge à 50% par l'Etat et à
-50% par les communes concernées.
+Art. 3819) Le montant de la subvention, sous forme d'indemnité versée par le
+canton pendant une période d'essai fixée par le Conseil d'Etat, mais au
+maximum de 5 ans, est pris en charge à hauteur de 60% par l'Etat, le solde par
+les communes concernées.
 
 Section 5: Autres mesures d'encouragement
 Liaisons
@@ -621,6 +630,28 @@ public
 Art. 41 1Dans le domaine des transports publics et de leur coordination, l'Etat
 peut apporter son soutien à des projets de tiers, en particulier à ceux d'une
 commune ou d'un ensemble de communes.
+
+17)
+
+Teneur selon L du 26 mars 2001 (FO 2001 N° 26), du 31 août 2004 (FO 2004 N° 70) avec
+er
+effet au 1 janvier 2005 et L du 2 décembre 2008 (FO 2008 N° 56)
+18)
+er
+er
+Teneur selon L du 31 août 2004 (FO 2004 N° 70) avec effet au 1 janvier 2005 et L du 1
+er
+décembre 2015 (FO 2015 N° 50) avec effet au 1 janvier 2016
+19)
+er
+er
+Teneur selon L du 31 août 2004 (FO 2004 N° 70) avec effet au 1 janvier 2005 et L du 1
+er
+décembre 2015 (FO 2015 N° 50) avec effet au 1 janvier 2016
+
+8
+
+765.1
 2
 
 A titre exceptionnel, il peut mener ou soutenir des campagnes d'information
@@ -629,28 +660,10 @@ attributions propres aux entreprises de transport.
 Participation des
 communes
 
-18)
-
-Art. 42
-Les subventions, sous forme d'aides financières, de l'Etat, selon les
+Art. 4220) Les subventions, sous forme d'aides financières, de l'Etat, selon les
 articles 40 et 41, présupposent que les communes concernées y participent à
 raison de 50%.
 
-16)
-
-er
-
-Teneur selon L du 31 août 2004 (FO 2004 N° 70) avec effet au 1 janvier 2005
-er
-Teneur selon L du 31 août 2004 (FO 2004 N° 70) avec effet au 1 janvier 2005
-18)
-er
-Teneur selon L du 31 août 2004 (FO 2004 N° 70) avec effet au 1 janvier 2005
-17)
-
-8
-
-765.1
 CHAPITRE 6
 Droit d'expropriation et voies de recours
 Droit
@@ -659,9 +672,9 @@ champ
 d'application
 
 Art. 43 1Sont reconnus d'utilité publique les constructions, ouvrages ou
-installations nécessaires à la réalisation et à l'exploitation des entreprises,
-ainsi qu'à l'accès des voyageurs aux gares ou à l'aménagement de places de
-parc près des gares réservées aux usagers des transports publics.
+installations nécessaires à la réalisation et à l'exploitation des entreprises, ainsi
+qu'à l'accès des voyageurs aux gares ou à l'aménagement de places de parc
+près des gares réservées aux usagers des transports publics.
 2
 
 Les terrains ou droits qui doivent être acquis à cette fin peuvent l'être par voie
@@ -672,26 +685,23 @@ Sous réserve des cas soumis à la législation fédérale, la loi cantonale sur
 l'expropriation pour cause d'utilité publique est applicable.
 Recours
 
-19)
-
-Art. 44
-Toute décision prise par le département en vertu de la loi ou de ses
+Art. 4421) Toute décision prise par le département en vertu de la loi ou de ses
 dispositions d'exécution est susceptible de recours au Tribunal cantonal,
 conformément à la loi sur la procédure et la juridiction administratives (LPJA),
-du 27 juin 197920).
+du 27 juin 197922).
 
 CHAPITRE 7
 Dispositions transitoires et finales
-Art. 45 à 4821)
+Art. 45 à 4823)
 Abrogation
 
 Art. 49 1La loi concernant la participation financière de l'Etat et des
 communes à la couverture des déficits des entreprises de transports, du 11
-février 199222), est abrogée dès le 1er janvier 1997.
+février 199224), est abrogée dès le 1er janvier 1997.
 2
 
-Le décret concernant l'introduction d'une communauté tarifaire dans le
-canton, du 27 juin 199023), est abrogé.
+Le décret concernant l'introduction d'une communauté tarifaire dans le canton,
+du 27 juin 199025), est abrogé.
 Promulgation
 
 Art. 50
@@ -710,18 +720,21 @@ Elle entre en vigueur le 1er janvier 1997.
 
 Loi promulguée par le Conseil d'Etat, le 27 novembre 1996.
 L'entrée en vigueur est fixée avec effet au 1er janvier 1997.
-
-19)
-
-Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1er janvier 2011
-RSN 152.130
-21)
-Abrogés par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1er janvier 2011
-22)
-RLN XVI 426
-23)
-RLN XV 226
 20)
+
+er
+
+Teneur selon L du 31 août 2004 (FO 2004 N° 70) avec effet au 1 janvier 2005
+Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1er janvier 2011
+22)
+RSN 152.130
+23)
+Abrogés par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1er janvier 2011
+24)
+RLN XVI 426
+25)
+RLN XV 226
+21)
 
 9
 
@@ -782,10 +795,11 @@ Procédure cantonale ...........................................................
 CHAPITRE 4
 Indemnités et contributions d'investissement
 Indemnités:
-1. Trafic régional ...........................................................................
+1. Trafic régional ............................................................................
 2. Trafic local .................................................................................
 3. Crédits .......................................................................................
 4. Trafic d'excursion ......................................................................
+Contribution au Fonds d'infrastructure ferroviaire national ..............
 Contributions d'investissement:
 1. Principe .....................................................................................
 2. Formes ......................................................................................
@@ -810,6 +824,7 @@ Article
 19
 20
 21
+21a
 22
 23
 24
