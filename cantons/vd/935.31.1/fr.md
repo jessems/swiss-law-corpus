@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "935.31.1"
 title: "RÈGLEMENT d'exécution de la loi du 26 mars 2002 sur les auberges et les débits de boissons"
 lang: "fr"
-version: "2015-07-01"
-source: "https://www.lexfind.ch/tolv/132235/fr"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/132258/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23539"
 format: "pdf"
 ---
 
-Adopté le 09.12.2009, entrée en vigueur le 01.01.2010 - Etat au 01.07.2015 (en vigueur)
+Adopté le 09.12.2009, entrée en vigueur le 01.01.2010 - Etat au 01.01.2016 (en vigueur)
 
 RÈGLEMENT
 d'exécution de la loi du 26 mars 2002 sur les auberges et les débits de boissons
@@ -36,12 +36,12 @@ Champ d'application
 Le présent règlement a pour but de régir les modalités d'exécution de la loi sur les auberges et les débits de boissons
 (ci-après : la loi) A.
 Art. 2
-Compétences
+Compétences2
 1
 Le département compétent au sens de la loi Aet du présent règlement est le département en charge de l'économie (ci-après :
 le département)B.
 2
-Le service en charge de l'économie, Police cantonale du commerce, exerce les compétences octroyées par le département.
+Le service en charge de l'économie, Police cantonale du commerce, exerce les compétences octroyées au département.
 3
 La délégation des compétences aux communes prévue à l'article 6 de la loi doit faire l'objet d'un règlement particulier.
 Lorsqu'une commune est au bénéfice d'une telle délégation, la municipalité est compétente à la place du département à
@@ -92,13 +92,12 @@ Le département peut consulter le service en charge de l'agriculture afin de dé
 R. d'exéc. LADB
 
 Art. 7
-Vigneron (art. 13, al. 3 de la loi)
+Vigneron (art. 13, al. 3 de la loi)3
 1
 Les viticulteurs, les encaveurs et les viticulteurs-encaveurs sont considérés comme des vignerons, au sens de la loi A.
 2
-Le département peut consulter le service en charge de l'agriculture, par l'office cantonal de la viticulture, afin de
-déterminer la qualité de viticulteur, d'encaveur ou de viticulteur-encaveur d'un demandeur ou d'un titulaire de licence de
-caveau.
+Le département peut consulter le service en charge de la viticulture afin de déterminer la qualité de viticulteur, d'encaveur
+ou de viticulteur-encaveur d'un demandeur ou d'un titulaire de licence de caveau.
 Art. 8
 Activité d'estivage au sens de la législation agricole (art. 13, al. 5 de la loi)1
 1
@@ -137,8 +136,9 @@ La loi fédérale sur l'alcoolAest réservée.
 Art. 10c
 Interdiction (art. 5, al. 2 de la loi)1
 1
-Ce nouvel article a été adopté le 1er juillet 2015. Son introduction est suspendue suite à une requête à la Cour
-constitutionnelle (FAO 04.08.2015).
+S'agissant de l'interdiction de la livraison et de la vente à l'emporter de boissons alcooliques distillées, ainsi que de la
+bière, la livraison est interdite entre 21 heures (respectivement 20 heures en fonction du règlement communal) et 6 heures
+du matin, quelle que soit l'heure à laquelle la commande a été passée.
 Art. 10d
 Employeur1
 1
@@ -174,8 +174,8 @@ sur des bouteilles ou cannettes scellées.
 Art. 11b
 Vente avec consommation en terrasse1
 1
-Ce nouvel article a été adopté le 1er juillet 2015. Son introduction est suspendue suite à une requête à la Cour
-constitutionnelle (FAO 04.08.2015).
+A l'extérieur des établissements, la vente avec consommation sur place de boissons alcooliques, en récipients ouverts,
+n'est permise que dans le périmètre de la terrasse autorisée.
 
 Auberges et débits de boisson
 
@@ -320,8 +320,6 @@ Art. 26
 Nombre d'autorisations d'exercer (art. 34 de la loi)1
 1
 La même personne ne pourra obtenir, au maximum, que 3 autorisations d'exercer, en même temps.
-Cet alinéa a été modifié le 1er juillet 2015. Sa mise a jour est suspendue suite à une requête à la Cour constitutionnelle
-(FAO 04.08.2015).
 2
 
 Une personne, titulaire d'une autorisation d'exercer, ne peut être employée à plus de 100%, toutes activités
@@ -330,9 +328,11 @@ Art. 27 1
 
 …
 
-Art. 28 1
+1
 
 …
+
+Art. 28
 
 Art. 29
 Etablissements saisonniers
@@ -355,16 +355,16 @@ Responsabilités (art. 37 de la loi)
 Les titulaires des autorisations d'exercer et d'exploiter sont en tout temps, solidairement responsables en fait de
 l'exploitation de leur établissement. Ils répondent notamment du respect des dispositions légales fédérales, cantonales et
 communales relatives à l'exploitation des établissements.
+2
+Les titulaires des autorisations d'exercer et d'exploiter répondent de la faute de leurs employés et auxiliaires comme de
+leur propre faute.
 
 Auberges et débits de boisson
 
 935.31.1
 
-2
-
-Les titulaires des autorisations d'exercer et d'exploiter répondent de la faute de leurs employés et auxiliaires comme de
-leur propre faute.
 3
+
 En cas d'infraction aux dispositions légales fédérales, cantonales et communales relatives à l'exploitation des
 établissements, les titulaires des autorisations d'exercer et d'exploiter sont conjointement dénoncés auprès des autorités
 administratives ou pénales compétentes.
@@ -395,7 +395,6 @@ boissons alcooliques à l'emporter.
 TITRE VIII
 
 EXIGENCES RELATIVES AUX LOCAUX
-
 Art. 34
 Locaux (art. 39 de la loi)
 1
@@ -442,15 +441,14 @@ de deux sanitaires séparés au moins, l'un pour les femmes et l'autre pour les 
 aux personnes handicapées. La municipalité peut prévoir des normes plus strictes.
 1ter
 Sont réservées les dispositions applicables aux installations sanitaires pour le personnel.
+2
+La clientèle doit pouvoir accéder aux sanitaires directement depuis l'établissement, sans avoir à traverser des locaux qui
+ne font pas partie de l'exploitation de l'établissement. Des dérogations pourront être accordées, de cas en cas.
 
 935.31.1
 
 R. d'exéc. LADB
 
-2
-
-La clientèle doit pouvoir accéder aux sanitaires directement depuis l'établissement, sans avoir à traverser des locaux qui
-ne font pas partie de l'exploitation de l'établissement. Des dérogations pourront être accordées, de cas en cas.
 Art. 39
 Mise à disposition des locaux et prêt de la licence ou des autorisations1
 1
@@ -462,7 +460,6 @@ Toute forme de prêt ou de location de la licence, de l'autorisation d'exercer o
 TITRE IX
 
 CONDITIONS D'EXPLOITATIONS
-
 Art. 40
 Enseigne (art. 42 de la loi)
 1
@@ -536,13 +533,13 @@ En cas de trouble à l'ordre public, le département peut exiger qu'un avis soit
 a. l'interdiction d'entrée aux mineurs de moins de 10 ans qui ne sont pas accompagnés d'un adulte responsable ;
 b. l'interdiction d'entrée, avant 18 heures, aux mineurs entre 10 et 12 ans, qui ne sont pas accompagnés d'un adulte ou
 en possession d'une autorisation parentale ;
+c. l'interdiction d'entrée, avant 20 heures, aux mineurs entre 12 et 16 ans, qui ne sont pas accompagnés d'un adulte ou
+en possession d'une autorisation parentale ;
 
 Auberges et débits de boisson
 
 935.31.1
 
-c. l'interdiction d'entrée, avant 20 heures, aux mineurs entre 12 et 16 ans, qui ne sont pas accompagnés d'un adulte ou
-en possession d'une autorisation parentale ;
 d. au-delà de ces heures, l'interdiction d'entrée aux mineurs de moins de 16 ans, qui ne sont pas accompagnés d'un
 adulte.
 4
@@ -627,16 +624,16 @@ Délivrance de l'autorisation1
 La municipalité délivre l'autorisation nécessaire, laquelle fait partie intégrante de la licence.
 2
 Elle en informe le département.
-
-935.31.1
-
-R. d'exéc. LADB
-
 Art. 54
 Contenu de l'autorisation
 1
 L'autorisation fixe :
 a. toutes les mesures nécessaires (niveau sonore, horaires, etc.) pour garantir la protection de l'environnement
+
+935.31.1
+
+R. d'exéc. LADB
+
 (conditions posées par le service cantonal compétent en matière de protection de l'environnement) A ;
 b. toutes les mesures nécessaires pour garantir l'ordre et la tranquillité publics (conditions posées par la municipalité).
 Art. 54a
@@ -726,16 +723,16 @@ formulaire officiel, disponible en téléchargement ou dans sa version papier, q
 municipalité, si cette dernière est compétente au sens de l'article 6 de la loiA.
 2
 Toute remise ou fin d'exploitation doit être annoncée 30 jours à l'avance au département et en copie à la municipalité.
-
-Auberges et débits de boisson
-
-935.31.1
-
 Art. 61
 Préavis1
 1
 Avant de statuer définitivement sur toute demande de licence, d'autorisation d'exercer ou d'autorisation d'exploiter, le
 département sollicite le préavis de la municipalité concernée.
+
+Auberges et débits de boisson
+
+935.31.1
+
 Art. 62
 Pièces à produire1
 1
@@ -808,16 +805,16 @@ participation aux assurances sociales en faveur de ses employé(e)s.
 2
 En cas de non respect du délai imparti, le département retire la licence d'établissement, le cas échéant après convocation
 de l'intéressé ou notification d'un avertissement demeuré sans effet.
-
-935.31.1
-
-R. d'exéc. LADB
-
 Art. 67a
 Interdiction (art. 61 de la loi)1
 1
 La durée de l'interdiction temporaire de vendre et de servir des boissons alcooliques au sens de l'article 61 de la loiAest au
 minimum de 7 jours consécutifs.
+
+935.31.1
+
+R. d'exéc. LADB
+
 Art. 67b
 Formation complémentaire (art. 62a de la loi)1
 1
@@ -827,6 +824,7 @@ l'obligation de se présenter et de réussir l'examen.
 TITRE XIII
 
 DISPOSITION FINALE
+
 Art. 68
 Disposition finale
 1
@@ -837,12 +835,12 @@ Entrée en vigueur
 1
 Le Département de l'économie est chargé de l'exécution du présent règlement qui entre en vigueur le 1er janvier 2010.
 
-en vigueur
-Etat au 01.07.2015
-
 Tableau des modifications ( RLADB )
 
 935.31.1
+
+en vigueur
+Etat au 01.01.2016
 
 Règlement d'exécution de la loi du 26 mars 2002 sur les auberges et
 les débits de boissons (RLADB)
@@ -866,9 +864,9 @@ ev le 01.07.2015
 
 (RA/FAO 07.07.2015)
 
-Un erratum, concernant les articles 33, alinéa 2 et 45, alinéa 1, a été publié dans la FAO du 17 juillet 2015.Une requête à la Cour constitutionnelle
-enregistrée le 28 juillet 2015 (FAO 04.08.2015) a été déposée. L'eﬀet suspensif attaché à la requête a été levé, sauf en ce qui concerne les
-articles 10c, 11b et 26, al. 1.
+Un erratum, concernant les articles 33, alinéa 2 et 45, alinéa 1, a été publié dans la FAO du 17 juillet 2015. Une requête à la Cour constitutionnelle
+enregistrée le 28 juillet 2015 a été déposée (FAO 04.08.2015), qui a été partiellement admise en ce sens que la modiﬁcation de l'article 26, al. 1 a été
+annulée (FAO 12.01.2016).
 Art.
 T2
 
@@ -931,9 +929,13 @@ Introduction
 
 historique
 
+10c
+
 Introduction
 
 historique
+
+10d
 
 Introduction
 
@@ -952,11 +954,6 @@ En vigueur le
 
 t,1
 
-10c
-
-Inconnue
-
-10d
 11
 
 1
@@ -981,18 +978,17 @@ Introduction
 
 historique
 
-Introduction
-
-historique
-
-Introduction
-
-historique
-
 11a
+
+Introduction
+
+historique
+
 11b
 
-Inconnue
+Introduction
+
+historique
 
 12
 
@@ -1038,13 +1034,26 @@ Abrogation
 
 historique
 
-Modification
-
-historique
+25
 
 Modification
 
+26
+
+1
+
+26
+
+2
+
+Inconnue
+
+Caduc
+
 historique
+Annulé par décision de la Cour historique
+constitutionnelle
+du 05.01.2016 (FAO 12.01.2016)
 
 Introduction
 
@@ -1061,17 +1070,6 @@ historique
 Abrogation
 
 historique
-
-25
-26
-
-1
-
-26
-
-2
-
-Inconnue
 
 30
 
@@ -1195,12 +1193,11 @@ Introduction
 
 historique
 
-48a
-
 Introduction
 
 historique
 
+48a
 49
 
 1
@@ -1326,6 +1323,34 @@ Actes liés
 
 Art.
 2
+
+Alinéa(s)
+2
+
+935.31.1-03
+
+En vigueur le
+
+modif. en
+bloc le 16.12.2015
+
+Etat
+Modification
+
+(RA/FAO 12.01.2016)
+
+historique
+
+ev le 02.01.2016
+
+(RA/FAO 12.01.2016)
+Actes liés
+
+Cette modiﬁcation entre en vigueur le 01.01.2016, cependant en raison d'un bug informatique, la date du 02.01.2016 est indiquée. Par ailleurs, cette
+modiﬁcation résulte de l'arrêté du 16 décembre 2015 sur l'adaptation terminologique suite à la réorganisation du Service de l'agriculture
+(RSVM 172.215.1.1).
+Art.
+7
 
 Alinéa(s)
 2
