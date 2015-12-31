@@ -3,20 +3,22 @@ jurisdiction: "GL"
 number: "VII B/1/4"
 title: "Verordnung über den Vollzug der Raumentwicklungs- und Baugesetzgebung"
 lang: "de"
-version: "2014-09-01"
-source: "https://www.lexfind.ch/tolv/33528/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/33530/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6830"
 format: "pdf"
 ---
 
 VII B/1/4
 Verordnung über den Vollzug der Raumentwicklungsund Baugesetzgebung *
-Vom 7. Juni 2011 (Stand 1. September 2014)
+(Raumentwicklungs- und Baugesetzgebungsvollzugsverordnung, RBGVV)
+Vom 7. Juni 2011 (Stand 1. Januar 2016)
 
 Der Regierungsrat,
-gestützt auf die Artikel 60 Absatz 3, 62 Absatz 2, 67 Absatz 2, 68 Absatz 4,
+gestützt auf Artikel 60 Absatz 3, 62 Absatz 2, 67 Absatz 2, 68 Absatz 4,
 70 Absatz 3 des Raumentwicklungs- und Baugesetzes vom 2. Mai 2010
-(RBG)1) sowie die Artikel 65 Absatz 1, 72, 81 Absatz 1, 87 und 90 der Bauverordnung vom 23. Februar 20112),
+(RBG)1), Artikel 65 Absatz 1, 72, 81 Absatz 1, 87 und 90 der Bauverordnung
+vom 23. Februar 20112) sowie Artikel 15 und 16 Absatz 2 des Bundesgesetzes über Zweitwohnungen vom 20. März 2015 3), *
 verordnet:
 
 1. Zuständigkeiten
@@ -43,7 +45,8 @@ Bauten ausserhalb der Bauzonen
 
 1
 
-Zuständig für die Zustimmung bei Bauvorhaben ausserhalb Bauzonen gemäss den Artikeln 62 und 67 Absatz 2 RBG ist das Departement.
+Zuständig für die Zustimmung bei Bauvorhaben ausserhalb Bauzonen
+gemäss den Artikeln 62 und 67 Absatz 2 RBG ist das Departement.
 Art. 4
 
 Waldabstand und Gewässerabstand
@@ -56,9 +59,11 @@ Gewässerraum nach Artikel 54 Absatz 3 RBG ist das Departement. *
 
 1)
 2)
+3)
 
 GS VII B/1/1
 GS VII B/1/2
+Zweitwohnungsgesetz, SR 702.
 
 SBE XII/2 140
 
@@ -95,7 +100,8 @@ c.
 die Grundrisse aller Stockwerke, des Kellers und des Dachgeschosses
 und die zur Klarlegung erforderlichen Schnitte im Massstab 1:100;
 d.
-die Fassadenpläne im Massstab 1:100 mit genauer Angabe der Höhenlage des Erdgeschossbodens gegenüber dem bestehenden Terrain, Schnittplan mit dem Terrain sowie der neue Terrainverlauf mit Anschüttungen und Abgrabungen.
+die Fassadenpläne im Massstab 1:100 mit genauer Angabe der
+Höhenlage des Erdgeschossbodens gegenüber dem bestehenden Terrain, Schnittplan mit dem Terrain sowie der neue Terrainverlauf mit Anschüttungen und Abgrabungen.
 In Absprache mit der Baubehörde können auch Pläne im Massstab 1:200
 eingereicht werden.
 2
@@ -103,7 +109,8 @@ Bei Änderung von Bauten und Anlagen ist der Zustand vor und nach der
 beabsichtigten Änderung darzustellen.
 3
 Bei Bauten und Anlagen in Kernzonen oder in Schutzzonen ist bei den
-Fassadenplänen die unmittelbare Umgebung, insbesondere die benachbarten Gebäude, mit abzubilden. Zudem können die Gemeinden und die zuständigen Fachstellen Perspektiven oder Fotomontagen verlangen.
+Fassadenplänen die unmittelbare Umgebung, insbesondere die benachbarten Gebäude, mit abzubilden. Zudem können die Gemeinden und die
+zuständigen Fachstellen Perspektiven oder Fotomontagen verlangen.
 4
 Aus den Plänen müssen ersichtlich sein: Konstruktionsstärken, Stockwerkskoten, Raumhöhen, Treppen- und Korridorbreiten, Innenmasse und
 Zweckbestimmung der einzelnen Räume, Fenstergrössen, Umgebung bzw.
@@ -232,6 +239,20 @@ g.
 fehlende oder unzulängliche Notbeleuchtung in der Kabine,
 fehlende oder unzulängliche Puffer
 
+4a. Vollzug Zweitwohnungsgesetzgebung *
+Art. 14a * Aufsichtsbehörde
+1
+
+Die Abteilung Raumentwicklung und Geoinformation ist Aufsichtsbehörde
+nach Artikel 15 des Zweitwohnungsgesetzes.
+Art. 14b * Meldungen Grundbuchamt
+1
+
+Das Grundbuchamt meldet der für Baubewilligungen zuständigen Behörde
+eine Eigentumsübertragung nach Artikel 16 Absatz 2 des Zweitwohnungsgesetzes innert 30 Tagen.
+2
+Das Grundbuchamt kann Weisungen zum Vollzug dieser Meldungen erlassen.
+
 5. Schlussbestimmungen
 Art. 15
 
@@ -292,6 +313,56 @@ geändert
 
 SBE 2014 56
 
+26.01.2016
+
+01.01.2016
+
+Erlasstitel
+
+geändert
+
+SBE 2016 01
+
+26.01.2016
+
+01.01.2016
+
+Ingress
+
+geändert
+
+SBE 2016 01
+
+26.01.2016
+
+01.01.2016
+
+Titel 4a.
+
+eingefügt
+
+SBE 2016 01
+
+26.01.2016
+
+01.01.2016
+
+Art. 14a
+
+eingefügt
+
+SBE 2016 01
+
+26.01.2016
+
+01.01.2016
+
+Art. 14b
+
+eingefügt
+
+SBE 2016 01
+
 6
 
 VII B/1/4
@@ -317,6 +388,26 @@ geändert
 
 SBE 2014 56
 
+Erlasstitel
+
+26.01.2016
+
+01.01.2016
+
+geändert
+
+SBE 2016 01
+
+Ingress
+
+26.01.2016
+
+01.01.2016
+
+geändert
+
+SBE 2016 01
+
 Art. 4 Abs. 1
 
 03.07.2014
@@ -336,5 +427,35 @@ Art. 12 Abs. 2
 eingefügt
 
 SBE 2014 14
+
+Titel 4a.
+
+26.01.2016
+
+01.01.2016
+
+eingefügt
+
+SBE 2016 01
+
+Art. 14a
+
+26.01.2016
+
+01.01.2016
+
+eingefügt
+
+SBE 2016 01
+
+Art. 14b
+
+26.01.2016
+
+01.01.2016
+
+eingefügt
+
+SBE 2016 01
 
 7
