@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "II A/6/7"
 title: "Verordnung über die Arbeitszeit der Kantonsangestellten"
 lang: "de"
-version: "2014-09-01"
-source: "https://www.lexfind.ch/tolv/33666/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/33667/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6853"
 format: "pdf"
 ---
@@ -12,7 +12,8 @@ format: "pdf"
 II A/6/7
 Verordnung über die Arbeitszeit der
 Kantonsangestellten *
-Vom 28. September 2004 (Stand 1. September 2014)
+(Arbeitszeitverordnung, AZV)
+Vom 28. September 2004 (Stand 1. Januar 2016)
 
 Der Regierungsrat,
 gestützt auf Artikel 29 des Gesetzes über das Personalwesen 1),
@@ -60,16 +61,15 @@ a.
 von 08.00 bis 11.15 Uhr;
 b.
 von 14.00 bis 16.30 Uhr.
-Art. 5
+Art. 4a *
 
-Sollzeit
+Schalteröffnungszeiten
 
 1
 
-Die Sollzeit ist die auf einen Monat bzw. ein Jahr aufgerechnete Summe
-der täglichen Normalarbeitszeit; sie wird jeweils im Voraus errechnet und
-bekanntgegeben.
-
+Die Schalter sind von Montag bis Freitag zwischen 08.00 Uhr und
+12.00 Uhr und zwischen 13.30 Uhr und 17.00 Uhr besetzt, am Donnerstag
+bis 17.30 Uhr; vor Feiertagen und öffentlichen Ruhetagen endet die Öffnungszeit um 16.30 Uhr.
 1)
 
 GS II A/6/1
@@ -79,6 +79,15 @@ SBE IX/3 160
 1
 
 II A/6/7
+Art. 5
+
+Sollzeit
+
+1
+
+Die Sollzeit ist die auf einen Monat bzw. ein Jahr aufgerechnete Summe
+der täglichen Normalarbeitszeit; sie wird jeweils im Voraus errechnet und
+bekanntgegeben.
 Art. 6
 
 Istzeit
@@ -102,10 +111,11 @@ Mittags-/Arbeitspausen
 1
 
 Die Mittagspause hat in jedem Fall mindestens 45 Minuten zu dauern.
+2
 Arbeitspausen werden als Arbeitszeit gerechnet; sie dürfen höchstens 30
 Minuten pro Tag betragen.
-2
-
+3
+Rauchpausen ausserhalb der Arbeitspausen gelten nicht als Arbeitszeit. *
 Art. 9
 
 Bezahlte Abwesenheiten
@@ -117,22 +127,39 @@ Krankheit, Unfall, Aus- und Weiterbildung im Interesse des Arbeitgebers,
 Teilnahme an Tagungen, Ferien und Urlaube usw.) wird die tägliche Normalarbeitszeit angerechnet.
 2
 Dauert die tatsächlich geleistete Arbeitszeit länger, kann diese mit Zustimmung des Vorgesetzten angerechnet werden.
+Art. 9a *
+
+Teilnahme an Personalanlässen
+
+1
+
+Bei Personalanlässen (Betriebsausflug) wird die tägliche Normalarbeitszeit
+angerechnet; Mitarbeiterinnen und Mitarbeiter, die daran nicht teilnehmen,
+beziehen entweder Ferien oder verrichten ihre Arbeit.
+2
+Die Teilnahme an Personalanlässen von kürzerer Dauer gilt innerhalb der
+Gleitzeit als Arbeitszeit und ausserhalb der Gleitzeit als Freizeit.
 Art. 10
+1
 
 Unbezahlte Abwesenheiten
 
-1
+Abwesenheiten für private Zwecke (gelegentliche Arzt- und Zahnarztbesuche, ärztlich verordnete Therapien, Apéros usw.) gelten nicht als Arbeitszeit
+und haben nach Möglichkeit ausserhalb der Blockzeit zu erfolgen. *
 
-Abwesenheiten für private Zwecke (gelegentlichen Arzt- und Zahnarztbesuch usw.) gelten nicht als Arbeitszeit und haben nach Möglichkeit ausserhalb der Blockzeit zu erfolgen.
+2
 
+II A/6/7
 2. Gleitende Arbeitszeit
 Art. 11
-1
 
 Gleitzeit
 
+1
+
 Während der Gleitzeit können Arbeitsbeginn, Mittagspause und Arbeitsende frei gewählt werden, sofern sich aus betrieblichen Gründen, wie z. B.
-Schalter- und Telefondienst oder Teamarbeit, keine andere Regelung als nötig erweist.
+Schalter- und Telefondienst oder Teamarbeit, keine andere Regelung als
+nötig erweist.
 2
 Die Gleitzeit ist wie folgt festgelegt:
 a.
@@ -141,10 +168,6 @@ b.
 von 11.15 bis 14.00 Uhr;
 c.
 von 16.30 bis 18.30 Uhr.
-
-2
-
-II A/6/7
 Art. 12
 
 Gleitzeitsaldo
@@ -183,8 +206,6 @@ Variante
 4
 5
 6
-7
-8
 
 Wochenstunden
 42
@@ -192,8 +213,6 @@ Wochenstunden
 42
 42
 42
-40
-40
 40
 
 Tagesstunden Lohn in Prozent Ausgleichstage
@@ -203,8 +222,6 @@ Tagesstunden Lohn in Prozent Ausgleichstage
 8:24
 8:24
 8:00
-8:00
-8:00
 
 100,0
 98,0
@@ -212,8 +229,6 @@ Tagesstunden Lohn in Prozent Ausgleichstage
 94,0
 92,0
 95,2
-93,2
-91,2
 
 0
 5
@@ -221,6 +236,25 @@ Tagesstunden Lohn in Prozent Ausgleichstage
 15
 20
 0
+
+3
+
+II A/6/7
+Variante
+7
+8
+
+Wochenstunden
+40
+40
+
+Tagesstunden Lohn in Prozent Ausgleichstage
+8:00
+8:00
+
+93,2
+91,2
+
 5
 10
 
@@ -237,11 +271,7 @@ Inhalt und Ausgestaltung
 1
 
 Die Jahresarbeitszeit entspricht der jährlichen Sollzeit und kann mit Zustimmung des Departements vereinbart werden.
-3
-
-II A/6/7
 2
-
 Die Verteilung der jährlichen Arbeitszeit ist im Voraus einvernehmlich festzulegen.
 3
 Die vereinbarte Jahresarbeitszeit ist während eines Kalenderjahres zu erbringen. Das Departement kann bei Bedarf ein anderes geeignetes Datum
@@ -273,14 +303,17 @@ Visum des Vorgesetzten der für die Zeiterfassung zuständigen Person bekannt.
 Der Zeiterfassung hat sich unter Vorbehalt von Sonderregelungen gemäss
 Artikel 2 das gesamte Personal zu unterziehen.
 Art. 18
+1
 
 Zeitberechnung
 
-1
-
 Die monatliche Auswertung der Zeiterfassungsjournale erfolgt durch die für
 die Zeiterfassung zuständige Person nach Ablauf der Erfassungsperiode.
+4
+
+II A/6/7
 2
+
 Ausgewertete und durch den Angestellten unterzeichnete Zeiterfassungsjournale sind vom Vorgesetzten zu visieren.
 3
 Die Zeiterfassungsjournale werden während fünf Jahren aufbewahrt.
@@ -288,19 +321,15 @@ Die Zeiterfassungsjournale werden während fünf Jahren aufbewahrt.
 Der Personaldienst ist befugt, stichprobenweise Kontrollen der Zeitjournale
 durchzuführen; er kann zusätzliche sachdienliche Unterlagen und Informationen verlangen, soweit diese für die Kontrolle geeignet und notwendig sind.
 Art. 19
-1
 
 Sanktionen
+
+1
 
 Die Nichteinhaltung der Bestimmungen dieser Verordnung kann mit dem
 Entzug des Rechts auf eines der flexiblen Arbeitszeitmodelle geahndet werden, wobei die Zeiterfassung in jedem Fall weiterhin gemäss Artikel 17 zu
 erfolgen hat. *
-
-4
-
-II A/6/7
 2
-
 Betrügerische Manipulation bei der Zeiterfassung oder vorsätzliche Fälschung der Zeiterfassungsjournale kann zudem zur fristlosen Entlassung
 führen.
 Art. 20
@@ -403,6 +432,56 @@ geändert
 
 SBE 2014 23
 
+24.03.2015
+
+01.01.2016
+
+Erlasstitel
+
+geändert
+
+SBE 2015 45
+
+24.03.2015
+
+01.01.2016
+
+Art. 4a
+
+eingefügt
+
+SBE 2015 45
+
+24.03.2015
+
+01.01.2016
+
+Art. 8 Abs. 3
+
+eingefügt
+
+SBE 2015 45
+
+24.03.2015
+
+01.01.2016
+
+Art. 9a
+
+eingefügt
+
+SBE 2015 45
+
+24.03.2015
+
+01.01.2016
+
+Art. 10 Abs. 1
+
+geändert
+
+SBE 2015 45
+
 6
 
 II A/6/7
@@ -428,6 +507,16 @@ geändert
 
 SBE 2014 23
 
+Erlasstitel
+
+24.03.2015
+
+01.01.2016
+
+geändert
+
+SBE 2015 45
+
 Art. 1 Abs. 1
 
 22.04.2014
@@ -447,6 +536,46 @@ Art. 2 Abs. 1
 geändert
 
 SBE 2014 23
+
+Art. 4a
+
+24.03.2015
+
+01.01.2016
+
+eingefügt
+
+SBE 2015 45
+
+Art. 8 Abs. 3
+
+24.03.2015
+
+01.01.2016
+
+eingefügt
+
+SBE 2015 45
+
+Art. 9a
+
+24.03.2015
+
+01.01.2016
+
+eingefügt
+
+SBE 2015 45
+
+Art. 10 Abs. 1
+
+24.03.2015
+
+01.01.2016
+
+geändert
+
+SBE 2015 45
 
 Art. 14 Abs. 1
 
