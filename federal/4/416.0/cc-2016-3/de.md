@@ -1,0 +1,94 @@
+---
+jurisdiction: "CH"
+sr: "416.0"
+eli: "https://fedlex.data.admin.ch/eli/cc/2016/3"
+title: "Bundesgesetz vom 12. Dezember 2014 über Beiträge an die Aufwendungen der Kantone für Stipendien und Studiendarlehen im tertiären Bildungsbereich (Ausbildungsbeitragsgesetz)"
+lang: "de"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/3/20160101/de/xml/fedlex-data-admin-ch-eli-cc-2016-3-20160101-de-xml-6.xml"
+format: "akn"
+---
+
+416.0
+
+Bundesgesetz*<br>*über Beiträge an die Aufwendungen <br>der Kantone für Stipendien und Studiendarlehen <br>im tertiären Bildungsbereich
+
+(Ausbildungsbeitragsgesetz)
+
+vom 12. Dezember 2014 (Stand am 1. Januar 2016)
+
+Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
+
+gestützt auf Artikel 66 Absatz 1 der Bundesverfassung[^1], <br>nach Einsicht in die Botschaft des Bundesrates vom 26. Juni 2013[^2],
+
+beschliesst:
+
+# 1. Abschnitt: Allgemeine Bestimmungen
+
+###### Art. 1 Gegenstand, Geltungsbereich und Zweck
+
+<sup>1</sup>
+
+Dieses Gesetz regelt:
+
+- a. die Ausrichtung der Beiträge des Bundes an die Aufwendungen der Kantone für Stipendien und Studiendarlehen an Studierende von Hochschulen und anderen Institutionen des Hochschulbereichs, an Studierende von höheren Fachschulen und an Teilnehmende der Vorbereitungskurse für eidgenössische Berufs- und höhere Fachprüfungen (tertiärer Bildungsbereich);
+- b. die Unterstützung von Massnahmen der interkantonalen Harmonisierung der Stipendien und Studiendarlehen durch den Bund.
+
+<sup>2</sup> Mit diesem Gesetz will der Bund die Ausbildung im tertiären Bildungsbereich und die interkantonale Harmonisierung der Stipendien und Studiendarlehen in diesem Bereich fördern.
+
+###### Art. 2 Begriffe
+
+In diesem Gesetz bedeuten:
+
+- a. *Ausbildungsbeiträge:* Stipendien und Studiendarlehen;
+- b. *Stipendien:* einmalige oder wiederkehrende Geldleistungen, die für die Ausbildung ausgerichtet werden und die nicht zurückbezahlt werden müssen;
+- c. *Studiendarlehen:* einmalige oder wiederkehrende Geldleistungen, die für die Ausbildung ausgerichtet werden und die zurückbezahlt werden müssen.
+
+# 2. Abschnitt: Bundesbeiträge
+
+###### Art. 3 Grundsatz
+
+Der Bund gewährt den Kantonen im Rahmen der bewilligten Kredite Beiträge an ihre jährlichen Aufwendungen für Ausbildungsbeiträge im tertiären Bildungsbereich.
+
+###### Art. 4 Voraussetzungen
+
+Der Bund gewährt den Kantonen Beiträge, soweit sie mit ihren Ausbildungsbeiträgen für den tertiären Bildungsbereich die Bestimmungen der Artikel 3, 5‒14 und 16 der Interkantonalen Vereinbarung zur Harmonisierung von Ausbildungsbeiträgen in der Fassung vom 18. Juni 2009[^3] einhalten.
+
+###### Art. 5 Verteilung
+
+Der Kredit des Bundes für Ausbildungsbeiträge wird den einzelnen Kantonen in pauschalisierter Form nach Massgabe ihrer Wohnbevölkerung ausgerichtet.
+
+# 3. Abschnitt: Unterstützung der interkantonalen Harmonisierung und Statistik
+
+###### Art. 6 Unterstützung der interkantonalen Harmonisierung
+
+<sup>1</sup> Der Bund kann sich im Rahmen der bewilligten Kredite an Massnahmen zur interkantonalen Harmonisierung der Ausbildungsbeiträge beteiligen.
+
+<sup>2</sup> Die Leistungen des Bundes dürfen nicht höher sein als die gesamthaften Leistungen der Kantone.
+
+###### Art. 7 Statistik
+
+Die Kantone stellen dem Bund für die Erstellung einer jährlichen gesamtschweizerischen Statistik ihre Daten über die Ausrichtung ihrer Ausbildungsbeiträge zur Verfügung.
+
+# 4. Abschnitt: Schlussbestimmungen
+
+###### Art. 8 Aufhebung eines anderen Erlasses
+
+Das Ausbildungsbeitragsgesetz vom 6. Oktober 2006[^4] wird aufgehoben.
+
+###### Art. 9 Referendum und Inkrafttreten
+
+<sup>1</sup> Dieses Gesetz untersteht dem fakultativen Referendum.
+
+<sup>2</sup> Es ist im Bundesblatt zu publizieren, sobald die Volksinitiative «Stipendieninitiative» zurückgezogen oder abgelehnt[^5] worden ist.
+
+<sup>3</sup> Der Bundesrat bestimmt das Inkrafttreten.
+
+Datum des Inkrafttretens: 1. Januar 2016[^6]
+
+[^1]: SR 101
+[^2]: BBl 2013 5515
+[^3]: www.edk.ch > Dokumentation > Offizielle Texte > Rechtssammlung der EDK
+[^4]: [AS 2007 5871]
+[^5]: Die Volksinitiative ist in der Volksabstimmung vom 14. Juni 2015 abgelehnt worden (BBl 2015 6313).
+[^6]: BRB vom 11. Dez. 2015
