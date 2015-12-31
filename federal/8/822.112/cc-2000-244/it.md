@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/244"
 title: "Ordinanza 2 del 10 maggio 2000 concernente la legge sul lavoro (OLL 2) (Disposizioni speciali per determinate categorie di aziende e di lavoratori)"
 short: "OLL 2"
 lang: "it"
-version: "2015-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/244/20150701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-244-20150701-it-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/244/20160101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-244-20160101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ concernente la legge sul lavoro
 (OLL 2)
 (Disposizioni speciali per determinate categorie di aziende
 e di lavoratori)
-del 10 maggio 2000 (Stato 1° luglio 2015)
+del 10 maggio 2000 (Stato 1° gennaio 2016)
 
 Il Consiglio federale svizzero,
 visto l’articolo 27 della legge del 13 marzo 19641 sul lavoro (legge),
@@ -773,17 +773,17 @@ servizi esclusivamente telefonici, forniscono servizi commerciali come il telema
 3 Sono considerate centrali telefoniche le aziende che forniscono telefonicamente
 
 informazioni, ricevono e trasmettono chiamate e ordini mediante una centrale.
-Art. 34
+Art. 3437
 
-Banche, commercio di valori mobiliari, borse e loro società fondate
-in comune
+Banche, commercio di valori mobiliari, infrastrutture del mercato
+finanziario e loro società fondate in comune
 
-Ai lavoratori occupati nelle banche, nel commercio di valori mobiliari, nelle borse e
-nelle loro società fondate in comune si applica l’articolo 4 per tutta la notte e per i
-giorni festivi legali che cadono in un giorno lavorativo, sempreché il lavoro notturno
-e festivo siano necessari per garantire senza interruzione il funzionamento dei sistemi del traffico dei pagamenti, del commercio di valori mobiliari e degli svolgimenti
-delle transazioni internazionali.
-Art. 3537
+Ai lavoratori occupati nelle banche, nel commercio di valori mobiliari, nelle infrastrutture del mercato finanziario e nelle loro società fondate in comune si applica
+l’articolo 4 per tutta la notte e per i giorni festivi legali che cadono in un giorno
+lavorativo, sempreché il lavoro notturno e festivo siano necessari per garantire senza
+interruzione il funzionamento dei sistemi del traffico dei pagamenti, del commercio
+di valori mobiliari e degli svolgimenti delle transazioni internazionali.
+Art. 3538
 
 Teatri permanenti
 
@@ -811,9 +811,12 @@ fuori sede si applica l’articolo 4 capoverso 1 per la notte fino alle 03.00.
 d’opera, d’operetta, di balletto e commedie musicali.
 
 37
+38
 
 12
 
+Nuovo testo giusta il n. 10 dell’all. 1 all’O del 25 nov. 2015 sull’infrastruttura finanziaria,
+in vigore dal 1° gen. 2016 (RU 2015 5413).
 Nuovo testo giusta il n. I dell’O del 27 nov. 2009, in vigore dal 1° gen. 2010
 (RU 2009 6549).
 
@@ -840,7 +843,7 @@ Circhi
 
 1 Ai circhi e ai lavoratori in essi occupati si applicano l’articolo 4 per tutta la notte e
 
-tutta la domenica, nonché gli articoli 8 capoverso 1, 9, 10 capoverso 3, 12 capoverso 2, 13 e 14 capoverso 1.38
+tutta la domenica, nonché gli articoli 8 capoverso 1, 9, 10 capoverso 3, 12 capoverso 2, 13 e 14 capoverso 1.39
 2 Gli articoli 4 capoverso 1 e 10 capoverso 3 sono applicabili soltanto qualora il
 
 lavoro notturno sia necessario per montare e smontare le tende, per curare gli animali e per effettuare gli spostamenti.
@@ -865,13 +868,13 @@ Impianti sportivi e per il tempo libero
 1 Ai lavoratori occupati nella manutenzione di impianti sportivi e per il tempo libero
 
 e nel servizio, nell’assistenza e nell’istruzione della clientela si applicano l’articolo 4
-per tutta la notte e tutta la domenica, nonché gli articoli 8 capoverso 1, 10 capoverso 3, 12 capoverso 2 e 14 capoverso 1.39
+per tutta la notte e tutta la domenica, nonché gli articoli 8 capoverso 1, 10 capoverso 3, 12 capoverso 2 e 14 capoverso 1.40
 2 Gli articoli 4 capoverso 1 e 10 capoverso 3 sono applicabili soltanto qualora il
 
 lavoro notturno sia necessario per la manutenzione degli impianti.
 
-38
 39
+40
 
 Nuovo testo giusta il n. I dell’O del 18 mag. 2004, in vigore dal 1° lug. 2004
 (RU 2004 3045).
@@ -889,14 +892,14 @@ Impianti di risalita
 
 1 Agli impianti di risalita e ai lavoratori in essi occupati per l’esercizio e la manuten-
 
-zione si applicano l’articolo 4 per tutta la notte e tutta la domenica, nonché gli articoli 8 capoverso 1, 12 capoverso 2, 13 e 14 capoverso 1.40
+zione si applicano l’articolo 4 per tutta la notte e tutta la domenica, nonché gli articoli 8 capoverso 1, 12 capoverso 2, 13 e 14 capoverso 1.41
 2 L’articolo 4 capoverso 1 è applicabile soltanto qualora il lavoro notturno sia neces-
 
 sario per la manutenzione degli impianti.
 3 Sono considerate impianti di risalita le aziende che non sono titolari di una conces-
 
 sione federale e che gestiscono impianti per il trasporto di persone.
-Art. 4241
+Art. 4242
 
 Campeggi
 
@@ -915,7 +918,7 @@ la notte e tutta la domenica, nonché gli articoli 12 capoverso 1 e 13.
 
 taggio, per il servizio agli stand e alle casse nonché per la manutenzione si applicano
 l’articolo 4 per tutta la notte e tutta la domenica, nonché gli articoli 7 capoverso 1,
-12 capoverso 1 e 13.42
+12 capoverso 1 e 13.43
 3 L’articolo 4 capoverso 1 è applicabile soltanto qualora il lavoro notturno sia neces-
 
 sario per il montaggio e lo smontaggio delle installazioni e degli stand nonché per la
@@ -926,7 +929,7 @@ manifestazioni d’informazione politica, culturale o scientifica.
 5 Sono considerate aziende per fiere le aziende che organizzano manifestazioni per
 
 espositori che presentano e vendono i loro prodotti.
-Art. 43a43
+Art. 43a44
 
 Aziende che forniscono servizi destinati a manifestazioni
 
@@ -934,10 +937,10 @@ Aziende che forniscono servizi destinati a manifestazioni
 
 occupati si applicano l’articolo 4 per tutta la notte e tutta la domenica, nonché gli
 articoli 7 capoverso 1, 10 capoverso 4, 11, 12 capoverso 1 e 13, purché il lavoro
-40
 41
 42
 43
+44
 
 14
 
@@ -974,7 +977,7 @@ e la manutenzione tecnica si applicano l’articolo 4 capoverso 2 per tutta la d
 2 Sono considerati musei e aziende d’esposizione le aziende che organizzano esposi-
 
 zioni culturali.
-Art. 4544
+Art. 4545
 
 Personale di sorveglianza e di guardia
 
@@ -992,15 +995,15 @@ Personale a terra della navigazione aerea
 
 1 Al personale a terra della navigazione aerea si applicano l’articolo 4, per tutta la
 
-notte, tutta la domenica e per il lavoro continuo, nonché gli articoli 5, 10 capoverso 3, 12 capoverso 1bis e 13.45
+notte, tutta la domenica e per il lavoro continuo, nonché gli articoli 5, 10 capoverso 3, 12 capoverso 1bis e 13.46
 2 Gli articoli 5 e 10 capoverso 3 si applicano soltanto per evitare o eliminare pertur-
 
 bazioni nei servizi di volo.
 3 Per personale a terra della navigazione aerea si intendono i lavoratori che forni-
 
 scono prestazioni volte a garantire il buon funzionamento dei servizi di volo.
-44
 45
+46
 
 Nuovo testo giusta il n. I dell’O del 18 mag. 2004, in vigore dal 1° lug. 2004
 (RU 2004 3045).
@@ -1010,7 +1013,7 @@ Nuovo testo giusta il n. I dell’O del 14 giu. 2013, in vigore dal 1° ago. 201
 15
 
 822.112
-Art. 4846
+Art. 4847
 
 Tutela dei lavoratori
 
@@ -1062,9 +1065,9 @@ Aziende per la trasformazione di prodotti agricoli
 1 Alle aziende per la trasformazione di prodotti agricoli e ai lavoratori in esse occu-
 
 pati si applicano l’articolo 4 per tutta la notte e tutta la domenica, nonché gli articoli 5, 8 capoverso 1, 9, 10 capoverso 1, 11, 12 capoverso 1, 13 e 14 capoverso 2,
-purché una trasformazione immediata sia necessaria per evitare un notevole deterioramento della qualità dei prodotti.47
-46
+purché una trasformazione immediata sia necessaria per evitare un notevole deterioramento della qualità dei prodotti.48
 47
+48
 
 16
 
@@ -1078,7 +1081,7 @@ Nuovo testo giusta il n. I dell’O del 18 mag. 2004, in vigore dal 1° lug. 200
 L sul lavoro. O 2
 
 2 Gli articoli 5, 8 capoverso 1, 9, 10 capoverso 1 e 11 sono applicabili soltanto
-durante i periodi della raccolta per evitare un deperimento dei prodotti.48
+durante i periodi della raccolta per evitare un deperimento dei prodotti.49
 3 Sono considerate aziende per la trasformazione di prodotti agricoli le aziende che
 
 preparano, immagazzinano, trasformano, tengono in conto deposito o distribuiscono
@@ -1089,18 +1092,18 @@ Art. 53
 
 Diritto previgente: abrogazione
 
-L’ordinanza 2 del 14 gennaio 196649 per l’esecuzione della legge sul lavoro nell’industria, nell’artigianato e nel commercio (Disposizioni speciali per determinate
+L’ordinanza 2 del 14 gennaio 196650 per l’esecuzione della legge sul lavoro nell’industria, nell’artigianato e nel commercio (Disposizioni speciali per determinate
 categorie di aziende o di lavoratori) è abrogata.
-Art. 5450
+Art. 5451
 Art. 55
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° agosto 2000.
 
-48
 49
 50
+51
 
 Nuovo testo giusta il n. I dell’O del 18 mag. 2004, in vigore dal 1° lug. 2004
 (RU 2004 3045).
