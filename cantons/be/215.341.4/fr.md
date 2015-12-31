@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "215.341.4"
 title: "Einführungsverordnung zur eidgenössischen Verordnung über den Kataster der öffentlich-rechtlichen Eigentumsbeschränkungen"
 lang: "fr"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/133539/fr"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/133544/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23808"
 format: "pdf"
 ---
@@ -16,11 +16,12 @@ format: "pdf"
 Ordonnance
 portant introduction de l’ordonnance fédérale sur le cadastre des
 restrictions de droit public à la propriété foncière (OiOCRDP)
-du 18.09.2013 (état au 01.01.2014)
+du 18.09.2013 (état au 01.01.2016)
 
 Le Conseil-exécutif du canton de Berne,
 vu les articles 8, 14, 17 et 28 de l’ordonnance fédérale du 2 septembre 2009
-sur le cadastre des restrictions de droit public à la propriété foncière (OCRDP) 1),
+sur le cadastre des restrictions de droit public à la propriété foncière
+(OCRDP)1),
 sur proposition de la Direction des travaux publics, des transports et de
 l’énergie,
 arrête:
@@ -41,8 +42,8 @@ cadastre conformément à l’article 17, alinéa 2 OCRDP.
 Il met en place l’infrastructure dédiée au cadastre, inscrit au cadastre les
 données fournies par les services visés à l’article 8, alinéa 1 de la loi fédérale
 du 5 octobre 2007 sur la géoinformation (loi sur la géoinformation, LGéo) 2),
-assure la disponibilité des données ainsi que l’accès au contenu du cadastre au
-moyen d’un service de consultation.
+assure la disponibilité des données ainsi que l’accès au contenu du cadastre
+au moyen d’un service de consultation.
 Art. 3
 Extraits certifiés conformes
 1
@@ -60,9 +61,9 @@ RS 510.62
 13-80
 2)
 
-2
-
 215.341.4
+
+2
 
 Art. 4
 Services compétents en vertu de l’article 8, alinéa 1 LGéo
@@ -86,8 +87,8 @@ Direction de la justice, des affaires communales et des affaires
 ecclésiastiques pour les plans d’affectation cantonaux, y compris les
 degrés de sensibilité au bruit et les distances à la forêt,
 l’Office des ponts et chaussées de la Direction des travaux publics, des
-transports et de l’énergie pour les plans de route visés par les articles 29 à
-37 de la loi du 4 juin 2008 sur les routes (LR) 1),
+transports et de l’énergie pour les plans de route visés par les articles 29
+à 37 de la loi du 4 juin 2008 sur les routes (LR) 1),
 l’Office des eaux et des déchets de la Direction des travaux publics, des
 transports et de l’énergie pour le cadastre des sites pollués et les
 périmètres de protection des eaux souterraines,
@@ -139,16 +140,17 @@ Mise à jour du cadastre
 Le service compétent selon l’article 4 met à disposition de l’Office de
 l’information géographique les données mises à jour dans les 30 jours qui
 suivent l’entrée en force de la décision qui s’y rapporte. En présence de
-circonstances particulières, l’Office de l’information géographique peut accorder
-une prorogation de délai appropriée.
+circonstances particulières, l’Office de l’information géographique peut
+accorder une prorogation de délai appropriée.
 2
 
 L’Office de l’information géographique vérifie les données en sa possession.
-En cas de lacunes, il demande leur correction avant de les inscrire au cadastre.
+En cas de lacunes, il demande leur correction avant de les inscrire au
+cadastre.
 3
 
-L’Office de l’information géographique édicte les règles régissant les annonces
-et les publie en ligne.
+L’Office de l’information géographique édicte les règles régissant les
+annonces et les publie en ligne.
 Art. 7
 Emoluments
 1
@@ -172,15 +174,26 @@ Les autres communes procèdent à l’introduction du cadastre à partir du 1er
 janvier 2016. L’Office de l’information géographique convient avec chacune des
 communes de la date de son introduction. Cette date est soumise à
 l’approbation des services spécialisés selon l’article 5.
+3
+
+Les données pour le cadastre se fondent sur le système de référence
+planimétrique CH1903+ avec le cadre de référence MN95. *
 
 1)
 
 RSB 154.21
 
-4
-
 215.341.4
 
+4
+
+4
+
+Le cadastre des sites pollués de même que les zones et les périmètres de
+protection des eaux souterraines (annexe 1, identificateurs 116 à 119 de même
+que 131 et 132 de l’ordonnance fédérale du 21 mai 2008 sur la géoinformation
+[OGéo]1)) sont intégrés au cadastre RDPPF à partir du 1 er janvier 2016 à
+l’échelle cantonale. *
 Art. 9
 Modification d’actes législatifs
 1
@@ -191,10 +204,10 @@ Les textes législatifs suivants sont modifiés:
 
 Ordonnance du 18 octobre 1995 sur l’organisation et les tâches de la
 Direction des travaux publics, des transports et de l’énergie (Ordonnance
-d’organisation TTE, OO TTE)1):
+d’organisation TTE, OO TTE)2):
 Ordonnance du 22 février 1995 fixant les émoluments de l’administration
-cantonale (Ordonnance sur les émoluments; OEmo)2):
-Ordonnance du 6 mai 1985 sur les constructions (OC)3):
+cantonale (Ordonnance sur les émoluments; OEmo)3):
+Ordonnance du 6 mai 1985 sur les constructions (OC)4):
 
 Art. 10
 Entrée en vigueur
@@ -206,7 +219,9 @@ Berne, le 18 septembre 2013
 1)
 2)
 3)
+4)
 
+RS 510.620
 RSB 152.221.191
 RSB 154.21
 RSB 721.1
@@ -222,10 +237,14 @@ le chancelier: Auer
 Tableau des modifications par date de décision
 Décision
 18.09.2013
+11.11.2015
+11.11.2015
 
 Entrée en
 vigueur
 01.01.2014
+01.01.2016
+01.01.2016
 
 Elément
 
@@ -234,14 +253,20 @@ Modification
 Référence ROB
 
 Texte législatif
+Art. 8 al. 3
+Art. 8 al. 4
 
 première version
+introduit
+introduit
 
 13-80
-
-6
+15-95
+15-95
 
 215.341.4
+
+6
 
 Tableau des modifications par disposition
 Elément
@@ -249,17 +274,27 @@ Elément
 Décision
 
 Texte législatif
+Art. 8 al. 3
+Art. 8 al. 4
 
 18.09.2013
+11.11.2015
+11.11.2015
 
 Entrée en
 vigueur
 01.01.2014
+01.01.2016
+01.01.2016
 
 Modification
 
 Référence ROB
 
 première version
+introduit
+introduit
 
 13-80
+15-95
+15-95
