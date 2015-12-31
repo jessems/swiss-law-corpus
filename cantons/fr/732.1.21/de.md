@@ -1,20 +1,20 @@
 ---
 jurisdiction: "FR"
 number: "732.1.21"
-title: "Verordnung über den Ansatz der Prämien und der Zuschlagsprämien der Gebäudeversicherung für 2015"
+title: "Verordnung über den Ansatz der Prämien und der Zuschlagsprämien der Gebäudeversicherung für 2016"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/22616/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/22617/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5157"
 format: "pdf"
 ---
 
 732.1.21
 Verordnung
-vom 10. Dezember 2014
+vom 30. November 2015
 
 über den Ansatz der Prämien und der Zuschlagsprämien
-der Gebäudeversicherung für 2015
+der Gebäudeversicherung für 2016
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf die Artikel 45 ff. des Gesetzes vom 6. Mai 1965 über die
@@ -26,26 +26,26 @@ Gebäudeversicherung (KGV);
 in Erwägung:
 Gemäss Artikel 45 des Gesetzes vom 6. Mai 1965 über die Versicherung
 der Gebäude gegen Brand und andere Schäden bezieht die KGV von den
-Versicherten eine jährliche Prämie sowie einen Beitrag in Promille des
+Versicherten eine jährliche Prämie und einen Beitrag in Promille des
 versicherten Wertes, deren Ansatz je nach Gebäudeklasse und
 Spezialrisiken variiert.
 Laut Artikel 46 werden die Gebäude gemäss den unterschiedlichen
 Brandgefahren, denen sie je nach Eigenschaften der verwendeten
 Materialien ausgesetzt sind, in drei Versicherungsklassen eingeteilt.
 Artikel 47 bestimmt, dass die Eigentümer von Gebäuden mit Spezialrisiken
-eine Zuschlagsprämie sowie einen Beitrag entrichten müssen. Das
+eine Zuschlagsprämie und einen Beitrag entrichten müssen. Das
 Verzeichnis dieser Risiken und die entsprechenden Zuschlagsprämien
 wurden 1971 mit Beschluss des Staatsrats festgelegt.
-Für 2015 ist keine Änderung der Prämienansätze vorgesehen. Die
-Prämienansätze und die Beiträge für 2015 bleiben gegenüber 2014
+Für 2016 ist keine Erhöhung der Prämienansätze vorgesehen. Die
+Prämienansätze und die Beiträge für 2016 bleiben gegenüber 2015
 unverändert:
 a) für die Gebäude der Klasse 1 (unbrennbar)
 b) für die Gebäude der Klasse 2 (gemischt)
 c) für die Gebäude der Klasse 3 (brennbar)
 
-2014
-
 2015
+
+2016
 
 0,42 ‰
 0,52 ‰
@@ -60,16 +60,16 @@ c) für die Gebäude der Klasse 3 (brennbar)
 732.1.21
 Der Verwaltungsrat der KGV beantragt zudem, die Ansätze der
 Zuschlagsprämien, die im Staatsratsbeschluss vom 19. Oktober 1971
-festgelegt sind, für 2015 beizubehalten und die Prämie und den Beitrag auf
-mindestens 10 Franken festzusetzen; dieser Betrag deckt die Prämie, den
-Beitrag für die Verhütung, die Verwaltungskosten der Police und den
-Eidgenössischen Stempel ab.
+festgelegt sind, für 2016 beizubehalten und die Prämie und den Beitrag auf
+mindestens 10 Franken festzusetzen; in diesem Betrag sind die Prämie, der
+Beitrag für die Verhütung, die Verwaltungskosten der Police und der
+Eidgenössische Stempel enthalten.
 Auf Antrag der Sicherheits- und Justizdirektion,
 
 beschliesst:
 Art. 1
 Die Prämienansätze der Versicherung der Gebäude gegen Brand und andere
-Schäden und der Beitrag für die Verhütung werden für das Jahr 2015 wie
+Schäden und der Beitrag für die Verhütung werden für das Jahr 2016 wie
 folgt festgesetzt:
 a) für die Gebäude der Klasse 1 (unbrennbar)
 0,42 ‰
@@ -83,12 +83,12 @@ bisher nach dem Beschluss vom 19. Oktober 1971 betreffend die Ansätze
 der Zuschlagsprämien der Brandversicherung für Spezialrisiken.
 Art. 3
 Die Prämie und der Beitrag werden auf mindestens 10 Franken festgesetzt;
-dieser Betrag deckt ebenfalls die Verwaltungskosten der Police und den
-Eidgenössischen Stempel ab.
+in diesem Betrag sind ebenfalls die Verwaltungskosten der Police und der
+Eidgenössische Stempel enthalten.
 Art. 4
 Die Prämien und Zuschlagsprämien sowie die Beiträge werden vom
-1. Januar bis zum 31. März 2015 erhoben.
+1. Januar bis 31. März 2016 erhoben.
 Art. 5
-Diese Verordnung tritt am 1. Januar 2015 in Kraft.
+Diese Verordnung tritt am 1. Januar 2016 in Kraft.
 
 2
