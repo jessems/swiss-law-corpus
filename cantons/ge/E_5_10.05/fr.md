@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 5 10.05"
 title: "Règlement sur la communication électronique"
 lang: "fr"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/179694/fr"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/179695/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31849"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Tableau historique
 du 3 février 2010
 (Entrée en vigueur : 1 er janvier 2010)
 
-Le CONSEIL D’ETAT de la République et canton de Genève,
+Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu l’article 18A de la loi sur la procédure administrative, du 12 septembre 1985,
 arrête :
 
@@ -108,23 +108,15 @@ a) Internet;
 b) courrier électronique;
 c) télécopie.
 2 Elles sont soumises à une identification simplifiée.
-Art. 15 Buvette temporaire
-1 En ce qui concerne les buvettes temporaires au sens de l’article 17, alinéa 1, lettre I, de la loi sur la restauration, le débit de boissons et l’hébergement, du 17 décembre 1987, une
-demande d’autorisation respectivement une décision au sens des articles 4, 13, 15 et 70 de la loi sur la restauration, le débit de boissons et l’hébergement, du 17 décembre 1987, et
-des articles 4 et 8 du règlement d’exécution de la loi sur la restauration, le débit de boissons et l’hébergement, du 31 août 1988, peuvent s’effectuer selon les modes de communication
-suivants :
+Art. 15 Evénements de divertissement public d’importance cantonale et buvettes exploitées durant ces événements (1)
+1 Les requêtes et décisions relatives à l’exploitation d’événements de divertissement public d’importance cantonale et de buvettes exploitées lors de ces événements au sens des
+articles 3, lettres e et l, de la loi sur la restauration, le débit de boissons, l’hébergement et le divertissement, du 19 mars 2015, et 52, alinéa 1, de son règlement d’exécution, du 28
+octobre 2015, peuvent s’effectuer selon les modes de communication suivants : (1)
 a) Internet;
 b) courrier électronique;
 c) télécopie.
 2 Elles sont soumises à une identification simplifiée.
-Art. 16 Spectacles et divertissements
-1 Une demande d’autorisation respectivement une décision au sens des articles 17, 20, alinéa 2, 21, alinéas 1, 2 et 3, 22, alinéa 2, et 34 de la loi sur les spectacles et les
-divertissements, du 4 décembre 1992, et des articles 4, 8, 10, 15, 16, 22, 23 et 25 du règlement concernant les spectacles et divertissements, du 11 août 1993, peuvent s’effectuer
-selon les modes de communication suivants :
-a) Internet;
-b) courrier électronique;
-c) télécopie.
-2 Elles sont soumises à une identification simplifiée.
+Art. 16(1)
 Art. 17 Loteries et paris professionnels
 1 Une demande d’autorisation respectivement une décision au sens des articles 2, 3, 4, 5, 6, 7, 15, 18 et 20 du règlement d’exécution de la loi fédérale sur les loteries et les paris
 professionnels, ainsi que sur la perception du droit des pauvres, du 9 mai 1952, peuvent s’effectuer selon les modes de communication suivants :
@@ -152,10 +144,17 @@ E 5 10.05
 
 R sur la communication électronique
 
-Modification : néant
-
 Date d'adoption
-03.02.2010
 
 Entrée en vigueur
+
+03.02.2010
+
 01.01.2010
+
+28.10.2015
+
+01.01.2016
+
+Modifications :
+1. n.t. : 15 (note), 15/1 phr. 1; a. : 16
