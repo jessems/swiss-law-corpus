@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "637.20"
 title: "Loi concernant la répartition de la part du canton au produit de l'impôt fédéral direct"
 lang: "fr"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/57474/fr"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/57475/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10880"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ de l'impôt fédéral direct (LRIFD)
 
 Etat au
 er
-1 janvier 2015
+1 janvier 2016
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 sur la proposition du Conseil d'Etat, du 10 mai 1995,
@@ -118,6 +118,16 @@ lettre b, est diminuée du montant du solde du fonds destiné aux réformes de
 structures des communes, valeur au 31 décembre 2013, qui est transféré au
 fonds d'aide aux communes.
 
+Modification temporaire selon la loi du 1er décembre 201512)
+1
+
+L’attribution au fonds d’aide aux communes de 4,0% du produit brut de la part
+du canton à l’impôt fédéral direct prévu à l’article premier, lettre b, de la
+présente loi est réduite à 2,5% durant l’année 2016.
+2
+
+Le montant correspondant à cette réduction est attribué à l’Etat.
+
 7)
 
 er
@@ -130,6 +140,8 @@ FO 2007 N° 86
 FO 2009 N° 49
 11)
 FO 2013 N° 51
+12)
+FO 2015 N° 50
 8)
 
 2
