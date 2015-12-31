@@ -4,8 +4,8 @@ sr: "632.911"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/159"
 title: "Ordonnance du 16 mars 2007 fixant les droits de douane préférentiels en faveur des pays en développement (Ordonnance sur les préférences tarifaires)"
 lang: "fr"
-version: "2015-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/159/20150101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-159-20150101-fr-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/159/20160101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-159-20160101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ en faveur des pays en développement
 632.911
 
 (Ordonnance sur les préférences tarifaires)
-du 16 mars 2007 (Etat le 1er janvier 2015)
+du 16 mars 2007 (Etat le 1er janvier 2016)
 
 Le Conseil fédéral suisse,
 vu l’art. 1, al. 1, de la loi du 9 octobre 1981 sur les préférences tarifaires1,
@@ -46,13 +46,10 @@ duits originaires de pays en développement.
 2 Ils ne sont octroyés que sur présentation des preuves de l’origine conformément
 
 aux dispositions de l’ordonnance du 30 mars 2011 relative aux règles d’origine3.
-Art. 44
+3 Les taux fixés dans l’annexe 1 de l’ordonnance du 18 novembre 2015 sur la réduc-
 
-Contingents tarifaires
-
-1 Les marchandises dont le volume d’importation annuel à des conditions préféren-
-
-tielles est limité (contingents tarifaires) sont indiquées à l’annexe 2.5
+tion temporaire des droits de douane sur les textiles4 sont applicables aux textiles
+énumérés dans cette même annexe.5
 
 RO 2007 875
 1
@@ -63,22 +60,28 @@ RS 632.10
 RS 946.39. Le renvoi a été adapté en application de l’art. 12 al. 2 de la L du 18 juin 2004
 sur les publications officielles (RS 170.512).
 4
-Nouvelle teneur selon le ch. I de l’O du 7 déc. 2007, en vigueur depuis le 1er janv. 2008
-(RO 2007 7053).
+RS 632.102.1
 5
-Nouvelle teneur selon le ch. I de l’O du 25 mars 2009, en vigueur depuis le 1er avr. 2009
-(RO 2009 1149).
+Introduit par le ch. 1 de l’annexe 2 à l’O du 18 nov. 2015 sur la réduction temporaire des
+droits de douane sur les textiles, en vigueur du 1er janv. 2016 au 31 déc. 2019
+(RO 2015 4935).
 
 1
 
 632.911
+Art. 46
 
 Tarifs douaniers
 
+Contingents tarifaires
+
+1 Les marchandises dont le volume d’importation annuel à des conditions préféren-
+
+tielles est limité (contingents tarifaires) sont indiquées à l’annexe 2.7
 2 En cas de pénurie sur le marché intérieur, le Département fédéral de l’économie, de
 
-la formation et de la recherche (DEFR)6 peut relever temporairement le contingent
-tarifaire pour les produits des numéros 1701.1300/1400 du tarif7, après avoir consulté les milieux concernés.
+la formation et de la recherche (DEFR)8 peut relever temporairement le contingent
+tarifaire pour les produits des numéros 1701.1300/1400 du tarif9, après avoir consulté les milieux concernés.
 3 Le DEFR peut baisser et relever le contingent tarifaire pour les produits du numéro
 
 du tarif 1701.9999, après avoir consulté les milieux concernés, si les prix intérieurs
@@ -106,13 +109,37 @@ en développement plus avancés si leur octroi conduit ou risque de conduire à 
 2 La suspension des préférences tarifaires suppose que le pays visé soit compétitif
 dans le commerce international dans une section de la nomenclature figurant en
 annexe de la Convention internationale du 14 juin 1983 sur le Système harmonisé de
-désignation et de codification des marchandises (SH)8 (nomenclature). Un pays est
+désignation et de codification des marchandises (SH)10 (nomenclature). Un pays est
 réputé compétitif dans le commerce international lorsque sa part aux exportations
 mondiales dans la section concernée dépasse 3,25 pour cent; la valeur moyenne des
 exportations pendant les trois dernières années est déterminante.
 3 Pour un même pays, les préférences tarifaires peuvent être suspendues pour les
 
 marchandises de plusieurs sections du SH.
+6
+7
+8
+
+9
+10
+
+2
+
+Nouvelle teneur selon le ch. I de l’O du 7 déc. 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 7053).
+Nouvelle teneur selon le ch. I de l’O du 25 mars 2009, en vigueur depuis le 1er avr. 2009
+(RO 2009 1149).
+La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de
+l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a
+été tenu compte de cette mod. dans tout le texte.
+Nouveaux numéros selon le ch. 11 de l’annexe 3 à l’O du 22 juin 2011 modifiant le tarif
+des douanes, en vigueur depuis le 1er janv. 2012 (RO 2011 3331).
+RS 0.632.11
+
+O sur les préférences tarifaires
+
+632.911
+
 4 Les
 
 préférences tarifaires suspendues en vertu de l’al. 1 sont mentionnées à
@@ -126,24 +153,6 @@ Régime spécial en faveur des pays les moins avancés
 de produits originaires des pays les moins avancés (PMA)
 (annexe 1, colonne C) est exempte de droits de douane.
 
-6
-
-7
-8
-
-2
-
-La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de
-l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a
-été tenu compte de cette mod. dans tout le texte.
-Nouveaux numéros selon le ch. 11 de l’annexe 3 à l’O du 22 juin 2011 modifiant le tarif
-des douanes, en vigueur depuis le 1er janv. 2012 (RO 2011 3331).
-RS 0.632.11
-
-O sur les préférences tarifaires
-
-632.911
-
 2 Sont assimilés aux PMA des pays qui ont adhéré à une initiative internationale de
 
 désendettement à laquelle la Suisse participe et qui ne sont pas encore désendettés
@@ -154,7 +163,7 @@ Coopération administrative
 
 1 L’entraide administrative et la coopération administrative sont régies par les art. 38
 
-à 45 de l’ordonnance du 30 mars 2011 relative aux règles d’origine9.
+à 45 de l’ordonnance du 30 mars 2011 relative aux règles d’origine11.
 2 Le DEFR peut suspendre toutes les préférences tarifaires octroyées à un pays
 
 bénéficiaire si celui-ci n’accorde pas sa coopération administrative en matière de
@@ -186,41 +195,40 @@ octroyées aux termes de l’art. 6.
 4 Le Conseil fédéral présente un rapport à l’Assemblée fédérale sur les mesures
 
 prises au titre de l’al. 1. conformément à l’art. 10, al. 4, de la loi fédérale du 25 juin
-1982 sur les mesures économiques extérieures10.
-Art. 9
+1982 sur les mesures économiques extérieures12.
 
-Abrogation du droit en vigueur
-
-L’ordonnance du 29 janvier 1997 fixant les droits de douane préférentiels en faveur
-des pays en développement11 est abrogée.
-
-9
-10
 11
+12
 
 RS 946.39. Le renvoi a été adapté en application de l’art. 12 al. 2 de la Loi du 18 juin
 2004 sur les publications officielles (RS 170.512).
 RS 946.201
-[RO 1997 466, 1998 2679, 1999 1694 3584, 2001 720 2387 3380, 2002 740 ch. III 2,
-2004 1427 4707, 2005 581 2291, 2006 797 867 annexe ch. 4 2995 annexe 4 ch. II 9 5751]
 
 3
 
 632.911
+Art. 9
 
 Tarifs douaniers
 
-Art. 1012
+Abrogation du droit en vigueur
+
+L’ordonnance du 29 janvier 1997 fixant les droits de douane préférentiels en faveur
+des pays en développement13 est abrogée.
+Art. 1014
 Art. 11
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er avril 2007.
 
-12
+13
+14
 
 4
 
+[RO 1997 466, 1998 2679, 1999 1694 3584, 2001 720 2387 3380, 2002 740 ch. III 2,
+2004 1427 4707, 2005 581 2291, 2006 797 867 annexe ch. 4 2995 annexe 4 ch. II 9 5751]
 Abrogé par le ch. 11 de l’annexe 3 à l’O du 22 juin 2011 modifiant le tarif des douanes,
 avec effet au 1er janv. 2012 (RO 2011 3331).
 
@@ -228,7 +236,7 @@ avec effet au 1er janv. 2012 (RO 2011 3331).
 
 O sur les préférences tarifaires
 
-Annexe 113
+Annexe 115
 (art. 2, 5, al. 4, 6, al. 1 et 2)
 
 Liste des pays et des territoires en développement
@@ -289,7 +297,7 @@ du Congo
 République centrafricaine
 
 CF
-13
+15
 
 D E
 
@@ -662,11 +670,11 @@ X
 
 O sur les préférences tarifaires
 
-Annexe 214
+Annexe 216
 (art. 3 et 4)
 
 Liste des préférences tarifaires
-N° du tarif15
+N° du tarif17
 
 0101. 21 10
 29 11
@@ -697,9 +705,9 @@ exempt
 exempt
 exempt
 
-14
+16
 
-15
+17
 
 10.—
 10.—
@@ -965,7 +973,7 @@ exempt
 exempt
 exempt
 
-16
+18
 
 Contingents tarifaires; dispositions particulières
 
@@ -974,7 +982,7 @@ moins
 
 25.—
 5.—
-em16
+em18
 em
 em
 em
@@ -1773,8 +1781,8 @@ em
 
 coeurs de palmier; ignames, patates
 douces et parties comestibles similaires
-de plantes dont la teneur en fécule est
-de 5 % en poids ou plus
+de plantes dont la teneur en fécule est de
+5 % en poids ou plus
 Piments du genre Capsicum ou Pimenta;
 champignons, olives et câpres
 
@@ -2220,9 +2228,9 @@ exempt
 
 Tarifs douaniers
 
-Annexe 2a17
+Annexe 2a19
 
-17
+19
 
 22
 
@@ -2235,8 +2243,8 @@ O sur les préférences tarifaires
 Annexe 3
 (art. 10)
 
-Abaissement des droits de douane sur les marchandises
-des numéros de tarif 1006.4020 et 1701.1100/9999
+Abaissement des droits de douane sur les marchandises des
+numéros de tarif 1006.4020 et 1701.1100/9999
 Les droits de douane sur les marchandises des numéros de tarif 1006.4020 (riz en
 brisures pour l’alimentation des animaux) et 1701.1100/9999 (sucres de canne ou de
 betterave et saccharose chimiquement pur, à l’état solide) sont abaissés comme suit:

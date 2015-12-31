@@ -4,8 +4,8 @@ sr: "632.911"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/159"
 title: "Verordnung vom 16. März 2007 über die Präferenz-Zollansätze zugunsten der Entwicklungsländer (Zollpräferenzenverordnung)"
 lang: "de"
-version: "2015-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/159/20150101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-159-20150101-de-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/159/20160101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-159-20160101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ zugunsten der Entwicklungsländer
 632.911
 
 (Zollpräferenzenverordnung)
-vom 16. März 2007 (Stand am 1. Januar 2015)
+vom 16. März 2007 (Stand am 1. Januar 2016)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 1 Absatz 1 des Zollpräferenzengesetzes vom 9. Oktober 19811,
@@ -47,13 +47,9 @@ Ursprungserzeugnisse aus Entwicklungsländern gelten die Präferenzzollansätze 
 2 Die Präferenzzollansätze werden nur gewährt, wenn für die betreffenden Erzeug-
 
 nisse ein Ursprungsnachweis nach den Bestimmungen der Ursprungsregelnverordnung vom 30. März 20113 vorliegt.
-Art. 44
-
-Zollkontingente
-
-1 Waren, deren jährliche präferenzielle Einfuhrmenge beschränkt ist (Zollkontin-
-
-gente), sind in Anhang 2 aufgeführt.5
+3 Für Textilien, die in Anhang 1 der Verordnung vom 18. November 20154 über die
+vorübergehende Reduktion von Zollansätzen für Textilien aufgeführt sind, gelten die
+dort festgelegten Zollansätze.5
 
 AS 2007 875
 1
@@ -63,21 +59,27 @@ SR 632.10
 3
 SR 946.39. Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) angepasst.
 4
-Fassung gemäss Ziff. I der V vom 7. Dez. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 7053).
+SR 632.102.1
 5
-Fassung gemäss Ziff. I der V vom 25. März 2009, in Kraft seit 1. April 2009
-(AS 2009 1149).
+Eingefügt durch Anhang 2 Ziff. 1 der V vom 18. Nov. 2015 über die vorübergehende
+Reduktion von Zollansätzen für Textilien, in Kraft von 1. Jan. 2016 bis 31. Dez. 2019
+(AS 2015 4935).
 
 1
 
 632.911
+Art. 46
 
 Zolltarife
 
-2 Das Eidgenössische Departement für Wirtschaft, Bildung und Forschung (WBF)6
+Zollkontingente
 
-kann das Zollkontingent für Waren der Zolltarifnummern 1701.1300/14007 bei
+1 Waren, deren jährliche präferenzielle Einfuhrmenge beschränkt ist (Zollkontin-
+
+gente), sind in Anhang 2 aufgeführt.7
+2 Das Eidgenössische Departement für Wirtschaft, Bildung und Forschung (WBF)8
+
+kann das Zollkontingent für Waren der Zolltarifnummern 1701.1300/14009 bei
 ungenügender Versorgung des inländischen Marktes nach Anhörung der interessierten Kreise vorübergehend erhöhen.
 3 Das WBF kann das Zollkontingent für Waren der Zolltarifnummer 1701.9999 nach
 
@@ -106,25 +108,24 @@ Ländern zu einer Verdrängung von Waren aus anderen Entwicklungsländern führt
 oder zu führen droht.
 2 Voraussetzung für die Aussetzung von Zollpräferenzen ist, dass das betreffende
 
-Land in einem Abschnitt der Nomenklatur im Anhang zum Internationalen Übereinkommen vom 14. Juni 19838 über das Harmonisierte System zur Bezeichnung und
+Land in einem Abschnitt der Nomenklatur im Anhang zum Internationalen Übereinkommen vom 14. Juni 198310 über das Harmonisierte System zur Bezeichnung und
 Codierung der Waren (HS) (Nomenklatur) im internationalen Handel wettbewerbsfähig ist. Als wettbewerbsfähig im internationalen Handel gilt ein Land, wenn sein
 Anteil an den weltweiten Ausfuhren im entsprechenden Abschnitt 3,25 Prozent
 übersteigt; massgebend ist der mittlere Ausfuhrwert der letzten drei Jahre.
-3 Gegenüber dem gleichen Land können die Zollpräferenzen für Waren mehrerer
-
-HS-Abschnitte ausgesetzt werden.
-4 Die
-
-Aussetzungen der Zollpräferenzen gemäss Absatz 1 werden in Anhang 1
-aufgeführt.
 
 6
-
 7
 8
 
+9
+10
+
 2
 
+Fassung gemäss Ziff. I der V vom 7. Dez. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 7053).
+Fassung gemäss Ziff. I der V vom 25. März 2009, in Kraft seit 1. April 2009
+(AS 2009 1149).
 Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
 Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
 Nummern gemäss Anhang 3 Ziff. 11 der V vom 22. Juni 2011 über die Änderung des
@@ -133,9 +134,16 @@ SR 0.632.11
 
 Zollpräferenzenverordnung
 
-Art. 6
-
 632.911
+
+3 Gegenüber dem gleichen Land können die Zollpräferenzen für Waren mehrerer
+
+HS-Abschnitte ausgesetzt werden.
+4 Die
+
+Aussetzungen der Zollpräferenzen gemäss Absatz 1 werden in Anhang 1
+aufgeführt.
+Art. 6
 
 Sonderregelung für die in der Entwicklung am wenigsten
 fortgeschrittenen Länder
@@ -153,7 +161,7 @@ Verwaltungszusammenarbeit
 
 1 Die Amtshilfe und die Verwaltungszusammenarbeit richten sich nach
 
-keln 38–45 der Ursprungsregelnverordnung vom 30. März 20119.
+keln 38–45 der Ursprungsregelnverordnung vom 30. März 201111.
 
 den Arti-
 
@@ -180,41 +188,42 @@ oder zu führen drohen.
 
 Aussetzung in den betreffenden Tariflinien für alle Länder, denen nach Artikel 6
 besondere Präferenzen gewährt werden, die Zollansätze nach Anhang 2.
-4 Der Bundesrat erstattet der Bundesversammlung über die nach Absatz 1 getroffe-
 
-nen Massnahmen Bericht gemäss Artikel 10 Absatz 4 des Bundesgesetzes vom
-25. Juni 198210 über aussenwirtschaftliche Massnahmen.
-
-9
-10
+11
 
 SR 946.39. Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) angepasst.
-SR 946.201
 
 3
 
 632.911
-Art. 9
 
 Zolltarife
 
+4 Der Bundesrat erstattet der Bundesversammlung über die nach Absatz 1 getroffe-
+
+nen Massnahmen Bericht gemäss Artikel 10 Absatz 4 des Bundesgesetzes vom
+25. Juni 198212 über aussenwirtschaftliche Massnahmen.
+Art. 9
+
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 29. Januar 199711 über die Präferenz-Zollansätze zugunsten
+Die Verordnung vom 29. Januar 199713 über die Präferenz-Zollansätze zugunsten
 der Entwicklungsländer wird aufgehoben.
-Art. 1012
+Art. 1014
 Art. 11
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. April 2007 in Kraft.
 
-11
-
 12
+13
+
+14
 
 4
 
+SR 946.201
 [AS 1997 466, 1998 2679, 1999 1694 3584, 2001 720 2387 3380, 2002 740 Ziff. III 2,
 2004 1427 4707, 2005 581 2291, 2006 797 867 Anhang Ziff. 4 2995 Anhang 4 Ziff. II 9
 5751]
@@ -225,7 +234,7 @@ Zolltarifs, mit Wirkung seit 1. Jan. 2012 (AS 2011 3331).
 
 Zollpräferenzenverordnung
 
-Anhang 113
+Anhang 115
 (Art. 2, 5 Abs. 4, 6 Abs. 1 und 2)
 
 Liste der Entwicklungsländer und -gebiete
@@ -293,7 +302,7 @@ Belize
 Demokratische Republik
 Kongo
 
-13
+15
 
 D E
 
@@ -674,11 +683,11 @@ X
 
 Zollpräferenzenverordnung
 
-Anhang 214
+Anhang 216
 (Art. 3 und 4)
 
 Liste der Zollpräferenzen
-Tarif-Nr.15
+Tarif-Nr.17
 
 0101. 21 10
 29 11
@@ -745,9 +754,9 @@ Fr./100 kg brutto Fr./100 kg brutto
 29 10
 29 81
 
-14
+16
 
-15
+17
 
 frei
 9.—
@@ -954,7 +963,7 @@ anwendbar
 14 10
 15 10
 
-16
+18
 
 Zollkontingente; besondere Bestimmungen
 
@@ -975,7 +984,7 @@ frei
 frei
 25.—
 5.—
-bT16
+bT18
 bT
 bT
 bT
@@ -2224,9 +2233,9 @@ frei
 
 Zolltarife
 
-Anhang 2a17
+Anhang 2a19
 
-17
+19
 
 22
 
