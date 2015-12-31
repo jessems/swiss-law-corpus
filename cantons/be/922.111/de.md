@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "922.111"
 title: "Jagdverordnung"
 lang: "de"
-version: "2013-06-01"
-source: "https://www.lexfind.ch/tolv/100515/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/100522/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19601"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 922.111
 
 Jagdverordnung (JaV)
-vom 26.02.2003 (Stand 01.06.2013)
+vom 26.02.2003 (Stand 01.01.2016)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 7 Absatz 4 und Artikel 34 des Gesetzes vom 25. März 2002
@@ -63,13 +63,14 @@ BSG 922.11
 * Änderungstabellen am Schluss des Erlasses
 03-29
 
-2
+922.111
 b
 c
 d
 e
 
-922.111
+2
+
 die anzustrebende Wildschadensituation,
 die erforderliche Jagdstrecke je Wildtierkategorie (Jagdkontingente),
 die besonderen Massnahmen, die auf bestimmten Flächen gelten,
@@ -78,17 +79,16 @@ die voraussichtlich benötigte Anzahl Patente und Zusatzpatente.
 Art. 4
 Durchführung der Jagdplanung
 1
-Das Jagdinspektorat stellt in Absprache mit den betroffenen Amtsstellen jährlich für jeden Wildraum fest, ob wesentliche Veränderungen der Grundlagen der
-Jagdplanung gemäss Artikel 3 Absatz 1 eingetreten sind, die eine Anpassung
-der Jagdplanung erforderlich machen.
+Das Jagdinspektorat stellt in Absprache mit den betroffenen Amtsstellen jährlich für jeden Wildraum fest, ob wesentliche Veränderungen der Grundlagen
+der Jagdplanung gemäss Artikel 3 Absatz 1 eingetreten sind, die eine Anpassung der Jagdplanung erforderlich machen.
 2
 
 Wo dies der Fall ist, führt das Jagdinspektorat die Jagdplanung unter Mitwirkung der Kreise aus Jagd, Wald- und Landwirtschaft sowie Naturschutz durch.
 3
 
 Gestützt auf die Ziele und Massnahmen der Jagdplanung und nach Anhörung
-der Kommission für Jagd und Wildtierschutz (KJW) legt die Volkswirtschaftsdirektion die jährlichen Jagdkontingente fest. Sie kann aus wichtigen Gründen die
-Jagd ganz oder teilweise verbieten.
+der Kommission für Jagd und Wildtierschutz (KJW) legt die Volkswirtschaftsdirektion die jährlichen Jagdkontingente fest. Sie kann aus wichtigen Gründen
+die Jagd ganz oder teilweise verbieten.
 4
 
 Das Jagdinspektorat ergreift weitere, für das Erreichen der Ziele der Jagdplanung nötige Massnahmen im eigenen Zuständigkeitsbereich oder zeigt sie den
@@ -124,15 +124,15 @@ begrenzte Spezialbewilligungen für die Jagd auf einzelne Tiere oder Wildtierart
 In der Bewilligung legt es die von den allgemeinen Jagdvorschriften abweichenden Bestimmungen und die Art der Berichterstattung fest.
 3
 
-Für Spezialbewilligungen kann eine Gebühr erhoben werden, deren Höhe sich
-nach der Bedeutung der Bewilligung für die Wildtierbewirtschaftung und nach
-ihrem Wert aus der Sicht der Inhaberin oder des Inhabers der Bewilligung richtet.
+Für Spezialbewilligungen kann eine Gebühr erhoben werden, deren Höhe
+sich nach der Bedeutung der Bewilligung für die Wildtierbewirtschaftung und
+nach ihrem Wert aus der Sicht der Inhaberin oder des Inhabers der Bewilligung
+richtet.
 Art. 8
 Zulässige Selbsthilfemassnahmen
 1
 Eine handlungsfähige Person, die durch Fuchs, Dachs, Stein- und Baummarder, Waschbär, Rabenkrähe, Saatkrähe, Elster, Eichelhäher, Türkentaube, Star,
-Amsel und verwilderte Haustaube einen Schaden an ihren Haustieren, landwirtschaftlichen Kulturen oder selber genutzten Liegenschaften erleidet, ist berechtigt, die Schaden verursachenden Tiere zu vergrämen oder soweit notwendig zu
-erlegen oder einzufangen und zu töten. *
+Amsel und verwilderte Haustaube einen Schaden an ihren Haustieren, landwirtschaftlichen Kulturen oder selber genutzten Liegenschaften erleidet, ist berechtigt, die Schaden verursachenden Tiere zu vergrämen oder soweit notwendig zu erlegen oder einzufangen und zu töten. *
 2
 
 Sie wendet alle Sorgfalt an, um dem Tier unnötige Qualen zu ersparen und
@@ -168,17 +168,16 @@ das Einfangen ausserhalb von Gebäuden und Vordächern,
 der Einsatz von Hunden und Lockmitteln mit Ausnahme der Verwendung
 von Ködern in Kastenfallen.
 
-4
-
 922.111
+
+4
 
 3 Ausübung der Jagd
 3.1 Jagdbare Arten und Jagdzeiten
 Art. 10 *
 Jagdbare Tierarten, Jagdzeiten und Schontage
 1
-Anhang 1 zu dieser Verordnung legt für jede Patentart die jagdbaren Tierarten,
-die Jagdzeiten und die Schontage fest.
+Anhang 1 zu dieser Verordnung legt für jede Patentart die jagdbaren Tierarten, die Jagdzeiten und die Schontage fest.
 2
 
 Die Volkswirtschaftsdirektion kann jeweils für eine Jagdsaison und für einzelne, untragbar hohe Bestände aufweisende Wildräume die Wildschweinjagd bis
@@ -253,8 +252,8 @@ in den in der Verordnung vom 26. Februar 2003 über den Wildtierschutz
 (WTSchV)2)besonders bezeichneten Wildschutz- oder Naturschutzgebieten mit Jagdverboten,
 b
 in den von der Volkswirtschaftsdirektion gestützt auf Artikel 36 bezeichneten Gebieten und den Zugangsbereichen von Bauwerken für die Wildquerung,
-c * unter Vorbehalt von Absatz 4 im Umkreis von 100 Metern von ständig bewohnten Gebäuden, soweit sich nicht Wald, eine waldähnliche Bestockung
-oder eine sichtbehindernde Hecke zwischen dem Gebäude und der jagdberechtigten Person befindet.
+c * unter Vorbehalt von Absatz 4 im Umkreis von 100 Metern von ständig bewohnten Gebäuden, soweit sich nicht Wald, eine waldähnliche Bestockung oder eine sichtbehindernde Hecke zwischen dem Gebäude und der
+jagdberechtigten Person befindet.
 2
 Militärische und andere Betretungsverbote sind zu beachten.
 3
@@ -263,8 +262,8 @@ Auf der neuenburgischen Wasserfläche des Bielersees ist die Jagd allen im
 Kanton Bern Jagdberechtigten gestattet.
 4
 
-Die Ausübung der Jagd mit einer Jagdbewilligung für Fuchs, Dachs, Steinmarder, Marderhund oder Waschbär ist mit Einwilligung der Bewohnerinnen und
-Bewohner der betroffenen ständig bewohnten Gebäude auch innerhalb der
+Die Ausübung der Jagd mit einer Jagdbewilligung für Fuchs, Dachs, Steinmarder, Marderhund oder Waschbär ist mit Einwilligung der Bewohnerinnen
+und Bewohner der betroffenen ständig bewohnten Gebäude auch innerhalb der
 Hundertmetergrenze nach Absatz 1 Buchstabe c gestattet. *
 Art. 16
 Ausnahmen
@@ -277,9 +276,9 @@ Für die Nachsuche, die Abgabe eines Fangschusses sowie für die Behändigung ve
 Entspricht dem bisherigen Absatz 2
 BSG 922.63
 
-6
-
 922.111
+
+6
 
 2
 
@@ -296,7 +295,9 @@ d
 Die Baujagd darf nur bis Ende Dezember ausgeübt werden.
 Pro Bau darf höchstens ein Bodenhund eingesetzt werden.
 Jeder Bodenhund muss einen Ortungssender tragen.
-Bevor die Baujagd ausgeübt wird, muss die Jägerin oder der Jäger der zuständigen Wildhüterin oder dem zuständigen Wildhüter Ort und Zeit melden.
+Bevor die Baujagd ausgeübt wird, muss die Jägerin oder der Jäger der
+zuständigen Wildhüterin oder dem zuständigen Wildhüter Ort und Zeit
+melden.
 2
 Angeschossenes Wild und im Bau gebliebene Jagdhunde dürfen nur unter
 Beizug der Wildhüterin oder des Wildhüters ausgegraben werden.
@@ -364,8 +365,8 @@ Artikel 5 Absatz 2 JWG oder der Jagd aufgrund einer Spezialbewilligung ist das
 Tragen einer Waffe, ungeachtet ob sie geladen oder ungeladen ist, nur im Rahmen der Waffengesetzgebung erlaubt. Absatz 2 bleibt vorbehalten.
 2
 
-Am Vortag eines Jagdtags oder am Tag danach darf die ungeladene Waffe auf
-den üblichen Wegen zu Fuss ins Jagdgebiet hinein- bzw. aus diesem hinausgetragen werden.
+Am Vortag eines Jagdtags oder am Tag danach darf die ungeladene Waffe
+auf den üblichen Wegen zu Fuss ins Jagdgebiet hinein- bzw. aus diesem hin ausgetragen werden.
 3
 
 Schusswaffen und Munition dürfen auch während der Jagdzeit, der Durchführung von Selbsthilfemassnahmen nach Artikel 5 Absatz 2 JWG oder der Jagd
@@ -387,9 +388,9 @@ Fahrzeiten und befahrbare Strassen
 1
 Bei Benützung eines privaten Motorfahrzeugs innerhalb der folgenden Zeitperioden darf die Jagd in derselben Zeitperiode nicht mehr aufgenommen werden:
 
-8
-
 922.111
+
+8
 
 Datum
 
@@ -425,9 +426,9 @@ September
 
 2
 
-Ausserhalb des Walds unterliegt die Benützung eines privaten Motorfahrzeugs
-im September für die Ausübung der Jagd mit dem Basispatent und dem Patent
-E keiner Fahrzeitenbeschränkung.
+Ausserhalb des Walds unterliegt die Benützung eines privaten
+Motorfahrzeugs im September für die Ausübung der Jagd mit dem Basispatent
+und dem Patent E keiner Fahrzeitenbeschränkung.
 3
 
 Waldstrassen dürfen vom 1. September bis 30. November für die Ausübung
@@ -450,9 +451,7 @@ Die Schussabgabe von Booten aus ist gestattet, wenn der Motor abmontiert
 worden ist.
 3
 
-Jagdberechtigten Berufsfischerinnen und Berufsfischern ist die Schussabgabe
-von Motorbooten aus gestattet, um Schäden an den ausgelegten Fanggeräten
-zu verhindern. *
+Jagdberechtigten Berufsfischerinnen und Berufsfischern ist die Schussabgabe von Motorbooten aus gestattet, um Schäden an den ausgelegten Fanggeräten zu verhindern. *
 
 3.6 Elektronische Datenerfassung *
 Art. 22a *
@@ -475,8 +474,7 @@ Innerhalb des Jagdinspektorates sind die Zugriffsmöglichkeiten personengenau fe
 4 Fallwild
 Art. 23
 1
-Als Fallwild gelten alle toten, kranken und verletzten Wildtiere oder Teile davon
-sowie verlassene oder verwaiste Jungtiere.
+Als Fallwild gelten alle toten, kranken und verletzten Wildtiere oder Teile davon sowie verlassene oder verwaiste Jungtiere.
 2
 
 Fallwild ist der Wildhüterin, dem Wildhüter oder der Kantonspolizei unverzüglich zu melden.
@@ -486,8 +484,8 @@ Fallwild ist der Wildhüterin, dem Wildhüter oder der Kantonspolizei unverzügl
 
 4
 
-Das LANAT schliesst mit einer geeigneten Organisation eine Leistungsvereinbarung über den Betrieb der Wildschutzanlage Landshut ab und führt ihr die
-überlebensfähigen Wildtiere zur Pflege zu. *
+…*
+
 5
 
 Fallwild darf nur unter unverzüglicher Meldung an die Wildhüterin oder den
@@ -516,9 +514,9 @@ Die Volkswirtschaftsdirektion legt die Höhe des Hegezuschlags nach Anhörung de
 Ende des Geschäftsjahrs mindestens 100'000 und höchstens 500'000 Franken
 beträgt.
 
-10
-
 922.111
+
+10
 
 Art. 26
 
@@ -527,8 +525,8 @@ Beitragsberechtigte Massnahmen, Empfängerinnen und Empfänger
 Aus der Hegekasse können finanziert werden:
 a
 
-Massnahmen zur Erhaltung oder Wiederherstellung der Lebensräume und
-der Artenvielfalt,
+Massnahmen zur Erhaltung oder Wiederherstellung der Lebensräume
+und der Artenvielfalt,
 b
 jagdbedingte Aufwendungen für die Nachsuchehilfe,
 c
@@ -544,8 +542,8 @@ die von der beauftragten Stelle anerkannten Hegeauslagen,
 g
 die Kosten für die Verwaltung der Hegekasse.
 2
-Beitragsempfängerinnen und -empfänger können alle privatrechtlichen Trägerschaften oder Einzelpersonen sein, die Hegemassnahmen im Sinne von Absatz
-1 durchführen.
+Beitragsempfängerinnen und -empfänger können alle privatrechtlichen Trägerschaften oder Einzelpersonen sein, die Hegemassnahmen im Sinne von
+Absatz 1 durchführen.
 Art. 27
 Bedingungen und Auflagen
 1
@@ -564,8 +562,7 @@ Für die Sicherung des Beitragszwecks sind die Bestimmungen des Staatsbeitragsge
 Art. 30
 Höhe des Wildschadenzuschlags
 1
-Die Volkswirtschaftsdirektion legt die Höhe des Wildschadenzuschlags jährlich
-fest.
+Die Volkswirtschaftsdirektion legt die Höhe des Wildschadenzuschlags jährlich fest.
 Art. 31
 Abschussgebühren
 1
@@ -630,18 +627,18 @@ Sie konstituiert sich selbst.
 
 Das Jagdinspektorat führt das Sekretariat der KJW.
 
-12
-
 922.111
+
+12
 
 7 Freiwillige Jagdaufsicht
 Art. 35
 1
-Das LANAT ernennt zur Unterstützung der Wildhüterinnen und Wildhüter nach
-Bedarf geeignete freiwillige Jagdaufseherinnen und Jagdaufseher. *
+Das LANAT ernennt zur Unterstützung der Wildhüterinnen und Wildhüter
+nach Bedarf geeignete freiwillige Jagdaufseherinnen und Jagdaufseher. *
 2
 
-Es erlässt ein Dienstreglement über die Rechte und die Pflichten der freiwilligen Jagdaufseherinnen und Jagdaufseher und regelt deren Aus- und Weiterbildung.
+Es erlässt ein Dienstreglement über die Rechte und die Pflichten der freiwilli gen Jagdaufseherinnen und Jagdaufseher und regelt deren Aus- und Weiterbildung.
 
 8 Ausführungsvorschriften
 Art. 36
@@ -676,9 +673,8 @@ Abschussgebühren für Hegeabschüsse.
 Art. 37
 Altrechtliche Jagdprüfungen
 1
-Jägerinnen und Jäger, welche bereits vor dem Inkrafttreten dieser Vorschriften
-ein bernisches Jagdpatent besessen haben, dürfen auch weiterhin im Kanton
-Bern die Jagd ausüben.
+Jägerinnen und Jäger, welche bereits vor dem Inkrafttreten dieser Vorschriften ein bernisches Jagdpatent besessen haben, dürfen auch weiterhin im
+Kanton Bern die Jagd ausüben.
 Art. 38
 Änderung von Erlassen
 1
@@ -706,12 +702,12 @@ Folgende Erlasse werden aufgehoben:
 2.
 3.
 
-Verordnung vom 25. März 1992 über Jagd, Wild- und Vogelschutz (JWVV)
-(BSG 922.111),
+Verordnung vom 25. März 1992 über Jagd, Wild- und Vogelschutz
+(JWVV) (BSG 922.111),
 Verordnung vom 4. Juni 1975 über die Eignungsprüfung für Jäger (BSG
 922.21),
-Verordnung vom 14. Oktober 1992 über die Zusatzprüfung für Jäger (ZPV)
-(BSG 922.25).
+Verordnung vom 14. Oktober 1992 über die Zusatzprüfung für Jäger
+(ZPV) (BSG 922.25).
 
 Art. 40
 Inkrafttreten
@@ -730,9 +726,9 @@ Vom Eidgenössischen Departement für Umwelt, Verkehr, Energie und Kommunikation
 
 BSG 426.111
 
-14
-
 922.111
+
+14
 
 Änderungstabelle - nach Beschluss
 Beschluss
@@ -758,6 +754,7 @@ Beschluss
 20.02.2013
 20.02.2013
 20.02.2013
+04.12.2013
 
 Inkrafttreten
 01.05.2003
@@ -782,6 +779,7 @@ Inkrafttreten
 01.06.2013
 01.06.2013
 01.06.2013
+01.01.2016
 
 Element
 Erlass
@@ -806,6 +804,7 @@ Art. 8 Abs. 1
 Art. 10
 Art. 22 Abs. 3
 Anhang 1
+Art. 23 Abs. 4
 
 Änderung
 Erstfassung
@@ -830,6 +829,7 @@ geändert
 geändert
 eingefügt
 Inhalt geändert
+aufgehoben
 
 BAG-Fundstelle
 03-29
@@ -854,6 +854,7 @@ BAG-Fundstelle
 13-31
 13-31
 13-31
+14-11
 
 15
 
@@ -875,6 +876,7 @@ Art. 19
 Art. 22 Abs. 3
 Titel 3.6
 Art. 22a
+Art. 23 Abs. 4
 Art. 23 Abs. 4
 Art. 24 Abs. 1
 Art. 34 Abs. 3
@@ -900,6 +902,7 @@ Beschluss
 13.04.2011
 13.04.2011
 22.10.2003
+04.12.2013
 22.10.2003
 22.10.2003
 22.10.2003
@@ -924,6 +927,7 @@ Inkrafttreten
 01.09.2011
 01.09.2011
 01.01.2004
+01.01.2016
 01.01.2004
 01.01.2004
 01.01.2004
@@ -948,6 +952,7 @@ eingefügt
 eingefügt
 eingefügt
 geändert
+aufgehoben
 geändert
 geändert
 geändert
@@ -972,6 +977,7 @@ BAG-Fundstelle
 11-46
 11-46
 03-97
+14-11
 03-97
 03-97
 03-97
