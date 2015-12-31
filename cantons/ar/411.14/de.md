@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "411.14"
 title: "Weisungen zur Organisation der Sekundarstufe I"
 lang: "de"
-version: "2012-08-01"
-source: "https://www.lexfind.ch/tolv/9540/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/9541/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2663"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Weisungen
 zur Organisation der Sekundarstufe I
-vom 19. Juni 2012 (Stand 1. August 2012)
+vom 19. Juni 2012 (Stand 1. Januar 2016)
 
 Der Regierungsrat von Appenzell Ausserrhoden,
 gestützt auf Artikel 32 der Verordnung vom 26. März 2001 zum Gesetz über
@@ -43,13 +43,14 @@ schulischen und ausserschulischen Erfahrungen der Jugendlichen mitberücksichtig
 4
 
 Die Sekundarstufe I bereitet die Jugendlichen darauf vor, am Leben der
-Gemeinschaft teilzunehmen. Sie ermöglicht es den Lernenden, Verantwortung wahrzunehmen, Toleranz zu üben, die Rechte und Pflichten des Lebens in der Gemeinschaft kennen zu lernen und einzuüben.
+Gemeinschaft teilzunehmen. Sie ermöglicht es den Lernenden, Verantwortung wahrzunehmen, Toleranz zu üben, die Rechte und Pflichten des
+Lebens in der Gemeinschaft kennen zu lernen und einzuüben.
 
 1)
 
 Schulverordnung (bGS 411.1)
 * vgl. Änderungstabelle am Schluss des Erlasses
-1226 / 2012, S. 799
+Lf. Nr. / Abl. 1226 / 2012, S. 799
 
 1
 
@@ -93,7 +94,8 @@ Grundsatz
 
 1
 
-Die Sekundarstufe I kann im kooperativen, im integrierten oder im separativen Modell geführt werden1). Das Departement Bildung kann andere Organisationsmodelle bewilligen2).
+Die Sekundarstufe I kann im kooperativen, im integrierten oder im separativen Modell geführt werden1). Das Departement Bildung und Kultur kann
+andere Organisationsmodelle bewilligen2). *
 Art. 4
 
 Das separative Modell
@@ -132,7 +134,8 @@ zwei Niveaustufen werden die Niveaus g und e geführt.
 3
 
 Sowohl zwischen den Stammklassen als auch zwischen den Niveaustufen
-ist bei entsprechenden Leistungsveränderungen eine Durchlässigkeit gewährleistet.
+ist bei entsprechenden Leistungsveränderungen eine Durchlässigkeit
+gewährleistet.
 Art. 6
 
 Das integrierte Modell
@@ -177,7 +180,8 @@ Schulorganisation.
 2
 
 Der Wechsel des Organisationsmodells setzt die Genehmigung durch das
-Departement Bildung voraus. Dabei können Auflagen gemacht werden.
+Departement Bildung und Kultur voraus. Dabei können Auflagen gemacht
+werden. *
 3
 
 Die Führung des separativen oder kooperativen Modells setzt mindestens
@@ -188,7 +192,7 @@ festgelegten Leistungskriterien und nicht nach Quoten.
 Die Bandbreite der pro Lernende resp. Lernenden eingesetzten personellen Ressourcen (ohne Schulische Heilpädagogik) liegt in allen Organisationsmodellen zwischen den Richtwerten von 7.5 und 9.5 Stellenprozenten.
 5
 
-Das Departement Bildung überprüft periodisch den Leistungsstand der Lernenden und erhebt die Schul- und Berufslaufbahn der Lernenden im Anschluss an die Volksschule.
+Das Departement Bildung und Kultur überprüft periodisch den Leistungsstand der Lernenden und erhebt die Schul- und Berufslaufbahn der Lernenden im Anschluss an die Volksschule. *
 Art. 8
 1
 
@@ -197,3 +201,67 @@ Art. 8
 Inkrafttreten
 
 Diese Weisungen treten am 1. August 2012 in Kraft.
+
+Ausserrhodische Gesetzessammlung
+
+411.14
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+11.05.2015
+11.05.2015
+11.05.2015
+
+Inkrafttreten
+01.01.2016
+01.01.2016
+01.01.2016
+
+Element
+Art. 3 Abs. 1
+Art. 7 Abs. 2
+Art. 7 Abs. 5
+
+Änderung
+geändert
+geändert
+geändert
+
+Lf. Nr. / Abl.
+1287 / 2015, S. 588
+1287 / 2015, S. 588
+1287 / 2015, S. 588
+
+5
+
+411.14
+
+Ausserrhodische Gesetzessammlung
+
+Änderungstabelle - Nach Artikel
+Element
+Art. 3 Abs. 1
+Art. 7 Abs. 2
+Art. 7 Abs. 5
+
+6
+
+Beschluss
+11.05.2015
+11.05.2015
+11.05.2015
+
+Inkrafttreten
+01.01.2016
+01.01.2016
+01.01.2016
+
+Änderung
+geändert
+geändert
+geändert
+
+Lf. Nr. / Abl.
+1287 / 2015, S. 588
+1287 / 2015, S. 588
+1287 / 2015, S. 588
