@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "651.311"
 title: "Ausführungsbestimmungen zur Vereinbarung über die Fischerei im Vierwaldstättersee"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/67457/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/67458/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13146"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Ausführungsbestimmungen
 zur Vereinbarung über die Fischerei im
 Vierwaldstättersee
-vom 4. Juni 2008 (Stand 1. Januar 2012)
+vom 4. Juni 2008 (Stand 1. Januar 2016)
 Die Fischereikommission,
 gestützt auf § 2 der Interkantonalen Vereinbarung über die Fischerei im
 Vierwaldstättersee vom 29. September 19781),
@@ -217,23 +217,23 @@ Fanggeräte
 
 Für die Sportfischerei sind ausschliesslich die nachstehend erwähnten
 Fanggeräte und Fangmethoden erlaubt:
-a.
-Die Flug-, die Spinn-, die Grundangel- und die Zapfenfischerei mit
-natürlichem oder künstlichem Köder mit einfachen oder mehrendigen Angelhaken ohne Widerhaken. Es dürfen höchstens zwei Angelruten gleichzeitig verwendet werden.
-b.
-Die Hegenenfischerei mit zwei Angelruten mit je einer Hegene mit
+a. * Die Flug-, die Spinn-, die Grundangel- und die Zapfenfischerei mit
+natürlichem oder künstlichem Köder mit einfachen oder mehrendigen Angelhaken. Es dürfen höchstens zwei Angelruten gleichzeitig
+verwendet werden.
+b. * Die Hegenenfischerei mit zwei Angelruten mit je einer Hegene mit
 höchstens sechs an der Leitschnur angebrachten Seitenschnüren
-mit je einem einfachen Angelhaken mit oder ohne Widerhaken.
-c.
-Die Juckerfischerei mit nur einer Angelrute und nur einem einfachen
-oder mehrendigen Angelhaken ohne Widerhaken.
-d.
-Die Schleppfischerei mit von Hand geführten Ködern, mit Ruten,
+mit je einem einfachen Angelhaken.
+c. * Die Juckerfischerei mit nur einer Angelrute und nur einem einfachen
+oder mehrendigen Angelhaken.
+d. * Die Schleppfischerei mit von Hand geführten Ködern, mit Ruten,
 Seehunden und Tiefseeschleicke mit einfachen oder mehrendigen
-Angelhaken mit oder ohne Widerhaken. Pro Boot sind 10 Anbissstellen erlaubt und die Gerätschaften dürfen kombiniert eingesetzt werden.
+Angelhaken. Pro Boot sind 10 Anbissstellen erlaubt und die Gerätschaften dürfen kombiniert eingesetzt werden.
 2
 
 Bei der Schleppfischerei ist das Boot mit einem weissen Ball zu kennzeichnen.
+3
+
+Das Verwenden von Angeln mit Widerhaken ist für Anglerinnen und Angler, welche über einen Sachkundenachweis nach § 2 dieser Ausführungsbestimmungen verfügen, zugelassen. *
 § 16
 1
 
@@ -499,7 +499,9 @@ Energie und Kommunikation (UVEK) am 29. August 2008
 Ursprüngliche Fundstelle: OGS 2008, 75
 Ursprüngliches Inkrafttreten: 1. Januar 2009
 geändert durch:
-- Nachtrag vom 6. Juni 2011, in Kraft seit 1. Januar 2012 (OGS 2011, 76)
+- Nachtrag vom 6. Juni 2011, in Kraft seit 1. Januar 2012 (OGS 2011, 76),
+- Nachtrag vom 22. Juni 2015, genehmigt durch das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation (UVEK) am
+9. September 2015, in Kraft seit 1. Januar 2016 (OGS 2015, 53)
 
 10
 
@@ -519,22 +521,47 @@ Fundstelle
 04.06.2008
 06.06.2011
 06.06.2011
+22.06.2015
+22.06.2015
+22.06.2015
+22.06.2015
+22.06.2015
 
 01.01.2009
 01.01.2012
 01.01.2012
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 
 Erlass
 § 18 Abs. 1, g.
 § 19 Abs. 1, h.
+§ 15 Abs. 1, a.
+§ 15 Abs. 1, b.
+§ 15 Abs. 1, c.
+§ 15 Abs. 1, d.
+§ 15 Abs. 3
 
 Erstfassung
 aufgehoben
 aufgehoben
+geändert
+geändert
+geändert
+geändert
+eingefügt
 
 OGS 2008, 75
 OGS 2011, 76
 OGS 2011, 76
+OGS 2015, 53
+OGS 2015, 53
+OGS 2015, 53
+OGS 2015, 53
+OGS 2015, 53
 
 11
 
@@ -552,22 +579,47 @@ Inkrafttreten
 Fundstelle
 
 Erlass
+§ 15 Abs. 1, a.
+§ 15 Abs. 1, b.
+§ 15 Abs. 1, c.
+§ 15 Abs. 1, d.
+§ 15 Abs. 3
 § 18 Abs. 1, g.
 § 19 Abs. 1, h.
 
 04.06.2008
+22.06.2015
+22.06.2015
+22.06.2015
+22.06.2015
+22.06.2015
 06.06.2011
 06.06.2011
 
 01.01.2009
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 01.01.2012
 01.01.2012
 
 Erstfassung
+geändert
+geändert
+geändert
+geändert
+eingefügt
 aufgehoben
 aufgehoben
 
 OGS 2008, 75
+OGS 2015, 53
+OGS 2015, 53
+OGS 2015, 53
+OGS 2015, 53
+OGS 2015, 53
 OGS 2011, 76
 OGS 2011, 76
 
