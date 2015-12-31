@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "III F/1/1"
 title: "Kantonale Ordnungsbussenverordnung"
 lang: "de"
-version: "2015-01-28"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/III%20F/1/1/versions/1755/show_as_json"
+version: "2016-01-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/III%20F/1/1/versions/1848/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7642"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ III F/1/1
 
 Kantonale Ordnungsbussenverordnung
 
-Vom 17.09.2013 (Stand 28.01.2015)
+Vom 17.09.2013 (Stand 01.01.2016)
 
 Der Regierungsrat,
 
@@ -195,7 +195,7 @@ verordnet:
 - 8. \* Verstoss gegen das Wat- und Betretungsverbot (Art. 14 Abs. 2 Verordnung über den Vollzug zur Fischereigesetzgebung)
 - 9. \* Verstoss gegen das Nachtfangverbot (Art. 14 Abs. 1 Verordnung über den Vollzug zur Fischereigesetzgebung)
 - 10. \* Unterschreitung des festgelegten Schonmasses bis 2 cm (Art. 17 Abs. 1 Verordnung über den Vollzug zur Fischereigesetzgebung)
-- 11. \* Nichtmitführen, unkorrektes oder verspätetes Ausfüllen bzw. Rückgabe der Fischfangstatistik (Art. 19 Abs. 1, 4, 5 und 6 Verordnung über den Vollzug zur Fischereigesetzgebung)
+- 11. \* Nichtmitführen, unkorrektes oder verspätetes Ausfüllen der Fischfangstatistik (Art. 19 Abs. 1, 4 und 5 Verordnung über den Vollzug zur Fischereigesetzgebung)
 - 12. \* Verwendung unerlaubter Köder, Verwendung lebender Köderfische und Anfütterung der Fische (Art. 10 Abs. 1 bis 3 Verordnung über den Vollzug zur Fischereigesetzgebung)
 
 # 4. Übergangsbestimmung
@@ -218,6 +218,7 @@ SBE 2013 36
 | 25.11.2014 | 28.01.2015 | Art. 16 Abs. 1, 10. | geändert | SBE 2015 01 |
 | 25.11.2014 | 28.01.2015 | Art. 16 Abs. 1, 11. | geändert | SBE 2015 01 |
 | 25.11.2014 | 28.01.2015 | Art. 16 Abs. 1, 12. | eingefügt | SBE 2015 01 |
+| 22.12.2015 | 01.01.2016 | Art. 16 Abs. 1, 11. | geändert | SBE 2015 59 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -230,6 +231,7 @@ SBE 2013 36
 | Art. 16 Abs. 1, 9. | 25.11.2014 | 28.01.2015 | geändert | SBE 2015 01 |
 | Art. 16 Abs. 1, 10. | 25.11.2014 | 28.01.2015 | geändert | SBE 2015 01 |
 | Art. 16 Abs. 1, 11. | 25.11.2014 | 28.01.2015 | geändert | SBE 2015 01 |
+| Art. 16 Abs. 1, 11. | 22.12.2015 | 01.01.2016 | geändert | SBE 2015 59 |
 | Art. 16 Abs. 1, 12. | 25.11.2014 | 28.01.2015 | eingefügt | SBE 2015 01 |
 
 [^1]: GS III F/1
