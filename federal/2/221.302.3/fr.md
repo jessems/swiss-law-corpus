@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/534"
 title: "Ordonnance du 22 août 2007 sur l'agrément et la surveillance des réviseurs (Ordonnance sur la surveillance de la révision, OSRev)"
 short: "OSRev"
 lang: "fr"
-version: "2015-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/534/20151001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-534-20151001-fr-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/534/20160101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-534-20160101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’agrément et la surveillance des réviseurs
 221.302.3
 
 (Ordonnance sur la surveillance de la révision, OSRev)
-du 22 août 2007 (Etat le 1er octobre 2015)
+du 22 août 2007 (Etat le 1er janvier 2016)
 
 Le Conseil fédéral,
 vu les art. 10, al. 2, 15, al. 2, 21, al. 3, 33, al. 2, 39, al. 1, let. d, et 41 de la loi
@@ -256,8 +256,8 @@ surveillance étrangère reconnue, même si l’obligation de se faire agréer s
 l’art. 8, al. 2, LSR ne s’applique pas à l’entreprise de révision étrangère.
 Art. 10a16
 
-Entreprises de révision dispensées de l’obligation d’obtenir
-un agrément selon l’art. 8, al. 2, LSR
+Entreprises de révision dispensées de l’obligation d’obtenir un
+agrément selon l’art. 8, al. 2, LSR
 
 1 Les entreprises de révision ayant leur siège à l’étranger qui fournissent des presta-
 
@@ -281,8 +281,8 @@ cer à l’autorité de surveillance suisse. Elle doit avoir un agrément en Sui
 radiée de la liste selon l’al. 2.
 Art. 11
 
-Couverture d’assurance suffisante contre les risques en matière
-de responsabilité civile
+Couverture d’assurance suffisante contre les risques en matière de
+responsabilité civile
 
 1 Une
 
@@ -351,34 +351,27 @@ Agrément pour l’audit selon les lois sur les marchés financiers
 
 mises à la surveillance de l’Etat ainsi qu’aux auditeurs responsables en vue de
 l’audit selon les lois sur les marchés financiers:
+a.18 des banques selon la loi du 8 novembre 1934 sur les banques19, des infrastructures des marchés financiers, des groupes financiers et des offres
+publiques d’acquisition selon la loi du 19 juin 2015 sur l’infrastructure des
+marchés financiers20, des négociants en valeurs mobilières selon la loi du
+24 mars 1995 sur les bourses21 et des centrales d’émission de lettres de gage
+selon la loi du 25 juin 1930 sur l’émission de lettres de gage22;
 
 17
 18
 19
 20
 21
+22
 
-a.
-
-des banques selon la loi du 8 novembre 1934 sur les banques18, des bourses
-et des négociants en valeurs mobilières selon la loi du 24 mars 1995 sur les
-bourses19 et des centrales d’émission de lettres de gage selon la loi du
-25 juin 1930 sur l’émission des lettres de gage20;
-
-b.
-
-des entreprises d’assurance selon la loi du 17 décembre 2004 sur la surveillance des assurances21;
-
-c.
-
-de directions de fonds, fonds de placement, SICAV, sociétés en commandite
-de placement collectif, SICAF, gestionnaires de placements collectifs et de
 Introduit par le ch. 1 de l’annexe à l’O du 5 nov. 2014 sur les audits des marchés
 financiers, en vigueur depuis le 1er janv. 2015 (RO 2014 4295).
+Nouvelle teneur selon le ch. 2 de l’annexe 1 à l’O du 25 nov. 2015 sur l’infrastructure des
+marchés financiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5413).
 RS 952.0
+RS 958.1
 RS 954.1
 RS 211.423.4
-RS 961.01
 
 5
 
@@ -386,17 +379,26 @@ RS 961.01
 
 Dispositions complémentaires et d’exécution du CO
 
+b.
+
+des entreprises d’assurance selon la loi du 17 décembre 2004 sur la surveillance des assurances23;
+
+c.
+
+de directions de fonds, fonds de placement, SICAV, sociétés en commandite
+de placement collectif, SICAF, gestionnaires de placements collectifs et de
 représentants de placements collectifs étrangers selon la loi du 23 juin 2006
-sur les placements collectifs22;
+sur les placements collectifs24;
+
 d.
 
 des intermédiaires financiers directement assujettis à l’Autorité de surveillance des marchés financiers (FINMA) selon la loi du 10 octobre 1997 sur le
-blanchiment d’argent (LBA)23.
+blanchiment d’argent (LBA)25.
 
 2 Les organismes d’autorégulation au sens de la LBA octroient des agréments aux
 
 sociétés d’audit et aux auditeurs responsables qui auditent exclusivement des intermédiaires financiers affiliés à un organisme d’autorégulation.
-Art. 11b24
+Art. 11b26
 
 Organisation suffisante
 
@@ -418,7 +420,7 @@ c.
 respecte les dispositions relatives à la documentation et à la conservation des
 pièces selon l’art. 730c CO indépendamment de sa forme juridique.
 
-Art. 11c25
+Art. 11c27
 
 Incompatibilité avec l’exercice d’une activité soumise à autorisation
 selon les lois sur les marchés financiers
@@ -427,10 +429,11 @@ N’est pas compatible avec l’agrément en tant que société d’audit pour l
 de l’art. 2, let. a, ch. 2, LSR, l’exercice d’une activité soumise à autorisation selon
 les lois sur les marchés financiers (art. 9a, al. 1, let. c, LSR) par les personnes suivantes:
 
-22
 23
 24
 25
+26
+27
 
 6
 
@@ -444,6 +447,7 @@ les personnes physiques détenant, directement ou indirectement, au moins
 10 % du capital ou des droits de vote d’une société au sens de la let. a ou
 pouvant, de toute autre manière, exercer une influence notable sur sa gestion.
 
+RS 961.01
 RS 951.31
 RS 955.0
 Introduit par le ch. 1 de l’annexe à l’O du 5 nov. 2014 sur les audits des marchés
@@ -453,20 +457,21 @@ financiers, en vigueur depuis le 1er janv. 2015 (RO 2014 4295).
 
 O sur la surveillance de la révision
 
-Art. 11d26
+Art. 11d28
 
 221.302.3
 
 Connaissances techniques et expérience pour l’audit des banques,
-bourses, négociants en valeurs mobilières et centrales d’émission
-de lettres de gage
+bourses, négociants en valeurs mobilières et centrales d’émission de
+lettres de gage
 
 1 Un
 
 auditeur responsable dispose des connaissances techniques requises et de
-l’expérience nécessaire pour effectuer un audit des banques, bourses, négociants en
-valeurs mobilières et centrales d’émission de lettres de gage (art. 11a, let. a) s’il peut
-justifier:
+l’expérience nécessaires pour effectuer un audit des banques, infrastructures des
+marchés financiers, groupes financiers et offres publiques d’acquisition, négociants
+en valeurs mobilières et centrales d’émission de lettres de gage (art. 11a, let. a) s’il
+peut justifier:29
 a.
 
 d’une expérience professionnelle de huit ans dans la fourniture de prestations en matière de révision (art. 2, let. a, LSR) acquise en Suisse ou, dans la
@@ -496,7 +501,7 @@ b.
 de 24 heures de formation continue par année effectuées dans les domaines
 de surveillance du présent article.
 
-Art. 11e27
+Art. 11e30
 
 Connaissances techniques et expérience pour l’audit des entreprises
 d’assurance
@@ -506,6 +511,11 @@ d’assurance
 auditeur responsable dispose des connaissances techniques requises et de
 l’expérience nécessaire pour effectuer un audit des entreprises d’assurance (art. 11a,
 let. b) s’il peut justifier:
+
+28
+29
+30
+
 a.
 
 d’une expérience professionnelle de huit ans dans la fourniture de prestations en matière de révision (art. 2, let. a, LSR) acquise en Suisse ou, dans la
@@ -521,16 +531,10 @@ de seize heures de formation continue dans le domaine de surveillance du
 présent article effectuées dans l’année précédant le dépôt de la demande
 d’agrément.
 
-2 Un auditeur responsable continue à disposer des connaissances techniques requises
-
-et de l’expérience nécessaire pour effectuer un audit conformément au présent article
-s’il peut justifier:
-
-26
-27
-
 Introduit par le ch. 1 de l’annexe à l’O du 5 nov. 2014 sur les audits des marchés
 financiers, en vigueur depuis le 1er janv. 2015 (RO 2014 4295).
+Nouvelle teneur selon le ch. 2 de l’annexe 1 à l’O du 25 nov. 2015 sur l’infrastructure des
+marchés financiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5413).
 Introduit par le ch. 1 de l’annexe à l’O du 5 nov. 2014 sur les audits des marchés
 financiers, en vigueur depuis le 1er janv. 2015 (RO 2014 4295).
 
@@ -540,6 +544,10 @@ financiers, en vigueur depuis le 1er janv. 2015 (RO 2014 4295).
 
 Dispositions complémentaires et d’exécution du CO
 
+2 Un auditeur responsable continue à disposer des connaissances techniques requises
+
+et de l’expérience nécessaire pour effectuer un audit conformément au présent article
+s’il peut justifier:
 a.
 
 de 100 heures d’audit dans le domaine de surveillance du présent article
@@ -549,10 +557,10 @@ b.
 
 de seize heures de formation continue par année effectuées dans les domaines de surveillance du présent article.
 
-Art. 11f28
+Art. 11f31
 
-Connaissances techniques et expérience pour l’audit de directions
-de fonds, fonds de placement, SICAV, sociétés en commandite de
+Connaissances techniques et expérience pour l’audit de directions de
+fonds, fonds de placement, SICAV, sociétés en commandite de
 placements collectifs, SICAF, gestionnaires de placements collectifs
 et représentants de placements collectifs étrangers
 
@@ -592,30 +600,27 @@ de seize heures de formation continue par année effectuées dans les domaines d
 3 Les heures d’audit des banques dépositaires sont comptabilisées dans les domaines
 
 de surveillance du présent article.
-Art. 11g29
 
-Connaissances techniques et expérience pour l’audit
-des intermédiaires financiers directement soumis à la FINMA
-
-1 Un
-
-auditeur responsable dispose des connaissances techniques requises et de
-l’expérience nécessaire pour effectuer un audit des intermédiaires financiers directement soumis à la FINMA (art. 11a, let. d) s’il peut justifier:
-
-28
-29
+31
 
 8
 
 Introduit par le ch. 1 de l’annexe à l’O du 5 nov. 2014 sur les audits des marchés
 financiers, en vigueur depuis le 1er janv. 2015 (RO 2014 4295).
-Introduit par le ch. 1 de l’annexe à l’O du 5 nov. 2014 sur les audits des marchés
-financiers, en vigueur depuis le 1er janv. 2015 (RO 2014 4295).
 
 O sur la surveillance de la révision
 
+Art. 11g32
+
 221.302.3
 
+Connaissances techniques et expérience pour l’audit des
+intermédiaires financiers directement soumis à la FINMA
+
+1 Un
+
+auditeur responsable dispose des connaissances techniques requises et de
+l’expérience nécessaire pour effectuer un audit des intermédiaires financiers directement soumis à la FINMA (art. 11a, let. d) s’il peut justifier:
 a.
 
 d’une expérience professionnelle de cinq ans dans la fourniture de prestations en matière de révision (art. 2, let. a, LSR) acquise en Suisse ou, dans la
@@ -645,7 +650,7 @@ b.
 de quatre heures de formation continue par année effectuées dans le domaine
 de surveillance du présent article.
 
-Art. 11h30
+Art. 11h33
 
 Formation continue
 
@@ -657,7 +662,7 @@ a.
 
 la formation continue comprend les domaines d’audit définis à l’art. 3 de
 l’ordonnance du 5 novembre 2014 sur les audits des marchés financiers
-(OA-FINMA)31;
+(OA-FINMA)34;
 
 b.
 
@@ -673,10 +678,25 @@ L’activité de conférencier lors de séminaires ainsi que l’enseignement pr
 dispensé comptent double par séminaire ou enseignement.
 3 Les heures d’étude individuelle ne sont pas prises en compte.
 
-Art. 11i32
+32
+33
+34
 
-Conditions allégées pour l’agrément en vue de l’audit
-des intermédiaires financiers directement assujettis à la FINMA
+Introduit par le ch. 1 de l’annexe à l’O du 5 nov. 2014 sur les audits des marchés
+financiers, en vigueur depuis le 1er janv. 2015 (RO 2014 4295).
+Introduit par le ch. 1 de l’annexe à l’O du 5 nov. 2014 sur les audits des marchés
+financiers, en vigueur depuis le 1er janv. 2015 (RO 2014 4295).
+RS 956.161
+
+9
+
+221.302.3
+Art. 11i35
+
+Dispositions complémentaires et d’exécution du CO
+
+Conditions allégées pour l’agrément en vue de l’audit des
+intermédiaires financiers directement assujettis à la FINMA
 (art. 9a, al. 4, LSR)
 
 1 Une entreprise de révision est agréée comme société d’audit pour effectuer l’audit
@@ -684,23 +704,8 @@ des intermédiaires financiers directement assujettis à la FINMA
 des intermédiaires financiers directement assujettis à la FINMA (art. 11a, let. d) si:
 a.
 
-30
-31
-32
-
 elle bénéficie d’un agrément comme réviseur en lieu et place d’un agrément
 comme expert-réviseur;
-Introduit par le ch. 1 de l’annexe à l’O du 5 nov. 2014 sur les audits des marchés
-financiers, en vigueur depuis le 1er janv. 2015 (RO 2014 4295).
-RS 956.161
-Introduit par le ch. 1 de l’annexe à l’O du 5 nov. 2014 sur les audits des marchés
-financiers, en vigueur depuis le 1er janv. 2015 (RO 2014 4295).
-
-9
-
-221.302.3
-
-Dispositions complémentaires et d’exécution du CO
 
 b.
 
@@ -723,10 +728,10 @@ b.
 
 elle remplit les autres conditions d’agrément des auditeurs responsables.
 
-Art. 11j33
+Art. 11j36
 
-Agrément en vue de l’audit des intermédiaires financiers affiliés
-à un organisme d’autorégulation au sens de la LBA34
+Agrément en vue de l’audit des intermédiaires financiers affiliés à un
+organisme d’autorégulation au sens de la LBA37
 
 1 Un
 
@@ -737,10 +742,10 @@ acquises auprès de ces intermédiaires.
 2 Les heures de formation continue doivent être effectuées dans le domaine de la
 
 LBA.
-Art. 11k35
+Art. 11k38
 
 Agrément en vue de l’audit des avocats et des notaires
-selon la LBA36
+selon la LBA39
 
 1 Un auditeur responsable dispose des connaissances requises en matière de législa-
 
@@ -750,20 +755,16 @@ art. 11g et 11j.
 2 Une personne agréée en vue de l’audit en matière de blanchiment d’argent auprès
 
 des avocats et des notaires selon la LBA peut, en dérogation à l’art. 8, al. 1, effectuer
-un audit de manière indépendante sans entreprise individuelle agréée inscrite au
-registre du commerce.
-3 Une personne agréée en vue de l’audit en matière de blanchiment d’argent auprès
-
-des avocats et des notaires selon la LBA est indépendante du membre faisant l’objet
-du contrôle lorsqu’elle respecte les prescriptions des art. 11 LSR et 728 CO.
-
-33
-34
 35
 36
+37
+38
+39
 
 10
 
+Introduit par le ch. 1 de l’annexe à l’O du 5 nov. 2014 sur les audits des marchés
+financiers, en vigueur depuis le 1er janv. 2015 (RO 2014 4295).
 Introduit par le ch. 1 de l’annexe à l’O du 5 nov. 2014 sur les audits des marchés
 financiers, en vigueur depuis le 1er janv. 2015 (RO 2014 4295).
 RS 955.0
@@ -773,9 +774,15 @@ RS 955.0
 
 O sur la surveillance de la révision
 
-Art. 11l37
-
 221.302.3
+
+un audit de manière indépendante sans entreprise individuelle agréée inscrite au
+registre du commerce.
+3 Une personne agréée en vue de l’audit en matière de blanchiment d’argent auprès
+
+des avocats et des notaires selon la LBA est indépendante du membre faisant l’objet
+du contrôle lorsqu’elle respecte les prescriptions des art. 11 LSR et 728 CO.
+Art. 11l40
 
 Indépendance pour l’audit selon les lois sur les marchés financiers
 
@@ -796,37 +803,28 @@ pour lesquelles le droit fédéral prévoit des exigences professionnelles moins
 2bis L’agrément d’une entreprise de révision ou d’un auditeur responsable délivré
 dans un domaine de surveillance donné n’inclut pas l’autorisation d’effectuer un
 audit selon l’art. 24, al. 1, let. a, de la loi du 22 juin 2007 sur la surveillance des
-marchés financiers38 dans un autre domaine de surveillance.39
+marchés financiers41 dans un autre domaine de surveillance.42
 2ter Tout agrément délivré dans un domaine de surveillance selon l’art. 11a, let. a à c,
 
 autorise également à vérifier, dans le domaine de surveillance concerné, le respect
-des dispositions de la LBA40.41
+des dispositions de la LBA43.44
 3 Avant
 
 la décision d’agrément, les appellations telles que «réviseur agréé»,
 «expert-réviseur agréé», «auditeur responsable agréé», «entreprise de révision
 agréée» «entreprise de révision soumise à la surveillance de l’Etat» ou «société
-d’audit agréée» ne peuvent pas être utilisées.42
+d’audit agréée» ne peuvent pas être utilisées.45
 
 Art. 13
-1 …43
-2 ...44
-
-Art. 14
-
-Devoir de coopération
-
-Les personnes physiques et les entreprises qui, d’après leur inscription au registre du
-commerce, leur activité ou leur publicité, pourraient être soumises à la LSR sont
-tenues de fournir sur demande à l’autorité de surveillance tous les documents et
-37
-38
-39
+1 …46
+2 …47
 40
 41
 42
 43
 44
+45
+46
 
 Introduit par le ch. 1 de l’annexe à l’O du 5 nov. 2014 sur les audits des marchés
 financiers, en vigueur depuis le 1er janv. 2015 (RO 2014 4295).
@@ -840,14 +838,19 @@ Nouvelle teneur selon le ch. 1 de l’annexe à l’O du 5 nov. 2014 sur les aud
 financiers, en vigueur depuis le 1er janv. 2015 (RO 2014 4295).
 Abrogé par le ch. 1 de l’annexe à l’O du 5 nov. 2014 sur les audits des marchés
 financiers, avec effet au 1er janv. 2015 (RO 2014 4295).
-Abrogé par le ch. I de l’O du 1er juil. 2015, avec effet au 1er oct. 2015 (RO 2015 2439).
 
 11
 
 221.302.3
+Art. 14
 
 Dispositions complémentaires et d’exécution du CO
 
+Devoir de coopération
+
+Les personnes physiques et les entreprises qui, d’après leur inscription au registre du
+commerce, leur activité ou leur publicité, pourraient être soumises à la LSR sont
+tenues de fournir sur demande à l’autorité de surveillance tous les documents et
 renseignements dont elle a besoin pour examiner si leur activité requiert un agrément.
 Art. 15
 
@@ -862,7 +865,7 @@ Section 2
 
 Registre des réviseurs
 
-Art. 1645
+Art. 1648
 Art. 17
 
 Exigences relatives au registre
@@ -889,7 +892,8 @@ Personnes physiques
 
 L’inscription d’une personne physique agréée comprend les indications suivantes:
 
-45
+47
+48
 
 12
 
@@ -904,6 +908,11 @@ ses nom et prénom;
 c.
 
 son lieu d’origine;
+Abrogé par le ch. I de l’O du 1er juil. 2015, avec effet au 1er oct. 2015 (RO 2015 2439).
+Abrogé par le ch. 5 de l’annexe à l’O du 15 oct. 2008 sur les audits des marchés
+financiers, avec effet au 1er janv. 2009 (RO 2008 5363).
+
+O sur la surveillance de la révision
 
 d.
 
@@ -917,14 +926,9 @@ f.
 
 le cas échéant, la mention du caractère provisoire de l’agrément;
 
-Abrogé par le ch. 5 de l’annexe à l’O du 15 oct. 2008 sur les audits des marchés
-financiers, avec effet au 1er janv. 2009 (RO 2008 5363).
-
-O sur la surveillance de la révision
-
 221.302.3
 
-g.46 le cas échéant, les fonctions de la personne ainsi que la raison de commerce
+g.49 le cas échéant, les fonctions de la personne ainsi que la raison de commerce
 ou le nom inscrit au registre du commerce, l’adresse et le numéro d’identification des entreprises de l’entreprise de révision:
 1. dont la personne est le chef ou l’associé,
 2. dans laquelle elle siège au sein de l’organe supérieur de direction ou
@@ -945,12 +949,12 @@ Art. 20
 Entreprises de révision
 
 L’inscription d’une entreprise de révision comprend les indications suivantes:
-a.47 son numéro d’identification des entreprises;
+a.50 son numéro d’identification des entreprises;
 b.
 
 sa raison de commerce ou son nom et sa forme juridique tels qu’ils sont inscrits au registre du commerce;
 
-c.48 son adresse et son siège ainsi que pour les succursales d’entreprises de révision ayant leur siège à l’étranger, la mention du siège principal;
+c.51 son adresse et son siège ainsi que pour les succursales d’entreprises de révision ayant leur siège à l’étranger, la mention du siège principal;
 d.
 
 la date de l’agrément;
@@ -963,19 +967,16 @@ f.
 
 le cas échéant, la mention du caractère provisoire de l’agrément;
 
-fbis.49 la règlementation selon laquelle le système d’assurance-qualité interne est
+fbis.52 la règlementation selon laquelle le système d’assurance-qualité interne est
 exploité ou, le cas échéant, la mention de l’absence d’un tel système (art. 49,
 al. 2);
-fter.50 le type d’assurance-qualité externe ou, le cas échéant, la mention de
+fter.53 le type d’assurance-qualité externe ou, le cas échéant, la mention de
 l’absence d’un tel système;
-g.51 le numéro d’identification des entreprises, l’adresse et le siège de toutes les
-succursales en Suisse inscrites au registre du commerce;
-46
-47
-48
+
 49
 50
 51
+52
 
 Nouvelle teneur selon le ch. I de l’O du 14 nov. 2012, en vigueur depuis le 1er déc. 2012
 (RO 2012 6071).
@@ -985,10 +986,6 @@ Nouvelle teneur selon le ch. I de l’O du 14 nov. 2012, en vigueur depuis le 1e
 (RO 2012 6071).
 Introduite par le ch. I de l’O du 14 nov. 2012, en vigueur depuis le 1er déc. 2012
 (RO 2012 6071).
-Introduite par le ch. I de l’O du 14 nov. 2012, en vigueur depuis le 1er déc. 2012
-(RO 2012 6071).
-Nouvelle teneur selon le ch. I de l’O du 14 nov. 2012, en vigueur depuis le 1er déc. 2012
-(RO 2012 6071).
 
 13
 
@@ -996,7 +993,9 @@ Nouvelle teneur selon le ch. I de l’O du 14 nov. 2012, en vigueur depuis le 1e
 
 Dispositions complémentaires et d’exécution du CO
 
-gbis.52 le cas échéant, les références assurant la traçabilité des inscriptions,
+g.54 le numéro d’identification des entreprises, l’adresse et le siège de toutes les
+succursales en Suisse inscrites au registre du commerce;
+gbis.55 le cas échéant, les références assurant la traçabilité des inscriptions,
 notamment lors de restructurations;
 h.
 
@@ -1007,30 +1006,27 @@ i.
 le cas échéant, les agréments découlant de lois spéciales suisses et permettant de fournir des prestations en matière de révision, y compris le nom et
 l’adresse de l’autorité d’agrément;
 
-j.
-
-…53
-
-Art. 21
+j.56 …
+Art. 2157
 
 Agrément découlant de lois spéciales
 
-1 Les autorités de surveillance instituées en vertu de lois spéciales se fondent sur les
+1 Les autres autorités de surveillance suisses au sens de l’art. 22 LSR se fondent sur
 
-agréments de l’autorité de surveillance pour déterminer et évaluer les conditions
+les agréments de l’autorité de surveillance pour déterminer et évaluer les conditions
 d’agrément découlant de lois spéciales. Elles retirent leur agrément si l’autorité de
 surveillance retire le sien.
-2 Les autorités de surveillance instituées en vertu de lois spéciales procèdent direc-
+2 Les autres autorités de surveillance suisses procèdent directement par voie électro-
 
-tement par voie électronique à l’inscription, la modification et la radiation des agréments découlant de lois spéciales accordés à des personnes ou à des entreprises dans
-le registre de l’autorité de surveillance. L’autorité de surveillance règle les détails de
-cet accès dans une ordonnance.54
-3 …55
-4 Les autorités de surveillance instituées en vertu de lois spéciales et l’autorité de
+nique à l’inscription, la modification et la radiation des agréments découlant de lois
+spéciales accordés à des personnes ou à des entreprises dans le registre de l’autorité
+de surveillance. L’autorité de surveillance règle les détails de cet accès dans une
+ordonnance.
+3 Les autres autorités de surveillance suisses et l’autorité de surveillance se commu-
 
-surveillance se communiquent mutuellement tout retrait d’agrément pour une durée
-déterminée ou indéterminée ou toute autre modification d’agrément.
-Art. 21a56
+niquent tout retrait d’agrément pour une durée déterminée ou indéterminée ou toute
+autre modification d’agrément.
+Art. 21a58
 
 Transfert de l’agrément
 
@@ -1038,6 +1034,15 @@ Transfert de l’agrément
 
 transfère l’agrément d’une entreprise de révision à l’autre.
 2 L’autorité de surveillance transfère l’agrément:
+
+53
+54
+55
+56
+57
+58
+
+14
 
 a.
 
@@ -1047,30 +1052,25 @@ b.
 
 si l’entreprise reprenante remplit les conditions d’octroi.
 
-3 Le transfert de l’agrément octroyé à une personne physique est exclu.
-
-52
-53
-54
-55
-56
-
-14
-
+Introduite par le ch. I de l’O du 14 nov. 2012, en vigueur depuis le 1er déc. 2012
+(RO 2012 6071).
+Nouvelle teneur selon le ch. I de l’O du 14 nov. 2012, en vigueur depuis le 1er déc. 2012
+(RO 2012 6071).
 Introduite par le ch. I de l’O du 14 nov. 2012, en vigueur depuis le 1er déc. 2012
 (RO 2012 6071).
 Abrogée par le ch. I de l’O du 1er juil. 2015, avec effet au 1er oct. 2015 (RO 2015 2439).
-Nouvelle teneur selon le ch. I de l’O du 14 nov. 2012, en vigueur depuis le 1er déc. 2012
-(RO 2012 6071).
-Abrogé par le ch. I de l’O du 14 nov. 2012, avec effet au 1er déc. 2012 (RO 2012 6071).
+Nouvelle teneur selon le ch. 1 de l’annexe à l’O du 18 nov. 2015 sur la surveillance de
+l’assurance-maladie, en vigueur depuis le 1er janv. 2016 (RO 2015 5165).
 Introduit par le ch. I de l’O du 14 nov. 2012, en vigueur depuis le 1er déc. 2012
 (RO 2012 6071).
 
 O sur la surveillance de la révision
 
-Art. 22
-
 221.302.3
+
+3 Le transfert de l’agrément octroyé à une personne physique est exclu.
+
+Art. 22
 
 Radiation de l’inscription
 
@@ -1091,8 +1091,8 @@ d.
 
 la personne agréée ou l’entreprise agréée le requiert;
 
-e.57 la durée de l’agrément de l’entreprise de révision est échue.
-Art. 22a58
+e.59 la durée de l’agrément de l’entreprise de révision est échue.
+Art. 22a60
 
 Rectification du registre
 
@@ -1112,7 +1112,7 @@ Feuille fédérale.
 4 Lorsque les personnes ou les entreprises de révision n’assurent pas elles-mêmes la
 
 rectification, l’autorité de surveillance l’ordonne par voie de décision.
-Art. 2359
+Art. 2361
 
 Conservation et archivage des pièces
 
@@ -1125,14 +1125,10 @@ entreprise séparément et dans l’ordre chronologique.
 radiation au registre de la personne ou de l’entreprise à laquelle elles se rapportent.
 Cette règle ne s’applique pas aux radiations d’entreprises à la suite d’une fusion,
 d’une scission ou dans d’autre cas de restructuration.
-3 A l’échéance du délai de conservation, les pièces sont proposées en vue d’archi-
 
-vage aux Archives fédérales. Les pièces qui ne sont pas classées comme ayant une
-valeur archivistique sont détruites.
-
-57
-58
 59
+60
+61
 
 Introduite par le ch. 1 de l’annexe à l’O du 5 nov. 2014 sur les audits des marchés
 financiers, en vigueur depuis le 1er janv. 2015 (RO 2014 4295).
@@ -1144,9 +1140,14 @@ Nouvelle teneur selon le ch. I de l’O du 14 nov. 2012, en vigueur depuis le 1e
 15
 
 221.302.3
-Art. 24
 
 Dispositions complémentaires et d’exécution du CO
+
+3 A l’échéance du délai de conservation, les pièces sont proposées en vue d’archi-
+
+vage aux Archives fédérales. Les pièces qui ne sont pas classées comme ayant une
+valeur archivistique sont détruites.
+Art. 24
 
 Conservation sous forme électronique
 
@@ -1207,17 +1208,26 @@ Art. 26
 
 Remise de pièces
 
-1 L’autorité de surveillance et les autorités de surveillance instituées en vertu de lois
+1 L’autorité de surveillance et les autres autorités de surveillance suisses peuvent
 
-spéciales peuvent s’accorder mutuellement un accès électronique aux demandes
-d’agrément, aux documents joints et aux autres pièces.
+s’accorder mutuellement un accès électronique aux demandes d’agrément, aux
+documents joints et aux autres pièces.62
 2 L’autorité de surveillance peut refuser la remise de pièces si:
-
-16
 
 a.
 
+62
+
+16
+
 elle en a besoin pour se forger une opinion;
+
+Nouvelle teneur selon le ch. 1 de l’annexe à l’O du 18 nov. 2015 sur la surveillance de
+l’assurance-maladie, en vigueur depuis le 1er janv. 2016 (RO 2015 5165).
+
+O sur la surveillance de la révision
+
+221.302.3
 
 b.
 
@@ -1228,11 +1238,7 @@ c.
 
 leur remise est incompatible avec les buts de la surveillance de la révision.
 
-O sur la surveillance de la révision
-
 Art. 27
-
-221.302.3
 
 Coordination avec les autorités du registre du commerce
 
@@ -1242,7 +1248,7 @@ et de leurs dispositions d’exécution.
 
 Section 3
 Contrôle des entreprises de révision soumises à la surveillance de l’Etat
-Art. 2860
+Art. 2863
 Art. 29
 
 Personne qui dirige la révision
@@ -1259,7 +1265,7 @@ de travail et sa méthode de révision.
 4 L’entreprise de révision communique sans délai à l’autorité de surveillance tout
 
 changement de personne qui dirige la révision et les motifs de ce changement.
-Art. 3061
+Art. 3064
 
 Rapport
 
@@ -1271,16 +1277,9 @@ matière de surveillance pour l’exercice s’achevant le 30 juin (rapport de s
 
 rapport si elle a été agréée pendant l’année civile en cours ou si elle est contrôlée par
 l’autorité de surveillance pendant cette année civile.
-Art. 31
 
-Actualisation des documents joints à la demande d’agrément
-
-L’entreprise de révision soumise à la surveillance de l’Etat remet à l’autorité de
-surveillance les documents actualisés joints à sa demande d’agrément en même
-temps que le rapport visé à l’art. 30.
-
-60
-61
+63
+64
 
 Abrogé par le ch. 1 de l’annexe à l’O du 5 nov. 2014 sur les audits des marchés
 financiers, avec effet au 1er janv. 2015 (RO 2014 4295).
@@ -1290,9 +1289,16 @@ Nouvelle teneur selon le ch. I de l’O du 14 nov. 2012, en vigueur depuis le 1e
 17
 
 221.302.3
-Art. 32
+Art. 31
 
 Dispositions complémentaires et d’exécution du CO
+
+Actualisation des documents joints à la demande d’agrément
+
+L’entreprise de révision soumise à la surveillance de l’Etat remet à l’autorité de
+surveillance les documents actualisés joints à sa demande d’agrément en même
+temps que le rapport visé à l’art. 30.
+Art. 32
 
 Procédure de contrôle
 
@@ -1300,13 +1306,13 @@ Procédure de contrôle
 
 matière le contrôle des entreprises de révision soumises à la surveillance de l’Etat.
 2 Elle fixe la forme et l’objet du contrôle et détermine la manière de procéder.
-3 Elle peut mener le contrôle conjointement avec les autorités de surveillance insti-
+3 Elle peut mener le contrôle conjointement avec les autres autorités de surveillance
 
-tuées en vertu de lois spéciales.
-Art. 3362
+suisses.65
+Art. 3366
 
-Contrôle des entreprises de révision soumises volontairement
-à la surveillance de l’Etat
+Contrôle des entreprises de révision soumises volontairement à la
+surveillance de l’Etat
 
 1 Lorsque l’entreprise de révision s’est soumise volontairement à la surveillance de
 
@@ -1322,11 +1328,18 @@ Section 4
 
 Autorité de surveillance
 
-Art. 3463
+Art. 3467
 
-Reconnaissance des règlements d’examen64
+Reconnaissance des règlements d’examen68
 
 1 L’autorité de surveillance reconnaît un règlement d’examen lorsque celui-ci:
+
+65
+66
+67
+68
+
+18
 
 a.
 
@@ -1339,6 +1352,19 @@ b.
 prévoit que l’examen est proposé dans toutes les langues officielles; le
 règlement d’examen peut également prévoir, en sus, la possibilité de passer
 l’examen en anglais.
+
+Nouvelle teneur selon le ch. 1 de l’annexe à l’O du 18 nov. 2015 sur la surveillance de
+l’assurance-maladie, en vigueur depuis le 1er janv. 2016 (RO 2015 5165).
+Nouvelle teneur selon le ch. 1 de l’annexe à l’O du 5 nov. 2014 sur les audits des marchés
+financiers, en vigueur depuis le 1er janv. 2015 (RO 2014 4295).
+Nouvelle teneur selon le ch. I de l’O du 10 nov. 2010, en vigueur depuis le 1er déc. 2010
+(RO 2010 5171).
+Nouvelle teneur selon le ch. I de l’O du 14 nov. 2012, en vigueur depuis le 1er déc. 2012
+(RO 2012 6071).
+
+O sur la surveillance de la révision
+
+221.302.3
 
 2 Elle peut édicter d’autres dispositions, notamment concernant le contenu du règle-
 
@@ -1354,24 +1380,7 @@ Prévention des conflits d’intérêts
 1 Le directeur et le personnel de l’autorité de surveillance doivent être indépendants
 
 du secteur de la révision.
-62
-63
-64
-
-18
-
-Nouvelle teneur selon le ch. 1 de l’annexe à l’O du 5 nov. 2014 sur les audits des marchés
-financiers, en vigueur depuis le 1er janv. 2015 (RO 2014 4295).
-Nouvelle teneur selon le ch. I de l’O du 10 nov. 2010, en vigueur depuis le 1er déc. 2010
-(RO 2010 5171).
-Nouvelle teneur selon le ch. I de l’O du 14 nov. 2012, en vigueur depuis le 1er déc. 2012
-(RO 2012 6071).
-
-O sur la surveillance de la révision
-
-221.302.3
-
-2 …65
+2 …69
 
 Art. 36
 
@@ -1400,16 +1409,21 @@ Principe
 1 L’autorité de surveillance perçoit des émoluments pour ses décisions, ses contrôles
 
 et ses prestations.
-2 L’ordonnance générale du 8 septembre 2004 sur les émoluments66 est applicable
+2 L’ordonnance générale du 8 septembre 2004 sur les émoluments70 est applicable
 
 sauf disposition particulière de la présente ordonnance.
-Art. 3867
+Art. 3871
 
 Agrément
 
 1 L’autorité de surveillance perçoit un émolument auprès du requérant pour les
 
 prestations suivantes:
+
+69
+70
+71
+
 a.
 
 l’examen de la demande d’agrément;
@@ -1421,12 +1435,22 @@ le renouvellement de l’agrément;
 c.
 
 le changement du type d’agrément;
+Abrogé par le ch. 1 de l’annexe à l’O du 5 nov. 2014 sur les audits des marchés
+financiers, avec effet au 1er janv. 2015 (RO 2014 4295).
+RS 172.041.1
+Nouvelle teneur selon le ch. I de l’O du 14 nov. 2012, en vigueur depuis le 1er déc. 2012
+(RO 2012 6071).
 
+19
+
+221.302.3
 d.
+
+Dispositions complémentaires et d’exécution du CO
 
 le transfert de l’agrément (art. 21a).
 
-2 L’émolument se monte, par agrément, à:68
+2 L’émolument se monte, par agrément, à:72
 
 a.
 
@@ -1439,25 +1463,6 @@ b.
 3 L’émolument dû pour l’agrément initial d’une entreprise individuelle dans laquelle
 
 le chef de l’entreprise est seul à fournir des prestations de révision est compensé par
-65
-66
-67
-68
-
-Abrogé par le ch. 1 de l’annexe à l’O du 5 nov. 2014 sur les audits des marchés
-financiers, avec effet au 1er janv. 2015 (RO 2014 4295).
-RS 172.041.1
-Nouvelle teneur selon le ch. I de l’O du 14 nov. 2012, en vigueur depuis le 1er déc. 2012
-(RO 2012 6071).
-Nouvelle teneur selon le ch. 1 de l’annexe à l’O du 5 nov. 2014 sur les audits des marchés
-financiers, en vigueur depuis le 1er janv. 2015 (RO 2014 4295).
-
-19
-
-221.302.3
-
-Dispositions complémentaires et d’exécution du CO
-
 l’émolument qu’il a payé pour l’examen de sa propre demande d’agrément. En cas
 de renouvellement de l’agrément d’entreprises individuelles, l’émolument dû par
 une personne physique est perçu.
@@ -1472,11 +1477,11 @@ volontairement à la surveillance sont également tenues de payer l’émolument
 6 Lorsqu’une entreprise de révision soumise à la surveillance de l’Etat dépose simul-
 
 tanément plusieurs demandes d’agrément, les émoluments sont calculés en fonction
-du temps consacré.69
+du temps consacré.73
 7 Lorsqu’une entreprise de révision soumise à la surveillance de l’Etat n’effectue que
 
 l’audit des intermédiaires financiers directement assujettis à la FINMA (art. 11a,
-let. d), les émoluments dus se montent à 1500 francs.70
+let. d), les émoluments dus se montent à 1500 francs.74
 Art. 39
 
 Contrôle des entreprises de révision soumises à la surveillance
@@ -1496,9 +1501,28 @@ Autres décisions et prestations
 1 Un émolument calculé en fonction du temps consacré est perçu pour les autres
 
 décisions et prestations. Le tarif horaire est de 250 francs.
-2 …71
+2 …75
+
+72
+73
+74
+75
+
+20
+
+Nouvelle teneur selon le ch. 1 de l’annexe à l’O du 5 nov. 2014 sur les audits des marchés
+financiers, en vigueur depuis le 1er janv. 2015 (RO 2014 4295).
+Introduit par le ch. 1 de l’annexe à l’O du 5 nov. 2014 sur les audits des marchés
+financiers, en vigueur depuis le 1er janv. 2015 (RO 2014 4295).
+Introduit par le ch. 1 de l’annexe à l’O du 5 nov. 2014 sur les audits des marchés
+financiers, en vigueur depuis le 1er janv. 2015 (RO 2014 4295).
+Abrogé par le ch. I de l’O du 14 nov. 2012, avec effet au 1er déc. 2012 (RO 2012 6071).
+
+O sur la surveillance de la révision
 
 Art. 41
+
+221.302.3
 
 Adaptation au renchérissement
 
@@ -1512,22 +1536,6 @@ Redevance de surveillance
 
 soumises à la surveillance de l’Etat une redevance de surveillance pour financer les
 coûts non couverts par les émoluments.
-69
-70
-71
-
-20
-
-Introduit par le ch. 1 de l’annexe à l’O du 5 nov. 2014 sur les audits des marchés
-financiers, en vigueur depuis le 1er janv. 2015 (RO 2014 4295).
-Introduit par le ch. 1 de l’annexe à l’O du 5 nov. 2014 sur les audits des marchés
-financiers, en vigueur depuis le 1er janv. 2015 (RO 2014 4295).
-Abrogé par le ch. I de l’O du 14 nov. 2012, avec effet au 1er déc. 2012 (RO 2012 6071).
-
-O sur la surveillance de la révision
-
-221.302.3
-
 2 La redevance de surveillance d’une entreprise de révision soumise à la surveillance
 
 de l’Etat est calculée en fonction des honoraires de révision qu’elle a perçus par
@@ -1536,7 +1544,7 @@ de révision soumises à la surveillance de l’Etat. Cette redevance est toutef
 10 000 francs au minimum.
 2bis La redevance est de 2500 francs au minimum pour les entreprises de révision
 soumises à la surveillance de l’Etat qui n’auditent que des intermédiaires financiers
-directement assujettis à la FINMA (art. 11a, let. d).72
+directement assujettis à la FINMA (art. 11a, let. d).76
 3 Sont déterminants les honoraires de révision au sens de l’art. 11, al. 3.
 
 Art. 43
@@ -1565,42 +1573,32 @@ Section 6
 Contraventions
 
 Art. 45
-1 Est puni d’une amende de 100 000 francs au plus quiconque intentionnellement:73
+1 Est puni d’une amende de 100 000 francs au plus quiconque intentionnellement:77
 
-a.
-
-donne de fausses indications dans la demande d’agrément;
-
-b.74 se
-
-prévaut d’une appellation telle que «réviseur agréé», «expert-réviseur
-agréé», «auditeur responsable agréé», «entreprise de révision agréée»,
-«entreprise de révision soumise à la surveillance de l’Etat» ou «société
-d’audit agréée» (art. 12, al. 3);
-
-c.
-
-72
-73
-74
-
-contrevient au devoir de communication prévu à l’art. 13 ou, malgré un
-avertissement préalable, au devoir de coopération prévu à l’art. 14.
+76
+77
 
 Introduit par le ch. 1 de l’annexe à l’O du 5 nov. 2014 sur les audits des marchés
 financiers, en vigueur depuis le 1er janv. 2015 (RO 2014 4295).
 Nouvelle teneur selon le ch. I de l’O du 14 nov. 2012, en vigueur depuis le 1er déc. 2012
 (RO 2012 6071).
-Nouvelle teneur selon le ch. 1 de l’annexe à l’O du 5 nov. 2014 sur les audits des marchés
-financiers, en vigueur depuis le 1er janv. 2015 (RO 2014 4295).
 
 21
 
 221.302.3
+a.
 
 Dispositions complémentaires et d’exécution du CO
 
-2 Si l’auteur agit par négligence, l’amende est de 50 000 francs au plus.75
+donne de fausses indications dans la demande d’agrément;
+
+b.78 se prévaut d’une appellation telle que «réviseur agréé», «expert-réviseur
+agréé», «auditeur responsable agréé», «entreprise de révision agréée»,
+«entreprise de révision soumise à la surveillance de l’Etat» ou «société
+d’audit agréée» (art. 12, al. 3);
+c.79 contrevient, malgré un avertissement préalable, au devoir de coopération
+prévu à l'art. 14.
+2 Si l’auteur agit par négligence, l’amende est de 50 000 francs au plus.80
 
 Section 7
 
@@ -1641,6 +1639,22 @@ le délai de manière appropriée pour de justes motifs.
 en informe par écrit les autorités de surveillance concernées instituées en vertu de
 lois spéciales et, le cas échéant, la bourse et adapte le registre. Dans ce cas, la
 demande d’agrément peut être renouvelée selon la procédure ordinaire.
+78
+79
+80
+
+22
+
+Nouvelle teneur selon le ch. 1 de l’annexe à l’O du 5 nov. 2014 sur les audits des marchés
+financiers, en vigueur depuis le 1er janv. 2015 (RO 2014 4295).
+Nouvelle teneur selon le ch. II 1 de l’annexe 2 à l’O du 11 nov. 2015 sur le blanchiment
+d’argent, en vigueur depuis le 1er janv. 2016 (RO 2015 4819).
+Introduit par le ch. I de l’O du 14 nov. 2012, avec effet au 1er déc. 2012 (RO 2012 6071).
+
+O sur la surveillance de la révision
+
+221.302.3
+
 7 Les prestations en matière de révision fournies en vertu d’un agrément provisoire
 
 restent valables même si la personne physique ou l’entreprise n’est pas agréée définitivement par la suite.
@@ -1654,16 +1668,6 @@ dépose une demande d’agrément et est titulaire d’un diplôme étranger cou
 une formation analogue à une formation suisse (art. 4, al. 2, let. d, LSR), est autorisé
 provisoirement à fournir des prestations en matière de révision à condition de suivre
 une formation et d’obtenir un diplôme prouvant qu’il a les connaissances requises du
-75
-
-22
-
-Introduit par le ch. I de l’O du 14 nov. 2012, avec effet au 1er déc. 2012 (RO 2012 6071).
-
-O sur la surveillance de la révision
-
-221.302.3
-
 droit suisse. L’agrément provisoire est retiré si le diplôme final couronnant cette
 formation n’est pas obtenu au 31 août 2008.
 2 Les personnes visées à l’al. 1 ne sont pas tenues de suivre une formation ni
@@ -1673,7 +1677,7 @@ si, durant les trois années précédant la demande d’agrément, elles ont tra
 majoritairement pour une entreprise de révision ayant son siège en Suisse et si elles
 ont fourni essentiellement des services en matière de révision en vertu du droit
 suisse.
-Art. 4976
+Art. 4981
 
 Système d’assurance-qualité
 
@@ -1694,16 +1698,30 @@ Agrément de personnes physique selon l’ancien droit
 1 Les personnes physiques peuvent être agréées conformément à l’art. 43, al. 6, LSR
 
 en tant qu’experts-réviseurs ou en tant que réviseurs si elles prouvent:
+
+81
+82
+
 a.
 
 qu’elles avaient accompli, au 1er juillet 1992, l’une des formations requises
-par l’art. 1, al. 1, de l’ordonnance du 15 juin 1992 sur les qualifications professionnelles des réviseurs particulièrement qualifiés77 et qu’elles avaient
+par l’art. 1, al. 1, de l’ordonnance du 15 juin 1992 sur les qualifications professionnelles des réviseurs particulièrement qualifiés82 et qu’elles avaient
 l’expérience pratique requise par cette disposition;
 
 b.
 
 qu’elles ont, depuis le 1er juillet 1992, travaillé majoritairement et sans interruption significative dans les domaines de la comptabilité et de la révision
 comptable.
+
+Nouvelle teneur selon le ch. I de l’O du 14 nov. 2012, en vigueur depuis le 1er déc. 2012
+(RO 2012 6071).
+[RO 1992 1210]
+
+23
+
+221.302.3
+
+Dispositions complémentaires et d’exécution du CO
 
 2 Il n’est pas nécessaire qu’elles attestent d’une pratique professionnelle acquise
 
@@ -1714,31 +1732,17 @@ Devoir de rotation
 
 Le délai de sept ans fixé pour la rotation des personnes qui dirigent la révision
 (art. 730a, al. 2, CO) commence à courir dès l’entrée en vigueur de la modification
-du code des obligations du 16 décembre 200578. Une fois cette dernière entrée en
+du code des obligations du 16 décembre 200583. Une fois cette dernière entrée en
 vigueur, la personne qui dirige la révision ne peut réviser plus que sept exercices
 comptables.
-76
-77
-78
-
-Nouvelle teneur selon le ch. I de l’O du 14 nov. 2012, en vigueur depuis le 1er déc. 2012
-(RO 2012 6071).
-[RO 1992 1210]
-RO 2007 4791
-
-23
-
-221.302.3
-Art. 51a79
-
-Dispositions complémentaires et d’exécution du CO
+Art. 51a84
 
 Dispositions transitoires de la modification du 5 novembre 2014
 
 1 Les
 
 sociétés d’audit qui auditent exclusivement des intermédiaires financiers
-affiliés à un organisme d’autorégulation au sens de la LBA80 (art. 11a, al. 2) doivent
+affiliés à un organisme d’autorégulation au sens de la LBA85 (art. 11a, al. 2) doivent
 remplir la condition de l’art. 11b, let. a, deux ans après l’entrée en vigueur de la
 présente modification.
 
@@ -1753,7 +1757,7 @@ prévues aux art. 11d, al. 2, let. a, 11e, al. 2, let. a, 11f, al. 2, let. a, 11
 n’ont pas encore fait l’objet d’une décision de la FINMA lors de l’entrée en vigueur
 de la présente modification sont traitées par l’autorité de surveillance en application
 du nouveau droit.
-Art. 51b81
+Art. 51b86
 
 Disposition transitoire relative à la modification du 1er juillet 2015
 
@@ -1770,50 +1774,36 @@ Entrée en vigueur
 1 La présente ordonnance entre en vigueur le 1er septembre 2007 sous réserve des
 
 al. 2 à 4.
-2 L’art. 10, al. 1, entre en vigueur le 1er octobre 2015. Les art. 13, al. 2, et 20, let. j,
 
-dans la teneur du 22 août 200782 n’entrent pas en vigueur.83
-3 L’art. 21 entre en vigueur le 1er septembre 2009.
-4 Les ch. II/7, II/8 et II/9 de l’annexe entrent en vigueur le 1er janvier 2008.
-
-79
-80
-81
-82
 83
+84
+85
+86
 
 24
 
+RO 2007 4791
 Introduit par le ch. 1 de l’annexe à l’O du 5 nov. 2014 sur les audits des marchés
 financiers, en vigueur depuis le 1er janv. 2015 (RO 2014 4295).
 RS 955.0
 Introduit par le ch. I de l’O du 1er juil. 2015, en vigueur depuis le 1er oct. 2015
 (RO 2015 2439).
-RO 2007 3989
-Nouvelle teneur selon le ch. I de l’O du 1er juil. 2015, en vigueur depuis le 1er oct. 2015
-(RO 2015 2439).
 
 O sur la surveillance de la révision
 
 221.302.3
-Annexe 184
-(art. 46)
 
-Abrogation et modification du droit en vigueur
-I
-L’ordonnance du 15 juin 1992 sur les qualifications professionnelles des réviseurs
-particulièrement qualifiés85 est abrogée.
-II
-Sont modifiés comme suit:
-…86
+2 L’art. 10, al. 1, entre en vigueur le 1er octobre 2015. Les art. 13, al. 2, et 20, let. j,
+dans la teneur du 22 août 200787 n’entrent pas en vigueur.88
+3 L’art. 21 entre en vigueur le 1er septembre 2009.
+4 Les ch. II/7, II/8 et II/9 de l’annexe entrent en vigueur le 1er janvier 2008.
 
-84
-85
-86
+87
+88
 
-Anciennement annexe
-[RO 1992 1210]
-Les mod. peuvent être consultées au RO 2007 3989.
+RO 2007 3989
+Nouvelle teneur selon le ch. I de l’O du 1er juil. 2015, en vigueur depuis le 1er oct. 2015
+(RO 2015 2439).
 
 25
 
@@ -1821,7 +1811,32 @@ Les mod. peuvent être consultées au RO 2007 3989.
 
 Dispositions complémentaires et d’exécution du CO
 
-Annexe 287
+Annexe 189
+(art. 46)
+
+Abrogation et modification du droit en vigueur
+I
+L’ordonnance du 15 juin 1992 sur les qualifications professionnelles des réviseurs
+particulièrement qualifiés90 est abrogée.
+II
+Sont modifiés comme suit:
+…91
+
+89
+90
+91
+
+26
+
+Anciennement annexe
+[RO 1992 1210]
+Les mod. peuvent être consultées au RO 2007 3989.
+
+221.302.3
+
+O sur la surveillance de la révision
+
+Annexe 292
 (art. 10, al. 2)
 
 Liste des autorités étrangères reconnues
@@ -1878,11 +1893,8 @@ Croatian Audit Public Oversight Committee
 
 Croatie
 
-Ministry of Finance, Department of Taxes Administration
-and Accounting Policy, Audit Oversight Commission
-
-Lettonie
-
+Ministry of Finance, Department of Taxes Administration and Lettonie
+Accounting Policy, Audit Oversight Commission
 Financial Market Authority Liechtenstein (FMA)
 
 Liechtenstein
@@ -1919,22 +1931,18 @@ Conselho Nacional de Supervisao de Auditoria (CNSA)
 
 Portugal
 
-Consiliul Pentru Supravegherea În Interes Public A Profesiei
-
-Roumanie
-
-87
-
-26
+Contabile (CSIPPC)
+92
 
 Introduite par le ch. II de l’O du 1er juil. 2015, en vigueur depuis le 1er oct. 2015
 (RO 2015 2439).
 
+27
+
 221.302.3
 
-O sur la surveillance de la révision
+Dispositions complémentaires et d’exécution du CO
 
-Contabile (CSIPPC)
 Supervisory Board of Public Accountants
 
 Suède
@@ -1967,10 +1975,4 @@ Public Company Accounting Oversight Board (PCAOB)
 
 Etats-Unis
 
-27
-
-221.302.3
-
 28
-
-Dispositions complémentaires et d’exécution du CO
