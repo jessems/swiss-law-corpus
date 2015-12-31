@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "581.513"
 title: "Verordnung über die Beitragsleistung aus dem Fonds zur Verhütung und Bekämpfung von Feuerschäden"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/4734/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/4735/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1308"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Verordnung
 über die Beitragsleistung aus dem Fonds zur Verhütung
 und Bekämpfung von Feuerschäden
 (Feuerfondsverordnung, FFV)
-Vom 2. Mai 2007 (Stand 1. Januar 2013)
+Vom 2. Mai 2007 (Stand 1. Januar 2016)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf § 37 Abs. 3 und § 41 des Gesetzes über die Gebäudeversicherung (Gebäudeversicherungsgesetz, GebVG) vom 19. September 2006 1),
@@ -29,7 +29,8 @@ Die Aargauische Gebäudeversicherung bestreitet die Aufwendungen für den vorbeu
 Bekämpfung von Feuerschäden.
 2
 Nach Massgabe der vorhandenen Mittel und der nachfolgenden Bestimmungen
-werden Beiträge an das Löschwesen der Gemeinden, die vorgeschriebenen Betriebsfeuerwehren und Löschgruppen sowie an freiwillige Vorkehrungen, die zu einer Verbesserung der Brandsicherheit von Gebäuden führen, ausgerichtet. *
+werden Beiträge an das Löschwesen der Gemeinden, die vorgeschriebenen Betriebsfeuerwehren und Löschgruppen sowie an freiwillige Vorkehrungen, die zu einer
+Verbesserung der Brandsicherheit von Gebäuden führen, ausgerichtet. *
 3
 Beiträge können auch Genossenschaften, Zweckverbänden und Privaten für Aufwendungen ausgerichtet werden, die sie an Stelle der Gemeinden für das Löschwesen tätigen. Es kommen dabei die der betreffenden Gemeinde zustehenden ordentlichen Beiträge zur Anwendung.
 
@@ -45,9 +46,10 @@ AGS 2007 S. 199
 581.513
 § 2
 Beitrag der Fahrhabeversicherungen
+Die Versicherungssunternehmen, die im Kanton Aargau Fahrhabe gegen Feuer
+versichern, haben einen jährlichen Beitrag von 0,05 ‰ des Versicherungskapitals in
+den Feuerfonds zu bezahlen.
 1
-Die Versicherungssunternehmen, die im Kanton Aargau Fahrhabe gegen Feuer versichern, haben einen jährlichen Beitrag von 0,05 ‰ des Versicherungskapitals in den
-Feuerfonds zu bezahlen.
 
 2. Beiträge Feuerwehrwesen *
 2.1 Beiträge an Gemeinden, Betriebsfeuerwehren und
@@ -73,7 +75,7 @@ Wasserversorgungs- und Hydrantenanlagen.
 § 4
 Beitragsarten und Anwendungsfälle
 1
-Beiträge werden entweder auf Gesuch hin im Einzelfall zugesichert oder als jährli che Pauschale ausgerichtet.
+Beiträge werden entweder auf Gesuch hin im Einzelfall zugesichert oder als jährliche Pauschale ausgerichtet.
 2
 Beitragsgesuche sind einzureichen für die Erstellung, den Umbau und die Erweiterung von Feuerwehrlokalen sowie von Löschwasserbehältern, ferner für die Anschaffung von Feuerwehrfahrzeugen, Spezialanhängern, Motorspritzen und Anhängeleitern. *
 3
@@ -94,17 +96,17 @@ Unterhalt und Reparaturen.
 581.513
 § 5
 Berechnungsbasis für Beiträge an Feuerwehrlokale
-1
 Der Verwaltungsrat der Aargauischen Gebäudeversicherung legt für Feuerwehrlokale den höchstens beitragsberechtigten m3-Preis fest. Dieser wird jährlich durch die
 Geschäftsleitung angepasst, wenn sich der Zürcher Index für Wohnbaupreise, ausgehend von der letzten Anpassung, um 2 % oder mehr verändert hat. Bruchteile von
 Indexpunkten werden bis 0,4 ab- und ab 0,5 aufgerundet.
+1
+
 § 6
 
 Berechnung des ordentlichen Einzelbeitrags und des jährlichen pauschalen
 Beitrags im Feuerwehrbereich *
 1
-Die ordentlichen Einzelbeiträge und die jährlichen pauschalen Beiträge an die
-Gemeinden werden nach Massgabe des Ertrags des Feuerwehrpflichtersatzes gemäss
+Die ordentlichen Einzelbeiträge und die jährlichen pauschalen Beiträge an die Gemeinden werden nach Massgabe des Ertrags des Feuerwehrpflichtersatzes gemäss
 der Skala in Anhang 1 berechnet. Rechnerische Basis der Pauschale bilden hierbei
 die theoretischen jährlichen Investitionskosten gemäss der jeweiligen Grössenklasse
 (Anhang 2). *
@@ -113,23 +115,27 @@ Ordentliche Beiträge, Kürzung
 1
 Gemeinden, für deren Feuerwehren kein Rationalisierungspotential festgestellt
 wird oder die das vorhandene Rationalisierungspotential wegen der Weigerung einer
-anderen Gemeinde nicht nutzen können, erhalten den ordentlichen Einzelbeitrag beziehungsweise Pauschalbeitrag. Das Rationalisierungspotential wird von der Aargauischen Gebäudeversicherung festgestellt.
+anderen Gemeinde nicht nutzen können, erhalten den ordentlichen Einzelbeitrag
+beziehungsweise Pauschalbeitrag. Das Rationalisierungspotential wird von der Aargauischen Gebäudeversicherung festgestellt.
 2
 Gemeinden mit zusammengeschlossenen Feuerwehren, die das zusätzliche Rationalisierungspotential nicht nutzen, wird die Höhe des Beitragssatzes gemäss Anhang
 1 um die Zahl 15 reduziert.
 3
-Gemeinden mit eigenständiger Feuerwehr, die das bestehende Rationalisierungspotential nicht nutzen, wird die Höhe des Beitragssatzes gemäss Anhang 1
-um die Zahl 30 reduziert. Ist die eigenständige Feuerwehr durch Gemeindezusammenschluss nach dem 1. Januar 2000 entstanden, erfolgt die Beitragskürzung gestützt auf Absatz 2.
+Gemeinden mit eigenständiger Feuerwehr, die das bestehende Rationalisierungspotential nicht nutzen, wird die Höhe des Beitragssatzes gemäss Anhang 1 um die Zahl
+30 reduziert. Ist die eigenständige Feuerwehr durch Gemeindezusammenschluss
+nach dem 1. Januar 2000 entstanden, erfolgt die Beitragskürzung gestützt auf Absatz
+2.
 4
 Betriebsfeuerwehren und Betriebslöschgruppen erhalten den ordentlichen Beitrag
 aufgrund der in den Skalen in Anhang 1 aufgeführten Mindestbeitragssätze.
 5
-Die jährlichen pauschalen Beiträge unterliegen ebenfalls den Korrekturfaktoren gemäss Absatz 2 und 3.
+Die jährlichen pauschalen Beiträge unterliegen ebenfalls den Korrekturfaktoren
+gemäss Absatz 2 und 3.
 § 8
 Amortisation
 1
 Werden Fahrzeuge, Geräte oder Feuerwehrlokale vor Ablauf der Amortisationszeit
-(Anhang 3) ersetzt, muss der für den noch nicht amortisierten Anteil geleistete Bei trag der Aargauischen Gebäudeversicherung zurückerstattet werden.
+(Anhang 3) ersetzt, muss der für den noch nicht amortisierten Anteil geleistete Beitrag der Aargauischen Gebäudeversicherung zurückerstattet werden.
 2
 Wird ein Feuerwehrlokal bei einem Zusammenschluss von Feuerwehren nicht
 mehr benötigt, entfällt eine allfällige Rückzahlung an die Aargauische Gebäudeversicherung.
@@ -139,8 +145,8 @@ mehr benötigt, entfällt eine allfällige Rückzahlung an die Aargauische Gebä
 581.513
 3
 
-Werden Fahrzeuge und Geräte bei einem Zusammenschluss von Feuerwehren nicht
-mehr benötigt und verkauft, beträgt die Rückzahlung an die Aargauische Gebäudeversicherung noch 50 % des Betrags gemäss Absatz 1.
+Werden Fahrzeuge und Geräte bei einem Zusammenschluss von Feuerwehren
+nicht mehr benötigt und verkauft, beträgt die Rückzahlung an die Aargauische Gebäudeversicherung noch 50 % des Betrags gemäss Absatz 1.
 § 9
 Spezielle, feste Beiträge
 1
@@ -155,7 +161,7 @@ c)
 private Handfeuerlöscher: 50 % der Kosten der Neufüllung nach dem Einsatz
 des Löschers zur Verhinderung eines Gebäudebrands.
 2
-Den Stützpunktfeuerwehren A wird für die notwendigen Fahrzeuge, Atemschutz-Langzeitgeräte und Ausrüstungen für den Wassertransport die Höhe des Beitragssatzes gemäss § 7 um die Zahl 45 erhöht.
+Den Stützpunktfeuerwehren A wird für die notwendigen Fahrzeuge, AtemschutzLangzeitgeräte und Ausrüstungen für den Wassertransport die Höhe des Beitragssatzes gemäss § 7 um die Zahl 45 erhöht.
 3
 Bei ausgewiesenem Bedarf kann ausnahmsweise den Stützpunktfeuerwehren A für
 weitere Ausrüstungen die Höhe des Beitragssatzes gemäss § 7 um höchstens die
@@ -204,12 +210,12 @@ Ausbildungsbeiträge
 Der Fonds zur Verhütung und Bekämpfung von Feuerschäden übernimmt
 a)
 bei den nach § 22 des Feuerwehrgesetzes (FwG) vom 23. März 1971 1) angeordneten Feuerwehrkursen, Inspektionen, Rapporten und Übungen die Kosten
-für Instruktion, Verwaltung, Sold, Unterkunft, Verpflegung und Reiseentschädigung. Die Höhe des Soldes wird vom Verwaltungsrat der Aargauischen Gebäudeversicherung festgesetzt,
+für Instruktion, Verwaltung, Sold, Unterkunft, Verpflegung und Reiseentschädigung. Die Höhe des Soldes wird vom Verwaltungsrat der Aargauischen
+Gebäudeversicherung festgesetzt,
 b)
 die Kosten der im Auftrag der Aargauischen Gebäudeversicherung durchgeführten Ausbildungskurse.
 § 12
 Versicherungsbeiträge
-1
 Zu Lasten des Fonds zur Verhütung und Bekämpfung von Feuerschäden schliesst
 die Aargauische Gebäudeversicherung Verträge ab für
 a)
@@ -222,6 +228,7 @@ die Haftpflichtversicherung für Feuerwehrkurse,
 d)
 die Vollkaskoversicherung der Privatfahrzeuge von Feuerwehrinstruktoren bei
 Dienstfahrten.
+1
 
 4. … *
 2.3 Gesuchsverfahren *
@@ -240,7 +247,6 @@ SAR 581.100
 581.513
 § 14
 Feuerwehrgerätelokale
-1
 Beitragsgesuche für die Erstellung, den Umbau und die Erweiterung von Feuerwehrlokalen sind vor der definitiven Auftragserteilung der Aargauischen Gebäudeversicherung einzureichen.
 2
 Den Beitragsgesuchen sind in einfacher Ausführung beizugeben
@@ -252,6 +258,8 @@ c)
 detaillierte Kostenberechnung,
 d)
 kubische Kostenberechnungen nach den SIA-Normen.
+1
+
 § 15 *
 
 …
@@ -262,11 +270,11 @@ kubische Kostenberechnungen nach den SIA-Normen.
 
 § 17
 Projektänderung
-1
 Wird ein beitragsberechtigtes Vorhaben nach der Beitragszusicherung geändert, ist
 der Aargauischen Gebäudeversicherung hiervon unverzüglich Kenntnis zu geben
 und, falls bei den Kosten eine Änderung eintritt, ein ergänzendes Beitragsgesuch
 einzusenden.
+1
 
 5. … *
 2.4 Verfall der Beiträge *
@@ -292,7 +300,6 @@ wird. Auf begründetes Gesuch hin kann die Frist angemessen verlängert werden.
 2.5 Auszahlung der Beiträge *
 § 19
 Voraussetzungen der Auszahlung
-1
 Die pauschalen Beiträge für das laufende Jahr werden Mitte des Jahrs ausbezahlt,
 sofern die periodischen Inspektionen der Aargauischen Gebäudeversicherung keine
 personellen und materiellen Mängel aufzeigen. Nach Behebung eines Mangels werden die entgangenen Pauschalbeiträge für maximal die 5 letzten Jahre nachbezahlt.
@@ -306,14 +313,16 @@ Bei grösseren Beitragszusicherungen kann die Aargauische Gebäudeversicherung
 auf Gesuch hin im Rahmen von Budget und vorhandenen Mitteln Teilzahlungen an
 ausgewiesene Aufwendungen ausrichten.
 5
-Bei zusammengeschlossenen Feuerwehren werden die Anteile der beteiligten
-Gemeinden nach Massgabe der Einwohnerzahl berechnet.
-§ 19a * Teuerung
+Bei zusammengeschlossenen Feuerwehren werden die Anteile der beteiligten Gemeinden nach Massgabe der Einwohnerzahl berechnet.
 1
+
+§ 19a * Teuerung
 Die Aargauische Gebäudeversicherung passt die Pauschalen gemäss § 10 Abs. 1
 sowie die theoretischen Investitionskosten gemäss Anhang 2 auf den 1. Januar des
 nachfolgenden Jahres an, sofern der Landesindex der Konsumentenpreise sich um
-mehr als 5 % (Stand jeweils 30. September) verändert hat. Die Ansätze werden jeweils auf die nächsten hundert Franken aufgerundet.
+mehr als 5 % (Stand jeweils 31. Mai) verändert hat. Die Ansätze gemäss § 10 Abs.
+1 werden jeweils auf die nächsten Franken, gemäss Anhang 2 auf die nächsten hundert Franken aufgerundet. *
+1
 
 7. … *
 2.6 Verpflichtungen der Beitragsempfänger *
@@ -350,16 +359,17 @@ Einrichtungen und bauliche Massnahmen zur Verhinderung der Brand- und
 Rauchausbreitung.
 2
 Beiträge werden nur an Vorkehrungen ausgerichtet, die einen wesentlichen Beitrag
-an die Verminderung der Schadenlast der Aargauischen Gebäudeversicherung leisten
-können.
+an die Verminderung der Schadenlast der Aargauischen Gebäudeversicherung leisten können.
 § 20b * Höhe der Beiträge
-1
 Die Aargauische Gebäudeversicherung kann an beitragsberechtigte Brandschutzmassnahmen maximal 40 % der Investitionskosten ausrichten.
 2
 In begründeten Ausnahmefällen kann die Aargauische Gebäudeversicherung höhere Beiträge ausrichten.
+1
+
 § 20c * Beitragsgesuche
 1
-Die Beitragsleistung setzt die Zusicherung der Beiträge durch die Aargauische Gebäudeversicherung vor Beginn der Projektrealisierung voraus.
+Die Beitragsleistung setzt die Zusicherung der Beiträge durch die Aargauische
+Gebäudeversicherung vor Beginn der Projektrealisierung voraus.
 2
 Das Beitragsgesuch muss enthalten:
 a)
@@ -378,14 +388,14 @@ die Aargauische Gebäudeversicherung darüber unverzüglich in Kenntnis zu setze
 
 581.513
 § 20e * Kürzung des Beitragsanspruchs
-1
-Der Beitrag kann um mindestens 10 % gekürzt oder vollständig verweigert werden,
-wenn
+Der Beitrag kann um mindestens 10 % gekürzt oder vollständig verweigert werden, wenn
 a)
 die Projektänderung ohne die vorgängige Zusicherung der Aargauischen Gebäudeversicherung ausgelöst wurde,
 b)
 die unterstützte Investition den Bedingungen der Beitragszusicherung nicht
 entspricht.
+1
+
 § 20f * Verfall des Beitragsanspruchs
 1
 Die Beitragszusicherung verfällt, sofern die Abrechnung nicht innert drei Jahren
@@ -414,20 +424,27 @@ vorzunehmen.
 8. Übergangs- und Schlussbestimmungen
 § 21
 Übergangsrecht
-1
 Anschaffungen, für die bereits verbindlich Beiträge zugesichert sind oder die vor
 dem 1. Januar 2008 getätigt wurden, werden nach bisherigem Recht behandelt.
+1
+
 9
 
 581.513
 § 21a * Übergangsrecht zur Änderung vom 27. Juni 2012
 1
-Investitionen, für die bereits verbindlich Beiträge zugesichert sind oder die zwi schen dem 1. Januar 2008 und dem 31. Dezember 2012 getätigt wurden, werden
+Investitionen, für die bereits verbindlich Beiträge zugesichert sind oder die zwischen dem 1. Januar 2008 und dem 31. Dezember 2012 getätigt wurden, werden
 nach bisherigem Recht behandelt.
+§ 21b * Übergangsrecht zur Änderung vom 1. Juli 2015
+1
+An Feuerwehrlokale, die bei Inkrafttreten dieser Änderung noch nicht 35 Jahre alt
+sind, richtet die AGV während längstens fünf Jahren Subventionen nach bisherigem
+Recht aus.
 § 22
 Publikation und Inkrafttreten
 1
-Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt am 1. Januar 2008 in Kraft.
+Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt am
+1. Januar 2008 in Kraft.
 
 Aarau, 2. Mai 2007
 
@@ -563,10 +580,22 @@ Titel 7bis.
 Anhang 1
 
 27.06.2012
+01.07.2015
+01.07.2015
+01.07.2015
+01.07.2015
 
 01.01.2013
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 
 Anhang 2
+§ 19a Abs. 1
+§ 21b
+Anhang 2
+Anhang 3
 
 Änderung
 geändert
@@ -606,7 +635,12 @@ aufgehoben
 aufgehoben
 eingefügt
 eingefügt
-Name und Inhalt geändert
+Name und Inhalt
+geändert
+Inhalt geändert
+geändert
+eingefügt
+Inhalt geändert
 Inhalt geändert
 
 AGS Fundstelle
@@ -649,6 +683,10 @@ AGS 2012/6-10
 AGS 2012/6-10
 AGS 2012/6-10
 AGS 2012/6-10
+AGS 2015/5-2
+AGS 2015/5-2
+AGS 2015/5-2
+AGS 2015/5-2
 
 11
 
@@ -680,6 +718,7 @@ Titel 2.4
 Titel 6.
 Titel 2.5
 § 19a
+§ 19a Abs. 1
 Titel 7.
 Titel 2.6
 Titel 7bis.
@@ -693,6 +732,7 @@ Titel 7bis.
 § 20h
 § 20h Abs. 3
 § 21a
+§ 21b
 Anhang 1
 
 Beschluss
@@ -720,6 +760,7 @@ Beschluss
 17.11.2010
 17.11.2010
 27.06.2012
+01.07.2015
 17.11.2010
 17.11.2010
 17.11.2010
@@ -733,6 +774,7 @@ Beschluss
 17.11.2010
 26.10.2011
 27.06.2012
+01.07.2015
 27.06.2012
 
 Inkrafttreten
@@ -760,6 +802,7 @@ Inkrafttreten
 01.01.2011
 01.01.2011
 01.01.2013
+01.01.2016
 01.01.2011
 01.01.2011
 01.01.2011
@@ -773,13 +816,20 @@ Inkrafttreten
 01.01.2011
 01.01.2012
 01.01.2013
+01.01.2016
 01.01.2013
 
 Anhang 2
+Anhang 2
+Anhang 3
 
 27.06.2012
+01.07.2015
+01.07.2015
 
 01.01.2013
+01.01.2016
+01.01.2016
 
 12
 
@@ -808,6 +858,7 @@ aufgehoben
 aufgehoben
 eingefügt
 eingefügt
+geändert
 aufgehoben
 eingefügt
 eingefügt
@@ -821,7 +872,11 @@ eingefügt
 eingefügt
 geändert
 eingefügt
-Name und Inhalt geändert
+eingefügt
+Name und Inhalt
+geändert
+Inhalt geändert
+Inhalt geändert
 Inhalt geändert
 
 AGS Fundstelle
@@ -849,6 +904,7 @@ AGS 2012/6-10
 AGS 2010/5-35
 AGS 2010/5-35
 AGS 2012/6-10
+AGS 2015/5-2
 AGS 2010/5-35
 AGS 2010/5-35
 AGS 2010/5-35
@@ -862,8 +918,11 @@ AGS 2010/5-35
 AGS 2010/5-35
 AGS 2011/6-16
 AGS 2012/6-10
+AGS 2015/5-2
 AGS 2012/6-10
 AGS 2012/6-10
+AGS 2015/5-2
+AGS 2015/5-2
 
 581.513
 
@@ -919,73 +978,99 @@ Bekämpfung von Feuerschäden (Feuerfondsverordnung, FFV) vom 2. Mai 2007
 
 581.513
 
-Anhang 2 1 (Stand 1. Januar 2013)
+Anhang 2 1 (Stand 1. Januar 2016)
 Theoretische Investitionskosten pro Jahr
 Für das allgemeine Feuerwehrmaterial (zum Beispiel persönliche Ausrüstung,
 Atemschutz-, Rettungs- und Löschgeräte, Elektro-, Verkehrs- und Sanitätsmaterial,
-Führungs- und Verbindungsmittel, Pionier-, Öl- und Wasserwehrmaterial),
-Hilfskassen- und Haftpflichtprämien sowie Versicherungen, Fahrbewilligungen der
+Führungs- und Verbindungsmittel, Pionier-, Öl- und Wasserwehrmaterial), Hilfskassen- und Haftpflichtprämien sowie Versicherungen, Fahrbewilligungen der
 Stützpunktfahrzeuge und deren Unterhalt und Reparatur werden jährlich folgende
 Investitionskosten nach Grössenklasse festgelegt. (Berechnet auf der Basis der
 Richtlinien der Aargauischen Gebäudeversicherung gestützt auf § 3 Abs. 1 der
 Verordnung zum Feuerwehrgesetz [Feuerwehrverordnung, FwV] vom 4. Dezember
 1996 2).)
 Grössenklasse I
+
+Fr.
+
+18'900.–
+
 Grössenklasse II
+
+Fr.
+
+26'700.–
+
 Grössenklasse III
+
+Fr.
+
+33'200.–
+
 Grössenklasse IVA
+
+Fr.
+
+37'500.–
+
 Grössenklasse IVB
+
+Fr.
+
+43'500.–
+
 Grössenklasse IVC
+
+Fr.
+
+50'100.–
+
+Anteil Ortsfeuerwehr
+
+Fr.
+
+50'100.–
+
+Anteil Stützpunkt
+
 Stützpunktfeuerwehr A
-Stützpunktfeuerwehr A
-mit Kreislaufgeräten
-Betriebslöschgruppe
-Kleine Betriebsfeuerwehr
-Mittlere Betriebsfeuerwehr
-Grosse Betriebsfeuerwehr
 
 1
 
 2
 
-Anteil Ortsfeuerwehr
-Anteil Stützpunkt
-Anteil Ortsfeuerwehr
-Anteil Stützpunkt
-
-Fr.
-Fr.
-Fr.
-Fr.
-Fr.
-Fr.
-Fr.
-Fr.
-Fr.
-Fr.
-Fr.
 Fr.
 
-16'600.–
-24'900.–
-33'200.–
-43'600.–
-50'300.–
-57'100.–
-57'100.–
-45'700.–
-57'100.–
-64'300.–
-7'300.–
-11'500.–
+44'900.–
+
+Betriebslöschgruppe
 
 Fr.
 
-16'600.–
+8'000.–
+
+Kleine Betriebsfeuerwehr
 
 Fr.
 
-24'900.–
+11'600.–
+
+Mittlere Betriebsfeuerwehr
+
+Fr.
+
+18'000.–
+
+Grosse Betriebsfeuerwehr
+
+Fr.
+
+27'200.–
+
+Chemiewehr-Stützpunkt
+
+Fr.
+
+31'500.–
 
 Anhang 2 zur Verordnung über die Beitragsleistung aus dem Fonds zur Verhütung und
 Bekämpfung von Feuerschäden (Feuerfondsverordnung, FFV) vom 2. Mai 2007
@@ -994,63 +1079,60 @@ SAR 581.111
 
 1
 
-Anhang 3
-
 581.513
 
-Anhang 3
+Anhang 3 1 (Stand 1. Januar 2016)
 Amortisationszeit von Feuerwehrfahrzeugen, -material und –lokalen
 Fahrzeuge
-Kleintanklöschfahrzeug, Kommandofahrzeug, Einsatzleitfahrzeug
-Schweres und überschweres Pikettfahrzeug, schweres Schlauchverlegefahrzeug, schweres Pionierfahrzeug, Wechselladefahrzeug
-Andere Fahrzeuge
-Anhänger
-Motorspritzen
-Container
-Atemschutz
-Pressluftgerät komplett
-Reserveflaschen-Satz
-Reservemasken
-Rettungsgerät
-Prüfgerät
-Rettungsmaterial
-Anstellleiter
-Schiebeleiter
-Stützenleiter
-Anhängeleiter
-Feuerwehrgerätelokal
-Gebäude
-Schlauchwaschanlage
-Autowaschanlage
-Atemschutzabfüllanlage
-Toranlagen
 
 Jahre
+
+- Kleintanklöschfahrzeug, Kommandofahrzeug, Strassenrettungsfahrzeug
+
 15
+
+- Schweres und überschweres Pikettfahrzeug, schweres Schlauchverlegefahrzeug,
+Wechselladefahrzeug
+- Andere Fahrzeuge
+
 25
-20
+
+Anhänger
+
 25
+
+Motorspritzen
+
 25
+
+Container
+
 30
-12
+
 20
-12
-12
-12
-15
-20
-20
-25
-25
-25
-20
-20
-25
+
+Feuerwehrgerätelokal
 
 1
 
-581.513
+- Gebäude
 
-2
+35
 
-Anhang
+- Autowaschanlage
+
+20
+
+- Atemschutzabfüllanlage
+
+20
+
+- Toranlagen
+
+25
+
+Anhang 3 zur Verordnung über die Beitragsleistung aus dem Fonds zur Verhütung und
+Bekämpfung von Feuerschäden (Feuerfondsverordnung, FFV) vom 2. Mai 2007
+(SAR 581.513)
+
+1
