@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 1 05"
 title: "Loi sur les heures d’ouverture des magasins"
 lang: "fr"
-version: "2014-07-26"
-source: "https://www.lexfind.ch/tolv/169581/fr"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/169582/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30868"
 format: "pdf"
 ---
@@ -26,7 +26,7 @@ Section 1(7) Champ d’application, autorité compétente et définitions
 Art. 1 Champ d’application
 La présente loi s’applique à tous les magasins sis sur le territoire du canton de Genève.
 Art. 2 Autorité compétente
-Le département de la sécurité et de l’économie (19) (ci-après : département) est chargé de l’application de la présente loi.
+Le département de la sécurité et de l’économie (18) (ci-après : département) est chargé de l’application de la présente loi.
 Art. 3 (7) Définitions
 En général
 
@@ -55,8 +55,9 @@ travail, du 10 mai 2000; (12)
 b) les magasins, à condition qu'ils n'occupent pas de personnel les dimanches et jours fériés légaux, ainsi qu'au-delà des heures de fermeture normales des magasins; ne sont
 pas considérés comme du personnel au sens de cette disposition les travailleurs exerçant une fonction dirigeante élevée au sens de la loi fédérale sur le travail dans l’industrie,
 l’artisanat et le commerce, du 13 mars 1964, et qui sont tenus de s'annoncer au département;(15)
-c) les établissements régis par la loi sur la restauration, le débit de boissons et l’hébergement, du 17 décembre 1987. En dehors des heures d’ouverture prescrites aux magasins
-d’alimentation, il leur est cependant interdit de vendre à l’emporter, à l’exception des préparations offertes usuellement par les établissements de type « restauration rapide »;(7)
+c) les entreprises régies par la loi sur la restauration, le débit de boissons, l’hébergement et le divertissement, du 19 mars 2015. (20) En dehors des heures d’ouverture prescrites
+aux magasins d’alimentation, il leur est cependant interdit de vendre à l’emporter, à l’exception des préparations offertes usuellement par les établissements de type « restauration
+rapide »;(7)
 d) les bureaux de change, agences de voyages, galeries d’art, ateliers de garages et stations-service;
 e) les éventaires et échoppes de forains, marchands de marrons, camelots; (7)
 f) les stands de vente faisant partie intégrante d’une manifestation culturelle, sociale ou sportive; (7)
@@ -100,8 +101,8 @@ e) les magasins, lors de l’inauguration d’une exposition d’art à l’int�
 Chapitre II Fermeture le soir
 Section 1 Principes généraux
 Art. 9 (12) Heures normales de fermeture
-1 Sous réserve des régimes particuliers indiqués ci-après ou prévus par le règlement, et des dispositions relatives aux fermetures retardées, l’heure de fermeture ordinaire des
 
+1 Sous réserve des régimes particuliers indiqués ci-après ou prévus par le règlement, et des dispositions relatives aux fermetures retardées, l’heure de fermeture ordinaire des
 magasins est 19 h.
 2 L’heure de fermeture du vendredi est 19 h 30.
 3 L’heure de fermeture du samedi est 18 h.
@@ -110,11 +111,11 @@ Section 2 Régimes particuliers
 Art. 10 Salons de coiffure
 Les salons de coiffure peuvent être ouverts au public jusqu’à 19 h 30 du lundi au vendredi avec possibilité de terminer le travail à 20 h. Le samedi, ils doivent être fermés à 18 h 30 avec
 possibilité de terminer le travail à 19 h.
-Art. 11(18) Boulangeries, pâtisseries et confiseries
-Les boulangeries, pâtisseries et confiseries peuvent être ouvertes le samedi et le dimanche jusqu’à 19 h.
+Art. 11 Boulangeries, pâtisseries et confiseries
+Les boulangeries, pâtisseries et confiseries peuvent être ouvertes le samedi jusqu’à 19 h.
 Art. 12(5) Pharmacies
 Les pharmacies assurant le service de garde ou de nuit sont mises au bénéfice d’un statut spécial et sont placées sous la surveillance du département de l’emploi, des affaires sociales
-et de la santé(19).
+et de la santé(18).
 Art. 13(12)
 
 Section 3(9) Fermeture retardée
@@ -142,14 +143,16 @@ professionnelles intéressées.
 Section 2 Régimes particuliers
 Art. 19(5) Pharmacies
 Les pharmacies assurant le service de garde ou de nuit sont mises au bénéfice d’un statut spécial et sont placées sous la surveillance du département de l’emploi, des affaires sociales
-et de la santé(19).
+et de la santé(18).
 Art. 20(7) Magasins sis dans le voisinage d’un établissement hospitalier
 L’obligation de fermeture le dimanche et les jours fériés légaux n’est pas imposée entre 10 h et 15 h 30 aux magasins de fleurs sis aux abords immédiats d’un établissement hospitalier.
 Art. 21 Magasins de fleurs
 Les magasins de fleurs sont dispensés de l’obligation de fermeture lorsque certaines fêtes ou veilles de fêtes, désignées par le règlement, coïncident avec un dimanche ou un jour férié
 légal.
-Art. 22(18) Boulangeries, pâtisseries et confiseries
-Les boulangeries, pâtisseries et confiseries sont dispensées de l’obligation de fermeture le dimanche.
+Art. 22 Boulangeries, pâtisseries et confiseries
+1 Les exploitants des boulangeries, pâtisseries et confiseries sont autorisés à choisir un autre jour de fermeture que le dimanche.
+2 Ils sont toutefois dispensés de l’obligation de fermer une journée par semaine durant les semaines qui précèdent et suivent Pâques et Pentecôte, ainsi que pendant les mois de
+décembre et de janvier.(5)
 Art. 23 Régime équivalent
 Le règlement fixe les conditions à remplir par les exploitants qui optent pour le régime équivalent prévu à l’article 22.
 
@@ -173,10 +176,10 @@ Chapitre V Dispositions diverses
 Art. 28 Avis de fermeture
 Les magasins assujettis à l’obligation de fermer tout ou partie d’un jour ouvrable ou au bénéfice d’un régime spécial de fermeture, doivent indiquer en permanence leurs heures de
 fermeture de manière que cette indication soit clairement visible de l’extérieur du magasin.
+
 Art. 29(7) Obligation de renseigner
 L’exploitant du magasin est tenu de fournir au département tous les renseignements dont ce dernier a besoin pour prendre sa décision. La production de la comptabilité du magasin
 peut être exigée.
-
 Art. 30 Contrôle
 1 Tout exploitant, gérant ou mandataire responsable d’un magasin est tenu de fournir en tout temps, sur demande, tous renseignements utiles pour l’exécution de la présente loi et de
 son règlement, au département ou aux agents désignés par lui à cet effet.
@@ -264,6 +267,7 @@ Entrée en vigueur
 18.05.2010
 27.03.2014
 15.05.2014
+19.03.2015
 
 14.11.2006
 27.01.2007
@@ -272,6 +276,7 @@ Entrée en vigueur
 18.05.2010
 26.07.2014
 15.05.2014
+01.01.2016
 
 Modifications :
 1. n.t. : 33
@@ -300,3 +305,4 @@ a. : 13
 17. n.t. : rectification selon 7C/1, B 2 05 (2, 12, 19)
 18. n.t. : 11, 22
 19. n.t. : rectification selon 7C/1, B 2 05 (2, 12, 19)
+20. n.t. : 4/c phr. 1
