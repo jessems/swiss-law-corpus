@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "831.2"
 title: "Sozialverordnung"
 lang: "de"
-version: "2015-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/831.2/versions/4339/show_as_json"
+version: "2016-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/831.2/versions/4430/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16394"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Sozialverordnung
 
 (SV)
 
-Vom 29.10.2007 (Stand 01.01.2015)
+Vom 29.10.2007 (Stand 01.01.2016)
 
 Der Regierungsrat des Kantons Solothurn
 
@@ -864,6 +864,8 @@ Für junge Erwachsene, welche mit eigenen Kindern zusammenleben, gelten die gena
 
 <sup>2</sup> Die §§ 38 und 39 treten auf den 1. Januar 2009 in Kraft.
 
+<sup>3</sup> § 63 tritt für die Jahre 2016 bis 2019 ausser Kraft. Es erfolgen während dieser Zeit keine Anpassungen des Betrages für die persönlichen Auslagen; dieser wird auf dem Niveau des Jahres 2015 plafoniert.\*
+
 Die Einspruchsfrist ist am 10. Januar 2008 unbenutzt abgelaufen.
 
 Vom Eidg. Departement des Innern und vom Eidg. Volkswirtschaftsdepartement am 29. November 2007 genehmigt.
@@ -967,6 +969,7 @@ GS 102, 237
 | 23.09.2014 | 01.01.2015 | Titel 3.3.2. | eingefügt | GS 2014, 43 |
 | 23.09.2014 | 01.01.2015 | § 66<sup>bis</sup> | eingefügt | GS 2014, 43 |
 | 23.09.2014 | 01.01.2015 | § 66<sup>ter</sup> | eingefügt | GS 2014, 43 |
+| 25.08.2015 | 01.01.2016 | § 101 Abs. 3 | eingefügt | GS 2015, 33 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -1058,6 +1061,7 @@ GS 102, 237
 | § 99<sup>bis</sup> | 25.08.2014 | 01.01.2015 | aufgehoben | GS 2014, 32 |
 | § 99<sup>bis</sup> Abs. 1 | 03.09.2012 | 01.01.2013 | geändert | GS 2012, 55 |
 | § 100 | 07.12.2009 | 01.01.2010 | aufgehoben | - |
+| § 101 Abs. 3 | 25.08.2015 | 01.01.2016 | eingefügt | GS 2015, 33 |
 
 [^1]: BGS 831.1.
 [^2]: BGS 131.1.
