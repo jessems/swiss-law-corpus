@@ -1,10 +1,10 @@
 ---
 jurisdiction: "BE"
 number: "215.341"
-title: "Gesetz über die amtliche Vermessung"
+title: "Kantonales Geoinformationsgesetz"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/120851/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/120858/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21866"
 format: "pdf"
 ---
@@ -13,886 +13,1071 @@ format: "pdf"
 
 215.341
 
-Gesetz
-über die amtliche Vermessung (AVG)
-vom 15.01.1996 (Stand 01.01.2010)
+Kantonales Geoinformationsgesetz (KGeolG)
+vom 08.06.2015 (Stand 01.01.2016)
 
 Der Grosse Rat des Kantons Bern,
-gestützt auf die Verordnung des Bundesrates vom 18. November 1992 über die
-amtliche Vermessung1),
+gestützt auf die Artikel 33 Absatz 1, 38 Absatz 3 und 46 Absatz 4 des Bundesgesetzes vom 5. Oktober 2007 über Geoinformation (Geoinformationsgesetz,
+GeoIG)1), Artikel 26 Absatz 1 der Verordnung des Bundesrates vom 2. September 2009 über den Kataster der öffentlich-rechtlichen Eigentumsbeschränkungen (ÖREBKV)2), die Artikel 10, 12, 13 Absatz 2, 17 Absatz 2, 21, 23 Absatz 2,
+25 Absatz 2, 28 Absatz 3, 34 Absatz 2, 42 Absatz 1, 43, 44 Absatz 1, 45 Absatz 1 und 49 der Verordnung des Bundesrates vom 18. November 1992 über
+die amtliche Vermessung (VAV)3), die Artikel 1 Absatz 1 und 2 Absatz 2 der Verordnung der Bundesversammlung vom 6. Oktober 2006 über die Finanzierung
+der amtlichen Vermessung (FVAV)4),
 auf Antrag des Regierungsrates,
 beschliesst:
 
-1 Allgemeines
+1 Allgemeine Bestimmungen
 Art. 1
-Inhalt der amtlichen Vermessung
+Gegenstand
 1
-Das Bundesrecht bestimmt den Inhalt der amtlichen Vermessung.
-2
-
-Der Regierungsrat kann durch Verordnung den durch das Bundesrecht vorgeschriebenen Inhalt erweitern.
-3
-
-Er bezeichnet die Daten, die für den erweiterten Inhalt erhoben werden müssen, deren Genauigkeit und Zuverlässigkeit, die Nachführungspflicht sowie die
-weiteren Anforderungen. Er kann diese Regelungsbefugnis ganz oder teilweise
-an die Bau-, Verkehrs- und Energiedirektion übertragen.
-Art. 2
-Weitergehende Genauigkeitsanforderungen
-1
-Mit Zustimmung der kantonalen Vermessungsaufsicht kann die Gemeinde im
-Einzelfall weitergehende Genauigkeitsanforderungen an die amtliche Vermessung vorschreiben.
-Art. 3
-Landinformationssysteme
-1
-Der Kanton kann gestützt auf die Daten der amtlichen Vermessung Landinformationssysteme aufbauen und betreiben.
-Art. 4
-Vermessungsaufsicht
-1
-Die Aufsicht über die amtliche Vermessung wird durch die zuständige Organisationseinheit der Bau-, Verkehrs- und Energiedirektion ausgeübt.
-1)
-
-SR 211.432.2
-* Änderungstabellen am Schluss des Erlasses
-96-60
-
-2
-
-215.341
-
-Art. 5 *
-Programmvereinbarungen
-1
-Die kantonale Vermessungsaufsicht erarbeitet zusammen mit den Gemeinden
-ein Realisierungskonzept für die amtliche Vermessung.
-2
-
-Das Realisierungskonzept bildet die Grundlage für die Programmvereinbarung
-mit dem Bund.
-Art. 6
-Arbeitsvergabe
-1
-Der Regierungsrat regelt durch Verordnung die Vergabe von Vermarkungsarbeiten, von Arbeiten der Ersterhebung und Erneuerung sowie der periodischen
-Nachführung.
-2
-
-Die kantonale Vermessungsaufsicht legt die Entschädigungen fest für Arbeiten, die der Kanton selber ausführt.
-3
-
-Sie genehmigt die Entschädigungen für Arbeiten, die nicht auf dem Submissionsweg vergeben werden. Vorbehalten bleibt die Genehmigung des Bundes.
-Art. 7
-Ausgabenbewilligungen
-1
-Ausgaben der Gemeinde für die amtliche Vermessung bewilligt der Gemeinderat.
-2
-
-Ausgaben für weitergehende Genauigkeitsanforderungen (Art. 2) und für Beiträge an die Vermarkungskosten (Art. 23 Abs. 4) bewilligt das finanzkompetente
-Organ der Gemeinde.
-Art. 8
-Darlehen
-1
-Der Kanton bevorschusst der Gemeinde die Kosten der Vermarkung, der Ersterhebung und der Erneuerung durch die Gewährung von zinslosen Darlehen.
-2
-
-Für die Kosten der Nachführung und des Unterhaltes werden keine Darlehen
-gewährt.
-3
-
-Die Gemeinde hat das Darlehen im Zeitraum zwischen dem Beginn der Arbeiten und der Schlussabrechnung in gleichmässigen, nach der Kostenschätzung
-vorausbestimmten Jahresraten zurückzuerstatten. Die erste Jahresrate wird fällig am Ende des Jahres, in welchem die Arbeiten begonnen worden sind.
-Art. 9
-Zutritt, Entfernung von Gegenständen
-1
-Die mit der amtlichen Vermessung beauftragten Personen sind befugt, private
-Grundstücke zu betreten.
-2
-
-Die Kulturen sind möglichst zu schonen. Soweit nötig können Pflanzen oder
-andere Gegenstände vorübergehend versetzt oder entfernt werden.
-
-3
-
-215.341
-
-3
-
-Mit Ermächtigung der Regierungsstatthalterin oder des Regierungsstatthalters
-stehen nötigenfalls die Polizeiorgane der Gemeinde und des Kantons zur Verfügung.
-Art. 10
-
-Lage- und Höhenfixpunkte
-1. Duldungspflicht
-1
-Die Grundeigentümerinnen und Grundeigentümer haben die Errichtung, die
-Sicherung und den Unterhalt von Lage- und Höhenfixpunkten nach vorheriger
-Anzeige unentgeltlich zu dulden.
-2
-
-Kulturschaden ist zu ersetzen.
-
-3
-
-Lage- und Höhenfixpunkte können im Grundbuch angemerkt werden.
-
-Art. 11
-2. Schutz
-1
-Vor Ausführung von Arbeiten, durch welche Fixpunkte beschädigt werden, ist
-die kantonale Vermessungsaufsicht oder die Nachführungsgeometerin beziehungsweise der Nachführungsgeometer zu benachrichtigen.
-2
-
-Sie treffen die nötigen Vorkehren.
-
-3
-
-Wer Fixpunkte widerrechtlich beseitigt, verrückt oder beschädigt, haftet für den
-daraus entstehenden Schaden. Die kantonale Vermessungsaufsicht oder die
-Gemeinde erlässt die Kostenverfügung.
-
-2 Vermarkung
-Art. 12
-Zuständigkeit
-1
-Die Gemeinde hat vor einer Ersterhebung die Vermarkung durchzuführen.
-Art. 13
-Gemeindegrenzen
-1
-Die Feststellung der Gemeindegrenzen im unvermessenen Gebiet bedarf der
-Zustimmung der betroffenen Gemeinden und der Genehmigung durch die Bau-,
-Verkehrs- und Energiedirektion.
-2
-
-Der Regierungsrat legt den Verlauf der Gemeindegrenzen fest, wenn sich die
-betroffenen Gemeinden nicht einigen oder wenn der Grenzverlauf nicht genehmigt werden kann.
-3
-
-Veränderungen von Gemeindegrenzen richten sich nach den Bestimmungen
-der Kantonsverfassung und der Gemeindegesetzgebung. Auf Antrag einer
-Gemeinde kann der Regierungsrat die Korrektur einer unzweckmässigen
-Gemeindegrenze anordnen.
-
-4
-
-215.341
-
-Art. 14
-Kantonsgrenzen
-1
-Die Feststellung der Kantonsgrenze bedarf der Zustimmung der betroffenen
-Kantone.
-2
-
-Veränderungen von Kantonsgrenzen richten sich nach den Bestimmungen der
-Bundesverfassung.
-Art. 15
-Feststellung der Hoheitsgrenzen im Hochgebirge
-1
-Die Hoheitsgrenzen in dem der Kultur nicht fähigen Land im Hochgebirge wer den zusammen mit einem verbalen Beschrieb auf Plänen, Luftbildern oder andern geeigneten Unterlagen festgestellt.
-Art. 16
-
-Feststellung der Grundstücksgrenzen
-1. In Gebieten ohne anerkannte Vermessung
-1
-Die bekannten Grundeigentümerinnen und Grundeigentümer werden in der
-Regel zur Grenzfeststellung an Ort und Stelle aufgeboten. Sie haben die in ihrem Besitz befindlichen Unterlagen über den Grenzverlauf mitzubringen.
-2
-
-Die Grenzen werden aufgrund der Aussagen der Grundeigentümerinnen und
-Grundeigentümer und aufgrund der im Grundbuch vorhandenen Mutationspläne, der Liegenschaftsbeschreibungen des Grundbuches, der früheren Erwerbstitel und der bestehenden Dienstbarkeitsverträge festgestellt.
-3
-
-Kommen die Grundeigentümerinnen und Grundeigentümer ihrer Pflicht, bei
-der Grenzfeststellung mitzuwirken, nicht nach, haften sie für die daraus entstehenden Mehrkosten.
-Art. 17
-2. In extensiv genutzten Gebieten
-1
-In extensiv genutzten Landwirtschafts- und Forstwirtschaftsgebieten im Bergund Sömmerungsgebiet gemäss landwirtschaftlichem Produktionskataster
-(Zone III), in Alp- und Weidegebieten sowie in unproduktiven Gebieten können
-die Grenzen zusammen mit einem verbalen Beschrieb auf Plänen, Luftbildern
-oder andern geeigneten Unterlagen festgestellt werden. *
-2
-
-Bei unklaren Verhältnissen findet ausnahmsweise eine Feldbegehung statt.
-
-Art. 18
-
-3. In Gebieten mit anerkannter Vermessung und nach Landumlegungen
-1
-Die anerkannte Vermessung bildet die Grundlage für die Grenzfeststellung.
-2
-
-In Gebieten, in denen eine Landumlegung durchgeführt worden ist, bildet die
-genehmigte Neuordnung die Grundlage.
-
-5
-3
-
-215.341
-Vorbehalten bleibt die Verbesserung von Grundstücksgrenzen (Art. 19).
-
-Art. 19
-Verbesserung von Grundstücksgrenzen
-1
-Im Rahmen der Ersterhebung und Erneuerung sind unzweckmässige Grenzen
-unter Mithilfe des Grundbuchamtes zu bereinigen. Es können Grenzbegradigungen und unbedeutende Grenzänderungen durchgeführt werden.
-2
-
-Die Verbesserung der Grenzen bedarf der Zustimmung der betroffenen
-Grundeigentümerinnen und Grundeigentümer.
-Art. 20
-Anbringen von Grenzzeichen
-1
-Das Anbringen von Grenzzeichen wird durch das Bundesrecht geregelt.
-2
-
-Ausser in den im Bundesrecht vorgesehenen Ausnahmefällen kann auf das
-Anbringen von künstlichen Grenzzeichen verzichtet werden
-a
-b
-c*
-d
-
-in zusammenlegungsbedürftigen Gebieten,
-in Gebieten, wo die Grenzzeichen dauernd gefährdet sind,
-in Landwirtschafts- und Forstwirtschaftsgebieten im Berg- und Sömmerungsgebiet gemäss landwirtschaftlichem Produktionskataster (Zone III), in
-Alp- und Weidegebieten sowie in unproduktiven Gebieten,
-zwischen der Fahrbahn einer Strasse und dem Gehweg oder zwischen
-zwei Strassen.
-
-Art. 21
-Abschluss der Vermarkungsarbeiten
-1
-Im Rahmen der Ersterhebung macht die Gemeinde den Abschluss der Vermarkungsarbeiten spätestens mit der Auflage des Planes für das Grundbuch öffentlich bekannt.
-2
-
-Während 30 Tagen kann bei der Gemeinde schriftlich auf Fehler und Mängel
-der Vermarkung aufmerksam gemacht werden. Die Gemeinde veranlasst deren
-Behebung.
-3
-
-Wird der Verlauf einer Grenze bestritten, führt die Gemeinde Einigungsverhandlungen durch. Kommt keine Einigung über den Grenzverlauf zustande, erklärt die Gemeinde die Grenze als streitig.
-Art. 22
-Streitige Grenzen
-1
-Eigentümerinnen und Eigentümer, deren Grundstücksgrenzen als streitig erklärt worden sind, können innert sechs Monaten seit der gescheiterten Einigungsverhandlung beim zuständigen Zivilgericht Klage anheben.
-
-6
-
-215.341
-
-2
-
-Wird innert dieser Frist keine Klage angehoben, wird die Vermarkung rechtsgültig.
-Art. 23
-Kosten
-1
-Die Gemeinde überwälzt die Kosten der Vermarkung auf die Grundeigentümerinnen und Grundeigentümer. Vorbehalten bleiben die Absätze 3 und 4.
-2
-
-Kostenpflichtig ist, wem das Grundstück im Zeitpunkt der Kostenverfügung gehört.
-3
-
-Der Kanton gewährt der Gemeinde für die Vermarkung der Hoheits- und
-Eigentumsgrenzen von Landwirtschafts- und Forstgebieten im Berg- und Sömmerungsgebiet gemäss landwirtschaftlichem Produktionskataster (Zone III) Beiträge von 30 Prozent an die vom Bund als anrechenbar bezeichneten Kosten. *
-4
-
-Die Gemeinde kann an die Vermarkungskosten Beiträge leisten.
-
-3 Ersterhebung und Erneuerung
-Art. 24
-Lage- und Höhenfixpunkte 2
-1
-Die kantonale Vermessungsaufsicht erhebt und erneuert die Lage- und Höhenfixpunkte 2.
-2
-
-Sie kann damit Dritte beauftragen.
-
-Art. 25
-Übrige Bestandteile
-1
-Die Gemeinde erhebt und erneuert die übrigen Bestandteile der amtlichen
-Vermessung.
-2
-
-Sofern sie nicht eine eigene Dienststelle für Vermessung mit Dienstanweisungen damit beauftragt, schliesst sie mit einem Dritten einen öffentlichrechtlichen
-Vermessungsvertrag ab.
-3
-
-Dienstanweisungen und Vermessungsvertrag bedürfen der Genehmigung der
-kantonalen Vermessungsaufsicht.
-Art. 26
-Zeitpunkt, Ausführung
-1
-Die kantonale Vermessungsaufsicht bestimmt im Rahmen der Vermessungsprogramme und im Einvernehmen mit der Gemeinde den Zeitpunkt der einzelnen Vermessungen.
-2
-
-Die Ersterhebung und die Erneuerung können in Etappen durchgeführt werden.
-
-7
-
-215.341
-
-3
-
-Die kantonale Vermessungsaufsicht kann nach Anhören der Gemeinde die
-Ausführung einer Ersterhebung oder einer Erneuerung anordnen.
-Art. 27
-Öffentliche Bekanntmachung
-1
-Nach Abschluss von Erneuerungsarbeiten, die Rechte an Grundstücken berühren, oder nach Abschluss einer Ersterhebung legt die Gemeinde den Plan
-für das Grundbuch, die weiteren zum Zwecke der Grundbuchführung erstellten
-Auszüge aus dem Grunddatensatz und allenfalls den Perimeterplan für die
-Rutschgebiete während 30 Tagen öffentlich auf.
-2
-
-Wer besonders berührt und in schutzwürdigen Interessen betroffen ist, kann
-sich am Verfahren beteiligen, indem er während der Auflagefrist bei der
-Gemeinde schriftlich auf Fehler und Mängel der Vermessung aufmerksam
-macht. *
-3
-
-Die Gemeinde lädt zu einer Einigungsverhandlung vor. Nachdem sie allfällige
-Fehler und Mängel hat beheben lassen, überweist sie die Akten mit ihrem Bericht und Antrag der kantonalen Vermessungsaufsicht.
-Art. 28
-Genehmigung, Anerkennung
-1
-Die kantonale Vermessungsaufsicht genehmigt den Plan für das Grundbuch,
-die weiteren zum Zwecke der Grundbuchführung erstellten Auszüge aus dem
-Grunddatensatz und gegebenenfalls den Perimeterplan für die Rutschgebiete.
-2
-
-Sie sorgt für die Anerkennung des Vermessungswerkes durch den Bund.
-
-Art. 29
-Kosten
-1
-Der Kanton trägt die Kosten für das Erheben und Erneuern der Lage- und Höhenfixpunkte 2.
-2
-
-Die Gemeinde trägt die übrigen Kosten für Ersterhebung und Erneuerung.
-
-3
-
-Der Kanton gewährt der Gemeinde folgende Beiträge an die vom Bund als anrechenbar bezeichneten Kosten: *
-a
-
-Ersterhebung und Neuerhebung
-1. für überbaute Gebiete und Bauzonen (Zone I): 35 Prozent,
-2. für Landwirtschafts- und Forstwirtschaftsgebiete im Talgebiet gemäss
-landwirtschaftlichem Produktionskataster (Zone II): 45 Prozent,
-3. für Landwirtschafts- und Forstwirtschaftsgebiete im Berg- und Sömmerungsgebiet gemäss landwirtschaftlichem Produktionskataster
-(Zone III): 45 Prozent.
-
-8
-
-215.341
-
-b
-
-Erneuerung
-1. für überbaute Gebiete und Bauzonen (Zone I): 15 Prozent,
-2. für Landwirtschafts- und Forstwirtschaftsgebiete im Talgebiet gemäss
-landwirtschaftlichem Produktionskataster (Zone II): 20 Prozent,
-3. für Landwirtschafts- und Forstwirtschaftsgebiete im Berg- und Sömmerungsgebiet gemäss landwirtschaftlichem Produktionskataster
-(Zone III): 30 Prozent.
-c
-Güterzusammenlegungen
-1. für überbaute Gebiete und Bauzonen (Zone I): 20 Prozent,
-2. für Landwirtschafts- und Forstwirtschaftsgebiete im Talgebiet gemäss
-landwirtschaftlichem Produktionskataster (Zone II): 30 Prozent,
-3. für Landwirtschafts- und Forstwirtschaftsgebiete im Berg- und Sömmerungsgebiet gemäss landwirtschaftlichem Produktionskataster
-(Zone III): 30 Prozent.
-4
-Für Massnahmen, die infolge von Naturereignissen vorgenommen werden
-und einer Ersterhebung gleichkommen, werden die Ansätze für die Ersterhebung und Vermarkung sinngemäss angewendet. *
-
-4 Nachführung
-Art. 30
-Laufende Nachführung
-1
-Die kantonale Vermessungsaufsicht führt die Lage- und Höhenfixpunkte 2
-nach. Sie kann damit Dritte beauftragen.
-2
-
-Die Gemeinde sorgt für die laufende Nachführung der übrigen Bestandteile
-der amtlichen Vermessung sowie die Nachführung der Vermarkung.
-Art. 31
-Periodische Nachführung
-1
-Die kantonale Vermessungsaufsicht beauftragt nach Anhören der betroffenen
-Gemeinden Dritte mit der periodischen Nachführung der Vermessungswerke.
-Art. 32
-Nachführungsvertrag
-1
-Die Gemeinde schliesst mit einer Nachführungsgeometerin oder einem Nachführungsgeometer einen öffentlichrechtlichen Vertrag ab, sofern sie über keine
-eigene Dienststelle für Vermessung verfügt.
-2
-
-Der Vertrag wird auf eine Dauer von fünf Jahren abgeschlossen. Er kann jeweils für weitere fünf Jahre verlängert werden.
-3
-
-Aus wichtigen Gründen kann der Vertrag fristlos aufgelöst werden.
-
-9
-
-215.341
-
-4
-
-Der Regierungsrat regelt durch Verordnung die Rechte und Pflichten der
-Nachführungsgeometerin oder des Nachführungsgeometers.
-Art. 33
-Befugnisse der kantonalen Vermessungsaufsicht
-1
-Die Dienstanweisungen der Gemeinde mit eigener Dienststelle für Vermessung und die Nachführungsverträge bedürfen der Genehmigung der kantonalen
-Vermessungsaufsicht.
-2
-
-Bei schweren und wiederholten Pflichtverletzungen der Nachführungsgeometerin oder des Nachführungsgeometers oder aus andern wichtigen Gründen
-kann die kantonale Vermessungsaufsicht die Genehmigung entziehen.
-3
-
-Der Entzug der Genehmigung begründet für die Nachführungsgeometerin
-oder für den Nachführungsgeometer weder gegenüber dem Kanton noch gegenüber der Gemeinde einen Entschädigungsanspruch.
-Art. 34
-
-Nachführung während Ersterhebung, Erneuerung und Landumlegung
-1
-Für die laufende Nachführung während einer Ersterhebung, einer Erneuerung
-oder einer Landumlegung ist die damit beauftragte Geometerin beziehungsweise der Geometer verantwortlich.
-2
-
-Die kantonale Vermessungsaufsicht bestimmt den Zeitpunkt, den Perimeter
-und den Umfang der Aktenübergabe.
-Art. 35
-Meldewesen
-1
-Die Eröffnung der Bauentscheide an die Nachführungsgeometerin oder den
-Nachführungsgeometer richtet sich nach den Vorschriften über das Baubewilligungsverfahren.
-2
-
-Die kantonale Vermessungsaufsicht leitet die Meldungen der Bundesbehörden
-und ihrer Regiebetriebe über neue Bauten und Anlagen des Bundes an die zu ständige Nachführungsgeometerin beziehungsweise den Nachführungsgeometer weiter.
-3
-
-Die Behörde, die in einem besonderen Verfahren Bauten, bauliche Anlagen,
-Rodungen oder Aufforstungen bewilligt, stellt ihre Bewilligung der Nachführungsgeometerin beziehungsweise dem Nachführungsgeometer zu.
-Art. 36
-Nachführung der Vermarkung
-1
-Die Nachführungsgeometerin oder der Nachführungsgeometer kann beauftragt werden, Grenzzeichen anzubringen oder zu rekonstruieren.
-
-10
-
-215.341
-
-2
-
-Im Rahmen der Gebäudenachführung sind fehlende Grenzzeichen von Amtes
-wegen anzubringen.
-3
-
-Bei einer Nachführung können Grenzen gestützt auf Pläne, Luftbilder oder andere geeignete Unterlagen festgestellt werden, wenn die betroffenen Grundeigentümerinnen oder Grundeigentümer damit einverstanden sind.
-Art. 37
-
-Kosten
-1. Periodische Nachführung sowie Nachführung der Lage- und Höhenfixpunkte 2
-1
-Der Kanton trägt die nach Abzug der Bundesbeiträge verbleibenden Kosten
-der periodischen Nachführung, der Nachführung der Lage- und Höhenfixpunkte
-2 und der besonderen Anpassungen von aussergewöhnlich hohem nationalem
-Interesse. *
-Art. 38
-2. Übrige Nachführungsarbeiten
-1
-Die Nachführungsgeometerin oder der Nachführungsgeometer sowie die
-Dienststellen für Vermessung setzen die Kosten für ihre Nachführungsarbeiten
-gemäss Gebührentarif durch Verfügung fest.
-2
-
-Gebührenpflichtig sind
-
-a
-
-die Auftraggeberin oder der Auftraggeber für Änderungen an Grundstücksgrenzen, das Anbringen und die Rekonstruktion von Grenzzeichen,
-b
-die Bewilligungsnehmerin oder der Bewilligungsnehmer für die Nachführung der Bauten, der Anlagen, der Rodungen und der Aufforstungen,
-c
-die Gemeinde für die Nachführung der Bauten und der Anlagen, die gestützt auf eine Plangenehmigung erstellt worden sind oder für die eine Bewilligung fehlt.
-3
-Die Gemeinde kann die Gebühren gemäss Absatz 2 Buchstabe c auf die Verursacher überwälzen.
-4
-
-Der Regierungsrat erlässt einen Gebührentarif. Er berücksichtigt dabei die
-Lohnkosten und die Gemeinkosten sowie einen Zuschlag für Risiko und
-Gewinn.
-Art. 39
-3. Kostenvorschuss
-1
-Die Nachführungsgeometerin oder der Nachführungsgeometer kann von der
-Auftraggeberin oder vom Auftraggeber einen Kostenvorschuss verlangen.
-
-11
-
-215.341
-
-5 Unterhalt
-Art. 40
-Zuständigkeit
-1
-Die Nachführungsgeometerin oder der Nachführungsgeometer hat die Bestandteile der amtlichen Vermessung zu unterhalten.
-2
-
-Fehler im Grunddatensatz sind zu beheben.
-
-Art. 41
-Kosten
-1
-Der Kanton trägt die Kosten für den Unterhalt der Lage- und Höhenfixpunkte
-2. Die Gemeinde trägt die übrigen Unterhaltskosten.
-
-6 Abgabe, gewerbliche Nutzung von Auszügen und Auswertungen
-der amtlichen Vermessung
-Art. 42
-Abgabe
-1
-Zur Abgabe von Auszügen und Auswertungen der amtlichen Vermessung sind
-einzig die kantonale Vermessungsaufsicht, die Gemeindedienststellen für Vermessung und die Nachführungsgeometerinnen beziehungsweise Nachführungsgeometer zuständig.
-2
-
-Die Abgabestelle erhebt eine aufwandabhängige Gebühr.
-
-3
-
-Der Regierungsrat erlässt den Gebührentarif.
-
-Art. 43
-Numerische Daten
-1
-Wer numerische Daten der amtlichen Vermessung oder Planauszüge, deren
-Daten in numerischer Form vorliegen, bezieht, hat der kantonalen Vermessungsaufsicht zusätzlich eine Gebühr zu entrichten, welche die Investitionskosten und die Betriebskosten der amtlichen Vermessung berücksichtigt.
-2
-
-Der Regierungsrat erlässt den entsprechenden Tarif.
-
-3
-
-Die kantonale Vermessungsaufsicht überweist drei Viertel der Gebühr der
-Gemeinde, in welcher die Daten bezogen worden sind.
-Art. 44
-Gewerbliche Nutzung
-1
-Die kantonale Vermessungsaufsicht erteilt die Bewilligung für die gewerbliche
-Nutzung von Auszügen und Auswertungen der amtlichen Vermessung.
-2
-
-Für Druckerzeugnisse mit Planausschnitten, deren Flächen mehrheitlich die
-Gemeinden mit eigener Dienststelle für Vermessung betreffen, erteilen diese
-die Bewilligung.
-
-12
-
-215.341
-
-3
-
-Der Regierungsrat regelt durch Verordnung das Abrechnungswesen zwischen
-dem Bund, dem Kanton und der Gemeinde mit eigener Dienststelle für Vermessung.
-
-7 Rechtspflege und Vollzug
-Art. 45
-Rechtspflege
-1
-Verfügungen, die gestützt auf dieses Gesetz und seine Ausführungsvorschriften erlassen werden, können nach den Bestimmungen des Gesetzes über die
-Verwaltungsrechtspflege angefochten werden.
-Art. 46
-Verordnungen des Regierungsrates
-1
-Der Regierungsrat erlässt die zum Vollzug dieses Gesetzes nötigen Vorschriften.
-2
-
+Dieses Gesetz regelt
 a
 b
 c
 d
 e
 
-Er regelt insbesondere
-die Gebühren für die laufende Nachführung sowie für die Abgabe von Auszügen und Auswertungen der amtlichen Vermessung,
-die Rechte und Pflichten der Nachführungsgeometerin oder des Nachführungsgeometers,
-den Direktzugriff auf die Daten der amtlichen Vermessung mit Informatikhilfsmitteln,
-die Bestimmung zusätzlicher Informationsebenen,
-die Abrechnung der Gebühren für die Bewilligung der gewerblichen Nutzung.
+den Vollzug der Geoinformationsgesetzgebung des Bundes,
+die Erhebung, Nachführung und Verwaltung von Geodaten,
+den Zugang zu und die Nutzung von Geodaten,
+die Einrichtung und den Betrieb des Katasters der öffentlich-rechtlichen
+Eigentumsbeschränkungen (ÖREB-Kataster),
+die Einrichtung und den Betrieb des Leitungskatasters.
 
-8 Übergangs- und Schlussbestimmungen
-Art. 47
-Streitige Grenzen
+Art. 2
+Geltungsbereich
 1
-Das Grundbuchamt kann Eigentümerinnen und Eigentümern von Grundstücken, deren Grenzen nach den bisherigen Vorschriften streitig sind, Frist ansetzen zum Anheben der Klage beim zuständigen Zivilgericht. *
+Dieses Gesetz gilt für die Geobasisdaten des kantonalen Rechts sowie für
+andere Geodaten des Kantons.
+1)
+
+SR 510.62
+SR 510.622.4
+3)
+SR 211.432.2
+4)
+SR 211.432.27
+* Änderungstabellen am Schluss des Erlasses
+15-86
+2)
+
+215.341
+
 2
 
-Wird innert der angesetzten Frist keine Klage angehoben, wird die mit Bleistift
-eingetragene Grenze rechtsgültig.
-Art. 48
+2
 
-Bestehende Verträge und Dienstvorschriften mit den Nachführungsgeometerinnen und Nachführungsgeometern
+Es gilt für die Geobasisdaten des kommunalen Rechts sowie für andere Geodaten der Gemeinden, soweit die Gemeinden keine abweichenden Bestimmungen erlassen haben.
+3
+
+Die Bestimmungen für die Geobasisdaten des kantonalen Rechts gelten auch
+für die Geobasisdaten des Bundesrechts, sofern das Bundesrecht und das übrige kantonale Recht keine abweichenden Bestimmungen enthalten.
+Art. 3
+Begriffe
 1
-Die Nachführungsverträge zwischen den Nachführungskreisen und den bisherigen Kreisgeometern bleiben bis zum Ablauf der Vertragsdauer am 31. Dezember 1997 in Kraft.
+Die Begriffsbestimmungen nach Artikel 3 Absatz 1 GeoIG, Artikel 2 der Verordnung des Bundesrates vom 21. Mai 2008 über Geoinformation (Geoinformationsverordnung, GeoIV)1) und Artikel 3 der Verordnung des Bundesrates
+vom 21. Mai 2008 über die geografischen Namen (GeoNV) 2) gelten sinngemäss.
+
+2 Grundsätze
+2.1 Kantonale Geodaten-Infrastruktur
+Art. 4
+Betrieb
+1
+Der Kanton betreibt eine Geodaten-Infrastruktur.
+2
+
+Die zuständige Stelle der Bau-, Verkehrs- und Energiedirektion ist für die
+zentralen Komponenten sowie die Geodienste und weiteren Dienste der kantonalen Geodaten-Infrastruktur verantwortlich.
+3
+
+Die zuständigen Stellen nach Artikel 6 und die kantonalen Fachstellen nach
+Artikel 7 sind für die Fachanwendungen ihres Sachbereichs verantwortlich.
+Art. 5
+Grundstückdaten
+1
+Der Kanton betreibt eine Infrastruktur für Grundstückdaten als Teil der kantonalen Geodaten-Infrastruktur.
+2
+
+Der Regierungsrat erlässt Vorschriften zum Betrieb sowie zu den Zugangsbeschränkungen und Gebühren.
+
+1)
+2)
+
+SR 510.620
+SR 510.625
+
+3
+
+215.341
+
+2.2 Erhebung, Nachführung und Verwaltung
+Art. 6
+Zuständige Stellen
+1
+Die Gesetzgebung bezeichnet die Stellen, die für die Erhebung, Nachführung
+und Verwaltung der Geobasisdaten des kantonalen Rechts und des Bundesrechts zuständig sind. Fehlen entsprechende Vorschriften, so liegt die Zuständigkeit bei der Stelle des Kantons oder der Gemeinde, die für den Sachbereich
+verantwortlich ist, auf den sich die Geobasisdaten beziehen.
+2
+
+Der Regierungsrat regelt die Federführung unter mehreren Stellen, wenn sich
+Geobasisdaten auf verschiedene Sachbereiche beziehen.
+Art. 7
+Kantonale Fachstellen
+1
+Der Regierungsrat bestimmt die kantonalen Fachstellen für Geobasisdaten
+des kantonalen und des Bundesrechts, sofern keine zuständige Stelle auf
+kantonaler Ebene besteht.
+2
+
+Die kantonalen Fachstellen erlassen in ihrem Fachbereich Vorgaben für die
+Erhebung, Nachführung und Verwaltung dieser Geobasisdaten. Sie stellen deren Verfügbarkeit in der kantonalen Geodaten-Infrastruktur sicher.
+3
+
+Sie geben in ihrem Fachbereich die Geodaten- und Darstellungsmodelle vor
+und können den Inhalt des minimalen Datenmodells des Bundes bezüglich
+Struktur und Detaillierungsgrad erweitern.
+4
+
+Sie sorgen für die Anpassung der Geobasisdaten an die tatsächlichen Verhältnisse.
+Art. 8
+Kantonaler Geobasisdatenkatalog
+1
+Der Regierungsrat legt in einem Katalog die Geobasisdaten des kantonalen
+Rechts fest.
+2
+
+Er präzisiert darin den Katalog der Geobasisdaten des Bundesrechts. Er kann
+weitere Geodaten des Kantons in den Katalog aufnehmen.
+Art. 9
+Harmonisierung
+1
+Die qualitativen und technischen Anforderungen an Geodaten und Geometadaten sind so festzulegen, dass die Daten einfach auszutauschen und breit
+nutzbar sind.
+2
+
+Der Regierungsrat erlässt Vorschriften über die qualitativen und technischen
+Anforderungen. Er kann diese Befugnis der Bau-, Verkehrs- und Energiedirektion übertragen.
+
+215.341
+3
+
+4
+
+Der Kanton kann Prüfmittel zur Qualitätssicherung zur Verfügung stellen.
+
+Art. 10
+Verfügbarkeit
+1
+Die zuständigen Stellen nach Artikel 6 gewährleisten die Verfügbarkeit der
+Geobasisdaten.
+2
+
+Der Regierungsrat regelt die Archivierung und die Historisierung der Geobasisdaten des kantonalen Rechts durch Verordnung.
+
+2.3 Zugang und Nutzung
+Art. 11
+Öffentlichkeit
+1
+Geodaten sind öffentlich zugänglich.
+2
+
+Sie können von allen genutzt werden, sofern keine überwiegenden öffentlichen oder privaten Interessen entgegenstehen.
+3
+
+Die Geobasisdaten des kantonalen Rechts und, soweit nötig, die Geobasisdaten des Bundesrechts werden mindestens über die kantonale Geodaten-Infrastruktur zugänglich gemacht.
+4
+
+Der Regierungsrat regelt durch Verordnung, welche weiteren Geodaten des
+Kantons über die kantonale Geodaten-Infrastruktur zugänglich gemacht werden.
+Art. 12
+Zugang und Nutzung
+1
+Der Regierungsrat regelt den Zugang zu und die Nutzung von Geodaten nach
+Artikel 2 Absatz 1 und 3 durch Verordnung, insbesondere
+a
+b
+c
+
+die zulässige Nutzung und Weitergabe,
+das Verfahren zur Gewährung von Zugang und Nutzung,
+die Pflichten der Nutzerinnen und Nutzer, namentlich hinsichtlich des Zugangs und des Datenschutzes bei der Nutzung und Weitergabe der Daten,
+d
+das Anbringen von Quellenangaben und Warnhinweisen.
+2
+Die zuständigen Stellen nach Artikel 6 können den Zugang zu Geodaten nach
+Artikel 2 Absatz 1 und 3 sowie deren Nutzung und Weitergabe von ihrer Einwilligung abhängig machen. Der Regierungsrat regelt die Voraussetzungen für die
+Erteilung der Einwilligung.
+3
+
+Die Einwilligung wird erteilt durch Verfügung, Vertrag oder elektronische Zugangskontrolle.
+
+5
+
+215.341
+
+Art. 13
+Geodienste
+1
+Der Regierungsrat erlässt im Hinblick auf eine optimale Vernetzung Vorschriften über die qualitativen und technischen Anforderungen für Geodienste und
+weitere Dienste. Er kann diese Befugnis der Bau-, Verkehrs- und Energiedirektion übertragen.
+2
+
+Such-, Darstellungs- und Download-Dienste für Geodaten nach Artikel 2 Absatz 1 und 3 werden mindestens über die kantonale Geodaten- Infrastruktur
+angeboten.
+Art. 14
+Gebühren
+1
+Geodaten sind grundsätzlich gebührenfrei zugänglich und nutzbar.
+2
+
+Für die Bereitstellung von Geodaten können der Kanton und die Gemeinde
+Gebühren erheben.
+3
+
+Die kantonalen Gebühren können zusätzlich einen angemessenen Beitrag an
+die Kosten der Infrastruktur und der Investitions- und Nachführungskosten der
+Geodaten enthalten. Die Gemeinden werden angemessen beteiligt.
+4
+
+Der Regierungsrat regelt die Einzelheiten durch Verordnung.
+
+Art. 15
+Austausch zwischen Kanton und Gemeinden
+1
+Die Behörden des Kantons und der Gemeinden sowie die übrigen zuständigen Stellen gewähren einander einfachen und direkten Zugang zu ihren Geodaten.
+2
+
+Der Austausch von Geodaten nach Absatz 1 erfolgt kostenlos.
+
+3
+
+Der Regierungsrat regelt die Einzelheiten durch Verordnung.
+
+Art. 16
+Austausch mit Bund und Kantonen
+1
+Die zuständige Stelle der Bau-, Verkehrs- und Energiedirektion schliesst den
+öffentlich-rechtlichen Vertrag nach Artikel 14 Absatz 3 GeoIG ab.
+2
+
+Der Regierungsrat regelt die Modalitäten und die Abgeltung des Austauschs
+von Geodaten nach Artikel 2 Absatz 1 zwischen Kanton und Bund sowie zwischen Kanton und anderen Kantonen durch Verordnung. Er kann diese Befugnis der Bau-, Verkehrs- und Energiedirektion übertragen.
+
+215.341
+
+6
+
+2.4 Koordination
+Art. 17
+1
+Zur Koordination und Harmonisierung im Bereich der Geodaten nach Artikel 2
+Absatz 1 und 3 sowie der Geodienste und weiteren Dienste wird eine Kommission geschaffen.
+
+2.5 Bildung und Forschung
+Art. 18
+1
+Der Kanton kann Beiträge für Projekte der Aus- und Weiterbildung sowie für
+die Forschung im Bereich der Geobasisdaten leisten.
+
+3 Kataster der öffentlich-rechtlichen Eigentumsbeschränkungen
+Art. 19
+Inhalt
+1
+Inhalt des Katasters bilden die öffentlich-rechtlichen Eigentumsbeschränkungen nach Artikel 3 ÖREBKV.
+2
+
+Der Regierungsrat bezeichnet in Anwendung von Artikel 16 Absatz 3 GeoIG
+die zusätzlichen eigentümerverbindlichen Geobasisdaten. Er bestimmt, welche
+Informationen über Änderungen im Rahmen von hängigen Verfahren mit dem
+Inhalt des Katasters zu verknüpfen sind.
+3
+
+Er kann auf Antrag der Gemeinde öffentlich-rechtliche Eigentumsbeschränkungen des kommunalen Rechts in den Kataster aufnehmen.
+4
+
+Er regelt die Aufnahme der Daten in den Kataster, deren Nachführung und
+das Meldewesen sowie die Darstellung von Zusatzinformationen.
+5
+
+Anpassungen ohne Auswirkungen auf den Inhalt des Katasters, insbesondere
+Änderungen des Datenmodells oder der Informationsebene Liegenschaften der
+amtlichen Vermessung, Bezugsrahmenwechsel und Datenmigrationen, können
+ohne weiteres Verfahren vorgenommen werden.
+Art. 20
+Publikationsorgan
+1
+Dem Kataster kommt die Funktion eines amtlichen Publikationsorgans zu, sofern die Spezialgesetzgebung dies vorsieht.
+2
+
+Der Regierungsrat regelt die Einzelheiten durch Verordnung.
+
+7
+
+215.341
+
+Art. 21
+Organisation
+1
+Die zuständige Stelle der Bau-, Verkehrs- und Energiedirektion ist die für den
+Kataster verantwortliche Stelle nach Artikel 17 Absatz 2 ÖREBKV.
+2
+
+Sie ist für die Katasterleitung verantwortlich. Sie stellt die Kataster- Infrastruktur bereit, nimmt die Daten auf, gewährleistet die Verfügbarkeit der Daten und
+macht den Kataster in elektronischer Form zugänglich.
+3
+
+Sie gewährleistet den Darstellungs- und Download-Dienst nach Artikel 9
+ÖREBKV.
+4
+
+Sie kann die Behebung von Widersprüchen veranlassen.
+
+5
+
+Der Regierungsrat regelt die Erstellung und Abgabe beglaubigter Auszüge
+durch Verordnung. Er kann die Gemeinden oder Dritte dazu ermächtigen.
+
+4 Amtliche Vermessung
+4.1 Allgemeines
+Art. 22
+Grundsatz
+1
+Die amtliche Vermessung ist eine gemeinsame Aufgabe von Bund, Kanton
+und Gemeinden.
+2
+
+Der Kanton setzt die amtliche Vermessung auf der Grundlage des Bundesrechts und der Programmvereinbarungen mit dem Bund um.
+3
+
+Die zuständige Stelle der Bau-, Verkehrs- und Energiedirektion nimmt die Aufgaben der Vermessungsaufsicht wahr und genehmigt das Ergebnis der amtlichen Vermessung nach Artikel 32 GeoIG.
+Art. 23
+Programme
+1
+Der Regierungsrat vereinbart mit dem Bund die Programme über die amtliche
+Vermessung.
+2
+
+Die Vermessungsaufsicht plant nach Anhörung der Gemeinden die Umsetzung der amtlichen Vermessung im Kanton.
+Art. 24
+Zuständigkeit
+1
+Der Kanton ist für folgende Bestandteile der amtlichen Vermessung nach Artikel 5 VAV zuständig:
+a
+b
+c
+
+die Lage- und Höhenfixpunkte der Kategorie 2,
+die Kantonsgrenze,
+den kantonalen Basisplan.
+
+215.341
+
+8
+
+2
+
+Für die übrigen Bestandteile der amtlichen Vermessung ist die Gemeinde zuständig.
+3
+
+In Gebieten, die keiner Gemeinde zugeordnet sind, ist der Kanton für die Bestandteile der amtlichen Vermessung zuständig.
+4
+
+Die Gemeinde kann mit Zustimmung der Vermessungsaufsicht kommunale
+Erweiterungen des Inhalts der amtlichen Vermessung vorschreiben. Sie kann
+im Einzelfall Genauigkeitsanforderungen an die amtliche Vermessung festlegen, die über die Vorgaben des Bundes und des Kantons hinausgehen.
+Art. 25
+Erweiterungen
+1
+Der Regierungsrat kann Erweiterungen des Inhalts der amtlichen Vermessung durch Verordnung regeln.
+2
+
+Er legt fest, wer die Kosten dafür trägt.
+
+4.2 Vermarkung
+Art. 26
+Zuständigkeit
+1
+Vor einer Ersterhebung im unvermessenen Gebiet führt die Gemeinde die
+Vermarkung durch.
+2
+
+Bei einer Ersterhebung im vermessenen Gebiet oder einer Erneuerung entscheidet die Vermessungsaufsicht nach Anhörung der Gemeinde über die Vermarkung.
+Art. 27
+Kantonsgrenze
+1
+Die Feststellung und die Veränderung der Kantonsgrenze richten sich nach
+den Bestimmungen der Bundesverfassung der schweizerischen Eidgenossenschaft vom 18. April 1999 (BV)1) und der Kantonsverfassung2).
+Art. 28
+Gemeindegrenzen
+1
+Die Feststellung der Gemeindegrenzen im unvermessenen Gebiet bedarf der
+Zustimmung der betroffenen Gemeinden und der Genehmigung durch die
+Bau-, Verkehrs- und Energiedirektion.
+2
+
+Die Veränderung von Gemeindegrenzen richtet sich nach den Bestimmungen
+der Kantonsverfassung und des Gemeindegesetzes vom 16. März 1998 (GG) 3).
+1)
+2)
+3)
+
+SR 101
+BSG 101.1
+BSG 170.11
+
+9
+
+215.341
+
+3
+
+Der Regierungsrat legt den Verlauf der Gemeindegrenzen fest, wenn sich die
+betroffenen Gemeinden nicht einigen oder wenn der Grenzverlauf nicht genehmigt werden kann. Er kann auf Antrag einer Gemeinde oder der Vermessungsaufsicht die Korrektur einer unzweckmässigen Grenze anordnen.
+Art. 29
+Hoheitsgrenzen im Hochgebirge
+1
+Hoheitsgrenzen im der Kultur nicht fähigen Land im Hochgebirge werden gestützt auf Pläne, Luftbilder oder andere geeignete Unterlagen festgestellt.
+2
+
+In diesen Gebieten kann der beschreibende Text (z.B. Wasserscheide) in seiner Genauigkeit der Linienführung auf dem Plan vorgehen.
+Art. 30
+
+Grundstücke mit anerkannter Vermessung oder Gebiete nach
+Landumlegung
+1
+Die anerkannte Vermessung bildet die Grundlage für die Grenzfeststellung.
+2
+
+In Gebieten, in denen eine Landumlegung durchgeführt wurde, bildet die genehmigte Neuordnung die Grundlage.
+3
+
+Vorbehalten bleibt die Bereinigung von Grundstücksgrenzen (Art. 32).
+
+Art. 31
+Grundstücke ohne anerkannte Vermessung
+1
+Die Grundeigentümerinnen und Grundeigentümer wirken bei der Feststellung
+der Grenzen in Gebieten ohne anerkannte Vermessung mit.
+2
+
+Der Regierungsrat regelt die Einzelheiten durch Verordnung. Er bestimmt die
+Ausnahmen nach Artikel 13 Absatz 2 VAV.
+Art. 32
+Grenzbereinigung
+1
+Unzweckmässige Grenzen sind im Rahmen der Ersterhebung oder Erneuerung mithilfe der für die Grundbuchführung zuständigen Stelle zu bereinigen.
+2
+
+Die Bereinigung umfasst Begradigungen und unbedeutende Änderungen.
+
+3
+
+Die Bereinigung der Grenzen bedarf der Zustimmung der betroffenen Grundeigentümerinnen und Grundeigentümer.
+Art. 33
+Grenzzeichen
+1
+Das Bundesrecht regelt das Anbringen von Grenzzeichen.
+2
+
+Der Regierungsrat regelt die Ausnahmen nach Artikel 17 VAV durch Verordnung.
+
+215.341
+
+10
+
+Art. 34
+Abschluss der Vermarkung
+1
+Im Rahmen der Ersterhebung macht die Gemeinde den Abschluss der Vermarkungsarbeiten spätestens mit der Auflage des Plans für das Grundbuch öffentlich bekannt.
+2
+
+Jede interessierte Person kann während 30 Tagen bei der Gemeinde schriftlich auf Fehler und Mängel der Vermarkung hinweisen.
+3
+
+Die Gemeinde veranlasst die Bereinigung der Vermarkung.
+
+Art. 35
+Streitige Grenze
+1
+Wird der Verlauf einer Grenze bestritten, führt die Gemeinde eine Einigungsverhandlung durch.
+2
+
+Sie erstattet der Vermessungsaufsicht Bericht und stellt Antrag. Das weitere
+Verfahren richtet sich nach Artikel 40.
+
+4.3 Ersterhebung und Erneuerung
+Art. 36
+Zuständigkeit
+1
+Der Kanton erhebt und erneuert die Bestandteile der amtlichen Vermessung
+nach Artikel 24 Absatz 1.
+2
+
+Die Gemeinde erhebt und erneuert die übrigen Bestandteile der amtlichen
+Vermessung.
+Art. 37
+Ausführung
+1
+Der Zeitpunkt der einzelnen Vermessungen wird zusammen mit der Planung
+der amtlichen Vermessung (Art. 23 Abs. 2) festgesetzt.
+2
+
+Die Vermessungsaufsicht kann die Ersterhebung oder die Erneuerung nach
+Anhören der Gemeinde durch Verfügung anordnen.
+Art. 38
+Öffentliche Auflage
+1
+Die Gemeinde führt die öffentliche Auflage durch und benachrichtigt die
+Grundeigentümerinnen und Grundeigentümer (Art. 28 VAV).
+Art. 39
+Einsprache
+1
+Wer ein schutzwürdiges Interesse hat, kann innert der Auflagefrist Einsprache
+erheben.
+2
+
+Die Gemeinde führt Einigungsverhandlungen durch und erstattet der Vermessungsaufsicht Bericht und stellt Antrag.
+
+11
+
+215.341
+
+Art. 40
+Einspracheentscheide, Genehmigung und Anerkennung
+1
+Die Vermessungsaufsicht verfügt erstinstanzlich über nicht erledigte Einsprachen. Sie genehmigt
+a
+b
+
+den Plan für das Grundbuch,
+die weiteren zum Zweck der Grundbuchführung erstellten Auszüge aus
+den Daten der amtlichen Vermessung und gegebenenfalls
+c
+den Perimeterplan für die Rutschgebiete.
+2
+Sie verfügt über streitige Grenzen und lässt sie im Grundbuch als streitig anmerken. Wird innert sechs Monaten seit dieser Verfügung keine Zivilklage erhoben, so veranlasst die Vermessungsaufsicht die Löschung der Anmerkung.
+3
+
+Sie stellt dem Bund Antrag für die eidgenössische Anerkennung des Vermessungswerks.
+
+4.4 Nachführung
+Art. 41
+Zuständigkeit für die Nachführung
+1
+Der Kanton führt die Bestandteile der amtlichen Vermessung nach Artikel 24
+Absatz 1 laufend nach.
+2
+
+Die Gemeinde führt die übrigen Bestandteile der amtlichen Vermessung und
+die Vermarkung laufend nach.
+3
+
+Der Kanton ist zuständig für die periodische Nachführung.
+
+Art. 42
+Nachführungsgeometerin, Nachführungsgeometer
+1
+Die Gemeinden ohne eigene Dienststelle für Vermessung schliessen einen öffentlich-rechtlichen Vertrag mit einer Ingenieur- Geometerin als Nachführungsgeometerin oder einem Ingenieur- Geometer als Nachführungsgeometer ab,
+die oder der im Register nach Artikel 17 ff. der Verordnung des Bundesrates
+vom 21. Mai 2008 über die Ingenieur-Geometerinnen und Ingenieur-Geometer
+(Geometerverordnung, GeomV)1) eingetragen ist.
+2
+
+Die öffentliche Ausschreibung des Nachführungsvertrags richtet sich nach
+dem Bundesgesetz vom 6. Oktober 1995 über den Binnenmarkt (Binnenmarktgesetz, BGBM)2).
+3
+
+Gemeinden mit einer eigenen Dienststelle für Vermessung bestimmen die
+Nachführungsgeometerin oder den Nachführungsgeometer mit einer Dienstanweisung.
+1)
+2)
+
+SR 211.432.261
+SR 943.02
+
+215.341
+
+12
+
+Art. 43
+Nachführungsvertrag
+1
+Die Nachführungsverträge werden für den ganzen Kanton gleichzeitig für eine
+Dauer von jeweils acht Jahren geschlossen.
+2
+
+Die Parteien können den Vertrag aus wichtigen Gründen fristlos auflösen.
+
+3
+
+Muss ein Nachführungsvertrag in der Zwischenzeit neu geschlossen werden,
+so gilt er bis zur nächsten gesamtkantonalen Ausschreibung.
+4
+
+Die Vermessungsaufsicht kann nach Anhörung der Gemeinde vorübergehend
+einen Ersatz für die Nachführungsgeometerin oder den Nachführungsgeometer
+bestimmen, sofern dies zur Sicherstellung der Nachführung nötig ist.
+Art. 44
+Rechte und Pflichten
+1
+Die Nachführungsgeometerin oder der Nachführungsgeometer gibt der Vermessungsaufsicht jährlich Auskunft über die betrieblichen Verhältnisse (Selbstdeklaration), insbesondere über Arbeitsbedingungen, Stellvertretung, Steuern
+und Sozialabgaben sowie hängige Konkursverfahren und Pfändungen.
+2
+
+Die Vermessungsaufsicht kann in begründeten Fällen von der Nachführungsgeometerin oder vom Nachführungsgeometer Einblick in die finanziellen Verhältnisse, die Abläufe und die Organisation des Betriebs verlangen.
+3
+
+Die Stellvertretung der Nachführungsgeometerin oder des Nachführungsgeometers sowie die Weiterbildung der Mitarbeiterinnen und Mitarbeiter müssen
+gewährleistet sein.
+4
+
+Der Regierungsrat regelt die übrigen Rechte und Pflichten der Nachführungsgeometerinnen und Nachführungsgeometer durch Verordnung.
+Art. 45
+Genehmigung
+1
+Die Nachführungsverträge und die Dienstanweisungen der Gemeinden mit
+eigener Dienststelle für Vermessung bedürfen zu ihrer Gültigkeit der Genehmigung der Vermessungsaufsicht.
+2
+
+Bei schweren oder wiederholten Pflichtverletzungen einer Nachführungsgeometerin oder eines Nachführungsgeometers oder aus andern wichtigen Gründen kann die Vermessungsaufsicht die Genehmigung entziehen.
+3
+
+Der Entzug der Genehmigung begründet für die Nachführungsgeometerin
+oder den Nachführungsgeometer weder gegenüber dem Kanton noch gegenüber der Gemeinde einen Entschädigungsanspruch.
 
 13
 
 215.341
 
-2
+Art. 46
 
-Die Gemeinde, die über keine eigene Dienststelle für Vermessung verfügt, hat
-auf den 1. Januar 1998 mit einer patentierten Ingenieur-Geometerin oder mit einem patentierten Ingenieur-Geometer einen Nachführungsvertrag abzuschliessen.
-Art. 49
-Provisorische Numerisierung
+Nachführung während Ersterhebung, Erneuerung oder Landumlegung
 1
-Die kantonale Vermessungsaufsicht kann nach Anhören der Gemeinde die
-Überführung einer anerkannten Vermessung alter Ordnung in eine informatikgerechte Form (provisorische Numerisierung) anordnen.
+Für die laufende Nachführung während einer Ersterhebung, einer Erneuerung
+oder einer Landumlegung ist die damit beauftragte Ingenieur-Geometerin oder
+der damit beauftragte Ingenieur- Geometer verantwortlich.
 2
 
-Die Vergabe von Arbeiten der provisorischen Numerisierung richtet sich nach
-den Bestimmungen für die Vergabe von Erneuerungsarbeiten.
+Aus wichtigen Gründen kann der Gemeinderat im Einvernehmen mit der zuständigen Stelle der Bau-, Verkehrs- und Energiedirektion eine andere Regelung treffen.
 3
 
-An die Kosten der provisorischen Numerisierung werden entsprechend den
-Vorschriften über die Erneuerung Darlehen gewährt.
-4
-
-Für die laufende Nachführung während einer provisorischen Numerisierung ist
-die damit beauftragte patentierte Ingenieur-Geometerin oder der Ingenieur-Geometer verantwortlich. Die kantonale Vermessungsaufsicht bestimmt
-den Zeitpunkt, den Perimeter und den Umfang der Aktenübergabe.
-Art. 50
-Übersichtsplan
+Die zuständige Stelle der Bau-, Verkehrs- und Energiedirektion bestimmt die
+Einzelheiten der Daten- und Aktenübergabe.
+Art. 47
+Meldewesen
 1
-Die kantonale Vermessungsaufsicht führt die bestehenden Übersichtspläne
-nach, bis die für deren Ablösung erforderlichen Daten aus dem Grunddatensatz
-zur Verfügung stehen. Sie kann damit Dritte beauftragen.
+Der Regierungsrat regelt das Meldewesen zur Sicherstellung der laufenden
+Nachführung durch Verordnung.
+
+4.5 Verwaltung
+Art. 48
+1
+Der Kanton verwaltet die Bestandteile der amtlichen Vermessung nach Artikel 24 Absatz 1.
 2
 
-Die Kosten für die Nachführung und den Unterhalt trägt der Kanton.
+Die Nachführungsgeometerin oder der Nachführungsgeometer verwaltet die
+übrigen Bestandteile der amtlichen Vermessung.
+3
 
-Art. 51
+Zur Abgabe von beglaubigten Auszügen und Auswertungen der amtlichen
+Vermessung sind einzig die Nachführungsgeometerin oder der Nachführungsgeometer sowie die Vermessungsaufsicht zuständig.
 
-Teilung und Vereinigung von Liegenschaften im unvermessenen
-Gebiet
+5 Leitungskataster
+Art. 49
+Inhalt
 1
-Das Grundbuchamt darf die Teilung oder Vereinigung von Liegenschaften innerhalb der Bauzone, die noch nicht vermessen sind, im Grundbuch nur vornehmen, wenn eine von einer patentierten Ingenieur-Geometerin oder einem
-Ingenieur-Geometer unterzeichnete Mutationsurkunde vorgelegt wird. *
-Art. 52
-Vorschüsse
-1
-Die Gewährung von Vorschüssen für die Ersterhebungen richtet sich nach den
-bisherigen Vorschriften, sofern die Vermessungsverträge vor Inkrafttreten dieses Gesetzes abgeschlossen worden sind.
+Der digitale Leitungskataster bildet die geografische Lage der Leitungen zur
+Versorgung und Entsorgung mit ihren ober- und unterirdischen baulichen Anlagen ab.
 2
 
-Vorschüsse für die Nachführung der Vermessungswerke werden nicht mehr
-ausgerichtet.
+Er umfasst insbesondere die Leitungen für
+
+a
+b
+c
+d
+
+Wasser,
+Abwasser inkl. Strassenentwässerung,
+Elektrizität,
+Fernwärme,
+
+215.341
 
 14
 
-215.341
+e
+f
 
+Gas,
+Tele- und Kabelkommunikation.
 3
+Der Regierungsrat kann weitere Vorschriften zum Inhalt des Leitungskatasters erlassen.
+4
 
-Nach bisherigen Vorschriften ausgerichtete Vorschüsse für die Nachführung
-sind von der betroffenen Gemeinde dem Kanton innert vier Jahren seit Inkrafttreten dieses Gesetzes in vier gleichen Raten zurückzuzahlen.
-Art. 53
-Nachführung von Vermessungen alter Ordnung
-1
-Für die Nachführung von Vermessungswerken, die nach alter Ordnung ausgeführt worden sind, gelten die bisherigen technischen Vorschriften.
-Art. 54
-Änderungen eines Erlasses
-1
-Das Gesetz betreffend die Einführung des schweizerischen Zivilgesetzbuches
-vom 28. Mai 19111) (EGzZGB) wird wie folgt geändert:
-Art. 55
-Aufhebung von Erlassen
-1
-Folgende Erlasse werden aufgehoben:
-1.
-2.
+Er kann für besonders bezeichnete Gebiete und für überkommunal tätige
+Werke eine abweichende Regelung treffen.
+5
 
-Gesetz vom 18. März 1867 über das Vermessungswesen,
-Dekret vom 8. Dezember 1845 über die Parzellarvermessung im Berner
-Jura und Laufental,
-3. Dekret vom 22. November 1866 betreffend die Bewilligung neuer Katastervorschüsse an die Gemeinden des neuen Kantonsteils,
-4. Dekret vom 1. Dezember 1874 über die Parzellarvermessung im alten
-Kantonsteil,
-5. Dekret vom 23. November 1915 über die Nachführung der Vermessungswerke,
-6. Dekret vom 26. Februar 1930 zur Förderung der Grundbuchvermessung,
-7. Dekret vom 11. September 1878 über die Bereinigung der Gemeindegrenzen im alten Kantonsteil,
-8. Verordnung vom 22. Februar 1879 über die Bereinigung und die Vermarchung der Gemeindegrenzen,
-9. Beschluss des Regierungsrates vom 12. März 1926 betreffend den Einheitshorizont für Höhenangaben,
-10. Vorschriften des Regierungsrates vom 13. Oktober 1950 über die Erhebung und Schreibweise der Lokalnamen im Kanton Bern (deutsches
-Sprachgebiet),
-11. Verordnung vom 15. März 1989 über die vereinfachte Parzellarvermessung.
-Art. 56
-Inkrafttreten
+Er kann ein vereinfachtes Verfahren zur Erhebung bestehender Leitungen
+vorsehen.
+Art. 50
+Organisation
 1
-Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.
-1)
-
-BSG 211.1
-
-15
+Die Gemeinden legen den Kataster an und führen diesen nach.
 2
 
+Die Werkeigentümerinnen und Werkeigentümer stellen den Gemeinden die
+aktuellen Leitungsdaten in geeigneter Form zur Verfügung.
+3
+
+Die zuständige Stelle der Bau-, Verkehrs- und Energiedirektion übt die Aufsicht über den Kataster aus.
+4
+
+Sie erlässt technische Vorgaben, gibt die minimalen Darstellungsmodelle vor
+und stellt den Gemeinden Prüfmittel zur Qualitätssicherung zur Verfügung.
+Art. 51
+Zugang
+1
+Der Kataster wird mindestens über die kantonale Geodaten- Infrastruktur zugänglich gemacht.
+2
+
+Er ist beschränkt öffentlich zugänglich. Es gelten die Voraussetzungen für die
+Zugangsberechtigungsstufe B nach Artikel 23 GeoIV.
+3
+
+Die Gemeinde gewährt den Zugang zum Kataster ihres Gemeindegebiets, die
+zuständige Stelle der Bau-, Verkehrs- und Energiedirektion für das ganze
+Kantonsgebiet.
+4
+
+Der Regierungsrat regelt die Einzelheiten durch Verordnung.
+
+6 Finanzierung
+6.1 Allgemein
+Art. 52
+Grundsatz
+1
+Der Kanton, die Gemeinden und die gemeinderechtlichen Körperschaften
+sind für die Finanzierung der ihnen in diesem Gesetz zugewiesenen Aufgaben
+verantwortlich.
+
+15
+
 215.341
 
-Die Inkraftsetzung kann zeitlich gestaffelt erfolgen.
+2
 
-Bern, 15. Januar 1996
+Der Regierungsrat regelt die Finanzierung bei geteilter Zuständigkeit nach Artikel 6 Absatz 2 durch Verordnung.
+Art. 53
+Besondere Anpassungen
+1
+Der Kanton kann Beiträge für besondere Anpassungen von aussergewöhnlich
+hohem kantonalem Interesse leisten.
+2
 
-Im Namen des Grossen Rates
-Der Vizepräsident: Kaufmann
-Der Staatsschreiber: Nuspliger
+Er trägt die nach Abzug von Bundesbeiträgen verbleibenden Kosten für besondere Anpassungen von aussergewöhnlich hohem nationalem Interesse
+nach Artikel 40 Absatz 6 VAV.
 
-RRB Nr. 1775 vom 3. Juli 1996:
-Inkraftsetzung auf den 1. September 1996.
-Ausgenommen bleiben Artikel 8 Absatz 2, Artikel 32, Artikel 33, Artikel 38, Artikel 52 Absätze 2 und 3, Artikel 54 letzter Satzteil («Art. 131 Aufgehoben.») sowie Artikel 55 Ziffer 3 und 5.
-Diese Artikel werden auf den 1. Januar 1998 in Kraft gesetzt.
-Durch das Eidgenössische Justiz- und Polizeidepartement genehmigt am 28.
-Mai 1996
+6.2 Amtliche Vermessung
+Art. 54
+Ausgabenbewilligungen
+1
+Ausgaben der Gemeinden für die amtliche Vermessung bewilligt der Gemeinderat.
+2
+
+Ausgaben für weiter gehende Genauigkeitsanforderungen und für Beiträge an
+die Vermarkungskosten bewilligt das finanzkompetente Organ der Gemeinde.
+Art. 55
+Entschädigung der Dienststellen
+1
+Die Vermessungsaufsicht genehmigt die Entschädigung für Arbeiten, welche
+die Gemeinden mit eigenen Dienststellen für Vermessung selbst ausführen.
+Art. 56
+Vorschüsse des Kantons an die Gemeinden
+1
+Der Kanton bevorschusst den Gemeinden die Kosten der Vermarkung, der
+Ersterhebung und der Erneuerung mit einem zinslosen Darlehen.
+2
+
+Für die Kosten der laufenden Nachführung und das Verwalten wird kein Vorschuss gewährt.
+3
+
+Die Gemeinden bezahlen ihren Anteil an die Kosten der amtlichen Vermessung spätestens zwei Jahre nach Anerkennung des Vermessungswerks. In begründeten Ausnahmefällen kann die Zahlungsfrist verlängert werden.
+Art. 57
+Mitwirkungspflicht
+1
+Grundeigentümerinnen und Grundeigentümer, die ihrer Mitwirkungspflicht bei
+der Feststellung der Grundstücksgrenzen nicht nachkommen, haften für die
+daraus entstehenden Mehrkosten.
+
+215.341
 
 16
 
-215.341
+Art. 58
+Vermarkung
+1
+Die Gemeinde überwälzt die Kosten der Vermarkung auf die Grundeigentümerin oder den Grundeigentümer. Vorbehalten bleiben die Absätze 3 bis 5.
+2
 
-Änderungstabelle - nach Beschluss
-Beschluss
-15.01.1996
-28.03.2006
-28.03.2006
-28.11.2006
-28.11.2006
-28.11.2006
-28.11.2006
-28.11.2006
-28.11.2006
-28.11.2006
-10.04.2008
+Kostenpflichtig ist die Grundeigentümerin oder der Grundeigentümer zum
+Zeitpunkt der Kostenverfügung.
+3
 
-Inkrafttreten
-01.09.1996
-01.01.2010
-01.01.2010
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2009
+Die Gemeinden können Beiträge an die Vermarkungskosten leisten.
 
-Element
-Erlass
-Art. 47 Abs. 1
-Art. 51 Abs. 1
-Art. 5
-Art. 17 Abs. 1
-Art. 20 Abs. 2, c
-Art. 23 Abs. 3
-Art. 29 Abs. 3
-Art. 29 Abs. 4
-Art. 37 Abs. 1
-Art. 27 Abs. 2
+4
 
-Änderung
-Erstfassung
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
+Der Kanton gewährt den Gemeinden für die Vermarkung der Zone III Beiträge
+von 30 Prozent an die vom Bund als anrechenbar bezeichneten Kosten (Art. 3
+Abs. 3 FVAV).
+5
 
-BAG-Fundstelle
-96-60
-08-134
-08-134
-07-89
-07-89
-07-89
-07-89
-07-89
-07-89
-07-89
-08-109
+Er trägt die Kosten für das Anbringen der grossen Kantonsgrenzzeichen.
+
+Art. 59
+Ersterhebung und Erneuerung
+1
+Der Kanton gewährt den Gemeinden folgende Beiträge an die vom Bund als
+anrechenbar bezeichneten Kosten (Art. 3 Abs. 3 FVAV):
+a
+
+Ersterhebung und Neuerhebung: 35 Prozent in der Zone I und 45 Prozent
+in den Zonen II und III,
+b
+Erneuerung: 15 Prozent in der Zone I, 20 Prozent in der Zone II und 30
+Prozent in der Zone III,
+c
+Erneuerung nach Güterzusammenlegung: 20 Prozent in der Zone I und
+30 Prozent in den Zonen II und III.
+2
+Für Massnahmen, die infolge von Naturereignissen vorgenommen werden
+und einer Ersterhebung gleichkommen, werden die Ansätze für die Vermarkung und Ersterhebung sinngemäss angewendet.
+Art. 60
+Laufende Nachführungen
+1
+Die Nachführungsgeometerin oder der Nachführungsgeometer setzt die
+Kosten für die Nachführungsarbeiten gemäss Gebührentarif durch Verfügung
+fest.
+2
+
+a
+b
+
+Die Gebühr schuldet, wer die Nachführung verursacht, insbesondere
+die Auftraggeberin oder der Auftraggeber für Änderungen an Grundstücksgrenzen sowie für das Anbringen, das Entfernen und die Rekonstruktion von Grenzzeichen,
+die Grundeigentümerin oder der Grundeigentümer bzw. die Inhaberin oder
+der Inhaber selbstständiger dauernder Rechte zum Zeitpunkt der Rechnungsstellung für die Nachführung der Bauten, Anlagen, Rodungen oder
+Aufforstungen,
 
 17
 
 215.341
 
-Änderungstabelle - nach Artikel
-Element
-Erlass
-Art. 5
-Art. 17 Abs. 1
-Art. 20 Abs. 2, c
-Art. 23 Abs. 3
-Art. 27 Abs. 2
-Art. 29 Abs. 3
-Art. 29 Abs. 4
-Art. 37 Abs. 1
-Art. 47 Abs. 1
-Art. 51 Abs. 1
+c
 
+die Gemeinde für die Aufnahme der projektierten Bauten und für die
+Nachführung der Bauten und der Anlagen, die gestützt auf eine Plangenehmigung erstellt worden sind oder für die eine Bewilligung fehlt.
+3
+Der Regierungsrat erlässt einen Gebührentarif.
+Art. 61
+Kostenvorschuss
+1
+Die Nachführungsgeometerin oder der Nachführungsgeometer kann für die
+laufende Nachführung einen Kostenvorschuss von der Auftraggeberin oder
+vom Auftraggeber verlangen.
+Art. 62
+Periodische Nachführung
+1
+Der Kanton kann die Kosten der periodischen Nachführung bevorschussen.
+Art. 63
+Behebung von Widersprüchen
+1
+Die Gemeinden tragen die Kosten für das Verfahren zur Behebung von Widersprüchen. Sie können die Kosten den Verursacherinnen und Verursachern
+übertragen.
+
+6.3 Leitungskataster
+Art. 64
+1
+Die Gemeinden tragen die Kosten für den Aufbau und den Betrieb des Leitungskatasters.
+2
+
+Die Werkeigentümerinnen und Werkeigentümer tragen die Kosten für die Erhebung, Nachführung und Verwaltung der Geodaten für den Leitungskataster
+sowie deren Transfer an die Gemeinde.
+
+7 Rechtspflege und Strafbestimmungen
+Art. 65
+Rechtspflege
+1
+Gegen Verfügungen, die gestützt auf dieses Gesetz und seine Ausführungsbestimmungen erlassen wurden, kann Beschwerde nach den Bestimmungen
+des Gesetzes vom 23. Mai 1989 über die Verwaltungsrechtspflege (VRPG) 1)
+geführt werden.
+
+1)
+
+RSB 155.21
+
+215.341
+
+18
+
+Art. 66
+Straftatbestände
+1
+Mit Busse bis 5000 Franken wird bestraft, wer vorsätzlich
+a
+b
+c
+d
+
+sich oder Dritten widerrechtlich Zugang zu Geodaten nach Artikel 2 Absatz 1 und 3 verschafft,
+Geodaten nach Artikel 2 Absatz 1 und 3 ohne Einwilligung nutzt oder weitergibt,
+Geodienste ohne Einwilligung nutzt,
+Vorschriften über die Nutzung, namentlich die Quellenangabe, missachtet.
+
+8 Ausführungsbestimmungen
+Art. 67
+1
+Der Regierungsrat erlässt die zur Ausführung dieses Gesetzes nötigen Bestimmungen.
+
+9 Übergangsbestimmungen
+Art. 68
+Bezugsrahmenwechsel
+1
+Der Regierungsrat erlässt Vorschriften über den Zeitpunkt des Bezugsrahmenwechsels (Art. 53 Abs. 3 GeoIV).
+Art. 69
+Übersichtsplan
+1
+Der kantonale Übersichtsplan wird so lange weitergeführt, bis ein flächendeckender Basisplan nach Artikel 5 VAV vorliegt.
+Art. 70
+Streitige Grenzen
+1
+Für Grenzen, die bei Inkrafttreten des Gesetzes vom 15. Januar 1996 über
+die amtliche Vermessung (AVG)1) streitig waren, legt die Vermessungsaufsicht
+den Grenzverlauf durch Verfügung fest. Wird innert sechs Monaten keine Zivil klage erhoben, so veranlasst die Vermessungsaufsicht die Löschung einer allfälligen Anmerkung im Grundbuch.
+
+1)
+
+BAG 96-60
+
+19
+
+215.341
+
+Art. 71
+
+Teilung und Vereinigung von Liegenschaften im unvermessenen
+Gebiet
+1
+Die Grundbuchverwalterin oder der Grundbuchverwalter darf die Teilung oder
+Vereinigung von Liegenschaften, die noch nicht vermessen sind, im Grundbuch
+nur vornehmen, wenn eine von der zuständigen Nachführungsgeometerin oder
+dem zuständigen Nachführungsgeometer unterzeichnete Mutationsurkunde
+vorgelegt wird.
+2
+
+Innerhalb der Bauzone wird die Mutationsurkunde gestützt auf eine lokale
+Vermessung nach den Vorschriften der amtlichen Vermessung erstellt.
+3
+
+Ausserhalb der Bauzone kann sie auf vereinfachten Vermessungsgrundlagen
+erstellt werden.
+Art. 72
+Nachführung der Vermessung alter Ordnung
+1
+Für die Nachführung der Vermessung alter Ordnung gelten die bisherigen
+technischen Vorschriften (Art. 54 VAV).
+Art. 73
+Leitungskataster
+1
+Für die Einführung des Leitungskatasters nach Artikel 49 ff. wird den Gemeinden eine Frist bis 31. Dezember 2020 gesetzt.
+
+10 Schlussbestimmungen
+Art. 74
+Änderung von Erlassen
+1
+Folgende Erlasse werden geändert:
+a
+b
+c
+
+Gesetz vom 20. Juni 1995 über die Organisation des Regierungsrates
+und der Verwaltung (Organisationsgesetz, OrG)1),
+Baugesetz vom 9. Juni 1985 (BauG)2),
+Gesetz vom 16. Juni 1997 über das Verfahren bei Boden- und Waldverbesserungen (VBWG)3).
+
+Art. 75
+Aufhebung eines Erlasses
+1
+Das Gesetz vom 15. Januar 1996 über die amtliche Vermessung (AVG) wird
+aufgehoben (BSG 215.341).
+
+1)
+2)
+3)
+
+BSG 152.01
+BSG 721.0
+BSG 913.1
+
+215.341
+
+20
+
+Art. 76
+Inkrafttreten
+1
+Dieses Gesetz tritt am 1. Januar 2016 in Kraft.
+
+Bern, 8. Juni 2015
+
+Im Namen des Grossen Rates,
+Der Präsident: Jost
+Der Generalsekretär: Trees
+
+Auszug aus dem Protokoll des Regierungsrates vom 11. November 2015
+Der Regierungsrat stellt fest, dass vom Referendumsrecht zum Kantonalen
+Geoinformationsgesetz (KGeoIG) innerhalb der festgesetzten Frist kein Gebrauch gemacht worden ist.
+Das Gesetz ist in die Bernische Amtliche Gesetzessammlung aufzunehmen.
+Für getreuen Protokollauszug
+Der Staatsschreiber: Auer
+
+21
+
+215.341
+
+Änderungstabelle - nach Beschluss
 Beschluss
-15.01.1996
-28.11.2006
-28.11.2006
-28.11.2006
-28.11.2006
-10.04.2008
-28.11.2006
-28.11.2006
-28.11.2006
-28.03.2006
-28.03.2006
+08.06.2015
 
 Inkrafttreten
-01.09.1996
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2009
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2010
-01.01.2010
+01.01.2016
+
+Element
+Erlass
 
 Änderung
 Erstfassung
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
 
 BAG-Fundstelle
-96-60
-07-89
-07-89
-07-89
-07-89
-08-109
-07-89
-07-89
-07-89
-08-134
-08-134
+15-86
+
+215.341
+
+22
+
+Änderungstabelle - nach Artikel
+Element
+Erlass
+
+Beschluss
+08.06.2015
+
+Inkrafttreten
+01.01.2016
+
+Änderung
+Erstfassung
+
+BAG-Fundstelle
+15-86
