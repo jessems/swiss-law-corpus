@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "710.110"
 title: "Verordnung über den kantonalen Finanzhaushalt"
 lang: "it"
-version: "2015-12-31"
-source: "https://www.lexfind.ch/tolv/43598/it"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/43601/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8124"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 710.110
 
 Ordinanza sulla gestione finanziaria cantonale (OGFC)
-del 25 settembre 2012 (stato 31 dicembre 2015)
+del 25 settembre 2012 (stato 1 gennaio 2016)
 
 emanata dal Governo il 25 settembre 2012
 visto l'art. 45 cpv. 1 della Costituzione cantonale1),
@@ -34,7 +34,7 @@ l'evoluzione di principali indicatori finanziari;
 e)
 un quadro delle conseguenze finanziarie ed eventualmente delle misure precauzionali da adottare.
 Art. 2
-Preventivo e PCFI
+Preventivo, PCFI e conto annuale *
 1
 Il Governo emana annualmente le prescrizioni per l'elaborazione del preventivo,
 del piano finanziario e del programma annuale.
@@ -45,8 +45,10 @@ rapporto esplicativo con le proposte del Governo, nonché del Tribunale cantonal
 b)
 prova del rispetto dei valori indicativi finanziari del Gran Consiglio.
 3
-Qualora esista un forte riferimento al preventivo, nel messaggio sul preventivo possono venire riprese anche proposte per la creazione o la revisione di atti normativi
-del Gran Consiglio.
+Qualora esista un forte riferimento al preventivo o alla presentazione dei conti, con
+il messaggio relativo al preventivo o al conto annuale possono venire riprese anche
+proposte per la creazione o la revisione di atti normativi del Gran Consiglio. Tale
+procedura deve essere approvata in precedenza dal Governo. *
 1)
 
 CSC 110.100
@@ -248,24 +250,29 @@ Ai sensi dell'articolo 20 capoverso 3 lettera d della legge sulla gestione finan
 i dipartimenti possono impiegare risparmi sullo stipendio, nonché prestazioni supplementari dell'assicurazione del personale dovute a posti vacanti e ad assenze per
 ragioni di servizio per trasferimenti tra i preventivi globali dei servizi.
 Art. 16
-Trasferimento di crediti per la costruzione di strade
+Trasferimento di crediti individuali *
 1
-Ai sensi dell'articolo 21 lettera d della legge sulla gestione finanziaria, i trasferimenti di credito all'interno del conto degli investimenti per l'ampliamento di strade
-nazionali, cantonali e di collegamento possono venire autorizzati dall'Ufficio tecnico
-per un importo fino a 100 000 franchi per caso, dal Dipartimento per un importo fino
-a 600 000 franchi per caso e dal Governo per un importo superiore a 600 000 franchi
-per caso.
+Trasferimenti di crediti ai sensi dell'articolo 21 lettera d della legge sulla gestione
+finanziaria all'interno del conto degli investimenti per l'ampliamento di strade nazionali, cantonali e di collegamento possono venire approvati dall'Ufficio tecnico per
+un importo fino a 100 000 franchi per unità e dal Dipartimento per un importo superiore a 100 000 franchi per unità. *
+
 5
 
 710.110
+2
+
+Trasferimenti di crediti ai sensi dell'articolo 21 lettera d della legge sulla gestione
+finanziaria tra voci di sussidio identiche del conto economico e del conto degli investimenti possono venire approvati dal servizio competente per un importo fino a
+50 000 franchi per unità e dal Dipartimento per un importo superiore a 50 000 franchi per unità. *
+
 3. Presentazione dei conti
 Art. 17
 Struttura della contabilità
 1
 Il bilancio con i beni patrimoniali e amministrativi, nonché con il capitale di terzi e
-proprio, la documentazione del capitale proprio, l'allegato con lo specchietto degli
-accantonamenti, delle partecipazioni, delle garanzie e degli investimenti, nonché i
-tipi e la struttura delle funzioni del conto economico e degli investimenti devono essere strutturati dettagliatamente secondo l'allegato alla presente ordinanza.
+proprio, l'allegato con la documentazione del capitale proprio, con lo specchietto degli accantonamenti, delle partecipazioni, delle garanzie e degli investimenti, nonché
+i tipi e la struttura delle funzioni del conto economico e degli investimenti devono
+essere strutturati dettagliatamente secondo l'allegato alla presente ordinanza. *
 Art. 18
 Conto economico
 1
@@ -297,6 +304,10 @@ beni amministrativi devono essere registrati nel conto degli investimenti indipe
 3
 La manutenzione edilizia delle strade fino a tre milioni di franchi per unità viene
 addebitata al conto economico. *
+
+6
+
+710.110
 Art. 22
 Conto dei flussi monetari
 1
@@ -305,12 +316,7 @@ Il conto dei flussi monetari informa sull'origine e sull'impiego dei mezzi finan
 Il conto dei flussi monetari presenta in modo scalare il flusso monetario dall'attività
 d'esercizio (conto economico), il flusso monetario dall'attività d'investimento (conto
 degli investimenti) e il flusso monetario dall'attività di finanziamento.
-
-6
-
-710.110
 3
-
 Il fondo "disponibilità liquide" comprende la cassa, i crediti postali e bancari, non ché mezzi prossimi alle liquidità. I mezzi prossimi alle liquidità sono investimenti fi nanziari che possono essere realizzati entro tre mesi, senza dover prendere in considerazione importanti oscillazioni di valore.
 Art. 23
 Accantonamenti
@@ -354,13 +360,13 @@ considerevole margine di manovra.
 2
 Qualora sussista un obbligo di interessi, sugli impegni e sugli anticipi dei finanziamenti speciali devono essere pagati i tassi d'interesse stabiliti dal Dipartimento delle
 finanze e dei comuni.
-3
-Il Governo annulla i finanziamenti speciali, il cui scopo di utilizzo è venuto meno o
-non può più essere perseguito in modo adeguato.
-
 7
 
 710.110
+3
+
+Il Governo annulla i finanziamenti speciali, il cui scopo di utilizzo è venuto meno o
+non può più essere perseguito in modo adeguato.
 Art. 26
 Contabilità delle immobilizzazioni
 1
@@ -485,32 +491,37 @@ quadro cantonali.
 
 5. Sussidi cantonali
 Art. 34
-Garanzie di sussidio
+Garanzie di sussidio e impegni contributivi in sospeso *
 1
-I sussidi cantonali garantiti a singoli progetti di terzi vanno registrati quali accantonamenti al più tardi per la data di chiusura del bilancio, dopo deduzione dei versamenti effettuati. Le garanzie di sussidio vanno dotate di una clausola risolutiva. *
+La garanzia di sussidi deve essere subordinata alla concessione del credito. I sussidi garantiti vengono versati solamente nel quadro dei crediti di preventivo approvati. *
 2
-Le garanzie di sussidio per spese d'esercizio annuali ricorrenti di terzi devono essere subordinate alla concessione del credito e non devono essere registrate quali accantonamenti.
+Dopo la fine di ogni anno civile i servizi comunicano all'Amministrazione delle finanze lo stato dei sussidi garantiti, versati e ancora in sospeso per singoli progetti di
+terzi. Sono esclusi dall'obbligo di comunicazione: *
+a) * garanzie di sussidio per spese d'esercizio annuali ricorrenti di terzi;
+b) * impegni contributivi scaturiti in base ad accordi di finanziamento e di programma pluriennali con la Confederazione nonché in base a progetti singoli
+collegati;
+c) * impegni che fanno parte di un credito d'impegno;
+d) * sussidi a carico di finanziamenti speciali nel capitale di terzi.
 3
-Gli impegni contributivi scaturiti in base ad accordi di finanziamento e di programma pluriennali con la Confederazione, nonché a progetti singoli complementari devono essere subordinati alla concessione del credito e non devono essere registrati
-quali accantonamenti.
+…*
 4
-Gli impegni che si basano su un credito d'impegno devono essere iscritti al passivo
-secondo l'avanzamento del progetto. *
+…*
 5
-Le garanzie di sussidio a progetti con più di due partecipanti e sostanziali riserve
-vengono iscritte al passivo solo quando sono soddisfatti i requisiti posti.
+…*
 6
-I sussidi a carico di finanziamenti speciali, il cui patrimonio è inserito a bilancio
-nel capitale di terzi, possono essere garantiti solo nel quadro del patrimonio.
+…*
 Art. 35
 Importo minimo dei sussidi
 1
 I sussidi vengono versati unicamente se ammontano almeno a 500 franchi per beneficiario, settore e anno.
-2
-Sono fatti salvi i sussidi con obbligo legale, nonché le quote sociali.
+
 10
 
 710.110
+2
+
+Sono fatti salvi i sussidi con obbligo legale, nonché le quote sociali.
+
 Art. 36
 Competenze per la concessione di sussidi
 1
@@ -816,6 +827,24 @@ Decisione
 16.12.2014
 16.12.2014
 15.12.2015
+15.12.2015
+15.12.2015
+15.12.2015
+15.12.2015
+15.12.2015
+15.12.2015
+15.12.2015
+15.12.2015
+15.12.2015
+15.12.2015
+15.12.2015
+15.12.2015
+15.12.2015
+15.12.2015
+15.12.2015
+15.12.2015
+15.12.2015
+15.12.2015
 
 Entrata in vigore
 01.12.2012
@@ -845,7 +874,25 @@ Entrata in vigore
 01.01.2015
 01.01.2015
 01.01.2015
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 31.12.2015
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 
 Elemento
 atto normativo
@@ -875,7 +922,25 @@ Art. 50 cpv. 1
 Art. 50 cpv. 2
 Art. 50 cpv. 3
 Allegato 1
+Art. 2
+Art. 2 cpv. 3
+Art. 16
+Art. 16 cpv. 1
+Art. 16 cpv. 2
+Art. 17 cpv. 1
 Art. 19
+Art. 34
+Art. 34 cpv. 1
+Art. 34 cpv. 2
+Art. 34 cpv. 2, a)
+Art. 34 cpv. 2, b)
+Art. 34 cpv. 2, c)
+Art. 34 cpv. 2, d)
+Art. 34 cpv. 3
+Art. 34 cpv. 4
+Art. 34 cpv. 5
+Art. 34 cpv. 6
+Allegato 1
 
 Cambiamento
 prima versione
@@ -905,7 +970,25 @@ modifica
 modifica
 introduzione
 contenuto modificato
+modifica titolo
+modifica
+modifica titolo
+modifica
+introduzione
+modifica
 abrogazione
+modifica titolo
+modifica
+modifica
+introduzione
+introduzione
+introduzione
+introduzione
+abrogazione
+abrogazione
+abrogazione
+abrogazione
+contenuto modificato
 
 Rimando AGS
 2014-039
@@ -935,6 +1018,24 @@ Rimando AGS
 2014-039
 2014-039
 2015-050
+2015-050
+2015-050
+2015-050
+2015-050
+2015-050
+2015-050
+2015-050
+2015-050
+2015-050
+2015-050
+2015-050
+2015-050
+2015-050
+2015-050
+2015-050
+2015-050
+2015-050
+2015-050
 
 17
 
@@ -943,14 +1044,31 @@ Rimando AGS
 Tabella modifiche - Secondo articolo
 Elemento
 atto normativo
+Art. 2
+Art. 2 cpv. 3
 Art. 7 cpv. 4
 Art. 8 cpv. 1
+Art. 16
+Art. 16 cpv. 1
+Art. 16 cpv. 2
+Art. 17 cpv. 1
 Art. 19
 Art. 21 cpv. 3
 Art. 27 cpv. 1
 Art. 27 cpv. 1, c)
+Art. 34
 Art. 34 cpv. 1
+Art. 34 cpv. 1
+Art. 34 cpv. 2
+Art. 34 cpv. 2, a)
+Art. 34 cpv. 2, b)
+Art. 34 cpv. 2, c)
+Art. 34 cpv. 2, d)
+Art. 34 cpv. 3
 Art. 34 cpv. 4
+Art. 34 cpv. 4
+Art. 34 cpv. 5
+Art. 34 cpv. 6
 Art. 36 cpv. 1
 Art. 36 cpv. 2
 Art. 36 cpv. 2, a)
@@ -970,13 +1088,36 @@ Art. 50 cpv. 1
 Art. 50 cpv. 2
 Art. 50 cpv. 3
 Allegato 1
+Allegato 1
 
 18
 
 Decisione
 25.09.2012
+15.12.2015
+15.12.2015
 16.12.2014
 16.12.2014
+15.12.2015
+15.12.2015
+15.12.2015
+15.12.2015
+15.12.2015
+16.12.2014
+16.12.2014
+16.12.2014
+15.12.2015
+16.12.2014
+15.12.2015
+15.12.2015
+15.12.2015
+15.12.2015
+15.12.2015
+15.12.2015
+15.12.2015
+16.12.2014
+15.12.2015
+15.12.2015
 15.12.2015
 16.12.2014
 16.12.2014
@@ -997,20 +1138,35 @@ Decisione
 16.12.2014
 16.12.2014
 16.12.2014
-16.12.2014
-16.12.2014
-16.12.2014
-16.12.2014
-16.12.2014
+15.12.2015
 
 Entrata in vigore
 01.12.2012
+01.01.2016
+01.01.2016
 01.01.2015
 01.01.2015
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 31.12.2015
 01.01.2015
 01.01.2015
 01.01.2015
+01.01.2016
+01.01.2015
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2015
+01.01.2016
+01.01.2016
+01.01.2016
 01.01.2015
 01.01.2015
 01.01.2015
@@ -1030,19 +1186,35 @@ Entrata in vigore
 01.01.2015
 01.01.2015
 01.01.2015
-01.01.2015
-01.01.2015
+01.01.2016
 
 Cambiamento
 prima versione
-abrogazione
+modifica titolo
 modifica
 abrogazione
 modifica
+modifica titolo
+modifica
+introduzione
+modifica
+abrogazione
 modifica
 modifica
 modifica
+modifica titolo
 modifica
+modifica
+modifica
+introduzione
+introduzione
+introduzione
+introduzione
+abrogazione
+modifica
+abrogazione
+abrogazione
+abrogazione
 modifica
 modifica
 abrogazione
@@ -1062,10 +1234,33 @@ modifica
 modifica
 introduzione
 contenuto modificato
+contenuto modificato
 
 Rimando AGS
+2015-050
+2015-050
 2014-039
 2014-039
+2015-050
+2015-050
+2015-050
+2015-050
+2015-050
+2014-039
+2014-039
+2014-039
+2015-050
+2014-039
+2015-050
+2015-050
+2015-050
+2015-050
+2015-050
+2015-050
+2015-050
+2014-039
+2015-050
+2015-050
 2015-050
 2014-039
 2014-039
@@ -1086,16 +1281,12 @@ Rimando AGS
 2014-039
 2014-039
 2014-039
-2014-039
-2014-039
-2014-039
-2014-039
-2014-039
+2015-050
 
 710.110-A1
 
 Allegato 1: Struttura della contabilità (art. 17)
-(Stato 1° gennaio 2015)
+(Stato 1° gennaio 2016)
 
 1.
 
@@ -1155,10 +1346,8 @@ g) eccedenza di bilancio / disavanzo di bilancio.
 
 Documentazione del capitale proprio
 
-1
-La documentazione del capitale proprio mostra le cause delle variazioni del capitale proprio.
-2
-Vanno indicati dettagliatamente i seguenti conti di bilancio:
+1 La documentazione del capitale proprio mostra le cause delle variazioni del capitale proprio.
+2 Vanno indicati dettagliatamente i seguenti conti di bilancio:
 a) impegni e anticipi a favore di finanziamenti speciali;
 b) fondi;
 c) prefinanziamenti;
@@ -1171,7 +1360,7 @@ g) eccedenza di bilancio / disavanzo di bilancio.
 
 Specchietto degli accantonamenti
 
-Nello specchietto degli accantonamenti vanno indicati singolarmente tutti gli accantonamenti sostanziali.
+1 Nello specchietto degli accantonamenti vanno indicati singolarmente tutti gli accantonamenti sostanziali.
 2
 Gli accantonamenti vanno articolati a seconda della categoria.
 3
@@ -1181,7 +1370,6 @@ b) commento sul tipo di accantonamento;
 c) stato dell'importo degli accantonamenti alla fine dell'anno precedente in franchi;
 d) stato degli accantonamenti alla fine dell'anno corrente in franchi;
 e) commento in merito alla modifica dell'accantonamento.
-1
 
 2
 
@@ -1194,20 +1382,21 @@ Lo specchietto delle partecipazioni contiene segnatamente:
 a) mutui e partecipazioni in relazione all'adempimento di compiti pubblici;
 b) forme di collaborazione intercantonale ed enti esternalizzati, ai quali il Cantone
 partecipa quale membro o responsabile.
-2
-Nello specchietto delle garanzie vanno presentate tutte le fattispecie dalle quali in
+2 Nello specchietto delle garanzie vanno presentate tutte le fattispecie dalle quali in
 futuro può risultare un considerevole impegno. Esso comprende segnatamente:
 a) impegni eventuali con i quali il Cantone si impegna a favore di terzi, in particolare fideiussioni, impegni di garanzia e garanzie del disavanzo;
 b) obbligazioni locative;
-c) altre fattispecie con carattere eventuale quali pene convenzionali e pene di recesso, se queste non sono ancora state contabilizzate quali accantonamenti.
+c) altre fattispecie con carattere eventuale quali pene convenzionali e pene di recesso, se queste non sono ancora state contabilizzate quali accantonamenti;
+d) sussidi cantonali garantiti e ancora in sospeso per progetti singoli di terzi al di
+fuori di accordi con la Confederazione e al di fuori di crediti d'impegno nonché
+senza sussidi a carico di finanziamenti speciali nel capitale di terzi.
 1
 
 8.
 
 Specchietto degli investimenti
 
-Lo specchietto degli investimenti contiene la somma dei valori contabili degli
-investimenti e gli ammortamenti cumulati all'inizio e alla fine del periodo.
+1 Lo specchietto degli investimenti contiene la somma dei valori contabili degli investimenti e gli ammortamenti cumulati all'inizio e alla fine del periodo.
 2
 I valori contabili lordi vanno coordinati in relazione ai seguenti movimenti:
 a) entrate;
@@ -1217,7 +1406,6 @@ incrementi di valore o perdite di valore;
 d) ammortamenti;
 e) differenze di cambio;
 f) altri movimenti.
-1
 
 9.
 
@@ -1226,17 +1414,17 @@ Articolazione per tipi del conto economico
 Il conto economico comprende:
 a) le spese per il personale;
 b) le spese per beni e servizi e altre spese d'esercizio;
-c) ammortamenti dei beni amministrativi;
+c) gli ammortamenti dei beni amministrativi;
 d) le spese finanziarie;
 e) i versamenti in fondi e finanziamenti speciali;
 f) le spese di riversamento;
 g) i contributi da riversare;
-h) le spese straordinarie;
-i) le spese dovute a compensazioni interne;
-j) il gettito fiscale;
 3
 
 710.110-A1
+h) le spese straordinarie;
+i) le spese dovute a compensazioni interne;
+j) il gettito fiscale;
 k) i ricavi da regalie e concessioni;
 l) i ricavi e le tasse;
 m) i ricavi diversi;
@@ -1268,7 +1456,7 @@ m) restituzione di mutui;
 n) trasferimento di partecipazioni;
 o) restituzione di contributi propri per investimenti;
 p) contributi per investimenti da riversare;
-r) entrate straordinarie per investimenti;
+q) entrate straordinarie per investimenti;
 
 11.
 
@@ -1279,21 +1467,40 @@ funzioni:
 0 Amministrazione generale
 1 Ordine pubblico e sicurezza, difesa
 2 Formazione
-3 Cultura, sport e tempo libero, chiesa
-4 Sanità
-5 Sicurezza sociale
-
 4
 
 710.110-A1
+3
+4
+5
 6
 7
 8
 9
 
+12.
+
+Cultura, sport e tempo libero, chiesa
+Sanità
+Sicurezza sociale
 Trasporti e comunicazioni
 Protezione dell'ambiente e pianificazione territoriale
 Economia pubblica
 Finanze e imposte
+
+Indicazioni supplementari
+
+In via supplementare, l'allegato contiene in particolare:
+a) l'articolazione funzionale del conto economico e del conto degli investimenti;
+b) un elenco degli investimenti finanziari;
+c) un elenco degli immobili;
+d) un elenco degli impegni nei confronti di finanziamenti speciali e di fondi nel
+capitale di terzi;
+e) la presentazione del capitale proprio allargato;
+f) la presentazione degli strumenti finanziari derivati in sospeso;
+g) indicazioni relative a eventi dopo la data di chiusura del bilancio;
+h) lo stato dell'utilizzo dei crediti d'impegno;
+i) un elenco dei beneficiari di sussidi cantonali superiori a 3 milioni di franchi;
+j) gli indicatori finanziari.
 
 5
