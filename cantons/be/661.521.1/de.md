@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "661.521.1"
 title: "Verordnung über das Veranlagungsverfahren"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/109478/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/109484/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20552"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über das Veranlagungsverfahren * (VVV)
-vom 30.01.2002 (Stand 01.01.2008)
+vom 30.01.2002 (Stand 01.01.2016)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 215 Buchstabe d des Steuergesetzes vom 21. Mai 2000
@@ -55,9 +55,9 @@ Aufgehoben durch V vom 28. 10 .2009 über die Vergütung von Dienstleistungen im
 02-13
 2)
 
-2
-
 661.521.1
+
+2
 
 3…*
 Art. 3
@@ -87,8 +87,8 @@ Art. 5
 Erfassungszentrum Steuern
 1
 Als Erfassungszentren Steuern gelten jene Gemeinden, die im gegenseitigen
-Einvernehmen mit der kantonalen Steuerverwaltung für diese Aufgabe vorgesehen werden. Die kantonale Steuerverwaltung kann auch Dritte mit Aufgaben der
-Erfassungszentren betreuen.
+Einvernehmen mit der kantonalen Steuerverwaltung für diese Aufgabe vorgesehen werden. Die kantonale Steuerverwaltung kann auch Dritte mit Aufgaben
+der Erfassungszentren betreuen.
 2
 
 Das Erfassungszentrum Steuern sorgt für die Erfassung der Steuererklärungen im kantonalen Informatiksystem.
@@ -114,15 +114,15 @@ BSG 661.11
 2
 
 Die Bedingungen und die konkrete Abwicklung werden auf der Homepage der
-kantonalen Steuerverwaltung bekannt gegeben. Die Steuererklärung bedarf der
-handschriftlichen Unterzeichnung auf Papier.
+kantonalen Steuerverwaltung bekannt gegeben. Die Steuererklärung bedarf
+der handschriftlichen Unterzeichnung auf Papier.
 3
 
 Die kantonale Steuerverwaltung sorgt für die Datensicherheit.
 
 5…*
 Art. 7
-Veranlagung *
+Veranlagung und Eröffnung von Verfügungen *
 1
 Die kantonale Steuerverwaltung ist zuständig für die Veranlagung.
 2
@@ -130,6 +130,25 @@ Die kantonale Steuerverwaltung ist zuständig für die Veranlagung.
 Verfügungen und Entscheide werden der steuerpflichtigen Person schriftlich
 eröffnet. Die Eröffnung an die Gemeinden kann auch in anderer Form (z.B. auf
 Datenträger oder mittels EDV-Auskunftssystem) erfolgen.
+3
+
+Die Zustellung an die Steuerpflichtigen erfolgt in der Regel mit gewöhnlicher
+Post. Die Steuerverwaltung kann als Option eine Zustellung auf dem Weg der
+E-Rechnung anbieten. Die Bedingungen und die konkrete Abwicklung werden
+auf der Internetseite der kantonalen Steuerverwaltung bekannt gegeben. *
+4
+
+Eine Zustellung auf dem Weg der E-Rechnung erfolgt nur auf Wunsch der
+Steuerpflichtigen. An- und Abmeldung sind jederzeit möglich. *
+5
+
+Bei der Zustellung auf dem Weg der E-Rechnung werden Verfügungen ins EBanking/Postfinance-Portal der steuerpflichtigen Person zugestellt. Gleichzeitig
+erfolgt eine Information über die Zustellung per E-Mail an die bei der Registrierung angegebene E-Mail-Adresse. *
+6
+
+Die Nutzungsbedingungen halten fest, dass der Fristenlauf zur Erhebung eines Rechtsmittels mit der Zustellung ins E-Banking/Postfinance-Portal beginnt
+und dass die regelmässige Prüfung des E-Banking/Postfinance-Portals in der
+Verantwortung der steuerpflichtigen Person liegt. *
 
 5a Veranlagungsverfahren für die Grundstückgewinnsteuer *
 Art. 7a *
@@ -141,6 +160,11 @@ bekannt gewordenen Tatbestand, der zu einer Besteuerung eines Grundstückgewinns
 
 Bei Vorliegen einer wirtschaftlichen Handänderung nach Artikel 130 Absatz 2
 Buchstabe a StG hat die steuerpflichtige Person den Tatbestand innert Monatsfrist seit Abschluss des Vertrags der kantonalen Steuerverwaltung zu melden.
+
+661.521.1
+
+4
+
 3
 
 Aufgrund der Meldung stellt die kantonale Steuerverwaltung bei Vorliegen eines Grundstückgewinnsteuerfalls der steuerpflichtigen Person eine Steuererklärung zu.
@@ -151,20 +175,15 @@ Mit der Anmeldung einer Grundstückveräusserung kann eine Kurzdeklaration
 des mutmasslichen Grundstückgewinns beim Grundbuchamt eingereicht werden.
 2
 
-a
-b
-
 In den folgenden Fällen ist die Einreichung einer Kurzdeklaration zwingend:
+
+a
+
 bei Handänderungen, welche der Einkommenssteuer (Art. 21 Abs. 4 StG)
 oder der Gewinnsteuer (Art. 85 Abs. 4 StG) unterliegen;
+b
 bei unentgeltlichen Handänderungen nach Artikel 131 StG, wobei gleichzeitig der der Handänderung zugrunde liegende Vertrag einzureichen ist.
-
-4
-
-661.521.1
-
 3
-
 Das Einreichen der Kurzdeklaration entbindet nicht von der Pflicht zur Einreichung der Steuererklärung und allfälliger Belege gemäss Artikel 177 Absatz 2
 StG.
 
@@ -198,6 +217,11 @@ Beschluss
 17.10.2007
 17.10.2007
 17.10.2007
+16.09.2015
+16.09.2015
+16.09.2015
+16.09.2015
+16.09.2015
 
 Inkrafttreten
 01.01.2002
@@ -213,6 +237,11 @@ Inkrafttreten
 01.01.2008
 01.01.2008
 01.01.2008
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 
 Element
 Erlass
@@ -228,6 +257,11 @@ Art. 7
 Titel 5a
 Art. 7a
 Art. 7b
+Art. 7
+Art. 7 Abs. 3
+Art. 7 Abs. 4
+Art. 7 Abs. 5
+Art. 7 Abs. 6
 
 Änderung
 Erstfassung
@@ -240,6 +274,11 @@ aufgehoben
 geändert
 eingefügt
 Titel geändert
+eingefügt
+eingefügt
+eingefügt
+Titel geändert
+eingefügt
 eingefügt
 eingefügt
 eingefügt
@@ -258,10 +297,15 @@ BAG-Fundstelle
 07-112
 07-112
 07-112
-
-6
+15-68
+15-68
+15-68
+15-68
+15-68
 
 661.521.1
+
+6
 
 Änderungstabelle - nach Artikel
 Element
@@ -275,6 +319,11 @@ Titel 4
 Art. 6
 Titel 5
 Art. 7
+Art. 7
+Art. 7 Abs. 3
+Art. 7 Abs. 4
+Art. 7 Abs. 5
+Art. 7 Abs. 6
 Titel 5a
 Art. 7a
 Art. 7b
@@ -290,6 +339,11 @@ Beschluss
 17.10.2007
 17.10.2007
 17.10.2007
+16.09.2015
+16.09.2015
+16.09.2015
+16.09.2015
+16.09.2015
 17.10.2007
 17.10.2007
 17.10.2007
@@ -305,6 +359,11 @@ Inkrafttreten
 01.01.2008
 01.01.2008
 01.01.2008
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 01.01.2008
 01.01.2008
 01.01.2008
@@ -320,6 +379,11 @@ aufgehoben
 geändert
 eingefügt
 Titel geändert
+Titel geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 eingefügt
 eingefügt
 eingefügt
@@ -335,6 +399,11 @@ BAG-Fundstelle
 07-112
 07-112
 07-112
+15-68
+15-68
+15-68
+15-68
+15-68
 07-112
 07-112
 07-112
