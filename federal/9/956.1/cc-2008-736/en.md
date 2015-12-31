@@ -4,8 +4,8 @@ sr: "956.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/736"
 title: "Bundesgesetz vom 22. Juni 2007 über die Eidgenössische Finanzmarktaufsicht (Finanzmarktaufsichtsgesetz, FINMAG)"
 lang: "en"
-version: "2015-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/736/20150101/en/pdf-a/fedlex-data-admin-ch-eli-cc-2008-736-20150101-en-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/736/20160101/en/pdf-a/fedlex-data-admin-ch-eli-cc-2008-736-20160101-en-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,16 +16,17 @@ provided for information purposes only and has no legal force.
 Federal Act
 on the Swiss Financial Market Supervisory Authority
 (Financial Market Supervision Act, FINMASA)
-of 22 June 2007 (Status as of 1 January 2015)
-
-Please note: this translation does not yet include the amendments of 01.01.2016
+of 22 June 2007 (Status as of 1 January 2016)
 
 The Federal Assembly of the Swiss Confederation,
 based on Articles 95 and 98 of the Federal Constitution1,
 and having considered the Federal Council Dispatch dated 1 February 20062,
 decrees:
 
-Chapter 1: General Provisions
+Chapter 1
+
+General Provisions
+
 Art. 1
 
 Subject matter
@@ -61,36 +62,41 @@ g.
 
 Insurance Supervision Act of 17 December 20049.
 
-2 This Act establishes the organisation and the supervisory instruments of this au-
-
-thority.
-
+h.10 Financial Market Infrastructure Act of 19 June 201511.
 AS 2008 5207
 1
 SR 101
 2
 BBl 2006 2829
 3
-SR 211.423.4; BBl 2007 4646
+SR 211.423.4
 4
-SR 221.229.1; BBl 2007 4648
+SR 221.229.1
 5
-SR 951.31; BBl 2007 4650
+SR 951.31
 6
-SR 952.0; BBl 2007 4654
+SR 952.0
 7
-SR 954.1; BBl 2007 4658
+SR 954.1
 8
-SR 955.0; BBl 2007 4663
+SR 955.0
 9
-SR 961.0; BBl 2007 4668
+SR 961.01
+10
+Inserted by Annex No 13 of the Financial Market Infrastructure Act of 19 June 2015, in
+force since 1 Jan. 2016 (AS 2015 5339; BBl 2014 7483).
+11
+SR 958.1
 
 1
 
 956.1
 
-Finanzmarktaufsicht
+Financial Market Supervision
 
+2 This Act establishes the organisation and the supervisory instruments of this au-
+
+thority.
 Art. 2
 
 Relationship with the financial market acts
@@ -100,7 +106,7 @@ Relationship with the financial market acts
 2 International treaties concluded within the context of international withholding tax
 
 and their associated international agreements, specifically in relation to transnational
-audits and market access, take precedence over this Act and financial market legislation.10
+audits and market access, take precedence over this Act and financial market legislation.12
 Art. 3
 
 Supervised persons and entities
@@ -114,7 +120,10 @@ b.
 
 collective capital investments; and
 
-c.11 …
+c.13
+
+…
+
 Art. 4
 
 Legal form, seat and name
@@ -122,7 +131,7 @@ Legal form, seat and name
 1 The authority that supervises the financial market is a public law institution with its
 
 own legal personality and official seat in Bern.
-2 Its name is the “Swiss Financial Market Supervisory Authority (FINMA)”.
+2 Its name is the «Swiss Financial Market Supervisory Authority (FINMA)».
 3 It organises itself according to the principles of good corporate governance and
 
 economic management. It keeps its own accounts.
@@ -143,23 +152,25 @@ Tasks
 Act.
 2 It fulfils the international tasks that are related to its supervisory activity.
 
-Art. 7
-
-Principles of regulation
-
-1 FINMA exercises its regulatory powers by issuing:
-10
-11
+12
+13
 
 2
 
 Inserted by Art. 46 of the Federal Act of 15 June 2012 on International Withholding Tax,
 in force since 20 Dec. 2012 (AS 2013 27; BBl 2012 4943).
 Repealed by Annex No 8 of the Federal Act of 20 June 2014 (Consolidation of Oversight
-through Audit Companies)), with effect from 1 Jan. 2015
-(AS 2014 4073; BBl 2013 6857).
+through Audit Companies), with effect from 1 Jan. 2015 (AS 2014 4073; BBl 2013 6857).
 
-Finanzmarktaufsichtsgesetz
+Financial Market Supervision Act
+
+Art. 7
+
+956.1
+
+Principles of regulation
+
+1 FINMA exercises its regulatory powers by issuing:
 
 a.
 
@@ -168,8 +179,6 @@ ordinances, where so provided in the financial market legislation; and
 b.
 
 circulars on the application of the financial market legislation.
-
-956.1
 
 2 It exercises its regulatory powers only to the extent required by its supervisory
 
@@ -201,8 +210,12 @@ the parties concerned.
 
 agreement with the Federal Department of Finance.
 
-Chapter 2: Organisation
-Section 1: Management Bodies and Staff
+Chapter 2
+Section 1
+
+Organisation
+Management Bodies and Staff
+
 Art. 8
 
 Management bodies
@@ -229,50 +242,50 @@ Board of Directors
 following tasks:
 a.
 
-it determines the strategic objectives of FINMA and submits them to the
+It determines the strategic objectives of FINMA and submits them to the
 Federal Council for approval.
 
 b.
 
-it decides on matters of substantial importance.
+It decides on matters of substantial importance.
 
 c.
 
-it issues the ordinances delegated to FINMA and decides on the circulars.
+It issues the ordinances delegated to FINMA and decides on the circulars.
 
 d.
 
-it supervises the Management Board.
+It supervises the Management Board.
 
 e.
 
-it establishes an internal audit unit and provides for internal controls.
-
-f.
-
-it draws up the annual report and submits it to the Federal Council for approval prior to publication.
+It establishes an internal audit unit and provides for internal controls.
 3
 
 956.1
 
-Finanzmarktaufsicht
+Financial Market Supervision
+
+f.
+
+It draws up the annual report and submits it to the Federal Council for approval prior to publication.
 
 g.
 
-it appoints the Chief Executive Officer, subject to approval by the Federal
+It appoints the Chief Executive Officer, subject to approval by the Federal
 Council.
 
 h.
 
-it appoints the members of the Management Board.
+It appoints the members of the Management Board.
 
 i.
 
-it issues the organisational regulations and the guidelines on information activities.
+It issues the organisational regulations and the guidelines on information activities.
 
 j.
 
-it approves the budget.
+It approves the budget.
 
 2 It comprises seven to nine expert members, who are independent of the supervised
 
@@ -281,7 +294,7 @@ years; each member may be reappointed twice.
 3 The Federal Council appoints the Board of Directors. In doing so, it must ensure
 
 the appropriate representation of both genders. It appoints the Chair and the ViceChair. It determines the level of remuneration. Article 6a of the Federal Personnel
-Act of 24 March 200012 applies by analogy.
+Act of 24 March 200014 applies by analogy.
 4 The Chair may not carry out any other economic activity nor hold any federal or
 
 cantonal office unless this is in the interest of the fulfilment of the tasks of FINMA.
@@ -316,21 +329,20 @@ Art. 11
 
 Supervision areas
 
-1 1 FINMA is divided into supervision areas. The organisational regulations regulate
+1 FINMA is divided into supervision areas. The organisational regulations regulate
 
 the details.
 2 The Federal Council and the Board of Directors ensure the appropriate representa-
 
 tion of the various supervision areas on the Board of Directors and the Management
 Board.
-
-12
+14
 
 4
 
 SR 172.220.1
 
-Finanzmarktaufsichtsgesetz
+Financial Market Supervision Act
 
 Art. 12
 
@@ -340,16 +352,16 @@ Auditor
 
 The Federal Audit Office is the external auditor and provides the Board of Directors
 and the Federal Council with a report on the result of its audit.
-Art. 1313
+Art. 1315
 
 Staff
 
 1 The employment of FINMA staff is governed by public law.
-2 Article 6a of the Federal Personnel Act of 24 March 200014 applies by analogy.
+2 Article 6a of the Federal Personnel Act of 24 March 200016 applies by analogy.
 3 The occupational pension scheme for the staff is governed by the legislation on the
 
 Federal Pension Fund.
-2 The Board of Directors regulates in an ordinance:
+4 The Board of Directors regulates in an ordinance:
 
 a.
 
@@ -361,7 +373,7 @@ b.
 the composition, election and organisation of the Joint Committee for the
 FINMA Pension Fund.
 
-3 The Board of Directors shall submit the ordinance to the Federal Council for
+5 The Board of Directors shall submit the ordinance to the Federal Council for
 
 approval.
 Art. 14
@@ -379,9 +391,12 @@ proceedings as parties, witnesses or expert witnesses matters that have come to 
 knowledge in the course of their duties and that relate to their official tasks.
 4 Official secrecy applies to all FINMA agents (audit agents, investigating agents,
 
-restructuring agents, liquidators, administrators in bankruptcy).15
+restructuring agents, liquidators, administrators in bankruptcy).17
 
-Section 2: Funding and Financial Budget
+Section 2
+
+Funding and Financial Budget
+
 Art. 15
 
 Funding
@@ -389,57 +404,69 @@ Funding
 1 FINMA levies fees for supervisory proceedings in individual cases and for ser-
 
 vices. In addition, it levies an annual supervision charge on the supervised persons
-
-13
-14
+and entities for each supervision area to cover the costs incurred by FINMA that are
+not covered by the fees.
 15
+16
+17
 
 Amended by Annex No 4 of the Federal Act of 14 Dec. 2012, in force since 1 July 2013
 (AS 2013 1493; BBl 2011 6703).
 SR 172.220.1
 Amended by Annex No 8 of the Federal Act of 20 June 2014 (Consolidation of Oversight
-through Audit Companies)), in force since 1. Jan. 2015
-(AS 2014 4073; BBl 2013 6857).
+through Audit Companies), in force since 1. Jan. 2015 (AS 2014 4073; BBl 2013 6857).
 
 5
 
 956.1
 
-Finanzmarktaufsicht
+Financial Market Supervision
 
-and entities for each supervision area to cover the costs incurred by FINMA that are
-not covered by the fees.
 2 The supervision charge is assessed according to the following criteria:
 
 a.
 
-for supervised persons and entities under the Banking Act of 8 November
-193416, the Stock Exchange Act of 24 March 199517 and the Mortgage Bond
-Act of 25 June 193018, on the basis of the balance sheet total and securities
+For supervised persons and entities under the Banking Act of 8 November
+193418, the Stock Exchange Act of 24 March 199519 and the Mortgage Bond
+Act of 25 June 193020, on the basis of the balance sheet total and securities
 turnover.
 
+abis.21 For supervised persons and entities under the Financial Market Infrastructure Act of 19 June 201522, on the basis of the balance sheet total and securities turnover, or gross earnings if no securities are transacted.
 b.
 
-for supervised persons and entities under the Collective Investment Schemes
-Act of 23 June 200619, on the basis of the amount of assets managed, the
-gross earnings and the size of the undertaking.
+For supervised persons and entities under the Collective Investment
+Schemes Act of 23 June 200623, on the basis of the amount of assets managed, the gross earnings and the size of the undertaking.
 
 c.
 
-for insurance institutions under the Insurance Supervision Act of 17 December 200420, on the basis of their share of the total premium income for all insurance institutions; for insurance agents under Article 43 paragraph 1 of the
-Insurance Supervision Act of 17 December 2004, on the basis of their number and the size of the undertaking.
+For insurance institutions under the Insurance Supervision Act of 17 December 200424, on the basis of their share of the total premium income for
+all insurance institutions; for insurance agents under Article 43 paragraph 1
+of the Insurance Supervision Act of 17 December 2004, on the basis of their
+number and the size of the undertaking.
 
 d.
 
-for self-regulatory organisations under the Anti-Money Laundering Act of
-10 October 199721, on the basis of the gross earnings and number of members; for financial intermediaries directly subordinated to FINMA under Article 2 paragraph 3 of the Anti-Money Laundering Act of 10 October 1997,
+For self-regulatory organisations under the Anti-Money Laundering Act of
+10 October 199725, on the basis of the gross earnings and number of members; for financial intermediaries directly subordinated to FINMA under Article 2 paragraph 3 of the Anti-Money Laundering Act of 10 October 1997,
 on the basis of the gross earnings and size of the undertaking.
 
-e.22 …
+e.26 …
 3 The Federal Council may provide for the apportionment of the supervision fee into
 
 a fixed basic fee and a variable supplementary fee.
 4 It regulates the details, and in particular:
+
+18
+19
+20
+21
+22
+23
+24
+25
+26
+
+6
 
 a.
 
@@ -454,37 +481,28 @@ c.
 the apportionment of the costs to be financed by the supervision charge
 among the supervision areas.
 
+SR 952.0
+SR 954.1
+SR 211.423.4
+Inserted by Annex No 13 of the Financial Market Infrastructure Act of 19 June 2015, in
+force since 1 Jan. 2016 (AS 2015 5339; BBl 2014 7483).
+SR 958.1
+SR 951.31
+SR 961.01
+SR 955.0
+Repealed by Annex No 8 of the Federal Act of 20 June 2014 (Consolidation of Oversight
+through Audit Companies), with effect from 1 Jan. 2015 (AS 2014 4073; BBl 2013 6857).
+
+Financial Market Supervision Act
+
 Art. 16
+
+956.1
 
 Reserves
 
 FINMA shall within a reasonable time form reserves for the exercise of its supervisory activity in an amount equivalent to one annual budget.
-
-16
-17
-18
-19
-20
-21
-22
-
-6
-
-SR 952.0; BBl 2007 4654
-SR 954.1; BBl 2007 4658
-SR 211.423.4; BBl 2007 4646
-SR 951.31; BBl 2007 4650
-SR 961.01; BBl 2007 4668
-SR 955.0; BBl 2007 4663
-Repealed by Annex No 8 of the Federal Act of 20 June 2014 (Consolidation of Oversight
-through Audit Companies)), with effect from 1 Jan. 2015
-(AS 2014 4073; BBl 2013 6857).
-
-Finanzmarktaufsichtsgesetz
-
 Art. 17
-
-956.1
 
 Treasury
 
@@ -514,8 +532,8 @@ Liability
 
 1 The liability of FINMA, its management bodies, its staff and FINMA agents is
 
-governed by the Government Liability Act of 14 March 195823, subject to paragraph
-2 below.24
+governed by the Government Liability Act of 14 March 195827, subject to paragraph
+2 below.28
 2 FINMA and its agents are liable only if:
 
 a.
@@ -537,7 +555,20 @@ communes.
 
 a.
 
+27
+28
+
 value added tax;
+
+SR 170.32
+Amended by Annex No 8 of the Federal Act of 20 June 2014 (Consolidation of Oversight
+through Audit Companies), in force since 1. Jan. 2015 (AS 2014 4073; BBl 2013 6857).
+
+7
+
+956.1
+
+Financial Market Supervision
 
 b.
 
@@ -549,21 +580,10 @@ stamp duties.
 
 is reserved.
 
-23
-24
+Section 3
 
-SR 170.32
-Amended by Annex No 8 of the Federal Act of 20 June 2014 (Consolidation of Oversight
-through Audit Companies)), in force since 1. Jan. 2015
-(AS 2014 4073; BBl 2013 6857).
+Independence and Supervision
 
-7
-
-956.1
-
-Finanzmarktaufsicht
-
-Section 3: Independence and Supervision
 Art. 21
 1 FINMA carries out its supervisory activity autonomously and independently.
 2 At least once each year, it reviews the strategy for its supervisory activity and
@@ -574,7 +594,10 @@ current issues of financial centre policy with the Federal Council.
 
 ence.
 
-Section 4: Information for the General Public and Data Processing
+Section 4
+
+Information for the General Public and Data Processing
+
 Art. 22
 
 Information for the general public
@@ -615,18 +638,21 @@ personality profiles. It regulates the details.
 2 It maintains a directory of the supervised persons and entities. This directory is
 
 accessible to the public in electronic form.
-
 8
 
-Finanzmarktaufsichtsgesetz
+Financial Market Supervision Act
 
-956.1
+Chapter 3
+Section 1
 
-Chapter 3: Supervisory Instruments
-Section 1: Audit
-Art. 2425
+Supervisory Instruments
+Audit
+
+Art. 2429
 
 Principle
+
+956.1
 
 1 In accordance with the financial market acts (Art. 1 para. 1), FINMA carries out
 
@@ -634,7 +660,7 @@ the audit either itself or arranges for it to be carried out:
 a.
 
 by licensed audit companies appointed by the supervised persons and entities and der Federal Audit Oversight Authority under Article 9a des Auditor
-Oversight Act of 16 December 200526; or
+Oversight Act of 16 December 200530; or
 
 b.
 
@@ -643,14 +669,14 @@ audit agents in accordance with Article 24a.
 2 The audit relates in particular to the risks that supervised persons and entities may
 
 pass on to creditors, investors, insured persons or to the proper function of the financial markets. Duplication of auditing work must be avoided as far as possible.
-3 Article 730b paragraph 2 of the Code of Obligations27 applies by analogy to the
+3 Article 730b paragraph 2 of the Code of Obligations31 applies by analogy to the
 preservation of confidentiality by audit companies.
 4 In relation to audits under paragraph 1 letter a, the Federal Council regulates the
 main aspects of the content and conduct of the audit and the form of the report. It
 may authorise FINMA to issue implementing provisions on technical matters.
 5 The supervised persons and entities bear the costs of the audit.
 
-Art. 24a28
+Art. 24a32
 
 Audit agents
 
@@ -660,44 +686,39 @@ audits of supervised persons and entities.
 2 It specifies the duties of the audit agent in the appointment order.
 3 The supervised persons and entities bear the agent’s costs.
 
-Art. 2529
+Art. 2533
 
 Duties of the audited supervised persons and entities
 
 1 Where an audit company is appointed or if FINMA appoints an audit agent, the
 
 supervised persons and entities must provide them with all information and documents that are required to carry out their tasks.
+2 The supervised person or entity must notify FINMA of its choice of audit compa-
 
-25
-
-26
-27
-28
+ny.
 
 29
+30
+31
+32
+33
 
 Amended by Annex No 8 of the Federal Act of 20 June 2014 (Consolidation of Oversight
-through Audit Companies)), in force since 1. Jan. 2015
-(AS 2014 4073; BBl 2013 6857).
+through Audit Companies), in force since 1. Jan. 2015 (AS 2014 4073; BBl 2013 6857).
 SR 221.302
 SR 220
 Inserted by Annex No 8 of the Federal Act of 20 June 2014 (Consolidation of Oversight
-through Audit Companies)), in force since 1. Jan. 2015
-(AS 2014 4073; BBl 2013 6857).
+through Audit Companies), in force since 1. Jan. 2015 (AS 2014 4073; BBl 2013 6857).
 Amended by Annex No 8 of the Federal Act of 20 June 2014 (Consolidation of Oversight
-through Audit Companies)), in force since 1. Jan. 2015
-(AS 2014 4073; BBl 2013 6857).
+through Audit Companies), in force since 1. Jan. 2015 (AS 2014 4073; BBl 2013 6857).
 
 9
 
 956.1
 
-Finanzmarktaufsicht
+Financial Market Supervision
 
-2 The supervised person or entity must notify FINMA of its choice of audit compa-
-
-ny.
-Art. 2630
+Art. 2634
 Art. 27
 
 Reporting and measures
@@ -705,7 +726,7 @@ Reporting and measures
 1 The audit company provides FINMA with a report on its audits. The audit compa-
 
 ny provides the supreme management body of the audited supervised person or
-entity with a copy of the report.31
+entity with a copy of the report.35
 2 If it detects violations of supervisory provisions or other irregularities, it gives the
 
 audited supervised person or entity an appropriate period to restore compliance with
@@ -717,11 +738,11 @@ Art. 28
 
 Supervision of the audit companies
 
-1 …32
+1 …36
 2 FINMA and the Federal Audit Oversight Authority provide each other with all the
 
-information and documents that each need to enforce the relevant legislation.33
-Art. 28a34
+information and documents that each need to enforce the relevant legislation.37
+Art. 28a38
 
 Appointment and change of the audit company
 
@@ -736,39 +757,10 @@ audit company.
 shall notify the Federal Audit Oversight Authority before ordering a
 change under paragraph 2.
 
-30
+Section 2
 
-31
+Further Supervisory Instruments
 
-32
-
-33
-
-34
-
-10
-
-Repealed by Annex No 8 of the Federal Act of 20 June 2014 (Consolidation of Oversight
-through Audit Companies)), with effect from 1 Jan. 2015
-(AS 2014 4073; BBl 2013 6857).
-Amended by Annex No 8 of the Federal Act of 20 June 2014 (Consolidation of Oversight
-through Audit Companies)), in force since 1. Jan. 2015
-(AS 2014 4073; BBl 2013 6857).
-Repealed by Annex No 8 of the Federal Act of 20 June 2014 (Consolidation of Oversight
-through Audit Companies)), with effect from 1 Jan. 2015
-(AS 2014 4073; BBl 2013 6857).
-Amended by Annex No 8 of the Federal Act of 20 June 2014 (Consolidation of Oversight
-through Audit Companies)), in force since 1. Jan. 2015
-(AS 2014 4073; BBl 2013 6857).
-Inserted by Annex No 8 of the Federal Act of 20 June 2014 (Consolidation of Oversight
-through Audit Companies)), in force since 1. Jan. 2015
-(AS 2014 4073; BBl 2013 6857).
-
-Finanzmarktaufsichtsgesetz
-
-956.1
-
-Section 2: Further Supervisory Instruments
 Art. 29
 
 Duty to provide information and to report
@@ -777,10 +769,33 @@ Duty to provide information and to report
 
 persons or companies that are qualified investors or that have a substantial participation in the supervised persons and entities must provide FINMA with all information
 and documents that it requires to carry out its tasks.
+34
+35
+36
+37
+38
+
+10
+
+Repealed by Annex No 8 of the Federal Act of 20 June 2014 (Consolidation of Oversight
+through Audit Companies), with effect from 1 Jan. 2015 (AS 2014 4073; BBl 2013 6857).
+Amended by Annex No 8 of the Federal Act of 20 June 2014 (Consolidation of Oversight
+through Audit Companies), in force since 1. Jan. 2015 (AS 2014 4073; BBl 2013 6857).
+Repealed by Annex No 8 of the Federal Act of 20 June 2014 (Consolidation of Oversight
+through Audit Companies), with effect from 1 Jan. 2015 (AS 2014 4073; BBl 2013 6857).
+Amended by Annex No 8 of the Federal Act of 20 June 2014 (Consolidation of Oversight
+through Audit Companies), in force since 1. Jan. 2015 (AS 2014 4073; BBl 2013 6857).
+Inserted by Annex No 8 of the Federal Act of 20 June 2014 (Consolidation of Oversight
+through Audit Companies), in force since 1. Jan. 2015 (AS 2014 4073; BBl 2013 6857).
+
+Financial Market Supervision Act
+
+956.1
+
 2 The supervised persons and entities and the audit companies that conduct audits of
 
 them must also immediately report to FINMA any incident that is of substantial
-importance to the supervision.35
+importance to the supervision.39
 Art. 30
 
 Notice of the opening of proceedings
@@ -819,18 +834,7 @@ Publication of the supervisory ruling
 in electronic or printed form its final ruling once it takes full legal effect, and disclose the relevant personal data.
 2 Notice of publication must be contained in the ruling itself.
 
-35
-
-Amended by Annex No 8 of the Federal Act of 20 June 2014 (Consolidation of Oversight
-through Audit Companies)), in force since 1. Jan. 2015
-(AS 2014 4073; BBl 2013 6857).
-
-11
-
-956.1
 Art. 35
-
-Finanzmarktaufsicht
 
 Confiscation
 
@@ -842,13 +846,24 @@ supervisory provisions.
 
 responsible person in a management position has prevented a loss through a serious
 violation of supervisory provisions.
+39
+
+Amended by Annex No 8 of the Federal Act of 20 June 2014 (Consolidation of Oversight
+through Audit Companies), in force since 1. Jan. 2015 (AS 2014 4073; BBl 2013 6857).
+
+11
+
+956.1
+
+Financial Market Supervision
+
 3 Where the extent of the assets to be confiscated cannot be ascertained or requires a
 
 disproportionate effort to be ascertained, FINMA may make an estimate.
 4 The right to confiscate prescribes after seven years.
 5 Criminal
 
-law confiscation under Articles 70–72 of the Criminal Code36 takes
+law confiscation under Articles 70–72 of the Criminal Code40 takes
 precedence over confiscation under this provision.
 
 6 The confiscated assets go to the Confederation unless they are paid to the parties
@@ -887,37 +902,44 @@ cancellation are governed by the applicable financial market acts.
 
 its activity without a licence, recognition, or registration.
 
-36
+Section 3
+
+Cooperation with Domestic Authorities
+
+Art. 38
+
+Prosecution authorities
+
+1 FINMA and the competent prosecution authority shall exchange the information
+
+that they require in the context of their collaboration and in order to fulfil their tasks.
+They shall use the information received exclusively to fulfil their respective tasks.41
+40
 
 12
 
 SR 311.0
 
-Finanzmarktaufsichtsgesetz
+Financial Market Supervision Act
 
 956.1
 
-Section 3: Cooperation with Domestic Authorities
-Art. 38
-
-Prosecution authorities
-
-1 FINMA and the prosecution authorities of the Confederation and the cantons shall
-
-provide each other with mutual and administrative assistance in accordance with the
-relevant acts.
 2 They coordinate their investigations, as far as is practicable and required.
 3 Where FINMA obtains knowledge of common law felonies and misdemeanours or
 
 of offences against this Act or the financial market acts, it shall notify the competent
 prosecution authorities.
-Art. 39
+Art. 3942
 
 Other domestic authorities
 
-The cooperation of FINMA with other domestic authorities is governed in the case
-of FINMA, subject to Articles 40 and 41, by the financial market acts and in the case
-of other domestic authorities by the legislation applicable to them.
+1 FINMA is authorised to provide other domestic supervisory authorities and the
+
+Swiss National Bank with non-public information that they need to fulfil their tasks.
+2 It may also exchange non-public information on certain financial market partici-
+
+pants with the Federal Department of Finance if this helps maintain the stability of
+the financial system.
 Art. 40
 
 Grounds for refusal
@@ -931,7 +953,7 @@ opinions;
 
 b.
 
-their disclosure or handover would prejudice ongoing proceedings or the fulfilment of its supervisory activity; or;
+their disclosure or handover would prejudice ongoing proceedings or the fulfilment of its supervisory activity; or
 
 c.
 
@@ -946,75 +968,207 @@ At the request of any of the authorities concerned, the Federal Administrative C
 rules on disputes relating to the cooperation between FINMA on the one hand and
 prosecution authorities or other domestic authorities on the other.
 
-Section 4:
-Cooperation with Foreign Authorities responsible for Financial Market
-Supervision
-Art. 42
+Section 4
+
+Cooperation with Foreign Bodies43
+
+Art. 4244
 
 Administrative assistance
 
-1 In order to enforce the financial market acts, FINMA may request foreign authori-
+1 In order to implement the financial market acts, FINMA may ask foreign financial
 
-ties responsible for financial market supervision to provide information and documents.
+market supervisory authorities to provide information.
+
+41
+42
+43
+44
+
+Amended by Annex No 13 of the Financial Market Infrastructure Act of 19 June 2015, in
+force since 1 Jan. 2016 (AS 2015 5339; BBl 2014 7483).
+Amended by Annex No 13 of the Financial Market Infrastructure Act of 19 June 2015, in
+force since 1 Jan. 2016 (AS 2015 5339; BBl 2014 7483).
+Amended by Annex No 13 of the Financial Market Infrastructure Act of 19 June 2015, in
+force since 1 Jan. 2016 (AS 2015 5339; BBl 2014 7483).
+Amended by Annex No 13 of the Financial Market Infrastructure Act of 19 June 2015, in
+force since 1 Jan. 2016 (AS 2015 5339; BBl 2014 7483).
 
 13
 
 956.1
 
-Finanzmarktaufsicht
+Financial Market Supervision
 
-2 FINMA may hand over information and documents that are not publicly accessible
+2 It may transmit non-public information to foreign financial market supervisory
 
-to foreign authorities responsible for financial market supervision only if the foreign
-authorities are bound by official or professional secrecy and the information:
+authorities only if:
 a.
 
-is used exclusively for the direct supervision of foreign institutions; and
+this information is used exclusively to implement financial market law, or is
+forwarded to other authorities, courts or bodies for this purpose;
 
 b.
 
-is passed on to competent authorities or to bodies that are entrusted with supervisory duties that lie in the public interest only on the basis of a general
-authorisation in a international treaty or with the consent of FINMA.
+the requesting authorities are bound by official or professional secrecy,
+notwithstanding provisions on the public nature of proceedings and the
+notification of the general public about such proceedings.
 
-3 FINMA shall refuse consent if it is intended that the information be passed on to
+3 Paragraphs 1 and 2 apply by analogy to the exchange of information between
 
-prosecution authorities and mutual assistance in criminal matters would be excluded.
-It decides in agreement with the Federal Office of Justice.
-4 Where the information to be passed on by FINMA relates to individual clients, the
+FINMA and foreign authorities, courts and bodies involved in the restructuring and
+resolution of authorised parties.
+4 The administrative assistance shall be carried out swiftly. FINMA shall observe the
 
-Federal Act of 20 December 196837 on Administrative Procedure applies.
-Art. 43
+principle of proportionality. The transmission of information concerning persons
+who are manifestly uninvolved in the matter being investigated is not permitted.
+5 FINMA may, in agreement with the Federal Office of Justice, authorise the for-
 
-Cross-border audits
+warding of information to prosecution authorities for purposes other than those
+mentioned in paragraph 2 letter a, provided that mutual legal assistance in criminal
+matters is not excluded.
+Art. 42a45
 
-1 In order to enforce the financial market acts (Art. 1 para. 1), FINMA may itself
+Administrative assistance proceedings
 
-carry out direct audits at the foreign establishments of supervised persons and entities where it is responsible for their consolidated supervision as part of home country
-supervision, or have such audits carried out by audit companies or audit agents.38
-2 It may permit foreign authorities responsible for financial market supervision to
-carry out direct audits at Swiss establishments of foreign institutions, provided these
-authorities:
+1 If FINMA does not yet have the information to be transmitted, it may request it
 
-a.
+from the information holders. The persons called on to provide information may
+refuse to answer questions by virtue of Article 16 of the Administrative Procedure
+Act of 20 December 196846.
+2 Subject to paragraphs 3 to 6, the Administrative Procedure Act applies to infor-
 
-are responsible for the consolidated supervision of the audited institutions as
-part of home country supervision; and
+mation regarding individual clients which is to be transmitted by FINMA.
+3 FINMA may refuse the right of access to the correspondence with foreign authori-
 
-b.
+ties. Article 28 of the Administrative Procedure Act remains reserved.
+4 FINMA may exceptionally refrain from informing the clients concerned before
 
-the requirements for administrative assistance under Article 42 paragraphs 2
-and 3 are fulfilled.
+transmitting the information if the purpose of the administrative assistance and the
+effective fulfilment of the requesting authority's tasks would be compromised by
+prior notification. In such cases, the clients concerned shall be informed afterwards.
+5 In the cases detailed in paragraph 4, FINMA shall inform the information holders
 
-3 Information may only be collected through cross-border direct audits if it is re-
+and the authorities notified of the request about the postponement of notification.
+These may not provide information about the request until the clients in question
+have been informed.
+6 The decision of FINMA on the transmission of information to the foreign financial
 
-quired for the consolidated supervision of foreign institutions. This includes in
-particular information on whether an institution throughout its group structure:
+market supervisory authority may be challenged by the client before the Federal
+Administrative Court within ten days. Article 22a of the Administrative Procedure
 
-37
-38
+45
+46
 
 14
 
+Inserted by Annex No 13 of the Financial Market Infrastructure Act of 19 June 2015, in
+force since 1 Jan. 2016 (AS 2015 5339; BBl 2014 7483).
+SR 172.021
+
+Financial Market Supervision Act
+
+956.1
+
+Act does not apply. In the cases detailed in paragraph 4, the request may only cite a
+declaration of unlawfulness.
+Art. 42b47
+
+Cooperation with international organisations and bodies
+
+1 In order to fulfil its tasks in accordance with Article 6, FINMA may participate in
+
+multilateral initiatives of international organisations and bodies which give rise to
+the exchange of information.
+2 In the case of multilateral initiatives which have far-reaching implications for the
+
+Swiss financial centre, participation in the exchange of information shall take place
+in agreement with the Federal Department of Finance.
+3 When participating, FINMA may transmit non-public information to international
+
+organisations and bodies only if:
+a.
+
+this information is used exclusively to fulfil tasks associated with the
+development of and compliance with regulatory standards or to analyse
+systemic risks;
+
+b.
+
+confidentiality is ensured.
+
+4 FINMA shall agree the precise intended use and any forwarding of the information
+
+transmitted with the international organisations and bodies. Paragraph 3 remains
+reserved.
+Art. 42c48
+
+Transmission of information by supervised parties
+
+1 Supervised parties may transmit non-public information to the foreign financial
+
+market supervisory authorities responsible for them and to other foreign entities
+responsible for supervision provided:
+a.
+
+the conditions set out in Article 42 paragraph 2 are fulfilled;
+
+b.
+
+the rights of clients and third parties are preserved.
+
+2 Furthermore, they may transmit non-public information related to the transactions
+
+of clients and supervised parties to foreign authorities and to entities acting on the
+authorities' behalf if the rights of clients and third parties are preserved.
+3 The transmission of information that is of substantial importance in accordance
+
+with Article 29 paragraph 2 must be reported to FINMA beforehand.
+4 FINMA may reserve administrative assistance channels.
+5 It may make the transmission, publication or forwarding of files in the context of
+
+supervision subject to its approval if this is in the interest of its task fulfilment and is
+not in conflict with overriding private or public interests.
+
+47
+48
+
+Inserted by Annex No 13 of the Financial Market Infrastructure Act of 19 June 2015, in
+force since 1 Jan. 2016 (AS 2015 5339; BBl 2014 7483).
+Inserted by Annex No 13 of the Financial Market Infrastructure Act of 19 June 2015, in
+force since 1 Jan. 2016 (AS 2015 5339; BBl 2014 7483).
+
+15
+
+956.1
+Art. 43
+
+Financial Market Supervision
+
+Cross-border audits
+
+1 In order to implement the financial market acts, FINMA may itself carry out direct
+
+audits of supervised persons and entities abroad or have such audits carried out by
+audit agents.49
+2 It may permit foreign financial market supervisory authorities to carry out direct
+
+audits of supervised parties provided:
+a.
+
+these authorities are responsible for the supervision of the audited supervised
+party as part of home country supervision or are responsible for supervising
+the activity of the audited supervised party in their territory; and
+
+b.
+
+the conditions for administrative assistance set out in Article 42 paragraph 2
+are fulfilled.50
+
+3 Information may be collected through cross-border direct audits only if it is re-
+
+quired for the supervisory activity of the foreign financial market supervisory authority. This includes in particular information on whether an institution throughout
+its group structure:
 a.
 
 is appropriately organised;
@@ -1026,29 +1180,51 @@ business operations;
 
 c.
 
-is managed by persons who offer a guarantee of proper business conduct;
+is managed by persons who guarantee proper business conduct;
 
 d.
 
-fulfils the equity capital and risk diversification regulations on a consolidated basis; and
+fulfils the own funds and risk diversification regulations on a consolidated
+basis; and
 
 e.
 
-properly complies with its reporting obligations vis-à-vis the supervisory authorities.
+properly complies with its reporting duties vis-à-vis the supervisory
+authorities.51
 
-SR 172.021; BBl 2007 4644
-Amended by Annex No 8 of the Federal Act of 20 June 2014 (Consolidation of Oversight
-through Audit Companies)), in force since 1. Jan. 2015
-(AS 2014 4073; BBl 2013 6857).
+3bis If during direct audits in Switzerland foreign financial market supervisory authorities wish to consult information linked directly or indirectly to the asset management, securities trading or deposit business for individual clients, FINMA shall
+collect this information itself and transmit it to the requesting authorities. The same
+applies to information which directly or indirectly relates to individual investors in
+collective investment schemes. Article 42a applies.52
+3ter FINMA may, for the purposes detailed in paragraph 3, allow the foreign finan-
 
-Finanzmarktaufsichtsgesetz
+cial market supervisory authority which is responsible for the consolidated supervision of the audited supervised party to consult a limited number of individual client
+
+49
+50
+51
+52
+
+16
+
+Amended by Annex No 13 of the Financial Market Infrastructure Act of 19 June 2015, in
+force since 1 Jan. 2016 (AS 2015 5339; BBl 2014 7483).
+Amended by Annex No 13 of the Financial Market Infrastructure Act of 19 June 2015, in
+force since 1 Jan. 2016 (AS 2015 5339; BBl 2014 7483).
+Amended by Annex No 13 of the Financial Market Infrastructure Act of 19 June 2015, in
+force since 1 Jan. 2016 (AS 2015 5339; BBl 2014 7483).
+Inserted by Annex No 13 of the Financial Market Infrastructure Act of 19 June 2015, in
+force since 1 Jan. 2016 (AS 2015 5339; BBl 2014 7483).
+
+Financial Market Supervision Act
 
 956.1
 
+dossiers. The dossiers must be selected randomly on the basis of predefined criteria.53
 4 FINMA may accompany the foreign authorities responsible for financial market
 
 supervision on their direct audits in Switzerland or arrange for them to be accompanied by an audit company or an audit agent. The supervised persons and entities
-concerned may request such accompaniment.39
+concerned may request such accompaniment.54
 5 Establishments
 
 organised under Swiss law must provide the foreign financial
@@ -1067,11 +1243,13 @@ b.
 other companies, provided their activity is included by a financial market
 supervisory authority in the consolidated supervision.
 
-Chapter 4: Criminal Provisions
+Chapter 4
+
+Criminal Provisions
+
 Art. 44
 
-Activity without a licence, recognition, or registration
-or registration
+Activity without a licence, recognition, or registration or registration
 
 1 Any person who wilfully without a licence, recognition, or registration carries out
 
@@ -1081,10 +1259,8 @@ penalty.
 2 Where the offender acts through negligence, he or she is liable to a fine of up to
 
 250 000 francs.
-3 In the case of a repetition of the offence within five years of the conviction taking
+3 …55
 
-full legal effect, the monetary penalty amounts to a minimum of 45 daily penalty
-units.
 Art. 45
 
 Provision of false information
@@ -1096,31 +1272,33 @@ to three years or to a monetary penalty.
 2 Where the offender acts through negligence, he or she is liable to a fine of up to
 
 250 000 francs.
-3 In the case of a repetition of the offence within five years of the conviction taking
+3 …56
 
-full legal effect, the monetary penalty amounts to a minimum of 45 daily penalty
-units.
+53
+54
+55
 
-39
-
+Inserted by Annex No 13 of the Financial Market Infrastructure Act of 19 June 2015, in
+force since 1 Jan. 2016 (AS 2015 5339; BBl 2014 7483).
 Amended by Annex No 8 of the Federal Act of 20 June 2014 (Consolidation of Oversight
-through Audit Companies)), in force since 1. Jan. 2015
-(AS 2014 4073; BBl 2013 6857).
+through Audit Companies), in force since 1. Jan. 2015 (AS 2014 4073; BBl 2013 6857).
+Repealed by Annex No 13 of the Financial Market Infrastructure Act of 19 June 2015,
+with effect from 1 Jan. 2016 (AS 2015 5339; BBl 2014 7483).
 
-15
+17
 
 956.1
 
-Finanzmarktaufsicht
+Financial Market Supervision
 
 Art. 46
 
-Violations of obligations by agents40
+Violations of obligations by agents57
 
 1 Any person who as an agent wilfully and seriously violates the supervisory provi-
 
-sions by:41
-a.42 falsely stating essential information in the report or withholding essential
+sions by:58
+a.59 falsely stating essential information in the report or withholding essential
 information;
 b.
 
@@ -1135,10 +1313,8 @@ is liable to a custodial sentence of up to three years or to a monetary penalty.
 2 Where the offender acts through negligence, he or she is liable to a fine of up to
 
 250 000 francs.
-3 In the case of a repetition of the offence within five years of the conviction taking
+3 …60
 
-full legal effect, the monetary penalty amounts to a minimum of 45 daily penalty
-units.
 Art. 47
 
 Audit of annual financial statements
@@ -1159,10 +1335,8 @@ is liable to a custodial sentence of up to three years or to a monetary penalty.
 2 Where the offender acts through negligence, he or she is liable to a fine of up to
 
 250 000 francs.
-3 In the case of a repetition of the offence within five years of the conviction taking
+3 …61
 
-full legal effect, the monetary penalty amounts to a minimum of 45 daily penalty
-units.
 Art. 48
 
 Non-compliance with FINMA rulings
@@ -1170,25 +1344,30 @@ Non-compliance with FINMA rulings
 Anyone who wilfully fails to comply with a legally enforceable ruling issued by
 FINMA containing notice of the penalties under this Article or with a decision of the
 appeal courts is liable to a fine of up to 100 000 francs.
-40
 
-41
+56
+57
+58
+59
+60
+61
 
-42
+18
 
-16
-
+Repealed by Annex No 13 of the Financial Market Infrastructure Act of 19 June 2015,
+with effect from 1 Jan. 2016 (AS 2015 5339; BBl 2014 7483).
 Amended by Annex No 8 of the Federal Act of 20 June 2014 (Consolidation of Oversight
-through Audit Companies)), in force since 1. Jan. 2015
-(AS 2014 4073; BBl 2013 6857).
+through Audit Companies), in force since 1. Jan. 2015 (AS 2014 4073; BBl 2013 6857).
 Amended by Annex No 8 of the Federal Act of 20 June 2014 (Consolidation of Oversight
-through Audit Companies)), in force since 1. Jan. 2015
-(AS 2014 4073; BBl 2013 6857).
+through Audit Companies), in force since 1. Jan. 2015 (AS 2014 4073; BBl 2013 6857).
 Amended by Annex No 8 of the Federal Act of 20 June 2014 (Consolidation of Oversight
-through Audit Companies)), in force since 1. Jan. 2015
-(AS 2014 4073; BBl 2013 6857).
+through Audit Companies), in force since 1. Jan. 2015 (AS 2014 4073; BBl 2013 6857).
+Repealed by Annex No 13 of the Financial Market Infrastructure Act of 19 June 2015,
+with effect from 1 Jan. 2016 (AS 2015 5339; BBl 2014 7483).
+Repealed by Annex No 13 of the Financial Market Infrastructure Act of 19 June 2015,
+with effect from 1 Jan. 2016 (AS 2015 5339; BBl 2014 7483).
 
-Finanzmarktaufsichtsgesetz
+Financial Market Supervision Act
 
 Art. 49
 
@@ -1197,7 +1376,7 @@ Art. 49
 Offences in business operations
 
 The ascertainment of the criminally liable persons may be dispensed with and instead the business operation may be ordered to pay the fine (Art. 7 of the Federal
-Act of 22 March 197443 on Administrative Criminal Law) where:
+Act of 22 March 197462 on Administrative Criminal Law) where:
 a.
 
 the ascertainment of the persons who are criminally liable under Article 6 of
@@ -1214,7 +1393,7 @@ Jurisdiction
 
 1 For violations of the criminal provisions of this Act or the financial market acts,
 
-the Federal Act of 22 March 197444 on Administrative Criminal Law applies, unless
+the Federal Act of 22 March 197463 on Administrative Criminal Law applies, unless
 this Act or the financial market acts provides otherwise. The authority responsible
 for prosecution and judgement is the Federal Department of Finance.
 2 Where proceedings before the courts are requested or if the Federal Department of
@@ -1249,25 +1428,28 @@ Prescription
 
 The right to prosecute offences under this Act and under the financial market acts
 prescribes after seven years.
-43
-44
+62
+63
 
 SR 313.0
 SR 313.0
 
-17
+19
 
 956.1
 
-Finanzmarktaufsicht
+Financial Market Supervision
 
-Chapter 5: Procedure and Right of Appeal
+Chapter 5
+
+Procedure and Right of Appeal
+
 Art. 53
 
 Administrative procedure
 
 The procedure is governed by the provisions of the Federal Act of 20 December
-196845 on Administrative Procedure.
+196864 on Administrative Procedure.
 Art. 54
 
 Right of appeal
@@ -1277,8 +1459,12 @@ Right of appeal
 tion of federal justice.
 2 FINMA is entitled to appeal to the Federal Supreme Court.
 
-Chapter 6: Final Provisions
-Section 1: Implementation
+Chapter 6
+Section 1
+
+Final Provisions
+Implementation
+
 Art. 55
 
 Implementing provisions
@@ -1295,11 +1481,17 @@ Implementation
 FINMA is responsible for the implementation of this Act and of the financial market
 acts.
 
-Section 2: Amendment of Current Legislation
+Section 2
+
+Amendment of Current Legislation
+
 Art. 57
 The amendment of current legislation is regulated in the Annex.
 
-Section 3: Transitional Provisions
+Section 3
+
+Transitional Provisions
+
 Art. 58
 
 Transfer of rights and obligations
@@ -1308,13 +1500,13 @@ Transfer of rights and obligations
 
 personality. On this date, it succeeds the Federal Banking Commission, the Federal
 Office of Private Insurance and the Anti-Money Laundering Control Authority.
-45
+64
 
-18
+20
 
-SR 172.021; BBl 2007 4644
+SR 172.021
 
-Finanzmarktaufsichtsgesetz
+Financial Market Supervision Act
 
 956.1
 
@@ -1366,31 +1558,34 @@ commencement of this Act.
 begins before the commencement of this Act and the related pension begins to be
 drawn after its commencement, FINMA is also the responsible employer.
 
-Section 4: Referendum and Commencement
+Section 4
+
+Referendum and Commencement
+
 Art. 61
 1 This Act is subject to an optional referendum.
 2 The Federal Council determines the date on which this Act comes into force.
 
-19
+21
 
 956.1
 
-Finanzmarktaufsicht
+Financial Market Supervision
 
-Commencement Date:46
+Commencement Date:65
 Article 4, 7, 8, 9 paragraph 1 letters a–e and g–j as well as paragraphs 2–5, Art. 10–14, 17–20,
 21 paragraphs 3 and 4, 53–55, 58 paragraph 2 second sentence, 59 paragraphs 2–4; Annex:
 Number 4 (Federal Administrative Court Act): Heading before Article 31 and 33 letter b:
 1 February 2008
 Other provisions: 1 January 2009
 
-46
+65
 
-20
+22
 
 AS 2008 5205
 
-Finanzmarktaufsichtsgesetz
+Financial Market Supervision Act
 
 956.1
 Annex
@@ -1398,16 +1593,16 @@ Annex
 
 Amendment of Current Law
 The Federal Acts below are amended as follows:
-... 47
+…66
 
-47
+66
 
 The amendments may be consulted under AS 2008 5207.
 
-21
+23
 
 956.1
 
-22
+24
 
-Finanzmarktaufsicht
+Financial Market Supervision
