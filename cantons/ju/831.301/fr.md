@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "831.301"
 title: "Ordonnance sur les prestations complémentaires à l'assurance-vieillesse, survivants et invalidité"
 lang: "fr"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/49337/fr"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/49342/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9306"
 format: "pdf"
 ---
@@ -47,9 +47,8 @@ Art. 3 1 La taxe journalière des pensionnaires à prendre en considération en
 raison du séjour dans un home ou un établissement hospitalier est celle
 facturée au résidant et fixée pour chaque établissement sur la base des tarifs
 reconnus par l'Etat.
-2
+2 Les Services de l'action sociale et de la santé communiquent à la Caisse de
 
-Les Services de l'action sociale et de la santé communiquent à la Caisse de
 compensation la liste officielle de toutes les institutions et leurs taxes
 journalières à prendre en considération.
 
@@ -57,9 +56,8 @@ journalières à prendre en considération.
 
 831.301
 
-3
+3 Pour les établissements domiciliés hors Canton, la Caisse de compensation
 
-Pour les établissements domiciliés hors Canton, la Caisse de compensation
 s'enquiert des tarifs reconnus par le canton concerné et prend au maximum
 ce tarif-là en compte pour les bénéficiaires de prestations complémentaires y
 séjournant avant le 1er janvier 1993; dès cette date, le prix de pension pris en
@@ -67,7 +65,6 @@ considération sera au maximum celui des établissements jurassiens. Font
 exception les séjours qui ont été dictés par une urgence dans un
 établissement public ou privé reconnu par le canton concerné et les séjours
 dans un établissement avec lequel le canton du Jura a conclu une convention.
-
 b) Dépenses
 personnelles
 
@@ -96,15 +93,13 @@ Art. 6 1 Les frais de maladie, d'invalidité et de moyens auxiliaires, dûment
 établis, ne sont remboursés que pour l'année civile au cours de laquelle le
 traitement ou l'achat a eu lieu. Cette réglementation s'applique par analogie
 lorsqu'il s'agit de frais se rapportant à un séjour passager dans un home.
-2
+2 Lorsqu'une personne assurée ou des membres de sa famille cessent d'avoir
 
-Lorsqu'une personne assurée ou des membres de sa famille cessent d'avoir
 droit à une prestation complémentaire annuelle, ou cessent d'y donner droit,
 les frais pouvant être payés sont déterminés conformément à l'alinéa 1. Il en
 est de même en cas de changement de domicile de l'ayant droit, lorsque
 l'ancien et le nouveau canton de domicile appliquent des critères différents
 pour le calcul des frais à rembourser pendant la période déterminante.
-
 Délai pour
 demander le
 remboursement
@@ -127,22 +122,19 @@ n'existe que dans la mesure où ces frais ne sont pas déjà pris en charge par
 d'autres assurances. L'octroi d'une allocation pour impotent de l'AVS, de l'Al,
 de l'assurance-accidents ou de l'assurance militaire n'est pas assimilé à une
 prise en charge par d'autres assurances.
-2
+2 En cas d'augmentation du montant remboursable selon l'article 14, alinéa 4,
 
-En cas d'augmentation du montant remboursable selon l'article 14, alinéa 4,
 LPC3), ou l'article 19b de l'ordonnance du 15 janvier 1971 sur les prestations
 complémentaires à l'assurance-vieillesse, survivants et invalidité (OPCAVS/AI)4), l'allocation pour impotent de l'Al ou de l'assurance-accidents est
 portée en déduction des frais, dûment établis, pour les soins et les tâches
 d'assistance au sens des articles 18 à 20 de la présente ordonnance.
-3
+3 Dans la mesure où l'assurance-maladie a pris en compte l'allocation pour
 
-Dans la mesure où l'assurance-maladie a pris en compte l'allocation pour
 impotent de l'Al ou de l'assurance-accidents pour fixer le montant des frais de
 soins et de tâches d'assistance à domicile qu'elle est tenue de rembourser,
 l'allocation pour impotent n'est pas portée en déduction des frais considérés.
-4
+4 Dans les cas visés à l'article 14, alinéa 5, LPC3), les alinéas 2 et 3 sont
 
-Dans les cas visés à l'article 14, alinéa 5, LPC3), les alinéas 2 et 3 sont
 applicables par analogie.
 Frais de maladie
 et dépenses
@@ -153,9 +145,8 @@ l'étranger
 
 Art. 9 1 Sont remboursés les frais de maladie et d'invalidité ainsi que les
 dépenses pour moyens auxiliaires qui sont causés en Suisse.
-2
+2 Les frais causés à l'étranger sont exceptionnellement remboursés s'ils se
 
-Les frais causés à l'étranger sont exceptionnellement remboursés s'ils se
 sont révélés indispensables pendant un séjour hors de Suisse ou si les
 mesures indiquées du point de vue médical ne pouvaient être appliquées qu'à
 l'étranger.
@@ -163,9 +154,8 @@ l'étranger.
 
 Lorsqu'un moyen auxiliaire qui n'est pas remis en prêt est acheté à
 l'étranger, c'est le prix pratiqué en Suisse qui est déterminant s'il est inférieur.
-4
+4 Les frais des cures balnéaires et des séjours de convalescence à l'étranger
 
-Les frais des cures balnéaires et des séjours de convalescence à l'étranger
 ne sont pas remboursés.
 Montants
 maximaux
@@ -190,9 +180,8 @@ Art. 11 1 La participation prévue par l'article 64 de la loi fédérale du 18 m
 1994 sur l'assurance-maladie (LAMaI)5) aux coûts des prestations
 remboursées par l'assurance obligatoire des soins en vertu de l'article 24
 LAMal est remboursée.
-2
+2 La participation aux coûts des soins prévue aux articles 10, lettre b, et 13,
 
-La participation aux coûts des soins prévue aux articles 10, lettre b, et 13,
 lettre b, de la loi du 16 juin 2010 sur le financement des soins6) est
 remboursée.
 3
@@ -200,7 +189,6 @@ remboursée.
 Les fournisseurs de soins transmettent à la Caisse de compensation du
 canton du Jura les données et pièces justificatives nécessaires aux
 remboursements de la participation aux coûts selon l’alinéa 2.
-
 Assurance avec
 franchise à
 option
@@ -214,26 +202,37 @@ Frais de
 traitement
 dentaire
 
-Art. 13 1 Les frais de traitement dentaire sont remboursés dans la mesure où
-il s'agit d'un traitement simple, économique et adéquat.
+Art. 1311) 1 Les frais de traitement dentaire sont remboursés dans la mesure
+où il s'agit d'un traitement simple, économique et adéquat.
 2
 
-Le tarif de l'assurance-accidents, de l'assurance militaire et de l'assurance
-invalidité (tarif AA/AM/AI) est déterminant pour le remboursement des
-honoraires des prestations dentaires et des travaux de technique dentaire.
+La première demande de remboursement, quel que soit son montant, doit
+être accompagnée du formulaire pour médecine dentaire sociale, sur lequel
+figure le résultat de l'examen de l'état dentaire préexistant. Ce formulaire est
+transmis pour validation du traitement au médecin-dentiste conseil.
+3 Pour tout traitement, si le coût (frais de laboratoire inclus) risque, selon toute
 
-3
+vraisemblance, de dépasser 1 000 francs, un devis doit être adressé pour
+approbation à la Caisse de compensation du canton du Jura avant le début du
+traitement en vue de son remboursement.
+4 Le tarif pour le catalogue des prestations reconnues, incluant les valeurs du
 
-Si le coût d'un traitement dentaire (frais de laboratoire inclus) risque, selon
-toute vraisemblance, de dépasser 1'000 francs, un devis doit être adressé à la
-Caisse de compensation du canton du Jura avant le début du traitement en
-vue de son remboursement.
+point, qui figure en annexe I12) à la présente ordonnance, est déterminant pour
+le remboursement des honoraires des prestations dentaires et des travaux de
+technique dentaire.
+5 Les
+
+devis et factures à présenter doivent être conformes aux positions
+tarifaires de l'annexe mentionnée à l'alinéa 4.
 
 4
 
-Les devis et factures à présenter doivent être conformes aux positions
-tarifaires du tarif AA/AM/AI.
+831.301
+6
 
+La Caisse de compensation du canton du Jura édicte les directives
+nécessaires à l'application de la présente disposition, notamment sur la
+procédure à suivre et les modalités de remboursement.
 Frais pour
 produits
 diététiques
@@ -243,9 +242,6 @@ régime alimentaire prescrit par un médecin et indispensable à la survie de la
 personne assurée sont considérés comme frais de maladie si ladite personne
 ne vit ni dans un home, ni dans un hôpital. Un montant annuel de 2’500 francs
 au maximum est remboursé.
-4
-
-831.301
 
 Frais se
 rapportant à un
@@ -267,9 +263,8 @@ médecin ou à un accueil temporaire sont remboursés, après déduction d'un
 montant approprié pour les frais d'entretien selon l’article 11, alinéa 2,
 RAVS8), si le séjour ou l’accueil s'est effectué dans un home ou dans un
 hôpital.
-2
+2 Les frais de séjour dans un home ou dans un hôpital se fondent sur l'article
 
-Les frais de séjour dans un home ou dans un hôpital se fondent sur l'article
 3 de la présente ordonnance. Cette disposition est applicable par analogie
 aux séjours de convalescence ou d’accueil temporaire.
 Frais se
@@ -294,15 +289,18 @@ nécessaires en raison de l'âge, de l'invalidité, d'un accident ou de la malad
 et dispensés par des institutions au bénéfice d’une autorisation cantonale
 d’exploitation ou de personnes au bénéfice d’une autorisation cantonale de
 pratique, sont remboursés.
-2
+2 En
 
-En présence d'un tarif échelonné selon les conditions de revenu et de
+présence d'un tarif échelonné selon les conditions de revenu et de
 fortune, seul le tarif le plus bas est pris en compte.
-3
+3 Les frais découlant de soins et de tâches d'assistance dans un home ou un
 
-Les frais découlant de soins et de tâches d'assistance dans un home ou un
 hôpital de jour ou dans un dispensaire, publics ou reconnus d'utilité publique,
 sont également remboursés.
+5
+
+831.301
+
 4
 
 Les frais d'aide ainsi que les frais découlant de soins et de tâches
@@ -310,25 +308,16 @@ d'assistance dispensés par des institutions privées au bénéfice d’une
 autorisation cantonale d’exploitation, sont remboursés dans la mesure où ils
 correspondent aux frais encourus dans un établissement reconnu d'utilité
 publique.
+5 Les frais, dûment établis, inhérents à l'aide nécessaire ainsi qu'aux tâches
 
-5
-
-831.301
-
-5
-
-Les frais, dûment établis, inhérents à l'aide nécessaire ainsi qu'aux tâches
 d'assistance apportées dans la tenue du ménage sont remboursés jusqu'à
 concurrence de 4'800 francs par année civile au plus si les prestations
 considérées sont fournies par une personne :
 a) ne vivant pas dans le même ménage; ou
 b) engagée par une organisation d’aide et de soins à domicile non reconnue.
+6 Lors d'un remboursement au sens de l'alinéa 5, les frais facturés peuvent
 
-6
-
-Lors d'un remboursement au sens de l'alinéa 5, les frais facturés peuvent
 être pris en compte jusqu'à concurrence de 25 francs l'heure au maximum.
-
 Frais pour le
 personnel
 soignant engagé
@@ -339,15 +328,13 @@ Art. 19 1 Les frais pour le personnel soignant engagé directement peuvent
 moyen ou grave vivant à domicile, à la condition que les soins et les tâches
 d'assistance ne puissent pas être assumés par une organisation d’aide et de
 soins à domicile reconnue au sens de l'article 51 OAMal7).
-2
+2 Un organe désigné par le Département de la Santé et des Affaires sociales
 
-Un organe désigné par le Département de la Santé et des Affaires sociales
 détermine la part des soins et des tâches d'assistance qui ne peut, dans un
 cas concret, être assumée par une organisation d’aide et de soins à domicile
 reconnue, ainsi que le profil de la personne à engager. Si l'organe compétent
 n'est pas consulté ou si ses directives ne sont pas respectées, les frais ne
 sont pas remboursés.
-
 Frais de soins
 et d'assistance
 dispensés par
@@ -361,9 +348,8 @@ a) ne sont pas pris en compte dans le calcul de la prestation complémentaire,
 et
 b) subissent, en raison des soins et des tâches d'assistance, une perte de
 gain notable pendant une période prolongée.
-2
+2 Les frais peuvent être remboursés jusqu'à concurrence de la perte de gain
 
-Les frais peuvent être remboursés jusqu'à concurrence de la perte de gain
 au plus.
 
 6
@@ -384,14 +370,12 @@ Art. 21 1 Les frais d'aide, de soins et de tâches d'assistance afférents à de
 personnes fréquentant un home de jour, un atelier d'occupation ou une
 structure de jour analogues sont remboursés, après déduction d'un montant
 approprié pour les frais d'entretien selon l’article 11, alinéa 2, RAVS8).
-2
+2 Les frais pris en compte se fondent sur l'article 3 de la présente ordonnance.
 
-Les frais pris en compte se fondent sur l'article 3 de la présente ordonnance.
 Cette disposition est applicable par analogie aux séjours dans une structure
 de jour.
-3
+3 Aucun frais n'est remboursé en cas de séjour dans un home avec calcul de
 
-Aucun frais n'est remboursé en cas de séjour dans un home avec calcul de
 la prestation complémentaire au sens de l'article 10, alinéa 2, LPC3).
 Frais de
 transport
@@ -399,30 +383,26 @@ transport
 Art. 22 1 Les frais de transport dûment établis sont remboursés s'ils ont été
 occasionnés en Suisse et résultent d'une urgence ou d'un transfert
 indispensable.
-2
+2 Sont également pris en compte les frais de transport dûment établis jusqu'au
 
-Sont également pris en compte les frais de transport dûment établis jusqu'au
 lieu de traitement médical le plus proche. Sont remboursés les frais
 correspondant aux tarifs des transports publics pour le trajet le plus direct. Si
 le handicap contraint la personne assurée à recourir à un autre moyen de
 transport, les frais correspondants sont remboursés.
-3
+3 Les structures de jour au sens de l'article 21 de la présente ordonnance sont
 
-Les structures de jour au sens de l'article 21 de la présente ordonnance sont
 assimilées aux lieux de traitement médical au sens de l'alinéa 2.
 SECTION 3 : Moyens auxiliaires et appareils auxiliaires
-
 Droit
 
 Art. 23 1 Les bénéficiaires de prestations complémentaires ont droit au
 remboursement des dépenses occasionnées par l'acquisition de moyens
 auxiliaires et d'appareils auxiliaires (appareils de traitement ou de soins)
-énumérés dans l'annexe ou à l'obtention de ceux-ci à titre de prêt. Les
-moyens auxiliaires et les appareils auxiliaires désignés dans l'annexe par un
-astérisque (*) ne sont remis qu'à titre de prêt.
-2
+énumérés dans l'annexe II ou à l'obtention de ceux-ci à titre de prêt. Les
+moyens auxiliaires et les appareils auxiliaires désignés dans cette annexe par
+un astérisque (*) ne sont remis qu'à titre de prêt.11)
+2 Les bénéficiaires de prestations complémentaires ont en outre droit à un
 
-Les bénéficiaires de prestations complémentaires ont en outre droit à un
 remboursement équivalant au tiers de la contribution fournie par l'AVS en
 faveur des moyens auxiliaires :
 a) qui figurent dans l'annexe de l'ordonnance du 28 août 1978 concernant la
@@ -436,25 +416,21 @@ b) pour lesquels l'AVS a fourni une contribution.
 
 Sont en outre remboursés les frais d'endoprothèses anatomiques ou
 fonctionnelles, qui sont mises en place lors d'une intervention chirurgicale.
-
 4
 
 Un droit au remboursement des frais n'existe que dans la mesure où le
 moyen auxiliaire n’est pas remis par l'AVS, l'AI ou l'assurance-maladie. Les
 appareils de traitement et de soins au sens du chapitre II de l'annexe ne sont
 remis en prêt que pour les soins à domicile.
-5
+5 Les frais d'achat ou de location des moyens auxiliaires sont remboursés à
 
-Les frais d'achat ou de location des moyens auxiliaires sont remboursés à
 condition qu'il s'agisse de modèles simples et adéquats.
-
 6
 
 Les dispositions de l'assurance-invalidité s'appliquent par analogie au
 remboursement des frais de réparation, d'adaptation et de renouvellement,
 ainsi qu'à celui des dépenses résultant d'un entraînement particulier à l'emploi
 de moyens auxiliaires ou d'appareils auxiliaires.
-
 Examens
 
 Art. 24 1 Lorsqu'il paraît douteux que le moyen auxiliaire ou l'appareil
@@ -462,14 +438,12 @@ auxiliaire soit nécessaire ou qu'il s'agisse d'un modèle simple et adéquat,
 l'assuré doit produire une attestation d'un médecin, d'une institution d'aide aux
 invalides et aux personnes âgées, d'un service d'aide et de soins à domicile
 ou d'un service d'ergothérapie.
-2
+2 S'agissant des appareils acoustiques, un expert reconnu par l'assurance-
 
-S'agissant des appareils acoustiques, un expert reconnu par l'assuranceinvalidité attestera que l'assuré en a besoin et qu'il s'agit d'un modèle simple
+invalidité attestera que l'assuré en a besoin et qu'il s'agit d'un modèle simple
 et adéquat.
+3 Les frais de ces examens et expertises sont réputés frais au sens de l'article
 
-3
-
-Les frais de ces examens et expertises sont réputés frais au sens de l'article
 14, alinéa 1, lettre f, LPC3).
 Remise et
 reprise
@@ -521,12 +495,18 @@ Le chancelier : Sigismond Jacquod
 Approuvée par le Département fédéral de l'intérieur le 10 janvier 2011
 La modification du 21 octobre 2014 a été approuvée par le Département
 fédéral de l'intérieur le 3 décembre 2014
+La modification du 17 novembre 2015 a été approuvée par le Département
+fédéral de l'intérieur le 11 janvier 2016
 
 9
 
 831.301
 
-Annexe
+Annexe I
+Référentiel de médecine dentaire sociale (article 13 de
+l'ordonnance)
+…12)
+Annexe II11)
 Liste des moyens auxiliaires et des appareils de traitement
 ou de soins (article 23 de l'ordonnance)
 I. Moyens auxiliaires
@@ -579,6 +559,9 @@ domicile. L'assurance prend en charge les frais de location.
 
 Machines à écrire en Braille
 
+10
+
+831.301
 5.
 
 Moyens auxiliaires permettant d'établir des contacts avec l'entourage
@@ -600,9 +583,6 @@ lorsque l'assuré très gravement paralysé, qui n'est ni hospitalisé, ni plac�
 dans une institution spécialisée pour malades chroniques, ne peut établir
 des contacts avec son entourage qu'au moyen d'un tel dispositif.
 
-10
-
-831.301
 II. Appareils de traitement ou de soins
 6.*
 
@@ -645,30 +625,30 @@ Potences
 l'ordonnance).
 
 1)
+2)
+3)
 
 RSJU 831.30
 RS 210
-3)
 RS 831.30
-4)
-RS 831.301
-5)
-RS 832.10
-6)
-RSJU 832.11
-7)
-RS 832.102
-8)
-RS 831.101
-9)
-RS 831.135.1
-10)
-Nouvelle teneur selon le ch. I de l'ordonnance du 21 octobre 2014, en vigueur depuis le
-1er janvier 2015
-2)
 
 11
 
 831.301
+4)
+
+RS 831.301
+RS 832.10
+6) RSJU 832.11
+7) RS 832.102
+8) RS 831.101
+9) RS 831.135.1
+10) Nouvelle teneur selon le ch. I de l'ordonnance du 21 octobre 2014, en vigueur depuis le
+1er janvier 2015
+11) Nouvelle teneur selon le ch. I de l'ordonnance du 17 novembre 2015, en vigueur depuis
+le 1er janvier 2016
+12) Cette annexe n'est pas publiée dans le Recueil systématique du droit jurassien, mais
+elle se trouve dans le Journal officiel 2015, n°44, p. 936-945
+5)
 
 12
