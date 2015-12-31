@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "175.61"
 title: "LOI sur les fusions de communes"
 lang: "fr"
-version: "2010-10-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/99700e18-3c16-429c-b52c-7242a4f27a06/html"
+version: "2016-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/0aa3b9f0-cfc4-46ea-9999-44665687e47a/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21331"
 format: "portal-html"
 ---
@@ -101,7 +101,11 @@ décrète
 
 ###### Art. 11 Bourgeoisie (droit de cité communal)[^6]
 
-<sup>1</sup> Les bourgeois des communes qui fusionnent deviennent bourgeois de la nouvelle commune le jour de l'entrée en vigueur de la fusion.
+<sup>1</sup> Les bourgeois des communes qui fusionnent acquièrent le droit de cité de la nouvelle commune le jour de l'entrée en vigueur de la fusion. Le nom de leur ancienne commune d'origine reste inscrit, entre parenthèses, à la suite du nom de la nouvelle commune.
+
+<sup>2</sup> En cas de fusions successives, les noms des anciennes communes d'origine sont inscrits par ordre d'ancienneté dans les parenthèses.
+
+<sup>3</sup> En cas de procédure de naturalisation ou d'acquisition d'une bourgeoisie au sens de l'article 2, alinéa 1, lettre d) de la loi sur le droit de cité vaudois[^7] , le droit de cité communal est celui de la nouvelle commune politique.
 
 ###### Art. 12 Règlements communaux
 
@@ -111,7 +115,7 @@ décrète
 
 <sup>3</sup> D'autres exceptions à l'article 5, alinéa 2, lettre d peuvent être prévues par les communes concernées. Elles doivent figurer dans la convention de fusion avec la mention de leur durée. Celle-ci ne peut aller au-delà de deux ans dès le jour de l'entrée en vigueur de la fusion.
 
-###### Art. 13 Elections[^7]
+###### Art. 13 Elections[^8]
 
 <sup>1</sup> Entre la ratification de la convention de fusion par le Grand Conseil et l'entrée en vigueur de la fusion, les autorités de la nouvelle commune doivent être élues. Si la fusion entre en vigueur en cours de législature, elles sont élues pour la fin de celle-ci. La nouvelle commune forme l'arrondissement électoral, sous réserve de l'article 14.
 
@@ -119,7 +123,7 @@ décrète
 
 <sup>3</sup> Si la fusion entre en vigueur dans les six mois après la fin de la législature, en dérogation à l'alinéa 1, 2ème phrase du présent article, la convention de fusion peut prévoir que le mandat des autorités des communes concernées est prolongé sans élection jusqu'à l'entrée en vigueur de la fusion. Les autorités de la nouvelle commune doivent être élues comme le prévoit l'alinéa 1, 1ère phrase ci-dessus.
 
-###### Art. 14 Représentativité[^8] – a) Elections
+###### Art. 14 Représentativité[^9] – a) Elections
 
 <sup>1</sup> En dérogation à l'article 13, alinéa 1er de la présente loi, la convention de fusion peut prévoir que, pour la première élection du conseil communal, de la municipalité ou de ces deux autorités, les communes qui fusionnent constituent plusieurs arrondissements électoraux composés chacun d'une ou de plusieurs communes.
 
@@ -135,19 +139,19 @@ décrète
 
 <sup>5</sup> La nouvelle commune forme un seul et unique arrondissement électoral pour l'élection du syndic.
 
-###### Art. 15[^9] – b) Vacances
+###### Art. 15[^10] – b) Vacances
 
-<sup>1</sup> Au cours des législatures où les anciennes communes constituent plusieurs arrondissements électoraux au sens de l'article 14, alinéa 1er de la présente loi, les sièges devenus vacants au conseil communal ou à la municipalité doivent être repourvus séparément dans le ou les arrondissements concernés, conformément à la loi sur les communes[^10] et à la loi sur l'exercice des droits politiques[^11] .
+<sup>1</sup> Au cours des législatures où les anciennes communes constituent plusieurs arrondissements électoraux au sens de l'article 14, alinéa 1er de la présente loi, les sièges devenus vacants au conseil communal ou à la municipalité doivent être repourvus séparément dans le ou les arrondissements concernés, conformément à la loi sur les communes[^11] et à la loi sur l'exercice des droits politiques[^12] .
 
 <sup>2</sup> En cas d'absence de candidat officiel dans un arrondissement électoral, la nouvelle commune forme alors l'arrondissement électoral pour l'élection complémentaire.
 
-###### Art. 16 Budget[^12]
+###### Art. 16 Budget[^13]
 
 <sup>1</sup> Jusqu'à l'entrée en vigueur de la fusion, chaque commune adopte son budget conformément aux dispositions légales et réglementaires. Dès l'entrée en vigueur de la fusion, la nouvelle commune a son propre budget adopté par ses autorités une fois celles-ci entrées en fonction.
 
 <sup>2</sup> En cas d'entrée en vigueur de la fusion en cours d'année civile, les budgets des anciennes communes sont repris par la nouvelle commune jusqu'à la fin de l'année civile en cours.
 
-###### Art. 17 Comptes[^13]
+###### Art. 17 Comptes[^14]
 
 <sup>1</sup> Jusqu'à l'entrée en vigueur de la fusion, chaque commune tient ses comptes conformément aux dispositions légales et réglementaires. Dès l'entrée en vigueur de la fusion, la nouvelle commune tient ses propres comptes.
 
@@ -179,17 +183,17 @@ décrète
 
 <sup>2</sup> Les préavis du département, des préfets concernés et des municipalités des communes visées sont requis au préalable.
 
-<sup>3</sup> Lorsque le ou les corps électoraux se sont prononcés en faveur du principe de la fusion, les dispositions de la présente loi s'appliquent, ainsi que celles de la loi sur l'exercice des droits politiques[^14] traitant du droit d'initiative en matière communale.
+<sup>3</sup> Lorsque le ou les corps électoraux se sont prononcés en faveur du principe de la fusion, les dispositions de la présente loi s'appliquent, ainsi que celles de la loi sur l'exercice des droits politiques[^15] traitant du droit d'initiative en matière communale.
 
 ###### Art. 23 Modification du territoire communal
 
 <sup>1</sup> Les dispositions de la présente loi s'appliquent par analogie à la division d'une commune et à sa répartition entre plusieurs autres communes et au rattachement d'une partie d'une commune à une autre commune. Les articles 24 à 29 ne s'appliquent pas à ce dernier cas.
 
-<sup>2</sup> Les articles 104c à 104i et 106 de la loi du 28 février 1956 sur les communes[^10] sont réservés.
+<sup>2</sup> Les articles 104c à 104i et 106 de la loi du 28 février 1956 sur les communes[^11] sont réservés.
 
-# Chapitre IV Incitation financière aux fusions de communes[^15]
+# Chapitre IV Incitation financière aux fusions de communes[^16]
 
-###### Art. 24 Principe de l'incitation financière[^16]
+###### Art. 24 Principe de l'incitation financière[^17]
 
 <sup>1</sup> Les communes qui fusionnent ont droit à une incitation financière.
 
@@ -223,7 +227,7 @@ décrète
 
 # Chapitre V Dispositions transitoires et finales
 
-###### Art. 28 Incitation financière complémentaire (prime à la fusion)[^17]
+###### Art. 28 Incitation financière complémentaire (prime à la fusion)[^18]
 
 <sup>1</sup> L'incitation financière du chapitre IV est majorée pendant les 10 ans qui suivent l'entrée en vigueur de la présente loi.
 
@@ -243,13 +247,21 @@ décrète
 
 ###### Art. 30
 
-<sup>1</sup> L'article 106 de la loi du 16 mai 1989 sur l'exercice des droits politiques[^14] s'applique par analogie à l'initiative en matière de fusion de communes émanant des corps électoraux des communes à conseil général et communal jusqu'à l'entrée en vigueur des nouvelles dispositions relatives au droit d'initiative en matière communale.
+<sup>1</sup> L'article 106 de la loi du 16 mai 1989 sur l'exercice des droits politiques[^15] s'applique par analogie à l'initiative en matière de fusion de communes émanant des corps électoraux des communes à conseil général et communal jusqu'à l'entrée en vigueur des nouvelles dispositions relatives au droit d'initiative en matière communale.
 
 <sup>2</sup> Le délai de deux mois de l'article 111, alinéa 2 de la loi du 16 mai 1989 sur l'exercice des droits politiques est porté à six mois.
 
 ###### Art. 31
 
-<sup>1</sup> Les articles 3 à 9 de la présente loi ne s'appliquent pas aux fusions de communes dont la convention de fusion a été envoyée au Conseil d'Etat en vue de sa ratification par le Grand Conseil avant l'entrée en vigueur de la présente loi. Ces fusions continuent à suivre la procédure fixée à l'article 107 de la loi du 28 février 1956 sur les communes[^10] .
+<sup>1</sup> Les articles 3 à 9 de la présente loi ne s'appliquent pas aux fusions de communes dont la convention de fusion a été envoyée au Conseil d'Etat en vue de sa ratification par le Grand Conseil avant l'entrée en vigueur de la présente loi. Ces fusions continuent à suivre la procédure fixée à l'article 107 de la loi du 28 février 1956 sur les communes[^11] .
+
+###### Art. 31a Dispositions transitoires de la loi du 30.06.2015
+
+<sup>1</sup> Dans l'année suivant l'entrée en vigueur de la présente loi, les bourgeois des communes fusionnées antérieurement peuvent demander que l'enregistrement de leur droit de cité communal à l'état civil soit soumis au nouveau droit.
+
+<sup>2</sup> La demande est présentée à l'autorité cantonale de surveillance de l'état civil.
+
+<sup>3</sup> La procédure est gratuite.
 
 ###### Art. 32
 
@@ -261,17 +273,17 @@ décrète
 [^4]: Historique: Modif. 2 du 16.03.2010 (Modification Al. 1; entrée en vigueur au 01.06.2010; Abrogation Al. 2; entrée en vigueur au 01.06.2010)
 [^5]: Loi du 07.12.2004 sur les fusions de communes (BLV 175.61)
 [^6]: Historique: Modif. 3 du 30.06.2015 (Modification Al. 1; entrée en vigueur au 01.01.2016; Introduction Al. 2-3; entrée en vigueur au 01.01.2016)
-[^7]: Historique: Modif. 2 du 16.03.2010 (Introduction Al. 3; entrée en vigueur au 01.10.2010)
-[^8]: Historique: Modif. 1 du 07.10.2008 (Modification Al. 1-3; entrée en vigueur au 01.01.2009) / Modif. 2 du 16.03.2010 (Modification Al. 2; entrée en vigueur au 01.06.2010; Introduction Al. 2bis,2ter; entrée en vigueur au 01.06.2010)
-[^9]: Historique: Modif. 1 du 07.10.2008 (Modification Al. 1; entrée en vigueur au 01.01.2009)
-[^10]: Loi du 28.02.1956 sur les communes (BLV 175.11)
-[^11]: Loi du 16.05.1989 sur l'exercice des droits politiques ( LOI du 05.10.2021 sur l'exercice des droits politiques (LEDP; BLV 160.01))
-[^12]: Historique: Modif. 2 du 16.03.2010 (Modification Al. 2; entrée en vigueur au 01.06.2010)
+[^7]: Loi du 19.12.2017 sur le droit de cité vaudois (BLV 141.11)
+[^8]: Historique: Modif. 2 du 16.03.2010 (Introduction Al. 3; entrée en vigueur au 01.10.2010)
+[^9]: Historique: Modif. 1 du 07.10.2008 (Modification Al. 1-3; entrée en vigueur au 01.01.2009) / Modif. 2 du 16.03.2010 (Modification Al. 2; entrée en vigueur au 01.06.2010; Introduction Al. 2bis,2ter; entrée en vigueur au 01.06.2010)
+[^10]: Historique: Modif. 1 du 07.10.2008 (Modification Al. 1; entrée en vigueur au 01.01.2009)
+[^11]: Loi du 28.02.1956 sur les communes (BLV 175.11)
+[^12]: Loi du 16.05.1989 sur l'exercice des droits politiques ( LOI du 05.10.2021 sur l'exercice des droits politiques (LEDP; BLV 160.01))
 [^13]: Historique: Modif. 2 du 16.03.2010 (Modification Al. 2; entrée en vigueur au 01.06.2010)
-[^14]: Loi du 16.05.1989 sur l'exercice des droits politiques (BLV 160.01)
-[^15]: Historique: Modif. 4 du 12.03.2019 (Modification ; entrée en vigueur au 01.07.2019)
-[^16]: Historique: Modif. 1 du 07.10.2008 (Abrogation Al. 2; entrée en vigueur au 01.01.2009) / Modif. 4 du 12.03.2019 (Modification tArt; entrée en vigueur au 01.07.2019; Modification Al. 1; entrée en vigueur au 01.07.2019; Introduction Art. 24a; entrée en vigueur au 01.07.2019; Introduction Art. 24b; entrée en vigueur au 01.07.2019; Introduction Art. 24c; entrée en vigueur au 01.07.2019; Introduction Art. 31b; entrée en vigueur au 01.07.2019)
-[^17]: Historique: Modif. 1 du 07.10.2008 (Modification Al. 2-4; entrée en vigueur au 01.01.2009)
-[^18]: Loi du 19.12.2017 sur le droit de cité vaudois (BLV 141.11)
+[^14]: Historique: Modif. 2 du 16.03.2010 (Modification Al. 2; entrée en vigueur au 01.06.2010)
+[^15]: Loi du 16.05.1989 sur l'exercice des droits politiques (BLV 160.01)
+[^16]: Historique: Modif. 4 du 12.03.2019 (Modification ; entrée en vigueur au 01.07.2019)
+[^17]: Historique: Modif. 1 du 07.10.2008 (Abrogation Al. 2; entrée en vigueur au 01.01.2009) / Modif. 4 du 12.03.2019 (Modification tArt; entrée en vigueur au 01.07.2019; Modification Al. 1; entrée en vigueur au 01.07.2019; Introduction Art. 24a; entrée en vigueur au 01.07.2019; Introduction Art. 24b; entrée en vigueur au 01.07.2019; Introduction Art. 24c; entrée en vigueur au 01.07.2019; Introduction Art. 31b; entrée en vigueur au 01.07.2019)
+[^18]: Historique: Modif. 1 du 07.10.2008 (Modification Al. 2-4; entrée en vigueur au 01.01.2009)
 [^19]: Voir l'organigramme de l'Etat de Vaud
 [^20]: Loi du 05.10.2021 sur l'exercice des droits politiques (BLV 160.01)
