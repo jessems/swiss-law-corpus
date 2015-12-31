@@ -3,154 +3,272 @@ jurisdiction: "NW"
 number: "313.113"
 title: "Vollzugsverordnung über die prüfungsfreie Aufnahme in lehrbegleitende Berufsmittelschulen sowie in Fach-, Handels- und Wirtschaftsmittelschulen"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/68664/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/229328/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13399"
 format: "pdf"
 ---
 
-313.113 Vollzugsverordnung über die prüfungsfreie Aufnahme in lehrbegleitende
-Berufsmittelschulen sowie in Fach-, Handels- und Wirtschaftsmittelschulen
-(Aufnahmeverordnung Berufsmittelschulen)
-vom 11. Dezember 2007 1
+313.113
+Vollzugsverordnung
+über die prüfungsfreie Aufnahme in lehrbegleitende
+Berufsmittelschulen sowie in Fach-, Handels- und
+Wirtschaftsmittelschulen *
+(Aufnahmeverordnung Berufsmittelschulen, AVBMS)
+vom 11. Dezember 2007 (Stand 1. Januar 2016)
+
 Der Regierungsrat von Nidwalden,
-gestützt auf Art. 33 des Gesetzes vom 17. April 2002 über das Bildungswesen (Bildungsgesetz) 2 und in Ausführung
-von Art. 25 des Bundesgesetzes vom 13. Dezember 2002 über die Berufsbildung 3 , der Verordnung vom 30. November
-1998 über die Berufsmaturität 4 sowie in Nachachtung der Empfehlungen vom 24. November 2006 der
-Zentralschweizer Bildungsdirektoren-Konferenz zur regionalen Zusammenarbeit im Bereich der Fachmittelschulen 5 ,
+gestützt auf Art. 64 der Kantonsverfassung, in Ausführung des Gesetzes vom 17. April 2002 über das Bildungswesen (Bildungsgesetz, BiG) 1)
+und des Einführungsgesetzes vom 23. Januar 2008 zur Bundesgesetzgebung über die Berufsbildung (Kantonales Berufsbildungsgesetz,
+kBBG2)) *
 beschliesst:
-I.
-
-ALLGEMEINE BESTIMMUNGEN
-
+1 Allgemeine Bestimmungen
 § 1
 
 Geltungsbereich
 
-Diese Verordnung regelt die prüfungsfreie Aufnahme in lehrbegleitende Berufsmittelschulen sowie in vollzeitliche Fach-,
-Handels- und Wirtschaftsmittelschulen.
+Diese Verordnung regelt die prüfungsfreie Aufnahme in lehrbegleitende Berufsmittelschulen sowie in vollzeitliche Fach-, Handels- und
+Wirtschaftsmittelschulen.
+1
+
 § 2
 
 Grundsätze
 
-1 Schülerinnen und Schüler können, wenn sie die Voraussetzungen gemäss § 3 und 4 erfüllen, nach Abschluss der 3.
-Klasse der Orientierungsschule oder der 3. Klasse der kantonalen Mittelschule prüfungsfrei in eine lehrbegleitende
-Berufsmittelschule oder in eine vollzeitliche Fach-, Handels- oder Wirtschaftsmittelschule aufgenommen werden.
-2 Bei Schülerinnen und Schülern mit Wohnsitz im Kanton, die den obligatorischen Schulunterricht teilweise oder ganz
-ausserhalb des Kantons besucht haben, und bei Schülerinnen und Schülern aus einem anderen Schultyp beurteilt das
-Amt für Berufsbildung und Mittelschule ob die Voraussetzungen gemäss § 3 und 4 erfüllt sind.
-3 Schülerinnen und Schüler, welche die Voraussetzungen gemäss § 3 und 4 nicht erfüllen, haben eine
-Aufnahmeprüfung zu bestehen.
+Schülerinnen und Schüler können, wenn sie die Voraussetzungen gemäss § 3 und 4 erfüllen, nach Abschluss der 3. Klasse der Orientierungsschule oder der 3. Klasse der kantonalen Mittelschule prüfungsfrei
+in eine lehrbegleitende Berufsmittelschule oder in eine vollzeitliche
+Fach-, Handels- oder Wirtschaftsmittelschule aufgenommen werden.
+1
 
-II.
+1)
+2)
 
-PRÜFUNGSFREIE AUFNAHME
+NG 311.1
+NG 313.1
 
+* Änderungstabellen am Schluss des Erlasses
+
+1
+
+313.113
+Bei Schülerinnen und Schülern mit Wohnsitz im Kanton, die den obligatorischen Schulunterricht teilweise oder ganz ausserhalb des Kantons
+besucht haben, und bei Schülerinnen und Schülern aus einem anderen
+Schultyp beurteilt das Amt für Berufsbildung und Mittelschule ob die
+Voraussetzungen gemäss § 3 und 4 erfüllt sind.
+2
+
+Schülerinnen und Schüler, welche die Voraussetzungen gemäss § 3
+und 4 nicht erfüllen, haben eine Aufnahmeprüfung zu bestehen.
+3
+
+2 Prüfungsfreie Aufnahme
 § 3
 
 Voraussetzungen
 1. allgemein
 
-1 Voraussetzung für die prüfungsfreie Aufnahme ist der Nachweis der erforderlichen Fähigkeiten. Als Nachweis gilt die
-im Zeugnis ausgewiesene Leistungsbeurteilung.
-2 Zusätzliche Voraussetzung für die prüfungsfreie Aufnahme in eine lehrbegleitende Berufsmittelschule ist ein
-Lehrvertrag für eine mindestens dreijährige berufliche Grundbildung.
+Voraussetzung für die prüfungsfreie Aufnahme ist der Nachweis der
+erforderlichen Fähigkeiten. Als Nachweis gilt die im Zeugnis ausgewiesene Leistungsbeurteilung.
+1
+
+Zusätzliche Voraussetzung für die prüfungsfreie Aufnahme in eine
+lehrbegleitende Berufsmittelschule ist ein Lehrvertrag für eine mindestens dreijährige berufliche Grundbildung.
+2
 
 § 4
 
 2. Leistungsbeurteilung
 
-1 Für die prüfungsfreie Aufnahme von Schülerinnen und Schülern aus der Orientierungsschule müssen folgende
-Bedingungen erfüllt sein:
-
+Für die prüfungsfreie Aufnahme von Schülerinnen und Schülern aus
+der Orientierungsschule müssen folgende Bedingungen erfüllt sein:
 1.
-
-Unterricht in den Fächern Deutsch, Französisch, Englisch und Mathematik im Niveau A;
-
+Unterricht in den Fächern Deutsch, Französisch, Englisch und
+Mathematik im Niveau A;
 2.
+Notendurchschnitt von mindestens 5.0 aus den Promotionsbereichen Deutsch, Fremdsprachen (Französisch und Englisch) und
+Mathematik, wobei der Promotionsbereich Mathematik doppelt
+gewichtet wird.
+1
 
-Notendurchschnitt von mindestens 5.0 aus den Promotionsbereichen Deutsch, Fremdsprachen (Französisch und
-Englisch) und Mathematik, wobei der Promotionsbereich Mathematik doppelt gewichtet wird.
-2 Massgebend sind die Noten der beiden letzten vor der Aufnahmeverfügung ausgestellten Semesterzeugnisse.
+Massgebend sind die Noten der beiden letzten vor der Aufnahmeverfügung ausgestellten Semesterzeugnisse.
+2
 
-3 Schülerinnen und Schüler der kantonalen Mittelschule werden prüfungsfrei aufgenommen, wenn die definitive
-Beförderung in das 2. Semester der 3. Klasse erreicht wurde.
+Schülerinnen und Schüler der kantonalen Mittelschule werden prüfungsfrei aufgenommen, wenn die definitive Beförderung in das 2. Semester der 3. Klasse erreicht wurde.
+3
 
-III.
+2
 
-VERFAHREN
-
+313.113
+3 Verfahren
 § 5
 
 Gesuch
 
-Schülerinnen und Schüler beantragen dem Amt für Berufsbildung und Mittelschule die prüfungsfreie Aufnahme. Dem
-Gesuch sind die erforderlichen Zeugniskopien beizulegen.
+Schülerinnen und Schüler beantragen dem Amt für Berufsbildung und
+Mittelschule die prüfungsfreie Aufnahme. Dem Gesuch sind die erforderlichen Zeugniskopien beizulegen.
+1
+
 § 6
 
 Verfügung
 
 Das Amt für Berufsbildung und Mittelschule ist zuständig für die Verfügung über die prüfungsfreie Aufnahme.
+1
+
 § 7
 
 Anmeldung
 
-1 Die Schulanmeldung erfolgt durch die Schülerinnen und Schüler bis zum festgelegten Zeitpunkt an die betreffende
-Schule.
-2 Der Anmeldung ist die Verfügung des Amtes für Berufsbildung und Mittelschule beizulegen.
+Die Schulanmeldung erfolgt durch die Schülerinnen und Schüler bis
+zum festgelegten Zeitpunkt an die betreffende Schule.
+1
 
-§ 8
+Der Anmeldung ist die Verfügung des Amtes für Berufsbildung und
+Mittelschule beizulegen.
+2
 
-Verwaltungsbeschwerde
+§ 8*
 
-Verfügungen gemäss § 2 Abs. 2 und § 6 können binnen 20 Tagen nach erfolgter Zustellung mit Beschwerde bei der
-Direktion angefochten werden.
-IV.
+…
 
-SCHLUSSBESTIMMUNGEN
-
+4 Schlussbestimmungen
 § 9
 
 Änderung des Berufsmaturitätsreglements
 
-Das Reglement vom 19. November 2003 über die kaufmännische Berufsmaturität (Berufsmaturitätsreglement) 6 wird
-wie folgt geändert: ...
+Das Reglement vom 19. November 2003 über die kaufmännische
+Berufsmaturität (Berufsmaturitätsreglement)3) wird wie folgt geändert: …
+1
+
 § 10
 
 Aufhebung bisherigen Rechts
 
-Alle mit dieser Verordnung in Widerspruch stehenden Bestimmungen sind aufgehoben, insbesondere das Reglement
-vom 9. Juni 2006 betreffend die prüfungsfreie Aufnahme in die Berufsmaturitätsschule 7 .
+Alle mit dieser Verordnung in Widerspruch stehenden Bestimmungen
+sind aufgehoben, insbesondere das Reglement vom 9. Juni 2006 betreffend die prüfungsfreie Aufnahme in die Berufsmaturitätsschule 4).
+1
+
 § 11
 
 Inkrafttreten
 
-Diese Verordnung tritt am 1. Januar 2008 in Kraft.
-Endnoten
 1
 
-A 2007, 2051
+Diese Verordnung tritt am 1. Januar 2008 in Kraft.
 
-2
+3)
 
-NG 311.1
+NG 313.111
+A 2006, 1508
+
+4)
 
 3
 
-SR 412.10
+313.113
+Änderungstabelle - Nach Beschluss
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+Fundstelle
+
+11.12.2007
+
+01.01.2008
+
+Erlass
+
+Erstfassung
+
+A 2007, 2051
+
+03.11.2015
+
+01.01.2016
+
+Erlasstitel
+
+geändert
+
+A 2015, 1771
+
+03.11.2015
+
+01.01.2016
+
+Ingress
+
+geändert
+
+A 2015, 1771
+
+03.11.2015
+
+01.01.2016
+
+§8
+
+aufgehoben
+
+A 2015, 1771
 
 4
 
-SR 412.103.1
+313.113
+Änderungstabelle - Nach Artikel
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
+Erlass
+
+11.12.2007
+
+01.01.2008
+
+Erstfassung
+
+A 2007, 2051
+
+Erlasstitel
+
+03.11.2015
+
+01.01.2016
+
+geändert
+
+A 2015, 1771
+
+Ingress
+
+03.11.2015
+
+01.01.2016
+
+geändert
+
+A 2015, 1771
+
+§8
+
+03.11.2015
+
+01.01.2016
+
+aufgehoben
+
+A 2015, 1771
 
 5
-
-www.bildung-z.ch/bkz/website_bkz.php?hID=40
-
-6
-
-NG 313.111
-
-7
-
-A 2006, 1508
