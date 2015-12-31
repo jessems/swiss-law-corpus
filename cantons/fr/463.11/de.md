@@ -3,170 +3,176 @@ jurisdiction: "FR"
 number: "463.11"
 title: "Verordnung über die Verteilung des Anteils des Kantons Freiburg am Nettogewinn der Gesellschaft der Loterie Romande zugunsten des Sports"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/18934/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/18940/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4407"
 format: "pdf"
 ---
 
 463.11
-Verordnung
-vom 29. Juni 2010
-
-über die Verteilung des Anteils des Kantons Freiburg am
-Nettogewinn der Gesellschaft der Loterie Romande
-zugunsten des Sports
+Verordnung über die Verteilung des Anteils des Kantons
+Freiburg am Nettogewinn der Gesellschaft der Loterie
+Romande zugunsten des Sports
+vom 29.06.2010 (Fassung in Kraft getreten am 01.01.2016)
 
 Der Staatsrat des Kantons Freiburg
-gestützt auf das Bundesgesetz vom 8. Juni 1923 betreffend die Lotterien
-und die gewerbsmässigen Wetten;
+gestützt auf das Bundesgesetz vom 8. Juni 1923 betreffend die Lotterien und
+die gewerbsmässigen Wetten;
 gestützt auf die Interkantonale Vereinbarung vom 7. Januar 2005 über die
 Aufsicht sowie die Bewilligung und Ertragsverwendung von interkantonal
 oder gesamtschweizerisch durchgeführten Lotterien und Wetten;
-gestützt auf die 9. Interkantonale Vereinbarung über die Gesellschaft der
-Loterie Romande vom 18. November 2005;
-gestützt auf das Gesetz vom 22. September 1982 betreffend die Dauer der
-öffentlichen Nebenämter;
+gestützt auf die 9. Interkantonale Vereinbarung über die Gesellschaft der Loterie Romande vom 18. November 2005;
+gestützt auf das Gesetz vom 22. September 1982 betreffend die Dauer der öffentlichen Nebenämter;
 gestützt auf das Lotteriegesetz vom 14. Dezember 2000;
-gestützt auf die Statuten der Gesellschaft der Loterie Romande vom 29.
-Mai 2008;
+gestützt auf die Statuten der Gesellschaft der Loterie Romande vom 29. Mai
+2008;
 auf Antrag der Direktion für Erziehung, Kultur und Sport,
 
 beschliesst:
-1. KAPITEL
+1
+
 Allgemeine Bestimmungen
+
 Art. 1
 Anwendungsbereich
+1
 Diese Verordnung regelt die Verteilung des Anteils des Kantons Freiburg
-am Nettogewinn der Gesellschaft der Loterie Romande zugunsten des
-Sports.
+am Nettogewinn der Gesellschaft der Loterie Romande zugunsten des Sports.
+Art. 2
+Verwendung der Gewinne
+1
+Die Nettogewinne der Gesellschaft der Loterie Romande zugunsten des
+Sports werden ausschliesslich für die Sporterziehung der Jugend sowie für
+die Förderung gemeinnütziger sportlicher Aktivitäten und Sportanlagen verwendet.
 
 1
 
 Nettogewinn der Loterie Romande zugunsten des Sports – V
 
-Art. 2
-
 463.11
 
-Verwendung der Gewinne
-
-1 Die Nettogewinne der Gesellschaft der Loterie Romande zugunsten des
-
-Sports werden ausschliesslich für die Sporterziehung der Jugend sowie für
-die Förderung gemeinnütziger sportlicher Aktivitäten und Sportanlagen
-verwendet.
-2 Sie dürfen nur dazu dienen, gemeinnützige Tätigkeiten zu ermöglichen
-oder zu erleichtern.
-3 Sie dürfen auf keinen Fall zur Erfüllung öffentlich-rechtlicher gesetzlicher
+Sie dürfen nur dazu dienen, gemeinnützige Tätigkeiten zu ermöglichen oder
+zu erleichtern.
+3
+Sie dürfen auf keinen Fall zur Erfüllung öffentlich-rechtlicher gesetzlicher
 Verpflichtungen verwendet werden (Art. 5 des Bundesgesetzes vom 8. Juni
 1923 betreffend die Lotterien und die gewerbsmässigen Wetten).
+2
+
 Art. 3
 Gemeinnützigkeit
-1 Gemeinnützig im Sinne von Artikel 2 Abs. 1 sind die nicht
-gewinnorientierten sportlichen Aktivitäten von Vereinen, Verbänden, Klubs
-und anderen Institutionen, die, ohne einen Meinungs-, Ideologie- und
-Glaubenszwang auszuüben, dem Gemeinwohl dienen.
-2 Gemeinnützig sind Sportanlagen, die für alle oder einen Teil der
-Bevölkerung zugänglich sind und nicht ausschliesslich oder überwiegend
-kommerziellen und/oder touristischen Zwecken dienen.
+1
+Gemeinnützig im Sinne von Artikel 2 Abs. 1 sind die nicht gewinnorientierten sportlichen Aktivitäten von Vereinen, Verbänden, Klubs und anderen
+Institutionen, die, ohne einen Meinungs–, Ideologie– und Glaubenszwang
+auszuüben, dem Gemeinwohl dienen.
+2
+Gemeinnützig sind Sportanlagen, die für alle oder einen Teil der Bevölkerung zugänglich sind und nicht ausschliesslich oder überwiegend kommerziellen und/oder touristischen Zwecken dienen.
 Art. 4
-
 Bestimmungszweck der Gewinne
-
-1 Die Nettogewinne der Gesellschaft der Loterie Romande zugunsten des
-
+1
+Die Nettogewinne der Gesellschaft der Loterie Romande zugunsten des
 Sports werden unter Vorbehalt von Artikel 3 namentlich zur Unterstützung
 folgender Bereiche ausgerichtet:
 a) Freiwilliger Schulsport;
 b) Freizeitsport;
-c) Leistungssport, vorrangig Förderung des leistungsorientierten
-Nachwuchssports;
+c) Leistungssport, vorrangig Förderung des leistungsorientierten Nachwuchssports;
 d) Sportanlagen;
 e) Sportmaterialeinkäufe;
-f) Grössere Sportveranstaltungen;
-g) Aus- und Weiterbildungskurse, Trainingslager und Intervalltrainings;
+f)
+Grössere Sportveranstaltungen;
+g) Aus– und Weiterbildungskurse, Trainingslager und Intervalltrainings;
 h) Ausserordentliche sportliche Veranstaltungen und Aktionen oder solche
 mit präventiver Zielsetzung.
-2 Im Übrigen dienen sie der Äufnung eines Reservefonds, der hauptsächlich
-für grössere Sportanlagen von regionaler, kantonaler oder nationaler
-Bedeutung bestimmt ist.
+2
+Im Übrigen dienen sie der Äufnung eines Reservefonds, der hauptsächlich
+für grössere Sportanlagen von regionaler, kantonaler oder nationaler Bedeutung bestimmt ist.
 
 2
 
 Nettogewinn der Loterie Romande zugunsten des Sports – V
 
+2
+
 463.11
 
-2. KAPITEL
 Ausführende Organe
+
 Art. 5
 Staatsrat
+1
 Der Staatsrat hat folgende Befugnisse:
 a) Er ernennt für eine Amtsperiode den Präsidenten oder die Präsidentin
 und die weiteren Mitglieder der kantonalen Kommission der Loterie
 Romande für den Sport (LoRo-Sport-Kommission). Er achtet dabei auf
 eine gleichmässige Vertretung der betroffenen Kreise des Kantons.
-b) Er genehmigt das Organisationsreglement der LoRo-SportKommission.
+b) Er genehmigt das Organisationsreglement der LoRo-Sport-Kommission.
 c) Er sorgt für die Einhaltung des Bundesgesetzes vom 8. Juni 1923
 betreffend die Lotterien und die gewerbsmässigen Wetten sowie dieser
 Verordnung durch die LoRo-Sport-Kommission.
-d) Er prüft die ihm von der LoRo-Sport-Kommission unterbreiteten
-Vorschläge über die Verteilung der Nettogewinne der Gesellschaft der
-Loterie Romande zugunsten des Sports und bringt seinerseits
-Vorschläge und Bemerkungen an.
+d) Er prüft die ihm von der LoRo-Sport-Kommission unterbreiteten Vorschläge über die Verteilung der Nettogewinne der Gesellschaft der Loterie Romande zugunsten des Sports und bringt seinerseits Vorschläge
+und Bemerkungen an.
 e) Er genehmigt in einem Beschluss die von der LoRo-Sport-Kommission
 getroffenen Verteilungsentscheide.
 Art. 6
 
-Kantonale Kommission der Loterie Romande für den Sport
-a) Organisation
-1 Der LoRo-Sport-Kommission gehören an eine Präsidentin oder ein
-Präsident und vier Mitglieder, von denen zwei die kantonale
-Dachorganisation der Sportverbände vertreten. Zwei weitere Mitglieder
-vertreten das Amt für Sport und das Hochbauamt; sie haben beratende
-Stimme.
-2 Die LoRo-Sport-Kommission organisiert sich in den Grenzen dieser
-Verordnung selbst.
-3 Sie gibt sich ein Organisationsreglement, das sie dem Staatsrat zur
-Genehmigung vorlegt.
+Kantonale Kommission der Loterie Romande für den Sport – Organisation
+1
+Der LoRo-Sport-Kommission gehören an eine Präsidentin oder ein Präsident und vier Mitglieder, von denen zwei die kantonale Dachorganisation der
+Sportverbände vertreten. Zwei weitere Mitglieder vertreten das Amt für Sport
+und das Hochbauamt; sie haben beratende Stimme.
+2
+Die LoRo-Sport-Kommission organisiert sich in den Grenzen dieser Verordnung selbst.
+3
+Sie gibt sich ein Organisationsreglement, das sie dem Staatsrat zur Genehmigung vorlegt.
 Art. 7
 
-b) Befugnisse
-
+Kantonale Kommission der Loterie Romande für den Sport – Befugnisse
+1
 Die LoRo-Sport-Kommission hat folgende Befugnisse:
 a) Sie erlässt für jeden Bereich nach Artikel 4 Abs. 1 Richtlinien, die die
 Kriterien für die Zuteilung der Beiträge regeln.
 b) Sie prüft die Beitragsgesuche, die an sie gerichtet werden.
-
+c) Sie unterbreitet dem Staatsrat Vorschläge zur Entscheidung über die
+Gesuche.
 3
 
 Nettogewinn der Loterie Romande zugunsten des Sports – V
 
+d)
+e)
+f)
+g)
+
 463.11
 
-c) Sie unterbreitet dem Staatsrat Vorschläge zur Entscheidung über die
-Gesuche.
-d) Sie prüft die vom Staatsrat auf diese Vorschläge gemachten
-Anregungen und Einwendungen.
-e) Sie entscheidet über die geprüften Beitragsgesuche.
-f) Sie kontrolliert die Verwendung der gewährten Beiträge.
-g) Sie entscheidet über die Aufhebung und die Rückzahlung von
-Beiträgen, die ihre Rechtfertigung verloren haben.
+Sie prüft die vom Staatsrat auf diese Vorschläge gemachten Anregungen und Einwendungen.
+Sie entscheidet über die geprüften Beitragsgesuche.
+Sie kontrolliert die Verwendung der gewährten Beiträge.
+Sie entscheidet über die Aufhebung und die Rückzahlung von Beiträgen, die ihre Rechtfertigung verloren haben.
+
 Art. 8
-c) Arbeitsweise
-1 Soweit die vorliegende Verordnung nichts Abweichendes bestimmt, gilt
-das Reglement über die Organisation und die Arbeitsweise der
-Kommissionen des Staates für die LoRo-Sport-Kommission sinngemäss.
-2 Die Betriebskosten der LoRo-Sport-Kommission werden aus dem Anteil
-des Kantons Freiburg am Nettogewinn der Gesellschaft der Loterie
-Romande zugunsten des Sports gedeckt.
+
+Kantonale Kommission der Loterie Romande für den Sport –
+Arbeitsweise
+1
+Soweit die vorliegende Verordnung nichts Abweichendes bestimmt, gilt das
+Reglement über die Organisation und die Arbeitsweise der Kommissionen
+des Staates für die LoRo-Sport-Kommission sinngemäss.
+2
+Die Betriebskosten der LoRo-Sport-Kommission werden aus dem Anteil
+des Kantons Freiburg am Nettogewinn der Gesellschaft der Loterie Romande
+zugunsten des Sports gedeckt.
 Art. 9
-d) Rechnungsprüfung
-Die Rechnung der LoRo-Sport-Kommission wird jedes Jahr vom
-Finanzinspektorat geprüft.
+
+Kantonale Kommission der Loterie Romande für den Sport –
+Rechnungsprüfung
+1
+Die Rechnung der LoRo-Sport-Kommission wird jedes Jahr vom Finanzinspektorat geprüft.
 Art. 10
-e) Jahresbericht
+
+Kantonale Kommission der Loterie Romande für den Sport –
+Jahresbericht
+1
 Die LoRo-Sport-Kommission verfasst zuhanden des Staatsrats jedes Jahr
 einen Tätigkeitsbericht, der namentlich folgende Informationen enthält:
 a) die Namen der Empfängerinnen oder der Empfänger sowie die Höhe
@@ -175,141 +181,244 @@ b) die Art der unterstützten Aktivitäten und Projekte;
 c) die Verwendung und den Stand des Reservefonds;
 d) den Bericht des Finanzinspektorats.
 Art. 11
-
 Finanzverwaltung
-
-1 Die dem Kanton aus dem Gewinn der Loterie Romande zufliessenden
-
-Gelder zugunsten des Sports werden nach Abzug der Gebühren auf einem
-von der Finanzverwaltung verwalteten besonderen Konto zur Verfügung
-der LoRo-Sport-Kommission gehalten.
-2 Die Finanzverwaltung verwaltet ebenfalls den Reservefonds.
+1
+Die dem Kanton aus dem Gewinn der Loterie Romande zufliessenden Gelder zugunsten des Sports werden nach Abzug der Gebühren auf einem von
+der Finanzverwaltung verwalteten besonderen Konto zur Verfügung der
+LoRo-Sport-Kommission gehalten.
+2
+Die Finanzverwaltung verwaltet ebenfalls den Reservefonds.
 
 4
 
 Nettogewinn der Loterie Romande zugunsten des Sports – V
 
+3
+
 463.11
 
-3. KAPITEL
 Verfahren für Beitragsgesuche
+
 Art. 12
-
-Beitragsgesuche
-a) Grundsätze
-1 Beitragsgesuche müssen schriftlich an die LoRo-Sport-Kommission
-gerichtet werden.
+Beitragsgesuche – Grundsätze
+1
+Beitragsgesuche müssen schriftlich an die LoRo-Sport-Kommission gerichtet werden.
 2
-Sie können von Vereinen, Verbänden, Klubs und weiteren
-gemeinnützigen Institutionen eingereicht werden. Schulen können Gesuche
-für den freiwilligen Schulsport einreichen.
-3 Mit dem Gesuch müssen alle sachdienlichen Belege eingereicht werden,
-namentlich Statuten, Stiftungsurkunde, Liste der Vorstandsmitglieder,
-Mitgliederliste, genehmigte Jahresrechnung mit dem Revisionsbericht,
-angenommenes Budget, Kostenvoranschläge und Finanzierungsplan.
-4 Es besteht kein Rechtsanspruch auf einen Beitrag.
+Sie können von Vereinen, Verbänden, Klubs und weiteren gemeinnützigen
+Institutionen eingereicht werden. Schulen können Gesuche für den freiwilligen Schulsport einreichen.
+3
+Mit dem Gesuch müssen alle sachdienlichen Belege eingereicht werden, namentlich Statuten, Stiftungsurkunde, Liste der Vorstandsmitglieder, Mitgliederliste, genehmigte Jahresrechnung mit dem Revisionsbericht, angenommenes Budget, Kostenvoranschläge und Finanzierungsplan.
+4
+Es besteht kein Rechtsanspruch auf einen Beitrag.
 Art. 13
-
-b) Unzulässige Gesuche
-
+Beitragsgesuche – Unzulässige Gesuche
 1
-
-Auf Gesuche einer Privatperson oder einer Personengruppe ohne
-Rechtspersönlichkeit wird nicht eingetreten.
-2 Auf Gesuche für eine Defizitgarantie wird nicht eingetreten.
+Auf Gesuche einer Privatperson oder einer Personengruppe ohne Rechtspersönlichkeit wird nicht eingetreten.
+2
+Auf Gesuche für eine Defizitgarantie wird nicht eingetreten.
 Art. 14
-
-c) Fristen
-
+Beitragsgesuche – Fristen
 1
-
-Die LoRo-Sport-Kommission verteilt die Beiträge vierteljährlich. Die
-Beitragsgesuche müssen jeweils vor Ende Februar, Mai, August oder
-November eingereicht werden.
-2 Beitragsgesuche, die beim Ablauf dieser Fristen unvollständig sind,
-werden erst im darauf folgenden Quartal behandelt.
+Die LoRo-Sport-Kommission verteilt die Beiträge vierteljährlich. Die Beitragsgesuche müssen jeweils vor Ende Januar, April, Juli oder Oktober eingereicht werden.
+2
+Beitragsgesuche, die beim Ablauf dieser Fristen unvollständig sind, werden
+erst im darauf folgenden Quartal behandelt.
 Art. 15
-
-d) Erneute Einreichung eines Gesuches
-
+Beitragsgesuche – Erneute Einreichung eines Gesuches
+1
 Wer einen Beitrag erhalten hat, kann im gleichen Jahr in der Regel kein
 neues Gesuch stellen.
 Art. 16
-
-Prüfung der Gesuche
-a) Zusätzliche Angaben
+Prüfung der Gesuche – Zusätzliche Angaben
+1
 Wer ein Beitragsgesuch gestellt hat, kann von der LoRo-Sport-Kommission
 jederzeit aufgefordert werden, die gelieferten Angaben zu vervollständigen.
 Art. 17
-
-b) Anhörung der Amtsstellen
-
+Prüfung der Gesuche – Anhörung der Amtsstellen
+1
 Die LoRo-Sport-Kommission prüft die ihr unterbreiteten Beitragsgesuche
 und gibt den betroffenen Amtsstellen die Möglichkeit zur Stellungnahme.
+
 5
 
 Nettogewinn der Loterie Romande zugunsten des Sports – V
 
-Art. 18
-
 463.11
 
+Art. 18
 Übermittlung der Vorschläge
-
-Hat die LoRo-Sport-Kommission die Prüfung der Gesuche, auf die
-einzutreten ist, abgeschlossen, so teilt sie der Direktion für Erziehung,
-Kultur und Sport zuhanden des Staatsrats die vorgeschlagenen Entscheide
-mit.
+1
+Hat die LoRo-Sport-Kommission die Prüfung der Gesuche, auf die einzutreten ist, abgeschlossen, so teilt sie der Direktion für Erziehung, Kultur und
+Sport zuhanden des Staatsrats die vorgeschlagenen Entscheide mit.
 Art. 19
 Entscheid
-1 Die LoRo-Sport-Kommission entscheidet nach Kenntnisnahme allfälliger
-Anregungen und Einwendungen des Staatsrats über die vollständige oder
-teilweise Annahme oder Ablehnung des Beitragsgesuches.
-2 Die von der LoRo-Sport-Kommission getroffenen und vom Staatsrat
-genehmigten Entscheide sind endgültig. Sie sind nicht auf dem Rechtsweg
-anfechtbar.
-4. KAPITEL
+1
+Die LoRo-Sport-Kommission entscheidet nach Kenntnisnahme allfälliger
+Anregungen und Einwendungen des Staatsrats über die vollständige oder teilweise Annahme oder Ablehnung des Beitragsgesuches.
+2
+Die von der LoRo-Sport-Kommission getroffenen und vom Staatsrat genehmigten Entscheide sind endgültig. Sie sind nicht auf dem Rechtsweg anfechtbar.
+4
+
 Reservefonds
+
 Art. 20
-
 Äufnung des Reservefonds
-
-1 Es wird ein Reservefonds eingerichtet, der hauptsächlich für Beiträge an
-
-grössere Sportanlagen von regionaler, kantonaler oder nationaler
-Bedeutung bestimmt ist.
-2 Er wird jährlich mit einem Betrag von mindestens 5 % des Nettogewinns
+1
+Es wird ein Reservefonds eingerichtet, der hauptsächlich für Beiträge an
+grössere Sportanlagen von regionaler, kantonaler oder nationaler Bedeutung
+bestimmt ist.
+2
+Er wird jährlich mit einem Betrag von mindestens 5 % des Nettogewinns
 der Gesellschaft der Loterie Romande zugunsten des Sports gespeist.
 Art. 21
-
 Verwendung der Mittel des Reservefonds
-
-1 Die LoRo-Sport-Kommission muss Beiträge aus dem Reservefonds von
-
+1
+Die LoRo-Sport-Kommission muss Beiträge aus dem Reservefonds von
 dossierspezifischen Gewährungsbedingungen abhängig machen.
-2 Es besteht kein Rechtsanspruch auf einen Beitrag aus dem Reservefonds.
-3 Für die Genehmigung von Beiträgen aus dem Reservefonds von unter
-
-50 000 Franken ist die Direktion für Erziehung, Kultur und Sport zuständig,
-von Beiträgen ab 50 000 Franken der Staatsrat.
-5. KAPITEL
-Schlussbestimmungen
+2
+Es besteht kein Rechtsanspruch auf einen Beitrag aus dem Reservefonds.
+3
+Für die Genehmigung von Beiträgen aus dem Reservefonds von unter
+50'000 Franken ist die Direktion für Erziehung, Kultur und Sport zuständig,
+von Beiträgen ab 50'000 Franken der Staatsrat.
+5 Schlussbestimmungen
 Art. 22
-
 Aufhebung bisherigen Rechts
-
+1
 Das Reglement vom 15. Februar 2005 über die Verteilung der Sport-TotoGelder (SGF 463.11) wird aufgehoben.
+Art. 23
+1
+
+Inkrafttreten
+
+Diese Verordnung tritt am 1. Januar 2011 in Kraft.
 
 6
 
 Nettogewinn der Loterie Romande zugunsten des Sports – V
 
-Art. 23
-
 463.11
 
-Inkrafttreten
+Änderungstabelle – Nach Beschlussdatum
+Beschluss
+29.06.2010
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
 
-Diese Verordnung tritt am 1. Januar 2011 in Kraft.
+Berührtes Element
+Erlass
+Art. 7
+Abschnitt 3
+Art. 12
+Art. 14
+Art. 15
+Art. 16
+Art. 17
+Art. 19
+Art. 21
+
+Änderungstyp
+Grunderlass
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+
+Inkrafttreten
+01.01.2011
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+
+Quelle (ASF seit 2002)
+2010_074
+2015_131
+2015_131
+2015_131
+2015_131
+2015_131
+2015_131
+2015_131
+2015_131
+2015_131
+
+Inkrafttreten
+01.01.2011
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+
+Quelle (ASF seit 2002)
+2010_074
+2015_131
+2015_131
+2015_131
+2015_131
+2015_131
+2015_131
+2015_131
+2015_131
+2015_131
+
+Änderungstabelle – Nach Artikel
+Berührtes Element
+Erlass
+Art. 7
+Abschnitt 3
+Art. 12
+Art. 14
+Art. 15
+Art. 16
+Art. 17
+Art. 19
+Art. 21
+
+Änderungstyp
+Grunderlass
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+
+Beschluss
+29.06.2010
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
 
 7
