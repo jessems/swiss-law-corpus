@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/712"
 title: "Ordinanza del 23 ottobre 2013 sul coordinamento dei controlli delle aziende agricole (OCoC)"
 short: "OCoC"
 lang: "it"
-version: "2014-04-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/712/20140423/it/pdf-a/fedlex-data-admin-ch-eli-cc-2013-712-20140423-it-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/712/20160101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2013-712-20160101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sul coordinamento dei controlli delle aziende agricole
 910.15
 
 (OCoC)
-del 23 ottobre 2013 (Stato 23 aprile 2014)
+del 23 ottobre 2013 (Stato 1° gennaio 2016)
 
 Il Consiglio federale svizzero,
 visto l’articolo 32 capoverso 3 della legge del 16 dicembre 20051 sulla protezione
@@ -28,6 +28,7 @@ visti gli articoli 177 e 181 capoverso 1bis della legge del 29 aprile 19984
 sull’agricoltura;
 visto l’articolo 53 capoverso 1 della legge del 1° luglio 19665 sulle epizoozie,
 ordina:
+
 Art. 1
 
 Oggetto e campo d’applicazione
@@ -95,7 +96,7 @@ RS 814.201
 
 910.15
 
-Agricoltura
+Promovimento dell’agricoltura in generale
 
 h.
 
@@ -143,8 +144,7 @@ controlli di base che non richiedono la presenza del gestore;
 b.
 
 controlli di base relativi ai seguenti tipi di pagamenti diretti:
-1. contributi per la biodiversità per la qualità dei livelli II e III nonché per
-l’interconnessione,
+1.16 contributi per la biodiversità per la qualità del livello II e per l’interconnessione,
 2. contributo per la qualità del paesaggio,
 3. contributi per l’efficienza delle risorse.
 
@@ -159,16 +159,18 @@ Controlli supplementari
 
 dei rischi delle singole aziende. I rischi sono determinati segnatamente sulla base dei
 seguenti criteri:
-
 13
 14
 15
+16
 
 2
 
 RS 910.13
 RS 910.17
 RS 916.310
+Nuovo testo giusta il n. I dell’O del 28 ott. 2015, in vigore dal 1° gen. 2016
+(RU 2015 4517).
 
 Coordinamento dei controlli delle aziende agricole. O
 
@@ -198,19 +200,19 @@ rispettivo controllo di base.
 2 Oltre ai controlli di base di cui all’articolo 3 e ai controlli di cui al capoverso 1
 
 vengono svolti controlli su aziende scelte in maniera aleatoria.
-3 Per i contributi per la biodiversità per la qualità dei livelli II e III, ogni anno in
+3 Per i contributi per la biodiversità per la qualità del livello II, ogni anno in almeno
 
-almeno l’1 per cento delle aziende notificate vengono svolti controlli ai sensi dei
-capoversi 1 e 2. È verificato il rispetto degli oneri di gestione su una serie di superfici notificate.
+l’1 per cento delle aziende notificate vengono svolti controlli ai sensi dei capoversi 1
+e 2. È verificato il rispetto degli oneri di gestione su una serie di superfici notificate.17
 4 Per le aziende i cui prodotti sono certificati secondo l’ordinanza del 22 settembre
 
-199716 sull’agricoltura biologica, nella determinazione dei controlli di base ai sensi
+199718 sull’agricoltura biologica, nella determinazione dei controlli di base ai sensi
 dell’articolo 3 e dei controlli supplementari ai sensi dei capoversi 1 e 2, devono
 essere altresì considerate le disposizioni dell’articolo 30 dell’ordinanza sull’agricoltura biologica.
 Art. 5
 
-Normativa applicabile a piccole aziende e alle aziende
-di acquacoltura e di apicoltura
+Normativa applicabile a piccole aziende e alle aziende di
+acquacoltura e di apicoltura
 
 Le disposizioni degli articoli 3 e 4 non si applicano alle aziende con meno di 0,25
 unità standard di manodopera e con meno di 3 unità di bestiame grosso, nonché alle
@@ -229,37 +231,36 @@ L’autorità cantonale d’esecuzione deve vigilare sull’adempimento delle di
 contrattuali e garantire che le prescrizioni federali sullo svolgimento dei controlli
 siano rispettate.
 
-2 Gli organi di diritto privato, conformemente all’ordinanza del 17 giugno 199617
+2 Gli organi di diritto privato, conformemente all’ordinanza del 17 giugno 199619
 
 sull’accreditamento e sulla designazione, devono essere accreditati secondo la
 norma «SN EN ISO/IEC 17020 Criteri generali per il funzionamento dei vari tipi di
-organismi che effettuano attività di ispezione»18. Essa non si applica per il controllo
-relativo ai dati sulle superfici, ai contributi per singole colture e ai seguenti tipi di
-pagamenti diretti:
-16
+organismi che effettuano attività di ispezione»20. Essa non si applica per il controllo
 17
 18
+19
+20
 
+Nuovo testo giusta il n. I dell’O del 28 ott. 2015, in vigore dal 1° gen. 2016
+(RU 2015 4517).
 RS 910.18
 RS 946.512
-La norma citata può essere consultata e ottenuta presso l’Associazione svizzera di normalizzazione (SNV), Bürglistrasse 29, 8400 Winterthur, www.snv.ch.
+La norma citata può essere consultata e ottenuta presso l’Associazione svizzera di normalizzazione (SNV), Bürglistrasse 29, 8400 Winterthur, www.snv.ch
 
 3
 
 910.15
 
-Agricoltura
+Promovimento dell’agricoltura in generale
 
+relativo ai dati sulle superfici, ai contributi per singole colture e ai seguenti tipi di
+pagamenti diretti:
 a.
 
 contributo per la produzione estensiva di cereali, girasoli, leguminose e
 colza;
 
-b.
-
-contributi per la biodiversità per la qualità dei livelli II e III nonché per
-l’interconnessione;
-
+b.21 contributi per la biodiversità per la qualità del livello II e per l’interconnessione;
 c.
 
 contributo per la qualità del paesaggio;
@@ -268,11 +269,7 @@ d.
 
 contributi per l’efficienza delle risorse.
 
-3 I controlli dei requisiti specifici per il contributo per l’agricoltura biologica devono
-
-essere eseguiti da un ente di certificazione accreditato conformemente agli articoli 28 e 29 dell’ordinanza del 22 settembre 199719 sull’agricoltura biologica. Ciò
-vale anche per i controlli in aziende con un contributo per l’agricoltura biologica, i
-cui prodotti non sono tuttavia certificati secondo l’ordinanza sull’agricoltura biologica.
+3 ...22
 4 Inoltre sono determinanti eventuali altre disposizioni sull’accreditamento nelle basi
 
 giuridiche rilevanti per ciascun settore.
@@ -314,11 +311,14 @@ L’Ufficio federale dell’agricoltura sorveglia l’esecuzione della presente 
 collaborazione con l’Ufficio federale della sicurezza alimentare e di veterinaria,
 l’Ufficio federale dell’ambiente e l’Unità federale per la filiera alimentare.
 
-19
+21
+22
 
 4
 
-RS 910.18
+Nuovo testo giusta il n. I dell’O del 28 ott. 2015, in vigore dal 1° gen. 2016
+(RU 2015 4517).
+Abrogato dal n. I dell’O del 28 ott. 2015, con effetto dal 1° gen. 2016 (RU 2015 4517).
 
 Coordinamento dei controlli delle aziende agricole. O
 
@@ -328,7 +328,7 @@ Art. 9
 
 Abrogazione e modifica di altri atti normativi
 
-1 L’ordinanza del 26 ottobre 201120 sul coordinamento dei controlli è abrogata.
+1 L’ordinanza del 26 ottobre 201123 sul coordinamento dei controlli è abrogata.
 2 La modifica degli altri atti normativi è disciplinata nell’allegato 3.
 
 Art. 10
@@ -337,7 +337,7 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2014.
 
-20
+23
 
 [RU 2011 5297, 2012 6407 all. 2 n. 1]
 
@@ -345,13 +345,13 @@ La presente ordinanza entra in vigore il 1° gennaio 2014.
 
 910.15
 
-Agricoltura
+Promovimento dell’agricoltura in generale
 
-Allegato 1
+Allegato 124
 (art. 2 cpv. 1 e 3 cpv. 1)
 
-Settori assoggettati a controlli di base e frequenza dei controlli
-di base
+Settori assoggettati a controlli di base e frequenza dei controlli di
+base
 1. Sicurezza alimentare, salute degli animali e protezione degli animali
 Settore
 
@@ -362,8 +362,9 @@ aziende
 aziende
 annuali d’estivazione
 
-1.1 Igiene nella produzione
-primaria vegetale
+1.1 Igiene nella produzione primaria Ordinanza del 23 novembre
+vegetale
+200525 concernente la produzione primaria
 
 4
 
@@ -383,7 +384,7 @@ primaria
 Ordinanza del 23 novembre 2005
 concernente la produzione
 primaria
-Ordinanza del 20 ottobre 201022
+Ordinanza del 20 ottobre 201026
 sul controllo del latte
 
 4
@@ -392,7 +393,7 @@ sul controllo del latte
 
 1.4 Medicamenti veterinari
 
-Ordinanza del 18 agosto 200423
+Ordinanza del 18 agosto 200427
 sui medicamenti veterinari
 
 4
@@ -401,56 +402,36 @@ sui medicamenti veterinari
 
 1.5 Salute animale ed epizoozie
 
-Ordinanza del 27 giugno 199524
+Ordinanza del 27 giugno 199528
 sulle epizoozie
 
 4
 
 8
 
-1.625 Traffico di animali ed effettivi Ordinanza BDTA del 26 ottobre
+1.629 Traffico di animali ed effettivi Ordinanza BDTA del 26 ottobre
 di bovini*
-201126
-Ordinanza del 23 ottobre 201327
+201130
+Ordinanza del 23 ottobre 201331
 sui pagamenti diretti (OPD)
 
 4
 
 8
 
-Ordinanza del 23 aprile 200828
-sulla protezione degli animali
-OPD
-Ordinanza del 31 ottobre 201229
-sull’allevamento di animali
-
-4
-
-8
-
-1.7 Protezione degli animali
-(anche come parte della prova che
-le esigenze ecologiche sono
-rispettate e come condizione
-relativa ai contributi per la
-conservazione della razza Franches
-Montagnes)
-
-21
-22
-23
 24
 25
 26
 27
 28
 29
+30
+31
 
 6
 
-Ordinanza del 23 novembre
-200521 concernente la produzione primaria
-
+Aggiornato dal n. II cpv. 1 dell’O del 28 ott. 2015, in vigore dal 1° gen. 2016
+(RU 2015 4517).
 RS 916.020
 RS 916.351.0
 RS 812.212.27
@@ -458,12 +439,33 @@ RS 916.401
 Correzione del 23 apr. 2014 (RU 2014 951).
 RS 916.404.1
 RS 910.13
-RS 455.1
-RS 916.310
 
 910.15
 
 Coordinamento dei controlli delle aziende agricole. O
+
+Settore
+
+Ordinanza
+
+Periodo in anni per le
+aziende
+aziende
+annuali d’estivazione
+
+1.7 Protezione degli animali (anche Ordinanza del 23 aprile 200832
+come parte della prova che le esigenze sulla protezione degli animali
+ecologiche sono rispettate e come
+OPD
+condizione relativa ai contributi per la
+33
+conservazione della razza Franches Ordinanza del 31 ottobre 2012
+sull’allevamento di animali
+Montagnes)
+
+4
+
+8
 
 2. Ambiente
 Settore
@@ -475,12 +477,12 @@ aziende
 aziende
 annuali d’estivazione
 
-2.1 Protezione delle acque
-Ordinanza del 28 ottobre 199830
-(senza controllo della tenuta stagna sulla protezione delle acque
-degli impianti di deposito per il
-concime aziendale e il digestato
-liquido secondo l’art. 28 cpv. 2 lett. b)
+2.1 Protezione delle acque (senza
+Ordinanza del 28 ottobre 199834
+controllo della tenuta stagna degli
+sulla protezione delle acque
+impianti di deposito per il concime
+aziendale e il digestato liquido secondo l’art. 28 cpv. 2 lett. b)
 
 4
 
@@ -513,20 +515,16 @@ OPD
 
 8
 
-3.3 Prova che le esigenze
-ecologiche sono rispettate
+3.3 Prova che le esigenze ecologiche OPD
+sono rispettate
 (senza protezione degli animali)
-
-OPD
 
 4
 
 –
 
-3.4 Contributi per il paesaggio
-rurale: contributo d’estivazione
-
-OPD
+3.4 Contributi per il paesaggio rurale: OPD
+contributo d’estivazione
 
 –
 
@@ -550,14 +548,30 @@ OPD
 
 8
 
-3.7 Contributi per la biodiversità:
-qualità del livello III*
+3.7 ...
 
-OPD
+32
+33
+34
 
-8
+RS 455.1
+RS 916.310
+RS 814.201
 
-–
+7
+
+910.15
+
+Settore
+
+Promovimento dell’agricoltura in generale
+
+Ordinanza
+
+Periodo in anni per le
+aziende
+aziende
+annuali d’estivazione
 
 3.8 Contributi per la biodiversità:
 interconnessione*
@@ -568,8 +582,8 @@ OPD
 
 –
 
-3.9 Contributo per la qualità
-del paesaggio
+3.9 Contributo per la qualità del
+paesaggio
 
 OPD
 
@@ -586,33 +600,14 @@ OPD
 
 –
 
-3.11 Contributi per i sistemi di
 OPD
+3.11 Contributi per i sistemi di
 produzione: produzione estensiva di
 cereali, girasoli, leguminose e colza*
 
 4
 
 –
-
-30
-
-RS 814.201
-
-7
-
-910.15
-
-Settore
-
-Agricoltura
-
-Ordinanza
-
-Periodo in anni per le
-aziende
-aziende
-annuali d’estivazione
 
 3.12 Contributi per i sistemi di
 produzione: produzione di latte e
@@ -633,31 +628,29 @@ OPD
 
 –
 
-3.14 Contributi per l’efficienza
-delle risorse: procedimenti di
-spandimento a basse emissioni
-
-OPD
+3.14 Contributi per l’efficienza delle OPD
+risorse: procedimenti di spandimento a
+basse emissioni
 
 4
 
 –
 
-3.15 Contributi per l’efficienza
-delle risorse: lavorazione rispettosa
-del suolo
-
-OPD
+3.15 Contributi per l’efficienza delle OPD
+risorse: lavorazione rispettosa del
+suolo
 
 4
 
 –
 
-3.16 Contributi per l’efficienza
-delle risorse: impiego di una tecnica
+3.16 Contributi per l’efficienza delle OPD
+risorse: impiego di una tecnica
 d’applicazione precisa
 
-OPD
+4
+
+–
 
 4
 
@@ -665,16 +658,12 @@ OPD
 
 3.17 Contributi per singole colture*
 
-Ordinanza del 23 ottobre 201331
+Ordinanza del 23 ottobre 201335
 sui contributi per singole colture
-
-4
-
-–
 
 * Cfr. istruzioni per i controlli di base nell’allegato 2.
 
-31
+35
 
 8
 
@@ -684,13 +673,13 @@ RS 910.17
 
 Coordinamento dei controlli delle aziende agricole. O
 
-Allegato 2
+Allegato 236
 (art. 2 cpv. 2)
 
-Istruzioni per i controlli di base degli effettivi di animali,
-dei dati sulle superfici, delle superfici con contributi per singole
-colture o con un contributo per la produzione estensiva nonché
-delle superfici per la promozione della biodiversità
+Istruzioni per i controlli di base degli effettivi di animali, dei dati
+sulle superfici, delle superfici con contributi per singole colture o
+con un contributo per la produzione estensiva nonché delle
+superfici per la promozione della biodiversità
 1. Controlli di base degli effettivi di animali
 1.1 Effettivi di bovini: le eventuali differenze tra gli effettivi presenti in loco e quelli
 secondo l’attuale lista degli animali della banca sul traffico di animali vanno chiarite
@@ -699,8 +688,8 @@ e documentate.
 presenti in loco e quelli dichiarati nella domanda (effettivo al giorno di riferimento
 ed effettivo medio) vanno chiarite e documentate. La verifica comprende tutti gli
 effettivi di animali dell’azienda (senza bovini).
-2. Controlli di base dei dati sulle superfici, delle superfici con contributi
-per singole colture o con un contributo per la produzione estensiva
+2. Controlli di base dei dati sulle superfici, delle superfici con contributi per
+singole colture o con un contributo per la produzione estensiva
 2.1 Dati sulle superfici: la posizione e le dimensioni delle superfici nonché le colture dichiarate vanno verificate in loco. La verifica comprende tutte o parte delle
 superfici aziendali.
 2.2 Superfici con contributi per singole colture: le colture dichiarate e il rispetto
@@ -714,32 +703,47 @@ delle superfici notificate per tali contributi.
 3.1 SPB con contributo per la qualità del livello I: il rispetto delle condizioni e
 degli oneri di gestione va verificato in loco. La verifica avviene su una serie di
 superfici selezionate per ogni tipo di SPB ai sensi dell’articolo 52 dell’ordinanza del
-23 ottobre 201332 sui pagamenti diretti.
+23 ottobre 201337 sui pagamenti diretti.
 3.2 SPB con contributo per la qualità del livello II: la qualità di tutte le superfici
 notificate per questo contributo va valutata in loco;
-3.3 SPB con contributo per la qualità del livello III: la qualità di tutte le superfici
-notificate per questo contributo va valutata in loco;
-3.4 SPB con contributo per l’interconnessione: il rispetto delle condizioni e degli
-oneri di gestione va verificato in loco. La verifica avviene su tutte le superfici notificate per questo contributo.
-32
+3.3 ...
 
+36
+37
+
+Aggiornato dal n. II cpv. 2 dell’O del 28 ott. 2015, in vigore dal 1° gen. 2016
+(RU 2015 4517).
 RS 910.13
 
 9
 
 910.15
 
-Agricoltura
+Promovimento dell’agricoltura in generale
 
+3.4 SPB con contributo per l’interconnessione: il rispetto delle condizioni e degli
+oneri di gestione va verificato in loco. La verifica avviene su tutte le superfici notificate per questo contributo.
+
+10
+
+Coordinamento dei controlli delle aziende agricole. O
+
+910.15
 Allegato 3
 (art. 9 cpv. 2)
 
 Modifica di altri atti normativi
 Le ordinanze seguenti sono modificate come segue:
-…33
+…38
 
-33
-
-10
+38
 
 Le mod. possono essere consultate alla RU 2013 3867.
+
+11
+
+910.15
+
+12
+
+Promovimento dell’agricoltura in generale
