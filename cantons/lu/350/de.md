@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "350"
 title: "Gesetz über die Luzerner Polizei"
 lang: "de"
-version: "2013-10-01"
-source: "https://www.lexfind.ch/tolv/54498/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/54501/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10238"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 350
 Gesetz
 über die Luzerner Polizei
 (PolG)
-vom 27. Januar 1998 (Stand 1. Oktober 2013)
+vom 27. Januar 1998 (Stand 1. Januar 2016)
 
 Der Grosse Rat des Kantons Luzern,
 nach Einsicht in die Botschaft des Regierungsrates vom 20. Juni 1997 1, *
@@ -746,20 +746,67 @@ Nr. 350
 
 7 Gebühren
 § 32
+
+Grundsätze *
+Die Luzerner Polizei erhebt Gebühren gemäss den Bestimmungen des Gebührengesetzes vom 14. September 199312.
 1
 
-Die Luzerner Polizei erhebt Gebühren gemäss den Bestimmungen des Gebührengesetzes vom 14. September 199312.
 2
 
-Insbesondere kann sie
-a.
-für ihre Aufwendungen bei Grossveranstaltungen, die einen aufwendigen Ordnungsdienst, Verkehrsmassnahmen oder Polizeischutz erfordern, von den Veranstalterinnen und Veranstaltern eine Gebühr erheben und
-b.
-ausserordentliche Aufwendungen, die bei einem Polizeieinsatz entstehen, namentlich wenn sie vorsätzlich oder grobfahrlässig verursacht werden oder wenn sie in
-überwiegend privatem Interesse liegen, der Verursacherin oder dem Verursacher in
-Rechnung stellen.
+Insbesondere kann sie ausserordentliche Aufwendungen, die bei einem Polizeieinsatz
+entstehen, der Verursacherin oder dem Verursacher in Rechnung stellen, namentlich
+wenn diese Aufwendungen vorsätzlich oder grobfahrlässig verursacht werden oder wenn
+sie in überwiegend privatem Interesse liegen. *
+a. * …
+b. * …
 3
 Der Regierungsrat regelt das Nähere in einer Verordnung.
+
+§ 32a *
+
+Kostenersatz bei Veranstaltungen
+Bei Veranstaltungen mit kommerziellem Zweck stellt die Luzerner Polizei dem Veranstalter die Kosten des Polizeieinsatzes in Rechnung.
+1
+
+2
+
+Bei Veranstaltungen mit ganz oder teilweise ideellem Zweck stellt die Luzerner Polizei
+im Einvernehmen mit dem Justiz- und Sicherheitsdepartement je nach Anteil des ideellen Zwecks reduzierte Kosten in Rechnung. Bei Kundgebungen wird unter Vorbehalt
+von § 32b auf die Rechnungstellung verzichtet.
+3
+
+Der Regierungsrat bestimmt in der Verordnung die Anzahl Einsatzstunden, die im Rahmen der polizeilichen Grundversorgung unentgeltlich erbracht werden.
+
+§ 32b *
+
+Kostenersatz bei Veranstaltungen mit Gewaltausübung
+Bei Veranstaltungen, bei denen Gewalt an Personen oder Sachen verübt wurde, können
+dem Veranstalter und den an der Gewaltausübung beteiligten Personen zusätzlich zum
+Kostenersatz nach § 32a die Kosten des Polizeieinsatzes ab Beginn der Gewaltausübung
+in Rechnung gestellt werden.
+1
+
+2
+
+Die Kosten des Polizeieinsatzes ab Beginn der Gewaltausübung werden zu höchstens
+40 Prozent auf den Veranstalter und zu 60 Prozent auf die an der Gewaltausübung beteiligten Personen aufgeteilt.
+3
+
+Der Veranstalter wird nur kostenpflichtig, wenn er nicht über die erforderliche Bewilligung verfügt oder Bewilligungsauflagen vorsätzlich oder grobfahrlässig nicht eingehalten hat. Je nach Einhaltung der Bewilligungsauflagen ist der vom Veranstalter zu tragende Anteil zu reduzieren. Dem Veranstalter können höchstens 30 000 Franken in Rechnung gestellt werden.
+
+12
+
+SRL Nr. 680
+
+14
+
+Nr. 350
+
+4
+
+Der Anteil, der von den an der Gewaltausübung beteiligten Personen zu tragen ist, wird
+zu gleichen Teilen auf die einzelnen Personen aufgeteilt. Einer einzelnen Person können
+höchstens 30 000 Franken in Rechnung gestellt werden.
 
 8 Schlussbestimmungen
 § 33
@@ -789,13 +836,11 @@ Der Regierungsrat bestimmt das Inkrafttreten. 14
 
 Das Gesetz unterliegt dem fakultativen Referendum. 15
 
-12
 13
 14
 
 15
 
-SRL Nr. 680
 G XVII 553 (SRL Nr. 350)
 Der Regierungsrat beschloss am 2. Juli 1998 (K 1998 1759), das Gesetz mit Ausnahme der §§ 22
 und 23 und der §§ 29–31, die er auf den 1. Januar 1999 in Kraft setzte, auf den 1. August 1998 in
@@ -805,9 +850,9 @@ aufgehoben wurden, und ausgenommen die Normen betreffend die Stadtpolizei Luzern
 dem Beschluss des Regierungsrates vom 24. März 2000 (G 2000 169) auf den 15. April 2000 aufgehoben wurden.
 Die Referendumsfrist lief am 1. April 1998 unbenützt ab (K 1998 1759).
 
-14
-
 Nr. 350
+
+15
 
 Änderungstabelle - nach Paragraf
 Element
@@ -836,6 +881,12 @@ Ingress
 § 25 Abs. 2
 § 31 Abs. 2
 § 31 Abs. 3
+§ 32
+§ 32 Abs. 2
+§ 32 Abs. 2, a.
+§ 32 Abs. 2, b.
+§ 32a
+§ 32b
 
 Beschlussdatum
 27.01.1998
@@ -863,6 +914,12 @@ Beschlussdatum
 28.04.2008
 10.05.2010
 11.09.2006
+22.06.2015
+22.06.2015
+22.06.2015
+22.06.2015
+22.06.2015
+22.06.2015
 
 Inkrafttreten
 01.08.1998
@@ -890,6 +947,12 @@ Inkrafttreten
 08.02.2009
 01.01.2011
 01.01.2007
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 
 Änderung
 Erstfassung
@@ -917,6 +980,12 @@ aufgehoben
 geändert
 geändert
 geändert
+Titel geändert
+geändert
+aufgehoben
+aufgehoben
+eingefügt
+eingefügt
 
 Fundstelle G
 K 1998 262 | G 1998 233
@@ -944,10 +1013,16 @@ G 2007 342
 G 2009 19
 G 2010 129
 G 2006 277
+G 2015 229
+G 2015 229
+G 2015 229
+G 2015 229
+G 2015 229
+G 2015 229
+
+16
 
 Nr. 350
-
-15
 
 Änderungstabelle - nach Beschlussdatum
 Beschlussdatum
@@ -976,6 +1051,12 @@ Beschlussdatum
 13.12.2011
 17.06.2013
 17.06.2013
+22.06.2015
+22.06.2015
+22.06.2015
+22.06.2015
+22.06.2015
+22.06.2015
 
 Inkrafttreten
 01.08.1998
@@ -1003,6 +1084,12 @@ Inkrafttreten
 01.01.2013
 01.10.2013
 01.10.2013
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 
 Element
 Erlass
@@ -1030,6 +1117,12 @@ Ingress
 § 17
 § 15a
 § 15b
+§ 32
+§ 32 Abs. 2
+§ 32 Abs. 2, a.
+§ 32 Abs. 2, b.
+§ 32a
+§ 32b
 
 Änderung
 Erstfassung
@@ -1055,6 +1148,12 @@ geändert
 geändert
 eingefügt
 geändert
+eingefügt
+eingefügt
+Titel geändert
+geändert
+aufgehoben
+aufgehoben
 eingefügt
 eingefügt
 
@@ -1084,3 +1183,9 @@ G 2011 23
 G 2012 45
 G 2013 341
 G 2013 341
+G 2015 229
+G 2015 229
+G 2015 229
+G 2015 229
+G 2015 229
+G 2015 229
