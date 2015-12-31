@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "301.151"
 title: "Verordnung über die Gebühren in den Bereichen Gesundheit, Soziales und Zivilschutz"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/766/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/768/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/195"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über die Gebühren in den Bereichen Gesundheit, Soziales
 und Zivilschutz *
-Vom 10. Juni 1991 (Stand 1. Januar 2015)
+Vom 10. Juni 1991 (Stand 1. Januar 2016)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf § 2 des Dekrets über die durch den Staat zu beziehenden Gebühren vom
@@ -340,6 +340,12 @@ zur Eröffnung und zum Betrieb von Spitälern, Krankenheimen, Heilstätten und
 Heilbädern beträgt Fr. 1'000.– bis Fr. 5'000.–.
 1
 
+§ 6a * Vollzug Pflegegesetzgebung
+1
+Die Gebühr für die Behandlung von Gesuchen um Erteilung von Bewilligungen an
+stationäre Pflegeeinrichtungen beträgt nach Massgabe des Aufwands Fr. 100.– bis
+Fr. 5'000.–.
+
 1)
 
 SR 810.11
@@ -347,6 +353,12 @@ SR 810.11
 5
 
 301.151
+2
+
+Für Amtshandlungen des Departements bei der Ausübung der Aufsichts-, Kontrollund Vollstreckungsfunktionen kann nach Massgabe des Aufwands eine Gebühr
+von Fr. 100.– bis Fr. 5'000.- erhoben werden. Bei ausserordentlich hohem Aufwand
+kann die Gebühr bis maximal Fr. 30'000.– erhöht werden.
+
 § 7
 Betäubungsmittel
 Die Gebühren für die Behandlung von Gesuchen um Erteilung von Bewilligungen
@@ -373,25 +385,25 @@ Die Gebühren für die Entsorgung von Betäubungsmitteln betragen nach Massgabe
 des Aufwandes Fr. 150.– pro Stunde. *
 1
 
-§ 7a * Stationäre Einrichtungen im Sozialbereich
+§ 7a * Stationäre Einrichtungen im Suchtmittelbereich *
 1
 Die Gebühr für die Behandlung von Gesuchen um Erteilung von Bewilligungen an
 Therapieeinrichtungen im Suchtmittelbereich beträgt Fr. 500.– bis Fr. 2'000.–.
 2
-Die Gebühr für die Behandlung von Gesuchen um Erteilung von Bewilligungen an
-stationäre Pflegeeinrichtungen beträgt nach Massgabe des Aufwands Fr. 100.– bis
-Fr. 5'000.–. *
+…*
 3
-Die Gebühr für Inspektionen von stationären Pflegeeinrichtungen beträgt Fr. 250.–
-bis Fr. 1'000.–. *
+…*
 § 8*
 
 Lebensmittel; chemische Untersuchungen; Inspektionen; Ausfuhrbescheinigungen *
 1
 Die Gebühren für die Lebensmittelkontrolle, für amtliche chemische, mikrobielle,
 enzymatische, immunologische, sensorische und mikroskopische Untersuchungen
-sowie für Inspektionen richten sich nach dem Gebührentarif für die amtlichen Laboratorien der Lebensmittelkontrolle der Schweiz vom 10./11. September 1998, welcher beim Amt für Verbraucherschutz oder bei der Staatskanzlei eingesehen werden
-kann. *
+sowie für Inspektionen ergeben sich aus der Multiplikation der Aufwandpunkte mit
+dem Kostenfaktor. Die Aufwandpunkte richten sich nach dem Gebührentarif für die
+amtliche Lebensmittelkontrolle des Verbands der Kantonschemiker der Schweiz
+vom 1./2. September 2005 gemäss Anhang 1. Der Kostenfaktor beträgt höchstens
+Fr. 3.-. *
 1bis
 Für die Ausfertigung der Verfügung bei Beanstandungen im Bereich der Lebensmittelkontrolle wird eine Kanzleigebühr von Fr. 30.– erhoben. *
 
@@ -636,7 +648,6 @@ vom 15. März 2011 2) richten sich nach Aufwand und betragen Fr. 150.– pro Stu
 § 12 * Projektgenehmigungen Schwimmbäder
 Die Gebühren für Projektgenehmigungen gemäss den Bestimmungen der Verordnung über die öffentlichen Bäder (Bäderverordnung, BäV) vom 21. März 2001 3)
 betragen Fr. 200.– bis Fr. 800.–.
-
 1
 
 1)
@@ -1088,6 +1099,12 @@ Beschluss
 25.06.2014
 25.06.2014
 17.12.2014
+04.11.2015
+04.11.2015
+04.11.2015
+04.11.2015
+09.12.2015
+09.12.2015
 
 14
 
@@ -1126,6 +1143,12 @@ Inkrafttreten
 01.09.2014
 01.09.2014
 01.01.2015
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 
 Element
 § 2 Abs. 1, lit. a)
@@ -1162,6 +1185,12 @@ Element
 § 3a Abs. 1, lit. h)
 § 3a Abs. 1, lit. i)
 § 8 Abs. 1bis
+§ 6a
+§ 7a
+§ 7a Abs. 2
+§ 7a Abs. 3
+§ 8 Abs. 1
+Anhang 1
 
 Änderung
 geändert
@@ -1197,6 +1226,12 @@ aufgehoben
 geändert
 eingefügt
 eingefügt
+eingefügt
+eingefügt
+Titel geändert
+aufgehoben
+aufgehoben
+geändert
 eingefügt
 
 AGS Fundstelle
@@ -1234,6 +1269,12 @@ AGS 2014/4-7
 AGS 2014/4-7
 AGS 2014/4-7
 AGS 2014/6-22
+AGS 2015/6-21
+AGS 2015/6-21
+AGS 2015/6-21
+AGS 2015/6-21
+AGS 2015/6-35
+AGS 2015/6-35
 
 301.151
 
@@ -1289,6 +1330,7 @@ Erlasstitel
 § 4a
 § 4a
 §5
+§ 6a
 § 7 Abs. 1
 § 7 Abs. 1, lit. a)
 § 7 Abs. 1, lit. a), 1.
@@ -1298,9 +1340,8 @@ Erlasstitel
 § 7 Abs. 2
 § 7 Abs. 3
 § 7a
+§ 7a
 § 7a Abs. 2
-§ 7a Abs. 2
-§ 7a Abs. 3
 
 Beschluss
 28.08.2002
@@ -1353,6 +1394,7 @@ Beschluss
 04.08.2004
 06.11.2013
 11.11.2009
+04.11.2015
 08.03.1995
 04.07.2007
 04.07.2007
@@ -1362,8 +1404,7 @@ Beschluss
 04.07.2007
 04.07.2007
 28.08.2002
-14.11.2007
-21.11.2012
+04.11.2015
 14.11.2007
 
 Inkrafttreten
@@ -1417,6 +1458,7 @@ Inkrafttreten
 01.09.2004
 01.01.2014
 01.01.2010
+01.01.2016
 01.04.1995
 01.09.2007
 01.09.2007
@@ -1426,8 +1468,7 @@ Inkrafttreten
 01.09.2007
 01.09.2007
 01.01.2003
-01.01.2008
-01.01.2013
+01.01.2016
 01.01.2008
 
 Änderung
@@ -1481,6 +1522,7 @@ aufgehoben
 eingefügt
 aufgehoben
 totalrevidiert
+eingefügt
 geändert
 geändert
 aufgehoben
@@ -1490,8 +1532,7 @@ geändert
 geändert
 eingefügt
 eingefügt
-geändert
-geändert
+Titel geändert
 geändert
 
 AGS Fundstelle
@@ -1545,6 +1586,7 @@ AGS 2013/7-22
 AGS 2004 S. 102
 AGS 2013/7-22
 AGS 2009 S. 412
+AGS 2015/6-21
 AGS 1995 S. 34
 AGS 2007 S. 129
 AGS 2007 S. 129
@@ -1554,16 +1596,20 @@ AGS 2005 S. 142
 AGS 2007 S. 129
 AGS 2007 S. 129
 AGS 2002 S. 294
-AGS 2007 S. 510
-AGS 2012/7-36
+AGS 2015/6-21
 AGS 2007 S. 510
 
 15
 
 301.151
 Element
+§ 7a Abs. 2
+§ 7a Abs. 2
+§ 7a Abs. 3
+§ 7a Abs. 3
 §8
 §8
+§ 8 Abs. 1
 § 8 Abs. 1
 § 8 Abs. 1bis
 § 8 Abs. 2
@@ -1596,13 +1642,19 @@ Element
 § 12
 § 13
 § 13a
+Anhang 1
 
 16
 
 Beschluss
+21.11.2012
+04.11.2015
+14.11.2007
+04.11.2015
 20.11.1996
 04.07.2007
 23.11.2005
+09.12.2015
 17.12.2014
 04.07.2007
 04.07.2007
@@ -1634,11 +1686,17 @@ Beschluss
 04.07.2007
 04.07.2007
 11.11.2009
+09.12.2015
 
 Inkrafttreten
+01.01.2013
+01.01.2016
+01.01.2008
+01.01.2016
 01.01.1997
 01.09.2007
 01.01.2006
+01.01.2016
 01.01.2015
 01.09.2007
 01.09.2007
@@ -1670,23 +1728,29 @@ Inkrafttreten
 01.09.2007
 01.09.2007
 01.01.2010
+01.01.2016
 
 Änderung
+geändert
+aufgehoben
+geändert
+aufgehoben
 totalrevidiert
 Titel geändert
 geändert
-eingefügt
 geändert
 eingefügt
+geändert
+eingefügt
 totalrevidiert
 geändert
-totalrevidiert
-geändert
-geändert
-totalrevidiert
 totalrevidiert
 geändert
 geändert
+totalrevidiert
+totalrevidiert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -1705,12 +1769,18 @@ eingefügt
 eingefügt
 totalrevidiert
 totalrevidiert
+eingefügt
 eingefügt
 
 AGS Fundstelle
+AGS 2012/7-36
+AGS 2015/6-21
+AGS 2007 S. 510
+AGS 2015/6-21
 AGS 1996 S. 381
 AGS 2007 S. 129
 AGS 2005 S. 747
+AGS 2015/6-35
 AGS 2014/6-22
 AGS 2007 S. 129
 AGS 2007 S. 129
@@ -1742,3 +1812,699 @@ AGS 2012/2-6
 AGS 2007 S. 129
 AGS 2007 S. 129
 AGS 2009 S. 412
+AGS 2015/6-35
+
+301.151
+
+Verband der Kantonschemiker der Schweiz
+
+Gebührentarif
+
+*
+
+für die
+amtliche Lebensmittelkontrolle
+
+Inhalt
+A. Allgemeines
+1. Zweck
+2. Prinzip
+3. Gebührenerhebung
+B. Grundoperationen
+C. Anhang
+Anleitung zur Aufwandpunktberechnung für Analysenmethoden
+
+Ueberarbeitet
+Genehmigt
+Gültig ab
+
+AG Tarif des VKCS
+383. Sitzung des VKCS
+
+2005
+1. / 2. September 2005
+01. Januar 2006
+
+* Anhang zur Verordnung über die Gebühren in den Bereichen Gesundheit, Soziales und Zivilschutz vom 10. Juni 1991
+(SAR 301.151)
+Tarif-2006d
+
+Seite 1 von 9
+
+Verband der Kantonschemiker der Schweiz
+Gebührentarif
+
+Gebührentarif
+für die
+amtliche Lebensmittelkontrolle
+A. Allgemeines
+1. Zweck
+Der Gebührentarif ist die Grundlage dafür, dass in der ganzen Schweiz möglichst einheitliche
+Gebühren für die Tätigkeit der amtlichen Lebensmittelkontrolle erhoben werden.
+2. Prinzip
+Laboruntersuchungen und weitere Bestimmungen lassen sich in eine relativ kleine Zahl von Einzeloder Grundoperationen zerlegen. Grundoperationen sind als Aufwandpunkte bewertet.
+Für Inspektionen und schriftliche Beurteilungen dient der effektive Zeitaufwand in Minuten als
+Grundlage zur Gebührenbemessung.
+Die Aufwandpunkte sind hauptsächlich ein Mass für den mittleren zeitlichen Aufwand in
+Minuten.
+Durch Summenbildung lässt sich aus den Grundoperationen der Gesamtaufwand in Minuten
+errechnen. Multipliziert man den Gesamtaufwand mit einem Kostenfaktor, ergeben sich die Kosten in
+Franken.
+Der Kostenfaktor beinhaltet die mittleren Kosten für Löhne, Material- und Betriebskosten pro
+Minute.
+Verantwortlich für die Ermittlung des Kostenfaktors ist der Verband der Kantonschemiker der Schweiz.
+Er passt diesen aufgrund des Landesindex der Konsumentenpreise einmal jährlich der Teuerung an.
+3. Gebührenerhebung
+In Anwendung von Art.45 des Lebensmittelgesetzes sind in der Regel die beanstandeten
+Untersuchungsparameter und Sachverhalte bei der Gebührenerhebung zu verrechnen.
+Der Gebührentarif ist für amtliche Untersuchungen vollumfänglich und ohne Rabatte anzuwenden,
+auch wenn die betreffende beanstandete Probe in einer Serie untersucht worden ist.
+Für Untersuchungen im Privatauftrag besteht keine Bindung an den amtlichen Gebührentarif. Es
+gelten die Marktpreise.
+Gebühren, welche in kantonaler Hoheit geregelt werden (Administrativgebühren, Sekretariatskosten
+etc.) sind darin nicht enthalten.
+
+Tarif-2006d
+
+Seite 2 von 9
+
+Verband der Kantonschemiker der Schweiz
+Gebührentarif
+
+B. Grundoperationen
+Die Aufwandpunkte sind hauptsächlich ein Mass für den mittleren zeitlichen Aufwand in
+Minuten.
+
+Aufwandpunkte
+pro Probe
+
+1.
+
+Probenerhebung
+
+2.
+
+Probenvorbereitung
+2.1
+
+Homogenisieren / Zerkleinern
+
+2.1.1.
+2.1.2.
+2.1.3.
+2.1.4.
+
+Vorreinigen, waschen, rüsten
+Ohne mechanische Zerkleinerung
+Mit mechanischer Zerkleinerung
+Lösen, verdünnen
+
+2.2. Dosieren / Wägen
+2.2.1.
+2.2.2.
+2.2.3.
+
+Mit Hohlmass
+Mit Tarierwaage
+Mit Analysenwaage
+
+2.3. Isolieren / Trennen / Reinigen
+2.3.1.
+2.3.2.
+2.3.3.
+2.3.4.
+
+2.3.5.
+2.3.6.
+
+2.3.7.
+2.3.8.
+
+Sieben
+Zentrifugieren
+Filtrieren
+Extrahieren
+ausschütteln inkl. Reagenziendosierung und
+Phasentrennung im Scheidetrichter
+ausschütteln inkl. Reagenziendosierung, Phasentrennung
+durch Zentrifugation und absaugen im Zentrifugenglas
+Soxhlet inkl. beschicken der Hülse, Zugabe des
+Extraktionsmittels und isolieren des Extraktes
+flüssig-flüssig Extraktion mit Kutscher-Steudel, Perforator
+etc. inkl. dosieren und Phasentrennung
+Destillieren inkl. Sweep-Co-Destillation
+Präparative Chromatographie:
+− Kartuschen etc.
+− einfache Eluierung inkl. Material-Vorbereitung
+− fraktionierte Eluierung inkl. Material-Vorbereitung
+Präzipitieren mit Carrez/TCA etc inkl. filtrieren
+Enzymatischer Abbau
+
+2.4. Chemische Behandlungen
+2.4.1.
+2.4.2.
+2.4.3.
+
+Tarif-2006d
+
+Umsetzen (verseifen, umestern, derivatisieren)
+Nasse Mineralisation
+Aufschluss unter Druck
+
+15
+
+5
+5
+15
+5
+5
+5
+5
+10
+5
+10
+15
+
+20
+5
+20
+30
+10
+10
+10
+30
+30
+
+Seite 3 von 9
+
+Verband der Kantonschemiker der Schweiz
+Gebührentarif
+
+Aufwandpunkte
+pro Probe
+
+2.5. Thermische Behandlungen
+2.5.1.
+2.5.2.
+2.5.3.
+2.5.4.
+2.5.5.
+
+Erhitzen mit oder ohne Rückflusskühlung
+Trocknen exklusive wägen
+Eindampfen
+Trocken veraschen
+Abkühlen, gefrieren, lyophilisieren
+
+2.6. Spezielle Probenvorbereitungen
+2.6.1.
+2.6.2.
+2.6.3.
+2.6.4.
+2.6.5.
+
+3.
+
+Pressling für IR
+Fensterbeschichtung für IR
+Nukleinsäurextraktion (CTAB u./o. Silicagel)
+Nukleinsäure-Quantifizierung
+Viren-Isolation
+
+5
+5
+5
+10
+10
+15
+10
+50
+20
+50
+
+Bestimmungen / Nachweise
+3.1. Spektroskopie / optische Messungen
+3.1.1.
+3.1.2.
+3.1.3.
+3.1.4.
+3.1.5.
+3.1.6.
+3.1.7.
+3.1.8.
+
+Mit Farbreaktion inkl. Kalibrierung
+Ohne Farbreaktion
+Aufnahme eines UV-VIS oder IR-Spektrums
+Aufnahme eines Massenspektrums
+Aufnahme eines NMR-Spektrums
+Optische Drehung (Polarimetrie)
+Brechungsindex (Refraktometrie)
+Enzymatische Messung (reine Bestimmung an messbereiten
+Messlösungen)
+
+3.2. AAS, ICP (pro Element)
+3.2.1.
+3.2.2.
+3.2.3.
+3.2.4.
+
+Flammen-AAS inkl. Auswertung
+Kaltdampf AAS inkl. Auswertung
+Graphitrohr-AAS inkl. Auswertung
+ICP inkl. Auswertung
+
+3.3. Chromatographie
+3.3.1.
+3.3.2.
+3.3.3.
+
+3.4.
+
+GC, HPLC, IC inkl. Auswertung
+Papier- und Dünnschichtchromatographie mit visueller
+Auswertung
+Zusätzliche Auswertung von Spektren aller
+chromatographischer Verfahren zur Sicherung der Resultate
+siehe 3.1.
+
+Titration (exklusive dosieren, wägen)
+3.4.1.
+Mit Indikator
+3.4.2.
+Karl-Fischer inkl. Gerätevorbereitung
+3.4.3.
+Potentiometrische Titration
+
+3.5. Elektrochemische Messungen
+3.5.1.
+3.5.2.
+3.5.3.
+3.5.4.
+
+Polarographie inklusive kalibrieren und auswerten
+pH inklusive kalibrieren
+Leitfähigkeitsmessung
+Ionensensitive Elektroden
+
+3.6. Dichtemessungen
+3.6.1.
+3.6.2.
+3.6.3.
+
+Tarif-2006d
+
+Pyknometer inklusive wägen
+Aräometer inklusive temperieren
+Elektronische Dichtemessung
+
+20
+15
+10
+50
+50
+10
+5
+40
+20
+30
+30
+25
+60
+30
+
+10
+20
+15
+25
+10
+5
+15
+15
+10
+5
+Seite 4 von 9
+
+Verband der Kantonschemiker der Schweiz
+Gebührentarif
+
+Aufwandpunkte
+pro Probe
+
+3.7.
+
+Radioaktivitätsmessungen
+
+3.8.
+
+Andere physikalische Messungen
+
+3.9.
+
+Sensorische Prüfungen
+
+3.7.1.
+3.7.2.
+3.7.3.
+3.7.4.
+3.7.5.
+3.7.6.
+
+3.8.1.
+3.8.2.
+3.8.3.
+3.8.4.
+3.8.5.
+3.8.6.
+3.9.1.
+3.9.2.
+
+Handmonitor
+α-Messung
+β-Messung
+Scintillations-Messung
+Gamma-Spektrum
+Neutronenaktivierung
+
+Gefrierpunkt
+Schmelzpunkt
+Siedepunkt
+Temperaturmessung
+Dielektrizitätskonstante (z.B. Food-Oil-Sensor)
+Wasseraktivität
+Sinnenprüfung einfach durch 1 Person
+Degustation (Dreieckstest pro Person)
+
+10
+40
+40
+40
+40
+75
+10
+20
+20
+5
+5
+10
+5
+10
+
+3.10. Spezielle Anwendungen und neue Verfahren
+3.10.1.
+
+3.10.2.
+3.10.3.
+
+3.10.4
+3.10.5.
+3.10.6.
+3.10.7.
+
+IC Trinkwasser:
+- Grundaufwand pro Probe
+- Analyse pro Ion
+Reverse Transkription (ohne PCR)
+PCR (eine Zielsequenz)
+- qualitativ (einfach)
+- qualitativ (nested)
+- quantitativ competitiv
+- quantitativ real-time
+Restriktionsanalyse (ein Enzym)
+DNA-Sequenzanalyse
+ELISA (inkl. Auswertung)
+Western-Blot (inkl. Elektrophorese und Auswertung)
+
+15
+15
+25
+25
+40
+40
+45
+10
+40
+40
+60
+
+3.11. Elektrophorese
+
+Tarif-2006d
+
+3.11.1
+
+Polyacrylamidgelelektrophorese (IEF/SDS) inkl. Auswertung
+
+3.11.2.
+
+Agarosegelelektrophorese inkl. Auswertung
+
+25
+15
+
+Seite 5 von 9
+
+Verband der Kantonschemiker der Schweiz
+Gebührentarif
+
+Aufwandpunkte
+pro Probe
+
+4.
+
+Mikrobiologie
+4.1.
+
+Qualitative Bestimmungen (inkl. Probenvorbereitung)
+
+4.2.
+
+Quantitative Bestimmungen
+
+Tarif-2006d
+
+−
+−
+−
+
+Salmonella spp.
+Listera monocytogenes
+Thermotolerante Campylobacter spp
+
+4.2.1.
+
+Probenvorbereitung
+− Lebensmittel
+− Wasser
+
+4.2.2.
+
+Keime
+− aerobe mesophile Keime
+− Enterobacteriaceae
+− Escherichia coli, Gusskultur
+− Escherichia coli, Filtration
+− Pseudomonas aeruginosa
+− Enterococcus spp.
+− Koagulasepositive Staphylokokken
+− Clostridium perfringens
+− Bacillus cereus
+− Listeria monocytogenes
+− Hefen
+
+(SLMB 56 E.20)
+(SLMB 56 E.21)
+(SLMB 56 E.22)
+
+45
+55
+45
+
+40
+20
+(SLMB 56 E.1)
+(SLMB 56 E.2)
+(SLMB 56 E.3)
+(SLMB 56 E.3)
+(SLMB 56 E.4)
+(SLMB 56 E.5)
+(SLMB 56 E.6)
+(SLMB 56 E.7)
+(SLMB 56 E.8)
+(SLMB 56 E.9)
+(SLMB 56 E.10)
+
+5
+10
+5
+10
+10
+10
+10
+15
+10
+10
+10
+
+Seite 6 von 9
+
+Verband der Kantonschemiker der Schweiz
+Gebührentarif
+
+Aufwandpunkte
+pro Probe
+
+5.
+
+Ueberprüfung von Bezeichnungen, Prospekten, Etiketten,
+Packungstexten etc.
+
+6.
+
+Prüfung und Unterzeichnung von Zertifikaten
+
+7.
+
+6.1.
+
+Unterzeichnung pro Exemplar
+
+6.2.
+
+umfangreichere Prüfung von Unterlagen und Belegen:
+zusätzlich zur Unterzeichnung
+
+effektiver
+Zeitaufwand in
+Minuten
+
+30
+effektiver
+Zeitaufwand in
+Minuten
+
+Inspektionen
+Grundsatz:
+Jeder Verstoss gegen lebensmittelrechtliche Vorschriften ist nach Art.
+27 LMG zu beanstanden.
+Gebührenbemessung:
+Die Gebührenbemessung erfolgt aufgrund des tatsächlichen
+Zeitaufwandes (Dauer der Inspektion inkl. administrativer
+Bearbeitung durch das Inspektorat)
+
+effektiver
+Zeitaufwand in
+Minuten
+
+Liegen lediglich Bagatellbeanstandungen vor, kann auf die
+Erhebung von Gebühren verzichtet werden.
+
+Hinweis:
+Kantonal geregelte Gebühren wie Reisezeit, Sekretariatsarbeit, Versand etc.
+sind im effektiven Zeitaufwand nicht enthalten (vgl Punkt A.3.)
+
+Tarif-2006d
+
+Seite 7 von 9
+
+Verband der Kantonschemiker der Schweiz
+Gebührentarif
+
+Anhang
+Anleitung zur Aufwandpunktberechnung für Analysenmethoden
+Grundsatz:
+An der Arbeit sollten sich mehrere Personen beteiligen, damit unterschiedliche Beurteilungen diskutiert
+und korrigiert werden können.
+
+Aufwand:
+Mit etwas Uebung ca. 5-10 Minuten pro Methode
+
+Vorgehen:
+1. Der Analysengang wird in Einzelschritte zerlegt.
+2. Die Einzelschritte werden den entsprechenden Grundoperationen zugeteilt. Es ist darauf zu achten,
+dass ganze Arbeitsschritte bewertet werden. Eine Aufteilung in Teilschritte ist nicht zulässig.
+Es wird die Summe aller Aufwandpunkte pro Methode gebildet.
+
+Beispiele
+1. Säuregrad in Fett (SLMB 7A/32)
+Arbeitsschritte
+1. Wägen
+2. Lösen
+3. Titrieren
+Summe
+
+Grundoperation
+2.2.3.
+2.1.4.
+3.4.1.
+
+Aufwandpunkte
+5
+5
+10
+20
+
+2. Trockensubstanz in Käse (SLMB 5/02)
+Arbeitsschritte
+1. Dosieren Sand
+2. Trocknen
+3. Wägen
+4. Zerkleinern Käse
+5. Dosieren Käse
+6. Trocknen
+7. Wägen
+Summe
+
+Tarif-2006d
+
+Grundoperation
+2.2.2.
+2.5.2.
+2.2.3.
+2.1.3.
+2.2.3.
+2.5.2.
+2.2.3.
+
+Aufwandpunkte
+5
+5
+5
+15
+5
+5
+5
+45
+
+Seite 8 von 9
+
+Verband der Kantonschemiker der Schweiz
+Gebührentarif
+
+3. GVO-Quantifizierung in Sojabohnen (SLMB 52B)
+Arbeitsschritte
+1. Homogenisieren mit mechanischer Zerkleinerung
+2. DNA-Extraktion
+3. DANN-Quantifizierung
+4. PCR-real-time (RRS)
+5. PCR real-time (Lektin)
+Summe
+
+Tarif-2006d
+
+Grundoperation
+2.1.3.
+2.6.3.
+2.6.4.
+3.10.3.
+3.10.3.
+
+Aufwandpunkte
+15
+50
+20
+45
+45
+175
+
+Seite 9 von 9
