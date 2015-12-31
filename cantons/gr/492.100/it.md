@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "492.100"
 title: "Sprachengesetz des Kantons Graubünden"
 lang: "it"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/51490/it"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/51493/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9763"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 492.100
 
 Legge sulle lingue del Cantone dei Grigioni (LCLing)
-del 19 ottobre 2006 (stato 1 gennaio 2011)
+del 19 ottobre 2006 (stato 1 gennaio 2016)
 
 Il Gran Consiglio del Cantone dei Grigioni,
 visto l'art. 3 della Costituzione cantonale1);
@@ -38,10 +38,8 @@ sostenere la minacciata lingua cantonale romancia con misure particolari;
 f)
 creare nel Cantone i presupposti per un istituto per il plurilinguismo.
 2
-Nell'adempimento dei loro compiti il Cantone, i comuni, le corporazioni regionali e
-comunali, i distretti, i circoli ed altri enti di diritto pubblico prestano attenzione alla
-composizione linguistica tradizionale delle regioni e hanno riguardo per la comunità
-linguistica autoctona.
+Nell'adempimento dei loro compiti il Cantone, le regioni, i comuni, le corporazioni
+comunali ed altri enti di diritto pubblico prestano attenzione alla composizione linguistica tradizionale delle regioni e hanno riguardo per la comunità linguistica autoctona. *
 
 1)
 2)
@@ -65,11 +63,10 @@ l'uso delle lingue ufficiali cantonali da parte delle autorità cantonali e dei 
 b)
 le misure volte alla salvaguardia e alla promozione della lingua romancia e
 italiana, nonché gli scambi fra le comunità linguistiche cantonali;
-c)
-l'assegnazione dei comuni e dei circoli alle regioni linguistiche, nonché la
-cooperazione tra il Cantone ed i comuni, le corporazioni regionali e comunali,
-i distretti, i circoli ed altri enti di diritto pubblico nella determinazione delle
-loro lingue ufficiali e scolastiche.
+c) * l'assegnazione dei comuni e delle regioni alle regioni linguistiche, nonché la
+cooperazione tra il Cantone ed i comuni, le regioni, le corporazioni comunali,
+i distretti ed altri enti di diritto pubblico nella determinazione delle loro lingue
+ufficiali e scolastiche.
 
 2. Lingue ufficiali cantonali
 Art. 3
@@ -79,9 +76,9 @@ Le lingue ufficiali del Cantone trovano applicazione nella legislazione, nell'ap
 2
 Ognuno può rivolgersi alle autorità cantonali in una lingua ufficiale di sua scelta.
 3
-Le autorità cantonali rispondono nella lingua ufficiale nella quale sono state interpellate. Nei rapporti con i comuni, le corporazioni regionali e comunali e i circoli
-esse usano le rispettive lingue ufficiali. Nella procedura di ricorso la lingua della
-procedura si conforma alla lingua ufficiale usata nella decisione impugnata.
+Le autorità cantonali rispondono nella lingua ufficiale nella quale sono state interpellate. Nei rapporti con i comuni, le regioni e le corporazioni comunali esse usano
+le rispettive lingue ufficiali. Nella procedura di ricorso la lingua della procedura si
+conforma alla lingua ufficiale usata nella decisione impugnata. *
 4
 Nei rapporti scritti, le autorità cantonali ed i Tribunali cantonali usano le lingue ufficiali nelle loro forme standard.
 5
@@ -322,9 +319,9 @@ comunità linguistica autoctona, nella scuola dell'obbligo devono essere offerti
 Art. 21
 d) Scuole regionali bilingui
 1
-Su proposta della corporazione regionale, il Governo può autorizzare sulla base di
-un concetto la conduzione di una scuola popolare bilingue. Il Cantone può erogare
-sussidi a queste scuole.
+Su proposta di un comune o di una regione, il Governo può autorizzare sulla base
+di un concetto la conduzione di una scuola popolare bilingue. Il Cantone può erogare
+sussidi a queste scuole. *
 Art. 22
 3. Competenza linguistica
 1
@@ -336,9 +333,9 @@ Se due o più comuni monolingui e plurilingui si aggregano, si applicano per ana
 Per la determinazione della quota percentuale delle persone appartenenti ad una comunità linguistica fa stato il numero complessivo della popolazione residente del
 nuovo comune.
 2
-Le corporazioni regionali e comunali disciplinano l'uso delle lingue ufficiali ed
-eventualmente delle lingue scolastiche nello statuto. Essi tengono adeguatamente
-conto della situazione linguistica dei singoli comuni.
+Le regioni e le corporazioni comunali disciplinano l'uso delle lingue ufficiali ed
+eventualmente delle lingue scolastiche nello statuto. Esse tengono adeguatamente
+conto della situazione linguistica dei singoli comuni. *
 Art. 24
 5. Cambiamento della lingua
 1
@@ -356,17 +353,20 @@ Le decisioni su cambiamenti della lingua necessitano dell'approvazione del Gover
 
 492.100
 Art. 25
-Circoli
+Regioni *
 1
-I circoli composti da comuni monolingui con medesima lingua ufficiale sono considerati monolingui. In questi circoli la lingua ufficiale è la lingua ufficiale dei comuni che ne fanno parte.
+Le regioni composte da comuni monolingui con medesima lingua ufficiale sono
+considerate monolingui. In queste regioni la lingua ufficiale è la lingua ufficiale dei
+comuni che ne fanno parte. *
 2
-I circoli composti da comuni con lingue ufficiali diverse rispettivamente comuni
-plurilingui sono considerati plurilingui. Le lingue ufficiali di questi circoli sono tutte
-le lingue ufficiali dei comuni che formano il relativo circolo.
+Le regioni composte da comuni con lingue ufficiali diverse rispettivamente comuni
+plurilingui sono considerate plurilingui. Le lingue ufficiali di queste regioni sono
+tutte le lingue ufficiali dei comuni che formano la relativa regione. *
 3
 …*
 4
-I circoli disciplinano i dettagli relativi al campo d'applicazione delle loro lingue uf ficiali in cooperazione con il Governo.
+Le regioni disciplinano i dettagli relativi al campo d'applicazione delle loro lingue
+ufficiali in cooperazione con il Governo. *
 
 5. Disposizioni finali
 Art. 26
@@ -414,6 +414,15 @@ Decisione
 16.06.2010
 23.12.2010
 23.12.2010
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
 
 Entrata in vigore
 01.01.2008
@@ -423,6 +432,15 @@ Entrata in vigore
 01.01.2011
 01.01.2011
 01.01.2011
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 
 Elemento
 atto normativo
@@ -432,6 +450,15 @@ Art. 7 cpv. 3
 Art. 7 cpv. 4
 Art. 10a
 Art. 25 cpv. 3
+Art. 1 cpv. 2
+Art. 2 cpv. 1, c)
+Art. 3 cpv. 3
+Art. 21 cpv. 1
+Art. 23 cpv. 2
+Art. 25
+Art. 25 cpv. 1
+Art. 25 cpv. 2
+Art. 25 cpv. 4
 
 Cambiamento
 prima versione
@@ -441,6 +468,15 @@ modifica
 modifica
 introduzione
 abrogazione
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica titolo
+modifica
+modifica
+modifica
 
 Rimando AGS
 2010, 2553
@@ -449,6 +485,15 @@ Rimando AGS
 2010, 2553
 2010, 2553
 2010, 2553
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
 
 9
 
@@ -457,46 +502,91 @@ Rimando AGS
 Tabella modifiche - Secondo articolo
 Elemento
 atto normativo
+Art. 1 cpv. 2
+Art. 2 cpv. 1, c)
+Art. 3 cpv. 3
 Art. 7
 Art. 7 cpv. 2
 Art. 7 cpv. 3
 Art. 7 cpv. 4
 Art. 10a
+Art. 21 cpv. 1
+Art. 23 cpv. 2
+Art. 25
+Art. 25 cpv. 1
+Art. 25 cpv. 2
 Art. 25 cpv. 3
+Art. 25 cpv. 4
 
 10
 
 Decisione
 19.10.2006
+13.01.2015
+13.01.2015
+13.01.2015
 16.06.2010
 16.06.2010
 16.06.2010
 16.06.2010
 23.12.2010
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
 23.12.2010
+13.01.2015
 
 Entrata in vigore
 01.01.2008
+01.01.2016
+01.01.2016
+01.01.2016
 01.01.2011
 01.01.2011
 01.01.2011
 01.01.2011
 01.01.2011
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 01.01.2011
+01.01.2016
 
 Cambiamento
 prima versione
+modifica
+modifica
+modifica
 modifica titolo
 modifica
 modifica
 modifica
 introduzione
+modifica
+modifica
+modifica titolo
+modifica
+modifica
 abrogazione
+modifica
 
 Rimando AGS
+2015-005
+2015-005
+2015-005
 2010, 2553
 2010, 2553
 2010, 2553
 2010, 2553
 2010, 2553
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
 2010, 2553
+2015-005

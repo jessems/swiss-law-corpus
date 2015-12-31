@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "492.100"
 title: "Sprachengesetz des Kantons Graubünden"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/51490/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/51493/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9763"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 492.100
 
 Sprachengesetz des Kantons Graubünden (SpG)
-Vom 19. Oktober 2006 (Stand 1. Januar 2011)
+Vom 19. Oktober 2006 (Stand 1. Januar 2016)
 
 Der Grosse Rat des Kantons Graubünden1),
 gestützt auf Art. 3 der Kantonsverfassung2),
@@ -38,9 +38,8 @@ unterstützen;
 f)
 im Kanton Voraussetzungen für ein Institut für Mehrsprachigkeit zu schaffen.
 2
-Kanton, Gemeinden, Regional- und Gemeindeverbände, Bezirke, Kreise sowie andere öffentlichrechtliche Körperschaften tragen beim Erfüllen ihrer Aufgaben der
-herkömmlichen sprachlichen Zusammensetzung der Gebiete Rechnung und nehmen
-Rücksicht auf die angestammte Sprachgemeinschaft.
+Kanton, Regionen, Gemeinden, Gemeindeverbände, Bezirke sowie andere öffentlich-rechtliche Körperschaften tragen beim Erfüllen ihrer Aufgaben der herkömmlichen sprachlichen Zusammensetzung der Gebiete Rechnung und nehmen Rücksicht
+auf die angestammte Sprachgemeinschaft. *
 
 1)
 2)
@@ -64,9 +63,8 @@ den Gebrauch der kantonalen Amtssprachen durch die kantonalen Behörden
 und die Gerichte;
 b)
 die Massnahmen zur Erhaltung und Förderung der rätoromanischen und italienischen Sprache sowie den Austausch zwischen den kantonalen Sprachgemeinschaften;
-c)
-die Zuordnung der Gemeinden und Kreise zu den Sprachgebieten sowie das
-Zusammenwirken des Kantons mit den Gemeinden, Regional- und Gemeindeverbänden, Bezirken, Kreisen sowie mit anderen öffentlichrechtlichen Körperschaften bei der Bestimmung ihrer Amts- und Schulsprachen.
+c) * die Zuordnung der Gemeinden und Regionen zu den Sprachgebieten sowie
+das Zusammenwirken des Kantons mit den Gemeinden, Regionen, Gemeindeverbänden und Bezirken sowie mit anderen öffentlich-rechtlichen Körperschaften bei der Bestimmung ihrer Amts- und Schulsprachen.
 
 2. Kantonale Amtssprachen
 Art. 3
@@ -78,9 +76,9 @@ Jede Person kann sich in einer Amtssprache ihrer Wahl an die kantonalen Behörde
 wenden.
 3
 Die kantonalen Behörden antworten in der Amtssprache, in der sie angegangen
-werden. Im Verkehr mit Gemeinden, Regional- und Gemeindeverbänden sowie
-Kreisen verwenden sie deren Amtssprachen. In Beschwerdeverfahren richtet sich die
-Verfahrenssprache nach der im angefochtenen Entscheid verwendeten Amtssprache.
+werden. Im Verkehr mit Gemeinden, Regionen und Gemeindeverbänden verwenden
+sie deren Amtssprachen. In Beschwerdeverfahren richtet sich die Verfahrenssprache
+nach der im angefochtenen Entscheid verwendeten Amtssprache. *
 4
 Im Schriftverkehr benutzen die kantonalen Behörden und kantonalen Gerichte die
 Amtssprachen in ihren Standardformen.
@@ -278,8 +276,7 @@ b) Geltungsbereich
 1
 Einsprachige Gemeinden sind verpflichtet, von ihrer Amtssprache Gebrauch zu
 machen, insbesondere in der Gemeindeversammlung, bei Gemeindeabstimmungen,
-bei Gemeindemitteilungen und -publikationen, im amtlichen Verkehr mit der Bevölkerung sowie bei Anschriften von Amtslokalen und Strassen. Bei privaten Anschriften, die sich an die Öffentlichkeit richten, ist die Amtssprache angemessen zu
-berücksichtigen.
+bei Gemeindemitteilungen und -publikationen, im amtlichen Verkehr mit der Bevölkerung sowie bei Anschriften von Amtslokalen und Strassen. Bei privaten Anschriften, die sich an die Öffentlichkeit richten, ist die Amtssprache angemessen zu berücksichtigen.
 2
 Mehrsprachige Gemeinden sind verpflichtet, von der angestammten Amtssprache
 in angemessener Weise Gebrauch zu machen.
@@ -315,18 +312,16 @@ c) Mehrsprachige und deutschsprachige Gemeinden
 1
 In mehrsprachigen Gemeinden erfolgt der Unterricht in der Erstsprache in der angestammten Sprache.
 2
-In mehrsprachigen und deutschsprachigen Gemeinden kann die Regierung auf Antrag der Gemeinde im Interesse der Erhaltung der angestammten Sprache die
-Führung einer zweisprachigen Volksschule bewilligen.
+In mehrsprachigen und deutschsprachigen Gemeinden kann die Regierung auf Antrag der Gemeinde im Interesse der Erhaltung der angestammten Sprache die Führung einer zweisprachigen Volksschule bewilligen.
 3
 In Gemeinden mit einem Anteil von mindestens 10 Prozent von Angehörigen einer
-angestammten Sprachgemeinschaft sind während der obligatorischen Schulzeit
-Rätoromanisch oder Italienisch anzubieten.
+angestammten Sprachgemeinschaft sind während der obligatorischen Schulzeit Rätoromanisch oder Italienisch anzubieten.
 Art. 21
 d) Zweisprachige Regionalschulen
 1
-Auf Antrag des Regionalverbandes kann die Regierung gestützt auf ein Konzept
-die Führung einer zweisprachigen Volksschule bewilligen. Der Kanton kann an diese
-Schulen Beiträge leisten.
+Auf Antrag einer Gemeinde oder einer Region kann die Regierung gestützt auf ein
+Konzept die Führung einer zweisprachigen Volksschule bewilligen. Der Kanton
+kann an diese Schulen Beiträge leisten. *
 Art. 22
 3. Sprachkompetenz
 1
@@ -339,8 +334,8 @@ Schliessen sich zwei oder mehrere ein- und mehrsprachige Gemeinden zusammen,
 finden die Bestimmungen dieses Gesetzes über den Gebrauch der Amts- und Schulsprachen sinngemäss Anwendung. Bei der Festlegung des prozentualen Anteils der
 Angehörigen einer Sprachgemeinschaft wird auf die Gesamtzahl der Wohnbevölkerung der neu geschaffenen Gemeinde abgestellt.
 2
-Regional- und Gemeindeverbände regeln den Gebrauch der Amts- und gegebenenfalls der Schulsprachen in den Statuten. Sie berücksichtigen dabei in angemessener
-Weise die sprachliche Situation der einzelnen Gemeinden.
+Regionen und Gemeindeverbände regeln den Gebrauch der Amts- und gegebenenfalls der Schulsprachen in den Statuten. Sie berücksichtigen dabei in angemessener
+Weise die sprachliche Situation der einzelnen Gemeinden. *
 
 7
 
@@ -358,16 +353,19 @@ Abzug der leeren und ungültigen Stimmen dem Wechsel zustimmen.
 3
 Beschlüsse über Sprachenwechsel bedürfen der Genehmigung durch die Regierung.
 Art. 25
-Kreise
+Regionen *
 1
-Kreise, welche sich aus einsprachigen Gemeinden mit identischer Amtssprache zusammensetzen, gelten als einsprachig. Amtssprache ist in diesen Kreisen die Amtssprache der angeschlossenen Gemeinden.
+Regionen, welche sich aus einsprachigen Gemeinden mit identischer Amtssprache
+zusammensetzen, gelten als einsprachig. Amtssprache ist in diesen Regionen die
+Amtssprache der angeschlossenen Gemeinden. *
 2
-Kreise, welche sich aus Gemeinden mit verschiedenen Amtssprachen beziehungsweise mehrsprachigen Gemeinden zusammensetzen, gelten als mehrsprachig.
-Amtssprachen in diesen Kreisen sind sämtliche Amtssprachen der im Kreis zusammengeschlossenen Gemeinden.
+Regionen, welche sich aus Gemeinden mit verschiedenen Amtssprachen beziehungsweise mehrsprachigen Gemeinden zusammensetzen, gelten als mehrsprachig.
+Amtssprachen in diesen Regionen sind sämtliche Amtssprachen der in der Region
+zusammengeschlossenen Gemeinden. *
 3
 …*
 4
-Die Kreise regeln die Einzelheiten über den Anwendungsbereich ihrer Amtssprachen im Zusammenwirken mit der Regierung.
+Die Regionen regeln die Einzelheiten über den Anwendungsbereich ihrer Amtssprachen im Zusammenwirken mit der Regierung. *
 
 5. Schlussbestimmungen
 Art. 26
@@ -423,6 +421,15 @@ Beschluss
 16.06.2010
 23.12.2010
 23.12.2010
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
 
 10
 
@@ -434,6 +441,15 @@ Inkrafttreten
 01.01.2011
 01.01.2011
 01.01.2011
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 
 Element
 Erlass
@@ -443,6 +459,15 @@ Art. 7 Abs. 3
 Art. 7 Abs. 4
 Art. 10a
 Art. 25 Abs. 3
+Art. 1 Abs. 2
+Art. 2 Abs. 1, c)
+Art. 3 Abs. 3
+Art. 21 Abs. 1
+Art. 23 Abs. 2
+Art. 25
+Art. 25 Abs. 1
+Art. 25 Abs. 2
+Art. 25 Abs. 4
 
 Änderung
 Erstfassung
@@ -452,6 +477,15 @@ geändert
 geändert
 eingefügt
 aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
 
 AGS Fundstelle
 2010, 2553
@@ -460,52 +494,106 @@ AGS Fundstelle
 2010, 2553
 2010, 2553
 2010, 2553
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
 
 492.100
 
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+Art. 1 Abs. 2
+Art. 2 Abs. 1, c)
+Art. 3 Abs. 3
 Art. 7
 Art. 7 Abs. 2
 Art. 7 Abs. 3
 Art. 7 Abs. 4
 Art. 10a
+Art. 21 Abs. 1
+Art. 23 Abs. 2
+Art. 25
+Art. 25 Abs. 1
+Art. 25 Abs. 2
 Art. 25 Abs. 3
+Art. 25 Abs. 4
 
 Beschluss
 19.10.2006
+13.01.2015
+13.01.2015
+13.01.2015
 16.06.2010
 16.06.2010
 16.06.2010
 16.06.2010
 23.12.2010
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
 23.12.2010
+13.01.2015
 
 Inkrafttreten
 01.01.2008
+01.01.2016
+01.01.2016
+01.01.2016
 01.01.2011
 01.01.2011
 01.01.2011
 01.01.2011
 01.01.2011
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 01.01.2011
+01.01.2016
 
 Änderung
 Erstfassung
+geändert
+geändert
+geändert
 Titel geändert
 geändert
 geändert
 geändert
 eingefügt
+geändert
+geändert
+Titel geändert
+geändert
+geändert
 aufgehoben
+geändert
 
 AGS Fundstelle
+2015-005
+2015-005
+2015-005
 2010, 2553
 2010, 2553
 2010, 2553
 2010, 2553
 2010, 2553
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
 2010, 2553
+2015-005
 
 11

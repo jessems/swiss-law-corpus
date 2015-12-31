@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "492.100"
 title: "Sprachengesetz des Kantons Graubünden"
 lang: "rm"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/51490/rm"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/51493/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9763"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 492.100
 
 Lescha da linguas dal chantun Grischun (LLing)
-dals 19-10-2006 (versiun dals 01-01-2011)
+dals 19-10-2006 (versiun dals 01-01-2016)
 
 Il cussegl grond dal chantun Grischun1),
 sa basond sin l'art. 3 da la constituziun chantunala2),
@@ -40,10 +40,10 @@ spezialas;
 f)
 stgaffir premissas en il chantun per in institut per la plurilinguitad.
 2
-Cun ademplir lur incumbensas tegnan il chantun, las vischnancas, las corporaziuns
-regiunalas, las corporaziuns da vischnancas, ils districts, ils circuls sco er autras
-corporaziuns da dretg public quint da la cumposiziun linguistica usitada dals
-territoris e prendan resguard da la communitad linguistica tradiziunala.
+Cun ademplir lur incumbensas tegnan il chantun, las regiuns, las vischnancas, las
+corporaziuns da vischnancas, ils districts sco er autras corporaziuns da dretg public
+quint da la cumposiziun linguistica usitada dals territoris e prendan resguard da la
+communitad linguistica tradiziunala. *
 
 1)
 2)
@@ -68,12 +68,11 @@ tras las dretgiras;
 b)
 las mesiras per mantegnair e per promover la lingua e la cultura rumantscha e
 taliana sco er il barat tranter las cuminanzas linguisticas chantunalas;
-c)
-l'attribuziun da las vischnancas e dals circuls als territoris linguistics sco er la
-collavuraziun dal chantun cun las vischnancas, cun las corporaziuns
-regiunalas, cun las corporaziuns da vischnancas, cun ils districts, cun ils
-circuls e cun autras corporaziuns da dretg public tar la determinaziun da lur
-linguas uffizialas e da lur linguas da scola.
+c) * l'attribuziun da las vischnancas e da las regiuns als territoris linguistics sco er
+la collavuraziun dal chantun cun las vischnancas, cun las regiuns, cun las
+corporaziuns da vischnancas e cun ils districts sco er cun autras corporaziuns
+da dretg public tar la determinaziun da lur linguas uffizialas e da lur linguas da
+scola.
 
 2. Linguas chantunalas uffizialas
 Art. 3
@@ -86,10 +85,10 @@ Mintga persuna po sa drizzar a las autoritads chantunalas en ina lingua uffizial
 sia tscherna.
 3
 Las autoritads chantunalas respundan en la lingua uffiziala, en la quala ellas
-vegnan dumandadas. En il contact cun vischnancas, cun corporaziuns regiunalas,
-cun corporaziuns da vischnancas e cun circuls dovran ellas las linguas uffizialas da
-talas respectivamain da tals. En proceduras da recurs sa drizza la lingua da
-procedura tenor la lingua uffiziala che vegn duvrada en la decisiun contestada.
+vegnan dumandadas. En il contact cun vischnancas, cun regiuns e cun corporaziuns
+da vischnancas dovran ellas las linguas uffizialas da talas. En proceduras da recurs
+sa drizza la lingua da procedura tenor la lingua uffiziala che vegn duvrada en la
+decisiun contestada. *
 4
 En la communicaziun en scrit dovran las autoritads chantunalas e las dretgiras
 chantunalas las linguas uffizialas en lur furmas da standard.
@@ -369,9 +368,9 @@ durant il temp da scola obligatoric.
 Art. 21
 d) scolas regiunalas bilinguas
 1
-Sin dumonda da la corporaziun regiunala po la regenza – sa basond sin in concept
-– permetter da manar ina scola populara bilingua. Il chantun po pajar contribuziuns a
-questas scolas.
+Sin dumonda d'ina vischnanca u d'ina regiun po la regenza – sa basond sin in
+concept – permetter da manar ina scola populara bilingua. Il chantun po pajar
+contribuziuns a questas scolas. *
 Art. 22
 3. cumpetenza linguistica
 1
@@ -388,10 +387,10 @@ linguas uffizialas e davart las linguas da scola. Per fixar la part procentuala 
 commembras e dals commembers d'ina cuminanza linguistica è decisiv il dumber
 total da la populaziun da la vischnanca ch'è vegnida creada da nov.
 2
-Las corporaziuns regiunalas e las corporaziuns da vischnancas reglan il diever da
-las linguas uffizialas ed eventualmain da las linguas da scola en ils statuts. En quest
-connex resguardan ellas en moda adequata la situaziun linguistica da las singulas
-vischnancas.
+Las regiuns e las corporaziuns da vischnancas reglan il diever da las linguas
+uffizialas ed eventualmain da las linguas da scola en ils statuts. En quest connex
+resguardan ellas en moda adequata la situaziun linguistica da las singulas
+vischnancas. *
 
 7
 
@@ -415,21 +414,21 @@ las vuschs vidas e nunvalaivlas.
 3
 Conclus davart la midada da lingua ston vegnir approvads da la regenza.
 Art. 25
-Circuls
+Regiuns *
 1
-Circuls che sa cumponan da vischnancas monolinguas cun ina lingua uffiziala
-identica valan sco circuls monolings. La lingua uffiziala da quests circuls è la lingua
-uffiziala da las vischnancas che furman il circul.
+Regiuns che sa cumponan da vischnancas monolinguas cun ina lingua uffiziala
+identica valan sco regiuns monolinguas. La lingua uffiziala da questas regiuns è la
+lingua uffiziala da las vischnancas che furman la regiun. *
 2
-Circuls che sa cumponan da vischnancas cun differentas linguas uffizialas
-respectivamain da vischnancas plurilinguas valan sco circuls plurilings. Las linguas
-uffizialas da quests circuls èn tut las linguas uffizialas da las vischnancas che furman
-il circul.
+Regiuns che sa cumponan da vischnancas cun differentas linguas uffizialas
+respectivamain da vischnancas plurilinguas valan sco regiuns plurilinguas. Las
+linguas uffizialas da questas regiuns èn tut las linguas uffizialas da las vischnancas
+che furman la regiun. *
 3
 …*
 4
-Ils circuls reglan ils detagls davart il champ d'applicaziun da lur linguas uffizialas
-en cooperaziun cun la regenza.
+Las regiuns reglan ils detagls davart il champ d'applicaziun da lur linguas uffizialas
+en cooperaziun cun la regenza. *
 
 5. Disposiziuns finalas
 Art. 26
@@ -460,13 +459,13 @@ che questa lescha è entrada en vigur.
 Art. 29
 Referendum ed entrada en vigur
 1
-Questa lescha è suttamessa al referendum facultativ 2).
+Questa lescha è suttamessa al referendum facultativ 1).
 2
-La regenza fixescha il termin da l'entrada en vigur 3) da questa lescha.
+La regenza fixescha il termin da l'entrada en vigur 2) da questa lescha.
+
+1)
 
 2)
-
-3)
 
 Il referendum dal pievel è reussì; las votantas ed ils votants grischuns han acceptà questa
 lescha ils 19 d'october 2006.
@@ -485,6 +484,15 @@ Conclus
 16-06-2010
 23-12-2010
 23-12-2010
+13-01-2015
+13-01-2015
+13-01-2015
+13-01-2015
+13-01-2015
+13-01-2015
+13-01-2015
+13-01-2015
+13-01-2015
 
 10
 
@@ -496,6 +504,15 @@ Entrada en vigur
 01-01-2011
 01-01-2011
 01-01-2011
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
 
 Element
 relasch
@@ -505,6 +522,15 @@ Art. 7 al. 3
 Art. 7 al. 4
 Art. 10a
 Art. 25 al. 3
+Art. 1 al. 2
+Art. 2 al. 1, c)
+Art. 3 al. 3
+Art. 21 al. 1
+Art. 23 al. 2
+Art. 25
+Art. 25 al. 1
+Art. 25 al. 2
+Art. 25 al. 4
 
 Modificaziun
 emprima versiun
@@ -514,6 +540,15 @@ midada
 midada
 integraziun
 aboliziun
+midada
+midada
+midada
+midada
+midada
+midada dal titel
+midada
+midada
+midada
 
 Publicaziun en la CUL
 2010, 2553
@@ -522,52 +557,106 @@ Publicaziun en la CUL
 2010, 2553
 2010, 2553
 2010, 2553
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
 
 492.100
 
 Tabella da las modificaziuns - tenor element
 Element
 relasch
+Art. 1 al. 2
+Art. 2 al. 1, c)
+Art. 3 al. 3
 Art. 7
 Art. 7 al. 2
 Art. 7 al. 3
 Art. 7 al. 4
 Art. 10a
+Art. 21 al. 1
+Art. 23 al. 2
+Art. 25
+Art. 25 al. 1
+Art. 25 al. 2
 Art. 25 al. 3
+Art. 25 al. 4
 
 Conclus
 19-10-2006
+13-01-2015
+13-01-2015
+13-01-2015
 16-06-2010
 16-06-2010
 16-06-2010
 16-06-2010
 23-12-2010
+13-01-2015
+13-01-2015
+13-01-2015
+13-01-2015
+13-01-2015
 23-12-2010
+13-01-2015
 
 Entrada en vigur
 01-01-2008
+01-01-2016
+01-01-2016
+01-01-2016
 01-01-2011
 01-01-2011
 01-01-2011
 01-01-2011
 01-01-2011
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
 01-01-2011
+01-01-2016
 
 Modificaziun
 emprima versiun
+midada
+midada
+midada
 midada dal titel
 midada
 midada
 midada
 integraziun
+midada
+midada
+midada dal titel
+midada
+midada
 aboliziun
+midada
 
 Publicaziun en la CUL
+2015-005
+2015-005
+2015-005
 2010, 2553
 2010, 2553
 2010, 2553
 2010, 2553
 2010, 2553
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
 2010, 2553
+2015-005
 
 11
