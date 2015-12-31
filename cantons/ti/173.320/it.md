@@ -1,34 +1,33 @@
 ---
 jurisdiction: "TI"
 number: "173.320"
-title: "Decreto esecutivo sull’indennità di rincaro 2015"
+title: "Decreto esecutivo sul l’indennità di rincaro 2016"
 lang: "it"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/105354/it"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/105358/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20134"
 format: "pdf"
 ---
 
 2.5.4.5.1
 Decreto esecutivo
-sull’indennità di rincaro 2015
-(del 17 dicembre 2014)
+sull’indennità di rincaro 2016
+(del 20 gennaio 2016)
 IL CONSIGLIO DI STATO
 DELLA REPUBBLICA E CANTONE TICINO
 –
 –
 
-richiamata la legge concernente l’adeguamento degli stipendi statali al rincaro del 10 giugno
-1985;
+richiamata la Legge 10 giugno 1985 concernente l’adeguamento degli stipendi statali al
+rincaro;
 considerati i seguenti dati:
-indice nazionale dei prezzi al consumo di novembre 2010 in base al quale sono stati adeguati
-gli stipendi al 1° gennaio 2011
-punti 104.2
-indice nazionale dei prezzi al consumo del mese di novembre 2014 punti 103.2
+indice nazionale dei prezzi al consumo di novembre 2010
+in base al quale sono stati adeguati gli stipendi al 1° gennaio 2011 punti 104.2
+indice nazionale dei prezzi al consumo del mese di novembre 2015 punti 101.8
 decreta:
 
 Art. 1
-Gli stipendi al 1° gennaio 2015 rimangono invariati rispetto a quelli in vigore dal
+Gli stipendi al 1° gennaio 2016 rimangono invariati rispetto a quelli in vigore dal
 1° gennaio 2011 e sono stabiliti su base 104.2 punti (tabella dicembre 2005=100) dell’indice
 nazionale dei prezzi al consumo (novembre 2010).
 Classe
@@ -36,14 +35,6 @@ B
 A
 
 Minimo (fr.)
-118’080.–
-fino a
-114’235.–
-fino a
-
-Massimo (fr.)
-166’595.–
-160’539.–
 
 39
 38
@@ -107,6 +98,12 @@ Massimo (fr.)
 39’595.–
 37’777.–
 
+fino a
+fino a
+
+Massimo (fr.)
+214’907.–
+187'095.–
 166’595.–
 160’539.–
 154’484.–
@@ -145,9 +142,9 @@ famiglia del 18 dicembre 2008.
 Art. 3
 Le pensioni base dei Magistrati pensionati entrati in carica prima del 1° gennaio 1986 e
 dei loro superstiti, quelle dei Consiglieri di Stato pensionati e quelle dei loro coniugi superstiti,
-acquisite al 31 dicembre 2014, rimangono invariate nei limiti stabiliti dall’art. 1.
+acquisite al 31 dicembre 2015, rimangono invariate nei limiti stabiliti dall’art. 1.
 Art. 4
 Questo decreto viene pubblicato sul Bollettino ufficiale delle leggi e degli atti esecutivi
-ed entra in vigore il 1° gennaio 2015.
+ed entra in vigore il 1° gennaio 2016.
 
-Pubblicato nel BU 2014, 546.
+Pubblicato nel BU 2016, 16.
