@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "II A/6/7"
 title: "Verordnung über die Arbeitszeit der Kantonsangestellten"
 lang: "de"
-version: "2014-09-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/II%20A/6/7/versions/1565/show_as_json"
+version: "2016-01-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/II%20A/6/7/versions/1824/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6853"
 format: "lexwork"
 ---
@@ -13,7 +13,9 @@ II A/6/7
 
 Verordnung über die Arbeitszeit der Kantonsangestellten \*
 
-Vom 28.09.2004 (Stand 01.09.2014)
+(Arbeitszeitverordnung, AZV)
+
+Vom 28.09.2004 (Stand 01.01.2016)
 
 Der Regierungsrat,
 
@@ -46,6 +48,10 @@ verordnet:
 - a. von 08.00 bis 11.15 Uhr;
 - b. von 14.00 bis 16.30 Uhr.
 
+###### Art. 4a \* Schalteröffnungszeiten
+
+<sup>1</sup> Die Schalter sind von Montag bis Freitag zwischen 08.00 Uhr und 12.00 Uhr und zwischen 13.30 Uhr und 17.00 Uhr besetzt, am Donnerstag bis 17.30 Uhr; vor Feiertagen und öffentlichen Ruhetagen endet die Öffnungszeit um 16.30 Uhr.
+
 ###### Art. 5 Sollzeit
 
 <sup>1</sup> Die Sollzeit ist die auf einen Monat bzw. ein Jahr aufgerechnete Summe der täglichen Normalarbeitszeit; sie wird jeweils im Voraus errechnet und bekanntgegeben.
@@ -64,15 +70,23 @@ verordnet:
 
 <sup>2</sup> Arbeitspausen werden als Arbeitszeit gerechnet; sie dürfen höchstens 30 Minuten pro Tag betragen.
 
+<sup>3</sup> Rauchpausen ausserhalb der Arbeitspausen gelten nicht als Arbeitszeit. \*
+
 ###### Art. 9 Bezahlte Abwesenheiten
 
 <sup>1</sup> Bei bezahlten Abwesenheiten (Militär- und Zivilschutzdienstleistungen, Krankheit, Unfall, Aus- und Weiterbildung im Interesse des Arbeitgebers, Teilnahme an Tagungen, Ferien und Urlaube usw.) wird die tägliche Normalarbeitszeit angerechnet.
 
 <sup>2</sup> Dauert die tatsächlich geleistete Arbeitszeit länger, kann diese mit Zustimmung des Vorgesetzten angerechnet werden.
 
+###### Art. 9a \* Teilnahme an Personalanlässen
+
+<sup>1</sup> Bei Personalanlässen (Betriebsausflug) wird die tägliche Normalarbeitszeit angerechnet; Mitarbeiterinnen und Mitarbeiter, die daran nicht teilnehmen, beziehen entweder Ferien oder verrichten ihre Arbeit.
+
+<sup>2</sup> Die Teilnahme an Personalanlässen von kürzerer Dauer gilt innerhalb der Gleitzeit als Arbeitszeit und ausserhalb der Gleitzeit als Freizeit.
+
 ###### Art. 10 Unbezahlte Abwesenheiten
 
-<sup>1</sup> Abwesenheiten für private Zwecke (gelegentlichen Arzt- und Zahnarztbesuch usw.) gelten nicht als Arbeitszeit und haben nach Möglichkeit ausserhalb der Blockzeit zu erfolgen.
+<sup>1</sup> Abwesenheiten für private Zwecke (gelegentliche Arzt- und Zahnarztbesuche, ärztlich verordnete Therapien, Apéros usw.) gelten nicht als Arbeitszeit und haben nach Möglichkeit ausserhalb der Blockzeit zu erfolgen. \*
 
 # 2. Gleitende Arbeitszeit
 
@@ -183,6 +197,11 @@ SBE IX/3 160
 | 22.04.2014 | 01.09.2014 | Art. 19 Abs. 1 | geändert | SBE 2014 23 |
 | 22.04.2014 | 01.09.2014 | Art. 20 Abs. 1 | geändert | SBE 2014 23 |
 | 22.04.2014 | 01.09.2014 | Art. 21 Abs. 1 | geändert | SBE 2014 23 |
+| 24.03.2015 | 01.01.2016 | Erlasstitel | geändert | SBE 2015 45 |
+| 24.03.2015 | 01.01.2016 | Art. 4a | eingefügt | SBE 2015 45 |
+| 24.03.2015 | 01.01.2016 | Art. 8 Abs. 3 | eingefügt | SBE 2015 45 |
+| 24.03.2015 | 01.01.2016 | Art. 9a | eingefügt | SBE 2015 45 |
+| 24.03.2015 | 01.01.2016 | Art. 10 Abs. 1 | geändert | SBE 2015 45 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -190,8 +209,13 @@ SBE IX/3 160
 |---|---|---|---|---|
 | Erlass | 28.09.2004 | 01.01.2005 | Erstfassung | SBE IX/3 160 |
 | Erlasstitel | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 23 |
+| Erlasstitel | 24.03.2015 | 01.01.2016 | geändert | SBE 2015 45 |
 | Art. 1 Abs. 1 | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 23 |
 | Art. 2 Abs. 1 | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 23 |
+| Art. 4a | 24.03.2015 | 01.01.2016 | eingefügt | SBE 2015 45 |
+| Art. 8 Abs. 3 | 24.03.2015 | 01.01.2016 | eingefügt | SBE 2015 45 |
+| Art. 9a | 24.03.2015 | 01.01.2016 | eingefügt | SBE 2015 45 |
+| Art. 10 Abs. 1 | 24.03.2015 | 01.01.2016 | geändert | SBE 2015 45 |
 | Art. 14 Abs. 1 | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 23 |
 | Art. 19 Abs. 1 | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 23 |
 | Art. 20 Abs. 1 | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 23 |
