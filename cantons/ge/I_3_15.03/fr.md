@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 3 15.03"
 title: "Règlement d’exécution de la loi fédérale sur les loteries et les paris professionnels, ainsi que sur la perception du droit des pauvres"
 lang: "fr"
-version: "2014-05-15"
-source: "https://www.lexfind.ch/tolv/174015/fr"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/174016/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31294"
 format: "pdf"
 ---
@@ -101,14 +101,15 @@ Le ou les organisateurs responsables doivent adresser au service un rapport dét
 Chapitre II(4) Lotos
 Art. 15(4) Lotos
 1 Seuls peuvent être autorisés à organiser des lotos :
-a) les cercles privés (art. 16, 17, al. 1, lettre c, et 38, de la loi sur la restauration, le débit de boissons et l’hébergement, du 17 décembre 1987) qui n’admettent à prendre part au
-jeu que les personnes régulièrement admises dans la société, conformément aux statuts. Ces groupements peuvent recevoir au maximum 3 autorisations par année;(7)
+a) les établissements régis par la loi sur la restauration, le débit de boissons, l’hébergement et le divertissement, du 19 mars 2015, qui sont au bénéfice de l’autorisation de
+restriction d’accès visée à l’article 27 de ladite loi (cercles, clubs privés) qui n’admettent à prendre part au jeu que les personnes régulièrement admises dans l’établissement,
+conformément à ses statuts (membres du cercle, du club privé). Ces établissements peuvent recevoir au maximum 3 autorisations par année;(17)
 b) les associations au sens des articles 60 à 79 du code civil constituées depuis 5 ans et réunissant 25 membres au moins. Les conditions suivantes sont applicables :
 1° une seule autorisation peut être accordée par année et par société. Elle est limitée à un seul jour et est prise en compte pour l’application de l’article 4, lettre a,
 2° aucune autorisation n’est accordée pendant le mois de décembre,
 3° le loto ne peut être exploité que dans des locaux situés dans la commune, le quartier ou l’agglomération où se trouve le siège de la société,
 4° seuls les lots en nature sont admis,
-5° seules peuvent être utilisées les séries de cartons fournies par le service. (13)
+5° seules peuvent être utilisées les séries de cartons fournies par le service, (13)
 6° le prix maximum des cartons est fixé à 2 F. Toutefois 5 séries à 5 F peuvent être autorisées par loto.
 2 Aucune autorisation ne peut être délivrée aux sociétés d’épargne, de contemporains, aux amicales, « cagnottes » ou autres groupements analogues.
 
@@ -233,10 +234,12 @@ du droit des pauvres
 18.05.2010
 01.01.2011
 15.05.2014
+28.10.2015
 
 18.05.2010
 01.01.2011
 15.05.2014
+01.01.2016
 
 Modifications :
 1. n.t. : chap. V
@@ -260,3 +263,4 @@ n.t. : intitulé du règlement, 2, 3, 7, 11/2, 11/3, 12/2, 13/1, 14, 15/1b 5°, 
 14. n.t. : rectification selon 7C/1, B 2 05 (2/1)
 15. n.t. : rectification selon 7C/1, B 2 05 (30)
 16. n.t. : rectification selon 7C/1, B 2 05 (2/1)
+17. n.t. : 15/1a
