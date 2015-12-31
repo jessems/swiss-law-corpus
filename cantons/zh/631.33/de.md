@@ -1,10 +1,10 @@
 ---
 jurisdiction: "ZH"
 number: "631.33"
-title: "Verfügung der Finanzdirektion über die Pauschalierung von Berufsauslagen Unselbstständigerwerbender bei der Steuereinschätzung"
+title: "Verfügung der Finanzdirektion über die Pauschalierung von Berufsauslagen Unselbstständigerwerbender bei der Steuereinschätzung unter Berücksichtigung des Aus- und Weiterbildungsabzugs (ab Steuerperiode 2016)"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/122325/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/122328/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22069"
 format: "pdf"
 ---
@@ -15,10 +15,10 @@ Pauschalierung von Berufsauslagen bei der Steuereinschätzung
 
 Verfügung der Finanzdirektion
 über die Pauschalierung von Berufsauslagen
-Unselbstständigerwerbender
-bei der Steuereinschätzung
-(vom 27. Oktober 2008)1
-I. Unselbstständigerwerbende können als notwendige Berufsauslagen im Sinne von § 26 StG2 ohne besonderen Nachweis geltend
+Unselbstständigerwerbender bei der Steuereinschätzung unter Berücksichtigung des Ausund Weiterbildungsabzugs (ab Steuerperiode 2016)
+(vom 19. März 2015)1, 2
+Die Finanzdirektion verfügt:
+I. Unselbstständigerwerbende können als notwendige Berufsauslagen im Sinne von § 26 StG3 ohne besonderen Nachweis geltend
 machen:
 1. Für Fahrten zwischen Wohn- und Arbeitsstätte:
 a. bei ständiger Benützung öffentlicher Verkehrsmittel (Bahn, Schiff, Strassenbahn,
@@ -39,10 +39,8 @@ Verkehrsmittel fährt,
 und zurück) ergibt,
 – soweit der Steuerpflichtige auf Verlangen und gegen Entschädigung des Arbeitgebers das private Motorfahrzeug ständig während
 der Arbeitszeit benützt und für die Fahrten zwischen der Wohnund Arbeitsstätte keine Entschädigung erhält,
-– wenn der Steuerpflichtige zufolge Krankheit oder Gebrechlichkeit
-ausserstande ist, ein öffentliches Verkehrsmittel zu benützen.
 
-1. 1. 09 - 63
+1. 1. 16 - 91
 
 1
 
@@ -50,9 +48,13 @@ ausserstande ist, ein öffentliches Verkehrsmittel zu benützen.
 
 Pauschalierung von Berufsauslagen bei der Steuereinschätzung
 
+–
+
+wenn der Steuerpflichtige zufolge Krankheit oder Gebrechlichkeit
+ausserstande ist, ein öffentliches Verkehrsmittel zu benützen.
 In diesen Fällen können zum Abzug geltend gemacht werden:
-für Motorrad mit weissem Kontrollschild . . . . . . . . . . . . . . . . . . . 40 Rp. pro Fahrkilometer
-für Auto . . . . . . . . . . . . . . . . . 70 Rp. pro Fahrkilometer
+für Motorrad mit weissem Kontrollschild . . . . . . . . . . . . . . . . . . . . . 40 Rp. pro Fahrkilometer
+für Auto . . . . . . . . . . . . . . . . . . . . 70 Rp. pro Fahrkilometer
 Für Hin- und Rückfahrt über Mittag sind in diesen Fällen höchstens
 Fr. 3200 im Jahr (Abzug für auswärtige Verpflegung gemäss Ziff. 2
 unten) als Arbeitswegkosten abziehbar.
@@ -84,32 +86,29 @@ Pauschalierung von Berufsauslagen bei der Steuereinschätzung
 
 3. Für weitere Berufsauslagen wie Berufskleider,
 Berufswerkzeuge (inkl. EDV-Hard- und -Software), Fachliteratur, privates Arbeitszimmer,
-Beiträge an Berufsverbände, jedoch ohne Weiterbildungs- und Umschulungskosten gemäss
-Ziff. 4 unten . . . . . . . . . . . . . . . . . . . 3% des Nettolohns, mindestens
+Beiträge an Berufsverbände . . . . . . . . . . 3% des Nettolohns, mindestens
 jedoch Fr. 2000
 und höchstens
 Fr. 4000
 Der Nettolohn entspricht dem Bruttolohn
 nach Abzug der Beiträge an AHV/IV/EO und
 ALV, der laufenden Beiträge und von solchen
-aus Lohnerhöhungen an Personalvorsorgeeinrichtungen sowie der Prämien der obligatorischen Nichtberufs-Unfallversicherung.
-4. Für mit der Berufsausübung zusammenhängende Weiterbildungs- und Umschulungskosten . . . . . . . . . . . . . . . . . . . . . . . . Fr. 500
-5. Für Auslagen infolge Ausübung einer Nebenbeschäftigung in unselbstständiger Stellung . 20% der Einkünfte aus der
+aus Lohnerhöhungen an Personalvorsorgeeinrichtungen sowie der Prämien der obligatorischen Nichtberufsunfallversicherung.
+4. Für Auslagen infolge Ausübung einer Nebenbeschäftigung in unselbstständiger Stellung . . 20% der Einkünfte aus der
 Nebenbeschäftigung, mindestens
 jedoch Fr. 800
 und höchstens
 Fr. 2400
 II. Sind beide Ehegatten erwerbstätig, so werden die Abzüge für
 Berufsauslagen für jeden Ehegatten nach Massgabe seiner Beschäftigung berechnet.
-III. Soweit Berufsauslagen vom Arbeitgeber vergütet werden,
-steht dem Steuerpflichtigen kein Abzug zu.
-IV. Macht ein Steuerpflichtiger geltend, dass die tatsächlichen
-Auslagen die festgesetzten Pauschalen gemäss Ziff. I/3–5 übersteigen,
+III. Soweit Berufsauslagen vom Arbeitgeber vergütet werden, steht
+dem Steuerpflichtigen kein Abzug zu.
+IV. Macht ein Steuerpflichtiger geltend, dass die tatsächlichen Auslagen die festgesetzten Pauschalen gemäss Ziff. I/3 und 4 übersteigen,
 so sind die Berufsauslagen in vollem Umfang nachzuweisen.
-V. Steuerpflichtige haben der Steuererklärung ein vollständig
-und genau ausgefülltes Formular «Berufsauslagen» beizulegen.
+V. Steuerpflichtige haben der Steuererklärung ein vollständig und
+genau ausgefülltes Formular «Berufsauslagen» beizulegen.
 
-1. 1. 09 - 63
+1. 1. 16 - 91
 
 3
 
@@ -117,13 +116,22 @@ und genau ausgefülltes Formular «Berufsauslagen» beizulegen.
 
 Pauschalierung von Berufsauslagen bei der Steuereinschätzung
 
-VI. Diese Verfügung gilt ab der Steuerperiode 2009. Sie ersetzt auf
-diesen Zeitpunkt die Verfügung der Finanzdirektion über die Pauschalierung von Berufsauslagen Unselbstständigerwerbender bei der Steuereinschätzung vom 23. Oktober 2006 (ZStB I Nr. 17/202).
+VI. Unselbstständigerwerbende können zudem im Formular «Berufsauslagen» für Kosten der berufsorientierten Aus- und Weiterbildung im Sinne von § 31 Abs. 1 lit. k StG3 ohne besonderen Nachweis
+Fr. 500 geltend machen. Die Summe aus diesem Betrag und den Berufsauslagen ist in Ziff. 11 der Steuererklärung geltend zu machen.
+Machen Unselbstständigerwerbende jedoch höhere Kosten der
+berufsorientierten Aus- und Weiterbildung als Fr. 500 geltend, so sind
+diese in vollem Umfang nachzuweisen. In diesem Falle sind die Kosten
+im Formular «Aus- und Weiterbildung» auszuweisen und ist der Abzug
+in Ziff. 16.2 der Steuererklärung geltend zu machen; im Formular «Berufsauslagen» bzw. in Ziff. 11 der Steuererklärung kann diesfalls kein
+Abzug von Fr. 500 geltend gemacht werden.
+VII. Diese Verfügung gilt ab der Steuerperiode 2016. Sie ersetzt auf
+diesen Zeitpunkt die Verfügung der Finanzdirektion über die Pauschalierung von Berufsauslagen Unselbstständigerwerbender bei der Steuereinschätzung vom 27. Oktober 2008 (ZStB I Nr. 17/203).
 
 1
+
+OS 70, 253; Begründung siehe ABl 2015-05-22.
+Inkrafttreten: 1. Januar 2016.
+3 LS 631.1.
 2
 
 4
-
-OS 63, 614.
-LS 631.1.
