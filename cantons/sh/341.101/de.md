@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "341.101"
 title: "Justizvollzugsverordnung"
 lang: "de"
-version: "2013-05-01"
-source: "https://www.lexfind.ch/tolv/72634/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/72635/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14375"
 format: "pdf"
 ---
@@ -16,8 +16,7 @@ vom 19. Dezember 2006
 
 Der Regierungsrat des Kantons Schaffhausen,
 gestützt auf Art. 235 der Schweizerischen Strafprozessordnung
-vom 5. Oktober 2007 und Art. 95 ff. des Justizgesetzes vom 9. No2)
-vember 2009,
+vom 5. Oktober 2007 und Art. 95 ff. des Justizgesetzes vom 9. November 2009, 2)
 verordnet:
 
 I.
@@ -28,10 +27,7 @@ A.
 
 Zweck und Vollzugsbehörde
 
-§1
-
-2)
-
+§ 1 2)
 Die Justizvollzugsverordnung regelt den Vollzug von Strafen und Zweck
 Massnahmen, den Gefängnisbetrieb sowie das Inkasso im Zusammenhang mit Strafen, Massnahmen und Verfahrenskosten. Sie
 ist auch anwendbar bei Polizeihaft (vorläufige Festnahme), Untersuchungs-, Sicherheits- und Auslieferungshaft sowie bei Haft gestützt auf das Asyl- und Ausländerrecht.
@@ -47,7 +43,7 @@ von Sicherheitsleistungen. Das Inkasso erfolgt durch die kantonale
 Amtsblatt 2006, S. 1851
 Schaffhauser Rechtsbuch 1997
 
-1/2011
+1/2016
 
 1
 
@@ -77,21 +73,7 @@ Vollzugs in Sicherheitshaft versetzt, ist der Entscheid unverzüglich
 der Vollzugsbehörde mitzuteilen.
 3 Die Vollzugsbehörde erhält auf Verlangen die Akten.
 
-§ 3a
-Mitteilungen
-durch die
-Vollzugsbehörde
-
-3)
-
-1 Folgende Personen werden auf schriftliches Gesuch hin über den
-Straf- und Massnahmenantritt einer verurteilten Person, ihre Beurlaubung, Versetzung und Entlassung orientiert:
-a) Opfer von Straftaten der verurteilten Person, wenn diese Taten
-sie in ihrer körperlichen, sexuellen oder psychischen Integrität
-unmittelbar beeinträchtigten;
-b) andere Personen, die gegenüber der verurteilten Person ein
-höheres schutzwürdiges Interesse an der Information nachweisen können.
-2 Die verurteilte Person wird über die Mitteilung nicht informiert.
+§ 3a 10)
 
 C.
 
@@ -110,6 +92,12 @@ Freiheitsstrafe oder einer freiheitsentziehenden Massnahme.
 der Halbgefangenschaft oder tageweise zu verbüssen, erfolgt
 durch die Vollzugsbehörde zusammen mit der Vorladung zum
 Strafantritt.
+3
+Liegt Fluchtgefahr vor oder besteht eine erhebliche Gefährdung
+der Öffentlichkeit oder des Massnahmezweckes, so ist die Freiheitsstrafe oder freiheitsentziehende Massnahme sofort zu vollziehen.
+4 Wird der Vorladung nicht Folge geleistet, ist die Vollzugsbehörde
+befugt, die Verhaftung und nötigenfalls die Ausschreibung oder
+Auslieferung der verurteilten Person zu veranlassen.
 
 Schaffhauser Rechtsbuch 1997
 
@@ -117,15 +105,9 @@ Justizvollzugsverordnung (JVV)
 
 341.101
 
-3 Liegt Fluchtgefahr vor oder besteht eine erhebliche Gefährdung
-der Öffentlichkeit oder des Massnahmezweckes, so ist die Freiheitsstrafe oder freiheitsentziehende Massnahme sofort zu vollziehen.
-4
-Wird der Vorladung nicht Folge geleistet, ist die Vollzugsbehörde
-befugt, die Verhaftung und nötigenfalls die Ausschreibung oder
-Auslieferung der verurteilten Person zu veranlassen.
-
 §5
-1 Der Vollzug einer Freiheitsstrafe ist aufzuschieben oder einzustel- Aufschub und
+1
+Der Vollzug einer Freiheitsstrafe ist aufzuschieben oder einzustel- Aufschub und
 des
 len, wenn die verurteilte Person in Geisteskrankheit verfällt oder Einstellung
 Vollzugs
@@ -133,8 +115,7 @@ wenn infolge anderer Krankheit eine nahe Lebensgefahr zu befürchten ist.
 2 Wenn einer verurteilten Person oder deren Familie durch den
 Freiheitsentzug aussergewöhnliche erhebliche Nachteile erwachsen würden, so kann ein Aufschub bis höchstens sechs Monate
 gestattet werden.
-3
-Ein Verschiebungsgesuch ist spätestens 20 Tage vor Beginn des
+3 Ein Verschiebungsgesuch ist spätestens 20 Tage vor Beginn des
 Straf- oder Massnahmeantritts schriftlich und begründet der Vollzugsbehörde einzureichen.
 
 §6
@@ -161,25 +142,23 @@ Massnahmen vom 29. Oktober 2004, in welcher Anstalt oder von Massnahmen
 welcher Stelle die Freiheitsstrafe, Massnahme oder Weisung zu und Weisungen
 vollziehen ist.
 
+E.
+
+Rechtsschutz
+
+§ 9 2)
+Bei Untersuchungshaft richtet sich der Rechtsschutz nach der Rechtsschutz
+Strafprozessordnung, in den übrigen Fällen nach dem Verwaltungsrechtspflegegesetz.
+
 Schaffhauser Rechtsbuch 1997
 
-1/2011
+1/2016
 
 3
 
 341.101
 
 Justizvollzugsverordnung (JVV)
-
-E.
-§9
-Rechtsschutz
-
-Rechtsschutz
-2)
-
-Bei Untersuchungshaft richtet sich der Rechtsschutz nach der
-Strafprozessordnung, in den übrigen Fällen nach dem Verwaltungsrechtspflegegesetz.
 
 II.
 
@@ -193,15 +172,14 @@ Vollzugsplanung
 Zuständigkeit
 der Vollzugsbehörde
 
-Die Vollzugsbehörde bestimmt, nötigenfalls nach Einholung einer
+1 Die Vollzugsbehörde bestimmt, nötigenfalls nach Einholung einer
 Stellungnahme der Fachkommission zur Überprüfung der Gemeingefährlichkeit von Straftäterinnen und Straftätern, die geeignete
 Vollzugseinrichtung. Sie koordiniert die Planung des gesamten
 Vollzugs einschliesslich der Probezeit nach der Entlassung aus der
 Vollzugseinrichtung. Sie stellt sicher, dass die beteiligten Stellen,
 insbesondere die Vollzugseinrichtung, der Bewährungsdienst und
 Therapiepersonen, die für ihre Aufgabenerfüllung erforderlichen Informationen und Unterlagen erhalten.
-2
-Sie entscheidet über Vollzugsöffnungen wie die Bewilligung von
+2 Sie entscheidet über Vollzugsöffnungen wie die Bewilligung von
 Urlaub, die Verlegung in den offenen Vollzug, den Vollzug in Form
 des Arbeits- sowie des Wohn- und Arbeitsexternats, die bedingte
 Entlassung sowie die Unterbrechung des Vollzugs. Sie holt die für
@@ -209,13 +187,13 @@ den Entscheid nötigen Informationen bei den beteiligten Stellen ein.
 Sie kann die Kompetenz für die Bewilligung von Urlaub sowie des
 Wohn- und Arbeitsexternats der Leitung der Vollzugseinrichtung
 delegieren.
-3 Sie stellt der Vollzugseinrichtung die nötigen Unterlagen zur Verfügung wie den Vollzugsauftrag mit den Personalien, Delikten und
+3
+Sie stellt der Vollzugseinrichtung die nötigen Unterlagen zur Verfügung wie den Vollzugsauftrag mit den Personalien, Delikten und
 Vollzugsdaten, die Urteile, allfällige Gutachten und Empfehlungen
 der Fachkommission zur Überprüfung der Gemeingefährlichkeit
 und den Strafregisterauszug. Sie informiert soweit möglich über
 den Gesundheitszustand der eingewiesenen Person, den ausländerrechtlichen Status und allfällige Fernhaltemassnahmen sowie
 über hängige Verfahren.
-1
 
 § 11
 Zuständigkeit
@@ -225,21 +203,19 @@ der Vollzugseinrichtung
 
 Die Vollzugseinrichtung erstellt zusammen mit der eingewiesenen
 Person den Vollzugsplan. In die Planung werden einbezogen:
+a) die Vollzugsbehörde auf Verlangen;
+b) der Bewährungsdienst oder weitere Fachstellen nach Bedarf,
+insbesondere bei der Vorbereitung der Entlassung.
+
 Schaffhauser Rechtsbuch 1997
 
 Justizvollzugsverordnung (JVV)
 
-a)
-b)
-
 341.101
 
-die Vollzugsbehörde auf Verlangen;
-der Bewährungsdienst oder weitere Fachstellen nach Bedarf,
-insbesondere bei der Vorbereitung der Entlassung.
-
 § 12
-1 Der Bewährungsdienst berichtet der Vollzugsbehörde und der Zuständigkeit
+1
+Der Bewährungsdienst berichtet der Vollzugsbehörde und der Zuständigkeit
 Vollzugseinrichtung über die eingewiesene Person, wenn er diese des
 Bewährungsaufgrund einer früheren Betreuung bereits kennt, und gibt Empfeh- dienstes
 lungen für die Vollzugsplanung.
@@ -256,12 +232,12 @@ Rechte abgeleitet werden. Er ist eine wesentliche Grundlage für die
 Meinungsbildung und Entscheidfindung bei wichtigen Vollzugsentscheiden. Bei der Anfechtung solcher Entscheide kann das Fehlen,
 die Unvollständigkeit, Rechtswidrigkeit oder Unzweckmässigkeit
 eines Vollzugsplanes gerügt werden.
-2
-Der Vollzugsplan wird periodisch überprüft und bei Bedarf angepasst. Die Ausarbeitung, periodische Überprüfung und allfällige
+2 Der Vollzugsplan wird periodisch überprüft und bei Bedarf angepasst. Die Ausarbeitung, periodische Überprüfung und allfällige
 Anpassung erfolgen nicht in einem förmlichen Verwaltungsverfahren.
 
 § 14
-1 Die Vollzugsplanung erfasst Stärken und Schwächen der einge- Ziele, Inhalt und
+1
+Die Vollzugsplanung erfasst Stärken und Schwächen der einge- Ziele, Inhalt und
 wiesenen Person und zielt darauf ab, Massnahmen für eine straf- Verfahren
 freie Lebensgestaltung schrittweise zu verwirklichen und die Legalprognose dadurch nachhaltig zu verbessern.
 2 Der Vollzugsplan legt für jede eingewiesene Person je nach Vollzugsdauer und den nach der Entlassung zu erwartenden Lebensverhältnissen die Vollzugsziele fest und nennt die Massnahmen
@@ -269,10 +245,14 @@ sowie pädagogischen und therapeutischen Mittel, mit denen diese
 Ziele erreicht werden sollen. Die Einhaltung des Vollzugsplanes
 und die aktive Mitwirkung der eingewiesenen Person bei der Erreichung der Vollzugsziele sind Voraussetzung für die Bewilligung von
 Vollzugsöffnungen und -phasen.
+3 Im Strafvollzug wird die Vollzugsplanung darauf ausgerichtet,
+dass die eingewiesene Person nach Verbüssung von zwei Dritteln
+der Strafe bedingt entlassen werden kann, wenn nicht besondere
+Gründe entgegenstehen.
 
 Schaffhauser Rechtsbuch 1997
 
-1/2014
+1/2016
 
 5
 
@@ -280,12 +260,7 @@ Schaffhauser Rechtsbuch 1997
 
 Justizvollzugsverordnung (JVV)
 
-3 Im Strafvollzug wird die Vollzugsplanung darauf ausgerichtet,
-dass die eingewiesene Person nach Verbüssung von zwei Dritteln
-der Strafe bedingt entlassen werden kann, wenn nicht besondere
-Gründe entgegenstehen.
-4
-Der Vollzugsplan wird schriftlich erstellt. Mit der eingewiesenen
+4 Der Vollzugsplan wird schriftlich erstellt. Mit der eingewiesenen
 Person wird ein Eintritts- beziehungsweise Abklärungsgespräch
 durchgeführt, wo sie sich zum Inhalt des Vollzugsplans äussern
 und Vorschläge einbringen kann. Die gesetzliche Vertreterin oder
@@ -304,13 +279,12 @@ Ausgangs- und Urlaubsgewährung
 § 15
 Geltungsbereich
 
-1
-Die Bestimmungen betreffend Ausgangs- und Urlaubsgewährung
+1 Die Bestimmungen betreffend Ausgangs- und Urlaubsgewährung
 gelten für Personen im Normalvollzug.
-2
-Sie werden auf die Vollzugsform der Halbgefangenschaft, des Arbeitsexternates sowie den Massnahmenvollzug und den der Verwahrung vorausgehenden Strafvollzug sinngemäss angewendet,
+2 Sie werden auf die Vollzugsform der Halbgefangenschaft, des Arbeitsexternates sowie den Massnahmenvollzug und den der Verwahrung vorausgehenden Strafvollzug sinngemäss angewendet,
 soweit keine besondere Regelung besteht.
-3 Unter Vorbehalt der nachfolgenden Bestimmungen richtet sich die
+3
+Unter Vorbehalt der nachfolgenden Bestimmungen richtet sich die
 Gewährung von Ausgang und Urlaub nach der im Anhang bezeichneten Richtlinie der Ostschweizerischen Strafvollzugskommission.
 
 § 16
@@ -320,11 +294,11 @@ Zuständigkeit
 
 Die Vollzugsbehörde entscheidet über die Bewilligung von Ausgang und Urlaub. Sie kann diese Kompetenz an die Vollzugseinrichtung delegieren.
 2 Einer eingewiesenen Person im vorzeitigen Strafvollzug kann
-Ausgang oder Urlaub nur bewilligt werden, wenn die Staatsanwalt8)
-schaft zustimmt beziehungsweise keinen Einspruch erhebt.
-3
-Die Bewilligung kann mit Bedingungen und Auflagen verbunden
-werden. Insbesondere können eine Begleitung während des Ausgangs oder Urlaubs angeordnet oder die Einhaltung eines Urlaubs1
+Ausgang oder Urlaub nur bewilligt werden, wenn die Staatsanwaltschaft zustimmt beziehungsweise keinen Einspruch erhebt. 8)
+3 Die Bewilligung kann mit Bedingungen und Auflagen verbunden
+werden. Insbesondere können eine Begleitung während des Ausgangs oder Urlaubs angeordnet oder die Einhaltung eines Urlaubsprogramms verlangt werden. Die Vollzugseinrichtung überprüft die
+von der eingewiesenen Person angegebene Urlaubsadresse.
+1
 
 Schaffhauser Rechtsbuch 1997
 
@@ -332,10 +306,9 @@ Justizvollzugsverordnung (JVV)
 
 341.101
 
-programms verlangt werden. Die Vollzugseinrichtung überprüft die
-von der eingewiesenen Person angegebene Urlaubsadresse.
 § 17
-1 Der eingewiesenen Person kann Ausgang oder Urlaub bewilligt Voraussetzungen und
+1
+Der eingewiesenen Person kann Ausgang oder Urlaub bewilligt Voraussetzungen und
 werden, wenn:
 Dauer;
 a) keine Gefahr besteht, dass sie flieht oder weitere Straftaten 1. Allgemeines
@@ -350,13 +323,15 @@ Bedingungen und Auflagen hält und
 – während des Urlaubes das in sie gesetzte Vertrauen nicht
 missbraucht;
 e) sie über genügend Mittel verfügt, um die Kosten des Ausgangs oder Urlaubs zu bezahlen.
-2 Bei Verlegung in eine andere Vollzugseinrichtung richten sich
+2
+Bei Verlegung in eine andere Vollzugseinrichtung richten sich
 Zeitpunkt, Umfang und Dauer von Ausgang oder Urlaub nach dem
 Vollzugsplan, sofern die Bewilligungsvoraussetzungen weiter erfüllt
 sind.
 3 Die Ablehnung eines Ausgangs- oder Urlaubsgesuches ist kurz
 zu begründen.
-4 Ausgang oder Urlaub darf nicht im Ausland verbracht werden.
+4
+Ausgang oder Urlaub darf nicht im Ausland verbracht werden.
 
 § 18
 Der Ausgang dient der Kontaktpflege mit Personen ausserhalb der 2. Ausgang;
@@ -368,10 +343,13 @@ Im geschlossenen Vollzug ist Ausgang nur als Bestandteil thera- b) Vorauspeutisc
 Umfang und
 Gruppenausgang wird beaufsichtigt.
 Dauer
+§ 20
+1 Sachurlaub dient der Besorgung dringlicher, unaufschiebbarer 3. Sachurlaub;
+persönlicher, geschäftlicher und rechtlicher Angelegenheiten, für a) Zweck
 
 Schaffhauser Rechtsbuch 1997
 
-1/2011
+1/2016
 
 7
 
@@ -379,11 +357,6 @@ Schaffhauser Rechtsbuch 1997
 
 Justizvollzugsverordnung (JVV)
 
-3. Sachurlaub;
-a) Zweck
-
-Sachurlaub dient der Besorgung dringlicher, unaufschiebbarer
-persönlicher, geschäftlicher und rechtlicher Angelegenheiten, für
 welche die Anwesenheit der eingewiesenen Person ausserhalb der
 Vollzugseinrichtung unerlässlich ist.
 2 Sachurlaub kann insbesondere bewilligt werden:
@@ -400,10 +373,6 @@ e) für den Besuch von medizinischen Behandlungen und Therapien, soweit diese ni
 f)
 für die Vorbereitung der Entlassung, insbesondere die Vorstellung am künftigen Arbeitsplatz, die Suche einer Unterkunft
 oder für Besprechungen mit den für die Nachbetreuung zuständigen Stellen.
-
-§ 20
-1
-
 § 21
 b) Dauer
 
@@ -416,27 +385,26 @@ a) Zweck
 
 8
 
-Beziehungsurlaub dient dem Aufbau, der Aufrechterhaltung und
+1 Beziehungsurlaub dient dem Aufbau, der Aufrechterhaltung und
 Pflege persönlicher und familiärer Beziehungen, soweit dies für die
 soziale Wiedereingliederung der eingewiesenen Person wertvoll
 und nötig ist. Er ist Bestandteil des Vollzugsplans.
-2 Beziehungsurlaub kann insbesondere bewilligt werden zum Besuch von:
+2
+Beziehungsurlaub kann insbesondere bewilligt werden zum Besuch von:
 a) Ehepartnern, eingetragenen Partnern, Lebenspartnern, eigenen Kindern, Eltern oder Geschwistern;
 b) weiteren nahen Verwandten, sofern zu diesen Personen engere Beziehungen bestehen;
-1
+c)
+anderen Personen, wenn die enge Beziehung nach der Entlassung eine echte Hilfe sein kann.
 
 Schaffhauser Rechtsbuch 1997
 
 Justizvollzugsverordnung (JVV)
 
-c)
-
 341.101
 
-anderen Personen, wenn die enge Beziehung nach der Entlassung eine echte Hilfe sein kann.
-
 § 23
-1 Beziehungsurlaub kann im geschlossenen Vollzug bewilligt wer- b) zeitliche
+1
+Beziehungsurlaub kann im geschlossenen Vollzug bewilligt wer- b) zeitliche
 den frühestens nach Verbüssung eines Drittels der Strafe, höchs- Voraussetzungen
 tens jedoch von 6 Jahren, falls der Aufenthalt in der Vollzugseinrichtung wenigstens 3 Monate gedauert hat.
 2 Untersuchungs- und Sicherheitshaft sowie Aufenthalte in anderen
@@ -448,8 +416,7 @@ jedem Fall ist jedoch der festgesetzte Mindestaufenthalt in der Vollzugseinricht
 folgendem Umfang gewährt werden: 28 Stunden pro vollzogenen Dauer
 Monat im ersten Jahr der Urlaubsberechtigung (total 14 Tage), in
 der Folge 32 Stunden pro vollzogenen Monat (total 16 Tage).
-2
-Beziehungsurlaub dauert im ersten Jahr der Urlaubsberechtigung
+2 Beziehungsurlaub dauert im ersten Jahr der Urlaubsberechtigung
 bis zu 56 Stunden, in der Folge bis zu 72 Stunden.
 
 C.
@@ -476,10 +443,12 @@ das deliktische und sonstige Verhalten der verurteilten Person, wobei
 – die Umstände ihrer Straftaten nur insoweit beachtlich sind,
 als sie Rückschlüsse auf die Täterpersönlichkeit und auf
 das künftige Verhalten erlauben;
+– das Verhalten im Strafvollzug in die Gesamtwürdigung
+einzubeziehen ist;
 
 Schaffhauser Rechtsbuch 1997
 
-1/2013
+1/2016
 
 9
 
@@ -487,13 +456,12 @@ Schaffhauser Rechtsbuch 1997
 
 Justizvollzugsverordnung (JVV)
 
-das Verhalten im Strafvollzug in die Gesamtwürdigung
-einzubeziehen ist;
-– neben der Wahrscheinlichkeit der Begehung neuer Straftaten das bedrohte Rechtsgut zu würdigen ist.
+–
+
+neben der Wahrscheinlichkeit der Begehung neuer Straftaten das bedrohte Rechtsgut zu würdigen ist.
 d) die nach der Entlassung zu erwartenden Lebensverhältnisse
 der verurteilten Person, namentlich der soziale Empfangsraum, die Arbeits- und Wohnsituation sowie die mutmasslichen Auswirkungen der Anordnung einer Bewährungshilfe
-oder von Massnahmen im Bereich des Erwachsenenschutz5)
-rechts oder des Asyl- und Ausländerrechts.
+oder von Massnahmen im Bereich des Erwachsenenschutzrechts oder des Asyl- und Ausländerrechts. 5)
 2 Von der Gewährung der frühestmöglichen bedingten Entlassung
 ist – sofern nicht anderen, legalprognostisch ungünstigen Faktoren
 nach Abs. 1 ein überwiegendes Gewicht zukommt – in der Regel
@@ -522,7 +490,6 @@ b) bei einem allfälligen Rückfall keine hochwertigen Rechtsgüter
 wie Leib und Leben oder sexuelle Integrität betroffen sind;
 c)
 der Gefahr neuerlicher Delinquenz durch Erteilung von Weisungen und durch Anordnung von Bewährungshilfe voraussichtlich wirksamer begegnet werden kann.
-–
 
 10
 
@@ -664,8 +631,7 @@ Allgemeine Bestimmungen
 § 31
 Vollzugsbereich
 Das kantonale Gefängnis dient dem Vollzug von
-2)
-a) Untersuchungs- und Sicherheitshaft;
+a) Untersuchungs- und Sicherheitshaft; 2)
 b) Freiheitsstrafen im Rahmen des Konkordates der ostschweizerischen Kantone über den Vollzug von Strafen und Massnahmen vom 29. Oktober 2004;
 c)
 Freiheitsentzügen im Bereich des Jugendstrafrechts von weniger als einem Monat, sofern keine geeignete Vollzugseinrichtung zur Verfügung steht;
@@ -675,8 +641,7 @@ Die eingewiesenen Personen haben Anspruch auf korrekte Be- Aufsicht
 handlung.
 2
 Das Volkswirtschaftsdepartement übt unter Vorbehalt der Befugnisse der Verfahrensleitung (Art. 235 StPO und Art. 30 JStPO) die
-2)
-Aufsicht über das Gefängnis aus.
+Aufsicht über das Gefängnis aus. 2)
 1
 
 Schaffhauser Rechtsbuch 1997
@@ -854,8 +819,7 @@ Der freie Verkehr mit in der Schweiz ansässigen Personen, wel- Privilegierte
 che zur Wahrung eines Berufs- oder Amtsgeheimnisses verpflichtet Kontakte
 sind, sowie mit schweizerischen Amtspersonen und Amtsstellen
 oder konsularischen Vertretern ist zu gewährleisten. Dies gilt auch
-für den Kontakt zum Mandatsträger beim Vorliegen einer umfas5)
-senden Beistandschaft.
+für den Kontakt zum Mandatsträger beim Vorliegen einer umfassenden Beistandschaft. 5)
 2 Im Übrigen gelten die üblichen Sicherheitskontrollen.
 1
 
@@ -1061,8 +1025,7 @@ Schulden;
 d) für Zahnbehandlungen.
 2 Das Guthaben wird am Entlassungstag nach Vereinbarung mit
 den zuständigen Betreuungsorganen der zu entlassenden Person
-oder zu seinen Gunsten dem Bewährungsdienst respektive bei umfassender Beistandschaft dem Beistand ausbezahlt oder überwiesen. Vorbehalten bleibt eine von den zuständigen Behörden verfügte Kostenbeteiligung. Ergeben sich Anstände, entscheidet die Ge5)
-fängnisverwaltung.
+oder zu seinen Gunsten dem Bewährungsdienst respektive bei umfassender Beistandschaft dem Beistand ausbezahlt oder überwiesen. Vorbehalten bleibt eine von den zuständigen Behörden verfügte Kostenbeteiligung. Ergeben sich Anstände, entscheidet die Gefängnisverwaltung. 5)
 
 d)
 
@@ -1199,13 +1162,11 @@ nach der Begehung. Die Verjährung ruht während einer Entweichung. Der Diszipli
 wenn seit der Begehung ein Jahr verstrichen ist.
 2 Der Vollzug einer Disziplinarmassnahme verjährt nach sechs Monaten.
 
+e)
+
 Untersuchungs- und Sicherheitshaft 2)
 
-e)
-§ 70
-
-2)
-
+§ 70 2)
 Anwendbare
 Bestimmungen
 
@@ -1218,8 +1179,7 @@ Gefängnisleitung
 
 Bei der Anordnung von Untersuchungs- oder Sicherheitshaft hat
 die Verfahrensleitung der Gefängnisverwaltung sofort schriftlich
-2)
-Mitteilung zu machen.
+Mitteilung zu machen. 2)
 2
 Ist im Anschluss an eine solche Haft eine Freiheitsstrafe zu vollziehen, so ist auch die Vollzugsbehörde zu benachrichtigen.
 3 Die richterliche Behörde teilt der Gefängnisverwaltung unverzüglich die Entlassung und jede Änderung des Haftstatus sowie einen
@@ -1227,8 +1187,7 @@ allfälligen Wechsel der zuständigen Behörde mit.
 4 Die Gefängnisverwaltung stellt sicher, dass die Verhafteten den
 Strafverfolgungsbehörden und den Gerichten jederzeit zur Verfügung stehen. Diese teilen ihrerseits der Gefängnisverwaltung mit,
 wenn sich die verhaftete Person für längere Zeit nicht in der Zelle
-2)
-befindet.
+befindet. 2)
 
 § 71
 
@@ -1245,8 +1204,7 @@ Justizvollzugsverordnung (JVV)
 § 72
 1
 Untersuchungs- und Sicherheitshaft wird in der Regel in Einzel- Einzelhaft
-haft vollzogen. Über Ausnahmen entscheidet die Verfahrenslei2)
-tung.
+haft vollzogen. Über Ausnahmen entscheidet die Verfahrensleitung. 2)
 2
 In Einzelhaft arbeiten die Verhafteten alleine und verbringen ihre
 Freizeit in der Zelle.
@@ -1261,11 +1219,9 @@ leiters bei
 Bewilligung der Verfahrensleitung, welche die zur Verhütung von UntersuchungsMissbräuchen erforderlichen Anordnungen trifft. Die Übergabe oder haft
 Annahme von Nachrichten, Gegenständen oder Gaben ist ohne
 Zustimmung der Verfahrensleitung untersagt. Diese kann weitere
-2)
-Einschränkungen verfügen.
+Einschränkungen verfügen. 2)
 2 Das Recht auf unkontrollierten Verkehr und Besuch steht nur der
-zugelassenen Rechtsvertreterin oder dem zugelassenen Rechtsvertreter sowie schweizerischen Amtspersonen oder konsularischen Vertretungen zu. Dies gilt auch für den Kontakt zum Man5)
-datsträger beim Vorliegen einer umfassenden Beistandschaft.
+zugelassenen Rechtsvertreterin oder dem zugelassenen Rechtsvertreter sowie schweizerischen Amtspersonen oder konsularischen Vertretungen zu. Dies gilt auch für den Kontakt zum Mandatsträger beim Vorliegen einer umfassenden Beistandschaft. 5)
 
 f)
 
@@ -1293,10 +1249,7 @@ Schaffhauser Rechtsbuch 1997
 
 Justizvollzugsverordnung (JVV)
 
-§ 76
-
-2)
-
+§ 76 2)
 Trennung von
 anderen
 Haftarten
@@ -1674,8 +1627,7 @@ verspätet einrückt, in alkoholisiertem Zustand oder unter Drogeneinfluss einr�
 oder Drogen besitzt, konsumiert oder weitergibt;
 b) die Leistung des Barvorschusses oder die Zahlung des Kostgeldes verweigert.
 2 Bei leichtem Verschulden kann von einem Widerruf der Bewilligung Umgang genommen werden. Ebenso kann von einem Widerruf Umgang genommen werden, wenn die verurteilte Person nach
-unverschuldetem Verlust der Beschäftigung während des Strafvollzugs innerhalb von vierzehn Tagen eine andere geeignete
-Einsatzmöglichkeit findet, sofern die Betreuung und Überwachung
+unverschuldetem Verlust der Beschäftigung während des Strafvollzugs innerhalb von vierzehn Tagen eine andere geeignete Einsatzmöglichkeit findet, sofern die Betreuung und Überwachung
 während der Beschäftigungslosigkeit gewährleistet sind.
 3 Disziplinarmassnahmen bleiben vorbehalten. Wird gegen die verurteilte Person eine Strafuntersuchung eingeleitet, kann der Vollzug
 der Halbgefangenschaft unterbrochen und bei einer Verurteilung
@@ -1887,10 +1839,7 @@ E.
 
 Sicherheitshaft 9)
 
-§ 113a
-
-9)
-
+§ 113a 9)
 1 Das überwiegende öffentliche Interesse für die Anordnung von Sicherheitshaft
 Sicherheitshaft gemäss Art. 95bis Justizgesetz liegt insbesondere
 dann vor, wenn
@@ -2020,8 +1969,7 @@ Bewährungssoziale Einrichtungen vorhanden sind, welche sich der Problem- hilfe
 stellungen und Defizite im Einzelfall annehmen.
 2 Eine bestehende umfassende Beistandschaft entbindet nicht von
 der Prüfung, ob Bewährungshilfe anzuordnen ist. Der Bewährungsdienst kann das Betreuungsmandat nach Absprache soweit
-sinnvoll und zweckmässig dem Beistand übertragen. Dieser erstat5)
-tet gegenüber dem Bewährungsdienst Bericht.
+sinnvoll und zweckmässig dem Beistand übertragen. Dieser erstattet gegenüber dem Bewährungsdienst Bericht. 5)
 
 § 118
 Bewährungshilfe wird in der Regel für die Dauer der Probezeit, je- Dauer der
@@ -2058,9 +2006,9 @@ Vollzugsbehörde und
 Bewährungsdienst
 
 Die Vollzugsbehörde des Urteilskantons beauftragt stets die in ihrem Kanton zuständige Stelle mit der Bewährungshilfe und der
-Weisungskontrolle. Wohnt die entlassene Person nicht im Urteilskanton, überträgt diese Stelle den Auftrag an die zuständige Stelle
-des Wohnsitzkantons. Der Wohnsitz richtet sich nach Art. 23 ff.
-ZGB.
+Weisungskontrolle. Wohnt die entlassene Person nicht im Urteilskanton, überträgt diese Stelle den Auftrag an die zuständige
+Stelle des Wohnsitzkantons. Der Wohnsitz richtet sich nach Art. 23
+ff. ZGB.
 2
 Die Bewährungshilfe und die Weisungskontrolle können an einen
 anderen als den Wohnsitzkanton übertragen werden, wenn der
@@ -2228,7 +2176,7 @@ Betäubungsmittel vom 3. Oktober 1951
 Aufgehoben
 Schaffhauser Rechtsbuch 1997
 
-1/2014
+1/2016
 
 43
 
@@ -2247,8 +2195,6 @@ Fussnoten:
 1) Amtsblatt 2006, S. 1851.
 2) Fassung gemäss RRB vom 21. Dezember 2010, in Kraft getreten am
 1. Januar 2011 (Amtsblatt 2010, S. 1881).
-3) Eingefügt durch RRB vom 21. Dezember 2010, in Kraft getreten am
-1. Januar 2011 (Amtsblatt 2010, S. 1881).
 4) Aufgehoben durch RRB vom 21. Dezember 2010, in Kraft getreten
 am 1. Januar 2011 (Amtsblatt 2010, S. 1881).
 5) Fassung gemäss RRB vom 4. Dezember 2012, in Kraft getreten am
@@ -2263,6 +2209,8 @@ Oktober 2012.
 2013 (Amtsblatt 2013, S. 537).
 9) Eingefügt durch RRB vom 9. April 2013, in Kraft getreten am 1. Mai
 2013 (Amtsblatt 2013, S. 537).
+10) Aufgehoben durch RRB vom 1. Dezember 2015, in Kraft getreten am
+1. Januar 2016 (Amtsblatt 2015, S. 1892).
 
 44
 
@@ -2285,27 +2233,17 @@ Richtlinie der Ostschweizerischen Strafvollzugskommission
 April 2006;
 d) Richtlinie der Ostschweizerischen Strafvollzugskommission
 über den Vollzug von Freiheitsstrafen und freiheitsentziehenden Massnahmen bei gemeingefährlichen Straftätern und
-6)
-Straftäterinnen vom 7. April 2006;
+Straftäterinnen vom 7. April 2006; 6)
 e) Richtlinie der Ostschweizerischen Strafvollzugskommission
 über die Gewährung des Arbeitsexternats und des Wohnexternats sowie über die Beschäftigung von eingewiesenen
 Personen bei einem privaten Arbeitgeber vom 7. April 2006;
 f)
 Richtlinie der Ostschweizerischen Strafvollzugskommission
 über den Vollzug von stationären Suchttherapien vom 7. April
-7)
-2006.
+2006. 7)
 
 Schaffhauser Rechtsbuch 1997
 
 1/2014
 
 45
-
-341.101
-
-46
-
-Justizvollzugsverordnung (JVV)
-
-Schaffhauser Rechtsbuch 1997
