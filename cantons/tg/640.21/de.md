@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "640.21"
 title: "Verordnung des Regierungsrates über die Pauschalierung der besonderen Berufsauslagen bei unselbständiger Erwerbstätigkeit"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/92159/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/92162/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18447"
 format: "pdf"
 ---
@@ -14,31 +14,30 @@ format: "pdf"
 Verordnung des Regierungsrates über die Pauschalierung
 der besonderen Berufsauslagen bei unselbständiger
 Erwerbstätigkeit
-vom 24. November 1992 (Stand 1. Januar 2009)
+vom 24. November 1992 (Stand 1. Januar 2016)
 
 1. Berufsauslagen
 § 1
 Fahrt zur Arbeitsstätte
 1 Für Kosten der Fahrt zwischen Wohn- und Arbeitsstätte sind in der Regel bei beachtenswerter Entfernung zum Abzug zugelassen:
 1. * bei Benützung öffentlicher Verkehrsmittel: die tatsächlichen Kosten;
-2. * bei Benützung eines Fahrrades oder eines Motorfahrrades mit gelbem Kontrollschild: bis Fr. 700.– im Jahr;
+2. * bei Benützung eines Fahrrades oder eines Motorfahrrades mit gelbem
+Kontrollschild: bis Fr. 700.– im Jahr;
 3. * bei Benützung eines Motorrades oder eines Privatautos: der Betrag, den der
-Steuerpflichtige bei Benützung des zur Verfügung stehenden öffentlichen
-Verkehrsmittels hätte auslegen müssen; steht kein solches zur Verfügung oder
+Steuerpflichtige bei Benützung des zur Verfügung stehenden öffentlichen Verkehrsmittels hätte auslegen müssen; steht kein solches zur Verfügung oder
 kann dessen Benützung dem Steuerpflichtigen nicht zugemutet werden, ist pro
 Fahrkilometer ein Abzug bis Fr. –.40 für Motorräder mit weissem Kontrollschild und für Autos gemäss jährlicher Kilometerleistung wie folgt zulässig:
-a.
-bis 5 000 km
-Fr. –.70;
-b.
-von 5 001 bis 10 000 km
-Fr. –.65;
-c.
-von 10 001 bis 15 000 km
+a. *
+bis 3 000 km
 Fr. –.60;
-d.
-über 15 000 km
-Fr. –.50.
+b. *
+von 3 001 bis 5 000 km
+Fr. –.50;
+c. *
+über 5 000 km
+Fr. –.40.
+d. *
+…
 2 Für die Hin- und Rückfahrt über Mittag können jedoch zusammen höchstens die in
 § 2 Absatz 2 genannten Beträge berechnet werden.
 § 2
@@ -60,9 +59,8 @@ Der Pauschalabzug für Mehrkosten der auswärtigen Verpflegung beträgt Fr. 15.�
 für jede auswärtige Hauptmahlzeit (in der Regel nur für Mittagessen), bei ständiger
 auswärtiger Verpflegung Fr. 3 200.– im Jahr. Vorbehalten sind folgende Ausnahmen: *
 1.
-Nur der halbe Abzug (Fr. 7.50 im Tag, Fr. 1 600.– im Jahr) ist ordentlicherweise zulässig, wenn Hauptmahlzeiten vom Arbeitgeber anders als in bar verbilligt werden (Abgabe von Gutscheinen) oder wenn sie in einer Kantine, einem Personalrestaurant oder einer Gaststätte des Arbeitgebers eingenommen
-werden können. Wer wegen kurzer Essenspausen gezwungen ist, mindestens
-einmal pro Tag eine Hauptmahlzeit beim Arbeitgeber einzunehmen (wie zum
+Nur der halbe Abzug (Fr. 7.50 im Tag, Fr. 1 600.– im Jahr) ist ordentlicherweise zulässig, wenn Hauptmahlzeiten vom Arbeitgeber anders als in bar verbilligt werden (Abgabe von Gutscheinen) oder wenn sie in einer Kantine, einem
+Personalrestaurant oder einer Gaststätte des Arbeitgebers eingenommen werden können. Wer wegen kurzer Essenspausen gezwungen ist, mindestens einmal pro Tag eine Hauptmahlzeit beim Arbeitgeber einzunehmen (wie zum
 Beispiel im Gastgewerbe), kann pro Tag (allenfalls pro Jahr) einen halben
 Abzug vornehmen. Die Einnahme weiterer Mahlzeiten beim Arbeitgeber gibt
 keinen Anspruch auf mehr als diesen halben Abzug.
@@ -120,7 +118,8 @@ werden durch die Steuerverwaltung festgelegt.
 2. Allgemeine Bestimmungen
 § 5*
 Dauer
-1 Die Abzüge gemäss §§ 1 bis 4a sind angemessen zu kürzen, wenn die unselbständige Erwerbstätigkeit nur während eines Teils des Jahres als Teilzeitarbeit oder im Nebenberuf ausgeübt wird.
+1 Die Abzüge gemäss §§ 1 bis 4a sind angemessen zu kürzen, wenn die unselbständige Erwerbstätigkeit nur während eines Teils des Jahres als Teilzeitarbeit oder im
+Nebenberuf ausgeübt wird.
 § 6
 Ausnahmen
 1 Soweit Berufsauslagen vom Arbeitgeber oder von anderer Seite vergütet werden
@@ -147,9 +146,14 @@ RRV Berufsauslagen unselbständige Erwerbstätigkeit (BerufsauslagenV)
 
 Änderungstabelle - Nach Paragraph
 Element
+Erlass
 § 1 Abs. 1, 1.
 § 1 Abs. 1, 2.
 § 1 Abs. 1, 3.
+§ 1 Abs. 1, 3., a.
+§ 1 Abs. 1, 3., b.
+§ 1 Abs. 1, 3., c.
+§ 1 Abs. 1, 3., d.
 § 2 Abs. 2
 § 3 Abs. 4
 §4
@@ -160,9 +164,14 @@ Element
 4
 
 Beschluss
+24.11.1992
 02.12.2008
 02.12.2008
 01.12.2008
+27.04.2015
+27.04.2015
+27.04.2015
+27.04.2015
 20.02.2007
 20.02.2007
 18.10.1994
@@ -171,9 +180,14 @@ Beschluss
 02.12.2008
 
 Inkrafttreten
+01.01.1993
 01.01.2009
 01.01.2009
 01.01.2009
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 01.01.2007
 01.01.2007
 01.01.1995
@@ -182,9 +196,14 @@ Inkrafttreten
 01.01.2009
 
 Änderung
+Erstfassung
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+aufgehoben
 geändert
 eingefügt
 geändert
@@ -193,9 +212,14 @@ eingefügt
 geändert
 
 Amtsblatt
+keine Angabe
 49/2008
 49/2008
 49/2008
+18/2015
+18/2015
+18/2015
+18/2015
 8/2007
 8/2007
 42/1994
