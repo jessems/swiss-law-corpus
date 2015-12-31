@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "492.110"
 title: "Sprachenverordnung des Kantons Graubünden"
 lang: "de"
-version: "2015-05-01"
-source: "https://www.lexfind.ch/tolv/51377/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/51379/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9749"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 492.110
 
 Sprachenverordnung des Kantons Graubünden (SpV)
-Vom 11. Dezember 2007 (Stand 1. Mai 2015)
+Vom 11. Dezember 2007 (Stand 1. Januar 2016)
 
 Gestützt auf Art. 45 der Kantonsverfassung1)
 von der Regierung erlassen am 11. Dezember 2007
@@ -32,9 +32,9 @@ c)
 Zuständigkeit und Verfahren im Bereich der Förderung der rätoromanischen
 und italienischen Sprache sowie beim Austausch zwischen den kantonalen
 Sprachgemeinschaften;
-d)
-das Zusammenwirken des Kantons mit den Gemeinden, Regional- und
-Gemeindeverbänden, den Bezirken, Kreisen sowie anderen öffentlichrechtlichen Körperschaften bei der Bestimmung ihrer Amts- und Schulsprachen.
+d) * das Zusammenwirken des Kantons mit den Gemeinden, Gemeindeverbänden,
+Bezirken, Regionen sowie anderen öffentlichrechtlichen Körperschaften bei
+der Bestimmung ihrer Amts- und Schulsprachen.
 Art. 2
 
 Zuständigkeit
@@ -67,9 +67,9 @@ Art. 4
 1
 Fachstelle für allgemeine Fragen im Zusammenhang mit den kantonalen Landesund Amtssprachen sowie der Sprachenförderung ist das Amt für Kultur.
 2
-Kontaktstelle des Kantons zu den Gemeinden und Kreisen im Bereich der kommu nalen Amtssprachen ist die zuständige Dienststelle im Departement für Finanzen
+Kontaktstelle des Kantons zu den Gemeinden und Regionen im Bereich der kommunalen Amtssprachen ist die zuständige Dienststelle im Departement für Finanzen
 und Gemeinden; im Bereich der Schulsprachen obliegt diese Aufgabe den zuständigen Dienststellen des Erziehungs-, Kultur- und Umweltschutzdepartementes. Sie
-werden fachlich unterstützt durch die Fachstelle für Sprachenfragen.
+werden fachlich unterstützt durch die Fachstelle für Sprachenfragen. *
 
 2. Amtssprachen des Kantons
 Art. 5
@@ -414,6 +414,8 @@ Beschluss
 22.12.2009
 14.01.2014
 24.03.2015
+23.06.2015
+23.06.2015
 
 Inkrafttreten
 01.01.2008
@@ -421,6 +423,8 @@ Inkrafttreten
 01.01.2010
 01.08.2014
 01.05.2015
+01.01.2016
+01.01.2016
 
 Element
 Erlass
@@ -428,6 +432,8 @@ Art. 5 Abs. 1, e)
 Art. 6
 Art. 16 Abs. 1
 Art. 19a
+Art. 1 Abs. 1, d)
+Art. 4 Abs. 2
 
 Änderung
 Erstfassung
@@ -435,9 +441,13 @@ geändert
 totalrevidiert
 geändert
 eingefügt
+geändert
+geändert
 
 AGS Fundstelle
 2015-015
+2015-019
+2015-019
 
 9
 
@@ -446,6 +456,8 @@ AGS Fundstelle
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+Art. 1 Abs. 1, d)
+Art. 4 Abs. 2
 Art. 5 Abs. 1, e)
 Art. 6
 Art. 16 Abs. 1
@@ -455,6 +467,8 @@ Art. 19a
 
 Beschluss
 11.12.2007
+23.06.2015
+23.06.2015
 22.12.2009
 22.12.2009
 14.01.2014
@@ -462,6 +476,8 @@ Beschluss
 
 Inkrafttreten
 01.01.2008
+01.01.2016
+01.01.2016
 01.01.2010
 01.01.2010
 01.08.2014
@@ -470,9 +486,13 @@ Inkrafttreten
 Änderung
 Erstfassung
 geändert
+geändert
+geändert
 totalrevidiert
 geändert
 eingefügt
 
 AGS Fundstelle
+2015-019
+2015-019
 2015-015
