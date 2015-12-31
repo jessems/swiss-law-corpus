@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "450.200"
 title: "Gesetz über Ausbildungsbeiträge"
 lang: "it"
-version: "2007-08-01"
-source: "https://www.lexfind.ch/tolv/46385/it"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/46387/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8686"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Legge sui contributi di formazione (Legge sulle borse di
 studio, LCBor)
-del 5 dicembre 2006 (stato 1 agosto 2007)
+del 5 dicembre 2006 (stato 1 gennaio 2016)
 
 Il Gran Consiglio del Cantone dei Grigioni 1),
 visto l'art. 31 della Costituzione cantonale2);
@@ -198,9 +198,9 @@ dell'ordinanza competono al Servizio.
 Art. 18
 Elaborazione dei dati e assistenza amministrativa
 1
-Il Servizio e le autorità di Cantone, distretti, circoli e comuni che elaborano dati
-conformemente al capoverso 2, trasmettono i dati importanti per l'attuazione della
-presente legge.
+Il Servizio e le autorità di Cantone, distretti, regioni e comuni che elaborano dati
+conformemente al capoverso 2 trasmettono i dati importanti per l'attuazione della
+presente legge. *
 2
 Devono essere trasmessi i seguenti dati dei richiedenti e delle persone che nei loro
 confronti hanno un obbligo di mantenimento o di assistenza:
@@ -302,18 +302,22 @@ Posta in vigore per l'anno scolastico 2007/2008 con DG del 19 giu. 2007.
 Tabella modifiche - Secondo decisione
 Decisione
 05.12.2006
+13.01.2015
 
 Entrata in vigore
 01.08.2007
+01.01.2016
 
 Elemento
 atto normativo
+Art. 18 cpv. 1
 
 Cambiamento
 prima versione
+modifica
 
 Rimando AGS
--
+2015-005
 
 7
 
@@ -322,17 +326,21 @@ Rimando AGS
 Tabella modifiche - Secondo articolo
 Elemento
 atto normativo
+Art. 18 cpv. 1
 
 8
 
 Decisione
 05.12.2006
+13.01.2015
 
 Entrata in vigore
 01.08.2007
+01.01.2016
 
 Cambiamento
 prima versione
+modifica
 
 Rimando AGS
--
+2015-005

@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "450.200"
 title: "Gesetz über Ausbildungsbeiträge"
 lang: "rm"
-version: "2007-08-01"
-source: "https://www.lexfind.ch/tolv/46385/rm"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/46387/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8686"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Lescha davart las contribuziuns da scolaziun (lescha da
 stipendis, LStip)
-dals 05-12-2006 (versiun dals 01-08-2007)
+dals 05-12-2006 (versiun dals 01-01-2016)
 
 Il cussegl grond dal chantun Grischun1),
 sa basond sin l'art. 31 da la constituziun chantunala2),
@@ -226,9 +226,9 @@ da scolaziun a norma da questa lescha e da sia ordinaziun.
 Art. 18
 Elavuraziun da datas ed agid uffizial
 1
-Il post spezialisà e las autoritads dal chantun, dals districts, dals circuls e da las
+Il post spezialisà e las autoritads dal chantun, dals districts, da las regiuns e da las
 vischnancas che elavuran datas tenor l'alinea 2 transfereschan datas ch'èn
-impurtantas per realisar questa lescha.
+impurtantas per realisar questa lescha. *
 2
 I ston vegnir transferidas las suandantas datas da persunas petentas e da persunas
 che han in'obligaziun da mantegniment u da sustegn envers questas persunas:
@@ -348,37 +348,45 @@ messa en vigur cun CR dals 19 da zercladur 2007 per l'onn da scola 2007/2008
 Tabella da las modificaziuns - tenor conclus
 Conclus
 05-12-2006
+13-01-2015
 
 8
 
 Entrada en vigur
 01-08-2007
+01-01-2016
 
 Element
 relasch
+Art. 18 al. 1
 
 Modificaziun
 emprima versiun
+midada
 
 Publicaziun en la CUL
--
+2015-005
 
 450.200
 
 Tabella da las modificaziuns - tenor element
 Element
 relasch
+Art. 18 al. 1
 
 Conclus
 05-12-2006
+13-01-2015
 
 Entrada en vigur
 01-08-2007
+01-01-2016
 
 Modificaziun
 emprima versiun
+midada
 
 Publicaziun en la CUL
--
+2015-005
 
 9
