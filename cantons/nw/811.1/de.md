@@ -3,421 +3,281 @@ jurisdiction: "NW"
 number: "811.1"
 title: "Gesetz über die Förderung der Wirtschaft"
 lang: "de"
-version: "2010-09-01"
-source: "https://www.lexfind.ch/tolv/63936/de"
+version: "2016-01-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/811.1/versions/719/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12218"
-format: "pdf"
+format: "lexwork"
 ---
 
-811.1 Gesetz über die Förderung der Wirtschaft (Wirtschaftsförderungsgesetz, WFG 7 )
-vom 20. Oktober 1999 1
+811.1
+
+Gesetz<br>über die Förderung der Wirtschaft \*
+
+(Wirtschaftsförderungsgesetz, WFG)
+
+vom 20.10.1999 (Stand 01.01.2016)
+
 Der Landrat von Nidwalden,
-gestützt auf Art. 30 und 60 der Kantonsverfassung, in Ausführung des Bundesgesetzes vom 6. Oktober 2006 über
-Regionalpolitik 2 ,
-beschliesst: 7
-I.
 
-ALLGEMEINE BESTIMMUNGEN
+gestützt auf Art. 30 und 60 der Kantonsverfassung, in Ausführung des Bundesgesetzes vom 6. Oktober 2006 über Regionalpolitik[^1], \*
 
-Art. 1
+beschliesst:
 
-Grundsatz
+# 1 Allgemeine Bestimmungen
 
-1 Der Kanton trifft Massnahmen zur Förderung der Wirtschaft.
-2 Die Gemeinden unterstützen im Rahmen ihrer Möglichkeiten die Massnahmen des Kantons zur Schaffung günstiger
-wirtschaftlicher Rahmenbedingungen.
-3 Der Kanton und die Gemeinden unterstützen und vollziehen die Bundesmassnahmen zur regionalen
-Wirtschaftsförderung.
+###### Art. 1 Grundsatz
 
-Art. 2
+<sup>1</sup> Der Kanton trifft Massnahmen zur Förderung der Wirtschaft.
 
-Ziele
+<sup>2</sup> Die Gemeinden unterstützen im Rahmen ihrer Möglichkeiten die Massnahmen des Kantons zur Schaffung günstiger wirtschaftlicher Rahmenbedingungen.
 
-1 Die Massnahmen der Wirtschaftsförderung haben zum Ziel:
+<sup>3</sup> Der Kanton und die Gemeinden unterstützen und vollziehen die Bundesmassnahmen zur regionalen Wirtschaftsförderung.
 
-1.
+###### Art. 2 Ziele
 
-die Entwicklungsvoraussetzungen und die Wettbewerbsfähigkeit der Wirtschaft zu verbessern;
+<sup>1</sup> Die Massnahmen der Wirtschaftsförderung haben zum Ziel:
 
-2.
+- 1. die Entwicklungsvoraussetzungen und die Wettbewerbsfähigkeit der Wirtschaft zu verbessern;
+- 2. die Entwicklung bestehender und den Zuzug neuer Betriebe zu erleichtern;
+- 3. Arbeits- und Ausbildungsplätze zu erhalten und neue zu schaffen;
+- 4. die infrastrukturelle Grundversorgung zu erhalten, zu erneuern oder auszubauen;
+- 5. die Zusammenarbeit der Gemeinden untereinander sowie mit dem Kanton im Bereich der Wirtschaftsförderung zu verstärken;
+- 6. die interkantonale Zusammenarbeit zu fördern.
 
-die Entwicklung bestehender und den Zuzug neuer Betriebe zu erleichtern;
+<sup>2</sup> Die Erhaltung der natürlichen Lebensgrundlagen und die Ausgewogenheit zwischen Wirtschaftsstandort sowie Wohn- und Lebensraum Nidwalden sind bei der Umsetzung der Massnahmen zu berücksichtigen.
 
-3.
+###### Art. 3 Subsidiarität, Rechtsanspruch
 
-Arbeits- und Ausbildungsplätze zu erhalten und neue zu schaffen;
+<sup>1</sup> Leistungen der Wirtschaftsförderung werden nur ausgerichtet, wenn:
 
-4.
+- 1. eine ausreichende Beteiligung aufgrund anderer Erlasse nicht oder nicht in genügendem Umfang möglich ist;
+- 2. die Mittel privater Initiative nicht ausreichen und nicht genügend anderweitige Hilfe zur Verfügung steht.
 
-die infrastrukturelle Grundversorgung zu erhalten, zu erneuern oder auszubauen;
+<sup>2</sup> Auf Leistungen nach diesem Gesetz besteht kein Rechtsanspruch.
 
-5.
+# 2 Regionalpolitik \*
 
-die Zusammenarbeit der Gemeinden untereinander sowie mit dem Kanton im Bereich der Wirtschaftsförderung zu
-verstärken;
+###### Art. 4 Region
 
-6.
+<sup>1</sup> Die Gemeinden des Kantons Nidwalden und die Gemeinde Engelberg bilden die Region Nidwalden/Engelberg.
 
-die interkantonale Zusammenarbeit zu fördern.
+<sup>2</sup> Der Regierungsrat kann diese Zusammensetzung ändern sowie andere Regionen festlegen.
 
-2 Die Erhaltung der natürlichen Lebensgrundlagen und die Ausgewogenheit zwischen Wirtschaftsstandort sowie
-Wohn- und Lebensraum Nidwalden sind bei der Umsetzung der Massnahmen zu berücksichtigen.
+<sup>3</sup> Er regelt die Zusammenarbeit mit Kantonen, ausserkantonalen Gemeinden oder anderen öffentlich-rechtlichen oder privaten Körperschaften oder Verbänden durch Vereinbarung.
 
-Art. 3
+###### Art. 5 Entwicklungsträger
 
-Subsidiarität, Rechtsanspruch
+<sup>1</sup> Die Region errichtet einen Entwicklungsträger mit eigener Rechtspersönlichkeit und einer Geschäftsstelle.
 
-1 Leistungen der Wirtschaftsförderung werden nur ausgerichtet, wenn:
+<sup>2</sup> Der Regierungsrat schliesst mit dem regionalen Entwicklungsträger eine Leistungsvereinbarung ab.
 
-1.
+###### Art. 6 Kantonales Umsetzungsprogramm
 
-eine ausreichende Beteiligung aufgrund anderer Erlasse nicht oder nicht in genügendem Umfang möglich ist;
+<sup>1</sup> Die Direktion erarbeitet das kantonale Umsetzungsprogramm in Zusammenarbeit mit dem regionalen Entwicklungsträger.
 
-2.
+<sup>2</sup> Der Regierungsrat genehmigt das kantonale Umsetzungsprogramm; er stellt die Koordination mit dem kantonalen Richtplan sicher.
 
-die Mittel privater Initiative nicht ausreichen und nicht genügend anderweitige Hilfe zur Verfügung steht.
-2 Auf Leistungen nach diesem Gesetz besteht kein Rechtsanspruch.
+<sup>3</sup> Die Direktion stellt die Wirkungsmessung der geförderten Initiativen, Programme, Projekte und Infrastrukturvorhaben sicher.
 
-II. 7
-Art. 4
+###### Art. 7 Leistungen
 
-REGIONALPOLITIK
-Region
+<sup>1</sup> Der Kanton kann im Rahmen der verfügbaren Mittel Leistungen gemäss dem Bundesgesetz über Regionalpolitik[^2] in Form von Beiträgen oder Darlehen gewähren.
 
-1 Die Gemeinden des Kantons Nidwalden und die Gemeinde Engelberg bilden die Region Nidwalden/Engelberg.
-2 Der Regierungsrat kann diese Zusammensetzung ändern sowie andere Regionen festlegen.
-3 Er regelt die Zusammenarbeit mit Kantonen, ausserkantonalen Gemeinden oder anderen öffentlich-rechtlichen oder
-privaten Körperschaften oder Verbänden durch Vereinbarung.
+<sup>2</sup> Leistungen des Kantons können nebst den Bedingungen und Auflagen des Bundesrechts von weiteren Bedingungen abhängig gemacht und an Auflagen geknüpft werden.
 
-Art. 5
+<sup>3</sup> Leistungen werden in Form von Pauschalbeträgen gewährt.
 
-Entwicklungsträger
+###### Art. 8 Gesuche
 
-1 Die Region errichtet einen Entwicklungsträger mit eigener Rechtspersönlichkeit und einer Geschäftsstelle.
-2 Der Regierungsrat schliesst mit dem regionalen Entwicklungsträger eine Leistungsvereinbarung ab.
+<sup>1</sup> Gesuche für Leistungen sind mit den erforderlichen Unterlagen bei der Geschäftsstelle des Entwicklungsträgers einzureichen, welche diese mit dem Antrag des Entwicklungsträgers an die Direktion weiterleitet. Diese kann ergänzende Unterlagen verlangen und weitere Abklärungen treffen.
 
-Art. 6
+<sup>2</sup> Über die Gewährung von Leistungen entscheidet: \*
 
-Kantonales Umsetzungsprogramm
+- 1. die Direktion, wenn die Beiträge und Darlehen des Kantons zusammen höchstens Fr. 50'000.– betragen;
+- 2. der Regierungsrat, wenn die Beiträge und Darlehen des Kantons zusammen Fr. 50'000.– überschreiten.
 
-1 Die Direktion erarbeitet das kantonale Umsetzungsprogramm in Zusammenarbeit mit dem regionalen
-Entwicklungsträger.
-2 Der Regierungsrat genehmigt das kantonale Umsetzungsprogramm; er stellt die Koordination mit dem kantonalen
-Richtplan sicher.
-3 Die Direktion stellt die Wirkungsmessung der geförderten Initiativen, Programme, Projekte und Infrastrukturvorhaben
-sicher.
+<sup>3</sup> Die zuständige Instanz gemäss Abs. 2 kann, insbesondere bei interkantonalen Projekten, Vereinbarungen abschliessen und darin namentlich das Verfahren regeln. \*
 
-Art. 7
+###### Art. 9 Finanzierung
 
-Leistungen
+<sup>1</sup> Der Abschluss der Programmvereinbarungen und der Beschluss über die erforderlichen Rahmenkredite richten sich nach dem Finanzhaushaltgesetz (FHG)[^3]. Für die Beiträge und die Darlehen sind zwei verschiedene Rahmenkredite zu beschliessen.
 
-1 Der Kanton kann im Rahmen der verfügbaren Mittel Leistungen gemäss dem Bundesgesetz über Regionalpolitik 2 in
-Form von Beiträgen oder Darlehen gewähren.
-2 Leistungen des Kantons können nebst den Bedingungen und Auflagen des Bundesrechts von weiteren Bedingungen
-abhängig gemacht und an Auflagen geknüpft werden.
-3 Leistungen werden in Form von Pauschalbeträgen gewährt.
+<sup>2</sup> Die dem Kanton zustehenden Darlehensrückzahlungen werden zugunsten der Investitionsrechnung verbucht.
 
-Art. 8
+###### Art. 10–13 \* …
 
-Gesuche
+# 3 Massnahmen der Wirtschaftsförderung
 
-1 Gesuche für Leistungen sind mit den erforderlichen Unterlagen bei der Geschäftsstelle des Entwicklungsträgers
-einzureichen, welche diese mit dem Antrag des Entwicklungsträgers an die Direktion weiterleitet. Diese kann
-ergänzende Unterlagen verlangen und weitere Abklärungen treffen.
-2 Der Regierungsrat entscheidet über die Gewährung von Leistungen.
-3 Bei interkantonalen Projekten regelt der Regierungsrat die Zusicherung von Leistungen und die Zuständigkeit für die
-Durchführung des Verfahrens.
+###### Art. 14 Kontaktstelle für Wirtschaftsfragen
 
-Art. 9
+<sup>1</sup> Die zuständige Direktion führt für bestehende und ansiedlungsinteressierte Unternehmen eine Kontaktstelle für Wirtschaftsfragen.
 
-Finanzierung
+<sup>2</sup> Die Kontaktstelle hat insbesondere:
 
-1 Der Abschluss der Programmvereinbarungen und der Beschluss über die erforderlichen Rahmenkredite richten sich
-nach dem Finanzhaushaltgesetz (FHG) 8 . Für die Beiträge und die Darlehen sind zwei verschiedene Rahmenkredite zu
-beschliessen.
-2 Die dem Kanton zustehenden Darlehensrückzahlungen werden zugunsten der Investitionsrechnung verbucht.
+- 1. im Hinblick auf einen einfachen und beschleunigten Verfahrensgang die Verfahren der Verwaltung zu koordinieren;
+- 2. zwischen Unternehmen und der Verwaltung zu vermitteln;
+- 3. Unterstützung an Unternehmen bei der Realisierung von zukunftsorientierten Projekten zu vermitteln;
+- 4. Unternehmen zu beraten und zu betreuen.
 
-Art. 10
+<sup>3</sup> Die Kontaktstelle kann von anderen kantonalen und kommunalen Amtsstellen Auskünfte über hängige Verwaltungsverfahren einholen.
 
-… 7
+###### Art. 15 Beratung von Unternehmen 1. Beiträge
 
-Art. 11
+<sup>1</sup> Der Kanton kann zur Umsetzung von zukunftsorientierten Projekten finanzielle Beiträge für die Beratung und fachliche Unterstützung von Unternehmen durch Dritte gewähren.
 
-… 7
+<sup>2</sup> Zukunftsorientiert sind insbesondere Projekte, die:
 
-Art. 12
+- 1. bestehende Produktions- und Managementmethoden modernisieren;
+- 2. Produkte und Dienstleistungen entwickeln und verbessern;
+- 3. neuartige Lösungen anbieten für Produktionsprozesse oder für den Marktzutritt;
+- 4. auf strukturelle Reformen ausgerichtet sind.
 
-… 7
+###### Art. 16 2. Fachkommission
 
-Art. 13
+<sup>1</sup> Der Regierungsrat bezeichnet eine Fachkommission, welche über die Gewährung von Beiträgen entscheidet.
 
-… 7
+<sup>2</sup> Gesuche für einen Beitrag sind mit den erforderlichen Unterlagen dem zuständigen Amt einzureichen. Dieses leitet das Gesuch mit seinem Antrag an die Fachkommission zum Entscheid weiter.
 
-III.
+###### Art. 17 Vermittlung von Investoren
 
-MASSNAHMEN DER WIRTSCHAFTSFÖRDERUNG
+<sup>1</sup> Die zuständige Direktion errichtet und unterhält ein Informationssystem zur Vermittlung von Risikokapital an Unternehmen zur Umsetzung von Projekten.
 
-Art. 14
+###### Art. 18 Bürgschaften
 
-Kontaktstelle für Wirtschaftsfragen
+<sup>1</sup> Zur Beschaffung von lang- und mittelfristigem Darlehenskapital zugunsten bestehender oder neu zu gründender Klein- und Mittelbetriebe mit Entwicklungspotential fördert der Kanton die Bürgschaftsgewährung.
 
-1 Die zuständige Direktion führt für bestehende und ansiedlungsinteressierte Unternehmen eine Kontaktstelle für
-Wirtschaftsfragen.
-2 Die Kontaktstelle hat insbesondere:
+<sup>2</sup> Der Kanton kann:
 
-1.
+- 1. die Verwaltungskosten von Bürgschaftsgenossenschaften teilweise übernehmen;
+- 2. sich zur teilweisen Übernahme von Verlusten aus Bürgschaften gegenüber Bürgschaftsgenossenschaften verpflichten;
+- 3. sich an Bürgschaftsgenossenschaften beteiligen.
 
-im Hinblick auf einen einfachen und beschleunigten Verfahrensgang die Verfahren der Verwaltung zu koordinieren;
+###### Art. 19 Standortpromotion
 
-2.
+<sup>1</sup> Der Kanton betreibt Promotion für den Wirtschaftsstandort Nidwalden.
 
-zwischen Unternehmen und der Verwaltung zu vermitteln;
+<sup>2</sup> Der Kanton kann Beiträge an gemeinsame Standortpromotionen im Ausland für die Wirtschaftsstandorte Zentralschweiz und Schweiz gewähren.
 
-3.
+###### Art. 19a \* Flugplatz
 
-Unterstützung an Unternehmen bei der Realisierung von zukunftsorientierten Projekten zu vermitteln;
+<sup>1</sup> Der Kanton kann zur Sicherstellung eines zivilen Flugbetriebes auf dem Flugplatz Buochs:
 
-4.
+- 1. Beiträge und Darlehen an den Betrieb des Flugplatzes leisten;
+- 2. Beiträge und Darlehen an Investitionen für den Flugbetrieb leisten;
+- 3. Infrastrukturanlagen erwerben, veräussern, erstellen oder zur Verfügung stellen;
+- 4. Grundstücke erwerben, veräussern oder zur Verfügung stellen.
 
-Unternehmen zu beraten und zu betreuen.
+<sup>2</sup> Die Gewährung von Beiträgen an einen konzessionierten Regionalflugplatz oder eine Beteiligung sind ausgeschlossen.
 
-3 Die Kontaktstelle kann von anderen kantonalen und kommunalen Amtsstellen Auskünfte über hängige
-Verwaltungsverfahren einholen.
+###### Art. 20 Koordination der Wirtschaftsförderung
 
-Art. 15
+<sup>1</sup> Der Kanton fördert die Koordination der Wirtschaftsförderungsmassnahmen von Korporationen, Gemeinden, Kanton und Region.
 
-Beratung von Unternehmen
-1. Beiträge
+###### Art. 21 Internationale Zusammenarbeit
 
-1 Der Kanton kann zur Umsetzung von zukunftsorientierten Projekten finanzielle Beiträge für die Beratung und
+<sup>1</sup> Der Kanton kann sich an Projekten zur internationalen Zusammenarbeit der Regionen beteiligen.
 
-fachliche Unterstützung von Unternehmen durch Dritte gewähren.
-2 Zukunftsorientiert sind insbesondere Projekte, die:
+###### Art. 22 Finanzierung
 
-1.
+<sup>1</sup> Der Landrat beschliesst mit dem Voranschlag die Kredite zur Gewährung von Beiträgen an Massnahmen zur Wirtschaftsförderung.
 
-bestehende Produktions- und Managementmethoden modernisieren;
+# 4 Verfahren und Vollzug
 
-2.
+###### Art. 23 Auskunftspflicht, Sanktionen
 
-Produkte und Dienstleistungen entwickeln und verbessern;
+<sup>1</sup> Gesuchstellende müssen der zuständigen Instanz alle Auskünfte, die im Zusammenhang mit dem Vorhaben stehen, richtig und umfassend erteilen.
 
-3.
+<sup>2</sup> Wer die Auskunftspflicht verletzt, verliert die zugesicherte Hilfe. Bereits geleistete Unterstützungsbeiträge sind, je nach den Umständen, ganz oder teilweise zurückzuerstatten.
 
-neuartige Lösungen anbieten für Produktionsprozesse oder für den Marktzutritt;
+###### Art. 24 Bedingungen und Auflagen
 
-4.
+<sup>1</sup> Leistungen des Kantons können mit Bedingungen und Auflagen zur Sicherstellung der ordentlichen Verwendung der Mittel verbunden werden.
 
-auf strukturelle Reformen ausgerichtet sind.
+###### Art. 25 Wirtschaftsförderungsprogramme des Bundes
 
-Art. 16
+<sup>1</sup> Die zuständige Direktion vollzieht die Wirtschaftsförderungsprogramme des Bundes. Sie koordiniert den Vollzug, soweit die Programme in die sachliche Zuständigkeit einer anderen Direktion fallen.
 
-2. Fachkommission
+###### Art. 26 Vollzug
 
-1 Der Regierungsrat bezeichnet eine Fachkommission, welche über die Gewährung von Beiträgen entscheidet.
-2 Gesuche für einen Beitrag sind mit den erforderlichen Unterlagen dem zuständigen Amt einzureichen. Dieses leitet
-das Gesuch mit seinem Antrag an die Fachkommission zum Entscheid weiter.
+<sup>1</sup> Die zuständige Direktion trifft alle Massnahmen und Entscheide, die durch die Gesetzgebung nicht einer andern Behörde oder Amtsstelle übertragen sind.
 
-Art. 17
+<sup>2</sup> Der Regierungsrat erlässt die zum Vollzug erforderlichen Ausführungsbestimmungen.
 
-Vermittlung von Investoren
+###### Art. 26a \* Gebühren
 
-Die zuständige Direktion errichtet und unterhält ein Informationssystem zur Vermittlung von Risikokapital an
-Unternehmen zur Umsetzung von Projekten.
-Art. 18
+<sup>1</sup> Beim Vollzug dieses Gesetzes werden keine Gebühren erhoben.
 
-Bürgschaften
+###### Art. 27 \* Rechtsmittel
 
-1 Zur Beschaffung von lang- und mittelfristigem Darlehenskapital zugunsten bestehender oder neu zu gründender
-Klein- und Mittelbetriebe mit Entwicklungspotential fördert der Kanton die Bürgschaftsgewährung.
-2 Der Kanton kann:
+<sup>1</sup> Der Regierungsrat entscheidet im Bereich der Regionalpolitik als letzte kantonale Instanz. Die Rechtsmittel des Bundes richten sich nach Art. 23 des Bundesgesetzes über Regionalpolitik[^4].
 
-1.
+# 5 Schlussbestimmungen
 
-die Verwaltungskosten von Bürgschaftsgenossenschaften teilweise übernehmen;
+###### Art. 28 Aufhebung bisherigen Rechts
 
-2.
+<sup>1</sup> Folgende Erlasse werden aufgehoben:
 
-sich zur teilweisen Übernahme von Verlusten aus Bürgschaften gegenüber Bürgschaftsgenossenschaften
-verpflichten;
+- 1. das Einführungsgesetz vom 30. April 1978 zur Bundesgesetzgebung über Investitionshilfe für Berggebiete[^5];
+- 2. der Landratsbeschluss vom 22. März 1995 über die Erhöhung des Finanzierungsbeitrages des Kantons betreffend die Investitionshilfeleistungen für Berggebiete[^6].
 
-3.
+###### Art. 28a \* Übergangsbestimmungen
 
-sich an Bürgschaftsgenossenschaften beteiligen.
+<sup>1</sup> Für die bestehenden Investitionshilfedarlehen gelten bis zu deren vollständigen Rückzahlungen das Bundesgesetz vom 21. März 1997 über Investitionshilfen für Berggebiete (IHG)[^7] sowie die eidgenössischen und kantonalen Ausführungsbestimmungen[^8] dazu.
 
-Art. 19
+<sup>2</sup> Darlehensrückzahlungen werden zugunsten der Investitionsrechnung verbucht.
 
-Standortpromotion
+###### Art. 29 Inkrafttreten
 
-1 Der Kanton betreibt Promotion für den Wirtschaftsstandort Nidwalden.
-2 Der Kanton kann Beiträge an gemeinsame Standortpromotionen im Ausland für die Wirtschaftsstandorte
-Zentralschweiz und Schweiz gewähren.
+<sup>1</sup> Dieses Gesetz untersteht dem fakultativen Referendum; es ist im Amtsblatt zu veröffentlichen und in die Gesetzessammlung aufzunehmen.
 
-Art. 19a
+<sup>2</sup> Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens[^9].
 
-Flugplatz 6
+A 1999, 1473, A 2000, 75
 
-1 Der Kanton kann zur Sicherstellung eines zivilen Flugbetriebes auf dem Flugplatz Buochs:
+# Änderungstabelle - Nach Beschluss
 
-1.
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 20.10.1999 | 01.01.2000 | Erlass | Erstfassung | A 1999, 1473, A 2000, 75 |
+| 27.06.2001 | 01.01.2002 | Art. 26a | eingefügt | A 2001, 935, 1252 |
+| 30.05.2007 | 01.09.2007 | Art. 19a | eingefügt | A 2007, 887, 1463 |
+| 26.05.2010 | 01.09.2010 | Erlasstitel | geändert | A 2010, 975, 1575 |
+| 26.05.2010 | 01.09.2010 | Ingress | geändert | A 2010, 975, 1575 |
+| 26.05.2010 | 01.09.2010 | Titel 2 | geändert | A 2010, 975, 1575 |
+| 26.05.2010 | 01.09.2010 | Art. 10 | aufgehoben | A 2010, 975, 1575 |
+| 26.05.2010 | 01.09.2010 | Art. 11 | aufgehoben | A 2010, 975, 1575 |
+| 26.05.2010 | 01.09.2010 | Art. 12 | aufgehoben | A 2010, 975, 1575 |
+| 26.05.2010 | 01.09.2010 | Art. 13 | aufgehoben | A 2010, 975, 1575 |
+| 26.05.2010 | 01.09.2010 | Art. 28a | totalrevidiert | A 2010, 975, 1575 |
+| 27.05.2015 | 01.01.2016 | Art. 27 | totalrevidiert | A 2015, 881, 1338 |
+| 23.09.2015 | 01.01.2016 | Art. 8 Abs. 2 | geändert | A 2015, 1503, 2102 |
+| 23.09.2015 | 01.01.2016 | Art. 8 Abs. 3 | geändert | A 2015, 1503, 2102 |
 
-Beiträge und Darlehen an den Betrieb des Flugplatzes leisten;
+# Änderungstabelle - Nach Artikel
 
-2.
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 20.10.1999 | 01.01.2000 | Erstfassung | A 1999, 1473, A 2000, 75 |
+| Erlasstitel | 26.05.2010 | 01.09.2010 | geändert | A 2010, 975, 1575 |
+| Ingress | 26.05.2010 | 01.09.2010 | geändert | A 2010, 975, 1575 |
+| Titel 2 | 26.05.2010 | 01.09.2010 | geändert | A 2010, 975, 1575 |
+| Art. 8 Abs. 2 | 23.09.2015 | 01.01.2016 | geändert | A 2015, 1503, 2102 |
+| Art. 8 Abs. 3 | 23.09.2015 | 01.01.2016 | geändert | A 2015, 1503, 2102 |
+| Art. 10 | 26.05.2010 | 01.09.2010 | aufgehoben | A 2010, 975, 1575 |
+| Art. 11 | 26.05.2010 | 01.09.2010 | aufgehoben | A 2010, 975, 1575 |
+| Art. 12 | 26.05.2010 | 01.09.2010 | aufgehoben | A 2010, 975, 1575 |
+| Art. 13 | 26.05.2010 | 01.09.2010 | aufgehoben | A 2010, 975, 1575 |
+| Art. 19a | 30.05.2007 | 01.09.2007 | eingefügt | A 2007, 887, 1463 |
+| Art. 26a | 27.06.2001 | 01.01.2002 | eingefügt | A 2001, 935, 1252 |
+| Art. 27 | 27.05.2015 | 01.01.2016 | totalrevidiert | A 2015, 881, 1338 |
+| Art. 28a | 26.05.2010 | 01.09.2010 | totalrevidiert | A 2010, 975, 1575 |
 
-Beiträge und Darlehen an Investitionen für den Flugbetrieb leisten;
-
-3.
-
-Infrastrukturanlagen erwerben, veräussern, erstellen oder zur Verfügung stellen;
-
-4.
-
-Grundstücke erwerben, veräussern oder zur Verfügung stellen.
-
-2 Die Gewährung von Beiträgen an einen konzessionierten Regionalflugplatz oder eine Beteiligung sind
-ausgeschlossen.
-
-Art. 20
-
-Koordination der Wirtschaftsförderung
-
-Der Kanton fördert die Koordination der Wirtschaftsförderungsmassnahmen von Korporationen, Gemeinden, Kanton und
-Region.
-Art. 21
-
-Internationale Zusammenarbeit
-
-Der Kanton kann sich an Projekten zur internationalen Zusammenarbeit der Regionen beteiligen.
-Art. 22
-
-Finanzierung
-
-Der Landrat beschliesst mit dem Voranschlag die Kredite zur Gewährung von Beiträgen an Massnahmen zur
-
-Wirtschaftsförderung.
-IV.
-
-VERFAHREN UND VOLLZUG
-
-Art. 23
-
-Auskunftspflicht, Sanktionen
-
-1 Gesuchstellende müssen der zuständigen Instanz alle Auskünfte, die im Zusammenhang mit dem Vorhaben stehen,
-richtig und umfassend erteilen.
-2 Wer die Auskunftspflicht verletzt, verliert die zugesicherte Hilfe. Bereits geleistete Unterstützungsbeiträge sind, je
-nach den Umständen, ganz oder teilweise zurückzuerstatten.
-
-Art. 24
-
-Bedingungen und Auflagen
-
-Leistungen des Kantons können mit Bedingungen und Auflagen zur Sicherstellung der ordentlichen Verwendung der
-Mittel verbunden werden.
-Art. 25
-
-Wirtschaftsförderungsprogramme des Bundes
-
-Die zuständige Direktion vollzieht die Wirtschaftsförderungsprogramme des Bundes. Sie koordiniert den Vollzug, soweit
-die Programme in die sachliche Zuständigkeit einer anderen Direktion fallen.
-Art. 26
-
-Vollzug
-
-1 Die zuständige Direktion trifft alle Massnahmen und Entscheide, die durch die Gesetzgebung nicht einer andern
-Behörde oder Amtsstelle übertragen sind.
-2 Der Regierungsrat erlässt die zum Vollzug erforderlichen Ausführungsbestimmungen.
-
-Art. 26a
-
-Gebühren 5
-
-Beim Vollzug dieses Gesetzes werden keine Gebühren erhoben.
-Art. 27
-
-Rechtsmittel 7
-
-1 Verfügungen der Fachkommission und der Direktion können binnen 20 Tagen nach erfolgter Zustellung schriftlich
-und begründet mit Beschwerde beim Regierungsrat angefochten werden.
-2 Entscheide des Regierungsrates können binnen 20 Tagen nach erfolgter Zustellung schriftlich und begründet mit
-Beschwerde beim Verwaltungsgericht angefochten werden.
-3 Der Regierungsrat entscheidet im Bereich der Regionalpolitik als letzte kantonale Instanz. Die Rechtsmittel des
-Bundes richten sich nach Art. 23 des Bundesgesetzes über Regionalpolitik 2 .
-
-V.
-
-SCHLUSSBESTIMMUNGEN
-
-Art. 28
-
-Aufhebung bisherigen Rechts
-
-Folgende Erlasse werden aufgehoben:
-1.
-
-das Einführungsgesetz vom 30. April 1978 zur Bundesgesetzgebung über Investitionshilfe für Berggebiete 3 ;
-
-2.
-
-der Landratsbeschluss vom 22. März 1995 über die Erhöhung des Finanzierungsbeitrages des Kantons betreffend
-die Investitionshilfeleistungen für Berggebiete 4 .
-
-Art. 28a
-
-Übergangsbestimmungen 7
-
-1 Für die bestehenden Investitionshilfedarlehen gelten bis zu deren vollständigen Rückzahlungen das Bundesgesetz
-
-vom 21. März 1997 über Investitionshilfen für Berggebiete (IHG) 9 sowie die eidgenössischen und kantonalen
-Ausführungsbestimmungen 10 dazu.
-2 Darlehensrückzahlungen werden zugunsten der Investitionsrechnung verbucht.
-
-Art. 29
-
-Inkrafttreten
-
-1 Dieses Gesetz untersteht dem fakultativen Referendum; es ist im Amtsblatt zu veröffentlichen und in die
-Gesetzessammlung aufzunehmen.
-2 Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.
-
-Endnoten
-1
-
-A 1999, 1473, A 2000, 75; in Kraft seit 1. Januar 2000
-
-2
-
-SR 901.1
-
-3
-
-A 1978, 816
-
-4
-
-A 1995, 633
-
-5
-
-Fassung gemäss Landratsbeschluss vom 27. Juni 2001, A 2001, 935, 1252; in Kraft seit 1. Januar 2002
-
-6
-
-Fassung gemäss Landratsbeschluss vom 30. Mai 2007, A 2007, 887, 1463; in Kraft seit 1. September 2007
-
-7
-
-Fassung gemäss Landratsbeschluss vom 26. Mai 2010, A 2010, 975, 1575; in Kraft seit 1. September 2010
-
-8
-
-NG 511.1
-
-9
-
-AS 1997, 2995
-
-10
-
-A 1999, 1473; A 2000, 75
+[^1]: SR 901.1
+[^2]: SR 901.1
+[^3]: NG 511.1
+[^4]: SR 901.1
+[^5]: A 1978, 816
+[^6]: A 1995, 633
+[^7]: AS 1997, 2995
+[^8]: A 1999, 1473; A 2000, 75
+[^9]: In Kraft seit 1. Januar 2000
