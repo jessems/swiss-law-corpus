@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1987/338_338_338"
 title: "Lärmschutz-Verordnung vom 15. Dezember 1986 (LSV)"
 short: "LSV"
 lang: "de"
-version: "2015-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/338_338_338/20150201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1987-338_338_338-20150201-de-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/338_338_338/20160101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1987-338_338_338-20160101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Lärmschutz-Verordnung
 814.41
 
 (LSV)
-vom 15. Dezember 1986 (Stand am 1. Februar 2015)
+vom 15. Dezember 1986 (Stand am 1. Januar 2016)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 5, 12 Absatz 2, 13 Absatz 1, 16 Absatz 2, 19, 21
@@ -890,8 +890,7 @@ zwischen 24 und 06 Uhr kein Flugbetrieb vorgesehen ist;
 b.
 
 die lärmempfindlichen Räume mindestens gemäss den erhöhten Anforderungen an den Schallschutz nach der SIA-Norm 181 vom 1. Juni 200625 des
-Schweizerischen Ingenieur- und Architekten-Vereins gegen Aussen- und
-Innenlärm geschützt sind; und
+Schweizerischen Ingenieur- und Architekten-Vereins gegen Aussen- und Innenlärm geschützt sind; und
 
 c.
 
@@ -1030,9 +1029,8 @@ b.
 der Errichtung, der Änderung oder dem Abbruch anderer Bauten, wenn die
 Projekte im Zeitpunkt der Ermittlung bereits öffentlich aufgelegt sind.
 
-3 Für die Ermittlung der Lärmimmissionen bei bestehenden Eisenbahnanlagen, für
+3 …29
 
-die das Bundesgesetz vom 24. März 200029 über die Lärmsanierung der Eisenbahnen gilt, berücksichtigt die Behörde auch den Emissionsplan nach diesem Gesetz.
 Art. 3730
 
 Lärmbelastungskataster
@@ -1076,7 +1074,7 @@ Fassung gemäss Ziff. I der V vom 1. Sept. 2004, in Kraft seit 1. Okt. 2004
 (AS 2004 4167).
 Fassung gemäss Ziff. I der V vom 1. Sept. 2004, in Kraft seit 1. Okt. 2004
 (AS 2004 4167).
-SR 742.144
+Aufgehoben durch Art. 15 der V vom 4. Dez. 2015 über die Lärmsanierung der Eisenbahnen, mit Wirkung seit 1. Jan. 2016 (AS 2015 5691).
 Fassung gemäss Ziff. I der V vom 1. Sept. 2004, in Kraft seit 1. Okt. 2004
 (AS 2004 4167).
 Fassung gemäss Ziff. I der V vom 30. Juni 2010, in Kraft seit 1. Aug. 2010
@@ -2993,18 +2991,17 @@ np = Mp/(12 · 130)
 bewegungszahlen nj und np anhand von Prognosen über die Verkehrsentwicklung
 ermittelt.
 
-33
-
-Pegelkorrekturen
-
-1 Die Pegelkorrektur K0 beträgt –8.
-
 39
 
 814.41
 
+33
+
 Schutz des ökologischen Gleichgewichts
 
+Pegelkorrekturen
+
+1 Die Pegelkorrektur K0 beträgt –8.
 2 Die Pegelkorrektur K1 wird anhand der jährlichen Flugbewegungszahl von Flugzeugen mit Strahlantrieb Nj wie folgt berechnet:
 
 K1 = 0
