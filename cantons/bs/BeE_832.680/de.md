@@ -1,10 +1,10 @@
 ---
 jurisdiction: "BS"
 number: "BeE 832.680"
-title: "Vertrag zwischen der Einwohnergemeinde Riehen, vertreten durch den Gemeinderat, nachstehend Riehen genannt, und der Einwohnergemeinde Bettingen, vertreten durch den Gemeinderat, nachstehend Bettingen genannt, betreffend Leistungserbringungen im Bereich Ergänzungsleistungen und Beihilfen sowie Pflegeberatung"
+title: "Vertrag zwischen der Einwohnergemeinde Riehen und der Einwohnergemeinde Bettingen betreffend Leistungserbringungen im Bereich Ergänzungsleistungen und Beihilfen sowie Pflegeberatung"
 lang: "de"
-version: "2002-07-01"
-source: "https://www.lexfind.ch/tolv/22318/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/186638/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5091"
 format: "pdf"
 ---
@@ -13,235 +13,190 @@ Ergänzungsleistungen, Beihilfen: Vertrag mit Riehen
 
 BeE 832.680
 
-Vertrag zwischen der Einwohnergemeinde Riehen, vertreten
-durch den Gemeinderat, nachstehend Riehen genannt, und
-der Einwohnergemeinde Bettingen, vertreten durch den
-Gemeinderat, nachstehend Bettingen genannt, betreffend
-Leistungserbringungen im Bereich Ergänzungsleistungen und
-Beihilfen sowie Pflegeberatung
-Vom 30. April 2002 (Stand 1. Juli 2002)
+Vertrag zwischen der Einwohnergemeinde Riehen und der
+Einwohnergemeinde Bettingen betreffend Leistungserbringungen im
+Bereich Ergänzungsleistungen und Beihilfen sowie Pflegeberatung
+1)
+
+Vom 22. Januar 2016 (Stand 1. Januar 2016)
 
 I. Allgemeines
-§ 1.
+§ 1
 
 Zweck
 
-Bettingen überträgt die Durchführung der im Folgenden genannten
-Aufgaben im Bereich Ergänzungsleistungen und Beihilfen sowie Pflegeberatung auf Riehen. Die Gemeindeverwaltung Riehen erbringt die
-entsprechenden Dienstleistungen für beide Gemeinden.
+Bettingen überträgt die Durchführung der im Folgenden genannten Aufgaben im Bereich Ergänzungsleistungen und Beihilfen sowie Pflegeberatung auf Riehen. Die Gemeindeverwaltung Riehen erbringt die entsprechenden Dienstleistungen für beide Gemeinden.
 2
-Der Vertrag regelt die Aufgabenübertragung im Einzelnen und die
-Verrechnung der entstehenden Kosten.
+Der Vertrag regelt die Aufgabenübertragung im Einzelnen und die Verrechnung der entstehenden
+Kosten.
 1
 
-§ 2.
+§ 2
 
 Information und Vernehmlassung
 
-Die Gemeindeverwaltung Riehen berichtet der in Bettingen zuständigen Ressortleitung semesterweise über ihre Tätigkeit in den übertragenen Aufgabenbereichen sowie über allfällige Neuerungen und
-Änderungen. Per Ende Kalenderjahr wird jeweils ein Jahresbericht zu
-Handen des Gemeinderats Bettingen abgegeben.
+Anlässlich eines Jahresgesprächs mit der Gemeindeverwalterin oder dem Gemeindeverwalter Bettingen sowie dem bereichszuständigen Gemeinderatsmitglied berichtet die Gemeindeverwaltung Riehen
+über ihre Tätigkeit in den übertragenen Aufgabenbereichen sowie über allfällige Neuerungen und Änderungen und erläutert die Jahresrechnung. Jeweils per Ende Kalenderjahr wird eine Jahresrechnung
+mit erläuternden Beilagen zuhanden des Gemeinderats Bettingen abgegeben.
 2
-Riehen verpflichtet sich, sämtliche Erlasse wie Ordnungen und Reglemente betreffend die in § 1 genannten Aufgaben vor der definitiven Verabschiedung Bettingen zur Vernehmlassung zu unterbreiten.
+Die Gemeindeverwaltung Bettingen erhält Informationen betreffend die Kundendossiers, soweit diese für ihre Kontrollaufgaben notwendig sind.
+3
+Riehen verpflichtet sich, sämtliche Erlasse wie Ordnungen und Reglemente betreffend die in § 1 ge nannten Aufgaben vor der definitiven Verabschiedung Bettingen zur Vernehmlassung zu unterbreiten.
 1
 
 II. Ergänzungsleistungen und Beihilfen
-§ 3.
+§ 3
 
 Grundlagen für Ergänzungsleistungen und Beihilfen
 
-Im Zusammenhang mit dem Finanzausgleich zwischen den Landgemeinden und dem Kanton übertrug der Grosse Rat des Kantons Basel-Stadt mit dem Erlass des Gesetzes über die Einführung des Bundesgesetzes über die Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung sowie über die Ausrichtung von
-kantonalen Beihilfen (EG/ELG) vom 11. November 1987 die Bearbeitung der Gesuche betreffend Ergänzungsleistungen und Beihilfen sowie die Finanzierung der Beihilfen auf die Landgemeinden.
+Im Zusammenhang mit dem Finanzausgleich zwischen den Gemeinden Bettingen und Riehen und
+dem Kanton übertrug der Grosse Rat des Kantons Basel-Stadt mit dem Erlass des Gesetzes über die
+Einführung des Bundesgesetzes über die Ergänzungsleistungen zur Alters-, Hinterlassenen- und Inva lidenversicherung sowie über die Ausrichtung von kantonalen Beihilfen (EG/ELG) vom 11. November 1987 die Bearbeitung der Gesuche betreffend Ergänzungsleistungen und Beihilfen sowie die Fi nanzierung der Beihilfen auf die Gemeinden Bettingen und Riehen.
 2
-Gemäss § 11 Abs. 2 des in Abs. 1 erwähnten Gesetzes werden die
-Beihilfen für Anspruchsberechtigte mit Wohnsitz in den Landgemeinden durch die Gemeinden getragen. Die Gemeinden ordnen das Verfahren und das Rekursrecht.
+Der Kanton Basel-Stadt hat am 12. Dezember 1989 die Verordnung betreffend Ergänzungsleistungen
+und kantonale Beihilfe zur Alters-, Hinterlassenen- und Invalidenversicherung (VELG) erlassen.
+3
+Die Gemeinde Riehen und der Kanton Basel-Stadt haben am 19. Oktober 2012 den Vertrag betreffend die Aufgabenteilung im Bereich Ergänzungsleistungen und Beihilfen bei Personen mit Wohnsitz
+in Riehen oder Bettingen abgeschlossen.
 1
 
-1
-
-BeE 832.680
-§ 4.
-
-Bettingen: Einwohnergemeinde
+§ 4
 
 Aufgaben
 
-Riehen übernimmt folgende Aufgaben für Antragstellende von Ergänzungsleistungen und Beihilfen mit Wohnsitz in Bettingen:
-– Entgegennahme der Anträge betreffend Ergänzungsleistungen und
-Beihilfen.
-– Abklärung der Anspruchsberechtigung der Antragstellenden.
-– Berechnung und Festsetzung der Höhe des Anspruchs.
-– Verfügung der Ergänzungsleistungen und Beihilfen sowie Zustellung der Verfügungen an die Antragstellenden.
-– Veranlassung der Auszahlung der Ergänzungsleistungen und Beihilfen.
-– Orientierung von Bettingen über eingereichte Rekurse von Antragstellenden mit Wohnsitz in Bettingen.
+Riehen übernimmt folgende Aufgaben für Antragstellende von Ergänzungsleistungen und Beihilfen
+mit Wohnsitz in Bettingen:
+a)
+Entgegennahme der Anträge betreffend Ergänzungsleistungen und Beihilfen.
+b) Abklärung der Anspruchsberechtigung der Antragstellenden.
+c)
+Berechnung und Festsetzung der Höhe des Anspruchs.
 1
 
-§ 5.
+1)
 
-Ausschluss von Aufgaben
+Dieser Vertrag trägt ein Doppeldatum und zwar 19. 1. / 22. 1. 2016.
 
-Folgende Aufgabe wird nicht von Riehen übernommen und ist von
-Bettingen wahr zu nehmen oder zwischen den zuständigen kantonalen Amtsstellen und Bettingen zu regeln:
-– Auszahlung der kommunalen Beihilfen.
 1
 
-§ 6.
+Ergänzungsleistungen, Beihilfen: Vertrag mit Riehen
 
+d)
+e)
+f)
+
+§ 5
+
+BeE 832.680
+
+Verfügung der Ergänzungsleistungen und Beihilfen sowie Zustellung der Verfügungen an die
+Antragstellenden.
+Veranlassung der Auszahlung der Ergänzungsleistungen und Beihilfen.
+Orientierung von Bettingen über eingereichte Rekurse von Antragstellenden mit Wohnsitz in
+Bettingen.
 Gültigkeit des Reglements der Gemeinde Riehen
 
-Der Gemeinderat Riehen hat am 9. November 1988 das Reglement
-über die Festsetzung der Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung sowie über die Ausrichtung von
-kommunalen Beihilfen erlassen. Bettingen anerkennt, dass die in diesem Reglement enthaltenen Bestimmungen auch für alle Antragstellende aus Bettingen Gültigkeit haben.
+Der Gemeinderat Riehen hat am 26. August 2003 das Reglement über die Ausrichtung von Ergänzungsleistungen und kommunalen Beihilfen zur Alters-, Hinterlassenen- und Invalidenversicherung
+(Beihilfenreglement) erlassen. Bettingen anerkennt, dass die in diesem Reglement enthaltenen Bestimmungen auch für alle Antragstellenden aus Bettingen Gültigkeit haben.
 1
 
 III. Pflegeberatung
-§ 7.
+§ 6
 
 Grundlagen für die Pflegeberatung
 
-Aufgrund eines Beschlusses des Grossen Rates des Kantons Basel-Stadt vom 17. September 1992 über den Finanzausgleich zwischen
-den Landgemeinden und dem Kanton sind die Landgemeinden zuständig für die gesetzlichen Leistungen der spitalexternen Krankenpflege (Spitex) und für die Bearbeitung der Gesuche und die Ausrichtung von Beiträgen an die Pflege zu Hause durch Angehörige und
-Nachbarn. Die Aufgabenübertragung basiert auf dem Gesetz betreffend die spitalexterne Kranken- und Gesundheitspflege (Spitexgesetz)
-vom 5. Juni
-1991 und
-der zugehörigen Verordnung
-(Spitexverordnung) vom 1. Februar 1994.
+Im Gesundheitsgesetz (GesG) vom 21. September 2011 regelt der Kanton Basel-Stadt die öffentlichen Aufgaben im Bereich der Pflegeheime, der spitalexternen Gesundheits- und Krankenpflege sowie
+der Beiträge an die Pflege zu Hause. Die Ausrichtung von Beiträgen an die Pflege zu Hause ist in der
+Verordnung betreffend Beiträge an die unentgeltliche Pflege und Betreuung von dauernd pflegebedürftigen Personen zu Hause (Pflegebeitragsverordnung) vom 4. Dezember 2012 geregelt.
+2
+Gemäss Vertrag zwischen dem Kanton Basel-Stadt und der Einwohnergemeinde Riehen sowie der
+Einwohnergemeinde Bettingen betreffend Planung des Angebots an Pflegeheimplätzen und Pflegeberatung vom 17./15. Januar 2002 übernehmen die Gemeinden Bettingen und Riehen verschiedene Aufgaben wie Planung des Angebots, Vermittlung der Pflegeplätze, Kontrolle über maximale Spitexleistungen.
+3
+Im jeweils geltenden Pflegeheim-Rahmenvertrag zwischen dem Verband der gemeinnützigen Basler
+Alterspflegeheime und dem Kanton Basel-Stadt werden die Aufgaben und Kompetenzen der Pflegeberatung geregelt.
 1
 
-2
-
-Ergänzungsleistungen, Beihilfen: Vertrag mit Riehen
-
-BeE 832.680
-
-Zudem hat der Regierungsrat im August 2001 ein neues Altersleitbild des Kantons Basel-Stadt erlassen, welches unter anderem vorsieht, dass für die Pflegeberatung und die Pflegeplatzvermittlung eine
-Beratungsstelle (kurz Pflegeberatung genannt) geschaffen wird. Gemäss Vertrag zwischen dem Kanton Basel-Stadt und der Einwohnergemeinde Riehen sowie der Einwohnergemeinde Bettingen betreffend Planung des Angebots an Pflegeheimplätzen und Pflegeberatung
-vom 17./15. Januar 2002 übernehmen die Landgemeinden verschiedene Aufgaben wie Planung des Angebots, Vermittlung der Pflegeplätze,
-Kontrolle über maximale Spitexleistungen.
-3
-§ 7 des Pflegeheim-Rahmenvertrags zwischen dem Verband der
-gemeinnützigen Basler Alters- und Pflegeheime und dem Kanton Basel-Stadt vom 30. November 2001 regelt die Aufgaben und Kompetenzen bei der Pflegeberatung durch die zuständige Stelle in den Landgemeinden.
-2
-
-§ 8.
+§ 7
 
 Aufgaben
 
-Die Pflegeberatung Riehen übernimmt die Aufgaben für die Einwohnerinnen und Einwohner der Gemeinden Riehen und Bettingen
-und ist zuständig für die Vermittlung in die Alters- und Pflegeheime in
-den beiden Gemeinden. Im Einzelnen übernimmt Riehen folgende
-Aufgaben für die Einwohnerinnen und Einwohner mit Wohnsitz in
-Bettingen:
-– Umfassende Pflegeberatung und Pflegebedarfsabklärung gemeinsam mit den betroffenen Personen und ihrem sozialen Umfeld. Vermittlung der geeigneten Massnahmen für die Sicherstellung einer angemessenen Pflege. Prüfung, ob vernünftige und kostengünstige Alternativen oder Kombinationen (Servicehäuser, bezahlte Pflege durch
-Angehörige usw.) machbar und in der Praxis umsetzbar sind.
-– Abklären und Verfügen von Beitragsansprüchen an die Pflege zu
-Hause gemäss Spitexverordnung.
-– Kontrolle der Abrechnungen für die Pflegebeiträge und Meldung an
-die Gemeindeverwaltung Bettingen zur Überweisung der Beiträge an
-die Bezügerinnen und Bezüger.
-– Kontrolle der maximal zulässigen Spitex-Pflegeleistungen und Bewilligung zur Überschreitung dieser Maximalgrenzen in begründeten
-Fällen.
-– Prüfung, ob die Voraussetzungen für einen Eintritt in ein Pflegeheim
-gegeben sind, und schriftliche Bestätigung des erbrachten Nachweises.
-– Vermittlung von Pflegeheimplätzen.
-– Qualitätskontrolle über die erfolgten Pflegeberatungen.
+Die Pflegeberatung Riehen übernimmt die Aufgaben für die Einwohnerinnen und Einwohner der
+Gemeinden Riehen und Bettingen und ist zuständig für die Bedarfsabklärung, Anmeldung und Vermittlung in die Alterspflegeheime in den beiden Gemeinden. Im Einzelnen übernimmt Riehen folgende Aufgaben für die Einwohnerinnen und Einwohner mit Wohnsitz in Bettingen:
+a)
+Umfassende Beratung und Pflegebedarfsabklärung gemeinsam mit den betroffenen Personen
+und ihrem sozialen Umfeld. Information über geeigneten Massnahmen für die Sicherstellung
+einer angemessenen Betreuung und Pflege. Prüfung, ob die Nutzung von adäquaten Dienstleistungen im ambulanten und teilstationären Betreuungs- und Pflegeangebot als Alternative
+zu einem Pflegeheimaufenthalt möglich sind. Bei Bedarf Information über finanzielle Unterstützungsmöglichkeiten.
+b) Abklären und Verfügen von Beitragsansprüchen an die Pflege zu Hause gemäss Pflegebeitragsverordnung.
+c)
+Erstellung der Abrechnungen für die Beiträge an die Pflege zu Hause und Weitergabe an die
+Gemeindeverwaltung Bettingen zur Überweisung der Beiträge an die Bezügerinnen und Bezüger.
+d) Kontrolle der maximal zulässigen Spitex-Pflegeleistungen und Bewilligung zur Überschreitung dieser Maximalgrenzen in begründeten Fällen gemäss Spitextarifvertrag vom 12. November 2004.
+e)
+Prüfung, ob die Voraussetzungen für einen Eintritt in ein Pflegeheim gegeben sind, und
+schriftliche Bestätigung des erbrachten Nachweises.
 1
 
-§ 9.
-
-Ausschluss von Aufgaben
-
-Folgende Aufgabe wird nicht von Riehen übernommen und ist von
-Bettingen wahr zu nehmen:
-– Überweisung der Pflegebeiträge an die Bezugsberechtigten mit
-Wohnsitz Bettingen.
-1
-
-3
-
-BeE 832.680
-§ 10.
-
-Bettingen: Einwohnergemeinde
-
-Gültigkeit des Reglements der Gemeinde Riehen
-
-Der Gemeinderat Riehen hat am 14. November 2000 das Reglement
-betreffend die Beiträge an die Pflege zu Hause (Pflegebeitragsreglement) erlassen. Bettingen anerkennt, dass die in diesem Reglement
-enthaltenen Bestimmungen mit Ausnahme des § 7 auch für die Antragstellenden aus Bettingen Gültigkeit haben.
 2
-In Abweichung von § 7 des in Abs. 1 erwähnten Reglements sind Rekurse gegen Verfügungen der Pflegeberatung, welche Einwohnerinnen und Einwohner mit Wohnsitz in Bettingen betreffen, gemäss üblichem Rekursverfahren der Gemeinde Bettingen an den Gemeinderat
-Bettingen zu richten.
-1
-
-IV. Kosten und Finanzierung
-§ 11.
-
-Übernahme der kommunalen Beihilfen
-
-Für die Vermittlung von Pflegeplätzen bilden die beiden Gemeinden
-einen gemeinsamen Vermittlungskreis.
-2
-Dagegen wird bei der Finanzierung der kommunalen Beihilfen nach
-Herkunftsgemeinde unterschieden. Ein Eintritt in ein Pflegeheim
-über die Gemeindegrenze zwischen Riehen und Bettingen hinweg
-wird der Unterbringung in einer Heilanstalt gemäss Art. 26 ZGB
-gleichgestellt und hat keine Änderung des Wohnsitzes und somit auch
-keinen Verlust des Anspruchs auf kommunale Beihilfen durch die
-Herkunftsgemeinde zur Folge. Diese Regelung entspricht sinngemäss
-der Vereinbarung zwischen dem kantonalen Amt für Alterspflege und
-dem kantonalen Amt für Sozialbeiträge einerseits sowie der Einwohnergemeinde Riehen und der Einwohnergemeinde Bettingen andererseits betreffend die Finanzierung der individuellen Pflegebeihilfen im
-Kanton Basel-Stadt vom 22./15. Januar 2002.
-1
-
-§ 12.
-
-Verrechnung der Leistungserbringung
-
-Für die von der Gemeindeverwaltung Riehen erbrachten Leistungen
-trägt die Gemeinde Bettingen die vollen Kosten, welche proportional
-zur Anzahl Kunden aus Bettingen steht (zur Zeit 1 Prozent aller Kunden). Der jährliche Betrag beläuft sich auf CHF 3'284.
-2
-Dieser Betrag wird der Teuerung des Basler Indexes der Konsumentenpreise angepasst. Als Grundlage gilt der Teuerungsstand per
-30. September 2001. Massgebend für die Teuerungsanpassung für das
-kommende Kalenderjahr ist jeweils der Stand der Teuerung per
-30. September des Vorjahres.
-3
-Allfällige Reallohnerhöhungen, Veränderungen des Arbeitsaufwands
-oder der Kalkulationsgrundlagen können nach neunmonatiger schriftlicher Ankündigung jeweils per 1. Januar geltend gemacht werden.
-1
-
-4
 
 Ergänzungsleistungen, Beihilfen: Vertrag mit Riehen
 
-§ 13.
+f)
+g)
+
+Anmeldung und Vermittlung von Pflegeheimplätzen.
+Qualitätskontrolle über die erfolgten Pflegeberatungen.
+
+§ 8
+
+Gültigkeit des Reglements der Gemeinde Riehen
 
 BeE 832.680
 
-Beginn und Dauer des Vertrages
-
-Dieser Vertrag tritt am 1. Juli 2002 in Kraft und wird fest abgeschlossen bis zum 31. Dezember 2003. Er erneuert sich jeweils stillschweigend um ein Jahr, wenn er nicht von einer Partei unter Einhaltung einer Frist von sechs Monaten auf Ende eines Kalenderjahres schriftlich
-gekündigt wird. Der vorliegende Vertrag ersetzt den Vertrag zwischen
-der Einwohnergemeinde Riehen, vertreten durch den Gemeinderat,
-nachstehend Riehen genannt, und der Einwohnergemeinde Bettingen,
-vertreten durch den Gemeinderat, nachstehend Bettingen genannt,
-betreffend Bearbeitung von Gesuchen für die Ausrichtung von
-a)
-Ergänzungsleistungen und Beihilfen, nachstehend Ergänzungsrenten genannt, und
-b)
-Beiträgen an die Pflege zu Hause durch Angehörige und
-Nachbarn, nachstehend Pflegebeiträge genannt, vom 18. März
-1993.
+Der Gemeinderat Riehen hat am 14. November 2000 das Reglement betreffend die Beiträge an die
+Pflege zu Hause (Pflegebeitragsreglement) erlassen. Bettingen anerkennt, dass die in diesem Reglement enthaltenen Bestimmungen mit Ausnahme des § 7 auch für die Antragstellenden aus Bettingen
+Gültigkeit haben.
+2
+In Abweichung von § 7 des in Abs. 1 erwähnten Reglements sind Rekurse gegen Verfügungen der
+Pflegeberatung, welche Einwohnerinnen und Einwohner mit Wohnsitz in Bettingen betreffen, gemäss
+üblichem Rekursverfahren der Gemeinde Bettingen an den Gemeinderat Bettingen zu richten.
 1
 
-Riehen, den 30. April 2002
-Gemeinderat Riehen
-Der Präsident: Michael Raith
-Der Gemeindeverwalter: Andreas Schuppli
-Bettingen, den 30. April 2002
-Gemeinderat Bettingen
-Der Präsident: Dr. Peter Nyikos
-Der Gemeindeverwalter: Andreas Masche
+IV. Kosten und Finanzierung
+§ 9
 
-5
+Verrechnung der Leistungserbringung
+
+Für die von der Gemeindeverwaltung Riehen erbrachten Leistungen gemäss § 4 und § 7 trägt die
+Gemeinde Bettingen die vollen Kosten, welche pro geleistete Arbeitsstunde mit folgenden Stundenansätzen verrechnet werden:
+a)
+Ergänzungsleistungen und Beihilfen: Fr. 90.20 pro Stunde
+b) Pflegeberatung: Fr. 102.30 pro Stunde
+1
+
+Diese Verrechnungssätze beinhalten die gesamten Arbeitgeberkosten (inkl. Sozialversicherungsbeiträge), einen Zuschlag für Overhead-Kosten in der Abteilung sowie einen Zuschlag für die Bereitstellung
+der allgemeinen Infrastruktur.
+2
+Die Verrechnungssätze werden jährlich gemäss den effektiven Lohnveränderungen (Teuerung, allfällige Beförderungen und Stellenwechsel von Mitarbeitenden) angepasst.
+3
+Müssen die oben genannten Ansätze aufgrund von Veränderungen des Arbeitsaufwands stärker angepasst werden als in § 9 Abs. 2 vorgesehen, kann dies nach neunmonatiger schriftlicher Ankündigung
+jeweils per 1. Januar geltend gemacht werden.
+§ 10
+
+Beginn und Dauer des Vertrages
+
+Dieser Vertrag ist zu publizieren. Er wird am 1. Januar 2016 wirksam. Er wird auf unbestimmte Dauer abgeschlossen und kann von jeder Partei unter Einhaltung einer Frist von sechs Monaten auf das
+Ende eines Kalenderjahrs schriftlich gekündigt werden. Der vorliegende Vertrag ersetzt den Vertrag
+zwischen der Einwohnergemeinde Riehen und der Einwohnergemeinde Bettingen betreffend Leistungserbringungen im Bereich Ergänzungsleistungen und Beihilfen sowie Pflegeberatung vom 30.
+April 2002.
+1
+
+Riehen, 19. Januar 2016
+Für den Gemeinderat Riehen:
+Der Präsident: Hansjörg Wilde
+Der Gemeindeverwalter: Andreas Schuppli
+Bettingen, 22. Januar 2016
+Für den Gemeinderat Bettingen:
+Der Präsident: Patrick Götsch
+Die Gemeindeverwalterin: Katharina Näf Widmer
+3
