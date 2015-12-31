@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.72.21"
 title: "Beschluss über die Einreihung der Funktionen des Staatspersonals"
 lang: "de"
-version: "2015-07-01"
-source: "https://www.lexfind.ch/tolv/20995/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/20996/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4794"
 format: "pdf"
 ---
@@ -963,7 +963,7 @@ Stellvertretender Chef Allgemeine Dienste/
 Stellvertretende Chefin Allgemeine Dienste
 Chef/in Allgemeine Dienste
 Gefängnisse
-Fachfrau/-mann für Justizvollzug
+Fachfrau/Fachmann für Justizvollzug
 Stellvertretende/r Oberaufseher/in
 Oberaufseher/in
 Anstalten von Bellechasse (AB)
@@ -990,10 +990,13 @@ Lehrer/in OS
 22–24
 25
 27–29
-13–14
+15
 15
 17
-13–14
+
+a
+
+15
 17–19
 16
 
