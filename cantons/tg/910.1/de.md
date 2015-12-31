@@ -3,258 +3,183 @@ jurisdiction: "TG"
 number: "910.1"
 title: "Landwirtschaftsgesetz"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/88951/de"
+version: "2016-01-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/910.1/versions/2398/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17983"
-format: "pdf"
+format: "lexwork"
 ---
 
 910.1
 
 Landwirtschaftsgesetz
-vom 25. Oktober 2000 (Stand 1. Januar 2008)
 
-1. Allgemeine Bestimmungen
-§ 1
-Zweck
-1 Der Kanton sorgt für die Förderung und Erhaltung einer leistungsfähigen, marktgerecht und nachhaltig produzierenden Landwirtschaft.
-2 Das Gesetz ergänzt das Bundesgesetz über die Landwirtschaft 1).
-§ 2
-Leitbild
-1 Der Regierungsrat erlässt ein Leitbild für die Thurgauer Landwirtschaft.
-2 Das Leitbild richtet sich nach den Grundsätzen der Ökonomie und der Ökologie.
-3 Es hat insbesondere folgende Ziele:
-1.
-Förderung wettbewerbsfähiger Strukturen, wobei bäuerliche Familienbetriebe
-im Vordergrund stehen;
-2.
-Stärkung der Selbsthilfe, insbesondere durch Grundausbildung, Weiterbildung
-und Beratung;
-3.
-Ausrichtung der Produktion auf nachhaltige Bewirtschaftungsweisen und Erhaltung der natürlichen Lebensgrundlagen;
-4.
-Pflege der Kulturlandschaft;
-5.
-Wirtschaftliche Stärkung des ländlichen Raumes.
-4 Der Regierungsrat sorgt für die Umsetzung des Leitbildes und erstellt periodisch
-einen Controllingbericht.
-§ 3
-Fördermassnahmen
-1 Fördermassnahmen bestehen darin, dass der Kanton
-1.
-Projekte anregt, befristet begleitet und kontrolliert,
-2.
-Personal oder Infrastruktur zur Verfügung stellt,
-3.
-Staatsbeiträge gewährt oder
-4.
-in anderer Form im Interesse der Land- und Hauswirtschaft tätig wird.
+vom 25.10.2000 (Stand 01.01.2016)
 
-1)
+# 1. Allgemeine Bestimmungen
 
-SR 910.1
+###### § 1 Zweck
 
-* Änderungstabelle am Schluss des Erlasses
+<sup>1</sup> Der Kanton sorgt für die Förderung und Erhaltung einer leistungsfähigen, marktgerecht und nachhaltig produzierenden Landwirtschaft.
 
-1
+<sup>2</sup> Das Gesetz ergänzt das Bundesgesetz über die Landwirtschaft[^1].
 
-910.1
+###### § 2 Leitbild
 
-Landwirtschaftsgesetz
+<sup>1</sup> Der Regierungsrat erlässt ein Leitbild für die Thurgauer Landwirtschaft.
 
-§ 4
-Politische Gemeinden
-1 Die Politische Gemeinde unterstützt den Kanton beim Vollzug der landwirtschaftlichen Massnahmen.
-2 Sie bezeichnet eine Vollzugsstelle.
+<sup>2</sup> Das Leitbild richtet sich nach den Grundsätzen der Ökonomie und der Ökologie.
 
-2. Produktion und Absatz
-§ 5
-Eigenverantwortung
-1 Die Produzenten und Produzentinnen sowie die landwirtschaftlichen Organisationen sind in erster Linie selbst für Produktion und Absatz verantwortlich.
-§ 6
-Selbsthilfe, Zusammenarbeit
-1 Der Kanton fördert die Selbsthilfe in der Landwirtschaft und die Zusammenarbeit
-mit weiteren Wirtschaftsbereichen.
-2 Er kann den ökologischen Ausgleich, umweltschonende Anbauverfahren und die
-artgerechte Tierhaltung fördern.
-3 Er unterstützt Institutionen und Massnahmen, deren Zweck die Qualitäts- und Absatzförderung ist.
-4 Er kann sich an Qualitätssicherungsdiensten der Branchen- und Produzentenorganisationen beteiligen.
-§ 7
-Produkteförderung
-1 Der Kanton kann Anbau, Herstellung, Veredelung und Vermarktung innovativer
-oder ökologisch wertvoller Produkte fördern, die eine Wertschöpfung für den Thurgau und seine Betriebe bringen.
-§ 8*
+<sup>3</sup> Es hat insbesondere folgende Ziele:
 
-…
+- 1. Förderung wettbewerbsfähiger Strukturen, wobei bäuerliche Familienbetriebe im Vordergrund stehen;
+- 2. Stärkung der Selbsthilfe, insbesondere durch Grundausbildung, Weiterbildung und Beratung;
+- 3. Ausrichtung der Produktion auf nachhaltige Bewirtschaftungsweisen und Erhaltung der natürlichen Lebensgrundlagen;
+- 4. Pflege der Kulturlandschaft;
+- 5. Wirtschaftliche Stärkung des ländlichen Raumes.
 
-§ 9
-Kennzeichnung
-1 Der Kanton unterstützt Bestrebungen zur Kennzeichnung und zum Schutz der Bezeichnung von einheimischen Qualitätsprodukten, insbesondere von Ursprungsbezeichnungen.
+<sup>4</sup> Der Regierungsrat sorgt für die Umsetzung des Leitbildes und erstellt periodisch einen Controllingbericht.
 
-2
+###### § 3 Fördermassnahmen
 
-Landwirtschaftsgesetz
+<sup>1</sup> Fördermassnahmen bestehen darin, dass der Kanton
 
-910.1
+- 1. Projekte anregt, befristet begleitet und kontrolliert,
+- 2. Personal oder Infrastruktur zur Verfügung stellt,
+- 3. Staatsbeiträge gewährt oder
+- 4. in anderer Form im Interesse der Land- und Hauswirtschaft tätig wird.
 
-3. Bildung und Beratung
-§ 10 *
-Bildungs- und Beratungszentrum Arenenberg
-1 Der Kanton führt das Bildungs- und Beratungszentrum Arenenberg (BBZ Arenenberg).
-2 Das BBZ Arenenberg dient der beruflichen Grundbildung, Weiterbildung und Beratung in der Land- und Hauswirtschaft sowie der beruflichen Bildung in weiteren
-Berufen.
+###### § 4 Politische Gemeinden
 
-4. … *
-§ 11 *
+<sup>1</sup> Die Politische Gemeinde unterstützt den Kanton beim Vollzug der landwirtschaftlichen Massnahmen.
 
-…
+<sup>2</sup> Sie bezeichnet eine Vollzugsstelle.
 
-§ 12 *
+# 2. Produktion und Absatz
 
-…
+###### § 5 Eigenverantwortung
 
-5. Pflanzenschutz
-§ 13
-Vorschriften, Massnahmen
-1 Der Regierungsrat kann für den Pflanzenschutz und die Kontrolle unerwünschter
-Pflanzen Vorschriften erlassen, Massnahmen anordnen und besondere Vollzugsorgane bezeichnen.
-2 Wer Boden besitzt oder bewirtschaftet, ist verpflichtet, bei der Vorbeugung von
-Schäden und der Bekämpfung von Schadorganismen mitzuwirken, Massnahmen zu
-dulden und sich an den Kosten zu beteiligen.
-3 Bei der Anordnung der Massnahmen ist auf die Bewirtschaftungsart der betroffenen Grundstücke Rücksicht zu nehmen.
-§ 14
-Pflanzenschutzfonds
-1 Der Kanton führt einen Pflanzenschutzfonds zur Deckung von Schäden durch
-Schadorganismen, insbesondere durch Engerlinge und Feuerbrand, an Kulturen auf
-landwirtschaftlich oder gartenbaulich genutztem Boden.
-2 Der Fonds wird zu gleichen Teilen durch den Kanton, die Politischen Gemeinden
-und die Bewirtschaftenden von landwirtschaftlich oder gartenbaulich genutztem Boden geäufnet.
-3 Der Fonds weist in der Regel einen Bestand von fünf bis neun Millionen Franken
-auf.
+<sup>1</sup> Die Produzenten und Produzentinnen sowie die landwirtschaftlichen Organisationen sind in erster Linie selbst für Produktion und Absatz verantwortlich.
 
-3
+###### § 6 Selbsthilfe, Zusammenarbeit
 
-910.1
+<sup>1</sup> Der Kanton fördert die Selbsthilfe in der Landwirtschaft und die Zusammenarbeit mit weiteren Wirtschaftsbereichen.
 
-Landwirtschaftsgesetz
+<sup>2</sup> Er kann den ökologischen Ausgleich, umweltschonende Anbauverfahren und die artgerechte Tierhaltung fördern.
 
-§ 15
-Beiträge und Entschädigungen
-1 Der Regierungsrat legt für den Pflanzenschutzfonds die Voraussetzungen für die
-Beitragspflicht und die Entschädigungsberechtigung sowie die Höhe der Beiträge
-fest.
-2 Die Vergütung von Schäden kann eingeschränkt oder verweigert werden, wenn in
-besonders gefährdeten Gebieten anfällige Kulturen oder Wirtspflanzen angepflanzt
-oder bei der Bewirtschaftung die zumutbaren Vorbeugemassnahmen unterlassen
-wurden.
-§ 16
-Zahlungen an Vorbeugung und Bekämpfung
-1 Aus dem Pflanzenschutzfonds können Zahlungen an die Kosten von Vorbeugeund Bekämpfungsmassnahmen geleistet werden, sofern der Regierungsrat diese bewilligt hat.
+<sup>3</sup> Er unterstützt Institutionen und Massnahmen, deren Zweck die Qualitäts- und Absatzförderung ist.
 
-6. Vollzug von Bundesrecht
-§ 17
-Direktzahlungen
-1 Der Kanton sorgt für die Ausrichtung der Direktzahlungen.
-2 Das zuständige Amt ist berechtigt, die notwendigen Informationen bei den Amtsund Fachstellen von Kanton und Politischen Gemeinden einzuholen.
-3 Das zuständige Amt kann mit Direktzahlungen verrechnen:
-1.
-Beiträge für den Pflanzenschutzfonds;
-2.
-Beiträge für den Tierseuchenfonds;
-3.
-Kontrollkosten und Verfahrensgebühren, die im Zusammenhang mit der Ausrichtung von Direktzahlungen stehen.
-§ 18
-Parzellenverzeichnis
-1 Der Kanton führt im Zusammenhang mit der Durchführung agrarpolitischer Massnahmen ein Parzellenverzeichnis.
-2 Wer Kulturland bewirtschaftet, ist verpflichtet, die notwendigen Daten zu liefern.
-§ 19
-Kontrollen
-1 Der Regierungsrat regelt die Organisation der vom Bund vorgeschriebenen Kontrollen.
-2 Die Kontrollen werden vom Kanton finanziert.
+<sup>4</sup> Er kann sich an Qualitätssicherungsdiensten der Branchen- und Produzentenorganisationen beteiligen.
 
-4
+###### § 7 Produkteförderung
 
-Landwirtschaftsgesetz
+<sup>1</sup> Der Kanton kann Anbau, Herstellung, Veredelung und Vermarktung innovativer oder ökologisch wertvoller Produkte fördern, die eine Wertschöpfung für den Thurgau und seine Betriebe bringen.
 
-910.1
+###### § 8 \* …
 
-§ 20
-Investitionskredite und Betriebshilfe
-1 Der Regierungsrat kann den Vollzug der bundesrechtlichen Bestimmungen über
-die Gewährung von Investitionskrediten und Betriebshilfedarlehen einer geeigneten
-Organisation übertragen.
+###### § 9 Kennzeichnung
 
-7. Übergangs- und Schlussbestimmungen
-§ 21
-Fonds für Engerlingsschäden
-1 Der bisherige Fonds für Engerlingsschäden gemäss § 28 des Gesetzes über Flur
-und Garten1) wird in den Pflanzenschutzfonds überführt.
-§ 22 *
+<sup>1</sup> Der Kanton unterstützt Bestrebungen zur Kennzeichnung und zum Schutz der Bezeichnung von einheimischen Qualitätsprodukten, insbesondere von Ursprungsbezeichnungen.
 
-…
+# 3. Bildung und Beratung
 
-§ 23
+###### § 10 \* Bildungs- und Beratungszentrum Arenenberg
 
-...2)
+<sup>1</sup> Der Kanton führt das Bildungs- und Beratungszentrum Arenenberg (BBZ Arenenberg).
 
-§ 24
-Inkrafttreten
-1 Dieses Gesetz tritt auf einen durch den Regierungsrat festzusetzenden Zeitpunkt in
-Kraft.3)
+<sup>2</sup> Das BBZ Arenenberg dient der beruflichen Grundbildung, Weiterbildung und Beratung in der Land- und Hauswirtschaft sowie der beruflichen Bildung in weiteren Berufen.
 
-1)
-2)
-3)
+# 4. … \*
 
-913.1
-Aufhebung bisherigen Rechtes, ABl. 2000, Seite 2354.
-In Kraft gesetzt auf den 1. Mai 2001.
+###### § 11–12 \* …
 
-5
+# 5. Pflanzenschutz
 
-910.1
+###### § 13 Vorschriften, Massnahmen
 
-Landwirtschaftsgesetz
+<sup>1</sup> Der Regierungsrat kann für den Pflanzenschutz und die Kontrolle unerwünschter Pflanzen Vorschriften erlassen, Massnahmen anordnen und besondere Vollzugsorgane bezeichnen.
 
-Änderungstabelle - Nach Paragraph
-Element
-§8
-§ 10
-Titel 4.
-§ 11
-§ 12
-§ 22
+<sup>2</sup> Wer Boden besitzt oder bewirtschaftet, ist verpflichtet, bei der Vorbeugung von Schäden und der Bekämpfung von Schadorganismen mitzuwirken, Massnahmen zu dulden und sich an den Kosten zu beteiligen.
 
-6
+<sup>3</sup> Bei der Anordnung der Massnahmen ist auf die Bewirtschaftungsart der betroffenen Grundstücke Rücksicht zu nehmen.
 
-Beschluss
-25.04.2007
-25.04.2007
-25.04.2007
-25.04.2007
-25.04.2007
-25.04.2007
+###### § 14 Pflanzenschutzfonds
 
-Inkrafttreten
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
+<sup>1</sup> Der Kanton führt einen Pflanzenschutzfonds zur Deckung von Schäden durch Schadorganismen, insbesondere durch Engerlinge und Feuerbrand, an Kulturen auf landwirtschaftlich oder gartenbaulich genutztem Boden.
 
-Änderung
-aufgehoben
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
+<sup>2</sup> Der Fonds wird zu gleichen Teilen durch den Kanton, die Politischen Gemeinden und die Bewirtschaftenden von landwirtschaftlich oder gartenbaulich genutztem Boden geäufnet.
 
-Amtsblatt
-18/2007
-18/2007
-18/2007
-18/2007
-18/2007
-18/2007
+<sup>3</sup> Der Fonds weist in der Regel einen Bestand von fünf bis neun Millionen Franken auf.
+
+###### § 15 Beiträge und Entschädigungen
+
+<sup>1</sup> Der Regierungsrat legt für den Pflanzenschutzfonds die Voraussetzungen für die Beitragspflicht und die Entschädigungsberechtigung sowie die Höhe der Beiträge fest.
+
+<sup>2</sup> Die Vergütung von Schäden kann eingeschränkt oder verweigert werden, wenn in besonders gefährdeten Gebieten anfällige Kulturen oder Wirtspflanzen angepflanzt oder bei der Bewirtschaftung die zumutbaren Vorbeugemassnahmen unterlassen wurden.
+
+###### § 16 Zahlungen an Vorbeugung und Bekämpfung
+
+<sup>1</sup> Aus dem Pflanzenschutzfonds können Zahlungen an die Kosten von Vorbeuge- und Bekämpfungsmassnahmen geleistet werden, sofern der Regierungsrat diese bewilligt hat.
+
+# 6. Vollzug von Bundesrecht
+
+###### § 17 Direktzahlungen
+
+<sup>1</sup> Der Kanton sorgt für die Ausrichtung der Direktzahlungen.
+
+<sup>2</sup> Das zuständige Amt ist berechtigt, die notwendigen Informationen bei den Amts- und Fachstellen von Kanton und Politischen Gemeinden einzuholen.
+
+<sup>3</sup> Das zuständige Amt kann mit Direktzahlungen verrechnen:
+
+- 1. Beiträge für den Pflanzenschutzfonds;
+- 2. Beiträge für den Tierseuchenfonds;
+- 3. Kontrollkosten und Verfahrensgebühren, die im Zusammenhang mit der Ausrichtung von Direktzahlungen stehen.
+
+###### § 18 Parzellenverzeichnis
+
+<sup>1</sup> Der Kanton führt im Zusammenhang mit der Durchführung agrarpolitischer Massnahmen ein Parzellenverzeichnis.
+
+<sup>2</sup> Wer Kulturland bewirtschaftet, ist verpflichtet, die notwendigen Daten zu liefern.
+
+###### § 19 Kontrollen
+
+<sup>1</sup> Der Regierungsrat regelt die Organisation der vom Bund vorgeschriebenen Kontrollen.
+
+<sup>2</sup> Die externen Kontrollkosten sind von den Produzenten und Produzentinnen zu tragen. \*
+
+###### § 20 Investitionskredite und Betriebshilfe
+
+<sup>1</sup> Der Regierungsrat kann den Vollzug der bundesrechtlichen Bestimmungen über die Gewährung von Investitionskrediten und Betriebshilfedarlehen einer geeigneten Organisation übertragen.
+
+# 7. Übergangs- und Schlussbestimmungen
+
+###### § 21 Fonds für Engerlingsschäden
+
+<sup>1</sup> Der bisherige Fonds für Engerlingsschäden gemäss § 28 des Gesetzes über Flur und Garten[^2] wird in den Pflanzenschutzfonds überführt.
+
+###### § 22 \* …
+
+###### § 23 ...[^3]
+
+###### § 24 Inkrafttreten
+
+<sup>1</sup> Dieses Gesetz tritt auf einen durch den Regierungsrat festzusetzenden Zeitpunkt in Kraft.[^4]
+
+ABl. 44/2000
+
+# Änderungstabelle - Nach Paragraph
+
+| Element | Beschluss | Inkrafttreten | Änderung | Amtsblatt |
+|---|---|---|---|---|
+| Erlass | 25.10.2000 | 01.05.2001 | Erstfassung | ABl. 44/2000 |
+| § 8 | 25.04.2007 | 01.01.2008 | aufgehoben | 18/2007 |
+| § 10 | 25.04.2007 | 01.01.2008 | geändert | 18/2007 |
+| Titel 4. | 25.04.2007 | 01.01.2008 | aufgehoben | 18/2007 |
+| § 11 | 25.04.2007 | 01.01.2008 | aufgehoben | 18/2007 |
+| § 12 | 25.04.2007 | 01.01.2008 | aufgehoben | 18/2007 |
+| § 19 Abs. 2 | 22.04.2015 | 01.01.2016 | geändert | 18/2015 |
+| § 22 | 25.04.2007 | 01.01.2008 | aufgehoben | 18/2007 |
+
+[^1]: SR 910.1
+[^2]: RB 913.1
+[^3]: Aufhebung bisherigen Rechtes, ABl. 2000, Seite 2354.
+[^4]: In Kraft gesetzt auf den 1. Mai 2001.
