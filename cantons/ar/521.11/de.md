@@ -3,2303 +3,650 @@ jurisdiction: "AR"
 number: "521.11"
 title: "Verordnung zum Polizeigesetz"
 lang: "de"
-version: "2010-12-14"
-source: "https://www.lexfind.ch/tolv/7635/de"
+version: "2016-01-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/521.11/versions/1005/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2095"
-format: "pdf"
+format: "lexwork"
 ---
 
 521.11
 
-Verordnung
-zum Polizeigesetz *
+Verordnung<br>zum Polizeigesetz \*
+
 (Polizeiverordnung, PolV)
-vom 10. Dezember 2002 (Stand 14. Dezember 2010)
+
+vom 10.12.2002 (Stand 01.01.2016)
 
 Der Regierungsrat des Kantons Appenzell A.Rh.,
-gestützt auf Art. 43 des Polizeigesetzes vom 13. Mai 2002,1)
+
+gestützt auf Art. 43 des Polizeigesetzes vom 13. Mai 2002,[^1]
+
 verordnet:
 
-1. Abschnitt: Organisation und Datenbearbeitung der
-Kantonspolizei
-I. Organisation der Kantonspolizei
-Art. 1
-1
+# (1.) 1. Abschnitt: Organisation und Datenbearbeitung der Kantonspolizei
 
-(1.)
+## (1.1.) I. Organisation der Kantonspolizei
 
-(1.1.)
+###### Art. 1 Gliederung
 
-Gliederung
+<sup>1</sup> Die Kantonspolizei ist in Abteilungen unterteilt.
 
-Die Kantonspolizei ist in Abteilungen und Fachbereiche unterteilt.
+<sup>2</sup> Die Abteilungen stehen unter der Leitung von Polizeioffizierinnen oder -offizieren; diese bilden den Kommando-Führungsstab, welcher unter der Leitung der Polizeikommandantin oder des Polizeikommandanten steht.
 
-2
+<sup>3</sup> Die Abteilungen können in Dienststellen und Polizeiposten unterteilt werden.
 
-Die Abteilungen und Fachbereiche stehen unter der Leitung von Polizeioffizierinnen oder -offizieren; diese bilden den Kommando-Führungsstab, welcher unter der Leitung der Polizeikommandantin oder des Polizeikommandanten steht.
-3
+###### Art. 2 Informationspflicht
 
-Die Abteilungen können in Dienststellen und Polizeiposten unterteilt werden.
-Art. 2
+<sup>1</sup> Die Polizeikommandantin oder der Polizeikommandant hat das Departement Inneres und Sicherheit in geeigneter Form über die Aufgabenerfüllung und die Bewältigung von Ereignissen zu informieren. \*
 
-Informationspflicht
+###### Art. 3 Kader
 
-1
+<sup>1</sup> Das Kader der Kantonspolizei besteht aus dem Kommando-Führungsstab, der Chefin oder dem Chef Stabsdienste, den Stellvertretungen der Abteilungschefinnen oder Abteilungschefs sowie Personen mit besonderen Führungsfunktionen.
 
-Die Polizeikommandantin oder der Polizeikommandant hat das Departement Sicherheit und Justiz in geeigneter Form über die Aufgabenerfüllung
-und die Bewältigung von Ereignissen zu informieren.
+<sup>2</sup> Das Kader unterstützt die Polizeikommandantin oder den Polizeikommandanten in den Führungsaufgaben.
 
-1)
+###### Art. 4 Aufgaben
 
-bGS 521.1
-* vgl. Änderungstabelle am Schluss des Erlasses
-806
+<sup>1</sup> Die Kantonspolizei erfüllt die ihr vom Gesetz, vom Regierungsrat oder vom Departement Inneres und Sicherheit zugewiesenen Aufgaben. \*
 
-1
+###### Art. 5 Dienstbetrieb
 
-521.11
-Art. 3
+<sup>1</sup> Die Polizeikommandantin oder der Polizeikommandant bestimmt die Personalstärke der Abteilungen und Polizeiposten; es ist eine ausreichende Polizeipräsenz auf dem Kantonsgebiet sicherzustellen.
 
-Ausserrhodische Gesetzessammlung
+<sup>2</sup> Soweit dies für den betrieblichen Ablauf oder Einsatz notwendig ist, erlässt das Polizeikommando Dienstbefehle oder Weisungen.
 
-Kader
+<sup>3</sup> Für die einzelnen Funktionen erstellt das Polizeikommando Stellenbeschriebe und bei Bedarf Pflichtenhefte. \*
 
-1
+###### Art. 6 Dienstweg
 
-Das Kader der Kantonspolizei besteht aus dem Kommando-Führungsstab,
-der Chefin oder dem Chef Stabsdienste, den Stellvertretungen der Abteilungschefinnen oder Abteilungschefs sowie Personen mit besonderen Führungsfunktionen.
-2
+<sup>1</sup> Die Polizeiangehörigen haben in dienstlichen Angelegenheiten den Dienstweg einzuhalten.
 
-Das Kader unterstützt die Polizeikommandantin oder den Polizeikommandanten in den Führungsaufgaben.
-Art. 4
+###### Art. 7 Standorte
 
-Aufgaben
+<sup>1</sup> Das Polizeikommando befindet sich in Herisau.
 
-1
+<sup>2</sup> In Herisau, Teufen und Heiden befinden sich Regionalposten, welche durch weitere Posten ergänzt werden können. \*
 
-Die Kantonspolizei erfüllt die ihr vom Gesetz, vom Regierungsrat oder vom
-Departement Sicherheit und Justiz zugewiesenen Aufgaben.
-Art. 5
+<sup>3</sup> Die Gemeinden verpflichten sich, der Kantonspolizei bei Bedarf ausreichende und geeignete Arbeitsräume gegen angemessene Entschädigung zur Verfügung zu stellen.
 
-Dienstbetrieb
+###### Art. 7a \* Kantonale Notrufzentrale
 
-1
+<sup>1</sup> Die von der Kantonspolizei geführte Kantonale Notrufzentrale koordiniert die Einsätze zu Gunsten der Bevölkerung und der Hilfesuchenden. Sie fungiert als Alarmzentrale für die Blaulichtorganisationen und den Bevölkerungsschutz, daneben erfüllt sie Koordinationsaufgaben zu den Bundesstellen, dem Grenzwachtkorps, der Armee sowie ausserkantonalen Polizeikorps.
 
-Die Polizeikommandantin oder der Polizeikommandant bestimmt die Personalstärke der Abteilungen und Polizeiposten; es ist eine ausreichende Polizeipräsenz auf dem Kantonsgebiet sicherzustellen.
-2
+<sup>2</sup> Die Notrufzentrale befindet sich am Standort des Polizeikommandos.
 
-Soweit dies für den betrieblichen Ablauf oder Einsatz notwendig ist, erlässt
-das Polizeikommando Dienstbefehle oder Weisungen.
-3
+###### Art. 8 Zuteilung des Arbeitsortes
 
-Für die einzelnen Funktionen erstellt das Polizeikommando Stellenbeschriebe und bei Bedarf Pflichtenhefte. *
-Art. 6
+<sup>1</sup> Die Personalzuweisung erfolgt durch die Polizeikommandantin oder den Polizeikommandanten. Bei einem Wechsel der Zuweisung ist auf die persönlichen Verhältnisse der Betroffenen angemessen Rücksicht zu nehmen.
 
-Dienstweg
+<sup>2</sup> Die Polizeikommandantin oder der Polizeikommandant kann auch Arbeitsplatz- Zuweisungen ausserhalb des Kantons, in einem Kompetenz- oder Dienstleistungszentrum des Polizeikonkordates oder des Bundes anordnen.
 
-1
+###### Art. 9 Polizeiverstärkung
 
-Die Polizeiangehörigen haben in dienstlichen Angelegenheiten den Dienstweg einzuhalten.
-Art. 7
-1
+<sup>1</sup> Die Kantonspolizei ist in Absprache mit dem Amt für Militär- und Bevölkerungsschutz für die Ausbildung und den Einsatz der Polizeiverstärkung verantwortlich.
 
-Standorte
+<sup>2</sup> Im Einsatz untersteht die Polizeiverstärkung direkt der Polizeikommandantin oder dem Polizeikommandanten. \*
 
-Das Polizeikommando befindet sich in Trogen.
+## (1.2.) II. Aus- und Weiterbildung
 
-2
+###### Art. 10 Fort- und Weiterbildung
 
-In Herisau, Teufen und Heiden befinden sich Regionalposten, welche
-durch weitere Posten ergänzt werden können. *
-3
+<sup>1</sup> Das Polizeikommando fördert die fachliche Fort- und Weiterbildung und die körperliche Leistungsfähigkeit der Mitarbeitenden.
 
-Die Gemeinden verpflichten sich, der Kantonspolizei bei Bedarf ausreichende und geeignete Arbeitsräume gegen angemessene Entschädigung
-zur Verfügung zu stellen.
+<sup>2</sup> Es kann die Polizeiangehörigen zum Besuch von Fort- und Weiterbildungskursen verpflichten und vorübergehend zu anderen Amtsstellen abkommandieren.
 
-2
+<sup>3</sup> Die fachliche Weiterbildung im Anschluss an die Polizeischule und in den Folgejahren erfolgt in enger Zusammenarbeit mit dem Schweizerischen Polizei- Institut, dem Ostschweizer Polizeikonkordat, der Ostschweizer Polizeikommandantenkonferenz sowie weiteren Ausbildungsstätten des In- und Auslandes.
 
-Ausserrhodische Gesetzessammlung
+###### Art. 11 Rückerstattung der Ausbildungskosten
 
-Art. 7a *
+<sup>1</sup> Polizeiangehörige, die während der Polizeischule oder im Verlauf der ersten fünf Jahre nach Abschluss der Polizeischule freiwillig aus der Kantonspolizei austreten, oder Polizeiangehörige, denen in dieser Zeit fristlos gekündigt wird aus Gründen, die sie zu vertreten haben, haben dem Kanton die Ausbildungskosten zurückzuerstatten. \*
 
-521.11
+<sup>1<sup>bis</sup></sup> Zurückzuerstatten sind: \*
 
-Kantonale Notrufzentrale
+- a) während der Polizeischule
+- b) im ersten Jahr
+- c) im zweiten Jahr
+- d) im dritten Jahr
+- e) im vierten Jahr
+- f) im fünften Jahr
 
-1
+<sup>2</sup> Der Regierungsrat kann in begründeten Fällen Ausnahmen von der Rückerstattungspflicht vorsehen.
 
-Die von der Kantonspolizei geführte Kantonale Notrufzentrale koordiniert
-die Einsätze zu Gunsten der Bevölkerung und der Hilfesuchenden. Sie fungiert als Alarmzentrale für die Blaulichtorganisationen und den Bevölkerungsschutz, daneben erfüllt sie Koordinationsaufgaben zu den Bundesstellen, dem Grenzwachtkorps, der Armee sowie ausserkantonalen Polizeikorps.
-2
+## (1.3.) III. Polizeiliche Daten
 
-Die Notrufzentrale befindet sich am Standort des Polizeikommandos.
+###### Art. 12 Polizeiliche Datensammlungen
 
-Art. 8
+<sup>1</sup> Die elektronische Bearbeitung von polizeilichen Datensammlungen richtet sich nach der Verordnung über die elektronische Bearbeitung von polizeilichen Datensammlungen[^2].
 
-Zuteilung des Arbeitsortes
+###### Art. 12a \* Aufschaltung von Videoaufnahmen
 
-1
+<sup>1</sup> Videoaufnahmen mit Personenidentifikation werden grundsätzlich ohne Aufschaltung in der kantonalen Notrufzentrale gespeichert.
 
-Die Personalzuweisung erfolgt durch die Polizeikommandantin oder den
-Polizeikommandanten. Bei einem Wechsel der Zuweisung ist auf die persönlichen Verhältnisse der Betroffenen angemessen Rücksicht zu nehmen.
-2
+<sup>2</sup> Sie können in der kantonalen Notrufzentrale aufgeschaltet werden:
 
-Die Polizeikommandantin oder der Polizeikommandant kann auch Arbeitsplatz- Zuweisungen ausserhalb des Kantons, in einem Kompetenz- oder
-Dienstleistungszentrum des Polizeikonkordates oder des Bundes anordnen.
-Art. 9
+- a) unmittelbar aufgrund eines Alarms, der bei der Kantonspolizei nach Drücken einer Alarm-Taste im überwachten Bereich eingeht;
+- b) auf Veranlassung einer Dienst habenden Person, wenn ein anderweitiger Alarm eingeht, der den überwachten Bereich betrifft;
+- c) auf Anweisung des Pikettoffiziers, wenn aufgrund der polizeilichen Lagebeurteilung die Annahme gerechtfertigt ist, dass im überwachten Bereich eine besondere Gefährdungssituation besteht.
 
-Polizeiverstärkung
+<sup>3</sup> Für eine unmittelbar notwendige Fahndung oder Sachverhaltsabklärung können Sequenzen reproduziert und an Strafverfolgungsbehörden übergeben werden.
 
-1
+###### Art. 12b \* Nachträgliche Einsichtnahme in gespeicherte Videoaufnahmen
 
-Die Kantonspolizei ist in Absprache mit dem Amt für Militär- und Bevölkerungsschutz für die Ausbildung und den Einsatz der Polizeiverstärkung verantwortlich.
-2
+<sup>1</sup> In gespeicherte Videoaufnahmen wird im Übrigen nur auf Anweisung des Staatsanwaltes bzw. der Staatsanwältin Einsicht genommen.
 
-Im Einsatz untersteht die Polizeiverstärkung direkt der Polizeikommandantin oder dem Polizeikommandanten. *
-II. Aus- und Weiterbildung
-Art. 10
+###### Art. 12c \* Potokollierung
 
-(1.2.)
+<sup>1</sup> Sämtliche Aufschaltungen, Reproduktionen und Einsichtnahmen werden protokolliert. Das Protokoll nennt den Grund des Zugriffs, die anordnende Person sowie das Bildmaterial auf das zugegriffen wurde.
 
-Fort- und Weiterbildung
+<sup>2</sup> Das Datenschutzkontrollorgan entscheidet über Zeitpunkt und Periodizität der Berichterstattung durch die Kantonspolizei.
 
-1
+###### Art. 12d \* Datensicherheit
 
-Das Polizeikommando fördert die fachliche Fort- und Weiterbildung und die
-körperliche Leistungsfähigkeit der Mitarbeitenden.
-2
+<sup>1</sup> Die Videoaufzeichnungen sind geschützt aufzubewahren. Der Verlust oder die Manipulation der Daten, etwa durch Diebstahl, unbefugte Vernichtung, zufälligen Verlust, Fälschung oder widerrechtliche Verwendung, ist mittels geeigneter Massnahmen zu verhindern.
 
-Es kann die Polizeiangehörigen zum Besuch von Fort- und Weiterbildungskursen verpflichten und vorübergehend zu anderen Amtsstellen abkommandieren.
+<sup>2</sup> Namentlich ist:
 
-3
+- a) der Zutritt zum Speicherraum für Unberechtigte durch Einsatz geeigneter Massnahmen zu verunmöglichen;
+- b) dafür zu sorgen, dass die digitalen Speichermedien in einem in baulicher und klimatischer Hinsicht geeigneten Raum aufbewahrt werden;
+- c) ein unerwünschter Datentransfer in andere Systeme auszuschliessen.
 
-521.11
+###### Art. 12e \* Datenschutzkontrollorgan
 
-Ausserrhodische Gesetzessammlung
+<sup>1</sup> Das kantonale Datenschutzkontrollorgan überwacht die rechtmässige Durchführung der Videoüberwachung und kontrolliert insbesondere, ob:
 
-3
+- a) Aufschaltungen und nachträgliche Einsichtnahmen rechtmässig erfolgen;
+- b) Aufzeichnungsmaterial nach Massgabe von Art. 24 Abs. 3 des Polizeigesetzes[^3] gelöscht wird.
 
-Die fachliche Weiterbildung im Anschluss an die Polizeischule und in den
-Folgejahren erfolgt in enger Zusammenarbeit mit dem Schweizerischen Polizei- Institut, dem Ostschweizer Polizeikonkordat, der Ostschweizer Polizeikommandantenkonferenz sowie weiteren Ausbildungsstätten des In- und
-Auslandes.
-Art. 11
+<sup>2</sup> Das Datenschutzkontrollorgan ist in seiner Kontrolltätigkeit unabhängig und erstattet dem Regierungsrat über festgestellte Mängel Bericht und beantragt die erforderlichen Massnahmen.
 
-Rückerstattung der Ausbildungskosten
+## (1.4.) IV. Präventiver Bundesstaatsschutz
 
-1
+###### Art. 13 Organisation
 
-Polizeiangehörige, die während der Polizeischule oder im Verlauf der ersten fünf Jahre nach Abschluss der Polizeischule freiwillig aus der Kanntonspolizei austreten, oder Polizeiangehörige, denen in dieser Zeit fristlos gekündigt wird aus Gründen, die sie zu vertreten haben, haben dem Kanton die
-Ausbildungskosten zurückzuerstatten. *
-1bis
+<sup>1</sup> Die Polizeikommandantin oder der Polizeikommandant bezeichnet die Polizeiangehörigen, welche im Staatsschutzbereich tätig sind.
 
-a)
-b)
-c)
-d)
-e)
-f)
+<sup>2</sup> Bei dieser Aufgabenbearbeitung sind die Polizeiangehörigen direkt der Polizeikommandantin oder dem Polizeikommandanten unterstellt.
 
-Zurückzuerstatten sind: *
-während der Polizeischule
-im ersten Jahr
-im zweiten Jahr
-im dritten Jahr
-im vierten Jahr
-im fünften Jahr
+<sup>3</sup> Die Kantonspolizei erfüllt ihren Staatsschutzauftrag gemäss Weisungen des Departements Inneres und Sicherheit und führt eine Geschäftskontrolle über die eingegangenen und erledigten Aufträge oder Anfragen. \*
 
-bisher angefallene Kosten;
-Fr. 35 000.--;
-Fr. 25 000.--;
-Fr. 15 000.--;
-Fr. 10 000.--;
-Fr. 5 000.--.
+###### Art. 14 Informationspflicht
 
-2
+<sup>1</sup> Die Polizeikommandantin oder der Polizeikommandant informiert das Departement Inneres und Sicherheit über die Aufgabenerfüllung im Staatsschutzbereich. \*
 
-Der Regierungsrat kann in begründeten Fällen Ausnahmen von der Rückerstattungspflicht vorsehen.
-III. Polizeiliche Daten
-Art. 12
+# (2.) 2. Abschnitt: Dienstverhältnis
 
-(1.3.)
+## (2.1.) I. Rechte und Pflichten der Polizeiangehörigen
 
-Polizeiliche Datensammlungen
+###### Art. 15 Dienstpflicht
 
-1
+<sup>1</sup> Die Polizeiangehörigen erfüllen ihren Dienst nach bestem Wissen und Gewissen. Sie haben auch dann tätig zu werden, wenn damit Gefahren für die eigene Person verbunden sind, es sei denn, dass das Ausmass der Gefahren in keinem angemessenen Verhältnis steht.
 
-Die elektronische Bearbeitung von polizeilichen Datensammlungen richtet
-sich nach der Verordnung über die elektronische Bearbeitung von polizeilichen Datensammlungen1).
-Art. 12a * Aufschaltung von Videoaufnahmen
-1
+<sup>2</sup> Der Gefahrenabwehr ist grundsätzlich Vorrang vor der Strafverfolgung zu geben, insbesondere wenn das Leben oder die Gesundheit von Menschen oder hochwertige Sachgüter bedroht sind.
 
-Videoaufnahmen mit Personenidentifikation werden grundsätzlich ohne
-Aufschaltung in der kantonalen Notrufzentrale gespeichert.
+<sup>3</sup> Muss im Rahmen der Dienstausübung unmittelbarer Zwang angewendet werden, so ist dieser, soweit es die Umstände zulassen, vorgängig schriftlich oder mündlich anzudrohen.
 
-1)
+<sup>4</sup> Die Polizeiangehörigen müssen während ihrer Dienst- und Pikettzeit jederzeit erreichbar und innert nützlicher Frist einsatzbereit sein.
 
-4
+###### Art. 16 Annahme von Geschenken
 
-bGS 521.12
+<sup>1</sup> Die Angehörigen der Kantonspolizei dürfen im Rahmen ihrer amtlichen Tätigkeit keine Geschenke oder andere Vorteile beanspruchen, annehmen oder sich versprechen lassen. Ausgenommen sind die üblichen Gelegenheits- und Höflichkeitsgeschenke von geringem Wert. Das Polizeikommando ist im Zweifelsfall zu orientieren. \*
 
-Ausserrhodische Gesetzessammlung
+###### Art. 17 Pflichten ausser Dienst
 
-2
+<sup>1</sup> Die Polizeiangehörigen haben wenn nötig, auch wenn sie nicht im Dienst sind, einzugreifen, sofern dies ihnen zumutbar ist.
 
-521.11
+<sup>2</sup> Sie können auch ausserhalb ihrer Arbeitszeit für besondere Einsätze oder Pikettdienst- Leistungen herangezogen werden.
 
-Sie können in der kantonalen Notrufzentrale aufgeschaltet werden:
+<sup>3</sup> Sie haben in der Regel das vom Polizeikommando zur Verfügung gestellte Kommunikationsmittel zu tragen. Einzelheiten und Ausnahmen von der Tragpflicht regelt das Polizeikommando in einer Dienstvorschrift.
 
-a)
-b)
-c)
+###### Art. 18 Arbeitszeit
 
-unmittelbar aufgrund eines Alarms, der bei der Kantonspolizei nach
-Drücken einer Alarm-Taste im überwachten Bereich eingeht;
-auf Veranlassung einer Dienst habenden Person, wenn ein anderweitiger Alarm eingeht, der den überwachten Bereich betrifft;
-auf Anweisung des Pikettoffiziers, wenn aufgrund der polizeilichen Lagebeurteilung die Annahme gerechtfertigt ist, dass im überwachten
-Bereich eine besondere Gefährdungssituation besteht.
+<sup>1</sup> Die Arbeitszeit richtet sich nach der Dienstplanung sowie nach besonderen Weisungen.
 
-3
+<sup>2</sup> Das Polizeikommando kann in Absprache mit dem Departement Inneres und Sicherheit Teilzeitarbeit bewilligen. \*
 
-Für eine unmittelbar notwendige Fahndung oder Sachverhaltsabklärung
-können Sequenzen reproduziert und an Strafverfolgungsbehörden übergeben werden.
-Art. 12b * Nachträgliche Einsichtnahme in gespeicherte Videoaufnahmen
-1
+###### Art. 19 \* …
 
-In gespeicherte Videoaufnahmen wird im Übrigen nur auf Anweisung des
-zuständigen Verhörrichters bzw. der zuständigen Verhörrichterin oder des
-Staatsanwaltes bzw. der Staatsanwältin Einsicht genommen.
-Art. 12c * Potokollierung
-1
+###### Art. 20 Uniform und Bewaffnung
 
-Sämtliche Aufschaltungen, Reproduktionen und Einsichtnahmen werden
-protokolliert. Das Protokoll nennt den Grund des Zugriffs, die anordnende
-Person sowie das Bildmaterial auf das zugegriffen wurde.
-2
+<sup>1</sup> Der Polizeidienst erfolgt in der Regel bewaffnet und wird, abgesehen von der Kriminalpolizei, in der Regel in Uniform ausgeführt. Über Ausnahmen entscheidet das Polizeikommando.
 
-Das Datenschutzkontrollorgan entscheidet über Zeitpunkt und Periodizität
-der Berichterstattung durch die Kantonspolizei.
-Art. 12d * Datensicherheit
-1
+<sup>2</sup> Zur Sicherstellung der Einsatzbereitschaft sind auf dem Arbeitsweg die Waffe und das auf Empfang geschaltete Kommunikationsmittel mitzuführen. \*
 
-Die Videoaufzeichnungen sind geschützt aufzubewahren. Der Verlust oder
-die Manipulation der Daten, etwa durch Diebstahl, unbefugte Vernichtung,
-zufälligen Verlust, Fälschung oder widerrechtliche Verwendung, ist mittels
-geeigneter Massnahmen zu verhindern.
-2
+###### Art. 21 Ausrüstung
 
-Namentlich ist:
+<sup>1</sup> Uniform, Bewaffnung, benötigte Spezialausrüstungen und andere Ausrüstungsgegenstände werden durch das Polizeikommando beschafft und den Polizeiangehörigen zur Verfügung gestellt.
 
-a)
-b)
-c)
+<sup>2</sup> Die Polizeiangehörigen sorgen für die Pflege und den Unterhalt des ihnen anvertrauten Materials; sie haften dem Kanton gegenüber bei grobfahrlässigen oder vorsätzlichen Verlusten und Beschädigungen.
 
-der Zutritt zum Speicherraum für Unberechtigte durch Einsatz geeigneter Massnahmen zu verunmöglichen;
-dafür zu sorgen, dass die digitalen Speichermedien in einem in baulicher und klimatischer Hinsicht geeigneten Raum aufbewahrt werden;
-ein unerwünschter Datentransfer in andere Systeme auszuschliessen.
-5
+<sup>3</sup> Defekte und Mängel an Waffen und Ausrüstungsgegenständen sind dem Polizeikommando unverzüglich zu melden. Instandstellungs- oder Wiederbeschaffungskosten gehen in der Regel zu Lasten des Kantons.
 
-521.11
+<sup>4</sup> Bei Austritt oder Entlassung sind die anvertrauten Gegenstände und Akten dem Polizeikommando zurückzugeben. Das Polizeikommando kann Ausnahmen vorsehen.
 
-Ausserrhodische Gesetzessammlung
+###### Art. 22 Namensschild
 
-Art. 12e * Datenschutzkontrollorgan
-1
+<sup>1</sup> Im Polizeieinsatz wird auf der Uniform in der Regel ein Namensschild getragen.
 
-Das kantonale Datenschutzkontrollorgan überwacht die rechtmässige
-Durchführung der Videoüberwachung und kontrolliert insbesondere, ob:
-a)
-b)
+<sup>2</sup> In besonderen Situationen oder bei Sondereinsätzen kann auf das Tragen des Namensschildes verzichtet werden.
 
-Aufschaltungen und nachträgliche Einsichtnahmen rechtmässig erfolgen;
-Aufzeichnungsmaterial nach Massgabe von Art. 24 Abs. 3 des Polizeigesetzes1) gelöscht wird.
+<sup>3</sup> Das Namensschild entbindet nicht von der im Polizeigesetz[^4] festgelegten Ausweispflicht.
 
-2
+<sup>4</sup> Das Polizeikommando regelt die Einzelheiten.
 
-Das Datenschutzkontrollorgan ist in seiner Kontrolltätigkeit unabhängig und
-erstattet dem Regierungsrat über festgestellte Mängel Bericht und beantragt
-die erforderlichen Massnahmen.
-IV. Präventiver Bundesstaatsschutz
-Art. 13
+###### Art. 23 Schusswaffengebrauch
 
-(1.4.)
+<sup>1</sup> Polizeiangehörige melden jeden Schusswaffengebrauch unverzüglich dem Polizeikommando.
 
-Organisation
+<sup>2</sup> Der Einsatz von Spezialwaffen wird von der Polizeikommandantin oder vom Polizeikommandanten angeordnet oder in einer Dienstvorschrift oder Weisung geregelt. \*
 
-1
+<sup>3</sup> Das Polizeikommando regelt die Einzelheiten.
 
-Die Polizeikommandantin oder der Polizeikommandant bezeichnet die Polizeiangehörigen, welche im Staatsschutzbereich tätig sind.
-2
+###### Art. 23a \* Erkennungsdienstliche Behandlung
 
-Bei dieser Aufgabenbearbeitung sind die Polizeiangehörigen direkt der Polizeikommandantin oder dem Polizeikommandanten unterstellt.
-3
+<sup>1</sup> Die Polizeiangehörigen werden bei Ihrem Eintreten in die Kantonspolizei zum Zweck allfälliger Spurenausscheidungen daktyloskopisch und fotografisch erfasst. Im Bedarfsfall können ihnen im Rahmen des Bundesrechts[^5] nachträglich auch Proben zur DNA-Analyse abgenommen werden. Bei Korpsangehörigen, welche bereits eingetreten sind, jedoch zu diesem Zeitpunkt noch nicht erkennungsdienstlich behandelt worden sind, wird dies nachgeholt.
 
-Die Kantonspolizei erfüllt ihren Staatsschutzauftrag gemäss Weisungen
-des Departements Sicherheit und Justiz und führt eine Geschäftskontrolle
-über die eingegangenen und erledigten Aufträge oder Anfragen.
-Art. 14
-1
+<sup>2</sup> Von den Mitarbeiterinnen und Mitarbeitern des Kriminaltechnischen Dienstes werden neben der daktyloskopischen und fotografischen Erfassung gleichzeitig Proben zur DNA-Analyse genommen.
 
-Informationspflicht
+###### Art. 24 Wohnsitz
 
-Die Polizeikommandantin oder der Polizeikommandant informiert das Departement Sicherheit und Justiz über die Aufgabenerfüllung im Staatsschutzbereich.
+<sup>1</sup> Das Departement Inneres und Sicherheit kann Ausnahmen von der gesetzlichen Wohnsitzpflicht bewilligen, wenn \*
 
-1)
+- a) achtenswerte persönliche Gründe der gesuchstellenden Person vorliegen, und
+- b) die Fahrzeit mit einem Motorfahrzeug vom ersuchten Wohnort zum zugeteilten Dienstort nicht über 20 Minuten beträgt oder innerhalb des Kantons liegt.
 
-6
+<sup>2</sup> Keine Ausnahmebewilligungen werden für Angehörige des Kaders sowie von Einzel- und Doppelposten erteilt.
 
-bGS 521.1
+###### Art. 25 Unfälle
 
-Ausserrhodische Gesetzessammlung
+<sup>1</sup> Sind Polizeiangehörige auf einer Dienstfahrt mit einem privaten oder mit einem Dienstfahrzeug an einem Verkehrsunfall beteiligt, so ist, unabhängig von der gesetzlichen Meldepflicht, unverzüglich das Polizeikommando in Kenntnis zu setzen. Das Polizeikommando kann in jedem Fall eine Unfallaufnahme anordnen.
 
-2. Abschnitt: Dienstverhältnis
-I. Rechte und Pflichten der Polizeiangehörigen
-Art. 15
+###### Art. 26 Haftbarkeit bei Unfällen
 
-521.11
-(2.)
+<sup>1</sup> Polizeiangehörige haften dem Kanton für vorsätzlich oder grobfahrlässig verursachte Schäden an Dienstfahrzeugen.
 
-(2.1.)
+<sup>2</sup> Für Schäden an privaten Fahrzeugen, welche während einer Dienstfahrt verursacht wurden, gilt das Reglement über die Entschädigung von Inkonvenienzen, Spesen, Pikettdienst und ausserordentliche Arbeitszeit[^6]. \*
 
-Dienstpflicht
+###### Art. 27 Private Motorfahrzeuge
 
-1
+<sup>1</sup> Polizeiangehörige von Einzel- oder Doppelposten sind, sofern dem Posten kein Dienstfahrzeug zugeteilt ist, verpflichtet, ihre privaten Motorfahrzeuge jederzeit für dienstliche Zwecke einzusetzen.
 
-Die Polizeiangehörigen erfüllen ihren Dienst nach bestem Wissen und Gewissen. Sie haben auch dann tätig zu werden, wenn damit Gefahren für die
-eigene Person verbunden sind, es sei denn, dass das Ausmass der Gefahren in keinem angemessenen Verhältnis steht.
-2
+<sup>2</sup> Für die übrigen Polizeiangehörigen gilt diese Verpflichtung im Einsatzfall.
 
-Der Gefahrenabwehr ist grundsätzlich Vorrang vor der Strafverfolgung zu
-geben, insbesondere wenn das Leben oder die Gesundheit von Menschen
-oder hochwertige Sachgüter bedroht sind.
-3
+<sup>3</sup> Es wird dafür eine Entschädigung ausgerichtet; Unterhalt und Reparaturen gehen zu Lasten der Polizeiangehörigen.
 
-Muss im Rahmen der Dienstausübung unmittelbarer Zwang angewendet
-werden, so ist dieser, soweit es die Umstände zulassen, vorgängig schriftlich
-oder mündlich anzudrohen.
-4
+## (2.2.) II. Beförderungen
 
-Die Polizeiangehörigen müssen während ihrer Dienst- und Pikettzeit jederzeit erreichbar und innert nützlicher Frist einsatzbereit sein.
-Art. 16
+###### Art. 28 Dienstgrade
 
-Annahme von Geschenken
+<sup>1</sup> Die Kantonspolizei hat folgende Dienstgrade:
 
-1
+- a) Polizeioffizierin / Polizeioffizier
+- b) \* Polizei-Adjutantin / Polizei-Adjutant (Adj)
+- c) \* Polizei-Feldweibelin / Polizei-Feldweibel (Fw)
+- d) Polizei-Wachtmeisterin 1 und 2/Polizei-Wachtmeister 1 und 2 (Wm 1 und Wm 2)
+- e) \* Polizei-Korporalin / Polizei-Korporal (Kpl)
+- f) \* Polizei-Gefreite (Gfr)
+- g) \* Polizistin / Polizist (Pol)
+- h) Polizeiaspirantin / Polizeiaspirant
 
-Die Angehörigen der Kantonspolizei dürfen im Rahmen ihrer amtlichen Tätigkeit keine Geschenke oder andere Vorteile beanspruchen, annehmen
-oder sich versprechen lassen. Ausgenommen sind die üblichen Gelegenheits- und Höflichkeitsgeschenke von geringem Wert. Das Polizeikommando
-ist im Zweifelsfall zu orientieren. *
-Art. 17
+###### Art. 29 Begriff und Zuständigkeit
 
-Pflichten ausser Dienst
+<sup>1</sup> Als Beförderung im Polizeidienst gilt der Aufstieg in einen höheren Dienstgrad.
 
-1
+<sup>2</sup> Beförderungen bis und mit Polizei-Adjutantin oder Polizei-Adjutant nimmt das Departement Inneres und Sicherheit vor, darüber der Regierungsrat. \*
 
-Die Polizeiangehörigen haben wenn nötig, auch wenn sie nicht im Dienst
-sind, einzugreifen, sofern dies ihnen zumutbar ist.
-2
+<sup>3</sup> Beförderungstermin ist in der Regel der 1. Januar.
 
-Sie können auch ausserhalb ihrer Arbeitszeit für besondere Einsätze oder
-Pikettdienst- Leistungen herangezogen werden.
-3
+###### Art. 30 Allgemeine Voraussetzungen
 
-Sie haben in der Regel das vom Polizeikommando zur Verfügung gestellte
-Kommunikationsmittel zu tragen. Einzelheiten und Ausnahmen von der
-Tragpflicht regelt das Polizeikommando in einer Dienstvorschrift.
+<sup>1</sup> Beförderungen erfolgen aufgrund fachlicher und persönlicher Fähigkeiten. Eine Grundvoraussetzung ist die bisherige Bewährung im Polizeidienst bzw. in der ausgeübten Funktion.
 
-7
+<sup>2</sup> Beförderungen hängen ausserdem von der Funktion und dem Dienstalter der Polizeiangehörigen ab.
 
-521.11
-Art. 18
+<sup>3</sup> Während der Dauer eines Disziplinarverfahrens wird eine Beförderung in der Regel aufgeschoben.
 
-Ausserrhodische Gesetzessammlung
+###### Art. 31 Dienstjahre
 
-Arbeitszeit
+<sup>1</sup> Für Beförderungen sind folgende Dienstjahre eine weitere Voraussetzung:
 
-1
+- a) \* Polizistin / Polizist: Erfolgreicher Abschluss der Polizeischule
+- b) \* Polizei-Gefreite: 4 Jahre nach Abschluss der Polizeischule
+- c) \* Polizei-Korporalin / Polizei-Korporal: 3 Jahre seit der Beförderung zur oder zum Polizei-Gefreiten
+- d) \* Polizei-Wachtmeisterin 2 / Polizei-Wachtmeister 2: 4 Jahre seit der Beförderung zur Polizei-Korporalin / zum Polizei-Korporal
+- e) \* Polizei-Wachtmeisterin 1 / Polizei-Wachtmeister 1: 4 Jahre seit der Beförderung zur Polizei-Korporalin / zum Polizei-Korporal
+- f) \* Polizei-Feldweibelin/Polizei-Feldweibel: 4 Jahre seit der Beförderung zur Polizei-Wachtmeisterin 1 / zum Polizei- Wachtmeister 1
+- g) \* Polizei-Adjutantin / Polizei-Adjutant 2 Jahre seit der Beförderung zur Polizei-Feldweibelin/zum Polizei-Feldweibel
 
-Die Arbeitszeit richtet sich nach der Dienstplanung sowie nach besonderen
-Weisungen.
-2
+<sup>2</sup> Bei Führungsfunktionen und beim Vorliegen ausserordentlicher Leistungen kann das Departement Inneres und Sicherheit die für Beförderungsschritte vorgesehenen Dienstjahre kürzen. \*
 
-Das Polizeikommando kann in Absprache mit dem Departement Sicherheit
-und Justiz Teilzeitarbeit bewilligen.
-Art. 19 *
+<sup>3</sup> Bei der Übernahme einer Führungsposition kann das Departement Inneres und Sicherheit die direkte Beförderung in den dafür vorgesehenen Grad vornehmen. \*
 
-…
+###### Art. 32 \* Funktionen
 
-Art. 20
+<sup>1</sup> Zu Polizei-Wachtmeisterinnen 1 oder Polizei-Wachtmeistern 1 können ernannt werden: \*
 
-Uniform und Bewaffnung
+- a) die Chefin oder der Chef von Polizeiposten;
+- b) Polizeiangehörige, welche für besonders qualifizierte Spezialgebiete zuständig sind;
+- c) Polizeiangehörige, welche eine Funktion bekleiden, die eine Beförderung zu höheren Graden erlaubt.
 
-1
+<sup>2</sup> Zu Polizei-Feldweibelinnen oder Polizei-Feldweibeln können ernannt werden:
 
-Der Polizeidienst erfolgt in der Regel bewaffnet und wird, abgesehen von
-der Kriminalpolizei, in der Regel in Uniform ausgeführt. Über Ausnahmen
-entscheidet das Polizeikommando.
-2
+- a) \* die Stellvertreterin oder der Stellvertreter der Regionenchefs bzw. der Dienstchefs;
+- b) \* Polizeiangehörige, welche eine Funktion bekleiden, die eine Beförderung zu höheren Graden erlaubt.
+- c) \* …
 
-Zur Sicherstellung der Einsatzbereitschaft sind auf dem Arbeitsweg die
-Waffe und das auf Empfang geschaltete Kommunikationsmittel mitzuführen. *
-Art. 21
+<sup>2<sup>bis</sup></sup> Polizeiangehörige mit Spezialaufgaben erhalten zusätzlich die Bezeichnung „mit besonderen Aufgaben“ (mbA). \*
 
-Ausrüstung
+<sup>3</sup> Zu Polizei-Adjutantinnen oder Polizei-Adjutanten können ernannt werden:
 
-1
+- a) \* die Chefin oder der Chef der Regionalpolizeiposten;
+- b) \* die Chefin oder der Chef eines Dienstes;
+- c) \* Offizier-Stellvertreter oder die Chefin bzw. der Chef Stabsdienste. Diese erhalten zusätzlich die Bezeichnung „ mit besonderen Aufgaben“ (mbA).
+- d) \* …
 
-Uniform, Bewaffnung, benötigte Spezialausrüstungen und andere Ausrüstungsgegenstände werden durch das Polizeikommando beschafft und den
-Polizeiangehörigen zur Verfügung gestellt.
-2
+###### Art. 33 Offizierinnen oder Offiziere
 
-Die Polizeiangehörigen sorgen für die Pflege und den Unterhalt des ihnen
-anvertrauten Materials; sie haften dem Kanton gegenüber bei grobfahrlässigen oder vorsätzlichen Verlusten und Beschädigungen.
-3
+<sup>1</sup> Die Beförderung zur Polizei-Offizierin oder zum Polizei-Offizier setzt in der Regel die Führung einer Abteilung, eines Dienstleistungszentrums oder die Funktion einer Chefin / eines Chefs Support und Personelles voraus. \*
 
-Defekte und Mängel an Waffen und Ausrüstungsgegenständen sind dem
-Polizeikommando unverzüglich zu melden. Instandstellungs- oder Wiederbeschaffungskosten gehen in der Regel zu Lasten des Kantons.
-4
+## (2.3.) III. Besoldung und Entschädigungen
 
-Bei Austritt oder Entlassung sind die anvertrauten Gegenstände und Akten
-dem Polizeikommando zurückzugeben. Das Polizeikommando kann Ausnahmen vorsehen.
-Art. 22
-1
+###### Art. 34–44 \* …
 
-Namensschild
+## (2.4.) IV. Diensthundewesen
 
-Im Polizeieinsatz wird auf der Uniform in der Regel ein Namensschild getragen.
+###### Art. 45 Allgemeines
 
-8
+<sup>1</sup> Die Haltung und Ausbildung von Diensthunden wird gefördert durch:
 
-Ausserrhodische Gesetzessammlung
+- a) finanzielle Beiträge;
+- b) Beurlaubung der Polizeihundeführerinnen und -führer zu den Übungen, Kursen und Prüfungen;
+- c) Koordination des dienstlichen Einsatzes von Polizeihunden.
 
-521.11
+###### Art. 46 Anschaffung und Ausbildung
 
-2
+<sup>1</sup> Die Anschaffung eines Polizeihundes muss vom Polizeikommando bewilligt werden.
 
-In besonderen Situationen oder bei Sondereinsätzen kann auf das Tragen
-des Namensschildes verzichtet werden.
-3
+<sup>2</sup> Das Polizeikommando kann Weisungen über die Ausbildung von Polizeihunden erlassen.
 
-Das Namensschild entbindet nicht von der im Polizeigesetz1) festgelegten
-Ausweispflicht.
-4
+###### Art. 47 Finanzielle Beiträge
 
-Das Polizeikommando regelt die Einzelheiten.
+<sup>1</sup> Für Diensthunde wird ein jährliches Futtergeld ausgerichtet.
 
-Art. 23
+<sup>2</sup> Das Polizeikommando beteiligt sich an den Kosten für die Anschaffung von Polizeihunden, für bauliche Einrichtungen im Zusammenhang mit der Hundehaltung sowie für tierärztliche Besuche.
 
-Schusswaffengebrauch
+<sup>3</sup> Die Höhe der Beiträge bestimmt das Departement Inneres und Sicherheit. \*
 
-1
+<sup>4</sup> Das Polizeikommando kann die Entrichtung dieser Beiträge vom erfolgreichen Abschluss anerkannter jährlicher Prüfungen abhängig machen.
 
-Polizeiangehörige melden jeden Schusswaffengebrauch unverzüglich dem
-Polizeikommando.
-2
+###### Art. 48 Versicherung
 
-Der Einsatz von Spezialwaffen wird von der Polizeikommandantin oder
-vom Polizeikommandanten angeordnet oder in einer Dienstvorschrift oder
-Weisung geregelt. *
-3
+<sup>1</sup> Es besteht eine Haftpflichtversicherung des Kantons für Diensthunde. Eine allfällige Zusatzversicherung wird vom Polizeikommando bezahlt.
 
-Das Polizeikommando regelt die Einzelheiten.
+## (2.5.) V. Disziplinarwesen
 
-Art. 23a * Erkennungsdienstliche Behandlung
-1
+###### Art. 49 Massnahmen
 
-Die Polizeiangehörigen werden bei Ihrem Eintreten in die Kantonspolizei
-zum Zweck allfälliger Spurenausscheidungen daktyloskopisch und fotografisch erfasst. Im Bedarfsfall können ihnen im Rahmen des Bundesrechts2)
-nachträglich auch Proben zur DNA-Analyse abgenommen werden. Bei
-Korpsangehörigen, welche bereits eingetreten sind, jedoch zu diesem Zeitpunkt noch nicht erkennungsdienstlich behandelt worden sind, wird dies
-nachgeholt.
-2
+<sup>1</sup> Disziplinarmassnahmen sind:
 
-Von den Mitarbeiterinnen und Mitarbeitern des Kriminaltechnischen Dienstes werden neben der daktyloskopischen und fotografischen Erfassung
-gleichzeitig Proben zur DNA-Analyse genommen.
-Art. 24
+- a) der schriftliche Verweis;
+- b) die Versetzung im Dienst;
+- c) die vorübergehende Einstellung im Dienst;
+- d) die disziplinarische Entlassung.
 
-Wohnsitz
+<sup>2</sup> Mehrere Disziplinarmassnahmen können miteinander verbunden werden.
 
-1
+###### Art. 50 Verfahren
 
-Das Departement Sicherheit und Justiz kann Ausnahmen von der gesetzlichen Wohnsitzpflicht bewilligen, wenn
-a)
+<sup>1</sup> Für die vorgesehenen Massnahmen sind zuständig:
 
-1)
-2)
+- a) die Polizeikommandantin oder der Polizeikommandant für den schriftlichen Verweis und die Versetzung im Dienst;
+- b) \* das Departement Inneres und Sicherheit zusätzlich für die vorübergehende Einstellung im Dienst und für die disziplinarische Entlassung;
+- c) der Regierungsrat für die disziplinarische Entlassung, soweit sie fristlos erfolgt.
 
-achtenswerte persönliche Gründe der gesuchstellenden Person vorliegen, und
+<sup>2</sup> Das Verfahren richtet sich nach dem Gesetz über die Verwaltungsrechtspflege[^7].
 
-Art. 9 (bGS 521.1)
-Art. 7 DNA-Profil-Gesetz (SR 363)
+<sup>3</sup> Rekurse haben keine aufschiebende Wirkung. Die Rekursbehörde kann eine gegenteilige Verfügung treffen[^8].
 
-9
+# (3.) 3. Abschnitt: Weitere Bestimmungen
 
-521.11
-b)
+## (3.1.) I. Gebühren
 
-Ausserrhodische Gesetzessammlung
+###### Art. 51
 
-die Fahrzeit mit einem Motorfahrzeug vom ersuchten Wohnort zum zugeteilten Dienstort nicht über 20 Minuten beträgt oder innerhalb des
-Kantons liegt.
+<sup>1</sup> Die Gebühren sind in der Verordnung über die Gebühren der Kantonspolizei geregelt[^9].
 
-2
+## (3.2.) II. Massnahmen gegen Häusliche Gewalt und Stalking \*
 
-Keine Ausnahmebewilligungen werden für Angehörige des Kaders sowie
-von Einzel- und Doppelposten erteilt.
-Art. 25
+###### Art. 52 Häusliche Gewalt
 
-Unfälle
+<sup>1</sup> Häusliche Gewalt liegt insbesondere vor, wenn Personen innerhalb einer bestehenden oder aufgelösten familiären, ehelichen oder partnerschaftlichen Beziehung physische, psychische oder sexuelle Gewalt ausüben oder androhen.
 
-1
+<sup>2</sup> Die Kriterien für den Entscheid einer Wegweisung, eines Rückkehr-, eines Annäherungs- oder eines Kontaktverbotes sind: \*
 
-Sind Polizeiangehörige auf einer Dienstfahrt mit einem privaten oder mit einem Dienstfahrzeug an einem Verkehrsunfall beteiligt, so ist, unabhängig
-von der gesetzlichen Meldepflicht, unverzüglich das Polizeikommando in
-Kenntnis zu setzen. Das Polizeikommando kann in jedem Fall eine Unfallaufnahme anordnen.
-Art. 26
+- a) Mitbewohnerinnen und Mitbewohner sind ernsthaft gefährdet; sie wurden verbal, psychisch, physisch oder sexuell konkret bedroht;
+- b) wiederholte Interventionen ohne vorgängige Wegweisung; jeder Fall ist in Berücksichtigung der Kriterien und unter Miteinbezug früherer Vorfälle neu zu beurteilen;
+- c) der Zustand der auszuweisenden Person ist für die Mitbewohnerin oder den Mitbewohner aufgrund von Gewalttätigkeit, Aggressivität, Unberechenbarkeit, massiver Drohung gegen die Gesundheit, das Leben und oder die sexuelle Integrität nicht zumutbar.
+- d) \* die nachstellende Person verfolgt den davon betroffenen Menschen fortgesetzt, belästigt oder bedroht ihn und versetzt ihn so in Angst und Schrecken (Stalking).
 
-Haftbarkeit bei Unfällen
+<sup>3</sup> Wenn die Kriterien erfüllt sind, wird die Gewalt ausübende oder gewaltbereite Person weggewiesen aus:
 
-1
+- a) dem gemeinsam benutzten Wohnraum, ungeachtet der Miet- oder Eigentumsverhältnisse;
+- b) dem Wohnraum der gewaltbetroffenen Person.
 
-Polizeiangehörige haften dem Kanton für vorsätzlich oder grobfahrlässig
-verursachte Schäden an Dienstfahrzeugen.
-2
+<sup>4</sup> Das Polizeikommando ist in Zusammenarbeit mit dem Departement Inneres und Sicherheit für die Bereitstellung der Informationsunterlagen an die Betroffenen verantwortlich. \*
 
-Für Schäden an privaten Fahrzeugen, welche während einer Dienstfahrt
-verursacht wurden, gilt das Reglement über die Entschädigung von Inkonvenienzen, Spesen, Pikettdienst und ausserordentliche Arbeitszeit1). *
-Art. 27
+<sup>5</sup> Der Notfallzettel wird vom Polizeikommando bereitgestellt und aktualisiert.
 
-Private Motorfahrzeuge
+<sup>6</sup> Wenn die Kriterien erfüllt sind, wird die belästigende Person mit einem Annäherungsverbot belegt. Der Umfang des Annäherungsverbotes wird in der Verfügung räumlich und distanzmässig begrenzt. \*
 
-1
+###### Art. 52a \* Stalking
 
-Polizeiangehörige von Einzel- oder Doppelposten sind, sofern dem Posten
-kein Dienstfahrzeug zugeteilt ist, verpflichtet, ihre privaten Motorfahrzeuge
-jederzeit für dienstliche Zwecke einzusetzen.
-2
+<sup>1</sup> Stalking liegt insbesondere dann vor, wenn eine Person einer anderen nachstellt und beharrlich:
 
-Für die übrigen Polizeiangehörigen gilt diese Verpflichtung im Einsatzfall.
+- a) deren räumliche Nähe sucht;
+- b) unter Verwendung von Kommunikationsmitteln oder über Dritte Kontakt herzustellen versucht;
+- c) unter missbräuchlicher Verwendung von Daten Bestellungen von Waren oder Dienstleistungen aufgibt;
+- d) sie mit der Verletzung von Leib und Leben, körperlicher Unversehrtheit, Gesundheit oder Freiheit ihrer selbst oder einer ihr nahestehenden Person bedroht, oder
+- e) eine andere vergleichbare Handlung vornimmt und dadurch ihre Lebensgestaltung schwerwiegend beeinträchtigt.
 
-3
+## (3.3.) III. Gefahrenabwehr durch Private
 
-Es wird dafür eine Entschädigung ausgerichtet; Unterhalt und Reparaturen
-gehen zu Lasten der Polizeiangehörigen.
-II. Beförderungen
-Art. 28
-1
+###### Art. 53 Grossveranstaltungen
 
-Die Kantonspolizei hat folgende Dienstgrade:
+<sup>1</sup> Das Polizeikommando verfügt bei Grossveranstaltungen die gemäss Strassenverkehrsgesetz[^10] und den dazugehörenden Ausführungsbestimmungen notwendigen Verkehrsanordnungen und -beschränkungen.
 
-a)
-1)
+<sup>2</sup> Die Veranstalter haben rechtzeitig und mit der notwendigen Begründung ein entsprechendes Gesuch zu stellen.
 
-10
+<sup>3</sup> Das Erteilen der Bewilligung kann von der Gewährleistung eines angemessenen Ordnungs- und Sicherheitsdienstes abhängig gemacht werden[^11]
 
-Dienstgrade
+###### Art. 54 Uniformen und ähnliche Erkennungszeichen
 
-Polizeioffizierin / Polizeioffizier
+<sup>1</sup> Um Verwechslungen zu verhindern, ist es anderen im Sicherheitsbereich im Kanton tätigen Personen untersagt, Uniformstücke, Abzeichen oder Schriftzüge zu verwenden, die denjenigen der Kantonspolizei ähnlich sehen.
 
-REIS (bGS 142.211.1)
+## (3.4.) IV. Sicherheitskommission
 
-(2.2.)
+###### Art. 55
 
-Ausserrhodische Gesetzessammlung
+<sup>1</sup> Für die Bereiche Polizei, Armee, Bevölkerungsschutz und Feuerwehr beruft das Departement Inneres und Sicherheit eine aus Vertreterinnen oder Vertretern von Kanton und Gemeinden sowie Mitgliedern des Kantonalen Führungsstabes und Fachspezialistinnen oder Fachspezialisten zusammengesetzte Sicherheitskommission. \*
 
-521.11
+<sup>2</sup> Die Kommission hat Beratungsfunktion, jedoch keine Weisungsbefugnis.
 
-b) * Polizei-Adjutantin / Polizei-Adjutant (Adj)
-c) * Polizei-Feldweibelin / Polizei-Feldweibel (Fw)
-d)
-Polizei-Wachtmeisterin 1 und 2/Polizei-Wachtmeister 1 und 2 (Wm 1
-und Wm 2)
-e) * Polizei-Korporalin / Polizei-Korporal (Kpl)
-f) * Polizei-Gefreite (Gfr)
-g) * Polizistin / Polizist (Pol)
-h)
-Polizeiaspirantin / Polizeiaspirant
-Art. 29
+# (4.) 4. Abschnitt: Schlussbestimmungen
 
-Begriff und Zuständigkeit
+###### Art. 56 Dienstvorschriften
 
-1
+<sup>1</sup> Die Polizeikommandantin oder der Polizeikommandant erlässt die erforderlichen Dienstvorschriften.
 
-Als Beförderung im Polizeidienst gilt der Aufstieg in einen höheren Dienstgrad.
-2
+###### Art. 57 Inkrafttreten
 
-Beförderungen bis und mit Polizei-Adjutantin oder Polizei-Adjutant nimmt
-das Departement Sicherheit und Justiz vor, darüber der Regierungsrat. *
-3
+<sup>1</sup> Diese Verordnung tritt am 1. Januar 2003 in Kraft.
 
-Beförderungstermin ist in der Regel der 1. Januar.
+Lf. Nr. / Abl. 806
 
-Art. 30
+# Änderungstabelle - Nach Beschluss
 
-Allgemeine Voraussetzungen
+| Beschluss | Inkrafttreten | Element | Änderung | Lf. Nr. / Abl. |
+|---|---|---|---|---|
+| 10.12.2002 | 01.01.2003 | Erlass | Erstfassung | 806 |
+| 30.10.2006 | 01.01.2008 | Art. 19 | aufgehoben | 1032 / 2006, S. 978 |
+| 30.10.2006 | 01.01.2008 | Art. 34 | aufgehoben | 1032 / 2006, S. 978 |
+| 30.10.2006 | 01.01.2008 | Art. 35 | aufgehoben | 1032 / 2006, S. 978 |
+| 30.10.2006 | 01.01.2008 | Art. 36 | aufgehoben | 1032 / 2006, S. 978 |
+| 30.10.2006 | 01.01.2008 | Art. 37 | aufgehoben | 1032 / 2006, S. 978 |
+| 30.10.2006 | 01.01.2008 | Art. 38 | aufgehoben | 1032 / 2006, S. 978 |
+| 30.10.2006 | 01.01.2008 | Art. 39 | aufgehoben | 1032 / 2006, S. 978 |
+| 30.10.2006 | 01.01.2008 | Art. 40 | aufgehoben | 1032 / 2006, S. 978 |
+| 30.10.2006 | 01.01.2008 | Art. 41 | aufgehoben | 1032 / 2006, S. 978 |
+| 30.10.2006 | 01.01.2008 | Art. 42 | aufgehoben | 1032 / 2006, S. 978 |
+| 30.10.2006 | 01.01.2008 | Art. 43 | aufgehoben | 1032 / 2006, S. 978 |
+| 30.10.2006 | 01.01.2008 | Art. 44 | aufgehoben | 1032 / 2006, S. 978 |
+| 02.03.2010 | 15.03.2010 | Erlasstitel | geändert | 1145 / 2010, S. 261 |
+| 02.03.2010 | 15.03.2010 | Art. 5 Abs. 3 | geändert | 1145 / 2010, S. 261 |
+| 02.03.2010 | 15.03.2010 | Art. 7 Abs. 2 | geändert | 1145 / 2010, S. 261 |
+| 02.03.2010 | 15.03.2010 | Art. 7a | eingefügt | 1145 / 2010, S. 261 |
+| 02.03.2010 | 15.03.2010 | Art. 9 Abs. 2 | geändert | 1145 / 2010, S. 261 |
+| 02.03.2010 | 15.03.2010 | Art. 11 Abs. 1 | geändert | 1145 / 2010, S. 261 |
+| 02.03.2010 | 15.03.2010 | Art. 11 Abs. 1<sup>bis</sup> | eingefügt | 1145 / 2010, S. 261 |
+| 02.03.2010 | 15.03.2010 | Art. 12a | eingefügt | 1145 / 2010, S. 261 |
+| 02.03.2010 | 15.03.2010 | Art. 12b | eingefügt | 1145 / 2010, S. 261 |
+| 02.03.2010 | 15.03.2010 | Art. 12c | eingefügt | 1145 / 2010, S. 261 |
+| 02.03.2010 | 15.03.2010 | Art. 12d | eingefügt | 1145 / 2010, S. 261 |
+| 02.03.2010 | 15.03.2010 | Art. 12e | eingefügt | 1145 / 2010, S. 261 |
+| 02.03.2010 | 15.03.2010 | Art. 16 Abs. 1 | geändert | 1145 / 2010, S. 261 |
+| 02.03.2010 | 15.03.2010 | Art. 20 Abs. 2 | geändert | 1145 / 2010, S. 261 |
+| 02.03.2010 | 15.03.2010 | Art. 23 Abs. 2 | geändert | 1145 / 2010, S. 261 |
+| 02.03.2010 | 15.03.2010 | Art. 23a | eingefügt | 1145 / 2010, S. 261 |
+| 02.03.2010 | 15.03.2010 | Art. 26 Abs. 2 | geändert | 1145 / 2010, S. 261 |
+| 02.03.2010 | 15.03.2010 | Art. 28 Abs. 1, b) | geändert | 1145 / 2010, S. 261 |
+| 02.03.2010 | 15.03.2010 | Art. 28 Abs. 1, c) | geändert | 1145 / 2010, S. 261 |
+| 02.03.2010 | 15.03.2010 | Art. 28 Abs. 1, e) | geändert | 1145 / 2010, S. 261 |
+| 02.03.2010 | 15.03.2010 | Art. 28 Abs. 1, f) | geändert | 1145 / 2010, S. 261 |
+| 02.03.2010 | 15.03.2010 | Art. 28 Abs. 1, g) | geändert | 1145 / 2010, S. 261 |
+| 02.03.2010 | 15.03.2010 | Art. 29 Abs. 2 | geändert | 1145 / 2010, S. 261 |
+| 02.03.2010 | 15.03.2010 | Art. 31 Abs. 1, a) | geändert | 1145 / 2010, S. 261 |
+| 02.03.2010 | 15.03.2010 | Art. 31 Abs. 1, b) | geändert | 1145 / 2010, S. 261 |
+| 02.03.2010 | 15.03.2010 | Art. 31 Abs. 1, c) | geändert | 1145 / 2010, S. 261 |
+| 02.03.2010 | 15.03.2010 | Art. 31 Abs. 1, d) | geändert | 1145 / 2010, S. 261 |
+| 02.03.2010 | 15.03.2010 | Art. 31 Abs. 1, e) | geändert | 1145 / 2010, S. 261 |
+| 02.03.2010 | 15.03.2010 | Art. 31 Abs. 1, f) | geändert | 1145 / 2010, S. 261 |
+| 02.03.2010 | 15.03.2010 | Art. 31 Abs. 1, g) | geändert | 1145 / 2010, S. 261 |
+| 02.03.2010 | 15.03.2010 | Art. 31 Abs. 2 | geändert | 1145 / 2010, S. 261 |
+| 02.03.2010 | 15.03.2010 | Art. 32 | totalrevidiert | 1145 / 2010, S. 261 |
+| 02.03.2010 | 15.03.2010 | Art. 33 Abs. 1 | geändert | 1145 / 2010, S. 261 |
+| 02.03.2010 | 15.03.2010 | Titel 3.2. | geändert | 1145 / 2010, S. 261 |
+| 02.03.2010 | 15.03.2010 | Art. 52 Abs. 2 | geändert | 1145 / 2010, S. 261 |
+| 02.03.2010 | 15.03.2010 | Art. 52 Abs. 2, d) | eingefügt | 1145 / 2010, S. 261 |
+| 02.03.2010 | 15.03.2010 | Art. 52 Abs. 6 | eingefügt | 1145 / 2010, S. 261 |
+| 02.03.2010 | 15.03.2010 | Art. 52a | eingefügt | 1145 / 2010, S. 261 |
+| 14.12.2010 | 14.12.2010 | Art. 32 Abs. 1 | geändert | 1182 / 2010, S. 1548 |
+| 14.12.2010 | 14.12.2010 | Art. 32 Abs. 2, a) | geändert | 1182 / 2010, S. 1548 |
+| 14.12.2010 | 14.12.2010 | Art. 32 Abs. 2, b) | geändert | 1182 / 2010, S. 1548 |
+| 14.12.2010 | 14.12.2010 | Art. 32 Abs. 2, c) | aufgehoben | 1182 / 2010, S. 1548 |
+| 14.12.2010 | 14.12.2010 | Art. 32 Abs. 2<sup>bis</sup> | eingefügt | 1182 / 2010, S. 1548 |
+| 14.12.2010 | 14.12.2010 | Art. 32 Abs. 3, a) | geändert | 1182 / 2010, S. 1548 |
+| 14.12.2010 | 14.12.2010 | Art. 32 Abs. 3, b) | geändert | 1182 / 2010, S. 1548 |
+| 14.12.2010 | 14.12.2010 | Art. 32 Abs. 3, c) | geändert | 1182 / 2010, S. 1548 |
+| 14.12.2010 | 14.12.2010 | Art. 32 Abs. 3, d) | aufgehoben | 1182 / 2010, S. 1548 |
+| 11.05.2015 | 01.01.2016 | Art. 2 Abs. 1 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 4 Abs. 1 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 13 Abs. 3 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 14 Abs. 1 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 18 Abs. 2 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 24 Abs. 1 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 29 Abs. 2 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 31 Abs. 2 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 31 Abs. 3 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 47 Abs. 3 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 50 Abs. 1, b) | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 52 Abs. 4 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 55 Abs. 1 | geändert | 1287 / 2015, S. 588 |
 
-1
+# Änderungstabelle - Nach Artikel
 
-Beförderungen erfolgen aufgrund fachlicher und persönlicher Fähigkeiten.
-Eine Grundvoraussetzung ist die bisherige Bewährung im Polizeidienst bzw.
-in der ausgeübten Funktion.
-2
+| Element | Beschluss | Inkrafttreten | Änderung | Lf. Nr. / Abl. |
+|---|---|---|---|---|
+| Erlass | 10.12.2002 | 01.01.2003 | Erstfassung | 806 |
+| Erlasstitel | 02.03.2010 | 15.03.2010 | geändert | 1145 / 2010, S. 261 |
+| Art. 2 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 4 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 5 Abs. 3 | 02.03.2010 | 15.03.2010 | geändert | 1145 / 2010, S. 261 |
+| Art. 7 Abs. 2 | 02.03.2010 | 15.03.2010 | geändert | 1145 / 2010, S. 261 |
+| Art. 7a | 02.03.2010 | 15.03.2010 | eingefügt | 1145 / 2010, S. 261 |
+| Art. 9 Abs. 2 | 02.03.2010 | 15.03.2010 | geändert | 1145 / 2010, S. 261 |
+| Art. 11 Abs. 1 | 02.03.2010 | 15.03.2010 | geändert | 1145 / 2010, S. 261 |
+| Art. 11 Abs. 1<sup>bis</sup> | 02.03.2010 | 15.03.2010 | eingefügt | 1145 / 2010, S. 261 |
+| Art. 12a | 02.03.2010 | 15.03.2010 | eingefügt | 1145 / 2010, S. 261 |
+| Art. 12b | 02.03.2010 | 15.03.2010 | eingefügt | 1145 / 2010, S. 261 |
+| Art. 12c | 02.03.2010 | 15.03.2010 | eingefügt | 1145 / 2010, S. 261 |
+| Art. 12d | 02.03.2010 | 15.03.2010 | eingefügt | 1145 / 2010, S. 261 |
+| Art. 12e | 02.03.2010 | 15.03.2010 | eingefügt | 1145 / 2010, S. 261 |
+| Art. 13 Abs. 3 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 14 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 16 Abs. 1 | 02.03.2010 | 15.03.2010 | geändert | 1145 / 2010, S. 261 |
+| Art. 18 Abs. 2 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 19 | 30.10.2006 | 01.01.2008 | aufgehoben | 1032 / 2006, S. 978 |
+| Art. 20 Abs. 2 | 02.03.2010 | 15.03.2010 | geändert | 1145 / 2010, S. 261 |
+| Art. 23 Abs. 2 | 02.03.2010 | 15.03.2010 | geändert | 1145 / 2010, S. 261 |
+| Art. 23a | 02.03.2010 | 15.03.2010 | eingefügt | 1145 / 2010, S. 261 |
+| Art. 24 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 26 Abs. 2 | 02.03.2010 | 15.03.2010 | geändert | 1145 / 2010, S. 261 |
+| Art. 28 Abs. 1, b) | 02.03.2010 | 15.03.2010 | geändert | 1145 / 2010, S. 261 |
+| Art. 28 Abs. 1, c) | 02.03.2010 | 15.03.2010 | geändert | 1145 / 2010, S. 261 |
+| Art. 28 Abs. 1, e) | 02.03.2010 | 15.03.2010 | geändert | 1145 / 2010, S. 261 |
+| Art. 28 Abs. 1, f) | 02.03.2010 | 15.03.2010 | geändert | 1145 / 2010, S. 261 |
+| Art. 28 Abs. 1, g) | 02.03.2010 | 15.03.2010 | geändert | 1145 / 2010, S. 261 |
+| Art. 29 Abs. 2 | 02.03.2010 | 15.03.2010 | geändert | 1145 / 2010, S. 261 |
+| Art. 29 Abs. 2 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 31 Abs. 1, a) | 02.03.2010 | 15.03.2010 | geändert | 1145 / 2010, S. 261 |
+| Art. 31 Abs. 1, b) | 02.03.2010 | 15.03.2010 | geändert | 1145 / 2010, S. 261 |
+| Art. 31 Abs. 1, c) | 02.03.2010 | 15.03.2010 | geändert | 1145 / 2010, S. 261 |
+| Art. 31 Abs. 1, d) | 02.03.2010 | 15.03.2010 | geändert | 1145 / 2010, S. 261 |
+| Art. 31 Abs. 1, e) | 02.03.2010 | 15.03.2010 | geändert | 1145 / 2010, S. 261 |
+| Art. 31 Abs. 1, f) | 02.03.2010 | 15.03.2010 | geändert | 1145 / 2010, S. 261 |
+| Art. 31 Abs. 1, g) | 02.03.2010 | 15.03.2010 | geändert | 1145 / 2010, S. 261 |
+| Art. 31 Abs. 2 | 02.03.2010 | 15.03.2010 | geändert | 1145 / 2010, S. 261 |
+| Art. 31 Abs. 2 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 31 Abs. 3 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 32 | 02.03.2010 | 15.03.2010 | totalrevidiert | 1145 / 2010, S. 261 |
+| Art. 32 Abs. 1 | 14.12.2010 | 14.12.2010 | geändert | 1182 / 2010, S. 1548 |
+| Art. 32 Abs. 2, a) | 14.12.2010 | 14.12.2010 | geändert | 1182 / 2010, S. 1548 |
+| Art. 32 Abs. 2, b) | 14.12.2010 | 14.12.2010 | geändert | 1182 / 2010, S. 1548 |
+| Art. 32 Abs. 2, c) | 14.12.2010 | 14.12.2010 | aufgehoben | 1182 / 2010, S. 1548 |
+| Art. 32 Abs. 2<sup>bis</sup> | 14.12.2010 | 14.12.2010 | eingefügt | 1182 / 2010, S. 1548 |
+| Art. 32 Abs. 3, a) | 14.12.2010 | 14.12.2010 | geändert | 1182 / 2010, S. 1548 |
+| Art. 32 Abs. 3, b) | 14.12.2010 | 14.12.2010 | geändert | 1182 / 2010, S. 1548 |
+| Art. 32 Abs. 3, c) | 14.12.2010 | 14.12.2010 | geändert | 1182 / 2010, S. 1548 |
+| Art. 32 Abs. 3, d) | 14.12.2010 | 14.12.2010 | aufgehoben | 1182 / 2010, S. 1548 |
+| Art. 33 Abs. 1 | 02.03.2010 | 15.03.2010 | geändert | 1145 / 2010, S. 261 |
+| Art. 34 | 30.10.2006 | 01.01.2008 | aufgehoben | 1032 / 2006, S. 978 |
+| Art. 35 | 30.10.2006 | 01.01.2008 | aufgehoben | 1032 / 2006, S. 978 |
+| Art. 36 | 30.10.2006 | 01.01.2008 | aufgehoben | 1032 / 2006, S. 978 |
+| Art. 37 | 30.10.2006 | 01.01.2008 | aufgehoben | 1032 / 2006, S. 978 |
+| Art. 38 | 30.10.2006 | 01.01.2008 | aufgehoben | 1032 / 2006, S. 978 |
+| Art. 39 | 30.10.2006 | 01.01.2008 | aufgehoben | 1032 / 2006, S. 978 |
+| Art. 40 | 30.10.2006 | 01.01.2008 | aufgehoben | 1032 / 2006, S. 978 |
+| Art. 41 | 30.10.2006 | 01.01.2008 | aufgehoben | 1032 / 2006, S. 978 |
+| Art. 42 | 30.10.2006 | 01.01.2008 | aufgehoben | 1032 / 2006, S. 978 |
+| Art. 43 | 30.10.2006 | 01.01.2008 | aufgehoben | 1032 / 2006, S. 978 |
+| Art. 44 | 30.10.2006 | 01.01.2008 | aufgehoben | 1032 / 2006, S. 978 |
+| Art. 47 Abs. 3 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 50 Abs. 1, b) | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Titel 3.2. | 02.03.2010 | 15.03.2010 | geändert | 1145 / 2010, S. 261 |
+| Art. 52 Abs. 2 | 02.03.2010 | 15.03.2010 | geändert | 1145 / 2010, S. 261 |
+| Art. 52 Abs. 2, d) | 02.03.2010 | 15.03.2010 | eingefügt | 1145 / 2010, S. 261 |
+| Art. 52 Abs. 4 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 52 Abs. 6 | 02.03.2010 | 15.03.2010 | eingefügt | 1145 / 2010, S. 261 |
+| Art. 52a | 02.03.2010 | 15.03.2010 | eingefügt | 1145 / 2010, S. 261 |
+| Art. 55 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
 
-Beförderungen hängen ausserdem von der Funktion und dem Dienstalter
-der Polizeiangehörigen ab.
-3
-
-Während der Dauer eines Disziplinarverfahrens wird eine Beförderung in
-der Regel aufgeschoben.
-Art. 31
-1
-
-Dienstjahre
-
-Für Beförderungen sind folgende Dienstjahre eine weitere Voraussetzung:
-
-a) * Polizistin / Polizist: Erfolgreicher Abschluss der Polizeischule
-b) * Polizei-Gefreite: 4 Jahre nach Abschluss der Polizeischule
-c) * Polizei-Korporalin / Polizei-Korporal: 3 Jahre seit der Beförderung zur
-oder zum Polizei-Gefreiten
-d) * Polizei-Wachtmeisterin 2 / Polizei-Wachtmeister 2: 4 Jahre seit der Beförderung zur Polizei-Korporalin / zum Polizei-Korporal
-
-11
-
-521.11
-
-Ausserrhodische Gesetzessammlung
-
-e) * Polizei-Wachtmeisterin 1 / Polizei-Wachtmeister 1: 4 Jahre seit der Beförderung zur Polizei-Korporalin / zum Polizei-Korporal
-f) * Polizei-Feldweibelin/Polizei-Feldweibel: 4 Jahre seit der Beförderung
-zur Polizei-Wachtmeisterin 1 / zum PolizeiWachtmeister 1
-g) * Polizei-Adjutantin / Polizei-Adjutant 2 Jahre seit der Beförderung zur
-Polizei-Feldweibelin/zum Polizei-Feldweibel
-2
-
-Bei Führungsfunktionen und beim Vorliegen ausserordentlicher Leistungen
-kann das Departement Sicherheit und Justiz die für Beförderungsschritte
-vorgesehenen Dienstjahre kürzen. *
-3
-
-Bei der Übernahme einer Führungsposition kann das Departement Sicherheit und Justiz die direkte Beförderung in den dafür vorgesehenen Grad vornehmen.
-Art. 32 *
-
-Funktionen
-
-1
-
-Zu Polizei-Wachtmeisterinnen 1 oder Polizei-Wachtmeistern 1 können ernannt werden: *
-a)
-b)
-c)
-
-die Chefin oder der Chef von Polizeiposten;
-Polizeiangehörige, welche für besonders qualifizierte Spezialgebiete
-zuständig sind;
-Polizeiangehörige, welche eine Funktion bekleiden, die eine Beförderung zu höheren Graden erlaubt.
-
-2
-
-Zu Polizei-Feldweibelinnen oder Polizei-Feldweibeln können ernannt werden:
-a) * die Stellvertreterin oder der Stellvertreter der Regionenchefs bzw. der
-Dienstchefs;
-b) * Polizeiangehörige, welche eine Funktion bekleiden, die eine Beförderung zu höheren Graden erlaubt.
-c) * …
-2bis
-
-Polizeiangehörige mit Spezialaufgaben erhalten zusätzlich die Bezeichnung „mit besonderen Aufgaben“ (mbA). *
-3
-
-Zu Polizei-Adjutantinnen oder Polizei-Adjutanten können ernannt werden:
-
-a) * die Chefin oder der Chef der Regionalpolizeiposten;
-b) * die Chefin oder der Chef eines Dienstes;
-
-12
-
-Ausserrhodische Gesetzessammlung
-
-521.11
-
-c) *
-
-Offizier-Stellvertreter oder die Chefin bzw. der Chef Stabsdienste. Diese erhalten zusätzlich die Bezeichnung „ mit besonderen Aufgaben“
-(mbA).
-d) * …
-Art. 33
-
-Offizierinnen oder Offiziere
-
-1
-
-Die Beförderung zur Polizei-Offizierin oder zum Polizei-Offizier setzt in der
-Regel die Führung einer Abteilung, eines Dienstleistungszentrums oder die
-Funktion einer Chefin / eines Chefs Support und Personelles voraus. *
-III. Besoldung und Entschädigungen
-Art. 34 *
-
-…
-
-Art. 35 *
-
-…
-
-Art. 36 *
-
-…
-
-Art. 37 *
-
-…
-
-Art. 38 *
-
-…
-
-Art. 39 *
-
-…
-
-Art. 40 *
-
-…
-
-Art. 41 *
-
-…
-
-Art. 42 *
-
-…
-
-Art. 43 *
-
-…
-
-Art. 44 *
-
-…
-
-(2.3.)
-
-13
-
-521.11
-
-Ausserrhodische Gesetzessammlung
-
-IV. Diensthundewesen
-Art. 45
-1
-
-(2.4.)
-
-Allgemeines
-
-Die Haltung und Ausbildung von Diensthunden wird gefördert durch:
-
-a)
-b)
-c)
-
-finanzielle Beiträge;
-Beurlaubung der Polizeihundeführerinnen und -führer zu den Übungen, Kursen und Prüfungen;
-Koordination des dienstlichen Einsatzes von Polizeihunden.
-
-Art. 46
-
-Anschaffung und Ausbildung
-
-1
-
-Die Anschaffung eines Polizeihundes muss vom Polizeikommando bewilligt
-werden.
-2
-
-Das Polizeikommando kann Weisungen über die Ausbildung von Polizeihunden erlassen.
-Art. 47
-1
-
-Finanzielle Beiträge
-
-Für Diensthunde wird ein jährliches Futtergeld ausgerichtet.
-
-2
-
-Das Polizeikommando beteiligt sich an den Kosten für die Anschaffung von
-Polizeihunden, für bauliche Einrichtungen im Zusammenhang mit der Hundehaltung sowie für tierärztliche Besuche.
-3
-
-Die Höhe der Beiträge bestimmt das Departement Sicherheit und Justiz.
-
-4
-
-Das Polizeikommando kann die Entrichtung dieser Beiträge vom erfolgreichen Abschluss anerkannter jährlicher Prüfungen abhängig machen.
-Art. 48
-1
-
-Versicherung
-
-Es besteht eine Haftpflichtversicherung des Kantons für Diensthunde. Eine
-allfällige Zusatzversicherung wird vom Polizeikommando bezahlt.
-
-14
-
-Ausserrhodische Gesetzessammlung
-
-521.11
-
-V. Disziplinarwesen
-Art. 49
-1
-
-der schriftliche Verweis;
-die Versetzung im Dienst;
-die vorübergehende Einstellung im Dienst;
-die disziplinarische Entlassung.
-
-Mehrere Disziplinarmassnahmen können miteinander verbunden werden.
-
-Art. 50
-1
-
-Massnahmen
-
-Disziplinarmassnahmen sind:
-
-a)
-b)
-c)
-d)
-2
-
-(2.5.)
-
-Verfahren
-
-Für die vorgesehenen Massnahmen sind zuständig:
-
-a)
-b)
-c)
-
-die Polizeikommandantin oder der Polizeikommandant für den schriftlichen Verweis und die Versetzung im Dienst;
-das Departement Sicherheit und Justiz zusätzlich für die vorübergehende Einstellung im Dienst und für die disziplinarische Entlassung;
-der Regierungsrat für die disziplinarische Entlassung, soweit sie fristlos erfolgt.
-
-2
-
-Das Verfahren richtet sich nach dem Gesetz über die Verwaltungsrechtspflege1).
-3
-
-Rekurse haben keine aufschiebende Wirkung. Die Rekursbehörde kann
-eine gegenteilige Verfügung treffen2).
-
-1)
-2)
-
-VRPG (bGS 143.1)
-Art. 36 Abs. 2 des Gesetzes über die Verwaltungsrechtspflege (bGS 143.1)
-
-15
-
-521.11
-
-Ausserrhodische Gesetzessammlung
-
-3. Abschnitt: Weitere Bestimmungen
-I. Gebühren
-
-(3.)
-
-(3.1.)
-
-Art. 51
-1
-
-Die Gebühren sind in der Verordnung über die Gebühren der Kantonspolizei geregelt3).
-II. Massnahmen gegen Häusliche Gewalt und Stalking *
-Art. 52
-
-(3.2.)
-
-Häusliche Gewalt
-
-1
-
-Häusliche Gewalt liegt insbesondere vor, wenn Personen innerhalb einer
-bestehenden oder aufgelösten familiären, ehelichen oder partnerschaftlichen
-Beziehung physische, psychische oder sexuelle Gewalt ausüben oder androhen.
-2
-
-Die Kriterien für den Entscheid einer Wegweisung, eines Rückkehr-, eines
-Annäherungs- oder eines Kontaktverbotes sind: *
-a)
-
-Mitbewohnerinnen und Mitbewohner sind ernsthaft gefährdet; sie wurden verbal, psychisch, physisch oder sexuell konkret bedroht;
-b)
-wiederholte Interventionen ohne vorgängige Wegweisung; jeder Fall ist
-in Berücksichtigung der Kriterien und unter Miteinbezug früherer Vorfälle neu zu beurteilen;
-c)
-der Zustand der auszuweisenden Person ist für die Mitbewohnerin
-oder den Mitbewohner aufgrund von Gewalttätigkeit, Aggressivität, Unberechenbarkeit, massiver Drohung gegen die Gesundheit, das Leben
-und oder die sexuelle Integrität nicht zumutbar.
-d) * die nachstellende Person verfolgt den davon betroffenen Menschen
-fortgesetzt, belästigt oder bedroht ihn und versetzt ihn so in Angst und
-Schrecken (Stalking).
-3
-
-Wenn die Kriterien erfüllt sind, wird die Gewalt ausübende oder gewaltbereite Person weggewiesen aus:
-a)
-b)
-3)
-
-16
-
-dem gemeinsam benutzten Wohnraum, ungeachtet der Miet- oder Eigentumsverhältnisse;
-dem Wohnraum der gewaltbetroffenen Person.
-
-bGS 521.13
-
-Ausserrhodische Gesetzessammlung
-
-521.11
-
-4
-
-Das Polizeikommando ist in Zusammenarbeit mit dem Departement Sicherheit und Justiz für die Bereitstellung der Informationsunterlagen an die
-Betroffenen verantwortlich.
-5
-
-Der Notfallzettel wird vom Polizeikommando bereitgestellt und aktualisiert.
-
-6
-
-Wenn die Kriterien erfüllt sind, wird die belästigende Person mit einem Annäherungsverbot belegt. Der Umfang des Annäherungsverbotes wird in der
-Verfügung räumlich und distanzmässig begrenzt. *
-Art. 52a * Stalking
-1
-
-Stalking liegt insbesondere dann vor, wenn eine Person einer anderen
-nachstellt und beharrlich:
-a)
-b)
-c)
-d)
-
-e)
-
-deren räumliche Nähe sucht;
-unter Verwendung von Kommunikationsmitteln oder über Dritte Kontakt herzustellen versucht;
-unter missbräuchlicher Verwendung von Daten Bestellungen von Waren oder Dienstleistungen aufgibt;
-sie mit der Verletzung von Leib und Leben, körperlicher Unversehrtheit, Gesundheit oder Freiheit ihrer selbst oder einer ihr nahestehenden Person bedroht, oder
-eine andere vergleichbare Handlung vornimmt und dadurch ihre Lebensgestaltung schwerwiegend beeinträchtigt.
-
-III. Gefahrenabwehr durch Private
-Art. 53
-
-(3.3.)
-
-Grossveranstaltungen
-
-1
-
-Das Polizeikommando verfügt bei Grossveranstaltungen die gemäss Strassenverkehrsgesetz1) und den dazugehörenden Ausführungsbestimmungen
-notwendigen Verkehrsanordnungen und -beschränkungen.
-2
-
-Die Veranstalter haben rechtzeitig und mit der notwendigen Begründung
-ein entsprechendes Gesuch zu stellen.
-3
-
-Das Erteilen der Bewilligung kann von der Gewährleistung eines angemessenen Ordnungs- und Sicherheitsdienstes abhängig gemacht werden2)
-
-1)
-2)
-
-SR 741.01
-Vgl. Art. 37 Polizeigesetz (bGS 521.1)
-
-17
-
-521.11
-Art. 54
-
-Ausserrhodische Gesetzessammlung
-
-Uniformen und ähnliche Erkennungszeichen
-
-1
-
-Um Verwechslungen zu verhindern, ist es anderen im Sicherheitsbereich
-im Kanton tätigen Personen untersagt, Uniformstücke, Abzeichen oder
-Schriftzüge zu verwenden, die denjenigen der Kantonspolizei ähnlich sehen.
-IV. Sicherheitskommission
-
-(3.4.)
-
-Art. 55
-1
-
-Für die Bereiche Polizei, Armee, Bevölkerungsschutz und Feuerwehr beruft das Departement Sicherheit und Justiz eine aus Vertreterinnen oder
-Vertretern von Kanton und Gemeinden sowie Mitgliedern des Kantonalen
-Führungsstabes und Fachspezialistinnen oder Fachspezialisten zusammengesetzte Sicherheitskommission.
-2
-
-Die Kommission hat Beratungsfunktion, jedoch keine Weisungsbefugnis.
-
-4. Abschnitt: Schlussbestimmungen
-Art. 56
-
-(4.)
-
-Dienstvorschriften
-
-1
-
-Die Polizeikommandantin oder der Polizeikommandant erlässt die erforderlichen Dienstvorschriften.
-Art. 57
-1
-
-18
-
-Inkrafttreten
-
-Diese Verordnung tritt am 1. Januar 2003 in Kraft.
-
-Ausserrhodische Gesetzessammlung
-
-521.11
-
-Änderungstabelle - Nach Beschluss
-Beschluss
-30.10.2006
-
-Inkrafttreten
-01.01.2008
-
-Element
-Art. 19
-
-Änderung
-aufgehoben
-
-30.10.2006
-
-01.01.2008
-
-Art. 34
-
-aufgehoben
-
-30.10.2006
-
-01.01.2008
-
-Art. 35
-
-aufgehoben
-
-30.10.2006
-
-01.01.2008
-
-Art. 36
-
-aufgehoben
-
-30.10.2006
-
-01.01.2008
-
-Art. 37
-
-aufgehoben
-
-30.10.2006
-
-01.01.2008
-
-Art. 38
-
-aufgehoben
-
-30.10.2006
-
-01.01.2008
-
-Art. 39
-
-aufgehoben
-
-30.10.2006
-
-01.01.2008
-
-Art. 40
-
-aufgehoben
-
-30.10.2006
-
-01.01.2008
-
-Art. 41
-
-aufgehoben
-
-30.10.2006
-
-01.01.2008
-
-Art. 42
-
-aufgehoben
-
-30.10.2006
-
-01.01.2008
-
-Art. 43
-
-aufgehoben
-
-30.10.2006
-
-01.01.2008
-
-Art. 44
-
-aufgehoben
-
-02.03.2010
-
-15.03.2010
-
-Erlasstitel
-
-geändert
-
-02.03.2010
-
-15.03.2010
-
-Art. 5 Abs. 3
-
-geändert
-
-02.03.2010
-
-15.03.2010
-
-Art. 7 Abs. 2
-
-geändert
-
-02.03.2010
-
-15.03.2010
-
-Art. 7a
-
-eingefügt
-
-02.03.2010
-
-15.03.2010
-
-Art. 9 Abs. 2
-
-geändert
-
-02.03.2010
-
-15.03.2010
-
-Art. 11 Abs. 1
-
-geändert
-
-02.03.2010
-
-15.03.2010
-
-Art. 11 Abs. 1bis eingefügt
-
-02.03.2010
-
-15.03.2010
-
-Art. 12a
-
-eingefügt
-
-02.03.2010
-
-15.03.2010
-
-Art. 12b
-
-eingefügt
-
-Lf. Nr. / Abl.
-1032 / 2006, S.
-978
-1032 / 2006, S.
-978
-1032 / 2006, S.
-978
-1032 / 2006, S.
-978
-1032 / 2006, S.
-978
-1032 / 2006, S.
-978
-1032 / 2006, S.
-978
-1032 / 2006, S.
-978
-1032 / 2006, S.
-978
-1032 / 2006, S.
-978
-1032 / 2006, S.
-978
-1032 / 2006, S.
-978
-1145 / 2010, S.
-261
-1145 / 2010, S.
-261
-1145 / 2010, S.
-261
-1145 / 2010, S.
-261
-1145 / 2010, S.
-261
-1145 / 2010, S.
-261
-1145 / 2010, S.
-261
-1145 / 2010, S.
-261
-1145 / 2010, S.
-261
-
-19
-
-521.11
-
-Ausserrhodische Gesetzessammlung
-
-Beschluss
-02.03.2010
-
-Inkrafttreten
-15.03.2010
-
-Element
-Art. 12c
-
-Änderung
-eingefügt
-
-02.03.2010
-
-15.03.2010
-
-Art. 12d
-
-eingefügt
-
-02.03.2010
-
-15.03.2010
-
-Art. 12e
-
-eingefügt
-
-02.03.2010
-
-15.03.2010
-
-Art. 16 Abs. 1
-
-geändert
-
-02.03.2010
-
-15.03.2010
-
-Art. 20 Abs. 2
-
-geändert
-
-02.03.2010
-
-15.03.2010
-
-Art. 23 Abs. 2
-
-geändert
-
-02.03.2010
-
-15.03.2010
-
-Art. 23a
-
-eingefügt
-
-02.03.2010
-
-15.03.2010
-
-Art. 26 Abs. 2
-
-geändert
-
-02.03.2010
-
-15.03.2010
-
-geändert
-
-02.03.2010
-
-15.03.2010
-
-02.03.2010
-
-15.03.2010
-
-02.03.2010
-
-15.03.2010
-
-02.03.2010
-
-15.03.2010
-
-02.03.2010
-
-15.03.2010
-
-Art. 28 Abs. 1,
-b)
-Art. 28 Abs. 1,
-c)
-Art. 28 Abs. 1,
-e)
-Art. 28 Abs. 1,
-f)
-Art. 28 Abs. 1,
-g)
-Art. 29 Abs. 2
-
-02.03.2010
-
-15.03.2010
-
-geändert
-
-02.03.2010
-
-15.03.2010
-
-02.03.2010
-
-15.03.2010
-
-02.03.2010
-
-15.03.2010
-
-02.03.2010
-
-15.03.2010
-
-02.03.2010
-
-15.03.2010
-
-02.03.2010
-
-15.03.2010
-
-02.03.2010
-
-15.03.2010
-
-Art. 31 Abs. 1,
-a)
-Art. 31 Abs. 1,
-b)
-Art. 31 Abs. 1,
-c)
-Art. 31 Abs. 1,
-d)
-Art. 31 Abs. 1,
-e)
-Art. 31 Abs. 1,
-f)
-Art. 31 Abs. 1,
-g)
-Art. 31 Abs. 2
-
-02.03.2010
-
-15.03.2010
-
-Art. 32
-
-totalrevidiert
-
-20
-
-geändert
-geändert
-geändert
-geändert
-geändert
-
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-
-Lf. Nr. / Abl.
-1145 / 2010, S.
-261
-1145 / 2010, S.
-261
-1145 / 2010, S.
-261
-1145 / 2010, S.
-261
-1145 / 2010, S.
-261
-1145 / 2010, S.
-261
-1145 / 2010, S.
-261
-1145 / 2010, S.
-261
-1145 / 2010, S.
-261
-1145 / 2010, S.
-261
-1145 / 2010, S.
-261
-1145 / 2010, S.
-261
-1145 / 2010, S.
-261
-1145 / 2010, S.
-261
-1145 / 2010, S.
-261
-1145 / 2010, S.
-261
-1145 / 2010, S.
-261
-1145 / 2010, S.
-261
-1145 / 2010, S.
-261
-1145 / 2010, S.
-261
-1145 / 2010, S.
-261
-1145 / 2010, S.
-261
-1145 / 2010, S.
-261
-
-Ausserrhodische Gesetzessammlung
-
-Beschluss
-02.03.2010
-
-Inkrafttreten
-15.03.2010
-
-Element
-Art. 33 Abs. 1
-
-Änderung
-geändert
-
-02.03.2010
-
-15.03.2010
-
-Titel 3.2.
-
-geändert
-
-02.03.2010
-
-15.03.2010
-
-Art. 52 Abs. 2
-
-geändert
-
-02.03.2010
-
-15.03.2010
-
-eingefügt
-
-02.03.2010
-
-15.03.2010
-
-Art. 52 Abs. 2,
-d)
-Art. 52 Abs. 6
-
-02.03.2010
-
-15.03.2010
-
-Art. 52a
-
-eingefügt
-
-14.12.2010
-
-14.12.2010
-
-Art. 32 Abs. 1
-
-geändert
-
-14.12.2010
-
-14.12.2010
-
-geändert
-
-14.12.2010
-
-14.12.2010
-
-14.12.2010
-
-14.12.2010
-
-14.12.2010
-
-14.12.2010
-
-Art. 32 Abs. 2,
-a)
-Art. 32 Abs. 2,
-b)
-Art. 32 Abs. 2,
-c)
-Art. 32 Abs. 2bis
-
-14.12.2010
-
-14.12.2010
-
-geändert
-
-14.12.2010
-
-14.12.2010
-
-14.12.2010
-
-14.12.2010
-
-14.12.2010
-
-14.12.2010
-
-Art. 32 Abs. 3,
-a)
-Art. 32 Abs. 3,
-b)
-Art. 32 Abs. 3,
-c)
-Art. 32 Abs. 3,
-d)
-
-eingefügt
-
-geändert
-aufgehoben
-eingefügt
-
-geändert
-geändert
-aufgehoben
-
-521.11
-Lf. Nr. / Abl.
-1145 / 2010, S.
-261
-1145 / 2010, S.
-261
-1145 / 2010, S.
-261
-1145 / 2010, S.
-261
-1145 / 2010, S.
-261
-1145 / 2010, S.
-261
-1182 / 2010, S.
-1548
-1182 / 2010, S.
-1548
-1182 / 2010, S.
-1548
-1182 / 2010, S.
-1548
-1182 / 2010, S.
-1548
-1182 / 2010, S.
-1548
-1182 / 2010, S.
-1548
-1182 / 2010, S.
-1548
-1182 / 2010, S.
-1548
-
-21
-
-521.11
-
-Ausserrhodische Gesetzessammlung
-
-Änderungstabelle - Nach Artikel
-Element
-Erlasstitel
-
-Beschluss
-02.03.2010
-
-Inkrafttreten
-15.03.2010
-
-Änderung
-geändert
-
-Art. 5 Abs. 3
-
-02.03.2010
-
-15.03.2010
-
-geändert
-
-Art. 7 Abs. 2
-
-02.03.2010
-
-15.03.2010
-
-geändert
-
-Art. 7a
-
-02.03.2010
-
-15.03.2010
-
-eingefügt
-
-Art. 9 Abs. 2
-
-02.03.2010
-
-15.03.2010
-
-geändert
-
-02.03.2010
-
-15.03.2010
-
-geändert
-
-02.03.2010
-
-15.03.2010
-
-eingefügt
-
-Art. 12a
-
-02.03.2010
-
-15.03.2010
-
-eingefügt
-
-Art. 12b
-
-02.03.2010
-
-15.03.2010
-
-eingefügt
-
-Art. 12c
-
-02.03.2010
-
-15.03.2010
-
-eingefügt
-
-Art. 12d
-
-02.03.2010
-
-15.03.2010
-
-eingefügt
-
-Art. 12e
-
-02.03.2010
-
-15.03.2010
-
-eingefügt
-
-Art. 16 Abs. 1
-
-02.03.2010
-
-15.03.2010
-
-geändert
-
-Art. 19
-
-30.10.2006
-
-01.01.2008
-
-aufgehoben
-
-Art. 20 Abs. 2
-
-02.03.2010
-
-15.03.2010
-
-geändert
-
-Art. 23 Abs. 2
-
-02.03.2010
-
-15.03.2010
-
-geändert
-
-Art. 23a
-
-02.03.2010
-
-15.03.2010
-
-eingefügt
-
-Art. 26 Abs. 2
-
-02.03.2010
-
-15.03.2010
-
-geändert
-
-Art. 28 Abs. 1,
-b)
-Art. 28 Abs. 1,
-c)
-Art. 28 Abs. 1,
-e)
-
-02.03.2010
-
-15.03.2010
-
-geändert
-
-02.03.2010
-
-15.03.2010
-
-geändert
-
-02.03.2010
-
-15.03.2010
-
-geändert
-
-Art. 11 Abs. 1
-Art. 11 Abs. 1
-
-22
-
-bis
-
-Lf. Nr. / Abl.
-1145 / 2010, S.
-261
-1145 / 2010, S.
-261
-1145 / 2010, S.
-261
-1145 / 2010, S.
-261
-1145 / 2010, S.
-261
-1145 / 2010, S.
-261
-1145 / 2010, S.
-261
-1145 / 2010, S.
-261
-1145 / 2010, S.
-261
-1145 / 2010, S.
-261
-1145 / 2010, S.
-261
-1145 / 2010, S.
-261
-1145 / 2010, S.
-261
-1032 / 2006, S.
-978
-1145 / 2010, S.
-261
-1145 / 2010, S.
-261
-1145 / 2010, S.
-261
-1145 / 2010, S.
-261
-1145 / 2010, S.
-261
-1145 / 2010, S.
-261
-1145 / 2010, S.
-261
-
-Ausserrhodische Gesetzessammlung
-
-Element
-Art. 28 Abs. 1,
-f)
-Art. 28 Abs. 1,
-g)
-Art. 29 Abs. 2
-
-Beschluss
-02.03.2010
-
-Inkrafttreten
-15.03.2010
-
-Änderung
-geändert
-
-02.03.2010
-
-15.03.2010
-
-geändert
-
-02.03.2010
-
-15.03.2010
-
-geändert
-
-Art. 31 Abs. 1,
-a)
-Art. 31 Abs. 1,
-b)
-Art. 31 Abs. 1,
-c)
-Art. 31 Abs. 1,
-d)
-Art. 31 Abs. 1,
-e)
-Art. 31 Abs. 1,
-f)
-Art. 31 Abs. 1,
-g)
-Art. 31 Abs. 2
-
-02.03.2010
-
-15.03.2010
-
-geändert
-
-02.03.2010
-
-15.03.2010
-
-geändert
-
-02.03.2010
-
-15.03.2010
-
-geändert
-
-02.03.2010
-
-15.03.2010
-
-geändert
-
-02.03.2010
-
-15.03.2010
-
-geändert
-
-02.03.2010
-
-15.03.2010
-
-geändert
-
-02.03.2010
-
-15.03.2010
-
-geändert
-
-02.03.2010
-
-15.03.2010
-
-geändert
-
-Art. 32
-
-02.03.2010
-
-15.03.2010
-
-totalrevidiert
-
-Art. 32 Abs. 1
-
-14.12.2010
-
-14.12.2010
-
-geändert
-
-Art. 32 Abs. 2,
-a)
-Art. 32 Abs. 2,
-b)
-Art. 32 Abs. 2,
-c)
-Art. 32 Abs. 2bis
-
-14.12.2010
-
-14.12.2010
-
-geändert
-
-14.12.2010
-
-14.12.2010
-
-geändert
-
-14.12.2010
-
-14.12.2010
-
-aufgehoben
-
-14.12.2010
-
-14.12.2010
-
-eingefügt
-
-Art. 32 Abs. 3,
-a)
-Art. 32 Abs. 3,
-b)
-Art. 32 Abs. 3,
-c)
-Art. 32 Abs. 3,
-d)
-Art. 33 Abs. 1
-
-14.12.2010
-
-14.12.2010
-
-geändert
-
-14.12.2010
-
-14.12.2010
-
-geändert
-
-14.12.2010
-
-14.12.2010
-
-geändert
-
-14.12.2010
-
-14.12.2010
-
-aufgehoben
-
-02.03.2010
-
-15.03.2010
-
-geändert
-
-Art. 34
-
-30.10.2006
-
-01.01.2008
-
-aufgehoben
-
-521.11
-Lf. Nr. / Abl.
-1145 / 2010, S.
-261
-1145 / 2010, S.
-261
-1145 / 2010, S.
-261
-1145 / 2010, S.
-261
-1145 / 2010, S.
-261
-1145 / 2010, S.
-261
-1145 / 2010, S.
-261
-1145 / 2010, S.
-261
-1145 / 2010, S.
-261
-1145 / 2010, S.
-261
-1145 / 2010, S.
-261
-1145 / 2010, S.
-261
-1182 / 2010, S.
-1548
-1182 / 2010, S.
-1548
-1182 / 2010, S.
-1548
-1182 / 2010, S.
-1548
-1182 / 2010, S.
-1548
-1182 / 2010, S.
-1548
-1182 / 2010, S.
-1548
-1182 / 2010, S.
-1548
-1182 / 2010, S.
-1548
-1145 / 2010, S.
-261
-1032 / 2006, S.
-978
-
-23
-
-521.11
-
-Ausserrhodische Gesetzessammlung
-
-Element
-Art. 35
-
-Beschluss
-30.10.2006
-
-Inkrafttreten
-01.01.2008
-
-Änderung
-aufgehoben
-
-Art. 36
-
-30.10.2006
-
-01.01.2008
-
-aufgehoben
-
-Art. 37
-
-30.10.2006
-
-01.01.2008
-
-aufgehoben
-
-Art. 38
-
-30.10.2006
-
-01.01.2008
-
-aufgehoben
-
-Art. 39
-
-30.10.2006
-
-01.01.2008
-
-aufgehoben
-
-Art. 40
-
-30.10.2006
-
-01.01.2008
-
-aufgehoben
-
-Art. 41
-
-30.10.2006
-
-01.01.2008
-
-aufgehoben
-
-Art. 42
-
-30.10.2006
-
-01.01.2008
-
-aufgehoben
-
-Art. 43
-
-30.10.2006
-
-01.01.2008
-
-aufgehoben
-
-Art. 44
-
-30.10.2006
-
-01.01.2008
-
-aufgehoben
-
-Titel 3.2.
-
-02.03.2010
-
-15.03.2010
-
-geändert
-
-Art. 52 Abs. 2
-
-02.03.2010
-
-15.03.2010
-
-geändert
-
-Art. 52 Abs. 2,
-d)
-Art. 52 Abs. 6
-
-02.03.2010
-
-15.03.2010
-
-eingefügt
-
-02.03.2010
-
-15.03.2010
-
-eingefügt
-
-Art. 52a
-
-02.03.2010
-
-15.03.2010
-
-eingefügt
-
-24
-
-Lf. Nr. / Abl.
-1032 / 2006, S.
-978
-1032 / 2006, S.
-978
-1032 / 2006, S.
-978
-1032 / 2006, S.
-978
-1032 / 2006, S.
-978
-1032 / 2006, S.
-978
-1032 / 2006, S.
-978
-1032 / 2006, S.
-978
-1032 / 2006, S.
-978
-1032 / 2006, S.
-978
-1145 / 2010, S.
-261
-1145 / 2010, S.
-261
-1145 / 2010, S.
-261
-1145 / 2010, S.
-261
-1145 / 2010, S.
-261
+[^1]: bGS 521.1
+[^2]: bGS 521.12
+[^3]: bGS 521.1
+[^4]: Art. 9 (bGS 521.1)
+[^5]: Art. 7 DNA-Profil-Gesetz (SR 363)
+[^6]: REIS (bGS 142.211.1)
+[^7]: VRPG (bGS 143.1)
+[^8]: Art. 36 Abs. 2 des Gesetzes über die Verwaltungsrechtspflege (bGS 143.1)
+[^9]: bGS 521.13
+[^10]: SR 741.01
+[^11]: Vgl. Art. 37 Polizeigesetz (bGS 521.1)
