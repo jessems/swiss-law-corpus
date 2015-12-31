@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 1 05"
 title: "Loi sur l'inspection et les relations du travail"
 lang: "fr"
-version: "2014-09-01"
-source: "https://www.lexfind.ch/tolv/175305/fr"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/175306/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31408"
 format: "pdf"
 ---
@@ -145,11 +145,7 @@ Art. 12 Protection des jeunes travailleurs
 1 Les jeunes travailleurs font l'objet d'une protection accrue.
 2 L'occupation des jeunes gens de moins de 15 ans est interdite, sous réserve des exceptions prévues par le droit fédéral. Lorsqu’une autorisation est requise, l'office est compétent
 pour la délivrer.(12)
-Art. 12A(3) Jeunes gens libérés de la scolarité obligatoire
-1 L’office accorde un permis au jeune homme ou à la jeune fille autorisé à prendre un emploi en application de l’article 11, alinéas 2 et 3, de la loi sur l’instruction publique, du 6
-novembre 1940.
-2 Le permis est délivré sur préavis de l’autorité scolaire et des services intéressés de l’office de l’enfance et de la jeunesse (11) à la suite d’une visite médicale.
-3 Le permis peut être retiré en tout temps si l’intérêt du jeune homme ou de la jeune fille l’exige et si son emploi est préjudiciable à sa santé physique ou morale ou à son travail scolaire.
+Art. 12A(15)
 Art. 12B(3) Contrôle des conditions de travail des jeunes gens
 L’office prend les dispositions tendant à :
 a) assurer aux jeunes gens des mesures de protection à l’engagement;
@@ -157,8 +153,7 @@ b) s’assurer de l’application des dispositions fédérales de protection des
 c) contrôler les conditions de travail des jeunes gens non soumis aux dispositions fédérales précitées.
 Art. 12C(3) Engagement et retrait du droit d'occuper des jeunes gens
 1 Au moment de l’engagement du jeune travailleur ou de la jeune travailleuse, l’employeur ou l’employeuse doit :
-a) se faire remettre l’attestation d’âge certifiant que le jeune travailleur ou la jeune travailleuse est libéré de la scolarité obligatoire au sens de la loi sur l’instruction publique, du 6
-novembre 1940;
+a) (15)
 b) exiger le certificat médical prévu à l’article 18 de la loi sur la formation professionnelle, du 15 juin 2007;
 c) s’il s’agit d’une personne ressortissante d’un pays étranger, s’assurer et, le cas échéant, faire le nécessaire pour que les conditions particulières soient remplies.
 2 L’office peut retirer à l’employeur ou à l’employeuse le droit d’engager ou d’occuper des jeunes travailleurs ou jeunes travailleuses dans la mesure où il ou elle contrevient à ses
@@ -181,11 +176,11 @@ Art. 15 Règlements d'entreprise
 travail et par l'article 46 de la présente loi.
 2 L'office contrôle la compatibilité du règlement avec la loi sur le travail et les présentes dispositions.
 3 S'il constate une incompatibilité, il procède conformément aux articles 50 et suivants de la loi sur le travail. (12)
-
 Art. 16 Logement des travailleurs
 1 Tout employeur, soumis ou non à la loi sur le travail, qui loge ses travailleurs, avec ou sans pension, est tenu de leur procurer des locaux convenables et salubres, ainsi qu'une
 nourriture suffisante, le cas échéant.
 2 Sur demande de l'office, l'employeur doit être en mesure d'apporter la preuve que ces conditions sont satisfaites, sous peine des sanctions prévues par l'article 46 de la présente loi.
+
 3 L'office est tenu d'assurer une coordination avec les contrôles qui relèvent d'autres services de l'administration.
 Art. 17(12) Tabagisme passif
 L’office est l’autorité compétente pour l’exécution de la loi fédérale sur la protection contre le tabagisme passif, du 3 octobre 2008, en ce qui concerne la protection des travailleurs.
@@ -264,11 +259,11 @@ Art. 25(12) Entreprises soumises au respect des usages
 respecter les usages. L'office délivre à l'entreprise l'attestation correspondante, d'une durée limitée.
 2 L'engagement vaut pour l'ensemble du personnel concerné. Il prend effet au jour de sa signature, sous réserve de l’alinéa 3.
 3 L’entreprise est réputée liée par un engagement dès l’instant où son personnel est appelé à travailler sur un marché public.
-
 Art. 26 Contrôle du respect des usages
 1 Le département est compétent pour contrôler le respect des usages au sein des entreprises concernées. Cette compétence est exercée par l'office, sous réserve de l'alinéa suivant.
 2 Dans les secteurs couverts par une convention collective de travail étendue, le département peut déléguer aux associations contractantes le contrôle du respect des usages, par le
 biais d'un contrat de prestations.
+
 Art. 26A(12) Non-respect et contestation des usages
 1 Les entreprises en infraction aux usages font l’objet des sanctions prévues à l’article 45.
 2 L’article 45, alinéa 1, lettre a, est applicable lorsqu’une entreprise conteste les usages que l’office entend lui appliquer.
@@ -343,10 +338,10 @@ Art. 38A(4) Obligation d'annonce
 Conformément à l'accord entre la Confédération suisse, d'une part, et la Communauté européenne et ses Etats membres, d'autre part, sur la libre circulation des personnes, du 21 juin
 1999, et à l'accord amendant la Convention du 4 janvier 1960 instituant l'Association européenne de libre-échange, du 21 juin 2001, les prestataires de services indépendants qui
 souhaitent fournir une prestation de service en Suisse d'une durée inférieure à 90 jours de travail effectif par année civile doivent s'annoncer auprès de l'office.
-
 Art. 38B(12) Contrôle, mesures et sanctions
 1 Sur requête des autorités de contrôle compétentes, les prestataires de services indépendants doivent apporter la preuve de leur statut d'indépendant.
 2 Les documents à présenter ainsi que la procédure sont réglés par la loi sur les travailleurs détachés.
+
 3 La personne contrôlée ainsi que son mandant ou maître d’ouvrage sont tenus de collaborer avec les autorités de contrôle, sous peine des sanctions prévues à l’article 46 de la
 présente loi et par la loi sur les travailleurs détachés.
 4 L’office peut prononcer la suspension des travaux pour contraindre la personne à quitter son lieu de travail, aux conditions prévues par la loi sur les travailleurs détachés. La décision
@@ -421,11 +416,11 @@ Art. 44 Exécution
 Recours à des tiers
 
 1 En cas de nécessité, l'office peut mandater des tiers, aux frais de l'entreprise concernée, pour la constitution de dossiers, l'élaboration de propositions, ou d'expertises lorsque la loi le
-
 prévoit.
 2 La nécessité est notamment établie dans les cas suivants :
 a) risque imminent;
 b) dossiers incomplets ou ne répondant pas à la demande de l'office, après avertissement.
+
 Exécution forcée
 
 3 Lorsque les contrôles effectués révèlent des situations illicites, l'office arrête les mesures nécessaires en impartissant des délais appropriés. Si, après avertissement, l'entreprise
@@ -518,6 +513,7 @@ n.t. : 8°cons., 11°cons., 4/2, section 2 du chap. II, 6, 12/2, 14, 15/3, 18 (n
 a. : 37/3, 39F/2, 46/3
 13. n.t. : rectification selon 7C/1, B 2 05 (1/1 phr. 1)
 14. n.t. : rectification selon 7C/1, B 2 05 (17A/1)
+15. a. : 12A, 12C/1a
 
 30.05.2006
 17.11.2006
@@ -549,3 +545,4 @@ a. : 37/3, 39F/2, 46/3
 
 15.02.2014 15.02.2014
 01.09.2014 01.09.2014
+17.09.2015 01.01.2016
