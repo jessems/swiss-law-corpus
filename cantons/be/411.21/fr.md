@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "411.21"
 title: "Grossratsbeschluss betreffend die Umschreibung der evangelisch-reformierten Kirchgemeinden des Kantons Bern"
 lang: "fr"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/118624/fr"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/118631/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21511"
 format: "pdf"
 ---
@@ -16,17 +16,17 @@ format: "pdf"
 Arrêté du Grand Conseil
 concernant la circonscription des paroisses réformées évangéliques du
 canton de Berne
-du 06.06.2012 (état au 01.01.2015)
+du 06.06.2012 (état au 01.01.2016)
 
 Le Grand Conseil du canton de Berne,
-vu l’article 108 de la Constitution cantonale 1) et l’article 8 de la loi du 6 mai 1945
-sur les Eglises nationales bernoises (loi sur les Eglises, LEgl) 2), et considérant
-la convention des 23 décembre 1958/24 septembre 1979 entre les Etats de
-Berne et de Soleure concernant la situation confessionnelle des paroisses
-réformées évangéliques du Bucheggberg et des districts de Soleure, Lebern et
-Kriegstetten3), ainsi que la convention des 22 janvier/6 février 1889 avec le haut
-Etat de Fribourg pour le règlement des affaires du culte dans les communes
-mixtes de Ferenbalm, Chiètres et Morat4),
+vu l’article 108 de la Constitution cantonale 1) et l’article 8 de la loi du 6 mai
+1945 sur les Eglises nationales bernoises (loi sur les Eglises, LEgl) 2), et
+considérant la convention des 23 décembre 1958/24 septembre 1979 entre les
+Etats de Berne et de Soleure concernant la situation confessionnelle des
+paroisses réformées évangéliques du Bucheggberg et des districts de Soleure,
+Lebern et Kriegstetten3), ainsi que la convention des 22 janvier/6 février 1889
+avec le haut Etat de Fribourg pour le règlement des affaires du culte dans les
+communes mixtes de Ferenbalm, Chiètres et Morat4),
 sur proposition du Conseil-exécutif,
 arrête:
 Art. 1
@@ -46,8 +46,8 @@ Les imprimés officiels qui n’indiquent pas le nom correct doivent être adapt
 3
 
 Une paroisse peut, avec l’autorisation du service compétent de la Direction de
-la justice, des affaires communales et des affaires ecclésiastiques, introduire un
-nom différent dans son règlement d’organisation et d’administration.
+la justice, des affaires communales et des affaires ecclésiastiques, introduire
+un nom différent dans son règlement d’organisation et d’administration.
 
 1)
 
@@ -61,9 +61,9 @@ RSB 411.231.91
 12-88
 2)
 
-2
-
 411.21
+
+2
 
 Art. 3
 Coïncidence des limites paroissiales avec les limites communales
@@ -85,8 +85,8 @@ naturelle (lit d’un cours d’eau, chemin, route, voie ferrée);
 Les limites tombant sous le coup de la lettre a peuvent être rectifiées par
 une décision du service compétent de la Direction de la justice, des
 affaires communales et des affaires ecclésiastiques si
-1. les paroisses concernées et leurs membres jouissant du droit de vote
-et directement touchés par la rectification y consentent
+1. les paroisses concernées et leurs membres jouissant du droit de
+vote et directement touchés par la rectification y consentent
 expressément;
 2. les paroisses concernées renoncent à tout partage des impôts
 paroissiaux et
@@ -204,9 +204,9 @@ Villeret
 
 Villeret
 
-4
-
 411.21
+
+4
 
 Art. A1-2 Région administrative du Seeland
 1
@@ -341,7 +341,7 @@ Radelfingen
 
 Rapperswil-Bangerten
 
-Bangerten, Rapperswil (BE) (sans la localité de
+Rapperswil (BE) (sans la localité de
 Ruppoldsried) *
 
 Rüti bei Büren
@@ -381,9 +381,9 @@ Art. A1-3 Région administrative de l'Emmental et de la Haute-Argovie
 1
 Arrondissement administratif de la Haute-Argovie:
 
-6
-
 411.21
+
+6
 
 Paroisses
 
@@ -407,9 +407,10 @@ Court, Sorvilier
 
 Herzogenbuchsee
 
-Berken, Bettenhausen, Graben, Heimenhausen,
-Hermiswil, Herzogenbuchsee, Inkwil,
-Niederönz, Ochlenberg, Thörigen
+Berken, Bettenhausen, Graben,
+Heimenhausen, localité de Hermiswil
+(commune de Seeberg), Herzogenbuchsee,
+Inkwil, Niederönz, Ochlenberg, Thörigen *
 
 Langenthal
 
@@ -450,7 +451,7 @@ Rohrbach, Rohrbachgraben
 
 Seeberg
 
-Seeberg
+Seeberg sans la localité de Hermiswil *
 
 Thunstetten
 
@@ -469,10 +470,6 @@ Wangen an der Aare
 Walliswil bei Wangen, Wangen an der Aare,
 Wangenried
 
-Wynau
-
-Wynau
-
 7
 
 411.21
@@ -480,6 +477,10 @@ Wynau
 Paroisses
 
 Communes municipales / communes mixtes
+
+Wynau
+
+Wynau
 
 Wyssachen
 
@@ -527,12 +528,14 @@ Heimiswil
 
 Hindelbank
 
-Bäriswil (arrondissement administratif de BerneMittelland), Hindelbank, Mötschwil
+Bäriswil (arrondissement administratif de
+Berne-Mittelland), Hindelbank, Mötschwil
 
 Kirchberg
 
 Aefligen, Ersigen, Kernenried, Kirchberg (BE),
-Lyssach, Niederösch, Oberösch, RüdtligenAlchenflüh, Rüti bei Lyssach
+Lyssach, Rüdtligen-Alchenflüh, Rüti bei
+Lyssach *
 
 Koppigen
 
@@ -555,19 +558,19 @@ Lützelflüh
 
 Lützelflüh (sans le territoire de Lauterbach)
 
+411.21
+
+8
+
+Paroisses
+
+Communes municipales / communes mixtes
+
 Oberburg
 
 Oberburg et l'enclave de Lauterbach de la
 commune municipale de Lützelflüh, sans
 Hinterbiembach, mais avec Brüschhüsli
-
-8
-
-411.21
-
-Paroisses
-
-Communes municipales / communes mixtes
 
 Röthenbach im Emmental
 
@@ -586,9 +589,9 @@ Schangnau
 Schangnau, ainsi que les territoires de
 Pfaffenmoos et de Siehen proches de
 Schangnau, appartenant à la commune
-d'Eggiwil, numéros des biens-fonds: 1103, 1106,
-1195, 1108, 1083, 1080, 1079, 1081, 1094,
-1093, 1097, 1089, 536, 580
+d'Eggiwil, numéros des biens-fonds: 1103,
+1106, 1195, 1108, 1083, 1080, 1079, 1081,
+1094, 1093, 1097, 1089, 536, 580
 
 Signau
 
@@ -605,11 +608,11 @@ de la limite communale Sumiswald- Dürrenroth,
 766; elle suit exclusivement les limites des
 immeubles jusqu'à la limite communale
 Sumiswald-Trachselwald. Les immeubles
-feuillets Sumiswald 766, 63, 522, 466, 485, 531,
-137, 727, 232, 62, 218, 135, 772, 610, 676, 316,
-669, 670, 597, 330, 394, 230, 537, 284, 1041,
-664, 286, 890 et 231 sont rattachés à la
-paroisse de Wasen.
+feuillets Sumiswald 766, 63, 522, 466, 485,
+531, 137, 727, 232, 62, 218, 135, 772, 610,
+676, 316, 669, 670, 597, 330, 394, 230, 537,
+284, 1041, 664, 286, 890 et 231 sont rattachés
+à la paroisse de Wasen.
 
 Trachselwald
 
@@ -630,10 +633,6 @@ Hämelbach- Risisegg, conformément à la limite
 fixée en 1929 par les paroisses de Trub et de
 Trubschachen.
 
-Utzenstorf
-
-Utzenstorf Wiler bei Utzenstorf Zielebach
-
 9
 
 411.21
@@ -641,6 +640,10 @@ Utzenstorf Wiler bei Utzenstorf Zielebach
 Paroisses
 
 Communes municipales / communes mixtes
+
+Utzenstorf
+
+Utzenstorf Wiler bei Utzenstorf Zielebach
 
 Wasen i. E.
 
@@ -667,26 +670,28 @@ nord-est des bains du Weyermannshaus, longe ces derniers vers le sud
 jusqu'à la ligne du chemin de fer Berne–Neuchâtel, la longe jusqu'à la
 lisière est de la forêt d'Unterholz, suit cette dernière en direction nord
 jusqu'à la cote 519 (carte nationale 1:25 000), puis le Gäbelbach en
-direction ouest jusqu'à la Grabenmatt au sud de la borne no 10 de la limite
-communale de Frauenkappelen; enfin, elle longe les limites des
+direction ouest jusqu'à la Grabenmatt au sud de la borne no 10 de la
+limite communale de Frauenkappelen; enfin, elle longe les limites des
 communes politiques de Frauenkappelen et de Wohlen jusqu'à
 l'embouchure du Burggrabenbach.
 
-10
-
 411.21
-
 b
 
+c
+
+10
+
 Kirchgemeinde Bümpliz (paroisse de Bümpliz): Cette paroisse est
-constituée, sur le territoire communal de Berne, par le territoire de Bümpliz
-situé au sud de la ligne du chemin de fer Berne–Neuchâtel. La limite suit
-cette ligne de chemin de fer, de la lisière est de la forêt d'Unterholz
-jusqu'au Stöckacker; puis elle passe àl a limite ouest du dépôt BN, au nord
-de la ligne du chemin de fer Berne–Fribourg, entre les immeubles sis aux
-nos 176 et 180 de la Freiburgstrasse, longe le côté sud de la
-Weissensteinstrasse, puis la lisière de la forêt du Könizberg jusqu'au sudouest du terrain de sports de la Bodenweid. A travers la forêt du
-Könizberg, elle suit la limite de l'ancienne commune municipale de
+constituée, sur le territoire communal de Berne, par le territoire de
+Bümpliz situé au sud de la ligne du chemin de fer Berne–Neuchâtel. La
+limite suit cette ligne de chemin de fer, de la lisière est de la forêt
+d'Unterholz jusqu'au Stöckacker; puis elle passe àl a limite ouest du dépôt
+BN, au nord de la ligne du chemin de fer Berne–Fribourg, entre les
+immeubles sis aux nos 176 et 180 de la Freiburgstrasse, longe le côté
+sud de la Weissensteinstrasse, puis la lisière de la forêt du Könizberg
+jusqu'au sud-ouest du terrain de sports de la Bodenweid. A travers la forêt
+du Könizberg, elle suit la limite de l'ancienne commune municipale de
 Bümpliz (réunie à la commune municipale de Berne) jusqu'au bois de
 Schalenboden, à la cote 602 (carte nationale 1:25 000). Suivant la limite
 communale de la ville de Berne et englobant Hohliebe, Hinterer Rehhag,
@@ -701,8 +706,6 @@ les arrondissements administratifs de Berne- Mittelland et de la HauteArgovie ai
 paroisses de Bätterkinden, de Burgdorf, de Dürrenroth, de Hasle bei
 Burgdorf, de Heimiswil, de Hindelbank, de Kirchberg, de Koppigen, de
 Krauchthal, d'Oberburg, d'Utzenstorf et de Wynigen.
-
-c
 
 11
 
@@ -719,46 +722,44 @@ Murtenstrasse no 96 (non compris). Puis la limite se prolonge vers le sudouest, 
 la Bahnstrasse (le crématoire est inclus). Elle suit la Bahnstrasse jusqu'au
 débouché de la Murtenstrasse. Puis elle va en direction de la ville en
 suivant la Murtenstrasse à l'ouest jusqu'à la Murtenstrasse no 1
-(immeubles de la Murtenstrasse nos 1 à 85, de la Freiburgstrasse nos 2 et
-2a et de la Friedbühlstrasse nos 7, 11 et 36 non compris). De l'Inselplatz,
-elle suit le milieu de la Zieglerstrasse et de la Schwarzenburgstrasse
-jusqu'à la limite communale entre Berne et Köniz; elle suit cette dernière
-jusqu'à l'angle que forment la forêt du Könizberg et le bois du
-Schalenboden, à la cote 602 (carte nationale 1:25 000); à travers la forêt
-du Könizberg, elle suit la limite de l'ancienne commune municipale de
-Bümpliz jusqu'à la Weissensteinstrasse. Après quoi, elle longe le côté sud
-de la Weissensteinstrasse, passe entre les immeubles sis aux nos 176 et
-180 de la Freiburgstrasse, passe ensuite au sud de la voie ferrée Berne–
-Fribourg, longe la limite ouest du dépôt BN, passe à l'est des bains du
-Weyermannshaus et longe la forêt de Bremgarten à l'est du débouché de
-la Stöckackerstrasse dans la Murtenstrasse. Enfin, elle suit la lisière ouest
-de la forêt de Bremgarten jusqu'à la Wohlenstrasse.
+(immeubles de la Murtenstrasse nos 1 à 85, de la Freiburgstrasse nos 2
+et 2a et de la Friedbühlstrasse nos 7, 11 et 36 non compris). De
+l'Inselplatz, elle suit le milieu de la Zieglerstrasse et de la
+Schwarzenburgstrasse jusqu'à la limite communale entre Berne et Köniz;
+elle suit cette dernière jusqu'à l'angle que forment la forêt du Könizberg et
+le bois du Schalenboden, à la cote 602 (carte nationale 1:25 000); à
+travers la forêt du Könizberg, elle suit la limite de l'ancienne commune
+municipale de Bümpliz jusqu'à la Weissensteinstrasse. Après quoi, elle
+longe le côté sud de la Weissensteinstrasse, passe entre les immeubles
+sis aux nos 176 et 180 de la Freiburgstrasse, passe ensuite au sud de la
+voie ferrée Berne–Fribourg, longe la limite ouest du dépôt BN, passe à
+l'est des bains du Weyermannshaus et longe la forêt de Bremgarten à
+l'est du débouché de la Stöckackerstrasse dans la Murtenstrasse. Enfin,
+elle suit la lisière ouest de la forêt de Bremgarten jusqu'à la
+Wohlenstrasse.
+
+411.21
+e
+
+f
+
+12
+
 Kirchgemeinde Heiliggeist (paroisse du St-Esprit): Cette paroisse
 comprend, sur le territoire de la commune municipale de Berne, les
 quartiers à l'ouest de la Waisenhausplatz et du Kirchenfeld (Sandrain,
-Friedheim, Weissenbühl, Mattenhof et Villette) et est délimitée comme suit:
-partant du Kirchenfeldbrücke, la limite suit le cours de l'Aar en amont
+Friedheim, Weissenbühl, Mattenhof et Villette) et est délimitée comme
+suit: partant du Kirchenfeldbrücke, la limite suit le cours de l'Aar en amont
 jusqu'à la limite communale Berne/Köniz (Wabern) qu'elle longe en
 direction du sud-ouest jusqu'à la Schwarzenburgstrasse. De là, en
 direction du nord-est, elle atteint l'Eigerplatz et suit la Zieglerstrasse en
-son milieu jusqu'au débouché de la Murtenstrasse (no 1 non compris). Elle
-longe ensuite les voies ferrées des CFF jusqu'à la Schützenmatte. De là,
-en direction du nord, elle atteint l'Aar (Eisenbahnbrücke) dont elle suit le
-cours en amont jusqu'au groupe de maisons du Langmauerweg nos
+son milieu jusqu'au débouché de la Murtenstrasse (no 1 non compris).
+Elle longe ensuite les voies ferrées des CFF jusqu'à la Schützenmatte. De
+là, en direction du nord, elle atteint l'Aar (Eisenbahnbrücke) dont elle suit
+le cours en amont jusqu'au groupe de maisons du Langmauerweg nos
 110/112 (non compris), traverse la Waisenhausplatz en direction du sud
 pour atteindre le Palais fédéral (non compris), et longe enfin, à l'est, le
 Münzgraben jusqu'à la Casinoplatz.
-
-e
-
-12
-f
-
-g
-
-h
-
-411.21
 Kirchgemeinde Johannes (paroisse St-Jean): Cette paroisse comprend,
 sur le territoire de la commune municipale de Berne, les quartiers de la
 Lorraine et du Spitalacker, ainsi qu'une partie des quartiers du Breitenrain
@@ -774,6 +775,13 @@ Schänzlistrasse et la Sonnenbergstrasse, englobe l'Oberweg et la
 Rabbentalstrasse (entre les nos 69 et 71) et, par le milieu de la
 Rabbentaltreppe, elle atteint l'Altenbergsteg. Enfin, elle suit le cours de
 l'Aar en aval jusqu'au point situé à 200 m environ au-dessus du barrage.
+
+13
+
+411.21
+
+g
+
 Kirchgemeinde Markus (paroisse St-Marc): Cette paroisse comprend, sur
 le territoire de la commune municipale de Berne, les quartiers du Breitfeld,
 du Wankdorffeld, du Wylergut et du Löchligut, et est délimitée comme suit:
@@ -793,11 +801,6 @@ ligne droite des deux côtés jusqu'à l'Aar, toute la presqu'île de l'Enge et
 l'agglomération du Neubrücke sise au bord de l'Aar côté ville. Elle
 comprend, en outre, le territoire de la commune municipale de
 Bremgarten.
-
-13
-i
-
-411.21
 Kirchgemeinde Münster (paroisse de la Collégiale): Cette paroisse
 comprend, sur le territoire de la commune municipale de Berne, la vieille
 ville et le quartier du Kirchenfeld. Elle est délimitée comme suit: partant de
@@ -806,25 +809,28 @@ Nydeggtreppe et longe la Junkerngasshalde en ligne droite jusqu'au
 Kirchenfeldbrücke. Ensuite, elle traverse l'Aar pour atteindre le
 Schwellenmätteli (inclus). Partant de la rive droite de l'Aar, elle passe, en
 ligne droite, par le milieu de la Jungfraustrasse et traverse la Thunplatz
-jusqu'à l'extrémité nord-est du Dählhölzli, dont elle suit la lisière est jusqu'à
-l'Aar. En direction du nord, elle longe alors l'Aar jusqu'au
+jusqu'à l'extrémité nord-est du Dählhölzli, dont elle suit la lisière est
+jusqu'à l'Aar. En direction du nord, elle longe alors l'Aar jusqu'au
 Kirchenfeldbrücke, où elle traverse l'Aar pour atteindre la Casinoplatz. De
 là, elle suit le Münzrain jusqu'au pied du Palais fédéral (inclus), va en
 direction du nord et en ligne droite à travers la Waisenhausplatz jusqu'à
-l'Aar, atteint le groupe de maisons du Langmauerweg nos 110/112 (inclus),
-puis emprunte la Brunngasshalde et la Postgasshalde jusqu'à la
+l'Aar, atteint le groupe de maisons du Langmauerweg nos 110/112
+(inclus), puis emprunte la Brunngasshalde et la Postgasshalde jusqu'à la
 Nydeggasse.
+
+h
+
+i
+
+411.21
+k
 
 14
 
-411.21
-
-k
-
 Kirchgemeinde Nydegg (paroisse de Nydegg): Cette paroisse comprend,
-sur le territoire de la commune municipale de Berne, la région délimitée de
-la façon suivante: partant de la Papiermühlestrasse, la limite suit la limite
-communale Berne/Ittigen jusqu'à l'extrémité orientale de la forêt de
+sur le territoire de la commune municipale de Berne, la région délimitée
+de la façon suivante: partant de la Papiermühlestrasse, la limite suit la
+limite communale Berne/Ittigen jusqu'à l'extrémité orientale de la forêt de
 Schermen, puis suit la limite communale Berne/Ostermundigen jusqu'à
 l'extrémité méridionale du Schosshaldenholz, puis le chemin à la lisière de
 la forêt, la limite sud de la propriété du Jugendwohnheim et le
@@ -832,13 +838,13 @@ Melchenbühlweg jusqu'à la hauteur de l'entrée du Jugendwohnheim; puis
 elle longe, au sud, le groupe de maisons composé des nos 92, 92a et 92b
 de la Schosshaldenstrasse, avant de traverser la cuvette du Wyssloch et
 l'Egelsee; au sud-est de l'immeuble sis au no 21, elle traverse la
-Muristrasse, suit la limite arrière (nord-ouest) du no 36 de la Muristrasse et
-des nos 3 à 11 de l'Ensingerstrasse et la limite arrière (nord-est) des nos 4
-et 2 de la Brunnadernstrasse; après avoir suivi la Seminarstrasse et la
-Habsburgstrasse, elle passe entre les immeubles Alpenstrasse nos 23 et
-25 pour atteindre la Jungfraustrasse, qu'elle longe jusqu'à la maison sise
-au no 5 de l'Englische Anlage (limite ouest); de là, elle va en ligne droite
-jusqu'à l'Aar, dont elle longe la rive jusqu'au Schwellenmätteli; elle
+Muristrasse, suit la limite arrière (nord-ouest) du no 36 de la Muristrasse
+et des nos 3 à 11 de l'Ensingerstrasse et la limite arrière (nord-est) des
+nos 4 et 2 de la Brunnadernstrasse; après avoir suivi la Seminarstrasse et
+la Habsburgstrasse, elle passe entre les immeubles Alpenstrasse nos 23
+et 25 pour atteindre la Jungfraustrasse, qu'elle longe jusqu'à la maison
+sise au no 5 de l'Englische Anlage (limite ouest); de là, elle va en ligne
+droite jusqu'à l'Aar, dont elle longe la rive jusqu'au Schwellenmätteli; elle
 emprunte ensuite l'itinéraire suivant: Kirchenfeldbrücke, Fricktreppe,
 Badgasse,
 Bubenbergrain,
@@ -862,20 +868,20 @@ m
 2
 
 411.21
-Kirchgemeinde Paulus (paroisse St-Paul): Cette paroisse comprend, sur le
-territoire de la commune municipale de Berne, le quartier de la Länggasse,
-l'Innere Enge et la moitié orientale de la forêt de Bremgarten. Ses limites
-sont les suivantes: au nord: le Wohlensee à l'est de l'embouchure du
-Burggrabenbach, l'Aar et la Studerstrasse avec prolongement en ligne
-droite, des deux côtés, jusqu'à l'Aar; à l'est: l'Aar; au sud: la ligne CFF; à
-l'ouest: les voies ferrées des CFF jusqu'à la hauteur de la Murtenstrasse
-no 2 (inclus). La limite se prolonge ensuite au-delà de l'Inselplatz jusqu'à
-la Murtenstrasse no 1, immeuble lié, par la construction, aux immeubles
-de la Freiburgstrasse nos 2 et 2a et de la Friedbühlstrasse nos 7, 11 et 36
-(tous compris). En direction de l'ouest, elle suit la Murtenstrasse jusqu'à la
-Bahnstrasse. Du crématoire, elle passe par la gare des marchandises
-(incluse), le Forsthaus (inclus) et, de là, va en ligne droite dans la
-Wohlenstrasse pour retourner au Wohlensee.
+Kirchgemeinde Paulus (paroisse St-Paul): Cette paroisse comprend, sur
+le territoire de la commune municipale de Berne, le quartier de la
+Länggasse, l'Innere Enge et la moitié orientale de la forêt de Bremgarten.
+Ses limites sont les suivantes: au nord: le Wohlensee à l'est de
+l'embouchure du Burggrabenbach, l'Aar et la Studerstrasse avec
+prolongement en ligne droite, des deux côtés, jusqu'à l'Aar; à l'est: l'Aar;
+au sud: la ligne CFF; à l'ouest: les voies ferrées des CFF jusqu'à la
+hauteur de la Murtenstrasse no 2 (inclus). La limite se prolonge ensuite
+au-delà de l'Inselplatz jusqu'à la Murtenstrasse no 1, immeuble lié, par la
+construction, aux immeubles de la Freiburgstrasse nos 2 et 2a et de la
+Friedbühlstrasse nos 7, 11 et 36 (tous compris). En direction de l'ouest,
+elle suit la Murtenstrasse jusqu'à la Bahnstrasse. Du crématoire, elle
+passe par la gare des marchandises (incluse), le Forsthaus (inclus) et, de
+là, va en ligne droite dans la Wohlenstrasse pour retourner au Wohlensee.
 Kirchgemeinde Petrus (paroisse St-Pierre): Cette paroisse comprend, sur
 le territoire de la commune municipale de Berne, les quartiers de
 Brunnadern et du Murifeld, avec les limites suivantes: partant de la limite
@@ -897,9 +903,9 @@ l'entrée des «Waisenhäuser», suit le tronçon du Melchenbühlweg et la
 limite sud de l'immeuble Waisenhaus jusqu'à la lisière du
 Schosshaldenholz.
 
-16
-
 411.21
+
+16
 
 Paroisses
 
@@ -1070,9 +1076,9 @@ Rüeggisberg
 
 Rüeggisberg
 
-18
-
 411.21
+
+18
 
 Paroisses
 
@@ -1220,18 +1226,17 @@ Schadaustrasse–Thalackerstrasse–
 Burgerweg–Tiefgraben–Leubank–
 Burgerallmend et Thuner Allmend, en outre les quartiers de Scherzligen,
 de Dürrenast, de Thalacker, de Neufeld, d'Allmendingen, de Buchholz, de
-Schoren et de Gwatt, attenants au lac de Thoune, aux paroisses de ThunStadt et de Lerchenfeld, ainsi qu'aux communes de Spiez, de Zwieselberg,
-d'Amsoldingen et de Thierachern.
+Schoren et de Gwatt, attenants au lac de Thoune, aux paroisses de ThunStadt et de Lerchenfeld, ainsi qu'aux communes de Spiez, de
+Zwieselberg, d'Amsoldingen et de Thierachern.
 Kirchgemeinde Lerchenfeld: Cette paroisse comprend le quartier de
 Lerchenfeld, séparé par la Kleine Allmend et la Thuner Allmend, attenants
 à l'Aar, aux paroisses de Thun-Stadt et de Strättligen, ainsi qu'aux
 communes de Thierachern et d'Uetendorf.
 
-20
-
 411.21
-
 d
+
+20
 
 Kirchgemeinde Goldiwil-Schwendibach: Cette paroisse comprend Goldiwil
 ob dem Wald (Grüsisbergwald) et le territoire de la commune de
@@ -1406,9 +1411,9 @@ Lauterbrunnen
 
 Lauterbrunnen
 
-22
-
 411.21
+
+22
 
 Paroisses
 
@@ -1436,7 +1441,7 @@ Au nom du Grand Conseil,
 la présidente: Rufer-Wüthrich
 la vice-chancelière: Aeschmann
 
-ACE no 1644 du 21 novembre 2012:
+ACE n° 1644 du 21 novembre 2012:
 entrée en vigueur le 1er janvier 2013
 
 23
@@ -1469,6 +1474,10 @@ vigueur
 
 01.01.2014
 
+06.11.2013
+
+01.01.2014
+
 Elément
 
 Modification
@@ -1484,9 +1493,8 @@ municipales /
 communes
 mixtes"
 Art. A1-1 al. 1,
-Tableau,
-"Diesse" /
-"Communes
+Tableau, "Diesse"
+/ "Communes
 municipales /
 communes
 mixtes"
@@ -1507,6 +1515,13 @@ mixtes"
 Art. A1-2 al. 2,
 Tableau,
 "Grossaffoltern" /
+"Communes
+municipales /
+communes
+mixtes"
+Art. A1-2 al. 2,
+Tableau,
+"KallnachNiederried" /
 "Communes
 municipales /
 communes
@@ -1534,10 +1549,14 @@ modifié
 
 13-97
 
-24
-Décision
+modifié
+
+13-97
 
 411.21
+Décision
+
+24
 
 06.11.2013
 
@@ -1572,13 +1591,6 @@ Modification
 Référence ROB
 
 Art. A1-2 al. 2,
-Tableau,
-"KallnachNiederried" /
-"Communes
-municipales /
-communes
-mixtes"
-Art. A1-2 al. 2,
 Tableau, "Lyss" /
 "Communes
 municipales /
@@ -1609,6 +1621,13 @@ mixtes"
 Art. A1-4 al. 2,
 Tableau,
 "Limpach" /
+"Communes
+municipales /
+communes
+mixtes"
+Art. A1-4 al. 2,
+Tableau,
+"Münsingen" /
 "Communes
 municipales /
 communes
@@ -1665,12 +1684,10 @@ vigueur
 
 01.01.2014
 
-06.11.2013
-
-01.01.2014
-
+13.11.2013
 13.11.2013
 
+01.01.2014
 01.01.2014
 
 Elément
@@ -1679,13 +1696,6 @@ Modification
 
 Référence ROB
 
-Art. A1-4 al. 2,
-Tableau,
-"Münsingen" /
-"Communes
-municipales /
-communes
-mixtes"
 Art. A1-4 al. 2,
 Tableau,
 "Oberdiessbach" /
@@ -1722,68 +1732,6 @@ municipales /
 communes
 mixtes"
 Art. A1-4 al. 1
-
-modifié
-
-13-97
-
-modifié
-
-13-97
-
-modifié
-
-13-97
-
-modifié
-
-13-97
-
-modifié
-
-13-97
-
-modifié
-
-13-97
-
-modifié
-
-13-100
-
-26
-Décision
-
-411.21
-
-13.11.2013
-
-Entrée en
-vigueur
-01.01.2014
-
-13.11.2013
-
-01.01.2014
-
-12.11.2014
-
-01.01.2015
-
-12.11.2014
-
-01.01.2015
-
-12.11.2014
-
-01.01.2015
-
-Elément
-
-Modification
-
-Référence ROB
-
 Art. A1-4 al. 2,
 Tableau,
 "Bernisch
@@ -1792,6 +1740,70 @@ Messen" /
 municipales /
 communes
 mixtes"
+
+modifié
+
+13-97
+
+modifié
+
+13-97
+
+modifié
+
+13-97
+
+modifié
+
+13-97
+
+modifié
+
+13-97
+
+modifié
+modifié
+
+13-100
+13-100
+
+411.21
+Décision
+
+26
+
+13.11.2013
+
+Entrée en
+vigueur
+01.01.2014
+
+12.11.2014
+
+01.01.2015
+
+12.11.2014
+
+01.01.2015
+
+12.11.2014
+
+01.01.2015
+
+28.10.2015
+
+01.01.2016
+
+28.10.2015
+
+01.01.2016
+
+Elément
+
+Modification
+
+Référence ROB
+
 Art. A1-4 al. 2,
 Tableau,
 "JegenstorfUrtenen" /
@@ -1820,6 +1832,20 @@ Tableau,
 municipales /
 communes
 mixtes"
+Art. A1-2 al. 2,
+Tableau,
+"RapperswilBangerten" /
+"Communes
+municipales /
+communes
+mixtes"
+Art. A1-3 al. 1,
+Tableau,
+"Herzogenbuchse
+e" / "Communes
+municipales /
+communes
+mixtes"
 
 modifié
 
@@ -1827,10 +1853,6 @@ modifié
 
 modifié
 
-13-100
-
-modifié
-
 14-110
 
 modifié
@@ -1840,10 +1862,62 @@ modifié
 modifié
 
 14-110
+
+modifié
+
+15-88
+
+modifié
+
+15-88
 
 27
+Décision
 
 411.21
+
+28.10.2015
+
+Entrée en
+vigueur
+01.01.2016
+
+28.10.2015
+
+01.01.2016
+
+Elément
+
+Modification
+
+Référence ROB
+
+Art. A1-3 al. 1,
+Tableau,
+"Seeberg" /
+"Communes
+municipales /
+communes
+mixtes"
+Art. A1-3 al. 2,
+Tableau,
+"Kirchberg" /
+"Communes
+municipales /
+communes
+mixtes"
+
+modifié
+
+15-88
+
+modifié
+
+15-88
+
+411.21
+
+28
 
 Tableau des modifications par disposition
 Elément
@@ -1871,9 +1945,8 @@ municipales /
 communes
 mixtes"
 Art. A1-1 al. 1,
-Tableau,
-"Diesse" /
-"Communes
+Tableau, "Diesse"
+/ "Communes
 municipales /
 communes
 mixtes"
@@ -1952,7 +2025,7 @@ modifié
 
 13-97
 
-28
+29
 
 411.21
 
@@ -1997,6 +2070,97 @@ Tableau,
 municipales /
 communes
 mixtes"
+Art. A1-2 al. 2,
+Tableau,
+"RapperswilBangerten" /
+"Communes
+municipales /
+communes
+mixtes"
+Art. A1-3 al. 1,
+Tableau,
+"Herzogenbuchse
+e" / "Communes
+municipales /
+communes
+mixtes"
+
+modifié
+
+13-97
+
+06.11.2013
+
+01.01.2014
+
+modifié
+
+13-97
+
+06.11.2013
+
+01.01.2014
+
+modifié
+
+13-97
+
+06.11.2013
+
+01.01.2014
+
+modifié
+
+13-97
+
+28.10.2015
+
+01.01.2016
+
+modifié
+
+15-88
+
+28.10.2015
+
+01.01.2016
+
+modifié
+
+15-88
+
+411.21
+
+30
+
+Elément
+
+Décision
+
+Modification
+
+Référence ROB
+
+28.10.2015
+
+Entrée en
+vigueur
+01.01.2016
+
+Art. A1-3 al. 1,
+Tableau,
+"Seeberg" /
+"Communes
+municipales /
+communes
+mixtes"
+Art. A1-3 al. 2,
+Tableau,
+"Kirchberg" /
+"Communes
+municipales /
+communes
+mixtes"
 Art. A1-4 al. 1
 Art. A1-4 al. 2,
 Tableau,
@@ -2014,73 +2178,6 @@ Messen" /
 municipales /
 communes
 mixtes"
-
-modifié
-
-13-97
-
-06.11.2013
-
-01.01.2014
-
-modifié
-
-13-97
-
-06.11.2013
-
-01.01.2014
-
-modifié
-
-13-97
-
-06.11.2013
-
-01.01.2014
-
-modifié
-
-13-97
-
-13.11.2013
-06.11.2013
-
-01.01.2014
-01.01.2014
-
-modifié
-modifié
-
-13-100
-13-97
-
-13.11.2013
-
-01.01.2014
-
-modifié
-
-13-100
-
-29
-
-411.21
-
-Elément
-
-Décision
-
-Modification
-
-Référence ROB
-
-11.03.2013
-
-Entrée en
-vigueur
-01.06.2013
-
 Art. A1-4 al. 2,
 Tableau,
 "Grafenried" /
@@ -2095,6 +2192,73 @@ Tableau,
 municipales /
 communes
 mixtes"
+
+modifié
+
+15-88
+
+28.10.2015
+
+01.01.2016
+
+modifié
+
+15-88
+
+13.11.2013
+06.11.2013
+
+01.01.2014
+01.01.2014
+
+modifié
+modifié
+
+13-100
+13-97
+
+13.11.2013
+
+01.01.2014
+
+modifié
+
+13-100
+
+11.03.2013
+
+01.06.2013
+
+modifié
+
+13-37
+
+13.11.2013
+
+01.01.2014
+
+modifié
+
+13-100
+
+31
+
+411.21
+
+Elément
+
+Décision
+
+Modification
+
+Référence ROB
+
+06.11.2013
+
+Entrée en
+vigueur
+01.01.2014
+
 Art. A1-4 al. 2,
 Tableau,
 "Kirchdorf" /
@@ -2123,18 +2287,40 @@ Tableau,
 municipales /
 communes
 mixtes"
+Art. A1-5 al. 1a,
+Tableau,
+"Amsoldingen" /
+"Communes
+municipales /
+communes
+mixtes"
+Art. A1-5 al. 1a,
+Tableau,
+"Reutigen" /
+"Communes
+municipales /
+communes
+mixtes"
 
 modifié
 
-13-37
+13-97
 
-13.11.2013
+06.11.2013
 
 01.01.2014
 
 modifié
 
-13-100
+13-97
+
+06.11.2013
+
+01.01.2014
+
+modifié
+
+13-97
 
 06.11.2013
 
@@ -2159,18 +2345,10 @@ modifié
 modifié
 
 13-97
-
-06.11.2013
-
-01.01.2014
-
-modifié
-
-13-97
-
-30
 
 411.21
+
+32
 
 Elément
 
@@ -2186,20 +2364,6 @@ Entrée en
 vigueur
 01.01.2014
 
-Art. A1-5 al. 1a,
-Tableau,
-"Amsoldingen" /
-"Communes
-municipales /
-communes
-mixtes"
-Art. A1-5 al. 1a,
-Tableau,
-"Reutigen" /
-"Communes
-municipales /
-communes
-mixtes"
 Art. A1-5 al. 4,
 Tableau,
 "Gadmen" /
@@ -2214,22 +2378,6 @@ Tableau,
 municipales /
 communes
 mixtes"
-
-modifié
-
-13-97
-
-06.11.2013
-
-01.01.2014
-
-modifié
-
-13-97
-
-06.11.2013
-
-01.01.2014
 
 modifié
 
