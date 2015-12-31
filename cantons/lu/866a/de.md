@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "866a"
 title: "Verordnung zum Gesetz über die Verbilligung von Prämien der Krankenversicherung"
 lang: "de"
-version: "2015-01-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/866a/versions/2547/show_as_json"
+version: "2016-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/866a/versions/2604/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11015"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>zum Gesetz über die Verbilligung von Prämien der Krankenversiche
 
 (Prämienverbilligungsverordnung)
 
-vom 12.12.1995 (Stand 01.01.2015)
+vom 12.12.1995 (Stand 01.01.2016)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -35,13 +35,13 @@ beschliesst:
 
 ###### § 2 \* Genereller Anspruch
 
-<sup>1</sup> Ein Anspruch auf Prämienverbilligung nach § 7 Absatz 1 des Gesetzes über die Verbilligung von Prämien der Krankenversicherung (Prämienverbilligungsgesetz) vom 24. Januar 1995 besteht, soweit die anrechenbaren Prämien das massgebende Einkommen um einen bestimmten Prozentsatz übersteigen. Dieser Prozentsatz beträgt mindestens 10 Prozent. Für jeden Franken des massgebenden Einkommens steigt er um 0,00021 Prozentpunkte an.
+<sup>1</sup> Ein Anspruch auf Prämienverbilligung nach § 7 Absatz 1 des Gesetzes über die Verbilligung von Prämien der Krankenversicherung (Prämienverbilligungsgesetz) vom 24. Januar 1995 besteht für das Jahr 2016, soweit die anrechenbaren Prämien das massgebende Einkommen um einen bestimmten Prozentsatz übersteigen. Dieser Prozentsatz beträgt mindestens 10 Prozent. Für jeden Franken des massgebenden Einkommens steigt er um 0,00020 Prozentpunkte an. \*
 
 ###### § 2a \* Prämienverbilligung für Kinder und junge Erwachsene
 
-<sup>1</sup> Die Eltern oder Elternteile, unter deren Obhut Kinder bis zum vollendeten 18. Lebensjahr leben, haben Anspruch auf die Verbilligung der anrechenbaren Prämien der Kinder um die Hälfte, sofern die persönlichen Voraussetzungen gemäss § 5 des Prämienverbilligungsgesetzes erfüllt sind und ihr massgebendes Einkommen im Sinn von § 7 Absätze 2–6 des Prämienverbilligungsgesetzes 75 000 Franken nicht übersteigt.
+<sup>1</sup> Die Eltern oder Elternteile, unter deren Obhut Kinder bis zum vollendeten 18. Lebensjahr leben, haben für das Jahr 2016 Anspruch auf die Verbilligung der anrechenbaren Prämien der Kinder um die Hälfte, sofern die persönlichen Voraussetzungen gemäss § 5 des Prämienverbilligungsgesetzes erfüllt sind und ihr massgebendes Einkommen im Sinn von § 7 Absätze 2–6 des Prämienverbilligungsgesetzes 75 000 Franken nicht übersteigt. \*
 
-<sup>2</sup> Die Prämien von jungen Erwachsenen bis zum vollendeten 25. Altersjahr werden um die Hälfte verbilligt, sofern diese die persönlichen Voraussetzungen gemäss § 5 des Prämienverbilligungsgesetzes erfüllen und eine mindestens sechs Monate dauernde Ausbildung absolvieren, welche einen Anspruch auf eine Ausbildungszulage gemäss dem Bundesgesetz über die Familienzulagen vom 24. März 2006[^2] begründet. Bei jungen Erwachsenen in Ausbildung, die bei ihren unterhaltspflichtigen Eltern wohnen, besteht der Anspruch auf eine hälftige Verbilligung der Prämien zudem nur, wenn das gemeinsame massgebende Einkommen im Sinn von § 7 Absätze 2–6 des Prämienverbilligungsgesetzes 75 000 Franken nicht übersteigt.
+<sup>2</sup> Die Prämien von jungen Erwachsenen bis zum vollendeten 25. Altersjahr werden für das Jahr 2016 um die Hälfte verbilligt, sofern diese die persönlichen Voraussetzungen gemäss § 5 des Prämienverbilligungsgesetzes erfüllen und eine mindestens sechs Monate dauernde Ausbildung absolvieren, welche einen Anspruch auf eine Ausbildungszulage gemäss dem Bundesgesetz über die Familienzulagen vom 24. März 2006[^2] begründet. Bei jungen Erwachsenen in Ausbildung, die bei ihren unterhaltspflichtigen Eltern wohnen, besteht der Anspruch auf eine hälftige Verbilligung der Prämien zudem nur, wenn das gemeinsame massgebende Einkommen im Sinn von § 7 Absätze 2–6 des Prämienverbilligungsgesetzes 75 000 Franken nicht übersteigt. \*
 
 ###### § 2b \* Leistungen bei mehreren Ansprüchen
 
@@ -51,7 +51,7 @@ beschliesst:
 
 ###### § 3 \* Anrechenbare Prämien
 
-<sup>1</sup> Zur Berechnung des Anspruchs auf Prämienverbilligung gelten in den einzelnen Prämienregionen die folgenden Richtprämien pro Jahr in Franken: \*
+<sup>1</sup> Zur Berechnung des Anspruchs auf Prämienverbilligung für das Jahr 2016 gelten in den einzelnen Prämienregionen die folgenden Richtprämien pro Jahr in Franken: \*
 
 - a. Prämienregion 1:
   -  Erwachsene
@@ -160,10 +160,23 @@ K 1995 3554 | G 1995 502
 | § 1 | 14.05.2002 | 01.06.2002 | geändert | G 2002 142 |
 | Titel 2 | 28.11.2006 | 01.01.2007 | geändert | G 2006 358 |
 | § 2 | 09.12.2014 | 01.01.2015 | geändert | G 2014 416 |
+| § 2 Abs. 1 | 15.12.2015 | 01.01.2016 | geändert | G 2015 373 |
 | § 2a | 09.12.2014 | 01.01.2015 | geändert | G 2014 416 |
+| § 2a Abs. 1 | 15.12.2015 | 01.01.2016 | geändert | G 2015 373 |
+| § 2a Abs. 2 | 15.12.2015 | 01.01.2016 | geändert | G 2015 373 |
 | § 2b | 28.11.2006 | 01.01.2007 | eingefügt | G 2006 358 |
 | § 3 | 17.11.2009 | 01.01.2010 | geändert | G 2009 382 |
 | § 3 Abs. 1 | 09.12.2014 | 01.01.2015 | geändert | G 2014 416 |
+| § 3 Abs. 1 | 15.12.2015 | 01.01.2016 | geändert | G 2015 373 |
+| § 3 Abs. 1, a., 1. | 15.12.2015 | 01.01.2016 | geändert | G 2015 373 |
+| § 3 Abs. 1, a., 2. | 15.12.2015 | 01.01.2016 | geändert | G 2015 373 |
+| § 3 Abs. 1, a., 3. | 15.12.2015 | 01.01.2016 | geändert | G 2015 373 |
+| § 3 Abs. 1, b., 1. | 15.12.2015 | 01.01.2016 | geändert | G 2015 373 |
+| § 3 Abs. 1, b., 2. | 15.12.2015 | 01.01.2016 | geändert | G 2015 373 |
+| § 3 Abs. 1, b., 3. | 15.12.2015 | 01.01.2016 | geändert | G 2015 373 |
+| § 3 Abs. 1, c., 1. | 15.12.2015 | 01.01.2016 | geändert | G 2015 373 |
+| § 3 Abs. 1, c., 2. | 15.12.2015 | 01.01.2016 | geändert | G 2015 373 |
+| § 3 Abs. 1, c., 3. | 15.12.2015 | 01.01.2016 | geändert | G 2015 373 |
 | § 3a | 11.06.2013 | 01.07.2013 | eingefügt | G 2013 276 |
 | § 3b | 11.06.2013 | 01.07.2013 | eingefügt | G 2013 276 |
 | § 4 | 12.12.2000 | 01.01.2001 | Titel geändert | G 2000 430 |
@@ -218,6 +231,19 @@ K 1995 3554 | G 1995 502
 | 09.12.2014 | 01.01.2015 | § 2 | geändert | G 2014 416 |
 | 09.12.2014 | 01.01.2015 | § 2a | geändert | G 2014 416 |
 | 09.12.2014 | 01.01.2015 | § 3 Abs. 1 | geändert | G 2014 416 |
+| 15.12.2015 | 01.01.2016 | § 2 Abs. 1 | geändert | G 2015 373 |
+| 15.12.2015 | 01.01.2016 | § 2a Abs. 1 | geändert | G 2015 373 |
+| 15.12.2015 | 01.01.2016 | § 2a Abs. 2 | geändert | G 2015 373 |
+| 15.12.2015 | 01.01.2016 | § 3 Abs. 1 | geändert | G 2015 373 |
+| 15.12.2015 | 01.01.2016 | § 3 Abs. 1, a., 1. | geändert | G 2015 373 |
+| 15.12.2015 | 01.01.2016 | § 3 Abs. 1, a., 2. | geändert | G 2015 373 |
+| 15.12.2015 | 01.01.2016 | § 3 Abs. 1, a., 3. | geändert | G 2015 373 |
+| 15.12.2015 | 01.01.2016 | § 3 Abs. 1, b., 1. | geändert | G 2015 373 |
+| 15.12.2015 | 01.01.2016 | § 3 Abs. 1, b., 2. | geändert | G 2015 373 |
+| 15.12.2015 | 01.01.2016 | § 3 Abs. 1, b., 3. | geändert | G 2015 373 |
+| 15.12.2015 | 01.01.2016 | § 3 Abs. 1, c., 1. | geändert | G 2015 373 |
+| 15.12.2015 | 01.01.2016 | § 3 Abs. 1, c., 2. | geändert | G 2015 373 |
+| 15.12.2015 | 01.01.2016 | § 3 Abs. 1, c., 3. | geändert | G 2015 373 |
 
 [^1]: SRL Nr. 866. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 [^2]: SR 836.2
