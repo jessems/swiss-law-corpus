@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "550.1"
 title: "Polizeigesetz"
 lang: "de"
-version: "2013-03-01"
-source: "https://www.lexfind.ch/tolv/132741/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/132743/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23646"
 format: "pdf"
 ---
@@ -45,7 +45,7 @@ c. Abwehr von unmittelbar drohenden Gefahren für Menschen,
 Tiere, Umwelt und Gegenstände sowie zur Beseitigung entsprechender Störungen.
 3 Stellt sie dabei strafbare Handlungen fest, ermittelt sie nach
 Art. 306 f. StPO13.18
-1. 1. 15 - 87
+1. 1. 16 - 91
 
 1
 
@@ -140,7 +140,7 @@ a. die Gefahr nur durch sofortigen Einsatz unmittelbaren Zwangs
 abgewendet werden kann oder
 b. es offensichtlich ist, dass der Einsatz unmittelbaren Zwangs bevorsteht.
 
-1. 1. 15 - 87
+1. 1. 16 - 91
 
 3
 
@@ -225,8 +225,9 @@ die Abklärungen gemäss Abs. 1 vor Ort nicht eindeutig oder nur mit
 erheblichen Schwierigkeiten vorgenommen werden können oder
 wenn zweifelhaft ist, ob die Angaben richtig oder die Ausweis- und
 Bewilligungspapiere echt sind.
+4 Die Beherbergungsbetriebe führen eine Gästekontrolle und stellen Meldescheine aus. Diese sind der Polizei zum Zweck der Identitätsfeststellung zur Verfügung zu stellen.21
 
-1. 1. 15 - 87
+1. 1. 16 - 91
 
 5
 
@@ -234,7 +235,7 @@ Bewilligungspapiere echt sind.
 
 Polizeigesetz (PolG)
 
-4 Die Polizei darf die zur Identifikation von Personen erforderlichen Angaben in den Meldescheinen der Gästekontrolle von Beherbergungsbetrieben zur Gefahrenabwehr, zur Strafverfolgung und zur
+5 Die Polizei darf die zur Identifikation von Personen erforderlichen Angaben in den Meldescheinen der Gästekontrolle von Beherbergungsbetrieben zur Gefahrenabwehr, zur Strafverfolgung und zur
 Vollstreckung von Strafurteilen elektronisch abrufen sowie systematisch und automatisiert in den für die Fahndung bestimmten polizeilichen Systemen überprüfen. Der Regierungsrat regelt das Nähere.18
 
 Erkennungsdienstliche
@@ -316,7 +317,7 @@ behörde (KESB) angeordneten Aufsicht entzieht,
 Personen
 b. an Orten aufhält, wo ihr eine Gefahr für ihre körperliche, sexuelle
 oder psychische Integrität droht.
-1. 1. 15 - 87
+1. 1. 16 - 91
 
 7
 
@@ -407,7 +408,7 @@ und der Abschluss von Scheingeschäften und Testkäufen.
 Legende ausstatten. Herstellung, Veränderung und Gebrauch von amtlichen Dokumenten wie Pässe, Identitätskarten und Führerausweise
 bedürfen der Genehmigung durch das Zwangsmassnahmengericht.
 
-1. 1. 15 - 87
+1. 1. 16 - 91
 
 9
 
@@ -495,7 +496,7 @@ vorgenommen, es sei denn, die Massnahme ertrage keinen Aufschub.
 3 Für weitergehende körperliche Untersuchungen beauftragt die
 Polizei eine Ärztin oder einen Arzt oder anderes medizinisches Fachpersonal.
 
-1. 1. 15 - 87
+1. 1. 16 - 91
 
 11
 
@@ -585,7 +586,7 @@ In dringenden Fällen kann von der Androhung abgesehen werden.
 2 Die Rückgabe kann von der Zahlung der Kosten abhängig
 gemacht werden.
 
-1. 1. 15 - 87
+1. 1. 16 - 91
 
 13
 
@@ -668,7 +669,7 @@ Hilfskräfte eine persönliche Haftung zur Folge, so werden sie gemäss
 § 28 des Haftungsgesetzes vom 14. September 19694 wie bei Einsätzen
 im Kanton Zürich schadlos gehalten.
 
-1. 1. 15 - 87
+1. 1. 16 - 91
 
 15
 
@@ -749,7 +750,7 @@ und Informa2 Das System dient den beteiligten Polizeien bei der Erfüllung ihrer
 gesetzlichen Aufgaben zur Dokumentation des polizeilichen Handelns,
 zum Informations- und Datenaustausch, zur gemeinsamen Datenhaltung und zu statistischen Erhebungen.
 
-1. 1. 15 - 87
+1. 1. 16 - 91
 
 17
 
@@ -832,7 +833,7 @@ a. am Tier, am Fahrzeug oder am sonstigen Gegenstand berechtigt ist
 oder
 b. die polizeiliche Massnahme verursacht hat.
 
-1. 1. 15 - 87
+1. 1. 16 - 91
 
 19
 
@@ -898,6 +899,8 @@ seit 1. März 2013.
 seit 1. März 2013.
 20 Aufgehoben durch Urteil des Bundesgerichts vom 1. Oktober 2014 (1C_653/
 2012) (OS 69, 476).
-1. 1. 15 - 87
+21 Eingefügt durch Gesetz über das Meldewesen und die Einwohnerregister vom
+11. Mai 2015 (OS 70, 407; ABl 2014-10-31). In Kraft seit 1. Januar 2016.
+1. 1. 16 - 91
 
 21
