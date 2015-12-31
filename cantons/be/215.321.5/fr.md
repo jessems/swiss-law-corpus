@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "215.321.5"
 title: "Verordnung über das Grundstückdateninformationssystem"
 lang: "fr"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/121132/fr"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/121145/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21888"
 format: "pdf"
 ---
@@ -16,11 +16,11 @@ format: "pdf"
 Ordonnance
 concernant le système d'information sur les données relatives aux
 immeubles (Ordonnance GRUDIS)
-du 18.12.2002 (état au 01.01.2014)
+du 18.12.2002 (état au 01.01.2016)
 
 Le Conseil-exécutif du canton de Berne,
 vu les articles 27 à 30 de l’ordonnance du Conseil fédéral du 23 septembre
-2011 sur le registre foncier (ORF) 1), les articles 25, 34 et 36 de l'ordonnance du
+2011 sur le registre foncier (ORF)1), les articles 25, 34 et 36 de l'ordonnance du
 Conseil fédéral du 18 novembre 1992 sur la mensuration officielle (OMO) 2),
 l'article 46, alinéa 2, lettre c de la loi du 15 janvier 1996 sur la mensuration
 officielle (LMO)3), et les articles 155 et 215 de la loi du 21 mai 2000 sur les
@@ -64,9 +64,9 @@ RSB 661.11
 03-15
 2)
 
-2
-
 215.321.5
+
+2
 
 b
 
@@ -89,8 +89,8 @@ Le maître des données de l'Evaluation officielle et de la Gestion centrale des
 personnes est la Direction des finances.
 2
 
-Les maîtres des données de la Mensuration officielle sont les communes ou la
-Direction des travaux publics, des transports et de l'énergie.
+Les maîtres des autres géodonnées sont les communes ou la Direction des
+travaux publics, des transports et de l'énergie. *
 3
 
 Le maître des données du registre foncier est la Direction de la justice, des
@@ -140,8 +140,8 @@ Art. 11
 Accès aux données
 1
 Les autorités n'ont accès qu'aux données qui leur sont nécessaires pour
-accomplir leurs tâches légales. L'étendue des droits d'accès est déterminée par
-les bases légales applicables dans chaque cas.
+accomplir leurs tâches légales. L'étendue des droits d'accès est déterminée
+par les bases légales applicables dans chaque cas.
 Art. 11a * Banques et institutions assimilées *
 1
 Les banques soumises au droit suisse de la protection des données qui ont
@@ -163,8 +163,8 @@ institutions de formation comparables peuvent se voir accorder un droit d’acc�
 principales indications relatives au projet de recherche, son étendue
 géographique et son calendrier. Elle doit indiquer en outre, motifs à l’appui,
 quelles sont les données au sens de l’annexe 1 de la présente ordonnance
-auxquelles un accès est nécessaire. L’article 15 de la loi cantonale du 19 février
-1986 sur la protection des données (LCPD)2) est réservé.
+auxquelles un accès est nécessaire. L’article 15 de la loi cantonale du 19
+février 1986 sur la protection des données (LCPD)2) est réservé.
 2
 
 Un droit d’accès à GRUDIS peut être accordé sur requête à des autorités
@@ -177,29 +177,27 @@ Les requêtes doivent être adressées au service désigné à l’article 15.
 Art. 12
 Procédure d'appel
 1
-Les autorités compétentes peuvent accéder aux données de GRUDIS par une
-procédure d’appel pour
+Les autorités compétentes peuvent accéder aux données de GRUDIS par
+une procédure d’appel pour
 a*
 1)
 2)
 
-la tenue des registres, la taxation et la perception des impôts ainsi que des
-redevances,
+la tenue des registres, la taxation et la perception des impôts ainsi que
+des redevances,
 
 RS 952.0
 RSB 152.04
 
+215.321.5
+b*
+
 4
 
-215.321.5
-
-b*
-c*
-d*
-
-la mise en place et l’exploitation d’un système d’information géographique,
-la tenue du registre foncier et sa surveillance,
-le premier relevé, le renouvellement, la mise à jour et l’entretien de la
+la mise en place et l’exploitation d’un système d’information
+géographique,
+c * la tenue du registre foncier et sa surveillance,
+d * le premier relevé, le renouvellement, la mise à jour et l’entretien de la
 mensuration officielle, et la surveillance en la matière,
 e * l’assurance immobilière obligatoire,
 f * l’aménagement aux plans cantonal, régional et local,
@@ -213,7 +211,7 @@ de l’environnement et de la protection de la nature,
 k * l’accomplissement de tâches de police au sens de l’article 1, alinéa 1,
 lettres a à e et alinéa 2 de la loi du 8 juin 1997 sur la police (LPol) 1),
 l * l’accomplissement de tâches au sens de la loi fédérale du 11 avril 1889
-sur la poursuite pour dettes et la faillite (LP)2) et de l’ordonnance du
+sur la poursuite pour dettes et la faillite (LP) 2) et de l’ordonnance du
 Tribunal fédéral du 23 avril 1920 sur la réalisation forcée des immeubles
 (ORFI)3),
 m * l’appréciation de demandes en rapport avec la loi fédérale du 4 octobre
@@ -248,20 +246,23 @@ RS 831.40
 
 t*
 
-la fixation et le versement de prestations au sens de la loi du 27 novembre
-2008 portant introduction de la loi fédérale sur les prestations
-complémentaires à l’AVS et à l’AI (LiLPC)6),
+la fixation et le versement de prestations au sens de la loi du 27
+novembre 2008 portant introduction de la loi fédérale sur les prestations
+complémentaires à l’AVS et à l’AI (LiLPC)2),
 u * la réception d’actes concernant des immeubles bernois par des notaires
 inscrits au registre des notaires du canton de Berne,
 v * l’accomplissement des tâches de gestion du patrimoine prévues par le
 droit de la protection de l’enfant et de l’adulte, conformément au Code civil
-suisse (CCS)3), à la loi du 1er février 2012 sur la protection de l’enfant et de
-l’adulte (LPEA)4) et à l’ordonnance du Conseil fédéral du 4 juillet 2012 sur
-la gestion du patrimoine dans le cadre d’une curatelle ou d’une tutelle
+suisse (CCS)3), à la loi du 1er février 2012 sur la protection de l’enfant et
+de l’adulte (LPEA)4) et à l’ordonnance du Conseil fédéral du 4 juillet 2012
+sur la gestion du patrimoine dans le cadre d’une curatelle ou d’une tutelle
 (OGPCT)5),
 w * l’accomplissement du mandat d’examen et de conseil du Contrôle des
 finances défini aux articles 15 à 17 de la loi cantonale du 1 er décembre
 1999 sur le Contrôle des finances (LCCF)6).
+x * l’exécution de la loi fédérale du 4 octobre 1974 encourageant la
+construction et l’accession à la propriété de logements (LCAP) 7) et de la
+loi du 7 février 1978 concernant l’amélioration de l’offre de logements 8).
 2
 Les autorités du canton et des communes dont l’activité n’est pas mentionnée
 à l’alinéa 1 peuvent demander l’attribution du profil d’utilisateur 11 (annexe 1). *
@@ -285,22 +286,25 @@ techniques. *
 Un profil individuel est établi pour les tiers au sens de l’article 11b, qui ne
 donne accès qu’aux données directement nécessaires à la réalisation du but
 invoqué. *
-
-6)
+2)
 3)
 4)
 5)
 6)
+7)
+8)
 
 RSB 841.31
 RS 210
 RSB 213.316
 RS 211.223.11
 RSB 622.1
-
-6
+RS 843
+RSB 854.1
 
 215.321.5
+
+6
 
 Art. 13a * Communes
 1
@@ -321,10 +325,9 @@ collaboratrices *
 1
 Les autorités au sens de l’article 2, alinéa 2 ainsi que les tiers au sens des
 articles 11a et 11b demandent l’accès à GRUDIS pour leurs collaborateurs et
-collaboratrices à l’Office de gestion et de surveillance, à l’Office d’informatique
-et d’organisation ou à l’Office de l’information géographique. La demande doit
-porter la signature de l’autorité requérante ou du tiers, ainsi que du
-collaborateur ou de la collaboratrice. *
+collaboratrices à l’Office de gestion et de surveillance, ou à l’Office de
+l’information géographique. La demande doit porter la signature de l’autorité
+requérante ou du tiers, ainsi que du collaborateur ou de la collaboratrice. *
 2
 
 L’office compétent au sens de l’alinéa 1 examine la demande et attribue le
@@ -337,14 +340,14 @@ radiation. *
 4
 
 Les opérations techniques de validation des profils d'utilisateurs accordés et
-de radiation dans l'administration des utilisateurs ressortissent à l'Office
-d’informatique et d’organisation. *
+de radiation dans l'administration des utilisateurs ressortissent à l'Office de
+gestion et de surveillance. *
 5
 
-L’Office d’informatique et d’organisation tient un répertoire qui renseigne en
-tout temps sur les utilisateurs et utilisatrices ainsi que sur leurs profils. Les
-données des anciens utilisateurs et utilisatrices sont conservées pendant au
-moins deux ans. *
+L’Office de gestion et de surveillance tient un répertoire qui renseigne en tout
+temps sur les utilisateurs et utilisatrices ainsi que sur leurs profils. Les données
+des anciens utilisateurs et utilisatrices sont conservées pendant au moins deux
+ans. *
 Art. 15
 Décision
 1
@@ -359,8 +362,8 @@ gestion et de surveillance rend une décision. *
 
 2
 
-La décision mentionne au moins la base légale applicable, l’utilisation qui sera
-faite des données, les profils d’utilisateur attribués aux collaborateurs et
+La décision mentionne au moins la base légale applicable, l’utilisation qui
+sera faite des données, les profils d’utilisateur attribués aux collaborateurs et
 collaboratrices de l’autorité requérante ainsi que l’émolument au sens de
 l’article 18. Elle fait en outre référence aux devoirs ayant trait à l’organisation et
 aux conséquences d’une utilisation abusive des données. Pour le reste, la
@@ -405,9 +408,9 @@ applicables par analogie.
 
 RSB 155.21
 
-8
-
 215.321.5
+
+8
 
 5 Emoluments
 Art. 18
@@ -428,8 +431,9 @@ Art. T1-1 *
 L'émolument de 2007 dû par les communes pour l'accès à GRUDIS est
 calculé en application de la présente modification à condition que cela soit plus
 favorable pour la commune. Dans le cas contraire, l'émolument de 2007 est
-déterminé conformément à l'ancien droit, pour autant que le droit d'accès ait été
-accordé à la commune avant l'entrée en vigueur de la présente modification.
+déterminé conformément à l'ancien droit, pour autant que le droit d'accès ait
+été accordé à la commune avant l'entrée en vigueur de la présente
+modification.
 
 Berne, le 18 décembre 2002
 
@@ -667,7 +671,7 @@ modifié
 07-75 | 07-94
 07-75 | 07-94
 
-10
+215.321.5
 Décision
 20.06.2007
 20.06.2007
@@ -714,7 +718,7 @@ Décision
 24.03.2010
 27.10.2010
 
-215.321.5
+10
 Entrée en
 vigueur
 01.09.2007
@@ -933,6 +937,13 @@ Décision
 23.10.2013
 23.10.2013
 23.10.2013
+21.10.2015
+21.10.2015
+21.10.2015
+21.10.2015
+21.10.2015
+11.11.2015
+11.11.2015
 
 215.321.5
 Entrée en
@@ -965,6 +976,13 @@ vigueur
 01.01.2014
 01.01.2014
 01.01.2014
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 
 Elément
 
@@ -1000,6 +1018,13 @@ Annexe 2
 Art. 12 al. 1, v
 Art. 12 al. 1, w
 Annexe 2
+Art. 12 al. 1, x
+Art. 14 al. 1
+Art. 14 al. 4
+Art. 14 al. 5
+Annexe 2
+Art. 4 al. 2
+Annexe 1
 
 modifié
 modifié
@@ -1029,6 +1054,13 @@ Contenu modifié
 introduit
 introduit
 Contenu modifié
+introduit
+modifié
+modifié
+modifié
+Contenu modifié
+modifié
+Contenu modifié
 
 12-22 | 12-25
 12-22 | 12-25
@@ -1058,10 +1090,17 @@ Contenu modifié
 13-85 | 14-13
 13-85 | 14-13
 13-85 | 14-13
-
-12
+15-82
+15-82
+15-82
+15-82
+15-82
+15-95
+15-95
 
 215.321.5
+
+12
 
 Tableau des modifications par disposition
 Elément
@@ -1078,6 +1117,7 @@ Art. 2 al. 2, d
 Art. 2 al. 3
 Art. 3
 Art. 3
+Art. 4 al. 2
 Art. 6
 Art. 6
 Art. 7
@@ -1108,7 +1148,6 @@ Art. 12 al. 1, n
 Art. 12 al. 1, o
 Art. 12 al. 1, o
 Art. 12 al. 1, p
-Art. 12 al. 1, p
 
 18.12.2002
 25.01.2012
@@ -1120,6 +1159,7 @@ Art. 12 al. 1, p
 27.10.2004
 20.06.2007
 25.01.2012
+11.11.2015
 20.06.2007
 25.01.2012
 27.10.2004
@@ -1150,7 +1190,6 @@ Art. 12 al. 1, p
 27.10.2004
 20.06.2007
 27.10.2004
-20.06.2007
 
 Entrée en
 vigueur
@@ -1164,6 +1203,7 @@ vigueur
 01.01.2005
 01.09.2007
 01.04.2012
+01.01.2016
 01.09.2007
 01.04.2012
 01.01.2005
@@ -1194,7 +1234,6 @@ vigueur
 01.01.2005
 01.09.2007
 01.01.2005
-01.09.2007
 
 Modification
 
@@ -1210,6 +1249,7 @@ introduit
 abrogé
 modifié
 abrogé
+modifié
 modifié
 abrogé
 modifié
@@ -1240,7 +1280,6 @@ modifié
 introduit
 modifié
 introduit
-modifié
 
 03-15
 12-22 | 12-25
@@ -1252,6 +1291,7 @@ modifié
 04-93 | 05-51
 07-75 | 07-94
 12-22 | 12-25
+15-95
 07-75 | 07-94
 12-22 | 12-25
 04-93 | 05-51
@@ -1282,7 +1322,6 @@ modifié
 04-93 | 05-51
 07-75 | 07-94
 04-93 | 05-51
-07-75 | 07-94
 
 13
 
@@ -1292,6 +1331,7 @@ Elément
 
 Décision
 
+Art. 12 al. 1, p
 Art. 12 al. 1, q
 Art. 12 al. 1, q
 Art. 12 al. 1, r
@@ -1305,6 +1345,7 @@ Art. 12 al. 1, u
 Art. 12 al. 1, u
 Art. 12 al. 1, v
 Art. 12 al. 1, w
+Art. 12 al. 1, x
 Art. 12 al. 2
 Art. 12 al. 2
 Art. 13 al. 1
@@ -1323,20 +1364,19 @@ Art. 14 al. 1
 Art. 14 al. 1
 Art. 14 al. 1
 Art. 14 al. 1
+Art. 14 al. 1
 Art. 14 al. 2
 Art. 14 al. 2
 Art. 14 al. 2
 Art. 14 al. 2
 Art. 14 al. 3
 Art. 14 al. 3
+Art. 14 al. 4
 Art. 14 al. 4
 Art. 14 al. 4
 Art. 14 al. 5
-Art. 15 al. 1
-Art. 15 al. 1
-Art. 15 al. 1
-Art. 15 al. 2
 
+20.06.2007
 27.10.2004
 20.06.2007
 27.10.2004
@@ -1350,6 +1390,7 @@ Art. 15 al. 2
 20.06.2007
 23.10.2013
 23.10.2013
+21.10.2015
 20.06.2007
 14.10.2009
 27.10.2004
@@ -1368,6 +1409,7 @@ Art. 15 al. 2
 20.06.2007
 25.01.2012
 17.10.2012
+21.10.2015
 27.10.2004
 20.06.2007
 14.10.2009
@@ -1376,14 +1418,12 @@ Art. 15 al. 2
 17.10.2012
 27.10.2004
 20.06.2007
+21.10.2015
 20.06.2007
-27.10.2004
-14.10.2009
-17.10.2012
-27.10.2004
 
 Entrée en
 vigueur
+01.09.2007
 01.01.2005
 01.09.2007
 01.01.2005
@@ -1397,6 +1437,7 @@ vigueur
 01.09.2007
 01.01.2014
 01.01.2014
+01.01.2016
 01.09.2007
 01.01.2010
 01.01.2005
@@ -1415,6 +1456,7 @@ vigueur
 01.09.2007
 01.04.2012
 01.01.2013
+01.01.2016
 01.01.2005
 01.09.2007
 01.01.2010
@@ -1423,17 +1465,13 @@ vigueur
 01.01.2013
 01.01.2005
 01.09.2007
+01.01.2016
 01.09.2007
-01.01.2005
-01.01.2010
-01.01.2013
-01.01.2005
 
 Modification
 
 Référence ROB
 
-introduit
 modifié
 introduit
 modifié
@@ -1441,9 +1479,12 @@ introduit
 modifié
 introduit
 modifié
+introduit
+modifié
 modifié
 introduit
 modifié
+introduit
 introduit
 introduit
 introduit
@@ -1475,9 +1516,8 @@ modifié
 modifié
 modifié
 modifié
-modifié
-introduit
 
+07-75 | 07-94
 04-93 | 05-51
 07-75 | 07-94
 04-93 | 05-51
@@ -1491,6 +1531,7 @@ introduit
 07-75 | 07-94
 13-85 | 14-13
 13-85 | 14-13
+15-82
 07-75 | 07-94
 09-118 | 10-14
 04-93 | 05-51
@@ -1509,6 +1550,7 @@ introduit
 07-75 | 07-94
 12-22 | 12-25
 12-86 | 13-4
+15-82
 04-93 | 05-51
 07-75 | 07-94
 09-118 | 10-14
@@ -1517,20 +1559,22 @@ introduit
 12-86 | 13-4
 04-93 | 05-51
 07-75 | 07-94
+15-82
 07-75 | 07-94
-04-93 | 05-51
-09-118 | 10-14
-12-86 | 13-4
-04-93 | 05-51
-
-14
 
 215.321.5
+
+14
 
 Elément
 
 Décision
 
+Art. 14 al. 5
+Art. 15 al. 1
+Art. 15 al. 1
+Art. 15 al. 1
+Art. 15 al. 2
 Art. 15 al. 2
 Art. 15 al. 2
 Art. 15 al. 2
@@ -1551,6 +1595,8 @@ Art. T1-1
 Annexe 1
 Annexe 1
 Annexe 1
+Annexe 1
+Annexe 2
 Annexe 2
 Annexe 2
 Annexe 2
@@ -1560,6 +1606,11 @@ Annexe 2
 Annexe 2
 Annexe 2
 
+21.10.2015
+27.10.2004
+14.10.2009
+17.10.2012
+27.10.2004
 20.06.2007
 14.10.2009
 17.10.2012
@@ -1580,6 +1631,7 @@ Annexe 2
 27.10.2004
 25.01.2012
 17.10.2012
+11.11.2015
 27.10.2004
 29.10.2008
 24.03.2010
@@ -1588,9 +1640,15 @@ Annexe 2
 17.10.2012
 04.09.2013
 23.10.2013
+21.10.2015
 
 Entrée en
 vigueur
+01.01.2016
+01.01.2005
+01.01.2010
+01.01.2013
+01.01.2005
 01.09.2007
 01.01.2010
 01.01.2013
@@ -1611,6 +1669,7 @@ vigueur
 01.01.2005
 01.04.2012
 01.01.2013
+01.01.2016
 01.01.2005
 01.01.2009
 01.06.2010
@@ -1619,6 +1678,7 @@ vigueur
 01.01.2013
 01.01.2014
 01.01.2014
+01.01.2016
 
 Modification
 
@@ -1627,6 +1687,11 @@ Référence ROB
 modifié
 modifié
 modifié
+modifié
+introduit
+modifié
+modifié
+modifié
 introduit
 abrogé
 introduit
@@ -1641,6 +1706,8 @@ introduit
 modifié
 introduit
 introduit
+Contenu modifié
+Contenu modifié
 Contenu modifié
 Contenu modifié
 Contenu modifié
@@ -1653,6 +1720,11 @@ Contenu modifié
 Contenu modifié
 Contenu modifié
 
+15-82
+04-93 | 05-51
+09-118 | 10-14
+12-86 | 13-4
+04-93 | 05-51
 07-75 | 07-94
 09-118 | 10-14
 12-86 | 13-4
@@ -1673,6 +1745,7 @@ Contenu modifié
 04-93 | 05-51
 12-22 | 12-25
 12-86 | 13-4
+15-95
 04-93 | 05-51
 08-125
 10-31
@@ -1681,13 +1754,14 @@ Contenu modifié
 12-86 | 13-4
 13-72
 13-85 | 14-13
+15-82
 
 1
 
 215.321.5-A1
 
 Annexe 1 à l'article 13
-(état au 01.01.2013)
+(état au 01.01.2016)
 
 Profils des utilisateurs
 Droits:
@@ -1717,202 +1791,334 @@ la Gestion centrale des personnes (GCP) et de l'Evaluation officielle.
 3.4
 3.5
 3.6
+
+1
+
+Profils
+Affichage des données du registre foncier
+Propriété
+Immeubles dépendants
+Servitudes
+Charges foncières
+Droits de gage immobilier
+Annotations
+Mentions
+Pièce justificative, date, titre de droit
+Pièces justificatives du registre foncier
+Description des affaires en cours de traitement
+Toutes les données du registre foncier concernant
+une affaire en cours de traitement
+Toutes les données du registre foncier concernant
+une affaire terminée
+Inscriptions historiques
+Autres géodonnées
+Géodonnées au sens de l’article 2, alinéas 1 à 3
+OCGéo 1
+Affichage des données de l'Evaluation officielle
+Valeur officielle (totale) par immeuble [dans la vue
+d'ensemble]
+Détails sur la valeur officielle (totale) par immeuble
+Détails sur la valeur officielle par objet
+Mention des composantes de la valeur de rendement
+[dans la vue d'ensemble et dans la vue détaillée]
+Contribuable (propriétaire) [dans la vue d'ensemble]
+Détails sur le ou la propriétaire et sur la personne
+assumant la représentation, le cas échéant, à l'égard
+de l'Intendance des impôts
+
+1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18
+X X X X X X X X X X
+X X X X X X X X X X
+X X X X X X X X X X
+X X X X X X X X X X
+X
+X
+X X X
+X
+X X X X X X X X X X
+X X X X X X X X X X
+X
+X
+X X X X X X X X X X
+X
+
+X
+
+X
+X
+X
+X
+
+X
+
+X
+X
+X
+X
+X
+X
+X
+X
+
+X
+X
+X
+X
+X
+X
+X
+X
+
+X
+X
+X
+X
+X
+X
+X
+X
+
+X
+X
+X
+X
+X
+X
+X
+X
+
+X
+X
+X
+X
+X
+X
+X
+X
+
+X
+X
+X
+X
+
+X
+
+X X X X X
+
+X
+
+X
+
+X X X X
+
+X
+
+X
+
+X X X X X X
+
+X X X X
+
+X
+
+X
+
+X
+
+X X
+
+X X X X X X X X X X X
+
+X X X X X X
+
+X X X X X X X X
+
+X X
+
+X X X X X
+
+X X X X X X X X
+X X X X X X X
+
+X X
+
+X X X X X
+X X X X
+
+X X X X X X X X
+
+X X
+
+X X X X X
+
+X X X X X X
+
+X
+
+X
+
+X X
+
+X X X X X X
+
+X
+
+X
+
+X X
+
+Ordonnance cantonale du 11 novembre 2015 sur la géoinformation (RSB 215.341.2)
+
+2
+Profils
+Détails sur l'usufruitier ou l'usufruitière
+Parts ou quotes-parts d'immeubles dominants
+Affichage de données de la GCP
+Date de naissance
+Données personnelles de la GCP et du registre
+4.2
+foncier
+4.3
+Numéro GCP
+5.
+Masques et critères de recherche
+5.1
+Registre des immeubles
+5.2
+Registre des droits d'alpage
+5.3
+Registre des bâtiments/rues
+Indication de domaines de recherche dans le registre
+5.4
+des immeubles, des bâtiments et des rues
+5.5
+Registre des propriétaires
+Registre des droits (servitudes, annotations et men5.6
+tions, charges foncières, droits distincts et permanents)
+Recherche de droits de gage immobilier dans le
+5.6.1
+registre des droits
+Registre des autres bénéficiaires (en raison de
+servitudes/charges foncières, annotations et men5.7
+tions)
+5.8
+Registre des créanciers
+Registre de recherche élargi (seulement pour les
+immeubles des collectivités pour lesquelles l'autorité
+5.9
+est compétente)
+5.10 Registre nominatif de la GCP
+5.11 Avis de mutation
+Recherche d'affaires du registre foncier entrées en
+5.12
+force
+Recherche d'affaires du registre foncier en cours de
+5.12.1
+traitement
+5.13 Opérations du ou de la géomètre
+Droits exclusifs de l'Evaluation officielle dans le
+5.14
+registre des immeubles
 3.7
 3.8
 4.
 4.1
 
-Profils
-1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18
-Affichage des données du registre foncier
-Propriété
-X X X X X X X X X X X
-X X X X X X
-Immeubles dépendants
-X X X X X X X X X X X
-X X X X X X
-Servitudes
-X X X X X X X X X X X
-X X X X X X
-Charges foncières
-X X X X X X X X X X X
-X X X X X X
-Droits de gage immobilier
-X
-X
-X X X X X
-Annotations
-X X X
-X
-X X X X X
-Mentions
-X X X X X X X X X X
-X X X X X
-Pièce justificative, date, titre de droit
-X X X X X X X X X X
-X X X X X X
-Pièces justificatives du registre foncier
-X
-X
-Description des affaires en cours de traitement
-X X X X X X X X X X X
-X X X X X
-Toutes les données du registre foncier concernant
-X
-X
-X
-X
-une affaire en cours de traitement
-Toutes les données du registre foncier concernant
-X X X X X X
-X X X X X X
-une affaire terminée
-Inscriptions historiques
-X X X X X X
-X
-X X
-Affichage des données de la Mensuration officielle
-Données de la Mensuration officielle
-X X X X X X X X X X X
-X X X X X X
-Affichage des données de l'Evaluation officielle
-Valeur officielle (totale) par immeuble [dans la vue
-X X X X X X X X
-X X
-X X X X X
-d'ensemble]
-Détails sur la valeur officielle (totale) par immeuble
-X X X X X X X X
-X X
-X X X X X
-Détails sur la valeur officielle par objet
-X X X X X X X
-X X X X
-Mention des composantes de la valeur de rendement
-X X X X X X X X
-X X
-X X X X X
-[dans la vue d'ensemble et dans la vue détaillée]
-Contribuable (propriétaire) [dans la vue d'ensemble] X X X X X X X
-X
-X X
-Détails sur le ou la propriétaire et sur la personne
-assumant la représentation, le cas échéant, à l'égard X X X X X X X
-X
-X X
-de l'Intendance des impôts
-Détails sur l'usufruitier ou l'usufruitière
-X X X X X X X
-X
-X X
-Parts ou quotes-parts d'immeubles dominants
-X X X X X X
-X
-X X
-Affichage de données de la GCP
-Date de naissance
-X X X X X X X X
-X
-X X X X
-
-2
-Données personnelles de la GCP et du registre fonX X X X X X X X X X X
-cier
-4.3
-Numéro GCP
-X X X X X X X X X X
-5.
-Masques et critères de recherche
-5.1
-Registre des immeubles
-X X X X X X X X X X X
-5.2
-Registre des droits d'alpage
-X X X
-X X
-X
-5.3
-Registre des bâtiments/rues
-X X X X X X X X X X X
-Indication de domaines de recherche dans le registre
-5.4
-X
-des immeubles, des bâtiments et des rues
-5.5
-Registre des propriétaires
-X X X X X X X X X X
-Registre des droits (servitudes, annotations et men5.6
-tions, charges foncières, droits distincts et permaX X X X X X
-X
-nents)
-Recherche de droits de gage immobilier dans le
-5.6.1
-X
-X
-registre des droits
-Registre des autres bénéficiaires (en raison de servi5.7
-X X X X X X X
-tudes/charges foncières, annotations et mentions)
-5.8
-Registre des créanciers
-X
-Registre de recherche élargi (seulement pour les
-5.9
-immeubles des collectivités pour lesquelles l'autorité
-X
-est compétente)
-5.10 Registre nominatif de la GCP
-X X X X X X X
-5.11 Avis de mutation
-X X
-X
-Recherche d'affaires du registre foncier entrées en
-5.12
-X X X X X X X X
-force
-Recherche d'affaires du registre foncier en cours de
-X X X X X X X X X
-5.12.1
-traitement
-5.13 Opérations du ou de la géomètre
-XX X X X X X X
-Droits exclusifs de l'Evaluation officielle dans le regis5.14
-X X X X X X X X
-X
-tre des immeubles
-4.2
-
 215.321.5-A1
+1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18
+X X X X X X X
+X
+X X
+X X X X X X
+X
+X X
+X X X X X X X X
+
+X
+
+X X X X X X X X X X X
+
 X X X X X
+
+X X X X
+
+X X X X X X X X X X
+
+X
+
+X X X X X X X X X X X
+X X X
+X X
+X
+X X X X X X X X X X X
+
+X X X X X
+X X X X X
+X X X X X
+
+X X X
+
+X
+X X X X X X X X X X
+
 X
 
 X X X
 
-X X X X X
-X X X X X
-X X X X X
+X X X X
 
 X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X X X X
+
+X X
 
 X X X
 
 X
 
-X
-X X
-
-X
-
 X X
 
 X
 
 X X X
 X X
+
+X
+X
+X X X X X X
+X X
+X
+
+X
+
+X X X X X X X X
+X X X X
+
 X
 
 X X X X X
+
+X X X X X
+
+X X X X X X X X
+X X X X X X X X
+
 X
+X
+
 X
 
 X X
@@ -1922,7 +2128,7 @@ X X
 215.321.5-A2
 
 Annexe 2 à l'article 13
-(état au 01.01.2014)
+(état au 01.01.2016)
 
 Attribution des profils des utilisateurs
 1.
@@ -1949,9 +2155,9 @@ Attribution des profils des utilisateurs
 2.5
 2.6
 2.7
+2.8
 3.
 3.1
-3.2
 
 Profils
 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18
@@ -1972,10 +2178,11 @@ X
 Office des forêts (OFOR)
 X
 Office de l'économie bernoise (beco)
-Promotion économique du canton de
+Secteurs Promotion économique du
+canton de Berne, état-major et services
 X
-Berne (PEB)
-Protection contre les immissions
+centraux
+Secteur Protection contre les immissions
 X
 Secrétariat général
 Service juridique
@@ -1997,8 +2204,9 @@ X
 l'agence et Service des réalisations
 Offices des poursuites: autres services
 X
-Office du registre du commerce et insX
-pecteur ou inspectrice
+Office du registre du commerce et
+X
+inspecteur ou inspectrice
 Bureaux du registre foncier et inspecteur
 X
 ou inspectrice du registre foncier
@@ -2007,14 +2215,15 @@ X
 Autorités de protection de l'enfant et de
 X
 l'adulte
+Service d’inspection du notariat
+X
 Direction de la police et des affaires militaires (POM)
 Police cantonale (POCA)
 X
-Office de la sécurité civile, du sport et
-X
-des affaires militaires (OSSM)
 
 2
+
+3.2
 4.
 4.1
 4.1.1
@@ -2027,10 +2236,6 @@ des affaires militaires (OSSM)
 4.1.4
 4.2
 4.2.1
-4.2.2
-4.2.3
-
-4.2.4
 5.
 5.1
 5.1.1
@@ -2047,8 +2252,16 @@ des affaires militaires (OSSM)
 6.3.2.1
 6.4
 6.5
+6.5.1
+6.5.1.1
+6.5.2
 
 215.321.5-A2
+Profils
+1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18
+Office de la sécurité civile, du sport et
+X
+des affaires militaires (OSSM)
 Direction des finances (FIN)
 Intendance des impôts (ICI)
 Secteur production
@@ -2063,7 +2276,9 @@ Section Projets et systèmes
 X
 Secteur Données et informations
 X
+X
 Secteur Infrastructure et support
+X
 X
 Commissions d'estimation des lettres de
 X
@@ -2072,22 +2287,13 @@ Office d'informatique et d'organisation
 (OIO)
 Section Pilotage IT FIN (IMF), sousX
 domaine Service Desk (SDK)
-Section Pilotage IT FIN (IMF), sousX
-domaine Droits d'accès (BRM)
-Section Applications et gestion des
-données (ADM), sous-domaine Gestion
-X
-des données (DBW)
-Section Applications et gestion des
-données (ADM), sous-domaine SystèX
-mes de gestion des personnes et du
-territoire (P+R)
 Direction de l'instruction publique (INS)
 Office de la culture (OC)
 Service archéologique
 X
-Service cantonal des monuments histoX
-riques
+Service cantonal des monuments
+X
+historiques
 Direction des travaux publics, des transports et de l'énergie (TTE)
 Office juridique (OJ TTE)
 X
@@ -2095,10 +2301,10 @@ Office de l'information géographique
 X
 (OIG)
 Office des eaux et des déchets (OED)
-Divisions Utilisation des eaux, Régulation des eaux, Gestion des eaux urbaines, Entreprises et gestion des déchets,
+Divisions Utilisation des eaux, Régulation des eaux, Gestion des eaux urbaines, Entreprises et gestion des
 X
-Laboratoire de la protection des eaux et
-du sol
+déchets, Laboratoire de la protection
+des eaux et du sol
 Section Citernes et service des sinistres,
 X
 Eaux souterraines et sites pollués
@@ -2108,16 +2314,22 @@ X
 Office de la coordination environnemenX
 tale et de l'énergie (OCEE)
 Office des ponts et chaussées (OPC)
+Arrondissements d'ingénieur en chef I à
+IV, Section Routes nationales construcX
+tion, Section Routes nationales exploitation
+Division Acquisition de terrains
+X
+Centre de prestations, sans la Division
+X
+Support
 
 3
 
 215.321.5-A2
 
-6.5.1
-6.5.1.1
-6.5.2
 6.6
 6.6.1
+6.7
 7.
 8.
 9.
@@ -2140,102 +2352,97 @@ Office des ponts et chaussées (OPC)
 15.5
 15.6
 15.7
-
-1
-
-Arrondissements d'ingénieur en chef I à
-IV, Section Routes nationales construction, Section Routes nationales exploitation
-Division Acquisition de terrains
-Centre de prestations, sans la Division
-Support
-Office des immeubles et des constructions (OIC)
-Services généraux, développement du
-portfolio, gestion des projets de construction, exploitation des immeubles
-Contrôle des finances
-Caisse de compensation du canton
-de Berne (CCB)
-Banques au sens de l'article 3 LB,
-caisses de pension et assurances
-Communes au sens de l'article 2 LCo1
-Communes municipales
-Communes municipales, administrations
-des constructions
-Communes municipales, intendances
-des impôts
-Communes, avis de mutation seulement
-(art. 13a, al. 2)
-Communes bourgeoises
-Syndicats de communes
-Assurance immobilière Berne
-Géomètres conservateurs et géomètres conservatrices
-Notaires inscrits au registre des notaires du canton de Berne
-Centrales d'approvisionnement et
-centres d'élimination des déchets
-(énergie, eau)
-Autorités judiciaires
-Cour suprême
-Tribunal administratif
-Ministère public
-Commission des recours en matière
-fiscale
-Commissions d'estimation en matière
-d'expropriation
-Commission cantonale des améliorations foncières
-Tribunaux régionaux
-
-X
-X
-X
-
-X
-X
-X
-X
-
-X
-X
-X
-X
-X
-X
-X
-
-Loi du 16 mars 1998 sur les communes (LCo; RSB 170.11)
-
-X
-X
-
-X
-X
-X
-X
-X
-X
-X
-
-4
 15.8
 16.
 16.1
 16.2
+
+1
+
+Profils
+1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18
+Office des immeubles et des constructions (OIC)
+Services généraux, développement du
+portfolio, gestion des projets de consX
+truction, exploitation des immeubles
+Office des transports publics et de la
+X
+coordination des transports (OTP)
+Contrôle des finances
+X
+Caisse de compensation du canton
+X
+de Berne (CCB)
+Banques au sens de l'article 3 LB,
+X
+caisses de pension et assurances
+Communes au sens de l'article 2 LCo 1
+Communes municipales
+Communes municipales, administrations
+X
+des constructions
+Communes municipales, intendances
+X
+des impôts
+Communes, avis de mutation seulement
+X
+(art. 13a, al. 2)
+Communes bourgeoises
+X
+Syndicats de communes
+X
+Assurance immobilière Berne
+X
+Géomètres conservateurs et géoX
+mètres conservatrices
+Notaires inscrits au registre des
+X
+notaires du canton de Berne
+Centrales d'approvisionnement et
+centres d'élimination des déchets
+X
+(énergie, eau)
+Autorités judiciaires
+Cour suprême
+X
+Tribunal administratif
+X
+Ministère public
+X
+Commission des recours en matière
+X
+fiscale
+Commissions d'estimation en matière
+X
+d'expropriation
+Commission cantonale des amélioraX
+tions foncières
+Tribunaux régionaux
+X
+Autorités régionales de conciliation
+X
+Autorités de la Confédération
+Autorités judiciaires de la Confédération
+X
+Office fédéral des routes (OFROU)
+X
+
+Loi du 16 mars 1998 sur les communes (LCo; RSB 170.11)
+
+4
 16.3
 16.4
 16.5
 
 215.321.5-A2
-Autorités régionales de conciliation
-Autorités de la Confédération
-Autorités judiciaires de la Confédération
-Office fédéral des routes (OFROU)
+Profils
 Armasuisse
 Office fédéral des constructions et de la
 logistique (OFCL)
 Inspection fédérale des installations à
 courant fort (ESTI)
 
-X
-X
-X
+1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18
 X
 X
 X
