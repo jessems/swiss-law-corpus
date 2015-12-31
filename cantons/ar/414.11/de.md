@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "414.11"
 title: "Einführungsgesetz zum Bundesgesetz über die Berufsbildung"
 lang: "de"
-version: "2015-01-01"
-source: "https://ar.clex.ch/api/de/texts_of_law/414.11/versions/879/show_as_json"
+version: "2016-01-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/414.11/versions/994/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2153"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Einführungsgesetz<br>zum Bundesgesetz über die Berufsbildung
 
 (EG zum BBG)
 
-vom 24.09.2007 (Stand 01.01.2015)
+vom 24.09.2007 (Stand 01.01.2016)
 
 Der Kantonsrat von Appenzell Ausserrhoden,
 
@@ -74,11 +74,11 @@ beschliesst:
 
 <sup>1</sup> Der Regierungsrat erlässt die zum Vollzug dieses Gesetzes erforderlichen Ausführungsbestimmungen. Er übt die Oberaufsicht aus.
 
-###### Art. 6 Departement Bildung
+###### Art. 6 Departement Bildung und Kultur \*
 
 <sup>1</sup> Das Departement übt die Aufsicht aus.
 
-<sup>2</sup> Soweit Gesetz und Verordnung nichts anderes vorsehen, sorgt das Departement Bildung für:
+<sup>2</sup> Soweit Gesetz und Verordnung nichts anderes vorsehen, sorgt das Departement Bildung und Kultur für: \*
 
 - a) den Vollzug dieses Gesetzes;
 - b) die Aufsicht über die berufliche Grundbildung;
@@ -87,7 +87,7 @@ beschliesst:
 
 ###### Art. 7 Berufsbildungskommission
 
-<sup>1</sup> Der Regierungsrat wählt eine Berufsbildungskommission, welche das Departement Bildung in Fragen der Berufsbildung, der Berufs- und Laufbahnberatung sowie in der Weiterbildung berät und unterstützt. Er regelt die Zusammensetzung und die Aufgaben sowie die weiteren Einzelheiten.
+<sup>1</sup> Der Regierungsrat wählt eine Berufsbildungskommission, welche das Departement Bildung und Kultur in Fragen der Berufsbildung, der Berufs- und Laufbahnberatung sowie in der Weiterbildung berät und unterstützt. Er regelt die Zusammensetzung und die Aufgaben sowie die weiteren Einzelheiten. \*
 
 ###### Art. 8 Prüfungskommission
 
@@ -109,7 +109,7 @@ beschliesst:
 
 <sup>2</sup> Der Kanton kann Brückenangebote führen.
 
-<sup>3</sup> Das Departement Bildung kann Brückenangebote, die der Kanton nicht selber führt, anerkennen. Das Departement Bildung führt eine entsprechende Liste.
+<sup>3</sup> Das Departement Bildung und Kultur kann Brückenangebote, die der Kanton nicht selber führt, anerkennen. Das Departement Bildung und Kultur führt eine entsprechende Liste. \*
 
 <sup>4</sup> Die Kostengutsprache wird geleistet, wenn die Jugendlichen die persönlichen und sachlichen Voraussetzungen erfüllen und das Aufnahmeverfahren erfolgreich absolvieren. Der Regierungsrat regelt die Organisation, das Aufnahmeverfahren und die Anforderungen an die Lehrpersonen sowie die weiteren Einzelheiten.
 
@@ -121,13 +121,13 @@ beschliesst:
 
 ###### Art. 12 Zulassung zu ausserkantonalen Berufsfachschulen
 
-<sup>1</sup> Wird ein Angebot der beruflichen Grundbildung oder der Berufsmaturität im Kanton nicht angeboten, bewilligt das Departement Bildung den ausserkantonalen Besuch eines solchen.
+<sup>1</sup> Wird ein Angebot der beruflichen Grundbildung oder der Berufsmaturität im Kanton nicht angeboten, bewilligt das Departement Bildung und Kultur den ausserkantonalen Besuch eines solchen. \*
 
 ###### Art. 13 Berufsmaturität
 
 <sup>1</sup> Der Kanton gewährleistet den Berufsmaturitätsunterricht.
 
-<sup>2</sup> Das Departement Bildung stellt das eidgenössische Berufsmaturitätszeugnis aus.
+<sup>2</sup> Das Departement Bildung und Kultur stellt das eidgenössische Berufsmaturitätszeugnis aus. \*
 
 ###### Art. 14 Berufs- und höhere Fachprüfungen; Schulen der höheren Berufsbildung
 
@@ -139,7 +139,7 @@ beschliesst:
 
 ###### Art. 15 Fachkundige individuelle Begleitung
 
-<sup>1</sup> Ist in der beruflichen Grundbildung[^7] der Bildungserfolg gefährdet, so entscheidet das Departement Bildung nach Anhörung der lernenden Person und des Anbietenden der Bildung über eine fachkundige individuelle Begleitung.
+<sup>1</sup> Ist in der beruflichen Grundbildung[^7] der Bildungserfolg gefährdet, so entscheidet das Departement Bildung und Kultur nach Anhörung der lernenden Person und des Anbietenden der Bildung über eine fachkundige individuelle Begleitung. \*
 
 ###### Art. 16 Allgemeine Weiterbildung
 
@@ -151,19 +151,19 @@ beschliesst:
 
 ###### Art. 17 Begleitung und Aufsicht
 
-<sup>1</sup> Das Departement Bildung begleitet und überwacht die Bildung in der beruflichen Praxis bei den Anbietenden.
+<sup>1</sup> Das Departement Bildung und Kultur begleitet und überwacht die Bildung in der beruflichen Praxis bei den Anbietenden. \*
 
 <sup>2</sup> Es kann Fachpersonen oder andere Dritte beiziehen.
 
 ###### Art. 18 Anbietende in der beruflichen Praxis (Lehrbetriebe)
 
-<sup>1</sup> Die Lehrbetriebe benötigen eine Bildungsbewilligung des Departements Bildung.
+<sup>1</sup> Die Lehrbetriebe benötigen eine Bildungsbewilligung des Departements Bildung und Kultur. \*
 
 <sup>2</sup> Die Bewilligung wird erteilt, wenn die personellen und betrieblichen Voraussetzungen für eine fachgemässe Ausbildung erfüllt sind. Sie kann mit Bedingungen und Auflagen versehen werden. Der Regierungsrat regelt die Einzelheiten.
 
 <sup>3</sup> Die Bewilligung wird entzogen, wenn die Voraussetzungen für die Erteilung nicht mehr bestehen.
 
-<sup>4</sup> Das Departement Bildung führt ein Verzeichnis der Lehrbetriebe. Dieses kann es Dritten für berufsbildnerische Zwecke zur Verfügung stellen.
+<sup>4</sup> Das Departement Bildung und Kultur führt ein Verzeichnis der Lehrbetriebe. Dieses kann es Dritten für berufsbildnerische Zwecke zur Verfügung stellen. \*
 
 ###### Art. 19 Informationsaustausch zwischen Schule und Lehrbetrieb
 
@@ -183,7 +183,7 @@ beschliesst:
 
 <sup>1</sup> Die Berufsfachschule führt für ihre Lernenden den schulischen Teil der Qualifikationsverfahren durch.
 
-<sup>2</sup> Das Departement Bildung koordiniert die Qualifikationsverfahren. Es führt die Verfahren zur Anerkennung und Validierung nicht formal erworbener Bildung durch.
+<sup>2</sup> Das Departement Bildung und Kultur koordiniert die Qualifikationsverfahren. Es führt die Verfahren zur Anerkennung und Validierung nicht formal erworbener Bildung durch. \*
 
 <sup>3</sup> Der Regierungsrat kann die Durchführung von Qualifikationsverfahren Organisationen der Arbeitswelt übertragen.
 
@@ -191,7 +191,7 @@ beschliesst:
 
 ###### Art. 23 Ausweise
 
-<sup>1</sup> Das Departement Bildung stellt das eidgenössische Fähigkeitszeugnis, das eidgenössische Berufsattest und kantonale Ausweise aus.
+<sup>1</sup> Das Departement Bildung und Kultur stellt das eidgenössische Fähigkeitszeugnis, das eidgenössische Berufsattest und kantonale Ausweise aus. \*
 
 # (7.) VII. Berufs-, Studien- und Laufbahnberatung
 
@@ -203,7 +203,7 @@ beschliesst:
 
 ###### Art. 25 Koordination mit anderen Kantonen
 
-<sup>1</sup> Das Departement Bildung koordiniert das Berufsbildungs- und Berufsberatungsangebot des Kantons mit den Angeboten anderer Kantone.
+<sup>1</sup> Das Departement Bildung und Kultur koordiniert das Berufsbildungs- und Berufsberatungsangebot des Kantons mit den Angeboten anderer Kantone. \*
 
 <sup>2</sup> Sofern dieses Gesetz nichts anderes vorsieht, kann der Kanton Bildungs- und Beratungsangebote nach diesem Gesetz gemeinsam mit anderen Kantonen führen oder vollständig durch einen anderen Kanton führen lassen.
 
@@ -247,13 +247,13 @@ beschliesst:
 
 <sup>4</sup> Für das Fernbleiben und Zurücktreten sowie für Wiederholungen von Qualifikationsverfahren kann den Lernenden der entstandene Aufwand ganz oder teilweise bis maximal Fr. 1 000.– in Rechnung gestellt werden.
 
-<sup>5</sup> Über Ausnahmen in Härtefällen entscheidet auf schriftliches Gesuch hin das Departement Bildung.
+<sup>5</sup> Über Ausnahmen in Härtefällen entscheidet auf schriftliches Gesuch hin das Departement Bildung und Kultur. \*
 
 ###### Art. 30 Kosten der Brückenangebote
 
 <sup>1</sup> Der Kanton leistet eine Kostengutsprache von 90% des Schulgeldes, sofern das Aufnahmeverfahren erfolgreich bestanden ist.
 
-<sup>2</sup> In Härtefällen kann das Departement Bildung auf schriftliches Gesuch hin den Schulgeldanteil der Erziehungsberechtigten ganz oder teilweise übernehmen.
+<sup>2</sup> In Härtefällen kann das Departement Bildung und Kultur auf schriftliches Gesuch hin den Schulgeldanteil der Erziehungsberechtigten ganz oder teilweise übernehmen. \*
 
 ###### Art. 31 Kosten für Leistungen der Berufs-, Studien- und Laufbahnberatung
 
@@ -297,17 +297,17 @@ beschliesst:
 
 ###### Art. 36 Disziplinarmassnahmen in kantonalen Berufsfachschulen
 
-<sup>1</sup> Der Regierungsrat erlässt eine Disziplinarordnung für die Berufsfachschule. Er kann die Kompetenz an das Departement Bildung delegieren.
+<sup>1</sup> Der Regierungsrat erlässt eine Disziplinarordnung für die Berufsfachschule. Er kann die Kompetenz an das Departement Bildung und Kultur delegieren. \*
 
 <sup>2</sup> Für Verstösse gegen die Disziplinarordnung können unter anderem als Disziplinarmassnahmen vorgesehen werden:
 
 - a) Disziplinarbussen bis Fr. 1 000.– durch die Schulleitung;
 - b) Wegweisung von der Schule durch die Schulleitung;
-- c) bei schwerwiegenden Verstössen Widerruf der Genehmigung des Lehrvertrages durch das Departement Bildung.
+- c) \* bei schwerwiegenden Verstössen Widerruf der Genehmigung des Lehrvertrages durch das Departement Bildung und Kultur.
 
 ###### Art. 37 Meldepflicht für Strafurteile
 
-<sup>1</sup> Spricht eine Behörde gestützt auf das Bundesgesetz über die Berufsbildung[^11] eine Strafe aus, meldet sie den Sachverhalt und die Höhe der ausgesprochenen Busse und allfällige Massnahmen dem Departement Bildung. Das Departement Bildung ist ermächtigt, die Urteile für die Ausübung der Aufsicht zu verwenden.
+<sup>1</sup> Spricht eine Behörde gestützt auf das Bundesgesetz über die Berufsbildung[^11] eine Strafe aus, meldet sie den Sachverhalt und die Höhe der ausgesprochenen Busse und allfällige Massnahmen dem Departement Bildung und Kultur. Das Departement Bildung und Kultur ist ermächtigt, die Urteile für die Ausübung der Aufsicht zu verwenden. \*
 
 # (11.) XI. Schlussbestimmungen
 
@@ -349,6 +349,24 @@ Lf. Nr. / Abl. 1003
 | 24.03.2014 | 01.01.2015 | Titel 2.1 | eingefügt | 1271 / 2014, S. 351 |
 | 24.03.2014 | 01.01.2015 | Art. 4a | eingefügt | 1271 / 2014, S. 351 |
 | 24.03.2014 | 01.01.2015 | Art. 14a | eingefügt | 1271 / 2014, S. 351 |
+| 11.05.2015 | 01.01.2016 | Art. 6 | Titel geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 6 Abs. 2 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 7 Abs. 1 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 10 Abs. 3 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 12 Abs. 1 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 13 Abs. 2 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 15 Abs. 1 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 17 Abs. 1 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 18 Abs. 1 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 18 Abs. 4 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 22 Abs. 2 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 23 Abs. 1 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 25 Abs. 1 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 29 Abs. 5 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 30 Abs. 2 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 36 Abs. 1 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 36 Abs. 2, c) | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 37 Abs. 1 | geändert | 1287 / 2015, S. 588 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -357,7 +375,25 @@ Lf. Nr. / Abl. 1003
 | Erlass | 24.09.2007 | 01.01.2008 | Erstfassung | 1003 |
 | Titel 2.1 | 24.03.2014 | 01.01.2015 | eingefügt | 1271 / 2014, S. 351 |
 | Art. 4a | 24.03.2014 | 01.01.2015 | eingefügt | 1271 / 2014, S. 351 |
+| Art. 6 | 11.05.2015 | 01.01.2016 | Titel geändert | 1287 / 2015, S. 588 |
+| Art. 6 Abs. 2 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 7 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 10 Abs. 3 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 12 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 13 Abs. 2 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
 | Art. 14a | 24.03.2014 | 01.01.2015 | eingefügt | 1271 / 2014, S. 351 |
+| Art. 15 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 17 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 18 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 18 Abs. 4 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 22 Abs. 2 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 23 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 25 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 29 Abs. 5 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 30 Abs. 2 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 36 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 36 Abs. 2, c) | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 37 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
 
 [^1]: KV (bGS 111.1)
 [^2]: BBG (SR 412.10)
