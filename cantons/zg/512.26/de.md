@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "512.26"
 title: "Verordnung über den Kostenersatz für polizeiliche Leistungen"
 lang: "de"
-version: "2013-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/512.26/versions/1047/show_as_json"
+version: "2016-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/512.26/versions/1491/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21134"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über den Kostenersatz für polizeiliche Leistungen
 
-Vom 11. Dezember 2007 (Stand 1. Januar 2013)
+Vom 11. Dezember 2007 (Stand 1. Januar 2016)
 
 Der Regierungsrat des Kantons Zug,
 
@@ -31,15 +31,14 @@ beschliesst:
 
 <sup>2</sup> Die Stundenpauschalen betragen an Werktagen zwischen 06.00 Uhr und 20.00 Uhr pro eingesetzte Person für \*
 
-- a) \* ausgebildete Polizistinnen und Polizisten Fr. 100.–;
+- a) \* ausgebildete Polizistinnen und Polizisten Fr. 120.–;
   -  …
   -  …
 - b) \* Sicherheitsassistentinnen und -assistenten Fr. 60.–;
   -  …
 - c) \* Mitarbeitende des Verkehrskontrolldienstes Fr. 48.–;
   -  …
-- d) \* Hilfspolizistinnen und -polizisten Fr. 36.–.
-  -  …
+- d) \* …
 
 <sup>2a</sup> Pro eingesetzte Person wird ein Zuschlag von 25 % an Werktagen zwischen 20.00 Uhr und 06.00 Uhr und von 50 % an Sonn- und Feiertagen erhoben. \*
 
@@ -112,6 +111,8 @@ GS 29, 549
 | 18.09.2012 | 01.01.2013 | § 2 Abs. 2a | eingefügt | GS 31, 629 |
 | 18.09.2012 | 01.01.2013 | § 2 Abs. 2b | eingefügt | GS 31, 629 |
 | 18.09.2012 | 01.01.2013 | § 2 Abs. 3 | geändert | GS 31, 629 |
+| 25.08.2015 | 01.01.2016 | § 2 Abs. 2, a) | geändert | GS 2015/055 |
+| 25.08.2015 | 01.01.2016 | § 2 Abs. 2, d) | aufgehoben | GS 2015/055 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -121,6 +122,7 @@ GS 29, 549
 | § 2 Abs. 1 | 18.09.2012 | 01.01.2013 | aufgehoben | GS 31, 629 |
 | § 2 Abs. 2 | 18.09.2012 | 01.01.2013 | geändert | GS 31, 629 |
 | § 2 Abs. 2, a) | 18.09.2012 | 01.01.2013 | geändert | GS 31, 629 |
+| § 2 Abs. 2, a) | 25.08.2015 | 01.01.2016 | geändert | GS 2015/055 |
 | § 2 Abs. 2, a), 1. | 18.09.2012 | 01.01.2013 | aufgehoben | GS 31, 629 |
 | § 2 Abs. 2, a), 2. | 18.09.2012 | 01.01.2013 | aufgehoben | GS 31, 629 |
 | § 2 Abs. 2, b) | 18.09.2012 | 01.01.2013 | geändert | GS 31, 629 |
@@ -128,6 +130,7 @@ GS 29, 549
 | § 2 Abs. 2, c) | 18.09.2012 | 01.01.2013 | geändert | GS 31, 629 |
 | § 2 Abs. 2, c), 1. | 18.09.2012 | 01.01.2013 | aufgehoben | GS 31, 629 |
 | § 2 Abs. 2, d) | 18.09.2012 | 01.01.2013 | geändert | GS 31, 629 |
+| § 2 Abs. 2, d) | 25.08.2015 | 01.01.2016 | aufgehoben | GS 2015/055 |
 | § 2 Abs. 2, d), 1. | 18.09.2012 | 01.01.2013 | aufgehoben | GS 31, 629 |
 | § 2 Abs. 2a | 18.09.2012 | 01.01.2013 | eingefügt | GS 31, 629 |
 | § 2 Abs. 2b | 18.09.2012 | 01.01.2013 | eingefügt | GS 31, 629 |
