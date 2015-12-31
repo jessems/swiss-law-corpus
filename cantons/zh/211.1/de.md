@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "211.1"
 title: "Gesetz über die Gerichts- und Behördenorganisation im Zivil- und Strafprozess"
 lang: "de"
-version: "2015-06-01"
-source: "https://www.lexfind.ch/tolv/125466/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/125469/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22475"
 format: "pdf"
 ---
@@ -41,7 +41,7 @@ Vorbehalt besonderer Bestimmungen auch auf das Zivil- und Straf- Zivil- und
 recht des Kantons sowie auf das Übertretungsstrafrecht der Gemein- Strafrecht
 den Anwendung.
 
-1. 7. 15 - 89
+1. 1. 16 - 91
 
 1
 
@@ -130,7 +130,7 @@ a. des Arbeitsgerichts,
 b. des Mietgerichts,
 c. des Jugendgerichts.
 
-1. 7. 15 - 89
+1. 1. 16 - 91
 
 3
 
@@ -228,7 +228,7 @@ a. Streitigkeiten aus dem Arbeitsverhältnis zwischen Arbeitgebenden und Arbeitn
 b. Streitigkeiten zwischen Verleihenden und Arbeitnehmenden,
 c. Streitigkeiten aus dem Vermittlungsverhältnis zwischen Vermittlerinnen oder Vermittlern und Stellensuchenden,
 d. Klagen von Organisationen gemäss Art. 7 des Gleichstellungsgesetzes vom 24. März 199523,
-1. 7. 15 - 89
+1. 1. 16 - 91
 
 5
 
@@ -326,7 +326,7 @@ b.46 im Anwendungsbereich
 mit Ausnahme der Verfahren internationaler Rechtshilfe,
 4. der Friedensbürgschaft (Art. 373 StPO).
 
-1. 7. 15 - 89
+1. 1. 16 - 91
 
 7
 
@@ -417,7 +417,7 @@ besetzung, soweit nicht dieses oder ein anderes Gesetz Fünferbesetzung vorschre
 2 Das Handelsgericht wird, unter Vorbehalt von § 45, für die Behandlung der einzelnen Rechtsstreitigkeiten mit zwei Mitgliedern des
 Obergerichts und mit drei Handelsrichterinnen oder -richtern besetzt,
 die unter Berücksichtigung ihrer Sachkunde bezeichnet werden.
-1. 7. 15 - 89
+1. 1. 16 - 91
 
 9
 
@@ -518,7 +518,7 @@ dieses oder ein anderes Gesetz nichts anderes bestimmen.
 3 Das Obergericht ist Beschwerdeinstanz gemäss Art. 3 Abs. 4
 BÜPF38. Auf das Verfahren finden die Bestimmungen des VRG8 ergänzend Anwendung.
 
-1. 7. 15 - 89
+1. 1. 16 - 91
 
 11
 
@@ -604,7 +604,7 @@ a. aus seinen Gerichtsschreiberinnen oder -schreibern die Vorsitzenden,
 b. die weiteren Mitglieder.
 2 Die Verbände unterbreiten Wahlvorschläge für die weiteren Mitglieder.
 
-1. 7. 15 - 89
+1. 1. 16 - 91
 
 13
 
@@ -659,9 +659,8 @@ GOG
 211.1
 
 § 70. 1 Mitglieder des Plenarausschusses sind:
-Plenarausder
-a. die Mitglieder der Verwaltungskommission der Gerichte oder schuss
-Gerichte
+Plenarausschuss
+a. die Mitglieder der Verwaltungskommission der Gerichte oder der Gerichte
 deren Stellvertreterinnen und Stellvertreter,
 b. sechs von der Plenarversammlung delegierte Mitglieder des Obergerichts,
 c. vier von der Plenarversammlung delegierte Mitglieder des Verwaltungsgerichts,
@@ -685,7 +684,7 @@ Bei Verhinderung der Kommissionssekretärin oder des Kommissionssekretärs besti
 obersten kantonalen Gerichte vertreten sind. Wahlen und Beschlüsse
 der Kommission bedürfen der Zustimmung der Mehrheit ihrer Mitglieder.
 
-1. 7. 15 - 89
+1. 1. 16 - 91
 
 15
 
@@ -771,7 +770,7 @@ c. die Paritätische Schlichtungsbehörde für Streitigkeiten nach dem
 Gleichstellungsgesetz.
 2 Es beaufsichtigt mittelbar oder unmittelbar die der Aufsicht der
 Bezirksgerichte unterstellten Behörden und Ämter. Es schafft besondere Inspektorate für die Aufsicht über die Notariate, die Grundbuchund Konkursämter sowie die Gemeindeammann- und Betreibungsämter.
-1. 7. 15 - 89
+1. 1. 16 - 91
 
 17
 
@@ -861,7 +860,7 @@ tinnen und -anwälte.
 Staatsanwaltschaften, die Oberjugendanwaltschaft für sich und die
 Jugendanwaltschaften. Sie wachen über die Einhaltung der Offenlegungspflichten.
 
-1. 7. 15 - 89
+1. 1. 16 - 91
 
 19
 
@@ -954,7 +953,7 @@ in der Schweiz verfügen und
 c. sich während einer einjährigen Kandidatur bei einer Staatsanwaltschaft bewährt oder eine Fähigkeitsprüfung bestanden haben.
 2 Sie entscheidet auf Bericht und Antrag einer Prüfungskommission. Die für das Justizwesen zuständige Direktion ernennt die Mitglieder der Prüfungskommission.
 
-1. 7. 15 - 89
+1. 1. 16 - 91
 
 21
 
@@ -1039,7 +1038,7 @@ Zuständigkeit sowie in Gerichtsstandskonflikten vor dem Bundesstrafgericht.
 2 Sie kann die Aufgaben gemäss Abs. 1 lit. a einer Leitenden Staatsanwältin oder einem Leitenden Staatsanwalt übertragen. Die Aufgaben gemäss Abs. 1 lit. b kann sie im Einzelfall einer Staatsanwältin
 oder einem Staatsanwalt übertragen.
 
-1. 7. 15 - 89
+1. 1. 16 - 91
 
 23
 
@@ -1133,7 +1132,7 @@ Aufsicht der Oberstaatsanwaltschaft.
 3 Die Jugendanwältinnen und -anwälte stehen unter der Aufsicht
 der Oberjugendanwaltschaft.
 
-1. 7. 15 - 89
+1. 1. 16 - 91
 
 25
 
@@ -1235,7 +1234,7 @@ Ausstandsscheidet46
 begehren
 a. das Gericht, dem die betroffene Person angehört, wenn eine Gerichtsschreiberin oder ein Gerichtsschreiber betroffen ist,
 
-1. 7. 15 - 89
+1. 1. 16 - 91
 
 27
 
@@ -1326,15 +1325,12 @@ lichen und vereinfachten Verfahren ein Mitglied des Gerichts und die
 Gerichtsschreiberin oder der Gerichtsschreiber. Andere Entscheide
 unterzeichnet ein Mitglied des Gerichts oder die Gerichtsschreiberin
 oder der Gerichtsschreiber.
+§ 136 a.50 Die Gerichte melden Regelungen betreffend die elter- Amtliche
+liche Sorge über minderjährige Personen unentgeltlich der Gemeinde, Meldepflichten
+in der diese Personen als niedergelassen gemeldet sind. Die Meldung
+umfasst Namen und Adressen der sorgeberechtigten Personen.
 
-B. Besondere Aufgaben des Einzelgerichts
-§ 137. Das Einzelgericht gemäss § 24 ist die zuständige Behörde Erbrechtliche
-Geschäfte
-für
-a. die Anordnung des Inventars und die Sicherstellung bei Nach- a. Aufgaben
-erbeneinsetzung (Art. 490 ZGB25),
-
-1. 7. 15 - 89
+1. 1. 16 - 91
 
 29
 
@@ -1342,7 +1338,16 @@ erbeneinsetzung (Art. 490 ZGB25),
 
 GOG
 
-b.41 Massregeln zur Sicherung des Erbganges (Art. 551 ZGB), soweit
+B. Besondere Aufgaben des Einzelgerichts
+Erbrechtliche
+Geschäfte
+a. Aufgaben
+
+§ 137. Das Einzelgericht gemäss § 24 ist die zuständige Behörde
+für
+a. die Anordnung des Inventars und die Sicherstellung bei Nacherbeneinsetzung (Art. 490 ZGB25),
+41
+b. Massregeln zur Sicherung des Erbganges (Art. 551 ZGB), soweit
 dies nicht Sache der KESB ist (§ 125 Abs. 2 EG ZGB15), sowie die
 Anordnung von Erbschaftsverwaltung und Erbenaufruf (Art. 554
 und 555 ZGB),
@@ -1367,6 +1372,7 @@ die Versteigerungs- oder Teilungsart vor Anhebung des Erbteilungsprozesses (Art.
 k. die Bestellung von Sachverständigen für die Feststellung des
 Anrechnungswertes von Grundstücken nach Art. 618 ZGB,
 l.41 Streitigkeiten gemäss § 271 EG ZGB.
+
 b. Beauftragung
 Dritter
 
@@ -1382,15 +1388,6 @@ Beauftragte
 
 § 139. 1 Das Einzelgericht beaufsichtigt die von ihm Beauftragten
 und setzt ihre Entschädigung fest.
-2 Es beurteilt Beschwerden und Anzeigen gegen die Willensvollstreckerinnen und Willensvollstrecker.
-
-Obligationenrechtliche
-Geschäfte
-
-§ 140. Das Einzelgericht gemäss § 24 ist die zuständige Behörde
-für
-a. das Vorverfahren bei Gewährleistung im Viehhandel (Art. 202
-OR26),
 
 30
 
@@ -1398,6 +1395,13 @@ GOG
 
 211.1
 
+2 Es beurteilt Beschwerden und Anzeigen gegen die Willensvollstreckerinnen und Willensvollstrecker.
+
+§ 140. Das Einzelgericht gemäss § 24 ist die zuständige Behörde Obligationenrechtliche
+für
+Geschäfte
+a. das Vorverfahren bei Gewährleistung im Viehhandel (Art. 202
+OR26),
 b. den Verkauf bei Beanstandung übersandter Kaufgegenstände
 (Art. 204 OR),
 c. den Verkauf und die Versteigerung von Kommissionsgut (Art. 427
@@ -1428,15 +1432,8 @@ sondere Kündigungen, werden auf Verlangen durch den Gemeinde- Zustellung von
 Erklärungen
 ammann amtlich zugestellt.
 a. Zulässigkeit
-2 Zuständig ist der Gemeindeammann am Wohn- oder Aufenthaltsort derjenigen Person, der die Erklärung zugestellt werden soll.
-§ 145. 1 Der Gemeindeammann stellt die Erklärung innert dreier b. Verfahren
-Arbeitstage nach Eingang des Begehrens der Adressatin oder dem
-Adressaten persönlich zu.
-2 Im Einvernehmen mit der gesuchstellenden Person kann die
-Zustellung an eine andere Person erfolgen, wenn die Adressatin oder
-der Adressat nicht erreichbar ist.
 
-1. 7. 15 - 89
+1. 1. 16 - 91
 
 31
 
@@ -1444,6 +1441,16 @@ der Adressat nicht erreichbar ist.
 
 GOG
 
+2 Zuständig ist der Gemeindeammann am Wohn- oder Aufenthaltsort derjenigen Person, der die Erklärung zugestellt werden soll.
+
+b. Verfahren
+
+§ 145. 1 Der Gemeindeammann stellt die Erklärung innert dreier
+Arbeitstage nach Eingang des Begehrens der Adressatin oder dem
+Adressaten persönlich zu.
+2 Im Einvernehmen mit der gesuchstellenden Person kann die
+Zustellung an eine andere Person erfolgen, wenn die Adressatin oder
+der Adressat nicht erreichbar ist.
 3 Die gesuchstellende Person kann gegen doppelte Gebühr verlangen, dass die Zustellung schon am nächsten Arbeitstag erfolgt.
 
 c. Annahmepflicht
@@ -1479,14 +1486,6 @@ Zuständigkeitsfragen
 Kantons infrage und können sich die beteiligten Strafverfolgungsbehörden nicht einigen, unterbreitet
 a. die Staatsanwältin, der Staatsanwalt oder die Übertretungsstrafbehörde die Akten der Oberstaatsanwaltschaft,
 b. die Jugendanwältin oder der Jugendanwalt die Akten der Oberjugendanwaltschaft.
-2 Streitigkeiten über die Trennung von Verfahren gemäss Art. 11
-JStPO entscheidet das Obergericht als Beschwerdeinstanz.
-
-B. Rechtshilfe
-Interkantonale
-Rechtshilfe
-
-§ 150. 1 Die Strafbehörden können anderen Kantonen in Strafsachen des kantonalen Rechts Rechtshilfe gewähren.
 
 32
 
@@ -1494,6 +1493,13 @@ GOG
 
 211.1
 
+2 Streitigkeiten über die Trennung von Verfahren gemäss Art. 11
+JStPO entscheidet das Obergericht als Beschwerdeinstanz.
+
+B. Rechtshilfe
+§ 150. 1 Die Strafbehörden können anderen Kantonen in Straf- Interkantonale
+Rechtshilfe
+sachen des kantonalen Rechts Rechtshilfe gewähren.
 2 Die nationale Rechtshilfe wird von der am Ort der vorzunehmenden Verfahrenshandlung zuständigen Strafbehörde geleistet:
 a. im Vorverfahren gegen Erwachsene bei Verbrechen oder Vergehen von den Staatsanwaltschaften,
 b. in der Untersuchung gegen beschuldigte Jugendliche von der Jugendanwaltschaft,
@@ -1501,7 +1507,6 @@ c. im Übertretungsstrafverfahren von den Statthalterämtern,
 d. im Gerichtsverfahren vom Bezirksgericht als Einzelgericht gemäss
 § 31.
 3 Benachrichtigungen gemäss Art. 52 Abs. 2 StPO und Gesuche gemäss Art. 53 StPO erfolgen an die Oberstaatsanwaltschaft, in Jugendstrafverfahren an die Oberjugendanwaltschaft.
-
 § 151. 1 Strafbehörden dürfen andere Behörden über von ihnen Mitteilungsgeführte Verfahren informieren, wenn die Voraussetzungen von § 17 rechte und
 des Gesetzes über die Information und den Datenschutz vom 12. Feb- -pflichten
 ruar 20077 erfüllt sind.
@@ -1518,19 +1523,23 @@ b. im Jugendstrafverfahren die Oberjugendanwaltschaft.
 Polizei, bei den Staatsanwaltschaften und Jugendanwaltschaften sowie
 bei den Übertretungsstrafbehörden kann die oder der Einvernehmende das Protokoll selbst führen.
 
-D. Parteien und andere Verfahrensbeteiligte
-§ 154. Behörden und Amtsstellen, die in Wahrung der ihrem Parteirechte
-Schutz anvertrauten Interessen Strafanzeige erstattet haben, können von anderen
-gegen Nichtanhandnahme- und Einstellungsverfügungen Beschwerde Behörden
-erheben.
-
-1. 7. 15 - 89
+1. 1. 16 - 91
 
 33
 
 211.1
 
 GOG
+
+D. Parteien und andere Verfahrensbeteiligte
+Parteirechte
+von anderen
+Behörden
+
+§ 154. Behörden und Amtsstellen, die in Wahrung der ihrem
+Schutz anvertrauten Interessen Strafanzeige erstattet haben, können
+gegen Nichtanhandnahme- und Einstellungsverfügungen Beschwerde
+erheben.
 
 Bestellung
 der amtlichen
@@ -1569,21 +1578,15 @@ b. stellvertretenden Jugendanwältinnen und -anwälten,
 c. sachverständigen Personen.
 2 Die Oberstaatsanwaltschaft, im Jugendstrafverfahren die Oberjugendanwaltschaft, bezeichnen im Einvernehmen mit den Polizeikommandos diejenigen Mitarbeitenden der Polizei, die Zeuginnen
 und Zeugen einvernehmen können.
-
-Ausserprozessualer
-Personenschutz
-
-§ 158. 1 Die zuständigen Stellen der für die Sicherheit und für das
-Justizwesen zuständigen Direktionen sowie die für die Stadtpolizei
-Zürich zuständigen Stellen treffen für Personen, die ausserhalb eines
-Verfahrens gefährdet sind, die geeigneten Schutzmassnahmen.
-
 34
 
 GOG
 
 211.1
 
+§ 158. 1 Die zuständigen Stellen der für die Sicherheit und für das AusserJustizwesen zuständigen Direktionen sowie die für die Stadtpolizei prozessualer
+Zürich zuständigen Stellen treffen für Personen, die ausserhalb eines Personenschutz
+Verfahrens gefährdet sind, die geeigneten Schutzmassnahmen.
 2 Gefährdete Personen können insbesondere mit einer Legende
 gemäss Art. 288 Abs. 1 StPO und den dafür notwendigen Urkunden
 ausgestattet werden. Art. 289 StPO findet sinngemäss Anwendung.
@@ -1617,7 +1620,7 @@ verdeckten
 der verdeckten Ermittlerinnen und Ermittler in einer Verordnung.
 Ermittlern
 
-1. 7. 15 - 89
+1. 1. 16 - 91
 
 35
 
@@ -1694,7 +1697,7 @@ nicht mit Ordnungsbusse geahndet werden kann,
 b. anzunehmen ist, dass sich wegen mehrfacher Übertretung eine
 strengere Bestrafung rechtfertigt.
 
-1. 7. 15 - 89
+1. 1. 16 - 91
 
 37
 
@@ -1776,7 +1779,7 @@ des Regierungsrates.
 § 205. Eine Begnadigung hat keinen Einfluss auf die zivilrecht- Rechtsfolgen
 lichen Folgen der Straftat.
 
-1. 7. 15 - 89
+1. 1. 16 - 91
 
 39
 
@@ -1886,7 +1889,7 @@ Inkrafttreten: 1. Januar 2011.
 25 SR 210.
 2
 
-1. 7. 15 - 89
+1. 1. 16 - 91
 
 41
 
@@ -1929,6 +1932,9 @@ Kraft seit 1. Juni 2015.
 Kraft seit 1. Juni 2015.
 49 Fassung gemäss G vom 27. Oktober 2014 (OS 70, 110; ABl 2014-02-14). In
 Kraft seit 1. Juni 2015.
+50 Eingefügt durch Gesetz über das Meldewesen und die Einwohnerregister vom
+11. Mai 2015 (OS 70, 407; ABl 2014-10-31). In Kraft seit 1. Januar 2016.
+§§ 118–120 werden auf den 1. Januar 2021 geändert.
 27
 
 42
