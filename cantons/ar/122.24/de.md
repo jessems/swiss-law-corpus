@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "122.24"
 title: "Verordnung des Kantonsrates zum Asylwesen"
 lang: "de"
-version: "2013-01-01"
-source: "https://ar.clex.ch/api/de/texts_of_law/122.24/versions/790/show_as_json"
+version: "2016-01-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/122.24/versions/964/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2505"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>des Kantonsrates zum Asylwesen
 
 (KR AsylVo)
 
-vom 24.09.2007 (Stand 01.01.2013)
+vom 24.09.2007 (Stand 01.01.2016)
 
 Der Kantonsrat von Appenzell Ausserrhoden,
 
@@ -45,9 +45,9 @@ verordnet:
 
 ###### Art. 3 Departemente
 
-<sup>1</sup> Das Departement Inneres und Kultur sowie das Departement Sicherheit und Justiz beaufsichtigen in ihren Bereichen den Vollzug.
+<sup>1</sup> Das Departement Gesundheit und Soziales sowie das Departement Inneres und Sicherheit beaufsichtigen in ihren Bereichen den Vollzug. \*
 
-<sup>2</sup> Das Departement Inneres und Kultur
+<sup>2</sup> Das Departement Gesundheit und Soziales \*
 
 - a) sorgt im Kanton für die Bereitstellung von Zentren oder Unterkünften des Kantons für Asylpersonen und kann zu diesem Zweck Verträge mit öffentlichrechtlichen oder privatrechtlichen Institutionen abschliessen,
 - b) sorgt für die Koordination zwischen dem Kanton und den Gemeinden, namentlich im Bereich der Sozialhilfe und Betreuung,
@@ -55,11 +55,11 @@ verordnet:
 - d) erlässt Weisungen über das Abrechnungswesen,
 - e) sorgt für eine angemessene Öffentlichkeitsarbeit.
 
-<sup>3</sup> Das Departement Sicherheit und Justiz kann Weisungen über das Asylverfahren und über den Vollzug von Asylentscheiden erlassen.
+<sup>3</sup> Das Departement Inneres und Sicherheit kann Weisungen über das Asylverfahren und über den Vollzug von Asylentscheiden erlassen. \*
 
 ###### Art. 4 Betreuungsdienst und Amt für Ausländerfragen a) Allgemein
 
-<sup>1</sup> Der Betreuungsdienst des Departements Inneres und Kultur sowie das Amt für Ausländerfragen des Departements Sicherheit und Justiz
+<sup>1</sup> Der Betreuungsdienst des Departements Gesundheit und Soziales sowie das Amt für Ausländerfragen des Departements Inneres und Sicherheit \*
 
 - a) sorgen in ihren Bereichen für den Verkehr mit den zuständigen Bundesämtern,
 - b) orientieren die betroffenen kantonalen Stellen und die Gemeinden über die Weisungen, Entscheide und Verfügungen der Bundesbehörden, und
@@ -124,13 +124,13 @@ verordnet:
 
 <sup>1</sup> Die Gemeinden verständigen sich über die zahlenmässige Verteilung von Asylpersonen aufgrund der Angaben des Betreuungsdienstes.
 
-<sup>2</sup> Können sich die Gemeinden nicht einigen oder übersteigt die Zahl der Asylpersonen diejenige der bereitgestellten Unterkünfte, setzt das Departement Inneres und Kultur die Anzahl der Zuweisungen pro Gemeinde nach Massgabe der Bevölkerungszahl fest.
+<sup>2</sup> Können sich die Gemeinden nicht einigen oder übersteigt die Zahl der Asylpersonen diejenige der bereitgestellten Unterkünfte, setzt das Departement Gesundheit und Soziales die Anzahl der Zuweisungen pro Gemeinde nach Massgabe der Bevölkerungszahl fest. \*
 
 ###### Art. 12 Unterstützung a) Aufgabenteilung
 
 <sup>1</sup> Die Gemeinden sind verantwortlich für die Unterstützungsleistungen zugunsten der ihnen zugewiesenen Asylpersonen und der vorläufig Aufgenommenen.
 
-<sup>2</sup> Einzelne Unterstützungsleistungen können in begründeten Fällen, insbesondere der Wirtschaftlichkeit oder einer einheitlichen Praxis wegen, zentral durch den Kanton wahrgenommen werden. Das Departement Inneres und Kultur hört vor seinem Entscheid die Gemeinden an.
+<sup>2</sup> Einzelne Unterstützungsleistungen können in begründeten Fällen, insbesondere der Wirtschaftlichkeit oder einer einheitlichen Praxis wegen, zentral durch den Kanton wahrgenommen werden. Das Departement Gesundheit und Soziales hört vor seinem Entscheid die Gemeinden an. \*
 
 <sup>3</sup> Der Kanton ist verantwortlich für die Unterstützungsleistungen in seinen Zentren und Unterkünften.
 
@@ -164,7 +164,7 @@ verordnet:
 
 <sup>1</sup> Integrationsleistungen sollen vorläufig Aufgenommene bei ihrer sozialen und arbeitsmarktlichen Eingliederung unterstützen.
 
-<sup>2</sup> Das Departement Inneres und Kultur kann für den Vollzug Dritte beiziehen oder diese Aufgabe an Dritte übertragen.
+<sup>2</sup> Das Departement Gesundheit und Soziales kann für den Vollzug Dritte beiziehen oder diese Aufgabe an Dritte übertragen. \*
 
 ###### Art. 17 Bildungs- und Beschäftigungsprogramme
 
@@ -242,12 +242,26 @@ Lf. Nr. / Abl. 996
 |---|---|---|---|---|
 | 24.09.2007 | 01.01.2008 | Erlass | Erstfassung | 996 |
 | 20.02.2012 | 01.01.2013 | Art. 22 Abs. 2 | geändert | 1207 / 2012, S. 262 |
+| 11.05.2015 | 01.01.2016 | Art. 3 Abs. 1 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 3 Abs. 2 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 3 Abs. 3 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 4 Abs. 1 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 11 Abs. 2 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 12 Abs. 2 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 16 Abs. 2 | geändert | 1287 / 2015, S. 588 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Lf. Nr. / Abl. |
 |---|---|---|---|---|
 | Erlass | 24.09.2007 | 01.01.2008 | Erstfassung | 996 |
+| Art. 3 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 3 Abs. 2 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 3 Abs. 3 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 4 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 11 Abs. 2 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 12 Abs. 2 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 16 Abs. 2 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
 | Art. 22 Abs. 2 | 20.02.2012 | 01.01.2013 | geändert | 1207 / 2012, S. 262 |
 
 [^1]: bGS 851.1
