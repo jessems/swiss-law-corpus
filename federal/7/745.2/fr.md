@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/565"
 title: "Loi fédérale du 18 juin 2010 sur les organes de sécurité des entreprises de transports publics (LOST)"
 short: "LOST"
 lang: "fr"
-version: "2011-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/565/20111001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-565-20111001-fr-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/565/20160101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-565-20160101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ de transports publics
 745.2
 
 (LOST)
-du 18 juin 2010 (Etat le 1er octobre 2011)
+du 18 juin 2010 (Etat le 1er janvier 2016)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 57, al. 2, 87 et 92 de la Constitution1,
@@ -25,6 +25,7 @@ vu le rapport de la Commission des transports
 et télécommunications du Conseil national du 3 novembre 20092,
 vu l’avis du Conseil fédéral du 27 janvier 20103,
 arrête:
+
 Art. 1
 
 Objet et champ d’application
@@ -57,6 +58,15 @@ et les véhicules ainsi que pour garantir une exploitation régulière.
 2 Il existe deux types d’organes de sécurité: le service de sécurité et la police des
 
 transports.
+3 La police des transports se distingue du service de sécurité:
+
+a.
+
+par des tâches supplémentaires (art. 3, al. 2);
+
+b.
+
+par des compétences supplémentaires (art. 4, al. 2);
 
 RO 2011 3961
 1
@@ -75,16 +85,6 @@ RS 745.1
 745.2
 
 Transport de voyageurs
-
-3 La police des transports se distingue du service de sécurité:
-
-a.
-
-par des tâches supplémentaires (art. 3, al. 2);
-
-b.
-
-par des compétences supplémentaires (art. 4, al. 2);
 
 c.
 
@@ -154,6 +154,9 @@ confisquer des objets.
 3 Les personnes arrêtées provisoirement et les objets confisqués sont remis sans délai
 
 à la police.
+4 Une personne utilisant illégalement une prestation de transport ne peut être arrêtée
+
+provisoirement que si elle ne peut ni établir son identité ni fournir la sûreté demandée.
 
 2
 
@@ -161,9 +164,6 @@ Organes de sécurité des entreprises de transports publics. LF
 
 745.2
 
-4 Une personne utilisant illégalement une prestation de transport ne peut être arrêtée
-
-provisoirement que si elle ne peut ni établir son identité ni fournir la sûreté demandée.
 5 La contrainte policière ne peut être appliquée que dans la mesure nécessaire pour
 
 exercer l’interpellation, le contrôle, l’exclusion du transport ou l’arrestation provisoire. L’usage de menottes ou de liens est autorisé lorsqu’une personne qui a commis un crime ou un délit est arrêtée provisoirement en vue d’être remise à la police.
@@ -199,17 +199,26 @@ a.
 
 indications permettant d’identifier une personne;
 
-b.7 indications sur les infractions qu’une personne a commises contre les dispositions relatives à la protection des voyageurs, des employés, des marchandises transportées, de l’infrastructure et des véhicules ainsi qu’à la régularité
-de l’exploitation d’une entreprise de transport.
-2 Si les tâches des services de sécurité sont confiées à une organisation privée
+b.7
 
-conformément à l’art. 5, al. 3, les systèmes de traitement des données doivent être
+indications sur les infractions qu’une personne a commises contre les dispositions relatives à la protection des voyageurs, des employés, des marchandises transportées, de l’infrastructure et des véhicules ainsi qu’à la régularité
+de l’exploitation d’une entreprise de transport.
+
+2 Si les tâches des services de sécurité sont confiées à une organisation privée con-
+
+formément à l’art. 5, al. 3, les systèmes de traitement des données doivent être
 séparés sur les plans physique et logique des autres systèmes de traitement des
 données de l’organisation.
 3 Les dispositions de la loi fédérale du 19 juin 1992 sur la protection des données8,
 
 notamment les art. 16 à 25bis et 27, sont applicables au surplus.
+Art. 7
 
+Collaboration avec les autorités de police
+
+1 Les autorités de police peuvent fournir des données personnelles à la police des
+
+transports lorsque cette communication est dans l’intérêt de la personne concernée et
 6
 7
 8
@@ -221,21 +230,17 @@ RS 235.1
 3
 
 745.2
-Art. 7
 
 Transport de voyageurs
 
-Collaboration avec les autorités de police
-
-1 Les autorités de police peuvent fournir des données personnelles à la police des
-
-transports lorsque cette communication est dans l’intérêt de la personne concernée et
 que cette dernière a donné son accord ou que les circonstances permettent de le
 présumer.
 2 Les autorités de police peuvent aussi fournir des données personnelles à la police
 
 des transports sans l’accord de la personne concernée afin d’éviter un grave danger
 immédiat.
+2bis Les autorités de police fournissent des données personnelles à la police des
+transports lorsque la personne concernée a été tenue de donner son identité.9
 3 A la demande de la police des transports, les autorités de police lui indiquent si une
 
 personne donnée doit leur être remise.
@@ -265,23 +270,26 @@ Art. 10
 
 Poursuite d’office
 
-Les infractions réprimées par le code pénal9 et commises envers des personnes
+Les infractions réprimées par le code pénal10 et commises envers des personnes
 chargées de tâches liées à la sécurité dans l’exercice de leur fonction sont poursuivies d’office.
 Art. 11
 
 Abrogation et modification du droit en vigueur
 
-1 La loi fédérale du 18 février 1878 concernant la police des chemins de fer10 est
+1 La loi fédérale du 18 février 1878 concernant la police des chemins de fer11 est
 
 abrogée.
-2 ...11
+2 …12
 
 9
 10
 11
+12
 
 4
 
+Introduit par le ch. 5 de l’annexe à la LF du 26 sept. 2014, en vigueur depuis le
+1er janv. 2016 (RO 2015 3205; FF 2013 6441).
 RS 311.0
 [RS 7 27; RO 1958 341 art. 96 al. 1 ch. 8, al. 3, 1986 1974 art. 53 ch. 5,
 2010 1881 annexe 1 ch. II 23]
@@ -298,9 +306,9 @@ Référendum et entrée en vigueur
 1 La présente loi est sujette au référendum.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur : 1er octobre 201112
+Date de l’entrée en vigueur : 1er octobre 201113
 
-12
+13
 
 ACF du 17 août 2011
 

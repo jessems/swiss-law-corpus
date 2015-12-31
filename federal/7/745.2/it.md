@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/565"
 title: "Legge federale del 18 giugno 2010 sugli organi di sicurezza delle imprese di trasporto pubblico (LFSI)"
 short: "LFSI"
 lang: "it"
-version: "2011-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/565/20111001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-565-20111001-it-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/565/20160101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-565-20160101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ di trasporto pubblico
 745.2
 
 (LFSI)
-del 18 giugno 2010 (Stato 1° ottobre 2011)
+del 18 giugno 2010 (Stato 1° gennaio 2016)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 57 capoverso 2, 87 e 92 della Costituzione federale1;
@@ -25,6 +25,7 @@ visto il rapporto della Commissione dei trasporti e delle telecomunicazioni
 del Consiglio nazionale del 3 novembre 20092;
 visto il parere del Consiglio federale del 27 gennaio 20103,
 decreta:
+
 Art. 1
 
 Oggetto e campo d’applicazione
@@ -236,6 +237,9 @@ acconsentito o se le circostanze permettono di presumerne il consenso.
 2 Per evitare un grave pericolo immediato, le autorità di polizia possono comunicare
 
 dati personali alla polizia dei trasporti anche senza il consenso dell’interessato.
+2bis Le autorità di polizia comunicano dati personali alla polizia dei trasporti se la
+
+persona in questione è tenuta a rendere nota la propria identità.9
 3 Su richiesta, le autorità di polizia comunicano alla polizia dei trasporti se una
 
 persona deve essere loro consegnata.
@@ -266,17 +270,15 @@ Art. 10
 
 Perseguimento d’ufficio
 
-I reati previsti dal Codice penale9 sono perseguiti d’ufficio se sono commessi contro
-il personale in servizio incaricato di garantire la sicurezza.
+I reati previsti dal Codice penale10 sono perseguiti d’ufficio se sono commessi
+contro il personale in servizio incaricato di garantire la sicurezza.
 Art. 11
 
 Abrogazione e modifica del diritto vigente
 
-1 La legge federale del 18 febbraio 187810 sulla polizia delle strade ferrate è abro-
+1 La legge federale del 18 febbraio 187811 sulla polizia delle strade ferrate è abro-
 
 gata.
-2 …11
-
 8
 9
 10
@@ -285,26 +287,31 @@ gata.
 4
 
 RS 235.1
+Introdotto dal n. 5 dell’all. alla LF del 26 set. 2014, in vigore dal 1° gen. 2016
+(RU 2015 3205; FF 2013 6175).
 RS 311.0
 [CS 7 27; RU 1958 347 art. 96 cpv. 1 n. 8, cpv. 3, 1986 1974 art. 53 n. 5, 2010 1881
 all. 1 n. II 23]
-Le mod. possono essere consultate alla RU 2011 3961.
 
 Organi di sicurezza delle imprese di trasporto pubblico. LF
 
-Art. 12
-
 745.2
+
+2 …12
+
+Art. 12
 
 Referendum ed entrata in vigore
 
 1 La presente legge sottostà a referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° ottobre 201112
+Data dell’entrata in vigore: 1° ottobre 201113
 
 12
+13
 
+Le mod. possono essere consultate alla RU 2011 3961.
 DCF del 17 ago. 2011
 
 5
