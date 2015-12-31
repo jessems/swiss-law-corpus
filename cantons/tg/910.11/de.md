@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "910.11"
 title: "Verordnung des Regierungsrates zum Landwirtschaftsgesetz"
 lang: "de"
-version: "2014-10-01"
-source: "https://www.lexfind.ch/tolv/87790/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/87797/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17801"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung des Regierungsrates zum
 Landwirtschaftsgesetz
-vom 10. April 2001 (Stand 1. Oktober 2014)
+vom 10. April 2001 (Stand 1. Januar 2016)
 
 1. Allgemeine Bestimmungen
 § 1
@@ -246,11 +246,15 @@ durch und besorgt die Auszahlungen.
 § 30 *
 Kontrollen
 1 Das Landwirtschaftsamt ist die Koordinationsstelle gemäss Artikel 7 der eidgenössischen Verordnung über die Koordination der Kontrollen auf Landwirtschaftsbetrieben1). *
-2 Die Kontrollstelle für Ökomassnahmen und Labelproduktion (KOL) des Landwirtschaftsamtes oder andere vom Landwirtschaftsamt beauftragte akkreditierte
-Kontroll- oder Inspektionsstellen führen die vom Bund vorgeschriebenen Kontrollen
-durch. *
+2 Die Kontrollstelle für Ökomassnahmen und Labelproduktion (KOL) des Landwirtschaftsamtes oder andere vom Landwirtschaftsamt beauftragte Kontroll- oder Inspektionsstellen führen die vom Bund vorgeschriebenen Kontrollen durch. *
 3 Die betreffenden Stellen setzen die kontrollierenden Personen ein und sorgen für
 deren Aus- und Weiterbildung.
+§ 30a * Externe Kontrollkosten
+1 Die externen Kontrollkosten der KOL gemäss § 19 Absatz 2 des Gesetzes werden
+mit Pauschalbeträgen abgegolten.
+2 Für die Kontrolle des ökologischen Leistungsnachweises (ÖLN) wird pro Jahr ein
+Pauschalbetrag in der Höhe von zwei Promille der für dieses Jahr brutto berechneten
+Direktzahlungen erhoben, mindestens aber Fr. 100.– pro Betrieb und Jahr.
 
 1)
 
@@ -261,6 +265,30 @@ SR 910.15
 RRV zum Landwirtschaftsgesetz
 
 910.11
+
+Zusätzlich werden Pauschalbeträge von je Fr. 20.– pro Jahr und Direktzahlungsart
+für die Kontrollen von angemeldeten Programmen für folgende Direktzahlungsarten
+erhoben:
+1.
+Beitrag für extensive Produktion von Getreide, Sonnenblumen, Eiweisserbsen,
+Ackerbohnen und Raps;
+2.
+Beitrag für graslandbasierte Milch- und Fleischproduktion;
+3.
+Tierwohlbeitrag BTS pro Tiergattung (maximal zwei Tiergattungen pro
+Betrieb);
+4.
+Tierwohlbeitrag RAUS pro Tiergattung (maximal zwei Tiergattungen pro
+Betrieb);
+5.
+Beitrag für emissionsmindernde Ausbringverfahren;
+6.
+Beitrag für schonende Bodenbearbeitung.
+4 Für zusätzliche Kontrollen gemäss Artikel 4 Absatz 1 Buchstabe a der Verordnung
+über die Koordination der Kontrollen auf Landwirtschaftsbetrieben 1), die aufgrund
+von Mängeln bei früheren Kontrollen durchgeführt werden, wird ein Pauschalbetrag
+von Fr. 250.– erhoben.
+3
 
 6.2. Weinwirtschaft
 § 31 *
@@ -278,6 +306,17 @@ Rebbaukataster
 1 Die Fachstelle führt im Auftrag des Landwirtschaftsamtes den Rebbaukataster.
 2 Flächen können aus dem Kataster gelöscht werden, wenn sie überbaut oder seit
 mehr als zehn Jahren nicht mehr bestockt sind. *
+
+1)
+
+SR 910.15
+
+7
+
+910.11
+
+RRV zum Landwirtschaftsgesetz
+
 § 33
 Neupflanzungen
 1 Über Bewilligungen für Neupflanzungen entscheidet das Landwirtschaftsamt auf
@@ -295,14 +334,7 @@ Weinlesekontrolle
 Kontrollierte Ursprungsbezeichnung
 1 Wird Wein aus dem Kanton Thurgau mit der kontrollierten Ursprungsbezeichnung
 bezeichnet, ist die kontrollierte Ursprungsbezeichnung Thurgau zu verwenden.
-
-7
-
-910.11
-
-RRV zum Landwirtschaftsgesetz
-
-Als kontrollierte Ursprungsbezeichnung Thurgau werden folgende Bezeichnungen
+2 Als kontrollierte Ursprungsbezeichnung Thurgau werden folgende Bezeichnungen
 anerkannt:
 1.
 kontrollierte Ursprungsbezeichnung Thurgau,
@@ -312,8 +344,6 @@ kontrollierte Ursprungsbezeichnung Thurgau,
 5. * …
 3 Der Wein kann neben der kontrollierten Ursprungsbezeichnung Thurgau mit einer
 Zusatzbezeichnung gemäss § 36a Ziffer 2 oder 3 versehen werden.
-2
-
 § 36a * Gebietsbezeichnungen
 1 In den Anhängen zu dieser Verordnung werden festgelegt:
 1. * Produktionsgebiete (Anhang 1);
@@ -323,6 +353,13 @@ Gemeinden, ehemaligen Gemeinden oder Ortsteilen (Anhang 2);
 3.
 Zusatzbezeichnungen zur kontrollierten Ursprungsbezeichnung Thurgau nach
 Reblagen (Anhang 3).
+
+8
+
+RRV zum Landwirtschaftsgesetz
+
+910.11
+
 § 36abis * Weinspezifische Begriffe
 1 Es werden folgende Begriffe definiert:
 1.
@@ -341,17 +378,6 @@ kontrollierte Ursprungsbezeichnung, gegebenfalls ergänzt mit einer Zusatzbezeic
 Vin doux naturel: Likörwein nach Massgabe von Artikel 16 der Verordnung
 des EDI über alkoholische Getränke 1). Jede Anreichung beziehungsweise
 Konzentration ist verboten.
-
-1)
-
-8
-
-SR 817.022.110
-
-RRV zum Landwirtschaftsgesetz
-
-910.11
-
 § 36b * Meldepflicht
 1 Wein erzeugende Betriebe, welche die kontrollierte Ursprungsbezeichnung verwenden wollen, haben sich bis 31. März des betreffenden Jahres bei der Fachstelle
 anzumelden.
@@ -372,7 +398,20 @@ Weisswein und Roséwein;
 30 Milliäquivalent pro Liter bei Süsswein;
 4.
 35 Milliäquivalent pro Liter bei Eiswein;
-4 Zur Bereitung von Weinen mit kontrollierter Ursprungsbezeichnung sind die Verfahren erlaubt, die im Anhang 2 der Verordnung des EDI über alkoholische Getränke2) aufgelistet sind. *
+
+1)
+
+SR 817.022.110
+
+9
+
+910.11
+
+RRV zum Landwirtschaftsgesetz
+
+Zur Bereitung von Weinen mit kontrollierter Ursprungsbezeichnung sind die Verfahren erlaubt, die im Anhang 2 der Verordnung des EDI über alkoholische Getränke2) aufgelistet sind. *
+4
+
 § 36d * Mischverhältnis
 1 Weine mit kontrollierter Ursprungsbezeichnung Thurgau müssen aus dem Kanton
 Thurgau stammen. *
@@ -384,17 +423,6 @@ Wein aus dieser Reblage stammen. *
 4 Vorbehalten bleibt die Regelung des Verschnitts nach Artikel 8 der Verordnung des
 EDI über alkoholische Getränke. Als Verschnitt gilt die gesamte Menge zugeführten
 Weines einer anderen Herkunft. *
-
-2)
-
-SR 817.022.110
-
-9
-
-910.11
-
-RRV zum Landwirtschaftsgesetz
-
 § 36e *
 Analyse und sensorische Prüfung
 1 Weine, die eine kontrollierte Ursprungsbezeichnung beanspruchen, werden einer
@@ -409,9 +437,22 @@ Säure gemäss den Anforderungen der Lebensmittelgesetzgebung. *
 Ergebnis der Prüfung, Ausschluss
 1 Die Fachstelle eröffnet den Betrieben die Ergebnisse der Analyse und der sensorischen Prüfung und ordnet die gestützt auf die vorliegende Verordnung erforderlichen
 weinrechtlichen Massnahmen mittels Entscheid an. *
-2 Genügt ein Los Wein den weinrechtlichen Anforderungen gemäss der vorliegenden
+
+2)
+
+10
+
+SR 817.022.110
+
+RRV zum Landwirtschaftsgesetz
+
+910.11
+
+Genügt ein Los Wein den weinrechtlichen Anforderungen gemäss der vorliegenden
 Verordnung nicht, kann es von der Verwendung der kontrollierten Ursprungsbezeichnung ausgeschlossen werden. *
 3 Der Entscheid der Fachstelle kann mit Einsprache an das Landwirtschaftsamt weitergezogen werden.
+2
+
 § 36g * Kostenpflicht, Gebührentarif
 1 Das Analyse- und Prüfungsverfahren für Weine mit kontrollierter Ursprungsbezeichnung ist kostenpflichtig. Die Kosten werden mit dem Entscheid der Fachstelle
 gemäss § 36f Absatz 1 in Rechnung gestellt. *
@@ -424,17 +465,8 @@ Wein mit Fantasiebezeichnung
 1 Fantasiebezeichnungen für Wein sind zulässig, sofern sie keine Ursprungs- oder
 Herkunftsbezeichnungen vortäuschen und die Anforderungen der eidgenössischen
 Lebensmittelgesetzgebung eingehalten sind.
-
-10
-
-RRV zum Landwirtschaftsgesetz
-
-910.11
-
-Nicht zulässig sind insbesondere geografische Bezeichnungen, Abbildungen oder
+2 Nicht zulässig sind insbesondere geografische Bezeichnungen, Abbildungen oder
 Begriffe mit Ähnlichkeiten zu Zusatzbezeichnungen gemäss § 36a Ziffern 2 und 3. *
-2
-
 § 37 *
 Rebsortenliste, Mengenbegrenzung und Mindestzuckergehalt
 1 Das Landwirtschaftsamt führt die Liste der zugelassenen Rebsorten.
@@ -446,7 +478,16 @@ anhört.
 § 38
 Vollzugsübertragung
 1 Der Vollzug der bundesrechtlichen Bestimmungen über die Gewährung von Investitionskrediten und Betriebshilfedarlehen wird der Genossenschaft für landwirtschaftliche Investitionskredite und Betriebshilfe (GLIB) übertragen.
-2 Das Departement beaufsichtigt den Vollzug und kann Weisungen erteilen.
+
+11
+
+910.11
+2
+
+RRV zum Landwirtschaftsgesetz
+
+Das Departement beaufsichtigt den Vollzug und kann Weisungen erteilen.
+
 § 39
 Leistungsvereinbarung
 1 Das Departement schliesst mit der GLIB eine Leistungsvereinbarung ab.
@@ -461,13 +502,6 @@ Genehmigungs- und Mitteilungspflicht
 § 42
 Personelles
 1 Die Anstellungs- und Besoldungsbedingungen richten sich nach den Bestimmungen für das Staatspersonal.
-
-11
-
-910.11
-
-RRV zum Landwirtschaftsgesetz
-
 § 43 *
 Haftung
 1 Die Haftung der GLIB sowie die Verantwortlichkeit ihrer Organe und Angestellten
@@ -519,6 +553,8 @@ Titel 6.1.
 § 30 Abs. 1
 § 30 Abs. 1
 § 30 Abs. 2
+§ 30 Abs. 2
+§ 30a
 § 31
 § 31 Abs. 1
 § 31 Abs. 2
@@ -536,8 +572,6 @@ Titel 6.1.
 § 36a
 § 36a Abs. 1, 1.
 § 36abis
-§ 36b
-§ 36b
 
 Beschluss
 10.04.2001
@@ -564,6 +598,8 @@ Beschluss
 11.12.2007
 23.09.2014
 23.09.2014
+15.12.2015
+15.12.2015
 11.12.2007
 23.09.2014
 23.09.2014
@@ -581,8 +617,6 @@ Beschluss
 22.06.2010
 23.09.2014
 23.09.2014
-11.12.2007
-22.06.2010
 
 Inkrafttreten
 01.05.2001
@@ -609,6 +643,8 @@ Inkrafttreten
 01.01.2008
 01.10.2014
 01.10.2014
+01.01.2016
+01.01.2016
 01.01.2008
 01.10.2014
 01.10.2014
@@ -626,8 +662,6 @@ Inkrafttreten
 01.07.2010
 01.10.2014
 01.10.2014
-01.01.2008
-01.07.2010
 
 Änderung
 Erstfassung
@@ -655,6 +689,8 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
+geändert
 geändert
 geändert
 geändert
@@ -671,8 +707,6 @@ eingefügt
 geändert
 geändert
 eingefügt
-eingefügt
-geändert
 
 Amtsblatt
 ABl. 16/2001
@@ -699,6 +733,8 @@ ABl. 47/2009
 ABl. 50/2007
 ABl. 39/2014
 ABl. 39/2014
+ABl. 51/2015
+ABl. 51/2015
 ABl. 50/2007
 ABl. 39/2014
 ABl. 39/2014
@@ -716,8 +752,6 @@ ABl. 50/2007
 ABl. 25/2010
 ABl. 39/2014
 ABl. 39/2014
-ABl. 50/2007
-ABl. 25/2010
 
 13
 
@@ -726,6 +760,8 @@ ABl. 25/2010
 RRV zum Landwirtschaftsgesetz
 
 Element
+§ 36b
+§ 36b
 § 36b Abs. 2
 § 36c
 § 36c
@@ -759,6 +795,8 @@ Element
 Anhang 1
 
 Beschluss
+11.12.2007
+22.06.2010
 23.09.2014
 11.12.2007
 22.06.2010
@@ -792,6 +830,8 @@ Beschluss
 23.09.2014
 
 Inkrafttreten
+01.01.2008
+01.07.2010
 01.10.2014
 01.01.2008
 01.07.2010
@@ -834,6 +874,8 @@ Anhang 2
 
 Änderung
 eingefügt
+geändert
+eingefügt
 eingefügt
 geändert
 geändert
@@ -869,6 +911,8 @@ Name und Inhalt
 geändert
 
 Amtsblatt
+ABl. 50/2007
+ABl. 25/2010
 ABl. 39/2014
 ABl. 50/2007
 ABl. 25/2010
