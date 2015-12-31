@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "122.112"
 title: "Verordnung über die Organisation des Regierungsrates und der Verwaltung"
 lang: "de"
-version: "2014-04-01"
-source: "https://www.lexfind.ch/tolv/76355/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/76356/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15276"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Verordnung über die Organisation des
 Regierungsrates und der Verwaltung
 (RVOV)
-Vom 11. April 2000 (Stand 1. April 2014)
+Vom 11. April 2000 (Stand 1. Januar 2016)
 
 Der Regierungsrat des Kantons Solothurn
 gestützt auf das Gesetz über die Organisation des Regierungsrates und der
@@ -138,7 +138,8 @@ Amtes.
 Der Kanton führt die Amtschreibereien Region Solothurn, Thal-Gäu, Olten-Gösgen und Dorneck-Thierstein.
 2
 Die Amtschreiberei Region Solothurn, Filiale Grenchen-Bettlach, und die
-Amtschreiberei Dorneck-Thierstein, Filiale Breitenbach, werden als selbständige Amtschreibereien geführt.*
+Amtschreiberei Dorneck-Thierstein, Filiale Breitenbach, werden als
+selbständige Amtschreibereien geführt.*
 3
 …*
 § 15* Oberämter
@@ -154,25 +155,16 @@ Der Kanton führt in Oensingen das kantonale Konkursamt.
 § 18* Betreibungsämter
 1
 Die Amtschreibereien sind auch Betreibungsämter.
-§ 18bis* Führung der Amtschreibereien und des kantonalen Konkursamtes
+§ 18bis* Fachaufsicht über die Amtschreibereien*
 1
 Die Fachaufsicht über die Amtschreibereien (einschliesslich die Betreibungsämter und das kantonale Handelsregisteramt) sowie über das kantonale Konkursamt richtet sich nach § 22 des Gesetzes über die Organisation
 des Regierungsrates und der Verwaltung1).
 2
-Das Finanzdepartement führt die Amtschreibereien (einschliesslich die Betreibungsämter und das kantonale Handelsregisteramt) sowie das kantonale Konkursamt in finanzieller, personeller und organisatorischer Hinsicht.
-§ 18ter* Amtschreiberkonferenzen
-1
-Das Finanzdepartement lädt die Amtschreiber und die Amtschreiberinnen
-zur Sicherstellung der Führung der Amtschreibereien und des kantonalen
-Konkursamtes nach § 18bis Absatz 2 bei Bedarf zu einer Konferenz ein. Die
-Einladung ist dem Obergericht und dem Amtschreiberei-Inspektorat zur
-Kenntnis zu bringen.
-2
 Das Amtschreiberei-Inspektorat führt zur Sicherstellung der Fachaufsicht
 nach § 22 Absatz 2 des Gesetzes über die Organisation des Regierungsrates
-und der Verwaltung2) sowie zur Sicherstellung der Fachausbildung nach Bedarf Fach-Amtschreiberkonferenzen durch. Grundlage bildet das Pflichtenheft des Obergerichtes für den Amtschreiberei-Inspektor oder die Amtschreiberei-Inspektorin. In der Regel nehmen auch die übrigen Notare und
-Notarinnen der Amtschreibereien und des kantonalen Konkursamtes an
-diesen Konferenzen teil. Die Einladung ist dem Obergericht und dem Finanzdepartement zur Kenntnis zu bringen.
+und der Verwaltung2) sowie zur Sicherstellung der Fachausbildung der Notare und Notarinnen nach Bedarf Fachkonferenzen durch.*
+§ 18ter* …
+
 1)
 2)
 
@@ -182,14 +174,6 @@ BGS 122.111.
 3
 
 122.112
-3
-
-Zur Erledigung von Aufträgen aus den Amtschreiberkonferenzen nach
-den Absätzen 1 und 2 sowie zur Besprechung von fachlichen und betrieblichen Problemen aus der Praxis der Amtschreibereien und des kantonalen
-Konkursamtes versammeln sich die Amtschreiber und die Amtschreiberinnen nach Bedarf zu einer internen Amtschreiberkonferenz. Diese konstituiert sich selbst. Nach Bedarf sind auch die übrigen Notare und Notarinnen
-der Amtschreibereien und des kantonalen Konkursamtes einzuladen. Die
-Einladung ist dem Obergericht, dem Finanzdepartement und dem Amtschreiberei-Inspektorat zur Kenntnis zu bringen.
-
 4. Schlussbestimmungen
 § 19
 Aufhebung von Erlassen
@@ -199,11 +183,11 @@ Mit dem Inkrafttreten dieser Verordnung treten alle damit in Widerspruch stehend
 Insbesondere sind aufgehoben:
 a)
 Verzeichnis der Kern-Departemente und der Sachgebietszuteilung
-vom 11. Dezember 19902);
+vom 11. Dezember 19901);
 b)
-Reglement für die Staatskanzlei vom 19. April 1968 3);
+Reglement für die Staatskanzlei vom 19. April 1968 2);
 c)
-Verordnung über die Reorganisation des Volkswirtschaftsdepartementes4).
+Verordnung über die Reorganisation des Volkswirtschaftsdepartementes3).
 § 20
 Änderung von Erlassen
 1
@@ -223,18 +207,6 @@ Thal-Gäu und des Konkursamtes Dornach für die Amtei Dorneck-Thierstein
 befindet sich ab 1. Juli 2006 in Oensingen. Die beiden Konkursämter werden vom 1. Juli 2006 bis am 31. Dezember 2006 vom Chef des Konkursamtes Olten geführt und per 1. Januar 2007 in das kantonale Konkursamt integriert.
 2
 Das Konkursamt Solothurn wird per 1. Januar 2007 nach Oensingen verlegt und in das kantonale Konkursamt integriert.
-
-2)
-3)
-4)
-
-4
-
-GS 91, 904 (BGS 122.221).
-BGS 122.51.
-BGS 122.222.71.
-
-122.112
 § 23*
 
 Führung des Betreibungsamtes Olten-Gösgen vom 1. Juli 2006 bis
@@ -246,6 +218,18 @@ Das Betreibungsamt Olten-Gösgen wird vom 1. Juli 2006 bis am 31. Dezember 2006 
 § 22 und § 23 treten am 1. Juli 2006 in Kraft. Die übrigen Änderungen
 treten am 1. Januar 2007 in Kraft. Vorbehalten bleibt das Einspruchsrecht
 des Kantonsrates.
+
+1)
+2)
+3)
+
+4
+
+GS 91, 904 (BGS 122.221).
+BGS 122.51.
+BGS 122.222.71.
+
+122.112
 Der gegen diese Verordnung erhobene Einspruch wurde vom Kantonsrat
 am 6. September 2000 abgelehnt.
 Publiziert im Amtsblatt vom 15. September 2000.
@@ -323,6 +307,23 @@ Anhang 1
 
 Anhang 1
 
+18.08.2015
+
+01.01.2016
+
+§ 18
+
+bis
+
+18.08.2015
+18.08.2015
+
+01.01.2016
+01.01.2016
+
+§ 18bis Abs. 2
+§ 18ter
+
 6
 
 Änderung
@@ -346,10 +347,17 @@ geändert
 aufgehoben
 Inhalt geändert
 Inhalt geändert
+Sachüberschrift
+geändert
+geändert
+aufgehoben
 
 GS Fundstelle
 GS 2011,12
 GS 2014, 7
+GS 2015, 31
+GS 2015, 31
+GS 2015, 31
 
 122.112
 * Änderungstabelle - Nach Artikel
@@ -367,12 +375,7 @@ Element
 § 17
 § 18
 § 18bis
-§ 18ter
-Titel 5.
-§ 22
-§ 23
-§ 24
-Anhang 1
+§ 18bis
 
 Beschluss
 06.07.2004
@@ -388,12 +391,7 @@ Beschluss
 20.03.2006
 20.03.2006
 14.11.2006
-14.11.2006
-20.03.2006
-20.03.2006
-20.03.2006
-20.03.2006
-05.04.2011
+18.08.2015
 
 Inkrafttreten
 01.01.2005
@@ -409,7 +407,29 @@ Inkrafttreten
 01.01.2007
 01.01.2007
 01.01.2007
+01.01.2016
+
+§ 18bis Abs. 2
+§ 18ter
+§ 18ter
+Titel 5.
+§ 22
+§ 23
+§ 24
+Anhang 1
+
+18.08.2015
+14.11.2006
+18.08.2015
+20.03.2006
+20.03.2006
+20.03.2006
+20.03.2006
+05.04.2011
+
+01.01.2016
 01.01.2007
+01.01.2016
 01.07.2006
 01.07.2006
 01.07.2006
@@ -436,7 +456,11 @@ eingefügt
 totalrevidiert
 totalrevidiert
 eingefügt
+Sachüberschrift
+geändert
+geändert
 eingefügt
+aufgehoben
 eingefügt
 eingefügt
 eingefügt
@@ -445,6 +469,9 @@ Inhalt geändert
 Inhalt geändert
 
 GS Fundstelle
+GS 2015, 31
+GS 2015, 31
+GS 2015, 31
 GS 2011,12
 GS 2014, 7
 
