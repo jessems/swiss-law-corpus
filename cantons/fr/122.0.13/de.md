@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.0.13"
 title: "Verordnung zur Bezeichnung der Verwaltungseinheiten der Direktionen des Staatsrats und der Staatskanzlei"
 lang: "de"
-version: "2015-04-01"
-source: "https://www.lexfind.ch/tolv/29500/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/29505/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6194"
 format: "pdf"
 ---
@@ -52,8 +52,8 @@ Verwaltungseinheiten der Direktionen und der Staatskanzlei – V
 
 122.0.13
 
-c) die Hochschule für Gesundheit Freiburg (HfG-FR);
-d) die Hochschule Freiburg für Soziale Arbeit (HFSA);
+c) …
+d) …
 e) die Kantonale Lehrmittelverwaltung (KLV).
 Art. 2
 Sicherheits- und Justizdirektion (SJD)
@@ -118,7 +118,7 @@ g) das Amt für Statistik (StatA);
 h) das Wohnungsamt (WA).
 2 Folgende Einheiten sind ihr administrativ zugewiesen:
 a) die Öffentliche Arbeitslosenkasse (ÖALK);
-b) die Fachhochschule Freiburg für Technik und Wirtschaft (FHF-TW).
+b) die Fachhochschule Westschweiz//Freiburg (HES-SO//FR).
 Art. 5
 Direktion für Gesundheit und Soziales (GSD)
 1
@@ -172,7 +172,7 @@ h)
 das Generalsekretariat (GS-FIND);
 die Finanzverwaltung (FinV);
 die Kantonale Steuerverwaltung (KSTV);
-das Amt für Erbschafts- und Schenkungssteuern (ESSA);
+…
 das Amt für Personal und Organisation (POA);
 das Amt für Informatik und Telekommunikation (ITA);
 das Amt für Vermessung und Geomatik (VGA);
@@ -214,7 +214,8 @@ Staatskanzlei (SK)
 1 Der Staatskanzlei sind folgende Verwaltungseinheiten unterstellt:
 
 a) das Amt für Gesetzgebung (GeGA);
-b) das Amt für Drucksachen und Material (DMA).
+b) das Amt für Drucksachen und Material (DMA);
+c) das Staatsarchiv (StAF).
 2 Ihr ist ausserdem die kantonale Behörde für Öffentlichkeit und
 Datenschutz (ÖDSB) administrativ zugewiesen.
 Art. 9
@@ -226,7 +227,8 @@ b) die Finanzverwaltung;
 c) das Amt für Personal und Organisation;
 d) das Amt für Informatik und Telekommunikation;
 e) das Hochbauamt;
-f) das Amt für Drucksachen und Material.
+f) das Amt für Drucksachen und Material;
+g) das Staatsarchiv.
 Art. 10
 Organigramme
 Die offiziellen Organigramme der Direktionen und der Staatskanzlei
@@ -237,9 +239,6 @@ folgende Punkte beziehen:
 a) weitere Aspekte der grafischen Darstellung der Organigramme der
 Direktionen, die nötig sind, damit diese im Internet und in anderen
 Publikationen verbreitet werden können;
-b) Darstellung der Organigramme der Verwaltungseinheiten nach den
-Regeln des Corporate Design des Staates;
-c) Erstellungs- und Nachführungsprozess der Organigramme;
 1
 
 5
@@ -248,6 +247,9 @@ Verwaltungseinheiten der Direktionen und der Staatskanzlei – V
 
 122.0.13
 
+b) Darstellung der Organigramme der Verwaltungseinheiten nach den
+Regeln des Corporate Design des Staates;
+c) Erstellungs- und Nachführungsprozess der Organigramme;
 d) Grundsätze der Veröffentlichung der Organigramme auf den Websites
 des Staates und in anderen Publikationen.
 Art. 11
@@ -342,53 +344,6 @@ Verwaltungseinheiten der Direktionen und der Staatskanzlei – V
 
 Volkswirtschaftsdirektion (VWD)
 
-Direktion
-
-Volkswirtschaftsdirektion
-(VWD)
-
-Generalsekretariat
-
-Generalsekretariat
-(GS-VWD)
-
-Unterstellte
-Verwaltungseinheit
-
-Wirtschaftsförderung
-Kanton Freiburg
-(WIF)
-
-Amt für den Arbeitsmarkt
-(AMA)
-
-Handelsregisteramt
-(HRA)
-
-Amt für Berufsbildung
-(BBA)
-
-Amt für Energie
-(AfE)
-
-Amt für Statistik
-(StatA)
-
-Wohnungsamt
-(WA)
-
-Administrativ
-zugewiesene Einheit
-
-Öffentliche
-Arbeitslosenkasse
-(ÖALK)
-
-Fachhochschule Freiburg
-für Technik
-und Wirtschaft
-(FHF-TW)
-
 10
 
 Verwaltungseinheiten der Direktionen und der Staatskanzlei – V
@@ -456,57 +411,6 @@ Verwaltungseinheiten der Direktionen und der Staatskanzlei – V
 
 Finanzdirektion (FIND)
 
-Direktion
-
-Finanzdirektion
-(FIND)
-
-Generalsekretariat
-
-Generalsekretariat
-(GS-FIND)
-
-Zentraler Dienst
-
-Finanzverwaltung
-(FinV)
-
-Amt für Personal
-und Organisation
-(POA)
-
-Amt für Informatik und
-Telekommunikation
-(ITA)
-
-Unterstellte
-Verwaltungseinheit
-
-Kantonale
-Steuerverwaltung
-(KSTV)
-
-Amt für Erbschafts- und
-Schenkungssteuern
-(ESSA)
-
-Amt für Vermessung
-und Geomatik
-(VGA)
-
-Grundbuchämter
-(GB)
-
-Administrativ
-zugewiesene Einheit
-
-Finanzinspektorat
-(FI)
-
-Pensionskasse des
-Staatspersonals
-(PKSPF)
-
 12
 
 Verwaltungseinheiten der Direktionen und der Staatskanzlei – V
@@ -522,27 +426,5 @@ Verwaltungseinheiten der Direktionen und der Staatskanzlei – V
 122.0.13
 
 Staatskanzlei (SK)
-
-Direktion
-
-Staatskanzlei
-(SK)
-
-Zentraler Dienst
-
-Amt für Gesetzgebung
-(GeGA)
-
-Administrativ
-zugewiesene Einheit
-
-Amt für Drucksachen
-und Material
-(DMA)
-
-Kantonale Behörde
-für Öffentlichkeit
-und Datenschutz
-(ÖDSB)
 
 14
