@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/413"
 title: "Verordnung vom 18. Juni 2010 über die elektronische Übermittlung im Rahmen von Zivil- und Strafprozessen sowie von Schuldbetreibungs- und Konkursverfahren (VeÜ-ZSSV)"
 short: "VeÜ-ZSSV"
 lang: "de"
-version: "2013-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/413/20130701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-413-20130701-de-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/413/20160101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-413-20160101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ von Schuldbetreibungs- und Konkursverfahren
 272.1
 
 (VeÜ-ZSSV)1
-vom 18. Juni 2010 (Stand am 1. Juli 2013)
+vom 18. Juni 2010 (Stand am 1. Januar 2016)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 130 Absatz 2, 139 Absatz 2 und 400 Absatz 1
@@ -48,14 +48,13 @@ Eine Plattform für die sichere Zustellung (Zustellplattform) wird anerkannt, we
 a.
 
 für Signatur und Verschlüsselung Schlüsselpaare einsetzt, die auf Zertifikaten einer anerkannten Anbieterin von Zertifizierungsdiensten nach dem
-Bundesgesetz vom 19. Dezember 20035 über die elektronische Signatur
-(anerkannte Anbieterin) basieren;
+Bundesgesetz vom 19. Dezember 20035 über die elektronische Signatur (anerkannte Anbieterin) basieren;
 
 b.
 
 unverzüglich eine Quittung ausstellt mit dem Zeitpunkt des Eingangs einer
 Eingabe auf der Zustellplattform oder der Übergabe durch die Plattform an
-die Adressatin oder den Adressaten; diese Quittung und der von einem syn-
+die Adressatin oder den Adressaten; diese Quittung und der von einem synchronisierten Zeitstempeldienst bestätigte Zeitpunkt ist mit einer elektro-
 
 AS 2010 3105
 1
@@ -76,7 +75,7 @@ SR 943.03
 
 Zivilrechtspflege
 
-chronisierten Zeitstempeldienst bestätigte Zeitpunkt ist mit einer elektronischen Signatur zu versehen, die auf einem Zertifikat einer anerkannten
+nischen Signatur zu versehen, die auf einem Zertifikat einer anerkannten
 Anbieterin basiert;
 c.
 
@@ -84,11 +83,9 @@ nachweist, welche Dokumente übermittelt wurden;
 
 d.
 
-die Eingaben und Verfügungen in geeigneter Weise vor unberechtigtem
-Zugriff durch Dritte schützt; liegt die Zustellplattform ausserhalb des
-geschützten Bereichs der Behörde, so dürfen die Eingaben und Verfügungen
-nur in verschlüsselter Form auf der Zustellplattform abgelegt werden und
-nur für die Behörde und die Adressatin oder den Adressaten lesbar sein;
+die Eingaben und Verfügungen in geeigneter Weise vor unberechtigtem Zugriff durch Dritte schützt; liegt die Zustellplattform ausserhalb des geschützten Bereichs der Behörde, so dürfen die Eingaben und Verfügungen nur in
+verschlüsselter Form auf der Zustellplattform abgelegt werden und nur für
+die Behörde und die Adressatin oder den Adressaten lesbar sein;
 
 e.
 
@@ -103,8 +100,7 @@ Bundesverwaltung bezüglich sicherer Übermittlung zu kommunizieren;
 g.
 
 den Verkehr mit den andern anerkannten Zustellplattformen sicherstellt und
-die Nutzung von Vermittlungsfunktionen und Teilnehmerverzeichnissen
-unentgeltlich zur Verfügung stellt.
+die Nutzung von Vermittlungsfunktionen und Teilnehmerverzeichnissen unentgeltlich zur Verfügung stellt.
 
 Art. 3
 
@@ -151,7 +147,7 @@ Fassung gemäss Ziff. I der V vom 15. Mai 2013, in Kraft seit 1. Juli 2013
 SR 172.041.1
 
 Elektronische Übermittlung im Rahmen von Zivil- und Strafprozessen sowie
-von Schuldbetreibungs- und Konkursverfahren
+von Schuldbetreibungs- und Konkursverfahren.V
 
 Art. 5
 
@@ -285,7 +281,7 @@ Papierausdruck einer elektronischen Eingabe
 4
 
 Elektronische Übermittlung im Rahmen von Zivil- und Strafprozessen sowie
-von Schuldbetreibungs- und Konkursverfahren
+von Schuldbetreibungs- und Konkursverfahren.V
 
 272.1
 
@@ -338,21 +334,25 @@ aus dem Anerkennungsgesuch nach summarischer Prüfung ersichtlich ist, dass die
 Voraussetzungen nach Artikel 2 wahrscheinlich erfüllt sind.
 2 Vorläufige Anerkennungen nach Absatz 1 sowie solche nach bisherigem Recht
 
-gelten bis zum definitiven Entscheid, längstens aber bis zum 31. Dezember 2015.
-Art. 16
+gelten bis zum definitiven Entscheid, längstens aber bis zum 31. Dezember 2016.10
 
-Inkrafttreten
-
-Diese Verordnung tritt am 1. Januar 2011 in Kraft.
 9
+10
 
 Fassung gemäss Ziff. I der V vom 15. Mai 2013, in Kraft seit 1. Juli 2013
 (AS 2013 1535).
+Fassung gemäss Ziff. I der V vom 4. Dez. 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 5565).
 
 5
 
 272.1
-
-6
+Art. 16
 
 Zivilrechtspflege
+
+Inkrafttreten
+
+Diese Verordnung tritt am 1. Januar 2011 in Kraft.
+
+6
