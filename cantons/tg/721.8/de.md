@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "721.8"
 title: "Wassernutzungsgesetz"
 lang: "de"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/86159/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/86161/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17524"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 721.8
 
 Wassernutzungsgesetz
-vom 25. August 1999 (Stand 1. August 2013)
+vom 25. August 1999 (Stand 1. Januar 2016)
 
 1. Allgemeine Bestimmungen
 § 1
@@ -230,17 +230,19 @@ Wassernutzungsgesetz (WNG)
 Verleihungsgebühren
 1 Für die Verleihung von Nutzungsrechten an öffentlichem Wasser erhebt die Konzessions- oder Bewilligungsbehörde für jedes volle Jahr der konzessionierten oder
 bewilligten Nutzungsdauer folgende Gebühren:
-1
-Fr. –.20 pro l/min konzessionierter Entnahmemenge für die Nutzung als Trinkoder Brauchwasser;
+1 * Fr. –.60 pro l/min konzessionierter Entnahmemenge für die Nutzung als Trinkoder Brauchwasser;
 2.
 Fr. –.10 pro kW Bruttoleistung bei einer rechnerischen Bruttoleistung bis und
 mit 150 kW und Fr. –.30 pro kW Bruttoleistung bei einer rechnerischen Bruttoleistung von mehr als 150 kW für Wasserkraftnutzungen;
-3.
-Fr. 2.50 bis Fr. 10.– pro m² der beanspruchten Bruttofläche für die räumliche
-Nutzung von Oberflächengewässern durch Bauten oder Anlagen.
+3. * Fr. 3.50 bis Fr. 13.– pro m² der beanspruchten Bruttofläche für die räumliche
+Nutzung von Oberflächengewässern durch Bauten oder Anlagen;
+4. * Fr. 3.– pro m² der beanspruchten Bruttofläche für Bootsstationierungen und
+zugehörige Anlagen der Gemeinde;
+5. * Fr. 150.– pro Bojenplatz der Gemeinde.
 2 Die Verleihungsgebühren betragen für die konzessionierte oder bewilligte Nutzungsdauer mindestens Fr. 200.–.
-3 Für Wassernutzungen zu öffentlichen Zwecken, insbesondere für die öffentliche
-Wasserversorgung und die Bootsstationierungsanlagen der Gemeinden, werden lediglich Verfahrensgebühren erhoben.
+3 Für die öffentliche Wasserversorgung sowie für Bauten oder Anlagen, die nach
+§ 10 des Gesetzes zum Schutz und zur Pflege der Natur und der Heimat 1) geschützt
+sind, werden lediglich Verfahrensgebühren erhoben. *
 
 3. Wasserversorgung
 § 18
@@ -249,24 +251,26 @@ Zweck
 § 19
 Begriff
 1 Wasserversorgungen im Sinne dieses Gesetzes sind alle Wasserversorgungen, die
-Erschliessungsanlagen gemäss Planungs- und Baugesetz 1) erstellen oder betreiben
+Erschliessungsanlagen gemäss Planungs- und Baugesetz 2) erstellen oder betreiben
 und das Wasser gegen Beiträge und Gebühren abgeben.
-§ 20
-Aufgaben der Gemeinden
-1 Die öffentliche Wasserversorgung ist Sache der Gemeinden, soweit dieses Gesetz
-bestimmte Aufgaben nicht anderen Stellen überträgt.
 
 1)
+2)
 
 6
 
+450.1
 700
 
 Wassernutzungsgesetz (WNG)
 
 721.8
 
-Die Gemeinden erstellen ein generelles Wasserversorgungsprojekt als Grundlage
+§ 20
+Aufgaben der Gemeinden
+1 Die öffentliche Wasserversorgung ist Sache der Gemeinden, soweit dieses Gesetz
+bestimmte Aufgaben nicht anderen Stellen überträgt.
+2 Die Gemeinden erstellen ein generelles Wasserversorgungsprojekt als Grundlage
 für den Ausbau der Wasserversorgung. Sie berücksichtigen dabei die Vorgaben des
 kantonalen Richtplans und der Regionalstudien des Kantons. Das Projekt bedarf der
 Genehmigung des zuständigen Departementes des Regierungsrates.
@@ -274,8 +278,6 @@ Genehmigung des zuständigen Departementes des Regierungsrates.
 4 Sie erlassen ein Reglement über die Wasserversorgung.
 5 Sie führen die direkte Aufsicht über die weiteren Trägerschaften nach § 21, soweit
 die Verordnung diese Aufgabe nicht anderen Stellen überträgt.
-2
-
 § 21
 Weitere Trägerschaften
 1 Die Aufgaben der Gemeinden gemäss § 20 Absatz 1, 2 und 3 können durch Vertrag
@@ -296,9 +298,6 @@ Anschlusspflicht
 Ausnahmen bewilligen, sofern eine anderweitige einwandfreie Wasserversorgung
 zur Verfügung steht und der öffentlichen Wasserversorgung kein unzumutbarer
 Nachteil entsteht.
-§ 24
-Finanzierung
-1 Die Wasserversorgung hat selbsttragend zu sein. Zur Finanzierung erheben die Trä ger der Wasserversorgungen Beiträge und Gebühren.
 
 7
 
@@ -306,9 +305,11 @@ Finanzierung
 
 Wassernutzungsgesetz (WNG)
 
-Die Erhebung von Erschliessungsbeiträgen und Anschlussgebühren richtet sich
+§ 24
+Finanzierung
+1 Die Wasserversorgung hat selbsttragend zu sein. Zur Finanzierung erheben die Trä ger der Wasserversorgungen Beiträge und Gebühren.
+2 Die Erhebung von Erschliessungsbeiträgen und Anschlussgebühren richtet sich
 nach den Bestimmungen des Planungs- und Baugesetzes 1).
-2
 
 4. Räumliche Nutzung der Oberflächengewässer
 4.1. Allgemeines
@@ -427,19 +428,39 @@ Element
 Erlass
 § 1 Abs. 1, 4.
 § 15 Abs. 2, 4.
+§ 17 Abs. 1, 1
+§ 17 Abs. 1, 3.
+§ 17 Abs. 1, 4.
+§ 17 Abs. 1, 5.
+§ 17 Abs. 3
 
 Beschluss
 25.08.1999
 27.03.2013
 21.12.2011
+22.04.2015
+22.04.2015
+22.04.2015
+22.04.2015
+22.04.2015
 
 Inkrafttreten
 01.01.2000
 01.08.2013
 01.01.2013
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 
 Änderung
 Erstfassung
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
 eingefügt
 geändert
 
@@ -447,5 +468,10 @@ Amtsblatt
 ABl. 35/1999
 14/2013
 1/2012
+18/2015
+18/2015
+18/2015
+18/2015
+18/2015
 
 11
