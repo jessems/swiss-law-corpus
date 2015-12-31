@@ -3,113 +3,109 @@ jurisdiction: "FR"
 number: "122.8.2"
 title: "Gesetz betreffend die Dauer der öffentlichen Nebenämter"
 lang: "de"
-version: "2004-01-01"
-source: "https://www.lexfind.ch/tolv/24686/de"
+version: "2016-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.8.2/versions/5623/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5517"
-format: "pdf"
+format: "lexwork"
 ---
 
 122.8.2
-Gesetz
-vom 22. September 1982
 
-betreffend die Dauer der öffentlichen Nebenämter
+Gesetz betreffend die Dauer der öffentlichen Nebenämter
+
+vom 22.09.1982 (Fassung in Kraft getreten am 01.01.2016)
 
 Der Grosse Rat des Kantons Freiburg
+
 gestützt auf Artikel 34 der Staatsverfassung;
-gestützt auf Artikel 2 Abs. 3 des Gesetzes vom 22. Mai 1975 über das
-Dienstverhältnis des Staatspersonals;
+
+gestützt auf Artikel 2 Abs. 3 des Gesetzes vom 22. Mai 1975 über das Dienstverhältnis des Staatspersonals;
+
 nach Einsicht in die Botschaft des Staatsrates vom 16. Juli 1982;
+
 auf Antrag dieser Behörde,
 
 beschliesst:
-Art. 1
-Geltungsbereich
-1 Dieses Gesetz ist, unter Vorbehalt von Artikel 3 Abs. 1, anwendbar auf
-Personen, welche eine nebenamtliche Tätigkeit im Dienste des Staates,
-seiner Anstalten oder seiner Institutionen ausüben, auf Mitglieder der
-ständigen Kommissionen des Staates, seiner Anstalten oder seiner
-Institutionen sowie auf die Delegierten des Staates innerhalb von
-Körperschaften oder Anstalten privaten oder öffentlichen Rechtes. Die
-Sonderbestimmungen anderer Gesetze bleiben vorbehalten.
-2 Das vorliegende Gesetz findet weder auf das Grossratsmandat noch auf
-die Nebenämter der Rechtspflege Anwendung.
-Art. 2
 
-Amtsdauer
-a) Grundsatz
-1 Die in Artikel 1 Abs. 1 erwähnten Personen, unter Ausnahme jener,
-welche mit privatrechtlichem Vertrag angestellt sind, werden für eine
-Amtsdauer von vier Jahren ernannt.
-2 Die Amtsperiode für öffentliche Nebenämter beginnt mit dem Datum des
-Inkrafttretens dieses Gesetzes.
-3 Findet die Ernennung während einer Amtsperiode statt, so gilt sie bis zu
-deren Ablauf.
+###### Art. 1 Geltungsbereich
 
-1
+<sup>1</sup> Dieses Gesetz ist, unter Vorbehalt von Artikel 3 Abs. 1, anwendbar auf Personen, welche eine nebenamtliche Tätigkeit im Dienste des Staates, seiner Anstalten oder seiner Institutionen ausüben, auf Mitglieder der ständigen Kommissionen des Staates, seiner Anstalten oder seiner Institutionen. Die Sonderbestimmungen anderer Gesetze bleiben vorbehalten.
 
-Dauer der öffentlichen Nebenämter – G
+<sup>2</sup> Das vorliegende Gesetz findet weder auf das Grossratsmandat noch auf die Nebenämter der Rechtspflege Anwendung.
 
-Art. 3
+<sup>3</sup> Die Mandatsdauer der Delegierten des Staates innerhalb von Körperschaften oder Anstalten privaten oder öffentlichen Rechts und die zahlenmässige Beschränkung dieser Mandate werden in einer Verordnung des Staatsrats geregelt.
 
-122.8.2
+###### Art. 2 Amtsdauer – Grundsatz
 
-b) Beschränkung der Amtszeit
+<sup>1</sup> Die in Artikel 1 Abs. 1 erwähnten Personen werden für eine Amtsdauer von fünf Jahren ernannt.
 
-1 Die Amtszeit der in Artikel 1 Abs. 1 erwähnten Kommissionsmitglieder
+<sup>2</sup> Die Amtsperiode für öffentliche Nebenämter beginnt am 1. Juli im ersten Jahr der Legislaturperiode.
 
-und Delegierten des Staates ist auf vier Amtsperioden begrenzt.
-2 Magistraten und Beamte, welche aufgrund ihrer Funktion ernannt sind,
+<sup>3</sup> Findet die Ernennung während einer Amtsperiode statt, so gilt sie bis zu deren Ablauf. Der Staatsrat kann auf dem Reglementsweg Ausnahmen vorsehen, namentlich wenn ein Mitglied nicht mehr der vertretenen Personengruppe angehört.
 
-sowie Mitglieder, welche nicht vom Staat bezeichnet werden, sind von
-dieser Beschränkung nicht betroffen.
-3 Die Amtszeit nach einer Ernennung im Verlaufe einer Amtsperiode wird
-auf die vier Amtsperioden nicht angerechnet.
-Art. 4
+###### Art. 3 Amtsdauer – Beschränkung der Amtszeit
 
-Altersgrenze
+<sup>1</sup> Die Amtszeit der Mitglieder der ständigen Kommissionen ist auf drei Amtsperioden begrenzt.
 
-…
-Art. 5
-…
+<sup>2</sup> Magistraten und Beamte, welche aufgrund ihrer Funktion ernannt sind, sowie Mitglieder, welche nicht vom Staat bezeichnet werden, sind von dieser Beschränkung nicht betroffen.
 
-Übergangsrecht
+<sup>3</sup> Die Amtszeit nach einer Ernennung im Verlaufe einer Amtsperiode wird auf die drei Amtsperioden nicht angerechnet.
 
-Art. 6
+###### Art. 4 …
 
-Aufhebung
+###### Art. 5 … (gegenstandslos gewordenes Übergangsrecht)
 
-Es werden aufgehoben:
-– das Gesetz vom 20. November 1879 betreffend Abänderung des
-Gesetzes vom 24. Januar 1851 über die Dauer der Staatsbeamtungen;
-– das Gesetz vom 11. Februar 1965 betreffend Beschränkung der Dauer
-nichtständiger öffentlicher Ämter;
-– der Beschluss vom 1. März 1977 betreffend die Festsetzung der
-Amtsdauer der Mitglieder der ständigen Verwaltungskommissionen.
-Art. 7
+###### Art. 6 Aufhebung
 
-Änderung
+<sup>1</sup> Es werden aufgehoben:
 
-Nachfolgende Gesetze werden wie folgt geändert:
-1. Gesetz vom 20. November 1913 über die Freiburger Staatsbank
-...
-2. Gesetz vom 9. Mai 1950 über die Freiburgischen Elektrizitätswerke
-...
-3. ...
-4. Gesetz vom 22. Mai 1975 über die Pensionskasse des Staatspersonals
-...
+- a) das Gesetz vom 20. November 1879 betreffend Abänderung des Gesetzes vom 24. Januar 1851 über die Dauer der Staatsbeamtungen;
+- b) das Gesetz vom 11. Februar 1965 betreffend Beschränkung der Dauer nichtständiger öffentlicher Ämter;
+- c) der Beschluss vom 1. März 1977 betreffend die Festsetzung der Amtsdauer der Mitglieder der ständigen Verwaltungskommissionen.
 
-2
+###### Art. 7 Änderung
 
-Dauer der öffentlichen Nebenämter – G
+<sup>1</sup> Nachfolgende Gesetze werden wie folgt geändert:
 
-Art. 8
+- 1. Gesetz vom 20. November 1913 über die Freiburger Staatsbank
 
-122.8.2
+  -
 
-Inkrafttreten
+- 2. Gesetz vom 9. Mai 1950 über die Freiburgischen Elektrizitätswerke
 
-Der Staatsrat ist mit dem Vollzug dieses Gesetzes beauftragt, das am 1.
-Januar 1984 in Kraft tritt.
+  -
 
-3
+- 3. …
+- 4. Gesetz vom 22. Mai 1975 über die Pensionskasse des Staatspersonals
+
+  -
+
+###### Art. 8 Inkrafttreten
+
+<sup>1</sup> Der Staatsrat ist mit dem Vollzug dieses Gesetzes beauftragt, das am 1. Januar 1984 in Kraft tritt.
+
+BL/AGS 1982 f 144 / d 148
+
+# Änderungstabelle – Nach Beschlussdatum
+
+| Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
+|---|---|---|---|---|
+| 22.09.1982 | Erlass | Grunderlass | 01.01.1984 | BL/AGS 1982 f 144 / d 148 |
+| 12.11.1982 | Art. 7 | geändert | 01.01.1984 | BL/AGS 1982 f 183 / d 187 |
+| 07.11.2003 | Art. 2 | geändert | 01.01.2004 | 2003_145 |
+| 07.11.2003 | Art. 4 | aufgehoben | 01.01.2004 | 2003_145 |
+| 10.09.2015 | Art. 1 | geändert | 01.01.2016 | 2015_089 |
+| 10.09.2015 | Art. 2 | geändert | 01.01.2016 | 2015_089 |
+| 10.09.2015 | Art. 3 | geändert | 01.01.2016 | 2015_089 |
+
+# Änderungstabelle – Nach Artikel
+
+| Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
+|---|---|---|---|---|
+| Erlass | Grunderlass | 22.09.1982 | 01.01.1984 | BL/AGS 1982 f 144 / d 148 |
+| Art. 1 | geändert | 10.09.2015 | 01.01.2016 | 2015_089 |
+| Art. 2 | geändert | 07.11.2003 | 01.01.2004 | 2003_145 |
+| Art. 2 | geändert | 10.09.2015 | 01.01.2016 | 2015_089 |
+| Art. 3 | geändert | 10.09.2015 | 01.01.2016 | 2015_089 |
+| Art. 4 | aufgehoben | 07.11.2003 | 01.01.2004 | 2003_145 |
+| Art. 7 | geändert | 12.11.1982 | 01.01.1984 | BL/AGS 1982 f 183 / d 187 |
