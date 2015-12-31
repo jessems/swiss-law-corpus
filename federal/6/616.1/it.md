@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1991/857_857_857"
 title: "Legge federale del 5 ottobre 1990 sugli aiuti finanziari e le indennità (Legge sui sussidi, LSu)"
 short: "LSu"
 lang: "it"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/857_857_857/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1991-857_857_857-20080101-it-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/857_857_857/20160101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1991-857_857_857-20160101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,8 +15,8 @@ sugli aiuti finanziari e le indennità
 
 616.1
 
-(Legge sui sussidi [LSu])
-del 5 ottobre 1990 (Stato 1° gennaio 2008)
+(Legge sui sussidi, LSu)
+del 5 ottobre 1990 (Stato 1° gennaio 2016)
 
 L’Assemblea federale della Confederazione Svizzera,
 viste le competenze costituzionali per la concessione di aiuti finanziari
@@ -49,10 +49,7 @@ d.
 
 siano stabiliti secondo le esigenze della politica finanziaria;
 
-e.
-
-... 3
-
+e.3 ...
 2 La presente legge istituisce i principi per legiferare e contiene disposizioni generali
 
 sui singoli ordinamenti di aiuti finanziari e indennità.
@@ -66,7 +63,10 @@ federale.
 2 Il capitolo 3 è applicabile salvo disposizioni contrarie di altre leggi federali o di
 
 altri decreti federali di obbligatorietà generale.
+3 Il capitolo 3 è applicabile per analogia, per quanto compatibile con lo scopo delle
 
+prestazioni, agli aiuti finanziari e alle indennità che non sono concessi in forma di
+prestazioni pecuniarie non rimborsabili.
 RU 1991 857
 1
 [CS 1 3]
@@ -83,10 +83,6 @@ finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), con 
 
 Concessione di sussidi
 
-3 Il capitolo 3 è applicabile per analogia, per quanto compatibile con lo scopo delle
-
-prestazioni, agli aiuti finanziari e alle indennità che non sono concessi in forma di
-prestazioni pecuniarie non rimborsabili.
 4 Il capitolo 3 non si applica tuttavia:
 
 a.4 alle prestazioni fornite a Stati esteri o a beneficiari di aiuti finanziari o di
@@ -129,9 +125,12 @@ Riesame periodico
 
 delle norme concernenti gli aiuti finanziari e le indennità ai principi del presente
 capitolo.
-2 Il Consiglio federale presenta all’Assemblea federale un rapporto sul risultato del
+2 Il
 
-riesame. Se necessario, propone la modifica o l’abrogazione di atti legislativi fede4
+Consiglio federale riferisce all’Assemblea federale sul risultato dei riesami
+segnatamente:
+
+4
 5
 
 2
@@ -142,14 +141,22 @@ RS 192.12
 
 616.1
 
-Legge federale
+L sui sussidi
 
-rali e provvede per la modifica o l’abrogazione di ordinanze o regolamenti. Tiene
-conto dell’interesse dei beneficiari di aiuti finanziari e di indennità all’evoluzione
-continuativa del diritto.
-3 Il Dipartimento federale delle finanze elabora con i dipartimenti competenti i pro-
+a.
 
-getti e i rapporti necessari e presenta proposte al Consiglio federale.
+nei messaggi con cui propone di:
+1. stanziare crediti d’impegno o limiti di spesa,
+2. modificare norme in materia di sussidi;
+
+b.
+
+nel messaggio concernente il consuntivo.6
+
+3 Se
+
+necessario, il Consiglio federale propone all’Assemblea federale modifiche
+legislative e provvede ad adeguare di conseguenza le proprie ordinanze.7
 
 Sezione 2: Aiuti finanziari
 Art. 6
@@ -161,8 +168,11 @@ a.
 
 la Confederazione ha interesse all’adempimento di un compito;
 
-b.6 secondo una giudiziosa ripartizione dei compiti e degli oneri, il compito non
+b.8
+
+secondo una giudiziosa ripartizione dei compiti e degli oneri, il compito non
 deve essere adempiuto o promosso autonomamente dai Cantoni;
+
 c.
 
 il compito non può essere debitamente adempiuto senza l’aiuto finanziario
@@ -180,7 +190,7 @@ Art. 7
 
 Principi particolari
 
-Le norme in materia di aiuti finanziari si fondano sui seguenti principi:7
+Le norme in materia di aiuti finanziari si fondano sui seguenti principi:9
 a.
 
 il compito deve poter essere adempiuto appropriatamente con un minimo di
@@ -191,21 +201,19 @@ b.
 il volume dell’aiuto finanziario deve essere determinato in base all’interesse
 della Confederazione, come anche all’interesse dei beneficiari all’adempimento del compito;
 
-c.8 il beneficiario deve fornire una propria prestazione commisurata alla sua
+c.10 il beneficiario deve fornire una propria prestazione commisurata alla sua
 capacità economica;
-d.
 
 6
-
 7
-
 8
 
-il beneficiario deve far capo agli sforzi autonomi che si possono ragionevolmente pretendere da lui e alle altre possibilità di finanziamento;
+9
 
-Nuovo testo giusta il n. II 10 della LF del 6 ott. 2006 (Nuova impostazione della
-perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni),
-in vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
+Nuovo testo giusta il n. 3 dell’all. alla LF del 26 set. 2014 (Nuovo modello di gestione
+dell’Amministrazione federale), in vigore dal 1° gen. 2016 (RU 2015 1583; FF 2014 711).
+Nuovo testo giusta il n. 3 dell’all. alla LF del 26 set. 2014 (Nuovo modello di gestione
+dell’Amministrazione federale), in vigore dal 1° gen. 2016 (RU 2015 1583; FF 2014 711).
 Nuovo testo giusta il n. II 10 della LF del 6 ott. 2006 (Nuova impostazione della
 perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni),
 in vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
@@ -218,6 +226,10 @@ in vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
 616.1
 
 Concessione di sussidi
+
+d.
+
+il beneficiario deve far capo agli sforzi autonomi che si possono ragionevolmente pretendere da lui e alle altre possibilità di finanziamento;
 
 e.
 
@@ -238,12 +250,9 @@ h.
 deve essere per quanto possibile tenuto conto degli imperativi della politica
 finanziaria, in particolare subordinando la prestazione alle disponibilità creditizie e stabilendo aliquote massime;
 
-i.9
-
-gli aiuti finanziari ai Cantoni possono essere accordati nell’ambito di accordi
+i.11 gli aiuti finanziari ai Cantoni possono essere accordati nell’ambito di accordi
 di programma e fissati globalmente o forfettariamente.
-
-Art. 810
+Art. 812
 
 Aiuti finanziari complementari dei Cantoni
 
@@ -276,11 +285,27 @@ i vantaggi risultanti dal compito non compensano l’onere finanziario.
 
 locali di diritto pubblico se:
 
-9
-
 10
 
+11
+
+12
+
 4
+
+Nuovo testo giusta il n. II 10 della LF del 6 ott. 2006 (Nuova impostazione della
+perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni),
+in vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
+Introdotta dal n. II 10 della LF del 6 ott. 2006 (Nuova impostazione della perequazione
+finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal
+1° gen. 2008 (RU 2007 5779; FF 2005 5349).
+Nuovo testo giusta il n. II 10 della LF del 6 ott. 2006 (Nuova impostazione della
+perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni),
+in vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
+
+616.1
+
+L sui sussidi
 
 a.
 
@@ -291,23 +316,12 @@ b.
 i Cantoni devono adempiere compiti che esulano dalla semplice esecuzione
 amministrativa di disposizioni federali;
 
-Introdotta dal n. II 10 della LF del 6 ott. 2006 (Nuova impostazione della perequazione
-finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal
-1° gen. 2008 (RU 2007 5779; FF 2005 5349).
-Nuovo testo giusta il n. II 10 della LF del 6 ott. 2006 (Nuova impostazione della
-perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni),
-in vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
-
-616.1
-
-Legge federale
-
 c.
 
 il costo dell’esecuzione dei compiti non può essere ampiamente addossato ai
 beneficiari o a chi ne è causa, oppure
 
-d.11 le indennità devono essere versate nell’ambito di accordi di programma tra
+d.13 le indennità devono essere versate nell’ambito di accordi di programma tra
 Confederazione e Cantoni.
 Art. 10
 
@@ -352,13 +366,13 @@ per il calcolo dell’indennità, il margine di azione del Cantone a livello
 dell’elaborazione e della decisione, nonché la possibilità di partecipazione
 dei beneficiari e di chi è causa del provvedimento;
 
-b.12 il fatto che, di norma, l’indennità dev’essere accordata nell’ambito di accordi
+b.14 il fatto che, di norma, l’indennità dev’essere accordata nell’ambito di accordi
 di programma e fissata globalmente o forfettariamente;
 c.
 
-11
+13
 
-12
+14
 
 il pagamento dell’indennità al Cantone, anche se il compito è affidato a terzi.
 
@@ -434,7 +448,7 @@ Cantoni o per i quali essi versano prestazioni complementari.
 
 616.1
 
-Legge federale
+L sui sussidi
 
 5 L’autorità competente respinge mediante decisione formale le domande d’aiuto
 
@@ -475,7 +489,7 @@ sono dovute a modifiche autorizzate del progetto, al rincaro comprovato o ad alt
 fattori non influenzabili.
 
 Sezione 2: Concessione di aiuti finanziari e indennità
-Art. 1613
+Art. 1615
 
 Forma giuridica
 
@@ -496,7 +510,7 @@ occorra escludere che, nel caso di aiuti finanziari, il beneficiario rinunci uni
 3 Gli aiuti finanziari e le indennità sono di regola concessi ai Cantoni sulla base di
 
 accordi di programma.
-13
+15
 
 Nuovo testo giusta il n. I 2 della LF del 22 giu. 2007 sulla nuova impostazione della
 perequazione finanziaria e ripartizione dei compiti tra Confederazione e Cantoni,
@@ -566,12 +580,12 @@ Contratti: a. Principio
 
 1 Per essere valido, il contratto richiede la forma scritta; è fatto salvo l’articolo 16
 
-capoverso 314.
+capoverso 316.
 2 Dopo le trattative, l’autorità trasmette al richiedente una proposta con un termine
 
 per accettarla, il cui contenuto è retto dall’articolo 17 o dall’articolo 20a. Se la
 
-14
+16
 
 8
 
@@ -579,10 +593,10 @@ Ora: l’art. 16 cpv. 4
 
 616.1
 
-Legge federale
+L sui sussidi
 
 proposta si riferisce a un accordo di programma e concerne interessi comunali, il
-Cantone la sottopone per parere ai Comuni interessati.15
+Cantone la sottopone per parere ai Comuni interessati.17
 3 La proposta è notificata anche ai terzi legittimati a ricorrere. Questi nonché il
 
 richiedente possono chiedere entro trenta giorni una decisione impugnabile.
@@ -596,7 +610,7 @@ definitivo
 
 Invece della decisione prevista nell’articolo 18 capoverso 2, l’autorità modifica o
 completa il contratto secondo la procedura stabilita nell’articolo 19.
-Art. 20a16
+Art. 20a18
 
 Accordi di programma
 
@@ -629,9 +643,9 @@ una prassi uniforme e l’eguaglianza di trattamento.
 concesse soltanto nei limiti dei crediti stanziati o quelle per cui il richiedente non
 può far valere diritto alcuno (art. 13). I Cantoni stabiliscono gli ordini di priorità.
 
-15
+17
 
-16
+18
 
 Nuovo testo giusta il n. II 10 della LF del 6 ott. 2006 (Nuova impostazione della
 perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni),
@@ -707,7 +721,7 @@ Il beneficiario può procedere a modifiche importanti o comportanti spese supple
 
 616.1
 
-Legge federale
+L sui sussidi
 
 Art. 28
 
@@ -769,8 +783,8 @@ beneficiario ha agito colpevolmente, essa riscuote inoltre un interesse annuo de
 5 per cento dal giorno del versamento.
 4 Sono salve le restituzioni secondo l’articolo 12 della legge federale del 22 marzo
 
-197417 sul diritto penale amministrativo.
-17
+197419 sul diritto penale amministrativo.
+19
 
 RS 313.0
 
@@ -808,8 +822,8 @@ Art. 33
 Interruzione della prescrizione
 
 La prescrizione è interrotta da qualsiasi diffida scritta di pagamento. È sospesa fintanto che il debitore non può essere escusso in Svizzera.
-Art. 3418
-Art. 3519
+Art. 3420
+Art. 3521
 
 Protezione giuridica
 
@@ -820,8 +834,8 @@ la giustizia federale.
 
 il Consiglio federale può prevedere che le relative decisioni possono essere impugnate mediante opposizione.
 
-18
-19
+20
+21
 
 12
 
@@ -832,7 +846,7 @@ federale, in vigore dal 1° gen. 2007 (RO 2006 2197 1069 art. 1 lett. b; FF 2001
 
 616.1
 
-Legge federale
+L sui sussidi
 
 Sezione 5: Diritto applicabile
 Art. 36
@@ -851,7 +865,7 @@ Art. 37
 
 Delitti
 
-Gli articoli da 14 a 18 della legge del 22 marzo 197420 sul diritto penale amministrativo sono applicabili alla truffa in materia di prestazioni e di tasse, alla falsità in
+Gli articoli da 14 a 18 della legge del 22 marzo 197422 sul diritto penale amministrativo sono applicabili alla truffa in materia di prestazioni e di tasse, alla falsità in
 documenti, al conseguimento fraudolento di una falsa attestazione, alla soppressione
 di documenti e al favoreggiamento.
 Art. 38
@@ -867,7 +881,7 @@ Procedimento penale
 
 1 Le infrazioni di cui agli articoli 37 e 38 sono perseguite e giudicate, in virtù della
 
-legge del 22 marzo 197421 sul diritto penale amministrativo, dall’ufficio federale
+legge del 22 marzo 197423 sul diritto penale amministrativo, dall’ufficio federale
 competente per materia. Il Consiglio federale può dichiarare competente un’altra
 unità amministrativa della Confederazione.
 2 Gli organismi e i servizi cantonali che eseguono atti normativi federali in materia
@@ -884,8 +898,8 @@ capoversi 2 e 3, l’autorità competente può negargli l’assegnazione o il ve
 aiuti finanziari oppure esigere la restituzione delle prestazioni già fornite, incluso un
 interesse annuo del 5 per cento dal giorno del versamento.
 
-20
-21
+22
+23
 
 RS 313.0
 RS 313.0
@@ -928,25 +942,25 @@ Referendum ed entrata in vigore
 1 La presente legge sottostà al referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° aprile 199122.
+Data dell’entrata in vigore: 1° aprile 199124.
 
-22
+24
 
 14
 
 DCF del 28 mar. 1991
 
-Legge federale
+L sui sussidi
 
 616.1
 Allegato
 
 Modificazioni del diritto federale
-... 23
+... 25
 
-23
+25
 
-Le modifiche possono essere consultate alla RU 1991 857.
+Le mod. possono essere consultate alla RU 1991 857.
 
 15
 

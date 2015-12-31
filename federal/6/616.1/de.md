@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1991/857_857_857"
 title: "Bundesgesetz vom 5. Oktober 1990 über Finanzhilfen und Abgeltungen (Subventionsgesetz, SuG)"
 short: "SuG"
 lang: "de"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/857_857_857/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1991-857_857_857-20080101-de-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/857_857_857/20160101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1991-857_857_857-20160101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 616.1
 
 (Subventionsgesetz, SuG)
-vom 5. Oktober 1990 (Stand am 1. Januar 2008)
+vom 5. Oktober 1990 (Stand am 1. Januar 2016)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die verfassungsrechtlichen Zuständigkeiten zur Gewährung
@@ -49,10 +49,7 @@ d.
 
 nach finanzpolitischen Erfordernissen ausgestaltet werden;
 
-e.
-
-…3
-
+e.3 …
 2 Es stellt Grundsätze für die Rechtsetzung auf und formuliert allgemeine Bestim-
 
 mungen über die einzelnen Finanzhilfe- und Abgeltungsverhältnisse.
@@ -129,9 +126,7 @@ Periodische Prüfung
 1 Der Bundesrat prüft periodisch, mindestens alle sechs Jahre, ob die Bestimmungen
 
 über Finanzhilfen und Abgeltungen den Grundsätzen dieses Kapitels entsprechen.
-2 Der Bundesrat berichtet den eidgenössischen Räten über das Ergebnis der Prüfung.
 
-Er beantragt, wenn nötig, die Änderung oder Aufhebung von Erlassen der Bundesversammlung und sorgt für die Änderung oder Aufhebung von Verordnungen. Dabei
 4
 5
 
@@ -145,12 +140,22 @@ Subventionsgesetz
 
 616.1
 
-berücksichtigt er das Interesse der Empfänger von Finanzhilfen und Abgeltungen an
-einer steten Rechtsentwicklung.
-3 Das Eidgenössische Finanzdepartement erarbeitet gemeinsam mit den zuständigen
+2 Über das Ergebnis der Prüfungen berichtet der Bundesrat der Bundesversammlung
 
-Departementen die erforderlichen Vorlagen und Berichte und stellt dem Bundesrat
-Antrag.
+insbesondere:
+a.
+
+in den Botschaften, mit denen er beantragt:
+1. Verpflichtungskredite oder Zahlungsrahmen zu beschliessen,
+2. Subventionsbestimmungen zu ändern;
+
+b.
+
+in der Botschaft zur Staatsrechnung.6
+
+3 Der Bundesrat beantragt der Bundesversammlung nötigenfalls Gesetzesänderungen
+
+und sorgt für die erforderliche Anpassung seiner Verordnungen.7
 
 2. Abschnitt: Finanzhilfen
 Art. 6
@@ -162,8 +167,11 @@ a.
 
 der Bund ein Interesse an der Erfüllung einer Aufgabe hat;
 
-b.6 die Aufgabe aufgrund einer sinnvollen Aufgaben- und Lastenverteilung von
+b.8
+
+die Aufgabe aufgrund einer sinnvollen Aufgaben- und Lastenverteilung von
 den Kantonen nicht selbständig erfüllt oder gefördert werden muss;
+
 c.
 
 die Aufgabe ohne die Finanzhilfe nicht hinreichend erfüllt wird;
@@ -191,11 +199,27 @@ b.
 
 Das Interesse des Bundes sowie das Interesse der Empfänger an der Aufgabenerfüllung bestimmen das Ausmass der Finanzhilfe.
 
-c.7 Der Empfänger erbringt die Eigenleistung, die ihm aufgrund seiner wirtschaftlichen Leistungsfähigkeit zugemutet werden kann.
-
+c.9 Der Empfänger erbringt die Eigenleistung, die ihm aufgrund seiner wirtschaftlichen Leistungsfähigkeit zugemutet werden kann.
 6
-
 7
+8
+
+9
+
+Fassung gemäss Anhang Ziff. 3 des BG vom 26. Sept. 2014 (Neues Führungsmodell für
+die Bundesverwaltung), in Kraft seit 1. Jan. 2016 (AS 2015 1583; BBl 2014 767).
+Fassung gemäss Anhang Ziff. 3 des BG vom 26. Sept. 2014 (Neues Führungsmodell für
+die Bundesverwaltung), in Kraft seit 1. Jan. 2016 (AS 2015 1583; BBl 2014 767).
+Fassung gemäss Ziff. II 10 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit
+1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
+Fassung gemäss Ziff. II 10 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit
+1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
+
+3
+
+616.1
+
+Finanzhilfen und Abgeltungen
 
 d.
 
@@ -210,16 +234,6 @@ ihr Zweck und eine kostengünstige Aufgabenerfüllung erreicht werden können.
 f.
 
 Wenn möglich werden zeitlich befristete Aufbau-, Anpassungs- oder Überbrückungshilfen vorgesehen.
-Fassung gemäss Ziff. II 10 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit
-1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
-Fassung gemäss Ziff. II 10 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit
-1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
-
-3
-
-616.1
-
-Finanzhilfen und Abgeltungen
 
 g.
 
@@ -229,11 +243,8 @@ h.
 
 Den Erfordernissen der Finanzpolitik wird soweit möglich Rechnung getragen, insbesondere durch Kreditvorbehalte und Höchstsätze.
 
-i.8
-
-Finanzhilfen an die Kantone können im Rahmen von Programmvereinbarungen gewährt und global oder pauschal festgesetzt werden.
-
-Art. 89
+i.10 Finanzhilfen an die Kantone können im Rahmen von Programmvereinbarungen gewährt und global oder pauschal festgesetzt werden.
+Art. 811
 
 Finanzhilfen der Kantone
 
@@ -262,41 +273,38 @@ mit der Aufgabe verbundene Vorteile die finanzielle Belastung nicht ausgleichen.
 2 Bestimmungen, die Abgeltungen an Kantone oder ihre öffentlichrechtlichen Ge-
 
 bietskörperschaften vorsehen, können erlassen werden, wenn:
+
+10
+
+11
+
+4
+
 a.
 
-das Bundesrecht bei der Aufgabenübertragung über Rahmenvorschriften hinausgeht;
+das Bundesrecht bei der Aufgabenübertragung über Rahmenvorschriften
+hinausgeht;
 
 b.
 
 die Kantone Aufgaben erfüllen müssen, die über den administrativen Vollzug von Bundesrecht hinausgehen;
 
-c.
-
-die Kosten der Aufgabenerfüllung nicht weitgehend Begünstigten oder Verursachern überbunden werden können; oder
-
-d.10 die Abgeltungen im Rahmen von Programmvereinbarungen zwischen Bund
-und Kantonen ausgerichtet werden sollen.
-
-8
-
-9
-
-10
-
-4
-
 Eingefügt durch Ziff. II 10 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit
-1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
-Fassung gemäss Ziff. II 10 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit
 1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
 Fassung gemäss Ziff. II 10 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit
 1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
 
 Subventionsgesetz
 
-Art. 10
+c.
 
 616.1
+
+die Kosten der Aufgabenerfüllung nicht weitgehend Begünstigten oder Verursachern überbunden werden können; oder
+
+d.12 die Abgeltungen im Rahmen von Programmvereinbarungen zwischen Bund
+und Kantonen ausgerichtet werden sollen.
+Art. 10
 
 Besondere Grundsätze
 
@@ -337,12 +345,27 @@ a.
 Für die Höhe der Abgeltung sind der kantonale Gestaltungs- und Entscheidungsspielraum sowie die Möglichkeit der Beteiligung von Begünstigten
 und Verursachern zu berücksichtigen.
 
-b.11 Die Abgeltung wird in der Regel im Rahmen einer Programmvereinbarung
+b.13 Die Abgeltung wird in der Regel im Rahmen einer Programmvereinbarung
 gewährt und global oder pauschal festgesetzt.
 c.
 
+12
+
+13
+
 Die Abgeltung ist auch dann an den Kanton auszurichten, wenn dieser die
 Aufgabe durch Dritte erfüllen lässt.
+
+Fassung gemäss Ziff. II 10 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit
+1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
+Fassung gemäss Ziff. II 10 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit
+1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
+
+5
+
+616.1
+
+Finanzhilfen und Abgeltungen
 
 3. Kapitel:
 Allgemeine Bestimmungen für Finanzhilfen und Abgeltungen
@@ -356,18 +379,6 @@ Gesuch; Auskunftspflicht
 
 erteilen. Er hat ihr auch Einsicht in die Akten und den Zutritt an Ort und Stelle zu
 gewähren.
-
-11
-
-Fassung gemäss Ziff. II 10 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit
-1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
-
-5
-
-616.1
-
-Finanzhilfen und Abgeltungen
-
 3 Diese Pflichten bestehen auch nach der Gewährung von Finanzhilfen und Abgel-
 
 tungen, damit die zuständige Behörde die notwendigen Kontrollen durchführen und
@@ -404,6 +415,13 @@ Gesuche beurteilt werden. Der Bundesrat kann anordnen, dass ihm bestimmte Priori
 um Finanzhilfen und Abgeltungen geht, die ausschliesslich ihnen gewährt oder von
 ihnen ergänzt werden.
 4 Die Prioritätenordnungen sind den interessierten Kreisen bekannt zu geben.
+
+6
+
+Subventionsgesetz
+
+616.1
+
 5 Die zuständige Behörde weist Gesuche um Finanzhilfen, die aufgrund der Prioritä-
 
 tenordnung nicht innert einer angemessenen Frist berücksichtigt werden können, mit
@@ -413,14 +431,7 @@ Verfügung ab.
 berücksichtigt werden können, werden von der zuständigen Behörde dennoch umfassend geprüft. Sind die Abgeltungsvoraussetzungen erfüllt, spricht die zuständige
 Behörde eine Leistung dem Grundsatz nach zu und legt den Zeitraum fest, in dem
 die Abgeltung ausgerichtet wird.
-
-6
-
-Subventionsgesetz
-
 Art. 14
-
-616.1
 
 Anrechnung von Aufwendungen
 
@@ -452,7 +463,7 @@ die Mehrkosten auf bewilligte Projektänderungen, auf ausgewiesene Teuerung oder
 auf andere nicht beeinflussbare Ursachen zurückzuführen sind.
 
 2. Abschnitt: Gewährung von Finanzhilfen und Abgeltungen
-Art. 1612
+Art. 1614
 
 Rechtsform
 
@@ -472,6 +483,17 @@ auf die Erfüllung der Aufgabe verzichtet.
 3 Finanzhilfen und Abgeltungen an die Kantone werden in der Regel aufgrund von
 
 Programmvereinbarungen gewährt.
+14
+
+Fassung gemäss Ziff. I 2 des BG vom 22. Juni 2007 über den Übergang zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA),
+in Kraft seit 1. Jan. 2008 (AS 2007 5953; BBl 2007 645).
+
+7
+
+616.1
+
+Finanzhilfen und Abgeltungen
+
 4 Leistungen an eine grosse Zahl von Empfängern können formlos gewährt werden.
 5 Für die Ablehnung von Gesuchen ist in jedem Fall eine Verfügung nötig.
 
@@ -484,17 +506,6 @@ Verfügungen: a. Grundsatz
 und den Betrag der Finanzhilfe oder Abgeltung. Kann der Betrag nicht endgültig
 festgesetzt werden, so bestimmt die Behörde aufgrund der vorgelegten Unterlagen
 die anrechenbaren Kosten, den Prozentsatz und den Höchstbetrag der Leistung.
-12
-
-Fassung gemäss Ziff. I 2 des BG vom 22. Juni 2007 über den Übergang zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA),
-in Kraft seit 1. Jan. 2008 (AS 2007 5953; BBl 2007 645).
-
-7
-
-616.1
-
-Finanzhilfen und Abgeltungen
-
 2 Bestehen keine besonderen Bestimmungen, so legt die Behörde zudem fest:
 
 a.
@@ -504,8 +515,7 @@ wird, unter Vorbehalt von Artikel 23;
 
 b.
 
-wie lange ein Objekt an den Zweck gebunden ist, für den die Finanzhilfe
-oder Abgeltung ausgerichtet wird.
+wie lange ein Objekt an den Zweck gebunden ist, für den die Finanzhilfe oder Abgeltung ausgerichtet wird.
 
 3 Erlässt die Behörde eine Verfügung, bevor der Empfänger seine Aufgabe erfüllt
 
@@ -541,25 +551,15 @@ Verträge: a. Grundsatz
 
 1 Der Vertrag bedarf zu seiner Gültigkeit der schriftlichen Form. Vorbehalten bleibt
 
-Artikel 16 Absatz 313.
+Artikel 16 Absatz 315.
 2 Nach
 
 den Vertragsverhandlungen stellt die Behörde dem Gesuchsteller einen
 befristeten Antrag, dessen Inhalt sich nach Artikel 17 oder 20a richtet. Bezieht sich
-der Antrag auf eine Programmvereinbarung und berührt er die Interessen von Gemeinden, so unterbreitet der Kanton ihn diesen Gemeinden zur Stellungnahme.14
+der Antrag auf eine Programmvereinbarung und berührt er die Interessen von Gemeinden, so unterbreitet der Kanton ihn diesen Gemeinden zur Stellungnahme.16
 
-3 Die Behörde eröffnet den Antrag auch den beschwerdeberechtigten Dritten. Diese
-
-sowie der Gesuchsteller können innert 30 Tagen eine anfechtbare Verfügung verlangen.
-Art. 20
-
-Verträge: b. Inhalt des Antrages; nachträgliche Festsetzung
-des endgültigen Betrages der Leistung
-
-1 Für den Inhalt des Antrages gilt Artikel 17.
-
-13
-14
+15
+16
 
 8
 
@@ -571,10 +571,19 @@ Subventionsgesetz
 
 616.1
 
+3 Die Behörde eröffnet den Antrag auch den beschwerdeberechtigten Dritten. Diese
+
+sowie der Gesuchsteller können innert 30 Tagen eine anfechtbare Verfügung verlangen.
+Art. 20
+
+Verträge: b. Inhalt des Antrages; nachträgliche Festsetzung
+des endgültigen Betrages der Leistung
+
+1 Für den Inhalt des Antrages gilt Artikel 17.
 2 Für die nachträgliche Festsetzung des endgültigen Betrages gilt Artikel 18. Anstelle der Verfügung nach Artikel 18 Absatz 2 nimmt die Behörde eine Änderung oder
 Ergänzung des Vertrags nach dem in Artikel 19 vorgesehenen Verfahren vor.
 
-Art. 20a15
+Art. 20a17
 
 Programmvereinbarungen
 
@@ -607,6 +616,17 @@ einheitliche und rechtsgleiche Praxis sorgen.
 auf die kein Rechtsanspruch besteht (Art. 13), bestimmen die Bundesbehörden nach
 Anhören der Kantone deren Kontingente. Die Kantone erstellen die Prioritätenordnung.
 
+17
+
+Eingefügt durch Ziff. II 10 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit
+1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
+
+9
+
+616.1
+
+Finanzhilfen und Abgeltungen
+
 3. Abschnitt:
 Zahlung und Rückforderung von Finanzhilfen und Abgeltungen
 Art. 23
@@ -620,18 +640,7 @@ soweit Aufwendungen unmittelbar bevorstehen.
 
 der Festsetzung des endgültigen Betrages dürfen in der Regel höchstens
 80 Prozent der Finanzhilfe oder Abgeltung ausbezahlt werden.
-
-15
-
-Eingefügt durch Ziff. II 10 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit
-1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
-
-9
-
-616.1
 Art. 24
-
-Finanzhilfen und Abgeltungen
 
 Verzugszins
 
@@ -677,7 +686,14 @@ Projektänderungen
 
 Der Empfänger darf wesentliche oder zu Mehrkosten führende Projektänderungen
 nur mit Genehmigung der zuständigen Behörde vornehmen.
+
+10
+
+Subventionsgesetz
+
 Art. 28
+
+616.1
 
 Nichterfüllung oder mangelhafte Erfüllung bei Finanzhilfen
 
@@ -689,13 +705,6 @@ Behörde die Finanzhilfe nicht aus oder fordert sie samt einem Zins von jährlic
 
 ständige Behörde die Finanzhilfe angemessen oder fordert sie teilweise samt einem
 Zins von jährlich 5 Prozent seit der Auszahlung zurück.
-
-10
-
-Subventionsgesetz
-
-616.1
-
 3 In Härtefällen kann auf eine Rückforderung ganz oder teilweise verzichtet werden.
 4 Vorbehalten bleibt die Durchsetzung der Vertragserfüllung bei vertraglichen Fi-
 
@@ -743,23 +752,22 @@ rück. Hat der Empfänger schuldhaft gehandelt, so erhebt sie zudem einen Zins v
 jährlich 5 Prozent seit der Auszahlung.
 4 Vorbehalten bleiben Rückforderungen nach Artikel 12 des Verwaltungsstrafrechts-
 
-gesetzes vom 22. März 197416.
-Art. 31
-
-Rücktritt von Finanzhilfe- und Abgeltungsverträgen
-
-Artikel 30 gilt sinngemäss für Finanzhilfe- und Abgeltungsverträge. Anstelle des
-Widerrufs erklärt die zuständige Behörde den Rücktritt vom Vertrag.
-
-16
+gesetzes vom 22. März 197418.
+18
 
 SR 313.0
 
 11
 
 616.1
+Art. 31
 
 Finanzhilfen und Abgeltungen
+
+Rücktritt von Finanzhilfe- und Abgeltungsverträgen
+
+Artikel 30 gilt sinngemäss für Finanzhilfe- und Abgeltungsverträge. Anstelle des
+Widerrufs erklärt die zuständige Behörde den Rücktritt vom Vertrag.
 
 4. Abschnitt: Verjährung von Ansprüchen und Rechtspflege
 Art. 32
@@ -787,8 +795,8 @@ Unterbrechung der Verjährung
 
 Die Verjährung wird durch jede schriftliche Zahlungsaufforderung unterbrochen. Sie
 ruht, solange der Schuldner in der Schweiz nicht betrieben werden kann.
-Art. 3417
-Art. 3518
+Art. 3419
+Art. 3520
 
 Rechtsschutz
 
@@ -800,8 +808,8 @@ desrechtspflege.
 entscheiden hat, kann der Bundesrat vorsehen, dass gegen Verfügungen Einsprache
 erhoben werden kann.
 
-17
-18
+19
+20
 
 12
 
@@ -834,7 +842,7 @@ Vergehen
 
 Für Leistungs- und Abgabebetrug, Urkundenfälschung, Erschleichen einer falschen
 Beurkundung, Unterdrückung von Urkunden und Begünstigungen gelten die Artikel
-14–18 des Verwaltungsstrafrechtsgesetzes vom 22. März 197419.
+14–18 des Verwaltungsstrafrechtsgesetzes vom 22. März 197421.
 Art. 38
 
 Erschleichung eines Vorteils
@@ -848,7 +856,7 @@ Strafverfolgung
 
 1 Widerhandlungen nach den Artikeln 37 und 38 werden nach dem Verwaltungs-
 
-strafrechtsgesetz vom 22. März 197420 vom zuständigen Bundesamt verfolgt und
+strafrechtsgesetz vom 22. März 197422 vom zuständigen Bundesamt verfolgt und
 beurteilt. Der Bundesrat kann eine andere Verwaltungseinheit des Bundes als zuständig bezeichnen.
 2 Organisationen und kantonale Stellen, die Finanzhilfe- und Abgeltungserlasse des
 
@@ -863,8 +871,8 @@ Absätze 2 und 3, so kann die zuständige Behörde die Zusicherung oder Ausricht
 von Finanzhilfen ablehnen oder bereits erbrachte Leistungen samt einem Zins von
 jährlich 5 Prozent seit der Auszahlung zurückfordern.
 
-19
-20
+21
+22
 
 SR 313.0
 SR 313.0
@@ -905,9 +913,9 @@ Referendum und Inkrafttreten
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. April 199121
+Datum des Inkrafttretens: 1. April 199123
 
-21
+23
 
 14
 
@@ -919,9 +927,10 @@ Subventionsgesetz
 Anhang
 
 Änderung von Bundeserlassen
-...22
 
-22
+...24
+
+24
 
 Die Änderungen können unter AS 1991 857 konsultiert werden.
 
