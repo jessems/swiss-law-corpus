@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1966/1585_1641_1624"
 title: "Ordinanza del 19 dicembre 1966 sull'imposta preventiva (OIPrev)"
 short: "OIPrev"
 lang: "it"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1966/1585_1641_1624/20140101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1966-1585_1641_1624-20140101-it-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1966/1585_1641_1624/20160101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1966-1585_1641_1624-20160101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sull’imposta preventiva
 642.211
 
 (OIPrev)1
-del 19 dicembre 1966 (Stato 1° gennaio 2014)
+del 19 dicembre 1966 (Stato 1° gennaio 2016)
 
 Il Consiglio federale svizzero,
 visto l’articolo 73 capoverso 1 della legge federale del 13 ottobre 19652 su l’imposta
@@ -55,6 +55,7 @@ garantita l’elaborazione completa ed esatta di tutte le operazioni e cifre
 fiscalmente essenziali a partire dal documento contabile originale sino
 ai conti annuali e al rendiconto d’imposta, e se i giustificativi necessari
 al calcolo dell’imposta dovuta sono chiaramente ordinati e leggibili.
+
 RU 1966 1624
 1
 Nuovo testo giusta il n. I dell’O del 24 giu. 2009, in vigore dal 1° gen. 2010
@@ -1082,11 +1083,10 @@ all’estero
 
 deve informarne l’Amministrazione federale delle contribuzioni prima
 di procedere a qualsiasi operazione di liquidazione.
-2 La
+2 La negoziazione delle quote in sedi di negoziazione o in sistemi
 
-negoziazione delle quote in borsa sarà sospesa a partire dal
-momento in cui il fondo viene sciolto.
-
+organizzati di negoziazione sarà sospesa a partire dal momento in cui
+il fondo viene sciolto.42
 3 La ripartizione del ricavato della liquidazione è consentita soltanto
 
 dopo che l’Amministrazione federale delle contribuzioni vi abbia dato
@@ -1101,6 +1101,7 @@ contribuzioni.
 39
 40
 41
+42
 
 16
 
@@ -1109,6 +1110,8 @@ Nuovo testo giusta il n. I 2 dell’O del 15 ott. 2008, in vigore dal 1° gen. 2
 (RU 2008 5073).
 Nuovo testo giusta il n. I 2 dell’O del 15 ott. 2008, in vigore dal 1° gen. 2009
 (RU 2008 5073).
+Nuovo testo giusta il n. 9 dell’all. 1 all’O del 25 nov. 2015 sull’infrastruttura finanziaria, in
+vigore dal 1° gen. 2016 (RU 2015 5413).
 
 642.211
 
@@ -1122,7 +1125,7 @@ dietro
 presentazione
 di una
 dichiarazione di
-domicilio42
+domicilio43
 1. Condizioni
 
 1 Se il contribuente rende plausibile che il reddito imponibile delle
@@ -1133,7 +1136,7 @@ l’Amministrazione federale delle contribuzioni può autorizzarlo, su
 richiesta, a non pagare l’imposta nella misura in cui il reddito è pagato, girato o accreditato a stranieri dietro presentazione di una dichiarazione di domicilio (affidavit).
 2 L’autorizzazione è concessa se il contribuente dà tutte le garanzie per
 
-un controllo efficace dei conti annuali e delle dichiarazioni di domicilio che gli vengono consegnate; essa può essere limitata alle dichiarazioni di determinati istituti.43
+un controllo efficace dei conti annuali e delle dichiarazioni di domicilio che gli vengono consegnate; essa può essere limitata alle dichiarazioni di determinati istituti.44
 3 L’Amministrazione federale delle contribuzioni revoca la autorizza-
 
 zione se non sono più garantiti il suo uso corretto o il controllo.
@@ -1153,10 +1156,10 @@ Art. 36
 di domicilio
 a. Rilascio
 
-42
 43
 44
 45
+46
 
 1 Una
 
@@ -1164,11 +1167,11 @@ dichiarazione di domicilio può essere rilasciata soltanto dai
 seguenti istituti:
 a.
 
-banche ai sensi della legge dell’8 novembre 193444 su le banche e le casse di risparmio;
+banche ai sensi della legge dell’8 novembre 193445 su le banche e le casse di risparmio;
 
 b.
 
-direzioni di fondi svizzeri ai sensi della LICol45;
+direzioni di fondi svizzeri ai sensi della LICol46;
 
 c.
 
@@ -1194,10 +1197,10 @@ Imposte
 e.
 
 commercianti svizzeri di valori mobiliari giusta l’articolo 3
-capoverso 5 dell’ordinanza del 2 dicembre 199646 sulle
-borse.47
+capoverso 5 dell’ordinanza del 2 dicembre 199647 sulle
+borse.48
 
-2 Nella dichiarazione l’istituto è tenuto ad attestare per iscritto che:48
+2 Nella dichiarazione l’istituto è tenuto ad attestare per iscritto che:49
 
 a.
 
@@ -1221,15 +1224,15 @@ domicilio.
 4 Un istituto che, alla scadenza del reddito imponibile, non detiene le
 
 quote in deposito proprio può rilasciare una dichiarazione di domicilio
-solo fondandosi su una dichiarazione corrispondente di un altro istituto svizzero.49
+solo fondandosi su una dichiarazione corrispondente di un altro istituto svizzero.50
 5 L’Amministrazione federale delle contribuzioni può accettare anche
 
 le dichiarazioni di domicilio di una banca o di un depositario esteri
-sottoposti a vigilanza ufficiale.50
+sottoposti a vigilanza ufficiale.51
 6 Le dichiarazioni di domicilio possono essere consegnate in formato
 
 elettronico solo su autorizzazione dell’Amministrazione federale delle
-contribuzioni.51
+contribuzioni.52
 Art. 37
 b. Controllo
 
@@ -1237,19 +1240,19 @@ b. Controllo
 
 su richiesta dell’Amministrazione federale delle contribuzioni, i documenti giustificativi necessari al controllo, compresi quelli che, se del
 caso, deve procurarsi presso la banca o il depositario esteri (art. 36
-cpv. 5).52
+cpv. 5).53
 2 Se
 
 l’istituto si rifiuta di presentare i documenti giustificativi, se
 quelli presentati sono insufficienti o se esso rilascia una dichiarazione
 
-46
 47
 48
 49
 50
 51
 52
+53
 
 18
 
@@ -1273,7 +1276,7 @@ Imposta preventiva. O
 inesatta, l’imposta deve essere pagata. L’Amministrazione federale
 delle contribuzioni può interdire all’istituto di rilasciare dichiarazioni;
 in questo caso informa gli altri istituti e il contribuente che, in avvenire, le dichiarazioni di detto istituto sono inefficaci. È fatta salva
-l’apertura di un procedimento penale.53
+l’apertura di un procedimento penale.54
 Art. 38
 4. Rendiconto
 
@@ -1288,7 +1291,7 @@ sentato entro sei mesi dalla sua scadenza.
 
 imponibili sono ancora versati dietro presentazione di una dichiarazione di domicilio, l’imposta preventiva già pagata su i detti redditi può
 essere dedotta nel rendiconto successivo.
-Art. 38a54
+Art. 38a55
 V. Notifica
 sostitutiva del
 pagamento
@@ -1315,8 +1318,8 @@ Art. 39
 I. Oggetto
 dell’imposta
 
-53
 54
+55
 
 1 Se un biglietto di lotteria o una giocata dà diritto a più vincite in
 
@@ -1338,7 +1341,7 @@ nante ai fini dell’obbligazione fiscale è la vincita complessiva rispondente 
 3 Sono considerate affini alle lotterie, ai termini dell’articolo 6 capo-
 
 verso 2 della legge, le operazioni parificate alle lotterie e ai concorsi
-dall’articolo 43 dell’ordinanza del 27 maggio 192455 relativa alla
+dall’articolo 43 dell’ordinanza del 27 maggio 192456 relativa alla
 legge federale concernente le lotterie e le scommesse professionalmente organizzate.
 Art. 40
 II. Iscrizione
@@ -1349,7 +1352,7 @@ contribuente
 
 alle lotterie per la quale sono previsti premi in denaro di più di
 1000 franchi, come anche chiunque pattuisce scommesse professionali, è tenuto, prima di rendere pubblica l’operazione, ad annunciarsi
-spontaneamente all’Amministrazione federale delle contribuzioni.56
+spontaneamente all’Amministrazione federale delle contribuzioni.57
 2 La dichiarazione menzionerà: il nome (ditta) e il domicilio dell’orga-
 
 nizzatore e di un suo eventuale rappresentante; la designazione
@@ -1357,7 +1360,7 @@ dell’organizzazione; il numero delle serie; separatamente per ciascuna
 serie, l’ammontare dell’emissione, il numero dei biglietti, il numero e
 il totale dei premi; la durata dell’operazione; la data dell’estrazione; il
 termine di prescrizione dei premi non ritirati (art. 12 della LF dell’8
-giu. 192357 concernente le lotterie e le scommesse professionalmente
+giu. 192358 concernente le lotterie e le scommesse professionalmente
 organizzate).
 3 Le
 
@@ -1365,7 +1368,7 @@ autorità cantonali, competenti per autorizzare le lotterie e le
 scommesse, sono tenute a ricordare agli organizzatori il loro obbligo,
 previsto al capoverso 1, di annunciarsi all’Amministrazione federale
 delle contribuzioni; esse devono mandare a questa amministrazione un
-duplicato della distinta che inviano all’Ufficio federale di polizia58 del
+duplicato della distinta che inviano all’Ufficio federale di polizia59 del
 Dipartimento federale di giustizia e polizia quanto alle autorizzazioni
 concesse.
 Art. 41
@@ -1373,11 +1376,11 @@ III. Pagamento
 dell’imposta;
 attestazione
 
-55
 56
 57
 58
 59
+60
 
 20
 
@@ -1386,7 +1389,7 @@ attestazione
 è calcolata sull’ammontare complessivo dei premi in
 denaro di più di 1000 franchi, vinti con biglietti venduti o con giocate;
 essa deve essere pagata spontaneamente all’Amministrazione federale
-delle contribuzioni entro 30 giorni dall’estrazione, in base a un rendiconto da farsi su modulo ufficiale.59
+delle contribuzioni entro 30 giorni dall’estrazione, in base a un rendiconto da farsi su modulo ufficiale.60
 
 RS 935.511
 Nuovo testo giusta il n. I dell’O del 31 ott. 2012, in vigore dal 1° gen. 2013
@@ -1659,7 +1662,7 @@ dell’uso internazionale, hanno diritto al rimborso dell’imposta preventiva d
 sentata all’Amministrazione federale delle contribuzioni.
 3 L’imposta preventiva è rimborsata in contanti o computata nell’im-
 
-posta per la difesa nazionale60 dovuta dall’istante.
+posta per la difesa nazionale61 dovuta dall’istante.
 Art. 53
 3. Casse
 d’assicurazioni e
@@ -1697,14 +1700,14 @@ aziendali
 di risparmio o una cassa di risparmio ai sensi
 dell’articolo 9 capoverso 2 della legge ha diritto al rimborso dell’imposta preventiva per conto del depositante se la sua quota al
 reddito lordo non eccede 200 franchi per anno civile. L’istanza deve
-essere presentata all’Amministrazione federale delle contribuzioni.61
+essere presentata all’Amministrazione federale delle contribuzioni.62
 
 2 Se l’ammontare della quota eccede 200 franchi, l’associazione o la
 
 cassa informa il depositante che egli deve chiedere in proprio il rimborso dell’imposta preventiva e che esso gli sarà concesso soltanto in
 base a un’attestazione secondo l’articolo 3 capoverso 2. L’attestazione
-60
 61
+62
 
 Ora: imposta federale diretta
 Nuovo testo giusta il n. I dell’O del 24 giu. 2009, in vigore dal 1° gen. 2010
@@ -1716,7 +1719,7 @@ Nuovo testo giusta il n. I dell’O del 24 giu. 2009, in vigore dal 1° gen. 201
 
 Imposte
 
-è rilasciata dall’associazione o dalla cassa su richiesta del depositante.62
+è rilasciata dall’associazione o dalla cassa su richiesta del depositante.63
 3 Per evitare complicazioni sproporzionate, l’Amministrazione federa-
 
 le delle contribuzioni può, con gli oneri e alle condizioni da essa stabiliti, consentire che un’associazione o una cassa chieda il rimborso
@@ -1731,8 +1734,8 @@ giuridica
 
 Alla stessa stregua delle persone giuridiche hanno diritto al rimborso
 dell’imposta preventiva:
-a.63 le imprese gestite in comune (consorzi di costruzione ecc.) e le
-comunioni di proprietari per piani (art. 712a segg. Codice civile64) per la quota spettante ai comproprietari domiciliati in
+a.64 le imprese gestite in comune (consorzi di costruzione ecc.) e le
+comunioni di proprietari per piani (art. 712a segg. Codice civile65) per la quota spettante ai comproprietari domiciliati in
 Svizzera, se l’imposta preventiva è stata dedotta dai redditi di
 capitali su beni patrimoniali utilizzati esclusivamente per gli
 scopi dell’impresa comune, rispettivamente per finanziare spese e oneri comuni della comunione di proprietari per piani e se
@@ -1758,17 +1761,17 @@ speciali
 1. Banchieri
 privati
 
-62
 63
 64
 65
+66
 
 26
 
 1I
 
 banchieri privati sottoposti alla legge federale dell’8 novembre
-193465 su le banche e le casse di risparmio, che esercitano la loro attività come ditta individuale, devono presentare all’Amministrazione
+193466 su le banche e le casse di risparmio, che esercitano la loro attività come ditta individuale, devono presentare all’Amministrazione
 
 Nuovo testo giusta il n. I dell’O del 24 giu. 2009, in vigore dal 1° gen. 2010
 (RU 2009 3471).
@@ -1952,20 +1955,20 @@ Art. 65
 III. Rimborso
 per acconti
 1. Condizioni e
-procedura66
+procedura67
 
 1 Se l’avente diritto rende plausibile che il suo diritto al rimborso cal-
 
 colato per l’anno intiero è di almeno 4000 franchi, l’Amministrazione
 federale delle contribuzioni gli concede, a richiesta, dei rimborsi per
 acconti.
-2 …67
+2 …68
 3 Chiunque ha ottenuto dei rimborsi per acconti è tenuto, nei tre mesi
 successivi alla fine dell’anno di cui trattasi, a presentare un’istanza per
 l’ammontare totale dell’imposta preventiva menzionando gli acconti
 ricevuti.
 
-Art. 65a68
+Art. 65a69
 2. Calcolo
 
 1 I rimborsi per acconti vengono fatti alla fine di ciascuno dei tre primi
@@ -1999,9 +2002,9 @@ zioni federali siano applicate in modo uniforme ed emana le istruzioni
 generali necessarie ad uso delle autorità cantonali. Essa è autorizzata,
 segnatamente, a:
 a.
-66
 67
 68
+69
 
 30
 
@@ -2035,7 +2038,7 @@ passata in giudicato.
 
 3 L’Amministrazione federale delle contribuzioni ha facoltà di ricorre-
 
-re davanti al Tribunale federale.69
+re davanti al Tribunale federale.70
 Art. 67
 2. Autorità
 cantonali
@@ -2070,7 +2073,7 @@ su modulo ufficiale.
 deve essere allegata spontaneamente all’istanza, se l’imposta di cui è
 chiesto il rimborso è stata dedotta:
 
-69
+70
 
 a.
 
@@ -2092,7 +2095,7 @@ federale, in vigore dal 1° gen. 2007 (RU 2006 4705).
 
 Imposte
 
-Art. 6970
+Art. 6971
 2. ...
 
 Titolo III. Disposizione finale
@@ -2103,11 +2106,11 @@ Entrata in vigore
 2 A partire da tale data sono abrogate le ordinanze del Dipartimento
 
 federale delle finanze e delle dogane concernenti l’imposta preventiva,
-n. 1a del 20 novembre 194471, n. 2 del 30 giugno 194472, n. 3, del
-21 gennaio 194673, n. 4b del 19 dicembre 195174, e l’ordinanza del
-31 agosto 194575 per garantire i diritti fiscali in materia di assicurazioni.
+n. 1a del 20 novembre 194472, n. 2 del 30 giugno 194473, n. 3, del
+21 gennaio 194674, n. 4b del 19 dicembre 195175, e l’ordinanza del
+31 agosto 194576 per garantire i diritti fiscali in materia di assicurazioni.
 
-Disposizioni finali della modifica del 22 novembre 200076
+Disposizioni finali della modifica del 22 novembre 200077
 1 Le nuove disposizioni sono applicabili alle prestazioni imponibili
 
 che scadono dopo il 31 dicembre 2000. L’articolo 24a è applicabile ai
@@ -2118,11 +2121,14 @@ decorre dopo il 31 dicembre 2000.
 le cartelle ipotecarie e le rendite fondiarie emesse in serie dopo il
 31 dicembre 2000.
 
-Disposizione transitoria della modifica del 15 ottobre 200877
+Disposizione transitoria della modifica del 15 ottobre 200878
 La presente modifica è applicabile alle prestazioni imponibili che
 scadono dopo il 31 dicembre 2008.
 
-70
+Disposizione transitoria della modifica del 18 giugno 201079
+Le disposizioni modificate sono applicabili alle prestazioni imponibili
+che scadono dopo il 31 luglio 2010.
+
 71
 72
 73
@@ -2130,6 +2136,8 @@ scadono dopo il 31 dicembre 2008.
 75
 76
 77
+78
+79
 
 32
 
@@ -2142,23 +2150,4 @@ federale diretta, con effetto dal 1° gen. 2014 (RU 2013 2773).
 [CS 6 356]
 RU 2000 2994
 RU 2008 5073
-
-Imposta preventiva. O
-
-642.211
-
-Disposizione transitoria della modifica del 18 giugno 201078
-Le disposizioni modificate sono applicabili alle prestazioni imponibili
-che scadono dopo il 31 luglio 2010.
-
-78
-
 RU 2010 2963
-
-33
-
-642.211
-
-34
-
-Imposte
