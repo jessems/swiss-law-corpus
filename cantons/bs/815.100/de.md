@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "815.100"
 title: "Gesetz betreffend die Tagesbetreuung von Kindern"
 lang: "de"
-version: "2014-01-26"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/815.100/versions/3209/show_as_json"
+version: "2016-01-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/815.100/versions/3517/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2915"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz betreffend die Tagesbetreuung von Kindern
 
 (Tagesbetreuungsgesetz)
 
-Vom 17. September 2003 (Stand 26. Januar 2014)
+Vom 17. September 2003 (Stand 1. Januar 2016)
 
 Der Grosse Rat des Kantons Basel-Stadt,
 
@@ -131,11 +131,7 @@ beschliesst folgendes Gesetz:
 
 <sup>3</sup> Die ergänzenden Beiträge werden direkt der betreffenden Spielgruppe ausgerichtet.
 
-###### § 10 Beiträge an die Betreuung in der Familie
-
-<sup>1</sup> Betreuen Eltern, die aus finanziellen Gründen auf eine ausserhäusliche Erwerbstätigkeit angewiesen wären, ihre noch nicht schulpflichtigen Kinder selber, können ihnen auf Antrag hin Beiträge gewährt werden.
-
-<sup>2</sup> Die Höhe der Direktunterstützung richtet sich nach den Einkommens- und Vermögensverhältnissen. Sie entspricht höchstens dem Betrag, der für die Betreuung an einem Tagesbetreuungsplatz in Institutionen ohne Leistungsvereinbarungen aufgewendet werden müsste. \*
+###### § 10 \* …
 
 ## 2. Finanzierung durch die Eltern
 
@@ -225,6 +221,7 @@ KB 20.09.2001
 | 11.12.2013 | 26.01.2014 | § 10 Abs. 2 | geändert | - |
 | 11.12.2013 | 26.01.2014 | § 11 Abs. 1 | geändert | - |
 | 12.02.2014 | 26.01.2014 | § 9 Abs. 2 | geändert | - |
+| 21.05.2015 | 01.01.2016 | § 10 | aufgehoben | KB 28.05.2015 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -246,6 +243,7 @@ KB 20.09.2001
 | § 9 Abs. 1 | 11.12.2013 | 26.01.2014 | geändert | - |
 | § 9 Abs. 2 | 12.02.2014 | 26.01.2014 | geändert | - |
 | § 9a | 19.05.2010 | 04.07.2010 | eingefügt | - |
+| § 10 | 21.05.2015 | 01.01.2016 | aufgehoben | KB 28.05.2015 |
 | § 10 Abs. 2 | 11.12.2013 | 26.01.2014 | geändert | - |
 | § 11 Abs. 1 | 11.12.2013 | 26.01.2014 | geändert | - |
 | § 11 Abs. 3 | 25.06.2008 | 01.01.2009 | eingefügt | - |
