@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "546.270"
 title: "Ausführungsbestimmungen zum kantonalen Unterstützungsgesetz"
 lang: "it"
-version: "2015-05-01"
-source: "https://www.lexfind.ch/tolv/44460/it"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/44461/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8252"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Disposizioni esecutive della legge cantonale sull'assistenza *
 (DELCAss)
-del 8 novembre 2005 (stato 1 maggio 2015)
+del 8 novembre 2005 (stato 1 gennaio 2016)
 
 emanate dal Governo l'8 novembre 2005
 visti l'art. 45 cpv. 1 della Costituzione cantonale1) e l'art. 18 della legge cantonale
@@ -79,9 +79,13 @@ fr. 1834.–
 
 fr. 2110.–
 
-per ogni persona supplementare
+5 persone *
 
-fr. 276.–
+fr. 2386.– *
+
+per ogni persona supplementare *
+
+fr. 200.–
 
 Art. 4
 Parte non computabile del reddito
@@ -142,28 +146,16 @@ Il mobilio e gli effetti personali non devono essere considerati nel calcolo del
 Art. 6
 Assegno integrativo
 1
-Alle persone non esercitanti un'attività lavorativa deve essere versato un assegno
-integrativo come segue:
-a)
-se partecipano ad un programma occupazionale, di inserimento o di formazione, di formazione continua e di perfezionamento professionale riconosciuto
-dal comune
-1.
-150 franchi mensili con un volume di cinque mezze giornate alla settimana;
-2.
-300 franchi mensili con un volume di cinque giornate alla settimana.
-b) * se comprovano di svolgere un lavoro di pubblica utilità assegnato o riconosciuto dal comune competente
-1.
-100 franchi con un'attività di 20 fino a 40 ore al mese;
-2.
-200 franchi con un'attività di 41 fino a 70 ore al mese;
-3.
-300 franchi con un'attività di più di 70 ore al mese.
+Attraverso l'assegno integrativo vengono riconosciute le prestazioni fornite da persone non esercitanti un'attività lavorativa finalizzate alla loro integrazione sociale
+e/o professionale. *
+a) * …
+b) * …
 2
-Alle persone alle quali, malgrado la comprovata disponibilità, il comune competente non può presentare un'offerta integrativa corrispondente alle loro capacità fisiche
-o psichiche, deve essere versato un assegno integrativo di 100 franchi al mese.
+A seconda della prestazione fornita e della sua importanza, l'assegno integrativo
+ammonta di norma a un importo compreso tra 100 e 300 franchi per persona e
+mese. *
 3
-Alle famiglie monoparentali deve essere versato un assegno integrativo di
-200 franchi al mese fino al compimento del terzo anno d'età del bambino più picco lo. *
+…*
 Art. 7
 
 Limite massimo per parti non computabili del reddito e assegni integrativi
@@ -186,14 +178,14 @@ Art. 9a *
 Veicolo a motore
 1
 A chi è proprietario di un veicolo a motore di cui non ha bisogno per motivi professionali o di salute, viene computato il valore patrimoniale che supera la quota di sostanza a libera disposizione. *
-3
-
-546.270
 2
-
 Chi utilizza con regolarità un veicolo a motore senza averne bisogno per motivi
 professionali o di salute deve dimostrare di non disporre di reddito o di sostanza supplementari e che l'assistenza non viene destinata a uno scopo diverso da quello previsto. Se ciò non può essere dimostrato, il forfait viene ricalcolato oppure vengono
 fissate condizioni relative all'utilizzo del veicolo a motore. *
+
+3
+
+546.270
 Art. 10
 Adolescenti e giovani adulti
 1
@@ -226,10 +218,6 @@ disposizione dal Cantone e comprende un tetto sotto cui vivere, cibo, assistenza
 3
 Oltre a ciò non esiste alcun diritto a prestazioni assistenziali conformemente alle
 presenti disposizioni esecutive.
-
-4
-
-546.270
 Art. 10c *
 Persone con permesso di breve durata
 1
@@ -237,7 +225,12 @@ Il comune concede alle persone in possesso di un permesso di soggiorno di breve
 durata esclusivamente l'aiuto d'urgenza conformemente all'articolo 12 della Costituzione federale. Oltre a ciò non esiste alcun diritto ad aiuto sociale.
 2
 Se dal punto di vista medico il rientro è possibile, l'aiuto d'urgenza si limita al sostegno per il rientro nel Paese di domicilio, di residenza o di origine.
+
+4
+
+546.270
 3
+
 La presente disposizione vale anche per persone alla ricerca di impiego secondo
 l'articolo 2 capoverso 1 allegato I all'Accordo del 21 giugno 1999 tra la Confederazione Svizzera, da una parte, e la Comunità europea ed i suoi Stati membri,
 dall'altra, sulla libera circolazione delle persone 1) e l'articolo 2 capoverso 1 allegato K appendice 1 della Convenzione del 4 gennaio 1960 istitutiva dell'Associazione
@@ -245,26 +238,26 @@ europea di libero scambio2).
 Art. 11
 Riduzione delle prestazioni assistenziali
 1
-Il forfait per il mantenimento deve essere ridotto dal comune competente dal 5 al
-15 percento per la durata di al massimo dodici mesi:
-a) * in caso di sforzi di integrazione insufficienti, in particolare quando una persona non è disposta a svolgere un lavoro assegnato dal comune, corrispondente
-alle sue capacità fisiche e psichiche, o a partecipare a un programma occupazionale, di inserimento o di formazione, di formazione continua e di perfezionamento professionale ordinato dal comune;
-b)
-in caso di inadempienza grave ai doveri personali;
+Il forfait per il mantenimento deve essere ridotto dal 5 al 30 per cento nel rispetto
+del principio di proporzionalità: *
+a) * in caso di sforzi di integrazione insufficienti;
+b) * in caso di inadempienza ai doveri;
 c)
 in caso di violazione della legge.
+2
+Una riduzione compresa tra il 20 e il 30 per cento deve essere limitata a un massimo di sei mesi, una riduzione fino al 19 per cento deve essere limitata a un massimo
+di dodici mesi. *
 Art. 12
 Obbligo di notifica dei servizi sociali
 1
 I servizi sociali sono tenuti a notificare immediatamente al comune competente informazioni che possono portare ad una riduzione del contributo di assistenza delle
 persone assistite.
 Art. 13
-Entrata in vigore
+Disposizione finale e transitoria *
 1
 Le presenti disposizioni esecutive entrano in vigore il 1° gennaio 2006.
 2
-I casi di assistenza in corso devono essere gestiti dal 1° marzo 2006 in base alle
-presenti disposizioni esecutive.
+A partire dal 1° aprile 2016, i casi di assistenza in corso dovranno essere gestiti secondo le disposizioni vigenti dal 1° gennaio 2016. *
 
 1)
 2)
@@ -295,8 +288,7 @@ Decisione
 18.06.2013
 14.04.2015
 14.04.2015
-
-6
+15.12.2015
 
 Entrata in vigore
 01.01.2006
@@ -316,6 +308,41 @@ Entrata in vigore
 01.08.2013
 01.05.2015
 01.05.2015
+01.01.2016
+
+15.12.2015
+
+01.01.2016
+
+15.12.2015
+
+01.01.2016
+
+15.12.2015
+15.12.2015
+15.12.2015
+15.12.2015
+15.12.2015
+15.12.2015
+15.12.2015
+15.12.2015
+15.12.2015
+15.12.2015
+15.12.2015
+
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+
+6
 
 Elemento
 atto normativo
@@ -335,6 +362,24 @@ Art. 9a cpv. 1
 Art. 9a cpv. 2
 titolo dell'atto normativo
 Art. 10c
+Art. 3 cpv. 1, tabella, "5
+persone"
+Art. 3 cpv. 1, tabella, "5
+persone" / "Forfait per
+mese"
+Art. 3 cpv. 1, tabella,
+"per ogni persona supplementare"
+Art. 6 cpv. 1
+Art. 6 cpv. 1, a)
+Art. 6 cpv. 1, b)
+Art. 6 cpv. 2
+Art. 6 cpv. 3
+Art. 11 cpv. 1
+Art. 11 cpv. 1, a)
+Art. 11 cpv. 1, b)
+Art. 11 cpv. 2
+Art. 13
+Art. 13 cpv. 2
 
 Cambiamento
 prima versione
@@ -354,10 +399,44 @@ modifica
 introduzione
 modifica
 introduzione
+rinominato
 
 Rimando AGS
 2015-016
 2015-016
+2015-048
+
+modifica
+
+2015-048
+
+introduzione
+
+2015-048
+
+modifica
+abrogazione
+abrogazione
+modifica
+abrogazione
+modifica
+modifica
+modifica
+introduzione
+modifica titolo
+modifica
+
+2015-048
+2015-048
+2015-048
+2015-048
+2015-048
+2015-048
+2015-048
+2015-048
+2015-048
+2015-048
+2015-048
 
 546.270
 
@@ -366,8 +445,20 @@ Elemento
 atto normativo
 titolo dell'atto normativo
 Art. 3
+Art. 3 cpv. 1, tabella, "5
+persone"
+Art. 3 cpv. 1, tabella, "5
+persone" / "Forfait per
+mese"
+Art. 3 cpv. 1, tabella,
+"per ogni persona supplementare"
 Art. 4 cpv. 1
+Art. 6 cpv. 1
+Art. 6 cpv. 1, a)
 Art. 6 cpv. 1, b)
+Art. 6 cpv. 1, b)
+Art. 6 cpv. 2
+Art. 6 cpv. 3
 Art. 6 cpv. 3
 Art. 9a
 Art. 9a cpv. 1
@@ -379,15 +470,60 @@ Art. 10b
 Art. 10b
 Art. 10b cpv. 1
 Art. 10c
+Art. 11 cpv. 1
 Art. 11 cpv. 1, a)
+Art. 11 cpv. 1, a)
+Art. 11 cpv. 1, b)
+Art. 11 cpv. 2
+Art. 13
+Art. 13 cpv. 2
 
 Decisione
 08.11.2005
 14.04.2015
 06.11.2012
+15.12.2015
+
+Entrata in vigore
+01.01.2006
+01.05.2015
+01.01.2013
+01.01.2016
+
+Cambiamento
+prima versione
+modifica
+revisione totale
+rinominato
+
+Rimando AGS
+2015-016
+2015-048
+
+15.12.2015
+
+01.01.2016
+
+modifica
+
+2015-048
+
+15.12.2015
+
+01.01.2016
+
+introduzione
+
+2015-048
+
 12.12.2006
+15.12.2015
+15.12.2015
 12.12.2006
+15.12.2015
+15.12.2015
 12.12.2006
+15.12.2015
 24.01.2012
 18.06.2013
 18.06.2013
@@ -398,15 +534,22 @@ Decisione
 11.12.2007
 25.09.2012
 14.04.2015
+15.12.2015
 12.12.2006
+15.12.2015
+15.12.2015
+15.12.2015
+15.12.2015
+15.12.2015
 
-Entrata in vigore
-01.01.2006
-01.05.2015
-01.01.2013
 01.01.2007
+01.01.2016
+01.01.2016
 01.01.2007
+01.01.2016
+01.01.2016
 01.01.2007
+01.01.2016
 01.02.2012
 01.08.2013
 01.08.2013
@@ -417,15 +560,22 @@ Entrata in vigore
 01.01.2008
 01.11.2012
 01.05.2015
+01.01.2016
 01.01.2007
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 
-Cambiamento
-prima versione
-modifica
-revisione totale
 modifica
 modifica
+abrogazione
 modifica
+abrogazione
+modifica
+modifica
+abrogazione
 introduzione
 modifica
 introduzione
@@ -437,10 +587,24 @@ modifica titolo
 modifica
 introduzione
 modifica
+modifica
+modifica
+modifica
+introduzione
+modifica titolo
+modifica
 
-Rimando AGS
+2015-048
+2015-048
+2015-048
+2015-048
+2015-048
 2015-016
-2015-016
--
+2015-048
+2015-048
+2015-048
+2015-048
+2015-048
+2015-048
 
 7
