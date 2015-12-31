@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "850.053.1"
 title: "RÈGLEMENT d'application de la loi du 23 novembre 2010 sur les prestations complémentaires cantonales pour familles et les prestations cantonales de la rente-pont"
 lang: "fr"
-version: "2014-07-01"
-source: "https://www.lexfind.ch/tolv/135945/fr"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/135947/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24271"
 format: "pdf"
 ---
 
-Adopté le 17.08.2011, entrée en vigueur le 01.10.2011 - Etat au 01.07.2014 (en vigueur)
+Adopté le 17.08.2011, entrée en vigueur le 01.10.2011 - Etat au 01.01.2016 (en vigueur)
 
 RÈGLEMENT
 850.053.1
@@ -169,7 +169,7 @@ Art. 14
 Revenu de l’activité lucrative (art. 11, al. 1, let. a loi)2
 1
 Le revenu en nature et en espèces provenant de l’exercice d’une activité lucrative est déterminé selon les prescriptions
-valables pour l’assurance-vieillesse et survivants, sauf dispositions contraires de la LPCFam Aou du présent règlement.
+valables pour l’assurance-vieillesse et survivants, sauf dispositions contraires de la LPCFam ou du présent règlement.
 
 Aide sociale
 
@@ -205,10 +205,10 @@ Art. 18
 Aide aux études et à la formation (art. 11, al. 1, let. f loi)
 1
 Les bourses d’études versées conformément à la loi du 11 septembre 1973 sur l’aide aux études et à la formation
-professionnelle (LAEF) Aet les autres subsides à la formation sont pris en compte au titre de revenu.
+professionnelle (LAEF) et les autres subsides à la formation sont pris en compte au titre de revenu.
 2
 Les frais liés directement aux études au sens de l’article 12 du règlement du 21 février 1975 d’application de la LAEF
-(RLAEF) Bne sont pas pris en compte.
+(RLAEF) ne sont pas pris en compte.
 Art. 19
 Indemnités journalières d’assurance (art. 11, al. 1, let. g loi)
 1
@@ -241,9 +241,9 @@ revenus de substitution.
 Art. 23
 Revenu d’apprentissage ou d’appoint des jeunes en formation (art. 11, al. 2 et al. 3 loi)
 1
-Les revenus bruts d’apprentissage ou les revenus d’appoint des enfants au sens de l'article 7 LPCFam Aqui effectuent une
-formation au sens de l’article 49bis RAVS Bsont inclus dans le revenu déterminant de la famille, sous réserve d’une
-franchise identique à celle fixée par le Conseil d'Etat en application de l'article 10a RLAEF C. Lesdits revenus ne sont pas
+Les revenus bruts d’apprentissage ou les revenus d’appoint des enfants au sens de l'article 7 LPCFam qui effectuent une
+formation au sens de l’article 49bis RAVS sont inclus dans le revenu déterminant de la famille, sous réserve d’une
+franchise identique à celle fixée par le Conseil d'Etat en application de l'article 10a RLAEF. Lesdits revenus ne sont pas
 pris en compte pour le calcul de la franchise et du revenu hypothétique prévus à l'article 11, alinéa 1, lettre a et
 alinéa 2 LPCFam.
 2
@@ -333,7 +333,7 @@ Art. 32
 Modalités d’octroi du remboursement des frais de garde (art. 14, al. 3 et al.5 loi)2
 1
 Pour être remboursée, la garde doit en principe être accomplie dans un milieu d’accueil de jour au sens de l’article 2 de la
-loi du 20 juin 2006 sur l’accueil de jour des enfants Aou dans le cadre de devoirs surveillés organisés par l’école, une
+loi du 20 juin 2006 sur l’accueil de jour des enfants ou dans le cadre de devoirs surveillés organisés par l’école, une
 commune ou un organisme reconnu d’utilité publique. D’autres modes de prise en charge, notamment durant les vacances
 scolaires, peuvent être admis pour autant qu’ils soient organisés par les communes ou par un organisme reconnu d’utilité
 publique.
@@ -412,28 +412,26 @@ Dispositions applicables
 Les dispositions du chapitre I, lettre A, section II de l’OPC-AVS/AI Asont, sauf dispositions contraires de la LPCFam Bou
 du présent règlement, applicables par analogie à la fixation des dépenses reconnues et du revenu déterminant.
 2
-Sont pris en compte dans le cadre du calcul de la fortune, la valeur de rachat des assurances sur la vie, les capitaux
-relevant de la prévoyance individuelle liée et ceux déposés sous forme d'un compte bloqué jusqu'à l'âge ordinaire de la
-retraite au sens de la LAVS C, ainsi que les capitaux du 2ème pilier, sous déduction d'une franchise de CHF 500'000.-.
-Toute libération du capital entraîne un nouveau calcul.
+…
 Art. 35
 Composante de la rente-pont
 1
 La rente-pont se compose :
-a. de la prestation financière annuelle qui équivaut, dans les limites de l’article 18, alinéa 2 LPCFam A, à la part des
+a. de la prestation financière annuelle qui équivaut, dans les limites de l’article 18, alinéa 2 LPCFam, à la part des
 dépenses reconnues non couvertes par le revenu déterminant ;
 b. du remboursement des frais de maladie et d’invalidité, lequel s'opère conformément à la réglementation cantonale
-
-850.053.1
-
-R. d'applic. LPCFam
-
 sur les prestations complémentaires à l’assurance-vieillesse, survivants et invalidité, applicable par analogie.
 Art. 36
 Dépôt de la demande et versement (art. 18, al. 3 loi)
 1
 Le requérant transmet à l’agence une formule officielle de demande, signée et accompagnée des justificatifs nécessaires.
+
+850.053.1
+
+R. d'applic. LPCFam
+
 2
+
 L’agence, après avoir vérifié au sens de l’article 41 du présent règlement la demande ainsi que les documents y relatifs,
 les transmet à la Caisse.
 Art. 37
@@ -473,51 +471,61 @@ d'une assurance sociale cantonale ou fédérale ou de régimes sociaux.
 
 Chapitre III
 SECTION I
+Art. 41
 
 DISPOSITIONS COMMUNES
 ORGANISATION, OBLIGATION DE RENSEIGNER ET FINANCEMENT
 
-Art. 41
-Tâches des agences d’assurances sociales (art. 20 loi)
-1
-Les agences d’assurances sociales fournissent notamment des renseignements et un appui dans le cadre de la constitution
-du dossier, conformément au règlement du 28 janvier 2004 sur les agences d’assurances sociales (RAAS) A.
-2
-Elles vérifient que le requérant ou les membres de sa famille déposent les demandes de prestations d’assurances sociales
-cantonales ou fédérales ou des régimes sociaux auxquelles ils pourraient prétendre et font signer, le cas échéant, un acte de
-cession pour chacune de ces aides, à concurrence des montants des prestations des PC Familles ou de la rente-pont qui
-devront être restitués en cas d'octroi rétroactif des prestations précitées.
-3
-Les agences examinent les pièces justificatives. Elles vérifient l’exactitude des renseignements fournis en s’assurant
-qu’aucune omission n’ai été faite dans la description des éléments nécessaires au calcul de la prestation cantonale
-complémentaire pour familles ou de la rente-pont et que tous les documents utiles aient été fournis.
-4
-Elles peuvent faire appel au dispositif d’enquête constitué au sens de la loi du 26 mai 1965 sur l’organisation de la Caisse
-cantonale de compensation Bet du RAAS.
+…
+
 Art. 42
-Conditions de versement du montant à la Caisse (art. 20, al. 3 loi)
+Versement à la Caisse (art. 20b loi)
 1
-L’Etat verse à la Caisse au dernier jour ouvrable de chaque mois au plus tard, sa contribution pour le mois suivant pour les
-prestations complémentaires cantonales pour familles, y compris les frais de maladie et d’invalidité et les frais de garde
-pour enfants, et pour les prestations de la rente-pont.
+L’Etat verse à la Caisse au dernier jour ouvrable de chaque mois au plus tard sa contribution pour le mois suivant pour les
+prestations complémentaires cantonales pour familles, pour les prestations de la rente-pont, ainsi que pour les frais de
+maladie et d’invalidité et les frais de garde, déduction faite des cotisations prélevées au sens de l’article 23 de la loi.
+1bis
+La Caisse encaisse les cotisations des employeurs, des salariés et des indépendants au sens de l’article 23 de la loi et les
+affecte au paiement des prestations des PC Familles et de la rente-pont.
+1ter
+Afin de permettre le paiement de la part des prestations couvertes par les cotisations au sens de l’alinéa 1bis, l’Etat peut
+avancer ce montant à la Caisse.
 2
-L’Etat couvre les frais administratifs qu’entraîne pour la Caisse l’application de ce régime, selon les modalités fixées dans
-la convention conclue avec la Caisse.
+La Caisse est indemnisée pour les tâches de recouvrement et les frais informatiques ainsi que pour toutes les tâches de
+comptabilité. Le montant et les modalités sont fixés par voie conventionnelle entre l’Etat, par le SASH, et la Caisse.
+2bis
+Les entités informatiques chargées de l’organisation et des activités informatiques, sont indemnisées selon la convention
+signée avec le SASH.
 3
-Les tâches administratives déléguées par la Caisse peuvent également être financées.
-Art. 43
-Modalités relatives à la surveillance et au contrôle (art. 21 loi)
+Abrogé.
+Art. 42a
+Versement au CRD (art. 20a, al. 5 loi)
 1
-La Caisse fournit au département en charge de l’action sociale, par son service des assurances sociales et de
-l’hébergement (ci-après : SASH), l’ensemble des informations comptables, financières et statistiques permettant de vérifier
-l’affectation conforme des prestations versées au titre de la LPCFam A.
+Chaque CRD reçoit un montant forfaitaire par équivalent plein temps, dont le montant et la dotation sont admis par le
+SASH.
 2
-Le département peut fixer par voie de directive les modalités d’application de la LPCFam et du présent règlement.
+Ce montant indemnise le CRD pour les frais administratifs engendrés par l’application du régime, y compris pour le
+remboursement des frais de maladie et d’invalidité et les frais de garde et pour le traitement des tâches déléguées aux
+agences au sens de l’article 41g. Les principes d’octroi sont fixés par voie de directive départementale.
+3
+L’Etat verse au dernier jour ouvrable de chaque mois au plus tard sa contribution pour le mois suivant à la RAS dont
+dépend le CRD.
+4
+Le SASH peut conclure des conventions réglant le financement de tâches spécifiques, ainsi que les frais de formation
+qu’entraîne l’application du régime.
 
 850.053.1
 
 Aide sociale
 
+Art. 43
+Modalités relatives à la surveillance et au contrôle (art. 21 loi)
+1
+La Caisse fournit au département en charge de l’action sociale, par son service des assurances sociales et de
+l’hébergement (ci-après : SASH), l’ensemble des informations comptables, financières et statistiques permettant de vérifier
+l’affectation conforme des prestations versées au titre de la LPCFam.
+2
+Le département peut fixer par voie de directive les modalités d’application de la LPCFam et du présent règlement.
 Art. 44
 Obligation de renseigner (art. 22 loi)
 1
@@ -596,19 +604,21 @@ Convocation et délibérations (art. 27, al. 6 loi)
 1
 La Commission se réunit suivant les besoins, mais en règle générale au moins une fois par année, sur ordre de son
 président ou lorsqu’un tiers des membres au moins en a fait la demande par écrit.
+
+850.053.1
+
+R. d'applic. LPCFam
+
 2
+
 La Commission est habilitée à prendre des décisions lorsque la majorité absolue au moins de ses membres est présente.
-3
 Elle prend ses décisions à la majorité simple des membres présents. En cas d’égalité, la voix du président est
 déterminante.
 4
 En cas d’urgence, le président peut recourir à une procédure de décision par voie écrite.
 5
 Pour ses délibérations, la Commission peut accorder aux mandataires une voix consultative.
-
-850.053.1
-
-R. d'applic. LPCFam
+3
 
 Art. 52
 Rattachement (art. 27, al. 6 loi)
@@ -708,7 +718,7 @@ Parent seul
 + 4'291.-
 
 en vigueur
-Etat au 01.07.2014
+Etat au 01.01.2016
 
 Tableau des modifications ( RLPCFam )
 
@@ -832,13 +842,331 @@ Art.
 Alinéa(s)
 t,1 b
 
+850.053.1-04
+
 En vigueur le
 01.10.2014
 
 Etat
 Modification
 
+modif. diff. le 05.04.2017 (RA/FAO 21.04.2017)
+
 historique
+
+ev le 01.06.2017
+
+(RA/FAO 21.04.2017)
+Actes liés
+
+Art.
+Annexe
+
+Alinéa(s)
+
+6
+
+En vigueur le
+
+Etat
+Introduction
+
+historique
+
+1
+
+Modification
+
+historique
+
+6
+
+2,3
+
+Introduction
+
+historique
+
+14
+
+t,2,3
+
+Modification
+
+historique
+
+14
+
+4,5
+
+Introduction
+
+historique
+
+17a
+
+Introduction
+
+historique
+
+17b
+
+Introduction
+
+historique
+
+18
+
+1,2
+
+Modification
+
+historique
+
+23
+
+1
+
+Modification
+
+historique
+
+24
+
+2
+
+Modification
+
+historique
+
+25
+
+1,2
+
+Modification
+
+historique
+
+25
+
+3-5
+
+Introduction
+
+historique
+
+27
+
+t,1
+
+Modification
+
+historique
+
+32
+
+1,3
+
+Modification
+
+historique
+
+32
+
+3bis
+
+Introduction
+
+historique
+
+33
+
+3
+
+Modification
+
+historique
+
+33
+
+3bis
+
+Introduction
+
+historique
+
+Abrogation
+
+historique
+
+Modification
+
+historique
+
+34
+35
+
+1
+
+35a
+
+Introduction
+
+historique
+
+36
+
+t,2
+
+Modification
+
+historique
+
+37
+
+1
+
+Modification
+
+historique
+
+38
+
+2
+
+Modification
+
+historique
+
+39
+
+1
+
+Modification
+
+historique
+
+39
+
+2
+
+Introduction
+
+historique
+
+41
+
+Abrogation
+
+historique
+
+41a
+
+Introduction
+
+historique
+
+41b
+
+Introduction
+
+historique
+
+41c
+
+Introduction
+
+historique
+
+41d
+
+Introduction
+
+historique
+
+41e
+
+Introduction
+
+historique
+
+41f
+
+Introduction
+
+historique
+
+41e
+
+Introduction
+
+historique
+
+41f
+
+Introduction
+
+historique
+
+41g
+
+Introduction
+
+historique
+
+42
+
+01.01.2016
+
+Modification
+
+historique
+
+42a
+
+01.01.2016
+
+Introduction
+
+historique
+
+43
+
+1
+
+Modification
+
+historique
+
+43
+
+1bis,1ter
+
+Introduction
+
+historique
+
+44
+
+1-3
+
+Modification
+
+historique
+
+44
+
+4-5
+
+Introduction
+
+historique
+
+Introduction
+
+historique
+
+44a
 
 850.053.1
 
@@ -951,8 +1279,6 @@ lien vers article
 Comm. A : Loi du 23.11.2010 sur les prestations complémentaires cantonales pour familles et les
 prestations cantonales de la rente-pont (RSV 850.053)
 Comm. B : Règlement du 31.10.1947 sur l’assurance vieillesse et survivants (RS 831.101)
-Comm. C : Règlement du 11.11.2015 d'application de la loi du 01.07.2014 sur l'aide aux études et à la
-formation professionnelle (RSV 416.11.1)
 
 Art. 26
 
@@ -974,6 +1300,7 @@ Art. 33
 lien vers article
 
 Comm. A : Loi fédérale du 18.03.1994 sur l’assurance-maladie (RS 832.10)
+
 Comm. B : Loi du 23.11.2010 sur les prestations complémentaires cantonales pour familles et les
 prestations cantonales de la rente-pont (RSV 850.053)
 Comm. C : Loi fédérale du 06.10.2006 sur les prestations complémentaires à l'AVS et à l'AI (RS 831.30)
@@ -986,14 +1313,6 @@ Comm. A : Ordonnance du 15.01.1971 sur les prestations complémentaires à l'ass
 survivants et invalidité (RS 831.301)
 Comm. B : Loi du 23.11.2010 sur les prestations complémentaires cantonales pour familles et les
 prestations cantonales de la rente-pont (RSV 850.053)
-Comm. C : Loi fédérale du 20.12.1946 sur l’assurance-vieillesse et survivants (RS 831.10)
-
-Art. 35
-
-lien vers article
-
-Comm. A : Loi du 23.11.2010 sur les prestations complémentaires cantonales pour familles et les
-prestations cantonales de la rente-pont (RSV 850.053)
 
 Art. 40
 
@@ -1002,20 +1321,6 @@ lien vers article
 Comm. A : Ordonnance du 15.01.1971 sur les prestations complémentaires à l'assurance-vieillesse,
 survivants et invalidité (RS 831.301)
 Comm. B : Loi du 23.11.2010 sur les prestations complémentaires cantonales pour familles et les
-prestations cantonales de la rente-pont (RSV 850.053)
-
-Art. 41
-
-lien vers article
-
-Comm. A : Règlement du 28.10.2004 sur les agences d'assurances sociales ( RSV 831.15.1)
-Comm. B : Loi du 26.05.1965 sur l'organisation de la Caisse cantonale de compensation (RSV 831.11)
-
-Art. 43
-
-lien vers article
-
-Comm. A : Loi du 23.11.2010 sur les prestations complémentaires cantonales pour familles et les
 prestations cantonales de la rente-pont (RSV 850.053)
 
 Art. 45
@@ -1114,3 +1419,40 @@ Parent seul
 + 4'202.-
 
 + 4'291.-
+
+Annexe
+Liste des Centres régionaux de décisions (CRD) PC Familles
+Etat au 1er juin 2017
+
+Région RAS
+
+Centre régional de décision
+
+Lausanne
+Est Lausannois
+Ouest Lausannois
+Prilly-Echallens
+
+Lausanne
+
+Aigle-Bex-Pays d’Enhaut
+Riviera
+
+La Tour-de-Peilz
+avec une antenne à Bex
+
+Morges-Aubonne-Cossonay
+
+Morges
+
+Nyon-Gland
+
+Nyon
+
+Broye-Vully
+
+Payerne
+
+Jura-Nord vaudois
+
+Yverdon-les-Bains
