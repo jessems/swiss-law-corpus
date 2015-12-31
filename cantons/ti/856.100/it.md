@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "856.100"
 title: "Legge sugli assegni di famiglia"
 lang: "it"
-version: "2014-03-01"
-source: "https://www.lexfind.ch/tolv/109754/it"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/109758/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20580"
 format: "pdf"
 ---
@@ -647,6 +647,16 @@ a) è domiciliato nel Cantone al momento della richiesta;
 b) coabita, anche soltanto in forma parziale, con il figlio;
 c) ha il domicilio nel Cantone da almeno tre anni.
 2Se entrambi i genitori coabitano con il figlio, il diritto all’assegno spetta alla madre o al padre.
+3Se almeno uno dei membri dell’unità di riferimento esercita un’attività lucrativa indipendente, è
+computato al minimo un reddito aziendale netto pari ad almeno il doppio della soglia d’intervento
+per il titolare del diritto ai sensi della Laps. In ogni caso, il reddito aziendale netto computato non
+può essere inferiore a quello che figura sulla più recente notifica di tassazione cresciuta in
+26
+giudicato.
+4Per i cittadini stranieri, il domicilio secondo il cpv. 1 lett. c) è da intendersi quale il possesso del
+permesso di domicilio (permesso C) ai sensi della legge federale sugli stranieri del 16 dicembre
+27
+2005 (in seguito: LStr).
 B. Limite di età del figlio
 Art. 48
 L’assegno è riconosciuto per il figlio che non ha ancora compiuto i quindici anni.
@@ -663,27 +673,56 @@ Capitolo terzo
 Assegno di prima infanzia
 A. Condizioni
 I. Famiglia monoparentale
+1Il genitore ha diritto all’assegno, per il figlio, se cumulativamente:
 Art. 51
-Il genitore ha diritto all’assegno, per il figlio, se cumulativamente:
 a) è domiciliato nel Cantone al momento della richiesta;
 b) coabita costantemente con il figlio;
 c) ha il domicilio nel Cantone da almeno tre anni;
 d) soddisfa i requisiti della Laps.
+2Se il genitore esercita attività lucrativa indipendente, è computato al minimo un reddito netto pari
+ad almeno il doppio della soglia d’intervento per il titolare del diritto ai sensi della Laps. In ogni
+caso, il reddito aziendale netto computato non può essere inferiore a quello che figura sulla più
+28
+recente notifica di tassazione cresciuta in giudicato.
+3Per i cittadini stranieri, il domicilio secondo il cpv. 1 lett. c) è da intendersi quale il possesso del
+29
+permesso di domicilio (permesso C) ai sensi della LStr.
 II. Famiglia biparentale
 1I genitori hanno diritto all’assegno, per il figlio, se cumulativamente:
 Art. 52
 a) sono domiciliati nel Cantone al momento della richiesta;
 b) coabitano costantemente con il figlio;
-c) il padre o la madre ha il domicilio nel Cantone da almeno tre anni;
+c) Il padre o la madre ha il domicilio nel Cantone da almeno tre anni. Per i cittadini stranieri, il
+domicilio è da intendersi quale il possesso del permesso di domicilio (permesso C) ai sensi
+30
+della LStr.
 d) soddisfano i requisiti della Laps.
 2Se l’unità di riferimento è costituita, oltre che dal titolare del diritto anche da membri di cui alla
-Laps e nessuno di questi svolge un’attività lucrativa a tempo pieno o ne svolge una solo a tempo
-parziale, senza giustificati motivi, a questi è computabile un reddito ipotetico pari al guadagno di
-un’attività a tempo pieno da lui esigibile.
+Laps e nessuno di questi esercita un’attività lucrativa a tempo pieno o ne svolge una solo a tempo
+26
+
+Cpv. introdotto dalla L 16.12.2015; in vigore dal 1.1.2016 - BU 2016, 66.
+Cpv. introdotto dalla L 16.12.2015; in vigore dal 1.1.2016 - BU 2016, 66.
+28
+Cpv. introdotto dalla L 16.12.2015; in vigore dal 1.1.2016 - BU 2016, 66.
+29
+Cpv. introdotto dalla L 16.12.2015; in vigore dal 1.1.2016 - BU 2016, 66.
+30
+Lett. modificata dalla L 16.12.2015; in vigore dal 1.1.2016 - BU 2016, 66.
+27
+
+parziale, a questi è computato un reddito ipotetico pari al guadagno di un’attività a tempo pieno da
+31
+lui esigibile.
 3Il reddito ipotetico minimo è pari al doppio della soglia di intervento per il titolare del diritto ai sensi
 della Laps.
+4Se almeno uno dei membri dell’unità di riferimento esercita un’attività lucrativa indipendente, è
+computato al minimo un reddito netto pari ad almeno il doppio della soglia d’intervento per il
+titolare del diritto ai sensi della Laps. In ogni caso, il reddito aziendale netto computato non può
+32
+essere inferiore a quello che figura sulla più recente notifica di tassazione cresciuta in giudicato.
 B. Limite di età del figlio
-26
+33
 Art. 53
 L’assegno è riconosciuto:
 a) fino alla fine del mese di agosto dell’anno in cui l’ultimo figlio compie i tre anni, se egli li
@@ -698,10 +737,6 @@ all’assegno di età inferiore ai tre anni.
 2Dall’importo erogabile vanno dedotti gli eventuali assegni per figli e di formazione.
 Capitolo quarto
 Rimborso della spesa di collocamento del figlio
-26
-
-Art. modificato dalla L 23.1.2012; in vigore dal 1.1.2012 - BU 2012, 101.
-
 A. Definizione e genere di collocamento
 1È considerata spesa di collocamento del figlio quella che il genitore o i genitori devono
 Art. 55
@@ -736,6 +771,14 @@ richiesta scritta alla Cassa cantonale di compensazione per gli assegni familiar
 2La richiesta è corredata da documenti che comprovano:
 a) i periodi in cui il figlio è stato collocato presso terzi;
 b) la spesa effettivamente sostenuta per il collocamento del figlio;
+31
+
+Cpv. modificato dalla L 16.12.2015; in vigore dal 1.1.2016 - BU 2016, 66.
+Cpv. introdotto dalla L 16.12.2015; in vigore dal 1.1.2016 - BU 2016, 66.
+33
+Art. modificato dalla L 23.1.2012; in vigore dal 1.1.2012 - BU 2012, 101.
+32
+
 c) l’esercizio di un’attività lucrativa durante il tempo di collocamento del figlio.
 3Il regolamento di applicazione definisce i particolari.
 E. Termini
@@ -763,7 +806,6 @@ a) del vincolo di filiazione;
 b) di decesso del figlio;
 c) del rapporto instauratosi con il figlio accolto in vista di adozione.
 3Sono riservate le condizioni particolari previste dalla legge.
-
 C. Impiego conforme
 1Il pagamento dell’assegno può essere fatto a chi cura il figlio, a richiesta motivata.
 Art. 62
@@ -797,7 +839,9 @@ G. Computo di una pensione alimentare
 Art. 66
 giustificati motivi, nel calcolo dell’assegno è computabile una pensione alimentare ipotetica per il
 figlio.
+
 2L’importo della pensione alimentare ammonta al limite di reddito previsto dalla Laps per la
+
 seconda e terza persona supplementare dell’unità di riferimento.
 H. Solidarietà in caso di ordine di restituzione
 Art. 67
@@ -824,10 +868,7 @@ revisione periodica una volta all’anno. La revisione deve avvenire nel corso d
 2La revisione si estende agli aspetti contabili (contabilità e tenuta dei conti) e all’organizzazione
 interna della Cassa, nonché all’applicazione materiale delle disposizioni legali. La revisione è
 adattata al movimento degli affari della Cassa.
-
-3La
-
-revisione della Cassa cantonale di compensazione per gli assegni familiari può essere
+3La revisione della Cassa cantonale di compensazione per gli assegni familiari può essere
 effettuata simultaneamente alla revisione della Cassa cantonale di compensazione AVS/AI/IPG.
 Capitolo sesto
 Aspetti organizzativi
@@ -859,6 +900,7 @@ e) in via sussidiaria, dal Cantone.
 applicabile la legislazione federale sull’AVS.
 3Le Casse di compensazione per gli assegni familiari partecipano alle spese amministrative
 proporzionalmente al numero dei figli assicurati per l’assegno per figli e l’assegno di formazione.
+
 B. Assegno di prima infanzia
 1L’assegno di prima infanzia è finanziato dal Cantone.
 Art. 74
@@ -884,7 +926,6 @@ A. Disposizione abrogativa
 Art. 77
 La legge sugli assegni di famiglia dell’11 giugno 1996 è abrogata.
 B. Entrata in vigore
-
 1Trascorso il termine per l’esercizio del diritto di referendum, la legge è pubblicata nel
 Art. 78
 Bollettino ufficiale delle leggi e degli atti esecutivi.
