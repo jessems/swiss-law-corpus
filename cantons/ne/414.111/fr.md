@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "414.111"
 title: "Loi sur le fonds pour la formation et le perfectionnement professionnels"
 lang: "fr"
-version: "2013-07-01"
-source: "https://www.lexfind.ch/tolv/57951/fr"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/57952/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10964"
 format: "pdf"
 ---
@@ -19,7 +19,8 @@ sur le fonds pour la formation et le perfectionnement
 professionnels (LFFPP)1)
 
 Etat au
-1er juillet 2013
+er
+1 janvier 2016
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu la loi fédérale sur la formation professionnelle (LFPr), du 13 décembre
@@ -80,12 +81,14 @@ fédérale ou cantonale.
 er
 
 Introduit par L du 24 février 2010 (FO 2010 N° 10) avec effet au 1 août 2010
-FO 1999 No 66
+o
+FO 1999 N 66
 2)
 er
 Teneur selon L du 24 février 2010 (FO 2010 N° 10) avec effet au 1 août 2010; RS 412.10
 3)
-Teneur selon L du 24 février 2010 (FO 2010 N° 10) avec effet au 1er août 2010; RSN 414.10
+er
+Teneur selon L du 24 février 2010 (FO 2010 N° 10) avec effet au 1 août 2010; RSN 414.10
 4)
 Teneur selon L du 22 février 2005 (FO 2005 N° 19) avec effet au 15 août 2005
 5)
@@ -103,31 +106,31 @@ d'associations professionnelles et de travailleurs.
 
 Le fonds ne se substitue pas aux prestations de la loi sur les aides à la
 formation.
-Prestations
+Prestations du
 fonds
 
-du Art. 36)
-
-Le fonds contribue notamment à financer les actions suivantes:
-
+Art. 36) Le fonds contribue notamment à financer les actions suivantes:
 a) abrogée;
 b) cours interentreprises et autres lieux de formation comparables donnés aux
 personnes neuchâteloises en formation professionnelle initiale;
 c) part de la durée supplémentaire des cours interentreprises et autres lieux
 de formation comparables;
-d) frais liés aux coordinateurs de formation;
+d) frais liés aux coordinateurs de formation ou à un réseau d'entreprises
+formatrices;
 e) frais de matériel pour les procédures de qualifications;
-f) perfectionnement des experts aux examens;
+f) abrogée;
 g) participation aux frais d'organisation des cours de préparation à la
 procédure de qualifications des personnes sans formation professionnelle
 (notamment article 32 de l'ordonnance fédérale sur la formation
 professionnelle, du 19 novembre 2003);
 h) participation aux cours pour formateur-trice-s;
 i) participation à la promotion de la formation professionnelle;
-j) soutien des actions documentaires en matière d'orientation professionnelle;
+j) abrogée;
 k) soutien des actions collectives et spécifiques de perfectionnement
 professionnel;
-l) autres mesures incitatives.
+l) soutien aux apprenti-e-s en difficulté et prévention des échecs;
+m) soutien au fonctionnement voire à la création de centres d'apprentissages
+dans le canton.
 
 II. RESSOURCES
 Ressources
@@ -139,22 +142,11 @@ professionnelle.
 2
 
 Les conditions d'assujettissement et d'exemption de la loi fédérale sur les
-allocations familiales (LAFam), du 24 mars 2006 8), et de ses dispositions
+allocations familiales (LAFam), du 24 mars 20068), et de ses dispositions
 d'exécution sont applicables.
 3
 
 Les collectivités publiques contribuent à titre d'employeurs assujettis.
-
-Obligation
-renseigner
-l'employeur
-
-de Art. 5
-de
-
-L'employeur doit fournir tous les renseignements nécessaires
-notamment à l'assujettissement, à la fixation et à la perception de la
-contribution.
 
 6)
 
@@ -164,18 +156,29 @@ contribution.
 
 2
 
-Teneur selon L du 2 décembre 2003 (FO 2003 N° 95), L du 22 février 2005 (FO 2005 N° 19)
+Teneur selon L du 22 février 2005 (FO 2005 N° 19) avec effet au 15 août 2005, L du 24
 er
-avec effet au 15 août 2005 et L du 24 février 2010 (FO 2010 N° 10) avec effet au 1 août
-2010
+février 2010 (FO 2010 N° 10) avec effet au 1 août 2010 et L du 4 novembre 2015 (FO 2015
+er
+N° 46) avec effet au 1 janvier 2016
 er
 Teneur selon L du 3 septembre 2008 (RSN 822.10; FO 2008 N° 43) avec effet au 1 janvier
 2009
 RS 836.2
 
 414.111
-Contributions des Art. 69) 1La contribution est calculée sur la base des salaires déterminants
+Obligation de
+renseigner de
+l'employeur
+
+Art. 5 L'employeur doit fournir tous les renseignements nécessaires
+notamment à l'assujettissement, à la fixation et à la perception de la
+contribution.
+
+Contributions des
 employeurs
+
+Art. 69) 1La contribution est calculée sur la base des salaires déterminants
 selon la législation sur l'assurance-vieillesse et survivants.
 2
 
@@ -189,14 +192,10 @@ proposition du conseil de direction.
 
 Il ne peut excéder 10/00 des salaires déterminants.
 
-Organes
+Organes de
 perception
 
-de Art. 710)
-
-1
-
-La contribution est perçue par les caisses de compensation pour
+Art. 710) 1La contribution est perçue par les caisses de compensation pour
 allocations familiales au sens de la LAFam actives dans le canton.
 2
 
@@ -216,8 +215,10 @@ e) adopter les décisions de taxation d'office lorsqu'un employeur tenu de payer
 la contribution néglige, après sommation, de fournir les indications
 nécessaires à son calcul.
 
-Voies de droit et Art. 911) 1Les décisions des caisses peuvent faire l'objet d'un recours auprès
+Voies de droit et
 force exécutoire
+
+Art. 911) 1Les décisions des caisses peuvent faire l'objet d'un recours auprès
 du département désigné par le Conseil d'Etat, puis du Tribunal cantonal.
 2
 
@@ -229,22 +230,16 @@ Les décisions des caisses passées en force sont assimilées à un jugement
 exécutoire au sens de l'article 80, alinéa 2 de la loi fédérale sur la poursuite
 pour dettes et faillite, du 11 avril 188913).
 
-III. SUBVENTIONNEMENT
-Bénéficiaires
-potentiels
-
-Art. 10 1Les associations, groupements d'entreprises, commissions
-paritaires, groupes d'intérêt constitués en vue d'actions spécifiques, ainsi que
-les collectivités publiques peuvent prioritairement demander l'intervention du
-fonds.
-
 9)
 
-Teneur selon L du 3 septembre 2008 (RSN 822.10; FO 2008 N° 43) avec effet au 1 er janvier
+er
+
+Teneur selon L du 3 septembre 2008 (RSN 822.10; FO 2008 N° 43) avec effet au 1 janvier
 er
 2009 et L du 24 février 2010 (FO 2010 N° 10) avec effet au 1 août 2010
 10)
-Teneur selon L du 3 septembre 2008 (RSN 822.10; FO 2008 N° 43) avec effet au 1er janvier
+er
+Teneur selon L du 3 septembre 2008 (RSN 822.10; FO 2008 N° 43) avec effet au 1 janvier
 2009
 11)
 Teneur selon L du 7 novembre 2007 (FO 2007 N° 86) et L du 27 janvier 2010 (FO 2010 N°
@@ -258,6 +253,14 @@ RS 281.1
 3
 
 414.111
+III. SUBVENTIONNEMENT
+Bénéficiaires
+potentiels
+
+Art. 10 1Les associations, groupements d'entreprises, commissions
+paritaires, groupes d'intérêt constitués en vue d'actions spécifiques, ainsi que
+les collectivités publiques peuvent prioritairement demander l'intervention du
+fonds.
 2
 
 Le subventionnement
@@ -274,26 +277,34 @@ d'entreprises
 
 est
 
-Art. 11 Les conditions de subventionnement sont fixées par le règlement du
-Conseil d'Etat.
+Art. 11 14)1Les conditions-cadre de subventionnement sont fixées par le
+règlement du Conseil d'Etat.
+2
+
+Le Conseil de direction édicte sur cette base des directives détaillées de
+subventionnement. Il tient compte des disponibilités du fonds.
+3
+
+La loi sur les subventions est applicable à l'octroi du subventionnement et à
+sa surveillance.
 
 IV. ORGANISATION
+Organes
+
 Art. 12 Les organes du fonds sont:
 a) le Conseil de direction;
 b) l'administration.
 
-Organes
-
-Conseil
+Conseil de
 direction
 
-de Art. 13
+Art. 13
+fonds.
 
 1
 
 Le Conseil de direction est l'organe de décision et de gestion du
 
-fonds.
 2
 
 Il est tripartite et se compose de représentants de l'Etat, des associations
@@ -306,8 +317,9 @@ Le règlement du Conseil d'Etat fixe la composition, les compétences et le
 fonctionnement de cet organe.
 Recours
 
-Art. 14 Les décisions du Conseil de direction peuvent faire l'objet d'un
-recours au Conseil d'Etat.
+Art. 1415) Les décisions du Conseil de direction peuvent faire l'objet de
+recours au Département de l'éducation et de la famille. La loi sur la procédure
+et la juridiction administratives (LPJA), du 27 juin 1979, est applicable.
 
 Administration
 
@@ -315,15 +327,41 @@ Art. 15 1L'administration du fonds est assurée par un administrateur
 animateur, rémunéré par les ressources du fonds.
 2
 
-Il est engagé par le Conseil de direction et
+Il est engagé par le Conseil de direction et lui est subordonné
 fonctionnellement.
-
-lui est subordonné
-
 3
 
 Il est chargé de l'administration et de la promotion du fonds auprès des
 bénéficiaires potentiels.
+Collaboration et
+accès aux
+données
+
+Art. 15bis16) 1L’administration du Fonds est habilitée à traiter les données
+personnelles nécessaires à l’octroi, au suivi et au contrôle des aides.
+
+14)
+
+er
+
+Teneur selon L du 4 novembre 2015 (FO 2015 N° 46) avec effet au 1 janvier 2016
+er
+Teneur selon L du 4 novembre 2015 (FO 2015 N° 46) avec effet au 1 janvier 2016
+16)
+er
+Introduit par L du 4 novembre 2015 (FO 2015 N° 46) avec effet au 1 janvier 2016
+15)
+
+4
+
+414.111
+2
+
+Elle peut récolter des données auprès des établissements d’enseignement
+public et des autres entités en charge de la formation et du perfectionnement
+professionnels. Le Conseil d'Etat définit les données traitées, les droits
+d'accès, ainsi que les conditions de consultation, d'utilisation et de stockage
+dans un règlement.
 
 V. DISPOSITIONS FINALES
 Disposition pénale
@@ -337,17 +375,13 @@ est passible d'amende.
 
 Référendum
 
-4
-
 Art. 17 La présente loi est soumise au référendum facultatif.
 
-414.111
-Promulgation
-et Art. 18 1Le Conseil d'Etat pourvoit,
-entrée en vigueur l'exécution de la présente loi.
+Promulgation et
+entrée en vigueur
 
-s'il y a lieu, à la promulgation et à
-
+Art. 18 1Le Conseil d'Etat pourvoit, s'il y a lieu, à la promulgation et à
+l'exécution de la présente loi.
 2
 
 Il fixe la date de son entrée en vigueur.
