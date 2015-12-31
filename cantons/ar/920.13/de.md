@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "920.13"
 title: "Verordnung über die Alpwirtschaft"
 lang: "de"
-version: "2000-01-01"
-source: "https://ar.clex.ch/api/de/texts_of_law/920.13/versions/405/show_as_json"
+version: "2016-01-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/920.13/versions/1077/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1764"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Alpwirtschaft
 
 (AWV)
 
-vom 07.12.1999 (Stand 01.01.2000)
+vom 07.12.1999 (Stand 01.01.2016)
 
 Der Kantonsrat des Kantons Appenzell A.Rh.,
 
@@ -65,8 +65,6 @@ verordnet:
 
 ###### Art. 9 Hunde
 
-<sup>1</sup> In Viehtränken dürfen keine Hunde gebadet werden. Hunde sind unter Kontrolle zu halten.
-
 ###### Art. 10 Alpwirtschaftliche Gebäude
 
 <sup>1</sup> Die Zweckänderung alpwirtschaftlicher Gebäude bedarf einer raumplanerischen Bewilligung[^6].
@@ -91,11 +89,11 @@ verordnet:
 
 ###### Art. 13 Rechtsschutz
 
-<sup>1</sup> Gegen Verfügungen des Landwirtschaftsamtes kann innert 20 Tagen Rekurs an das Departement Volks- und Landwirtschaft erhoben werden.
+<sup>1</sup> Gegen Verfügungen des Landwirtschaftsamtes kann innert 20 Tagen Rekurs an das Departement Bau und Volkswirtschaft erhoben werden. \*
 
 ###### Art. 14 Ergänzende Vorschriften
 
-<sup>1</sup> Das Departement Volks- und Landwirtschaft erlässt die jährlichen Alpfahrtsvorschriften[^10].
+<sup>1</sup> Das Departement Bau und Volkswirtschaft erlässt die jährlichen Alpfahrtsvorschriften[^10]. \*
 
 ###### Art. 15 Inkrafttreten
 
@@ -108,12 +106,18 @@ Lf. Nr. / Abl. 721
 | Beschluss | Inkrafttreten | Element | Änderung | Lf. Nr. / Abl. |
 |---|---|---|---|---|
 | 07.12.1999 | 01.01.2000 | Erlass | Erstfassung | 721 |
+| 23.03.2015 | 01.01.2016 | Art. 9 Abs. 1 | aufgehoben | 1285 / 2015, S. 367 |
+| 11.05.2015 | 01.01.2016 | Art. 13 Abs. 1 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 14 Abs. 1 | geändert | 1287 / 2015, S. 588 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Lf. Nr. / Abl. |
 |---|---|---|---|---|
 | Erlass | 07.12.1999 | 01.01.2000 | Erstfassung | 721 |
+| Art. 9 Abs. 1 | 23.03.2015 | 01.01.2016 | aufgehoben | 1285 / 2015, S. 367 |
+| Art. 13 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 14 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
 
 [^1]: SR 910.133
 [^2]: bGS 920.1
