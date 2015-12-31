@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "600.100"
 title: "Legge sulla gestione e sul controllo finanziario dello Stato"
 lang: "it"
-version: "2014-06-20"
-source: "https://www.lexfind.ch/tolv/107627/it"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/107628/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20355"
 format: "pdf"
 ---
@@ -838,8 +838,10 @@ materia finanziaria e amministrativa. Il Consiglio di Stato può attribuirgli ve
 per l’esercizio dell’alta vigilanza o per esaminare questioni particolarmente importanti, previa
 informazione al Consiglio di Stato che può completare il mandato.
 3Su specifico incarico del Consiglio di Stato o della Commissione della gestione e delle finanze del
-Gran Consiglio, il Controllo cantonale delle finanze può svolgere mandati riguardanti i Comuni, in
-collaborazione con la Sezione enti locali.
+Gran Consiglio, il Controllo cantonale delle finanze può svolgere mandati:
+a) riguardanti i Comuni, in collaborazione con la Sezione degli enti locali;
+76
+b) di natura tecnico-finanziaria, in collaborazione con un perito esterno.
 4Esso ha un potere illimitato di verifica e può effettuare in qualsiasi momento dei controlli con o
 senza preavviso, su sua propria iniziativa. Nei confronti degli enti privati che non sono soggetti a
 mandati di verifica specifici da parte del Controllo cantonale delle finanze e ai quali lo Stato
@@ -852,7 +854,6 @@ finanze può chiedere l’aiuto di esperti.
 consultazione della Commissione della gestione e delle finanze del Gran Consiglio.
 8Il Regolamento del Controllo cantonale delle finanze è emanato dal Consiglio di Stato con il
 preavviso della Commissione della gestione e delle finanze del Gran Consiglio.
-
 69
 
 Lett. modificata dalla L 17.12.2013; in vigore dal 7.2.2014 - BU 2014, 79.
@@ -869,30 +870,31 @@ Art. modificato dalla L 18.4.2012; in vigore dal 1.1.2012 - BU 2012, 216; preced
 2004, 251.
 75
 Art. introdotto dalla L 18.4.2012; in vigore dal 1.1.2012 - BU 2012, 216.
+76
+Cpv. modificato dalla L 24.11.2015; in vigore dal 1.1.2016 - BU 2016, 2.
 70
 
 9Il Controllo cantonale delle finanze tratta direttamente con il Consiglio di Stato, le autorità, i
 
 servizi, le aziende, gli enti sottoposti al suo controllo e con la Commissione della gestione e delle
 finanze del Gran Consiglio, previa informazione al Consiglio di Stato.
-10Il Controllo cantonale delle finanze elabora annualmente il proprio programma d’attività che
-trasmette al Consiglio di Stato e alla Commissione della gestione e delle finanze del Gran
-Consiglio. Esso allestisce semestralmente il proprio rapporto dell’attività svolta, che sarà discusso
-sia con il Consiglio di Stato sia con la Commissione della gestione e delle finanze del Gran
-Consiglio.
+10Il Controllo cantonale delle finanze elabora annualmente il proprio programma d’attività e il
+rapporto dell’attività svolta che trasmette per discussione al Consiglio di Stato e alla Commissione
+77
+della gestione del Gran Consiglio.
 Principi
-76
+78
 Art. 37
 Il Controllo cantonale delle finanze esercita la sua attività di controllo secondo i principi
 contenuti nella presente legge e secondo quelli generalmente applicati in materia di revisione.
 Art. 38
 
-77
+79
 
 …
 
 Compiti
-78
+80
 1Al Controllo cantonale delle finanze competono in particolare:
 Art. 39
 a) la verifica dal profilo legale, contabile ed economico della gestione finanziaria e della tenuta
@@ -906,19 +908,19 @@ f) la partecipazione all’elaborazione di prescrizioni sulle procedure decision
 pagamenti, la tenuta degli inventari e dei conti, il controllo e la revisione;
 g) l’esame dell’organizzazione del sistema contabile e delle casse, in modo da garantire
 l’efficacia delle misure di controllo interno;
-79
+81
 h) la verifica del controllo interno;
 i)
 l’esame delle applicazioni informatiche sia in fase di sviluppo sia in fase di esercizio,
 nell’ambito del controllo interno e della gestione finanziaria;
 l)
 la verifica dei processi e della razionalità dell’organizzazione interna dei servizi
-80
+82
 dell’Amministrazione.
 2Al Controllo cantonale delle finanze non possono essere attribuite operazioni di natura contabile
 o finanziaria.
 Obbligo d’informazione
-81
+83
 1Le decisioni di natura finanziaria e contabile del Gran Consiglio, del Consiglio di Stato
 Art. 40
 e dei dipartimenti, sono da trasmettere al Controllo cantonale delle finanze.
@@ -926,7 +928,7 @@ e dei dipartimenti, sono da trasmettere al Controllo cantonale delle finanze.
 divulgare qualsiasi informazione alla quale hanno accesso e di cui hanno preso conoscenza
 nell’esercizio delle loro funzioni. Questo obbligo sussiste anche dopo la cessazione della funzione.
 La trasgressione a questo obbligo è punita conformemente all’art. 320 del Codice penale
-82
+84
 svizzero.
 2Gli organi sottoposti alla vigilanza del Controllo cantonale delle finanze devono prestare la loro
 collaborazione e mettere a disposizione di quest’ultimo tutte le informazioni, la documentazione, e
@@ -935,29 +937,33 @@ possono invocare l’obbligo del segreto d’ufficio.
 3Gli organi amministrativi con compiti di vigilanza finanziaria trasmettono i loro rapporti di controllo
 al Controllo cantonale delle finanze. Questo può pronunciarsi sul seguito da dare a tali rapporti.
 Rapporti di revisione
-
-76
-
-Art. modificato dalla L 20.4.2004; in vigore dal 1.9.2004 - BU 2004, 251.
-Art. abrogato dalla L 18.4.2012; in vigore dal 1.1.2012 - BU 2012, 216; precedente modifica: BU 2004,
-251.
-78
-Art. modificato dalla L 20.4.2004; in vigore dal 1.9.2004 - BU 2004, 251.
-79
-Lett. modificata dalla L 18.4.2012; in vigore dal 1.1.2012 - BU 2012, 216.
-80
-Lett. modificata dalla L 18.4.2012; in vigore dal 1.1.2012 - BU 2012, 216.
-81
-Art. modificato dalla L 20.4.2004; in vigore dal 1.9.2004 - BU 2004, 251.
-82
-Cpv. introdotto dalla L 18.4.2012; in vigore dal 1.1.2012 - BU 2012, 216.
-77
-
-83
-
+85
 1Il Controllo cantonale delle finanze redige in forma scritta i suoi rapporti di revisione.
 Art. 41
+77
+
+Cpv. modificato dalla L 24.11.2015; in vigore dal 1.1.2016 - BU 2016, 2.
+Art. modificato dalla L 20.4.2004; in vigore dal 1.9.2004 - BU 2004, 251.
+79
+Art. abrogato dalla L 18.4.2012; in vigore dal 1.1.2012 - BU 2012, 216; precedente modifica: BU 2004,
+251.
+80
+Art. modificato dalla L 20.4.2004; in vigore dal 1.9.2004 - BU 2004, 251.
+81
+Lett. modificata dalla L 18.4.2012; in vigore dal 1.1.2012 - BU 2012, 216.
+82
+Lett. modificata dalla L 18.4.2012; in vigore dal 1.1.2012 - BU 2012, 216.
+83
+Art. modificato dalla L 20.4.2004; in vigore dal 1.9.2004 - BU 2004, 251.
+84
+Cpv. introdotto dalla L 18.4.2012; in vigore dal 1.1.2012 - BU 2012, 216.
+85
+Art. modificato dalla L 18.4.2012; in vigore dal 1.1.2012 - BU 2012, 216; precedente modifica: BU
+2004, 251.
+78
+
 2Sulle osservazioni contenute nei rapporti, il Dipartimento o il servizio interessato devono prendere
+
 posizione scritta entro due mesi.
 3In caso di divergenze il Consiglio di Stato decide in modo definitivo sui rapporti di revisione
 contestati.
@@ -972,7 +978,6 @@ penalmente, lo comunica al Dipartimento interessato e al Consiglio di Stato, ris
 all’organo responsabile dell’ente verificato, che adottano immediatamente le misure necessarie; il
 Controllo cantonale delle finanze ne informa inoltre il Presidente della Commissione della gestione
 e delle finanze del Gran Consiglio e la Sottocommissione delle finanze.
-
 Capitolo VII
 Norme transitorie e finali
 Abrogazioni
@@ -981,7 +986,7 @@ La presente legge abroga la legge sulla gestione finanziaria e la contabilità d
 del 7 luglio 1975.
 Art. 43
 
-84
+86
 
 …
 
@@ -989,15 +994,12 @@ Entrata in vigore e pubblicazione
 1Trascorsi i termini per l’esercizio del diritto di referendum la presente legge è
 Art. 44
 pubblicata nel Bollettino ufficiale delle leggi e degli atti esecutivi.
-2Il Consiglio di Stato fissa la data e le modalità dell’entrata in vigore 85.
+2Il Consiglio di Stato fissa la data e le modalità dell’entrata in vigore 87.
 
 Pubblicata nel BU 1986, 225.
 
-83
+86
+87
 
-Art. modificato dalla L 18.4.2012; in vigore dal 1.1.2012 - BU 2012, 216; precedente modifica: BU
-2004, 251.
-84
 Art. abrogato dalla L 20.4.2004; in vigore dal 1.9.2004 - BU 2004, 251.
-85
 Entrata in vigore: 1° gennaio 1987 - BU 1986, 225.
