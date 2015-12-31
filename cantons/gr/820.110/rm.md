@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "820.110"
 title: "Kantonale Umweltschutzverordnung"
 lang: "rm"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/41351/rm"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/185614/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7904"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Ordinaziun chantunala davart la protecziun da l'ambient
 (OCPAmb)
-dals 13-08-2002 (versiun dals 01-01-2012)
+dals 13-08-2002 (versiun dals 01-01-2016)
 
 sa basond sin l'art. 57 da la lescha introductiva tar la lescha federala davart la
 protecziun da l'ambient (lescha chantunala davart la protecziun da l'ambient;
@@ -185,7 +185,7 @@ examinads a l'uffizi da construcziun bassa.
 Art. 11
 2. viafiers
 1
-Il departament da construcziun, traffic e selvicultura è cumpetent per la realisaziun
+Il Departament d'infrastructura, energia e mobilitad è cumpetent per la realisaziun
 da las mesiras d'isolaziun cunter canera vi dals edifizis existents en connex cun la
 correcziun acustica da viafiers. El po surdar questas cumpetenzas totalmain u
 parzialmain a ses posts da servetsch.
@@ -231,10 +231,12 @@ resultan al post spezialisà sto per regla purtar la vischnanca.
 
 3. Substanzas privlusas per l'ambient
 Art. 15
-Execuziun da l'ordinaziun davart las substanzas
+
+Execuziun da la legislaziun federala davart las substanzas
+chemicas *
 1
-La regenza regla las cumpetenzas per l'execuziun da l'ordinaziun davart las
-substanzas1) tras las autoritads chantunalas en in conclus separà.
+La regenza regla las cumpetenzas per l'execuziun da la legislaziun federala davart
+las substanzas chemicas tras las autoritads chantunalas en in conclus separà. *
 
 4. Ruments
 Art. 15a *
@@ -264,19 +266,15 @@ Indicaziuns davart la spezia e davart la quantitad dals ruments che resultan cun
 realisar in project sco er davart lur dismessa (decleranza, concept da dismessa) ston
 vegnir inoltradas cun in formular spezial.
 
-1)
-
-CS 814.013
-
 5
 
 820.110
 2
 
 En dumondas da construcziun per projects sin bains immobigliars ch'èn
-engrevgiads cun ruments u cun substanzas nuschaivlas ston vegnir indi-tgadas en il
+engrevgiads cun ruments u cun substanzas nuschaivlas ston vegnir inditgadas en il
 concept da dismessa er las grevezzas dal terren e dal material da stgavament sco er
-la dismessa ch'è previsa per quel.
+la dismessa ch'è previsa per quel. *
 3
 L'autoritad communala da construcziun examinescha, sche la dismessa ch'è previsa
 per ils ruments da construcziun correspunda a las pretensiuns ed ordinescha tenor
@@ -358,34 +356,23 @@ cumplettaziun.
 3
 Il consentiment dal post spezialisà per la permissiun da construcziun succeda tenor
 ils artitgels 33 e 34.
-Art. 23
-Surpigliar ils custs da sanaziuns
+Art. 23 *
+
+…
+
+5. Contribuziuns chantunalas
+5.1. CONTRIBUZIUNS A TRANSPORTS CUN LA VIAFIER *
+Art. 24
+Contribuziuns al transport da ruments chasans cun la viafier *
 1
-Sch'ins na po betg eruir singulas e singuls u tut las chaschunadras e tut ils
-chaschunaders ch'èn obligads da pajar per in lieu contaminà ch'è necessari da sanar u
-sch'ellas e sch'els èn insolvents, vegnan ils custs surpigliads dal chantun e da las
-vischnancas da staziunament, suenter la deducziun d'eventualas indemnisaziuns da
-la confederaziun.
+Al transport da ruments chasans cun la viafier entaifer il chantun al stabiliment per
+arder ruments (SAR) a Trimmis vegnan pajadas contribuziuns, sch'ils ruments
+chasans èn resultads en il chantun ubain sche la dismessa en il SAR a Trimmis ha
+lieu en enclegientscha cun la regenza. *
 2
-Las vischnancas da staziunament sa participeschan a norma da lur forza finanziala
-vi dals custs restants:
-a)
-gruppa da forza finanziala 1:
-60 pertschient
-b)
-gruppa da forza finanziala 2:
-50 pertschient
-c)
-gruppa da forza finanziala 3:
-40 pertschient
-d)
-gruppa da forza finanziala 4:
-30 pertschient
-e)
-gruppa da forza finanziala 5:
-20 pertschient
-3
-Il chantun surpiglia ils custs restants.
+Sche quantitads considerablas d'ulteriurs ruments, sco per exempel ruments da
+construcziun u da producziun artisanala ed industriala, vegnan transportadas en
+maschaida cun ils ruments chasans, pon las contribuziuns vegnir reducidas. *
 
 1)
 
@@ -394,148 +381,76 @@ CS 814.680
 7
 
 820.110
-5. Contribuziuns chantunalas
-5.1. CUMPENSAZIUN DALS CUSTS DA TRANSPORT
-Art. 24
-Contribuziuns al transport a lunga distanza da ruments chasans
-1
-Contribuziuns vegnan prestadas mo a transports a lunga distanza cun la viafier
-entaifer il chantun a stabiliments per arder ruments, sch'ils ruments chasans èn
-resultads sin il territori cumpiglià dal stabiliment u sche la dismessa en il stabiliment
-respectiv ha lieu en enclegientscha cun la regenza. *
-2
-Sch'i vegnan transportadas quantitads considerablas d'ulteriurs ruments
-maschadads cun ils ruments chasans combustibels, sco per exempel ruments da
-construcziun u da producziun artisanala ed industriala, decida la regenza davart ina
-reducziun proporziunala da las contribuziuns.
 Art. 25
-Custs imputabels
+Documents *
 1
-Imputabels èn ils suandants custs per il transport a lunga distanza da ruments
-chasans combustibels (en quai che suonda: custs per il transport a lunga distanza cun
-la viafier):
-a) * transport da ruments chasans cun la viafier davent da las staziuns da
-transtgargiada Plaun Grond, Unterrealta, Cho d'Punt, Scuol, Tavau ed Arosa al
-SAR a Trimmis u a Landquart;
-b)
-transport da ruments chasans sin via davent da las staziuns da transtgargiada a
-la proxima staziun da viafier da martganzia, sche l'ulteriur transport succeda
-cun la viafier;
-c)
-transport da ruments chasans sin via davent da la proxima staziun da viafier da
-martganzia al stabiliment per arder ruments, sch'il transport a lunga distanza è
-succedì cun la viafier.
+Mintga onn fin la fin da mars ston vegnir inoltrads al post spezialisà ils suandants
+documents: *
+a) * ina glista da las quantitads dals ruments chasans ch'èn vegnids transportads
+l'onn precedent cun la viafier al SAR a Trimmis;
+b) * ina glista dals trajects ch'èn vegnids fatgs tenor la litera a.
+c) * …
 2
-Ils custs tenor l'alinea 1 litera a cumpiglian spezialmain ils custs per vitgira da
-viafier, per vaguns da viafier, per containers, per taxas da manevra e per il transport
-da return dals containers vids. *
+Il post spezialisà po pretender ina cumpilaziun dals custs dals transports cun la
+viafier. *
 3
-Sin dumonda decida il departament davart l'imputabilitad dals custs per il transport
-a lunga distanza cun la viafier davent d'ulteriuras staziuns da transtgargiada. *
+…*
 4
-Ils custs per chargiar e stgargiar ils ruments chasans tar las staziuns da
-transtgargiada e tar ils stabiliments per arder ruments n'èn betg imputabels.
+…*
+Art. 26
+Calculaziun e pajament da las contribuziuns chantunalas *
+1
+Ils meds finanzials ch'il cussegl grond ha mess a disposiziun en il rom dal
+preventiv vegnan repartids proporziunalmain a la quantitad dals ruments chasans
+ch'èn vegnids transportads cun la viafier ed als trajects graduads tenor la tariffa da la
+Viafier retica e la finala pajads a las corporaziuns per la gestiun da ruments
+respectivamain a las instituziuns responsablas correspundentas. *
+a) * …
+b) * …
+2
+Fin la fin da november da l'onn chalendar current presta il post spezialisà a las
+corporaziuns respectivamain a las instituziuns responsablas in pajament parzial dad
+80 pertschient da las contribuziuns probablas. *
+3
+Il post spezialisà paja las contribuziuns tenor il quint final fin la fin da zercladur da
+l'onn chalendar suandant. *
+4
+La contribuziun chantunala importa maximalmain trais quarts dals custs effectivs
+dals transports cun la viafier d'ina corporaziun respectivamain d'ina instituziun
+responsabla (incl. ils custs per transports precedents u posteriurs). *
+Art. 27 *
+
+…
+
+Art. 28 *
+
+…
+
+5.2. CONTRIBUZIUNS A PROJECTS INNOVATIVS *
+Art. 29
+Contribuziuns a projects innovativs *
+1
+A projects innovativs pon vegnir pajadas contribuziuns, sch'i po vegnir spetgà ch'ils
+projects prestian ina contribuziun quantitativamain u qualitativamain cumprovabla
+per schanegiar las resursas natiralas u per reducir las grevezzas per l'ambient. *
 
 8
 
 820.110
-Art. 26
-Documents
-1
-Las corporaziuns per la gestiun da ruments inoltreschan al post spezialisà
-annualmain fin ils 31 da mars ils suandants documents:
-a)
-ina glista da las quantitads da ruments ch'èn resultadas l'ultim onn chalendar
-sin il territori da la corporaziun, spezialmain la quantitad dals ruments chasans
-dismess en in stabiliment per arder ruments sco er la quantitad dals ruments
-chasans transportads davent da la staziun da transtgargiada al stabiliment per
-arder ruments;
-b)
-ina glista dals custs per ils transports a lunga distanza cun la viafier ch'èn
-vegnids fatgs l'ultim onn chalendar tenor l'artitgel 25 alinea 1.
 2
-Sch'ina corporaziun fa il transport a lunga distanza da ses ruments dal tuttafatg u
-parzialmain sin via u sch'ella n'inoltrescha betg ina glista dals custs, vegnan eruids
-ils custs presumtivs per il transport a lunga distanza cun la viafier, a moda che las
-singulas corporaziuns per la gestiun da ruments u ch'il post spezialisà dumondan
-offertas directivas correspundentas da la Viafier retica. Sch'i dat midadas essenzialas
-da las relaziuns, ston vegnir dumandadas novas offertas directivas. *
-Art. 27
 
-Eruida da la media dals custs per il transport a lunga distanza cun la
-viafier
-1
-Per mintga corporaziun eruescha il post spezialisà ils custs per il transport a lunga
-distanza cun la viafier en francs per tonna da ruments chasans transportads cun la
-viafier. Per quest intent vegnan partids ils custs annuals da la corporaziun (tenor
-l'art. 26 al. 1 lit. b ed al. 2) per il transport a lunga distanza cun la viafier cun ils
-ruments chasans dismess il medem onn chalendar da la corporaziun en in stabiliment
-per arder ruments.
-2
-Il post spezialisà eruescha la media dals custs per il transport a lunga distanza cun
-la viafier da tut las corporaziuns chantunalas per dismetter ruments. Per quest intent
-vegn partida la summa annuala dals transports a lunga distanza cun la viafier da tut
-las corporaziuns (tenor l'art. 26 al. 1 lit. b ed al. 2) cun ils ruments chasans dismess il
-medem onn chalendar da tut las corporaziuns en in stabiliment per arder ruments.
-Art. 28
-Mesiraziun e pajament da las contribuziuns chantunalas
-1
-Las contribuziuns chantunalas a las corporaziuns importan 50 pertschient da la
-differenza tranter il transport a lunga distanza cun la viafier da mintga corporaziun
-tenor l'artitgel 27 alinea 1 ed ils custs che resultan en media per il transport a lunga
-distanza cun la viafier da tut las corporaziuns tenor l'artitgel 27 alinea 2.
-2
-Fin la fin da november da l'onn chalendar current presta il chantun a mintga
-corporaziun cun dretg da contribuziun in pajament parzial dad 80 pertschient da las
-contribuziuns probablas.
+Schanegiar las resursas natiralas vul dir tractar las materias primas e las victualias
+inclusiv l'aua da baiver en moda persistenta sco er serrar ils ciclus da las materias. *
 3
-Il post spezialisà paja las contribuziuns tenor il quint final fin il pli tard la fin da
-zercladur da l'onn chalendar suandant.
-
-9
-
-820.110
+La reducziun da las grevezzas per l'ambient vegn giuditgada integrond las
+consequenzas per las auas, per il terren, per la qualitad da l'aria, per la canera, per
+vibraziuns e per radiaziuns sco er per las midadas dal material genetic
+d'organissems. *
 4
+Las dumondas ston vegnir drizzadas al post spezialisà. *
+Art. 30 *
 
-Sche las contribuziuns chantunalas probablas surpassan ils meds finanzials mess a
-disposiziun dal cussegl grond en il rom dal preventiv u la summa da 250 000 francs,
-vegn la tariffa da la contribuziun tenor l'alinea 1 reducida correspundentamain per
-l'onn current. *
-
-5.2. CONTRIBUZIUNS A SANAZIUNS DA LIEUS
-CONTAMINADS SUSTEGNIDAS DA LA CONFEDERAZIUN
-Art. 29
-Dretg da contribuziun, custs imputabels
-1
-Il dretg da contribuziun e l'eruida dals custs imputabels per las sanaziuns
-sustegnidas da la confederaziun per lieus, nua ch'èn vegnids depositads per ina part
-considerabla ruments chasans, sa drizza tenor las prescripziuns da la confederaziun.
-Art. 30
-
-Graduaziun tenor la forza finanziala, cumpetenza, procedura da
-contribuziuns
-1
-Las contribuziuns chantunalas als custs imputabels per sanaziuns sustegnidas da la
-confederaziun vegnan graduadas tenor la forza finanziala da las vischnancas
-suandantamain:
-a)
-gruppa da forza finanziala 1:
-8 pertschient
-b)
-gruppa da forza finanziala 2:
-16 pertschient
-c)
-gruppa da forza finanziala 3:
-24 pertschient
-d)
-gruppa da forza finanziala 4:
-32 pertschient
-e)
-gruppa da forza finanziala 5:
-40 pertschient
-2
-La cumpetenza e la procedura da contribuziuns sa drizzan tenor ils artitgels 16 fin
-20 da l'ordinaziun da contribuziuns.
+…
 
 6. Procedura: Audienza, consentiment, permissiuns
 Art. 31
@@ -553,10 +468,6 @@ da las auas da la confederaziun.
 Il post spezialisà giuditgescha, sch'il stabiliment resguarda las prescripziuns per la
 protecziun dals radis betg ionisants. El communitgescha il resultat da ses giudicat a
 la vischnanca; sche quai è necessari, fa el pretensiuns e cundiziuns.
-
-10
-
-820.110
 Art. 32 *
 2. ordaifer la zona da construcziun
 1
@@ -576,7 +487,16 @@ consentiment dal post spezialisà (art. 13 al. 1, art. 25 al. 2, art. 42 al. 2, 
 ed art. 52 al. 2 LCPAmb1)), consegna la vischnanca – suenter il retschaviment da la
 dumonda – ils documents da la dumonda da construcziun sco er ils ulteriurs
 documents necessaris al post spezialisà. L'artitgel 22 resta resalvà.
+
+1)
+
+DG 820.100
+
+9
+
+820.110
 2
+
 Eventualas protestas cunter il project ston medemamain vegnir consegnadas al post
 spezialisà, sch'ellas concernan l'applicaziun da la legislaziun federala davart la
 protecziun da l'ambient u da las auas.
@@ -604,20 +524,11 @@ Permissiun per eriger deponias
 1
 Dumondas per ina permissiun per eriger ina deponia ston vegnir inoltradas
 ensemen cun ils documents da dumonda necessaris a la vischnanca.
-
-1)
-
-DG 820.100
-
-11
-
-820.110
 2
-
 La procedura per la concessiun da la permissiun sa drizza tenor las prescripziuns
 per la concessiun da permissiun legalas da la protecziun da las auas che stattan en
 connex cun ina dumonda da construcziun, tenor l'ordinaziun chantunala davart la
-protecziun da las auas2).
+protecziun da las auas1).
 Art. 36
 Permissiun da manaschi per stabiliments per dismetter ruments
 1
@@ -630,15 +541,22 @@ adattada a l'ambient è garantida sin fundament d'in concept davart las mesiras
 tecnicas ed organisatoricas tar il manaschi dal stabiliment e sche las pretensiuns
 legalas èn vegnidas observadas.
 
+1)
+
+10
+
+DG 815.200
+
+820.110
 7. Giurisdicziun penala
 Art. 37
 Obligaziun d'annunzia
 1
 Las collavuraturas ed ils collavuraturs dal post spezialisà ston annunziar a l'uffizi
-per l'ambient tut las cuntravenziuns cunter la legislaziun davart la protecziun da
-l'ambient e davart la protecziun da las auas, da las qualas ellas u els vegnan a savair
-tar lur activitad uffiziala. Las cuntravenziuns chastiablas ston vegnir annunziadas a
-la polizia chantunala.
+per la natira e l'ambient tut las cuntravenziuns cunter la legislaziun davart la
+protecziun da l'ambient e davart la protecziun da las auas, da las qualas ellas u els
+vegnan a savair tar lur activitad uffiziala. Las cuntravenziuns chastiablas ston vegnir
+annunziadas a la polizia chantunala. *
 
 8. Disposiziuns finalas
 Art. 38
@@ -653,21 +571,18 @@ lieus contaminads u sco probablamain contaminads.
 Art. 39
 2. cumpensaziun dals custs da transport
 1
-Il chantun paja contribuziuns per cumpensar chargias spezialmain autas per il
-transport a lunga distanza da ruments chasans per l'onn 2002 pro rata (davent da
-l'entrada en vigur da l'ordinaziun).
+Ils custs da transport per l'onn 2015 vegnan cumpensads tenor il dretg vertent. *
+Art. 39a *
 
-2)
-
-12
-
-DG 815.200
-
-820.110
+3. garanzias dal dretg vegl per contribuziuns da la gulivaziun da
+finanzas
+1
+Las contribuziuns chantunalas anc avertas en il senn da l'artitgel 23 da la lescha
+davart la gulivaziun da finanzas (LGF) vegnan regladas tenor il dretg vegl.
 Art. 40
 Entrada en vigur
 1
-Questa ordinaziun entra en vigur 1) cun la lescha introductiva tar la lescha federala
+Questa ordinaziun entra en vigur1) cun la lescha introductiva tar la lescha federala
 davart la protecziun da l'ambient (lescha chantunala davart la protecziun da
 l'ambient, LCPAmb) dals 2 da december 20012).
 
@@ -677,7 +592,7 @@ l'ambient, LCPAmb) dals 2 da december 20012).
 mess en vigur cun CR dals 13 d'avust 2002 per il 1. da settember 2002
 DG 820.100
 
-13
+11
 
 820.110
 
@@ -696,8 +611,43 @@ Conclus
 13-12-2011
 13-12-2011
 13-12-2011
+30-06-2015
+30-06-2015
+30-06-2015
+30-06-2015
+30-06-2015
+30-06-2015
+30-06-2015
+30-06-2015
+30-06-2015
+30-06-2015
+30-06-2015
+30-06-2015
+30-06-2015
+30-06-2015
+30-06-2015
+30-06-2015
+30-06-2015
+30-06-2015
+30-06-2015
+30-06-2015
+30-06-2015
+30-06-2015
+30-06-2015
+30-06-2015
+30-06-2015
+30-06-2015
+30-06-2015
+30-06-2015
+30-06-2015
+30-06-2015
+30-06-2015
+30-06-2015
+30-06-2015
+30-06-2015
+30-06-2015
 
-14
+12
 
 Entrada en vigur
 01-09-2002
@@ -713,6 +663,41 @@ Entrada en vigur
 01-01-2012
 01-01-2012
 01-01-2012
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
 
 Element
 relasch
@@ -728,6 +713,41 @@ Art. 25 al. 1, a)
 Art. 25 al. 2
 Art. 26 al. 2
 Art. 28 al. 4
+Art. 15
+Art. 15 al. 1
+Art. 16 al. 2
+Art. 23
+Titel 5.1.
+Art. 24
+Art. 24 al. 1
+Art. 24 al. 2
+Art. 25
+Art. 25 al. 1
+Art. 25 al. 1, a)
+Art. 25 al. 1, b)
+Art. 25 al. 1, c)
+Art. 25 al. 2
+Art. 25 al. 3
+Art. 25 al. 4
+Art. 26
+Art. 26 al. 1
+Art. 26 al. 1, a)
+Art. 26 al. 1, b)
+Art. 26 al. 2
+Art. 26 al. 3
+Art. 26 al. 4
+Art. 27
+Art. 28
+Titel 5.2.
+Art. 29
+Art. 29 al. 1
+Art. 29 al. 2
+Art. 29 al. 3
+Art. 29 al. 4
+Art. 30
+Art. 37 al. 1
+Art. 39 al. 1
+Art. 39a
 
 Modificaziun
 emprima versiun
@@ -743,13 +763,82 @@ midada
 midada
 midada
 midada
+midada dal titel
+midada
+midada
+aboliziun
+midada
+midada dal titel
+midada
+midada
+midada dal titel
+midada
+midada
+midada
+aboliziun
+midada
+aboliziun
+aboliziun
+midada dal titel
+midada
+aboliziun
+aboliziun
+midada
+integraziun
+integraziun
+aboliziun
+aboliziun
+midada
+midada dal titel
+midada
+integraziun
+integraziun
+integraziun
+aboliziun
+midada
+midada
+integraziun
 
 Publicaziun en la CUL
 2006, 4301
 2006, 4301
 2006, 4301
 2006, 4302
--
+2015-021
+2015-021
+2015-021
+2015-021
+2015-021
+2015-021
+2015-021
+2015-021
+2015-021
+2015-021
+2015-021
+2015-021
+2015-021
+2015-021
+2015-021
+2015-021
+2015-021
+2015-021
+2015-021
+2015-021
+2015-021
+2015-021
+2015-021
+2015-021
+2015-021
+2015-021
+2015-021
+2015-021
+2015-021
+2015-021
+2015-021
+2015-021
+2015-021
+2015-021
+2015-021
 
 820.110
 
@@ -757,70 +846,245 @@ Tabella da las modificaziuns - tenor element
 Element
 relasch
 Art. 1 al. 2
+Art. 15
+Art. 15 al. 1
 Art. 15a
 Art. 15b
+Art. 16 al. 2
 Art. 17
+Art. 23
+Titel 5.1.
+Art. 24
 Art. 24 al. 1
+Art. 24 al. 1
+Art. 24 al. 2
+Art. 25
+Art. 25 al. 1
 Art. 25 al. 1, a)
+Art. 25 al. 1, a)
+Art. 25 al. 1, b)
+Art. 25 al. 1, c)
+Art. 25 al. 2
 Art. 25 al. 2
 Art. 25 al. 3
+Art. 25 al. 3
+Art. 25 al. 4
+Art. 26
+Art. 26 al. 1
+Art. 26 al. 1, a)
+Art. 26 al. 1, b)
 Art. 26 al. 2
+Art. 26 al. 2
+Art. 26 al. 3
+Art. 26 al. 4
+Art. 27
+Art. 28
 Art. 28 al. 4
+Titel 5.2.
+Art. 29
+Art. 29 al. 1
+Art. 29 al. 2
+Art. 29 al. 3
+Art. 29 al. 4
+Art. 30
 Art. 32
 Art. 33 al. 3
+Art. 37 al. 1
+Art. 39 al. 1
+Art. 39a
 
 Conclus
 13-08-2002
 24-10-2006
+30-06-2015
+30-06-2015
 22-09-2009
 22-09-2009
+30-06-2015
 24-10-2006
+30-06-2015
+30-06-2015
+30-06-2015
 13-12-2011
+30-06-2015
+30-06-2015
+30-06-2015
+30-06-2015
 13-12-2011
+30-06-2015
+30-06-2015
+30-06-2015
 13-12-2011
+30-06-2015
 28-10-2008
+30-06-2015
+30-06-2015
+30-06-2015
+30-06-2015
+30-06-2015
+30-06-2015
 13-12-2011
+30-06-2015
+30-06-2015
+30-06-2015
+30-06-2015
+30-06-2015
 13-12-2011
+30-06-2015
+30-06-2015
+30-06-2015
+30-06-2015
+30-06-2015
+30-06-2015
+30-06-2015
 24-10-2006
 24-10-2006
+30-06-2015
+30-06-2015
+30-06-2015
 
 Entrada en vigur
 01-09-2002
 01-01-2007
+01-01-2016
+01-01-2016
 01-10-2009
 01-10-2009
+01-01-2016
 01-01-2007
+01-01-2016
+01-01-2016
+01-01-2016
 01-01-2012
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
 01-01-2012
+01-01-2016
+01-01-2016
+01-01-2016
 01-01-2012
+01-01-2016
 01-01-2009
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
 01-01-2012
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
 01-01-2012
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
 01-01-2007
 01-01-2007
+01-01-2016
+01-01-2016
+01-01-2016
 
 Modificaziun
 emprima versiun
 midada
+midada dal titel
+midada
 revisiun totala
 integraziun
+midada
+revisiun totala
+aboliziun
+midada
+midada dal titel
+midada
+midada
+midada
+midada dal titel
+midada
+midada
+midada
+midada
+aboliziun
+midada
+midada
+midada
+aboliziun
+aboliziun
+midada dal titel
+midada
+aboliziun
+aboliziun
+midada
+midada
+integraziun
+integraziun
+aboliziun
+aboliziun
+midada
+midada
+midada dal titel
+midada
+integraziun
+integraziun
+integraziun
+aboliziun
 revisiun totala
 midada
 midada
 midada
-midada
-midada
-midada
-revisiun totala
-midada
+integraziun
 
 Publicaziun en la CUL
 2006, 4301
+2015-021
+2015-021
+2015-021
 2006, 4301
+2015-021
+2015-021
+2015-021
+2015-021
+2015-021
+2015-021
+2015-021
+2015-021
+2015-021
+2015-021
+2015-021
+2015-021
+2015-021
+2015-021
+2015-021
+2015-021
+2015-021
+2015-021
+2015-021
+2015-021
+2015-021
+2015-021
+2015-021
+2015-021
+2015-021
+2015-021
+2015-021
+2015-021
+2015-021
 2006, 4301
 2006, 4302
+2015-021
+2015-021
+2015-021
 
-15
+13
 
 820.110-A1
 
