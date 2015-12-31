@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "154.215"
 title: "Reglement über die Weiter- oder Zusatzbildung sowie den Studienurlaub des Staatspersonals"
 lang: "de"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/110899/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/110904/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20675"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Kanton Zug
 Reglement
 über die Weiter- oder Zusatzbildung sowie den
 Studienurlaub des Staatspersonals
-Vom 17. Mai 2005 (Stand 1. August 2013)
+Vom 17. Mai 2005 (Stand 1. Januar 2016)
 
 Der Regierungsrat des Kantons Zug,
 gestützt auf §§ 37, 63 und 64 des Gesetzes über das Arbeitsverhältnis des
@@ -131,7 +131,8 @@ Voraussetzungen
 Ein ganz oder teilweise bezahlter Studienurlaub kann frühestens nach Erfüllung von zehn Dienstjahren in der kantonalen Verwaltung bzw. an kantonalen Schulen unter der Voraussetzung bewilligt werden, dass die oder der
 Gesuchstellende durchschnittlich zu mindestens 50 % angestellt war und in
 dieser Zeit stets eine gute Qualifikation erhalten hat. An kantonalen Schulen
-werden auch frühere Dienstjahre an den Zuger Lehrerinnen- und Lehrerseminaren sowie an der Teilschule Zug der Pädagogischen Hochschule Zentralschweiz angerechnet.
+werden auch frühere Dienstjahre an den Zuger Lehrerinnen- und Lehrerseminaren sowie an der Teilschule Zug der Pädagogischen Hochschule
+Zentralschweiz angerechnet.
 2
 An den kantonalen Schulen kann pro Schuljahr Studienurlaub im Umfang
 einer Personaleinheit gewährt werden (Ausnahmen: Kantonsschule,
@@ -143,7 +144,7 @@ einer Schule einer anderen Schule zuteilen. *
 Dauer
 1
 Ein ganz oder teilweise bezahlter Studienurlaub kann einmal für höchstens
-sechs Monate bewilligt werden. Der Urlaub kann auch in zweimal drei Monate aufgeteilt werden.
+drei Monate bewilligt werden. *
 § 8
 Kosten und Auflagen
 1
@@ -156,15 +157,14 @@ Kursgeld und Kursspesen gehen in jedem Fall zu Lasten der oder des Beurlaubten.
 3
 Nach Abschluss des Studienurlaubs ist der entsprechenden Direktion ein
 Bericht einzureichen.
-
-4
-
-154.215
 § 9
 Dienstverhältnis
 1
 Durch den Urlaub wird das Dienstverhältnis nicht unterbrochen. Im betreffenden Jahr kann der Ferienanspruch bei einer Urlaubsdauer von mehr als
 einem Monat um einen Zwölftel pro Urlaubsmonat gekürzt werden.
+4
+
+154.215
 § 10
 Verpflichtungszeit und Rückzahlungsverpflichtung
 1
@@ -198,26 +198,21 @@ Staatspersonals vom 10. Juli 19901) werden aufgehoben.
 Änderung bisherigen Rechts
 1
 Folgende Verordnungen werden geändert:2)
-1)
-2)
-
-nicht in GS
-Die Änderungen sind in den entsprechenden Erlassen publiziert. Sie werden hier nicht abgedruckt.
-
-5
-
-154.215
 § 14
 Inkrafttreten
 1
 Dieses Reglement tritt amTage nach der Veröffentlichung im Amtsblatt in
-Kraft2) und wird in die Gesetzessammlung aufgenommen.
-
+Kraft3) und wird in die Gesetzessammlung aufgenommen.
+1)
 2)
 
-6
+3)
 
+nicht in GS
+Die Änderungen sind in den entsprechenden Erlassen publiziert. Sie werden hier nicht abgedruckt.
 Inkrafttreten am 28. Mai 2005
+
+5
 
 154.215
 
@@ -229,6 +224,9 @@ Beschluss
 01.07.2008
 10.08.2010
 02.07.2013
+25.08.2015
+
+6
 
 Inkrafttreten
 28.05.2005
@@ -237,6 +235,7 @@ Inkrafttreten
 01.08.2008
 01.08.2011
 01.08.2013
+01.01.2016
 
 Element
 Erlass
@@ -245,9 +244,11 @@ Erlass
 § 6 Abs. 3
 § 2 Abs. 1
 § 6 Abs. 2
+§ 7 Abs. 1
 
 Änderung
 Erstfassung
+geändert
 geändert
 geändert
 geändert
@@ -261,8 +262,7 @@ GS 29, 641
 GS 29, 819
 GS 30, 561
 GS 2013/030
-
-7
+GS 2015/055
 
 154.215
 
@@ -274,8 +274,7 @@ Erlass
 § 6 Abs. 2
 § 6 Abs. 2
 § 6 Abs. 3
-
-8
+§ 7 Abs. 1
 
 Beschluss
 17.05.2005
@@ -284,6 +283,7 @@ Beschluss
 06.12.2005
 02.07.2013
 01.07.2008
+25.08.2015
 
 Inkrafttreten
 28.05.2005
@@ -292,9 +292,11 @@ Inkrafttreten
 17.12.2005
 01.08.2013
 01.08.2008
+01.01.2016
 
 Änderung
 Erstfassung
+geändert
 geändert
 geändert
 geändert
@@ -308,3 +310,6 @@ GS 29, 641
 GS 28, 569
 GS 2013/030
 GS 29, 819
+GS 2015/055
+
+7
