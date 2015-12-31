@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "500.200"
 title: "Vollziehungsverordnung zum Bundesgesetz über die Bekämpfung übertragbarer Krankheiten des Menschen (Epidemiengesetz) vom 18. Dezember 1970 und zu den dazu erlassenen eidgenössischen Verordnungen"
 lang: "it"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/45742/it"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/45744/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8538"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Ordinanza d'esecuzione della legge federale per la lotta
 contro le malattie trasmissibili dell'uomo (legge sulle
 epidemie) del 18 dicembre 19701) e delle relative ordinanze
 federali
-del 26 maggio 1976 (stato 1 gennaio 2011)
+del 26 maggio 1976 (stato 1 gennaio 2016)
 
 emanata dal Gran Consiglio il 26 maggio 19762)
 
@@ -28,86 +28,81 @@ contro le malattie trasmissibili dell'uomo.
 Art. 2
 Autorità esecutive
 1
-Il Dipartimento d'igiene, il medico cantonale, i medici distrettuali e i comuni sono
-incaricati dell'esecuzione.
-Art. 3
-Dipartimento d'igiene
-1
-Il Dipartimento d'igiene esercita l'immediata sorveglianza sull'esecuzione della legislazione federale e adempie tutti i compiti che non sono assegnati ad altra autorità.
-Art. 4
-Medico cantonale
-1
-Il Cantone affida a un medico cantonale la direzione dei provvedimenti contro le
-malattie trasmissibili ai sensi dell'articolo 12 della legge federale sulle epidemie. 3)
-Art. 5
-Medici distrettuali
-1
-Ai medici distrettuali e ai loro supplenti incombono i compiti d'esecuzione loro affidati dalla presente ordinanza.
+Il Dipartimento di giustizia, sicurezza e sanità, il medico cantonale, i medici delegati e i comuni sono incaricati dell'esecuzione. *
+
 1)
 2)
-3)
 
 RS 818.101
 M 8 marzo 1976, 60; PGC 1976/77, 72
-RS 818.101
 
 * Tabelle con le modifiche in fondo all'atto normativo
 
 1
 
 500.200
+Art. 3
+Dipartimento di giustizia, sicurezza e sanità
+1
+Il Dipartimento di giustizia, sicurezza e sanità esercita l'immediata sorveglianza
+sull'esecuzione della legislazione federale e adempie tutti i compiti che non sono assegnati ad altra autorità.
+Art. 4
+Medico cantonale
+1
+Il Cantone affida a un medico cantonale la direzione dei provvedimenti contro le
+malattie trasmissibili ai sensi dell'articolo 12 della legge federale sulle epidemie. 1)
+Art. 5
+Medici delegati *
+1
+Ai medici delegati e ai loro supplenti incombono i compiti d'esecuzione loro affidati dalla presente ordinanza. *
+
 2. Provvedimenti per la lotta contro le malattie trasmissibili
 Art. 6
 Notifica
 1
-I medici ed i laboratori notificano al medico cantonale competente e contemporaneamente al medico distrettuale competente i casi di malattie trasmissibili ai sensi
+I medici ed i laboratori notificano al medico cantonale competente e contemporaneamente al medico delegato competente i casi di malattie trasmissibili ai sensi
 dell'ordinanza federale concernente la dichiarazione delle malattie trasmissibili
-dell'uomo.1)
+dell'uomo. *
 Art. 7
 Analisi microbiologiche e sierologiche
 1
 I laboratori di microbiologia medica di Zurigo e di San Gallo eseguono analisi bat teriologiche, virologiche e sierologiche per i medici e per gli ospedali.
 2
-Il Dipartimento d'igiene può, su proposta del medico cantonale, designare per le
-analisi anche altri laboratori riconosciuti dalla Confederazione.
+Il Dipartimento di giustizia, sicurezza e sanità può, su proposta del medico cantonale, designare per le analisi anche altri laboratori riconosciuti dalla Confederazione.
 Art. 8
 Vaccinazioni
 1
 Le vaccinazioni pubbliche vengono eseguite secondo le norme federali e cantonali
 sulle vaccinazioni.
 2
-Su proposta del medico cantonale il Dipartimento d'igiene può ordinare delle vaccinazioni regionali o per l'intero territorio cantonale.
+Su proposta del medico cantonale il Dipartimento di giustizia, sicurezza e sanità
+può ordinare delle vaccinazioni regionali o per l'intero territorio cantonale.
 Art. 9
 Visita medica e isolamento
 1
-Il medico distrettuale ordina la sorveglianza medica delle persone ai sensi dell'arti colo 15 della legge federale sulle epidemie. 2)
+Il medico delegato ordina la sorveglianza medica delle persone ai sensi dell'articolo 15 della legge federale sulle epidemie. *
 2
 Egli dispone l'isolamento nel caso in cui la sorveglianza medica non basti e il me dico curante non possa imporre l'isolamento necessario.
-3
-Il medico cantonale dev'essere informato dei provvedimenti presi. Egli può disporre l'isolamento a titolo precauzionale se contro il provvedimento del medico distrettuale vien interposto ricorso.
-Art. 10
-Visite obbligatorie
-1
-Il medico distrettuale ha facoltà di obbligare le persone ai sensi degli articoli 17 e
-19 capoverso 1 della legge federale sulle epidemie 3) a subire visite o prelevamenti di
-materiale d'analisi.
-
 1)
-2)
-3)
 
 2
 
-RS 818.141.1
-RS 818.101
 RS 818.101
 
 500.200
+3
+
+Il medico cantonale dev'essere informato dei provvedimenti presi. Egli può disporre l'isolamento a titolo precauzionale se contro il provvedimento del medico delegato vien interposto ricorso. *
+Art. 10
+Visite obbligatorie
+1
+Il medico delegato ha facoltà di obbligare le persone ai sensi degli articoli 17 e 19 capoverso 1 della legge federale sulle epidemie a subire visite o prelevamenti di materiale d'analisi. *
 Art. 11
 Divieto di esercitare determinate attività o professioni
 1
-Il Dipartimento d'igiene è autorizzato, su proposta del medico cantonale, a far visitare ad intervalli regolari le persone che possono propagare una malattia trasmissibi le ai sensi dell'articolo 15 capoverso 2 della legge federale sulle epidemie 4), come
-pure a vietare l'esercizio di determinate attività o professioni.
+Il Dipartimento di giustizia, sicurezza e sanità è autorizzato, su proposta del medico cantonale, a far visitare ad intervalli regolari le persone che possono propagare
+una malattia trasmissibile ai sensi dell'articolo 15 capoverso 2 della legge federale
+sulle epidemie1), come pure a vietare l'esercizio di determinate attività o professioni.
 2
 Si tratta in particolare di persone che:
 a)
@@ -126,38 +121,39 @@ manifestazioni, chiudere scuole o altri stabilimenti pubblici e aziende private,
 l'accesso a determinati edifici e l'uscita dagli stessi ed anche il bagno in determinati
 posti.
 2
-Nell'ambito regionale e locale egli emana questi provvedimenti dopo aver consultato il medico distrettuale e le autorità comunali.
+Nell'ambito regionale e locale egli emana questi provvedimenti dopo aver consultato il medico delegato e le autorità comunali. *
 Art. 13
 Indagini epidemiologiche
 1
-I medici distrettuali provvedono nel loro distretto alle indagini epidemiologiche necessarie. Tutte le autorità cantonali e comunali devono collaborare senza diritto a indennizzo.
+I medici delegati provvedono nel loro territorio di competenza alle indagini epidemiologiche necessarie. Tutte le autorità cantonali e comunali devono collaborare
+senza diritto a indennizzo. *
 2
-Il medico distrettuale informa il medico cantonale dei provvedimenti presi.
+Il medico delegato informa il medico cantonale dei provvedimenti presi. *
 3
-Se queste indagini si estendono a più di un distretto, sono dirette dal medico canto nale.
-Art. 14
-Indennizzo
-1
-Alle persone sane, che in seguito alle disposizioni del Dipartimento d'igiene, del
-medico cantonale o del medico distrettuale subiscono una perdita di guadagno, il comune può corrispondere un indennizzo fino all'80 percento della perdita.
-2
-Il Cantone contribuisce a tale indennizzo con un importo uguale a quello della
-Confederazione.
-3
-Il calcolo del contributo si basa sull'80 percento al massimo della perdita di guadagno.
+Se queste indagini si estendono a più di un territorio di competenza, sono dirette
+dal medico cantonale. *
 
-4)
+1)
 
 RS 818.101
 
 3
 
 500.200
+Art. 14
+Indennizzo
+1
+Alle persone sane che in seguito alle disposizioni del Dipartimento di giustizia, sicurezza e sanità, del medico cantonale o del medico delegato subiscono una perdita
+di guadagno, il comune può corrispondere un indennizzo fino all'80 per cento della
+perdita. *
+2
+Il Cantone contribuisce a tale indennizzo con un importo uguale a quello della
+Confederazione.
+3
+Il calcolo del contributo si basa sull'80 percento al massimo della perdita di guadagno.
 4
-
-Le spese per le indagini mediche, microbiologiche e sierologiche, disposte dal Dipartimento d'igiene, dal medico cantonale o dal medico distrettuale, sono a carico
-del Cantone - in quanto le assicurazioni non siano obbligate a prestazioni - nei casi
-in cui non vi è colpa o l'esito è negativo.
+Le spese per le indagini mediche, microbiologiche e sierologiche, disposte dal Dipartimento di giustizia, sicurezza e sanità, dal medico cantonale o dal medico delegato, sono a carico del Cantone - in quanto le assicurazioni non siano obbligate a
+prestazioni - nei casi in cui non vi è colpa o l'esito è negativo. *
 
 3. Provvedimenti particolari nelle scuole e negli istituti
 Art. 15
@@ -193,20 +189,18 @@ f)
 morbillo: fino alla disparizione dell'esantema;
 g)
 pertosse: almeno tre settimane;
-h)
-parotite: fino alla disparizione dell'ingrossamento delle ghiandole.
-3
-Il medico distrettuale può ridurre questi termini e prendere altri provvedimenti con
-il consenso del medico cantonale.
-Art. 17
-Provvedimenti nei confronti dei portatori
-1
-Il medico distrettuale decide sulla riammissione alla scuola di portatori di batteri
-difterici o di agenti patogeni di tifo addominale o di paratifo.
-
 4
 
 500.200
+h)
+parotite: fino alla disparizione dell'ingrossamento delle ghiandole.
+3
+Il medico delegato può ridurre questi termini e prendere altri provvedimenti con il
+consenso del medico cantonale. *
+Art. 17
+Provvedimenti nei confronti dei portatori
+1
+Il medico delegato decide sulla riammissione alla scuola di portatori di batteri dif terici o di agenti patogeni di tifo addominale o di paratifo. *
 Art. 18
 Esclusione di persone conviventi con malati
 1
@@ -235,9 +229,7 @@ Competenza di disporre l'esclusione
 Il medico curante dispone l'esclusione ai sensi degli articoli 16 e 18 della presente
 ordinanza.
 2
-Qualora queste disposizioni non vengano osservate la competente autorità scolastica decide l'esclusione dopo aver consultato il medico distrettuale. Se necessario,
-possono essere chiuse intere classi, tutte le classi di una scuola o tutte le scuole del
-luogo.
+Qualora queste disposizioni non vengano osservate, la competente autorità scolastica decide l'esclusione dopo aver consultato il medico delegato. Se necessario, possono essere chiuse intere classi, tutte le classi di una scuola o tutte le scuole del luo go. *
 
 4. Provvedimenti particolari contro la tubercolosi
 Art. 20
@@ -245,12 +237,6 @@ Diritto vigente
 1
 La lotta contro la tubercolosi si conforma alla legge federale sulle epidemie 1), alle
 disposizioni della legge federale per la lotta contro la tubercolosi 2) e alle relative ordinanze.
-Art. 21
-Esami schermografici
-1
-In casi particolari viene offerta agli abitanti del Cantone l'occasione di far eseguire
-esami schermografici degli organi del torace. Gli esami possono essere eseguiti gratuitamente.
-
 1)
 2)
 
@@ -260,15 +246,19 @@ RS 818.102
 5
 
 500.200
-Art. 22
-Assistenza ai tubercolotici
+Art. 21
+Esami schermografici
 1
-Gli uffici distrettuali d'assistenza sono incaricati di eseguire i provvedimenti di lot ta contro la tubercolosi. A questo riguardo essi vengono appoggiati dall'Associazione
-grigione per la lotta contro la tubercolosi.
+In casi particolari viene offerta agli abitanti del Cantone l'occasione di far eseguire
+esami schermografici degli organi del torace. Gli esami possono essere eseguiti gratuitamente.
+Art. 22 *
+
+…
+
 Art. 23
 Provvedimenti coercitivi
 1
-Il Dipartimento d'igiene ordina, su proposta del medico cantonale, dei provvedimenti nei confronti di tubercolotici che non osservano le disposizioni degli uffici di strettuali d'assistenza e del medico distrettuale.
+Il Dipartimento di giustizia, sicurezza e sanità ordina, su proposta del medico cantonale, dei provvedimenti nei confronti di tubercolotici che non osservano le disposizioni del medico delegato. *
 
 5. Provvedimenti particolari contro le malattie veneree
 Art. 24
@@ -276,15 +266,14 @@ Accompagnamento alla visita
 1
 La polizia può accompagnare da un medico per la visita le persone che hanno avu to dei rapporti sessuali con affetti da malattia venerea, si espongono ad un maggior
 pericolo di contagio o sono sotto sospetto fondato di un'affezione venerea, se esse
-a)
-non obbediscono all'invito del medico distrettuale,
+a) * non obbediscono all'invito del medico delegato,
 b)
 non hanno un domicilio fisso nel Cantone,
 c)
 non possono comprovare le loro generalità in occasione di un controllo di polizia.
 2
-La persona ammalata può essere ricoverata in un ospedale dal medico distrettuale
-se essa non si sottopone alla cura disposta o si sottrae prematuramente ad essa.
+La persona ammalata può essere ricoverata in un ospedale dal medico delegato se
+essa non si sottopone alla cura disposta o si sottrae prematuramente ad essa. *
 
 6. Disinfezione e disinfestazione
 Art. 25
@@ -294,46 +283,38 @@ La disinfezione ininterrotta durante una malattia trasmissibile viene ordinata d
 medico curante secondo la necessità.
 2
 La disinfezione finale è obbligatoria se un malato di vaiolo, di tubercolosi, di colera, di peste o di tifo addominale cambia l'abitazione, vien ricoverato in ospedale o è
-deceduto. Il medico distrettuale può, con il consenso del medico cantonale, ordinare
-anche in altri casi una disinfezione finale.
+deceduto. Il medico delegato può, con il consenso del medico cantonale, ordinare
+anche in altri casi una disinfezione finale. *
 Art. 26
 Assunzione delle spese
 1
 I comuni assumono le spese della disinfezione obbligatoria. Ad essi compete il diritto di regresso sull'ammalato o sui suoi parenti.
 2
-I comuni devono curare di aver a disposizione dei disinfettori istruiti. Più comuni
-possono nominare un disinfettore in comune.
-
+Il Cantone provvede affinché siano a disposizione dei disinfettori istruiti. *
 6
 
 500.200
 Art. 27
 Istruzione dei disinfettori
 1
-Il Cantone concede un sussidio alle spese di istruzione dei disinfettori nei corsi
-d'istruzione riconosciuti. Il sussidio vien fissato dal Governo. Il Cantone assume
-inoltre le spese di viaggio comprovate in II. classe fino al luogo del corso e ritorno.
+…*
 2
-Il medico cantonale notifica ai medici distrettuali i nomi dei nuovi disinfettori
-istruiti.
+Il medico cantonale notifica ai medici delegati i nomi dei nuovi disinfettori istruiti. *
 
 7. Disposizioni finali
 Art. 28
 Rapporto al Consiglio federale
 1
-Il Dipartimento d'igiene presenta ogni anno al Consiglio federale un rapporto circa
-l'esecuzione della legge federale sulle epidemie. 1)
+Il Dipartimento di giustizia, sicurezza e sanità presenta ogni anno al Consiglio fe derale un rapporto circa l'esecuzione della legge federale sulle epidemie. 1)
 Art. 29
 Sussidi federali
 1
-Il Dipartimento d'igiene trasmette le richieste di sussidi federali al Servizio federale
-dell'igiene pubblica.
+Il Dipartimento di giustizia, sicurezza e sanità trasmette le richieste di sussidi federali al Servizio federale dell'igiene pubblica.
 Art. 30
 Rimedi legali
 1
-Contro le decisioni dei comuni, del medico cantonale o del medico distrettuale,
-emanate in base alla presente ordinanza, può essere interposto ricorso entro 30 giorni
-al Dipartimento . *
+Contro le decisioni dei comuni, del medico cantonale o del medico delegato, emanate in base alla presente ordinanza, può essere interposto ricorso entro 30 giorni al
+Dipartimento. *
 2
 …*
 Art. 31
@@ -353,6 +334,7 @@ parte del Consiglio federale.3) A tal data vengono abrogati:
 a)
 il regolamento per la sovvenzione a case comunali di segregazione, del 24
 maggio 1895;4)
+
 1)
 2)
 3)
@@ -370,7 +352,7 @@ b)
 c)
 d)
 
-1)
+5)
 2)
 3)
 4)
@@ -379,7 +361,7 @@ d)
 
 l'ordinanza di attuazione della legge federale concernente le misure contro la
 tubercolosi e delle relative ordinanze federali di esecuzione, del 22 novembre
-1933;1)
+1933;5)
 le disposizioni di attuazione2) del decreto del Consiglio federale del 20 aprile
 19433) che prescrive la denunzia delle malattie trasmissibili, del 18 maggio
 1943;
@@ -398,29 +380,154 @@ Decisione
 31.08.2006
 31.08.2006
 16.06.2010
+18.11.2014
+18.11.2014
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
 
 Entrata in vigore
 01.09.1976
 01.01.2007
 01.01.2007
 01.01.2011
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 
 Elemento
 atto normativo
 Art. 30 cpv. 1
 Art. 30 cpv. 2
 Art. 31 cpv. 3
+Art. 26 cpv. 2
+Art. 27 cpv. 1
+Art. 2 cpv. 1
+Art. 5
+Art. 5 cpv. 1
+Art. 6 cpv. 1
+Art. 9 cpv. 1
+Art. 9 cpv. 3
+Art. 10 cpv. 1
+Art. 12 cpv. 2
+Art. 13 cpv. 1
+Art. 13 cpv. 2
+Art. 13 cpv. 3
+Art. 14 cpv. 1
+Art. 14 cpv. 4
+Art. 16 cpv. 3
+Art. 17 cpv. 1
+Art. 19 cpv. 2
+Art. 22
+Art. 23 cpv. 1
+Art. 24 cpv. 1, a)
+Art. 24 cpv. 2
+Art. 25 cpv. 2
+Art. 27 cpv. 2
+Art. 30 cpv. 1
 
 Cambiamento
 prima versione
 modifica
 abrogazione
 modifica
+modifica
+abrogazione
+modifica
+modifica titolo
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+abrogazione
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
 
 Rimando AGS
 2006, 5017
 2006, 5017
 2010, 4805
+2014-029
+2014-029
+2015-003
+2015-003
+2015-003
+2015-003
+2015-003
+2015-003
+2015-003
+2015-003
+2015-003
+2015-003
+2015-003
+2015-003
+2015-003
+2015-003
+2015-003
+2015-003
+2015-003
+2015-003
+2015-003
+2015-003
+2015-003
+2015-003
+2015-003
 
 9
 
@@ -429,6 +536,31 @@ Rimando AGS
 Tabella modifiche - Secondo articolo
 Elemento
 atto normativo
+Art. 2 cpv. 1
+Art. 5
+Art. 5 cpv. 1
+Art. 6 cpv. 1
+Art. 9 cpv. 1
+Art. 9 cpv. 3
+Art. 10 cpv. 1
+Art. 12 cpv. 2
+Art. 13 cpv. 1
+Art. 13 cpv. 2
+Art. 13 cpv. 3
+Art. 14 cpv. 1
+Art. 14 cpv. 4
+Art. 16 cpv. 3
+Art. 17 cpv. 1
+Art. 19 cpv. 2
+Art. 22
+Art. 23 cpv. 1
+Art. 24 cpv. 1, a)
+Art. 24 cpv. 2
+Art. 25 cpv. 2
+Art. 26 cpv. 2
+Art. 27 cpv. 1
+Art. 27 cpv. 2
+Art. 30 cpv. 1
 Art. 30 cpv. 1
 Art. 30 cpv. 2
 Art. 31 cpv. 3
@@ -437,23 +569,123 @@ Art. 31 cpv. 3
 
 Decisione
 26.05.1976
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+18.11.2014
+18.11.2014
+13.01.2015
 31.08.2006
+13.01.2015
 31.08.2006
 16.06.2010
 
 Entrata in vigore
 01.09.1976
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 01.01.2007
+01.01.2016
 01.01.2007
 01.01.2011
 
 Cambiamento
 prima versione
 modifica
+modifica titolo
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+abrogazione
+modifica
+modifica
+modifica
+modifica
+modifica
+abrogazione
+modifica
+modifica
+modifica
 abrogazione
 modifica
 
 Rimando AGS
+2015-003
+2015-003
+2015-003
+2015-003
+2015-003
+2015-003
+2015-003
+2015-003
+2015-003
+2015-003
+2015-003
+2015-003
+2015-003
+2015-003
+2015-003
+2015-003
+2015-003
+2015-003
+2015-003
+2015-003
+2015-003
+2014-029
+2014-029
+2015-003
 2006, 5017
+2015-003
 2006, 5017
 2010, 4805
