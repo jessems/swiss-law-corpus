@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "411.500"
 title: "Verordnung betreffend die Pflichtlektionenzahl und die Lektionenzuteilung der Lehrpersonen an den vom Kanton geführten Schulen"
 lang: "de"
-version: "2015-01-19"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/411.500/versions/3147/show_as_json"
+version: "2016-01-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/411.500/versions/3840/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3777"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung betreffend die Pflichtlektionenzahl und die Lektionenzuteilung der Lehrpersonen an den vom Kanton geführten Schulen \*
 
-Vom 13. Januar 2004 (Stand 19. Januar 2015)
+Vom 13. Januar 2004 (Stand 1. Januar 2016)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
@@ -99,11 +99,11 @@ beschliesst:
 
 ###### § 9 Altersentlastung
 
-<sup>1</sup> Die Lehrpersonen haben Anspruch auf die Altersentlastung von jenem Schuljahr an, vor dessen vom Erziehungsrat festgesetzten Termin sie ihr 55. Altersjahr zurückgelegt haben. \*
+<sup>1</sup> Die Lehrpersonen haben Anspruch auf die Altersentlastung von jenem Schuljahr an, vor dessen vom Erziehungsrat festgesetzten Termin sie ihr 57. Altersjahr zurückgelegt haben. \*
 
 <sup>2</sup> Lehrpersonen, die nach Eintritt der Berechtigung gemäss Abs. 1 ihr Anstellungsverhältnis reduzieren, bleibt der Anspruch auf Altersentlastung erhalten.
 
-<sup>3</sup> Anstelle der Altersentlastung gemäss Abs. 1 kann die Schulleitung, sofern es der Schulbetrieb zulässt, den Lehrpersonen einen bezahlten Urlaub im Rahmen des vertraglichen Beschäftigungsgrades gewähren. Der Urlaub dauert ein Semester und muss zwischen dem vollendeten 55. und dem 60. Altersjahr bezogen werden. Der Urlaub ist schriftlich bei der Schulleitung zu beantragen, die dem Zeitpunkt des Urlaubs zustimmen muss. \*
+<sup>3</sup> Anstelle der Altersentlastung gemäss Abs. 1 kann die Schulleitung, sofern es der Schulbetrieb zulässt, den Lehrpersonen einen bezahlten Urlaub im Rahmen des vertraglichen Beschäftigungsgrades gewähren. Der Urlaub dauert ein Semester und muss zwischen dem vollendeten 57. und dem 62. Altersjahr bezogen werden. Der Urlaub ist schriftlich bei der Schulleitung zu beantragen, die dem Zeitpunkt des Urlaubs zustimmen muss. \*
 
 <sup>4</sup> Die Lehrpersonen, welche anstelle der Altersentlastung den Urlaub beanspruchen, haben bei vorzeitiger Pensionierung die bereits bezogene Leistung anteilmässig zurückzuerstatten. \*
 
@@ -134,14 +134,14 @@ KB 21.01.2004
 | 04.08.2009 | 10.08.2009 | § 1 | eingefügt | - |
 | 04.08.2009 | 10.08.2009 | § 1a | Titel geändert | - |
 | 04.08.2009 | 10.08.2009 | § 1a Abs. 2 | geändert | - |
-| 04.08.2009 | 10.08.2009 | § 9 Abs. 1 | geändert | - |
 | 04.08.2009 | 10.08.2009 | § 10 | Titel geändert | - |
-| 27.08.2013 | 01.08.2013 | § 9 Abs. 3 | eingefügt | - |
 | 27.08.2013 | 01.08.2013 | § 9 Abs. 4 | eingefügt | - |
 | 27.08.2013 | 01.08.2013 | § 9 Abs. 5 | eingefügt | - |
 | 11.11.2014 | 19.01.2015 | § 4 Abs. 1 | geändert | - |
 | 11.11.2014 | 19.01.2015 | § 6 Abs. 2 | aufgehoben | - |
 | 11.11.2014 | 19.01.2015 | § 6 Abs. 4 | eingefügt | - |
+| 14.06.2016 | 01.01.2016 | § 9 Abs. 1 | geändert | KB 18.06.2016 |
+| 14.06.2016 | 01.01.2016 | § 9 Abs. 3 | geändert | KB 18.06.2016 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -155,8 +155,8 @@ KB 21.01.2004
 | § 4 Abs. 1 | 11.11.2014 | 19.01.2015 | geändert | - |
 | § 6 Abs. 2 | 11.11.2014 | 19.01.2015 | aufgehoben | - |
 | § 6 Abs. 4 | 11.11.2014 | 19.01.2015 | eingefügt | - |
-| § 9 Abs. 1 | 04.08.2009 | 10.08.2009 | geändert | - |
-| § 9 Abs. 3 | 27.08.2013 | 01.08.2013 | eingefügt | - |
+| § 9 Abs. 1 | 14.06.2016 | 01.01.2016 | geändert | KB 18.06.2016 |
+| § 9 Abs. 3 | 14.06.2016 | 01.01.2016 | geändert | KB 18.06.2016 |
 | § 9 Abs. 4 | 27.08.2013 | 01.08.2013 | eingefügt | - |
 | § 9 Abs. 5 | 27.08.2013 | 01.08.2013 | eingefügt | - |
 | § 10 | 04.08.2009 | 10.08.2009 | Titel geändert | - |
