@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/51/117_121_129"
 title: "Bundesgesetz vom 8. November 1934 über die Banken und Sparkassen (Bankengesetz, BankG)"
 short: "BankG"
 lang: "de"
-version: "2015-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/51/117_121_129/20150701/de/pdf-a/fedlex-data-admin-ch-eli-cc-51-117_121_129-20150701-de-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/51/117_121_129/20160101/de/pdf-a/fedlex-data-admin-ch-eli-cc-51-117_121_129-20160101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 952.0
 
 (Bankengesetz, BankG)1
-vom 8. November 1934 (Stand am 1. Juli 2015)
+vom 8. November 1934 (Stand am 1. Januar 2016)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 34ter, 64 und 64bis der Bundesverfassung2,
@@ -81,17 +81,7 @@ Absatz 3.8
 
 unter das Gesetz, als dies ausdrücklich gesagt ist.
 Art. 1bis 9
-1 Die FINMA10 kann den Betreiber eines Systems nach Artikel 19 des National-
-
-bankgesetzes vom 3. Oktober 200311 dem Bankengesetz unterstellen und ihm eine
-Bankenbewilligung erteilen.
-2 Sie erteilt die Bankenbewilligung nur unter der Bedingung, dass sowohl die Bewil-
-
-ligungsvoraussetzungen dieses Gesetzes als auch die von der Nationalbank festgelegten erweiterten Auskunftspflichten und Mindestanforderungen dauernd eingehalten werden.
-3 Sie kann einen Systembetreiber von bestimmten Vorschriften des Gesetzes befrei-
-
-en und Erleichterungen oder Verschärfungen anordnen, um seiner besonderen Geschäftstätigkeit und Risikolage Rechnung zu tragen.
-Art. 212
+Art. 210
 1 Die Bestimmungen dieses Gesetzes finden sinngemäss Anwendung auf die von
 
 ausländischen Banken in der Schweiz:
@@ -101,48 +91,70 @@ errichteten Zweigniederlassungen;
 
 b.
 
-bestellten Vertreter.13
+bestellten Vertreter.11
 
-2 Die FINMA erlässt die nötigen Weisungen. Sie kann insbesondere die Ausstattung
+2 Die FINMA12 erlässt die nötigen Weisungen. Sie kann insbesondere die Ausstat-
 
-der Geschäftsstellen mit einem angemessenen Dotationskapital und die Leistung von
-Sicherheiten verlangen.
+tung der Geschäftsstellen mit einem angemessenen Dotationskapital und die Leistung von Sicherheiten verlangen.
 3 Der
 
 Bundesrat ist befugt, auf der Grundlage gegenseitiger Anerkennung von
 gleichwertigen Regelungen der Banktätigkeiten und von gleichwertigen Massnahmen im Bereich der Bankenaufsicht Staatsverträge abzuschliessen, welche vorsehen,
-dass Banken aus den Vertragsstaaten ohne Bewilligung der FINMA eine Zweigniederlassung oder eine Vertretung eröffnen können.14
+dass Banken aus den Vertragsstaaten ohne Bewilligung der FINMA eine Zweigniederlassung oder eine Vertretung eröffnen können.13
+
+Art. 2bis14
+1 Dem elften und zwölften Abschnitt dieses Gesetzes unterstehen, soweit sie nicht
+
+im Rahmen der Aufsicht über das Einzelinstitut der Konkurszuständigkeit der
+FINMA unterstehen:
+a.
 
 8
 9
-10
 
+10
 11
 12
+
 13
+
 14
 
 2
 
+in der Schweiz domizilierte Konzernobergesellschaften einer Finanzgruppe
+oder eines Finanzkonglomerates;
 Fassung gemäss Anhang Ziff. 15 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007,
 in Kraft seit 1. Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
-Eingefügt durch Anhang Ziff. II 5 des Nationalbankgesetzes vom 3. Okt. 2003, in Kraft
-seit 1. Mai 2004 (AS 2004 1985; BBl 2002 6097).
-Ausdruck gemäss Anhang Ziff. 15 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007,
-in Kraft seit 1. Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829). Diese Änderung wurde
-im ganzen Erlass berücksichtigt.
-SR 951.11
+Eingefügt durch Anhang Ziff. II 5 des Nationalbankgesetzes vom 3. Okt. 2003
+(AS 2004 1985; BBl 2002 6097). Aufgehoben durch Anhang Ziff. 10 des Finanzmarktinfrastrukturgesetzes vom 19. Juni 2015, mit Wirkung seit 1. Jan. 2016 (AS 2015 5339;
+BBl 2014 7483).
 Fassung gemäss Ziff. I des BG vom 11. März 1971, in Kraft seit 1. Juli 1971
 (AS 1971 808 824 Art. 1; BBl 1970 I 1144).
 Fassung gemäss Anhang Ziff. 15 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007,
 in Kraft seit 1. Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
+Ausdruck gemäss Anhang Ziff. 15 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007,
+in Kraft seit 1. Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829). Diese Änd. ist im ganzen
+Erlass berücksichtigt.
 Eingefügt durch Ziff. I des BG vom 18. März 1994 (AS 1995 246; BBl 1993 I 805).
 Fassung gemäss Anhang Ziff. 15 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007,
 in Kraft seit 1. Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
+Eingefügt durch Anhang Ziff. 10 des Finanzmarktinfrastrukturgesetzes vom
+19. Juni 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5339; BBl 2014 7483).
 
 Bankengesetz
 
+b.
+
 952.0
+
+diejenigen Gruppengesellschaften mit Sitz in der Schweiz, die für die bewilligungspflichtigen Tätigkeiten wesentliche Funktionen erfüllen (wesentliche
+Gruppengesellschaften).
+
+2 Der Bundesrat regelt die Kriterien zur Beurteilung der Wesentlichkeit.
+3 Die FINMA bezeichnet die wesentlichen Gruppengesellschaften und führt darüber
+
+ein Verzeichnis. Dieses ist öffentlich zugänglich.
 
 Zweiter Abschnitt: Bewilligung zum Geschäftsbetrieb15
 Art. 316
@@ -169,9 +181,6 @@ einen guten Ruf geniessen und Gewähr für eine einwandfreie Geschäftstätigkei
 c.bis 18 19 die natürlichen und juristischen Personen, welche direkt oder indirekt
 mit mindestens 10 Prozent des Kapitals oder der Stimmen an der Bank beteiligt sind oder deren Geschäftstätigkeit auf andere Weise massgebend beeinflussen können (qualifizierte Beteiligung), gewährleisten, dass sich ihr Einfluss nicht zum Schaden einer umsichtigen und soliden Geschäftstätigkeit
 auswirkt;
-d.20 21 die mit der Geschäftsführung der Bank betrauten Personen an einem Ort
-Wohnsitz haben, wo sie die Geschäftsführung tatsächlich und verantwortlich
-ausüben können.
 
 15
 16
@@ -179,8 +188,6 @@ ausüben können.
 17
 18
 19
-20
-21
 
 Fassung gemäss Ziff. I des BG vom 11. März 1971, in Kraft seit 1. Juli 1971
 (AS 1971 808 824 Art. 1; BBl 1970 I 1144).
@@ -192,9 +199,6 @@ Fassung gemäss Ziff. I des BG vom 18. März 1994, in Kraft seit 1. Febr. 1995
 Eingefügt durch Ziff. I des BG vom 18. März 1994, in Kraft seit 1. Febr. 1995
 (AS 1995 246; BBl 1993 I 805).
 Siehe auch die SchlB Änd. 18. März 1994 am Ende dieses BG.
-Fassung gemäss Ziff. I des BG vom 18. März 1994, in Kraft seit 1. Febr. 1995
-(AS 1995 246; BBl 1993 I 805).
-Siehe auch die SchlB Änd. 18. März 1994 am Ende dieses BG.
 
 3
 
@@ -202,6 +206,9 @@ Siehe auch die SchlB Änd. 18. März 1994 am Ende dieses BG.
 
 Banken und Sparkassen
 
+d.20 21 die mit der Geschäftsführung der Bank betrauten Personen an einem Ort
+Wohnsitz haben, wo sie die Geschäftsführung tatsächlich und verantwortlich
+ausüben können.
 3 Die Bank hat der FINMA ihre Statuten, Gesellschaftsverträge und Reglemente
 
 einzureichen sowie alle späteren Änderungen daran anzuzeigen, soweit diese den
@@ -226,10 +233,9 @@ Art. 3a27
 Als Kantonalbank gilt eine Bank, die aufgrund eines kantonalen gesetzlichen Erlasses als Anstalt oder Aktiengesellschaft errichtet wird. Der Kanton muss an der Bank
 eine Beteiligung von mehr als einem Drittel des Kapitals halten und über mehr als
 einen Drittel der Stimmen verfügen. Er kann für deren Verbindlichkeiten die vollumfängliche oder teilweise Haftung übernehmen.
-Art. 3b28
-Ist eine Bank Teil einer Finanzgruppe oder eines Finanzkonglomerats, so kann die
-FINMA ihre Bewilligung vom Bestehen einer angemessenen konsolidierten Aufsicht durch eine Finanzmarktaufsichtsbehörde abhängig machen.
 
+20
+21
 22
 23
 24
@@ -237,11 +243,13 @@ FINMA ihre Bewilligung vom Bestehen einer angemessenen konsolidierten Aufsicht d
 26
 27
 
-28
-
 4
 
-Aufgehoben durch Ziff. I des BG vom 18. März 1994 (AS 1995 246; BBl 1993 I 805).
+Fassung gemäss Ziff. I des BG vom 18. März 1994, in Kraft seit 1. Febr. 1995
+(AS 1995 246; BBl 1993 I 805).
+Siehe auch die SchlB Änd. 18. März 1994 am Ende dieses BG.
+Aufgehoben durch Ziff. I des BG vom 18. März 1994, mit Wirkung seit 1. Febr. 1995
+(AS 1995 246; BBl 1993 I 805).
 Eingefügt durch Ziff. I des BG vom 18. März 1994, in Kraft seit 1. Febr. 1995
 (AS 1995 246; BBl 1993 I 805).
 Eingefügt durch Ziff. I des BG vom 18. März 1994, in Kraft seit 1. Febr. 1995
@@ -252,13 +260,14 @@ Eingefügt durch Ziff. I des BG vom 18. März 1994, in Kraft seit 1. Febr. 1995
 Eingefügt durch Ziff. I des BG vom 18. März 1994 (AS 1995 246; BBl 1993 I 805).
 Fassung gemäss Ziff. I des BG vom 22. April 1999, in Kraft seit 1. Okt. 1999
 (AS 1999 2405; BBl 1998 3847). Siehe auch die SchlB dieser Änd. am Ende dieses Textes.
-Eingefügt durch Anhang Ziff. II 6 des Versicherungsaufsichtsgesetzes vom
-17. Dez. 2004, in Kraft seit 1. Jan. 2006 (AS 2005 5269; BBl 2003 3789).
 
 Bankengesetz
 
 952.0
 
+Art. 3b28
+Ist eine Bank Teil einer Finanzgruppe oder eines Finanzkonglomerats, so kann die
+FINMA ihre Bewilligung vom Bestehen einer angemessenen konsolidierten Aufsicht durch eine Finanzmarktaufsichtsbehörde abhängig machen.
 Art. 3c29
 1 Als Finanzgruppe gelten zwei oder mehrere Unternehmen, wenn:
 
@@ -296,6 +305,27 @@ tatsächlich von der Schweiz aus geleitet wird.
 
 teilweise Aufsicht über die Finanzgruppe oder das Finanzkonglomerat, so verständigt sich die FINMA, unter Wahrung ihrer Kompetenzen, mit diesen über Zuständigkeiten, Modalitäten und Gegenstand der Gruppen- oder Konglomeratsaufsicht.
 Sie konsultiert vor ihrem Entscheid die in der Schweiz inkorporierten Unternehmungen der Finanzgruppe oder des Finanzkonglomerats.31
+
+28
+29
+30
+31
+
+Eingefügt durch Anhang Ziff. II 6 des Versicherungsaufsichtsgesetzes vom
+17. Dez. 2004, in Kraft seit 1. Jan. 2006 (AS 2005 5269; BBl 2003 3789).
+Eingefügt durch Anhang Ziff. II 6 des Versicherungsaufsichtsgesetzes vom
+17. Dez. 2004, in Kraft seit 1. Jan. 2006 (AS 2005 5269; BBl 2003 3789).
+Eingefügt durch Anhang Ziff. II 6 des Versicherungsaufsichtsgesetzes vom
+17. Dez. 2004, in Kraft seit 1. Jan. 2006 (AS 2005 5269; BBl 2003 3789).
+Fassung gemäss Anhang Ziff. 15 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007,
+in Kraft seit 1. Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
+
+5
+
+952.0
+
+Banken und Sparkassen
+
 Art. 3e32
 1 Die Gruppenaufsicht durch die FINMA erfolgt in Ergänzung zur Einzelinstituts-
 
@@ -304,26 +334,6 @@ aufsicht über eine Bank.
 
 tutsaufsicht über eine Bank oder ein Versicherungsunternehmen und zur Aufsicht
 über eine Finanz- oder Versicherungsgruppe durch die jeweils zuständigen Aufsichtsbehörden.
-29
-30
-31
-32
-
-Eingefügt durch Anhang Ziff. II 6 des Versicherungsaufsichtsgesetzes vom
-17. Dez. 2004, in Kraft seit 1. Jan. 2006 (AS 2005 5269; BBl 2003 3789).
-Eingefügt durch Anhang Ziff. II 6 des Versicherungsaufsichtsgesetzes vom
-17. Dez. 2004, in Kraft seit 1. Jan. 2006 (AS 2005 5269; BBl 2003 3789).
-Fassung gemäss Anhang Ziff. 15 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007,
-in Kraft seit 1. Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
-Eingefügt durch Anhang Ziff. II 6 des Versicherungsaufsichtsgesetzes vom
-17. Dez. 2004, in Kraft seit 1. Jan. 2006 (AS 2005 5269; BBl 2003 3789).
-
-5
-
-952.0
-
-Banken und Sparkassen
-
 Art. 3f33
 1 Die mit der Geschäftsführung einerseits und der Oberleitung, Aufsicht und Kon-
 
@@ -345,20 +355,11 @@ bestehenden Regeln des Finanz- und Versicherungsbereichs sowie die relative
 Bedeutung beider Bereiche im Finanzkonglomerat und die damit verbundenen
 Risiken.
 Art. 3h35
-Art. 3bis 36
-1 Die FINMA kann die Bewilligung zur Errichtung einer Bank, die nach schwei-
 
-zerischem Recht organisiert werden soll, auf die jedoch ein beherrschender ausländischer Einfluss besteht, wie auch die Bewilligung zur Errichtung einer Zweigniederlassung sowie zur Bestellung eines ständigen Vertreters einer ausländischen
-Bank zusätzlich von folgenden Voraussetzungen abhängig machen:37
-a.38 von der Gewährleistung des Gegenrechts durch die Staaten, in denen die
-Ausländer mit qualifizierten Beteiligungen ihren Wohnsitz oder Sitz haben,
+32
 33
 34
 35
-
-36
-37
-38
 
 6
 
@@ -367,20 +368,23 @@ Eingefügt durch Anhang Ziff. II 6 des Versicherungsaufsichtsgesetzes vom
 Eingefügt durch Anhang Ziff. II 6 des Versicherungsaufsichtsgesetzes vom
 17. Dez. 2004, in Kraft seit 1. Jan. 2006 (AS 2005 5269; BBl 2003 3789).
 Eingefügt durch Anhang Ziff. II 6 des Versicherungsaufsichtsgesetzes vom
+17. Dez. 2004, in Kraft seit 1. Jan. 2006 (AS 2005 5269; BBl 2003 3789).
+Eingefügt durch Anhang Ziff. II 6 des Versicherungsaufsichtsgesetzes vom
 17. Dez. 2004 (AS 2005 5269; BBl 2003 3789). Aufgehoben durch Anhang Ziff. 15 des
 Finanzmarktaufsichtsgesetzes vom 22. Juni 2007, mit Wirkung seit 1. Jan. 2009
 (AS 2008 5207 5205; BBl 2006 2829).
-Eingefügt durch Ziff. I des BG vom 11. März 1971, in Kraft seit 1. Juli 1971
-(AS 1971 808 824 Art. 1; BBl 1970 I 1144).
-Fassung gemäss Anhang Ziff. 15 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007,
-in Kraft seit 1. Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
-Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Juli 1995
-(AS 1995 2109; BBl 1994 IV 950).
 
 Bankengesetz
 
 952.0
 
+Art. 3bis 36
+1 Die FINMA kann die Bewilligung zur Errichtung einer Bank, die nach schwei-
+
+zerischem Recht organisiert werden soll, auf die jedoch ein beherrschender ausländischer Einfluss besteht, wie auch die Bewilligung zur Errichtung einer Zweigniederlassung sowie zur Bestellung eines ständigen Vertreters einer ausländischen
+Bank zusätzlich von folgenden Voraussetzungen abhängig machen:37
+a.38 von der Gewährleistung des Gegenrechts durch die Staaten, in denen die
+Ausländer mit qualifizierten Beteiligungen ihren Wohnsitz oder Sitz haben,
 sofern keine anderslautenden internationalen Verpflichtungen entgegenstehen;
 b.
 
@@ -398,6 +402,15 @@ ihre Beziehungen zum Ausland Auskunft zu erteilen.
 Ausländer mit qualifizierten Beteiligungen direkt oder indirekt mit mehr als der
 Hälfte der Stimmen an ihr beteiligt sind oder auf sie in anderer Weise einen beherrschenden Einfluss ausüben.41
 Als Ausländer gelten:
+
+36
+37
+38
+39
+40
+
+41
+
 a.
 
 natürliche Personen, die weder das Schweizer Bürgerrecht noch eine Niederlassungsbewilligung in der Schweiz besitzen;
@@ -407,6 +420,26 @@ b.
 juristische Personen und Personengesellschaften, die ihren Sitz im Ausland
 haben oder, wenn sie ihren Sitz im Inland haben, von Personen gemäss
 Buchstabe a beherrscht sind.
+
+Eingefügt durch Ziff. I des BG vom 11. März 1971, in Kraft seit 1. Juli 1971
+(AS 1971 808 824 Art. 1; BBl 1970 I 1144).
+Fassung gemäss Anhang Ziff. 15 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007,
+in Kraft seit 1. Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
+Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Juli 1995
+(AS 1995 2109; BBl 1994 IV 950).
+Aufgehoben durch Ziff. I des BG vom 18. März 1994, mit Wirkung seit 1. Febr. 1995
+(AS 1995 246; BBl 1993 I 805).
+Eingefügt durch Ziff. I des BG vom 16. Dez. 1994 (AS 1995 2109; BBl 1994 IV 950).
+Fassung gemäss Anhang Ziff. II 6 des Versicherungsaufsichtsgesetzes vom
+17. Dez. 2004, in Kraft seit 1. Jan. 2006 (AS 2005 5269; BBl 2003 3789).
+Fassung gemäss Ziff. I des BG vom 18. März 1994, in Kraft seit 1. Febr. 1995
+(AS 1995 246; BBl 1993 I 805).
+
+7
+
+952.0
+
+Banken und Sparkassen
 
 Art. 3ter 42
 1 Banken, die nach ihrer Gründung ausländisch beherrscht werden, bedürfen einer
@@ -419,34 +452,6 @@ Bank Ausländer mit qualifizierten Beteiligungen wechseln.43
 
 alle Tatsachen zu melden, die auf eine ausländische Beherrschung der Bank oder auf
 einen Wechsel von Ausländern mit qualifizierten Beteiligungen schliessen lassen.44
-
-39
-40
-
-41
-42
-43
-44
-
-Aufgehoben durch Ziff. I des BG vom 18. März 1994 (AS 1995 246; BBl 1993 I 805).
-Eingefügt durch Ziff. I des BG vom 16. Dez. 1994 (AS 1995 2109; BBl 1994 IV 950).
-Fassung gemäss Anhang Ziff. II 6 des Versicherungsaufsichtsgesetzes vom
-17. Dez. 2004, in Kraft seit 1. Jan. 2006 (AS 2005 5269; BBl 2003 3789).
-Fassung gemäss Ziff. I des BG vom 18. März 1994, in Kraft seit 1. Febr. 1995
-(AS 1995 246; BBl 1993 I 805).
-Eingefügt durch Ziff. I des BG vom 11. März 1971, in Kraft seit 1. Juli 1971
-(AS 1971 808 824 Art. 1; BBl 1970 I 1144).
-Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Juli 1995
-(AS 1995 2109; BBl 1994 IV 950).
-Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Juli 1995
-(AS 1995 2109; BBl 1994 IV 950).
-
-7
-
-952.0
-
-Banken und Sparkassen
-
 Art. 3quater 45
 1 Der Bundesrat ist befugt, in Staatsverträgen die besonderen Bewilligungsvoraus-
 
@@ -471,6 +476,33 @@ genmittel und Liquidität verfügen.
 
 die Mindestanforderungen nach Massgabe der Geschäftstätigkeit und der Risiken
 fest. Die FINMA ist ermächtigt, Ausführungsvorschriften zu erlassen.
+
+42
+43
+44
+45
+46
+47
+
+8
+
+Eingefügt durch Ziff. I des BG vom 11. März 1971, in Kraft seit 1. Juli 1971
+(AS 1971 808 824 Art. 1; BBl 1970 I 1144).
+Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Juli 1995
+(AS 1995 2109; BBl 1994 IV 950).
+Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Juli 1995
+(AS 1995 2109; BBl 1994 IV 950).
+Eingefügt durch Ziff. I des BG vom 18. März 1994, in Kraft seit 1. Febr. 1995
+(AS 1995 246; BBl 1993 I 805).
+Fassung gemäss Ziff. I des BG vom 11. März 1971, in Kraft seit 1. Juli 1971
+(AS 1971 808 824 Art. 1; BBl 1970 I 1144).
+Fassung gemäss Anhang Ziff. II 5 des Nationalbankgesetzes vom 3. Okt. 2003, in Kraft
+seit 1. Jan. 2005 (AS 2004 1985; BBl 2002 6097).
+
+Bankengesetz
+
+952.0
+
 3 Die FINMA kann in besonderen Fällen Erleichterungen von den Mindestanforde-
 
 rungen zulassen oder Verschärfungen anordnen.
@@ -483,29 +515,6 @@ Art. 4bis 48 49
 
 an einem einzelnen Unternehmen müssen in einem angemessenen Verhältnis zu
 ihren eigenen Mitteln stehen.
-
-45
-46
-47
-48
-49
-
-8
-
-Eingefügt durch Ziff. I des BG vom 18. März 1994, in Kraft seit 1. Febr. 1995
-(AS 1995 246; BBl 1993 I 805).
-Fassung gemäss Ziff. I des BG vom 11. März 1971, in Kraft seit 1. Juli 1971
-(AS 1971 808 824 Art. 1; BBl 1970 I 1144).
-Fassung gemäss Anhang Ziff. II 5 des Nationalbankgesetzes vom 3. Okt. 2003, in Kraft
-seit 1. Jan. 2005 (AS 2004 1985; BBl 2002 6097).
-Eingefügt durch Ziff. I des BG vom 11. März 1971, in Kraft seit 1. Juli 1971
-(AS 1971 808 824 Art. 1; BBl 1970 I 1144).
-Siehe auch die SchlB Änd. 18. März 1994 am Ende dieses BG.
-
-Bankengesetz
-
-952.0
-
 2 Die Vollziehungsverordnung setzt dieses Verhältnis fest unter besonderer Berück-
 
 sichtigung der Ausleihungen an öffentlich-rechtliche Körperschaften und der Art der
@@ -526,7 +535,37 @@ unterlassen.
 Art. 4quinquies 55
 1 Banken dürfen ihren Muttergesellschaften, welche ihrerseits von einer Bank- oder
 
-Finanzmarktaufsichtsbehörde beaufsichtigt werden, die zur konsolidierten Beaufsichtigung notwendigen nicht öffentlich zugänglichen Auskünfte und Unterlagen
+Finanzmarktaufsichtsbehörde beaufsichtigt werden, die zur konsolidierten Beauf48
+49
+50
+51
+52
+53
+54
+55
+
+Eingefügt durch Ziff. I des BG vom 11. März 1971, in Kraft seit 1. Juli 1971
+(AS 1971 808 824 Art. 1; BBl 1970 I 1144).
+Siehe auch die SchlB Änd. 18. März 1994 am Ende dieses BG.
+Aufgehoben durch Ziff. I des BG vom 18. März 1994, mit Wirkung seit 1. Febr. 1995
+(AS 1995 246; BBl 1993 I 805).
+Eingefügt durch Ziff. I des BG vom 11. März 1971, in Kraft seit 1. Juli 1971
+(AS 1971 808 824 Art. 1; BBl 1970 I 1144).
+Siehe auch die SchlB Änd. 18. März 1994 am Ende dieses BG.
+Aufgehoben durch Ziff. I des BG vom 18. März 1994, mit Wirkung seit 1. Febr. 1995
+(AS 1995 246; BBl 1993 I 805).
+Eingefügt durch Ziff. I des BG vom 11. März 1971, in Kraft seit 1. Juli 1971
+(AS 1971 808 824 Art. 1; BBl 1970 I 1144).
+Eingefügt durch Ziff. I des BG vom 18. März 1994, in Kraft seit 1. Febr. 1995
+(AS 1995 246; BBl 1993 I 805).
+
+9
+
+952.0
+
+Banken und Sparkassen
+
+sichtigung notwendigen nicht öffentlich zugänglichen Auskünfte und Unterlagen
 übermitteln, sofern:
 a.
 
@@ -547,30 +586,6 @@ weitergeleitet werden.
 
 können die Banken eine Verfügung der FINMA verlangen, welche die Übermittlung
 der Informationen erlaubt oder untersagt.
-
-50
-51
-52
-53
-54
-55
-
-Aufgehoben durch Ziff. I des BG vom 18. März 1994 (AS 1995 246; BBl 1993 I 805).
-Eingefügt durch Ziff. I des BG vom 11. März 1971, in Kraft seit 1. Juli 1971
-(AS 1971 808 824 Art. 1; BBl 1970 I 1144).
-Siehe auch die SchlB Änd. 18. März 1994 am Ende dieses BG.
-Aufgehoben durch Ziff. I des BG vom 18. März 1994 (AS 1995 246; BBl 1993 I 805).
-Eingefügt durch Ziff. I des BG vom 11. März 1971, in Kraft seit 1. Juli 1971
-(AS 1971 808 824 Art. 1; BBl 1970 I 1144).
-Eingefügt durch Ziff. I des BG vom 18. März 1994, in Kraft seit 1. Febr. 1995
-(AS 1995 246; BBl 1993 I 805).
-
-9
-
-952.0
-
-Banken und Sparkassen
-
 Art. 556
 
 Vierter Abschnitt:57 Rechnungslegung
@@ -612,6 +627,22 @@ Veröffentlichung
 sind der Öffentlichkeit zugänglich zu machen, wenn die
 Ausführungsbestimmungen zu diesem Gesetz dies vorsehen.
 
+56
+57
+58
+
+10
+
+Aufgehoben durch Anhang Ziff. 15 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007,
+mit Wirkung seit 1. Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
+Fassung gemäss Anhang Ziff. 7 des BG vom 23. Dez. 2011 (Rechnungslegungsrecht), in
+Kraft seit 1. Jan. 2013 (AS 2012 6679; BBl 2008 1589).
+SR 220
+
+952.0
+
+Bankengesetz
+
 3 Die Absätze 1 und 2 finden keine Anwendung auf Privatbankiers, die sich nicht
 
 öffentlich zur Annahme fremder Gelder empfehlen. Artikel 958e Absatz 2 des
@@ -627,27 +658,6 @@ die Veröffentlichung von Geschäftsberichten und Zwischenabschlüssen.
 
 und Rechnungslegung abweichen, wenn die Besonderheiten des Bankgeschäfts oder
 der Schutz der Gläubiger dies rechtfertigen und die wirtschaftliche Lage gleichwertig dargestellt wird.
-
-56
-57
-58
-59
-60
-
-10
-
-Aufgehoben durch Anhang Ziff. 15 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007,
-mit Wirkung seit 1. Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
-Fassung gemäss Anhang Ziff. 7 des BG vom 23. Dez. 2011 (Rechnungslegungsrecht), in
-Kraft seit 1. Jan. 2013 (AS 2012 6679; BBl 2008 1589).
-SR 220
-SR 220
-SR 220
-
-952.0
-
-Bankengesetz
-
 3 Er kann die FINMA ermächtigen, in Belangen von beschränkter Tragweite, na-
 
 mentlich in vorwiegend technischen Angelegenheiten, Ausführungsbestimmungen
@@ -682,7 +692,21 @@ unverzichtbar und nicht kurzfristig substituierbar sind. Systemrelevante Funktio
 sind namentlich das inländische Einlagen- und Kreditgeschäft sowie der Zahlungsverkehr.
 2 Die Systemrelevanz einer Bank beurteilt sich nach deren Grösse, deren Vernetzung
 
-mit dem Finanzsystem und der Volkswirtschaft sowie der kurzfristigen Substituierbarkeit der von der Bank erbrachten Dienstleistungen. Massgeblich sind dabei
+mit dem Finanzsystem und der Volkswirtschaft sowie der kurzfristigen Substituier59
+60
+61
+
+SR 220
+SR 220
+Fassung gemäss Ziff. I des BG vom 30. Sept. 2011 (Stärkung der Stabilität im Finanzsektor), in Kraft seit 1. März 2012 (AS 2012 811; BBl 2011 4717).
+
+11
+
+952.0
+
+Banken und Sparkassen
+
+barkeit der von der Bank erbrachten Dienstleistungen. Massgeblich sind dabei
 insbesondere die folgenden Kriterien:
 a.
 
@@ -707,16 +731,7 @@ Bilanzstruktur, der Qualität der Aktiven, der Liquidität und des Verschuldungs
 
 FINMA durch Verfügung die systemrelevanten Banken und deren systemrelevante
 Funktionen.
-61
-
-Fassung gemäss Ziff. I des BG vom 30. Sept. 2011 (Stärkung der Stabilität im Finanzsektor), in Kraft seit 1. März 2012 (AS 2012 811; BBl 2011 4717).
-
-11
-
-952.0
 Art. 9
-
-Banken und Sparkassen
 
 Besondere Anforderungen
 
@@ -724,6 +739,8 @@ Besondere Anforderungen
 
 sich in Umfang und Ausgestaltung nach dem Grad der Systemrelevanz der betreffenden Bank. Die Anforderungen müssen verhältnismässig sein und die Auswirkungen auf die betroffenen Banken und den Wettbewerb berücksichtigen sowie international anerkannten Standards Rechnung tragen.
 2 Systemrelevante Banken müssen insbesondere:
+
+12
 
 a.
 
@@ -750,6 +767,10 @@ eine Notfallplanung hinsichtlich Struktur, Infrastruktur, Führung und Kontrolle
 diese umgehend umgesetzt werden kann und im Fall drohender Insolvenz
 die Weiterführung ihrer systemrelevanten Funktionen gewährleistet ist.
 
+952.0
+
+Bankengesetz
+
 Art. 10
 
 Anwendung auf die einzelne Bank
@@ -768,13 +789,6 @@ Nachweis nicht, so ordnet die FINMA die notwendigen Massnahmen an.
 Buchstabe a gewährt die FINMA Erleichterungen, soweit die Bank ihre Sanier- und
 Liquidierbarkeit im In- und Ausland über die Anforderungen von Artikel 9 Absatz 2
 Buchstabe d hinaus verbessert.
-
-12
-
-952.0
-
-Bankengesetz
-
 4 Der Bundesrat regelt nach Anhörung der Nationalbank und der FINMA:
 
 a.
@@ -816,6 +830,16 @@ ihren Vergütungssystemen verbindlich einen Vorbehalt anzubringen, wonach im
 Fall staatlicher Unterstützung nach diesem Artikel der Rechtsanspruch auf variable
 Vergütung beschränkt werden kann.
 
+62
+
+Siehe auch die UeB Änd. 30.09.2011 am Schluss dieses Textes.
+
+13
+
+952.0
+
+Banken und Sparkassen
+
 Sechster Abschnitt:63 Zusätzliches Kapital
 Art. 11
 
@@ -837,19 +861,6 @@ Eintritt eines bestimmten Ereignisses durch die Wandlung von Pflichtwandelanleih
 
 ten Finanzkonglomeraten können, ungeachtet ihrer Rechtsform, in den Ausgabebedingungen von Anleihen vorsehen, dass die Gläubiger bei Eintritt eines bestimmten
 Ereignisses auf Forderungen verzichten (Anleihen mit Forderungsverzicht).
-
-62
-63
-
-Siehe auch die UeB Änd. 30.09.2011 am Schluss dieses Textes.
-Fassung gemäss Ziff. I des BG vom 30. Sept. 2011 (Stärkung der Stabilität im Finanzsektor), in Kraft seit 1. März 2012 (AS 2012 811; BBl 2011 4717).
-
-13
-
-952.0
-
-Banken und Sparkassen
-
 3 Das zusätzliche Kapital nach den Absätzen 1 und 2 darf nur zur Stärkung der
 
 Eigenkapitalbasis und zur Verhinderung oder Bewältigung einer Krise der Bank
@@ -879,8 +890,19 @@ Kapitalerhöhung mit Ausnahme der folgenden Bestimmungen:
 
 a.
 
+63
+64
+
+14
+
 Artikel 651 Absätze 1 und 2 (zeitliche und betragsmässige Beschränkungen
 der genehmigten Kapitalerhöhung);
+Fassung gemäss Ziff. I des BG vom 30. Sept. 2011 (Stärkung der Stabilität im Finanzsektor), in Kraft seit 1. März 2012 (AS 2012 811; BBl 2011 4717).
+SR 220
+
+952.0
+
+Bankengesetz
 
 b.
 
@@ -907,11 +929,6 @@ Forderungsrechte aus Pflichtwandelanleihen beim Eintritt des auslösenden Ereign
 2 Sie kann in den Statuten den Nennbetrag der bedingten Kapitalerhöhung beschrän-
 
 ken. Sie setzt in den Statuten fest:
-
-64
-
-14
-
 a.
 
 die Anzahl, die Art und den Nennwert der Aktien und Partizipationsscheine;
@@ -923,13 +940,8 @@ die Grundlagen, nach denen der Ausgabebetrag zu berechnen ist;
 c.
 
 die Aufhebung des Bezugsrechtes der Aktionäre und Partizipanten;
-SR 220
-
-Bankengesetz
 
 d.
-
-952.0
 
 die Beschränkung der Übertragbarkeit neuer auf den Namen lautender Aktien und Partizipationsscheine.
 
@@ -967,6 +979,13 @@ Aktien- und des Partizipationskapitals sowie die nötigen Statutenanpassungen.
 6 Der Beschluss des Verwaltungsrates ist unverzüglich beim Handelsregister anzu-
 
 melden. Die Registersperre ist ausgeschlossen.
+
+15
+
+952.0
+
+Banken und Sparkassen
+
 7 Das Aktien- und das Partizipationskapital erhöht sich ohne Weiteres mit Beschluss
 
 des Verwaltungsrates. Gleichzeitig erlöschen die Forderungsrechte aus den Pflichtwandelanleihen.
@@ -987,19 +1006,6 @@ Artikel 653i (Streichung).
 
 Art. 1466
 
-65
-66
-
-SR 220
-Aufgehoben durch Anhang Ziff. 11 des Fusionsgesetzes vom 3. Okt. 2003, mit Wirkung
-seit 1. Juli 2004 (AS 2004 2617; BBl 2000 4337).
-
-15
-
-952.0
-
-Banken und Sparkassen
-
 Siebenter Abschnitt: Spareinlagen und Depotwerte67
 Art. 15
 1 Einlagen, die in irgendeiner Wortverbindung durch den Ausdruck «Sparen» ge-
@@ -1011,6 +1017,17 @@ Bezug auf die bei ihnen gemachten Geldeinlagen verwenden.68
 
 Art. 1670
 Als Depotwerte im Sinne von Artikel 37d des Gesetzes gelten:71
+
+65
+66
+67
+68
+69
+70
+71
+
+16
+
 1.
 
 bewegliche Sachen und Effekten der Depotkunden;
@@ -1019,39 +1036,31 @@ bewegliche Sachen und Effekten der Depotkunden;
 
 bewegliche Sachen, Effekten und Forderungen, welche die Bank für Rechnung der Depotkunden fiduziarisch innehat;
 
-3.
-
-frei verfügbare Lieferansprüche der Bank gegenüber Dritten aus Kassageschäften, abgelaufenen Termingeschäften, Deckungsgeschäften oder
-Emissionen für Rechnung der Depotkunden.
-
-Achter Abschnitt: …72
-Art. 17
-
-67
-68
-69
-70
-71
-72
-
-16
-
+SR 220
+Aufgehoben durch Anhang Ziff. 11 des Fusionsgesetzes vom 3. Okt. 2003, mit Wirkung
+seit 1. Juli 2004 (AS 2004 2617; BBl 2000 4337).
 Fassung gemäss Anhang Ziff. 17 des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
 (AS 1995 1227; BBl 1991 III 1).
 Fassung gemäss Ziff. I des BG vom 18. März 1994, in Kraft seit 1. Febr. 1995
 (AS 1995 246; BBl 1993 I 805).
-Aufgehoben durch Anhang Ziff. 17 des BG vom 16. Dez. 1994 (AS 1995 1227;
-BBl 1991 III 1).
+Aufgehoben durch Anhang Ziff. 17 des BG vom 16. Dez. 1994, mit Wirkung seit
+1. Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
 Fassung gemäss Anhang Ziff. 17 des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
 (AS 1995 1227; BBl 1991 III 1).
 Fassung gemäss Ziff. I des BG vom 3. Okt. 2003, in Kraft seit 1. Juli 2004
 (AS 2004 2767; BBl 2002 8060).
-Aufgehoben durch Anhang Ziff. 5 des Bucheffektengesetzes vom 3. Okt. 2008, mit
-Wirkung seit 1. Jan. 2010 (AS 2009 3577; BBl 2006 9315).
 
 Bankengesetz
 
+3.
+
 952.0
+
+frei verfügbare Lieferansprüche der Bank gegenüber Dritten aus Kassageschäften, abgelaufenen Termingeschäften, Deckungsgeschäften oder
+Emissionen für Rechnung der Depotkunden.
+
+Achter Abschnitt: …
+Art. 1772
 
 Neunter Abschnitt: Überwachung und Prüfung73
 Art. 1874
@@ -1066,12 +1075,7 @@ und gegebenenfalls ihre Konzernrechnung von einem staatlich beaufsichtigten
 Revisionsunternehmen nach den Grundsätzen der ordentlichen Revision des Obligationenrechts77 prüfen lassen.
 Art. 19–2278
 
-Zehnter Abschnitt: Aufsicht79
-Art. 2380
-Die FINMA kann selbst direkte Prüfungen bei Banken, Bankgruppen und Finanzkonglomeraten durchführen, wenn dies angesichts von deren wirtschaftlichen Bedeutung, der Komplexität des abzuklärenden Sachverhalts oder zur Abnahme interner Modelle notwendig ist.
-Art. 23bis 81
-1 und 2 …82
-
+72
 73
 
 74
@@ -1080,11 +1084,9 @@ Art. 23bis 81
 76
 77
 78
-79
-80
-81
-82
 
+Aufgehoben durch Anhang Ziff. 5 des Bucheffektengesetzes vom 3. Okt. 2008, mit
+Wirkung seit 1. Jan. 2010 (AS 2009 3577; BBl 2006 9315).
 Ausdruck gemäss Anhang Ziff. 15 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007,
 in Kraft seit 1. Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829). Diese Änderung wurde
 im ganzen Erlass berücksichtigt.
@@ -1096,14 +1098,6 @@ SR 956.1
 SR 220
 Aufgehoben durch Anhang Ziff. 15 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007,
 mit Wirkung seit 1. Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
-Fassung gemäss Anhang Ziff. 15 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007,
-in Kraft seit 1. Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
-Fassung gemäss Anhang Ziff. 15 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007,
-in Kraft seit 1. Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
-Eingefügt durch Ziff. I des BG vom 11. März 1971, in Kraft seit 1. Juli 1971
-(AS 1971 808 824 Art. 1; BBl 1970 I 1144).
-Fassung gemäss Anhang Ziff. 15 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007,
-in Kraft seit 1. Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
 
 17
 
@@ -1111,120 +1105,124 @@ in Kraft seit 1. Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
 
 Banken und Sparkassen
 
+Zehnter Abschnitt: Aufsicht79
+Art. 2380
+Die FINMA kann selbst direkte Prüfungen bei Banken, Bankgruppen und Finanzkonglomeraten durchführen, wenn dies angesichts von deren wirtschaftlichen Bedeutung, der Komplexität des abzuklärenden Sachverhalts oder zur Abnahme interner Modelle notwendig ist.
+Art. 23bis 81
+1 Gliedert eine Bank wesentliche Funktionen auf andere natürliche oder juristische
+
+Personen aus, so unterstehen diese der Auskunfts- und Meldepflicht nach Artikel 29
+des Finanzmarktaufsichtsgesetzes vom 22. Juni 200782.83
+2 Die FINMA kann bei diesen Personen jederzeit Prüfungen vornehmen.84
 3 Die FINMA ist befugt, den anderen schweizerischen Finanzmarktaufsichtsbehör-
 
 den sowie der Nationalbank nicht öffentlich zugängliche Auskünfte und Unterlagen
-zu übermitteln, welche diese zur Erfüllung ihrer Aufgaben benötigen.83
+zu übermitteln, welche diese zur Erfüllung ihrer Aufgaben benötigen.85
 4 Die FINMA arbeitet bei der Aufsicht über Betreiber von Zahlungs- und Effekten-
 
 abwicklungssystemen, die diesem Gesetz unterstehen, mit der Nationalbank zusammen. Sie stimmt ihre Tätigkeit mit der Nationalbank ab und hört diese an, bevor sie
-eine Verfügung erlässt.84
-Art. 23ter 85
+eine Verfügung erlässt.86
+Art. 23ter 87
 Zur Durchsetzung von Artikel 3 Absätze 2 Buchstabe cbis und 5 dieses Gesetzes
 kann die FINMA insbesondere das Stimmrecht suspendieren, das an Aktien oder
 Anteile gebunden ist, die von Aktionären oder Gesellschaftern mit einer qualifizierten Beteiligung gehalten werden.
-Art. 23quater 86
-Art. 23quinquies 87
-1 Entzieht die FINMA einer Bank die Bewilligung zur Geschäftstätigkeit, so bewirkt
 
-dies bei juristischen Personen und Kollektiv- und Kommanditgesellschaften die
-Auflösung und bei Einzelfirmen88 die Löschung im Handelsregister. Die FINMA
-bezeichnet den Liquidator und überwacht seine Tätigkeit.
-2 Vorbehalten bleiben Massnahmen nach dem elften Abschnitt.
-
-Art. 23sexies 89
-
+79
+80
+81
+82
 83
 84
 85
-
 86
-
 87
-
-88
-89
 
 18
 
+Fassung gemäss Anhang Ziff. 15 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007,
+in Kraft seit 1. Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
+Fassung gemäss Anhang Ziff. 15 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007,
+in Kraft seit 1. Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
+Eingefügt durch Ziff. I des BG vom 11. März 1971, in Kraft seit 1. Juli 1971
+(AS 1971 808 824 Art. 1; BBl 1970 I 1144).
+SR 956.1
+Fassung gemäss Anhang Ziff. 10 des Finanzmarktinfrastrukturgesetzes vom
+19. Juni 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5339; BBl 2014 7483).
+Fassung gemäss Anhang Ziff. 10 des Finanzmarktinfrastrukturgesetzes vom
+19. Juni 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5339; BBl 2014 7483).
 Eingefügt durch Anhang Ziff. II 5 des Nationalbankgesetzes vom 3. Okt. 2003, in Kraft
 seit 1. Mai 2004 (AS 2004 1985; BBl 2002 6097).
 Eingefügt durch Anhang Ziff. II 5 des Nationalbankgesetzes vom 3. Okt. 2003, in Kraft
 seit 1. Mai 2004 (AS 2004 1985; BBl 2002 6097).
-Eingefügt durch Ziff. I des BG vom 11. März 1971, in Kraft seit 1. Juli 1971
-(AS 1971 808 824 Art. 1; BBl 1970 I 1144). Fassung gemäss Anhang Ziff. 15 des
-Finanzmarktaufsichtsgesetzes vom 22. Juni 2007, in Kraft seit 1. Jan. 2009
-(AS 2008 5207 5205; BBl 2006 2829).
-Eingefügt durch Ziff. I des BG vom 11. März 1971 (AS 1971 808 824 Art. 1;
-BBl 1970 I 1144). Aufgehoben durch Anhang Ziff. 15 des Finanzmarktaufsichtsgesetzes
-vom 22. Juni 2007, mit Wirkung seit 1. Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
-Eingefügt durch Ziff. I des BG vom 11. März 1971, in Kraft seit 1. Juli 1971
-(AS 1971 808 824 Art. 1; BBl 1970 I 1144). Fassung gemäss Anhang Ziff. 15 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007, in Kraft seit 1. Jan. 2009
-(AS 2008 5207 5205; BBl 2006 2829).
-Heute: Einzelunternehmen.
-Eingefügt durch Ziff. I des BG vom 18. März 1994, in Kraft seit 1. Febr. 1995
-(AS 1995 246; BBl 1993 I 805). Aufgehoben durch Anhang Ziff. 15 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007, mit Wirkung seit 1. Jan. 2009 (AS 2008 5207 5205;
-BBl 2006 2829).
+Eingefügt durch Ziff. I des BG vom 11. März 1971 (AS 1971 808; BBl 1970 I 1144).
+Fassung gemäss Anhang Ziff. 15 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007, in
+Kraft seit 1. Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
 
 Bankengesetz
 
 952.0
 
-Art. 23septies 90
-1 Soweit die ausländischen Finanzmarktaufsichtsbehörden bei direkten Prüfungen in
+Art. 23quater 88
+Art. 23quinquies 89
+1 Entzieht die FINMA einer Bank die Bewilligung zur Geschäftstätigkeit, so bewirkt
 
-der Schweiz Informationen einsehen wollen, welche direkt oder indirekt mit dem
-Vermögensverwaltungs- oder Einlagengeschäft für einzelne Kunden zusammenhängen, erhebt die FINMA die Informationen selbst und übermittelt sie den ersuchenden Behörden.
-2 Das Verfahren richtet sich nach dem Bundesgesetz vom 20. Dezember 196891 über
+dies bei juristischen Personen und Kollektiv- und Kommanditgesellschaften die
+Auflösung und bei Einzelfirmen90 die Löschung im Handelsregister. Die FINMA
+bezeichnet den Liquidator und überwacht seine Tätigkeit.
+2 Vorbehalten bleiben Massnahmen nach dem elften Abschnitt.
 
-das Verwaltungsverfahren.
-Art. 23octies 92
-Art. 2493
-1 …94
+Art. 23sexies 91
+Art. 23septies 92
+Art. 23octies 93
+Art. 2494
+1 …95
 2 In den Verfahren nach dem elften und dem zwölften Abschnitt dieses Gesetzes
 
-können die Gläubiger und Eigner einer Bank lediglich gegen die Genehmigung
-des Sanierungsplans und gegen Verwertungshandlungen Beschwerde führen. Die
-Beschwerde nach Artikel 17 des Bundesgesetzes vom 11. April 188995 über Schuldbetreibung und Konkurs (SchKG) ist in diesen Verfahren ausgeschlossen.96
-3 Beschwerden in den Verfahren nach dem elften und zwölften Abschnitt haben
+können die Gläubiger und Eigner einer Bank, einer Konzernobergesellschaft oder
+einer wesentlichen Gruppengesellschaft gemäss Artikel 2bis lediglich gegen die
+Genehmigung des Sanierungsplans und gegen Verwertungshandlungen Beschwerde
+führen. Die Beschwerde nach Artikel 17 des Bundesgesetzes vom 11. April 188996
+über Schuldbetreibung und Konkurs ist in diesen Verfahren ausgeschlossen.97
+88
 
-keine aufschiebende Wirkung. Der Instruktionsrichter kann die aufschiebende Wirkung auf Gesuch hin erteilen. Die Erteilung der aufschiebenden Wirkung für Beschwerden gegen die Genehmigung des Sanierungsplans ist ausgeschlossen.97
-4 Wird die Beschwerde eines Gläubigers oder eines Eigners gegen die Genehmigung
+89
 
-des Sanierungsplans gutgeheissen, so kann das Gericht nur eine Entschädigung
-zusprechen.98
 90
-
 91
+
 92
 
 93
+
 94
 95
 96
 97
 
-98
-
-Eingefügt durch Ziff. I des BG vom 22. April 1999, in Kraft seit 1. Okt. 1999
-(AS 1999 2405; BBl 1998 3847). Fassung gemäss Anhang Ziff. 15 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007, in Kraft seit 1. Jan. 2009 (AS 2008 5207 5205;
-BBl 2006 2829).
-SR 172.021
-Eingefügt durch Ziff. I des BG vom 3. Okt. 2003, in Kraft seit 1. Juli 2004
-(AS 2004 2767; BBl 2002 8060). Aufgehoben durch Anhang Ziff. 15 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007, mit Wirkung seit 1. Jan. 2009
-(AS 2008 5207 5205; BBl 2006 2829).
+Eingefügt durch Ziff. I des BG vom 11. März 1971 (AS 1971 808; BBl 1970 I 1144).
+Aufgehoben durch Anhang Ziff. 15 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007,
+mit Wirkung seit 1. Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
+Eingefügt durch Ziff. I des BG vom 11. März 1971 (AS 1971 808; BBl 1970 I 1144).
+Fassung gemäss Anhang Ziff. 15 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007, in
+Kraft seit 1. Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
+Heute: Einzelunternehmen.
+Eingefügt durch Ziff. I des BG vom 18. März 1994 (AS 1995 246; BBl 1993 I 805).
+Aufgehoben durch Anhang Ziff. 15 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007,
+mit Wirkung seit 1. Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
+Eingefügt durch Ziff. I des BG vom 22. April 1999 (AS 1999 2405; BBl 1998 3847).
+Aufgehoben durch Anhang Ziff. 10 des Finanzmarktinfrastrukturgesetzes vom
+19. Juni 2015, mit Wirkung seit 1. Jan. 2016 (AS 2015 5339; BBl 2014 7483).
+Eingefügt durch Ziff. I des BG vom 3. Okt. 2003 (AS 2004 2767; BBl 2002 8060).
+Aufgehoben durch Anhang Ziff. 15 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007,
+mit Wirkung seit 1. Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
 Fassung gemäss Ziff. I des BG vom 11. März 1971, in Kraft seit 1. Juli 1971
 (AS 1971 808 824 Art. 1; BBl 1970 I 1144).
 Aufgehoben durch Anhang Ziff. 15 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007,
 mit Wirkung seit 1. Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
 SR 281.1
-Eingefügt durch Ziff. I des BG vom 3. Okt. 2003, in Kraft seit 1. Juli 2004
-(AS 2004 2767; BBl 2002 8060).
-Eingefügt durch Ziff. I 16 der V der BVers vom 20. Dez. 2006 über die Anpassung von
-Erlassen an die Bestimmungen des Bundesgerichtsgesetzes und des Verwaltungsgerichtsgesetzes (AS 2006 5599; BBl 2006 7759). Fassung gemäss Ziff. I des BG vom
-30. Sept. 2011 (Stärkung der Stabilität im Finanzsektor), in Kraft seit 1. März 2012
-(AS 2012 811; BBl 2011 4717).
-Eingefügt durch Ziff. I des BG vom 30. Sept. 2011 (Stärkung der Stabilität im Finanzsektor), in Kraft seit 1. März 2012 (AS 2012 811; BBl 2011 4717).
+Eingefügt durch Ziff. I des BG vom 3. Okt. 2003 (AS 2004 2767; BBl 2002 8060).
+Fassung gemäss Anhang Ziff. 10 des Finanzmarktinfrastrukturgesetzes vom
+19. Juni 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5339; BBl 2014 7483).
 
 19
 
@@ -1232,7 +1230,15 @@ Eingefügt durch Ziff. I des BG vom 30. Sept. 2011 (Stärkung der Stabilität im
 
 Banken und Sparkassen
 
-Elfter Abschnitt:99 Massnahmen bei Insolvenzgefahr
+3 Beschwerden in den Verfahren nach dem elften und zwölften Abschnitt haben
+
+keine aufschiebende Wirkung. Der Instruktionsrichter kann die aufschiebende Wirkung auf Gesuch hin erteilen. Die Erteilung der aufschiebenden Wirkung für Beschwerden gegen die Genehmigung des Sanierungsplans ist ausgeschlossen.98
+4 Wird die Beschwerde eines Gläubigers oder eines Eigners gegen die Genehmigung
+
+des Sanierungsplans gutgeheissen, so kann das Gericht nur eine Entschädigung
+zusprechen.99
+
+Elfter Abschnitt:100 Massnahmen bei Insolvenzgefahr
 Art. 25
 
 Voraussetzungen
@@ -1251,46 +1257,67 @@ ein Sanierungsverfahren nach den Artikeln 28–32;
 
 c.
 
-die Konkursliquidation100 der Bank (Bankenkonkurs) nach den Artikeln 33–
+die Konkursliquidation101 der Bank (Bankenkonkurs) nach den Artikeln 33–
 37g.
 
 2 Die Schutzmassnahmen können selbständig oder in Verbindung mit einer Sanie-
 
 rung oder Konkursliquidation angeordnet werden.
-3 Die Bestimmungen über das Nachlassverfahren (Art. 293–336 SchKG101), über
+3 Die Bestimmungen über das Nachlassverfahren (Art. 293–336 SchKG102), über
 
-das aktienrechtliche Moratorium (Art. 725 und 725a des Obligationenrechts102) und
-über die Benachrichtigung des Richters (Art. 729b Abs. 2103 des Obligationenrechts)
+das aktienrechtliche Moratorium (Art. 725 und 725a des Obligationenrechts103) und
+über die Benachrichtigung des Richters (Art. 729b Abs. 2104 des Obligationenrechts)
 sind auf Banken nicht anwendbar.
 4 Die
 
 Anordnungen der FINMA umfassen sämtliches Vermögen der Bank mit
 Aktiven und Passiven und Vertragsverhältnisse, ob sie sich nun im In- oder im
-Ausland befinden.104
+Ausland befinden.105
+
+98
+
+99
+100
+101
+
+102
+103
+104
+105
+
+20
+
+Eingefügt durch Ziff. I 16 der V der BVers vom 20. Dez. 2006 über die Anpassung von
+Erlassen an die Bestimmungen des Bundesgerichtsgesetzes und des Verwaltungsgerichtsgesetzes (AS 2006 5599; BBl 2006 7759). Fassung gemäss Ziff. I des BG vom
+30. Sept. 2011 (Stärkung der Stabilität im Finanzsektor), in Kraft seit 1. März 2012
+(AS 2012 811; BBl 2011 4717).
+Eingefügt durch Ziff. I des BG vom 30. Sept. 2011 (Stärkung der Stabilität im Finanzsektor), in Kraft seit 1. März 2012 (AS 2012 811; BBl 2011 4717).
+Fassung gemäss Ziff. I des BG vom 3. Okt. 2003, in Kraft seit 1. Juli 2004
+(AS 2004 2767; BBl 2002 8060).
+Ausdruck gemäss Ziff. I des BG vom 18. März 2011 (Sicherung der Einlagen), in Kraft
+seit 1. Sept. 2011 (AS 2011 3919; BBl 2010 3993). Diese Änd. wurde im ganzen Erlass
+berücksichtigt.
+SR 281.1
+SR 220
+Heute: Art. 728c Abs. 3.
+Eingefügt durch Ziff. I des BG vom 18. März 2011 (Sicherung der Einlagen), in Kraft seit
+1. Sept. 2011 (AS 2011 3919; BBl 2010 3993).
+
+952.0
+
+Bankengesetz
+
 Art. 26
 
 Schutzmassnahmen
 
-1 Die FINMA kann Schutzmassnahmen verfügen; namentlich kann sie:105
+1 Die FINMA kann Schutzmassnahmen verfügen; namentlich kann sie:106
 
 a.
 
 den Organen der Bank Weisungen erteilen;
 
-b.106 einen Untersuchungsbeauftragten einsetzen;
-
-99
-100
-
-101
-102
-103
-104
-105
-106
-
-20
-
+b.107 einen Untersuchungsbeauftragten einsetzen;
 c.
 
 den Organen die Vertretungsbefugnis entziehen oder sie abberufen;
@@ -1302,24 +1329,6 @@ die bankengesetzliche Prüfgesellschaft oder obligationenrechtliche Revisionsste
 e.
 
 die Geschäftstätigkeit der Bank einschränken;
-Fassung gemäss Ziff. I des BG vom 3. Okt. 2003, in Kraft seit 1. Juli 2004
-(AS 2004 2767; BBl 2002 8060).
-Ausdruck gemäss Ziff. I des BG vom 18. März 2011 (Sicherung der Einlagen), in Kraft
-seit 1. Sept. 2011 (AS 2011 3919; BBl 2010 3993). Diese Änd. wurde im ganzen Erlass
-berücksichtigt.
-SR 281.1
-SR 220
-Heute: Art. 728c Abs. 3.
-Eingefügt durch Ziff. I des BG vom 18. März 2011 (Sicherung der Einlagen), in Kraft seit
-1. Sept. 2011 (AS 2011 3919; BBl 2010 3993).
-Fassung gemäss Anhang Ziff. 15 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007,
-in Kraft seit 1. Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
-Fassung gemäss Anhang Ziff. 15 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007,
-in Kraft seit 1. Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
-
-952.0
-
-Bankengesetz
 
 f.
 
@@ -1339,57 +1348,41 @@ Stundung und Fälligkeitsaufschub, ausgenommen für pfandgedeckte Forderungen de
 Durchsetzung oder zum Schutz Dritter erforderlich ist.
 3 Soweit die FINMA in Bezug auf den Zinsenlauf nichts anderes verfügt, hat eine
 
-Stundung die Wirkungen nach Artikel 297 SchKG107.
-Art. 27
+Stundung die Wirkungen nach Artikel 297 SchKG108.
+Art. 27109
 
-Systemschutz
+Vorrang von Aufrechnungs-, Verwertungs- und
+Übertragungsvereinbarungen
 
-1 Die FINMA informiert die Betreiber in- und ausländischer Zahlungs- oder Effek-
+1 Von Anordnungen nach dem elften und zwölften Abschnitt unberührt bleiben im
 
-tenabwicklungssysteme wenn möglich über die Massnahmen nach dem elften und
-zwölften Abschnitt, die sie ergreifen will, und über den genauen Zeitpunkt ihres
-Inkrafttretens.108
-2 Die Weisung einer Person, die an einem Zahlungs- und Effektenabwicklungs-
-
-system teilnimmt und gegen die eine solche Massnahme angeordnet wurde, ist
-rechtlich verbindlich und Dritten gegenüber wirksam, wenn sie:
+Voraus geschlossene Vereinbarungen über die:
 a.
 
-vor Anordnung der Massnahme in das System eingebracht und nach den Regeln des Systems unabänderlich wurde; oder
+Aufrechnung von Forderungen, einschliesslich der vereinbarten Methode
+und der Wertbestimmung;
 
 b.
 
-an dem nach den Regeln des Systems definierten Geschäftstag ausgeführt
-wurde, in dessen Verlauf die Massnahme angeordnet wurde, sofern der Systembetreiber nachweist, dass er von der Anordnung der Massnahme keine
-Kenntnis hatte oder haben musste.109
+freihändige Verwertung von Sicherheiten in Form von Effekten oder anderen Finanzinstrumenten, deren Wert objektiv bestimmbar ist;
 
-2bis Absatz 2 findet Anwendung, wenn:
+c.
 
-a.
+Übertragung von Forderungen und Verpflichtungen sowie von Sicherheiten
+in Form von Effekten oder anderen Finanzinstrumenten, deren Wert objektiv
+bestimmbar ist.
 
-der Systembetreiber in der Schweiz beaufsichtigt oder überwacht wird; oder
+2 Vorbehalten bleibt Artikel 30a.
 
-b.
+106
 
-der Teilnahmevertrag Schweizer Recht untersteht.110
-
-3 Die
-
-rechtliche Verbindlichkeit im Voraus geschlossener Aufrechnungsvereinbarungen oder Abreden über die freihändige Verwertung von Sicherheiten in Form
-von an einem repräsentativen Markt gehandelten Effekten oder anderen Finanzinstrumenten bleibt von sämtlichen Anordnungen nach dem elften und zwölften
-Abschnitt unberührt.111
-
-107
-108
-
-SR 281.1
-Fassung gemäss Ziff. I des BG vom 30. Sept. 2011 (Stärkung der Stabilität im Finanzsektor), in Kraft seit 1. März 2012 (AS 2012 811; BBl 2011 4717).
-109 Fassung gemäss Ziff. I des BG vom 18. März 2011 (Sicherung der Einlagen), in Kraft seit
-1. Sept. 2011 (AS 2011 3919; BBl 2010 3993).
-110 Eingefügt durch Ziff. I des BG vom 18. März 2011 (Sicherung der Einlagen), in Kraft seit
-1. Sept. 2011 (AS 2011 3919; BBl 2010 3993).
-111 Fassung gemäss Ziff. I des BG vom 18. März 2011 (Sicherung der Einlagen), in Kraft seit
-1. Sept. 2011 (AS 2011 3919; BBl 2010 3993).
+Fassung gemäss Anhang Ziff. 15 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007,
+in Kraft seit 1. Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
+107 Fassung gemäss Anhang Ziff. 15 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007,
+in Kraft seit 1. Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
+108 SR 281.1
+109 Fassung gemäss Anhang Ziff. 10 des Finanzmarktinfrastrukturgesetzes vom
+19. Juni 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5339; BBl 2014 7483).
 
 21
 
@@ -1397,7 +1390,7 @@ Fassung gemäss Ziff. I des BG vom 30. Sept. 2011 (Stärkung der Stabilität im 
 
 Banken und Sparkassen
 
-Art. 28112
+Art. 28110
 
 Sanierungsverfahren
 
@@ -1410,14 +1403,14 @@ gungen und Anordnungen.
 3 Sie kann eine Person mit der Ausarbeitung eines Sanierungsplans beauftragen
 
 (Sanierungsbeauftragter).
-Art. 29113
+Art. 29111
 
 Sanierung der Bank
 
 Bei einer Sanierung der Bank muss der Sanierungsplan sicherstellen, dass die Bank
 nach Durchführung der Sanierung die Bewilligungsvoraussetzungen und die übrigen
 gesetzlichen Vorschriften einhält.
-Art. 30114
+Art. 30112
 
 Weiterführung von Bankdienstleistungen
 
@@ -1431,22 +1424,75 @@ Passiven sowie Vertragsverhältnisse auf andere Rechtsträger oder auf eine Übe
 
 Vertragsverhältnisse oder das Vermögen der Bank oder Teile davon
 übertragen, so tritt der Übernehmer mit Genehmigung des Sanierungsplans an die
-Stelle der Bank. Das Fusionsgesetz vom 3. Oktober 2003115 ist nicht anwendbar.116
+Stelle der Bank. Das Fusionsgesetz vom 3. Oktober 2003113 ist nicht anwendbar.114
 
-Art. 31117
+Art. 30a115
 
-Genehmigung des Sanierungsplans
+Aufschub der Beendigung von Verträgen
 
-1 Die FINMA genehmigt den Sanierungsplan, wenn er namentlich:
+1 Mit der Anordnung oder Genehmigung von Massnahmen nach diesem Abschnitt
 
+können von der FINMA aufgeschoben werden:
+a.
+
+die Beendigung von Verträgen und die Ausübung von Rechten zu deren Beendigung;
+
+b.
+
+die Ausübung von Aufrechnungs-, Verwertungs- und Übertragungsrechten
+nach Artikel 27.
+
+2 Der Aufschub kann nur angeordnet werden, wenn die Beendigung oder die Aus-
+
+übung der Rechte nach Absatz 1 durch die Massnahmen begründet ist.
+110
+111
 112
 113
 114
 115
-116
-117
 
 22
+
+Fassung gemäss Ziff. I des BG vom 18. März 2011 (Sicherung der Einlagen), in Kraft seit
+1. Sept. 2011 (AS 2011 3919; BBl 2010 3993).
+Fassung gemäss Ziff. I des BG vom 18. März 2011 (Sicherung der Einlagen), in Kraft seit
+1. Sept. 2011 (AS 2011 3919; BBl 2010 3993).
+Fassung gemäss Ziff. I des BG vom 18. März 2011 (Sicherung der Einlagen), in Kraft seit
+1. Sept. 2011 (AS 2011 3919; BBl 2010 3993).
+SR 221.301
+Fassung gemäss Ziff. I des BG vom 30. Sept. 2011 (Stärkung der Stabilität im Finanzsektor), in Kraft seit 1. März 2012 (AS 2012 811; BBl 2011 4717).
+Eingefügt durch Anhang Ziff. 10 des Finanzmarktinfrastrukturgesetzes vom
+19. Juni 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5339; BBl 2014 7483).
+
+952.0
+
+Bankengesetz
+
+3 Er kann für längstens zwei Arbeitstage angeordnet werden. Die FINMA bezeichnet
+
+den Beginn und das Ende des Aufschubs.
+4 Der Aufschub ist ausgeschlossen oder wird hinfällig, wenn die Beendigung oder
+
+die Ausübung eines Rechts nach Absatz 1:
+a.
+
+nicht mit den Massnahmen zusammenhängt; und
+
+b.
+
+zurückzuführen ist auf das Verhalten der Bank, die sich in einem Insolvenzverfahren befindet, oder des Rechtsträgers, der die Verträge ganz oder teilweise übernimmt.
+
+5 Werden nach Ablauf des Aufschubs die Bewilligungsvoraussetzungen und die
+
+übrigen gesetzlichen Vorschriften eingehalten, so besteht der Vertrag fort und die
+mit den Massnahmen zusammenhängenden Rechte nach Absatz 1 können nicht
+mehr ausgeübt werden.
+Art. 31116
+
+Genehmigung des Sanierungsplans
+
+1 Die FINMA genehmigt den Sanierungsplan, wenn er namentlich:
 
 a.
 
@@ -1462,31 +1508,30 @@ c.
 den Vorrang der Interessen der Gläubiger vor denjenigen der Eigner und die
 Rangfolge der Gläubiger berücksichtigt;
 
-Fassung gemäss Ziff. I des BG vom 18. März 2011 (Sicherung der Einlagen), in Kraft seit
-1. Sept. 2011 (AS 2011 3919; BBl 2010 3993).
-Fassung gemäss Ziff. I des BG vom 18. März 2011 (Sicherung der Einlagen), in Kraft seit
-1. Sept. 2011 (AS 2011 3919; BBl 2010 3993).
-Fassung gemäss Ziff. I des BG vom 18. März 2011 (Sicherung der Einlagen), in Kraft seit
-1. Sept. 2011 (AS 2011 3919; BBl 2010 3993).
-SR 221.301
-Fassung gemäss Ziff. I des BG vom 30. Sept. 2011 (Stärkung der Stabilität im Finanzsektor), in Kraft seit 1. März 2012 (AS 2012 811; BBl 2011 4717).
-Fassung gemäss Ziff. I des BG vom 18. März 2011 (Sicherung der Einlagen), in Kraft seit
-1. Sept. 2011 (AS 2011 3919; BBl 2010 3993).
-
-952.0
-
-Bankengesetz
-
-d.118 die rechtliche oder wirtschaftliche Verbundenheit unter Aktiven, Passiven
+d.117 die rechtliche oder wirtschaftliche Verbundenheit unter Aktiven, Passiven
 und Vertragsverhältnissen angemessen berücksichtigt.
 2 Die Zustimmung der Generalversammlung der Bank ist nicht notwendig.
 3 Kann eine Insolvenz der Bank nicht auf andere Weise beseitigt werden, so kann
 
-der Sanierungsplan die Reduktion des bisherigen und die Schaffung von neuem
-Eigenkapital sowie die Umwandlung von Fremd- in Eigenkapital vorsehen.
+der Sanierungsplan unter Wahrung der Rechte der Gläubiger nach Absatz 1 die
+Reduktion des bisherigen und die Schaffung von neuem Eigenkapital, die Umwandlung von Fremd- in Eigenkapital sowie die Reduktion von Forderungen vorsehen.118
 4 Die FINMA macht die Grundzüge des Sanierungsplans öffentlich bekannt.119
 
+116
+
+Fassung gemäss Ziff. I des BG vom 18. März 2011 (Sicherung der Einlagen), in Kraft seit
+1. Sept. 2011 (AS 2011 3919; BBl 2010 3993).
+117 Eingefügt durch Ziff. I des BG vom 30. Sept. 2011 (Stärkung der Stabilität im Finanzsektor), in Kraft seit 1. März 2012 (AS 2012 811; BBl 2011 4717).
+118 Fassung gemäss Anhang Ziff. 10 des Finanzmarktinfrastrukturgesetzes vom
+19. Juni 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5339; BBl 2014 7483).
+119 Eingefügt durch Ziff. I des BG vom 30. Sept. 2011 (Stärkung der Stabilität im Finanzsektor), in Kraft seit 1. März 2012 (AS 2012 811; BBl 2011 4717).
+
+23
+
+952.0
 Art. 31a120
+
+Banken und Sparkassen
 
 Ablehnung des Sanierungsplans
 
@@ -1520,30 +1565,6 @@ Geltendmachung von Ansprüchen
 1 Sobald die FINMA den Sanierungsplan genehmigt hat, ist die Bank zur Anfech-
 
 tung von Rechtsgeschäften nach den Artikeln 285–292 SchKG124 befugt.
-
-118
-119
-120
-121
-122
-123
-124
-
-Eingefügt durch Ziff. I des BG vom 30. Sept. 2011 (Stärkung der Stabilität im Finanzsektor), in Kraft seit 1. März 2012 (AS 2012 811; BBl 2011 4717).
-Eingefügt durch Ziff. I des BG vom 30. Sept. 2011 (Stärkung der Stabilität im Finanzsektor), in Kraft seit 1. März 2012 (AS 2012 811; BBl 2011 4717).
-Eingefügt durch Ziff. I des BG vom 18. März 2011 (Sicherung der Einlagen), in Kraft seit
-1. Sept. 2011 (AS 2011 3919; BBl 2010 3993).
-SR 281.1
-Eingefügt durch Ziff. I des BG vom 30. Sept. 2011 (Stärkung der Stabilität im Finanzsektor), in Kraft seit 1. März 2012 (AS 2012 811; BBl 2011 4717).
-Eingefügt durch Ziff. I des BG vom 30. Sept. 2011 (Stärkung der Stabilität im Finanzsektor), in Kraft seit 1. März 2012 (AS 2012 811; BBl 2011 4717).
-SR 281.1
-
-23
-
-952.0
-
-Banken und Sparkassen
-
 2 Schliesst der Sanierungsplan für die Bank die Anfechtung von Rechtsgeschäften
 
 nach Absatz 1 aus, so ist dazu jeder Gläubiger in dem Umfang berechtigt, in dem der
@@ -1555,6 +1576,28 @@ Rechtshandlungen in Ausführung eines von der FINMA genehmigten Sanierungsplans.
 punkt der Genehmigung des Sanierungsplans massgebend. Hat die FINMA vorher
 eine Schutzmassnahme nach Artikel 26 Absatz 1 Buchstaben e–h verfügt, so gilt der
 Zeitpunkt des Erlasses dieser Verfügung.
+
+120
+121
+122
+123
+124
+125
+
+24
+
+Eingefügt durch Ziff. I des BG vom 18. März 2011 (Sicherung der Einlagen), in Kraft seit
+1. Sept. 2011 (AS 2011 3919; BBl 2010 3993).
+SR 281.1
+Eingefügt durch Ziff. I des BG vom 30. Sept. 2011 (Stärkung der Stabilität im Finanzsektor), in Kraft seit 1. März 2012 (AS 2012 811; BBl 2011 4717).
+Eingefügt durch Ziff. I des BG vom 30. Sept. 2011 (Stärkung der Stabilität im Finanzsektor), in Kraft seit 1. März 2012 (AS 2012 811; BBl 2011 4717).
+SR 281.1
+Eingefügt durch Ziff. I des BG vom 30. Sept. 2011 (Stärkung der Stabilität im Finanzsektor), in Kraft seit 1. März 2012 (AS 2012 811; BBl 2011 4717).
+
+952.0
+
+Bankengesetz
+
 3bis Das Anfechtungsrecht verwirkt zwei Jahre nach der Genehmigung des Sanierungsplans.126
 4 Für
 
@@ -1583,30 +1626,6 @@ Wirkungen und Ablauf
 1 Die Anordnung der Konkursliquidation hat die Wirkungen einer Konkurseröffnung
 
 nach den Artikeln 197–220 SchKG129.
-
-125
-126
-127
-128
-
-129
-
-24
-
-Eingefügt durch Ziff. I des BG vom 30. Sept. 2011 (Stärkung der Stabilität im Finanzsektor), in Kraft seit 1. März 2012 (AS 2012 811; BBl 2011 4717).
-Eingefügt durch Ziff. I des BG vom 18. März 2011 (Sicherung der Einlagen), in Kraft seit
-1. Sept. 2011 (AS 2011 3919; BBl 2010 3993).
-Ursprünglich vor Art. 29. Fassung gemäss Ziff. I des BG vom 3. Okt. 2003, in Kraft seit
-1. Juli 2004 (AS 2004 2767; BBl 2002 8060).
-Ausdruck gemäss Ziff. I des BG vom 18. März 2011 (Sicherung der Einlagen), in Kraft
-seit 1. Sept. 2011 (AS 2011 3919; BBl 2010 3993). Diese Änd. wurde im ganzen Erlass
-berücksichtigt.
-SR 281.1
-
-952.0
-
-Bankengesetz
-
 2 Die Konkursliquidation ist unter Vorbehalt der nachfolgenden Bestimmungen nach
 
 den Artikeln 221–270 SchKG durchzuführen.
@@ -1620,8 +1639,32 @@ Gläubigerversammlung und Gläubigerausschuss
 
 a.
 
+126
+127
+128
+
+129
+130
+
 eine Gläubigerversammlung einzusetzen und deren Kompetenzen sowie die
 für die Beschlussfassung notwendigen Präsenz- und Stimmenquoren festzulegen;
+
+Eingefügt durch Ziff. I des BG vom 18. März 2011 (Sicherung der Einlagen), in Kraft seit
+1. Sept. 2011 (AS 2011 3919; BBl 2010 3993).
+Ursprünglich vor Art. 29. Fassung gemäss Ziff. I des BG vom 3. Okt. 2003, in Kraft seit
+1. Juli 2004 (AS 2004 2767; BBl 2002 8060).
+Ausdruck gemäss Ziff. I des BG vom 18. März 2011 (Sicherung der Einlagen), in Kraft
+seit 1. Sept. 2011 (AS 2011 3919; BBl 2010 3993). Diese Änd. wurde im ganzen Erlass
+berücksichtigt.
+SR 281.1
+Fassung gemäss Ziff. I des BG vom 18. März 2011 (Sicherung der Einlagen), in Kraft seit
+1. Sept. 2011 (AS 2011 3919; BBl 2010 3993).
+
+25
+
+952.0
+
+Banken und Sparkassen
 
 b.
 
@@ -1664,20 +1707,6 @@ sind, sind nicht privilegiert.
 4 Steht eine Forderung mehreren Personen zu, so kann das Privileg nur einmal
 
 geltend gemacht werden.
-130
-
-Fassung gemäss Ziff. I des BG vom 18. März 2011 (Sicherung der Einlagen), in Kraft seit
-1. Sept. 2011 (AS 2011 3919; BBl 2010 3993).
-131 Fassung gemäss Ziff. I des BG vom 18. März 2011 (Sicherung der Einlagen), in Kraft seit
-1. Sept. 2011 (AS 2011 3919; BBl 2010 3993).
-132 SR 281.1
-
-25
-
-952.0
-
-Banken und Sparkassen
-
 5 Forderungen von Bankstiftungen als Vorsorgeeinrichtungen nach Artikel 82 des
 
 Bundesgesetzes vom 25. Juni 1982133 über die berufliche Alters-, Hinterlassenenund Invalidenvorsorge sowie von Freizügigkeitsstiftungen als Freizügigkeitseinrichtungen nach dem Freizügigkeitsgesetz vom 17. Dezember 1993134 gelten als Einlagen der einzelnen Vorsorgenehmer und Versicherten. Sie sind unabhängig von den
@@ -1686,6 +1715,20 @@ Bundesgesetzes vom 25. Juni 1982133 über die berufliche Alters-, Hinterlassenen
 
 ständig inländisch gedeckte Forderungen oder übrige in der Schweiz belegene
 Aktiven halten. Die FINMA kann diesen Anteil erhöhen; sie kann in begründeten
+131
+
+Fassung gemäss Ziff. I des BG vom 18. März 2011 (Sicherung der Einlagen), in Kraft seit
+1. Sept. 2011 (AS 2011 3919; BBl 2010 3993).
+132 SR 281.1
+133 SR 831.40
+134 SR 831.42
+
+26
+
+952.0
+
+Bankengesetz
+
 Fällen insbesondere denjenigen Instituten Ausnahmen gewähren, die aufgrund der
 Struktur ihrer Geschäftstätigkeit über eine gleichwertige Deckung verfügen.
 Art. 37b135
@@ -1715,31 +1758,6 @@ Verteilung und Schluss des Verfahrens
 3 Die FINMA trifft die nötigen Anordnungen zur Schliessung des Verfahrens. Sie
 
 macht die Schliessung öffentlich bekannt.
-133
-134
-135
-136
-137
-138
-139
-
-26
-
-SR 831.40
-SR 831.42
-Fassung gemäss Ziff. I des BG vom 18. März 2011 (Sicherung der Einlagen), in Kraft seit
-1. Sept. 2011 (AS 2011 3919; BBl 2010 3993).
-SR 281.1
-Aufgehoben durch Ziff. I des BG vom 18. März 2011 (Sicherung der Einlagen), mit
-Wirkung seit 1. Sept. 2011 (AS 2011 3919; BBl 2010 3993).
-Fassung gemäss Anhang Ziff. 5 des Bucheffektengesetzes vom 3. Okt. 2008, in Kraft seit
-1. Jan. 2010 (AS 2009 3577; BBl 2006 9315).
-SR 957.1
-
-952.0
-
-Bankengesetz
-
 Art. 37f
 
 Koordination mit ausländischen Verfahren
@@ -1752,6 +1770,28 @@ ausländischen Organen ab.
 
 in Zusammenhang steht, teilweise befriedigt worden, so ist dieser Teil nach Abzug
 der ihm entstandenen Kosten im schweizerischen Verfahren auf die Konkursdividende anzurechnen.
+
+135
+136
+137
+138
+139
+
+Fassung gemäss Ziff. I des BG vom 18. März 2011 (Sicherung der Einlagen), in Kraft seit
+1. Sept. 2011 (AS 2011 3919; BBl 2010 3993).
+SR 281.1
+Aufgehoben durch Ziff. I des BG vom 18. März 2011 (Sicherung der Einlagen), mit
+Wirkung seit 1. Sept. 2011 (AS 2011 3919; BBl 2010 3993).
+Fassung gemäss Anhang Ziff. 5 des Bucheffektengesetzes vom 3. Okt. 2008, in Kraft seit
+1. Jan. 2010 (AS 2009 3577; BBl 2006 9315).
+SR 957.1
+
+27
+
+952.0
+
+Banken und Sparkassen
+
 Art. 37g140
 
 Anerkennung ausländischer Konkursdekrete und Massnahmen
@@ -1793,30 +1833,39 @@ Grundsatz
 
 1 Die Banken sorgen für die Sicherung der privilegierten Einlagen nach Artikel 37a
 
-Absatz 1 bei schweizerischen Geschäftsstellen. Banken, die solche Einlagen besit-
-
-140
-
-Fassung gemäss Ziff. I des BG vom 18. März 2011 (Sicherung der Einlagen), in Kraft seit
-1. Sept. 2011 (AS 2011 3919; BBl 2010 3993).
-141 SR 281.1
-142 SR 291
-143 Ursprünglich vor Art. 36. Fassung gemäss Ziff. I des BG vom 3. Okt. 2003, in Kraft seit
-1. Juli 2004 (AS 2004 2767; BBl 2002 8060).
-
-27
-
-952.0
-
-Banken und Sparkassen
-
-zen, sind verpflichtet, sich zu diesem Zweck der Selbstregulierung der Banken
+Absatz 1 bei schweizerischen Geschäftsstellen. Banken, die solche Einlagen besitzen, sind verpflichtet, sich zu diesem Zweck der Selbstregulierung der Banken
 anzuschliessen.144
 2 Die Selbstregulierung unterliegt der Genehmigung durch die FINMA.
 3 Die Selbstregulierung wird genehmigt, wenn sie:
 
 a.145 die Auszahlung der gesicherten Einlagen innert 20 Arbeitstagen nach Erhalt
-der Mitteilung betreffend Anordnung von Massnahmen nach Artikel 26 Absatz 1 Buchstaben e–h oder des Konkurses nach den Artikeln 33–37g gewährleistet;
+der Mitteilung betreffend Anordnung von Massnahmen nach Artikel 26 Ab-
+
+140
+141
+142
+143
+144
+145
+
+28
+
+Fassung gemäss Ziff. I des BG vom 18. März 2011 (Sicherung der Einlagen), in Kraft seit
+1. Sept. 2011 (AS 2011 3919; BBl 2010 3993).
+SR 281.1
+SR 291
+Ursprünglich vor Art. 36. Fassung gemäss Ziff. I des BG vom 3. Okt. 2003, in Kraft seit
+1. Juli 2004 (AS 2004 2767; BBl 2002 8060).
+Fassung gemäss Ziff. I des BG vom 18. März 2011 (Sicherung der Einlagen), in Kraft seit
+1. Sept. 2011 (AS 2011 3919; BBl 2010 3993).
+Fassung gemäss Ziff. I des BG vom 18. März 2011 (Sicherung der Einlagen), in Kraft seit
+1. Sept. 2011 (AS 2011 3919; BBl 2010 3993).
+
+952.0
+
+Bankengesetz
+
+satz 1 Buchstaben e–h oder des Konkurses nach den Artikeln 33–37g gewährleistet;
 b.146 einen Maximalbetrag von 6 Milliarden Franken für die gesamthaft ausstehenden Beitragsverpflichtungen vorsieht;
 c.
 
@@ -1857,23 +1906,6 @@ die gesicherten Einlagen von der Schutzmassnahme nicht betroffen sind.
 4 Die Frist nach Absatz 2 wird unterbrochen, wenn und solange die Anordnung einer
 
 Schutzmassnahme oder des Konkurses nicht vollstreckbar ist.
-144
-
-Fassung gemäss Ziff. I des BG vom 18. März 2011 (Sicherung der Einlagen), in Kraft seit
-1. Sept. 2011 (AS 2011 3919; BBl 2010 3993).
-145 Fassung gemäss Ziff. I des BG vom 18. März 2011 (Sicherung der Einlagen), in Kraft seit
-1. Sept. 2011 (AS 2011 3919; BBl 2010 3993).
-146 Fassung gemäss Ziff. I des BG vom 18. März 2011 (Sicherung der Einlagen), in Kraft seit
-1. Sept. 2011 (AS 2011 3919; BBl 2010 3993).
-147 Fassung gemäss Ziff. I des BG vom 18. März 2011 (Sicherung der Einlagen), in Kraft seit
-1. Sept. 2011 (AS 2011 3919; BBl 2010 3993).
-
-28
-
-952.0
-
-Bankengesetz
-
 Art. 37j148
 
 Abwicklung und Legalzession
@@ -1884,6 +1916,22 @@ oder Konkursliquidator zahlt den Einlegern die gesicherten Einlagen aus.
 2 Die gesicherten Einlagen werden unter Ausschluss jeglicher Verrechnung ausbe-
 
 zahlt.
+
+146
+
+Fassung gemäss Ziff. I des BG vom 18. März 2011 (Sicherung der Einlagen), in Kraft seit
+1. Sept. 2011 (AS 2011 3919; BBl 2010 3993).
+147 Fassung gemäss Ziff. I des BG vom 18. März 2011 (Sicherung der Einlagen), in Kraft seit
+1. Sept. 2011 (AS 2011 3919; BBl 2010 3993).
+148 Eingefügt durch Ziff. I des BG vom 18. März 2011 (Sicherung der Einlagen), in Kraft seit
+1. Sept. 2011 (AS 2011 3919; BBl 2010 3993).
+
+29
+
+952.0
+
+Banken und Sparkassen
+
 3 Den Einlegern steht gegenüber dem Träger der Einlagensicherung kein direkter
 
 Anspruch zu.
@@ -1919,23 +1967,6 @@ und der übernehmenden Bank.
 nachrichtenloser Vermögenswerte gegenüber Dritten.
 4 Der Bundesrat bestimmt, wann Vermögenswerte als nachrichtenlos gelten.
 
-148
-
-Eingefügt durch Ziff. I des BG vom 18. März 2011 (Sicherung der Einlagen), in Kraft seit
-1. Sept. 2011 (AS 2011 3919; BBl 2010 3993).
-149 Eingefügt durch Ziff. I des BG vom 18. März 2011 (Sicherung der Einlagen), in Kraft seit
-1. Sept. 2011 (AS 2011 3919; BBl 2010 3993).
-150 Eingefügt durch Ziff. I des BG vom 18. März 2011 (Sicherung der Einlagen), in Kraft seit
-1. Sept. 2011 (AS 2011 3919; BBl 2010 3993).
-151 Eingefügt durch Ziff. I des BG vom 22. März 2013 (Nachrichtenlose Vermögenswerte),
-in Kraft seit 1. Jan. 2015 (AS 2014 1267; BBl 2010 7495).
-
-29
-
-952.0
-
-Banken und Sparkassen
-
 Art. 37m152
 
 Liquidation
@@ -1949,6 +1980,22 @@ nachrichtenloser Vermögenswerte von höchstens 500 Franken kann ohne vorgängig
 4 Der Bundesrat regelt die Publikation und Liquidation nachrichtenloser Vermögens-
 
 werte.
+149
+
+Eingefügt durch Ziff. I des BG vom 18. März 2011 (Sicherung der Einlagen), in Kraft seit
+1. Sept. 2011 (AS 2011 3919; BBl 2010 3993).
+150 Eingefügt durch Ziff. I des BG vom 18. März 2011 (Sicherung der Einlagen), in Kraft seit
+1. Sept. 2011 (AS 2011 3919; BBl 2010 3993).
+151 Eingefügt durch Ziff. I des BG vom 22. März 2013 (Nachrichtenlose Vermögenswerte),
+in Kraft seit 1. Jan. 2015 (AS 2014 1267; BBl 2010 7495).
+152 Eingefügt durch Ziff. I des BG vom 22. März 2013 (Nachrichtenlose Vermögenswerte),
+in Kraft seit 1. Jan. 2015 (AS 2014 1267; BBl 2010 7495).
+
+30
+
+Bankengesetz
+
+952.0
 
 Vierzehnter Abschnitt: Verantwortlichkeits- und Strafbestimmungen
 Art. 38153
@@ -1966,36 +2013,7 @@ Art. 46158
 
 a.
 
-152
-153
-154
-155
-
-156
-157
-158
-
-30
-
 unbefugterweise Publikums- oder Spareinlagen entgegennimmt;
-
-Eingefügt durch Ziff. I des BG vom 22. März 2013 (Nachrichtenlose Vermögenswerte),
-in Kraft seit 1. Jan. 2015 (AS 2014 1267; BBl 2010 7495).
-Fassung gemäss Anhang Ziff. 15 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007,
-in Kraft seit 1. Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
-SR 220
-Fassung gemäss Anhang Ziff. 5 des BG vom 20. Juni 2014 (Bündelung der Aufsicht über
-Revisionsunternehmen und Prüfgesellschaften), in Kraft seit 1. Jan. 2015 (AS 2014 4073;
-BBl 2013 6857).
-SR 220
-Aufgehoben durch Ziff. I des BG vom 3. Okt. 2003, mit Wirkung seit 1. Juli 2004
-(AS 2004 2767; BBl 2002 8060).
-Fassung gemäss Anhang Ziff. 15 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007,
-in Kraft seit 1. Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
-
-Bankengesetz
-
-952.0
 
 b.
 
@@ -2007,11 +2025,42 @@ die Jahresrechnung oder eine Zwischenbilanz nicht nach Artikel 6 aufstellt
 und veröffentlicht.
 
 2 Wer fahrlässig handelt, wird mit Busse bis zu 250 000 Franken bestraft.
-3 Im Fall einer Wiederholung innert fünf Jahren nach der rechtskräftigen Verurtei-
+3 …159
 
-lung beträgt die Geldstrafe mindestens 45 Tagessätze.
-Art. 47159
+Art. 47160
 1 Mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe wird bestraft, wer vorsätzlich:
+
+153
+154
+155
+
+156
+157
+158
+159
+160
+
+Fassung gemäss Anhang Ziff. 15 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007,
+in Kraft seit 1. Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
+SR 220
+Fassung gemäss Anhang Ziff. 5 des BG vom 20. Juni 2014 (Bündelung der Aufsicht über
+Revisionsunternehmen und Prüfgesellschaften), in Kraft seit 1. Jan. 2015 (AS 2014 4073;
+BBl 2013 6857).
+SR 220
+Aufgehoben durch Ziff. I des BG vom 3. Okt. 2003, mit Wirkung seit 1. Juli 2004
+(AS 2004 2767; BBl 2002 8060).
+Fassung gemäss Anhang Ziff. 15 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007,
+in Kraft seit 1. Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
+Aufgehoben durch Anhang Ziff. 10 des Finanzmarktinfrastrukturgesetzes vom
+19. Juni 2015, mit Wirkung seit 1. Jan. 2016 (AS 2015 5339; BBl 2014 7483).
+Fassung gemäss Anhang Ziff. 15 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007,
+in Kraft seit 1. Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
+
+31
+
+952.0
+
+Banken und Sparkassen
 
 a.
 
@@ -2022,13 +2071,11 @@ b.
 
 zu einer solchen Verletzung des Berufsgeheimnisses zu verleiten sucht;
 
-c.160 ein ihm nach Buchstabe a offenbartes Geheimnis weiteren Personen offenbart oder für sich oder einen anderen ausnützt.
+c.161 ein ihm nach Buchstabe a offenbartes Geheimnis weiteren Personen offenbart oder für sich oder einen anderen ausnützt.
 1bis Mit Freiheitsstrafe bis zu fünf Jahren oder Geldstrafe wird bestraft, wer sich oder
-einem anderen durch eine Handlung nach Absatz 1 Buchstabe a oder c einen Vermögensvorteil verschafft.161
+einem anderen durch eine Handlung nach Absatz 1 Buchstabe a oder c einen Vermögensvorteil verschafft.162
 2 Wer fahrlässig handelt, wird mit Busse bis zu 250 000 Franken bestraft.
-3 Im Fall einer Wiederholung innert fünf Jahren nach der rechtskräftigen Verurtei-
-
-lung beträgt die Geldstrafe mindestens 45 Tagessätze.
+3 …163
 4 Die Verletzung des Berufsgeheimnisses ist auch nach Beendigung des amtlichen
 
 oder dienstlichen Verhältnisses oder der Berufsausübung strafbar.
@@ -2037,30 +2084,22 @@ oder dienstlichen Verhältnisses oder der Berufsausübung strafbar.
 Zeugnispflicht und über die Auskunftspflicht gegenüber einer Behörde.
 6 Verfolgung und Beurteilung der Handlungen nach dieser Bestimmung obliegen
 
-den Kantonen. Die allgemeinen Bestimmungen des Strafgesetzbuches162 kommen
+den Kantonen. Die allgemeinen Bestimmungen des Strafgesetzbuches164 kommen
 zur Anwendung.
-
-159
-
-Fassung gemäss Anhang Ziff. 15 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007,
-in Kraft seit 1. Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
-160 Eingefügt durch Ziff. I 2 des BG vom 12. Dez. 2014 über die Ausweitung der Strafbarkeit
-der Verletzung des Berufsgeheimnisses, in Kraft seit 1. Juli 2015 (AS 2015 1535;
-BBl 2014 6231 6241).
-161 Eingefügt durch Ziff. I 2 des BG vom 12. Dez. 2014 über die Ausweitung der Strafbarkeit
-der Verletzung des Berufsgeheimnisses, in Kraft seit 1. Juli 2015 (AS 2015 1535;
-BBl 2014 6231 6241).
-162 SR 311.0
-
-31
-
-952.0
-
-Banken und Sparkassen
-
-Art. 48163
-Art. 49164
+Art. 48165
+Art. 49166
 1 Mit Busse bis zu 500 000 Franken wird bestraft, wer vorsätzlich:
+
+161
+
+162
+
+163
+164
+165
+166
+
+32
 
 a.
 
@@ -2076,47 +2115,34 @@ c.
 
 für die Entgegennahme von Spar- und Publikumseinlagen wirbt, ohne über
 die gesetzlich erforderliche Bewilligung zu verfügen.
-
-2 Wer fahrlässig handelt, wird mit Busse bis zu 150 000 Franken bestraft.
-3 Im Fall einer Wiederholung innert fünf Jahren nach der rechtskräftigen Verurtei-
-
-lung beträgt die Busse mindestens 10 000 Franken.
-Art. 50165
-Art 50bis 166
-Art. 51167
-Art. 51bis 168
-
-163
-164
-165
-166
-
-167
-168
-
-32
-
+Eingefügt durch Ziff. I 2 des BG vom 12. Dez. 2014 über die Ausweitung der Strafbarkeit
+der Verletzung des Berufsgeheimnisses, in Kraft seit 1. Juli 2015 (AS 2015 1535;
+BBl 2014 6231 6241).
+Eingefügt durch Ziff. I 2 des BG vom 12. Dez. 2014 über die Ausweitung der Strafbarkeit
+der Verletzung des Berufsgeheimnisses, in Kraft seit 1. Juli 2015 (AS 2015 1535;
+BBl 2014 6231 6241).
+Aufgehoben durch Anhang Ziff. 10 des Finanzmarktinfrastrukturgesetzes vom 19. Juni
+2015, mit Wirkung seit 1. Jan. 2016 (AS 2015 5339; BBl 2014 7483).
+SR 311.0
 Aufgehoben durch Anhang Ziff. 15 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007,
 mit Wirkung seit 1. Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
 Fassung gemäss Anhang Ziff. 15 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007,
 in Kraft seit 1. Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
-Aufgehoben durch Anhang Ziff. 15 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007,
-mit Wirkung seit 1. Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
-Eingefügt durch Ziff. 22 des Anhangs zum VStrR, in Kraft seit 1. Jan. 1975
-(AS 1974 1857; BBl 1971 I 993). Aufgehoben durch Anhang Ziff. 15 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007, mit Wirkung seit 1. Jan. 2009
-(AS 2008 5207 5205; BBl 2006 2829).
-Aufgehoben durch Anhang Ziff. 15 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007,
-mit Wirkung seit 1. Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
-Eingefügt durch Ziff. I des BG vom 11. März 1971 (AS 1971 808; BBl 1970 I 1144).
-Aufgehoben durch Anhang Ziff. 15 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007,
-mit Wirkung seit 1. Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
 
 Bankengesetz
 
 952.0
 
+2 Wer fahrlässig handelt, wird mit Busse bis zu 150 000 Franken bestraft.
+3 …167
+
+Art. 50168
+Art 50bis 169
+Art. 51170
+Art. 51bis 171
+
 Fünfzehnter Abschnitt: Übergangs- und Schlussbestimmungen
-Art. 52169
+Art. 52172
 Der Bundesrat hat spätestens 3 Jahre nach Inkrafttreten des fünften und sechsten
 Abschnitts der Änderung vom 30. September 2011 und danach jeweils innert
 2 Jahren die Bestimmungen im Hinblick auf die Vergleichbarkeit und den Grad der
@@ -2126,60 +2152,100 @@ Anpassungsbedarf auf Gesetzes- und Verordnungsstufe auf.
 Art. 53
 1 Mit dem Inkrafttreten dieses Gesetzes werden aufgehoben:
 
-a.170 die kantonalen Bestimmungen über Banken; vorbehalten bleiben die Bestimmungen über Kantonalbanken, die Bestimmungen über den gewerbsmässigen Wertpapierhandel sowie die Bestimmungen über die Überwachung der
+a.173 die kantonalen Bestimmungen über Banken; vorbehalten bleiben die Bestimmungen über Kantonalbanken, die Bestimmungen über den gewerbsmässigen Wertpapierhandel sowie die Bestimmungen über die Überwachung der
 Einhaltung kantonalrechtlicher Vorschriften gegen Missbräuche im Zinswesen;
+167
+168
+169
+
+170
+171
+
+172
+173
+
+Aufgehoben durch Anhang Ziff. 10 des Finanzmarktinfrastrukturgesetzes vom 19. Juni
+2015, mit Wirkung seit 1. Jan. 2016 (AS 2015 5339; BBl 2014 7483).
+Aufgehoben durch Anhang Ziff. 15 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007,
+mit Wirkung seit 1. Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
+Eingefügt durch Ziff. 22 des Anhangs zum VStrR (AS 1974 1857; BBl 1971 I 993).
+Aufgehoben durch Anhang Ziff. 15 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007,
+mit Wirkung seit 1. Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
+Aufgehoben durch Anhang Ziff. 15 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007,
+mit Wirkung seit 1. Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
+Eingefügt durch Ziff. I des BG vom 11. März 1971 (AS 1971 808; BBl 1970 I 1144).
+Aufgehoben durch Anhang Ziff. 15 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007,
+mit Wirkung seit 1. Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
+Fassung gemäss Ziff. I des BG vom 30. Sept. 2011 (Stärkung der Stabilität im Finanzsektor), in Kraft seit 1. März 2012 (AS 2012 811; BBl 2011 4717).
+Fassung gemäss Anhang Ziff. 17 des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
+(AS 1995 1227; BBl 1991 III 1).
+
+33
+
+952.0
 b.
 
-Artikel 57 des Schlusstitels zum Zivilgesetzbuch171.
+Banken und Sparkassen
+
+Artikel 57 des Schlusstitels zum Zivilgesetzbuch174.
 
 2 Bisherige kantonale Bestimmungen über ein gesetzliches Pfandrecht zugunsten
 
 von Spareinlagen, die nicht innert drei Jahren nach Inkrafttreten dieses Gesetzes
 durch neue Vorschriften gemäss den Artikeln 15 und 16 ersetzt sind, fallen dahin.
-Art. 54172
-Art. 55173
+Art. 54175
+Art. 55176
 Art. 56
 Der Bundesrat bestimmt den Zeitpunkt des Inkrafttretens dieses Gesetzes und erlässt
 die zum Vollzug nötigen Vorschriften.
-Datum des Inkrafttretens: 1. März 1935174
+Datum des Inkrafttretens: 1. März 1935177
 
-169
-170
-171
-172
-173
-174
-
-Fassung gemäss Ziff. I des BG vom 30. Sept. 2011 (Stärkung der Stabilität im Finanzsektor), in Kraft seit 1. März 2012 (AS 2012 811; BBl 2011 4717).
-Fassung gemäss Anhang Ziff. 17 des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
-(AS 1995 1227; BBl 1991 III 1).
-SR 210
-Aufgehoben durch Anhang Ziff. 17 des BG vom 16. Dez. 1994 (AS 1995 1227;
-BBl 1991 III 1).
-Aufgehoben durch Ziff. I des BG vom 11. März 1971 (AS 1971 808; BBl 1970 I 1144).
-BRB vom 26. Febr. 1935
-
-33
-
-952.0
-
-Banken und Sparkassen
-
-Schlussbestimmungen der Änderung vom 11. März 1971175
-1 Banken und Finanzgesellschaften, die vor Inkrafttreten des Gesetzes176 gegründet
+Schlussbestimmungen der Änderung vom 11. März 1971178
+1 Banken und Finanzgesellschaften, die vor Inkrafttreten des Gesetzes179 gegründet
 worden sind, brauchen keine neue Bewilligung zum Geschäftsbetrieb einzuholen.
 2 Finanzgesellschaften, die neu dem Gesetz unterstehen, haben sich innert drei
-Monaten seit dessen Inkrafttreten177 bei der Bankenkommission zu melden.
+Monaten seit dessen Inkrafttreten180 bei der Bankenkommission zu melden.
 3 Banken und Finanzgesellschaften haben sich innert zwei Jahren seit Inkrafttreten
 
-des Gesetzes178 den Vorschriften von Artikel 3 Absatz 2 Buchstaben a, c und d
-sowie von Artikel 3bis Absatz 1 Buchstabe c179 anzupassen. Erfolgt die Anpassung
+des Gesetzes181 den Vorschriften von Artikel 3 Absatz 2 Buchstaben a, c und d
+sowie von Artikel 3bis Absatz 1 Buchstabe c182 anzupassen. Erfolgt die Anpassung
 nicht fristgemäss, kann die Bewilligung entzogen werden.
 4 Um den Besonderheiten von Finanzgesellschaften und Kreditkassen mit Wartezeit
 
 Rechnung zu tragen, wird der Bundesrat ermächtigt, Sondervorschriften zu erlassen.
 
-Schlussbestimmungen der Änderung vom 18. März 1994180
+174
+175
+176
+177
+178
+179
+180
+181
+182
+
+34
+
+SR 210
+Aufgehoben durch Anhang Ziff. 17 des BG vom 16. Dez. 1994, mit Wirkung seit
+1. Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
+Aufgehoben durch Ziff. I des BG vom 11. März 1971, mit Wirkung seit 1. Juli 1971
+(AS 1971 808 824 Art. 1; BBl 1970 I 1144).
+BRB vom 26. Febr. 1935
+AS 1971 808; BBl 1970 I 1144
+Das Gesetz ist am 1. Juli 1971 in Kraft getreten (Art. 1 des BRB vom 24. Juni 1971 –
+AS 1971 824 Art. 1).
+Das Gesetz ist am 1. Juli 1971 in Kraft getreten (Art. 1 des BRB vom 24. Juni 1971 –
+AS 1971 824 Art. 1).
+Das Gesetz ist am 1. Juli 1971 in Kraft getreten (Art. 1 des BRB vom 24. Juni 1971 –
+AS 1971 824 Art. 1).
+Diese Bestimmung ist aufgehoben.
+
+Bankengesetz
+
+952.0
+
+Schlussbestimmungen der Änderung vom 18. März 1994183
 1 Natürliche
 
 und juristische Personen, die bei Inkrafttreten der Änderung vom
@@ -2196,37 +2262,11 @@ schriften nach den Artikeln 3 Absatz 2 Buchstaben cbis und d sowie 4 Absatz 2bis
 erfüllen.
 4 Die Kantone haben innert drei Jahren nach Inkrafttreten dieser Änderung die Ein-
 
-haltung der Vorschriften der Artikel 3a181 Absatz 1 und 18 Absatz 1 sicherzustellen.
+haltung der Vorschriften der Artikel 3a184 Absatz 1 und 18 Absatz 1 sicherzustellen.
 Wird die Aufsicht gemäss Artikel 3a Absatz 2 vor Ablauf dieser Frist der Bankenkommission übertragen, so muss die Vorschrift nach Artikel 18 Absatz 1 bereits bei
 der Übertragung eingehalten werden.
 5 Jede natürliche oder juristische Person, welche bei Inkrafttreten dieser Änderung
 an einer Bank eine qualifizierte Beteiligung nach Artikel 3 Absatz 2 Buchstabe cbis
-
-175
-176
-177
-178
-179
-180
-181
-
-34
-
-AS 1971 808; BBl 1970 I 1144
-Das Gesetz ist am 1. Juli 1971 in Kraft getreten (Art. 1 des BRB vom 24. Juni 1971 –
-AS 1971 824 Art. 1).
-Das Gesetz ist am 1. Juli 1971 in Kraft getreten (Art. 1 des BRB vom 24. Juni 1971 –
-AS 1971 824 Art. 1).
-Das Gesetz ist am 1. Juli 1971 in Kraft getreten (Art. 1 des BRB vom 24. Juni 1971 –
-AS 1971 824 Art. 1).
-Diese Bestimmung ist aufgehoben.
-AS 1995 246; BBl 1993 I 805
-Diese Bestimmung hat heute eine neue Fassung.
-
-Bankengesetz
-
-952.0
-
 hält, hat diese der Bankenkommission spätestens ein Jahr nach Inkrafttreten dieser
 Änderung zu melden.
 6 Die Banken haben der Bankenkommission die erste jährliche Meldung nach Arti-
@@ -2237,7 +2277,7 @@ kel 3 Absatz 6 spätestens ein Jahr nach Inkrafttreten dieser Änderung zu ersta
 innert drei Monaten nach Inkrafttreten dieser Änderung alle im Ausland errichteten
 Tochtergesellschaften, Zweigniederlassungen, Agenturen und Vertretungen zu melden.
 
-Schlussbestimmungen der Änderung vom 22. April 1999182
+Schlussbestimmungen der Änderung vom 22. April 1999185
 1 Bei den Kantonalbanken, die im Zeitpunkt des Inkrafttretens dieses Gesetzes der
 
 vollständigen Aufsicht der Bankenkommission unterstellt sind, gilt die Bewilligung
@@ -2247,11 +2287,25 @@ nach Artikel 3 als erteilt.
 mehr als einem Drittel der Stimmen nach Artikel 3a nicht vorausgesetzt, sofern die
 Staatsgarantie und die Ausübung des Stimmrechts durch den Kanton nicht geändert
 werden sowie sichergestellt bleibt, dass wichtige Beschlüsse nicht ohne die Zustimmung des Kantons gefasst werden können.
+183
+184
+185
+
+AS 1995 246; BBl 1993 I 805
+Diese Bestimmung hat heute eine neue Fassung.
+AS 1999 2405; BBl 1998 3847
+
+35
+
+952.0
+
+Banken und Sparkassen
+
 3 Für die Kantonalbank des Kantons Genf wird die Kapitalbeteiligung der Gemein-
 
 den der Beteiligung des Kantons nach Artikel 3a gleichgestellt, sofern die bestehende Kapitalbeteiligung durch den Kanton nicht reduziert wird.
 
-Schlussbestimmungen der Änderung vom 3. Oktober 2003183
+Schlussbestimmungen der Änderung vom 3. Oktober 2003186
 1 Die Selbstregulierung ist innert eines Jahres nach Inkrafttreten dieser Änderung der
 
 Bankenkommission zur Genehmigung einzureichen.
@@ -2260,7 +2314,7 @@ Bankenkommission zur Genehmigung einzureichen.
 einer Bank, so ist für die Liquidation sowie eine Banken- oder Nachlassstundung das
 bisherige Recht massgebend.
 
-Schlussbestimmungen der Änderung vom 17. Dezember 2004184
+Schlussbestimmungen der Änderung vom 17. Dezember 2004187
 1 Wer von der Schweiz aus tatsächlich eine Finanzgruppe oder ein Finanzkonglome-
 
 rat leitet, ohne in der Schweiz eine Bank zu führen, hat sich innert drei Monaten
@@ -2268,38 +2322,27 @@ nach Inkrafttreten dieser Änderung bei der Bankenkommission zu melden.
 2 Bestehende Finanzgruppen und Finanzkonglomerate haben sich innert zwei Jahren
 
 nach Inkrafttreten dieser Änderung den neuen Vorschriften anzupassen.
-
-182
-183
-184
-
-AS 1999 2405; BBl 1998 3847
-AS 2004 2767; BBl 2002 8060
-AS 2005 5269; BBl 2003 3789
-
-35
-
-952.0
-
-Banken und Sparkassen
-
 3 Die
 
 Bankenkommission kann diese Fristen auf rechtzeitiges und begründetes
 Gesuch hin verlängern.
 
-Übergangsbestimmung zur Änderung vom 30. September 2011185
+Übergangsbestimmung zur Änderung vom 30. September 2011188
 Die erstmalige Verabschiedung der Regelungen nach Artikel 10 Absatz 4 ist der
 Bundesversammlung zur Genehmigung zu unterbreiten.
 
-Übergangsbestimmung zur Änderung vom 22. März 2013186
+Übergangsbestimmung zur Änderung vom 22. März 2013189
 Für Vermögenswerte, die bei Inkrafttreten der Änderung vom 22. März 2013 seit
 über 50 Jahren nachrichtenlos sind, läuft eine Publikationsfrist von 5 Jahren.
 
-185
 186
+187
+188
+189
 
 36
 
+AS 2004 2767; BBl 2002 8060
+AS 2005 5269; BBl 2003 3789
 AS 2012 811; BBl 2011 4717
 AS 2014 1267; BBl 2010 7495
