@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "661.312.21"
 title: "Verordnung über die Besteuerung nach dem Aufwand"
 lang: "fr"
-version: "2001-01-01"
-source: "https://www.lexfind.ch/tolv/109612/fr"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/109618/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20569"
 format: "pdf"
 ---
@@ -15,74 +15,59 @@ format: "pdf"
 
 Ordonnance
 sur l'imposition d'après la dépense (OID)
-du 18.10.2000 (état au 01.01.2001)
+du 18.10.2000 (état au 01.01.2016)
 
 Le Conseil-exécutif du canton de Berne,
 vu l'article 74, lettre a de la loi du 21 mai 2000 sur les impôts (LI) 1),
 sur proposition de la Direction des finances,
 arrête:
-Art. 1
-Base de calcul
-1
-L'impôt d'après la dépense se calcule en fonction des frais occasionnés,
-pendant la période d'évaluation, par le train de vie de la personne contribuable
-et des personnes vivant à sa charge en Suisse. Il se fonde au minimum:
-a
+Art. 1 *
 
-sur le quintuple du loyer ou de la valeur locative du logement de toute
-personne contribuable ayant son propre ménage,
-b
-sur le double du prix de la pension pour le logement et la nourriture pour
-les autres personnes contribuables et
-c
-sur l'impôt sur la fortune sur la base des valeurs officielles des immeubles
-bernois.
-2
-S'il résulte un impôt plus élevé du calcul de contrôle (art. 16, al. 3, lit. a à f
-LI2)), cet impôt prévaut.
+…
+
 Art. 2
 Calcul de contrôle
 1
-Sont déductibles lors du calcul de contrôle selon l'article 16, alinéa 3, lettres a
-à f LI3):
+Sont déductibles lors du calcul de contrôle selon l'article 16, alinéa 8, lettres a
+à f LI2): *
 a
-b
-
-1)
 
 les frais d'entretien d'immeubles conformément à l'ordonnance du 12
 novembre 1980 concernant la défalcation des frais d'entretien,
-d'exploitation et de gérance d'immeubles (OFI)4) et
+d'exploitation et de gérance d'immeubles (OFI)3) et
+b
 les frais d'administration usuelle de biens meubles, pour autant que leur
 rendement soit imposé.
-
-RSB 661.11
-RSB 661.11
-3)
-RSB 661.11
-4)
-RSB 661.312.51
-* Tableaux des modifications à la fin du document
-00-94
-2)
-
 2
-
-661.312.21
-
-2
-
 Nulle autre déduction, en particulier pour les intérêts passifs, les rentes et les
 charges durables, n'est admise.
 Art. 3
 Calcul
 1
 Les revenus de la personne contribuable qui ne sont pas énumérés à l'article
-16, alinéa 3, lettres a à f LI 1) ne sont pas pris en compte pour la détermination
-du taux d'imposition.
+16, alinéa 8, lettres a à f LI 4) ne sont pas pris en compte pour la détermination
+du taux d'imposition. *
 2
 
-Les déductions sociales (art. 40 et 64 LI2)) ne sont pas admises.
+1)
+
+Les déductions sociales (art. 40 et 64 LI5)) ne sont pas admises.
+
+RSB 661.11
+RSB 661.11
+3)
+RSB 661.312.51
+4)
+RSB 661.11
+5)
+RSB 661.11
+* Tableaux des modifications à la fin du document
+00-94
+2)
+
+661.312.21
+
+2
 
 Art. 4
 Modification de l'imposition à forfait
@@ -90,10 +75,10 @@ Modification de l'imposition à forfait
 Si des revenus provenant d'un Etat ne sont exonérés des impôts de cet Etat
 que si la Suisse les impose seuls ou avec d'autres revenus au taux applicable
 au revenu global, la personne contribuable doit acquitter l'impôt, non seulement
-sur les revenus énumérés à l'article 16, alinéa 3, lettres a à f LI 3), mais aussi sur
-tous les éléments de revenu provenant de l'Etat-source qui ont été attribués à la
-Suisse en vertu de la convention de double imposition correspondante. L'article
-2 s'applique.
+sur les revenus énumérés à l'article 16, alinéa 8, lettres a à f LI 6), mais aussi
+sur tous les éléments de revenu provenant de l'Etat-source qui ont été attribués
+à la Suisse en vertu de la convention de double imposition correspondante.
+L'article 2 s'applique. *
 2
 
 L'impôt perçu sur ces revenus se calcule au taux fixe de deux pour cent.
@@ -108,14 +93,17 @@ Entrée en vigueur
 1
 La présente ordonnance entre en vigueur le 1er janvier 2001.
 
+T1 Disposition transitoire de la modification du 16.09.2015 *
+Art. T1-1 *
+1
+L’article 1 s’applique jusqu’à l’année fiscale 2020 comprise aux personnes qui
+n’ont pas la nationalité suisse et qui sont déjà imposées d’après la dépense au
+1er janvier 2016.
+
 Berne, le 18 octobre 2000
 
-1)
-2)
-3)
+6)
 
-RSB 661.11
-RSB 661.11
 RSB 661.11
 
 Au nom du Conseil-exécutif,
@@ -129,10 +117,22 @@ le chancelier: Nuspliger
 Tableau des modifications par date de décision
 Décision
 18.10.2000
+16.09.2015
+16.09.2015
+16.09.2015
+16.09.2015
+16.09.2015
+16.09.2015
 
 Entrée en
 vigueur
 01.01.2001
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 
 Elément
 
@@ -141,14 +141,32 @@ Modification
 Référence ROB
 
 Texte législatif
+Art. 1
+Art. 2 al. 1
+Art. 3 al. 1
+Art. 4 al. 1
+Titre T1
+Art. T1-1
 
 première version
+abrogé
+modifié
+modifié
+modifié
+introduit
+introduit
 
 00-94
-
-4
+15-66
+15-66
+15-66
+15-66
+15-66
+15-66
 
 661.312.21
+
+4
 
 Tableau des modifications par disposition
 Elément
@@ -156,17 +174,47 @@ Elément
 Décision
 
 Texte législatif
+Art. 1
+Art. 2 al. 1
+Art. 3 al. 1
+Art. 4 al. 1
+Titre T1
+Art. T1-1
 
 18.10.2000
+16.09.2015
+16.09.2015
+16.09.2015
+16.09.2015
+16.09.2015
+16.09.2015
 
 Entrée en
 vigueur
 01.01.2001
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 
 Modification
 
 Référence ROB
 
 première version
+abrogé
+modifié
+modifié
+modifié
+introduit
+introduit
 
 00-94
+15-66
+15-66
+15-66
+15-66
+15-66
+15-66
