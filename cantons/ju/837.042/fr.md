@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "837.042"
 title: "Ordonnance concernant la commission de coordination des mesures cantonales en faveur des demandeurs d'emploi"
 lang: "fr"
-version: "2009-04-28"
-source: "https://www.lexfind.ch/tolv/45810/fr"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/45813/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8557"
 format: "pdf"
 ---
@@ -29,9 +29,9 @@ Article premier 1 La commission chargée de coordonner les mesures
 d’insertion (ci-après : "la commission") veille à assurer la bonne
 collaboration entre les départements, les collectivités et les autres
 institutions publiques ou privées.
-2
+2 Elle
 
-Elle veille en particulier à assurer la coordination entre les mesures
+veille en particulier à assurer la coordination entre les mesures
 prévues en faveur des demandeurs d'emploi et les mesures d'insertion
 découlant de la loi sur l'action sociale3).
 Terminologie
@@ -41,19 +41,15 @@ aux femmes et aux hommes.
 
 Composition
 
-1
-Art. 3
-La commission comporte treize membres, dont quatre
-représentants du Service des arts et métiers et du travail, trois
-représentants des communes, un représentant du Service de l’action
-sociale, un représentant des Services sociaux régionaux, un représentant
-de Caritas, deux représentants de l’Office cantonal AI et un représentant
-de la Caisse nationale suisse d'assurance en cas d'accidents (SUVA).5)
-2
+Art. 3 1 La commission comporte quatorze membres, dont quatre
+représentants du Service de l'économie et de l'emploi, trois représentants
+des communes, deux représentants du Service de l’action sociale, un
+représentant des Services sociaux régionaux, un représentant de Caritas,
+deux représentants de l’Office cantonal AI et un représentant de la Caisse
+nationale suisse d'assurance en cas d'accidents (SUVA).5)6)
+2 Le Gouvernement nomme les membres de la commission.
 
 Organisation
-
-Le Gouvernement nomme les membres de la commission.
 
 Art. 4 1 La commission désigne son président, en principe parmi les
 membres issus du Service des arts et métiers et du travail.
@@ -62,13 +58,10 @@ membres issus du Service des arts et métiers et du travail.
 
 837.042
 
-2
+2 Le secrétariat de la commission est assumé par le Service des arts et
 
-Le secrétariat de la commission est assumé par le Service des arts et
 métiers et du travail.
-3
-
-La commission peut s’adjoindre les services d’experts.
+3 La commission peut s’adjoindre les services d’experts.
 
 Séances
 
@@ -97,7 +90,7 @@ commissions cantonales4).
 Entrée en
 vigueur
 
-Art. 9 La présente ordonnance entre en vigueur le 1er avril 2002.
+Art. 9 La présente ordonnance entre en vigueur le 1 er avril 2002.
 Delémont, le 26 mars 2002
 
 AU NOM DU GOUVERNEMENT DE LA
@@ -111,11 +104,15 @@ Le chancelier : Sigismond Jacquod
 4)
 5)
 
+6)
+
 RSJU 837.04
 RSJU 837.041
 RSJU 850.1
 RSJU 172.356
 Nouvelle teneur selon le ch. l de l'ordonnance du 16 septembre 2003. Nouvelle teneur
 selon le ch. l de l'ordonnance du 28 avril 2009
+Nouvelle teneur selon le ch. l de l'ordonnance du 27 octobre 2015, en vigueur depuis le
+1er janvier 2016
 
 2
