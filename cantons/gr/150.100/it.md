@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "150.100"
 title: "Gesetz über die politischen Rechte im Kanton Graubünden"
 lang: "it"
-version: "2012-08-01"
-source: "https://www.lexfind.ch/tolv/50438/it"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/50440/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9525"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 150.100
 
 Legge sui diritti politici nel Cantone dei Grigioni (LDPC)
-del 17 giugno 2005 (stato 1 agosto 2012)
+del 17 giugno 2005 (stato 1 gennaio 2016)
 
 Il Gran Consiglio del Cantone dei Grigioni 1),
 visti l'art. 9 cpv. 3, l'art. 21 cpv. 2 e 3 e l'art. 31 cpv. 1 della Costituzione cantonale2);
@@ -25,12 +25,10 @@ Art. 1
 Campo di applicazione
 1
 La legge disciplina:
-a)
-le elezioni e votazioni in affari cantonali, distrettuali e di circolo, nonché l'ele zione dei presidenti delle corporazioni regionali;
+a) * le elezioni e votazioni in affari cantonali e regionali, nonché le elezioni dei tribunali distrettuali;
 b)
 l'esercizio del diritto di referendum e di iniziativa in affari cantonali;
-c)
-l'esercizio del diritto di iniziativa in affari di circolo e comunali.
+c) * l'esercizio del diritto di iniziativa in affari regionali e comunali.
 2
 La legge è applicabile alle votazioni federali e alle elezioni del Consiglio nazionale, nonché all'esercizio del diritto di referendum e di iniziativa in affari federali, nella
 misura in cui il diritto federale lasci ai Cantoni la facoltà di regolare la procedura.
@@ -55,12 +53,12 @@ Art. 2
 Concetti
 1
 Sono elezioni cantonali le elezioni del Governo e del Consiglio degli Stati; sono
-elezioni di circolo le elezioni dei membri del Gran Consiglio, delle altre autorità e
-degli altri impiegati di circolo eletti dal Popolo.
+elezioni regionali le elezioni dei membri del Gran Consiglio nei circondari elettorali
+conformemente alla legge sul Gran Consiglio. *
 2
 Sono elezioni distrettuali le elezioni dei membri dei tribunali distrettuali.
 3
-Sono elezioni regionali le elezioni dei presidenti delle corporazioni regionali.
+…*
 
 1.2. DIRITTO DI VOTO E DI ELEZIONE
 Art. 3
@@ -124,20 +122,17 @@ VOTAZIONI
 Art. 8
 Luogo, giorno e tipo di votazione
 1
-Le elezioni e votazioni federali e cantonali, le elezioni dei tribunali distrettuali e
-del presidente della corporazione regionale hanno luogo nel comune lo stesso giorno
-con voto alle urne.
+Le elezioni e votazioni federali e cantonali, nonché le elezioni dei tribunali distrettuali hanno luogo nel comune lo stesso giorno con voto alle urne. *
 2
-Le elezioni e votazioni in affari di circolo hanno luogo nel comune lo stesso giorno
-o nell'assemblea di circolo.
+Le elezioni e votazioni in affari regionali hanno luogo nel comune lo stesso gior no. *
 Art. 9
 
 Ufficio elettorale
 1. Organizzazione
 1
-La sovrastanza comunale, nel caso di assemblee di circolo il consiglio di circolo,
-costituisce un ufficio elettorale di almeno due membri aventi diritto di voto e ne designa il presidente e l'attuario. La sovrastanza comunale può costituirsi essa stessa in
-ufficio elettorale.
+La sovrastanza comunale costituisce un ufficio elettorale di almeno due membri
+aventi diritto di voto e ne designa il presidente e l'attuario. La sovrastanza comunale
+può costituirsi essa stessa in ufficio elettorale. *
 2
 L'ufficio elettorale deve essere dotato di un numero sufficiente di persone aventi diritto di voto quali scrutatori.
 Art. 10
@@ -147,14 +142,13 @@ Ogni persona avente diritto di voto è tenuta ad accettare la funzione di membro
 presidente o di attuario dell'ufficio elettorale o di scrutatore e di esercitare questa
 funzione, salvo che ne sia impedito da motivi importanti come malattia, anzianità o
 assenza.
+2
+Chiunque senza motivo importante rifiuti di accettare o di esercitare la funzione,
+può essere punito dalla sovrastanza comunale con una multa da 50 a 400 franchi. *
 
 3
 
 150.100
-2
-
-Chiunque senza motivo importante rifiuti di accettare o di esercitare la funzione,
-può essere punito dalla sovrastanza comunale rispettivamente dal consiglio di circolo con una multa da 50 a 400 franchi.
 Art. 11
 3. Incompatibilità
 1
@@ -183,44 +177,33 @@ Art. 15
 Indizione, comunicazione
 1
 Le elezioni e le votazioni vengono indette:
-a)
-dal Governo: le elezioni del Governo e del Consiglio degli Stati incluse le ele zioni suppletive, le elezioni dei tribunali distrettuali e di circolo (elezioni del
-Gran Consiglio e elezioni del presidente e del supplente), nonché le votazioni
-in affari cantonali;
-b)
-dalla commissione amministrativa: le elezioni suppletive nel distretto e le votazioni in affari relativi ai tribunali distrettuali;
-c)
-dal consiglio di circolo: le rimanenti elezioni di circolo e le elezioni suppletive
-nel circolo, nonché le votazioni in affari di circolo;
-d)
-dall'organo della corporazione competente: l'elezione e l'elezione suppletiva
-dei presidenti delle corporazioni regionali.
+a) * dal Governo: le elezioni del Governo e del Consiglio degli Stati incluse le ele zioni suppletive, le elezioni dei tribunali distrettuali e del Gran Consiglio,
+nonché le votazioni in affari cantonali;
+b) * dalla commissione amministrativa: le elezioni suppletive nel distretto;
+c) * dal comitato regionale: le votazioni in affari regionali.
+d) * …
 2
 L'autorità che indice le elezioni o le votazioni rende pubblicamente nota la data
 dell'elezione o della votazione ed emana le direttive necessarie per lo svolgimento.
-
-4
-
-150.100
 Art. 16
 
 Date delle elezioni
 1. Rinnovo delle nomine
 1
 Il rinnovo delle nomine ha luogo nelle seguenti date:
-a) * le elezioni del Governo e di circolo (elezioni del Gran Consiglio ed elezione
-del presidente di circolo, nonché del supplente) per il periodo di carica a partire dal 1° gennaio dell'anno seguente per il Governo, dal primo giorno della
-sessione di agosto per il Gran Consiglio e dal 1° agosto dell'anno in corso per
-le presidenze dei circoli contemporaneamente di regola a maggio o giugno;
+a) * le elezioni del Governo e del Gran Consiglio per il periodo di carica a partire
+dal 1° gennaio dell'anno seguente per il Governo, dal primo giorno della ses sione di agosto per il Gran Consiglio contemporaneamente di regola a maggio
+o giugno;
+4
+
+150.100
 b)
+
 le elezioni dei tribunali distrettuali di regola nei mesi di marzo, aprile, maggio
 o giugno per il periodo di carica a partire dal 1° gennaio dell'anno seguente;
-c)
-le elezioni del Consiglio degli Stati contemporaneamente alle elezioni del
-Consiglio nazionale e per lo stesso periodo di carica di regola la penultima domenica di ottobre;
-d)
-l'elezione dei presidenti delle corporazioni regionali di regola sei mesi prima
-dello scadere del periodo di carica.
+c) * le elezioni del Consiglio degli Stati contemporaneamente alle elezioni del
+Consiglio nazionale e per lo stesso periodo di carica di regola la penultima domenica di ottobre.
+d) * …
 Art. 17
 2. Elezioni suppletive
 1
@@ -242,9 +225,6 @@ Eccezioni
 Per ragioni importanti il Governo può decretare nel singolo caso deroghe ai termini
 suddetti.
 
-5
-
-150.100
 2.2.A ELEZIONE TACITA DEI MEMBRI DEI TRIBUNALI
 DISTRETTUALI *
 Art. 19a *
@@ -264,10 +244,15 @@ luogo entro il quattordicesimo lunedì precedente il giorno dell'elezione.
 Questo contiene segnatamente:
 a)
 il luogo e il termine per l'inoltro di proposte di candidatura;
+5
+
+150.100
 b)
-la data di un eventuale secondo turno elettorale;
 c)
+
+la data di un eventuale secondo turno elettorale;
 il luogo e il termine per l'inoltro di proposte di candidatura per un secondo turno elettorale.
+
 Art. 19c *
 
 2. Procedura di annuncio
@@ -294,10 +279,6 @@ essere ritirata.
 3
 I firmatari devono designare una persona quale rappresentante della proposta di
 candidatura e una quale suo supplente. Se vi rinunciano, il primo firmatario è considerato il rappresentante, il secondo il suo supplente.
-
-6
-
-150.100
 Art. 19e *
 c) Inoltro
 1
@@ -317,6 +298,9 @@ Se un vizio non viene eliminato entro il termine fissato, la proposta di candida
 nome di questa persona.
 4
 Una volta scaduto il termine di annuncio, non è più possibile eliminare vizi.
+6
+
+150.100
 Art. 19g *
 e) Pubblicazione
 1
@@ -345,9 +329,6 @@ l'inoltro delle proposte di candidatura.
 2
 Per l'ulteriore procedura fanno stato gli articoli 19b-19i.
 
-7
-
-150.100
 2.3. MATERIALE ELETTORALE E DI VOTO
 Art. 20
 Messa a disposizione
@@ -355,28 +336,27 @@ Messa a disposizione
 Il materiale elettorale e di voto viene preparato e recapitato per tempo ai comuni:
 a)
 dalla Cancelleria dello Stato in caso di elezioni e votazioni federali e cantonali;
-b)
-dall'ufficio distrettuale in caso di elezioni e votazioni relative ai tribunali distrettuali;
-c)
-dall'ufficio di circolo in caso di elezioni e votazioni di circolo;
-d)
-dall'autorità competente della corporazione regionale in caso di elezione del
-presidente.
+b) * dall'ufficio distrettuale in caso di elezioni dei tribunali distrettuali;
+c) * dal comitato regionale in caso di elezioni dei membri del Gran Consiglio, nonché in caso di votazioni in affari regionali.
+d) * …
 Art. 21
 Documentazione
 1
 Il materiale elettorale e di voto comprende:
 a)
 in caso di elezioni federali (elezioni del Consiglio nazionale) le schede elettorali e il libretto della votazione federale, in caso di votazioni su oggetti federa li le schede di voto, i testi in votazione e le spiegazioni del Consiglio federale;
+
+7
+
+150.100
 b)
+
 in caso di elezioni cantonali le schede elettorali, in caso di votazioni su oggetti
 cantonali le schede di voto, i testi in votazione e le spiegazioni del Gran Consiglio;
-c)
-in caso di elezioni dei tribunali distrettuali e di elezioni di circolo le schede
-elettorali, in caso di votazioni distrettuali e di circolo le schede di voto, i testi
-in votazione e le spiegazioni della commissione amministrativa rispettivamente del consiglio di circolo;
-d)
-in caso di elezione dei presidenti delle corporazioni regionali le schede elettorali.
+c) * in caso di elezioni dei tribunali distrettuali e di elezioni dei membri del Gran
+Consiglio le schede elettorali, in caso di votazioni in affari regionali le schede
+di voto, i testi in votazione e le spiegazioni del comitato regionale.
+d) * …
 Art. 22
 Contenuto
 1
@@ -390,10 +370,6 @@ Il materiale per le votazioni cantonali viene pubblicato in lingua tedesca, roma
 e italiana e spedito ai comuni a seconda della loro appartenenza linguistica. Gli
 aventi diritto di voto possono comunicare alla sovrastanza comunale in quale lingua
 desiderano ricevere il materiale di voto.
-
-8
-
-150.100
 Art. 24
 Invio
 1
@@ -410,23 +386,27 @@ presto quattro settimane e al più tardi dieci giorni prima del giorno dell'elez
 Art. 25
 
 Modalità
-1. In affari federali, cantonali, regionali e distrettuali
+1. In affari federali, cantonali e distrettuali *
 1
 Consegnando la carta di legittimazione, gli aventi diritto di voto possono deporre il
 proprio voto personalmente nell'urna, per tempo presso un ufficio designato dal comune o votare per corrispondenza. Il voto per corrispondenza è ammesso a partire
 dalla ricezione del materiale di voto.
 2
 Gli aventi diritto di voto che per invalidità o altre ragioni sono durevolmente impossibilitati a svolgere personalmente le necessarie operazioni di voto, possono autorizzare una persona avente diritto di voto a loro scelta.
+
+8
+
+150.100
 3
+
 Il Governo può autorizzare totalmente o parzialmente il voto elettronico nella misura in cui siano soddisfatte le condizioni necessarie per il rilevamento di tutti i voti,
 nonché per la garanzia del segreto di voto e l'esclusione di abusi.
 Art. 26
-2. In affari di circolo
+2. In affari regionali *
 1
-Qualora la legislazione dei circoli preveda la votazione alle urne, l'esercizio del diritto di voto si conforma all'articolo 25.
+Qualora sia prevista la votazione alle urne, l'esercizio del diritto di voto si conforma all'articolo 25. *
 2
-In caso contrario l'esercizio del diritto di voto avviene nell'assemblea di circolo o
-nei comuni.
+In caso contrario l'esercizio del diritto di voto avviene nei comuni. *
 Art. 27
 Schede elettorali e di voto
 1
@@ -442,12 +422,7 @@ Votazione alle urne
 1
 Il giorno della votazione o dell'elezione i seggi devono rimanere aperti almeno
 mezz'ora e venire chiusi al più tardi alle ore 12.
-
-9
-
-150.100
 2
-
 I comuni devono inoltre permettere agli aventi diritto di voto l'esercizio del diritto
 di voto, tramite busta chiusa, nell'urna oppure presso un ufficio durante le ore d'uffi cio, almeno in due dei quattro giorni precedenti quello della votazione o dell'elezione.
 Art. 29
@@ -463,6 +438,9 @@ Locali di voto
 Il locale di voto non può essere utilizzato contemporaneamente per altri scopi. Anche gli accessi al locale di voto non possono essere ostacolati da altre operazioni o
 altri eventi. In particolare è vietata la raccolta di firme.
 
+9
+
+150.100
 2.5. DETERMINAZIONE DEL RISULTATO DELL'ELEZIONE E
 DELLA VOTAZIONE
 Art. 31
@@ -494,10 +472,6 @@ in caso di votazioni su oggetti: il numero dei sì e dei no, nonché il risultat
 una eventuale domanda sussidiaria;
 e)
 in caso di elezioni: il numero dei suffragi ottenuti da ciascun candidato.
-
-10
-
-150.100
 Art. 33
 3. Schede elettorali o di voto bianche
 1
@@ -520,7 +494,12 @@ e)
 mancano parti essenziali;
 f)
 figurano indicazioni come "finora" e simili.
+
+10
+
+150.100
 2
+
 In caso di voto per corrispondenza le schede elettorali o di voto sono inoltre nulle
 se:
 a)
@@ -555,40 +534,34 @@ l'alto e da destra verso sinistra.
 Art. 36
 Comunicazione dei risultati
 1
-L'ufficio elettorale comunica immediatamente per telefono i risultati comunali:
+L'ufficio elettorale comunica immediatamente i risultati comunali: *
 a)
 alla Cancelleria dello Stato in caso di elezioni e votazioni federali e cantonali;
-
-11
-
-150.100
-b)
-
-all'ufficio distrettuale in caso di elezioni e votazioni relative ai tribunali distrettuali;
-c)
-all'ufficio di circolo in caso di elezioni e votazioni di circolo;
-d)
-all'autorità competente della corporazione regionale in caso di elezione dei
-presidenti delle corporazioni regionali.
+b) * all'ufficio distrettuale in caso di elezioni relative ai tribunali distrettuali;
+c) * al comitato regionale in caso di elezioni dei membri del Gran Consiglio e di
+votazioni in affari regionali.
+d) * …
 2
 L'ufficio elettorale redige inoltre per ogni votazione un verbale con le indicazioni
 ai sensi dell'articolo 32 e lo trasmette immediatamente, unitamente alle schede elettorali o di voto, agli uffici competenti.
 3
-Il giorno dell'elezione gli uffici di circolo comunicano immediatamente per telefono alla Cancelleria dello Stato, ed il giorno seguente anche per iscritto, i risultati delle elezioni di circolo.
+Il giorno dell'elezione i comitati regionali comunicano immediatamente per telefono alla Cancelleria dello Stato, ed il giorno seguente anche per iscritto, i risultati delle elezioni dei membri del Gran Consiglio. *
 4
 Il giorno seguente all'elezione gli uffici distrettuali comunicano per iscritto alla
-Cancelleria dello Stato i risultati delle elezioni dei tribunali distrettuali. Lo stesso
-vale per le autorità competenti delle corporazioni regionali in caso di elezione dei
-presidenti delle corporazioni.
+Cancelleria dello Stato i risultati delle elezioni dei tribunali distrettuali. *
 Art. 37
 Somma dei risultati comunali
 1
 La Cancelleria dello Stato determina il risultato cantonale delle elezioni e votazioni
 federali e cantonali addizionando i risultati comunali e redige un verbale.
+11
+
+150.100
 2
-In caso di elezioni e votazioni nel distretto il compito spetta all'ufficio distrettuale,
-in caso di elezioni e votazioni nel circolo all'ufficio di circolo e in caso di elezione
-del presidente della corporazione regionale all'autorità competente della corporazione.
+
+In caso di elezioni nel distretto il compito spetta all'ufficio distrettuale, in caso di
+elezioni dei membri del Gran Consiglio e in caso di votazioni in affari regionali il
+compito spetta al comitato regionale. *
 Art. 38
 
 Valutazione dei risultati
@@ -608,10 +581,6 @@ vacanti. Il numero intero immediatamente superiore è la maggioranza assoluta.
 2
 Se più persone ottengono la maggioranza assoluta rispetto ai seggi da occupare,
 vengono eletti i candidati con il numero di voti più alto.
-
-12
-
-150.100
 Art. 40
 b) Secondo turno elettorale
 1
@@ -625,14 +594,14 @@ a)
 dal Governo in caso di elezioni cantonali;
 b)
 dalla commissione amministrativa in caso di elezioni dei tribunali distrettuali;
-c)
-dal consiglio di circolo in caso di elezioni di circolo;
-d)
-dall'autorità competente della corporazione in caso di elezione del presidente
-della corporazione regionale.
+c) * dal comitato regionale in caso di elezioni dei membri del Gran Consiglio.
+d) * …
 2
 Per quanto possibile gli interessati vengono invitati al sorteggio. Per il resto l'auto rità competente stabilisce la procedura.
 
+12
+
+150.100
 2.6. CONCLUSIONE DELLA PROCEDURA
 Art. 42
 
@@ -640,9 +609,8 @@ Pubblicazione
 1. Risultato provvisorio
 1
 I risultati provvisori delle elezioni e delle votazioni cantonali vengono pubblicati
-immediatamente dalla Cancelleria dello Stato, quelli delle elezioni e votazioni a livello distrettuale e di circolo dall'ufficio distrettuale rispettivamente dall'ufficio di
-circolo e quelli dell'elezione del presidente della corporazione regionale dall'autorità
-competente della corporazione.
+immediatamente dalla Cancelleria dello Stato, quelli delle elezioni a livello distrettuale dall'ufficio distrettuale e quelli dell'elezione dei membri del Gran Consiglio,
+nonché delle votazioni in affari regionali dal comitato regionale. *
 Art. 43
 2. Secondo conteggio
 1
@@ -650,37 +618,33 @@ Se la differenza dei voti ottenuti dall'ultima persona eletta e dalla prima non 
 rispettivamente tra i sì e i no nel risultato complessivo provvisorio di una elezione o
 votazione ammonta a meno dello 0,3 per cento delle schede di voto valide consegnate, deve essere eseguito d'ufficio un secondo conteggio.
 2
-Per il resto se sussistono indizi concreti di irregolarità, un secondo conteggio viene
+Per il resto, se sussistono indizi concreti di irregolarità, un secondo conteggio viene
 ordinato dal Governo in caso di elezioni e votazioni cantonali, dalla commissione
-amministrativa rispettivamente dal consiglio di circolo in caso di elezioni e votazioni
-a livello distrettuale e di circolo e dall'autorità competente della corporazione in caso
-di elezione del presidente della corporazione regionale.
-
-13
-
-150.100
+amministrativa in caso di elezioni a livello distrettuale, nonché dal comitato regionale in caso di elezioni dei membri del Gran Consiglio e di votazioni in affari regiona li. *
 3
-
 Il secondo conteggio può venire eseguito a livello centrale dalla Cancelleria dello
-Stato in caso di elezioni e votazioni cantonali, dall'ufficio distrettuale rispettivamente dall'ufficio di circolo in caso di elezioni e votazioni a livello distrettuale e di circolo e dall'autorità competente della corporazione in caso di elezione del presidente
-della corporazione regionale, oppure nei comuni su disposizione di questi uffici.
+Stato in caso di elezioni e votazioni cantonali, dall'ufficio distrettuale in caso di elezioni a livello distrettuale e dal comitato regionale in caso di elezioni e votazioni a
+livello regionale, oppure nei comuni su disposizione di questi uffici. *
 Art. 44
 3. Risultato consolidato
 1
 In base ai verbali dei comuni o ad un eventuale secondo conteggio i risultati consolidati delle elezioni e delle votazioni cantonali vengono pubblicati dalla Cancelleria
 dello Stato nel Foglio ufficiale cantonale con l'indicazione relativa al diritto di ricor so.
 2
-In caso di elezioni e votazioni a livello distrettuale e di circolo la pubblicazione
-compete all'ufficio distrettuale rispettivamente all'ufficio di circolo, in caso di elezione del presidente della corporazione regionale all'autorità competente della corporazione, nel rispettivo organo di pubblicazione.
+In caso di elezioni a livello distrettuale rispettivamente in caso di elezioni e votazioni a livello regionale la pubblicazione compete all'ufficio distrettuale rispettivamente al comitato regionale nel rispettivo organo di pubblicazione. *
 Art. 45
 Accertamento
 1
 Scaduto il termine d'impugnazione o evasi i ricorsi, il Governo accerta in modo
 vincolante il risultato delle elezioni del Consiglio degli Stati e delle votazioni cantonali e il Gran Consiglio quello delle elezioni dei Consiglieri di Stato.
+
+13
+
+150.100
 Art. 46
 Accettazione della nomina
 1
-Ha accettato la nomina chi entro otto giorni dalla pubblicazione ufficiale del risultato non la declina con comunicazione scritta al Governo rispettivamente alla com missione amministrativa, al consiglio di circolo o all'autorità competente della cor porazione.
+Ha accettato la nomina chi entro otto giorni dalla pubblicazione ufficiale del risultato non la declina con comunicazione scritta al Governo rispettivamente alla com missione amministrativa o al comitato regionale. *
 2
 In caso di incompatibilità fra due cariche l'accettazione della nomina implica la rinuncia alla carica precedente incompatibile con la nuova.
 3
@@ -692,9 +656,6 @@ Elezione complementare
 1
 Un seggio divenuto vacante in seguito a rinuncia della persona eletta viene attribuito secondo le disposizioni valide per le elezioni suppletive.
 
-14
-
-150.100
 3. Sospensione e destituzione
 Art. 48
 Competenza, motivi
@@ -725,6 +686,10 @@ La fattispecie deve essere rilevata d'ufficio.
 Vengono applicate per analogia le disposizioni sui mezzi d'istruttoria, sull'obbligo
 di collaborazione degli interessati, sul diritto di essere ascoltato e di prendere visione
 degli atti, contenute nella legge sulla giustizia amministrativa. *
+
+14
+
+150.100
 Art. 51
 3. Sospensione
 1
@@ -739,9 +704,6 @@ Art. 53 *
 1
 Le decisioni del Gran Consiglio concernenti la sospensione e la destituzione possono venire impugnate presso il Tribunale amministrativo entro 30 giorni dalla comunicazione.
 
-15
-
-150.100
 4. Iniziativa
 4.1. INIZIATIVA IN AFFARI CANTONALI
 4.1.1. Inoltro e riuscita
@@ -769,7 +731,15 @@ d'iniziativa o alteri il risultato di una raccolta di firme per un'iniziativa po
 passiva nell'ambito della medesima (art. 281 CP);
 g)
 l'attestazione del diritto di voto dei firmatari.
+1)
+
+RS 311.0
+
+15
+
+150.100
 3
+
 Il titolo dell'iniziativa non può trarre in inganno, essere ingiurioso o eccessivamente lungo, contenere pubblicità commerciale o personale e dare adito a confusione.
 Art. 55
 Esame preliminare
@@ -785,13 +755,6 @@ Deposito della lista delle firme, pubblicazione
 Prima della raccolta delle firme la lista definitiva per le firme deve essere depositata presso la Cancelleria dello Stato.
 2
 La Cancelleria dello Stato pubblica il titolo, il testo e il nome dei promotori dell'iniziativa nel Foglio ufficiale cantonale.
-1)
-
-16
-
-RS 311.0
-
-150.100
 Art. 57
 Firma
 1
@@ -823,7 +786,11 @@ contrassegnata dal timbro ufficiale.
 L'attestazione del diritto di voto viene rilasciata se, nel giorno in cui la lista delle
 firme viene inoltrata per l'attestazione, il firmatario è iscritto nel catalogo elettorale.
 L'attestazione può essere eseguita in blocco per più liste.
+16
+
+150.100
 5
+
 Le attestazioni rilasciate prima della pubblicazione dell'iniziativa nel Foglio uffi ciale cantonale sono nulle.
 Art. 59
 Diniego dell'attestazione del diritto di voto
@@ -842,9 +809,6 @@ più tardi un anno dopo la pubblicazione del testo dell'iniziativa nel Foglio uf
 cantonale. Con l'inoltro si conclude la raccolta delle firme.
 2
 Le liste delle firme inoltrate non vengono restituite e non possono essere consultate.
-17
-
-150.100
 Art. 61
 Riuscita
 1
@@ -871,6 +835,9 @@ Il ritiro è ammesso fino al momento in cui viene fissata la data della votazion
 Il ritiro deve essere notificato alla Cancelleria dello Stato all'attenzione del Gran
 Consiglio.
 
+17
+
+150.100
 4.1.1.2. Iniziativa dei comuni
 Art. 63
 Competenza, requisiti formali
@@ -894,9 +861,6 @@ Il comune responsabile inoltra alla Cancelleria dello Stato il titolo dell'inizi
 per l'esame preliminare formale.
 2
 Se il titolo dell'iniziativa non è conforme alle prescrizioni legali, la Cancelleria del lo Stato decide le modifiche necessarie dopo aver sentito il comune responsabile.
-18
-
-150.100
 Art. 65
 Pubblicazione
 1
@@ -925,7 +889,11 @@ Art. 67
 Ritiro dell'iniziativa
 1
 Ogni iniziativa dei comuni può essere ritirata.
+18
+
+150.100
 2
+
 Il ritiro dell'iniziativa dei comuni è deciso se la relativa decisione viene ritirata da
 così tanti comuni da non essere più soddisfatto il quorum necessario ai sensi
 dell'articolo 12 capoverso 1 rispettivamente 2 della Costituzione cantonale1).
@@ -946,15 +914,7 @@ l'iniziativa viene considerata come una decisione propria soggetta a referendum.
 Se il Gran Consiglio approva l'iniziativa e presenta un controprogetto, si tiene una
 votazione popolare. Nelle spiegazioni viene esposto che il Gran Consiglio predilige
 il controprogetto.
-1)
-
-CSC 110.100
-
-19
-
-150.100
 3
-
 Se il Gran Consiglio respinge l'iniziativa con o senza controprogetto, si tiene una
 votazione popolare.
 Art. 70
@@ -979,7 +939,15 @@ Se il Gran Consiglio approva il progetto senza controprogetto, questo viene cons
 Se il Gran Consiglio approva il progetto e presenta un controprogetto, si tiene una
 votazione popolare. Nelle spiegazioni viene esposto che il Gran Consiglio predilige
 il controprogetto.
+1)
+
+CSC 110.100
+
+19
+
+150.100
 4
+
 Se il Gran Consiglio respinge il progetto con o senza controprogetto, si tiene una
 votazione popolare.
 Art. 72
@@ -1003,24 +971,22 @@ Se l'iniziativa/il progetto e il controprogetto ottengono lo stesso numero di vo
 preferenza viene data alla proposta che:
 a)
 presenta la maggiore differenza di voti nella domanda principale;
-20
-
-150.100
 b)
 ottiene meno no nella domanda principale se la differenza di voti è uguale.
 5
 Se sia la differenza di voti che il numero dei no sono uguali, decide il sorteggio ef fettuato dal Governo.
 
-4.2. INIZIATIVA IN AFFARI DI CIRCOLO E COMUNALI
+4.2. INIZIATIVA IN AFFARI REGIONALI E COMUNALI *
 Art. 73
 Principio
 1
-I circoli e i comuni garantiscono l'esercizio del diritto d'iniziativa ai sensi delle disposizioni seguenti. Essi possono ampliarlo, in particolare riducendo il numero di
-firme necessarie o permettendo l'iniziativa sotto forma di progetto elaborato.
+Le regioni e i comuni garantiscono l'esercizio del diritto d'iniziativa ai sensi delle
+disposizioni seguenti. Essi possono ampliarlo, in particolare riducendo il numero di
+firme necessarie o permettendo l'iniziativa sotto forma di progetto elaborato. *
 Art. 74
-Iniziativa in affari di circolo
+Iniziativa in affari regionali *
 1
-Le disposizioni sul diritto di iniziativa nei comuni valgono analogamente per i circoli. I circoli in cui per le votazioni su oggetti non è competente l'assemblea di circolo sono equiparati ai comuni senza assemblea comunale.
+Le disposizioni sul diritto di iniziativa nei comuni valgono per analogia per le regioni. *
 Art. 75
 Iniziativa in comuni con assemblea comunale
 1
@@ -1030,7 +996,11 @@ venire inoltrata alla sovrastanza comunale da almeno un quarto degli aventi
 diritto di voto oppure
 b)
 venire dichiarata rilevante come mozione dall'assemblea comunale su proposta di un avente diritto di voto.
+20
+
+150.100
 2
+
 Entro un anno al massimo, la sovrastanza comunale deve presentare alla prossima
 assemblea comunale ordinaria un progetto elaborato, una perizia ed eventualmente
 un controprogetto per un oggetto di sua competenza.
@@ -1049,9 +1019,6 @@ spetti a quest'ultimo, accetta l'iniziativa, non si tiene la votazione popolare.
 Se il Popolo o la sovrastanza comunale rispettivamente il consiglio comunale accetta un'iniziativa, la sovrastanza comunale elabora un relativo progetto. Questo progetto, unitamente ad una perizia ed eventualmente un controprogetto, deve essere
 sottoposto a votazione popolare entro un anno dall'accettazione dell'iniziativa o entro
 un anno e mezzo, se il dibattito preliminare spetta al consiglio comunale.
-21
-
-150.100
 Art. 77
 Iniziative non conformi al diritto
 1
@@ -1075,7 +1042,11 @@ Lista delle firme
 L'adesione al referendum avviene mediante firme singole sulle relative liste.
 2
 Le liste delle firme possono avere per oggetto solo una legge o un decreto.
+21
+
+150.100
 3
+
 Ogni lista delle firme deve contenere le seguenti indicazioni:
 a)
 il nome del comune in cui i firmatari della lista hanno diritto di voto;
@@ -1093,14 +1064,6 @@ Norme complementari
 Le disposizioni sulla firma (art. 57), sulle attestazioni del diritto di voto (art. 58) e
 sul diniego delle attestazioni (art. 59), valide per l'iniziativa popolare, fanno stato per
 analogia anche per il referendum popolare.
-
-1)
-
-22
-
-RS 311.0
-
-150.100
 Art. 81
 Inoltro, esclusione, ritiro
 1
@@ -1128,6 +1091,14 @@ Votazione popolare
 1
 Se il referendum è riuscito, il Governo indice la votazione popolare e pubblica la
 sua decisione nel Foglio ufficiale cantonale.
+
+1)
+
+22
+
+RS 311.0
+
+150.100
 Art. 84
 Mancata realizzazione
 1
@@ -1143,12 +1114,7 @@ Art. 86
 Competenza, requisiti formali
 1
 I referendum dei comuni ai sensi dell'articolo 17 della Costituzione cantonale vengono realizzati con decisioni concordi da parte delle sovrastanze comunali, nella misura in cui il diritto comunale non preveda una regolamentazione diversa.
-
-23
-
-150.100
 2
-
 La decisione della sovrastanza comunale deve contenere la legge o il decreto del
 Gran Consiglio contro la quale o il quale viene presentato il referendum, nonché il
 nome del comune responsabile.
@@ -1175,6 +1141,10 @@ Votazione popolare
 Se il referendum è riuscito, si applicano per analogia le disposizioni valide per il
 referendum popolare sulla indizione e sullo svolgimento della votazione popolare
 (art. 83).
+
+23
+
+150.100
 Art. 90
 Mancata realizzazione
 1
@@ -1193,12 +1163,7 @@ Votazione popolare
 Se il referendum sulla legge dichiarata urgente riesce, il Governo indice la votazione popolare. Questa decisione deve essere pubblicata nel Foglio ufficiale cantonale.
 2
 Se la legge dichiarata urgente viene respinta dal Popolo, essa viene subito abrogata.
-
-24
-
-150.100
 3
-
 Una legge dichiarata urgente, non approvata in votazione popolare, non può più essere riproposta.
 Art. 93
 Mancata riuscita
@@ -1218,6 +1183,13 @@ semplicemente atto del relativo inoltro.
 3
 Coloro che hanno inoltrato una petizione devono essere informati in modo adegua to sulla trattazione dell'istanza.
 
+1)
+
+24
+
+RS 101
+
+150.100
 7. Rimedi giuridici e disposizioni penali
 Art. 95
 Ricorso
@@ -1238,25 +1210,22 @@ irregolarità nella preparazione o nello svolgimento delle elezioni del Gran Con
 Può essere presentato ricorso alla commissione competente del Gran Consiglio per
 violazione del diritto di voto e irregolarità nella preparazione o nello svolgimento
 delle elezioni del Governo.
+4
+È data la facoltà di presentare ricorso al Tribunale amministrativo concernente le
+spiegazioni del Gran Consiglio. Fatto salvo l'articolo 97, la procedura si conforma
+alla legge sulla giustizia amministrativa. *
 Art. 96
 Legittimazione
 1
 Ogni avente diritto di voto del relativo circolo di elezione o votazione può presen tare ricorso di diritto di voto, di elezione o di votazione.
-
-1)
-
-RS 101
-
-25
-
-150.100
 Art. 97
 Termine
 1
-I ricorsi alle autorità giusta l'articolo 95 devono essere presentati alla Cancelleria
-dello Stato entro tre giorni dalla rilevazione del motivo d'impugnazione, tuttavia non
-oltre il terzo giorno seguente la pubblicazione ufficiale dei risultati di un'elezione o
-votazione.
+I ricorsi devono essere presentati entro tre giorni dalla rilevazione del motivo
+d'impugnazione, tuttavia non oltre il terzo giorno seguente la pubblicazione ufficiale
+dei risultati di un'elezione o votazione alle seguenti autorità: *
+a) * alla Cancelleria dello Stato: ricorsi conformemente all'articolo 95 capoversi 13;
+b) * al Tribunale amministrativo: ricorsi conformemente all'articolo 95 capoverso 4.
 Art. 98
 Atto di ricorso
 1
@@ -1268,6 +1237,10 @@ Effetto sospensivo
 1
 Al ricorso viene attribuito effetto sospensivo soltanto se questo è ordinato, d'ufficio
 o su proposta, dall'autorità di ricorso.
+
+25
+
+150.100
 Art. 100
 Decisione
 1
@@ -1290,27 +1263,27 @@ Art. 102
 Impugnazione dinanzi al Tribunale amministrativo
 1
 Le decisioni del Governo, del Gran Consiglio e della Commissione competente del
-Gran Consiglio, nonché delle autorità delle corporazioni regionali, dei distretti, dei
-circoli e dei comuni sono soggette al ricorso dinanzi al Tribunale amministrativo per
-violazione dei diritti politici.
+Gran Consiglio, nonché delle autorità dei distretti, delle regioni e dei comuni sono
+soggette al ricorso dinanzi al Tribunale amministrativo per violazione dei diritti poli tici. *
 2
 La procedura si conforma alla legge sulla giustizia amministrativa 1). *
-
-1)
-
-26
-
-CSC 370.100
-
-150.100
 Art. 103
 Disposizioni penali
 1
 I membri di autorità o uffici elettorali, nonché persone ausiliarie che violano obblighi intenzionalmente o per negligenza grave, che competono loro in base alla presente legge o alle disposizioni esecutive, vengono puniti con una multa.
 2
 Il perseguimento e la valutazione delle infrazioni si conformano alla legge sulla
-giustizia penale1).
+giustizia penale2).
 
+1)
+2)
+
+26
+
+CSC 370.100
+CSC 350.000
+
+150.100
 8. Disposizioni finali
 Art. 104
 
@@ -1321,37 +1294,26 @@ Il Governo emana le necessarie disposizioni esecutive, in particolare sulla tenu
 del catalogo elettorale, l'indizione e lo svolgimento (esercizio del diritto di voto, spoglio, comunicazione dei risultati) delle elezioni e delle votazioni, nonché sul diritto
 di iniziativa e di referendum.
 Art. 105
-2. Circoli
+2. Regioni *
 1
-I circoli disciplinano la procedura delle elezioni e votazioni in affari di circolo, per
-quanto la presente legge e il Governo non prevedano norme.
+Le regioni disciplinano la procedura delle elezioni e votazioni in affari regionali,
+per quanto la presente legge e il Governo non prevedano norme. *
 2
-I circoli, composti da un solo comune, possono stabilire che le competenze, spettanti secondo la presente legge alle autorità comunali nella procedura per le votazio ni alle urne, in affari di circolo siano svolte interamente o parzialmente dalle autorità
-di circolo.
+…*
 Art. 106
 3. Comuni
 1
 I comuni emanano per il loro territorio le disposizioni complementari necessarie
-sulla procedura delle elezioni e votazioni in affari cantonali e di circolo.
-Art. 107
-4. Corporazioni regionali
-1
-Le corporazioni regionali emanano per il loro territorio le disposizioni complemen tari necessarie sulla procedura dell'elezione del presidente della corporazione.
+sulla procedura delle elezioni e votazioni in affari cantonali e regionali. *
+Art. 107 *
+
+…
+
 Art. 108
 Abrogazione del diritto previgente
 1
 Al momento dell'entrata in vigore della presente legge viene abrogata la legge
-sull'esercizio dei diritti politici nel Cantone dei Grigioni del 7 ottobre 1962 2).
-
-1)
-2)
-
-CSC 350.000
-AGS 1962, 185 e modifiche secondo indici AGS
-
-27
-
-150.100
+sull'esercizio dei diritti politici nel Cantone dei Grigioni del 7 ottobre 1962 1).
 Art. 109
 Disposizioni transitorie
 1
@@ -1361,17 +1323,19 @@ Referendum ed entrata in vigore
 1
 La presente legge è soggetta a referendum facoltativo.
 2
-Essa viene posta in vigore 1) dal Governo dopo l'accettazione da parte della Confederazione2)
+Essa viene posta in vigore 2) dal Governo dopo l'accettazione da parte della Confederazione3)
 
 1)
-
 2)
 
-28
+3)
 
+AGS 1962, 185 e modifiche secondo indici AGS
 Il termine di referendum è scaduto inutilizzato il 21 settembre 2005. Posta in vigore il 1°
 gennaio 2006 con DG del 25 ottobre 2005.
 Approvata dalla Cancelleria federale il 5 ottobre 2005
+
+27
 
 150.100
 
@@ -1395,6 +1359,51 @@ Decisione
 27.08.2010
 27.08.2010
 18.04.2012
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+
+28
 
 Entrata in vigore
 01.01.2006
@@ -1415,6 +1424,49 @@ Entrata in vigore
 01.01.2011
 01.01.2011
 01.08.2012
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 
 Elemento
 atto normativo
@@ -1435,6 +1487,49 @@ Art. 19h
 Art. 19i
 Art. 19j
 Art. 16 cpv. 1, a)
+Art. 1 cpv. 1, a)
+Art. 1 cpv. 1, c)
+Art. 2 cpv. 1
+Art. 2 cpv. 3
+Art. 8 cpv. 1
+Art. 8 cpv. 2
+Art. 9 cpv. 1
+Art. 10 cpv. 2
+Art. 15 cpv. 1, a)
+Art. 15 cpv. 1, b)
+Art. 15 cpv. 1, c)
+Art. 15 cpv. 1, d)
+Art. 16 cpv. 1, a)
+Art. 16 cpv. 1, c)
+Art. 16 cpv. 1, d)
+Art. 20 cpv. 1, b)
+Art. 20 cpv. 1, c)
+Art. 20 cpv. 1, d)
+Art. 21 cpv. 1, c)
+Art. 21 cpv. 1, d)
+Art. 25
+Art. 26
+Art. 26 cpv. 1
+Art. 26 cpv. 2
+Art. 36 cpv. 1
+Art. 36 cpv. 1, b)
+Art. 36 cpv. 1, c)
+Art. 36 cpv. 1, d)
+Art. 36 cpv. 3
+Art. 36 cpv. 4
+Art. 37 cpv. 2
+Art. 41 cpv. 1, c)
+Art. 41 cpv. 1, d)
+Art. 42 cpv. 1
+Art. 43 cpv. 2
+Art. 43 cpv. 3
+Art. 44 cpv. 2
+Art. 46 cpv. 1
+Titolo 4.2.
+Art. 73 cpv. 1
+Art. 74
+Art. 74 cpv. 1
+Art. 102 cpv. 1
 
 Cambiamento
 prima versione
@@ -1455,6 +1550,49 @@ introduzione
 introduzione
 introduzione
 modifica
+modifica
+modifica
+modifica
+abrogazione
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+abrogazione
+modifica
+modifica
+abrogazione
+modifica
+modifica
+abrogazione
+modifica
+abrogazione
+modifica titolo
+modifica titolo
+modifica
+modifica
+modifica
+modifica
+modifica
+abrogazione
+modifica
+modifica
+modifica
+modifica
+abrogazione
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica titolo
+modifica
+modifica
 
 Rimando AGS
 2006, 3308
@@ -1462,7 +1600,105 @@ Rimando AGS
 2006, 3308
 2006, 3308
 2006, 4883
--
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+
+150.100
+Decisione
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+18.08.2015
+18.08.2015
+18.08.2015
+18.08.2015
+
+Entrata in vigore
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+
+Elemento
+Art. 105
+Art. 105 cpv. 1
+Art. 105 cpv. 2
+Art. 106 cpv. 1
+Art. 107
+Art. 95 cpv. 4
+Art. 97 cpv. 1
+Art. 97 cpv. 1, a)
+Art. 97 cpv. 1, b)
+
+Cambiamento
+modifica titolo
+modifica
+abrogazione
+modifica
+abrogazione
+introduzione
+modifica
+introduzione
+introduzione
+
+Rimando AGS
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-033
+2015-033
+2015-033
+2015-033
 
 29
 
@@ -1471,8 +1707,23 @@ Rimando AGS
 Tabella modifiche - Secondo articolo
 Elemento
 atto normativo
+Art. 1 cpv. 1, a)
+Art. 1 cpv. 1, c)
+Art. 2 cpv. 1
+Art. 2 cpv. 3
+Art. 8 cpv. 1
+Art. 8 cpv. 2
+Art. 9 cpv. 1
+Art. 10 cpv. 2
 Art. 11 cpv. 2
+Art. 15 cpv. 1, a)
+Art. 15 cpv. 1, b)
+Art. 15 cpv. 1, c)
+Art. 15 cpv. 1, d)
 Art. 16 cpv. 1, a)
+Art. 16 cpv. 1, a)
+Art. 16 cpv. 1, c)
+Art. 16 cpv. 1, d)
 Titolo 2.2.a
 Art. 19a
 Art. 19b
@@ -1484,17 +1735,60 @@ Art. 19g
 Art. 19h
 Art. 19i
 Art. 19j
+Art. 20 cpv. 1, b)
+Art. 20 cpv. 1, c)
+Art. 20 cpv. 1, d)
+Art. 21 cpv. 1, c)
+Art. 21 cpv. 1, d)
+Art. 25
+Art. 26
+Art. 26 cpv. 1
+Art. 26 cpv. 2
+Art. 36 cpv. 1
+Art. 36 cpv. 1, b)
+Art. 36 cpv. 1, c)
+Art. 36 cpv. 1, d)
+Art. 36 cpv. 3
+Art. 36 cpv. 4
+Art. 37 cpv. 2
+Art. 41 cpv. 1, c)
+Art. 41 cpv. 1, d)
+Art. 42 cpv. 1
+Art. 43 cpv. 2
+Art. 43 cpv. 3
+Art. 44 cpv. 2
+Art. 46 cpv. 1
 Art. 50 cpv. 2
 Art. 53
-Art. 101 cpv. 2
-Art. 102 cpv. 2
+Titolo 4.2.
+Art. 73 cpv. 1
+Art. 74
+Art. 74 cpv. 1
+Art. 95 cpv. 4
+Art. 97 cpv. 1
+Art. 97 cpv. 1, a)
 
 30
 
 Decisione
 17.06.2005
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
 06.12.2006
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
 18.04.2012
+13.01.2015
+13.01.2015
+13.01.2015
 27.08.2010
 27.08.2010
 27.08.2010
@@ -1506,15 +1800,58 @@ Decisione
 27.08.2010
 27.08.2010
 27.08.2010
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
 31.08.2006
 31.08.2006
-31.08.2006
-31.08.2006
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+18.08.2015
+18.08.2015
+18.08.2015
 
 Entrata in vigore
 01.01.2006
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 01.04.2007
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 01.08.2012
+01.01.2016
+01.01.2016
+01.01.2016
 01.01.2011
 01.01.2011
 01.01.2011
@@ -1526,15 +1863,58 @@ Entrata in vigore
 01.01.2011
 01.01.2011
 01.01.2011
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 01.01.2007
 01.01.2007
-01.01.2007
-01.01.2007
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 
 Cambiamento
 prima versione
 modifica
 modifica
+modifica
+abrogazione
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+abrogazione
+modifica
+modifica
+modifica
+abrogazione
 introduzione
 introduzione
 introduzione
@@ -1546,14 +1926,143 @@ introduzione
 introduzione
 introduzione
 introduzione
+modifica
+modifica
+abrogazione
+modifica
+abrogazione
+modifica titolo
+modifica titolo
+modifica
+modifica
+modifica
+modifica
+modifica
+abrogazione
+modifica
+modifica
+modifica
+modifica
+abrogazione
+modifica
+modifica
+modifica
+modifica
+modifica
 modifica
 revisione totale
 modifica
 modifica
+modifica titolo
+modifica
+introduzione
+modifica
+introduzione
 
 Rimando AGS
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
 2006, 4883
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
 2006, 3308
 2006, 3308
+2015-005
+2015-005
+2015-005
+2015-005
+2015-033
+2015-033
+2015-033
+
+150.100
+Elemento
+Art. 97 cpv. 1, b)
+Art. 101 cpv. 2
+Art. 102 cpv. 1
+Art. 102 cpv. 2
+Art. 105
+Art. 105 cpv. 1
+Art. 105 cpv. 2
+Art. 106 cpv. 1
+Art. 107
+
+Decisione
+18.08.2015
+31.08.2006
+13.01.2015
+31.08.2006
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+
+Entrata in vigore
+01.01.2016
+01.01.2007
+01.01.2016
+01.01.2007
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+
+Cambiamento
+introduzione
+modifica
+modifica
+modifica
+modifica titolo
+modifica
+abrogazione
+modifica
+abrogazione
+
+Rimando AGS
+2015-033
 2006, 3308
+2015-005
 2006, 3308
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+
+31
