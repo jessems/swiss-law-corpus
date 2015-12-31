@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "614.159.07"
 title: "Steuerverordnung Nr. 7: Auskünfte aus Steuerakten und Herausgabe von Steuerakten an Verwaltungsbehörden und Gerichte"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/78531/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/78532/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15762"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Steuerverordnung Nr. 7: Auskünfte aus
 Steuerakten und Herausgabe von
 Steuerakten an Verwaltungsbehörden
 und Gerichte
-Vom 1. Juli 1986 (Stand 1. Januar 2013)
+Vom 1. Juli 1986 (Stand 1. Januar 2016)
 
 Der Regierungsrat des Kantons Solothurn
 gestützt auf §§ 118 Absatz 2, 128 Absatz 3, 129 und 264 Absatz 2 des Gesetzes über die Staats- und Gemeindesteuern vom 1. Dezember 1985 1)
@@ -32,8 +32,10 @@ Geheimhaltung
 Wer mit dem Vollzug des Steuergesetzes betraut ist oder dazu beigezogen wird, muss über Tatsachen, die ihm in Ausübung seines Amtes bekannt
 werden, und über die Verhandlungen in den Behörden Stillschweigen bewahren und Dritten den Einblick in amtliche Akten verweigern.
 2
-Auskünfte aus Steuerakten und die Herausgabe von Steuerakten an Verwaltungsbehörden und Gerichte sind nur im Rahmen dieser Verordnung
-oder mit besonderer Ermächtigung des Regierungsrates zulässig. Auskünfte im Rahmen dieser Verordnung werden in der Regel kostenlos erteilt.
+Auskünfte aus Steuerakten und die Herausgabe von Steuerakten an Verwaltungsbehörden und Gerichte sind nur zulässig, soweit eine gesetzliche
+Grundlage im Bundesrecht oder im kantonalen Recht besteht, sowie im
+Rahmen dieser Verordnung oder mit besonderer Ermächtigung des Regierungsrates. Auskünfte im Rahmen dieser Verordnung werden in der Regel
+kostenlos erteilt.*
 3
 Auskünfte aus Steuerakten und die Herausgabe von Steuerakten an Dritte sind in jedem Falle untersagt.
 
@@ -43,9 +45,8 @@ von Steuerakten an Verwaltungsbehörden
 1. Amtshilfe unter Steuerbehörden
 1
 Auskünfte aus Steuerakten werden den solothurnischen Steuerbehörden
-sowie den Steuerbehörden des Bundes, der anderen Kantone und ihrer Gemeinden zur Erfüllung ihrer Aufgabe erteilt.
-2
-Auf Verlangen wird diesen Steuerbehörden auch Einsicht in die Steuerakten gewährt, und es können ihnen Steuerakten herausgegeben werden.
+sowie den Steuerbehörden des Bundes, der anderen Kantone und ihrer
+Gemeinden zur Erfüllung ihrer Aufgabe erteilt.
 1)
 
 BGS 614.11.
@@ -55,10 +56,13 @@ GS 90, 494
 1
 
 614.159.07
-Die Steuerbehörden der solothurnischen Bürger- und Kirchgemeinden beziehen die Auskünfte, die für ihre Steuererhebung nötig sind, von den Einwohnergemeinden (§ 68 der Vollzugsverordnung zum Steuergesetz vom
-28. Januar 19861).
-3
+2
 
+Auf Verlangen wird diesen Steuerbehörden auch Einsicht in die Steuerakten gewährt, und es können ihnen Steuerakten herausgegeben werden.
+3
+Die Steuerbehörden der solothurnischen Bürger- und Kirchgemeinden beziehen die Auskünfte, die für ihre Steuererhebung nötig sind, von den
+Einwohnergemeinden (§ 68 der Vollzugsverordnung zum Steuergesetz
+vom 28. Januar 19861).
 § 4
 
 2. Auskünfte und Aktenherausgabe an andere Behörden
@@ -71,7 +75,8 @@ erklärt hat. Unter der gleichen Bedingung kann solchen Behörden auch
 Einsicht in Steuerakten gewährt werden, und es dürfen ihnen Steuerakten
 herausgegeben werden. Vorbehalten ist § 5.
 2
-Originalakten dürfen nur mit Bewilligung des Finanzdepartementes 2) herausgegeben werden; in der Regel sind Kopien zu erstellen. Auf Antrag bestätigt die Veranlagungsbehörde, dass die Kopie mit dem Original übereinstimmt.*
+Originalakten dürfen nur mit Bewilligung des Finanzdepartementes 2) herausgegeben werden; in der Regel sind Kopien zu erstellen. Auf Antrag
+bestätigt die Veranlagungsbehörde, dass die Kopie mit dem Original übereinstimmt.*
 § 5
 b) Besondere Fälle
 1
@@ -91,23 +96,20 @@ c)*
 …
 d)*
 den Strafverfolgungsbehörden zur Feststellung der wirtschaftlichen
-Verhältnisse des Beschuldigten für die richtige Strafzumessung sowie zur Feststellung von strafbaren Handlungen, die von Amtes wegen verfolgt werden (Offizialdelikte);
+Verhältnisse des Beschuldigten für die richtige Strafzumessung sowie
+zur Feststellung von strafbaren Handlungen, die von Amtes wegen
+verfolgt werden (Offizialdelikte);
 e)*
 den Polizeiorganen zur Durchführung von polizeilichen Abklärungen und Ermittlungen im gleichen Rahmen wie den Strafverfolgungsbehörden gemäss Buchstabe d, ausserdem zur Feststellung der
 Personalien von Grundeigentümern;
 f)*
 dem Amt für Landwirtschaft zum Vollzug der Landwirtschaftsgesetzgebung;
-g)*
-den zuständigen Behörden für die Festlegung, Änderung, Sicherstellung, Auszahlung und Rückforderung von Sozialleistungen gemäss
-Sozialgesetz6) (§ 2 Abs. 1 und § 18 Abs. 2 SG);
-h)*
-den Kindes- und Erwachsenenschutzbehörden;
+
 1)
 2)
 3)
 4)
 5)
-6)
 
 2
 
@@ -116,13 +118,16 @@ Im ganzen Erlass neue Departementsbezeichnung ab 1. August 2000.
 Neue Departementsbezeichnung ab 1. August 2000.
 Neue Departementsbezeichnung ab 1. August 2000.
 BGS 419.11.
-BGS 831.1.
 
 614.159.07
-i)*
-k)
+g)*
 
+den zuständigen Behörden für die Festlegung, Änderung, Sicherstellung, Auszahlung und Rückforderung von Sozialleistungen gemäss
+Sozialgesetz6) (§ 2 Abs. 1 und § 18 Abs. 2 SG);
+h)* den Kindes- und Erwachsenenschutzbehörden;
+i)*
 …
+k)
 den zuständigen Gemeindebehörden zur Festsetzung von Elternbeiträgen
 1.
 an die Kosten der schulzahnärztlichen Behandlung nach dem
@@ -131,37 +136,41 @@ staatlich genehmigten Regulativ;
 an die Kosten von Einrichtungen und Veranstaltungen der
 Schule wie Musikunterricht, Klassen- und Ferienlager.
 l)*
-dem Finanzdepartement für Abklärungen über den Rückforderungsanspruch des Staates aus unentgeltlicher Rechtspflege und unentgeltlichem Rechtsbeistand (Art. 123 der Schweizerischen Zivilprozessordnung vom 19. Dezember 2008 1) i.V.m. § 12 des Einführungsgesetzes zur Schweizerischen Zivilprozessordnung vom 10. März 2010 2));
+dem Finanzdepartement für Abklärungen über den Rückforderungsanspruch des Staates aus unentgeltlicher Rechtspflege und unentgeltlichem Rechtsbeistand (Art. 123 der Schweizerischen Zivilprozessordnung vom 19. Dezember 2008 2) i.V.m. § 12 des Einführungsgesetzes zur Schweizerischen Zivilprozessordnung vom 10. März 2010 3));
 m)* den Betreibungs- und Konkursämtern beim Pfändungsvollzug (Art.
 91 Abs. 5 des Bundesgesetzes über Schuldbetreibung und Konkurs
-vom 11. April 1889, SchKG3) und zur Feststellung der Konkursmasse
+vom 11. April 1889, SchKG4) und zur Feststellung der Konkursmasse
 (Art. 222 Abs. 5 SchKG);
-n)* dem Departement des Innern (Amt für öffentliche Sicherheit) zur
-Bemessung der Gebühren nach dem Gesetz über das Gastgewerbe
-und den Handel mit alkoholischen Getränken vom 9. Juni 1996;
+n)* dem Departement des Innern (Amt für öffentliche Sicherheit) zur Bemessung der Gebühren nach dem Gesetz über das Gastgewerbe und
+den Handel mit alkoholischen Getränken vom 9. Juni 1996;
 o)* den Behörden, die für die Aufsicht über Stiftungen und Einrichtungen der beruflichen Vorsorge zuständig sind, zur Ausübung dieser
 Aufsicht.
 p)* dem Amt für Umwelt zur Feststellung der Eigentümeradressen von
 Grundstücken an Standorten, die durch Abfälle belastet sein können.
 q)* den Jugendstrafbehörden für die Festsetzung des Elternbeitrags an
-die Kosten von Massnahmen (Art. 45 Abs. 5 der Schweizerischen Jugendstrafprozessordnung vom 20. März 2009 4) i.V.m. § 37 des Einführungsgesetzes zur Schweizerischen Strafprozessordnung und zur
-Schweizerischen Jugendstrafprozessordnung vom 10. März 2010 5));
+die Kosten von Massnahmen (Art. 45 Abs. 5 der Schweizerischen Jugendstrafprozessordnung vom 20. März 2009 5) i.V.m. § 37 des Einführungsgesetzes zur Schweizerischen Strafprozessordnung und zur
+Schweizerischen Jugendstrafprozessordnung vom 10. März 2010 6));
 r)*
 der Motorfahrzeugkontrolle zur Abklärung der Personalien und
 Adressen von Motorfahrzeughaltern.
 2
 Die in Absatz 1 genannten Behörden dürfen Auskünfte aus Steuerakten
 verlangen, soweit diese für die Erfüllung ihrer Aufgaben erforderlich sind.
+3
+Den Behörden anderer Kantone, welche die gleiche Funktion ausüben
+wie die in Absatz 1 genannten, dürfen im gleichen Umfang Auskünfte erteilt und Steuerakten herausgegeben werden.*
 § 5bis*
 
-1)
+6)
 2)
 3)
 4)
 5)
+6)
 
 …
 
+BGS 831.1.
 SR 272.
 BGS 221.2.
 SR 281.1.
@@ -206,8 +215,8 @@ als Partei, als Anzeiger oder als Antragsteller vertreten; in allen andern Fäll
 § 8
 1. Gesuch
 1
-Gesuche um Auskünfte aus Steuerakten oder um Herausgabe von Steuerakten sind schriftlich an die zuständige Veranlagungsbehörde zu richten.
-Gesuche über Akten der direkten Gemeindesteuern sind an die im Steuerreglement bezeichnete Behörde zu richten.
+Gesuche um Auskünfte aus Steuerakten oder um Herausgabe von Steuerakten sind schriftlich an die zuständige Abteilung des Kantonalen Steueramtes zu richten. Gesuche über Akten der direkten Gemeindesteuern sind
+an die im Steuerreglement bezeichnete Behörde zu richten.*
 2
 Die Gesuche sind zu begründen. In Gesuchen von Gerichtsbehörden in Zivilprozessen ist insbesondere anzugeben, ob das Begehren auf Veranlassung des Steuerpflichtigen selbst, von dessen Prozessgegner im Einverständnis des Steuerpflichtigen oder von Amtes wegen gestellt wird; in
 Strafverfahren ist anzugeben, ob es sich um die Verfolgung eines Offizialdeliktes handelt.
@@ -218,10 +227,10 @@ Einverständnis zur Auskunftserteilung erklärt hat, oder inwiefern ein besonder
 4
 
 614.159.07
-Gesuche um die Ermächtigung eines Beamten oder Angestellten einer
-Steuerbehörde zu Aussagen vor Gericht sind vom Gericht beim Finanzdepartement einzureichen.
 4
 
+Gesuche um die Ermächtigung eines Beamten oder Angestellten einer
+Steuerbehörde zu Aussagen vor Gericht sind vom Gericht beim Finanzdepartement einzureichen.
 § 9
 2. Interne Akten
 1
@@ -232,8 +241,10 @@ nicht herausgegeben werden.
 Verwaltungsbehörden und Gerichten können die für die Erfüllung ihrer
 Aufgaben erforderlichen Auskünfte aus Steuerakten mittels eines elektronischen Abrufverfahrens aus den Datenbanken des Steueramtes erteilt
 werden. Berechtigt sind:
-a)
-das Amt für Finanzen für die Bewirtschaftung von Verlustscheinen;
+a)*
+das Amt für Finanzen für die Bewirtschaftung von Verlustscheinen
+und für Abklärungen über den Rückforderungsanspruch des Staates
+aus unentgeltlicher Rechtspflege und unentgeltlichem Rechtsbeistand (§ 5 Abs. 1 BSt. l);
 b)* das Amt für soziale Sicherheit und die Oberämter für die Abklärung
 der wirtschaftlichen Verhältnisse im Zusammenhang mit
 1.
@@ -272,10 +283,6 @@ die Festsetzung von Beiträgen und Leistungen der Sozialversicherungen,
 die Bewilligung der unentgeltlichen Rechtspflege und
 4.
 die Strafzumessung;
-f)
-das Amt für Landwirtschaft zur Abklärung der Personalien beim
-Vollzug der Landwirtschaftsgesetzgebung;
-
 1)
 
 SR 312.5.
@@ -283,8 +290,11 @@ SR 312.5.
 5
 
 614.159.07
-g)
+f)
 
+das Amt für Landwirtschaft zur Abklärung der Personalien beim
+Vollzug der Landwirtschaftsgesetzgebung;
+g)
 die Kantonspolizei für die Feststellung der Personalien von Grundeigentümern in Ernstfalleinsätzen und für die Aufklärung von Straftaten;
 h)*
 das Amt für Umwelt für die Feststellung der Eigentümeradressen
@@ -304,7 +314,8 @@ Ermittlung von Unterhaltsbeiträgen.
 2
 Das Steueramt und die berechtigte Verwaltungsbehörde oder das berechtigte Gericht stellen sicher, dass die berechtigte Stelle nur auf jene Daten
 Zugriff erhält, die sie zur Erfüllung der in Absatz 1 genannten Aufgaben
-benötigt, und dass der Zugriff an nicht mehr Arbeitsplätzen als erforderlich ermöglicht wird. Die Zugriffe sind zu protokollieren.
+benötigt, und dass der Zugriff an nicht mehr Arbeitsplätzen als erforderlich
+ermöglicht wird. Die Zugriffe sind zu protokollieren.
 3
 Die abgerufenen Daten dürfen nicht für andere als die in Absatz 1 genannten Zwecke verwendet oder an Dritte weiter gegeben werden, die
 nicht an diesen Verfahren beteiligt sind.
@@ -326,7 +337,6 @@ Steuerfunktionären (Steuerweisung Nr. 7) vom 26. Dezember 1961 2);
 b)
 der Regierungsratsbeschluss über Einsichtnahme in Steuerakten
 durch die Ausgleichskasse des Kantons vom 4. Mai 1962 3);
-
 1)
 2)
 3)
@@ -343,7 +353,7 @@ d)
 
 der Regierungsratsbeschluss über Einsichtnahme in Steuerakten
 durch die Schweizerische Unfallversicherungsanstalt, Kreisagentur
-Aarau, vom 24. Mai 19744);
+Aarau, vom 24. Mai 19741);
 der Regierungsratsbeschluss über Einsichtnahme in Steuerakten in
 verwaltungsgerichtlichen Verfahren vom 4. November 1977 2).
 
@@ -352,7 +362,7 @@ verwaltungsgerichtlichen Verfahren vom 4. November 1977 2).
 1
 Diese Verordnung tritt rückwirkend auf den 1. Januar 1986 in Kraft.
 
-4)
+1)
 2)
 
 Nicht publiziert.
@@ -396,6 +406,10 @@ Beschluss
 03.09.2012
 03.09.2012
 03.09.2012
+31.08.2015
+31.08.2015
+31.08.2015
+31.08.2015
 
 8
 
@@ -433,6 +447,10 @@ Inkrafttreten
 01.01.2013
 01.01.2013
 01.01.2013
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 
 Element
 § 5 Abs. 1, d)
@@ -468,6 +486,10 @@ Titel 4bis
 § 9bis Abs. 1, j)
 § 9bis Abs. 1, k)
 § 9bis Abs. 1, l)
+§ 2 Abs. 2
+§ 5 Abs. 3
+§ 8 Abs. 1
+§ 9bis Abs. 1, a)
 
 Änderung
 geändert
@@ -503,6 +525,10 @@ geändert
 geändert
 geändert
 eingefügt
+geändert
+eingefügt
+geändert
+geändert
 
 GS Fundstelle
 GS 2012, 55
@@ -513,10 +539,15 @@ GS 2012, 55
 GS 2012, 55
 GS 2012, 55
 GS 2012, 55
+GS 2015, 38
+GS 2015, 38
+GS 2015, 38
+GS 2015, 38
 
 614.159.07
 * Änderungstabelle - Nach Artikel
 Element
+§ 2 Abs. 2
 § 4 Abs. 2
 § 5 Abs. 1, b)
 § 5 Abs. 1, c)
@@ -534,12 +565,15 @@ Element
 § 5 Abs. 1, p)
 § 5 Abs. 1, q)
 § 5 Abs. 1, r)
+§ 5 Abs. 3
 § 5bis
 § 6 Abs. 1, b)
 § 6 Abs. 1, c)
 § 6 Abs. 1, d)
 §7
+§ 8 Abs. 1
 § 9bis
+§ 9bis Abs. 1, a)
 § 9bis Abs. 1, b)
 § 9bis Abs. 1, h)
 § 9bis Abs. 1, i)
@@ -552,6 +586,7 @@ Titel 4bis
 § 9ter
 
 Beschluss
+31.08.2015
 21.04.1998
 03.09.1996
 03.09.2012
@@ -569,12 +604,15 @@ Beschluss
 26.09.2006
 09.11.2010
 29.10.2007
+31.08.2015
 26.09.2006
 28.03.1995
 03.09.2012
 03.09.1996
 03.09.1996
+31.08.2015
 26.09.2006
+31.08.2015
 03.09.2012
 03.09.2012
 29.10.2007
@@ -587,6 +625,7 @@ Beschluss
 26.09.2006
 
 Inkrafttreten
+01.01.2016
 01.07.1998
 01.01.1997
 01.01.2013
@@ -604,12 +643,15 @@ Inkrafttreten
 01.01.2007
 01.02.2011
 01.01.2008
+01.01.2016
 01.01.2007
 01.01.1995
 01.01.2013
 01.01.1997
 01.01.1997
+01.01.2016
 01.01.2007
+01.01.2016
 01.01.2013
 01.01.2013
 01.01.2008
@@ -624,27 +666,31 @@ Inkrafttreten
 Änderung
 geändert
 geändert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
 geändert
 aufgehoben
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
 eingefügt
 eingefügt
 eingefügt
 eingefügt
 geändert
+eingefügt
 eingefügt
 aufgehoben
 geändert
 geändert
 eingefügt
 totalrevidiert
+geändert
 totalrevidiert
+geändert
 geändert
 geändert
 eingefügt
@@ -657,9 +703,13 @@ eingefügt
 eingefügt
 
 GS Fundstelle
+GS 2015, 38
 GS 2012, 55
 GS 2012, 55
+GS 2015, 38
 GS 2012, 55
+GS 2015, 38
+GS 2015, 38
 GS 2012, 55
 GS 2012, 55
 GS 2012, 55
