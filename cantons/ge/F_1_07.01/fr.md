@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 1 07.01"
 title: "Règlement sur les agents de la police municipale"
 lang: "fr"
-version: "2015-12-16"
-source: "https://www.lexfind.ch/tolv/179607/fr"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/179608/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31839"
 format: "pdf"
 ---
@@ -83,9 +83,9 @@ e) règlement sur les bains publics, du 12 avril 1929; (4)
 f) loi d'application de la législation fédérale sur la circulation routière, du 18 décembre 1987, et son règlement d'exécution; (4)
 g) règlement relatif à la restriction temporaire de la circulation motorisée en cas de pollution de l'air, du 9 février 1989; (4)
 h) règlement sur le service cantonal de la fourrière des véhicules, du 29 septembre 1986; (6)
-i) loi sur la restauration, le débit de boissons et l'hébergement, du 17 décembre 1987, et son règlement d'application; (4)
+i) loi sur la restauration, le débit de boissons, l’hébergement et le divertissement, du 19 mars 2015, et son règlement d’exécution, du 28 octobre 2015; (8)
 j) loi sur la vente à l'emporter des boissons alcooliques, du 22 janvier 2004; (4)
-k) loi sur les spectacles et les divertissements, du 4 décembre 1992, et son règlement d'application; (4)
+k) (8)
 l) loi sur l'interdiction de fumer dans les lieux publics, du 22 janvier 2009, et son règlement d'application; (4)
 m) règlement sur la protection contre le bruit et les vibrations, du 12 février 2003; (4)
 n) loi sur la gestion des déchets, du 20 mai 1999, et son règlement d'application; (4)
@@ -93,7 +93,7 @@ o) loi sur l'énergie, du 18 septembre 1986; (4)
 p) règlement sur la police rurale, du 20 décembre 1955; (4)
 q) règlement d'application de la loi fédérale sur les épizooties, du 30 mai 1969; (4)
 r) loi sur les chiens, du 18 mars 2011, et son règlement d'application, du 27 juillet 2011, et règlement de la fourrière cantonale, du 2 mai 1990; (4)
-s) règlement sur la conservation de la végétation arborée, du 27 octobre 1999, en ce qui concerne les chenilles processionnaires. (8)
+s) règlement sur la conservation de la végétation arborée, du 27 octobre 1999, en ce qui concerne les chenilles processionnaires. (9)
 
 Art. 9 (7) Droit fédéral
 1 Les agents de la police municipale sont habilités à traiter les délits et contraventions :
@@ -177,6 +177,7 @@ Entrée en vigueur
 21.08.2013
 16.04.2014
 19.08.2015
+28.10.2015
 09.12.2015
 
 01.06.2010
@@ -186,6 +187,7 @@ Entrée en vigueur
 01.09.2013
 23.04.2014
 01.09.2015
+01.01.2016
 16.12.2015
 
 Modifications :
@@ -196,4 +198,5 @@ Modifications :
 5. n. : 3A, 11/3; n.t. : 9, chap. V, 12, 13, 15/1
 6. n.t. : 8/h
 7. n.t. : 9, 12, 15/3; a. : 11/3
-8. n. : 8/s
+8. n.t. : 8/i; a. : 8/k
+9. n. : 8/s
