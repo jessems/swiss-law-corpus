@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "411.11"
 title: "Verordnung zu den Disziplinarmassnahmen"
 lang: "de"
-version: "2013-01-01"
-source: "https://ar.clex.ch/api/de/texts_of_law/411.11/versions/801/show_as_json"
+version: "2016-01-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/411.11/versions/987/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2422"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>zu den Disziplinarmassnahmen
 
 (Disziplinarverordnung)
 
-vom 25.03.2003 (Stand 01.01.2013)
+vom 25.03.2003 (Stand 01.01.2016)
 
 Der Regierungsrat des Kantons Appenzell A.Rh.,
 
@@ -83,7 +83,7 @@ Die Wegweisung vom Unterricht ist in Form einer Verfügung anzuordnen.
 
 <sup>2</sup> Vor dem Erlass einer Verfügung ist der oder dem betroffenen Lernenden und den Erziehungsberechtigten das rechtliche Gehör zu gewähren. Verfügungen haben eine Rechtsmittelbelehrung zu enthalten.
 
-<sup>3</sup> Ordnen Schulkommission oder Gemeinderat Massnahmen an, ist das Departement Bildung zu informieren.
+<sup>3</sup> Ordnen Schulkommission oder Gemeinderat Massnahmen an, ist das Departement Bildung und Kultur zu informieren. \*
 
 ###### Art. 8 Inkraftsetzung
 
@@ -98,6 +98,7 @@ Lf. Nr. / Abl. 830
 | 25.03.2003 | 01.08.2003 | Erlass | Erstfassung | 830 |
 | 11.12.2012 | 01.01.2013 | Art. 4 Abs. 3 | geändert | 1241 / 2012, S. 1504 |
 | 11.12.2012 | 01.01.2013 | Art. 4 Abs. 4, a) | geändert | 1241 / 2012, S. 1504 |
+| 11.05.2015 | 01.01.2016 | Art. 7 Abs. 3 | geändert | 1287 / 2015, S. 588 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -106,6 +107,7 @@ Lf. Nr. / Abl. 830
 | Erlass | 25.03.2003 | 01.08.2003 | Erstfassung | 830 |
 | Art. 4 Abs. 3 | 11.12.2012 | 01.01.2013 | geändert | 1241 / 2012, S. 1504 |
 | Art. 4 Abs. 4, a) | 11.12.2012 | 01.01.2013 | geändert | 1241 / 2012, S. 1504 |
+| Art. 7 Abs. 3 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
 
 [^1]: bGS 411.0
 [^2]: bGS 411.1
