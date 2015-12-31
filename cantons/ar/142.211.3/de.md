@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "142.211.3"
 title: "Weisungen über die Kriterien zur individuellen Lohnbestimmung für Lehrende an kantonalen Schulen"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/9491/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/9492/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2650"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Weisungen
 über die Kriterien zur individuellen
 Lohnbestimmung für Lehrende an kantonalen
 Schulen
-vom 26. Mai 2010 (Stand 1. Januar 2015)
+vom 26. Mai 2010 (Stand 1. Januar 2016)
 
 Der Regierungsrat von Appenzell Ausserrhoden,
 gestützt auf Art. 18 Abs. 5 der Besoldungsverordnung vom 30. Oktober
@@ -143,8 +143,9 @@ Lohnmassnahmen nach Abs. 1 können ausgesetzt werden, wenn der Regierungsrat im 
 -kürzungen zur Verfügung steht1), keinen Anteil für individuelle Lohnmassnahmen vorsieht.
 3
 
-Das Departement Bildung informiert den Regierungsrat jährlich über die individuellen Lohnmassnahmen, die Nichtbeförderungen und die zusätzlichen
-Anstiege.
+Das Departement Bildung und Kultur informiert den Regierungsrat jährlich
+über die individuellen Lohnmassnahmen, die Nichtbeförderungen und die
+zusätzlichen Anstiege. *
 Art. 7
 
 Zeitpunkt und Dauer der Laufbahnqualifikation
@@ -264,9 +265,8 @@ gut beurteilt, so wird umgehend ein Laufbahnqualifikationsverfahren eingeleitet 
 das Laufbahnqualifikationsverfahren, werden rückwirkend individuelle Lohnmassnahmen gewährt.
 2
 
-Besteht eine Lehrende oder ein Lehrender das Laufbahnqualifikationsverfahren nicht, so ordnet die Schulleitung im nächsten Kalenderjahr eine
-Wiederholung der Laufbahnqualifikation an. Individuelle Lohnmassnahmen
-werden erst dann wieder gewährt, wenn das Laufbahnqualifikationsverfahren bestanden ist.
+Besteht eine Lehrende oder ein Lehrender das Laufbahnqualifikationsverfahren nicht, so ordnet die Schulleitung im nächsten Kalenderjahr eine Wiederholung der Laufbahnqualifikation an. Individuelle Lohnmassnahmen werden erst dann wieder gewährt, wenn das Laufbahnqualifikationsverfahren
+bestanden ist.
 3
 
 Bei wiederholter Nichtbeförderung oder bei deutlich ungenügenden Leistungen prüft die Schulleitung die Auflösung des Arbeitsverhältnisses. Vorbehalten bleiben weitere Massnahmen.4)
@@ -498,7 +498,7 @@ Ausserrhodische Gesetzessammlung
 
 4
 
-Sofern der Regierungsrat im Rahmen des Budgets generelle Lohnmassnahmen für die kantonalen Angestellten beschliesst1), werden die Tabellenwerte von Abs. 1 entsprechend angepasst und im Amtsblatt veröffentlicht.
+Sofern der Regierungsrat im Rahmen des Budgets generelle Lohnmassnahmen für die kantonalen Angestellten beschliesst2), werden die Tabellenwerte von Abs. 1 entsprechend angepasst und im Amtsblatt veröffentlicht.
 5
 
 Erbringen einzelne Lehrende aussergewöhnlich gute Leistungen, kann ihnen die Schulleitung einen zusätzlichen Anstieg in der Laufbahnstufe bewilligen.
@@ -524,7 +524,7 @@ IV. Inkrafttreten
 Art. 16
 1
 
-Abschnitt III tritt für alle am 1. August 2010 oder später eintretenden Lehrenden am 1. August 2010 in Kraft; für Lehrende mit bestehenden Arbeitsverträgen am 1. Januar 2011. Die bestehenden Löhne sind garantiert.2) Die
+Abschnitt III tritt für alle am 1. August 2010 oder später eintretenden Lehrenden am 1. August 2010 in Kraft; für Lehrende mit bestehenden Arbeitsverträgen am 1. Januar 2011. Die bestehenden Löhne sind garantiert.1) Die
 bestehenden Arbeitsverträge werden beibehalten.
 2
 
@@ -536,8 +536,8 @@ Per 1. Januar 2011 werden alle Lehrenden auf der nächst höheren Laufbahnstufe 
 a)
 b)
 
-1)
 2)
+1)
 
 8
 
@@ -642,6 +642,10 @@ Inkrafttreten
 
 01.01.2015
 
+11.05.2015
+
+01.01.2016
+
 Element
 Art. 5 Abs. 2, b)
 Art. 5 Abs. 3
@@ -666,6 +670,7 @@ Art. 14 Abs. 1, Tabelle, "37"
 Art. 14 Abs. 1, Tabelle, "38"
 Art. 14 Abs. 1, Tabelle, "39"
 Art. 14 Abs. 1, Tabelle, "40"
+Art. 6 Abs. 3
 
 Änderung
 geändert
@@ -755,6 +760,10 @@ eingefügt
 
 1277 / 2014, S. 1356
 
+geändert
+
+1287 / 2015, S. 588
+
 9
 
 142.211.3
@@ -766,6 +775,7 @@ Element
 Art. 5 Abs. 2, b)
 Art. 5 Abs. 2, b1)
 Art. 5 Abs. 3
+Art. 6 Abs. 3
 Art. 14 Abs. 1, Tabelle, "21"
 Art. 14 Abs. 1, Tabelle, "22"
 Art. 14 Abs. 1, Tabelle, "23"
@@ -793,24 +803,28 @@ Beschluss
 20.03.2012
 09.12.2014
 20.03.2012
+11.05.2015
 09.12.2014
 
 Inkrafttreten
 01.05.2012
 01.01.2015
 01.05.2012
+01.01.2016
 01.01.2015
 
 Änderung
 geändert
 eingefügt
 eingefügt
+geändert
 eingefügt
 
 Lf. Nr. / Abl.
 1218 / 2012, S. 364
 1277 / 2014, S. 1356
 1218 / 2012, S. 364
+1287 / 2015, S. 588
 1277 / 2014, S. 1356
 
 09.12.2014
