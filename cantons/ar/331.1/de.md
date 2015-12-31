@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "331.1"
 title: "Verordnung über das automatisierte Strafregister"
 lang: "de"
-version: "2011-01-01"
-source: "https://ar.clex.ch/api/de/texts_of_law/331.1/versions/313/show_as_json"
+version: "2016-01-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/331.1/versions/985/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2200"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über das automatisierte Strafregister
 
-vom 09.05.2000 (Stand 01.01.2011)
+vom 09.05.2000 (Stand 01.01.2016)
 
 Der Regierungsrat des Kantons Appenzell A.Rh.,
 
@@ -23,7 +23,7 @@ verordnet:
 
 ###### Art. 1 Zuständigkeit
 
-<sup>1</sup> Die kantonale Koordinationsstelle für das automatisierte Strafregister (Register) gemäss Art. 360<sup>bis</sup> StGB wird unter Aufsicht des Departements Sicherheit und Justiz beim Justizsekretariat geführt.
+<sup>1</sup> Die kantonale Koordinationsstelle für das automatisierte Strafregister (Register) gemäss Art. 360<sup>bis</sup> StGB wird unter Aufsicht des Departements Inneres und Sicherheit beim Justizsekretariat geführt. \*
 
 ###### Art. 2 Aufgaben
 
@@ -59,7 +59,7 @@ verordnet:
 
 ###### Art. 6 Schlussbestimmungen
 
-<sup>1</sup> Gerichtsinstanzen und Behörden können für die Erfüllung ihrer Aufgaben von der Justizdirektion ermächtigt werden, im Bedarfsfall direkt Auszüge aus dem Register einzuholen.
+<sup>1</sup> Gerichtsinstanzen und Behörden können für die Erfüllung ihrer Aufgaben vom Departement Inneres und Sicherheit ermächtigt werden, im Bedarfsfall direkt Auszüge aus dem Register einzuholen. \*
 
 <sup>2</sup> Diese Verordnung tritt sofort in Kraft. Sie ersetzt die Verordnung über das kantonale Strafregister vom 17. Dezember 1991.[^7]
 
@@ -71,13 +71,17 @@ Lf. Nr. / Abl. 728
 |---|---|---|---|---|
 | 09.05.2000 | 09.05.2000 | Erlass | Erstfassung | 728 |
 | 07.12.2010 | 01.01.2011 | Art. 4 Abs. 2 | geändert | 1180 / 2010, S. 1505 |
+| 11.05.2015 | 01.01.2016 | Art. 1 Abs. 1 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 6 Abs. 1 | geändert | 1287 / 2015, S. 588 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Lf. Nr. / Abl. |
 |---|---|---|---|---|
 | Erlass | 09.05.2000 | 09.05.2000 | Erstfassung | 728 |
+| Art. 1 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
 | Art. 4 Abs. 2 | 07.12.2010 | 01.01.2011 | geändert | 1180 / 2010, S. 1505 |
+| Art. 6 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
 
 [^1]: Strafprozessordnung (bGS 321.1)
 [^2]: StGB (SR 311.0)
