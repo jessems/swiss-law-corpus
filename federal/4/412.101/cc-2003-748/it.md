@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/748"
 title: "Ordinanza del 19 novembre 2003 sulla formazione professionale (OFPr)"
 short: "OFPr"
 lang: "it"
-version: "2015-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/748/20150101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-748-20150101-it-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/748/20160101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-748-20160101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla formazione professionale
 412.101
 
 (OFPr)
-del 19 novembre 2003 (Stato 1° gennaio 2015)
+del 19 novembre 2003 (Stato 1° gennaio 2016)
 
 Il Consiglio federale svizzero,
 visto l’articolo 65 capoverso 1 della legge del 13 dicembre 20021
@@ -1533,6 +1533,8 @@ Contributi per prestazioni particolari di interesse pubblico
 contributi federali per prestazioni particolari di interesse pubblico ai sensi
 dell’articolo 55 LFPr coprono al massimo il 60 per cento dei costi. In caso di eccezioni motivate possono raggiungere l’80 per cento.
 
+1bis Sono considerate prestazioni particolari di interesse pubblico anche i provvedimenti e i progetti della cooperazione internazionale in materia di formazione professionale che contribuiscono al rafforzamento del sistema svizzero della formazione
+professionale.18
 2 I contributi sono commisurati:
 
 a.
@@ -1549,7 +1551,7 @@ all’urgenza del provvedimento.
 
 3 I contributi sono concessi per al massimo cinque anni. È possibile una proroga.
 
-Art. 6518
+Art. 6519
 
 ed esami professionali federali superiori
 (art. 56 LFPr)
@@ -1562,7 +1564,7 @@ il 60 per cento dei costi.
 
 può essere concesso un contributo pari al massimo all’80 per cento dei costi. Le
 domande di contributo devono essere specialmente motivate.
-Art. 65a19
+Art. 65a20
 
 Contributi per i cicli di formazione delle scuole specializzate
 superiori
@@ -1574,6 +1576,11 @@ scuole specializzate superiori coprono al massimo il 25 per cento dei costi.
 2 I contributi a favore di cicli di formazione delle scuole specializzate superiori sono
 
 concessi soltanto se:
+
+18
+19
+20
+
 a.
 
 i cicli di formazione sono offerti da organizzazioni del mondo del lavoro
@@ -1583,7 +1590,17 @@ b.
 
 per i cicli di formazione non vengono pagati contributi cantonali.
 
+Introdotto dal n. I dell’O del 25 set. 2015, in vigore dal 1° gen. 2016 (RU 2015 3807).
+Nuovo testo giusta il n. I dell’O del 14 nov. 2012, in vigore dal 1° gen. 2013
+(RU 2012 6473).
+Introdotto dal n. I dell’O del 14 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 6473).
+
+23
+
+412.101
 Art. 66
+
+Istruzione professionale
 
 Procedura di concessione dei contributi
 (art. 57 LFPr)
@@ -1596,19 +1613,6 @@ rendiconto di progetti ai sensi degli articoli 54–56 LFPr.
 sottopone le richieste alla valutazione della Commissione federale della
 formazione professionale. I progetti di cui all’articolo 54 LFPr sono sottoposti alla
 Commissione se i loro costi superano i 250 000 franchi.
-
-18
-19
-
-Nuovo testo giusta il n. I dell’O del 14 nov. 2012, in vigore dal 1° gen. 2013
-(RU 2012 6473).
-Introdotto dal n. I dell’O del 14 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 6473).
-
-23
-
-412.101
-
-Istruzione professionale
 
 3 Nella decisione relativa alla concessione di un contributo a un progetto ai sensi
 
@@ -1655,12 +1659,17 @@ La riduzione è di al massimo un terzo.
 Sezione 5: Fondo per la formazione professionale
 Art. 68
 
-Richiesta di dichiarazione di obbligatorietà20
+Richiesta di dichiarazione di obbligatorietà21
 (art. 60 LFPr)
 
 1 Le richieste di dichiarazione di obbligatorietà della partecipazione a un fondo per
 
 la formazione professionale sono presentate da:
+
+21
+
+24
+
 a.
 
 organizzazioni del mondo del lavoro d’importanza nazionale e attive su tutto
@@ -1671,14 +1680,15 @@ b.
 organizzazioni del mondo del lavoro attive a livello regionale, per le aziende
 del ramo della loro regione.
 
+Introdotta dal n. I dell’O del 3 dic. 2010, in vigore dal 1° gen. 2011 (RU 2010 6005).
+
+Formazione professionale. O
+
+412.101
+
 2 La domanda è presentata per scritto alla SEFRI e contiene segnatamente le seguen-
 
 ti indicazioni:
-
-20
-
-24
-
 a.
 
 i provvedimenti da incoraggiare;
@@ -1695,13 +1705,7 @@ d.
 
 se del caso, la delimitazione regionale;
 
-Introdotta dal n. I dell’O del 3 dic. 2010, in vigore dal 1° gen. 2011 (RU 2010 6005).
-
-Formazione professionale. O
-
 e.
-
-412.101
 
 la delimitazione delle prestazioni in rapporto ad altri fondi per la formazione
 professionale.
@@ -1713,9 +1717,9 @@ dell’articolo 60 capoverso 4 lettera b LFPr, se propone direttamente un’offe
 occupa prevalentemente di formazione e di formazione continua nel ramo o se
 partecipa a una simile offerta.
 
-4 a 7 …21
+4 a 7 …22
 
-Art. 68a22
+Art. 68a23
 
 Riscossione dei contributi
 (art. 60 LFPr)
@@ -1733,8 +1737,8 @@ differenza è calcolata proporzionalmente ai contributi per la stessa prestazion
 decisione se l’azienda lo richiede o è inadempiente.
 4 Le decisioni sui contributi passate in giudicato sono parificate alle decisioni giudi-
 
-ziarie ai sensi dell’articolo 80 della legge federale dell’11 aprile 188923 sulla esecuzione e sul fallimento.
-Art. 68b24
+ziarie ai sensi dell’articolo 80 della legge federale dell’11 aprile 188924 sulla esecuzione e sul fallimento.
+Art. 68b25
 
 Verifica dell’utilizzazione delle risorse del fondo,
 tenuta dei conti e revisione
@@ -1744,16 +1748,13 @@ tenuta dei conti e revisione
 2 Per la tenuta dei conti dei fondi per la formazione professionale dichiarati obbliga-
 
 tori dal Consiglio federale si applicano le disposizioni di cui agli articoli 957–964
-del Codice delle obbligazioni25.
-3 I conti dei fondi dichiarati obbligatori dal Consiglio federale sono sottoposti
-annualmente a revisione da parte di servizi indipendenti. I rapporti di revisione sono
-trasmessi per conoscenza alla SEFRI.
+del Codice delle obbligazioni26.
 
-21
 22
 23
 24
 25
+26
 
 Abrogati dal n. I dell’O del 3 dic. 2010, con effetto dal 1° gen. 2011 (RU 2010 6005).
 Introdotto dal n. I dell’O del 3 dic. 2010, in vigore dal 1° gen. 2011 (RU 2010 6005).
@@ -1768,8 +1769,12 @@ RS 220
 
 Istruzione professionale
 
-Capitolo 9: Riconoscimento di titoli esteri26
-Art. 6927
+3 I conti dei fondi dichiarati obbligatori dal Consiglio federale sono sottoposti
+annualmente a revisione da parte di servizi indipendenti. I rapporti di revisione sono
+trasmessi per conoscenza alla SEFRI.
+
+Capitolo 9: Riconoscimento di titoli esteri27
+Art. 6928
 
 Entrata nel merito
 (art. 68 LFPr)
@@ -1788,7 +1793,7 @@ il detentore del titolo estero dimostra di possedere le necessarie conoscenze
 linguistiche in una lingua ufficiale della Confederazione per l’esercizio della
 professione in Svizzera.
 
-Art. 69a28
+Art. 69a29
 
 Professioni regolamentate
 (art. 68 LFPr)
@@ -1819,15 +1824,11 @@ SEFRI o terzi adottano, se necessario in collaborazione con esperti, provvedimen
 atti a compensare le differenze tra il titolo estero e il titolo svizzero (provvedimenti
 di compensazione), in particolare sotto forma di esame di idoneità o di ciclo di
 formazione di adeguamento. Qualora la compensazione dovesse comportare lo
-svolgimento di gran parte della formazione svizzera il ricorso ai provvedimenti di
-compensazione è escluso.
-3 I costi dei provvedimenti di compensazione sono addebitati ai candidati.
-
-26
-
 27
 
 28
+
+29
 
 26
 
@@ -1843,9 +1844,13 @@ e sul coordinamento del settore universitario svizzero, in vigore dal 1° gen. 2
 
 Formazione professionale. O
 
-Art. 69b29
-
 412.101
+
+svolgimento di gran parte della formazione svizzera il ricorso ai provvedimenti di
+compensazione è escluso.
+3 I costi dei provvedimenti di compensazione sono addebitati ai candidati.
+
+Art. 69b30
 
 Professioni non regolamentate
 (art. 68 LFPr)
@@ -1857,7 +1862,7 @@ SEFRI o terzi classificano il titolo in base al sistema di formazione svizzero m
 2 Se sono soddisfatte tutte le condizioni di cui all’articolo 69a capoverso 1, la SEFRI
 
 o terzi riconoscono il titolo estero.
-Art. 69c30
+Art. 69c31
 
 Riconoscimento delle qualifiche professionali croate
 (art. 68 LFPr)
@@ -1865,8 +1870,8 @@ Riconoscimento delle qualifiche professionali croate
 1 Le qualifiche professionali croate conseguite da cittadini dell’UE/AELS che con-
 
 sentono di esercitare una professione regolamentata in Svizzera sono riconosciute in
-applicazione della direttiva 2005/36/CE31 nella versione in vigore secondo l’allegato
-III sezione A numero 1 dell’Accordo del 21 giugno 199932 tra la Confederazione
+applicazione della direttiva 2005/36/CE32 nella versione in vigore secondo l’allegato
+III sezione A numero 1 dell’Accordo del 21 giugno 199933 tra la Confederazione
 Svizzera, da una parte, e la Comunità europea ed i suoi Stati membri, dall’altra, sulla
 libera circolazione delle persone.
 2 Per
@@ -1874,17 +1879,13 @@ libera circolazione delle persone.
 quanto riguarda il sistema settoriale di riconoscimento delle qualifiche di
 infermieri responsabili dell’assistenza generale sono applicabili le disposizioni
 pertinenti dell’allegato III numero 1 del trattato di adesione della Repubblica di
-Croazia all’UE33 e della direttiva 2013/25/UE34.
-
-Art. 7035
-
-29
+Croazia all’UE34 e della direttiva 2013/25/UE35.
 
 30
+
 31
 32
 33
-
 34
 
 35
@@ -1910,15 +1911,14 @@ Croazia all’Unione europea, versione GU L 112 del 24.4.2012, p. 10.
 Direttiva 2013/25/UE del Consiglio del 13 maggio 2013 che adegua determinate direttive
 in materia di diritto di stabilimento e libera prestazione dei servizi a motivo dell’adesione
 della Repubblica di Croazia, versione GU L 158 del 10.6.2013, p. 368.
-Abrogato dal n. 2 dell’all. all’O del 12 nov. 2014 concernente la L sulla promozione
-e sul coordinamento del settore universitario svizzero, con effetto dal 1° gen. 2015
-(RU 2014 4137).
 
 27
 
 412.101
 
 Istruzione professionale
+
+Art. 7036
 
 Capitolo 10: Disposizioni finali
 Sezione 1: Esecuzione
@@ -1936,21 +1936,21 @@ SEFRI è l’organo di contatto per il mutuo riconoscimento dei diplomi
 nell’ambito dell’esecuzione dei seguenti accordi internazionali:
 a.
 
-Accordo del 21 giugno 199936 tra la Confederazione Svizzera, da una parte,
+Accordo del 21 giugno 199937 tra la Confederazione Svizzera, da una parte,
 e la Comunità europea ed i suoi Stati membri, dall’altra, sulla libera circolazione delle persone;
 
 b.
 
-Convenzione del 4 gennaio 196037 istitutiva dell’Associazione europea di
+Convenzione del 4 gennaio 196038 istitutiva dell’Associazione europea di
 libero scambio (AELS).
 
-Art. 71a38
+Art. 71a39
 
 Emolumenti della SEFRI
 
 Gli emolumenti per le decisioni di prima istanza e le prestazioni riguardanti il campo
 d’attività della SEFRI sono disciplinati nell’ordinanza sugli emolumenti SEFRI del
-16 giugno 200639.
+16 giugno 200640.
 Art. 72
 
 Diritto d’accesso e obbligo d’informazione
@@ -1970,17 +1970,18 @@ Ritiro di certificati e titoli
 1 La SEFRI ritira certificati e titoli ottenuti illecitamente. È fatto salvo il persegui-
 
 mento penale.
-2 La revoca definitiva di un certificato è comunicata ai Cantoni; un’eventuale iscri-
-
-zione nel registro pubblico è cancellata.
-
 36
+
 37
 38
 39
+40
 
 28
 
+Abrogato dal n. 2 dell’all. all’O del 12 nov. 2014 concernente la L sulla promozione
+e sul coordinamento del settore universitario svizzero, con effetto dal 1° gen. 2015
+(RU 2014 4137).
 RS 0.142.112.681
 RS 0.632.31
 Introdotto dal n. 2 dell’all. all’O dal 16 giu. 2006 sugli emolumenti del SEFRI, in vigore
@@ -1991,12 +1992,16 @@ Formazione professionale. O
 
 412.101
 
+2 La revoca definitiva di un certificato è comunicata ai Cantoni; un’eventuale iscri-
+
+zione nel registro pubblico è cancellata.
+
 Sezione 2: Abrogazione e modifica del diritto vigente
 Art. 74
 1 L’abrogazione e la modifica del diritto vigente sono disciplinate nell’allegato.
 2 La SEFRI è competente dell’abrogazione dei regolamenti di tirocinio emanati dal
 
-DEFR in base all’articolo 12 della legge federale del 19 aprile 197840 sulla formazione professionale.
+DEFR in base all’articolo 12 della legge federale del 19 aprile 197841 sulla formazione professionale.
 
 Sezione 3: Disposizioni transitorie
 Art. 75
@@ -2029,16 +2034,12 @@ di applicazione del diritto anteriore
 
 1 I responsabili della formazione professionale non soggetti al campo di applicazione
 
-della legge federale del 19 aprile 197841 sulla formazione professionale che hanno
+della legge federale del 19 aprile 197842 sulla formazione professionale che hanno
 svolto un’attività formativa per almeno cinque anni sono considerati qualificati ai
 sensi degli articoli 44 e 45.
-2 La Commissione federale per i responsabili della formazione professionale verifica
-
-l’equipollenza delle qualifiche dei seguenti responsabili della formazione professionale:
-
-40
-
 41
+
+42
 
 [RU 1979 1687, 1985 660 n. I 21, 1987 600 art. 17 n. 3, 1991 857 all. n. 4, 1992 288 all.
 n. 17 2521 art. 55 n. 1, 1996 2588 art. 25 n. 2 e all. n. 1, 1998 1822 art. 2, 1999 2374 n. I
@@ -2051,6 +2052,9 @@ n. 17 2521 art. 55 n. 1, 1996 2588 art. 25 n. 2 e all. n. 1, 1998 1822 art. 2, 1
 
 Istruzione professionale
 
+2 La Commissione federale per i responsabili della formazione professionale verifica
+
+l’equipollenza delle qualifiche dei seguenti responsabili della formazione professionale:
 a.
 
 formatori attivi in corsi interaziendali e in altri luoghi di formazione equivalenti, in scuole d’arti e mestieri e in altre istituzioni riconosciute di formazione professionale pratica;
@@ -2066,7 +2070,7 @@ eventuali qualificazioni complementari.
 4 Eventuali qualificazioni complementari devono avvenire entro cinque anni dalla
 
 decisione della SEFRI.
-Art 76a42
+Art 76a43
 
 Abilitazione all’insegnamento dell’educazione fisica
 
@@ -2084,29 +2088,22 @@ cui all’articolo 53 capoverso 2 LFPr sono interamente cofinanziati dalla Confe
 2 Durante i primi quattro anni dall’entrata in vigore della LFPr si applica il seguente
 
 disciplinamento:
+a.
 
-42
 43
 44
 45
 46
+47
 
 30
 
-a.
-
 i compiti di cui all’articolo 53 capoverso 2 LFPr per i quali finora la Confederazione ha versato contributi in base a una delle seguenti leggi sono sostenuti anche in seguito in base a tali leggi:
-1. legge federale del 19 aprile 197843 sulla formazione professionale,
-2. legge del 29 aprile 199844 sull’agricoltura,
-3. legge forestale del 4 ottobre 199145,
-4. legge federale del 19 giugno 199246 sugli aiuti finanziari alle scuole
+1. legge federale del 19 aprile 197844 sulla formazione professionale,
+2. legge del 29 aprile 199845 sull’agricoltura,
+3. legge forestale del 4 ottobre 199146,
+4. legge federale del 19 giugno 199247 sugli aiuti finanziari alle scuole
 superiori di lavoro sociale;
-
-b.
-
-gli altri compiti di cui all’articolo 53 capoverso 2 LFPr sono sostenuti dalla
-Confederazione nei limiti dei mezzi a disposizione secondo l’articolo 53
-capoverso 1.
 
 Introdotto dall’art. 82 n. 3 dell’O del 23 mag. 2012 sulla promozione dello sport, in vigore
 dal 1° ott. 2012 (RU 2012 3967).
@@ -2117,10 +2114,15 @@ RS 921.0
 
 Formazione professionale. O
 
+b.
+
 Art. 78
 
 412.101
 
+gli altri compiti di cui all’articolo 53 capoverso 2 LFPr sono sostenuti dalla
+Confederazione nei limiti dei mezzi a disposizione secondo l’articolo 53
+capoverso 1.
 Progetti di costruzione e locazioni
 (art. 73 cpv. 3 LFPr)
 
@@ -2163,14 +2165,14 @@ Allegato
 
 Abrogazione e modifica del diritto vigente
 I
-L’ordinanza del 7 novembre 197947 sulla formazione professionale (OFP) è
+L’ordinanza del 7 novembre 197948 sulla formazione professionale (OFP) è
 abrogata.
 II
 Le seguenti ordinanze sono modificate come segue:
-…48
+…49
 
-47
 48
+49
 
 32
 
