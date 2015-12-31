@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "411.12"
 title: "Verordnung zu den Förderangeboten in den Gemeinden"
 lang: "de"
-version: "2003-08-01"
-source: "https://www.lexfind.ch/tolv/7942/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/7944/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2181"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung
 zu den Förderangeboten in den Gemeinden
-vom 8. April 2003 (Stand 1. August 2003)
+vom 8. April 2003 (Stand 1. Januar 2016)
 
 Der Regierungsrat des Kantons Appenzell A.Rh.,
 gestützt auf Art. 8 Abs. 5 der Verordnung vom 26. März 2001 zum Gesetz
@@ -52,8 +52,8 @@ Ausbildung zu verfügen.
 1)
 
 Schulverordnung (bGS 411.1)
-
-831
+* vgl. Änderungstabelle am Schluss des Erlasses
+Lf. Nr. / Abl. 831
 
 1
 
@@ -138,7 +138,8 @@ der Regel nach dem letzten Kindergartenjahr. In Einzelfällen ist auch ein
 späterer Zeitpunkt möglich.
 5
 
-Das Departement Bildung kann zum Einschulungsjahr und zur Einführungsklasse Rahmenbedingungen, namentlich einen Rahmenlehrplan, erlassen.
+Das Departement Bildung und Kultur kann zum Einschulungsjahr und zur
+Einführungsklasse Rahmenbedingungen, namentlich einen Rahmenlehrplan, erlassen. *
 Art. 6
 
 Kleinklassen
@@ -312,8 +313,8 @@ Erweisen sich angeordnete Massnahmen als ungenügend, ist die oder der
 Lernende durch die Schulleitung mit dem Einverständnis der Erziehungsberechtigten beim Schulpsychologischen Dienst anzumelden.
 4
 
-Das Departement Bildung kann neben dem Schulpsychologischen Dienst
-weitere Massnahmen zur Förderung von Lernenden, welche zu weitergehenden Leistungen fähig sind, anbieten oder unterstützen.
+Das Departement Bildung und Kultur kann neben dem Schulpsychologischen Dienst weitere Massnahmen zur Förderung von Lernenden, welche
+zu weitergehenden Leistungen fähig sind, anbieten oder unterstützen. *
 
 VI. Massnahmen für fremdsprachige Lernende, welche keine
 oder nur geringe Deutschkenntnisse haben
@@ -393,12 +394,13 @@ Massnahmen der Gemeinden zur Qualitätssicherung.
 
 2
 
-Das Departement Bildung stellt den Gemeinden eine standardisierte Vorlage zur Verfügung und genehmigt die Konzepte.
+Das Departement Bildung und Kultur stellt den Gemeinden eine standardisierte Vorlage zur Verfügung und genehmigt die Konzepte. *
 3
 
-Die Gemeinden erstatten dem Departement Bildung jeweils auf Ende eines
-Schuljahres Bericht zu den Förderangeboten. Das Departement Bildung
-kann einzelne Massnahmen der Gemeinden auf ihre Wirksamkeit überprüfen.
+Die Gemeinden erstatten dem Departement Bildung und Kultur jeweils auf
+Ende eines Schuljahres Bericht zu den Förderangeboten. Das Departement
+Bildung und Kultur kann einzelne Massnahmen der Gemeinden auf ihre
+Wirksamkeit überprüfen. *
 
 VIII. Schlussbestimmungen
 Art. 16
@@ -411,3 +413,77 @@ Inkrafttreten
 Die Verordnung tritt am 1. August 2003 in Kraft.
 
 7
+
+411.12
+
+Ausserrhodische Gesetzessammlung
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+11.05.2015
+11.05.2015
+11.05.2015
+11.05.2015
+
+8
+
+Inkrafttreten
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+
+Element
+Art. 5 Abs. 5
+Art. 12 Abs. 4
+Art. 15 Abs. 2
+Art. 15 Abs. 3
+
+Änderung
+geändert
+geändert
+geändert
+geändert
+
+Lf. Nr. / Abl.
+1287 / 2015, S. 588
+1287 / 2015, S. 588
+1287 / 2015, S. 588
+1287 / 2015, S. 588
+
+Ausserrhodische Gesetzessammlung
+
+411.12
+
+Änderungstabelle - Nach Artikel
+Element
+Art. 5 Abs. 5
+Art. 12 Abs. 4
+Art. 15 Abs. 2
+Art. 15 Abs. 3
+
+Beschluss
+11.05.2015
+11.05.2015
+11.05.2015
+11.05.2015
+
+Inkrafttreten
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+
+Änderung
+geändert
+geändert
+geändert
+geändert
+
+Lf. Nr. / Abl.
+1287 / 2015, S. 588
+1287 / 2015, S. 588
+1287 / 2015, S. 588
+1287 / 2015, S. 588
+
+9
