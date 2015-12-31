@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "126.1"
 title: "Gesetz über das Staatspersonal"
 lang: "de"
-version: "2014-07-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/126.1/versions/4316/show_as_json"
+version: "2016-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/126.1/versions/4515/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15992"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Gesetz über das Staatspersonal
 
-Vom 27.09.1992 (Stand 01.07.2014)
+Vom 27.09.1992 (Stand 01.01.2016)
 
 Der Kantonsrat von Solothurn
 
@@ -410,7 +410,7 @@ Einzelheiten regelt der Regierungsrat in der Verordnung.
 
 <sup>4</sup> Der Kantonsrat regelt auf Antrag der Finanzkommission die Besoldungen und die Entschädigungen für die Mitglieder des Regierungsrates.\*
 
-<sup>5</sup> Mitglieder des Regierungsrates, welche nicht wiedernominiert oder nicht wiedergewählt werden und ohne Anspruch auf Leistungen nach der Verordnung über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge für die Mitglieder des Regierungsrates[^6] aus dem Amt ausscheiden, erhalten eine Abgangsentschädigung von sechs Monatslöhnen.\*
+<sup>5</sup> …\*
 
 ###### § 45<sup>bis</sup>\* Gesamtarbeitsvertrag
 
@@ -569,8 +569,8 @@ Einzelheiten regelt der Regierungsrat in der Verordnung.
 
 <sup>2</sup> Insbesondere sind aufgehoben:
 
-- a) das Gesetz vom 23. November 1941 über das Staatspersonal[^7];
-- b) § 27 des Gesetzes über die Kantonsschule Solothurn vom 29. August 1909[^8].
+- a) das Gesetz vom 23. November 1941 über das Staatspersonal[^6];
+- b) § 27 des Gesetzes über die Kantonsschule Solothurn vom 29. August 1909[^7].
 
 ###### § 63 Inkrafttreten
 
@@ -704,6 +704,7 @@ GS 92, 594
 | 24.01.2012 | 01.08.2012 | § 3 Abs. 1 | geändert | GS 2012, 5 |
 | 03.07.2013 | 01.01.2014 | § 47 Abs. 3 | geändert | GS 2013, 29 |
 | 18.03.2014 | 01.07.2014 | § 43 Abs. 1 | geändert | GS 2014, 12 |
+| 08.12.2015 | 01.01.2016 | § 45 Abs. 5 | aufgehoben | GS 2015, 58 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -769,6 +770,7 @@ GS 92, 594
 | § 45 | 21.02.2001 | 01.01.2003 | totalrevidiert | - |
 | § 45 Abs. 4 | 31.01.2007 | 25.05.2007 | geändert | - |
 | § 45 Abs. 5 | 31.01.2007 | 25.05.2007 | eingefügt | - |
+| § 45 Abs. 5 | 08.12.2015 | 01.01.2016 | aufgehoben | GS 2015, 58 |
 | § 45<sup>bis</sup> | 21.02.2001 | 01.08.2001 | eingefügt | - |
 | § 45<sup>bis</sup> Abs. 3 | 23.06.2004 | 01.08.2005 | geändert | - |
 | § 45<sup>bis</sup> Abs. 4 | 19.06.2002 | 01.07.2002 | geändert | - |
@@ -803,6 +805,5 @@ GS 92, 594
 [^3]: BGS 511.11.
 [^4]: BGS 115.1.
 [^5]: BGS 114.1.
-[^6]: BGS 126.581.1.
-[^7]: GS 75, 337; 80, 102; 82, 138; 85, 138.
-[^8]: GS 64, 484; 77, 61.
+[^6]: GS 75, 337; 80, 102; 82, 138; 85, 138.
+[^7]: GS 64, 484; 77, 61.
