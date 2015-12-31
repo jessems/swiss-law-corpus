@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "173.000"
 title: "Gerichtsorganisationsgesetz"
 lang: "rm"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/51225/rm"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/51227/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9702"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 173.000
 
 Lescha davart l'organisaziun giudiziala (LOG)
-dals 16-06-2010 (versiun dals 01-01-2013)
+dals 16-06-2010 (versiun dals 01-01-2016)
 
 Il cussegl grond dal chantun Grischun1),
 sa basond sin l'art. 31 da la constituziun chantunala2),
@@ -352,14 +352,18 @@ ordinaziun.
 3
 Ella votescha ed elegia en moda averta. Sch'ina commembra u sch'in commember
 da la dretgira pretenda dentant da votar u d'eleger cun scrutini, sto quest giavisch
-vegnir correspundì.
+vegnir correspundì. En cas da paritad da las vuschs decida la presidenta u il
+president; en cas d'elecziuns vegn tratga la sort. *
 
 3.1.2. Derschadras e derschaders
 Art. 21
 Cumposiziun e grad d'occupaziun
 1
-La dretgira chantunala e la dretgira administrativa consistan da mintgamai tschintg
-derschadras e derschaders en uffizi cumplain.
+La dretgira chantunala consista da sis derschadras e derschaders en uffizi
+cumplain. *
+1bis
+La dretgira administrativa consista da tschintg derschadras e derschaders en uffizi
+cumplain. *
 2
 En enclegientscha cun las titularas e cun ils titulars da las plazzas po la dretgira
 midar il grad d'occupaziun durant la perioda d'uffizi.
@@ -384,13 +388,13 @@ Premissas d'elegibladad
 1
 Derschadras e derschaders han la qualificaziun persunala e professiunala necessaria
 e possedan per regla ina patenta d'advocata u d'advocat.
-2
-Il pli tard cur ch'ellas e ch'els entran en uffizi, prendan ellas ed els domicil en il
-chantun.
-
 7
 
 173.000
+2
+
+Il pli tard cur ch'ellas e ch'els entran en uffizi, prendan ellas ed els domicil en il
+chantun.
 Art. 24
 Salarisaziun e prevenziun professiunala
 1
@@ -431,12 +435,6 @@ disposiziuns dal dretg chantunal da persunal. Ella fixescha il grad d'occupaziun
 Sco actuara u sco actuar po vegnir engaschada quella persuna che ha terminà ina
 scolaziun da giurisprudenza e che posseda per regla ina patenta d'advocata u
 d'advocat.
-Art. 29
-Engaschament e prevenziun professiunala
-1
-Las relaziuns d'engaschament sco er la prevenziun professiunala sa drizzan tenor il
-dretg chantunal da persunal respectivamain tenor il dretg chantunal davart la cassa
-da pensiun. Resalvadas restan disposiziuns divergentas en questa lescha.
 
 1)
 
@@ -445,6 +443,12 @@ da pensiun. Resalvadas restan disposiziuns divergentas en questa lescha.
 DG 173.050
 
 173.000
+Art. 29
+Engaschament e prevenziun professiunala
+1
+Las relaziuns d'engaschament sco er la prevenziun professiunala sa drizzan tenor il
+dretg chantunal da persunal respectivamain tenor il dretg chantunal davart la cassa
+da pensiun. Resalvadas restan disposiziuns divergentas en questa lescha.
 Art. 30
 Occupaziuns accessoricas
 1
@@ -490,18 +494,16 @@ Las relaziuns d'engaschament sco er la prevenziun professiunala sa drizzan tenor
 dretg chantunal da persunal respectivamain tenor il dretg chantunal davart la cassa
 da pensiun. Resalvadas restan disposiziuns divergentas en questa lescha.
 
+9
+
+173.000
 3.2. DRETGIRA CHANTUNALA DA MESIRAS REPRESSIVAS
 Art. 33
 Cumposiziun e posiziun
 1
 La dretgira chantunala da mesiras repressivas consista d'ina derschadra singula u
 d'in derschader singul sco er da duas substitutas u da dus substituts.
-
-9
-
-173.000
 2
-
 Sche la derschadra singula u sch'il derschader singul na po betg vegnir remplazzà
 tras ina substituta u tras in substitut, designescha la dretgira chantunala ina
 substituziun extraordinaria.
@@ -543,7 +545,12 @@ e derschaders en uffizi accessoric. *
 3
 La dretgira districtuala dal Bernina sa cumpona d'ina presidenta u d'in president en
 uffizi principal e dad otg derschadras e derschaders en uffizi accessoric. *
+
+10
+
+173.000
 4
+
 La dretgira districtuala da la Plessur sa cumpona d'ina presidenta u d'in president e
 d'ina vicepresidenta u d'in vicepresident en uffizi cumplain, d'ina derschadra u d'in
 derschader en uffizi principal sco er dad otg derschadras e derschaders en uffizi
@@ -555,11 +562,7 @@ da la presidenta u dal president e da la vicepresidenta u dal vicepresident, sch
 quels na lavuran betg en uffizi cumplain;
 b)
 da las derschadras e dals derschaders en uffizi principal.
-10
-
-173.000
 6
-
 Sche la lavur tar la dretgira chantunala da mesiras repressivas pretenda quai, po la
 dretgira chantunala midar in uffizi principal en in uffizi cumplain.
 Art. 37
@@ -606,17 +609,15 @@ e derschaders.
 4
 En tscherts secturs po la lescha prevair ina cumposiziun da tschintg ubain ina
 cumpetenza da derschadra singula u da derschader singul.
+11
+
+173.000
 Art. 40
 Substituziun
 1
 Las derschadras ed ils derschaders èn obligads da far substituziun en l'autra
 chombra. La dretgira regla la substituziun.
-
-11
-
-173.000
 2
-
 Sch'i n'è betg pussaivel d'occupar ina dretgira districtuala cun sias atgnas
 derschadras e cun ses agens derschaders, po la dretgira chantunala la cumplettar cun
 derschadras e cun derschaders d'ina dretgira vischina u declerar in'autra dretgira sco
@@ -659,7 +660,12 @@ derschaders en uffizi principal sa drizza tenor il dretg chantunal da persunal.
 Areguard la relaziun d'engaschament valan las medemas disposiziuns sco per las
 derschadras e per ils derschaders da la dretgira chantunala e da la dretgira
 administrativa.
+
+12
+
+173.000
 2
+
 En il rom dal dretg chantunal fixeschan las dretgiras districtualas las
 indemnisaziuns da las vicepresidentas e dals vicepresidents en uffizi accessoric, da
 las ulteriuras derschadras e dals ulteriurs derschaders sco er da las actuaras e dals
@@ -668,11 +674,7 @@ actuars en uffizi accessoric.
 Las relaziuns da salarisaziun e d'engaschament da las actuaras e dals actuars en
 uffizi cumplain e principal sco er dal persunal da chanzlia sa drizzan tenor il dretg
 chantunal da persunal.
-12
-
-173.000
 4
-
 Sin basa da propostas correspundentas da l'uffizi chantunal da persunal e suenter
 avair tadlà las dretgiras districtualas classifitgescha la dretgira chantunala las plazzas
 en las classas da salari tenor il dretg chantunal da persunal. En in'ordinaziun regla
@@ -714,15 +716,15 @@ linguas uffizialas u ch'ellas sajan represchentadas adequatamain.
 3
 Las mediaturas ed ils mediaturs na dastgan betg pratitgar in'activitad che pudess
 metter en privel l'independenza da l'autoritad da mediaziun.
+
+13
+
+173.000
 Art. 48
 Substituziun
 1
 Sche la mediatura u sch'il mediatur na po betg vegnir remplazzà tras la substituta u
 tras il substitut, designescha la dretgira districtuala ina substituziun extraordinaria.
-
-13
-
-173.000
 Art. 49
 Posiziun e salarisaziun
 1
@@ -771,7 +773,6 @@ da mintgamai ina represchentanza da la partida da las locatarias e dals
 locataris sco er da la partida da las locaturas e dals locaturs;
 c)
 da mintgamai ina substituta u in substitut.
-
 14
 
 173.000
@@ -1124,24 +1125,38 @@ Conclus
 16-06-2010
 04-12-2012
 04-12-2012
+15-12-2015
+15-12-2015
+15-12-2015
 
 Entrada en vigur
 01-01-2011
 01-01-2013
 01-01-2013
+01-01-2016
+01-01-2016
+01-01-2016
 
 Element
 relasch
 Art. 36 al. 2
 Art. 36 al. 3
+Art. 20 al. 3
+Art. 21 al. 1
+Art. 21 al. 1bis
 
 Modificaziun
 emprima versiun
 midada
 midada
+midada
+midada
+integraziun
 
 Publicaziun en la CUL
--
+2015-051
+2015-051
+2015-051
 
 21
 
@@ -1150,6 +1165,9 @@ Publicaziun en la CUL
 Tabella da las modificaziuns - tenor element
 Element
 relasch
+Art. 20 al. 3
+Art. 21 al. 1
+Art. 21 al. 1bis
 Art. 36 al. 2
 Art. 36 al. 3
 
@@ -1157,11 +1175,17 @@ Art. 36 al. 3
 
 Conclus
 16-06-2010
+15-12-2015
+15-12-2015
+15-12-2015
 04-12-2012
 04-12-2012
 
 Entrada en vigur
 01-01-2011
+01-01-2016
+01-01-2016
+01-01-2016
 01-01-2013
 01-01-2013
 
@@ -1169,6 +1193,12 @@ Modificaziun
 emprima versiun
 midada
 midada
+integraziun
+midada
+midada
 
 Publicaziun en la CUL
+2015-051
+2015-051
+2015-051
 -
