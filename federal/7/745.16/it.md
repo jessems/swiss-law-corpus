@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/741"
 title: "Ordinanza dell' 11 novembre 2009 sulle indennità per il traffico regionale viaggiatori (OITRV)"
 short: "OITRV"
 lang: "it"
-version: "2013-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/741/20130701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-741-20130701-it-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/741/20160101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-741-20160101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,13 +16,13 @@ sulle indennità per il traffico regionale viaggiatori
 745.16
 
 (OITRV)
-dell’11 novembre 2009 (Stato 1° luglio 2013)
+dell’11 novembre 2009 (Stato 1° gennaio 2016)
 
 Il Consiglio federale svizzero,
-visti gli articoli 30 capoverso 1 e 63 capoverso 1 della legge del 20 marzo 20091
+visti gli articoli 30 capoverso 3 e 63 capoverso 1 della legge del 20 marzo 20091
 sul trasporto di viaggiatori (LTV);
 visto l’articolo 97 della legge federale del 20 dicembre 19572 sulle ferrovie (Lferr);
-visto l’articolo 26 della legge del 23 giugno 20063 sugli impianti a fune,
+visto l’articolo 26 della legge del 23 giugno 20063 sugli impianti a fune,4
 ordina:
 
 Capitolo 1: Disposizioni generali
@@ -36,24 +36,20 @@ a.
 l’indennità per i costi non coperti dell’offerta di trasporto nel traffico regionale viaggiatori ordinata da Confederazione e Cantoni, nonché la procedura
 di ordinazione;
 
-b.4 l’ordinazione di ulteriori offerte, il miglioramento di quelle esistenti e le agevolazioni tariffali da parte di Confederazione, Cantoni o Comuni;
+abis.5 le quote dei Cantoni e della Confederazione per le indennità delle offerte
+ordinate congiuntamente dalla Confederazione e dai Cantoni nell’ambito del
+traffico regionale viaggiatori;
+b.6 l’ordinazione di ulteriori offerte, il miglioramento di quelle esistenti e le agevolazioni tariffali da parte di Confederazione, Cantoni o Comuni;
 c.
+Art. 27
 
 la concessione di aiuti finanziari.
-
-Art. 2
-
 Beneficiari delle indennità
 
-1 Possono beneficiare delle indennità e degli aiuti finanziari di cui agli articoli 28–34
+1 Possono beneficiare delle indennità e degli aiuti finanziari di cui agli articoli 28–
 
-LTV le imprese che trasportano viaggiatori nel servizio di linea oppure con corse in
-base alla domanda o corse analoghe al servizio di linea in virtù di una concessione
-secondo l’articolo 6 LTV o di un trattato internazionale.
-2 Gli aiuti finanziari secondo l’articolo 34 LTV possono essere versati anche alle
-
-imprese che su base contrattuale adempiono compiti indispensabili per le attività di
-cui al capoverso 1.
+31c LTV le imprese che trasportano viaggiatori nel servizio di linea oppure con
+corse in base alla domanda o corse analoghe al servizio di linea in virtù di una
 
 RU 2009 6061
 1
@@ -63,8 +59,16 @@ RS 742.101
 3
 RS 743.01
 4
+Nuovo testo giusta il n. I dell’O del 14 ott. 2015, in vigore dal 1° gen. 2016
+(RU 2015 4165).
+5
+Introdotta dal n. I dell’O del 14 ott. 2015, in vigore dal 1° gen. 2016 (RU 2015 4165).
+6
 Nuovo testo giusta il n. I dell’O del 29 mag. 2013, in vigore dal 1° lug. 2013
 (RU 2013 1701).
+7
+Nuovo testo giusta il n. I dell’O del 14 ott. 2015, in vigore dal 1° gen. 2016
+(RU 2015 4165).
 
 1
 
@@ -72,6 +76,12 @@ Nuovo testo giusta il n. I dell’O del 29 mag. 2013, in vigore dal 1° lug. 201
 
 Trasporto di viaggiatori
 
+concessione secondo l’articolo 6 LTV, di un’autorizzazione secondo l’articolo 8
+LTV o di un trattato internazionale.
+2 Gli aiuti finanziari secondo l’articolo 31 LTV possono essere versati anche alle
+
+imprese che su base contrattuale adempiono compiti indispensabili per le attività di
+cui al capoverso 1.
 Art. 3
 
 Traffico locale
@@ -112,24 +122,20 @@ Art. 6
 1 Un’offerta del traffico regionale viaggiatori viene indennizzata congiuntamente
 dalla Confederazione e dai Cantoni, se:
 
-5
-
 2
+
+Indennità per il traffico regionale viaggiatori. O
+
+745.16
 
 a.
 
 la linea ha una funzione di collegamento secondo l’articolo 5 dell’ordinanza
-del 4 novembre 20095 sul trasporto di viaggiatori (OTV);
+del 4 novembre 20098 sul trasporto di viaggiatori (OTV);
 
 b.
 
 la linea non serve località o parti di località già ben collegate (servizio multiplo), a meno che rappresenti un importante collegamento complementare;
-
-RS 745.11
-
-Indennità per il traffico regionale viaggiatori
-
-745.16
 
 c.
 
@@ -152,7 +158,8 @@ g.
 
 il trasporto diretto ai sensi dell’articolo 16 LTV viene garantito; e
 
-h.6 l’offerta è oggetto di una concessione o di un accordo internazionale.
+h.9 l’offerta è oggetto di una concessione, di un’autorizzazione o di un trattato
+internazionale.
 2 Per quanto concerne l’adempimento della funzione di collegamento, i Cantoni
 
 possono prevedere per il loro territorio un numero minimo di abitanti residenti in
@@ -183,6 +190,19 @@ almeno 32 persone al giorno.
 quentato della linea sono trasportate in media più di 500 persone al giorno.
 4 L’offerta può essere intensificata oltre alla cadenza oraria, se:
 
+8
+9
+
+RS 745.11
+Introdotta dal n. I dell’O del 29 mag. 2013 (RU 2013 1701). Nuovo testo giusta il n. I
+dell’O del 14 ott. 2015, in vigore dal 1° gen. 2016 (RU 2015 4165).
+
+3
+
+745.16
+
+Trasporto di viaggiatori
+
 a.
 
 ciò è necessario per motivi di capacità e se vi è un sufficiente sfruttamento
@@ -195,16 +215,6 @@ lo richiedono gli obiettivi della pianificazione del territorio o della protezio
 5 Sono possibili deroghe alla portata dell’offerta di cui ai capoversi 2–4 se le condi-
 
 zioni generali d’esercizio e la situazione dei costi della linea lo giustificano.
-6
-
-Introdotta dal n. I dell’O del 29 mag. 2013, in vigore dal 1° lug. 2013 (RU 2013 1701).
-
-3
-
-745.16
-
-Trasporto di viaggiatori
-
 6 Per gli impianti a fune, il trasporto su richiesta, le corse in base alla domanda, le
 
 corse collettive o gli impianti automatici, la Confederazione e i Cantoni ordinano
@@ -226,7 +236,7 @@ b.
 
 c.
 
-per altri motivi, l’ente pubblico ne trae vantaggio.7
+per altri motivi, l’ente pubblico ne trae vantaggio.10
 
 Art. 8
 
@@ -253,7 +263,19 @@ Cantoni e le imprese di trasporto.
 
 valutino e documentino la qualità delle loro prestazioni per il traffico regionale
 viaggiatori, migliorandole, se del caso, nell’ambito della convenzione sull’offerta.
+
+10
+
+4
+
+Nuovo testo giusta il n. I dell’O del 29 mag. 2013, in vigore dal 1° lug. 2013
+(RU 2013 1701).
+
+Indennità per il traffico regionale viaggiatori. O
+
 Art. 10
+
+745.16
 
 Equilibrio tariffale
 
@@ -265,17 +287,6 @@ per altri motivi non giustificano tariffe notevolmente più elevate.
 2 D’intesa con la Confederazione e i Cantoni, le imprese di trasporto possono conti-
 
 nuare a offrire agevolazioni tariffali agli indigeni.
-
-7
-
-4
-
-Nuovo testo giusta il n. I dell’O del 29 mag. 2013, in vigore dal 1° lug. 2013
-(RU 2013 1701).
-
-Indennità per il traffico regionale viaggiatori
-
-745.16
 
 Sezione 4: Procedura di ordinazione
 Art. 11
@@ -322,6 +333,12 @@ Collaborazione regionale
 
 La Confederazione, i Cantoni e le imprese di trasporto creano organizzazioni adeguate per coordinare tempestivamente sul piano regionale le offerte, la loro integrazione nel traffico interregionale, nazionale o internazionale e le altre questioni legate
 alla procedura di ordinazione. Curano, oltre a detta procedura, anche lo scambio
+5
+
+745.16
+
+Trasporto di viaggiatori
+
 costante di dati sull’evoluzione dell’offerta. Vanno tenuti in debita considerazione
 ulteriori interessati.
 Art. 14
@@ -335,15 +352,7 @@ a.
 
 nel progetto del preventivo annuale;
 
-b.
-
-nella pianificazione finanziaria pluriennale.
-5
-
-745.16
-
-Trasporto di viaggiatori
-
+b.11 nel limite di spesa di cui all’articolo 30a LTV.
 2 L’UFT assegna i mezzi finanziari ai Cantoni garantendo almeno le prestazioni
 
 federali precedentemente accordate. Al riguardo, può tenere conto anche del fabbisogno effettivo. Se dopo la ripartizione tra i Cantoni sono ancora disponibili mezzi
@@ -379,8 +388,20 @@ Cantoni coordinano le loro prescrizioni.
 2 Nell’invito a presentare un’offerta i committenti possono menzionare l’intenzione
 
 di concludere o di prorogare una convenzione in materia di aggiudicazione o una
+
+11
+
+6
+
+Nuovo testo giusta il n. I dell’O del 14 ott. 2015, in vigore dal 1° gen. 2016
+(RU 2015 4165).
+
+Indennità per il traffico regionale viaggiatori. O
+
+745.16
+
 convenzione sugli obiettivi. In questo caso le imprese di trasporto elaborano le
-offerte sulla base di dette convenzioni.8
+offerte sulla base di dette convenzioni.12
 3 Se i committenti intendono modificare un’offerta di trasporto in modo tale che
 
 un’impresa di trasporto sia obbligata a rielaborare sostanzialmente il piano
@@ -388,21 +409,7 @@ d’esercizio, devono informarne l’impresa al più tardi tre anni prima dell�
 4 Se le imprese di trasporto invitate a presentare un’offerta non intendono presen-
 
 tarla, devono comunicarlo ai committenti entro un mese. Le imprese di trasporto che
-hanno concluso una convenzione in materia di aggiudicazione sono tenute ad inoltrare un’offerta per le linee interessate.9
-8
-9
-
-6
-
-Nuovo testo giusta il n. I dell’O del 29 mag. 2013, in vigore dal 1° lug. 2013
-(RU 2013 1701).
-Nuovo testo giusta il n. I dell’O del 29 mag. 2013, in vigore dal 1° lug. 2013
-(RU 2013 1701).
-
-Indennità per il traffico regionale viaggiatori
-
-745.16
-
+hanno concluso una convenzione in materia di aggiudicazione sono tenute ad inoltrare un’offerta per le linee interessate.13
 5 Prima dell’inoltro dell’offerta i committenti possono richiedere alle imprese di
 
 trasporto un’offerta indicativa. Le offerte indicative servono a pianificare l’offerta e
@@ -429,7 +436,7 @@ b.
 
 un conto di previsione vincolante per ogni singolo anno del periodo d’orario;
 
-c.10 le motivazioni delle differenze rispetto alle pianificazioni precedenti, alle
+c.14 le motivazioni delle differenze rispetto alle pianificazioni precedenti, alle
 convenzioni in materia di aggiudicazioni, alle convenzioni sugli obiettivi e
 all’ultimo conto annuale;
 d.
@@ -440,7 +447,13 @@ e.
 
 un piano d’investimento;
 
-f.11 per le linee ferroviarie, il calcolo dei prezzi delle tracce per linea;
+f.15 per le linee ferroviarie, il calcolo dei prezzi delle tracce per linea;
+
+12
+13
+14
+15
+
 g.
 
 una panoramica dei veicoli impiegati;
@@ -453,6 +466,19 @@ periodo d’orario;
 i.
 
 gli orari del periodo d’orario;
+Nuovo testo giusta il n. I dell’O del 29 mag. 2013, in vigore dal 1° lug. 2013
+(RU 2013 1701).
+Nuovo testo giusta il n. I dell’O del 29 mag. 2013, in vigore dal 1° lug. 2013
+(RU 2013 1701).
+Nuovo testo giusta il n. I dell’O del 29 mag. 2013, in vigore dal 1° lug. 2013
+(RU 2013 1701).
+RU 2011 343
+
+7
+
+745.16
+
+Trasporto di viaggiatori
 
 j.
 
@@ -467,29 +493,11 @@ le indicazioni relative al sistema tariffale e al livello delle tariffe.
 
 ha concluso una convenzione in materia di aggiudicazione, l’impresa di
 trasporto non è tenuta a inoltrare i documenti di cui al capoverso 3 lettere d, e, g, j
-e k per i primi due periodi d’orario. I committenti possono richiedere questi documenti per le offerte successive.12
+e k per i primi due periodi d’orario. I committenti possono richiedere questi documenti per le offerte successive.16
 4 I committenti possono richiedere ulteriori documenti, in particolare le prove rela-
 
 tive alla qualità della fornitura di prestazioni, alle condizioni di assunzione del
-personale e allo stato di attuazione della legge del 13 dicembre 200213 sui disabili.
-
-10
-11
-12
-13
-
-Nuovo testo giusta il n. I dell’O del 29 mag. 2013, in vigore dal 1° lug. 2013
-(RU 2013 1701).
-RU 2011 343
-Introdotto dal n. I dell’O del 29 mag. 2013, in vigore dal 1° lug. 2013 (RU 2013 1701).
-RS 151.3
-
-7
-
-745.16
-
-Trasporto di viaggiatori
-
+personale e allo stato di attuazione della legge del 13 dicembre 200217 sui disabili.
 5 I documenti possono essere trasmessi in formato elettronico. L’offerta va in ogni
 
 caso inoltrata con una firma giuridicamente valida.
@@ -511,7 +519,7 @@ Tiene conto in particolare dei diversi costi di finanziamento degli investimenti
 divergenze tra gli indicatori non possono essere giustificate, l’UFT chiede
 all’impresa di trasporto interessata di adeguare l’offerta al livello degli indicatori
 delle imprese che si trovano in condizioni simili.
-Art. 1914
+Art. 1918
 
 Investimenti
 
@@ -525,6 +533,22 @@ capitale di terzi ripreso per il finanziamento di questi mezzi con tutti i dirit
 obblighi che ne derivano alla nuova impresa di trasporto, quest’ultima deve rimunerare all’impresa inizialmente incaricata il valore contabile residuo. I committenti
 rimunerano all’impresa inizialmente incaricata i costi di uscita non assicurati dai
 committenti nei confronti del mutuante.
+
+16
+17
+18
+
+8
+
+Introdotto dal n. I dell’O del 29 mag. 2013, in vigore dal 1° lug. 2013 (RU 2013 1701).
+RS 151.3
+Nuovo testo giusta il n. I dell’O del 29 mag. 2013, in vigore dal 1° lug. 2013
+(RU 2013 1701).
+
+Indennità per il traffico regionale viaggiatori. O
+
+745.16
+
 3 Se i mezzi d’esercizio sono destinati a linee ferroviarie con un grado di copertura
 
 dei costi inferiore al 30 per cento, i committenti verificano, prima di dare il loro
@@ -535,9 +559,9 @@ a.
 
 i requisiti di cui all’articolo 31a capoverso 3 LTV;
 
-b.
+b.19
 
-i costi dell’infrastruttura delle tratte interessate;
+i costi e i ricavi dell’infrastruttura delle tratte interessate;
 
 c.
 
@@ -549,18 +573,7 @@ le ripercussioni sulla qualità del collegamento.
 
 5 La verifica è ripetuta al più tardi dopo dieci anni.
 
-14
-
-8
-
-Nuovo testo giusta il n. I dell’O del 29 mag. 2013, in vigore dal 1° lug. 2013
-(RU 2013 1701).
-
-Indennità per il traffico regionale viaggiatori
-
 Art. 20
-
-745.16
 
 Sistema di indicatori
 
@@ -580,7 +593,7 @@ tutti i committenti hanno accettato l’offerta. L’impresa di trasporto comuni
 committenti la conclusione della convenzione entro 14 giorni.
 2 Le imprese di trasporto possono far valere un diritto a un’ordinazione solo se le
 
-linee sono oggetto di una convenzione in materia di aggiudicazione.15
+linee sono oggetto di una convenzione in materia di aggiudicazione.20
 3 In casi particolari, i committenti possono vincolare la conclusione di una conven-
 
 zione sull’offerta all’esistenza di una convenzione sugli obiettivi valida.
@@ -589,8 +602,25 @@ zione sull’offerta all’esistenza di una convenzione sugli obiettivi valida.
 
 sottostanno all’approvazione del preventivo. Se in seguito le indennità convenute
 vengono ridotte, le imprese di trasporto possono adeguare l’offerta di trasporto
-d’intesa con i committenti.16
+d’intesa con i committenti.21
+
+19
+20
+21
+
+Nuovo testo giusta il n. I dell’O del 14 ott. 2015, in vigore dal 1° gen. 2016
+(RU 2015 4165).
+Nuovo testo giusta il n. I dell’O del 29 mag. 2013, in vigore dal 1° lug. 2013
+(RU 2013 1701).
+Nuovo testo giusta il n. I dell’O del 29 mag. 2013, in vigore dal 1° lug. 2013
+(RU 2013 1701).
+
+9
+
+745.16
 Art. 22
+
+Trasporto di viaggiatori
 
 Riserve
 
@@ -613,19 +643,6 @@ in merito alla convenzione.
 
 soltanto con l’approvazione di tutti i committenti e di regola soltanto per motivi
 indipendenti dalla volontà delle imprese di trasporto.
-15
-16
-
-Nuovo testo giusta il n. I dell’O del 29 mag. 2013, in vigore dal 1° lug. 2013
-(RU 2013 1701).
-Nuovo testo giusta il n. I dell’O del 29 mag. 2013, in vigore dal 1° lug. 2013
-(RU 2013 1701).
-
-9
-
-745.16
-
-Trasporto di viaggiatori
 
 Sezione 7: Convenzioni sugli obiettivi
 Art. 24
@@ -674,7 +691,14 @@ le misure in caso di non raggiungimento degli obiettivi.
 2 Le convenzioni sugli obiettivi sono valide per l’intera rete dell’impresa di tra-
 
 sporto, salvo se contengono disposizioni contrarie.
+
+10
+
+Indennità per il traffico regionale viaggiatori. O
+
 Art. 26
+
+745.16
 
 Sistema di bonus-malus
 
@@ -687,13 +711,7 @@ di trasporto.
 come onere straordinario.
 4 L’impresa di trasporto può decidere liberamente in merito all’impiego del bonus.
 
-10
-
-Indennità per il traffico regionale viaggiatori
-
-745.16
-
-Sezione 8:17
+Sezione 8:22
 Messa a concorso, aggiudicazione e trasferimento di offerte di trasporto
 Art. 27
 
@@ -751,6 +769,18 @@ informativo.
 3 La pianificazione della messa a concorso richiede l’approvazione dell’UFT e dei
 
 Cantoni interessati.
+
+22
+
+Nuovo testo giusta il n. I dell’O del 29 mag. 2013, in vigore dal 1° lug. 2013
+(RU 2013 1701).
+
+11
+
+745.16
+
+Trasporto di viaggiatori
+
 4 L’UFT
 
 garantisce il coordinamento delle pianificazioni cantonali. Verifica in
@@ -763,21 +793,7 @@ Valori soglia
 
 tono a concorso offerte di trasporto su strada secondo l’articolo 32 capoverso 2
 lettera b LTV è retto, per le offerte di trasporto per i quali va rilasciata una nuova
-concessione, dall’articolo 6 capoverso 1 lettera b della legge federale del 16 dicembre 199418 sugli acquisti pubblici.
-
-17
-18
-
-Nuovo testo giusta il n. I dell’O del 29 mag. 2013, in vigore dal 1° lug. 2013
-(RU 2013 1701).
-RS 172.056.1
-
-11
-
-745.16
-
-Trasporto di viaggiatori
-
+concessione, dall’articolo 6 capoverso 1 lettera b della legge federale del 16 dicembre 199423 sugli acquisti pubblici.
 2 Per le offerte di trasporto esistenti il valore soglia senza imposta sul valore aggiun-
 
 to ammonta a 500 000 franchi.
@@ -802,7 +818,7 @@ della concessione
 
 concessione, le imprese sono tenute a presentare la loro domanda di concessione
 unitamente all’offerta per il servizio messo a concorso. L’articolo 12 capoverso 4
-OTV19 è applicabile.
+OTV24 è applicabile.
 2 La consultazione di cui all’articolo 13 OTV ha luogo nell’ambito della procedura
 
 di messa a concorso. Ha inizio dopo la comunicazione dell’avviso di aggiudicazione
@@ -818,6 +834,19 @@ Messa a concorso con la partecipazione di più Cantoni
 
 cedura designano di comune accordo un Cantone incaricato del coordinamento e
 definiscono la ripartizione dei costi della messa a concorso.
+
+23
+24
+
+12
+
+RS 172.056.1
+RS 745.11
+
+Indennità per il traffico regionale viaggiatori. O
+
+745.16
+
 2 Il Cantone incaricato del coordinamento assume i compiti di cui agli articoli 27e,
 
 27h, 27i e 27m.
@@ -828,11 +857,6 @@ Procedura di messa a concorso
 1 Il Cantone allestisce la documentazione per la messa a concorso. La documenta-
 
 zione contempla:
-
-19
-
-12
-
 a.
 
 le indicazioni determinanti per la presentazione dell’offerta;
@@ -845,11 +869,6 @@ c.
 
 i criteri di valutazione dell’idoneità delle imprese che partecipano alla messa
 a concorso;
-RS 745.11
-
-Indennità per il traffico regionale viaggiatori
-
-745.16
 
 d
 
@@ -906,8 +925,12 @@ Parti e combinazioni dell’offerta di trasporto, varianti
 a.
 
 possano inoltrare offerte per parti o combinazioni dell’offerta di trasporto;
+13
 
+745.16
 b.
+
+Trasporto di viaggiatori
 
 possano inoltrare varianti.
 
@@ -930,11 +953,6 @@ il nome delle persone presenti;
 b.
 
 il nome delle imprese offerenti;
-13
-
-745.16
-
-Trasporto di viaggiatori
 
 c.
 
@@ -989,6 +1007,12 @@ Interruzione della procedura di messa a concorso
 
 I committenti interrompono la procedura di messa a concorso se sussistono motivi
 gravi, in particolare se:
+14
+
+Indennità per il traffico regionale viaggiatori. O
+
+745.16
+
 a.
 
 i presupposti della messa a concorso sono cambiati in modo sostanziale;
@@ -1002,22 +1026,11 @@ Art. 27l
 
 Pubblicazione
 
-1 Le decisioni sono pubblicate sulla piattaforma Internet per gli appalti pubblici20.
+1 Le decisioni sono pubblicate sulla piattaforma Internet per gli appalti pubblici25.
 2 Le decisioni non vengono pubblicate nei casi di cui all’articolo 32 capoverso 2
 
 lettere a, f e g LTV.
-
-20
-
-14
-
-www.simap.ch
-
-Indennità per il traffico regionale viaggiatori
-
 Art. 27m
-
-745.16
 
 Convenzione in materia di aggiudicazione
 
@@ -1046,7 +1059,7 @@ capoverso 1 e se l’acquisto è avvenuto dopo il 1° gennaio 1996, è necessari
 
 2 Non si prefigura un trasferimento del rapporto di lavoro secondo l’articolo 333 del
 
-Codice delle obbligazioni21 se la nuova impresa aggiudicataria impiega i dipendenti
+Codice delle obbligazioni26 se la nuova impresa aggiudicataria impiega i dipendenti
 dell’impresa precedentemente incaricata in virtù dell’articolo 32l capoverso 3 LTV.
 
 Sezione 9: Contabilità
@@ -1057,7 +1070,19 @@ tenere, oltre al conto finanziario, una contabilità analitica per settori almen
 consuntivo.
 2 I costi e i ricavi del traffico viaggiatori che dà diritto a un’indennità vanno docu-
 
-mentati per linea e in maniera verificabile. Oltre al settore traffico regionale viaggiatori, le imprese di trasporto devono presentare le prestazioni di trasporto ordinate
+mentati per linea e in maniera verificabile. Oltre al settore traffico regionale viaggia25
+26
+
+www.simap.ch
+RS 220
+
+15
+
+745.16
+
+Trasporto di viaggiatori
+
+tori, le imprese di trasporto devono presentare le prestazioni di trasporto ordinate
 dalla Confederazione, dai Cantoni o dai Comuni e le loro altre attività come settori
 separati.
 3 L’UFT può esonerare le imprese di trasporto svizzere che gestiscono una sola linea
@@ -1068,17 +1093,7 @@ nonché le imprese di trasporto straniere dall’obbligo di tenere una contabili
 documentare nell’offerta i previsti costi non coperti per linea.
 5 Al fine di indennizzare la vendita e la distribuzione come offerta autonoma, i
 
-committenti possono esigere dalle imprese di trasporto che la vendita e la distribu21
-
-RS 220
-
-15
-
-745.16
-
-Trasporto di viaggiatori
-
-zione siano contabilizzate separatamente nel conto di previsione e nella contabilità
+committenti possono esigere dalle imprese di trasporto che la vendita e la distribuzione siano contabilizzate separatamente nel conto di previsione e nella contabilità
 analitica.
 6 Nel caso degli impianti a fune, il traffico regionale viaggiatori, l’infrastruttura e il
 
@@ -1096,6 +1111,57 @@ ricavi accessori ai settori che danno diritto a un’indennità.
 cazioni disciplina i dettagli sulla conduzione della contabilità analitica e del conto di
 previsione. Esso disciplina in particolare la ripartizione dei costi e dei ricavi comuni
 tra i settori e la ripartizione dei ricavi in funzione dei principali tipi di titolo di trasporto.
+
+Sezione 10:27 Quote dei Cantoni e della Confederazione per le indennità
+Art. 29a
+
+Calcolo della chiave di ripartizione intercantonale
+
+1 Se una linea serve il territorio di più Cantoni, questi ultimi fissano la chiave di
+
+ripartizione per le indennità.
+2 Se i Cantoni non giungono a un accordo, l’UFT fissa la chiave di ripartizione
+
+intercantonale. Esso tiene conto della lunghezza della linea sul territorio di ciascun
+Cantone e dell’entità del servizio delle stazioni.
+3 L’entità del servizio delle stazioni equivale al numero di partenze in base all’orario
+
+nell’ambito dell’offerta cofinanziata dalla Confederazione e dai Cantoni. Le stazioni
+comprendono sia le stazioni vere proprie sia le fermate. Esse sono attribuite del tutto
+o in parte a un altro Cantone se sono situate a meno di un chilometro dal confine
+27
+
+16
+
+Introdotta dal n. I dell’O del 14 ott. 2015, in vigore dal 1° gen. 2016 (RU 2015 4165).
+
+Indennità per il traffico regionale viaggiatori. O
+
+745.16
+
+cantonale e se servono agli abitanti di quel Cantone. Le quote di ripartizione sono
+arrotondate al quarto più vicino.
+4 La lunghezza della linea si misura dal confine cantonale. Non sono compresi i tratti
+
+privi di una stazione che serve il rispettivo Cantone.
+5 Se le indennità sono note solo per un insieme di linee, la loro ripartizione è propor-
+
+zionale ai chilometri percorsi.
+Art. 29b
+
+Calcolo delle partecipazioni cantonali
+
+1 Considerate le condizioni strutturali di cui all’articolo 30 capoverso 2 LTV, le
+
+partecipazioni cantonali sono calcolate secondo la formula indicata all’allegato 1
+della presente ordinanza.
+2 Sono ricalcolate almeno ogni quattro anni. Figurano nell’allegato 2.
+
+Art. 29c
+
+Variazione annuale massima della quota della Confederazione
+
+La variazione annuale della quota della Confederazione di cui all’articolo 30 capoverso 1 LTV può ammontare al massimo a cinque punti percentuali.
 
 Capitolo 3:
 Ordinazione e indennità per ulteriori prestazioni, miglioramenti
@@ -1118,9 +1184,6 @@ Comunità tariffarie
 
 Nelle comunità tariffarie, la Confederazione e i Cantoni possono ordinare congiuntamente prestazioni sulle linee del traffico regionale viaggiatori e indennizzarle
 senza una compensazione separata per le perdite di entrate, se:
-
-16
-
 a.
 
 sulla base dei viaggiatori-chilometro e del numero di passeggeri, tra le
@@ -1130,17 +1193,17 @@ b.
 
 le misure tariffali semplificano l’utilizzazione dell’offerta complessiva dei
 trasporti pubblici;
+17
 
+745.16
 c.
+
+Trasporto di viaggiatori
 
 investimenti speciali delle comunità tariffarie che interessano diversi settori
 sono finanziati separatamente.
 
-Indennità per il traffico regionale viaggiatori
-
 Art. 33
-
-745.16
 
 Estensioni provvisorie dell’offerta
 
@@ -1189,17 +1252,18 @@ in mutui condizionalmente rimborsabili o sospenderne il rimborso.
 
 zione ai sensi dell’articolo 34 capoverso 3 LTV presuppone una corrispondente
 conversione o sospensione dei mutui dei Cantoni.
+
+18
+
+Indennità per il traffico regionale viaggiatori. O
+
 Art. 38
-
-Condizioni e obblighi
-
-Le conversioni di mutui o le sospensioni di rimborsi sono concesse per gli investimenti relativi a prestazioni che danno diritto a un’indennità e i cui costi supplemen17
 
 745.16
 
-Trasporto di viaggiatori
+Condizioni e obblighi
 
-tari possono essere integrati nel conto di previsione di un’offerta in virtù
+Le conversioni di mutui o le sospensioni di rimborsi sono concesse per gli investimenti relativi a prestazioni che danno diritto a un’indennità e i cui costi supplementari possono essere integrati nel conto di previsione di un’offerta in virtù
 dell’articolo 19 capoverso 1. L’UFT decide in merito alle deroghe.
 Art. 39
 
@@ -1246,7 +1310,13 @@ essere integrati nel conto di previsione di un’offerta in virtù dell’artico
 2 La Confederazione può subordinare le sue prestazioni all’adozione di misure di
 
 accompagnamento nel settore dei trasporti.
+
+19
+
+745.16
 Art. 44
+
+Trasporto di viaggiatori
 
 Forma dei contributi agli investimenti
 
@@ -1254,13 +1324,6 @@ Forma dei contributi agli investimenti
 
 interessi; per i costi di costruzione che non sono iscrivibili all’attivo sono concessi
 contributi a fondo perso.
-
-18
-
-Indennità per il traffico regionale viaggiatori
-
-745.16
-
 2 La
 
 Confederazione può partecipare anche al capitale sociale di un’impresa di
@@ -1287,9 +1350,15 @@ Art. 46
 Obbligo di rimborso
 
 Oltre al rimborso convenuto, l’UFT esige il rimborso dei mutui nei casi previsti
-all’articolo 29 della legge del 5 ottobre 199022 sui sussidi.
+all’articolo 29 della legge del 5 ottobre 199028 sui sussidi.
 
 Capitolo 5: Disposizioni finali
+Art. 46a29
+
+Abrogazione di un altro atto normativo
+
+L’ordinanza del 18 dicembre 199530 sulle quote cantonali di partecipazione alle
+indennità e agli aiuti finanziari destinati al traffico regionale è abrogata.
 Art. 47
 
 Disposizioni transitorie
@@ -1304,7 +1373,21 @@ diritto previgente.
 3 Le piccole funivie con funzione di collegamento sono equiparate alle imprese di
 
 trasporto ai sensi dell’articolo 2 capoverso 1 fino alla scadenza della loro autorizzazione cantonale per il trasporto di viaggiatori.
-Art. 47a23
+28
+29
+30
+
+20
+
+RS 616.1
+Introdotto dal n. I dell’O del 14 ott. 2015, in vigore dal 1° gen. 2016 (RU 2015 4165).
+[RU 1996 169, 2007 5823 n. I 11, 2009 5959 n. I 3, 2011 5261, 2013 1641]
+
+Indennità per il traffico regionale viaggiatori. O
+
+Art. 47a31
+
+745.16
 
 Disposizione transitoria concernente la modifica del 29 maggio 2013
 
@@ -1316,16 +1399,110 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2010.
 
-22
-23
+31
 
-RS 616.1
 Introdotto dal n. I dell’O del 29 mag. 2013, in vigore dal 1° lug. 2013 (RU 2013 1701).
 
-19
+21
 
 745.16
 
+Trasporto di viaggiatori
+
+Allegato 132
+(art. 29b cpv. 1)
+
+Partecipazioni cantonali: condizioni strutturali e formula
+1. La condizione strutturale di cui all’articolo 30 capoverso 2 LTV è rappresentata
+dalla densità demografica. La densità demografica corrisponde al numero degli
+abitanti censiti diviso per la superficie produttiva. L’indice della densità demografica
+(IDD) viene espresso come valore inverso di un Cantone rispetto alla media svizzera.
+2. Per il calcolo della partecipazione cantonale, l’indice della densità demografica è
+convertito nel seguente coefficiente (CIS):
+CIS(IDD) = {600 % – IDD} / 600 %
+3. Le partecipazioni cantonali sono calcolate secondo la seguente formula, arrotondando i risultati all’unità:
+Partecipazione cantonale = CIS(IDD)3 × 0.5455 + 0.2
+
+32
+
+22
+
+Introdotto dal n. II dell’O del 14 ott. 2015, in vigore dal 1° gen. 2016 (RU 2015 4165).
+
+Indennità per il traffico regionale viaggiatori. O
+
+745.16
+Allegato 233
+(art. 29b cpv. 2)
+
+Partecipazioni cantonali: quote percentuali
+Cantone
+
+Partecipazione cantonale (in %)
+Anni d’orario 2016–2019
+
+ZH
+BE
+LU
+UR
+SZ
+OW
+NW
+GL
+ZG
+FR
+SO
+BS
+BL
+SH
+AR
+AI
+SG
+GR
+AG
+TG
+TI
+VD
+VS
+NE
+GE
+JU
+
+33
+
+67
+47
+53
+24
+47
+28
+46
+28
+63
+45
+56
+73
+62
+52
+48
+29
+53
 20
+60
+54
+44
+53
+37
+50
+71
+26
+
+Introdotto dal n. II dell’O del 14 ott. 2015, in vigore dal 1° gen. 2016 (RU 2015 4165).
+
+23
+
+745.16
+
+24
 
 Trasporto di viaggiatori
