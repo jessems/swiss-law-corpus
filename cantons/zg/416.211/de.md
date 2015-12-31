@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "416.211"
 title: "Verordnung zum Gesetz über Ausbildungsbeiträge"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/102077/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/102081/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19824"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Kanton Zug
 
 Verordnung
 zum Gesetz über Ausbildungsbeiträge
-Vom 7. August 1984 (Stand 1. Januar 2013)
+Vom 7. August 1984 (Stand 1. Januar 2016)
 
 Der Regierungsrat des Kantons Zug,
 gestützt auf § 18 des Gesetzes über Ausbildungsbeiträge vom 3. Mai 19841),
@@ -147,8 +147,9 @@ zu deren Vorliegen höchstens ein Darlehen gewährt werden.
 Verzinsung und Rückzahlung von Darlehen
 1
 Darlehen sind mit Wirkung ab 1. Januar des auf den Abschluss der Ausbildung folgenden Jahres zu verzinsen. Der Zinsfuss ist gleich dem jeweiligen
-Zinssatz für Sparkonten der Zuger Kantonalbank (Stichtag: 31. Dezember).
-In Härtefällen kann die Direktion für Bildung und Kultur diese Bedingungen ändern. *
+Zinssatz für Sparkonten der Zuger Kantonalbank (Stichtag: 31. Dezember),
+mindestens aber 0.5 %. In Härtefällen kann die Direktion für Bildung und
+Kultur diese Bedingungen ändern. *
 2
 Spätestens fünf Jahre nach abgeschlossener Ausbildung beginnt die Rückzahlungspflicht des Schuldners, wobei das Darlehen in der Regel innert
 weiterer fünf Jahre zurückbezahlt sein muss. *
@@ -574,22 +575,27 @@ GS 31, 395
 Beschluss
 24.01.2012
 27.11.2012
+01.12.2015
 
 Inkrafttreten
 01.03.2012
 01.01.2013
+01.01.2016
 
 Element
 § 9 Abs. 3
 § 12 Abs. 1, 4.
+§ 9 Abs. 1
 
 Änderung
 eingefügt
+geändert
 geändert
 
 GS Fundstelle
 GS 31, 395
 GS 31, 687
+GS 2015/058
 
 11
 
@@ -609,6 +615,7 @@ Erlass
 § 7 Abs. 3
 § 7 Abs. 5
 § 8 Abs. 5
+§ 9 Abs. 1
 § 9 Abs. 1
 § 9 Abs. 2
 § 9 Abs. 3
@@ -632,7 +639,6 @@ Erlass
 § 13 Abs. 1, 4b.
 § 13 Abs. 1, 4b., a)
 § 13 Abs. 1, 4b., b)
-§ 13 Abs. 1, 4b., c)
 
 12
 
@@ -650,6 +656,7 @@ Beschluss
 12.12.2006
 12.12.2006
 12.12.2006
+01.12.2015
 24.01.2012
 24.01.2012
 24.09.2002
@@ -672,7 +679,6 @@ Beschluss
 23.04.2002
 07.07.2009
 02.10.2007
-02.10.2007
 
 Inkrafttreten
 01.07.1984
@@ -688,6 +694,7 @@ Inkrafttreten
 01.01.2007
 01.01.2007
 01.01.2007
+01.01.2016
 01.03.2012
 01.03.2012
 01.08.2002
@@ -710,7 +717,6 @@ Inkrafttreten
 01.08.2002
 01.08.2009
 01.01.2008
-01.01.2008
 
 Änderung
 Erstfassung
@@ -727,6 +733,7 @@ geändert
 geändert
 geändert
 geändert
+geändert
 eingefügt
 totalrevidiert
 geändert
@@ -737,7 +744,6 @@ geändert
 geändert
 geändert
 eingefügt
-geändert
 geändert
 geändert
 geändert
@@ -764,6 +770,7 @@ GS 27, 511
 GS 28, 937
 GS 28, 937
 GS 28, 937
+GS 2015/058
 GS 31, 395
 GS 31, 395
 GS 27, 511
@@ -786,26 +793,30 @@ GS 23, 777
 GS 27, 369
 GS 30, 223
 GS 29, 349
-GS 29, 349
 
 416.211
 Element
+§ 13 Abs. 1, 4b., c)
 § 14
 § 15 Abs. 1
 
 Beschluss
+02.10.2007
 24.06.1986
 12.12.2006
 
 Inkrafttreten
+01.01.2008
 24.06.1986
 01.01.2007
 
 Änderung
+geändert
 Titel geändert
 geändert
 
 GS Fundstelle
+GS 29, 349
 GS 22, 765
 GS 28, 937
 
