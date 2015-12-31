@@ -4,8 +4,8 @@ sr: "443.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/283"
 title: "Bundesgesetz vom 14. Dezember 2001 über Filmproduktion und Filmkultur (Filmgesetz, FiG)"
 lang: "en"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/283/20120101/en/pdf-a/fedlex-data-admin-ch-eli-cc-2002-283-20120101-en-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/283/20160101/en/pdf-a/fedlex-data-admin-ch-eli-cc-2002-283-20160101-en-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,16 +16,17 @@ provided for information purposes only and has no legal force.
 Federal Act
 on Film Production and Film Culture
 (Film Act, FiA)
-of 14 December 2001 (Status as on 1 January 2012)
+of 14 December 2001 (Status as of 1 January 2016)
 
-Please note: this translation does not yet include the amendments of 01.01.2016
+Please note: this translation does not yet include the amendments of 01.07.2016
+Please note: this translation does not yet include the amendments of 01.01.2017
 
 The Federal Assembly of the Swiss Confederation,
 based on the Article 71 and 93 of the Federal Constitution1,
 and having considered the Federal Council Dispatch dated 18 September 20002,
 decrees:
 
-Chapter 1:
+Chapter 1
 
 General Provisions
 
@@ -55,12 +56,6 @@ b.
 has been produced by a natural person who is domiciled in Switzerland or a
 company with registered office in Switzerland in which the equity and borrowed capital as well as the management is predominantly held and controlled respectively by persons with domicile in Switzerland; and
 
-c.
-
-which was produced, insofar as possible, using performers and technicians
-who are of Swiss nationality or domiciled in Switzerland and by technical
-cinematographic companies in Switzerland.
-
 AS 2002 1904
 1
 SR 101
@@ -71,10 +66,16 @@ BBl 2000 5429
 
 443.1
 
-Filmwesen
+Film
 
-Chapter 2:
-Section 1:
+c.
+
+which was produced, insofar as possible, using performers and technicians
+who are of Swiss nationality or domiciled in Switzerland and by technical
+cinematographic companies in Switzerland.
+
+Chapter 2
+Section 1
 
 Film Promotion
 Promotion Areas
@@ -139,7 +140,13 @@ Basic and advanced training
 The Confederation may provide financial assistance and other forms of support for
 basic and advanced training for persons working in the film industry.
 
-Section 2:
+2
+
+443.1
+
+Film Act
+
+Section 2
 
 Promotion Instruments
 
@@ -149,19 +156,11 @@ Awards
 
 The Confederation may reward outstanding contributions to film production and
 film culture by awarding prizes or other distinctions.
-
-2
-
-443.1
-
-Filmgesetz
-
 Art. 8
 
 Selective and success-linked film promotion
 
-Financial assistance is provided in accordance with criteria related to quality (selective promotion) or related to success (success-linked criteria). The department responsible3 (“the Department”) determines the requirements, and in particular the
-reinvestment obligations and the procedure.
+Financial assistance is provided in accordance with criteria related to quality (selective promotion) or related to success (success-linked criteria). The department responsible3 determines the requirements, and in particular the reinvestment obligations and the procedure.
 Art. 9
 
 Delegation of film promotion to institutions
@@ -171,8 +170,7 @@ Delegation of film promotion to institutions
 organisation provided third parties make an important contribution to such promotion.
 2 The Federal Council decides on the principle of delegation on a case-to-case basis.
 
-The Department determines the general conditions and appoints the representatives
-of the Confederation.
+The Federal Department of Home Affairs (FDHA) determines the general conditions and appoints the representatives of the Confederation.
 3 The Confederation shall enter into a service agreement with the organisation in
 
 order to regulate the mutual obligations. The service agreement provides for a court
@@ -183,7 +181,7 @@ Service agreements
 
 The Confederation may enter into service agreements with legal entities that regularly receive financial assistance.
 
-Section 3:
+Section 3
 
 Promotion Concepts and Assessment
 
@@ -191,14 +189,26 @@ Art. 11
 
 Promotion concepts
 
-1 The Department regulates the organisation of film promotion through promotion
+1 The FDHA regulates the organisation of film promotion through promotion con-
 
-concepts.
+cepts.
 2 The promotion concepts are issued for the individual promotion areas in accord-
 
 ance with Articles 3–6 as well as for awards in accordance with Article 7. They
 define the goals that should be achieved, designate the promotion instruments and
 determine the decisive criteria.
+3
+
+Expression in accordance with No I of the Federal act of 19 June 2015, in force since
+1 Jan. 2016 (AS 2015 5637; BBl 2015 497). This amendment has been made throughout
+the text.
+
+3
+
+443.1
+
+Film
+
 3 The promotion concepts issued have a period of validity of from three to five
 
 years.
@@ -210,20 +220,9 @@ Assessment
 
 tion instruments are assessed regularly.
 2 The results of the assessment are made public.
+3 The FDHA regulates the assessment procedure.
 
-3
-
-Currently the Federal Department of Home Affairs.
-
-3
-
-443.1
-
-Filmwesen
-
-3 The Department regulates the assessment procedure.
-
-Section 4:
+Section 4
 
 Financial Assistance and other Forms of Support
 
@@ -244,7 +243,7 @@ Decisions on financial assistance and other forms of support
 
 1 Financial assistance and other forms of support are awarded by the Federal Office5
 
-responsible (“the Federal Office”).
+responsible (Federal Office).
 2 If the Federal Office does not have the required technical knowledge, it shall have
 
 the applications assessed by technical committees or specially instructed experts.
@@ -264,14 +263,6 @@ than one year.
 2 Income from the tax on the promotion of the diversity of films on offer, contribu-
 
 tions from broadcasting organisations as well as any payments and benefits from
-third parties are included in the financial budget and earmarked for use in film
-promotion.
-3 The Federal Office allocates the available resources annually to the promotion
-
-areas in accordance with Articles 3–6. In doing so it takes account of the promotion
-concepts and stipulates the maximum amounts of assistance that may be awarded to
-any individual project in each promotion area.
-
 4
 5
 6
@@ -280,20 +271,28 @@ any individual project in each promotion area.
 
 4
 
-Amended in accordance with Annex No II 3 of the Culture Promotion Act of 11 Dec.
-2009, in force since 1 Jan. 2012 (AS 2011 6127; BBl 2007 4819 4857).
+Amended in accordance with Annex No II 3 of the Culture Promotion Act of
+11 Dec. 2009, in force since 1 Jan. 2012 (AS 2011 6127; BBl 2007 4819 4857).
 Currently the Federal Office of Culture.
 Repealed by Annex No 41 of the Administrative Court Act of 17 June 2005, with effect
-from 1 Jan. 2007 (SR 173.32).
+from 1 Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
 SR 442.1
-Amended in accordance with Annex No II 3 of the Culture Promotion Act of 11 Dec.
-2009, in force since 1 Jan. 2012 (AS 2011 6127; BBl 2007 4819 4857).
+Amended in accordance with Annex No II 3 of the Culture Promotion Act of
+11 Dec. 2009, in force since 1 Jan. 2012 (AS 2011 6127; BBl 2007 4819 4857).
 
 443.1
 
-Filmgesetz
+Film Act
 
-Section 5:
+third parties are included in the financial budget and earmarked for use in film
+promotion.
+3 The Federal Office allocates the available resources annually to the promotion
+
+areas in accordance with Articles 3–6. In doing so it takes account of the promotion
+concepts and stipulates the maximum amounts of assistance that may be awarded to
+any individual project in each promotion area.
+
+Section 5
 
 Exclusion from Film Promotion
 
@@ -330,10 +329,11 @@ d.
 
 that are pornographic in character.
 
-Chapter 3:
+Chapter 3
 Provisions on the Promotion of the Diversity of Films intended for
 Public Screening
-Section 1: Measures to promote the Diversity of the Films on offer
+Section 1
+Measures to promote the Diversity of the Films on offer
 Art. 17
 
 Principles
@@ -355,32 +355,36 @@ or their professional associations undertake to organise the programming for a
 cinema region to provide as much diversity and quality as possible.
 3 Before entering into an agreement within the industry, the associations involved
 
-shall consult the Department on the measures planned to promote the diversity of the
+shall consult the FDHA on the measures planned to promote the diversity of the
 films on offer and linguistic diversity.
+
+5
+
+443.1
 Art. 18
+
+Film
 
 Diversity of films on offer
 
 The diversity of films on offer in a cinema region is guaranteed if the films on offer,
 given the number of screens used and the size of the cinema region, originate in
 sufficient numbers from a variety of countries, are of a variety of genres and represent a variety of film styles.
-
-5
-
-443.1
 Art. 19
-
-Filmwesen
 
 Linguistic diversity
 
 1 Films subsidised by the Confederation must be made available in more than one
 
 national language.
-2 A company may distribute a title for its first public showing only if it holds the
+2 A company may distribute a title for its first public showing in the cinema or for
 
-rights for the whole of Switzerland to all language versions that are available for
-exploitation in Switzerland.
+other uses of the work only if it holds the rights for the whole of Switzerland to all
+language versions that are available for exploitation in Switzerland.9
+3 The foregoing does not apply to exploitation by broadcasting organisations in
+
+programme services under Article 2 letter a of the Federal Act of 24 March 200610
+on Radio and Television.11
 Art. 20
 
 Assessment and re-establishment of diversity
@@ -401,7 +405,7 @@ agreement in terms of Article 17 paragraph 3, the instructions are issued to the
 promotion organisation. This shall take the required measures independently in order
 to re-establish the diversity of films on offer within a reasonable time.
 
-Section 2:
+Section 2
 
 Tax for the Promotion of Diversity
 
@@ -411,8 +415,24 @@ Tax
 
 1 If the position required by the law is not re-established within a reasonable time,
 
-the Confederation may levy a tax. The Department decides on whether the tax is
-levied after hearing the parties concerned and the Film Commission (Art. 25).
+the Confederation may levy a tax. The FDHA decides on whether the tax is levied
+after hearing the parties concerned and the Film Commission (Art. 25).
+9
+10
+11
+
+6
+
+Amended by No I of the Federal act of 19 June 2015, in force since 1 Jan. 2016
+(AS 2015 5637; BBl 2015 497).
+SR 784.40
+Inserted by No I of the Federal act of 19 June 2015, in force since 1 Jan. 2016
+(AS 2015 5637; BBl 2015 497).
+
+443.1
+
+Film Act
+
 2 The rate of tax is a maximum of 2 francs per admission, and is levied on the ad-
 
 missions achieved by the distribution and projection companies concerned in a
@@ -424,13 +444,6 @@ promote the diversity of films on offer in the distribution sector and in public
 4 The tax may be levied for as long as is required to re-establish the position required
 
 by the law.
-
-6
-
-443.1
-
-Filmgesetz
-
 Art. 22
 
 Exemptions from the tax
@@ -442,7 +455,7 @@ tax by making a formal undertaking to the Confederation to make a special contri
 
 1, the tax becomes due for payment without any further formalities.
 
-Section 3:
+Section 3
 
 Registration and Reporting Requirements
 
@@ -476,12 +489,21 @@ number of admissions attained (cinema attendance).
 
 projection companies every month, on the titles screened, the screens on which they
 are projected and the admissions achieved per title and per screen.
+
+7
+
+443.1
+
+Film
+
+3bis Companies that exploit films in order to use the works outside cinemas shall file
+a report every year on the results obtained from the exploitation of the firms according to language version.12
 4 The reports are made to the Confederation or to an organisation recognised by the
 
 Confederation.
-5 The data referred to in paragraphs 2 and 3 is published regularly.
+5 The data referred to in paragraphs 2, 3 and 3bis shall be published regularly.13
 
-Chapter 4:
+Chapter 4
 
 Commissions
 
@@ -489,16 +511,10 @@ Art. 25
 
 Federal Film Commission
 
-1 The Federal Council shall establish a Federal Film Commission (“the Film Com-
+1 The Federal Council shall establish a Federal Film Commission («the Film Com-
 
-mission”), which advises the authorities on all important issues relating to film
+mission»), which advises the authorities on all important issues relating to film
 culture, film policy and the implementation of this Act.
-7
-
-443.1
-
-Filmwesen
-
 2 The Film Commission must in particular be consulted:
 
 a.
@@ -516,19 +532,36 @@ on the results of the assessment of the diversity of films on offer and linguist
 
 3 The Federal Council determines the composition of the Film Commission. It
 appoints its chairperson and its members.
-4 The Department regulates the organisation and procedure. It may establish com-
+4 The FDHA regulates the organisation and procedure. It may establish committees
 
-mittees from the Film Commission and delegate specific tasks to them.
-Art. 269
+from the Film Commission and delegate specific tasks to them.
+Art. 2614
 1 Technical
 
 Technical committees
 committees shall be appointed to assess applications for promotion
 
 assistance.
-2 The Department shall regulate their organisation and the procedure.
+2 The FDHA shall regulate their organisation and the procedure.
 
-Chapter 5:
+12
+13
+14
+
+8
+
+Inserted by No I of the Federal act of 19 June 2015, in force since 1 Jan. 2016
+(AS 2015 5637; BBl 2015 497).
+Amended by No I of the Federal act of 19 June 2015, in force since 1 Jan. 2016
+(AS 2015 5637; BBl 2015 497).
+Amended in accordance with No I 2.3 of the Ordinance of 9 Nov. 2011 (Review of the
+Extra-Parliamentary Commissions), in force since 1 Jan. 2012 (AS 2011 5227).
+
+443.1
+
+Film Act
+
+Chapter 5
 
 Criminal Provisions
 
@@ -536,50 +569,38 @@ Art. 27
 
 Infringement of the registration requirement
 
-1 Anyone who wilfully fails to comply with the registration requirement in Arti-
+1 Any person who wilfully fails to comply with the registration requirement in
 
-cle 23 is liable to a fine.
+Article 23 is liable to a fine.
 2 If the infringement is repeated, the penalty is a fine of up to 20,000 francs.
 
 Art. 28
 
 Infringement of the reporting requirement
 
-1 Anyone who as a member of the senior management of a company subject to the
+1 Any person who as a member of the senior management of a company subject to
 
-reporting requirement fails despite receiving a reminder to provide the information
-due in terms of Article 24 or who wilfully provides false information is liable to a
-fine.
+the reporting requirement fails despite receiving a reminder to provide the information due in terms of Article 24 or who wilfully provides false information is liable
+to a fine.
 2 If the infringement is repeated, the penalty is a fine of up to 20,000 francs.
 
 Art. 29
 
 Infringement of the provision on linguistic diversity
 
-1 Anyone who wilfully distributes for first showing a title to which a registered
+1 Any person who wilfully distributes for first showing a title to which a registered
 
 company has already acquired the rights for the same exhibition sector (Art. 19
 para. 2) is liable to a fine.
 2 If the infringement is repeated, the penalty is a fine of up to 100,000 francs.
 
-9
-
-8
-
-Amended in accordance with No I 2.3 of the Ordinance of 9 Nov. 2011 (Review of the
-Extra-Parliamentary Commissions), in force since 1 Jan. 2012 (AS 2011 5227).
-
-443.1
-
-Filmgesetz
-
 Art. 30
 
 Infringement of the provisions on the tax
 
-1 Anyone who wilfully evades payment of a tax in terms of Article 21 or who se-
+1 Any person who wilfully evades payment of a tax in terms of Article 21 or who
 
-cures for himself or another an unlawful tax advantage is liable to a fine of up to
+secures for himself or another an unlawful tax advantage is liable to a fine of up to
 three times the amount of the tax evaded or of the advantage.
 2 If the offence is committed through negligence, the penalty is a fine of up to the
 
@@ -594,24 +615,34 @@ Art. 31
 
 Responsibility for prosecution
 
-1 The Federal Act of 22 March 197410 on Administrative Criminal Law applies in
+1 The Federal Act of 22 March 197415 on Administrative Criminal Law applies in
 
 relation to the prosecution and judgement of the offence.
 2 The federal administrative authority responsible for prosecution and judgement is
-the Department.
+the FDHA.
 
-Chapter 6:
+15
+
+SR 313.0
+
+9
+
+443.1
+
+Film
+
+Chapter 6
 
 Procedure and International Cooperation
 
-Art. 3211
+Art. 3216
 
 Procedure and legal remedies
 
 1 The procedure and the legal remedies are governed by the general provisions on
 
 the administration of federal justice.
-2 …12
+2 …17
 3 In appeal proceedings against decisions on financial assistance, the complaint of
 unreasonableness is not permitted.
 
@@ -621,11 +652,6 @@ International cooperation
 
 In order to promote international relations in the cinematographic sector, the Federal
 Council may enter into contracts under international law and private law, in particular in relation to:
-
-10
-11
-12
-
 a.
 
 co-productions;
@@ -642,22 +668,11 @@ d.
 
 cultural efforts in the cinematographic sector;
 
-SR 313.0
-Amended in accordance with Annex No 41 of the Administrative Court Act of 17 June
-2005, in force since 1 Jan. 2007 (SR 173.32).
-Repealed by Annex No II 3 of the Culture Promotion Act of 11 Dec. 2009, with effect
-from 1 Jan. 2012 (AS 2011 6127; BBl 2007 4819 4857).
-
-9
-
-443.1
 e.
-
-Filmwesen
 
 financial participation in international promotion measures.
 
-Chapter 7:
+Chapter 7
 
 Final Provisions
 
@@ -676,13 +691,31 @@ Art. 35
 
 Repeal of current law
 
-The Federal Act of 28 September 196213 on the Film Industry is repealed.
+The Federal Act of 28 September 196218 on the Film Industry is repealed.
+
+16
+17
+18
+
+10
+
+Amended in accordance with Annex No 41 of the Administrative Court Act of
+17 June 2005, in force since 1 Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+Repealed by Annex No II 3 of the Culture Promotion Act of 11 Dec. 2009, with effect
+from 1 Jan. 2012 (AS 2011 6127; BBl 2007 4819 4857).
+[AS 1962 1706, 1969 767 No II para. 1 No 6, 1970 509, 1974 1857 Annex No 4,
+1975 1801, 1987 1579, 1991 857 Annex No 7, 1992 288 Annex No 18]
+
+443.1
+
+Film Act
+
 Art. 36
 
 Amendment of current legislation
 
 The following enactments are amended as follows:
-…14
+…19
 Art. 37
 
 Referendum and commencement
@@ -690,15 +723,18 @@ Referendum and commencement
 1 This Act is subject to an optional referendum.
 2 The Federal Council determines the commencement date.
 
-Commencement date: 1 August 200215
+Commencement date: 1 August 200220
 
-13
-14
-15
+19
+20
 
-10
-
-[AS 1962 1706, 1969 767 No II para. 1 No 6, 1970 509, 1974 1857 Annex No 4,
-1975 1801, 1987 1579, 1991 857 Annex No 7, 1992 288 Annex No 18]
 The amendments may be consulted under AS 2002 1904.
-Federal Council Decree of 3 July 2002 (AS 2002 1914)
+Federal Council Decree of 3 July 2002.
+
+11
+
+443.1
+
+12
+
+Film

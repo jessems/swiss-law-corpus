@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/283"
 title: "Loi fédérale du 14 décembre 2001 sur la culture et la production cinématographiques (Loi sur le cinéma, LCin)"
 short: "LCin"
 lang: "fr"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/283/20120101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-283-20120101-fr-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/283/20160101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-283-20160101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur la culture et la production cinématographiques
 443.1
 
 (Loi sur le cinéma, LCin)
-du 14 décembre 2001 (Etat le 1er janvier 2012)
+du 14 décembre 2001 (Etat le 1er janvier 2016)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 71 et 93 de la Constitution1,
@@ -68,7 +68,7 @@ FF 2000 5019
 
 443.1
 
-Langues. Arts. Culture
+Cinématographie
 
 Chapitre 2
 Section 1
@@ -141,7 +141,9 @@ soutien pour promouvoir la formation et la formation continue des personnes trav
 
 2
 
-Culture et production cinématographiques
+443.1
+
+L sur le cinéma
 
 Section 2
 
@@ -150,8 +152,6 @@ Instruments
 Art. 7
 
 Récompenses
-
-443.1
 
 La Confédération peut récompenser des contributions remarquables dans le domaine
 de la production et de la culture cinématographiques en décernant des prix ou
@@ -169,10 +169,9 @@ Délégation de l’encouragement du cinéma à des institutions
 1 La Confédération peut déléguer à une organisation de droit privé un domaine de
 
 l’encouragement du cinéma si des tiers apportent à cet encouragement une contribution importante.
-2 Le Conseil fédéral statue cas par cas sur le principe de la délégation. Le départe-
+2 Le Conseil fédéral statue cas par cas sur le principe de la délégation. Le DFI4
 
-ment compétent définit les conditions générales et désigne les représentants de la
-Confédération.
+définit les conditions générales et désigne les représentants de la Confédération.
 3 La Confédération conclut avec l’organisation un contrat de prestations régissant les
 
 obligations des deux parties. Ce contrat doit prévoir une juridiction d’arbitrage, qui
@@ -192,25 +191,27 @@ Art. 11
 
 Régimes d’encouragement
 
-1 Le département compétent règle l’encouragement du cinéma en définissant des
-
-régimes.
+1 Le DFI règle l’encouragement du cinéma en définissant des régimes.
 2 Des régimes sont arrêtés pour les différents domaines d’encouragement visés aux
 
 art. 3 à 6, et pour les récompenses visées à l’art. 7. Ils définissent les buts, les instruments et les critères déterminants.
 3 La durée de validité des régimes d’encouragement est comprise entre trois et cinq
 
 ans.
-3
 
-Département fédéral de l’intérieur
+3
+4
+
+Département fédéral de l’intérieur (DFI)
+Nouvelle expression selon le ch. I de la LF du 19 juin 2015, en vigueur depuis le
+1er janv. 2016 (RO 2015 5637). Il a été tenu compte de cette mod. dans tout le texte.
 
 3
 
 443.1
 Art. 12
 
-Langues. Arts. Culture
+Cinématographie
 
 Evaluation
 
@@ -218,13 +219,13 @@ Evaluation
 
 évalués régulièrement.
 2 Les résultats de l’évaluation sont publiés.
-3 Le département compétent règle la procédure d’évaluation.
+3 Le DFI règle la procédure d’évaluation.
 
 Section 4
 
 Aides financières et autres formes de soutien
 
-Art. 134
+Art. 135
 
 Formes des aides financières
 
@@ -237,17 +238,17 @@ de cautionnements, de prestations en nature ou de prêts remboursables sous cond
 de patronages ou d’autres prestations non monétaires.
 Art. 14
 
-Décisions portant sur les aides financières ou d’autres formes de
-soutien
+Décisions portant sur les aides financières ou d’autres formes
+de soutien
 
 1 Les décisions portant sur les aides financières ou d’autres formes de soutien sont
 
-prises par l’office compétent5.
+prises par l’office compétent6.
 2 L’office compétent fait examiner par des commissions d’experts ou des experts
 
 mandatés les demandes ayant trait aux domaines dans lesquels il ne dispose pas des
 connaissances nécessaires.
-3 ...6
+3 …7
 
 Art. 15
 
@@ -255,38 +256,36 @@ Octroi et répartition des moyens
 
 1 Le financement de l’encouragement du cinéma se fonde sur l’art. 27 de la loi du
 
-11 décembre 2009 sur l’encouragement de la culture7.8
+11 décembre 2009 sur l’encouragement de la culture8.9
 2 Le produit de la taxe visant à promouvoir la diversité de l’offre, les contributions
 
 d’organismes de diffusion télévisuelle ainsi que les éventuelles contributions et dons
 de tiers sont enregistrés dans le compte financier pour être réaffectés à l’encouragement du cinéma.
 
-4
 5
 6
 7
 8
+9
 
 4
 
-Nouvelle teneur selon le ch. II 3 de l’annexe à la loi du 11 déc. 2009 sur l’encouragement
+Nouvelle teneur selon le ch. II 3 de l’annexe à la L du 11 déc. 2009 sur l’encouragement
 de la culture, en vigueur depuis le 1er janv. 2012 (RO 2011 6127; FF 2007 4579 4617).
 Office fédéral de la culture
-Abrogé par le ch. 41 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif
-fédéral, avec effet au 1er janv. 2007 (RO 2006 2197 1096; FF 2001 4000).
+Abrogé par le ch. 41 de l’annexe à la L du 17 juin 2005 sur le TAF, avec effet au
+1er janv. 2007 (RO 2006 2197 1096; FF 2001 4000).
 RS 442.1
-Nouvelle teneur selon le ch. II 3 de l’annexe à la loi du 11 déc. 2009 sur l’encouragement
+Nouvelle teneur selon le ch. II 3 de l’annexe à la L du 11 déc. 2009 sur l’encouragement
 de la culture, en vigueur depuis le 1er janv. 2012 (RO 2011 6127; FF 2007 4579 4617).
-
-Culture et production cinématographiques
 
 443.1
 
-3 L’office compétent répartit tous les ans les moyens à disposition entre les domai-
+L sur le cinéma
 
-nes d’encouragement visés aux art. 3 à 6. Pour ce faire, il tient compte des régimes
-d’encouragement et fixe pour chaque domaine les montants maximums pouvant être
-alloués à chaque projet.
+3 L’office compétent répartit tous les ans les moyens à disposition entre les do-
+
+maines d’encouragement visés aux art. 3 à 6. Pour ce faire, il tient compte des régimes d’encouragement et fixe pour chaque domaine les montants maximums pouvant être alloués à chaque projet.
 
 Section 5
 
@@ -351,14 +350,15 @@ ses de distribution ou de projection, ou les associations qui les représentent,
 s’engagent à assurer, dans la mesure du possible, la diversité et la qualité de la programmation dans une région donnée.
 3 Avant de conclure un accord au sein de la branche cinématographique, les associa-
 
-tions concernées donnent au département compétent la possibilité de se prononcer
-sur les mesures prévues pour l’encouragement de la diversité de l’offre et des langues.
+tions concernées donnent au DFI la possibilité de se prononcer sur les mesures
+prévues pour l’encouragement de la diversité de l’offre et des langues.
+
 5
 
 443.1
 Art. 18
 
-Langues. Arts. Culture
+Cinématographie
 
 Diversité de l’offre
 
@@ -373,9 +373,14 @@ Diversité linguistique
 1 Les films soutenus par la Confédération doivent être disponibles dans plus d’une
 
 langue nationale.
-2 Une entreprise ne peut distribuer un titre en première exploitation publique que si
+2 Une entreprise ne peut exploiter un film en première projection publique dans les
 
-elle possède pour l’ensemble du territoire de la Suisse les droits pour toutes les versions linguistiques qui y sont exploitées.
+salles de cinéma ou à d’autres fins que si elle possède pour l’ensemble du territoire
+de la Suisse les droits pour toutes les versions linguistiques qui y sont exploitées.10
+3 L’exploitation
+
+par des diffuseurs de programmes de télévision dans des programmes au sens de l’art. 2, let. a, de la loi fédérale du 24 mars 2006 sur la radio et
+la télévision11 fait exception.12
 Art. 20
 
 Evaluation et mesures correctives
@@ -407,8 +412,25 @@ Taxe
 
 1 Si un état conforme aux buts de la loi n’est pas rétabli dans un délai raisonnable, la
 
-Confédération peut prélever une taxe. Le département compétent prend sa décision
-après avoir consulté les milieux concernés et la Commission du cinéma (art. 25).
+Confédération peut prélever une taxe. Le DFI prend sa décision après avoir consulté
+les milieux concernés et la Commission du cinéma (art. 25).
+
+10
+11
+12
+
+6
+
+Nouvelle teneur selon le ch. I de la LF du 19 juin 2015, en vigueur depuis le
+1er janv. 2016 (RO 2015 5637).
+RS 784.40
+Introduit par le ch. I de la LF du 19 juin 2015, en vigueur depuis le 1er janv. 2016
+(RO 2015 5637).
+
+443.1
+
+L sur le cinéma
+
 2 Le montant de la taxe est de 2 francs au maximum par entrée, les entrées de réfé-
 
 rence étant celles enregistrées dans une région par les entreprises de distribution et
@@ -419,13 +441,7 @@ dans la région où la taxe a été prélevée.
 4 La taxe peut être perçue jusqu’à ce que soit rétabli un état conforme aux buts de la
 
 loi.
-6
-
-Culture et production cinématographiques
-
 Art. 22
-
-443.1
 
 Exemption du paiement de la taxe
 
@@ -469,17 +485,19 @@ chaque titre et chaque salle, le nombre d’entrées enregistrées.
 3 Les entreprises de projection des villes clés communiquent toutes les semaines –
 
 les autres, tous les mois – les titres des films projetés, les salles dans lesquelles ils
-ont été projetés et, pour chaque titre et chaque salle, le nombre d’entrées enregistrées.
-4 Les données sont communiquées à la Confédération ou à une organisation recon-
-
-nue par cette dernière.
-5 Les données visées aux al. 2 et 3 sont publiées périodiquement.
 
 7
 
 443.1
 
-Langues. Arts. Culture
+Cinématographie
+
+ont été projetés et, pour chaque titre et chaque salle, le nombre d’entrées enregistrées.
+3bis Les entreprises qui exploitent des films en dehors des salles de cinéma communiquent tous les ans les résultats de l’exploitation des films par version linguistique.13
+4 Les données sont communiquées à la Confédération ou à une organisation recon-
+
+nue par cette dernière.
+5 Les données visées aux al. 2 à 3bis sont publiées périodiquement.14
 
 Chapitre 4
 
@@ -511,18 +529,34 @@ sur les résultats de l’évaluation de la diversité de l’offre et des langu
 3 Le Conseil fédéral détermine la composition de la Commission du cinéma. Il en
 
 nomme le président et les membres.
-4 Le département compétent règle l’organisation et la procédure. Il peut instituer des
+4 Le DFI règle l’organisation et la procédure. Il peut instituer des comités composés
 
-comités composés de membres de la Commission du cinéma pour leur confier des
-tâches particulières.
-Art. 269
+de membres de la Commission du cinéma pour leur confier des tâches particulières.
+Art. 2615
 
 Commissions d’experts
 
 1 Des commissions d’experts chargées d’examiner les demandes de soutien sont
 
 instituées.
-2 Le département en règle l’organisation et la procédure.
+2 Le DFI en règle l’organisation et la procédure.
+
+13
+14
+15
+
+8
+
+Nouvelle teneur selon le ch. I de la LF du 19 juin 2015, en vigueur depuis le
+1er janv. 2016 (RO 2015 5637).
+Nouvelle teneur selon le ch. I de la LF du 19 juin 2015, en vigueur depuis le
+1er janv. 2016 (RO 2015 5637).
+Nouvelle teneur selon le ch. I 2.3 de l’O du 9 nov. 2011 (Réexamen des commissions
+extraparlementaires), en vigueur depuis le 1er janv. 2012 (RO 2011 5227).
+
+443.1
+
+L sur le cinéma
 
 Chapitre 5
 
@@ -538,19 +572,7 @@ visé à l’art. 23 est puni de l’amende.
 2 En cas de récidive, l’auteur de l’infraction est puni d’une amende de 20 000 francs
 
 au plus.
-
-9
-
-8
-
-Nouvelle teneur selon le ch. I 2.3 de l’O du 9 nov. 2011 (Réexamen des commissions
-extraparlementaires), en vigueur depuis le 1er janv. 2012 (RO 2011 5227).
-
-Culture et production cinématographiques
-
 Art. 28
-
-443.1
 
 Infractions aux dispositions concernant les obligations
 de communiquer
@@ -595,12 +617,9 @@ Poursuite pénale
 
 1 La poursuite pénale et le jugement des infractions sont régis par la loi fédérale du
 
-22 mars 1974 sur le droit pénal administratif10.
-2 L’autorité de poursuite et de jugement de la Confédération au sens de la loi fédé-
+22 mars 1974 sur le droit pénal administratif16.
 
-rale sur le droit pénal administratif est le département.
-
-10
+16
 
 RS 313.0
 
@@ -608,23 +627,27 @@ RS 313.0
 
 443.1
 
-Langues. Arts. Culture
+Cinématographie
+
+2 L’autorité de poursuite et de jugement de la Confédération au sens de la loi fédé-
+
+rale sur le droit pénal administratif est le DFI.
 
 Chapitre 6
 
 Procédure et coopération internationale
 
-Art. 3211
+Art. 3217
 
 Procédure et voies de droit
 
 1 La procédure et les voies de droit sont régies par les dispositions générales de la
 
 procédure fédérale.
-2 ... 12
-3 Dans les procédures de recours contre des décisions concernant des aides financiè-
+2 …18
+3 Dans les procédures de recours contre des décisions concernant des aides finan-
 
-res, le grief de l’inopportunité ne peut pas être invoqué.
+cières, le grief de l’inopportunité ne peut pas être invoqué.
 Art. 33
 
 Coopération internationale
@@ -669,45 +692,43 @@ Art. 35
 
 Abrogation du droit en vigueur
 
-La loi fédérale du 28 septembre 1962 sur le cinéma13 est abrogée.
+La loi fédérale du 28 septembre 1962 sur le cinéma19 est abrogée.
+17
+18
+19
+
+10
+
+Nouvelle teneur selon le ch. 41 de l’annexe à la L du 17 juin 2005 sur le TAF, en vigueur
+depuis le 1er janv. 2007 (RO 2006 2197 1096; FF 2001 4000).
+Abrogé par le ch. II 3 de l’annexe à la L du 11 déc. 2009 sur l’encouragement de la
+culture, avec effet au 1er janv. 2012 (RO 2011 6127; FF 2007 4579 4617).
+[RO 1962 1764, 1969 787 ch. II al. 1 ch. 6, 1970 509, 1974 1857 annexe ch. 4,
+1975 1801, 1987 1579, 1991 857 app. ch. 7, 1992 288 annexe ch. 18]
+
+443.1
+
+L sur le cinéma
+
 Art. 36
 
 Modification du droit en vigueur
 
-...14
-11
-
-12
-13
-
-10
-
-Nouvelle teneur selon le ch. 41 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
-administratif fédéral, en vigueur depuis le 1er janv. 2007 (RO 2006 2197 1096;
-FF 2001 4000).
-Abrogé par le ch. II 3 de l’annexe à la loi du 11 déc. 2009 sur l’encouragement de la
-culture, avec effet au 1er janv. 2012 (RO 2011 6127; FF 2007 4579 4617).
-[RO 1962 1764, 1969 787 ch. II al. 1 ch. 6, 1970 509, 1974 1857 annexe ch. 4,
-1975 1801, 1987 1579, 1991 857 appendice ch. 7, 1992 288 annexe ch. 18]
-
-Culture et production cinématographiques
-
+…20
 Art. 37
-
-443.1
 
 Référendum et entrée en vigueur
 
 1 La présente loi est sujette au référendum.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1er août 200215
+Date de l’entrée en vigueur: 1er août 200221
 
-14
-15
+20
+21
 
 Les mod. peuvent être consultées au RO 2002 1904.
-ACF du 3 juillet 2002
+ACF du 3 juil. 2002
 
 11
 
@@ -715,4 +736,4 @@ ACF du 3 juillet 2002
 
 12
 
-Langues. Arts. Culture
+Cinématographie
