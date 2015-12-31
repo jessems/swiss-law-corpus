@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/648"
 title: "Ordonnance de l'Autorité fédérale de surveillance des marchés financiers du 30 août 2012 sur l'insolvabilité des banques et des maisons de titres (Ordonnance de la FINMA sur l'insolvabilité bancaire, OIB-FINMA)"
 short: "OIB-FINMA"
 lang: "fr"
-version: "2015-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/648/20150101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-648-20150101-fr-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/648/20160101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-648-20160101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ de l’Autorité fédérale de surveillance des marchés
 financiers sur l’insolvabilité des banques et des négociants
 en valeurs mobilières
 (Ordonnance de la FINMA sur l’insolvabilité bancaire, OIB-FINMA)
-du 30 août 2012 (Etat le 1er janvier 2015)
+du 30 août 2012 (Etat le 1er janvier 2016)
 
 L’Autorité fédérale de surveillance des marchés financiers (FINMA),
 vu les art. 28, al. 2, et 34, al. 3, de la loi du 8 novembre 1934 sur les banques (LB)1,
@@ -58,6 +58,14 @@ les centrales d’émission de lettres de gage au sens de la LLG.
 aux personnes physiques ou morales qui exercent une activité sans l’autorisation
 requise. La FINMA peut cependant les déclarer applicables en présence d’un motif
 d’intérêt public suffisant.
+Art. 3
+
+Universalité
+
+1 Lorsqu'une procédure de faillite ou d’assainissement est ouverte, elle s’étend à tous
+
+les biens réalisables appartenant à la banque à ce moment-là, qu’ils se trouvent en
+Suisse ou à l’étranger.
 
 RO 2012 5573
 1
@@ -70,20 +78,12 @@ RS 211.423.4
 1
 
 952.05
-Art. 3
 
 Banques et caisses d’épargne
 
-Universalité
+2 Tous les créanciers suisses et étrangers de la banque et de ses succursales étran-
 
-1 Lorsqu'une procédure de faillite ou d’assainissement est ouverte, elle s’étend à tous
-
-les biens réalisables appartenant à la banque à ce moment-là, qu’ils se trouvent en
-Suisse ou à l’étranger.
-2 Tous les créanciers suisses et étrangers de la banque et de ses succursales étrangè-
-
-res sont, dans une même mesure et avec les mêmes privilèges, autorisés à participer
-à la procédure de faillite ou d’assainissement ouverte en Suisse.
+gères sont, dans une même mesure et avec les mêmes privilèges, autorisés à participer à la procédure de faillite ou d’assainissement ouverte en Suisse.
 3 Sont
 
 considérés comme étant les biens d’une succursale suisse d’une banque
@@ -188,6 +188,9 @@ Reconnaissance des décisions de faillite et des mesures étrangères
 faillite ou une mesure applicable en cas d’insolvabilité qui ont été prononcées à
 l’étranger, les dispositions de la présente ordonnance s’appliquent au patrimoine se
 trouvant en Suisse.
+2 Même en l’absence de réciprocité, la FINMA peut accepter une demande de re-
+
+connaissance dans la mesure où cela sert les intérêts des créanciers concernés.
 
 6
 
@@ -198,10 +201,6 @@ RS 172.021
 952.05
 
 Banques et caisses d’épargne
-
-2 Même en l’absence de réciprocité, la FINMA peut accepter une demande de re-
-
-connaissance dans la mesure où cela sert les intérêts des créanciers concernés.
 
 3 Elle désigne le for unique en cas d’insolvabilité en Suisse et le cercle des créan-
 
@@ -365,8 +364,9 @@ poursuite pour dettes et la faillite (LP)7.
 
 LB sont mentionnées dans l’inventaire à leur valeur au moment de l’ouverture de la
 faillite. L’inventaire indique les prétentions éventuelles de la banque contre le déposant qui font obstacle à une distraction.
-4 Le liquidateur de la faillite soumet à la FINMA les mesures nécessaires à la
-conservation des actifs de la masse.
+4 Le liquidateur de la faillite soumet à la FINMA les mesures nécessaires à la con-
+
+servation des actifs de la masse.
 5 Il soumet l’inventaire au banquier ou à un organe de la banque choisi par les pro-
 
 priétaires. Il les invite à déclarer s’ils considèrent l’inventaire exact et complet. Leur
@@ -396,6 +396,10 @@ remis dans la mesure où les conditions légales pour leur réalisation par le b
 2 Ces biens ainsi que la preuve du droit à leur réalisation doivent toutefois être
 
 annoncés au liquidateur de la faillite, qui doit les mentionner dans l’inventaire.
+3 Le bénéficiaire des sûretés doit s’entendre avec le liquidateur de la faillite sur le
+
+calcul du produit de la réalisation de ces biens. Un éventuel excédent est versé à la
+masse en faillite.
 
 7
 
@@ -405,14 +409,9 @@ RS 281.1
 
 O de la FINMA sur l’insolvabilité bancaire
 
-952.05
-
-3 Le bénéficiaire des sûretés doit s’entendre avec le liquidateur de la faillite sur le
-
-calcul du produit de la réalisation de ces biens. Un éventuel excédent est versé à la
-masse en faillite.
-
 Art. 19
+
+952.05
 
 Exceptions à l’obligation d’annonce
 
@@ -458,6 +457,11 @@ délais mentionnés aux art. 286 à 288 LP.
 4 Si le liquidateur de la faillite entend faire valoir en justice une créance contestée ou
 
 une prétention de la masse au sens des al. 2 ou 3, il demande à la FINMA son autorisation et les instructions nécessaires.
+5 S’il n’engage aucune action, il peut offrir aux créanciers la possibilité d’en demander la cession selon l’art. 260, al. 1 et 2, LP ou de réaliser les créances concernées et
+les autres prétentions conformément à l’art. 31.
+6 S’il offre aux créanciers la possibilité de demander la cession, il leur fixe un délai
+
+raisonnable à cette fin.
 
 8
 9
@@ -471,19 +475,13 @@ RS 281.1
 
 Banques et caisses d’épargne
 
-5 S’il n’engage aucune action, il peut offrir aux créanciers la possibilité d’en demander la cession selon l’art. 260, al. 1 et 2, LP ou de réaliser les créances concernées et
-les autres prétentions conformément à l’art. 31.
-6 S’il offre aux créanciers la possibilité de demander la cession, il leur fixe un délai
-
-raisonnable à cette fin.
 7 La réalisation selon l’art. 31 est exclue pour les prétentions en matière de révoca-
 
 tion au sens de l’al. 3 ainsi que pour celles en matière de responsabilité au sens de
 l’art. 39 LB.
 Art. 22
 
-Poursuite des procès civils et des procédures
-administratives
+Poursuite des procès civils et des procédures administratives
 
 1 Le liquidateur de la faillite examine les prétentions de la masse qui, au moment de
 
@@ -522,6 +520,17 @@ il est versé à la Confédération après couverture des frais de la FINMA.
 
 faute d’actifs, l’art. 230, al. 3 et 4, LP11 s’applique à la procédure de poursuite.
 
+Section 3
+
+Passifs de la faillite
+
+Art. 24
+
+Pluralité de créanciers
+
+1 Si des créances contre la banque sont la propriété commune de plusieurs créan-
+
+ciers, leur communauté doit être traitée comme un créancier distinct des ayants droit.
 10
 11
 
@@ -532,19 +541,8 @@ RS 281.1
 
 O de la FINMA sur l’insolvabilité bancaire
 
-Section 3
-
-Passifs de la faillite
-
-Art. 24
-
-Pluralité de créanciers
-
 952.05
 
-1 Si des créances contre la banque sont la propriété commune de plusieurs créan-
-
-ciers, leur communauté doit être traitée comme un créancier distinct des ayants droit.
 2 S’il y a solidarité entre plusieurs créanciers, une part égale de la créance doit être
 
 imputée à chacun d’eux, dans la mesure où la banque ne dispose pas d’un droit de
@@ -593,12 +591,23 @@ lant de la loi. Il peut, dans ce cadre, mener ses propres enquêtes et prier les
 2 Sont considérées comme découlant de la loi:
 
 a.
+
+les créances inscrites au registre foncier, y compris l’intérêt courant; et
+
+b.
+
+les créances inscrites dans les livres de la banque selon l’art. 8.
+
+3 Le liquidateur de la faillite consulte le banquier, ou un organe de la banque choisi
+
+par les propriétaires, à propos des créances qui ne sont pas inscrites dans les livres
+de la banque.
+
 12
 13
 14
 15
 
-les créances inscrites au registre foncier, y compris l’intérêt courant; et
 Nouvelle teneur selon le ch. I de l’O de la FINMA du 27 mars 2014, en vigueur depuis le
 1er janv. 2015 (RO 2014 1309).
 RO 2012 5899
@@ -608,18 +617,9 @@ RS 831.425
 9
 
 952.05
-b.
+Art. 27
 
 Banques et caisses d’épargne
-
-les créances inscrites dans les livres de la banque selon l’art. 8.
-
-3 Le liquidateur de la faillite consulte le banquier, ou un organe de la banque choisi
-
-par les propriétaires, à propos des créances qui ne sont pas inscrites dans les livres
-de la banque.
-
-Art. 27
 
 Collocation
 
@@ -637,8 +637,8 @@ l’état de collocation.
 s’agit de la seule manière possible de limiter les risques systémiques.
 Art. 28
 
-Créances faisant l’objet d’un procès civil ou
-d’une procédure administrative
+Créances faisant l’objet d’un procès civil ou d’une
+procédure administrative
 
 1 Les créances qui faisaient déjà l’objet d’un procès civil ou d’une procédure admi-
 
@@ -666,6 +666,13 @@ pendant 20 jours au minimum.
 2 Le liquidateur de la faillite publie la date à partir de laquelle l’état de collocation
 
 peut être consulté et sous quelle forme.
+3 Il peut prévoir que la consultation se déroulera auprès de l’office des faillites au for
+
+de la faillite.
+4 Il communique à chaque créancier dont la créance n’a pas été colloquée comme
+
+elle était produite ou comme elle était inscrite dans les livres de la banque ou au
+registre foncier les motifs pour lesquels sa production a été totalement ou partiellement écartée.
 
 16
 
@@ -675,17 +682,9 @@ RS 281.1
 
 O de la FINMA sur l’insolvabilité bancaire
 
-952.05
-
-3 Il peut prévoir que la consultation se déroulera auprès de l’office des faillites au for
-
-de la faillite.
-4 Il communique à chaque créancier dont la créance n’a pas été colloquée comme
-
-elle était produite ou comme elle était inscrite dans les livres de la banque ou au
-registre foncier les motifs pour lesquels sa production a été totalement ou partiellement écartée.
-
 Art. 30
+
+952.05
 
 Action en contestation de l’état de collocation
 
@@ -741,19 +740,6 @@ des enchères un prix d’adjudication minimum pour les premières enchères.
 
 enchères. Il peut prévoir que la consultation aura lieu auprès de l’office des faillites
 ou des poursuites du lieu où se trouve l’objet.
-
-17
-18
-
-RS 281.1
-RS 281.1
-
-11
-
-952.05
-
-Banques et caisses d’épargne
-
 Art. 33
 
 Cession des droits
@@ -765,6 +751,21 @@ pendant ce délai, la cession est alors caduque.
 2 Les créanciers cessionnaires informent sans retard le liquidateur de la faillite et,
 
 après la clôture de la procédure de faillite, la FINMA du résultat de l’action engagée.
+
+17
+18
+19
+
+RS 281.1
+RS 281.1
+RS 281.1
+
+11
+
+952.05
+
+Banques et caisses d’épargne
+
 3 Si aucun créancier ne demande la cession des droits ou si aucun créancier n’en fait
 
 usage pendant le délai fixé pour ouvrir une action, le liquidateur de la faillite et,
@@ -797,12 +798,6 @@ Art. 35
 Dettes de la masse
 
 Sont couverts en premier lieu par la masse en faillite et dans l’ordre suivant:
-
-19
-20
-
-12
-
 a.
 
 les engagements au sens de l’art. 37 LB et de l’art. 43 de la présente ordonnance;
@@ -821,14 +816,7 @@ d.
 les engagements à l’encontre de tiers dépositaires selon l’art. 17, al. 3, de la
 loi fédérale du 3 octobre 2008 sur les titres intermédiés20.
 
-RS 281.1
-RS 957.1
-
-O de la FINMA sur l’insolvabilité bancaire
-
 Art. 36
-
-952.05
 
 Distribution
 
@@ -840,6 +828,19 @@ effet un tableau provisoire de distribution et le soumet à l’approbation de l
 de l’actif et du passif de la masse sont terminés, le liquidateur de la faillite établit le
 tableau définitif de liquidation ainsi que le compte final et les soumet à l’approbation
 de la FINMA. Il n’est pas nécessaire d’attendre l’issue des procès intentés individuellement par des créanciers cessionnaires au sens de l’art. 260 LP21.
+
+20
+21
+
+12
+
+RS 957.1
+RS 281.1
+
+O de la FINMA sur l’insolvabilité bancaire
+
+952.05
+
 3 Après l’approbation du tableau de distribution, le liquidateur de la faillite procède
 
 au paiement des créanciers.
@@ -894,18 +895,6 @@ versés ainsi que des valeurs déposées distraites de la masse et non restitué
 
 dix ans sont réalisés et distribués selon l’art. 39, sous réserve d’une réglementation
 contraire figurant dans une loi spéciale.
-21
-22
-
-RS 281.1
-RS 281.1
-
-13
-
-952.05
-
-Banques et caisses d’épargne
-
 Art. 39
 
 Biens découverts ultérieurement
@@ -919,6 +908,16 @@ sans autre formalité.
 
 qui ont subi une perte et dont les données nécessaires au paiement sont connues du
 liquidateur de la faillite. Ce dernier peut inviter les créanciers à lui faire connaître
+22
+
+RS 281.1
+
+13
+
+952.05
+
+Banques et caisses d’épargne
+
 leurs données actuelles en leur indiquant qu’à défaut ils seront déchus de leurs
 droits. Il leur fixe un délai raisonnable à cette fin.
 3 La FINMA peut renoncer à reprendre la procédure de faillite s’il est manifeste que
@@ -935,9 +934,10 @@ Art. 40
 
 Conditions
 
-1 La perspective de l’assainissement de la banque ou du maintien de certains servi-
+1 La perspective de l’assainissement de la banque ou du maintien de certains ser-
 
-ces bancaires se justifie lorsqu’on peut valablement penser, au moment où la décision est prise:
+vices bancaires se justifie lorsqu’on peut valablement penser, au moment où la
+décision est prise:
 a.
 
 que l’assainissement placera vraisemblablement les créanciers dans une
@@ -963,14 +963,7 @@ de nouvelles.
 4 Elle peut également approuver le plan d’assainissement déjà lors de l’ouverture de
 
 la procédure d’assainissement.
-
-14
-
-O de la FINMA sur l’insolvabilité bancaire
-
 Art. 42
-
-952.05
 
 Délégué à l’assainissement
 
@@ -982,6 +975,12 @@ n’assume pas elle-même les tâches correspondantes.
 choisie soit en mesure, tant sur le plan temporel que sur le plan technique, d’exercer
 le mandat de manière rigoureuse, efficace et effective et à ce qu’aucun conflit
 d’intérêt ne s’oppose à l’attribution du mandat.
+
+14
+
+O de la FINMA sur l’insolvabilité bancaire
+
+952.05
 
 3 Elle définit les attributions du délégué à l’assainissement et détermine si ce dernier
 
@@ -1041,12 +1040,6 @@ g.
 
 l’ensemble des conditions de départ pour les organes sortants de la banque;
 
-15
-
-952.05
-
-Banques et caisses d’épargne
-
 h.
 
 les opérations qui exigent une inscription au registre du commerce ou au registre foncier; et
@@ -1060,6 +1053,12 @@ de l’assainissement en question.
 
 mentaires.
 
+15
+
+952.05
+
+Banques et caisses d’épargne
+
 Section 2
 
 Homologation du plan d’assainissement
@@ -1071,9 +1070,9 @@ Homologation
 1 La FINMA homologue le plan d’assainissement par voie de décision si les condi-
 
 tions définies dans la LB et la présente ordonnance sont remplies.
-2 Elle publie l’homologation et les grandes lignes du plan d’assainissement et indi-
+2 Elle publie l’homologation et les grandes lignes du plan d’assainissement et in-
 
-que comment les créanciers concernés et les propriétaires peuvent consulter ce
+dique comment les créanciers concernés et les propriétaires peuvent consulter ce
 dernier.
 3 L’homologation du plan d’assainissement s’accompagne de l’entrée en vigueur
 
@@ -1090,9 +1089,9 @@ c.
 
 sur les modifications du capital social.
 
-4 Il convient de procéder dès que possible aux inscriptions nécessaires dans le regis-
+4 Il convient de procéder dès que possible aux inscriptions nécessaires dans le re-
 
-tre foncier, dans le registre du commerce ou dans d’autres registres.
+gistre foncier, dans le registre du commerce ou dans d’autres registres.
 Art. 46
 
 Refus des créanciers
@@ -1109,10 +1108,6 @@ indiquer leurs nom et adresse, le montant de la créance au moment de l’ouvert
 la procédure d’assainissement ainsi que le motif de la créance. La déclaration de
 refus doit être adressée au délégué à l’assainissement.
 
-16
-
-O de la FINMA sur l’insolvabilité bancaire
-
 Section 3
 
 Mesures de capitalisation
@@ -1120,8 +1115,6 @@ Mesures de capitalisation
 Art. 47
 
 Dispositions générales
-
-952.05
 
 1 Si le plan d’assainissement prévoit des mesures de capitalisation selon la présente
 
@@ -1138,11 +1131,23 @@ les prescriptions du droit des obligations23 s’appliquent par analogie.
 2 Dans la mesure où l’octroi d’un droit de souscription peut porter atteinte à l’assai-
 
 nissement, celui-ci peut être retiré aux propriétaires existants.
+
+23
+
+16
+
+RS 220
+
+O de la FINMA sur l’insolvabilité bancaire
+
 Art. 48
+
+952.05
 
 Principes régissant la conversion des fonds de tiers en fonds propres
 
-Si le plan d’assainissement prévoit une conversion des fonds de tiers en fonds propres, il faut:
+Si le plan d’assainissement prévoit une conversion des fonds de tiers en fonds
+propres, il faut:
 a.
 
 convertir en fonds propres autant de fonds de tiers que nécessaire pour que la
@@ -1178,21 +1183,10 @@ Convertibilité des créances
 Tous les fonds de tiers peuvent être convertis en fonds propres, sauf:
 a.
 
-23
-24
-
 les créances privilégiées de première et de deuxième classe selon l’art. 219,
 al. 4, LP24 et l’art. 37a, al. 1 à 5, LB, dans la limite des privilèges accordés;
 
-RS 220
-RS 281.1
-
-17
-
-952.05
 b.
-
-Banques et caisses d’épargne
 
 les créances couvertes dans la limite de leur couverture et celles compensables dans la limite de la réalisation des conditions nécessaires à leur compensation, pour autant que le créancier puisse immédiatement rendre vraisemblables l’existence, le montant et le fait que la créance fait l’objet d’une
 convention en ce sens ou ressort des livres de la banque.
@@ -1204,6 +1198,16 @@ Réduction de créance
 En parallèle ou en lieu et place de la conversion de fonds de tiers en fonds propres,
 la FINMA peut ordonner une réduction de créance partielle ou totale. Les art. 48,
 let. a à c, et 49 s’appliquent de la même manière.
+
+24
+
+RS 281.1
+
+17
+
+952.05
+
+Banques et caisses d’épargne
 
 Section 4
 
@@ -1217,9 +1221,6 @@ Maintien de services bancaires
 
 caires et le transfert partiel des biens ou des rapports contractuels de la banque à un
 autre sujet de droit, y compris une banque relais, il doit notamment:
-
-18
-
 a.
 
 désigner le ou les sujets de droit auxquels ces services bancaires et ces biens
@@ -1236,7 +1237,8 @@ décrire les services bancaires à maintenir et à transférer;
 
 d.
 
-présenter les mesures de capitalisation prises et, en cas de transfert des services bancaires à une banque relais, exposer la répartition des actifs et des passifs ainsi obtenus entre la banque et la banque relais;
+présenter les mesures de capitalisation prises et, en cas de transfert des services bancaires à une banque relais, exposer la répartition des actifs et des
+passifs ainsi obtenus entre la banque et la banque relais;
 
 e.
 
@@ -1261,20 +1263,11 @@ h.
 
 exposer la manière d’assurer la conservation des relations juridiques et économiques des actifs, des passifs et des rapports contractuels, sachant que
 seuls peuvent être transférés:
-
-O de la FINMA sur l’insolvabilité bancaire
-
-1.
-2.
-3.
-
-952.05
-
-l’ensemble des créances et engagements compensables de la banque
+1. l’ensemble des créances et engagements compensables de la banque
 envers une ou plusieurs parties adverses, notamment ceux qui sont
 soumis à un accord de compensation,
-les créances et engagements garantis, en relation avec leurs sûretés,
-les financements structurés ou accords comparables sur le marché des
+2. les créances et engagements garantis, en relation avec leurs sûretés,
+3. les financements structurés ou accords comparables sur le marché des
 capitaux auxquels la banque est partie, y compris tous les droits et obligations en découlant.
 
 2 Dès que le plan d’assainissement homologué est exécutable ou, dans le cas d’une
@@ -1283,7 +1276,14 @@ banque d’importance systémique, dès l’homologation du plan d’assainissem
 les biens ou rapports contractuels à transférer, y compris les droits et obligations en
 découlant, sont transférés au nouveau sujet de droit avec effet au moment de
 l’homologation du plan d’assainissement.
+
+18
+
+O de la FINMA sur l’insolvabilité bancaire
+
 Art. 52
+
+952.05
 
 Banque relais
 
@@ -1295,35 +1295,21 @@ transférés.
 déroger aux conditions d’autorisation lors de son octroi. Il est possible de prolonger
 l’autorisation.
 
-Chapitre 4
-Protection des systèmes et des infrastructures du marché financier
+Chapitre 425 Protection des infrastructures du marché financier26
 Art. 53
-
-Ordres des participants à un système de paiement ou de règlement
-des opérations sur titres
-
-Les ordres des participants à un système de paiement ou de règlement des opérations
-sur titres visé à l’art. 27, al. 2, LB sont notamment des instructions:
-a.
-
-concernant directement l’exécution de paiements ou d’opérations sur titres;
-ou
-
-b.
-
-servant à mettre à disposition les moyens financiers ou les sûretés requis selon les règles de ce système.
-
+Abrogé
 Art. 54
 
-Validité des ordres dans des systèmes de paiement ou de règlement
-des opérations sur titres
+Validité des ordres à une contrepartie centrale, un dépositaire central
+ou un système de paiement
 
 1 Les mesures qui peuvent restreindre la validité juridique d’un ordre au sens de
 
-l’art. 27, al. 2, LB sont:
+l’art. 89, al. 2 de la loi du 19 juin 2015 sur l’infrastructure des marchés financiers
+(LIMF)27 sont:
 a.
 
-l’ouverture d’une faillite en vertu des art. 33 à 37g LB; et
+l’ouverture d’une faillite en vertu des art. 33 à 37g LB, et
 
 b.
 
@@ -1332,18 +1318,19 @@ les mesures protectrices visées à l’art. 26, al. 1, let. f à h, LB.
 2 Dans sa décision, la FINMA fixe explicitement le moment à partir duquel les
 
 mesures visées à l’al. 1 s’appliquent.
-
-19
-
-952.05
-
-Banques et caisses d’épargne
-
 Art. 55
 
 Accords de compensation
 
-Les accords de compensation visés à l’art. 27, al. 3, LB englobent notamment:
+Les accords de compensation visés à l’art. 27, al. 1, LB englobent notamment:
+
+25
+
+26
+
+27
+28
+
 a.
 
 les dispositions relatives à la compensation dans les conventions-cadres ou
@@ -1351,95 +1338,30 @@ dans les conventions bilatérales;
 
 b.
 
-les dispositions sur la facturation et la compensation et les accords sur la défaillance des systèmes de paiement ou de règlement des opérations sur titres
-visés à l’art. 27, al. 1, LB.
+les dispositions sur la facturation et la compensation et les accords sur la
+défaillance des contreparties centrales, dépositaires centraux ou systèmes de
+paiement selon l’art. 89, al. 1, LIMF28.
 
-Chapitre 5
+Nouvelle teneur selon le ch. II 1 de l’annexe 2 à l’O de la FINMA du 3 déc. 2015 sur
+l’infrastructure des marchés financiers, en vigueur depuis le 1er janv. 2016
+(RO 2015 5509).
+Nouvelle teneur selon le ch. II 1 de l’annexe 2 à l’O de la FINMA du 3 déc. 2015 sur
+l’infrastructure des marchés financiers, en vigueur depuis le 1er janv. 2016
+(RO 2015 5509).
+RS 958.1
+RS 958.1
 
-Ajournement de la résiliation des contrats financiers
-
-Art. 56
-
-Contrats financiers
-
-1 Sont considérés comme des contrats financiers au sens du présent chapitre:
-
-a.
-
-les contrats suivants portant sur des papiers-valeurs et des droits-valeurs (securities): contrats concernant l’achat, la vente et le rachat, le prêt de papiersvaleurs ou de droits-valeurs et le négoce d’options sur papiers-valeurs ou
-droits-valeurs, indépendamment du fait qu’ils s’opèrent en groupes ou sous
-la forme d’indices;
-
-b.
-
-les contrats suivants portant sur des matières premières (commodities):
-contrats concernant l’achat et la vente avec livraison future de matières premières ainsi que le négoce d’options sur matières premières ou sur la livraison de celles-ci;
-
-c.
-
-les contrats suivants portant sur les opérations à terme (futures et forwards):
-contrats portant sur l’achat, la vente ou le transfert de biens, de services, de
-droits ou de taux d’intérêt à un prix déterminé à l’avance et pour une date future;
-
-d.
-
-les contrats suivants portant sur des opérations d’échange (swaps): contrats
-concernant le change, les monnaies, les métaux précieux, les crédits ainsi
-que les papiers-valeurs, les droits-valeurs, les matières premières et leurs indices; et
-
-e.
-
-tous les autres contrats qui ont les mêmes effets que les contrats visés aux
-let. a à d.
-
-2 Par ailleurs, les contrats mentionnés à l’al. 1 qui se présentent sous la forme de
-
-conventions cadres (master agreements) sont aussi considérés comme des contrats
-financiers.
-
-20
-
-O de la FINMA sur l’insolvabilité bancaire
-
-Art. 57
+19
 
 952.05
 
-Ajournement
+Banques et caisses d’épargne
 
-1 Lorsque des contrats financiers sont transférés totalement ou partiellement à un
+Chapitre 5
 
-autre sujet de droit, la FINMA peut ajourner la résiliation de contrats ainsi que
-l’exercice des droits de résiliation de tels contrats.
-2 L’ajournement ne peut être ordonné qu’en relation avec des contrats financiers qui
+…
 
-lient la résiliation ou le droit de résiliation aux mesures protectrices ou
-d’assainissement prises par les autorités.
-3 L’ajournement peut être ordonné pour 48 heures au plus. La FINMA en fixe expli-
-
-citement le début et la fin.
-4 L’ajournement ne s’applique pas si l’attitude:
-
-a.
-
-de la banque qui fait l’objet de la procédure d’assainissement fait naître,
-avant, durant ou après l’ajournement, un autre motif qui implique la résiliation ou le droit de résiliation;
-
-b.
-
-du sujet de droit qui reprend entièrement ou partiellement les contrats financiers fait naître, après la reprise, un motif indépendant du transfert qui implique la résiliation ou le droit de résiliation;
-
-5 La contrepartie de la banque qui fait l’objet de la procédure d’assainissement peut
-
-exercer son droit de résiliation des contrats vis-à-vis de la banque:
-a.
-
-immédiatement après l’expiration de l’ajournement; et
-
-b.
-
-immédiatement après avoir pris connaissance du fait que le contrat financier
-conclu avec la banque n’a pas été transféré.
+Art. 56 et 5729
 
 Chapitre 6
 
@@ -1461,7 +1383,7 @@ de la masse;
 
 b.
 
-des données sur l’état des droits cédés aux créanciers selon l’art. 260 LP25;
+des données sur l’état des droits cédés aux créanciers selon l’art. 260 LP30;
 et
 
 c.
@@ -1472,16 +1394,7 @@ versement ou la restitution n’ont pu être exécutés jusque-là.
 
 3 La FINMA publie la clôture de la procédure de faillite ou d’assainissement.
 
-25
-
-RS 281.1
-
-21
-
-952.05
 Art. 59
-
-Banques et caisses d’épargne
 
 Conservation des pièces
 
@@ -1504,10 +1417,26 @@ Art. 60
 
 Abrogation et modification du droit en vigueur
 
-1 L’ordonnance de la FINMA du 30 juin 2005 sur la faillite bancaire26 est abrogée.
-2 …27
+1 L’ordonnance de la FINMA du 30 juin 2005 sur la faillite bancaire31 est abrogée.
+2 …32
+29
+30
+31
+32
+
+20
+
+Abrogés par le ch. II 1 de l’annexe 2 à l’O de la FINMA du 3 déc. 2015 sur
+l’infrastructure des marchés financiers, avec effet au 1er janv. 2016 (RO 2015 5509).
+RS 281.1
+[RO 2005 3539, 2008 5613 ch. I 3, 2009 1769]
+La mod. peut être consultée au RO 2012 5573.
+
+O de la FINMA sur l’insolvabilité bancaire
 
 Art. 61
+
+952.05
 
 Disposition transitoire
 
@@ -1519,10 +1448,10 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er novembre 2012.
 
-26
-27
+21
+
+952.05
 
 22
 
-[RO 2005 3539, 2008 5613 ch. I 3, 2009 1769]
-La mod. peut être consultée au RO 2012 5573.
+Banques et caisses d’épargne

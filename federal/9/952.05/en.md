@@ -4,8 +4,8 @@ sr: "952.05"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/648"
 title: "Verordnung der Eidgenössischen Finanzmarktaufsicht vom 30. August 2012 über die Insolvenz von Banken und Wertpapierhäusern (Bankeninsolvenzverordnung-FINMA, BIV-FINMA)"
 lang: "en"
-version: "2015-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/648/20150101/en/pdf-a/fedlex-data-admin-ch-eli-cc-2012-648-20150101-en-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/648/20160101/en/pdf-a/fedlex-data-admin-ch-eli-cc-2012-648-20160101-en-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,19 +16,22 @@ provided for information purposes only and has no legal force.
 Ordinance
 of the Swiss Financial Market Supervisory Authority on the
 Insolvency of Banks and Securities Dealers
-(Banking Insolvency Ordinance, BIO-FINMA)
-of 30 August 2012 (Status as of 1 January 2015)
+(FINMA Banking Insolvency Ordinance, BIO-FINMA)
+of 30 August 2012 (Status as of 1 January 2016)
 
-Please note: this translation does not yet include the amendments of 01.01.2016
+Please note: this translation does not yet include the amendments of 6.9.2016
 
-The Swiss Financial Market Supervisory Authority FINMA,
+The Swiss Financial Market Supervisory Authority (FINMA),
 based on Article 28 paragraph 2 and Article 34 paragraph 3 of the Banking Act of 8
 November 19341 (BankA),
 Article 36a of the Stock Exchange Act of 24 March 19952 (SESTA),
 and Article 42 of the Mortgage Bond Act of 25 June 19303 (MBA)
 decrees:
 
-Chapter 1: General Provisions
+Chapter 1
+
+General Provisions
+
 Art. 1
 
 Object
@@ -151,7 +154,7 @@ omission by a person who was entrusted with tasks in accordance with this Ordina
 2 Any decisions made by these persons are not regarded as rulings and the complain-
 
 ants are not deemed to be parties within the meaning of the Federal Act of
-20 December 19686 on Administrative Procedure (APA).
+20 December 19686 on Administrative Procedure.
 3 FINMA shall assess the facts reported, take the necessary measures and issue a
 
 ruling if required.
@@ -208,8 +211,12 @@ Banks and Savings Banks
 under Article 37g paragraph 4 BankA.
 4 It shall give public notice of the recognition and the circle of creditors.
 
-Chapter 2: Bankruptcy
-Section 1: Procedure
+Chapter 2
+Section 1
+
+Bankruptcy
+Procedure
+
 Art. 11
 
 Publication and notice to creditors
@@ -247,7 +254,7 @@ a reference to claims that qualify as registered under Article 26;
 
 g.
 
-a reference to the surrender and reporting obligations under Articles 17-19.
+a reference to the surrender and reporting obligations under Articles 17–19.
 
 3 The bankruptcy liquidator may provide known creditors with a copy of the notice.
 
@@ -270,7 +277,7 @@ Art. 13
 
 The bankruptcy liquidator’s tasks and powers
 
-The bankruptcy liquidator conducts the proceedings. In particular, he or she must
+The bankruptcy liquidator conducts the proceedings. In particular, he or she must:
 
 4
 
@@ -331,7 +338,10 @@ interests on the committee of creditors.
 
 individual members.
 
-Section 2: Bankruptcy Assets
+Section 2
+
+Bankruptcy Assets
+
 Art. 16
 
 Inventory
@@ -509,9 +519,12 @@ FINMA have been covered.
 6 Where
 
 bankruptcy proceedings against individuals are discontinued, the debt
-enforcement procedure is governed by Article 230 paragraphs 3 and 4 DEBA.11
+enforcement procedure is governed by Article 230 paragraphs 3 and 4 DEBA11.
 
-Section 3: Bankruptcy Liabilities
+Section 3
+
+Bankruptcy Liabilities
+
 Art. 24
 
 Groups of creditors
@@ -529,25 +542,25 @@ Privileged deposits
 
 1 Under Article 37a BankA privileged deposits are:
 
+a.
+
 11
 
 8
 
-a.
-
 client claims arising from banking or securities dealing operations that are
-booked or should be booked as liabilities from client deposits in the balancesheet.
-
-b.
-
-medium-term notes booked as medium-term notes in the balance sheet that
-are deposited at the bank in the depositor’s name.12
+booked or should be booked as liabilities from client deposits in the balancesheet;
 
 SR 281.1
 
 FINMA Banking Insolvency Ordinance
 
+b.
+
 952.05
+
+medium-term notes booked as medium-term notes in the balance sheet that
+are deposited at the bank in the depositor’s name.12
 
 2 Within the meaning of Article 37a BankA privileged deposits are not:
 
@@ -665,11 +678,14 @@ Art. 30
 
 Actions to contest the schedule of claims
 
-1 Actions to contest the schedule of claims are governed by Article 250 DEBA.16
+1 Actions to contest the schedule of claims are governed by Article 250 DEBA16.
 2 The deadline for actions runs from the point when the schedule of claims may first
 be inspected.
 
-Section 4: Realisation
+Section 4
+
+Realisation
+
 Art. 31
 
 Type of realisation
@@ -692,7 +708,7 @@ FINMA Banking Insolvency Ordinance
 2 Pledged assets may not be realised by means other than a public auction except
 
 with the pledgees’ consent.
-3 Assets may be realised without delay if they
+3 Assets may be realised without delay if they:
 
 a.
 
@@ -738,6 +754,7 @@ before the court. If the deadline is allowed to expire, the assignment lapses.
 the bankruptcy liquidator and, following completion of the bankruptcy proceedings,
 to FINMA.
 3 Where no creditor demands assignment or the deadline expires without the claim
+
 being asserted, the bankruptcy liquidator and, following completion of the bankruptcy proceedings, FINMA shall decide on any further realisation of the legal claims in
 question.
 Art. 34
@@ -770,7 +787,10 @@ Banks and Savings Banks
 them a deadline within which they may demand a contestable ruling from FINMA
 on individual realisation actions contained therein.
 
-Section 5: Distribution
+Section 5
+
+Distribution
+
 Art. 35
 
 Bankruptcy liabilities
@@ -810,7 +830,7 @@ DEBA20 may be disregarded.
 3 Once the distribution list has been approved, the bankruptcy liquidator shall pay
 
 out to the creditors.
-4 No payout is made for claims
+4 No payout is made for claims:
 
 a.
 
@@ -858,6 +878,7 @@ amount of their claim that remains outstanding from the bankruptcy liquidator an
 following completion of the bankruptcy proceedings, from FINMA against payment
 of a flat fee.
 2 The bankruptcy liquidator shall inform the creditors of this option when paying out
+
 their share.
 Art. 38
 
@@ -902,8 +923,12 @@ SR 281.1
 
 Banks and Savings Banks
 
-Chapter 3: Restructuring
-Section 1: Procedure
+Chapter 3
+Section 1
+
+Restructuring
+Procedure
+
 Art. 40
 
 Prerequisites
@@ -1013,7 +1038,7 @@ h.
 those transactions which require an entry in the Commercial Register or in
 the Land Register; and
 
-h
+i.
 
 the provisions in Sections 3 and 4 of this Chapter which are to be applied to
 a specific restructuring case.
@@ -1022,7 +1047,10 @@ a specific restructuring case.
 
 elements.
 
-Section 2: Approval of the Restructuring Plan
+Section 2
+
+Approval of the Restructuring Plan
+
 Art. 45
 
 Approval
@@ -1060,7 +1088,10 @@ name and address as well as the amount of their claim at the time of opening the
 restructuring proceedings, and the reasons for it. The rejection letter must be sent to
 the restructuring agent.
 
-Section 3: Corporate Actions
+Section 3
+
+Corporate Actions
+
 Art. 47
 
 General provisions
@@ -1154,7 +1185,10 @@ In addition to or instead of converting debt capital into equity capital, FINMA 
 order a partial or full reduction in claims. Article 48 letters a-c and Article 49 apply
 equally.
 
-Section 4: Continuation of Certain Banking Services
+Section 4
+
+Continuation of Certain Banking Services
+
 Art. 51
 
 Continuation of banking services
@@ -1217,8 +1251,8 @@ h.
 describe how to preserve the legal and economic connections between assets, liabilities and contractual relationships, thereby ensuring that only the
 following can be transferred:
 1. all claims and liabilities on the bank’s part vis-à-vis a counterparty or
-several counterparties that can be offset, in particular those that are subject to a netting agreement;
-2. secured claims and liabilities together with their collateral; and
+several counterparties that can be offset, in particular those that are subject to a netting agreement,
+2. secured claims and liabilities together with their collateral, and
 3. structured financing arrangements or comparable capital market agreements to which the bank is a party, together with all rights and obligations pertaining to them.
 
 2 As soon as the approved restructuring plan is enforceable, or in the case of a sys-
@@ -1237,25 +1271,16 @@ services transferred to it.
 
 deviate from the licensing requirements when granting it. The licence may be extended.
 
-Chapter 4: Protecting Systems and Financial Market Infrastructure
+Chapter 424 Protecting Systems and Financial Market Infrastructure
 Art. 53
+Repealed
 
-Instructions from members of a payment or securities settlement
-system
-
-Instructions from members of a payment or securities settlement system under
-Article 27 paragraph 2 BankA include the following in particular:
+24
 
 18
 
-a.
-
-instructions that directly affect the settlement of payments or securities
-transactions; or
-
-b.
-
-providing the financing or collateral required under the system’s rules.
+Amended by Annex 2 No II 1 of the FINMA Financial Market Infrastructure Ordinance
+of 3 Dec. 2015, in force since 1 Jan. 2016 (AS 2015 5509).
 
 FINMA Banking Insolvency Ordinance
 
@@ -1263,12 +1288,13 @@ Art. 54
 
 952.05
 
-Binding nature of instructions in payment or securities settlement
-systems
+Binding nature of instructions to a central counterparty, a central
+custodian or a payment system
 
 1 The following measures may restrict the legally binding nature of an instruction
 
-within the meaning of Article 27 paragraph 2 BankA:
+within the meaning of Article 89 paragraph 2 of the Financial Market Infrastructure
+Act of 19 June 201525 (FinMIA):
 a.
 
 the opening of bankruptcy proceedings under Articles 33-37g BankA; and
@@ -1284,7 +1310,7 @@ Art. 55
 
 Netting agreements
 
-1 Netting agreements under Article 27 paragraph 3 BankA include the following in
+1 Netting agreements under Article 27 paragraph 1 BankA include the following in
 
 particular:
 a.
@@ -1293,87 +1319,19 @@ netting provisions in bilateral agreements or in framework agreements;
 
 b.
 
-offsetting and netting provisions as well as default agreements of payment
-and securities settlement systems under Article 27 paragraph 1 BankA.
+offsetting and netting provisions as well as default agreements of central
+counterparties, central custodians or payment systems under Article 89 paragraph 1 FinMIA26.
 
-Chapter 5: Stay on Early Termination Rights
-Art. 56
+Chapter 5
 
-Financial contracts
+…
 
-1 Financial contracts within the meaning of this Chapter are:
+Art. 56 and 5727
 
-a.
+Chapter 6
 
-the following contracts relating to securities and book-entry securities: contracts for buying, selling, repurchasing, and lending securities and bookentry securities and trading with options on securities and book-entry securities irrespective of whether it is done individually, in groups or as indices;
+Completion of Proceedings
 
-b.
-
-the following contracts relating to commodities: contracts for buying and
-selling commodities with future delivery and for options trading on commodities or commodity deliveries;
-
-c.
-
-the following contracts relating to futures and forwards: contracts for buying, selling or transferring goods, services, rights or interest yields at a certain price set in advance and at a future date;
-
-d.
-
-the following contracts relating to swaps: contracts for foreign exchange,
-currency, precious metals, credit as well as securities and book-entry securities, commodities and their indices; and
-
-e.
-
-all other contracts with an effect equivalent to those specified under letters ad.
-
-2 The contracts listed in paragraph 1 in the form of master agreements are also
-
-deemed to be financial contracts.
-
-19
-
-952.05
-
-Banks and Savings Banks
-
-Art. 57
-
-Stay
-
-1 If financial contracts are transferred in full or in part to another legal entity during
-
-the transfer of banking services, FINMA may put a stay on the termination of contracts and the exercising of rights to terminate such contracts.
-2 A stay may only be ordered for financial contracts whose termination or right of
-
-termination are linked to the restructuring measures or protective measures ordered
-by the authorities.
-3 A stay may only be imposed for a maximum of 48 hours. FINMA shall expressly
-
-specify the start and end of the stay.
-4 A stay does not apply if:
-
-a.
-
-the conduct of the bank involved in the restructuring proceedings either before, during or after the stay provides a different cause for termination or
-right of termination;
-
-b.
-
-the conduct of the legal entity which takes over the financial contracts in
-full or in part, following the transfer, provides a different cause independent of the transfer for the termination or right of termination.
-
-5 The counterparty of the bank involved in the restructuring proceedings may exer-
-
-cise the right vis-à-vis the bank to terminate the contract:
-a.
-
-immediately after the stay has expired; and
-
-b.
-
-as soon as he or she has been informed that his/her financial contract was
-not transferred.
-
-Chapter 6: Completion of Proceedings
 Art. 58
 
 Concluding report
@@ -1385,9 +1343,10 @@ marising the progress of the bankruptcy proceedings or the restructuring proceed
 
 information:
 
-24
-
-20
+25
+26
+27
+28
 
 a.
 
@@ -1397,19 +1356,24 @@ assets and liabilities;
 b.
 
 details of the status of the legal claims assigned to creditors under Article
-26024 DEBA; and
+260 DEBA28; and
 
+SR 958.1
+SR 958.1
+Repealed by Annex 2 No II 1 of the FINMA Financial Market Infrastructure Ordinance of
+3 Dec. 2015, with effect from 1 Jan. 2016 (AS 2015 5509).
+SR 281.1
+
+19
+
+952.05
 c.
+
+Banks and Savings Banks
 
 a list of the shares not yet paid out as well as the segregated custody assets
 not yet surrendered, complete with an explanation as to why no payout or
 surrender has been possible to date.
-
-SR 281.1
-
-FINMA Banking Insolvency Ordinance
-
-952.05
 
 3 FINMA shall give public notice that the bankruptcy proceedings or the restructur-
 
@@ -1430,13 +1394,16 @@ proceedings or the restructuring proceedings.
 
 ments applies notwithstanding.
 
-Chapter 7: Final Provisions
+Chapter 7
+
+Final Provisions
+
 Art. 60
 
 Repeal and amendment of prior legislation
 
-1 The FINMA Bankruptcy Ordinance of 30 June 200525 is repealed.
-2 …26
+1 The FINMA Bankruptcy Ordinance of 30 June 200529 is repealed.
+2 …30
 
 Art. 61
 
@@ -1450,16 +1417,10 @@ Commencement
 
 This Ordinance comes into force on 1 November 2012.
 
-25
-26
+29
+30
+
+20
 
 [AS 2005 3539, 2008 5613, 2009 1769]
 The amendment may be consulted under AS 2012 5573.
-
-21
-
-952.05
-
-22
-
-Banks and Savings Banks
