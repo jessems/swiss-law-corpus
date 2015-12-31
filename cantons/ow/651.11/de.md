@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "651.11"
 title: "Jagdverordnung"
 lang: "de"
-version: "2011-01-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/651.11/versions/121/show_as_json"
+version: "2016-01-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/651.11/versions/1731/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13195"
 format: "lexwork"
 ---
@@ -13,7 +13,9 @@ format: "lexwork"
 
 Jagdverordnung
 
-vom 25.01.1991 (Stand 01.01.2011)
+(JagdV)
+
+vom 25.01.1991 (Stand 01.01.2016)
 
 Der Kantonsrat des Kantons Obwalden erlässt,
 
@@ -28,7 +30,7 @@ als Verordnung:
 <sup>1</sup> Diese Verordnung regelt:
 
 - a. die Jagdberechtigung;
-- b. die Jagdarten und die Patentgebühren;
+- b. \* die Jagdarten und die Patent- und Abschussgebühren;
 - c. die Jagdplanung;
 - d. die Ausübung der Jagd;
 - e. den Wildschutz;
@@ -44,15 +46,15 @@ als Verordnung:
 <sup>2</sup> Er ist überdies zuständig für:
 
 - a. die Wahl der Jägerprüfungskommission und den Erlass der Ausführungsbestimmungen über die Eignungsprüfung der Jäger;
-- b. die Verlängerung der Schonzeiten sowie die Einschränkung der jagdbaren Arten;
-- c. \* die Festlegung der Patentgebühren im Einzelnen sowie der Gebühren der Hegejagd;
-- d. die Festlegung des Abschussplanes;
+- b. \* die Festlegung der Jagd- und Schusszeiten, die Verlängerung der Schonzeiten sowie die Einschränkung der jagdbaren Arten;
+- c. \* die Festlegung der Patent- und Abschussgebühren sowie der Gebühren der Hegejagd;
+- d. \* …
 - e. \* den Erlass von Vorschriften über das Gästepatent;
 - f. das Verbot der Jagd aus wichtigen Gründen;
-- g. den Erlass von Bestimmungen über Zulassung, Verwendung und Ristmass von Jagdhunden;
+- g. \* den Erlass von Bestimmungen über die Zulassung, die Ausbildung und den Einsatz von Jagdhunden;
 - h. den Erlass von Vorschriften über Jagdgeräte, Hilfsmittel und die Benutzung von Motorfahrzeugen;
 - i. die Bezeichnung der Wildschutzgebiete;
-- k. die Bestimmung der Hegemassnahmen und den Erlass der Ausführungsbestimmungen über die Hegegemeinschaft;
+- k. \* den Erlass der Ausführungsbestimmungen über die Hegegemeinschaft;
 - l. die Anordnung von Schutzmassnahmen und Schutzzonen;
 - m. die Bewilligung zum Aussetzen von Wild;
 - n. \* …
@@ -60,21 +62,24 @@ als Verordnung:
 - p. \* …
 - q. \* den Abschluss von Gegenrechtsvereinbarungen über die Jagdausübung.
 
-###### Art. 3 \* Zuständiges Departement
+###### Art. 3 \* Bau- und Raumentwicklungsdepartement \*
 
-<sup>1</sup> Dem zuständigen Departement obliegt:
+<sup>1</sup> Dem Bau- und Raumentwicklungsdepartement obliegt: \*
 
 - a. die Regelung der Hegejagd (ohne Gebühren) und die Massnahmen zur Verhinderung der Ausbreitung nicht heimischer Arten;
 - b. die Bewilligung der Nachtjagd;
 - c. \* die Anordnung von Massnahmen zur Verhütung und Bekämpfung von Wildkrankheiten sowie die Ausrichtung von Prämien für die Beseitigung von Wild (Art. 35 TSG[^5]);
-- d. die Wahl der Wildhüter und die Bestellung der freiwilligen Jagdaufseher;
-- e. die Festlegung der Gebühren für Sonderabschüsse im Banngebiet.
+- d. \* die Bestellung der freiwilligen Jagdaufseher;
+- e. \* die Festlegung der Gebühren für Sonderabschüsse im Banngebiet sowie des Wertersatzes gemäss Art. 44 Abs. 2 dieser Verordnung;
+- f. \* gestützt auf das kantonale Wald-Wild Konzept die Festlegung des Abschussplanes im Anhang zu den jährlichen Ausführungsbestimmungen über die Jagdausübung;
+- g. \* die Bezeichnung der massgebenden Fachgebiete der Eignungsprüfung im Einzelnen;
+- h. \* der Erlass von Weisungen über den Treffsicherheitsnachweis.
 
-###### Art. 4 Jagdverwaltung
+###### Art. 4 Amt für Wald und Landschaft \*
 
-<sup>1</sup> Die Jagdverwaltung ist die Fachstelle für die Wildhut, den Wildschutz und die Jagd. Sie vollzieht die Vorschriften über die Jagd und den Schutz wildlebender Säugetiere und Vögel, soweit nicht ausdrücklich eine andere Vollzugsbehörde bestimmt ist.
+<sup>1</sup> Das Amt für Wald und Landschaft ist die Fachstelle für die Wildhut, den Wildschutz und die Jagd. Es vollzieht die Vorschriften über die Jagd und den Schutz wildlebender Säugetiere und Vögel, soweit nicht ausdrücklich eine andere Vollzugsbehörde bestimmt ist. \*
 
-<sup>2</sup> Sie ist namentlich zuständig für: \*
+<sup>2</sup> Es ist namentlich zuständig für: \*
 
 - a. die Anerkennung von Jagdfähigkeitsausweisen;
 - b. die Erteilung, Verweigerung oder den Entzug der Jagdpatente und der Jagdfähigkeitsausweise;
@@ -87,11 +92,15 @@ als Verordnung:
 - i. die Information der Bevölkerung;
 - k. die Aus- und Weiterbildung der Wildhut- und Jagdaufsichtsorgane sowie der Jäger;
 - l. die Festlegung der Vergütung von Wildschäden;
-- m. die Zulassung zum Sonderabschuss in Jagdbanngebieten.
+- m. \* die Zulassung zum Sonderabschuss in Jagdbanngebieten;
+- n. \* die Wahl der Wildhüter;
+- o. \* die Bestimmung der konkreten Hegemassnahmen.
 
 ###### Art. 5 Jagdkommission
 
-<sup>1</sup> Die Jagdkommission berät den Regierungsrat, das zuständige Departement und die Jagdverwaltung in allen wichtigen Fragen der Jagd sowie des Wild- und Vogelschutzes. \*
+<sup>1</sup> Die Jagdkommission berät den Regierungsrat, das Bau- und Raumentwicklungsdepartement und das Amt für Wald und Landschaft in allen wichtigen Fragen der Jagd sowie des Wild- und Vogelschutzes. \*
+
+<sup>2</sup> Die Jagdkommission ist vor Erlass oder Änderung des Wald-Wild Konzeptes immer anzuhören. \*
 
 # 2. Jagdberechtigung
 
@@ -102,9 +111,9 @@ als Verordnung:
 <sup>2</sup> Das Jagdpatent wird nur Personen erteilt, die:
 
 - a. \* das 19. Altersjahr vollendet haben und urteilsfähig sind;
-- b. \* entweder den kantonalen oder einen durch Gegenrechtsvereinbarung anerkannten Jagdfähigkeitsausweis besitzt;
+- b. \* entweder den kantonalen oder einen durch Gegenrechtsvereinbarung anerkannten Jagdfähigkeitsausweis besitzen;
 - c. eine den Vorschriften des Bundes entsprechende Haftpflichtversicherung abgeschlossen haben;
-- d. \* einen jährlichen Schiessnachweis erbringen.
+- d. \* einen jährlichen Treffsicherheitsnachweis erbringen.
 
 <sup>3</sup> Das Jagdpatent kann unter den Voraussetzungen von Absatz 2 auch Personen erteilt werden, welche sich über einen ohne Gegenrechtsvereinbarung anerkannten Jagdfähigkeitsausweis ausweisen, wenn sie seit dem 1. Januar des Vorjahres im Kanton gesetzlichen Wohnsitz haben. \*
 
@@ -127,14 +136,7 @@ als Verordnung:
 
 <sup>1</sup> Zur Eignungsprüfung wird nur zugelassen, wer den Jagdlehrgang erfüllt hat.
 
-<sup>2</sup> Die Eignungsprüfung umfasst folgende Fachgebiete:
-
-- a. Jagdgesetzgebung;
-- b. Wild- und Vogelkunde;
-- c. Naturschutz, Hege und Wildschadenverhütung;
-- d. Jagdausübung, Hundeführung und Jagdbräuche;
-- e. Waffen- und Munitionskenntnisse, Handhabung der Waffe und Schiessfertigkeit;
-- f. Distanzenschätzen.
+<sup>2</sup> Das Bau- und Raumentwicklungsdepartement legt die massgebenden Fachgebiete der Eignungsprüfung fest. \*
 
 <sup>3–4</sup> … \*
 
@@ -172,13 +174,13 @@ als Verordnung:
 
 <sup>2</sup> Je Jagdart darf eine einladungsberechtigte Person höchstens einen Gast einladen. Die Gültigkeit des Gästepatentes entspricht grundsätzlich der Dauer der jeweiligen Jagd.
 
-<sup>3</sup> Der Gast muss sich über einen Jagdfähigkeitsausweis sowie eine vorschriftsgemässe Haftpflichtversicherung ausweisen. Er hat unter Nennung des einladenden Patentinhabers ein persönliches Gästepatent zu lösen. Er ist nur im Beisein und mit Zustimmung des einladenden Patentinhabers berechtigt, Abschüsse auf dessen Abschusskontingent zu tätigen.
+<sup>3</sup> Der Gast muss sich über einen Jagdfähigkeitsausweis, einen aktuellen, anerkannten Treffsicherheitsnachweis sowie eine vorschriftsgemässe Haftpflichtversicherung ausweisen. Er hat unter Nennung des einladenden Patentinhabers ein persönliches Gästepatent zu lösen. Er ist nur im Beisein und mit Zustimmung des einladenden Patentinhabers berechtigt, Abschüsse auf dessen Abschusskontingent zu tätigen. \*
 
 <sup>4</sup> Der Regierungsrat kann die Patentdauer sowie die Zahl und das Abschusskontingent der Gäste einschränken sowie nähere Vorschriften, insbesondere über die Meldetermine, die Jagdbegleitung, den Einsatz der Jagdhunde, die Markierungspflichten und die Trophäenschau erlassen.
 
 ###### Art. 11 Jagdbare Arten
 
-<sup>1</sup> Als jagdbar gelten die Wildarten, die im Bundesgesetz als solche aufgeführt sind.
+<sup>1</sup> Als jagdbar gelten die Wildarten, die in der Jagdgesetzgebung des Bundes als solche aufgeführt sind. \*
 
 <sup>2</sup> Der Regierungsrat kann die Schonzeiten verlängern oder die Liste der jagdbaren Arten einschränken. Er ist dazu verpflichtet, wenn der Schutz örtlich bedrohter Arten dies erfordert.
 
@@ -188,7 +190,7 @@ als Verordnung:
 
 <sup>1</sup> Kantonseinwohner, die spätestens seit dem 1. Januar des Vorjahres den gesetzlichen Wohnsitz im Kanton haben, entrichten Gebühren in nachstehendem Rahmen (Beträge in Fr.):
 
-- a. für das Hochjagdpatent
+- a. \* für das Hochjagdpatent
 - b. für das Niederjagdpatent
 - c. für das Wasserwildjagdpatent
 - d. für das Winterjagdpatent
@@ -200,7 +202,17 @@ als Verordnung:
 
 <sup>4</sup> Der Regierungsrat legt die Patentgebühren im Einzelnen in den jährlichen Ausführungsbestimmungen über die Jagd fest.
 
-<sup>5</sup> Für ausserkantonale und ausländische Jäger kann die durch das zuständige Departement festzulegende Gebühr für Sonderabschüsse im Banngebiet höchstens verfünffacht werden.
+<sup>5</sup> Für ausserkantonale und ausländische Jäger kann die durch das Bau- und Raumentwicklungsdepartement festzulegende Gebühr für Sonderabschüsse im Banngebiet höchstens verfünffacht werden. \*
+
+###### Art. 12a \* Abschussgebühren für Rotwild und für nicht rechtmässig erlegtes Wild
+
+<sup>1</sup> Für jeden jagdbar erlegten Hirsch ist eine Taxe zu entrichten. Sie beträgt zwischen Fr. 1.– und 5.– pro Kilogramm sauber ausgeweidet mit Haupt und Trophäe.
+
+<sup>2</sup> Für jedes auf der Regulationsjagd zugelassene und erlegte Stück Rotwild beträgt die Taxe zwischen Fr. 3.– und 7.– pro Kilogramm.
+
+<sup>3</sup> Für unverschuldet irrtümlich erlegtes Wild beträgt die Taxe zwischen Fr. 20.– und 1 200.–.
+
+<sup>4</sup> Der Regierungsrat legt die Abschussgebühren im Einzelnen in den jährlichen Ausführungsbestimmungen über die Jagd fest.
 
 ###### Art. 13 Hegejagdgebühren
 
@@ -235,19 +247,19 @@ Dabei werden zehn Prozent Verwaltungskostenanteil in Abzug gebracht.
 
 ###### Art. 16 Planung
 
-<sup>1</sup> Ziel der Jagdplanung ist es, gesunde, den örtlichen Verhältnissen angepasste und natürlich strukturierte Wildbestände zu erhalten. Alle Massnahmen der Jagdbehörde, insbesondere die Abschusspläne, sind darauf auszurichten. Die Jagdplanung wird von der Jagdverwaltung nach Anhören der für die Land- und Forstwirtschaft zuständigen Amtsstellen erarbeitet. \*
+<sup>1</sup> Ziel der Jagdplanung ist es, gesunde, den örtlichen Verhältnissen angepasste und natürlich strukturierte Wildbestände zu erhalten. Die Jagdplanung steht im Einklang mit den jagdlichen Vorgaben des kantonalen Wald-Wild Konzepts. Alle Massnahmen der Jagdbehörde, insbesondere die Abschusspläne, sind darauf auszurichten. Die Jagdplanung wird vom Amt für Wald und Landschaft nach Anhören der für die Landwirtschaft zuständigen Amtsstelle erarbeitet. \*
 
 <sup>2</sup> Die Wildbestände, insbesondere die Bestände von Hirsch-, Reh-, Gems- und Steinwild, sind jährlich aufzunehmen, ihre Entwicklung und ihr Gesundheitszustand zu überwachen sowie ihre Einwirkungen auf landwirtschaftliche Kulturen, Wald, Weiden und andere Tierarten zu erfassen.
 
-<sup>3</sup> Der Regierungsrat bestimmt das dem einzelnen Jäger zustehende Abschusskontingent. Er kann für bestimmte Arten Höchstabschüsse festlegen. Die unterschiedlichen Verhältnisse nach Gebiet und Wildeinstand sind dabei zu berücksichtigen.
+<sup>3</sup> Der Regierungsrat[^6] bestimmt das dem einzelnen Jäger zustehende Abschusskontingent. Er kann für bestimmte Arten Höchstabschüsse festlegen. Die unterschiedlichen Verhältnisse nach Gebiet und Wildeinstand sind dabei zu berücksichtigen.
 
 <sup>4</sup> Der Regierungsrat kann die Zahl der zugelassenen Jäger beschränken, wenn die Anzahl der Patentbewerber in einem Missverhältnis zum Wildbestand und der möglichen Bejagung steht. In erster Linie sind Patentbewerber auszuschliessen, die nicht im Kanton Wohnsitz haben.
 
 ###### Art. 17 Ausführungsbestimmungen über die Jagdausübung
 
-<sup>1</sup> Der Regierungsrat erlässt alljährlich Ausführungsbestimmungen über die Jagdausübung und regelt darin insbesondere die Patentgebühren, die Meldetermine, Jagdzeiten und Schontage sowie Bestimmungen über das zu bejagende Wild, den jährlichen Schiessnachweis, die Irrtumsabschüsse, die Markierungs-, Kontroll- und Meldepflichten, die Abschuss- und Fallwildstatistik sowie die kantonale Trophäenschau. \*
+<sup>1</sup> Der Regierungsrat erlässt alljährlich Ausführungsbestimmungen über die Jagdausübung und regelt darin insbesondere die Patent- und Abschussgebühren, die Meldetermine, die Jagd- und Schontage, die Schusszeiten, die Irrtumsabschüsse, die Markierungs-, Kontroll- und Meldepflichten, die Abschuss- und Fallwildstatistik sowie die kantonale Trophäenschau. \*
 
-<sup>2</sup> Im Interesse des Natur-, Landschafts- und Wildschutzes, der Land- und Forstwirtschaft sowie der Tierseuchenpolizei können in diesen Ausführungsbestimmungen besondere Massnahmen angeordnet werden.
+<sup>2</sup> Im Interesse des Natur-, Landschafts- und Wildschutzes, der Land- und Forstwirtschaft sowie der Tierseuchenpolizei können in diesen Ausführungsbestimmungen besondere Massnahmen, insbesondere die Anordnung von Regulationsmassnahmen oder die Durchführung einer Regulationsjagd, angeordnet werden. \*
 
 ###### Art. 18 Hegejagd
 
@@ -257,7 +269,7 @@ Dabei werden zehn Prozent Verwaltungskostenanteil in Abzug gebracht.
 
 <sup>3</sup> Im Jagdplan sind das Gebiet, die Zeit und Dauer, das zu erlegende Wild, die Teilnahmeberechtigung und die Art der Durchführung festzulegen.
 
-<sup>4</sup> Zur Teilnahme sind erfahrene Jäger zuzulassen. Die Anzahl der zugelassenen Jäger richtet sich nach der Zahl des zu erlegenden Wildes und nach der Grösse des Jagdgebietes.
+<sup>4</sup> Zur Teilnahme können vom Amt für Wald und Landschaft erfahrene Jäger zugelassen werden. Die Anzahl der zugelassenen Jäger richtet sich nach der Zahl des zu erlegenden Wildes und nach der Grösse des Jagdgebietes. \*
 
 <sup>5</sup> Gelangen Wildtiere, die nicht zu den einheimischen Arten gehören, insbesondere Damhirsche, Sika- oder Rothirsche aus Gehegen in die freie Wildbahn, so können sie nach Ablauf von zehn Tagen zugunsten des Staates erlegt werden.
 
@@ -265,7 +277,7 @@ Dabei werden zehn Prozent Verwaltungskostenanteil in Abzug gebracht.
 
 ###### Art. 19 Weidgerechte Jagdausübung
 
-<sup>1</sup> Der Jäger ist verpflichtet, die Jagd weidmännisch auszuüben. Insbesondere hat er sich vor der Schussabgabe zu vergewissern, dass das Wild jagdbar ist, die Schussdistanz und die Stellung des Tieres weidgerecht sind und eine Gefährdung von Menschen und Dritteigentum ausgeschlossen ist. Auf beschossenes Wild ist eine fachgerechte und gründliche Nachsuche durchzuführen.
+<sup>1</sup> Der Jäger ist verpflichtet, die Jagd weidmännisch auszuüben. Insbesondere hat er sich vor der Schussabgabe zu vergewissern, dass das Wild jagdbar ist, die Schussdistanz und die Stellung des Tieres weidgerecht sind und eine Gefährdung von Menschen und Dritteigentum ausgeschlossen ist. Auf beschossenes Wild ist eine fachgerechte und gründliche Nachsuche, nötigenfalls mit einem zugelassenen Schweisshund, durchzuführen. \*
 
 <sup>2</sup> Bei der Jagd auf Wasserwild hat der Jäger einen Apportierhund oder ein für die Bergung geeignetes Hilfsmittel mitzuführen.
 
@@ -276,6 +288,8 @@ Dabei werden zehn Prozent Verwaltungskostenanteil in Abzug gebracht.
 ###### Art. 21 Jagdbeihilfe
 
 <sup>1</sup> Personen ohne Jagdpatent dürfen sich nicht aktiv an der Jagd beteiligen. Nicht unter dieses Verbot fallen die Trägerdienste und das Führen von Jagdhunden auf der Nachsuche.
+
+<sup>2</sup> Zu Nachsuchezwecken aufgebotene Führer von Jagdhunden sind berechtigt eine Waffe zu führen. Für sie gelten die Bestimmungen gemäss Art. 6 Abs. 2 Bst. c und d dieser Verordnung. \*
 
 ###### Art. 22 Jagdverbote
 
@@ -294,9 +308,9 @@ Dabei werden zehn Prozent Verwaltungskostenanteil in Abzug gebracht.
 - d. in den Bannbezirken und Schongebieten ohne besondere Bewilligung;
 - e. in Gebieten, die aus überwiegendem öffentlichen Interesse vom Regierungsrat gesperrt werden.
 
-<sup>3</sup> Für die Nachsuche, die Abgabe des Fangschusses und die Behändigung verendeten Wildes können diese zeitlichen und örtlichen Beschränkungen überschritten werden, in den Bann- und Schongebieten jedoch nur in Begleitung eines Wildhüters oder Polizeiangehörigen. \*
+<sup>3</sup> Für die Nachsuche, die Abgabe des Fangschusses und die Behändigung verendeten Wildes können diese zeitlichen und örtlichen Beschränkungen überschritten werden. In den Bann- und Schongebieten dürfen diese Tätigkeiten jedoch nur in Begleitung eines Wildhüters, eines Polizeiangehörigen oder, auf entsprechende Weisung eines Wildhüters hin, in Begleitung eines freiwilligen Jagdaufsehers ausgeübt werden. \*
 
-<sup>4</sup> Für die Nieder- und die Winterjagd kann das zuständige Departement die Nachtjagd bewilligen. \*
+<sup>4</sup> Für die Nieder- und die Winterjagd sowie für die Regulationsjagd kann das Bau- und Raumentwicklungsdepartement die Nachtjagd bewilligen. \*
 
 <sup>5</sup> Der Regierungsrat kann die Jagd aus wichtigen Gründen ganz oder gebietsweise verbieten.
 
@@ -314,7 +328,7 @@ Dabei werden zehn Prozent Verwaltungskostenanteil in Abzug gebracht.
 - d. zweischüssige automatische Schrotflinten;
 - e. Repetierkugelwaffen.
 
-<sup>4</sup> Für die Hegejagd legt das zuständige Departement, je nach Bedarf, die zulässigen Waffen- und Munitionsarten fest. \*
+<sup>4</sup> Für die Hegejagd legt das Bau- und Raumentwicklungsdepartement, je nach Bedarf, die zulässigen Waffen- und Munitionsarten fest. \*
 
 <sup>5</sup> Faustfeuerwaffen dürfen nur für den Fangschuss verwendet werden. Der Jäger ist berechtigt, während der Jagdausübung eine Faustfeuerwaffe auf sich zu tragen.
 
@@ -338,7 +352,16 @@ Dabei werden zehn Prozent Verwaltungskostenanteil in Abzug gebracht.
 
 <sup>5</sup> Für die Jagd auf Schwarzwild ist das Flintenlaufgeschoss gestattet.
 
-<sup>6</sup> Vollmantelgeschosse sind verboten.
+<sup>6</sup> Vollmantelgeschosse sowie nicht für den Jagdgebrauch konzipierte Munition sind verboten. \*
+
+###### Art. 24a \* Schussdistanzen
+
+<sup>1</sup> Es gelten folgende maximale Schussdistanzen:
+
+- a. für den Schrotschuss sowie für Flintenlaufgeschosse 35 Meter;
+- b. für den Kugelschuss 200 Meter.
+
+<sup>2</sup> Beim Schätzen der Schussdistanzen werden Schätzfehler von maximal 10 Prozent zugestanden.
 
 ###### Art. 25 \* Jagdhunde
 
@@ -362,7 +385,7 @@ Dabei werden zehn Prozent Verwaltungskostenanteil in Abzug gebracht.
 
 <sup>1</sup> Der Kanton sorgt in Abwägung aller Interessen für die Erhaltung und den Schutz der Lebensräume des Wildes.
 
-<sup>2</sup> Bei der Planung und Ausführung von Bauten und Anlagen, die regional bedeutende Lebensräume und Schutzgebiete wildlebender Säugetiere und Vögel beeinträchtigen können, ist im Rahmen der Umweltverträglichkeitsprüfung die Stellungsnahme der Jagdverwaltung einzuholen.
+<sup>2</sup> Bei der Planung und Ausführung von Bauten und Anlagen, die regional bedeutende Lebensräume und Schutzgebiete wildlebender Säugetiere und Vögel beeinträchtigen können, ist im Rahmen der Umweltverträglichkeitsprüfung die Stellungnahme des Amts für Wald und Landschaft einzuholen. \*
 
 ###### Art. 29 Schutzgebiete
 
@@ -370,7 +393,7 @@ Dabei werden zehn Prozent Verwaltungskostenanteil in Abzug gebracht.
 
 ###### Art. 30 Hegemassnahmen
 
-<sup>1</sup> Um den Ansprüchen des Wildes nach Nahrung, Deckung und Schutz zu genügen, sind Hegemassnahmen zu treffen. Mit diesen sind insbesondere wildgerechte Lebensräume zu schaffen, zu erhalten und zu verbessern und Äsungsbedingungen im Hinblick auf Notzeiten zu ergänzen.
+<sup>1</sup> Um den Ansprüchen des Wildes nach Nahrung, Deckung und Schutz zu genügen, sind vom Amt für Wald und Landschaft nach vorgängiger Anhörung der interessierten Stellen die entsprechenden Hegemassnahmen zu treffen. Mit diesen sind insbesondere wildgerechte Lebensräume zu schaffen, zu erhalten und zu verbessern und Äsungsbedingungen im Hinblick auf Notzeiten zu ergänzen. \*
 
 <sup>2</sup> Der Regierungsrat erlässt nach Anhören der interessierten Kreise Ausführungsbestimmungen über die Hegegemeinschaft und regelt damit die Hegemassnahmen, die Hegetätigkeit und die Verwendung der Hegemittel. Der Kanton stellt jährlich die erforderlichen Hegemittel zur Verfügung.
 
@@ -380,7 +403,7 @@ Dabei werden zehn Prozent Verwaltungskostenanteil in Abzug gebracht.
 
 <sup>1</sup> Treten wiederholt Störungen des Wildes auf, so kann der Regierungsrat Schutzmassnahmen anordnen oder Schutzzonen erlassen.
 
-<sup>2</sup> Die Jagdverwaltung regelt den Abschuss von streunenden Katzen und Hunden.
+<sup>2</sup> Das Amt für Wald und Landschaft regelt den Abschuss von streunenden Katzen und Hunden. \*
 
 ###### Art. 32 Aussetzen von Wildtieren
 
@@ -392,13 +415,13 @@ Dabei werden zehn Prozent Verwaltungskostenanteil in Abzug gebracht.
 
 ###### Art. 34 Wildkrankheiten
 
-<sup>1</sup> Das zuständige Departement trifft die erforderlichen Massnahmen zur Verhütung und Bekämpfung von Wildkrankheiten. \*
+<sup>1</sup> Das Bau- und Raumentwicklungsdepartement trifft die erforderlichen Massnahmen zur Verhütung und Bekämpfung von Wildkrankheiten. \*
 
 # 7. Wildschaden
 
 ###### Art. 35 Verhütung
 
-<sup>1</sup> Der Kanton trifft zumutbare Massnahmen, um Wildschäden zu verhüten. Er berücksichtigt dabei die mitbetroffenen öffentlichen und privaten Interessen, insbesondere die Anliegen der Land- und Forstwirtschaft sowie des Natur- und Landschaftsschutzes. Die Jagdverwaltung kann den Abschuss oder das Einfangen einzelner Tiere, die Schaden stiften, anordnen.
+<sup>1</sup> Der Kanton trifft zumutbare Massnahmen, um Wildschäden zu verhüten. Er berücksichtigt dabei die mitbetroffenen öffentlichen und privaten Interessen, insbesondere die Anliegen der Land- und Forstwirtschaft sowie des Natur- und Landschaftsschutzes. Das Amt für Wald und Landschaft kann den Abschuss oder das Einfangen einzelner Tiere, die Schaden stiften, anordnen. \*
 
 <sup>2</sup> Der Kanton kann Beiträge an die Kosten von Verhütungsmassnahmen Dritter gegen Wildschäden ausrichten.
 
@@ -408,7 +431,7 @@ Dabei werden zehn Prozent Verwaltungskostenanteil in Abzug gebracht.
 
 - a. jagdbares Haarraubwild, das in Gebäulichkeiten eindringt und dort Schaden anrichtet oder anzurichten droht, unschädlich zu machen;
 - b. im Innern von Gebäuden sowie unter Vordächern Kastenfallen zum Fang von jagdbarem Haarraubwild zu stellen;
-- c. zur Verhütung von Schäden in landwirtschaftlichen Kulturen, Feld- und Haussperlinge, Stare, Wachholderdrosseln und Amseln (Art. 9 Abs. 1 JSV) ausserhalb der Brutzeit zu erlegen.
+- c. \* zur Verhütung von Schäden in landwirtschaftlichen Kulturen, Stare und Amseln (Art. 9 Abs. 1 JSV) ausserhalb der Brutzeit zu erlegen.
 
 ###### Art. 37 Vergütung
 
@@ -416,7 +439,7 @@ Dabei werden zehn Prozent Verwaltungskostenanteil in Abzug gebracht.
 
 <sup>2</sup> Die Entschädigung wird nur soweit geleistet, als der Geschädigte die zumutbaren Massnahmen zur Verhütung des Schadens getroffen hat und als es sich nicht um Bagatellschäden handelt.
 
-<sup>3</sup> Das zuständige Departement kann in besonderen Fällen für die Schätzung des Schadens einen Ausschuss aus der Jagdkommission beiziehen, dem je ein Vertreter der Landwirtschaft, der Forstwirtschaft und der Jäger angehören. \*
+<sup>3</sup> Das Bau- und Raumentwicklungsdepartement kann in besonderen Fällen für die Schätzung des Schadens einen Ausschuss aus der Jagdkommission beiziehen, dem je ein Vertreter der Landwirtschaft, der Forstwirtschaft und der Jäger angehören. \*
 
 <sup>4</sup> Für den Abschuss von Raubwild und von jagdbaren Vögeln, die Schaden verursachen, können Abschussprämien ausgerichtet werden.
 
@@ -424,15 +447,15 @@ Dabei werden zehn Prozent Verwaltungskostenanteil in Abzug gebracht.
 
 ###### Art. 38 Wildhüter
 
-<sup>1</sup> Das zuständige Departement wählt die Wildhüter für die eidgenössischen und kantonalen Schutzgebiete und das offene Jagdgebiet. Sie werden durch den Departementsvorsteher vereidigt. \*
+<sup>1</sup> Das Amt für Wald und Landschaft wählt die Wildhüter für die eidgenössischen und kantonalen Schutzgebiete und das offene Jagdgebiet. Sie werden durch den Amtsvorsteher vereidigt. \*
 
-<sup>2</sup> Die Wildhüter sind der Jagdverwaltung unterstellt. Sie unterstützen diese bei der Erfüllung ihrer Aufgaben.
+<sup>2</sup> Die Wildhüter sind dem Amt für Wald und Landschaft unterstellt. Sie unterstützen dieses bei der Erfüllung seiner Aufgaben. \*
 
 <sup>3</sup> Wildhüter üben Funktionen der Hege, der Jagdplanung und der Jagdpolizei aus. Sie unterstützen die Aufgaben des Natur-, Landschafts- und Gewässerschutzes sowie der Forstpolizei.
 
 ###### Art. 39 Freiwillige Jagdaufseher
 
-<sup>1</sup> Das zuständige Departement kann für das offene Jagdgebiet ausser der amtlichen Wildhut eine freiwillige Jagdaufsicht aus zuverlässigen Jägern bestellen. Die freiwilligen Jagdaufseher haben dem Departementsvorsteher das Handgelübde abzulegen. \*
+<sup>1</sup> Das Bau- und Raumentwicklungsdepartement kann für das offene Jagdgebiet ausser der amtlichen Wildhut eine freiwillige Jagdaufsicht aus zuverlässigen Jägern bestellen. Die freiwilligen Jagdaufseher haben dem Departementsvorsteher das Handgelübde abzulegen. \*
 
 <sup>2</sup> Sie unterstützen die Wildhüter bei der Erfüllung ihrer Aufgaben. Das Nähere wird in den Ausführungsbestimmungen über die Hegegemeinschaft geregelt.
 
@@ -445,11 +468,11 @@ Dabei werden zehn Prozent Verwaltungskostenanteil in Abzug gebracht.
 - c. die freiwilligen Jagdaufseher;
 - d. \* die Polizeiangehörigen;
 - e. der kantonale Fischereiaufseher;
-- f. \* die Angestellten des Amts für Wald und Raumentwicklung des Kantons und die Revierförster der Gemeinden.
+- f. \* die Angestellten des Amts für Wald und Landschaft des Kantons und die Revierförster der Gemeinden.
 
 <sup>2</sup> Sie haben Verletzungen der Jagdvorschriften unverzüglich der Strafbehörde anzuzeigen.
 
-<sup>3</sup> Ausserdem haben alle patentierten Jäger Verletzungen der Jagdvorschriften ohne Verzug der Jagdverwaltung zu melden.
+<sup>3</sup> Ausserdem haben alle patentierten Jäger Verletzungen der Jagdvorschriften ohne Verzug dem Amt für Wald und Landschaft zu melden. \*
 
 ###### Art. 41 Auskunftspflicht
 
@@ -465,7 +488,7 @@ Dabei werden zehn Prozent Verwaltungskostenanteil in Abzug gebracht.
 
 <sup>1</sup> Fallwild gehört dem Kanton.
 
-<sup>2</sup> Die Trophäe fällt in der Regel dem Finder zu, wenn er das Fallwild der Jagdverwaltung oder dem Wildhüter ordnungsgemäss gemeldet hat.
+<sup>2</sup> Die Trophäe fällt in der Regel dem Finder zu, wenn er das Fallwild dem Amt für Wald und Landschaft oder dem Wildhüter ordnungsgemäss gemeldet hat. \*
 
 ###### Art. 44 Schadenersatz
 
@@ -477,9 +500,9 @@ Dabei werden zehn Prozent Verwaltungskostenanteil in Abzug gebracht.
 
 ###### Art. 45 Präparation und Markierung
 
-<sup>1</sup> Wer Tiere geschützter Arten präparieren will, bedarf einer Bewilligung der Jagdverwaltung (Art. 5 Abs. 2 JSV).
+<sup>1</sup> Wer Tiere geschützter Arten präparieren will, bedarf einer Bewilligung des Amts für Wald und Landschaft (Art. 5 Abs. 2 JSV). \*
 
-<sup>2</sup> Die Jagdverwaltung kann Aktionen zur Markierung jagdbarer Säugetiere und Vögel bewilligen, sofern sie wissenschaftlichen Zwecken, der Jagdplanung oder der Erhaltung der Artenvielfalt dienen.
+<sup>2</sup> Das Amt für Wald und Landschaft kann Aktionen zur Markierung jagdbarer Säugetiere und Vögel bewilligen, sofern sie wissenschaftlichen Zwecken, der Jagdplanung oder der Erhaltung der Artenvielfalt dienen. \*
 
 # 9. Strafbestimmungen
 
@@ -500,11 +523,11 @@ Dabei werden zehn Prozent Verwaltungskostenanteil in Abzug gebracht.
 - l. Fallwild oder widerrechtlich erlegtes Wild, ohne es zu melden, in Besitz nimmt;
 - m. gegen die jährlichen Ausführungsbestimmungen über die Jagdausübung verstösst.
 
-<sup>2</sup> Von jedem rechtskräftigen Strafurteil ist dem zuständigen Departement eine Kopie zuzustellen. \*
+<sup>2</sup> Von jedem rechtskräftigen Strafurteil ist dem Bau- und Raumentwicklungsdepartement eine Kopie zuzustellen. \*
 
 ###### Art. 47 Entzug oder Verweigerung des Jagdpatentes \*
 
-<sup>1</sup> Das Jagdpatent kann von der Jagdverwaltung für ein bis zehn Jahre entzogen oder verweigert werden, wenn der Patentbewerber: \*
+<sup>1</sup> Das Jagdpatent kann vom Amt für Wald und Landschaft für ein bis zehn Jahre entzogen oder verweigert werden, wenn der Patentbewerber: \*
 
 - a. fahrlässig ein in Art. 17 JSG genanntes Vergehen begangen hat;
 - b. gestützt auf Art. 7 des kantonalen Jagdgesetzes oder auf Art. 46 dieser Verordnung bestraft wurde.
@@ -523,11 +546,11 @@ Dabei werden zehn Prozent Verwaltungskostenanteil in Abzug gebracht.
 
 ###### Art. 50 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Die dieser Verordnung widersprechenden Bestimmungen, insbesondere die Jagdverordnung vom 28. Juni 1973[^6], werden aufgehoben.
+<sup>1</sup> Die dieser Verordnung widersprechenden Bestimmungen, insbesondere die Jagdverordnung vom 28. Juni 1973[^7], werden aufgehoben.
 
 ###### Art. 51 Inkrafttreten
 
-<sup>1</sup> Der Regierungsrat bestimmt, wann diese Verordnung in Kraft tritt[^7].
+<sup>1</sup> Der Regierungsrat bestimmt, wann diese Verordnung in Kraft tritt[^8].
 
 **Informationen zum Erlass**
 
@@ -538,7 +561,8 @@ geändert durch
 - Nachtrag vom 19. November 1998, in Kraft seit 1. März 1999 (OGS 1999, 48),
 - Nachtrag vom 28. Januar 2005, in Kraft seit 15. März 2005 (OGS 2005, 13 und 21),
 - Gesetz über die Bereinigung der amtlichen Gesetzessammlung (Bereinigungsgesetz II) vom 15. März 2007, in Kraft seit 1. August 2007 (OGS 2007, 13 und 25),
-- das Veterinärgesetz vom 2. Dezember 2010, in Kraft seit 1. Januar 2011 (OGS 2010, 75, OGS 2011, 3)
+- das Veterinärgesetz vom 2. Dezember 2010, in Kraft seit 1. Januar 2011 (OGS 2010, 75, OGS 2011, 3),
+- Nachtrag vom 23. April 2015, Botschaft und Antrag des Regierungsrats vom 3. Februar 2015, Kantonsratssitzung vom 23. April 2015 (23.15.03), Volksabstimmung vom 18. Oktober 2015 (OGS 2015, 35, 50, 52 und 56), in Kraft seit 1. Januar 2016 (OGS 2015, 20 und 56)
 
 OGS 1991, 49
 
@@ -588,52 +612,178 @@ OGS 1991, 49
 | 15.03.2007 | 01.08.2007 | Art. 40 Abs. 1, f. | geändert | OGS 2007, 13 |
 | 02.12.2010 | 01.01.2011 | Art. 3 Abs. 1, c. | geändert | OGS 2010, 75 |
 | 02.12.2010 | 01.01.2011 | Art. 4 Abs. 2, f. | geändert | OGS 2010, 75 |
+| 23.04.2015 | 01.01.2016 | Art. 1 Abs. 1, b. | geändert | OGS 2015, 20 |
+| 23.04.2015 | 01.01.2016 | Art. 2 Abs. 2, b. | geändert | OGS 2015, 20 |
+| 23.04.2015 | 01.01.2016 | Art. 2 Abs. 2, c. | geändert | OGS 2015, 20 |
+| 23.04.2015 | 01.01.2016 | Art. 2 Abs. 2, d. | aufgehoben | OGS 2015, 20 |
+| 23.04.2015 | 01.01.2016 | Art. 2 Abs. 2, g. | geändert | OGS 2015, 20 |
+| 23.04.2015 | 01.01.2016 | Art. 2 Abs. 2, k. | geändert | OGS 2015, 20 |
+| 23.04.2015 | 01.01.2016 | Art. 3 | Titel geändert | OGS 2015, 20 |
+| 23.04.2015 | 01.01.2016 | Art. 3 Abs. 1 | geändert | OGS 2015, 20 |
+| 23.04.2015 | 01.01.2016 | Art. 3 Abs. 1, d. | geändert | OGS 2015, 20 |
+| 23.04.2015 | 01.01.2016 | Art. 3 Abs. 1, e. | geändert | OGS 2015, 20 |
+| 23.04.2015 | 01.01.2016 | Art. 3 Abs. 1, f. | eingefügt | OGS 2015, 20 |
+| 23.04.2015 | 01.01.2016 | Art. 3 Abs. 1, g. | eingefügt | OGS 2015, 20 |
+| 23.04.2015 | 01.01.2016 | Art. 3 Abs. 1, h. | eingefügt | OGS 2015, 20 |
+| 23.04.2015 | 01.01.2016 | Art. 4 | Titel geändert | OGS 2015, 20 |
+| 23.04.2015 | 01.01.2016 | Art. 4 Abs. 1 | geändert | OGS 2015, 20 |
+| 23.04.2015 | 01.01.2016 | Art. 4 Abs. 2 | geändert | OGS 2015, 20 |
+| 23.04.2015 | 01.01.2016 | Art. 4 Abs. 2, m. | geändert | OGS 2015, 20 |
+| 23.04.2015 | 01.01.2016 | Art. 4 Abs. 2, n. | eingefügt | OGS 2015, 20 |
+| 23.04.2015 | 01.01.2016 | Art. 4 Abs. 2, o. | eingefügt | OGS 2015, 20 |
+| 23.04.2015 | 01.01.2016 | Art. 5 Abs. 1 | geändert | OGS 2015, 20 |
+| 23.04.2015 | 01.01.2016 | Art. 5 Abs. 2 | eingefügt | OGS 2015, 20 |
+| 23.04.2015 | 01.01.2016 | Art. 6 Abs. 2, b. | geändert | OGS 2015, 20 |
+| 23.04.2015 | 01.01.2016 | Art. 6 Abs. 2, d. | geändert | OGS 2015, 20 |
+| 23.04.2015 | 01.01.2016 | Art. 8 Abs. 2 | geändert | OGS 2015, 20 |
+| 23.04.2015 | 01.01.2016 | Art. 8 Abs. 2, a. | aufgehoben | OGS 2015, 20 |
+| 23.04.2015 | 01.01.2016 | Art. 8 Abs. 2, b. | aufgehoben | OGS 2015, 20 |
+| 23.04.2015 | 01.01.2016 | Art. 8 Abs. 2, c. | aufgehoben | OGS 2015, 20 |
+| 23.04.2015 | 01.01.2016 | Art. 8 Abs. 2, d. | aufgehoben | OGS 2015, 20 |
+| 23.04.2015 | 01.01.2016 | Art. 8 Abs. 2, e. | aufgehoben | OGS 2015, 20 |
+| 23.04.2015 | 01.01.2016 | Art. 8 Abs. 2, f. | aufgehoben | OGS 2015, 20 |
+| 23.04.2015 | 01.01.2016 | Art. 10a Abs. 3 | geändert | OGS 2015, 20 |
+| 23.04.2015 | 01.01.2016 | Art. 11 Abs. 1 | geändert | OGS 2015, 20 |
+| 23.04.2015 | 01.01.2016 | Art. 12 Abs. 1, a. | geändert | OGS 2015, 20 |
+| 23.04.2015 | 01.01.2016 | Art. 12 Abs. 5 | geändert | OGS 2015, 20 |
+| 23.04.2015 | 01.01.2016 | Art. 12a | eingefügt | OGS 2015, 20 |
+| 23.04.2015 | 01.01.2016 | Art. 16 Abs. 1 | geändert | OGS 2015, 20 |
+| 23.04.2015 | 01.01.2016 | Art. 17 Abs. 1 | geändert | OGS 2015, 20 |
+| 23.04.2015 | 01.01.2016 | Art. 17 Abs. 2 | geändert | OGS 2015, 20 |
+| 23.04.2015 | 01.01.2016 | Art. 18 Abs. 4 | geändert | OGS 2015, 20 |
+| 23.04.2015 | 01.01.2016 | Art. 19 Abs. 1 | geändert | OGS 2015, 20 |
+| 23.04.2015 | 01.01.2016 | Art. 21 Abs. 2 | eingefügt | OGS 2015, 20 |
+| 23.04.2015 | 01.01.2016 | Art. 22 Abs. 3 | geändert | OGS 2015, 20 |
+| 23.04.2015 | 01.01.2016 | Art. 22 Abs. 4 | geändert | OGS 2015, 20 |
+| 23.04.2015 | 01.01.2016 | Art. 23 Abs. 4 | geändert | OGS 2015, 20 |
+| 23.04.2015 | 01.01.2016 | Art. 24 Abs. 6 | geändert | OGS 2015, 20 |
+| 23.04.2015 | 01.01.2016 | Art. 24a | eingefügt | OGS 2015, 20 |
+| 23.04.2015 | 01.01.2016 | Art. 28 Abs. 2 | geändert | OGS 2015, 20 |
+| 23.04.2015 | 01.01.2016 | Art. 30 Abs. 1 | geändert | OGS 2015, 20 |
+| 23.04.2015 | 01.01.2016 | Art. 31 Abs. 2 | geändert | OGS 2015, 20 |
+| 23.04.2015 | 01.01.2016 | Art. 34 Abs. 1 | geändert | OGS 2015, 20 |
+| 23.04.2015 | 01.01.2016 | Art. 35 Abs. 1 | geändert | OGS 2015, 20 |
+| 23.04.2015 | 01.01.2016 | Art. 36 Abs. 1, c. | geändert | OGS 2015, 20 |
+| 23.04.2015 | 01.01.2016 | Art. 37 Abs. 3 | geändert | OGS 2015, 20 |
+| 23.04.2015 | 01.01.2016 | Art. 38 Abs. 1 | geändert | OGS 2015, 20 |
+| 23.04.2015 | 01.01.2016 | Art. 38 Abs. 2 | geändert | OGS 2015, 20 |
+| 23.04.2015 | 01.01.2016 | Art. 39 Abs. 1 | geändert | OGS 2015, 20 |
+| 23.04.2015 | 01.01.2016 | Art. 40 Abs. 1, f. | geändert | OGS 2015, 20 |
+| 23.04.2015 | 01.01.2016 | Art. 40 Abs. 3 | geändert | OGS 2015, 20 |
+| 23.04.2015 | 01.01.2016 | Art. 43 Abs. 2 | geändert | OGS 2015, 20 |
+| 23.04.2015 | 01.01.2016 | Art. 45 Abs. 1 | geändert | OGS 2015, 20 |
+| 23.04.2015 | 01.01.2016 | Art. 45 Abs. 2 | geändert | OGS 2015, 20 |
+| 23.04.2015 | 01.01.2016 | Art. 46 Abs. 2 | geändert | OGS 2015, 20 |
+| 23.04.2015 | 01.01.2016 | Art. 47 Abs. 1 | geändert | OGS 2015, 20 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 25.01.1991 | 01.06.1991 | Erstfassung | OGS 1991, 49 |
+| Art. 1 Abs. 1, b. | 23.04.2015 | 01.01.2016 | geändert | OGS 2015, 20 |
+| Art. 2 Abs. 2, b. | 23.04.2015 | 01.01.2016 | geändert | OGS 2015, 20 |
 | Art. 2 Abs. 2, c. | 19.11.1998 | 01.03.1999 | geändert | OGS 1999, 48 |
+| Art. 2 Abs. 2, c. | 23.04.2015 | 01.01.2016 | geändert | OGS 2015, 20 |
+| Art. 2 Abs. 2, d. | 23.04.2015 | 01.01.2016 | aufgehoben | OGS 2015, 20 |
 | Art. 2 Abs. 2, e. | 19.11.1998 | 01.03.1999 | geändert | OGS 1999, 48 |
+| Art. 2 Abs. 2, g. | 23.04.2015 | 01.01.2016 | geändert | OGS 2015, 20 |
+| Art. 2 Abs. 2, k. | 23.04.2015 | 01.01.2016 | geändert | OGS 2015, 20 |
 | Art. 2 Abs. 2, n. | 19.11.1998 | 01.03.1999 | aufgehoben | OGS 1999, 48 |
 | Art. 2 Abs. 2, p. | 19.11.1998 | 01.03.1999 | aufgehoben | OGS 1999, 48 |
 | Art. 2 Abs. 2, q. | 19.11.1998 | 01.03.1999 | eingefügt | OGS 1999, 48 |
 | Art. 3 | 19.11.1998 | 01.03.1999 | totalrevidiert | OGS 1999, 48 |
+| Art. 3 | 23.04.2015 | 01.01.2016 | Titel geändert | OGS 2015, 20 |
+| Art. 3 Abs. 1 | 23.04.2015 | 01.01.2016 | geändert | OGS 2015, 20 |
 | Art. 3 Abs. 1, c. | 02.12.2010 | 01.01.2011 | geändert | OGS 2010, 75 |
+| Art. 3 Abs. 1, d. | 23.04.2015 | 01.01.2016 | geändert | OGS 2015, 20 |
+| Art. 3 Abs. 1, e. | 23.04.2015 | 01.01.2016 | geändert | OGS 2015, 20 |
+| Art. 3 Abs. 1, f. | 23.04.2015 | 01.01.2016 | eingefügt | OGS 2015, 20 |
+| Art. 3 Abs. 1, g. | 23.04.2015 | 01.01.2016 | eingefügt | OGS 2015, 20 |
+| Art. 3 Abs. 1, h. | 23.04.2015 | 01.01.2016 | eingefügt | OGS 2015, 20 |
+| Art. 4 | 23.04.2015 | 01.01.2016 | Titel geändert | OGS 2015, 20 |
+| Art. 4 Abs. 1 | 23.04.2015 | 01.01.2016 | geändert | OGS 2015, 20 |
 | Art. 4 Abs. 2 | 19.11.1998 | 01.03.1999 | geändert | OGS 1999, 48 |
+| Art. 4 Abs. 2 | 23.04.2015 | 01.01.2016 | geändert | OGS 2015, 20 |
 | Art. 4 Abs. 2, f. | 02.12.2010 | 01.01.2011 | geändert | OGS 2010, 75 |
+| Art. 4 Abs. 2, m. | 23.04.2015 | 01.01.2016 | geändert | OGS 2015, 20 |
+| Art. 4 Abs. 2, n. | 23.04.2015 | 01.01.2016 | eingefügt | OGS 2015, 20 |
+| Art. 4 Abs. 2, o. | 23.04.2015 | 01.01.2016 | eingefügt | OGS 2015, 20 |
 | Art. 5 Abs. 1 | 19.11.1998 | 01.03.1999 | geändert | OGS 1999, 48 |
+| Art. 5 Abs. 1 | 23.04.2015 | 01.01.2016 | geändert | OGS 2015, 20 |
+| Art. 5 Abs. 2 | 23.04.2015 | 01.01.2016 | eingefügt | OGS 2015, 20 |
 | Art. 6 Abs. 2, a. | 19.11.1998 | 01.03.1999 | geändert | OGS 1999, 48 |
 | Art. 6 Abs. 2, b. | 19.11.1998 | 01.03.1999 | geändert | OGS 1999, 48 |
+| Art. 6 Abs. 2, b. | 23.04.2015 | 01.01.2016 | geändert | OGS 2015, 20 |
 | Art. 6 Abs. 2, d. | 19.11.1998 | 01.03.1999 | aufgehoben | OGS 1999, 48 |
 | Art. 6 Abs. 2, d. | 28.01.2005 | 15.03.2005 | eingefügt | OGS 2005, 13 |
+| Art. 6 Abs. 2, d. | 23.04.2015 | 01.01.2016 | geändert | OGS 2015, 20 |
 | Art. 6 Abs. 3 | 19.11.1998 | 01.03.1999 | eingefügt | OGS 1999, 48 |
 | Art. 7 Abs. 1, b. | 19.11.1998 | 01.03.1999 | geändert | OGS 1999, 48 |
+| Art. 8 Abs. 2 | 23.04.2015 | 01.01.2016 | geändert | OGS 2015, 20 |
+| Art. 8 Abs. 2, a. | 23.04.2015 | 01.01.2016 | aufgehoben | OGS 2015, 20 |
+| Art. 8 Abs. 2, b. | 23.04.2015 | 01.01.2016 | aufgehoben | OGS 2015, 20 |
+| Art. 8 Abs. 2, c. | 23.04.2015 | 01.01.2016 | aufgehoben | OGS 2015, 20 |
+| Art. 8 Abs. 2, d. | 23.04.2015 | 01.01.2016 | aufgehoben | OGS 2015, 20 |
+| Art. 8 Abs. 2, e. | 23.04.2015 | 01.01.2016 | aufgehoben | OGS 2015, 20 |
+| Art. 8 Abs. 2, f. | 23.04.2015 | 01.01.2016 | aufgehoben | OGS 2015, 20 |
 | Art. 8 Abs. 3 | 19.11.1998 | 01.03.1999 | aufgehoben | OGS 1999, 48 |
 | Art. 8 Abs. 4 | 19.11.1998 | 01.03.1999 | aufgehoben | OGS 1999, 48 |
 | Art. 8 Abs. 5 | 19.11.1998 | 01.03.1999 | geändert | OGS 1999, 48 |
 | Art. 10a | 19.11.1998 | 01.03.1999 | eingefügt | OGS 1999, 48 |
+| Art. 10a Abs. 3 | 23.04.2015 | 01.01.2016 | geändert | OGS 2015, 20 |
+| Art. 11 Abs. 1 | 23.04.2015 | 01.01.2016 | geändert | OGS 2015, 20 |
 | Art. 12 | 19.11.1998 | 01.03.1999 | totalrevidiert | OGS 1999, 48 |
+| Art. 12 Abs. 1, a. | 23.04.2015 | 01.01.2016 | geändert | OGS 2015, 20 |
+| Art. 12 Abs. 5 | 23.04.2015 | 01.01.2016 | geändert | OGS 2015, 20 |
+| Art. 12a | 23.04.2015 | 01.01.2016 | eingefügt | OGS 2015, 20 |
 | Art. 16 Abs. 1 | 19.11.1998 | 01.03.1999 | geändert | OGS 1999, 48 |
+| Art. 16 Abs. 1 | 23.04.2015 | 01.01.2016 | geändert | OGS 2015, 20 |
 | Art. 17 Abs. 1 | 19.11.1998 | 01.03.1999 | geändert | OGS 1999, 48 |
 | Art. 17 Abs. 1 | 28.01.2005 | 15.03.2005 | geändert | OGS 2005, 13 |
+| Art. 17 Abs. 1 | 23.04.2015 | 01.01.2016 | geändert | OGS 2015, 20 |
+| Art. 17 Abs. 2 | 23.04.2015 | 01.01.2016 | geändert | OGS 2015, 20 |
+| Art. 18 Abs. 4 | 23.04.2015 | 01.01.2016 | geändert | OGS 2015, 20 |
+| Art. 19 Abs. 1 | 23.04.2015 | 01.01.2016 | geändert | OGS 2015, 20 |
+| Art. 21 Abs. 2 | 23.04.2015 | 01.01.2016 | eingefügt | OGS 2015, 20 |
 | Art. 22 Abs. 3 | 15.03.2007 | 01.08.2007 | geändert | OGS 2007, 13 |
+| Art. 22 Abs. 3 | 23.04.2015 | 01.01.2016 | geändert | OGS 2015, 20 |
 | Art. 22 Abs. 4 | 19.11.1998 | 01.03.1999 | geändert | OGS 1999, 48 |
+| Art. 22 Abs. 4 | 23.04.2015 | 01.01.2016 | geändert | OGS 2015, 20 |
 | Art. 23 Abs. 1 | 19.11.1998 | 01.03.1999 | geändert | OGS 1999, 48 |
 | Art. 23 Abs. 4 | 19.11.1998 | 01.03.1999 | geändert | OGS 1999, 48 |
+| Art. 23 Abs. 4 | 23.04.2015 | 01.01.2016 | geändert | OGS 2015, 20 |
 | Art. 23 Abs. 6 | 19.11.1998 | 01.03.1999 | aufgehoben | OGS 1999, 48 |
+| Art. 24 Abs. 6 | 23.04.2015 | 01.01.2016 | geändert | OGS 2015, 20 |
+| Art. 24a | 23.04.2015 | 01.01.2016 | eingefügt | OGS 2015, 20 |
 | Art. 25 | 19.11.1998 | 01.03.1999 | totalrevidiert | OGS 1999, 48 |
+| Art. 28 Abs. 2 | 23.04.2015 | 01.01.2016 | geändert | OGS 2015, 20 |
+| Art. 30 Abs. 1 | 23.04.2015 | 01.01.2016 | geändert | OGS 2015, 20 |
+| Art. 31 Abs. 2 | 23.04.2015 | 01.01.2016 | geändert | OGS 2015, 20 |
 | Art. 34 Abs. 1 | 19.11.1998 | 01.03.1999 | geändert | OGS 1999, 48 |
+| Art. 34 Abs. 1 | 23.04.2015 | 01.01.2016 | geändert | OGS 2015, 20 |
+| Art. 35 Abs. 1 | 23.04.2015 | 01.01.2016 | geändert | OGS 2015, 20 |
+| Art. 36 Abs. 1, c. | 23.04.2015 | 01.01.2016 | geändert | OGS 2015, 20 |
 | Art. 37 Abs. 3 | 19.11.1998 | 01.03.1999 | geändert | OGS 1999, 48 |
+| Art. 37 Abs. 3 | 23.04.2015 | 01.01.2016 | geändert | OGS 2015, 20 |
 | Art. 38 Abs. 1 | 19.11.1998 | 01.03.1999 | geändert | OGS 1999, 48 |
+| Art. 38 Abs. 1 | 23.04.2015 | 01.01.2016 | geändert | OGS 2015, 20 |
+| Art. 38 Abs. 2 | 23.04.2015 | 01.01.2016 | geändert | OGS 2015, 20 |
 | Art. 39 Abs. 1 | 19.11.1998 | 01.03.1999 | geändert | OGS 1999, 48 |
+| Art. 39 Abs. 1 | 23.04.2015 | 01.01.2016 | geändert | OGS 2015, 20 |
 | Art. 40 Abs. 1, d. | 15.03.2007 | 01.08.2007 | geändert | OGS 2007, 13 |
 | Art. 40 Abs. 1, f. | 15.03.2007 | 01.08.2007 | geändert | OGS 2007, 13 |
+| Art. 40 Abs. 1, f. | 23.04.2015 | 01.01.2016 | geändert | OGS 2015, 20 |
+| Art. 40 Abs. 3 | 23.04.2015 | 01.01.2016 | geändert | OGS 2015, 20 |
+| Art. 43 Abs. 2 | 23.04.2015 | 01.01.2016 | geändert | OGS 2015, 20 |
+| Art. 45 Abs. 1 | 23.04.2015 | 01.01.2016 | geändert | OGS 2015, 20 |
+| Art. 45 Abs. 2 | 23.04.2015 | 01.01.2016 | geändert | OGS 2015, 20 |
 | Art. 46 Abs. 1, b. | 19.11.1998 | 01.03.1999 | geändert | OGS 1999, 48 |
 | Art. 46 Abs. 2 | 19.11.1998 | 01.03.1999 | geändert | OGS 1999, 48 |
+| Art. 46 Abs. 2 | 23.04.2015 | 01.01.2016 | geändert | OGS 2015, 20 |
 | Art. 47 | 19.11.1998 | 01.03.1999 | Titel geändert | OGS 1999, 48 |
 | Art. 47 Abs. 1 | 19.11.1998 | 01.03.1999 | geändert | OGS 1999, 48 |
+| Art. 47 Abs. 1 | 23.04.2015 | 01.01.2016 | geändert | OGS 2015, 20 |
 | Art. 48 | 19.11.1998 | 01.03.1999 | aufgehoben | OGS 1999, 48 |
 
 [^1]: SR 922.0
@@ -641,5 +791,6 @@ OGS 1991, 49
 [^3]: GDB 651.14
 [^4]: GDB 101.0
 [^5]: SR 916.40
-[^6]: OGS 1974, 70
-[^7]: Vom Regierungsrat auf 1. Juni 1991 in Kraft gesetzt; vom Eidgenössischen Departement des Innern am 18. Juni 1991 genehmigt
+[^6]: Gemäss dem per 1. Januar 2016 neu eingefügten Art. 3 Bst. f (OGS 2015, 20) legt das Bau- und Raumentwicklungsdepartement den Abschussplan fest. Art. 16 Abs. 3 wurde irrtümlich nicht angepasst (siehe Botschaft des Regierungsrats zu einem Nachtrag zur Jagdverordnung vom 3. Februar 2015, S. 18)
+[^7]: OGS 1974, 70
+[^8]: Vom Regierungsrat auf 1. Juni 1991 in Kraft gesetzt; vom Eidgenössischen Departement des Innern am 18. Juni 1991 genehmigt
