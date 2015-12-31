@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "123.21"
 title: "Verordnung über die Geschäftsführung der Amtschreibereien"
 lang: "de"
-version: "2015-04-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/123.21/versions/4375/show_as_json"
+version: "2016-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/123.21/versions/4482/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15643"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über die Geschäftsführung der Amtschreibereien
 
 (Amtschreibereiverordnung, ASV)
 
-Vom 14.05.2013 (Stand 01.04.2015)
+Vom 14.05.2013 (Stand 01.01.2016)
 
 Der Regierungsrat des Kantons Solothurn
 
@@ -80,6 +80,16 @@ beschliesst:
 <sup>1</sup> Die öffentliche Urkunde ist in der Regel in deutscher Sprache zu verfassen. Ausnahmsweise kann sie auch in einer der übrigen Amtssprachen des Bundes verfasst werden.
 
 <sup>2</sup> Beglaubigungen können auch in anderen Sprachen erfolgen.
+
+###### § 7<sup>bis</sup>\* Elektronische Ausfertigung und Beglaubigung
+
+<sup>1</sup> Der Amtschreiber oder die Amtschreiberin kann elektronische Ausfertigungen der von ihm oder ihr errichteten öffentlichen Urkunden erstellen, wenn er oder sie im schweizerischen Register der Urkundspersonen eingetragen ist.
+
+<sup>2</sup> Der Amtschreiber oder die Amtschreiberin sowie die zur Beglaubigung ermächtigten Angestellten der Amtschreibereien können die Übereinstimmung der von ihnen erstellten elektronischen Kopien mit den Originaldokumenten auf Papier sowie die Echtheit von Unterschriften elektronisch beglaubigen, wenn sie im schweizerischen Register der Urkundspersonen eingetragen sind.
+
+<sup>3</sup> Das Verfahren und die technischen Vorgaben richten sich nach Bundesrecht.
+
+<sup>4</sup> Das Departement trägt die Personen gemäss Absätzen 1 und 2 in das schweizerische Register der Urkundspersonen ein und nimmt die erforderlichen Mutationen vor.
 
 ## 2.2. Mitwirkende Personen
 
@@ -367,12 +377,14 @@ GS 2013, 15
 | 14.05.2013 | 01.08.2013 | Erlass | Erstfassung | GS 2013, 15 |
 | 20.10.2014 | 01.04.2015 | § 9 Abs. 2, a) | geändert | GS 2014, 45 |
 | 20.10.2014 | 01.04.2015 | § 14 Abs. 1 | geändert | GS 2014, 45 |
+| 19.10.2015 | 01.01.2016 | § 7<sup>bis</sup> | eingefügt | GS 2015, 49 |
 
 # \* Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 14.05.2013 | 01.08.2013 | Erstfassung | GS 2013, 15 |
+| § 7<sup>bis</sup> | 19.10.2015 | 01.01.2016 | eingefügt | GS 2015, 49 |
 | § 9 Abs. 2, a) | 20.10.2014 | 01.04.2015 | geändert | GS 2014, 45 |
 | § 14 Abs. 1 | 20.10.2014 | 01.04.2015 | geändert | GS 2014, 45 |
 
