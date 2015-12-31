@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/797"
 title: "Ordonnance du 7 novembre 2007 concernant l'utilisation de l'impôt sur les huiles minérales à affectation obligatoire et des autres moyens affectés à la circulation routière (OUMin)"
 short: "OUMin"
 lang: "fr"
-version: "2012-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/797/20121001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-797-20121001-fr-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/797/20160101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-797-20160101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ le trafic routier1
 725.116.21
 
 (OUMin)
-du 7 novembre 2007 (Etat le 1er octobre 2012)
+du 7 novembre 2007 (Etat le 1er janvier 2016)
 
 Le Conseil fédéral suisse,
 vu les art. 48, 49a, al. 3, 60 et 62a, al. 3, de la loi fédérale du 8 mars 1960
@@ -60,7 +60,7 @@ RS 725.13
 
 725.116.21
 
-Travaux publics
+Routes et autres voies de transport et communication
 
 Chapitre 2
 Section 1
@@ -91,8 +91,8 @@ Répartition des frais de l’adaptation d’ouvrages militaires
 1.
 
 les constructions et installations militaires avec leurs accessoires:
-a. qui renforcent le terrain (ouvrages fortifiés, barrages antichars, etc.);
-b. qui servent aux transmissions (installations téléphoniques et radiophoniques, etc.);
+a. qui renforcent le terrain (ouvrages fortifiés, barrages antichars, etc.),
+b. qui servent aux transmissions (installations téléphoniques et radiophoniques, etc.),
 c. qui servent à l’aéronautique (aérodromes militaires, etc.);
 
 2.
@@ -189,7 +189,7 @@ RS 725.111
 
 725.116.21
 
-Travaux publics
+Routes et autres voies de transport et communication
 
 Section 3
 
@@ -206,7 +206,8 @@ faisant pas l’objet d’un projet les dépenses inhérentes:
 a.
 
 aux parties intégrantes des routes nationales énumérées à l’art. 2 ORN8, à
-l’exception de la chaussée d’un passage supérieur ou inférieur, des installations annexes, des moyens d’exploitation engagés par la police pour les centres de contrôle du trafic lourd ainsi que des équipements pour les autres
+l’exception de la chaussée d’un passage supérieur ou inférieur, des installations annexes, des moyens d’exploitation engagés par la police pour les
+centres de contrôle du trafic lourd ainsi que des équipements pour les autres
 contrôles de la circulation;
 
 b.
@@ -217,8 +218,7 @@ de la présente ordonnance.
 
 2 Les accords conclus entre la Confédération et les exploitants sur l’entretien courant
 
-et les travaux d’entretien ne faisant pas l’objet d’un projet doivent préciser les forfaits ou les coûts maximaux pour les prestations convenues. Si cela n’est pas possible pour l’une ou l’autre de ces dernières, les coûts doivent être calculés en fonction
-des charges.
+et les travaux d’entretien ne faisant pas l’objet d’un projet doivent préciser les forfaits ou les coûts maximaux pour les prestations convenues. Si cela n’est pas possible pour l’une ou l’autre de ces dernières, les coûts doivent être calculés en fonction des charges.
 3 Si les installations sont utilisées en commun avec des tiers, l’OFROU détermine la
 
 participation fédérale aux coûts en fonction des intérêts de la route nationale.
@@ -280,8 +280,7 @@ Contrôle des finances par les cantons
 1 Les cantons sont tenus, lors de l’achèvement du réseau des routes nationales tel
 
 qu’il a été décidé, de faire vérifier leurs activités concernant les routes nationales par
-un organe de contrôle financier, pour autant qu’elles soient cofinancées par la
-Confédération; cela vaut surtout pour l’acquisition de terrain ainsi que pour
+un organe de contrôle financier, pour autant qu’elles soient cofinancées par la Confédération; cela vaut surtout pour l’acquisition de terrain ainsi que pour
 l’adjudication et l’exécution de travaux de construction.
 2 L’organe cantonal du contrôle des finances veille notamment à ce que l’obligation
 
@@ -319,7 +318,7 @@ de ses attributions. Il a notamment le droit de procéder à des inspections.
 
 725.116.21
 
-Travaux publics
+Routes et autres voies de transport et communication
 
 Chapitre 3
 
@@ -356,9 +355,8 @@ Les cantons dotés de routes principales dans les régions de montagne et les r�
 périphériques qui reçoivent des contributions forfaitaires au sens de l’art. 8 LFInfr
 sont désignés à l’annexe 3.
 
-Chapitre 4
-Contributions destinées aux infrastructures de transport dans les villes
-et dans les agglomérations
+Chapitre 4 Contributions destinées aux infrastructures de transport
+dans les villes et dans les agglomérations
 Art. 19
 
 Villes et agglomérations ayant droit aux contributions
@@ -372,21 +370,21 @@ mesures dont la mise en œuvre intervient entièrement ou partiellement hors d�
 ville ou d’une agglomération, pour autant que le bénéfice en revienne essentiellement à l’agglomération ou aux agglomérations adjacentes.
 3 Le DETEC peut adapter l’annexe 4 lors de fusions de communes.
 
-6
-
-Utilisation de l’impôt sur les huiles minérales à affectation obligatoire
-dans le trafic routier. O
-
 Art. 20
-
-725.116.21
 
 Demandes
 
 Les demandes de contributions fédérales destinées aux infrastructures de transport
 doivent être transmises avec le projet d’agglomération concerné à l’Office fédéral du
 développement territorial.
+6
+
+Utilisation de l’impôt sur les huiles minérales à affectation obligatoire
+dans le trafic routier. O
+
 Art. 21
+
+725.116.21
 
 Frais imputables
 
@@ -453,17 +451,18 @@ Accord sur les prestations
 fédérale, le DETEC conclut un accord sur les prestations avec l’organisme responsable après avoir consulté l’Administration fédérale des finances.
 2 Les points suivants doivent notamment être réglés dans l’accord sur les prestations:
 
-mesures et ensembles de mesures à prendre, calendrier, contribution fédérale, exi7
-
-725.116.21
-
-Travaux publics
-
-gences liées aux rapports, compétences et responsabilités, modalités d’adaptation,
+mesures et ensembles de mesures à prendre, calendrier, contribution fédérale, exigences liées aux rapports, compétences et responsabilités, modalités d’adaptation,
 réglementation en cas de violation de l’accord et durée de validité.
 3 L’Office fédéral des transports est chargé du suivi des projets de transports ferro-
 
 viaires et de transports publics.
+
+7
+
+725.116.21
+
+Routes et autres voies de transport et communication
+
 4 S’appuyant sur l’accord sur les prestations, l’office fédéral compétent détermine
 
 avec l’organisme responsable, dans la convention de financement, les modalités de
@@ -501,8 +500,7 @@ d’agglomération;
 
 d.
 
-si la convention de financement prévoit que le terme du versement de la
-contribution fédérale dépend des conditions financières générales du fonds
+si la convention de financement prévoit que le terme du versement de la contribution fédérale dépend des conditions financières générales du fonds
 d’infrastructure; et
 
 e.
@@ -520,6 +518,12 @@ Compétence en matière de projets urgents
 1 L’Office fédéral des transports est responsable du suivi et du contrôle financier des
 
 projets ferroviaires et de transports publics urgents.
+2 Les contributions et les modalités de paiement pour les projets urgents visés à
+
+l’art. 7, al. 1, LFInfr sont déterminées par l’office fédéral compétent, qui rend une
+décision s’il s’agit de projets de transports routiers, ou conclut un accord s’il s’agit
+de projets de transports ferroviaires.
+
 10
 11
 12
@@ -536,12 +540,6 @@ Utilisation de l’impôt sur les huiles minérales à affectation obligatoire
 dans le trafic routier. O
 
 725.116.21
-
-2 Les contributions et les modalités de paiement pour les projets urgents visés à
-
-l’art. 7, al. 1, LFInfr sont déterminées par l’office fédéral compétent, qui rend une
-décision s’il s’agit de projets de transports routiers, ou conclut un accord s’il s’agit
-de projets de transports ferroviaires.
 
 Chapitre 5
 
@@ -602,12 +600,7 @@ aux routes cantonales, déduction faite des routes principales, ainsi qu’aux
 autres routes ouvertes aux véhicules à moteur selon les relevés de l’Office
 fédéral de la statistique.
 
-9
-
-725.116.21
 Art. 30
-
-Travaux publics
 
 Charges routières
 
@@ -616,6 +609,16 @@ Charges routières
 cantons pour les routes principales et cantonales ainsi que pour les autres routes
 ouvertes aux véhicules à moteur, de même que les dépenses des cantons figurant à
 l’annexe 1 ORN13 pour l’achèvement du réseau des routes nationales tel qu’il a été
+13
+
+RS 725.111
+
+9
+
+725.116.21
+
+Routes et autres voies de transport et communication
+
 décidé. Les chiffres déterminants sont ceux des trois dernières années pour lesquelles il existe des données statistiques.
 2 Les
 
@@ -680,17 +683,6 @@ Exécution
 1 En l’absence de disposition contraire, l’OFROU exécute la présente ordonnance en
 
 accord avec l’Administration fédérale des finances.
-13
-
-10
-
-RS 725.111
-
-Utilisation de l’impôt sur les huiles minérales à affectation obligatoire
-dans le trafic routier. O
-
-725.116.21
-
 2 Il édicte des directives notamment sur les spécificités du trafic des paiements, de la
 
 comptabilité ainsi que des tableaux financiers dans le cadre des dispositions se
@@ -699,6 +691,14 @@ l’administration fédérale.
 3 Il gère le fonds d’infrastructure et détermine, en collaboration avec l’Administra-
 
 tion fédérale des finances, l’index, la procédure et la preuve du renchérissement.
+
+10
+
+Utilisation de l’impôt sur les huiles minérales à affectation obligatoire
+dans le trafic routier. O
+
+725.116.21
+
 4 Il édicte les directives nécessaires à l’exécution de la surveillance financière en
 
 collaboration avec le Département fédéral des finances ainsi que le Contrôle fédéral
@@ -747,17 +747,6 @@ Alpes doivent rétroactivement être pris en charge par la Confédération.
 
 des frais des cantons, toutefois au maximum à 50 % du salaire annuel de base par
 personne concernée. La participation maximale s’élève au maximum à 50 % du
-
-14
-
-RS 725.111
-
-11
-
-725.116.21
-
-Travaux publics
-
 double du salaire annuel de base lors d’une retraite anticipée. Il n’y a aucune participation aux coûts engendrés avant le 1er juillet 2007 et après le 1er janvier 2011.
 Art. 34
 
@@ -766,7 +755,17 @@ Abrogation du droit en vigueur
 Les ordonnances ci-après sont abrogées:
 1.
 
+14
+
 ordonnance du 9 novembre 1965 concernant la surveillance de la construction et de l’entretien des routes nationales15;
+
+RS 725.111
+
+11
+
+725.116.21
+
+Routes et autres voies de transport et communication
 
 2.
 
@@ -822,8 +821,8 @@ dans le trafic routier. O
 Annexe 1
 (art. 5)
 
-Taux de contribution relatifs à l’achèvement du réseau
-des routes nationales tel qu’il a été décidé
+Taux de contribution relatifs à l’achèvement du réseau des
+routes nationales tel qu’il a été décidé
 Canton
 
 ZH
@@ -852,11 +851,9 @@ GE
 JU
 
 Construction
-hors
-des villes
+hors des villes
 
-dans les
-villes
+dans les villes
 
 80
 87
@@ -897,32 +894,30 @@ villes
 
 725.116.21
 
-Travaux publics
+Routes et autres voies de transport et communication
 
-Annexe 2
+Annexe 221
 (art. 16 et 17)
 
 Réseau des routes principales en faveur duquel la Confédération
 octroie des contributions globales
-Numérotation et désignation des tronçons selon l’annexe 2 de l’ordonnance du
-18 décembre 1991 concernant les routes de grand transit21
 Légende:
 N
-=
-SN
-=
-g (D/T) =
-g (A/M) =
+= route nationale
+H
+= route principale
+(#)
+= frontière nationale/frontière cantonale #
+(N1//H4) = échangeur/jonction route nationale//nœud route principale
+(…)
+= interruption du tronçon
+g (D/T) = pondération moyenne de la densité du trafic
+g (A/M) = pondération moyenne de l’altitude/du caractère de route de montagne
 Canton
 
 ZH
 
-route nationale
-route nationale urbaine (voie express)
-pondération moyenne de la densité du trafic
-pondération moyenne de l’altitude/du caractère de route de montagne
-
-No de route Tronçon
+N° de route Tronçon
 
 7
 13
@@ -930,17 +925,14 @@ No de route Tronçon
 338
 388
 
-Ktsgr. Aargau–Bülach-Anschluss N 1
-Winterthur Wülflingen
-Ktsgr. Schaffhausen–Feuerthalen–
-Langwiesen–Ktsgr. Thurgau
-Anschluss SN Zürich–Meilen–
-Ktsgr. St. Gallen (Feldbach)
-Ktsgr. Zug (Sihlbrugg)–Hirzel–
-Anschluss N 3 Wädenswil
-Ktsgr. Schwyz–Samstagern–Anschluss
-N 3 Richterswil
-Part en pour-cent
+(AG)–Weiach–Rorbas–Pfungen–
+Winterthur-Wülflingen (N1).
+(SH)–Feuerthalen–(TG).
+Zürich-Wiedikon (N3)–Meilen–
+Feldbach–(SG).
+(ZG)–Hirzel–Wädenswil (N3).
+(SZ)–Samstagern–Richterswil (N3).
+Part en pour cent
 
 BE
 
@@ -951,118 +943,143 @@ BE
 
 11
 
+219
+223
+226
+18
+30
+
 21
 
 14
 
-RS 741.272
-
-Anschluss N 1 Kirchberg–Langenthal –
-Aegerten–Ktsgr. Aargau
-Anschluss N 5 Mooswald–Lyss–
-Anschluss N 1 Schönbühl.
-Anschluss N 8 Unterbach–
-Innertkirchen
-Anschluss H 11–Handegg–Ktsgr.
-Wallis (Grimselpass)
-Ktsgr. Neuenburg–Gampelen–
-Müntschemier–Ktsgr. Freiburg
-(Anschluss N 1 Kerzers).
-Anschluss N 6 Muri–Langnau–
-Trubschachen–(Dürrenbach)–Ktsgr.
-Luzern.
-Ktsgr. Luzern – Kröschenbrunnen–
-Ktsgr. Luzern
-Ktsgr. Waadt–Saanen–Zweisimmen–
-Reidenbach–Anschluss N 6 Wimmis.
-Anschluss H 6 Innertkirchen–Gadmen–
-Ktsgr. Uri (Sustenpass)
+Kirchberg (N1)–Langenthal–Aegerten–
+(AG).
+Mooswald (N5)–Lyss–
+Schönbühl (N1)–(…)–
+Unterbach (N8)–Meiringen (H226)–
+Innertkirchen (H11)–Handegg–
+Grimselpass – (VS).
+(NE)–Gampelen–Müntschemier–(FR)–
+(…)–Muri (N6)–Langnau–
+Trubschachen–(LU)–(…)–(LU)–
+Kröschenbrunnen–(LU).
+(VD)–Saanen–Zweisimmen–Boltingen
+(H219)–Reidenbach–Wimmis (N6)–
+(…)–Innertkirchen (H6)–Gadmen–
+Sustenpass–(UR).
+Boltigen (H11)–Jaunpass–(FR).
+Spiez (N8)–Kandersteg.
+Brünigpass (N8)–Hausen–Meiringen
+(H6).
+(NE)–La Cibourg–(JU).
+La Cibourg (H18)–St-Imier–
+Sonceboz–(N16).
 
 Longueur g (D/T)
 en km
 
-4xg
+4×g
 (A/M)
 
 Total km
 pondéré
 
-24,52
-
-2,97
-
-4,99
-
-195,30
-
+23,96
 2,58
 
-2,19
+2,66
+2,33
 
+5,01
 4,33
 
-16,83
+183,99
+17,19
 
-29,15
+28,99
+8,25
+2,68
 
-3,75
+3,01
+3,30
+2,25
 
-4,54
+4,55
+5,38
+4,27
 
-241,72
+219,13
+71,60
+17,46
 
-8,38
+66,46
 
-4,36
+509,37
+1,96
 
-5,45
+29,68
 
-82,20
+2,09
 
-2,79
+4,47
 
-4,16
+194,71
 
-4,38
+64,28
 
-23,80
+3,12
 
-67,41
+8,45
 
-559,85
-2.15
+743,28
 
-30,94
+46,59
 
-2,11
+2,27
 
-4,45
+5,25
 
-202,80
+350,12
 
-66,90
-
-3,28
-
-8,29
-
-773,58
-
-47,13
-
-2,49
-
-5,26
-
-365,24
-
-75,46
+74,12
+10,57
+24,51
 
 2,01
+2,00
+2,14
 
-10,60
+10,45
+12,53
+7,62
 
-951,64
+923,715
+153,66
+239,31
+
+6,62
+4,30
+
+2,00
+2,00
+
+7,47
+8,71
+
+62,69
+46,10
+
+26,02
+
+2,00
+
+6,11
+
+211,12
+
+Nouvelle teneur selon le ch. I de l’O du 19 juin 2015, en vigueur depuis le 1er janv. 2016
+(RO 2015 2271).
 
 725.116.21
 
@@ -1071,27 +1088,9 @@ dans le trafic routier. O
 
 Canton
 
-No de route Tronçon
+N° de route Tronçon
 
-219
-223
-226
-18
-30
-
-Anschluss H 11 Reidenbach–Jaunpass–
-Ktsgr. Freiburg
-Anschluss N 8 Spiez–Kandersteg
-(Autoverlad BLS)
-Anschluss N 8 Brünig–Hüsen–
-Anschluss H 6 Meiringen (Balm)
-Frontière cantonale Neuchâtel
-(La Cibourg)–frontière cantonale Jura
-(Les Rochat)
-Jonction H 18–La Cibourg–St-Imier–
-jonction N 16 Sonceboz
-Part en pour-cent
-
+Part en pour cent
 LU
 
 2
@@ -1100,19 +1099,14 @@ LU
 
 2b
 
-Anschluss N 2 Luzern-Kriens/LuzernSüd–Luzern Pilatusplatz–Meggen–
-Ktsgr. Schwyz
-Anschluss N 2 Luzern-Zentrum–
-Anschluss H 2 Luzern Pilatusplatz
-Ktsgr. Bern–Dürrenbach–Ktsgr. Bern.
-Ktsgr. Bern–(Kröschenbrunnen)–
-Wissenbach–Wiggen–Wohlhusen–
-Werthenstein Langnauerbrücke
-(Anschluss Autostrasse)–Malters–
-Anschluss N 2 Emmen-Süd
-Ktsgr. Schwyz–Greppen–Weggis–
-Vitznau–Ktsgr. Schwyz
-Part en pour-cent
+Luzern-Kriens (N2)–LuzernPilatusplatz (H4)–Meggen–(SZ).
+Luzern-Zentrum (N2)–LuzernPilatusplatz (H2).
+(BE)–Dürrenbach–(BE)–(…)–(BE)–
+Wiggen–Schüpfheim–Wohlhusen–
+Werthenstein–Malters–Emmen-Süd
+(N2).
+(SZ)–Greppen–Weggis–Vitznau–(SZ).
+Part en pour cent
 
 UR
 
@@ -1121,16 +1115,13 @@ UR
 17
 19
 
-Anschluss N 4 Flüelen–Altdorf –
-Anschluss N 2 Erstfeld
-Ktsgr. Bern–Färnigen–Anschluss N 2
-Wassen (Sustenpass)
-Ktsgr. Glarus–Klausenpass–Unterschächen–Anschluss H 2 Altdorf
-Ktsgr. Wallis–Tiefenbach–Anschluss
-N 2 Hospental (Furkapass).
-Anschluss N 2 Andermatt-Nord–Ktsgr.
-Graubünden (Oberalppass)
-Part en pour-cent
+Flüelen (N4)–Altdorf–Erstfeld (N2).
+(BE)–Färnigen–Wassen (N2).
+(GL)–Klausenpass–Unterschächen–
+Altdorf (H2).
+(VS)–Realp–Hospental (N2)–(…)–
+Andermatt-Nord (N2)–(GR).
+Part en pour cent
 
 SZ
 
@@ -1138,122 +1129,101 @@ SZ
 8
 
 388
+2b
+371
 
-Ktsgr. Luzern–Küssnacht –
-Anschluss N 4 Küssnacht
-Ktsgr. St.Gallen–Hurden–
-Anschluss N 3 Pfäffikon.
-Anschluss N 3 Schindellegi–Biberbrugg–Rothenthurm–Sattel–Chaltbach–
-Anschluss N 4 Schwyz
-Ktsgr. Zürich (Samstagern)–Anschluss
-H 8 Schindellegi
+(LU)–Küssnacht–Küssnacht (N4).
+(SG)–Tuggen–(SG)–(…)–
+(SG)–Hurden–Pfäffikon (N3)–(…)–
+Schindellegi (N3)–Biberbrugg–
+Rothenthurm–Sattel–Chaltbach–
+Schwyz (N4).
+(ZH)–Schindellegi (H8).
+Küssnacht (H2)–(LU)–(…)–(LU)–
+Gersau–Brunnen-Nord (N4).
+Goldau (N4)–Steinerberg–Sattel (H8).
+Part en pour cent
+
+OW
+
+374
+
+(NW)–Engelberg.
+Part en pour cent
+
+NW
+
+374
+
+Stans-Süd (N2)–Wolfenschiessen–
+(OW).
+Part en pour cent
+
+GL
+
+17
+
+Näfels (N17)–Glarus–Linthal–(UR).
+Part en pour cent
 
 Longueur g (D/T)
 en km
 
-4xg
+4×g
 (A/M)
+
+286,69
 
 Total km
 pondéré
 
-10,57
+2924,69
+11,24
 
-2,00
+10,44
 
-12,53
+2,88
 
-153,66
+4,32
 
-24,74
+75,12
 
-2,30
+0,30
 
-7,59
-
-244,66
-
-6,69
-
-2,00
-
-7,47
-
-63,35
-
-4,30
-
-2,00
-
-8,71
-
-46,10
-
-26,32
-
-2,00
-
-6,14
-
-214,19
-
-293,06
-
-3 015,22
-11.57
-
-10,76
-
-3,30
-
-4,31
-
-81,95
-
-0,94
-
-6,46
+3,18
 
 4,00
 
-9,78
+2,17
 
-48,76
-
-2,21
-
-5,50
-
-376,22
-
+48,51
 12,19
 
+2,36
 2,00
 
+5,45
 5,64
 
+378,80
 93,04
 
-72,64
+71,43
 
-560,98
-2.15
+549,12
+2,11
 
-8,42
+8,01
+18,40
 
-2,09
-
-4,83
-
-58,22
-
-18,65
-
+2,21
 2,00
 
-15,65
+4,71
+15,69
 
-329,13
+55,37
+325,57
 
 36,59
 
@@ -1263,42 +1233,87 @@ pondéré
 
 530,82
 
-29,18
+29,01
 
 2,00
 
-15,64
+15,65
 
-514,62
+511,96
 
-92,83
+92,00
 
-1 432,79
-5.50
+1423,71
+5,47
 
-6,54
+6,25
 
-2,39
+2,77
 
-5,24
+5,29
 
-49,95
+50,41
 
-31,35
-
-2,57
-
-7,13
-
-304,01
-
+31,81
 2,49
 
-2,30
+2,65
+2,15
 
+7,41
 6,12
 
-20,96
+319,94
+20,59
+
+15,20
+11,47
+
+2,00
+2,00
+
+7,03
+5,25
+
+137,22
+83,15
+
+67,23
+9,30
+
+611,31
+2,35
+2,00
+
+8,53
+
+9,30
+
+10,56
+
+97,90
+0,38
+2,00
+
+4,33
+
+10,56
+36,38
+36,38
+
+97,90
+
+66,81
+66,81
+0,26
+
+2,47
+
+6,61
+
+330,29
+330,29
+1,27
 
 15
 
@@ -1306,56 +1321,19 @@ pondéré
 
 Canton
 
-Travaux publics
-
-No de route Tronçon
-
-2b
-
-371
-
-Anschluss H 2 Küssnacht–Ktsgr.
-Luzern.
-Ktsgr. Luzern–Gersau–Anschluss N 4
-Brunnen-Nord
-Anschluss N 4 Goldau–Anschluss H 8
-Sattel
-Part en pour-cent
-
-OW
-
-374
-
-Ktsgr. Nidwalden–Engelberg
-Part en pour-cent
-
-NW
-
-374
-
-Anschluss N 2 Stans Süd–Wolfenschiessen–Ktsgr. Obwalden
-Part en pour-cent
-
-GL
-
-17
-
-Anschluss N 3 Niederurnen–
-Näfels–Glarus–Linthal–Ktsgr.
-Uri (Klausenpass)
-Part en pour-cent
-
 ZG
+
+Routes et autres voies de transport et communication
+
+N° de route Tronçon
 
 4
 338
 
-Ktsgr. Zürich–Sihlbrugg–Walterswil–
-Anschluss Zimbel N 4a–Baar–
-Neufeld–Stadttunnel Zug
-Anschluss H 4 Sihlbrugg–Ktsgr.
-Zürich
-Part en pour-cent
+(ZH)–Sihlbrugg–Walterswil–Baar
+(N4)–(…)–Baar (N4)–Neufeld–Zug.
+Sihlbrugg (H4) – (ZH).
+Part en pour cent
 
 FR
 
@@ -1365,128 +1343,108 @@ FR
 190
 505
 
-Ktsgr. Bern–Anschluss N 1 Kerzers
+(BE)–Kerzers (N1).
 Rive droite de la Sarine–Pont de la
-Poya–jonction N 12 Fribourg Nord1
-Jonction N 12 Bulle–Charmey–
-Jaun (FR)
-Jonction H 189 La Tour-de-Trême–
-Montbovon–frontière cantonale Vaud
-Jaun (FR)–Ktsgr. Bern (Jaunpass)
-Part en pour-cent
+Poya–Fribourg-Nord (N12).
+Bulle (N12)–Charmey–Jaun.
+La Tour-de-Trême (H189)–Montbovon
+–(VD).
+Jaun–(BE).
+Part en pour cent
+
+SO
+
+2
+5
+5a
+
+Olten (H5)–(AG).
+Egerkingen (N2)–Hägendorf–Olten
+(H2)–(…)–Olten (H2)–Schönenwerd–
+Wöschnau–(AG).
+Solothurn-West (N5)–Kreisel Bielstrasse.
+Part en pour cent
+
+BS
+
+320
+
+Rheinhafen–Neuhausstrasse–BaselKleinhüningen (N2).
+Part en pour cent
+
+BL
+
+2
+18
+
+Liestal (N2)–Sissach (N2)–(…)–
+Sissach (N2)–Umfahrung Sissach.
+(JU)–Liesberg–Laufen–Aesch–Hagnau
+(N2).
+Part en pour cent
+
+SH
+
+13
+332
+15
+
+Schaffhausen-Süd (N4)–(ZH)–(…)–
+(TG)–Stein a. Rhein–(TG).
+(D)–Ramsen–Hemishofen–(TG).
+(D)–Thayngen–Schaffhausen Nord
+(N4).
+Part en pour cent
 
 16
 
 Longueur g (D/T)
 en km
 
-4xg
+8,79
+0,08
+
+3,34
+2,65
+
+4×g
 (A/M)
 
 Total km
 pondéré
 
-15,32
-
-2,02
-
-7,00
-
-138,19
-
-11,63
-
-2,00
-
-5,29
-
-84,77
-
-67,33
-9,30
-
-597,88
-2.29
-2,00
-
-8,53
-
-9,30
-
-10,74
-
-97,90
-0.38
-2,00
-
-4,33
-
-10,74
-
-37,55
-
-97,90
-
-68,06
-68,06
-0.26
-
-2,25
-
-6,53
-
-37,55
-
-329,60
-329,60
-1.26
-
-9,46
-
-5,23
-
-5,75
-
-103,92
-
-0,08
-
-4,18
-
+5,81
 10,61
 
-1,15
+80,43
+1,10
 
-9,54
+8,87
 
-105,08
-0.40
+81,53
+0,31
 
-4,37
+3,12
 
-2,11
+2,0
 
-6,56
+4,92
 
-37,93
+21,60
 
-1,21
+2,24
+24,68
 
-2,54
+2,18
+2,08
 
-8,04
+14,32
+9,15
 
-12,76
+36,96
+277,30
 
-24,82
-
-2,57
-
-7,80
-
-257,25
-
-16,27
+16,28
 4,39
 
 2,00
@@ -1495,13 +1453,98 @@ pondéré
 6,59
 12,71
 
-139,81
+139,88
 64,56
 
-51,06
+50,71
 
-512,31
-1.97
+540,30
+2,08
+
+0,89
+
+4,58
+
+4,01
+
+8,59
+
+20,52
+
+2,90
+
+4,97
+
+161,38
+
+1,69
+
+4,96
+
+15,10
+
+33,95
+
+23,10
+2,32
+
+202,95
+0,78
+2,11
+
+7,08
+
+2,32
+
+21,27
+21,27
+0,08
+
+12,27
+
+3,96
+
+13,54
+
+214,63
+
+28,96
+
+4,15
+
+7,39
+
+334,00
+
+41,22
+
+548,63
+2,11
+
+1,82
+4,72
+
+2,29
+2,00
+
+5,10
+4,58
+
+13,46
+31,01
+
+6,22
+
+3,79
+
+4,62
+
+52,31
+
+12,76
+
+96,78
+0,37
 
 725.116.21
 
@@ -1510,58 +1553,7 @@ dans le trafic routier. O
 
 Canton
 
-SO
-
-No de route Tronçon
-
-2
-5
-5a
-
-Anschluss H 5 Olten–Ktsgr. Aargau
-(Aarburg)
-Anschluss N 2 Egerkingen–Hägendorf–Olten–Schönenwerd–Wöschnau–
-Ktsgr. Aargau
-Westtangente Solothurn (Verbindung
-N 5–abgelöste H 5)2
-Part en pour-cent
-
-BS
-
-320
-
-Rheinhafen–Neuhausstrasse–Anschluss
-N 2 Basel-Kleinhüningen
-Part en pour-cent
-
-BL
-
-2
-18
-
-Anschluss N 2 Liestal–Liestal–
-Anschluss N 2 Sissach–Umfahrung
-Sissach
-Frontière cantonale Jura–Liesberg–
-Laufen–Aesch–Anschluss N 2 Hagnau
-Part en pour-cent
-
-SH
-
-13
-
-332
-15
-
-Anschluss N 4 Schaffhausen-Süd–
-Ktsgr. Zürich.
-Ktsgr. Thurgau (Wagenhausen) –Stein
-a. Rhein–Ktsgr. Thurgau
-Landesgrenze Ramsen–Hemishofen–
-Ktsgr. Thurgau
-Landesgrenze–Thayngen–Anschluss
-N 4 Schaffhausen Nord
-Part en pour-cent
+N° de route Tronçon
 
 AR
 
@@ -1569,359 +1561,198 @@ AR
 8
 447
 448
-
 462
 
-Ktsgr. St. Gallen (Gossau)–Anschluss
-H 8 Herisau
-Ktsgr. St. Gallen (Winkeln)–Herisau–
-Waldstatt–Ktsgr. St. Gallen
-Ktsgr. St. Gallen–Teufen–Anschluss
-H 448 (Gais)
-Ktsgr. St. Gallen–Schwägalp–
-Anschluss H 462 Urnäsch–Ktsgr.
-Appenzell i. Rh.
-Ktsgr. Appenzell i. Rh.–Anschluss
-H 447 (Gais)
-Anschluss H 448 Urnäsch–Anschluss
-H 8 Waldstatt
-Part en pour-cent
-
-Longueur g (D/T)
-en km
-
-4xg
-(A/M)
-
-Total km
-pondéré
-
-0,88
-
-4,31
-
-4,01
-
-7,35
-
-20,85
-
-3,17
-
-4,32
-
-156,12
-
-0
-
-0
-
-0
-
-0
-
-21,74
-
-2,39
-
-163,47
-0.63
-2,00
-
-6,98
-
-2,39
-
-21,46
-21,46
-0.08
-
-13,12
-
-4,11
-
-9,65
-
-180,39
-
-30,85
-
-3,71
-
-7,21
-
-336,95
-
-43,96
-
-517,34
-1.98
-
-2,07
-
-2,67
-
-4,97
-
-15,83
-
-4,72
-
-2,00
-
-4,58
-
-31,01
-
-7,13
-
-2,78
-
-4,59
-
-52,55
-
-13,92
-
-99,39
-0.38
-
-1,36
-
-2,60
-
-5,77
-
-11,35
-
-11,28
-
-2,19
-
-6,46
-
-97,60
-
-11,14
-
-2,04
-
-8,74
-
-120,16
-
-12,94
-
-2,00
-
-8,96
-
-141,76
-
-6,23
-
-2,00
-
-6,88
-
-55,37
-
-42,95
-
-426,23
-1.64
-
-17
-
-725.116.21
-
-Travaux publics
-
-Canton
-
-No de route Tronçon
+(SG)–Herisau (H8).
+(SG)–Herisau–Waldstatt–(SG).
+(SG)–Teufen–Gais (H448).
+(SG)–Schwägalp–Urnäsch (H462)–
+(AI)–(…)–(AI)–Gais (H447).
+Urnäsch (H448)–Waldstatt (H8).
+Part en pour cent
 
 AI
 
 448
 
-Ktsgr. Appenzell a. Rh.–Gonten–
-Appenzell–Ktsgr. Appenzell a. Rh.
-Part en pour-cent
+(AR)–Gonten–Appenzell–(AR).
+Part en pour cent
 
 SG
 
 8
 
+13
 16
-
 17
 470
 433
 447
 448
 
-Anschluss N1 St.Gallen-Winkeln–
-Ktsgr. Appenzell a. Rh. (Herisau).
-Ktsgr. Appenzell a. Rh.–St. Peterzell–
-Anschluss H 16 Lichtensteig.
-Anschluss H 16 Wattwil–Neuhaus–
-Anschluss N3 Zubringer Schmerikon.
-Anschluss Eschenbach–Rapperswil–
-Ktsgr. Schwyz
-Anschluss N 1 Wil–Ktsgr. Thurgau.
-Ktsgr. Thurgau–Bütschwil–
-Lichtensteig–Neu St. Johann–
-Wildhaus–Gams–Buchs–Anschluss
-N 13–Landesgrenze
-Ktsgr. Zürich (Feldbach)–Kempraten–
-Jona–Anschluss H 8 Jona
-Anschluss N 1 Gossau–Ktsgr.
-Appenzell a. Rh.
-Anschluss H 16 Gams–Anschluss
-N 13 Haag–Landesgrenze
-Anschluss N 1 St. GallenKreuzbleiche–Ktsgr.
-Appenzell a. Rh. (Liebegg)
-Anschluss H 16 Neu St. Johann–
-Rietbad–Ktsgr. Appenzell a. Rh.
-(Schwägalp)
-Part en pour-cent
+St. Gallen-Winkeln (N1)–(AR)–(…)–
+(AR)–St. Peterzell–Lichtensteig
+(H16)–(…)–(H16)–Neuhaus–
+Eschenbach–(…)–Reichenburg (N3)–
+(SZ)–(…)–(SZ)–Schmerikon–Jona
+(H8)–Rapperswil–(SZ).
+(TG)–Meggenhus (N1).
+Wil (N1)–(TG)–(…)–(TG)–Bütschwil
+–Lichtensteig–Neu St. Johann–
+Wildhaus–Gams– Buchs–Buchs (N13).
+(ZH)–Kempraten–Jona–Jona (H8).
+Gossau (N1)–(AR).
+Gams (H16)–Haag (N13)–(FL).
+St. Gallen-Kreuzbleiche (N1)–(AR).
+Neu St. Johann (H16)–Rietbad–(AR).
+Part en pour cent
 
 GR
 
 3
-
 19
 27
 28
-
 29
 416
+417
 
-18
-
-Anschluss N 13 Chur Süd–Anschluss
-abgelöste H 3 Chur Rosenhügel–
-Lenzerheide–Tiefencastel–Julierpass–
-Silvaplana–Malojapass–Castasegna–
-Confine nazionale
-Ktsgr. Uri (Oberalppass)–Disentis–
-Flims–Anschluss N 13 Reichenau
-Anschluss H 3 Silvaplana–Punt Muragl
-–Samedan–Zernez–Martina–Landesgrenze
-Klosters (Autoverlad)–Davos–
-Flüelapass–Anschluss H 27 Susch.
-Anschluss H 27 Zernez–Ofenpass–
-Müstair–Landesgrenze
-Anschluss H 27 (Punt Muragl)–Passo
-del Bernina–Poschiavo–Campocologno
-–Confine nazionale
-Anschluss H 19 Disentis–Lukmanierpass–Ktsgr. Tessin
+Chur-Süd (N13)–Lenzerheide–
+Tiefencastel–Julierpass–Silvaplana–
+Malojapass–Castasegna–(I).
+(UR)–Disentis–Flims–Reichenau
+(N13).
+Silvaplana (H3)–Punt Muragl–
+Samedan–Zernez–Martina–(A).
+Klosters–Davos–Flüelapass–Susch
+(H27)–(…)–Zernez (H27)–Ofenpass–
+Müstair–(I).
+Punt Muragl (H27)–Passo del Bernina–
+Poschiavo–Campocologno–(I).
+Disentis (H19)–Lukmanierpass–(TI).
+Thusis-Süd (N13)–Sils i. D–
+Alvaschein–Tiefencastel (H3)–(…)–
+Wiesen–Davos (H28).
+Part en pour cent
 
 Longueur g (D/T)
 en km
 
-13,25
-
-2,00
-
-4xg
+4×g
 (A/M)
 
 Total km
 pondéré
 
-7,00
+1,36
+11,28
+11,14
 
-119,25
+2,43
+2,25
+2,18
+
+5,77
+6,46
+8,74
+
+11,11
+98,30
+120,48
+
+12,94
+6,23
+
+2,00
+2,00
+
+8,96
+6,88
+
+141,76
+55,37
+
+42,95
+13,25
+
+427,02
+1,64
+2,00
+
+7,00
 
 13,25
 
 119,25
-0.46
+119,25
+0,46
 
-44,68
+46,97
+2,60
 
-2,98
+2,68
+4,97
 
-7,15
+7,10
+6,36
 
-452,89
+459,64
+29,50
 
-65,94
-
-2,17
-
-7,21
-
-618,19
-
+65,34
 7,61
-
-3,58
-
-6,90
-
-79,68
-
-3,89
-
-2,86
-
-4,93
-
-30,29
-
-4,44
-
-2,00
-
-4,84
-
-30,36
-
-2,56
-
-2,11
-
-5,89
-
-20,45
-
+3,36
+3,97
+2,29
 10,61
 
+2,22
+2,93
+2,52
+2,00
+2,20
 2,00
 
+7,20
+6,90
+5,03
+4,38
+6,03
 8,87
 
+615,71
+74,78
+25,33
+25,36
+18,82
 115,25
 
-139,71
+142,74
 
-1 347,11
-5.17
+1364,39
+5,24
 
-105,33
+106,36
 
-2,00
+2,01
 
-13,17
+13,24
 
-1598,01
+1622,14
 
-71,85
+71,71
 
-2,00
+2,01
 
-11,70
+11,69
 
-984,40
+982,07
 
-89,39
+88,34
 
-2,03
+2,05
 
-14,06
+14,05
 
 1438,73
 
@@ -1934,64 +1765,59 @@ pondéré
 1275,44
 
 49,62
-
-2,01
-
-12,84
-
-736,75
-
 19,96
 
 2,00
+2,00
 
+12,84
 16,05
 
+736,48
 360,38
+
+44,83
+
+2,00
+
+14,37
+
+455,12
+
+733,68
+7132,06
+27,42
+
+17
 
 725.116.21
 
-Utilisation de l’impôt sur les huiles minérales à affectation obligatoire
-dans le trafic routier. O
-
 Canton
 
-No de route Tronçon
-
-417
-
-Anschluss N 13 Thusis-Süd–Sils i. D–
-Alvaschein–Anschluss H 3 Tiefencastel (Schinstrasse).
-Anschluss H 3 Tiefencastel–Wiesen–
-Anschluss H 28 Davos (Landwasserstrasse)
-Part en pour-cent
-
 AG
+
+Routes et autres voies de transport et communication
+
+N° de route Tronçon
 
 1
 2
 5
 7
-
 24
 295
 
-Ktsgr. Bern–Murgenthal–Anschluss
-N 1 Rothrist
-Ktsgr. Solothurn–Aarburg–Anschluss
-N 1 Rothrist
-Ktsgr. Solothurn (Wöschnau)–Aarau–
-Brugg–Untersiggenthal (Stilli)–
-Döttingen–Landesgrenze Koblenz
-Anschluss N 3 Eiken–Laufenburg–
-Anschluss H 5 Koblenz. Anschluss H 5
-Koblenz–Zurzach–Kaiserstuhl–Ktsgr.
-Zürich
-Anschluss N 1 Aarau-West–Unterentfelden–Anschluss H 5 Aarau
-Abzweigung H 5 Station Siggenthal–
-Untersiggenthal–Baden–Anschluss N 1
-Neuenhof
-Part en pour-cent
+(BE)–Murgenthal–Rothrist (N1).
+(SO)–Aarburg–Rothrist (N1).
+(SO)–Aarau–Rohr–Aarau-Ost (N1)–
+Brugg–Untersiggenthal–Döttingen–
+(D).
+Eiken (N3)–Laufenburg–Koblenz (H5)
+–(…)–Koblenz (H5)–Zurzach–Kaiserstuhl–(ZH).
+Aarau-West (N1)–Unterentfelden–
+Aarau (H5).
+Station Siggenthal (H5)–Untersiggenthal–Baden–Neuenhof (N1).
+Part en pour cent
 
 TG
 
@@ -2002,207 +1828,208 @@ TG
 332
 474
 
-Ktsgr. Zürich–Neuparadies–Diessenhofen–Rheinklingen–Wagenhausen–
-Ktsgr. Schaffhausen.
-Ktsgr. Schaffhausen–Eschenz–Steckborn–
-Kreuzlingen–Romanshorn–Anschluss N 1
-Zubringer Wiedehorn
-Anschluss N 7 Grüneck–Weinfelden–
-Sulgen–Anschluss H 474 Amriswil
-Ktsgr. St.Gallen (Wil)–Rickenbach–
-Ktsgr. St. Gallen
-Ktsgr. Schaffhausen (Hemishofen)–
-Anschluss H 13 Wagenhausen
-Anschluss H 14 Amriswil–Anschluss
-N 1 Zubringer Arbon-West
-Part en pour-cent
+(ZH)–Neuparadies–Diessenhofen–
+Rheinklingen–Wagenhausen–(SH)–
+(…) –(SH)–Eschenz–Steckborn–Kreuzlingen–Romanshorn–Arbon-West–(SG).
+Grüneck (N7)–Weinfelden–Sulgen–
+Amriswil (H474).
+(SG)–Rickenbach–(SG).
+(SH)–Wagenhausen (H13).
+Amriswil (H14)–Arbon-West (H13).
+Part en pour cent
 
 TI
 
 13
 394
 398
-
-Biforcazione H 405/406 (Bivio di
-Quartino)–Locarno–Brissago–Confine
-nazionale Valmara
-Confine nazionale Gaggiolo–Stabio Est
-Confine nazionale Ponte Tresa–
-raccordo H 399 Agno
-
-Longueur g (D/T)
-en km
-
-45,06
-
-2,00
-
-4xg
-(A/M)
-
-Total km
-pondéré
-
-14,36
-
-736,99
-
-455,51
-
-7 130,71
-27.35
-
-8,05
-
-2,46
-
-4,18
-
-53,38
-
-3,63
-
-4,61
-
-4,53
-
-33,15
-
-38,63
-
-3,32
-
-4,81
-
-313,82
-
-40,10
-
-2,02
-
-5,21
-
-289,71
-
-6,63
-
-3,97
-
-4,43
-
-55,75
-
-10,82
-
-3,07
-
-4,82
-
-85,36
-
-107,85
-
-831,17
-3.19
-
-63,86
-
-2,05
-
-4,17
-
-397,04
-
-25,08
-
-2,43
-
-4,11
-
-164,12
-
-0,59
-
-4,18
-
-7,29
-
-6,78
-
-0,94
-
-2,00
-
-7,21
-
-8,61
-
-7,96
-
-2,00
-
-4,27
-
-49,96
-
-98,43
-
-626,51
-2.40
-
-22,03
-3,20
-
-3,87
-2,54
-
-13,14
-4,07
-
-374,79
-21,11
-
-4,88
-
-4,89
-
-5,69
-
-51,64
-
-19
-
-725.116.21
-
-Canton
-
-Travaux publics
-
-No de route Tronçon
-
 399
 405
 406
 416
 560
 
-Raccordo H 398 Agno–raccordo N 2
-Lugano Nord–Lugano (Cassarate)3
-Confine nazionale–Dirinella–Gerra–
-Gambarogno–raccordo H 13/406
-(Bivio di Quartino)
-Biforcazione H 13/405 (Bivio di
-Quartino)–Cadenazzo–raccordo N 2
-Bellinzona Sud
-Confine cantonale coi Grigioni–
-Passo del Lucomagno–Olivone–
-raccordo N 2 Biasca
-Confine nazionale–Camedo–Intragna–
-Tegna–raccordo H 13 Locarno
-(Centovalli)
-Part en pour-cent
+Bivio di Quartino (H405/406)–
+Locarno –Brissago–(I).
+(I)–Stabio Est.
+(I)–Agno (H399).
+Agno (H398)–Lugano Nord (N2)–
+(…)–Lugano Nord (N2)–Lugano
+(Cassarate).
+(I)–Dirinella–Gerra–Gambarogno–
+Bivio di Quartino (H13/406).
+Bivio di Quartino (H13/405)–
+Cadenazzo–Bellinzona Sud (N2).
+(GR)–Passo del Lucomagno–Olivone–
+Biasca (N2).
+(I)–Camedo–Intragna–Tegna–Ascona
+(N13).
+Part en pour cent
+
+18
+
+Longueur g (D/T)
+en km
+
+4×g
+(A/M)
+
+Total km
+pondéré
+
+7,83
+3,46
+
+2,42
+4,39
+
+4,18
+11,68
+
+51,67
+55,59
+
+38,63
+
+3,35
+
+4,81
+
+314,94
+
+39,92
+
+2,07
+
+5,21
+
+290,67
+
+6,35
+
+3,79
+
+4,45
+
+52,34
+
+10,02
+
+3,01
+
+4,88
+
+79,04
+
+106,20
+
+844,24
+3,25
+
+68,05
+
+2,24
+
+4,29
+
+444,14
+
+24,24
+0,59
+0,94
+7,96
+
+2,67
+3,99
+2,00
+2,44
+
+4,11
+7,29
+7,21
+4,27
+
+164,34
+6,67
+8,61
+53,42
+
+101,78
+
+677,19
+2,60
+
+22,03
+3,04
+4,88
+
+3,68
+3,43
+4,59
+
+13,14
+4,07
+5,69
+
+370,56
+22,78
+50,17
+
+7,31
+
+3,20
+
+11,57
+
+107,86
+
+12,48
+
+2,00
+
+6,22
+
+102,62
+
+7,61
+
+5,01
+
+4,02
+
+68,74
+
+41,06
+
+2,00
+
+9,72
+
+481,43
+
+18,37
+
+2,12
+
+8,74
+
+199,64
+
+116,78
+
+1403,81
+5,40
+
+725.116.21
+
+Utilisation de l’impôt sur les huiles minérales à affectation obligatoire
+dans le trafic routier. O
+
+Canton
 
 VD
+
+N° de route Tronçon
 
 1
 11
@@ -2210,21 +2037,20 @@ VD
 144
 190
 123
+181
 
-Jonction N 9 Lausanne-Vennes–
-Payerne–jonction N 1 Payerne
-Jonction N 9 Aigle–Le Sépey–Col des
-Mosses–Château-d’Oex–Rougemont–
-frontière cantonale Berne
-Frontière cantonale Valais (St-Triphon)
-–jonction N 9 St-Triphon
-Jonction N 9 Villeneuve–Noville–
-Chessel–frontière cantonale Valais
-Frontière cantonale Fribourg–
-Rossinière–jonction H 11 Châteaud’Oex
-Jonction N 1 Nyon–St-Cergue–
-La Cure–frontière nationale
-Part en pour-cent
+Lausanne-Vennes (N9)–Payerne
+(H181).
+Aigle (N9)–Le Sépey–Col des Mosses–
+Château-d’Oex–Rougemont–(BE).
+(VS)–St-Triphon (N9).
+Villeneuve (N9)–(VS).
+(FR)–Rossinière–Château-d’Oex
+(H11).
+Nyon (N1)–St-Cergue–
+La Cure–(F).
+Payerne (H1)–Payerne (N1).
+Part en pour cent
 
 VS
 
@@ -2237,115 +2063,88 @@ VS
 203
 206a
 212
+213
+509
 
+(BE)–Gletsch (H19).
+Brig-Glis (N9)–Fiesch–Münster–
+Gletsch–(UR).
+(F)–Bouveret–Les Evouettes (H144)–
+(…)–Monthey (H201)–(VD)–(…)–
+Martigny-Expo (N9)–Sembrancher–
+Orsières–Col du Grand-St-Bernard–
+(F).
+(VD)–Les Evouettes (H21).
+Pas de Morgins (F)–Monthey (H21).
+Martigny (H21)–La Forclaz–Trient–
+(F).
+Sion Est (N9)–La Muraz.
+Visp-West (N9)–Stalden–Saas Grund.
+Stalden (H212)–Täsch.
+Gampel (N9)–Goppenstein.
+Part en pour cent
+
+NE
+
+10
+18
 20
 
-Ktsgr. Bern (Grimselpass)–Anschluss
-H 19 Gletsch
-Anschluss N 9 Brig–Münster (Goms)–
-Gletsch–Ktsgr. Uri (Furkapass)
-Frontière nationale St-Gingolph–
-Bouveret–jonction H 144.
-Jonction H 201 Monthey–frontière
-cantonale Vaud (St-Triphon).
-Jonction N 9 Martigny–Sembrancher–
-Orsières–Col du Grand-St-Bernard–
-frontière nationale.
-Frontière cantonale Vaud–Jonction
-H 21
-Frontière nationale (Col de Morgins)–
-jonction H 21 Monthey
-Jonction H 21 Martigny–La Forclaz–
-Trient–frontière nationale
-Déviation Sion Est–La Muraz
-Anschluss N 9 Visp-West–
-Stalden/Illas–Saas Grund
+(F)–Les Verrières–Fleurier–Rochefort–
+Neuchâtel-Vauseyon (H20)–(…)–
+Thielle (N5)–(BE).
+La Chaux-de-Fonds (N20)–(BE).
+(F)–Col des Roches–Le Locle–La Chauxde-Fonds–Neuchâtel-Vauseyon (H20)
+Part en pour cent
+
+GE
+
+101
+105
+106
+111
+
+(F)–Meyrin (N1)–(…)–Meyrin (N1)–
+Genève-Cornavin (H105/106).
+Genève-Cornavin (H101/106)–Vésenaz
+–La Pallanterie–Maisons Neuves–(F).
+Genève-Cornavin (H101/105)–Aéroport (N1)–(…)–Aéroport (N1)–(F).
+La Praille (N1)–Carouge–Pont d’Arve–
+Florissant–Thônex–(F).
+Part en pour cent
 
 Longueur g (D/T)
 en km
 
-4xg
+4×g
 (A/M)
 
 Total km
 pondéré
 
-4,72
+38,08
 
-3,16
+2,21
 
-4,86
+5,35
 
-37,87
+287,78
 
-12,48
+44,27
+0,25
+4,64
 
-2,00
+2,02
+3,83
+2,06
 
-6,22
+11,03
+8,28
+7,16
 
-102,67
-
-8,00
-
-5,27
-
-4,11
-
-75,04
-
-41,55
-
-2,00
-
-9,73
-
-487,18
-
-18,37
-
-2,12
-
-8,74
-
-199,62
-
-115,23
-
-1 349,91
-5.18
-
-42,71
-
-2,09
-
-5,44
-
-321,71
-
-44,46
-
-2,04
-
-11,00
-
-579,58
-
-0,54
-
-3,71
-
-5,96
-
-5,21
-
-6,72
-
-2,18
-
-4,06
-
-41,98
+577,50
+2,99
+42,74
 
 8,92
 
@@ -2355,18 +2154,22 @@ pondéré
 
 98,14
 
-19,25
+19,13
+4,08
 
-2,01
+2,00
+2,06
 
-8,20
+8,21
+5,99
 
-196,59
+195,21
+32,81
 
-122,60
+119,35
 
-1 243,21
-4.77
+1237,17
+4,76
 
 6,02
 
@@ -2376,258 +2179,181 @@ pondéré
 
 110,87
 
-59,64
+51,92
 
 2,00
 
-12,75
+12,07
 
-879,75
+737,06
 
-55.97
+53,21
+0,32
+18,37
 
-2.03
-
-11.57
-
-761.44
-
-0,13
-
+2,13
 2,00
+2,14
 
-11,20
+11,87
+20,46
+10,64
 
-1,71
-
-18.37
-
-2.07
-
-10.62
-
-233.12
+744,97
+7,18
+234,68
 
 21,54
-3,80
+3,41
+19,14
+21,18
+10,38
 
 2,00
-2,71
+2,14
+2,00
+2,00
+2,01
 
 13,26
-11,76
+12,25
+13,01
+13,53
+14,60
 
 328,77
-55,00
+49,09
+287,29
+328,96
+172,32
 
-24,04
+211,70
 
-2,00
+3134,58
+12,05
 
-14,20
+39,23
+6,78
 
-389,37
+2,07
+2,06
+
+7,80
+8,98
+
+387,10
+74,85
+
+27,11
+
+3,89
+
+13,42
+
+469,03
+
+73,12
+
+930,97
+3,58
+
+7,45
+
+5,73
+
+6,03
+
+87,68
+
+11,72
+
+3,91
+
+5,40
+
+109,13
+
+5,47
+
+3,12
+
+6,17
+
+50,79
+
+7,62
+
+3,36
+
+5,63
+
+32,26
+
+68,55
+316,15
+1,22
+
+19
 
 725.116.21
 
-Utilisation de l’impôt sur les huiles minérales à affectation obligatoire
-dans le trafic routier. O
+Routes et autres voies de transport et communication
 
 Canton
 
-No de route Tronçon
-
-213
-509
-
-Anschluss H 212 (Stalden/Illas)–Täsch
-Anschluss N 9 Gampel–Goppenstein
-(Autoverlad)
-Part en pour-cent
-
-NE
-
-10
-
-18
-20
-
-Frontière nationale–Les Verrières–
-Fleurier–Rochefort–jonction H 20
-Neuchâtel-Vauseyon.
-Jonction N 5 Thielle–frontière
-cantonale Berne
-Jonction H 20 La Chaux-de-Fonds–
-frontière cantonale Berne (La Cibourg)
-Frontière nationale–Col des Roches–
-Le Locle–La Chaux-de-Fonds–Vue des
-Alpes–jonction N 5 Neuchâtel-Centre.
-Part en pour-cent
-
-GE
-
-101
-105
-106
-111
-
-Frontière nationale–Meyrin–jonction
-H 105/106 Genève-Cornavin
-Jonction H 101/106 Genève-Cornavin–
-Vésenaz–La Pallanterie–Maisons
-Neuves–frontière nationale
-Jonction H 101/105 Genève-Cornavin–
-Grand-Saconnex–frontière nationale
-Jonction N 1a la Praille (Plan-lesOuates)–Carouge–Pont d’Arve–
-Florissant–Thônex–frontière nationale
-Part en pour-cent
+N° de route Tronçon
 
 JU
 
 18
 
-Frontière cantonale Berne (Les Rochat)
-–Saignelégier–jonction N 16 Glovelier.
-Jonction N 16 Delémont-Est–
-Soyhières–frontière cantonale Bâle
-Campagne
-Part en pour-cent
+(BE)–Saignelégier–Glovelier (N16)–
+(…)–Delémont-Est (N16)–Soyhières–
+(BL).
+Part en pour cent
 
 CH
-1
-2
-3
+
+20
 
 Total
 
 Longueur g (D/T)
 en km
 
-4xg
+42,90
+
+2,07
+
+4×g
 (A/M)
 
 Total km
 pondéré
 
-21,09
+7,76
 
-2,00
+421,70
 
-12,38
+42,90
 
-303,35
+421,70
+1,62
 
-10,91
+2237,17
 
-2,00
+26 013,17
 
-14,71
-
-182,23
-
-221,50
-
-3 245,61
-12.45
-
-39,78
-
-2,06
-
-7,40
-
-376,27
-
-6,78
-
-2,00
-
-8,98
-
-74,44
-
-28,10
-
-3,44
-
-13,52
-
-476,38
-
-74,65
-
-927,10
-3.56
-
-7,75
-
-6,00
-
-4,77
-
-83,54
-
-11,72
-
-4,01
-
-4,57
-
-100,57
-
-5,91
-
-3,84
-
-6,21
-
-59,38
-
-7,64
-
-3,88
-
-5,62
-
-72,66
-
-33,02
-
-43,47
-
-316,15
-1.21
-
-2,02
-
-7,72
-
-423,51
-
-43,47
-
-423,51
-1.62
-
-2261,64
-
-26 067,77
-
-Le tronçon Rive droite de la Sarine–Pont de la Poya n’est pas encore en service
-Le tronçon entier n’est pas encore en service
-Le tronçon Lugano Nord–Lugano (Cassarate) n’est pas encore en service
-
-21
+Utilisation de l’impôt sur les huiles minérales à affectation obligatoire
+dans le trafic routier. O
 
 725.116.21
-
-Travaux publics
 
 Annexe 3
 (art. 18)
 
-Cantons dotés de routes principales dans les régions
-de montagne et les régions périphériques
+Cantons dotés de routes principales dans les régions de
+montagne et les régions périphériques
 Canton
 
 Uri
@@ -2644,12 +2370,11 @@ Valais
 Neuchâtel
 Jura
 
-22
-
-Utilisation de l’impôt sur les huiles minérales à affectation obligatoire
-dans le trafic routier. O
+21
 
 725.116.21
+
+Routes et autres voies de transport et communication
 
 Annexe 4
 (art. 19)
@@ -2657,9 +2382,11 @@ Annexe 4
 Agglomérations et villes isolées
 Wetzikon–Pfäffikon (ZH)
 Communes: Bäretswil, Hinwil, Wetzikon (ZH), Hittnau, Pfäffikon
+
 Winterthur
 Communes: Henggart, Dättlikon, Dinhard, Elsau, Hettlingen, Neftenbach, Pfungen,
 Rickenbach (ZH), Seuzach, Wiesendangen, Winterthur, Zell (ZH)
+
 Zürich
 Communes: Aeugst am Albis, Affoltern am Albis, Bonstetten, Hedingen, Knonau,
 Mettmenstetten, Obfelden, Ottenbach, Stallikon, Wettswil am Albis, Bachenbülach,
@@ -2677,68 +2404,82 @@ Uitikon, Unterengstringen, Urdorf, Weiningen (ZH), Zürich, Feusisberg, Freienba
 Spreitenbach, Würenlos, Ehrendingen, Arni (AG), Berikon, Bremgarten (AG),
 Eggenwil, Fischbach-Göslikon, Hermetschwil-Staffeln, Jonen, Oberlunkhofen,
 Oberwil-Lieli, Rudolfstetten-Friedlisberg, Unterlunkhofen, Widen, Zufikon, Islisberg, Rottenschwil, Kaiserstuhl
+
 Bern
 Communes: Meikirch, Schüpfen, Bern, Bolligen, Bremgarten bei Bern, Kirchlindach, Köniz, Muri bei Bern, Stettlen, Vechigen, Wohlen bei Bern, Zollikofen, Ittigen, Ostermundigen, Bäriswil, Diemerswil, Fraubrunnen, Grafenried, Jegenstorf,
 Mattstetten, Moosseedorf, Münchenbuchsee, Schalunen, Urtenen-Schönbühl,
 Grosshöchstetten, Konolfingen, Münsingen, Rubigen, Worb, Allmendingen, Trimstein, Wichtrach, Frauenkappelen, Laupen, Neuenegg, Belp, Kaufdorf, Kehrsatz,
 Toffen, Bösingen, Schmitten (FR), Wünnewil-Flamatt
 
-23
-
-725.116.21
-
-Travaux publics
-
-Biel/Bienne
-Communes: Biel/Bienne, Evilard, Busswil bei Büren, Pieterlen, Plagne, Vauffelin,
-Aegerten, Bellmund, Brügg, Ipsach, Mörigen, Nidau, Orpund, Port, Safnern, Scheuren, Schwadernau, Studen (BE), Sutz-Lattrigen, Tüscherz-Alfermée, Worben
-Burgdorf
-Communes: Aefligen, Burgdorf, Kirchberg (BE), Lyssach, Oberburg, RüdtligenAlchenflüh
-Interlaken
-Communes: Bönigen, Gsteigwiler, Interlaken, Matten bei Interlaken, Ringgenberg
-(BE), Unterseen, Wilderswil
-Thun
-Communes: Spiez, Seftigen, Uttigen, Heimberg, Hilterfingen, Oberhofen am Thunersee, Steffisburg, Thierachern, Thun, Uetendorf
-Luzern
-Communes: Emmen, Rothenburg, Adligenswil, Buchrain, Dierikon, Ebikon, Gisikon, Honau, Horw, Kriens, Littau, Luzern, Meggen, Root, Udligenswil, Küssnacht
-(SZ), Hergiswil (NW)
-Lachen
-Communes: Altendorf, Galgenen, Lachen, Reichenburg, Schübelbach, Tuggen,
-Wangen (SZ)
-Schwyz
-Communes: Ingenbohl, Schwyz, Steinen
-Stans
-Communes: Beckenried, Buochs, Ennetbürgen, Ennetmoos, Oberdorf (NW), Stans,
-Stansstad
-Zug
-Communes: Baar, Cham, Hünenberg, Neuheim, Oberägeri, Risch, Steinhausen,
-Unterägeri, Walchwil, Zug
-Bulle
-Communes: Bulle, Echarlens, Marsens, Morlon, Le Pâquier (FR), Riaz, Vuadens
-Fribourg
-Communes: Arconciel, Avry, Belfaux, Corminboeuf, Corpataux-Magnedens, Cottens (FR), Ependes (FR), Farvagny, Ferpicloz, Fribourg, Givisiez, Granges-Paccot,
-Grolley, Marly, Matran, Neyruz (FR), Le Mouret, Rossens (FR), Senèdes, Villars-
-
-24
+22
 
 Utilisation de l’impôt sur les huiles minérales à affectation obligatoire
 dans le trafic routier. O
 
 725.116.21
 
-sur-Glâne, Villarsel-sur-Marly, Hauterive (FR), La Brillaz, La Sonnaz, Courtepin,
-Misery-Courtion, Düdingen, Giffers, Tafers, Tentlingen
+Biel/Bienne
+Communes: Biel/Bienne, Evilard, Busswil bei Büren, Pieterlen, Plagne, Vauffelin,
+Aegerten, Bellmund, Brügg, Ipsach, Mörigen, Nidau, Orpund, Port, Safnern, Scheuren, Schwadernau, Studen (BE), Sutz-Lattrigen, Tüscherz-Alfermée, Worben
+
+Burgdorf
+Communes: Aefligen, Burgdorf, Kirchberg (BE), Lyssach, Oberburg, RüdtligenAlchenflüh
+
+Interlaken
+Communes: Bönigen, Gsteigwiler, Interlaken, Matten bei Interlaken, Ringgenberg
+(BE), Unterseen, Wilderswil
+
+Thun
+Communes: Spiez, Seftigen, Uttigen, Heimberg, Hilterfingen, Oberhofen am Thunersee, Steffisburg, Thierachern, Thun, Uetendorf
+
+Luzern
+Communes: Emmen, Rothenburg, Adligenswil, Buchrain, Dierikon, Ebikon, Gisikon, Honau, Horw, Kriens, Littau, Luzern, Meggen, Root, Udligenswil, Küssnacht
+(SZ), Hergiswil (NW)
+
+Lachen
+Communes: Altendorf, Galgenen, Lachen, Reichenburg, Schübelbach, Tuggen,
+Wangen (SZ)
+
+Schwyz
+Communes: Ingenbohl, Schwyz, Steinen
+
+Stans
+Communes: Beckenried, Buochs, Ennetbürgen, Ennetmoos, Oberdorf (NW), Stans,
+Stansstad
+
+Zug
+Communes: Baar, Cham, Hünenberg, Neuheim, Oberägeri, Risch, Steinhausen,
+Unterägeri, Walchwil, Zug
+
+Bulle
+Communes: Bulle, Echarlens, Marsens, Morlon, Le Pâquier (FR), Riaz, Vuadens
+
+Fribourg
+Communes: Arconciel, Avry, Belfaux, Corminboeuf, Corpataux-Magnedens,
+Cottens (FR), Ependes (FR), Farvagny, Ferpicloz, Fribourg, Givisiez, GrangesPaccot, Grolley, Marly, Matran, Neyruz (FR), Le Mouret, Rossens (FR), Senèdes,
+23
+
+725.116.21
+
+Routes et autres voies de transport et communication
+
+Villars-sur-Glâne, Villarsel-sur-Marly, Hauterive (FR), La Brillaz, La Sonnaz,
+Courtepin, Misery-Courtion, Düdingen, Giffers, Tafers, Tentlingen
+
 Grenchen
 Communes: Lengnau (BE), Bettlach, Grenchen
+
 Olten–Zofingen
 Communes: Egerkingen, Härkingen, Neuendorf, Niederbuchsiten, Oberbuchsiten,
 Lostorf, Obergösgen, Trimbach, Winznau, Boningen, Däniken, Dulliken, Gunzgen,
 Hägendorf, Kappel (SO), Olten, Rickenbach (SO), Starrkirch-Will, Wangen bei
 Olten, Aarburg, Brittnau, Oftringen, Rothrist, Strengelbach, Zofingen
+
 Solothurn
 Communes: Zielebach, Biberist, Derendingen, Gerlafingen, Halten, Horriwil,
 Kriegstetten, Lohn-Ammannsegg, Luterbach, Obergerlafingen, Oekingen, Recherswil, Subingen, Zuchwil, Balm bei Günsberg, Bellach, Feldbrunnen-St. Niklaus,
 Hubersdorf, Langendorf, Lommiswil, Oberdorf (SO), Riedholz, Rüttenen, Solothurn
+
 Basel
 Communes: Bättwil, Büren (SO), Dornach, Gempen, Hochwald, Hofstetten-Flüh,
 Nuglar-St. Pantaleon, Rodersdorf, Witterswil, Breitenbach, Himmelried, Basel,
@@ -2755,77 +2496,95 @@ Schliengen, Kandern, Bad Bellingen, Steinen, Schopfheim, Efringen-Kirchen,
 Hasel, Wittlingen, Lörrach, Maulburg, Schallbach, Wittlingen, Rümmingen,
 Fischingen, Binzen, Eimeldingen, Weil am Rhein, Rheinfelden (Baden), Inzlingen,
 Grenzach-Wyhlen, Kembs
+
 Schaffhausen
-Communes: Dachsen, Feuerthalen, Flurlingen, Laufen-Uhwiesen, Löhningen, Büttenhardt, Dörflingen, Lohn (SH), Stetten (SH), Thayngen, Beringen, Neuhausen am
-Rheinfall, Schaffhausen
-25
-
-725.116.21
-
-Travaux publics
-
+Communes: Dachsen, Feuerthalen, Flurlingen, Laufen-Uhwiesen, Löhningen,
+Büttenhardt, Dörflingen, Lohn (SH), Stetten (SH), Thayngen, Beringen, Neuhausen
+am Rheinfall, Schaffhausen
 Commune étrangère: Büsingen am Hochrhein
-St. Gallen
-Communes: Herisau, Waldstatt, Speicher, Teufen (AR), St. Gallen, Wittenbach,
-Mörschwil, Flawil, Andwil (SG), Gaiserwald, Gossau (SG)
-Heerbrugg
-Communes: Au (SG), Balgach, Berneck, Diepoldsau, St. Margrethen, Widnau,
-Altstätten, Eichberg, Marbach (SG), Rebstein
-Communes étrangères: Lustenau, Schwarzach, Dornbirn, Hohenems, Altach, Mäder,
-Götzis, Koblach, Höchst
-Buchs (SG)
-Communes: Buchs (SG), Grabs, Sevelen
-Communes étrangères: Vaduz, Triesen, Balzers, Triesenberg, Schaan, Eschen,
-Mauren, Gamprin, Ruggell, Schellenberg
-Rapperswil-Jona–Rüti
-Communes: Dürnten, Rüti (ZH), Eschenbach (SG), Rapperswil-Jona
-Wil (SG)
-Communes: Oberuzwil, Uzwil, Bronschhofen, Oberbüren, Wil (SG), Zuzwil (SG),
-Eschlikon, Münchwilen (TG), Rickenbach (TG), Sirnach, Wilen (TG)
-St. Moritz
-Communes: Bever, Celerina/Schlarigna, Pontresina, La Punt-Chamues-ch, Samedan,
-St. Moritz, Sils im Engadin/Segl, Silvaplana
-Chur
-Communes: Bonaduz, Domat/Ems, Rhäzüns, Felsberg, Tamins, Trin, Chur, Malix,
-Haldenstein, Igis, Mastrils, Trimmis, Untervaz, Zizers, Malans
-Aarau
-Communes: Niedergösgen, Erlinsbach (SO), Eppenberg-Wöschnau, Gretzenbach,
-Schönenwerd, Aarau, Biberstein, Buchs (AG), Erlinsbach (AG), Gränichen,
-Hirschthal, Küttigen, Muhen, Oberentfelden, Rohr (AG), Suhr, Unterentfelden,
-Schöftland
-Baden–Brugg
-Communes: Baden, Birmenstorf (AG), Ennetbaden, Fislisbach, Freienwil, Gebenstorf, Mellingen, Niederrohrdorf, Oberrohrdorf, Obersiggenthal, Turgi, Untersiggenthal, Wettingen, Würenlingen, Birr, Birrhard, Brugg, Hausen (AG), Lupfig, Mülligen, Riniken, Umiken, Windisch
-
-26
+24
 
 Utilisation de l’impôt sur les huiles minérales à affectation obligatoire
 dans le trafic routier. O
 
 725.116.21
 
+St. Gallen
+Communes: Herisau, Waldstatt, Speicher, Teufen (AR), St. Gallen, Wittenbach,
+Mörschwil, Flawil, Andwil (SG), Gaiserwald, Gossau (SG)
+
+Heerbrugg
+Communes: Au (SG), Balgach, Berneck, Diepoldsau, St. Margrethen, Widnau,
+Altstätten, Eichberg, Marbach (SG), Rebstein
+Communes étrangères: Lustenau, Schwarzach, Dornbirn, Hohenems, Altach, Mäder,
+Götzis, Koblach, Höchst
+
+Buchs (SG)
+Communes: Buchs (SG), Grabs, Sevelen
+Communes étrangères: Vaduz, Triesen, Balzers, Triesenberg, Schaan, Eschen,
+Mauren, Gamprin, Ruggell, Schellenberg
+
+Rapperswil-Jona–Rüti
+Communes: Dürnten, Rüti (ZH), Eschenbach (SG), Rapperswil-Jona
+
+Wil (SG)
+Communes: Oberuzwil, Uzwil, Bronschhofen, Oberbüren, Wil (SG), Zuzwil (SG),
+Eschlikon, Münchwilen (TG), Rickenbach (TG), Sirnach, Wilen (TG)
+
+St. Moritz
+Communes: Bever, Celerina/Schlarigna, Pontresina, La Punt-Chamues-ch, Samedan,
+St. Moritz, Sils im Engadin/Segl, Silvaplana
+
+Chur
+Communes: Bonaduz, Domat/Ems, Rhäzüns, Felsberg, Tamins, Trin, Chur, Malix,
+Haldenstein, Igis, Mastrils, Trimmis, Untervaz, Zizers, Malans
+
+Aarau
+Communes: Niedergösgen, Erlinsbach (SO), Eppenberg-Wöschnau, Gretzenbach,
+Schönenwerd, Aarau, Biberstein, Buchs (AG), Erlinsbach (AG), Gränichen,
+Hirschthal, Küttigen, Muhen, Oberentfelden, Rohr (AG), Suhr, Unterentfelden,
+Schöftland
+
+Baden–Brugg
+Communes: Baden, Birmenstorf (AG), Ennetbaden, Fislisbach, Freienwil, Gebenstorf, Mellingen, Niederrohrdorf, Oberrohrdorf, Obersiggenthal, Turgi, Untersiggenthal, Wettingen, Würenlingen, Birr, Birrhard, Brugg, Hausen (AG), Lupfig, Mülligen, Riniken, Umiken, Windisch
+
+25
+
+725.116.21
+
+Routes et autres voies de transport et communication
+
 Wohlen (AG)
 Communes: Villmergen, Wohlen (AG), Waltenschwil
+
 Lenzburg
 Communes: Hunzenschwil, Lenzburg, Möriken-Wildegg, Niederlenz, Rupperswil,
 Schafisheim, Staufen
+
 Arbon–Rorschach
 Communes: Lutzenberg, Goldach, Rorschach, Rorschacherberg, Steinach, Tübach,
 Rheineck, Thal, Arbon, Horn, Roggwil (TG)
 Commune étrangère: Gaissau
+
 Amriswil–Romanshorn
 Communes: Hefenhofen, Romanshorn, Salmsach, Uttwil, Amriswil
+
 Frauenfeld
 Communes: Felben-Wellhausen, Frauenfeld, Gachnang
+
 Kreuzlingen
 Communes: Bottighofen, Gottlieben, Kreuzlingen, Münsterlingen, Tägerwilen
 Communes étrangères: Konstanz, Allensbach
+
 Bellinzona
 Communes: Arbedo-Castione, Bellinzona, Cadenazzo, Camorino, Giubiasco, Gnosca,
 Gorduno, Gudo, Lumino, Monte Carasso, Pianezzo, Preonzo, Sant’Antonino, Sementina, Contone, Claro
+
 Locarno
 Communes: Ascona, Brione sopra Minusio, Cavigliano, Cugnasco, Gerra (Verzasca), Gondola, Intragna, Lavertezzo, Locarno, Losone, Magadino, Minusio, Muralto,
 Orselina, Ronco sopra Ascona, Tegna, Tenero-Contra, Verscio, Avegno, Gordevio,
 Maggia
+
 Lugano
 Communes: Agno, Aranno, Barbengo, Bedano, Bedigliora, Bioggio, Bissone,
 Cademario, Cadempino, Cadro, Canobbio, Carabbia, Carabietta, Carona, Caslano,
@@ -2834,15 +2593,15 @@ Lugano, Magliaso, Manno, Maroggia, Massagno, Melano, Melide, Mezzovico-Vira,
 Morcote, Muzzano, Neggio, Novaggio, Origlio, Paradiso, Ponte Capriasca, Ponte
 Tresa, Porza, Pura, Rovio, Savosa, Sigirino, Sonvico, Sorengo, Capriasca, Torricella-Taverne, Vernate, Vezia, Vico Morcote, Villa Luganese, Collina d’Oro, Alto
 Malcantone
+Communes étrangères: Campione d’Italia, Lavena Ponte Tresa, Cugliate Fabiasco,
+Marchirolo, Cadegliano Viconago
+26
 
-27
+Utilisation de l’impôt sur les huiles minérales à affectation obligatoire
+dans le trafic routier. O
 
 725.116.21
 
-Travaux publics
-
-Communes étrangères: Campione d’Italia, Lavena Ponte Tresa, Cugliate Fabiasco,
-Marchirolo, Cadegliano Viconago
 Chiasso–Mendrisio
 Communes: Brusino Arsizio, Arzo, Balerna, Besazio, Capolago, Castel San Pietro,
 Chiasso, Coldrerio, Genestrerio, Ligornetto, Mendrisio, Morbio Inferiore, Morbio
@@ -2854,42 +2613,51 @@ Albiolo, Gironico, Montano Lucino, Solbiate, Olgiate Comasco, Lipomo, Binago,
 Montorfano, Villa Guardia, Beregazzo con Figliaro, Capiago Intimiano, Lurate
 Caccivio, Grandate, Casnate con Bernate, Senna Comasco, Luisago, Oltrona di San
 Mamette, Bulgarograsso, Cassina Rizzardi, Fino Mornasco, Brienno
+
 Lausanne
 Communes: Aubonne, Boussens, Cossonay, Daillens, Mex (VD), Penthalaz, Penthaz, Sullens, Vufflens-la-Ville, Assens, Bioley-Orjulaz, Bottens, Bretigny-surMorrens, Cugy (VD), Echallens, Etagnières, Froideville, Malapalud, Morrens (VD),
 Poliez-le-Grand, Saint-Barthélemy (VD), Villars-Tiercelin, Belmont-sur-Lausanne,
 Cheseaux-sur-Lausanne, Crissier, Epalinges, Jouxtens-Mézery, Lausanne, Le Montsur-Lausanne, Paudex, Prilly, Pully, Renens (VD), Romanel-sur-Lausanne, Cully,
 Grandvaux, Lutry, Savigny, Villette (Lavaux), Aclens, Bremblens, Buchillon, Bussigny-près-Lausanne, Bussy-Chardonney, Chavannes-près-Renens, Chigny, Denens,
 Denges, Echandens, Echichens, Ecublens (VD), Etoy, Lonay, Lully (VD), Lussysur-Morges, Morges, Préverenges, Romanel-sur-Morges, Saint-Prex, Saint-Saphorin-sur-Morges, Saint-Sulpice (VD), Tolochenaz, Villars-Sainte-Croix, Villars-sousYens, Vufflens-le-Château, Carrouge (VD), Les Cullayes, Mézières (VD), Montpreveyres, Servion
+
 Vevey–Montreux
 Communes: Attalens, Bossonnens, Châtel-Saint-Denis, Remaufens, Noville, Rennaz, Villeneuve (VD), Blonay, Chardonne, Corseaux, Corsier-sur-Vevey, Jongny,
 Montreux, Saint-Légier-La Chiésaz, La Tour-de-Peilz, Vevey, Veytaux
+
 Yverdon-les-Bains
 Communes: Grandson, Chamblon, Cheseaux-Noréaz, Montagny-près-Yverdon,
 Treycovagnes, Valeyres-sous-Montagny, Yverdon-les-Bains
+
 Brig–Visp
 Communes: Brig-Glis, Eggerberg, Naters, Ried-Brig, Termen, Bitsch, Baltschieder,
 Lalden, Visp, Zeneggen
+
 Monthey–Aigle
 Communes: Aigle, Collombey-Muraz, Monthey, Troistorrents, Massongex
-28
 
-Utilisation de l’impôt sur les huiles minérales à affectation obligatoire
-dans le trafic routier. O
+27
 
 725.116.21
+
+Routes et autres voies de transport et communication
 
 Sierre–Montana
 Communes: Chalais, Chermignon, Chippis, Grône, Miège, Mollens (VS), Montana,
 Randogne, Sierre, Venthône, Veyras
+
 Sion
 Communes: Ardon, Conthey, Vétroz, Les Agettes, Vex, Saint-Léonard, Arbaz,
 Grimisuat, Salins, Savièse, Sion
+
 La Chaux-de-Fonds–Le Locle
 Communes: La Chaux-de-Fonds, Le Locle
 Communes étrangères: Les Fins, Morteau, Montlebon, Villers-le-Lac
+
 Neuchâtel
 Communes: Auvernier, Bevaix, Bôle, Boudry, Colombier (NE), Corcelles-Cormondrèche, Cortaillod, Peseux, Rochefort, Cornaux, Hauterive (NE), Marin-Epagnier,
 Neuchâtel, Saint-Blaise, Thielle-Wavre, Fenin-Vilars-Saules, Savagnier
+
 Genève
 Communes: Arnex-sur-Nyon, Arzier, Bassins, Bogis-Bossey, Borex, Chavannes-deBogis, Chavannes-des-Bois, Chéserex, Coinsins, Commugny, Coppet, Crans-prèsCéligny, Crassier, Duillier, Eysins, Founex, Genolier, Gingins, Givrins, Gland,
 Grens, Mies, Nyon, Prangins, La Rippe, Saint-Cergue, Signy-Avenex, Tannay,
@@ -2905,23 +2673,18 @@ Chevry, Loisin, Ornex, Veigy-Foncenex, Prévessin-Moëns, Sergy, Saint-GenisPoui
 Juvigny, Cranves-Sales, Ville-la-Grand, Lucinges, Ambilly, Annemasse, VétrazMonthoux, Gaillard, Fillinges, Bonne, Etrembières, Monnetier-Mornex, ArthazPont-Notre-Dame, Reignier, Nangy, Bossey, Marcellaz, Saint-Julien-en-Genevois,
 Collonges-sous-Salève, Viry, Archamps, Feigères, Valleiry, Neydens, Pers-Jussy,
 Beaumont, Vers, Présilly, Andilly, Jonzier-Épagny, Saint-Blaise, Divonne-les-Bains
+
 Delémont
 Communes: Courrendlin, Courroux, Delémont, Develier, Rossemaison, Soyhières,
 Vicques
 
-29
-
-725.116.21
 Villes isolées
 Lyss, Langenthal, Einsiedeln, Davos, Martigny
-
-30
-
-Travaux publics
+28
 
 725.116.21
 
-Utilisation de l’impôt sur les huiles minérales à affectation obligatoire - O
+Utilisation de l’impôt sur les huiles minérales à affectation obligatoire. O
 
 Annexe 5
 (art. 28 et 31)
@@ -2929,50 +2692,25 @@ Annexe 5
 Contributions générales dans le secteur routier: modèle de calcul des charges routières
 Canton
 
-Total des charges
-routières des
-cantons en
-1 000 fr.
-2002 à 2004
-
-Somme à répartir
-(40 %) en fr.
-(non pondéré)
-
-Population résidante
-moyenne
-2002 à 2004
-
-Charges routières
-moyennes (fr. par
-personne et par année)
-
-Indice
-
-Coefficient
-
-Répartition en fr.
-
-1
-
-2
-
-3
-
-4
-
-51
-
-62
-
-73
-
 ZH
 BE
 LU
 UR
 SZ
 …
+CH
+1
+2
+3
+
+29
+
+Total des charges
+routières des
+cantons en
+1 000 fr.
+2002 à 2004
+1
 
 2 263 519
 1 473 690
@@ -2980,6 +2718,13 @@ SZ
 76 620
 217 703
 …
+13 208 516
+
+Somme à répartir
+(40 %) en fr.
+(non pondéré)
+
+2
 
 24 202 219
 15 757 126
@@ -2987,6 +2732,13 @@ SZ
 819 241
 2 327 746
 …
+141 229 360
+
+Population résidante
+moyenne
+2002 à 2004
+
+3
 
 1 269 984
 958 574
@@ -2994,6 +2746,13 @@ SZ
 34 683
 133 505
 …
+7 400 715
+
+Charges routières
+moyennes (fr. par
+personne et par année)
+
+4
 
 594.11
 512.46
@@ -3001,6 +2760,17 @@ SZ
 736.38
 543.56
 …
+ø 594.92
+
+Calcul: valeur individuelle «charges routières moyennes» * 100/ø «charges routières moyennes»
+Calcul: valeur individuelle «somme à répartir» * valeur individuelle «indice»/100
+Calcul: valeur individuelle «coefficient»/total «coefficient» * total «somme à répartir»
+
+Indice
+
+5
+
+1
 
 99.86
 86.14
@@ -3008,6 +2778,13 @@ SZ
 123.78
 91.37
 …
+100.00
+
+Coefficient
+
+6
+
+2
 
 24 169 112
 13 573 042
@@ -3015,6 +2792,13 @@ SZ
 1 014 041
 2 126 774
 …
+153 350 402
+
+Répartition en fr.
+
+7
+
+3
 
 22 258 749
 12 500 209
@@ -3022,35 +2806,10 @@ SZ
 933 890
 1 958 671
 …
-
-CH
-
-13 208 516
-
 141 229 360
-
-7 400 715
-
-ø 594.92
-
-100.00
-
-153 350 402
-
-141 229 360
-
-1
-2
-3
-
-31
-
-Calcul: valeur individuelle «charges routières moyennes» * 100/ø «charges routières moyennes»
-Calcul: valeur individuelle «somme à répartir» * valeur individuelle «indice»/100
-Calcul: valeur individuelle «coefficient»/total «coefficient» * total «somme à répartir»
 
 725.116.21
 
-32
+30
 
-Travaux publics
+Routes et autres voies de transport et communication
