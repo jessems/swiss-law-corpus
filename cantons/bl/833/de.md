@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "833"
 title: "Ergänzungsleistungsgesetz zur AHV und IV"
 lang: "de"
-version: "2011-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/833/versions/1269/show_as_json"
+version: "2016-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/833/versions/1572/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3496"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ergänzungsleistungsgesetz zur AHV und IV
 
-Vom 15.02.1973 (Stand 01.01.2011)
+Vom 15.02.1973 (Stand 01.01.2016)
 
 Der Landrat des Kantons Basel-Landschaft,
 
@@ -107,10 +107,12 @@ beschliesst:[^2]
 
 ###### § 13 \* Finanzierung
 
-<sup>1</sup> Der jährlich auf den Kanton entfallende Anteil an die Aufwendungen für die Ergänzungsleistungen wird wie folgt getragen:
+<sup>1</sup> Der auf den Kanton entfallende Anteil an den Aufwendungen für die Ergänzungsleistungen wird wie folgt getragen:
 
-- a. 68% vom Kanton,
-- b. 32% von den Einwohnergemeinden anteilsmässig nach Massgabe ihrer Einwohnerzahl.
+- a. die Einwohnergemeinden tragen die jährlichen Ergänzungsleistungen für AHV-Beziehende, die in Heimen leben und die vor Erreichen des AHV-Alters keine Ergänzungsleistungen bezogen haben, im Umfang desjenigen Anteils, der die jährlichen Ergänzungsleistungen für zu Hause lebende Personen übersteigt;
+- b. der Kanton trägt die übrigen Ergänzungsleistungen.
+
+<sup>2</sup> Der einzelne Gemeindeanteil richtet sich nach der Einwohnerzahl.
 
 # 5 Schlussbestimmungen
 
@@ -130,7 +132,7 @@ GS 25.130
 
 # Anhänge
 
-- [Anhang 1: Vademekum](https://bl.clex.ch/api/annex_document_dictionaries/996)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/1847)
 
 # Änderungstabelle - Nach Beschlussdatum
 
@@ -154,6 +156,8 @@ GS 25.130
 | 25.06.2009 | 01.01.2010 | § 13 | totalrevidiert | GS 36.1180 |
 | 25.06.2009 | 01.01.2010 | § 14 | aufgehoben | GS 36.1180 |
 | 09.12.2010 | 01.01.2011 | § 2a Abs. 2 | geändert | GS 37.483 |
+| 28.01.2016 | 01.01.2016 | § 13 | totalrevidiert | GS 2016.003 |
+| 28.01.2016 | 01.01.2016 | Anhang 1 | Name und Inhalt geändert | GS 2016.003 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -175,10 +179,12 @@ GS 25.130
 | § 11 | 21.06.2007 | 01.01.2008 | totalrevidiert | GS 36.268 |
 | § 12 | 21.06.2007 | 01.01.2008 | totalrevidiert | GS 36.268 |
 | § 13 | 25.06.2009 | 01.01.2010 | totalrevidiert | GS 36.1180 |
+| § 13 | 28.01.2016 | 01.01.2016 | totalrevidiert | GS 2016.003 |
 | § 14 | 25.06.2009 | 01.01.2010 | aufgehoben | GS 36.1180 |
 | § 16 Abs. 2 | 11.02.1999 | 01.01.1999 | geändert | GS 34.305 |
+| Anhang 1 | 28.01.2016 | 01.01.2016 | Name und Inhalt geändert | GS 2016.003 |
 
-[^1]: SGS 100, GS 29.276
+[^1]: GS 29.276, SGS 100
 [^2]: In der Volksabstimmung vom 20. Mai 1973 angenommen.
 [^3]: GS 23.286
 [^4]: GS 24.835
