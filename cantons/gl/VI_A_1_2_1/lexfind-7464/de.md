@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VI A/1/2/1"
 title: "Verordnung über den Finanzhaushalt des Kantons Glarus und seiner Gemeinden"
 lang: "de"
-version: "2014-09-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/VI%20A/1/2/1/versions/1668/show_as_json"
+version: "2016-01-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/VI%20A/1/2/1/versions/1828/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7464"
 format: "lexwork"
 ---
@@ -15,11 +15,11 @@ Verordnung über den Finanzhaushalt des Kantons Glarus und seiner Gemeinden
 
 (Finanzhaushaltverordnung; FHV)
 
-Vom 21.04.2010 (Stand 01.09.2014)
+Vom 21.04.2010 (Stand 01.01.2016)
 
 Der Landrat,
 
-gestützt auf das Gesetz vom 3. Mai 2009 über den Finanzhaushalt des Kantons Glarus und seiner Gemeinden (FHG)[^1],
+gestützt auf das Gesetz vom 3. Mai 2009 über den Finanzhaushalt des Kantons Glarus und seiner Gemeinden (FHG)[^1], \*
 
 beschliesst:
 
@@ -50,7 +50,7 @@ beschliesst:
 
 <sup>1</sup> Für das Verwaltungsvermögen gelten je Anlagekategorie die folgenden angenommenen Nutzungsdauern und Abschreibungssätze (degressiv):
 
-- a. Gebäude, Hochbauten: 33 Jahre, 15%;
+- a. \* Gebäude, Hochbauten: 33 Jahre, 12%;
 - b. Tiefbauten (Strassen, Plätze, Friedhof usw.): 40 Jahre, 10%;
 - c. Wald, Alpen und übrige Sachanlagen: 40 Jahre, 10%;
 - d. Kanal- und Leitungsnetze, Gewässerverbauungen: 50 Jahre, 8%;
@@ -193,15 +193,19 @@ SBE XI/5 318
 | 25.06.2014 | 01.09.2014 | Art. 14 | Sachüberschrift geänd. | SBE 2014 48 |
 | 25.06.2014 | 01.09.2014 | Art. 14 Abs. 1 | geändert | SBE 2014 48 |
 | 25.06.2014 | 01.09.2014 | Art. 15 Abs. 1 | geändert | SBE 2014 48 |
+| 30.09.2015 | 01.01.2016 | Ingress | geändert | SBE 2015 43 |
+| 30.09.2015 | 01.01.2016 | Art. 4 Abs. 1, a. | geändert | SBE 2015 43 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | Erlass | 21.04.2010 | 01.01.2011 | Erstfassung | SBE XI/5 318 |
+| Ingress | 30.09.2015 | 01.01.2016 | geändert | SBE 2015 43 |
 | Art. 1 Abs. 1 | 25.06.2014 | 01.09.2014 | geändert | SBE 2014 48 |
 | Art. 2 Abs. 1 | 25.06.2014 | 01.09.2014 | geändert | SBE 2014 48 |
 | Art. 4 | 25.06.2014 | 01.09.2014 | Sachüberschrift geänd. | SBE 2014 48 |
+| Art. 4 Abs. 1, a. | 30.09.2015 | 01.01.2016 | geändert | SBE 2015 43 |
 | Art. 5 Abs. 1 | 25.06.2014 | 01.09.2014 | geändert | SBE 2014 48 |
 | Art. 7 Abs. 2 | 25.06.2014 | 01.09.2014 | geändert | SBE 2014 48 |
 | Art. 8 Abs. 1, c. | 25.06.2014 | 01.09.2014 | geändert | SBE 2014 48 |
@@ -215,4 +219,4 @@ SBE XI/5 318
 | Art. 14 Abs. 1 | 25.06.2014 | 01.09.2014 | geändert | SBE 2014 48 |
 | Art. 15 Abs. 1 | 25.06.2014 | 01.09.2014 | geändert | SBE 2014 48 |
 
-[^1]: GS VI A /1/2
+[^1]: GS VI A/1/2
