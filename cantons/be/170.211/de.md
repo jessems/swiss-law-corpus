@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "170.211"
 title: "Verordnung über die Regionalkonferenzen"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/130876/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/130886/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23257"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über die Regionalkonferenzen (RKV)
-vom 24.10.2007 (Stand 01.01.2015)
+vom 24.10.2007 (Stand 01.01.2016)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 139 Absatz 1 des Gemeindegesetzes vom 16. März 1998
@@ -41,8 +41,7 @@ Der Regierungsrat verabschiedet die Abstimmungserläuterungen (Botschaft
 des Regierungsrates). Die Gemeinden können dem Regierungsrat einen Botschaftsentwurf unterbreiten.
 4
 
-Die Kosten für die Anordnung und Durchführung einer regionalen Abstimmung
-über die Bildung einer Regionalkonferenz gehen zu Lasten des Kantons.
+Die Kosten für die Anordnung und Durchführung einer regionalen Abstimmung über die Bildung einer Regionalkonferenz gehen zu Lasten des Kantons.
 Art. 3
 Konstituierende Sitzung
 1
@@ -54,14 +53,13 @@ BSG 170.11
 * Änderungstabellen am Schluss des Erlasses
 07-119
 
-2
-
 170.211
 
 2
 
-Für die Einberufung und das Verfahren an der konstituierenden Sitzung gelten
-die Bestimmungen der Verordnung vom 24. Oktober 2007 über das Geschäftsreglement der Regionalkonferenzen (RKGV2)) sinngemäss.
+2
+
+Für die Einberufung und das Verfahren an der konstituierenden Sitzung gelten die Bestimmungen der Verordnung vom 24. Oktober 2007 über das Geschäftsreglement der Regionalkonferenzen (RKGV2)) sinngemäss.
 3
 
 Die Regierungsstatthalterin oder der Regierungsstatthalter leitet die Verhandlungen bis zur Wahl der Präsidentin oder des Präsidenten.
@@ -78,7 +76,8 @@ Art. 5
 Doppelmitgliedschaften
 1
 Der Regierungsrat entscheidet endgültig, welche Gemeinden gleichzeitig zwei
-benachbarten Regionalkonferenzen als Mitglied angehören können (Doppelmitgliedschaft). Er hört die betroffenen Gemeinden und Regionalkonferenzen vorher an.
+benachbarten Regionalkonferenzen als Mitglied angehören können (Doppelmitgliedschaft). Er hört die betroffenen Gemeinden und Regionalkonferenzen
+vorher an.
 2
 
 Gemeinden, die gleichzeitig zwei Regionalkonferenzen angehören, haben in
@@ -96,8 +95,8 @@ Gesuch, mit den betreffenden Kantonen Vertragsverhandlungen aufzunehmen.
 2
 
 Der Regierungsrat informiert die betroffenen Gemeinden und Regionalkonferenzen über die Vertragsverhandlungen. Er hört die betroffenen Gemeinden
-und Regionalkonferenzen an, bevor er einen Vertrag mit einem anderen Kanton
-abschliesst.
+und Regionalkonferenzen an, bevor er einen Vertrag mit einem anderen
+Kanton abschliesst.
 3
 
 In den Verträgen werden insbesondere die Aufgaben der grenzüberschreitenden Zusammenarbeit, die Wirkung der dabei gefällten Beschlüsse, die Beitragspflichten und das Stimmrecht der betroffenen Gemeinden geregelt.
@@ -153,9 +152,9 @@ Eigene Geschäftsreglemente der Regionalkonferenzen unterliegen der Vorprüfung 
 
 BSG 721.0
 
-4
-
 170.211
+
+4
 
 Art. 9
 Rechnungswesen
@@ -211,15 +210,16 @@ BSG 721.1
 
 2
 
-Aarberg, Aegerten, Arch, Bangerten, Bargen (BE), Bellmund, Belprahon,
-Biel/Bienne, Brügg, Brüttelen, Büetigen, Bühl, Büren an der Aare, Champoz,
-Corcelles (BE), Corgémont, Cormoret, Cortébert, Court, Courtelary, Crémines,
-Diessbach bei Büren, Dotzigen, Epsach, Erlach, Eschert, Evilard (Leubringen),
-Finsterhennen, Gals, Gampelen, Grandval, Grossaffoltern, Hagneck, Hermrigen, Ins, Ipsach, Jens, Kallnach, Kappelen, La Ferrière, La Neuveville, Lengnau
-(BE), Leuzigen, Ligerz, Loveresse, Lüscherz, Lyss, Meienried, Meinisberg,
-Merzligen, Mont-Tramelan, Mörigen, Moutier, Müntschemier, Nidau, Nods,
-Oberwil bei Büren, Orpund, Orvin, Perrefitte, Péry-La Heutte, Petit-Val, , Pieterlen, Plateau de Diesse, Port, Radelfingen, Rapperswil (BE), Rebévelier, Reconvilier, Renan (BE), Roches (BE), Romont (BE), Rüti bei Büren, Safnern, Saicourt, Sauge, Saules (BE), Schelten, Scheuren, Schüpfen, Schwadernau, Seedorf (BE), Seehof, Siselen, Sonceboz-Sombeval, Sonvilier, Sorvilier, St-Imier,
-Studen (BE), Sutz-Lattrigen, Täuffelen, Tavannes, Tramelan, Treiten, Tschugg,
+Aarberg, Aegerten, Arch, Bargen (BE), Bellmund, Belprahon, Biel/Bienne,
+Brügg, Brüttelen, Büetigen, Bühl, Büren an der Aare, Champoz, Corcelles (BE),
+Corgémont, Cormoret, Cortébert, Court, Courtelary, Crémines, Diessbach bei
+Büren, Dotzigen, Epsach, Erlach, Eschert, Evilard (Leubringen), Finsterhennen, Gals, Gampelen, Grandval, Grossaffoltern, Hagneck, Hermrigen, Ins,
+Ipsach, Jens, Kallnach, Kappelen, La Ferrière, La Neuveville, Lengnau (BE),
+Leuzigen, Ligerz, Loveresse, Lüscherz, Lyss, Meienried, Meinisberg, Merzligen, Mont-Tramelan, Mörigen, Moutier, Müntschemier, Nidau, Nods, Oberwil
+bei Büren, Orpund, Orvin, Perrefitte, Péry-La Heutte, Petit-Val, , Pieterlen, Plateau de Diesse, Port, Radelfingen, Rapperswil (BE), Rebévelier, Reconvilier,
+Renan (BE), Roches (BE), Romont (BE), Rüti bei Büren, Safnern, Saicourt,
+Sauge, Saules (BE), Schelten, Scheuren, Schüpfen, Schwadernau, Seedorf
+(BE), Seehof, Siselen, Sonceboz-Sombeval, Sonvilier, Sorvilier, St-Imier, Studen (BE), Sutz-Lattrigen, Täuffelen, Tavannes, Tramelan, Treiten, Tschugg,
 Twann-Tüscherz, Valbirse, Villeret, Vinelz, Walperswil, Wengi, Worben. *
 Art. A1-2 Regionalkonferenz Oberaargau
 1
@@ -228,39 +228,41 @@ Perimeter: Die Regionalkonferenz Oberaargau umfasst das Gebiet des Verwaltungskr
 
 Aarwangen, Attiswil, Auswil, Bannwil, Berken, Bettenhausen, Bleienbach,
 Busswil bei Melchnau, Eriswil, Farnern, Gondiswil, Graben, Heimenhausen,
-Hermiswil, Herzogenbuchsee, Huttwil, Inkwil, Langenthal, Lotzwil, Madiswil,
-Melchnau, Niederbipp, Niederönz, Oberbipp, Obersteckholz, Ochlenberg, Oeschenbach, Reisiswil, Roggwil (BE), Rohrbach, Rohrbachgraben, Rumisberg,
-Rütschelen, Schwarzhäusern, Seeberg, Thörigen, Thunstetten, Ursenbach,
-Walliswil bei Niederbipp, Walliswil bei Wangen, Walterswil (BE), Wangen an der
-Aare, Wangenried, Wiedlisbach, Wolfisberg, Wynau, Wyssachen. *
+Herzogenbuchsee, Huttwil, Inkwil, Langenthal, Lotzwil, Madiswil, Melchnau,
+Niederbipp, Niederönz, Oberbipp, Obersteckholz, Ochlenberg, Oeschenbach,
+Reisiswil, Roggwil (BE), Rohrbach, Rohrbachgraben, Rumisberg, Rütschelen,
+Schwarzhäusern, Seeberg, Thörigen, Thunstetten, Ursenbach, Walliswil bei
+Niederbipp, Walliswil bei Wangen, Walterswil (BE), Wangen an der Aare, Wangenried, Wiedlisbach, Wolfisberg, Wynau, Wyssachen. *
 Art. A1-3 Regionalkonferenz Emmental
 1
-Perimeter: Die Regionalkonferenz Emmental umfasst das Gebiet des Verwaltungskreises Emmental (als Teil der Verwaltungsregion Emmental- Oberaargau)
-mit den nachfolgend aufgeführten Gemeinden.
-
-6
+Perimeter: Die Regionalkonferenz Emmental umfasst das Gebiet des Verwaltungskreises Emmental (als Teil der Verwaltungsregion Emmental- Oberaargau) mit den nachfolgend aufgeführten Gemeinden.
 
 170.211
+
+6
 
 2
 
 Aefligen, Affoltern im Emmental, Alchenstorf, Bätterkinden, Burgdorf, Dürrenroth, Eggiwil, Ersigen, Hasle bei Burgdorf, Heimiswil, Hellsau, Hindelbank,
 Höchstetten, Kernenried, Kirchberg (BE), Koppigen, Krauchthal, Langnau im
-Emmental, Lauperswil, Lützelflüh, Lyssach, Mötschwil, Niederösch, Oberburg,
-Oberösch, Röthenbach im Emmental, Rüderswil, Rüdtligen-Alchenflüh, Rüegsau, Rumendingen, Rüti bei Lyssach, Schangnau, Signau, Sumiswald, Trachselwald, Trub, Trubschachen, Utzenstorf, Wiler bei Utzenstorf, Willadingen, Wynigen, Zielebach.
+Emmental, Lauperswil, Lützelflüh, Lyssach, Mötschwil, Oberburg, Röthenbach
+im Emmental, Rüderswil, Rüdtligen-Alchenflüh, Rüegsau, Rumendingen, Rüti
+bei Lyssach, Schangnau, Signau, Sumiswald, Trachselwald, Trub, Trubschachen, Utzenstorf, Wiler bei Utzenstorf, Willadingen, Wynigen, Zielebach. *
 Art. A1-4 Regionalkonferenz Bern-Mittelland
 1
 Perimeter: Die Regionalkonferenz Bern-Mittelland umfasst das Gebiet des
-Verwaltungskreises Bern-Mittelland (Verwaltungsregion Bern-Mittelland) mit den
-nachfolgend aufgeführten Gemeinden.
+Verwaltungskreises Bern-Mittelland (Verwaltungsregion Bern-Mittelland) mit
+den nachfolgend aufgeführten Gemeinden.
 2
 
-Allmendingen, Arni (BE), Bäriswil, Belp, Bern, Biglen, Bolligen, Bowil, Bremgarten bei Bern, Brenzikofen, Clavaleyres, Deisswil bei Münchenbuchsee, Diemerswil, Ferenbalm, Fraubrunnen, Frauenkappelen, Freimettigen, Gelterfingen,
-Gerzensee, Golaten, Grosshöchstetten, Guggisberg, Gurbrü, Häutligen, Herbligen, Iffwil, Ittigen, Jaberg, Jegenstorf, Kaufdorf, Kehrsatz, Kiesen, Kirchdorf
-(BE), Kirchenthurnen, Kirchlindach, Köniz, Konolfingen, Kriechenwil, Landiswil,
-Laupen, Linden, Lohnstorf, Mattstetten, Meikirch, Mirchel, Moosseedorf, Mühleberg, Mühledorf (BE), Mühlethurnen, Münchenbuchsee, Münchenwiler, Münsingen, Muri bei Bern, Neuenegg, Niederhünigen, Niedermuhlern, Noflen, Oberbalm, Oberdiessbach, Oberhünigen, Oberthal, Oppligen, Ostermundigen, Riggisberg, Rubigen, Rüeggisberg, Rümligen, Rüschegg, Schlosswil, Schwarzenburg, Stettlen, Tägertschi, Toffen, Urtenen-Schönbühl, Vechigen, Wald (BE),
-Walkringen, Wichtrach, Wiggiswil, Wileroltigen, Wohlen bei Bern, Worb, Zäziwil,
-Zollikofen, Zuzwil (BE). *
+Allmendingen, Arni (BE), Bäriswil, Belp, Bern, Biglen, Bolligen, Bowil, Bremgarten bei Bern, Brenzikofen, Clavaleyres, Deisswil bei Münchenbuchsee, Diemerswil, Ferenbalm, Fraubrunnen, Frauenkappelen, Freimettigen, Gelterfingen, Gerzensee, Golaten, Grosshöchstetten, Guggisberg, Gurbrü, Häutligen,
+Herbligen, Iffwil, Ittigen, Jaberg, Jegenstorf, Kaufdorf, Kehrsatz, Kiesen, Kirchdorf (BE), Kirchenthurnen, Kirchlindach, Köniz, Konolfingen, Kriechenwil, Landiswil, Laupen, Linden, Lohnstorf, Mattstetten, Meikirch, Mirchel, Moosseedorf,
+Mühleberg, Mühledorf (BE), Mühlethurnen, Münchenbuchsee, Münchenwiler,
+Münsingen, Muri bei Bern, Neuenegg, Niederhünigen, Niedermuhlern, Noflen,
+Oberbalm, Oberdiessbach, Oberhünigen, Oberthal, Oppligen, Ostermundigen,
+Riggisberg, Rubigen, Rüeggisberg, Rümligen, Rüschegg, Schlosswil, Schwarzenburg, Stettlen, Tägertschi, Toffen, Urtenen-Schönbühl, Vechigen, Wald
+(BE), Walkringen, Wichtrach, Wiggiswil, Wileroltigen, Wohlen bei Bern, Worb,
+Zäziwil, Zollikofen, Zuzwil (BE). *
 Art. A1-5 Regionalkonferenz Thun Oberland-West
 1
 Perimeter: Die Regionalkonferenz Thun Oberland-West umfasst das Gebiet
@@ -274,15 +276,16 @@ der Verwaltungskreise Thun, Frutigen-Niedersimmental sowie ObersimmentalSaanen (
 
 Adelboden, Aeschi bei Spiez, Amsoldingen, Blumenstein, Boltigen, Buchholterberg, Burgistein, Därstetten, Diemtigen, Eriz, Erlenbach im Simmental, Fahrni, Forst-Längenbühl, Frutigen, Gsteig, Gurzelen, Heiligenschwendi, Heimberg,
 Hilterfingen, Homberg, Horrenbach-Buchen, Kandergrund, Kandersteg, Krattigen, Lauenen, Lenk, Oberhofen am Thunersee, Oberlangenegg, Oberwil im
-Simmental, Pohlern, Reichenbach im Kandertal, Reutigen, Saanen, Schwendibach, Seftigen, Sigriswil, Spiez, St. Stephan, Steffisburg, Stocken-Höfen, Teuffenthal (BE), Thierachern, Thun, Uebeschi, Uetendorf, Unterlangenegg, Uttigen,
-Wachseldorn, Wattenwil, Wimmis, Zweisimmen, Zwieselberg. *
+Simmental, Pohlern, Reichenbach im Kandertal, Reutigen, Saanen, Schwendibach, Seftigen, Sigriswil, Spiez, St. Stephan, Steffisburg, Stocken-Höfen, Teuffenthal (BE), Thierachern, Thun, Uebeschi, Uetendorf, Unterlangenegg, Uttigen, Wachseldorn, Wattenwil, Wimmis, Zweisimmen, Zwieselberg. *
 Art. A1-6 Regionalkonferenz Oberland-Ost
 1
 Perimeter: Die Regionalkonferenz Oberland-Ost umfasst das Gebiet des Verwaltungskreises Interlaken-Oberhasli (als Teil der Verwaltungsregion Oberland)
 mit den nachfolgend aufgeführten Gemeinden.
 2
 
-Beatenberg, Bönigen, Brienz (BE), Brienzwiler, Därligen, Grindelwald, Gsteigwiler, Gündlischwand, Guttannen, Habkern, Hasliberg, Hofstetten bei Brienz, Innertkirchen, Interlaken, Iseltwald, Lauterbrunnen, Leissigen, Lütschenthal, Matten bei Interlaken, Meiringen, Niederried bei Interlaken, Oberried am Brienzersee, Ringgenberg (BE), Saxeten, Schattenhalb, Schwanden bei Brienz, Unterseen, Wilderswil. *
+Beatenberg, Bönigen, Brienz (BE), Brienzwiler, Därligen, Grindelwald, Gsteigwiler, Gündlischwand, Guttannen, Habkern, Hasliberg, Hofstetten bei Brienz,
+Innertkirchen, Interlaken, Iseltwald, Lauterbrunnen, Leissigen, Lütschenthal,
+Matten bei Interlaken, Meiringen, Niederried bei Interlaken, Oberried am Brienzersee, Ringgenberg (BE), Saxeten, Schattenhalb, Schwanden bei Brienz, Unterseen, Wilderswil. *
 
 Bern, 24. Oktober 2007
 
@@ -290,9 +293,9 @@ Im Namen des Regierungsrates
 Der Präsident: Gasche
 Der Staatsschreiber: Nuspliger
 
-8
-
 170.211
+
+8
 
 Änderungstabelle - nach Beschluss
 Beschluss
@@ -316,6 +319,9 @@ Beschluss
 06.11.2013
 13.11.2013
 12.11.2014
+28.10.2015
+28.10.2015
+28.10.2015
 
 Inkrafttreten
 01.01.2008
@@ -338,6 +344,9 @@ Inkrafttreten
 01.01.2014
 01.01.2014
 01.01.2015
+01.01.2016
+01.01.2016
+01.01.2016
 
 Element
 Erlass
@@ -360,9 +369,15 @@ Art. A1-5 Abs. 2
 Art. A1-6 Abs. 2
 Art. A1-4 Abs. 2
 Art. A1-1 Abs. 2
+Art. A1-1 Abs. 2
+Art. A1-2 Abs. 2
+Art. A1-3 Abs. 2
 
 Änderung
 Erstfassung
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -404,6 +419,9 @@ BAG-Fundstelle
 13-98
 13-101
 14-111
+15-89
+15-89
+15-89
 
 9
 
@@ -418,9 +436,12 @@ Art. A1-1 Abs. 2
 Art. A1-1 Abs. 2
 Art. A1-1 Abs. 2
 Art. A1-1 Abs. 2
+Art. A1-1 Abs. 2
 Art. A1-2 Abs. 2
 Art. A1-2 Abs. 2
 Art. A1-2 Abs. 2
+Art. A1-2 Abs. 2
+Art. A1-3 Abs. 2
 Art. A1-4 Abs. 2
 Art. A1-4 Abs. 2
 Art. A1-4 Abs. 2
@@ -440,9 +461,12 @@ Beschluss
 07.11.2012
 06.11.2013
 12.11.2014
+28.10.2015
 15.10.2008
 11.11.2009
 01.12.2010
+28.10.2015
+28.10.2015
 15.10.2008
 15.10.2008
 11.11.2009
@@ -462,11 +486,14 @@ Inkrafttreten
 01.01.2013
 01.01.2014
 01.01.2015
+01.01.2016
 01.01.2009
 01.01.2010
 01.01.2011
-01.01.2010
+01.01.2016
+01.01.2016
 01.01.2009
+01.01.2010
 01.01.2010
 01.01.2011
 01.01.2012
@@ -497,6 +524,9 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
 
 BAG-Fundstelle
 07-119
@@ -506,9 +536,12 @@ BAG-Fundstelle
 12-104
 13-98
 14-111
+15-89
 08-115
 09-142
 10-105
+15-89
+15-89
 08-115
 08-115
 09-142
