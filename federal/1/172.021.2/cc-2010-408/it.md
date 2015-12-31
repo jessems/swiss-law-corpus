@@ -5,19 +5,17 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/408"
 title: "Ordinanza del 18 giugno 2010 sulla comunicazione per via elettronica nell'ambito di procedimenti amministrativi (OCE-PA)"
 short: "OCE-PA"
 lang: "it"
-version: "2012-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/408/20121201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-408-20121201-it-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/408/20160101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-408-20160101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
+172.021.2
 Ordinanza
 sulla comunicazione per via elettronica
 nell’ambito di procedimenti amministrativi
-
-172.021.2
-
 (OCE-PA)1
-del 18 giugno 2010 (Stato 1° dicembre 2012)
+del 18 giugno 2010 (Stato 1° gennaio 2016)
 
 Il Consiglio federale svizzero,
 visti gli articoli 11b capoverso 2, 21a capoverso 1 e 34 capoverso 1bis della
@@ -68,7 +66,7 @@ RS 272.1
 
 172.021.2
 
-Procedura amministrativa
+Consiglio federale e Amministrazione federale
 
 Sezione 2: Comunicazione di atti scritti a un’autorità
 Art. 3
@@ -143,7 +141,8 @@ iscrizioni.
 
 RS 510.411
 
-Comunicazione per via elettronica
+Comunicazione per via elettronica nell’ambito
+di procedimenti amministrativi. O
 
 Art. 5
 
@@ -208,7 +207,7 @@ RS 943.03
 
 172.021.2
 
-Procedura amministrativa
+Consiglio federale e Amministrazione federale
 
 Sezione 3: Notificazione di decisioni
 Art. 8
@@ -223,6 +222,11 @@ questione.
 
 oppure rappresenta regolarmente parti dinanzi a detta autorità può comunicare a
 quest’ultima di notificargli le decisioni per via elettronica in uno o in tutti i procedimenti.
+2bis Chiunque può comunicare a un’autorità di notificargli le fatture aventi carattere
+
+di decisione sotto forma di fattura elettronica. Le fatture aventi carattere di decisione
+sono decisioni il cui scopo principale consiste nello stabilire l’obbligo di pagare un
+determinato importo e che sono inviate unitamente alla fattura.7
 3 Il consenso può essere revocato in qualsiasi momento.
 4 Il consenso e la revoca richiedono la forma scritta; non devono essere firmati.
 
@@ -242,22 +246,65 @@ b.
 
 stabilire inequivocabilmente il momento della notificazione; e
 
-c.7 proteggere la decisione, fino alla notificazione, da modifiche e da accessi
+c.8 proteggere la decisione, fino alla notificazione, da modifiche e da accessi
 non autorizzati.
-3 Le decisioni sono trasmesse in formato PDF/A, gli allegati in formato PDF.
+2bis In deroga al capoverso 2 lettera b, non è necessario che il momento della notificazione di fatture elettroniche aventi carattere di decisione possa essere stabilito.
+Tali fatture sono notificate tramite gli abituali fornitori di servizi per lo scambio
+elettronico di fatture:
+
+a.
+
+in un sistema contabile del destinatario;
+
+b.
+
+nell’e-banking del destinatario.9
+
+3 Le decisioni sono trasmesse in formato PDF/A, gli allegati in formato PDF. Le
+
+fatture elettroniche aventi carattere di decisione sono trasmesse in formato PDF e
+come dati strutturati.10
+
+7
+8
+9
+10
+
+4
+
+Introdotto dal n. I dell’O del 21 ott. 2015, in vigore dal 1° gen. 2016 (RU 2015 4243).
+Nuovo testo giusta il n. I dell’O del 31 ott. 2012, in vigore dal 1° dic. 2012
+(RU 2012 6069).
+Introdotto dal n. I dell’O del 21 ott. 2015, in vigore dal 1° gen. 2016 (RU 2015 4243).
+Nuovo testo giusta il n. I dell’O del 21 ott. 2015, in vigore dal 1° gen. 2016
+(RU 2015 4243).
+
+Comunicazione per via elettronica nell’ambito
+di procedimenti amministrativi. O
+
+172.021.2
+
 4 Le decisioni sono provviste di una firma elettronica qualificata basata su un certifi-
 
 cato qualificato rilasciato da un prestatore riconosciuto.
-5 In occasione della notificazione collettiva di decisioni che non possono essere
+5 Possono essere provviste di una firma elettronica avanzata (art. 2 lett. b della legge
 
-firmate singolarmente da un rappresentante dell’autorità, le decisioni possono essere
-munite di una firma elettronica prodotta da un prestatore riconosciuto e creata con
-mezzi sui quali il titolare ha l’esclusivo controllo.
-6 Il Dipartimento federale delle finanze stabilisce le direttive tecniche e organiz-
+federale del 19 dicembre 200311 sulla firma elettronica) fondata su un certificato
+qualificato rilasciato da un prestatore riconosciuto:
+a.
 
-zative, nonché il formato dei dati per la notificazione di fatture aventi carattere di
-decisione. Determina la firma elettronica da utilizzare; questa deve essere basata su
-un certificato rilasciato da un prestatore riconosciuto di servizi.8
+le decisioni emanate tramite una procedura automatizzata e che in ragione
+del loro elevato numero non possono essere firmate singolarmente da un
+rappresentante dell’autorità (notificazione collettiva di decisioni);
+
+b.
+
+le fatture elettroniche aventi carattere di decisione; su tali fatture la firma
+elettronica può essere apposta su mandato dell’autorità competente dagli
+abituali fornitori di servizi per lo scambio elettronico di fatture.12
+
+6 ...13
+
 Art. 10
 
 Momento della notificazione
@@ -265,27 +312,45 @@ Momento della notificazione
 1 Se l’autorità trasmette la decisione a una casella di posta elettronica, il momento in
 
 cui l’invio è scaricato dal destinatario è considerato il momento della notificazione.
-
-7
-8
-
-4
-
-Nuovo testo giusta il n. I dell’O del 31 ott. 2012, in vigore dal 1° dic. 2012
-(RU 2012 6069).
-Introdotto dal n. I dell’O del 31 ott. 2012, in vigore dal 1° dic. 2012 (RU 2012 6069).
-
-Comunicazione per via elettronica
-
-172.021.2
-
 2 Se è indirizzata a una casella di posta elettronica del destinatario, installata previa
 
 identificazione del titolare su una piattaforma di trasmissione riconosciuta, la notificazione è considerata primo tentativo di consegna ai sensi dell’articolo 20 capoverso 2bis PA.
-3 Le fatture aventi carattere di decisione, che non sono state trasmesse a una casella
+3 Le
 
-di posta elettronica del destinatario, sono considerate notificate 30 giorni dopo
-l’accredito dell’importo della fattura.9
+fatture elettroniche aventi carattere di decisione si considerano notificate
+30 giorni dopo l’accredito di un pagamento.14
+
+Art. 10a15
+
+Nuova decisione in caso di fatture elettroniche aventi carattere
+di decisione
+
+1 Se il destinatario di una fattura elettronica avente carattere di decisione non ha
+
+effettuato alcun pagamento entro 30 giorni dalla data di spedizione, gli viene notificata una nuova decisione sotto forma di documento cartaceo contro ricevuta oppure
+secondo l’articolo 9 capoverso 1 o 2.
+2 In questo caso la notificazione della fattura elettronica non è presa in considerazione per stabilire il momento della notificazione.
+
+11
+12
+13
+14
+15
+
+RS 943.03
+Nuovo testo giusta il n. I dell’O del 21 ott. 2015, in vigore dal 1° gen. 2016
+(RU 2015 4243).
+Introdotto dal n. I dell’O del 31 ott. 2012 (RU 2012 6069). Abrogato dal n. I dell’O del
+21 ott. 2015, con effetto dal 1° gen. 2016 (RU 2015 4243).
+Introdotto dal n. I dell’O del 31 ott. 2012 (RU 2012 6069). Nuovo testo giusta il n. I
+dell’O del 21 ott. 2015, in vigore dal 1° gen. 2016 (RU 2015 4243).
+Introdotto dal n. I dell’O del 21 ott. 2015, in vigore dal 1° gen. 2016 (RU 2015 4243).
+
+5
+
+172.021.2
+
+Consiglio federale e Amministrazione federale
 
 Sezione 4: Cambio del supporto
 Art. 11
@@ -332,25 +397,13 @@ Art. 13
 
 Abrogazione del diritto vigente
 
-L’ordinanza del 17 ottobre 200710 concernente la comunicazione per via elettronica
+L’ordinanza del 17 ottobre 200716 concernente la comunicazione per via elettronica
 nell’ambito di un procedimento amministrativo è abrogata.
-
-9
-10
-
-Introdotto dal n. I dell’O del 31 ott. 2012, in vigore dal 1° dic. 2012 (RU 2012 6069).
-[RU 2007 5093]
-
-5
-
-172.021.2
 Art. 14
-
-Procedura amministrativa
 
 Modifica del diritto vigente
 
-…11
+…17
 Art. 15
 
 Entrata in vigore e validità
@@ -360,8 +413,10 @@ Entrata in vigore e validità
 
 2016.
 
-11
+16
+17
 
 6
 
+[RU 2007 5093]
 La mod. può essere consultata alla RU 2010 3031.
