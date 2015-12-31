@@ -4,8 +4,8 @@ sr: "0.916.113.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1994/1804_1804_1804"
 title: "Internationales Zucker-Übereinkommen von 1992 vom 20. März 1992 (mit Anhang)"
 lang: "de"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1804_1804_1804/20140101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1994-1804_1804_1804-20140101-de-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1804_1804_1804/20160101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1994-1804_1804_1804-20160101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,7 @@ Von der Bundesversammlung genehmigt am 28. September 19932
 Schweizerische Ratifikationsurkunde hinterlegt am 27. Januar 1994
 Endgültig in Kraft getreten für die Schweiz am 10. Dezember 1996
 
-(Stand am 1. Januar 2014)
+(Stand am 1. Januar 2016)
 
 Kapitel I
 Ziele des Übereinkommens
@@ -79,7 +79,7 @@ AS 1994 1803
 
 0.916.113.1
 
-Landwirtschaft
+Landwirtschaftliche Produktion
 
 4.
 
@@ -191,7 +191,7 @@ für die Guthaben, Einkünfte und sonstigen Vermögenswerte der Organisation.
 
 0.916.113.1
 
-Landwirtschaft
+Landwirtschaftliche Produktion
 
 6. Wird der Sitz der Organisation in ein Land verlegt, das nicht Mitglied der Organisation ist, so hat der Rat vor der Sitzverlegung von der Regierung dieses Landes
 die schriftliche Zusicherung zu erwirken,
@@ -209,8 +209,7 @@ genannten Befreiungen gewährt.
 Regierung des Landes abschliesst, in das der Sitz der Organisation verlegt werden
 soll, bevor die Sitzverlegung erfolgt.
 
-Kapitel IV
-Internationaler Zuckerrat
+Kapitel IVInternationaler Zuckerrat
 Art. 7
 
 Zusammensetzung des Internationalen Zuckerrats
@@ -234,7 +233,7 @@ in seiner Geschäftsordnung ein Verfahren vorsehen, wonach er bestimmte Fragen
 ohne Sitzung entscheiden kann.
 3. Der Rat führt die Unterlagen, die zur Wahrnehmung seiner Aufgaben nach diesem Übereinkommen erforderlich sind, sowie alle sonstigen Unterlagen, die er für
 zweckdienlich hält.
-
+4. Der Rat veröffentlicht einen Jahresbericht sowie weitere sachdienliche Informationen.
 4
 
 4
@@ -243,10 +242,9 @@ zweckdienlich hält.
 
 Internationales Zucker-Übereinkommen von 1992
 
-0.916.113.1
-
-4. Der Rat veröffentlicht einen Jahresbericht sowie weitere sachdienliche Informationen.
 Art. 9
+
+0.916.113.1
 
 Präsident und Vizepräsident des Rates
 
@@ -295,12 +293,13 @@ Stimmen
 Stimmrecht entzogen, werden seine Stimmen auf die übrigen Mitglieder verteilt, und
 zwar entsprechend deren nach Artikel 25 festgelegten Anteilen. Dasselbe Verfahren
 gilt, wenn das Mitglied sein Stimmrecht wiedererlangt, wobei es dann in die Verteilung einbezogen wird.
+
 5
 
 0.916.113.1
 Art. 12
 
-Landwirtschaft
+Landwirtschaftliche Produktion
 
 Abstimmungsverfahren des Rates
 
@@ -334,7 +333,8 @@ Zusammenarbeit mit anderen Organisationen
 in Betracht kommenden Sonderorganisationen der Vereinten Nationen und zwischenstaatlichen Organisationen.
 2. Der Rat informiert die UNCTAD unter Berücksichtigung ihrer besonderen
 Bedeutung für den internationalen Handel in angemessener Weise über seine Tätigkeit und seine Arbeitsprogramme.
-3. Der Rat kann ferner alle geeigneten Massnahmen treffen, um wirksame Verbindungen zu den internationalen Organisationen von Zuckererzeugern, -händlern und verarbeitern zu unterhalten.
+3. Der Rat kann ferner alle geeigneten Massnahmen treffen, um wirksame Verbindungen zu den internationalen Organisationen von Zuckererzeugern, -händlern und
+-verarbeitern zu unterhalten.
 
 6
 
@@ -388,7 +388,7 @@ acht Ausschussmitglieder gewählt.
 
 0.916.113.1
 
-Landwirtschaft
+Landwirtschaftliche Produktion
 
 3. Die Wahl der zusätzlichen acht Mitglieder erfolgt jährlich mit den Stimmen
 gemäss Artikel 11 und Artikel 25. Die gemäss den Absätzen 1 und 2 dieses Artikels
@@ -494,7 +494,7 @@ der Mitglieder des Ausschusses anwesend ist; jedoch müssen diese Mitglieder min
 
 0.916.113.1
 
-Landwirtschaft
+Landwirtschaftliche Produktion
 
 Kapitel VI
 Exekutivdirektor und Personal
@@ -599,7 +599,7 @@ Vorjahresanteil angepasst.
 0.916.113.1
 c)
 
-Landwirtschaft
+Landwirtschaftliche Produktion
 
 Für Mitglieder mit nur sechs Stimmen erfolgt erst dann eine Anpassung
 gemäss Buchstabe b, wenn ihr Anteil an der Gesamtmenge aller Mitglieder
@@ -694,7 +694,7 @@ unabhängigen Bücherrevisor geprüfte Aufstellung über die Einnahmen und Ausga
 
 0.916.113.1
 
-Landwirtschaft
+Landwirtschaftliche Produktion
 
 ben der Organisation während des betreffenden Jahres zur Genehmigung und Veröffentlichung vorgelegt.
 
@@ -797,7 +797,7 @@ Verpflichtungen einzugehen.
 
 0.916.113.1
 
-Landwirtschaft
+Landwirtschaftliche Produktion
 
 Kapitel XI
 Vorbereitung eines neuen Übereinkommens
@@ -890,7 +890,7 @@ eine an den Depositar gerichtete schriftliche Rücktrittsanzeige von diesem Übe
 
 0.916.113.1
 
-Landwirtschaft
+Landwirtschaftliche Produktion
 
 2. Der Rücktritt nach diesem Artikel wird 30 Tage nach Eingang der Anzeige beim
 Depositar wirksam.
@@ -972,15 +972,16 @@ bis 31. Dez. 2003 mit der Resolution vom 30. Mai 2001 (AS 2001 2746),
 bis 31. Dez. 2005 mit der Resolution vom 29. Mai 2003 (AS 2003 2451),
 bis 31. Dez. 2007 mit der Resolution vom 26. Mai 2005 (AS 2005 2643),
 bis 31. Dez. 2011 mit der Resolution vom 28. Mai 2009 (AS 2009 3435),
-bis 31. Dez. 2013 mit der Resolution vom 2. Juni 2011 (AS 2013 197) und
-bis 31. Dez. 2015 mit der Resolution vom 6. Juni 2013 (AS 2013 2105).
+bis 31. Dez. 2013 mit der Resolution vom 2. Juni 2011 (AS 2013 197),
+bis 31. Dez. 2015 mit der Resolution vom 6. Juni 2013 (AS 2013 2105) und
+bis 31. Dez. 2017 mit der Resolution vom 25. Juni 2015 (AS 2015 2643).
 [AS 1991 454]
 
 19
 
 0.916.113.1
 
-Landwirtschaft
+Landwirtschaftliche Produktion
 
 Zu Urkund dessen haben die hierzu gehörig befugten Unterzeichneten dieses Übereinkommen an den neben ihrer Unterschrift vermerkten Tagen unterschrieben.
 Geschehen zu Genf am zwanzigsten März neunzehnhundertzweiundneunzig.
@@ -1123,7 +1124,7 @@ als Mitglied der mit dem Übereinkommen von 1987 gegründeten Internationalen Zu
 
 0.916.113.1
 
-Landwirtschaft
+Landwirtschaftliche Produktion
 
 Geltungsbereich am 18. Dezember 20128
 Vertragsstaaten
@@ -1171,6 +1172,7 @@ Moldau
 Mosambik
 Nicaragua
 Nigeria
+Pakistan
 
 20. Oktober
 1998 B
@@ -1237,6 +1239,8 @@ Nigeria
 2010 B
 19. Oktober
 1999 B
+22. Januar
+2002 B
 
 20. Oktober
 1998
@@ -1295,6 +1299,8 @@ Nigeria
 2010
 19. Oktober
 1999
+22. Januar
+2002
 
 8
 
@@ -1314,7 +1320,6 @@ Beitritt (B)
 
 Inkrafttreten
 
-Pakistan
 Paraguay
 Philippinen
 Rumänien
@@ -1337,8 +1342,6 @@ Ungarn
 Vereinigte Arabische Emirate
 Vietnam
 
-22. Januar
-2002 B
 19. September 2005 B
 14. November 1996 B
 10. Dezember 1999 B
@@ -1373,8 +1376,6 @@ Vietnam
 2007 B
 16. November 2000 B
 
-22. Januar
-2002
 19. September 2005
 10. Dezember 1996
 10. Dezember 1999
@@ -1416,4 +1417,4 @@ Sudan
 
 24
 
-Landwirtschaft
+Landwirtschaftliche Produktion
