@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "830.110"
 title: "Verordnung zum Gesetz über die Gebäudeversicherung im Kanton Graubünden"
 lang: "it"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/52066/it"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/52069/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9821"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Ordinanza relativa alla legge concernente l'Assicurazione
 fabbricati nel Cantone dei Grigioni (O relativa alla legge
 sull'Assicurazione fabbricati; OLAFab)
-del 26 ottobre 2010 (stato 1 gennaio 2015)
+del 26 ottobre 2010 (stato 1 gennaio 2016)
 
 emanata dal Governo il 26 ottobre 2010
 visto l'art. 45 cpv. 1 della Costituzione cantonale1)
@@ -66,8 +66,8 @@ a)
 le installazioni e le attrezzature appartenenti al proprietario dello stesso,
 all'inquilino, all'affittuario o al gerente dell'impianto che sono integrati nel
 fabbricato e lo completano;
-b)
-impianti per la produzione di energie alternative.
+b) * impianti per la produzione di energie alternative;
+c) * costruzioni annesse stabilmente al fabbricato quali la rimessa, il garage, la pergola.
 2
 Gli oggetti accessori sono considerati alla stregua degli oggetti principali.
 3
@@ -92,15 +92,18 @@ L'Assicurazione fabbricati disciplina i dettagli dell'appartenenza delle parti d
 Art. 5
 Fabbricati non assicurati
 1
-Non sono assicurati i fabbricati il cui valore a nuovo non raggiunge i 20 000 franchi.
-Art. 6
-Oggetti simili a fabbricati
-1
-Gli oggetti simili a fabbricati sono prodotti dell'attività edilizia immobili, costruiti
-con materiali duraturi, che non sono considerati fabbricati ai sensi della legge.
+Non sono assicurati fabbricati le cui spese di acquisizione non raggiungono i
+20 000 franchi. *
+
 2
 
 830.110
+Art. 6
+1
+…*
+
+Oggetti simili a fabbricati
+
 Art. 7
 Franchigia
 1
@@ -174,7 +177,6 @@ senza successo a porre rimedio alla situazione di rischio entro un termine adegu
 In casi particolari con rischio importante l'esclusione può essere decisa immediata mente.
 3
 Fabbricati con un valore attuale del 30 percento e inferiore vengono esclusi dai rischi di danni causati da vento tempestoso e pressione della neve.
-
 3
 
 830.110
@@ -361,7 +363,7 @@ Debitore del premio
 La fattura del premio deve essere saldata da chi al momento dell'emissione della
 fattura è proprietario del fabbricato.
 2
-Il premio viene fatturato per l'intero fabbricato. *
+Se il fabbricato è di proprietà di più persone, queste ultime nominano un rappresentante competente per la fatturazione. In caso di omissione sarà l'Assicurazione fab bricati a nominare un rappresentante. *
 3
 In caso di proprietà per piani, la comunione dei proprietari per piani è debitrice del
 premio. *
@@ -407,8 +409,9 @@ abitazioni.
 Art. 34
 Diritto transitorio
 1
-La suddivisione dei fabbricati in classi di fabbricati e classi di supplemento comprese eventuali riduzioni dei premi addizionali, avvenuta sulla base delle disposizioni esecutive di diritto previgente, rimane valida fino alla prossima stima ufficiale o
-fino alla valutazione del rischio da parte dell'Assicurazione fabbricati.
+La suddivisione dei fabbricati in classi di fabbricati avvenuta sulla base delle di sposizioni esecutive di diritto previgente e l'attribuzione di un premio per il rischio
+elementare ai fabbricati rimangono valide fino alla prossima stima ufficiale oppure
+fino a nuova valutazione del rischio da parte dell'Assicurazione fabbricati. *
 Art. 34a *
 
 Regolamentazione transitoria relativa alla revisione parziale del 25
@@ -416,20 +419,33 @@ novembre 2014
 1
 Tutte le fatture dei premi allestite a partire dal 1° gennaio 2015, incluse quelle per
 l'assicurazione per fabbricati in costruzione, vengono calcolate secondo il nuovo regolamento tariffario.
-Art. 35
-Abrogazione del diritto previgente
-1
-La presente ordinanza entra in vigore insieme alla legge concernente l'assicurazio ne fabbricati nel Cantone dei Grigioni del 15 giugno 20101).
+Art. 34b *
 
-1)
+Disposizione transitoria relativa alla revisione parziale del 30 giugno
+2015
+1
+I proprietari e gli amministratori di proprietà collettiva di fabbricati e oggetti simili
+a fabbricati che dopo la presente revisione parziale non saranno più assicurati, saran no informati al più tardi tre mesi prima dell'entrata in vigore della revisione parziale
+in merito all'esclusione dall'assicurazione dei loro fabbricati e oggetti.
 
 8
-
-CSC 830.100; 1° gennaio 2011
 
 830.110
 2
 
+Fabbricati che precedentemente all'entrata in vigore della presente revisione parziale non erano assicurati obbligatoriamente nonché parti di fabbricati che a titolo di
+novità sono inclusi nell'assicurazione, sono assicurati a partire:
+a)
+dalla presentazione della domanda all'Assicurazione fabbricati;
+b)
+dalla presentazione della domanda all'Ufficio delle stime;
+c)
+dalla prossima stima di revisione.
+Art. 35
+Abrogazione del diritto previgente
+1
+La presente ordinanza entra in vigore insieme alla legge concernente l'assicurazio ne fabbricati nel Cantone dei Grigioni del 15 giugno 20101).
+2
 A tale data sono abrogati i seguenti atti normativi:
 a)
 Disposizioni esecutive della legge concernente l'assicurazione fabbricati nel
@@ -445,12 +461,14 @@ Ordinanza concernente la delimitazione fra l'assicurazione fabbricati e l'assicu
 e)
 Ordinanza sulla stima dei danni del 10 dicembre 19706).
 
+1)
 2)
 3)
 4)
 5)
 6)
 
+CSC 830.100; 1° gennaio 2011
 AGS 2000, 3894; CSC 830.120
 AGS 1970, 392; CSC 830.200
 AGS 1993, 2915; CSC 830.300
@@ -505,6 +523,13 @@ Decisione
 25.11.2014
 25.11.2014
 25.11.2014
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
 
 10
 
@@ -551,6 +576,13 @@ Entrata in vigore
 01.01.2015
 01.01.2015
 01.01.2015
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 
 Elemento
 atto normativo
@@ -595,6 +627,13 @@ Art. 29 cpv. 2
 Art. 29 cpv. 3
 Art. 30 cpv. 2
 Art. 34a
+Art. 3 cpv. 1, b)
+Art. 3 cpv. 1, c)
+Art. 5 cpv. 1
+Art. 6 cpv. 1
+Art. 29 cpv. 2
+Art. 34 cpv. 1
+Art. 34b
 
 Cambiamento
 prima versione
@@ -639,6 +678,13 @@ modifica
 introduzione
 introduzione
 introduzione
+modifica
+introduzione
+modifica
+abrogazione
+modifica
+modifica
+introduzione
 
 Rimando AGS
 2014-032
@@ -682,12 +728,23 @@ Rimando AGS
 2014-032
 2014-032
 2014-032
+2015-020
+2015-020
+2015-020
+2015-020
+2015-020
+2015-020
+2015-020
 
 830.110
 
 Tabella modifiche - Secondo articolo
 Elemento
 atto normativo
+Art. 3 cpv. 1, b)
+Art. 3 cpv. 1, c)
+Art. 5 cpv. 1
+Art. 6 cpv. 1
 Art. 9 cpv. 4
 Art. 11 cpv. 1
 Art. 11 cpv. 1, c)
@@ -726,12 +783,19 @@ Art. 24
 Art. 28 cpv. 1
 Art. 28 cpv. 3
 Art. 29 cpv. 2
+Art. 29 cpv. 2
 Art. 29 cpv. 3
 Art. 30 cpv. 2
+Art. 34 cpv. 1
 Art. 34a
+Art. 34b
 
 Decisione
 26.10.2010
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
 25.11.2014
 25.11.2014
 25.11.2014
@@ -770,12 +834,19 @@ Decisione
 25.11.2014
 25.11.2014
 25.11.2014
+30.06.2015
 25.11.2014
 25.11.2014
+30.06.2015
 25.11.2014
+30.06.2015
 
 Entrata in vigore
 01.01.2011
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 01.01.2015
 01.01.2015
 01.01.2015
@@ -814,12 +885,19 @@ Entrata in vigore
 01.01.2015
 01.01.2015
 01.01.2015
+01.01.2016
 01.01.2015
 01.01.2015
+01.01.2016
 01.01.2015
+01.01.2016
 
 Cambiamento
 prima versione
+modifica
+introduzione
+modifica
+abrogazione
 introduzione
 modifica
 modifica
@@ -858,11 +936,18 @@ abrogazione
 modifica
 modifica
 modifica
+modifica
 introduzione
+introduzione
+modifica
 introduzione
 introduzione
 
 Rimando AGS
+2015-020
+2015-020
+2015-020
+2015-020
 2014-032
 2014-032
 2014-032
@@ -901,8 +986,11 @@ Rimando AGS
 2014-032
 2014-032
 2014-032
+2015-020
 2014-032
 2014-032
+2015-020
 2014-032
+2015-020
 
 11
