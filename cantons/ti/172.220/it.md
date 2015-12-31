@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "172.220"
 title: "Regolamento sulle deleghe di competenze decisionali"
 lang: "it"
-version: "2015-12-10"
-source: "https://www.lexfind.ch/tolv/123380/it"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/123382/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22192"
 format: "pdf"
 ---
@@ -99,8 +99,17 @@ Cpv. modificato dal R 18.2.2014; in vigore dal 1.3.2014 - BU 2014, 115.
 Art. modificato dal R 18.2.2014; in vigore dal 1.3.2014 - BU 2014, 115.
 6
 
+revoca delega
+con risoluzione n. 85 del 20 gennaio 2016 il Consiglio di Stato ha sospeso ogni delega ai Dipartimenti e alle unità amministrative subordinate relativa al
+conferimento di mandati di gestione corrente superiori afr. 5’000.– per l’anno 2016.
+Sono considerati mandati esterni di gestione corrente gli incarichi a persone per prestazioni di lavoro e professionali riferite a studi, ricerche, calcoli,
+perizie, progettazioni, pareri e consulenze. Sono invece escluse le commesse (acquisti e forniture).
+
+BU 2016, 19.
+
 Allegato
 al Regolamento sulle deleghe di competenze decisionali,
+
 del 24 agosto 1994
 Le deleghe contenute nel presente allegato sono suddivise per competenze dipartimentali e per numero di legge o regolamento, secondo la Raccolta
 ufficiale delle leggi del Cantone Ticino. Ciò permette una doppia possibilità di ricerca.
