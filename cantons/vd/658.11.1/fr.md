@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "658.11.1"
 title: "ARRÊTÉ d'application dans le Canton de Vaud de la loi fédérale du 14 décembre 1990 sur l'impôt fédéral direct"
 lang: "fr"
-version: "2010-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/38bf42bf-73e9-4f6c-85c9-d66859ce5b37/html"
+version: "2016-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/658.11.1?id=1722dd54-32b0-4242-b787-c5982f04996d"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19267"
 format: "portal-html"
 ---
@@ -55,7 +55,7 @@ arrête
 
 ###### Art. 6[^5]
 
-<sup>1</sup> L'autorité cantonale compétente en matière de remise d'impôt, au sens de l'article 102, alinéa 4, LIFD[^1] , est l'Administration cantonale de l'impôt fédéral direct. Cette compétence peut être déléguée aux autorités de taxation.
+<sup>1</sup> L'autorité cantonale compétente en matière de remise d'impôt, au sens de l'article 167b, alinéa 1 LIFD[^1] , est l'Administration cantonale de l'impôt fédéral direct. Cette compétence peut être déléguée aux autorités de taxation.
 
 ###### Art. 7
 
@@ -65,7 +65,7 @@ arrête
 
 ###### Art. 8[^6]
 
-<sup>1</sup> L'autorité cantonale compétente pour la poursuite des délits fiscaux est celle que prévoit le Code de procédure pénale du 12 septembre 1967 .
+<sup>1</sup> L'autorité cantonale compétente pour la poursuite des délits fiscaux est celle que prévoit la loi du 19 mai 2009 d'introduction du Code de procédure pénale suisse[^7] .
 
 ###### Art. 9
 
