@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "910.111"
 title: "Verordnung über Produktion und Vermarktung in der Landwirtschaft"
 lang: "fr"
-version: "2011-08-01"
-source: "https://www.lexfind.ch/tolv/101237/fr"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/101243/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19740"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance
 sur la production et la commercialisation dans l'agriculture (OPCA)
-du 05.11.1997 (état au 01.08.2011)
+du 05.11.1997 (état au 01.01.2016)
 
 Le Conseil-exécutif du canton de Berne,
 vu l’article 51 de la loi cantonale du 16 juin 1997 sur l’agriculture (LCAB) 1),
@@ -30,7 +30,8 @@ cantonale sur l'agriculture (LCAB) dans les domaines de la promotion de
 l'innovation, de la qualité et de la commercialisation.
 
 2 Promotion des projets créateurs de plus-value et innovateurs
-dans l’agriculture ainsi que des mesures de promotion des ventes *
+dans l’agriculture ainsi que des mesures de promotion des
+ventes *
 Art. 2
 Conditions de subventionnement
 1
@@ -41,7 +42,6 @@ a
 b*
 c
 d
-e
 
 1)
 
@@ -49,25 +49,25 @@ préservent ou renforcent la compétitivité de l'agriculture, dans le respect
 de la législation sur la protection de la nature et de l'environnement;
 aient pour but le maintien des parts de marché ou des effets positifs sur la
 création régionale de plus-value;
-profitent à moyen ou à long terme au canton tout entier, à une région toute
-entière ou à tout le moins à un nombre important des producteurs et
+profitent à moyen ou à long terme au canton tout entier, à une région
+toute entière ou à tout le moins à un nombre important des producteurs et
 productrices d'une région;
 soient portés par un organisme responsable dans lequel sont représentés
 tous les secteurs;
-recherchent et mettent à profit les synergies possibles avec d'autres
-projets similaires;
 
 RSB 910.1
 * Tableaux des modifications à la fin du document
 97-110
 
-2
-
 910.111
 
-f*
+2
 
-satisfassent, sur le plan opérationnel, aux exigences requises pour
+e
+
+recherchent et mettent à profit les synergies possibles avec d'autres
+projets similaires;
+f * satisfassent, sur le plan opérationnel, aux exigences requises pour
 atteindre les objectifs visés par les projets ou les mesures;
 g * soient soumis, pendant la durée complète, à un contrôle de résultats axé
 sur l’efficacité ou à une évaluation et
@@ -89,13 +89,14 @@ consolidation;
 b
 pour des mesures de promotion des ventes, sans limite de durée.
 2
-Sont réputées coûts déterminants les dépenses indispensables à la réalisation
-adéquate du projet ou des mesures. Elles comprennent
+Sont réputées coûts déterminants les dépenses indispensables à la
+réalisation adéquate du projet ou des mesures. Elles comprennent
 a*
 
-pour les projets innovateurs et les projets créateurs de plus-value, les frais
-liés à la planification, à la mise en place (à l’exclusion de l’infrastructure), à
-la coordination et aux mesures dans le domaine de la communicationmarketing,
+pour les projets innovateurs et les projets créateurs de plus-value, les
+frais liés à la planification, à la mise en place (à l’exclusion de
+l’infrastructure), à la coordination et aux mesures dans le domaine de la
+communication-marketing,
 b
 pour les mesures de promotion des ventes, uniquement les dépenses
 liées à la communication-marketing.
@@ -113,16 +114,16 @@ Si le crédit budgétisé ne suffit pas au soutien de tous les projets et les
 mesures jugés dignes de promotion, la priorité est donnée aux subventions
 destinées aux projets et aux mesures ayant bénéficié d'un soutien déjà l'année
 précédente. *
-3
-
-Si une sélection doit être faite entre les projets nouvellement présentés, la
-préférence est donnée aux projets ou aux mesures les plus porteurs pour la
-région concernée. *
 
 3
 
 910.111
 
+3
+
+Si une sélection doit être faite entre les projets nouvellement présentés, la
+préférence est donnée aux projets ou aux mesures les plus porteurs pour la
+région concernée. *
 Art. 5 *
 Procédure
 1
@@ -150,46 +151,44 @@ coopération régionaux. *
 
 …*
 
-3 Contrôle de la production de lait et consultation pour la
-production et la transformation laitières *
+3 Contrôle de la production primaire de denrées alimentaires
+d’origine animale et de l’abattage et consultation en économie
+laitière *
 Art. 6 *
-Contrôle des unités d’élevage et des animaux *
+
+Contrôle de la production primaire de denrées alimentaires
+d’origine animale et de l’abattage *
 1
-Les contrôles selon l’article 12, alinéa 1 de l’ordonnance fédérale du 23
-novembre 2005 sur la qualité du lait (OQL) 1) ainsi que les sanctions selon
-l’article 14 OQL incombent au Laboratoire cantonal. Ce dernier intervient aussi
-à la demande des vétérinaires officiels. *
+Le contrôle de la production primaire de denrées alimentaires d’origine
+animale et de l’abattage incombe au Service vétérinaire cantonal. *
 2
 
-Le Laboratoire cantonal communique aussi les interdictions de livrer du lait
-selon l’article 14 OQL aux acheteurs et acheteuses de lait. *
+Les collaborateurs et collaboratrices du Service vétérinaire cantonal exercent
+leur fonction en qualité d’organes de la police judiciaire. *
 3
 
-Les contrôles par des vétérinaires officiels selon l’article 12, alinéa 2 OQL
-incombent aux organes vétérinaires de l’Office vétérinaire cantonal. Lesdits
-organes procèdent aux examens vétérinaires nécessaires selon l’article 12,
-alinéa 3 OQL et interviennent aussi à la demande du Laboratoire cantonal. *
-Art. 6a *
-Consultation pour la production et la transformation laitières *
-1
-Le canton propose une consultation pour la production et la transformation
-laitières, au cas où une convention en la matière avec la branche et la
-Confédération selon l’article 13 OQL2) aboutit. *
-1)
-2)
-
-RS 916.351.0
-RS 916.351.0
-
+Le Service vétérinaire cantonal dénonce les infractions aux dispositions de la
+législation sur les denrées alimentaires à l’autorité de poursuite pénale. Dans
+les cas de peu de gravité, il peut renoncer à une dénonciation pénale. *
 4
+
+Il communique les interdictions de livrer du lait aux acheteurs et acheteuses
+de lait. *
 
 910.111
 
+4
+
+Art. 6a *
+Consultation en économie laitière *
+1
+Le canton peut promouvoir la consultation en économie laitière dans le cadre
+de la convention intercantonale du 25 septembre 2006 de mise en œuvre en
+matière de consultation en économie laitière. *
 2
 
-ll peut prendre en charge les coûts de la consultation cantonale à concurrence
-de 30 pour cent au plus; cette part est calculée sur la base du coût complet
-après déduction de la contribution fédérale selon l’article 13 OQL.
+…*
+
 3
 
 La consultation destinée aux différents acteurs du marché a lieu sur mandat.
@@ -235,8 +234,8 @@ Art. 15
 Subventions fédérales pour les animaux de rente *
 1
 L'OAN rend les décisions nécessaires au versement des subventions
-fédérales liées aux animaux de rente; l'élevage du bétail n'est pas concerné par
-cette disposition. *
+fédérales liées aux animaux de rente; l'élevage du bétail n'est pas concerné
+par cette disposition. *
 2
 
 Les articles 19 à 22 s'appliquent par analogie; le plafond des subventions au
@@ -253,6 +252,10 @@ Art. 15b *
 
 …
 
+5
+
+910.111
+
 Art. 16 *
 Subventions à l’encouragement de la commercialisation *
 1
@@ -260,21 +263,18 @@ Les producteurs et les productrices de bétail de boucherie des espèces
 bovine, ovine et caprine ou d’animaux destinés à l’engraissement donnant droit
 à subvention peuvent recevoir des subventions sous forme de subventions de
 base ou de subventions de transport. *
-
-5
 2
 
-910.111
 Ces subventions ne sont versées que pour les animaux
 
 a
 
 qui ont été amenés, mis aux enchères et ont fait l’objet d’un décompte
-consigné dans un procès-verbal officiel sur des marchés publics agréés au
-sens de l’article 6 de l’ordonnance fédérale du 26 novembre 2003 sur les
-marchés du bétail de boucherie et de la viande (ordonnance sur le bétail
-de boucherie, OBB)1) par une organisation au sens de l’article 26, alinéa 1,
-lettre b OBB, ou
+consigné dans un procès-verbal officiel sur des marchés publics agréés
+au sens de l’article 6 de l’ordonnance fédérale du 26 novembre 2003 sur
+les marchés du bétail de boucherie et de la viande (ordonnance sur le
+bétail de boucherie, OBB)1) par une organisation au sens de l’article 26,
+alinéa 1, lettre b OBB, ou
 b * qui proviennent de la zone de montagne ou de la zone des collines, ont
 été abattus dans un abattoir agréé par l’OAN et ont été directement
 commercialisés.
@@ -286,9 +286,9 @@ provenir d’exploitations qui fournissent les prestations écologiques
 requises en vertu de l’ordonnance du 7 décembre 1998 sur les paiements
 directs versés dans l’agriculture (ordonnance sur les paiements directs,
 OPD)2),
-b * avant la vente, avoir été détenus sur l’exploitation au moins trois mois pour
-les animaux de l’espèce bovine, ou au moins deux mois pour les animaux
-des espèces ovine et caprine.
+b * avant la vente, avoir été détenus sur l’exploitation au moins trois mois
+pour les animaux de l’espèce bovine, ou au moins deux mois pour les
+animaux des espèces ovine et caprine.
 4
 En ce qui concerne les moutons et les chèvres, les subventions au sens de
 l’alinéa 1 ne sont en outre allouées que si quatre animaux au moins sont
@@ -303,26 +303,28 @@ Après avoir consulté des organisations cantonales représentatives de
 producteurs ou de branches, l’OAN édicte des directives internes à
 l’administration sur *
 a
-b
-c
-d
+
 1)
 2)
 
 la détermination de la subvention de base selon la catégorie d’animaux, la
 zone du cadastre de production, la forme de production, l’âge et la qualité
 des animaux,
+RS 916.341
+RS 910.13
+
+910.111
+b
+c
+d
+
+6
+
 la détermination de la subvention de transport selon la distance entre
 l’exploitation de provenance de l’animal et la place de marché agréée,
 la détermination des subventions aux frais d’exploitation au sens de
 l’article 17, alinéas 2 et 4,
 les procès-verbaux officiels d’admission ou de décompte.
-RS 916.341
-RS 910.13
-
-6
-
-910.111
 
 Art. 17 *
 Subventions aux frais d’exploitation *
@@ -342,23 +344,22 @@ pour les marchés de veaux, à cinq francs par veau d’étal au plus,
 pour les marchés de moutons, à trois francs par mouton au plus.
 3
 Sur demande de l’organisme responsable, il est possible d’allouer des
-subventions - équivalant au plus au tiers des dépenses à prendre en compte - à
-des foires et des marchés de bétail d’élevage ou de rente organisés dans le
+subventions - équivalant au plus au tiers des dépenses à prendre en compte à des foires et des marchés de bétail d’élevage ou de rente organisés dans le
 canton de Berne et d’importance régionale ou suprarégionale, lorsqu’ils
 contribuent à encourager la vente de bétail.
 4
 
 Une subvention aux frais d’exploitation liés à l’organisation d’expositions
-d’animaux peut être allouée aux organisations locales reconnues; la subvention
-s’élève à cinq francs au plus par animal exposé. *
+d’animaux peut être allouée aux organisations locales reconnues; la
+subvention s’élève à cinq francs au plus par animal exposé. *
 5
 
 L’OAN peut au besoin conclure avec des organisations représentatives de
 producteurs ou de branches telles que la LOBAG ou PROVIANDE des contrats
 de prestations pour l’organisation de marchés sur des places de marché
 publiques locales agréées au sens de l’article 6, alinéa 2 OBB ainsi que pour la
-prise en charge de services d’intérêt public. Les frais de prestations qui ont déjà
-été compensés par d’autres sources ne sont pas indemnisés.
+prise en charge de services d’intérêt public. Les frais de prestations qui ont
+déjà été compensés par d’autres sources ne sont pas indemnisés.
 Art. 17a * Subventions au dressage
 1
 Une subvention de 300 francs au plus par animal peut être allouée pour le
@@ -372,10 +373,14 @@ d’un examen de dressage.
 Après avoir consulté la Fédération bernoise d’élevage chevalin, l’OAN édicte
 des directives internes à l’administration sur
 a
+
+la détermination de la subvention au dressage;
+
+7
 b
 c
 
-la détermination de la subvention au dressage;
+910.111
 les exigences auxquelles doivent satisfaire le dressage et les examens;
 les demandes de subvention et les décomptes.
 
@@ -384,23 +389,18 @@ Exécution *
 1
 L’exécution incombe à l’OAN, pour autant qu’elle n’est pas confiée à des tiers
 au moyen de contrats de prestations.
-
-7
-
-910.111
-
 2
 
-Les demandes de subventions au sens de l’article 16, alinéa 2, lettre a doivent
-être présentées le jour du marché au bureau chargé des décomptes de la place
-de marché. *
+Les demandes de subventions au sens de l’article 16, alinéa 2, lettre a
+doivent être présentées le jour du marché au bureau chargé des décomptes de
+la place de marché. *
 3
 
-Les demandes de subventions au sens de l’article 16, alinéa 2, lettre b doivent
-être présentées à l’OAN au plus tard 90 jours après le jour de l’abattage pour
-les animaux de l’espèce bovine et au plus tard un an après l’abattage pour les
-animaux des espèces ovine et caprine; l’OAN peut écourter le délai d’un an
-pour certaines catégories d’animaux. *
+Les demandes de subventions au sens de l’article 16, alinéa 2, lettre b
+doivent être présentées à l’OAN au plus tard 90 jours après le jour de
+l’abattage pour les animaux de l’espèce bovine et au plus tard un an après
+l’abattage pour les animaux des espèces ovine et caprine; l’OAN peut écourter
+le délai d’un an pour certaines catégories d’animaux. *
 4
 
 Les demandes de subventions au sens de l’article 17, alinéas 3 et 4 doivent
@@ -415,18 +415,22 @@ Subventions fédérales
 1. Contrôle *
 1
 Les communes contrôlent les données des relevés nécessaires au versement
-des subventions agricoles et procèdent aux contrôles des champs; le chef ou la
-cheffe du service chargé du recensement confirme que le contrôle a bien eu
+des subventions agricoles et procèdent aux contrôles des champs; le chef ou
+la cheffe du service chargé du recensement confirme que le contrôle a bien eu
 lieu, mais n'indique pas que les données sont correctes. *
 2
+3
 
 L'OAN effectue des contrôles complémentaires au moyen de sondages. *
-
-3
 
 Lorsque le requérant ou la requérante sollicite aussi des subventions prévues
 par la législation sur la protection de la nature, ou lorsque cela paraît justifié
 pour d'autres motifs, le contrôle est coordonné avec d'autres organes.
+
+910.111
+
+8
+
 4
 
 Le respect des règles régissant la preuve des prestations écologiques, la
@@ -437,15 +441,6 @@ d’estivage (OCest)1) est contrôlé par la Commission de contrôle pour une
 agriculture ménageant l’environnement et respectueuse des animaux dans le
 canton de Berne (KUL) et d’autres organisations similaires reconnues par
 l’OAN. Ce dernier effectue des contrôles au moyen de sondages. *
-
-1)
-
-RS 910.133
-
-8
-
-910.111
-
 5
 
 L'OAN a recours à ladite commission pour procéder au contrôle du respect
@@ -456,23 +451,23 @@ déposé de demande pour que leur production soit reconnue en tant que telle. *
 Art. 20 *
 2. Versement *
 1
-L'OAN verse les subventions lorsque les conditions définies dans la législation
-fédérale sont remplies. *
+L'OAN verse les subventions lorsque les conditions définies dans la
+législation fédérale sont remplies. *
 2
 
 Les demandes de versement des paiements directs sont saisies par le biais
 de la page Internet communiquée par l’OAN dans un système électronique
-sécurisé au plus tard à la date de relevé, conformément à l'ordonnance fédérale
-du 7 décembre 1998 sur le relevé et le traitement de données agricoles
-(Ordonnance sur les données agricoles)2). *
+sécurisé au plus tard à la date de relevé, conformément à l'ordonnance
+fédérale du 7 décembre 1998 sur le relevé et le traitement de données
+agricoles (Ordonnance sur les données agricoles)2). *
 3
 
 Elles doivent être munies d’une signature électronique qualifiée au sens de
 l’article 2, lettre c, de la loi fédérale du 19 décembre 2003 sur les services de
 certification dans le domaine de la signature électronique (loi sur la signature
 électronique, SCSE)3) ou confirmées par un récapitulatif signé à faire parvenir
-au service de la commune chargé du recensement jusqu’à la date selon l’alinéa
-2. *
+au service de la commune chargé du recensement jusqu’à la date selon
+l’alinéa 2. *
 4
 
 L’OAN adresse aux exploitants et aux exploitantes les données d’accès et les
@@ -480,6 +475,19 @@ L’OAN adresse aux exploitants et aux exploitantes les données d’accès et l
 postale ou électronique selon les indications qu’ils ont fournies. Les décisions
 concernant les subventions sont envoyées par courrier et peuvent également
 être consultées sur Internet au moyen des données d’accès. *
+
+1)
+2)
+3)
+
+RS 910.133
+RS 919.117.71
+RS 943.03
+
+9
+
+910.111
+
 Art. 21
 
 Aides financières et indemnités
@@ -496,17 +504,6 @@ Les demandes d'aide financière doivent être déposées à l'OAN. *
 
 La KUL est indemnisée pour les contrôles effectués au sens de l'article 19, 5e
 alinéa.
-
-2)
-3)
-
-RS 919.117.71
-RS 943.03
-
-9
-
-910.111
-
 Art. 22
 2. Limitation
 1
@@ -547,15 +544,19 @@ mandats confiés relevant de l’exécution de la présente ordonnance en matiè
 de police des épizooties ainsi que de protection des sols et de l’environnement
 justifient un tel accès: *
 a
+
+l’Office des affaires communales et de l’organisation du territoire,
+
+910.111
+
+10
+
 b
 c
 d
 e
 f
 
-1)
-
-l’Office des affaires communales et de l’organisation du territoire,
 l’Office des eaux et des déchets,
 les commissaires aux ruchers,
 les offices de recensement des communes,
@@ -564,18 +565,11 @@ les organismes responsables des projets subventionnés en vertu de
 l’ordonnance fédérale du 4 avril 2001 sur la promotion régionale de la
 qualité et de la mise en réseau des surfaces de compensation écologique
 dans l’agriculture (ordonnance sur la qualité écologique, OQE) 1),
-RS 910.14
-
-10
-
-910.111
-
 g
-h
-i
-
 les organisations de contrôle,
+h
 les préfectures,
+i
 le Service juridique de la Direction de l’économie publique.
 4
 Il dresse une liste de tous les droits d’accès attribués nommément à des
@@ -583,8 +577,9 @@ personnes internes et externes à l’office. *
 5
 
 L'Intendance des impôts et le service compétent de l'OAN limitent l'accès par
-appel des données de telle manière que les services lançant l'appel ne puissent
-accéder qu'aux données dont ils ont besoin pour accomplir leurs tâches.
+appel des données de telle manière que les services lançant l'appel ne
+puissent accéder qu'aux données dont ils ont besoin pour accomplir leurs
+tâches.
 Art. 25
 Voies de droit *
 1
@@ -609,7 +604,17 @@ procédure et la juridiction administratives (LPJA)2). *
 7 Dispositions transitoires et finales
 Art. 26
 
+1)
+2)
+
+RS 910.14
+RSB 155.21
+
 …
+
+11
+
+910.111
 
 Art. 27
 Caisses d'assurance du bétail
@@ -623,15 +628,6 @@ analogie aux résiliations ultérieures, sauf disposition contraire des statuts.
 
 L'OAN contrôle à la demande de la direction ou d'un membre de la caisse
 d'assurance la comptabilité des caisses régies par le droit public. *
-
-2)
-
-RSB 155.21
-
-11
-
-910.111
-
 Art. 28
 Abrogation d'actes législatifs
 1
@@ -646,10 +642,10 @@ Les actes législatifs suivants sont abrogés:
 ordonnance du 17 novembre 1993 instituant le versement de paiements
 directs dans l'agriculture,
 règlement du 23 avril 1954 sur la Station cantonale d'arboriculture,
-ordonnance du 9 novembre 1965 portant application de la loi fédérale du 2
-octobre 1964 modifiant l'arrêté sur le statut du lait,
-ordonnance du 18 décembre 1974 concernant le service d'inspection et de
-consultation en matière d'économie laitière et le service sanitaire laitier,
+ordonnance du 9 novembre 1965 portant application de la loi fédérale du
+2 octobre 1964 modifiant l'arrêté sur le statut du lait,
+ordonnance du 18 décembre 1974 concernant le service d'inspection et
+de consultation en matière d'économie laitière et le service sanitaire laitier,
 ordonnance du 21 décembre 1988 sur l'assurance du bétail,
 ordonnance du 17 janvier 1990 sur le paiement de contributions aux
 détenteurs d'animaux de rente.
@@ -669,9 +665,14 @@ de la contribution fédérale.
 
 Les données relatives aux clients du Service cantonal d'inspection et de
 consultation en matière d'économie laitière (SICL), fermé au 1er janvier 2007,
-sur le contrôle de la qualité du lait commercialisé seront transmises, en vue des
-contrôles prescrits par le droit fédéral, aux organisations succédant au SICL
-mandatées par la Confédération.
+sur le contrôle de la qualité du lait commercialisé seront transmises, en vue
+des contrôles prescrits par le droit fédéral, aux organisations succédant au
+SICL mandatées par la Confédération.
+
+910.111
+
+12
+
 3
 
 Les données relatives aux clients du SICL sur la consultation en matière
@@ -686,7 +687,7 @@ Au nom du Conseil-exécutif,
 la présidente: Zölch
 le chancelier: Nuspliger
 
-12
+13
 
 910.111
 
@@ -839,8 +840,8 @@ introduit
 titre modifié
 modifié
 modifié
-titre modifié
 modifié
+titre modifié
 modifié
 titre modifié
 titre modifié
@@ -910,7 +911,7 @@ modifié
 03-97
 03-97
 
-13
+910.111
 Décision
 22.10.2003
 22.10.2003
@@ -957,7 +958,7 @@ Décision
 25.10.2006
 25.10.2006
 
-910.111
+14
 Entrée en
 vigueur
 01.01.2004
@@ -1098,8 +1099,8 @@ modifié
 modifié
 modifié
 modifié
-modifié
 titre modifié
+modifié
 
 03-97
 03-97
@@ -1146,7 +1147,7 @@ titre modifié
 06-117
 06-117
 
-14
+15
 Décision
 25.10.2006
 25.10.2006
@@ -1292,8 +1293,8 @@ Art. 19 al. 1
 Art. 20 al. 2
 Art. 20 al. 3
 
-titre modifié
 modifié
+titre modifié
 abrogé
 abrogé
 abrogé
@@ -1382,20 +1383,38 @@ introduit
 11-63
 11-63
 
-15
+910.111
 Décision
 29.06.2011
 29.06.2011
 29.06.2011
 29.06.2011
+04.11.2015
+04.11.2015
+04.11.2015
+04.11.2015
+04.11.2015
+04.11.2015
+04.11.2015
+04.11.2015
+04.11.2015
 
-910.111
+16
 Entrée en
 vigueur
 01.08.2011
 01.08.2011
 01.08.2011
 01.08.2011
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 
 Elément
 
@@ -1407,18 +1426,45 @@ Art. 20 al. 4
 Art. 24 al. 2
 Art. 24 al. 3
 Art. 24 al. 4
+Titre 3
+Art. 6
+Art. 6 al. 1
+Art. 6 al. 2
+Art. 6 al. 3
+Art. 6 al. 4
+Art. 6a
+Art. 6a al. 1
+Art. 6a al. 2
 
 introduit
 modifié
 introduit
 introduit
+modifié
+titre modifié
+modifié
+modifié
+modifié
+introduit
+titre modifié
+modifié
+abrogé
 
 11-63
 11-63
 11-63
 11-63
+15-91
+15-91
+15-91
+15-91
+15-91
+15-91
+15-91
+15-91
+15-91
 
-16
+17
 
 910.111
 
@@ -1452,22 +1498,22 @@ Art. 5 al. 2
 Art. 5 al. 2
 Art. 5 al. 3
 Titre 3
+Titre 3
+Art. 6
 Art. 6
 Art. 6
 Art. 6
 Art. 6
 Art. 6 al. 1
+Art. 6 al. 1
+Art. 6 al. 2
 Art. 6 al. 2
 Art. 6 al. 3
+Art. 6 al. 3
+Art. 6 al. 4
 Art. 6a
 Art. 6a
 Art. 6a
-Art. 6a al. 1
-Art. 6a al. 1
-Art. 7
-Art. 7
-Art. 7
-Art. 8
 
 05.11.1997
 25.10.2006
@@ -1494,22 +1540,22 @@ Art. 8
 19.05.2004
 29.06.2011
 25.10.2006
+04.11.2015
 27.01.1999
 06.09.2000
 25.10.2006
 25.10.2006
+04.11.2015
 27.01.1999
+04.11.2015
 27.01.1999
+04.11.2015
 06.09.2000
+04.11.2015
+04.11.2015
 06.09.2000
 25.10.2006
 25.10.2006
-22.10.2003
-19.05.2004
-27.01.1999
-06.09.2000
-25.10.2006
-27.01.1999
 
 Entrée en
 vigueur
@@ -1538,22 +1584,22 @@ vigueur
 01.08.2004
 01.08.2011
 01.01.2007
+01.01.2016
 01.01.1999
 01.01.2002
 01.01.2007
 01.01.2007
+01.01.2016
 01.05.1999
+01.01.2016
 01.05.1999
+01.01.2016
 01.01.2002
+01.01.2016
+01.01.2016
 01.01.2002
 01.01.2007
 01.01.2007
-01.01.2004
-01.08.2004
-01.05.1999
-01.01.2002
-01.01.2007
-01.05.1999
 
 Modification
 
@@ -1584,22 +1630,22 @@ modifié
 modifié
 abrogé
 modifié
+modifié
 titre modifié
 titre modifié
 modifié
 titre modifié
+titre modifié
+modifié
+modifié
+modifié
 modifié
 modifié
 modifié
 introduit
+introduit
 modifié
 titre modifié
-modifié
-modifié
-modifié
-modifié
-abrogé
-modifié
 
 97-110
 06-117
@@ -1626,31 +1672,40 @@ modifié
 04-41
 11-63
 06-117
+15-91
 99-17
 00-70
 06-117
 06-117
+15-91
 99-17
+15-91
 99-17
+15-91
 00-70
+15-91
+15-91
 00-70
 06-117
 06-117
-03-97
-04-41
-99-17
-00-70
-06-117
-99-17
-
-17
 
 910.111
+
+18
 
 Elément
 
 Décision
 
+Art. 6a
+Art. 6a al. 1
+Art. 6a al. 1
+Art. 6a al. 1
+Art. 6a al. 2
+Art. 7
+Art. 7
+Art. 7
+Art. 8
 Art. 8
 Art. 8
 Art. 8
@@ -1686,16 +1741,16 @@ Art. 16 al. 4
 Art. 16 al. 6
 Art. 17
 Art. 17
-Art. 17
-Art. 17 al. 1
-Art. 17 al. 4
-Art. 17a
-Art. 18
-Art. 18
-Art. 18 al. 2
-Art. 18 al. 3
-Art. 18 al. 3
 
+04.11.2015
+22.10.2003
+19.05.2004
+04.11.2015
+04.11.2015
+27.01.1999
+06.09.2000
+25.10.2006
+27.01.1999
 06.09.2000
 22.10.2003
 25.10.2006
@@ -1731,18 +1786,18 @@ Art. 18 al. 3
 22.08.2007
 19.05.2004
 19.05.2004
-22.08.2007
-06.09.2000
-22.08.2007
-22.08.2007
-19.05.2004
-19.05.2004
-22.08.2007
-22.08.2007
-29.06.2011
 
 Entrée en
 vigueur
+01.01.2016
+01.01.2004
+01.08.2004
+01.01.2016
+01.01.2016
+01.05.1999
+01.01.2002
+01.01.2007
+01.05.1999
 01.01.2002
 01.01.2004
 01.01.2007
@@ -1778,20 +1833,20 @@ vigueur
 01.01.2008
 01.08.2004
 01.08.2004
-01.01.2008
-01.01.2002
-01.01.2008
-01.01.2008
-01.08.2004
-01.08.2004
-01.01.2008
-01.01.2008
-01.08.2011
 
 Modification
 
 Référence ROB
 
+titre modifié
+modifié
+modifié
+modifié
+abrogé
+modifié
+modifié
+abrogé
+modifié
 modifié
 modifié
 abrogé
@@ -1817,8 +1872,8 @@ abrogé
 introduit
 modifié
 abrogé
-modifié
 titre modifié
+modifié
 titre modifié
 modifié
 modifié
@@ -1827,16 +1882,16 @@ introduit
 modifié
 modifié
 titre modifié
-titre modifié
-modifié
-introduit
-introduit
-modifié
-titre modifié
-modifié
-modifié
-modifié
 
+15-91
+03-97
+04-41
+15-91
+15-91
+99-17
+00-70
+06-117
+99-17
 00-70
 03-97
 06-117
@@ -1872,17 +1927,8 @@ modifié
 07-83
 04-41
 04-41
-07-83
-00-70
-07-83
-07-83
-04-41
-04-41
-07-83
-07-83
-11-63
 
-18
+19
 
 910.111
 
@@ -1890,6 +1936,15 @@ Elément
 
 Décision
 
+Art. 17
+Art. 17 al. 1
+Art. 17 al. 4
+Art. 17a
+Art. 18
+Art. 18
+Art. 18 al. 2
+Art. 18 al. 3
+Art. 18 al. 3
 Art. 18 al. 4
 Art. 18 al. 4
 Titre 5
@@ -1925,16 +1980,16 @@ Art. 25
 Art. 25 al. 1
 Art. 25 al. 1
 Art. 25 al. 2
-Art. 25 al. 2
-Art. 25 al. 2
-Art. 25 al. 3
-Art. 25 al. 3
-Art. 25 al. 3
-Art. 25 al. 3
-Art. 25 al. 3
-Art. 25 al. 4
-Art. 25 al. 4
 
+22.08.2007
+06.09.2000
+22.08.2007
+22.08.2007
+19.05.2004
+19.05.2004
+22.08.2007
+22.08.2007
+29.06.2011
 22.08.2007
 29.06.2011
 12.09.2001
@@ -1970,18 +2025,18 @@ Art. 25 al. 4
 27.01.1999
 19.05.2004
 27.01.1999
-25.10.2006
-29.10.2008
-27.01.1999
-22.11.2003
-19.05.2004
-25.10.2006
-29.10.2008
-27.01.1999
-25.10.2006
 
 Entrée en
 vigueur
+01.01.2008
+01.01.2002
+01.01.2008
+01.01.2008
+01.08.2004
+01.08.2004
+01.01.2008
+01.01.2008
+01.08.2011
 01.01.2008
 01.08.2011
 01.05.2001
@@ -2017,20 +2072,20 @@ vigueur
 01.01.1999
 01.08.2004
 01.05.1999
-01.01.2007
-01.01.2009
-01.01.1999
-01.01.2004
-01.08.2004
-01.01.2007
-01.01.2009
-01.05.1999
-01.01.2007
 
 Modification
 
 Référence ROB
 
+titre modifié
+modifié
+introduit
+introduit
+modifié
+titre modifié
+modifié
+modifié
+modifié
 modifié
 modifié
 introduit
@@ -2066,16 +2121,16 @@ titre modifié
 modifié
 modifié
 modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
 
+07-83
+00-70
+07-83
+07-83
+04-41
+04-41
+07-83
+07-83
+11-63
 07-83
 11-63
 01-69
@@ -2111,29 +2166,38 @@ modifié
 99-17
 04-41
 99-17
-06-117
-08-122
-99-17
-03-97
-04-41
-06-117
-08-122
-99-17
-06-117
-
-19
 
 910.111
+
+20
 
 Elément
 
 Décision
 
+Art. 25 al. 2
+Art. 25 al. 2
+Art. 25 al. 3
+Art. 25 al. 3
+Art. 25 al. 3
+Art. 25 al. 3
+Art. 25 al. 3
+Art. 25 al. 4
+Art. 25 al. 4
 Art. 26 al. 1
 Art. 27 al. 2
 Titre T1
 Art. T1-1
 
+25.10.2006
+29.10.2008
+27.01.1999
+22.11.2003
+19.05.2004
+25.10.2006
+29.10.2008
+27.01.1999
+25.10.2006
 27.01.1999
 19.05.2004
 25.10.2006
@@ -2141,6 +2205,15 @@ Art. T1-1
 
 Entrée en
 vigueur
+01.01.2007
+01.01.2009
+01.01.1999
+01.01.2004
+01.08.2004
+01.01.2007
+01.01.2009
+01.05.1999
+01.01.2007
 01.01.1999
 01.08.2004
 01.01.2007
@@ -2150,11 +2223,29 @@ Modification
 
 Référence ROB
 
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 abrogé
 modifié
 introduit
 introduit
 
+06-117
+08-122
+99-17
+03-97
+04-41
+06-117
+08-122
+99-17
+06-117
 99-17
 04-41
 06-117
