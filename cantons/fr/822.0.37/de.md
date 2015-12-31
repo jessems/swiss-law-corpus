@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "822.0.37"
 title: "Verordnung über die Referenztarife der Spitäler und Geburtshäuser"
 lang: "de"
-version: "2015-05-01"
-source: "https://www.lexfind.ch/tolv/31612/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/31613/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6502"
 format: "pdf"
 ---
@@ -56,7 +56,7 @@ des Kantons Freiburg der Freiburger Spitalliste erbracht
 werden können
 b) für alle übrigen Leistungen
 
-9 132.–
+9 082.–
 10 350.–
 
 Art. 1a
