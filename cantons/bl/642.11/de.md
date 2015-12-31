@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "642.11"
 title: "Verordnung für die Sekundarschule"
 lang: "de"
-version: "2014-08-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/642.11/versions/1451/show_as_json"
+version: "2016-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/642.11/versions/1452/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2043"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>für die Sekundarschule
 
-Vom 13.05.2003 (Stand 01.08.2014)
+Vom 13.05.2003 (Stand 01.01.2016)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -323,7 +323,8 @@ beschliesst:
 - h. die Fort- und Weiterbildung der Lehrerinnen und Lehrer;
 - i. das Vorgehen in Konfliktfällen;
 - j. den Einsatz der finanziellen Mittel;
-- k. die Massnahmen zur Förderung einer geschlechtergerechten Pädagogik und der Gleichstellung der Geschlechter.
+- k. \* die Massnahmen zur Förderung einer geschlechtergerechten Pädagogik und der Gleichstellung der Geschlechter;
+- l. \* das Medienkonzept.
 
 ## 4.2 Interne Evaluation
 
@@ -699,6 +700,8 @@ GS 34.0968
 | 08.07.2014 | 01.08.2014 | § 46 | totalrevidiert | wg. GS 2014.073 |
 | 08.07.2014 | 01.08.2014 | § 51 Abs. 1 | geändert | wg. GS 2014.073 |
 | 08.07.2014 | 01.08.2014 | § 51 Abs. 2 | geändert | wg. GS 2014.073 |
+| 22.12.2015 | 01.01.2016 | § 28 Abs. 2, Bst. k. | geändert | GS 2015.097 |
+| 22.12.2015 | 01.01.2016 | § 28 Abs. 2, Bst. l. | eingefügt | GS 2015.097 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -720,6 +723,8 @@ GS 34.0968
 | § 20 | 09.11.2004 | 01.08.2004 | aufgehoben | GS 35.271 |
 | § 22 | 10.01.2006 | 01.08.2006 | Titel geändert | GS 35.863 |
 | § 27 Abs. 4 | 09.11.2004 | 01.08.2005 | aufgehoben | GS 35.290 |
+| § 28 Abs. 2, Bst. k. | 22.12.2015 | 01.01.2016 | geändert | GS 2015.097 |
+| § 28 Abs. 2, Bst. l. | 22.12.2015 | 01.01.2016 | eingefügt | GS 2015.097 |
 | § 39a | 10.09.2013 | 01.08.2013 | totalrevidiert | GS 38.255 |
 | § 45a | 10.01.2006 | 01.08.2006 | eingefügt | GS 35.863 |
 | § 46 | 08.07.2014 | 01.08.2014 | totalrevidiert | wg. GS 2014.073 |
