@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "73a"
 title: "Besoldungsverordnung für das Staatspersonal"
 lang: "de"
-version: "2015-07-01"
-source: "https://www.lexfind.ch/tolv/60043/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/60045/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11355"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 73a
 Besoldungsverordnung
 für das Staatspersonal
 (BVO)
-vom 24. September 2002 (Stand 1. Juli 2015)
+vom 24. September 2002 (Stand 1. Januar 2016)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf die §§ 25 Absatz 4, 27, 32, 35, 37 Absatz 2, 38, 41, 42 Absatz 2 und 81 Absatz 1 des Personalgesetzes vom 26. Juni 20011,
@@ -99,8 +99,8 @@ Die Funktionen der Funktionsgruppen II und III sind nach den folgenden fünf Hau
 Beratungskompetenz, Beanspruchungen und Arbeitsbedingungen.
 4
 
-Anhang 2 zu dieser Verordnung nennt die beruflichen Tätigkeiten der Funktionsgruppen Ia und Ib und enthält die Kriterien für die Einreihung im Einzelfall. Berufliche
-Tätigkeiten der Funktionsgruppen Ia und Ib, die Gruppen von Angestellten betreffen, deren Wahl durch ein gesetzgebendes Organ oder durch die Gerichte erfolgt, sind einer bestimmten Lohnklasse zugeordnet. *
+Anhang 2 zu dieser Verordnung nennt die beruflichen Tätigkeiten der Funktionsgruppen Ia und Ib und enthält die Kriterien für die Einreihung im Einzelfall. Berufliche Tätigkeiten der Funktionsgruppen Ia und Ib, die Gruppen von Angestellten betreffen, deren
+Wahl durch ein gesetzgebendes Organ oder durch die Gerichte erfolgt, sind einer bestimmten Lohnklasse zugeordnet. *
 
 Nr. 73a
 
@@ -108,12 +108,12 @@ Nr. 73a
 
 5
 
-Anhang 3 zu dieser Verordnung enthält die Stundenlöhne von Angestellten, deren berufliche Tätigkeit gemäss § 3 der Besoldungsordnung2 nicht einer Lohnklasse zugeordnet ist.
+Anhang 3 zu dieser Verordnung enthält die Stundenlöhne von Angestellten, deren
+berufliche Tätigkeit gemäss § 3 der Besoldungsordnung 2 nicht einer Lohnklasse zugeordnet ist.
 5bis
 
-Anhang 2a zu dieser Verordnung nennt die beruflichen Tätigkeiten der obersten
-Führungskader von öffentlich-rechtlichen rechtsfähigen Anstalten und Körperschaften
-des Kantons. *
+Anhang 2a zu dieser Verordnung nennt die beruflichen Tätigkeiten der obersten Führungskader von öffentlich-rechtlichen rechtsfähigen Anstalten und Körperschaften des
+Kantons. *
 6
 
 Besoldungen für berufliche Tätigkeiten, die weder einer Lohnklasse zugeordnet noch
@@ -432,9 +432,9 @@ Pikettdienst am Arbeitsplatz, welcher einen sofortigen Einsatz ermöglicht, wird
 Stunde mit 10 Franken vergütet.
 4
 
-Erfolgt ein Arbeitseinsatz, werden während der entsprechenden Zeit anstelle der Vergütung für den Pikettdienst die Vergütungen für Nacht- und Sonntagsarbeit sowie allenfalls für Überstunden ausgerichtet. Für Arbeitseinsätze wird die effektive Arbeitszeit,
-mindestens aber 30 Minuten pro Einsatz vergütet. Die Zeit für den Arbeitsweg zählt in
-diesen Fällen als Arbeitszeit. Kurze Auskünfte gelten nicht als Arbeitseinsatz.
+Erfolgt ein Arbeitseinsatz, werden während der entsprechenden Zeit anstelle der Vergütung für den Pikettdienst die Vergütungen für Nacht- und Sonntagsarbeit sowie allenfalls
+für Überstunden ausgerichtet. Für Arbeitseinsätze wird die effektive Arbeitszeit, mindestens aber 30 Minuten pro Einsatz vergütet. Die Zeit für den Arbeitsweg zählt in diesen
+Fällen als Arbeitszeit. Kurze Auskünfte gelten nicht als Arbeitseinsatz.
 
 § 20
 
@@ -478,8 +478,8 @@ Nr. 73a
 
 4
 
-Weitere Auslagen, die nicht in dieser Verordnung geregelt sind, werden nur in besonderen Fällen ersetzt. Die oberste Verwaltungsbehörde des Gemeinwesens regelt die
-Zuständigkeiten für den Erlass von diesbezüglichen Weisungen. Vor Erlass einer Weisung ist die Stellungnahme der Dienststelle Personal einzuholen. *
+Weitere Auslagen, die nicht in dieser Verordnung geregelt sind, werden nur in besonderen Fällen ersetzt. Die oberste Verwaltungsbehörde des Gemeinwesens regelt die Zuständigkeiten für den Erlass von diesbezüglichen Weisungen. Vor Erlass einer Weisung
+ist die Stellungnahme der Dienststelle Personal einzuholen. *
 
 § 23
 
@@ -737,9 +737,8 @@ Der nach bisherigem Recht per 1. Januar 2003 festgelegte Lohn ist der Lohn nach 
 
 2
 
-Die Zuordnung der beruflichen Tätigkeit zu einer Funktion und einer Lohnklasse
-gemäss dieser Verordnung und der Besoldungsordnung wird den Angestellten bis
-30. Juni 2003 schriftlich mitgeteilt.
+Die Zuordnung der beruflichen Tätigkeit zu einer Funktion und einer Lohnklasse gemäss dieser Verordnung und der Besoldungsordnung wird den Angestellten bis 30. Juni
+2003 schriftlich mitgeteilt.
 
 § 40
 1
@@ -805,7 +804,9 @@ Anhang 3
 Anhang 3
 Anhang 3
 Anhang 3
+Anhang 3
 Anhang 4
+Anhang 5
 Anhang 5
 Anhang 5
 Anhang 6
@@ -850,9 +851,11 @@ Beschlussdatum
 27.11.2012
 16.04.2013
 30.04.2013
+15.12.2015
 22.11.2011
 22.11.2011
 07.04.2014
+15.12.2015
 22.11.2011
 
 Inkrafttreten
@@ -895,9 +898,11 @@ Inkrafttreten
 01.01.2012
 01.04.2013
 01.06.2013
+01.01.2016
 01.01.2012
 01.01.2012
 01.07.2014
+01.01.2016
 01.01.2012
 
 Änderung
@@ -940,7 +945,9 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
 aufgehoben
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 aufgehoben
@@ -980,14 +987,16 @@ G 2006 377
 G 2014 81
 G 2011 319
 G 2014 81
-G 2011 319
 G 2011 340
+G 2011 319
 G 2012 318
 G 2013 164
 G 2013 187
+G 2015 367
 G 2011 319
 G 2011 319
 G 2014 181
+G 2015 367
 G 2011 319
 
 Nr. 73a
@@ -1039,6 +1048,8 @@ Beschlussdatum
 31.03.2015
 31.03.2015
 31.03.2015
+15.12.2015
+15.12.2015
 
 Inkrafttreten
 01.01.2003
@@ -1084,6 +1095,8 @@ Inkrafttreten
 01.07.2015
 01.07.2015
 01.07.2015
+01.01.2016
+01.01.2016
 
 Element
 Erlass
@@ -1129,6 +1142,8 @@ Anhang 5
 § 13a
 § 14
 § 14a
+Anhang 3
+Anhang 5
 
 Änderung
 Erstfassung
@@ -1174,6 +1189,8 @@ geändert
 geändert
 geändert
 eingefügt
+Inhalt geändert
+Inhalt geändert
 
 Fundstelle G
 G 2002 379
@@ -1195,8 +1212,8 @@ G 2011 319
 G 2011 319
 G 2011 319
 G 2011 319
-G 2011 340
 G 2011 319
+G 2011 340
 G 2011 319
 G 2011 319
 G 2011 319
@@ -1219,6 +1236,8 @@ G 2015 116
 G 2015 116
 G 2015 116
 G 2015 116
+G 2015 367
+G 2015 367
 
 Nr. 73a-A1
 
@@ -1247,7 +1266,7 @@ Seite
 
 Funktionsraster: Übersicht über alle Funktionskategorien
 
-85
+3
 
 a. Allgemeine und Führungsfunktionen
 Funktionsraster
@@ -1260,15 +1279,15 @@ Führung Sachbereich
 Führung Fachbereich
 Führung spezialisierter Fachbereich
 
-87
-88
-90
-92
-94
-96
-98
-100
-102
+5
+6
+8
+10
+12
+14
+16
+18
+20
 
 b. Betreuung und Beratung
 Funktionsraster
@@ -1277,11 +1296,11 @@ Mitarbeit Betreuung und Beratung
 Sozialpädagogik
 Sozialarbeit
 
-104
-105
-106
-108
-110
+22
+23
+24
+26
+28
 
 2
 
@@ -1299,16 +1318,16 @@ Medizinische Therapie und Beratung
 Medizinische Technik
 Führung Sachbereich Gesundheit
 
-113
-114
-116
-118
-120
-122
-124
-126
-130
-132
+31
+32
+34
+36
+38
+40
+42
+44
+48
+50
 
 d. Betrieb
 Funktionsraster
@@ -1318,12 +1337,12 @@ Handwerk und Technik
 Spezialisierte handwerklich-technische Funktionen
 Führung Betrieb
 
-135
-136
-138
-140
-142
-144
+53
+54
+56
+58
+60
+62
 
 e. Öffentliche Sicherheit
 Funktionsraster
@@ -1332,11 +1351,11 @@ Spezialisierter Polizeidienst
 Führung Einsatzgruppe Polizei
 Führung Teilbereich Polizei
 
-147
-148
-150
-152
-154
+65
+66
+68
+70
+72
 
 FG
 III
@@ -5945,7 +5964,7 @@ Nr. 73a-A3
 
 1
 Anhang 3
-(Stand 01.06.2013)
+(Stand 01.01.2016)
 
 Entschädigungen für Kommissionsmitglieder
 und für Angestellte im Nebenamt gemäss § 5
@@ -5977,18 +5996,14 @@ Es können pauschale Entschädigungen festgelegt werden.
 2. Besondere Regelungen
 Finanzdepartement
 – Präsident oder Präsidentin der Steuerkommission für die
-Veranlagung der juristischen Personen, der Kollektivund Kommanditgesellschafter/-gesellschafterinnen und der
-Selbständigerwerbenden (ohne Landwirtschaft)
-– Mitglieder der Steuerkommission für die Veranlagung
-der juristischen Personen, der Kollektiv- und
-Kommanditgesellschafter/-gesellschafterinnen
-und der Selbständigerwerbenden (ohne Landwirtschaft)
+Veranlagung der juristischen Personen sowie der Kollektivund Kommanditgesellschafter/-gesellschafterinnen
+– Mitglieder der Steuerkommission für die Veranlagung der
+juristischen Personen sowie der Kollektiv- und Kommanditgesellschafter/-gesellschafterinnen
 – Präsident oder Präsidentin der Schlichtungsstelle
 gemäss Personalgesetz
 – Mitglieder der Schlichtungsstelle gemäss Personalgesetz
 
 Fr. 84.–/Std.
-
 Fr. 63.–/Std.
 Fr. 84.–/Std.
 Fr. 63.–/Std.
@@ -6024,10 +6039,15 @@ für Tätigkeiten nach der Kantonalen Tierseuchenverordnung
 – Fürsorgearzt oder -ärztin der Sozialberatungszentren
 –
 –
+–
 
 Präsident oder Präsidentin der Beschwerdestelle
 zur Spitalaufnahme
 Mitglieder der Beschwerdestelle zur Spitalaufnahme
+Mitglieder der Kinderschutzgruppe, die nebst dieser nicht
+vollamtlich und auch nicht in regelmässiger Teilzeitarbeit
+beim Staat beschäftigt sind
+(für besondere Arbeiten ausserhalb der Sitzungen)
 
 Fr. 84.–/Std.
 Fr. 63.–/Std.
@@ -6045,14 +6065,9 @@ gemäss geltendem Krankenkassentarif
 Fr. 100.–/Std.
 Fr. 80.–/Std.
 
+Fr. 74.–/Std.
+
 Nr. 73a-A3
-–
-
-Mitglieder der Kinderschutzgruppe, die nebst dieser nicht
-vollamtlich und auch nicht in regelmässiger Teilzeitarbeit
-beim Staat beschäftigt sind
-(für besondere Arbeiten ausserhalb der Sitzungen)
-
 Bau-, Umwelt- und Wirtschaftsdepartement
 – Präsident oder Präsidentin der Kostenverteilerkommission
 für Landzusammenlegungen
@@ -6075,14 +6090,12 @@ Miete und Pacht
 Miete und Pacht
 – paritätische Mitglieder der Schlichtungsbehörde Arbeit
 – paritätische Mitglieder der Schlichtungsbehörde Gleichstellung
-– Mitglieder der kantonalen Schätzungskommission nach
-Enteignungsgesetz
-– Sekretär oder Sekretärin der kantonalen Schätzungskommission
-nach Enteignungsgesetz
+– Mitglieder und Ersatzmitglieder der Schätzungskommission
+gemäss Enteignungsgesetz (ohne Präsident oder Präsidentin
+und Vizepräsident oder Vizepräsidentin)
+– …
 
 3
-
-Fr. 74.–/Std.
 
 Fr. 63.–/Std.
 Fr. 58.–/Std.
@@ -6097,7 +6110,6 @@ Fr. 63.–/Std.
 Fr. 63.–/Std.
 Fr. 63.–/Std.
 Fr. 105.–/Std.
-Fr. 68.–/Std.
 
 3. Generelle Anpassung
 Die Stundenansätze entsprechen dem Stand im Jahr 2011. Sie erhöhen sich im Rahmen
@@ -6107,20 +6119,24 @@ Nr. 73a-A5
 
 1
 Anhang 5
-(Stand 01.07.2014)
+(Stand 01.01.2016)
 
 Funktionszulagen gemäss § 13 Absatz 4
 der Besoldungsverordnung
 Funktionszulagen für die Geschäftsleitung
 Die folgenden Angestellten haben Anspruch auf die nachstehenden Funktionszulagen:
-– Gerichtspräsidentinnen und -präsidenten der
-Bezirksgerichte, wobei der Präsident oder die Präsidentin
-der Gruppe erstinstanzliche Gerichte keine Funktionszulage erhält
+– Gerichtspräsidentinnen und -präsidenten der Bezirksgerichte,
+wobei der Präsident oder die Präsidentin der Gruppe
+erstinstanzliche Gerichte keine Funktionszulage erhält,
 Fr. 6238.–/Jahr
 – Gerichtspräsident oder -präsidentin des Kriminalgerichts
 Fr. 3119.–/Jahr
-– …
-Die Funktionszulagen entsprechen dem Stand im Jahr 2011. Sie erhöhen sich im
-Rahmen der gewährten generellen Lohnanpassungen.
 Die mit diesen Arbeiten allenfalls verbundenen Mehr- und Überstunden sind mit der
 Funktionszulage abgegolten.
+Zulagen für polizeispezifische Funktionen
+Für polizeispezifische Funktionen, die unabhängig von der Person und vom eigentlichen
+Aufgabenbereich der Angestellten sind, kann die Luzerner Polizei in Zusammenarbeit
+mit der Dienststelle Personal Zulagen in einem Dienstbefehl festlegen.
+Anpassung der Zulagen
+Die Funktionszulagen entsprechen dem Stand im Jahr 2011. Sie erhöhen sich im
+Rahmen der gewährten generellen Lohnanpassungen.
