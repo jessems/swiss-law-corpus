@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "506.060"
 title: "Verordnung zum Gesetz über die Förderung der Krankenpflege und der Betreuung von betagten und pflegebedürftigen Personen"
 lang: "it"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/45367/it"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/45368/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8449"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Ordinanza della legge sulla promozione della cura degli
 ammalati e dell'assistenza alle persone anziane e bisognose
 di cure (Ordinanza della legge sulla cura degli ammalati)
-del 11 dicembre 2007 (stato 1 gennaio 2015)
+del 11 dicembre 2007 (stato 1 gennaio 2016)
 
 emanata dal Governo l'11 dicembre 2007
 visto l'art. 52 della legge del 2 dicembre 19791)
@@ -235,21 +235,18 @@ conti emanati dalla Fondazione per le raccomandazioni relative alla presentazion
 dei conti (Swiss GAAP RPC) e al manuale della Federazione grigionese ospedali e
 case di cura basato su di esse. Il manuale va approvato dall'Ufficio dell'igiene pubblica.
 2
-Le riserve libere non possono superare la metà della cifra d'affari annuale e le riserve vincolate per la sistemazione e il rinnovo degli impianti non possono superare la
-differenza tra il valore d'acquisto e il valore residuo degli impianti.
+Le riserve libere non possono superare la metà della cifra d'affari annua. *
 3
-Gli investimenti con un valore d'acquisto di 10 000 franchi o più per oggetto devo no essere registrati nella contabilità degli investimenti e sottoposti a un ammorta mento lineare per la durata d'utilizzazione. La durata d'utilizzazione si conforma al
-manuale di contabilità degli investimenti per case per anziani e di cura dell'Associazione degli istituti sociali e di cura svizzeri.
-
-5
-
-506.060
+…*
 4
-
 Il calcolo dei costi va allestito conformemente al manuale dell'Associazione degli
 istituti sociali e di cura svizzeri e alle direttive dell'Ufficio dell'igiene pubblica.
 5
 L'anno d'esercizio deve corrispondere all'anno civile.
+
+5
+
+506.060
 Art. 11d *
 4. Riduzione dei sussidi
 1
@@ -511,76 +508,26 @@ I servizi e gli infermieri diplomati riconosciuti devono concordare con i comuni
 domicilio tenuti al pagamento la documentazione da inoltrare ai comuni, come pure
 la periodicità del versamento dei sussidi comunali alle prestazioni.
 
-6. Sussidi ai servizi di consulenza alle madri e ai padri *
-Art. 28
-Offerta di prestazioni
-1
-La consulenza nella cura e assistenza di lattanti e bambini piccoli deve includere
-almeno le offerte seguenti:
-a)
-la prima consulenza sotto forma di visita a domicilio;
-b)
-una consulenza al mese presso un consultorio della regione o sotto forma di
-visita a domicilio;
-c)
-una consulenza telefonica durante cinque giorni lavorativi per settimana, della
-durata di un'ora.
-Art. 29
+6. … *
+Art. 28 *
 
-Sussidi
-1. Documentazione da inoltrare
-1
-I servizi che fanno valere un diritto a sussidi, entro il 31 marzo dell'anno seguente
-devono:
-a)
-inoltrare i dati statistici e il conto annuale secondo le direttive dell'Ufficio
-dell'igiene pubblica, nonché l'altra documentazione da esso richiesta;
-b)
-notificare il numero di bambini nel primo anno di vita che il 31 dicembre
-dell'anno precedente erano residenti nel comprensorio di attività del servizio,
-allegando le conferme dei comuni;
-c)
-inoltrare la documentazione necessaria per verificare l'adempimento dei requisiti posti alla qualità della struttura nell'anno di sussidio.
-Art. 30
-2. Versamento
-1
-Entro la fine di luglio, l'Ufficio dell'igiene pubblica versa sussidi provvisori sulla
-base dei bambini notificati secondo l'articolo 30 capoverso 1 lettera b1).
-2
-I capoversi 2 e 3 dell'articolo 24 fanno stato per analogia.
+…
 
-1)
+Art. 29 *
 
-Corretto: articolo 29 lettera b
+…
 
-11
+Art. 30 *
 
-506.060
+…
+
 Art. 31 *
-3. Qualità della struttura
-1
-I servizi di consulenza alle madri e ai padri devono soddisfare i seguenti requisiti
-posti alla qualità della struttura:
-a)
-il direttore deve disporre di un diploma di infermiere riconosciuto a livello nazionale oppure di una formazione equivalente, nonché di un perfezionamento
-professionale in consulenza della durata di almeno 300 ore-lezione riconosciuto dall'Ufficio dell'igiene pubblica;
-b)
-i collaboratori devono disporre di un diploma di infermiere riconosciuto a livello nazionale oppure di una formazione equivalente, nonché di un perfezionamento professionale in consulenza della durata di almeno 90 ore-lezione riconosciuto dall'Ufficio dell'igiene pubblica;
-c)
-i servizi dispongono di un piano di consulenza;
-d)
-almeno l'80 per cento dei genitori, rispettivamente delle altre persone di riferimento dei bambini nel primo anno di vita residenti nel comprensorio di attività dei servizi devono ricevere consulenza sotto forma di una visita a domicilio
-o presso il consultorio;
-e)
-ogni anno va svolto almeno un corso di formazione per genitori su temi relativi alla promozione della salute di lattanti e di bambini piccoli e alla prevenzio ne.
+
+…
+
 Art. 31a *
-4. Presentazione dei conti
-1
-Il conto annuale va allestito secondo le direttive dell'Ufficio dell'igiene pubblica.
-2
-Le riserve libere non possono superare la metà della cifra d'affari annua.
-3
-L'anno d'esercizio deve corrispondere all'anno civile.
+
+…
 
 7. Sussidi al servizio di salvataggio *
 Art. 31b *
@@ -597,12 +544,7 @@ Posto centrale di coordinamento
 Per tutti gli interventi primari e secondari disposti dalla Centrale per chiamate
 d'emergenza sanitaria 144 di tutti i livelli d'urgenza (urgenza 1–3) va fatturata una
 forfetaria di 27 franchi.
-
-12
-
-506.060
 2
-
 In caso di interventi primari e di trasporti secondari senza indicazione medica,
 l'ospedale competente per il servizio ambulanza o per la base delle ambulanze deve
 fatturare la forfetaria per chiamata ai pazienti, indicandola separatamente.
@@ -611,7 +553,12 @@ In caso di interventi secondari con indicazione medica, l'ospedale che deve assu
 4
 Gli ospedali devono versare le corrispondenti entrate alla Centrale per chiamate
 d'emergenza sanitaria 144 entro la fine di gennaio dell'anno seguente.
+
+11
+
+506.060
 5
+
 I capoversi da 1 a 4 fanno stato per analogia per le regioni ospedaliere per le quali
 il Governo, in virtù dell'articolo 38 capoverso 2 della legge sulla cura degli ammalati, ha approvato l'adesione a un posto di coordinamento extracantonale. L'organizzazione incaricata del servizio di soccorso e trasporto sanitario su strada nella regione
 deve versare all'Ufficio dell'igiene pubblica le corrispondenti entrate entro la fine di
@@ -645,9 +592,6 @@ Art. 34 *
 
 …
 
-13
-
-506.060
 Art. 35
 2. Case per anziani e di cura e unità di cura
 1
@@ -663,39 +607,44 @@ Art. 35b *
 
 …
 
+1)
+
+12
+
+CSC 506.000
+
+506.060
 Art. 36
 Entrata in vigore, abrogazione del diritto previgente
 1
 La presente ordinanza entra in vigore contemporaneamente alla revisione parziale
-della legge sulla cura degli ammalati del 13 giugno 2007 2).
+della legge sulla cura degli ammalati del 13 giugno 2007 1).
 2
 A tale data sono abrogati:
 a)
-ordinanza della legge sulla cura degli ammalati del 14 dicembre 20043);
+ordinanza della legge sulla cura degli ammalati del 14 dicembre 20042);
 b)
-regolamento tariffario per le organizzazioni per la cura e l'assistenza a domici lio del 26 settembre 19944);
+regolamento tariffario per le organizzazioni per la cura e l'assistenza a domici lio del 26 settembre 19943);
 c)
 regolamento per lo scambio del personale addetto alla cura e all'assistenza e
-per l'intervento delle organizzazioni interregionali del 7 luglio 19985);
+per l'intervento delle organizzazioni interregionali del 7 luglio 19984);
 d)
 regolamento per lo sgravio e l'assunzione di congiunti che dispensano cure del
-7 luglio 19986).
+7 luglio 19985).
 
 1)
 2)
 3)
 4)
 5)
-6)
 
-14
-
-CSC 506.000
 1° gennaio 2008
 AGS 2004, FUC 2004_4396, CSC 506.060
 AGS 1994, 3109 e modifiche secondo indice AGS; CSC 506.095
 AGS 1998, 4125, CSC 506.100
 AGS 1998 , 4130; CSC 506.110
+
+13
 
 506.060
 
@@ -763,6 +712,8 @@ Decisione
 01.11.2011
 01.11.2011
 
+14
+
 Entrata in vigore
 01.01.2008
 01.01.2011
@@ -955,8 +906,6 @@ abrogazione
 Rimando AGS
 -
 
-15
-
 506.060
 Decisione
 01.11.2011
@@ -1011,8 +960,16 @@ Decisione
 18.11.2014
 18.11.2014
 18.11.2014
-
-16
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+01.12.2015
+01.12.2015
+01.12.2015
+01.12.2015
 
 Entrata in vigore
 01.01.2012
@@ -1067,6 +1024,16 @@ Entrata in vigore
 01.01.2015
 01.01.2015
 01.01.2015
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 
 Elemento
 Art. 34
@@ -1121,6 +1088,16 @@ Art. 31c
 Art. 31d
 Art. 35a
 Art. 35b
+Titolo 6.
+Art. 28
+Art. 29
+Art. 30
+Art. 31
+Art. 31a
+Art. 11c cpv. 2
+Art. 11c cpv. 3
+Allegato 1
+Allegato 2
 
 Cambiamento
 abrogazione
@@ -1175,9 +1152,30 @@ revisione totale
 introduzione
 abrogazione
 abrogazione
+abrogazione
+abrogazione
+abrogazione
+abrogazione
+abrogazione
+abrogazione
+modifica
+abrogazione
+contenuto modificato
+contenuto modificato
 
 Rimando AGS
--
+2015-021
+2015-021
+2015-021
+2015-021
+2015-021
+2015-021
+2015-042
+2015-042
+2015-042
+2015-042
+
+15
 
 506.060
 
@@ -1225,6 +1223,8 @@ Art. 11b
 Art. 11b cpv. 3
 Art. 11b cpv. 4
 Art. 11c
+Art. 11c cpv. 2
+Art. 11c cpv. 3
 Art. 11d
 Art. 11e
 Titolo 4.
@@ -1242,8 +1242,8 @@ Art. 17 cpv. 1, i)
 Art. 17 cpv. 2
 Art. 17 cpv. 3
 Art. 18 cpv. 1
-Art. 18 cpv. 2
-Art. 18 cpv. 2, b)
+
+16
 
 Decisione
 11.12.2007
@@ -1288,6 +1288,8 @@ Decisione
 18.11.2014
 18.11.2014
 21.12.2010
+01.12.2015
+01.12.2015
 21.12.2010
 21.12.2010
 01.11.2011
@@ -1304,8 +1306,6 @@ Decisione
 17.12.2013
 17.12.2013
 17.12.2013
-18.12.2012
-21.12.2010
 18.12.2012
 
 Entrata in vigore
@@ -1351,6 +1351,8 @@ Entrata in vigore
 01.01.2015
 01.01.2015
 01.01.2011
+01.01.2016
+01.01.2016
 01.01.2011
 01.01.2011
 01.01.2012
@@ -1367,8 +1369,6 @@ Entrata in vigore
 01.01.2014
 01.01.2014
 01.01.2014
-01.01.2013
-01.01.2011
 01.01.2013
 
 Cambiamento
@@ -1414,6 +1414,8 @@ introduzione
 modifica
 introduzione
 introduzione
+modifica
+abrogazione
 introduzione
 introduzione
 abrogazione
@@ -1431,16 +1433,16 @@ abrogazione
 introduzione
 introduzione
 modifica
-modifica
-modifica
 
 Rimando AGS
+2015-042
+2015-042
 -
-
-17
 
 506.060
 Elemento
+Art. 18 cpv. 2
+Art. 18 cpv. 2, b)
 Art. 18 cpv. 2, c)
 Art. 19
 Art. 20 cpv. 1, a)
@@ -1476,7 +1478,13 @@ Art. 26 cpv. 1, a)
 Art. 26 cpv. 2
 Art. 27
 Titolo 6.
+Titolo 6.
+Art. 28
+Art. 29
+Art. 30
 Art. 31
+Art. 31
+Art. 31a
 Art. 31a
 Titolo 7.
 Art. 31b
@@ -1493,10 +1501,12 @@ Art. 35a
 Art. 35a
 Art. 35b
 Art. 35b
-
-18
+Allegato 1
+Allegato 2
 
 Decisione
+21.12.2010
+18.12.2012
 18.12.2012
 21.12.2010
 21.12.2010
@@ -1532,8 +1542,14 @@ Decisione
 18.12.2012
 21.12.2010
 01.11.2011
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
 21.12.2010
+30.06.2015
 21.12.2010
+30.06.2015
 01.11.2011
 01.11.2011
 18.12.2012
@@ -1549,8 +1565,12 @@ Decisione
 18.11.2014
 17.12.2013
 18.11.2014
+01.12.2015
+01.12.2015
 
 Entrata in vigore
+01.01.2011
+01.01.2013
 01.01.2013
 01.01.2011
 01.01.2011
@@ -1586,8 +1606,14 @@ Entrata in vigore
 01.01.2013
 01.01.2011
 01.01.2012
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 01.01.2011
+01.01.2016
 01.01.2011
+01.01.2016
 01.01.2012
 01.01.2012
 01.01.2013
@@ -1603,8 +1629,12 @@ Entrata in vigore
 01.01.2015
 01.01.2014
 01.01.2015
+01.01.2016
+01.01.2016
 
 Cambiamento
+modifica
+modifica
 introduzione
 revisione totale
 modifica
@@ -1640,8 +1670,14 @@ modifica
 introduzione
 revisione totale
 modifica
+abrogazione
+abrogazione
+abrogazione
+abrogazione
 revisione totale
+abrogazione
 introduzione
+abrogazione
 introduzione
 introduzione
 introduzione
@@ -1657,15 +1693,26 @@ introduzione
 abrogazione
 revisione totale
 abrogazione
+contenuto modificato
+contenuto modificato
 
 Rimando AGS
--
+2015-021
+2015-021
+2015-021
+2015-021
+2015-021
+2015-021
+2015-042
+2015-042
+
+17
 
 506.060-A1
 
 Appendice 1: Case per anziani e di cura e unità di cura
 (art. 11 cpv. 4)
-(Stato 1° gennaio 2015)
+(Stato 1° gennaio 2016)
 
 0
 1
@@ -1706,106 +1753,106 @@ min./giorno di
 fr./giorno fr./giorno fr./giorno fr./giorno fr./giorno
 cura
 0.–
-158.–
+162.–
 nessuno
-95.–
+100.–
 25.–
-38.–
-38.–
+37.–
+37.–
 11.20
-169.20
+173.20
 0 - 20
-95.–
+100.–
 25.–
-38.–
+37.–
 33.60
-191.60
+195.60
 21 - 40
-95.–
+100.–
 25.–
-38.–
+37.–
 56.–
-214.–
+218.–
 41 - 60
-95.–
+100.–
 25.–
-38.–
+37.–
 78.40
-236.40
+240.40
 61 - 80
-95.–
+100.–
 25.–
-38.–
+37.–
 100.80
-258.80
+262.80
 81 - 100
-95.–
+100.–
 25.–
-38.–
+37.–
 123.20
-281.20
+285.20
 101 - 120
-95.–
+100.–
 25.–
-38.–
+37.–
 145.60
-303.60
+307.60
 121 - 140
-95.–
+100.–
 25.–
-38.–
+37.–
 168.–
-326.–
+330.–
 141 - 160
-95.–
+100.–
 25.–
-38.–
+37.–
 190.40
-348.40
+352.40
 161 - 180
-95.–
+100.–
 25.–
-38.–
+37.–
 212.80
-370.80
+374.80
 181 - 200
-95.–
+100.–
 25.–
-38.–
+37.–
 235.20
-393.20
+397.20
 201 - 220
-95.–
+100.–
 25.–
-38.–
+37.–
 257.60
-415.60
+419.60
 221 - 240
-95.–
+100.–
 25.–
-38.–
+37.–
 302.40
-460.40
+464.40
 241 - 300
-95.–
+100.–
 25.–
-38.–
+37.–
 369.60
-527.60
+531.60
 301 - 360
-95.–
+100.–
 25.–
-38.–
+37.–
 436.80
-594.80
+598.80
 361 - 420
-95.–
+100.–
 25.–
-38.–
+37.–
 504.–
-662.–
+666.–
 > 420
-95.–
+100.–
 25.–
 1
 
@@ -1867,92 +1914,92 @@ anziani e di cura e delle unità di cura
 
 fr./giorno fr./giorno fr./giorno fr./giorno
 0.–
-95.–
+100.–
 25.–
-38.–
-38.–
+37.–
+37.–
 2.20
-95.–
+100.–
 25.–
-38.–
+37.–
 15.60
-95.–
+100.–
 25.–
-38.–
+37.–
 21.60
-95.–
+100.–
 25.–
-38.–
+37.–
 21.60
-95.–
+100.–
 25.–
-38.–
+37.–
 21.60
-95.–
+100.–
 25.–
-38.–
+37.–
 21.60
-95.–
+100.–
 25.–
-38.–
+37.–
 21.60
-95.–
+100.–
 25.–
-38.–
+37.–
 21.60
-95.–
+100.–
 25.–
-38.–
+37.–
 21.60
-95.–
+100.–
 25.–
-38.–
+37.–
 21.60
-95.–
+100.–
 25.–
-38.–
+37.–
 21.60
-95.–
+100.–
 25.–
-38.–
+37.–
 21.60
-95.–
+100.–
 25.–
-38.–
+37.–
 21.60
-95.–
+100.–
 25.–
-38.–
+37.–
 21.60
-95.–
+100.–
 25.–
-38.–
+37.–
 21.60
-95.–
+100.–
 25.–
-38.–
+37.–
 21.60
-95.–
+100.–
 25.–
 
 fr./giorno
-158.–
-160.20
-173.60
-179.60
-179.60
-179.60
-179.60
-179.60
-179.60
-179.60
-179.60
-179.60
-179.60
-179.60
-179.60
-179.60
-179.60
+162.–
+164.20
+177.60
+183.60
+183.60
+183.60
+183.60
+183.60
+183.60
+183.60
+183.60
+183.60
+183.60
+183.60
+183.60
+183.60
+183.60
 
 3. Supplementi e riduzioni sui costi riconosciuti
 Sui costi riconosciuti possono essere riscossi al massimo i seguenti supplementi:
@@ -1981,7 +2028,7 @@ Sui costi riconosciuti devono essere applicate almeno le seguenti riduzioni:
 a) per camere doppie e triple: 10 franchi per giorno di cura;
 b) senza bagno privato: 10 franchi per giorno di cura;
 c) in caso di assenza possono essere fatturati a partire dal primo giorno soltanto i
-costi di pensione dedotti 15 franchi (al massimo fr. 80 per giorno di cura), nonché i costi di riparazione e rinnovo (al massimo fr. 25 per giorno di cura).
+costi di pensione dedotti 15 franchi (al massimo fr. 85 per giorno di cura), nonché i costi di riparazione e rinnovo (al massimo fr. 25 per giorno di cura).
 
 4. Strutture diurne e notturne
 Per il soggiorno in strutture diurne o notturne delle case di cura che figurano sull'elenco delle case di cura viene riconosciuto per i costi di pensione, di riparazione e di
@@ -1998,14 +2045,13 @@ ospiti delle case per anziani e di cura e delle unità di cura".
 
 Appendice 2: Servizi di cura e assistenza a domicilio
 (art. 22 cpv. 4)
-(Stato 1° gennaio 2015)
+(Stato 1° gennaio 2016)
 
 Prestazioni di cure acute e
 transitorie
 (fr. all'ora)
 
-Prestazioni di economia
-domestica e di assistenza
+Prestazioni di economia domestica e di assistenza
 (fr. all'ora)
 
 Servizio pasti
@@ -2016,24 +2062,22 @@ domicilio con mandato di
 prestazioni comunale
 Servizi di cura e assistenza a
 domicilio senza mandato di
-prestazioni comunale e
-infermieri diplomati
-riconosciuti
+prestazioni comunale e infermieri diplomati riconosciuti
 
 Prestazioni di cura
 (fr. all'ora)
 
 1. Costi riconosciuti dei servizi di cura e assistenza a domicilio
 
-98.90
+96.40
 
 100.–
 
-73.70
+74.80
 
-21.20
+21.90
 
-84.10
+81.90
 
 85.–
 
@@ -2048,8 +2092,7 @@ Prestazioni di cure acute e
 transitorie
 (fr. all'ora)
 
-Prestazioni di economia
-domestica e di assistenza
+Prestazioni di economia domestica e di assistenza
 (fr. all'ora)
 
 Servizio pasti
@@ -2068,9 +2111,8 @@ e assistenza a domicilio
 
 3. Costi riconosciuti del Servizio di cure palliative dei Grigioni e
 partecipazione ai costi massima degli utenti
-I costi riconosciuti per prestazioni di cura ammontano a 250 franchi all'ora.
-La partecipazione ai costi massima degli utenti per prestazioni di cura
-ammonta a 8 franchi all'ora.
+I costi riconosciuti per prestazioni di cura ammontano a 300 franchi all'ora.
+La partecipazione ai costi massima degli utenti per prestazioni di cura ammonta a 8 franchi all'ora.
 
 2
 
