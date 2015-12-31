@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "811.14"
 title: "Regierungsbeschluss über die Ausgleichs-, Verzugs- und Rückerstattungszinsen für Steuerbeträge"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/76760/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/76765/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15378"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Gesetzessammlung des Kantons St.Gallen
 Regierungsbeschluss
 über die Ausgleichs-, Verzugs- und Rückerstattungszinsen für
 Steuerbeträge
-vom 9. Dezember 2008 (Stand 1. Januar 2009)
+vom 8. Dezember 2015 (Stand 1. Januar 2016)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -26,7 +26,7 @@ Art. 1
 
 Ausgleichszins
 
-Der Ausgleichszins zugunsten und zulasten des Steuerpflichtigen beträgt 1,0 Prozent.
+Der Ausgleichszins zugunsten und zulasten des Steuerpflichtigen beträgt 0,5 Prozent.
 1
 
 Art. 2
@@ -43,8 +43,8 @@ Art. 3
 
 Rückerstattungszins
 
-Für Steuerbeträge, die aufgrund einer Schlussrechnung, einer Revision, einer Berichtigung oder nach Art. 87 Abs. 2 der Steuerverordnung vom 20. Oktober 1998 3
-zurückzuzahlen sind, wird ein Rückerstattungszins von 1,0 Prozent gutgeschrieben.
+Für Steuerbeträge, die aufgrund einer Schlussrechnung, einer Revision, einer Berichtigung oder nach Art. 87 Abs. 2 der Steuerverordnung vom 20. Oktober 19983
+zurückzuzahlen sind, wird ein Rückerstattungszins von 0,5 Prozent gutgeschrieben.
 1
 
 Dieser Zinssatz gilt anteilmässig für die Steuerbeträge, die während der Gültigkeitsdauer dieses Beschlusses zurückzuzahlen sind.
@@ -55,32 +55,11 @@ Dieser Zinssatz gilt anteilmässig für die Steuerbeträge, die während der Gü
 3
 
 sGS 811.1.
-Im Amtsblatt veröffentlicht am 22. Dezember 2008, ABl 2008, 3974; in Vollzug ab 1. Januar
-2009.
+Im Amtsblatt veröffentlicht am 21. Dezember 2015, ABl 2015, 3844 f.; in Vollzug ab 1. Januar
+2016.
 sGS 811.11.
 
-nGS 44–28
-
-811.14
-Art. 4
-
-Aufhebung bisherigen Rechts
-
-Der Regierungsbeschluss über die Ausgleichs-, Verzugs- und Rückerstattungszinsen für Steuerbeträge vom 4. Dezember 20074 wird aufgehoben.
-1
-
-Art. 5
-1
-
-4
-
-2
-
-Vollzug
-
-Dieser Beschluss wird ab 1. Januar 2009 angewendet.
-
-nGS 43–36 (sGS 811.14).
+nGS 2016-017
 
 811.14
 
@@ -92,16 +71,18 @@ Erlass
 Grunderlass
 
 nGS-Fundstelle
-44–28
+2016-017
 
 Erlassdatum Vollzugsbeginn
-09.12.2008
-01.01.2009
+08.12.2015
+01.01.2016
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum Vollzugsbeginn
-09.12.2008
-01.01.2009
+08.12.2015
+01.01.2016
+
+2
 
 Bestimmung
 Erlass
@@ -110,6 +91,4 @@ Erlass
 Grunderlass
 
 nGS-Fundstelle
-44–28
-
-3
+2016-017
