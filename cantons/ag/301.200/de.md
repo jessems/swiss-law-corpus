@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "301.200"
 title: "Pflegegesetz"
 lang: "de"
-version: "2013-08-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/301.200/versions/1747/show_as_json"
+version: "2016-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/301.200/versions/2163/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1319"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Pflegegesetz
 
 (PflG)
 
-Vom 26.06.2007 (Stand 01.08.2013)
+Vom 26.06.2007 (Stand 01.01.2016)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -92,16 +92,7 @@ beschliesst:
 
 <sup>3</sup> Gesuche um Aufnahme auf die Pflegeheimliste werden den betroffenen Gemeinden im Einzugsgebiet der gesuchstellenden Pflegeeinrichtung hinsichtlich des Bedarfs zur Stellungnahme unterbreitet.
 
-###### § 5a \* Personal
-
-<sup>1</sup> Der Kanton kann Massnahmen treffen, damit genügend Fachpersonal für die ambulante und stationäre Pflege zur Verfügung steht.
-
-<sup>2</sup> Er kann insbesondere
-
-- a) sich an den Kosten der nicht betriebsinternen Nachhol- und Weiterbildung für Wiedereinsteigende beteiligen,
-- b) ambulante Leistungserbringer und stationäre Pflegeeinrichtungen auf der Pflegeheimliste zur Sicherstellung von genügend Ausbildungsplätzen verpflichten zwecks Vermeidung oder Behebung von Personalmangel.
-
-<sup>3</sup> Der Regierungsrat regelt die Einzelheiten durch Verordnung.
+###### § 5a \* …
 
 ###### § 6 Bewilligungspflicht für stationäre Pflegeeinrichtungen
 
@@ -459,6 +450,7 @@ i.V. Ommerli
 | 28.06.2011 | 01.01.2013 | § 19a | eingefügt | 2012/7-01 |
 | 28.06.2011 | 01.01.2013 | § 22a | eingefügt | 2012/7-01 |
 | 05.06.2012 | 01.08.2013 | § 20 Abs. 1 | geändert | 2013/1-09 |
+| 23.06.2015 | 01.01.2016 | § 5a | aufgehoben | 2015/6-06 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -470,6 +462,7 @@ i.V. Ommerli
 | § 4 Abs. 4 | 28.06.2011 | 01.01.2013 | geändert | 2012/7-01 |
 | § 4 Abs. 6 | 28.06.2011 | 01.01.2013 | eingefügt | 2012/7-01 |
 | § 5a | 28.06.2011 | 01.01.2013 | eingefügt | 2012/7-01 |
+| § 5a | 23.06.2015 | 01.01.2016 | aufgehoben | 2015/6-06 |
 | § 6 Abs. 6 | 28.06.2011 | 01.01.2013 | geändert | 2012/7-01 |
 | § 6 Abs. 8 | 28.06.2011 | 01.01.2013 | eingefügt | 2012/7-01 |
 | § 8 Abs. 3, lit. b) | 28.06.2011 | 01.01.2013 | aufgehoben | 2012/7-01 |
