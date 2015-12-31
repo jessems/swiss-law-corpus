@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.410.5"
 title: "Weisung zu den Gebühren der Pädagogischen Hochschule Zürich"
 lang: "de"
-version: "2015-10-01"
-source: "https://zh.odat.ch/cc/414.410.5-090.html"
+version: "2016-01-01"
+source: "https://zh.odat.ch/cc/414.410.5-091.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23828"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -63,9 +63,9 @@ Gebühren werden für Leistungen erhoben, die aufgrund eines einheitlichen Angeb
 
 ###### § 4 Gebührenbemessung – a. Ausbildung
 
-<sup>1</sup> Für Studienangebote, für die im Rahmen der FHV oder von anderen Interkantonalen Vereinbarungen keine Abgeltung vorgesehen ist, wird neben der ordentlichen eine zusätzliche Semestergebühr erhoben. Diese Gebühr richtet sich nach der Anzahl eingeschriebener ECTS-Punkte. Die Gebühr für einen Punkt berechnet sich nach der Formel der Kommission Interkantonale Fachhochschulvereinbarung für einen in einem Vollzeitstudiengang der PHZH erreichten Punkt.
+<sup>1</sup> Für Studienangebote, für die im Rahmen der FHV[^4] oder von anderen Interkantonalen Vereinbarungen keine Abgeltung vorgesehen ist, wird für Studierende mit stipendienrechtlichem Wohnsitz ausserhalb des Kantons Zürich neben der ordentlichen eine zusätzliche Semestergebühr erhoben. Diese Gebühr richtet sich nach der Anzahl eingeschriebener ECTS-Punkte. Die Gebühr für einen Punkt berechnet sich nach der Formel der Kommission Interkantonale Fachhochschulvereinbarung für einen in einem Vollzeitstudiengang der PHZH erreichten Punkt.[^8]
 
-<sup>2</sup> Für Studiengänge, die zu einem Bachelor- oder Masterdiplom führen, entfällt die zusätzliche Semestergebühr für Studierende mit stipendienrechtlichem Wohnsitz im Kanton Zürich.
+<sup>2</sup> ...[^9]
 
 <sup>3</sup> Die Gebührenordnung kann Ausnahmen vorsehen.
 
@@ -197,7 +197,7 @@ Für die im Zeitpunkt des Inkrafttretens dieser Weisung bereits laufenden oder �
 
 ## 1.1 Studien, die nicht zu einem Bachelor- oder Masterdiplom führen
 
-| 1.1.1 Ergänzungsstudium einzelne Fächer a) mit FHV-Beiträgen für Studierende mit oder ohne stipendienrechtlichen Wohnsitz im Kanton Zürich b) ohne FHV-Beiträge für Studierende mit oder ohne stipendienrechtlichen Wohnsitz im Kanton Zürich | Die Gebühren gemäss §§ 2–4 a Verordnung über die Studiengebühren an der Zürcher Fachhochschule<sup>[^6]</sup> gelten analog. Fr. 425 pro ECTS-Punkt zuzüglich Einschreibe- und Semestergebühr sowie ASVZ-Beitrag gemäss Verordnung über die Studiengebühren an der Zürcher Fachhochschule |
+| 1.1.1 Ergänzungsstudium einzelne Fächer<sup>[^8]</sup> a) mit FHV-Beiträgen für Studierende mit oder ohne stipendienrechtlichen Wohnsitz im Kanton Zürich b) ohne FHV-Beiträge für Studierende mit stipendienrechtlichem Wohnsitz im Kanton Zürich für Studierende ohne stipendienrechtlichen Wohnsitz im Kanton Zürich | Die Gebühren gemäss §§ 2–4 a Verordnung über die Studiengebühren an der Zürcher Fachhochschule<sup>[^6]</sup> gelten analog. Die Gebühren gemäss §§ 2–4 a Verordnung über die Studiengebühren an der Zürcher Fachhochschule gelten analog. Fr. 425 pro ECTS-Punkt zuzüglich Einschreibe- und Semestergebühr sowie ASVZ-Beitrag gemäss Verordnung über die Studiengebühren an der Zürcher Fachhochschule |
 |---|---|
 | 1.1.2 Studiengang zum Erwerb eines kan-tonalen Zertifikats für die Sekundarstufe I für Studierende mit stipendienrechtlichem Wohnsitz im Kanton Zürich für Studierende ohne stipendienrechtlichen Wohnsitz im Kanton Zürich | Die Gebühren gemäss §§ 2–4 a Verordnung über die Studiengebühren an der Zürcher Fachhochschule gelten analog. Fr. 425 pro ECTS-Punkt zuzüglich Einschreibe- und Semestergebühr sowie ASVZ-Beitrag gemäss Verordnung über die Studiengebühren an der Zürcher Fachhochschule |
 | 1.1.3 Studiengänge für die Ausbildung von Berufsbildungsverantwortlichen a) mit FHV-Beiträgen für Studierende mit oder ohne stipendienrechtlichen Wohnsitz im Kanton Zürich b) ohne FHV-Beiträge für Studierende mit stipendienrechtlichem Wohnsitz im Kanton Zürich für Studierende ohne stipendienrechtlichen Wohnsitz im Kanton Zürich | Die Gebühren gemäss §§ 2–4 a Verordnung über die Studiengebühren an der Zürcher Fachhochschule gelten analog. Die Gebühren gemäss §§ 2–4 a Verordnung über die Studiengebühren an der Zürcher Fachhochschule gelten analog. Fr. 425 pro ECTS-Punkt zuzüglich Einschreibe- und Semestergebühr sowie ASVZ-Beitrag gemäss Verordnung über die Studiengebühren an der Zürcher Fachhochschule |
@@ -280,3 +280,5 @@ Mitarbeitende der PHZH erhalten 25 Prozent Ermässigung auf die Teilnahmegebühr
 [^5]: LS 414.411.9.
 [^6]: LS 414.20.
 [^7]: LS 682.
+[^8]: Fassung gemäss B vom 30. September 2015 (OS 70, 423; ABl 2015-10-09). In Kraft seit 1. Januar 2016.
+[^9]: Aufgehoben durch B vom 30. September 2015 (OS 70, 423; ABl 2015-10-09). In Kraft seit 1. Januar 2016.
