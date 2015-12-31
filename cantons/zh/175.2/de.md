@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "175.2"
 title: "Verwaltungsrechtspflegegesetz"
 lang: "de"
-version: "2014-07-01"
-source: "https://www.lexfind.ch/tolv/122641/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/122644/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22111"
 format: "pdf"
 ---
@@ -43,7 +43,7 @@ Erledigung.
 § 5. 1 Bevor eine Verwaltungsbehörde auf die Behandlung einer Prüfung der
 Sache eintritt, hat sie von Amtes wegen ihre Zuständigkeit zu prüfen. Zuständigkeit34
 
-1. 7. 14 - 85
+1. 1. 16 - 91
 
 1
 
@@ -131,7 +131,7 @@ net.
 2 Erlasse, ausgenommen die Kantonsverfassung3 und kantonale
 Gesetze, werden mit einer Rechtsmittelbelehrung veröffentlicht.
 
-1. 7. 14 - 85
+1. 1. 16 - 91
 
 3
 
@@ -217,7 +217,7 @@ a. VerfahrensGebühren in einer Verordnung19.
 kosten und
 Kostenauflage
 
-1. 7. 14 - 85
+1. 1. 16 - 91
 
 5
 
@@ -306,7 +306,7 @@ d. Erlasse, ausgenommen die Kantonsverfassung und kantonale Gesetze.
 a. des Regierungsrates,
 b. des Kantonsrates, seiner Geschäftsleitung und der Verwaltungskommission der Geschäftsleitung.
 
-1. 7. 14 - 85
+1. 1. 16 - 91
 
 7
 
@@ -402,7 +402,7 @@ kreises und die Kandidierenden,
 b. politische Parteien und Gruppierungen, die im betreffenden Wahloder Abstimmungskreis tätig sind,
 c. betroffene Gemeindebehörden.
 
-1. 7. 14 - 85
+1. 1. 16 - 91
 
 9
 
@@ -497,7 +497,7 @@ vorbehalten.
 mung wird nur dann angeordnet, wenn Gründe für die Annahme be- und -abstimstehen, dass die Unregelmässigkeit den Ausgang der Wahl oder Ab- mungen
 stimmung mit einer gewissen Wahrscheinlichkeit beeinflusst hat.
 
-1. 7. 14 - 85
+1. 1. 16 - 91
 
 11
 
@@ -586,7 +586,7 @@ der. Mit der Wahl der teilamtlichen Mitglieder legt er deren Beschäfti- Verwalt
 Gericht ein Vorschlagsrecht zu.50
 2 Die Amtsdauer beträgt sechs Jahre.
 
-1. 7. 14 - 85
+1. 1. 16 - 91
 
 13
 
@@ -689,7 +689,7 @@ Kantonsrates.
 § 40 a.40 Soweit gesetzlich nichts anderes vorgesehen ist, richtet Wahl- und
 sich das Verfahren für Wahlen und Abstimmungen bei Geschäften der AbstimmungsJustizverwaltung nach den entsprechenden Bestimmungen für die verfahren
 Gemeindebehörden.
-1. 7. 14 - 85
+1. 1. 16 - 91
 
 15
 
@@ -757,7 +757,7 @@ und 2 des Gemeindegesetzes vom 6. Juni 1926 (GG)4,
 2. bei der Vereinigung von Schulgemeinden nach § 4 Abs. 1 GG,
 3. bei der Bildung von Zweckverbänden nach § 7 Abs. 2 GG,
 4. über Staatsbeiträge nach § 8 GG,
-5. über das Recht anderer religiöser Gemeinschaften auf Angaben aus dem Einwohnerregister nach § 39 a Abs. 2 GG,
+5. . . .58
 6. bei Ausnahmebewilligungen nach § 88 a Abs. 3 GG,
 7. bei der Vereinigung von Friedensrichterkreisen nach § 100 a
 Abs. 1 GG,
@@ -785,7 +785,7 @@ lit. a und b sowie Abs. 2 erhoben werden.
 2 Die Rüge der Unangemessenheit ist nur zulässig, wenn ein Gesetz
 dies vorsieht.
 
-1. 7. 14 - 85
+1. 1. 16 - 91
 
 17
 
@@ -890,7 +890,7 @@ Bei offensichtlich unzulässigen, gegenstandslos gewordenen, offen- Mitteilung d
 sichtlich unbegründeten oder offensichtlich begründeten Rechtsmitteln Entscheids
 kann der Entscheid summarisch begründet werden.
 
-1. 7. 14 - 85
+1. 1. 16 - 91
 
 19
 
@@ -991,7 +991,7 @@ träge in tatsächlicher und rechtlicher Hinsicht frei.
 Vorschriften
 verfahren vor Verwaltungsgericht sinngemäss anwendbar.
 
-1. 7. 14 - 85
+1. 1. 16 - 91
 
 21
 
@@ -1081,7 +1081,7 @@ b. die Behörden mit richterlicher Unabhängigkeit, soweit sie nicht
 im Bereich der Justizverwaltung tätig sind;
 48
 
-1. 7. 14 - 85
+1. 1. 16 - 91
 
 23
 
@@ -1177,7 +1177,7 @@ Gesetz über die Erbschafts- und Schenkungssteuer vom 26. April 1936
 sowie das Gesetz über die Billettsteuer vom 16. Dezember 1934 werden dahin abgeändert, dass anstelle der Oberrekurskommission das
 Verwaltungsgericht tritt.
 
-1. 7. 14 - 85
+1. 1. 16 - 91
 
 25
 
@@ -1266,7 +1266,7 @@ Inkrafttreten: 1. Mai 1960 (OS 40, 593).
 30 Text siehe OS 40, 566 ff.
 2
 
-1. 7. 14 - 85
+1. 1. 16 - 91
 
 27
 
@@ -1341,7 +1341,9 @@ vom 25. Juni 2012 (OS 67, 443; ABl 2011, 2567). In Kraft seit 26. September
 2012, 189). In Kraft seit 6. Mai 2013.
 57 Fassung gemäss Planungs- und Baugesetz vom 28. Oktober 2013 (OS 69, 262;
 ABl 2011, 1119). In Kraft seit 1. Juli 2014.
+58 Aufgehoben durch Gesetz über das Meldewesen und die Einwohnerregister
+vom 11. Mai 2015 (OS 70, 407; ABl 2014-10-31). In Kraft seit 1. Januar 2016.
 
-1. 7. 14 - 85
+1. 1. 16 - 91
 
 29
