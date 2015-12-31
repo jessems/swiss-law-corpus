@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/449"
 title: "Ordonnance du 3 juin 2005 sur les émoluments de l'Office fédéral de l'environnement (Ordonnance sur les émoluments de l'OFEV, OEmol-OFEV)"
 short: "OEmol-OFEV"
 lang: "fr"
-version: "2014-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/449/20141201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-449-20141201-fr-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/449/20160101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-449-20160101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordonnance
 sur les émoluments de l’Office fédéral de l’environnement
 (Ordonnance sur les émoluments de l’OFEV, OEmol-OFEV)1
-du 3 juin 2005 (Etat le 1er décembre 2014)
+du 3 juin 2005 (Etat le 1er janvier 2016)
 
 Le Conseil fédéral suisse,
 vu l’art. 48, al. 2, de la loi fédérale du 7 octobre 1983 sur la protection de
@@ -234,20 +234,19 @@ un investissement très important
 selon l’investissement,
 mais au maximum
 
-loi fédérale du 1er juillet 1966 sur la protection
-de la nature et du paysage15 (art. 3, al. 4)
+loi fédérale du 1er juillet 1966 sur la protection de la
+nature et du paysage15 (art. 3, al. 4)
 
 – loi fédérale du 21 décembre 1948 sur l’aviation16
 (art. 42, al. 3)
 – ordonnance du 14 novembre 1973 sur l’aviation17
 (art. 86, al. 1)
-– loi fédérale du 7 octobre 1983 sur la protection
-de l’environnement18 (art. 41, al. 2)
-– ordonnance du 19 octobre 1988 relative à l’étude
-de l’impact sur l’environnement19 (art. 12, al. 2)
+– loi fédérale du 7 octobre 1983 sur la protection de
+l’environnement18 (art. 41, al. 2)
+– ordonnance du 19 octobre 1988 relative à l’étude de
+l’impact sur l’environnement19 (art. 12, al. 2)
 – loi fédérale du 24 janvier 1991 sur la protection des
-eaux20
-(art. 35, al. 3 et 48, al. 1)
+eaux20 (art. 35, al. 3 et 48, al. 1)
 – loi fédérale du 21 mars 2003 sur le génie génétique21
 (art. 21, al. 1)
 14
@@ -258,7 +257,6 @@ eaux20
 18
 19
 20
-21
 
 4
 
@@ -267,15 +265,17 @@ déchets (RO 2005 4199), le ch. 5 de l’annexe 2 à l’O du 22 nov. 2006 sur l
 de l’OFEN (RO 2006 4889, 2007 2267), le ch. 4 de l’annexe 5 à l’O du 10 sept. 2008 sur
 la dissémination dans l’environnement (RO 2008 4377), l’art. 61 ch. 1 de l’O du
 27 oct. 2010 sur la protection des végétaux (RO 2010 6167), le ch. II de l’O du
-11 mars 2011 (RO 2011 1063), le ch. II de l’O du 26 oct. 2011 (RO 2011 5293) et le ch. 8
-de l’annexe 5 à l’O du 9 mai 2012, en vigueur depuis le 1er juin 2012 (RO 2012 2777).
+11 mars 2011 (RO 2011 1063), le ch. II de l’O du 26 oct. 2011 (RO 2011 5293), le ch. 8
+de l’annexe 5 à l’O du 9 mai 2012, en vigueur depuis le 1er juin 2012 (RO 2012 2777) et
+le ch. II 1 de l’annexe à l’O du 18 nov. 2015 réglant les échanges d’importation, de transit
+et d’exportation d’animaux et de produits animaux avec les pays tiers, en vigueur depuis
+le 1er janv. 2016 (RO 2015 5201).
 RS 451
 RS 748.0
 RS 748.01
 RS 814.01
 RS 814.011
 RS 814.20
-RS 814.91
 
 O sur les émoluments de l’OFEV
 
@@ -291,20 +291,34 @@ dans l’environnement22 (art. 44, al. 1)
 phytosanitaires24 (art. 56, al. 1 à 4)
 – ordonnance du 10 janvier 2001 sur les engrais25
 (art. 18, al. 3 et 30, al. 1 et 2)
-– ordonnance du 28 février 2001 sur la protection
-des végétaux26 (art. 7, al. 2)
+– ordonnance du 28 février 2001 sur la protection des
+végétaux26 (art. 7, al. 2)
 – ordonnance du 26 mai 1999 sur les aliments pour
 animaux27 (art. 26, al. 2 et 3)
 – ordonnance du 27 juin 1995 sur les épizooties28
 (art. 279, al. 1)
-– ordonnance du 20 avril 1988 concernant l’importation,
-le transit et l’exportation d’animaux et de produits
-d’animaux29 (art. 25, al. 3, let. e et 50, al. 2, let. c)
-– loi fédérale du 4 octobre 1991 sur les forêts30
+– loi fédérale du 4 octobre 1991 sur les forêts29
 (art. 49, al. 2)
-– loi fédérale du 21 juin 1991 sur la pêche31
-(art. 21, al. 4)
+– loi fédérale du 21 juin 1991 sur la pêche30 (art. 21, al. 4)
+2.
 
+Révocation de décisions de subventionnement
+
+2a.
+
+Actes administratifs selon l’ordonnance du 22 juin 2005 sur
+les mouvements de déchets31:
+a. autorisation d’exporter des déchets
+
+350 – 2 500
+
+b. accord d’importer des déchets
+
+350 – 2 500
+
+c. fourniture de 50 documents de suivi électroniques ou plus
+par année civile, par document de suivi
+21
 22
 23
 24
@@ -316,10 +330,14 @@ d’animaux29 (art. 25, al. 3, let. e et 50, al. 2, let. c)
 
 28
 29
-
 30
 31
 
+500
+
+0.40
+
+RS 814.91
 RS 814.911
 RS 814.912
 [RO 2005 3035 4097 4479 5211, 2006 4851, 2007 821 ch. III 1469 annexe 4 ch. 54 4541
@@ -335,13 +353,9 @@ ch. 1]. Voir actuellement l'O du 27 oct. 2010 sur la protection des végétaux (
 2009 2599, 2011 2405. RO 2011 5409 art. 77]. Voir actuellement l’O du 26 oct. 2011
 (RS 916.307)
 RS 916.401
-[RO 1988 800, 1990 1357, 1993 920 art. 29 ch. 5 3384 annexe 4 ch. 6, 1995 2050 ch. III
-3716 art. 314 ch. 2, 1997 1121 ch. III 2, 1998 1575 annexe ch. 3, 1999 303 ch. I 19,
-2001 1337 annexe ch. 5 3294 ch. II 16, 2002 1411 4065 ch. III 2, 2003 1598, 2004 3113,
-2005 5493 ch. II 4, 2006 3951 ch. III 4705 ch. II 104, 2007 1469 annexe 4 ch. 60.
-RO 2007 1847 art. 50]. Voir actuellement l’O du 18 avril 2007 (RS 916.443.10).
 RS 921.0
 RS 923.0
+RS 814.610
 
 5
 
@@ -351,38 +365,16 @@ Protection de l'équilibre écologique
 
 francs
 
-2.
-
-Révocation de décisions de subventionnement
-
-2a.
-
-Actes administratifs selon l’ordonnance du 22 juin 2005 sur
-les mouvements de déchets32:
-a. autorisation d’exporter des déchets
-
-350 – 2 500
-
-b. accord d’importer des déchets
-
-350 – 2 500
-
-c. fourniture de 50 documents de suivi électroniques ou plus
-par année civile, par document de suivi
 3.
-
-0.40
 
 Actes administratifs selon l’ordonnance du
 10 septembre 2008 sur la dissémination dans
 l’environnement:
 a. autorisation de disséminations expérimentales
-b. surveillance de disséminations expérimentales,
-par demi-journée et par personne
+b. surveillance de disséminations expérimentales, par
+demi-journée et par personne
 
 3a.
-
-500
 
 1 000 – 20 000
 600 – 900
@@ -396,7 +388,7 @@ d. décision relative à d’autres mesures
 1 000 – 5 000
 
 Actes administratifs selon l’ordonnance du 27 octobre 2010
-sur la protection des végétaux33:
+sur la protection des végétaux32:
 a. Etablissement d’un passeport phytosanitaire
 
 50
@@ -420,51 +412,47 @@ d’Etats tiers:
 4.
 
 Contrôle de la gestion du matériel forestier de reproduction
-selon l’ordonnance du 30 novembre 1992 sur les forêts34
+selon l’ordonnance du 30 novembre 1992 sur les forêts33
 
 200 – 1 000
 
 5.
 
 Autorisations selon l’ordonnance du 29 février 1988 sur la
-chasse35
+chasse34
 
 500
 
 6.
 
 Autorisation pour l’introduction de poissons et d’écrevisses
-étrangers au pays ou à la région selon l’ordonnance
-du 24 novembre 1993 relative à la loi fédérale sur la pêche36
+étrangers au pays ou à la région selon l’ordonnance du
+24 novembre 1993 relative à la loi fédérale sur la pêche35
+
+500
+
+Séances d’information et de formation continue, par personne et par jour
+
+200
+
+7.
 
 32
 33
 34
 35
-36
 
 6
 
-RS 814.610
 RS 916.20
 RS 921.01
 RS 922.01
 RS 923.01
 
-500
-
 814.014
 
 O sur les émoluments de l’OFEV
 
-francs
-
-7.
-
-Séances d’information et de formation continue,
-par personne et par jour
-
-200
 francs par station
 et par an
 
@@ -472,9 +460,9 @@ et par an
 
 Travaux administratifs dans le domaine de l’hydrologie
 (art. 57 de la LF du 24 janv. 1991 sur la protection des
-eaux37, art. 13 de la LF du 21 juin 1991 sur l’aménagement
-des cours d’eau38 et art. 26 de l’O du 2 nov. 1994 sur
-l’aménagement des cours d’eau39):
+eaux36, art. 13 de la LF du 21 juin 1991 sur l’aménagement
+des cours d’eau37 et art. 26 de l’O du 2 nov. 1994 sur
+l’aménagement des cours d’eau38):
 
 8.1
 
@@ -493,8 +481,8 @@ supplément pour
 – exemplaires supplémentaires
 – moyennes journalières ou horaires, ou chroniques sous
 forme numérique
-Fourniture, dès qu’ils sont disponibles, de résultats
-de jaugeages
+Fourniture, dès qu’ils sont disponibles, de résultats de
+jaugeages
 – émolument de base
 supplément par jaugeage
 
@@ -504,15 +492,18 @@ supplément par jaugeage
 96
 24
 12
+
 70
 15
 francs
 
 8.1.2
 
+8.1.3
+
+36
 37
 38
-39
 
 Fournitures de documents sans abonnement
 Emolument de base par commande
@@ -522,25 +513,32 @@ supplément pour
 – résultats de jaugeages
 – limnigrammes mensuels
 (mois entier ou partiel)
-– limnigrammes, thermogrammes
-ou graphiques NADUF
+– limnigrammes, thermogrammes ou
+graphiques NADUF
 
 70
 par tableau
 par tableau
 par mesure
+par mois
 
 3
 6
 3
-
-par mois
-
 10
 
 par graphique
 
 3
+
+Fourniture de données sous forme numérique ou de
+représentation graphique
+Emolument de base par commande
+supplément par station, paramètre et année
+– pour moyennes journalières, moyennes mensuelles et
+
+100
+1
 
 RS 814.20
 RS 721.100
@@ -554,8 +552,12 @@ Protection de l'équilibre écologique
 
 francs
 
-8.1.3
-
+valeurs extrêmes, supplément par station, paramètre et mois
+– pour moyennes horaires ou chroniques, par statistiques
+des valeurs extrêmes selon procédure standard
+– par chronique
+supplément pour traitement des données, graphiques et
+compilations
 8.2
 
 8.3
@@ -564,17 +566,6 @@ francs
 
 8
 
-Fourniture de données sous forme numérique ou
-de représentation graphique
-Emolument de base par commande
-supplément par station, paramètre et année
-– pour moyennes journalières, moyennes mensuelles et
-valeurs extrêmes, supplément par station, paramètre et mois
-– pour moyennes horaires ou chroniques, par statistiques
-des valeurs extrêmes selon procédure standard
-– par chronique
-supplément pour traitement des données, graphiques et
-compilations
 Fourniture de données de stations de mesure
 Raccordement au système d’alarme-crue
 Abonnement par station et par an
@@ -587,9 +578,9 @@ Fourniture de prévisions de niveaux d’eau et de débits
 Abonnement annuel aux prévisions journalières par fax
 – pour la transmission en Suisse
 – pour la transmission vers les pays limitrophes
-Abonnement annuel aux prévisions par fax avec
-transmission seulement en cas de crue déterminée,
-selon exigences du client
+Abonnement annuel aux prévisions par fax avec transmission
+seulement en cas de crue déterminée, selon exigences du
+client
 Fourniture de prévisions par fax pour une durée limitée:
 – émolument de base par commande
 – supplément par prévision
@@ -601,11 +592,10 @@ supplément par jaugeage
 supplément par jour
 – remorque de jaugeage complète
 
-100
-1
 1
 15
 tarif horaire
+
 tarif horaire
 800
 540

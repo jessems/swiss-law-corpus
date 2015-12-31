@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/449"
 title: "Ordinanza del 3 giugno 2005 sugli emolumenti dell'Ufficio federale dell'ambiente (Ordinanza sugli emolumenti dell'UFAM, OE-UFAM)"
 short: "OE-UFAM"
 lang: "it"
-version: "2014-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/449/20141201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-449-20141201-it-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/449/20160101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-449-20160101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sugli emolumenti dell’Ufficio federale dell’ambiente
 814.014
 
 (Ordinanza sugli emolumenti dell’UFAM; OE-UFAM)1
-del 3 giugno 2005 (Stato 1° dicembre 2014)
+del 3 giugno 2005 (Stato 1° gennaio 2016)
 
 Il Consiglio federale svizzero,
 visto l’articolo 48 capoverso 2 della legge federale del 7 ottobre 19832
@@ -66,8 +66,7 @@ Nuovo testo giusta il n. 5 dell’all. 2 all’O del 22 nov. 2006 sugli emolumen
 in vigore dal 1° gen. 2007 (RU 2006 4889).
 7
 Nuova espr. giusta il n. 5 dell’all. 2 all’O del 22 nov. 2006 sugli emolumenti dell’UFE,
-in vigore dal 1° gen. 2007 (RU 2006 4889). Di detta mod. é tenuto conto in tutto il
-presente testo.
+in vigore dal 1° gen. 2007 (RU 2006 4889). Di detta mod. é tenuto conto in tutto il presente testo.
 
 1
 
@@ -250,7 +249,6 @@ dell’impatto sull’ambiente (art. 12 cpv. 2)
 delle acque (art. 35 cpv. 3 e 48 cpv. 1)
 – legge del 21 marzo 200321 sull’ingegneria genetica
 (art. 21 cpv. 1)
-
 14
 
 15
@@ -268,8 +266,10 @@ Aggiornato dal n. II 3 dell’all. 3 all’O del 22 giu. 2005 sul traffico di ri
 2007 2267), dal n. 4 dell’all. 5 all’O del 10 set. 2008 sull’emissione deliberata
 nell’ambiente (RU 2008 4377), dall’art. 61 n. 1 dell’O del 27 ott. 2010 sulla protezione
 dei vegetali (RU 2010 6167), dai n. II delle O dell’11 mar. 2011 (RU 2011 1063), del
-26 ott. 2011 (RU 2011 5293) e dal n. 8 dell’all. 5 all’O del 9 mag. 2012 sull’impiego
-confinato, in vigore dal 1° giu. 2012 (RU 2012 2777).
+26 ott. 2011 (RU 2011 5293), dal n. 8 dell’all. 5 all’O del 9 mag. 2012 sull’impiego
+confinato (RU 2012 2777) e dal n. II 1 dell’all. all’O del 18 nov. 2015 concernente
+l’importazione, il transito e l’esportazione di animali e prodotti animali nel traffico con
+Paesi terzi, in vigore dal 1° gen. 2016 (RU 2015 5201).
 RS 451
 RS 748.0
 RS 748.01
@@ -297,16 +297,30 @@ deliberata nell’ambiente (art. 44 cpv. 1)
 (art. 18 cpv. 3 e 30 cpv. 1 e 2)
 – ordinanza del 28 febbraio 200126 sulla protezione dei
 vegetali (art. 7 cpv. 2)
-– ordinanza del 26 maggio 199927 sugli alimenti per animali
-(art. 26 cpv. 2 e 3)
+– ordinanza del 26 maggio 199927 sugli alimenti per animali (art. 26 cpv. 2 e 3)
 – ordinanza del 27 giugno 199528 sulle epizozie
 (art. 279 cpv. 1)
-– ordinanza del 20 aprile 198829 concernente
-l’importazione, il transito e l’esportazione di animali e
-prodotti animali (art. 25 cpv. 3 lett. e 50 cpv. 2 lett. c)
-– legge del 4 ottobre 199130 sulle foreste (art. 49 cpv. 2)
-– legge del 21 giugno 199131 sulla pesca (art. 21 cpv. 4)
+– legge del 4 ottobre 199129 sulle foreste (art. 49 cpv. 2)
+– legge del 21 giugno 199130 sulla pesca (art. 21 cpv. 4)
 2.
+
+Revoca di decisioni di sussidi federali
+
+2a.
+
+Atti amministrativi secondo l’ordinanza del 22 giugno
+200531 sul traffico di rifiuti
+a. autorizzazione per l’esportazione di rifiuti
+
+350–2 500
+
+b. consenso per l’importazione di rifiuti
+
+350–2500
+
+c. ordinazione di 50 o più moduli di accompagnamento
+elettronici per anno civile, per ogni modulo di
+accompagnamento
 
 22
 23
@@ -319,13 +333,12 @@ prodotti animali (art. 25 cpv. 3 lett. e 50 cpv. 2 lett. c)
 
 28
 29
-
 30
 31
 
-Revoca di decisioni di sussidi federali
-
 500
+
+0.40
 
 RS 814.911
 RS 814.912
@@ -341,13 +354,9 @@ Vedi ora l’O del 27 ott. 2010 (RS 916.20).
 2695 n. II 19 5555, 2007 4477 n. IV 70, 2008 3655 4377 all. 5 n. 14, 2009 2599, 2011
 2405]. Vedi ora l’O del 26 ott. 2011 (RS 916.307).
 RS 916.401
-[RU 1988 800, 1990 1357, 1993 920 art. 29 n. 5 3384 all. 4 n. 6, 1995 2050 n. III 3716
-art. 314 n. 2, 1997 1121 n. III 2, 1998 1575 all. n. 3, 1999 303 n. I 19, 2001 1337 all. n. 5
-3294 n. II 16, 2002 1411 4065 n. III 2, 2003 1598, 2004 3113, 2005 5493 n. II 4, 2006
-3951 n. III 4705 n. II 104, 2007 1469 all. 4 n. 60. RU 2007 1847 art. 50]. Vedi ora l’O del
-18 apr. 2007 (RS 916.443.10).
 RS 921.0
 RS 923.0
+RS 814.610
 
 5
 
@@ -357,30 +366,13 @@ Protezione dell’equilibrio ecologico
 
 franchi
 
-2a.
-
-Atti amministrativi secondo l’ordinanza del 22 giugno
-200532 sul traffico di rifiuti
-a. autorizzazione per l’esportazione di rifiuti
-
-350–2 500
-
-b. consenso per l’importazione di rifiuti
-
-350–2500
-
-c. ordinazione di 50 o più moduli di accompagnamento
-elettronici per anno civile, per ogni modulo di
-accompagnamento
 3.
-
-3a.
-
-0.40
 
 Atti amministrativi secondo l’ordinanza del 10 settembre
 2008 sull’emissione deliberata nell’ambiente:
 a. autorizzazione di disseminazioni sperimentali
+
+3a.
 
 1000–20 000
 
@@ -399,7 +391,7 @@ d. decisione relativa ad altre misure
 
 900
 
-Atti amministrativi secondo l’ordinanza del 27 ottobre 201033 sulla
+Atti amministrativi secondo l’ordinanza del 27 ottobre 201032 sulla
 protezione dei vegetali:
 a. Rilascio di un passaporto fitosanitario
 
@@ -424,14 +416,14 @@ terzi:
 4.
 
 Controllo della gestione del materiale forestale di
-riproduzione secondo l’ordinanza del 30 novembre 199234
+riproduzione secondo l’ordinanza del 30 novembre 199233
 sulle foreste
 
 200– 1 000
 
 5.
 
-Autorizzazioni secondo l’ordinanza del 29 febbraio 198835
+Autorizzazioni secondo l’ordinanza del 29 febbraio 198834
 sulla caccia
 
 500
@@ -439,49 +431,52 @@ sulla caccia
 6.
 
 Autorizzazione per l’introduzione di pesci e gamberi non
-indigeni secondo l’ordinanza del 24 novembre 199336
+indigeni secondo l’ordinanza del 24 novembre 199335
 relativa alla legge federale sulla pesca
 
 500
-
-7.
 
 Sedute di informazione e di perfezionamento, per persona e
 per giorno
 
 200
 
+7.
+8.
+
+Atti amministrativi nel settore dell’idrologia (art. 57 della LF
+del 24 gen. 199136 sulla protezione delle acque, art. 13 della
+LF del 21 giu. 199137 sulla sistemazione dei corsi d’acqua e
+art. 26 dell’O del 2 nov. 199438 sulla sistemazione dei corsi
+d’acqua):
+
+8.1
+
+Fornitura di dati idrologici
+
 32
 33
 34
 35
 36
+37
+38
 
 6
 
-RS 814.610
 RS 916.20
 RS 921.01
 RS 922.01
 RS 923.01
+RS 814.20
+RS 721.100
+RS 721.100.1
 
 814.014
 
 O sugli emolumenti dell’UFAM
 
 franchi
-
-8.
-
-Atti amministrativi nel settore dell’idrologia (art. 57 della LF
-del 24 gen. 199137 sulla protezione delle acque, art. 13 della
-LF del 21 giu. 199138 sulla sistemazione dei corsi d’acqua e
-art. 26 dell’O del 2 nov. 199439 sulla sistemazione dei corsi
-d’acqua):
-
-8.1
-
-Fornitura di dati idrologici
 
 8.1.1
 
@@ -504,10 +499,6 @@ Supplemento per idrometria
 
 8.1.3
 
-37
-38
-39
-
 Invio senza abbonamento
 Emolumento di base per ordinazione
 Supplemento per
@@ -520,8 +511,6 @@ tabelle NADUF
 – registrazioni limnigrafiche, delle
 temperature o NADUF
 
-540
-24
 140
 96
 24
@@ -555,19 +544,6 @@ Supplemento per stazione, parametro di misura e anno
 – per medie giornaliere, mensili o valori estremi
 
 100
-1
-
-RS 814.20
-RS 721.100
-RS 721.100.1
-
-7
-
-814.014
-
-Protezione dell’equilibrio ecologico
-
-franchi
 
 Supplemento per stazione, parametro di misura e mese
 – per medie orarie o idrogrammi
@@ -578,8 +554,28 @@ Supplemento per analisi, grafici e tabulati speciali
 
 8.2
 
+540
+24
+
 Invio di dati dalle stazioni di misura
 Raccordo al sistema d’allarme-piena
+
+1
+1
+15
+secondo il
+dispendio
+
+secondo il
+dispendio
+7
+
+814.014
+
+Protezione dell’equilibrio ecologico
+
+franchi
+
 Abbonamento per stazione e anno
 Autorizzazione per interrogazione telefonica dei dati di
 misura
@@ -587,7 +583,6 @@ misura
 Uso in comune di stazioni di misura con apparecchiature del
 cliente e fornitura del segnale di misura
 – par stazione e anno
-
 8.3
 
 8.4
@@ -612,13 +607,6 @@ Supplemento per giorno
 
 8
 
-1
-15
-secondo il
-dispendio
-
-secondo il
-dispendio
 800
 540
 1100

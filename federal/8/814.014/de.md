@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/449"
 title: "Verordnung vom 3. Juni 2005 über die Gebühren des Bundesamtes für Umwelt (Gebührenverordnung BAFU, GebV-BAFU)"
 short: "GebV-BAFU"
 lang: "de"
-version: "2014-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/449/20141201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-449-20141201-de-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/449/20160101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-449-20160101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 814.014
 
 (Gebührenverordnung BAFU, GebV-BAFU)1
-vom 3. Juni 2005 (Stand am 1. Dezember 2014)
+vom 3. Juni 2005 (Stand am 1. Januar 2016)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 48 Absatz 2 des Umweltschutzgesetzes vom 7. Oktober 19832,
@@ -250,7 +250,6 @@ die Umweltverträglichkeitsprüfung (Art. 12 Abs. 2)
 18
 19
 20
-21
 
 4
 
@@ -258,16 +257,16 @@ Bereinigt gemäss Anhang 3 Ziff. II 3 der V vom 22. Juni 2005 über den Verkehr 
 und Aufsichtsabgaben des Bundesamtes für Energie (AS 2006 4889), Anhang 5 Ziff. 4
 der Freisetzungsverordnung vom 10. Sept. 2008 (AS 2008 4377), Art. 61 Ziff. 1 der
 Pflanzenschutzverordnung vom 27. Okt. 2010 (AS 2010 6167), Ziff. II der V vom
-11. März 2011 (AS 2011 1063), vom 26. Okt. 2011 (AS 2011 5293) und gemäss Anhang
-5 Ziff. 8 der Einschliessungsverordnung vom 9. Mai 2012, in Kraft seit 1. Juni 2012
-(AS 2012 2777).
+11. März 2011 (AS 2011 1063), vom 26. Okt. 2011 (AS 2011 5293), Anhang 5 Ziff. 8 der
+Einschliessungsverordnung vom 9. Mai 2012 (AS 2012 2777) und Anhang Ziff. II 1 der
+V vom 18. Nov. 2015 über die Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten
+im Verkehr mit Drittstaaten, in Kraft seit 1. Jan. 2016 (AS 2015 5201).
 SR 451
 SR 748.0
 SR 748.01
 SR 814.01
 SR 814.011
 SR 814.20
-SR 814.91
 
 Gebührenverordnung BAFU
 
@@ -280,7 +279,7 @@ Franken
 Freisetzungsverordnung vom 10. September 200822
 (Art. 44 Abs. 1)
 
-–– Einschliessungsverordnung vom 9. Mai 201223
+– Einschliessungsverordnung vom 9. Mai 201223
 (Art. 19 Abs. 1 und 2, 20 Abs. 1 sowie 21 Abs. 1)
 – Pflanzenschutzmittelverordnung vom 18. Mai 200524
 (Art. 56 Abs. 1–4)
@@ -292,11 +291,18 @@ Freisetzungsverordnung vom 10. September 200822
 (Art. 26 Abs. 2 und 3)
 – Tierseuchenverordnung vom 27. Juni 199528
 (Art. 279 Abs. 1)
-– Verordnung vom 20. April 198829 über die Ein-,
-Durch- und Ausfuhr von Tieren und Tierprodukten
-(Art. 25 Abs. 3 Bst. e und 50 Abs. 2 Bst. c)
-– Waldgesetz vom 4. Oktober 199130 (Art. 49 Abs. 2)
-– Fischereigesetz vom 21. Juni 199131 (Art. 21 Abs. 4)
+– Waldgesetz vom 4. Oktober 199129 (Art. 49 Abs. 2)
+– Fischereigesetz vom 21. Juni 199130 (Art. 21 Abs. 4)
+2.
+
+Widerruf von Verfügungen über Bundesbeiträge
+
+2a.
+
+Verwaltungshandlungen nach der Verordnung vom
+22. Juni 200531 über den Verkehr mit Abfällen:
+
+21
 22
 23
 24
@@ -308,10 +314,20 @@ Durch- und Ausfuhr von Tieren und Tierprodukten
 
 28
 29
-
 30
 31
 
+500
+
+a. Bewilligung für die Ausfuhr von Abfällen
+
+350–2 500
+
+b. Zustimmung zur Einfuhr von Abfällen
+
+350–2 500
+
+SR 814.91
 SR 814.911
 SR 814.912
 [AS 2005 3035 4097 5211, 2006 4851, 2007 821 Ziff. III 1469 Anhang 4 Ziff. 54 1843
@@ -329,14 +345,9 @@ Art. 60 Ziff. 1]. Siehe heute die Pflanzenschutzverordnung vom 27. Okt. 2010
 Ziff. 14, 2009 2599, 2011 2405. AS 2011 5409 Art. 77]. Siehe heute: die V vom
 26. Okt. 2011 (SR 916.307).
 SR 916.401
-[AS 1988 800, 1990 1357, 1993 920 Art. 29 Ziff. 5 3384 Anhang 4 Ziff. 6, 1995 2050
-Ziff. III 3716 Art. 314 Ziff. 2, 1997 1121 Ziff. III 2, 1998 1575 Anhang Ziff. 3, 1999 303
-Ziff. I 19, 2001 1337 Anhang Ziff. 5 3294 Ziff. II 16, 2002 1411 4065 Ziff. III 2,
-2003 1598, 2004 3113, 2005 5493 Anhang Ziff. II 4, 2006 3951 Ziff. III 4705 Ziff. II
-104, 2007 1469 Anhang 4 Ziff. 60 1847 Art. 53 Abs. 3. AS 2007 1847 Art. 50]. Siehe
-heute: die V vom 18. April 2007 (SR 916.443.10).
 SR 921.0
 SR 923.0
+SR 814.610
 
 5
 
@@ -346,34 +357,17 @@ Schutz des ökologischen Gleichgewichts
 
 Franken
 
-2.
-
-Widerruf von Verfügungen über Bundesbeiträge
-
-2a.
-
-Verwaltungshandlungen nach der Verordnung vom
-22. Juni 200532 über den Verkehr mit Abfällen:
-
-500
-
-a. Bewilligung für die Ausfuhr von Abfällen
-
-350–2 500
-
-b. Zustimmung zur Einfuhr von Abfällen
-
-350–2 500
-
 c. Bezug von 50 oder mehr elektronischen Begleitscheinen
 pro Kalenderjahr, pro Begleitschein
 3.
 
-3a.
-
 Verwaltungshandlungen nach der Freisetzungsverordnung
 vom 10. September 2008:
 a. Bewilligung von Freisetzungsversuchen
+
+3a.
+
+0.40
 
 1000–20 000
 
@@ -390,6 +384,10 @@ d. Verfügung weiterer Massnahmen
 
 1000– 5 000
 
+900
+
+Verwaltungshandlungen nach der Pflanzenschutzverordnung
+vom 27. Oktober 201032:
 a. Ausstellen eines Pflanzenpasses
 
 50
@@ -409,38 +407,38 @@ d. Grenzkontrolle für Waren mit Herkunft aus Drittstaaten:
 50
 10
 
+4.
+
 Kontrolle der Betriebsführung im Bereich des forstlichen
 Vermehrungsguts nach der Waldverordnung
-vom 30. November 199234
+vom 30. November 199233
 
 5.
 
 Bewilligungen nach der Jagdverordnung vom
-29. Februar 198835
+29. Februar 198834
 
 6.
 
 Bewilligung für das Einsetzen von landes- und standortfremden Fischen und Krebsen nach der Verordnung vom
-24. November 199336 zum Bundesgesetz über die Fischerei
+24. November 199335 zum Bundesgesetz über die Fischerei
 
-6
+500
 
-900
+Informations- und Weiterbildungsveranstaltungen
+je Person und Tag
 
-Verwaltungshandlungen nach der Pflanzenschutzverordnung
-vom 27. Oktober 201033:
+200
 
-4.
+7.
 
 32
 33
 34
 35
-36
 
-0.40
+6
 
-SR 814.610
 SR 916.20
 SR 921.01
 SR 922.01
@@ -450,30 +448,20 @@ SR 923.01
 
 500
 
-500
-
 814.014
 
 Gebührenverordnung BAFU
 
-Franken
-
-7.
-
-Informations- und Weiterbildungsveranstaltungen
-je Person und Tag
-
-200
 Franken pro Station
 und Jahr
 
 8.
 
 Dienstleistungen im Bereich Hydrologie
-(Art. 57 des Gewässerschutzgesetzes vom 24. Jan. 199137,
-Art. 13 des BG vom 21. Juni 199138 über den Wasserbau
+(Art. 57 des Gewässerschutzgesetzes vom 24. Jan. 199136,
+Art. 13 des BG vom 21. Juni 199137 über den Wasserbau
 sowie Art. 26 der Wasserbauverordnung vom
-2. Nov. 199439):
+2. Nov. 199438):
 
 8.1
 
@@ -507,9 +495,11 @@ Franken
 
 8.1.2
 
+8.1.3
+
+36
 37
 38
-39
 
 Einzelbezug ohne Abonnement
 Behandlungsgebühr pro Bestellung
@@ -542,6 +532,12 @@ je Grafik
 
 3
 
+Bezug von Daten in digitaler Form oder als grafische
+Darstellung
+Bearbeitungsgebühr pro Bestellung
+
+100
+
 SR 814.20
 SR 721.100
 SR 721.100.1
@@ -554,19 +550,6 @@ Schutz des ökologischen Gleichgewichts
 
 Franken
 
-8.1.3
-
-8.2
-
-8.3
-
-8.4
-
-8
-
-Bezug von Daten in digitaler Form oder als grafische
-Darstellung
-Bearbeitungsgebühr pro Bestellung
 zusätzlich pro Station, Messparameter und Jahr
 – für Tagesmittel, monatliche Mittel- oder Extremwerte, je
 zusätzlich pro Station, Messparameter und Monat
@@ -575,6 +558,14 @@ zusätzlich für Extremwertstatistiken nach Standardverfahren,
 – je Zeitreihe
 zusätzlich für spezielle Auswertungen, Grafiken und
 Zusammenstellungen
+8.2
+
+8.3
+
+8.4
+
+8
+
 Bezug von Daten ab Messstation
 Anschluss an den Hochwasseralarm
 Abonnement pro Station und Jahr
@@ -602,7 +593,6 @@ zusätzlich pro Wassermessung
 zusätzlich pro Tag
 – Messanhänger komplett
 
-100
 1
 1
 15
