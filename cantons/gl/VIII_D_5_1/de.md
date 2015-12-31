@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VIII D/5/1"
 title: "Einführungsgesetz zum Bundesgesetz über Familienzulagen"
 lang: "de"
-version: "2014-09-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/VIII%20D/5/1/versions/1638/show_as_json"
+version: "2016-01-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/VIII%20D/5/1/versions/1804/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7113"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ VIII D/5/1
 
 Einführungsgesetz zum Bundesgesetz über Familienzulagen
 
-Vom 04.05.2008 (Stand 01.09.2014)
+Vom 04.05.2008 (Stand 01.01.2016)
 
 (Erlassen von der Landsgemeinde am 4. Mai 2008)
 
@@ -114,9 +114,9 @@ Vom 04.05.2008 (Stand 01.09.2014)
 <sup>1</sup> Die Familienzulagen und die jeweiligen Verwaltungskosten werden wie folgt finanziert:
 
 - a. für Arbeitnehmende und Selbstständigerwerbende durch Beiträge der Arbeitgeber und der Selbstständigerwerbenden;
-- b. für Nichterwerbstätige durch den Kanton.
+- b. \* für Nichterwerbstätige durch Beiträge der Nichterwerbstätigen und durch den Kanton.
 
-<sup>2</sup> Die Familienausgleichskassen setzen die Beiträge der Arbeitgeber und Selbstständigerwerbenden in Prozenten des AHV-pflichtigen Einkommens fest.
+<sup>2</sup> Die Familienausgleichskassen setzen die Beiträge der Arbeitgeber und Selbstständigerwerbenden in Prozenten des AHV-pflichtigen Einkommens fest. Den Beitrag für Nichterwerbstätige setzt der Regierungsrat einheitlich für alle das vorliegende Gesetz vollziehenden Familienausgleichskassen fest. \*
 
 <sup>3</sup> Die Beiträge der Arbeitgeber dürfen nicht den Arbeitnehmenden belastet werden.
 
@@ -173,6 +173,8 @@ SBE X/7 484
 | 06.05.2012 | 01.01.2013 | Art. 16 | aufgehoben | SBE XII/4 258 |
 | 04.05.2014 | 01.09.2014 | Art. 7 | aufgehoben | SBE 2014 40 |
 | 04.05.2014 | 01.09.2014 | Art. 17 | aufgehoben | SBE 2014 40 |
+| 03.05.2015 | 01.01.2016 | Art. 14 Abs. 1, b. | geändert | SBE 2015 34 |
+| 03.05.2015 | 01.01.2016 | Art. 14 Abs. 2 | geändert | SBE 2015 34 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -195,5 +197,7 @@ SBE X/7 484
 | Art. 10 Abs. 3 | 01.05.2011 | 01.01.2012 | geändert | SBE XII/2 117 |
 | Art. 11 Abs. 1 | 01.05.2011 | 01.01.2012 | geändert | SBE XII/2 117 |
 | Art. 13 Abs. 2 | 06.05.2012 | 01.01.2013 | geändert | SBE XII/4 258 |
+| Art. 14 Abs. 1, b. | 03.05.2015 | 01.01.2016 | geändert | SBE 2015 34 |
+| Art. 14 Abs. 2 | 03.05.2015 | 01.01.2016 | geändert | SBE 2015 34 |
 | Art. 16 | 06.05.2012 | 01.01.2013 | aufgehoben | SBE XII/4 258 |
 | Art. 17 | 04.05.2014 | 01.09.2014 | aufgehoben | SBE 2014 40 |
