@@ -3,77 +3,85 @@ jurisdiction: "GL"
 number: "VIII B/22/1/2"
 title: "Statuten für den Abwasserverband Glarnerland"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/33746/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/33751/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6864"
 format: "pdf"
 ---
 
 VIII B/22/1/2
 Statuten für den Abwasserverband Glarnerland
-Vom 12. Juni 2012 (Stand 1. Januar 2013)
+Vom 12. Juni 2012 (Stand 1. Januar 2016)
 
-(Genehmigt vom Regierungsrat des Kantons Glarus am 22. Januar 2013,
-und vom Amt für Umwelt und Energie des Kantons St. Gallen am 8. Januar
-2013)
+Der Abwasserverband Glarnerland,
+gestützt auf Artikel 3 Absatz 2 des Einführungsgesetzes zum Bundesgesetz
+über den Gewässerschutz1) sowie der Vereinbarung über Bau und Betrieb
+der gemeinsamen zentralen Abwasserreinigungsanlage in Bilten vom
+19. Juli 1977 zwischen den Kantonen St. Gallen und Glarus2), *
+erlässt:
 
 1. Zusammenschluss und Aufgabe
 Art. 1
 
 Mitgliedgemeinden, Name und Rechtspersönlichkeit
 
-1
-
 Die Gemeinden Glarus Süd, Glarus, Glarus Nord, Amden, Weesen und
 Schänis bilden unter dem Namen «Abwasserverband Glarnerland (AVG)»
 (nachfolgend Verband genannt) einen Zweckverband mit eigener Rechtspersönlichkeit gemäss Artikel 3 Absatz 2 des Einführungsgesetzes des Kantons
 Glarus zum Bundesgesetz über den Gewässerschutz sowie der Vereinbarung vom 19. Juli 1977 zwischen den Kantonen St. Gallen und Glarus.
+1
+
 Art. 2
 
 Sitz
 
+Der Sitz des Verbandes befindet sich am Ort der Kläranlage in Bilten/
+Gemeinde Glarus Nord.
 1
 
-Der Sitz des Verbandes befindet sich am Ort der Kläranlage in Bilten/Ge meinde Glarus Nord.
 Art. 3
 
 Zweck des Verbandes
 
-1
-
 Der Verband bezweckt die Sammlung und Reinigung des im Einzugsgebiet
-des Verbandes anfallenden Abwassers. Dies wird durch den Bau, Betrieb,
-Unterhalt und Erneuerung der Verbandsanlagen, namentlich der Kläranlage
-in Bilten, der Sammelkanäle, welche für den Anschluss der Mitgliedgemeinden und wichtigen Ortsteile an die Kläranlage erforderlich sind, und der
-Sonderbauwerke erreicht.
-2
-Der Verband kann weitere organisatorische und technische Massnahmen
-treffen oder unterstützen, die geeignet sind, die Abwasserbehandlung in den
-Verbandsanlagen zu fördern, zu verbessern oder zu ergänzen. Dies schliesst
-alle erforderlichen Massnahmen, namentlich auch Beteiligungen an öffentlich-rechtlichen Körperschaften oder privatrechtlichen Gesellschaften, mit
-ein, die einem wirtschaftlicheren Betrieb der Verbandsanlagen dienen.
-3
-Nicht unter den Verbandszweck fallen Vorbehandlungsanlagen für Industrieabwasser.
-Art. 4
-
-Sprachform
-
+des Verbandes anfallenden Abwassers sowie die Verarbeitung und Entsorgung der dabei entstehenden Abfälle. Dies wird durch den Bau, Betrieb, Unterhalt und Erneuerung der Verbandsanlagen, namentlich der Kläranlage in
+Bilten, der Sammelkanäle, welche für den Anschluss der Mitgliedgemeinden
+und wichtigen Ortsteile an die Kläranlage erforderlich sind, der Sonderbauwerke und der Verarbeitungsanlagen für Klärschlamm erreicht. *
 1
 
-Die in diesen Statuten verwendeten personenbezogenen Begriffe beziehen
-sich stets auf beide Geschlechter.
+1)
+2)
+
+GS VIII B/21/1
+GS VIII B/22/1/1
 
 SBE 2013 02
 
 1
 
 VIII B/22/1/2
+Der Verband kann weitere organisatorische und technische Massnahmen
+treffen oder unterstützen, welche geeignet sind, die Auslastung der Verbandsanlagen und die Wirtschaftlichkeit des Betriebs derselben zu fördern,
+zu verbessern oder zu ergänzen. Dies umfasst insbesondere die Behandlung
+und Verarbeitung weiterer Stoffe und Materialien in den eigenen Anlagen
+und die Produktion von Energie aus erneuerbaren Quellen, die Energierückgewinnung oder die Beteiligungen an öffentlich-rechtlichen Körperschaften
+oder privatrechtlichen Gesellschaften. *
+3
+Nicht unter den Verbandszweck fallen Vorbehandlungsanlagen für Industrieabwasser.
+2
+
+Art. 4
+
+Sprachform
+
+Die in diesen Statuten verwendeten personenbezogenen Begriffe beziehen
+sich stets auf beide Geschlechter.
+1
+
 2. Organisation
 Art. 5
 
 Organe
-
-1
 
 Die Organe des Verbandes sind:
 a.
@@ -84,13 +92,12 @@ c.
 die Vorsteherschaft,
 d.
 die Revisionsstelle.
+1
 
 2.1. Delegiertenversammlung
 Art. 6
 
 Zusammensetzung
-
-1
 
 Die Delegiertenversammlung setzt sich aus insgesamt 15 Vertretern der
 Mitgliedgemeinden zusammen.
@@ -103,15 +110,19 @@ proportional aufgeteilt.
 4
 Neuverteilungen der Delegierten, die sich aus Zusammenschlüssen von
 Mitgliedgemeinden ergeben, werden jeweils auf die neue Amtsdauer vorgenommen.
+1
+
 Art. 7
 
 Wahl der Delegierten
 
+Die Wahl der Mitglieder der Delegiertenversammlung erfolgt durch die zuständigen Organe der Mitgliedgemeinden.
 1
 
-Die Wahl der Mitglieder der Delegiertenversammlung erfolgt durch die zuständigen Organe der Mitgliedgemeinden.
+2
+
+VIII B/22/1/2
 Art. 8
-1
 
 Befugnisse
 
@@ -132,44 +143,37 @@ die Aufsicht über die Verwaltung des Verbandes sowie über den Bau,
 Unterhalt und Betrieb der Anlagen;
 e.
 die Festsetzung des Voranschlages (Budget);
-
-2
-
-VIII B/22/1/2
 f.
-g.
-h.
-i.
-k.
-l.
-m.
-n.
-o.
-p.
-q.
-
 die Beschlussfassung über neue einmalige Ausgaben für den gleichen
 Zweck und für Zusatzkredite bis zum Bruttobetrag von 2 Millionen
 Franken;
+g.
 die Beschlussfassung über neue wiederkehrende Ausgaben für den
 gleichen Zweck bis zum Betrag von 100’000 Franken im Jahr;
+h.
 die Genehmigung der Jahresrechnung und den Bericht der Revisionsstelle;
+i.
 die Genehmigung des Protokolls der Delegiertenversammlung;
+k.
 die Begutachtung sämtlicher Vorlagen und Anträge an die Mitgliedgemeinden;
+l.
 die Anpassung der Statuten gemäss Artikel 42 Absatz 2 und die Antragstellung über Abänderung der Statuten zuhanden der Mitgliedgemeinden;
-den Erlass des Mitarbeiterreglements des Verbandes;
+m. den Erlass des Mitarbeiterreglements des Verbandes;
+n.
 Beschlüsse betreffend die Genehmigung, Änderung oder Kündigung
 von Verträgen mit andern Körperschaften oder mit privaten Personen
 über die Aufgaben des Verbandes;
+o.
 die Festsetzung der Berechnungsgrundlagen für den Betriebskostenverteiler;
+p.
 die Festsetzung von Taggeldern, festen Vergütungen und Entschädigungen an die Mitglieder der Verbandsorgane;
+q.
 jedes weitere Geschäft, das aufgrund der Gesetzgebung oder der vorliegenden Statuten der Delegiertenversammlung vorbehalten ist.
+1
 
 Art. 9
 
 Einberufung
-
-1
 
 Die Delegiertenversammlung tritt zusammen:
 a.
@@ -178,13 +182,17 @@ b.
 auf Antrag der Vorsteherschaft binnen zwei Monaten;
 c.
 auf Verlangen einer Mitgliedgemeinde binnen vier Monaten.
-2
+1
+
+3
+
+VIII B/22/1/2
 Die Delegierten haben mindestens 14 Tage vor der Delegiertenversammlung im Besitze der Einladung und der Traktandenliste zu sein.
+2
+
 Art. 10
 
 Beschlussfassung
-
-1
 
 Die Delegiertenversammlung ist beschlussfähig, wenn die Mehrheit der Delegierten anwesend ist.
 2
@@ -192,21 +200,17 @@ Jede delegierte Person hat eine Stimme.
 3
 Wahlen und Abstimmungen erfolgen grundsätzlich offen.
 4
-Wahlen und Abstimmungen erfolgen geheim, wenn es die Delegiertenver sammlung im Einzelfall beschliesst.
+Wahlen und Abstimmungen erfolgen geheim, wenn es die Delegiertenversammlung im Einzelfall beschliesst.
 5
 Bei Wahlen und Abstimmungen entscheidet das relative Mehr. Im Falle von
 Stimmengleichheit entscheidet bei Wahlen das Los, und bei Abstimmungen
 gibt der Vorsitzende den Stichentscheid.
+1
 
-3
-
-VIII B/22/1/2
 2.2. Vorsteherschaft
 Art. 11
 
 Zusammensetzung
-
-1
 
 Die Vorsteherschaft besteht aus dem Präsidenten und sechs weiteren Mitgliedern. Die Gemeinden Weesen, Amden und Schänis des Kantons St. Gallen haben zusammen Anspruch auf mindestens einen Sitz.
 2
@@ -218,8 +222,9 @@ Aktuar, Betriebsleiter und Rechnungsführer sind zu den Sitzungen mit beratender
 5
 Es steht im freien Ermessen des Vorsitzenden, zu den Sitzungen, an denen
 Geschäfte besonderer Art beraten werden, aussenstehende Sachverständige oder Antragsteller einzuladen. Sie haben kein Stimmrecht.
-Art. 12
 1
+
+Art. 12
 
 Befugnisse
 
@@ -243,28 +248,33 @@ g.
 der Erlass der weiteren Reglemente und Vorschriften;
 h.
 das Leiten und Überwachen des Betriebes;
-i.
-das Erteilen von Bewilligungen und Festsetzen der Bedingungen für
-Anschlüsse gemeindeeigener Zuleitungskanäle, direkter Schmutzwasseranschlüsse Privater (Art. 28 Abs. 2) und dergleichen an die Verbandsanlagen;
-k.
-die Erhebung von gerichtlichen Klagen und Erledigung derartiger Prozesse durch Abstand oder Vergleich;
-l.
-die Beschlussfassung über Ausgaben ausserhalb des Voranschlages,
-welche die zwingende Folge von Bestimmungen dieser Statuten, besonderer Beschlüsse der Delegiertenversammlung, gesetzlicher Vorschriften oder richterlicher Urteile sind;
-m. die Beschlussfassung über neue, einmalige Ausgaben, die im Voranschlag nicht enthalten sind und im Einzelfalle 250’000 Franken nicht
-übersteigen, ausgenommen Buchstabe l hievor;
-n.
-die Beschlussfassung über neue, jährlich wiederkehrende Ausgaben
-bis 50’000 Franken im Einzelfalle, ausgenommen Besoldungen;
+1
+
 4
 
 VIII B/22/1/2
+i.
+
+k.
+l.
+
+m.
+n.
 o.
 p.
 q.
 r.
 s.
 
+das Erteilen von Bewilligungen und Festsetzen der Bedingungen für
+Anschlüsse gemeindeeigener Zuleitungskanäle, direkter Schmutzwasseranschlüsse Privater (Art. 28 Abs. 2) und dergleichen an die Verbandsanlagen;
+die Erhebung von gerichtlichen Klagen und Erledigung derartiger Prozesse durch Abstand oder Vergleich;
+die Beschlussfassung über Ausgaben ausserhalb des Voranschlages,
+welche die zwingende Folge von Bestimmungen dieser Statuten, besonderer Beschlüsse der Delegiertenversammlung, gesetzlicher Vorschriften oder richterlicher Urteile sind;
+die Beschlussfassung über neue, einmalige Ausgaben, die im Voranschlag nicht enthalten sind und im Einzelfalle 250’000 Franken nicht
+übersteigen, ausgenommen Buchstabe l hievor;
+die Beschlussfassung über neue, jährlich wiederkehrende Ausgaben
+bis 50’000 Franken im Einzelfalle, ausgenommen Besoldungen;
 die Anstellung, Entschädigung und Aufsicht des Personals im Rahmen
 des Mitarbeiterreglements;
 die Verwaltung des Verbandsvermögens;
@@ -277,97 +287,93 @@ Art. 13
 
 Beschlussfassung
 
-1
-
-Die Vorsteherschaft ist beschlussfähig, wenn nebst dem Vorsitzenden min destens die Hälfte der Mitglieder anwesend sind. Die Beschlüsse werden
+Die Vorsteherschaft ist beschlussfähig, wenn nebst dem Vorsitzenden mindestens die Hälfte der Mitglieder anwesend sind. Die Beschlüsse werden
 durch einfaches Mehr der Stimmenden gefasst. Bei Stimmengleichheit ist
 der Antrag angenommen, für den der Präsident gestimmt hat.
+1
+
 Art. 14
 
 Zeichnungsberechtigung
 
-1
-
 Die Vorsteherschaft vertritt den Verband nach aussen. Sie bestimmt, wer
 für ihn kollektiv unterzeichnet.
+1
+
 Art. 15
 
 Betriebsleitung
 
-1
-
 Die technische Leitung der Anlage obliegt dem Betriebsleiter, dessen Aufgaben und Kompetenzen in einer Dienst- und Betriebsanweisung umschrieben sind.
+1
 
 2.3. Revisionsstelle
 Art. 16
+1
 
 Zusammensetzung
 
-1
-
 Die Revisionsstelle ist eine zur Revision zugelassene Treuhandgesellschaft.
+5
+
+VIII B/22/1/2
 Art. 17
 
 Aufgabe
 
-1
-
 Die Revisionsstelle hat die Jahresrechnung zuhanden der Delegiertenversammlung auf ihre Richtigkeit und Gesetzmässigkeit zu prüfen und Antrag
 zu stellen.
+1
 
 2.4. Gemeinsame Bestimmungen
 Art. 18
 
 Amtsdauer
 
-1
-
 Die Delegierten, die Mitglieder der Vorsteherschaft, der Aktuar, der Rechnungsführer sowie die Revisionsstelle werden für eine Amtsdauer gewählt,
 wie sie durch die Glarner Kantonsverfassung festgelegt ist.
+1
 
-5
-
-VIII B/22/1/2
 Art. 19
 
 Ausstand
 
-1
-
 Für die Mitglieder der Verbandsorgane gelten die Ausstandsregeln nach
 Artikel 77 der Glarner Kantonsverfassung und den Artikeln 13 und 14 des
 glarnerischen Verwaltungsrechtspflegegesetzes.
+1
 
 3. Befugnisse der Mitgliedgemeinden
 Art. 20
 
 Befugnisse
 
-1
-
 Den Mitgliedgemeinden stehen ausser den ihnen durch diese Statuten im
 Einzelnen übertragenen Befugnisse die Beschlussfassung über neue Ausgaben und über Zusatzkredite zu, soweit sie die Ausgabenkompetenz der Delegiertenversammlung übersteigen (vgl. Art. 8 Bst. f und g).
+1
+
 Art. 21
 
 Beschlussfassung
 
-1
-
 Ein in die Befugnisse der Mitgliedgemeinden fallender Beschluss gilt als
 gültig zustande gekommen, wenn er die Zustimmung der zuständigen Organe von zwei Dritteln der Mitgliedgemeinden gefunden hat. Derartige Beschlüsse sind auch für die nicht zustimmenden Mitgliedgemeinden verbindlich.
+1
 
 4. Bau und Erneuerung der Anlagen
 Art. 22
 
 Baugrundlagen
 
-1
-
 Der Bau und die Erneuerung der Verbandsanlagen gemäss Artikel 3 erfolgt
 aufgrund eines von den Mitgliedgemeinden bzw. der Delegiertenversammlung genehmigten Projektes mit Kostenvoranschlag unter Berücksichtigung
 der von den Aufsichtsbehörden vorgeschriebenen Ergänzungen und Änderungen.
-Art. 23
 1
+
+6
+
+VIII B/22/1/2
+Art. 23
 
 Dimensionierung des Verbandskanals
 
@@ -378,27 +384,24 @@ des Verbandes. Zukünftige Anschlüsse bzw. Änderungen sind mit dem GEP
 des Verbandes abzustimmen und die Aufnahmekapazität des Verbandskanals ist zu prüfen.
 2
 Die Kapazität der ARA wurde anlässlich der Sanierung 1996 auf eine Trockenwetteranfallmenge (QTW) auf der ARA von 400 l/s ausgelegt. Bei Regenwetter wird der doppelte QTW behandelt.
+1
 
-6
-
-VIII B/22/1/2
 Art. 24
 
 Kostenverteiler für die Verbandsanlagen
 
-1
-
-Die Kosten für Ausbauten, Umbauten und die Erneuerung der Verbandsanlagen werden grundsätzlich nach dem Verursacherprinzip, d.h. nach der angelieferten Abwassermenge belastet. Für stark belastetes Abwasser kann
+Die Kosten für Ausbauten, Umbauten und die Erneuerung der Verbandsanlagen werden grundsätzlich nach dem Verursacherprinzip, d.h. nach der
+angelieferten Abwassermenge belastet. Für stark belastetes Abwasser kann
 ein Zuschlag erhoben werden.
 2
 Sollte die Zunahme der Beschickungsmenge einer oder mehrerer Mitgliedgemeinden den Aus- oder Umbau von Verbandsanlagen notwendig machen,
 ist in erster Linie das Verursacherprinzip anzuwenden. Mit dem Baubeschluss wird auch die Kostenverteilung festgelegt. Massgebend für die Beurteilung der Mehrbelastung der Abwasseranlagen ist der Durchschnitt der
 Abwassermenge während den vorangegangenen zehn Jahren. Die ursprünglich eingekaufte Beschickungsmenge ist als Minimum zu berücksichtigen.
+1
+
 Art. 25
 
 Ausführung
-
-1
 
 Mit der Vergebung von Lieferungen und Arbeiten sowie dem Bau von Verbandsanlagen darf erst begonnen werden, wenn folgende Voraussetzungen
 erfüllt sind:
@@ -411,41 +414,40 @@ c.
 die Erteilung der Baubewilligung durch die zuständigen Stellen;
 d.
 die Sicherstellung der Finanzierung.
+1
 
 5. Betrieb der Anlage
 Art. 26
 
 Allgemeine Betriebsgrundsätze
 
+Die von den Gemeinden und den Direktanschlüssen in die Verbandsanlagen eingeleiteten Abwässer müssen den gesetzlichen Vorschriften entsprechen.
 1
 
-Die von den Gemeinden und den Direktanschlüssen in die Verbandsanlagen eingeleiteten Abwässer müssen den gesetzlichen Vorschriften entsprechen.
-2
+7
+
+VIII B/22/1/2
 Die Anlagen sind entsprechend den eidgenössischen und kantonalen Vorschriften über den Gewässer- und Umweltschutz zu betreiben und zu unterhalten.
 3
 Alle vermeidbaren lästigen Einwirkungen auf die Umgebung müssen mittels angemessenen Massnahmen verhindert werden; insbesondere ist der
 Verbandskanal so zu verlegen, zu bauen, zu unterhalten und zu erneuern,
 dass die nutzbaren Grundwasservorkommen nicht beeinträchtigt werden.
+2
+
 Art. 27
 
 Unterhalt der Kanalisationsnetze, Überprüfungsrecht
 
-1
-
 Im Bereich öffentlicher Kanalisationen der Mitgliedgemeinden sind die
 Hauskläranlagen kurzzuschliessen.
-7
-
-VIII B/22/1/2
 2
-
 Die Mitgliedgemeinden verpflichten sich, ihre Kanalisationsnetze jederzeit
 in fachgerechtem Zustand zu erhalten, die Fremdwassermenge zu reduzieren und Störungen, welche den Betrieb der verbandseigenen Anlagen gefährden oder beeinträchtigen können, auf eigene Kosten unverzüglich zu beheben. Der Vorsteherschaft oder den von ihr betrauten Fachleuten steht jederzeit das Recht zu, zu prüfen, ob die Gemeindekanalisation und die Abwasseranlagen der angeschlossenen Betriebe dem vorschriftsgemässen Zustand entsprechen.
+1
+
 Art. 28
 
 Direktanschlüsse
-
-1
 
 Neue Direktanschlüsse an die Verbandsanlagen sind nur in Ausnahmefällen möglich.
 2
@@ -453,23 +455,28 @@ Die Vorsteherschaft erlässt dafür ein Reglement und erteilt in Ausnahmefällen
 3
 Die Direkteinleiter sind den jeweiligen Gemeindereglementen unterstellt
 und bezahlen die Anschlussbeiträge und Betriebsgebühren der Gemeinde.
+1
+
 Art. 29
 
 Haftung
-
-1
 
 Die Mitgliedgemeinden haften für jeden Schaden an den Verbandsanlagen,
 welcher unmittelbar oder mittelbar infolge Missachtung von Bestimmungen
 dieser Statuten und der Betriebsvorschriften sowie wegen Verletzung der
 Sorgfaltspflicht entsteht. Der Rückgriff der Mitgliedgemeinde auf den Verursacher bleibt vorbehalten.
-Art. 30
 1
+
+Art. 30
 
 Verteilung der Jahreskosten, Messung der Abwassermengen
 
-Die Jahreskosten für die ARA und den Verbandskanal werden auf die Mitgliedgemeinden nach Massgabe der von ihnen jährlich zugeleiteten Abwassermengen inkl. Verschmutzungszuschlag verteilt.
-2
+Die Jahreskosten für die ARA und den Verbandskanal werden auf die Mit gliedgemeinden nach Massgabe der von ihnen jährlich zugeleiteten Abwassermengen inkl. Verschmutzungszuschlag verteilt.
+1
+
+8
+
+VIII B/22/1/2
 Als Jahreskosten gelten alle Netto-Aufwendungen des Abwasserverbandes
 im Rechnungsjahr für Betrieb und Unterhalt der Anlagen, für die Verwaltung
 sowie für den Kapitaldienst, d.h. für die Abschreibungen des Finanz- und
@@ -483,161 +490,247 @@ Gemeinden, sind diese Kosten entsprechend den Abwassermengen aufzuteilen.
 Die übrigen Betriebskosten für die Sonderbauwerke werden auf die Mitgliedgemeinden nach Massgabe der von ihnen jährlich zugeleiteten Abwassermengen verrechnet.
 5
 Die Abwassermengen werden in der Regel durch direkte Messungen ermittelt.
-8
-
-VIII B/22/1/2
 6
-
 Die Betriebskosten für die Direktanschliesser werden der zuständigen Mitgliedgemeinde verrechnet.
 7
 Für die Zuleitung von besonders stark verschmutzten Abwässern kann die
 Vorsteherschaft die tatsächlichen Mehraufwendungen der betreffenden Mitgliedgemeinde zusätzlich belasten.
+2
 
 6. Rechtsverhältnisse an den Anlagen
 Art. 31
 
 Verbandsanlagen
 
+Alle gemeinschaftlichen Anlagen stehen im Eigentum des Abwasserverbandes. Diesem stehen auch die Durchleitungsrechte zu.
 1
 
-Alle gemeinschaftlichen Anlagen stehen im Eigentum des Abwasserverbandes. Diesem stehen auch die Durchleitungsrechte zu.
 Art. 32
 
 Zuleitungskanäle
 
-1
-
 Die Zuleitungskanäle der Verbandsmitglieder und von Privaten zu den Anlagen des Abwasserverbandes Glarnerland verbleiben in deren Eigentum.
 Sie sorgen für den Bau und Unterhalt dieser Kanäle.
+1
 
 7. Verbandshaushalt und Rechnungswesen
 Art. 33
 
 Ordentliche Rechnung
 
-1
-
 Die Betriebsrechnung ist so zu gestalten, dass sie eine klare Grundlage ist
 für die Zuteilung der Betriebskosten auf die Verbandsmitglieder. Zu diesem
 Zwecke hat die Vorsteherschaft in Zusammenarbeit mit dem Rechnungsführer einen verbindlichen Kontenplan aufzustellen, der je nach Bedürfnis durch
 Beschluss der Vorsteherschaft für das nächste Betriebsjahr geändert werden kann.
+1
+
+9
+
+VIII B/22/1/2
 Art. 34
 
 Rechnungsjahr, Fälligkeit der Beiträge
-
-1
 
 Das Rechnungsjahr schliesst mit dem 31. Dezember ab. Die Vorsteherschaft orientiert die Mitgliedgemeinden jeweils bis zum 1. Juli über die voraussichtlichen Jahreskosten des folgenden Jahres.
 2
 Die Mitgliedgemeinden haben die Kostenanteile quartalsweise innert
 30 Tagen nach Rechnungsstellung zu bezahlen. Ab dem Verfalltag wird ein
 Verzugszins berechnet, der dem Zinsfuss entspricht, den die Glarner Kantonalbank für Kontokorrent-Vorschüsse an öffentlich-rechtliche Körperschaften erhebt.
+1
+
 Art. 35
 
 Beschaffung der Geldmittel
 
-1
-
 Die Geldmittel für die Erfüllung der Verbandsaufgaben werden vom Verband beschafft, der seinerseits die erforderlichen Bau- und Betriebskredite
 aufnimmt.
-9
+1
 
-VIII B/22/1/2
 8. Aufsicht und Rechtsschutz
 Art. 36
 
 Interkantonale Vereinbarung
 
+Aufsicht und Rechtsschutz richten sich nach der Vereinbarung der Kantone
+Glarus und St. Gallen vom 19. Juli 1977 über Bau und Betrieb der gemeinsamen zentralen Abwasserreinigungsanlage Bilten.
 1
-
-Aufsicht und Rechtsschutz richten sich nach der Vereinbarung der Kantone Glarus und St. Gallen vom 19. Juli 1977 über Bau und Betrieb der gemeinsamen zentralen Abwasserreinigungsanlage Bilten.
 
 9. Kündigung und Liquidation
 Art. 37
 
 Austritt aus dem Verband
 
-1
-
 Der Austritt einer Gemeinde aus dem Verband kann unter Beachtung einer
 Kündigungsfrist von fünf Jahren erfolgen. Die Genehmigung der jeweils zuständigen Stellen bleibt vorbehalten.
+1
+
 Art. 38
 
 Abgeltung
 
-1
-
 Mit dem Austritt einer Mitgliedgemeinde fällt jeder Anspruch am Verbandsvermögen dahin. Erwächst dem Verband bzw. den verbleibenden Mitgliedgemeinden aus dem Austritt einer Mitgliedgemeinde ein finanzieller Nachteil,
 so hat die ausscheidende Mitgliedgemeinde eine entsprechende Austrittsentschädigung zu leisten, deren Höhe im Streitfall gemäss dem Verfahren
 von Artikel 40 Absatz 2 dieser Statuten festgelegt wird.
+1
+
+10
+
+VIII B/22/1/2
 Art. 39
 
 Auflösung des Verbandes
-
-1
 
 Die Auflösung des Verbandes ist nur mit Zustimmung sämtlicher Mitgliedgemeinden möglich. In diesem Falle werden die Liquidationsanteile der Mitgliedgemeinden entsprechend ihrer Beteiligung an den Bau- und Anschaffungskosten festgesetzt.
 2
 Streitigkeiten über die Auflösung und die Durchführung der Liquidation
 werden nach Artikel 40 dieser Statuten entschieden.
+1
 
 10. Schlussbestimmungen
 Art. 40
-1
 
 Beitritt weiterer Gemeinden, Abschluss von Anschlussverträgen
 
 Der Beitritt weiterer Gemeinden oder weiterer Abwasserverbände zum Abwasserverband Glarnerland bedarf der Zustimmung der Delegiertenversammlung und der Genehmigung der entsprechend abgeänderten Statuten
 durch die Mitgliedgemeinden gemäss Artikel 42 sowie der zuständigen Behörden der Vertragskantone.
-
-10
-
-VIII B/22/1/2
 2
-
 Der Verband kann jederzeit von sich aus mit anderen Gemeinden oder Körperschaften, ohne dass sie Mitglied des Verbandes werden, sogenannte Anschlussverträge abschliessen, wodurch den Anschliessenden bestimmte
 Nutzungsrechte an den Verbandsanlagen zugebilligt werden. Diese Verträge
 haben vorzusehen, dass daraus resultierende Streitigkeiten durch die ordentlichen Gerichte zu entscheiden sind, wobei der Richter erst dann gerufen werden darf, wenn eine unter Leitung des Departements Bau und Umwelt des Kantons Glarus durchgeführte Einigungsverhandlung ergebnislos
 verlaufen ist.
+1
+
 Art. 41
 
 Reglemente zur Siedlungsentwässerung der Gemeinden
 
-1
-
 Die Reglemente zur Siedlungsentwässerung der Mitgliedgemeinden dürfen
 nichts enthalten, was den Vorschriften des Abwasserverbandes Glarnerland
 widerspricht.
+1
+
 Art. 42
 
 Statutenänderungen
-
-1
 
 Änderungen dieser Statuten bedürfen der Zustimmung von zwei Dritteln
 der Mitgliedgemeinden sowie der Genehmigung durch die zuständigen Behörden der Vertragskantone.
 2
 Anpassungen der Statuten, die ausschliesslich durch den Zusammenschluss von Mitgliedgemeinden bedingt sind, bedürfen der Zustimmung der
 Delegiertenversammlung.
+1
+
+11
+
+VIII B/22/1/2
 Art. 43
 
 Inkrafttreten
 
-1
-
 Diese Statuten treten mit der Annahme durch die zuständigen Organe der
 Mitgliedgemeinden sowie der Genehmigung durch die zuständigen Behörden der Vertragskantone am 1. Januar 2013 in Kraft. Sie ersetzen diejenigen
 vom 5. Oktober 2010.
+1
+
 Art. 44
 
 Interkantonale Vereinbarung der Kantone Glarus und St. Gallen
 
-1
-
 Diese Statuten unterstehen der Vereinbarung zwischen den Kantonen Glarus und St. Gallen vom 19. Juli 1977 über den Bau und Betrieb der gemeinsamen zentralen Abwasserreinigungsanlage in Bilten 1).
+1
 
 1)
 
+12
+
 GSVIII B/22/1/1
 
-11
+VIII B/22/1/2
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+SBE Fundstelle
+
+13.07.2016
+
+01.01.2016
+
+Ingress
+
+geändert
+
+SBE 2018 01
+
+13.07.2016
+
+01.01.2016
+
+Art. 3 Abs. 1
+
+geändert
+
+SBE 2018 01
+
+13.07.2016
+
+01.01.2016
+
+Art. 3 Abs. 2
+
+geändert
+
+SBE 2018 01
+
+13
+
+VIII B/22/1/2
+
+Änderungstabelle - Nach Artikel
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+SBE Fundstelle
+
+Ingress
+
+13.07.2016
+
+01.01.2016
+
+geändert
+
+SBE 2018 01
+
+Art. 3 Abs. 1
+
+13.07.2016
+
+01.01.2016
+
+geändert
+
+SBE 2018 01
+
+Art. 3 Abs. 2
+
+13.07.2016
+
+01.01.2016
+
+geändert
+
+SBE 2018 01
+
+14
