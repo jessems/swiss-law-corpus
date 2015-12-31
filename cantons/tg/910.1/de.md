@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "910.1"
 title: "Landwirtschaftsgesetz"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/910.1/versions/680/show_as_json"
+version: "2016-01-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/910.1/versions/2398/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17983"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Landwirtschaftsgesetz
 
-vom 25.10.2000 (Stand 01.01.2008)
+vom 25.10.2000 (Stand 01.01.2016)
 
 # 1. Allgemeine Bestimmungen
 
@@ -144,7 +144,7 @@ vom 25.10.2000 (Stand 01.01.2008)
 
 <sup>1</sup> Der Regierungsrat regelt die Organisation der vom Bund vorgeschriebenen Kontrollen.
 
-<sup>2</sup> Die Kontrollen werden vom Kanton finanziert.
+<sup>2</sup> Die externen Kontrollkosten sind von den Produzenten und Produzentinnen zu tragen. \*
 
 ###### § 20 Investitionskredite und Betriebshilfe
 
@@ -176,9 +176,10 @@ ABl. 44/2000
 | Titel 4. | 25.04.2007 | 01.01.2008 | aufgehoben | 18/2007 |
 | § 11 | 25.04.2007 | 01.01.2008 | aufgehoben | 18/2007 |
 | § 12 | 25.04.2007 | 01.01.2008 | aufgehoben | 18/2007 |
+| § 19 Abs. 2 | 22.04.2015 | 01.01.2016 | geändert | 18/2015 |
 | § 22 | 25.04.2007 | 01.01.2008 | aufgehoben | 18/2007 |
 
 [^1]: SR 910.1
-[^2]: 913.1
+[^2]: RB 913.1
 [^3]: Aufhebung bisherigen Rechtes, ABl. 2000, Seite 2354.
 [^4]: In Kraft gesetzt auf den 1. Mai 2001.
