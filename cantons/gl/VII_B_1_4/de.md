@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VII B/1/4"
 title: "Verordnung über den Vollzug der Raumentwicklungs- und Baugesetzgebung"
 lang: "de"
-version: "2014-09-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/VII%20B/1/4/versions/1682/show_as_json"
+version: "2016-01-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/VII%20B/1/4/versions/1854/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6830"
 format: "lexwork"
 ---
@@ -13,11 +13,13 @@ VII B/1/4
 
 Verordnung über den Vollzug der Raumentwicklungs- und Baugesetzgebung \*
 
-Vom 07.06.2011 (Stand 01.09.2014)
+(Raumentwicklungs- und Baugesetzgebungsvollzugsverordnung, RBGVV)
+
+Vom 07.06.2011 (Stand 01.01.2016)
 
 Der Regierungsrat,
 
-gestützt auf die Artikel 60 Absatz 3, 62 Absatz 2, 67 Absatz 2, 68 Absatz 4, 70 Absatz 3 des Raumentwicklungs- und Baugesetzes vom 2. Mai 2010 (RBG)[^1] sowie die Artikel 65 Absatz 1, 72, 81 Absatz 1, 87 und 90 der Bauverordnung vom 23. Februar 2011[^2],
+gestützt auf Artikel 60 Absatz 3, 62 Absatz 2, 67 Absatz 2, 68 Absatz 4, 70 Absatz 3 des Raumentwicklungs- und Baugesetzes vom 2. Mai 2010 (RBG)[^1], Artikel 65 Absatz 1, 72, 81 Absatz 1, 87 und 90 der Bauverordnung vom 23. Februar 2011[^2] sowie Artikel 15 und 16 Absatz 2 des Bundesgesetzes über Zweitwohnungen vom 20. März 2015[^3], \*
 
 verordnet:
 
@@ -133,6 +135,18 @@ In Absprache mit der Baubehörde können auch Pläne im Massstab 1:200 eingereic
 - f. fehlende oder unzulängliche Notbeleuchtung in der Kabine,
 - g. fehlende oder unzulängliche Puffer
 
+# 4a. Vollzug Zweitwohnungsgesetzgebung \*
+
+###### Art. 14a \* Aufsichtsbehörde
+
+<sup>1</sup> Die Abteilung Raumentwicklung und Geoinformation ist Aufsichtsbehörde nach Artikel 15 des Zweitwohnungsgesetzes.
+
+###### Art. 14b \* Meldungen Grundbuchamt
+
+<sup>1</sup> Das Grundbuchamt meldet der für Baubewilligungen zuständigen Behörde eine Eigentumsübertragung nach Artikel 16 Absatz 2 des Zweitwohnungsgesetzes innert 30 Tagen.
+
+<sup>2</sup> Das Grundbuchamt kann Weisungen zum Vollzug dieser Meldungen erlassen.
+
 # 5. Schlussbestimmungen
 
 ###### Art. 15 Aufhebung des bisherigen Rechts
@@ -153,6 +167,11 @@ SBE XII/2 140
 | 29.04.2014 | 01.05.2014 | Art. 12 Abs. 2 | eingefügt | SBE 2014 14 |
 | 03.07.2014 | 01.09.2014 | Erlasstitel | geändert | SBE 2014 56 |
 | 03.07.2014 | 01.09.2014 | Art. 4 Abs. 1 | geändert | SBE 2014 56 |
+| 26.01.2016 | 01.01.2016 | Erlasstitel | geändert | SBE 2016 01 |
+| 26.01.2016 | 01.01.2016 | Ingress | geändert | SBE 2016 01 |
+| 26.01.2016 | 01.01.2016 | Titel 4a. | eingefügt | SBE 2016 01 |
+| 26.01.2016 | 01.01.2016 | Art. 14a | eingefügt | SBE 2016 01 |
+| 26.01.2016 | 01.01.2016 | Art. 14b | eingefügt | SBE 2016 01 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -160,8 +179,14 @@ SBE XII/2 140
 |---|---|---|---|---|
 | Erlass | 07.06.2011 | 01.07.2011 | Erstfassung | SBE XII/2 140 |
 | Erlasstitel | 03.07.2014 | 01.09.2014 | geändert | SBE 2014 56 |
+| Erlasstitel | 26.01.2016 | 01.01.2016 | geändert | SBE 2016 01 |
+| Ingress | 26.01.2016 | 01.01.2016 | geändert | SBE 2016 01 |
 | Art. 4 Abs. 1 | 03.07.2014 | 01.09.2014 | geändert | SBE 2014 56 |
 | Art. 12 Abs. 2 | 29.04.2014 | 01.05.2014 | eingefügt | SBE 2014 14 |
+| Titel 4a. | 26.01.2016 | 01.01.2016 | eingefügt | SBE 2016 01 |
+| Art. 14a | 26.01.2016 | 01.01.2016 | eingefügt | SBE 2016 01 |
+| Art. 14b | 26.01.2016 | 01.01.2016 | eingefügt | SBE 2016 01 |
 
 [^1]: GS VII B/1/1
 [^2]: GS VII B/1/2
+[^3]: Zweitwohnungsgesetz, SR 702.
