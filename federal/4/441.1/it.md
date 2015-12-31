@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/821"
 title: "Legge federale del 5 ottobre 2007 sulle lingue nazionali e la comprensione tra le comunità linguistiche (Legge sulle lingue, LLing)"
 short: "LLing"
 lang: "it"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/821/20100101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-821-20100101-it-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/821/20160101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-821-20160101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ tra le comunità linguistiche
 441.1
 
 (Legge sulle lingue, LLing)
-del 5 ottobre 2007 (Stato 1° gennaio 2010)
+del 5 ottobre 2007 (Stato 1° gennaio 2016)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 4, 18 e 70 della Costituzione federale1;
@@ -83,7 +83,7 @@ FF 2006 8295
 
 441.1
 
-Lingue. Arti. Cultura
+Lingue
 
 Art. 3
 
@@ -171,11 +171,11 @@ romancio è lingua ufficiale nei rapporti con le persone di lingua romancia.
 
 RS 172.010
 
-Legge sulle lingue
+441.1
+
+L sulle lingue
 
 Art. 6
-
-441.1
 
 Scelta della lingua
 
@@ -233,8 +233,8 @@ Pubblicazioni in tedesco, francese e italiano
 
 1 I testi normativi della Confederazione e gli altri testi che devono essere pubblicati
 
-ufficialmente a tenore della legge del 18 giugno 20045 sulle pubblicazioni ufficiali o
-5
+nella Raccolta ufficiale delle leggi federali e nella Raccolta sistematica del diritto
+federale o nel Foglio federale a tenore della legge del 18 giugno 20045 sulle pubbli5
 
 RS 170.512
 
@@ -242,10 +242,10 @@ RS 170.512
 
 441.1
 
-Lingue. Arti. Cultura
+Lingue
 
-in virtù di altre disposizioni del diritto federale sono pubblicati in tedesco, francese e
-italiano, sempre che la legge non preveda altrimenti.
+cazioni ufficiali o in virtù di altre disposizioni del diritto federale sono pubblicati in
+tedesco, francese e italiano, sempre che la legge non preveda altrimenti.6
 2 La pubblicazione avviene simultaneamente in tedesco, francese e italiano.
 
 Art. 11
@@ -290,17 +290,20 @@ nibile una versione originale in almeno una lingua ufficiale della Confederazion
 affinché sia redatta una versione originale in almeno una lingua ufficiale della Confederazione.
 3 Sono salve le eccezioni secondo l’articolo 14 capoverso 2 della legge del 18 giu-
 
-gno 20046 sulle pubblicazioni ufficiali o previste da disposizioni speciali della legislazione federale.
+gno 20047 sulle pubblicazioni ufficiali o previste da disposizioni speciali della legislazione federale.
 
 6
+7
 
 4
 
+Nuovo giusta il n. 5 dell’all. alla LF del 26 set. 2014, in vigore dal 1° gen. 2016
+(RU 2015 3977; FF 2013 6069).
 RS 170.512
 
-Legge sulle lingue
-
 441.1
+
+L sulle lingue
 
 Sezione 3:
 Promozione della comprensione e degli scambi tra le comunità
@@ -371,7 +374,7 @@ quattro regioni linguistiche della Svizzera;
 
 441.1
 
-Lingue. Arti. Cultura
+Lingue
 
 b.
 
@@ -427,9 +430,9 @@ b.
 la promozione, a tutti i livelli dell’insegnamento, del plurilinguismo degli
 allievi e dei docenti nelle lingue ufficiali del Cantone.
 
-Legge sulle lingue
-
 441.1
+
+L sulle lingue
 
 Sezione 5:
 Salvaguardia e promozione delle lingue e culture romancia e italiana
@@ -492,7 +495,7 @@ derazione sull’impiego degli aiuti finanziari.
 
 441.1
 
-Lingue. Arti. Cultura
+Lingue
 
 Sezione 7: Disposizioni finali
 Art. 26
@@ -508,15 +511,15 @@ Referendum ed entrata in vigore
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
 Data dell'entrata in vigore: 1° gennaio 2010
-Numero I dell'allegato: entra in vigore contemporaneamente all'ordinanza sulle lingue7
-
-7
+Numero I dell'allegato: entra in vigore contemporaneamente all'ordinanza sulle lingue8
 
 8
 
-DCF del 4 dic. 2009 (RU 2009 6612).
+8
 
-Legge sulle lingue
+DCF del 4 dic. 2009.
+
+L sulle lingue
 
 441.1
 Allegato
@@ -524,32 +527,17 @@ Allegato
 
 Abrogazione e modifica del diritto vigente
 I
-La legge federale del 6 ottobre 19958 sugli aiuti finanziari per la salvaguardia e la
+La legge federale del 6 ottobre 19959 sugli aiuti finanziari per la salvaguardia e la
 promozione della lingua e cultura romancia e italiana è abrogata.
 II
 Le leggi federali qui appresso sono modificate come segue:
+...10
 
-1. Legge del 18 giugno 20049 sulle pubblicazioni ufficiali
-Art. 15
-Abrogato
-
-2. Legge del 4 dicembre 194710 di procedura civile federale
-Art. 4 cpv. 1
-...
-
-3. Legge federale del 15 giugno 193411 sulla procedura penale
-Art. 97 cpv. 2
-...
-
-8
 9
 10
-11
 
-RU 1996 2280 2514
-RS 170.512
-RS 273. La modifica qui appresso è inserita nella LF menzionata.
-RS 312.0. La modifica qui appresso è inserita nella LF menzionata.
+[RU 1996 2280 2514]
+Le mod. possono essere consultate alla RU 2009 6605.
 
 9
 
@@ -557,4 +545,4 @@ RS 312.0. La modifica qui appresso è inserita nella LF menzionata.
 
 10
 
-Lingue. Arti. Cultura
+Lingue
