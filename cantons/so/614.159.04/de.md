@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "614.159.04"
 title: "Steuerverordnung Nr. 4: Organisation des kantonalen Steuerwesens für die Veranlagung der Nebensteuern (Handänderungssteuer, Nachlasstaxe, Erbschafts- und Schenkungssteuer)"
 lang: "de"
-version: "1998-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/614.159.04/versions/3404/show_as_json"
+version: "2016-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/614.159.04/versions/4433/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15114"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Steuerverordnung Nr. 4: Organisation des kantonalen Steuerwesens für die Veranlagung der Nebensteuern (Handänderungssteuer, Nachlasstaxe, Erbschafts- und Schenkungssteuer)
 
-Vom 23.12.1986 (Stand 01.01.1998)
+Vom 23.12.1986 (Stand 01.01.2016)
 
 Der Regierungsrat des Kantons Solothurn
 
@@ -23,21 +23,21 @@ beschliesst:
 
 ###### § 1 1. Meldungen
 
-<sup>1</sup> Die Amtschreibereien melden nach Anordnung der kantonalen Steuerverwaltung fortlaufend die ihnen zur Kenntnis gelangten Rechtsgeschäfte, die Nebensteuern begründen.
+<sup>1</sup> Die Amtschreibereien melden nach Anordnung des Kantonalen Steueramtes fortlaufend die ihnen zur Kenntnis gelangten Rechtsgeschäfte, die Nebensteuern begründen.\*
 
-<sup>2</sup> Die Veranlagungsbehörden erstellen entsprechende Meldungen nach Weisung der kantonalen Steuerverwaltung.
+<sup>2</sup> Die Veranlagungsbehörden erstellen entsprechende Meldungen nach Weisung des Kantonalen Steueramtes.\*
 
-###### § 2 2. Veranlagungsverfahren a) Amtschreibereien
+###### § 2 2. Veranlagungsverfahren a) Amtschreibereien und Betriebswirtschaftliche Dienste des Finanzdepartements\*
 
 <sup>1</sup> Die Amtschreibereien bereiten die Veranlagungen der Handänderungssteuer, der Nachlasstaxe und der Erbschaftssteuer vor. Sie wirken bei der Vorbereitung der Veranlagungen der Schenkungssteuer mit.
 
-<sup>2</sup> Die Amtschreibereien eröffnen die Veranlagungen der Nebensteuern, mit Ausnahme der Schenkungssteuer.
+<sup>2</sup> Die Betriebswirtschaftlichen Dienste des Finanzdepartements eröffnen die Veranlagungen der Nebensteuern, mit Ausnahme der Schenkungssteuer.\*
 
-###### § 3\* b) Kantonale Steuerverwaltung
+###### § 3\* b) Kantonales Steueramt\*
 
-<sup>1</sup> Die Kantonale Steuerverwaltung veranlagt die Nebensteuern und eröffnet die Veranlagungen der Schenkungssteuer.
+<sup>1</sup> Das Kantonale Steueramt veranlagt die Nebensteuern und eröffnet die Veranlagungen der Schenkungssteuer.\*
 
-<sup>2</sup> Sie entscheidet über Einsprachen und veranlagt die Nachsteuern, Strafsteuern und Bussen.
+<sup>2</sup> Es entscheidet über Einsprachen, veranlagt die Nachsteuern und setzt die Bussen fest.\*
 
 ###### § 4\* …
 
@@ -54,13 +54,27 @@ GS 90, 724
 | 23.12.1986 | 01.01.1987 | Erlass | Erstfassung | GS 90, 724 |
 | 16.09.1997 | 01.01.1998 | § 3 | totalrevidiert | - |
 | 16.09.1997 | 01.01.1998 | § 4 | aufgehoben | - |
+| 31.08.2015 | 01.01.2016 | § 1 Abs. 1 | geändert | GS 2015, 36 |
+| 31.08.2015 | 01.01.2016 | § 1 Abs. 2 | geändert | GS 2015, 36 |
+| 31.08.2015 | 01.01.2016 | § 2 | Sachüberschrift geändert | GS 2015, 36 |
+| 31.08.2015 | 01.01.2016 | § 2 Abs. 2 | geändert | GS 2015, 36 |
+| 31.08.2015 | 01.01.2016 | § 3 | Sachüberschrift geändert | GS 2015, 36 |
+| 31.08.2015 | 01.01.2016 | § 3 Abs. 1 | geändert | GS 2015, 36 |
+| 31.08.2015 | 01.01.2016 | § 3 Abs. 2 | geändert | GS 2015, 36 |
 
 # \* Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 23.12.1986 | 01.01.1987 | Erstfassung | GS 90, 724 |
+| § 1 Abs. 1 | 31.08.2015 | 01.01.2016 | geändert | GS 2015, 36 |
+| § 1 Abs. 2 | 31.08.2015 | 01.01.2016 | geändert | GS 2015, 36 |
+| § 2 | 31.08.2015 | 01.01.2016 | Sachüberschrift geändert | GS 2015, 36 |
+| § 2 Abs. 2 | 31.08.2015 | 01.01.2016 | geändert | GS 2015, 36 |
 | § 3 | 16.09.1997 | 01.01.1998 | totalrevidiert | - |
+| § 3 | 31.08.2015 | 01.01.2016 | Sachüberschrift geändert | GS 2015, 36 |
+| § 3 Abs. 1 | 31.08.2015 | 01.01.2016 | geändert | GS 2015, 36 |
+| § 3 Abs. 2 | 31.08.2015 | 01.01.2016 | geändert | GS 2015, 36 |
 | § 4 | 16.09.1997 | 01.01.1998 | aufgehoben | - |
 
 [^1]: BGS 614.11.
