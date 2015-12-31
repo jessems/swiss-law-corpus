@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "632.11"
 title: "Verordnung zum Steuergesetz"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/106558/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/106562/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20254"
 format: "pdf"
 ---
@@ -15,10 +15,10 @@ Kanton Zug
 
 Verordnung
 zum Steuergesetz
-Vom 30. Januar 2001 (Stand 1. Januar 2015)
+Vom 30. Januar 2001 (Stand 1. Januar 2016)
 
 Der Regierungsrat des Kantons Zug,
-gestützt auf §§ 7 Abs. 4, 14 Abs. 4, 20 Abs. 2, 54 Abs. 4, 156, 158 Abs. 1
+gestützt auf §§ 7 Abs. 4, 14 Abs. 3, 20 Abs. 2, 54 Abs. 4, 156, 158 Abs. 1
 und 233 des Steuergesetzes vom 25. Mai 20001), *
 beschliesst:
 
@@ -75,28 +75,15 @@ ganz oder teilweise nachgefordert werden.
 § 4
 Besteuerung nach dem Aufwand
 1
-Die Steuer nach dem Aufwand wird nach den jährlichen, in der Bemessungsperiode entstandenen Lebenshaltungskosten der Steuerpflichtigen und
-der von ihnen unterhaltenen, in der Schweiz lebenden Personen ermittelt.
-Vorbehältlich eines nach § 14 Abs. 3 StG höheren Steuerbetrages berechnet
-sich die Steuer mindestens auf
-a) dem Fünffachen des Mietzinses oder des Mietwertes der eigenen
-Wohnung bei eigener Haushaltsführung;
-b) dem Doppelten des Pensionspreises für Unterkunft und Verpflegung in
-den übrigen Fällen.
+Die Festlegung des dem Aufwand entsprechenden steuerbaren Einkommens richtet sich sinngemäss nach der Verordnung über die Besteuerung
+nach dem Aufwand bei der direkten Bundessteuer (SR 642.123). *
+a) * …
+b) * …
 2
-Bei der Berechnung der nach § 14 Abs. 3 StG massgebenden Steuer können die Kosten für den privaten Liegenschaftsunterhalt und gewöhnliche
-Vermögensverwaltungskosten für Vermögen mit hieraus fliessenden steuerbaren Einkünften in Abzug gebracht werden. Andere Abzüge und Sozialabzüge sind nicht zulässig.
-
-2
-
-632.11
+Die Steuer, die an die Stelle der Einkommenssteuer tritt, bemisst sich mindestens nach einem steuerbaren Einkommen von 500'000 Franken (§ 14
+Abs. 3 Bst. a Steuergesetz). *
 3
-
-Werden Einkünfte aus einem Staat nur dann von dessen Steuern entlastet,
-wenn der Kanton diese Einkünfte allein oder mit andern Einkünften zum
-Satz des Gesamteinkommens besteuert, so muss die steuerpflichtige Person
-zusätzlich zu den in § 14 Abs. 3 StG bezeichneten Einkünften alle aufgrund
-des betreffenden Doppelbesteuerungsabkommens der Schweiz zugewiesenen Einkommensbestandteile aus dem Quellenstaat unter Progressionsvorbehalt versteuern. Abziehbar sind nur die in Abs. 2 aufgeführten Kosten.
+…*
 § 5
 Kapitalgewinne aus selbstständiger Erwerbstätigkeit
 1
@@ -105,12 +92,17 @@ Bei kaufmännischer Buchführung gilt als Kapitalgewinn der den Einkommenssteuer
 Liegen keine kaufmännisch geführten Bücher vor, wird der Kapitalgewinn
 aus der Differenz zwischen Gestehungskosten und Erlös ermittelt. Die steuerlich berücksichtigten Abschreibungen werden von den Gestehungskosten
 in Abzug gebracht.
+
+2
+
+632.11
 § 6
 Eigenmietwert – Allgemein
 1
-Der Eigenmietwert ist unter Berücksichtigung der Förderung von
+Der Eigenmietwert und der Mietwert für das unentgeltliche Nutzungsrecht
+zum Eigengebrauch sind unter Berücksichtigung der Förderung von
 Eigentumsbildung und Selbstvorsorge auf mindestens 60 Prozent des
-Marktmietwertes festzulegen.
+Marktmietwertes festzulegen. *
 2
 Der Marktmietwert entspricht einer Verzinsung des Verkehrswertes von 5
 Prozent, soweit nicht unter Berücksichtigung besonderer Verhältnisse, von
@@ -126,12 +118,7 @@ a) Mindestgrösse der Wohnung: 5 Zimmer;
 b) Verzicht auf jegliche Nutzung der entsprechenden Zimmer (auch nicht
 als Lagerräume);
 c) Verminderung der bisherigen Wohnbedürfnisse.
-
 3
-
-632.11
-3
-
 In der Regel wird kein Unternutzungsabzug gewährt, wenn die Liegenschaftsrechnung (steuerbarer Eigenmietwert abzüglich Schuldzinsen und
 Unterhalt) ein negatives Ergebnis ergibt.
 4
@@ -148,9 +135,11 @@ Steuerfreie Einkünfte
 Als steuerfreie Einkünfte gelten auch Renten der Militärversicherung, die
 vor dem 1. Januar 1994 zu laufen begannen oder fällig wurden.
 2
-Der Sold der Milizfeuerwehrleute ist bis zum Betrag von jährlich 5000
-Franken steuerfrei für Dienstleistungen im Zusammenhang mit der Erfüllung der Kernaufgaben der Feuerwehr (Übungen, Pikettdienste, Kurse, Inspektionen und Ernstfalleinsätze zur Rettung, Brandbekämpfung, allgemeinen Schadenwehr, Elementarschadenbewältigung und dergleichen); ausgenommen sind Pauschalzulagen für Kader, Funktionszulagen sowie Entschädigungen für administrative Arbeiten und für Dienstleistungen, welche die
-Feuerwehr freiwillig erbringt. *
+…*
+
+3
+
+632.11
 § 10
 Berufsauslagen
 1
@@ -168,11 +157,7 @@ a) im Geschäftsjahr bestehende Verpflichtungen, deren Höhe noch unbestimmt ist
 b) Verlustrisiken, die mit Aktiven des Umlaufvermögens, insbesondere
 mit Waren und Debitoren, verbunden sind;
 c) andere unmittelbar drohende Verlustrisiken, die im Geschäftsjahr bestehen.
-4
-
-632.11
 2
-
 Bisherige Rückstellungen werden dem steuerbaren Einkommen zugerechnet, soweit sie nicht mehr begründet sind.
 § 13
 Liegenschaftsunterhalt
@@ -193,7 +178,13 @@ Nicht abziehbar sind grundsätzlich:
 a) * …
 b) einmalige Beiträge des Grundeigentümers wie Erschliessungsbeiträge
 und Anschlussgebühren an Ver- und Entsorgungsanlagen;
-c) Kosten einer Heizanlage oder zentralen Warmwasseraufbereitungsanlage (insbesondere Energiekosten) sowie Gebühren für den Wasserverbrauch mit Ausnahme derjenigen, welche der Grundeigentümer für
+
+4
+
+632.11
+c)
+
+Kosten einer Heizanlage oder zentralen Warmwasseraufbereitungsanlage (insbesondere Energiekosten) sowie Gebühren für den Wasserverbrauch mit Ausnahme derjenigen, welche der Grundeigentümer für
 vermietete Objekte selbst übernimmt.
 4
 Anstelle der tatsächlichen Kosten können von der Finanzdirektion festgelegte Pauschalsätze in Abzug gebracht werden.
@@ -208,10 +199,6 @@ dem Steuerpflichtigen veranlagten minderjährigen Kinder. *
 2
 Baurechtszinsen für die private Eigennutzung des Baurechtsgrundstückes
 können nicht abgezogen werden.
-
-5
-
-632.11
 § 15 *
 
 Abzug bei Erwerbstätigkeit beider Eheteile oder beider
@@ -235,7 +222,12 @@ Nachweis höherer Kosten ist vorbehalten.
 3
 Im Ausmass von Leistungen Dritter zur Verminderung von Krankheitsund Unfallkosten sowie von behinderungsbedingten Kosten besteht kein
 Anspruch auf Abzug. *
+
+5
+
+632.11
 4
+
 Kosten für den Aufenthalt in Heil-, Kur- und Pflegeanstalten sind nur im
 Ausmass der Mehrkosten gegenüber dem normalen Lebensunterhalt abziehbar. Als Grundlage für die Kürzung dienen die Richtwerte für den Anspruch
 auf Ergänzungsleistungen der AHV/IV. *
@@ -253,11 +245,7 @@ Sozialabzüge
 Bei unverheirateten Eltern mit gemeinsamem Haushalt hat derjenige Elternteil Anspruch auf den grossen persönlichen Abzug, den Kinderabzug
 und den Eheleutetarif, der die grösseren finanziellen Beiträge und den bedeutenderen Teil der Obhut oder Betreuung leistet. Im Zweifelsfall steht der
 Anspruch der Mutter zu. *
-6
-
-632.11
 2
-
 Bei unverheirateten Eltern ohne gemeinsamen Haushalt hat bei alternierender Obhut derjenige Elternteil Anspruch auf den grossen persönlichen
 Abzug, den Kinderabzug und den Eheleutetarif, der Unterhaltsbeiträge für
 die Kinder erhält. Werden keine Unterhaltsbeiträge bezahlt, hat der Elternteil mit dem bedeutenderen Anteil an der tatsächlichen Betreuung des Kindes Anspruch auf den grossen persönlichen Abzug, den Kinderabzug und
@@ -275,28 +263,23 @@ Hausrat und persönliche Gebrauchsgegenstände
 1
 Hausrat und persönliche Gebrauchsgegenstände dienen dem allgemeinen
 persönlichen Bedarf des täglichen Gebrauchs.
-2
-Nicht zum Hausrat oder zu den persönlichen Gebrauchsgegenständen zählen insbesondere motorisierte Verkehrsmittel, Reitpferde und Kunstsammlungen sowie Vermögensgegenstände und Sammlungen, deren Wert das
-gemeinhin Übliche deutlich übersteigt, oder die ein erhebliches Wertzuwachspotenzial enthalten.
-§ 19bis * Mitarbeiterbeteiligungen
-1
-Echte Mitarbeiterbeteiligungen, ohne gesperrte oder nicht börsenkotierte
-Mitarbeiteroptionen, unterliegen zum Verkehrswert der Vermögenssteuer.
-Allfällige Sperrfristen sind in Anwendung von Art. 7d Abs. 2 des Bundesgesetzes über die Harmonisierung der direkten Steuern der Kantone und
-Gemeinden (StHG; SR 642.14) zu berücksichtigen.
-2
-Gesperrte oder nicht börsenkotierte Mitarbeiteroptionen sowie unechte
-Mitarbeiterbeteiligungen sind bei Zuteilung ohne Steuerwert zu deklarieren.
-§ 20
-Grundstücke
-1
-Bei der Bestimmung des Verkehrswertes von Grundstücken sind die besonderen Verhältnisse der betreffenden Gegend und der Ertragswert angemessen zu berücksichtigen.
 
-7
+6
 
 632.11
 2
 
+Nicht zum Hausrat oder zu den persönlichen Gebrauchsgegenständen zählen insbesondere motorisierte Verkehrsmittel, Reitpferde und Kunstsammlungen sowie Vermögensgegenstände und Sammlungen, deren Wert das
+gemeinhin Übliche deutlich übersteigt, oder die ein erhebliches Wertzuwachspotenzial enthalten.
+§ 19bis *
+
+…
+
+§ 20
+Grundstücke
+1
+Bei der Bestimmung des Verkehrswertes von Grundstücken sind die besonderen Verhältnisse der betreffenden Gegend und der Ertragswert angemessen zu berücksichtigen.
+2
 Als Ertragswert gilt in der Regel der mit 6 bis 8 Prozent kapitalisierte
 Bruttoertrag der Liegenschaft. Alter und baulicher Zustand des Objektes
 sind angemessen zu berücksichtigen.
@@ -309,12 +292,9 @@ oder dem Ende der Steuerpflicht abzustellen.
 2
 Bei der Bewertung bestrittener oder nachweisbar unsicherer Rechte und
 Forderungen ist dem Grad der Verlustwahrscheinlichkeit Rechnung zu tragen.
-§ 22
-Vermögensbemessung bei Aufwandbesteuerung
-1
-Das steuerbare Vermögen entspricht in der Regel mindestens dem bei der
-Einkommenssteuer zugrunde gelegten und mit 5 Prozent kapitalisierten
-Aufwand gemäss § 14 Abs. 3 StG.
+§ 22 *
+
+…
 
 2. Juristische Personen
 § 23
@@ -324,6 +304,10 @@ Juristische Personen, deren Gründung oder Bestand offensichtlich ausschliesslic
 2
 Familienstiftungen werden nur unter der Voraussetzung von Art. 335 ZGB
 steuerlich anerkannt. Der Stifter muss auf alle Rechte am Stiftungsvermögen einschliesslich Nutzung desselben verzichten.
+
+7
+
+632.11
 § 24
 Steuererleichterungen
 1
@@ -334,12 +318,7 @@ Auf ein Gesuch kann nicht eingetreten werden,
 a) wenn eine Besteuerung als Holding- oder Verwaltungsgesellschaft erfolgt;
 b) wenn einem Unternehmen bereits andernorts Steuererleichterungen
 gewährt wurden. Vorbehalten bleiben Ausnahmefälle.
-
-8
-
-632.11
 3
-
 Steuererleichterungen können bei besonderen Voraussetzungen gewährt
 werden wie insbesondere
 a) Schaffung einer massgeblichen Zahl von Arbeitsplätzen oder Lehrstellen;
@@ -367,6 +346,10 @@ Ansätzen abweichen;
 b) der Verzicht auf die übliche Gegenleistung bei Gewährung von Darlehen oder anderen Leistungen;
 c) übersetzte Entschädigungen für Arbeitsleistungen, Reise-, Verpflegungs- und Repräsentationsspesen sowie nicht verrechnete Privatanteile für Autokosten usw.;
 d) vom Unternehmen ausgerichtete übersetzte Ruhegehälter.
+
+8
+
+632.11
 § 26 *
 
 …
@@ -378,12 +361,7 @@ Rückstellungen zu Lasten der Erfolgsrechnung sind zulässig für:
 a) im Geschäftsjahr bestehende Verpflichtungen, deren Höhe noch unbestimmt ist;
 b) Verlustrisiken, die mit Aktiven des Umlaufvermögens, insbesondere
 mit Waren und Debitoren, verbunden sind;
-9
-
-632.11
-c)
-
-andere unmittelbar drohende Verlustrisiken, die im Geschäftsjahr bestehen.
+c) andere unmittelbar drohende Verlustrisiken, die im Geschäftsjahr bestehen.
 2
 Bisherige Rückstellungen werden dem steuerbaren Gewinn zugerechnet,
 soweit sie nicht mehr begründet sind.
@@ -407,25 +385,20 @@ b) das Bruttoeinkommen weniger als Fr. 2000.– monatlich beträgt.
 Besondere Berufsauslagen
 1
 Die kantonale Steuerverwaltung trägt bei Personen, welche im Kanton einer zeitlich befristeten Erwerbstätigkeit nachgehen, den besonderen Berufsauslagen durch entsprechende Abzüge Rechnung.
+
+9
+
+632.11
 § 31
 Wechsel der Veranlagungsart
 1
 Wenn ein Einkommen im Laufe derselben Steuerperiode zunächst der
 Quellensteuer und dann der ordentlichen Besteuerung oder umgekehrt unterliegt, erfolgt der Übergang von der einen zur anderen Besteuerungsart
 entsprechend den bundesrechtlichen Vorschriften. Bereits bezahlte Quellenoder ordentliche Steuern werden zinslos angerechnet.
+§ 31bis *
 
-10
+…
 
-632.11
-§ 31bis * Empfänger von Mitarbeiterbeteiligungen
-1
-Personen, die während eines Teils der Zeitspanne zwischen Erwerb und
-Entstehen des Ausübungsrechts der gesperrten Mitarbeiteroptionen steuerrechtlichen Wohnsitz oder Aufenthalt in der Schweiz hatten und die im Zeitpunkt des Zuflusses der geldwerten Vorteile aus diesen Mitarbeiteroptionen
-im Ausland wohnhaft sind, werden für diese geldwerten Vorteile anteilsmässig im Verhältnis zwischen der gesamten zu der in der Schweiz verbrachten
-Zeitspanne quellensteuerpflichtig. Die steuerbare Leistung entspricht dem
-Verkehrswert der Aktie bei Ausübung vermindert um den Ausübungspreis.
-2
-Die Steuer beträgt 15 Prozent des geldwerten Vorteils.
 § 32
 Steuerbezug
 1
@@ -457,7 +430,8 @@ Die Jahressteuern der juristischen Personen werden für Gesellschaften
 a) mit Geschäftsjahresende ab Juli bis Dezember am 1. März und
 b) mit Geschäftsjahresende ab Januar bis Juni am 1. September des auf
 das Bemessungs- und Steuerjahr folgenden Jahres fällig.
-11
+
+10
 
 632.11
 3
@@ -485,7 +459,7 @@ d) bei Konkurseröffnung über die steuerpflichtige Person.
 Skonto
 1
 Natürliche Personen, die bis zum 31. Juli des laufenden Steuerjahres die
-ganze provisorische Jahressteuer bezahlen, erhalten einen Skonto von 1 Prozent. *
+ganze provisorische Jahressteuer bezahlen, erhalten einen Skonto von 0 Prozent. *
 2
 Die Finanzdirektion kann den Skonto bei wesentlich geänderten Verhältnissen auf maximal 3 Prozent erhöhen.
 3
@@ -496,10 +470,10 @@ Vergütungszins
 Irrtümlich oder aufgrund einer provisorischen, definitiven oder angefochtenen Veranlagung zu viel bezahlte Steuern werden im Ausmass des zuviel
 bezahlten Betrages vom Tage der Einzahlung an verzinst.
 2
-Sofern kein Anspruch auf den Skonto (§ 38) oder ein Anspruch auf Verzinsung gemäss Abs. 1 besteht, werden im Steuerjahr geleistete Zahlungen
-oder zur Verrechnung stehende Guthaben der steuerpflichtigen Person verzinst.
+Sofern kein Anspruch auf den Skonto (§ 36) oder ein Anspruch auf Verzinsung gemäss Abs. 1 besteht, werden im Steuerjahr geleistete Zahlungen
+oder zur Verrechnung stehende Guthaben der steuerpflichtigen Person verzinst. *
 
-12
+11
 
 632.11
 3
@@ -536,7 +510,7 @@ Nichteinhalten der Zahlungsfristen
 Für eingeschriebene Mahnungen wegen Nichteinhaltens der Zahlungsfristen, für die Einleitung einer Betreibung, die Sicherstellung sowie das Begehren um Rechtsöffnung wird eine Bearbeitungsgebühr bis zu 100 Franken
 verlangt.
 
-13
+12
 
 632.11
 7. Grundstückgewinnsteuer
@@ -572,9 +546,9 @@ die Bestimmungen des Steuergesetzes.
 
 1)
 
-14
-
 SR 642.11
+
+13
 
 632.11
 § 46
@@ -617,9 +591,9 @@ Die kantonale Steuerverwaltung vollzieht im Rahmen der dem Kanton obliegenden Au
 
 1)
 
-SR 642.21
+14
 
-15
+SR 642.21
 
 632.11
 § 50
@@ -627,7 +601,7 @@ Verfahren
 1
 Das Entscheid- und Rechtsmittelverfahren richtet sich nach den Art. 52 bis
 56 des Bundesgesetzes über die Verrechnungssteuer vom 13. Oktober
-19651).
+19652).
 2
 Das kantonale Verwaltungsgericht übt die Funktion als Steuerrekurskommission aus. Es ist einzige Beschwerdeinstanz.
 § 51
@@ -645,7 +619,7 @@ In Ausnahmefällen kann eine Rückerstattung in bar erfolgen.
 Zuständigkeit
 1
 Die kantonale Steuerverwaltung vollzieht im Rahmen der dem Kanton obliegenden Aufgaben die Verordnung über die pauschale Steueranrechnung
-vom 22. August 19672) und trifft die entsprechenden Entscheide.
+vom 22. August 19673) und trifft die entsprechenden Entscheide.
 § 53
 Verfahren
 1
@@ -660,13 +634,13 @@ Der Betrag der pauschalen Steueranrechnung wird mit den Steuern des
 Bundes, des Kantons und der Gemeinden verrechnet oder den Begünstigten
 ausbezahlt.
 
-1)
 2)
-
-16
+3)
 
 SR 642.21
 SR 672.201
+
+15
 
 632.11
 § 55
@@ -715,13 +689,13 @@ Personen in gemischter Ehe vom 10. Dezember 19555);
 4)
 5)
 
+16
+
 GS 21, 257
 GS 25, 15
 GS 21, 575
 GS 15, 285
 GS 17, 293
-
-17
 
 632.11
 6.
@@ -733,24 +707,24 @@ GS 17, 293
 Regierungsratsbeschluss betreffend Entschädigung der Gemeinden bei
 Nachlass-Inventaraufnahmen für die direkte Bundessteuer vom
 13. Juni 19956);
-Vollziehungsverordnung zum Bundesgesetz über die direkte Bundessteuer vom 4. Januar 19952);
-Vollziehungsverordnung zum Bundesgesetz über die Verrechnungssteuer vom 30. Dezember 19663);
+Vollziehungsverordnung zum Bundesgesetz über die direkte Bundessteuer vom 4. Januar 19957);
+Vollziehungsverordnung zum Bundesgesetz über die Verrechnungssteuer vom 30. Dezember 19668);
 Vollziehungsverordnung zum Bundesratsbeschluss über die pauschale
-Steueranrechnung vom 11. Dezember 19674).
+Steueranrechnung vom 11. Dezember 19679).
 
 §§ 49–51 vom Bund genehmigt am 9. März 2001.
 
 6)
-2)
-3)
-4)
-
-18
+7)
+8)
+9)
 
 GS 25, 115
 GS 25, 1
 GS 19, 271
 GS 19, 403
+
+17
 
 632.11
 
@@ -787,6 +761,13 @@ Beschluss
 19.08.2014
 19.08.2014
 25.11.2014
+15.12.2015
+15.12.2015
+15.12.2015
+15.12.2015
+15.12.2015
+
+18
 
 Inkrafttreten
 01.01.2001
@@ -820,6 +801,11 @@ Inkrafttreten
 01.01.2015
 01.01.2015
 01.01.2015
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 
 Element
 Erlass
@@ -853,6 +839,11 @@ Erlass
 Ingress
 § 9 Abs. 2
 § 36 Abs. 1
+Ingress
+§ 4 Abs. 1
+§ 4 Abs. 1, a)
+§ 4 Abs. 1, b)
+§ 4 Abs. 2
 
 Änderung
 Erstfassung
@@ -885,6 +876,11 @@ eingefügt
 aufgehoben
 geändert
 eingefügt
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
 geändert
 
 GS Fundstelle
@@ -919,6 +915,62 @@ GS 31, 631
 GS 2014/045
 GS 2014/045
 GS 2014/061
+GS 2015/070
+GS 2015/070
+GS 2015/070
+GS 2015/070
+GS 2015/070
+
+632.11
+Beschluss
+15.12.2015
+15.12.2015
+15.12.2015
+15.12.2015
+15.12.2015
+15.12.2015
+15.12.2015
+15.12.2015
+
+Inkrafttreten
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+
+Element
+§ 4 Abs. 3
+§ 6 Abs. 1
+§ 9 Abs. 2
+§ 19bis
+§ 22
+§ 31bis
+§ 36 Abs. 1
+§ 37 Abs. 2
+
+Änderung
+aufgehoben
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
+
+GS Fundstelle
+GS 2015/070
+GS 2015/070
+GS 2015/070
+GS 2015/070
+GS 2015/070
+GS 2015/070
+GS 2015/069
+GS 2015/069
 
 19
 
@@ -928,7 +980,15 @@ GS 2014/061
 Element
 Erlass
 Ingress
+Ingress
 §2
+§ 4 Abs. 1
+§ 4 Abs. 1, a)
+§ 4 Abs. 1, b)
+§ 4 Abs. 2
+§ 4 Abs. 3
+§ 6 Abs. 1
+§ 9 Abs. 2
 § 9 Abs. 2
 § 11
 § 13 Abs. 3, a)
@@ -950,21 +1010,26 @@ Ingress
 § 18bis Abs. 3
 § 18bis Abs. 4
 § 19bis
+§ 19bis
+§ 22
 § 26
 § 31bis
-§ 36 Abs. 1
-§ 47bis
-§ 56
-§ 56
-§ 56
 
 20
 
 Beschluss
 30.01.2001
 19.08.2014
+15.12.2015
 28.11.2006
+15.12.2015
+15.12.2015
+15.12.2015
+15.12.2015
+15.12.2015
+15.12.2015
 19.08.2014
+15.12.2015
 28.11.2006
 01.12.2009
 02.10.2007
@@ -985,19 +1050,24 @@ Beschluss
 07.12.2010
 07.12.2010
 02.10.2012
+15.12.2015
+15.12.2015
 28.11.2006
-02.10.2012
-25.11.2014
-09.12.2008
-28.11.2006
-07.12.2010
 02.10.2012
 
 Inkrafttreten
 01.01.2001
 01.01.2015
+01.01.2016
 01.01.2007
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 01.01.2015
+01.01.2016
 01.01.2007
 01.01.2010
 01.01.2008
@@ -1018,19 +1088,24 @@ Inkrafttreten
 01.01.2011
 01.01.2011
 01.01.2013
+01.01.2016
+01.01.2016
 01.01.2007
-01.01.2013
-01.01.2015
-01.01.2009
-01.01.2007
-01.01.2011
 01.01.2013
 
 Änderung
 Erstfassung
 geändert
+geändert
 aufgehoben
+geändert
+aufgehoben
+aufgehoben
+geändert
+aufgehoben
+geändert
 eingefügt
+aufgehoben
 aufgehoben
 aufgehoben
 geändert
@@ -1052,18 +1127,23 @@ aufgehoben
 aufgehoben
 eingefügt
 aufgehoben
-eingefügt
-geändert
-eingefügt
 aufgehoben
-wieder in Kraft
 aufgehoben
+eingefügt
 
 GS Fundstelle
 GS 27, 1
 GS 2014/045
+GS 2015/070
 GS 28, 869
+GS 2015/070
+GS 2015/070
+GS 2015/070
+GS 2015/070
+GS 2015/070
+GS 2015/070
 GS 2014/045
+GS 2015/070
 GS 28, 869
 GS 30, 341
 GS 29, 349
@@ -1084,10 +1164,60 @@ GS 30, 791
 GS 30, 791
 GS 30, 791
 GS 31, 631
+GS 2015/070
+GS 2015/070
 GS 28, 869
 GS 31, 631
+
+632.11
+Element
+§ 31bis
+§ 36 Abs. 1
+§ 36 Abs. 1
+§ 37 Abs. 2
+§ 47bis
+§ 56
+§ 56
+§ 56
+
+Beschluss
+15.12.2015
+25.11.2014
+15.12.2015
+15.12.2015
+09.12.2008
+28.11.2006
+07.12.2010
+02.10.2012
+
+Inkrafttreten
+01.01.2016
+01.01.2015
+01.01.2016
+01.01.2016
+01.01.2009
+01.01.2007
+01.01.2011
+01.01.2013
+
+Änderung
+aufgehoben
+geändert
+geändert
+geändert
+eingefügt
+aufgehoben
+wieder in Kraft
+aufgehoben
+
+GS Fundstelle
+GS 2015/070
 GS 2014/061
+GS 2015/069
+GS 2015/069
 GS 29, 1029
 GS 28, 869
 GS 30, 791
 GS 31, 631
+
+21
