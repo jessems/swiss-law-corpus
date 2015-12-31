@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "816.11"
 title: "Verordnung zum Bundesgesetz vom 13. Juni 1928 betreffend Massnahmen gegen die Tuberkulose"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/6810/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/6812/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1878"
 format: "pdf"
 ---
@@ -15,13 +15,11 @@ Verordnung
 zum Bundesgesetz vom 13. Juni 1928
 betreffend Massnahmen gegen die
 Tuberkulose
-vom 28. Mai 1931 (Stand 1. Januar 2013)
+vom 28. Mai 1931 (Stand 1. Januar 2016)
 
 Der Kantonsrat des Kantons Appenzell A.Rh.,
-gestützt auf Art. 19 des Bundesgesetzes vom 13. Juni 1928 betreffend Mas1)
-snahmen gegen die Tuberkulose und Art. 48 Ziff. 4 der Kantonsverfassung
-2)
-vom 26. April 1908 ,
+gestützt auf Art. 19 des Bundesgesetzes vom 13. Juni 1928 betreffend
+Massnahmen gegen die Tuberkulose1) und Art. 48 Ziff. 4 der Kantonsverfassung vom 26. April 19082),
 verordnet:
 Art. 1
 
@@ -31,10 +29,9 @@ Kantonaler Einführungserlass
 
 In Ausführung von Art. 19 des Bundesgesetzes betreffend Massnahmen
 gegen die Tuberkulose (in der Folge mit BGT bezeichnet) sowie von Art. 48
-der eidg. Vollziehungsverordnung vom 20. Juni 19303) (in der Folge mit Verordnung bezeichnet) und der eidg. Verordnung betreffend die Ausrichtung
+der eidg. Vollziehungsverordnung vom 20. Juni 1930 3) (in der Folge mit Verordnung bezeichnet) und der eidg. Verordnung betreffend die Ausrichtung
 von Bundesbeiträgen zur Bekämpfung der Tuberkulose vom 4. Januar
-4)
-1929 erlässt der Kantonsrat gestützt auf Art. 48 Ziffer 4 der Kantonsverfassung folgende zur Durchführung des BGT und der Verordnung im Kanton
+19294) erlässt der Kantonsrat gestützt auf Art. 48 Ziffer 4 der Kantonsverfassung folgende zur Durchführung des BGT und der Verordnung im Kanton
 Appenzell A.Rh. erforderlichen Bestimmungen.
 
 1)
@@ -62,8 +59,7 @@ Kantonale Aufsichts- und Vollziehungsbehörde und deren Organe
 
 Kantonale Aufsichtsbehörde im Sinne von Art. 19 des BGT und Art. 6 der
 Verordnung ist der Regierungsrat. Er überträgt die direkte Aufsicht und den
-1)
-Vollzug der Sanitätskommission bzw. dem Präsidenten derselben. Diesem
+Vollzug der Sanitätskommission1) bzw. dem Präsidenten derselben. Diesem
 liegt die Überwachung der Durchführung des BGT und der Vollziehungsverordnungen ob. Wichtige Fragen wird er der Sanitätskommission zum Entscheide vorlegen.
 2
 
@@ -74,23 +70,20 @@ Verbindung mit einem mit den örtlichen Verhältnissen vertrauten Arzte.
 Weitere Organe des Vollzuges sind die Ortsgesundheitskommissionen und
 ihre Subkommissionen, die Kindes- und Erwachsenenschutzbehörde, die
 Schul- und Fürsorgeärzte, der Stiftungsrat der Stiftung für die Bekämpfung
-2)
-der Tuberkulose und von Lungenkrankheiten und die Appenzell A.Rh. Liga
+der Tuberkulose und von Lungenkrankheiten2) und die Appenzell A.Rh. Liga
 zur Bekämpfung der Tuberkulose mit ihren in allen Gemeinden zu unterhaltenden Fürsorgekommissionen (in der Folge Fürsorgestellen genannt). *
-
 4
 
 Die Befugnisse und Obliegenheiten der Vollzugsorgane ergeben sich aus
 den folgenden Bestimmungen dieser kantonalen Vollziehungsverordnung.
 Art. 3
 
-Schul- und Fürsorgearzt
-
-3)
+Schul- und Fürsorgearzt3)
 
 1
 
-In jeder Gemeinde wird aus der Reihe der ortsansässigen oder in der Gemeinde regelmässig praktizierenden Ärzte auf Vorschlag des Gemeinderates von der Sanitätskommission ein Schul- und Fürsorgearzt gewählt. Die
+In jeder Gemeinde wird aus der Reihe der ortsansässigen oder in der
+Gemeinde regelmässig praktizierenden Ärzte auf Vorschlag des Gemeinderates von der Sanitätskommission ein Schul- und Fürsorgearzt gewählt. Die
 Wahlen unterstehen der Genehmigung des Regierungsrates.
 2
 
@@ -135,7 +128,6 @@ die Durchführung weiterer Aufgaben, die ihm von der Vollziehungsoder Aufsichtsb
 Der Schul- und Fürsorgearzt besorgt seine Obliegenheiten im Nebenamte.
 Seine Honorierung ist Sache des Staates. Die Gemeinden haben 20 % der
 nach Abzug der Bundessubvention verbleibenden Kosten zu tragen.
-
 4
 
 Der schulärztliche Dienst untersteht dem Präsidenten der kantonalen Sanitätskommission.
@@ -145,28 +137,22 @@ Mitarbeit des Stiftungsrates für Tuberkulosenfürsorge
 
 1
 
-Dem Stiftungsrat der Stiftung für Tuberkulosenfürsorge1) und den Fürsorgestellen in den Gemeinden sind in erster Linie die Fürsorgemassnahmen
-zugewiesen (vgl. Art. 6 Absatz 3 Ziffer 4).
+Dem Stiftungsrat der Stiftung für Tuberkulosenfürsorge 1) und den Fürsorgestellen in den Gemeinden sind in erster Linie die Fürsorgemassnahmen zugewiesen (vgl. Art. 6 Absatz 3 Ziffer 4).
 2
 
-2)
-
-Der Stiftungsrat der Stiftung für Tuberkulosenfürsorge bekämpft gemäss
-3)
-der Stiftungsurkunde und dem Reglement für den Stiftungsrat die Tuberkulose in ihren Ursachen und Wirkungen.
+Der Stiftungsrat der Stiftung für Tuberkulosenfürsorge2) bekämpft gemäss
+der Stiftungsurkunde und dem Reglement3) für den Stiftungsrat die Tuberkulose in ihren Ursachen und Wirkungen.
 3
 
 Gesuche um Unterstützung der Sanatoriumsbehandlung und andern Kuren
 sowie Gesuche um Unterstützung in den dem Zwecke der Stiftung entsprechenden Bestrebungen sind durch die Fürsorgestellen an den jeweiligen
 Präsidenten des Stiftungsrates zu richten.
-
 4
 
 Die Fürsorgestellen werden nach den Statuten der Appenzell A.Rh. Liga
 zur Bekämpfung der Tuberkulose auf Vorschlag der Sektionsvorstände des
 Roten Kreuzes von dem Stiftungsrat der Stiftung für Tuberkulosenfürsorge
-4)
-gewählt .
+gewählt4).
 5
 
 Bei der Wahl der Fürsorgestellen haben die Gemeinderäte ein Mitspracherecht5).
@@ -193,14 +179,14 @@ der Tbc-Fürsorgestellen werden vom Gemeinderat bestimmt und vom Stiftungsrat
 
 816.11
 Art. 5
-1
 
 Ausserrhodische Gesetzessammlung
 
 Fürsorgestellen
-1)
 
-Den Fürsorgestellen sind folgende Befugnisse und Obliegenheiten zugewiesen:
+1
+
+Den Fürsorgestellen1) sind folgende Befugnisse und Obliegenheiten zugewiesen:
 1.
 2.
 
@@ -211,12 +197,10 @@ Den Fürsorgestellen sind folgende Befugnisse und Obliegenheiten zugewiesen:
 
 das Ausfindigmachen von Tuberkuloseverdächtigen und die Überweisung an den Arzt;
 die Untersuchung der Verhältnisse der gemeldeten Fälle zuhanden
-2)
-des Schul- und Fürsorgearztes und, hinsichtlich der Wohnungsverhältnisse, der Ortsgesundheitskommissionen;
+des Schul- und Fürsorgearztes2) und, hinsichtlich der Wohnungsverhältnisse, der Ortsgesundheitskommissionen;
 die Führung von Registerkarten mit den Personalien und den getroffenen Massnahmen usw. nach Formular;
 die sofortige Meldung von Mutationen der Kranken (Wohnungswechsel, Eintritt in ein Krankenhaus, Todesfall usw.) an das Aktuariat der
-3)
-Sanitätskommission ;
+Sanitätskommission3);
 die Überwachung der vom behandelnden Arzte oder vom Schul- und
 Fürsorgearzt angeordneten Massnahmen für den Kranken und diejenige zum Schutze der gefährdeten Umgebung.
 
@@ -224,21 +208,19 @@ Fürsorgearzt angeordneten Massnahmen für den Kranken und diejenige zum Schutze
 
 In der Fürsorgestelle und von den Fürsorgeorganisationen als solchen aus
 findet keinerlei Behandlung von Patienten statt.
-
 3
 
 Die Gemeinderäte sind verpflichtet, den Fürsorgestellen eine ausgebildete
 Krankenschwester zur Verfügung zu stellen; diese Vorschrift kann auch
-durch Abkommen mit den bestehenden Krankenpflegevereinen in den Ge4)
-meinden erfüllt werden .
+durch Abkommen mit den bestehenden Krankenpflegevereinen in den
+Gemeinden erfüllt werden4).
 Art. 6
 
 Meldewesen
 
 1
 
-Als kantonale Meldestelle wird das Aktuariat der Sanitätskommission be5)
-zeichnet . Den Meldepflichtigen, den Ärzten, Krankenhäusern und Fürsorgestellen werden die Meldeformulare mit den Briefumschlägen (Portofreiheit) unentgeltlich zur Verfügung gestellt.
+Als kantonale Meldestelle wird das Aktuariat der Sanitätskommission bezeichnet5). Den Meldepflichtigen, den Ärzten, Krankenhäusern und Fürsorgestellen werden die Meldeformulare mit den Briefumschlägen (Portofreiheit) unentgeltlich zur Verfügung gestellt.
 bestätigt.»
 Heute: den Fürsorgestellen und dem Sekretariat der Liga gegen Tuberkulose und
 Lungenkrankheiten
@@ -265,7 +247,6 @@ Ausserrhodische Gesetzessammlung
 
 Die Meldungen sind direkt oder durch die Fürsorgestellen an das Aktuariat
 der Sanitätskommission einzusenden.
-
 3
 
 Der kantonalen Meldestelle liegt ob:
@@ -303,8 +284,7 @@ werden, ist der Abschluss Sache des Regierungsrates.
 Art. 8
 1
 
-Die Gesuche zur Erlangung der Bundesbeiträge sind gemäss den Vor1)
-schriften der Verordnung vom 4. Januar 1929 , B Abschnitt I, II und III der
+Die Gesuche zur Erlangung der Bundesbeiträge sind gemäss den Vorschriften der Verordnung vom 4. Januar 19291), B Abschnitt I, II und III der
 kantonalen Vollziehungsbehörde einzureichen.
 
 1)
@@ -322,21 +302,18 @@ Individuelle Massnahmen in den einzelnen gemeldeten Krankheitsfällen
 
 1
 
-Jeder Arzt, der einen Tuberkulösen entsprechend Art. 9 der Verordnung1)
+Jeder Arzt, der einen Tuberkulösen entsprechend Art. 9 der Verordnung2)
 meldet, hat die nötigen Massnahmen gemäss BGT Art. 3 anzuordnen und
 die Überwachung ihrer Durchführung selbst zu übernehmen oder der Fürsorgestelle zu übertragen. Diese wird, wenn es sich um die Versorgung eines Kranken in einem Sanatorium oder in einem Krankenhause handelt, die
 Beschaffung der Mittel regeln und eventuell sich an den Stiftungsrat wenden. Diese Massnahmen sind in schonendster Weise zu treffen.
 2
 
-Die Registratur erfolgt durch die kantonale Meldestelle2) sowie durch die
+Die Registratur erfolgt durch die kantonale Meldestelle3) sowie durch die
 Fürsorgestellen auf den amtlichen Registerkarten.
 3
 
-Die Fürsorgestellen senden ihre Registerkarten periodisch oder auf Verlangen dem Aktuariat der Sanitätskommission zuhanden der kantonalen
-Vollziehungsbehörde zur Eintragung und zur nachherigen Rücksendung ein.
-Bei ungenügend erscheinenden Massnahmen setzt sich die Vollziehungs3)
-behörde mit dem behandelnden Arzt direkt in Verbindung .
-
+Die Fürsorgestellen senden ihre Registerkarten periodisch oder auf Verlangen dem Aktuariat der Sanitätskommission zuhanden der kantonalen Vollziehungsbehörde zur Eintragung und zur nachherigen Rücksendung ein. Bei
+ungenügend erscheinenden Massnahmen setzt sich die Vollziehungsbehörde mit dem behandelnden Arzt direkt in Verbindung4).
 4
 
 Der Schul- und Fürsorgearzt nimmt regelmässig Einsicht in die Registratur
@@ -361,14 +338,14 @@ mit den zuständigen Behörden der Heimatgemeinde zu tragen.
 Für die Durchführung der im BGT und den Vollziehungsverordnungen geforderten Massnahmen wird der Kanton alljährlich den notwendigen Kredit
 zur Verfügung stellen.
 
-1)
+2)
 
 SR 818.102.1
 Heute erfolgt die Registrierung durch das Sekretariat der Liga gegen Tuberkulose
 und Lungenkrankheiten
-3)
+4)
 Wird nicht mehr gehandhabt
-2)
+3)
 
 6
 
@@ -388,8 +365,7 @@ Private Schulen und Anstalten
 
 1
 
-Die Vorschriften von Art. 3 des BGT und Art. 27 bis 30 der Verordnung
-gelten auch für die privaten Schulen und Anstalten. Art. 34 Abs. 2 der Verordnung findet in dem Sinne Anwendung, dass der ärztliche Dienst dem von
+Die Vorschriften von Art. 3 des BGT und Art. 27 bis 30 der Verordnung gelten auch für die privaten Schulen und Anstalten. Art. 34 Abs. 2 der Verordnung findet in dem Sinne Anwendung, dass der ärztliche Dienst dem von
 Schulen oder Anstalten gewählten Arzt unter Aufsicht des Schul- und Fürsorgearztes der betreffenden Gemeinde übertragen werden kann1).
 Art. 12
 
@@ -402,8 +378,7 @@ Schüler und Zöglinge und während des Aufenthaltes in der Schule oder Anstalt 
 Schulaustritt sollen die Personalkarten dem Aktuariat der Sanitätskommission zur Aufbewahrung überwiesen werden.
 2
 
-Die Personen, welche mit der Ausführung dieser Massnahmen betraut
-werden, unterstehen gemäss Art. 2 des BGT der Schweigepflicht.
+Die Personen, welche mit der Ausführung dieser Massnahmen betraut werden, unterstehen gemäss Art. 2 des BGT der Schweigepflicht.
 Art. 13
 
 Kinder im vorschulpflichtigen und schulpflichtigen Alter
@@ -416,7 +391,7 @@ Die Untersuchung beim Eintritt ist auch in Anstalten, welche Kinder im vorschulp
 2)
 
 Vgl. V über den ärztlichen Dienst in Schulen und Heimen (bGS 411.4)
-Heute werden die Impflisten vom Schularzt geführt und die Schirmbilder vom Sekretariat der Liga gegen Tuberkulose und Lungenkrankheiten geführt.
+Heute werden die Impflisten vom Schularzt geführt und die Schirmbilder vom Sekre tariat der Liga gegen Tuberkulose und Lungenkrankheiten geführt.
 
 7
 
@@ -439,7 +414,9 @@ Ansteckungsgefährliche Kinder
 1
 
 Über die definitive Entfernung ansteckungsgefährlicher Kinder aus der
-Schule oder Anstalt entscheidet die kantonale Vollziehungsbehörde im Benehmen mit dem von ihr beigezogenen Arzte und dem Departement Bildung. Diese Amtsstellen haben dafür zu sorgen, dass den aus den öffentlichen Schulen ausgeschlossenen Kindern, wenn irgend möglich, eine entsprechende Schulbildung zuteil wird; eventuell haben sie weitere Massnahmen zu treffen.
+Schule oder Anstalt entscheidet die kantonale Vollziehungsbehörde im Benehmen mit dem von ihr beigezogenen Arzte und dem Departement Bildung
+und Kultur. Diese Amtsstellen haben dafür zu sorgen, dass den aus den öffentlichen Schulen ausgeschlossenen Kindern, wenn irgend möglich, eine
+entsprechende Schulbildung zuteil wird; eventuell haben sie weitere Massnahmen zu treffen. *
 Art. 16
 
 Lehr- und Pflegepersonal
@@ -455,12 +432,11 @@ Tuberkulöse, ansteckungsgefährliche Lehrer und Pflegepersonen sind aus
 der Schule oder Anstalt zu entfernen.
 2
 
-Die definitive Entlassung erfolgt auf Antrag der kantonalen Vollziehungsbehörde und des von ihr beigezogenen Arztes sowie des Departements
-Bildung durch den Regierungsrat.
-
+Die definitive Entlassung erfolgt auf Antrag der kantonalen Vollziehungsbehörde und des von ihr beigezogenen Arztes sowie des Departements Bildung und Kultur durch den Regierungsrat. *
 3
 
-An pensionsberechtigtes Personal wird eine Invalidenrente nach Massgabe der Statuten der Lehrerpensionskasse1) ausgerichtet.
+An pensionsberechtigtes Personal wird eine Invalidenrente nach Massgabe
+der Statuten der Lehrerpensionskasse1) ausgerichtet.
 
 1)
 
@@ -479,10 +455,10 @@ der dem BGT unterstellten privaten Schulen und Anstalten kann, sofern sie
 bei der Anstellung bzw. beim Inkrafttreten dieser Verordnung den Vorschriften nachgekommen sind und ohne eigenes Verschulden in Not geraten, für
 eine begrenzte Dauer eine Unterstützung zugesprochen werden, über deren
 Höhe der Regierungsrat entscheidet. Diese Unterstützungen gehen auf
-Rechnung des für die Bekämpfung der Tuberkulose gemäss
-Art. 10 Absatz 2 hiervor ausgesetzten Kredites. Die Inhaber der betreffenden
-Privatbetriebe können, soweit ihre Einkommens- und Vermögensverhältnisse es rechtfertigen, zu Beiträgen bis zur Höhe der vom Kanton geleisteten
-herangezogen werden.
+Rechnung des für die Bekämpfung der Tuberkulose gemäss Art. 10 Absatz 2
+hiervor ausgesetzten Kredites. Die Inhaber der betreffenden Privatbetriebe
+können, soweit ihre Einkommens- und Vermögensverhältnisse es rechtfertigen, zu Beiträgen bis zur Höhe der vom Kanton geleisteten herangezogen
+werden.
 5
 
 Um die Anstellung von tuberkuloseverdächtigen Lehrern und Pflegepersonen auf ein Minimum zu beschränken, sind die Lehrer und Pflegepersonen
@@ -494,18 +470,14 @@ Art. 18 *
 
 1
 
-Als Pflegekinder gelten alle nicht bei ihren Eltern wohnenden Kinder im
-Alter bis zu 16 Jahren1).
-
+Als Pflegekinder gelten alle nicht bei ihren Eltern wohnenden Kinder im Alter bis zu 16 Jahren2).
 2
 
 Wer ein Pflegekind bei sich aufnehmen will, hat dafür die Bewilligung der
 Kindes- und Erwachsenenschutzbehörde einzuholen. *
-
 3
 
-Die Bewilligung wird erteilt, wenn die Voraussetzungen gemäss Bundes2)
-recht erfüllt sind und Gewähr für gute Pflege besteht.
+Die Bewilligung wird erteilt, wenn die Voraussetzungen gemäss Bundesrecht3) erfüllt sind und Gewähr für gute Pflege besteht.
 4
 
 Die Überwachung der Pflegekinder ist Sache der Kindes- und Erwachsenenschutzbehörde. *
@@ -516,11 +488,10 @@ Die Schriftenkontrollbüros sind verpflichtet, neu in die Gemeinde eingezogene P
 
 Die Gemeinden haben der Sanitätskommission alljährlich über die bestehenden Pflegekinderverhältnisse Bericht zu erstatten.
 
-1)
-
-Nach Art. 1 Abs. 1 der V über die Aufnahme von Kindern zur Pflege und zur Adoption (PAVO; SR 211.222.338) gelten als Pflegekinder «Unmündige ausserhalb des
-Elternhauses»
 2)
+
+Nach Art. 1 Abs. 1 der V über die Aufnahme von Kindern zur Pflege und zur Adoption (PAVO; SR 211.222.338) gelten als Pflegekinder «Unmündige ausserhalb des Elternhauses»
+3)
 PAVO
 
 9
@@ -536,12 +507,10 @@ Massnahmen zugunsten der gefährdeten Kinder
 
 Bezüglich der Fürsorge zugunsten der gefährdeten Kinder siehe Art. 14
 hiervor.
-
 2
 
-Das für die Entfernung von gefährdeten Kindern durch die Kindes- und
-Erwachsenenschutzbehörde zu beobachtende Verfahren richtet sich nach
-den einschlägigen Bestimmungen des Bundesrechts. *
+Das für die Entfernung von gefährdeten Kindern durch die Kindes- und Erwachsenenschutzbehörde zu beobachtende Verfahren richtet sich nach den
+einschlägigen Bestimmungen des Bundesrechts. *
 3
 
 Die kantonale Vollziehungsbehörde ist befugt, in Verbindung mit den von
@@ -549,20 +518,16 @@ ihr beigezogenen Ärzten auf Antrag des Schul- und Fürsorgearztes der
 Wohngemeinde des Kindes die provisorische Entfernung desselben in dringlichen Fällen anzuordnen.
 Art. 20
 
-1)
-
-Bakteriologische Untersuchungen
+Bakteriologische Untersuchungen1)
 
 1
 
 Für die bakteriologischen Untersuchungen sind die Bestimmungen des
 Vertrages zwischen dem Kanton Appenzell A.Rh. und den Bezirkskrankenhäusern sowie des Vertrages zwischen der Regierung des Kantons Appenzell A.Rh. und dem Hygiene-Institut in Zürich betreffend die bakteriologischen Untersuchungen massgebend. Diese Untersuchungen sind gemäss
 Regierungsratsbeschluss vom 6. September 1919 unentgeltlich.
-2)
-
 Art. 21
 
-...
+...2)
 
 Art. 22
 
@@ -571,11 +536,10 @@ Wohnungshygiene
 1
 
 Die im Interesse der Bekämpfung der Tuberkulosegefahr nötigen Wohnungsinspektionen werden von den Ortsgesundheitskommissionen durchgeführt.
-
 2
 
-Alle in dieser Verordnung genannten Amtsstellen haben Wohnungen, welche die Verbreitung der Tuberkulose begünstigen, der Ortsgesundheitskommission zu melden, die in Verbindung mit dem Schul- und Fürsorgearzt
-die nötigen Verfügungen betreffend Wohnungsverbot, Verbesserung ungesunder Wohnungen usw. trifft.
+Alle in dieser Verordnung genannten Amtsstellen haben Wohnungen, welche die Verbreitung der Tuberkulose begünstigen, der Ortsgesundheitskommission zu melden, die in Verbindung mit dem Schul- und Fürsorgearzt die
+nötigen Verfügungen betreffend Wohnungsverbot, Verbesserung ungesunder Wohnungen usw. trifft.
 
 1)
 
@@ -594,7 +558,8 @@ Ausserrhodische Gesetzessammlung
 
 3
 
-Gegen Verfügungen der Ortsgesundheitskommissionen und der Schulund Fürsorgeärzte kann bei der Sanitätskommission und gegen deren Entscheide an den Regierungsrat Rekurs erhoben werden.
+Gegen Verfügungen der Ortsgesundheitskommissionen und der Schul- und
+Fürsorgeärzte kann bei der Sanitätskommission und gegen deren Entscheide an den Regierungsrat Rekurs erhoben werden.
 Art. 23
 
 Aufklärung über die Tuberkulose
@@ -602,9 +567,8 @@ Aufklärung über die Tuberkulose
 1
 
 Die Aufklärung über die Tuberkulose ist Aufgabe des Stiftungsrates der
-Stiftung für Tuberkulosenfürsorge1) und der Fürsorgestellen, die in ihren
-Bestrebungen von der kantonalen Vollziehungsbehörde, der Sanitätskommission und dem Roten Kreuz unterstützt werden, insbesondere durch die
-unentgeltliche Abgabe von Merkblättern usw. sowie durch die Subventionierung belehrender Veranstaltungen.
+Stiftung für Tuberkulosenfürsorge1) und der Fürsorgestellen, die in ihren Bestrebungen von der kantonalen Vollziehungsbehörde, der Sanitätskommission und dem Roten Kreuz unterstützt werden, insbesondere durch die unentgeltliche Abgabe von Merkblättern usw. sowie durch die Subventionierung
+belehrender Veranstaltungen.
 Art. 24
 
 Geheimmittel
@@ -619,17 +583,25 @@ Rekursverfahren
 
 1
 
-Ausser dem in Art. 19 (Entfernung von gefährdeten Kindern) hiervor geordneten Rekursverfahren ist dieses in der Weise festgesetzt, dass gegen
-die Massnahmen und Verfügungen des Schul- und Fürsorgearztes sowie
-der Fürsorgestellen und, soweit das BGT und die auf dieses sich beziehenden Erlasse in Frage kommen, auch der Ortsgesundheitskommissionen
-beim Präsidenten der Sanitätskommission Rekurs erhoben werden kann.
-Derselbe leitet in wichtigen Fällen den Rekurs zum Entscheid an die Sanitätskommission. Gegen Entscheide des Präsidenten der Sanitätskommission und der Sanitätskommission kann an den Regierungsrat rekurriert werden.
+Ausser dem in Art. 19 (Entfernung von gefährdeten Kindern) hiervor geordneten Rekursverfahren ist dieses in der Weise festgesetzt, dass gegen die
+Massnahmen und Verfügungen des Schul- und Fürsorgearztes sowie der
+Fürsorgestellen und, soweit das BGT und die auf dieses sich beziehenden
+Erlasse in Frage kommen, auch der Ortsgesundheitskommissionen beim
+Präsidenten der Sanitätskommission Rekurs erhoben werden kann. Derselbe leitet in wichtigen Fällen den Rekurs zum Entscheid an die Sanitätskommission. Gegen Entscheide des Präsidenten der Sanitätskommission und
+der Sanitätskommission kann an den Regierungsrat rekurriert werden.
 2
 
 Die Rekursfristen betragen in allen Fällen 14 Tage und beginnen mit dem
 auf die Zustellung des schriftlichen Entscheides folgenden Tage. Im Weitern
 ist Art. 17 des Einführungsgesetzes zum ZGB2) massgebend.
+Art. 26
 
+Bundesbeiträge
+
+1
+
+Der Regierungsrat erstattet alljährlich den Bericht über die Durchführung
+des BGT an den Bundesrat.
 1)
 
 Heute: Stiftung für die Bekämpfung der Tuberkulose und von Lungenkrankheiten
@@ -641,16 +613,8 @@ das Fristenlaufgesetz vom 26. April 1970 (bGS 143.4).
 11
 
 816.11
-Art. 26
 
 Ausserrhodische Gesetzessammlung
-
-Bundesbeiträge
-
-1
-
-Der Regierungsrat erstattet alljährlich den Bericht über die Durchführung
-des BGT an den Bundesrat.
 
 2
 
@@ -665,15 +629,12 @@ Vergehen gegen das BGT werden gemäss Art. 17 des BGT bestraft.
 
 2
 
-Zuständig für die Beurteilung dieser Vergehen sind in erster Instanz die
-1)
-Bezirksgerichte .
+Zuständig für die Beurteilung dieser Vergehen sind in erster Instanz die Bezirksgerichte1).
 Art. 28
 1
 
 Diese Verordnung tritt nach der Annahme durch den Kantonsrat2) und der
-3)
-Genehmigung durch den Bundesrat in Kraft.
+Genehmigung durch den Bundesrat3) in Kraft.
 
 Vom Bundesrat genehmigt am 9. Juni 1931
 
@@ -717,19 +678,27 @@ totalrevidiert
 20.02.2012
 20.02.2012
 20.02.2012
+11.05.2015
+11.05.2015
 
 01.01.2013
 01.01.2013
 01.01.2013
 01.01.2013
 01.01.2013
+01.01.2016
+01.01.2016
 
 Art. 2 Abs. 3
 Art. 18 Abs. 2
 Art. 18 Abs. 4
 Art. 18 Abs. 5
 Art. 19 Abs. 2
+Art. 15 Abs. 1
+Art. 17 Abs. 2
 
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -746,6 +715,8 @@ aGS IV/641 / 1973, S.
 1207 / 2012, S. 262
 1207 / 2012, S. 262
 1207 / 2012, S. 262
+1287 / 2015, S. 588
+1287 / 2015, S. 588
 
 13
 
@@ -767,14 +738,22 @@ keine Angabe
 geändert
 
 Art. 2 Abs. 3
+Art. 15 Abs. 1
+Art. 17 Abs. 2
 Art. 18
 
 20.02.2012
+11.05.2015
+11.05.2015
 25.10.1973
 
 01.01.2013
+01.01.2016
+01.01.2016
 keine Angabe
 
+geändert
+geändert
 geändert
 totalrevidiert
 
@@ -804,6 +783,8 @@ Lf. Nr. / Abl.
 aGS IV/641 / 1973, S.
 650
 1207 / 2012, S. 262
+1287 / 2015, S. 588
+1287 / 2015, S. 588
 aGS IV/641 / 1973, S.
 650
 1207 / 2012, S. 262
