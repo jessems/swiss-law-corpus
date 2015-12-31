@@ -1,206 +1,138 @@
 ---
 jurisdiction: "NW"
 number: "133.211"
-title: "Regierungsratsbeschluss über die Festlegung der Quorumszahlen für das Jahr 2015"
+title: "Regierungsratsbeschluss über die Festlegung der Quorumszahlen für das Jahr 2016"
 lang: "de"
-version: "2015-03-31"
-source: "https://www.lexfind.ch/tolv/181318/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/181323/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32139"
 format: "pdf"
 ---
 
-133.211 Regierungsratsbeschluss über die Festlegung der Quorumszahlen für das Jahr 2015
-vom 31. März 2015 1
-Der Regierungsrat von Nidwalden,
-gestützt auf Art. 75 Abs. 2 und Art. 77 Abs. 1 der Kantonsverfassung und in Ausführung von Art. 21 des Gesetzes vom
-28. April 1974 über Organisation und Verwaltung der Gemeinden (Gemeindegesetz) 2 ,
-stellt fest:
+133.211
+Regierungsratsbeschluss
+über die Festlegung der Quorumszahlen für das Jahr
+2016
+vom 9. Dezember 20151
+
+De r Regieru ngsr a t von Nidwal den,
+gestützt auf Art. 75 Abs. 2 und Art. 77 Abs. 1 der Kantonsverfassung
+und in Ausführung von Art. 21 des Gesetzes vom 28. April 1974 über
+Organisation und Verwaltung der Gemeinden (Gemeindegesetz)2,
+stellt fe st:
 1.
-In den Gemeinden sind im Jahre 2015 für das Begehren um Einberufung einer ausserordentlichen
-Gemeindeversammlung, für das Begehren um Anordnung einer Urnenabstimmung sowie für das Referendum die
-nachstehende Anzahl Unterschriften von in Gemeindeangelegenheiten Stimmberechtigten erforderlich:
+In den Gemeinden sind im Jahre 2016 für das Begehren um Einberufung einer ausserordentlichen Gemeindeversammlung, für das Begehren um Anordnung einer Urnenabstimmung sowie für das Referendum
+die nachstehende Anzahl Unterschriften von in Gemeindeangelegenheiten Stimmberechtigten erforderlich:
 Politische Gemeinden und Schulgemeinden
-Stimmberechtigte
-
-Quorum 1/20
-
 Stans
-
-5'938
-
-297
-
 Ennetmoos
-
-1'525
-
-77
-
 Dallenwil
-
-1'315
-
-66
-
 Stansstad
-
-3'225
-
-162
-
 Oberdorf
-
-2'310
-
-116
-
 Buochs
-
-3'819
-
-191
-
 Ennetbürgen
-
-3'367
-
-169
-
 Wolfenschiessen
-
-1'463
-
-74
-
 Beckenried
-
-2'462
-
-124
-
 Hergiswil
-
-3'833
-
-192
-
 Emmetten
 
-967
-
+Stimmberechtigte Quorum 1/20
+5'946
+298
+1'517
+76
+1'304
+66
+3'244
+163
+2'302
+116
+3'857
+193
+3'388
+170
+1'482
+75
+2'502
+126
+3'836
+192
+972
 49
 
-Stimmberechtigte
+Stand: 1. Januar 2016
 
-Quorum 1/20
+1
 
-Stans-Oberdorf
-
-5'697
-
-285
-
-Dallenwil
-
-1’081
-
-55
-
-Buochs
-
-2'857
-
-143
-
-Ennetbürgen
-
-2'371
-
-119
-
-Wolfenschiessen
-
-1'101
-
-56
-
-Beckenried
-
-1'881
-
-95
-
-Hergiswil
-
-2'471
-
-124
-
-Emmetten
-
-656
-
-33
-
-Stansstad
-
-1'652
-
-83
-
-Obbürgen
-
-332
-
-17
-
+133.211
 Kirchgemeinden
-
 a)
 
 römisch-katholische Kirch- und Kapellgemeinden
 
+Stans-Oberdorf
+Dallenwil
+Buochs
+Ennetbürgen
+Wolfenschiessen
+Beckenried
+Hergiswil
+Emmetten
+Stansstad
+Obbürgen
 Ennetmoos
-
-1'142
-
-58
-
 Kehrsiten
-
-124
-
-7
-
 Büren / Niederrickenbach
-
-612
-
-31
-
 Oberrickenbach
 
-142
+5‘648
+1’071
+2‘829
+2‘381
+1‘114
+1‘910
+2‘459
+651
+1‘632
+333
+1‘134
+124
+623
+141
 
+283
+54
+142
+120
+56
+96
+123
+33
+82
+17
+57
+7
+32
 8
 
 b)
 
-3'326
+3‘312
 
-167
+166
 
 evangelisch-reformierte Kirchgemeinden
 
 2.
-Massgebend ist das zum Zeitpunkt der Einreichung des Begehrens geltende Quorum.
+Massgebend ist das zum Zeitpunkt der Einreichung des Begehrens
+geltende Quorum.
 3.
 Dieser Beschluss tritt sofort in Kraft.
-Endnoten
+______________________
 1
-
-A 2015, 565
+2
 
 2
 
+A 2015, 2027
 NG 171.1
