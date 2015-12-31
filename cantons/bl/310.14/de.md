@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "310.14"
 title: "Verordnung über die Bewertung und Abschreibung des Verwaltungsvermögens"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/16513/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/16515/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3828"
 format: "pdf"
 ---
@@ -16,8 +16,7 @@ format: "pdf"
 Verordnung
 über die Bewertung und Abschreibung des
 Verwaltungsvermögens
-Vom 7. September 2010 (Stand 1. Januar 2014)
-
+Vom 7. September 2010 (Stand 1. Januar 2016)
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 74 Absatz 2 der Verfassung des Kantons Basel-Landschaft 1),
 § 15 des Finanzhaushaltsgesetzes 2) und § 9 Absatz 1 Buchstaben d und e des
@@ -57,9 +56,9 @@ Informatik (Hard- und Software), Mobilien, Fahrzeuge und Maschinen werden
 nicht aufgenommen (§ 15 Absatz 4 FHG).
 5
 Sachanlagen mit einem Wert unter CHF 300'000 können aufgenommen werden, wenn absehbar ist, dass dieser Wert infolge künftiger Investitionen überschritten wird. *
-1) SGS 100, GS 29.276
-2) SGS 310, GS 29.492
-3) SGS 310.1, GS 32.578
+1) GS 29.276, SGS 100
+2) GS 29.492, SGS 310
+3) GS 32.578, SGS 310.1
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -69,10 +68,10 @@ GS 37.0203
 
 310.14
 
-6
-
 In den Anlagespiegel aufgenommen werden Beteiligungen, welche die Voraussetzungen von § 2 Absatz 1 der Verordnung vom 2. Juni 20094) über das
 Controlling der Beteiligungen erfüllen. *
+6
+
 § 3
 Kategorisierung der Anlagen
 1
@@ -115,7 +114,7 @@ Der Anlagewert wird berichtigt, wenn eine dauernde Wertveränderung absehbar ist
 2
 Dauerhaft ist eine Wertvermehrung dann, wenn wertvermehrende Investitionen, Zukäufe oder Darlehenserhöhungen getätigt werden.
 
-4) SGS 314.51, GS 36.1108
+4) GS 36.1108, SGS 314.51
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -125,13 +124,13 @@ GS 37.0203
 
 310.14
 
-3
-
 Dauerhaft ist eine Wertminderung dann, wenn aller Voraussicht nach angenommen werden kann, dass der bilanzierte Wert auf absehbare Zeit nicht mehr
 erreicht werden kann.
 4
 Der Wert einer Beteiligung darf den Nominalwert der Anteilsscheine nicht
 übersteigen.
+3
+
 § 7*
 Entfernung aus dem Anlagespiegel
 1
@@ -198,7 +197,7 @@ Inkrafttreten
 1
 Diese Verordnung tritt am 1. Oktober 2010 in Kraft.
 
-1) SGS 310.11, GS 32.669
+1) GS 32.669, SGS 310.11
 2) GS 37.205
 
 * Änderungstabellen am Schluss des Erlasses
@@ -340,6 +339,16 @@ totalrevidiert
 
 GS 2014.012
 
+15.12.2015
+
+01.01.2016
+
+Anhang 1
+
+Inhalt geändert
+
+GS 2015.090
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 37.0203
@@ -479,16 +488,38 @@ totalrevidiert
 
 GS 2014.012
 
+Anhang 1
+
+15.12.2015
+
+01.01.2016
+
+Inhalt geändert
+
+GS 2015.090
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 37.0203
 
 1
 
-Anhang zu SGS 310.14, Stand 01.09.2014
+Anhang zu SGS 310.14, Stand 01.01.2016
 
 Anhang 11 : Anlagekategorien mit Abschreibungssätzen:
 Anlagekategorien
+
+1
+
+Fassung vom 15. Dezember 2015 (GS 2015.090), in Kraft ab 1. Januar 2016.
+
+Anhang zu SGS 310.14, Stand 01.01.2016
+
+Anhang 2: Inhalt des Anlagespiegels
+
+Nutzungsdauer Abschreibungsin Jahren
+satz in%
+
 Grundstücke
 Vorbereitungsarbeiten, Gebäude (Rohbau, Innenausbau)
 Gebäude (Haustechnikanlagen), Betriebseinrichtungen, Umgebung
@@ -520,22 +551,15 @@ Investitionen in Mieterausbau
 Beteiligungen im Verwaltungsvermögen
 Darlehen im Verwaltungsvermögen
 
-1
-
-Anhang zu SGS 310.14, Stand 01.09.2014
-
-Anhang 2: Inhalt des Anlagespiegels
-
-Nutzungsdauer Abschreibungsin Jahren
-satz in%
+2
 
 –
 
 –
 
-30
+40
 
-3.33
+2.50
 
 15
 
@@ -600,10 +624,6 @@ satz in%
 5
 –
 –
-
-Fassung vom 28. Januar 2014 (GS 2014.012), rückwirend in Kraft seit 1. Januar 2014.
-
-2
 
 Der Anlagespiegel enthält im Jahr n folgende Daten:
 – Dokumentation der angewendeten Bewertungs- und Abschreibungsrichtlinien
