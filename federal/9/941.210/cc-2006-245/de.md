@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/245"
 title: "Messmittelverordnung vom 15. Februar 2006 (MessMV)"
 short: "MessMV"
 lang: "de"
-version: "2015-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/245/20151001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-245-20151001-de-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/245/20160101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-245-20160101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Messmittelverordnung
 941.210
 
 (MessMV)1
-vom 15. Februar 2006 (Stand am 1. Oktober 2015)
+vom 15. Februar 2006 (Stand am 1. Januar 2016)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 5, 7 Absatz 2, 8 Absatz 2, 9 Absätze 2 und 3, 11 sowie
@@ -263,8 +263,7 @@ Die für die Verwenderin bestimmten Messmittelinformationen nach Anhang 1
 Ziffer 9.3 müssen in den Amtssprachen der Landesteile abgefasst sein, in denen das
 Messmittel voraussichtlich zum Einsatz kommt. Das METAS12 kann im Einzelfall
 Ausnahmen gewähren, wenn diese Anforderung mit einem unverhältnismässigen
-Aufwand verbunden wäre und die richtige Verwendung des Messmittels offensichtlich ist und auch ohne eine entsprechende Übersetzung in die Amtssprachen
-gewährleistet werden kann.
+Aufwand verbunden wäre und die richtige Verwendung des Messmittels offensichtlich ist und auch ohne eine entsprechende Übersetzung in die Amtssprachen gewährleistet werden kann.
 
 3. Abschnitt: Konformitätsbewertung
 Art. 11
@@ -291,14 +290,21 @@ Die Änd. wurde im ganzen Erlass berücksichtigt.
 
 Messmittelverordnung
 
-Art. 12
+Art. 1213
 
 941.210
 
 Konformitätsbewertungsstellen
 
-Die Konformitätsbewertungsstellen müssen nachweisen, dass sie die Kriterien nach
-Anhang 3 erfüllen.
+1 Konformitätsbewertungsstellen, die an Konformitätsbewertungen mitwirken, die im
+
+Rahmen einer internationalen Vereinbarung über die gegenseitige Anerkennung von
+Konformitätsbewertungen erfolgen, müssen nachweisen, dass sie die Voraussetzungen nach Artikel 25 der Akkreditierungs- und Bezeichnungsverordnung vom 17. Juni
+199614 (AkkBV) erfüllen.
+2 Konformitätsbewertungsstellen, die an Konformitätsbewertungen mitwirken, die
+
+sich ausschliesslich nach schweizerischem Recht richten, müssen nachweisen, dass
+sie die Voraussetzungen nach Anhang 5 AkkBV erfüllen.
 Art. 13
 
 Konformitätserklärung
@@ -353,6 +359,19 @@ Technische Unterlagen
 Inverkehrbringen verantwortliche Person während zehn Jahren seit der Herstellung
 des Messmittels innerhalb einer angemessener Frist hinreichende technische Unterlagen vorlegen können. Bei Serienanfertigungen beginnt die zehnjährige Frist mit der
 Herstellung des letzten Exemplars zu laufen.
+13
+14
+
+Fassung gemäss Ziff. I der V vom 25. Nov. 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 5835).
+SR 946.512
+
+5
+
+941.210
+
+Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
+
 2 Die technischen Unterlagen müssen in einer schweizerischen Amtssprache oder in
 
 Englisch abgefasst sein. Sie können in einer anderen Sprache abgefasst sein, sofern
@@ -363,12 +382,6 @@ a.
 
 eine allgemeine Beschreibung des Messmittels;
 
-5
-
-941.210
-
-Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
-
 b.
 
 eine Darlegung der Massnahmen, welche die Konformität des Messmittels
@@ -378,7 +391,7 @@ c.
 
 die für das jeweilige Konformitätsbewertungsverfahren notwendige Dokumentation.
 
-Art. 1513
+Art. 1515
 
 Konformitätskennzeichen
 
@@ -419,16 +432,8 @@ Absatz 1 zur Anwendung kommen.
 3 Zur Erprobung der Betriebstauglichkeit oder wenn besondere Betriebsverhältnisse
 
 es verlangen, kann das METAS eine begrenzte Zulassung erteilen.
-Art. 17
 
-Ersteichung
-
-1 Messmittel, die ein Zulassungsverfahren nach Artikel 16 durchlaufen haben, sind in
-
-der Regel vor der Verwendung von der Herstellerin oder der Verkäuferin zur Ersteichung nach Anhang 5 Ziffer 2 zu stellen.
-2 Die messmittelspezifischen Verordnungen regeln die Ausnahmen.
-
-13
+15
 
 6
 
@@ -437,9 +442,18 @@ Fassung gemäss Ziff. I der V vom 26. Aug. 2015, in Kraft seit 1. Okt. 2015
 
 Messmittelverordnung
 
-Art. 18
+Art. 17
 
 941.210
+
+Ersteichung
+
+1 Messmittel, die ein Zulassungsverfahren nach Artikel 16 durchlaufen haben, sind in
+
+der Regel vor der Verwendung von der Herstellerin oder der Verkäuferin zur Ersteichung nach Anhang 5 Ziffer 2 zu stellen.
+2 Die messmittelspezifischen Verordnungen regeln die Ausnahmen.
+
+Art. 18
 
 Zulassungs- und Eichzeichen
 
@@ -465,7 +479,7 @@ Ersteichungen anerkennen, sofern diese den schweizerischen Anforderungen entspre
 Messmittel in Verkehr bringt, muss dem METAS die technischen Unterlagen nach
 Anhang 2 Ziffer II auf Anfrage vorlegen können.
 
-3. Kapitel: Nachträgliche Kontrolle14
+3. Kapitel: Nachträgliche Kontrolle16
 Art. 20
 
 Grundsatz
@@ -480,17 +494,8 @@ Pflichten der Verwenderin
 
 den rechtlichen Anforderungen entspricht und die Verfahren zur Erhaltung der
 Messbeständigkeit nach Artikel 24 durchgeführt werden.
-2 Sie muss der zuständigen Vollzugsbehörde den Einsatz eines neuen Messmittels
 
-melden und ihr jederzeit Auskunft über die von ihr verwendeten Messmittel geben
-können.
-Art. 22
-
-Melde- und Informationspflicht
-
-Wer Messmittel gewerbsmässig in Verkehr bringt, muss:
-
-14
+16
 
 Fassung gemäss Ziff. I der V vom 7. Dez. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 7207).
 
@@ -500,6 +505,15 @@ Fassung gemäss Ziff. I der V vom 7. Dez. 2012, in Kraft seit 1. Jan. 2013 (AS 2
 
 Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
 
+2 Sie muss der zuständigen Vollzugsbehörde den Einsatz eines neuen Messmittels
+
+melden und ihr jederzeit Auskunft über die von ihr verwendeten Messmittel geben
+können.
+Art. 22
+
+Melde- und Informationspflicht
+
+Wer Messmittel gewerbsmässig in Verkehr bringt, muss:
 a.
 
 dem METAS spätestens zum Zeitpunkt des Inverkehrbringens seinen Namen,
@@ -511,12 +525,12 @@ die Verwenderin über die Pflichten nach Artikel 21 informieren.
 
 Art. 23
 
-Marktüberwachung15
+Marktüberwachung17
 
 1 Im Rahmen der Marktüberwachung kontrollieren die Vollzugsorgane, ob die nach
 
 den Verfahren nach dem 2. Kapitel 3. Abschnitt in Verkehr gebrachten und in Betrieb
-genommenen Messmittel den Vorschriften dieser Verordnung entsprechen.16
+genommenen Messmittel den Vorschriften dieser Verordnung entsprechen.18
 2 Die Marktüberwachung erfolgt in Form von Stichproben oder auf Grund begründe-
 
 ter Hinweise, dass ein Messmittel den Vorschriften nicht entspricht.
@@ -542,16 +556,22 @@ Nachschau
 
 Die Vollzugsorgane kontrollieren während der ganzen Verwendungsdauer des
 Messmittels in unregelmässigen Zeitabständen:
+a.
 
-15
-16
+17
+18
 
 8
 
-a.
-
 ob das Messmittel für den vorgesehenen Einsatz geeignet ist und ob dessen
 Verwendung gemäss den rechtlichen Vorschriften erfolgt;
+
+Fassung gemäss Ziff. I der V vom 7. Dez. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 7207).
+Fassung gemäss Ziff. I der V vom 7. Dez. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 7207).
+
+Messmittelverordnung
+
+941.210
 
 b.
 
@@ -563,14 +583,7 @@ c.
 ob die vorgeschriebenen Verfahren zur Erhaltung der Messbeständigkeit
 fristgemäss durchgeführt wurden.
 
-Fassung gemäss Ziff. I der V vom 7. Dez. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 7207).
-Fassung gemäss Ziff. I der V vom 7. Dez. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 7207).
-
-Messmittelverordnung
-
 Art. 26
-
-941.210
 
 Vollzugsorgane
 
@@ -585,10 +598,10 @@ sofern sie nach Bundesrecht zuständig sind.
 
 die Kontrollen nicht von den Kantonen wahrgenommen werden. Es kann für die
 Durchführung der einzelnen Kontrolltätigkeiten unter seiner Verantwortung dritte
-Stellen hinzuziehen.17
+Stellen hinzuziehen.19
 
-4. Kapitel: Massnahmen18
-Art. 2719
+4. Kapitel: Massnahmen20
+Art. 2721
 Art. 28
 
 Massnahmen
@@ -598,8 +611,14 @@ Massnahmen
 Vorschriften nicht entspricht, so informiert das METAS die für das Inverkehrbringen
 verantwortliche Person über das Ergebnis und gibt ihr Gelegenheit zur Stellungnahme. Hierauf ordnet das METAS geeignete Massnahmen an und räumt für deren
 Befolgung eine angemessene Frist ein. Es kann insbesondere das weitere Inverkehrbringen verbieten, den Rückruf, die Beschlagnahme oder die Einziehung verfügen
-sowie die von ihm getroffenen Massnahmen veröffentlichen.20
-2 Das METAS informiert:21
+sowie die von ihm getroffenen Massnahmen veröffentlichen.22
+2 Das METAS informiert:23
+
+19
+20
+21
+22
+23
 
 a.
 
@@ -609,16 +628,6 @@ b.
 
 die zuständigen Stellen der wichtigsten Handelspartner der Schweiz über
 Massnahmen, die das weitere Anbieten, das Inverkehrbringen, die Inbetriebnahme oder den Rückruf von in Verkehr gebrachten oder in Betrieb genommenen Messmitteln betreffen.
-
-3 Entspricht anlässlich der Nachschau ein Messmittel oder dessen Verwendung nicht
-
-den Vorschriften, so veranlasst das zuständige Vollzugsorgan zweckdienliche Massnahmen, um den rechtmässigen Zustand wieder herzustellen.
-
-17
-18
-19
-20
-21
 
 Fassung gemäss Ziff. I der V vom 7. Dez. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 7207).
 Fassung gemäss Ziff. I der V vom 7. Dez. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 7207).
@@ -633,11 +642,14 @@ Fassung gemäss Ziff. I der V vom 7. Dez. 2012, in Kraft seit 1. Jan. 2013 (AS 2
 
 Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
 
+3 Entspricht anlässlich der Nachschau ein Messmittel oder dessen Verwendung nicht
+
+den Vorschriften, so veranlasst das zuständige Vollzugsorgan zweckdienliche Massnahmen, um den rechtmässigen Zustand wieder herzustellen.
 4 Für die im Rahmen der Marktüberwachung und der Nachschau durchgeführten
 
 Kontrollen, bei denen sich herausstellt, dass ein Messmittel nicht den Vorschriften
 entspricht, werden Verstösse gemäss den Strafbestimmungen der Artikel 20–24
-MessG, der Artikel 23–30 THG und von Artikel 248 des Strafgesetzbuches22 sanktioniert. Die Kontrollbehörde erhebt eine Gebühr nach Zeitaufwand.23
+MessG, der Artikel 23–30 THG und von Artikel 248 des Strafgesetzbuches24 sanktioniert. Die Kontrollbehörde erhebt eine Gebühr nach Zeitaufwand.25
 Art. 29
 
 Vorgehen bei Beanstandung von Messergebnissen
@@ -646,35 +658,34 @@ Vorgehen bei Beanstandung von Messergebnissen
 
 hat die für die Prüfung der Messbeständigkeit zuständige Stelle nachzuprüfen, ob die
 Vorschriften eingehalten wurden. Die Kosten gehen zulasten der Partei, die im
-Unrecht ist.24
+Unrecht ist.26
 2 Die Nachprüfung beeinflusst die Frist für die Durchführung des Verfahrens zur
 
 Erhaltung der Messbeständigkeit nicht.
 
-5. Kapitel: Information25
-Art. 3026
+5. Kapitel: Information27
+Art. 3028
 Art. 31
 
 Information durch das METAS
 
 Das METAS sammelt Informationen über die Messmittelkategorien und Bauarten
 und informiert die zuständigen Stellen.
-Art. 3227
+Art. 3229
 
 6. Kapitel: Vollzugs- und Schlussbestimmungen
-Art. 3328
+Art. 3330
 
 Departement
 
 Das Eidgenössische Justiz- und Polizeidepartement regelt die spezifischen Anforderungen an das Inverkehrbringen und die Verwendung von Messmitteln.
-
-22
-23
 24
 25
 26
 27
 28
+29
+30
 
 10
 
@@ -692,17 +703,17 @@ Messmittelverordnung
 
 941.210
 
-Art. 34 und 3529
+Art. 34 und 3531
 Art. 36
 
 Aufhebung bisherigen Rechts
 
-Die Eichverordnung vom 17. Dezember 198430 wird aufgehoben.
+Die Eichverordnung vom 17. Dezember 198432 wird aufgehoben.
 Art. 37
 
 Übergangsbestimmungen
 
-Die auf Grund der Eichverordnung vom 17. Dezember 198431 erteilten Zulassungen
+Die auf Grund der Eichverordnung vom 17. Dezember 198433 erteilten Zulassungen
 behalten ihre Gültigkeit. Gestützt auf diese Zulassungen dürfen neue Messmittel noch
 während zehn Jahren in Verkehr gebracht und erstgeeicht werden.
 Art. 38
@@ -711,9 +722,9 @@ Inkrafttreten
 
 Diese Verordnung tritt am 30. Oktober 2006 in Kraft.
 
-29
-30
 31
+32
+33
 
 Aufgehoben durch Ziff. I der V vom 7. Dez. 2012, mit Wirkung seit 1. Jan. 2013
 (AS 2012 7207).
@@ -726,7 +737,7 @@ Aufgehoben durch Ziff. I der V vom 7. Dez. 2012, mit Wirkung seit 1. Jan. 2013
 
 Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
 
-Anhang 132
+Anhang 134
 (Art. 5 Abs. 1)
 
 Grundlegende Anforderungen an die Messmittel
@@ -752,7 +763,7 @@ Massverkörperung
 Messmittel, mit dem während seiner Benutzung ein oder mehrere bekannte Werte
 einer gegebenen Grösse permanent reproduziert oder bereitgestellt werden sollen.
 
-32
+34
 
 12
 
@@ -934,9 +945,7 @@ Grundlegende Vorschriften für die Bestimmung von Fehlern
 Die grundlegenden Anforderungen nach den Ziffern 1.1 und 1.2 sind für jede
 relevante Einflussgrösse zu überprüfen. Sofern in der entsprechenden messmittelspezifischen Verordnung nichts anderes bestimmt ist, gelten diese
 grundlegenden Anforderungen, wenn das Anlegen der Einflussgrösse und die
-Bestimmung ihrer Wirkung für jede einzelne Einflussgrösse gesondert
-erfolgen, wobei alle anderen Einflussgrössen relativ konstant auf ihren
-Referenzwert gehalten werden.
+Bestimmung ihrer Wirkung für jede einzelne Einflussgrösse gesondert erfolgen, wobei alle anderen Einflussgrössen relativ konstant auf ihren Referenzwert gehalten werden.
 Die messtechnische Prüfung ist während oder nach dem Anlegen der Einflussgrösse auszuführen, wobei der Zustand zu berücksichtigen ist, der dem
 üblichen Betriebszustand des Messmittels entspricht, bei dem die Wahrscheinlichkeit des Auftretens dieser Einflussgrösse besteht.
 
@@ -959,10 +968,9 @@ Wärme und konstanter Temperatur (keine Betauung) oder eine Prüfung
 bei feuchter Wärme und zyklischer Temperaturänderung (Betauung)
 durchgeführt werden.
 Die Prüfung bei feuchter Wärme und zyklischer Temperaturänderung ist
-dann geeignet, wenn die Betauung von Bedeutung ist oder das Eindringen von Dampf durch den Atmungseffekt beschleunigt wird. Unter
-Bedingungen, bei denen es auf eine betauungsfreie Feuchte ankommt,
-kann die Prüfung bei feuchter Wärme und konstanter Temperatur
-gewählt werden.
+dann geeignet, wenn die Betauung von Bedeutung ist oder das Eindringen von Dampf durch den Atmungseffekt beschleunigt wird. Unter Bedingungen, bei denen es auf eine betauungsfreie Feuchte ankommt, kann
+die Prüfung bei feuchter Wärme und konstanter Temperatur gewählt
+werden.
 
 Reproduzierbarkeit
 Die Bestimmung der identischen Messgrösse an unterschiedlichen Orten und
@@ -1006,18 +1014,18 @@ Ein Messmittel darf keine Merkmale aufweisen, die eine Benutzung in
 betrügerischer Absicht erleichtern, und die Möglichkeit der ungewollten
 Falschbedienung ist so gering wie möglich zu halten.
 
-7.2
-
-Ein Messmittel muss unter Berücksichtigung der praktischen Einsatzbedingungen für die beabsichtigte Benutzung geeignet sein und darf an die
-
 16
 
 Messmittelverordnung
 
 941.210
 
+7.2
+
+Ein Messmittel muss unter Berücksichtigung der praktischen Einsatzbedingungen für die beabsichtigte Benutzung geeignet sein und darf an die
 Benutzerinnen und Benutzer keine unangemessen hohen Ansprüche stellen
 um ein korrektes Messergebnis zu erhalten.
+
 7.3
 
 Bei Durchflüssen oder Strömen ausserhalb des zulässigen Bereichs darf der
@@ -1072,22 +1080,20 @@ sein.
 
 8.4
 
-Messdaten, Software, die für die messtechnischen Eigenschaften entscheidend ist, und messtechnisch wichtige Parameter, die gespeichert oder
-übertragen werden, sind ausreichend gegen versehentliche oder vorsätzliche
-Verfälschung zu schützen.
-
-8.5
-
-Bei den Sichtanzeigen von Messmitteln für die Messung von Versorgungsleistungen dürfen sich die Sichtanzeige der Gesamtliefermenge oder die
+Messdaten, Software, die für die messtechnischen Eigenschaften entscheidend ist, und messtechnisch wichtige Parameter, die gespeichert oder übertragen werden, sind ausreichend gegen versehentliche oder vorsätzliche Verfälschung zu schützen.
 17
 
 941.210
 
 Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
 
+8.5
+
+Bei den Sichtanzeigen von Messmitteln für die Messung von Versorgungsleistungen dürfen sich die Sichtanzeige der Gesamtliefermenge oder die
 Sichtanzeigen, aus denen die Gesamtliefermenge abgeleitet werden kann und
 die ganz oder teilweise als Grundlage für die Abrechnung dienen, während
 des Betriebs nicht zurücksetzen lassen.
+
 9
 
 Am Messmittel anzubringende bzw. ihm beizulegende Informationen
@@ -1133,19 +1139,19 @@ Messgeräten.
 Für Gruppen von identischen Messmitteln, die an ein und demselben Einsatzort verwendet werden, oder für Messmittel zur Messung von Versorgungsleistungen sind individuelle Bedienungsanleitungen nicht unbedingt
 erforderlich.
 
-9.5
-
-Sofern in den messmittelspezifischen Verordnungen nichts anderes festgelegt
-ist, beträgt der Teilstrichabstand für einen Messwert 110n, 210n oder 510n,
-
 18
 
 Messmittelverordnung
 
 941.210
 
+9.5
+
+Sofern in den messmittelspezifischen Verordnungen nichts anderes festgelegt
+ist, beträgt der Teilstrichabstand für einen Messwert 110n, 210n oder 510n,
 wobei n eine ganze Zahl oder Null ist. Die Masseinheit oder ihr Symbol wird
 in unmittelbarer Nähe des Zahlenwertes angezeigt.
+
 9.6
 
 Eine Massverkörperung wird mit einem Nennwert oder einer Skala und einer
@@ -1153,7 +1159,7 @@ Masseinheit markiert.
 
 9.7
 
-Die verwendeten Masseinheiten und ihre Symbole müssen den Bestimmungen der Einheitenverordnung vom 23. November 199433 genügen.
+Die verwendeten Masseinheiten und ihre Symbole müssen den Bestimmungen der Einheitenverordnung vom 23. November 199435 genügen.
 
 9.8
 
@@ -1204,12 +1210,10 @@ den zu entrichtenden Preis darstellt.
 
 Das Eidgenössische Justiz- und Polizeidepartement kann Ausnahmen von der
 Ausstattung mit einer Sichtanzeige nach Ziffer 10.5 vorsehen, wenn:
-a. die Funktion der Sichtanzeige auf andere Weise sichergestellt ist,
-namentlich wenn die Messergebnisse für die Konsumentinnen und
-Konsumenten in gleichwertiger Weise zugänglich sind; und
+a. die Funktion der Sichtanzeige auf andere Weise sichergestellt ist, namentlich wenn die Messergebnisse für die Konsumentinnen und Konsumenten in gleichwertiger Weise zugänglich sind; und
 b. nicht internationales Recht entgegensteht.
 
-33
+35
 
 SR 941.202
 
@@ -1233,8 +1237,7 @@ wird.
 
 11.2
 
-Darüber hinaus muss nach Abschluss der Messung auf Anfrage ein dauerhafter Nachweis des Messergebnisses und der zur Bestimmung eines
-bestimmten Geschäftsvorgangs erforderlichen Angaben zur Verfügung stehen.
+Darüber hinaus muss nach Abschluss der Messung auf Anfrage ein dauerhafter Nachweis des Messergebnisses und der zur Bestimmung eines bestimmten Geschäftsvorgangs erforderlichen Angaben zur Verfügung stehen.
 
 12
 
@@ -1251,7 +1254,6 @@ Anhang 2
 (Art. 11 Abs. 1 und 19 Abs. 2)
 
 Konformitätsbewertung von Messmitteln
-
 I. Konformitätsbewertungsverfahren
 Modul A
 Konformitätserklärung auf der Grundlage einer internen Fertigungskontrolle
@@ -1296,6 +1298,8 @@ Behörden bereitzuhalten ist. In ihr ist anzugeben, für welches Messmittelmodel
 Eine Kopie der Erklärung wird jedem Messmittel beigefügt, das in Verkehr
 gebracht wird. In den Fällen, in denen eine grosse Zahl von Messmitteln an
 ein und denselben Benutzer geliefert wird, kann diese Anforderung in der
+Weise ausgelegt werden, dass sie nicht für Einzelgeräte gilt, sondern für ein
+Los oder eine Sendung.
 
 21
 
@@ -1303,8 +1307,6 @@ ein und denselben Benutzer geliefert wird, kann diese Anforderung in der
 
 Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
 
-Weise ausgelegt werden, dass sie nicht für Einzelgeräte gilt, sondern für ein
-Los oder eine Sendung.
 Vertreterin der Herstellerin
 7
 
@@ -1312,8 +1314,7 @@ Die in den Ziffern 3 und 6 festgelegten Verpflichtungen der Herstellerin
 können in deren Auftrag und unter deren Verantwortung von ihrer in der
 Schweiz niedergelassenen Vertreterin erfüllt werden.
 Ist die Herstellerin nicht in der Schweiz niedergelassen und verfügt sie über
-keine Vertreterin in der Schweiz, so fallen die in den Ziffern 3 und 6
-genannten Verpflichtungen der Importeurin oder jeder anderen Person zu, die
+keine Vertreterin in der Schweiz, so fallen die in den Ziffern 3 und 6 genannten Verpflichtungen der Importeurin oder jeder anderen Person zu, die
 das Messmittel auf dem Schweizer Markt in Verkehr bringt.
 
 Modul A1
@@ -1355,13 +1356,13 @@ von dieser festgelegten angemessenen Abständen Produktprüfungen durch
 oder lässt diese durchführen, um die Qualität der internen Produktprüfungen
 zu überprüfen, wobei sie unter anderem der technischen Komplexität der
 Messmittel und der Produktionsmenge Rechnung trägt. Eine von der Konformitätsbewertungsstelle vor dem Inverkehrbringen entnommene geeignete
+Probe der Endprodukte wird untersucht; ferner werden geeignete Prüfungen
+nach den in Artikel 7 genannten einschlägigen Dokumenten oder gleichwertige Prüfungen durchgeführt, um die Konformität des Messmittels mit
 
 Messmittelverordnung
 
 941.210
 
-Probe der Endprodukte wird untersucht; ferner werden geeignete Prüfungen
-nach den in Artikel 7 genannten einschlägigen Dokumenten oder gleichwertige Prüfungen durchgeführt, um die Konformität des Messmittels mit
 den entsprechenden Anforderungen dieser Verordnung zu prüfen. In Ermangelung eines einschlägigen Dokuments entscheidet die Konformitätsbewertungsstelle darüber, welche Prüfungen durchgeführt werden.
 Entspricht eine erhebliche Zahl der als Probe entnommenen Messmittel nicht
 einem annehmbaren Qualitätsniveau, so trifft die Konformitätsbewertungsstelle die erforderlichen Massnahmen.
@@ -1401,25 +1402,30 @@ Die Bauartprüfung ist der Teil eines Konformitätsbewertungsverfahrens, bei
 dem eine Konformitätsbewertungsstelle den technischen Entwurf eines
 Messmittels prüft und sicherstellt und bestätigt, dass der technische Entwurf
 den entsprechenden Anforderungen dieser Verordnung, die für das Messmittel gelten, entspricht.
-23
-
-941.210
-
-Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
 
 2
 
 Bauartprüfungen können in einer der folgenden Formen durchgeführt werden.
 Die Konformitätsbewertungsstelle entscheidet über die entsprechende Form
 der Prüfung und die erforderlichen Muster:
-a. Prüfung eines für die betreffende Produktion repräsentativen Musters
+23
+
+941.210
+
+Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
+
+a.
+
+Prüfung eines für die betreffende Produktion repräsentativen Musters
 des vollständigen Messmittels;
-b. Prüfung von für die betreffende Produktion repräsentativen Mustern
+Prüfung von für die betreffende Produktion repräsentativen Mustern
 einer oder mehrerer wesentlicher Teile des Messmittels, ergänzt durch
-die Bewertung der Angemessenheit des technischen Entwurfs der
-anderen Teile des Messmittels anhand einer Prüfung der in Ziffer 3
-genannten technischen Unterlagen und zusätzlicher Nachweise;
-c. Bewertung der Angemessenheit des technischen Entwurfs des Messmittels anhand einer Prüfung der in Ziffer 3 genannten technischen Unterlagen und zusätzlicher Nachweise, ohne Prüfung eines Musters.
+die Bewertung der Angemessenheit des technischen Entwurfs der anderen Teile des Messmittels anhand einer Prüfung der in Ziffer 3 genannten technischen Unterlagen und zusätzlicher Nachweise;
+Bewertung der Angemessenheit des technischen Entwurfs des Messmittels anhand einer Prüfung der in Ziffer 3 genannten technischen Unterlagen und zusätzlicher Nachweise, ohne Prüfung eines Musters.
+
+b.
+
+c.
 
 3
 
@@ -1436,10 +1442,8 @@ und die Funktionsweise des Messmittels ab;
 – die zusätzlichen Nachweise für die Angemessenheit des technischen
 Entwurfs der Teile des Messmittels, für die keine Muster erforderlich
 sind. Diese zusätzlichen Nachweise enthalten einen Verweis auf sämtliche einschlägigen Dokumente, die zugrunde gelegt wurden, insbesondere wenn die in Artikel 7 genannten einschlägigen Dokumente nicht
-vollständig angewandt wurden, und schliessen gegebenenfalls die
-Ergebnisse von Prüfungen ein, die in geeigneten Laboratorien der
-Herstellerin oder in ihrem Auftrag und unter ihrer Verantwortung in
-einem anderen Prüflaboratorium durchgeführt wurden.
+vollständig angewandt wurden, und schliessen gegebenenfalls die Ergebnisse von Prüfungen ein, die in geeigneten Laboratorien der Herstellerin oder in ihrem Auftrag und unter ihrer Verantwortung in einem
+anderen Prüflaboratorium durchgeführt wurden.
 
 4
 
@@ -1448,30 +1452,27 @@ Die Konformitätsbewertungsstelle hat folgende Aufgaben:
 In Bezug auf die Muster:
 4.1
 
-24
-
 Die Konformitätsbewertungsstelle prüft die technischen Unterlagen, überprüft, ob die Muster in Übereinstimmung mit diesen Unterlagen hergestellt
-wurden, und stellt fest, welche Bauteile nach den Bestimmungen der in
-Artikel 7 genannten einschlägigen Dokumente und welche nicht danach
-entworfen wurden.
-
-Messmittelverordnung
-
-941.210
+wurden, und stellt fest, welche Bauteile nach den Bestimmungen der in Artikel 7 genannten einschlägigen Dokumente und welche nicht danach entworfen wurden.
 
 4.2
 
 Sie führt die entsprechenden Untersuchungen und erforderlichen Prüfungen
 durch oder lässt sie durchführen, um festzustellen, ob die Lösungen in den
+
+24
+
+Messmittelverordnung
+
+941.210
+
 einschlägigen Dokumenten nach Artikel 7 richtig angewandt wurden, sofern
 die Herstellerin sich dafür entschieden hat, diese anzuwenden.
-
 4.3
 
 Sie führt die entsprechenden Untersuchungen und erforderlichen Prüfungen
 durch oder lässt sie durchführen, um festzustellen, ob die von der Herstellerin
-gewählten Lösungen die grundlegenden Anforderungen der Verordnung
-erfüllen, sofern die in den in Artikel 7 genannten einschlägigen Dokumenten
+gewählten Lösungen die grundlegenden Anforderungen der Verordnung erfüllen, sofern die in den in Artikel 7 genannten einschlägigen Dokumenten
 aufgeführten Lösungen nicht angewandt wurden.
 
 4.4
@@ -1514,6 +1515,9 @@ anzugeben:
 – die messtechnischen Merkmale des Baumusters des Messmittels;
 – die zur Sicherstellung der Unversehrtheit des Messmittels (Plombierung,
 Identifizierung der Software usw.) notwendigen Massnahmen;
+– sonstige Angaben, die zur Identifizierung des Messmittels und zur
+Sichtkontrolle in Bezug auf seine äussere Übereinstimmung mit dem
+Baumuster erforderlich sind;
 
 25
 
@@ -1523,14 +1527,10 @@ Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
 
 –
 
-sonstige Angaben, die zur Identifizierung des Messmittels und zur
-Sichtkontrolle in Bezug auf seine äussere Übereinstimmung mit dem
-Baumuster erforderlich sind;
 gegebenenfalls sonstige spezifische Angaben, die zur Überprüfung der
 Merkmale der hergestellten Messmittel erforderlich sind;
 im Falle eines Teilgeräts alle erforderlichen Informationen zur Sicherstellung der Kompatibilität mit anderen Teilgeräten oder Messmitteln.
 
-–
 –
 
 Das Zertifikat ist zehn Jahre ab seinem Ausstellungsdatum gültig und kann
@@ -1570,22 +1570,23 @@ keine Vertreterin in der Schweiz, so fällt die Verpflichtung, die technischen
 Unterlagen auf Verlangen zur Verfügung zu stellen, der von der Herstellerin
 bezeichneten Person zu.
 
-26
-
-Messmittelverordnung
-
-941.210
-
 Modul C
 Erklärung der Konformität mit der Bauart auf der Grundlage einer internen
 Fertigungskontrolle
 1
 
+26
+
 Die Erklärung der Konformität mit der Bauart auf der Grundlage einer
-internen Fertigungskontrolle ist der Teil eines Konformitätsbewertungsverfahrens, bei dem die Herstellerin die in diesem Modul festgelegten Verpflichtungen erfüllt sowie sicherstellt und erklärt, dass die betreffenden
+internen Fertigungskontrolle ist der Teil eines Konformitätsbewertungsver-
+
+Messmittelverordnung
+
+941.210
+
+fahrens, bei dem die Herstellerin die in diesem Modul festgelegten Verpflichtungen erfüllt sowie sicherstellt und erklärt, dass die betreffenden
 Messmittel der im Bauartprüfzertifikat beschriebenen Bauart entsprechen und
 die entsprechenden Anforderungen dieser Verordnung erfüllen.
-
 Herstellung
 2
 
@@ -1619,12 +1620,6 @@ Ist die Herstellerin nicht in der Schweiz niedergelassen und verfügt sie über
 keine Vertreterin in der Schweiz, so fällt die in Ziffer 4 genannte Verpflichtung der Importeurin oder jeder anderen Person zu, die das Messmittel auf
 dem Schweizer Markt in Verkehr bringt.
 
-27
-
-941.210
-
-Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
-
 Modul C1
 Erklärung der Konformität mit der Bauart auf der Grundlage einer internen
 Fertigungskontrolle, ergänzt durch Produktprüfungen durch eine Konformitätsbewertungsstelle
@@ -1632,44 +1627,41 @@ Fertigungskontrolle, ergänzt durch Produktprüfungen durch eine Konformitätsbe
 
 Die Erklärung der Konformität mit der Bauart auf der Grundlage einer
 internen Fertigungskontrolle, ergänzt durch Produktprüfungen durch eine
+27
+
+941.210
+
+Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
+
 Konformitätsbewertungsstelle, ist der Teil eines Konformitätsbewertungsverfahrens, bei dem die Herstellerin die in diesem Modul festgelegten Verpflichtungen erfüllt sowie sicherstellt und erklärt, dass die betreffenden
 Messmittel der im Bauartprüfzertifikat beschriebenen Bauart entsprechen und
 die entsprechenden Anforderungen dieser Verordnung erfüllen.
-
 Herstellung
 2
 
 Die Herstellerin trifft alle erforderlichen Massnahmen, um die Konformität
 der hergestellten Messmittel mit der im Bauartprüfzertifikat beschriebenen
-Bauart und mit den entsprechenden Anforderungen dieser Verordnung
-sicherzustellen.
+Bauart und mit den entsprechenden Anforderungen dieser Verordnung sicherzustellen.
 
 Stichprobenartige Produktprüfungen
 3
 
 Eine von der Herstellerin gewählte Konformitätsbewertungsstelle führt in den
-von dieser festgelegten angemessenen Abständen stichprobenartige Produktprüfungen durch oder lässt diese durchführen, um die Qualität der
-internen Produktprüfungen zu überprüfen, wobei sie unter anderem der
-technischen Komplexität der Messmittel und der Produktionsmenge Rechnung trägt. Eine von der Konformitätsbewertungsstelle vor dem Inverkehrbringen entnommene geeignete Probe der Endprodukte wird untersucht;
-ferner werden geeignete Prüfungen nach den in Artikel 7 genannten einschlägigen Dokumenten oder gleichwertige Prüfungen durchgeführt, um die
-Konformität des Messmittels mit der im Bauartprüfzertifikat beschriebenen
-Bauart und mit den entsprechenden Anforderungen der Verordnung zu prüfen. In Ermangelung eines einschlägigen Dokuments entscheidet die Konformitätsbewertungsstelle darüber, welche Prüfungen durchgeführt werden.
+von dieser festgelegten angemessenen Abständen stichprobenartige Produktprüfungen durch oder lässt diese durchführen, um die Qualität der internen Produktprüfungen zu überprüfen, wobei sie unter anderem der technischen Komplexität der Messmittel und der Produktionsmenge Rechnung
+trägt. Eine von der Konformitätsbewertungsstelle vor dem Inverkehrbringen
+entnommene geeignete Probe der Endprodukte wird untersucht; ferner werden geeignete Prüfungen nach den in Artikel 7 genannten einschlägigen
+Dokumenten oder gleichwertige Prüfungen durchgeführt, um die Konformität
+des Messmittels mit der im Bauartprüfzertifikat beschriebenen Bauart und mit
+den entsprechenden Anforderungen der Verordnung zu prüfen. In Ermangelung eines einschlägigen Dokuments entscheidet die Konformitätsbewertungsstelle darüber, welche Prüfungen durchgeführt werden.
 Entspricht eine erhebliche Zahl der als Probe entnommenen Messmittel nicht
 einem annehmbaren Qualitätsniveau, so trifft die Konformitätsbewertungsstelle die erforderlichen Massnahmen.
 
 Kennzeichen
 4
 
-28
-
-Die Herstellerin bringt an jedem Messmittel, das mit der im Bauartprüfzertifikat beschriebenen Bauart übereinstimmt und die entsprechenden
-Anforderungen dieser Verordnung erfüllt, das Konformitätskennzeichen, das
+Die Herstellerin bringt an jedem Messmittel, das mit der im Bauartprüfzertifikat beschriebenen Bauart übereinstimmt und die entsprechenden Anforderungen dieser Verordnung erfüllt, das Konformitätskennzeichen, das
 zusätzliche Metrologie-Kennzeichen sowie – unter der Verantwortung der in
 Ziffer 3 genannten Konformitätsbewertungsstelle – deren Kennnummer an.
-
-Messmittelverordnung
-
-941.210
 
 Schriftliche Konformitätserklärung
 5
@@ -1680,9 +1672,15 @@ Behörden bereitzuhalten ist. In ihr ist anzugeben, für welches Messmittelmodel
 Eine Kopie der Erklärung wird jedem Messmittel beigefügt, das in Verkehr
 gebracht wird. In den Fällen, in denen eine grosse Zahl von Messmitteln an
 ein und denselben Benutzer geliefert wird, kann diese Anforderung in der
+
+28
+
+Messmittelverordnung
+
+941.210
+
 Weise ausgelegt werden, dass sie nicht für Einzelgeräte gilt, sondern für ein
 Los oder eine Sendung.
-
 Vertreterin der Herstellerin
 6
 
@@ -1704,8 +1702,7 @@ Herstellung
 2
 
 Die Herstellerin unterhält ein anerkanntes Qualitätsmanagementsystem für
-die Herstellung, Endabnahme und Prüfung der betreffenden Messmittel
-gemäss Ziffer 3 und unterliegt der Überwachung gemäss Ziffer 4.
+die Herstellung, Endabnahme und Prüfung der betreffenden Messmittel gemäss Ziffer 3 und unterliegt der Überwachung gemäss Ziffer 4.
 
 Qualitätsmanagementsystem
 3.1
@@ -1715,16 +1712,7 @@ die Bewertung ihres Qualitätsmanagementsystems.
 Das Gesuch muss Folgendes enthalten:
 – alle einschlägigen Angaben über die vorgesehene Messmittelkategorie;
 – die Unterlagen über das Qualitätsmanagementsystem;
-
-29
-
-941.210
-
-Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
-
-–
-
-die technischen Unterlagen über die zugelassene Bauart und eine Kopie
+– die technischen Unterlagen über die zugelassene Bauart und eine Kopie
 des Bauartprüfzertifikats.
 
 3.2
@@ -1734,7 +1722,13 @@ der im Bauartprüfzertifikat beschriebenen Bauart und mit den entsprechenden
 Anforderungen dieser Verordnung gewährleisten.
 Alle von der Herstellerin berücksichtigten Grundlagen, Anforderungen und
 Vorschriften sind systematisch und ordnungsgemäss in Form schriftlicher
-Grundsätze, Verfahren und Anweisungen zusammenzustellen. Diese Unterlagen über das Qualitätsmanagementsystem müssen eine einheitliche Auslegung der Qualitätssicherungsprogramme, -pläne, -handbücher und -berichte
+Grundsätze, Verfahren und Anweisungen zusammenzustellen. Diese Unterlagen über das Qualitätsmanagementsystem müssen eine einheitliche Aus29
+
+941.210
+
+Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
+
+legung der Qualitätssicherungsprogramme, -pläne, -handbücher und -berichte
 ermöglichen.
 Die Unterlagen müssen insbesondere eine angemessene Beschreibung folgender Punkte enthalten:
 – Qualitätsziele sowie organisatorischer Aufbau, Zuständigkeiten und
@@ -1746,7 +1740,6 @@ Kalibrierdaten, Berichte über die Qualifikation der in diesem Bereich
 beschäftigten Mitarbeiterinnen und Mitarbeiter;
 – Mittel, mit denen die Verwirklichung der angestrebten Qualität und die
 Wirksamkeit des Qualitätsmanagementsystems überwacht werden können.
-
 3.3
 
 Die Konformitätsbewertungsstelle bewertet das Qualitätsmanagementsystem,
@@ -1764,16 +1757,10 @@ und eine Begründung der Entscheidung.
 
 3.4
 
-30
-
 Die Herstellerin verpflichtet sich, die Verpflichtungen aus dem Qualitätsmanagementsystem in seiner anerkannten Form zu erfüllen und dafür zu
 sorgen, dass es stets sachgemäss und effizient funktioniert.
 
-Messmittelverordnung
-
 3.5
-
-941.210
 
 Die Herstellerin unterrichtet die Konformitätsbewertungsstelle, die das
 Qualitätsmanagementsystem anerkannt hat, über alle geplanten Änderungen
@@ -1784,6 +1771,12 @@ entscheidet, ob das geänderte Qualitätsmanagementsystem noch den in Ziffer
 erforderlich ist.
 Sie teilt ihre Entscheidung der Herstellerin mit. Die Mitteilung enthält die
 Ergebnisse der Prüfung und eine Begründung der Entscheidung.
+
+30
+
+Messmittelverordnung
+
+941.210
 
 Überwachung unter der Verantwortlichkeit der Konformitätsbewertungsstelle
 4.1
@@ -1823,24 +1816,28 @@ Schriftliche Konformitätserklärung
 Für jedes Messmittelmodell wird eine Konformitätserklärung ausgestellt, die
 zehn Jahre lang nach Herstellung des letzten Messmittels für die zuständigen
 Behörden bereitzuhalten ist. In ihr ist anzugeben, für welches Messmittelmodell sie ausgestellt wurde.
-31
-
-941.210
-
-Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
-
 Eine Kopie der Erklärung wird jedem Messmittel beigefügt, das in Verkehr
 gebracht wird. In den Fällen, in denen eine grosse Zahl von Messmitteln an
 ein und denselben Benutzer geliefert wird, kann diese Anforderung in der
 Weise ausgelegt werden, dass sie nicht für Einzelgeräte gilt, sondern für ein
 Los oder eine Sendung.
+
 7
 
 Die Herstellerin hält zehn Jahre lang nach Herstellung des letzten Messmittels
 folgende Unterlagen für die zuständigen Behörden zur Verfügung:
 – die Unterlagen gemäss Ziffer 3.1 zweites Lemma;
 – die Änderung gemäss Ziffer 3.5;
-– die Entscheidungen und Berichte der Konformitätsbewertungsstelle
+
+31
+
+941.210
+
+Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
+
+–
+
+die Entscheidungen und Berichte der Konformitätsbewertungsstelle
 gemäss den Ziffern 3.5, 4.3 und 4.4.
 
 8
@@ -1861,9 +1858,7 @@ für die Produktion
 1
 
 Die Konformitätserklärung auf der Grundlage der Qualitätssicherung für die
-Produktion ist das Konformitätsbewertungsverfahren, bei dem die Herstellerin die in diesem Modul festgelegten Verpflichtungen erfüllt sowie
-sicherstellt und erklärt, dass die betreffenden Messmittel die entsprechenden
-Anforderungen dieser Verordnung erfüllen.
+Produktion ist das Konformitätsbewertungsverfahren, bei dem die Herstellerin die in diesem Modul festgelegten Verpflichtungen erfüllt sowie sicherstellt und erklärt, dass die betreffenden Messmittel die entsprechenden Anforderungen dieser Verordnung erfüllen.
 
 Technische Unterlagen
 2
@@ -1877,18 +1872,11 @@ dies für die Bewertung relevant ist, decken sie den Entwurf und die Funktionswe
 
 Die Herstellerin hält die technischen Unterlagen zehn Jahre lang nach Herstellung des letzten Messmittels für die zuständigen Behörden bereit.
 
-32
-
-Messmittelverordnung
-
-941.210
-
 Herstellung
 4
 
 Die Herstellerin unterhält ein anerkanntes Qualitätsmanagementsystem für
-die Herstellung, Endabnahme und Prüfung der betreffenden Messmittel
-gemäss Ziffer 5 und unterliegt der Überwachung gemäss Ziffer 6.
+die Herstellung, Endabnahme und Prüfung der betreffenden Messmittel gemäss Ziffer 5 und unterliegt der Überwachung gemäss Ziffer 6.
 
 Qualitätsmanagementsystem
 5.1
@@ -1898,9 +1886,17 @@ die Bewertung ihres Qualitätsmanagementsystems.
 Das Gesuch muss Folgendes enthalten:
 – alle einschlägigen Angaben über die vorgesehene Messmittelkategorie;
 – die Unterlagen über das Qualitätsmanagementsystem;
-– die technischen Unterlagen gemäss Ziffer 2.
 
+32
+
+Messmittelverordnung
+
+–
 5.2
+
+941.210
+
+die technischen Unterlagen gemäss Ziffer 2.
 
 Das Qualitätsmanagementsystem muss die Übereinstimmung der Messmittel
 mit den entsprechenden Anforderungen dieser Verordnung gewährleisten.
@@ -1930,18 +1926,12 @@ der schweizerischen Norm zur Umsetzung der einschlägigen harmonisierten
 Norm angewandt werden, wird ab dem Zeitpunkt der Veröffentlichung der
 Fundstellen von der Konformität mit diesen Anforderungen ausgegangen.
 Das Auditteam muss über Erfahrungen mit Qualitätsmanagementsystemen
-und über angemessene Erfahrungen im betreffenden messtechnischen
-Bereich und mit der betreffenden Gerätetechnologie sowie über Kenntnisse
-33
-
-941.210
-
-Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
-
-der anwendbaren Anforderungen dieser Verordnung verfügen. Das Bewertungsverfahren umfasst auch eine Vor-Ort-Begutachtung des Herstellerwerks.
+und über angemessene Erfahrungen im betreffenden messtechnischen Bereich und mit der betreffenden Gerätetechnologie sowie über Kenntnisse der
+anwendbaren Anforderungen dieser Verordnung verfügen. Das Bewertungsverfahren umfasst auch eine Vor-Ort-Begutachtung des Herstellerwerks.
 Die Entscheidung über die Bewertung des Qualitätsmanagementsystems wird
 der Herstellerin mitgeteilt. Die Mitteilung enthält die Ergebnisse der Prüfung
 und eine Begründung der Entscheidung.
+
 5.4
 
 Die Herstellerin verpflichtet sich, die Verpflichtungen aus dem Qualitätsmanagementsystem in seiner anerkannten Form zu erfüllen und dafür zu sorgen, dass es stets sachgemäss und effizient funktioniert.
@@ -1951,13 +1941,18 @@ Die Herstellerin verpflichtet sich, die Verpflichtungen aus dem Qualitätsmanage
 Die Herstellerin unterrichtet die Konformitätsbewertungsstelle, die das
 Qualitätsmanagementsystem anerkannt hat, über alle geplanten Änderungen
 des Qualitätsmanagementsystems.
+33
+
+941.210
+
+Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
+
 Die Konformitätsbewertungsstelle prüft die geplanten Änderungen und
 entscheidet, ob das geänderte Qualitätsmanagementsystem noch den in Ziffer
 5.2 genannten Anforderungen entspricht oder ob eine erneute Bewertung
 erforderlich ist.
 Sie teilt ihre Entscheidung der Herstellerin mit. Die Mitteilung enthält die
 Ergebnisse der Prüfung und eine Begründung der Entscheidung.
-
 Überwachung unter der Verantwortlichkeit der Konformitätsbewertungsstelle
 6.1
 
@@ -1983,12 +1978,6 @@ Darüber hinaus kann die Konformitätsbewertungsstelle der Herstellerin
 unangemeldete Besuche abstatten. Während dieser Besuche kann die Konformitätsbewertungsstelle erforderlichenfalls Produktprüfungen zur Kontrolle des ordnungsgemässen Funktionierens des Qualitätsmanagementsystems durchführen oder durchführen lassen. Sie übergibt der Herstellerin einen
 Bericht über den Besuch und im Falle einer Prüfung einen Prüfbericht.
 
-34
-
-Messmittelverordnung
-
-941.210
-
 Kennzeichen
 7
 
@@ -2004,9 +1993,15 @@ Behörden bereitzuhalten ist. In ihr ist anzugeben, für welches Messmittelmodel
 Eine Kopie der Erklärung wird jedem Messmittel beigefügt, das in Verkehr
 gebracht wird. In den Fällen, in denen eine grosse Zahl von Messmitteln an
 ein und denselben Benutzer geliefert wird, kann diese Anforderung in der
+
+34
+
+Messmittelverordnung
+
+941.210
+
 Weise ausgelegt werden, dass sie nicht für Einzelgeräte gilt, sondern für ein
 Los oder eine Sendung.
-
 9
 
 Die Herstellerin hält zehn Jahre lang nach Herstellung des letzten Messmittels
@@ -2036,11 +2031,6 @@ Die Konformitätserklärung auf der Grundlage der Qualitätssicherung für das
 Produkt ist der Teil eines Konformitätsbewertungsverfahrens, bei dem die
 Herstellerin die in diesem Modul festgelegten Verpflichtungen erfüllt sowie
 sicherstellt und erklärt, dass die betreffenden Messmittel der im Bauartprüfzertifikat beschriebenen Bauart entsprechen und die entsprechenden Anforderungen dieser Verordnung erfüllen.
-35
-
-941.210
-
-Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
 
 Herstellung
 2
@@ -2058,8 +2048,12 @@ Das Gesuch muss Folgendes enthalten:
 – die Unterlagen über das Qualitätsmanagementsystem;
 – die technischen Unterlagen über die zugelassene Bauart und eine Kopie
 des Bauartprüfzertifikats.
+35
 
+941.210
 3.2
+
+Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
 
 Das Qualitätsmanagementsystem muss die Konformität der Messmittel mit
 der im Bauartprüfzertifikat beschriebenen Bauart und mit den entsprechenden
@@ -2088,20 +2082,12 @@ der schweizerischen Norm zur Umsetzung der einschlägigen harmonisierten
 Norm angewandt werden, wird ab dem Zeitpunkt der Veröffentlichung der
 Fundstellen von der Konformität mit diesen Anforderungen ausgegangen.
 Das Auditteam muss über Erfahrungen mit Qualitätsmanagementsystemen
-und über angemessene Erfahrungen im betreffenden messtechnischen
-Bereich und mit der betreffenden Gerätetechnologie sowie über Kenntnisse
-der anwendbaren Anforderungen dieser Verordnung verfügen. Das Bewer-
-
-36
-
-Messmittelverordnung
-
-941.210
-
-tungsverfahren umfasst auch eine Vor-Ort-Begutachtung des Herstellerwerks.
+und über angemessene Erfahrungen im betreffenden messtechnischen Bereich und mit der betreffenden Gerätetechnologie sowie über Kenntnisse der
+anwendbaren Anforderungen dieser Verordnung verfügen. Das Bewertungsverfahren umfasst auch eine Vor-Ort-Begutachtung des Herstellerwerks.
 Die Entscheidung über die Bewertung des Qualitätsmanagementsystems wird
 der Herstellerin mitgeteilt. Die Mitteilung enthält die Ergebnisse der Prüfung
 und eine Begründung der Entscheidung.
+
 3.4
 
 Die Herstellerin verpflichtet sich, die Verpflichtungen aus dem Qualitätsmanagementsystem in seiner anerkannten Form zu erfüllen und dafür zu sorgen, dass es stets sachgemäss und effizient funktioniert.
@@ -2112,11 +2098,18 @@ Die Herstellerin unterrichtet die Konformitätsbewertungsstelle, die das
 Qualitätsmanagementsystem anerkannt hat, über alle geplanten Änderungen
 des Qualitätsmanagementsystems.
 Die Konformitätsbewertungsstelle prüft die geplanten Änderungen und
-entscheidet, ob das geänderte Qualitätsmanagementsystem noch den in Ziffer 3.2 genannten Anforderungen entspricht oder ob eine erneute Bewertung
+entscheidet, ob das geänderte Qualitätsmanagementsystem noch den in Zif-
+
+36
+
+Messmittelverordnung
+
+941.210
+
+fer 3.2 genannten Anforderungen entspricht oder ob eine erneute Bewertung
 erforderlich ist.
 Sie teilt ihre Entscheidung der Herstellerin mit. Die Mitteilung enthält die
 Ergebnisse der Prüfung und eine Begründung der Entscheidung.
-
 Überwachung unter der Verantwortlichkeit der Konformitätsbewertungsstelle
 4.1
 
@@ -2146,16 +2139,10 @@ ordnungsgemässen Funktionierens des Qualitätsmanagementsystems durchführen od
 Kennzeichen
 5
 
-Die Herstellerin bringt an jedem Messmittel, das mit der im Bauartprüfzertifikat beschriebenen Bauart übereinstimmt und die entsprechenden
-37
-
-941.210
-
-Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
-
-Anforderungen dieser Verordnung erfüllt, das Konformitätskennzeichen, das
+Die Herstellerin bringt an jedem Messmittel, das mit der im Bauartprüfzertifikat beschriebenen Bauart übereinstimmt und die entsprechenden Anforderungen dieser Verordnung erfüllt, das Konformitätskennzeichen, das
 zusätzliche Metrologie-Kennzeichen sowie – unter der Verantwortung der in
 Ziffer 3.1 genannten Konformitätsbewertungsstelle – deren Kennnummer an.
+
 Schriftliche Konformitätserklärung
 6
 
@@ -2167,6 +2154,11 @@ gebracht wird. In den Fällen, in denen eine grosse Zahl von Messmitteln an
 ein und denselben Benutzer geliefert wird, kann diese Anforderung in der
 Weise ausgelegt werden, dass sie nicht für Einzelgeräte gilt, sondern für ein
 Los oder eine Sendung.
+37
+
+941.210
+
+Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
 
 7
 
@@ -2202,17 +2194,11 @@ und erklärt, dass die betreffenden Messmittel die entsprechenden Anforderungen 
 Technische Unterlagen
 2
 
-38
-
 Die Herstellerin erstellt die in Ziffer II beschriebenen technischen Unterlagen.
 Die Unterlagen müssen die Bewertung der Konformität des Messmittels mit
-
-Messmittelverordnung
-
-941.210
-
 den entsprechenden Anforderungen dieser Verordnung ermöglichen. Soweit
 dies für die Bewertung relevant ist, decken sie die Entwicklung, die Herstellung und die Funktionsweise des Messmittels ab.
+
 3
 
 Die Herstellerin hält die technischen Unterlagen zehn Jahre lang nach Herstellung des letzten Messmittels für die zuständigen Behörden bereit.
@@ -2221,19 +2207,24 @@ Herstellung
 4
 
 Die Herstellerin unterhält ein anerkanntes Qualitätsmanagementsystem für
-die Herstellung, Endabnahme und Prüfung der betreffenden Messmittel
-gemäss Ziffer 5 und unterliegt der Überwachung gemäss Ziffer 6.
+die Herstellung, Endabnahme und Prüfung der betreffenden Messmittel gemäss Ziffer 5 und unterliegt der Überwachung gemäss Ziffer 6.
 
 Qualitätsmanagementsystem
 5.1
 
+38
+
 Die Herstellerin beantragt bei einer Konformitätsbewertungsstelle ihrer Wahl
 die Bewertung ihres Qualitätsmanagementsystems.
+
+Messmittelverordnung
+
+941.210
+
 Das Gesuch muss Folgendes enthalten:
 – alle einschlägigen Angaben über die vorgesehene Messmittelkategorie;
 – die Unterlagen über das Qualitätsmanagementsystem;
 – die technischen Unterlagen gemäss Ziffer 2.
-
 5.2
 
 Das Qualitätsmanagementsystem muss die Konformität der Messmittel mit
@@ -2261,20 +2252,13 @@ Qualitätsmanagementsystemen, für die die entsprechenden Bestimmungen
 der schweizerischen Norm zur Umsetzung der einschlägigen harmonisierten
 Norm angewandt werden, wird ab dem Zeitpunkt der Veröffentlichung der
 Fundstellen von der Konformität mit diesen Anforderungen ausgegangen.
-
-39
-
-941.210
-
-Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
-
 Das Auditteam muss über Erfahrungen mit Qualitätsmanagementsystemen
-und über angemessene Erfahrungen im betreffenden messtechnischen
-Bereich und mit der betreffenden Gerätetechnologie sowie über Kenntnisse
-der anwendbaren Anforderungen dieser Verordnung verfügen. Das Bewertungsverfahren umfasst auch eine Vor-Ort-Begutachtung des Herstellerwerks.
+und über angemessene Erfahrungen im betreffenden messtechnischen Bereich und mit der betreffenden Gerätetechnologie sowie über Kenntnisse der
+anwendbaren Anforderungen dieser Verordnung verfügen. Das Bewertungsverfahren umfasst auch eine Vor-Ort-Begutachtung des Herstellerwerks.
 Die Entscheidung über die Bewertung des Qualitätsmanagementsystems wird
 der Herstellerin mitgeteilt. Die Mitteilung enthält die Ergebnisse der Prüfung
 und eine Begründung der Entscheidung.
+
 5.4
 
 Die Herstellerin verpflichtet sich, die Verpflichtungen aus dem Qualitätsmanagementsystem in seiner anerkannten Form zu erfüllen und dafür zu sorgen, dass es stets sachgemäss und effizient funktioniert.
@@ -2284,12 +2268,18 @@ Die Herstellerin verpflichtet sich, die Verpflichtungen aus dem Qualitätsmanage
 Die Herstellerin unterrichtet die Konformitätsbewertungsstelle, die das
 Qualitätsmanagementsystem anerkannt hat, über alle geplanten Änderungen
 des Qualitätsmanagementsystems.
+
+39
+
+941.210
+
+Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
+
 Die Konformitätsbewertungsstelle prüft die geplanten Änderungen und
 entscheidet, ob das geänderte Qualitätsmanagementsystem noch den in Ziffer 5.2 genannten Anforderungen entspricht oder ob eine erneute Bewertung
 erforderlich ist.
 Sie teilt ihre Entscheidung der Herstellerin mit. Die Mitteilung enthält die
 Ergebnisse der Prüfung und eine Begründung der Entscheidung.
-
 Überwachung unter der Verantwortlichkeit der Konformitätsbewertungsstelle
 6.1
 
@@ -2315,16 +2305,9 @@ sicherzustellen, dass die Herstellerin das Qualitätsmanagementsystem aufrechter
 
 Darüber hinaus kann die Konformitätsbewertungsstelle der Herstellerin
 unangemeldete Besuche abstatten. Während dieser Besuche kann die Konformitätsbewertungsstelle erforderlichenfalls Prüfungen zur Kontrolle des
-ordnungsgemässen Funktionierens des Qualitätsmanagementsystems durch-
-
-40
-
-Messmittelverordnung
-
-941.210
-
-führen oder durchführen lassen. Sie übergibt der Herstellerin einen Bericht
+ordnungsgemässen Funktionierens des Qualitätsmanagementsystems durchführen oder durchführen lassen. Sie übergibt der Herstellerin einen Bericht
 über den Besuch und im Falle einer Prüfung einen Prüfbericht.
+
 Kennzeichen
 7
 
@@ -2340,9 +2323,15 @@ Behörden bereitzuhalten ist. In ihr ist anzugeben, für welches Messmittelmodel
 Eine Kopie der Erklärung wird jedem Messmittel beigefügt, das in Verkehr
 gebracht wird. In den Fällen, in denen eine grosse Zahl von Messmitteln an
 ein und denselben Benutzer geliefert wird, kann diese Anforderung in der
+
+40
+
+Messmittelverordnung
+
+941.210
+
 Weise ausgelegt werden, dass sie nicht für Einzelgeräte gilt, sondern für ein
 Los oder eine Sendung.
-
 9
 
 Die Herstellerin hält zehn Jahre lang nach Herstellung des letzten Messmittels
@@ -2355,9 +2344,7 @@ gemäss den Ziffern 5.5, 6.3 und 6.4.
 10
 
 Jede Konformitätsbewertungsstelle stellt dem Vertragsstaat, der sie bezeichnet hat, regelmässig die Liste von erteilten und verweigerten Anerkennungen
-für Qualitätsmanagementsysteme zur Verfügung und unterrichtet den
-Vertragsstaat, der sie bezeichnet hat, unverzüglich über den Widerruf einer
-Anerkennung für ein Qualitätsmanagementsystem.
+für Qualitätsmanagementsysteme zur Verfügung und unterrichtet den Vertragsstaat, der sie bezeichnet hat, unverzüglich über den Widerruf einer Anerkennung für ein Qualitätsmanagementsystem.
 
 Vertreterin der Herstellerin
 11
@@ -2375,15 +2362,9 @@ Die Erklärung der Konformität mit der Bauart auf der Grundlage einer
 Prüfung der Produkte ist der Teil eines Konformitätsbewertungsverfahrens,
 bei dem die Herstellerin die in diesem Modul festgelegten Verpflichtungen
 erfüllt sowie sicherstellt und erklärt, dass die dem Verfahren gemäss Ziffer 3
-41
-
-941.210
-
-Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
-
 unterzogenen Messmittel der im Bauartprüfzertifikat beschriebenen Bauart
-entsprechen und die entsprechenden Anforderungen dieser Verordnung
-erfüllen.
+entsprechen und die entsprechenden Anforderungen dieser Verordnung erfüllen.
+
 Herstellung
 2
 
@@ -2398,10 +2379,16 @@ Eine von der Herstellerin gewählte Konformitätsbewertungsstelle führt die
 entsprechenden Untersuchungen und erforderlichen Prüfungen durch oder
 lässt sie durchführen, um die Konformität der Messmittel mit der im Bauartprüfzertifikat beschriebenen Bauart und den entsprechenden Anforderungen
 dieser Verordnung zu prüfen.
+
+41
+
+941.210
+
+Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
+
 Die Untersuchungen und Prüfungen zur Kontrolle der Konformität mit den
 messtechnischen Anforderungen werden nach Wahl der Herstellerin entweder auf der Grundlage der Kontrolle und Erprobung jedes einzelnen Messmittels gemäss Ziffer 4 oder auf der Grundlage einer statistischen Kontrolle
 gemäss Ziffer 5 durchgeführt.
-
 4
 
 Kontrolle der Konformität mit den messtechnischen Anforderungen durch
@@ -2409,9 +2396,7 @@ Untersuchung und Prüfung jedes einzelnen Messmittels
 
 4.1
 
-Alle Messmittel werden einzeln untersucht und dabei entsprechenden
-Untersuchungen und Prüfungen, wie sie in den in Artikel 7 genannten einschlägigen Dokumenten oder gleichwertigen Prüfungen unterzogen, um ihre
-Konformität mit den entsprechenden Anforderungen dieser Verordnung zu
+Alle Messmittel werden einzeln untersucht und dabei entsprechenden Untersuchungen und Prüfungen, wie sie in den in Artikel 7 genannten einschlägigen Dokumenten oder gleichwertigen Prüfungen unterzogen, um ihre Konformität mit den entsprechenden Anforderungen dieser Verordnung zu
 überprüfen. In Ermangelung eines einschlägigen Dokuments entscheidet die
 Konformitätsbewertungsstelle darüber, welche Prüfungen durchgeführt werden.
 
@@ -2433,20 +2418,13 @@ legt ihre Produkte in einheitlichen Losen zur Prüfung vor.
 5.2
 
 Jedem Los wird gemäss Ziffer 5.3 eine beliebige Probe entnommen. Alle
-Messmittel der Probe werden einzeln geprüft und dabei angemessenen Prü-
-
-42
-
-Messmittelverordnung
-
-941.210
-
-fungen nach den in Artikel 7 genannten einschlägigen Dokumenten oder
+Messmittel der Probe werden einzeln geprüft und dabei angemessenen Prüfungen nach den in Artikel 7 genannten einschlägigen Dokumenten oder
 gleichwertigen Prüfungen unterzogen, um ihre Konformität mit den für sie
 geltenden messtechnischen Anforderungen zu überprüfen und zu entscheiden,
 ob das Los angenommen oder abgelehnt werden soll. In Ermangelung eines
 einschlägigen Dokuments entscheidet die Konformitätsbewertungsstelle
 darüber, welche Prüfungen durchgeführt werden.
+
 5.3
 
 Bei dem statistischen Verfahren sind folgende Punkte zu berücksichtigen:
@@ -2455,7 +2433,13 @@ Die statistische Kontrolle erfolgt auf der Grundlage von Funktionsmerkmalen. Der
 als 1 %;
 – ein Qualitätsgrenzniveau entsprechend einer Annahmewahrscheinlichkeit von 5 % und einer Nichtübereinstimmungsquote von mehr als 7 %.
 
+42
+
+Messmittelverordnung
+
 5.4
+
+941.210
 
 Wird ein Los angenommen, so gelten alle Messmittel des Loses als zugelassen, mit Ausnahme derjenigen mit negativem Prüfergebnis.
 Die Konformitätsbewertungsstelle stellt auf der Grundlage der Untersuchungen und Prüfungen ein Konformitätszertifikat aus und bringt an jedem zugelassenen Messmittel ihre Kennnummer an oder lässt diese unter ihrer Verantwortung anbringen.
@@ -2487,14 +2471,9 @@ gebracht wird. In den Fällen, in denen eine grosse Zahl von Messmitteln an
 ein und denselben Benutzer geliefert wird, kann diese Anforderung in der
 Weise ausgelegt werden, dass sie nicht für Einzelgeräte gilt, sondern für ein
 Los oder eine Sendung.
-43
-
-941.210
-
-Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
-
 Wenn die in Ziffer 3 genannte Konformitätsbewertungsstelle ihre Zustimmung gibt, bringt die Herstellerin unter der Verantwortung dieser Stelle auch
 deren Kennnummer auf den Messmitteln an.
+
 8
 
 Wenn die Konformitätsbewertungsstelle ihre Zustimmung gibt, kann die
@@ -2508,6 +2487,12 @@ Mit Ausnahme der in den Ziffern 2 und 5.1 festgelegten Verpflichtungen
 können die Verpflichtungen der Herstellerin in deren Auftrag und unter deren
 Verantwortung von ihrer in der Schweiz niedergelassenen Vertreterin erfüllt
 werden.
+
+43
+
+941.210
+
+Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
 
 Modul F1
 Konformitätserklärung auf der Grundlage einer Prüfung der Produkte
@@ -2545,16 +2530,9 @@ Eine von der Herstellerin gewählte Konformitätsbewertungsstelle führt die
 entsprechenden Untersuchungen und erforderlichen Prüfungen durch oder
 lässt sie durchführen, um die Konformität der Messmittel mit den entsprechenden Anforderungen dieser Verordnung zu prüfen.
 Die Untersuchungen und Prüfungen zur Kontrolle der Konformität mit den
-messtechnischen Anforderungen werden nach Wahl der Herstellerin entwe-
-
-44
-
-Messmittelverordnung
-
-941.210
-
-der auf der Grundlage der Kontrolle und Erprobung jedes einzelnen Messmittels gemäss Ziffer 6 oder auf der Grundlage einer statistischen Kontrolle
+messtechnischen Anforderungen werden nach Wahl der Herstellerin entweder auf der Grundlage der Kontrolle und Erprobung jedes einzelnen Messmittels gemäss Ziffer 6 oder auf der Grundlage einer statistischen Kontrolle
 gemäss Ziffer 7 durchgeführt.
+
 6
 
 Kontrolle der Konformität mit den messtechnischen Anforderungen durch
@@ -2562,18 +2540,23 @@ Untersuchung und Prüfung jedes einzelnen Messmittels
 
 6.1
 
-Alle Messmittel werden einzeln untersucht und dabei entsprechenden
-Untersuchungen und Prüfungen, wie sie in den in Artikel 7 genannten einschlägigen Dokumenten oder gleichwertigen Prüfungen unterzogen, um ihre
-Konformität mit den entsprechenden Anforderungen dieser Verordnung zu
+Alle Messmittel werden einzeln untersucht und dabei entsprechenden Untersuchungen und Prüfungen, wie sie in den in Artikel 7 genannten einschlägigen Dokumenten oder gleichwertigen Prüfungen unterzogen, um ihre Konformität mit den entsprechenden Anforderungen dieser Verordnung zu
 überprüfen. In Ermangelung eines einschlägigen Dokuments entscheidet die
 Konformitätsbewertungsstelle darüber, welche Prüfungen durchgeführt werden.
 
 6.2
 
-Die Konformitätsbewertungsstelle stellt auf der Grundlage der Untersuchungen und Prüfungen ein Konformitätszertifikat aus und bringt an jedem zugelassenen Messmittel ihre Kennnummer an oder lässt diese unter ihrer Verantwortung anbringen.
+Die Konformitätsbewertungsstelle stellt auf der Grundlage der Untersuchungen und Prüfungen ein Konformitätszertifikat aus und bringt an jedem zuge-
+
+44
+
+Messmittelverordnung
+
+941.210
+
+lassenen Messmittel ihre Kennnummer an oder lässt diese unter ihrer Verantwortung anbringen.
 Die Herstellerin hält die Konformitätszertifikate zehn Jahre lang nach Zertifizierung des Messmittels für eventuelle Prüfungen durch die zuständigen
 Behörden zur Verfügung.
-
 7
 
 Statistische Kontrolle der Konformität mit den messtechnischen Anforderungen
@@ -2604,22 +2587,22 @@ als 1 %;
 7.4
 
 Wird ein Los angenommen, so gelten alle Messmittel des Loses als zugelassen, mit Ausnahme derjenigen mit negativem Prüfergebnis.
-
-45
-
-941.210
-
-Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
-
 Die Konformitätsbewertungsstelle stellt auf der Grundlage der Untersuchungen und Prüfungen ein Konformitätszertifikat aus und bringt an jedem zugelassenen Messmittel ihre Kennnummer an oder lässt diese unter ihrer Verantwortung anbringen.
 Die Herstellerin hält die Konformitätszertifikate zehn Jahre lang nach Zertifizierung des Messmittels für eventuelle Prüfungen durch die zuständigen
 Behörden zur Verfügung.
+
 7.5
 
 Wird ein Los abgelehnt, so trifft die Konformitätsbewertungsstelle geeignete
 Massnahmen, um zu verhindern, dass das Los in Verkehr gebracht wird. Bei
 gehäufter Ablehnung von Losen kann die Konformitätsbewertungsstelle die
 statistische Kontrolle aussetzen und geeignete Massnahmen treffen.
+
+45
+
+941.210
+
+Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
 
 Kennzeichen
 8
@@ -2650,16 +2633,10 @@ Messmitteln anbringen.
 Vertreterin der Herstellerin
 11
 
-46
-
 Mit Ausnahme der in den Ziffern 4 und 7.1 festgelegten Verpflichtungen
 können die Verpflichtungen der Herstellerin in deren Auftrag und unter deren
 Verantwortung von ihrer in der Schweiz niedergelassenen Vertreterin erfüllt
 werden.
-
-Messmittelverordnung
-
-941.210
 
 Modul G
 Konformitätserklärung auf der Grundlage einer Einzelprüfung
@@ -2673,15 +2650,21 @@ die dem Verfahren gemäss Ziffer 4 unterzogenen Messmittel die entsprechenden An
 Technische Unterlagen
 2
 
+46
+
 Die Herstellerin erstellt die in Ziffer II beschriebenen technischen Unterlagen
 und stellt sie der in Ziffer 4 genannten Konformitätsbewertungsstelle zur
 Verfügung. Die Unterlagen müssen die Bewertung der Konformität des
-Messmittels mit den entsprechenden Anforderungen dieser Verordnung
-ermöglichen und soweit dies für die Bewertung relevant ist, die Entwicklung,
+Messmittels mit den entsprechenden Anforderungen dieser Verordnung er-
+
+Messmittelverordnung
+
+941.210
+
+möglichen und soweit dies für die Bewertung relevant ist, die Entwicklung,
 die Herstellung und die Funktionsweise des Messmittels abdecken.
 Die Herstellerin hält die technischen Unterlagen zehn Jahre lang für die
 zuständigen Behörden bereit.
-
 Herstellung
 3
 
@@ -2693,11 +2676,9 @@ Kontrolle
 4
 
 Eine von der Herstellerin gewählte Konformitätsbewertungsstelle führt die
-entsprechenden Untersuchungen und Prüfungen nach den in Artikel 7
-genannten einschlägigen Dokumenten oder gleichwertige Prüfungen durch
-oder lässt sie durchführen, um festzustellen, ob das Messmittel die entsprechenden Anforderungen dieser Verordnung erfüllt. In Ermangelung eines
-einschlägigen Dokuments entscheidet die Konformitätsbewertungsstelle
-darüber, welche Prüfungen durchgeführt werden.
+entsprechenden Untersuchungen und Prüfungen nach den in Artikel 7 genannten einschlägigen Dokumenten oder gleichwertige Prüfungen durch oder
+lässt sie durchführen, um festzustellen, ob das Messmittel die entsprechenden
+Anforderungen dieser Verordnung erfüllt. In Ermangelung eines einschlägigen Dokuments entscheidet die Konformitätsbewertungsstelle darüber, welche Prüfungen durchgeführt werden.
 Die Konformitätsbewertungsstelle stellt auf der Grundlage der Untersuchungen und Prüfungen ein Konformitätszertifikat aus und bringt an dem
 zugelassenen Messmittel ihre Kennnummer an oder lässt diese unter ihrer
 Verantwortung anbringen.
@@ -2709,11 +2690,6 @@ Kennzeichen
 
 Die Herstellerin bringt an jedem Messmittel, das die entsprechenden Anforderungen dieser Verordnung erfüllt, das Konformitätskennzeichen, das zusätzliche Metrologie-Kennzeichen sowie – unter der Verantwortung der in
 Ziffer 4 genannten Konformitätsbewertungsstelle – deren Kennnummer an.
-47
-
-941.210
-
-Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
 
 Schriftliche Konformitätserklärung
 6
@@ -2729,14 +2705,19 @@ Die in den Ziffern 2 und 4 festgelegten Verpflichtungen der Herstellerin
 können in deren Auftrag und unter deren Verantwortung von ihrer in der
 Schweiz niedergelassenen Vertreterin erfüllt werden.
 
+47
+
+941.210
+
+Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
+
 Modul H
 Konformitätserklärung auf der Grundlage einer umfassenden
 Qualitätssicherung
 1
 
 Die Konformitätserklärung auf der Grundlage einer umfassenden Qualitätssicherung ist das Konformitätsbewertungsverfahren, bei dem die Herstellerin
-die in diesem Modul festgelegten Verpflichtungen erfüllt sowie sicherstellt und erklärt, dass die betreffenden Messmittel die entsprechenden
-Anforderungen dieser Verordnung erfüllen.
+die in diesem Modul festgelegten Verpflichtungen erfüllt sowie sicherstellt und erklärt, dass die betreffenden Messmittel die entsprechenden Anforderungen dieser Verordnung erfüllen.
 
 Herstellung
 2
@@ -2764,15 +2745,18 @@ Grundsätze, Verfahren und Anweisungen zusammenzustellen. Diese Unterlagen über
 ermöglichen.
 Sie müssen insbesondere eine angemessene Beschreibung folgender Punkte
 enthalten:
+– Qualitätsziele sowie organisatorischer Aufbau, Zuständigkeiten und
+Befugnisse der Geschäftsleitung in Bezug auf die Produktqualität;
+– technische Entwurfsspezifikationen, einschliesslich der anzuwendenden Normen, sowie – wenn die in Artikel 7 genannten einschlägigen
+Dokumenten nicht vollständig angewandt werden – die Mittel, mit denen
+gewährleistet werden soll, dass die für die Messmittel geltenden grundlegenden Anforderungen dieser Verordnung erfüllt werden;
+– Techniken zur Lenkung und Verifizierung der Entwicklung sowie Verfahren und systematische Massnahmen, die bei der Entwicklung der zur
+betreffenden Messmittelkategorie gehörenden Messmittel angewandt
+werden;
 
 48
 
 Messmittelverordnung
-
-–
-–
-
-–
 
 –
 –
@@ -2783,14 +2767,6 @@ Messmittelverordnung
 
 941.210
 
-Qualitätsziele sowie organisatorischer Aufbau, Zuständigkeiten und
-Befugnisse der Geschäftsleitung in Bezug auf die Produktqualität;
-technische Entwurfsspezifikationen, einschliesslich der anzuwendenden Normen, sowie – wenn die in Artikel 7 genannten einschlägigen
-Dokumenten nicht vollständig angewandt werden – die Mittel, mit denen
-gewährleistet werden soll, dass die für die Messmittel geltenden grundlegenden Anforderungen dieser Verordnung erfüllt werden;
-Techniken zur Lenkung und Verifizierung der Entwicklung sowie Verfahren und systematische Massnahmen, die bei der Entwicklung der zur
-betreffenden Messmittelkategorie gehörenden Messmittel angewandt
-werden;
 entsprechende Fertigungs-, Qualitätslenkungs- und Qualitätssicherungstechniken sowie Verfahren und andere systematische Massnahmen, die angewandt werden;
 vor, während und nach der Herstellung durchgeführte Untersuchungen
 und Prüfungen unter Angabe ihrer Häufigkeit;
@@ -2822,24 +2798,24 @@ Die Herstellerin verpflichtet sich, die Verpflichtungen aus dem Qualitätsmanage
 Die Herstellerin unterrichtet die Konformitätsbewertungsstelle, die das
 Qualitätsmanagementsystem anerkannt hat, über alle geplanten Änderungen
 des Qualitätsmanagementsystems.
-
-49
-
-941.210
-
-Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
-
 Die Konformitätsbewertungsstelle prüft die geplanten Änderungen und
 entscheidet, ob das geänderte Qualitätsmanagementsystem noch den in Ziffer
 3.2 genannten Anforderungen entspricht oder ob eine erneute Bewertung
 erforderlich ist.
 Sie teilt ihre Entscheidung der Herstellerin mit. Die Mitteilung enthält die
 Ergebnisse der Prüfung und eine Begründung der Entscheidung.
+
 Überwachung unter der Verantwortlichkeit der Konformitätsbewertungsstelle
 4.1
 
 Die Überwachung soll gewährleisten, dass die Herstellerin die Verpflichtungen aus dem anerkannten Qualitätsmanagementsystem vorschriftsmässig
 erfüllt.
+
+49
+
+941.210
+
+Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
 
 4.2
 
@@ -2873,31 +2849,33 @@ Ziffer 3.1 genannten Konformitätsbewertungsstelle – deren Kennnummer an.
 Schriftliche Konformitätserklärung
 6
 
-50
-
 Für jedes Messmittelmodell wird eine Konformitätserklärung ausgestellt, die
 zehn Jahre nach Herstellung des letzten Messmittels für die zuständigen
 Behörden bereitzuhalten ist. In ihr ist anzugeben, für welches Messmittelmodell sie ausgestellt wurde.
-
-Messmittelverordnung
-
-941.210
-
 Eine Kopie der Erklärung wird jedem Messmittel beigefügt, das in Verkehr
 gebracht wird. In den Fällen, in denen eine grosse Zahl von Messmitteln an
 ein und denselben Benutzer geliefert wird, kann diese Anforderung in der
 Weise ausgelegt werden, dass sie nicht für Einzelgeräte gilt, sondern für ein
 Los oder eine Sendung.
+
 7
+
+50
 
 Die Herstellerin hält zehn Jahre lang nach Herstellung des letzten Messmittels
 folgende Unterlagen für die zuständigen Behörden zur Verfügung:
 – die Unterlagen über das Qualitätsmanagementsystem gemäss Ziffer 3.1
 zweites Lemma;
 – die Änderung gemäss Ziffer 3.5;
-– die Entscheidungen und Berichte der Konformitätsbewertungsstelle gemäss den Ziffern 3.5, 4.3 und 4.4.
 
+Messmittelverordnung
+
+–
 8
+
+941.210
+
+die Entscheidungen und Berichte der Konformitätsbewertungsstelle gemäss den Ziffern 3.5, 4.3 und 4.4.
 
 Jede Konformitätsbewertungsstelle stellt dem Vertragsstaat, der sie bezeichnet hat, regelmässig die Liste von erteilten und verweigerten Anerkennungen
 für Qualitätsmanagementsysteme zur Verfügung und unterrichtet den Vertragsstaat, der sie bezeichnet hat, unverzüglich über jeden Widerruf einer
@@ -2933,17 +2911,8 @@ Qualitätsmanagementsystem
 Die Herstellerin beantragt bei einer Konformitätsbewertungsstelle ihrer Wahl
 die Bewertung ihres Qualitätsmanagementsystems.
 Das Gesuch muss Folgendes enthalten:
-51
-
-941.210
-
-Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
-
-–
-–
-
-alle einschlägigen Angaben über die vorgesehene Messmittelkategorie;
-die Unterlagen über das Qualitätsmanagementsystem.
+– alle einschlägigen Angaben über die vorgesehene Messmittelkategorie;
+– die Unterlagen über das Qualitätsmanagementsystem.
 
 3.2
 
@@ -2951,7 +2920,15 @@ Das Qualitätsmanagementsystem muss die Konformität der Messmittel mit
 den entsprechenden Anforderungen dieser Verordnung gewährleisten.
 Alle von der Herstellerin berücksichtigten Grundlagen, Anforderungen und
 Vorschriften sind systematisch und ordnungsgemäss in Form schriftlicher
-Grundsätze, Verfahren und Anweisungen zusammenzustellen. Diese Unterlagen über das Qualitätsmanagementsystem müssen eine einheitliche Auslegung der Qualitätssicherungsprogramme, -pläne, -handbücher und -berichte
+Grundsätze, Verfahren und Anweisungen zusammenzustellen. Diese Unterlagen über das Qualitätsmanagementsystem müssen eine einheitliche Aus-
+
+51
+
+941.210
+
+Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
+
+legung der Qualitätssicherungsprogramme, -pläne, -handbücher und -berichte
 ermöglichen.
 Sie müssen insbesondere eine angemessene Beschreibung folgender Punkte
 enthalten:
@@ -2972,7 +2949,6 @@ Kalibrierdaten, Berichte über die Qualifikation der in diesem Bereich
 beschäftigten Mitarbeiterinnen und Mitarbeiter;
 – Mittel, mit denen die Erreichung der geforderten Entwurfs- und Produktqualität sowie die Wirksamkeit des Qualitätsmanagementsystems
 überwacht werden.
-
 3.3
 
 Die Konformitätsbewertungsstelle bewertet das Qualitätsmanagementsystem,
@@ -2983,24 +2959,23 @@ Norm angewandt werden, wird ab dem Zeitpunkt der Veröffentlichung der
 Fundstellen von der Konformität mit diesen Anforderungen ausgegangen.
 Das Auditteam muss über Erfahrungen mit Qualitätsmanagementsystemen
 und über angemessene Erfahrungen im betreffenden messtechnischen Bereich und mit der betreffenden Gerätetechnologie sowie über Kenntnisse der
-anwendbaren Anforderungen dieser Verordnung verfügen. Das Bewer-
-
-52
-
-Messmittelverordnung
-
-941.210
-
-tungsverfahren umfasst auch eine Vor-Ort-Begutachtung des Herstellerwerks.
+anwendbaren Anforderungen dieser Verordnung verfügen. Das Bewertungsverfahren umfasst auch eine Vor-Ort-Begutachtung des Herstellerwerks.
 Die Entscheidung über die Bewertung des Qualitätsmanagementsystems wird
 der Herstellerin mitgeteilt. Die Mitteilung enthält die Ergebnisse der Prüfung
 und eine Begründung der Entscheidung.
+
 3.4
+
+52
 
 Die Herstellerin verpflichtet sich, die Verpflichtungen aus dem Qualitätsmanagementsystem in seiner anerkannten Form zu erfüllen und dafür zu
 sorgen, dass es stets sachgemäss und effizient funktioniert.
 
+Messmittelverordnung
+
 3.5
+
+941.210
 
 Die Herstellerin unterrichtet die Konformitätsbewertungsstelle, die das
 Qualitätsmanagementsystem anerkannt hat, über alle geplanten Änderungen
@@ -3036,25 +3011,24 @@ Konformitätsbewertungsstelle eingereicht worden ist;
 müssen die Bewertung der Konformität des Messmittels mit den entsprechenden Anforderungen dieser Verordnung ermöglichen. Soweit dies für
 die Bewertung relevant ist, decken sie den Entwurf und die Funktionsweise des Messmittels ab;
 – die zusätzlichen Nachweise für die Angemessenheit des technischen
-Entwurfs. Diese Nachweise enthalten einen Verweis auf sämtliche
-Dokumente, die zugrunde gelegt wurden, insbesondere wenn die in Artikel 7 genannten einschlägigen Dokumente nicht vollständig angewandt
+Entwurfs. Diese Nachweise enthalten einen Verweis auf sämtliche Dokumente, die zugrunde gelegt wurden, insbesondere wenn die in Artikel
+7 genannten einschlägigen Dokumente nicht vollständig angewandt
 wurden, und schliessen gegebenenfalls die Ergebnisse von Prüfungen
-ein, die in geeigneten Laboratorien der Herstellerin oder in ihrem Auf53
-
-941.210
-
-Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
-
-trag und unter ihrer Verantwortung in einem anderen Prüflaboratorium
+ein, die in geeigneten Laboratorien der Herstellerin oder in ihrem Auftrag und unter ihrer Verantwortung in einem anderen Prüflaboratorium
 durchgeführt wurden.
+
 4.3
 
 Die Konformitätsbewertungsstelle prüft das Gesuch und stellt der Herstellerin
 ein Entwurfsprüfzertifikat aus, wenn der Entwurf die für das Messmittel
 geltenden Vorschriften dieser Verordnung erfüllt. Das Zertifikat enthält
-Name und Adresse der Herstellerin, Ergebnisse der Prüfung, etwaige
-Bedingungen hinsichtlich ihrer Gültigkeit und die für die Identifizierung des
+Name und Adresse der Herstellerin, Ergebnisse der Prüfung, etwaige Bedingungen hinsichtlich ihrer Gültigkeit und die für die Identifizierung des
 anerkannten Messmittels erforderlichen Angaben.
+53
+
+941.210
+
+Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
 
 4.3.1
 
@@ -3089,27 +3063,27 @@ Konformitätsbewertungsstelle eine ausführliche Begründung ihrer Entscheidung 
 
 4.4
 
-54
-
 Die Herstellerin unterrichtet die Konformitätsbewertungsstelle, die das
 Entwurfsprüfzertifikat ausgestellt hat, über alle Änderungen an dem zugelassenen Entwurf. Änderungen am zugelassenen Entwurf bedürfen einer zusätzlichen Zulassung durch die Konformitätsbewertungsstelle, die das Entwurfsprüfzertifikat ausgestellt hat, soweit diese Änderungen die Konformität
 mit den grundlegenden Anforderungen dieser Verordnung, den Bedingungen
 für die Gültigkeit des Zertifikats oder den vorgeschriebenen Bedingungen für
-
-Messmittelverordnung
-
-941.210
-
 die Verwendung des Messmittels beeinträchtigen können. Diese zusätzliche
 Zulassung wird in Form einer Ergänzung des ursprünglichen Entwurfsprüfzertifikats erteilt.
+
 4.5
 
 Jede Konformitätsbewertungsstelle stellt dem Vertragsstaat, der sie bezeichnet hat, regelmässig folgende Unterlagen zur Verfügung:
 – ausgestellte Entwurfprüfzertifikate und dazugehörige Anhänge;
 – Ergänzungen und Änderungen früherer Zertifikate.
+
+54
+
+Messmittelverordnung
+
+941.210
+
 Jede Konformitätsbewertungsstelle unterrichtet den Vertragsstaat, der sie
 bezeichnet hat, unverzüglich über jeden Widerruf eines Entwurfsprüfzertifikats.
-
 4.6
 
 Die Herstellerin oder ihre in der Schweiz niedergelassene Vertreterin bewahrt
@@ -3145,18 +3119,18 @@ Darüber hinaus kann die Konformitätsbewertungsstelle der Herstellerin
 unangemeldete Besuche abstatten. Während dieser Besuche kann die Konformitätsbewertungsstelle erforderlichenfalls Prüfungen zur Kontrolle des
 ordnungsgemässen Funktionierens des Qualitätsmanagementsystems durchführen oder durchführen lassen. Sie übergibt der Herstellerin einen Bericht
 über den Besuch und im Falle einer Prüfung einen Prüfbericht.
+
+Kennzeichen
+6
+
+Die Herstellerin bringt an jedem Messmittel, das die entsprechenden Anforderungen dieser Verordnung erfüllt, das Konformitätskennzeichen, das zusätzliche Metrologie-Kennzeichen sowie – unter der Verantwortung der in
+Ziffer 3.1 genannten Konformitätsbewertungsstelle – deren Kennnummer an.
+
 55
 
 941.210
 
 Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
-
-Kennzeichen
-6
-
-Die Herstellerin bringt an jedem Messmittel, das die entsprechenden Anforderungen dieser Verordnung erfüllt, das Konformitätskennzeichen, das
-zusätzliche Metrologie-Kennzeichen sowie – unter der Verantwortung der in
-Ziffer 3.1 genannten Konformitätsbewertungsstelle – deren Kennnummer an.
 
 Schriftliche Konformitätserklärung
 7
@@ -3189,8 +3163,7 @@ II. Technische Unterlagen für die Konformitätsbewertung
 1
 
 Die technischen Unterlagen müssen Konstruktion, Herstellungs- und Funktionsweise des Messmittels ersichtlich machen und die Bewertung seiner
-Konformität mit den entsprechenden Anforderungen dieser Verordnung
-ermöglichen.
+Konformität mit den entsprechenden Anforderungen dieser Verordnung ermöglichen.
 
 2
 
@@ -3200,12 +3173,6 @@ sichergestellt ist:
 – die Reproduzierbarkeit der messtechnischen Leistungen der hergestellten Messmittel, wenn diese mit angemessenen, hierfür vorgesehenen
 Mitteln ordnungsgemäss eingestellt sind; und
 – die Integrität des Messmittels.
-
-56
-
-Messmittelverordnung
-
-941.210
 
 3
 
@@ -3219,6 +3186,12 @@ eine allgemeine Beschreibung des Messmittels;
 
 Entwürfe, Fertigungszeichnungen und -pläne von Bauteilen, Baugruppen,
 Schaltkreisen usw.;
+
+56
+
+Messmittelverordnung
+
+941.210
 
 3.3
 
@@ -3251,12 +3224,9 @@ die Ergebnisse von Konstruktionsberechnungen, Prüfungen usw.;
 
 3.9
 
-erforderlichenfalls geeignete Prüfergebnisse, mit denen der Nachweis
-erbracht wird, dass das Baumuster und/oder die Messmittel:
+erforderlichenfalls geeignete Prüfergebnisse, mit denen der Nachweis erbracht wird, dass das Baumuster und/oder die Messmittel:
 a. unter den angegebenen Nennbetriebsbedingungen und unter vorgegebenen umgebungsbedingten Störungen die Anforderungen dieser Verordnung erfüllen;
-b. den Spezifikationen für die Beständigkeit von Gas-, Wasser- und
-Wärmezählern sowie von Messanlagen für Flüssigkeiten ausser Wasser
-genügen.
+b. den Spezifikationen für die Beständigkeit von Gas-, Wasser- und Wärmezählern sowie von Messanlagen für Flüssigkeiten ausser Wasser genügen.
 
 3.10
 
@@ -3415,8 +3385,7 @@ müssen deutlich sichtbar und leicht zugänglich sein.
 2.2
 
 Es ist untersagt, auf einem Messmittel Kennzeichen anzubringen, die auf
-Grund ihrer Bedeutung oder Form mit den vorgeschriebenen Konformitätskennzeichen verwechselt werden oder ihre Sichtbarkeit und Lesbarkeit
-beeinträchtigen und somit zur Irreführung Dritter führen können.
+Grund ihrer Bedeutung oder Form mit den vorgeschriebenen Konformitätskennzeichen verwechselt werden oder ihre Sichtbarkeit und Lesbarkeit beeinträchtigen und somit zur Irreführung Dritter führen können.
 
 60
 
@@ -3466,16 +3435,14 @@ und eine begrenzte Zulassung erteilen.
 in der Regel für eine begrenzte Versuchsdauer erteilt.
 1.1.5.2 Die Gesuchstellerin muss den Standort begrenzt zugelassener Messmittel
 dem METAS und der zuständigen kantonalen Behörde bekannt geben. Das
-METAS kann auf Kosten der Gesuchstellerin zusätzlich Nachprüfungen
-anordnen.
+METAS kann auf Kosten der Gesuchstellerin zusätzlich Nachprüfungen anordnen.
 1.1.5.3 Eine begrenzte Zulassung gibt keinen Anspruch auf eine ordentliche Zulassung. Wird diese verweigert, müssen die Messmittel aus dem Verkehr gezogen werden. Die Gesuchstellerin hat die Verwenderin über diese Auflage zu
 orientieren.
 1.1.6
 
 Entspricht der technische Entwurf den für das Messmittel massgebenden
 rechtlichen Bestimmungen für die Messmittelkategorie, so stellt das METAS
-der Gesuchstellerin ein Zulassungszertifikat aus. Es legt darin etwaige
-Bedingungen oder Einschränkungen hinsichtlich seiner Gültigkeit oder wenn
+der Gesuchstellerin ein Zulassungszertifikat aus. Es legt darin etwaige Bedingungen oder Einschränkungen hinsichtlich seiner Gültigkeit oder wenn
 nötig die Anforderungen für den Einsatz des Messmittels fest. Alle einschlägigen Teile der technischen Unterlagen werden dem Zulassungszertifikat
 beigefügt und in einer Kopie vom METAS aufbewahrt.
 
@@ -3509,10 +3476,8 @@ Das METAS entscheidet, ob die Änderung eine Ergänzungsprüfung erfordert.
 Es stellt eine neue Zulassung in Form einer Ergänzung des ursprünglichen
 Zulassungszertifikats aus.
 1.1.11 Die Zulassung wird entzogen, wenn sich die Zulassungsträgerin trotz
-schriftlicher Mahnung durch das METAS nicht an die Vorschriften und
-Anordnungen hält oder Messmittel in Verkehr bringt, die nicht der Zulassung
-entsprechen oder sich messtechnisch nicht bewähren. Der Entzug der Zulassung hat in der Regel keine Wirkung auf die bis zum Entzug in Verkehr
-gebrachten Messmittel.
+schriftlicher Mahnung durch das METAS nicht an die Vorschriften und Anordnungen hält oder Messmittel in Verkehr bringt, die nicht der Zulassung
+entsprechen oder sich messtechnisch nicht bewähren. Der Entzug der Zulassung hat in der Regel keine Wirkung auf die bis zum Entzug in Verkehr gebrachten Messmittel.
 1.1.12 Das METAS veröffentlicht die Erteilung, den Entzug oder das Erlöschen der
 Zulassungen.
 1.2
@@ -3617,7 +3582,7 @@ schweizerischen Anforderungen entsprechen.
 
 Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
 
-Anhang 634
+Anhang 636
 (Art. 18 Abs. 1)
 
 Verzeichnis der Zeichen
@@ -3677,7 +3642,7 @@ privaten Sicherungszeichen kombiniert werden. Die Identifikation ist so zu
 wählen, dass Verwechslungen ausgeschlossen sind. Das METAS führt ein
 Verzeichnis.
 
-34
+36
 
 64
 
@@ -3828,8 +3793,7 @@ Messmittelverordnung
 Instandhaltung
 Periodische Durchführung von genau umschriebenen Instandhaltungsarbeiten
 um das Messmittel im betriebsfähigen Zustand zu halten. Die Arbeiten werden durch eine fachkompetente Person durchgeführt und von dieser in einem
-zum Messmittel gehörenden Instandhaltungsdokument eingetragen und
-bestätigt.
+zum Messmittel gehörenden Instandhaltungsdokument eingetragen und bestätigt.
 
 7.1
 
@@ -3881,8 +3845,7 @@ Messmitteln instruiert werden.
 
 Die für die Instandsetzung bzw. Justierung eines Messmittels verantwortliche
 Person oder gegebenenfalls die Verwenderin muss das Messmittel bei der für
-die Durchführung des Verfahrens zur Erhaltung der Messbeständigkeit
-zuständigen Stelle anmelden.
+die Durchführung des Verfahrens zur Erhaltung der Messbeständigkeit zuständigen Stelle anmelden.
 
 67
 
