@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "710.1"
 title: "Baugesetz"
 lang: "de"
-version: "2011-06-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/710.1/versions/83/show_as_json"
+version: "2016-01-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/710.1/versions/1004/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13328"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Baugesetz
 
-vom 12.06.1994 (Stand 01.06.2011)
+vom 12.06.1994 (Stand 01.01.2016)
 
 Das Volk des Kantons Obwalden erlässt,
 
@@ -155,27 +155,13 @@ als Gesetz:
 
 <sup>4</sup> In Bauzonen können Gebiete mit Quartierplanpflicht bezeichnet werden.
 
-###### Art. 15 Ausnutzung
-
-<sup>1</sup> Die Gemeinden können das zulässige Verhältnis von nutzbaren Flächen oder Inhalten von Gebäuden zu den Grundstückflächen mittels Ausnützungsziffer, Geschossflächenziffer oder Überbauungsziffer regeln.
-
-<sup>2</sup> Die Ausnützungsziffer ist die Verhältniszahl der gesamten anrechenbaren Bruttogeschossfläche der Bauten, geteilt durch die anrechenbare Grundstückfläche. Als anrechenbare Bruttogeschossfläche gilt die Summe aller ober- und unterirdischen, dem Wohnen oder der Arbeit dienenden Geschossflächen. Die Gemeinden können für die Dach- und Untergeschossräume altrechtlicher Bauten Ausnahmeregelungen vorsehen.
-
-<sup>3</sup> Die Geschossflächenziffer ist die Verhältniszahl der gesamten anrechenbaren oberirdischen Geschossflächen der Bauten, geteilt durch die anrechenbare Grundstückfläche.
-
-<sup>4</sup> Die Überbauungsziffer ist die Verhältniszahl der gesamten anrechenbaren überbauten Fläche des Grundstücks, geteilt durch die anrechenbare Grundstückfläche. Die überbaute Fläche ergibt sich aus der senkrechten Projektion der grössten oberirdischen Gebäudeumfassung auf den Erdboden.
-
-<sup>5</sup> Als anrechenbare Grundstückfläche gelten die von der Baueingabe erfassten, noch nicht ausgenützten Grundstücke und Grundstückteile in der Bauzone, abzüglich der bestehenden und der im Zonenplan, im Quartierplan oder in einem Strassenprojekt vorgesehenen, der Groberschliessung dienenden Fahrbahnflächen.
-
-<sup>6</sup> Das Baureglement der Gemeinde regelt die weiteren Einzelheiten der Berechnung.
-
-<sup>7</sup> Übertragungen von Nutzungsanteilen sind von Grundstück zu Grundstück möglich, sofern sie aneinander angrenzen und der gleichen Grundnutzungszone zugeordnet sind. Solche Nutzungsumlagerungen sind im Grundbuch bei den beteiligten Grundstücken anzumerken oder einzutragen. Die Löschung bedarf der Zustimmung der Baubewilligungsbehörde.
+###### Art. 15 \* …
 
 ###### Art. 16 Mindestnutzung
 
-<sup>1</sup> Die Gemeinden können im Baureglement für bestimmte Gebiete oder in Quartierplänen verlangen, dass die Nutzungsmöglichkeiten ausgeschöpft werden oder dass eine Mindestausnutzung zu erreichen ist, sofern eine verdichtete Bauweise zum Zwecke einer landsparenden Überbauung oder aus siedlungspolitischen Gründen nötig ist und anderen Grundsätzen der Raumplanung nicht widerspricht.
+<sup>1</sup> Die Gemeinden können im Baureglement für bestimmte Gebiete oder in Quartierplänen verlangen, dass die Nutzungsmöglichkeiten ausgeschöpft werden oder dass eine Mindestnutzung zu erreichen ist, sofern eine verdichtete Bauweise zum Zwecke einer landsparenden Überbauung oder aus siedlungspolitischen Gründen nötig ist und anderen Grundsätzen der Raumplanung nicht widerspricht. \*
 
-<sup>2</sup> Wird durch eine Baueingabe die zulässige Ausnutzung wesentlich unterschritten, so kann die Bewilligungsbehörde den Nachweis verlangen, dass die Möglichkeit vorhanden ist, durch Zusatzbauten die zulässige Ausnutzung zu erreichen.
+<sup>2</sup> Wird durch eine Baueingabe das Mass der zulässigen baulichen Nutzung wesentlich unterschritten, so kann die Bewilligungsbehörde den Nachweis verlangen, dass die Nutzungsreserve ohne Beseitigung der Baute oder ohne unverhältnismässige Eingriffe in die Bausubstanz nachträglich in Anspruch genommen werden kann. \*
 
 ###### Art. 17 Baureglement
 
@@ -193,7 +179,7 @@ als Gesetz:
 
 <sup>2</sup> Quartierpläne bezwecken eine siedlungsgerechte, architektonisch und erschliessungsmässig gute, der baulichen und landschaftlichen Umgebung entsprechende Überbauung von zusammenhängenden Gebieten. Bei Wohnüberbauungen ist den Erfordernissen der Wohnhygiene und Wohnqualität in besonderem Mass Rechnung zu tragen.
 
-<sup>3</sup> Quartierpläne können von den Vorschriften der Regelbauweise abweichen, wenn dadurch ein siedlungs- und landschaftsgestalterisch besseres sowie energieeffizienteres Ergebnis erzielt wird, die zonengemässe Nutzungsart eingehalten wird und keine überwiegenden Interessen entgegenstehen. Wo eine Dichteziffer vorgesehen ist, kann diese für Quartierpläne höher sein als bei der Regelbauweise oder ganz entfallen. Die Gemeinden legen im Baureglement fest, unter welchen Voraussetzungen und in welchem Umfang von der Regelbauweise abgewichen werden darf. \*
+<sup>3</sup> Quartierpläne können von den Vorschriften der Regelbauweise abweichen, wenn dadurch ein siedlungs- und landschaftsgestalterisch besseres sowie energieeffizienteres Ergebnis erzielt wird, die zonengemässe Nutzungsart eingehalten wird und keine überwiegenden Interessen entgegenstehen. Die Gemeinden legen im Baureglement fest, unter welchen Voraussetzungen und in welchem Umfang von der Regelbauweise abgewichen werden darf. \*
 
 <sup>4</sup> In Quartierplänen können zudem die baugesetzlichen Gebäudeabstände unterschritten werden, gegenüber Nachbargrundstücken jedoch nur unter Vorbehalt von Art. 23 Abs. 6 dieses Gesetzes.
 
@@ -207,13 +193,13 @@ als Gesetz:
 
 <sup>9</sup> Ein Quartierplan bedarf der Genehmigung des Regierungsrates, wenn innerhalb des Quartierplanareals:
 
-- a. die Firsthöhe von 20.0 m überschritten wird;
-- b. die Gebäudehöhe von 15.0 m überschritten wird;
+- a. \* die Gesamthöhe von 20.0 m überschritten wird;
+- b. \* die traufseitige Fassadenhöhe von 15.0 m überschritten wird;
 - c. mehr als vier Vollgeschosse vorgesehen sind;
 - d. die Gebäudelänge von 36.0 m bei zwei- und mehrgeschossigen Bauten überschritten wird;
 - e. Baulinien geändert werden.
 
-<sup>10</sup> Für Quartierpläne in den Industriezonen besteht die Genehmigungspflicht nur, wenn die First- oder Gebäudehöhe von 20.0 m überschritten wird.
+<sup>10</sup> Für Quartierpläne in reinen Industriezonen besteht die Genehmigungspflicht nur, wenn die Gesamthöhe von 20.0 m überschritten wird. \*
 
 ###### Art. 19 b. Form und Inhalt
 
@@ -231,7 +217,7 @@ Der Gemeinderat kann im Einzelfall weitere Unterlagen verlangen.
 
 - a. Lage, Grösse, Gestaltung und Zweckbestimmung der Bauten;
 - b. Bebaubarkeit durch Baulinien oder Abstandsmasse;
-- c. zulässige Höchst- und Mindestausnutzung;
+- c. \* zulässige Höchst- und Mindestnutzung;
 - d. Firstrichtung und Dachformen;
 - e. Materialwahl und farbliche Gestaltung;
 - f. Ausstattung mit Gemeinschaftsanlagen;
@@ -276,23 +262,29 @@ Der Gemeinderat kann im Einzelfall weitere Unterlagen verlangen.
 
 ###### Art. 23 Baulinien
 
-<sup>1</sup> Baulinien begrenzen die Bebaubarkeit der Grundstücke gegenüber:
+<sup>1</sup> Baulinien begrenzen die Bebauung und dienen insbesondere der Sicherung bestehender und geplanter Anlagen und Flächen sowie der baulichen Gestaltung. \*
 
-- a. vorhandenen oder projektierten Verkehrsanlagen und Leitungen;
-- b. andern Grundstücken;
-- c. Gewässern;
-- d. Wäldern, geschützten Hecken und Ufergehölzen;
-- e. Natur- und Kulturobjekten sowie Aussichtspunkten.
+<sup>2</sup> Baulinien begrenzen die Bebaubarkeit der Grundstücke gegenüber: \*
 
-<sup>2</sup> Baulinien können im Rahmen von Zonenplänen oder Quartierplänen festgelegt werden.
+- a. \* vorhandenen oder projektierten Verkehrsanlagen und Leitungen;
+- b. \* anderen Grundstücken;
+- c. \* Gewässern;
+- d. \* Wäldern, geschützten Hecken und Ufergehölzen;
+- e. \* Natur- und Kulturobjekten sowie Aussichtspunkten.
 
-<sup>3</sup> Im Rahmen von Quartierplänen können Baulinien zudem den Mindestabstand zwischen Bauten festlegen.
+<sup>3</sup> Baulinien können im Rahmen von Zonenplänen oder Quartierplänen festgelegt werden. \*
 
-<sup>4</sup> Im massgebenden Plan kann festgelegt werden, ob und wo aus gestalterischen Gründen an die Baulinie zu bauen ist.
+<sup>4</sup> Im Rahmen von Quartierplänen können Baulinien zudem den Mindestabstand zwischen Bauten festlegen. \*
 
-<sup>5</sup> Für Bauten unter dem Erdboden, Bauten über dem Erdboden und bei einzelnen Stockwerken können unterschiedliche Baulinien festgelegt werden.
+<sup>5</sup> Im massgebenden Plan kann festgelegt werden, ob und wo aus gestalterischen Gründen an die Baulinie zu bauen ist. \*
 
-<sup>6</sup> Die durch Baulinien festgelegten Abstände gehen allen andern öffentlich-rechtlichen Abstandsbestimmungen vor. Werden in Quartierplänen die ordentlichen Abstände verringert, so ist eine entsprechende Dienstbarkeit zu Lasten der betroffenen Nachbargrundstücke erforderlich.
+<sup>6</sup> Für unterirdische Bauten, Unterniveaubauten, oberirdische Bauten und bei einzelnen Stockwerken können unterschiedliche Baulinien festgelegt werden. \*
+
+<sup>7</sup> Die durch Baulinien festgelegten Abstände gehen allen anderen öffentlich-rechtlichen Abstandsbestimmungen vor. Werden in Quartierplänen die ordentlichen Abstände zu Nachbargrundstücken verringert, so ist eine entsprechende Dienstbarkeit zu Lasten der betroffenen Nachbargrundstücke erforderlich. \*
+
+###### Art. 23a \* Baubereich
+
+<sup>1</sup> Der Baubereich umfasst den bebaubaren Bereich, der abweichend von Abstandsvorschriften und Baulinien im Rahmen von Zonenplänen oder Quartierplänen festgelegt wird.
 
 ###### Art. 24 Landumlegung
 
@@ -399,7 +391,7 @@ Der Gemeinderat kann im Einzelfall weitere Unterlagen verlangen.
 
 ###### Art. 34 Baubewilligungspflicht
 
-<sup>1</sup> Ober- und unterirdische Bauten und Anlagen sind nach Massgabe dieses Gesetzes und der dazugehörenden Verordnung bewilligungspflichtig.
+<sup>1</sup> Bauten und Anlagen sind nach Massgabe dieses Gesetzes und der dazugehörenden Verordnung bewilligungspflichtig. \*
 
 <sup>2</sup> Keiner Baubewilligung bedürfen Bauten, die nach Bundesrecht nicht der kantonalen Bauhoheit unterliegen, oder Bauvorhaben, die durch andere Gesetze umfassend geregelt sind, insbesondere hinsichtlich der Berücksichtigung der Anliegen des Bau- und Planungsrechts und der Wahrung der Einsprache- und Beschwerdemöglichkeit.
 
@@ -413,15 +405,39 @@ Der Gemeinderat kann im Einzelfall weitere Unterlagen verlangen.
 
 ###### Art. 36 Arten von Bauten
 
-<sup>1</sup> Bauten können Hauptbauten, Kleinbauten oder Kleinstbauten sein. Als Kleinbauten gelten An- und Nebenbauten.
+<sup>1</sup> Gebäude sind ortsfeste Bauten, die zum Schutz von Menschen, Tieren oder Sachen eine feste Überdachung und in der Regel weitere Abschlüsse aufweisen. \*
 
-<sup>2</sup> Als Anbauten gelten nicht bewohnbare Bauteile eines Hauptbaues bis insgesamt 80.0 m² Fläche und bis 4.0 m Gebäudehöhe bzw. 4.5 m Firsthöhe.
+<sup>2</sup> Als Mehrfamilienhäuser und Wohnüberbauungen gelten Gebäude mit sechs und mehr Wohnungen. \*
 
-<sup>3</sup> Als Nebenbauten gelten nicht bewohnbare selbständige Baukörper bis zu 80.0 m² Fläche und bis 4.0 m Gebäudehöhe bzw. 4.5 m Firsthöhe.
+<sup>3</sup> Kleinbauten sind freistehende Gebäude bis zu einer Gebäudefläche von 80.0 m², einer Gesamthöhe von 4.5 m sowie einer traufseitigen Fassadenhöhe von 4.0 m, die nur Nebennutzflächen enthalten. \*
 
-<sup>4</sup> Kleinstbauten sind bau- und planungsrechtlich unbedeutende Anlagen und Bauten bis zu einer Grundfläche von 8.0 m² und einer Höhe bis zu 2.4 m, die unbewohnt, nicht am Wasser- und Kanalisationsnetz angeschlossen sind und nicht der Lagerung leicht brennbarer oder umweltgefährdender Materialien dienen, wie Fahrradunterstände, Holzschöpfe, Ställe und Gehege für Kleintiere.
+<sup>4</sup> Anbauten sind mit einem anderen Gebäude zusammengebaut, überschreiten in ihren Dimensionen die zulässigen Masse von Kleinbauten nicht und enthalten nur Nebennutzflächen. \*
 
-<sup>5</sup> Als Mehrfamilienhäuser und Wohnüberbauungen gelten Bauten mit sechs und mehr Wohnungen.
+<sup>5</sup> Kleinstbauten sind bau- und planungsrechtlich unbedeutende Bauten und Anlagen bis zu einer Gebäudefläche von 8.0 m² und einer Gesamthöhe von 2.4 m, die unbewohnt, nicht am Wasser- und Kanalisationsnetz angeschlossen sind und nicht der Lagerung leicht brennbarer oder umweltgefährdender Materialien dienen, wie Fahrradunterstände, Holzschöpfe, Ställe und Gehege für Kleintiere. \*
+
+<sup>6</sup> Unterirdische Bauten sind Gebäude, die mit Ausnahme der Erschliessung sowie der Geländer und Brüstungen, vollständig unter dem massgebenden bzw. unter dem tiefer gelegten Terrain liegen. \*
+
+<sup>7</sup> Unterniveaubauten sind Gebäude, die ohne Geländer im Mittel höchstens 1.0 m über das massgebende bzw. über das tiefer gelegte Terrain hinausragen. \*
+
+###### Art. 36a \* Massgebendes Terrain
+
+<sup>1</sup> Als massgebendes Terrain gilt der natürlich gewachsene Geländeverlauf. Kann dieser infolge früherer Abgrabungen und Aufschüttungen nicht mehr festgestellt werden, ist vom natürlichen Geländeverlauf der Umgebung auszugehen. Aus planerischen oder erschliessungstechnischen Gründen kann das massgebende Terrain in einem Planungs- oder im Baubewilligungsverfahren abweichend festgelegt werden.
+
+###### Art. 36b \* Weitere baurechtliche Begriffe
+
+<sup>1</sup> Die Fassadenflucht ist die Mantelfläche, gebildet aus den lotrechten Geraden durch die äussersten Punkte des Baukörpers über dem massgebenden Terrain: Vorspringende und unbedeutend rückspringende Gebäudeteile werden nicht berücksichtigt.
+
+<sup>2</sup> Die Fassadenlinie ist die Schnittlinie von Fassadenflucht und massgebendem Terrain.
+
+<sup>3</sup> Die projizierte Fassadenlinie ist die Projektion der Fassadenlinie auf die Ebene der amtlichen Vermessung.
+
+<sup>4</sup> Vorspringende Gebäudeteile wie Dachvorsprünge, Vordächer, Balkone, Erker, Hauseingänge, Aussentreppen usw. ragen höchstens bis zu 1.5 m, bei Klein-, An- und Kleinstbauten bis zu 0.5 m über die Fassadenflucht hinaus und dürfen – mit Ausnahme der Dachvorsprünge – die folgenden Masse nicht überschreiten: 3.0 m Breite pro Gebäudeteil des zugehörigen Fassadenabschnitts bei Gebäudeteilen mit allseitigen Abschlüssen und 40 Prozent des zugehörigen Fassadenabschnitts in den übrigen Fällen.
+
+<sup>5</sup> Rückspringende Gebäudeteile wie innenliegende Balkone, Arkaden, zurückversetzte Eingänge usw. sind gegenüber der Hauptfassade zurückversetzt. Sie gelten als unbedeutend, wenn sie 1.5 m in der Tiefe und 3.0 m in der Breite nicht überschreiten.
+
+<sup>6</sup> Die Gebäudelänge ist die längere Seite des flächenkleinsten Rechtecks, welches die projizierte Fassadenlinie umfasst.
+
+<sup>7</sup> Die Gebäudebreite ist die kürzere Seite des flächenkleinsten Rechtecks, welches die projizierte Fassadenlinie umfasst.
 
 ###### Art. 37 Einordnung von Bauten und Anlagen
 
@@ -431,15 +447,17 @@ Der Gemeinderat kann im Einzelfall weitere Unterlagen verlangen.
 
 <sup>1</sup> Die Gemeinden legen im Baureglement die Grenz- und Gebäudeabstände fest, wobei der Gebäudeabstand sich in der Regel aus der Summe der Grenzabstände ergibt.
 
-<sup>2</sup> Der Grenzabstand ist in Abhängigkeit von der Geschosszahl oder der Fassadenhöhe festzulegen, wobei ein Mindestabstand von 4.0 m, in Kernzonen von 3.0 m, zu beachten ist.
+<sup>2</sup> Der Grenzabstand ist die Entfernung zwischen der projizierten Fassadenlinie und der Parzellengrenze. \*
 
-<sup>3</sup> Bei Bauten von mehr als 18.0 m Gebäudelänge ist ein Mehrlängenzuschlag, bei Bauten mit mehr als 12.0 m Fassadenhöhe ist ein Mehrhöhenzuschlag zuzurechnen. Innerhalb reiner Gewerbe- oder Industriezonen kann der Gemeinderat auf einen Mehrlängen- bzw. Mehrhöhenzuschlag verzichten, wenn dadurch keine hygienisch schlechten Verhältnisse entstehen. Gegenüber Wohnzonen und gemischten Zonen ist jedoch der Mehrlängen- bzw. Mehrhöhenzuschlag zu beachten.
+<sup>3</sup> Der Gebäudeabstand ist die Entfernung zwischen den projizierten Fassadenlinien zweier Gebäude. \*
 
-###### Art. 39 b. bei Kleinbauten und Kleinstbauten
+<sup>4</sup> Der ordentliche Grenzabstand ist in Abhängigkeit von der Geschosszahl oder der Fassadenhöhe festzulegen, wobei ein Mindestabstand von 4.0 m, in Kernzonen von 3.0 m, zu beachten ist. \*
 
-<sup>1</sup> Für Kleinbauten und Kleinstbauten kann der Grenzabstand bis auf 1.5 m und der Gebäudeabstand bis auf 3.0 m vermindert werden, wenn die Gebäudelänge gegenüber der Nachbargrenze 10.0 m nicht übersteigt.
+###### Art. 39 b. bei Klein-, An- und Kleinstbauten \*
 
-<sup>2</sup> Für Nebenbauten und Kleinstbauten kann der Gebäudeabstand gegenüber zugehörigen Hauptbauten, die auf der gleichen Parzelle stehen, unterschritten werden.
+<sup>1</sup> Für Klein-, An- und Kleinstbauten kann der Grenzabstand bis auf 1.5 m und der Gebäudeabstand bis auf 3.0 m vermindert werden, wenn die Gebäudelänge gegenüber der Nachbargrenze 10.0 m nicht übersteigt. \*
+
+<sup>2</sup> Für Klein- und Kleinstbauten kann der Gebäudeabstand gegenüber zugehörigen Gebäuden, die auf der gleichen Parzelle stehen, unterschritten werden. \*
 
 <sup>3</sup> Für Kleinstbauten können mit dem schriftlichen Einverständnis des Nachbarn die gleichen Abstandsvorschriften wie für Einfriedungen angewendet werden.
 
@@ -459,9 +477,9 @@ Der Gemeinderat kann im Einzelfall weitere Unterlagen verlangen.
 
 ###### Art. 41 d. weitere Abstandsbestimmungen
 
-<sup>1</sup> Über die Fassade vorspringende Gebäudeteile, wie Dachvorsprünge, Balkone, Erker usw., werden beim Grenzabstand nur mitberechnet, soweit ihre Ausladung 1.5 m, bei Klein- und Kleinstbauten 0.5 m, übersteigt. Sie dürfen Baulinien längs Strassen um höchstens 1.0 m überkragen, sofern bei bestehenden oder geplanten Trottoirs eine lichte Höhe von mindestens 3.0 m eingehalten und das Strassenprofil freigehalten wird.
+<sup>1</sup> Vorspringende Gebäudeteile, welche die Masse nach Art. 36b Abs. 4 dieses Gesetzes überschreiten, werden beim Grenzabstand nur im Umfang dieser überschreitenden Masse mitberechnet. Sie dürfen Baulinien längs Strassen höchstens bis zu 1.0 m überragen, sofern bei bestehenden oder geplanten Trottoirs eine lichte Höhe von mindestens 3.0 m eingehalten und das Strassenprofil freigehalten wird. \*
 
-<sup>2</sup> Unterirdische Bauten haben einen Grenzabstand von mindestens 1.0 m einzuhalten. Mit schriftlichem Einverständnis des Nachbarn darf dieser Abstand unterschritten oder an die Grenze gebaut werden. Gegenüber Nachbargrundstücken dürfen unterirdische Bauten das gewachsene Terrain um höchstens 1.0 m überragen. Gegenüber Strassen können für unterirdische Bauten, die das gewachsene Terrain nicht überragen, mit dem schriftlichen Einverständnis des Strasseneigentümers verminderte Abstände bewilligt werden.
+<sup>2</sup> Unterirdische Bauten sowie Unterniveaubauten haben einen Grenzabstand von mindestens 1.0 m einzuhalten. Mit schriftlichem Einverständnis des Nachbarn darf dieser Abstand unterschritten oder an die Grenze gebaut werden. Gegenüber Strassen können für unterirdische Bauten ohne Geländer und Brüstungen mit dem schriftlichen Einverständnis des Strasseneigentümers verminderte Abstände bewilligt werden. \*
 
 <sup>3</sup> Gegenüber einem bestehenden, nach dem vorliegenden Gesetz zu nahe an der Grenze liegenden Altbau ist nur der ordentliche Grenzabstand einzuhalten, sofern dadurch keine hygienisch schlechten Verhältnisse entstehen; andernfalls kann der Gemeinderat eine Vergrösserung des Grenzabstandes verlangen.
 
@@ -473,23 +491,31 @@ Der Gemeinderat kann im Einzelfall weitere Unterlagen verlangen.
 
 <sup>7</sup> Der Abstand gegenüber Bahnlinien und Hochspannungsleitungen bemisst sich nach den Bestimmungen des Bundesrechts[^13].
 
-###### Art. 42 e. Berechnung der Abstände
+###### Art. 42 e. Berechnung einzelner Abstände \*
 
-<sup>1</sup> Der Grenzabstand ist die kürzeste, horizontal gemessene Entfernung zwischen Grundstückgrenze und Fassade.
+<sup>1</sup> Der Strassenabstand wird senkrecht zum bestehenden oder projektierten Strassenrand gemessen. Das Trottoir ist nicht Bestandteil der Strasse. \*
 
-<sup>2</sup> Der Gebäudeabstand ist die kürzeste Entfernung zwischen zwei Fassaden; er entspricht der Summe der Grenzabstände.
+<sup>2</sup> Der Waldabstand wird von den äussersten Stämmen des geschlossenen Waldes zur Mitte der nächstliegenden Fassade eines Gebäudes gemessen. \*
 
-<sup>3</sup> Der Strassenabstand wird senkrecht zum bestehenden oder projektierten Strassenrand gemessen. Das Trottoir ist nicht Bestandteil der Strasse.
+<sup>3</sup> Der Heckenabstand wird vom Stock der Hecke bis zum nächstliegenden Gebäudeteil gemessen. \*
 
-<sup>4</sup> Der Waldabstand wird von den äussersten Stämmen des geschlossenen Waldes zur Mitte der nächstliegenden Fassade eines Gebäudes gemessen.
+<sup>4</sup> Der Abstand zu Seen und Fliessgewässern wird ab oberer Böschungskante, bei Dämmen ab äusserem Böschungsfuss, gemessen. \*
 
-<sup>5</sup> Der Heckenabstand wird vom Stock der Hecke bis zum nächstliegenden Gebäudeteil gemessen.
+<sup>5</sup> Der Mehrlängenzuschlag bezeichnet bei Gebäuden, welche eine Gebäudelänge von 18.0 m überschreiten, den Zuschlag zum ordentlichen Grenzabstand. \*
 
-<sup>6</sup> Der Abstand zu Seen und Fliessgewässern bemisst sich ab oberer Böschungskante, bei Dämmen ab äusserem Böschungsfuss.
+<sup>6</sup> Der Zuschlag beträgt einen Drittel der Mehrlänge des Gebäudes, höchstens jedoch das Ausmass des ordentlichen Grenzabstandes. Die Mehrlänge bezeichnet dabei das Mass über 18.0 m Gebäudelänge. \*
 
-<sup>7</sup> Der Mehrlängenzuschlag beträgt ein Drittel des Masses der Mehrlänge, jedoch höchstens das Ausmass des ordentlichen Grenzabstandes. Die Gebäudelänge ergibt sich aus der senkrechten Projektion des Gebäudekörpers auf die Grundstückgrenze. Bei gestaffelten oder nicht parallel zur Grenze gestellten Baukörpern vermindert sich die massgebende Gebäudelänge um das Mass der Zurückversetzung, gemessen ab dem ordentlichen Grenzabstand. Bauten und Bauteile von nicht mehr als 4.0 m Gebäudehöhe bzw. 4.5 m Firsthöhe und 10.0 m Länge werden nicht mitgerechnet.
+<sup>7</sup> Die massgebende Gebäudelänge für die Berechnung des Mehrlängenzuschlags ergibt sich aus der senkrechten Projektion des Gebäudekörpers auf die Grundstückgrenze. Bei gestaffelten oder nicht parallel zur Grenze gestellten Baukörpern vermindert sich die massgebende Gebäudelänge um das Mass der Zurückversetzung, gemessen ab dem ordentlichen Grenzabstand. Klein- und Anbauten mit höchstens 10.0 m Gebäudelänge werden nicht mitgerechnet. \*
 
-<sup>8</sup> Der Mehrhöhenzuschlag entspricht dem Mass ab 12.0 m Höhe bis zur massgebenden Fassadenhöhe.
+<sup>8</sup> Der Mehrhöhenzuschlag bezeichnet bei Gebäuden, welche eine traufseitige Fassadenhöhe von 14.0 m überschreiten, den Zuschlag zum ordentlichen Grenzabstand. \*
+
+<sup>9</sup> Der Zuschlag beträgt das Ausmass der Mehrhöhe über 14.0 m traufseitiger Fassadenhöhe. \*
+
+<sup>10</sup> Innerhalb reiner Gewerbe- oder Industriezonen kann der Gemeinderat auf einen Mehrlängen- bzw. Mehrhöhenzuschlag verzichten, wenn dadurch keine hygienisch schlechten Verhältnisse entstehen. Gegenüber Wohnzonen und gemischten Zonen ist jedoch der Mehrlängen- bzw. Mehrhöhenzuschlag einzuhalten. \*
+
+<sup>11</sup> Der Grenzabstand wird senkrecht zum zugehörigen Fassadenabschnitt gemessen. \*
+
+<sup>12</sup> Gegenüber den Gebäudeecken gilt auf jeden Fall nur der ordentliche, kleinere Grenzabstand. \*
 
 ###### Art. 43 Einfriedungen und Böschungen
 
@@ -505,25 +531,27 @@ Der Gemeinderat kann im Einzelfall weitere Unterlagen verlangen.
 
 <sup>1</sup> Die Gemeinden legen im Baureglement die zulässigen Gebäudemasse und die zulässige Geschosszahl fest.
 
-<sup>2</sup> Wohnbauten sowie Wohn- und Gewerbebauten von mehr als vier Vollgeschossen oder einer Firsthöhe von mehr als 20.0 m sind nur aufgrund eines Quartierplanes zulässig.
+<sup>2</sup> Gebäude mit einer Wohnnutzung und mehr als vier Vollgeschossen sind nur aufgrund eines Quartierplans zulässig. \*
 
 ###### Art. 45 b. Berechnung
 
-<sup>1</sup> Als Gebäudehöhe gilt der senkrechte Abstand zwischen Niveaupunkt und der Oberkante der Decke über dem obersten Vollgeschoss.
+<sup>1</sup> Die Gesamthöhe ist der grösste Höhenunterschied zwischen dem höchsten Punkt der Dachkonstruktion und den lotrecht darunter liegenden Punkten auf dem massgebenden Terrain. Im geneigten Gelände ergibt sich die zulässige Gesamthöhe aus der festgelegten Gesamthöhe und einem Zuschlag, welcher der halben Höhendifferenz des massgebenden Terrains gemessen bei den berg- und talseitigen Fassaden entspricht; der Zuschlag wird wie die Gesamthöhe berechnet und beträgt maximal 3 m. \*
 
-<sup>2</sup> Als Firsthöhe gilt der senkrechte Abstand zwischen Niveaupunkt und dem höchsten Punkt des Firstes.
+<sup>2</sup> Die Fassadenhöhe ist der grösste Höhenunterschied zwischen der Schnittlinie der Fassadenflucht mit der Oberkante der Dachkonstruktion und der dazugehörigen Fassadenlinie. Im geneigten Gelände ergibt sich die zulässige traufseitige Fassadenhöhe bzw. die zulässige Höhe der Seitenfassade aus der festgelegten Fassadenhöhe und einem Zuschlag. Dieser entspricht dem Zuschlag bei der Gesamthöhe und beträgt maximal 3 m. \*
 
-<sup>3</sup> Als Niveaupunkt gilt der Schwerpunkt eines Gebäudegrundrisses auf dem gewachsenen Boden.
+<sup>3</sup> Die Geschosshöhe wird von Oberkant zu Oberkant der fertigen Böden gemessen. Die lichte Höhe ist der Höhenunterschied zwischen der Oberkante des fertigen Bodens und der Unterkante der fertigen Decke bzw. Balkenlage, wenn die Nutzbarkeit eines Geschosses durch die Balkenlage bestimmt wird. Die Kniestockhöhe ist der Höhenunterschied zwischen der Oberkante des Dachgeschossbodens im Rohbau und der Schnittlinie der Fassadenflucht mit der Oberkante der Dachkonstruktion. \*
 
-<sup>4</sup> Als Fassadenhöhe gilt in der Regel der senkrechte Abstand in der Mitte der Fassade ab gewachsenem oder tiefer gelegtem Terrain bis zum Schnittpunkt der Fassade mit der Dachoberfläche; bei Giebelfassaden ist die Höhe des Giebeldreiecks nicht mitzuberücksichtigen. Bei grösseren Terrainabstufungen und -neigungen und bei Dachversetzungen sind die Messpunkte auszumitteln. Bei Flachdachbauten ist die Fassadenhöhe bis zur Oberkante der Brüstung bzw. des Geländers zu messen.
+<sup>4</sup> Die Geschosszahl entspricht der Zahl der Vollgeschosse. Bei Gebäuden mit überhohen Räumen von mehr als 4.5 m Geschosshöhe werden jeweils 3.5 m Geschosshöhe als Vollgeschoss angerechnet. \*
 
-<sup>5</sup> Die Geschosszahl entspricht der Zahl der Vollgeschosse. Bei Gebäuden mit überhohen Räumen werden jeweils 3.0 m Raumhöhe als Geschoss angerechnet.
+<sup>5</sup> Vollgeschosse sind alle Geschosse von Gebäuden ausser Unter-, Dach- und Attikageschosse. \*
 
-<sup>6</sup> Als Dachgeschoss gilt ein Geschoss, bei dem nicht mehr als 60 Prozent der Vollgeschossfläche die lichte Raumhöhe von 2.40 m überschreiten. Dasselbe gilt bei Flachdachbauten sinngemäss für Attikageschosse.
+<sup>6</sup> Bei zusammengebauten Gebäuden und bei Gebäuden, die in der Höhe oder in der Situation gestaffelt sind, werden die Fassadenhöhe, die Gesamthöhe und die Vollgeschosszahl für jeden Gebäudeteil bzw. für jedes Gebäude separat ermittelt. \*
 
-<sup>7</sup> Als Untergeschoss gilt ein Geschoss, das zu mehr als der Hälfte seiner Aussenflächen unter dem gewachsenen oder tiefer gelegten neuen Terrain liegt.
+<sup>7</sup> Untergeschosse sind Geschosse, bei denen die Oberkante des fertigen Bodens, gemessen in der Fassadenflucht, im Mittel höchstens bis zu 1.4 m über die Fassadenlinie hinausragt. \*
 
-<sup>8</sup> Bei zusammengebauten, abgetreppten oder gestaffelten Baukörpern wird die Gebäudehöhe, die Firsthöhe, der Niveaupunkt, die Fassadenhöhe und die Geschosszahl für jeden Gebäudekörper gesondert berechnet. Der einzelne Gebäudekörper hat dabei eine grundrissliche Einheit zu umfassen.
+<sup>8</sup> Dachgeschosse sind Geschosse, deren Kniestockhöhen 1.8 m nicht überschreiten; Dachaufbauten oder -einschnitte dürfen höchstens 40 Prozent der darunterliegenden Fassadenbreite erreichen. Die Gemeinden können für bestimmte Dachformen im Baureglement zusätzlich eine grosse Kniestockhöhe festlegen. \*
+
+<sup>9</sup> Attikageschosse sind auf Flachdächern aufgesetzte, zusätzliche Geschosse. Das Attikageschoss muss bei mindestens einer ganzen Fassade gegenüber dem darunterliegenden Geschoss um 125 Prozent der Geschosshöhe des Attikageschosses zurückversetzt sein. \*
 
 ###### Art. 46 Abstellflächen für Fahrzeuge
 
@@ -697,6 +725,16 @@ In jedem Fall dürfen durch die Ausnahmebewilligungen weder andere wichtige öff
 
 <sup>2</sup> In den Ausführungsbestimmungen werden zertifizierte Energiestandards bestimmt, bei deren Umsetzung die Aussenwandquerschnitte nur teilweise oder gar nicht berücksichtigt werden müssen.
 
+###### Art. 64b \* Übergangsrecht zum Nachtrag vom 29. Januar 2015
+
+<sup>1</sup> Die Gemeinden haben ihre Ortsplanung innert acht Jahren dem neuen Recht anzupassen.
+
+<sup>2</sup> Bis zum Inkrafttreten der angepassten Ortsplanungen bleiben für die betreffenden Gemeinden die bisherigen kantonalen und kommunalen Bestimmungen in Kraft.
+
+<sup>3</sup> Die Regelung von Art. 64 Abs. 1 dieses Gesetzes ist auf den Nachtrag vom 29. Januar 2015 anwendbar.
+
+<sup>4</sup> Passt eine Gemeinde ihre Ortsplanung nicht innert der Frist gemäss Absatz 1 an, so kann der Regierungsrat in Ausführungsbestimmungen festlegen, welche Bestimmungen dieses Gesetzes unmittelbar anwendbar sind und abweichenden kommunalen Vorschriften vorgehen.
+
 ###### Art. 65 Änderung bisherigen Rechts
 
 <sup>1</sup> ...[^17]
@@ -704,6 +742,10 @@ In jedem Fall dürfen durch die Ausnahmebewilligungen weder andere wichtige öff
 ###### Art. 66 Vollzugsverordnung
 
 <sup>1</sup> Der Kantonsrat erlässt die zum Vollzug dieses Gesetzes notwendigen Vorschriften durch Verordnung.
+
+###### Art. 66a \* Ausführungsrecht zur IVHB
+
+<sup>1</sup> Der Regierungsrat erlässt die zur Umsetzung der Interkantonalen Vereinbarung über die Harmonisierung der Baubegriffe (IVHB) nötigen Bestimmungen.
 
 ###### Art. 67 Aufhebung bisherigen Rechts
 
@@ -729,9 +771,8 @@ geändert durch:
 - den Nachtrag vom 30. April 2009 (Dringliche Umsetzung der Richtplanung im Bereich Baulandverfügbarkeit), Art. 11a Abs. 2 vom Eidgenössischen Justiz- und Polizeidepartement genehmigt am 30. Juni 2009, in Kraft seit 1. Juli 2009 (OGS 2009, 20)
 - das Gesetz über die Justizreform vom 21. Mai 2010, in Kraft seit 1. Januar 2011 (OGS 2010, 33 Ziff. I. 13. und OGS 2010, 41),
 - den Nachtrag vom 14. April 2011 (Umsetzung Energiekonzept 2009), in Kraft seit 1. Juni 2011 (OGS 2011, 25 und 31),
-- den Nachtrag vom 14. April 2011 (Zonen für Arbeitsgebiete von kantonalem Interesse), in Kraft seit 1. Juni 2011 (OGS 2011, 26 und 31)
-
-Titelnummerierungen und weitere redaktionelle Änderungen wurden von der Staatskanzlei formlos angepasst bzw. vorgenommen.
+- den Nachtrag vom 14. April 2011 (Zonen für Arbeitsgebiete von kantonalem Interesse), in Kraft seit 1. Juni 2011 (OGS 2011, 26 und 31),
+- Nachtrag vom 29. Januar 2015, Botschaft und Entwurf des Regierungsrats vom 11. Februar 2014, Kantonsratssitzungen vom 16. April 2014 und 29. Januar 2015 (22.14.02), Abstimmungserläuterungen zur Volksabstimmung vom 18. Oktober 2015 (OGS 2015, 49), Volksabstimmung vom 18. Oktober 2015 (OGS 2015, 51 und 55), in Kraft seit 1. Januar 2016 (OGS 2015, 55)
 
 Der Nachtrag zum Baugesetz (Dringliche Umsetzung der Richtplanung im Bereich von Zonen mit hoher Wohnqualität von kantonalem Interesse sowie von Arbeitsgebieten von kantonalem Interesse) vom 30. April 2009 (OGS 2009, 21) wurde vom Volk abgelehnt (OGS 2009, 51)
 
@@ -760,6 +801,75 @@ OGS 1995, 22
 | 14.04.2011 | 01.06.2011 | Art. 64a | eingefügt | OGS 2011, 25 |
 | 14.04.2011 | 01.06.2011 | Art. 9 Abs. 3 | eingefügt | OGS 2011, 26 |
 | 14.04.2011 | 01.06.2011 | Art. 9 Abs. 4 | geändert | OGS 2011, 26 |
+| 29.01.2015 | 01.01.2016 | Art. 15 | aufgehoben | OGS 2015, 7 |
+| 29.01.2015 | 01.01.2016 | Art. 16 Abs. 1 | geändert | OGS 2015, 7 |
+| 29.01.2015 | 01.01.2016 | Art. 16 Abs. 2 | geändert | OGS 2015, 7 |
+| 29.01.2015 | 01.01.2016 | Art. 18 Abs. 3 | geändert | OGS 2015, 7 |
+| 29.01.2015 | 01.01.2016 | Art. 18 Abs. 9, a. | geändert | OGS 2015, 7 |
+| 29.01.2015 | 01.01.2016 | Art. 18 Abs. 9, b. | geändert | OGS 2015, 7 |
+| 29.01.2015 | 01.01.2016 | Art. 18 Abs. 10 | geändert | OGS 2015, 7 |
+| 29.01.2015 | 01.01.2016 | Art. 19 Abs. 2, c. | geändert | OGS 2015, 7 |
+| 29.01.2015 | 01.01.2016 | Art. 23 Abs. 1 | geändert | OGS 2015, 7 |
+| 29.01.2015 | 01.01.2016 | Art. 23 Abs. 1, a. | aufgehoben | OGS 2015, 7 |
+| 29.01.2015 | 01.01.2016 | Art. 23 Abs. 1, b. | aufgehoben | OGS 2015, 7 |
+| 29.01.2015 | 01.01.2016 | Art. 23 Abs. 1, c. | aufgehoben | OGS 2015, 7 |
+| 29.01.2015 | 01.01.2016 | Art. 23 Abs. 1, d. | aufgehoben | OGS 2015, 7 |
+| 29.01.2015 | 01.01.2016 | Art. 23 Abs. 1, e. | aufgehoben | OGS 2015, 7 |
+| 29.01.2015 | 01.01.2016 | Art. 23 Abs. 2 | geändert | OGS 2015, 7 |
+| 29.01.2015 | 01.01.2016 | Art. 23 Abs. 2, a. | eingefügt | OGS 2015, 7 |
+| 29.01.2015 | 01.01.2016 | Art. 23 Abs. 2, b. | eingefügt | OGS 2015, 7 |
+| 29.01.2015 | 01.01.2016 | Art. 23 Abs. 2, c. | eingefügt | OGS 2015, 7 |
+| 29.01.2015 | 01.01.2016 | Art. 23 Abs. 2, d. | eingefügt | OGS 2015, 7 |
+| 29.01.2015 | 01.01.2016 | Art. 23 Abs. 2, e. | eingefügt | OGS 2015, 7 |
+| 29.01.2015 | 01.01.2016 | Art. 23 Abs. 3 | geändert | OGS 2015, 7 |
+| 29.01.2015 | 01.01.2016 | Art. 23 Abs. 4 | geändert | OGS 2015, 7 |
+| 29.01.2015 | 01.01.2016 | Art. 23 Abs. 5 | geändert | OGS 2015, 7 |
+| 29.01.2015 | 01.01.2016 | Art. 23 Abs. 6 | geändert | OGS 2015, 7 |
+| 29.01.2015 | 01.01.2016 | Art. 23 Abs. 7 | eingefügt | OGS 2015, 7 |
+| 29.01.2015 | 01.01.2016 | Art. 23a | eingefügt | OGS 2015, 7 |
+| 29.01.2015 | 01.01.2016 | Art. 34 Abs. 1 | geändert | OGS 2015, 7 |
+| 29.01.2015 | 01.01.2016 | Art. 36 Abs. 1 | geändert | OGS 2015, 7 |
+| 29.01.2015 | 01.01.2016 | Art. 36 Abs. 2 | geändert | OGS 2015, 7 |
+| 29.01.2015 | 01.01.2016 | Art. 36 Abs. 3 | geändert | OGS 2015, 7 |
+| 29.01.2015 | 01.01.2016 | Art. 36 Abs. 4 | geändert | OGS 2015, 7 |
+| 29.01.2015 | 01.01.2016 | Art. 36 Abs. 5 | geändert | OGS 2015, 7 |
+| 29.01.2015 | 01.01.2016 | Art. 36 Abs. 6 | eingefügt | OGS 2015, 7 |
+| 29.01.2015 | 01.01.2016 | Art. 36 Abs. 7 | eingefügt | OGS 2015, 7 |
+| 29.01.2015 | 01.01.2016 | Art. 36a | eingefügt | OGS 2015, 7 |
+| 29.01.2015 | 01.01.2016 | Art. 36b | eingefügt | OGS 2015, 7 |
+| 29.01.2015 | 01.01.2016 | Art. 38 Abs. 2 | geändert | OGS 2015, 7 |
+| 29.01.2015 | 01.01.2016 | Art. 38 Abs. 3 | geändert | OGS 2015, 7 |
+| 29.01.2015 | 01.01.2016 | Art. 38 Abs. 4 | eingefügt | OGS 2015, 7 |
+| 29.01.2015 | 01.01.2016 | Art. 39 | Titel geändert | OGS 2015, 7 |
+| 29.01.2015 | 01.01.2016 | Art. 39 Abs. 1 | geändert | OGS 2015, 7 |
+| 29.01.2015 | 01.01.2016 | Art. 39 Abs. 2 | geändert | OGS 2015, 7 |
+| 29.01.2015 | 01.01.2016 | Art. 41 Abs. 1 | geändert | OGS 2015, 7 |
+| 29.01.2015 | 01.01.2016 | Art. 41 Abs. 2 | geändert | OGS 2015, 7 |
+| 29.01.2015 | 01.01.2016 | Art. 42 | Titel geändert | OGS 2015, 7 |
+| 29.01.2015 | 01.01.2016 | Art. 42 Abs. 1 | geändert | OGS 2015, 7 |
+| 29.01.2015 | 01.01.2016 | Art. 42 Abs. 2 | geändert | OGS 2015, 7 |
+| 29.01.2015 | 01.01.2016 | Art. 42 Abs. 3 | geändert | OGS 2015, 7 |
+| 29.01.2015 | 01.01.2016 | Art. 42 Abs. 4 | geändert | OGS 2015, 7 |
+| 29.01.2015 | 01.01.2016 | Art. 42 Abs. 5 | geändert | OGS 2015, 7 |
+| 29.01.2015 | 01.01.2016 | Art. 42 Abs. 6 | geändert | OGS 2015, 7 |
+| 29.01.2015 | 01.01.2016 | Art. 42 Abs. 7 | geändert | OGS 2015, 7 |
+| 29.01.2015 | 01.01.2016 | Art. 42 Abs. 8 | geändert | OGS 2015, 7 |
+| 29.01.2015 | 01.01.2016 | Art. 42 Abs. 9 | eingefügt | OGS 2015, 7 |
+| 29.01.2015 | 01.01.2016 | Art. 42 Abs. 10 | eingefügt | OGS 2015, 7 |
+| 29.01.2015 | 01.01.2016 | Art. 42 Abs. 11 | eingefügt | OGS 2015, 7 |
+| 29.01.2015 | 01.01.2016 | Art. 42 Abs. 12 | eingefügt | OGS 2015, 7 |
+| 29.01.2015 | 01.01.2016 | Art. 44 Abs. 2 | geändert | OGS 2015, 7 |
+| 29.01.2015 | 01.01.2016 | Art. 45 Abs. 1 | geändert | OGS 2015, 7 |
+| 29.01.2015 | 01.01.2016 | Art. 45 Abs. 2 | geändert | OGS 2015, 7 |
+| 29.01.2015 | 01.01.2016 | Art. 45 Abs. 3 | geändert | OGS 2015, 7 |
+| 29.01.2015 | 01.01.2016 | Art. 45 Abs. 4 | geändert | OGS 2015, 7 |
+| 29.01.2015 | 01.01.2016 | Art. 45 Abs. 5 | geändert | OGS 2015, 7 |
+| 29.01.2015 | 01.01.2016 | Art. 45 Abs. 6 | geändert | OGS 2015, 7 |
+| 29.01.2015 | 01.01.2016 | Art. 45 Abs. 7 | geändert | OGS 2015, 7 |
+| 29.01.2015 | 01.01.2016 | Art. 45 Abs. 8 | geändert | OGS 2015, 7 |
+| 29.01.2015 | 01.01.2016 | Art. 45 Abs. 9 | eingefügt | OGS 2015, 7 |
+| 29.01.2015 | 01.01.2016 | Art. 64b | eingefügt | OGS 2015, 7 |
+| 29.01.2015 | 01.01.2016 | Art. 66a | eingefügt | OGS 2015, 7 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -773,17 +883,86 @@ OGS 1995, 22
 | Art. 9 Abs. 3 | 14.04.2011 | 01.06.2011 | eingefügt | OGS 2011, 26 |
 | Art. 9 Abs. 4 | 14.04.2011 | 01.06.2011 | geändert | OGS 2011, 26 |
 | Art. 11a | 30.04.2009 | 01.07.2009 | eingefügt | OGS 2009, 20 |
+| Art. 15 | 29.01.2015 | 01.01.2016 | aufgehoben | OGS 2015, 7 |
+| Art. 16 Abs. 1 | 29.01.2015 | 01.01.2016 | geändert | OGS 2015, 7 |
+| Art. 16 Abs. 2 | 29.01.2015 | 01.01.2016 | geändert | OGS 2015, 7 |
 | Art. 18 Abs. 3 | 14.04.2011 | 01.06.2011 | geändert | OGS 2011, 25 |
+| Art. 18 Abs. 3 | 29.01.2015 | 01.01.2016 | geändert | OGS 2015, 7 |
+| Art. 18 Abs. 9, a. | 29.01.2015 | 01.01.2016 | geändert | OGS 2015, 7 |
+| Art. 18 Abs. 9, b. | 29.01.2015 | 01.01.2016 | geändert | OGS 2015, 7 |
+| Art. 18 Abs. 10 | 29.01.2015 | 01.01.2016 | geändert | OGS 2015, 7 |
+| Art. 19 Abs. 2, c. | 29.01.2015 | 01.01.2016 | geändert | OGS 2015, 7 |
+| Art. 23 Abs. 1 | 29.01.2015 | 01.01.2016 | geändert | OGS 2015, 7 |
+| Art. 23 Abs. 1, a. | 29.01.2015 | 01.01.2016 | aufgehoben | OGS 2015, 7 |
+| Art. 23 Abs. 1, b. | 29.01.2015 | 01.01.2016 | aufgehoben | OGS 2015, 7 |
+| Art. 23 Abs. 1, c. | 29.01.2015 | 01.01.2016 | aufgehoben | OGS 2015, 7 |
+| Art. 23 Abs. 1, d. | 29.01.2015 | 01.01.2016 | aufgehoben | OGS 2015, 7 |
+| Art. 23 Abs. 1, e. | 29.01.2015 | 01.01.2016 | aufgehoben | OGS 2015, 7 |
+| Art. 23 Abs. 2 | 29.01.2015 | 01.01.2016 | geändert | OGS 2015, 7 |
+| Art. 23 Abs. 2, a. | 29.01.2015 | 01.01.2016 | eingefügt | OGS 2015, 7 |
+| Art. 23 Abs. 2, b. | 29.01.2015 | 01.01.2016 | eingefügt | OGS 2015, 7 |
+| Art. 23 Abs. 2, c. | 29.01.2015 | 01.01.2016 | eingefügt | OGS 2015, 7 |
+| Art. 23 Abs. 2, d. | 29.01.2015 | 01.01.2016 | eingefügt | OGS 2015, 7 |
+| Art. 23 Abs. 2, e. | 29.01.2015 | 01.01.2016 | eingefügt | OGS 2015, 7 |
+| Art. 23 Abs. 3 | 29.01.2015 | 01.01.2016 | geändert | OGS 2015, 7 |
+| Art. 23 Abs. 4 | 29.01.2015 | 01.01.2016 | geändert | OGS 2015, 7 |
+| Art. 23 Abs. 5 | 29.01.2015 | 01.01.2016 | geändert | OGS 2015, 7 |
+| Art. 23 Abs. 6 | 29.01.2015 | 01.01.2016 | geändert | OGS 2015, 7 |
+| Art. 23 Abs. 7 | 29.01.2015 | 01.01.2016 | eingefügt | OGS 2015, 7 |
+| Art. 23a | 29.01.2015 | 01.01.2016 | eingefügt | OGS 2015, 7 |
 | Art. 28 Abs. 2 | 30.04.2009 | 01.07.2009 | geändert | OGS 2009, 20 |
 | Art. 28 Abs. 6 | 18.12.2003 | 01.01.2004 | eingefügt | OGS 2003, 58 |
 | Art. 28a | 30.04.2009 | 01.07.2009 | eingefügt | OGS 2009, 20 |
 | Art. 30 | 30.04.2009 | 01.07.2009 | totalrevidiert | OGS 2009, 20 |
+| Art. 34 Abs. 1 | 29.01.2015 | 01.01.2016 | geändert | OGS 2015, 7 |
+| Art. 36 Abs. 1 | 29.01.2015 | 01.01.2016 | geändert | OGS 2015, 7 |
+| Art. 36 Abs. 2 | 29.01.2015 | 01.01.2016 | geändert | OGS 2015, 7 |
+| Art. 36 Abs. 3 | 29.01.2015 | 01.01.2016 | geändert | OGS 2015, 7 |
+| Art. 36 Abs. 4 | 29.01.2015 | 01.01.2016 | geändert | OGS 2015, 7 |
+| Art. 36 Abs. 5 | 29.01.2015 | 01.01.2016 | geändert | OGS 2015, 7 |
+| Art. 36 Abs. 6 | 29.01.2015 | 01.01.2016 | eingefügt | OGS 2015, 7 |
+| Art. 36 Abs. 7 | 29.01.2015 | 01.01.2016 | eingefügt | OGS 2015, 7 |
+| Art. 36a | 29.01.2015 | 01.01.2016 | eingefügt | OGS 2015, 7 |
+| Art. 36b | 29.01.2015 | 01.01.2016 | eingefügt | OGS 2015, 7 |
+| Art. 38 Abs. 2 | 29.01.2015 | 01.01.2016 | geändert | OGS 2015, 7 |
+| Art. 38 Abs. 3 | 29.01.2015 | 01.01.2016 | geändert | OGS 2015, 7 |
+| Art. 38 Abs. 4 | 29.01.2015 | 01.01.2016 | eingefügt | OGS 2015, 7 |
+| Art. 39 | 29.01.2015 | 01.01.2016 | Titel geändert | OGS 2015, 7 |
+| Art. 39 Abs. 1 | 29.01.2015 | 01.01.2016 | geändert | OGS 2015, 7 |
+| Art. 39 Abs. 2 | 29.01.2015 | 01.01.2016 | geändert | OGS 2015, 7 |
+| Art. 41 Abs. 1 | 29.01.2015 | 01.01.2016 | geändert | OGS 2015, 7 |
+| Art. 41 Abs. 2 | 29.01.2015 | 01.01.2016 | geändert | OGS 2015, 7 |
+| Art. 42 | 29.01.2015 | 01.01.2016 | Titel geändert | OGS 2015, 7 |
+| Art. 42 Abs. 1 | 29.01.2015 | 01.01.2016 | geändert | OGS 2015, 7 |
+| Art. 42 Abs. 2 | 29.01.2015 | 01.01.2016 | geändert | OGS 2015, 7 |
+| Art. 42 Abs. 3 | 29.01.2015 | 01.01.2016 | geändert | OGS 2015, 7 |
+| Art. 42 Abs. 4 | 29.01.2015 | 01.01.2016 | geändert | OGS 2015, 7 |
+| Art. 42 Abs. 5 | 29.01.2015 | 01.01.2016 | geändert | OGS 2015, 7 |
+| Art. 42 Abs. 6 | 29.01.2015 | 01.01.2016 | geändert | OGS 2015, 7 |
+| Art. 42 Abs. 7 | 29.01.2015 | 01.01.2016 | geändert | OGS 2015, 7 |
+| Art. 42 Abs. 8 | 29.01.2015 | 01.01.2016 | geändert | OGS 2015, 7 |
+| Art. 42 Abs. 9 | 29.01.2015 | 01.01.2016 | eingefügt | OGS 2015, 7 |
+| Art. 42 Abs. 10 | 29.01.2015 | 01.01.2016 | eingefügt | OGS 2015, 7 |
+| Art. 42 Abs. 11 | 29.01.2015 | 01.01.2016 | eingefügt | OGS 2015, 7 |
+| Art. 42 Abs. 12 | 29.01.2015 | 01.01.2016 | eingefügt | OGS 2015, 7 |
+| Art. 44 Abs. 2 | 29.01.2015 | 01.01.2016 | geändert | OGS 2015, 7 |
+| Art. 45 Abs. 1 | 29.01.2015 | 01.01.2016 | geändert | OGS 2015, 7 |
+| Art. 45 Abs. 2 | 29.01.2015 | 01.01.2016 | geändert | OGS 2015, 7 |
+| Art. 45 Abs. 3 | 29.01.2015 | 01.01.2016 | geändert | OGS 2015, 7 |
+| Art. 45 Abs. 4 | 29.01.2015 | 01.01.2016 | geändert | OGS 2015, 7 |
+| Art. 45 Abs. 5 | 29.01.2015 | 01.01.2016 | geändert | OGS 2015, 7 |
+| Art. 45 Abs. 6 | 29.01.2015 | 01.01.2016 | geändert | OGS 2015, 7 |
+| Art. 45 Abs. 7 | 29.01.2015 | 01.01.2016 | geändert | OGS 2015, 7 |
+| Art. 45 Abs. 8 | 29.01.2015 | 01.01.2016 | geändert | OGS 2015, 7 |
+| Art. 45 Abs. 9 | 29.01.2015 | 01.01.2016 | eingefügt | OGS 2015, 7 |
 | Art. 49 | 14.04.2011 | 01.06.2011 | totalrevidiert | OGS 2011, 25 |
 | Art. 61 Abs. 5 | 25.11.2008 | 01.01.2009 | geändert | OGS 2008, 98 |
 | Art. 61 Abs. 5 | 21.05.2010 | 01.01.2011 | geändert | OGS 2010, 33 |
 | Art. 62 Abs. 1 | 14.10.2005 | 01.01.2007 | geändert | OGS 2005, 61 |
 | Art. 62 Abs. 2 | 14.10.2005 | 01.01.2007 | geändert | OGS 2005, 61 |
 | Art. 64a | 14.04.2011 | 01.06.2011 | eingefügt | OGS 2011, 25 |
+| Art. 64b | 29.01.2015 | 01.01.2016 | eingefügt | OGS 2015, 7 |
+| Art. 66a | 29.01.2015 | 01.01.2016 | eingefügt | OGS 2015, 7 |
 
 [^1]: SR 700
 [^2]: GDB 101.0
