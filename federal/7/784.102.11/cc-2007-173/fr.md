@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/173"
 title: "Ordonnance de l'OFCOM du 9 mars 2007 sur la gestion des fréquences et les concessions de radiocommunication (OOGC)"
 short: "OOGC"
 lang: "fr"
-version: "2015-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/173/20150901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-173-20150901-fr-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/173/20160101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-173-20160101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ de radiocommunication
 
 784.102.11
 
-du 9 mars 2007 (Etat le 1er septembre 2015)
+du 9 mars 2007 (Etat le 1er janvier 2016)
 
 L’Office fédéral de la communication,
 vu les art. 8, al. 2, 10, al. 4, 12, 16 al. 1, 32, et 56, al. 2, de l’ordonnance du
@@ -687,8 +687,9 @@ Ultra WideBand
 
 8
 
-Nouvelle teneur selon le ch. I de l’O de l’OFCOM du 11 août 2015, en vigueur depuis le
-1er sept. 2015 (RO 2015 2775).
+Nouvelle teneur selon le ch. I de l’O de l’OFCOM du 11 août 2015 (RO 2015 2775).
+Mise à jour selon le ch. I de l’O de l’OFCOM du 23 nov. 2015, en vigueur depuis le
+1er janv. 2016 (RO 2015 4979).
 
 784.102.11
 
@@ -1698,7 +1699,7 @@ mW ERP
 
 Aides à l’audition pour personnes malentendantes 1009-14
 
-9,4000 –
+169,4000 –
 
 169,4875 MHz
 
@@ -1977,21 +1978,6 @@ Equipements radio pour services d’urgences
 0504-02
 0601-16
 
-430,125
-
-–
-
-430,350
-
-MHz
-
-2,5 W ERP
-
-Equipements radio portables à usage
-professionnel (PMR)
-
-0507-06
-
 433,050
 
 –
@@ -2028,6 +2014,8 @@ analogique exclus)
 
 1008-05
 
+433,2375 –
+
 434,5125* MHz
 
 500
@@ -2039,7 +2027,14 @@ télémétrie (audio et vidéo exclus)
 
 1021-05
 
-433,2375 –
+433,6375 –
+
+434,2125* MHz
+
+Télécommande, transmission de données et
+télémétrie (audio et vidéo exclus)
+
+1021-06
 
 14
 
@@ -2049,6 +2044,8 @@ Puissance maximale ou densité maximale
 ou valeur de champ maximale
 
 mW ERP
+
+2,5 W ERP
 
 784.102.11
 
@@ -2062,17 +2059,6 @@ ou valeur de champ maximale
 Utilisation
 
 RIR
-
-434,2125* MHz
-
-2,5 W ERP
-
-Télécommande, transmission de données et
-télémétrie (audio et vidéo exclus)
-
-1021-06
-
-434,040
 
 –
 
@@ -2094,22 +2080,6 @@ certaines conditions)
 
 –
 
-446,100
-
-MHz
-
-500
-
-mW ERP
-
-PMR 446
-
-0507-07
-
-446,100
-
-–
-
 446,200
 
 MHz
@@ -2118,9 +2088,9 @@ MHz
 
 mW ERP
 
-PMR 446 numérique
+PMR 446 analogique / numérique
 
-0507-25
+0507-35
 
 449,800
 
@@ -2130,10 +2100,6 @@ PMR 446 numérique
 
 MHz
 
-Recherche de personnes sur site
-
-0506-22
-
 460,000
 
 –
@@ -2142,8 +2108,17 @@ Recherche de personnes sur site
 
 MHz
 
+15
+
+434,040
+
+Recherche de personnes sur site
+
+0506-22
+
 –17
 
+2,5 W ERP
 dBm EIRP/1250 kHz
 
 Stations de base MCA exploitées à partir d’une
@@ -2228,12 +2203,6 @@ d’aéronefs servant au transport de personnes
 
 0501-10
 
-15
-
-433,6375 –
-
-2,5 W ERP
-
 823,000
 
 –
@@ -2243,8 +2212,6 @@ d’aéronefs servant au transport de personnes
 MHz
 
 20
-
-mW ERP
 
 Microphones sans fil
 
@@ -2282,18 +2249,7 @@ Microphones sans fil
 
 1009-05
 
-784.102.11
-
-Télécommunications
-
-Gamme de fréquences (fréquences collectives)
-
-Puissance maximale ou densité maximale
-ou valeur de champ maximale
-
-Utilisation
-
-RIR
+863,000
 
 –
 
@@ -2325,7 +2281,20 @@ Applications à courte portée non spécifiques
 
 1008-20
 
-863,000
+mW ERP
+
+784.102.11
+
+Télécommunications
+
+Gamme de fréquences (fréquences collectives)
+
+Puissance maximale ou densité maximale
+ou valeur de champ maximale
+
+Utilisation
+
+RIR
 
 –
 
@@ -2503,6 +2472,22 @@ RFID-Tag
 
 1011-07
 
+866,200
+
+–
+
+866,400
+
+MHz
+
+2
+
+W ERP
+
+RFID-Interrogator
+
+1011-07
+
 16
 
 863,000
@@ -2522,11 +2507,8 @@ Utilisation
 
 RIR
 
-W ERP
-
-RFID-Interrogator
-
-1011-07
+–20
+–25
 
 dBm ERP
 dBm/100 kHz ERP
@@ -2534,26 +2516,12 @@ dBm/100 kHz ERP
 RFID-Tag
 
 1011-07
-1011-07
-
-–
-
-866,400
-
-MHz
-
-2
-
-866,500
 
 –
 
 867,300
 
 MHz
-
-–20
-–25
 
 866,800
 
@@ -2568,6 +2536,8 @@ MHz
 W ERP
 
 RFID-Interrogator
+
+1011-07
 
 866,885
 
@@ -2602,6 +2572,10 @@ dBm/100 kHz ERP
 RFID-Tag
 
 1011-07
+
+17
+
+866,500
 
 867,400
 
@@ -2766,10 +2740,6 @@ Applications à courte portée non spécifiques
 (audio et vidéo exclus)
 
 1008-10
-
-17
-
-866,200
 
 784.102.11
 
