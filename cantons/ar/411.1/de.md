@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "411.1"
 title: "Verordnung zum Gesetz über Schule und Bildung"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/7957/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/7959/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2183"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 zum Gesetz über Schule und Bildung
 (Schulverordnung)
-vom 26. März 2001 (Stand 1. Januar 2015)
+vom 26. März 2001 (Stand 1. Januar 2016)
 
 Der Kantonsrat von Appenzell Ausserrhoden,
 gestützt auf Art. 53 des Gesetzes vom 24. September 2000 über Schule und
@@ -37,7 +37,7 @@ Vereinbarungen, welche für die Volksschulstufe eine Zusammenarbeit unter Gemein
 3
 
 Entsprechende Vereinbarungen von Gemeinden mit privaten Schulen sind
-durch das Departement Bildung zu genehmigen.
+durch das Departement Bildung und Kultur zu genehmigen. *
 Art. 2
 
 Volksschulangebote des Kantons
@@ -90,7 +90,7 @@ Kindergartenklassen können von einer oder zwei Lehrpersonen geführt
 werden. Art. 5 Abs. 2 gilt sinngemäss.
 3
 
-Das Departement Bildung kann auf schriftliches Gesuch hin Organisationsmodelle bewilligen, welche den Unterricht in stufenübergreifenden Lerngruppen organisieren.
+Das Departement Bildung und Kultur kann auf schriftliches Gesuch hin Organisationsmodelle bewilligen, welche den Unterricht in stufenübergreifenden Lerngruppen organisieren. *
 4
 
 Für die organisatorische Umsetzung im Rahmen der Blockzeiten gilt
@@ -125,7 +125,8 @@ nicht angezeigt ist, ein Einschulungsjahr oder eine Einführungsklasse anbieten.
 Primarklasse; die Einführungsklasse dauert zwei Jahre zwischen Kindergarten und zweiter Primarklasse. Der Regierungsrat kann dazu weitere Einzelheiten regeln.
 4
 
-Das Departement Bildung kann auf schriftliches Gesuch hin Organisationsmodelle bewilligen, welche den Unterricht in altersdurchmischten und klassen- bzw. stufenübergreifenden Lerngruppen organisieren. *
+Das Departement Bildung und Kultur kann auf schriftliches Gesuch hin Organisationsmodelle bewilligen, welche den Unterricht in altersdurchmischten
+und klassen- bzw. stufenübergreifenden Lerngruppen organisieren. *
 Art. 6
 
 Sekundarstufe I
@@ -150,7 +151,8 @@ separatives Modell (Sekundarschule, Realschule).
 
 4
 
-Das Departement Bildung kann für die Sekundarstufe I andere Organisationsmodelle bewilligen. *
+Das Departement Bildung und Kultur kann für die Sekundarstufe I andere
+Organisationsmodelle bewilligen. *
 Art. 7 *
 
 Klassengrössen
@@ -219,12 +221,11 @@ Richtlinien. *
 
 Die Gemeinden erstellen auf der Basis der vom Regierungsrat erlassenen
 Richtlinien zu den sonderpädagogischen Angeboten in den Gemeinden ein
-Konzept, das vom Departement Bildung genehmigt wird. *
+Konzept, das vom Departement Bildung und Kultur genehmigt wird. *
 5
 
-Das Departement Bildung unterstützt die Gemeinden durch Beratung und
-Unterstützung, namentlich durch den Schulpsychologischen Dienst und die
-zuständige Fachstelle. *
+Das Departement Bildung und Kultur unterstützt die Gemeinden durch Beratung und Unterstützung, namentlich durch den Schulpsychologischen
+Dienst und die zuständige Fachstelle. *
 Art. 10
 1
 
@@ -240,7 +241,9 @@ Ausserrhodische Gesetzessammlung
 
 2
 
-Das Departement Bildung ist zuständig für die Erteilung einer Kostengutsprache sowie für den Vollzug der über die Förderangebote in den Gemeinden gemäss Art. 9 hinausgehenden Massnahmen. *
+Das Departement Bildung und Kultur ist zuständig für die Erteilung einer
+Kostengutsprache sowie für den Vollzug der über die Förderangebote in den
+Gemeinden gemäss Art. 9 hinausgehenden Massnahmen. *
 3
 
 …*
@@ -280,7 +283,7 @@ Der Regierungsrat erteilt diesen Zentren Leistungsaufträge, die insbesondere da
 und die Qualitätssicherung regeln. *
 7
 
-Das Departement Bildung regelt die weiteren Einzelheiten. *
+Das Departement Bildung und Kultur regelt die weiteren Einzelheiten. *
 
 Art. 12 *
 
@@ -289,8 +292,7 @@ Art. 12 *
 Art. 12a * Schulen für Hochbegabte
 1
 
-Das Departement Bildung kann auf schriftliches Gesuch der Erziehungsberechtigten hin im Einzelfall, nach Rücksprache mit der Gemeinde, eine
-Kostengutsprache für den Besuch von Schulen für Hochbegabte erteilen.
+Das Departement Bildung und Kultur kann auf schriftliches Gesuch der Erziehungsberechtigten hin im Einzelfall, nach Rücksprache mit der Gemeinde, eine Kostengutsprache für den Besuch von Schulen für Hochbegabte erteilen. *
 2
 
 Eine Kostengutsprache wird erteilt, wenn die Hochbegabung ausgewiesen
@@ -306,14 +308,14 @@ Ausserrhodische Gesetzessammlung
 
 Anerkannt sind Schulen, die in der Interkantonalen Vereinbarung für Schulen mit spezifisch-strukturierten Angeboten für Hochbegabte1) aufgeführt sind
 und für die der Kanton Appenzell Ausserrhoden Zahlungsbereitschaft deklariert hat. Wenn für eine Begabung kein Schulangebot aufgeführt ist, kann
-das Departement Bildung weitere Schulen anerkennen.
+das Departement Bildung und Kultur weitere Schulen anerkennen. *
 4
 
 Die betreffende Gemeinde trägt einen Viertel, der Kanton drei Viertel des
 Schulgeldes. Der Aufenthaltsgemeinde wird kein pauschaler Betriebskostenbeitrag gemäss Art. 45 Schulgesetz ausgerichtet.
 5
 
-Der Regierungsrat erlässt die notwendigen Weisungen. Er kann die Kompetenz an das Departement Bildung delegieren.
+Der Regierungsrat erlässt die notwendigen Weisungen. Er kann die Kompetenz an das Departement Bildung und Kultur delegieren. *
 Art. 13 *
 
 …
@@ -332,7 +334,7 @@ Musikschulen
 
 1
 
-Das Departement Bildung schliesst mit den Trägern der Musikschulen Leistungsvereinbarungen ab.
+Das Departement Bildung und Kultur schliesst mit den Trägern der Musikschulen Leistungsvereinbarungen ab. *
 2
 
 Die Vereinbarungen enthalten die Bedingungen, welche Voraussetzung für
@@ -383,8 +385,7 @@ Schuleintritt
 Der Eintritt in die Primarstufe erfolgt in der Regel aus dem zweiten Kindergartenjahr.
 2
 
-Ein Übertritt vom ersten Kindergartenjahr in die Primarstufe ist in Ausnahmefällen möglich. Die Schulleitung entscheidet auf Antrag der Erziehungsberechtigten darüber. Sie stützt sich auf die Beurteilung der Kindergartenlehrkraft und kann wenn nötig eine Abklärung bei Fachpersonen der
-sonderpädagogischen Zentren anordnen.
+Ein Übertritt vom ersten Kindergartenjahr in die Primarstufe ist in Ausnahmefällen möglich. Die Schulleitung entscheidet auf Antrag der Erziehungsberechtigten darüber. Sie stützt sich auf die Beurteilung der Kindergartenlehrkraft und kann wenn nötig eine Abklärung bei Fachpersonen der sonderpädagogischen Zentren anordnen.
 3
 
 Kindergarten- und Schuleintritt erfolgen grundsätzlich auf Beginn eines
@@ -400,7 +401,7 @@ wird. Sofern das Kind nicht der Regelklasse zugeteilt werden soll oder andere be
 Kindergartenjahrs, stützt sich die Schulleitung auf die Abklärung von Fachpersonen der sonderpädagogischen Zentren.
 2
 
-Über die Zuweisung zur Sonderschulung entscheidet das Departement Bildung.
+Über die Zuweisung zur Sonderschulung entscheidet das Departement Bildung und Kultur. *
 3
 
 Bei der Festlegung des Schulangebots haben die Erziehungsberechtigten
@@ -461,12 +462,14 @@ Anderslautende Vereinbarungen zwischen den Gemeinden bleiben
 vorbehalten. *
 2
 
-Wenn zwischen zwei Gemeinden keine Vereinbarung über einen abweichenden Schulort von einzelnen Lernenden zustande kommt, kann das Departement Bildung schulpflichtigen Lernenden den Schulbesuch in einer andern Gemeinde bewilligen und die Höhe des Schulgelds für die entlastete
-Gemeinde festlegen.
+Wenn zwischen zwei Gemeinden keine Vereinbarung über einen abweichenden Schulort von einzelnen Lernenden zustande kommt, kann das Departement Bildung und Kultur schulpflichtigen Lernenden den Schulbesuch
+in einer andern Gemeinde bewilligen und die Höhe des Schulgelds für die
+entlastete Gemeinde festlegen. *
 3
 
-Die Erziehungsberechtigten haben beim Departement Bildung ein Gesuch
-einzureichen. Gründe für einen abweichenden Schulort können unter anderem unzumutbare Schulwege sein.
+Die Erziehungsberechtigten haben beim Departement Bildung und Kultur
+ein Gesuch einzureichen. Gründe für einen abweichenden Schulort können
+unter anderem unzumutbare Schulwege sein. *
 
 8
 
@@ -600,8 +603,8 @@ Anerkennung der Lehrdiplome
 Die Lehrenden verfügen über anerkannte Lehrdiplome für die zu unterrichtende Stufe gemäss den Diplomanerkennungen der Erziehungsdirektorenkonferenz.
 2
 
-Das Departement Bildung entscheidet über die Gleichwertigkeit anderer
-Lehrdiplome.
+Das Departement Bildung und Kultur entscheidet über die Gleichwertigkeit
+anderer Lehrdiplome. *
 Art. 28
 
 Berufsauftrag
@@ -749,7 +752,7 @@ Erteilt eine Schulleiterin oder ein Schulleiter mit einem Teilpensum noch
 Unterricht, sind die beiden Funktionen anstellungsmässig zu trennen.
 6
 
-Gegen Entscheide der Schulleitung kann innert 20 Tagen bei der Schulkommission, bei Volksschulangeboten des Kantons beim Departement Bildung Rekurs eingereicht werden. *
+Gegen Entscheide der Schulleitung kann innert 20 Tagen bei der Schulkommission, bei Volksschulangeboten des Kantons beim Departement Bildung und Kultur Rekurs eingereicht werden. *
 7
 
 Der Regierungsrat erlässt Weisungen zur Schaffung von Schulleitungen,
@@ -771,15 +774,15 @@ Die Evaluation der Schulqualität, der Qualitätssicherung und Qualitätsentwick
 2
 
 Die Evaluation besteht aus einer internen und einer externen Beurteilung.
-Für den internen Teil sind organisatorisch und finanziell die einzelnen Schulen zuständig, für den externen Teil das Departement Bildung. Dieses erlässt
-Weisungen zur Organisation.
+Für den internen Teil sind organisatorisch und finanziell die einzelnen Schulen zuständig, für den externen Teil das Departement Bildung und Kultur.
+Dieses erlässt Weisungen zur Organisation. *
 3
 
 Die Beurteilung erfolgt in der Regel alle 3–5 Jahre.
 
 3bis
 
-Das Departement Bildung führt regelmässig in den Volksschulen rechenschaftsorientierte Erhebungen durch. *
+Das Departement Bildung und Kultur führt regelmässig in den Volksschulen rechenschaftsorientierte Erhebungen durch. *
 4
 
 Schulkommission und Gemeinderat werden schriftlich über das Ergebnis
@@ -807,8 +810,9 @@ Im Hinblick auf die unterschiedliche Sozialisation von Mädchen und Knaben und z
 
 5
 
-Das Departement Bildung kann für einzelne Schulen oder Gemeinden Abweichungen von den Lehrplänen bewilligen, insbesondere im Rahmen von
-Schulversuchen.
+Das Departement Bildung und Kultur kann für einzelne Schulen oder
+Gemeinden Abweichungen von den Lehrplänen bewilligen, insbesondere im
+Rahmen von Schulversuchen. *
 Art. 35a * Unterrichtszeit, Stundenpläne
 1
 
@@ -846,11 +850,9 @@ Ergeben sich auf der Sekundarstufe I ausnahmsweise unterrichtsfreie Zwischenlekt
 und eine Ansprechperson zur Verfügung.
 6
 
-Das Departement Bildung erlässt Rahmenbedingungen zur Umsetzung der
-Blockzeit, welche mindestens zwei Organisationsmodelle für die Umsetzung
-im Kindergarten vorsehen. Das Departement Bildung kann auf schriftliches
-Gesuch der Gemeinde hin in begründeten Fällen Abweichungen von den
-Vorgaben bewilligen.
+Das Departement Bildung und Kultur erlässt Rahmenbedingungen zur Umsetzung der Blockzeit, welche mindestens zwei Organisationsmodelle für die
+Umsetzung im Kindergarten vorsehen. Das Departement Bildung und Kultur
+kann auf schriftliches Gesuch der Gemeinde hin in begründeten Fällen Abweichungen von den Vorgaben bewilligen. *
 Art. 35b * Tagesstrukturen
 1
 
@@ -859,20 +861,18 @@ unterstützen, welche die Betreuung in der Schule über die eigentliche Unterric
 erhoben werden.
 2
 
-Das Departement Bildung erlässt Rahmenbedingungen zur Umsetzung bedarfsgerechter Tagesstrukturen und kann den Gemeinden die Führung und
-Organisation der Schule als Tagesschule bewilligen.
+Das Departement Bildung und Kultur erlässt Rahmenbedingungen zur Umsetzung bedarfsgerechter Tagesstrukturen und kann den Gemeinden die
+Führung und Organisation der Schule als Tagesschule bewilligen. *
 Art. 36
 
 Lehrmittel
 
 1
 
-Der Einkauf und die Auslieferung der verbindlichen und empfohlenen Lehrmittel erfolgt durch das Departement Bildung. Es kann diese Aufgabe der
-Lehrmittelverwaltung eines andern Kantons oder Privaten übertragen. *
+Der Einkauf und die Auslieferung der verbindlichen und empfohlenen Lehrmittel erfolgt durch das Departement Bildung und Kultur. Es kann diese Aufgabe der Lehrmittelverwaltung eines andern Kantons oder Privaten übertragen. *
 2
 
-Das Departement Bildung kann in Ausnahmefällen eigene Lehrmittel produzieren.
-
+Das Departement Bildung und Kultur kann in Ausnahmefällen eigene Lehrmittel produzieren. *
 15
 
 411.1
@@ -897,8 +897,9 @@ Das Schuljahr beginnt nach den Sommerferien und umfasst 40 Schulwochen.
 2
 
 Mindestens zehn der zwölf Ferienwochen werden für alle Schulen im
-Kannton einheitlich festgelegt. Das Departement Bildung kann Ausnahmen
-bewilligen, insbesondere für Grenzgemeinden und private Schulen.
+Kannton einheitlich festgelegt. Das Departement Bildung und Kultur kann
+Ausnahmen bewilligen, insbesondere für Grenzgemeinden und private
+Schulen. *
 3
 
 Die Schulträger haben das Recht, ohne Anrechnung an die Feriendauer
@@ -919,7 +920,8 @@ Steuerung und des Qualitätsmanagements. Ihre Angebote gegenüber Lehrenden, Sch
 im Sinne wirksamer und wirtschaftlicher Dienstleistungen.
 2
 
-Das Departement Bildung erlässt für die einzelnen Fachstellen Pflichtenhefte.
+Das Departement Bildung und Kultur erlässt für die einzelnen Fachstellen
+Pflichtenhefte. *
 3
 
 Das Grundangebot gegenüber den Gemeinden und Lehrenden gemäss
@@ -979,8 +981,8 @@ d)
 Planung, Realisierung und Auswertung von Vereinbarungen mit
 Sonderschulen und Leistungsaufträgen für die sonderpädagogischen
 Zentren;
-Unterstützung der Gemeinden in der Umsetzung der sonderpädagogischen Konzepte, insbesondere bei den integrativen heilpädagogischen
-Massnahmen, der Förderung fremdsprachiger Kinder und der Begabtenförderung;
+Unterstützung der Gemeinden in der Umsetzung der sonderpädagogischen Konzepte, insbesondere bei den integrativen heilpädagogischen Massnahmen, der Förderung fremdsprachiger Kinder und der
+Begabtenförderung;
 Koordination alternativer Bildungsangebote auf Stufe Kanton, insbesondere bei besonders begabten Lernenden oder bei Brückenangeboten für Lernende mit ausserordentlichen Schulschwierigkeiten;
 interkantonale Zusammenarbeit und Koordination sowie Kontakt zum
 Bundesamt für Sozialversicherungen.
@@ -997,7 +999,7 @@ Schulmedizinisches Angebot
 
 Der Regierungsrat regelt den ärztlichen und zahnärztlichen Dienst an den
 öffentlichen Schulen in einer speziellen Verordnung. Die Aufsicht liegt beim
-Departement Gesundheit.
+Departement Gesundheit und Soziales. *
 17
 
 411.1
@@ -1043,8 +1045,8 @@ Gemeinden das volle Schulgeld für den Besuch einer auswärtigen, öffentlichen 
 
 5
 
-Die Gemeinden melden dem Departement Bildung jährlich die Anzahl der
-Lernenden gemäss Abs. 1. Stichtag ist der 1. Januar. *
+Die Gemeinden melden dem Departement Bildung und Kultur jährlich die
+Anzahl der Lernenden gemäss Abs. 1. Stichtag ist der 1. Januar. *
 6
 
 Die Beiträge werden je zur Hälfte im ersten und im dritten Quartal des Kalenderjahres ausbezahlt.
@@ -1054,7 +1056,8 @@ Kantonsbeiträge an die Weiterbildung von Lehrenden
 
 1
 
-Die Kosten für die von den Gemeinden bewilligten individuellen Weiterbildungen von Lehrenden gemäss Art. 28 Anstellungsverordnung Volksschule1) tragen die Gemeinden. *
+Die Kosten für die von den Gemeinden bewilligten individuellen Weiterbildungen von Lehrenden gemäss Art. 28 Anstellungsverordnung Volksschule1)
+tragen die Gemeinden. *
 2
 
 Die Kosten für die vom Kanton angeordneten und durchgeführten Weiterbildungen von Lehrenden gemäss Art. 27 Anstellungsverordnung Volksschule trägt der Kanton. *
@@ -1513,6 +1516,22 @@ Beschluss
 24.03.2014
 24.03.2014
 24.03.2014
+11.05.2015
+11.05.2015
+11.05.2015
+11.05.2015
+11.05.2015
+11.05.2015
+11.05.2015
+11.05.2015
+11.05.2015
+11.05.2015
+11.05.2015
+11.05.2015
+11.05.2015
+11.05.2015
+11.05.2015
+11.05.2015
 
 Inkrafttreten
 01.08.2009
@@ -1553,6 +1572,22 @@ Inkrafttreten
 01.01.2015
 01.01.2015
 01.01.2015
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 
 Element
 Art. 7
@@ -1593,6 +1628,22 @@ Art. 36 Abs. 4
 Art. 47
 Art. 47 Abs. 1
 Art. 47 Abs. 2
+Art. 1 Abs. 3
+Art. 4 Abs. 3
+Art. 5 Abs. 4
+Art. 6 Abs. 4
+Art. 9 Abs. 4
+Art. 9 Abs. 5
+Art. 10 Abs. 2
+Art. 11 Abs. 7
+Art. 12a Abs. 1
+Art. 12a Abs. 3
+Art. 12a Abs. 5
+Art. 16 Abs. 1
+Art. 20 Abs. 2
+Art. 22 Abs. 2
+Art. 22 Abs. 3
+Art. 27 Abs. 2
 
 Änderung
 totalrevidiert
@@ -1631,6 +1682,22 @@ geändert
 geändert
 geändert
 Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 
@@ -1674,20 +1741,115 @@ Lf. Nr. / Abl.
 1272 / 2014, S. 367
 1272 / 2014, S. 367
 1272 / 2014, S. 367
+1287 / 2015, S. 588
+1287 / 2015, S. 588
+1287 / 2015, S. 588
+1287 / 2015, S. 588
+1287 / 2015, S. 588
+1287 / 2015, S. 588
+1287 / 2015, S. 588
+1287 / 2015, S. 588
+1287 / 2015, S. 588
+1287 / 2015, S. 588
+1287 / 2015, S. 588
+1287 / 2015, S. 588
+1287 / 2015, S. 588
+1287 / 2015, S. 588
+1287 / 2015, S. 588
+1287 / 2015, S. 588
 
 23
 
 411.1
+Beschluss
+11.05.2015
+11.05.2015
+11.05.2015
+11.05.2015
+11.05.2015
+11.05.2015
+11.05.2015
+11.05.2015
+11.05.2015
+11.05.2015
+11.05.2015
+11.05.2015
+
+24
 
 Ausserrhodische Gesetzessammlung
 
+Inkrafttreten
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+
+Element
+Art. 33 Abs. 6
+Art. 34 Abs. 2
+Art. 34 Abs. 3bis
+Art. 35 Abs. 5
+Art. 35a Abs. 6
+Art. 35b Abs. 2
+Art. 36 Abs. 1
+Art. 36 Abs. 2
+Art. 37 Abs. 2
+Art. 38 Abs. 2
+Art. 42 Abs. 1
+Art. 44 Abs. 5
+
+Änderung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+
+Lf. Nr. / Abl.
+1287 / 2015, S. 588
+1287 / 2015, S. 588
+1287 / 2015, S. 588
+1287 / 2015, S. 588
+1287 / 2015, S. 588
+1287 / 2015, S. 588
+1287 / 2015, S. 588
+1287 / 2015, S. 588
+1287 / 2015, S. 588
+1287 / 2015, S. 588
+1287 / 2015, S. 588
+1287 / 2015, S. 588
+
+Ausserrhodische Gesetzessammlung
+
+411.1
+
 Änderungstabelle - Nach Artikel
 Element
+Art. 1 Abs. 3
 Art. 2 Abs. 1
 Art. 4
+Art. 4 Abs. 3
+Art. 5 Abs. 4
 Art. 5 Abs. 4
 Art. 6 Abs. 1
 Art. 6 Abs. 3
+Art. 6 Abs. 4
 Art. 6 Abs. 4
 Art. 7
 Art. 8
@@ -1700,9 +1862,12 @@ Art. 9 Abs. 1
 Art. 9 Abs. 2
 Art. 9 Abs. 3
 Art. 9 Abs. 4
+Art. 9 Abs. 4
+Art. 9 Abs. 5
 Art. 9 Abs. 5
 Art. 10
 Art. 10 Abs. 1
+Art. 10 Abs. 2
 Art. 10 Abs. 2
 Art. 10 Abs. 3
 Art. 10 Abs. 4
@@ -1713,261 +1878,513 @@ Art. 11 Abs. 4
 Art. 11 Abs. 5
 Art. 11 Abs. 6
 Art. 11 Abs. 7
+Art. 11 Abs. 7
 Art. 12
 Art. 12a
+Art. 12a Abs. 1
+Art. 12a Abs. 3
+Art. 12a Abs. 5
 Art. 13
 Art. 13 Abs. 1, b)
 Art. 13 Abs. 1, c)
 Art. 13 Abs. 1, d)
 Art. 13 Abs. 2, a)
 Art. 13 Abs. 2, d)
+
+Beschluss
+11.05.2015
+24.03.2014
+02.06.2008
+11.05.2015
+02.06.2008
+11.05.2015
+24.09.2007
+24.03.2014
+24.09.2007
+11.05.2015
+02.06.2008
+24.09.2007
+24.09.2007
+24.09.2007
+24.09.2007
+24.09.2007
+24.09.2007
+24.09.2007
+24.09.2007
+24.09.2007
+24.09.2007
+11.05.2015
+24.09.2007
+11.05.2015
+24.09.2007
+24.09.2007
+24.09.2007
+11.05.2015
+24.09.2007
+24.09.2007
+24.09.2007
+24.09.2007
+24.09.2007
+24.09.2007
+24.09.2007
+24.09.2007
+24.09.2007
+11.05.2015
+24.09.2007
+02.06.2008
+11.05.2015
+11.05.2015
+11.05.2015
+24.03.2014
+13.09.2004
+13.09.2004
+13.09.2004
+24.09.2007
+24.09.2007
+
+Inkrafttreten
+01.01.2016
+01.01.2015
+01.08.2009
+01.01.2016
+01.08.2009
+01.01.2016
+01.01.2008
+01.01.2015
+01.01.2008
+01.01.2016
+01.08.2009
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2016
+01.01.2008
+01.01.2016
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2016
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2016
+01.01.2008
+01.08.2009
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2015
+01.10.2004
+01.10.2004
+01.10.2004
+01.01.2008
+01.01.2008
+
+Änderung
+geändert
+geändert
+totalrevidiert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+totalrevidiert
+Titel geändert
+aufgehoben
+aufgehoben
+geändert
+geändert
+aufgehoben
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+aufgehoben
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+aufgehoben
+eingefügt
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+
+Lf. Nr. / Abl.
+1287 / 2015, S. 588
+1272 / 2014, S. 367
+1084 / 2008, S. 495
+1287 / 2015, S. 588
+1084 / 2008, S. 495
+1287 / 2015, S. 588
+1055 / 2007, S. 993
+1272 / 2014, S. 367
+1055 / 2007, S. 993
+1287 / 2015, S. 588
+1084 / 2008, S. 495
+1025 / 2007, S. 1012
+1025 / 2007, S. 1012
+1025 / 2007, S. 1012
+1025 / 2007, S. 1012
+1025 / 2007, S. 1012
+1025 / 2007, S. 1012
+1025 / 2007, S. 1012
+1025 / 2007, S. 1012
+1025 / 2007, S. 1012
+1025 / 2007, S. 1012
+1287 / 2015, S. 588
+1025 / 2007, S. 1012
+1287 / 2015, S. 588
+1025 / 2007, S. 1012
+1025 / 2007, S. 1012
+1025 / 2007, S. 1012
+1287 / 2015, S. 588
+1025 / 2007, S. 1012
+1025 / 2007, S. 1012
+1025 / 2007, S. 1012
+1025 / 2007, S. 1012
+1025 / 2007, S. 1012
+1025 / 2007, S. 1012
+1025 / 2007, S. 1012
+1025 / 2007, S. 1012
+1025 / 2007, S. 1012
+1287 / 2015, S. 588
+1025 / 2007, S. 1012
+1084 / 2008, S. 495
+1287 / 2015, S. 588
+1287 / 2015, S. 588
+1287 / 2015, S. 588
+1272 / 2014, S. 367
+899 / 2004, S. 807
+899 / 2004, S. 807
+899 / 2004, S. 807
+1055 / 2007, S. 993
+1055 / 2007, S. 993
+
+25
+
+411.1
+Element
 Art. 13 Abs. 4
 Art. 14
 Art. 15
+Art. 16 Abs. 1
 Art. 17
+Art. 20 Abs. 2
 Art. 22 Abs. 1
 Art. 22 Abs. 1bis
 Art. 22 Abs. 1ter
 Art. 22 Abs. 1quater
 Art. 22 Abs. 1quinquies
+Art. 22 Abs. 2
+Art. 22 Abs. 3
 Art. 23
 Art. 23 Abs. 1
-
-24
-
-Beschluss
-24.03.2014
-02.06.2008
-02.06.2008
-24.09.2007
-24.03.2014
-24.09.2007
-02.06.2008
-24.09.2007
-24.09.2007
-24.09.2007
-24.09.2007
-24.09.2007
-24.09.2007
-24.09.2007
-24.09.2007
-24.09.2007
-24.09.2007
-24.09.2007
-24.09.2007
-24.09.2007
-24.09.2007
-24.09.2007
-24.09.2007
-24.09.2007
-24.09.2007
-24.09.2007
-24.09.2007
-24.09.2007
-24.09.2007
-24.09.2007
-24.09.2007
-02.06.2008
-24.03.2014
-13.09.2004
-13.09.2004
-13.09.2004
-24.09.2007
-24.09.2007
-13.09.2004
-24.03.2014
-24.09.2007
-24.09.2007
-02.06.2008
-02.06.2008
-02.06.2008
-02.06.2008
-02.06.2008
-24.03.2014
-24.03.2014
-
-Inkrafttreten
-01.01.2015
-01.08.2009
-01.08.2009
-01.01.2008
-01.01.2015
-01.01.2008
-01.08.2009
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.08.2009
-01.01.2015
-01.10.2004
-01.10.2004
-01.10.2004
-01.01.2008
-01.01.2008
-01.10.2004
-01.01.2015
-01.01.2008
-01.01.2008
-01.08.2009
-01.08.2009
-01.08.2009
-01.08.2009
-01.08.2009
-01.01.2015
-01.01.2015
-
-Änderung
-geändert
-totalrevidiert
-geändert
-geändert
-aufgehoben
-geändert
-totalrevidiert
-Titel geändert
-aufgehoben
-aufgehoben
-geändert
-geändert
-aufgehoben
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-Titel geändert
-aufgehoben
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
-aufgehoben
-aufgehoben
-geändert
-geändert
-aufgehoben
-eingefügt
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-Titel geändert
-geändert
-
-Lf. Nr. / Abl.
-1272 / 2014, S. 367
-1084 / 2008, S. 495
-1084 / 2008, S. 495
-1055 / 2007, S. 993
-1272 / 2014, S. 367
-1055 / 2007, S. 993
-1084 / 2008, S. 495
-1025 / 2007, S. 1012
-1025 / 2007, S. 1012
-1025 / 2007, S. 1012
-1025 / 2007, S. 1012
-1025 / 2007, S. 1012
-1025 / 2007, S. 1012
-1025 / 2007, S. 1012
-1025 / 2007, S. 1012
-1025 / 2007, S. 1012
-1025 / 2007, S. 1012
-1025 / 2007, S. 1012
-1025 / 2007, S. 1012
-1025 / 2007, S. 1012
-1025 / 2007, S. 1012
-1025 / 2007, S. 1012
-1025 / 2007, S. 1012
-1025 / 2007, S. 1012
-1025 / 2007, S. 1012
-1025 / 2007, S. 1012
-1025 / 2007, S. 1012
-1025 / 2007, S. 1012
-1025 / 2007, S. 1012
-1025 / 2007, S. 1012
-1025 / 2007, S. 1012
-1084 / 2008, S. 495
-1272 / 2014, S. 367
-899 / 2004, S. 807
-899 / 2004, S. 807
-899 / 2004, S. 807
-1055 / 2007, S. 993
-1055 / 2007, S. 993
-899 / 2004, S. 807
-1272 / 2014, S. 367
-1055 / 2007, S. 993
-1055 / 2007, S. 993
-1084 / 2008, S. 495
-1084 / 2008, S. 495
-1084 / 2008, S. 495
-1084 / 2008, S. 495
-1084 / 2008, S. 495
-1272 / 2014, S. 367
-1272 / 2014, S. 367
-
-Ausserrhodische Gesetzessammlung
-
-Element
 Art. 23 Abs. 2
 Art. 23 Abs. 2
 Art. 23 Abs. 3
 Art. 23 Abs. 4
 Art. 26 Abs. 2, d)
 Art. 26 Abs. 2, e)
+Art. 27 Abs. 2
 Art. 29
 Art. 30 Abs. 1
 Art. 30 Abs. 1
 Art. 30 Abs. 3
 Art. 30 Abs. 4
 Art. 33 Abs. 6
+Art. 33 Abs. 6
+Art. 34 Abs. 2
+Art. 34 Abs. 3bis
 Art. 34 Abs. 3bis
 Art. 35
 Art. 35 Abs. 1
 Art. 35 Abs. 3
 Art. 35 Abs. 4
+Art. 35 Abs. 5
 Art. 35a
+Art. 35a Abs. 6
 Art. 35b
+Art. 35b Abs. 2
 Art. 36 Abs. 1
+Art. 36 Abs. 1
+Art. 36 Abs. 2
 Art. 36 Abs. 3
 Art. 36 Abs. 4
+Art. 37 Abs. 2
+Art. 38 Abs. 2
 Art. 41
+Art. 42 Abs. 1
 Art. 44 Abs. 2
 Art. 44 Abs. 3
 Art. 44 Abs. 4
+Art. 44 Abs. 5
+
+26
+
+Ausserrhodische Gesetzessammlung
+
+Beschluss
+13.09.2004
+24.03.2014
+24.09.2007
+11.05.2015
+24.09.2007
+11.05.2015
+02.06.2008
+02.06.2008
+02.06.2008
+02.06.2008
+02.06.2008
+11.05.2015
+11.05.2015
+24.03.2014
+24.03.2014
+24.09.2007
+24.03.2014
+24.03.2014
+24.03.2014
+20.02.2012
+20.02.2012
+11.05.2015
+02.06.2008
+20.02.2012
+24.03.2014
+02.06.2008
+02.06.2008
+02.06.2008
+11.05.2015
+11.05.2015
+02.06.2008
+11.05.2015
+02.06.2008
+02.06.2008
+02.06.2008
+02.06.2008
+11.05.2015
+02.06.2008
+11.05.2015
+02.06.2008
+11.05.2015
+24.03.2014
+11.05.2015
+11.05.2015
+24.03.2014
+24.03.2014
+11.05.2015
+11.05.2015
+24.09.2007
+11.05.2015
+24.09.2007
+24.09.2007
+24.09.2007
+24.09.2007
+
+Inkrafttreten
+01.10.2004
+01.01.2015
+01.01.2008
+01.01.2016
+01.01.2008
+01.01.2016
+01.08.2009
+01.08.2009
+01.08.2009
+01.08.2009
+01.08.2009
+01.01.2016
+01.01.2016
+01.01.2015
+01.01.2015
+01.01.2008
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2013
+01.01.2013
+01.01.2016
+01.08.2009
+01.01.2013
+01.01.2015
+01.08.2009
+01.08.2009
+01.08.2009
+01.01.2016
+01.01.2016
+01.08.2009
+01.01.2016
+01.08.2009
+01.08.2009
+01.08.2009
+01.08.2009
+01.01.2016
+01.08.2009
+01.01.2016
+01.08.2009
+01.01.2016
+01.01.2015
+01.01.2016
+01.01.2016
+01.01.2015
+01.01.2015
+01.01.2016
+01.01.2016
+01.01.2008
+01.01.2016
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+
+Änderung
+geändert
+aufgehoben
+aufgehoben
+geändert
+aufgehoben
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+eingefügt
+geändert
+Titel geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+
+Lf. Nr. / Abl.
+899 / 2004, S. 807
+1272 / 2014, S. 367
+1055 / 2007, S. 993
+1287 / 2015, S. 588
+1055 / 2007, S. 993
+1287 / 2015, S. 588
+1084 / 2008, S. 495
+1084 / 2008, S. 495
+1084 / 2008, S. 495
+1084 / 2008, S. 495
+1084 / 2008, S. 495
+1287 / 2015, S. 588
+1287 / 2015, S. 588
+1272 / 2014, S. 367
+1272 / 2014, S. 367
+1055 / 2007, S. 993
+1272 / 2014, S. 367
+1272 / 2014, S. 367
+1272 / 2014, S. 367
+1207 / 2012, S. 262
+1207 / 2012, S. 262
+1287 / 2015, S. 588
+1090 / 2008, S. 500
+1207 / 2012, S. 262
+1272 / 2014, S. 367
+1084 / 2008, S. 495
+1084 / 2008, S. 495
+1084 / 2008, S. 495
+1287 / 2015, S. 588
+1287 / 2015, S. 588
+1084 / 2008, S. 495
+1287 / 2015, S. 588
+1084 / 2008, S. 495
+1084 / 2008, S. 495
+1084 / 2008, S. 495
+1084 / 2008, S. 495
+1287 / 2015, S. 588
+1084 / 2008, S. 495
+1287 / 2015, S. 588
+1084 / 2008, S. 495
+1287 / 2015, S. 588
+1272 / 2014, S. 367
+1287 / 2015, S. 588
+1287 / 2015, S. 588
+1272 / 2014, S. 367
+1272 / 2014, S. 367
+1287 / 2015, S. 588
+1287 / 2015, S. 588
+1055 / 2007, S. 993
+1287 / 2015, S. 588
+1025 / 2007, S. 1012
+1025 / 2007, S. 1012
+1025 / 2007, S. 1012
+1025 / 2007, S. 1012
+
+Ausserrhodische Gesetzessammlung
+
+Element
 Art. 44 Abs. 5
 Art. 45 Abs. 1
 Art. 45 Abs. 2
@@ -1982,33 +2399,7 @@ Art. 47 Abs. 2
 Art. 53
 
 Beschluss
-24.09.2007
-24.03.2014
-24.03.2014
-24.03.2014
-20.02.2012
-20.02.2012
-02.06.2008
-20.02.2012
-24.03.2014
-02.06.2008
-02.06.2008
-02.06.2008
-02.06.2008
-02.06.2008
-02.06.2008
-02.06.2008
-02.06.2008
-02.06.2008
-02.06.2008
-24.03.2014
-24.03.2014
-24.03.2014
-24.09.2007
-24.09.2007
-24.09.2007
-24.09.2007
-24.09.2007
+11.05.2015
 24.09.2007
 24.09.2007
 24.09.2007
@@ -2022,33 +2413,7 @@ Beschluss
 02.06.2008
 
 Inkrafttreten
-01.01.2008
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2013
-01.01.2013
-01.08.2009
-01.01.2013
-01.01.2015
-01.08.2009
-01.08.2009
-01.08.2009
-01.08.2009
-01.08.2009
-01.08.2009
-01.08.2009
-01.08.2009
-01.08.2009
-01.08.2009
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
+01.01.2016
 01.01.2008
 01.01.2008
 01.01.2008
@@ -2062,32 +2427,6 @@ Inkrafttreten
 01.08.2009
 
 Änderung
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-eingefügt
-Titel geändert
-geändert
-aufgehoben
-aufgehoben
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
 geändert
 geändert
 geändert
@@ -2103,33 +2442,7 @@ totalrevidiert
 
 411.1
 Lf. Nr. / Abl.
-1055 / 2007, S. 993
-1272 / 2014, S. 367
-1272 / 2014, S. 367
-1272 / 2014, S. 367
-1207 / 2012, S. 262
-1207 / 2012, S. 262
-1090 / 2008, S. 500
-1207 / 2012, S. 262
-1272 / 2014, S. 367
-1084 / 2008, S. 495
-1084 / 2008, S. 495
-1084 / 2008, S. 495
-1084 / 2008, S. 495
-1084 / 2008, S. 495
-1084 / 2008, S. 495
-1084 / 2008, S. 495
-1084 / 2008, S. 495
-1084 / 2008, S. 495
-1084 / 2008, S. 495
-1272 / 2014, S. 367
-1272 / 2014, S. 367
-1272 / 2014, S. 367
-1055 / 2007, S. 993
-1025 / 2007, S. 1012
-1025 / 2007, S. 1012
-1025 / 2007, S. 1012
-1025 / 2007, S. 1012
+1287 / 2015, S. 588
 1025 / 2007, S. 1012
 1025 / 2007, S. 1012
 1025 / 2007, S. 1012
@@ -2142,4 +2455,4 @@ Lf. Nr. / Abl.
 1272 / 2014, S. 367
 1090 / 2008, S. 500
 
-25
+27
