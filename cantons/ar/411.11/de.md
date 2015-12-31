@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "411.11"
 title: "Verordnung zu den Disziplinarmassnahmen"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/8749/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/8751/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2422"
 format: "pdf"
 ---
@@ -14,11 +14,11 @@ format: "pdf"
 Verordnung
 zu den Disziplinarmassnahmen
 (Disziplinarverordnung)
-vom 25. März 2003 (Stand 1. Januar 2013)
+vom 25. März 2003 (Stand 1. Januar 2016)
 
 Der Regierungsrat des Kantons Appenzell A.Rh.,
-gestützt auf Art. 22 Abs. 3 und Art. 19 Abs. 3 des Gesetzes vom 24. Sep tember 2000 über Schule und Bildung1) sowie Art. 26 und Art. 21 Abs. 2 und
-3 der Verordnung vom 26. März 2001 zum Gesetz über Schule und Bildung2),
+gestützt auf Art. 22 Abs. 3 und Art. 19 Abs. 3 des Gesetzes vom 24. September 2000 über Schule und Bildung1) sowie Art. 26 und Art. 21 Abs. 2 und 3
+der Verordnung vom 26. März 2001 zum Gesetz über Schule und Bildung2),
 verordnet:
 Art. 1
 
@@ -53,8 +53,10 @@ Disziplinarmassnahmen durch Lehrende und Schulleitungen
 Lehrende können insbesondere folgende Massnahmen anordnen:
 
 a)
+b)
 
 mündliche oder schriftliche Ermahnung;
+zusätzliche Hausarbeit oder zusätzliche Arbeit in der schulfreien Zeit;
 
 1)
 
@@ -67,12 +69,10 @@ Lf. Nr. / Abl. 830
 1
 
 411.11
-b)
 c)
 
 Ausserrhodische Gesetzessammlung
 
-zusätzliche Hausarbeit oder zusätzliche Arbeit in der schulfreien Zeit;
 kurzzeitige Wegweisung vom Unterricht mit Verbleib im Schulhaus und
 unter Aufsicht.
 
@@ -122,6 +122,7 @@ Schulpsychologischer Dienst
 
 Vor der Wegweisung vom Unterricht für mehrere Tage oder Wochen oder
 vor der Versetzung in eine andere Klasse, ist der zuständige Schulpsychologische Dienst einzubeziehen.
+
 2
 
 Ausserrhodische Gesetzessammlung
@@ -142,8 +143,9 @@ Als wichtige Gründe gelten insbesondere die fehlende Bereitschaft zur erfolgrei
 negative Auswirkungen auf die Klasse.
 3
 
-Wird der Austritt nach dem achten Schuljahr verfügt oder der Übertritt in
-ein freiwilliges Schuljahr abgelehnt, unterbreiten die Schulleitungen den Lernenden soweit zumutbar alternative Vorschläge zur schulischen oder beruflichen Laufbahn.
+Wird der Austritt nach dem achten Schuljahr verfügt oder der Übertritt in ein
+freiwilliges Schuljahr abgelehnt, unterbreiten die Schulleitungen den Lernenden soweit zumutbar alternative Vorschläge zur schulischen oder beruflichen
+Laufbahn.
 Art. 7
 1
 
@@ -157,7 +159,7 @@ Vor dem Erlass einer Verfügung ist der oder dem betroffenen Lernenden
 und den Erziehungsberechtigten das rechtliche Gehör zu gewähren. Verfügungen haben eine Rechtsmittelbelehrung zu enthalten.
 3
 
-Ordnen Schulkommission oder Gemeinderat Massnahmen an, ist das Departement Bildung zu informieren.
+Ordnen Schulkommission oder Gemeinderat Massnahmen an, ist das Departement Bildung und Kultur zu informieren. *
 Art. 8
 
 Inkraftsetzung
@@ -180,24 +182,29 @@ Ausserrhodische Gesetzessammlung
 Beschluss
 11.12.2012
 11.12.2012
+11.05.2015
 
 4
 
 Inkrafttreten
 01.01.2013
 01.01.2013
+01.01.2016
 
 Element
 Art. 4 Abs. 3
 Art. 4 Abs. 4, a)
+Art. 7 Abs. 3
 
 Änderung
+geändert
 geändert
 geändert
 
 Lf. Nr. / Abl.
 1241 / 2012, S. 1504
 1241 / 2012, S. 1504
+1287 / 2015, S. 588
 
 Ausserrhodische Gesetzessammlung
 
@@ -207,21 +214,26 @@ Ausserrhodische Gesetzessammlung
 Element
 Art. 4 Abs. 3
 Art. 4 Abs. 4, a)
+Art. 7 Abs. 3
 
 Beschluss
 11.12.2012
 11.12.2012
+11.05.2015
 
 Inkrafttreten
 01.01.2013
 01.01.2013
+01.01.2016
 
 Änderung
+geändert
 geändert
 geändert
 
 Lf. Nr. / Abl.
 1241 / 2012, S. 1504
 1241 / 2012, S. 1504
+1287 / 2015, S. 588
 
 5
