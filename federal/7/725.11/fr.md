@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1960/525_569_555"
 title: "Loi fédérale du 8 mars 1960 sur les routes nationales (LRN)"
 short: "LRN"
 lang: "fr"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1960/525_569_555/20110101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1960-525_569_555-20110101-fr-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1960/525_569_555/20160101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1960-525_569_555-20160101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les routes nationales
 725.11
 
 (LRN1)
-du 8 mars 1960 (Etat le 1er janvier 2011)
+du 8 mars 1960 (Etat le 1er janvier 2016)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 812, 823, 834, 865 et 197, ch. 3, de la Constitution6,7
@@ -49,6 +49,14 @@ Les routes nationales de première classe sont exclusivement ouvertes
 aux véhicules à moteur et ne sont accessibles qu’à certains points.
 Elles sont pourvues, dans les deux directions, de bandes de roulement
 séparées et n’ont pas de croisements au même niveau.
+Art. 3
+
+2. Routes
+nationales de
+deuxième classe
+
+Les autres routes nationales qui sont exclusivement ouvertes aux
+véhicules à moteur et ne sont accessibles qu’à certains points appar-
 
 RO 1960 569
 1
@@ -56,15 +64,15 @@ Abréviation introduite par le ch. I 7 de la LF du 18 juin 1999 sur la coordinat
 simplification des procédures de décision, en vigueur depuis le 1er janv. 2000
 (RO 1999 3071; FF 1998 2221).
 2
-Cette disposition correspond à l’art. 23 de la Constitution du 29 mai 1874 (RS 1 3)
+Cette disp. correspond à l’art. 23 de la Constitution du 29 mai 1874 (RS 1 3).
 3
-Cette disposition correspond à l’art. 37 de la Constitution du 29 mai 1874 (RO 1958 800)
+Cette disp. correspond à l’art. 37 de la Constitution du 29 mai 1874 (RO 1958 800).
 4
-Cette disposition correspond à l’art. 36bis de la Constitution du 29 mai 1874
-(RO 1958 800, 1983 444)
+Cette disp. correspond à l’art. 36bis de la Constitution du 29 mai 1874 (RO 1958 800,
+1983 444).
 5
-Cette disposition correspond à l’art. 36ter de la Constitution du 29 mai 1874
-(RO 1983 444, 1996 1491)
+Cette disp. correspond à l’art. 36ter de la Constitution du 29 mai 1874 (RO 1983 444,
+1996 1491).
 6
 RS 101
 7
@@ -78,17 +86,10 @@ FF 1959 II 97
 
 725.11
 
-Travaux publics
+Routes et autres voies de transport et de communicaation
 
-Art. 3
-2. Routes
-nationales de
-deuxième classe
-
-Les autres routes nationales qui sont exclusivement ouvertes aux
-véhicules à moteur et ne sont accessibles qu’à certains points appartiennent à la deuxième classe. Elles n’ont en général pas de croisements au même niveau.
+tiennent à la deuxième classe. Elles n’ont en général pas de croisements au même niveau.
 Art. 4
-
 3. Routes
 nationales de
 troisième classe
@@ -98,7 +99,15 @@ troisième classe
 d’autres usagers. Lorsque les circonstances le permettent, les traversées de localités et les croisements au même niveau doivent être évités.
 2 Le Conseil fédéral peut limiter leur accès à des points déterminés.
 
-Art. 5
+Art. 4a9
+4. Modification
+du classement
+
+Le Conseil fédéral peut, après avoir consulté le canton concerné,
+modifier le classement d’une route nationale décidé par l’Assemblée
+fédérale, notamment si cela est nécessaire pour des raisons inhérentes
+au trafic.
+
 II. Principes à
 suivre pour
 l’aménagement
@@ -107,6 +116,7 @@ nationales
 
 1 Les routes nationales doivent satisfaire aux exigences supérieures de
 
+Art. 5
 la technique en matière de circulation; elles doivent, en particulier,
 garantir un trafic sûr et économique.
 2 Si ces exigences entrent en conflit avec d’autres intérêts importants,
@@ -122,16 +132,31 @@ Les routes nationales comprennent outre la chaussée, toutes les installations n
 signaux, les installations pour l’utilisation et l’entretien des routes, les
 plantations, ainsi que les talus dont l’exploitation ne peut pas être
 attendue des riverains.
+Art. 710
 
 2. Installations
 annexes
 
+9
+10
+
+2
+
 1 Partout où l’accès latéral des routes nationales est interdit, des ins-
 
-Art. 79
 tallations pourront être aménagées le long de la route, selon le besoin,
 pour servir à la vente des carburants et des lubrifiants, et permettre aux
 usagers de la route de se ravitailler, de se restaurer et de se loger.
+
+Introduit par le ch. I de la LF du 22 mars 2013, en vigueur depuis le 1er janv. 2016
+(RO 2015 2259; FF 2012 593).
+Nouvelle teneur selon le ch. I de la LF du 17 déc. 1971, en vigueur depuis le 15 nov. 1972
+(RO 1972 2661; FF 1971 I 1126).
+
+Routes nationales. LF
+
+725.11
+
 2 Le Conseil fédéral édicte les règles fondamentales régissant les ins-
 
 tallations annexes.
@@ -139,32 +164,69 @@ tallations annexes.
 
 par les autorités fédérales, il appartient aux cantons d’accorder le droit
 de construire, d’agrandir et d’exploiter des installations annexes.
-9
-
-2
-
-Nouvelle teneur selon le ch. I de la LF du 17 déc. 1971, en vigueur depuis le 15 nov. 1972
-(RO 1972 2661; FF 1971 I 1126).
-
-725.11
-
-Routes nationales – LF
-
 Art. 8
 IV. Souveraineté
 et propriété
 
 1 Les routes nationales sont placées sous l’autorité de la Confédération
 
-en matière routière et lui appartiennent.10
+en matière routière et lui appartiennent.11
 2 Les installations annexes au sens de l’art. 7 appartiennent aux can-
 
-tons.11
+tons.12
+Art. 8a13
+1 Lorsque des routes existantes sont intégrées dans le réseau des routes
+V. Transfert de
+propriété et
+reprise de projets nationales, leur propriété est transférée sans indemnisation à la Conféen cas
+dération à la date de l’ajout.
+d’adaptation du
+réseau des routes 2 Lorsque des routes nationales existantes sont supprimées du réseau
+nationales
 
-Chapitre 2
+des routes nationales ou remplacées par une route nationale qui suit un
+autre tracé, leur propriété est transférée sans indemnisation au canton
+concerné à la date de la suppression ou à celle de la mise en service de
+la nouvelle route.
 
-Construction des routes nationales
+3 Lorsqu’il
 
+existe un projet cantonal bénéficiant d’une autorisation
+exécutoire pour une route intégrée au réseau des routes nationales,
+l’Assemblée fédérale décide si la Confédération reprend ce projet.
+L’autorisation cantonale vaut approbation des plans au sens de
+l’art. 26. Les coûts du projet enregistrés jusqu’à l’intégration de la
+route dans le réseau des routes nationales sont pris en charge par les
+cantons.
+
+4 Les cantons sont tenus d’achever et de financer les projets de cons-
+
+truction, d’aménagement et d’entretien en cours au moment de
+l’intégration des routes dans le réseau des routes nationales.
+5 L’art. 62a s’applique par analogie aux al. 1 à 3.
+
+11
+
+12
+
+13
+
+Nouvelle teneur selon le ch. II 16 de la LF du 6 oct. 2006 sur la réforme de la péréquation
+financière et de la répartition des tâches entre la Confédération et les cantons (RPT), en
+vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
+Nouvelle teneur selon le ch. II 16 de la LF du 6 oct. 2006 sur la réforme de la péréquation
+financière et de la répartition des tâches entre la Confédération et les cantons (RPT), en
+vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
+Introduit par le ch. I de la LF du 22 mars 2013, en vigueur depuis le 1er janv. 2016
+(RO 2015 2259; FF 2012 593).
+
+3
+
+725.11
+
+Routes et autres voies de transport et de communicaation
+
+Chapitre 2 Construction des routes nationales
 A. Plan directeur et projets généraux
 Art. 9
 I. Plan directeur
@@ -177,7 +239,7 @@ Art. 10
 
 2. Compétence
 
-Le plan directeur sera établi par l’office compétent (office)12, en collaboration avec les services fédéraux et cantonaux intéressés.
+Le plan directeur sera établi par l’office compétent (office)14, en collaboration avec les services fédéraux et cantonaux intéressés.
 
 3. Décision
 
@@ -194,40 +256,29 @@ des projets
 généraux
 1. Objet
 
-10
-
-11
-
-12
-
 Les routes nationales doivent figurer dans les projets généraux. Les
 plans indiqueront notamment les tracés des routes, les points d’accès et
 les aménagements pour les croisements.
-
-Nouvelle teneur selon le ch. II 16 de la LF du 6 oct. 2006 sur la réforme de la péréquation
-financière et de la répartition des tâches entre la Confédération et les cantons (RPT), en
-vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
-Nouvelle teneur selon le ch. II 16 de la LF du 6 oct. 2006 sur la réforme de la péréquation
-financière et de la répartition des tâches entre la Confédération et les cantons (RPT), en
-vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
-Nouvelle dénomination selon le ch. I 7 de la LF du 18 juin 1999 sur la coordination et la
-simplification des procédures de décision, en vigueur depuis le 1er janv. 2000
-(RO 1999 3071; FF 1998 2221). Il a été tenu compte de cette modification dans tout le
-présent texte.
-
-3
-
-725.11
-
-Travaux publics
-
 Art. 13
+
 2. Compétence
+
+14
+
+4
 
 Les projets généraux sont établis par l’office, en collaboration avec les
 services fédéraux et cantonaux intéressés.
-Art. 14
 
+Nouvelle dénomination selon le ch. I 7 de la LF du 18 juin 1999 sur la coordination et la
+simplification des procédures de décision, en vigueur depuis le 1er janv. 2000
+(RO 1999 3071; FF 1998 2221). Il a été tenu compte de cette mod. dans tout le texte.
+
+Routes nationales. LF
+
+725.11
+
+Art. 14
 3. Libre disposition des terrains
 nécessaires à la
 construction
@@ -237,14 +288,14 @@ réservées
 
 1 En vue d’assurer la libre disposition des terrains nécessaires à la
 
-construction des routes nationales, le département compétent (département)13 peut, après avoir pris l’avis des cantons, créer des zones réservées.
+construction des routes nationales, le département compétent (département)15 peut, après avoir pris l’avis des cantons, créer des zones réservées.
 2 Là où les zones à réserver au projet peuvent être assurées par le droit
 
 cantonal, l’application de ce droit est réservée lors de la réalisation du
-réseau des routes nationales tel qu’il a été décidé14.15
+réseau des routes nationales tel qu’il a été décidé16.17
 3 La fixation des zones doit être rendue publique dans les communes.
 
-Cette décision peut faire l’objet d’un recours devant le Tribunal administratif fédéral.16
+Cette décision peut faire l’objet d’un recours devant le Tribunal administratif fédéral.18
 4 Les plans mis au point seront déposés auprès des communes pour y
 
 être consultés. Cette fixation des zones entre en force dès sa publication.
@@ -262,35 +313,6 @@ autorisation d’autres mesures relatives à la propriété foncière de nature
 nécessaires au rétablissement de l’état antérieur conforme au droit,
 indépendamment des poursuites pénales qui pourraient être dirigées
 contre lui.
-
-13
-
-14
-
-15
-
-16
-
-4
-
-Nouvelle dénomination selon le ch. I 7 de la LF du 18 juin 1999 sur la coordination et la
-simplification des procédures de décision, en vigueur depuis le 1er janv. 2000
-(RO 1999 3071; FF 1998 2221). Il a été tenu compte de cette modification dans tout le
-présent texte.
-Conformément à l’AF du 21 juin 1960 sur le réseau des routes nationales, dans ses
-dernières versions faisant foi (RO 1960 872, 1984 1118, 1986 35 2515, 1987 52,
-1988 562, 2001 3090) et à l’art. 197, ch. 3, Cst. (RS 101).
-Nouvelle teneur selon le ch. II 16 de la LF du 6 oct. 2006 sur la réforme de la péréquation
-financière et de la répartition des tâches entre la Confédération et les cantons (RPT), en
-vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
-Nouvelle teneur de la phrase selon le ch. 68 de l’annexe à la loi du 17 juin 2005 sur le
-Tribunal administratif fédéral, en vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069;
-FF 2001 4000).
-
-Routes nationales – LF
-
-725.11
-
 Art. 16
 c. Conditions
 auxquelles des
@@ -306,13 +328,39 @@ Compétence
 2 Les autorités désignées par les cantons statuent sur les demandes
 
 d’autorisation de construire. L’autorité cantonale entend l’office avant
-de délivrer l’autorisation.17 Ce dernier est habilité à user de toutes les
+15
+
+16
+
+17
+
+18
+
+Nouvelle dénomination selon le ch. I 7 de la LF du 18 juin 1999 sur la coordination et la
+simplification des procédures de décision, en vigueur depuis le 1er janv. 2000
+(RO 1999 3071; FF 1998 2221). Il a été tenu compte de cette mod. dans tout le texte.
+Conformément à l’AF du 21 juin 1960 sur le réseau des routes nationales, dans ses
+dernières versions faisant foi (RO 1960 872, 1984 1118, 1986 35 2515, 1987 52,
+1988 562, 2001 3090) et à l’art. 197, ch. 3, Cst. (RS 101).
+Nouvelle teneur selon le ch. II 16 de la LF du 6 oct. 2006 sur la réforme de la péréquation
+financière et de la répartition des tâches entre la Confédération et les cantons (RPT), en
+vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
+Nouvelle teneur de la phrase selon le ch. 68 de l’annexe à la L du 17 juin 2005 sur le TAF,
+en vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
+
+5
+
+725.11
+
+Routes et autres voies de transport et de communicaation
+
+de délivrer l’autorisation.19 Ce dernier est habilité à user de toutes les
 voies de recours prévues par le droit fédéral et le droit cantonal contre
 les décisions rendues par les autorités cantonales en application de la
-présente loi ou de ses dispositions d’exécution.18
-3 ...19
+présente loi ou de ses dispositions d’exécution.20
+3 …21
 
-Art. 1720
+Art. 1722
 d. Suppression
 de zones
 réservées
@@ -334,17 +382,38 @@ e. Indemnité.
 Procédure de
 fixation
 
-17
-
-18
-
-19
-20
-
 1 Les restrictions à la propriété foncière par la création de zones réser-
 
 vées ne donnent droit à une indemnité que si elles ont les mêmes effets
 qu’une expropriation.
+2 L’intéressé doit annoncer ses prétentions par écrit à l’autorité compé-
+
+tente au sens de l’art. 21.23 Si les prétentions sont entièrement ou
+partiellement contestées, la procédure prévue aux art. 57 ss. de la loi
+fédérale du 20 juin 1930 sur l’expropriation (LEx)24 sera ouverte.
+Art. 19
+4. Mise au point
+et approbation
+des projets
+généraux
+a. Procédure
+19
+
+20
+
+21
+22
+
+23
+
+24
+
+6
+
+1 L’office soumettra les projets généraux aux cantons intéressés. Ceux-
+
+ci inviteront les communes et, le cas échéant, les propriétaires fonciers
+touchés par la construction de la route à se prononcer. Les cantons
 
 Nouvelle teneur de la phrase selon le ch. II 16 de la LF du 6 oct. 2006 sur la réforme de la
 péréquation financière et de la répartition des tâches entre la Confédération et les cantons
@@ -353,33 +422,19 @@ Nouvelle teneur selon le ch. I 7 de la LF du 18 juin 1999 sur la coordination et
 simplification des procédures de décision, en vigueur depuis le 1er janv. 2000
 (RO 1999 3071; FF 1998 2221).
 Abrogé par le ch. I 7 de la LF du 18 juin 1999 sur la coordination et la simplification des
-procédures de décision (RO 1999 3071; FF 1998 2221).
+procédures de décision, avec effet au 1er janv. 2000 (RO 1999 3071; FF 1998 2221).
 Nouvelle teneur selon le ch. I 7 de la LF du 18 juin 1999 sur la coordination et la
 simplification des procédures de décision, en vigueur depuis le 1er janv. 2000
 (RO 1999 3071; FF 1998 2221).
-
-5
+Nouvelle teneur selon le ch. II 16 de la LF du 6 oct. 2006 sur la réforme de la péréquation
+financière et de la répartition des tâches entre la Confédération et les cantons (RPT), en
+vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
+RS 711
 
 725.11
 
-Travaux publics
+Routes nationales. LF
 
-2 L’intéressé doit annoncer ses prétentions par écrit à l’autorité compé-
-
-tente au sens de l’art. 21.21 Si les prétentions sont entièrement ou
-partiellement contestées, la procédure prévue aux art. 57 ss. de la loi
-fédérale du 20 juin 1930 sur l’expropriation (LEx)22 sera ouverte.
-Art. 19
-4. Mise au point
-et approbation
-des projets
-généraux
-a. Procédure
-
-1 L’office soumettra les projets généraux aux cantons intéressés. Ceux-
-
-ci inviteront les communes et, le cas échéant, les propriétaires fonciers
-touchés par la construction de la route à se prononcer. Les cantons
 remettront leurs propositions, accompagnées des préavis des autorités
 communales, à l’office.
 2 L’office mettra au point, en collaboration avec les services fédéraux
@@ -390,10 +445,16 @@ b. Approbation
 des projets
 généraux
 
-Les projets généraux sont soumis à l’approbation du Conseil fédéral.
+1 Les projets généraux sont soumis à l’approbation du Conseil fédéral.
+2 Dans le cadre de l’achèvement du réseau des routes nationales tel
+
+qu’il a été décidé25, le Conseil fédéral fixe de manière définitive, lors
+de l’approbation des projets généraux, le tracé particulier des routes
+nationales dans les villes et le point où une route nationale hors de
+ville devient une route nationale urbaine.26
 
 B. Projets définitifs
-Art. 2123
+Art. 2127
 1. Etablissement
 des projets
 définitifs
@@ -406,29 +467,30 @@ sa structure technique et sur les alignements.
 
 a.
 
-en ce qui concerne l’achèvement du réseau des routes nationales tel qu’il a été décidé24: les cantons, en collaboration avec
+en ce qui concerne l’achèvement du réseau des routes nationales tel qu’il a été décidé28: les cantons, en collaboration avec
 l’office et les services fédéraux intéressés;
 
 b.
 
-en ce qui concerne la construction de nouvelles routes nationales ou l’aménagement de routes nationales existantes: l’office.
+en ce qui concerne la construction de nouvelles routes nationales ou l’aménagement de routes nationales existantes:
+l’office.
 
 3 Le Conseil fédéral fixe les exigences relatives aux projets définitifs et
 
 aux plans.
-21
 
-22
-23
+25
 
-24
+26
+27
 
-6
+28
 
-Nouvelle teneur selon le ch. II 16 de la LF du 6 oct. 2006 sur la réforme de la péréquation
-financière et de la répartition des tâches entre la Confédération et les cantons (RPT), en
-vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
-RS 711
+Conformément à l’AF du 21 juin 1960 sur le réseau des routes nationales, dans ses
+dernières versions faisant foi (RO 1960 912, 1984 1118, 1986 35 2515, 1987 52,
+1988 562, 2001 3090) et à l’art. 197, ch. 3, Cst. (RS 101).
+Introduit par le ch. I de la LF du 22 mars 2013, en vigueur depuis le 1er janv. 2016
+(RO 2015 2259; FF 2012 593).
 Nouvelle teneur selon le ch. II 16 de la LF du 6 oct. 2006 sur la réforme de la péréquation
 financière et de la répartition des tâches entre la Confédération et les cantons (RPT), en
 vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
@@ -436,9 +498,11 @@ Conformément à l’AF du 21 juin 1960 sur le réseau des routes nationales, da
 dernières versions faisant foi (RO 1960 872, 1984 1118, 1986 35 2515, 1987 52,
 1988 562, 2001 3090) et à l’art. 197, ch. 3, Cst. (RS 101).
 
-Routes nationales – LF
+7
 
 725.11
+
+Routes et autres voies de transport et de communicaation
 
 Art. 22
 2. Emprises
@@ -449,12 +513,11 @@ Les projets définitifs doivent fixer les alignements des deux côtés de la
 route projetée. Lors de cette fixation, il sera notamment tenu compte
 des exigences de la sécurité du trafic et de celles de l’hygiène des habitations, ainsi que de la nécessité d’un élargissement éventuel de la
 route dans l’avenir.
+Art. 23
 
 b. Effets
 
 1 Il est interdit d’élever, sans autorisation, de nouvelles constructions
-
-Art. 23
 entre les alignements et d’y transformer des immeubles existants,
 même s’ils ne débordent que partiellement sur les alignements. Les
 travaux nécessités par l’entretien d’un immeuble ne sont pas considérés comme des transformations au sens de la présente disposition.
@@ -480,22 +543,24 @@ l’art. 22.
 2 Les autorités désignées par les cantons statuent sur les demandes
 
 d’autorisation de construire. L’autorité cantonale entend l’office avant
-de délivrer l’autorisation.25 Ce dernier est habilité à user de toutes les
+de délivrer l’autorisation.29 Ce dernier est habilité à user de toutes les
 voies de recours prévues par le droit fédéral et le droit cantonal contre
 les décisions rendues par les autorités cantonales en application de la
-présente loi ou de ses dispositions d’exécution.26
-3 ...27
+présente loi ou de ses dispositions d’exécution.30
+3 …31
 
 Art. 25
 d. Indemnité.
 Procédure de
 fixation
 
-25
+29
 
-26
+30
 
-27
+31
+
+8
 
 1 La restriction de la propriété foncière par des alignements ne donne
 
@@ -508,22 +573,20 @@ Nouvelle teneur selon le ch. I 7 de la LF du 18 juin 1999 sur la coordination et
 simplification des procédures de décision, en vigueur depuis le 1er janv. 2000
 (RO 1999 3071; FF 1998 2221).
 Abrogé par le ch. I 7 de la LF du 18 juin 1999 sur la coordination et la simplification des
-procédures de décision (RO 1999 3071; FF 1998 2221).
+procédures de décision, avec effet au 1er janv. 2000 (RO 1999 3071; FF 1998 2221).
 
-7
+Routes nationales. LF
 
 725.11
-
-Travaux publics
 
 2 Le droit à l’indemnité et le montant de cette dernière sont déterminés
 
 d’après les conditions existant au moment où la restriction de la propriété prend effet (art. 29).
 3 L’intéressé doit annoncer ses prétentions par écrit à l’autorité compé-
 
-tente dans les cinq ans qui suivent le jour où la restriction de la propriété a pris effet.28 Si les prétentions sont entièrement ou partiellement contestées, la procédure prévue aux art. 57 ss. de la LEx29 30 sera
+tente dans les cinq ans qui suivent le jour où la restriction de la propriété a pris effet.32 Si les prétentions sont entièrement ou partiellement contestées, la procédure prévue aux art. 57 ss. de la LEx33 34 sera
 ouverte.
-Art. 2631
+Art. 2635
 3. Procédure
 d’approbation
 des plans
@@ -539,31 +602,29 @@ le droit fédéral.
 
 requis. Le droit cantonal est pris en compte dans la mesure où il
 n’entrave pas de manière disproportionnée la construction et l’exploitation des routes nationales.
-Art. 26a32
+Art. 26a36
 b. Droit
 applicable
 
 La procédure d’approbation des plans est régie par la présente loi et,
-subsidiairement, par la LEx33.
-Art. 2734
+subsidiairement, par la LEx37.
+Art. 2738
 
 4. Procédure
 ordinaire
 a. Ouverture
-
-28
-
-29
-30
-
-31
 
 32
 
 33
 34
 
-8
+35
+
+36
+
+37
+38
 
 La demande d’approbation des plans doit être adressée au département
 avec les documents requis. Ce dernier vérifie si le dossier est complet
@@ -575,8 +636,7 @@ vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
 RS 711
 Nouvelle dénomination selon le ch. I 7 de la LF du 18 juin 1999 sur la coordination et la
 simplification des procédures de décision, en vigueur depuis le 1er janv. 2000
-(RO 1999 3071; FF 1998 2221). Il a été tenu compte de cette modification dans tout le
-présent texte.
+(RO 1999 3071; FF 1998 2221). Il a été tenu compte de cette mod. dans tout le texte.
 Nouvelle teneur selon le ch. I 7 de la LF du 18 juin 1999 sur la coordination et la
 simplification des procédures de décision, en vigueur depuis le 1er janv. 2000
 (RO 1999 3071; FF 1998 2221).
@@ -588,11 +648,13 @@ Nouvelle teneur selon le ch. I 7 de la LF du 18 juin 1999 sur la coordination et
 simplification des procédures de décision, en vigueur depuis le 1er janv. 2000
 (RO 1999 3071; FF 1998 2221).
 
-Routes nationales – LF
+9
 
 725.11
 
-Art. 27a35
+Routes et autres voies de transport et de communicaation
+
+Art. 27a39
 b. Piquetage
 
 1 Avant la mise à l’enquête de la demande, les modifications requises
@@ -602,7 +664,7 @@ par l’ouvrage projeté doivent être marquées sur le terrain par un piquetage
 
 vent être adressées sans retard au département, mais au plus tard à
 l’expiration du délai de mise à l’enquête.
-Art. 27b36
+Art. 27b40
 c. Consultation,
 publication et
 mise à l’enquête
@@ -615,24 +677,39 @@ peut exceptionnellement prolonger ce délai.
 des communes concernés et mise à l’enquête pendant 30 jours.
 3 La mise à l’enquête institue le ban d’expropriation visé aux art. 42 à
 
-44 LEx37.
-Art. 27c38
+44 LEx41.
+Art. 27c42
 d. Avis
 personnel
 
-35
-
-36
-
-37
-38
-
-39
-40
-
 Le requérant adresse aux intéressés, au plus tard lors de la mise à
 l’enquête de la demande, un avis personnel les informant des droits à
-exproprier, conformément à l’art. 31 LEx39.40
+exproprier, conformément à l’art. 31 LEx43.44
+Art. 27d45
+
+e. Opposition
+
+39
+
+40
+
+41
+42
+
+43
+44
+
+45
+
+46
+47
+
+10
+
+1 Quiconque
+
+a qualité de partie en vertu de la loi fédérale du
+20 décembre 1968 sur la procédure administrative46 ou de la LEx47
 
 Introduit par le ch. I 7 de la LF du 18 juin 1999 sur la coordination et la simplification des
 procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999 3071;
@@ -642,30 +719,28 @@ procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999 3071;
 FF 1998 2221).
 RS 711
 Introduit par le ch. I 7 de la LF du 18 juin 1999 sur la coordination et la simplification des
-procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999 3071;
-FF 1998 2221). Nouvelle teneur selon le ch. II 16 de la LF du 6 oct. 2006 sur la réforme de
-la péréquation financière et de la répartition des tâches entre la Confédération et les
-cantons (RPT), en vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
+procédures de décision (RO 1999 3071; FF 1998 2221). Nouvelle teneur selon le
+ch. II 16 de la LF du 6 oct. 2006 sur la réforme de la péréquation financière et de la
+répartition des tâches entre la Confédération et les cantons (RPT), en vigueur depuis le
+1er janv. 2008 (RO 2007 5779; FF 2005 5641).
 RS 711
 Nouvelle teneur selon le ch. II 16 de la LF du 6 oct. 2006 sur la réforme de la péréquation
 financière et de la répartition des tâches entre la Confédération et les cantons (RPT), en
 vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
+Introduit par le ch. I 7 de la LF du 18 juin 1999 sur la coordination et la simplification des
+procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999 3071;
+FF 1998 2221).
+RS 172.021
+RS 711
 
-9
+Routes nationales. LF
 
 725.11
 
-Travaux publics
-
-Art. 27d41
-e. Opposition
-
-1 Quiconque a qualité de partie en vertu de la loi fédérale du 20 dé-
-
-cembre 1968 sur la procédure administrative42 ou de la LEx43 peut
-faire opposition auprès du département pendant le délai de mise à
-l’enquête contre le projet définitif ou les tracés qui y sont fixés. Toute
-personne qui n’a pas fait opposition est exclue de la suite de la procédure.
+peut faire opposition auprès du département pendant le délai de mise à
+l’enquête contre le projet définitif ou les alignements qui y sont
+fixés.48 Toute personne qui n’a pas fait opposition est exclue de la
+suite de la procédure.
 2 Toutes les objections en matière d’expropriation et les demandes
 
 d’indemnité ou de réparation en nature doivent être déposées dans le
@@ -673,7 +748,7 @@ même délai. Les oppositions et les demandes déposées ultérieurement
 en vertu des art. 39 à 41 LEx doivent être adressées au département.
 3 Les communes font valoir leurs intérêts par voie d’opposition.
 
-Art. 27e44
+Art. 27e49
 f. Elimination
 des divergences
 au sein de
@@ -681,8 +756,8 @@ l’administration
 fédérale
 
 La procédure d’élimination des divergences au sein de l’administration fédérale est régie par l’art. 62b de la loi fédérale du 21 mars 1997
-sur l’organisation du gouvernement et de l’administration45.
-Art. 2846
+sur l’organisation du gouvernement et de l’administration50.
+Art. 2851
 
 5. Décision
 d’approbation
@@ -705,25 +780,18 @@ force de la décision.
 trois ans au plus la durée de validité de sa décision. Toute prolongation
 est exclue si les conditions déterminantes de fait ou de droit ont changé
 sensiblement depuis l’entrée en force de la décision.
-5 ...47
-41
+5 …52
 
-42
-43
-44
+48
+49
 
-45
-46
+50
+51
 
-47
+52
 
-10
-
-Introduit par le ch. I 7 de la LF du 18 juin 1999 sur la coordination et la simplification des
-procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999 3071;
-FF 1998 2221).
-RS 172.021
-RS 711
+Nouvelle teneur selon le ch. I de la LF du 22 mars 2013, en vigueur depuis le
+1er janv. 2016 (RO 2015 2259; FF 2012 593).
 Introduit par le ch. I 7 de la LF du 18 juin 1999 sur la coordination et la simplification des
 procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999 3071;
 FF 1998 2221).
@@ -731,14 +799,16 @@ RS 172.010
 Nouvelle teneur selon le ch. I 7 de la LF du 18 juin 1999 sur la coordination et la
 simplification des procédures de décision, en vigueur depuis le 1er janv. 2000
 (RO 1999 3071; FF 1998 2221).
-Abrogé par le ch. 68 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif
-fédéral, avec effet au 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
+Abrogé par le ch. 68 de l’annexe à la L du 17 juin 2005 sur le TAF, avec effet au
+1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
+
+11
 
 725.11
 
-Routes nationales – LF
+Routes et autres voies de transport et de communicaation
 
-Art. 28a48
+Art. 28a53
 6. Procédure
 simplifiée
 
@@ -775,17 +845,17 @@ Art. 29
 7. Mise à
 l’enquête des
 plans
-d’alignements49
+d’alignements54
 
 Les plans d’alignements approuvés en même temps que les projets
 d’exécution seront publiés et déposés dans les communes pour y être
 consultés. Cette publication leur donne force obligatoire.
 
-C. Acquisition de terrain et mesures en faveur
-de l’utilisation du sol
+C. Acquisition de terrain et mesures en faveur de
+l’utilisation du sol
 Art. 30
-I. Acquisition
-de terrain
+I. Acquisition de
+terrain
 1. Procédés
 d’acquisition
 
@@ -796,9 +866,12 @@ pas être acquis de gré à gré, il le sera par une procédure de remembrement 
 
 faits en vue d’acquérir le terrain de gré à gré ou par un remembrement
 ont échoué.
-48
 
-49
+53
+
+54
+
+12
 
 Introduit par le ch. I 7 de la LF du 18 juin 1999 sur la coordination et la simplification des
 procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999 3071;
@@ -807,11 +880,9 @@ Nouvelle teneur selon le ch. I 7 de la LF du 18 juin 1999 sur la coordination et
 simplification des procédures de décision, en vigueur depuis le 1er janv. 2000
 (RO 1999 3071; FF 1998 2221).
 
-11
-
 725.11
 
-Travaux publics
+Routes nationales. LF
 
 Art. 31
 2. Acquisition de 1 La procédure de remembrement sous forme de remaniement parcelterrain par la
@@ -848,7 +919,7 @@ en d’autres procédures prévues par le droit cantonal.
 Art. 32
 3. Compétence
 
-1 L’acquisition de terrain incombe aux autorités compétentes.50
+1 L’acquisition de terrain incombe aux autorités compétentes.55
 2 Les cantons ordonnent, dans les limites des prescriptions ci-après, la
 
 procédure en matière de remembrement. Pour les remaniements parcellaires de biens-fonds et de forêts, sont réservées les dispositions de
@@ -861,17 +932,15 @@ concernant la
 procédure de
 remaniements
 parcellaires de
-bien-fonds
-et de forêts
+bien-fonds et de
+forêts
 a. Etablissement
 d’avant-projets
 de remembrement
 
-50
+55
 
-51
-
-12
+56
 
 1 S’il y a lieu d’envisager des remaniements parcellaires de biens-
 
@@ -882,16 +951,18 @@ ouvrages hydrauliques les plus importants.
 2 Les avant-projets seront établis par les cantons. L’office exerce la
 
 haute surveillance, d’entente avec l’Office fédéral des améliorations
-foncières51 et les autres services fédéraux intéressés.
+foncières56 et les autres services fédéraux intéressés.
 
 Nouvelle teneur selon le ch. II 16 de la LF du 6 oct. 2006 sur la réforme de la péréquation
 financière et de la répartition des tâches entre la Confédération et les cantons (RPT), en
 vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
 Actuellement «Office fédéral de l’agriculture».
 
-Routes nationales – LF
+13
 
 725.11
+
+Routes et autres voies de transport et de communicaation
 
 Art. 34
 b. Remaniements
@@ -901,7 +972,7 @@ code civil
 
 Un délai convenable peut être imparti aux propriétaires fonciers pour
 se prononcer sur un remaniement parcellaire de biens-fonds ou de
-forêts selon l’art. 703 du code civil suisse52.La décision concernant les
+forêts selon l’art. 703 du code civil suisse57.La décision concernant les
 frais de remembrement à mettre au compte de la construction de la
 route devra être publiée.
 Art. 35
@@ -927,7 +998,7 @@ vent être ordonnés par le gouvernement cantonal.
 2 Le département peut accorder un délai raisonnable au gouvernement
 
 cantonal. Si ce dernier n’ordonne pas le remembrement dans ce délai,
-la procédure ordinaire, qui comprend l’expropriation, est appliquée.53
+la procédure ordinaire, qui comprend l’expropriation, est appliquée.58
 Art. 37
 6. Envoi en
 possession
@@ -955,21 +1026,21 @@ route.
 
 ments fédéraux intéressés, sur la mise en compte des frais.
 
-52
-53
+57
+58
+
+14
 
 RS 210
 Introduit par le ch. I 7 de la LF du 18 juin 1999 sur la coordination et la simplification des
 procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999 3071;
 FF 1998 2221).
 
-13
+Routes nationales. LF
 
 725.11
 
-Travaux publics
-
-Art. 3954
+Art. 3959
 8. Expropriation.
 Procédure
 d’estimation.
@@ -978,12 +1049,12 @@ possession
 
 1 Les autorités compétentes disposent du droit d’expropriation. Les
 
-cantons peuvent déléguer leur droit d’expropriation aux communes.55
+cantons peuvent déléguer leur droit d’expropriation aux communes.60
 2 Lorsque des terrains sont acquis par expropriation, une procédure
 
 d’estimation est ouverte, après clôture de la procédure d’approbation
 des plans, devant la commission d’estimation conformément à la
-LEx56. Seules les prétentions qui ont été produites sont prises en considération; l’art. 38 LEx est réservé.
+LEx61. Seules les prétentions qui ont été produites sont prises en considération; l’art. 38 LEx est réservé.
 3 Le département transmet au président de la commission d’estimation
 les plans approuvés, le plan d’expropriation, le tableau des droits
 expropriés ainsi que les prétentions qui ont été produites.
@@ -993,19 +1064,17 @@ possession anticipé lorsque la décision d’approbation des plans est
 exécutoire. L’expropriant est présumé subir un préjudice sérieux s’il
 ne bénéficie pas de l’entrée en possession anticipée. Au surplus,
 l’art. 76 LEx est applicable.
-Art. 4057
-II. Mesures
-pour l’utilisation
-du sol
+Art. 4062
+II. Mesures pour
+l’utilisation du
+sol
 
-54
+59
 
-55
+60
 
-56
-57
-
-14
+61
+62
 
 Lorsque le terrain nécessaire à la construction de la route a été acquis
 de gré à gré ou par expropriation, les autorités compétentes doivent
@@ -1022,29 +1091,32 @@ Nouvelle teneur selon le ch. II 16 de la LF du 6 oct. 2006 sur la réforme de la
 financière et de la répartition des tâches entre la Confédération et les cantons (RPT), en
 vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
 
+15
+
 725.11
 
-Routes nationales – LF
+Routes et autres voies de transport et de communicaation
 
-D. Construction et aménagement des routes nationales58
-Art. 40a59
+D. Construction et aménagement des routes nationales63
+Art. 40a64
 I. Compétences
 
 Sont compétents:
 a.
 
-en ce qui concerne l’achèvement du réseau des routes nationales tel qu’il a été décidé60: les cantons;
+en ce qui concerne l’achèvement du réseau des routes nationales tel qu’il a été décidé65: les cantons;
 
 b.
 
-en ce qui concerne la construction de nouvelles routes nationales et l’aménagement de routes nationales existantes: l’office.
+en ce qui concerne la construction de nouvelles routes nationales et l’aménagement de routes nationales existantes:
+l’office.
 
 Art. 41
 II. Construction
 1. Méthodes,
 adjudication et
 surveillance des
-travaux61
+travaux66
 
 1 Les routes nationales seront construites d’après les méthodes techni-
 
@@ -1053,11 +1125,11 @@ ques les plus modernes et selon des considérations économiques.
 
 autorités compétentes adjugent et surveillent les travaux. Le
 Conseil fédéral fixe les principes qui doivent être appliqués par les
-cantons.62
+cantons.67
 
 Art. 42
-2. Mesures
-de protection
+2. Mesures de
+protection
 pendant la
 construction
 
@@ -1065,27 +1137,27 @@ construction
 
 autorités compétentes prennent les mesures nécessaires pour
 assurer la sécurité des travaux de construction, mettre les personnes et
-les biens à l’abri des dangers et protéger les riverains contre les nuisances qu’ils ne peuvent être tenus de tolérer.63
+les biens à l’abri des dangers et protéger les riverains contre les nuisances qu’ils ne peuvent être tenus de tolérer.68
 
 2 Si des installations publiques, telles que chemins, conduites et autres
 
 ouvrages analogues, sont touchées par les travaux de construction, des
 mesures seront prises pour qu’elles puissent continuer d’être utilisées
 conformément à l’intérêt public.
-3 L’utilisation économique de la propriété foncière devra être assurée
-
-pendant la construction de la route.
-58
-
-59
-
-60
-
-61
-
-62
 
 63
+
+64
+
+65
+
+66
+
+67
+
+68
+
+16
 
 Anciennement avant l'art. 41. Nouvelle teneur selon le ch. II 16 de la LF du 6 oct. 2006 sur
 la réforme de la péréquation financière et de la répartition des tâches entre la
@@ -1107,43 +1179,43 @@ Nouvelle teneur selon le ch. II 16 de la LF du 6 oct. 2006 sur la réforme de la
 financière et de la répartition des tâches entre la Confédération et les cantons (RPT), en
 vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
 
-15
+Routes nationales. LF
 
 725.11
 
-Travaux publics
+3 L’utilisation économique de la propriété foncière devra être assurée
 
+pendant la construction de la route.
 Art. 43
-3. Ouverture
-à la circulation
+3. Ouverture à la
+circulation
 
 Les routes nationales ne devront être ouvertes à la circulation qu’au
 moment où l’état des travaux et les mesures de sécurité prises permettront un trafic sans danger et lorsque l’utilisation économique de la
 propriété foncière contiguë sera assurée.
-Art. 44
 
 III. Aménagement des
 constructions
 dans le domaine
 des routes
-nationales64
+nationales69
 
 1 Une autorisation est nécessaire pour exécuter des travaux touchant
 
+Art. 44
 les routes nationales, tels que la construction, la modification et le
 déplacement de croisements d’autres voies de communication, de
-cours d’eau, de téléphériques, de conduites et autres ouvrages analogues, ainsi que d’accès de routes et de chemins aux routes nationales.
-Ils ne doivent porter atteinte ni à la route, ni à son aménagement futur
-éventuel.
+cours d’eau, de téléphériques, de conduites et autres ouvrages analogues, ainsi que d’accès de routes et de chemins aux routes nationales. Ils ne doivent porter atteinte ni à la route, ni à son aménagement
+futur éventuel.
 2 Le Conseil fédéral règle la procédure et désigne les autorités compé-
 
 tentes. Les propriétaires d’installations de transport existantes devront
 pouvoir exprimer leur avis au cours de la procédure. Sont réservées les
-dispositions de la loi fédérale du 24 juin 190265 concernant les installations électriques à faible et à fort courant.
+dispositions de la loi fédérale du 24 juin 190270 concernant les installations électriques à faible et à fort courant.
 3 Les autorités compétentes peuvent prendre, aux frais du contreve-
 
 nant, les mesures nécessaires au rétablissement de l’état antérieur
-conforme au droit, indépendamment des poursuites pénales qui pourraient être dirigées contre lui.66
+conforme au droit, indépendamment des poursuites pénales qui pourraient être dirigées contre lui.71
 Art. 45
 1 Si une route nationale porte atteinte à des voies de communication,
 IV. Répartition
@@ -1154,23 +1226,14 @@ par le fait de l’établissement de tels ouvrages, les frais de toutes les
 ouvrages d’accès
 mesures nécessaires pour supprimer l’atteinte sont à la charge de celui
 1. Nouvelles
-installations67
-qui exécute les nouveaux travaux. Les dispositions de la législation sur
+installations72
 
-les télécommunications sont réservées.68
-2 Si une nouvelle route publique est reliée à une route nationale exis-
+69
 
-tante, les intéressés doivent convenir de la répartition des frais.
-64
+70
+71
 
-65
-66
-
-67
-
-68
-
-16
+72
 
 Nouvelle teneur selon le ch. II 16 de la LF du 6 oct. 2006 sur la réforme de la péréquation
 financière et de la répartition des tâches entre la Confédération et les cantons (RPT), en
@@ -1182,17 +1245,21 @@ vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
 Nouvelle teneur selon le ch. II 16 de la LF du 6 oct. 2006 sur la réforme de la péréquation
 financière et de la répartition des tâches entre la Confédération et les cantons (RPT), en
 vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
-Nouvelle teneur selon le ch. II 16 de la LF du 6 oct. 2006 sur la réforme de la péréquation
-financière et de la répartition des tâches entre la Confédération et les cantons (RPT), en
-vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
 
-Routes nationales – LF
+17
 
 725.11
 
+Routes et autres voies de transport et de communicaation
+
+qui exécute les nouveaux travaux. Les dispositions de la législation sur
+les télécommunications sont réservées.73
+2 Si une nouvelle route publique est reliée à une route nationale exis-
+
+tante, les intéressés doivent convenir de la répartition des frais.
 Art. 46
 2. Transformation de
-croisements69
+croisements74
 
 1 Si des croisements de routes nationales avec d’autres voies publiques
 
@@ -1203,36 +1270,37 @@ où ils sont exigés par le développement du trafic.
 2 Les frais des transformations de croisements entre des routes natio-
 
 nales et des voies ferrées se répartissent selon les dispositions de la loi
-fédérale du 20 décembre 195770 sur les chemins de fer.
+fédérale du 20 décembre 195775 sur les chemins de fer.
 Art. 47
 3. Réglementation
 exceptionnelle
 des frais.
 Décision en cas
-de différends71
-
-69
-
-70
-71
-
-72
+de différends76
 
 73
 
 74
 
+75
+76
+
+77
+
+18
+
 1 Les art. 45, al. 1, et 46, al. 1, ne sont pas applicables dans la mesure
 
-où des accords divergents concernant les frais ont été ou seront
-conclus entre les intéressés.
+où des accords divergents concernant les frais ont été ou seront conclus entre les intéressés.
 2 L’office
 
 statue sur les contestations relatives à la répartition des
-frais.72 Est réservée l’action de droit administratif prévue à l’art. 116,
+frais.77 Est réservée l’action de droit administratif prévue à l’art. 116,
 let. a ou b, de la loi fédérale d’organisation judiciaire du 16 décembre
-194373 pour les contestations opposant la Confédération et des cantons, ou des cantons entre eux.74
 
+Nouvelle teneur selon le ch. II 16 de la LF du 6 oct. 2006 sur la réforme de la péréquation
+financière et de la répartition des tâches entre la Confédération et les cantons (RPT), en
+vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
 Nouvelle teneur selon le ch. II 16 de la LF du 6 oct. 2006 sur la réforme de la péréquation
 financière et de la répartition des tâches entre la Confédération et les cantons (RPT), en
 vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
@@ -1243,6 +1311,45 @@ vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
 Nouvelle teneur selon le ch. II 16 de la LF du 6 oct. 2006 sur la réforme de la péréquation
 financière et de la répartition des tâches entre la Confédération et les cantons (RPT), en
 vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
+
+Routes nationales. LF
+
+725.11
+
+194378 pour les contestations opposant la Confédération et des cantons, ou des cantons entre eux.79
+Art. 48
+V. Répartition
+des frais
+d’adaptation à
+des ouvrages
+militaires80
+
+Le Conseil fédéral fixe les principes de la mise en compte des frais de
+travaux d’adaptation que doivent subir les ouvrages militaires du fait
+de la construction de routes nationales.
+
+Chapitre 3
+Entretien et exploitation des routes nationales81
+Art. 4982
+I. Entretien et
+exploitation
+1. Principe
+
+78
+
+79
+
+80
+
+81
+
+82
+
+Les routes nationales et leurs installations techniques doivent être
+entretenues et exploitées selon des principes économiques de telle
+façon qu’un trafic sûr et fluide soit garanti et que les routes puissent
+autant que possible être empruntées sans restriction.
+
 [RS 3 521; RO 1948 473 art. 86, 1955 893 art. 118, 1959 931, 1969 757 art. 80 let. b 787,
 1977 237 ch. II 3 862 art. 52 ch. 2 1323 ch. III, 1978 688 art. 88 ch. 3 1450, 1979 42,
 1980 31 ch. IV 1718 art. 52 ch. 2 1819 art. 12 al. 1, 1982 1676 annexe ch. 13, 1983 1886
@@ -1258,39 +1365,25 @@ annexe ch. 1, 2003 2133 annexe ch. 7 3543 annexe ch. II 4 let. a 4557 annexe ch.
 ch. III. RO 2006 1205 art. 131 al. 1]. Voir actuellement la loi du 17 juin 2005 sur le
 Tribunal fédéral (RS 173.110).
 Nouvelle teneur selon le ch. 8 de l’annexe à l’O du 3 fév. 1993 sur les autorités dont les
-décisions peuvent être déférées au Tribunal fédéral ou au Tribunal fédéral des assurances,
-en vigueur depuis le 1er janv. 1994 (RO 1993 901).
+décisions peuvent être déférées au TF ou au TFA, en vigueur depuis le 1er janv. 1994
+(RO 1993 901).
+Nouvelle teneur selon le ch. II 16 de la LF du 6 oct. 2006 sur la réforme de la péréquation
+financière et de la répartition des tâches entre la Confédération et les cantons (RPT), en
+vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
+Nouvelle teneur selon le ch. II 16 de la LF du 6 oct. 2006 sur la réforme de la péréquation
+financière et de la répartition des tâches entre la Confédération et les cantons (RPT), en
+vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
+Nouvelle teneur selon le ch. II 16 de la LF du 6 oct. 2006 sur la réforme de la péréquation
+financière et de la répartition des tâches entre la Confédération et les cantons (RPT), en
+vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
 
-17
+19
 
 725.11
 
-Travaux publics
+Routes et autres voies de transport et de communicaation
 
-Art. 48
-V. Répartition
-des frais
-d’adaptation
-à des ouvrages
-militaires75
-
-Le Conseil fédéral fixe les principes de la mise en compte des frais de
-travaux d’adaptation que doivent subir les ouvrages militaires du fait
-de la construction de routes nationales.
-
-Chapitre 3
-Entretien et exploitation des routes nationales76
-Art. 4977
-I. Entretien et
-exploitation
-1. Principe
-
-Les routes nationales et leurs installations techniques doivent être
-entretenues et exploitées selon des principes économiques de telle
-façon qu’un trafic sûr et fluide soit garanti et que les routes puissent
-autant que possible être empruntées sans restriction.
-Art. 49a78
-
+Art. 49a83
 2. Compétence
 
 1 L’entretien et l’exploitation des routes nationales relèvent de la com-
@@ -1308,35 +1401,7 @@ elle-même tout ou partie de certaines unités territoriales.
 
 délimitation des unités territoriales, l’étendue des prestations et leur
 indemnisation. Il détermine l’attribution des unités territoriales.
-
-75
-
-76
-
-77
-
-78
-
-18
-
-Nouvelle teneur selon le ch. II 16 de la LF du 6 oct. 2006 sur la réforme de la péréquation
-financière et de la répartition des tâches entre la Confédération et les cantons (RPT), en
-vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
-Nouvelle teneur selon le ch. II 16 de la LF du 6 oct. 2006 sur la réforme de la péréquation
-financière et de la répartition des tâches entre la Confédération et les cantons (RPT), en
-vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
-Nouvelle teneur selon le ch. II 16 de la LF du 6 oct. 2006 sur la réforme de la péréquation
-financière et de la répartition des tâches entre la Confédération et les cantons (RPT), en
-vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
-Introduit par le ch. II 16 de la LF du 6 oct. 2006 sur la réforme de la péréquation financière
-et de la répartition des tâches entre la Confédération et les cantons (RPT), en vigueur
-depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
-
-Routes nationales – LF
-
-725.11
-
-Art. 5079
+Art. 5084
 II. Exploitation
 des installations
 annexes
@@ -1357,76 +1422,86 @@ diminuant la
 2 Une indemnité convenable sera versée pour le dommage en résultant.
 visibilité
 
-Si elle ne peut être convenue, le président de la commission d’estimation la fixera conformément à l’art. 60, al. 2, de la LEx80.
+Si elle ne peut être convenue, le président de la commission d’estimation la fixera conformément à l’art. 60, al. 2, de la LEx85.
 
 Art. 52
 2. Installations
 de protection
+
+83
+
+84
+85
+
+20
 
 1 Les propriétaires fonciers doivent tolérer les installations temporaires
 
 destinées à protéger les routes contre les dommages causés par les
 phénomènes naturels et qu’il est nécessaire d’aménager en dehors de la
 route.
-2 Une indemnité convenable sera versée pour le dommage en résultant.
 
-Si elle ne peut être convenue, le président de la commission d’estimation la fixera conformément à l’art. 60, al. 2, LEx81.
-Art. 53
-3. Interdiction
-de publicité
-
-1 Toute réclame et toute annonce sont interdites aux abords des routes
-
-nationales, conformément à la loi fédérale du 19 décembre 195882 sur
-la circulation routière.
-2 Le Conseil fédéral arrête des dispositions d’exécution particulières en
-
-ce qui concerne les routes nationales.
-
-79
-80
-
-81
-
-82
-
+Introduit par le ch. II 16 de la LF du 6 oct. 2006 sur la réforme de la péréquation financière
+et de la répartition des tâches entre la Confédération et les cantons (RPT), en vigueur
+depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
 Nouvelle teneur selon le ch. I de la LF du 17 déc. 1971, en vigueur depuis le 15 nov. 1972
 (RO 1972 2661; FF 1971 I 1126).
-RS 711. A la disposition mentionnée correspond actuellement l’art. 60 al. 4, dans la teneur
-du 18 mars 1971, selon lequel le président de la commission d’estimation ou le suppléant
+RS 711. A la disp. mentionnée correspond actuellement l’art. 60 al. 4, dans la teneur du
+18 mars 1971, selon lequel le président de la commission d’estimation ou le suppléant
 qu’il a désigné statue sur l’indemnité.
-RS 711. A la disposition mentionnée correspond actuellement l’art. 60 al. 4, dans la teneur
-du 18 mars 1971, selon lequel le président de la commission d’estimation ou le suppléant
-qu’il a désigné statue sur l’indemnité.
-RS 741.01
-
-19
 
 725.11
 
-Travaux publics
+Routes nationales. LF
+
+2 Une indemnité convenable sera versée pour le dommage en résultant.
+
+Si elle ne peut être convenue, le président de la commission d’estimation la fixera conformément à l’art. 60, al. 2, LEx86.
+Art. 53
+3. Interdiction de 1 Toute réclame et toute annonce sont interdites aux abords des routes
+publicité
+87
+
+nationales, conformément à la loi fédérale du 19 décembre 1958
+la circulation routière.
+
+sur
+
+2 Le Conseil fédéral arrête des dispositions d’exécution particulières en
+
+ce qui concerne les routes nationales.
 
 Chapitre 4
 
 Haute surveillance de la Confédération
 
-Art. 5483
+Art. 5488
 I. Haute
 surveillance
 
-1 L’achèvement du réseau des routes nationales tel qu’il a été décidé84
+1 L’achèvement du réseau des routes nationales tel qu’il a été décidé89
 est placé sous la haute surveillance de la Confédération.
 2 Si les circonstances l’exigent, le Conseil fédéral veille à ce que les
 
 cantons concernés exécutent en commun l’établissement des projets et
 les travaux de construction.
-Art. 5585
+Art. 5590
 II. Substitution
 
 1 Par décision du Conseil fédéral, la Confédération peut assumer tout
 
 ou partie des tâches qui incombent à un canton en vertu de la présente
 loi:
+
+86
+
+87
+88
+
+89
+
+90
+
 a.
 
 si le canton le demande et s’il n’est réellement pas en mesure
@@ -1435,35 +1510,12 @@ d’assumer les tâches en question;
 b.
 
 si cela est nécessaire pour assurer l’exécution de l’ouvrage et
-que le canton se refuse à exécuter les tâches dans un délai
-convenable à fixer par le Conseil fédéral.
+que le canton se refuse à exécuter les tâches dans un délai convenable à fixer par le Conseil fédéral.
 
-2 Dans ces cas également, les frais sont répartis selon les dispositions
-
-de la loi fédérale du 22 mars 1985 concernant l’utilisation de l’impôt
-sur les huiles minérales à affectation obligatoire86.
-
-Chapitre 5
-
-...
-
-Art. 56 à 5887
-Art. 5988
-II. ...
-
-83
-
-84
-
-85
-
-86
-87
-
-88
-
-20
-
+RS 711. A la disp. mentionnée correspond actuellement l’art. 60 al. 4, dans la teneur du
+18 mars 1971, selon lequel le président de la commission d’estimation ou le suppléant
+qu’il a désigné statue sur l’indemnité.
+RS 741.01
 Nouvelle teneur selon le ch. II 16 de la LF du 6 oct. 2006 sur la réforme de la péréquation
 financière et de la répartition des tâches entre la Confédération et les cantons (RPT), en
 vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
@@ -1473,24 +1525,32 @@ dernières versions faisant foi (RO 1960 872, 1984 1118, 1986 35 2515, 1987 52,
 Nouvelle teneur selon le ch. II 16 de la LF du 6 oct. 2006 sur la réforme de la péréquation
 financière et de la répartition des tâches entre la Confédération et les cantons (RPT), en
 vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
-RS 725.116.2
-Abrogés par le ch. II 16 de la LF du 6 oct. 2006 sur la réforme de la péréquation financière
-et de la répartition des tâches entre la Confédération et les cantons (RPT), avec effet au 1er
-janv. 2008 (RO 2007 5779; FF 2005 5641).
-Abrogé par l’art. 40 de la LF du 22 mars 1985 concernant l’utilisation du produit des
-droits d’entrée sur les carburants (RO 1985 834; FF 1984 I 993).
+
+21
 
 725.11
 
-Routes nationales – LF
+Routes et autres voies de transport et de communicaation
+
+2 Dans ces cas également, les frais sont répartis selon les dispositions
+
+de la loi fédérale du 22 mars 1985 concernant l’utilisation de l’impôt
+sur les huiles minérales à affectation obligatoire91.
+
+Chapitre 5
+
+…
+
+Art. 56 à 5892
+Art. 5993
 
 Chapitre 6
 
 Dispositions d’exécution, transitoires et finales
 
-Art. 6089
-I. Exécution
-de la loi
+Art. 6094
+I. Exécution de
+la loi
 1. Par le
 Conseil fédéral
 
@@ -1510,12 +1570,44 @@ cantons
 pour l’exécution des tâches qui leur sont imposées, ainsi que la procédure.
 2 Les cantons sont tenus d’édicter des prescriptions complémentaires
 
-dans la mesure où l’exécution de la présente loi l’exige. ...90 Elles peuvent être édictées par voie d’ordonnance.
+dans la mesure où l’exécution de la présente loi l’exige. …95 Elles
+peuvent être édictées par voie d’ordonnance.
 3 Si un canton n’a pas pris en temps utile les dispositions qu’exige
 
-l’application de la présente loi, le Conseil fédéral édicte provisoirement, en son lieu et place, les ordonnances nécessaires et porte le fait à
+l’application de la présente loi, le Conseil fédéral édicte provisoire-
+
+91
+92
+
+93
+
+94
+
+95
+
+22
+
+RS 725.116.2
+Abrogés par le ch. II 16 de la LF du 6 oct. 2006 sur la réforme de la péréquation financière
+et de la répartition des tâches entre la Confédération et les cantons (RPT), avec effet au
+1er janv. 2008 (RO 2007 5779; FF 2005 5641).
+Abrogé par l’art. 40 de la LF du 22 mars 1985 concernant l’utilisation du produit des
+droits d’entrée sur les carburants, avec effet au 1er janv. 1985 (RO 1985 834;
+FF 1984 I 993).
+Nouvelle teneur selon le ch. II 16 de la LF du 6 oct. 2006 sur la réforme de la péréquation
+financière et de la répartition des tâches entre la Confédération et les cantons (RPT), en
+vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
+2e phrase abrogée par le ch. II 32 de la LF du 15 déc. 1989 relative à l’approbation d’actes
+législatifs des cantons par la Confédération, avec effet au 1er fév. 1991 (RO 1991 362;
+FF 1988 II 1293).
+
+725.11
+
+Routes nationales. LF
+
+ment, en son lieu et place, les ordonnances nécessaires et porte le fait à
 la connaissance de l’Assemblée fédérale.
-Art. 61a91
+Art. 61a96
 Ia. Traités
 internationaux
 
@@ -1523,17 +1615,10 @@ Le Conseil fédéral peut de sa propre compétence conclure des traités
 internationaux lorsque des ouvrages transfrontaliers sont réalisés dans
 le cadre d’un raccordement de routes nationales et de routes étrangères
 à grand débit.
-Art. 61b92
+Art. 61b97
 
 Ib. Prestations
 commerciales
-
-89
-
-90
-91
-
-92
 
 1 L’office peut fournir des prestations commerciales à des tiers pour
 
@@ -1546,23 +1631,6 @@ b.
 
 elles n’entravent pas l’exécution de ses tâches principales;
 
-Nouvelle teneur selon le ch. II 16 de la LF du 6 oct. 2006 sur la réforme de la péréquation
-financière et de la répartition des tâches entre la Confédération et les cantons (RPT), en
-vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
-2e phrase abrogée par le ch. II 32 de la LF du 15 déc. 1989 relative à l’approbation d’actes
-législatifs des cantons par la Confédération (RO 1991 362; FF 1988 II 1293).
-Introduit par le ch. II 16 de la LF du 6 oct. 2006 sur la réforme de la péréquation financière
-et de la répartition des tâches entre la Confédération et les cantons (RPT), en vigueur
-depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
-Introduit par le ch. 3 de l'annexe à la LF du 18 juin 2010, en vigueur depuis le
-1er janv. 2011 (RO 2010 5003 5011; FF 2009 6525).
-
-21
-
-725.11
-
-Travaux publics
-
 c.
 
 elles n’exigent pas d’importantes ressources matérielles et humaines supplémentaires.
@@ -1572,7 +1640,7 @@ elles n’exigent pas d’importantes ressources matérielles et humaines suppl�
 bilité analytique. Le département peut autoriser des dérogations pour
 certaines prestations à condition qu’elles n’entrent pas en concurrence
 avec le secteur privé.
-Art. 6293
+Art. 6298
 
 II. Dispositions
 transitoires
@@ -1586,54 +1654,59 @@ de la présente modification sont régies par les anciennes règles de procédur
 2 Les recours pendants sont également régis par les anciennes règles de
 
 procédure.
-Art. 62a94
+
+96
+
+97
+98
+
+Introduit par le ch. II 16 de la LF du 6 oct. 2006 sur la réforme de la péréquation financière
+et de la répartition des tâches entre la Confédération et les cantons (RPT), en vigueur
+depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
+Introduit par le ch. 3 de l'annexe à la LF du 18 juin 2010, en vigueur depuis le
+1er janv. 2011 (RO 2010 5003 5011; FF 2009 6525).
+Nouvelle teneur selon le ch. I 7 de la LF du 18 juin 1999 sur la coordination et la
+simplification des procédures de décision, en vigueur depuis le 1er janv. 2000
+(RO 1999 3071; FF 1998 2221).
+
+23
+
+725.11
+
+Routes et autres voies de transport et de communicaation
+
+Art. 62a99
 IIa. Dispositions
 transitoires
 relatives à la
-modification
-du 6 octobre
-2006
+modification du
+6 octobre 2006
 
 1 La propriété des routes nationales est transférée sans indemnisation à
 
 la Confédération à l’entrée en vigueur de la modification du 6 octobre
-200695.
+2006100.
 2 Le Conseil fédéral détermine les biens-fonds et désigne les droits
 
 réels limités, les conventions de droit public, les obligations contractuelles et les décisions qui sont transférés à la Confédération à l’entrée
 en vigueur de la modification du 6 octobre 2006. Le département peut
 rectifier cette répartition par voie de décision dans un délai de 15 ans à
 compter de l’entrée en vigueur de la modification du 6 octobre 2006.
-3 Le Conseil fédéral établit le régime de propriété et règle les consé-
+3 Le
 
-quences en matière d’indemnités pour les surfaces, les centres d’entretien et les centres de police qui deviennent entièrement ou partiellement inutiles pour les routes nationales. L’obligation de verser des
-indemnités est limitée à 15 ans.
-4 Les droits de propriété immobilière et les droits réels limités transférés à la Confédération sont immatriculés au registre foncier ou passent
-à la Confédération sans qu’aucun émolument ne soit perçu.
+Conseil fédéral établit le régime de propriété et règle les
+conséquences en matière d’indemnités pour les surfaces, les centres
+d’entretien et les centres de police qui deviennent entièrement ou
+partiellement inutiles pour les routes nationales. L’obligation de verser
+des indemnités est limitée à 15 ans.
 
-93
+4 Les droits de propriété immobilière et les droits réels limités trans-
 
-94
-
-95
-
-22
-
-Nouvelle teneur selon le ch. I 7 de la LF du 18 juin 1999 sur la coordination et la
-simplification des procédures de décision, en vigueur depuis le 1er janv. 2000
-(RO 1999 3071; FF 1998 2221).
-Introduit par le ch. II 16 de la LF du 6 oct. 2006 sur la réforme de la péréquation financière
-et de la répartition des tâches entre la Confédération et les cantons (RPT), en vigueur
-depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
-RO 2007 5788
-
-Routes nationales – LF
-
-725.11
-
+férés à la Confédération sont immatriculés au registre foncier ou
+passent à la Confédération sans qu’aucun émolument ne soit perçu.
 5 Le Conseil fédéral désigne les tronçons à construire dans le cadre de
 
-l’achèvement du réseau des routes nationales tel qu’il a été décidé96.
+l’achèvement du réseau des routes nationales tel qu’il a été décidé101.
 Les cantons restent propriétaires de ces tronçons jusqu’à ce qu’ils
 soient ouverts à la circulation.
 6 Lors du transfert de propriété, les cantons remettent à la Confédérati-
@@ -1646,17 +1719,35 @@ aux dispositions légales.
 
 projets d’aménagement et d’entretien qui sont en cours au moment de
 l’entrée en vigueur de la modification du 6 octobre 2006.
-Art. 63
+Art. 63102
 III. Modification
 de lois.
-1. ...
+1. Loi fédérale
+sur la circulation
+routière
 
-... 97
-...
+99
+
+Introduit par le ch. II 16 de la LF du 6 oct. 2006 sur la réforme de la péréquation financière
+et de la répartition des tâches entre la Confédération et les cantons (RPT), en vigueur
+depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
+100 RO 2007 5788
+101 Conformément à l’AF du 21 juin 1960 sur le réseau des routes nationales, dans ses
+dernières versions faisant foi (RO 1960 872, 1984 1118, 1986 35 2515, 1987 52,
+1988 562, 2001 3090) et à l’art. 197, ch. 3, Cst. (RS 101).
+102 Les mod. peuvent être consultées au RO 1960 569.
+
+24
+
+Routes nationales. LF
+
+725.11
+
 Art. 64
-...
-
-2. ...
+2. Loi sur
+l’organisation de
+l’administration
+fédérale
 
 Art. 65
 IV. Récusation
@@ -1665,19 +1756,19 @@ suppléants des
 commissions
 d’estimation
 
-96
-
-97
-98
-
 L’art. 22, al. 1, let. c, de la loi fédérale d’organisation judiciaire du
-16 décembre 194398 n’est pas applicable à la récusation des membres
+16 décembre 1943103 n’est pas applicable à la récusation des membres
 et des suppléants des commissions d’estimation.
+Art. 66
 
-Conformément à l’AF du 21 juin 1960 sur le réseau des routes nationales, dans ses
-dernières versions faisant foi (RO 1960 872, 1984 1118, 1986 35 2515, 1987 52,
-1988 562, 2001 3090) et à l’art. 197, ch. 3, Cst. (RS 101).
-Les modifications peuvent être consultées au RO 1960 569.
+V. Entrée en
+vigueur
+
+Le Conseil fédéral fixe la date de l’entrée en vigueur de la présente loi.
+Date de l’entrée en vigueur: 21 juin 1960104
+
+103
+
 [RS 3 521; RO 1948 473 art. 86, 1955 893 art. 118, 1959 931, 1969 757 art. 80 let. b 787,
 1977 237 ch. II 3 862 art. 52 ch. 2 1323 ch. III, 1978 688 art. 88 ch. 3 1450, 1979 42,
 1980 31 ch. IV 1718 art. 52 ch. 2 1819 art. 12 al. 1, 1982 1676 annexe ch. 13, 1983 1886
@@ -1691,23 +1782,12 @@ ch. 5, 1998 2847 annexe ch. 3 3033 annexe ch. 2, 1999 1118 annexe ch. 1 3071 ch.
 annexe ch. 1, 2003 2133 annexe ch. 7 3543 annexe ch. II 4 let. a 4557 annexe ch. II 1,
 2004 1985 annexe ch. II 1 4719 annexe ch. II 1, 2005 5685 annexe ch. 7, 2006 2003
 ch. III. RO 2006 1205 art. 131 al. 1].
+104 ACF du 13 juin 1960
 
-23
+25
 
 725.11
 
-Travaux publics
+26
 
-Art. 66
-V. Entrée
-en vigueur
-
-Le Conseil fédéral fixe la date de l’entrée en vigueur de la présente loi.
-
-Date de l’entrée en vigueur: 21 juin 196099
-
-99
-
-24
-
-ACF du 13 juin 1960
+Routes et autres voies de transport et de communicaation
