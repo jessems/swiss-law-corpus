@@ -4,8 +4,8 @@ sr: "831.108"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/576"
 title: "Ordinanza 15 del 15 ottobre 2014 sugli adeguamenti all'evoluzione dei prezzi e dei salari nell'AVS/AI/IPG"
 lang: "it"
-version: "2015-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/576/20150101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2014-576-20150101-it-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/576/20160101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2014-576-20160101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordinanza 15
 sugli adeguamenti all’evoluzione dei prezzi e dei salari
 nell’AVS/AI/IPG
-del 15 ottobre 2014 (Stato 1° gennaio 2015)
+del 15 ottobre 2014 (Stato 1° gennaio 2016)
 
 Il Consiglio federale svizzero,
 visti gli articoli 9bis, 10 capoverso 1 e 33ter della legge federale
@@ -148,30 +148,36 @@ Livello dell’indice
 Il nuovo importo dell’indennità totale massima rimane invariato e corrisponde a un
 livello di 2218 punti dell’indice dei salari dell’Ufficio federale di statistica (giugno
 1939 = 100).
-Art. 9
+Art. 94
 
 Contributo minimo
 
 Il contributo minimo delle persone senza attività lucrativa secondo l’articolo 27
-capoverso 2 LIPG rimane invariato a 23 franchi all’anno.
+capoverso 2 LIPG ammonta a 21 franchi all’anno
 
 Sezione 4: Disposizioni finali
 Art. 10
 
 Abrogazione di un altro atto normativo
 
-L’ordinanza 13 del 21 settembre 20124 sugli adeguamenti all’evoluzione dei prezzi e
+L’ordinanza 13 del 21 settembre 20125 sugli adeguamenti all’evoluzione dei prezzi e
 dei salari nell’AVS/AI/IPG è abrogata.
 Art. 11
 
 Entrata in vigore e scadenza
 
 1 La presente ordinanza entra in vigore il 1° gennaio 2015.
-2 L’articolo 9 è applicabile fino al 31 dicembre 2015.
+2 L’articolo 9 è applicabile fino al 31 dicembre 2020.6
 
 4
+5
+6
 
+Nuovo testo giusta il n. II dell’O del 2 set. 2015, in vigore dal 1° gen. 2016 al
+31 dic. 2020 (RU 2015 3079).
 [RU 2012 6333]
+Nuovo testo giusta il n. II dell’O del 2 set. 2015, in vigore dal 1° gen. 2016
+(RU 2015 3079).
 
 3
 

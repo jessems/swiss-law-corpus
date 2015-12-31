@@ -4,8 +4,8 @@ sr: "831.108"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/576"
 title: "Verordnung 15 vom 15. Oktober 2014 über Anpassungen an die Lohn- und Preisentwicklung bei der AHV/IV/EO"
 lang: "de"
-version: "2015-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/576/20150101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2014-576-20150101-de-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/576/20160101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2014-576-20160101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Verordnung 15
 über Anpassungen an die Lohn- und Preisentwicklung
 bei der AHV/IV/EO
-vom 15. Oktober 2014 (Stand am 1. Januar 2015)
+vom 15. Oktober 2014 (Stand am 1. Januar 2016)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 9bis, 10 Absatz 1 und 33ter des Bundesgesetzes vom
@@ -101,8 +101,7 @@ a.
 
 b.
 
-235,2 Punkten für die Lohnentwicklung, entsprechend einem Stand des
-Nominallohnindexes von 2361 Punkten (Juni 1939 = 100).
+235,2 Punkten für die Lohnentwicklung, entsprechend einem Stand des Nominallohnindexes von 2361 Punkten (Juni 1939 = 100).
 
 Art. 5
 
@@ -142,30 +141,36 @@ Indexstand
 
 Der Höchstbetrag der Gesamtentschädigung entspricht unverändert einem Stand von
 2218 Punkten des Lohnindexes des Bundesamtes für Statistik (Juni 1939 = 100).
-Art. 9
+Art. 94
 
 Mindestbeitrag
 
 Der Mindestbeitrag für Nichterwerbstätige nach Artikel 27 Absatz 2 EOG beträgt
-unverändert 23 Franken im Jahr.
+21 Franken im Jahr.
 
 4. Abschnitt: Schlussbestimmungen
 Art. 10
 
 Aufhebung eines anderen Erlasses
 
-Die Verordnung 13 vom 21. September 20124 über Anpassungen an die Lohn- und
+Die Verordnung 13 vom 21. September 20125 über Anpassungen an die Lohn- und
 Preisentwicklung bei der AHV/IV/EO wird aufgehoben.
 Art. 11
 
 Inkrafttreten und Befristung
 
 1 Diese Verordnung tritt am 1. Januar 2015 in Kraft.
-2 Artikel 9 gilt bis zum 31. Dezember 2015.
+2 Artikel 9 gilt bis zum 31. Dezember 2020.6
 
 4
+5
+6
 
+Fassung gemäss Ziff. II der V vom 2. Sept. 2015, in Kraft vom 1. Jan. 2016 bis zum
+31. Dez. 2020 (AS 2015 3079).
 [AS 2012 6333]
+Fassung gemäss Ziff. II der V vom 2. Sept. 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 3079).
 
 3
 
