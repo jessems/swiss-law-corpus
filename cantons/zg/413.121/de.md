@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "413.121"
 title: "Verordnung über die Lohneinreihungen von Lehrpersonen an den Berufsbildungszentren des Kantons Zug"
 lang: "de"
-version: "2008-11-22"
-source: "https://bgs.zg.ch/api/de/texts_of_law/413.121/versions/940/show_as_json"
+version: "2016-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/413.121/versions/1490/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21172"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Lohneinreihungen von Lehrpersonen an den Berufsbildungszentren des Kantons Zug
 
-Vom 13. Mai 2008 (Stand 22. November 2008)
+Vom 13. Mai 2008 (Stand 1. Januar 2016)
 
 Der Regierungsrat des Kantons Zug,
 
@@ -39,6 +39,8 @@ beschliesst:
 
 - a) Der Aufstieg innerhalb der Gehaltsklassen erfolgt in einjährigen Stufen jeweils auf Beginn eines Kalenderjahrs.
 - b) \* Steht ein Gehaltsanstieg im Sinn von § 1 Bst. a) und b) an, wird die Zahl der angerechneten Stufen jeweils um eine reduziert.
+
+<sup>2</sup> Der erste Stufenanstieg erfolgt frühestens auf Beginn des Kalenderjahres nach dem erfüllten ersten Dienstjahr. \*
 
 ###### § 4 Besitzstand und Neueinreihung
 
@@ -69,6 +71,7 @@ GS 29, 733
 |---|---|---|---|---|
 | 13.05.2008 | 01.08.2008 | Erlass | Erstfassung | GS 29, 733 |
 | 18.11.2008 | 22.11.2008 | § 3 Abs. 1, b) | geändert | GS 29, 977 |
+| 25.08.2015 | 01.01.2016 | § 3 Abs. 2 | eingefügt | GS 2015/055 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -76,5 +79,6 @@ GS 29, 733
 |---|---|---|---|---|
 | Erlass | 13.05.2008 | 01.08.2008 | Erstfassung | GS 29, 733 |
 | § 3 Abs. 1, b) | 18.11.2008 | 22.11.2008 | geändert | GS 29, 977 |
+| § 3 Abs. 2 | 25.08.2015 | 01.01.2016 | eingefügt | GS 2015/055 |
 
 [^1]: BGS 154.21
