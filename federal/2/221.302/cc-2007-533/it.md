@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/533"
 title: "Legge federale del 16 dicembre 2005 sull'abilitazione e la sorveglianza dei revisori (Legge sui revisori, LSR)"
 short: "LSR"
 lang: "it"
-version: "2015-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/533/20151001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-533-20151001-it-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/533/20160101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-533-20160101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sull’abilitazione e la sorveglianza dei revisori
 221.302
 
 (Legge sui revisori, LSR)
-del 16 dicembre 2005 (Stato 1° ottobre 2015)
+del 16 dicembre 2005 (Stato 1° gennaio 2016)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 95 capoverso 1, 122 capoverso 1 e 123 capoverso 1
@@ -753,12 +753,12 @@ revisione sotto sorveglianza.
 Sezione 6: Assistenza amministrativa e giudiziaria
 Art. 22
 
-Autorità di sorveglianza istituite da una legge speciale
+Autorità svizzere di sorveglianza31
 
-1 L’autorità di sorveglianza e le autorità di sorveglianza istituite da una legge specia-
+1 L’autorità di sorveglianza e le altre autorità svizzere di sorveglianza si scambiano
 
-le si scambiano tutte le informazioni e i documenti di cui hanno bisogno per applicare la rispettiva legislazione. Esse coordinano le loro attività di sorveglianza per
-evitare doppioni.
+tutte le informazioni e i documenti di cui hanno bisogno per applicare la rispettiva
+legislazione.32 Esse coordinano le loro attività di sorveglianza per evitare doppioni.
 2 L’autorità di sorveglianza e le autorità di sorveglianza istituite da una legge specia-
 
 le si informano reciprocamente in merito a procedimenti pendenti e a decisioni
@@ -787,8 +787,13 @@ documenti di cui hanno bisogno per applicare la presente legge.
 
 di sorveglianza esclusivamente nell’ambito del procedimento penale per il quale è
 stata prestata l’assistenza giudiziaria. Essa non può inoltrarli a terzi.
-3 Se nell’adempimento dei suoi obblighi di servizio viene a conoscenza di reati,
-l’autorità di sorveglianza ne informa le autorità penali competenti.
+31
+32
+
+Nuovo testo giusta il n. 1 dell’all. alla L del 26 set. 2014 sulla vigilanza sull’assicurazione
+malattie, in vigore dal 1° gen. 2016 (RU 2015 5137; FF 2012 1623).
+Nuovo testo giusta il n. 1 dell’all. alla L del 26 set. 2014 sulla vigilanza sull’assicurazione
+malattie, in vigore dal 1° gen. 2016 (RU 2015 5137; FF 2012 1623).
 
 11
 
@@ -796,27 +801,30 @@ l’autorità di sorveglianza ne informa le autorità penali competenti.
 
 Disposizioni di complemento e d’applicazione del CO
 
+3 Se nell’adempimento dei suoi obblighi di servizio viene a conoscenza di reati,
+l’autorità di sorveglianza ne informa le autorità penali competenti.
 4 Le autorità penali notificano all’autorità di sorveglianza tutti i procedimenti in
 
 relazione a un servizio di revisione fornito da un’impresa di revisione sotto sorveglianza statale; esse le trasmettono le sentenze e i decreti d’abbandono. Sono notificati in particolare i procedimenti relativi alle seguenti disposizioni:
 a.
 
-articoli 146, 152, 153, 161, 166, 251, 253–255 e 321 del Codice penale31;
+articoli 146, 152, 153, 161, 166, 251, 253–255 e 321 del Codice penale33;
 
 b.
 
-articolo 47 della legge dell’8 novembre 193432 sulle banche;
+articolo 47 della legge dell’8 novembre 193434 sulle banche;
 
 c.
 
-articolo 43 della legge del 24 marzo 199533 sulle borse.
+articolo 43 della legge del 24 marzo 199535 sulle borse;
 
+d. 36 articolo 147 della legge del 19 giugno 201537 sull’infrastruttura finanziaria.
 Art. 25
 
 Tribunali civili
 
 I tribunali civili cantonali e il Tribunale federale notificano all’autorità di sorveglianza tutti i procedimenti relativi alla responsabilità per la revisione (art. 755
-CO34) in relazione a un servizio di revisione fornito da un’impresa di revisione sotto
+CO38) in relazione a un servizio di revisione fornito da un’impresa di revisione sotto
 sorveglianza statale e le trasmettono le sentenze e altre decisioni che terminano un
 simile procedimento.
 Art. 26
@@ -835,29 +843,27 @@ a.
 utilizzino le informazioni e i documenti così ottenuti esclusivamente ai fini
 della sorveglianza diretta di persone e imprese che forniscono servizi di revisione;
 
-b.35 siano vincolate al segreto d’ufficio o al segreto professionale, ferme restando
+b.39 siano vincolate al segreto d’ufficio o al segreto professionale, ferme restando
 le prescrizioni sulla pubblicità dei procedimenti e l’informazione del pubblico su simili procedimenti;
 c.
 
-inoltrino tali informazioni e documenti soltanto con la sua autorizzazione
-preventiva o in virtù di un’autorizzazione contenuta in un trattato internazionale e soltanto ad autorità e organi incaricati di compiti di sorveglianza
-nell’interesse pubblico e vincolati al segreto d’ufficio e al segreto professionale.
-
-3 L’autorità di sorveglianza nega l’autorizzazione se le informazioni e i documenti
-
-sono destinati a essere inoltrati ad autorità penali o ad autorità e organi abilitati ad
-infliggere sanzioni di diritto amministrativo e il genere del reato escluderebbe
-31
-32
 33
 34
 35
+36
+37
+38
+39
 
 12
 
-RS 311.0
+inoltrino tali informazioni e documenti soltanto con la sua autorizzazione
+preventiva o in virtù di un’autorizzazione contenuta in un trattato internazioRS 311.0
 RS 952.0
 RS 954.1
+Introdotta dal n. 2 dell’all. alla L del 19 giu. 2015 sull’infrastruttura finanziaria, in vigore
+dal 1° gen. 2016 (RU 2015 5339; FF 2014 6445).
+RS 958.1
 RS 220
 Nuovo testo giusta il n. I della LF del 20 giu. 2014 (Concentrazione della sorveglianza
 sulle imprese di revisione e sulle società di audit), in vigore dal 1° gen. 2015 (RU 2014
@@ -867,6 +873,12 @@ sulle imprese di revisione e sulle società di audit), in vigore dal 1° gen. 20
 
 L sui revisori
 
+nale e soltanto ad autorità e organi incaricati di compiti di sorveglianza
+nell’interesse pubblico e vincolati al segreto d’ufficio e al segreto professionale.
+3 L’autorità di sorveglianza nega l’autorizzazione se le informazioni e i documenti
+
+sono destinati a essere inoltrati ad autorità penali o ad autorità e organi abilitati ad
+infliggere sanzioni di diritto amministrativo e il genere del reato escluderebbe
 l’assistenza giudiziaria in materia penale. Essa decide d’intesa con l’Ufficio federale
 di giustizia.
 4 Il Consiglio federale è autorizzato, entro i limiti del capoverso 2, a disciplinare in
@@ -885,7 +897,7 @@ l’autorizzazione preventiva dell’autorità estera preposta alla sorveglianza
 2 Su loro richiesta, l’autorità di sorveglianza può eseguire atti di verifica in Svizzera
 
 per le autorità estere preposte alla sorveglianza dei revisori se lo Stato richiedente
-accorda la reciprocità. L’articolo 26 capoversi 2 e 3 si applica per analogia.36
+accorda la reciprocità. L’articolo 26 capoversi 2 e 3 si applica per analogia.40
 3 In virtù di un’autorizzazione contenuta in un trattato internazionale o con l’auto-
 
 rizzazione preventiva dell’autorità di sorveglianza, le autorità estere preposte alla
@@ -899,14 +911,13 @@ o impresa interessata può esigere tale accompagnamento.
 (cpv. 2) e l’accompagnamento delle autorità estere di sorveglianza nel corso dei loro
 atti di verifica eseguiti in Svizzera (cpv. 4), l’autorità di sorveglianza dispone, nei
 confronti delle imprese di revisione e delle imprese verificate in questione, degli
-stessi poteri di cui dispone nei confronti delle imprese di revisione sotto sorveglianza statale e delle imprese da queste verificate.37
+stessi poteri di cui dispone nei confronti delle imprese di revisione sotto sorveglianza statale e delle imprese da queste verificate.41
 5 Il Consiglio federale è autorizzato, entro i limiti dei capoversi 2 e 3, a disciplinare
 
 in accordi internazionali la cooperazione con autorità estere preposte alla sorveglianza dei revisori.
+40
 
-36
-
-37
+41
 
 Nuovo testo giusta il n. I della LF del 20 giu. 2014 (Concentrazione della sorveglianza
 sulle imprese di revisione e sulle società di audit), in vigore dal 1° gen. 2015 (RU 2014
@@ -932,14 +943,14 @@ Autorità di sorveglianza
 glianza dei revisori (autorità di sorveglianza).
 2 L’autorità di sorveglianza è un istituto di diritto pubblico con personalità giuridica
 
-propria. Essa esercita la sorveglianza in modo indipendente (art. 38).38
+propria. Essa esercita la sorveglianza in modo indipendente (art. 38).42
 3 L’autorità di sorveglianza gode di autonomia organizzativa e gestionale e tiene una
 
 contabilità propria.
-4 L’autorità di sorveglianza è gestita secondo i principi dell’economia aziendale.39
+4 L’autorità di sorveglianza è gestita secondo i principi dell’economia aziendale.43
 5 L’autorità di sorveglianza è legittimata a interporre ricorso al Tribunale federale
 
-nell’ambito disciplinato dalla presente legge.40
+nell’ambito disciplinato dalla presente legge.44
 Art. 29
 
 Organi
@@ -949,12 +960,12 @@ a.
 
 consiglio d’amministrazione;
 
-b.41 direzione;
+b.45 direzione;
 c.
 
 ufficio di revisione.
 
-Art. 3042
+Art. 3046
 
 Consiglio d’amministrazione
 
@@ -968,15 +979,15 @@ rieletto due volte.
 3 Il Consiglio federale nomina i membri del consiglio d’amministrazione e designa il
 
 presidente.
-38
-
-39
-
-40
-
-41
-
 42
+
+43
+
+44
+
+45
+
+46
 
 14
 
@@ -1010,8 +1021,8 @@ zione per motivi importanti.
 
 strazione. All’onorario dei membri del consiglio d’amministrazione e alle altre
 condizioni contrattuali convenute con essi si applica l’articolo 6a capoversi 1–4
-della legge del 24 marzo 200043 sul personale federale (LPers).
-Art. 30a44
+della legge del 24 marzo 200047 sul personale federale (LPers).
+Art. 30a48
 
 Compiti del consiglio d’amministrazione
 
@@ -1074,8 +1085,8 @@ adotta il preventivo;
 
 m. elabora e adotta per ogni esercizio un rapporto di gestione; sottopone per
 approvazione al Consiglio federale il rapporto di gestione riveduto; presenta
-43
-44
+47
+48
 
 RS 172.220.1
 Introdotto dal n. I della LF del 20 giu. 2014 (Concentrazione della sorveglianza sulle
@@ -1090,7 +1101,7 @@ Disposizioni di complemento e d’applicazione del CO
 
 al contempo al Consiglio federale una proposta di discarico e pubblica il
 rapporto di gestione una volta approvato.
-Art. 3145
+Art. 3149
 
 Direzione
 
@@ -1135,7 +1146,7 @@ h.
 adempie tutti i compiti che la presente legge non attribuisce a un altro
 organo.
 
-Art. 3246
+Art. 3250
 
 Ufficio di revisione
 
@@ -1148,13 +1159,13 @@ Art. 33
 Personale
 
 1 L’autorità di sorveglianza assume il suo personale secondo il diritto privato.
-2 ...47
+2 ...51
 
-45
+49
 
-46
+50
 
-47
+51
 
 16
 
@@ -1175,17 +1186,17 @@ L sui revisori
 3 Allo stipendio del direttore, dei quadri dirigenti e del personale retribuito in modo
 
 analogo, nonché alle altre condizioni contrattuali convenute con essi, si applica per
-analogia l’articolo 6a capoversi 1–4 LPers48.49
-Art. 33a50
+analogia l’articolo 6a capoversi 1–4 LPers52.53
+Art. 33a54
 
 Cassa pensioni
 
 1 La direzione e il rimanente personale sono assicurati presso PUBLICA secondo gli
 
-articoli 32a–32m LPers51.
+articoli 32a–32m LPers55.
 2 L’autorità di sorveglianza è un datore di lavoro ai sensi dell’articolo 32b capoverso 2 LPers.
 
-Art. 3452
+Art. 3456
 
 Segreto d’ufficio
 
@@ -1200,7 +1211,7 @@ partenenza a un organo dell’autorità di sorveglianza.
 menti giudiziari gli impiegati e i membri degli organi dell’autorità di sorveglianza
 non possono esprimersi come parte, testimone o perito su accertamenti fatti nello
 svolgimento dei loro compiti e che si riferiscono ai loro compiti ufficiali.
-Art. 34a53
+Art. 34a57
 
 Obbligo di denuncia, diritto di segnalazione e protezione
 
@@ -1211,20 +1222,20 @@ penale i crimini e i delitti perseguibili d’ufficio in relazione a fatti inter
 e che constatano o sono loro segnalati nell’esercizio della loro funzione.
 2 L’obbligo di denuncia non si applica alle persone che secondo gli articoli 113
 
-capoverso 1, 168 e 169 del Codice di procedura penale54 hanno la facoltà di non
+capoverso 1, 168 e 169 del Codice di procedura penale58 hanno la facoltà di non
 deporre o di non rispondere.
 
-48
-49
-
-50
-
-51
 52
-
 53
 
 54
+
+55
+56
+
+57
+
+58
 
 RS 172.220.1
 Nuovo testo giusta il n. I della LF del 20 giu. 2014 (Concentrazione della sorveglianza
@@ -1258,7 +1269,7 @@ tale motivo essere penalizzato sul piano professionale.
 5 L’obbligo di denuncia in caso di fatti esterni al servizio è disciplinato dall’arti-
 
 colo 24 capoverso 3.
-Art. 34b55
+Art. 34b59
 
 Rapporto di gestione
 
@@ -1274,9 +1285,9 @@ Contabilità
 1 Il preventivo e il conto annuale dell’autorità di sorveglianza sono allestiti indipen-
 
 dentemente dal preventivo e dal consuntivo della Confederazione.
-2 Al rendiconto si applicano per analogia le disposizioni del CO56 sulla contabilità
+2 Al rendiconto si applicano per analogia le disposizioni del CO60 sulla contabilità
 
-commerciale e sulla presentazione dei conti.57
+commerciale e sulla presentazione dei conti.61
 3 Per adempiere la sua attività di sorveglianza, l’autorità di sorveglianza costituisce
 
 riserve che non devono superare il corrispondente di un budget annuo.
@@ -1290,23 +1301,23 @@ investe le eccedenze presso la Confederazione, ai tassi di mercato.
 2 Per assicurarne l’insediamento e la solvibilità, la Confederazione concede all’auto-
 
 rità di sorveglianza mutui ai tassi di mercato.
-Art. 36a58
+Art. 36a62
 
 Responsabilità
 
 1 Fatto salvo il capoverso 2, la responsabilità dell’autorità di sorveglianza, dei suoi
 
 organi, del suo personale e dei terzi cui essa fa capo è disciplinata dalle legge del
-14 marzo 195859 sulla responsabilità.
+14 marzo 195863 sulla responsabilità.
 2 L’autorità di sorveglianza è responsabile soltanto se:
 
-55
-
-56
-57
-
-58
 59
+
+60
+61
+
+62
+63
 
 18
 
@@ -1334,8 +1345,8 @@ b.
 i danni non sono riconducibili a violazioni di obblighi da parte di un revisore, di un perito revisore o di un’impresa di revisione.
 
 2bis La responsabilità delle società di audit incaricate conformemente all’articolo 24
-capoverso 1 lettera a LFINMA60 sono rette dalle disposizioni del diritto della società
-anonima (art. 752–760 CO61).62
+capoverso 1 lettera a LFINMA64 sono rette dalle disposizioni del diritto della società
+anonima (art. 752–760 CO65).66
 
 Art. 37
 
@@ -1343,7 +1354,7 @@ Esenzione fiscale
 
 L’autorità di sorveglianza fruisce dell’esenzione fiscale a livello federale, cantonale
 e comunale.
-Art. 3863
+Art. 3867
 
 Indipendenza operativa e vigilanza
 
@@ -1385,11 +1396,11 @@ il discarico al consiglio d’amministrazione.
 
 obiettivi strategici e l’adempimento dei suoi compiti.
 
-60
-61
-62
+64
+65
+66
 
-63
+67
 
 RS 956.1
 RS 220
@@ -1416,9 +1427,9 @@ Contravvenzioni
 a.
 
 i principi relativi all’indipendenza secondo l’articolo 11 della presente legge
-e l’articolo 728 CO64;
+e l’articolo 728 CO68;
 
-b.65 gli obblighi di notificazione secondo l’articolo 15a capoverso 2;
+b.69 gli obblighi di notificazione secondo l’articolo 15a capoverso 2;
 c.
 
 l’obbligo di comunicazione secondo l’articolo 15 capoverso 3;
@@ -1435,10 +1446,10 @@ comminatoria della pena prevista nel presente articolo.
 
 2 Se l’autore ha agito per negligenza, la pena è della multa sino a 50 000 franchi.
 3 L’autorità di sorveglianza persegue e giudica tali infrazioni secondo le disposizioni
-della legge federale del 22 marzo 197466 sul diritto penale amministrativo.
+della legge federale del 22 marzo 197470 sul diritto penale amministrativo.
 4 Il perseguimento delle contravvenzioni si prescrive in sette anni.
 
-Art. 39a67
+Art. 39a71
 
 Infrazioni commesse nell’azienda
 
@@ -1447,7 +1458,7 @@ e condannare in loro vece l’azienda al pagamento della multa, se:
 a.
 
 la determinazione delle persone punibili ai sensi dell’articolo 6 della legge
-federale del 22 marzo 197468 sul diritto penale amministrativo esige provvedimenti d’inchiesta sproporzionati rispetto all’entità della pena; e
+federale del 22 marzo 197472 sul diritto penale amministrativo esige provvedimenti d’inchiesta sproporzionati rispetto all’entità della pena; e
 
 b.
 
@@ -1460,16 +1471,16 @@ Delitti
 
 1 È punito con una pena detentiva sino a tre anni o con una pena pecuniaria chiun-
 
-que:69
+que:73
 a.
-64
-65
-
-66
-67
-
 68
 69
+
+70
+71
+
+72
+73
 
 20
 
@@ -1491,15 +1502,15 @@ in vigore dal 1° gen. 2007 (RU 2006 3459; FF 1999 1669).
 
 L sui revisori
 
-abis.70 fornisce indicazioni false in relazione a fatti essenziali o sottace fatti essenziali nella relazione di revisione, nel rapporto di verifica o nell’attestato di
+abis.74 fornisce indicazioni false in relazione a fatti essenziali o sottace fatti essenziali nella relazione di revisione, nel rapporto di verifica o nell’attestato di
 verifica;
-b.71 non permette all’autorità di sorveglianza di accedere ai propri locali (art. 13
+b.75 non permette all’autorità di sorveglianza di accedere ai propri locali (art. 13
 cpv. 2), non le fornisce le informazioni o i documenti richiesti (art. 15a
 cpv. 1) o le fornisce indicazioni contrarie alla verità o incomplete;
 c.
 
 come impresa di revisione sotto sorveglianza statale viola gli obblighi di
-documentazione e di conservazione (art. 730c CO72);
+documentazione e di conservazione (art. 730c CO76);
 
 d.
 
@@ -1537,11 +1548,11 @@ nuovo diritto si applica con l’entrata in vigore della presente legge.
 3 Le persone fisiche e le imprese di revisione che entro quattro mesi dall’entrata in
 
 vigore della presente legge presentano all’autorità di sorveglianza una domanda di
-70
+74
 
-71
+75
 
-72
+76
 
 Introdotta dal n. I della LF del 20 giu. 2014 (Concentrazione della sorveglianza sulle
 imprese di revisione e sulle società di audit), in vigore dal 1° gen. 2015 (RU 2014 4073;
@@ -1565,7 +1576,7 @@ sorveglianza statale.
 4 L’esperienza professionale acquisita fino a due anni dall’entrata in vigore della
 
 presente legge sotto la sorveglianza di persone che adempiono le condizioni definite
-nell’ordinanza del 15 giugno 199273 sui requisiti professionali dei revisori particolarmente qualificati è considerata esperienza professionale ai sensi dell’articolo 4.
+nell’ordinanza del 15 giugno 199277 sui requisiti professionali dei revisori particolarmente qualificati è considerata esperienza professionale ai sensi dell’articolo 4.
 5 L’esperienza professionale acquisita fino a due anni dall’entrata in vigore della
 
 presente legge sotto la sorveglianza di persone che adempiono le condizioni in
@@ -1576,7 +1587,7 @@ professionale ai sensi dell’articolo 5.
 professionale non conforme alle condizioni legali, se è provato che i servizi di
 revisione sono forniti in maniera ineccepibile sulla scorta di un’esperienza pratica
 pluriennale.
-Art. 43a74
+Art. 43a78
 
 Disposizioni transitorie della modifica del 20 giugno 2014
 
@@ -1587,21 +1598,21 @@ dall’entrata in vigore della modifica del 20 giugno 2014.
 2 L’autorità di sorveglianza riprende tutti i procedimenti aperti dalla FINMA nei
 
 confronti di società di audit che eseguono verifiche ai sensi delle leggi sui mercati
-finanziari (art. 1 cpv. 1 LFINMA75), nonché nei confronti di auditor responsabili di
+finanziari (art. 1 cpv. 1 LFINMA79), nonché nei confronti di auditor responsabili di
 tali verifiche, e che all’entrata in vigore della modifica del 20 giugno 2014 non sono
 ancora stati oggetto di una decisione passata in giudicato.
 Art. 44
 
 Disposizione transitoria concernente la protezione giuridica
 
-Fino all’entrata in vigore della legge del 17 giugno 200576 sul Tribunale amministrativo federale, la protezione giuridica è disciplinata come segue, a complemento delle
+Fino all’entrata in vigore della legge del 17 giugno 200580 sul Tribunale amministrativo federale, la protezione giuridica è disciplinata come segue, a complemento delle
 disposizioni generali della procedura federale: la Commissione di ricorso DFE giudica i ricorsi contro le decisioni dell’autorità di sorveglianza.
 
-73
-74
+77
+78
 
-75
-76
+79
+80
 
 22
 
@@ -1623,14 +1634,14 @@ Referendum ed entrata in vigore
 1 La presente legge sottostà a referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell'entrata in vigore:77 1° settembre 2007
+Data dell'entrata in vigore:81 1° settembre 2007
 Gli art. 28, 29, 30 cpv. 1, 2, 3 lett. a–c ed e nonché 4, 31, 32, 33 cpv. 1 e 3, 34, 35 cpv. 1 e 2,
 36, 37 e 38 cpv. 1 sono entrati in vigore il 1° novembre 2006.
-Art. 8 cpv. 1 lett. a e cpv. 2: 1° ottobre 201578
+Art. 8 cpv. 1 lett. a e cpv. 2: 1° ottobre 201582
 L’entrata in vigore dell’art. 8 cpv. 1 lett. b–d e cpv. 3 sarà fissata in un secondo tempo.
 
-77
-78
+81
+82
 
 O del 22 ago. 2007 (RU 2007 3969).
 O del 1° lug. 2015 (RU 2015 2437).
@@ -1645,9 +1656,9 @@ Allegato
 (art. 42)
 
 Modifica del diritto vigente
-...79
+...83
 
-79
+83
 
 24
 
