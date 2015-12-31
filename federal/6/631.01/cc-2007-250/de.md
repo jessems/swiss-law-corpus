@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/250"
 title: "Zollverordnung vom 1. November 2006 (ZV)"
 short: "ZV"
 lang: "de"
-version: "2014-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/250/20140901/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-250-20140901-de-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/250/20160101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-250-20160101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,17 +15,12 @@ Zollverordnung
 631.01
 
 (ZV)
-vom 1. November 2006 (Stand am 1. September 2014)
+vom 1. November 2006 (Stand am 1. Januar 2016)
 
 Der Schweizerische Bundesrat,
 gestützt auf das Zollgesetz vom 18. März 20051 (ZG)
-und auf Artikel 37 Absatz 3 des Bundespersonalgesetzes vom
-24. März 20002 (BPG)
-sowie in Ausführung von Artikel 11 und Anhang II des Abkommens vom
-25. Juni 20093 zwischen der Schweizerischen Eidgenossenschaft und
-der Europäischen Gemeinschaft über die Erleichterung der Kontrollen und
-Formalitäten im Güterverkehr und über zollrechtliche Sicherheitsmassnahmen
-(Abkommen über Zollerleichterungen und Zollsicherheit),4
+und auf Artikel 37 Absatz 3 des Bundespersonalgesetzes vom 24. März 20002
+(BPG),3
 verordnet:
 
 1. Titel: Grundlagen des Zollwesens
@@ -46,7 +41,7 @@ Art. 2
 Zollüberwachung im Zollausschlussgebiet
 (Art. 3 Abs. 3 ZG)
 
-1 Die Zollverwaltung darf im Zollausschlussgebiet namentlich:
+1 Die Zollverwaltung (EZV) darf im Zollausschlussgebiet namentlich:4
 
 a.
 
@@ -64,39 +59,41 @@ d.
 
 Zollwiderhandlungen verfolgen.
 
+2 Die
+
+Zuständigkeiten anderer Bundesbehörden und kantonaler Behörden beim
+Vollzug nichtzollrechtlicher Erlasse des Bundes bleiben vorbehalten.
+
 AS 2007 1469
 1
 SR 631.0
 2
 SR 172.220.1
 3
-SR 0.631.242.05
+Fassung gemäss Ziff. I der V vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 4917).
 4
-Fassung gemäss Ziff. I der V vom 27. Nov. 2009, in Kraft seit 1. Jan. 2010
-(AS 2009 6233).
+Fassung gemäss Ziff. I der V vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 4917).
 
 1
 
 631.01
+Art. 3
 
 Zollordnung im Allgemeinen
-
-2 Die
-
-Zuständigkeiten anderer Bundesbehörden und kantonaler Behörden beim
-Vollzug nichtzollrechtlicher Erlasse des Bundes bleiben vorbehalten.
-Art. 3
 
 Grundstücke, Bauten und Anlagen an der Zollgrenze
 (Art. 4 Abs. 2 ZG)
 
 1 Die Baubewilligungsbehörde der Gemeinde holt für Bauvorhaben nach Artikel 4
 
-Absatz 2 ZG die Bewilligung der Zollverwaltung ein. Sie fügt dem Gesuch die Pläne
-und Beschreibungen des Bauvorhabens bei.
-2 Die Zollverwaltung legt in der Bewilligung fest, welche Einrichtungen erstellt und
+Absatz 2 ZG die Bewilligung der EZV5 ein. Sie fügt dem Gesuch die Pläne und
+Beschreibungen des Bauvorhabens bei.
+2 Die EZV legt in der Bewilligung fest, welche Einrichtungen erstellt und wie diese
 
-wie diese unterhalten werden müssen. Sie regelt das Durchgangsrecht für das Personal der Zollverwaltung.
+unterhalten werden müssen. Sie regelt das Durchgangsrecht für das Personal der
+EZV.
 3 Sie kann in der Bewilligung einen Beitrag der Grundeigentümerin oder des Grund-
 
 eigentümers an die Mehrkosten für die Überwachung der Zollgrenze festsetzen, die
@@ -150,7 +147,12 @@ konsularische und internationale Stellen und deren Mitglieder
 1 Waren, die dem persönlichen Gebrauch ausländischer Staatsoberhäupter und der
 
 zu deren Haushalt gehörenden Familienmitglieder dienen, sind zollfrei.
+5
+
 2
+
+Ausdruck gemäss Ziff. I der V vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 4917). Diese Änd. wurde im ganzen Erlass berücksichtig.
 
 631.01
 
@@ -158,15 +160,15 @@ Zollverordnung
 
 2 Die Zollbefreiung von Waren für institutionelle Begünstigte und Personen nach
 
-Artikel 2 des Gaststaatgesetzes vom 22. Juni 20075, die Vorrechte, Immunitäten und
+Artikel 2 des Gaststaatgesetzes vom 22. Juni 20076, die Vorrechte, Immunitäten und
 Erleichterungen geniessen, richtet sich nach:
 a.
 
-der Verordnung vom 23. August 19896 über Zollvorrechte der diplomatischen Missionen in Bern und der konsularischen Posten in der Schweiz;
+der Verordnung vom 23. August 19897 über Zollvorrechte der diplomatischen Missionen in Bern und der konsularischen Posten in der Schweiz;
 
 b.
 
-der Verordnung vom 13. November 19857 über Zollvorrechte der internationalen Organisationen, der Staaten in ihren Beziehungen zu diesen Organisationen und der Sondermissionen fremder Staaten.8
+der Verordnung vom 13. November 19858 über Zollvorrechte der internationalen Organisationen, der Staaten in ihren Beziehungen zu diesen Organisationen und der Sondermissionen fremder Staaten.9
 
 Art. 7
 
@@ -230,10 +232,10 @@ zur eigenen Weiterbenutzung im Zollgebiet bestimmt sind.
 
 2 Zollpflichtig sind:
 
-5
 6
 7
 8
+9
 
 SR 192.12
 SR 631.144.0
@@ -365,12 +367,11 @@ Steht der Einfuhr des Übersiedlungsgutes ein Hindernis entgegen, so kann die Zo
 
 a.
 
-Waren von Zuziehenden, die von diesen zur persönlichen Lebenshaltung
-oder zur Berufs- und Gewerbeausübung während mindestens sechs Monaten
+Waren von Zuziehenden, die von diesen zur persönlichen Lebenshaltung oder zur Berufs- und Gewerbeausübung während mindestens sechs Monaten
 im Zollausland benutzt worden sind und zur eigenen Weiterbenutzung im
 Zollgebiet bestimmt sind;
 
-b.9 Haushaltsvorräte und Tabakfabrikate10 in üblicher Art und Menge sowie alkoholische Getränke:
+b.10 Haushaltsvorräte und Tabakfabrikate11 in üblicher Art und Menge sowie alkoholische Getränke:
 1. mit einem Alkoholgehalt bis 25 Volumenprozent: höchstens 200 Liter,
 und
 2. mit einem Alkoholgehalt von über 25 Volumenprozent: höchstens
@@ -386,13 +387,13 @@ dem Abschluss des Kauf- oder des Mietvertrags erfolgt.
 
 ins Zollgebiet verlegen. Zuziehenden gleichgestellt sind Personen, die sich ohne
 Aufgabe ihres inländischen Wohnsitzes während mindestens eines Jahres im Zollausland aufgehalten haben.
-9
 10
+11
 
 Fassung gemäss Ziff. I der V vom 22. April 2009, in Kraft seit 1. Juni 2009
 (AS 2009 1661).
-Ausdruck gemäss Ziff. I der V vom 2. April 2014, in Kraft seit 1. Juli 2014 (AS 2014
-979). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+Ausdruck gemäss Ziff. I der V vom 2. April 2014, in Kraft seit 1. Juli 2014
+(AS 2014 979). Diese Änd. wurde im ganzen Erlass berücksichtigt.
 
 5
 
@@ -452,7 +453,7 @@ stattgefunden hat. Die Einfuhr muss innerhalb von drei Monaten nach der Wohnsitz
 
 6 Der
 
-Heirat gleichgestellt sind eingetragene Partnerschaften nach dem Partnerschaftsgesetz vom 18. Juni 200411 oder im Ausland geschlossene gleichartige Lebensgemeinschaften.12
+Heirat gleichgestellt sind eingetragene Partnerschaften nach dem Partnerschaftsgesetz vom 18. Juni 200412 oder im Ausland geschlossene gleichartige Lebensgemeinschaften.13
 
 Art. 16
 
@@ -474,8 +475,8 @@ Zollgebiet hat.
 
 2 Als Erbschaftsgut gelten:
 
-11
 12
+13
 
 6
 
@@ -528,13 +529,13 @@ bedürftige Personen gespendete Waren
 1 Waren, die für anerkannte gemeinnützige Organisationen und Hilfswerke oder
 
 bedürftige Personen nach Artikel 2 Absatz 1 des Zuständigkeitsgesetzes vom
-24. Juni 197713 gespendet werden, sind zollfrei.
+24. Juni 197714 gespendet werden, sind zollfrei.
 2 Die Spende muss dem Zweck, Bedürftigkeit oder Schaden zu lindern, angemessen
 
 sein.
 3 Das Gesuch um Zollbefreiung muss vor der Einfuhr bei der Zollkreisdirektion
 
-eingereicht werden.14
+eingereicht werden.15
 Art. 18
 
 Motorfahrzeuge für invalide Personen
@@ -550,7 +551,7 @@ an die invaliditätsbedingte Abänderung des Motorfahrzeuges erhalten; oder
 b.
 
 eine Hilflosenentschädigung nach Artikel 42bis des Bundesgesetzes vom
-19. Juni 195915 über die Invalidenversicherung erhalten.
+19. Juni 195916 über die Invalidenversicherung erhalten.
 
 2 Zollfrei sind ferner Motorfahrzeuge von anerkannten gemeinnützigen Organisatio-
 
@@ -558,9 +559,9 @@ nen, die einen Transportdienst für Behinderte betreiben.
 3 Das Gesuch um Zollbefreiung muss bei der Zollkreisdirektion eingereicht werden.
 
 Die Zollbefreiung wird innerhalb von sechs Jahren nur einmal gewährt.
-13
 14
 15
+16
 
 SR 851.1
 Fassung gemäss Ziff. I der V vom 22. April 2009, in Kraft seit 1. Juni 2009
@@ -597,12 +598,11 @@ werden.
 3 Zollpflichtig sind Verbrauchs-, Hilfs- und Übungsmaterialien.
 4 Das Gesuch um Zollbefreiung muss vor der Einfuhr bei der Zollkreisdirektion
 
-eingereicht werden.16
+eingereicht werden.17
 5 Sollen zollfrei eingeführte Gegenstände im Zollgebiet weitergegeben werden, so
 
-ist vorgängig eine Bewilligung der Zollverwaltung einzuholen. Diese entscheidet
-über die Nachentrichtung der Zollabgaben. Die Zollschuld entsteht zum Zeitpunkt
-der Weitergabe.
+ist vorgängig eine Bewilligung der EZV einzuholen. Diese entscheidet über die
+Nachentrichtung der Zollabgaben. Die Zollschuld entsteht zum Zeitpunkt der Weitergabe.
 Art. 20
 
 Kunst- und Ausstellungsgegenstände für Museen
@@ -631,14 +631,14 @@ und nicht kommerziellen Zwecken dienen.
 
 3 Das Gesuch um Zollbefreiung muss vor der Einfuhr bei der Zollkreisdirektion ein-
 
-gereicht werden.17
+gereicht werden.18
 4 Sollen zollfrei eingeführte Kunst- und Ausstellungsgegenstände zu anderen Zwe-
 
-cken verwendet werden, so ist vorgängig eine Bewilligung der Zollverwaltung
-einzuholen. Diese entscheidet über die Nachentrichtung der Zollabgaben. Die Zollschuld entsteht zum Zeitpunkt der Änderung der Verwendung.
+cken verwendet werden, so ist vorgängig eine Bewilligung der EZV einzuholen.
+Diese entscheidet über die Nachentrichtung der Zollabgaben. Die Zollschuld entsteht zum Zeitpunkt der Änderung der Verwendung.
 
-16
 17
+18
 
 8
 
@@ -663,12 +663,12 @@ und Patienten, die von Spitälern oder Pflegeinstitutionen oder unmittelbar für
 eingeführt werden, sind zollfrei.
 2 Das Gesuch um Zollbefreiung muss vor der Einfuhr bei der Zollkreisdirektion
 
-eingereicht werden.18
+eingereicht werden.19
 3 Sollen zollfrei eingeführte Instrumente und Apparate im Zollgebiet weitergegeben
 
-werden, so ist vorgängig eine Bewilligung der Zollverwaltung einzuholen. Diese
-entscheidet über die Nachentrichtung der Zollabgaben. Die Zollschuld entsteht zum
-Zeitpunkt der Weitergabe.
+werden, so ist vorgängig eine Bewilligung der EZV einzuholen. Diese entscheidet
+über die Nachentrichtung der Zollabgaben. Die Zollschuld entsteht zum Zeitpunkt
+der Weitergabe.
 Art. 22
 
 Studien und Werke schweizerischer Künstlerinnen und Künstler,
@@ -699,7 +699,7 @@ und Fertigkeiten.
 
 3 Das Gesuch um Zollbefreiung muss vor der Einfuhr bei der Zollkreisdirektion
 
-eingereicht werden.19
+eingereicht werden.20
 Art. 23
 
 Waren des Grenzzonenverkehrs
@@ -710,8 +710,8 @@ Waren des Grenzzonenverkehrs
 (inländische Grenzzone):
 a.
 
-18
 19
+20
 
 rohe Bodenerzeugnisse und landwirtschaftliche Produkte von Grundstücken,
 die von der Zollgrenze durchschnitten werden, sofern sich die dazugehörigen Wohn- und Wirtschaftsgebäude in der inländischen Grenzzone befinden;
@@ -816,8 +816,7 @@ aus der ausländischen Grenzzone stammen;
 
 b.
 
-über die von der Zollverwaltung bezeichneten Zollstellen eingeführt werden;
-und
+über die von der EZV bezeichneten Zollstellen eingeführt werden; und
 
 c.
 
@@ -870,33 +869,32 @@ Produkte bis zu einem Warenwert von 100 Franken je Sendung.
 2 Zollpflichtig sind Warenmuster und Warenproben sowie Musteraufmachungen, die
 
 auf Bestellung und als Handelsware eingeführt werden.
-
-11
-
-631.01
 Art. 28
-
-Zollordnung im Allgemeinen
 
 Inländisches Verpackungsmaterial
 (Art. 8 Abs. 2 Bst. l ZG)
 
 Verpackungsmittel und Warenträger, die leer an die Absenderin oder den Absender
 ins Zollgebiet zurückgesandt werden, sind zollfrei.
+11
+
+631.01
 Art. 29
+
+Zollordnung im Allgemeinen
 
 Kriegsmaterial des Bundes
 (Art. 8 Abs. 2 Bst. m ZG)
 
 1 Kriegsmaterial des Bundes ist zollfrei.
 2 Dem Kriegsmaterial des Bundes gleichgestellt ist das vom Bund und von den
-Kantonen eingeführte Zivilschutzmaterial.20
+Kantonen eingeführte Zivilschutzmaterial.21
 
 2. Abschnitt: Vorübergehende Verwendung von Waren
 Art. 30
 
 Vorübergehende Verwendung im Zollgebiet
-(Art. 9 ZG)21
+(Art. 9 ZG)22
 
 1 Waren zur vorübergehenden Verwendung im Zollgebiet sind zollfrei, wenn:
 
@@ -914,8 +912,7 @@ die Verwendung höchstens zwei Jahre dauert; und
 
 d.
 
-sie in unverändertem Zustand wieder ausgeführt werden, wobei der
-Gebrauch nicht als Veränderung gilt.
+sie in unverändertem Zustand wieder ausgeführt werden, wobei der Gebrauch nicht als Veränderung gilt.
 
 2 Waren, deren vorübergehende Verwendung länger als zwei Jahre dauert, dürfen
 
@@ -923,19 +920,27 @@ unter teilweiser Befreiung von den Zollabgaben noch höchstens drei Jahre weiter
 Monat auf drei Prozent des Betrages festgesetzt, der bei einer Überführung der
 Waren in den zollrechtlich freien Verkehr erhoben worden wäre, höchstens aber auf
 die Höhe dieses Betrags.
-3 Die Zollverwaltung kann die Frist nach Absatz 1 Buchstabe c in besonderen Fällen
+3 Die EZV kann die Frist nach Absatz 1 Buchstabe c in besonderen Fällen verkür-
 
-verkürzen. Sie legt die Frist fest, in der die Waren wieder ausgeführt oder in ein
-anderes Zollverfahren überführt werden müssen.
+zen. Sie legt die Frist fest, in der die Waren wieder ausgeführt oder in ein anderes
+Zollverfahren überführt werden müssen.
 4 Sind die Voraussetzungen nach Absatz 1 erfüllt, so gilt das Verfahren der vorüber-
 
 gehenden Verwendung als bewilligt.
 5 Liegen wichtige Gründe vor, die eine Überwachung des Verfahrens der vorüber-
 
-gehenden Verwendung erforderlich machen, so kann die Zollverwaltung dieses
-Verfahren von einer ausdrücklichen Bewilligung abhängig machen.
-20
+gehenden Verwendung erforderlich machen, so kann die EZV dieses Verfahren von
+einer ausdrücklichen Bewilligung abhängig machen.
+Art. 31
+
+Vorübergehende Verwendung im Zollausland
+(Art. 9 Abs. 1 und 2 ZG)
+
+1 Waren aus dem zollrechtlich freien Verkehr zur vorübergehenden Verwendung im
+
+Zollausland sind bei ihrer Wiedereinfuhr zollfrei, wenn:
 21
+22
 
 12
 
@@ -948,14 +953,6 @@ Fassung gemäss Ziff. I der V vom 27. Juni 2012, in Kraft seit 1. Aug. 2012
 
 Zollverordnung
 
-Art. 31
-
-Vorübergehende Verwendung im Zollausland
-(Art. 9 Abs. 1 und 2 ZG)
-
-1 Waren aus dem zollrechtlich freien Verkehr zur vorübergehenden Verwendung im
-
-Zollausland sind bei ihrer Wiedereinfuhr zollfrei, wenn:
 a.
 
 ihre Identität gesichert werden kann;
@@ -966,26 +963,24 @@ die Verwendung höchstens zwei Jahre dauert; und
 
 c.
 
-sie in unverändertem Zustand wieder eingeführt werden, wobei der
-Gebrauch nicht als Veränderung gilt.
+sie in unverändertem Zustand wieder eingeführt werden, wobei der Gebrauch nicht als Veränderung gilt.
 
-2 Die Zollverwaltung kann die Frist nach Absatz 1 Buchstabe b aus wichtigen Grün-
+2 Die EZV kann die Frist nach Absatz 1 Buchstabe b aus wichtigen Gründen um bis
 
-den um bis zu drei Jahre verlängern.
+zu drei Jahre verlängern.
 Art. 32
 
 Nichterfüllung von Voraussetzungen
 (Art. 9 Abs. 2 ZG)
 
-Die Zollverwaltung kann das Verfahren der vorübergehenden Verwendung aus
-wichtigen Gründen auch dann bewilligen, wenn nicht alle Voraussetzungen erfüllt
-sind.
+Die EZV kann das Verfahren der vorübergehenden Verwendung aus wichtigen
+Gründen auch dann bewilligen, wenn nicht alle Voraussetzungen erfüllt sind.
 Art. 33
 
 Ausschluss vom Verfahren der vorübergehenden Verwendung
 (Art. 9 Abs. 2 und 3 ZG)
 
-Die Zollverwaltung kann das Verfahren der vorübergehenden Verwendung ausschliessen:
+Die EZV kann das Verfahren der vorübergehenden Verwendung ausschliessen:
 a.
 
 für Waren zur Lagerung;
@@ -998,7 +993,7 @@ c.
 
 wenn dadurch Wettbewerbsverhältnisse wesentlich beeinträchtigt werden.
 
-Art. 3422
+Art. 3423
 
 Gewerbliche Verwendung von ausländischen Beförderungsmitteln
 (Art. 9 Abs. 1 und 2 ZG)
@@ -1007,13 +1002,9 @@ Gewerbliche Verwendung von ausländischen Beförderungsmitteln
 
 für Binnentransporte zu gewerblichen Zwecken ist unter Vorbehalt der Absätze 4
 und 5 untersagt.
-2 Die Zollverwaltung kann Personen mit Sitz oder Wohnsitz im Zollgebiet die zoll-
+2 Die EZV kann Personen mit Sitz oder Wohnsitz im Zollgebiet die zollfreie vo-
 
-freie vorübergehende Verwendung eines ausländischen Beförderungsmittels für
-grenzüberschreitende Beförderungen zu gewerblichen Zwecken bewilligen, wenn:
-
-22
-
+rübergehende Verwendung eines ausländischen Beförderungsmittels für grenzüberschreitende Beförderungen zu gewerblichen Zwecken bewilligen, wenn:
 a.
 
 die Person innerhalb eines Jahres höchstens zwölf Beförderungen durchführt; und
@@ -1022,6 +1013,16 @@ b.
 
 das Beförderungsmittel jeweils nach Beendigung der Beförderung wieder
 ausgeführt wird.
+
+3 Ein ausländischer Sachentransportanhänger kann zu gewerblichen Zwecken von
+
+einem inländischen Zugfahrzeug für grenzüberschreitende Beförderungen zur zollfreien vorübergehenden Verwendung ins Zollgebiet verbracht werden. Er ist wieder
+auszuführen, sobald die Beförderung beendet ist, für die er eingeführt worden ist.
+4 Die EZV kann für Binnentransporte die zollfreie vorübergehende Verwendung von
+
+ausländischen Beförderungsmitteln im Zollgebiet bewilligen, namentlich wenn die
+Gesuchstellerin oder der Gesuchsteller nachweist, dass:
+23
 
 Fassung gemäss Ziff. I der V vom 27. Juni 2012, in Kraft seit 1. Aug. 2012
 (AS 2012 3837).
@@ -1032,13 +1033,6 @@ Fassung gemäss Ziff. I der V vom 27. Juni 2012, in Kraft seit 1. Aug. 2012
 
 Zollordnung im Allgemeinen
 
-3 Ein ausländischer Sachentransportanhänger kann zu gewerblichen Zwecken von
-
-einem inländischen Zugfahrzeug für grenzüberschreitende Beförderungen zur zollfreien vorübergehenden Verwendung ins Zollgebiet verbracht werden. Er ist wieder
-auszuführen, sobald die Beförderung beendet ist, für die er eingeführt worden ist.
-4 Die Zollverwaltung kann für Binnentransporte die zollfreie vorübergehende Ver-
-
-wendung von ausländischen Beförderungsmitteln im Zollgebiet bewilligen, namentlich wenn die Gesuchstellerin oder der Gesuchsteller nachweist, dass:
 a.
 
 keine entsprechenden inländischen Beförderungsmittel zur Verfügung stehen und die ausländischen Beförderungsmittel nur für eine kurze Dauer benützt werden sollen; oder
@@ -1065,18 +1059,14 @@ Art. 35
 Eigener Gebrauch von ausländischen Beförderungsmitteln
 (Art. 9 Abs. 2 ZG)
 
-1 Die Zollverwaltung bewilligt Personen mit Wohnsitz ausserhalb des Zollgebiets,
-
-die zur Arbeitsaufnahme, Aus- oder Weiterbildung oder aus ähnlichen Gründen
-einreisen, die vorübergehende Verwendung eines ausländischen Beförderungsmittels
-für den eigenen Gebrauch.
+1 Die EZV bewilligt Personen mit Wohnsitz ausserhalb des Zollgebiets, die zur
+Arbeitsaufnahme, Aus- oder Weiterbildung oder aus ähnlichen Gründen einreisen,
+die vorübergehende Verwendung eines ausländischen Beförderungsmittels für den
+eigenen Gebrauch.
 2 Sie kann Personen mit Wohnsitz im Zollgebiet die vorübergehende Verwendung
 
 eines ausländischen Beförderungsmittels für den eigenen Gebrauch bewilligen,
 wenn:
-
-14
-
 a.
 
 diese bei einer Person mit Sitz oder Wohnsitz ausserhalb des Zollgebiets angestellt sind und das ihnen zur Verfügung gestellte ausländische Beförderungsmittel ausschliesslich für grenzüberschreitende Beförderungen im
@@ -1096,31 +1086,34 @@ d.
 
 keine entsprechenden inländischen Beförderungsmittel zur Verfügung stehen und die ausländischen Beförderungsmittel nur für eine kurze Dauer benützt werden sollen.
 
-631.01
-
-Zollverordnung
-
 Art. 36
 
 Miete von ausländischen Beförderungsmitteln zum eigenen
 Gebrauch
 (Art. 9 Abs. 2 ZG)
 
-1 Die Zollverwaltung bewilligt Personen mit Wohnsitz im Zollgebiet die vorüber-
+1 Die
 
-gehende Verwendung von ausländischen Beförderungsmitteln zum eigenen
-Gebrauch, die im Rahmen eines schriftlichen Vertrags gelegentlich bei einem im
-Zollausland ansässigen Vermietungsunternehmen gemietet werden.
+EZV bewilligt Personen mit Wohnsitz im Zollgebiet die vorübergehende
+Verwendung von ausländischen Beförderungsmitteln zum eigenen Gebrauch, die im
+Rahmen eines schriftlichen Vertrags gelegentlich bei einem im Zollausland ansässigen Vermietungsunternehmen gemietet werden.
+
 2 Diese Beförderungsmittel müssen innerhalb von acht Tagen nach dem Wirksam-
 
 werden des Vertrags wieder ausgeführt oder an das im Zollgebiet ansässige Vermietungsunternehmen zurückgegeben werden.
+14
+
+631.01
+
+Zollverordnung
+
 3 Wird das Beförderungsmittel erst später als fünf Tage nach dem Wirksamwerden
 
 des Vertrags in das Zollgebiet eingeführt, so wird in jedem Fall eine Frist von drei
 Tagen für die Wiederausfuhr oder Rückgabe gewährt.
-4 Die Zollverwaltung kann im Zollgebiet ansässigen Vermietungsunternehmen die
+4 Die EZV kann im Zollgebiet ansässigen Vermietungsunternehmen die Vermietung
 
-Vermietung von ausländischen Beförderungsmitteln bewilligen, wenn:
+von ausländischen Beförderungsmitteln bewilligen, wenn:
 a.
 
 diese innerhalb von drei Tagen ausgeführt werden; oder
@@ -1134,7 +1127,7 @@ Art. 37
 Behälter
 (Art. 9 Abs. 3 ZG)
 
-Behälter nach dem Zollabkommen vom 2. Dezember 197223 über Behälter von 1972
+Behälter nach dem Zollabkommen vom 2. Dezember 197224 über Behälter von 1972
 dürfen nach einer grenzüberschreitenden Verwendung für einen einzigen Transport
 innerhalb des Zollgebiets verwendet werden (Art. 9 Abs. 1 und Anlage 3 des Zollabkommens).
 
@@ -1149,16 +1142,7 @@ Nachträgliche Gesuche um Rückerstattung der Zollabgaben
 anmeldung (Art. 79) unterblieben ist, kann innerhalb von 60 Tagen nach der Wiederausfuhr der Ware ein nachträgliches Gesuch eingereicht werden.
 2 Die Identität der Ware ist nachzuweisen.
 
-23
-
-SR 0.631.250.112
-
-15
-
-631.01
 Art. 39
-
-Zollordnung im Allgemeinen
 
 Vernichtung im Zollgebiet
 (Art. 11 Abs. 4 ZG)
@@ -1173,6 +1157,17 @@ Begriffe
 (Art. 12 und 59 ZG)
 
 Für den aktiven Veredelungsverkehr gelten als:
+
+24
+
+SR 0.631.250.112
+
+15
+
+631.01
+
+Zollordnung im Allgemeinen
+
 a.
 
 Veredelungserzeugnis: Erzeugnis, das aus der Veredelung einer Ware durch
@@ -1226,13 +1221,7 @@ ihm kein anderes überwiegendes öffentliches Interesse entgegensteht.
 3 Die
 
 inländischen Waren können von dem Tag an als Veredelungserzeugnisse
-ausgeführt werden, an dem die Zollverwaltung die aktive Veredelung bewilligt hat.
-
-16
-
-631.01
-
-Zollverordnung
+ausgeführt werden, an dem die EZV die aktive Veredelung bewilligt hat.
 
 Art. 42
 
@@ -1243,12 +1232,19 @@ Nämlichkeitsverkehr
 
 Waren als Veredelungserzeugnisse wieder ausgeführt werden.
 2 Der Nämlichkeitsverkehr wird auf Gesuch der zollpflichtigen Person angewandt.
-3 Die Zollverwaltung schreibt den Nämlichkeitsverkehr vor, wenn die Vorausset-
+3 Die EZV schreibt den Nämlichkeitsverkehr vor, wenn die Voraussetzungen für den
 
-zungen für den Äquivalenzverkehr nicht erfüllt sind.
-4 Im Nämlichkeitsverkehr legt die Zollverwaltung in der Bewilligung für die aktive
+Äquivalenzverkehr nicht erfüllt sind.
+4 Im Nämlichkeitsverkehr legt die EZV in der Bewilligung für die aktive Veredelung
 
-Veredelung Auflagen zur Kontrolle fest. Sie kann namentlich die getrennte Lagerung und Verarbeitung der ins Zollgebiet verbrachten Waren vorschreiben.
+Auflagen zur Kontrolle fest. Sie kann namentlich die getrennte Lagerung und Verarbeitung der ins Zollgebiet verbrachten Waren vorschreiben.
+
+16
+
+631.01
+
+Zollverordnung
+
 Art. 43
 
 Landwirtschaftliche Erzeugnisse und Grundstoffe
@@ -1257,10 +1253,10 @@ Landwirtschaftliche Erzeugnisse und Grundstoffe
 1 Als landwirtschaftliche Erzeugnisse und Grundstoffe nach Artikel 12 Absatz 3 ZG
 
 gelten im Zollgebiet produzierte verwertbare Erzeugnisse aus Pflanzenbau und
-Nutztierhaltung im Sinne von Artikel 3 Absatz 1 Buchstabe a des Landwirtschaftsgesetzes vom 29. April 199824.
+Nutztierhaltung im Sinne von Artikel 3 Absatz 1 Buchstabe a des Landwirtschaftsgesetzes vom 29. April 199825.
 2 Das Eidgenössische Finanzdepartement (EFD) bezeichnet im Einvernehmen mit
 
-dem Eidgenössischen Departement für Wirtschaft, Bildung und Forschung25 landwirtschaftliche Erzeugnisse und Grundstoffe, für welche die Voraussetzungen nach
+dem Eidgenössischen Departement für Wirtschaft, Bildung und Forschung26 landwirtschaftliche Erzeugnisse und Grundstoffe, für welche die Voraussetzungen nach
 Artikel 12 Absatz 3 ZG zur Gewährung des aktiven Veredelungsverkehrs generell
 erfüllt sind. Auf diese Waren ist der Äquivalenzverkehr anwendbar.
 Art. 44
@@ -1268,9 +1264,8 @@ Art. 44
 Vernichtung im Zollgebiet oder Änderung des Verwendungszwecks
 (Art. 12 Abs. 4 ZG)
 
-1 Für Waren, die im Zollgebiet vernichtet werden sollen, gewährt die Zollverwal-
+1 Für Waren, die im Zollgebiet vernichtet werden sollen, gewährt die EZV:
 
-tung:
 a.
 
 Zollrückerstattung, wenn die Waren nach dem Rückerstattungsverfahren
@@ -1280,26 +1275,14 @@ b.
 
 Zollbefreiung, wenn die Waren nach dem Nichterhebungsverfahren veranlagt worden sind.
 
-2 Die Zollverwaltung kann vorschreiben, dass die Vernichtung durch eine Zollstelle
+2 Die EZV kann vorschreiben, dass die Vernichtung durch eine Zollstelle überwacht
 
-überwacht wird.
+wird.
 3 Bei Waren, die nicht unbedingt vernichtet werden müssen, kann die zollpflichtige
 
 Person beantragen, dass die Waren im Zollgebiet zur Tierfütterung, zur Düngung
-oder zu ähnlichen Zwecken verwendet werden. In diesen Fällen gewährt die Zollverwaltung Zollermässigung. Im Gesuch muss die Verwendung der Ware nachgewiesen werden.
-24
-25
-
-SR 910.1
-Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
-Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst.
-
-17
-
-631.01
-
-Zollordnung im Allgemeinen
-
+oder zu ähnlichen Zwecken verwendet werden. In diesen Fällen gewährt die EZV
+Zollermässigung. Im Gesuch muss die Verwendung der Ware nachgewiesen werden.
 4 Das
 
 Gesuch um Zollrückerstattung, Zollbefreiung oder Zollermässigung muss
@@ -1313,7 +1296,20 @@ Begriffe
 (Art. 13 und 60 ZG)
 
 Die Begriffe nach Artikel 40 gelten auch für den passiven Veredelungsverkehr.
+
+25
+26
+
+SR 910.1
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst.
+
+17
+
+631.01
 Art. 46
+
+Zollordnung im Allgemeinen
 
 Äquivalenzverkehr
 (Art. 13 Abs. 2 ZG)
@@ -1335,8 +1331,7 @@ keine überwiegenden öffentlichen Interessen entgegenstehen.
 
 3 Die ausländischen Waren können von dem Tag an als Veredelungserzeugnisse ins
 
-Zollgebiet verbracht werden, an dem die Zollverwaltung die passive Veredelung
-bewilligt hat.
+Zollgebiet verbracht werden, an dem die EZV die passive Veredelung bewilligt hat.
 Art. 47
 
 Nämlichkeitsverkehr
@@ -1346,41 +1341,43 @@ Nämlichkeitsverkehr
 
 ten Waren als Veredelungserzeugnisse wieder ins Zollgebiet verbracht werden.
 2 Der Nämlichkeitsverkehr wird auf Gesuch der zollpflichtigen Person angewandt.
-3 Die Zollverwaltung schreibt den Nämlichkeitsverkehr vor, wenn die Vorausset-
+3 Die EZV schreibt den Nämlichkeitsverkehr vor, wenn die Voraussetzungen für den
 
-zungen für den Äquivalenzverkehr nicht erfüllt sind.
-4 Im Nämlichkeitsverkehr kann die Zollverwaltung die Erteilung einer Bewilligung
+Äquivalenzverkehr nicht erfüllt sind.
+4 Im Nämlichkeitsverkehr kann die EZV die Erteilung einer Bewilligung für die
 
-für die passive Veredelung davon abhängig machen, dass die ausländische Auftragnehmerin oder der ausländische Auftragnehmer über eine Bewilligung der ausländischen Zollbehörde für eine aktive Veredelung im Nämlichkeitsverkehr verfügt.
+passive Veredelung davon abhängig machen, dass die ausländische Auftragnehmerin
+oder der ausländische Auftragnehmer über eine Bewilligung der ausländischen
+Zollbehörde für eine aktive Veredelung im Nämlichkeitsverkehr verfügt.
 Art. 48
 
 Zollbefreiung für Veredelungserzeugnisse
 (Art. 13 Abs. 1 und 2 ZG)
 
-Die Zollverwaltung gewährt für die ins Zollgebiet verbrachten Veredelungserzeugnisse Zollbefreiung.
+Die EZV gewährt für die ins Zollgebiet verbrachten Veredelungserzeugnisse Zollbefreiung.
+Art. 49
+
+Veranlagung des Veredelungsmehrwerts
+(Art. 13 Abs. 3 ZG)
+
+1 Für das durch die Veredelung entstandene Mehrgewicht erhebt die EZV die Zoll-
+
+abgaben. Die Abgaben bemessen sich nach der zolltarifarischen Einreihung des ins
+Zollgebiet verbrachten Veredelungserzeugnisses.
+2 Kann der Veredelungsmehrwert nicht durch das Mehrgewicht erfasst werden oder
+
+sind die Zollabgaben für das Mehrgewicht nach Absatz 1 unverhältnismässig, so
+kann die EZV Zollermässigung oder Zollbefreiung gewähren.
+3 Die EZV berechnet den ermässigten Zollansatz nach derjenigen der folgenden
+
+Methoden, die den Veredelungsmehrwert am besten zu erfassen vermag:
+
 18
 
 631.01
 
 Zollverordnung
 
-Art. 49
-
-Veranlagung des Veredelungsmehrwerts
-(Art. 13 Abs. 3 ZG)
-
-1 Für das durch die Veredelung entstandene Mehrgewicht erhebt die Zollverwaltung
-
-die Zollabgaben. Die Abgaben bemessen sich nach der zolltarifarischen Einreihung
-des ins Zollgebiet verbrachten Veredelungserzeugnisses.
-2 Kann der Veredelungsmehrwert nicht durch das Mehrgewicht erfasst werden oder
-
-sind die Zollabgaben für das Mehrgewicht nach Absatz 1 unverhältnismässig, so
-kann die Zollverwaltung Zollermässigung oder Zollbefreiung gewähren.
-3 Die
-
-Zollverwaltung berechnet den ermässigten Zollansatz nach derjenigen der
-folgenden Methoden, die den Veredelungsmehrwert am besten zu erfassen vermag:
 a.
 
 Differenz zwischen der Zollbelastung auf dem ins Zollgebiet verbrachten
@@ -1423,17 +1420,10 @@ Verwendungsverpflichtung
 1 Wer für eine bestimmte Verwendung von Waren einen reduzierten Zollansatz in
 
 Anspruch nehmen will, muss vor der ersten Zollanmeldung bei der Oberzolldirektion eine entsprechende schriftliche Verwendungsverpflichtung hinterlegen.
-
-19
-
-631.01
-
-Zollordnung im Allgemeinen
-
 2 Spätestens
 
 20 Tage nach Erhalt der vollständigen Unterlagen entscheidet die
-Oberzolldirektion, ob sie die Verwendungsverpflichtung genehmigt, und teilt gegebenenfalls eine Verpflichtungsnummer zu.26
+Oberzolldirektion, ob sie die Verwendungsverpflichtung genehmigt, und teilt gegebenenfalls eine Verpflichtungsnummer zu.27
 Art. 52
 
 Zollanmeldung
@@ -1443,9 +1433,20 @@ Zollanmeldung
 
 a.
 
+27
+
 die Anwendung eines reduzierten Zollansatzes beantragen; und
 
+Fassung gemäss Ziff. I 6 der V vom 6. Juni 2014 über die Ordnungsfristen im
+Zuständigkeitsbereich der Eidgenössischen Zollverwaltung, in Kraft seit 1. Sept. 2014
+(AS 2014 2051).
+
+19
+
+631.01
 b.
+
+Zollordnung im Allgemeinen
 
 die Verpflichtungsnummer derjenigen Person angeben, der die Ware nach
 der Überführung in den zollrechtlich freien Verkehr direkt zugeführt wird.
@@ -1480,25 +1481,13 @@ Kontroll- und Sicherungsmassnahmen
 
 Das EFD regelt die Kontroll- und Sicherungsmassnahmen zur Einhaltung des Verwendungszweckes sowie die Zollanmeldung und die Nachentrichtung oder Rückerstattung von Zollabgaben bei der Änderung des Verwendungszweckes nach Artikel 14 Absätze 4 und 5 ZG.
 
-26
-
-20
-
-Fassung gemäss Ziff. I 6 der V vom 6. Juni 2014 über die Ordnungsfristen im
-Zuständigkeitsbereich der Eidgenössischen Zollverwaltung, in Kraft seit 1. Sept. 2014
-(AS 2014 2051).
-
-631.01
-
-Zollverordnung
-
 7. Abschnitt: Landwirtschaftliche Erzeugnisse
 Art. 55
 
 Pflicht zur neuen Zollanmeldung
 (Art. 15 Abs. 2 ZG)
 
-Wer über nach Artikel 7 der Verordnung vom 7. Dezember 199827 über die Ein- und
+Wer über nach Artikel 7 der Verordnung vom 7. Dezember 199828 über die Ein- und
 Ausfuhr von Gemüse, Obst und Gartenbauerzeugnissen (VEAGOG) auf Handelsstufe noch vorhandene landwirtschaftliche Erzeugnisse verfügt, muss für diese
 Erzeugnisse eine neue Zollanmeldung einreichen.
 Art. 56
@@ -1508,7 +1497,19 @@ Befreiung von der Bezahlung der Zollabgabendifferenz
 
 1 Von der Bezahlung der Zollabgabendifferenz nach Artikel 15 ZG ist die anmelde-
 
-pflichtige Person befreit, soweit ihr die vorhandenen landwirtschaftlichen Erzeugnisse nach Artikel 7a VEAGOG28 an die ihr zugeteilten Zollkontingentsanteile
+pflichtige Person befreit, soweit ihr die vorhandenen landwirtschaftlichen Erzeug-
+
+28
+
+20
+
+SR 916.121.10
+
+631.01
+
+Zollverordnung
+
+nisse nach Artikel 7a VEAGOG29 an die ihr zugeteilten Zollkontingentsanteile
 angerechnet werden.
 2 Die anmeldepflichtige Person muss eine allfällige Befreiung von der Bezahlung
 
@@ -1521,42 +1522,24 @@ Zusätzliche Angaben bei der Zollanmeldung
 
 1 Mit der Zollanmeldung muss zusätzlich eine Übersicht über die einzelnen Lager-
 
-orte der zu Beginn der Bewirtschaftungsperiode nach Artikel 7 VEAGOG29 auf
+orte der zu Beginn der Bewirtschaftungsperiode nach Artikel 7 VEAGOG30 auf
 Handelsstufe noch vorhandenen landwirtschaftlichen Erzeugnisse mit genauer Ortsangabe, Warenbezeichnung, Zolltarifnummer und Eigenmasse eingereicht werden.
-2 …30
+2 …31
 
 Art. 58
 
 Liste der an Dritte gelieferten Waren
 (Art. 15 Abs. 2 ZG)
 
-1 Die Inhaberin oder der Inhaber einer GEB muss der Zollverwaltung auf Verlangen
+1 Die Inhaberin oder der Inhaber einer GEB muss der EZV auf Verlangen alle an
 
-alle an Dritte gelieferten landwirtschaftlichen Erzeugnisse auflisten, die sie oder er
-innerhalb der freien Periode vor dem entsprechenden Zeitpunkt nach Artikel 7
-Absatz 1 VEAGOG31 eingeführt hat.
+Dritte gelieferten landwirtschaftlichen Erzeugnisse auflisten, die sie oder er innerhalb der freien Periode vor dem entsprechenden Zeitpunkt nach Artikel 7 Absatz 1
+VEAGOG32 eingeführt hat.
 2 Die Liste muss folgende Angaben enthalten:
 
 a.
-27
-28
-29
-30
-31
 
 Warenbezeichnung;
-SR 916.121.10
-SR 916.121.10
-SR 916.121.10
-Aufgehoben durch Ziff. II der V vom 14. Nov. 2007, mit Wirkung seit 1. Jan. 2008
-(AS 2007 6265).
-SR 916.121.10
-
-21
-
-631.01
-
-Zollordnung im Allgemeinen
 
 b.
 
@@ -1570,14 +1553,37 @@ d.
 
 Name und Adresse der Abnehmerin oder des Abnehmers.
 
-Art. 5932
+Art. 5933
 
 Frist für die Zollanmeldung
 (Art. 15 Abs. 2 ZG)
 
-Für noch vorhandene landwirtschaftliche Erzeugnisse nach Artikel 7 VEAGOG33
+Für noch vorhandene landwirtschaftliche Erzeugnisse nach Artikel 7 VEAGOG34
 muss die Zollanmeldung über den gesicherten Internetzugang bei der Oberzolldirektion bis spätestens 24 Uhr am zweiten Tag nach dem entsprechenden Zeitpunkt nach
 Artikel 7 Absatz 1 VEAGOG eingehen. Fällt dieser Tag auf einen Sonn- oder einen
+
+29
+30
+31
+32
+33
+34
+
+SR 916.121.10
+SR 916.121.10
+Aufgehoben durch Ziff. II der V vom 14. Nov. 2007, mit Wirkung seit 1. Jan. 2008
+(AS 2007 6265).
+SR 916.121.10
+Fassung gemäss Ziff. II der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 6265).
+SR 916.121.10
+
+21
+
+631.01
+
+Zollordnung im Allgemeinen
+
 vom Bundesrecht anerkannten Feiertag, muss die Zollanmeldung bis 08 Uhr des
 folgenden Werktags bei der Oberzolldirektion eingehen.
 Art. 60
@@ -1586,7 +1592,7 @@ Annahme der Zollanmeldung
 (Art. 15 Abs. 2 und 33 Abs. 2 ZG)
 
 Zollanmeldungen, die fristgerecht und vollständig bei der Oberzolldirektion eintreffen, gelten als angenommen im Sinne von Artikel 33 ZG.
-Art. 6134
+Art. 6135
 
 Hinweis auf die Pflicht zur neuen Zollanmeldung
 (Art. 15 Abs. 2 ZG)
@@ -1599,34 +1605,16 @@ Art. 62
 Kontrollen durch das Bundesamt für Landwirtschaft
 (Art. 15 Abs. 2 ZG)
 
-1 Die
+1 Die EZV kann für Kontrollen am Domizil von anmeldepflichtigen Personen nach
 
-Zollverwaltung kann für Kontrollen am Domizil von anmeldepflichtigen
-Personen nach Artikel 55 das Bundesamt für Landwirtschaft beiziehen.
-
+Artikel 55 das Bundesamt für Landwirtschaft beiziehen.
 2 Das Bundesamt für Landwirtschaft kann dabei die physische Kontrolle der Art, der
 
 Menge und der Beschaffenheit von landwirtschaftlichen Erzeugnissen vornehmen,
 alle erforderlichen Auskünfte verlangen sowie Daten und Dokumente, Systeme und
 Informationen überprüfen, die für den Vollzug von Artikel 15 ZG von Bedeutung
 sein können.
-3 Es übermittelt die Ergebnisse der Kontrolle der Zollverwaltung zum Vollzug.
-
-32
-33
-34
-
-22
-
-Fassung gemäss Ziff. II der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6265).
-SR 916.121.10
-Fassung gemäss Ziff. II der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6265).
-
-631.01
-
-Zollverordnung
+3 Es übermittelt die Ergebnisse der Kontrolle der EZV zum Vollzug.
 
 8. Abschnitt: Reiseverkehr
 Art. 63
@@ -1652,9 +1640,20 @@ Personen mit Wohnsitz ausserhalb des Zollgebiets, sofern sie die Gegenstände na
 sind auch persönliche Gebrauchsgegenstände, die sich Personen nach
 Absatz 1 voraussenden oder nachsenden lassen.
 
-3 Die Zollverwaltung kann für neue oder für hohen Einfuhrabgaben unterliegende
+35
 
-Gegenstände das Transitverfahren oder das Verfahren der vorübergehenden Verwendung verlangen.
+22
+
+Fassung gemäss Ziff. II der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 6265).
+
+631.01
+
+Zollverordnung
+
+3 Die EZV kann für neue oder für hohen Einfuhrabgaben unterliegende Gegenstände
+
+das Transitverfahren oder das Verfahren der vorübergehenden Verwendung verlangen.
 Art. 64
 
 Reiseproviant
@@ -1662,7 +1661,7 @@ Reiseproviant
 
 Genussfertige Nahrungsmittel und alkoholfreie Getränke sind in der Menge, die dem
 Tagesbedarf einer Person entspricht, zollfrei.
-Art. 6535
+Art. 6536
 
 Freimengen
 (Art. 16 Abs. 1 ZG)
@@ -1674,8 +1673,6 @@ Reiseverkehrs zollfrei.
 
 zollfrei:
 a.
-
-35
 
 Fleisch und Fleischzubereitungen, mit Ausnahme von
 Wild:
@@ -1703,27 +1700,18 @@ alkoholische Getränke:
 5 l, und
 1l
 
-Fassung gemäss Ziff. I der V vom 2. April 2014, in Kraft seit 1. Juli 2014 (AS 2014 979).
-
-23
-
-631.01
-
 e.
 
-Zollordnung im Allgemeinen
+f.
 
 Tabakfabrikate:
 1. Zigaretten/Zigarren
 2. andere Tabakfabrikate
 3. eine anteilmässige Auswahl dieser Erzeugnisse
-
-f.
-
-Treibstoffe, die nach Artikel 34 Absatz 2 der Mineralölsteuerverordnung vom 20. November 199636 im
+Treibstoffe, die nach Artikel 34 Absatz 2 der Mineralölsteuerverordnung vom 20. November 199637 im
 Reservekanister eines Fahrzeugs eingeführt werden
 
-Art. 6637
+Art. 6638
 
 250 Stück, oder
 250 Gramm, oder
@@ -1740,12 +1728,26 @@ zum Verschenken einführt.
 2 Die Freimengen nach den Artikeln 64 und 65 Absatz 2 Buchstaben a–e werden der
 
 gleichen Person nur einmal täglich gewährt.
+36
+37
+38
+
+Fassung gemäss Ziff. I der V vom 2. April 2014, in Kraft seit 1. Juli 2014 (AS 2014 979).
+SR 641.611
+Fassung gemäss Ziff. I der V vom 2. April 2014, in Kraft seit 1. Juli 2014 (AS 2014 979).
+
+23
+
+631.01
+
+Zollordnung im Allgemeinen
+
 3 Die Freimengen nach Artikel 65 Absatz 2 Buchstaben d und e werden nur Perso-
 
 nen gewährt, die mindestens 17 Jahre alt sind.
 4 Die Freimenge nach Artikel 65 Absatz 2 Buchstabe f wird pro Fahrzeug gewährt.
 
-Art. 6738
+Art. 6739
 Art. 68
 
 Pauschalansätze
@@ -1753,38 +1755,21 @@ Pauschalansätze
 
 1 Sind bei Waren nach den Artikeln 63–65 die Voraussetzungen für die Zollbefrei-
 
-ung nicht erfüllt, so sind sie nach Pauschalansätzen zollpflichtig.39
+ung nicht erfüllt, so sind sie nach Pauschalansätzen zollpflichtig.40
 2 Die Pauschalansätze umfassen alle auf der gleichen Grundlage wie die Zollabga-
 
 ben bemessenen Abgaben.
 3 Das EFD legt die Pauschalansätze fest.
 
-36
-37
-38
-39
-
-24
-
-SR 641.611
-Fassung gemäss Ziff. I der V vom 2. April 2014, in Kraft seit 1. Juli 2014 (AS 2014 979).
-Aufgehoben durch Ziff. I der V vom 2. April 2014, mit Wirkung seit 1. Juli 2014
-(AS 2014 979).
-Fassung gemäss Ziff. I der V vom 2. April 2014, in Kraft seit 1. Juli 2014 (AS 2014 979).
-
-631.01
-
-Zollverordnung
-
 9. Abschnitt: Zollfreiläden und Bordbuffetdienste
 Art. 69
 
 Zollfreiläden im Flugverkehr
-(Art. 17 Abs. 1 und 1bis ZG)40
+(Art. 17 Abs. 1 und 1bis ZG)41
 
 1 In Zollfreiläden dürfen folgende Waren zollfrei an ins Zollausland abfliegende
 
-oder aus dem Zollausland ankommende Reisende verkauft werden:41
+oder aus dem Zollausland ankommende Reisende verkauft werden:42
 a.
 
 Spirituosen;
@@ -1810,6 +1795,13 @@ Vorräte für Bordbuffetdienste
 
 1 Als Vorräte für Bordbuffetdienste gelten:
 
+39
+40
+41
+42
+
+24
+
 a.
 
 Esswaren und Getränke für die Verpflegung der Passagiere (Bordvorräte);
@@ -1817,6 +1809,18 @@ Esswaren und Getränke für die Verpflegung der Passagiere (Bordvorräte);
 b.
 
 Waren, die für den Verkauf an Bord bestimmt sind (Bordverkaufswaren).
+
+Aufgehoben durch Ziff. I der V vom 2. April 2014, mit Wirkung seit 1. Juli 2014
+(AS 2014 979).
+Fassung gemäss Ziff. I der V vom 2. April 2014, in Kraft seit 1. Juli 2014 (AS 2014 979).
+Fassung gemäss Ziff. I der V vom 20. April 2011, in Kraft seit 1. Juni 2011
+(AS 2011 1747).
+Fassung gemäss Ziff. I der V vom 20. April 2011, in Kraft seit 1. Juni 2011
+(AS 2011 1747).
+
+631.01
+
+Zollverordnung
 
 2 Die Lagerhaltung richtet sich nach den Bestimmungen über die offenen Zolllager.
 3 Die Zubereitung von Speisen und Getränken ist erlaubt.
@@ -1829,36 +1833,19 @@ Zolltarifarische Einreihung
 
 1 Grundlage für die zolltarifarische Einreihung ist Anhang 1 des Zolltarifgesetzes
 
-vom 9. Oktober 198642 (ZTG).
-2 Zur Auslegung von Anhang 1 ZTG werden die von der Zollverwaltung veröffent-
+vom 9. Oktober 198643 (ZTG).
+2 Zur Auslegung von Anhang 1 ZTG werden die von der EZV veröffentlichten
 
-lichten Erläuterungen zum Zolltarif und Entscheide über Warentarifierungen herangezogen.
+Erläuterungen zum Zolltarif und Entscheide über Warentarifierungen herangezogen.
 Art. 72
 
 Präferenzieller Ursprung
 (Art. 20 Abs. 1 ZG)
 
 Grundlage für die Bestimmung des präferenziellen Ursprungs sind:
-
-40
-41
-42
-
-Fassung gemäss Ziff. I der V vom 20. April 2011, in Kraft seit 1. Juni 2011
-(AS 2011 1747).
-Fassung gemäss Ziff. I der V vom 20. April 2011, in Kraft seit 1. Juni 2011
-(AS 2011 1747).
-SR 632.10
-
-25
-
-631.01
-
-Zollordnung im Allgemeinen
-
-a.43 die in Anhang 1 der Freihandelsverordnung 1 vom 18. Juni 200844 und in
-Anhang 1 der Freihandelsverordnung 2 vom 27. Juni 199545 aufgeführten internationalen Abkommen;
-b.46 die Ursprungsregelnverordnung vom 30. März 201147.
+a.44 die in Anhang 1 der Freihandelsverordnung 1 vom 18. Juni 200845 und in
+Anhang 1 der Freihandelsverordnung 2 vom 27. Juni 199546 aufgeführten internationalen Abkommen;
+b.47 die Ursprungsregelnverordnung vom 30. März 201148.
 Art. 73
 
 Erfordernisse für Zolltarif- und Ursprungsauskünfte
@@ -1883,32 +1870,6 @@ in Betracht zu ziehende zolltarifarische Einreihung der Ware.
 2 Für eine Ursprungsauskunft muss die Anfrage zusätzlich folgende Angaben ent-
 
 halten:
-a.
-
-Bestimmungsland oder -gebiet;
-
-b.
-
-Ab-Werk-Preis der auszuführenden Ware;
-
-c.
-
-Beschreibung der erfolgten Be- oder Verarbeitung, eingesetzte Vormaterialien, deren Ursprung, zolltarifarische Einreihung und Wert sowie weitere für
-die Bestimmung des Ursprungs nötige Informationen.
-
-3 Erforderliche Muster, Proben, Fotos, Pläne, Kataloge und Fachliteratur sind bei-
-
-zulegen.
-4 Die Zollverwaltung fordert die anfragende Person bei ungenügend dokumentierten
-
-Anfragen auf, diese innerhalb einer angemessenen Frist nachzubessern. Ist die
-Anfrage trotz Aufforderung unvollständig, so kann die Zollverwaltung auf die
-Zolltarif- oder Ursprungsauskunft verzichten.
-4bis Die Zollverwaltung erteilt die Zolltarif- oder Ursprungsauskunft spätestens
-40 Tage nach Erhalt der vollständigen Unterlagen.48
-5 Sie kann eingereichte Dokumentationen ohne Entschädigungspflicht zurückbehal-
-
-ten.
 
 43
 44
@@ -1917,8 +1878,15 @@ ten.
 47
 48
 
-26
+a.
 
+Bestimmungsland oder -gebiet;
+
+b.
+
+Ab-Werk-Preis der auszuführenden Ware;
+
+SR 632.10
 Fassung gemäss Ziff. I der V vom 22. April 2009, in Kraft seit 1. Juni 2009
 (AS 2009 1661).
 SR 632.421.0
@@ -1926,24 +1894,40 @@ SR 632.319
 Fassung gemäss Ziff. I der V vom 27. Juni 2012, in Kraft seit 1. Aug. 2012
 (AS 2012 3837).
 SR 946.39
-Eingefügt durch Ziff. I 6 der V vom 6. Juni 2014 über die Ordnungsfristen im
-Zuständigkeitsbereich der Eidgenössischen Zollverwaltung, in Kraft seit 1. Sept. 2014
-(AS 2014 2051).
+
+25
 
 631.01
+c.
 
-Zollverordnung
+Zollordnung im Allgemeinen
 
+Beschreibung der erfolgten Be- oder Verarbeitung, eingesetzte Vormaterialien, deren Ursprung, zolltarifarische Einreihung und Wert sowie weitere für
+die Bestimmung des Ursprungs nötige Informationen.
+
+3 Erforderliche Muster, Proben, Fotos, Pläne, Kataloge und Fachliteratur sind bei-
+
+zulegen.
+4 Die EZV fordert die anfragende Person bei ungenügend dokumentierten Anfragen
+
+auf, diese innerhalb einer angemessenen Frist nachzubessern. Ist die Anfrage trotz
+Aufforderung unvollständig, so kann die EZV auf die Zolltarif- oder Ursprungsauskunft verzichten.
+4bis Die EZV erteilt die Zolltarif- oder Ursprungsauskunft spätestens 40 Tage nach
+Erhalt der vollständigen Unterlagen.49
+5 Sie kann eingereichte Dokumentationen ohne Entschädigungspflicht zurückbehal-
+
+ten.
 Art. 74
 
 Widerruf der Verbindlichkeit
 (Art. 20 Abs. 5 ZG)
 
-1 Eine schriftliche Auskunft über die zolltarifarische Einreihung, die von der Zoll-
+1 Eine schriftliche Auskunft über die zolltarifarische Einreihung, die von der EZV
 
-verwaltung vor Ablauf der Gültigkeit widerrufen wird, kann von der berechtigten
-Person noch drei Monate nach der Veröffentlichung oder Inkenntnissetzung verwendet werden, wenn die Person nachweist, dass sie vor dem Widerruf einen
-rechtsverbindlichen Vertrag über die betreffenden Waren abgeschlossen hat.
+vor Ablauf der Gültigkeit widerrufen wird, kann von der berechtigten Person noch
+drei Monate nach der Veröffentlichung oder Inkenntnissetzung verwendet werden,
+wenn die Person nachweist, dass sie vor dem Widerruf einen rechtsverbindlichen
+Vertrag über die betreffenden Waren abgeschlossen hat.
 2 Absatz 1 findet keine Anwendung bei Rechtsänderungen.
 
 2. Titel: Zollveranlagungsverfahren
@@ -1954,6 +1938,11 @@ Zuführungspflichtige Personen
 (Art. 21 ZG)
 
 Als zuführungspflichtige Personen gelten namentlich:
+
+49
+
+26
+
 a.
 
 die Warenführerin oder der Warenführer;
@@ -1978,6 +1967,14 @@ f.
 
 die Auftraggeberin oder der Auftraggeber.
 
+Eingefügt durch Ziff. I 6 der V vom 6. Juni 2014 über die Ordnungsfristen im
+Zuständigkeitsbereich der Eidgenössischen Zollverwaltung, in Kraft seit 1. Sept. 2014
+(AS 2014 2051).
+
+631.01
+
+Zollverordnung
+
 Art. 76
 
 Ausnahmen von der Pflicht zur Benützung der Zollstrassen
@@ -1987,12 +1984,12 @@ Reisende, die keine Waren ins Zollgebiet verbringen, sind von der Benützung der
 Zollstrassen befreit, soweit dies die nichtzollrechtlichen Erlasse des Bundes zulassen.
 Art. 77
 
-Behandlung von Waren im Gewahrsam der Zollverwaltung
+Behandlung von Waren im Gewahrsam der EZV
 (Art. 24 Abs. 3 ZG)
 
-1 Waren, die im Gewahrsam der Zollverwaltung stehen, dürfen in ihrer Art, Menge
+1 Waren, die im Gewahrsam der EZV stehen, dürfen in ihrer Art, Menge und Be-
 
-und Beschaffenheit nicht verändert werden.
+schaffenheit nicht verändert werden.
 2 Mit Bewilligung der Zollstelle sind zulässig:
 
 a.
@@ -2004,19 +2001,13 @@ b.
 das Umpacken, sofern dies zur Behebung von Transportschäden oder zum
 Schutz der Ware nötig ist.
 
-27
-
-631.01
-
-Zollordnung im Allgemeinen
-
 Art. 78
 
-Dauer des Gewahrsams der Zollverwaltung
+Dauer des Gewahrsams der EZV
 (Art. 24 Abs. 3 ZG)
 
-Der Gewahrsam der Zollverwaltung endet mit der Freigabe der gestellten Waren
-durch die Zollstelle.
+Der Gewahrsam der EZV endet mit der Freigabe der gestellten Waren durch die
+Zollstelle.
 Art. 79
 
 Angaben in der Zollanmeldung
@@ -2037,11 +2028,24 @@ notwendig sind; und
 
 c.
 
-die zollrechtliche Bestimmung der Waren festlegen.
+die zollrechtliche Bestimmung der Waren festlegen;
 
+d.50 die Erwerberin oder den Erwerber der auszuführenden Ware sowie die Einlagererin oder den Einlagerer angeben, wenn sich die Ware im Ausfuhrverfahren befindet und sie vor dem Verbringen ins Zollausland in einem offenen Zolllager oder in einem Zollfreilager gelagert wird.
 2 Bei einem zweistufigen Zollanmeldeverfahren muss sie dies in der ersten Zoll-
 
 anmeldung tun.
+
+50
+
+Eingefügt durch Ziff. I der V vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 4917).
+
+27
+
+631.01
+
+Zollordnung im Allgemeinen
+
 Art. 80
 
 Begleitdokumente
@@ -2050,25 +2054,20 @@ Begleitdokumente
 1 Als Begleitdokumente gelten Unterlagen, die für die Zollveranlagung von Bedeu-
 
 tung sind, namentlich Bewilligungen, Frachtdokumente, Handelsrechnungen, Lieferscheine, Ladelisten, Gewichtsausweise, Ursprungsnachweise, Veranlagungsinstruktionen, Analysenzertifikate, Zeugnisse und amtliche Bestätigungen.
-2 Reicht die anmeldepflichtige Person innerhalb der von der Zollverwaltung festge-
+2 Reicht die anmeldepflichtige Person innerhalb der von der EZV festgesetzten Frist
 
-setzten Frist die erforderlichen Begleitdokumente nicht ein, so veranlagt die Zollstelle die Waren, für die eine Zollermässigung, Zollbefreiung oder Zollerleichterung
-beantragt wird, zum höchsten Zollansatz, der nach ihrer Art anwendbar ist, definitiv.
-Art. 80a49
+die erforderlichen Begleitdokumente nicht ein, so veranlagt die Zollstelle die Waren,
+für die eine Zollermässigung, Zollbefreiung oder Zollerleichterung beantragt wird,
+zum höchsten Zollansatz, der nach ihrer Art anwendbar ist, definitiv.
+Art. 80a51
 
 Verzicht auf Vorlage eines Ursprungsnachweises
 
-1 Für Ursprungserzeugnisse gewährt die Zollverwaltung die präferenzielle Veran-
+1 Für Ursprungserzeugnisse gewährt die EZV die präferenzielle Veranlagung nach
 
-lagung nach einem Freihandelsabkommen nach Anhang 1 der Freihandelsverordnung 1 vom 18. Juni 200850 oder Anhang 1 der Freihandelsverordnung 2 vom
-27. Juni 199551 ohne Vorlage eines Ursprungsnachweises, wenn:
-
-49
-50
-51
-
-28
-
+einem Freihandelsabkommen nach Anhang 1 der Freihandelsverordnung 1 vom 18.
+Juni 200852 oder Anhang 1 der Freihandelsverordnung 2 vom 27. Juni 199553 ohne
+Vorlage eines Ursprungsnachweises, wenn:
 a.
 
 es sich um eine Sendung von Privatperson an Privatperson handelt;
@@ -2081,14 +2080,6 @@ mehr als 1000 Franken beträgt;
 c.
 
 die Sendung nicht kommerzieller Art ist;
-Eingefügt durch Ziff. I der V vom 27. Juni 2012, in Kraft seit 1. Aug. 2012
-(AS 2012 3837).
-SR 632.421.0
-SR 632.319
-
-631.01
-
-Zollverordnung
 
 d.
 
@@ -2100,8 +2091,8 @@ im entsprechenden Freihandelsabkommen nichts anderes vorgesehen ist.
 
 2 Der Verzicht auf Ursprungsnachweise für Ursprungserzeugnisse eines Landes oder
 
-Gebiets nach Anhang 1 der Zollpräferenzenverordnung vom 16. März 200752 richtet
-sich nach der Ursprungsregelnverordnung vom 30. März 201153.
+Gebiets nach Anhang 1 der Zollpräferenzenverordnung vom 16. März 200754 richtet
+sich nach der Ursprungsregelnverordnung vom 30. März 201155.
 Art. 81
 
 Rechte der anmeldepflichtigen Person vor Abgabe
@@ -2109,14 +2100,33 @@ der Zollanmeldung
 (Art. 25 Abs. 4 ZG)
 
 Die anmeldepflichtige Person hat das Recht:
+
+51
+52
+53
+54
+55
+
+28
+
 a.
 
 Auskunft über ihre Rechte und Pflichten zu verlangen;
 
 b.
 
-Vorschriften einzusehen, soweit sie nicht für den verwaltungsinternen
-Gebrauch bestimmt sind;
+Vorschriften einzusehen, soweit sie nicht für den verwaltungsinternen Gebrauch bestimmt sind;
+
+Eingefügt durch Ziff. I der V vom 27. Juni 2012, in Kraft seit 1. Aug. 2012
+(AS 2012 3837).
+SR 632.421.0
+SR 632.319
+SR 632.911
+SR 946.39
+
+631.01
+
+Zollverordnung
 
 c.
 
@@ -2129,8 +2139,7 @@ Vernichtung oder Zerstörung von Waren
 
 1 Die anmeldepflichtige Person muss die Vernichtung oder Zerstörung der Waren
 
-innerhalb der von der Zollverwaltung festgesetzten Frist vornehmen oder vornehmen
-lassen.
+innerhalb der von der EZV festgesetzten Frist vornehmen oder vornehmen lassen.
 2 Kommt die anmeldepflichtige Person dieser Verpflichtung nicht nach, so kann die
 
 Zollstelle die Vernichtung oder Zerstörung auf Kosten dieser Person anordnen.
@@ -2144,25 +2153,14 @@ Aufgabe zu Gunsten der Bundeskasse
 
 1 Die Aufgabe von Waren zu Gunsten der Bundeskasse ist nur mit Bewilligung der
 
-Zollverwaltung zulässig.
-2 Die Waren werden von der Zollverwaltung verwertet. Allfällige Kosten, die durch
+EZV zulässig.
+2 Die Waren werden von der EZV verwertet. Allfällige Kosten, die durch die Auf-
 
-die Aufgabe der Ware entstehen, müssen von der anmeldepflichtigen Person getragen werden.
-3 Anstelle des Freihandverkaufs kann die Zollverwaltung die Waren an anerkannte
+gabe der Ware entstehen, müssen von der anmeldepflichtigen Person getragen
+werden.
+3 Anstelle des Freihandverkaufs kann die EZV die Waren an anerkannte gemeinnüt-
 
-gemeinnützige Organisationen und Hilfswerke oder an bedürftige Personen abgeben.
-
-52
-53
-
-SR 632.911
-SR 946.39
-
-29
-
-631.01
-
-Zollordnung im Allgemeinen
+zige Organisationen und Hilfswerke oder an bedürftige Personen abgeben.
 
 2. Kapitel: Veranlagung
 Art. 84
@@ -2174,7 +2172,7 @@ Die summarische Prüfung umfasst:
 a.
 
 eine Prüfung der Plausibilität der von der anmeldepflichtigen Person übermittelten Zollanmeldung durch das elektronische Datenverarbeitungssystem
-der Zollverwaltung;
+der EZV;
 
 b.
 
@@ -2187,7 +2185,13 @@ Begründung der Berichtigung oder des Rückzugs der Zollanmeldung
 
 Die Zollstelle kann von der anmeldepflichtigen Person verlangen, dass sie ein Gesuch um Berichtigung oder Rückzug der angenommenen Zollanmeldung schriftlich
 begründet.
+
+29
+
+631.01
 Art. 86
+
+Zollordnung im Allgemeinen
 
 Gegenstand der Berichtigung
 (Art. 34 ZG)
@@ -2201,8 +2205,8 @@ des Zollgewahrsams
 
 1 Die anmeldepflichtige Person kann ein Gesuch um Berichtigung der angenomme-
 
-nen Zollanmeldung für Waren einreichen, die den Gewahrsam der Zollverwaltung
-bereits verlassen haben.
+nen Zollanmeldung für Waren einreichen, die den Gewahrsam der EZV bereits
+verlassen haben.
 2 Die Zollstelle bewilligt das Gesuch, solange sie:
 
 a.
@@ -2220,9 +2224,6 @@ Wechsel des Zollverfahrens infolge Irrtums
 (Art. 34 Abs. 3 und Abs. 4 Bst. a ZG)
 
 Ein Irrtum kann geltend gemacht werden, wenn:
-
-30
-
 a.
 
 der Irrtum zum Zeitpunkt der ursprünglichen Zollanmeldung auf Grund der
@@ -2232,10 +2233,6 @@ b.
 
 die für das neue Zollverfahren notwendigen Bewilligungen bereits erteilt
 waren.
-
-631.01
-
-Zollverordnung
 
 Art. 89
 
@@ -2261,6 +2258,13 @@ Beschaurecht bei vorangemeldeten Waren
 
 Die Zollstelle kann auch vorangemeldete Waren, die bereits freigegeben worden
 sind, beschauen.
+
+30
+
+631.01
+
+Zollverordnung
+
 Art. 91
 
 Mitwirkung bei der Beschau
@@ -2312,7 +2316,7 @@ Art. 93
 Provisorische Veranlagung
 (Art. 39 Abs. 1 ZG)
 
-1 Die Zollverwaltung kann bei folgenden Zollverfahren provisorisch veranlagen:
+1 Die EZV kann bei folgenden Zollverfahren provisorisch veranlagen:
 
 a.
 
@@ -2321,12 +2325,6 @@ a.
 b.
 
 Verfahren der vorübergehenden Verwendung;
-
-31
-
-631.01
-
-Zollordnung im Allgemeinen
 
 c.
 
@@ -2342,6 +2340,8 @@ Ausfuhrverfahren.
 
 2 Gründe für eine provisorische Veranlagung können namentlich vorliegen, wenn:
 
+56
+
 a.
 
 Begleitdokumente für die Gewährung einer Zollermässigung oder einer
@@ -2353,7 +2353,7 @@ die Verwendungsverpflichtung nach Artikel 51 noch nicht bei der Oberzolldirektio
 
 c.
 
-die Zollbemessungsgrundlage im Sinne von Artikel 2 ZTG54 unbekannt oder
+die Zollbemessungsgrundlage im Sinne von Artikel 2 ZTG56 unbekannt oder
 nicht endgültig bestimmt ist;
 
 d.
@@ -2361,7 +2361,14 @@ d.
 die Zollstelle im Fall eines Antrags um Zollermässigung oder Zollbefreiung
 Zweifel am Ursprung der Waren hat;
 
+SR 632.10
+
+31
+
+631.01
 e.
+
+Zollordnung im Allgemeinen
 
 die Zollstelle Zweifel über die zolltarifarische Einreihung hat.
 
@@ -2375,7 +2382,7 @@ ein solches Gesuch hängig ist;
 
 b.
 
-die Ware nicht mehr im Gewahrsam der Zollverwaltung steht.
+die Ware nicht mehr im Gewahrsam der EZV steht.
 
 Art. 94
 
@@ -2416,17 +2423,7 @@ Aufbewahrungspflichtige Personen
 Folgende Personen müssen die Daten und Dokumente nach Artikel 94 aufbewahren:
 a.
 
-54
-
-32
-
 anmeldepflichtige Personen;
-
-SR 632.10
-
-631.01
-
-Zollverordnung
 
 b.
 
@@ -2461,15 +2458,21 @@ Aufbewahrungsdauer
 Es müssen aufbewahrt werden:
 a.
 
-im elektronischen Verkehr an die Zollverwaltung übermittelte Daten: während mindestens dreier Monate ab der erfolgreichen Übermittlung;
+32
+
+im elektronischen Verkehr an die EZV übermittelte Daten: während mindestens dreier Monate ab der erfolgreichen Übermittlung;
+
+631.01
+
+Zollverordnung
 
 b.
 
 Daten und Dokumente im Zusammenhang mit Waren des Reiseverkehrs:
 während mindestens eines Jahres;
 
-c.55 Belege zu Ursprungsnachweisen: während mindestens drei Jahren;
-d.56 Daten und Dokumente in den übrigen Fällen, namentlich die Warenbuchhaltung sowie die Fabrikationsunterlagen über den Veredelungsverkehr und
+c.57 Belege zu Ursprungsnachweisen: während mindestens drei Jahren;
+d.58 Daten und Dokumente in den übrigen Fällen, namentlich die Warenbuchhaltung sowie die Fabrikationsunterlagen über den Veredelungsverkehr und
 über Waren mit Zollerleichterungen je nach Verwendungszweck: während
 mindestens fünf Jahren.
 Art. 97
@@ -2498,20 +2501,6 @@ Organisatorische Massnahmen und Sicherheitsmassnahmen
 
 1 Die aufbewahrungspflichtige Person muss:
 
-55
-56
-
-Fassung gemäss Anhang Ziff. 1 der V vom 23. Mai 2012 über das Ausstellen von
-Ursprungsnachweisen, in Kraft seit 1. Juli 2012 (AS 2012 3477).
-Eingefügt durch Anhang Ziff. 1 der V vom 23. Mai 2012 über das Ausstellen von
-Ursprungsnachweisen, in Kraft seit 1. Juli 2012 (AS 2012 3477).
-
-33
-
-631.01
-
-Zollordnung im Allgemeinen
-
 a.
 
 die Daten und Dokumente ohne unzumutbare zeitliche Verzögerung unverändert und vollständig lesbar oder per Computer auswertbar machen können;
@@ -2528,18 +2517,32 @@ die Datenträger regelmässig auf ihre Unversehrtheit und Lesbarkeit prüfen.
 2 Der Zugriff, die Lesbarmachung und die Auswertung der Daten und Dokumente
 
 im Zollgebiet oder im schweizerischen Zollausschlussgebiet müssen jederzeit gewährleistet bleiben.
-3 Die Artikel 9 und 10 der Geschäftsbücherverordnung vom 24. April 200257 gelten
-
+3 Die Artikel 9 und 10 der Geschäftsbücherverordnung vom 24. April 200259 gelten
 sinngemäss.
+
+57
+58
+59
+
+Fassung gemäss Anhang Ziff. 1 der V vom 23. Mai 2012 über das Ausstellen von
+Ursprungsnachweisen, in Kraft seit 1. Juli 2012 (AS 2012 3477).
+Eingefügt durch Anhang Ziff. 1 der V vom 23. Mai 2012 über das Ausstellen von
+Ursprungsnachweisen, in Kraft seit 1. Juli 2012 (AS 2012 3477).
+SR 221.431
+
+33
+
+631.01
+
+Zollordnung im Allgemeinen
+
 Art. 99
 
 Korrektur von Veranlagungsverfügungen
 (Art. 41 ZG)
 
-Führt die Zollverwaltung während der Aufbewahrungsdauer (Art. 96) eine Kontrolle
-durch, so kann sie die Veranlagungsverfügung entsprechend dem zum Zeitpunkt der
-damaligen Veranlagung höchsten Zollansatz, der nach der Art der betroffenen Ware
-anwendbar ist, korrigieren und die Zollabgaben nachfordern, wenn:
+Führt die EZV während der Aufbewahrungsdauer (Art. 96) eine Kontrolle durch, so
+kann sie die Veranlagungsverfügung entsprechend dem zum Zeitpunkt der damaligen Veranlagung höchsten Zollansatz, der nach der Art der betroffenen Ware anwendbar ist, korrigieren und die Zollabgaben nachfordern, wenn:
 a.
 
 die aufbewahrungspflichtige Person nicht in der Lage ist, die erforderlichen
@@ -2558,34 +2561,26 @@ Zugelassene Versenderin oder zugelassener Versender
 (Art. 42 Abs. 1 Bst. a und d ZG)
 
 Eine zugelassene Versenderin oder ein zugelassener Versender ist eine Person, die
-von der Zollverwaltung ermächtigt ist, Waren direkt von ihrem Domizil oder von
-zugelassenen Orten aus zu versenden, ohne dass die Waren der Abgangszollstelle
-zugeführt werden müssen.
+von der EZV ermächtigt ist, Waren direkt von ihrem Domizil oder von zugelassenen
+Orten aus zu versenden, ohne dass die Waren der Abgangszollstelle zugeführt werden müssen.
 Art. 101
 
 Zugelassene Empfängerin oder zugelassener Empfänger
 (Art. 42 Abs. 1 Bst. a und d ZG)
 
 Eine zugelassene Empfängerin oder ein zugelassener Empfänger ist eine Person, die
-von der Zollverwaltung ermächtigt ist, Waren direkt an ihrem Domizil oder an
-57
-
-34
-
-SR 221.431
-
-631.01
-
-Zollverordnung
-
-zugelassenen Orten zu empfangen, ohne dass die Waren der Bestimmungszollstelle
-zugeführt werden müssen.
+von der EZV ermächtigt ist, Waren direkt an ihrem Domizil oder an zugelassenen
+Orten zu empfangen, ohne dass die Waren der Bestimmungszollstelle zugeführt
+werden müssen.
 Art. 102
 
 Zugelassene Orte
 (Art. 42 Abs. 1 Bst. a und d ZG)
 
-Zugelassene Orte sind die durch die Zollverwaltung bezeichneten Orte:
+Zugelassene Orte sind die durch die EZV bezeichneten Orte:
+
+34
+
 a.
 
 denen eine zugelassene Empfängerin oder ein zugelassener Empfänger die
@@ -2596,15 +2591,19 @@ b.
 von denen eine zugelassene Versenderin oder ein zugelassener Versender
 die zu versendenden Waren abtransportieren darf.
 
+631.01
+
+Zollverordnung
+
 Art. 103
 
 Bewilligung
 (Art. 42 Abs. 1 Bst. a und d ZG)
 
-1 Die Zollverwaltung kann einer anmeldepflichtigen Person eine Bewilligung als
+1 Die EZV kann einer anmeldepflichtigen Person eine Bewilligung als zugelassene
 
-zugelassene Versenderin oder zugelassener Versender oder als zugelassene Empfängerin oder zugelassener Empfänger erteilen, wenn folgende Voraussetzungen erfüllt
-sind:
+Versenderin oder zugelassener Versender oder als zugelassene Empfängerin oder
+zugelassener Empfänger erteilen, wenn folgende Voraussetzungen erfüllt sind:
 a.
 
 Die Person versendet oder empfängt laufend Waren.
@@ -2630,12 +2629,10 @@ einem verhältnismässigen Verwaltungsaufwand möglich sind.
 2 In
 
 der Bewilligung werden die Bedingungen und Auflagen für das Verfahren
-festgelegt. Die Zollverwaltung kann bestimmte Waren vom Verfahren ausschliessen.
+festgelegt. Die EZV kann bestimmte Waren vom Verfahren ausschliessen.
 
 3 Die Bewilligung legt die zuständige Abgangs- oder Bestimmungszollstelle (Kontrollzollstelle) fest.
-4 Die Zollverwaltung verweigert die Bewilligung, wenn die gesuchstellende Person:
-
-58
+4 Die EZV verweigert die Bewilligung, wenn die gesuchstellende Person:
 
 a.
 
@@ -2644,9 +2641,36 @@ oder
 
 b.
 
-eine schwere Widerhandlung oder wiederholt Widerhandlungen gegen Bundesrecht begangen hat, soweit dessen Vollzug der Zollverwaltung obliegt.58
+eine schwere Widerhandlung oder wiederholt Widerhandlungen gegen Bundesrecht begangen hat, soweit dessen Vollzug der EZV obliegt.60
 
+5 Sie entscheidet spätestens 60 Tage nach Erhalt der vollständigen Unterlagen über
+
+die Bewilligung.61
+6 Die
+
+Bewilligungsinhaberin oder der Bewilligungsinhaber muss der EZV alle
+Änderungen mitteilen, die die Voraussetzungen für die Bewilligung betreffen.62
+Art. 104
+
+Entzug der Bewilligung
+(Art. 42 Abs. 1 Bst. a und d ZG)
+
+Die EZV entzieht die Bewilligung, wenn die Bewilligungsinhaberin oder der Bewilligungsinhaber:
+a.
+60
+
+61
+
+62
+
+die Voraussetzungen für die Erteilung der Bewilligung nicht mehr erfüllt;
 Fassung gemäss Ziff. I 6 der V vom 6. Juni 2014 über die Ordnungsfristen im
+Zuständigkeitsbereich der Eidgenössischen Zollverwaltung, in Kraft seit 1. Sept. 2014
+(AS 2014 2051).
+Fassung gemäss Ziff. I 6 der V vom 6. Juni 2014 über die Ordnungsfristen im
+Zuständigkeitsbereich der Eidgenössischen Zollverwaltung, in Kraft seit 1. Sept. 2014
+(AS 2014 2051).
+Eingefügt durch Ziff. I 6 der V vom 6. Juni 2014 über die Ordnungsfristen im
 Zuständigkeitsbereich der Eidgenössischen Zollverwaltung, in Kraft seit 1. Sept. 2014
 (AS 2014 2051).
 
@@ -2656,23 +2680,6 @@ Zuständigkeitsbereich der Eidgenössischen Zollverwaltung, in Kraft seit 1. Sep
 
 Zollordnung im Allgemeinen
 
-5 Sie entscheidet spätestens 60 Tage nach Erhalt der vollständigen Unterlagen über
-
-die Bewilligung.59
-6 Die Bewilligungsinhaberin oder der Bewilligungsinhaber muss der Zollverwaltung
-
-alle Änderungen mitteilen, die die Voraussetzungen für die Bewilligung betreffen.60
-Art. 104
-
-Entzug der Bewilligung
-(Art. 42 Abs. 1 Bst. a und d ZG)
-
-Die Zollverwaltung entzieht die Bewilligung, wenn die Bewilligungsinhaberin oder
-der Bewilligungsinhaber:
-a.
-
-die Voraussetzungen für die Erteilung der Bewilligung nicht mehr erfüllt;
-
 b.
 
 die in der Bewilligung festgelegten Bedingungen und Auflagen nicht einhält;
@@ -2681,7 +2688,7 @@ oder
 c.
 
 wiederholt Widerhandlungen gegen Bundesrecht begeht, soweit dessen
-Vollzug der Zollverwaltung obliegt.
+Vollzug der EZV obliegt.
 
 Art. 105
 
@@ -2689,7 +2696,7 @@ Form der Zollanmeldung
 (Art. 42 Abs. 1 Bst. a und d ZG)
 
 Die Zollanmeldung erfolgt elektronisch.
-Art. 105a61
+Art. 105a63
 
 Vereinfachte Zollanmeldung
 (Art. 42 Abs. 1 Bst. a und d ZG)
@@ -2697,15 +2704,6 @@ Vereinfachte Zollanmeldung
 1 Die zugelassene Empfängerin oder der zugelassene Empfänger kann für die Über-
 
 führung in den zollrechtlich freien Verkehr eine vereinfachte Zollanmeldung einreichen für eine Sendung von Waren:
-
-59
-
-60
-
-61
-
-36
-
 a.
 
 die von einer einzelnen Person versendet werden;
@@ -2726,19 +2724,6 @@ und eine Rohmasse von nicht mehr als 1000 Kilogramm aufweisen;
 d.
 
 die keinen nichtzollrechtlichen Erlassen unterstehen;
-
-Fassung gemäss Ziff. I 6 der V vom 6. Juni 2014 über die Ordnungsfristen im
-Zuständigkeitsbereich der Eidgenössischen Zollverwaltung, in Kraft seit 1. Sept. 2014
-(AS 2014 2051).
-Eingefügt durch Ziff. I 6 der V vom 6. Juni 2014 über die Ordnungsfristen im
-Zuständigkeitsbereich der Eidgenössischen Zollverwaltung, in Kraft seit 1. Sept. 2014
-(AS 2014 2051).
-Eingefügt durch Ziff. I der V vom 27. Juni 2012, in Kraft seit 1. Aug. 2012
-(AS 2012 3837).
-
-631.01
-
-Zollverordnung
 
 e.
 
@@ -2764,18 +2749,28 @@ b.
 
 keine nichtzollrechtlichen Erlasse umgangen werden.
 
-4 Die Zollverwaltung kann die Bewilligung für die Anwendung der vereinfachten
+4 Die EZV kann die Bewilligung für die Anwendung der vereinfachten Zollanmel-
 
-Zollanmeldung verweigern oder entziehen, wenn die Abgabenerhebung oder die
-Einhaltung nichtzollrechtlicher Erlasse gefährdet ist oder wenn die in der Bewilligung nach Artikel 103 festgelegten Bedingungen und Auflagen nicht eingehalten
-werden.
-Art. 105b62
+dung verweigern oder entziehen, wenn die Abgabenerhebung oder die Einhaltung
+nichtzollrechtlicher Erlasse gefährdet ist oder wenn die in der Bewilligung nach
+Artikel 103 festgelegten Bedingungen und Auflagen nicht eingehalten werden.
+63
+
+36
+
+Eingefügt durch Ziff. I der V vom 27. Juni 2012, in Kraft seit 1. Aug. 2012
+(AS 2012 3837).
+
+631.01
+
+Zollverordnung
+
+Art. 105b64
 
 Verpflichtung zur vereinfachten Zollanmeldung
 (Art. 42 Abs. 1 Bst. a und d ZG)
 
-Die Zollverwaltung verpflichtet die zugelassene Empfängerin oder den zugelassenen
-Empfänger, die vereinfachte Zollanmeldung anzuwenden, wenn die Preisüberwachung:
+Die EZV verpflichtet die zugelassene Empfängerin oder den zugelassenen Empfänger, die vereinfachte Zollanmeldung anzuwenden, wenn die Preisüberwachung:
 a.
 
 feststellt, dass die zugelassene Empfängerin oder der zugelassene Empfänger
@@ -2783,16 +2778,15 @@ ein im Vergleich zu anderen Anbieterinnen und Anbietern unverhältnismässig hoh
 
 b.
 
-der Zollverwaltung einen entsprechenden Antrag stellt.
+der EZV einen entsprechenden Antrag stellt.
 
-Art. 105c63
+Art. 105c65
 
 Verzicht auf Veranlagungsverfügung
 (Art. 38 und 42 ZG)
 
-Die Zollverwaltung kann in der Bewilligung nach Artikel 103 festlegen, dass für
-Sendungen nach Artikel 105a Absatz 2 keine Veranlagungsverfügung ausgestellt
-wird.
+Die EZV kann in der Bewilligung nach Artikel 103 festlegen, dass für Sendungen
+nach Artikel 105a Absatz 2 keine Veranlagungsverfügung ausgestellt wird.
 Art. 106
 
 Zu- oder Abladen an zugelassenen Orten
@@ -2800,20 +2794,6 @@ Zu- oder Abladen an zugelassenen Orten
 
 Das Zu- oder Abladen an zugelassenen Orten ist nur statthaft, wenn die Identität der
 Waren im Transitverfahren nicht durch Verschluss gesichert wird.
-
-62
-63
-
-Eingefügt durch Ziff. I der V vom 27. Juni 2012, in Kraft seit 1. Aug. 2012
-(AS 2012 3837).
-Eingefügt durch Ziff. I der V vom 27. Juni 2012, in Kraft seit 1. Aug. 2012
-(AS 2012 3837).
-
-37
-
-631.01
-
-Zollordnung im Allgemeinen
 
 2. Abschnitt: Besondere Bestimmungen für den zugelassenen Versand
 Art. 107
@@ -2843,6 +2823,21 @@ Zollüberwachung stehen, innerhalb einer individuell festgelegten Interventionsz
 2 Die Zollprüfung findet am Domizil der zugelassenen Versenderin oder des zuge-
 
 lassenen Versenders oder bei einer Zollstelle statt.
+
+64
+65
+
+Eingefügt durch Ziff. I der V vom 27. Juni 2012, in Kraft seit 1. Aug. 2012
+(AS 2012 3837).
+Eingefügt durch Ziff. I der V vom 27. Juni 2012, in Kraft seit 1. Aug. 2012
+(AS 2012 3837).
+
+37
+
+631.01
+
+Zollordnung im Allgemeinen
+
 3 Die Kontrollzollstelle kündigt die Zollprüfung an, wenn deren Durchführung nicht
 
 vor Ablauf der Interventionszeit möglich ist.
@@ -2875,12 +2870,6 @@ Interventionszeit möglich ist.
 
 die zugelassene Empfängerin oder der zugelassene Empfänger allenfalls vorhandene
 Zollverschlüsse entfernen und die Waren ausladen.
-38
-
-631.01
-
-Zollverordnung
-
 Art. 111
 
 Prüfung der Waren
@@ -2906,6 +2895,13 @@ festgelegten Interventionszeit überprüfen.
 2 Die Zollprüfung findet am Domizil der zugelassenen Empfängerin oder des zuge-
 
 lassenen Empfängers oder bei einer Zollstelle statt.
+
+38
+
+631.01
+
+Zollverordnung
+
 3 Die Kontrollzollstelle kündigt die Zollprüfung an, wenn deren Durchführung nicht
 
 vor Ablauf der Interventionszeit möglich ist.
@@ -2913,38 +2909,63 @@ vor Ablauf der Interventionszeit möglich ist.
 
 die Waren als freigegeben.
 
-3a. Abschnitt:64 Bestimmungen über zugelassene Wirtschaftsbeteiligte
-Art. 112a
+3a. Abschnitt:66 Bestimmungen über zugelassene Wirtschaftsbeteiligte
+Art. 112a67
 
-Zugelassene Wirtschaftsbeteiligte
-(Art. 2 Abs. 2 ZG)
+Zugelassener Wirtschaftsbeteiligter
+(Art. 42a ZG)
 
-1 Zugelassene Wirtschaftsbeteiligte («Authorised Economic Operators», AEO) sind
+1 Der Status des zugelassenen Wirtschaftsbeteiligten («Authorised Economic Ope-
 
-Personen, denen nach Artikel 6 von Anhang II des Abkommens über Zollerleichterungen und Zollsicherheit Erleichterungen bei sicherheitsrelevanten Zollkontrollen
-gewährt werden.
-2 Der AEO-Status wird Personen verliehen, die hinsichtlich der Sicherheit der internationalen Lieferkette als zuverlässig gelten.
-3 Er wird von der Zollverwaltung verfügt.
+rator», AEO) wird von der EZV erteilt.
+2 Ein AEO gilt hinsichtlich der Sicherheit der internationalen Lieferkette als zuver-
 
-Art. 112b
+lässig.
+3 Einem AEO werden Erleichterungen im Zollveranlagungsverfahren und bei si-
+
+cherheitsrelevanten Zollkontrollen gewährt.
+Art. 112b68
 
 Formelle Voraussetzungen
-(Art. 2 Abs. 2 ZG)
+(Art. 42a ZG)
 
-1 Personen können den AEO-Status beantragen, sofern sie eingetragen sind:
-
-64
+1 Personen können den AEO-Status beantragen, wenn sie:
 
 a.
 
-im schweizerischen Handelsregister; oder
+eingetragen sind:
+1. im schweizerischen Handelsregister, oder
+2. im liechtensteinischen Öffentlichkeitsregister; und
 
 b.
 
-im liechtensteinischen Öffentlichkeitsregister.
+im Rahmen ihrer Geschäfte mit Tätigkeiten im Zusammenhang mit der internationalen Lieferkette befasst sind.
+
+2 Personen, die bereits einmal über einen AEO-Status verfügt hatten, der ihnen
+
+jedoch wegen eines Widerrufs nach Artikel 112s Absatz 1 Buchstabe a oder b entzogen wurde, dürfen frühestens drei Jahre nach dem Widerruf einen neuen Antrag
+stellen.
+Art. 112c69
+
+Materielle Voraussetzungen
+(Art. 42a ZG)
+
+Personen erhalten auf Antrag den AEO-Status, wenn sie die Kriterien nach den
+Artikeln 112d–112g erfüllen.
+
+66
+67
+68
+69
 
 Eingefügt durch Ziff. I der V vom 27. Nov. 2009, in Kraft seit 1. Jan. 2010
 (AS 2009 6233).
+Fassung gemäss Ziff. I der V vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 4917).
+Fassung gemäss Ziff. I der V vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 4917).
+Fassung gemäss Ziff. I der V vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 4917).
 
 39
 
@@ -2952,61 +2973,80 @@ Eingefügt durch Ziff. I der V vom 27. Nov. 2009, in Kraft seit 1. Jan. 2010
 
 Zollordnung im Allgemeinen
 
-2 Der Antrag darf frühestens drei Jahre nach einem Widerruf des AEO-Status ge-
+Art. 112d70
 
-mäss Artikel 8 Absatz 1 Buchstaben a und b von Anhang II des Abkommens über
-Zollerleichterungen und Zollsicherheit gestellt werden.
-Art. 112c
+Einhaltung der Zollvorschriften
+(Art. 42a ZG)
 
-Materielle Voraussetzungen
-(Art. 2 Abs. 2 ZG)
-
-Personen erhalten den AEO-Status, wenn sie die Kriterien nach den Artikeln 1–5
-von Anhang II des Abkommens über Zollerleichterungen und Zollsicherheit erfüllen. Die Kriterien umfassen:
+Die Zollvorschriften gelten als eingehalten, wenn die folgenden Personen in den drei
+Jahren vor der Antragstellung weder eine schwere strafrechtliche Widerhandlung
+noch wiederholte strafrechtliche Widerhandlungen gegen Bundesrecht, dessen
+Vollzug der EZV obliegt, begangen haben:
 a.
 
-die bisherige Einhaltung der Zollvorschriften (Art. 1 Abs. 1 Bst. a und Art. 2
-von Anhang II des Abkommens über Zollerleichterungen und Zollsicherheit);
+die antragstellende Person;
 
 b.
 
-ein System zur Führung der Geschäftsbücher und gegebenenfalls der Beförderungsunterlagen, das geeignete sicherheitsrelevante Zollkontrollen ermöglicht (Art. 1 Abs. 1 Bst. b und Art. 3 von Anhang II des Abkommens über
-Zollerleichterungen und Zollsicherheit);
+die Personen, die für das antragstellende Unternehmen verantwortlich sind
+oder die Kontrolle über dessen Leitung ausüben;
 
 c.
 
-die nachweisliche Zahlungsfähigkeit (Art. 1 Abs. 1 Bst. c und Art. 4 von Anhang II des Abkommens über Zollerleichterungen und Zollsicherheit); und
+die Person, die im antragstellenden Unternehmen für Zollangelegenheiten
+verantwortlich ist; und
 
 d.
 
-geeignete Sicherheitsstandards (Art. 1 Abs. 1 Bst. d und Art. 5 von Anhang II des Abkommens über Zollerleichterungen und Zollsicherheit).
+die Person, die die antragstellende Person oder das antragstellende Unternehmen in Zollangelegenheiten vertritt.
 
-Art. 112d
+Art. 112e71
 
-Einhaltung der Zollvorschriften
-(Art. 2 Abs. 2 ZG)
-
-Die Zollvorschriften gelten als eingehalten, wenn die in Artikel 2 Absatz 1 von
-Anhang II des Abkommens über Zollerleichterungen und Zollsicherheit genannten
-Personen in den drei Jahren vor der Antragstellung keine schweren und keine wiederholten Widerhandlungen gegen Bundesrecht begangen haben, soweit dessen
-Vollzug der Zollverwaltung obliegt.
-Art. 112e
-
-Führung der Geschäftsbücher
-(Art. 2 Abs. 2 ZG)
+Führung der Geschäftsbücher und der Beförderungsunterlagen
+(Art. 42a ZG)
 
 Das System zur Führung der Geschäftsbücher und gegebenenfalls der Beförderungsunterlagen ermöglicht geeignete sicherheitsrelevante Zollkontrollen, wenn die
 antragstellende Person:
-a.
 
-65
-66
+70
+71
+72
+73
 
 40
 
-die Geschäftsbücher nach den anerkannten kaufmännischen Grundsätzen
-gemäss den Artikeln 662–670 und 957–963 des Obligationenrechts65 beziehungsweise nach der Geschäftsbücherverordnung vom 24. April 200266 ordnungsgemäss führt;
+a.
 
+die Geschäftsbücher nach den anerkannten kaufmännischen Grundsätzen
+nach den Artikeln 662–670 und 957–963 des Obligationenrechts72 oder nach
+der Geschäftsbücherverordnung vom 24. April 200273 führt;
+
+b.
+
+ein Buchführungssystem verwendet, in dem alle Geschäftsfälle fortlaufend,
+chronologisch und lückenlos aufgezeichnet werden und das die Zollkontrollen erleichtert;
+
+c.
+
+die Bestimmungen betreffend Aufbewahrungsdauer, Aufbewahrungsform,
+Sicherheitsmassnahmen und Zugriff auf Daten und Dokumente (Art. 96–98)
+einhält;
+
+d.
+
+über eine der Art und Grösse des Unternehmens entsprechende und für die
+Verwaltung der Warenbewegungen geeignete Verwaltungsorganisation
+sowie über ein internes Kontrollsystem verfügt, das ermöglicht, Fehler zu
+verhindern, zu erkennen und zu korrigieren sowie illegale oder nicht ordnungsgemässe Geschäfte zu erkennen;
+
+e.
+
+gegebenenfalls über Abläufe für die Verwaltung von Einfuhr- und Ausfuhrbeschränkungen im Zusammenhang mit nichtzollrechtlichen Erlassen verfügt, die es ermöglichen, Waren, die solchen Beschränkungen unterworfen
+sind, von anderen Waren zu unterscheiden;
+Fassung gemäss Ziff. I der V vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 4917).
+Fassung gemäss Ziff. I der V vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 4917).
 SR 220
 SR 221.431
 
@@ -3014,21 +3054,24 @@ SR 221.431
 
 Zollverordnung
 
-b.
+f.
 
-die Bestimmungen betreffend Aufbewahrungsdauer, Aufbewahrungsform,
-Sicherheitsmassnahmen und Zugriff auf Daten und Dokumente nach den Artikeln 96–98 dieser Verordnung einhält; und
+über Abläufe für die Archivierung der Daten und Dokumente des Unternehmens und für den Schutz vor Verlust verfügt;
 
-c.
+g.
 
-die Erfüllung der Voraussetzungen nach Artikel 3 Buchstaben c, d, f und g
-von Anhang II des Abkommens über Zollerleichterungen und Zollsicherheit
-nachweist.
+sicherstellt, dass die EZV informiert wird, wenn im Unternehmen Unsicherheit darüber besteht, wie eine Vorschrift anzuwenden ist;
+
+h.
+
+informationstechnische Schutzmassnahmen ergriffen hat, mit denen das
+Computersystem des Unternehmens vor unbefugtem Eindringen geschützt
+und dessen Daten gesichert werden.
 
 Art. 112f
 
 Zahlungsfähigkeit
-(Art. 2 Abs. 2 ZG)
+(Art. 42a ZG)74
 
 Die Zahlungsfähigkeit gilt als nachgewiesen, wenn die antragstellende Person:
 a.
@@ -3036,25 +3079,84 @@ a.
 für die drei Jahre vor der Antragstellung eine gesicherte finanzielle Lage belegen kann, die es ihr unter Berücksichtigung der Art der Geschäftstätigkeit
 ermöglicht, die übernommenen Pflichten zu erfüllen;
 
+abis.75 während drei Jahren vor der Antragstellung die geschuldeten Zölle und alle
+anderen geschuldeten Steuern, Abgaben und Gebühren entrichtet hat;
 b.
 
-während drei Jahren vor der Antragstellung kein Gesuch um einen Nachlassvertrag im Sinne von Artikel 293 des Bundesgesetzes vom 11. April 188967
+während drei Jahren vor der Antragstellung kein Gesuch um einen Nachlassvertrag im Sinne von Artikel 293 des Bundesgesetzes vom 11. April 188976
 über Schuldbetreibung und Konkurs (SchKG) gestellt hat und wenn gegen
 sie keine Konkursbegehren im Sinne der Artikel 166 und 190–193 SchKG
 gestellt worden sind.
 
-Art. 112g
+Art. 112g77
 
-Sicherheitsstandards
-(Art. 2 Abs. 2 ZG)
+Geeignete Sicherheitsstandards
+(Art. 42a ZG)
 
-Die Sicherheitsstandards gelten als geeignet, wenn die antragstellende Person nachweist, dass sie die Voraussetzungen nach Artikel 1 Absatz 1 Buchstabe d und 5
-Absatz 1 von Anhang II des Abkommens über Zollerleichterungen und Zollsicherheit erfüllt.
+Die Sicherheitsstandards gelten als geeignet, wenn die antragstellende Person nachweist, dass die folgenden Voraussetzungen erfüllt sind:
+
+74
+75
+76
+77
+
+a.
+
+Keine der Personen nach Artikel 112d hat während drei Jahren vor der Antragstellung eine schwere strafrechtliche Widerhandlung oder wiederholte
+strafrechtliche Widerhandlungen in Ausübung geschäftlicher Verrichtung im
+Rahmen des Unternehmenszwecks begangen.
+
+b.
+
+Die Gebäude, in denen die vom AEO-Status erfassten Vorgänge abgewickelt
+werden, sind so gebaut, dass ein unrechtmässiges Betreten nicht möglich ist
+und die Gebäude Schutz vor unrechtmässigem Eindringen bieten.
+
+c.
+
+Es bestehen Massnahmen, die den unbefugten Zugang zu Büroräumlichkeiten, Versandbereichen, Verladerampen, Frachträumen und anderen relevanten Orten verhindern.
+Fassung gemäss Ziff. I der V vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 4917).
+Eingefügt durch Ziff. I der V vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 4917).
+SR 281.1
+Fassung gemäss Ziff. I der V vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 4917).
+
+41
+
+631.01
+
+Zollordnung im Allgemeinen
+
+d.
+
+Es bestehen Massnahmen beim Warenumschlag, die vor dem Einbringen,
+dem Austausch und dem Verlust von Materialien sowie vor Manipulationen
+an den Ladeeinheiten schützen.
+
+e.
+
+Es bestehen Massnahmen, die es ermöglichen, in der internationalen Lieferkette die Handelspartner eindeutig als sicher zu identifizieren.
+
+f.
+
+Sie überprüft ihre Angestellten, die in einem sicherheitsrelevanten Bereich
+tätig sind, regelmässig daraufhin, ob diese ein Sicherheitsrisiko darstellen.
+
+g.
+
+Sie hat gegenüber den von ihr beigezogenen Dienstleisterinnen und Dienstleistern geeignete Sicherheitsmassnahmen getroffen.
+
+h.
+
+Sie stellt sicher, dass die Angestellten nach Buchstabe f regelmässig in Sicherheitsfragen geschult werden.
+
 Art. 112h
 
 Antragstellende Personen aus dem Fürstentum Liechtenstein
+(Art. 42a ZG)78
 
-(Art. 2 Abs. 2 ZG)
 1 Antragstellende Personen aus dem Fürstentum Liechtenstein müssen die Bestim-
 
 mungen des liechtensteinischen Rechts einhalten.
@@ -3063,106 +3165,125 @@ mungen des liechtensteinischen Rechts einhalten.
 Art. 112i
 
 Verfahren
-(Art. 2 Abs. 2 ZG)
+(Art. 42a ZG)79
 
 1 Der Antrag auf Verleihung des AEO-Status muss mit dem offiziellen Formular bei
 
-der Zollverwaltung eingereicht werden.
+der EZV eingereicht werden.
 2 Dem Antrag müssen folgende Dokumente beigelegt werden:
-
-67
 
 a.
 
-der vollständig ausgefüllte Fragebogen der Zollverwaltung;
+der vollständig ausgefüllte Fragebogen der EZV;
 
 b.
 
-weitere Unterlagen, welche die Zollverwaltung für die Prüfung des Antrags
-als notwendig erachtet.
+weitere Unterlagen, welche die EZV für die Prüfung des Antrags als notwendig erachtet.
 
-SR 281.1
+3 Die
 
-41
-
-631.01
-
-Zollordnung im Allgemeinen
-
-3 Die Zollverwaltung veröffentlicht die Liste der erforderlichen Unterlagen nach
-
-Absatz 2 Buchstabe b in geeigneter Weise.
+EZV veröffentlicht die Liste der erforderlichen Unterlagen nach Absatz 2
+Buchstabe b in geeigneter Weise.
 Art. 112j
 
 Formelle Prüfung des Antrags
-(Art. 2 Abs. 2 ZG)
+(Art. 42a ZG)80
 
-1 Die Zollverwaltung prüft innerhalb von 30 Tagen nach Erhalt der Unterlagen, ob:
+1 Die EZV prüft innerhalb von 30 Tagen nach Erhalt der Unterlagen, ob:
 
 a.
 
+78
+79
+80
+
+42
+
 die formellen Voraussetzungen nach Artikel 112b erfüllt sind; und
+
+Fassung gemäss Ziff. I der V vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 4917).
+Fassung gemäss Ziff. I der V vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 4917).
+Fassung gemäss Ziff. I der V vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 4917).
+
+631.01
+
+Zollverordnung
 
 b.
 
-die erforderlichen Unterlagen nach Artikel 112i eingereicht wurden.68
+die erforderlichen Unterlagen nach Artikel 112i eingereicht wurden.81
 
-2 Erfüllt die antragstellende Person die Voraussetzungen nicht, so eröffnet die Zoll-
+2 Erfüllt die antragstellende Person die Voraussetzungen nicht, so eröffnet die EZV
 
-verwaltung ihr dies mit einem Nichteintretensentscheid.
+ihr dies mit einem Nichteintretensentscheid.
 3 Gegen den Nichteintretensentscheid kann Beschwerde nach Artikel 116 ZG ge-
 
 führt werden.
 Art. 112k
 
 Materielle Prüfung des Antrags
-(Art. 2 Abs. 2 ZG)
+(Art. 42a ZG)82
 
-1 Die Zollverwaltung prüft die Einhaltung der Kriterien nach den Artikeln 112c–
-112h. Die Prüfung erfolgt aufgrund der eingereichten Unterlagen sowie von Kontrollen am Domizil der antragstellenden Person.
-2 Die Zollverwaltung berücksichtigt dabei die besonderen Merkmale des Geschäfts-
+1 Die EZV prüft die Einhaltung der Kriterien nach den Artikeln 112c–112h. Die
+Prüfung erfolgt aufgrund der eingereichten Unterlagen sowie von Kontrollen am
+Domizil der antragstellenden Person.
+2 Die EZV berücksichtigt dabei die besonderen Merkmale des Geschäftsbetriebs der
 
-betriebs der antragstellenden Person wie Art, Grösse und Geschäftsfeld.
+antragstellenden Person wie Art, Grösse und Geschäftsfeld.
 3 Sie kann weitere Unterlagen und Informationen verlangen, wenn sie dies für die
 
 Prüfung des Antrags als notwendig erachtet.
 4 Sie dokumentiert den Prüfungsvorgang und dessen Ergebnis.
-5 Wenn das Ergebnis der Prüfung zur Ablehnung des Antrags führt, gibt die Zoll-
+5 Wenn das Ergebnis der Prüfung zur Ablehnung des Antrags führt, gibt die EZV
 
-verwaltung der antragstellenden Person Gelegenheit, innerhalb einer festgesetzten
-Frist Stellung zu nehmen und korrigierende Massnahmen zu ergreifen.
-6 Die
+der antragstellenden Person Gelegenheit, innerhalb einer festgesetzten Frist Stellung
+zu nehmen und korrigierende Massnahmen zu ergreifen.
+6 Die EZV entscheidet innerhalb von 180 Tagen nach der formellen Prüfung des
 
-Zollverwaltung entscheidet innerhalb von 180 Tagen nach der formellen
-Prüfung des Antrags nach Artikel 112j über die Verleihung des AEO-Status.69
+Antrags nach Artikel 112j über die Verleihung des AEO-Status.83
+7 Ist gegen eine Person nach Artikel 112d ein Strafverfahren wegen einer schweren
 
-Art. 112l
+Widerhandlung oder wegen wiederholter Widerhandlungen im Sinne von Artikel 112d oder 112g Buchstabe a hängig und ist der Ausgang des Verfahrens relevant
+für die Beurteilung, ob die Voraussetzungen für die Erteilung des AEO-Status erfüllt
+sind, so sistiert die EZV die materielle Prüfung des Antrags.84
 
-Anerkennung anderer Sicherheitsprüfungen
-(Art. 2 Abs. 2 ZG)
+81
 
-1 Die Eignung der Sicherheitsstandards nach Artikel 112g kann mit einem international anerkannten Sicherheitszeugnis oder Zertifikat nachgewiesen werden.
+82
+83
 
-68
-
-69
-
-42
+84
 
 Fassung gemäss Ziff. I 6 der V vom 6. Juni 2014 über die Ordnungsfristen im
 Zuständigkeitsbereich der Eidgenössischen Zollverwaltung, in Kraft seit 1. Sept. 2014
 (AS 2014 2051).
+Fassung gemäss Ziff. I der V vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 4917).
 Eingefügt durch Ziff. I 6 der V vom 6. Juni 2014 über die Ordnungsfristen im
 Zuständigkeitsbereich der Eidgenössischen Zollverwaltung, in Kraft seit 1. Sept. 2014
 (AS 2014 2051).
+Eingefügt durch Ziff. I der V vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 4917).
+
+43
 
 631.01
 
-Zollverordnung
+Zollordnung im Allgemeinen
 
-2 Der Nachweis gilt als erbracht, wenn die antragstellende Person eines der nachfol-
+Art. 112l
 
-genden Dokumente vorlegt und wenn im entsprechenden Prüfverfahren die Sachverhalte nach Artikel 112g geprüft worden sind:
+Anerkennung anderer Sicherheitsprüfungen
+(Art. 42a ZG)85
+
+1 Die Eignung von Sicherheitsstandards nach Artikel 112g kann auch mit einem
+
+international anerkannten Sicherheitszeugnis oder Zertifikat oder einer Sicherheitsprüfung einer schweizerischen Bundesbehörde nachgewiesen werden.86
+2 Die EZV anerkennt folgende Nachweise:87
+
 a.
 
 ein auf der Grundlage einer internationalen Übereinkunft ausgestelltes international anerkanntes Sicherheitszeugnis;
@@ -3182,66 +3303,87 @@ ein auf der Grundlage einer europäischen Norm der Europäischen Normenorganisat
 
 e.
 
-ein auf der Grundlage einer anderen anerkannten Norm ausgestelltes Zertifikat.
+ein auf der Grundlage einer anderen anerkannten Norm ausgestelltes Zertifikat;
 
-Art. 112m
+f.88 ein von einer schweizerischen Bundesbehörde ausgestelltes Sicherheitszeugnis.
+Art. 112m89
 
-Rechtskraft und Geltungsdauer des AEO-Status
-(Art. 2 Abs. 2 ZG)
+Gutheissung des Antrags
+(Art. 42a ZG)
 
-1 Die
+1 Die mit dem AEO-Status verbundenen Rechte und Pflichten entstehen am Tag der
 
-Verfügung des AEO-Status wird zehn Arbeitstage nach ihrer Eröffnung
-rechtskräftig.
-
+Eröffnung der Verfügung.
 2 Die Geltungsdauer des AEO-Status ist nicht befristet.
 
 Art. 112n
 
 Ablehnung des Antrags
-(Art. 2 Abs. 2 ZG)
+(Art. 42a ZG)90
 
-Lehnt die Zollverwaltung den Antrag ab, so teilt sie dies der antragstellenden Person
-mit Verfügung mit.
+Lehnt die EZV den Antrag ab, so teilt sie dies der antragstellenden Person mit Verfügung mit.
+
+85
+86
+87
+88
+89
+90
+
+44
+
+Fassung gemäss Ziff. I der V vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 4917).
+Fassung gemäss Ziff. I der V vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 4917).
+Fassung gemäss Ziff. I der V vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 4917).
+Eingefügt durch Ziff. I der V vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 4917).
+Fassung gemäss Ziff. I der V vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 4917).
+Fassung gemäss Ziff. I der V vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 4917).
+
+631.01
+
+Zollverordnung
+
 Art. 112o
 
 Informationspflicht des AEO
-(Art. 2 Abs. 2 ZG)
+(Art. 42a ZG)91
 
-1 Der AEO muss die Zollverwaltung umgehend über Änderungen informieren, die
+1 Der AEO muss die EZV umgehend über Änderungen informieren, die sich in dem
 
-sich in dem vom AEO-Status erfassten Bereich ergeben oder seine Aufrechterhaltung gefährden könnten.
-2 Er muss der Zollverwaltung auf Verlangen alle Auskünfte erteilen und alle Unter-
+vom AEO-Status erfassten Bereich ergeben oder seine Aufrechterhaltung gefährden
+könnten.
+2 Er muss der EZV auf Verlangen alle Auskünfte erteilen und alle Unterlagen vorle-
 
-lagen vorlegen, die für den Vollzug der Vorschriften von Bedeutung sein können.
+gen, die für den Vollzug der Vorschriften von Bedeutung sein können.
 Art. 112p
 
 Kontrolle des Geschäftsbetriebs
-(Art. 2 Abs. 2 ZG)
+(Art. 42a ZG)92
 
-1 Die Zollverwaltung kann Kontrollen des Geschäftsbetriebs der antragstellenden
+1 Die
 
-Person beziehungsweise des AEO vornehmen.
+EZV kann Kontrollen des Geschäftsbetriebs der antragstellenden Person
+beziehungsweise des AEO vornehmen.
+
 2 Sie
 
 kann Bauten und Anlagen kontrollieren, Auskünfte verlangen, Daten und
 Dokumente sowie Systeme und Informationen überprüfen, die für den Vollzug der
 Vorschriften von Bedeutung sein können.
-
-43
-
-631.01
-
-Zollordnung im Allgemeinen
-
 Art. 112q
 
 Kontrolle, Sistierung und Widerruf des AEO-Status
-(Art. 2 Abs. 2 ZG)
+(Art. 42a ZG)93
 
-1 Die Zollverwaltung ist befugt zu kontrollieren, ob der AEO die Voraussetzungen
+1 Die EZV ist befugt zu kontrollieren, ob der AEO die Voraussetzungen und Krite-
 
-und Kriterien weiterhin erfüllt.
+rien weiterhin erfüllt.
 2 Sie nimmt eine erneute Überprüfung insbesondere dann vor, wenn:
 
 a.
@@ -3253,16 +3395,103 @@ b.
 ein begründeter Verdacht vorliegt, dass der AEO die Voraussetzungen und
 Kriterien nicht mehr erfüllt.
 
-3 Die Zollverwaltung sistiert oder widerruft den AEO-Status in den Fällen, die in
+3 …94
 
-den Artikeln 7 und 8 von Anhang II des Abkommens über Zollerleichterungen und
-Zollsicherheit vorgesehen sind, und nach dem dort vorgesehenen Verfahren.
+Art. 112r95
 
-3b. Abschnitt:70
-Summarische Ein- und Ausgangsanmeldung zu Sicherheitszwecken
+Sistierung des AEO-Status
+(Art. 42a ZG)
+
+1 Die EZV sistiert den AEO-Status, wenn sie feststellt oder hinreichenden Grund zur
+
+Annahme hat, dass:
+a.
+
+91
+92
+93
+94
+95
+
+die Voraussetzungen nach den Artikeln 112b, 112e und 112g Buchstaben
+b–h nicht mehr erfüllt sind;
+
+Fassung gemäss Ziff. I der V vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 4917).
+Fassung gemäss Ziff. I der V vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 4917).
+Fassung gemäss Ziff. I der V vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 4917).
+Aufgehoben durch Ziff. I der V vom 18. Nov. 2015, mit Wirkung seit 1. Jan. 2016
+(AS 2015 4917).
+Fassung gemäss Ziff. I der V vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 4917).
+
+45
+
+631.01
+
+Zollordnung im Allgemeinen
+
+b.
+
+eine Person nach Artikel 112d einer schweren strafrechtlichen Widerhandlung oder wiederholter strafrechtlicher Widerhandlungen im Sinne von Artikel 112d oder 112g Buchstabe a dringend verdächtigt wird;
+
+c.
+
+der AEO:
+1. nicht mehr eine gesicherte finanzielle Lage belegen kann, die es ihm
+unter Berücksichtigung der Art der Geschäftstätigkeit ermöglicht, die
+übernommenen Pflichten zu erfüllen,
+2. ein Gesuch um einen Nachlassvertrag im Sinne von Artikel 293 SchKG
+gestellt hat oder gegen ihn ein Konkursbegehren im Sinne von Artikel
+166 und 190–193 SchKG gestellt worden ist, oder
+3. geschuldete Zölle oder andere geschuldete Steuern, Abgaben und Gebühren nicht entrichtet hat.
+
+2 Sie sistiert den AEO-Status zudem, wenn der AEO darum ersucht.
+3 Die Sistierung erfolgt mit sofortiger Wirkung, wenn die Sicherheit und die Ge-
+
+sundheit der Bevölkerung oder die Umwelt dies erfordert.
+4 Die Sistierung hat keine Auswirkung auf Zollveranlagungsverfahren, die bereits
+
+vor dem Zeitpunkt der Sistierung eingeleitet wurden.
+5 Die EZV setzt die Dauer der Sistierung angemessen fest.
+6 Erfüllt der AEO die Voraussetzungen erneut, so hebt die EZV die Sistierung auf.
+
+Art. 112s96
+
+Widerruf des AEO-Status
+(Art. 42a ZG)
+
+1 Die EZV widerruft den AEO-Status, wenn eine Person nach Artikel 112d:
+
+a.
+
+eine schwere strafrechtliche Widerhandlung oder wiederholte strafrechtliche
+Widerhandlungen im Sinne von Artikel 112d oder 112g Buchstabe a begangen hat und der strafrechtliche Entscheid rechtskräftig ist; oder
+
+b.
+
+während der Dauer der Sistierung nicht die erforderlichen Massnahmen getroffen hat.
+
+2 Sie widerruft den AEO-Status zudem, wenn der AEO darum ersucht.
+
+96
+
+46
+
+Eingefügt durch Ziff. I der V vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 4917).
+
+631.01
+
+Zollverordnung
+
+3b. Abschnitt:97
+Summarische Ein -und Ausgangsanmeldung zu Sicherheitszwecken
 (Art. 2 Abs. 2 ZG)
 
-Art. 112r
+Art. 112t
 Sieht ein internationaler Vertrag eine summarische Ein- und Ausgangsanmeldung zu
 Sicherheitszwecken vor, so ist anmeldepflichtige Person:
 a.
@@ -3287,23 +3516,11 @@ mündlich; oder
 
 b.
 
-durch eine andere von der Zollverwaltung zugelassene Form der Willensäusserung.
+durch eine andere von der EZV zugelassene Form der Willensäusserung.
 
 2 Bestehen zwischen der anmeldepflichtigen Person und der Zollstelle Verständi-
 
 gungsschwierigkeiten, so kann die Zollanmeldung nach Beschau erfolgen.
-
-70
-
-44
-
-Eingefügt durch Ziff. I der V vom 27. Juni 2012, in Kraft seit 1. Aug. 2012
-(AS 2012 3837).
-
-631.01
-
-Zollverordnung
-
 Art. 114
 
 Beschau im Reiseverkehr
@@ -3318,19 +3535,30 @@ Veranlagungsverfügung
 
 Die Zollstelle stellt im Reiseverkehr die Veranlagungsverfügung nur für abgabepflichtige Waren aus.
 
+97
+
+Eingefügt durch Ziff. I der V vom 27. Juni 2012 (AS 2012 3837). Fassung gemäss Ziff. I
+der V vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4917).
+
+47
+
+631.01
+
+Zollordnung im Allgemeinen
+
 5. Abschnitt: Periodische Sammelanmeldung
-…71
+…98
 
 Art. 116
 
 Bewilligung
 
-(Art. 42 Abs. 1 Bst. c ZG)72
+(Art. 42 Abs. 1 Bst. c ZG)99
 
-1 Die Zollverwaltung kann im Regionalverkehr für Ladungen einheitlicher Waren-
+1 Die EZV kann im Regionalverkehr für Ladungen einheitlicher Warengattungen
 
-gattungen wie Asphalt, Kies, Mörtel, Sägemehl, Stammholz und Tonerde auf
-schriftliches Gesuch hin die periodische Sammelanmeldung bewilligen, wenn:
+wie Asphalt, Kies, Mörtel, Sägemehl, Stammholz und Tonerde auf schriftliches
+Gesuch hin die periodische Sammelanmeldung bewilligen, wenn:
 a.
 
 die Ein- oder Ausfuhr regelmässig und über die gleiche Zollstelle erfolgt;
@@ -3342,7 +3570,7 @@ es die betrieblichen Verhältnisse der Zollstelle erlauben.
 
 1bis Sie entscheidet spätestens 30 Tage nach Erhalt der vollständigen Unterlagen über
 
-die Bewilligung.73
+die Bewilligung.100
 2 Sie bezeichnet in der Bewilligung die Waren, auf welche die periodische Sammel-
 
 anmeldung anwendbar ist.
@@ -3356,39 +3584,18 @@ b.
 
 für die Zollkontingente bestehen.
 
-4 Die Bewilligungsinhaberin oder der Bewilligungsinhaber muss der Zollverwaltung
+4 Die Bewilligungsinhaberin oder der Bewilligungsinhaber muss der EZV für die
 
-für die voraussichtlich je Abrechnungsperiode geschuldeten Abgaben eine Sicherheit leisten.
-
-71
-
-72
-
-73
-
-Referenz aufgehoben durch Ziff. I 6 der V vom 6. Juni 2014 über die Ordnungsfristen
-im Zuständigkeitsbereich der Eidgenössischen Zollverwaltung, mit Wirkung seit
-1. Sept. 2014 (AS 2014 2051).
-Eingefügt durch Ziff. I 6 der V vom 6. Juni 2014 über die Ordnungsfristen im
-Zuständigkeitsbereich der Eidgenössischen Zollverwaltung, in Kraft seit 1. Sept. 2014
-(AS 2014 2051).
-Eingefügt durch Ziff. I 6 der V vom 6. Juni 2014 über die Ordnungsfristen im
-Zuständigkeitsbereich der Eidgenössischen Zollverwaltung, in Kraft seit 1. Sept. 2014
-(AS 2014 2051).
-
-45
-
-631.01
-
-Zollordnung im Allgemeinen
-
+voraussichtlich je Abrechnungsperiode geschuldeten Abgaben eine Sicherheit leisten.
 Art. 117
 
 Entzug der Bewilligung
 (Art. 42 Abs. 1 Bst. c ZG)
 
-Die Zollverwaltung entzieht die Bewilligung, wenn die Bewilligungsinhaberin oder
-der Bewilligungsinhaber:
+Die EZV entzieht die Bewilligung, wenn die Bewilligungsinhaberin oder der Bewilligungsinhaber:
+
+98
+
 a.
 
 die Voraussetzungen für die Erteilung der Bewilligung nicht mehr erfüllt;
@@ -3401,7 +3608,24 @@ oder
 c.
 
 wiederholt Widerhandlungen gegen Bundesrecht begeht, soweit dessen
-Vollzug der Zollverwaltung obliegt.
+Vollzug der EZV obliegt.
+
+Referenz aufgehoben durch Ziff. I 6 der V vom 6. Juni 2014 über die Ordnungsfristen
+im Zuständigkeitsbereich der Eidgenössischen Zollverwaltung, mit Wirkung seit
+1. Sept. 2014 (AS 2014 2051).
+99
+Eingefügt durch Ziff. I 6 der V vom 6. Juni 2014 über die Ordnungsfristen im
+Zuständigkeitsbereich der Eidgenössischen Zollverwaltung, in Kraft seit 1. Sept. 2014
+(AS 2014 2051).
+100 Eingefügt durch Ziff. I 6 der V vom 6. Juni 2014 über die Ordnungsfristen im
+Zuständigkeitsbereich der Eidgenössischen Zollverwaltung, in Kraft seit 1. Sept. 2014
+(AS 2014 2051).
+
+48
+
+631.01
+
+Zollverordnung
 
 6. Abschnitt: Grenzzonenverkehr
 Art. 118
@@ -3429,9 +3653,9 @@ der einzelnen Kulturen.
 3 Der Ertragsausweis ist nur für das laufende Jahr und für die darin angegebenen
 
 Erzeugnisse und Mengen gültig.
-4 Die bewirtschaftende Person muss jede Einfuhr von Waren in der von der Zoll-
+4 Die bewirtschaftende Person muss jede Einfuhr von Waren in der von der EZV
 
-verwaltung vorgeschriebenen Form anmelden.74
+vorgeschriebenen Form anmelden.101
 Art. 119
 
 Landwirtschaftliche Produktionsmittel
@@ -3446,29 +3670,28 @@ Verwendung angemeldet werden.
 3 Die Zollstelle kann Verfahrenserleichterungen vorsehen und auf die Sicherstellung
 
 der Abgaben verzichten.
-
-74
-
-46
-
-Eingefügt durch Ziff. I der V vom 22. April 2009, in Kraft seit 1. Juni 2009
-(AS 2009 1661).
-
-631.01
-
-Zollverordnung
-
 Art. 120
 
 Von der Zollgrenze durchschnittene Grundstücke
 (Art. 43 Abs. 4 ZG)
 
-1 Die Zollverwaltung kann die Zollüberwachung der Bewirtschaftung von Grundstü-
+1 Die EZV kann die Zollüberwachung der Bewirtschaftung von Grundstücken, die
 
-cken, die von der Zollgrenze durchschnitten werden, erleichtern.
+von der Zollgrenze durchschnitten werden, erleichtern.
 2 Landwirtschaftliche Produktionsmittel zur Bewirtschaftung von Grundstücken, die
 
 von der Zollgrenze durchschnitten werden, können formlos aus- und wiedereingeführt werden.
+
+101
+
+Eingefügt durch Ziff. I der V vom 22. April 2009, in Kraft seit 1. Juni 2009
+(AS 2009 1661).
+
+49
+
+631.01
+
+Zollordnung im Allgemeinen
 
 7. Abschnitt: Eisenbahnverkehr
 Art. 121
@@ -3483,29 +3706,29 @@ Art. 122
 Unentgeltliche Beförderung
 (Art. 44 Abs. 1 ZG)
 
-Die Eisenbahnverkehrsunternehmen müssen das Personal der Zollverwaltung, das in
-Zügen seine Aufgaben vollzieht, unentgeltlich befördern.
+Die Eisenbahnverkehrsunternehmen müssen das Personal der EZV, das in Zügen
+seine Aufgaben vollzieht, unentgeltlich befördern.
 Art. 123
 
 Meldepflicht
 (Art. 44 Abs. 1 ZG)
 
-1 Die Infrastrukturbetreiberin muss der Zollverwaltung den voraussichtlichen Fahr-
+1 Die Infrastrukturbetreiberin muss der EZV den voraussichtlichen Fahrplan des
 
-plan des grenzüberschreitenden Güterverkehrs zur Kenntnis bringen.
-2 Sie muss der Zollverwaltung die tatsächlichen Fahrten des grenzüberschreitenden
+grenzüberschreitenden Güterverkehrs zur Kenntnis bringen.
+2 Sie muss der EZV die tatsächlichen Fahrten des grenzüberschreitenden Güter- und
 
-Güter- und Personenverkehrs im Voraus melden.
-3 Die Zollverwaltung vereinbart mit der Infrastrukturbetreiberin Form, Inhalt und
+Personenverkehrs im Voraus melden.
+3 Die EZV vereinbart mit der Infrastrukturbetreiberin Form, Inhalt und Zeitpunkt der
 
-Zeitpunkt der Meldungen.
+Meldungen.
 Art. 124
 
 Mitwirkungspflicht
 (Art. 44 Abs. 1 ZG)
 
 Das für die Eisenbahnverkehrsunternehmen tätige Personal muss das Personal der
-Zollverwaltung in der von diesem verlangten Weise beim Aufgabenvollzug unterstützen.
+EZV in der von diesem verlangten Weise beim Aufgabenvollzug unterstützen.
 Art. 125
 
 Summarische Anmeldung durch Eisenbahnverkehrsunternehmen im
@@ -3516,22 +3739,22 @@ Güterverkehr
 
 aus dem Zollgebiet verbracht werden, summarisch auf dem elektronischen System
 der Infrastrukturbetreiberin anmelden.
-
-47
-
-631.01
-
-Zollordnung im Allgemeinen
-
 2 Es muss die Daten unentgeltlich in der von der Infrastrukturbetreiberin publizierten
 
 Form (Netzzugangsbedingungen) übermitteln.
 3 Die Infrastrukturbetreiberin muss die summarische Anmeldung in der festgelegten
 
-Form umgehend an die Zollverwaltung weiterleiten.
+Form umgehend an die EZV weiterleiten.
 4 Eisenbahnverkehrsunternehmen, die Strecken mit Schmalspur benützen, sind von
 
 der summarischen Anmeldung befreit.
+
+50
+
+631.01
+
+Zollverordnung
+
 Art. 126
 
 Transitverfahren für aufgegebenes Reisegepäck
@@ -3552,8 +3775,8 @@ Art. 128
 Unentgeltliche Beförderung
 (Art. 44 Abs. 1 ZG)
 
-Die Tram- und Busunternehmen müssen das Personal der Zollverwaltung, das in
-Trams und Bussen seine Aufgaben vollzieht, unentgeltlich befördern.
+Die Tram- und Busunternehmen müssen das Personal der EZV, das in Trams und
+Bussen seine Aufgaben vollzieht, unentgeltlich befördern.
 Art. 129
 
 Meldung von nicht regelmässigen Fahrten des Personenverkehrs
@@ -3561,14 +3784,14 @@ Meldung von nicht regelmässigen Fahrten des Personenverkehrs
 
 1 Im grenzüberschreitenden Personenverkehr muss das Tram- oder Busunternehmen
 
-der Zollverwaltung die nicht regelmässigen Fahrten spätestens am Tag vor der
-Durchführung der Fahrt melden.
-2 Die Zollverwaltung vereinbart mit dem Tram- oder Busunternehmen die Form und
+der EZV die nicht regelmässigen Fahrten spätestens am Tag vor der Durchführung
+der Fahrt melden.
+2 Die EZV vereinbart mit dem Tram- oder Busunternehmen die Form und den Inhalt
 
-den Inhalt der Meldung.
-3 Das Tram- oder Busunternehmen muss der Zollverwaltung umgehend melden,
+der Meldung.
+3 Das Tram- oder Busunternehmen muss der EZV umgehend melden, wenn eine
 
-wenn eine gemeldete Fahrt nicht durchgeführt wird.
+gemeldete Fahrt nicht durchgeführt wird.
 
 9. Abschnitt: Schiffsverkehr
 Art. 130
@@ -3578,36 +3801,37 @@ Geltungsbereich
 
 Dieser Abschnitt gilt für alle Schiffe, die zu Wasser aus dem Zollausland kommen
 oder ins Zollausland fahren.
-48
-
-631.01
-
-Zollverordnung
-
 Art. 131
 
 Unentgeltliche Beförderung
 (Art. 44 Abs. 1 ZG)
 
-Die Schifffahrtsunternehmen müssen das Personal der Zollverwaltung, das in Schiffen seine Aufgaben vollzieht, unentgeltlich befördern.
+Die Schifffahrtsunternehmen müssen das Personal der EZV, das in Schiffen seine
+Aufgaben vollzieht, unentgeltlich befördern.
+
+51
+
+631.01
 Art. 132
+
+Zollordnung im Allgemeinen
 
 Meldung von nicht regelmässigen Fahrten des Personenverkehrs
 (Art. 44 Abs. 1 ZG)
 
-1 Das Schifffahrtsunternehmen muss der Zollverwaltung die nicht regelmässigen
+1 Das Schifffahrtsunternehmen muss der EZV die nicht regelmässigen Fahrten im
 
-Fahrten im grenzüberschreitenden Personenverkehr spätestens am Tag vor der
-Durchführung der Fahrt melden.
+grenzüberschreitenden Personenverkehr spätestens am Tag vor der Durchführung
+der Fahrt melden.
 2 Als grenzüberschreitend gilt jeder Personenverkehr, bei dem das Schiff im Zoll-
 
 ausland anlegt.
-3 Das Schifffahrtsunternehmen muss der Zollverwaltung umgehend melden, wenn
+3 Das Schifffahrtsunternehmen muss der EZV umgehend melden, wenn eine gemel-
 
-eine gemeldete Fahrt nicht durchgeführt wird.
-4 Die Zollverwaltung vereinbart mit dem Schifffahrtsunternehmen die Form und den
+dete Fahrt nicht durchgeführt wird.
+4 Die EZV vereinbart mit dem Schifffahrtsunternehmen die Form und den Inhalt der
 
-Inhalt der Meldung.
+Meldung.
 Art. 133
 
 Landung und Löschung ausserhalb von Schiffszolllandestellen
@@ -3631,7 +3855,8 @@ Art. 134
 Mitwirkungspflicht
 (Art. 44 Abs. 1 ZG)
 
-Das auf Schiffen tätige Personal muss das Personal der Zollverwaltung beim Aufgabenvollzug in der von diesem verlangten Weise unterstützen.
+Das auf Schiffen tätige Personal muss das Personal der EZV beim Aufgabenvollzug
+in der von diesem verlangten Weise unterstützen.
 Art. 135
 
 Ausnahmen von der Gestellungs- und Anmeldepflicht
@@ -3639,13 +3864,6 @@ Ausnahmen von der Gestellungs- und Anmeldepflicht
 
 Von der Gestellungs- und Anmeldepflicht sind zollfreie Waren nach Artikel 11
 ausgenommen.
-
-49
-
-631.01
-
-Zollordnung im Allgemeinen
-
 Art. 136
 
 Meldung an die Revierzentrale bei Rheinschifffahrt
@@ -3659,6 +3877,12 @@ Rheinschifffahrtsdirektion Basel melden.
 
 ein- und ausgefahrenen Güterschiffe übergeben.
 3 Die Meldung muss namentlich folgende Angaben enthalten:
+
+52
+
+631.01
+
+Zollverordnung
 
 a.
 
@@ -3711,19 +3935,13 @@ Zollüberwachung und Zollprüfung
 sen der Zollüberwachung und der Zollprüfung Rechnung zu tragen.
 2 Projekte, die das Zollveranlagungsverfahren und die Zollgrenze berühren, sind
 
-vorgängig der Zollverwaltung zur Genehmigung zu unterbreiten.
+vorgängig der EZV zur Genehmigung zu unterbreiten.
 Art. 140
 
 Pflichten der Flugplatzhalterin oder des Flugplatzhalters
 (Art. 44 Abs. 1 und 2 ZG)
 
 1 Die Flugplatzhalterin oder der Flugplatzhalter muss namentlich dafür sorgen, dass:
-
-50
-
-631.01
-
-Zollverordnung
 
 a.
 
@@ -3737,16 +3955,23 @@ c.
 
 alle beteiligten Personen ausreichend informiert werden.
 
-2 Die Zollverwaltung legt für jeden Zollflugplatz die Pflichten fest, die sich aus
+2 Die EZV legt für jeden Zollflugplatz die Pflichten fest, die sich aus Absatz 1
 
-Absatz 1 ergeben.
+ergeben.
+
+53
+
+631.01
+
+Zollordnung im Allgemeinen
+
 Art. 141
 
 Mitwirkungspflicht
 (Art. 44 Abs. 1 ZG)
 
-Das auf Zollflugplätzen tätige Personal muss das Personal der Zollverwaltung in der
-von diesem verlangten Weise beim Aufgabenvollzug unterstützen.
+Das auf Zollflugplätzen tätige Personal muss das Personal der EZV in der von
+diesem verlangten Weise beim Aufgabenvollzug unterstützen.
 Art. 142
 
 Landung und Abflug
@@ -3755,8 +3980,8 @@ Landung und Abflug
 1 Landung und Abflug dürfen im grenzüberschreitenden Luftverkehr nur auf Zoll-
 
 flugplätzen erfolgen. Flüge in ein oder aus einem Zollausschlussgebiet gelten als
-grenzüberschreitende Flüge. Die Zollverwaltung kann Landungen und Abflüge auch
-ausserhalb von Zollflugplätzen bewilligen. Sie legt in der Bewilligung die Bedingungen fest.75
+grenzüberschreitende Flüge. Die EZV kann Landungen und Abflüge auch ausserhalb von Zollflugplätzen bewilligen. Sie legt in der Bewilligung die Bedingungen
+fest.102
 2 Muss ein Luftfahrzeug auf einem Flugplatz landen, der kein Zollflugplatz ist, so
 
 muss die Flugplatzleitung oder in deren Abwesenheit die Kommandantin oder der
@@ -3776,9 +4001,6 @@ Gestellen und Anmelden
 1 Luftfahrzeuge und mitgeführte Waren müssen weder gestellt noch angemeldet
 
 werden, wenn sie:
-
-75
-
 a.
 
 das Zollgebiet ohne Zwischenlandung überfliegen; oder
@@ -3788,39 +4010,45 @@ b.
 ohne Landung im Zollausland von einem inländischen Flugplatz zu diesem
 zurück oder nach einem anderen inländischen Flugplatz verkehren.
 
-Fassung gemäss Anhang Ziff. 2 der Aussenlandeverordnung vom 14. Mai 2014, in Kraft
-seit 1. Sept. 2014 (AS 2014 1339).
-
-51
-
-631.01
-
-Zollordnung im Allgemeinen
-
 2 In
 
 Luftfahrzeugen mitgeführte Waren müssen gestellt, aber nicht angemeldet
 werden, wenn sie nach einer einzigen Landung des Luftfahrzeugs das Zollgebiet
-unverändert wieder verlassen.76
+unverändert wieder verlassen.103
+
 Art. 144
 
 Transitverfahren
 (Art. 44 Abs. 1 ZG)
 
 Im Linienluftverkehr kann die Anmeldung zum Transitverfahren im Zollgebiet auf
-Grund des Manifests nach Artikel 111 des Übereinkommens vom 20. Mai 198777
+Grund des Manifests nach Artikel 111 des Übereinkommens vom 20. Mai 1987104
 über ein gemeinsames Versandverfahren erfolgen.
-Art. 145–15078
+102
 
-11. Abschnitt: Passagier- und Warenlisten79
+Fassung gemäss Anhang Ziff. 2 der Aussenlandeverordnung vom 14. Mai 2014, in Kraft
+seit 1. Sept. 2014 (AS 2014 1339).
+103 Fassung gemäss Ziff. I der V vom 27. Juni 2012, in Kraft seit 1. Aug. 2012
+(AS 2012 3837).
+104 SR 0.631.242.04
+
+54
+
+631.01
+
+Zollverordnung
+
+Art. 145–150105
+
+11. Abschnitt: Passagier- und Warenlisten106
 (Art. 44 Abs. 2 ZG)
 
 Art. 151
 1 Für die Überwachung und die Kontrolle des Personen- und Warenverkehrs über
 
 die Zollgrenze, für die Bekämpfung und Verfolgung von Zollwiderhandlungen
-sowie für den Vollzug nichtzollrechtlicher Erlasse des Bundes müssen auf Verlangen der Zollverwaltung zur Verfügung stellen:
-a.80 die Unternehmen, die im Eisenbahnverkehr, im Busverkehr, im Schiffsverkehr sowie im Flugverkehr grenzüberschreitend Personen oder Waren befördern: Passagier- und Warenlisten, soweit diese überhaupt geführt werden;
+sowie für den Vollzug nichtzollrechtlicher Erlasse des Bundes müssen auf Verlangen der EZV zur Verfügung stellen:
+a.107 die Unternehmen, die im Eisenbahnverkehr, im Busverkehr, im Schiffsverkehr sowie im Flugverkehr grenzüberschreitend Personen oder Waren befördern: Passagier- und Warenlisten, soweit diese überhaupt geführt werden;
 b.
 
 die Flugplatzhalterin oder der Flugplatzhalter: Passagier- und Warenlisten,
@@ -3844,32 +4072,7 @@ Angabe des Reisebüros, über das die Beförderung gebucht worden ist.
 3 Die Pflicht, die Passagier- und Warenlisten zur Verfügung zu stellen, endet sechs
 
 Monate nach Durchführung der Beförderung.
-
-76
-77
-78
-79
-80
-
-52
-
-Fassung gemäss Ziff. I der V vom 27. Juni 2012, in Kraft seit 1. Aug. 2012
-(AS 2012 3837).
-SR 0.631.242.04
-Aufgehoben durch Ziff. I der V vom 27. Juni 2012, mit Wirkung seit 1. Aug. 2012
-(AS 2012 3837).
-Fassung gemäss Ziff. I der V vom 27. Juni 2012, in Kraft seit 1. Aug. 2012
-(AS 2012 3837).
-Fassung gemäss Ziff. I der V vom 27. Juni 2012, in Kraft seit 1. Aug. 2012
-(AS 2012 3837).
-
-631.01
-
-Zollverordnung
-
-4 Die Zollverwaltung vernichtet die zur Verfügung gestellten Daten 72 Stunden nach
-
-Erhalt.
+4 Die EZV vernichtet die zur Verfügung gestellten Daten 72 Stunden nach Erhalt.
 
 4. Kapitel: Zollverfahren
 1. Abschnitt: Transitverfahren
@@ -3879,27 +4082,42 @@ Internationaler Transit
 (Art. 49 ZG)
 
 Internationale Transitverfahren, die für die Schweiz auf Grund eines völkerrechtlichen Vertrags gelten, richten sich nach den dort festgelegten Bestimmungen.
+
+105
+
+Aufgehoben durch Ziff. I der V vom 27. Juni 2012, mit Wirkung seit 1. Aug. 2012
+(AS 2012 3837).
+106 Fassung gemäss Ziff. I der V vom 27. Juni 2012, in Kraft seit 1. Aug. 2012
+(AS 2012 3837).
+107 Fassung gemäss Ziff. I der V vom 27. Juni 2012, in Kraft seit 1. Aug. 2012
+(AS 2012 3837).
+
+55
+
+631.01
 Art. 153
+
+Zollordnung im Allgemeinen
 
 Identitätssicherung
 (Art. 49 Abs. 2 ZG)
 
 1 Die Identität der Waren wird durch Verschluss gesichert. Zugelassen sind nur
 
-Verschlüsse, die die Zollverwaltung als zweckdienlich erachtet.
+Verschlüsse, die die EZV als zweckdienlich erachtet.
 2 Die anmeldepflichtige Person muss Art und Anzahl der Verschlüsse in der Zoll-
 
 anmeldung vermerken.
-3 Die Zollverwaltung kann vom Verschluss absehen, wenn die Identität der Waren
+3 Die EZV kann vom Verschluss absehen, wenn die Identität der Waren durch deren
 
-durch deren Beschreibung oder andere geeignete Massnahmen gesichert wird.
+Beschreibung oder andere geeignete Massnahmen gesichert wird.
 Art. 154
 
 Transitfristen
 (Art. 49 Abs. 2 ZG)
 
 1 Die Transitfrist wird auf die für den Transit erforderliche Zeit festgesetzt.
-2 Aus wichtigen Gründen kann die Zollverwaltung die Gültigkeitsfrist verlängern.
+2 Aus wichtigen Gründen kann die EZV die Gültigkeitsfrist verlängern.
 
 Art. 155
 
@@ -3909,10 +4127,9 @@ Abschluss des Transitverfahrens
 1 Der Abschluss des Transitverfahrens muss innerhalb der Gültigkeitsfrist des Tran-
 
 sitdokuments bei der Bestimmungszollstelle beantragt werden.
-2 Stellt die Zollverwaltung Unregelmässigkeiten fest, so verweigert sie den Ab-
+2 Stellt die EZV Unregelmässigkeiten fest, so verweigert sie den Abschluss des
 
-schluss des Transitverfahrens und hält die Sicherheit zurück, bis die mit bedingter
-Zahlungspflicht veranlagten Einfuhrzollabgaben bezahlt sind.
+Transitverfahrens und hält die Sicherheit zurück, bis die mit bedingter Zahlungspflicht veranlagten Einfuhrzollabgaben bezahlt sind.
 
 2. Abschnitt: Zolllagerverfahren
 Art. 156
@@ -3922,36 +4139,70 @@ Lagerhalterin oder Lagerhalter als Einlagererin oder Einlagerer
 
 Lagert die Lagerhalterin oder der Lagerhalter Waren auf eigene Rechnung, so gilt
 sie oder er als Einlagererin oder Einlagerer.
+Art. 157108
 
-53
+Ausfuhrfristen
+(Art. 53 Abs. 3 ZG)
+
+1 Zur definitiven Ausfuhr veranlagte Waren sind innerhalb von sechs Monaten nach
+
+Annahme der Zollanmeldung ins Zollausland zu verbringen.
+2 Kann die Ware nicht innerhalb von sechs Monaten nach Annahme der Zollanmel-
+
+dung ausgeführt werden, so kann die Einlagererin oder der Einlagerer bei der EZV
+beantragen, die Ausfuhrfrist zu verlängern. Die EZV genehmigt das Gesuch, wenn
+die folgenden Voraussetzungen erfüllt sind:
+
+108
+
+56
+
+Fassung gemäss Ziff. I der V vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 4917).
 
 631.01
 
-Zollordnung im Allgemeinen
+Zollverordnung
 
-Art. 157
+a.
 
-Ausfuhrfrist
-(Art. 53 Abs. 3 ZG)
+Die Erwerberin oder der Erwerber der Ware hat ihren oder seinen Sitz oder
+Wohnsitz zum Zeitpunkt des Gesuchs ausserhalb des Zollgebiets.
 
-Zur definitiven Ausfuhr veranlagte Waren sind innerhalb von sechs Monaten nach
-Annahme der Zollanmeldung aus dem Zollgebiet zu verbringen. Die Zollverwaltung
-kann diese Frist verlängern, namentlich wenn die Erwerberin oder der Erwerber der
-Ware eine Person mit Sitz oder Wohnsitz ausserhalb des Zollgebiets ist und die ins
-offene Zolllager übergeführte Ware zur Verbringung ins Zollausland bestimmt ist.
+b.
+
+Die Ware kann aus zureichenden Gründen wie Verzögerungen in der Logistikkette, einem nicht zustandegekommenen Vertrag oder aus Gründen nach
+Absatz 4 nicht innerhalb von sechs Monaten nach Annahme der Zollanmeldung ausgeführt werden.
+
+3 Die EZV kann die Frist auf Gesuch hin höchstens dreimal um jeweils höchstens
+
+sechs Monate verlängern.
+4 Ist die Einlagererin oder der Einlagerer unverschuldeterweise davon abgehalten
+
+worden, namentlich wegen Konkurs der Endempfängerin oder des Endempfängers
+im Ausland, wegen Naturkatastrophen, wegen Massnahmen zur Durchsetzung
+internationaler Sanktionen oder wegen kriegerischer Ereignisse im Bestimmungsland, die Ware innerhalb der nach Absatz 3 verlängerten Fristen auszuführen, so
+kann sie oder er bei der Oberzolldirektion beantragen, die Ausfuhrfrist zu verlängern.
+5 Gesuche um Verlängerung der Ausfuhrfristen sind vor Fristablauf schriftlich bei
+
+der dafür zuständigen Zollstelle einzureichen. Sie sind zu begründen und mit den
+entsprechenden Beweismitteln zu versehen.
+6 Werden die Waren nicht innerhalb der Ausfuhrfristen ins Zollausland verbracht, so
+
+wird das Ausfuhrverfahren widerrufen.
 Art. 158
 
 Bewilligung für offene Zolllager
 (Art. 54 Abs. 2 ZG)
 
-Der ordnungsgemässe Betrieb ist namentlich nicht gewährt, wenn die Gesuchstellerin oder der Gesuchsteller eine schwere Widerhandlung oder wiederholt Widerhandlungen gegen Bundesrecht begangen hat, soweit dessen Vollzug der Zollverwaltung obliegt.
+Der ordnungsgemässe Betrieb ist namentlich nicht gewährt, wenn die Gesuchstellerin oder der Gesuchsteller eine schwere Widerhandlung oder wiederholt Widerhandlungen gegen Bundesrecht begangen hat, soweit dessen Vollzug der EZV
+obliegt.
 Art. 159
 
 Entzug der Bewilligung
 (Art. 54 ZG)
 
-Die Zollverwaltung entzieht die Bewilligung, wenn die Lagerhalterin oder der
-Lagerhalter:
+Die EZV entzieht die Bewilligung, wenn die Lagerhalterin oder der Lagerhalter:
 a.
 
 die Voraussetzungen nach Artikel 54 Absatz 2 ZG nicht mehr erfüllt;
@@ -3964,7 +4215,7 @@ oder
 c.
 
 wiederholt Widerhandlungen gegen Bundesrecht begeht, soweit dessen
-Vollzug der Zollverwaltung obliegt.
+Vollzug der EZV obliegt.
 
 Art. 160
 
@@ -3974,6 +4225,12 @@ Zulässige Bearbeitungen
 1 Zulässig sind Bearbeitungen, die der Erhaltung der Ware während ihrer Lagerung
 
 dienen, sowie das Besichtigen, Untersuchen, Umpacken, Teilen, Sortieren, Entfernen der äusseren Verpackung und Entnehmen von Mustern und Proben.
+57
+
+631.01
+
+Zollordnung im Allgemeinen
+
 2 Die Oberzolldirektion kann in begründeten Fällen weitergehende Bearbeitungen
 
 im Sinne von Artikel 40 Buchstabe b bewilligen.
@@ -3992,38 +4249,54 @@ b.
 
 zu einer Abgabenschmälerung oder zu einer Umgehung der nichtzollrechtlichen Erlasse des Bundes führen können.
 
-2 Die Zollverwaltung kann die Bearbeitung von Waren, welche die ordnungsge-
+2 Die EZV kann die Bearbeitung von Waren, welche die ordnungsgemässe Zollver-
 
-mässe Zollveranlagung im In- und Ausland gefährden könnte, verbieten.
-
-54
-
-631.01
-
-Zollverordnung
+anlagung im In- und Ausland gefährden könnte, verbieten.
 
 3. Abschnitt: Verfahren der vorübergehenden Verwendung
-Art. 162
+Art. 162109
 
 Verfahrensbestimmungen
 (Art. 58 Abs. 1 ZG)
 
-1 Die anmeldepflichtige Person muss den Verwendungszweck der Ware in der Zoll-
+1 Die anmeldepflichtige Person muss den Verwendungszweck der Ware und deren
 
-anmeldung vermerken.
-2 Das Verfahren der vorübergehenden Verwendung gilt für einen Grenzübertritt mit
+Verwenderin oder Verwender bei der Zollanmeldung angeben.
+2 Ändert der Verwendungszweck oder die Verwenderin oder der Verwender, oder
 
-anschliessender Wiedereinfuhr oder Wiederausfuhr der Ware. Die Zollverwaltung
-kann für bestimmte Waren wiederholte Grenzübertritte bewilligen.
+wird das Eigentum der Ware übertragen, so muss die anmeldepflichtige Person eine
+neue Zollanmeldung einreichen. Sie muss allfällige weitere anmeldepflichtigen
+Personen auf ihre Pflichten als anmeldepflichtige Person hinweisen.
+3 Die neue Zollanmeldung nach Absatz 2 ist vor der Änderung des Verwendungs-
+
+zwecks, der Verwenderin oder des Verwenders oder der Eigentumsübertragung
+einzureichen. Die EZV kann die Zollanmeldung namentlich bei Waren zum ungewissen Verkauf zu einem späteren Zeitpunkt vorsehen.
+4 Wird keine neue Zollanmeldung nach Absatz 2 eingereicht, so entsteht die Zoll-
+
+schuld im Zeitpunkt, in dem die neue Zollanmeldung hätte eingereicht werden
+müssen.
+5 Das Verfahren der vorübergehenden Verwendung gilt für einen Grenzübertritt mit
+
+anschliessender Wiedereinfuhr oder Wiederausfuhr der Ware. Die EZV kann für
+bestimmte Waren wiederholte Grenzübertritte bewilligen.
 Art. 163
 
 Identitätssicherung
 (Art. 58 Abs. 2 Bst. b ZG)
 
-1 Die Zollverwaltung entscheidet über die geeigneten Massnahmen zur Identitätssi-
-
-cherung.
+1 Die EZV entscheidet über die geeigneten Massnahmen zur Identitätssicherung.
 2 Die Identitätssicherung muss in der Zollanmeldung vermerkt werden.
+
+109
+
+58
+
+Fassung gemäss Ziff. I der V vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 4917).
+
+631.01
+
+Zollverordnung
 
 Art. 164
 
@@ -4033,14 +4306,14 @@ Bewilligung für Beförderungsmittel
 1 Die Bewilligung zur vorübergehenden Verwendung eines ausländischen Beförde-
 
 rungsmittels zu gewerblichen Zwecken im Zollgebiet nach Artikel 34 muss vor der
-ersten Einfuhr bei der Zollverwaltung beantragt werden.
+ersten Einfuhr bei der EZV beantragt werden.
 2 Die Bewilligung zur vorübergehenden Verwendung eines ausländischen Beförde-
 
 rungsmittels zum eigenen Gebrauch im Zollgebiet nach Artikel 35 muss bei der
-ersten Einfuhr oder beim Erwerb im Inland bei der Zollverwaltung beantragt werden.
-3 Die Zollverwaltung kann Bewilligungen nach Artikel 35 Absätze 1 und 2 Buch-
+ersten Einfuhr oder beim Erwerb im Inland bei der EZV beantragt werden.
+3 Die EZV kann Bewilligungen nach Artikel 35 Absätze 1 und 2 Buchstabe a erneu-
 
-stabe a erneuern.
+ern.
 
 4. Abschnitt: Verfahren der aktiven Veredelung
 Art. 165
@@ -4065,17 +4338,10 @@ Gewähr für den ordnungsgemässen Ablauf des Verfahrens bieten.
 2 Nehmen an derselben Ware mehrere Personen Veredelungen vor, so kann die
 
 Bewilligung auch an Personengemeinschaften erteilt werden.
-
-55
-
-631.01
-
-Zollordnung im Allgemeinen
-
 3 Die Bewilligung wird auf Gesuch hin von der Oberzolldirektion oder durch sie
 
 ermächtigte Zollstellen spätestens 30 Tage nach Erhalt der vollständigen Unterlagen
-erteilt.81
+erteilt.110
 4 Die Oberzolldirektion unterbreitet ein Gesuch um Erteilung einer Bewilligung den
 
 betroffenen Organisationen und Bundesstellen zur Stellungnahme, wenn es für die
@@ -4087,6 +4353,9 @@ Inhalt der Bewilligung
 (Art. 59 Abs. 2 ZG)
 
 Die Bewilligung der Oberzolldirektion enthält namentlich folgende Angaben:
+
+110
+
 a.
 
 anzuwendendes Verfahren für die aktive Veredelung;
@@ -4099,7 +4368,16 @@ c.
 
 zuständige überwachende Stelle;
 
+Fassung gemäss Ziff. I 6 der V vom 6. Juni 2014 über die Ordnungsfristen im
+Zuständigkeitsbereich der Eidgenössischen Zollverwaltung, in Kraft seit 1. Sept. 2014
+(AS 2014 2051).
+
+59
+
+631.01
 d.
+
+Zollordnung im Allgemeinen
 
 Bezeichnung, zolltarifarische Einreihung und gegebenenfalls Menge der
 Ware, die zur Veredelung ins Zollgebiet verbracht wird;
@@ -4140,21 +4418,7 @@ Abschluss des Verfahrens der aktiven Veredelung
 
 1 Das Verfahren der aktiven Veredelung gilt als ordnungsgemäss abgeschlossen und
 
-die Zollermässigung oder die Zollbefreiung wird definitiv gewährt, wenn die Bewil-
-
-81
-
-56
-
-Fassung gemäss Ziff. I 6 der V vom 6. Juni 2014 über die Ordnungsfristen im
-Zuständigkeitsbereich der Eidgenössischen Zollverwaltung, in Kraft seit 1. Sept. 2014
-(AS 2014 2051).
-
-631.01
-
-Zollverordnung
-
-ligungsinhaberin oder der Bewilligungsinhaber die in der Bewilligung festgehaltenen Auflagen eingehalten hat.
+die Zollermässigung oder die Zollbefreiung wird definitiv gewährt, wenn die Bewilligungsinhaberin oder der Bewilligungsinhaber die in der Bewilligung festgehaltenen Auflagen eingehalten hat.
 2 Die
 
 Bewilligungsinhaberin oder der Bewilligungsinhaber muss bei der in der
@@ -4182,12 +4446,19 @@ Abfälle und Nebenprodukte
 1 Abfälle oder Nebenprodukte, die im Veredelungsprozess anfallen und im Zoll-
 
 gebiet verbleiben, müssen beim Abschluss des Verfahrens der aktiven Veredelung
+
+60
+
+631.01
+
+Zollverordnung
+
 bei der überwachenden Stelle zur Überführung in den zollrechtlich freien Verkehr
 angemeldet werden.
 2 Die Erhebung der Zollabgaben für die Abfälle und Nebenprodukte richtet sich
 
 nach der zolltarifarischen Einreihung der zur Veredelung ins Zollgebiet verbrachten
-Ware. Die Zollverwaltung kann Zollermässigung oder Zollbefreiung gewähren.
+Ware. Die EZV kann Zollermässigung oder Zollbefreiung gewähren.
 Art. 170
 
 Besonderes Verfahren für landwirtschaftliche Erzeugnisse
@@ -4215,22 +4486,20 @@ ihren Sitz oder Wohnsitz im Zollgebiet haben; und
 b.
 
 Gewähr für den ordnungsgemässen Ablauf des Verfahrens bieten.
-57
-
-631.01
-
-Zollordnung im Allgemeinen
 
 2 Die Bewilligung wird auf Gesuch hin von der Oberzolldirektion oder durch sie
 
 ermächtigte Zollstellen spätestens 30 Tage nach Erhalt der vollständigen Unterlagen
-erteilt.82
+erteilt.111
 Art. 172
 
 Inhalt der Bewilligung
 (Art. 60 Abs. 2 ZG)
 
 Die Bewilligung der Oberzolldirektion enthält namentlich folgende Angaben:
+
+111
+
 a.
 
 anzuwendendes Verfahren für die passive Veredelung;
@@ -4255,6 +4524,15 @@ Beschreibung der Veredelung;
 f.
 
 Ausmass der Zollermässigung oder die Zollbefreiung;
+Fassung gemäss Ziff. I 6 der V vom 6. Juni 2014 über die Ordnungsfristen im
+Zuständigkeitsbereich der Eidgenössischen Zollverwaltung, in Kraft seit 1. Sept. 2014
+(AS 2014 2051).
+
+61
+
+631.01
+
+Zollordnung im Allgemeinen
 
 g.
 
@@ -4279,11 +4557,6 @@ Bewilligungsinhaberin oder der Bewilligungsinhaber die in der Bewilligung festge
 
 Bewilligungsinhaberin oder der Bewilligungsinhaber muss bei der in der
 Bewilligung bezeichneten überwachenden Stelle:
-
-82
-
-58
-
 a.
 
 innerhalb der vorgeschriebenen Frist das Gesuch um definitive Zollermässigung oder um Zollbefreiung einreichen;
@@ -4293,24 +4566,41 @@ b.
 in der vorgeschriebenen Art nachweisen, dass die zur passiven Veredelung
 ausgeführten Waren oder die im Äquivalenzverkehr verwendeten ausländischen Waren innerhalb der vorgeschriebenen Frist als Veredelungserzeugnisse wieder ins Zollgebiet verbracht worden sind; und
 
-Fassung gemäss Ziff. I 6 der V vom 6. Juni 2014 über die Ordnungsfristen im
-Zuständigkeitsbereich der Eidgenössischen Zollverwaltung, in Kraft seit 1. Sept. 2014
-(AS 2014 2051).
-
-631.01
-
-Zollverordnung
-
 c.
 
 die Menge der veredelten Waren und der angefallenen Abfälle oder Nebenprodukte unter Vorlage von Rezepturen, Fabrikationsrapporten und ähnlichen Dokumenten nachweisen.
 
 3 Das EFD kann Verfahrenserleichterungen vorsehen.
 
-6. Abschnitt: Ausfuhrverfahren
-(Art. 61 Abs. 4 ZG)
+6. Abschnitt: Ausfuhrverfahren112
+Art. 173a113
+
+Sitz oder Wohnsitz der Erwerberinnen und Erwerber
+bei Einlagerungen in offenen Zolllagern oder Zollfreilagern
+(Art. 53 Abs. 3, 61 Abs. 1, 62 Abs. 2 und 65 Abs. 2 ZG)
+
+Waren können nur zur Ausfuhr veranlagt und anschliessend in einem offenen Zolllager oder in einem Zollfreilager eingelagert werden, wenn die Erwerberin oder der
+Erwerber der Ware ihren oder seinen Sitz oder Wohnsitz ausserhalb des Zollgebiets
+hat.
+
+112
+
+Fassung gemäss Ziff. I der V vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 4917).
+113 Eingefügt durch Ziff. I der V vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 4917).
+
+62
+
+631.01
+
+Zollverordnung
 
 Art. 174
+
+Nicht ordnungsgemässer Abschluss des Ausfuhrverfahrens
+(Art. 61 Abs. 4 ZG)114
+
 Wird das Ausfuhrverfahren nicht ordnungsgemäss abgeschlossen, so muss die
 anmeldepflichtige Person die Veranlagungsverfügung unverzüglich der Zollstelle
 zurückgeben, die die ausgeführte Ware veranlagt hat.
@@ -4326,9 +4616,9 @@ Bauliche Massnahmen
 sind durch bauliche Massnahmen vom übrigen Zollgebiet so zu
 trennen, dass keine Waren der Zollüberwachung entzogen werden können.
 
-2 Die Zollverwaltung legt die Art der baulichen Massnahmen in der Bewilligung für
+2 Die EZV legt die Art der baulichen Massnahmen in der Bewilligung für den Be-
 
-den Betrieb des Zollfreilagers fest.
+trieb des Zollfreilagers fest.
 Art. 176
 
 Lagerhalterin oder Lagerhalter als Einlagererin oder Einlagerer
@@ -4341,23 +4631,20 @@ Art. 177
 Bewilligung für Zollfreilager
 (Art. 64 Abs. 2 ZG)
 
-Der ordnungsgemässe Betrieb ist namentlich nicht gewährt, wenn die Gesuchstellerin oder der Gesuchsteller eine schwere Widerhandlung oder wiederholt Widerhandlungen gegen Bundesrecht begangen hat, soweit dessen Vollzug der Zollverwaltung obliegt.
+Der ordnungsgemässe Betrieb ist namentlich nicht gewährt, wenn die Gesuchstellerin oder der Gesuchsteller eine schwere Widerhandlung oder wiederholt Widerhandlungen gegen Bundesrecht begangen hat, soweit dessen Vollzug der EZV
+obliegt.
 Art. 178
 
 Entzug der Bewilligung
 (Art. 64 Abs. 1 ZG)
 
-Die Zollverwaltung entzieht die Bewilligung, wenn die Lagerhalterin oder der
-Lagerhalter:
+Die EZV entzieht die Bewilligung, wenn die Lagerhalterin oder der Lagerhalter:
+
+114
+
 a.
 
 die Voraussetzungen nach Artikel 64 Absatz 2 ZG nicht mehr erfüllt;
-
-59
-
-631.01
-
-Zollordnung im Allgemeinen
 
 b.
 
@@ -4367,18 +4654,35 @@ oder
 c.
 
 wiederholt Widerhandlungen gegen Bundesrecht begeht, soweit dessen
-Vollzug der Zollverwaltung obliegt.
+Vollzug der EZV obliegt.
 
-Art. 179
+Eingefügt durch Ziff. I der V vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 4917).
 
-Ausfuhrfrist
+63
+
+631.01
+
+Zollordnung im Allgemeinen
+
+Art. 178a115
+
+Zollanmeldung für sensible Waren
+(Art. 65 Abs. 1 ZG)
+
+1 Die anmeldepflichtige Person muss sensible Waren bei der Einlagerung ins Zoll-
+
+freilager elektronisch anmelden. Wurde die Ware vor der Einlagerung zur Ausfuhr
+veranlagt, so ist eine zusätzliche Anmeldung zur Einlagerung nicht erforderlich.
+2 Die Zollanmeldung muss die Angaben nach Artikel 184 Absatz 1 Buchstaben a–f
+
+sowie Name und Adresse der Einlagererin oder des Einlagerers enthalten.
+Art. 179116
+
+Ausfuhrfristen
 (Art. 65 Abs. 2 ZG)
 
-Zur definitiven Ausfuhr veranlagte Waren sind innerhalb von sechs Monaten nach
-Annahme der Zollanmeldung aus dem Zollgebiet zu verbringen. Die Zollverwaltung
-kann diese Frist verlängern, namentlich wenn die Erwerberin oder der Erwerber der
-Ware eine Person mit Sitz oder Wohnsitz ausserhalb des Zollgebiets ist und die ins
-Zollfreilager übergeführte Ware zur Verbringung ins Zollausland bestimmt ist.
+Für die Ausfuhrfristen gilt Artikel 157.
 Art. 180
 
 Zulässige Bearbeitungen
@@ -4409,10 +4713,9 @@ b.
 
 zu einer Abgabenschmälerung oder zu einer Umgehung der nichtzollrechtlichen Erlasse des Bundes führen können.
 
-2 Die Zollverwaltung kann die Bearbeitung und Ausbesserung von Waren, welche
+2 Die EZV kann die Bearbeitung und Ausbesserung von Waren, welche die ord-
 
-die ordnungsgemässe Zollveranlagung im In- und Ausland gefährden könnten,
-verbieten.
+nungsgemässe Zollveranlagung im In- und Ausland gefährden könnten, verbieten.
 Art. 182
 
 Pflichten der Lagerhalterin oder des Lagerhalters
@@ -4421,23 +4724,30 @@ Pflichten der Lagerhalterin oder des Lagerhalters
 1 Die Lagerhalterin oder der Lagerhalter muss ein Verzeichnis der Mieterinnen und
 
 Mieter und der Untermieterinnen und Untermieter von Räumlichkeiten im Zollfreilager sowie der Einlagererinnen und Einlagerer führen.
-2 Sie oder er muss zudem für sensible Waren eine Bestandesaufzeichnung führen.
 
-Die sensiblen Waren sind in Anhang 2 aufgeführt.
+115
 
-60
+Eingefügt durch Ziff. I der V vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 4917).
+116 Fassung gemäss Ziff. I der V vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 4917).
+
+64
 
 631.01
 
 Zollverordnung
 
+2 Sie oder er muss zudem für sensible Waren eine Bestandesaufzeichnung führen.
+
+Die sensiblen Waren sind in Anhang 2 aufgeführt.117
 Art. 183
 
 Verzeichnis der Mieterinnen und Mieter, der Untermieterinnen und
-sowie der Einlagererinnen und Einlagerer
-(Art. 66 Abs. 1 ZG)
+Untermieter sowie der Einlagererinnen und Einlagerer
+(Art. 66 Abs. 1 und 2 ZG)118
 
-1 Das Verzeichnis muss namentlich folgende Angaben enthalten:
+1 Das Verzeichnis muss folgende Angaben enthalten:119
 
 a.
 
@@ -4447,11 +4757,14 @@ Untermieterinnen und Untermieter von Räumlichkeiten im Zollfreilager sowie der 
 b.
 
 Zustelldomizil in der Schweiz, sofern sich der Sitz oder Wohnsitz dieser
-Personen im Ausland befindet.
+Personen im Ausland befindet;
 
-2 Auf Verlangen der Zollverwaltung muss die Lagerhalterin oder der Lagerhalter das
+c.120 Name und Adresse der Person, die die Bestandesaufzeichnung führt.
+1bis Es muss elektronisch geführt werden.121
+2 Auf Verlangen muss die Lagerhalterin oder der Lagerhalter der EZV das Ver-
 
-Verzeichnis unverzüglich vorlegen.
+zeichnis unverzüglich in elektronischer Form einreichen. Die EZV bezeichnet den
+Minimalstandard für das Dateiformat.122
 Art. 184
 
 Ordentliche Bestandesaufzeichnungen für sensible Waren
@@ -4468,10 +4781,15 @@ b.
 
 Datum der Einlagerung;
 
-c.
+c.123 Name und Adresse der Eigentümerin oder des Eigentümers der eingelagerten Waren;
 
-Name und Adresse der verfügungs- oder dispositionsberechtigten Person der
-eingelagerten Waren;
+117
+118
+119
+120
+121
+122
+123
 
 d.
 
@@ -4484,6 +4802,25 @@ Warenbezeichnung;
 f.
 
 Angaben, die für den Vollzug nichtzollrechtlicher Erlasse des Bundes notwendig sind;
+Siehe auch die UeB der Änd. vom 18. Nov. 2015 am Schluss dieses Textes.
+Fassung gemäss Ziff. I der V vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 4917).
+Fassung gemäss Ziff. I der V vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 4917).
+Eingefügt durch Ziff. I der V vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 4917).
+Eingefügt durch Ziff. I der V vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 4917).
+Fassung gemäss Ziff. I der V vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 4917).
+Fassung gemäss Ziff. I der V vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 4917).
+
+65
+
+631.01
+
+Zollordnung im Allgemeinen
 
 g.
 
@@ -4503,19 +4840,15 @@ j.
 
 Zeichen, Nummern, Anzahl der Verpackungsstücke;
 
-k.
-
-Rohmasse;
-
+k.124 Rohmasse und Eigenmasse; die EZV kann auf Gesuch hin die Lagerhalterin
+oder den Lagerhalter von der Pflicht entbinden, die Rohmasse oder die
+Eigenmasse zu erfassen;
 l.
 
 vorangegangener Ursprungsnachweis;
 
 m. gegebenenfalls Gemeinschaftscharakter T-2 im Sinne des Übereinkommens
-vom 20. Mai 198783 über ein gemeinsames Versandverfahren;
-
-83
-
+vom 20. Mai 1987125 über ein gemeinsames Versandverfahren;
 n.
 
 Behandlungen, denen die Waren unterzogen werden;
@@ -4524,46 +4857,59 @@ o.
 
 Lagerplatz;
 
-SR 0.631.242.04
-
-61
-
-631.01
 p.
 
-Zollordnung im Allgemeinen
+Datum der Auslagerung;
 
-Datum der Auslagerung.
-
-2 Sie
-
-muss mittels elektronischer Datenverarbeitung (EDV) geführt werden. In
-begründeten Fällen kann die Zollstelle die Bestandesaufzeichnung in Papierform
-zulassen.
-
+q.126 Name und Adresse der ursprünglichen Einlagererin oder des ursprünglichen
+Einlagerers, wenn die Ware innerhalb eines Zollfreilagers von einer anderen
+Einlagererin oder einem anderen Einlagerer zur Lagerung übernommen
+wird.
+2 Sie muss elektronisch geführt werden.127
 3 Aus der Bestandesaufzeichnung muss jederzeit der gegenwärtige Bestand der im
 
-Zollfreilager befindlichen sensiblen Waren ersichtlich sein. Auf Verlangen der
-Zollverwaltung muss die Lagerhalterin oder der Lagerhalter die Bestandesaufzeichnung unverzüglich vorlegen.
+Zollfreilager befindlichen sensiblen Waren ersichtlich sein. Auf Verlangen der EZV
+muss die Lagerhalterin oder der Lagerhalter die Bestandesaufzeichnung unverzüglich vorlegen.
+3bis Auf Verlangen muss die Lagerhalterin oder der Lagerhalter der EZV die Bestandesaufzeichnung einreichen. Die EZV bezeichnet die Form und den Minimalstandard für das Dateiformat.128
 4 Führt die Lagerhalterin oder der Lagerhalter die Bestandesaufzeichnungen nicht
 
 oder nicht ordnungsgemäss oder kann sie oder er die Bestandesaufzeichnung nicht
 unverzüglich vorlegen, so werden die Räumlichkeiten unter Verschluss gelegt und
 weitere Ein- oder Auslagerungen bis zum Vorliegen einer ordnungsgemäss geführten Bestandesaufzeichnung untersagt.
+124
+125
+126
+127
+128
+
+66
+
+Fassung gemäss Ziff. I der V vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 4917).
+SR 0.631.242.04
+Eingefügt durch Ziff. I der V vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 4917).
+Fassung gemäss Ziff. I der V vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 4917).
+Eingefügt durch Ziff. I der V vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 4917).
+
+631.01
+
+Zollverordnung
+
 5 Die Absätze 1–4 gelten auch für Einlagererinnen oder Einlagerer, sofern diesen die
 
 Pflicht Bestandesaufzeichnungen zu führen, obliegt.
-Art. 185
+Art. 185129
 
-Vereinfachte Bestandesaufzeichnungen für sensible Waren
+Bestandesaufzeichnung je Einlagererin oder je Einlagerer
 (Art. 66 Abs. 1 ZG)
 
-1 Für sensible Waren genügt eine vereinfachte Bestandesaufzeichnung, wenn die
-
-Waren nach ihrer Einlagerung innerhalb von sieben Tagen unverändert weitergesandt werden.
-2 Die vereinfachte Bestandesaufzeichnung muss nur die Angaben nach Artikel 184
-
-Absatz 1 Buchstaben a–i enthalten.
+Die Bestandesaufzeichnung für sensible Waren ist je Einlagererin oder je Einlagerer
+zu führen. Werden Waren derselben Einlagererin oder desselben Einlagerers in
+mehreren Räumlichkeiten eingelagert, so kann eine Bestandesaufzeichnung je
+Räumlichkeit geführt werden.
 
 3. Titel: Erhebung der Zollabgaben
 1. Kapitel: Zollschuld
@@ -4576,7 +4922,8 @@ Verzugszinspflicht
 
 a.
 
-bei der Bezahlung über das zentralisierte Abrechnungsverfahren der Zollverwaltung (ZAZ): mit dem Ablauf einer allenfalls eingeräumten Zahlungsfrist;
+bei der Bezahlung über das zentralisierte Abrechnungsverfahren der EZV
+(ZAZ): mit dem Ablauf einer allenfalls eingeräumten Zahlungsfrist;
 
 b.
 
@@ -4596,24 +4943,28 @@ in den übrigen Fällen: ab dem massgebenden Zeitpunkt nach Artikel 69 ZG.
 2 Die Verzugszinspflicht besteht auch während eines Beschwerdeverfahrens und bei
 
 Ratenzahlungen.
-
-62
-
-631.01
-
-Zollverordnung
-
 Art. 187
 
 Ausnahme von der Verzugszinspflicht
 (Art. 74 Abs. 2 ZG)
 
 1 Das EFD regelt, bis zu welchem Betrag kein Verzugszins erhoben wird.
-2 Die Zollverwaltung kann auf Gesuch hin auf die Erhebung des Verzugszinses
+2 Die EZV kann auf Gesuch hin auf die Erhebung des Verzugszinses verzichten,
 
-verzichten, wenn die Zahlung auf Grund der Verhältnisse der Zollschuldnerin oder
-des Zollschuldners zu erheblichen wirtschaftlichen oder sozialen Schwierigkeiten
-führen würde.
+wenn die Zahlung auf Grund der Verhältnisse der Zollschuldnerin oder des Zollschuldners zu erheblichen wirtschaftlichen oder sozialen Schwierigkeiten führen
+würde.
+
+129
+
+Fassung gemäss Ziff. I der V vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 4917).
+
+67
+
+631.01
+
+Zollordnung im Allgemeinen
+
 Art. 188
 
 Vergütungszins
@@ -4642,7 +4993,7 @@ bei der Sicherstellung durch Bürgschaft von bedingt festgesetzten Zollforderung
 
 d.
 
-bei der Rückerstattung von Barhinterlagen, ausgenommen solcher bei provisorischen Veranlagungen von Amtes wegen durch die Zollverwaltung.
+bei der Rückerstattung von Barhinterlagen, ausgenommen solcher bei provisorischen Veranlagungen von Amtes wegen durch die EZV.
 
 2. Kapitel: Sicherstellung von Zollforderungen
 1. Abschnitt: Grundsätze
@@ -4650,33 +5001,26 @@ Art. 189
 
 Massgebendes Recht
 
-Soweit die nachfolgenden Bestimmungen keine abweichenden Vorschriften enthalten, gilt Artikel 49 der Finanzhaushaltverordnung vom 5. April 200684.
+Soweit die nachfolgenden Bestimmungen keine abweichenden Vorschriften enthalten, gilt Artikel 49 der Finanzhaushaltverordnung vom 5. April 2006130.
 Art. 190
 
 Barhinterlage
 (Art. 76 Abs. 1 ZG)
 
 1 Die Barhinterlage erfolgt in der Regel in Schweizerfranken.
-2 Die
+2 Die EZV kann ausländische Währungen als Barhinterlage entgegennehmen. Sie
 
-Zollverwaltung kann ausländische Währungen als Barhinterlage entgegennehmen. Sie legt die Voraussetzungen dafür fest.
-
-84
-
-SR 611.01
-
-63
-
-631.01
-
-Zollordnung im Allgemeinen
-
+legt die Voraussetzungen dafür fest.
 Art. 191
 
 Hinterlegung von Wertpapieren
 (Art. 76 Abs. 1 ZG)
 
-1 Die Zollverwaltung kann folgende Wertpapiere als Sicherheit anerkennen:
+1 Die EZV kann folgende Wertpapiere als Sicherheit anerkennen:
+
+130
+
+68
 
 a.
 
@@ -4689,6 +5033,11 @@ Kassenobligationen von Schweizer Banken;
 c.
 
 an der Schweizer Börse kotierte Obligationen in Schweizerfranken von inländischen Schuldnerinnen und Schuldnern.
+SR 611.01
+
+631.01
+
+Zollverordnung
 
 2 Die Hinterlegung erfolgt bei der Schweizerischen Nationalbank.
 3 Die hinterlegende Person bleibt verpflichtet, die hinterlegten Wertpapiere hinsicht-
@@ -4696,10 +5045,10 @@ an der Schweizer Börse kotierte Obligationen in Schweizerfranken von inländisc
 lich Verfall, Auslosung oder Rückzahlung zu überwachen und alle erforderlichen
 Massnahmen zur Werterhaltung und zur Einkassierung verfallener Beträge zu treffen. Müssen ihr zu diesem Zweck die hinterlegten Wertpapiere herausgegeben
 werden, so ist eine neue Sicherheit zu leisten.
-4 Die Zollverwaltung überprüft periodisch, ob die hinterlegten Wertpapiere noch der
+4 Die EZV überprüft periodisch, ob die hinterlegten Wertpapiere noch der Höhe der
 
-Höhe der erforderlichen Sicherheit entsprechen. Verlieren die hinterlegten Wertpapiere während der Aufbewahrungsfrist an Wert, so setzt sie eine Frist zur Leistung
-einer neuen Sicherheit. Wird keine neue Sicherheit geleistet, so werden die Wertpapiere verwertet.
+erforderlichen Sicherheit entsprechen. Verlieren die hinterlegten Wertpapiere während der Aufbewahrungsfrist an Wert, so setzt sie eine Frist zur Leistung einer neuen
+Sicherheit. Wird keine neue Sicherheit geleistet, so werden die Wertpapiere verwertet.
 Art. 192
 
 Sicherstellung bei ZAZ-Konten
@@ -4735,6 +5084,7 @@ a.
 
 bei Lagern von Massengüter: 100 Prozent der Zollabgaben;
 
+abis.131für den AEO: höchstens 10 Prozent der Zollabgaben;
 b.
 
 in den übrigen Fällen: mindestens 25 Prozent der Zollabgaben.
@@ -4743,11 +5093,16 @@ in den übrigen Fällen: mindestens 25 Prozent der Zollabgaben.
 
 rechtlichen Verträgen.
 
-64
+131
+
+Eingefügt durch Ziff. I der V vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 4917).
+
+69
 
 631.01
 
-Zollverordnung
+Zollordnung im Allgemeinen
 
 Art. 195
 
@@ -4758,11 +5113,11 @@ Verzicht auf Sicherstellung
 
 Sicherheitsleistung ist erforderlich im Verfahren der vorübergehenden
 Verwendung nach Artikel 34 Absatz 2bis, im Nichterhebungsverfahren im Verfahren
-der aktiven Veredelung und im Verfahren der passiven Veredelung.85
+der aktiven Veredelung und im Verfahren der passiven Veredelung.132
 
-2 Die Zollverwaltung entscheidet, ob in weiteren Fällen auf die Sicherstellung ver-
+2 Die EZV entscheidet, ob in weiteren Fällen auf die Sicherstellung verzichtet wer-
 
-zichtet werden kann.
+den kann.
 Art. 196
 
 Fälligkeit der Zollschuld
@@ -4770,8 +5125,8 @@ Fälligkeit der Zollschuld
 
 1 Wird die durch Hinterlegung von Wertpapieren sichergestellte Zollschuld fällig, so
 
-kann die Zollverwaltung der Zollschuldnerin oder dem Zollschuldner unter genauer
-Angabe des Forderungsbetrages eine Zahlungsfrist einräumen.
+kann die EZV der Zollschuldnerin oder dem Zollschuldner unter genauer Angabe
+des Forderungsbetrages eine Zahlungsfrist einräumen.
 2 Bezahlt die Zollschuldnerin oder der Zollschuldner innerhalb dieser Frist, so wer-
 
 den ihr oder ihm die hinterlegten Wertpapiere zurückgegeben.
@@ -4789,20 +5144,16 @@ General- und Einzelbürgschaft
 
 a.
 
-eine unter der Aufsicht der Eidgenössischen Finanzmarktaufsicht86 stehende
-Bank mit Sitz in der Schweiz; oder
+eine unter der Aufsicht der Eidgenössischen Finanzmarktaufsicht133 stehende Bank mit Sitz in der Schweiz; oder
 
 b.
 
 eine unter Bundesaufsicht stehende Versicherung mit Sitz in der Schweiz.
 
-2 Die
+2 Die EZV kann als Einzelbürgin oder Einzelbürgen eine juristische Person mit Sitz
 
-Zollverwaltung kann als Einzelbürgin oder Einzelbürgen eine juristische
-Person mit Sitz in der Schweiz oder ausnahmsweise eine natürliche Person mit
-Wohnsitz in der Schweiz anerkennen, die erwiesenermassen in der Lage ist, für eine
-einzelne Zollforderung zu haften.
-
+in der Schweiz oder ausnahmsweise eine natürliche Person mit Wohnsitz in der
+Schweiz anerkennen, die erwiesenermassen in der Lage ist, für eine einzelne Zollforderung zu haften.
 3 Sie kann verlangen, dass die Zollbürgschaft durch mehrere Personen geleistet wird.
 
 Art. 198
@@ -4810,21 +5161,20 @@ Art. 198
 Festsetzung der Bürgschaftssumme
 (Art. 77 Abs. 2 ZG)
 
-Die Zollverwaltung setzt den Höchstbetrag der Haftung (Bürgschaftssumme) fest.
+Die EZV setzt den Höchstbetrag der Haftung (Bürgschaftssumme) fest.
 
-85
-86
+132
 
 Fassung gemäss Ziff. I der V vom 22. April 2009, in Kraft seit 1. Juni 2009
 (AS 2009 1661).
-Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+133 Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
 Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
 
-65
+70
 
 631.01
 
-Zollordnung im Allgemeinen
+Zollverordnung
 
 Art. 199
 
@@ -4864,9 +5214,7 @@ Art. 201
 Überwachung der Bürgschaft
 (Art. 77 ZG)
 
-1 Die Zollverwaltung überwacht die finanzielle Situation der Bürgin oder des Bür-
-
-gen.
+1 Die EZV überwacht die finanzielle Situation der Bürgin oder des Bürgen.
 2 Sie
 
 trifft die erforderlichen Massnahmen, wenn Anzeichen bestehen, dass die
@@ -4897,20 +5245,19 @@ Bescheinigung
 
 Die Bescheinigung gibt den bezahlten Betrag und die Zollforderung an, auf welche
 sich die Zahlung bezieht.
-
-66
-
-631.01
-
-Zollverordnung
-
 Art. 203
 
 Konkurs der Zollschuldnerin oder des Zollschuldners
 bzw. der Bürgin oder des Bürgen
 (Art. 78 ZG)
 
-1 Die Zollverwaltung meldet die Zollforderungen der Konkursverwaltung an, wenn:
+1 Die EZV meldet die Zollforderungen der Konkursverwaltung an, wenn:
+
+71
+
+631.01
+
+Zollordnung im Allgemeinen
 
 a.
 
@@ -4921,10 +5268,11 @@ b.
 
 gegenüber der Bürgin oder dem Bürgen der Konkurs eröffnet wird und gegenüber dieser Person Zollforderungen bestehen.
 
-2 Verzichtet die Zollverwaltung auf die Anmeldung nach Absatz 1 Buchstabe a, so
+2 Verzichtet die EZV auf die Anmeldung nach Absatz 1 Buchstabe a, so verlangt sie
 
-verlangt sie von der Bürgin oder vom Bürgen die vollständige Bezahlung der Zollschuld. Sie stellt der Bürgin oder dem Bürgen eine entsprechende Bescheinigung
-aus, die als Forderungstitel im Konkursverfahren dient.
+von der Bürgin oder vom Bürgen die vollständige Bezahlung der Zollschuld. Sie
+stellt der Bürgin oder dem Bürgen eine entsprechende Bescheinigung aus, die als
+Forderungstitel im Konkursverfahren dient.
 3 Bei Konkurs der Zollschuldnerin oder des Zollschuldners endet die Bürgschaft
 
 nicht.
@@ -4934,21 +5282,21 @@ Tod der Zollschuldnerin oder des Zollschuldners bzw. der Bürgin
 oder des Bürgen
 (Art. 78 ZG)
 
-1 Stirbt die Zollschuldnerin oder der Zollschuldner, so fordert die Zollverwaltung die
+1 Stirbt die Zollschuldnerin oder der Zollschuldner, so fordert die EZV die Bürgin
 
-Bürgin oder den Bürgen zur Zahlung der Forderung nach Artikel 200 Buchstaben a,
-b und d auf und meldet die Forderung bei der Errichtung des Erbschaftsinventars an.
+oder den Bürgen zur Zahlung der Forderung nach Artikel 200 Buchstaben a, b und d
+auf und meldet die Forderung bei der Errichtung des Erbschaftsinventars an.
 2 Stirbt die Bürgin oder der Bürge, so geht die Bürgschaftsverpflichtung auf die
 
-Erben über. Die Zollverwaltung meldet die Forderung nach Artikel 200 Buchstaben
-a, b und d bei der Errichtung des Erbschaftsinventars an.
+Erben über. Die EZV meldet die Forderung nach Artikel 200 Buchstaben a, b und d
+bei der Errichtung des Erbschaftsinventars an.
 Art. 205
 
 Kündigung der Generalbürgschaft
 (Art. 79 Abs. 2 ZG)
 
-Wird eine Generalbürgschaft gekündigt, so orientiert die Zollverwaltung die Zollschuldnerin oder den Zollschuldner darüber und fordert sie oder ihn auf, innerhalb
-einer bestimmten Frist eine neue Sicherheit zu leisten.
+Wird eine Generalbürgschaft gekündigt, so orientiert die EZV die Zollschuldnerin
+oder den Zollschuldner darüber und fordert sie oder ihn auf, innerhalb einer bestimmten Frist eine neue Sicherheit zu leisten.
 Art. 206
 
 Ende der Einzelbürgschaft
@@ -4975,24 +5323,23 @@ e.
 
 der Verjährung der Forderung.
 
-67
-
-631.01
-
-Zollordnung im Allgemeinen
-
 Art. 207
 
 Aufhebung einer Bürgschaft
 (Art. 79 Abs. 3 ZG)
 
-1 Die Zollverwaltung hebt eine General- oder eine Einzelbürgschaft namentlich auf,
+1 Die EZV hebt eine General- oder eine Einzelbürgschaft namentlich auf, wenn:
 
-wenn:
 a.
+
+72
 
 die Bürgin oder der Bürge die für das Eingehen der Bürgschaft erforderliche
 Eigenschaft verliert;
+
+631.01
+
+Zollverordnung
 
 b.
 
@@ -5009,9 +5356,14 @@ die Erben der Bürgin oder des Bürgen nicht in der Lage sind, den finanziellen 
 2 Sie fordert die Zollschuldnerin oder den Zollschuldner auf, innerhalb einer be-
 
 stimmten Frist eine neue Sicherheit zu leisten.
-3 Wird innerhalb der gesetzten Frist keine Sicherheit geleistet, so erlässt die Zoll-
+3 Wird innerhalb der gesetzten Frist keine Sicherheit geleistet, so erlässt die EZV
 
-verwaltung gegenüber der Zollschuldnerin oder dem Zollschuldner eine Sicherstellungsverfügung oder leitet die Schuldbetreibung ein.
+gegenüber der Zollschuldnerin oder dem Zollschuldner
+lungsverfügung oder leitet die Schuldbetreibung ein.
+
+eine
+
+Sicherstel-
 
 3. Abschnitt: Sicherstellungsverfügung
 Art. 208
@@ -5039,13 +5391,10 @@ Inhalt
 (Art. 81 ZG)
 
 Die Sicherstellungsverfügung muss enthalten:
-
-68
-
 a.
 
 Angabe, dass die Schweizerische Eidgenossenschaft, vertreten durch die
-Zollverwaltung, die Gläubigerin ist;
+EZV, die Gläubigerin ist;
 
 b.
 
@@ -5064,10 +5413,6 @@ e.
 
 Hinweis, in welcher Form und für welchen Betrag Sicherheit zu leisten ist;
 
-631.01
-
-Zollverordnung
-
 f.
 
 genaue Bezeichnung der mit Arrest zu belegenden Gegenstände und des
@@ -5081,10 +5426,17 @@ h.
 
 für die Entgegennahme der Sicherheit zuständige Stelle;
 
+73
+
+631.01
+
+Zollordnung im Allgemeinen
+
 i.
 
-Hinweis, dass sich die Voraussetzungen der Schadenersatzpflicht der Zollverwaltung nach den Bestimmungen des Verantwortlichkeitsgesetzes vom
-14. März 195887 richten;
+Hinweis, dass sich die Voraussetzungen der Schadenersatzpflicht der EZV
+nach den Bestimmungen des Verantwortlichkeitsgesetzes vom 14. März
+1958134 richten;
 
 j.
 
@@ -5106,10 +5458,10 @@ b.
 das für den Vollzug des Arrestbefehls zuständige Betreibungsamt am Arrestort.
 
 2 Die Sicherstellungsverfügung ist sofort vollstreckbar.
-3 Die Zollverwaltung stellt innerhalb von zehn Tagen nach Zustellung der Arrest-
+3 Die EZV stellt innerhalb von zehn Tagen nach Zustellung der Arresturkunde beim
 
-urkunde beim zuständigen Betreibungsamt am Arrestort ein Betreibungsbegehren.
-4 Die entsprechenden Bestimmungen des SchKG88 sind anwendbar.
+zuständigen Betreibungsamt am Arrestort ein Betreibungsbegehren.
+4 Die entsprechenden Bestimmungen des SchKG135 sind anwendbar.
 5 In besonderen Fällen kann auf die Verarrestierung von Vermögenswerten verzich-
 
 tet werden. Die Absätze 1 Buchstabe b, 3 und 4 sowie Artikel 209 Buchstaben f und
@@ -5120,24 +5472,12 @@ Aufhebung der Sicherstellungsverfügung und Beendigung
 des Verfahrens
 (Art. 81 ZG)
 
-1 Die Zollverwaltung hebt die Sicherstellungsverfügung und einen allfälligen Arrest
+1 Die EZV hebt die Sicherstellungsverfügung und einen allfälligen Arrest auf, wenn
 
-auf, wenn die erforderliche Sicherheit geleistet worden ist. Sie informiert das zuständige Betreibungsamt am Arrestort über die Aufhebung.
+die erforderliche Sicherheit geleistet worden ist. Sie informiert das zuständige Betreibungsamt am Arrestort über die Aufhebung.
 2 Wird eine gegen die Sicherstellungsverfügung eingereichte Beschwerde gutgeheis-
 
 sen, so fallen Arrest und Betreibung dahin.
-
-87
-88
-
-SR 170.32
-SR 281.1
-
-69
-
-631.01
-
-Zollordnung im Allgemeinen
 
 4. Abschnitt: Zollpfandrecht
 Art. 212
@@ -5151,6 +5491,19 @@ sicherzustellen.
 2 Es dient auch als Mittel zur Beweissicherung in einem Straf- oder Verwaltungs-
 
 strafverfahren.
+
+134
+135
+
+74
+
+SR 170.32
+SR 281.1
+
+631.01
+
+Zollverordnung
+
 Art. 213
 
 Noch nicht fällige Zollforderungen
@@ -5181,16 +5534,15 @@ b.
 
 die nach Massgabe des Schuldbetreibungsrechtes gepfändet, mit Arrest belegt oder in eine Konkursmasse einbezogen wurden.
 
-2 Sind die Dritten bekannt, so setzt die Zollverwaltung sie von der Beschlagnahme in
+2 Sind die Dritten bekannt, so setzt die EZV sie von der Beschlagnahme in Kenntnis.
 
-Kenntnis.
 Art. 215
 
 Beschlagnahmeverfügung
 (Art. 83 ZG)
 
-Die Zollverwaltung protokolliert und verfügt die Beschlagnahme eines Zollpfands.
-Einer dagegen erhobenen Beschwerde kommt keine aufschiebende Wirkung zu.
+Die EZV protokolliert und verfügt die Beschlagnahme eines Zollpfands. Einer
+dagegen erhobenen Beschwerde kommt keine aufschiebende Wirkung zu.
 Art. 216
 
 Verfügungsadressat
@@ -5207,14 +5559,7 @@ beschlagnahmten Waren
 1 Die Eigentümerin oder der Eigentümer einer gefundenen und beschlagnahmten
 
 Ware gilt als berechtigte Person.
-
-70
-
-631.01
-
-Zollverordnung
-
-2 Die Zollverwaltung ermittelt die berechtigte Person durch sachdienliche Nachforschungen.
+2 Die EZV ermittelt die berechtigte Person durch sachdienliche Nachforschungen.
 3 Kann die berechtigte Person nicht ermittelt werden, so erfolgt eine öffentliche
 
 Bekanntmachung. Darin wird die berechtigte Person aufgefordert, innerhalb einer
@@ -5226,6 +5571,13 @@ kann dann verzichtet werden, wenn der Wert der Ware 1000 Franken nicht überstei
 5 Wird auf die Ermittlung verzichtet oder ist diese erfolglos, so wird die Ware ver-
 
 wertet.
+
+75
+
+631.01
+
+Zollordnung im Allgemeinen
+
 Art. 218
 
 Rechtsstellung der berechtigten Person von gefundenen
@@ -5235,18 +5587,16 @@ und beschlagnahmten Waren
 1 Die berechtigte Person einer gefundenen und beschlagnahmten Ware muss ihr
 
 Recht daran nachweisen.
-2 Hält die Zollverwaltung den Nachweis nicht für erbracht, so setzt sie der berech-
+2 Hält die EZV den Nachweis nicht für erbracht, so setzt sie der berechtigten Person
 
-tigten Person eine angemessene Frist zur Geltendmachung des Rechts mit einer
-Klage beim zuständigen Zivilgericht.
+eine angemessene Frist zur Geltendmachung des Rechts mit einer Klage beim zuständigen Zivilgericht.
 3 Ist streitig, welcher von mehreren berechtigten Personen die Ware zurückzugeben
 
-sei, kann sich die Zollverwaltung durch gerichtliche Hinterlegung befreien.
-4 Die oder der von der Zollverwaltung anerkannte Eigentümerin oder Eigentümer
+sei, kann sich die EZV durch gerichtliche Hinterlegung befreien.
+4 Die oder der von der EZV anerkannte Eigentümerin oder Eigentümer übernimmt
 
-übernimmt die alleinige Verantwortung gegenüber einer allfällig besser berechtigten
-Person. Die Ware wird ihr oder ihm nur gegen Ausstellung einer entsprechenden
-Verpflichtung ausgehändigt.
+die alleinige Verantwortung gegenüber einer allfällig besser berechtigten Person.
+Die Ware wird ihr oder ihm nur gegen Ausstellung einer entsprechenden Verpflichtung ausgehändigt.
 5 Die berechtigte Person einer gefundenen und beschlagnahmten Ware kann inner-
 
 halb von 30 Tagen nach Abschluss der Ermittlung oder Veröffentlichung der Bekanntmachung Beschwerde gegen die Beschlagnahmeverfügung einreichen.
@@ -5262,15 +5612,7 @@ Folge der Freigabe
 
 wird der Adressatin oder dem Adressaten der Beschlagnahmeverfügung übergeben.
 Im Streitfall wird nach Massgabe von Artikel 218 Absatz 3 vorgegangen.
-2 Ist gegen die Beschlagnahme eine Beschwerde hängig, so teilt die Zollverwaltung
-
-der Beschwerdeinstanz die Freigabe der Ware oder Sache mit.
-
-71
-
-631.01
-
-Zollordnung im Allgemeinen
+2 Ist gegen die Beschlagnahme eine Beschwerde hängig, so teilt die EZV der Beschwerdeinstanz die Freigabe der Ware oder Sache mit.
 
 3. Kapitel: Erlass von Zollabgaben bei Vernichtung der Waren
 (Art. 86 ZG)
@@ -5278,9 +5620,12 @@ Zollordnung im Allgemeinen
 Art. 220
 Der Nachweis der vollständigen oder teilweisen Vernichtung kann erbracht werden
 durch eine Bescheinigung:
+
+76
+
 a.
 
-eines Organs der Zollverwaltung;
+eines Organs der EZV;
 
 b.
 
@@ -5290,10 +5635,14 @@ c.
 
 einer mit öffentlich-rechtlichen Aufgaben betrauten Person oder Organisation.
 
-4. Kapitel: Zollpfandverwertung und Verwertung von Wertpapieren
-…89
+631.01
 
-Art. 22190
+Zollverordnung
+
+4. Kapitel: Zollpfandverwertung und Verwertung von Wertpapieren
+…136
+
+Art. 221137
 
 Sofortverwertung
 (Art. 87 Abs. 2 ZG)
@@ -5301,31 +5650,23 @@ Sofortverwertung
 1 Eine Sofortverwertung ist möglich, auch wenn die Zollforderung noch nicht voll-
 
 streckbar ist.
-2 Die Zollverwaltung holt vor der Sofortverwertung drei unabhängige Offerten ein.
+2 Die EZV holt vor der Sofortverwertung drei unabhängige Offerten ein. Erfolgen
 
-Erfolgen diese nicht schriftlich, so werden die entsprechenden Angaben in den
-Akten protokolliert.
+diese nicht schriftlich, so werden die entsprechenden Angaben in den Akten protokolliert.
 3 Auf das Einholen von Offerten kann verzichtet werden, wenn das Zollpfand den
 
 Wert von 1000 Franken nicht übersteigt.
 4 Die Ware oder Sache wird der meistbietenden Person gegen sofortige Bezahlung
 
 des gesamten Kaufpreises ausgehändigt.
-Art. 221a91
+Art. 221a138
 
 Freihandverkauf
 (Art. 87 Abs. 4 ZG)
 
-1 Die Zollverwaltung kann anstelle der Versteigerung den Freihandverkauf eines
+1 Die EZV kann anstelle der Versteigerung den Freihandverkauf eines Zollpfands
 
-Zollpfands durchführen:
-
-89
-90
-91
-
-72
-
+durchführen:
 a.
 
 mit dem Einverständnis der Eigentümerin oder des Eigentümers;
@@ -5339,31 +5680,35 @@ c.
 
 für Waren und Sachen, deren Wert 1000 Franken nicht übersteigt und deren
 Eigentümerin oder Eigentümer nicht feststeht.
-Verweis aufgehoben durch Ziff. I der V vom 27. Juni 2012, mit Wirkung seit
-1. Aug. 2012 (AS 2012 3837).
-Fassung gemäss Ziff. I der V vom 27. Juni 2012, in Kraft seit 1. Aug. 2012
-(AS 2012 3837).
-Eingefügt durch Ziff. I der V vom 27. Juni 2012, in Kraft seit 1. Aug. 2012
-(AS 2012 3837).
-
-631.01
-
-Zollverordnung
 
 2 Das Einverständnis der Eigentümerin oder des Eigentümers ist unwiderruflich. Es
 
 muss schriftlich erfolgen und darf nicht an Bedingungen geknüpft oder mit Auflagen
 versehen sein.
-3 Die Zollverwaltung holt vor dem Freihandverkauf drei unabhängige Offerten ein.
+3 Die EZV holt vor dem Freihandverkauf drei unabhängige Offerten ein. Erfolgen
 
-Erfolgen diese nicht schriftlich, so werden die entsprechenden Angaben in den
-Akten protokolliert.
+diese nicht schriftlich, so werden die entsprechenden Angaben in den Akten protokolliert.
 4 Die Ware oder Sache wird der meistbietenden Person gegen sofortige Bezahlung
 
 des gesamten Kaufpreises ausgehändigt.
-5 Die Zollverwaltung führt ein Protokoll über den Freihandverkauf.
+5 Die EZV führt ein Protokoll über den Freihandverkauf.
 
-Art. 221b92
+136
+
+Verweis aufgehoben durch Ziff. I der V vom 27. Juni 2012, mit Wirkung seit
+1. Aug. 2012 (AS 2012 3837).
+137 Fassung gemäss Ziff. I der V vom 27. Juni 2012, in Kraft seit 1. Aug. 2012
+(AS 2012 3837).
+138 Eingefügt durch Ziff. I der V vom 27. Juni 2012, in Kraft seit 1. Aug. 2012
+(AS 2012 3837).
+
+77
+
+631.01
+
+Zollordnung im Allgemeinen
+
+Art. 221b139
 
 Verwendung des Erlöses
 (Art. 82 Abs. 2 und 87 ZG)
@@ -5372,11 +5717,11 @@ Verwendung des Erlöses
 
 nächst der Deckung der Kosten für die Aufbewahrung und die Verwertung des
 Zollpfands und der Wertpapiere. Der Rest dient zur Befriedigung der Zollschuld.
-2 Die Zollverwaltung setzt der Zollschuldnerin oder dem Zollschuldner eine ange-
+2 Die EZV setzt der Zollschuldnerin oder dem Zollschuldner eine angemessene Frist,
 
-messene Frist, damit sie oder er erklären kann, welche Schulden getilgt werden
-sollen. Dabei wird entweder die von der Zollschuldnerin oder dem Zollschuldner
-angegebene Reihenfolge oder, sofern keine entsprechende Erklärung der Zollschuldnerin oder des Zollschuldners vorliegt, die in Artikel 200 genannte Reihenfolge angewendet.
+damit sie oder er erklären kann, welche Schulden getilgt werden sollen. Dabei wird
+entweder die von der Zollschuldnerin oder dem Zollschuldner angegebene Reihenfolge oder, sofern keine entsprechende Erklärung der Zollschuldnerin oder des
+Zollschuldners vorliegt, die in Artikel 200 genannte Reihenfolge angewendet.
 3 Ein allfälliger Überschuss des Erlöses:
 
 a.
@@ -5387,21 +5732,15 @@ b.
 
 fällt in die Bundeskasse, wenn die berechtigte Person nicht feststeht.
 
-4 Die Zollverwaltung erstellt über die Verwendung des Erlöses eine schriftliche
+4 Die EZV erstellt über die Verwendung des Erlöses eine schriftliche Abrechnung.
 
-Abrechnung.
-Art. 221c93
+Art. 221c140
 
 Verzicht auf Zollpfandverwertung
 (Art. 87 ZG)
 
-Die Zollverwaltung kann auf die Verwertung eines Zollpfands verzichten und die
-Ware oder Sache an anerkannte gemeinnützige Organisationen und Hilfswerke oder
-an bedürftige Personen abgeben, wenn:
-
-92
-93
-
+Die EZV kann auf die Verwertung eines Zollpfands verzichten und die Ware oder
+Sache an anerkannte gemeinnützige Organisationen und Hilfswerke oder an bedürftige Personen abgeben, wenn:
 a.
 
 deren Wert 1000 Franken nicht übersteigt; und
@@ -5410,26 +5749,30 @@ b.
 
 deren Eigentümerin oder Eigentümer nicht feststeht.
 
-Eingefügt durch Ziff. I der V vom 27. Juni 2012, in Kraft seit 1. Aug. 2012
-(AS 2012 3837).
-Eingefügt durch Ziff. I der V vom 27. Juni 2012, in Kraft seit 1. Aug. 2012
-(AS 2012 3837).
-
-73
-
-631.01
-
-Zollordnung im Allgemeinen
-
-Art. 221d94
+Art. 221d141
 
 Versteigerung und Verwertung von Wertpapieren
 (Art. 87 Abs. 3 und 5 ZG)
 
 Das EFD regelt das Verfahren der Versteigerung von Zollpfändern und der Verwertung von Wertpapieren.
 
-4. Titel: Zollverwaltung
-Art. 221e95
+139
+
+Eingefügt durch Ziff. I der V vom 27. Juni 2012, in Kraft seit 1. Aug. 2012
+(AS 2012 3837).
+140 Eingefügt durch Ziff. I der V vom 27. Juni 2012, in Kraft seit 1. Aug. 2012
+(AS 2012 3837).
+141 Eingefügt durch Ziff. I der V vom 27. Juni 2012, in Kraft seit 1. Aug. 2012
+(AS 2012 3837).
+
+78
+
+631.01
+
+Zollverordnung
+
+4. Titel: EZV
+Art. 221e142
 
 Zollkreise, Grenzwachtregionen sowie Funktionen und
 Grade des Grenzwachtkorps
@@ -5444,15 +5787,13 @@ Art. 222
 Durchsuchung von Fahrzeugen und Behältnissen
 (Art. 100 Abs. 1 Bst. a-c ZG)
 
-Zur Erfüllung der ihm übertragenen Aufgaben kann das Personal der Zollverwaltung
-im Rahmen der Kontrollen, die es durchführt, Fahrzeuge und Behältnisse durchsuchen.
+Zur Erfüllung der ihm übertragenen Aufgaben kann das Personal der EZV im Rahmen der Kontrollen, die es durchführt, Fahrzeuge und Behältnisse durchsuchen.
 Art. 223
 
 Sicherstellung
 (Art. 101 Abs. 2 Bst. a ZG)
 
-Die Zollverwaltung stellt bei ihren Kontrollen entdeckte Gegenstände sicher, wenn
-diese:
+Die EZV stellt bei ihren Kontrollen entdeckte Gegenstände sicher, wenn diese:
 a.
 
 eine Gefahr für die Sicherheit von Personen oder für die öffentliche Ordnung
@@ -5467,31 +5808,12 @@ c.
 für widerrechtliche Handlungen verwendet worden sind oder voraussichtlich
 verwendet werden.
 
-Art. 223a96
+Art. 223a143
 
 Übernahme von Beweismitteln durch die zuständige Behörde
 (Art. 104 Abs. 3 ZG)
 
 Verweigert die zuständige Behörde die Übernahme von Gegenständen, Vermögenswerten oder anderen Beweismitteln:
-94
-95
-
-96
-
-74
-
-Eingefügt durch Ziff. I der V vom 27. Juni 2012, in Kraft seit 1. Aug. 2012
-(AS 2012 3837).
-Ursprünglich Art. 221a. Eingefügt durch Anhang Ziff. 3 der Organisationsverordnung für
-das eidgenössische Finanzdepartement vom 17. Febr. 2010, in Kraft seit 1. März 2010
-(AS 2010 635).
-Eingefügt durch Ziff. I der V vom 27. Juni 2012, in Kraft seit 1. Aug. 2012
-(AS 2012 3837).
-
-631.01
-
-Zollverordnung
-
 a.
 
 so gilt für diese im Fall von Artikel 104 Absatz 1 ZG das Zollpfandrecht
@@ -5511,6 +5833,20 @@ Anhalten
 a.
 
 ihre Personalien angeben;
+
+142
+
+Ursprünglich Art. 221a. Eingefügt durch Anhang Ziff. 3 der Organisationsverordnung für
+das eidgenössische Finanzdepartement vom 17. Febr. 2010, in Kraft seit 1. März 2010
+(AS 2010 635).
+143 Eingefügt durch Ziff. I der V vom 27. Juni 2012, in Kraft seit 1. Aug. 2012
+(AS 2012 3837).
+
+79
+
+631.01
+
+Zollordnung im Allgemeinen
 
 b.
 
@@ -5558,10 +5894,9 @@ Art. 226
 Kontrolle und Festhalten der Identität
 (Art. 100 Abs. 1 Bst. a Ziff. 1 und 103 Abs. 2 ZG)
 
-1 Die Zollverwaltung kontrolliert die Identität einer Person anhand der in Ausweisen
+1 Die EZV kontrolliert die Identität einer Person anhand der in Ausweisen wie Pass,
 
-wie Pass, Identitätskarte oder anderen anerkannten Dokumenten beschriebenen oder
-gespeicherten Merkmale.
+Identitätskarte oder anderen anerkannten Dokumenten beschriebenen oder gespeicherten Merkmale.
 2 Sie kann die Personalien und die Identität der Person mit Gesichtsbild, Augen-
 
 farbe, Körpergrösse, Haarfarbe, Zwei-Finger-Abdruck und weiteren persönlichen
@@ -5572,33 +5907,38 @@ eine Person sich nicht nach Absatz 1 ausweisen kann; oder
 
 b.
 
-die der Zollverwaltung übertragenen Aufgaben dies erfordern.
-75
-
-631.01
-
-Zollordnung im Allgemeinen
+die der EZV übertragenen Aufgaben dies erfordern.
 
 2bis Die Zwei-Finger-Abdrücke nach Absatz 2 können in das automatisierte Fingerabdruck-Identifikationssystem (AFIS) des Bundesamtes für Polizei aufgenommen
 werden. Sie werden gelöscht, sobald die Identität festgestellt ist, spätestens aber
-zwei Jahre nach der erkennungsdienstlichen Erfassung.97
+zwei Jahre nach der erkennungsdienstlichen Erfassung.144
 3 Sie kann die Daten über die Identität einer Person durch Abnahme biometrischer
 
 Daten festhalten oder ergänzen:
-a.98 in den Fällen von Artikel 103 Absatz 1 Buchstaben a und b ZG durch daktyloskopische Daten; die Bearbeitung der Daten richtet sich nach der Verordnung vom 6. Dezember 201399 über die Bearbeitung biometrischer erkennungsdienstlicher Daten;
+144
+
+80
+
+Eingefügt durch Anhang Ziff. 3 der V vom 6. Dez. 2013 über die Bearbeitung biometrischer erkennungsdienstlicher Daten, in Kraft seit 1. Sept. 2014 (AS 2014 163).
+
+631.01
+
+Zollverordnung
+
+a.145 in den Fällen von Artikel 103 Absatz 1 Buchstaben a und b ZG durch daktyloskopische Daten; die Bearbeitung der Daten richtet sich nach der Verordnung vom 6. Dezember 2013146 über die Bearbeitung biometrischer erkennungsdienstlicher Daten;
 b.
 
 in den Fällen von Artikel 103 Absatz 1 Buchstabe a ZG durch:
-1. ein DNA-Profil: die Bearbeitung richtet sich nach dem DNA-Profil-Gesetz vom 20. Juni 2003100,
-2.101 Gesichtsbilder: die Bearbeitung richtet sich nach der Datenbearbeitungsverordnung EZV vom 4. April 2007102.
+1. ein DNA-Profil: die Bearbeitung richtet sich nach dem DNA-Profil-Gesetz vom 20. Juni 2003147,
+2.148 Gesichtsbilder: die Bearbeitung richtet sich nach der Datenbearbeitungsverordnung EZV vom 4. April 2007149.
 
 4 Sie muss die erhobenen Daten löschen, sobald die Daten in der entsprechenden
 
-Datenbank nach Absatz 3 gespeichert worden sind.103
-5 Erhebt die Zollverwaltung biometrische Daten nach Absatz 3, ohne ermittelnde
+Datenbank nach Absatz 3 gespeichert worden sind.150
+5 Erhebt die EZV biometrische Daten nach Absatz 3, ohne ermittelnde Behörde zu
 
-Behörde zu sein, ist sie verpflichtet, die Löschungsanträge für diese Daten zu stellen,
-sobald dies nach den massgeblichen nichtzollrechtlichen Erlassen erforderlich ist.
+sein, ist sie verpflichtet, die Löschungsanträge für diese Daten zu stellen, sobald dies
+nach den massgeblichen nichtzollrechtlichen Erlassen erforderlich ist.
 Art. 227
 
 Waffen und andere Selbstverteidigungs- und Zwangsmittel
@@ -5619,34 +5959,8 @@ c.
 
 Schusswaffen;
 
-d.104 nicht tödlich wirkende Destabilisierungsgeräte.
+d.151 nicht tödlich wirkende Destabilisierungsgeräte.
 2 Als Selbstverteidigungs- und Zwangsmittel dürfen namentlich eingesetzt werden:
-
-97
-98
-99
-100
-101
-102
-103
-104
-
-76
-
-Eingefügt durch Anhang Ziff. 3 der V vom 6. Dez. 2013 über die Bearbeitung biometrischer erkennungsdienstlicher Daten, in Kraft seit 1. Sept. 2014 (AS 2014 163).
-Fassung gemäss Anhang Ziff. 3 der V vom 6. Dez. 2013 über die Bearbeitung biometrischer erkennungsdienstlicher Daten, in Kraft seit 1. Sept. 2014 (AS 2014 163).
-SR 361.3
-SR 363
-Fassung gemäss Art. 14 der Datenbearbeitungsverordnung EZV vom 4. April 2007, in
-Kraft seit 1. Mai 2007 (AS 2007 1715).
-SR 631.061
-Fassung gemäss Anhang Ziff. 3 der V vom 6. Dez. 2013 über die Bearbeitung biometrischer erkennungsdienstlicher Daten, in Kraft seit 1. Sept. 2014 (AS 2014 163).
-Eingefügt durch Anhang Ziff. 2 der Zwangsanwendungsverordnung vom 12. Nov. 2008,
-in Kraft seit 1. Jan. 2009 (AS 2008 5475).
-
-631.01
-
-Zollverordnung
 
 a.
 
@@ -5672,13 +5986,39 @@ Diensthunde.
 
 EFD regelt den Einsatz weiterer vergleichbarer Selbstverteidigungs- und
 Zwangsmittel.
+
+145
+146
+147
+148
+149
+150
+151
+
+Fassung gemäss Anhang Ziff. 3 der V vom 6. Dez. 2013 über die Bearbeitung biometrischer erkennungsdienstlicher Daten, in Kraft seit 1. Sept. 2014 (AS 2014 163).
+SR 361.3
+SR 363
+Fassung gemäss Art. 14 der Datenbearbeitungsverordnung EZV vom 4. April 2007, in
+Kraft seit 1. Mai 2007 (AS 2007 1715).
+SR 631.061
+Fassung gemäss Anhang Ziff. 3 der V vom 6. Dez. 2013 über die Bearbeitung biometrischer erkennungsdienstlicher Daten, in Kraft seit 1. Sept. 2014 (AS 2014 163).
+Eingefügt durch Anhang Ziff. 2 der Zwangsanwendungsverordnung vom 12. Nov. 2008,
+in Kraft seit 1. Jan. 2009 (AS 2008 5475).
+
+81
+
+631.01
+
+Zollordnung im Allgemeinen
+
 Art. 228
 
-Personal der Zollverwaltung ausserhalb des Grenzwachtkorps
+Personal der EZV ausserhalb des Grenzwachtkorps
 (Art. 106 Abs. 2 Bst. a und b ZG)
 
-Folgendes Personal der Zollverwaltung ausserhalb des Grenzwachtkorps darf Waffen, andere Selbstverteidigungs- und Zwangsmittel einsetzen:
-a.105 das Personal der Sektion Zollfahndung der Zollkreisdirektionen;
+Folgendes Personal der EZV ausserhalb des Grenzwachtkorps darf Waffen, andere
+Selbstverteidigungs- und Zwangsmittel einsetzen:
+a.152 das Personal der Sektion Zollfahndung der Zollkreisdirektionen;
 b.
 
 das im Reiseverkehr eingesetzte Personal;
@@ -5716,18 +6056,6 @@ Erste Hilfe
 Werden bei der Anwendung unmittelbaren Zwangs Personen verletzt, so ist diesen,
 soweit notwendig und soweit es die Umstände nicht ausschliessen, unverzüglich
 Beistand zu leisten und ärztliche Hilfe zu verschaffen.
-
-105
-
-Fassung gemäss Ziff. I der V vom 27. Juni 2012, in Kraft seit 1. Aug. 2012
-(AS 2012 3837).
-
-77
-
-631.01
-
-Zollordnung im Allgemeinen
-
 Art. 231
 
 Voraussetzungen für die Anwendung von Zwang
@@ -5736,6 +6064,11 @@ Voraussetzungen für die Anwendung von Zwang
 Das Grenzwachtkorps und das Personal nach Artikel 228 dürfen zur Erfüllung ihrer
 Aufgaben und zur Aufrechterhaltung oder Herstellung eines rechtmässigen Zustands
 Zwang anwenden, namentlich:
+
+152
+
+82
+
 a.
 
 zur Personenkontrolle;
@@ -5755,6 +6088,13 @@ zur Verhinderung der Flucht von Personen;
 e.
 
 zur Durchführung des Transports von Personen;
+
+Fassung gemäss Ziff. I der V vom 27. Juni 2012, in Kraft seit 1. Aug. 2012
+(AS 2012 3837).
+
+631.01
+
+Zollverordnung
 
 f.
 
@@ -5803,12 +6143,6 @@ zur Verhinderung einer unmittelbar drohenden schweren Widerhandlung gegen Einric
 stände die Wirkung eines Warnrufes (Art. 229 Abs. 1 Bst. a) vereiteln.
 3 Über jeden Schusswaffeneinsatz ist der zuständigen Behörde Bericht zu erstatten.
 
-78
-
-631.01
-
-Zollverordnung
-
 Art. 233
 
 Erforderliche Eignung für das gewerbsmässige Ausstellen
@@ -5833,47 +6167,43 @@ d.
 
 Gewähr bietet für die korrekte gewerbsmässige Vertretung im Zollveranlagungsverfahren (Art. 26 ZG).
 
-2 Die Zollverwaltung kann in Ausnahmefällen eine minderjährige Person ermächti-
+2 Die EZV kann in Ausnahmefällen eine minderjährige Person ermächtigen, Zoll-
 
-gen, Zollanmeldungen auszustellen.
+anmeldungen auszustellen.
+
+83
+
+631.01
 Art. 234
+
+Zollordnung im Allgemeinen
 
 Internationale Amtshilfe
 (Art. 115 Abs. 2 ZG)
 
 Weigert sich eine Person, auf die sich ein Ersuchen einer ausländischen Behörde um
-Amtshilfe bezieht, mitzuwirken, so erlässt die Zollverwaltung eine Verfügung über
-die Mitwirkungs- und Editionspflicht im Sinne von Artikel 115 Absatz 4 ZG.
+Amtshilfe bezieht, mitzuwirken, so erlässt die EZV eine Verfügung über die Mitwirkungs- und Editionspflicht im Sinne von Artikel 115 Absatz 4 ZG.
 Art. 235
 
 Höhere Berufsbildung
 (Art. 130 ZG und Art. 37 Abs. 3 BPG)
 
-1 Die Oberzolldirektion gilt für die höhere Berufsbildung für das Personal der Zoll-
+1 Die Oberzolldirektion gilt für die höhere Berufsbildung für das Personal der EZV
 
-verwaltung als Organisation der Arbeitswelt im Sinne von Artikel 28 Absatz 2 des
-Berufsbildungsgesetzes vom 13. Dezember 2002106.
+als Organisation der Arbeitswelt im Sinne von Artikel 28 Absatz 2 des Berufsbildungsgesetzes vom 13. Dezember 2002153.
 2 Sie ist zuständig für den Erlass entsprechender Bestimmungen und regelt nament-
 
 lich hinsichtlich der eidgenössischen Berufsprüfungen und der eidgenössischen
-höheren Fachprüfungen für das Personal der Zollverwaltung die Zulassungsbedingungen, Lerninhalte, Qualifikationsverfahren, Ausweise und Titel.
+höheren Fachprüfungen für das Personal der EZV die Zulassungsbedingungen,
+Lerninhalte, Qualifikationsverfahren, Ausweise und Titel.
 Art. 236
 
 Fotografier- und Filmverbot
 (Art. 127 Abs. 2 und 130 ZG)
 
-Das Fotografieren oder Filmen des Personals der Zollverwaltung während der Ausübung seiner Tätigkeit ist ohne Bewilligung verboten. Die Nichteinhaltung dieses
-Verbots stellt eine Ordnungswidrigkeit nach Artikel 127 Absatz 2 ZG dar.
-
-106
-
-SR 412.10
-
-79
-
-631.01
-
-Zollordnung im Allgemeinen
+Das Fotografieren oder Filmen des Personals der EZV während der Ausübung seiner
+Tätigkeit ist ohne Bewilligung verboten. Die Nichteinhaltung dieses Verbots stellt
+eine Ordnungswidrigkeit nach Artikel 127 Absatz 2 ZG dar.
 
 5. Titel: Strafbestimmungen
 Art. 237
@@ -5892,11 +6222,24 @@ Verfügung über die Leistungspflicht
 1 Sind die von einer Widerhandlung betroffenen Zollabgaben und Abgaben nach
 
 nichtzollrechtlichen Bundesgesetzen (Art. 90 ZG) nicht bereits anlässlich einer
-Zollveranlagung veranlagt worden, so wird über die Leistungspflicht nach den Artikeln 12 Absätze 1 und 2 sowie 63 des Bundesgesetzes vom 22. März 1974107 über
+Zollveranlagung veranlagt worden, so wird über die Leistungspflicht nach den Artikeln 12 Absätze 1 und 2 sowie 63 des Bundesgesetzes vom 22. März 1974154 über
 das Verwaltungsstrafrecht (VStrR) verfügt.
 2 Der oder dem Beschuldigten wird die Verfügung über die Leistungspflicht in der
 
 Regel gleichzeitig mit dem Schlussprotokoll eröffnet.
+
+153
+154
+
+84
+
+SR 412.10
+SR 313.0
+
+631.01
+
+Zollverordnung
+
 Art. 239
 
 Feststellungsverfügung
@@ -5904,7 +6247,7 @@ Feststellungsverfügung
 
 1 Ist die oder der Beschuldigte nicht als leistungspflichtig gemäss Artikel 12 Absätze
 
-1 und 2 VStrR108 erklärt worden oder anerkennt er oder sie im Falle von blossem
+1 und 2 VStrR155 erklärt worden oder anerkennt er oder sie im Falle von blossem
 Bannbruch oder von blosser Ordnungswidrigkeit die im Schlussprotokoll angegebene zolltarifarische Einreihung, die Menge oder den Wert nicht, so kann sie oder er
 innerhalb der nach Artikel 61 Absatz 3 VStrR massgeblichen Frist eine Feststellungsverfügung beantragen.
 2 Fällt eine solidarische Leistungspflicht der oder des Beschuldigten nach Artikel 12
@@ -5919,20 +6262,7 @@ Aufdeckung des Bannbruchs nach der Zollveranlagung
 Wird der Bannbruch nach der Zollveranlagung der Ware festgestellt und wird diese
 auf behördliche Anordnung zurückgewiesen oder vernichtet, so werden die bereits
 bezahlten Zollabgaben zurückerstattet.
-
-107
-108
-
-80
-
-SR 313.0
-SR 313.0
-
-631.01
-
-Zollverordnung
-
-Art. 240a109
+Art. 240a156
 
 Ordnungswidrigkeiten
 (Art. 127 Abs. 1 Bst. a ZG)
@@ -5952,21 +6282,21 @@ richtige Tarifnummer zu einer gleichen oder tieferen Zollabgabe führt;
 c.
 
 im grenzüberschreitenden Luftverkehr einen Flugplatz benutzt, für dessen
-Benutzung die Zollverwaltung keine Bewilligung ausgestellt hat;
+Benutzung die EZV keine Bewilligung ausgestellt hat;
 
 d.
 
-mit einem Fahrzeug die Zollgrenze nicht über eine von der Zollverwaltung
-für diese Fahrt als zulässig bezeichnete Zollstrasse überquert;
+mit einem Fahrzeug die Zollgrenze nicht über eine von der EZV für diese
+Fahrt als zulässig bezeichnete Zollstrasse überquert;
 
 e.
 
-die Vorschriften der Artikel 5–12 der Verordnung vom 12. Oktober 2011110
+die Vorschriften der Artikel 5–12 der Verordnung vom 12. Oktober 2011157
 über die Statistik des Aussenhandels missachtet;
 
 f.
 
-die von der Zollverwaltung gesetzten Fristen nicht einhält;
+die von der EZV gesetzten Fristen nicht einhält;
 
 g.
 
@@ -5975,6 +6305,20 @@ die Hinweispflicht nach Artikel 61 missachtet;
 h.
 
 die Aufbewahrungsvorschriften für Daten und Dokumente nach den Artikeln 94–98 nicht einhält;
+
+155
+156
+
+SR 313.0
+Eingefügt durch Ziff. I der V vom 27. Juni 2012, in Kraft seit 1. Aug. 2012
+(AS 2012 3837).
+157 SR 632.14
+
+85
+
+631.01
+
+Zollordnung im Allgemeinen
 
 i.
 
@@ -5990,95 +6334,63 @@ Art. 241
 
 Änderung von Anhängen, Anlagen und Beilagen völkerrechtlicher
 Verträge
-(Art. 48a Abs. 1 RVOG111)
+(Art. 48a Abs. 1 RVOG158)
 
 Das EFD ist ermächtigt, die Änderungen bestehender Anhänge, Anlagen und Beilagen folgender völkerrechtlicher Verträge zu genehmigen:
+
+158
+159
+160
+161
+162
+163
+164
+165
+166
+167
+
+86
+
 1.
 
-Internationales Übereinkommen vom 21. Oktober 1982112 zur Harmonisierung der Warenkontrollen an den Grenzen;
-
-109
-
-Eingefügt durch Ziff. I der V vom 27. Juni 2012, in Kraft seit 1. Aug. 2012
-(AS 2012 3837).
-110 SR 632.14
-111 Regierungs- und Verwaltungsorganisationsgesetz vom 21. März 1997 (SR 172.010)
-112 SR 0.631.122
-
-81
-
-631.01
-
-Zollordnung im Allgemeinen
+Internationales Übereinkommen vom 21. Oktober 1982159 zur Harmonisierung der Warenkontrollen an den Grenzen;
 
 2.
 
-Internationales Übereinkommen vom 18. Mai 1973113 zur Vereinfachung
+Internationales Übereinkommen vom 18. Mai 1973160 zur Vereinfachung
 und Harmonisierung der Zollverfahren;
 
 3.
 
-Übereinkommen vom 26. Juni 1990114 über die vorübergehende Verwendung;
+Übereinkommen vom 26. Juni 1990161 über die vorübergehende Verwendung;
 
 4.
 
-Zollabkommen vom 6. Dezember 1961115 über das Carnet A.T.A für die vorübergehende Einfuhr von Waren;
+Zollabkommen vom 6. Dezember 1961162 über das Carnet A.T.A für die vorübergehende Einfuhr von Waren;
 
 5.
 
-Zollabkommen vom 2. Dezember 1972116 über Behälter von 1972;
+Zollabkommen vom 2. Dezember 1972163 über Behälter von 1972;
 
 6.
 
-Zollabkommen vom 4. Juni 1954117 über die vorübergehende Einfuhr privater Strassenfahrzeuge;
+Zollabkommen vom 4. Juni 1954164 über die vorübergehende Einfuhr privater Strassenfahrzeuge;
 
 7.
 
-Zollabkommen vom 18. Mai 1956118 über die vorübergehende Einfuhr von
+Zollabkommen vom 18. Mai 1956165 über die vorübergehende Einfuhr von
 Wasserfahrzeugen und Luftfahrzeugen zum eigenen Gebrauch;
 
 8.
 
-Zollabkommen vom 14. November 1975119 über den internationalen Warentransport mit Carnets TIR;
+Zollabkommen vom 14. November 1975166 über den internationalen Warentransport mit Carnets TIR;
 
 9.
 
-Zollabkommen vom 18. Mai 1956120 über die vorübergehende Einfuhr gewerblicher Strassenfahrzeuge;
+Zollabkommen vom 18. Mai 1956167 über die vorübergehende Einfuhr gewerblicher Strassenfahrzeuge;
 
-10. Protokoll vom 26. Juni 1999121 zur Änderung des internationalen Übereinkommens vom 18. Mai 1973 zur Vereinfachung und Harmonisierung der
-Zollverfahren.
-Art. 242
-
-Genehmigung von Vereinbarungen über nebeneinander liegende
-Grenzabfertigungsstellen
-(Art. 48a Abs. 1 RVOG122)
-
-Das EFD ist ermächtigt, Vereinbarungen über nebeneinander liegende Grenzabfertigungsstellen gestützt auf die folgenden völkerrechtlichen Verträge zu genehmigen:
-
-113
-114
-115
-116
-117
-118
-119
-120
-121
-122
-123
-124
-
-82
-
-1.
-
-Abkommen vom 1. Juni 1961123 zwischen der Schweizerischen Eidgenossenschaft und der Bundesrepublik Deutschland über die Errichtung nebeneinander liegender Grenzabfertigungsstellen und die Grenzabfertigung in
-Verkehrsmitteln während der Fahrt;
-
-2.
-
-Abkommen vom 2. September 1963124 zwischen der Schweizerischen Eidgenossenschaft und der Republik Österreich über die Errichtung nebeneinander liegender Grenzabfertigungsstellen und die Grenzabfertigung in Verkehrsmitteln während der Fahrt;
-
+Regierungs- und Verwaltungsorganisationsgesetz vom 21. März 1997 (SR 172.010)
+SR 0.631.122
 SR 0.631.20
 SR 0.631.24
 SR 0.631.244.57
@@ -6087,26 +6399,39 @@ SR 0.631.251.4
 SR 0.631.251.7
 SR 0.631.252.512
 SR 0.631.252.52
-SR 0.631.21
-SR 172.010
-SR 0.631.252.913.690
-SR 0.631.252.916.320
 
 631.01
 
 Zollverordnung
 
+10. Protokoll vom 26. Juni 1999168 zur Änderung des internationalen Übereinkommens vom 18. Mai 1973 zur Vereinfachung und Harmonisierung der
+Zollverfahren.
+Art. 242
+
+Genehmigung von Vereinbarungen über nebeneinander liegende
+Grenzabfertigungsstellen
+(Art. 48a Abs. 1 RVOG169)
+
+Das EFD ist ermächtigt, Vereinbarungen über nebeneinander liegende Grenzabfertigungsstellen gestützt auf die folgenden völkerrechtlichen Verträge zu genehmigen:
+1.
+
+Abkommen vom 1. Juni 1961170 zwischen der Schweizerischen Eidgenossenschaft und der Bundesrepublik Deutschland über die Errichtung nebeneinander liegender Grenzabfertigungsstellen und die Grenzabfertigung in Verkehrsmitteln während der Fahrt;
+
+2.
+
+Abkommen vom 2. September 1963171 zwischen der Schweizerischen Eidgenossenschaft und der Republik Österreich über die Errichtung nebeneinander liegender Grenzabfertigungsstellen und die Grenzabfertigung in Verkehrsmitteln während der Fahrt;
+
 3.
 
-Abkommen vom 28. September 1960125 zwischen der Schweiz und Frankreich über die nebeneinander liegenden Grenzabfertigungsstellen und die
+Abkommen vom 28. September 1960172 zwischen der Schweiz und Frankreich über die nebeneinander liegenden Grenzabfertigungsstellen und die
 Grenzabfertigung während der Fahrt;
 
 4.
 
-Abkommen vom 11. März 1961126 zwischen der Schweizerischen Eidgenossenschaft und der Italienischen Republik über die nebeneinander liegenden
+Abkommen vom 11. März 1961173 zwischen der Schweizerischen Eidgenossenschaft und der Italienischen Republik über die nebeneinander liegenden
 Grenzabfertigungsstellen und die Grenzabfertigung während der Fahrt.
 
-Art. 242a127
+Art. 242a174
 
 Vollzugsbestimmungen
 (Art. 130 ZG)
@@ -6119,7 +6444,32 @@ Nachforderung des Bundesamtes für Landwirtschaft
 
 Bei Einfuhren landwirtschaftlicher Erzeugnisse, für die Kontingentszollansätze
 festgelegt sind und die widerrechtlich zum Kontingentszollansatz oder einem reduzierten Ansatz eingeführt wurden, kann das Bundesamt für Landwirtschaft die
-Abgabendifferenz im Auftrag der Zollverwaltung in Rechnung stellen. Das Bundesamt für Landwirtschaft informiert die Zollverwaltung darüber.
+Abgabendifferenz im Auftrag der EZV in Rechnung stellen. Das Bundesamt für
+Landwirtschaft informiert die EZV darüber.
+
+168
+169
+170
+171
+172
+173
+174
+
+SR 0.631.21
+SR 172.010
+SR 0.631.252.913.690
+SR 0.631.252.916.320
+SR 0.631.252.934.95
+SR 0.631.252.945.460
+Eingefügt durch Ziff. I der V vom 22. April 2009, in Kraft seit 1. Juni 2009
+(AS 2009 1661).
+
+87
+
+631.01
+
+Zollordnung im Allgemeinen
+
 Art. 244
 
 Aufhebung und Änderung bisherigen Rechts
@@ -6136,57 +6486,90 @@ landwirtschaftlichen Erzeugnissen und Grundstoffen
 1 Als landwirtschaftliche Erzeugnisse und Grundstoffe nach Artikel 132 Absatz 7
 
 ZG gelten im Zollgebiet produzierte verwertbare Erzeugnisse aus Pflanzenbau und
-Nutztierhaltung im Sinne von Artikel 3 Absatz 1 Buchstabe a des Landwirtschaftsgesetzes vom 29. April 1998128.
+Nutztierhaltung im Sinne von Artikel 3 Absatz 1 Buchstabe a des Landwirtschaftsgesetzes vom 29. April 1998175.
 2 Die Oberzolldirektion unterbreitet ein Gesuch um Erteilung einer Bewilligung den
 
 betroffenen Organisationen und Bundesstellen zur Stellungnahme, wenn es für die
 Beurteilung der Voraussetzungen nach Artikel 132 Absatz 7 ZG oder nach Artikel
 46 Absatz 2 dieser Verordnung erforderlich ist.
-
-125
-126
-127
-
-SR 0.631.252.934.95
-SR 0.631.252.945.460
-Eingefügt durch Ziff. I der V vom 22. April 2009, in Kraft seit 1. Juni 2009
-(AS 2009 1661).
-128 SR 910.1
-
-83
-
-631.01
-Art. 246129
-
-Zollordnung im Allgemeinen
+Art. 246176
 
 Übergangsbestimmung zur Änderung vom 27. Juni 2012
 für die Schweizerische Post und die Konzessionäre
 
 Briefpostsendungen und Pakete, die von der Schweizerischen Post im Rahmen des
-Universaldienstes (Art. 3 und 4 des Postgesetzes vom 30. April 1997130) oder von
+Universaldienstes (Art. 3 und 4 des Postgesetzes vom 30. April 1997177) oder von
 privaten Anbieterinnen und Anbietern im Rahmen ihrer Konzession befördert werden, dürfen bis zum 30. Juni 2013 nach dem bisherigen Recht angemeldet werden.
+Art. 246a178
+
+Übergangsbestimmungen zur Änderung vom 18. November 2015
+
+1 Auf Anträge auf Erteilung des AEO-Status, die vor Inkrafttreten der Änderung
+
+vom 18. November 2015 eingereicht wurden, findet das neue Recht Anwendung.
+2 Für Verfahren der vorübergehenden Verwendung, die bei Inkrafttreten der Ände-
+
+rung vom 18. November 2015 nicht abgeschlossen sind, gilt das bisherige Recht.
+3 Für die folgenden sensiblen Waren, die im Zeitpunkt des Inkrafttretens der Ände-
+
+rung vom 18. November 2015 in einem Zollfreilager eingelagert sind, muss die
+Lagerhalterin oder der Lagerhalter spätestens ein Jahr nach Inkrafttreten der Änderung eine Bestandesaufzeichnung (Art. 182 Abs. 2) führen:
+
+175
+176
+
+a.
+
+Personenautomobile und Motorräder der Tarifnummern 8703 und 8711;
+
+b.
+
+Möbel der Tarifnummern 9401 und 9403.
+
+SR 910.1
+Fassung gemäss Ziff. I der V vom 27. Juni 2012, in Kraft seit 1. Aug. 2012
+(AS 2012 3837).
+177 [AS 1997 2452, 2000 2355 Anhang Ziff. 23, 2003 4297, 2006 2197 Anhang Ziff. 85,
+2007 5645. AS 2012 4993 Anhang Ziff. I]. Siehe heute: das Postgesetz vom
+17. Dez. 2010 (SR 783.1).
+178 Eingefügt durch Ziff. I der V vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 4917).
+
+88
+
+631.01
+
+Zollverordnung
+
+4 Die Lagerhalterin oder der Lagerhalter muss die folgenden Anforderungen spätes-
+
+tens ein Jahr nach Inkrafttreten der Änderung vom 18. November 2015 erfüllen:
+a.
+
+die in Artikel 183 Absätze 1 Buchstabe c und 1bis genannten Anforderungen
+an das Erstellen und Führen des Verzeichnisses der Mieterinnen und Mieter,
+der Untermieterinnen und Untermieter sowie der Einlagererinnen und Einlagerer;
+
+b.
+
+die in Artikel 184 Absatz 1 Buchstaben c, k und q sowie 2 genannten Anforderungen an das Erstellen und Führen der Bestandesaufzeichnung für sensible Waren.
+
 Art. 247
 
 Inkrafttreten
 
 Diese Verordnung tritt zusammen mit dem Zollgesetz vom 18. März 2005 in
-Kraft.131
+Kraft.179
 
-129
+179
 
-Fassung gemäss Ziff. I der V vom 27. Juni 2012, in Kraft seit 1. Aug. 2012
-(AS 2012 3837).
-130 [AS 1997 2452, 2000 2355 Anhang Ziff. 23, 2003 4297, 2006 2197 Anhang Ziff. 85,
-2007 5645. AS 2012 4993 Anhang Ziff. I]. Siehe heute: das Postgesetz vom
-17. Dez. 2010 (SR 783.1).
-131 Am 1. Mai 2007.
+Am 1. Mai 2007.
 
-84
+89
 
 631.01
 
-Zollverordnung
+Zollordnung im Allgemeinen
 
 Anhang 1
 (Art. 63 Abs. 1)
@@ -6241,74 +6624,78 @@ Tragbare Tonaufnahme- und Tonwiedergabegeräte (einschliesslich Diktiergeräte) 
 17. Tragbare medizinische Behandlungsgeräte sowie Einwegzubehör
 18. Mobiltelefone, Pager
 19. Fahrräder
-
-85
-
-631.01
-
-Zollordnung im Allgemeinen
-
 20. Sportausrüstungen aller Art, wie Bergsteiger- und Fischereiausrüstungen,
 Bobsleighs, Sportschlitten, Eishockey- und Skiausrüstungen, Curlingsteine,
 Modellflugzeuge mit Fernsteuerungseinrichtungen, Taucherausrüstungen,
 motorlose Hängegleiter, Surfbretter, Tennis- und Golfausrüstungen, Paddeloder Schlauchboote ohne Motor, Kanus, Kajaks (auch gemeinsam von
 Mannschaften eingeführt)
+
+90
+
+Zollverordnung
+
+631.01
+
 21. Campingausrüstungen aller Art, wie Zelte, Sonnenschirme, Kochherde,
 Kühlschränke, Geschirr, Tische, Stühle, Bettzeug, Butangasflaschen
 22. Zwei Jagd- oder Sportwaffen bzw. eine Jagd- und eine Sportwaffe mit der
 dazugehörigen Munition
 23. Andere Gegenstände, die offensichtlich persönlicher Natur sind
 
-86
+91
 
 631.01
 
-Zollverordnung
+Zollordnung im Allgemeinen
 
-Anhang 2132
+Anhang 2180
 (Art. 182 Abs. 2)
 
 Sensible Waren
 Als sensible Waren gelten:
 
-132
-133
-134
-135
-136
-137
-138
-139
+180
+
+181
+182
+183
+184
+185
+
+92
 
 1.
 
-Waren, unabhängig von der Menge, mit erhöhtem Betrugsrisiko nach Anhang I des Übereinkommens vom 20. Mai 1987133 über ein gemeinsames
-Versandverfahren
+…
 
 2.
 
 Tiere und Pflanzen, Teile solcher Tiere und Pflanzen sowie Erzeugnisse, die
 daraus hergestellt sind, nach Artikel 1 der Verordnung vom 4. September
-2013134 über den Verkehr mit Tieren und Pflanzen geschützter Arten
+2013181 über den Verkehr mit Tieren und Pflanzen geschützter Arten
 
 3.
 
-Kriegsmaterial nach Artikel 5 des Kriegsmaterialgesetzes vom 13. Dezember 1996135
+Kriegsmaterial nach Artikel 5 des Kriegsmaterialgesetzes vom 13. Dezember 1996182
 
 4.
 
 Waffen, Waffenzubehör und Munition nach Artikel 4 des Waffengesetzes
-vom 20. Juni 1997136
+vom 20. Juni 1997183
 
 5.
 
-folgende Waren im Sinne des ZTG137:
+folgende Waren im Sinne des ZTG184:
+– alkoholische Getränke der Tarifnummern 2204–2208
+– Tabakfabrikate der Tarifnummern 2402 und 2403
 – Banknoten und Wertpapiere der Tarifnummer 4907
 – Münzen der Tarifnummer 7118
 – Perlen, Diamanten, Edelsteine, Schmucksteine, Edelmetalle und Edelmetallplattierungen sowie Waren daraus (ex Zolltarifkapitel 71)
 – Bijouterie, Juwelierwaren (ex Zolltarifkapitel 71)
+– Personenautomobile und Motorräder der Tarifnummern 8703 und 8711
 – Uhrmacherwaren der Tarifnummern 9101
 – Pendulettes, Pendulen und Standuhren aus Edelmetallen und Edelmetallplattierungen der Tarifnummern 9103 und 9105
+– Möbel der Tarifnummern 9401 und 9403
 – Kunstgegenstände, Sammlungsstücke und Antiquitäten der Tarifnummern 9701–9706
 
 6.
@@ -6318,54 +6705,52 @@ Zur Ausfuhr veranlagte Waren nach Artikel 65 Absatz 2 ZG
 7.
 
 Nukleare Güter und radioaktive Abfälle nach Artikel 3 Buchstaben h und i
-des Kernenergiegesetzes vom 21. März 2003138
-
-8.
-
-Betäubungsmittel nach Artikel 1 des Betäubungsmittelgesetzes vom 3. Oktober 1951139
+des Kernenergiegesetzes vom 21. März 2003185
 
 Bereinigt gemäss Anhang Ziff. II 1 der V vom 4. Sept. 2013 über den Verkehr mit Tieren
-und Pflanzen geschützter Arten, in Kraft seit 1. Okt. 2013 (AS 2013 3111).
-SR 0.631.242.04
+und Pflanzen geschützter Arten (AS 2013 3111) und gemäss Ziff. II der V vom
+18. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4917).
 SR 453.0
 SR 514.51
 SR 514.54
 SR 632.10
 SR 732.1
-SR 812.121
 
-87
+Zollverordnung
 
 631.01
+
+8.
+
+Betäubungsmittel nach Artikel 1 des Betäubungsmittelgesetzes vom 3. Oktober 1951186
+
 9.
 
-Zollordnung im Allgemeinen
-
 Vorläuferchemikalien und andere Chemikalien nach den Artikeln 1 und 2
-der Vorläuferverordnung Swissmedic vom 8. November 1996140
+der Vorläuferverordnung Swissmedic vom 8. November 1996187
 
 10. Arzneimittel nach Artikel 4 Absatz 1 Buchstabe a des Heilmittelgesetzes
-vom 15. Dezember 2000141
+vom 15. Dezember 2000188
 11. Sprengstoffe, Zündmittel, pyrotechnische Gegenstände und Schiesspulver
 nach den Artikeln 5, 6, 7 und 7a des Sprengstoffgesetzes vom 25. März
-1977142
-12. Güter nach Artikel 3 der Güterkontrollverordnung vom 25. Juni 1997143
+1977189
+12. Güter nach Artikel 3 der Güterkontrollverordnung vom 25. Juni 1997190
 13. Waren, für die der Bundesrat Zwangsmassnahmen nach Artikel 184 Absatz
-3 der Bundesverfassung144 und nach Artikel 2 des Embargogesetzes vom
-22. März 2002145 erlassen hat
+3 der Bundesverfassung191 und nach Artikel 2 des Embargogesetzes vom
+22. März 2002192 erlassen hat
 14. Kulturgüter nach Artikel 2 Absatz 1 des Kulturgütertransfergesetzes vom
-20. Juni 2003146
+20. Juni 2003193
 
-140
-141
-142
-143
-144
-145
-146
+186
+187
+188
+189
+190
+191
+192
+193
 
-88
-
+SR 812.121
 [AS 1997 211, 2001 3159 3160, 2005 4839, 2010 1239. AS 2011 2561 Art. 86]. Siehe
 heute: die V vom 25. Mai 2011 über die Betäubungsmittelkontrolle (SR 812.121.1).
 SR 812.21
@@ -6375,9 +6760,12 @@ SR 101
 SR 946.231
 SR 444.1
 
-Zollverordnung
+93
 
 631.01
+
+Zollordnung im Allgemeinen
+
 Anhang 3
 (Art. 244 Abs. 1)
 
@@ -6385,62 +6773,64 @@ Aufhebung bisherigen Rechts
 Folgende Erlasse werden aufgehoben:
 1.
 
-Verordnung vom 10. Juli 1926147 zum Zollgesetz
+Verordnung vom 10. Juli 1926194 zum Zollgesetz
 
 2.
 
-Verordnung vom 3. Februar 1999148 über die Zollabfertigung mit elektronischer Datenübermittlung
+Verordnung vom 3. Februar 1999195 über die Zollabfertigung mit elektronischer Datenübermittlung
 
 3.
 
-Bundesratsbeschlüsse vom 29. April 1892149, 15. Juni 1892150 und 3. März
-1911151 über den Ausschluss von Samnaun und Sampuoir aus der Zolllinie
+Bundesratsbeschlüsse vom 29. April 1892196, 15. Juni 1892197 und 3. März
+1911198 über den Ausschluss von Samnaun und Sampuoir aus der Zolllinie
 
 4.
 
-Bundesratsbeschluss vom 21. Juli 1942152 betreffend Ermächtigung des Eidgenössischen Finanz- und Zolldepartements zur Schaffung unterschiedlicher
+Bundesratsbeschluss vom 21. Juli 1942199 betreffend Ermächtigung des Eidgenössischen Finanz- und Zolldepartements zur Schaffung unterschiedlicher
 Ansätze für gewisse Waren
 
 5.
 
-Verordnung vom 13. Januar 1993153 über das Zollverfahren für zugelassene
+Verordnung vom 13. Januar 1993200 über das Zollverfahren für zugelassene
 Versender und Empfänger
 
 6.
 
-Verordnung vom 17. Mai 1995154 über das Zollverfahren für offene Zolllager
+Verordnung vom 17. Mai 1995201 über das Zollverfahren für offene Zolllager
 
 7.
 
-Verordnung vom 30. Januar 2002155 über Abgabenerleichterungen im Reisendenverkehr
+Verordnung vom 30. Januar 2002202 über Abgabenerleichterungen im Reisendenverkehr
 
 8.
 
-Verordnung vom 19. Juli 1960156 über die Zwischenabfertigung von Strassenfahrzeugen
+Verordnung vom 19. Juli 1960203 über die Zwischenabfertigung von Strassenfahrzeugen
 
 9.
 
-Eisenbahnzollordnung vom 6. Dezember 1926157
+Eisenbahnzollordnung vom 6. Dezember 1926204
 
-10. Schiffszollordnung vom 1. November 1940158
-11. Luftzollordnung vom 7. Juli 1950159
-12. Postzollordnung vom 2. Februar 1972160
+10. Schiffszollordnung vom 1. November 1940205
+11. Luftzollordnung vom 7. Juli 1950206
+12. Postzollordnung vom 2. Februar 1972207
 
-147
+194
 
-148
-149
-150
-151
-152
-153
-154
-155
-156
-157
-158
-159
-160
+195
+196
+197
+198
+199
+200
+201
+202
+203
+204
+205
+206
+207
+
+94
 
 [BS 6 514; AS 1957 1002, 1960 261, 1961 1178, 1965 915, 1972 156, 1973 651,
 1974 1949, 1993 1054, 1995 1818, 1997 1630 2779 Ziff. II 35, 1999 704 Ziff. II 15,
@@ -6459,28 +6849,24 @@ In der AS nicht veröffentlicht.
 [AS 1950 623, 1951 968 Art. 3, 1961 326, 1990 1645, 1998 1533]
 [AS 1972 337, 1981 621, 1997 2779 Ziff. II 36, 2002 1366]
 
-89
+Zollverordnung
 
 631.01
 
-Zollordnung im Allgemeinen
-
-13. Bundesratsbeschluss vom 28. September 1962161 über Zollerleichterungen
+13. Bundesratsbeschluss vom 28. September 1962208 über Zollerleichterungen
 für frische Milch aus der ausländischen Wirtschaftszone
-14. Bundesratsbeschluss vom 26. August 1958162 über die Einfuhr von Leuchtgas in die schweizerische Wirtschaftszone
-15. Bundesratsbeschluss vom 21. Februar 1968163 über die zinsfreie Transitlagerung von Waren in den Rheinhäfen
-16. Verordnung vom 9. Mai 1990164 über Vereinfachungen im Zollverfahren
-17. Verordnung vom 18. Mai 2005165 über die Zuständigkeit der Oberzolldirektion im Bereich der höheren Berufsbildung für das Personal der Zollverwaltung
-18. Bundesratsbeschluss vom 31. Mai 1966166 über die Zollfreiheit von Treibstoffen für nichtgewerbsmässige Auslandflüge
+14. Bundesratsbeschluss vom 26. August 1958209 über die Einfuhr von Leuchtgas in die schweizerische Wirtschaftszone
+15. Bundesratsbeschluss vom 21. Februar 1968210 über die zinsfreie Transitlagerung von Waren in den Rheinhäfen
+16. Verordnung vom 9. Mai 1990211 über Vereinfachungen im Zollverfahren
+17. Verordnung vom 18. Mai 2005212 über die Zuständigkeit der Oberzolldirektion im Bereich der höheren Berufsbildung für das Personal der EZV
+18. Bundesratsbeschluss vom 31. Mai 1966213 über die Zollfreiheit von Treibstoffen für nichtgewerbsmässige Auslandflüge
 
-161
-162
-163
-164
-165
-166
-
-90
+208
+209
+210
+211
+212
+213
 
 [AS 1962 1113]
 [AS 1958 590]
@@ -6489,27 +6875,30 @@ für frische Milch aus der ausländischen Wirtschaftszone
 [AS 2005 2205]
 [AS 1966 753, 1987 2367]
 
-Zollverordnung
-
-631.01
-Anhang 4
-(Art. 244 Abs. 2)
-
-Änderung bisherigen Rechts
-Die nachstehenden Verordnungen werden wie folgt geändert:
-…167
-
-167
-
-Die Änderungen können unter AS 2007 1469 konsultiert werden.
-
-91
+95
 
 631.01
 
 Zollordnung im Allgemeinen
 
-Anhang 5168
+Anhang 4
+(Art. 244 Abs. 2)
+
+Änderung bisherigen Rechts
+Die nachstehenden Verordnungen werden wie folgt geändert:
+…214
+
+214
+
+96
+
+Die Änderungen können unter AS 2007 1469 konsultiert werden.
+
+631.01
+
+Zollverordnung
+
+Anhang 5215
 (Art. 112h Abs. 2)
 
 Entsprechung von Bestimmungen des schweizerischen und
@@ -6518,37 +6907,35 @@ schweizerisches Recht
 
 liechtensteinisches Recht
 
-Art. 662–670 Obligationenrecht169
+Art. 662–670 Obligationenrecht216
 
 Art. 1048–1121 Personen- und
-Gesellschaftsrecht170
+Gesellschaftsrecht217
 Art. 1045–1062a Personen- und
 Gesellschaftsrecht
 Art. 5–15 Verordnung zum Personen- und
-Gesellschaftsrecht172
-Art. 6–9 Konkursordnung174
-Art. 1–3 Nachlassvertragsgesetz175
-Art. 2a Kundmachungsgesetz176 i. V. m.
+Gesellschaftsrecht219
+Art. 6–9 Konkursordnung221
+Art. 1–3 Nachlassvertragsgesetz222
+Art. 2a Kundmachungsgesetz223 i. V. m.
 Art. 96–98 ZV
 
 Art. 957–963 Obligationenrecht
 Geschäftsbücherverordnung
-vom 24. April 2002171
-Art. 166 und 190–193 SchKG173
+vom 24. April 2002218
+Art. 166 und 190–193 SchKG220
 Art. 293 SchKG
 Art. 96–98 ZV
 
-168
-169
-170
-171
-172
-173
-174
-175
-176
-
-92
+215
+216
+217
+218
+219
+220
+221
+222
+223
 
 Eingefügt durch Ziff. II der V vom 27. Nov. 2009, in Kraft seit 1. Jan. 2010
 (AS 2009 6233).
@@ -6560,3 +6947,11 @@ SR 281.1
 LR 282.0
 LR 284.0
 LR 170.550
+
+97
+
+631.01
+
+98
+
+Zollordnung im Allgemeinen
