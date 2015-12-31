@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "211.211"
 title: "Beurkundungsverordnung"
 lang: "de"
-version: "2010-02-01"
-source: "https://ar.clex.ch/api/de/texts_of_law/211.211/versions/200/show_as_json"
+version: "2016-01-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/211.211/versions/977/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2629"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Beurkundungsverordnung
 
 (BeurkV)
 
-vom 26.01.2010 (Stand 01.02.2010)
+vom 26.01.2010 (Stand 01.01.2016)
 
 Der Regierungsrat von Appenzell Ausserrhoden,
 
@@ -60,9 +60,9 @@ verordnet:
 
 ###### Art. 6 e) Stempel
 
-<sup>1</sup> Die öffentlichen Urkundspersonen gemäss Art. 2 Abs. 1–4 BeurkG beziehen beim Departement Inneres und Kultur einen einheitlichen Beurkundungsstempel zum Selbstkostenpreis.
+<sup>1</sup> Die öffentlichen Urkundspersonen gemäss Art. 2 Abs. 1–4 BeurkG beziehen beim Departement Inneres und Sicherheit einen einheitlichen Beurkundungsstempel zum Selbstkostenpreis. \*
 
-<sup>2</sup> Die Beglaubigungspersonen gemäss Art. 2 Abs. 5 BeurkG beziehen beim Departement Inneres und Kultur einen einheitlichen Beglaubigungsstempel zum Selbstkostenpreis.
+<sup>2</sup> Die Beglaubigungspersonen gemäss Art. 2 Abs. 5 BeurkG beziehen beim Departement Inneres und Sicherheit einen einheitlichen Beglaubigungsstempel zum Selbstkostenpreis. \*
 
 ###### Art. 7 Grundbuchsachen a) Begriff (Art. 2 Abs. 1 BeurkG)
 
@@ -126,12 +126,16 @@ Lf. Nr. / Abl. 1142
 | Beschluss | Inkrafttreten | Element | Änderung | Lf. Nr. / Abl. |
 |---|---|---|---|---|
 | 26.01.2010 | 01.02.2010 | Erlass | Erstfassung | 1142 |
+| 11.05.2015 | 01.01.2016 | Art. 6 Abs. 1 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 6 Abs. 2 | geändert | 1287 / 2015, S. 588 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Lf. Nr. / Abl. |
 |---|---|---|---|---|
 | Erlass | 26.01.2010 | 01.02.2010 | Erstfassung | 1142 |
+| Art. 6 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 6 Abs. 2 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
 
 [^1]: BeurkG (bGS 211.2)
 [^2]: FusG (SR 221.301)
