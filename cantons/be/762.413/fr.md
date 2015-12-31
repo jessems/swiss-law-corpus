@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "762.413"
 title: "Verordnung über die regionalen Verkehrskonferenzen"
 lang: "fr"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/131144/fr"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/131155/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23313"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance
 sur les conférences régionales des transports (OCRT)
-du 24.10.2007 (état au 01.01.2015)
+du 24.10.2007 (état au 01.01.2016)
 
 Le Conseil-exécutif du canton de Berne,
 vu l’article 139, alinéas 1 et 3 de la loi du 16 mars 1998 sur les communes
@@ -65,15 +65,15 @@ RSB 762.4
 07-118
 2)
 
-2
-
 762.413
+
+2
 
 Art. 3
 Double affiliation, droit d’accueil
 1
-Le Conseil-exécutif peut approuver la double affiliation d’une commune, sur sa
-demande, si elle est située dans la zone limitrophe entre deux conférences
+Le Conseil-exécutif peut approuver la double affiliation d’une commune, sur
+sa demande, si elle est située dans la zone limitrophe entre deux conférences
 régionales des transports voisines. La commune et la CRT voisine règlent les
 détails, notamment les modalités de la consultation et le montant des
 contributions.
@@ -97,7 +97,8 @@ une conférence régionale est créée d’après les dispositions de la LCo.
 La dissolution d’une CRT selon l’alinéa 1, lettre a ou b nécessite l’approbation
 du Conseil-exécutif.
 
-2 Procédure à suivre en cas de création d’une conférence régionale
+2 Procédure à suivre en cas de création d’une conférence
+régionale
 Art. 5
 1
 Lorsqu’une conférence régionale est créée, elle remplace la CRT existante
@@ -120,21 +121,21 @@ Pour passer de la CRT à laquelle elle appartient à celle qui est déterminée 
 annexe, une commune bénéficie d’un délai de transition jusqu’au 31 décembre
 2009. Ce délai de transition ne s’applique pas lorsque, dans le périmètre
 concerné, une conférence régionale est mise en place (art. 7).
-2
-
-L’annexe définit les communes concernées et le délai de transition pour le
-changement.
 
 3
 
 762.413
 
+2
+
+L’annexe définit les communes concernées et le délai de transition pour le
+changement.
 3
 
-Les communes concernées peuvent, avec l’approbation des CRT intéressées,
-passer de la CRT dont elles faisaient partie jusqu’ici à la CRT fixée dans
-l’annexe, avant le terme du délai de transition défini à l’alinéa 1. L’ancienne et la
-nouvelle CRT adaptent leurs statuts en conséquence.
+Les communes concernées peuvent, avec l’approbation des CRT
+intéressées, passer de la CRT dont elles faisaient partie jusqu’ici à la CRT fixée
+dans l’annexe, avant le terme du délai de transition défini à l’alinéa 1.
+L’ancienne et la nouvelle CRT adaptent leurs statuts en conséquence.
 Art. 7
 
 Réglementation transitoire lors de la création d’une conférence
@@ -168,39 +169,38 @@ bernois (CRT 1) / Conférence régionale de Biel/Bienne-SeelandJura bernois
 Communes de la CRT 1 / Conférence régionale de Biel/Bienne-Seeland-Jura
 bernois:
 
-4
-
 762.413
 
-Aarberg, Aegerten, Arch, Bangerten (au plus tard dès le 1.1.2010) 1), Bargen
-(BE), Bellmund, Belprahon, Biel/Bienne, Brügg, Brüttelen, Büetigen, Bühl,
-Büren an der Aare, Champoz, Corcelles (BE), Corgémont, Cormoret, Cortébert,
-Court, Courtelary, Crémines, Diessbach bei Büren, Dotzigen, Epsach, Erlach,
-Eschert, Evilard, Finsterhennen, Gals, Gampelen, Grandval, Grossaffoltern,
-Hagneck, Hermrigen, Ins (Anet), Ipsach, Jens, Kallnach, Kappelen, La Ferrière,
-La Neuveville, Lengnau (BE), Leuzigen, Ligerz, Loveresse, Lüscherz, Lyss,
-Meienried, Meinisberg, Merzligen, Mont-Tramelan, Mörigen, Moutier,
-Müntschemier, Nidau, Nods, Oberwil bei Büren, Orpund, Orvin, Perrefitte, PéryLa Heutte, 70a. Petit-Val, Pieterlen, Plateau de Diesse, Port, Radelfingen,
-Rapperswil (BE) (au plus tard dès le 1.1.2010) 2), Rebévelier, Reconvilier, Renan
-(BE), Roches (BE), Romont (BE), Rüti bei Büren, Safnern, Saicourt, Sauge,
-Saules (BE), Schelten, Scheuren, Schüpfen (au plus tard dès le 1.1.2010) 3),
-Schwadernau, Seedorf (BE), Seehof, Siselen, Sonceboz-Sombeval, Sonvilier,
-Sorvilier, St-Imier, Studen (BE), Sutz-Lattrigen, Täuffelen, Tavannes, Tramelan,
-Treiten, Tschugg, Twann-Tüscherz , Valbirse, Villeret, Vinelz, Walperswil, Wengi
-bei Büren, Worben *
+4
+
+Aarberg, Aegerten, Arch, Bargen (BE), Bellmund, Belprahon, Biel/Bienne,
+Brügg, Brüttelen, Büetigen, Bühl, Büren an der Aare, Champoz, Corcelles (BE),
+Corgémont, Cormoret, Cortébert, Court, Courtelary, Crémines, Diessbach bei
+Büren, Dotzigen, Epsach, Erlach, Eschert, Evilard, Finsterhennen, Gals,
+Gampelen, Grandval, Grossaffoltern, Hagneck, Hermrigen, Ins (Anet), Ipsach,
+Jens, Kallnach, Kappelen, La Ferrière, La Neuveville, Lengnau (BE), Leuzigen,
+Ligerz, Loveresse, Lüscherz, Lyss, Meienried, Meinisberg, Merzligen, MontTramelan, Mörigen, Moutier, Müntschemier, Nidau, Nods, Oberwil bei Büren,
+Orpund, Orvin, Perrefitte, Péry-La Heutte, 70a. Petit-Val, Pieterlen, Plateau de
+Diesse, Port, Radelfingen, Rapperswil (BE) (au plus tard dès le 1.1.2010) 1),
+Rebévelier, Reconvilier, Renan (BE), Roches (BE), Romont (BE), Rüti bei
+Büren, Safnern, Saicourt, Sauge, Saules (BE), Schelten, Scheuren, Schüpfen
+(au plus tard dès le 1.1.2010)2), Schwadernau, Seedorf (BE), Seehof, Siselen,
+Sonceboz-Sombeval, Sonvilier, Sorvilier, St-Imier, Studen (BE), Sutz-Lattrigen,
+Täuffelen, Tavannes, Tramelan, Treiten, Tschugg, Twann-Tüscherz , Valbirse,
+Villeret, Vinelz, Walperswil, Wengi bei Büren, Worben *
 Art. A1-2 * Conférence régionale des transports de la Haute-Argovie (CRT
 2) / Conférence régionale de la Haute-Argovie
 1
 Communes de la CRT 2 / Conférence régionale de la Haute-Argovie:
 Aarwangen, Attiswil, Auswil, Bannwil, Berken, Bettenhausen, Bleienbach,
 Busswil bei Melchnau, Dürrenroth (au plus tard jusqu'au 31.12.2009), Eriswil,
-Farnern, Gondiswil, Graben, Heimenhausen, Hermiswil, Herzogenbuchsee,
-Huttwil, Inkwill, Langenthal, Lotzwil, Madiswil, Melchnau, Niederbipp,
-Niederönz, Oberbipp, Obersteckholz, Ochlenberg, Oeschenbach, Reisiswil,
-Roggwil (BE), Rohrbach, Rohrbachgraben, Rumisberg, Rütschelen,
-Schwarzhäusern, Seeberg, Thörigen, Thunstetten, Ursenbach, Walliswil bei
-Niederbipp, Walliswil bei Wangen, Walterswil (BE), Wangen an der Aare,
-Wangenried, Wiedlisbach, Wolfisberg, Wynau, Wyssachen. *
+Farnern, Gondiswil, Graben, Heimenhausen, Herzogenbuchsee, Huttwil,
+Inkwill, Langenthal, Lotzwil, Madiswil, Melchnau, Niederbipp, Niederönz,
+Oberbipp, Obersteckholz, Ochlenberg, Oeschenbach, Reisiswil, Roggwil (BE),
+Rohrbach, Rohrbachgraben, Rumisberg, Rütschelen, Schwarzhäusern,
+Seeberg, Thörigen, Thunstetten, Ursenbach, Walliswil bei Niederbipp, Walliswil
+bei Wangen, Walterswil (BE), Wangen an der Aare, Wangenried, Wiedlisbach,
+Wolfisberg, Wynau, Wyssachen. *
 Art. A1-3 * Conférence régionale des transports de l'Emmental (CRT 3) /
 Conférence régionale de l'Emmental
 1
@@ -208,9 +208,7 @@ Communes de la CRT 3 / Conférence régionale de l'Emmental:
 
 1)
 2)
-3)
 
-auparavant: CRT Berne-Mittelland
 auparavant: CRT Berne-Mittelland
 auparavant: CRT Berne-Mittelland
 
@@ -220,8 +218,8 @@ auparavant: CRT Berne-Mittelland
 
 Aefligen, Affoltern im Emmental, Alchenstorf, Arni (BE) (au plus tard jusqu'au
 31.12.2009), Bätterkinden (au plus tard dès le 1.1.2010) 1), Biglen (au plus tard
-jusqu'au 31.12.2009), Bowil (au plus tard jusqu'au 31.12.2009), Brenzikofen (au
-plus tard jusqu'au 31.12.2009), Burgdorf, Dürrenroth (au plus tard dès le
+jusqu'au 31.12.2009), Bowil (au plus tard jusqu'au 31.12.2009), Brenzikofen
+(au plus tard jusqu'au 31.12.2009), Burgdorf, Dürrenroth (au plus tard dès le
 1.1.2010)2), Eggiwil, Ersigen, Freimettigen (au plus tard jusqu'au 31.12.2009),
 Grosshöchstetten (au plus tard jusqu'au 31.12.2009), Hasle bei Burgdorf,
 Häutligen (au plus tard jusqu'au 31.12.2009), Heimiswil, Hellsau, Herbligen (au
@@ -229,18 +227,18 @@ plus tard jusqu'au 31.12.2009), Hindelbank (au plus tard dès le 1.1.2010) 3),
 Höchstetten, Kernenried (au plus tard dès le 1.1.2010) 4), Kirchberg (BE),
 Konolfingen (au plus tard jusqu'au 31.12.2009), Koppigen, Krauchthal (au plus
 tard dès le 1.1.2010)5), Landiswil (au plus tard jusqu'au 31.12.2009), Langnau
-im Emmental, Lauperswil, Linden (au plus tard jusqu'au 31.12.2009), Lützelflüh,
-Lyssach, Mirchel (au plus tard jusqu'au 31.12.2009), Mötschwil, Niederhünigen
-(au plus tard jusqu'au 31.12.2009), Niederösch, Oberburg, Oberdiessbach (au
-plus tard jusqu'au 31.12.2009), Oberhünigen (au plus tard jusqu'au
-31.12.2009), Oberösch, Oberthal (au plus tard jusqu'au 31.12.2009),
-Röthenbach im Emmental, Rüderswil, Rüdtligen-Alchenflüh, Rüegsau,
-Rumendingen, Rüti bei Lyssach, Schangnau, Schlosswil (au plus tard jusqu'au
-31.12.2009), Signau, Sumiswald, Trachselwald, Trub, Trubschachen,
-Utzenstorf, Walkringen (au plus tard jusqu'au 31.12.2009), Wiler bei Utzenstorf,
-Willadingen, Wynigen, Zäziwil (au plus tard jusqu'au 31.12.2009), Zielebach. *
-Art. A1-4 * Conférence régionale des transports de Berne-Mittelland (CRT 4) /
-Conférence régionale de Berne-Mittelland
+im Emmental, Lauperswil, Linden (au plus tard jusqu'au 31.12.2009),
+Lützelflüh, Lyssach, Mirchel (au plus tard jusqu'au 31.12.2009), Mötschwil,
+Niederhünigen (au plus tard jusqu'au 31.12.2009), Oberburg, Oberdiessbach
+(au plus tard jusqu'au 31.12.2009), Oberhünigen (au plus tard jusqu'au
+31.12.2009), Oberthal (au plus tard jusqu'au 31.12.2009), Röthenbach im
+Emmental, Rüderswil, Rüdtligen-Alchenflüh, Rüegsau, Rumendingen, Rüti bei
+Lyssach, Schangnau, Schlosswil (au plus tard jusqu'au 31.12.2009), Signau,
+Sumiswald, Trachselwald, Trub, Trubschachen, Utzenstorf, Walkringen (au plus
+tard jusqu'au 31.12.2009), Wiler bei Utzenstorf, Willadingen, Wynigen, Zäziwil
+(au plus tard jusqu'au 31.12.2009), Zielebach. *
+Art. A1-4 * Conférence régionale des transports de Berne-Mittelland (CRT
+4) / Conférence régionale de Berne-Mittelland
 1
 Communes de la CRT 4 / Conférence régionale de Berne-Mittelland:
 
@@ -256,14 +254,14 @@ auparavant: CRT Berne-Mittelland
 auparavant: CRT Berne-Mittelland
 auparavant: CRT Berne-Mittelland
 
-6
-
 762.413
+
+6
 
 Allmendingen, Arni (BE) (au plus tard dès le 1.1.2010) 1), Bangerten (au plus
 tard jusqu'au 31.12.2009), Bäriswil, Bätterkinden (au plus tard jusqu'au
 31.12.2009), Belp, Bern, Biglen (au plus tard dès le 1.1.2010) 2), Bolligen, Bowil
-(au plus tard dès le 1.1.2010) 3), Bremgarten bei Bern, Brenzikofen (au plus tard
+(au plus tard dès le 1.1.2010)3), Bremgarten bei Bern, Brenzikofen (au plus tard
 dès le 1.1.2010)4), Clavaleyres, Deisswil bei Münchenbuchsee, Diemerswil,
 Ferenbalm, Fraubrunnen, Frauenkappelen, Freimettigen (au plus tard dès le
 1.1.2010)5), Gelterfingen, Gerzensee, Golaten, Grosshöchstetten (au plus tard
@@ -327,7 +325,7 @@ auparavant: CRT Emmental
 762.413
 
 Schwarzenburg, Stettlen, Tägertschi, Toffen, Urtenen-Schönbühl, Vechigen,
-Wald (BE), Walkringen (au plus tard dès le 1.1.2010)1), Wichtrach, Wiggiswil,
+Wald (BE), Walkringen (au plus tard dès le 1.1.2010) 1), Wichtrach, Wiggiswil,
 Wileroltigen, Wohlen bei Bern, Worb, Zäziwil (au plus tard dès le 1.1.2010) 2),
 Zollikofen, Zuzwil (BE). *
 Art. A1-5 * Conférence régionale des transports de l'Oberland occidental
@@ -337,10 +335,8 @@ Communes de la CRT 5 / Conférence régionale de Thoune-Oberland
 occidental:
 Adelboden, Aeschi bei Spiez, Amsoldingen, Blumenstein, Boltigen,
 Buchholterberg, Burgistein, Därstetten, Diemtigen, Eriz, Erlenbach im
-Simmental,
-Fahrni,
-Forst-Längenbühl,
-Frutigen,
+Simmental, Fahrni,
+Forst-Längenbühl, Frutigen,
 Gsteig,
 Gurzelen,
 Heiligenschwendi, Heimberg, Hilterfingen, Homberg, Horrenbach-Buchen,
@@ -374,9 +370,9 @@ Au nom du Conseil-exécutif,
 le président: Gasche
 le chancelier: Nuspliger
 
-8
-
 762.413
+
+8
 
 Tableau des modifications par date de décision
 Décision
@@ -397,6 +393,9 @@ Décision
 06.11.2013
 13.11.2013
 12.11.2014
+28.10.2015
+28.10.2015
+28.10.2015
 
 Entrée en
 vigueur
@@ -417,6 +416,9 @@ vigueur
 01.01.2014
 01.01.2014
 01.01.2015
+01.01.2016
+01.01.2016
+01.01.2016
 
 Elément
 
@@ -441,8 +443,14 @@ Art. A1-5
 Art. A1-6
 Art. A1-4
 Art. A1-1
+Art. A1-1 al. 1
+Art. A1-2 al. 1
+Art. A1-3 al. 1
 
 première version
+modifié
+modifié
+modifié
 modifié
 modifié
 modifié
@@ -477,6 +485,9 @@ modifié
 13-98
 13-101
 14-111
+15-89
+15-89
+15-89
 
 9
 
@@ -492,10 +503,13 @@ Art. A1-1
 Art. A1-1 al. 1
 Art. A1-1 al. 1
 Art. A1-1 al. 1
+Art. A1-1 al. 1
 Art. A1-2
 Art. A1-2 al. 1
 Art. A1-2 al. 1
+Art. A1-2 al. 1
 Art. A1-3
+Art. A1-3 al. 1
 Art. A1-3 al. 1
 Art. A1-4
 Art. A1-4 al. 1
@@ -510,11 +524,14 @@ Art. A1-6
 11.11.2009
 22.12.2010
 07.11.2012
+28.10.2015
 01.12.2010
 15.10.2008
 11.11.2009
+28.10.2015
 06.11.2013
 15.10.2008
+28.10.2015
 13.11.2013
 15.10.2008
 11.11.2009
@@ -530,11 +547,14 @@ vigueur
 01.01.2010
 01.01.2011
 01.01.2013
+01.01.2016
 01.01.2011
 01.01.2009
 01.01.2010
+01.01.2016
 01.01.2014
 01.01.2010
+01.01.2016
 01.01.2014
 01.01.2010
 01.01.2010
@@ -564,17 +584,23 @@ modifié
 modifié
 modifié
 modifié
+modifié
+modifié
+modifié
 
 07-118
 14-111
 09-142
 11-6
 12-104
+15-89
 10-105
 08-115
 09-142
+15-89
 13-98
 08-115
+15-89
 13-101
 08-115
 09-142
