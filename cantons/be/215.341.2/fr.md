@@ -1,10 +1,10 @@
 ---
 jurisdiction: "BE"
 number: "215.341.2"
-title: "Geodatenverordnung"
+title: "Kantonale Geoinformationsverordnung"
 lang: "fr"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/120649/fr"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/120657/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21827"
 format: "pdf"
 ---
@@ -14,288 +14,701 @@ format: "pdf"
 215.341.2
 
 Ordonnance
-sur les données géographiques (ODGéo)
-du 27.04.2005 (état au 01.01.2015)
+cantonale sur la géoinformation (OCGéo)
+du 11.11.2015 (état au 01.01.2016)
 
 Le Conseil-exécutif du canton de Berne,
-vu l’article 46, alinéa 1 de la loi du 15 janvier 1996 sur la mensuration officielle
-(LMO)1) et l’article 36, alinéa 1 de l'ordonnance du Conseil fédéral du 18
-novembre 1992 sur la mensuration officielle (OMO) 2),
+vu les articles 10, alinéa 2, 11, alinéa 4, 12, alinéa 1, 14, alinéa 4, 15, alinéa 3,
+16, alinéa 3, 20, alinéa 2, 21, alinéa 5, 25, alinéa 1, 31, alinéa 2, 33, alinéa 2,
+44, alinéa 4, 47, 51, alinéa 4, 52, alinéa 2 et 67 de la loi cantonale du 8 juin
+2015 sur la géoinformation (LCGéo)1),
 sur proposition de la Direction des travaux publics, des transports et de
-l'énergie,
-arrête
+l’énergie,
+arrête:
 
-1 Principes
+1 Dispositions générales
 Art. 1
+Objet
 1
-Le canton gère les données géographiques de façon à ce que ses services
-administratifs puissent les utiliser de manière efficace. Il exploite des systèmes
-de traitement de données adaptés à cette fin.
+La présente ordonnance contient les dispositions d’exécution de la loi
+cantonale du 8 juin 2015 sur la géoinformation (LCGéo), pour autant qu’il
+n’existe pas d’ordonnances particulières à ce sujet.
+Art. 2
+
+Catalogue cantonal des géodonnées de base et catalogue des
+autres géodonnées
+1
+L’annexe 1 comprend le catalogue des géodonnées de base relevant du droit
+fédéral, pour lesquelles le canton ou les communes sont compétentes.
 2
 
-Il arrête les exigences qualitatives et techniques liées aux données
-géographiques de manière à faciliter leur échange et à permettre leur utilisation
-à grande échelle. Il les structure et les documente de manière uniforme.
+L’annexe 2 comprend le catalogue des géodonnées de base relevant du droit
+cantonal.
 3
 
-Il utilise les données disponibles pour les tâches cantonales liées au territoire.
-Il se procure les données géographiques manquantes de manière coordonnée.
-Les données géographiques ne sont saisies qu’une seule fois, puis mises à jour
-en fonction des besoins.
+L’annexe 3 comprend le catalogue des autres géodonnées d’importance
+cantonale.
 4
 
-Les services administratifs cantonaux s’assurent mutuellement un accès
-simple et direct à leurs données géographiques respectives. Les restrictions
-fondées sur la législation en matière de protection des données sont réservées.
+Sur la base de ces annexes, l’Office de l’information géographique gère un
+répertoire des géodonnées de base disponibles, des produits qui en sont
+dérivés et des autres géodonnées.
 
 1)
 
 RSB 215.341
-RS 211.432.2
 * Tableaux des modifications à la fin du document
-05-36
-2)
-
-2
+15-95
 
 215.341.2
 
-2 Définitions
-Art. 2
-1
-Les données géographiques sont toutes les données à référence spatiale.
-Elles reproduisent les traits caractéristiques de surfaces de terrain, lieux et
-objets déterminés, en particulier sous l’angle de leur situation, nature,
-exploitation et statut juridique.
 2
 
-Les modèles de données géographiques sont des représentations de la
-réalité. Ils définissent la structure et le contenu de données géographiques.
-
-3 Collection cantonale de données géographiques
 Art. 3
-Principe
+Harmonisation
 1
-Les données géographiques présentant un intérêt pour plusieurs services
-administratifs sont intégrées dans la collection cantonale de données
-géographiques.
-Art. 4
-Conditions
-1
-L’intégration de données dans la collection
-géographiques suppose en particulier que celles-ci
+Avec le concours des services compétents au sens de l’article 6 LCGéo et
+des services spécialisés du canton au sens de l’article 7 LCGéo, l’Office de
+l’information géographique désigne les normes à respecter obligatoirement et
+édicte des prescriptions. Il tient compte des prescriptions fédérales et de l’état
+de la technique. Les normes et les prescriptions concernent notamment
 a
+b
+c
+d
+
+la modélisation des données;
+les modèles de représentation;
+les géométadonnées;
+l’établissement de l’historique des géodonnées de base et des données
+qui les accompagnent;
+e
+les géoservices et d’autres services;
+f
+l’échange et l’utilisation de géodonnées.
+2
+Si des normes ou d’autres prescriptions du canton concernent également les
+communes, celles-ci sont associées de manière appropriée lors des travaux
+préparatoires.
+Art. 4
+Obligation de fournir les données
+1
+Les services compétents au sens de l’article 6 LCGéo fournissent à l’Office de
+l’information géographique les géodonnées ainsi que leurs mises à jour
+conformément à la qualité prescrite.
+2
+
+Les services spécialisés du canton au sens de l’article 7 LCGéo garantissent
+que les géodonnées de base qui relèvent de la compétence des communes
+ainsi que leurs mises à jour sont fournies à l’Office de l’information
+géographique conformément à la qualité prescrite.
+Art. 5
+Systèmes et cadres de référence géodésiques
+1
+1 Les références planimétrique et altimétrique des géodonnées répertoriées
+aux annexes 2 et 3 se fondent sur les descriptions géodésiques et les délais
+figurant dans le droit fédéral.
+2
+
+Les services compétents au sens de l’article 6 LCGéo et les services
+spécialisés du canton au sens de l’article 7 LCGéo garantissent que les
+géodonnées répertoriées aux annexes 2 et 3 qui relèvent de leur domaine de
+compétence sont converties dans le système de référence planimétrique
+CH1903+ avec le cadre de référence planimétrique MN95.
+
+3
+
+215.341.2
+
+3
+
+Pour les géodonnées répertoriées aux annexes 2 et 3 qui utilisent d’autres
+systèmes de référence spatiaux, il incombe au service compétent au sens de
+l’article 6 LCGéo de garantir la transformation vers le système et le cadre de
+référence mentionnés à l’alinéa 2.
+Art. 6
+Modèles de géodonnées
+1
+Un modèle de géodonnées au moins est associé aux géodonnées
+répertoriées aux annexes 2 et 3.
+2
+
+Le service du canton compétent au sens de l’article 6 LCGéo ou le service
+spécialisé du canton au sens de l’article 7 LCGéo prescrit le modèle applicable
+aux géodonnées répertoriées aux annexes 2 et 3.
+3
+
+Le service du canton compétent au sens de l’article 6 LCGéo ou le service
+spécialisé du canton au sens de l’article 7 LCGéo peut étendre le modèle
+fédéral applicable aux géodonnées de base répertoriées à l’annexe 1.
+4
+
+Un modèle de géodonnées est déterminé, dans le cadre fixé par les lois
+spéciales, par les exigences techniques et l’état de la technique.
+5
+
+Les communes peuvent étendre le modèle cantonal applicable aux
+géodonnées de base répertoriées aux annexes 1 et 2 qui relèvent de leur
+compétence. Les extensions requièrent l’approbation du service spécialisé du
+canton.
+Art. 7
+Modèles de représentation
+1
+Le service compétent au sens de l’article 6 LCGéo ou le service spécialisé du
+canton au sens de l’article 7 LCGéo peut prescrire un ou plusieurs modèles de
+représentation pour les géodonnées répertoriées aux annexes 2 et 3. Il les
+décrit et définit en particulier le degré de spécification, les signes
+conventionnels et les légendes.
+2
+
+Le service compétent au sens de l’article 6 LCGéo ou le service spécialisé du
+canton au sens de l’article 7 LCGéo peut étendre le modèle de représentation
+fédéral applicable aux géodonnées de base répertoriées à l’annexe 1, dans la
+mesure où il a déjà procédé à l’extension du modèle de géodonnées.
+3
+
+Les communes peuvent étendre le modèle de représentation cantonal
+applicable aux géodonnées de base répertoriées aux annexes 1 et 2 qui
+relèvent de leur compétence, dans la mesure où elles ont déjà procédé à
+l’extension du modèle de géodonnées. Les extensions requièrent l’approbation
+du service spécialisé du canton.
+
+215.341.2
+
+4
+
+Art. 8
+Géométadonnées
+1
+Les géodonnées répertoriées aux annexes 2 et 3 sont décrites par des
+géométadonnées.
+2
+
+Les géodonnées de base qui relèvent de la compétence du canton sont
+décrites par le service compétent au sens de l’article 6 LCGéo.
+3
+
+Le service spécialisé du canton au sens de l’article 7 LCGéo garantit que les
+géodonnées de base répertoriées aux annexes 1 et 2 qui relèvent de la
+compétence des communes sont décrites de manière homogène par des
+géométadonnées et que les prescriptions cantonales sont respectées.
+4
+
+Les autres géodonnées répertoriées à l’annexe 3 sont décrites par le service
+qui y est indiqué.
+
+2 Disponibilité
+Art. 9
+Concept de mise à jour
+1
+Le service compétent au sens de l’article 6 LCGéo élabore un concept de
+mise à jour applicable aux géodonnées répertoriées aux annexes 1 à 3, pour
+autant que la législation spéciale ne contienne aucune disposition à ce sujet.
+2
+
+Lorsque les géodonnées de base relèvent de la compétence des communes,
+le service spécialisé du canton au sens de l’article 7 LCGéo élabore le concept
+de mise à jour avec le concours des services compétents.
+3
+
+a
+b
+c
+d
+
+Le concept de mise à jour tient compte en particulier
+des exigences spécifiques au domaine,
+des besoins des utilisateurs et des utilisatrices,
+de l’état de la technique,
+des frais de mise à jour.
+
+Art. 10
+Système d’annonces
+1
+Le service compétent au sens de l’article 6 LCGéo édicte des prescriptions
+concernant le système d’annonces.
+2
+
+Lorsque la compétence revient aux communes, le service spécialisé du
+canton au sens de l’article 7 LCGéo édicte les prescriptions avec le concours
+des services compétents.
+
+5
+
+215.341.2
+
+Art. 11
+Etablissement de l’historique
+1
+L’historique des géodonnées de base relevant du droit cantonal qui
+reproduisent des décisions liant les propriétaires ou les autorités est établi de
+façon à pouvoir reconstruire dans un délai raisonnable tout état de droit avec
+une sécurité suffisante, moyennant une charge de travail acceptable.
+2
+
+Le service compétent au sens de l’article 6 LCGéo est responsable de
+l’établissement de l’historique des géodonnées de base.
+3
+
+L’établissement de l’historique de géodonnées de base qui relèvent de la
+compétence des communes peut être assuré par le service spécialisé du
+canton au sens de l’article 7 LCGéo avec le concours des communes.
+4
+
+La méthode d’établissement de l’historique fait l’objet d’une documentation.
+
+Art. 12
+Disponibilité
+1
+Les géodonnées répertoriées aux annexes 2 et 3 doivent être conservées de
+façon à assurer le maintien de leur état et de leur qualité.
+2
+
+Les géodonnées doivent être sauvegardées dans le respect de normes
+reconnues et conformément à l’état de la technique. Il convient en particulier
+de veiller à leur transfert périodique dans des formats appropriés et à leur
+conservation séparée en toute sécurité.
+3
+
+L’Office de l’information géographique se charge de conserver les
+géodonnées pour les services compétents du canton au sens de l’article 6
+LCGéo.
+4
+
+Dans le cas de géodonnées de base répertoriées aux annexes 1 et 2 qui
+relèvent de la compétence des communes, la conservation peut être assurée
+par le service spécialisé du canton au sens de l’article 7 LCGéo avec le
+concours des communes.
+Art. 13
+Archivage
+1
+L’archivage concerne les géodonnées qui, après évaluation par les Archives
+de l’Etat, sont réputées avoir une valeur archivistique et les principales
+données qui les accompagnent. Font notamment partie de ces dernières
+a
+b
+c
+
+le modèle de données,
+le modèle de représentation,
+les géométadonnées.
+2
+Les Archives de l’Etat sont compétentes pour l’archivage des géodonnées.
+
+215.341.2
+
+6
+
+3
+
+Elles concluent une convention de versement par jeu de géodonnées de base
+avec l’Office de l’information géographique. Les services compétents au sens
+de l’article 6 et les services spécialisés du canton au sens de l’article 7 LCGéo
+y sont associés. Cette convention définit notamment
+a
+b
+c
+
+la date et la périodicité du versement,
+les modalités du transfert des données aux Archives de l’Etat,
+les formats de données adaptés à l’archivage et les contenus
+supplémentaires,
+d
+les frais inhérents à la préparation et au versement des données,
+e
+les modalités de suppression des données dans le système source et
+f
+les modalités de consultation et d’utilisation des données archivées.
+4
+Pour le reste, l’archivage est régi par la loi du 31 mars 2009 sur l’archivage
+(LArch)1)
+
+3 Accès et utilisation
+Art. 14
+Autorisation d’accès
+1
+L’accès aux géodonnées de base répertoriées à l’annexe 1 et l’utilisation de
+ces dernières sont régis par les articles 21 ss de l’ordonnance fédérale du 21
+mai 2008 sur la géoinformation (OGéo)2)
+2
+
+Pour les géodonnées répertoriées aux annexes 2 et 3, les niveaux
+d’autorisation d’accès suivants sont applicables:
+a
+b
+c
+
+géodonnées accessibles au public: niveau A,
+géodonnées partiellement accessibles au public: niveau B,
+géodonnées non accessibles au public: niveau C.
+3
+L’accès aux géodonnées et l’utilisation de ces dernières par des autorités
+sont régis par la section 5.
+Art. 15
+Niveau d’autorisation d’accès A
+1
+Les géodonnées de niveau A sont accessibles au public.
+
+1)
+2)
+
+RSB 108.1
+RS 510.620
+
+7
+
+215.341.2
+
+2
+
+Dans des cas particuliers ou pour certaines parties du jeu de données dans le
+cas général, l’accès est limité, différé ou refusé si des intérêts publics ou privés
+prépondérants sont en cause au sens de l’article 14 de la loi cantonale du 19
+février 1986 sur la protection des données (LCPD) 1) ou de l’article 29 de la loi
+du 2 novembre 1993 sur l’information du public (loi sur l’information; LIn) 2)
+Art. 16
+Niveau d’autorisation d’accès B
+1
+Dans des cas particuliers ou, dans le cas général, pour la totalité du jeu de
+données ou certaines de ses parties, l’accès aux géodonnées de niveau B est
+accordé si
+a
+b
+c
+
+aucun intérêt lié au maintien du secret ne s’y oppose ou
+que les intérêts liés au maintien du secret puissent être sauvegardés par
+des mesures juridiques, organisationnelles ou techniques et
+qu’aucun intérêt privé prépondérant ne s’y oppose.
+
+Art. 17
+Niveau d’autorisation d’accès C
+1
+Aucun accès aux géodonnées de niveau d’autorisation C n’est accordé.
+Art. 18
+Accès aux géométadonnées
+1
+En principe, les géométadonnées sont librement accessibles. L’accès peut
+être limité si la législation spéciale le prévoit.
+Art. 19
+Autorisation d’utilisation
+1
+L’autorisation d’utilisation des géodonnées répertoriées aux annexes 2 et 3
+est délivrée si
+a
+b
+
+l’accès aux géodonnées peut être accordé;
+l’utilisateur ou l’utilisatrice a déclaré que les conditions d’utilisation étaient
+respectées;
+c
+un éventuel émolument est fixé par une décision ou un contrat ou a été
+préalablement perçu.
+2
+L’autorisation peut être limitée dans le temps si l’utilisation de données ayant
+perdu de leur actualité fait courir des risques.
+Art. 20
+Refus de l’autorisation
+1
+Tout refus d’une autorisation d’utilisation fait l’objet d’une décision.
+
+1)
+2)
+
+RSB 152.04
+RSB 107.1
+
+215.341.2
+
+8
+
+Art. 21
+Procédure d’autorisation a posteriori
+1
+Si des géodonnées sont utilisées de manière illicite, une procédure d’octroi de
+l’autorisation est ouverte d’office a posteriori.
+Art. 22
+Obligations incombant aux utilisateurs et aux utilisatrices
+1
+Les utilisateurs et les utilisatrices des géodonnées répertoriées aux annexes
+1à3
+a
+b
+
+sont responsables du respect des conditions d’utilisation;
+sont responsables du respect des prescriptions relatives à la protection
+des données;
+c
+ne peuvent transmettre des données, en l’absence de toute autre
+disposition, que s’ils en indiquent la source.
+2
+Si des géodonnées répertoriées aux annexes 1 à 3 sont diffusées à des tiers,
+les obligations incombant aux utilisateurs et aux utilisatrices sont applicables
+également aux destinataires. La diffusion à des tiers de géodonnées de
+niveaux d’autorisation d’accès B ou C n’est pas autorisée.
+Art. 23
+Service de remise
+1
+L’Office de l’information géographique est compétent pour la remise des
+géodonnées.
+2
+
+Les communes sont en droit de remettre des géodonnées qui relèvent de leur
+propre compétence.
+Art. 24
+Emoluments
+1
+Des frais de préparation et d’envoi sont perçus pour la remise de géodonnées
+au sens de l’article 23. Toute prestation supplémentaire, spécifique à un client,
+est facturée en fonction de la charge de travail.
+2
+
+Aucun émolument n’est perçu pour l’accès aux géodonnées au sens de
+l’article 25.
+3
+
+a
+b
+
+Un émolument est perçu si
+
+des exigences supplémentaires sont posées à l’infrastructure technique;
+l’accès à des géodonnées de niveau d’autorisation B doit être mis en
+place.
+4
+Les communes ne s’acquittent d’aucun émolument au sens de l’alinéa 3,
+lettre b.
+
+9
+
+215.341.2
+
+5
+
+Une exemption partielle ou totale des émoluments prévus aux alinéas 1 et 3
+est possible si les géodonnées sont utilisées à des fins de recherche et de
+formation ou si elles sont utilisées par des organisations d’utilité publique
+exonérées d’impôt.
+
+4 Géoservices
+Art. 25
+Accès via des géoservices
+1
+Les géodonnées répertoriées aux annexes 1 à 3 sont rendues accessibles et
+utilisables par les géoservices suivants:
+a
+
+services de consultation: toutes les géodonnées de niveaux d’autorisation
+A et B,
+b
+services de téléchargement: toutes les géodonnées de niveau
+d’autorisation A ainsi que celles de niveau d’autorisation B désignées
+comme telles aux annexes 1 à 3.
+2
+Il peut être renoncé à mettre en place un service de téléchargement lorsque
+la charge de travail est disproportionnée.
+3
+
+a
+b
+c
+d
+
+D’autres géoservices peuvent être proposés au besoin, en particulier
+des services de recherche en réseau pour des géométadonnées, des
+géodonnées et des géoservices,
+un accès en réseau à des géodonnées,
+des services de transformation,
+des services de contrôle.
+
+Art. 26
+Mise en place et exploitation
+1
+L’Office de l’information géographique assure la mise en place et l’exploitation
+des géoservices prévus à l’article 25.
+2
+
+Les services compétents au sens de l’article 6 LCGéo et les services
+spécialisés du canton au sens de l’article 7 LCGéo peuvent mettre en place et
+exploiter des géoservices spécialisés supplémentaires d’entente avec l’Office
+de l’information géographique.
+
+5 Echange de données entre autorités
+Art. 27
+
+Accès accordé à des autorités cantonales et des autorités
+communales
+1
+Les géodonnées de niveau d’autorisation A sont librement accessibles à
+l’ensemble des autorités cantonales et des autorités communales.
+
+215.341.2
+
+10
+
+2
+
+Un accès aux géodonnées de niveau B est accordé aux autorités cantonales
+et aux autorités communales lorsqu’elles font valoir un intérêt public et qu’elles
+peuvent sauvegarder les intérêts liés au maintien du secret.
+3
+
+Un accès aux géodonnées de niveau C est accordé aux collaborateurs et aux
+collaboratrices des autorités cantonales et des autorités communales qui en
+ont besoin pour s’acquitter de leur mandat légal.
+Art. 28
+Echange entre le canton et les communes
+1
+Le canton et les communes s’accordent un accès mutuel à leurs géodonnées
+via les géoservices prévus à l’article 25. Lorsque c’est impossible, l’accès est
+accordé par un autre moyen électronique ou les données sont transmises sous
+une forme différente.
+2
+
+L’accès aux géodonnées standard est gratuit, au même titre que leur
+transmission.
+Art. 29
+Echange avec la Confédération et les cantons
+1
+Si le canton garantit l’accès aux géodonnées de base répertoriées aux
+annexes 1 et 2 à la Confédération et aux autres cantons, il s’effectue si
+possible via les géoservices prévus à l’article 25.
+2
+
+Aucun émolument n’est perçu pour l’obtention de données, à condition que le
+destinataire accorde en retour le droit au canton d’accéder gratuitement à ses
+propres géodonnées de base.
+Art. 30
+Protection des données et maintien du secret
+1
+Le service destinataire est responsable du respect des dispositions relatives à
+la protection des données et au maintien du secret.
+2
+
+Le service diffuseur informe le service destinataire de l’existence de
+prescriptions particulières.
+
+6 Coordination
+Art. 31
+Commission de géoinformation
+1
+La Commission de géoinformation est instituée pour veiller à la coordination
+et à l’harmonisation dans le domaine des géodonnées répertoriées à l’article 2.
+
+11
+
+215.341.2
+
+2
+
+Les Directions, la Chancellerie d’Etat et le service compétent de la Direction
+des travaux publics, des transports et de l’énergie désignent chacun un
+représentant ou une représentante et l’Association des communes bernoises
+trois représentants ou représentantes au sein de la Commission de
+géoinformation.
+3
+
+L’Office de l’information géographique se charge de la direction de la
+Commission de géoinformation et assure le secrétariat.
+Art. 32
+Tâches
+1
+La Commission de géoinformation participe à la mise en application de la
+LCGéo en se chargeant en particulier des tâches suivantes:
+a
+
 b
 c
 d
 e
 
-cantonale
+garantir la coordination et l’échange d’informations entre les services
+compétents au sens de l’article 6 LCGéo et les services spécialisés du
+canton au sens de l’article 7 LCGéo d’une part et l’Office de l’information
+géographique d’autre part;
+participer à l’harmonisation des géodonnées, à la définition des normes à
+respecter obligatoirement et à l’élaboration de prescriptions;
+assister l’Office de l’information géographique pour l’orientation
+stratégique dans le domaine de la géoinformation;
+participer à la poursuite du développement de l’infrastructure cantonale
+des données géographiques;
+encourager la diffusion et l’utilisation des géoinformations.
 
-de
-
-données
-
-couvrent en règle générale toute la surface du canton,
-présentent une qualité déterminée,
-se fondent sur un modèle de données convenu,
-soient en règle générale mises à jour et
-soient suffisamment documentées.
-
-Art. 5
-Convention
+7 Financement
+Art. 33
 1
-L’intégration de données dans la collection cantonale de données
-géographiques est régie par une convention conclue entre le service
-administratif maître des données et l'Office de l’information géographique.
-2
+En présence de compétences partagées au sens de l’article 6, alinéa 2
+LCGéo, la répartition des frais de saisie, de mise à jour et de gestion des
+géodonnées de base est indiquée aux annexes 1 et 2.
 
+8 Dispositions transitoires et dispositions finales
+Art. 34
+Modifications d’actes législatifs
+1
+Les actes législatifs suivants sont modifiés:
 a
-b
-c
 
-La convention régit en particulier
-le modèle de données comprenant les thèmes, objets et caractéristiques
-intégrés dans la collection cantonale de données géographiques,
-la mise à jour des données dans la collection cantonale de données
-géographiques et la conservation d’états successifs,
-les compétences, l’assurance de qualité, les conditions d’accès, ainsi que
-les conditions d’utilisation de ces données.
-
-3
-
-215.341.2
-
-Art. 6
-Maître des données, responsabilité
-1
-L’intégration de données dans la collection cantonale de données
-géographiques ne modifie ni l’identité ni la responsabilité du maître des
-données. Le service administratif maître des données demeure responsable
-notamment de leur protection.
-2
-
-L’Office de l’information géographique gère le système global et veille à ce
-que les utilisateurs et les utilisatrices puissent disposer des données
-enregistrées. Il est responsable au sens de l'article 8, alinéa 2 de la loi sur la
-protection des données1).
-Art. 7
-Caractère public
-1
-Le caractère public des données de la collection cantonale de données
-géographiques est régi par la législation en matière d’information et de
-protection des données, ainsi que par la législation spéciale.
-Art. 8
-Droit de blocage
-1
-Les données nécessitant un code de blocage dans le cadre des systèmes de
-traitement des données figurent en annexe.
-Art. 9
-Accès direct par des moyens informatiques
-1
-Si des données de la collection cantonale de données géographiques sont
-liées à des informations portant sur des personnes déterminées ou s’il est sans
-autre possible de les attribuer à des personnes précises, il n’est autorisé d’y
-accéder directement par des moyens informatiques que si la législation le
-permet.
-2
-
-L’annexe règle les autres droits d’accès direct dans les cas où les données ne
-nécessitent pas de protection particulière.
-Art. 10
-Service chargé de la remise des données
-1
-L’Office de l’information géographique remet les données de la collection
-cantonale de données géographiques.
-2
-
-La remise de données de la mensuration officielle est régie par les
-dispositions de la législation spéciale en la matière.
-Art. 11
-Formes de données et formes d’accès
-1
-Les données de la collection cantonale de données géographiques sont
-livrées sous forme numérique ou graphique.
 1)
 
-RSB 152.04
-
-4
+Ordonnance du 18 octobre 1995 sur l’organisation et les tâches de la
+Direction des travaux publics, des transports et de l’énergie (Ordonnance
+d’organisation TTE, OO TTE)1)
+RSB 152.221.191
 
 215.341.2
-
-2
-
-Les services de l’administration centrale et des districts du canton disposent
-d’un accès informatique direct aux données de la mensuration officielle.
-3
-
-D’entente avec le service communal de mensuration ou le géomètre
-conservateur ou la géomètre conservatrice concernée, l'Office de l’information
-géographique peut rendre des décisions octroyant à d’autres autorités ou à des
-particuliers un accès informatique direct aux données de la mensuration
-officielle.
-Art. 12
-Conditions et charges
-1
-L’Office de l’information géographique peut soumettre la remise de données
-de la collection cantonale de données géographiques à des conditions et
-charges.
-2
-
-a
 b
 c
+d
+e
 
-Il indique en particulier aux utilisateurs et aux utilisatrices de données
-qu’ils sont tenus de respecter les droits d’auteur,
-qu’ils doivent respecter les dispositions en matière de protection des
-données lorsqu’ils traitent des données géographiques revêtant le
-caractère de données personnelles,
-que les données géographiques peuvent se transformer en données
-personnelles, en particulier lorsqu’elles sont mises en corrélation avec
-d’autres données.
+12
 
-Art. 13
-Garantie et responsabilité
+Ordonnance du 22 février 1995 fixant les émoluments de l’admi-nistration
+cantonale (Ordonnance sur les émoluments, OEmo)1)
+Ordonnance du 18 décembre 2002 concernant le système d’infor-mation
+sur les données relatives aux immeubles (Ordonnance GRUDIS)2)
+Ordonnance du 18 septembre 2013 portant introduction de l’ordon-nance
+fédérale sur le cadastre des restrictions de droit public à la propriété
+foncière (OiOCRDP)3)
+Ordonnance du 6 mars 1985 sur les constructions (OC)4)
+
+Art. 35
+Abrogation d’un acte législatif
 1
-Le canton ne garantit pas l’exactitude des données de la collection cantonale
-de données géographiques. Les utilisateurs et utilisatrices de données sont
-tenus en particulier de s’assurer eux-mêmes du caractère actuel et complet,
-ainsi que de la qualité des données.
-2
-
-Une responsabilité pour dommages est réservée si le canton traite des
-données personnelles de manière illicite ou si le service compétent transmet
-des données erronées de la mensuration officielle, dotées d'effets obligatoires
-pour les propriétaires fonciers.
-Art. 14
-Emoluments
+L’ordonnance du 27 avril 2005 sur les données géographiques (ODGéo)
+(RSB 215.341.2) est abrogée.
+Art. 36
+Entrée en vigueur
 1
-Les émoluments dus pour l’obtention de données de la collection cantonale de
-données géographiques doivent en règle générale couvrir les frais occasionnés
-au canton. Ils sont régis par le tarif des émoluments de l’Office de l’information
-géographique.
-2
+La présente ordonnance entre en vigueur le 1er janvier 2016.
 
-Les données affectées à des buts scientifiques ou de formation peuvent être
-fournies gratuitement.
+Berne, le 11 novembre 2015
 
-5
-3
+1)
+2)
+3)
+4)
 
-215.341.2
-La mise à disposition de données sous forme électronique peut être gratuite.
-
-4
-
-Les dispositions régissant les émoluments relatifs à l’acquisition de données
-numériques de la mensuration officielle, à la reproduction à des fins
-commerciales de telles données ainsi qu’à leur publication sont réservées.
-Art. 15
-Sécurité des données
-1
-La sécurité des données de la collection cantonale de données
-géographiques est régie par la norme suisse SN 612 010, édition 2000.
-2
-
-En l’absence de prescriptions ou de recommandations cantonales applicables
-à la sécurité de données qualifiées de données personnelles, les prescriptions
-et recommandations fédérales relatives à la sécurité des systèmes et
-applications informatiques s'appliquent par analogie.
-
-4 Entrée en vigueur
-Art. 16
-1
-La présente ordonnance entre en vigueur le 1er juillet 2005.
-
-Berne, le 27 avril 2005
+RSB 154.21
+RSB 215.321.5
+RSB 215.341.4
+RSB 721.1
 
 Au nom du Conseil-exécutif,
-la présidente: Egger-Jenzer
-le chancelier: Nuspliger
+le président: Käser
+le chancelier: Auer
 
-6
+13
 
 215.341.2
 
 Tableau des modifications par date de décision
 Décision
-27.04.2005
-17.10.2007
-29.10.2008
-14.10.2009
-27.10.2010
-29.10.2014
+11.11.2015
 
 Entrée en
 vigueur
-01.07.2005
-01.01.2008
-01.01.2008
-01.01.2010
-01.01.2011
-01.01.2015
+01.01.2016
 
 Elément
 
@@ -304,29 +717,14 @@ Modification
 Référence ROB
 
 Texte législatif
-Annexe 1
-Annexe 1
-Annexe 1
-Annexe 1
-Annexe 1
 
 première version
-Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
 
-05-36
-07-105
-08-125
-09-119
-10-108
-14-100
-
-7
+15-95
 
 215.341.2
+
+14
 
 Tableau des modifications par disposition
 Elément
@@ -334,7760 +732,2966 @@ Elément
 Décision
 
 Texte législatif
-Annexe 1
-Annexe 1
-Annexe 1
-Annexe 1
-Annexe 1
 
-27.04.2005
-17.10.2007
-29.10.2008
-14.10.2009
-27.10.2010
-29.10.2014
+11.11.2015
 
 Entrée en
 vigueur
-01.07.2005
-01.01.2008
-01.01.2008
-01.01.2010
-01.01.2011
-01.01.2015
+01.01.2016
 
 Modification
 
 Référence ROB
 
 première version
-Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
 
-05-36
-07-105
-08-125
-09-119
-10-108
-14-100
+15-95
 
 1
 
 215.341.2-A1
 
-Annexe 1 aux articles 8 et 9
-(état au 01.01.2015)
-No. Fichier
-Maître des données
-Thème
-Objet
-ADM_ADT: Régions du plan sectoriel cantonal en
-1
-matière d'extraction de matériaux, de décharges et
-de transport
-Office de l'information géographique
-Régions d'extraction de matériaux, de décharges et de
-transport
-Numéro du service compétent
-Nom du service compétent
-Adresse du service compétent
-Code postal et localité du service compétent
-Numéro de téléphone du service compétent
-Numéro de fax du service compétent
-Courriel du service compétent
-Numéro de la région
-Nom de la région
-Code de l'objet
-Numéro du lac
-Numéro du district
-Numéro du canton
-Nom de la commune
-Code d'identification
-2
+Annexe 1 à l’article 2, alinéa 1
 
-ADM_BAKA: Offices des poursuites et des faillites
-Office de l'information géographique
-Régions de poursuites et d'administration des faillites
-Numéro de l'office des poursuites et des faillites
-Nom de l'office des poursuites et des faillites
-Désignation de l'office des poursuites et des faillites
-Siège principal de l'office des poursuites et des faillites
-Adresse du siège principal de l'office des poursuites et
-des faillites
-Code postal et localité du siège principal
-Numéro de téléphone du siège principal
-Numéro de fax du siège principal
-Courriel du siège principal
-Code de l'objet
-Numéro du lac
-Numéro du district
-
-Canton
-en interne
-
-Publication
-
-Remise
-numérique
-
-Remise
-analogique
-
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-
-x
-x
-x
-x
-
-x
-x
-x
-x
-
-x
-x
-x
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-x
-
-2
-
-215.341.2-A1
-Numéro du canton
-Nom de la commune
-Code d'identification
-Agences des offices des poursuites et des faillites
-Numéro de l'office des poursuites et des faillites
-Nom de l'office des poursuites et des faillites
-Désignation de l'office des poursuites et des faillites
-Numéro de l'agence
-Nom de l'agence
-Désignation de l'agence
-Adresse de l'agence
-Code postal et localité de l'agence
-Numéro de téléphone de l'agence
-Numéro de fax de l'agence
-Compte de chèque postal de l'agence
-Code d'identification
-
-3
-
-ADM_BIZ: Centres d'orientation professionnelle
-Office de l'information géographique
-Centres d'orientation professionnelle
-Numéro de la région
-Nom de la région
-Numéro du centre d'orientation professionnelle
-Désignation du centre d'orientation professionnelle
-Nom du centre d'orientation professionnelle
-Adresse du centre d'orientation professionnelle
-Code postal et localité du centre d'orientation professionnelle
-Numéro de téléphone du centre d'orientation professionnelle
-Numéro de fax du centre d'orientation professionnelle
-Courriel du centre d'orientation professionnelle
-Remarques
-Code de l'objet
-Numéro du lac
-Numéro du district
-Numéro du canton
-Nom de la commune
-Code d'identification
-Régions d'orientation professionnelle
-Numéro de la région
-Nom de la région
-Code de l'objet
-Numéro du canton
-Numéro du district
-Numéro du lac
-
-x
-x
-x
-
-x
-x
-x
-
-x
-x
-x
-
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-x
-x
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-
-3
-
-215.341.2-A1
-Nom de la commune
-Code d'identification
-
-4
-
-5
-
-6
-
-x
-x
-
-x
-x
-
-x
-x
-
-x
-x
-
-x
-x
-x
-
-x
-x
-x
-
-x
-x
-x
-
-x
-x
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-
-ADM_RG: Tribunaux régionaux
-Office de l'information géographique
-Tribunaux régionaux
-Numéro de la région judiciaire
-Désignation de la région judiciaire
-Nom de la région judiciaire
-Siège du tribunal
-Adresse du tribunal régional
-Code postal et localité du tribunal régional
-Numéro de téléphone du tribunal régional
-Numéro de fax du tribunal régional
-Code de l'objet
-Numéro du lac
-Numéro du canton
-Numéro du district
-Nom de la commune
-Code d'identification
-
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-
-ADM_HRA: Office du registre du commerce
-Office de l'information géographique
-Office du registre du commerce
-Numéro de la région du registre du commerce
-Désignation de la région du registre du commerce
-Nom de l'Office du registre du commerce
-Adresse de l'Office du registre du commerce
-
-x
-x
-x
-x
-
-x
-x
-x
-x
-
-x
-x
-x
-x
-
-x
-x
-x
-x
-
-ADM_FAK: Arrondissements de surveillance de la
-pêche
-Office de l'information géographique
-Arrondissements de surveillance de la pêche
-Numéro de l'arrondissement de surveillance
-Désignation de l'arrondissement de surveillance
-Nom de l'arrondissement de surveillance
-Personne de contact au sein de l'arrondissement de
-surveillance
-Adresse de la personne de contact
-Code postal et localité de la personne de contact
-Numéro de téléphone de la personne de contact
-Numéro de fax de la personne de contact
-Courriel de la personne de contact
-Numéro du canton
-Numéro du district
-Numéro de la commune
-Nom de la commune
-Code d'identification
-
-4
-
-7
-
-215.341.2-A1
-Code postal et localité de l'Office du registre du commerce
-Numéro de téléphone de l'Office du registre du commerce
-Numéro de fax de l'Office du registre du commerce
-Code de l'objet
-Numéro du lac
-Numéro du district
-Numéro du canton
-Nom de la commune
-Code d'identification
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-x
-
-ADM_IHG: Régions LIM
-Office de l'information géographique
-Régions LIM
-Numéro de la région LIM
-Nom de la région LIM
-Désignation de la région LIM
-Adresse du service compétent
-Code postal et localité du service compétent
-Numéro de téléphone du service compétent
-Numéro de fax du service compétent
-Courriel du service compétent
-Code de l'objet
-Numéro du lac
-Numéro du district
-Numéro du canton
-Nom de la commune
-Code d'identification
-
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-
-ADM_KGBA: Bureaux du registre foncier
-Office de l'information géographique
-Bureaux du registre foncier
-Numéro du bureau du registre foncier
-Nom du bureau du registre foncier
-Désignation du bureau du registre foncier
-Adresse du bureau du registre foncier
-Code postal et localité du bureau du registre foncier
-Numéro de téléphone du bureau du registre foncier
-Numéro de fax du bureau du registre foncier
-Courriel du bureau du registre foncier
-Nom de l'agence
-Adresse de l'agence
-Code postal et localité de l'agence
-Numéro de téléphone de l'agence
-Numéro de fax de l'agence
-
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-
-8...
-9
-
-5
-
-215.341.2-A1
-Courriel de l'agence
-Code de l'objet
-Numéro du lac
-Numéro du district
-Numéro du canton
-Nom de la commune
-Code d'identification
-
-10
-
-11
-
-ADM_NAK: Arrondissements de surveillance de la
-protection de la nature
-Office de l'information géographique
-Arrondissements de surveillance
-Numéro de l'arrondissement de surveillance
-Nom de l'arrondissement de surveillance
-Personne de contact au sein de l'arrondissement de
-surveillance
-Adresse de la personne de contact
-Code postal et localité de la personne de contact
-Code de l'objet
-Numéro du lac
-Numéro du district
-Numéro du canton
-Nom de la commune
-Code d'identification
-ADM_RAV: Offices régionaux de placement
-Office de l'information géographique
-Agences ORP
-Numéro de la région ORP
-Numéro du centre ORP
-Numéro de l'agence ORP
-Nom de l'agence ORP
-Adresse de l'agence ORP
-Code postal et localité de l'agence ORP
-Numéro de téléphone de l'agence ORP
-Numéro de fax de l'agence ORP
-Courriel de l'agence ORP
-Code d'identification
-Régions ORP
-Numéro de la région ORP
-Nom de la région ORP
-Adresse de la région ORP
-Code postal et localité de la région ORP
-Numéro de téléphone de la région ORP
-Numéro de fax de la région ORP
-Code de l'objet
-Numéro du lac
-
-x
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-x
-
-x
-x
-
-x
-x
-
-x
-x
-
-x
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-x
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-x
-x
-
-6
-
-215.341.2-A1
-Numéro du district
-Numéro du canton
-Nom de la commune
-Code d'identification
-Centres ORP
-Numéro de la région ORP
-Numéro du centre ORP
-Nom du centre ORP
-Désignation du centre ORP
-Adresse du centre ORP
-Code postal et localité du centre ORP
-Numéro de téléphone du centre ORP
-Numéro de fax du centre ORP
-Courriel du centre ORP
-Code de l'objet
-Numéro du lac
-Numéro du district
-Numéro du canton
-Nom de la commune
-Code d'identification
-
-12
-
-ADM_RZMG: Tribunaux régionaux des mesures de
-contrainte
-Office de l'information géographique
-Tribunaux régionaux des mesures de contrainte
-Numéro de la région du tribunal des mesures de
-contrainte
-Désignation de la région du tribunal des mesures de
-contrainte
-Nom de la région du tribunal des mesures de contrainte
-Siège du tribunal des mesures de contrainte
-Adresse du tribunal des mesures de contrainte
-Code postal et localité du tribunal des mesures de
-contrainte [Teneur du 27. 10. 2010]
-Numéro de téléphone du tribunal des mesures de
-contrainte
-Numéro de fax du tribunal des mesures de contrainte
-Code de l'objet
-Numéro du lac
-Numéro du canton
-Numéro du district
-Nom de la commune
-Code d'identification
-
-12a ADM_RSB: Autorités régionales de conciliation
-Office de l'information géographique
-Autorités de conciliation
-Numéro de la région de l'autorité de conciliation
-
-x
-x
-x
-x
-
-x
-x
-x
-x
-
-x
-x
-x
-x
-
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-x
-x
-
-x
-x
-x
-
-x
-x
-x
-
-x
-x
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-x
-
-x
-
-x
-
-x
-
-x
-
-7
-
-13
-
-14
-
-215.341.2-A1
-Désignation de la région de l'autorité de conciliation
-Nom de la région de l'autorité de conciliation
-Siège de l'autorité de conciliation
-Adresse de l'autorité de conciliation
-Code postal et localité de l'autorité de conciliation
-Numéro de téléphone de l'autorité de conciliation
-Numéro de fax de l'autorité de conciliation
-Code de l'objet
-Numéro du lac
-Numéro du canton
-Numéro du district
-Nom de la commune
-Code d'identification
-
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-
-ADM_RP: Régions d'aménagement du territoire
-Office de l'information géographique
-Régions d'aménagement
-Numéro de la région d'aménagement
-Nom de la région d'aménagement
-Désignation de la région d'aménagement
-Adresse de la région d'aménagement
-Code postal et localité de la région d'aménagement
-Numéro de téléphone de la région d'aménagement
-Numéro de fax de la région d'aménagement
-Courriel de la région d'aménagement
-Code de l'objet
-Numéro du lac
-Numéro du district
-Numéro du canton
-Nom de la commune
-Code d'identification
-
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-
-ADM_RSI: Inspections scolaires régionales
-Office de l'information géographique
-Arrondissements des inspections scolaires régionales
-Numéro de l'inspection scolaire régionale
-Nom de l'inspection scolaire régionale
-Désignation de l'inspection scolaire régionale
-Code de l'inspection scolaire régionale
-Numéro du district de l'inspection scolaire régionale
-Nom du district de l'inspection scolaire régionale
-Remarque
-Adresse de l'inspection scolaire régionale
-Code postal et localité de l'inspection scolaire régionale
-Numéro de téléphone de l'inspection scolaire régionale
-Numéro de fax de l'inspection scolaire régionale
-Nom de l'agence régionale d'inspection scolaire
-
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-
-8
-
-215.341.2-A1
-Remarque relative à l'agence
-Adresse de l'agence régionale d'inspection scolaire
-Code postal et localité de l'agence régionale d'inspection
-scolaire
-Numéro de téléphone de l'agence régionale d'inspection
-scolaire
-Numéro de fax de l'agence régionale d'inspection scolaire
-Code de l'objet
-Numéro du lac
-Numéro du district
-Numéro du canton
-Nom de la commune
-Code d'identification
-Inspections scolaires régionales
-Numéro de l'inspection scolaire régionale
-Nom de l'inspection scolaire régionale
-Désignation de l'inspection scolaire régionale
-Code de l'inspection scolaire régionale
-Code de l'objet
-Numéro du lac
-Numéro du district
-Numéro du canton
-Nom de la commune
-Code d'identification
-
-15
-
-ADM_RVK: Conférences régionales des transports
-Office de l'information géographique
-Conférences régionales des transports
-Numéro de la conférence régionale des transports
-Nom de la conférence régionale des transports
-Désignation de la conférence régionale des transports
-Adresse du service compétent de la conférence des
-transports
-Code postal et localité du service compétent de la
-conférence des transports
-Numéro de téléphone du service compétent de la conférence des transports
-Numéro de fax du service compétent de la conférence
-des transports
-Courriel du service compétent de la conférence des
-transports
-Désignation de la conférence régionale des transports
-Adresse du service compétent de la conférence des
-transports
-Code postal et localité du service compétent de la
-conférence des transports
-
-x
-x
-
-x
-x
-
-x
-x
-
-x
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-
-x
-x
-x
-
-x
-x
-x
-
-x
-x
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-9
-
-215.341.2-A1
-Numéro de téléphone du service compétent de la conférence des transports
-Numéro de fax du service compétent de la conférence
-des transports
-Courriel du service compétent de la conférence des
-transports
-Code de l'objet
-Numéro du lac
-Numéro du district
-Numéro du canton
-Nom de la commune
-Code d'identification
-
-16
-
-ADM_TBA: Arrondissements de l'Office des ponts et
-chaussées
-Office de l'information géographique
-Arrondissements d'ingénieur en chef
-Numéro de l'arrondissement d'ingénieur en chef
-Désignation de l'arrondissement d'ingénieur en chef
-Nom de l'arrondissement d'ingénieur en chef
-Ingénieur en chef
-Adresse de l'arrondissement d'ingénieur en chef
-Code postal et localité de l'arrondissement d'ingénieur
-en chef
-Numéro de téléphone de l'arrondissement d'ingénieur en
-chef
-Numéro de fax de l'arrondissement d'ingénieur en chef
-Courriel de l'ingénieur en chef
-Code de l'objet
-Numéro du lac
-Numéro du district
-Numéro du canton
-Nom de la commune
-Code d'identification
-Inspections des routes
-Numéro de l'arrondissement d'ingénieur en chef
-Numéro de l'inspection des routes
-Désignation de l'inspection des routes
-Nom de l'inspection des routes
-District de l'inspection des routes
-Adresse de l'inspection des routes
-Code postal et localité de l'inspection des routes
-Numéro de téléphone de l'inspection des routes
-Numéro de fax de l'inspection des routes
-Code de l'objet
-Numéro du lac
-Numéro du district
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-x
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-
-10
-
-17
-
-18
-
-215.341.2-A1
-Numéro du canton
-Nom de la commune
-Code d'identification
-
-x
-x
-x
-
-x
-x
-x
-
-x
-x
-x
-
-x
-x
-x
-
-ADM_RSA: Ministères publics régionaux
-Office de l'information géographique
-Ministères publics
-Numéro de la région du ministère public
-Désignation de la région du ministère public
-Nom de la région du ministère public
-Siège du ministère public
-Adresse du ministère public
-Code postal et localité du ministère public
-Numéro de téléphone du ministère public
-Numéro de fax du ministère public
-Code de l'objet
-Numéro du lac
-Numéro du canton
-Numéro du district
-Nom de la commune
-Code d'identification
-
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-
-ADM_WABT: Divisions forestières
-Office de l'information géographique
-Divisions forestières
-Numéro de la division forestière
-Désignation de la division forestière
-Nom de la division forestière
-Adresse de la division forestière
-Code postal et localité de la division forestière
-Numéro de téléphone de la division forestière
-Numéro de fax de la division forestière
-Courriel de la division forestière
-Adresse de la section 1
-Code postal et localité de la section 1
-Numéro de téléphone de la section 1
-Numéro de fax de la section 1
-Adresse de la section 2
-Code postal et localité de la section 2
-Numéro de téléphone de la section 2
-Numéro de fax de la section 2
-Code de l'objet
-Numéro du lac
-Numéro du district
-Numéro du canton
-Nom de la commune
-Code d'identification
-
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-
-11
-19
-
-20
-
-215.341.2-A1
-ADM_WAK: Secteurs de surveillance de l'inspection
-de la chasse
-Office de l'information géographique
-Régions des garde-faune
-Numéro de la région du garde-faune
-Nom de la région du garde-faune
-Désignation de la région du garde-faune
-Code de l'objet
-Numéro du lac
-Numéro du district
-Numéro du canton
-Nom de la commune
-Code d'identification
-Secteurs de surveillance des garde-faune
-Numéro de la région du garde-faune
-Nom de la région du garde-faune
-Désignation de la région du garde-faune
-Numéro du garde-faune
-Nom du garde-faune
-Adresse du garde-faune
-Code postal et localité du garde-faune
-Numéro de téléphone du garde-faune
-Numéro de natel du garde-faune
-Code de l'objet
-Numéro du lac
-Numéro du district
-Numéro du canton
-Nom de la commune
-Code d'identification
-AMO: Etat actuel de la mensuration officielle sur la
-base des lots mis à jour
-Office de l'information géographique
-Saisies initiales
-Numéro du canton
-Numéro de district
-Numéro de commune
-Nom de la commune
-Numéro de commune
-Groupe de communes (sans importance dans le canton
-de Berne)
-Numéro du lot
-Lettre accolée au numéro du lot
-Fragment de lot
-Clé universelle à fournir par swisstopo
-État des travaux
-Standard de la mensuration
-
-x
-x
-x
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-
-12
-
-215.341.2-A1
-Année de la reconnaissance de l'œuvre cadastrale par
-la Confédération
-Date de la reconnaissance de l'œuvre cadastrale par la
-Confédération
-Points fixes
-Couverture du sol
-Objets divers
-Altimétrie
-Nomenclature
-Biens-fonds
-Conduites
-Divisions administratives et techniques
-Secondes mensurations, renouvellements, changements d'échelle et numérisations préalables
-Numéro du canton
-Numéro de district
-Numéro de commune
-Nom de la commune
-Numéro de commune
-Groupe de communes (sans importance dans le canton
-de Berne)
-Numéro du lot
-Lettre accolée au numéro du lot
-Fragment de lot
-Clé universelle à fournir par swisstopo
-État des travaux
-Standard de la mensuration
-Année de la reconnaissance de l'œuvre cadastrale par
-la Confédération
-Date de la reconnaissance de l' œuvre cadastrale par la
-Confédération
-Points fixes
-Couverture du sol
-Objets divers
-Altimétrie
-Nomenclature
-Biens-fonds
-Conduites
-Divisions administratives et techniques
-
-21
-
-BALISKBS: Cadastre des sites pollués
-Office des eaux et des déchets [Teneur du 29. 10.
-2008]
-Sites pollués
-Numéro du site
-Information complémentaire de site
-Genre de site (code)
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-x
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-x
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-
-x
-x
-x
-
-x
-x
-x
-
-x
-x
-x
-
-13
-
-215.341.2-A1
-Genre de site
-Nom du site
-Coordonnée centrale X
-Coordonnée centrale Y
-Commune principale
-Nom de la commune principale
-Communes concernées
-District
-Investigations déjà réalisées?
-Statut après investigation selon art. 8 OSites (code)
-Statut après investigation selon art. 8 OSites
-Priorité pour l'investigation (code)
-Priorité pour l'investigation
-Polluants
-Surface polluée approximative
-Volume pollué approximatif
-Début de la période du stockage ou de l'exploitation
-Fin de la période du stockage ou de l'exploitation
-Date de l'accident
-Date de l'information du propriétaire foncier
-Date de l'inscription au csp
-Adresse de contact pour informations supplémentaires
-
-22
-
-23
-
-DIPANU: Référence numérique des numéros des
-parcelles
-Office de l'information géographique
-Référence numérique des numéros de parcelles
-Numéro de la commune
-Nom de la commune
-Arrondissement du registre foncier à l'intérieur de la
-commune
-Nom de l'arrondissement du registre foncier
-Numéro de la parcelle
-Numéro d'une partie de parcelle
-Abréviation du type d'immeuble
-Identifiant de l'immeuble
-Coordonnée planimétrique X
-Coordonnée planimétrique Y
-Surface de la partie de parcelle
-Surface totale de la parcelle
-Code de qualité de la surface
-Code de qualité de la mensuration
-ESP: Pôles de développement
-Office des affaires communales et de l'organisation du
-territoire
-Pôles de développement, sites
-
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-
-x
-x
-
-x
-x
-
-x
-x
-
-x
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-
-14
-
-215.341.2-A1
-Numéro d'objet
-Désignation locale du site
-Commune
-Etat de coordination
-Type de PDE
-Remarques
-Pôles de développement, périmètres
-Numéro d'objet
-Commune
-Désignation locale du site
-Désignation locale de la partie du site
-Numéro de la partie d'objet
-Surface de la partie d'objet en hectares
-Type de PDE
-Remarques
-
-24
-
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-x
-x
-
-x
-x
-
-x
-x
-
-x
-x
-
-x
-x
-
-FEU_GEB: Zones humides
-Inspection de la protection de la nature
-Zones humides
-Numéro de l'objet, 0 = espace
-999999 = espace
-Numéro de l'objet relatif à un bas-marais d'importance
-nationale
-Nom du bas-marais d'importance nationale
-n = national, r = régional, e = espace
-Numéro alphanumérique de l'objet, l'espace est vide
-
-x
-
-x
-
-x
-
-x
-
-x
-x
-x
-
-x
-x
-x
-
-x
-x
-x
-
-x
-x
-x
-
-25
-
-FFF: Surfaces d'assolement
-Office des affaires communales et de l'organisation du
-territoire
-Surfaces d'assolement
-Surfaces d'assolement
-
-x
-
-x
-
-x
-
-x
+(état au 01.01.2016)
 
 26
 
-GBO: Objets botaniques protégés
-Inspection de la protection de la nature
-Objets botaniques protégés (surfaces)
-Numéro de l'objet
-Nom de l'objet
-Type de décision
-Numéro de la décision
-Date de la décision
-Coordonnée planimétrique X
-Coordonnée planimétrique Y
-Type d'arbres
-Remarques relatives au type d'arbres
-Arbre isolé, haie, zone de protection des espèces végétales, etc.
-Remarques
-
-x
-x
-x
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-x
-x
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-15
-
-215.341.2-A1
-Remarques relatives à la numérisation
-Objets botaniques protégés (points)
-Numéro de l'objet
-Nom de l'objet
-Type de décision
-Numéro de la décision
-Date de la décision
-Coordonnée planimétrique X
-Coordonnée planimétrique Y
-Type d'arbre
-Remarques relatives au type d'arbre
-Arbre isolé, haie, zone de protection des espèces végétales, etc.
-Remarques
-Remarques relatives à la numérisation
+Inventaire cantonal des zones alluviales
+d’importance nationale, régionale et locale
 
 27
 
-28
-
-GB_KREIS: Arrondissements communaux du registre foncier 1:5000
-Office de l'information géographique
-Limites des arrondissements communaux du registre
-foncier
-Numéro du canton
-Numéro du district
-Numéro de la commune
-Nom de la commune
-Numéro de l'arrondissement du registre foncier au sein
-de la commune
-Nom de l'arrondissement du registre foncier au sein de
-la commune
-Code de la surface du lac
-Code du type de surface
-GEBADR: Adresses des bâtiments, fondées sur
-GRUDA A47
-Office de l'information géographique
-Adresses des bâtiments
-Numéro du bâtiment
-Coordonnées Y et X
-Affectation du bâtiment
-Genre du bâtiment
-Localisation
-Numéro de maison
-Code postal
-Nom de la localité
-Territoire couvert par l'adressage des bâtiments
-Numéro du canton
-Numéro de district
-Numéro de commune
-
-x
-
-x
-
-x
-
-x
-
-x
-x
-x
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-x
-x
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-x
-
-x
-x
-
-x
-x
-
-x
-x
-
-x
-x
-x
-x
-
-x
-x
-x
-x
-
-x
-x
-x
-x
-
-x
-x
-x
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-x
-
-x
-x
-
-x
-x
-
-x
-x
-
-x
-x
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-
-x
-x
-x
-
-x
-x
-x
-
-x
-x
-x
-
-16
-
-29
-
-30
-
-31
-
-32
-
-215.341.2-A1
-Nom de la commune
-Taux de couverture
-
-x
-x
-
-x
-x
-
-x
-x
-
-x
-x
-
-GGO: Objets géologiques protégés
-Inspection de la protection de la nature
-Objets géologiques protégés (points)
-Numéro de l'objet
-Nom de l'objet
-Type de décision
-Numéro de la décision
-Date de la décision
-Coordonnée planimétrique X
-Coordonnée planimétrique Y
-Type de roche
-Pétrographie, stratigraphie
-Origine de l'objet
-Remarques relatives à l'objet
-Remarques relatives aux surfaces
-Remarques relatives à la numérisation
-
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-
-GHKCHER: Carte indicative des dangers chimiques
-Laboratoire cantonal
-Périmètre de consultation pour les dangers chimiques
-Numéro d'identification de l'installation
-Numéro attribué à l'installation dans le cadastre des
-risques
-Plus grand potentiel de danger partiel dans l'installation
-Potentiel de danger total
-Conduite de gaz dépendant du laboratoire cantonal
-Conduites de gaz dont le volume de gaz susceptible
-d'exploser en cas de rupture totale dépasse 2000 kg
-Rayon de l'incendie
-Triple rayon de l'incendie
-Périmètre de consultation pour les lignes de chemin de
-fer
-Périmètre de consultation pour les conduites de gaz
-Triple rayon de l'incendie
-Périmètre de consultation pour les axes autoroutiers
-GHK_DOL: Dangers potentiels des dolines 1:25 000
-Office des forêts, division dangers naturels / Office des
-ponts et chaussées / Office des eaux et des déchets
-[Teneur du 29. 10. 2008]
-Dangers potentiels des dolines 1:25 000
-Code de la procédure
-GHK_LAW: Dangers potentiels des avalanches 1:25
-000
-
-1
-
-2
-
-2
-
-1
-
-2
-
-2
-
-1
-1
-1
-
-2
-2
-2
-
-2
-2
-2
-
-1
-
-2
-
-2
-
-1
-1
-
-2
-2
-
-2
-2
-
-1
-
-2
-
-2
-
-1
-1
-
-2
-2
-
-2
-2
-
-x
-
-x
-
-x
-
-x
-
-17
-
-33
-
-34
-
-35
-
-36
-
-37
-
-38
-
-215.341.2-A1
-Office des forêts, division dangers naturels / Office des
-ponts et chaussées / Office des eaux et des déchets
-[Teneur du 29. 10. 2008]
-Dangers potentiels des avalanches 1:25 000
-Code de la procédure
-
-x
-
-x
-
-x
-
-x
-
-GHK_MURG: Dangers potentiels des laves torrentielles 1:25 000
-Office des forêts, division dangers naturels / Office des
-ponts et chaussées / Office des eaux et des déchets
-[Teneur du 29. 10. 2008]
-Dangers potentiels des laves torrentielles 1:25 000
-Code de la procédure
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-GHK_RUT: Dangers potentiels des glissements de
-terrain 1:25 000
-Office des forêts, division dangers naturels / Office des
-ponts et chaussées / Office des eaux et des déchets
-[Teneur du 29. 10. 2008]
-Dangers potentiels des glissements de terrain (cartographie) 1:25 000
-Code de la procédure
-Dangers potentiels des glissements de terrain (modélisation) 1:25'000
-Code de la procédure
-
-x
-
-x
-
-x
-
-x
-
-GHK_STEI: Dangers potentiels des chutes de pierres 1:25 000
-Office des forêts, division dangers naturels / Office des
-ponts et chaussées / Office des eaux et des déchets
-[Teneur du 29. 10. 2008]
-Dangers potentiels des chutes de pierres 1:25 000
-Code de la procédure
-
-x
-
-x
-
-x
-
-x
-
-GHK_SYN: Carte synoptique indicative des dangers
-naturels 1:25 000
-Office des forêts, division dangers naturels / Office des
-ponts et chaussées / Office des eaux et des déchets
-[Teneur du 29. 10. 2008]
-Carte synoptique indicative des dangers naturels 1:25
-000
-Code de la procédure
-
-x
-
-x
-
-x
-
-x
-
-GHK_UEB: Dangers potentiels de l'épandage alluvial
-1:25 000
-Office des forêts, division dangers naturels / Office des
-ponts et chaussées / Office des eaux et des déchets
-[Teneur du 29. 10. 2008]
-Dangers potentiels de l'épandage alluvial 1:25 000
-Code de la procédure
-
-x
-
-x
-
-x
-
-x
-
-GK5: Cartes des dangers naturels 1:5000
-Office des forêts, division dangers naturels
-Périmètre du projet GK5
-
-18
-
-215.341.2-A1
-Degré de détail des investigations des dangers
-Degré de détail des investigations des dangers, en
-français
-Territoires dangereux: Danger d'avalanches
-Type de processus
-Degré de danger
-Type de processus, en français
-Degré de danger, en français
-Territoires dangereux: Danger d'éboulement
-Type de processus
-Degré de danger
-Type de processus, en français
-Degré de danger, en français
-Territoires dangereux: Danger d'inondations
-Type de processus
-Degré de danger
-Type de processus, en français
-Degré de danger, en français
-Territoires dangereux: Danger de glissements
-Type de processus
-Degré de danger
-Type de processus, en français
-Degré de danger, en français
-Territoires dangereux: Danger de dolines (affaissement)
-Type de processus
-Degré de danger
-Type de processus, en français
-Degré de danger, en français
-Carte synoptique des dangers
-Degré de danger
-Degré de danger, en français
-Index du danger: Danger d'avalanches
-Processus
-Processus, en français
-Coordonnée X
-Coordonnée Y
-Matrice de probabilité de survenances
-Index du danger: Danger d'éboulement
-Processus
-Processus, en français
-Coordonnée X
-Coordonnée Y
-Matrice de probabilité de survenances
-Index du danger: Danger d'inondations
-Processus
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-x
-x
-x
-
-x
-x
-x
-x
-
-x
-x
-x
-x
-
-x
-x
-x
-x
-
-x
-x
-x
-x
-
-x
-x
-x
-x
-
-x
-x
-x
-x
-
-x
-x
-x
-x
-
-x
-x
-x
-x
-
-x
-x
-x
-x
-
-x
-x
-x
-x
-
-x
-x
-x
-x
-
-x
-x
-x
-x
-
-x
-x
-x
-x
-
-x
-x
-x
-x
-
-x
-x
-x
-x
-
-x
-x
-x
-x
-
-x
-x
-x
-x
-
-x
-x
-x
-x
-
-x
-x
-x
-x
-
-x
-x
-
-x
-x
-
-x
-x
-
-x
-x
-
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-
-x
-
-x
-
-x
-
-x
-
-19
-
-215.341.2-A1
-Processus, en français
-Coordonnée X
-Coordonnée Y
-Matrice de probabilité de survenances
-Index du danger: Danger de glissements
-Processus
-Processus, en français
-Coordonnée X
-Coordonnée Y
-Matrice de probabilité de survenances
-Index du danger: Danger de dolines (affaissement)
-Processus
-Processus, en français
-Coordonnée X
-Coordonnée Y
-Matrice de probabilité de survenances
-
-39
-
-GN5: Réseau hydrographique 1:5000
-Office des ponts et chaussées
-Réseau hydrographique (tronçons)
-Type de tronçon de cours d'eau selon GN5
-Code de tronçon de cours d'eau selon GN5
-Numéro du tracé géométrique selon GN5 (canton de
-Berne)
-Code du cours d'eau selon GN5 (canton Berne)
-Numéro du cours d'eau selon GN5 (canton Berne)
-Numéro du tronçon du cours d'eau selon GN5 (canton
-de Berne)
-Cours principal / secondaire de la rivière selon GN5
-Nom local
-Second nom local
-Code du nom selon GN5
-Cours d'eau d'importance fédérale selon GN200
-Code fédéral du cours d'eau selon GN200
-Numéro fédéral du cours d'eau selon GN200
-Numéro fédéral du tronçon du cours d'eau selon GN200
-Nom fédéral selon GN200
-Code de mutation de la géométrie selon GN5
-Code de mutation des données spécialisées selon GN5
-Identification de la mutation selon GN5
-Type de représentation de l'axe du cours d'eau
-Réseau hydrographique (tracés géométriques)
-Numéro du tracé géométrique des parties du cours
-d'eau selon RH5 (canton Berne)
-Numéro du cours d'eau selon GN5 (canton Berne)
-Longueur du tronçon du cours d'eau
-Nom local
-
-x
-x
-x
-x
-
-x
-x
-x
-x
-
-x
-x
-x
-x
-
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-
-x
-x
-
-x
-x
-
-x
-x
-
-x
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-x
-
-x
-x
-
-x
-x
-
-x
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-x
-x
-
-x
-x
-x
-
-x
-x
-x
-
-x
-x
-x
-
-20
-
-215.341.2-A1
-Second nom local
-Nom fédéral selon GN200
-Type de représentation de l'axe du cours d'eau
-
-40
-
-41
-
-GRENZ5: Limites politiques 1:5000
-Office de l'information géographique
-Limites de cantons
-Numéro du canton
-Nom du canton
-Limites de districts
-Numéro du canton
-Numéro du district
-Nom de la commune
-Code de la surface du lac
-Code du type de surface
-Limites de lacs
-Numéro du canton
-Numéro du district
-Numéro de la commune
-Nom de la commune
-Limites des communes
-Numéro du canton
-Numéro du district
-Numéro de la commune
-Nom de la commune
-Code de la surface du lac
-Code du type de surface
-GSK25: Carte numérique de la protection des eaux
-Office des eaux et des déchets [Teneur du 29. 10.
-2008]
-Aire d'alimentation
-Type de l'aire d'alimentation
-Numéros de la zone de protection concernée
-Captages et débits des sources ou quantités d'eau
-octroyées par les concessions
-Numérotation interne OEH
-Numéro de classement (numéro de référence unique
-par kilomètre carré)
-Désignation des objets pour lesquels une zone de protection existe
-Débit de la source en litres par minute
-Symbolisation des débits des sources ou des captages
-concessionnés (code)
-Symbolisation des débits des sources ou des captages
-concessionnés (texte)
-Numéro de la zone de protection
-Angle de rotation pour les symboles ponctuels
-
-x
-x
-x
-
-x
-x
-x
-
-x
-x
-x
-
-x
-x
-x
-
-x
-x
-
-x
-x
-
-x
-x
-
-x
-x
-
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-
-x
-x
-x
-x
-
-x
-x
-x
-x
-
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-
-x
-x
-
-x
-x
-
-x
-x
-
-x
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-x
-
-x
-x
-
-x
-x
-
-x
-x
-
-21
-
-215.341.2-A1
-Débit minimal de la source en litres par minute
-Débit maximal de la source en litres par minute
-Captages de plus de 40 m de longueur
-Numérotation interne OEHE
-Numéro de classement (numéro unique de référence
-par kilomètre carré)
-Numéro de classement
-Type de captage ou de source (code)
-Type de captage ou de source (texte)
-Désignation des objets pour lesquels une zone de protection existe
-Débit de la source en litres par minute
-Indication du débit
-Indication des captages avec zone de protection
-Zone de protection chevauchante
-Numéro de la zone de protection
-Surface de cours d'eau ou lac
-Type de cours d'eau ou de lac
-Secteurs, zones et périmètres de protection des eaux
-Numéro de la zone de protection
-Type de surface
-Spécificités de la zone et du périmètre de protection des
-eaux
-Type de surface (texte)
-
-42
-
-GW25: Carte numérique des gisements d'eau souterraine
-Office des eaux et des déchets [Teneur du 29. 10.
-2008]
-Stations limnimétriques (objets ponctuels)
-Numéro de la station
-Nom de la station
-Nom de la commune
-Coordonnée planimétrique X
-Coordonnée planimétrique Y
-Unité de mesure
-Début des mesures
-Grandeur mesurée
-Type de station
-Fin des mesures
-Lacs et cours d'eau (objets surfaciques)
-Type de cours d'eau ou de lac
-Directions d'écoulement des nappes (objets linéaires)
-Numéro d'identification du bassin versant d'eaux souterraines
-Désignation abrégée du bassin versant
-Désignation géographique
-
-x
-x
-
-x
-x
-
-x
-x
-
-x
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-x
-x
-
-x
-x
-x
-
-x
-x
-x
-
-x
-x
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-x
-x
-
-x
-x
-x
-
-x
-x
-x
-
-x
-x
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-x
-
-x
-x
-
-x
-x
-
-x
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-x
-
-x
-x
-
-x
-x
-
-x
-x
-
-22
-
-215.341.2-A1
-Longueur de la flèche
-Date de mesure du niveau de la nappe
-Niveau de la nappe
-Étage aquifère
-Attribut de la légende
-Lignes isohypses des surfaces des nappes (objets
-linéaires)
-Longueur de la ligne isohypse
-Cote de la ligne isohypse
-Date des mesures
-Cote (nombre entier)
-Type de la courbe cotée
-Numéro d'identification du bassin versant d'eaux souterraines
-Désignation abrégée du bassin versant
-Nom du bassin versant
-Surface libre/captive
-Niveau de la nappe
-Étage aquifère
-Informations sur l'origine des échantillons ponctuels
-Informations complémentaires sur la source de données
-originales
-Source des données
-Gisements d'eau souterraine en roches meubles
-Superficie du bassin partiel
-Périmètre du bassin partiel
-Codage (numérique) du type de zone
-Codage (textuel) du type de zone
-Descriptif du type de zone
-Partie de surface située dans le canton (oui/non)
-
-43
-
-44
-
-HISTGP: Signes de démarcation historiques
-Office de l'information géographique
-Borne cantonale
-Numéro de borne
-Numéro de feuille UP5
-Numéro du protocole
-Numéro de point
-Protocole disponible
-Bornes historiques
-Numéro de borne
-Numéro de feuille UP5
-Numéro du protocole
-HM_VEG: Végétation des hauts-marais
-Inspection de la protection de la nature
-Végétation (surfaces)
-
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-
-x
-x
-x
-
-x
-x
-x
-
-x
-x
-x
-
-x
-x
-x
-
-23
-
-215.341.2-A1
-Numéro du haut-marais, sous forme numérique
-Numéro du haut-marais, texte
-Nom du haut-marais
-Numéro de la zone de protection de la nature
-Année des travaux de levé
-Type de paysage
-Milieu 1
-Élément 1
-Unité végétale 1
-Milieu 2
-Élément 2
-Unité végétale 2
-Perturbations et conséquences 1
-Perturbations et conséquences 2
-Perturbations et conséquences 3
-Perturbations et conséquences 4
-Périmètre du relevé
-Numéro de l'objet dans l'inventaire des haut-marais
-Nom de l'objet dans l'inventaire des haut-marais
-Année des travaux de levé
-Numéro de la zone de protection de la nature (même
-dans le futur, incomplet)
-
-45
-
-46
-
-IVS: Inventaire des voies de communication historiques de la Suisse
-Office des ponts et chaussées, service du trafic pédestre et cycliste
-Carte d'inventaire IVS
-Numéro IVS
-Type IVS
-KLEK: Projet cantonal d'aménagement du paysage
-(PCAP)
-Office des affaires communales et de l'organisation du
-territoire
-PCAP axes de liaison
-Numéro d'objet
-Nom d'objet
-Remarques
-PCAP statut des pôles cantonaux de valorisation
-Numéro d'objet
-Nom du cours d'eau
-Remarques
-PCAP corridors migratoires d'importance suprarégionale
-Numéro d'objet
-Remarques
-PCAP périmètre de mesures pour la faune
-Numéro d'objet
-
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-
-x
-x
-x
-
-x
-x
-x
-
-x
-x
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-x
-
-x
-x
-
-x
-x
-
-x
-x
-
-x
-x
-x
-
-x
-x
-x
-
-x
-x
-x
-
-x
-x
-x
-
-x
-x
-x
-
-x
-x
-x
-
-x
-x
-x
-
-x
-x
-x
-
-x
-x
-
-x
-x
-
-x
-x
-
-x
-x
-
-x
-
-x
-
-x
-
-x
-
-24
-
-215.341.2-A1
-Numéro d'objet partiel
-Nom d'objet
-Remarques
-PCAP secteurs de valorisation
-Numéro d'objet
-Nom du secteur cantonal de valorisation
-Remarques
-PCAP obstacles aux déplacements de la faune
-Numéro d'objet
-Nom d'objet
-Remarques
-
-47
-
-48
-
-49
-
-KM_NETZ: Réseau kilométrique
-Office de l'information géographique
-Réseau kilométrique
-Maille
-KRPS: Plan directeur cantonal, éléments d'urbanisation
-Office des affaires communales et de l'organisation du
-territoire
-Projet d'agglomération «transports et urbanisation»
-Numéro d'objet
-Projet d'agglomération «transports et urbanisation»
-Remarques
-Territoires à habitat saisonnier désignés des Alpes
-Numéro d'objet
-Réseau de centres du plan directeur cantonal
-Numéro d'objet
-Nom du centre
-Niveau de centre selon plan directeur cantonal
-Mode de pilotage
-KRPVE: Plan directeur cantonal, éléments d'approvisionnement et d'élimination des déchets
-Office des affaires communales et de l'organisation du
-territoire
-Sites d'extraction
-Numéro d'objet
-Commune du site
-Nom du lieu ou du site
-Signification selon plan sectoriel EDT
-Etat de coordination
-Remarques
-Installations d'élimination des déchets
-Numéro d'objet
-Numéro EDT (interne)
-Commune du site
-
-x
-x
-x
-
-x
-x
-x
-
-x
-x
-x
-
-x
-x
-x
-
-x
-x
-x
-
-x
-x
-x
-
-x
-x
-x
-
-x
-x
-x
-
-x
-x
-x
-
-x
-x
-x
-
-x
-x
-x
-
-x
-x
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-x
-x
-
-x
-x
-x
-
-x
-x
-x
-
-x
-x
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-x
-x
-x
-
-x
-x
-x
-x
-
-x
-x
-x
-x
-
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-
-x
-x
-x
-
-x
-x
-x
-
-x
-x
-x
-
-25
-
-215.341.2-A1
-Nom du lieu ou du site
-Type d'installation d'élimination des déchets
-Etat de la coordination
-Remarques
-Infrastructures destinées à la production d'énergie
-Numéro d'objet
-Commune
-Projet
-Entreprise
-Etat de la coordination
-Remarques
-Captages des eaux souterraines
-Numéro d'objet
-Installation de captage des eaux souterraines
-Entreprise
-Commune du site
-Etat de la coordination
-Statut du captage
-Remarques
-
-50
-
-KRPVRK: Plan directeur cantonal, éléments des
-transports
-Office des affaires communales et de l'organisation du
-territoire
-Extensions prioritaires des infrastructures des transports
-publics (objets ponctuels)
-Numéro d'objet
-Gare, noeud
-Sorte de projet
-Etat de la coordination
-Remarques
-Extensions prioritaires des infrastructures des transports
-publics (objets linéaires)
-Numéro d'objet
-Section de … jusqu'à…
-Sorte d'extension
-Etat de la coordination
-Remarques
-Achèvement du réseau de routes nationales
-Numéro d'objet
-Numéro de la route nationale
-Section de … jusqu'à…
-Année de réalisation
-Remarques
-Reclassement de routes
-Numéro d'objet
-Numéro de la route
-
-x
-x
-x
-x
-
-x
-x
-x
-x
-
-x
-x
-x
-x
-
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-
-x
-x
-
-x
-x
-
-x
-x
-
-x
-x
-
-26
-
-51
+Inventaire cantonal des hauts-marais et des
+marais de transition d’importance nationale,
+régionale et locale
+Inventaire cantonal des bas-marais
+d’importance nationale, régionale et locale
+Inventaire cantonal des sites de reproduction
+de batraciens d’importance nationale, régionale et locale
+Plan du registre foncier (mensuration officielle)
 
 52
 
-53
-
-215.341.2-A1
-Section de … jusqu'à…
-Etat de la coordination
-Type de reclassement
-Remarques
-Système de pondération des trajets
-Numéro d'objet
-Commune du site
-Lieu, site
-Emoluments du crédit de trajets
-Remarques
-
-x
-x
-x
-x
-
-x
-x
-x
-x
-
-x
-x
-x
-x
-
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-
-LAW_KAT: Cadastre des avalanches
-Office des forêts, division dangers naturels / Office des
-ponts et chaussées / Office des eaux et des déchets
-Cadastre des avalanches
-Numéro de cadastre
-Type d'avalanche
-Premier nom de l'avalanche
-Deuxième nom de l'avalanche
-Troisième nom de l'avalanche
-Nom de la première commune concernée
-Nom de la seconde commune concernée
-Nombre d'incidents impliquant des personnes
-Nombre total d'incidents
-Nombre total de morts
-Nombre total de blessés
-Nombre total de personnes concernées
-Nombre d'incidents impliquant des bâtiments
-Nombre d'incidents impliquant des routes
-
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-x
+Plan de base-MO-CH (mensuration officielle)
 
-x
-x
+54A
 
-x
-x
+Points fixes PFP2, PFA2 (mensuration
+officielle)
 
-x
-x
+Cadastre RDPPF
 
-x
-x
-x
+RS 210 art. 949a al. 3; art. 970 al. 2
+RS 211.432.1 art. 26 al. 1 lit. a, art. 27
 
-x
-x
-x
+RSB 211.1 art. 121
 
-x
-x
-x
+[OFJ]
 
-x
-x
-x
+BARF
 
-LRW: Valeurs de base des terrains
-Intendance des impôts, section évaluation officielle des
-immeubles et des forces hydrauliques
-Valeurs de base des terrains (surfaces)
-Numéro de la commune
-Numéro de l'arrondissement du registre foncier au sein
-de la commune
-Désignation de l'arrondissement du registre foncier au
-sein de la commune
-Nom de la commune
-Valeur de base du terrain
-LWEK74: Carte d'aptitude agricole
-Office de l'agriculture et de la nature
-Carte d'aptitude agricole
-Classe d'aptitude
-Numéro d'aptitude
-Numéro d'aptitude (texte)
+A
 
-27
-54
+
 
-55
+
 
-56
+RS 210 art. 949a al. 3; art. 970
+RS 211.432.1 art. 26 al. 1 lit. b, c, art. 98, 101 ss.
+RS 431.012.1 annexe
 
-57
+RSB 211.1 art. 121
 
-215.341.2-A1
-MOORDTKT: Inventaire fédéral des sites marécageux (délimitation détaillée du canton)
-Office fédéral de l'environnement (OFEV) / Office des
-affaires communales et de l'organisation du territoire
-Sites marécageux (délimitation détaillée du canton)
-Numéro d'objet du site marécageux
-Nom du site marécageux
-Appartenance du site ou d'une partie d'un site au canton
-Date de la délimitation détaillée du canton
-Remarques concernant la délimitation détaillée du canton
-
-x
-x
-x
-x
-
-x
-x
-x
-x
-
-x
-x
-x
-x
-
-x
-x
-x
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-MWK: Catégories de valeurs locatives
-Intendance des impôts, section évaluation officielle des
-immeubles et des forces hydrauliques
-Catégories de valeurs locatives (objets surfaciques)
-Numéro de la commune
-Numéro de l'arrondissement du registre foncier au sein
-de la commune
-Désignation de l'arrondissement du registre foncier au
-sein de la commune
-Nom de la commune
-Catégorie de valeur locative
-
-x
-
-x
-
-x
-
-x
-
-x
-x
-
-x
-x
-
-x
-x
-
-x
-x
-
-NSG: Réserves naturelles
-Inspection de la protection de la nature
-Périmètres des réserves naturelles
-Importance
-Numéro de la zone
-Nom local
-Type de décision, autorité
-Numéro de la décision
-Date de la décision
-Nombre de zones prioritaires
-Type de paysage
-Année de la cartographie
-Date du plan
-Échelle du plan
-Objectifs de la protection
-Atteintes
-Particularités zoologiques
-Particularités botaniques
-Remarques
-
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-
-O_BIEL: Mosaïque d'orthophotos de la région de
-Bienne
-Office de l'information géographique
-Répartition des feuilles, 1km x 1km (Bienne)
-Répartition des feuilles, 1.75km x 1.2km (Bienne)
-
-x
-x
-
-x
-x
-
-x
-x
-
-x
-x
-
-28
-
-215.341.2-A1
-Mosaïque d'orthophotos de la région de Bienne (données du plan tramé)
-
-58
-
-59
-
-O_STIM: Mosaïque d'orthophotos de la région de StImier
-Office de l'information géographique
-Répartition des feuilles, 1km x 1km (St-Imier)
-Répartition des feuilles, 1.75km x 1.2km (St-Imier)
-Mosaïque d'orthophotos de la région de St-Imier (données du plan tramé)
-OEKOMORF: Écomorphologie des cours d'eau
-Laboratoire de la protection des eaux et du sol
-Seuils
-Numéro d'identification univoque du seuil
-Numéro du cours d'eau (GN5_99)
-Numéro du tronçon (à partir de l'embouchure)
-Numéro du seuil
-Date du relevé de terrain
-Position du seuil [m] (à partir de l'embouchure)
-Type de seuil
-Matériaux
-Hauteur du seuil [cm]
-Détails de seuil
-Remarques
-Ouvrages
-Numéro d'identification univoque de l'ouvrage
-Numéro du cours d'eau
-Numéro du tronçon (à partir de l'embouchure)
-Numéro d'ouvrage
-Date du relevé de terrain
-Position de l'ouvrage [m] (à partir de l'embouchure)
-Type d'ouvrage
-Hauteur de l'ouvrage [cm]
-Remarques
-Écomorphologie des cours d'eau
-Numéro d'identification univoque du tronçon de cours
-d'eau
-Numéro du bassin versant
-Nom du bassin versant
-Numéro du cours d'eau (GN5_99)
-Numéro du tronçon (à partir de l'embouchure)
-Date du relevé de terrain
-Début de tronçon
-Fin de tronçon
-Largeur moyenne du lit
-Mise sous terre
-Nombreux seuils naturels
-
-x
-
-x
-
-x
-
-x
-
-x
-x
-
-x
-x
-
-x
-x
-
-x
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-x
-x
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
+[OFJ]
+
+BARF
+
+B
+
+[OFROU] OPC
+
+A
+
+
+
+RS 451 art. 5
+RS 451.1 art. 23 al. 1 lit. c
+RS 172.217.1 art. 10 al. 3 lit. a
+RS 451 art. 18b
+
+RSB 732.111.1 art. 12
+
+[OFROU] OPC
+
+A
+
+
+
+RSB 426.11 art. 19 al. 1
+RSB 426.111 art. 7 al. 1 lit. a
+RSB 426.11 art. 9
+
+[OFEV]
+
+OAN
+
+A
+
+
+
+[OFEV]
+
+OAN
+
+A
+
+
+
+RSB 426.11 art. 9
+
+[OFEV]
+
+OAN
+
+A
+
+
+
+RSB 426.11 art. 9, 22-26
+RSB 426.111 art. 2-4
+RSB 426.112 art. 7, 17
+RSB 426.11 art. 9
+
+[OFEV]
+
+OAN
+
+A
+
+
+
+[OFEV]
+
+OAN
+
+A
+
+
+
+RSB 215.341 art. 24 al. 2
+
+[D+M]
+
+[OIG]
+
+
+
+A
+
+
+
+RSB 215.341 art. 24 al. 1 lit. c
+
+[D+M]
+
+OIG
+
+
+
+A
+
+
+
+RSB 215.341 art. 24 al. 1 lit. a
+
+[D+M]
+
+OIG
+
+
+
+A
+
+
+
+Confédération
+RS 451 art. 18a, 18b
+RS 451.31 art. 3
+RS 451 art. 18a, 18b
+RS 451.32 art. 3
+RS 451 art. 18a, 18b
+RS 451.33 art. 3
+RS 451 art. 18a, 18b
+RS 451.34 art. 5
+RS 510.62 art. 29 ss.
+RS 211.432.2 art. 5
+RS 510.62 art. 29 ss.
+RS 211.432.2 art. 5
+RS 510.62 art. 29 ss.
+RS 211.432.2 art. 6
+
+Commune
+
+GRUDIS2)
+
+Autres biotopes d’importance régionale
+et locale
+
+51
+
+Service de téléchargement
+
+23
 
 29
 
+Niveau d’autorisation d’accès
+
+Comptage de la circulation routière – réseau
+régional et local
+Inventaire des voies de communication
+historiques de la Suisse – régionales et
+locales
+
+28
+
+Canton
+
+17
+
+14
+
+Confédération
+
+8
+
+Registre foncier: désignation de l’immeuble,
+descriptif de l’immeuble, propriétaire, forme
+de propriété, date d’acquisition
+Registre foncier: autres données selon
+eGRISDM
+
+Services compétents
+[Serv. spécialisé]1)
+
+Canton
+
+7
+
+Désignation
+
+Identificateur
+
+Actes législatifs
+
+Géodonnées de
+référence
+
+Catalogue des géodonnées de base relevant du droit fédéral
+
+communes
+
+
+
+
+
 215.341.2-A1
-Variabilité de la largeur du lit
-Variabilité de la profondeur
-Aménagement du fond du lit
-Matériau de l'aménagement du fond du lit
-Renforcement du pied de la berge gauche
-Renforcement du pied de la berge droite
-Matériau du renforcement du pied de la berge gauche
-Matériau du renforcement du pied de la berge droite
-Largeur moyenne de la zone riveraine gauche
-Largeur de la zone riveraine gauche déterminée selon
-l'OFEG
-Largeur moyenne de la zone riveraine droite
-Largeur de la zone riveraine droite déterminée selon
-l'OFEG
-Végétation de la zone riveraine gauche
-Végétation de la zone riveraine droite
-Peuplement d'algues
-Peuplement de macrophytes
-Bois mort
-Degré d'aménagement
-Remarques
-Ordre du cours d'eau
-Combinaison GEWORD et KLASSEZH
-Milieu naturel biogéographique selon l'OFEFP
+
+57
+
+Altimétrie (mensuration officielle)
+
+58
+
+Nomenclature (mensuration officielle)
+
+59
+
+Biens-fonds (mensuration officielle)
 
 60
 
-OEV: Lignes, arrêts et zones de desserte des transports publics
-Office des transports publics et de la coordination des
-transports
-Arrêts des trams
-Numéro de l'arrêt
-Nom de l'arrêt
-Numéro de la commune
-Coordonnées planimétrique X
-Coordonnées planimétrique Y
-Moyen de transport (code)
-Moyen de transport
-Arrêts des transports locaux
-Numéro de l'arrêt
-Nom de l'arrêt
-Numéro de la commune
-Coordonnées planimétrique X
-Coordonnées planimétrique Y
-Moyen de transport (code)
-Moyen de transport
-Arrêt des bus
-Numéro de l'arrêt
-
-x
-x
-x
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-x
-x
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-x
-
-x
-
-x
-
-x
-
-x
-
-30
-
-215.341.2-A1
-Nom de l'arrêt
-Numéro de la commune
-Coordonnées planimétrique X
-Coordonnées planimétrique Y
-Moyen de transport (code)
-Moyen de transport
-Arrêts des transports à câbles
-Numéro de l'arrêt
-Nom de l'arrêt
-Numéro de la commune
-Coordonnées planimétrique X
-Coordonnées planimétrique Y
-Moyen de transport (code)
-Moyen de transport
-Arrêts des bateaux
-Numéro de l'arrêt
-Nom de l'arrêt
-Numéro de la commune
-Coordonnée planimétrique X
-Coordonnée planimétrique Y
-Moyen de transport (code)
-Moyen de transport
-Arrêts des chemins de fer
-Numéro de l'arrêt
-Nom de l'arrêt
-Numéro de la commune
-Coordonnée planimétrique X
-Coordonnée planimétrique Y
-Moyen de transport (code)
-Moyen de transport
-Lignes de trams
-Section de ligne
-Lignes
-Moyen de transport (code)
-Moyen de transport
-Lignes de transports locaux
-Section de ligne
-Lignes
-Moyen de transport (code)
-Moyen de transport
-Lignes de bus
-Section de ligne
-Lignes
-Moyen de transport (code)
-Moyen de transport
-
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-
-x
-x
-x
-x
-
-x
-x
-x
-x
-
-x
-x
-x
-x
-
-x
-x
-x
-x
-
-x
-x
-x
-x
-
-x
-x
-x
-x
-
-x
-x
-x
-x
-
-x
-x
-x
-x
-
-x
-x
-x
-x
-
-x
-x
-x
-x
-
-x
-x
-x
-x
-
-31
-
-215.341.2-A1
-Lignes de transports à câbles
-Section de ligne
-Lignes
-Moyen de transport (code)
-Moyen de transport
-Lignes de bateaux
-Section de ligne
-Lignes
-Moyen de transport (code)
-Moyen de transport
-Lignes de chemins de fer
-Section de ligne
-Lignes
-Moyen de transport (code)
-Moyen de transport
-Zone de desserte des chemins de fer
-Numéro de l'arrêt
-Nom de l'arrêt
-Nombre d'habitants dans la zone de desserte (VZ 1990)
-Base
-Moyen de transport (code)
-Moyen de transport
-Zone de desserte des bus
-Numéro de l'arrêt
-Nom de l'arrêt
-Nombre d'habitants dans la zone de desserte (VZ 1990)
-Base
-Moyen de transport (code)
-Moyen de transport
-Zone de desserte des transports locaux
-Numéro de l'arrêt
-Nom de l'arrêt
-Nombre d'habitants dans la zone de desserte (VZ 1990)
-Base
-Moyen de transport (code)
-Moyen de transport
-Zone de desserte des bateaux
-Numéro de l'arrêt
-Nom de l'arrêt
-Nombre d'habitants dans la zone de desserte (VZ 1990)
-Base
-Moyen de transport (code)
-Moyen de transport
-Zone de desserte des transports à câble
-Numéro de l'arrêt
-
-x
-x
-x
-x
-
-x
-x
-x
-x
-
-x
-x
-x
-x
-
-x
-x
-x
-x
-
-x
-x
-x
-x
-
-x
-x
-x
-x
-
-x
-x
-x
-x
-
-x
-x
-x
-x
-
-x
-x
-x
-x
-
-x
-x
-x
-x
-
-x
-x
-x
-x
-
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-
-x
-
-x
-
-x
-
-x
-
-32
-
-215.341.2-A1
-Nom de l'arrêt
-Nombre d'habitants dans la zone de desserte (VZ 1990)
-Base
-Moyen de transport (code)
-Moyen de transport
-Zone de desserte de tram
-Numéro de l'arrêt
-Nom de l'arrêt
-Nombre d'habitants dans la zone de desserte (VZ 1990)
-Base
-Moyen de transport (code)
-Moyen de transport
-Qualité de la desserte par les transports publics
-Qualité de la desserte
-Base
+Adresses de bâtiments (mensuration officielle)
 
 61
 
-62
+Territoires en mouvements permanent
+(mensuration officielle)
 
-ORT: Localités
-Office de l'information géographique
-Localité
-Numéro du district (OFS)
-Numéro de la commune (OFS)
-Numéro de la localité
-Combinaison de numéros de la commune et localité
-(=[numéro de la commune * 1'000] + numéro de la
-localité
-Nom de la localité
-Nom de la commune
-RISIKAT: Cadastre des risques chimiques
-Laboratoire cantonal
-Emplacement d'entreprise
-Identification de l'installation
-Numéro d'identification de l'installation/entreprise attribué par le canton
-Numéro attribué à l'installation dans le cadastre des
-risques actuel
-Coordonnée planimétrique X
-Coordonnée planimétrique Y
-Type de plan d'intervention
-Volume maximal de déchets spéciaux avec caractéristiques de danger prises en compte (t)
-Dangers radioactifs importants
-Dangers biologiques importants
-Ampleur du danger sur les eaux souterraines
-Ampleur du danger sur les eaux de surface
-Evaluation des retenues d'eaux d'extinction
-Problème en suspens ou contrôle terminé
+62A
 
-x
-x
-x
-x
-x
+Limites territoriales, limites cantonales (mensuration officielle)
 
-x
-x
-x
-x
-x
+62B
 
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-
-x
-x
-
-x
-x
-
-x
-x
-
-x
-x
-
-x
-x
-x
-
-x
-x
-x
-
-x
-x
-x
-
-x
-x
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-x
-
-x
-x
-
-x
-x
-
-x
-x
-
-1
-
-2
-
-2
-
-1
-
-2
-
-2
-
-1
-
-2
-
-2
-
-1
-1
-1
-
-2
-2
-2
-
-2
-2
-2
-
-1
-
-2
-
-2
-
-1
-1
-1
-1
-1
-1
-
-2
-2
-2
-2
-2
-2
-
-2
-2
-2
-2
-2
-2
-
-33
-
-215.341.2-A1
-Appréciation des mesures de protection (MP) pour les
-principales substances dangereuses
-Potentiel de danger total
-Explosion
-Gaz toxiques
-BLEVE / feu de nuage
-Gaz toxiques / explosibles formés par réaction
-Liquides inflammables
-Solides inflammables
-Substances oxydantes
-Substances toxiques
-Acides corrosifs
-Solutions alcalines corrosives
-Substances irritantes
-Substances pouvant polluer les eaux
-Station de gaz dépendant du Laboratoire cantonal
-Numéro de conduite
-Nom de l'emplacement de l'installation
-Nom de la commune
-Type de station
-Conduite de gaz dépendant du Laboratoire cantonal
-Conduites de gaz dont le volume susceptible d'exploser
-en cas de rupture totale dépasse 2000 kg
-Rayon de l'incendie
-Triple rayon de l'incendie
-Périmètre de consultation pour les conduites de gaz
-Rayon de l'incendie (surface hachurée) et triple rayon de
-l'incendie (lignes parallèles) le long de la conduite de
-gaz
+Limites territoriales, limites communales
+(mensuration officielle)
 
 63
 
+Divisions administratives (mensuration
+officielle)
+
 64
 
-SCHB_LAW: Construction paravalanches 1:5000
-Office des forêts, Division des dangers naturels
-Périmètres de constructions paravalanches
-Type de projet
-Désignation de projet
-Type de constructions paravalanches
-Numéro de constructions paravalanches
-Projets de constructions paravalanches
-Numéro de constructions paravalanches
-SCHW: Fonction protectrice des forêts 1:25 000
-Office des forêts, Division des dangers naturels
-Forêts à fonction protectrice
-Code de trame
-Forêts à fonction protectrice spéciale contre les avalanches
-Code de trame
-
-1
-
-2
-
-2
-
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
-
-2
-2
-2
-2
-2
-2
-2
-2
-2
-2
-2
-2
-2
-
-2
-2
-2
-2
-2
-2
-2
-2
-2
-2
-2
-2
-2
-
-1
-1
-1
-1
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-1
-
-2
-
-2
-
-1
-1
-
-2
-2
-
-2
-2
-
-1
-
-2
-
-2
-
-x
-x
-x
-x
-
-x
-x
-x
-x
-
-x
-x
-x
-x
-
-x
-x
-x
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-34
-
-215.341.2-A1
-Forêts à fonction protectrice spéciale contre les laves
-torrentielles
-Code de trame
-Forêts à fonction protectrice spéciale contre les glissements de terrain
-Code de trame
-Forêts à fonction protectrice spéciale contre les chutes
-de pierre
-Code de trame
-Forêts à fonction protectrice spéciale contre les débordements avec épandage alluvial
-Code de trame
-
-65
-
-SNBE: Réseau routier
-Office des ponts et chaussées
-Réseau des routes nationales
-Année du relevé
-Numéro de route
-Désignation du tronçon
-Genre de route
-Réseau des routes principales
-Année du relevé
-Genre de route
-Numéro de route
-Désignation du tronçon
-Autres routes principales
-Année du relevé
-Numéro de route
-Désignation du tronçon
-Genre de route
-Autres routes cantonales
-Année du relevé
-Numéro de route
-Désignation du tronçon
-Genre de route
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-x
-x
-x
-
-x
-x
-x
-x
-
-x
-x
-x
-x
-
-x
-x
-x
-x
-
-x
-x
-x
-x
-
-x
-x
-x
-x
-
-x
-x
-x
-x
-
-x
-x
-x
-x
-
-x
-x
-x
-x
-
-x
-x
-x
-x
-
-x
-x
-x
-x
-
-x
-x
-x
-x
-
-x
-x
-x
-x
-
-x
-x
-x
-x
-
-x
-x
-x
-x
-
-x
-x
-x
-x
+Conduites (mensuration officielle)
 
 66
 
-STREU: Territoires à habitat dispersé
-Office des affaires communales et de l'organisation du
-territoire
-Territoire à habitat dispersé
-Territoire à habitat dispersé (oui/non)
-
-x
-
-x
-
-x
-
-x
+Inventaire de l’approvisionnement en eau
+potable en temps de crise (atlas de
+l’approvisionnement en eau)
+Réseaux des voies cyclables, plan sectoriel
+pour le trafic cycliste
 
 67
-
-TAKA: Cadastre des citernes 1:5'000
-Office des eaux et des déchets
-Cadastre des citernes
-Coordonnée X
-Coordonnée Y
-Marchandise
-Volume de citerne
-
-x
-x
-x
-x
-
-x
-x
-x
-x
-
-x
-x
-x
-x
-
-x
-x
-x
-x
-
-35
-
 68
+
+Plan sectoriel des surfaces d’assolement
 
 69
 
-70
+Plans directeurs des cantons
 
-215.341.2-A1
-Type d'installation
-Route et bâtiment
-Code postal et lieu
-Année de montage
+RS 700 art. 3 al. 3 lit. c, art. 6 al. 3
+RS 172.217.1 art. 10 al. 3 lit. a
+RS 700 art. 6 al. 2 lit. a
+RS 700.1 art. 26 ss., 28 al. 2
+RS 700 art. 6 ss.
+RS 700.1 art. 4 ss.
 
-x
-x
-x
-x
+[D+M]
 
-x
-x
-x
-x
+[OIG]
 
-x
-x
-x
-x
+communes
 
-x
-x
-x
-x
+
 
-TRO_STA: Prairies maigres
-Inspection de la protection de la nature
-Prairies maigres
-Numéro de l'objet, 0 = espace
-999999 = espace
-r = régional, e = espace
-Numéro alphanumérique de l'objet
+A
 
-x
-x
-x
-x
+
 
-x
-x
-x
-x
+RSB 215.341 art. 24 al. 2
 
-x
-x
-x
-x
+[D+M]
 
-x
-x
-x
-x
+[OIG]
 
-UP5: Plan d'ensemble numérique
-Office de l'information géographique
-Situation et altimétrie (données du plan tramé)
-Limites des parcelles (données du plan tramé)
-Numéros des parcelles (données du plan tramé)
+communes
 
-x
-x
-x
+
 
-x
-x
-x
+A
 
-x
-x
-x
+
 
-x
-x
-x
+
 
-x
-x
-x
-x
-x
-x
-x
+RSB 215.341 art. 24 al. 2
 
-x
-x
-x
-x
-x
-x
-x
+[D+M]
 
-x
-x
-x
-x
-x
-x
-x
+[OIG]
 
-x
-x
-x
-x
-x
-x
-x
+communes
 
-x
-x
-x
-x
-x
-x
-x
+
 
-x
-x
-x
-x
-x
-x
-x
+A
 
-x
-x
-x
-x
-x
-x
-x
+
 
-x
-x
-x
-x
-x
-x
-x
+
 
-x
-x
-x
-x
-x
-x
-x
+RSB 215.341 art. 24 al. 2
 
-x
-x
-x
-x
-x
-x
-x
+[D+M]
 
-x
-x
-x
-x
-x
-x
-x
+[OIG]
 
-x
-x
-x
-x
-x
-x
-x
+communes
 
-UZP: Carte synoptique des zones 1:25 000
-Office des affaires communales et de l'organisation du
-territoire
-Périmètres des plans de quartier et des zones à planification obligatoire
-Abréviation de la zone en allemand
-Abréviation de la zone en français
-Désignation locale de la zone
-Nom local du plan de quartier communal
-Numéro du plan
-Numéro de la commune
-Nom de la commune
-Périmètres des plans de protection au sens de la loi sur
-les rives des lacs et des rivières
-Abréviation de la zone en allemand
-Abréviation de la zone en français
-Désignation locale de la zone
-Nom local du plan de protection des rives
-Numéro du plan
-Numéro de la commune
-Nom de la commune
-Zones à bâtir (23 catégories)
-Abréviation de la zone en allemand
-Abréviation de la zone en français
-Désignation locale de la zone
-Nom local du plan de zones
-Numéro du plan
-Numéro de la commune
-Nom de la commune
+
 
-36
+A
 
-71
+
 
-72
+RSB 215.341 art. 24 al. 2
 
-73
+[D+M]
 
-215.341.2-A1
-Zones de protection du paysage
-Abréviation de la zone en allemand
-Abréviation de la zone en français
-Désignation locale de la zone
-Nom local de la zone de protection du paysage
-Numéro du plan
-Numéro de la commune
-Nom de la commune
+[OIG]
 
-x
-x
-x
-x
-x
-x
-x
+communes
 
-x
-x
-x
-x
-x
-x
-x
+
 
-x
-x
-x
-x
-x
-x
-x
+A
 
-x
-x
-x
-x
-x
-x
-x
+
 
-VELO: Itinéraires régionaux de randonnée cycliste
-Office des ponts et chaussées
-Itinéraires régionaux de randonnée cycliste
-Numéro de l'itinéraire
-Nom de l'itinéraire
-Classification de l'itinéraire
+
 
-x
-x
-x
+RSB 215.341 art. 24 al. 2
 
-x
-x
-x
+[D+M]
 
-x
-x
-x
+[OIG]
 
-x
-x
-x
+communes
 
-x
+
 
-x
+A
 
-x
+
 
-x
+
 
-x
-x
-x
-x
+RSB 215.341 art. 24 al. 2
 
-x
-x
-x
-x
+GRUDIS2)
 
-x
-x
-x
-x
+RSB 215.341 art. 24 al. 2
 
-x
-x
-x
-x
+Canton
 
-x
-x
-x
-x
+Service de téléchargement
 
-x
-x
-x
-x
+Objets divers (mensuration officielle)
 
-x
-x
-x
-x
+Niveau d’autorisation d’accès
 
-x
-x
-x
-x
+56
 
-x
-x
-x
-x
-x
+Géodonnées de
+référence
 
-x
-x
-x
-x
-x
+Couverture (mensuration officielle)
 
-x
-x
-x
-x
-x
+Commune
 
-x
-x
-x
-x
-x
+55
 
-WANDERN: Réseau des itinéraires de randonnée
-pédestre
-Office des ponts et chaussées et Office fédéral de topographie
-Plan directeur du réseau des itinéraires de randonnée
-pédestre 1:25 000
-Classification des segments de chemins
-Plan-inventaire du réseau des itinéraires de randonnée
-pédestre
-Type d'itinéraire
-Catégorisation des itinéraires de randonnée pédestre
-Classe de la route de base
-Nature de la surface
-WNI: Inventaire des objets naturels en forêt
-Inspection de la protection de la nature
-Inventaire des objets naturels en forêt
-Numéro de la commune
-Numéro de l'objet
-Numéro partiel de l'objet
-Surface
-Périmètres de saisie de l'inventaire des objets naturels
-en forêt
-Numéro de la commune
-Nom de la commune
-Année de l'établissement de l'inventaire
-Région du Plan forestier régional (PFR)
-Surface
+RS 510.62 art. 29 ss.
+RS 211.432.2 art. 6
+RS 510.62 art. 29 ss.
+RS 211.432.2 art. 6
+RS 510.62 art. 29 ss.
+RS 211.432.2 art. 6
+RS 510.62 art. 29 ss.
+RS 211.432.2 art. 6
+RS 510.62 art. 29 ss.
+RS 211.432.2 art. 6
+RS 510.62 art. 29 ss.
+RS 211.432.2 art. 6
+RS 510.62 art. 29 ss.
+RS 211.432.2 art. 6
+RS 510.62 art. 29 ss.
+RS 211.432.2 art. 6
+RS 510.62 art. 29 ss.
+RS 211.432.2 art. 6
+RS 510.62 art. 29 ss.
+RS 211.432.2 art. 6
+RS 510.62 art. 29 ss.
+RS 211.432.2 art. 6
+RS 510.62 art. 29 ss.
+RS 211.432.2 art. 6
+RS 746.1 art. 1
+RS 531.32 art. 8
 
-x = accès libre (sans restrictions)
-S = bloqué conformément à l'article 8
-1 = accès libre pour TTE: tous les offices; SAP: OJ, OPHC, OMC, LC; JCE: OACOT,
-Préfectures; POM: tous les offices; CHA: OI; ECO: tous les offices sauf ORP
+Canton
 
-37
+Points fixes PFP3, PFA3 (mensuration
+officielle)
+
+Services compétents
+[Serv. spécialisé]1)
+Confédération
+
+54B
+
+Confédération
+
+Désignation
+
+Identificateur
+
+Actes législatifs
+
+Cadastre RDPPF
+
 2
 
+[D+M]
+
+[OIG]
+
+communes
+
+
+
+A
+
+
+
+
+
+RSB 215.341 art. 24 al. 2
+[D+M]
+RSB 211.1 art. 78a
+RSB 215.341 art. 24 al. 1 lit. b, art. [D+M]
+27, 29
+
+[OIG]
+
+communes
+
+
+
+A
+
+
+
+
+
+
+
+A
+
+
+
+
+
+RSB 215.341 art. 24 al. 1, art. 28,
+29
+
+[D+M]
+
+[OIG]
+
+communes
+
+
+
+A
+
+
+
+
+
+RSB 215.341 art. 24 al. 2
+
+[D+M]
+
+[OIG]
+
+communes
+
+
+
+A
+
+
+
+RSB 215.341 art. 24 al. 2
+
+[D+M]
+
+[OIG]
+
+communes
+
+
+
+A
+
+
+
+RSB 752.32 art. 3 lit. e, art. 26
+
+[OFEV]
+
+[OED]
+
+communes
+
+RSB 732.11 art. 45
+
+[OFROU] OPC
+
+A
+
+
+
+[ARE]
+
+OACOT
+
+A
+
+
+
+[ARE]
+
+OACOT
+
+A
+
+
+
+RSB 721.0 art. 57 al. 1, art. 103104
+
+OIG
+
+C
+
+73B
+
+Plans d’affectation régionaux [la conférence
+régionale est responsable]
+
+RS 700 art. 14, 26
+
+73C
+
+Plans d’affectation communaux
+
+RS 700 art. 14, 26
+
+74
+
+Etat de l’équipement
+
+76A
+76B
+
+Zones réservées cantonales
+Zones réservées régionales [la conférence
+régionale est responsable]
+Zones réservées communales
+Chemins pour piétons communaux, plan
+sectoriel – itinéraires de randonnée pédestre
+Protection et sécurité en cas de crues (autres
+relevés), toutes les eaux sauf correction des
+eaux du Jura
+Protection et sécurité en cas de crues (autres
+relevés), seulement correction des eaux du
+Jura
+Restrictions pour la navigation intérieure
+
+RS 700 art. 19
+RS 700.1 art. 31f
+RS 700 art. 27
+RS 700 art. 27
+
+RSB 721.0 art. 57 al. 2, art. 90, 91, [ARE]
+102
+RSB 721.1 art. 121
+RSB 721.0 art. 57 al. 2, art. 98b
+[ARE]
+RSB 721.1 art. 121a
+RSB 704.1 art. 2, 3, 5
+[ARE]
+RSB 704.111 art. 7,8
+RSB 721.0 art. 57 al. 2, art. 64 al.
+1 lit. b, c, art. 69, 71, 88, 90, 91
+RSB 721.1 art. 118
+RSB 721.0 art. 7, 8, 106-115
+[ARE]
+RSB 721.1 art. 3-5
+RSB 721.0 art. 62-63
+[ARE]
+RSB 721.0 art. 62-63, 90, 91, 98b [ARE]
+
+RS 700 art. 27
+RS 704 art. 4, 16
+
+RSB 721.0 art. 62-63
+RSB 732.11 art. 44
+
+RS 721.100 art. 14
+RS 721.100.1 art. 27
+
+RSB 751.11 art. 7, 21 al. 2, art. 22 [OFEV]
+
+RS 721.100 art. 14
+RS 721.100.1 art. 27
+
+RSB 751.11 art. 7
+
+RS 747.201 art. 3
+
+76C
+79
+81A
+81B
+100
+
+113A Cadastre des risques ABC
+113B Cadastre cantonal des risques selon
+l’ordonnance sur les accidents majeurs
+(Routes)
+114 Installations d’élimination des déchets
+115
+
+Inventaire des décharges contrôlées
+
+RS 814.01 art. 10
+RS 814.012 art. 16
+RS 814.01 art. 10
+RS 814.012 art. 16
+RS 814.01 art. 31
+RS 814.600 art. 17, 18
+RS 814.01 art. 31
+RS 814.600 art. 23
+
+Commune
+
+[OACOT]
+
+GRUDIS2)
+
+RS 700 art. 14, 26
+
+Service de téléchargement
+
+Plans d’affectation cantonaux
+
+Niveau d’autorisation d’accès
+
+73A
+
+Canton
+
+Confédération
+
+Services compétents
+[Serv. spécialisé]1)
+
+Canton
+
+Confédération
+
+Désignation
+
+Identificateur
+
+Actes législatifs
+
+Cadastre RDPPF
+
 215.341.2-A1
-= accès libre pour l'assurance immobilière Berne (AIB) et communes
+
+Géodonnées de
+référence
+
+3
+
+
+
+A
+
+
+
+
+
+OACOT
+
+communes
+
+
+
+A
+
+
+
+
+
+OACOT
+
+communes
+
+
+
+A
+
+
+
+
+
+OACOT
+
+A
+
+
+
+OACOT
+[OACOT] communes
+
+A
+A
+
+
+
+
+[ARE]
+[OACOT] communes
+[OFROU] [OPC]
+communes
+
+A
+A
+
+
+
+
+OPC
+
+A
+
+
+
+[OFEV]
+
+OED
+
+A
+
+
+
+RSB 751.11 art. 3
+RSB 767.1 art. 4
+RSB 767.11 art. 2
+RSB 820.131 art. 1
+
+[OFT]
+
+OCRN
+
+A
+
+
+
+[OFEV]
+
+LC
+
+B
+
+RSB 820.131 art. 10
+
+[OFEV]
+
+OPC
+
+B
+
+RSB 822.1 art. 6 et 7
+
+[OFEV]
+
+OED
+
+A
+
+
+
+RSB 822.1 art. 6 et 7
+
+[OFEV]
+
+OED
+
+A
+
+
+
+4
+
+215.341.2-A1
+
+Planification régionale de l’évacuation des
+eaux (PREE)
+
+129
+
+Planification communale de l’évacuation des
+eaux (PCEE)
+
+130
+
+Secteurs de protection des eaux
+
+131
+
+Zones de protection des eaux souterraines
+
+132
+
+Périmètres de protection des eaux souterraines
+
+134
+136
+
+Qualité de l’eau (autres relevés)
+Conditions hydrologiques (autres relevés)
+
+138
+
+Approvisionnement en eau potable (autres
+relevés)
+Inventaire des nappes souterraines
+Inventaire des prélèvements d’eau existants
+
+139
+140
+
+141
+
+RS 814.20 art. 58
+RS 721.80 art. 29a
+RS 814.20 art. 82
+RS 814.201 art. 36, 40
+RS 814.201 art. 30
+
+Résurgences, captages et installations
+d’alimentation artificielle
+144A Cadastres de bruit pour les routes cantonales RS 814.41 art. 37, 45
+RS 814.01 art. 44
+144B Cadastres de bruit pour les routes commuRS 814.41 art. 37, 45
+nales et les autres routes
+RS 814.01 art. 44
+145 Degré de sensibilité au bruit (dans les zones RS 814.41 art. 43
+d’affectation)
+151 Cadastre viticole
+RS 910.1 art. 61, art. 178 al. 5
+RS 916.140 art. 4
+
+
+
+
+
+beco
+
+A
+
+
+
+[OFEV]
+
+OAN
+
+A
+
+
+
+[OFEV]
+
+OED
+
+A
+
+
+
+RSB 821.0 art. 9
+
+[OFEV]
+
+[OED]
+
+A
+
+
+
+RSB 821.0 art. 27
+RSB 821.1 art. 37, 38
+RSB 752.32 art. 20 al. 1, 2
+
+[OFEV]
+
+OED
+
+A
+
+
+
+[OFEV]
+
+[OED]
+
+
+
+A
+
+
+
+
+
+RSB 752.32 art. 3 lit. g
+RSB 752.32 art. 20 al. 3, 4, 5
+RSB 751.11 art. 44
+RSB 752.32 art. 3 lit. f
+RSB 752.41 art. 39
+
+[OFEV]
+
+OED
+
+
+
+A
+
+
+
+
+
+[OFEV]
+[OFEV]
+
+OED
+OED
+
+B
+A
+
+
+
+[OFEV]
+
+OED
+
+B
+
+RSB 752.32 art. 26 al. 4
+RSB 752.41 art. 8
+RSB 752.467 art. 1
+
+[OFEV]
+[OFEV]
+
+OED
+OED
+
+A
+A
+
+
+
+
+RSB 752.32 art. 20 al. 1, 2, 4, 5
+
+[OFEV]
+
+OED
+
+A
+
+
+
+RSB 824.761 art. 2, 12-15
+
+[OFEV]
+
+OPC
+
+A
+
+
+
+RSB 824.761 art. 2, 12-15
+
+[OFEV]
+
+[OPC]
+
+A
+
+
+
+RSB 824.761 art. 6
+
+[OFEV]
+
+[OACOT] communes
+
+A
+
+
+
+RSB 910.1 art. 17
+RSB 916.141.1 art. 8
+
+[OFAG]
+
+OAN
+
+A
+
+
+
+[OFEV]
+
+OED
+
+RSB 823.1 art. 1, 8
+
+[OFEV]
+
+RSB 910.112 art. 2 al. 2
+
+Géodonnées de
+référence
+
+A
+
+RSB 822.1 art. 23
+
+Commune
+
+GRUDIS2)
+
+128
+
+Service de téléchargement
+
+Résultats de la surveillance par les cantons
+des atteintes portées aux sols
+
+Niveau d’autorisation d’accès
+
+125
+
+Cadastre RDPPF
+
+Relevés cantonaux de la pollution atmosphérique (réseaux de mesure)
+
+
+
+Canton
+
+122
+
+RS 814.01 art. 32c
+RS 814.680 art. 5
+RS 814.01 art. 44
+RS 814.318.142.1 art. 27
+RS 814.12 art. 4
+RS 814.01 art. 44
+RS 814.20 art. 7
+RS 814.201 art. 4
+RS 814.20 art. 7
+RS 814.201 art. 5
+RS 814.20 art. 19
+RS 814.201 art. 29, 30, annexe 4
+RS 814.20 art. 20
+RS 814.201 art. 29, 30, annexe 4
+RS 814.20 art. 21
+RS 814.201 art. 29, 30, annexe 4
+RS 814.20 art. 58
+RS 814.20 art. 58
+RS 721.100 art. 14
+RS 814.20 art. 58
+
+Confédération
+
+Cadastre des sites pollués
+
+Services compétents
+[Serv. spécialisé]1)
+
+Canton
+
+116
+
+Confédération
+
+Désignation
+
+Identificateur
+
+Actes législatifs
+
+communes
+
+communes
+
+communes
+
+
+
+
+Surfaces agricoles cultivées
+
+154
+
+Surveillance du territoire, organismes nuisibles
+
+RS 910.1 art. 178 al. 5
+RS 910.13 art. 38, 45, 55, 56, 58-60, 63, 64, 113,
+annexe 1-4
+RS 910.91 art. 6, 9, 13, 14, 16, 24
+RS 916.20 art. 41
+
+156
+
+Limites forestières (hors zones à bâtir)
+
+157
+
+Limites forestières (dans les zones à bâtir)
+
+RS 921.0 art. 10
+RS 921.01 art. 12
+RS 921.0 art. 13
+
+159A Distances par rapport à la forêt cantonales
+
+RS 921.0 art. 17
+
+159B Distances par rapport à la forêt régionales [la
+conférence régionale est responsable]
+
+RS 921.0 art. 17
+
+159C Distances par rapport à la forêt communales
+
+RS 921.0 art. 17
+
+160
+
+Réserves forestières
+
+161
+
+Cartes des stations forestières
+
+166
+
+Cartes des dangers naturels
+
+RS 921.0 art. 20 al. 4
+RS 921.01 art. 41
+RS 921.0 art. 20
+RS 921.01 art. 18 al. 2
+RS 921.0 art. 36
+RS 721.100 art. 6
+RS 921.01 art. 15 ss.
+RS 721.100.1 art. 21, 27
+
+RSB 910.1 art. 22
+RSB 910.112 art. 21-26a
+RSB 921.11 art. 4
+RSB 921.111 art. 1
+RSB 921.11 art. 3
+RSB 921.111 art. 2, 3
+RSB 921.11 art. 25
+RSB 921.111 art. 34
+RSB 721.0 art. 90
+RSB 721.0 art. 90
+RSB 921.11 art. 25
+RSB 921.111 art. 34
+RSB 721.0 art. 90
+RSB 921.11 art. 25
+RSB 921.111 art. 34
+RSB 921.11 art. 6, 14
+RSB 921.111 art. 22
+RSB 921.11 art. 5, 7
+RSB 921.111 art. 6
+RSB 721.0 art. 6
+RSB 921.111 art. 38 al. 1 lit. b, art.
+39
+RSB 921.11 art. 29
+
+OAN
+
+A
+
+
+
+[OFAG]
+
+OAN
+
+A
+
+
+
+[OFAG]
+
+OAN
+
+A
+
+
+
+[OFEV]
+
+[OFOR]
+
+communes
+
+[OFEV]
+
+[OFOR]
+
+communes
+
+[OFEV]
+
+GRUDIS2)
+
+[OFAG]
+
+Commune
+
+Service de téléchargement
+
+153
+
+RSB 910.1 art. 23, 24
+RSB 910.111 art. 24 al. 1 lit. a
+RSB 910.112 art. 27, 30
+
+Niveau d’autorisation d’accès
+
+RS 910.1 art. 178 al. 5
+RS 910.13 art. 43, 45
+
+Canton
+
+Terrains en pente et en forte pente
+
+Confédération
+
+152
+
+Services compétents
+[Serv. spécialisé]1)
+
+Canton
+
+Confédération
+
+Désignation
+
+Identificateur
+
+Actes législatifs
+
+Cadastre RDPPF
+
+215.341.2-A1
+
+Géodonnées de
+référence
+
+5
+
+A
+
+
+
+
+
+A
+
+
+
+
+
+OACOT
+
+
+
+A
+
+
+
+
+
+[OFEV]
+
+[OACOT] communes
+
+
+
+A
+
+
+
+
+
+[OFEV]
+
+[OACOT] communes
+
+
+
+A
+
+
+
+
+
+[OFEV]
+
+OFOR
+
+A
+
+
+
+[OFEV]
+
+OFOR
+
+A
+
+
+
+[OFEV]
+
+OFOR
+
+A
+
+
+
+RS 721.100 art. 6
+RS 921.01 art. 15 ss.
+RS 721.100.1 art. 21, 27
+RS 922.0 art. 3, 11
+
+168
+
+Zones régionales de protection de la faune
+sauvage
+
+172
+
+Réserves d’oiseaux cantonales
+
+RS 922.0 art. 11 al. 4
+
+174
+182
+183
+
+Zones de protection pour la pêche
+Banque de données du radon
+Cadastre des zones de desserte
+
+RS 923.0 art. 4 al. 3
+RS 814.501 art. 118a
+RS 734.7 art. 5 al. 1
+
+184
+
+Itinéraires cantonaux pour convois exception- RS 741.11 art. 78 ss.
+nels
+
+185
+
+Défrichements et compensation du défrichement
+
+187 Parcs d’importance nationale
+188A Inventaire cantonal des biens culturels
+d’importance régionale
+188B Inventaire cantonal des biens culturels
+d’importance locale
+189 Inventaire cantonal des prairies et pâturages
+secs d’importance nationale, régionale et
+locale
+190
+
+Espace réservé aux eaux
+
+191
+
+Planification de la revitalisation des eaux
+
+192
+
+Planification et rapport de l’assainissement
+des centrales hydroélectriques
+
+194
+
+Barrages sous surveillance des cantons
+
+RS 921.0 art. 5, 7
+RS 921.01 art. 7, 8
+RS 451 art. 23e-23h
+RS 520.31 art. 2
+RS 520.31 art. 2
+RS 451 art. 18a, 18b
+RS 451.37 art. 4
+RS 814.20 art. 36a
+RS 814.201 art. 41a, 41b
+RS 814.20 art. 38a
+RS 814.201 art. 41d
+RS 814.20 art. 83b
+RS 814.201 art. 41f, 42b
+RS 923.01 art. 9b
+RS 721.10 art. 3bis
+RS 721.102 art. 1, 21
+
+RSB 921.111 art. 38 al. 1 lit. a, art. [OFEV]
+39
+RSB 921.11 art. 29
+RSB 721.0 art. 6
+
+OFOR
+
+RSB 922.111 art. 21
+[OFEV]
+OAN
+RSB 922.63 art. 2 al. 2 lit. d, art. 3,
+4 annexe 1, 2
+RSB 922.63 art. 2 al. 2 lit. c, art. 4, [OFEV]
+OAN
+annexe 2
+RSB 923.11 art. 5 lit. a, art. 16
+[OFEV]
+OAN
+[OFSP]
+LC
+RSB 741.1 art. 27
+[ElCom] OCEE
+RSB 741.111 art. 11
+RSB 732.11 art. 11
+[OFROU] OPC
+RSB 732.111.1 art. 10
+RSB 921.11 art. 19, 20
+[OFEV]
+OFOR
+RSB 921.111 art. 1 al. 1
+RSB 426.51 art. 3-6, 12
+[OFEV]
+[OACOT] communes
+RSB 521.11 art. 7 lit. a
+[OFPP]
+OC
+RSB 521.11 art. 7 lit. c, art. 10 al.
+2 lit. b
+RSB 426.11 art. 9, 22-26
+RSB 426.111 art. 2-4
+RSB 426.112 art. 6, 17
+RSB 721.0 art. 11 al. 1, 3
+RSB 751.111.1 art. 2b
+RSB 751.11 art. 8
+
+communes
+
+A
+
+
+
+A
+
+
+
+A
+
+
+
+A
+B
+A
+
+
+
+A
+
+
+
+A
+
+
+
+A
+A
+
+
+
+
+A
+
+
+
+
+
+[OFPP]
+
+[OC]
+
+[OFEV]
+
+OAN
+
+A
+
+
+
+[OFEV]
+
+[OACOT] communes
+
+A
+
+
+
+[OFEV]
+
+OAN
+
+A
+
+
+
+[OFEV]
+
+OED
+
+A
+
+
+
+[OFEN]
+
+OED
+
+A
+
+
+
+GRUDIS2)
+
+Commune
+
+Canton
+
+Confédération
+
+Canton
+
+Confédération
+RS 921.0 art. 36
+
+Service de téléchargement
+
+Cadastre des événements de dangers
+naturels
+
+Services compétents
+[Serv. spécialisé]1)
+
+Niveau d’autorisation d’accès
+
+167
+
+Désignation
+
+Identificateur
+
+Actes législatifs
+
+Cadastre RDPPF
+
+215.341.2-A1
+
+Géodonnées de
+référence
+
+6
+
+1)
+2)
+
+selon les articles 6 et 7, alinéa 1 de la loi cantonale sur la géoinformation (LCGéo) [RSB 215.341]
+selon l’article 13 de l’ordonnance concernant le système d’information sur les données relatives aux immeubles (ordonnance GRUDIS) [RSB 215.321.5]
+
+Service de téléchargement
+
+A
+
+
+
+GRUDIS2)
+
+Niveau d’autorisation d’accès
+
+OAN
+
+Commune
+
+[OFEV]
+
+Canton
+
+Confédération
+
+Canton
+
+Zones de tranquillité pour la faune sauvage (y RS 922.01 art. 4bis
+compris réseau d’itinéraires)
+
+Services compétents
+[Serv. spécialisé]1)
+Confédération
+
+195
+
+Désignation
+
+Identificateur
+
+Actes législatifs
+
+Cadastre RDPPF
+
+215.341.2-A1
+
+Géodonnées de
+référence
+
+7
+
+1
+
+215.341.2-A2
+
+Annexe 2 à l’article 2, alinéa 2
+
+(état au 01.01.2016)
+
+4-BE
+5-BE
+6-BE
+7-BE
+8-BE
+9-BE
+10-BE
+11-BE
+12-BE
+13-BE
+14-BE
+15-BE
+16-BE
+17-BE
+18-BE
+19-BE
+
+L’usage accru et l’usage particulier pour les installations destinées à RSB 721.0 art. 11 al. 4
+la navigation et aux sports nautiques
+RSB 767.1 art. 3 al. 3, art. 8
+RSB 767.25 art. 9
+Plan d’ensemble (mensuration officielle BE)
+RSB 215.341 art. 69
+Cadastre de conduites
+RSB 215.341 art. 49-51
+RSB 215.351.5
+Lignes des transports publics
+RSB 762.4 art. 3
+RSB 762.412 art. 6
+Zones des communautés tarifaires
+RSB 762.4 art. 3
+RSB 762.412 art. 8
+Conférences régionales des transports (CRT)
+RSB 762.413 art. 2, annexe 1
+Installations de transports à câbles à concession non-fédérale
+RSB 763.1 annexe 1: art. 2 al. 1, art. 3, 6
+Niveaux de qualité de la desserte et zones de desserte des transRSB 762.415 art. 4
+ports publics
+Modèle global des transports du canton de Berne (MGT)
+RSB 732.11 art. 3
+RSB 762.4 art. 1, 11, 13
+Plans directeurs communaux et régionaux de l’énergie
+RSB 741.1 art. 12
+Installations de transport par conduites cantonales
+RSB 766.11
+Géoinformation – Données énergétiques
+RSB 741.1 art. 6
+Plans généraux d’alimentation en eau
+RSB 752.32 art. 3 lit. c, art. 18
+Plans régionaux d’alimentation en eau
+RSB 752.32 art. 3 lit. d
+Zones desservies par un service des eaux
+RSB 752.32 art. 6
+Cadastre des installations d’assainissement
+RSB 821.0 art. 6
+RSB 821.1 art. 13
+Plan sectoriel d’assainissement (VOKOS)
+RSB 821.0 art. 8
+Écomorphologie des cours d’eau
+RSB 821.0 art. 8 al. 2, art. 20
+RSB 821.1 art. 8
+Carte des sondes géothermique
+RSB 752.41 art. 41
+
+Niveau d’autorisation d’accès
+
+Cadastre RDPPF
+
+
+
+OTP
+
+A
+
+
+
+OTP
+
+A
+
+
+
+OTP
+OTP
+OTP
+
+A
+A
+A
+
+
+
+
+
+OTP
+
+B
+
+Commune
+
+
+
+Canton
+
+A
+B
+
+Canton
+
+GRUDIS2)
+
+2-BE
+3-BE
+
+Services compétents
+[Serv. spécialisé]1)
+
+Service de téléchargement
+
+1-BE
+
+Désignation
+
+Identificateur
+
+Actes législatifs
+
+Géodonnées de
+référence
+
+Catalogue des géodonnées de base relevant du droit cantonal
+
+OIC
+
+OIG
+[OIG]
+
+B
+
+
+communes
+
+A
+B
+A
+A
+A
+A
+A
+
+
+
+OED
+OED
+
+A
+A
+
+
+
+
+OED
+
+A
+
+
+
+[OCEE]
+OCEE
+OCEE
+[OED]
+OED
+[OED]
+OED
+
+communes
+
+communes
+communes
+
+
+
+
+
+
+
+25-BE Concessions d’exploitation de ressources géothermiques (Régale
+des mines)
+26-BE
+27-BE
+28-BE
+29-BE
+30-BE
+31-BE
+32-BE
+33-BE
+34-BE
+35-BE
+
+Base de données géologique (Sondages)
+Ligne de connexion du traceur
+Eau d’usage prélevée dans des eaux de surface
+Zones d’infiltration
+Installations d’infiltration
+Utilisation des eaux souterraines
+Centrales hydroélectriques
+Prélèvements d’eau dans les cours d’eau superficiels
+Réseau routier cantonal
+Réseaux des eaux
+
+36-BE Alignements des routes cantonales
+37-BE Plan directeur des eaux
+38-BE
+39-BE
+40-BE
+41-BE
+
+Inventaire du patrimoine immobilier
+Objets cantonaux de protection du patrimoine immobilier
+Objets communaux de protection du patrimoine immobilier
+Inventaire archéologique
+
+42-BE Recensement architectural
+
+OED
+
+A
+
+
+
+OED
+OED
+
+A
+A
+
+
+
+
+OED
+
+A
+
+
+
+OED
+OED
+OED
+[OED]
+[OED]
+OED
+OED
+OED
+OPC
+OPC
+
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+
+
+
+
+
+
+
+
+
+
+
+
+A
+A
+
+
+
+
+A
+A
+A
+A
+
+
+
+
+
+
+A
+
+
+
+OED
+[OED]
+
+RSB 721.0 art. 57, 99
+RSB 822.1 art. 6
+RSB 822.111 art. 4-6
+RSB 871.111 art. 39, 40
+RSB 101.1 art. 52 al. 1 lit. c
+RSB 931.1 art. 14 al. 1
+RSB 931.1 art. 14 al. 2
+RSB 101.1 art. 52 al. 1 lit. c
+RSB 821.1 art. 39
+RSB 821.1 art. 39
+RSB 752.41 art. 8, 9
+RSB 821.1 art. 17 al. 5
+RSB 821.1 art. 17 al. 5
+RSB 752.41 art. 8, 9
+RSB 752.41 art. 8, 9
+RSB 752.467
+RSB 732.11 art. 7, 24, 25
+RSB 751.11 art. 3
+RSB 752.467 art. 7
+RSB 732.111.1 art. 16 lit. h
+RSB 751.11 art. 17
+RSB 751.111.1 art. 9-13
+RSB 426.41 art. 10
+RSB 426.41 art. 13
+RSB 426.41 art. 13
+RSB 426.41 art. 10, 11, 23
+RSB 721.0 art. 10 al. 1 lit. e, art. 10d al. 1 lit. b
+RSB 721.1 art. 13-13d
+RSB 721.0 art. 10a, 10b, 10d al. 1 lit. a
+RSB 721.1 art. 13-13d
+
+communes
+
+communes
+communes
+
+
+
+
+
+OPC
+OPC
+OC
+OC
+[OC]
+OC
+
+OC
+
+communes
+
+GRUDIS2)
+
+
+
+RSB 821.1 art. 22
+RSB 821.1 art. 2 al. 3
+
+Commune
+
+B
+A
+
+Canton
+
+Service de téléchargement
+
+23-BE Alimentation en eau d’extinction
+24-BE Concessions d’exploitation de ressources minérales (Régale des
+mines)
+
+Niveau d’autorisation d’accès
+
+20-BE Cadastre des citernes
+21-BE Cadastre des entreprises industrielles, artisanales et de prestations
+de service
+22-BE Plan de gestion des déchets (Plan sectoriel déchets)
+
+Services compétents
+[Serv. spécialisé]1)
+
+Canton
+
+Désignation
+
+Identificateur
+
+Actes législatifs
+
+Cadastre RDPPF
+
+215.341.2-A2
+
+Géodonnées de
+référence
+
+2
+
+OC
+
+B
+
+44-BE
+45-BE
+46-BE
+47-BE
+
+II
+II
+LC
+ODH
+
+A
+A
+B
+A
+
+
+
+
+ODH
+
+A
+
+
+
+OACOT
+
+A
+
+
+
+OACOT
+OACOT
+OACOT
+
+A
+A
+A
+
+
+
+
+
+49-BE
+50-BE
+51-BE
+52-BE
+53-BE
+54-BE
+55-BE
+56-BE
+57-BE
+58-BE
+59-BE
+60-BE
+61-BE
+62-BE
+63-BE
+64-BE
+65-BE
+
+
+
+OACOT
+OACOT
+
+communes
+
+A
+A
+
+
+
+
+OACOT
+[OACOT]
+
+communes
+
+A
+A
+
+
+
+
+OSSM
+
+A
+
+
+
+[OSSM]
+[OSSM]
+POCA
+POCA
+OCRN
+
+A
+A
+A
+A
+A
+A
+
+
+
+
+
+
+
+
+A
+B
+
+
+
+beco
+beco
+
+communes
+communes
+
+GRUDIS2)
+
+Service de téléchargement
+
+Niveau d’autorisation d’accès
+
+Commune
+
+43-BE Périmètres de protection archéologiques
+
+48-BE
+
+RSB 426.41 art. 10, 11, 23
+RSB 721.0 art. 10 al. 1 lit. e et b, art. 10d
+RSB 721.1 art. 13-13d
+Valeurs de base des terrains
+RSB 661.11 art. 179 ss.
+Catégories de valeurs locatives
+RSB 661.11 art. 179 ss.
+ABC-Périmètre de consultation dangers chimiques
+RSB 820.131 art. 1
+Structure régionale des soins
+RSB 812.11 art. 2, 3, 6, 16, 127
+RSB 812.122 art. 48, al.1, annexe 5
+Zones d’intervention des services de sauvetage régionaux
+RSB 812.11 art. 82, 83, 127
+RSB 812.122 art. 48, al. 2, annexe 6
+Plan sectoriel en matière d’extraction de matériaux, de décharges et RSB 721.0 art. 57, 99
+de transport (EDT)
+Plans directeurs des rives, des lacs et des rivières
+RSB 721.0 art. 57, 99
+Communes mixtes
+RSB 101.1 art. 107 al. 2 lit. c, art. 108, 120
+Périmètres des conférences régionales
+RSB 170.211 art. 4, 5, annexe 1
+RSB 721.0 art. 97
+Projet cantonal d’aménagement du paysage (PCAP)
+RSB 721.0 art. 57
+Plans directeurs des régions d’aménagement ou des conférences
+RSB 721.0 art. 57 al. 1, art. 68
+régionales
+RSB 721.1 art. 113
+Pôles de développement
+RSB 721.0 art. 95
+Conception régionale des transports et de l’urbanisation (CRTU)
+RSB 721.0 art. 98a
+[les régions sont responsables]
+Régions des organisations de protection civile (communaux et
+RSB 521.1 art. 47 al.1
+régionaux)
+Organes cantonaux de conduite
+RSB 521.1 art. 16 al. 1, art. 21 al. 1
+Organes communaux et régionaux de conduite
+RSB 521.1 art. 24 Abs. 1 lit. a, art. 25 al.1
+Analyse des dangers
+RSB 521.1 art. 23 al. 1
+Service d’avis de tempête et de secours sur l’eau
+RSB 767.1 art. 16
+Vidéosurveillance dans le secteur public
+RSB 551.332 art. 11
+Fichier d’obstacles réseau routier concernant les transports spéRSB 761.111 art. 3
+ciaux
+Communes à vocation touristique
+RSB 215.126.1 art. 7, 8, annexe I
+Cadastre des foyers beco
+RSB 823.1 art. 8
+RSB 823.111 art. 6, 7, 11
+RSB 823.215.1
+
+Canton
+
+Services compétents
+[Serv. spécialisé]1)
+
+Canton
+
+Désignation
+
+Identificateur
+
+Actes législatifs
+
+Cadastre RDPPF
+
+215.341.2-A2
+
+Géodonnées de
+référence
+
+3
+
+66-BE Cadastre des foyers communal
+
+67-BE Régions avec des immissions excessives
+
+RSB 823.1 art. 10
+RSB 823.111 art. 6, 7, 11
+RSB 823.215.1
+RSB 823.111 art. 2 al. 2
+RSB 823.1 art. 8
+RSB 823.111 art. 5 al. 3
+
+68-BE Régions pour lesquelles il faut élaborer des plans de mesures avec
+dispositions plus sévères concernant les émissions des installations
+69-BE Cadastre de bruit des installations industrielles et artisanales
+RSB 824.761 art.3 al.2 lit. c
+70-BE Lieux à vocation touristique
+RSB 930.11 art. 5
+71-BE Destinations du tourisme et régions à faible tourisme de séjour
+RSB 935.211 art. 3, 8
+RSB 935.211.1 art. 2, 4 al. 1
+72-BE Arrondissements des offices de vérification
+RSB 941.11 art. 3
+73-BE Routes commerciales pour le river-rafting
+RSB 923.111 art. 11
+74-BE Inventaire des objets naturels en forêt
+RSB 426.11 art. 15 al. 3 lit. h, l
+75-BE Cadastre des ouvrages de protection contre les avalanches, les
+RSB 921.11 art. 28, 29
+glissements et les chutes de pierres
+RSB 921.111 art. 38
+76-BE Plan des routes forestières
+RSB 921.11 art. 23, 24
+RSB 921.111 art. 32
+77-BE Organisation des triages
+RSB 921.111 art. 52 al. 2 lit. b
+78-BE Peuplements semanciers
+RSB 921.11 art. 11
+RSB 921.111 art. 16 al. 2
+79-BE Forêts domaniales
+RSB 921.11 art. 41
+80-BE Expertise des dégâts du gibier
+RSB 921.111 art. 20 al.2
+81-BE Indications de dangers naturels
+RSB 721.0 art. 6
+RSB 921.111 art. 38 al. 1 lit. b, Art. 39
+82-BE Végétation des hauts-marais
+RSB 426.11 art. 15 al. 3 lit. l
+83-BE Projets de mise en réseau
+RSB 426.11 art. 21, 24
+RSB 910.1 art. 21
+RSB 910.112 art. 13, 14
+84-BE Objets protégés géologiques d’importance régionale
+RSB 426.11 art. 29 al. 1, art. 30 al. 1
+RSB 426.111 art. 7 al. 1 lit. a
+85-BE Objets protégés botaniques d’importance régionale
+RSB 426.11 art. 29 al. 1, art. 30 al. 2
+RSB 426.111 art. 7 al. 1 lit. a
+86-BE Zones cantonales de protection de la nature
+RSB 426.11 art. 36 al. 1, 2
+RSB 426.111 art. 7 al. 1 lit. a, art. 10
+
+[beco]
+
+communes
+
+B
+
+beco
+
+A
+
+
+
+beco
+
+A
+
+
+
+beco
+beco
+beco
+
+A
+A
+A
+
+
+
+
+
+beco
+beco
+OFOR
+OFOR
+
+A
+A
+A
+A
+
+
+
+
+
+
+OFOR
+
+A
+
+
+
+OFOR
+OFOR
+
+A
+A
+
+
+
+
+OFOR
+OFOR
+OFOR
+
+B
+A
+A
+
+
+
+
+OAN
+OAN
+
+A
+A
+
+
+
+
+OAN
+
+A
+
+
+
+OAN
+
+A
+
+
+
+OAN
+
+A
+
+
+
+GRUDIS2)
+
+Service de téléchargement
+
+Niveau d’autorisation d’accès
+
+Commune
+
+Canton
+
+Services compétents
+[Serv. spécialisé]1)
+
+Canton
+
+Désignation
+
+Identificateur
+
+Actes législatifs
+
+Cadastre RDPPF
+
+215.341.2-A2
+
+Géodonnées de
+référence
+
+4
+
+95-BE Zones de gestion du gibier
+96-BE Eaux à patente et affermées
+
+97-BE Stratégie cantonale de l’eau: pêche
+98-BE Zones de frai piscicole dans les trois grands lacs
+99-BE Numéros d’assurance immobilière
+1)
+2)
+
+RSB 426.111 art. 11
+RSB 721.0 art. 57, 99
+RSB 752.413 art. 1, 3 al. e
+RSB 821.1 art. 39
+RSB 910.112 art. 2
+RSB 910.112 art. 2a
+RSB 910.112 art. 30
+RSB 916.141.1 art. 1, 2
+RSB 916.141.111 art. 1-2
+RSB 922.11 art. 3
+RSB 922.111 art. 1
+RSB 923.11 art. 5, 6, 16, 30, 35
+RSB 923.111 art. 1, 2
+RSB 923.111.1
+RSB 752.41 art. 1, 10
+RSB 923.11 art. 7, 8, 10, 13
+RSB 923.11 art. 3, 7, 13
+RSB 873.111 art. 25
+
+OAN
+
+A
+
+
+
+OAN
+
+A
+
+
+
+OAN
+
+A
+
+
+
+A
+A
+
+
+
+
+selon les articles 6 et 7, alinéa 1 de la loi cantonale sur la géoinformation (LCGéo) [RSB 215.341]
+selon l’article 13 de l’ordonnance concernant le système d’information sur les données relatives aux immeubles (ordonnance GRUDIS) [RSB 215.321.5]
+
+OAN
+[AIB]
+
+communes
+
+GRUDIS2)
+
+
+
+
+
+
+
+
+
+Commune
+
+B
+A
+A
+A
+A
+A
+A
+A
+
+Canton
+OAN
+OAN
+[OAN]
+OAN
+OAN
+OAN
+OAN
+OAN
+
+Canton
+
+Service de téléchargement
+
+Zones de protection d’espèces
+Plan sectoriel sur les sites marécageux
+Projets de la régénération des eaux
+Cadastre des études géologiques existantes
+Analyses pour la protection du sol
+Surfaces de conversion de l’exploitation
+Surfaces et exploitations d’estivage donnant droit à subvention
+Régions de production du vignoble
+
+Services compétents
+[Serv. spécialisé]1)
+
+Niveau d’autorisation d’accès
+
+87-BE
+88-BE
+89-BE
+90-BE
+91-BE
+92-BE
+93-BE
+94-BE
+
+Désignation
+
+Identificateur
+
+Actes législatifs
+
+Cadastre RDPPF
+
+215.341.2-A2
+
+Géodonnées de
+référence
+
+5
+
+1
+
+215.341.2-A3
+
+Annexe 3 à l’article 2, alinéa 3
+
+(état au 01.01.2016)
+Catalogue des autres géodonnées d’importance cantonale
+Niveau d’autorisation
+d’accès
+
+Service de téléchargement
+
+GRUDIS1)
+
+OIG (Office de l’information géographique)
+OIG
+OIG
+OIG
+OCEE (Office de la coordination environnementale et de l’énergie)
+OCEE
+OPC (Office des ponts et chaussées)
+
+A
+
+
+
+
+
+A
+A
+A
+A
+
+
+
+
+
+
+A
+A
+
+
+
+
+OECO (Office de l’enseignement préscolaire et obligatoire, du conseil et de
+l’orientation)
+OECO
+OECO
+
+A
+
+
+
+A
+A
+
+
+
+
+II-EO (Intendance des impôts, évaluation
+officielle)
+Administration des finances, péréquation
+financière
+Administration des finances, péréquation
+financière
+Office des affaires sociales
+Office des affaires sociales
+
+B
+
+Identificateur
+
+Désignation
+
+Services compétents du canton de Berne
+
+1-ANH3-BE
+
+Orthophotos
+
+2-ANH3-BE
+3-ANH3-BE
+4-ANH3-BE
+5-ANH3-BE
+
+Photos aériennes
+Cartes historiques
+Frontières historiques
+Le développement durable (DD) dans les communes
+
+6-ANH3-BE
+7-ANH3-BE
+
+Vitesse du vent
+Arrondissements d’ingénieur en chef et inspections
+des routes
+Régions d’inspection scolaire
+
+8-ANH3-BE
+
+9-ANH3-BE
+10-ANH3-BE
+11-ANH3-BE
+
+Régions des centres d’orientation professionnelle
+Ecoles publiques de la scolarité obligatoire (unités
+scolaires, sites) et communes associées
+Note de l’accessibilité
+
+12-ANH3-BE
+
+Revenu et fortune nets par commune
+
+13-ANH3-BE
+
+Quotités d’impôt par commune
+
+14-ANH3-BE
+15-ANH3-BE
+
+Services sociaux communaux et régionaux
+Périmètres POIAS
+
+A
+
+
+
+A
+
+
+
+A
+A
+
+
+
+
+2
+
+215.341.2-A3
+
+Identificateur
+
+Désignation
+
+16-ANH3-BE
+17-ANH3-BE
+18-ANH3-BE
+
+Arrondissements de ramonage
+AIB (Assurance immobilière Berne)
+Arrondissements de sapeurs-pompiers
+AIB
+Régions administratives, arrondissements administra- OACOT (Office des affaires communales
+tifs, districts et communes
+et de l’organisation du territoire)
+Régions d’aménagement du territoire
+OACOT
+Carte synoptique des zones
+OACOT
+Organisation administrative des offices des poursuites OPF (Offices des poursuites et des failet des faillites
+lites)
+Subdivisions administratives de l’Eglise réformée
+DAE (Délégué aux affaires ecclésiasévangélique
+tiques)
+Subdivisions administratives de l’Eglise catholique
+DAE
+romaine
+Paroisses de l’Eglise catholique chrétienne
+DAE
+Organisation administrative des bureaux du registre
+BARF (Bureau du registre foncier)
+foncier
+Régions des offices du registre du commerce
+ORC (Office du registre du commerce)
+Ministères publics régionaux des mineurs
+OM (Office des mineurs)
+Tribunaux régionaux
+CS (Cour suprême)
+Tribunaux régionaux des mesures de contrainte
+CS
+Autorités régionales de conciliation
+CS
+Ministères publics régionaux
+CS
+Cercles et circonscriptions électoraux
+CHA (Chancellerie d’Etat)
+Régions des offices régionaux de placement (ORP)
+beco (Economie bernoise)
+Arrondissements de surveillance de la pêche
+IP (Inspection de la pêche)
+Divisions forestières
+OFOR (Office des forêts)
+Arrondissements de surveillance de la protection de la OAN (Office de l’agriculture et de la
+nature
+nature)
+Secteurs de surveillance de l’inspection de la chasse
+OAN
+
+19-ANH3-BE
+20-ANH3-BE
+21-ANH3-BE
+22-ANH3-BE
+23-ANH3-BE
+24-ANH3-BE
+25-ANH3-BE
+26-ANH3-BE
+27-ANH3-BE
+28-ANH3-BE
+29-ANH3-BE
+30-ANH3-BE
+31-ANH3-BE
+32-ANH3-BE
+33-ANH3-BE
+34-ANH3-BE
+35-ANH3-BE
+36-ANH3-BE
+37-ANH3-BE
+1)
+
+Services compétents du canton de Berne
+
+Niveau d’autorisation
+d’accès
+
+Service de téléchargement
+
+A
+A
+A
+
+
+
+
+
+A
+A
+A
+
+
+
+
+
+A
+
+
+
+A
+
+
+
+A
+A
+
+
+
+
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+
+
+
+
+
+
+
+
+
+
+
+
+
+A
+
+
+
+selon l’article 13 de l’ordonnance concernant le système d’information sur les données relatives aux immeubles (ordonnance GRUDIS) [RSB 215.321.5]
+
+GRUDIS1)
