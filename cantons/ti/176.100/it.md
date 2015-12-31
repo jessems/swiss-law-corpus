@@ -1,190 +1,166 @@
 ---
 jurisdiction: "TI"
 number: "176.100"
-title: "Decreto legislativo concernente il finanziamento tramite il budget globale e il mandato di prestazione delle Unità Amministrative Autonome"
+title: "Legge sul finanziamento tramite il budget globale e il mandato di prestazione delle unità amministrative autonome"
 lang: "it"
-version: "2015-02-10"
-source: "https://www.lexfind.ch/tolv/101835/it"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/101841/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19803"
 format: "pdf"
 ---
 
-2.5.1.1.3
-Decreto legislativo
-concernente il finanziamento tramite il budget globale e il mandato
-di prestazione delle Unità Amministrative Autonome
-(dell’11 ottobre 2005)
+176.100
+
+Legge
+sul finanziamento tramite il budget globale e il mandato di prestazione
+delle unità amministrative autonome
+(LUAA)
+(del 12 ottobre 2015)
 IL GRAN CONSIGLIO
 DELLA REPUBBLICA E CANTONE TICINO
--
+–
+–
 
-visto il messaggio 16 ottobre 2001 no. 5167 del Consiglio di Stato;
-visto il rapporto 6 settembre 2005 n. 5167R della Commissione della gestione e delle finanze,
+visto il messaggio 5 dicembre 2012 n. 6716 del Consiglio di Stato;
+visto il rapporto 29 settembre 2015 n. 6716R della Commissione della gestione e delle
+finanze,
 decreta:
 
 Scopo
 Art. 1
-Il presente Decreto legislativo disciplina il funzionamento dei progetti pilota delle Unità
-Amministrative Autonome (in seguito: UAA) tramite il budget globale e il mandato di prestazione.
+La presente legge disciplina il funzionamento delle Unità amministrative autonome (in
+seguito UAA) tramite il budget globale e il mandato di prestazione.
 Definizione
 Art. 2
 È considerata UAA l’organismo integrato nella struttura di un Dipartimento e che gode
 di autonomia amministrativa residua.
 Finanziamento delle UAA tramite budget globale
-1Le UAA sono finanziate tramite il budget globale.
 Art. 3
-2Le UAA derogano nei limiti del budget globale ai principi della specialità qualitativa, della
-specialità quantitativa e della specialità temporale delle spese.
-3Il credito attribuito all’UAA non può essere utilizzato per il finanziamento di investimenti ai sensi
-dell’art. 8 cpv. 2 del Regolamento di applicazione della Legge sulla gestione finanziaria.
-4Le spese d’investimento, ad eccezione dei mutui e delle partecipazioni di natura amministrativa,
-che non superano l’importo di fr. 100’000.-- possono essere finanziate tramite il budget globale.
-5È vietato alle UAA derogare al principio della specialità qualitativa della spesa per assumere
-personale a tempo indeterminato.
-Definizione del fabbisogno da coprire tramite
-budget globale
-1I costi contabilizzati comprendono la totalità dei costi diretti e indiretti legati allo
+Le UAA sono finanziate tramite il budget globale e sottostanno alle norme della legge
+sulla gestione e sul controllo finanziario dello Stato del 20 gennaio 1986 (LGF), riservate le
+seguenti deroghe:
+a) principio della specialità qualitativa, quantitativa e temporale della spesa (art. 9 cpv. 4 lett. g
+LGF);
+b) obbligo di presentare le richieste di crediti suppletori (art. 25 LGF);
+c) principio della decadenza dei crediti non utilizzati (art. 27 cpv. 2 LGF);
+d) divieto di sorpasso del credito di preventivo nei casi non espressi dall’art. 29 LGF, purché il
+superamento sia coperto da risparmi realizzati negli anni precedenti o ammortizzato nei due
+anni successivi all’esercizio.
+Gestione del personale
+1Le UAA, per la gestione del personale, sottostanno alle disposizioni legali previste
 Art. 4
-svolgimento dell’attività delle UAA.
-2I ricavi contabilizzati non comprendono le imposte e le tasse non prelevate in virtù del principio di
-causalità.
-3La differenza tra costi e ricavi così calcolati definisce il fabbisogno in termini di budget globale.
-Riporto del credito sull’anno successivo
-e sorpasso
-1In deroga all’art. 27 cpv. 2 della Legge sulla gestione finanziaria dello Stato, i crediti
+dall’ordinamento dei dipendenti dello Stato.
+2Le assunzioni a tempo determinato possono avvenire nella forma dell’incarico (art. 15 della legge
+sull’ordinamento dei dipendenti dello Stato e dei docenti del 15 marzo 1995) o di personale
+ausiliario. Il regolamento definisce la procedura.
+3Le assunzioni a tempo indeterminato sono autorizzate dal Consiglio di Stato.
+Definizione del fabbisogno da coprire
+tramite budget globale
+1La differenza tra spese e ricavi ritenuti definisce il fabbisogno in termini di budget
 Art. 5
-relativi al budget globale, contabilizzati in un esercizio contabile e non utilizzati durante l’anno, per
-il quale sono stati concessi, possono essere parzialmente capitalizzati e riportati agli esercizi
-contabili successivi.
-2Il sorpasso di credito del budget globale nei casi non indicati nell’art. 29 della Legge sulla
-gestione finanziaria dello Stato è coperto innanzitutto dal fondo di capitalizzazione. Se il fondo di
-capitalizzazione è insufficiente, il sorpasso deve essere ammortizzato nei due anni successivi
-all’esercizio.
+globale.
+2Il regolamento definisce spese e ricavi considerati ai fini del calcolo del budget globale e del
+relativo riporto.
+3Il budget globale delle UAA è approvato dal Gran Consiglio unitamente al Preventivo annuale
+dello Stato.
+Riporto del credito sull’anno successivo
+e sorpasso di credito
+1In deroga all’art. 27 cpv. 2 della LGF, i crediti relativi al budget globale, contabilizzati in
+Art. 6
+un esercizio contabile e non utilizzati durante l’anno per il quale sono stati concessi, possono
+essere capitalizzati e riportati agli esercizi contabili successivi.
+2Il riporto annuale massimo dei crediti non spesi è definito dal regolamento.
+
+1
+
+176.100
+3Il sorpasso di credito del budget globale nei casi non indicati nell’art. 29 della LGF è coperto
+
+innanzitutto dal fondo di capitalizzazione.
 Fondo di capitalizzazione
 1Il credito di spesa non utilizzato in un esercizio è accreditato al fondo di
-Art. 6
-capitalizzazione dell’UAA (trapasso all’esercizio successivo).
-2Il fondo di capitalizzazione non può superare il 20% dell’ultimo budget globale.
-3L’utilizzazione del fondo di capitalizzazione è definita nel regolamento.
+Art. 7
+capitalizzazione dell’UAA.
+2Il fondo di capitalizzazione non può superare il 10% dell’ultimo budget globale stabilito in sede di
+Preventivo e di definizione del mandato di prestazione annuale.
+3Il fondo di capitalizzazione, qualora presenti un saldo negativo, deve essere ammortizzato nei
+due anni successivi all’esercizio.
+4L’utilizzazione del fondo di capitalizzazione è definita nel regolamento.
 Conto prestazioni
 1Il conto prestazioni è presentato congiuntamente al preventivo e al consuntivo
-Art. 7
-dell’UAA stilati conformemente all’art. 31 della Legge sulla gestione finanziaria dello Stato.
-
-2Il conto prestazioni indica le entrate e le uscite per gruppo di prestazione, il fabbisogno da coprire
-
-con il budget globale e lo stato del fondo di capitalizzazione.
-3In sede di preventivo, il conto prestazioni deve fornire, per ogni gruppo di prestazioni, almeno le
-seguenti informazioni:
-a) la presentazione delle entrate e delle uscite dell’anno precedente al preventivo;
-b) la presentazione delle entrate e delle uscite preventivate;
-c) la presentazione delle entrate e delle uscite per l’anno successivo;
-d) la descrizione delle prestazioni fornite dall’UAA, il loro finanziamento, il loro livello quantitativo
-e qualitativo;
-e) gli obiettivi che s’intendono raggiungere;
-f) una lista di indicatori concernenti le prestazioni e l’attività dell’UAA.
-4In sede di consuntivo, il conto prestazioni deve fornire per ogni gruppo di prestazione almeno le
-seguenti informazioni:
-a) la presentazione delle entrate e delle uscite dell’anno precedente;
-b) la presentazione delle entrate e delle uscite preventivate dell’anno del consuntivo;
-c) la presentazione delle entrate e delle uscite effettive dell’anno del consuntivo;
-d) la descrizione delle prestazioni fornite dall’UAA, il loro finanziamento, il loro livello quantitativo
-e qualitativo;
-e) gli obiettivi raggiunti secondo una lista di indicatori concernenti le prestazioni e l’attività
-dell’UAA.
-5Il budget globale è proposto in sede di preventivo dal Consiglio di Stato (sulla base del conto
-prestazioni) al Gran Consiglio per approvazione.
-Mandato di prestazione
-1Sulla base del conto prestazioni approvato dal Consiglio di Stato, il Dipartimento
 Art. 8
-competente formalizza le prestazioni fornite dall’UAA tramite il mandato di prestazione annuale in
-cui sono indicate le prestazioni, gli obiettivi quantitativi e qualitativi e il relativo monitoraggio.
-2Il mandato di prestazione annuale è completato dal mandato di prestazione quadriennale
-approvato dal Consiglio di Stato.
-3Il mandato di prestazione quadriennale indica i vincoli amministrativi e le disposizioni a cui deve
-sottostare l’UAA nella produzione delle prestazioni.
-Gestione delle UAA
-1Le UAA sono gestite conformemente al mandato di prestazione secondo i principi
+dell’UAA stilati conformemente all’art. 31 della LGF.
+2Il conto prestazioni indica le entrate e le uscite per prestazione e gruppo di prestazione come
+pure il fabbisogno da coprire con il budget globale.
+3Il regolamento definisce le modalità di presentazione del conto prestazioni.
+Mandato di prestazione
+1Il mandato di prestazione quadriennale indica i vincoli amministrativi e le disposizioni a
 Art. 9
-dell’efficacia e dell’efficienza, e nel rispetto dei compiti e responsabilità attribuite loro dalla legge e
-nei limiti delle risorse disponibili.
-2Le UAA:
-a) dispongono di un sistema di contabilità analitica e di un sistema di controlling;
-b) sono sottoposte a revisione annuale da parte del Controllo cantonale delle finanze;
-c) presentano nell’ambito del Rendiconto del Consiglio di Stato un rapporto di attività annuale,
-che deve essere trasmesso al Gran Consiglio e approvato in sede di Consuntivo dello Stato.
+cui deve sottostare l’UAA nella produzione delle prestazioni e viene approvato dal Consiglio di
+Stato.
+2Il Dipartimento competente sulla base del conto prestazioni formalizza le prestazioni fornite
+dall’UAA tramite il mandato di prestazione annuale in cui sono indicate le prestazioni, gli obiettivi
+quantitativi e qualitativi e il relativo monitoraggio.
+3Il Dipartimento competente per il servizio che si intende trasformare in UAA definisce il mandato
+di prestazione e il credito globale sentito il preavviso del Dipartimento delle finanze e
+dell’economia.
 Compiti delle UAA
 Art. 10
 Le UAA sono responsabili:
-a) di formulare le richieste annuali di rinnovo o modifica del budget globale per lo svolgimento
-dei compiti determinati dalle leggi e il raggiungimento degli obiettivi determinati nel mandato
-di prestazione;
-b) di formulare le richieste di credito da inserire nel Piano finanziario e nel preventivo, come pure
-le richieste di credito quadro e d’impegno;
-c) di formulare le richieste di investimento;
-d) di gestire finanziariamente l’UAA nell’ambito del budget globale nei limiti fissati dagli art. 3, 4 e
-5 del presente decreto legislativo;
-e) di formulare proposte sull’utilizzazione della parte di budget globale non utilizzata nel corso
+a) di negoziare annualmente con l’istanza superiore di riferimento decisa dal Dipartimento le
+prestazioni determinanti allo scopo di definire il budget globale;
+b) di gestire finanziariamente l’UAA nell’ambito del budget globale nei limiti fissati dagli art. 3, 5 e
+6 della presente legge;
+c) di formulare proposte sull’utilizzazione della parte di budget globale non utilizzata nel corso
 dell’esercizio contabile;
-f) di valutare costantemente l’adeguatezza e l’opportunità delle spese e delle entrate di loro
-competenza;
-g) di fare valere le pretese finanziarie dello Stato verso terzi;
-h) di tenere il controllo dei crediti quadro, d’impegno e di preventivo, nonché gli altri libri ed
-inventari loro prescritti;
-i)
-di formulare le proposte di pagamento con la relativa documentazione;
-j)
-di garantire la qualità del lavoro effettuato;
-k) di rispettare gli obiettivi qualitativi e quantitativi fissati nel mandato di prestazione.
+d) di rispettare gli obiettivi qualitativi e quantitativi fissati nel mandato di prestazione.
+Gestione delle UAA
+1Le UAA sono gestite conformemente al mandato di prestazione.
+Art. 11
+2Le UAA:
+a) dispongono di un sistema di contabilità analitica e di un sistema di controlling e allestiscono
+un conto prestazioni con grado di dettaglio adeguato alla loro realtà operativa;
+b) sono anch’esse sottoposte a revisione periodica da parte del Controllo cantonale delle
+finanze.
+1Il Consiglio di Stato decide:
+Art. 12
+–
+la trasformazione dei servizi dell’amministrazione cantonale in Unità amministrative
+autonome;
+–
+la revoca dello statuto di Unità amministrativa autonoma.
+2Il regolamento definisce i criteri:
+–
+di valutazione per la trasformazione da Unità amministrativa a Unità amministrativa
+autonoma;
+–
+di revoca dello statuto di Unità amministrativa autonoma.
 
+Valutazione
+Art. 13
+
+2
+
+1Per le nuove UAA è previsto un periodo di valutazione della durata di 3 anni.
+
+176.100
+2Il Consiglio di Stato assicura il monitoraggio del processo di cambiamento dell’amministrazione
+
+cantonale con questo modello di gestione grazie a un reporting annuale all’indirizzo della
+Commissione delle gestione delle finanze che potrà esprimersi in merito.
 Disposizioni esecutive
 1Il Consiglio di Stato emana le disposizioni necessarie all’esecuzione di questa legge.
-Art. 11
-2Esso regolamenta in particolare:
-a) le regole sull’utilizzo del fondo di capitalizzazione;
-b) le regole sull’utilizzo del budget globale;
-c) le disposizioni sulla contabilità;
-d) le modalità di partecipazione ai processi di redazione del piano finanziario dei preventivi e dei
-consuntivi;
-e) le disposizioni di controllo della gestione finanziaria;
-f) le regole di calcolo del costo delle prestazioni.
-Progetti pilota
-1Il Gran Consiglio, su proposta del Consiglio di Stato, definisce i progetti pilota delle
-Art. 12
-Unità amministrative autonome.
-2Il Consiglio di Stato definisce i progetti pilota sulla base in particolare:
-a) del risultato dello studio di fattibilità;
-b) delle caratteristiche generali dell’unità amministrativa;
-c) delle esigenze di sviluppo futuro dell’unità;
-d) della valutazione dei benefici potenziali legati alla gestione tramite mandato di prestazione e
-budget globale;
-e) della valutazione dell’impatto della trasformazione dell’unità in rapporto alla struttura del
-dipartimento competente e in rapporto al buon funzionamento dell’amministrazione cantonale.
-3I Dipartimenti interessati dai progetti pilota provvederanno ad un’adeguata informazione del
-personale delle unità amministrative coinvolte.
-Valutazione
-1Entro il 31 dicembre 2010 il Consiglio di Stato sottopone al Gran Consiglio un rapporto
-Art. 13
-di valutazione riguardo all’applicazione del presente decreto legislativo e allo svolgimento dei
-progetti pilota.
-2Il personale delle UAA sarà coinvolto nella valutazione delle esperienze effettuate.
-Durata
-1
 Art. 14
-Il presente decreto legislativo resta in vigore sino all’entrata in vigore della legge sul
-finanziamento tramite il budget globale e il mandato di prestazione delle Unità amministrative
-autonome, ma non oltre il 31 dicembre 2015.
+2Le UAA del progetto pilota mantengono lo statuto di UAA.
 Entrata in vigore
-1Trascorsi i termini per l’esercizio del diritto di referendum, il presente decreto
+1Trascorsi i termini per l’esercizio del diritto di referendum, la presente legge è
 Art. 15
-legislativo è pubblicato sul Bollettino ufficiale delle leggi e degli atti esecutivi del Cantone Ticino.
-2Il Consiglio di Stato ne fissa l’entrata in vigore. 2
+pubblicata sul Bollettino ufficiale delle leggi e degli atti esecutivi.
+2Il Consiglio di Stato ne fissa l’entrata in vigore.1
 
-Pubblicato nel BU 2006, 134.
+Pubblicata nel BU 2015, 563.
 
 1
 
-Art. modificato dal DL 17.12.2014; in vigore dal 10.2.2015 - BU 2015, 45; precedenti modifiche: BU
-2012, 57; BU 2013, 137; BU 2014, 18.
-2
-Entrata in vigore: 1° aprile 2006 - BU 2006, 137.
+Entrata in vigore: 1° gennaio 2016 - BU 2015, 563.
+3
