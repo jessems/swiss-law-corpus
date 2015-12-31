@@ -4,8 +4,8 @@ sr: "923.31"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/2417_2417_2417"
 title: "Verordnung des UVEK vom 9. Oktober 1997 über die Fischerei im Bodensee-Obersee"
 lang: "de"
-version: "2015-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2417_2417_2417/20150601/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2417_2417_2417-20150601-de-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2417_2417_2417/20160101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2417_2417_2417-20160101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung des UVEK
 
 923.31
 
-vom 9. Oktober 1997 (Stand am 1. Juni 2015)
+vom 9. Oktober 1997 (Stand am 1. Januar 2016)
 
 Das Eidgenössische Departement für Umwelt, Verkehr, Energie und
 Kommunikation (UVEK)2,
@@ -1123,14 +1123,13 @@ Schleie
 
 20 cm
 
-j.
-
 Aal
 
 –
 
 50 cm.44
 
+j.
 2 Die
 
 Schonzeiten beginnen und enden an den angegebenen Tagen jeweils um
@@ -1151,17 +1150,11 @@ zu stellen. Diese Fische werden nach der Gewinnung der Laichprodukte zurückgege
 7 Beim Fischfang müssen geeignete Hilfsmittel zur genauen Feststellung der Fang-
 
 mindestmasse mitgeführt werden.
-8 Jede
-
-Fischerin und jeder Fischer darf mit Angelgeräten pro Tag höchstens
-50 Barsche fangen. In der Zeit vom 11. Mai bis 15. Oktober sind gefangene Barsche
-über 13 cm Länge, in der übrigen Zeit alle gefangenen Barsche anzulanden. 47
 
 43
 44
 45
 46
-47
 
 Fassung gemäss Ziff. I der V des UVEK vom 17. April 2015, in Kraft seit 1. Juni 2015
 (AS 2015 1217).
@@ -1171,8 +1164,6 @@ Fassung gemäss Ziff. I der V des UVEK vom 1. Dez. 2009, in Kraft seit 1. Jan. 2
 (AS 2009 6859).
 Fassung gemäss Ziff. I der V des UVEK vom 14. Dez. 2010, in Kraft seit 1. Jan. 2011
 (AS 2010 6403).
-Fassung gemäss Ziff. I der V des UVEK vom 17. April 2015, in Kraft seit 1. Juni 2015
-(AS 2015 1217).
 
 15
 
@@ -1180,11 +1171,14 @@ Fassung gemäss Ziff. I der V des UVEK vom 17. April 2015, in Kraft seit 1. Juni
 
 Fischerei
 
-9 Personen,
+8 Jede
 
-die mit Angelgeräten fischen, dürfen höchstens 12 Felchen pro Tag
+Fischerin und jeder Fischer darf mit Angelgeräten pro Tag höchstens
+50 Barsche fangen. In der Zeit vom 11. Mai bis 15. Oktober sind gefangene Barsche
+über 13 cm Länge, in der übrigen Zeit alle gefangenen Barsche anzulanden. 47
 
-fangen.48
+9 …48
+
 Art. 28
 
 Schongebiete
@@ -1235,14 +1229,15 @@ hat auf Anruf der Fischereiaufsichtsorgane anzuhalten.
 
 oder ordnungswidrig benutzte oder unerlaubt mitgeführte Fanggeräte und sonstige
 Fangmittel sowie der damit erzielte Fang müssen durch die Fischereiaufsicht an Ort
-und Stelle sichergestellt werden. Der Wert des damit erzielten Fanges ist zu schätzen. Aus mehreren Teilen bestehende Geräte gelten als ein Gerät. Diese Massnahme
-ist auch gegenüber Fischerinnen und Fischern fremder Staatszugehörigkeit zu treffen. In diesem Fall sind die sichergestellten Gegenstände sowie der damit erzielte
+47
 48
 49
 50
 
 16
 
+Fassung gemäss Ziff. I der V des UVEK vom 17. April 2015, in Kraft seit 1. Juni 2015
+(AS 2015 1217).
 Eingefügt durch Ziff. I der V des UVEK vom 17. April 2015, in Kraft vom 1. Juni 2015
 bis zum 31. Dez. 2015 (AS 2015 1217).
 Eingefügt durch Ziff. I der V des UVEK vom 30. Aug. 1999, in Kraft seit 15. Sept. 1999
@@ -1254,6 +1249,8 @@ Fischerei im Bodensee-Obersee. V des UVEK
 
 923.31
 
+und Stelle sichergestellt werden. Der Wert des damit erzielten Fanges ist zu schätzen. Aus mehreren Teilen bestehende Geräte gelten als ein Gerät. Diese Massnahme
+ist auch gegenüber Fischerinnen und Fischern fremder Staatszugehörigkeit zu treffen. In diesem Fall sind die sichergestellten Gegenstände sowie der damit erzielte
 Fang unverzüglich der Fischereiaufsicht desjenigen Staates auszuhändigen, dem die
 oder der Fischende angehört.
 4 Die Inhaber und Inhaberinnen von Fischhandlungen und Restaurationsbetrieben
@@ -1296,7 +1293,6 @@ der zuständigen Behörde anzuzeigen.
 
 teilung über Art, Länge und Gewicht des Fisches sowie Fangtag und Fangort an die
 Fischereiaufsicht abzuliefern.
-
 51
 
 52
