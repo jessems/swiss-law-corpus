@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VI E/211/1"
 title: "Gesetz über die Jagd und den Schutz wildlebender Säugetiere und Vögel"
 lang: "de"
-version: "2009-01-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/VI%20E/211/1/versions/1078/show_as_json"
+version: "2016-01-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/VI%20E/211/1/versions/2183/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7494"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die Jagd und den Schutz wildlebender Säugetiere und Vögel \*
 
 (Kantonales Jagdgesetz)
 
-Vom 06.05.1979 (Stand 01.01.2009)
+Vom 06.05.1979 (Stand 01.01.2016)
 
 (Erlassen von der Landsgemeinde am 6. Mai 1979)[^1]
 
@@ -58,7 +58,7 @@ Vom 06.05.1979 (Stand 01.01.2009)
 
 ###### Art. 5 Zuständigkeit des Landrates
 
-<sup>1</sup> Der Landrat erlässt eine Verordnung, in welcher die erforderlichen Vorschriften über die Ausübung der Jagd enthalten sind. Er legt, soweit hiefür nicht der Bund zuständig ist, die Bannbezirke fest. \*
+<sup>1</sup> Der Landrat erlässt eine Verordnung, in welcher die erforderlichen Vorschriften über die Ausübung der Jagd enthalten sind. Er legt, soweit hierfür nicht der Bund zuständig ist, die Bannbezirke fest. \*
 
 <sup>2</sup> Er erlässt insbesondere Bestimmungen über:
 
@@ -105,6 +105,18 @@ Vom 06.05.1979 (Stand 01.01.2009)
 <sup>1</sup> Für die eidgenössischen Jagdbanngebiete, die kantonalen Schongebiete und das offene Jagdgebiet werden Wildhüter bestellt. Das zuständige Departement erlässt ein Dienstreglement.
 
 <sup>2</sup> Es ernennt die Hegekommission und erlässt ein Hegereglement.
+
+###### Art. 9a \* Entschädigung von Dienstleistungen
+
+<sup>1</sup> Für Dienstleistungen der kantonalen Jagdbehörde und der Wildhut werden Gebühren erhoben, insbesondere für:
+
+- a. Einsätze bei Schadenfällen;
+- b. von Dritten veranlasste Massnahmen;
+- c. Führungen und Öffentlichkeitsarbeit.
+
+<sup>2</sup> Die Höhe der Gebühren bemisst sich nach dem Zeit- und Sachaufwand.
+
+<sup>3</sup> Der Regierungsrat regelt die Einzelheiten.
 
 ###### Art. 10 Interkantonale Vereinbarungen
 
@@ -155,6 +167,7 @@ SBE I/8 258
 | 07.05.2006 | 07.05.2006 | Art. 9 | totalrevidiert | SBE X/1 50 |
 | 07.05.2006 | 07.05.2006 | Art. 10a | totalrevidiert | SBE X/1 50 |
 | 04.05.2008 | 01.01.2009 | Art. 10a | totalrevidiert | SBE X/7 518 |
+| 03.05.2015 | 01.01.2016 | Art. 9a | eingefügt | SBE 2015 34 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -180,6 +193,7 @@ SBE I/8 258
 | Art. 9 | 07.05.1989 | 01.07.1989 | totalrevidiert | SBE IV/1 58 |
 | Art. 9 | 05.05.2002 | 01.07.2002 | totalrevidiert | SBE VIII/4 257 |
 | Art. 9 | 07.05.2006 | 07.05.2006 | totalrevidiert | SBE X/1 50 |
+| Art. 9a | 03.05.2015 | 01.01.2016 | eingefügt | SBE 2015 34 |
 | Art. 10a | 03.05.1987 | 01.10.1987 | eingefügt | SBE III/3 215 |
 | Art. 10a | 07.05.2006 | 07.05.2006 | totalrevidiert | SBE X/1 50 |
 | Art. 10a | 04.05.2008 | 01.01.2009 | totalrevidiert | SBE X/7 518 |
