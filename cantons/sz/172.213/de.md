@@ -3,20 +3,24 @@ jurisdiction: "SZ"
 number: "172.213"
 title: "Grundstückgewinnsteuerverordnung"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/82664/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/82675/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16758"
 format: "pdf"
 ---
 
 172.213
-Grundstückgewinnsteuerverordnung (GGStV) 1
+Grundstückgewinnsteuerverordnung (GGStV)
+
+1
+
 (Vom 29. Mai 2001)
 
 Der Regierungsrat des Kantons Schwyz,
 gestützt auf §§ 122 Abs. 2, 187 Abs. 1, 188 und 200 Abs. 2 des Steuergesetzes vom 9. Februar 2000 (StG), 2
 
 beschliesst:
+
 I. Allgemeine Bestimmungen
 §1
 
@@ -30,6 +34,7 @@ und den Bezug der Grundstückgewinnsteuern sowie der damit in Zusammenhang stehe
 
 Soweit diese Verordnung keine Regelung enthält, finden die übrigen Ausführungsbestimmungen zum Steuergesetz sinngemäss Anwendung.
 §33
+
 II. Materielle Ausführungsbestimmungen
 §4
 
@@ -52,8 +57,7 @@ massgebende Beteiligung als übertragen gilt.
 
 Bei Eigentumswechsel eines Grundstücks im Rahmen einer Erbteilung auf einzelne oder mehrere Erben erfolgt ungeachtet allfälliger Ausgleichszahlungen
 immer ein vollständiger Besteuerungsaufschub.
-
-SRSZ 1.1.2015
+SRSZ 1.2.2016
 
 1
 
@@ -112,17 +116,16 @@ beim veräusserten Grundstück wie auch beim Ersatzgrundstück auf die grundbuch
 c) Wohneigentum
 
 Für die Bestimmung des für den Besteuerungsaufschub infolge Ersatzbeschaffung massgebenden Veräusserungserlöses eines teilweise fremdgenutzten Grundstücks ist der auf die Fremdnutzung entfallende Anteil auszuscheiden. Gleiches
-gilt sinngemäss für die Bestimmung der massgebenden Anlagekosten eines teilweise fremdgenutzten Ersatzgrundstücks.
 
 1
 
 2
 
 172.213
+gilt sinngemäss für die Bestimmung der massgebenden Anlagekosten eines teilweise fremdgenutzten Ersatzgrundstücks.
+2
 Bei selbstgenutzten Grundstücken, die nur teilweise überbaut sind, gilt Abs. 1
 sinngemäss.
-
-2
 
 III. Organisation und Verfahren
 § 11
@@ -144,7 +147,7 @@ Veräussernde und erwerbende Personen sind verpflichtet, zum Zwecke der Steuersi
 fünf Tage im Voraus dem zuständigen Notariat und Grundbuchamt zu melden.
 Bei nicht grundbuchlichen Veräusserungen hat die Meldung innert gleicher Frist
 bei der kantonalen Steuerverwaltung zu erfolgen. § 15 ist sinngemäss anwendbar.
-§ 13
+§ 13 8
 
 b) Festlegung und Mitteilung
 
@@ -156,8 +159,8 @@ Abs. 3 StG schriftlich über die Rechtslage belehrt.
 3
 Bei nicht grundbuchlichen Veräusserungen informiert die Veranlagungsbehörde
 zusätzlich die erwerbende Person schriftlich über das Bestehen einer Steuersicherungspflicht (ohne Betragsangabe), die Steuerhaftung bei Nichtleistung und
-die Möglichkeit, sich vor der Veräusserung bei der kantonalen Finanzverwaltung
-über die Leistung der erforderlichen Steuersicherung zu erkundigen.
+die Möglichkeit, sich vor der Veräusserung beim Amt für Finanzen über die
+Leistung der erforderlichen Steuersicherung zu erkundigen.
 4
 Gegen die Berechnung des voraussichtlichen Steuerbetrages besteht kein Einspracherecht.
 1
@@ -169,18 +172,18 @@ a) Notariate und Grundbuchämter
 aa) Aufgaben
 
 Die Notariate und Grundbuchämter haben im Grundstückgewinnsteuerverfahren folgende Aufgaben:
-a) Meldung voraussichtlicher Veräusserungen mit Grundbucheintrag;
-b) Mitwirkung bei der Berechnung des voraussichtlichen Steuerbetrages;
-c) Entgegennahme und Ablieferung der Steuersicherungen;
-d) Belehrung der Erwerber über die Steuerhaftung;
 
 1
 
-SRSZ 1.1.2015
+SRSZ 1.2.2016
 
 3
 
 172.213
+a) Meldung voraussichtlicher Veräusserungen mit Grundbucheintrag;
+b) Mitwirkung bei der Berechnung des voraussichtlichen Steuerbetrages;
+c) Entgegennahme und Ablieferung der Steuersicherungen;
+d) Belehrung der Erwerber über die Steuerhaftung;
 e) Meldung über grundbuchlich vollzogene Veräusserungen.
 2
 Die Mitwirkung hat nach den Weisungen der kantonalen Steuerverwaltung zu
@@ -225,23 +228,23 @@ Steuerverwaltung mit.
 
 c) Entschädigung
 
+1
 Die Notariate und Grundbuchämter sowie die Betreibungs- und Konkursbehörden erhalten für ihre Mitwirkung eine pauschale Entschädigung.
 2
 Der Regierungsrat regelt die Entschädigung.
-1
 
-§ 18 8
+4
+
+172.213
+§ 18 9
 
 4. Besteuerungsaufschub
 a) Ersatzbeschaffung (neu)
 aa) (neu) Geltendmachung bei vorgängiger Ersatzbeschaffung
 
 Bei vorgängiger Ersatzbeschaffung ist der Besteuerungsaufschub für einen später erzielten Veräusserungsgewinn spätestens bis zum Ablauf der Frist, innert
-4
-
-172.213
 welcher Einsprache gegen die Veranlagung dieses Veräusserungsgewinns erhoben werden kann, geltend zu machen.
-§ 18a 9
+§ 18a 10
 
 bb) Verfügung bei nachträglicher Ersatzbeschaffung
 
@@ -249,7 +252,7 @@ Erfolgt eine Ersatzbeschaffung mehr als 30 Tage nach der Veräusserung, so
 verfügt die Veranlagungsbehörde den Gewinn zunächst ohne Berücksichtigung
 der Ersatzbeschaffung und nimmt anschliessend eine Anpassung im Sinne von
 § 173 StG vor.
-§ 19 10
+§ 19 11
 
 b) Umstrukturierung
 
@@ -265,13 +268,14 @@ Verfügungen, die auf der Grundlage eines früheren Besteuerungsaufschubs erfolg
 Das Verfahren richtet sich nach den §§ 175 ff. StG.
 1
 
-§ 20
+§ 20 12
 
 5. Steuerbezug
 a) Bezugsorgan
 
-Die kantonale Finanzverwaltung bezieht alle Forderungen, die durch diese Verordnung geregelt sind.
-§ 21 11
+Das Amt für Finanzen bezieht alle Forderungen, die durch diese Verordnung
+geregelt sind.
+§ 21 13
 
 b) Fälligkeit und Zahlungsfrist
 
@@ -282,26 +286,27 @@ Der Bezug der Nachsteuern wird für die Dauer eines Einsprache- oder gerichtlich
 Die Pflicht zur Steuersicherung nach § 197 Abs. 1 StG bleibt vorbehalten.
 1
 
-§ 22 12
+§ 22 14
 
 c) Zinsen
 aa) Vergütungszinsen
 
 Steuerbeträge, die aufgrund einer Mitteilung über den voraussichtlichen Steuerbetrag oder einer Rechnung bezahlt wurden, sind von Amtes wegen bis zum
+
+1
+
+SRSZ 1.2.2016
+
+5
+
+172.213
 Eintritt der Fälligkeit vollumfänglich, danach in dem den definitiven Steuerbetrag überschiessenden Umfang zu Gunsten der Steuerpflichtigen zu verzinsen.
 2
 Der Vergütungszins ist vom Tage der Steuerzahlung (Eingangsvaluta) bis zum
 Eintritt der Fälligkeit bzw. bis zur Rückzahlung zu berechnen.
 3
 Vorbehalten bleibt § 173 Abs. 2 StG.
-1
-
-SRSZ 1.1.2015
-
-5
-
-172.213
-§ 23 13
+§ 23 15
 
 bb) Verzugszinsen
 
@@ -326,7 +331,7 @@ Nachsteuern werden immer erhoben.
 e) Steuerrückerstattung und Verrechnung
 
 Steuerguthaben werden, soweit keine Verrechnung möglich ist, rückerstattet.
-§ 26
+§ 26 16
 
 6. Steuersicherung
 a) Sicherungsarten
@@ -334,45 +339,47 @@ a) Sicherungsarten
 Steuerhinterlagen im Sinne von § 197 Abs. 1 StG müssen in bar oder mit
 Check einer in der Schweiz domizilierten Bank geleistet werden, wobei der
 Bankcheck spätestens fünf Tage vor Ablauf der Vorlegungsfrist gemäss
-Art. 1116 Abs. 1 des Schweizerischen Obligationenrechts 14 der Einreichungsstelle übergeben werden und zu Gunsten des zuständigen Notariats und Grundbuchamtes oder der Finanzverwaltung des Kantons Schwyz ausgestellt sein
-muss.
+Art. 1116 Abs. 1 des Schweizerischen Obligationenrechts 17 der Einreichungsstelle übergeben werden und zu Gunsten des zuständigen Notariats und Grundbuchamtes oder des Amtes für Finanzen ausgestellt sein muss.
 2
 Steuersicherstellungen durch Bankgarantien oder Bankbürgschaften im Sinne
-von § 197 Abs. 1 StG müssen zu Gunsten der Finanzverwaltung des Kantons
-Schwyz ausgestellt sein und dürfen gegenüber den Bestimmungen des Schweizerischen Obligationenrechts keine zu Ungunsten des Gläubigers abweichende
-Formulierungen enthalten.
+von § 197 Abs. 1 StG müssen zu Gunsten des Amtes für Finanzen ausgestellt
+sein und dürfen gegenüber den Bestimmungen des Schweizerischen Obligationenrechts keine zu Ungunsten des Gläubigers abweichende Formulierungen
+enthalten.
 3
 Die kantonale Steuerverwaltung kann die zu verwendenden Texte und Formulare vorschreiben.
 1
 
-§ 27
+§ 27 18
 
 b) Einreichungsstelle
 
 Steuersicherungen für Veräusserungen mit Grundbucheintrag sind gegenüber
-den zuständigen Notariaten und Grundbuchämtern und für die übrigen Veräusserungen gegenüber der kantonalen Finanzverwaltung zu leisten.
-2
-Steuersicherungen, die den Anforderungen gemäss § 197 Abs. 1 StG und § 26
-dieser Verordnung nicht genügen, sind nur unter dem ausdrücklichen Vermerk
-der ungenügenden Steuersicherung entgegenzunehmen. Die Erwerber sind
-schriftlich darüber zu belehren, dass sie bei Vollzug der Veräusserung nicht von
-der Steuerhaftung entbunden sind.
+den zuständigen Notariaten und Grundbuchämtern und für die übrigen Veräusserungen gegenüber dem Amt für Finanzen zu leisten.
+
 1
 
 6
 
 172.213
-§ 28
+Steuersicherungen, die den Anforderungen gemäss § 197 Abs. 1 StG und § 26
+dieser Verordnung nicht genügen, sind nur unter dem ausdrücklichen Vermerk
+der ungenügenden Steuersicherung entgegenzunehmen. Die Erwerber sind
+schriftlich darüber zu belehren, dass sie bei Vollzug der Veräusserung nicht von
+der Steuerhaftung entbunden sind.
+
+2
+
+§ 28 19
 
 c) Weiterleitung
 
-Die Notariate und Grundbuchämter überweisen hinterlegte Steuerbeträge innert 30 Tagen an die kantonale Finanzverwaltung. Bei verspäteter Überweisung
-wird ein Verzugszins berechnet.
+Die Notariate und Grundbuchämter überweisen hinterlegte Steuerbeträge innert 30 Tagen an das Amt für Finanzen. Bei verspäteter Überweisung wird ein
+Verzugszins berechnet.
 2
-Bankgarantien und Bankbürgschaften sind unverzüglich der kantonalen Steuerverwaltung weiterzuleiten, welche diese nach Eröffnung der Veranlagungsverfügung an die kantonale Finanzverwaltung übermittelt.
+Bankgarantien und Bankbürgschaften sind unverzüglich der kantonalen Steuerverwaltung weiterzuleiten, welche diese nach Eröffnung der Veranlagungsverfügung an das Amt für Finanzen übermittelt.
 1
 
-§ 29 15
+§ 29 20
 
 d) Geltendmachung
 
@@ -389,13 +396,13 @@ Zustellungsnachweis).
 
 Diese Verordnung tritt rückwirkend auf den 1. Januar 2001 in Kraft. Sie ersetzt
 die Verordnung betreffend die Erhebung der Grundstückgewinnsteuer vom
-4. November 1997. 16
+4. November 1997. 21
 § 31
 
 2. Übergangsbestimmung
 
 Die Verordnung betreffend die Erhebung der Grundstückgewinnsteuer vom
-4. November 1997 17 bleibt anwendbar für Veräusserungen, die vor dem 1.
+4. November 1997 22 bleibt anwendbar für Veräusserungen, die vor dem 1.
 Januar 2001 ins Grundbuch eingetragen wurden. Für Veräusserungen ohne
 Grundbucheintrag ist das Datum des Übergangs der Verfügungsgewalt oder der
 Beteiligungsrechte massgebend.
@@ -404,7 +411,7 @@ Vorbehalten bleiben die §§ 247 bis 249 Abs. 1 StG sowie spezialgesetzliche
 Regelungen über die Verteilung der Erträge der Grundstückgewinnsteuer.
 1
 
-§ 31a 18
+§ 31a 23
 
 2a. Teilrevision 2006
 
@@ -412,22 +419,21 @@ Umstrukturierungen und Ersatzbeschaffungen, welche nach dem 28. Februar
 2006 vorgenommen werden, richten sich nach neuem Recht. Im Übrigen finden
 die geänderten Bestimmungen auf Veräusserungen Anwendung, bei welchen der
 Grundbucheintrag bzw. der Übergang der Verfügungsgewalt oder der Beteiligungsrechte nach dem 31. Dezember 2006 stattfindet.
+
+SRSZ 1.2.2016
+
+7
+
+172.213
 § 32
 
 3. Veröffentlichung
 
 Diese Verordnung wird im Amtsblatt veröffentlicht und in die Gesetzsammlung
 aufgenommen.
-
-SRSZ 1.1.2015
-
-7
-
-172.213
 1
 GS 20-97 mit Änderung vom 19. Dezember 2006 (GS 21-109), vom 10. Dezember 2013 (GS
-23-96b) und vom 21. Oktober 2014 (RRB Anpassung von Ausführungsbestimmungen zum
-Steuergesetz, GS 24-19b).
+23-96b), vom 21. Oktober 2014 (RRB Anpassung von Ausführungsbestimmungen zum Steuergesetz, GS 24-19b) und vom 9. Dezember 2015 (FHV, GS 24-60f).
 2
 SRSZ 172.200.
 3
@@ -441,29 +447,39 @@ Aufgehoben am 19. Dezember 2006.
 7
 Abs. 1, 2 und 3 (neu) in der Fassung vom 19. Dezember 2006.
 8
-Überschrift in der Fassung vom 19. Dezember 2006.
+Abs. 3 in der Fassung vom 9. Dezember 2015.
 9
-Neu eingefügt am 19. Dezember 2006.
+Überschrift in der Fassung vom 19. Dezember 2006.
 10
-Überschrift und Abs. 1 in der Fassung vom 19. Dezember 2006.
+Neu eingefügt am 19. Dezember 2006.
 11
-Abs. 1 in der Fassung vom 21. Oktober 2014.
+Überschrift und Abs. 1 in der Fassung vom 19. Dezember 2006.
 12
-Abs. 1 und Abs. 2 in der Fassung vom 21. Oktober 2014.
+Fassung vom 9. Dezember 2015.
 13
 Abs. 1 in der Fassung vom 21. Oktober 2014.
 14
-SR 220.
+Abs. 1 und Abs. 2 in der Fassung vom 21. Oktober 2014.
 15
-Abs. 2 in der Fassung vom 10. Dezember 2013.
+Abs. 1 in der Fassung vom 21. Oktober 2014.
 16
+Abs. 1 und Abs. 2 in der Fassung vom 9. Dezember 2015.
+17
+SR 220.
+18
+Abs. 1 in der Fassung vom 9. Dezember 2015.
+19
+Abs. 1 und Abs. 2 in der Fassung vom 9. Dezember 2015.
+20
+Abs. 2 in der Fassung vom 10. Dezember 2013.
+21
 Abl 1997 1683; Änderungen vom 19. Dezember 2006 am 1. März 2006 (§§ 9, 18a und 19)
 und am 1. Januar 2007 (restliche Bestimmungen; Abl 2006 2299), vom 10. Dezember 2013 am
-1. Januar 2014 (Abl 2013 2981) und vom 21. Oktober 2014 am 1. Januar 2015 (Abl 2014
-2452) in Kraft getreten.
-17
+1. Januar 2014 (Abl 2013 2981), vom 21. Oktober 2014 am 1. Januar 2015 (Abl 2014 2452)
+und vom 9. Dezember 2015 am 1. Januar 2016 (Abl 2015 2849) in Kraft getreten.
+22
 Abl 1997 1683.
-18
+23
 Neu eingefügt am 19. Dezember 2006.
 
 8
