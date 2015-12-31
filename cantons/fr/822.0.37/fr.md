@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "822.0.37"
 title: "Verordnung über die Referenztarife der Spitäler und Geburtshäuser"
 lang: "fr"
-version: "2015-05-01"
-source: "https://www.lexfind.ch/tolv/31612/fr"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/31613/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6502"
 format: "pdf"
 ---
@@ -59,7 +59,7 @@ Fribourg répertoriés dans la liste hospitalière
 fribourgeoise
 b) pour les autres prestations
 
-9 132.–
+9 082.–
 10 350.–
 
 Art. 1a
