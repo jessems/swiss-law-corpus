@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "811.13"
 title: "Verordnung über die Gesundheitsfachpersonen"
 lang: "de"
-version: "2008-01-01"
-source: "https://ar.clex.ch/api/de/texts_of_law/811.13/versions/344/show_as_json"
+version: "2016-01-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/811.13/versions/1042/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2554"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Gesundheitsfachpersonen
 
-vom 11.12.2007 (Stand 01.01.2008)
+vom 11.12.2007 (Stand 01.01.2016)
 
 Der Regierungsrat von Appenzell Ausserrhoden,
 
@@ -31,9 +31,9 @@ verordnet:
 
 ###### Art. 2 Bewilligungsinstanz
 
-<sup>1</sup> Bewilligungen zur Berufsausübung im Gesundheitswesen sind beim Departement Gesundheit einzuholen.
+<sup>1</sup> Bewilligungen zur Berufsausübung im Gesundheitswesen sind beim Departement Gesundheit und Soziales einzuholen. \*
 
-<sup>2</sup> Das Departement Gesundheit bezeichnet die intern zuständige Amts- bzw. Fachstelle.
+<sup>2</sup> Das Departement Gesundheit und Soziales bezeichnet die intern zuständige Amts- bzw. Fachstelle. \*
 
 # (2.) II. Berufsausübungsbewilligung
 
@@ -64,13 +64,13 @@ verordnet:
 - u) Tierheilpraktikerinnen und Tierheilpraktiker;
 - v) Zahnärztinnen und Zahnärzte.
 
-<sup>2</sup> Das Departement Gesundheit führt eine Liste der nicht unter die Bewilligungspflicht fallenden Berufe und Tätigkeiten.
+<sup>2</sup> Das Departement Gesundheit und Soziales führt eine Liste der nicht unter die Bewilligungspflicht fallenden Berufe und Tätigkeiten. \*
 
 <sup>3</sup> Die Berufsausübungsbewilligung kann nur einer natürlichen Person erteilt werden.
 
 ###### Art. 4 Voraussetzungen
 
-<sup>1</sup> Wer eine Berufsausübungsbewilligung erlangen will, hat dem Departement Gesundheit die in Art. 36 Abs. 1 lit. a bis lit. e Gesundheitsgesetz erwähnten Unterlagen einzureichen. Nicht in einer Amtssprache verfasste Dokumente sind mit einer beglaubigten Übersetzung zu versehen.
+<sup>1</sup> Wer eine Berufsausübungsbewilligung erlangen will, hat dem Departement Gesundheit und Soziales die in Art. 36 Abs. 1 lit. a bis lit. e Gesundheitsgesetz erwähnten Unterlagen einzureichen. Nicht in einer Amtssprache verfasste Dokumente sind mit einer beglaubigten Übersetzung zu versehen. \*
 
 <sup>2</sup> Die zuständige Amts- bzw. Fachstelle[^3] kann darüber hinaus weitere Unterlagen verlangen.
 
@@ -81,11 +81,11 @@ verordnet:
 - a) eidgenössische Diplome;
 - b) den eidgenössischen Diplomen gleichgestellte ausländische Diplome.
 
-<sup>2</sup> Das Departement Gesundheit kann weitere Ausweise anerkennen.
+<sup>2</sup> Das Departement Gesundheit und Soziales kann weitere Ausweise anerkennen. \*
 
 ###### Art. 6 Rechtsschutz
 
-<sup>1</sup> Gegen die Verweigerung einer Berufsausübungsbewilligung kann innert 20 Tagen Rekurs an das Departement Gesundheit erhoben werden.[^6]
+<sup>1</sup> Gegen die Verweigerung einer Berufsausübungsbewilligung kann innert 20 Tagen Rekurs an das Departement Gesundheit und Soziales erhoben werden.[^6] \*
 
 ###### Art. 7 Berufsausübung
 
@@ -103,7 +103,7 @@ verordnet:
 
 <sup>1</sup> Praxis- und Geschäftsräume haben namentlich hinsichtlich der Hygiene dem jeweils üblichen Stand der Technik zu entsprechen.
 
-<sup>2</sup> Sie werden vom Departement Gesundheit in regelmässigen Abständen kontrolliert.[^8]
+<sup>2</sup> Sie werden vom Departement Gesundheit und Soziales in regelmässigen Abständen kontrolliert.[^8] \*
 
 ###### Art. 10 Notfalldienst[^9]
 
@@ -117,7 +117,7 @@ verordnet:
 
 <sup>3</sup> Die Verantwortung liegt bei der vertretenen Person.
 
-<sup>4</sup> Wer sich länger als für drei aufeinander folgende Monate vertreten lässt, hat dies vorgängig dem Departement Gesundheit unter Nennung der Vertretung und unter Einreichung der entsprechenden Unterlagen mitzuteilen.[^10]
+<sup>4</sup> Wer sich länger als für drei aufeinander folgende Monate vertreten lässt, hat dies vorgängig dem Departement Gesundheit und Soziales unter Nennung der Vertretung und unter Einreichung der entsprechenden Unterlagen mitzuteilen.[^10] \*
 
 ###### Art. 12 Assistenz
 
@@ -125,7 +125,7 @@ verordnet:
 
 <sup>2</sup> Assistentinnen und Assistenten sind Gesundheitsfachpersonen in Ausbildung.
 
-<sup>3</sup> Die Anstellung einer Assistentin oder eines Assistenten gemäss Art. 3 Abs.1 lit. b, j, s, t, u und v ist vorgängig dem Departement Gesundheit unter Einreichung der entsprechenden Unterlagen mitzuteilen. Die Beendigung eines Anstellungsverhältnisses ist dem Departement Gesundheit zu melden.
+<sup>3</sup> Die Anstellung einer Assistentin oder eines Assistenten gemäss Art. 3 Abs.1 lit. b, j, s, t, u und v ist vorgängig dem Departement Gesundheit und Soziales unter Einreichung der entsprechenden Unterlagen mitzuteilen. Die Beendigung eines Anstellungsverhältnisses ist dem Departement Gesundheit und Soziales zu melden. \*
 
 <sup>4</sup> Die Verantwortung liegt bei der Person, die im Besitz der Bewilligung ist.
 
@@ -141,9 +141,9 @@ verordnet:
 
 ###### Art. 15 Heilpraktikerinnen und Heilpraktiker
 
-<sup>1</sup> Wer nach Inkrafttreten dieser Verordnung die Tätigkeit als Heilpraktikerin oder Heilpraktiker aufnimmt, hat sich über eine bestandene Prüfung auszuweisen. Deren Umfang wird in einem vom Departement Gesundheit zu erlassenden Reglement festgelegt.[^11]
+<sup>1</sup> Wer nach Inkrafttreten dieser Verordnung die Tätigkeit als Heilpraktikerin oder Heilpraktiker aufnimmt, hat sich über eine bestandene Prüfung auszuweisen. Deren Umfang wird in einem vom Departement Gesundheit und Soziales zu erlassenden Reglement festgelegt.[^11] \*
 
-<sup>2</sup> Heilpraktikerinnen und Heilpraktiker sind berechtigt, die in Art. 54 Abs. 2 lit. d Gesundheitsgesetz umschriebenen Arzneimittel berufsmässig an ihren Patientinnen und Patienten anzuwenden und ihnen abzugeben; mit besonderer Bewilligung des Departements Gesundheit sind Heilpraktikerinnen und Heilpraktiker zudem berechtigt, nach Art. 54 Abs. 2 lit. a Gesundheitsgesetz gewisse Arzneimittel in ihrer Praxis herzustellen bzw. für ihre Praxis herstellen zu lassen.[^12]
+<sup>2</sup> Heilpraktikerinnen und Heilpraktiker sind berechtigt, die in Art. 54 Abs. 2 lit. d Gesundheitsgesetz umschriebenen Arzneimittel berufsmässig an ihren Patientinnen und Patienten anzuwenden und ihnen abzugeben; mit besonderer Bewilligung des Departements Gesundheit und Soziales sind Heilpraktikerinnen und Heilpraktiker zudem berechtigt, nach Art. 54 Abs. 2 lit. a Gesundheitsgesetz gewisse Arzneimittel in ihrer Praxis herzustellen bzw. für ihre Praxis herstellen zu lassen.[^12] \*
 
 <sup>3</sup> Sie sind berechtigt, ihren Patientinnen und Patienten Heilmittel gemäss Abs. 2 während längstens eines Jahres seit der letzten Konsultation in der Praxis nachzusenden, wenn dies für die Fortführung der angeordneten Therapie notwendig ist.
 
@@ -153,9 +153,9 @@ verordnet:
 
 <sup>6</sup> Heilpraktikerinnen oder Heilpraktikern kann die Bewilligung zur Verwendung von rezeptpflichtigen Heilmitteln erteilt werden, wenn sie sich über ausreichende Kenntnisse der Präparate ausweisen können.
 
-<sup>7</sup> Heilpraktikerinnen und Heilpraktiker dürfen ausschliesslich subkutane und intrakutane Injektionen ausführen. Dazu bedürfen sie einer Bewilligung des Departements Gesundheit. Die Bewilligung wird erteilt, wenn die betreffende Person sich darüber ausweist, dass sie die Injektionstechnik beherrscht und sich in der Asepsis auskennt.
+<sup>7</sup> Heilpraktikerinnen und Heilpraktiker dürfen ausschliesslich subkutane und intrakutane Injektionen ausführen. Dazu bedürfen sie einer Bewilligung des Departements Gesundheit und Soziales. Die Bewilligung wird erteilt, wenn die betreffende Person sich darüber ausweist, dass sie die Injektionstechnik beherrscht und sich in der Asepsis auskennt. \*
 
-<sup>8</sup> Für die zu injizierenden Präparate bedarf es neben der in Abs. 7 erwähnten Bewilligung einer Spezialbewilligung des Departements Gesundheit.
+<sup>8</sup> Für die zu injizierenden Präparate bedarf es neben der in Abs. 7 erwähnten Bewilligung einer Spezialbewilligung des Departements Gesundheit und Soziales. \*
 
 ###### Art. 16 Tierheilpraktikerinnen und Tierheilpraktiker
 
@@ -170,35 +170,35 @@ verordnet:
 
 ###### Art. 17 Drogerien
 
-<sup>1</sup> Wer eine Drogerie betreiben will, bedarf einer Bewilligung des Departements Gesundheit.
+<sup>1</sup> Wer eine Drogerie betreiben will, bedarf einer Bewilligung des Departements Gesundheit und Soziales. \*
 
 <sup>2</sup> Die Bewilligung lautet auf die verantwortliche Drogistin oder den verantwortlichen Drogisten.
 
-<sup>3</sup> Das Departement Gesundheit erlässt die Bedingungen bezüglich Anforderungen an den Betrieb.
+<sup>3</sup> Das Departement Gesundheit und Soziales erlässt die Bedingungen bezüglich Anforderungen an den Betrieb. \*
 
-<sup>4</sup> Drogistinnen und Drogisten ohne eidgenössisches Diplom (HF) können gemäss Art. 44 lit. c Arzneimittelverordnung[^15] weiterhin zur Abgabe von Arzneimitteln ermächtigt werden. Gesuche sind an das Departement Gesundheit zu richten.
+<sup>4</sup> Drogistinnen und Drogisten ohne eidgenössisches Diplom (HF) können gemäss Art. 44 lit. c Arzneimittelverordnung[^15] weiterhin zur Abgabe von Arzneimitteln ermächtigt werden. Gesuche sind an das Departement Gesundheit und Soziales zu richten. \*
 
-<sup>5</sup> Zusätzlich zur Bewilligung nach Abs. 1 benötigt die fachtechnisch verantwortliche Person eine Bewilligung zur Herstellung von Arzneimitteln nach Art. 5 Abs. 2 lit. a Heilmittelgesetz; diese Bewilligung wird durch das Departement Gesundheit erteilt.[^16]
+<sup>5</sup> Zusätzlich zur Bewilligung nach Abs. 1 benötigt die fachtechnisch verantwortliche Person eine Bewilligung zur Herstellung von Arzneimitteln nach Art. 5 Abs. 2 lit. a Heilmittelgesetz; diese Bewilligung wird durch das Departement Gesundheit und Soziales erteilt.[^16] \*
 
-<sup>6</sup> In Drogerien ist die Abgabe von Arzneimitteln der Kategorie D erlaubt; mit besonderer Bewilligung des Departements Gesundheit kann die Abgabe aller nicht verschreibungspflichtigen Arzneimittel gestattet werden.[^17]
+<sup>6</sup> In Drogerien ist die Abgabe von Arzneimitteln der Kategorie D erlaubt; mit besonderer Bewilligung des Departements Gesundheit und Soziales kann die Abgabe aller nicht verschreibungspflichtigen Arzneimittel gestattet werden.[^17] \*
 
 ###### Art. 18 Öffentliche Apotheken
 
-<sup>1</sup> Wer eine öffentliche Apotheke betreiben will, bedarf einer Bewilligung des Departements Gesundheit.
+<sup>1</sup> Wer eine öffentliche Apotheke betreiben will, bedarf einer Bewilligung des Departements Gesundheit und Soziales. \*
 
 <sup>2</sup> Die Bewilligung lautet auf die verantwortliche Apothekerin oder den verantwortlichen Apotheker.
 
-<sup>3</sup> Das Departement Gesundheit erlässt die Bedingungen bezüglich Anforderungen an den Betrieb.
+<sup>3</sup> Das Departement Gesundheit und Soziales erlässt die Bedingungen bezüglich Anforderungen an den Betrieb. \*
 
-<sup>4</sup> Zusätzlich zur Bewilligung nach Abs. 1 benötigt die fachtechnisch verantwortliche Person eine Bewilligung zur Herstellung von Arzneimitteln nach Art. 5 Abs. 2 lit. a Heilmittelgesetz; diese Bewilligung wird durch das Departement Gesundheit erteilt.
+<sup>4</sup> Zusätzlich zur Bewilligung nach Abs. 1 benötigt die fachtechnisch verantwortliche Person eine Bewilligung zur Herstellung von Arzneimitteln nach Art. 5 Abs. 2 lit. a Heilmittelgesetz; diese Bewilligung wird durch das Departement Gesundheit und Soziales erteilt. \*
 
 ###### Art. 19 Privatapotheken[^18]
 
-<sup>1</sup> Wer eine Privatapotheke betreiben will, bedarf einer Bewilligung des Departements Gesundheit.
+<sup>1</sup> Wer eine Privatapotheke betreiben will, bedarf einer Bewilligung des Departements Gesundheit und Soziales. \*
 
 <sup>2</sup> Die Bewilligung lautet auf die verantwortliche Ärztin oder den verantwortlichen Arzt.
 
-<sup>3</sup> Das Departement Gesundheit erlässt die Bedingungen bezüglich Anforderungen an den Betrieb.
+<sup>3</sup> Das Departement Gesundheit und Soziales erlässt die Bedingungen bezüglich Anforderungen an den Betrieb. \*
 
 # (6.) VI. Gebühren (Bewilligung)
 
@@ -216,13 +216,13 @@ verordnet:
 
 <sup>2</sup> Vor Inkrafttreten dieser Verordnung erlangte Bewilligungen zur Führung einer Drogerie, einer öffentlichen oder einer Privatapotheke gemäss Art. 17, 18 und 19 behalten ihre Gültigkeit.
 
-<sup>3</sup> Hinsichtlich der Anforderungen an den jeweiligen Betrieb gelten die neuen Bestimmungen; die jeweils verantwortliche Person hat innert sechs Monaten nach Inkrafttreten dieser Verordnung ein entsprechendes Gesuch an das Departement Gesundheit zu richten.
+<sup>3</sup> Hinsichtlich der Anforderungen an den jeweiligen Betrieb gelten die neuen Bestimmungen; die jeweils verantwortliche Person hat innert sechs Monaten nach Inkrafttreten dieser Verordnung ein entsprechendes Gesuch an das Departement Gesundheit und Soziales zu richten. \*
 
 ###### Art. 22 Neu der Bewilligungspflicht unterstellte Berufe
 
-<sup>1</sup> Wer einen neu der Bewilligungspflicht unterstellten Beruf weiterhin ausüben will, hat innert einer Frist von sechs Monaten nach Inkrafttreten dieser Verordnung beim Departement Gesundheit um die Bewilligung nachzusuchen.
+<sup>1</sup> Wer einen neu der Bewilligungspflicht unterstellten Beruf weiterhin ausüben will, hat innert einer Frist von sechs Monaten nach Inkrafttreten dieser Verordnung beim Departement Gesundheit und Soziales um die Bewilligung nachzusuchen. \*
 
-<sup>2</sup> Das Departement Gesundheit kann die Bewilligung bei langjähriger und klagloser Berufsausübung auch dann erteilen, wenn die Ausbildung den Vorschriften dieser Verordnung nicht entspricht.
+<sup>2</sup> Das Departement Gesundheit und Soziales kann die Bewilligung bei langjähriger und klagloser Berufsausübung auch dann erteilen, wenn die Ausbildung den Vorschriften dieser Verordnung nicht entspricht. \*
 
 ###### Art. 23 Inkrafttreten
 
@@ -235,12 +235,64 @@ Lf. Nr. / Abl. 1062
 | Beschluss | Inkrafttreten | Element | Änderung | Lf. Nr. / Abl. |
 |---|---|---|---|---|
 | 11.12.2007 | 01.01.2008 | Erlass | Erstfassung | 1062 |
+| 11.05.2015 | 01.01.2016 | Art. 2 Abs. 1 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 2 Abs. 2 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 3 Abs. 2 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 4 Abs. 1 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 5 Abs. 2 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 6 Abs. 1 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 9 Abs. 2 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 11 Abs. 4 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 12 Abs. 3 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 15 Abs. 1 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 15 Abs. 2 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 15 Abs. 7 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 15 Abs. 8 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 17 Abs. 1 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 17 Abs. 3 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 17 Abs. 4 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 17 Abs. 5 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 17 Abs. 6 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 18 Abs. 1 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 18 Abs. 3 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 18 Abs. 4 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 19 Abs. 1 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 19 Abs. 3 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 21 Abs. 3 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 22 Abs. 1 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 22 Abs. 2 | geändert | 1287 / 2015, S. 588 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Lf. Nr. / Abl. |
 |---|---|---|---|---|
 | Erlass | 11.12.2007 | 01.01.2008 | Erstfassung | 1062 |
+| Art. 2 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 2 Abs. 2 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 3 Abs. 2 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 4 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 5 Abs. 2 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 6 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 9 Abs. 2 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 11 Abs. 4 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 12 Abs. 3 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 15 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 15 Abs. 2 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 15 Abs. 7 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 15 Abs. 8 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 17 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 17 Abs. 3 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 17 Abs. 4 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 17 Abs. 5 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 17 Abs. 6 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 18 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 18 Abs. 3 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 18 Abs. 4 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 19 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 19 Abs. 3 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 21 Abs. 3 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 22 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 22 Abs. 2 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
 
 [^1]: bGS 811.1
 [^2]: Vgl. Art. 35 Abs. 1 Gesundheitsgesetz
