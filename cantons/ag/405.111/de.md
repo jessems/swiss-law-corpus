@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "405.111"
 title: "Verordnung über die Schuldienste"
 lang: "de"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/3677/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/3678/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1092"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung
 über die Schuldienste *
-Vom 25. April 1988 (Stand 1. August 2013)
+Vom 25. April 1988 (Stand 1. Januar 2016)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die §§ 60a Abs. 2 und 3 sowie 61 Abs. 2 und 3 des Schulgesetzes vom
@@ -31,8 +31,8 @@ zuständigen Schulleitung.
 § 2*
 Dokumentations-und Aufbewahrungspflicht
 1
-Über die vereinbarten Zielsetzungen und den Verlauf der Beratungen werden Aufzeichnungen gemacht. Diese sind nach Abschluss der Beratungen während
-10 Jahren aufzubewahren und anschliessend zu vernichten.
+Über die vereinbarten Zielsetzungen und den Verlauf der Beratungen werden Aufzeichnungen gemacht. Diese sind nach Abschluss der Beratungen während 10 Jahren
+aufzubewahren und anschliessend zu vernichten.
 2
 Klientinnen und Klienten, bei Minderjährigen mit deren Einverständnis auch die
 Eltern, haben ein umfassendes Auskunfts- und Akteneinsichtsrecht.
@@ -115,10 +115,8 @@ Schwerpunkte und die finanziellen Ressourcen jährlich neu abgeschlossen.
 3
 Die Kündigungsmodalitäten werden im Rahmen- und im Leistungsvertrag vereinbart.
 § 14 * Kontrollverfahren
-Der Leistungserbringer erstattet dem Departement Bildung, Kultur und Sport mindestens einmal pro Jahr Bericht über die Einhaltung des Leistungsvertrags.
-
 1
-
+Der Leistungserbringer erstattet dem Departement Bildung, Kultur und Sport mindestens einmal pro Jahr Bericht über die Einhaltung des Leistungsvertrags.
 § 15 *
 
 Finanzierungsgrundsätze
@@ -128,24 +126,22 @@ Der Leistungserbringer führt eine Kosten- und Leistungsrechnung als Grundlage
 für die Berechnung, Überwachung und Abrechnung des Kantonsbeitrags im Rahmen
 des Leistungsvertrags sowie für die betriebswirtschaftliche Führung. *
 § 15a * b) Überschussverteilung
+1
 Weist der Saldo der Erfolgsrechnung am Ende des Budgetjahrs einen Überschuss
 aus, ist dieser der nächsten Periode anzurechnen. *
-1
-
 § 15b * c) Nachtragskredit *
 1
-Reicht der bewilligte Saldo des Globalbudgets zur Erbringung der im Leistungsvertrag umschriebenen Leistungen nicht aus, ist dessen Anpassung zu prüfen. Gegebenenfalls ist ein Nachtragskredit zu beantragen.. *
+Reicht der bewilligte Saldo des Globalbudgets zur Erbringung der im Leistungs vertrag umschriebenen Leistungen nicht aus, ist dessen Anpassung zu prüfen. Gegebenenfalls ist ein Nachtragskredit zu beantragen.. *
 2
 Ein Nachtragskredit ist grundsätzlich im darauf folgenden Budgetjahr zu kompensieren. *
 3
 Beim Vorliegen veränderter Voraussetzungen kann vom Grundsatz der Kompensation abgewichen werden.
 § 15c * d) Zusatzleistungen
+1
 Zusatzleistungen von grossem öffentlichen Interesse dürfen zu nicht kostendeckenden Preisen angeboten werden.
 2
 Diese bedürfen eines besonderen Leistungsvertrags, worin der Deckungsbeitrag
 festgelegt wird.
-1
-
 § 15d * e) Finanzaufsicht
 1
 Der Leistungserbringer muss über eine externe Kontrollstelle verfügen.
@@ -179,6 +175,7 @@ Als Schulärztin oder Schularzt kann beauftragt werden, wer praktiziert und übe
 eine aargauische Praxisbewilligung verfügt; über Ausnahmen befindet das Gesundheitsdepartement 1).
 § 21
 Aufgaben
+1
 Der Schularzt veranlasst die vorgeschriebenen und die durch die Umstände gebotenen Vorbeugungs- und Bekämpfungsmassnahmen gegen Krankheiten und Unfälle.
 2
 Er berät die Schulbehörden, die Schulleitungen, die Lehrkräfte und die Eltern in
@@ -188,7 +185,6 @@ In seiner schulärztlichen Tätigkeit arbeitet er mit den Hausärzten, den zust�
 Beratungsstellen sowie den übrigen Schuldiensten zusammen.
 4
 Das Departement Gesundheit und Soziales legt im Einvernehmen mit dem Departement Bildung, Kultur und Sport das Pflichtenheft fest. *
-1
 
 1)
 
@@ -210,34 +206,29 @@ Einschulungsuntersuchung im Kindergarten oder in der 1. Klasse,
 b)
 Entlassungsuntersuchung in der 8. oder 9. Klasse.
 2bis
-Die Schulärztin oder der Schularzt legt in Absprache mit der Schulleitung die
-Untersuchungstermine rechtzeitig fest. *
+Die Schulärztin oder der Schularzt legt in Absprache mit der Schulleitung die Untersuchungstermine rechtzeitig fest. *
 3
 Die Ergebnisse dieser Untersuchungen werden auf der jeweiligen ärztlichen Schülerkarte festgehalten.
 4
 Untersuchungen gemäss Absatz 2 können auf eigene Kosten auch bei einer privaten Ärztin oder bei einem privaten Arzt durchgeführt werden. Die Eltern sind von
-der Schulleitung über diese Möglichkeit mindestens zwei Monate vor dem schulärztlichen Untersuchungstermin schriftlich zuinformieren. Ist bis zu diesem Termin
-keine private Untersuchung erfolgt oder vereinbart, führt die Schulärztin oder der
+der Schulleitung über diese Möglichkeit mindestens zwei Monate vor dem schulärztlichen Untersuchungstermin schriftlich zuinformieren. Ist bis zu diesem Termin keine private Untersuchung erfolgt oder vereinbart, führt die Schulärztin oder der
 Schularzt die Untersuchung durch. *
 5
 Die private Ärztin oder der private Arzt teilt der Schulärztin oder dem Schularzt
 jede Untersuchung gemäss Absatz 2 unverzüglich schriftlich mit und bestätigt, sie
-nach den Vorgaben des Departements Gesundheit und Soziales durchgeführt zu
-haben. *
+nach den Vorgaben des Departements Gesundheit und Soziales durchgeführt zu haben. *
 § 23 * Umfang und Dauer
 1
 Umfang und Dauer der Untersuchungen sowie allfällige Nachuntersuchungen sind
 im Pflichtenheft geregelt.
 § 24 * Weitere Untersuchungen
-Das Departement Gesundheit und Soziales kann im Einvernehmen mit dem Departement Bildung, Kultur und Sport weitere Untersuchungen an den Schulen anordnen, wenn dies im Interesse der öffentlichen Gesundheitspflege liegt.
-
 1
-
+Das Departement Gesundheit und Soziales kann im Einvernehmen mit dem Departement Bildung, Kultur und Sport weitere Untersuchungen an den Schulen anordnen, wenn dies im Interesse der öffentlichen Gesundheitspflege liegt.
 § 25
 Einzeluntersuchung
+1
 Der Schularzt untersucht auch einzelne Schüler, die ihm von der Schulbehörde
 oder der Schulleitung im Einverständnis der Eltern zugewiesen werden.
-1
 
 5
 
@@ -267,18 +258,17 @@ Wenn im Rahmen der lehrplanmässigen Gesundheitsförderung bestimmte Unterrichts
 Für Veranstaltungen der Schule zu aktuellen gesundheitsrelevanten Themen kann
 die Schulleitung die Schulärztin oder den Schularzt oder andere Fachkräfte beiziehen.
 3
-Das Departement Bildung, Kultur und Sport kann in Zusammenarbeit mit dem
-Departement Gesundheit und Soziales Empfehlungen zur Gesundheitsförderung an
-den Schulen aufstellen und sorgt für die nötige Aus- und Weiterbildung in diesem
-Bereich.
+Das Departement Bildung, Kultur und Sport kann in Zusammenarbeit mit dem Departement Gesundheit und Soziales Empfehlungen zur Gesundheitsförderung an den
+Schulen aufstellen und sorgt für die nötige Aus- und Weiterbildung in diesem Bereich.
 § 30
 Schutzimpfungen
+1
 Alle Schutzimpfungen sind grundsätzlich freiwillig; ausgenommen sind solche zur
 Epidemienbekämpfung. Die Kontrolle des Impfzustandes der Schüler erfolgt im
 Rahmen der schulärztlichen Untersuchungen anhand der vorzulegenden Impfausweise.
 2
-Für jede Impfung ist die schriftliche Einwilligung des Inhabers der elterlichen Gewalt erforderlich.
-1
+Für jede Impfung ist die schriftliche Einwilligung des Inhabers der elterlichen
+Gewalt erforderlich.
 
 6
 
@@ -287,19 +277,19 @@ Für jede Impfung ist die schriftliche Einwilligung des Inhabers der elterlichen
 § 31 * Epidemien, Massnahmen
 1
 Der Schularzt veranlasst nach Rücksprache mit dem Amtsarzt die vorgeschriebenen Massnahmen gegen übertragbare Krankheiten gemäss Bundesgesetz über die
-Bekämpfung übertragbarer Krankheiten des Menschen (Epidemiengesetz) vom
-18. Dezember 1970 1).
+Bekämpfung übertragbarer Krankheiten des Menschen (Epidemiengesetz, EpG)
+vom 28. September 2012 1). *
 2
-Der Amtsarzt ist befugt, zur Epidemienbekämpfung an den Schulen prophylaktische Impfungen und Untersuchungen anzuordnen.
+…*
 § 32
 Tuberkulose
-Bei einer Erkrankung an offener Tuberkulose oder bei auffällig vielen SpontanTuberkulinkonvertoren sind alle Schüler einzelner Klassen oder ganzer Schulen und
-deren Lehrkräfte durch den Schularzt oder einen Spezialarzt zu untersuchen.
+1
+Bei einer Erkrankung an offener Tuberkulose oder bei auffällig vielen Spontan-Tuberkulinkonvertoren sind alle Schüler einzelner Klassen oder ganzer Schulen
+und deren Lehrkräfte durch den Schularzt oder einen Spezialarzt zu untersuchen.
 2
 Die Tuberkulinproben werden nach den Weisungen des kantonsärztlichen Dienstes
 vom Schularzt durchgeführt. Dieser entscheidet auf Grund der Testresultate über
 weitere Massnahmen.
-1
 
 2.2.6. Beratung
 § 33 * Umfang
@@ -308,9 +298,8 @@ Die Schulärztin oder der Schularzt steht Schulbehörden, Eltern, Lehrkräften s
 Schülerinnen und Schülern für die Beratung über angeordnete und empfohlene
 Massnahmen zur Verfügung.
 2
-Sie oder er steht den Schülerinnen und Schüler bei besonderen Situationen und
-Ereignissen (Drogenproblematik, vermutete Schwangerschaft, Misshandlung etc.)
-als Anlaufstelle zur Verfügung.
+Sie oder er steht den Schülerinnen und Schüler bei besonderen Situationen und Ereignissen (Drogenproblematik, vermutete Schwangerschaft, Misshandlung etc.) als
+Anlaufstelle zur Verfügung.
 3
 Sie oder er kann aus eigener Initiative im Einverständnis mit der Schulpflege aufklärende und beratende Massnahmen ergreifen.
 § 34
@@ -319,8 +308,8 @@ Privatärztliche Zeugnisse
 Die Schulbehörde kann dem Schularzt privatärztliche Zeugnisse und Dispensationsgesuche von Lehrkräften, Dienstpersonal und Schülern zur Stellungnahme unterbreiten.
 § 35
 Berufsgeheimnis
-Bezüglich Berufsgeheimnis und Meldepflicht gelten die einschlägigen Bestimmungen der eidgenössischen und der kantonalen Gesetzgebung.
 1
+Bezüglich Berufsgeheimnis und Meldepflicht gelten die einschlägigen Bestimmungen der eidgenössischen und der kantonalen Gesetzgebung.
 
 1)
 
@@ -339,18 +328,20 @@ SR 818.101
 Die Schulärztin oder der Schularzt führt über jede Schülerin und jeden Schüler eine
 Schülerkarte.
 2
-Die Schülerkarten und die Bestätigungen der privat durchgeführten Untersuchungen sind von der Schulärztin oder dem Schularzt aufzubewahren. Bei einem Wechsel der Schule sind diese nach Mitteilung der Schulleitung der Schulärztin oder dem
+Die Schülerkarten und die Bestätigungen der privat durchgeführten Untersuchungen sind von der Schulärztin oder dem Schularzt aufzubewahren. Bei einem Wechsel
+der Schule sind diese nach Mitteilung der Schulleitung der Schulärztin oder dem
 Schularzt der neuen Schule zu übergeben.
 3
-Nach Abschluss der Volksschule beziehungsweise der Ausbildung an Mittelschulen werden die Schülerkarten und Bestätigungen den Eltern und bei Volljährigkeit
-den Schülerinnen und Schülern ausgehändigt. *
+Nach Abschluss der Volksschule beziehungsweise der Ausbildung an Mittelschulen
+werden die Schülerkarten und Bestätigungen den Eltern und bei Volljährigkeit den
+Schülerinnen und Schülern ausgehändigt. *
 § 38 * Tätigkeitsberichte
-Jede Schulärztin und jeder Schularzt erstattet der Auftraggeberin oder dem Auftraggeber zuhanden des Departements Gesundheit und Soziales Bericht über die
+1
+Jede Schulärztin und jeder Schularzt erstattet der Auftraggeberin oder dem Auf traggeber zuhanden des Departements Gesundheit und Soziales Bericht über die
 Tätigkeit im vergangenen Schuljahr.
 2
 Das Departement legt die Vorgaben für die Berichterstattung fest und wertet die
 schulärztliche Tätigkeit aus.
-1
 
 2.2.8. Entschädigung
 § 39 * Ansätze
@@ -388,10 +379,10 @@ Erfüllung ihrer Aufgaben soweit notwendig beratend zur Verfügung.
 2.3.3. Fachkräfte für Schulzahnprophylaxe *
 § 43 * Einsetzung
 1
-Der Gemeinderat setzt auf Antrag der Schulpflege eine oder mehrere Fachkräfte
-für Schulzahnprophylaxe ein.
+Der Gemeinderat setzt auf Antrag der Schulpflege eine oder mehrere Fachkräfte für
+Schulzahnprophylaxe ein.
 2
-Einsetzbar ist, wer die von der Zahnärztegesellschaft des Kantons Aargau empfohlenen Ausbildungskurse erfolgreich abgeschlossen hat.
+Einsetzbar ist, wer die von der Zahnärztegesellschaft des Kantons Aargau empfoh lenen Ausbildungskurse erfolgreich abgeschlossen hat.
 § 44 *
 
 …
@@ -418,9 +409,7 @@ Die Schulzahnprophylaxe umfasst Instruktion der Zahnpflege sowie Informationen
 405.111
 2
 
-In der 1. und 2. Klasse der Primarschule stehen Instruktion und vorbeugende
-Massnahmen im Vordergrund. Ab der 3. Klasse wird vor allem über karies- und
-paradontal-prophylaktische Massnahmen informiert.
+In der 1. und 2. Klasse der Primarschule stehen Instruktion und vorbeugende Massnahmen im Vordergrund. Ab der 3. Klasse wird vor allem über karies- und paradontal-prophylaktische Massnahmen informiert.
 3
 In der Primarschule werden die Abteilungen in der Regel sechs Mal pro Schuljahr
 und in der Oberstufe mindestens zwei Mal pro Schuljahr von einer Fachkraft für
@@ -602,7 +591,6 @@ Beschluss
 24.03.2010
 24.03.2010
 24.03.2010
-24.03.2010
 
 12
 
@@ -668,7 +656,6 @@ Inkrafttreten
 01.08.2010
 01.08.2010
 01.08.2010
-01.08.2010
 
 Element
 § 16
@@ -732,7 +719,6 @@ Ingress
 § 22 Abs. 4
 § 22 Abs. 5
 § 23
-§ 24
 
 Änderung
 aufgehoben
@@ -795,7 +781,6 @@ geändert
 eingefügt
 eingefügt
 eingefügt
-totalrevidiert
 totalrevidiert
 
 AGS Fundstelle
@@ -860,10 +845,10 @@ AGS 2010 S. 83
 AGS 2010 S. 83
 AGS 2010 S. 83
 AGS 2010 S. 83
-AGS 2010 S. 83
 
 405.111
 Beschluss
+24.03.2010
 24.03.2010
 24.03.2010
 24.03.2010
@@ -891,8 +876,11 @@ Beschluss
 05.12.2012
 05.12.2012
 05.12.2012
+25.10.2015
+25.10.2015
 
 Inkrafttreten
+01.08.2010
 01.08.2010
 01.08.2010
 01.08.2010
@@ -920,8 +908,11 @@ Inkrafttreten
 01.08.2013
 01.08.2013
 01.08.2013
+01.01.2016
+01.01.2016
 
 Element
+§ 24
 Titel 2.2.3.
 § 27
 § 28
@@ -949,8 +940,11 @@ Titel 2.3.5.
 § 15b
 § 15b Abs. 1
 § 15b Abs. 2
+§ 31 Abs. 1
+§ 31 Abs. 2
 
 Änderung
+totalrevidiert
 aufgehoben
 aufgehoben
 aufgehoben
@@ -978,8 +972,11 @@ geändert
 Titel geändert
 geändert
 geändert
+geändert
+aufgehoben
 
 AGS Fundstelle
+AGS 2010 S. 83
 AGS 2010 S. 83
 AGS 2010 S. 83
 AGS 2010 S. 83
@@ -1007,6 +1004,8 @@ AGS 2013/1-17
 AGS 2013/1-17
 AGS 2013/1-17
 AGS 2013/1-17
+AGS 2015/6-20
+AGS 2015/6-20
 
 13
 
@@ -1062,6 +1061,8 @@ Titel 2.2.3.
 § 28
 § 29
 § 31
+§ 31 Abs. 1
+§ 31 Abs. 2
 § 33
 § 36
 § 36 Abs. 1
@@ -1073,9 +1074,6 @@ Titel 2.2.3.
 § 40
 Titel 2.3.2.
 § 41
-§ 42
-§ 42a
-Titel 2.3.3.
 
 14
 
@@ -1128,6 +1126,8 @@ Beschluss
 24.03.2010
 24.03.2010
 11.11.2009
+25.10.2015
+25.10.2015
 24.03.2010
 24.03.2010
 11.11.2009
@@ -1139,9 +1139,6 @@ Beschluss
 19.11.1997
 19.11.1997
 19.11.1997
-19.11.1997
-19.11.1997
-24.03.2010
 
 Inkrafttreten
 01.01.2006
@@ -1192,6 +1189,8 @@ Inkrafttreten
 01.08.2010
 01.08.2010
 01.01.2010
+01.01.2016
+01.01.2016
 01.08.2010
 01.08.2010
 01.01.2010
@@ -1203,9 +1202,6 @@ Inkrafttreten
 01.01.1998
 01.01.1998
 01.01.1998
-01.01.1998
-01.01.1998
-01.08.2010
 
 Änderung
 geändert
@@ -1256,6 +1252,8 @@ geändert
 aufgehoben
 totalrevidiert
 totalrevidiert
+geändert
+aufgehoben
 totalrevidiert
 aufgehoben
 geändert
@@ -1267,9 +1265,6 @@ totalrevidiert
 totalrevidiert
 aufgehoben
 aufgehoben
-aufgehoben
-eingefügt
-geändert
 
 AGS Fundstelle
 AGS 2005 S. 622
@@ -1320,6 +1315,8 @@ AGS 2009 S. 418
 AGS 2010 S. 83
 AGS 2010 S. 83
 AGS 2009 S. 418
+AGS 2015/6-20
+AGS 2015/6-20
 AGS 2010 S. 83
 AGS 2010 S. 83
 AGS 2009 S. 418
@@ -1331,12 +1328,12 @@ AGS 2010 S. 83
 AGS 1997 S. 387
 AGS 1997 S. 387
 AGS 1997 S. 387
-AGS 1997 S. 387
-AGS 1997 S. 387
-AGS 2010 S. 83
 
 405.111
 Element
+§ 42
+§ 42a
+Titel 2.3.3.
 § 43
 § 44
 § 45
@@ -1366,6 +1363,9 @@ Titel 2.3.5.
 § 60a
 
 Beschluss
+19.11.1997
+19.11.1997
+24.03.2010
 24.03.2010
 24.03.2010
 19.11.1997
@@ -1395,6 +1395,9 @@ Beschluss
 19.11.1997
 
 Inkrafttreten
+01.01.1998
+01.01.1998
+01.08.2010
 01.08.2010
 01.08.2010
 01.01.1998
@@ -1424,6 +1427,9 @@ Inkrafttreten
 01.01.1998
 
 Änderung
+aufgehoben
+eingefügt
+geändert
 totalrevidiert
 aufgehoben
 Titel geändert
@@ -1453,6 +1459,9 @@ aufgehoben
 eingefügt
 
 AGS Fundstelle
+AGS 1997 S. 387
+AGS 1997 S. 387
+AGS 2010 S. 83
 AGS 2010 S. 83
 AGS 2010 S. 83
 AGS 1997 S. 387
