@@ -3,15 +3,15 @@ jurisdiction: "GL"
 number: "III F/1/1"
 title: "Kantonale Ordnungsbussenverordnung"
 lang: "de"
-version: "2015-01-28"
-source: "https://www.lexfind.ch/tolv/38971/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/38972/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7642"
 format: "pdf"
 ---
 
 III F/1/1
 Kantonale Ordnungsbussenverordnung
-Vom 17. September 2013 (Stand 28. Januar 2015)
+Vom 17. September 2013 (Stand 1. Januar 2016)
 
 Der Regierungsrat,
 gestützt auf Artikel 28 des Einführungsgesetzes zur Schweizerischen Strafprozessordnung und zur Schweizerischen Jugendstrafprozessordnung (EG
@@ -520,8 +520,7 @@ den Vollzug zur Fischereigesetzgebung)
 100.–
 10. * Unterschreitung des festgelegten Schonmasses bis 2 cm (Art. 17
 Abs. 1 Verordnung über den Vollzug zur Fischereigesetzgebung) 100.–
-11. * Nichtmitführen, unkorrektes oder verspätetes Ausfüllen bzw. Rückgabe der Fischfangstatistik (Art. 19 Abs. 1, 4, 5 und 6 Verordnung über
-den Vollzug zur Fischereigesetzgebung)
+11. * Nichtmitführen, unkorrektes oder verspätetes Ausfüllen der Fischfangstatistik (Art. 19 Abs. 1, 4 und 5 Verordnung über den Vollzug zur Fischereigesetzgebung)
 50.–
 12. * Verwendung unerlaubter Köder, Verwendung lebender Köderfische
 und Anfütterung der Fische (Art. 10 Abs. 1 bis 3 Verordnung über den
@@ -620,6 +619,16 @@ eingefügt
 
 SBE 2015 01
 
+22.12.2015
+
+01.01.2016
+
+Art. 16 Abs. 1, 11.
+
+geändert
+
+SBE 2015 59
+
 9
 
 III F/1/1
@@ -694,6 +703,16 @@ Art. 16 Abs. 1, 11.
 geändert
 
 SBE 2015 01
+
+Art. 16 Abs. 1, 11.
+
+22.12.2015
+
+01.01.2016
+
+geändert
+
+SBE 2015 59
 
 Art. 16 Abs. 1, 12.
 
