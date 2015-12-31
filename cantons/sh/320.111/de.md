@@ -3,171 +3,134 @@ jurisdiction: "SH"
 number: "320.111"
 title: "Verordnung des Obergerichts über die Archivierung der Justizakten"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/73569/de"
+version: "2016-01-01"
+source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/320.111/versions/1471/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14558"
-format: "pdf"
+format: "lexwork"
 ---
 
 320.111
 
-Verordnung
-des Obergerichts über die Archivierung der
-4)
-Justizakten
-vom 26. August 1988
+Verordnung des Obergerichts über die Archivierung der Justizakten \*
+
+Vom 26.08.1988 (Stand 01.01.2016)
 
 Das Obergericht des Kantons Schaffhausen,
-1) 4)
 
-gestützt auf Art. 66 des Justizgesetzes ,
-verordnet:
+gestützt auf Art. 66 des Justizgesetzes[^1], \*
 
-I. Aufbewahrung
-4)
+beschliesst:
 
-§1
-1
-Die Akten der Schlichtungsverfahren werden wie folgt archiviert: Zuständigkeit
-a) Akten der Friedensrichterämter in den vom Kreishauptort zur und Aufbewahrungsort
-Verfügung gestellten Archivräumen;
-b) Akten der Schlichtungsstelle für Mietsachen und der Schlichtungsstelle bei Diskriminierungen im Erwerbsleben im Archiv
-des Kantonsgerichts.
-2 Die Akten der Gerichtsverfahren werden wie folgt archiviert:
-a) Akten der kantonsgerichtlichen Verfahren im Archiv des Kantonsgerichts;
-b) Akten der strafprozessualen Berufungsverfahren zusammen
-mit den entsprechenden kantonsgerichtlichen Akten im Archiv
-7)
-des Kantonsgerichts;
-c) Akten der weiteren obergerichtlichen Verfahren im Archiv des
-Obergerichts.
-3 Für die Archivierung der Akten der übrigen Justizbehörden sind
-diese selber besorgt. Das Obergericht erteilt nötigenfalls die erforderlichen Weisungen; es kann die Akten bei sich oder an einem
-andern zentralen Ort archivieren.
+# 1 Aufbewahrung
 
-Amtsblatt 1988, S. 926; Rechtsbuch 1964, Nr. 373c.
-Schaffhauser Rechtsbuch 1997
+###### § 1 \* Zuständigkeit und Aufbewahrungsort
 
-1/2013
+<sup>1</sup> Die Akten der Schlichtungsverfahren werden wie folgt archiviert:
 
-1
+- a) Akten der Friedensrichterämter in den vom Kreishauptort zur Verfügung gestellten Archivräumen
+- b) Akten der Schlichtungsstelle für Mietsachen und der Schlichtungsstelle bei Diskriminierungen im Erwerbsleben im Archiv des Kantonsgerichts
 
-320.111
+<sup>2</sup> Die Akten der Gerichtsverfahren werden wie folgt archiviert:
 
-V des Obergerichts über die Archivierung der Justizakten
+- a) Akten der kantonsgerichtlichen Verfahren im Archiv des Kantonsgerichts
+- b) \* Akten der strafprozessualen Berufungsverfahren zusammen mit den entsprechenden kantonsgerichtlichen Akten im Archiv des Kantonsgerichts
+- c) Akten der weiteren obergerichtlichen Verfahren im Archiv des Obergerichts
 
-4
-Schiedsgerichte mit Sitz im Kanton Schaffhausen können ihre Akten dem Obergericht zur Aufbewahrung übergeben.
+<sup>3</sup> Für die Archivierung der Akten der übrigen Justizbehörden sind diese selber besorgt. Das Obergericht erteilt nötigenfalls die erforderlichen Weisungen; es kann die Akten bei sich oder an einem andern zentralen Ort archivieren.
 
-4)
+<sup>4</sup> Schiedsgerichte mit Sitz im Kanton Schaffhausen können ihre Akten dem Obergericht zur Aufbewahrung übergeben.
 
-Aufbewahrungsdauer,
-Weitergabe und
-Vernichtung 4)
+###### § 2 \* Aufbewahrungsdauer, Weitergabe und Vernichtung
 
-§2
-1
-Die Akten können dem Staatsarchiv zur weiteren Aufbewahrung
-angeboten werden:
-a) Strafakten nach Eintritt der Verfolgungs- und Vollstreckungsverjährung im zugrundeliegenden Fall;
-b) die übrigen Akten zehn Jahre nach rechtskräftigem Abschluss
-des zugrundeliegenden Verfahrens.
-2 Lehnt das Staatsarchiv die Übernahme der Akten ab, so beschliessen das Kantonsgericht bzw. das Obergericht über deren
-weitere Aufbewahrung oder Vernichtung. Die Hauptakten familienund erbrechtlicher Verfahren sind auf jeden Fall bis mindestens 20
-Jahre nach rechtskräftigem Abschluss aufzubewahren.
-3 Technische Aufzeichnungen und Handnotizen, die als Hilfsmittel
-zur Erstellung des Protokolls gedient haben und nicht in die Akten
-aufzunehmen sind, können nach rechtskräftigem Abschluss des
-Verfahrens gelöscht bzw. vernichtet werden.
+<sup>1</sup> Die Akten können dem Staatsarchiv zur weiteren Aufbewahrung angeboten werden:
 
-II. Grundsätze der Archivierung
+- a) Strafakten nach Eintritt der Verfolgungs- und Vollstreckungsverjährung im zugrundeliegenden Fall
+- b) die übrigen Akten zehn Jahre nach rechtskräftigem Abschluss des zugrundeliegenden Verfahrens
 
-Aufbewahrung
+<sup>2</sup> Lehnt das Staatsarchiv die Übernahme der Akten ab, so beschliessen das Kantonsgericht bzw. das Obergericht über deren weitere Aufbewahrung oder Vernichtung. Die Hauptakten familien- und erbrechtlicher Verfahren sind auf jeden Fall bis mindestens 20 Jahre nach rechtskräftigem Abschluss aufzubewahren.
 
-Ordnung
+<sup>3</sup> Technische Aufzeichnungen und Handnotizen, die als Hilfsmittel zur Erstellung des Protokolls gedient haben und nicht in die Akten aufzunehmen sind, können nach rechtskräftigem Abschluss des Verfahrens gelöscht bzw. vernichtet werden.
 
-§ 3
-Die Akten werden in verschliessbaren Räumen aufbewahrt und
-sind vor schädlichen Einwirkungen zu schützen.
-§ 4
-1 Die Akten werden nach Gerichtsstelle, Verfahrensart und Erledigungsdatum geordnet.
-2 Akten, die von dauernder Bedeutung sein können, sind bei ihrer
-Einreihung besonders zu kennzeichnen.
+# 2 Grundsätze der Archivierung
 
-III. Akteneinsicht und Aktenherausgabe
+###### § 3 Aufbewahrung
 
-Grundsatz
+<sup>1</sup> Die Akten werden in verschliessbaren Räumen aufbewahrt und sind vor schädlichen Einwirkungen zu schützen.
 
-2
+###### § 4 Ordnung
 
-§ 5
-Gesuchen um Akteneinsicht und Aktenherausgabe darf nur stattgegeben werden, wenn der Gesuchsteller ein Interesse daran
-2)
-glaubhaft macht (Art. 144 EG ZGB ).
+<sup>1</sup> Die Akten werden nach Gerichtsstelle, Verfahrensart und Erledigungsdatum geordnet.
 
-Schaffhauser Rechtsbuch 1997
+<sup>2</sup> Akten, die von dauernder Bedeutung sein können, sind bei ihrer Einreihung besonders zu kennzeichnen.
 
-V des Obergerichts über die Archivierung der Justizakten
+# 3 Akteneinsicht und Aktenherausgabe
 
-320.111
+###### § 5 \* Grundsatz
 
-§ 6
-Gesuche um Akteneinsicht und Aktenherausgabe sind an die für Zuständigkeit
-die Archivierung zuständige Instanz zu richten.
-§ 7
-1 Akten dürfen grundsätzlich nur an Gerichte und Amtsstellen in Aktender Schweiz, zur gewerbsmässigen Parteivertretung berechtigte herausgabe
-Anwältinnen oder Anwälte mit Geschäftsadresse in der Schweiz
-sowie vom Gericht bestellte Sachverständige oder Beauftragte he4)
-rausgegeben werden. Den übrigen Berechtigten ist nur Einsicht
-in die Akten zu gewähren.
-2 Über den Aus- und Eingang der Akten ist eine schriftliche Kontrolle zu führen.
-3 Der Entlehner hat einen Empfangsschein zu unterzeichnen.
-§ 8
-1 Die Einsicht in die Akten ist so zu gewähren, dass ein Missbrauch Akteneinsicht
-bestmöglich verhindert werden kann.
-2 Einsichtsberechtigten ist Gelegenheit zu geben, Aktenstücke auf
-eigene Kosten zu kopieren oder kopieren zu lassen.
-3
-Werden Kopien von Amtspersonen hergestellt, so hat der Einsichtsberechtigte nebst den eigentlichen Kopierkosten auch den
-Arbeitsaufwand zu vergüten.
-4 Die Gebühren für die Akteneinsicht richten sich sinngemäss nach
-den Bestimmungen der Verwaltungsgebührenverordnung vom 16.
-5) 6)
-Oktober 1973 .
+<sup>1</sup> Gesuchen um Akteneinsicht wird nur stattgegeben, wenn der Gesuchsteller ein besonderes, schutzwürdiges Einsichtsinteresse daran glaubhaft macht.
 
-IV. Schlussbestimmungen
-§ 9
-1 Diese Verordnung tritt am 1. September 1988 in Kraft.
-Inkrafttreten
-2 Sie ist im Amtsblatt zu veröffentlichen 3) und in die kantonale Gesetzessammlung aufzunehmen.
+<sup>2</sup> Vorbehalten bleiben Art. 8a und 8b des Organisationsgesetzes sowie das allgemeine Einsichtsrecht in die anonymisierte und zum Schutz berechtigter Geheimhaltungsinteressen allenfalls gekürzte Fassung ergangener verfahrensabschliessender Gerichtsentscheide.
 
-Schaffhauser Rechtsbuch 1997
+###### § 6 Zuständigkeit
 
-1/2013
+<sup>1</sup> Gesuche um Akteneinsicht und Aktenherausgabe sind an die für die Archivierung zuständige Instanz zu richten.
 
-3
+###### § 7 Aktenherausgabe
 
-320.111
+<sup>1</sup> Akten dürfen grundsätzlich nur an Gerichte und Amtsstellen in der Schweiz, zur gewerbsmässigen Parteivertretung berechtigte Anwältinnen oder Anwälte mit Geschäftsadresse in der Schweiz sowie vom Gericht bestellte Sachverständige oder Beauftragte herausgegeben werden. Den übrigen Berechtigten ist nur Einsicht in die Akten zu gewähren. \*
 
-V des Obergerichts über die Archivierung der Justizakten
+<sup>2</sup> Über den Aus- und Eingang der Akten ist eine schriftliche Kontrolle zu führen.
 
-Fussnoten:
-1)
-2)
-3)
-4)
+<sup>3</sup> Der Entlehner hat einen Empfangsschein zu unterzeichnen.
 
-SHR 173.200.
-SHR 210.100.
-Amtsblatt 1988, S. 926.
-Fassung gemäss V des Obergerichtes vom 10. Dezember 2010, in
-Kraft getreten am 1. Januar 2011 (Amtsblatt 2010, S. 1941).
-5) SHR 172.201.
-6) Eingefügt durch V des Obergerichtes vom 10. Dezember 2010, in
-Kraft getreten am 1. Januar 2011 (Amtsblatt 2010, S. 1941).
-7) Fassung gemäss V des Obergerichtes vom 14. Dezember 2012, in
-Kraft getreten am 1. Januar 2013 (Amtsblatt 2012, S. 1949).
+###### § 8 Akteneinsicht
 
-4
+<sup>1</sup> Die Einsicht in die Akten ist so zu gewähren, dass ein Missbrauch bestmöglich verhindert werden kann.
 
-Schaffhauser Rechtsbuch 1997
+<sup>2</sup> Einsichtsberechtigten ist Gelegenheit zu geben, Aktenstücke auf eigene Kosten zu kopieren oder kopieren zu lassen.
+
+<sup>3</sup> Werden Kopien von Amtspersonen hergestellt, so hat der Einsichtsberechtigte nebst den eigentlichen Kopierkosten auch den Arbeitsaufwand zu vergüten.
+
+<sup>4</sup> Die Gebühren für die Akteneinsicht richten sich sinngemäss nach den Bestimmungen der Verwaltungsgebührenverordnung vom 16. Oktober 1973[^2]. \*
+
+# 4 Schlussbestimmungen
+
+###### § 9 Inkrafttreten
+
+<sup>1</sup> Diese Verordnung tritt am 1. September 1988 in Kraft.
+
+<sup>2</sup> Sie ist im Amtsblatt zu veröffentlichen[^3] und in die kantonale Gesetzessammlung aufzunehmen.
+
+Abl. 1988, S. 926
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 26.08.1988 | 01.09.1988 | Erlass | Erstfassung | Abl. 1988, S. 926 |
+| 10.12.2010 | 01.01.2011 | Erlasstitel | geändert | Abl. 2010, S. 1941 |
+| 10.12.2010 | 01.01.2011 | Ingress | geändert | Abl. 2010, S. 1941 |
+| 10.12.2010 | 01.01.2011 | § 1 | totalrevidiert | Abl. 2010, S. 1941 |
+| 10.12.2010 | 01.01.2011 | § 2 | totalrevidiert | Abl. 2010, S. 1941 |
+| 10.12.2010 | 01.01.2011 | § 7 Abs. 1 | geändert | Abl. 2010, S. 1941 |
+| 10.12.2010 | 01.01.2011 | § 8 Abs. 4 | eingefügt | Abl. 2010, S. 1941 |
+| 14.12.2012 | 01.01.2013 | § 1 Abs. 2, b) | geändert | Abl. 2012, S. 1949 |
+| 18.12.2015 | 01.01.2016 | § 5 | totalrevidiert | Abl. 2015, S. 2016 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 26.08.1988 | 01.09.1988 | Erstfassung | Abl. 1988, S. 926 |
+| Erlasstitel | 10.12.2010 | 01.01.2011 | geändert | Abl. 2010, S. 1941 |
+| Ingress | 10.12.2010 | 01.01.2011 | geändert | Abl. 2010, S. 1941 |
+| § 1 | 10.12.2010 | 01.01.2011 | totalrevidiert | Abl. 2010, S. 1941 |
+| § 1 Abs. 2, b) | 14.12.2012 | 01.01.2013 | geändert | Abl. 2012, S. 1949 |
+| § 2 | 10.12.2010 | 01.01.2011 | totalrevidiert | Abl. 2010, S. 1941 |
+| § 5 | 18.12.2015 | 01.01.2016 | totalrevidiert | Abl. 2015, S. 2016 |
+| § 7 Abs. 1 | 10.12.2010 | 01.01.2011 | geändert | Abl. 2010, S. 1941 |
+| § 8 Abs. 4 | 10.12.2010 | 01.01.2011 | eingefügt | Abl. 2010, S. 1941 |
+
+[^1]: SHR 173.200.
+[^2]: SHR 172.201.
+[^3]: Amtsblatt 1988, S. 926.
