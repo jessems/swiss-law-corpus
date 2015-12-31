@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/468"
 title: "Verordnung vom 18. Mai 2005 über das Inverkehrbringen von und den Umgang mit Biozidprodukten (Biozidprodukteverordnung, VBP)"
 short: "VBP"
 lang: "de"
-version: "2015-11-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/468/20151117/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-468-20151117-de-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/468/20160101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-468-20160101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ mit Biozidprodukten
 813.12
 
 (Biozidprodukteverordnung, VBP)
-vom 18. Mai 2005 (Stand am 17. November 2015)
+vom 18. Mai 2005 (Stand am 1. Januar 2016)
 
 Der Schweizerische Bundesrat,
 gestützt auf das Chemikaliengesetz vom 15. Dezember 20001 (ChemG),
@@ -2353,8 +2353,7 @@ Buchstabe a Ziffer 1 ChemV105 zu verwendenden Daten.106
 
 Siehe Fussnote zu Art. 7 Abs. 1 Bst. b.
 Richtlinie 98/8/EG des Europäischen Parlamentes und des Rates vom 16. Febr. 1998 über
-das Inverkehrbringen von Biozid-Produkten, ABl. L 123 vom 24.4.1998, S. 1; zuletzt
-geändert durch Richtlinie 2013/44/EU, ABl. L 204 vom 31.7.2013, S. 49.
+das Inverkehrbringen von Biozid-Produkten, ABl. L 123 vom 24.4.1998, S. 1; zuletzt geändert durch Richtlinie 2013/44/EU, ABl. L 204 vom 31.7.2013, S. 49.
 Fassung gemäss Ziff. I der V vom 5. Juni 2015, in Kraft seit 1. Juli 2015
 (AS 2015 1985).
 Fassung gemäss Ziff. I der V vom 20. Juni 2014, in Kraft seit 15. Juli 2014
@@ -10501,14 +10500,10 @@ Microorganisme
 
 Microorganismes selon l’art. 2, al. 2, let. d
 
-Lettre d’accès
-
-Lettre d’accès selon l’art. 2, al. 2, let. e
-
 230
 
 Fassung gemäss Ziff. II Abs. 1 der V vom 20. Juni 2014 (AS 2014 2073). Bereinigt
-gemäss Ziff. II der V vom 5. Juni 2015, in Kraft seit 1. Juli 2015 (AS 2015 1985).
+gemäss Ziff. II der V vom 5. Juni 2015 (AS 2015 1985) und Anhang 6 Ziff. 4 der Abfallverordnung vom 4. Dez. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5699).
 231 Siehe Fussnote zu Art. 1b Abs. 3.
 
 157
@@ -10520,6 +10515,10 @@ Chemikalien
 Ausdruck in den EU-Rechtsakten
 
 Ausdruck in dieser Verordnung
+
+Lettre d’accès
+
+Lettre d’accès selon l’art. 2, al. 2, let. e
 
 Autorité compétente réceptrice
 ou d’évaluation
@@ -10595,9 +10594,10 @@ Arbeitnehmerschutzgesetzgebung
 
 Richtlinie 2008/98/EG
 
-Technische Verordnung vom 10. Dezember 1990232 über Abfälle; Verordnung
-vom 22. Juni 2005233 über den Verkehr
-mit Abfällen
+Abfallverordnung vom
+4. Dezember 2015232; Verordnung vom
+22. Juni 2005233 über den Verkehr mit
+Abfällen
 
 232
 233

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/468"
 title: "Ordonnance du 18 mai 2005 concernant la mise sur le marché et l'utilisation des produits biocides (Ordonnance sur les produits biocides, OPBio)"
 short: "OPBio"
 lang: "fr"
-version: "2015-11-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/468/20151117/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-468-20151117-fr-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/468/20160101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-468-20160101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ des produits biocides
 813.12
 
 (Ordonnance sur les produits biocides, OPBio)
-du 18 mai 2005 (Etat le 17 novembre 2015)
+du 18 mai 2005 (Etat le 1er janvier 2016)
 
 Le Conseil fédéral suisse,
 vu la loi du 15 décembre 2000 sur les produits chimiques (LChim)1,
@@ -10519,14 +10519,11 @@ Microorganisme
 
 Microorganismes selon l’art. 2, al. 2, let. d
 
-Lettre d’accès
-
-Lettre d’accès selon l’art. 2, al. 2, let. e
-
 235
 
 Nouvelle teneur selon le ch. II al. 1 de l’O du 20 juin 2014 (RO 2014 2073). Mise à jour
-selon le ch. II de l’O du 5 juin 2015, en vigueur depuis le 1er juil. 2015 (RO 2015 1985).
+selon le ch. II de l’O du 5 juin 2015 (RO 2015 1985) et le ch. 4 de l’annexe 6 de l’O du
+4 déc. 2015 sur les déchets, en vigueur depuis le 1er janv. 2016 (RO 2015 5699).
 236 Cf. note de bas de page relative à l’art. 1b, al. 3.
 
 153
@@ -10538,6 +10535,10 @@ Produits chimiques
 Expression dans la législation européenne
 
 Expression dans cette ordonnance
+
+Lettre d’accès
+
+Lettre d’accès selon l’art. 2, al. 2, let. e
 
 Autorité compétente réceptrice ou
 d’évaluation
@@ -10613,10 +10614,9 @@ Législation sur la protection des travailleurs
 
 Directive 2008/98/CE
 
-Ordonnance du 10 décembre 1990 sur le
-traitement des déchets237 et ordonnance
-du 22 juin 2005 sur les mouvements de
-déchets238
+Ordonnance du 4 décembre 2015 sur les
+déchets237 et ordonnance du 22 juin 2005
+sur les mouvements de déchets238
 
 237
 238
