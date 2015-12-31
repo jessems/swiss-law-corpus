@@ -5,15 +5,18 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/186"
 title: "Loi fédérale du 22 décembre 1999 sur l'unité monétaire et les moyens de paiement (LUMMP)"
 short: "LUMMP"
 lang: "fr"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/186/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-186-20070101-fr-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/186/20160101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-186-20160101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
-941.10
 Loi fédérale
 sur l’unité monétaire et les moyens de paiement
-du 22 décembre 1999 (Etat le 1er janvier 2007)
+
+941.10
+
+(LUMMP)
+du 22 décembre 1999 (Etat le 1er janvier 2016)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 99, 122, al. 1 et 123, al. 1, de la Constitution1,
@@ -72,7 +75,7 @@ FF 1999 6536
 
 941.10
 
-Commerce
+Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
 
 Section 2
 
@@ -96,14 +99,38 @@ leurs caractéristiques. Il fixe leur valeur nominale en accord avec la Banque n
 
 les caisses publiques de la Confédération ainsi que le retrait des pièces détériorées,
 usées ou fausses.
+Art. 4a3
+
+Prestations commerciales
+
+1 L’institut de la monnaie fédérale peut fournir des prestations commerciales à des
+
+tiers pour autant que ces prestations remplissent les conditions suivantes:
+a.
+
+elles sont liées étroitement à ses tâches principales;
+
+b.
+
+elles n’entravent pas l’exécution de ses tâches principales;
+
+c.
+
+elles n’exigent pas d’importantes ressources matérielles et humaines supplémentaires.
+
+2 Les prestations commerciales sont fournies à des prix permettant au moins de
+
+couvrir les coûts calculés sur la base d’une comptabilité analytique. Le département
+compétent peut autoriser des dérogations pour certaines prestations à condition
+qu’elles n’entrent pas en concurrence avec le secteur privé.
 Art. 5
 
 Circulation des pièces de monnaie
 
-1 La Banque nationale met en circulation les pièces de monnaie courantes nécessai-
+1 La Banque nationale met en circulation les pièces de monnaie courantes néces-
 
-res et reprend, sans limitation de la somme et contre remboursement de leur valeur
-nominale, les pièces qui excèdent les besoins.
+saires et reprend, sans limitation de la somme et contre remboursement de leur
+valeur nominale, les pièces qui excèdent les besoins.
 2 Elle peut, pour assurer l’approvisionnement en numéraire, édicter des dispositions
 
 sur la manière dont les livraisons et retraits de pièces doivent être opérés, ainsi que
@@ -112,7 +139,20 @@ sur le lieu, le jour et l’heure de ces opérations.
 
 dédommagement n’est accordé pour les espèces métalliques détruites,
 perdues ou fausses.
+
+3
+
+2
+
+Introduit par le ch. 5 de l’annexe à la LF du 19 juin 2015 (Optimisation du nouveau
+modèle comptable de la Confédération), en vigueur depuis le 1er janv. 2016
+(RO 2015 4009; FF 2014 9127).
+
+Unité monétaire et moyens de paiement. LF
+
 Art. 6
+
+941.10
 
 Monnaies commémoratives et monnaies de thésaurisation
 
@@ -121,16 +161,9 @@ Monnaies commémoratives et monnaies de thésaurisation
 culière ainsi que des monnaies commémoratives et des monnaies de thésaurisation
 destinées à répondre aux besoins des numismates et des investisseurs. Ces pièces
 peuvent être mises sur le marché à un prix supérieur à leur valeur nominale.
-2 Le département responsable3 fixe la valeur nominale des monnaies commémoratives et des monnaies de thésaurisation, choisit leur effigie et détermine leurs caractéristiques. Il décide des monnaies commémoratives et des monnaies de thésaurisation
-à frapper, à mettre en circulation et à mettre hors cours.
+2 Le département responsable4 fixe la valeur nominale des monnaies commémora-
 
-3
-
-2
-
-Actuellement le Département fédéral des finances.
-
-Unité monétaire et moyens de paiement - LF
+tives et des monnaies de thésaurisation, choisit leur effigie et détermine leurs caractéristiques. Il décide des monnaies commémoratives et des monnaies de thésaurisation à frapper, à mettre en circulation et à mettre hors cours.
 
 Section 3
 
@@ -139,8 +172,6 @@ Régime des billets de banque
 Art. 7
 
 Emission des billets de banque
-
-941.10
 
 1 La Banque nationale émet des billets de banque selon les nécessités du trafic des
 
@@ -177,23 +208,28 @@ publication du rappel.
 3 La Banque nationale est tenue, pendant 20 ans à compter de la première publica-
 
 tion du rappel, d’échanger à leur valeur nominale les billets rappelés.
-4 La contre-valeur des billets qui n’ont pas été présentés pour être échangés pendant
 
-ce délai est versée au Fonds suisse de secours pour dommages non assurables causés
-par des forces naturelles.
+4
+
+Actuellement: Département fédéral des finances.
 
 3
 
 941.10
 
-Section 4
+Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
 
-Commerce
+4 La contre-valeur des billets qui n’ont pas été présentés pour être échangés pendant
+
+ce délai est versée au Fonds suisse de secours pour dommages non assurables causés
+par des forces naturelles.
+
+Section 4
 
 Avoirs à vue auprès de la Banque nationale suisse
 
 Art. 10
-La Banque nationale fixe, en se fondant sur la loi du 23 décembre 19534 qui la régit,
+La Banque nationale fixe, en se fondant sur la loi du 23 décembre 19535 qui la régit,
 les conditions auxquelles les agents du trafic des paiements peuvent détenir auprès
 d’elle des avoirs à vue libellés en francs suisses.
 
@@ -206,7 +242,7 @@ Art. 11
 
 émet ou met en circulation des espèces métalliques ou des billets de banque en
 francs suisses, est punie d’une peine privative de liberté de trois ans au plus ou d’une
-peine pécuniaire.5
+peine pécuniaire.6
 2 Les infractions sont soumises à la juridiction fédérale.
 
 Section 6
@@ -217,73 +253,37 @@ Art. 12
 1 La présente loi est sujette au référendum facultatif.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1er mai 20006
-
-4
+Date de l’entrée en vigueur: 1er mai 20007
 
 5
+
 6
+7
 
 4
 
 [RO 1954 613, 1979 983 1376, 1993 399, 1997 2252, 1998 2847 annexe ch. 7,
 2000 1144 annexe ch. 4, 2004 297 ch. I 6. RO 2004 1985 annexe ch. I 2]. Voir actuellement la loi du 3 oct. 2003 (RS 951.11).
 Nouvelle teneur selon l’art. 333 du code pénal (RS 311.0), dans la teneur de la LF du
-13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459).
-ACF du 12 avril 2000 (RO 2000 1147).
+13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787).
+ACF du 12 avr. 2000.
+
+Unité monétaire et moyens de paiement. LF
 
 941.10
-
-Unité monétaire et moyens de paiement - LF
-
 Annexe
 
 Abrogation et modification du droit en vigueur
-1. La loi fédérale du 18 décembre 1970 sur la monnaie7 est abrogée
-2. Le code des obligations8 est modifié comme suit:
-Art. 84
-...
+...8
 
-3. Le code pénal suisse9 est modifié comme suit:
-Préambule
-...
-Art. 243
-...
-Art. 244, al. 1
-...
-Art. 249
-...
-Art. 327
-Abrogés
-
-7
 8
-9
 
-[RO 1971 360, 1997 2755]
-RS 220. La modification mentionnée ci-dessous est insérée dans ledit code.
-RS 311.0. Les modifications mentionnées ci-dessous sont insérées dans ledit code.
+Les mod. peuvent être consultées au RO 2000 1144.
 
 5
 
 941.10
 
-4. La loi du 23 décembre 1953 sur la Banque nationale10
-est modifiée comme suit:
-Préambule
-...
-Chapitre III (art. 17 à 24)
-Abrogé
-Art. 63, ch. 2, let. d à f
-Abrogées
-Art. 64 et 65
-Abrogés
-
-10
-
 6
 
-[RO 1954 613, 1979 983 1376, 1993 399, 1997 2252, 1998 2847 annexe ch. 7,
-2000 1144 annexe ch. 4. RO 2004 1985 annexe ch. I 2]
-
-Commerce
+Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
