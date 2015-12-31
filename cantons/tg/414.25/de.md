@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "414.25"
 title: "Reglement über den Studiengang Sekundarstufe II der Pädagogischen Hochschule Thurgau"
 lang: "de"
-version: "2010-11-13"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/414.25/versions/782/show_as_json"
+version: "2016-01-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/414.25/versions/1195/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32130"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Reglement über den Studiengang Sekundarstufe II der Pädagogischen Hochschule Thurgau
 
-vom 27.02.2009 (Stand 13.11.2010)
+vom 27.02.2009 (Stand 01.01.2016)
 
 # 1. Allgemeine Bestimmungen
 
@@ -31,17 +31,17 @@ vom 27.02.2009 (Stand 13.11.2010)
 
 <sup>3</sup> Das Fachstudium hat den fachspezifischen Erfordernissen hinsichtlich der Umsetzung an Maturitätsschulen zu genügen.
 
-<sup>4</sup> Einzelheiten, insbesondere das Verfahren zur Anerkennung fachwissenschaftlicher Studienleistungen, sind in entsprechenden Richtlinien der Schulleitung zu regeln.
+<sup>4</sup> Einzelheiten, insbesondere das Verfahren zur Anerkennung fachwissenschaftlicher Studienleistungen, sind in entsprechenden Richtlinien der Hochschulleitung zu regeln. \*
 
 ###### § 3 Fachwissenschaftlicher Abschluss
 
-<sup>1</sup> Vor der Diplomierung muss das Fachstudium abgeschlossen sein.
+<sup>1</sup> Vor der Diplomierung muss das Fachstudium auf Masterstufe abgeschlossen sein. \*
 
-<sup>2</sup> Wird das Lehrdiplom in genau einem Fach erworben, muss das betreffende Fach im Fachstudium als Hauptfach bzw. Master abgeschlossen worden sein.
+<sup>2</sup> Der Erwerb des Lehrdiploms in genau einem Fach setzt eine fachwissenschaftliche Ausbildung im betreffenden Fach im Umfang von mindestens 120 ECTS-Credits voraus. \*
 
-<sup>3</sup> Wird das Lehrdiplom in zwei oder mehr Fächern erworben, muss das Erstfach im Fachstudium als Hauptfach bzw. Major und die weiteren Fächer mindestens als Nebenfach bzw. Minor im Umfang von mindestens 60 ECTS-Credits abgeschlossen worden sein.
+<sup>3</sup> Der Erwerb des Lehrdiploms in zwei oder mehr Fächern setzt eine fachwissenschaftliche Ausbildung im Erstfach im Umfang von mindestens 120 ECTS-Credits voraus, in den weiteren Fächern im Umfang von mindestens je 90 ECTS-Credits. \*
 
-<sup>4</sup> Für das Lehrdiplom in Wirtschaft und Recht müssen die drei Bereiche Volkswirtschaftslehre, Betriebswirtschaftslehre und Recht studiert worden sein: einer dieser Studienbereiche im Rahmen eines Hauptfachs, einer im Rahmen eines Nebenfachs im Umfang von mindestens 60 ECTS-Credits und einer als Zusatzbereich mit mindestens 30 ECTS-Credits.
+<sup>4</sup> Für das Lehrdiplom in Wirtschaft und Recht müssen die drei Bereiche Volkswirtschaftslehre, Betriebswirtschaftslehre und Recht studiert worden sein: einer dieser Studienbereiche im Umfang von mindestens 120 ECTS-Credits, einer im Umfang von mindestens 60 ECTS-Credits und einer im Umfang von mindestens 30 ECTS-Credits. \*
 
 ###### § 4 Fachkenntnisse
 
@@ -51,7 +51,7 @@ vom 27.02.2009 (Stand 13.11.2010)
 
 ###### § 5 Lehrdiplomfächer
 
-<sup>1</sup> Die Schulleitung legt das Fächerangebot fest, in welchem ein Lehrdiplom erlangt werden kann.
+<sup>1</sup> Die Hochschulleitung legt das Fächerangebot fest, in welchem ein Lehrdiplom erlangt werden kann. \*
 
 <sup>2</sup> In der Regel wird ein Lehrdiplom für ein oder zwei Fächer erworben, in Ausnahmefällen für weitere Fächer.
 
@@ -63,7 +63,7 @@ vom 27.02.2009 (Stand 13.11.2010)
 
 ###### § 7 Aufnahmebeschränkung
 
-<sup>1</sup> Die Zahl der zu Studium oder Aufnahmeverfahren zugelassenen Personen mit Wohnsitz im Ausland ist beschränkt. Sie wird jährlich vom Schulrat festgelegt.
+<sup>1</sup> Die Zahl der zu Studium oder Aufnahmeverfahren zugelassenen Personen mit Wohnsitz im Ausland ist beschränkt. Sie wird jährlich vom Hochschulrat festgelegt. \*
 
 ###### § 8 Wartefrist
 
@@ -73,7 +73,7 @@ vom 27.02.2009 (Stand 13.11.2010)
 
 ###### § 9 Abweichungen
 
-<sup>1</sup> Die Schulleitung kann aus wichtigen Gründen ausnahmsweise zugunsten eines Kandidaten oder einer Kandidatin von den Aufnahmebestimmungen abweichen.
+<sup>1</sup> Die Hochschulleitung kann aus wichtigen Gründen ausnahmsweise zugunsten eines Kandidaten oder einer Kandidatin von den Aufnahmebestimmungen abweichen. \*
 
 ###### § 10 Gaststudierende, Hörerinnen und Hörer
 
@@ -95,7 +95,7 @@ vom 27.02.2009 (Stand 13.11.2010)
 
 <sup>3</sup> Über die Gleichwertigkeit einer Studienleistung entscheidet der Prorektor oder die Prorektorin Lehre.
 
-<sup>4</sup> Einzelheiten, insbesondere das Anrechnungsverfahren, sind in entsprechenden Richtlinien der Schulleitung zu regeln.
+<sup>4</sup> Einzelheiten, insbesondere das Anrechnungsverfahren, sind in entsprechenden Richtlinien der Hochschulleitung zu regeln. \*
 
 # 2. Eignungsabklärung
 
@@ -128,7 +128,7 @@ vom 27.02.2009 (Stand 13.11.2010)
 
 ###### § 15 Ausschluss
 
-<sup>1</sup> Besteht keine Aussicht auf genügende Entwicklung in den betreffenden Teilbereichen oder hat trotz angeordneter Auflagen keine genügende Entwicklung stattgefunden, ordnet die Schulleitung den Ausschluss vom Studiengang an.
+<sup>1</sup> Besteht keine Aussicht auf genügende Entwicklung in den betreffenden Teilbereichen oder hat trotz angeordneter Auflagen keine genügende Entwicklung stattgefunden, ordnet die Hochschulleitung den Ausschluss vom Studiengang an. \*
 
 # 3. Leistungsnachweis
 
@@ -138,7 +138,7 @@ vom 27.02.2009 (Stand 13.11.2010)
 
 <sup>2</sup> Leistungsnachweise werden vom zuständigen Dozenten oder der zuständigen Dozentin durchgeführt.
 
-<sup>3</sup> Der Prorektor oder die Prorektorin Lehre kann den Zusammenzug von Leistungsnachweisen mehrerer Lehrveranstaltungen für die Qualifikation anordnen. Die Schulleitung regelt die Verrechnung der Qualifikationen der Leistungsnachweise zu einer zusammenfassenden Qualifikation durch Richtlinien.
+<sup>3</sup> Der Prorektor oder die Prorektorin Lehre kann den Zusammenzug von Leistungsnachweisen mehrerer Lehrveranstaltungen für die Qualifikation anordnen. Die Hochschulleitung regelt die Verrechnung der Qualifikationen der Leistungsnachweise zu einer zusammenfassenden Qualifikation durch Richtlinien. \*
 
 <sup>4</sup> Der Prorektor oder die Prorektorin Lehre kann bei nachgewiesener genügender Leistungsfähigkeit von Leistungsnachweisen befreien. Er oder sie setzt die Qualifikation aufgrund der nachgewiesenen Leistungsfähigkeit fest.
 
@@ -188,7 +188,7 @@ vom 27.02.2009 (Stand 13.11.2010)
 
 ###### § 20 Endgültiges Nichterfüllen
 
-<sup>1</sup> Wird der Leistungsnachweis auch nach wiederholtem Modul nicht erfüllt oder erweisen sich die angeordneten Massnahmen als nicht wirksam, ordnet die Schulleitung den Ausschluss an.
+<sup>1</sup> Wird der Leistungsnachweis auch nach wiederholtem Modul nicht erfüllt oder erweisen sich die angeordneten Massnahmen als nicht wirksam, ordnet die Hochschulleitung den Ausschluss an. \*
 
 ###### § 21 Leistungsnachweise als Voraussetzung für das weitere Studium
 
@@ -208,7 +208,7 @@ vom 27.02.2009 (Stand 13.11.2010)
 
 <sup>1</sup> Das Lehrdiplom enthält die Daten gemäss Artikel 12 des Reglementes über die Anerkennung der Lehrdiplome für Maturitätsschulen der EDK sowie:
 
-- 1. die Bezeichnung „Pädagogische Hochschule Thurgau in Zusam-menarbeit mit der Universität Konstanz“;
+- 1. \* die Bezeichnung „Pädagogische Hochschule Thurgau in Zusammenarbeit mit der Universität Konstanz“;
 - 2. bei Absolvieren des entsprechenden Moduls den Vermerk „Zusatzqualifikation in Berufspädagogik“;
 - 3. einen Vermerk über die schweizerische Anerkennung;
 - 4. die Unterschrift der Rektorin oder des Rektors der Universität Konstanz, wenn Studienteile an der Universität Konstanz absolviert wurden.
@@ -230,6 +230,19 @@ ABl. 23/2009
 | Element | Beschluss | Inkrafttreten | Änderung | Amtsblatt |
 |---|---|---|---|---|
 | Erlass | 27.02.2009 | 06.06.2009 | Erstfassung | ABl. 23/2009 |
+| § 2 Abs. 4 | 07.09.2015 | 01.01.2016 | geändert | 40/2015 |
+| § 3 Abs. 1 | 07.09.2015 | 01.01.2016 | geändert | 40/2015 |
+| § 3 Abs. 2 | 07.09.2015 | 01.01.2016 | geändert | 40/2015 |
+| § 3 Abs. 3 | 07.09.2015 | 01.01.2016 | geändert | 40/2015 |
+| § 3 Abs. 4 | 07.09.2015 | 01.01.2016 | geändert | 40/2015 |
+| § 5 Abs. 1 | 07.09.2015 | 01.01.2016 | geändert | 40/2015 |
+| § 7 Abs. 1 | 07.09.2015 | 01.01.2016 | geändert | 40/2015 |
+| § 9 Abs. 1 | 07.09.2015 | 01.01.2016 | geändert | 40/2015 |
+| § 12 Abs. 4 | 07.09.2015 | 01.01.2016 | geändert | 40/2015 |
+| § 15 Abs. 1 | 07.09.2015 | 01.01.2016 | geändert | 40/2015 |
+| § 16 Abs. 3 | 07.09.2015 | 01.01.2016 | geändert | 40/2015 |
 | § 17 Abs. 1, 7. | 22.10.2010 | 13.11.2010 | eingefügt | 45/2010 |
+| § 20 Abs. 1 | 07.09.2015 | 01.01.2016 | geändert | 40/2015 |
+| § 24 Abs. 1, 1. | 07.09.2015 | 01.01.2016 | geändert | 40/2015 |
 
 [^1]: Vom Regierungsrat genehmigt am 2. Juni 2009.
