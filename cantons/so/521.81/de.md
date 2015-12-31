@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "521.81"
 title: "Verordnung über die Wehrpflichtersatzabgabe"
 lang: "de"
-version: "2010-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/521.81/versions/3360/show_as_json"
+version: "2016-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/521.81/versions/4429/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16224"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über die Wehrpflichtersatzabgabe\*
 
-Vom 10.06.1997 (Stand 01.01.2010)
+Vom 10.06.1997 (Stand 01.01.2016)
 
 Der Regierungsrat des Kantons Solothurn
 
@@ -31,9 +31,9 @@ beschliesst:
 
 <sup>2</sup> Der Ersatzpflichtige kann gegen den Erlassentscheid der Verwaltung für die Wehrpflichtersatzabgabe innert 10 Tagen Beschwerde beim kantonalen Steuergericht erheben.\*
 
-###### § 3 Sektionschefs und Kreiskommando
+###### § 3 Kreiskommando\*
 
-<sup>1</sup> Die Sektionschefs sind für den Bezug der Wehrpflichtersatzabgabe fachtechnisch der Verwaltung für die Wehrpflichtersatzabgabe unterstellt.\*
+<sup>1</sup> …\*
 
 <sup>2</sup> Das Kreiskommando ist zuständig für die Meldung von Zuzug und Wegzug von Ersatzpflichtigen.
 
@@ -101,6 +101,8 @@ GS 94, 158
 | 02.12.2003 | 01.04.2004 | § 9 Abs. 2 | geändert | - |
 | 01.12.2009 | 01.01.2010 | § 5 Abs. 1 | geändert | - |
 | 01.12.2009 | 01.01.2010 | § 8<sup>bis</sup> | aufgehoben | - |
+| 30.06.2015 | 01.01.2016 | § 3 | Sachüberschrift geändert | GS 2015, 26 |
+| 30.06.2015 | 01.01.2016 | § 3 Abs. 1 | aufgehoben | GS 2015, 26 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -111,7 +113,9 @@ GS 94, 158
 | § 1 | 02.12.2003 | 01.04.2004 | totalrevidiert | - |
 | § 2 | 02.12.2003 | 01.04.2004 | totalrevidiert | - |
 | § 2 Abs. 2 | 02.12.2003 | 01.04.2004 | eingefügt | - |
+| § 3 | 30.06.2015 | 01.01.2016 | Sachüberschrift geändert | GS 2015, 26 |
 | § 3 Abs. 1 | 02.12.2003 | 01.04.2004 | geändert | - |
+| § 3 Abs. 1 | 30.06.2015 | 01.01.2016 | aufgehoben | GS 2015, 26 |
 | § 4 Abs. 1 | 02.12.2003 | 01.04.2004 | geändert | - |
 | § 5 Abs. 1 | 01.12.2009 | 01.01.2010 | geändert | - |
 | § 6 | 02.12.2003 | 01.04.2004 | totalrevidiert | - |
