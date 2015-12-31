@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "495.010"
 title: "Vereinbarung über die interkantonale Zusammenarbeit im Bereich überregionaler Kultureinrichtungen"
 lang: "de"
-version: "2015-03-01"
-source: "https://www.lexfind.ch/tolv/5498/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/5499/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1465"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Vereinbarung über die interkantonale Zusammenarbeit im
 Bereich überregionaler Kultureinrichtungen
 (Interkantonale Kulturlastenvereinbarung)
-Vom 1. Juli 2003 (Stand 1. Januar 2010)
+Vom 1. Juli 2003 (Stand 1. Januar 2016)
 
 1. Allgemeines
 Art. 1 Zweck
@@ -83,9 +83,9 @@ innerkantonal zuständigen Gemeinde im Rahmen dieser Vereinbarung.
 1
 
 Art. 7 Geschäftsstelle
-1
 Die Regierungen der Vereinbarungskantone bezeichnen die Geschäftsstelle dieser
 Vereinbarung.
+1
 
 1)
 
@@ -212,6 +212,96 @@ Inkrafttreten und Beitritt des Kantons Aargau: 1. Januar 2010
 5
 
 495.010
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+18.03.2015
+18.03.2015
+18.03.2015
+18.03.2015
+18.03.2015
+18.03.2015
+
+6
+
+Inkrafttreten
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+
+Element
+Anhang 3
+Anhang 4
+Anhang 5
+Anhang 6
+Anhang 7
+Anhang 8
+
+Änderung
+Name und Inhalt geändert
+Name und Inhalt geändert
+Name und Inhalt geändert
+Name und Inhalt geändert
+eingefügt
+eingefügt
+
+AGS Fundstelle
+AGS 2015/6-1
+AGS 2015/6-1
+AGS 2015/6-1
+AGS 2015/6-1
+AGS 2015/6-1
+AGS 2015/6-1
+
+495.010
+
+Änderungstabelle - Nach Paragraph
+Element
+Anhang 3
+Anhang 4
+Anhang 5
+Anhang 6
+Anhang 7
+Anhang 8
+
+Beschluss
+18.03.2015
+18.03.2015
+18.03.2015
+18.03.2015
+18.03.2015
+18.03.2015
+
+Inkrafttreten
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+
+Änderung
+Name und Inhalt geändert
+Name und Inhalt geändert
+Name und Inhalt geändert
+Name und Inhalt geändert
+eingefügt
+eingefügt
+
+AGS Fundstelle
+AGS 2015/6-1
+AGS 2015/6-1
+AGS 2015/6-1
+AGS 2015/6-1
+AGS 2015/6-1
+AGS 2015/6-1
+
+7
+
+495.010
 Anhang 1 1 (Stand 1. Januar 2010)
 
 Liste der überregionalen Kultureinrichtungen
@@ -248,26 +338,19 @@ Anhang 2 zur Vereinbarung über die interkantonale Zusammenarbeit im Bereich üb
 1
 
 495.010
-Anhang 3 1 (Stand 1. Januar 2010)
+Anhang 3 1 (Stand 1. Januar 2016)
 
 Zusatzprotokoll der Kantone Zürich und Aargau
+
 Die Kantone Zürich und Aargau erklären zu Art. 11 Folgendes:
-Der Kanton Aargau tritt der Vereinbarung als zahlungspflichtiger Kanton bei.
 Aufgrund des vielfältigen Kulturangebots des Kantons Aargau, das auch von Zürcher Besuchenden in Ergänzung zu ihrem überregionalen Kulturangebot genutzt
-wird, reduziert sich die errechnete Abgeltung um 10 %.
+wird, reduziert sich die errechnete Aargauer Abgeltung um 12%.
 
 1
 
-Im Fall einer Übertragung der Schlossdomäne Wildegg vom Bund an den Kanton
-Aargau wird eine weitere Reduktion der errechneten Abgeltung im Umfang der
-anrechenbaren Kosten, jedoch maximal 5 %, gewährt. Die anrechenbaren Kosten
-werden nach den Grundsätzen der Vereinbarung (Art. 9–11) berechnet.
-2
-
-Nach Abschluss der 2. Abgeltungsperiode gemäss Art. 8 der Vereinbarung wird
+Nach Abschluss der 4. Abgeltungsperiode gemäss Art. 8 der Vereinbarung wird
 über die Berechtigung und den Umfang der gewährten Reduktion neu verhandelt.
-
-3
+2
 
 1
 
@@ -277,25 +360,18 @@ Anhang 3 zur Vereinbarung über die interkantonale Zusammenarbeit im Bereich üb
 1
 
 495.010
-Anhang 4 1 (Stand 1. Januar 2010)
+Anhang 4 1 (Stand 1. Januar 2016)
 
 Zusatzprotokoll der Kantone Luzern und Aargau
+
 Die Kantone Luzern und Aargau erklären zu Art. 11 Folgendes:
-Der Kanton Aargau tritt der Vereinbarung als zahlungspflichtiger Kanton bei.
-Aufgrund des vielfältigen Kulturangebots des Kantons Aargau, das auch von Luzerner Besuchenden in Ergänzung zu ihrem überregionalen Kulturangebot genutzt
-wird, reduziert sich die errechnete Abgeltung um 10 %.
 1
+Aufgrund des vielfältigen Kulturangebots des Kantons Aargau, das auch von Luzerner Besuchenden in Ergänzung zu ihrem überregionalen Kulturangebot genutzt
+wird, reduziert sich die errechnete Aargauer Abgeltung um 15%.
 
-Im Fall einer Übertragung der Schlossdomäne Wildegg vom Bund an den Kanton
-Aargau wird eine weitere Reduktion der errechneten Abgeltung im Umfang der
-anrechenbaren Kosten, jedoch maximal 5 %, gewährt. Die anrechenbaren Kosten
-werden nach den Grundsätzen der Vereinbarung (Art. 9–11) berechnet.
-
-2
-
-Nach Abschluss der 2. Abgeltungsperiode gemäss Art. 8 der Vereinbarung wird
+Nach Abschluss der 4. Abgeltungsperiode gemäss Art. 8 der Vereinbarung wird
 über die Berechtigung und den Umfang der gewährten Reduktion neu verhandelt.
-3
+2
 
 1
 
@@ -305,22 +381,18 @@ Anhang 4 zur Vereinbarung über die interkantonale Zusammenarbeit im Bereich üb
 1
 
 495.010
-Anhang 5 1 (Stand 1. Januar 2010)
+Anhang 5 1 (Stand 1. Januar 2016)
 
 Zusatzprotokoll der Kantone Zürich und Uri
+
 Die Kantone Zürich und Uri erklären zu Art. 11 Folgendes:
+Aufgrund des überregional bedeutenden Angebots im Theater(uri), reduziert sich
+die für das Schauspielhaus Zürich errechnete Urner Abgeltung um 15 % auf 85 %.
 1
-Der Kanton Uri tritt der Vereinbarung als zahlungspflichtiger Kanton bei. Aufgrund seines eigenen überregional bedeutenden Angebots im Theater(uri) reduziert
-sich die für das Schauspielhaus Zürich errechnete Urner Abgeltung um 15 % auf
-85 %.
 
-Nach Abschluss der 2. Abgeltungsperiode gemäss Art. 8 der Vereinbarung wird
+Nach Abschluss der 4. Abrechnungsperiode gemäss Art. 8 der Vereinbarung wird
 über die Berechtigung und den Umfang der gewährten Reduktion neu verhandelt.
-
 2
-
-3 Die Kantone Zürich und Uri vereinbaren weiter, dass sich Uri in der ersten Abgeltungsperiode an den Zürcher Kulturinstitutionen mit maximal Fr. 85'000.– pro Jahr
-zu beteiligen hat.
 
 1
 
@@ -330,22 +402,63 @@ Anhang 5 zur Vereinbarung über die interkantonale Zusammenarbeit im Bereich üb
 1
 
 495.010
-Anhang 6 1 (Stand 1. Januar 2010)
+Anhang 6 1 (Stand 1. Januar 2016)
 
 Zusatzprotokoll der Kantone Luzern und Uri
-Die Kantone Luzern und Uri erklären zu Art. 11 Folgendes:
-1
-Der Kanton Uri tritt der Vereinbarung als zahlungspflichtiger Kanton bei. Aufgrund seines eigenen überregional bedeutenden Angebots im Theater(uri) reduziert
-sich die für das Luzerner Theater errechnete Urner Abgeltung um 15 % auf 85 %.
 
-Nach Abschluss der 2. Abgeltungsperiode gemäss Art. 8 der Vereinbarung wird
+Die Kantone Luzern und Uri erklären zu Art. 11 Folgendes:
+Aufgrund des überregional bedeutenden Angebots im Theater(uri), reduziert sich
+die für das Luzerner Theater errechnete Urner Abgeltung um 15 % auf 85 %.
+1
+
+Nach Abschluss der 4. Abrechnungsperiode gemäss Art. 8 der Vereinbarung wird
+über die Berechtigung und den Umfang der gewährten Reduktion neu verhandelt.
+2
+
+1
+
+Anhang 6 zur Vereinbarung über die interkantonale Zusammenarbeit im Bereich überregionaler Kultureinrichtungen (Interkantonale Kulturlastenvereinbarung) vom 1. Juli 2003
+(SAR 495.010)
+
+1
+
+495.010
+Anhang 7 1 (Stand 1. Januar 2016)
+
+Zusatzprotokoll der Kantone Zürich und Schwyz
+
+Die Kantone Zürich und Schwyz erklären zu Art. 11 Folgendes:
+1
+Aufgrund des Kulturangebots des Kantons Schwyz, das auch von Zürcher Besuchenden in Ergänzung zu ihrem überregionalen Kulturangebot genutzt wird, reduziert sich die errechnete Abgeltung um 7,3%.
+
+Nach Abschluss der 4. Abgeltungsperiode gemäss Art. 8 der Vereinbarung wird
 über die Berechtigung und den Umfang der gewährten Reduktion neu verhandelt.
 
 2
 
 1
 
-Anhang 6 zur Vereinbarung über die interkantonale Zusammenarbeit im Bereich überregionaler Kultureinrichtungen (Interkantonale Kulturlastenvereinbarung) vom 1. Juli 2003
+Anhang 7 zur Vereinbarung über die interkantonale Zusammenarbeit im Bereich überregionaler Kultureinrichtungen (Interkantonale Kulturlastenvereinbarung) vom 1. Juli 2003
+(SAR 495.010)
+
+1
+
+495.010
+Anhang 8 1 (Stand 1. Januar 2016)
+
+Zusatzprotokoll der Kantone Luzern und Schwyz
+
+Die Kantone Luzern und Schwyz erklären zu Art. 11 Folgendes:
+1
+Aufgrund des Kulturangebots des Kantons Schwyz, das auch von Luzerner Besuchenden in Ergänzung zu ihrem überregionalen Kulturangebot genutzt wird, reduziert sich die errechnete Abgeltung um 11,9%.
+
+Nach Abschluss der 4. Abgeltungsperiode gemäss Art. 8 der Vereinbarung wird
+über die Berechtigung und den Umfang der gewährten Reduktion neu verhandelt.
+2
+
+1
+
+Anhang 8 zur Vereinbarung über die interkantonale Zusammenarbeit im Bereich überregionaler Kultureinrichtungen (Interkantonale Kulturlastenvereinbarung) vom 1. Juli 2003
 (SAR 495.010)
 
 1
