@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "492.110"
 title: "Sprachenverordnung des Kantons Graubünden"
 lang: "rm"
-version: "2015-05-01"
-source: "https://www.lexfind.ch/tolv/51377/rm"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/51379/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9749"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 492.110
 
 Ordinaziun da linguas dal chantun Grischun (OLing)
-dals 11-12-2007 (versiun dals 01-05-2015)
+dals 11-12-2007 (versiun dals 01-01-2016)
 
 sa basond sin l'art. 45 da la constituziun chantunala1)
 relaschada da la regenza ils 11 da december 2007
@@ -32,11 +32,10 @@ c)
 la cumpetenza e la procedura en il sectur da la promoziun da la lingua
 rumantscha e taliana sco er tar il barat tranter las cuminanzas linguisticas
 chantunalas;
-d)
-la collavuraziun dal chantun cun las vischnancas, cun las corporaziuns
-regiunalas e cun las corporaziuns da vischnancas, cun ils districts, cun ils
-circuls sco er cun autras corporaziuns da dretg public tar la determinaziun da
-lur linguas uffizialas e da lur linguas da scola.
+d) * la collavuraziun dal chantun cun las vischnancas, cun las corporaziuns da
+vischnancas, cun ils districts, cun las regiuns sco er cun autras corporaziuns da
+dretg public tar la determinaziun da lur linguas uffizialas e da lur linguas da
+scola.
 Art. 2
 
 Cumpetenza
@@ -76,12 +75,12 @@ L'uffizi da cultura è il post spezialisà per dumondas generalas en connex cun 
 linguas naziunalas ed uffizialas dal chantun sco er en connex cun la promoziun da
 linguas.
 2
-Il post da contact dal chantun per las vischnancas e per ils circuls en il sectur da las
-linguas communalas uffizialas è il post da servetsch cumpetent dal departament da
-finanzas e vischnancas; en il sectur da las linguas da scola è questa incumbensa
+Il post da contact dal chantun per las vischnancas e per las regiuns en il sectur da
+las linguas communalas uffizialas è il post da servetsch cumpetent dal departament
+da finanzas e vischnancas; en il sectur da las linguas da scola è questa incumbensa
 chaussa dal post da servetsch cumpetent dal departament d'educaziun, cultura e
 protecziun da l'ambient. En dumondas specificas vegnan els sustegnids dal post
-spezialisà per dumondas da linguas.
+spezialisà per dumondas da linguas. *
 
 2. Linguas uffizialas dal chantun
 Art. 5
@@ -486,6 +485,8 @@ Conclus
 22-12-2009
 14-01-2014
 24-03-2015
+23-06-2015
+23-06-2015
 
 10
 
@@ -495,6 +496,8 @@ Entrada en vigur
 01-01-2010
 01-08-2014
 01-05-2015
+01-01-2016
+01-01-2016
 
 Element
 relasch
@@ -502,6 +505,8 @@ Art. 5 al. 1, e)
 Art. 6
 Art. 16 al. 1
 Art. 19a
+Art. 1 al. 1, d)
+Art. 4 al. 2
 
 Modificaziun
 emprima versiun
@@ -509,15 +514,21 @@ midada
 revisiun totala
 midada
 integraziun
+midada
+midada
 
 Publicaziun en la CUL
 2015-015
+2015-019
+2015-019
 
 492.110
 
 Tabella da las modificaziuns - tenor element
 Element
 relasch
+Art. 1 al. 1, d)
+Art. 4 al. 2
 Art. 5 al. 1, e)
 Art. 6
 Art. 16 al. 1
@@ -525,6 +536,8 @@ Art. 19a
 
 Conclus
 11-12-2007
+23-06-2015
+23-06-2015
 22-12-2009
 22-12-2009
 14-01-2014
@@ -532,6 +545,8 @@ Conclus
 
 Entrada en vigur
 01-01-2008
+01-01-2016
+01-01-2016
 01-01-2010
 01-01-2010
 01-08-2014
@@ -540,11 +555,15 @@ Entrada en vigur
 Modificaziun
 emprima versiun
 midada
+midada
+midada
 revisiun totala
 midada
 integraziun
 
 Publicaziun en la CUL
+2015-019
+2015-019
 2015-015
 
 11
