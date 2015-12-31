@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "812.115"
 title: "Vorläufige Verordnung über die Pflegefinanzierung"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/9525/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/9527/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2659"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Vorläufige Verordnung
 über die Pflegefinanzierung
-vom 22. Juni 2010 (Stand 1. Januar 2011)
+vom 22. Juni 2010 (Stand 1. Januar 2016)
 
 Der Regierungsrat von Appenzell Ausserrhoden,
 gestützt auf Art. 25a des Bundesgesetzes vom 18. März 1994 über die Krankenversicherung1) und Art. 87 Abs. 4 der Verfassung des Kantons Appenzell
@@ -54,10 +54,9 @@ Der Aufenthalt in einem Pflegeheim begründet keine neue Zuständigkeit.
 
 KVG (SR 832.10)
 bGS 111.1
-
+* vgl. Änderungstabelle am Schluss des Erlasses
+Lf. Nr. / Abl. 1162
 2)
-
-1162
 
 1
 
@@ -76,13 +75,15 @@ a)
 b)
 c)
 
-Pflegeheime, soweit sie auf einer Pflegeheimliste nach Art. 39 Abs. 1
-Bst. e in Verbindung mit Abs. 3 des KVG mit Angabe der zugelassenen Plätze und der Pflegestufen aufgeführt sind;
+Pflegeheime, soweit sie auf einer Pflegeheimliste nach
+Art. 39 Abs. 1 Bst. e in Verbindung mit Abs. 3 des KVG mit Angabe der
+zugelassenen Plätze und der Pflegestufen aufgeführt sind;
 Tages- und Nachtstätten, soweit sie nach Art. 38 des KVG zugelassen
 sind;
 Pflegefachpersonen sowie Organisationen der Hilfe und Pflege zu
-Hause, soweit sie von der zuständigen kantonalen Behörde nach Art.
-51 der Verordnung über die Krankenversicherung zugelassen sind.
+Hause, soweit sie von der zuständigen kantonalen Behörde nach
+Art. 51 der Verordnung über die Krankenversicherung zugelassen
+sind.
 
 2
 
@@ -102,23 +103,24 @@ der Pflegefinanzierung unentgeltlich mit.
 Die Leistungserbringer geben den mit dem Vollzug der Pflegefinanzierung
 betrauten Organen die Daten bekannt, die für die Überprüfung von Finanzierungspflicht, Qualität und Wirtschaftlichkeit notwendig sind.
 
+2
+
+Ausserrhodische Gesetzessammlung
+
+812.115
+
 II. Stationäre Pflege
 Art. 5
 1
 
-b)
-
-2
+(2.)
 
 Kostenarten
 
 Das Pflegeheim stellt in Rechnung:
 
 a)
-
-1)
-
-(2.)
+b)
 
 die Kosten der nach Bundesrecht zu erbringenden Pflegeleistungen
 (Pflegekosten)1);
@@ -127,17 +129,11 @@ die Kosten der nicht-pflegerischen Leistungen. Diese umfassen:
 die Betreuungskosten;
 2.
 die Kosten von Unterkunft und Verpflegung;
-
-Art. 25a Abs. 3 und 4 KVG in Verbindung mit Art. 7 Abs. 2 der Krankenpflegeleistungsverordnung (KLV; SR 832.112.31)
-
-Ausserrhodische Gesetzessammlung
-
 3.
+die Kosten von weiteren Leistungen.
+
 Art. 6
 
-812.115
-
-die Kosten von weiteren Leistungen.
 Festlegung von Pflegekosten und Betreuungskosten
 
 1
@@ -174,8 +170,17 @@ Die versicherte Person trägt die Kosten für nicht-pflegerische Leistungen.
 2
 
 Sie leistet einen Beitrag an die von den Sozialversicherungen nicht gedeckten Pflegekosten. Der Beitrag entspricht dem nach Bundesrecht zulässigen Maximum.
+1)
+
+Art. 25a Abs. 3 und 4 KVG in Verbindung mit Art. 7 Abs. 2 der Krankenpflegeleistungsverordnung (KLV; SR 832.112.31)
+
+3
+
+812.115
 Art. 9
 1
+
+Ausserrhodische Gesetzessammlung
 
 b) durch Gemeinde
 
@@ -192,23 +197,16 @@ c) Durchführung und Controlling
 Die Pflegeheime stellen Rechnung:
 
 a)
-
-der versicherten Person;
-3
-
-812.115
 b)
 c)
 
-Ausserrhodische Gesetzessammlung
-
+der versicherten Person;
 der Krankenversicherung;
 der zuständigen Gemeinde.
 
 2
 
-Das Amt für Soziale Einrichtungen im Departement Gesundheit führt das
-Controlling durch.
+Das Amt für Soziale Einrichtungen im Departement Gesundheit und Soziales führt das Controlling durch. *
 Art. 11
 
 Qualität und Wirtschaftlichkeit
@@ -221,8 +219,6 @@ der Leistungserbringung erlassen.
 III. Ambulante Pflege
 Art. 12
 1
-
-(3.)
 
 Kosten
 a) Grundsatz
@@ -237,31 +233,33 @@ die Kosten der nach Bundesrecht zu erbringenden Pflegeleistungen
 die Kosten der nicht-pflegerischen Leistungen.
 
 Art. 13
+1
+
+(3.)
 
 b) Festlegung
 
-1
-
 Der Regierungsrat legt die Höchstansätze der Pflegekosten in Franken je
 Pflegebedarf und Stunde fest.
+
+4
+
+Ausserrhodische Gesetzessammlung
+
 Art. 14
 1
-2
+
+812.115
 
 Kostentragung
 a) durch versicherte Person
 
 Die versicherte Person trägt die Kosten für nicht-pflegerische Leistungen.
 
+2
+
 Sie leistet einen Beitrag an die von den Sozialversicherungen nicht gedeckten Pflegekosten. Der Beitrag entspricht der Hälfte des nach Bundesrecht zulässigen Maximums.
-
-4
-
-Ausserrhodische Gesetzessammlung
-
 Art. 15
-
-812.115
 
 b) durch Kanton und Gemeinden
 
@@ -302,6 +300,13 @@ Krankenversicherer und Leistungserbringer vereinbaren einheitliche Pauschaltarif
 
 Die Vereinbarungen bedürfen der Genehmigung durch den Regierungsrat.
 
+1)
+
+Spitex-Verordnung (bGS 812.113)
+
+5
+
+812.115
 Art. 18
 1
 
@@ -311,24 +316,16 @@ Die Kosten für Pflegeleistungen tragen:
 
 a)
 b)
+2
+
+Ausserrhodische Gesetzessammlung
 
 der Kanton zu 55 Prozent;
 der Krankenversicherer zu 45 Prozent.
 
-2
-
 Die versicherte Person trägt die Kosten für nicht-pflegerische Leistungen.
 
-1)
-
-Spitex-Verordnung (bGS 812.113)
-
-5
-
-812.115
 Art. 19
-
-Ausserrhodische Gesetzessammlung
 
 Durchführung
 
@@ -348,3 +345,47 @@ Inkrafttreten
 Diese Verordnung tritt am 1. Januar 2011 in Kraft.
 
 (5.)
+
+Ausserrhodische Gesetzessammlung
+
+812.115
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+11.05.2015
+
+Inkrafttreten
+01.01.2016
+
+Element
+Art. 10 Abs. 2
+
+Änderung
+geändert
+
+Lf. Nr. / Abl.
+1287 / 2015, S. 588
+
+7
+
+812.115
+
+Ausserrhodische Gesetzessammlung
+
+Änderungstabelle - Nach Artikel
+Element
+Art. 10 Abs. 2
+
+8
+
+Beschluss
+11.05.2015
+
+Inkrafttreten
+01.01.2016
+
+Änderung
+geändert
+
+Lf. Nr. / Abl.
+1287 / 2015, S. 588
