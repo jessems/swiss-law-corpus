@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "751.3"
 title: "Vorläufige Verordnung über die Einführung des Bundesgesetzes über die Stromversorgung"
 lang: "de"
-version: "2009-01-01"
-source: "https://ar.clex.ch/api/de/texts_of_law/751.3/versions/354/show_as_json"
+version: "2016-01-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/751.3/versions/1031/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2589"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Vorläufige Verordnung<br>über die Einführung des Bundesgesetzes über die Stromversorgung
 
-vom 16.12.2008 (Stand 01.01.2009)
+vom 16.12.2008 (Stand 01.01.2016)
 
 Der Regierungsrat von Appenzell Ausserrhoden,
 
@@ -33,7 +33,7 @@ verordnet:
 
 ###### Art. 3 b) Aufgabe der Netzbetreiber
 
-<sup>1</sup> Die Netzbetreiber stellen innert sechs Monaten nach Inkrafttreten dieser Verordnung dem Departement Bau und Umwelt einen Plan im Massstab 1:10 000 zur Verfügung, aus dem das bestehende Verteilnetz sowie die auf den Netzebenen 5, 6 und 7 bestehenden elektrischen Anlagen ersichtlich sind.
+<sup>1</sup> Die Netzbetreiber stellen innert sechs Monaten nach Inkrafttreten dieser Verordnung dem Departement Bau und Volkswirtschaft einen Plan im Massstab 1:10 000 zur Verfügung, aus dem das bestehende Verteilnetz sowie die auf den Netzebenen 5, 6 und 7 bestehenden elektrischen Anlagen ersichtlich sind. \*
 
 ###### Art. 4 c) Grundsätze
 
@@ -43,7 +43,7 @@ verordnet:
 
 ###### Art. 5 Anschluss ausserhalb des Netzgebiets[^4]
 
-<sup>1</sup> Das Departement Bau und Umwelt kann Netzbetreiber verpflichten, Endverbraucher ausserhalb ihres Netzgebiets an das Elektrizitätsnetz anzuschliessen, wenn es aufgrund einer umfassenden Abwägung der öffentlichen und privaten Interessen gerechtfertigt ist.
+<sup>1</sup> Das Departement Bau und Volkswirtschaft kann Netzbetreiber verpflichten, Endverbraucher ausserhalb ihres Netzgebiets an das Elektrizitätsnetz anzuschliessen, wenn es aufgrund einer umfassenden Abwägung der öffentlichen und privaten Interessen gerechtfertigt ist. \*
 
 <sup>2</sup> Im Umfang der Verpflichtung des neuen Netzbetreibers wird der bisherige Netzbetreiber von seiner Anschlusspflicht befreit.
 
@@ -69,7 +69,7 @@ verordnet:
 
 ###### Art. 9 Streitigkeiten betreffend Anschlusspflicht und Anschlusskosten
 
-<sup>1</sup> Werden Anschlusspflicht oder Anschlusskosten bestritten, entscheidet das Departement Bau und Umwelt.
+<sup>1</sup> Werden Anschlusspflicht oder Anschlusskosten bestritten, entscheidet das Departement Bau und Volkswirtschaft. \*
 
 ###### Art. 10 Leistungsaufträge[^6]
 
@@ -97,12 +97,18 @@ Lf. Nr. / Abl. 1097
 | Beschluss | Inkrafttreten | Element | Änderung | Lf. Nr. / Abl. |
 |---|---|---|---|---|
 | 16.12.2008 | 01.01.2009 | Erlass | Erstfassung | 1097 |
+| 11.05.2015 | 01.01.2016 | Art. 3 Abs. 1 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 5 Abs. 1 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 9 Abs. 1 | geändert | 1287 / 2015, S. 588 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Lf. Nr. / Abl. |
 |---|---|---|---|---|
 | Erlass | 16.12.2008 | 01.01.2009 | Erstfassung | 1097 |
+| Art. 3 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 5 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 9 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
 
 [^1]: StromVG (SR 734.7)
 [^2]: KV (bGS 111.1))
