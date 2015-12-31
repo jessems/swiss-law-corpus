@@ -3,155 +3,98 @@ jurisdiction: "AR"
 number: "851.11"
 title: "Verordnung zum Gesetz über die öffentliche Sozialhilfe"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/9303/de"
+version: "2016-01-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/851.11/versions/1068/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2581"
-format: "pdf"
+format: "lexwork"
 ---
 
 851.11
 
-Verordnung
-zum Gesetz über die öffentliche Sozialhilfe
+Verordnung<br>zum Gesetz über die öffentliche Sozialhilfe
+
 (Sozialhilfeverordnung; SHV)
-vom 16. Dezember 2008 (Stand 1. Januar 2009)
+
+vom 16.12.2008 (Stand 01.01.2016)
 
 Der Regierungsrat von Appenzell Ausserrhoden,
-gestützt auf Art. 15 und 42 des Gesetzes vom 24. September 2007 über die
-öffentliche Sozialhilfe1),
+
+gestützt auf Art. 15 und 42 des Gesetzes vom 24. September 2007 über die öffentliche Sozialhilfe[^1],
+
 verordnet:
-Art. 1
 
-Organisation der Sozialhilfe
-a) Fachstelle (Art. 6 SHG)
+###### Art. 1 Organisation der Sozialhilfe a) Fachstelle (Art. 6 SHG)
 
-1
+<sup>1</sup> Der Kanton führt eine Fachstelle Sozialhilfe und Sozialarbeit als Kompetenzzentrum im Bereich der öffentlichen Sozialhilfe. Die Fachstelle steht unter der Aufsicht des Departementes Gesundheit und Soziales. \*
 
-Der Kanton führt eine Fachstelle Sozialhilfe und Sozialarbeit als Kompetenzzentrum im Bereich der öffentlichen Sozialhilfe. Die Fachstelle steht unter der Aufsicht des Departementes Inneres und Kultur.
-2
+<sup>2</sup> Die Dienstleistungen der Fachstelle stehen den Gemeinden grundsätzlich kostenlos zur Verfügung. Ausserordentlicher Aufwand kann weiterverrechnet werden.
 
-Die Dienstleistungen der Fachstelle stehen den Gemeinden grundsätzlich
-kostenlos zur Verfügung. Ausserordentlicher Aufwand kann weiterverrechnet
-werden.
-3
+<sup>3</sup> Beratung und Unterstützung erfolgen auf Anfrage oder im Rahmen periodischer Besuche. Sie umfassen insbesondere die Rechtsanwendung und Fachfragen.
 
-Beratung und Unterstützung erfolgen auf Anfrage oder im Rahmen periodischer Besuche. Sie umfassen insbesondere die Rechtsanwendung und
-Fachfragen.
-4
+<sup>4</sup> Die Fachstelle prüft Massnahmen zur Prävention und leitet die erforderlichen Schritte für Angebote und Massnahmen ein.
 
-Die Fachstelle prüft Massnahmen zur Prävention und leitet die erforderlichen Schritte für Angebote und Massnahmen ein.
-Art. 2
+###### Art. 2 b) Sozialdienst (Art. 9 SHG)
 
-b) Sozialdienst (Art. 9 SHG)
+<sup>1</sup> Die Gemeinden gewährleisten bei der Organisation der Sozialdienste, dass die gesetzlich vorgeschriebenen Leistungen nach den Grundsätzen anerkannter Sozialarbeit erbracht werden können.
 
-1
+###### Art. 3 Individuelle Sozialhilfe a) Bemessung der wirtschaftlichen Sozialhilfe (Art. 15 Abs. 2 SHG)
 
-Die Gemeinden gewährleisten bei der Organisation der Sozialdienste, dass
-die gesetzlich vorgeschriebenen Leistungen nach den Grundsätzen anerkannter Sozialarbeit erbracht werden können.
+<sup>1</sup> Die von der Schweizerischen Konferenz für Sozialhilfe erlassenen Richtlinien für die Ausgestaltung und Bemessung der Sozialhilfe (SKOS-Richtlinien) sind verbindlich, soweit das Gesetz oder diese Verordnung keine andere Regelung vorsehen oder besondere Umstände ein Abweichen rechtfertigen.
 
-1)
+###### Art. 4 b) Integrationszulagen (Art. 15 SHG)
 
-SHG (bGS 851.1)
+<sup>1</sup> Hilfsbedürftigen Personen über 16 Jahren kann eine monatliche Integrationszulage von Fr. 200.-- ausgerichtet werden, wenn sie wegen ihrer Betreuungsaufgabe weder einer Erwerbstätigkeit noch einer ausserfamiliären Integrationsaktivität nachgehen können (Integrationszulage (IZU) für Nicht-Erwerbstätige).
 
-1096
+<sup>2</sup> Hilfsbedürftigen Personen über 16 Jahren kann eine monatliche Integrationszulage von Fr. 100.-- ausgerichtet werden, wenn sie trotz ausgewiesener Bereitschaft zur Erbringung von Eigenleistungen nicht in der Lage sind, eine besondere Integrationsleistung zu erbringen (minimale Integrationszulage (MIZ)).
 
-1
+###### Art. 5 c) Wegzug aus der Gemeinde (Art. 3 und 16 SHG)
 
-851.11
-Art. 3
+<sup>1</sup> Sozialhilfeleistungen werden längstens für die Zeit der örtlichen Zuständigkeit ausgerichtet. Mit dem Wegzug aus der Gemeinde endet die Sozialhilfeunterstützung.
 
-Ausserrhodische Gesetzessammlung
+###### Art. 6 Verkehr mit anderen Kantonen (Art. 32 SHG)
 
-Individuelle Sozialhilfe
-a) Bemessung der wirtschaftlichen Sozialhilfe (Art. 15 Abs. 2
-SHG)
+<sup>1</sup> Zuständiges Departement im Sinne des Gesetzes ist das Departement Gesundheit und Soziales. Der Verkehr mit den anderen Kantonen geht über die Fachstelle. Das Departement ist zuständig für Beschlüsse und Beschwerden gemäss Bundesrecht.[^2] \*
 
-1
+###### Art. 7 Finanzierung a) Integration in den Arbeitsmarkt (Art. 36 SHG)
 
-Die von der Schweizerischen Konferenz für Sozialhilfe erlassenen Richtlinien für die Ausgestaltung und Bemessung der Sozialhilfe (SKOS-Richtlinien)
-sind verbindlich, soweit das Gesetz oder diese Verordnung keine andere
-Regelung vorsehen oder besondere Umstände ein Abweichen rechtfertigen.
-Art. 4
+<sup>1</sup> Bei der Unterstützung von Beschäftigungsprogrammen im Sozialbereich ist darauf zu achten, dass der erste, reguläre Arbeitsmarkt nicht konkurrenziert wird.
 
-b) Integrationszulagen (Art. 15 SHG)
+###### Art. 8 b) Beratungs- und Hilfsangebote (Art. 37 SHG)
 
-1
+<sup>1</sup> Beiträge an Organisationen, die spezielle Beratungs- und Hilfsangebote im sozialen Bereich anbieten, können ausgerichtet werden, wenn
 
-Hilfsbedürftigen Personen über 16 Jahren kann eine monatliche Integrationszulage von Fr. 200.-- ausgerichtet werden, wenn sie wegen ihrer Betreuungsaufgabe weder einer Erwerbstätigkeit noch einer ausserfamiliären Integrationsaktivität nachgehen können (Integrationszulage (IZU) für Nicht-Erwerbstätige).
-2
+- a) das Angebot einem Bedarf des Kantons und einer Mehrheit der Gemeinden entspricht und
+- b) eine fachkundige Beratung durch ausgebildetes Personal gewährleistet ist.
 
-Hilfsbedürftigen Personen über 16 Jahren kann eine monatliche Integrationszulage von Fr. 100.-- ausgerichtet werden, wenn sie trotz ausgewiesener
-Bereitschaft zur Erbringung von Eigenleistungen nicht in der Lage sind, eine
-besondere Integrationsleistung zu erbringen (minimale Integrationszulage
-(MIZ)).
-Art. 5
+<sup>2</sup> Als Beratungs- und Hilfsangebote gelten auch Projekte, die eine Beratung oder Hilfestellung im sozialen Bereich abklären oder vorbereiten.
 
-c) Wegzug aus der Gemeinde (Art. 3 und 16 SHG)
+###### Art. 9 c) Zuständigkeit (Art. 36–38 SHG)
 
-1
+<sup>1</sup> Über Art und Höhe der Beiträge und den Abschluss von Leistungsvereinbarungen gemäss Art. 36 bis 38 SHG entscheidet das Departement Gesundheit und Soziales. \*
 
-Sozialhilfeleistungen werden längstens für die Zeit der örtlichen Zuständigkeit ausgerichtet. Mit dem Wegzug aus der Gemeinde endet die Sozialhilfeunterstützung.
-Art. 6
+###### Art. 10 Inkrafttreten
 
-Verkehr mit anderen Kantonen (Art. 32 SHG)
+<sup>1</sup> Diese Verordnung tritt am 1. Januar 2009 in Kraft.
 
-1
+Lf. Nr. / Abl. 1096
 
-Zuständiges Departement im Sinne des Gesetzes ist das Departement Inneres und Kultur. Der Verkehr mit den anderen Kantonen geht über die
-Fachstelle. Das Departement ist zuständig für Beschlüsse und Beschwerden
-gemäss Bundesrecht.1)
+# Änderungstabelle - Nach Beschluss
 
-1)
+| Beschluss | Inkrafttreten | Element | Änderung | Lf. Nr. / Abl. |
+|---|---|---|---|---|
+| 16.12.2008 | 01.01.2009 | Erlass | Erstfassung | 1096 |
+| 11.05.2015 | 01.01.2016 | Art. 1 Abs. 1 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 6 Abs. 1 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 9 Abs. 1 | geändert | 1287 / 2015, S. 588 |
 
-2
+# Änderungstabelle - Nach Artikel
 
-Art. 34 Zuständigkeitsgesetz (ZUG; SR 851.1)
+| Element | Beschluss | Inkrafttreten | Änderung | Lf. Nr. / Abl. |
+|---|---|---|---|---|
+| Erlass | 16.12.2008 | 01.01.2009 | Erstfassung | 1096 |
+| Art. 1 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 6 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 9 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
 
-Ausserrhodische Gesetzessammlung
-
-Art. 7
-
-851.11
-
-Finanzierung
-a) Integration in den Arbeitsmarkt (Art. 36 SHG)
-
-1
-
-Bei der Unterstützung von Beschäftigungsprogrammen im Sozialbereich ist
-darauf zu achten, dass der erste, reguläre Arbeitsmarkt nicht konkurrenziert
-wird.
-Art. 8
-
-b) Beratungs- und Hilfsangebote (Art. 37 SHG)
-
-1
-
-Beiträge an Organisationen, die spezielle Beratungs- und Hilfsangebote im
-sozialen Bereich anbieten, können ausgerichtet werden, wenn
-a)
-b)
-
-das Angebot einem Bedarf des Kantons und einer Mehrheit der Gemeinden entspricht und
-eine fachkundige Beratung durch ausgebildetes Personal gewährleistet ist.
-
-2
-
-Als Beratungs- und Hilfsangebote gelten auch Projekte, die eine Beratung
-oder Hilfestellung im sozialen Bereich abklären oder vorbereiten.
-Art. 9
-
-c) Zuständigkeit (Art. 36–38 SHG)
-
-1
-
-Über Art und Höhe der Beiträge und den Abschluss von Leistungsvereinbarungen gemäss Art. 36 bis 38 SHG entscheidet das Departement Inneres
-und Kultur.
-Art. 10
-1
-
-Inkrafttreten
-
-Diese Verordnung tritt am 1. Januar 2009 in Kraft.
-
-3
+[^1]: SHG (bGS 851.1)
+[^2]: Art. 34 Zuständigkeitsgesetz (ZUG; SR 851.1)
