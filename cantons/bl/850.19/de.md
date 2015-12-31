@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "850.19"
 title: "Kantonale Asylverordnung"
 lang: "de"
-version: "2014-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/850.19/versions/1375/show_as_json"
+version: "2016-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/850.19/versions/1406/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3422"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Kantonale Asylverordnung
 
 (kAV)
 
-Vom 16.10.2007 (Stand 01.01.2014)
+Vom 16.10.2007 (Stand 01.01.2016)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -155,7 +155,7 @@ beschliesst:
 
 ###### § 16 Herabsetzung
 
-<sup>1</sup> Die Unterstützung darf aufgrund schuldhafter Verletzung der Pflichten höchstens um 1/5 der Unterstützungen gemäss den §§ 8 - 10 herabgesetzt werden.
+<sup>1</sup> Die Unterstützung darf aufgrund schuldhafter Verletzung der Pflichten höchstens um 30% der Unterstützungen gemäss den §§ 8 und 9 herabgesetzt werden. Im Übrigen gelten die Bestimmungen der §§ 17a und 18 der Sozialhilfeverordnung[^4] sinngemäss. \*
 
 ###### § 17 Überprüfung von Arztzeugnissen durch den Vertrauensarzt
 
@@ -169,13 +169,13 @@ beschliesst:
 
 <sup>1</sup> Der Kanton entschädigt die Gemeinden für die Kosten für die Betreuung, Unterbringung, Unterstützung und Verwaltung \*
 
-- a. der bedürftigen Personen gemäss § 1 Buchstaben a, b und c pauschal mit CHF 36.50 pro Person und Tag,
+- a. \* der bedürftigen Personen gemäss § 1 Buchstaben a, b und c pauschal mit CHF 37.50 pro Person und Tag,
 - b. der bedürftigen Personen gemäss § 1 Buchstaben d und e pauschal mit CHF 30 pro Person und Tag.
 
 <sup>1 <sup>bis</sup></sup> Er entschädigt die Gemeinden für die Kosten der obligatorischen Kranken- und Unfallversicherung der bedürftigen Personen gemäss § 1 \*
 
 - a. für die Prämien pauschal in der Höhe der regionalen Durchschnittsprämie für Erwachsene, junge Erwachsene und Kinder pro Person und Tag;
-- b. für die Franchisen und Selbstbehalte pauschal nach Massgabe von Artikel 103 Absätze 1 bzw. 2 der Verordnung vom 27. Juni 1995[^4] über die Krankenversicherung (KVV) für die Altersguppe pro Person und Tag.
+- b. für die Franchisen und Selbstbehalte pauschal nach Massgabe von Artikel 103 Absätze 1 bzw. 2 der Verordnung vom 27. Juni 1995[^5] über die Krankenversicherung (KVV) für die Altersguppe pro Person und Tag.
 
 <sup>2</sup> Von den Beträgen gemäss Absatz 1 werden die an die Unterstützung angerechneten Einkünfte abgezogen.
 
@@ -201,11 +201,11 @@ beschliesst:
 
 ###### § 20 Änderung der Sozialhilfeverordnung
 
-<sup>1</sup> Die Sozialhilfeverordnung (SHV) vom 25. September 2001[^5] wird wie folgt geändert: ...[^6]
+<sup>1</sup> Die Sozialhilfeverordnung (SHV) vom 25. September 2001[^6] wird wie folgt geändert: ...[^7]
 
 ###### § 21 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Die Kantonale Asylverordnung (kAV) vom 20. Februar 2001[^7] wird aufgehoben.
+<sup>1</sup> Die Kantonale Asylverordnung (kAV) vom 20. Februar 2001[^8] wird aufgehoben.
 
 ###### § 22 Inkrafttreten
 
@@ -231,6 +231,8 @@ GS 36.0303
 | 29.10.2013 | 01.01.2014 | § 7 Abs. 3 | eingefügt | GS 38.290 |
 | 29.10.2013 | 01.01.2014 | § 18 Abs. 3, Bst. a. | geändert | GS 38.290 |
 | 29.10.2013 | 01.01.2014 | § 18 Abs. 3, Bst. a<sup>bis</sup>. | eingefügt | GS 38.290 |
+| 24.11.2015 | 01.01.2016 | § 16 Abs. 1 | geändert | GS 2015.072 |
+| 24.11.2015 | 01.01.2016 | § 18 Abs. 1, Bst. a. | geändert | GS 2015.072 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -245,7 +247,9 @@ GS 36.0303
 | § 11 | 27.09.2011 | 01.11.2011 | totalrevidiert | GS 37.645 |
 | § 15 Abs. 3 | 26.05.2009 | 01.06.2009 | geändert | GS 36.1106 |
 | § 15 Abs. 5 | 26.05.2009 | 01.06.2009 | geändert | GS 36.1106 |
+| § 16 Abs. 1 | 24.11.2015 | 01.01.2016 | geändert | GS 2015.072 |
 | § 18 Abs. 1 | 05.07.2011 | 01.01.2012 | geändert | GS 37.605 |
+| § 18 Abs. 1, Bst. a. | 24.11.2015 | 01.01.2016 | geändert | GS 2015.072 |
 | § 18 Abs. 1 <sup>bis</sup> | 27.09.2011 | 01.01.2012 | eingefügt | GS 37.645 |
 | § 18 Abs. 3, Bst. a. | 29.10.2013 | 01.01.2014 | geändert | GS 38.290 |
 | § 18 Abs. 3, Bst. a<sup>bis</sup>. | 29.10.2013 | 01.01.2014 | eingefügt | GS 38.290 |
@@ -254,7 +258,8 @@ GS 36.0303
 [^1]: SGS 100, GS 29.276
 [^2]: SGS 850, GS 34.143
 [^3]: SGS 850.11, GS 34.262
-[^4]: SR 832.102
-[^5]: SGS 850.11, GS 34.262
-[^6]: GS 36.308
-[^7]: GS 34.49, SGS 850.19
+[^4]: SGS 850.11, GS 34.0262
+[^5]: SR 832.102
+[^6]: SGS 850.11, GS 34.262
+[^7]: GS 36.308
+[^8]: GS 34.49, SGS 850.19
