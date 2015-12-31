@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "721.81"
 title: "Verordnung des Regierungsrates zum Wassernutzungsgesetz"
 lang: "de"
-version: "2012-04-14"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/721.81/versions/854/show_as_json"
+version: "2016-01-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/721.81/versions/2215/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17968"
 format: "lexwork"
 ---
@@ -13,7 +13,9 @@ format: "lexwork"
 
 Verordnung des Regierungsrates zum Wassernutzungsgesetz
 
-vom 07.12.1999 (Stand 14.04.2012)
+(WNV)
+
+vom 07.12.1999 (Stand 01.01.2016)
 
 # 1. Allgemeine Bestimmungen
 
@@ -56,9 +58,9 @@ vom 07.12.1999 (Stand 14.04.2012)
 
 <sup>1</sup> Einer Bewilligung zur Nutzung öffentlichen Wassers bedürfen:
 
-- 1. die räumliche Nutzung von Oberflächengewässern durch Bauten und Anlagen gemäss § 25 Ziffer 1 des Gesetzes von weniger als vier Monaten Dauer;
+- 1. die räumliche Nutzung von Oberflächengewässern durch Bauten und Anlagen gemäss § 25 Ziff. 1 des Gesetzes von weniger als vier Monaten Dauer;
 - 2. die Entnahme von Grund- oder Oberflächenwasser zur Bewässerung von weniger als zwei Monaten Dauer;
-- 3. die Materialentnahmen gemäss § 25 Ziffer 3 des Gesetzes bis zu einer Menge von 500 m³.
+- 3. die Materialentnahmen gemäss § 25 Ziff. 3 des Gesetzes bis zu einer Menge von 500 m³.
 
 ###### § 5 Grundsätze für die Erteilung von Konzessionen oder Bewilligungen
 
@@ -91,13 +93,15 @@ vom 07.12.1999 (Stand 14.04.2012)
 
 ###### § 7 Verzicht auf öffentliche Auflage
 
-<sup>1</sup> Vorhaben von untergeordneter Bedeutung im Sinne von § 13 Absatz 4 des Gesetzes, bei denen auf eine öffentliche Auflage verzichtet werden kann, sind insbesondere:
+<sup>1</sup> Vorhaben von untergeordneter Bedeutung im Sinne von § 13 Abs. 4 des Gesetzes, bei denen auf eine öffentliche Auflage verzichtet werden kann, sind insbesondere:
 
 - 1. Vorhaben, die der Bewilligungspflicht nach § 4 unterstehen;
 - 2. Wasserentnahmen aus Grundwasser und Oberflächengewässern von weniger als 100 l/min;
-- 3. die räumliche Nutzung von Oberflächengewässern durch Bauten und Anlagen gemäss § 25 Ziffer 1 des Gesetzes, wenn die der allgemeinen Nutzung entzogene Fläche weniger als 100 m² beträgt.
+- 3. die räumliche Nutzung von Oberflächengewässern durch Bauten und Anlagen gemäss § 25 Ziff. 1 des Gesetzes, wenn die der allgemeinen Nutzung entzogene Fläche weniger als 100 m² beträgt.
 
 <sup>2</sup> Die öffentliche Auflage kann bei Konzessions- oder Bewilligungserneuerungen für Einrichtungen, welche nur auf Zusehen hin und unter Vorbehalt der Rechte Dritter konzessioniert oder bewilligt werden, unterbleiben.
+
+<sup>3</sup> Vorhaben nach Abs. 1 und Abs. 2 sind den Anstössern schriftlich mitzuteilen. Die Mitteilung enthält den Hinweis, dass innert 20 Tagen ab Zustellung gegen das Vorhaben Einsprache im Sinne von § 14 des Gesetzes erhoben werden kann. \*
 
 ###### § 8 Einreichung des Gesuchs
 
@@ -113,46 +117,46 @@ vom 07.12.1999 (Stand 14.04.2012)
 
 ###### § 10 Massgebliche Bruttofläche
 
-<sup>1</sup> Als massgebliche Bruttofläche für die Festlegung der Gebühr nach § 17 Absatz 1 Ziffer 3 des Gesetzes gilt:
+<sup>1</sup> Als massgebliche Bruttofläche für die Festlegung der Gebühr nach § 17 Abs. 1 Ziff. 3 des Gesetzes gilt:
 
-- 1. Länge x Breite gemäss Schiffsausweis für Einzelboote an Bojen oder Pfählen;
+- 1. \* …
 - 2. \* bei Bauten und Anlagen wie Stege, Platten, Wege, Schlipfe oder Gebäude im Hochwasserprofil diejenige Fläche, welche der allgemeinen Nutzung ganz oder weitgehend entzogen wird;
-- 3. bei Hafen oder Steganlagen sowie bei Bojenfeldern privater Konzessionsnehmer diejenige Fläche im Hochwasserprofil, welche tatsächlich oder aufgrund von Abgrenzungseinrichtungen, wie Pfählen, Ketten, schwimmenden Balken, Ufermauern oder Schüttungen der allgemeinen Nutzung entzogen wird. Die Fläche wird in der Regel in der Konzession planlich festgelegt.
+- 3. \* bei Hafen- oder Steganlagen diejenige Fläche im Hochwasserprofil, welche tatsächlich oder aufgrund von Abgrenzungseinrichtungen, wie Pfählen, Ketten, schwimmenden Balken, Ufermauern oder Schüttungen der allgemeinen Nutzung entzogen wird. Die Fläche wird in der Regel in der Konzession planlich festgelegt.
 
 ###### § 10a \* Tarife
 
-<sup>1</sup> Die Verleihungsgebühr pro Jahr und pro m² massgeblicher Bruttofläche beträgt für:
+<sup>1</sup> Die Verleihungsgebühr pro Jahr und pro m² massgeblicher Bruttofläche beträgt für: \*
 
-- 1. Plattenwege, deren Platten ohne Abstand verlegt sind
-- 2. Plattenwege, deren Platten mit einem Abstand von mindestens 20 cm verlegt sind
-- 3. Treppen aus Holz
-- 4. Treppen aus anderen Materialien
-- 5. Schlipfe aus Beton
-- 6. Schlipfe aus Kies oder ähnlichem Material
-- 7. Stege in lichtundurchlässiger Konstruktion
-- 8. Stege in lichtdurchlässiger Konstruktion
-- 9. Mauern aus Beton
-- 10. Mauern aus Naturstein
-- 11. Bootsgebäude
-- 12. Badehäuser
-- 13. Badehäuser auf Stelzen
-- 14. Flosse
-- 15. Gleisanlagen
-- 16. Molen
-- 17. Bootsstationierungsflächen
-- 18. Bootsmanövrierflächen
+- 1. \* Plattenwege, deren Platten ohne Abstand verlegt sind
+- 2. \* Plattenwege, deren Platten mit einem Abstand von mindestens 20 cm verlegt sind
+- 3. \* Treppen aus Holz
+- 4. \* Treppen aus anderen Materialien
+- 5. \* Schlipfe aus Beton
+- 6. \* Schlipfe aus Kies oder ähnlichem Material
+- 7. \* Stege in lichtundurchlässiger Konstruktion
+- 8. \* Stege in lichtdurchlässiger Konstruktion
+- 9. \* Mauern aus Beton
+- 10. \* Mauern aus Naturstein
+- 11. \* Bootsgebäude
+- 12. \* Badehäuser
+- 13. \* Badehäuser auf Stelzen
+- 14. \* Flosse
+- 15. \* Gleisanlagen
+- 16. \* Molen
+- 17. \* Bootsstationierungsflächen
+- 18. \* Bootsmanövrierflächen
 
-<sup>2</sup> Zur Bestimmung der Verleihungsgebühr für andere Nutzungen ordnet die Konzessions- oder Bewilligungsbehörde die entsprechende Nutzung einer Tarifposition gemäss Absatz 1 zu.
+<sup>2</sup> Zur Bestimmung der Verleihungsgebühr für andere Nutzungen ordnet die Konzessions- oder Bewilligungsbehörde die entsprechende Nutzung einer Tarifposition gemäss Abs. 1 zu.
 
-<sup>3</sup> Für gewerbliche Nutzungen beträgt die Verleihungsgebühr für Bootsmanövrierflächen Fr. 2.50, in allen andern Fällen Fr. 10.– pro Jahr und m².
+<sup>3</sup> Für gewerbliche Nutzungen beträgt die Verleihungsgebühr für Bootsmanövrierflächen Fr. 4, in den übrigen Fällen Fr. 13 pro Jahr und m². Für gewerblich genutzte Bojen beträgt die Gebühr pauschal Fr. 500 pro Boje. \*
 
-<sup>4</sup> Konzessions- oder bewilligungspflichtige Bauten- oder Anlagen, die nach § 10 des Gesetzes zum Schutz und zur Pflege der Natur und der Heimat[^2] geschützt sind, gelten als Wassernutzungen zu öffentlichen Zwecken im Sinne von § 17 Absatz 3 des Gesetzes.
+<sup>4</sup> Für Bauten und Anlagen der Gemeinden im Oberflächengewässer gemäss § 25 des Gesetzes, die von jedermann benützt werden dürfen, kann auf Verleihungsgebühren verzichtet werden. \*
 
 # 3. Wasserversorgung
 
 ###### § 11 Generelles Wasserversorgungsprojekt
 
-<sup>1</sup> Dem Gesuch um Genehmigung des generellen Wasserversorgungsprojektes (GWP) gemäss § 20 Absatz 2 des Gesetzes sind mindestens ein Übersichtsplan, ein hydraulisches Schema sowie ein technischer Bericht beizulegen.
+<sup>1</sup> Dem Gesuch um Genehmigung des generellen Wasserversorgungsprojektes (GWP) gemäss § 20 Abs. 2 des Gesetzes sind mindestens ein Übersichtsplan, ein hydraulisches Schema sowie ein technischer Bericht beizulegen.
 
 <sup>2</sup> Das Amt für Umwelt kann bei Bedarf weitere Unterlagen verlangen oder verbindliche Richtlinien für die Erstellung des GWP erlassen.
 
@@ -162,9 +166,9 @@ vom 07.12.1999 (Stand 14.04.2012)
 
 <sup>1</sup> Mit Ausnahme von § 15 finden die Bestimmungen des Gesetzes Anwendung in bei Inkrafttreten hängigen Konzessionsverfahren für Wassernutzungen.
 
-###### § 13 ...[^3]
+###### § 13 ...[^2]
 
-###### § 14 ...[^4]
+###### § 14 ...[^3]
 
 ###### § 15 Inkrafttreten
 
@@ -177,10 +181,33 @@ vom 07.12.1999 (Stand 14.04.2012)
 | Element | Beschluss | Inkrafttreten | Änderung | Amtsblatt |
 |---|---|---|---|---|
 | Erlass | 07.12.1999 | 01.01.2000 | Erstfassung | 49/1999 |
+| § 7 Abs. 3 | 17.11.2015 | 01.01.2016 | eingefügt | 47/2015 |
+| § 10 Abs. 1, 1. | 17.11.2015 | 01.01.2016 | aufgehoben | 47/2015 |
 | § 10 Abs. 1, 2. | 10.04.2012 | 14.04.2012 | geändert | 15/2012 |
+| § 10 Abs. 1, 3. | 17.11.2015 | 01.01.2016 | geändert | 47/2015 |
 | § 10a | 10.04.2012 | 14.04.2012 | eingefügt | 15/2012 |
+| § 10a Abs. 1 | 17.11.2015 | 01.01.2016 | geändert | 47/2015 |
+| § 10a Abs. 1, 1. | 17.11.2015 | 01.01.2016 | geändert | 47/2015 |
+| § 10a Abs. 1, 2. | 17.11.2015 | 01.01.2016 | geändert | 47/2015 |
+| § 10a Abs. 1, 3. | 17.11.2015 | 01.01.2016 | geändert | 47/2015 |
+| § 10a Abs. 1, 4. | 17.11.2015 | 01.01.2016 | geändert | 47/2015 |
+| § 10a Abs. 1, 5. | 17.11.2015 | 01.01.2016 | geändert | 47/2015 |
+| § 10a Abs. 1, 6. | 17.11.2015 | 01.01.2016 | geändert | 47/2015 |
+| § 10a Abs. 1, 7. | 17.11.2015 | 01.01.2016 | geändert | 47/2015 |
+| § 10a Abs. 1, 8. | 17.11.2015 | 01.01.2016 | geändert | 47/2015 |
+| § 10a Abs. 1, 9. | 17.11.2015 | 01.01.2016 | geändert | 47/2015 |
+| § 10a Abs. 1, 10. | 17.11.2015 | 01.01.2016 | geändert | 47/2015 |
+| § 10a Abs. 1, 11. | 17.11.2015 | 01.01.2016 | geändert | 47/2015 |
+| § 10a Abs. 1, 12. | 17.11.2015 | 01.01.2016 | geändert | 47/2015 |
+| § 10a Abs. 1, 13. | 17.11.2015 | 01.01.2016 | geändert | 47/2015 |
+| § 10a Abs. 1, 14. | 17.11.2015 | 01.01.2016 | geändert | 47/2015 |
+| § 10a Abs. 1, 15. | 17.11.2015 | 01.01.2016 | geändert | 47/2015 |
+| § 10a Abs. 1, 16. | 17.11.2015 | 01.01.2016 | geändert | 47/2015 |
+| § 10a Abs. 1, 17. | 17.11.2015 | 01.01.2016 | geändert | 47/2015 |
+| § 10a Abs. 1, 18. | 17.11.2015 | 01.01.2016 | geändert | 47/2015 |
+| § 10a Abs. 3 | 17.11.2015 | 01.01.2016 | geändert | 47/2015 |
+| § 10a Abs. 4 | 17.11.2015 | 01.01.2016 | geändert | 47/2015 |
 
 [^1]: 631.1
-[^2]: 450.1
+[^2]: Änderung und Aufhebung bisherigen Rechtes, ABl. 1999, Seite 2551.
 [^3]: Änderung und Aufhebung bisherigen Rechtes, ABl. 1999, Seite 2551.
-[^4]: Änderung und Aufhebung bisherigen Rechtes, ABl. 1999, Seite 2551.
