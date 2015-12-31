@@ -5,25 +5,28 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/745"
 title: "Legge federale del 18 giugno 2004 sulle raccolte del diritto federale e sul Foglio federale (Legge sulle pubblicazioni ufficiali, LPubb)"
 short: "LPubb"
 lang: "it"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/745/20100101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-745-20100101-it-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/745/20160101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-745-20160101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 170.512
 Legge federale
 sulle raccolte del diritto federale e sul Foglio federale
-(Legge sulle pubblicazioni ufficiali, LPubl)
-del 18 giugno 2004 (Stato 1° gennaio 2010)
+(Legge sulle pubblicazioni ufficiali, LPubb)1
+del 18 giugno 2004 (Stato 1° gennaio 2016)
 
 L’Assemblea federale della Confederazione Svizzera,
-visto l’articolo 173 capoverso 2 della Costituzione federale (Cost.)1;
-visto il messaggio del Consiglio federale del 22 ottobre 20032,
+visto l’articolo 173 capoverso 2 della Costituzione federale (Cost.)2;
+visto il messaggio del Consiglio federale del 22 ottobre 20033,
 decreta:
 
-Sezione 1: Oggetto
+Sezione 1: Disposizioni generali4
 Art. 1
-La presente legge disciplina la pubblicazione:
+
+Oggetto5
+
+La presente legge disciplina la pubblicazione da parte della Cancelleria federale:6
 a.
 
 delle raccolte del diritto federale (Raccolta ufficiale delle leggi federali, RU e
@@ -31,7 +34,52 @@ Raccolta sistematica del diritto federale, RS);
 
 b.
 
-del Foglio federale (FF).
+del Foglio federale (FF);
+
+c.7
+
+di altri testi connessi con la legislazione.
+
+Art. 1a8
+
+Pubblicazione in linea
+
+1 La pubblicazione secondo la presente legge avviene in modo centralizzato per il
+
+tramite di una piattaforma in linea pubblicamente accessibile (piattaforma di pubblicazione).
+2 …9
+
+RU 2004 4929
+Nuovo testo giusta il n. I della LF del 26 set. 2014, in vigore dal 1° gen. 2016
+(RU 2015 3977; FF 2013 6069).
+2
+RS 101
+3
+FF 2003 6699
+4
+Nuovo testo giusta il n. I della LF del 26 set. 2014, in vigore dal 1° gen. 2016
+(RU 2015 3977; FF 2013 6069).
+5
+Introdotta dal n. I della LF del 26 set. 2014, in vigore dal 1° gen. 2016 (RU 2015 3977;
+FF 2013 6069).
+6
+Nuovo testo giusta il n. I della LF del 26 set. 2014, in vigore dal 1° gen. 2016
+(RU 2015 3977; FF 2013 6069).
+7
+Introdotta dal n. I della LF del 26 set. 2014, in vigore dal 1° gen. 2016 (RU 2015 3977;
+FF 2013 6069).
+8
+Introdotto dal n. I della LF del 26 set. 2014, in vigore dal 1° gen. 2016 (RU 2015 3977;
+FF 2013 6069).
+9
+Entra in vigore ulteriormente.
+1
+
+1
+
+170.512
+
+Disposizioni generali delle autorità federali ufficiali
 
 Sezione 2: Raccolta ufficiale delle leggi federali
 Art. 2
@@ -73,18 +121,7 @@ h.
 
 i decreti federali semplici, se lo decide l’Assemblea federale.
 
-RU 2004 4929
-1
-RS 101
-2
-FF 2003 6699
-
-1
-
-170.512
 Art. 3
-
-Pubblicazioni ufficiali
 
 Trattati e risoluzioni internazionali
 
@@ -92,38 +129,55 @@ Trattati e risoluzioni internazionali
 
 a.
 
-i trattati internazionali che sottostanno a referendum secondo gli articoli 140
-capoverso 1 lettera b e 141 capoverso 1 lettera d Cost.;
+i trattati e le risoluzioni internazionali che sottostanno a referendum obbligatorio secondo l’articolo 140 capoverso 1 lettera b Cost. o a referendum
+facoltativo secondo l’articolo 141 capoverso 1 lettera d Cost.;
 
 b.
 
-gli altri trattati internazionali che contengono norme di diritto o che autorizzano ad emanarne;
-
-c.
-
-le risoluzioni che contengono norme di diritto, o che autorizzano ad emanarne, di organizzazioni e organismi istituiti da trattati internazionali.
+gli altri trattati e risoluzioni internazionali che contengono norme di diritto o
+che autorizzano ad emanarne.10
 
 2 Il Consiglio federale può decidere di pubblicare nella RU anche trattati e risoluzioni
 
 che non contengono norme di diritto.
-3 I trattati la cui durata di validità non supera i sei mesi e i trattati di portata limitata
+3 Il Consiglio federale stabilisce le condizioni secondo cui i trattati e le risoluzioni con
 
-non sono pubblicati. Il Consiglio federale disciplina le eccezioni.
+durata di validità non superiore ai sei mesi nonché quelli di portata limitata non sono
+pubblicati nella RU.11
 Art. 4
 
-Trattati tra Confederazione e Cantoni
+Trattati tra Confederazione e Cantoni nonché trattati intercantonali12
 
 Nella RU sono pubblicati:
 a.
 
+10
+11
+12
+
+2
+
 i trattati tra Confederazione e Cantoni che contengono norme di diritto o
 autorizzano ad emanarne;
 
+Nuovo testo giusta il n. I della LF del 26 set. 2014, in vigore dal 1° gen. 2016
+(RU 2015 3977; FF 2013 6069).
+Nuovo testo giusta il n. I della LF del 26 set. 2014, in vigore dal 1° gen. 2016
+(RU 2015 3977; FF 2013 6069).
+Nuovo testo giusta il n. I della LF del 26 set. 2014, in vigore dal 1° gen. 2016
+(RU 2015 3977; FF 2013 6069).
+
+L sulle pubblicazioni ufficiali
+
 b.
 
-altri trattati tra Confederazione e Cantoni, se lo decide il Consiglio federale.
+170.512
 
-Art. 5
+altri trattati tra Confederazione e Cantoni, se lo decide il Consiglio federale;
+
+c.13 i trattati intercantonali che la Confederazione ha dichiarato di obbligatorietà
+generale (art. 48a Cost.).
+Art. 514
 
 Pubblicazione mediante rimando
 
@@ -133,57 +187,74 @@ pubblicazione nella RU vi sono menzionati soltanto con il titolo e un rimando o
 l’indicazione dell’ente presso cui possono essere ottenuti, segnatamente se:
 a.
 
-concernono solo una piccola cerchia di persone;
+concernono solo una cerchia ristretta di persone;
 
-b.
+b
 
 sono di natura tecnica e si rivolgono solo a specialisti;
 
 c.
 
-devono essere pubblicati in un altro formato.
+devono essere pubblicati in un formato che non si presta alla pubblicazione
+nella RU; o
 
-2 Sono menzionati nella RU solo con il titolo e un rimando o l’indicazione dell’ente
+d.
 
-presso cui possono essere ottenuti anche i testi:
-a.
+una legge federale o un’ordinanza dell’Assemblea federale ne ordina la pubblicazione al di fuori della RU.
 
-per i quali una legge federale o un’ordinanza dell’Assemblea federale ordina
-la pubblicazione al di fuori della RU;
+2 I testi di cui agli articoli 2–4 pubblicati in un altro organo di pubblicazione
+accessibile gratuitamente in Svizzera sono menzionati nella RU solo con il titolo e un
+rimando a tale organo oppure con l’indicazione dell’ente presso cui possono essere
+ottenuti.
+3 Sono applicabili gli articoli 6–10 e 14.
 
-b.
-
-pubblicati in un organo ufficiale accessibile in Svizzera.
-
-3 I testi di cui ai capoversi 1 e 2 sono pubblicati in un altro organo di pubblicazione o
-
-mediante tiratura separata oppure sono forniti, su richiesta, dall’ufficio competente.
-Gli articoli 6–10 e 14 sono applicabili.
-Art. 6
+Art. 615
 
 Eccezioni all’obbligo di pubblicazione
 
-Gli atti normativi e i trattati internazionali che devono essere tenuti segreti nell’interesse della difesa nazionale non sono pubblicati nella RU.
+1 Non sono pubblicati nella RU gli atti normativi della Confederazione nonché i
 
-2
+trattati e le risoluzioni internazionali che devono essere tenuti segreti per salvaguardare la sicurezza interna o esterna della Svizzera oppure in virtù di obblighi internazionali.
+2 Se i testi di cui al capoverso 1 prevedono obblighi individuali, sono vincolate
 
-170.512
+soltanto le persone alle quali sono rese note le disposizioni corrispondenti.
+Art. 716
 
-Legge
-
-Art. 7
-
-Pubblicazione ordinaria e straordinaria
+Pubblicazione ordinaria, urgente e straordinaria
 
 1 I testi di cui agli articoli 2–4 sono pubblicati nella RU almeno cinque giorni prima
 
 della loro entrata in vigore.
-2 I trattati la cui data d’entrata in vigore non è ancora nota al momento della loro
+2 I trattati e le risoluzioni di cui agli articoli 3 e 4 la cui data d’entrata in vigore non è
 
-approvazione sono pubblicati appena ne è resa nota l’entrata in vigore.
-3 Un atto normativo è pubblicato dapprima in via straordinaria se ciò è indispensabile
+ancora nota al momento della loro approvazione sono pubblicati appena ne è resa nota
+l’entrata in vigore.
+13
+14
+15
+16
 
-per assicurarne l’efficacia, per motivi di urgenza (art. 165 Cost.) o a causa di circostanze straordinarie.
+Introdotta dal n. I della LF del 26 set. 2014, in vigore dal 1° gen. 2016 (RU 2015 3977;
+FF 2013 6069).
+Nuovo testo, ad eccezione del cpv. 1 della frase introduttiva, giusta il n. I della LF del
+26 set. 2014, in vigore dal 1° gen. 2016 (RU 2015 3977; FF 2013 6069).
+Nuovo testo giusta il n. I della LF del 26 set. 2014, in vigore dal 1° gen. 2016
+(RU 2015 3977; FF 2013 6069).
+Nuovo testo giusta il n. I della LF del 26 set. 2014, in vigore dal 1° gen. 2016
+(RU 2015 3977; FF 2013 6069).
+
+3
+
+170.512
+
+Disposizioni generali delle autorità federali ufficiali
+
+3 Un testo è pubblicato eccezionalmente al più tardi il giorno dell’entrata in vigore
+
+(pubblicazione urgente) se ciò è indispensabile per assicurarne l’efficacia.
+4 Se la piattaforma di pubblicazione non è accessibile, i testi sono pubblicati con altri
+
+mezzi (pubblicazione straordinaria).
 Art. 8
 
 Effetti giuridici della pubblicazione
@@ -199,52 +270,63 @@ salvo l’articolo 7 capoverso 3.
 
 addurre la prova che non ne ha avuto conoscenza né poteva averne anche usando tutta
 la diligenza richiesta dalle circostanze.
-Art. 9
-
-Versione determinante
-
-1 Per gli atti normativi e i trattati tra Confederazione e Cantoni è determinante la
-
-versione pubblicata nell’edizione stampata della RU. Se il testo vi è menzionato solo
-con il titolo corredato di un rimando o dell’indicazione dell’ente presso cui può essere
-ottenuto, la versione determinante è quella cui si rimanda.
-2 La versione determinante dei trattati internazionali e delle risoluzioni internazionali
-
-è stabilita dalle rispettive disposizioni.
+Art. 917
 Art. 10
 
 Rettifiche formali
 
-1 Per gli atti normativi del Consiglio federale, dei Dipartimenti e degli Uffici, la
+1 La Cancelleria federale rettifica nella RU gli errori che modificano il senso e le
 
-Cancelleria federale rettifica nella RU gli errori che ne modificano il senso e le
-formulazioni che non corrispondono alla decisione dell’autorità che li ha emanati.
+formulazioni che non corrispondono alla decisione dell’autorità competente:
+a.
+
+in atti normativi della Confederazione, fatti salvi quelli dell’Assemblea federale: sotto la propria responsabilità;
+
+b.
+
+in trattati e risoluzioni internazionali: d’intesa con le parti contraenti.18
+
 2 Le rettifiche degli atti normativi dell’Assemblea federale sono rette dall’articolo 58
 
-della legge del 13 dicembre 20023 sul Parlamento.
+della legge del 13 dicembre 200219 sul Parlamento.
+3 D’intesa con la Commissione di redazione dell’Assemblea federale, la Cancelleria
+federale rettifica nella RU gli errori sorti in atti normativi dell’Assemblea federale al
+momento della pubblicazione.20
 
-3
+17
+18
+19
+20
 
+4
+
+Abrogato dal n. I della LF del 26 set. 2014, con effetto dal 1° gen. 2016 (RU 2015 3977;
+FF 2013 6069).
+Nuovo testo giusta il n. I della LF del 26 set. 2014, in vigore dal 1° gen. 2016
+(RU 2015 3977; FF 2013 6069).
 RS 171.10
+Introdotto dal n. I della LF del 26 set. 2014, in vigore dal 1° gen. 2016 (RU 2015 3977;
+FF 2013 6069).
 
-3
+L sulle pubblicazioni ufficiali
 
 170.512
 
-Pubblicazioni ufficiali
-
 Sezione 3: Raccolta sistematica del diritto federale
-Art. 11
+Art. 1121
 
 Contenuto
 
-1 La RS è un repertorio, messo a punto e ordinato per materie, degli atti normativi
+La RS è un repertorio consolidato, ordinato per materie e costantemente aggiornato:
+a.
 
-federali, dei trattati e risoluzioni internazionali nonché dei trattati tra Confederazione
-e Cantoni pubblicati nella RU e ancora in vigore, come pure delle costituzioni cantonali. Essa è aggiornata periodicamente.
-2 Il Consiglio federale disciplina i casi in cui i testi di breve durata di validità non sono
+dei testi pubblicati nella RU, ad eccezione dei decreti federali che non contengono norme di diritto e concernenti l’approvazione di trattati o risoluzioni
+internazionali; e
 
-inseriti nella RS.
+b.
+
+delle costituzioni cantonali.
+
 Art. 12
 
 Rettifiche e adeguamenti informali
@@ -257,30 +339,20 @@ modificano il senso del testo.
 nenti indicazioni quali le designazioni di unità amministrative, i rimandi o le abbreviazioni.
 3 Le rettifiche degli atti normativi dell’Assemblea federale sono rette dall’articolo 58
 
-della legge del 13 dicembre 20024 sul Parlamento.
+della legge del 13 dicembre 200222 sul Parlamento.
 
 Sezione 4: Foglio federale
 Art. 13
 1 Nel Foglio federale sono pubblicati:
-
-4
-
-4
 
 a.
 
 i messaggi e i disegni del Consiglio federale per atti normativi dell’Assemblea
 federale;
 
-b.
-
-i rapporti e i progetti delle commissioni dell’Assemblea federale per atti
-normativi dell’Assemblea federale;
-
-c.
-
-altri rapporti o pareri del Consiglio federale, delle commissioni dell’Assemblea federale o dei Tribunali della Confederazione;
-
+b.23 i rapporti e i progetti delle commissioni dell’Assemblea federale per atti
+normativi dell’Assemblea federale e i relativi pareri del Consiglio federale;
+c.24 …
 d.
 
 i decreti federali concernenti modifiche costituzionali e quelli che approvano i
@@ -294,30 +366,99 @@ f.
 
 i decreti federali semplici che non sono pubblicati nella RU in virtù dell’articolo 2 lettera h;
 
+fbis.25 le istruzioni del Consiglio federale;
+21
+22
+23
+24
+
+Nuovo testo giusta il n. I della LF del 26 set. 2014, in vigore dal 1° gen. 2016
+(RU 2015 3977; FF 2013 6069).
+RS 171.10
+Nuovo testo giusta il n. I della LF del 26 set. 2014, in vigore dal 1° gen. 2016
+(RU 2015 3977; FF 2013 6069).
+Abrogata dal n. I della LF del 26 set. 2014, con effetto dal 1° gen. 2016 (RU 2015 3977;
+FF 2013 6069).
+
+5
+
+170.512
 g.
+
+Disposizioni generali delle autorità federali ufficiali
 
 altri testi che vi devono essere inseriti secondo la legislazione federale.
 
-RS 171.10
+2 Nel Foglio federale possono inoltre essere pubblicati:
 
-170.512
+a.
 
-Legge
+rapporti, pareri oppure convenzioni del Consiglio federale, delle commissioni
+dell’Assemblea federale o dei Tribunali della Confederazione la cui pubblicazione non sia prescritta dal capoverso 1;
 
-2 Nel Foglio federale possono inoltre essere pubblicate decisioni, istruzioni e comu-
+b.
 
-nicazioni del Consiglio federale, dell’Amministrazione federale e di organizzazioni o
-persone di diritto pubblico o privato cui sono affidati compiti amministrativi, ma che
-non fanno parte dell’Amministrazione federale.
+decisioni e comunicazioni del Consiglio federale;
+
+c.
+
+decisioni, istruzioni e comunicazioni dell’Amministrazione federale e di
+organizzazioni o persone di diritto pubblico o privato cui sono affidati compiti
+amministrativi, ma che non fanno parte dell’Amministrazione federale.26
+
 3 Ove sembri opportuno, la pubblicazione può limitarsi al titolo, corredato di un
 
 rimando o dell’indicazione dell’ente presso cui il testo può essere ottenuto (art. 5).
 4 Alla rettifica dei testi si applica per analogia l’articolo 10.
 
+Sezione 4a:27 Ulteriori testi pubblicati sulla piattaforma di
+pubblicazione
+Art. 13a
+1 Sulla piattaforma di pubblicazione sono inoltre pubblicati:
+
+a.28 …
+b.
+
+i documenti relativi alle procedure di consultazione e alle indagini conoscitive
+ai sensi della legge del 18 marzo 200529 sulla consultazione;
+
+c.
+
+le versioni previgenti dei testi del diritto federale;
+
+d.
+
+le traduzioni di pubblicazioni ufficiali, in particolare in romancio e in inglese.
+
+2 Il Consiglio federale può prevedere che sulla piattaforma di pubblicazione siano
+
+pubblicati altri testi connessi con la legislazione.
+
+25
+26
+27
+28
+29
+
+6
+
+Introdotta dal n. I della LF del 26 set. 2014, in vigore dal 1° gen. 2016 (RU 2015 3977;
+FF 2013 6069).
+Nuovo testo giusta il n. I della LF del 26 set. 2014, in vigore dal 1° gen. 2016
+(RU 2015 3977; FF 2013 6069).
+Introdotta dal n. I della LF del 26 set. 2014, in vigore dal 1° gen. 2016 (RU 2015 3977;
+FF 2013 6069).
+Entra in vigore ulteriormente.
+RS 172.061
+
+L sulle pubblicazioni ufficiali
+
+170.512
+
 Sezione 5: Disposizioni comuni
 Art. 14
 
-Pubblicazione nelle lingue ufficiali
+Lingue dei testi pubblicati30
 
 1 La pubblicazione è fatta contemporaneamente nelle lingue ufficiali tedesco, fran-
 
@@ -340,106 +481,202 @@ gli interessati usino tali testi esclusivamente nella lingua originale.
 
 regione linguistica interessata le decisioni e le comunicazioni dell’Amministrazione
 federale e di organizzazioni o persone di diritto pubblico o privato secondo l’articolo 13 capoverso 2, per quanto tali decisioni e comunicazioni siano rilevanti esclusivamente sotto il profilo locale.
-Art. 155
-Art. 16
+4 La traduzione dei documenti relativi alle procedure di consultazione e alle indagini
+conoscitive è retta dalla legislazione in materia di procedura di consultazione31.32
+5 La pubblicazione di testi in romancio è retta dall’articolo 11 della legge del 5 ottobre
+200733 sulle lingue.34
+6 I testi pubblicati sulla piattaforma di pubblicazione di particolare importanza o di
 
-Forma stampata ed elettronica
+interesse internazionale possono essere pubblicati in altre lingue, in particolare in
+inglese.35
+Art. 14a36
 
-1 Le Raccolte del diritto federale e il Foglio federale sono pubblicati in forma stam-
+Atti normativi dell’Assemblea federale
 
-pata ed elettronica.
-2 Per i testi pubblicati solo con il titolo corredato di un rimando o dell’indicazione
+1 La Cancelleria federale pubblica, nel FF e nella RU, gli atti normativi dell’Assem-
 
-dell’ente presso cui possono essere ottenuti la pubblicazione può limitarsi alla forma
-stampata o a quella elettronica.
-3 Per quanto la legislazione non preveda altrimenti, i testi che contengono dati per-
+blea federale nelle tre lingue ufficiali, nella versione definitiva adottata dai due
+Consigli.
+2 È abilitata unicamente ad aggiungervi le informazioni relative al termine di refe-
 
-sonali ai sensi dell’articolo 3 lettera a della legge federale del 19 giugno 19926 sulla
-protezione dei dati sono pubblicati in forma anonima nella versione elettronica.
-5
-6
+rendum, alla scadenza del termine di referendum e all’entrata in vigore, a completare i
+rinvii alla RU, al FF e alla RS, nonché ad adeguare la presentazione.
+30
+31
+32
+33
+34
+35
+36
 
-Abrogato dal n. II 1 dell'all. alla legge del 5 ott. 2007 sulle lingue, con effetto dal 1° gen.
-2010 (RS 441.1).
-RS 235.1
+Nuovo testo giusta il n. I della LF del 26 set. 2014, in vigore dal 1° gen. 2016
+(RU 2015 3977; FF 2013 6069).
+RS 172.061 e 172.061.1
+Introdotto dal n. I della LF del 26 set. 2014, in vigore dal 1° gen. 2016 (RU 2015 3977;
+FF 2013 6069).
+RS 441.1
+Introdotto dal n. I della LF del 26 set. 2014, in vigore dal 1° gen. 2016 (RU 2015 3977;
+FF 2013 6069).
+Introdotto dal n. I della LF del 26 set. 2014, in vigore dal 1° gen. 2016 (RU 2015 3977;
+FF 2013 6069).
+Introdotto dal n. I della LF del 26 set. 2014, in vigore dal 1° gen. 2016 (RU 2015 3977;
+FF 2013 6069).
 
-5
+7
 
 170.512
-Art. 17
+Art. 1537
 
-Pubblicazioni ufficiali
+Disposizioni generali delle autorità federali ufficiali
 
-Portata della pubblicazione
+Versione determinante
 
-La Confederazione si limita a pubblicare i testi nella forma decisa dagli enti competenti.
-Art. 18
+1 Per gli atti normativi della Confederazione, per i trattati tra la Confederazione e i
+
+Cantoni nonché per i trattati intercantonali (art. 2 e 4) è determinante la versione
+pubblicata nella RU. Se un testo viene pubblicato mediante rimando, è determinante
+la versione a cui si rimanda.
+2 È determinante la versione pubblicata sulla piattaforma di pubblicazione.
+3 La versione determinante dei trattati e delle risoluzioni internazionali è stabilita
+
+dalle rispettive disposizioni.
+Art. 1638
+
+Versione stampata
+
+1 I testi pubblicati sulla piattaforma di pubblicazione possono essere ottenuti in forma
+
+stampata.
+2 Il Consiglio federale stabilisce a quali condizioni produrre e distribuire in forma
+
+stampata edizioni periodiche dei testi pubblicati sulla piattaforma di pubblicazione.
+3 Definisce la quantità minima di esemplari da produrre in forma stampata dei testi
+
+pubblicati nella RU e nel FF, nonché le sedi del loro deposito.
+Art. 16a39
+
+Sicurezza dei dati
+
+Il Consiglio federale stabilisce le misure necessarie volte a garantire l’autenticità,
+l’integrità e la conservazione dei testi pubblicati sulla piattaforma di pubblicazione
+nonché il perfetto funzionamento della stessa; a tal fine tiene conto dello stato della
+tecnica.
+Art. 16b40
+
+Protezione dei dati
+
+1 Le
+
+pubblicazioni secondo la presente legge possono contenere dati personali;
+possono in particolare contenere anche dati personali degni di particolare protezione
+secondo l’articolo 3 lettera c della legge federale del 19 giugno 199241 sulla protezione dei dati, sempre che questo sia necessario per una pubblicazione prevista in una
+legge federale.
+
+2 I testi contenenti dati personali degni di particolare protezione non devono rimanere
+
+pubblicamente accessibili in linea o contenere più informazioni di quanto sia giustificato dal loro scopo.
+
+37
+
+38
+39
+40
+41
+
+8
+
+Abrogato dal n. II 1 dell’all. alla L del 5 ott. 2007 sulle lingue (RU 2009 6605). Nuovo testo
+giusta il n. I della LF del 26 set. 2014, in vigore dal 1° gen. 2016 (RU 2015 3977; FF 2013
+6069).
+Nuovo testo giusta il n. I della LF del 26 set. 2014, in vigore dal 1° gen. 2016
+(RU 2015 3977; FF 2013 6069).
+Introdotto dal n. I della LF del 26 set. 2014, in vigore dal 1° gen. 2016 (RU 2015 3977;
+FF 2013 6069).
+Introdotto dal n. I della LF del 26 set. 2014, in vigore dal 1° gen. 2016 (RU 2015 3977;
+FF 2013 6069).
+RS 235.1
+
+L sulle pubblicazioni ufficiali
+
+170.512
+
+3 Il Consiglio federale stabilisce le altre misure necessarie per assicurare la protezione
+dei dati personali degni di particolare protezione nell’ambito della pubblicazione in
+linea; a tal fine tiene conto dello stato della tecnica.
+
+Art. 1742
+Art. 1843
 
 Consultazione
 
-Presso la Cancelleria federale e le sedi designate dai Cantoni possono essere consultati:
+Presso la Cancelleria federale e le sedi designate dai Cantoni si possono consultare:
 a.
 
-le Raccolte del diritto federale e il Foglio federale;
+i contenuti della piattaforma di pubblicazione; e
 
 b.
 
 gli atti normativi pubblicati in via straordinaria che non sono ancora stati
-inseriti nella RU (art. 7 cpv. 3).
+inseriti nella RU (art. 7 cpv. 4).
 
-Art. 19
+Art. 1944
 
 Emolumenti
 
-1 Il Consiglio federale determina gli emolumenti per la fornitura delle pubblicazioni
+1 La consultazione della piattaforma di pubblicazione e la consultazione secondo
 
-secondo la presente legge. Può prevedere condizioni particolari per terzi offerenti.
-2 La consultazione delle Raccolte del diritto federale e del Foglio federale in forma
+l’articolo 18 sono gratuite.
+2 Il Consiglio federale determina gli emolumenti per la fornitura dei testi stampati e
 
-elettronica è gratuita.
+dei dati elettronici secondo la presente legge.
+Art. 19a45
+
+Terzi offerenti
+
+Il Consiglio federale può prevedere condizioni particolari per terzi offerenti, in
+particolare oneri per lo sfruttamento di dati.
 
 Sezione 6: Disposizioni finali
+Art. 19b46
+
+Esecuzione
+
+1 La Cancelleria federale gestisce la piattaforma di pubblicazione.
+2 Svolge gli altri compiti previsti dalla presente legge, per quanto la competenza non
+
+spetti ad altre unità amministrative.
 Art. 20
 
 Diritto previgente: abrogazione
 
-La legge del 21 marzo 19867 sulle pubblicazioni ufficiali è abrogata.
+La legge del 21 marzo 198647 sulle pubblicazioni ufficiali è abrogata.
+42
+43
+44
+45
+46
+
+Abrogato dal n. I della LF del 26 set. 2014, con effetto dal 1° gen. 2016 (RU 2015 3977;
+FF 2013 6069).
+Nuovo testo giusta il n. I della LF del 26 set. 2014, in vigore dal 1° gen. 2016
+(RU 2015 3977; FF 2013 6069).
+Nuovo testo giusta il n. I della LF del 26 set. 2014, in vigore dal 1° gen. 2016
+(RU 2015 3977; FF 2013 6069).
+Introdotto dal n. I della LF del 26 set. 2014, in vigore dal 1° gen. 2016 (RU 2015 3977;
+FF 2013 6069).
+Introdotto dal n. I della LF del 26 set. 2014, in vigore dal 1° gen. 2016 (RU 2015 3977;
+FF 2013 6069).
+
+9
+
+170.512
 Art. 21
+
+Disposizioni generali delle autorità federali ufficiali
 
 Modifica del diritto vigente
 
-Le leggi federali qui appresso sono modificate come segue:
-1. Legge federale del 17 dicembre 19768 sui diritti politici
-Art. 32 cpv. 2
-2 ...
-
-Art. 52 cpv. 3 secondo periodo
-3 ...
-
-2. Legge del 13 dicembre 20029 sulla formazione professionale
-Art. 19 cpv. 4
-4 ...
-
-7
-8
-9
-
-6
-
-[RU 1987 600]
-RS 161.1. Le modificazioni qui appresso sono state inserite nella L menzionata.
-RS 412.10. Le modificazioni qui appresso sono state inserite nella L menzionata.
-
-170.512
-
-Legge
-
-Art. 28 cpv. 2 quarto periodo
-2…
-
-3. Legge federale del 21 giugno 199110 sulla radiotelevisione
-Art. 6 cpv. 3 lett. b
-...
+…48
 Art. 22
 
 Referendum ed entrata in vigore
@@ -447,19 +684,14 @@ Referendum ed entrata in vigore
 1 La presente legge sottostà a referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° gennaio 200511
+Data dell’entrata in vigore: 1° gennaio 200549
+
+47
+48
+49
 
 10
-11
 
-[RU 1992 601, 1993 3354, 1997 2187 all. n. 4, 2000 1891 n. VIII 2, 2001 2790 all. n. 2,
-2002 1904 art. 36 n. 2, 2004 297 n. I 3 1633 n. I 9, 2006 1039 art. 2. RU 2007 737 all. n. I]
-DCF del 18 giu. 2004 (RU 2004 4936)
-
-7
-
-170.512
-
-8
-
-Pubblicazioni ufficiali
+[RU 1987 600]
+Le mod. possono essere consultate alla RU 2004 4929.
+DCF del 18 giu. 2004.

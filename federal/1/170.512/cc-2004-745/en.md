@@ -4,8 +4,8 @@ sr: "170.512"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/745"
 title: "Bundesgesetz vom 18. Juni 2004 über die Sammlungen des Bundesrechts und das Bundesblatt (Publikationsgesetz, PublG)"
 lang: "en"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/745/20100101/en/pdf-a/fedlex-data-admin-ch-eli-cc-2004-745-20100101-en-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/745/20160101/en/pdf-a/fedlex-data-admin-ch-eli-cc-2004-745-20160101-en-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,9 +17,9 @@ Federal Act
 on the Compilations of Federal Legislation
 and the Federal Gazette
 (Publications Act, PublA)
-of 18 June 2004 (Status as of 1 January 2010)
+of 18 June 2004 (Status as of 1 January 2016)
 
-Please note: this translation does not yet include the amendments of 1.1.2016
+Please note: this translation does not yet include the amendments of 1.4.2016
 
 The Federal Assembly of the Swiss Confederation,
 based on Article 173 paragraph 2 of the Federal Constitution1,
@@ -28,10 +28,13 @@ decrees:
 
 Section 1:
 
-Subject Matter
+General Provisions3
 
 Art. 1
-This Act regulates the publication of:
+
+Subject matter4
+
+This Act regulates the publication by the Federal Chancellery of:5
 a.
 
 the compilations of federal legislation (the Official Compilation of Federal
@@ -39,7 +42,47 @@ Legislation, AS and the Systematic Compilation of Federal Legislation, SR);
 
 b.
 
-the Federal Gazette (BBl).
+the Federal Gazette (BBl);
+
+c.6
+
+other texts related to legislation.
+
+Art. 1a7
+
+Online publication
+
+1 Publication under this Act takes place centrally via a publicly accessible online
+
+platform (the publications platform).
+AS 2004 4929
+1
+SR 101
+2
+BBl 2003 7711
+3
+Amended by No I of the Federal Act of 26 Sept. 2014, in force since 1 Jan. 2016
+(AS 2015 3977; BBl 2013 7057).
+4
+Inserted by No I of the Federal Act of 26 Sept. 2014, in force since 1 Jan. 2016
+(AS 2015 3977; BBl 2013 7057).
+5
+Amended by No I of the Federal Act of 26 Sept. 2014, in force since 1 Jan. 2016
+(AS 2015 3977; BBl 2013 7057).
+6
+Inserted by No I of the Federal Act of 26 Sept. 2014, in force since 1 Jan. 2016
+(AS 2015 3977; BBl 2013 7057).
+7
+Inserted by No I of the Federal Act of 26 Sept. 2014, in force since 1 Jan. 2016
+(AS 2015 3977; BBl 2013 7057).
+
+1
+
+170.512
+
+Federal Auhorities
+
+2 …8
 
 Section 2:
 
@@ -65,18 +108,6 @@ ordinances of the Federal Assembly;
 d.
 
 ordinances of the Federal Council;
-
-AS 1999 2243
-1
-SR 101
-2
-BBl 2003 7711
-
-1
-
-170.512
-
-Official Publications
 
 e.
 
@@ -107,24 +138,40 @@ international treaties that are subject to a referendum under Articles 140 parag
 
 b.
 
-other international treaties that enact law or confer legislative powers;
-
-c.
-
-decrees of organisations and bodies established under international treaties
-that enact law or confer legislative powers.
+other international treaties and decrees under international law that enact law
+or confer legislative powers.9
 
 2 The Federal Council may decide that treaties and decrees that are not legislative in
 
 their nature be published in the AS.
-3 Treaties of no more than six months in duration, and treaties of limited scope shall
+3 The Federal Council shall determine the requirements by which treaties and de-
 
-not be published. The Federal Council shall regulate the exceptions.
+crees of no more than six months in duration and of limited scope need not be published in the AS.10
 Art. 4
 
-Agreements between the Confederation and the cantons
+Agreements between the Confederation and the cantons and between
+cantons11
 
 The following shall be published in the AS:
+8
+9
+10
+11
+
+2
+
+Not yet in force.
+Amended by No I of the Federal Act of 26 Sept. 2014, in force since 1 Jan. 2016
+(AS 2015 3977; BBl 2013 7057).
+Amended by No I of the Federal Act of 26 Sept. 2014, in force since 1 Jan. 2016
+(AS 2015 3977; BBl 2013 7057).
+Amended by No I of the Federal Act of 26 Sept. 2014, in force since 1 Jan. 2016
+(AS 2015 3977; BBl 2013 7057).
+
+170.512
+
+Publications Act
+
 a.
 
 agreements between the Confederation and the cantons that enact law or
@@ -133,70 +180,91 @@ confer legislative powers;
 b.
 
 other agreements between the Confederation and the cantons if the Federal
-Council so decides.
+Council so decides;
 
-Art. 5
+c.12 Agreements between cantons that have been declared by the Confederation
+to be generally binding (Art. 48a Federal Constitution).
+Art. 513
 
 Publication by reference
 
 1 Texts in terms of Articles 2–4 which by their special nature are not suitable for the
 
 publication in the AS shall be included simply as a title with a reference or source, in
-particular if they:
+particular if:
 a.
 
-concern only a small group of people;
+they concern only a small group of people;
 
 b.
 
-are technical by nature and only intended for specialists;
+they are technical in nature and only intended for specialists;
 
 c.
 
-must be published in a different format.
+they must be published in a format that is not suitable for publication in the
+AS; or
 
-2 Texts shall also be included in the AS only by title with a reference or source if:
+d.
 
-2
+a federal act or Federal Assembly ordinance requires publication outside the
+AS.
 
-a.
+2 Texts under Articles 2–4 that are published in another organ of publication availa-
 
-a federal act or an ordinance of the Federal Assembly requires publication
-outside the AS;
+ble free of charge in Switzerland shall also be included in the AS only by title with a
+reference or source in that organ.
+3 Articles 6–10 and 14 apply.
 
-b.
-
-they are published in an official organ of publication that is available in
-Switzerland.
-
-170.512
-
-Publications Act
-
-3 Texts in terms of paragraphs 1 and 2 shall be published in a different organ of
-
-publication or as a separate edition or shall be provided by the office responsible on
-request. Articles 6–10 and 14 apply.
-Art. 6
+Art. 614
 
 Exceptions to the publication requirement
 
-Enactments and international treaties that must be treated as confidential in the
-interests of national security shall not be published in the AS.
-Art. 7
+1 Federal enactments, international treaties and decrees under international law that
 
-Ordinary and exceptional publication
+must be treated as confidential in the interests of Switzerland’s internal or external
+security or international commitments shall not be published in the AS.
+2 Where texts under paragraph 1 impose obligations on individuals, only persons
 
-1 The texts in terms of Articles 2–4 shall be published in the AS at least of five days
+who have been given notice of the relevant provisions are bound.
+Art. 715
+
+Ordinary, emergency and exceptional publication
+
+1 The texts in terms of Articles 2–4 shall be published in the AS at least five days
 
 before they come into force.
-2 Agreements whose commencement date is not yet known at the time of their
 
-approval shall be published immediately after the announcement of their commencement date.
-3 An enactment shall be published provisionally under the exceptional procedure if
+12
+13
+14
+15
 
-this is required either to ensure its effectiveness, for reasons of urgency (Art. 165
-Federal Constitution) or due to exceptional circumstances.
+Inserted by No I of the Federal Act of 26 Sept. 2014, in force since 1 Jan. 2016
+(AS 2015 3977; BBl 2013 7057).
+Amended by No I of the Federal Act of 26 Sept. 2014, in force since 1 Jan. 2016, with the
+exception of the introductory sentence to para. 1 (AS 2015 3977; BBl 2013 7057).
+Amended by No I of the Federal Act of 26 Sept. 2014, in force since 1 Jan. 2016
+(AS 2015 3977; BBl 2013 7057).
+Amended by No I of the Federal Act of 26 Sept. 2014, in force since 1 Jan. 2016
+(AS 2015 3977; BBl 2013 7057).
+
+3
+
+170.512
+
+Federal Auhorities
+
+2 Agreements and decrees under Articles 3 and 4 whose commencement date is not
+
+yet known at the time of their approval shall be published immediately after the
+announcement of their commencement date.
+3 A text shall be published by way of exception on the day it comes into force at the
+
+latest (emergency publication) if this is required either to ensure its effectiveness.
+4 If the publications platform is not available, the texts shall be published by other
+
+means (exceptional publication).
 Art. 8
 
 Legal effect of publication
@@ -211,52 +279,69 @@ therefrom apply from the day following publication, subject to Article 7 paragra
 
 any person affected thereby to show that he or she was unaware of the enactment
 and despite taking all reasonable care could not have been aware of it.
-Art. 9
-
-Authoritative version
-
-1 For enactments and agreements between the Confederation and the cantons, the
-
-version published in the printed edition of the AS is authoritative. If a text appears
-there only with a title as well as the reference or source, the version referred to is
-authoritative.
-2 The version of international treaties and decrees that is authoritative is governed by
-
-the provisions therein.
+Art. 916
 Art. 10
 
 Formal corrections
 
-1 In the case of Federal Council enactments and enactments by its departments and
+1 The Federal Chancellery shall correct errors and formulations in the AS that affect
 
-offices, the Federal Chancellery shall correct errors and formulations in the AS that
-affect the meaning and do not correspond to the decision of the enacting authority.
+the meaning and do not correspond to the decision of the enacting authority:
+a.
 
-3
+in federal enactments, with the exception of Federal Assembly enactments:
+at its own behest;
 
-170.512
+b.
 
-Official Publications
+in international treaties and decrees under international law: by agreement
+with the contracting partners.17
 
 2 For the correction of Federal Assembly enactments, Article 58 of the Parliament
 
-Act of 13 December 20023 applies.
+Act of 13 December 200218 applies.
+3 Errors in Federal Assembly enactments that arose on publication are corrected in
+
+the AS by the Federal Chancellery by agreement with the Federal Assembly Drafting Committee.19
+
+16
+17
+18
+19
+
+4
+
+Repealed by No I of the Federal Act of 26 Sept. 2014, with effect from 1 Jan. 2016
+(AS 2015 3977; BBl 2013 7057).
+Amended by No I of the Federal Act of 26 Sept. 2014, in force since 1 Jan. 2016
+(AS 2015 3977; BBl 2013 7057).
+SR 171.10
+Inserted by No I of the Federal Act of 26 Sept. 2014, in force since 1 Jan. 2016
+(AS 2015 3977; BBl 2013 7057).
+
+170.512
+
+Publications Act
 
 Section 3:
 
 Systematic Compilation of Federal Legislation
 
-Art. 11
+Art. 1120
 
 Content
 
-1 The SR is a revised compilation arranged under subject headings of the enact-
+The SR is a revised compilation, arranged under subject headings and updated at
+regular intervals, which contains:
+a.
 
-ments, international treaties and decrees, and agreements between the Confederation
-and the cantons that have been published in the AS and still apply, and of the cantonal constitutions. It shall be updated at regular intervals.
-2 The Federal Council shall regulate the cases in which texts with a shorter term of
+the texts published in the AS, with the exception of non-legislative federal
+decrees on the approval of international treaties and decrees under international law; and
 
-validity are not included in the SR.
+b.
+
+the cantonal constitutions.
+
 Art. 12
 
 Informal corrections and amendments
@@ -269,7 +354,7 @@ change the meaning.
 references or abbreviations in the SR.
 3 For the correction of Federal Assembly enactments, Article 58 of the Parliament
 
-Act of 13 December 20024 applies.
+Act of 13 December 200221 applies.
 
 Section 4:
 
@@ -278,24 +363,19 @@ Federal Gazette
 Art. 13
 1 The following shall be published in the Federal Gazette:
 
-3
-4
-
-4
-
 a.
 
 dispatches and drafts of the Federal Council on enactments of the Federal
 Assembly;
 
-b.
+b.22 reports and drafts of Federal Assembly committees on enactments of the
+Federal Assembly and the related Federal Council statements;
+c. 23 …
 
-reports and drafts of Federal Assembly committees on enactments of the
-Federal Assembly;
-
-c.
-
-further reports or opinions of the Federal Council, of committees of the Federal Assembly or of the federal courts;
+20
+21
+22
+23
 
 d.
 
@@ -305,30 +385,94 @@ b of the Federal Constitution;
 e.
 
 federal acts and federal decrees subject to an optional referendum;
+
+Amended by No I of the Federal Act of 26 Sept. 2014, in force since 1 Jan. 2016
+(AS 2015 3977; BBl 2013 7057).
 SR 171.10
-SR 171.10
+Amended by No I of the Federal Act of 26 Sept. 2014, in force since 1 Jan. 2016
+(AS 2015 3977; BBl 2013 7057).
+Repealed by No I of the Federal Act of 26 Sept. 2014, with effect from 1 Jan. 2016
+(AS 2015 3977; BBl 2013 7057).
+
+5
 
 170.512
-
-Publications Act
-
 f.
+
+Federal Auhorities
 
 simple federal decrees that are not published in the AS in accordance with
 Article 2 letter h;
 
+fbis.24 Federal Council directives;
 g.
 
 further texts that must be included in accordance with federal legislation.
 
-2 In addition, decrees, directives and announcements issued by the Federal Council,
+2 In addition, the following may be published in the Federal Gazette:
 
-the Federal Administration and by organisations and persons under public or private
-law that are assigned administrative duties but do not form part of the Federal Administration may be published in the Federal Gazette.
+a.
+
+reports, statements or agreements of the Federal Council, Federal Assembly
+committees or the federal courts, unless these must be published under paragraph 1;
+
+b.
+
+Federal Council decrees and announcements;
+
+c.
+
+decrees, directives and announcements from the Federal Administration and
+from organisations and persons under public or private law that are assigned
+administrative duties but do not form part of the Federal Administration.25
+
 3 If it seems appropriate, the publication may be limited to the title with the refer-
 
 ence or source (Art. 5).
 4 For the correction of texts, Article 10 applies by analogy.
+
+Section 4a:26 Other Texts published on the Publications Platform
+Art. 13a
+1 The following texts are also published on the publications platform:
+
+a.27 …
+b.
+
+the documents relating to consultation proceedings and hearings under the
+Consultation Procedure Act of 18 March 200528;
+
+c.
+
+former versions of federal law;
+
+d.
+
+translations of official publications, in particular those in Romansh or English.
+
+2 The Federal Council may provide that further texts that are related to legislation
+
+are published on the publications platform.
+
+24
+25
+26
+27
+28
+
+6
+
+Inserted by No I of the Federal Act of 26 Sept. 2014, in force since 1 Jan. 2016
+(AS 2015 3977; BBl 2013 7057).
+Amended by No I of the Federal Act of 26 Sept. 2014, in force since 1 Jan. 2016
+(AS 2015 3977; BBl 2013 7057).
+Inserted by No I of the Federal Act of 26 Sept. 2014, in force since 1 Jan. 2016
+(AS 2015 3977; BBl 2013 7057).
+Not yet in force.
+SR 172.061
+
+170.512
+
+Publications Act
 
 Section 5:
 
@@ -336,7 +480,7 @@ Common Provisions
 
 Art. 14
 
-Publication in the official languages
+Languages of published texts29
 
 1 Publication is effected simultaneously in the official languages German, French
 
@@ -358,77 +502,203 @@ the persons concerned use the texts only in their original language.
 Federal Administration and by organisations and persons under public or private law
 in accordance with Article 13 paragraph 2 are published only in the official language
 of the persons concerned, provided these are solely of local significance.
-Art. 155
-Art. 16
+4 The translation of documents related to consultation proceedings and hearings is
 
-Printed and electronic form
+governed by the legislation on the consultation procedure30.31
+5 The publication of texts in Romansh is governed by Article 11 of the Languages
 
-1 The compilations of federal legislation compilations and the Federal Gazette shall
+Act of 5 October 200732.33
+6 Texts of particular importance or international interest that are published on the
+publications platform may also be published in other languages, in particular English.34
 
-be published in printed and online.
-2 In the case of texts where only the title with a reference or source is published,
+Art. 14a35
 
-publication may be limited to the printed or online form.
-3 Unless the legislation provides otherwise, texts with personal data as defined in
+Federal Assembly enactments
 
-Article 3 letter a of the Federal Act from 19 June 19926 on Data Protection may be
-published anonymously online.
-5
+1 The Federal Chancellery shall publish in the Federal Gazette and in the AS Federal
 
-Repealed by Annex No. II 1 of the Languages Act of 5 Oct. 2007,
-with effect from 1 Jan. 2010 (SR 441.1).
+Assembly enactments in the three official languages in the final version approved by
+the Councils.
+2 In doing so, it is only authorised to add information on the deadline for requesting
 
-5
+a referendum, the expiry of that deadline and the entry into force, to complete missing AS, BBl and SR references and to make formatting changes.
+
+29
+30
+31
+32
+33
+34
+35
+
+Amended by No I of the Federal Act of 26 Sept. 2014, in force since 1 Jan. 2016
+(AS 2015 3977; BBl 2013 7057).
+SR 172.061 and 172.061.1
+Inserted by No I of the Federal Act of 26 Sept. 2014, in force since 1 Jan. 2016
+(AS 2015 3977; BBl 2013 7057).
+SR 441.1
+Inserted by No I of the Federal Act of 26 Sept. 2014, in force since 1 Jan. 2016
+(AS 2015 3977; BBl 2013 7057).
+Inserted by No I of the Federal Act of 26 Sept. 2014, in force since 1 Jan. 2016
+(AS 2015 3977; BBl 2013 7057).
+Inserted by No I of the Federal Act of 26 Sept. 2014, in force since 1 Jan. 2016
+(AS 2015 3977; BBl 2013 7057).
+
+7
 
 170.512
-Art. 17
+Art. 1536
 
-Official Publications
+Federal Auhorities
 
-Extent of publication
+Authoritative version
 
-The Confederation shall restrict itself to publishing texts in the form decided by the
-bodies concerned.
-Art. 18
+1 For federal enactments, agreements between the Confederation and the cantons and
+
+agreements between cantons (Art. 2 and 4), the version published in the AS is authoritative. If a text is published by reference, the version to which reference is made
+is authoritative.
+2 The version published on the publications platform is authoritative.
+3 The authoritative version of international treaties and decrees under international
+
+law is determined by the provisions thereof.
+Art. 1637
+
+Printed versions
+
+1 The texts published on the publications platform may be obtained in printed form.
+2 The Federal Council shall determine the conditions by which periodical editions of
+
+texts published on the publications platform are produced and distributed in printed
+form.
+3 It shall determine the minimum number of printed copies of the texts published in
+
+the AS and Federal Gazette that may be made available, and where they shall be
+deposited.
+Art. 16a38
+
+Data security
+
+The Federal Council shall determine the measures required to guarantee the authenticity, integrity and the safekeeping of texts published on the publications platform
+and the smooth operation of the publications platform; in doing so, it shall take
+account of the state of the art.
+Art. 16b39
+
+Data protection
+
+1 Publications under this Act may contain personal data; in particular, they may also
+
+contain sensitive personal data in terms of Article 3 letter c of the Federal Act of 19
+June 199240 on Data Protection, where this is required for a publication provided for
+in a federal act.
+2 Texts that contain sensitive personal data may not be made publicly available
+
+online for longer or contain more information than their purpose requires.
+3 The Federal Council shall determine any further measures required in order to
+
+ensure the protection of sensitive personal data in online publications; in doing so, it
+shall take account of the state of the art.
+36
+37
+38
+39
+40
+
+8
+
+Amended by No I of the Federal Act of 26 Sept. 2014, in force since 1 Jan. 2016
+(AS 2015 3977; BBl 2013 7057).
+Amended by No I of the Federal Act of 26 Sept. 2014, in force since 1 Jan. 2016
+(AS 2015 3977; BBl 2013 7057).
+Inserted by No I of the Federal Act of 26 Sept. 2014, in force since 1 Jan. 2016
+(AS 2015 3977; BBl 2013 7057).
+Inserted by No I of the Federal Act of 26 Sept. 2014, in force since 1 Jan. 2016
+(AS 2015 3977; BBl 2013 7057).
+SR 235.1
+
+170.512
+
+Publications Act
+
+Art. 1741
+Art. 1842
 
 Inspection
 
 The following may be inspected at the Federal Chancellery and at the offices designated by the cantons:
 a.
 
-the compilations of federal legislation and the Federal Gazette;
+the content on the publications platform; and;
 
 b.
 
-enactments published under the extraordinary procedure that have not yet
-been included in the AS (Art. 7 para. 3).
+enactments published under the exceptional procedure that have not yet been
+included in the AS (Art. 7 para. 4).
 
-Art. 19
+Art. 1943
 
 Fees
 
-1 The Federal Council shall regulate the fees for the provision of publications under
+1 Consultation of the publications platform and inspections in terms of Article 18 are
 
-this Act. It may make third party suppliers subject to special conditions.
-2 The online consultation of the compilations of federal legislation and the Federal
+free of charge.
+2 . The Federal Council shall regulate the fees for the provision of printed texts and
 
-Gazette is free of charge.
+electronic data under this Act.
+Art. 19a44
+
+Third-party suppliers
+
+The Federal Council may make third party suppliers subject to special conditions, in
+particular in relation to the use of data.
 
 Section 6:
 
 Final Provisions
 
+Art. 19b45
+
+Implementation
+
+1 The Federal Chancellery manages the publications platform.
+2 It shall carry out the other tasks under this Act unless other administrative units are
+
+responsible.
 Art. 20
 
 Repeal of current legislation
 
-The Publications Act of 21 March 19867 is repealed.
+The Publications Act of 21 March 198646 is repealed.
+
+41
+42
+43
+44
+45
+46
+
+Repealed by No I of the Federal Act of 26 Sept. 2014, with effect from 1 Jan. 2016
+(AS 2015 3977; BBl 2013 7057).
+Amended by No I of the Federal Act of 26 Sept. 2014, in force since 1 Jan. 2016
+(AS 2015 3977; BBl 2013 7057).
+Amended by No I of the Federal Act of 26 Sept. 2014, in force since 1 Jan. 2016
+(AS 2015 3977; BBl 2013 7057).
+Inserted by No I of the Federal Act of 26 Sept. 2014, in force since 1 Jan. 2016
+(AS 2015 3977; BBl 2013 7057).
+Inserted by No I of the Federal Act of 26 Sept. 2014, in force since 1 Jan. 2016
+(AS 2015 3977; BBl 2013 7057).
+[AS 1987 600]
+
+9
+
+170.512
 Art. 21
+
+Federal Auhorities
 
 Amendment of current legislation
 
 The following federal acts are amended as follows:
-…8
+…47
 Art. 22
 
 Referendum and commencement
@@ -436,16 +706,12 @@ Referendum and commencement
 1 This Act is subject to an optional referendum.
 2 The Federal Council shall determine the date on which this Act comes into force.
 
-Commencement date:9 1 January 2005
+Commencement date: 1 January 200548
 
-6
-7
-8
-9
+47
+48
 
-6
+10
 
-SR 235.1
-[AS 1987 600]
-The amendments may be consulted under AS 1999 2243.
-Federal Council Decree of 17 Nov. 2004 (AS 2004 4936)
+The amendments may be consulted under AS 2004 4929.
+Federal Council Decree of 17 Nov. 2004.
