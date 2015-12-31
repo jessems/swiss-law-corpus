@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "122.218"
 title: "Verordnung über die Delegation der Unterschriftsberechtigung in den Departementen"
 lang: "de"
-version: "2014-12-01"
-source: "https://www.lexfind.ch/tolv/76981/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/76983/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15438"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Verordnung über die Delegation der
 Unterschriftsberechtigung in den
 Departementen
-Vom 25. Mai 2004 (Stand 1. Dezember 2014)
+Vom 25. Mai 2004 (Stand 1. Januar 2016)
 
 Der Regierungsrat des Kantons Solothurn
 gestützt auf Artikel 81 Absatz 1 der Kantonsverfassung vom 8. Juni 1986 1)
@@ -129,7 +129,8 @@ Verkehrs;
 Verfügungen nach § 30 Absatz 2 Buchstabe b des Submissionsgesetzes.
 vom Leiter oder von der Leiterin des Kreisbauamtes:
 1.
-Bewilligungen gemäss 6. Abschnitt des Strassengesetzes (Benützung der Strassen), inkl. Verfügungen über Gebühren.
+Bewilligungen gemäss 6. Abschnitt des Strassengesetzes
+(Benützung der Strassen), inkl. Verfügungen über Gebühren.
 …
 vom Chef des Amtes für Denkmalpflege und Archäologie:
 1.
@@ -184,7 +185,8 @@ Bewilligungen für Fumoirs.
 vom Leiter oder von der Leiterin der Abteilung Pharmazeutischer
 Dienst:
 1.
-Verfügungen nach der Gesetzgebung über Heilmittel- und Betäubungsmittel.
+Verfügungen nach der Gesetzgebung über Heilmittel- und
+Betäubungsmittel.
 c)
 vom Leiter oder von der Leiterin der Abteilung Kantonsärztlicher
 Dienst:
@@ -491,8 +493,7 @@ a)
 vom Departementssekretär oder von der Departementssekretärin
 oder vom Amtsvorsteher oder von der Amtsvorsteherin:
 1.*
-Verfügungen nach dem Einführungsgesetz zum Bundesgesetz
-über die Arbeit in Industrie, Gewerbe und Handel;
+…
 2.*
 Verfügungen nach dem Energiegesetz; diese Verrichtungen
 können auch vom Leiter oder von der Leiterin Energiefachstelle unterzeichnet werden;
@@ -504,29 +505,28 @@ Verfügungen nach der Bundesgesetzgebung über die Energie;
 Verfügungen nach der Gesetzgebung über das Militär und
 den Bevölkerungsschutz mit Ausnahme des Bereichs Kulturgüterschutz;
 6.*
-Verfügungen in Anwendung von § 4 Absatz 7 der Verordnung
-über den Ladenschluss2);
+…
 7.*
-Verfügungen nach der Einführungsverordnung zum Bundesgesetz über den Konsumkredit3).
+…
 b)*
 vom Departementssekretär oder von der Departementssekretärin
 oder vom Chef oder von der Chefin Amt für Wald, Jagd und Fischerei:
 1.*
 Verfügungen nach der Wald-, Jagd- und Fischereigesetzgebung. Verfügungen nach der Jagd- und Fischereigesetzgebung können auch vom Leiter oder von der Leiterin der Abteilung Jagd und Fischerei unterzeichnet werden.
+c)*
+vom Chef oder von der Chefin Amt für Wald, Jagd und Fischerei
+oder vom Kantonsoberförster oder von der Kantonsoberförsterin
+oder vom Kreisförster oder von der Kreisförsterin:
+1.
+Verfügungen nach § 16 Absatz 3 der Verordnung über die Abfälle.
 
 1)
-2)
-3)
 
 8
 
 SR 211.412.11.
-BGS 513.431.
-BGS 944.11.
 
 122.218
-c)*
-
 d)*
 
 e)*
@@ -535,11 +535,6 @@ f)
 
 g)
 
-vom Chef oder von der Chefin Amt für Wald, Jagd und Fischerei
-oder vom Kantonsoberförster oder von der Kantonsoberförsterin
-oder vom Kreisförster oder von der Kreisförsterin:
-1.
-Verfügungen nach § 16 Absatz 3 der Verordnung über die Abfälle.
 vom Departementssekretär oder von der Departementssekretärin,
 vom Amtsvorsteher oder von der Amtsvorsteherin:
 1.
@@ -590,15 +585,7 @@ Empfehlungen zum Rückzug eines Gesuches;
 Entscheide über die aufschiebende Wirkung eines Gesuches;
 3.
 verfahrensleitende Verfügungen sowie verfahrensabschliessende Verfügungen, wenn kein Sachentscheid und kein Nichteintretensentscheid zu fällen ist.
-
-9
-
-122.218
 c)
-
-d)
-e)*
-
 In Rechtsanwalts- und Notariatssachen
 1.
 Verfügungen nach der Juristischen Prüfungsverordnung;
@@ -609,6 +596,12 @@ Bewilligungen nach § 10 Absatz 2 des Anwaltsgesetzes;
 4.
 Verfügungen über die Entbindung von Notaren von der
 Schweigepflicht.
+9
+
+122.218
+d)
+e)*
+
 Verfügungen nach der Verordnung über die juristische Grundausbildung;
 Verfügungen über Schadenersatzbegehren aus medizinischer Staatshaftung nach § 19ter Absatz 2 des Spitalgesetzes.
 
@@ -1735,8 +1728,18 @@ Inkrafttreten
 01.12.2014
 
 19.08.2014
+22.09.2015
 
 01.12.2014
+01.01.2016
+
+22.09.2015
+
+01.01.2016
+
+22.09.2015
+
+01.01.2016
 
 Element
 § 7 Abs. 1, e),
@@ -1764,6 +1767,12 @@ Element
 § 4 Abs. 1, h),
 7.
 § 4 Abs. 1, jbis)
+§ 7 Abs. 1, a),
+1.
+§ 7 Abs. 1, a),
+6.
+§ 7 Abs. 1, a),
+7.
 
 Änderung
 aufgehoben
@@ -1816,8 +1825,18 @@ aufgehoben
 GS 2014, 30
 
 eingefügt
+aufgehoben
 
 GS 2014, 30
+GS 2015, 48
+
+aufgehoben
+
+GS 2015, 48
+
+aufgehoben
+
+GS 2015, 48
 
 15
 
@@ -2665,6 +2684,8 @@ Element
 § 7 Abs. 1, a),
 1.
 § 7 Abs. 1, a),
+1.
+§ 7 Abs. 1, a),
 2.
 § 7 Abs. 1, a),
 4.
@@ -2672,8 +2693,6 @@ Element
 5.
 § 7 Abs. 1, a),
 5.
-§ 7 Abs. 1, a),
-6.
 
 Beschluss
 18.12.2012
@@ -2849,6 +2868,14 @@ GS 2011,6
 GS 2014, 1
 GS 2014, 1
 GS 2011,6
+
+22.09.2015
+
+01.01.2016
+
+aufgehoben
+
+GS 2015, 48
 
 25.09.2012
 
@@ -2882,20 +2909,18 @@ geändert
 
 GS 2011, 25
 
-06.05.2013
-
-01.01.2012
-
-eingefügt
-
-GS 2013, 13
-
 19
 
 122.218
 Element
 § 7 Abs. 1, a),
 6.
+§ 7 Abs. 1, a),
+6.
+§ 7 Abs. 1, a),
+6.
+§ 7 Abs. 1, a),
+7.
 § 7 Abs. 1, a),
 7.
 § 7 Abs. 1, b)
@@ -2921,16 +2946,32 @@ Titel 2.2.6.
 20
 
 Beschluss
-14.01.2014
+06.05.2013
 
 Inkrafttreten
-01.04.2014
+01.01.2012
 
 Änderung
-geändert
+eingefügt
 
 GS Fundstelle
+GS 2013, 13
+
+14.01.2014
+
+01.04.2014
+
+geändert
+
 GS 2014, 1
+
+22.09.2015
+
+01.01.2016
+
+aufgehoben
+
+GS 2015, 48
 
 14.01.2014
 
@@ -2939,6 +2980,14 @@ GS 2014, 1
 eingefügt
 
 GS 2014, 1
+
+22.09.2015
+
+01.01.2016
+
+aufgehoben
+
+GS 2015, 48
 
 06.06.2006
 21.03.2011
