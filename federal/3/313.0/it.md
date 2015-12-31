@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1974/1857_1857_1857"
 title: "Legge federale del 22 marzo 1974 sul diritto penale amministrativo (DPA)"
 short: "DPA"
 lang: "it"
-version: "2013-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/1857_1857_1857/20130501/it/pdf-a/fedlex-data-admin-ch-eli-cc-1974-1857_1857_1857-20130501-it-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/1857_1857_1857/20160101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1974-1857_1857_1857-20160101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sul diritto penale amministrativo
 313.0
 
 (DPA)
-del 22 marzo 1974 (Stato 1° maggio 2013)
+del 22 marzo 1974 (Stato 1° gennaio 2016)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 64bis, 106 e 114 della Costituzione federale1;2
@@ -133,7 +133,7 @@ personalità giuridica.
 Nuovo testo giusta l’art. 44 n. 2 della LF del 20 giu. 2003 sul diritto penale minorile,
 in vigore dal 1° gen. 2007 (RU 2006 3545; FF 1999 1669).
 
-Disposizioni generali
+Diritto penale amministrativo. LF
 
 313.0
 
@@ -256,7 +256,7 @@ che gli incombeva
 e prima d’ora non si è mai denunziato spontaneamente per un’infrazione intenzionale di medesima natura,
 è esente da pena.
 
-Disposizioni generali
+Diritto penale amministrativo. LF
 
 313.0
 
@@ -284,13 +284,13 @@ della multa fino a 30000 franchi.
 3 Se per la corrispondente infrazione non subdolamente commessa la
 
 singola legge amministrativa prevede un massimo della multa più elevato, quest’ultimo vale anche nei casi previsti nei capoversi 1 e 2.
-4 Se un reato di cui ai capoversi 1 o 2 è volto a realizzare guadagni
-considerevoli dall’importazione, dall’esportazione o dal transito di
-merci e se l’autore agisce come membro di una banda costituitasi per
-commettere sistematicamente truffe in materia di prestazioni e di tasse
-(truffa qualificata in materia fiscale), questi è punito con una pena
-detentiva fino a cinque anni o con una pena pecuniaria. Con la pena
-detentiva è cumulata una pena pecuniaria.10
+4 Chiunque,
+
+per mestiere o in collaborazione con terzi, commette
+infrazioni di cui ai capoversi 1 o 2 in materia fiscale o doganale e in
+tal modo procaccia a sé o ad altri un indebito profitto di entità particolarmente considerevole oppure pregiudica in modo particolarmente
+considerevole gli interessi patrimoniali o altri diritti dell’ente pubblico, è punito con una pena detentiva fino a cinque anni o con una pena
+pecuniaria. Con la pena detentiva è cumulata una pena pecuniaria.10
 
 Art. 15
 II. Falsità in
@@ -317,8 +317,10 @@ della LF del 13. dic. 2002 (RU 2006 3459; FF 1999 1669).
 Nuovo testo giusta il n. III della LF del 17 giu. 1994, in vigore dal 1° gen. 1995
 (RU 1994 2290; FF 1991 II 797).
 Introdotto dal n. I 2 della LF del 3 ott. 2008 concernente l’attuazione delle
-Raccomandazioni rivedute del Gruppo d’azione finanziaria, in vigore dal 1° feb. 2009
-(RU 2009 361; FF 2007 5687).
+Raccomandazioni rivedute del Gruppo d’azione finanziaria (RU 2009 361; FF 2007
+5687). Nuovo testo giusta il n. I 5 della LF del 12 dic. 2014 concernente l’attuazione delle
+Raccomandazioni del Gruppo d’azione finanziaria rivedute nel 2012, in vigore dal
+1° gen. 2016 (RU 2015 1389; FF 2014 563).
 
 5
 
@@ -372,7 +374,7 @@ Nuovo testo giusta il n. I 2 della LF del 3 ott. 2008 concernente l’attuazione
 Raccomandazioni rivedute del Gruppo d’azione finanziaria, in vigore dal 1° feb. 2009
 (RU 2009 361; FF 2007 5687).
 
-Disposizioni generali
+Diritto penale amministrativo. LF
 
 313.0
 
@@ -503,14 +505,14 @@ Nuova espr. giusta il n.10 dell’all. alla LF del 4 ott. 2002 sul Tribunale pen
 in vigore dal 1° apr. 2004 (RU 2003 2133 2131; FF 2001 3764). Di detta mod. é tenuto
 conto in tutto il presente testo.
 RS 312.0
-Nuovo testo giusta il n. II 11 dell'all. 1 del Codice di diritto processuale penale svizzero
+Nuovo testo giusta il n. II 11 dell’all. 1 del Codice di diritto processuale penale svizzero
 del 5 ott. 2007, in vigore dal 1° gen. 2011 (RU 2010 1881; FF 2006 989).
-Nuovo testo giusta il n. II 11 dell'all. 1 del Codice di diritto processuale penale svizzero
+Nuovo testo giusta il n. II 11 dell’all. 1 del Codice di diritto processuale penale svizzero
 del 5 ott. 2007, in vigore dal 1° gen. 2011 (RU 2010 1881; FF 2006 989).
 Nuova espr. giusta il n.10 dell’all. alla LF del 4 ott. 2002 sul Tribunale penale federale,
 in vigore dal 1° apr. 2004 (RU 2003 2133 2131; FF 2001 3764).
 
-Disposizioni generali
+Diritto penale amministrativo. LF
 
 313.0
 
@@ -563,12 +565,12 @@ il reclamante o il richiedente.
 Nuovo testo giusta l’art. 44 n. 2 della LF LF del 20 giu. 2003 sul diritto penale minorile,
 in vigore dal 1° gen. 2007 (RU 2006 3545; FF 1999 1669).
 RS 312.1
-Nuovo testo giusta il n. 2 dell'all. alla procedura penale minorile del 20 mar. 2009, in
+Nuovo testo giusta il n. 2 dell’all. alla procedura penale minorile del 20 mar. 2009, in
 vigore dal 1° gen. 2011 (RU 2010 1573; FF 2006 989, 2008 2607).
 Nuovo testo giusta il n. 15 dell’all. alla LF del 19 dic. 2008 (Protezione degli adulti,
 diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725;
 FF 2006 6391).
-Nuovo testo giusta il n. II 11 dell'all. 1 del Codice di diritto processuale penale svizzero
+Nuovo testo giusta il n. II 11 dell’all. 1 del Codice di diritto processuale penale svizzero
 del 5 ott. 2007, in vigore dal 1° gen. 2011 (RU 2010 1881; FF 2006 989).
 Nuova espr. giusta il n.10 dell’all. alla LF del 4 ott. 2002 sul Tribunale penale federale,
 in vigore dal 1° apr. 2004 (RU 2003 2133 2131; FF 2001 3764). Di detta mod. é tenuto
@@ -653,12 +655,12 @@ diritto di reclamo spetta a chiunque è toccato dall’operazione
 impugnata, dall’omissione censurata o dalla decisione sul reclamo
 
 RS 173.71
-Nuovo testo giusta il n. II 9 dell'all. alla L del 19 mar. 2010 sull’organizzazione delle
+Nuovo testo giusta il n. II 9 dell’all. alla L del 19 mar. 2010 sull’organizzazione delle
 autorità penali, in vigore dal 1° gen. 2011 (RU 2010 3267; FF 2008 7093).
 
-313.0
+Diritto penale amministrativo. LF
 
-Disposizioni generali
+313.0
 
 (art. 27 cpv. 2) e ha un interesse degno di protezione all’annullamento
 o alla modificazione; il reclamo contro la decisione dell’autorità giudiziaria cantonale di liberare una persona fermata o arrestata (art. 51
@@ -780,18 +782,18 @@ amministrativa.
 12
 
 RS 312.0
-Nuovo testo del per. giusta il n. II 11 dell'all. 1 del Codice di diritto processuale penale
+Nuovo testo del per. giusta il n. II 11 dell’all. 1 del Codice di diritto processuale penale
 svizzero del 5 ott. 2007, in vigore dal 1° gen. 2011 (RU 2010 1881; FF 2006 989).
-Nuovo testo giusta il n. II 11 dell'all. 1 del Codice di diritto processuale penale svizzero
+Nuovo testo giusta il n. II 11 dell’all. 1 del Codice di diritto processuale penale svizzero
 del 5 ott. 2007, in vigore dal 1° gen. 2011 (RU 2010 1881; FF 2006 989).
 RS 172.021
 RS 312.0
-Nuovo testo giusta il n. II 11 dell'all. 1 del Codice di diritto processuale penale svizzero
+Nuovo testo giusta il n. II 11 dell’all. 1 del Codice di diritto processuale penale svizzero
 del 5 ott. 2007, in vigore dal 1° gen. 2011 (RU 2010 1881; FF 2006 989).
 
-313.0
+Diritto penale amministrativo. LF
 
-Disposizioni generali
+313.0
 
 Capo secondo:
 Inchiesta e decisione penale dell’amministrazione
@@ -919,7 +921,7 @@ dura abbreviata.
 
 RS 172.021
 
-Disposizioni generali
+Diritto penale amministrativo. LF
 
 313.0
 
@@ -1040,18 +1042,18 @@ legge del 4 dicembre 194742 di procedura civile federale.43
 RS 312.0
 RS 273
 RS 311.0
-Nuovo testo giusta il n. II 11 dell'all. 1 del Codice di diritto processuale penale svizzero
+Nuovo testo giusta il n. II 11 dell’all. 1 del Codice di diritto processuale penale svizzero
 del 5 ott. 2007, in vigore dal 1° gen. 2011 (RU 2010 1881; FF 2006 989).
 Nuovo testo giusta il n. 10 dell’all. alla LF del 4 ott. 2002 sul Tribunale penale federale, in
 vigore dal 1° apr. 2004 (RU 2003 2133 2131; FF 2001 3764).
 RS 312.0
 RS 273
-Nuovo testo del per. giusta il n. II 11 dell'all. 1 del Codice di diritto processuale penale
+Nuovo testo del per. giusta il n. II 11 dell’all. 1 del Codice di diritto processuale penale
 svizzero del 5 ott. 2007, in vigore dal 1° gen. 2011 (RU 2010 1881; FF 2006 989).
 
-313.0
+Diritto penale amministrativo. LF
 
-Disposizioni generali
+313.0
 
 Art. 44
 E. Ispezione
@@ -1118,9 +1120,9 @@ di sequestro e sono posti in luogo sicuro.
 45
 
 RS 935.61
-Introdotto dal n. I 7 della LF del 28 set. 2012 che adegua disposizioni di
-diritto procedurale sul segreto professionale degli avvocati, in vigore dal
-1° mag. 2013 (RU 2013 847; FF 2011 7255).
+Introdotto dal n. I 7 della LF del 28 set. 2012 che adegua disposizioni di diritto
+procedurale sul segreto professionale degli avvocati, in vigore dal 1° mag. 2013 (RU 2013
+847; FF 2011 7255).
 
 17
 
@@ -1183,7 +1185,7 @@ presenza delle persone che hanno partecipato all’operazione; su richie46
 Nuovo testo giusta il n. 8 dell’all. alla LF del 30 apr. 1997 sull’organizzazione delle poste,
 in vigore dal 1° gen. 1998 (RU 1997 2465; FF 1996 III 1201).
 
-Disposizioni generali
+Diritto penale amministrativo. LF
 
 313.0
 
@@ -1328,7 +1330,7 @@ putato, se non è già stato udito (art. 51 cpv. 4), al più tardi il primo
 
 313.0
 
-Disposizioni generali
+Diritto penale amministrativo. LF
 
 giorno feriale successivo all’arresto per accertare se sussiste un motivo
 d’arresto; il funzionario inquirente dev’essere udito.
@@ -1393,7 +1395,7 @@ siano cessati i motivi dell’arresto.
 48
 
 RS 312.0
-Nuovo testo giusta il n. II 11 dell'all. 1 del Codice di diritto processuale penale svizzero
+Nuovo testo giusta il n. II 11 dell’all. 1 del Codice di diritto processuale penale svizzero
 del 5 ott. 2007, in vigore dal 1° gen. 2011 (RU 2010 1881; FF 2006 989).
 
 21
@@ -1456,12 +1458,12 @@ all’estero non occorre notificare il processo verbale finale né le comunicazi
 22
 
 RS 312.0
-Nuovo testo giusta il n. II 11 dell'all. 1 del Codice di diritto processuale penale svizzero
+Nuovo testo giusta il n. II 11 dell’all. 1 del Codice di diritto processuale penale svizzero
 del 5 ott. 2007, in vigore dal 1° gen. 2011 (RU 2010 1881; FF 2006 989).
 
-313.0
+Diritto penale amministrativo. LF
 
-Disposizioni generali
+313.0
 
 Sezione terza: Decisione dell’amministrazione
 Art. 62
@@ -1613,7 +1615,7 @@ se le conclusioni o i motivi dell’opponente non sono sufficientemente
 Nuovo testo giusta il n. 3 dell’all. alla L del 18 mar. 2005 sulle dogane, in vigore dal
 1° mag. 2007 (RU 2007 1411; FF 2004 485).
 
-Disposizioni generali
+Diritto penale amministrativo. LF
 
 313.0
 
@@ -1736,14 +1738,14 @@ quello dell’amministrazione non sono tenuti a presentarsi personalmente.55
 26
 
 RS 312.0
-Nuovo testo giusta il n. II 11 dell'all. 1 del Codice di diritto processuale penale svizzero
+Nuovo testo giusta il n. II 11 dell’all. 1 del Codice di diritto processuale penale svizzero
 del 5 ott. 2007, in vigore dal 1° gen. 2011 (RU 2010 1881; FF 2006 989).
-Nuovo testo giusta il n. II 11 dell'all. 1 del Codice di diritto processuale penale svizzero
+Nuovo testo giusta il n. II 11 dell’all. 1 del Codice di diritto processuale penale svizzero
 del 5 ott. 2007, in vigore dal 1° gen. 2011 (RU 2010 1881; FF 2006 989).
-Nuovo testo giusta il n. II 11 dell'all. 1 del Codice di diritto processuale penale svizzero
+Nuovo testo giusta il n. II 11 dell’all. 1 del Codice di diritto processuale penale svizzero
 del 5 ott. 2007, in vigore dal 1° gen. 2011 (RU 2010 1881; FF 2006 989).
 
-Disposizioni generali
+Diritto penale amministrativo. LF
 
 313.0
 
@@ -1804,7 +1806,7 @@ essere giudicato da un tribunale.
 
 56
 
-Nuovo testo giusta il n. II 11 dell'all. 1 del Codice di diritto processuale penale svizzero
+Nuovo testo giusta il n. II 11 dell’all. 1 del Codice di diritto processuale penale svizzero
 del 5 ott. 2007, in vigore dal 1° gen. 2011 (RU 2010 1881; FF 2006 989).
 
 27
@@ -1886,16 +1888,16 @@ completive
 In quanto gli articoli 73–81 non dispongano altrimenti, per la procedura davanti ai tribunali cantonali e per quella davanti al Tribunale
 penale federale si applicano le pertinenti disposizioni del CPP60.
 
-Nuovo testo giusta il n. II 11 dell'all. 1 del Codice di diritto processuale penale svizzero
+Nuovo testo giusta il n. II 11 dell’all. 1 del Codice di diritto processuale penale svizzero
 del 5 ott. 2007, in vigore dal 1° gen. 2011 (RU 2010 1881; FF 2006 989).
 RS 312.0
-Nuovo testo giusta il n. II 11 dell'all. 1 del Codice di diritto processuale penale svizzero
+Nuovo testo giusta il n. II 11 dell’all. 1 del Codice di diritto processuale penale svizzero
 del 5 ott. 2007, in vigore dal 1° gen. 2011 (RU 2010 1881; FF 2006 989).
 RS 312.0
+
+Diritto penale amministrativo. LF
 
 313.0
-
-Disposizioni generali
 
 Art. 8361
 
@@ -1959,7 +1961,7 @@ sospendere l’esecuzione esigendo garanzie o ordinare altri provvedimenti caute
 61
 62
 
-Abrogato dal n. II 11 dell'all. 1 del Codice di diritto processuale penale svizzero del
+Abrogato dal n. II 11 dell’all. 1 del Codice di diritto processuale penale svizzero del
 5 ott. 2007, con effetto dal 1° gen. 2011 (RU 2010 1881; FF 2006 989).
 Nuovo testo giusta il n. 21 dell’all. alla L del 18 giu. 2004 sull’unione domestica
 registrata, in vigore dal 1° gen. 2007 (RU 2005 5685; FF 2003 1165).
@@ -2032,11 +2034,11 @@ penali
 Alla revisione delle sentenze passate in giudicato dei tribunali cantonali o del Tribunale penale federale si applicano gli articoli 379–392
 e 410–415 CPP64.
 
-Nuovo testo giusta il n. II 11 dell'all. 1 del Codice di diritto processuale penale svizzero
+Nuovo testo giusta il n. II 11 dell’all. 1 del Codice di diritto processuale penale svizzero
 del 5 ott. 2007, in vigore dal 1° gen. 2011 (RU 2010 1881; FF 2006 989).
 RS 312.0
 
-Disposizioni generali
+Diritto penale amministrativo. LF
 
 313.0
 
@@ -2161,7 +2163,7 @@ RS 172.021
 Nuovo testo giusta il n. 10 dell’all. alla LF del 4 ott. 2002 sul Tribunale penale federale,
 in vigore dal 1° apr. 2004 (RU 2003 2133 2131; FF 2001 3764).
 
-Disposizioni generali
+Diritto penale amministrativo. LF
 
 313.0
 
@@ -2226,7 +2228,7 @@ entro un anno dalla notificazione dell’abbandono del procedimento o
 dacché la decisione è divenuta esecutiva.
 
 RS 312.0
-Nuovo testo giusta il n. II 11 dell'all. 1 del Codice di diritto processuale penale svizzero
+Nuovo testo giusta il n. II 11 dell’all. 1 del Codice di diritto processuale penale svizzero
 del 5 ott. 2007, in vigore dal 1° gen. 2011 (RU 2010 1881; FF 2006 989).
 Introdotto dal n. I della LF del 22 dic. 1999, in vigore dal 1° ott. 2000 (RU 2000 2141;
 FF 1998 1095).
@@ -2296,7 +2298,7 @@ dimora, l’amministrazione e i tribunali possono continuare il procedimento in 
 
 313.0
 
-Disposizioni generali
+Diritto penale amministrativo. LF
 
 2 L’imputato, se si presenta o è catturato, può chiedere la restituzione
 
@@ -2382,7 +2384,7 @@ Modifica di atti legislativi
 
 74
 
-Le modifiche possono essere consultate alla RU 1974 1857.
+Le mod. possono essere consultate alla RU 1974 1857.
 
 37
 
