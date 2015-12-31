@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "141.111"
 title: "Verordnung über die Stimmkreise"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/129071/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/129073/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22985"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über die Stimmkreise (SKV)
-vom 04.09.2013 (Stand 01.01.2014)
+vom 04.09.2013 (Stand 01.01.2016)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 38 Absatz 2 des Gesetzes vom 5. Juni 2012 über die politischen Rechte (PRG)1),
@@ -35,19 +35,19 @@ b
 c
 d
 e
-f
+f*
 g
 h
 
 1)
 
 die Gemeinden Kirchdorf, Jaberg und Noflen (Verwaltungskreis Bern-Mittelland) mit Sitz in Kirchdorf,
-die Gemeinden Wald (BE) und Niedermuhlern (Verwaltungskreis Bern-Mittelland) mit Sitz in Wald,
+die Gemeinden Wald (BE) und Niedermuhlern (Verwaltungskreis BernMittelland) mit Sitz in Wald,
 die Gemeinden Wiggiswil und Deisswil bei Münchenbuchsee (Verwaltungskreis Bern-Mittelland) mit Sitz in Wiggiswil,
 die Gemeinden Mötschwil und Rüti bei Lyssach (Verwaltungskreis Emmental) mit Sitz in Mötschwil,
 die Gemeinden Höchstetten und Hellsau (Verwaltungskreis Emmental) mit
 Sitz in Höchstetten,
-die Gemeinden Ersigen, Niederösch und Oberösch (Verwaltungskreis Emmental) mit Sitz in Ersigen,
+…
 die Gemeinden Büren an der Aare und Meienried (Verwaltungskreis Seeland) mit Sitz in Büren,
 die Gemeinden Münchenwiler und Clavaleyres (Verwaltungskreis BernMittelland) mit Sitz in Münchenwiler.
 
@@ -55,9 +55,9 @@ BSG 141.1
 * Änderungstabellen am Schluss des Erlasses
 13-70
 
-2
-
 141.111
+
+2
 
 Art. 3
 Stimmkreis Eriz
@@ -96,35 +96,45 @@ Der Staatsschreiber: Auer
 Änderungstabelle - nach Beschluss
 Beschluss
 04.09.2013
+28.10.2015
 
 Inkrafttreten
 01.01.2014
+01.01.2016
 
 Element
 Erlass
+Art. 2 Abs. 1, f
 
 Änderung
 Erstfassung
+aufgehoben
 
 BAG-Fundstelle
 13-70
-
-4
+15-89
 
 141.111
+
+4
 
 Änderungstabelle - nach Artikel
 Element
 Erlass
+Art. 2 Abs. 1, f
 
 Beschluss
 04.09.2013
+28.10.2015
 
 Inkrafttreten
 01.01.2014
+01.01.2016
 
 Änderung
 Erstfassung
+aufgehoben
 
 BAG-Fundstelle
 13-70
+15-89
