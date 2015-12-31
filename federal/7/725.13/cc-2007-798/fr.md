@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/798"
 title: "Loi fédérale du 6 octobre 2006 sur le fonds d'infrastructure pour le trafic d'agglomération, le réseau des routes nationales de même que pour les routes principales dans les régions de montagne et les régions périphériques (Loi sur le fonds d'infrastructure, LFInfr)"
 short: "LFInfr"
 lang: "fr"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/798/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-798-20130101-fr-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/798/20160101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-798-20160101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,12 +18,13 @@ sur le fonds d’infrastructure pour le trafic d’agglomération,
 le réseau des routes nationales de même que pour les routes principales
 dans les régions de montagne et les régions périphériques
 (Loi sur le fonds d’infrastructure, LFInfr)
-du 6 octobre 2006 (Etat le 1er janvier 2013)
+du 6 octobre 2006 (Etat le 1er janvier 2016)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 86, al. 3, et 173, al. 2, de la Constitution (Cst.)1,
 vu le message du Conseil fédéral du 2 décembre 20052,
 arrête:
+
 Art. 1
 
 Fonds
@@ -67,7 +68,6 @@ présente loi;
 
 b.3 par un versement unique en 2011 de 850 millions de francs prélevés sur
 l’état du financement spécial du trafic routier;
-
 RO 2007 6017
 1
 RS 101
@@ -81,7 +81,7 @@ Nouvelle teneur selon le ch. I de la LF du 1er oct. 2010, en vigueur depuis le
 
 725.13
 
-Travaux publics
+Routes et autres voies de transport et communication
 
 c.4 chaque année par une partie des produits nets prévus à l’art. 86, al. 3, Cst. et
 alloués par l’Assemblée fédérale dans le budget;
@@ -105,9 +105,9 @@ Art. 4
 
 Utilisation des moyens
 
-1 Les moyens du fonds d’infrastructure sont destinés à assurer le déroulement effica-
+1 Les moyens du fonds d’infrastructure sont destinés à assurer le déroulement effi-
 
-ce et écologique des déplacements exigés par une société et une économie compétitives.
+cace et écologique des déplacements exigés par une société et une économie compétitives.
 2 L’utilisation des moyens repose sur une vision globale des transports, qui:
 
 a.
@@ -156,7 +156,7 @@ Nouvelle teneur selon le ch. I de la LF du 1er oct. 2010, en vigueur depuis le
 1er juil. 2011 (RO 2011 1753; FF 2010 3099 3111).
 RO 2008 1889
 
-Loi sur le fonds d'infrastructure
+L sur le fonds d'infrastructure
 
 725.13
 
@@ -225,9 +225,10 @@ RS 725.116.2
 3
 
 725.13
-Art. 8
 
-Travaux publics
+Routes et autres voies de transport et communication
+
+Art. 8
 
 Routes principales dans les régions de montagne et les régions
 périphériques
@@ -255,36 +256,28 @@ Procédure de prélèvement
 L’Assemblée fédérale arrête chaque année dans le budget les crédits budgétaires
 destinés au financement des tâches prévues à l’art. 1, al. 2, sous la forme d’un arrêté
 fédéral distinct.
-Art. 11
+Art. 1111
 
 Comptes du fonds
 
-1 Les comptes du fonds comprennent le compte de résultat et le bilan.
-2 Le compte de résultats présente:
+1 Les comptes du fonds comprennent le compte de résultats, le bilan et le compte des
+
+investissements.
+2 Le compte de résultats présente au moins:
 
 a.
 
-en tant que revenus:
-1. les versements au sens de l’art. 2,
-2. l’inscription à l’actif des routes nationales en construction au sens de
-l’art. 1, al. 2, let. a et b,
-3. l’inscription à l’actif des prêts pour des projets ferroviaires dans le
-cadre du trafic d’agglomération;
+au titre de revenus les versements au sens de l’art. 2;
 
 b.
 
-en tant que charges:
-1. les sommes prélevées pour le financement des tâches prévues à l’art. 1,
-al. 2,
-2. la réévaluation des routes nationales en construction et des prêts affectés à des projets ferroviaires dans le cadre du trafic d’agglomération.11
+au titre de charges:
+1. le financement des tâches prévues à l’art. 1, al. 2, pour autant qu’ils ne
+relèvent pas de l’al. 4 en leur qualité de dépenses pouvant être portées à
+l’actif,
+2. la réévaluation des routes nationales en construction et des prêts affectés à des projets ferroviaires dans le cadre du trafic d’agglomération.
 
 3 Le bilan présente:
-
-10
-11
-12
-
-4
 
 a.
 
@@ -292,16 +285,31 @@ a.
 
 b.
 
-au passif: les fonds étrangers et les fonds propres.12
+au passif: les fonds étrangers et les fonds propres.
+
+4 Le compte des investissements présente au moins:
+
+10
+11
+
+4
+
+a.
+
+les routes nationales en construction au sens de l’art. 1, al. 2, let. a et b;
+
+b.
+
+l’octroi des prêts pour des projets ferroviaires dans le cadre du trafic
+d’agglomération.
 
 Nouvelle teneur selon le ch. 4 de l'annexe à la LF du 18 juin 2010, en vigueur depuis le
 1er janv. 2011 (RO 2010 5003; FF 2009 6525).
-Nouvelle teneur selon le ch. 4 de l'annexe à la LF du 18 juin 2010, en vigueur depuis le
-1er janv. 2011 (RO 2010 5003; FF 2009 6525).
-Nouvelle teneur selon le ch. 4 de l'annexe à la LF du 18 juin 2010, en vigueur depuis le
-1er janv. 2011 (RO 2010 5003; FF 2009 6525).
+Nouvelle teneur selon le ch. 3 de l’annexe à la LF du 19 juin 2015 (Optimisation du
+nouveau modèle comptable de la Confédération), en vigueur depuis le 1er janv. 2016
+(RO 2015 4009; FF 2014 9127).
 
-Loi sur le fonds d'infrastructure
+L sur le fonds d'infrastructure
 
 Art. 12
 
@@ -337,11 +345,11 @@ montagne et les régions périphériques. L’art. 8 est applicable.
 
 celle-ci n’est que partielle, le financement sera assuré par le fonds d’infrastructure.
 Le Conseil fédéral peut augmenter le crédit d’ensemble prévu à l’art. 3 de la somme
-correspondante.13
+correspondante.12
 3 A l’entrée en vigueur de la loi du 6 octobre 2006 concernant l’adoption et la modi-
 
 fication d’actes dans le cadre de la péréquation financière et de la répartition des
-tâches entre la Confédération et les cantons (RPT)14, le Conseil fédéral calcule les
+tâches entre la Confédération et les cantons (RPT)13, le Conseil fédéral calcule les
 montants globaux affectés aux routes principales en accordant au facteur de
 l’altitude et du caractère de route de montagne un poids quatre fois plus élevé
 qu’aux autres facteurs.
@@ -357,8 +365,8 @@ Les moyens du fonds d’infrastructure peuvent servir à financer des investisse
 destinés aux infrastructures ferroviaires pour le trafic d’agglomération, conformément à l’art. 7, al. 1, et réalisés avant l’entrée en vigueur de la loi. Ces montants sont
 imputés au financement prévu par la Confédération.
 
+12
 13
-14
 
 RO 2008 1889
 Cette loi entre en vigueur le 1er janv. 2008 (RO 2007 5779 5817).
@@ -368,7 +376,7 @@ Cette loi entre en vigueur le 1er janv. 2008 (RO 2007 5779 5817).
 725.13
 Art. 16
 
-Travaux publics
+Routes et autres voies de transport et communication
 
 Exécution
 
@@ -377,8 +385,8 @@ Art. 17
 
 Coordination de l’entrée en vigueur
 
-Si la RPT15 n’entre pas en vigueur au plus tard avec la présente loi, celle-ci entre en
-vigueur avec les nouvelles dispositions de la loi fédérale du 22 mars 1985 concernant l’utilisation de l’impôt sur les huiles minérales à affectation obligatoire16 telles
+Si la RPT14 n’entre pas en vigueur au plus tard avec la présente loi, celle-ci entre en
+vigueur avec les nouvelles dispositions de la loi fédérale du 22 mars 1985 concernant l’utilisation de l’impôt sur les huiles minérales à affectation obligatoire15 telles
 qu’elles figurent dans l’annexe.
 Art. 18
 
@@ -387,11 +395,11 @@ Référendum et entrée en vigueur
 1 La présente loi est sujette au référendum.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1er janvier 200817
+Date de l’entrée en vigueur: 1er janvier 200816
 
+14
 15
 16
-17
 
 6
 
@@ -399,16 +407,16 @@ RO 2007 5779
 RS 725.116.2
 ACF du 7 nov. 2007
 
-Loi sur le fonds d'infrastructure
+L sur le fonds d'infrastructure
 
 725.13
 Annexe
 (art. 17)
 
 Modification du droit en vigueur
-...18
+…17
 
-18
+17
 
 La mod. peut être consultée au RO 2007 6017.
 
@@ -418,4 +426,4 @@ La mod. peut être consultée au RO 2007 6017.
 
 8
 
-Travaux publics
+Routes et autres voies de transport et communication
