@@ -3,197 +3,117 @@ jurisdiction: "AR"
 number: "751.3"
 title: "Vorläufige Verordnung über die Einführung des Bundesgesetzes über die Stromversorgung"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/9322/de"
+version: "2016-01-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/751.3/versions/1031/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2589"
-format: "pdf"
+format: "lexwork"
 ---
 
 751.3
 
-Vorläufige Verordnung
-über die Einführung des Bundesgesetzes
-über die Stromversorgung
-vom 16. Dezember 2008 (Stand 1. Januar 2009)
+Vorläufige Verordnung<br>über die Einführung des Bundesgesetzes über die Stromversorgung
+
+vom 16.12.2008 (Stand 01.01.2016)
 
 Der Regierungsrat von Appenzell Ausserrhoden,
-gestützt auf Art. 30 Abs. 1 des Bundesgesetzes vom 23. März 2007 über die
-Stromversorgung1) sowie Art. 87 Abs. 4 der Kantonsverfassung2),
+
+gestützt auf Art. 30 Abs. 1 des Bundesgesetzes vom 23. März 2007 über die Stromversorgung[^1] sowie Art. 87 Abs. 4 der Kantonsverfassung[^2],
+
 verordnet:
-Art. 1
 
-Zweck
+###### Art. 1 Zweck
 
-1
+<sup>1</sup> Diese Verordnung regelt den Vollzug der Aufgaben des Kantons nach der eidgenössischen Gesetzgebung über die Stromversorgung.
 
-Diese Verordnung regelt den Vollzug der Aufgaben des Kantons nach der
-eidgenössischen Gesetzgebung über die Stromversorgung.
-Art. 2
+###### Art. 2 Netzgebietszuteilung[^3] a) Zuständigkeit
 
-Netzgebietszuteilung3)
-a) Zuständigkeit
+<sup>1</sup> Der Regierungsrat teilt das Netzgebiet für die regionalen und lokalen Netze ein.
 
-1
+<sup>2</sup> Die betroffenen Elektrizitätsversorgungsunternehmen und Gemeinden werden vor Erlass der Zuteilungsverfügung angehört.
 
-Der Regierungsrat teilt das Netzgebiet für die regionalen und lokalen Netze
-ein.
-2
+###### Art. 3 b) Aufgabe der Netzbetreiber
 
-Die betroffenen Elektrizitätsversorgungsunternehmen und Gemeinden werden vor Erlass der Zuteilungsverfügung angehört.
-Art. 3
+<sup>1</sup> Die Netzbetreiber stellen innert sechs Monaten nach Inkrafttreten dieser Verordnung dem Departement Bau und Volkswirtschaft einen Plan im Massstab 1:10 000 zur Verfügung, aus dem das bestehende Verteilnetz sowie die auf den Netzebenen 5, 6 und 7 bestehenden elektrischen Anlagen ersichtlich sind. \*
 
-b) Aufgabe der Netzbetreiber
+###### Art. 4 c) Grundsätze
 
-1
+<sup>1</sup> Die Zuteilung der Netzgebiete erfolgt flächendeckend und grundsätzlich nach den Eigentumsverhältnissen an den Elektrizitätsnetzen.
 
-Die Netzbetreiber stellen innert sechs Monaten nach Inkrafttreten dieser
-Verordnung dem Departement Bau und Umwelt einen Plan im Massstab
-1:10 000 zur Verfügung, aus dem das bestehende Verteilnetz sowie die auf
-den Netzebenen 5, 6 und 7 bestehenden elektrischen Anlagen ersichtlich
-sind.
-1)
+<sup>2</sup> Bestehende Netzgebiete werden nicht aufgeteilt. Über Ausnahmen entscheidet der Regierungsrat.
 
-StromVG (SR 734.7)
-KV (bGS 111.1))
-3)
-Art. 5 Abs. 1 StromVG
-2)
+###### Art. 5 Anschluss ausserhalb des Netzgebiets[^4]
 
-1097
+<sup>1</sup> Das Departement Bau und Volkswirtschaft kann Netzbetreiber verpflichten, Endverbraucher ausserhalb ihres Netzgebiets an das Elektrizitätsnetz anzuschliessen, wenn es aufgrund einer umfassenden Abwägung der öffentlichen und privaten Interessen gerechtfertigt ist. \*
 
-1
+<sup>2</sup> Im Umfang der Verpflichtung des neuen Netzbetreibers wird der bisherige Netzbetreiber von seiner Anschlusspflicht befreit.
 
-751.3
-Art. 4
+###### Art. 6 Anschluss ausserhalb der Bauzone[^5] a) Anschlusspflicht
 
-Ausserrhodische Gesetzessammlung
+<sup>1</sup> Endverbraucher ausserhalb der Bauzone, die nicht aufgrund des Bundesrechts anzuschliessen sind, werden an das Elektrizitätsnetz angeschlossen, wenn:
 
-c) Grundsätze
+- a) eine Selbstversorgung nicht zumutbar ist;
+- b) der Anschluss technisch und betrieblich möglich und wirtschaftlich tragbar ist.
 
-1
+###### Art. 7 b) Kostentragung
 
-Die Zuteilung der Netzgebiete erfolgt flächendeckend und grundsätzlich
-nach den Eigentumsverhältnissen an den Elektrizitätsnetzen.
-2
+<sup>1</sup> Werden Endverbraucher oder Elektrizitätserzeuger ausserhalb der Bauzone neu angeschlossen, tragen sie die Kosten für:
 
-Bestehende Netzgebiete werden nicht aufgeteilt. Über Ausnahmen entscheidet der Regierungsrat.
-Art. 5
+- a) die Erstellung der Anschlussleitung ab bestehendem Elektrizitätsnetz;
+- b) die allfällige erforderliche Netzverstärkung.
 
-Anschluss ausserhalb des Netzgebiets1)
+<sup>2</sup> Abweichende Kostenregelungen sind vorbehalten, soweit die Beiträge von Endverbraucher oder Elektrizitätserzeuger die tatsächlichen Kosten nicht übersteigen.
 
-1
+###### Art. 8 Bestehende Anschlüsse
 
-Das Departement Bau und Umwelt kann Netzbetreiber verpflichten, Endverbraucher ausserhalb ihres Netzgebiets an das Elektrizitätsnetz anzuschliessen, wenn es aufgrund einer umfassenden Abwägung der öffentlichen
-und privaten Interessen gerechtfertigt ist.
-2
+<sup>1</sup> Die bei Inkrafttreten dieser Verordnung bestehenden Anschlüsse bleiben bestehen.
 
-Im Umfang der Verpflichtung des neuen Netzbetreibers wird der bisherige
-Netzbetreiber von seiner Anschlusspflicht befreit.
-Art. 6
+###### Art. 9 Streitigkeiten betreffend Anschlusspflicht und Anschlusskosten
 
-Anschluss ausserhalb der Bauzone2)
-a) Anschlusspflicht
+<sup>1</sup> Werden Anschlusspflicht oder Anschlusskosten bestritten, entscheidet das Departement Bau und Volkswirtschaft. \*
 
-1
+###### Art. 10 Leistungsaufträge[^6]
 
-Endverbraucher ausserhalb der Bauzone, die nicht aufgrund des Bundesrechts anzuschliessen sind, werden an das Elektrizitätsnetz angeschlossen,
-wenn:
-a)
-b)
+<sup>1</sup> Der Regierungsrat kann Netzbetreibern einen Leistungsauftrag erteilen, insbesondere für:
 
-eine Selbstversorgung nicht zumutbar ist;
-der Anschluss technisch und betrieblich möglich und wirtschaftlich
-tragbar ist.
+- a) die Sicherstellung der Grundversorgung;
+- b) die Sicherstellung der Versorgungssicherheit im Netzbereich, insbesondere von Massnahmen zur Bewältigung ausserordentlichen Lagen;
+- c) die Steigerung der Energieeffizienz;
+- d) das Erbringen von Energiedienstleistungen.
 
-Art. 7
+###### Art. 11 Netznutzungstarife[^7]
 
-b) Kostentragung
+<sup>1</sup> Der Regierungsrat trifft Massnahmen zur Angleichung unverhältnismässiger Unterschiede der Netznutzungstarife. Vorbehalten bleiben Massnahmen im Zuständigkeitsbereich des Gesetzgebers.
 
-1
+<sup>2</sup> Die betroffenen Gemeinden und die Netzbetreiber werden vorgängig angehört.
 
-Werden Endverbraucher oder Elektrizitätserzeuger ausserhalb der Bauzone neu angeschlossen, tragen sie die Kosten für:
-a)
-b)
+###### Art. 12 Inkrafttreten
 
-die Erstellung der Anschlussleitung ab bestehendem Elektrizitätsnetz;
-die allfällige erforderliche Netzverstärkung.
+<sup>1</sup> Diese Verordnung tritt am 1. Januar 2009 in Kraft.
 
-2
+Lf. Nr. / Abl. 1097
 
-Abweichende Kostenregelungen sind vorbehalten, soweit die Beiträge von
-Endverbraucher oder Elektrizitätserzeuger die tatsächlichen Kosten nicht
-übersteigen.
+# Änderungstabelle - Nach Beschluss
 
-1)
-2)
+| Beschluss | Inkrafttreten | Element | Änderung | Lf. Nr. / Abl. |
+|---|---|---|---|---|
+| 16.12.2008 | 01.01.2009 | Erlass | Erstfassung | 1097 |
+| 11.05.2015 | 01.01.2016 | Art. 3 Abs. 1 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 5 Abs. 1 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 9 Abs. 1 | geändert | 1287 / 2015, S. 588 |
 
-2
+# Änderungstabelle - Nach Artikel
 
-Art. 5 Abs. 3 StromVG
-Art. 5 Abs. 4 StromVG
+| Element | Beschluss | Inkrafttreten | Änderung | Lf. Nr. / Abl. |
+|---|---|---|---|---|
+| Erlass | 16.12.2008 | 01.01.2009 | Erstfassung | 1097 |
+| Art. 3 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 5 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 9 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
 
-Ausserrhodische Gesetzessammlung
-
-Art. 8
-
-751.3
-
-Bestehende Anschlüsse
-
-1
-
-Die bei Inkrafttreten dieser Verordnung bestehenden Anschlüsse bleiben
-bestehen.
-Art. 9
-
-Streitigkeiten betreffend Anschlusspflicht und Anschlusskosten
-
-1
-
-Werden Anschlusspflicht oder Anschlusskosten bestritten, entscheidet das
-Departement Bau und Umwelt.
-Art. 10
-
-Leistungsaufträge1)
-
-1
-
-Der Regierungsrat kann Netzbetreibern einen Leistungsauftrag erteilen,
-insbesondere für:
-a)
-b)
-c)
-d)
-
-die Sicherstellung der Grundversorgung;
-die Sicherstellung der Versorgungssicherheit im Netzbereich, insbesondere von Massnahmen zur Bewältigung ausserordentlichen Lagen;
-die Steigerung der Energieeffizienz;
-das Erbringen von Energiedienstleistungen.
-
-Art. 11
-
-Netznutzungstarife2)
-
-1
-
-Der Regierungsrat trifft Massnahmen zur Angleichung unverhältnismässiger Unterschiede der Netznutzungstarife. Vorbehalten bleiben Massnahmen
-im Zuständigkeitsbereich des Gesetzgebers.
-2
-
-Die betroffenen Gemeinden und die Netzbetreiber werden vorgängig angehört.
-Art. 12
-
-Inkrafttreten
-
-1
-
-Diese Verordnung tritt am 1. Januar 2009 in Kraft.
-
-1)
-
-Art. 5 Abs. 1 StromVG
-Art. 14 Abs. 4 StromVG
-
-2)
-
-3
+[^1]: StromVG (SR 734.7)
+[^2]: KV (bGS 111.1))
+[^3]: Art. 5 Abs. 1 StromVG
+[^4]: Art. 5 Abs. 3 StromVG
+[^5]: Art. 5 Abs. 4 StromVG
+[^6]: Art. 5 Abs. 1 StromVG
+[^7]: Art. 14 Abs. 4 StromVG
