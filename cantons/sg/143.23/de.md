@@ -1,10 +1,10 @@
 ---
 jurisdiction: "SG"
 number: "143.23"
-title: "Verordnung über die Bemessung des Lohns des Staatspersonals im Jahr 2015"
+title: "Verordnung über die Bemessung des Lohns des Staatspersonals im Jahr 2016"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/78135/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/78140/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15676"
 format: "pdf"
 ---
@@ -14,8 +14,8 @@ Gesetzessammlung des Kantons St.Gallen
 143.23
 
 Verordnung
-über die Bemessung des Lohns des Staatspersonals im Jahr 2015
-vom 2. Dezember 2014 (Stand 1. Januar 2015)
+über die Bemessung des Lohns des Staatspersonals im Jahr 2016
+vom 8. Dezember 2015 (Stand 1. Januar 2016)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -25,30 +25,17 @@ Art. 1
 
 Lohn
 
-Der Lohn des Staatspersonals bemisst sich im Jahr 2015 nach den Ansätzen nach
-dem Anhang zu diesem Erlass.
+Der Lohn des Staatspersonals bemisst sich im Jahr 2016 nach den Ansätzen gemäss Anhang zu diesem Erlass.
 1
-
-Art. 2
-
-3
-
-Art. 3
-
-4
 
 1
 2
-3
-4
 
 sGS 143.1.
-Im Amtsblatt veröffentlicht am 22. Dezember 2014, ABl 2014, 3542 f.; in Vollzug ab 1.Januar
-2015.
-Die Aufhebung bisherigen Rechts wird nicht aufgeführt.
-Der Vollzugsbeginn wird nicht aufgeführt.
+Im Amtsblatt veröffentlicht am 21. Dezember 2015, ABl 2015, 3810 ff.; in Vollzug ab 1. Januar
+2016.
 
-nGS 2015-005
+nGS 2016-002
 
 143.23
 
@@ -60,16 +47,16 @@ Erlass
 Grunderlass
 
 nGS-Fundstelle
-2015-005
+2016-002
 
 Erlassdatum Vollzugsbeginn
-02.12.2014
-01.01.2015
+08.12.2015
+01.01.2016
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum Vollzugsbeginn
-02.12.2014
-01.01.2015
+08.12.2015
+01.01.2016
 
 2
 
@@ -80,16 +67,19 @@ Erlass
 Grunderlass
 
 nGS-Fundstelle
-2015-005
+2016-002
 
 143.23
 Anhang
-Lohntabelle für das Jahr 2015 (gegenüber 2014 unverändert) nach Art. 35 Bst. a des
-Personalgesetzes1 sowie in Anwendung des Regierungsbeschlusses über die Lohn­
-ansätze für das Staatspersonal im Jahr 2015 vom 2. Dezember 2014.
-Ansätze der Lohnklassen
 
+Lohntabelle für das Jahr 20161
+nach Art. 35 Bst. a des Personalgesetzes sowie in Anwendung des Regierungsbeschlusses über die Lohnansätze für das Staatspersonal im Jahr 2016 vom 8. Dezember 2015.
+Ansätze der Lohnklassen
 Klasse
+
+Grundlohn
+(ohne 13. Monatslohn)
+Fr.
 
 1
 2
@@ -167,14 +157,6 @@ Klasse
 ........
 ........
 
-1
-
-sGS 143.1.
-
-Grundlohn
-(ohne 13. Monatslohn)
-Fr.
-
 30 037.20
 32 235.60
 34 437.60
@@ -212,6 +194,10 @@ Fr.
 200 232.—
 210 127.20
 220 034.40
+
+1
+
+Gegenüber 2015 unverändert.
 
 bis
 bis
