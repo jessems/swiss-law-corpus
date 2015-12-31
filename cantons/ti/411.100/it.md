@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "411.100"
 title: "Legge sulla scuola dell’infanzia e sulla scuola elementare"
 lang: "it"
-version: "2015-07-01"
-source: "https://www.lexfind.ch/tolv/108875/it"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/108877/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20473"
 format: "pdf"
 ---
@@ -21,7 +21,8 @@ decreta:
 TITOLO I
 Disposizioni generali
 Capitolo I
-Finalità, principi generali e ordinamento
+1
+Finalità, principi generali
 Scopo
 1Nell’ambito delle finalità stabilite dalla Legge della scuola, la scuola dell’infanzia e la
 Art. 1
@@ -38,50 +39,46 @@ Art. 2
 La scuola dell’infanzia e la scuola elementare instaurano legami con il contesto locale e
 sviluppano la sensibilità degli allievi verso i problemi della comunità e delle istituzioni comunali e
 regionali.
-Istituzione, mantenimento e soppressione di scuole
-1L’istituzione o la soppressione di scuole dell’infanzia e di scuole elementari spetta al
-Art. 3
-Consiglio di Stato, su istanza dei Municipi e delle Delegazioni scolastiche (in seguito Municipi).
-2Quando l’esistenza di una sede scolastica risulta necessaria ai fini del promovimento regionale, il
-Consiglio di Stato può imporne l’istituzione o il mantenimento, derogando alle norme sul numero
-degli allievi o applicando i disposti dell’art. 17 della presente legge.
-Riduzione del numero delle sezioni
-Art. 4
-La riduzione del numero di sezioni di scuola dell’infanzia e di scuola elementare spetta
-al Consiglio di Stato, sentiti in ogni caso i Municipi interessati.
-Sezioni provvisorie
-1Il Consiglio di Stato può, annualmente, istituire sezioni provvisorie o dichiarare
-Art. 5
-provvisorie sezioni precedentemente istituite.
-2Sono da considerare provvisorie le sezioni che, in base all’evoluzione della popolazione
-scolastica, saranno presumibilmente soppresse negli anni successivi.
-Sezioni con doppio docente
-Art. 6
-I Municipi, con il consenso del Dipartimento, possono affidare sezioni di scuola
-dell’infanzia e di scuola elementare a due docenti contitolari.
+Art. 3-6
+
+2
+
+…
+
 Capitolo II
 Assunzione del personale scolastico
 Organo competente
-
-1
-
-1Ai Municipi compete la nomina e l’incarico dei docenti, dei direttori e dei vicedirettori
+3
+1Ai Municipi e alle Delegazioni scolastiche (di seguito Municipi) compete la nomina e
 Art. 7
-degli istituti.
+4
+l’incarico dei docenti, dei direttori e dei vicedirettori degli istituti.
 2La nomina e l’incarico dei docenti sono conferiti in conformità con quanto stabilito dalla Legge
 sull’ordinamento degli impiegati dello Stato e dei docenti.
 3La nomina e l’incarico dei docenti hanno luogo su rapporto dell’ispettore, preavviso del direttore e
 successivo preavviso della Commissione scolastica, quella dei direttori e dei vicedirettori su
 rapporto dell’ispettore e successivo preavviso della Commissione scolastica.
-
 Norme per l’assunzione
 1Le norme per l’assunzione dei docenti delle scuole dell’infanzia ed elementari sono
 Art. 8
 contenute nella Legge sull’ordinamento degli impiegati dello Stato e dei docenti.
 2Oltre a quanto stabilito dalla presente legge, per la nomina e l’incarico dei direttori e dei
 vicedirettori degli istituti comunali o consortili valgono le disposizioni della Legge organica
-2
+5
 comunale.
+
+1
+
+Titolo modificato dal DL 16.12.2015; in vigore dal 1.1.2016 - BU 2016, 69.
+Art. abrogati dal DL 16.12.2015; in vigore dal 1.1.2016 - BU 2016, 69.
+3
+Art. modificato dalla L 20.6.2013; in vigore dal 1.7.2013 - BU 2013, 357.
+4
+Cpv. modificato dal DL 16.12.2015; in vigore dal 1.1.2016 - BU 2016, 69.
+5
+Cpv. modificato dalla L 20.9.2004; in vigore dal 17.12.2004 - BU 2004, 451.
+2
+
 Concorso
 1Il concorso ha luogo in base alle norme della Legge sull’ordinamento degli impiegati
 Art. 9
@@ -119,7 +116,7 @@ impiegati dello Stato e dei docenti.
 gennaio; dopo tale data si procede alla designazione di un supplente.
 Art. 12
 
-3
+6
 
 ...
 
@@ -128,23 +125,14 @@ Supplenze
 Art. 13
 designazione spetta al Municipio.
 2Il Municipio ha la facoltà di delegare la designazione dei supplenti all’ispettore.
-
-1
-
-Art. modificato dalla L 20.6.2013; in vigore dal 1.7.2013 - BU 2013, 357.
-Cpv. modificato dalla L 20.9.2004; in vigore dal 17.12.2004 - BU 2004, 451.
-3
-Art. abrogato dalla L 17.12.2008; in vigore dal 1.1.2010 - BU 2010, 5.
-2
-
 TITOLO II
 La scuola dell’infanzia
 Capitolo I
 Organizzazione
-4
+7
 
 Età e obbligo di frequenza
-5
+8
 Art. 14
 La scuola dell’infanzia accoglie i bambini dai 3 ai 6 anni di età; le norme concernenti
 l’obbligo di frequenza sono indicate nella Legge della scuola.
@@ -154,17 +142,27 @@ Le sezioni di scuola dell’infanzia comprendono allievi di diversi livelli di e
 Numero di allievi per sezione
 1Le sezioni di scuola dell’infanzia non possono contare meno di 13 né più di 25 allievi.
 Art. 16
-2In casi particolari, su istanza del Municipio, il Dipartimento può derogare a detta norma.
+
+6
+
+Art. abrogato dalla L 17.12.2008; in vigore dal 1.1.2010 - BU 2010, 5.
+Nota marginale modificata dalla L 7.11.2011; in vigore dal 1.7.2015 - BU 2011, 653.
+8
+Art. modificato dalla L 7.11.2011; in vigore dal 1.7.2015 - BU 2011, 653.
+7
+
+2In casi particolari, su istanza del Municipio, il Dipartimento può consentire deroghe al criterio del
+9
+
+cpv. 1.
 3I criteri per la definizione del numero delle sezioni per ogni sede sono stabiliti dal Regolamento,
 tenendo particolarmente conto delle caratteristiche socioculturali degli allievi.
-6
+10
 
 Art. 16a 1Nelle sezioni con più di 22 allievi, o in altri casi particolari autorizzati dal Dipartimento,
 il Municipio ha la facoltà di assumere per tutto o parte dell’anno scolastico un docente di appoggio
 a orario parziale che coadiuvi il docente titolare.
-2Con riferimento ai disposti dell’art. 34 cpv. 3 della Legge sugli stipendi degli impiegati dello Stato
-e dei docenti del 5 novembre 1954, lo Stato riconosce un contributo particolare per ogni unità
-didattica settimanale impartita dal docente d’appoggio.
+2…
 Scuola a metà tempo
 Art. 17
 In località periferiche o in situazioni particolari, la scuola dell’infanzia può essere istituita
@@ -172,12 +170,12 @@ a metà tempo.
 Capitolo II
 Frequenza della scuola
 Ammissione e frequenza
-7
+11
 1Sono ammessi alla scuola dell’infanzia i bambini residenti nel comune o nel consorzio
 Art. 18
 che, all’apertura della scuola, hanno compiuto entro il 31 luglio il terzo anno di età; in deroga a
 questo termine possono essere iscritte - su richiesta motivata dell’autorità parentale - anche le
-8
+12
 persone che compiono entro il 30 settembre il loro terzo anno d’età.
 2L’iscrizione avviene prima dell’inizio dell’anno scolastico.
 3Eccezioni all’ammissione dei bambini di tre anni sono possibili per giustificati motivi e con il
@@ -188,31 +186,13 @@ Iscrizioni e ammissioni durante l’anno scolastico
 1L’iscrizione durante l’anno scolastico è riservata ai bambini provenienti da altri comuni,
 Art. 19
 cantoni e nazioni.
-2...9
+2...13
 3I bambini di 3 anni sono ammessi solo se hanno già iniziato la frequenza in altre sedi.
 4L’ammissione dei bambini di tre anni è subordinata alla disponibilità di posti nelle sezioni già
-10
+14
 istituite.
 Frequenza in altri comuni
-4
-
-Nota marginale modificata dalla L 7.11.2011; in vigore dal 1.7.2015 - BU 2011, 653.
-Art. modificato dalla L 7.11.2011; in vigore dal 1.7.2015 - BU 2011, 653.
-6
-Art. introdotto dalla L 24.9.2013; in vigore dal 1.7.2015 - BU 2015, 315.
-7
-Art. modificato dalla L 22.2.2011; in vigore con l’anno scolastico 2012/13 - BU 2011, 245; precedente
-modifica: BU 2002, 9.
-8
-Cpv. modificato dalla L 7.11.2011; in vigore dal 1.7.2012 - BU 2011, 653.
-9
-Cpv. abrogato dalla L 22.2.2011; in vigore con l’anno scolatico 2012/13 - BU 2011, 245.
-10
-Cpv. modificato dalla L 8.10.2001; in vigore dal 1.2.2002 - BU 2002, 9.
-5
-
-11
-
+15
 1I comuni che non dispongono di una scuola dell’infanzia o di posti sufficienti nelle loro
 Art. 20
 strutture devono favorire la frequenza dei propri bambini presso sedi di altri comuni e assumersi le
@@ -220,22 +200,42 @@ relative spese di frequenza e di trasporto.
 2Il Dipartimento definisce i criteri e l’ammontare delle spese di frequenza.
 3I criteri indicati nell’art. 18 cpv. 1 valgono anche per le scuole dell’infanzia che ospitano bambini
 provenienti da altri comuni.
-
 Capitolo III
 Orari e programmi d’insegnamento
 Orario scolastico degli allievi
 1L’attività settimanale nella scuola dell’infanzia è distribuita sull’arco di cinque giorni,
 Art. 21
-12
+16
 dal lunedì al venerdì.
+9
+
+Cpv. modificato dal DL 16.12.2015; in vigore dal 1.1.2016 - BU 2016, 69.
+Art. modificato dal DL 16.12.2015; in vigore dal 1.1.2016 - BU 2016, 69; precedente modifica: BU
+2015, 315.
+11
+Art. modificato dalla L 22.2.2011; in vigore con l’anno scolastico 2012/13 - BU 2011, 245; precedente
+modifica: BU 2002, 9.
+12
+Cpv. modificato dalla L 7.11.2011; in vigore dal 1.7.2012 - BU 2011, 653.
+13
+Cpv. abrogato dalla L 22.2.2011; in vigore con l’anno scolatico 2012/13 - BU 2011, 245.
+14
+Cpv. modificato dalla L 8.10.2001; in vigore dal 1.2.2002 - BU 2002, 9.
+15
+Art. modificato dalla L 22.2.2011; in vigore con l’anno scolastico 2012/13 - BU 2011, 245.
+16
+Cpv. modificato dalla L 7.11.2011; in vigore dal 1.7.2015 - BU 2011, 653.
+10
+
 2L’orario settimanale è di 32 ore nelle sedi con refezione e di 25 ore e 15 minuti nelle sedi senza
+
 refezione.
 3L’orario giornaliero di apertura e di chiusura della scuola è stabilito dai Municipi ed è approvato
 dall’ispettore.
-13
+17
 
 Programma
-14
+18
 Art. 22
 Il programma della scuola dell’infanzia stabilisce i principi generali dell’impostazione
 pedagogica, i criteri organizzativi generali, le aree educative e i relativi obiettivi.
@@ -251,20 +251,20 @@ b) un secondo ciclo, per le tre classi successive.
 Numero di allievi per sezione
 1Le sezioni di scuola elementare non possono contare meno di 13 né più di 25 allievi.
 Art. 24
-2In casi particolari, su istanza del Municipio, il Dipartimento può derogare a detta norma.
+2In casi particolari, su istanza del Municipio, il Dipartimento può consentire deroghe al criterio del
+19
+cpv. 1.
 3I criteri per la definizione del numero delle sezioni per ogni sede sono stabiliti dal Regolamento,
 tenendo particolarmente conto delle caratteristiche socioculturali degli allievi.
 4Il Regolamento stabilisce effettivi differenziati per le monoclassi e le pluriclassi.
-15
+20
 
 1Nelle sezioni monoclasse e biclassi con più di 22 allievi e nelle sezioni con tre o più
 Art. 25
 classi, o in altri casi particolari autorizzati dal Dipartimento, il Municipio ha la facoltà di assumere
 per tutto o per parte dell’anno scolastico un docente di appoggio a orario parziale che coadiuvi il
 docente titolare tenendo eventualmente anche le lezioni di materie speciali.
-2Con riferimento ai disposti dell’art. 34 cpv. 3 della Legge sugli stipendi degli impiegati dello Stato
-e dei docenti del 5 novembre 1954, lo Stato riconosce un contributo particolare per ogni unità
-didattica settimanale impartita dal docente d’appoggio.
+2…
 
 Capitolo II
 Frequenza della scuola
@@ -272,20 +272,6 @@ Obbligo di frequenza
 Art. 26
 Le norme concernenti l’obbligo di frequenza della scuola elementare sono indicate
 nella Legge della scuola.
-11
-
-Art. modificato dalla L 22.2.2011; in vigore con l’anno scolastico 2012/13 - BU 2011, 245.
-Cpv. modificato dalla L 7.11.2011; in vigore dal 1.7.2015 - BU 2011, 653.
-13
-Nota marginale modificata dalla L 7.11.2011; in vigore dal 1.7.2015 - BU 2011, 653; precedente
-modifica: BU 2004, 451.
-14
-Art. modificato dalla L 7.11.2011; in vigore dal 1.7.2015 - BU 2011, 653; precedente modifica: BU 2004,
-451.
-15
-Art. modificato dalla L 24.9.2013; in vigore dal 1.7.2015 - BU 2015, 315.
-12
-
 Promozioni
 Art. 27
 Il Regolamento stabilisce le condizioni e le modalità del passaggio degli allievi alla
@@ -300,6 +286,19 @@ Art. 29
 Gli allievi provenienti da scuole private non parificate, da altri cantoni o da altre nazioni,
 sono inseriti, previo accertamento delle capacità scolastiche, nella classe designata dall’ispettore.
 Capitolo III
+17
+
+Nota marginale modificata dalla L 7.11.2011; in vigore dal 1.7.2015 - BU 2011, 653; precedente
+modifica: BU 2004, 451.
+18
+Art. modificato dalla L 7.11.2011; in vigore dal 1.7.2015 - BU 2011, 653; precedente modifica: BU 2004,
+451.
+19
+Cpv. modificato dal DL 16.12.2015; in vigore dal 1.1.2016 - BU 2016, 69.
+20
+Art. modificato dal DL 16.12.2015; in vigore dal 1.1.2016 – BU 2016, 69; precedente modifica: BU
+2015, 315.
+
 Orari e programmi di insegnamento
 Orario scolastico degli allievi
 1L’attività settimanale nella scuola elementare è distribuita sull’arco di cinque giorni, dal
@@ -309,13 +308,13 @@ lunedì al venerdì; il mercoledì pomeriggio è vacanza.
 3L’orario giornaliero di apertura e di chiusura della scuola è stabilito dai Municipi ed è approvato
 dall’ispettore.
 Programma
-16
+21
 Art. 31
 Il programma della scuola elementare tiene conto degli standard nazionali di
 formazione e stabilisce i principi generali dell’impostazione pedagogica, i criteri organizzativi
 generali, gli obiettivi delle discipline di insegnamento e i loro tempi di attuazione.
 Materie speciali
-17
+22
 1Le attività creative, l’educazione fisica e l’educazione musicale fanno parte dei compiti
 Art. 32
 professionali del docente titolare.
@@ -328,7 +327,7 @@ Servizi scolastici
 Capitolo I
 Servizi educativi
 Servizio di sostegno pedagogico
-18
+23
 1Il servizio di sostegno pedagogico della scuola dell’infanzia e della scuola elementare
 Art. 33
 è organizzato in gruppi ed è costituito da:
@@ -343,22 +342,12 @@ assicurano la sistemazione logistica e il materiale d’uso.
 b) organizzazione
 3Il Consiglio di Stato stabilisce il fabbisogno di personale del gruppo e i comprensori di attività.
 Doposcuola
-16
-
-Art. modificato dalla L 7.11.2011; in vigore dal 1.7.2015 - BU 2011, 653.
-Art. modificato dalla L 20.6.2013; in vigore dal 1.7.2013 - BU 2013, 357; precedente modifica: BU
-2010, 5.
-18
-Art. modificato dalla L 19.10.2011; a partire dall’anno scolastico 2012-2013 - BU 2011, 580.
-17
-
 1Il doposcuola è un servizio educativo parascolastico aperto agli allievi delle scuole
 Art. 34
 elementari al di fuori delle ore di lezione o del calendario scolastico.
 2Per rispondere a particolari esigenze degli allievi o delle famiglie, il Municipio istituisce il
 doposcuola.
 3Le spese sono a carico del comune. Può essere richiesta la partecipazione delle famiglie.
-
 Scuola dell’infanzia a orario prolungato
 1La scuola dell’infanzia a orario prolungato è un servizio socio-educativo al di fuori delle
 Art. 35
@@ -367,6 +356,15 @@ ore di lezione o del calendario scolastico.
 scuola dell’infanzia a orario prolungato.
 3Le spese sono a carico del comune. Può essere richiesta la partecipazione delle famiglie.
 Capitolo II
+21
+
+Art. modificato dalla L 7.11.2011; in vigore dal 1.7.2015 - BU 2011, 653.
+Art. modificato dalla L 20.6.2013; in vigore dal 1.7.2013 - BU 2013, 357; precedente modifica: BU
+2010, 5.
+23
+Art. modificato dalla L 19.10.2011; a partire dall’anno scolastico 2012-2013 - BU 2011, 580.
+22
+
 Servizi organizzativi
 Trasporti scolastici
 1I Municipi organizzano i trasporti scolastici necessari quando il tragitto casa-scuola è
@@ -396,10 +394,15 @@ TITOLO V
 Competenze dei comuni e dei consorzi
 Capitolo I
 Costituzione degli istituti ed edilizia scolastica
-Istituto scolastico
+24
+
+Istituti scolastici
+25
+1I Municipi costituiscono gli istituti scolastici comunali, comprendenti scuola dell’infanzia
 Art. 40
-I Municipi costituiscono i propri istituti scolastici sulla base delle disposizioni della
-Legge della scuola.
+e scuola elementare, sulla base delle disposizioni legali ed esecutive.
+2L’istituzione e/o la soppressione di istituti scolastici comunali deve essere ratificata dal Consiglio
+di Stato.
 Edifici scolastici e mezzi per l’insegnamento
 Art. 41
 I comuni e i consorzi mettono a disposizione delle scuole dell’infanzia e delle scuole
@@ -409,23 +412,30 @@ Art. 42
 I Municipi collaborano con il Dipartimento nella sistemazione logistica delle classi di
 scuola speciale e dei servizi specialistici.
 Art. 43
-19
 
-19
+26
 
 …
 
-Art. abrogato dalla L 29.1.2014; in vigore dal 1.1.2014 - BU 2014, 159; precedenti modifiche: BU
-2004, 451; BU 2014, 13.
-
 Consulenza in materia di edilizia scolastica
-20
+27
 Art. 43a In materia di edilizia scolastica i servizi cantonali assicurano la loro consulenza ai
 comuni che ne fanno richiesta.
 Obbligo di costruzione, di riattazione, di miglioria
 Art. 44
 In caso di necessità, il Consiglio di Stato può ordinare ai comuni e ai consorzi la
 costruzione, la riattazione o l’ampliamento di edifici scolastici come pure interventi di miglioria.
+24
+
+Nota marginale modificata dal DL 16.12.2015; in vigore dal 1.1.2016 - BU 2016, 69.
+Art. modificato dal DL 16.12.2015; in vigore dal 1.1.2016 – BU 2016, 69.
+26
+Art. abrogato dalla L 29.1.2014; in vigore dal 1.1.2014 - BU 2014, 159; precedenti modifiche: BU
+2004, 451; BU 2014, 13.
+27
+Art. introdotto dalla L 22.2.2011; in vigore dal 1.6.2011 - BU 2011, 245.
+25
+
 Capitolo II
 Frequenza degli allievi
 Frequenza della scuola dell’infanzia e della scuola elementare
@@ -459,31 +469,55 @@ bambini domiciliati altrove in grado di seguire la scuola pubblica devono garant
 di frequentare le proprie scuole dell’infanzia ed elementari: in tal caso il comune di domicilio è
 tenuto al versamento di un contributo pari a quello stabilito per la frequenza degli allievi delle
 scuole speciali.
-21
+28
 
 Capitolo III
 Collaborazione nella formazione dei docenti
 Pratica professionale degli studenti dell’ASP
-22
+29
 Art. 48a 1I comuni e i consorzi collaborano nella formazione dei docenti e nella ricerca
 pedagogica, mettendo a disposizione del Dipartimento della SUPSI che integra l’Alta scuola
 pedagogica (ASP) sezioni comunali o consortili di scuola dell’infanzia e di scuola elementare, in
 particolare per lo svolgimento della pratica professionale e per le ricerche.
 2La SUPSI può sottoscrivere convenzioni con le autorità interessate.
+30
+
+Capitolo IV
+Ordinamento
+Formazione delle sezioni
+31
+Art. 48b 1I Municipi, dopo aver consultato gli ispettorati, decidono in vista del nuovo anno
+scolastico il numero di sezioni di scuola dell’infanzia e di scuola elementare dei loro istituti
+(ordinamento) nei limiti delle disposizioni inerenti al numero di allievi per sezione. Essi decidono
+pure se affidare le sezioni ad un docente o a due docenti contitolari.
+2Le decisioni di cui al cpv. 1 devono essere comunicate al Dipartimento; il regolamento definisce
+la procedura.
+
+28
+
+Capitolo introdotto dalla L 17.3.2009; in vigore dal 12.5.2009 - BU 2009, 203.
+Art. introdotto dalla L 17.3.2009; in vigore dal 12.5.2009 - BU 2009, 203.
+30
+Capitolo introdotto dal DL 16.12.2015; in vigore dal 1.1.2016 - BU 2016, 69.
+31
+Art. introdotto dal DL 16.12.2015; in vigore dal 1.1.2016 - BU 2016, 69.
+29
+
+3Il Consiglio di Stato, se le disposizioni vigenti non sono rispettate, può imporre delle modifiche
+
+all’ordinamento su richiesta del Dipartimento; se necessario esso può pure limitare il numero di
+sezioni con docenti contitolari.
+Sezioni soggette a contributo
+32
+Art. 48c Il Consiglio di Stato, sentiti i Municipi, decide per ogni anno scolastico il numero di
+sezioni di scuola dell’infanzia e di scuola elementare di ciascun istituto soggette a contributo
+cantonale sulla base delle disposizioni sul numero di allievi per sezione.
 TITOLO VI
 Promovimento, coordinamento, vigilanza
 Capitolo I
 Operatori e organi scolastici cantonali
-20
-
-Art. introdotto dalla L 22.2.2011; in vigore dal 1.6.2011 - BU 2011, 245.
-Capitolo introdotto dalla L 17.3.2009; in vigore dal 12.5.2009 - BU 2009, 203.
-22
-Art. introdotto dalla L 17.3.2009; in vigore dal 12.5.2009 - BU 2009, 203.
-21
-
 Denominazione
-23
+33
 1Sono operatori e organi scolastici cantonali di promovimento, coordinamento e
 Art. 49
 vigilanza:
@@ -524,38 +558,40 @@ o del consorzio.
 3I membri della direzione e i docenti dell’istituto e le persone ad essi legate da vincoli di parentela
 indicati dalla Legge organica comunale non possono far parte della Commissione scolastica. La
 partecipazione dei membri della direzione e dei docenti alle riunioni può aver luogo, su invito o
-24
+34
 richiesta, a titolo consultivo.
 c) compiti
+32
+
+Art. introdotto dal DL 16.12.2015; in vigore dal 1.1.2016 - BU 2016, 69.
+Art. modificato dalla L 20.6.2013; in vigore dal 1.7.2013 - BU 2013, 357; precedente modifica: BU
+2004, 451.
+34
+Cpv. modificato dalla L 20.6.2013; in vigore dal 1.7.2013 - BU 2013, 357.
+33
+
 4Oltre a quanto stabilito dall’art. 51, la Commissione scolastica:
-a) esamina preliminarmente eventuali regolamenti scolastici;
-b) tenuto conto del rapporto dell’ispettore e del preavviso della direzione della scuola, formula al
-25
+
+a)
+b)
+
+esamina preliminarmente eventuali regolamenti scolastici;
+tenuto conto del rapporto dell’ispettore e del preavviso della direzione della scuola, formula al
+35
 Municipio il preavviso per l’assunzione dei docenti e del personale di direzione.
+
 Visita alle scuole
 1I membri dei Municipi e delle Commissioni scolastiche possono visitare le sezioni di
 Art. 53
 scuola dell’infanzia e di scuola elementare.
 2Essi non hanno competenza sull’insegnamento.
 Direzione degli istituti
-26
+36
 1I requisiti e i compiti del direttore e del vicedirettore sono stabiliti dalla Legge della
 Art. 54
 scuola e dal relativo Regolamento.
-23
-
-Art. modificato dalla L 20.6.2013; in vigore dal 1.7.2013 - BU 2013, 357; precedente modifica: BU
-2004, 451.
-24
-Cpv. modificato dalla L 20.6.2013; in vigore dal 1.7.2013 - BU 2013, 357.
-25
-Lett. modificata dalla L 20.6.2013; in vigore dal 1.7.2013 - BU 2013, 357.
-26
-Art. modificato dalla L 20.6.2013; in vigore dal 1.7.2013 - BU 2013, 357.
-
 2Il Municipio ha la facoltà di assegnare altri compiti purché non pregiudichino quelli di cui al cpv. 1.
 3I direttori si riuniscono regolarmente in collegio (conferenza cantonale dei direttori degli istituti
-
 comunali) per l’esame di problemi di ordine pedagogico e organizzativo.
 TITOLO VII
 Norme finali e abrogative
@@ -572,16 +608,16 @@ Modificazioni di leggi esistenti
 Art. 57
 Sono modificate le seguenti leggi:
 a) Legge della scuola del 1958.
-27
+37
 Sono abrogati gli articoli da 15 a 115.
 b) Legge sugli stipendi degli impiegati dello Stato e dei docenti
-28
+38
 l’art. 34 cpv. 3.
 Entrata in vigore
 Art. 58
 Trascorsi i termini per l’esercizio del diritto di referendum, la presente legge è
 pubblicata nel Bollettino ufficiale delle leggi e degli atti esecutivi. Il Consiglio di Stato ne fissa
-29
+39
 l’entrata in vigore.
 
 Norma transitoria:
@@ -597,8 +633,23 @@ Norma transitoria:
 BU 2011, 653 (7 novembre 2011)
 In deroga all’art. 18 cpv. 1 l’ammissione dei bambini che compiono i 3 anni dopo il 31 luglio è così
 disciplinata:
-a) nell’anno scolastico 2012/13 sono ammissibili anche i bambini nati entro fine novembre;
-b) nell’anno scolastico 2013/14 sono ammissibili anche i bambini nati entro fine ottobre.
+35
+
+Lett. modificata dalla L 20.6.2013; in vigore dal 1.7.2013 - BU 2013, 357.
+Art. modificato dalla L 20.6.2013; in vigore dal 1.7.2013 - BU 2013, 357.
+37
+Le modifiche qui appresse sono inserite nella L menzionata.
+38
+Le modifiche qui appresse sono inserite nella L menzionata.
+39
+Entrata in vigore: 1° giugno 1996 - BU 1996, 132.
+36
+
+a)
+b)
+
+nell’anno scolastico 2012/13 sono ammissibili anche i bambini nati entro fine novembre;
+nell’anno scolastico 2013/14 sono ammissibili anche i bambini nati entro fine ottobre.
 
 Norma transitoria:
 BU 2013, 357 (29 giugno 2013)
@@ -610,12 +661,5 @@ Norma transitoria:
 BU 2014, 159 (29 gennaio 2014)
 I disposti dell’art. 43 restano in vigore per le istanze già accolte e per i progetti inoltrati al
 Dipartimento entro il 31 dicembre 2013.
-27
-
-Le modifiche qui appresse sono inserite nella L menzionata.
-Le modifiche qui appresse sono inserite nella L menzionata.
-29
-Entrata in vigore: 1° giugno 1996 - BU 1996, 132.
-28
 
 Pubblicata nel BU 1996, 123.
