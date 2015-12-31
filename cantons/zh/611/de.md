@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "611"
 title: "Gesetz über Controlling und Rechnungslegung"
 lang: "de"
-version: "2014-11-01"
-source: "https://www.lexfind.ch/tolv/128411/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/128415/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22892"
 format: "pdf"
 ---
@@ -46,7 +46,7 @@ ursachen, tragen in der Regel die zumutbaren Kosten.
 2 Bei der Kostenüberwälzung wird insbesondere auf die sozialen
 und wirtschaftlichen Verhältnisse Rücksicht genommen.
 
-1. 1. 15 - 87
+1. 1. 16 - 91
 
 1
 
@@ -146,7 +146,7 @@ die Leistungen vergleichbarer Leistungserbringer, soweit dies zweckmässig und m
 die Entwicklungsschwerpunkte,
 die benötigten finanziellen Mittel.
 
-1. 1. 15 - 87
+1. 1. 16 - 91
 
 3
 
@@ -240,7 +240,7 @@ a. bei dringlichen Vorhaben, wenn der Aufschub für den Kanton nachteilige Folge
 b. wenn das Bundesrecht eine Ausgabe zwingend vorschreibt,
 c. gestützt auf einen rechtskräftigen Entscheid eines Gerichts,
 
-1. 1. 15 - 87
+1. 1. 16 - 91
 
 5
 
@@ -321,7 +321,7 @@ gen zwischen Leistungsgruppen für intern erbrachte Leistungen.
 2 Sie werden vorgenommen, wenn sie für die Aufwand- und Ertragsbestimmung oder die wirtschaftliche Leistungserbringung wesentlich
 sind.
 
-1. 1. 15 - 87
+1. 1. 16 - 91
 
 7
 
@@ -399,7 +399,8 @@ a. sie zur Erfüllung von gesetzlich vorgeschriebenen Verwaltungsaufgaben zwinge
 b. sie zur Erhaltung und zeitgemässen Ausstattung der vorhandenen
 Bausubstanz nötig ist,
 c.15 sie für Mietverträge erforderlich ist, die zwecks Erfüllung staatlicher Aufgaben abgeschlossen werden; vorbehalten bleiben Finanzierungsleasinggeschäfte,
-d. sie die Planungs- und Projektierungskosten zur Vorbereitung eines Vorhabens betrifft.
+d. sie die Planungs- und Projektierungskosten zur Vorbereitung eines
+Vorhabens betrifft.
 § 38.12 1 Der Verpflichtungskredit ist die Ermächtigung, für ein Verpflichtungsbestimmtes Vorhaben und bis zu einer bestimmten Summe finanzielle kredit
 a. Zweck
 Verpflichtungen einzugehen.
@@ -409,7 +410,7 @@ wenn er unter dem Vorbehalt bestimmter finanzieller Beiträge bewilligt wird.
 4 Verpflichtungskredite können eine Bestimmung enthalten, wonach
 sich die bewilligte Ausgabe der Teuerung anpasst (Preisstandsklausel).
 
-1. 1. 15 - 87
+1. 1. 16 - 91
 
 9
 
@@ -457,6 +458,12 @@ Verpflichtungskredits.
 Beiträge Dritter im Wesentlichen eingegangen sind.
 4 Der Kantonsrat genehmigt die Abrechnung.
 
+Zahlungsfristen
+
+§ 43 a.20 1 Rechnungen für Leistungen werden innerhalb von 30 Tagen nach Eingang bezahlt, sofern keine kürzere Zahlungsfrist vereinbart wird. Erfordert die Rechnung für eine Bauleistung eine externe
+Vorprüfung, beträgt die Zahlungsfrist längstens 45 Tage.
+2 In Bezug auf Leistungen und Verbindlichkeiten des Kantons gegenüber den Gemeinden gilt Abs. 1 sinngemäss.
+
 10
 
 Gesetz über Controlling und Rechnungslegung (CRG)
@@ -503,7 +510,7 @@ veräussert werden können. Das Verwaltungsvermögen umfasst jene
 Vermögenswerte, die unmittelbar der öffentlichen Aufgabenerfüllung
 dienen.
 3 Fonds werden dem Eigen- oder Fremdkapital zugerechnet.
-1. 1. 15 - 87
+1. 1. 16 - 91
 
 11
 
@@ -588,7 +595,7 @@ Nutzungsdauer berücksichtigt.
 3 Ist auf einer Position des Verwaltungsvermögens eine dauernde
 Wertminderung absehbar, wird deren bilanzierter Wert berichtigt.
 
-1. 1. 15 - 87
+1. 1. 16 - 91
 
 13
 
@@ -651,7 +658,7 @@ Gesetz über Controlling und Rechnungslegung (CRG)
 § 62.12 1 Der Kanton führt einen Sportfonds.
 Sportfonds
 2 Der Fonds wird aus Gewinnanteilen der Sport-Toto-Gesellschaft
-sowie 21 Prozent des Ertragsanteils der Genossenschaft Interkantonale Landeslotterie gespiesen.
+sowie 30 Prozent des Ertragsanteils der Genossenschaft Interkantonale Landeslotterie gespiesen.19
 3 Die Mittel werden vom Regierungsrat für die Förderung des
 Jugend-, Breiten- und Amateursports verwendet.
 
@@ -677,7 +684,7 @@ Das bisherige Finanzhaushaltsrecht des Kantons gilt für den Haushaltsvollzug 20
 für die Rechnungslegung 2008 bis zur Genehmigung der Rechnung
 2008 durch den Kantonsrat weiter.
 
-1. 1. 15 - 87
+1. 1. 16 - 91
 
 15
 
@@ -734,6 +741,10 @@ Kraft seit 1. Mai 2012.
 1. November 2014.
 18 Fassung gemäss G vom 5. Mai 2014 (OS 69, 372; ABl 2013-09-20). In Kraft seit
 1. November 2014.
-1. 1. 15 - 87
+19 Fassung gemäss G vom 9. März 2015 (OS 70, 271; ABl 2014-07-18). In Kraft
+seit 1. Januar 2016.
+20 Eingefügt durch G vom 6. Juli 2015 (OS 70, 418; ABl 2014-02-07). In Kraft seit
+1. Januar 2016.
+1. 1. 16 - 91
 
 17
