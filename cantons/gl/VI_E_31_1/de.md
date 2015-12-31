@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VI E/31/1"
 title: "Einführungsgesetz zum Bundesgesetz über die Fischerei"
 lang: "de"
-version: "2014-09-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/VI%20E/31/1/versions/1624/show_as_json"
+version: "2016-01-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/VI%20E/31/1/versions/1802/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7288"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Einführungsgesetz zum Bundesgesetz über die Fischerei
 
 (Kantonales Fischereigesetz)
 
-Vom 04.05.1997 (Stand 01.09.2014)
+Vom 04.05.1997 (Stand 01.01.2016)
 
 (Erlassen von der Landsgemeinde am 4. Mai 1997)
 
@@ -149,6 +149,8 @@ Vom 04.05.1997 (Stand 01.09.2014)
 
 <sup>2</sup> Der Betrieb privater Fischbrut- und Aufzuchtanlagen an öffentlichen Gewässern kann auf Gesuch hin durch das zuständige Departement unter Berücksichtigung entsprechender Auflagen bewilligt werden. \*
 
+<sup>3</sup> Das zuständige Departement kann Teile der Fischbrut- und Aufzuchtanlagen verpachten, soweit die gesetzlichen Aufgaben in Absatz 1 dennoch erfüllt werden können. \*
+
 ###### Art. 19 Besatzmassnahmen
 
 <sup>1</sup> Besatzmassnahmen dürfen im Interesse der natürlichen Artenvielfalt und des Bestandes einheimischer Fische, Krebse und Fischnährtiere nur mit der Einwilligung der Fischereibehörde vorgenommen werden. Vorbehalten bleibt die Bewilligung des Bundes für das Einsetzen landes- oder standortfremder Fische und Krebse. \*
@@ -174,6 +176,18 @@ Vom 04.05.1997 (Stand 01.09.2014)
 <sup>1</sup> Die Verfahrenskoordination beim Erlass raumwirksamer Verfügungen richtet sich nach den entsprechenden Bestimmungen der Raumentwicklungs- und Baugesetzgebung.
 
 # 4. Vollzug
+
+###### Art. 22a \* Entschädigung für Dienstleistungen
+
+<sup>1</sup> Für Dienstleistungen der kantonalen Fischereibehörde werden Gebühren erhoben, insbesondere für:
+
+- a. Einsätze bei Schadenfällen;
+- b. Mithilfe zur Durchführung fischereirechtlicher Massnahmen;
+- c. Führungen und Öffentlichkeitsarbeit.
+
+<sup>2</sup> Die Höhe der Gebühren bemisst sich nach dem Zeit- und Sachaufwand.
+
+<sup>3</sup> Der Regierungsrat regelt die Einzelheiten.
 
 ###### Art. 23 Behördliches Zutritts- und Untersuchungsrecht
 
@@ -267,6 +281,8 @@ SBE VI/5 422
 | 04.05.2014 | 01.09.2014 | Art. 20 Abs. 2 | aufgehoben | SBE 2014 39 |
 | 04.05.2014 | 01.09.2014 | Art. 26 Abs. 1 | geändert | SBE 2014 39 |
 | 04.05.2014 | 01.09.2014 | Art. 26 Abs. 2 | geändert | SBE 2014 39 |
+| 03.05.2015 | 01.01.2016 | Art. 18 Abs. 3 | eingefügt | SBE 2015 34 |
+| 03.05.2015 | 01.01.2016 | Art. 22a | eingefügt | SBE 2015 34 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -303,6 +319,7 @@ SBE VI/5 422
 | Art. 17 Abs. 2 | 07.05.2006 | 07.05.2006 | geändert | SBE X/1 51 |
 | Art. 17 Abs. 3 | 04.05.2014 | 01.09.2014 | aufgehoben | SBE 2014 39 |
 | Art. 18 Abs. 2 | 07.05.2006 | 07.05.2006 | geändert | SBE X/1 51 |
+| Art. 18 Abs. 3 | 03.05.2015 | 01.01.2016 | eingefügt | SBE 2015 34 |
 | Art. 19 Abs. 1 | 04.05.2014 | 01.09.2014 | geändert | SBE 2014 39 |
 | Art. 20 Abs. 1 | 07.05.2006 | 07.05.2006 | geändert | SBE X/1 51 |
 | Art. 20 Abs. 1 | 04.05.2014 | 01.09.2014 | geändert | SBE 2014 39 |
@@ -310,6 +327,7 @@ SBE VI/5 422
 | Art. 21 Abs. 2 | 07.05.2006 | 07.05.2006 | geändert | SBE X/1 51 |
 | Art. 22 | 07.05.2006 | 07.05.2006 | totalrevidiert | SBE X/1 51 |
 | Art. 22 | 02.05.2010 | 01.07.2010 | totalrevidiert | SBE XI/5 379 |
+| Art. 22a | 03.05.2015 | 01.01.2016 | eingefügt | SBE 2015 34 |
 | Art. 26 Abs. 1 | 04.05.2014 | 01.09.2014 | geändert | SBE 2014 39 |
 | Art. 26 Abs. 2 | 04.05.2014 | 01.09.2014 | geändert | SBE 2014 39 |
 | Art. 27 | 07.05.2006 | 07.05.2006 | totalrevidiert | SBE X/1 51 |
