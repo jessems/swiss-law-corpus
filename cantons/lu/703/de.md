@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "703"
 title: "Vollzugsverordnung zum Einführungsgesetz zum Bundesgesetz über den Schutz der Gewässer"
 lang: "de"
-version: "2014-07-01"
-source: "https://www.lexfind.ch/tolv/61062/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/61063/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11550"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Vollzugsverordnung
 zum Einführungsgesetz zum Bundesgesetz über den
 Schutz der Gewässer
 (Kantonale Gewässerschutzverordnung, KGSchV)
-vom 23. September 1997 (Stand 1. Juli 2014)
+vom 23. September 1997 (Stand 1. Januar 2016)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf § 2 Absatz 3 des Einführungsgesetzes zum Bundesgesetz über den Schutz
@@ -724,7 +724,7 @@ Der Regierungsrat legt den Maximalansatz der Gebühren für die Finanzierung der
 
 2
 
-Der Maximalansatz pro Kubikmeter Frischwasser beträgt Fr. 3.20. *
+Der Maximalansatz pro Kubikmeter Frischwasser beträgt Fr. 3.40. *
 
 3
 
@@ -740,7 +740,8 @@ Nr. 703
 
 4
 
-Übersteigen die Gebühren für die Finanzierung der Abwasserentsorgung den Maximalansatz nach Absatz 2, sind die Gemeinden berechtigt, allgemeine Steuermittel für die Finanzierung beizuziehen.
+Übersteigen die für die Finanzierung der Abwasserentsorgung erforderlichen Gebühren
+den Maximalansatz nach Absatz 2, sind die Gemeinden berechtigt, allgemeine Steuermittel für die Finanzierung beizuziehen. *
 
 10.2 Abgaben bei Überschreitung des Tierbestandes
 § 42 *
@@ -885,7 +886,9 @@ Titel 4
 § 39 Abs. 3
 § 41 Abs. 1
 § 41 Abs. 2
+§ 41 Abs. 2
 § 41 Abs. 3
+§ 41 Abs. 4
 § 42
 § 43
 
@@ -933,7 +936,9 @@ Beschlussdatum
 07.04.2014
 16.09.2003
 24.04.2007
+01.09.2015
 11.11.2003
+01.09.2015
 23.03.2004
 23.03.2004
 
@@ -981,7 +986,9 @@ Inkrafttreten
 01.07.2014
 01.01.2004
 01.01.2008
+01.01.2016
 01.01.2004
+01.01.2016
 01.04.2004
 01.04.2004
 
@@ -1029,7 +1036,9 @@ geändert
 geändert
 geändert
 geändert
+geändert
 aufgehoben
+geändert
 geändert
 geändert
 
@@ -1077,7 +1086,9 @@ G 2004 166
 G 2014 181
 G 2003 301
 G 2007 47
+G 2015 226
 G 2003 354
+G 2015 226
 G 2004 166
 G 2004 166
 
@@ -1133,6 +1144,8 @@ Beschlussdatum
 06.09.2011
 10.02.2012
 07.04.2014
+01.09.2015
+01.09.2015
 
 Inkrafttreten
 01.01.1998
@@ -1181,6 +1194,8 @@ Inkrafttreten
 01.10.2011
 01.03.2012
 01.07.2014
+01.01.2016
+01.01.2016
 
 Element
 Erlass
@@ -1229,6 +1244,8 @@ Titel 4
 § 11d
 § 11a Abs. 2
 § 39 Abs. 3
+§ 41 Abs. 2
+§ 41 Abs. 4
 
 Änderung
 Erstfassung
@@ -1276,6 +1293,8 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+geändert
+geändert
 geändert
 
 Fundstelle G
@@ -1325,3 +1344,5 @@ G 2011 267
 G 2011 267
 G 2012 64
 G 2014 181
+G 2015 226
+G 2015 226
