@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "425.000"
 title: "Gesetz über die Mittelschulen im Kanton Graubünden"
 lang: "rm"
-version: "2015-08-01"
-source: "https://www.lexfind.ch/tolv/47471/rm"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/47479/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8908"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Lescha davart las scolas medias en il chantun Grischun
 (lescha davart las scolas medias)
-dals 07-10-1962 (versiun dals 01-08-2015)
+dals 07-10-1962 (versiun dals 01-01-2016)
 
 acceptada dal pievel ils 7 d'october 19621)
 
@@ -75,6 +75,22 @@ Servetsch medicinal da scola
 Il servetsch medicinal da scola vegn realisà en tut las scolas medias tenor las
 prescripziuns da la confederaziun e dal chantun. 1).Visitas da controlla èn
 obligatoricas.
+Art. 3bis *
+Contribuziuns communalas
+1
+Las vischnancas pajan ina contribuziun per ils scolars che vivan en la vischnanca e
+che frequentan l'instrucziun fundamentala da l'emprima e da la segunda classa dal
+gimnasi da 6 onns en ina scola media en il chantun. L'autezza da la contribuziun sa
+drizza tenor ils custs cumplains d'in scolar al stgalim superiur da la scola populara,
+minus la pauschala chantunala per la scola secundara, ed importa 14 550 francs.
+2
+Per scolars da la scola chantunala grischuna pajan las vischnancas questa
+contribuziun a l'uffizi ch'è cumpetent per las scolas medias, per scolars da scolas
+medias privatas a la scola media respectiva.
+3
+L'autezza da las contribuziuns correspunda al stadi da l'index naziunal dals pretschs
+da consum da 104,2 puncts (index da basa dal december 2005). La regenza fixescha
+la cumpensaziun da la chareschia.
 Art. 3ter *
 Collavuraziun
 1
@@ -88,6 +104,13 @@ Art. 3quater * Basegn da promoziun spezial
 1
 Scolars che han in basegn da promoziun spezial han il dretg da survegnir mesiras
 da promoziun tenor l'artitgel 43 alinea 2 literas a fin c da la lescha da scola.
+1)
+
+2
+
+cf. latiers OR davart il servetsch medicinal da scola; DG 421.800
+
+425.000
 Art. 3quinquies * Talents spezials
 1
 Las scolas medias pon promover scolars cun talents spezials, cunzunt en il sectur
@@ -101,15 +124,7 @@ La scola chantunala a Cuira intermediescha en sias partiziuns ina furmaziun da
 scola media sco preparaziun per in studi ad ina scola auta. *
 a) * …
 b) * …
-1)
-
 2
-
-cf. latiers OR davart il servetsch medicinal da scola; DG 421.800
-
-425.000
-2
-
 Ella promova sin basa cristiana il svilup spiertal-psichic e corporal dals scolars.
 Ella accentuescha – sur la diversitad culturala, linguistica e confessiunala dal pajais
 or – ils facturs che uneschan e che promovan la cuminanza. Ella duai pudair vegnir
@@ -146,6 +161,10 @@ confederaziun e dal chantun cun l'attestat federal da qualificaziun da commerzia
 cun maturitad professiunala. *
 2
 …*
+
+3
+
+425.000
 Art. 7bis *
 Finamira da la scola media professiunala *
 1
@@ -164,15 +183,16 @@ Art. 9 *
 
 …
 
-3
-
-425.000
 Art. 10
 Daners da scola
 1
 Ils scolars pajan daners da scola che vegnan fixads da la regenza. Ils daners da
 scola pon vegnir graduads. A scolars basegnus pon ils daners da scola vegnir
 relaschads1).
+2
+Per frequentar l'emprima e la segunda classa – che tutgan tar l'instrucziun
+fundamentala – dal gimnasi da 6 onns na ston vegnir pajads nagins daners da
+scola. *
 Art. 11 *
 Convict
 1
@@ -189,6 +209,18 @@ Noziun
 1
 Scolas medias privatas en il senn da questa lescha èn tut las scolas medias che na
 vegnan betg manadas dal chantun.
+
+1)
+
+2)
+
+4
+
+vesair OR davart ils daners da scola e las taxas da la scola chantunala grischuna;
+DG 425.120
+cf. latiers OR davart las chasas da dimora da las scolas dal chantun; DG 420.200
+
+425.000
 Art. 14
 Renconuschientscha dals attestats *
 1
@@ -213,20 +245,7 @@ Scolas medias commerzialas
 1
 Scolas medias commerzialas en scolas medias privatas vegnan terminadas almain
 cun in attestat federal da qualificaziun.
-
-1)
-
-2)
-
-4
-
-vesair OR davart ils daners da scola e las taxas da la scola chantunala grischuna;
-DG 425.120
-cf. latiers OR davart las chasas da dimora da las scolas dal chantun; DG 420.200
-
-425.000
 2
-
 La regenza po renconuscher il dretg da scolas medias commerzialas da survegnir
 contribuziuns, sche las disposiziuns respectivas dal dretg federal e chantunal per la
 furmaziun professiunala e per la furmaziun generala vegnan observadas, sche las
@@ -255,6 +274,10 @@ quels il domicil da dretg civil da l'uffant.
 La scola media privata dastga pretender da scolars, per ils quals i vegn concedida
 ina contribuziun dal chantun, daners da scola en il rom da l'ordinaziun da la regenza
 davart ils daners da scola e las taxas per ils scolars da la scola chantunala grischuna.
+
+5
+
+425.000
 Art. 17
 3. calculaziun
 1
@@ -274,12 +297,10 @@ sch'il dumber da scolars crescha, e quai da 15 pertschient tar 30 scolars che ha
 dretg da survegnir contribuziuns a 2 pertschient tar 300 scolars che han il dretg da
 survegnir contribuziuns. Per scolas cun passa 300 scolars che han il dretg da
 survegnir contribuziuns importa la pauschala supplementara 2 pertschient. *
-
-5
-
-425.000
+3
+La contribuziun per scolars che survegnan ina contribuziun communala sa
+reducescha en la dimensiun da questa contribuziun communala. *
 4
-
 Per l'instrucziun en rumantsch u en talian sco emprima lingua en cumbinaziun cun
 in rom d'immersiun en la lingua correspundenta vegn pajada ina pauschala da lingua
 en l'autezza da 39 000 francs per mintga gruppa da classas d'ina annada da scola
@@ -307,6 +328,10 @@ Per scolars, dals quals almain in genitur ha ses domicil da dretg civil en il ch
 Grischun po il chantun conceder contribuziuns a scolas medias en il chantun Tessin.
 Las contribuziuns vegnan concedidas definitivamain en il rom dals meds finanzials
 che vegnan mess a disposiziun annualmain en il budget. *
+
+6
+
+425.000
 Art. 18
 Midada da las contribuziuns, sancziuns *
 1
@@ -331,9 +356,6 @@ decisiuns concernent l'examen d'admissiun betg reussì a scolas medias
 grischunas;
 b)
 decisiuns concernent la nunpromoziun en scolas medias grischunas;
-6
-
-425.000
 c)
 decisiuns concernent l'examen final betg reussì en scolas medias grischunas.
 2
@@ -381,11 +403,12 @@ Conclus
 27-09-1998
 27-09-1998
 27-09-1998
-22-04-2004
 10-08-2004
 10-08-2004
 10-08-2004
 12-08-2004
+21-10-2004
+21-10-2004
 25-08-2005
 25-04-2006
 21-12-2006
@@ -395,14 +418,14 @@ Conclus
 22-04-2008
 22-04-2008
 22-04-2008
+22-04-2008
 02-09-2008
 02-09-2008
-21-03-2012
 25-09-2012
 25-09-2012
-21-03-2013
-30-06-2015
-30-06-2015
+18-11-2014
+18-11-2014
+18-11-2014
 30-06-2015
 30-06-2015
 30-06-2015
@@ -445,11 +468,12 @@ Entrada en vigur
 01-08-1999
 01-08-1999
 01-08-1999
-01-09-2008
 15-08-2004
 15-08-2004
 15-08-2004
 01-09-2005
+01-03-2005
+01-03-2005
 01-09-2005
 01-01-2007
 01-01-2007
@@ -461,12 +485,12 @@ Entrada en vigur
 01-09-2008
 01-09-2008
 01-09-2008
-01-08-2013
+01-09-2008
 01-12-2012
 01-12-2012
-01-08-2013
-01-08-2015
-01-08-2015
+01-01-2016
+01-01-2016
+01-01-2016
 01-08-2015
 01-08-2015
 01-08-2015
@@ -507,26 +531,29 @@ Art. 2
 Art. 11
 Art. 14 al. 2
 Art. 17 al. 1
-Art. 7
 Titel 4.
 Art. 18bis
 Titel 5.
 Art. 1 al. 1
+Art. 2 al. 1, 1.
+Art. 9
 Art. 8
 Art. 2bis
 Art. 2bis al. 3
 Art. 2 al. 2
 Art. 5
 Art. 6
+Art. 7
 Art. 7 al. 2
 Art. 7bis
 Art. 14 al. 1
 Art. 18bis al. 2
 Art. 19bis
-Art. 9
 Art. 17bis
 Art. 17ter
-Art. 2 al. 1, 1.
+Art. 3bis
+Art. 10 al. 2
+Art. 17 al. 3
 Art. 3ter
 Art. 3quater
 Art. 3quinquies
@@ -553,8 +580,6 @@ Art. 17 al. 6
 Art. 17ter al. 1
 Art. 18
 Art. 18 al. 1
-Art. 18 al. 2
-Art. 18 al. 3
 
 Modificaziun
 emprima versiun
@@ -569,26 +594,29 @@ revisiun totala
 revisiun totala
 midada
 midada
-midada dal titel
 integraziun
 integraziun
 midada
 midada
+midada
+aboliziun
 aboliziun
 integraziun
 aboliziun
 midada
 revisiun totala
 revisiun totala
+midada dal titel
 aboliziun
 revisiun totala
 midada
 midada
 integraziun
-aboliziun
 revisiun totala
 revisiun totala
-midada
+integraziun
+integraziun
+integraziun
 integraziun
 integraziun
 integraziun
@@ -615,14 +643,15 @@ integraziun
 midada
 midada dal titel
 midada
-midada
-integraziun
 
 Publicaziun en la CUL
 2005, 2724
 2005, 2724
 2006, 1797
 2006, 3315
+2014-031
+2014-031
+2014-031
 2015-023
 2015-023
 2015-023
@@ -649,8 +678,29 @@ Publicaziun en la CUL
 2015-023
 2015-023
 2015-023
+
+425.000
+Conclus
+30-06-2015
+30-06-2015
+
+Entrada en vigur
+01-08-2015
+01-08-2015
+
+Element
+Art. 18 al. 2
+Art. 18 al. 3
+
+Modificaziun
+midada
+integraziun
+
+Publicaziun en la CUL
 2015-023
 2015-023
+
+9
 
 425.000
 
@@ -664,6 +714,7 @@ Art. 2 al. 1, 1.
 Art. 2 al. 2
 Art. 2bis
 Art. 2bis al. 3
+Art. 3bis
 Art. 3ter
 Art. 3quater
 Art. 3quinquies
@@ -687,6 +738,7 @@ Art. 7bis al. 1
 Art. 7bis al. 2
 Art. 8
 Art. 9
+Art. 10 al. 2
 Art. 11
 Art. 12
 Art. 14
@@ -701,6 +753,7 @@ Art. 16
 Art. 17 al. 1
 Art. 17 al. 1
 Art. 17 al. 2
+Art. 17 al. 3
 Art. 17 al. 4
 Art. 17 al. 5
 Art. 17 al. 6
@@ -714,18 +767,19 @@ Art. 18 al. 3
 Titel 4.
 Art. 18bis
 Art. 18bis al. 2
-Titel 5.
-Art. 19bis
+
+10
 
 Conclus
 07-10-1962
 12-08-2004
 27-09-1998
 27-09-1998
-21-03-2013
+21-10-2004
 22-04-2008
 25-04-2006
 21-12-2006
+18-11-2014
 30-06-2015
 30-06-2015
 30-06-2015
@@ -739,7 +793,7 @@ Conclus
 30-06-2015
 30-06-2015
 22-04-2008
-22-04-2004
+22-04-2008
 28-09-1986
 30-06-2015
 22-04-2008
@@ -748,7 +802,8 @@ Conclus
 30-06-2015
 30-06-2015
 25-08-2005
-21-03-2012
+21-10-2004
+18-11-2014
 27-09-1998
 28-09-1986
 30-06-2015
@@ -763,6 +818,7 @@ Conclus
 27-09-1998
 30-06-2015
 30-06-2015
+18-11-2014
 30-06-2015
 30-06-2015
 30-06-2015
@@ -774,8 +830,6 @@ Conclus
 30-06-2015
 30-06-2015
 10-08-2004
-10-08-2004
-02-09-2008
 10-08-2004
 02-09-2008
 
@@ -784,10 +838,11 @@ Entrada en vigur
 01-09-2005
 01-08-1999
 01-08-1999
-01-08-2013
+01-03-2005
 01-09-2008
 01-01-2007
 01-01-2007
+01-01-2016
 01-08-2015
 01-08-2015
 01-08-2015
@@ -810,7 +865,8 @@ Entrada en vigur
 01-08-2015
 01-08-2015
 01-09-2005
-01-08-2013
+01-03-2005
+01-01-2016
 01-08-1999
 01-08-1987
 01-08-2015
@@ -825,6 +881,7 @@ Entrada en vigur
 01-08-1999
 01-08-2015
 01-08-2015
+01-01-2016
 01-08-2015
 01-08-2015
 01-08-2015
@@ -836,8 +893,6 @@ Entrada en vigur
 01-08-2015
 01-08-2015
 15-08-2004
-15-08-2004
-01-09-2008
 15-08-2004
 01-09-2008
 
@@ -853,6 +908,7 @@ aboliziun
 integraziun
 integraziun
 integraziun
+integraziun
 revisiun totala
 midada dal titel
 midada
@@ -873,6 +929,7 @@ midada
 aboliziun
 aboliziun
 aboliziun
+integraziun
 revisiun totala
 aboliziun
 midada dal titel
@@ -890,6 +947,7 @@ midada
 integraziun
 integraziun
 integraziun
+integraziun
 revisiun totala
 revisiun totala
 midada
@@ -900,13 +958,12 @@ integraziun
 integraziun
 integraziun
 midada
-midada
-integraziun
 
 Publicaziun en la CUL
 2005, 2724
 2006, 1797
 2006, 3315
+2014-031
 2015-023
 2015-023
 2015-023
@@ -922,12 +979,14 @@ Publicaziun en la CUL
 2015-023
 2015-023
 2005, 2724
+2014-031
 2015-023
 2015-023
 2015-023
 2015-023
 2015-023
 2015-023
+2014-031
 2015-023
 2015-023
 2015-023
@@ -938,8 +997,24 @@ Publicaziun en la CUL
 2015-023
 -
 
-9
-
 425.000
+Element
+Titel 5.
+Art. 19bis
 
-10
+Conclus
+10-08-2004
+02-09-2008
+
+Entrada en vigur
+15-08-2004
+01-09-2008
+
+Modificaziun
+midada
+integraziun
+
+Publicaziun en la CUL
+-
+
+11
