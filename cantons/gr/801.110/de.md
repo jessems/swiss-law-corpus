@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "801.110"
 title: "Raumplanungsverordnung für den Kanton Graubünden"
 lang: "de"
-version: "2011-10-01"
-source: "https://www.lexfind.ch/tolv/42195/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/42197/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7977"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Raumplanungsverordnung für den Kanton Graubünden
 (KRVO)
-Vom 24. Mai 2005 (Stand 1. Oktober 2011)
+Vom 24. Mai 2005 (Stand 1. Januar 2016)
 
 Gestützt auf Art. 45 Abs. 1 der Kantonsverfassung 1) und Art. 105 des Raumplanungsgesetzes2) für den Kanton Graubünden
 von der Regierung erlassen am 24. Mai 2005
@@ -69,81 +69,19 @@ Die Datenhoheit liegt beim Planungsträger. Dieser ist für die Richtigkeit der 
 verantwortlich.
 3
 Die aktuellen Raumplanungsdaten für Grundlagen und Planungsmittel des
-Kantons, der Regionalverbände und der Gemeinden werden bei der Fachstelle abgelegt.
+Kantons, der Regionen und der Gemeinden werden bei der Fachstelle abgelegt. *
 4
 Die Fachstelle fördert den Einsatz der elektronischen Datenverarbeitung in den
 Verfahren.
 
 1.5. BEITRÄGE AN RAUMPLANERISCHE LEISTUNGEN
-Art. 5
-Abstufung der Grundbeiträge
-1
-Grundbeiträge an die Gemeinden werden nach deren Finanzkraft wie folgt abgestuft:
-Finanzkraftgruppe
+Art. 5 *
 
-Planungen
+…
 
-Grundlagen / Projekte
+Art. 6 *
 
-1
-
-10%
-
-20%
-
-2
-
-15%
-
-25%
-
-3
-
-20%
-
-30%
-
-4
-
-25%
-
-35%
-
-5
-
-30%
-
-40%
-
-2
-
-Grundbeiträge an die Regionalverbände werden nach der durchschnittlichen Finanzkraft der angeschlossenen Gemeinden wie folgt abgestuft:
-2
-
-801.110
-Finanzkraftgruppe
-
-Planungen / Grundlagen / Projekte
-
-1+2
-
-40%
-
-3
-
-45%
-
-4+5
-
-50%
-
-3
-
-Für die Ermittlung der durchschnittlichen Finanzkraft gemäss Absatz 2 wird die Finanzkraft der einzelnen Gemeinden mit der Einwohnerzahl gewichtet.
-Art. 6
-Zusatzbeiträge
-1
-Zusatzbeiträge können gewährt werden für Planungen und Projekte, die Pilotcharakter haben oder besonders förderungswürdige Entwicklungen von öffentlichem Interesse auslösen.
+…
 
 2. Kantonsplanung
 2.1. RICHTPLANVERFAHREN
@@ -151,8 +89,13 @@ Art. 7
 Erarbeitung, Mitwirkungsverfahren
 1
 Die Fachstelle entwirft den kantonalen Richtplan. Sie arbeitet mit den betroffenen
-Departementen, Amtsstellen, Regionalverbänden und Gemeinden sowie mit weiteren Interessierten zusammen.
+Departementen, Amtsstellen, Regionen und Gemeinden sowie mit weiteren Interessierten zusammen. *
+
 2
+
+801.110
+2
+
 Die Fachstelle lässt den Entwurf für den kantonalen Richtplan in den betroffenen
 Regionen und beim Kanton während 30 Tagen öffentlich auflegen und gibt die Auflage im Kantonsamtsblatt bekannt. Bei bedeutenden Richtplanvorlagen wird die
 Auflagefrist angemessen verlängert.
@@ -168,12 +111,7 @@ Art. 8
 Verfahren vor Bundesbehörden, Bewirtschaftung
 1
 Das Departement vertritt die Regierung gegenüber den zuständigen Bundesbehörden im Genehmigungsverfahren und im Bereinigungsverfahren.
-
-3
-
-801.110
 2
-
 Die Fachstelle sorgt für die laufende Bewirtschaftung und Aktualisierung des
 kantonalen Richtplans. Sie arbeitet bei dessen Umsetzung mit anderen Stellen zusammen, sorgt für eine geeignete Organisation, informiert periodisch über die räumliche Entwicklung und führt die Grundlagen nach.
 3
@@ -184,7 +122,8 @@ Art. 9
 Erarbeitung, öffentliche Auflage, Erlass
 1
 Die Fachstelle erarbeitet im Auftrag des Departements und nach Anhören der
-betroffenen Gemeinden und Regionalverbände Entwürfe für kantonale Nutzungspläne nach diesem Gesetz.
+betroffenen Gemeinden und Regionen Entwürfe für kantonale Nutzungspläne nach
+diesem Gesetz. *
 2
 Die Fachstelle legt die Entwürfe für kantonale Nutzungspläne zusammen mit einem allfälligen Umweltverträglichkeitsbericht (UVB) und eventuellen Gesuchen für
 Zusatzbewilligungen in den betroffenen Gemeinden und beim Kanton während 30
@@ -200,35 +139,28 @@ der Fachstelle einzureichen.
 Nach Abschluss des Auflageverfahrens beschliesst die Regierung über den Erlass
 der Pläne. Für die Koordination mit allfälligen Zusatzbewilligungen gelten
 sinngemäss die Bestimmungen über die Genehmigung der kommunalen Grundordnung.
+3
 
+801.110
 3. Regionalplanung
 Art. 10
 Rahmenverträge
 1
-Die Fachstelle unterstützt die Regionalverbände bei der Erfüllung der regionalen
-Planungsaufgaben. Sie kann mit ihnen Rahmenverträge abschliessen, insbesondere
-über Mehrjahresprogramme, periodische Berichterstattungen, die Umsetzung des
-kantonalen Richtplans und die Zusammenarbeit.
+Die Fachstelle unterstützt die Regionen bei der Erfüllung der regionalen Planungs aufgaben. Sie kann mit ihnen Rahmenverträge abschliessen, insbesondere über
+Mehrjahresprogramme, periodische Berichterstattungen, die Umsetzung des kantonalen Richtplans und die Zusammenarbeit. *
 Art. 11
 Verfahren für regionale Richtpläne
 1
-Das für die Erarbeitung zuständige Organ des Regionalverbands unterbreitet Entwürfe für regionale Richtpläne der Fachstelle zur Vorprüfung. Diese schliesst das
-Vorprüfungsverfahren innert sechs Monaten ab.
-
-4
-
-801.110
+Das für die Erarbeitung zuständige Organ der Region unterbreitet Entwürfe für regionale Richtpläne der Fachstelle zur Vorprüfung. Diese schliesst das Vorprüfungsverfahren innert sechs Monaten ab. *
 2
-
-Das zuständige Organ des Regionalverbands legt Entwürfe für regionale Richtpläne während 30 Tagen in der Region öffentlich auf und gibt die Auflage in dem von
-ihr bezeichneten amtlichen Publikationsorgan und im Kantonsamtsblatt bekannt. Bei
-bedeutenden Richtplanvorlagen verlängert sie die Auflagefrist angemessen. Im Übrigen gelten für das Mitwirkungsverfahren sinngemäss die Bestimmungen über die
-Mitwirkung bei der kantonalen Richtplanung.
+Das zuständige Organ der Region legt Entwürfe für regionale Richtpläne während
+30 Tagen in der Region öffentlich auf und gibt die Auflage in dem von ihr bezeichneten amtlichen Publikationsorgan und im Kantonsamtsblatt bekannt. Bei bedeutenden Richtplanvorlagen verlängert sie die Auflagefrist angemessen. Im Übrigen gelten für das Mitwirkungsverfahren sinngemäss die Bestimmungen über die Mitwirkung bei der kantonalen Richtplanung. *
 3
-Nach Abschluss des Mitwirkungsverfahrens beschliesst das zuständige Organ des
-Regionalverbands über den Erlass oder Änderungen des Richtplans.
+Nach Abschluss des Mitwirkungsverfahrens beschliesst das zuständige Organ der
+Region über den Erlass oder Änderungen des Richtplans. *
 4
-Regionale Richtpläne können beim Regionalverband oder bei der Fachstelle eingesehen werden.
+Regionale Richtpläne können bei der Region oder bei der Fachstelle eingesehen
+werden. *
 
 4. Ortsplanung
 4.1. VERFAHREN FÜR DIE GRUNDORDNUNG
@@ -244,6 +176,10 @@ zuständigen Fachbehörden, ob diese in Aussicht gestellt werden können.
 3
 Die Fachstelle schliesst das Vorprüfungsverfahren bei Teilrevisionen, die keine verwaltungsinterne Vernehmlassung erfordern, innert zwei Monaten, bei den übrigen
 Teilrevisionen sowie bei Gesamtrevisionen innert sechs Monaten ab.
+
+4
+
+801.110
 Art. 13
 Mitwirkungsauflage
 1
@@ -257,9 +193,6 @@ wird zuhanden des beschlussfassenden Organs zusammengefasst.
 Wird eine Vorlage nach der Mitwirkungsauflage geändert und erfolgt keine zweite
 Auflage, gibt der Gemeindevorstand die Änderungen in der Publikation des Beschlusses über den Erlass oder die Änderung der Grundordnung bekannt und teilt
 diese ausserdem direkt Betroffenen schriftlich mit.
-5
-
-801.110
 Art. 14
 Genehmigungsverfahren
 1
@@ -290,6 +223,9 @@ Stellungnahmen von beschwerdeberechtigten Umweltorganisationen oder Planungsbesc
 Differenzen zwischen Fachbehörden und der Genehmigungsbehörde über die
 Erteilung von Zusatzbewilligungen bestehen.
 
+5
+
+801.110
 4.2. QUARTIERPLANVERFAHREN
 Art. 16
 Einleitung
@@ -302,12 +238,7 @@ vor der Auflage schriftlich zu benachrichtigen. *
 Während der öffentlichen Auflage kann beim Gemeindevorstand gegen die beabsichtigte Einleitung des Verfahrens und die Abgrenzung des Planungsgebietes Einsprache erhoben werden. Für die Einsprachelegitimation gelten die gleichen Voraussetzungen wie für die Planungsbeschwerde an die Regierung. Einwendungen gegen
 das Verfahren an sich und das Planungsgebiet können im weiteren Verfahren nicht
 mehr erhoben werden.
-
-6
-
-801.110
 3
-
 Die öffentliche Auflage ist zu wiederholen, wenn das vorgesehene Planungsgebiet
 aufgrund von Einsprachen geändert wird. Betreffen die Änderungen lediglich einzelne Beteiligte, so ist diesen anstelle einer nochmaligen öffentlichen Auflage Gelegenheit zur Einsprache innert einer Frist von 30 Tagen zu geben. *
 4
@@ -335,7 +266,11 @@ der Auflage des Quartierplans schriftlich benachrichtigt.
 Während der öffentlichen Auflage kann beim Gemeindevorstand schriftlich und
 begründet Einsprache erhoben werden. Für die Einsprachelegitimation gelten die
 gleichen Voraussetzungen wie für die Planungsbeschwerde an die Regierung.
+6
+
+801.110
 4
+
 Die öffentliche Auflage ist zu wiederholen, wenn der Quartierplan aufgrund von
 Einsprachen geändert wird. Betreffen die Änderungen lediglich einzelne Beteiligte,
 so ist diesen anstelle einer nochmaligen öffentlichen Auflage Gelegenheit zur Einsprache innert einer Frist von 30 Tagen zu geben. *
@@ -348,12 +283,7 @@ entscheidet die für den Erlass zuständige Behörde über allfällige Einsprach
 2
 Der Erlass ist den Beteiligten und allfälligen Einsprechenden schriftlich zu eröffnen. Bei Quartierplanungen mit UVP ist der Beschluss auch im Kantonsamtsblatt
 bekannt zu geben.
-
-7
-
-801.110
 3
-
 Quartierpläne treten mit unbenütztem Ablauf der Beschwerdefrist oder rechtskräftigem Abschluss von Rechtsmittelverfahren in Rechtskraft. Nach Eintritt der
 Rechtskraft lässt der Gemeindevorstand den Quartierplan im Grundbuch anmerken. *
 Art. 20
@@ -380,6 +310,10 @@ den Kostenverteiler und eröffnet den Entscheid den Beteiligten. Gleichzeitig we
 die Kostenanteile in Rechnung gestellt.
 6
 Für die Fälligkeit, den Einzug und die Stundung von Kostenanteilen gelten die Bestimmungen über das Beitragsverfahren.
+
+7
+
+801.110
 Art. 21
 Aufhebung oder Änderung von Quartierplänen
 1
@@ -398,11 +332,7 @@ Einleitung
 1
 Das Beitragsverfahren ist in der Regel vor Beginn der Bauarbeiten einzuleiten. In
 begründeten Fällen ist eine spätere Einleitung möglich.
-8
-
-801.110
 2
-
 Der Gemeindevorstand gibt die Absicht zur Einleitung eines Beitragsverfahrens
 unter Hinweis auf das beitragspflichtige Werk sowie den vorgesehenen Kostenanteil
 der öffentlichen und der privaten Interessenz im amtlichen Publikationsorgan der
@@ -423,6 +353,10 @@ Nach Abschluss des Auflageverfahrens erlässt der Gemeindevorstand den Einleitun
 Einwendungen gegen das Beitragsverfahren an sich, den Beitragsperimeter und den
 Anteil der öffentlichen und privaten Interessenz können im weiteren Verfahren nicht
 mehr erhoben werden.
+
+8
+
+801.110
 Art. 24
 
 Kostenverteiler
@@ -445,9 +379,6 @@ der Kostenverteiler aufgrund von Einsprachen geändert, ist den Beteiligten Gele
 Nach Abschluss des Auflageverfahrens entscheidet der Gemeindevorstand über den
 Kostenverteiler und eröffnet den Entscheid den Beitragspflichtigen. Gleichzeitig
 werden die Beiträge in Rechnung gestellt.
-9
-
-801.110
 Art. 26
 Fälligkeit, Einzug, Stundung
 1
@@ -474,7 +405,11 @@ eingeleitet werden.
 2
 Die gestützt auf den früheren Entscheid geleisteten Beiträge sind ohne Zins und
 nicht indexiert anzurechnen.
+9
+
+801.110
 3
+
 Die Beiträge sind nach dem neuen Kostenverteiler nachzuzahlen oder zu erstatten.
 
 4.4. VERFAHREN FÜR LANDUMLEGUNGEN UND
@@ -490,9 +425,6 @@ verschiedenen Auflagen der Landumlegung oder Grenzbereinigung. *
 Die für die Durchführung des Verfahrens zuständige Behörde zieht für die Erarbeitung der Landumlegung und Grenzbereinigung Fachleute bei. Sie gibt den Beteiligten in den einzelnen Verfahrensstadien Gelegenheit zur Mitwirkung.
 4
 Die nachfolgenden Bestimmungen über die Einleitung der Landumlegung, die Aufnahme des alten Bestandes und die Neuzuteilung finden sinngemäss auch auf Grenzbereinigungen Anwendung.
-10
-
-801.110
 Art. 29
 
 Einleitung
@@ -510,7 +442,12 @@ Während der öffentlichen Auflage kann bei der zuständigen Behörde gegen die 
 2
 Die öffentliche Auflage ist zu wiederholen, wenn das vorgesehene Beizugsgebiet
 aufgrund von Einsprachen geändert wird. Betreffen die Änderungen lediglich einzelne Beteiligte, so ist diesen anstelle einer nochmaligen öffentlichen Auflage Gelegenheit zur Einsprache innert einer Frist von 30 Tagen zu geben. *
+
+10
+
+801.110
 3
+
 Nach Abschluss des Auflageverfahrens erlässt die zuständige Behörde den Einleitungsbeschluss und eröffnet diesen den Beteiligten und allfälligen Einsprechenden.
 Einwendungen gegen das Verfahren an sich und das Beizugsgebiet können im weiteren Verfahren nicht mehr erhoben werden.
 Art. 31
@@ -529,10 +466,6 @@ schriftlich und begründet Einsprache erheben.
 Die öffentliche Auflage ist zu wiederholen, wenn der Bestandesplan oder das Bestandesverzeichnis aufgrund von Einsprachen geändert werden. Betreffen die Änderungen lediglich einzelne Beteiligte, so ist diesen anstelle einer nochmaligen öffent lichen Auflage Gelegenheit zur Einsprache innert einer Frist von 30 Tagen zu ge ben. *
 5
 Die Auflage des alten Bestandes kann mit der Auflage der Neuzuteilung zusam mengelegt werden.
-
-11
-
-801.110
 Art. 32
 
 Neuzuteilung
@@ -554,6 +487,10 @@ die Verteilung der Kosten der Landumlegung (Verteilschlüssel).
 Nach Prüfung der Pläne und Verzeichnisse durch das Grundbuchamt und einer all fälligen Bereinigung legt die zuständige Behörde die Entwürfe während 30 Tagen in
 der Gemeinde öffentlich auf und gibt die Auflage im amtlichen Publikationsorgan
 der Gemeinde bekannt. Betroffene werden vor der Auflage schriftlich benachrichtigt. *
+
+11
+
+801.110
 Art. 33
 2. Einsprache, Entscheid
 1
@@ -579,10 +516,6 @@ Vollzug an.
 werden. Die zuständige Behörde kann auf Antrag die Beteiligten ermächtigen, von
 einzelnen oder allen Grundstücken vorzeitig Besitz zu ergreifen oder andere Rechte
 auszuüben.
-
-12
-
-801.110
 Art. 35
 Kostenverteiler
 1
@@ -600,6 +533,9 @@ die Kostenanteile in Rechnung gestellt.
 5
 Für die Fälligkeit, den Einzug und die Stundung von Kostenanteilen gelten die Bestimmungen über das Beitragsverfahren.
 
+12
+
+801.110
 5. Kantonale Bauvorschriften
 5.1. BEGRIFFE UND MESSWEISEN
 Art. 36 *
@@ -622,9 +558,6 @@ in der IVHB umschriebenen Nutzungsziffern auch das Instrument der Ausnützungszi
 Für die AZ gilt die Definition gemäss Artikel 37a. Sofern die Gemeinden über abweichende Definitionen verfügen, passen sie diese innert der Frist von Artikel 36 Absatz 1 an die Definition von Artikel 37a an. Bis zur Anpassung gilt die Definition der geltenden kommunalen Baugesetze.
 3
 Die Baubehörde führt eine Kontrolle über die Ausnützung der Grundstücke.
-13
-
-801.110
 Art. 37a *
 Ausnützungsziffer (AZ)
 1
@@ -648,7 +581,12 @@ Folgende Arten von Nebennutzflächen (NNF): Fahrzeugeinstellräume,
 Schutzräume, Kehrichträume, Gartenhäuschen für Gartengeräte und dergleichen, Holzschöpfe sowie Kleintierställe.
 4
 Die Definition der Flächen richtet sich nach der Norm SIA 416.
+
+13
+
+801.110
 5
+
 Zur anrechenbaren Grundstücksfläche gehören die in der entsprechenden Bauzone
 liegenden Grundstücksflächen bzw. Grundstücksteile mit Einschluss der Flächen der
 Hauszufahrten. Nicht angerechnet werden die Flächen der Grund-, Grob- und Feinerschliessung.
@@ -678,12 +616,7 @@ Lehrlinge und Angestellte: je 20 m² BGF
 In besonderen Fällen darf von den Höchstmassen der Betriebsleiterwohnung und
 der Altenteile abgewichen werden, sofern die Summe der Höchstmasse zusammen
 nicht überschritten wird. Bei bestehenden Wohnbauten, die vor In-Kraft-Treten dieser Verordnung bewilligt wurden, darf auch von der Summe der Höchstmasse geringfügig abgewichen werden, wenn dies für eine zeitgemässe Wohnnutzung unumgänglich oder zur Erhaltung wertvoller Bausubstanz erforderlich ist.
-
-14
-
-801.110
 4
-
 Altenteile können in der Zeit, während der sie nicht benötigt werden, vorüberge hend zu landwirtschaftsfremden Wohnzwecken genutzt werden.
 Art. 39
 Temporärwohnraum
@@ -701,6 +634,9 @@ Stallkammern werden, wenn die Voraussetzungen erfüllt sind, bis zu einem
 Höchstmass von 15 m² bewilligt. Sie sind zu entfernen, wenn die Voraussetzungen
 für die Bewilligung weggefallen sind.
 
+14
+
+801.110
 6. Formelles Baurecht
 6.1. NICHT BAUBEWILLIGUNGSPFLICHTIGE
 BAUVORHABEN
@@ -737,13 +673,9 @@ e)
 Kleinskilifte, Skiförderbänder, Natureisbahnen;
 f)
 Einrichtungen für Rennstrecken und Trendsportarten;
-15
-
-801.110
 g)
-h)
-
 Strassenreklamen;
+h)
 unbeleuchtete Reklamen an touristischen Einrichtungen mit einer
 Fläche bis zu 5 m²;
 7.
@@ -758,7 +690,12 @@ Hinweistafeln mit einer Fläche bis zu 1.5 m²;
 1.5 m²;
 11. Schilder und Tafeln wie Verkehrssignale, Strassentafeln, Wanderwegmarkierungen, Vermessungszeichen;
 12. unbeleuchtete Zeichen wie Kreuze bis 3.0 m Höhe, Kunstobjekte;
-13. Technische Einrichtungen wie Strassenbeleuchtungsanlagen, Schaltkästen,
+15
+
+801.110
+13.
+
+Technische Einrichtungen wie Strassenbeleuchtungsanlagen, Schaltkästen,
 Hydranten, Messeinrichtungen, Pfähle, Stangen, Bänke;
 14. Sicherheitsvorrichtungen wie:
 a)
@@ -783,12 +720,7 @@ werden;
 2
 Die Befreiung von der Baubewilligungspflicht gilt nicht für in Gefahrenzonen vor gesehene Bauvorhaben, die dem Aufenthalt von Menschen und Tieren dienen, sowie
 allgemein für Bauvorhaben, die Gewässer und Moorbiotope gefährden könnten.
-
-16
-
-801.110
 3
-
 Die Befreiung von der Baubewilligungspflicht entbindet nicht von der Einhaltung
 von materiellen Vorschriften und der Einholung anderer Bewilligungen. Bestehen
 Anzeichen dafür, dass durch ein bewilligungsfreies Bauvorhaben materielle Vorschriften verletzt sein könnten, leitet die kommunale Baubehörde von Amtes wegen,
@@ -797,6 +729,9 @@ auf Ersuchen der Fachstelle oder auf Hinweis von Dritten hin das Baubewilligungs
 Bauten und Anlagen gemäss Absatz 1 Ziffer 6, 7, 19, 21 und 22 sind nach Ablauf
 der zulässigen Dauer, solche gemäss Ziffer 14 nach Gebrauch zu entfernen. Das beanspruchte Gelände ist in den ursprünglichen Zustand zurückzuversetzen. Die entfernten Bau- oder Anlageteile sind zu entsorgen oder an zulässiger Stelle zu lagern.
 
+16
+
+801.110
 6.2. BAUBEWILLIGUNGSVERFAHREN
 6.2.1. Ordentliches Baubewilligungsverfahren
 Art. 41
@@ -826,10 +761,6 @@ Gebäudeversicherung des Kantons Graubünden beizulegen.
 4
 Bei Änderung bestehender Bauten und Anlagen sowie bewilligter Pläne muss aus
 den Plänen der Zustand der betreffenden Bauteile vor und nach der Änderung ersichtlich sein (bestehend: grau/schwarz; neu: rot; Abbruch: gelb).
-
-17
-
-801.110
 Art. 43
 Baugespann
 1
@@ -844,6 +775,9 @@ Das Baugespann darf vor der rechtskräftigen Erledigung des Baugesuchs nur mit
 Bewilligung der kommunalen Baubehörde entfernt werden. Es ist in jedem Falle
 während der Dauer der öffentlichen Auflage stehen zu lassen. Nach Eintritt der
 Rechtskraft des Bauentscheides ist das Baugespann umgehend zu entfernen.
+17
+
+801.110
 Art. 44
 Vorläufige Prüfung
 1
@@ -867,10 +801,6 @@ Die Publikation hat Angaben über die Bauherrschaft, den Standort des Bauvorhabe
 4
 Einsprachen sind während der Auflagefrist bei der Gemeinde einzureichen. Den
 Gesuchstellenden ist Gelegenheit zu geben, zu Einsprachen innert 20 Tagen schrift lich Stellung zu nehmen.
-
-18
-
-801.110
 Art. 46
 Bauentscheid
 1
@@ -884,6 +814,10 @@ abgewiesen werden.
 Bauentscheide sind innert zwei Monaten seit Ablauf der öffentlichen Auflage zu
 eröffnen. Bei Bauvorhaben mit Einsprachen beträgt die Erledigungsfrist maximal
 drei und bei Bauvorhaben mit UVP maximal fünf Monate.
+
+18
+
+801.110
 Art. 47
 
 BAB-Entscheid
@@ -913,17 +847,16 @@ Nach Vorliegen aller Unterlagen entscheidet die Fachstelle über das BAB-Gesuch
 und allfällige Einsprachen und erteilt, sofern die gesetzlichen Voraussetzungen erfüllt sind, die BAB-Bewilligung. Andernfalls weist sie das BAB-Gesuch ab.
 2
 Über BAB-Gesuche entscheidet die Fachstelle innert eineinhalb Monaten seit Eingang der vollständigen Baugesuchsakten. Bei Bauvorhaben, die eine verwaltungsinterne Vernehmlassung oder eine Zusatzbewilligung erfordern, beträgt die Erledigungsfrist maximal drei Monate. Bei Bauvorhaben mit Einsprachen, UVP oder besonders grossem Koordinationsbedarf beträgt die Erledigungsfrist maximal fünf Monate.
-19
-
-801.110
 3
-
 BAB-Bewilligungen und allfällige Einspracheentscheide werden Gesuchstellenden
 und Einsprechenden von der kommunalen Baubehörde nach Eingang so rasch als
 möglich zusammen mit der Baubewilligung eröffnet.
 4
 Die Kosten des BAB-Verfahrens werden in der BAB-Bewilligung in Rechnung gestellt.
 
+19
+
+801.110
 6.2.2. Meldeverfahren
 Art. 50
 
@@ -953,9 +886,6 @@ bewilligt, sofern innert Monatsfrist seit Einreichung des Gesuchs kein anders la
 4
 Im Übrigen gelten die Bestimmungen über das ordentliche Baubewilligungsverfahren.
 
-20
-
-801.110
 6.3. KOORDINATION
 6.3.1. Verfahrenskoordination
 Art. 52
@@ -965,7 +895,12 @@ Gesuche für koordinationsbedürftige Zusatzbewilligungen
 1
 Das Departement führt im Einvernehmen mit den betroffenen Departementen eine
 Liste mit den zu koordinierenden Zusatzbewilligungen.
+
+20
+
+801.110
 2
+
 In der Liste der koordinationsbedürftigen Zusatzbewilligungen werden jene Zusatzbewilligungen bezeichnet, bei denen die Gesuche in der Regel vor der Einreichung mit den betroffenen Fachbehörden vorabzuklären und zu bereinigen sind.
 Art. 53
 2. Einreichung, vorläufige Prüfung
@@ -992,9 +927,6 @@ Baugesuch und BAB-Gesuch geltenden Auflagefrist bei der Gemeinde einzureichen.
 3
 Im Übrigen gelten die Vorschriften über das Baubewilligungsverfahren.
 
-21
-
-801.110
 6.3.2. Entscheidkoordination
 Art. 55
 Bauvorhaben innerhalb der Bauzonen
@@ -1006,7 +938,12 @@ erforderlichen Unterlagen und allfälligen Einsprachen direkt den für die Zusat
 Die für die Zusatzbewilligung zuständigen Behörden übermitteln ihren Entscheid
 sowie einen allfälligen Einspracheentscheid direkt der Gemeinde. Die kommunale
 Baubehörde eröffnet Entscheide über Zusatzbewilligungen nach Überprüfung der inhaltlichen Abstimmung gleichzeitig mit dem Bauentscheid.
+
+21
+
+801.110
 3
+
 Von der gleichzeitigen Eröffnung kann im Einvernehmen der Parteien abgesehen
 werden, wenn alle Bewilligungen wenigstens in Aussicht gestellt und mit einem Vorbehalt zugunsten der jeweils anderen Bewilligungen versehen sind.
 4
@@ -1034,11 +971,7 @@ Erachtet die für eine Zusatzbewilligung zuständige kantonale Fachbehörde die 
 2
 Hält die Fachstelle die Voraussetzungen für die Erteilung der BAB-Bewilligung für
 erfüllt, führt sie mit der betreffenden Behörde ein Bereinigungsgespräch.
-22
-
-801.110
 3
-
 Einigen sich die beteiligten Behörden auf Erteilung der Zusatzbewilligung, wird
 diese den Parteien gemäss den nachfolgenden Artikeln eröffnet. Einigen sie sich auf
 eine Verweigerung der Zusatzbewilligung, weist die Fachstelle das BAB-Gesuch ab
@@ -1046,6 +979,10 @@ und eröffnet den Entscheid zusammen mit dem ablehnenden Entscheid über die Zus
 4
 Kommt keine Einigung zustande, unterbreitet die Fachstelle den Konflikt der
 Schiedsstelle. Schiedsstelle ist bei Konflikten mit Amtsstellen, die dem gleichen Departement unterstehen wie die Fachstelle, das Departement, ansonsten die Regierung.
+
+22
+
+801.110
 Art. 58
 3. Koordinierte Eröffnung der Entscheide
 1
@@ -1078,12 +1015,7 @@ Kontrolle der Bauausführung, Bauabnahme
 Die kommunale Baubehörde prüft die Ausführung der Bauvorhaben auf ihre Übereinstimmung mit der Baubewilligung, der BAB-Bewilligung und allfälligen Zusatzbewilligungen, soweit die Kontrollen nicht den für die Zusatzbewilligung zuständigen Behörden obliegen. Sie kontrolliert mindestens das Schnurgerüst und die
 Höhenfixpunkte. Anschlüsse an öffentliche Versorgungs- und Entsorgungsanlagen
 werden vor dem Eindecken kontrolliert.
-
-23
-
-801.110
 2
-
 Die Bauherrschaft meldet der kommunalen Baubehörde unverzüglich die Bauvollendung. Diese führt die Bauabnahme durch. Bei Bauvorhaben ausserhalb der
 Bauzonen meldet die kommunale Baubehörde der Fachstelle, ob das ausgeführte
 Bauvorhaben der BAB-Bewilligung entspricht. Bei Abweichungen übermittelt sie
@@ -1094,8 +1026,14 @@ Die kommunale Baubehörde kann Private mit den Baukontrollen beauftragen.
 Wird ein Bauvorhaben ohne Baubewilligung in Angriff genommen oder abwei chend von bewilligten Plänen oder Auflagen in der Baubewilligung ausgeführt, verfügt die kommunale Baubehörde, in dringlichen Fällen eines ihrer Mitglieder oder
 der Vorsteher beziehungsweise die Vorsteherin des Bauamtes oder der Gemeindeschreiber beziehungsweise die Gemeindeschreiberin, die Einstellung der Bauarbeiten. Gleichzeitig fordert die verfügende Behörde oder Amtsperson die Bauherrschaft
 zur Einreichung eines nachträglichen Baugesuchs auf.
+
+23
+
+801.110
 5
+
 Baueinstellungsverfügungen sind sofort vollstreckbar.
+
 Art. 61
 Baurechtswidrige Zustände
 1
@@ -1154,6 +1092,17 @@ Beschluss
 13.09.2011
 13.09.2011
 13.09.2011
+23.06.2015
+23.06.2015
+23.06.2015
+23.06.2015
+23.06.2015
+23.06.2015
+23.06.2015
+23.06.2015
+23.06.2015
+30.06.2015
+30.06.2015
 
 Inkrafttreten
 01.11.2005
@@ -1178,6 +1127,17 @@ Inkrafttreten
 01.10.2011
 01.10.2011
 01.10.2011
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 
 Element
 Erlass
@@ -1202,6 +1162,17 @@ Art. 35 Abs. 3
 Art. 36
 Art. 37
 Art. 37a
+Art. 4 Abs. 3
+Art. 5 Abs. 2
+Art. 7 Abs. 1
+Art. 9 Abs. 1
+Art. 10 Abs. 1
+Art. 11 Abs. 1
+Art. 11 Abs. 2
+Art. 11 Abs. 3
+Art. 11 Abs. 4
+Art. 5
+Art. 6
 
 Änderung
 Erstfassung
@@ -1226,6 +1197,17 @@ geändert
 totalrevidiert
 totalrevidiert
 eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
 
 AGS Fundstelle
 2006, 4299
@@ -1246,7 +1228,17 @@ AGS Fundstelle
 2006, 5031
 2006, 5031
 2006, 5031
--
+2015-019
+2015-019
+2015-019
+2015-019
+2015-019
+2015-019
+2015-019
+2015-019
+2015-019
+2015-021
+2015-021
 
 25
 
@@ -1256,6 +1248,17 @@ AGS Fundstelle
 Element
 Erlass
 Art. 1 Abs. 1
+Art. 4 Abs. 3
+Art. 5
+Art. 5 Abs. 2
+Art. 6
+Art. 7 Abs. 1
+Art. 9 Abs. 1
+Art. 10 Abs. 1
+Art. 11 Abs. 1
+Art. 11 Abs. 2
+Art. 11 Abs. 3
+Art. 11 Abs. 4
 Art. 16 Abs. 1
 Art. 16 Abs. 3
 Art. 18 Abs. 1
@@ -1282,6 +1285,17 @@ Art. 37a
 Beschluss
 24.05.2005
 24.10.2006
+23.06.2015
+30.06.2015
+23.06.2015
+30.06.2015
+23.06.2015
+23.06.2015
+23.06.2015
+23.06.2015
+23.06.2015
+23.06.2015
+23.06.2015
 12.12.2006
 12.12.2006
 12.12.2006
@@ -1306,6 +1320,17 @@ Beschluss
 Inkrafttreten
 01.11.2005
 01.01.2007
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 01.01.2007
 01.01.2007
 01.01.2007
@@ -1331,6 +1356,17 @@ Inkrafttreten
 Erstfassung
 geändert
 geändert
+aufgehoben
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -1353,6 +1389,17 @@ eingefügt
 
 AGS Fundstelle
 2006, 4299
+2015-019
+2015-021
+2015-019
+2015-021
+2015-019
+2015-019
+2015-019
+2015-019
+2015-019
+2015-019
+2015-019
 2006, 5029
 2006, 5029
 2006, 5029
