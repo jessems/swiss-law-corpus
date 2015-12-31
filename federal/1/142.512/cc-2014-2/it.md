@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2014/2"
 title: "Ordinanza del 18 dicembre 2013 sul sistema centrale d'informazione visti e sul sistema nazionale d'informazione visti (Ordinanza VIS, OVIS)"
 short: "OVIS"
 lang: "it"
-version: "2015-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/2/20151001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2014-2-20151001-it-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/2/20160101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2014-2-20160101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ e sul sistema nazionale d’informazione visti
 142.512
 
 (Ordinanza VIS, OVIS)
-del 18 dicembre 2013 (Stato 1° ottobre 2015)
+del 18 dicembre 2013 (Stato 1° gennaio 2016)
 
 Il Consiglio federale svizzero,
 visto l’articolo 109e della legge federale del 16 dicembre 20051 sugli stranieri
@@ -167,8 +167,8 @@ O VIS
 Sezione 2: Registrazione dei dati e trasferimento al C-VIS
 Art. 5a6
 
-Domande elettroniche di visti Schengen e salvataggio intermedio
-dei dati
+Domande elettroniche di visti Schengen e salvataggio intermedio dei
+dati
 
 1 Il
 
@@ -911,7 +911,7 @@ paragrafo 2 del regolamento VIS UE;
 c.
 
 l’informazione, secondo l’articolo 25 paragrafo 2 del regolamento VIS UE,
-che un richiedente ha acquisito la cittadinanza di uno Stato Schengen.
+che un richiedente ha acquisito la cittadinanza di uno Stato Schengen;
 RS 142.513
 RS 361.0
 RS 362.0
@@ -925,6 +925,12 @@ Cfr. nota a piè di pagina relativa all’art. 2 lett. a.
 142.512
 
 Migrazione
+
+d.38 le richieste di consultazione e le risposte relative alla consultazione preliminare delle autorità centrali incaricate dei visti secondo l’articolo 22 paragrafo 1 del codice dei visti UE39 e l’articolo 16 paragrafo 2 del regolamento
+VIS UE;
+e.40 le informazioni sui visti rilasciati dai consolati secondo l’articolo 31 paragrafo 1 del codice dei visti UE e l’articolo 16 paragrafo 3 del regolamento VIS
+UE a cittadini di determinati Stati di provenienza o a determinate categorie
+di cittadini.
 
 Capitolo 5: Protezione dei dati, sicurezza dei dati e vigilanza
 Sezione 1: Trattamento dei dati
@@ -965,6 +971,12 @@ Cancellazione dei dati
 
 1 Se una persona acquisisce la cittadinanza svizzera:
 
+38
+39
+40
+
+14
+
 a.
 
 le autorità competenti per i visti cancellano senza indugio in ORBIS il fascicolo relativo alla domanda della persona interessata e, all’occorrenza, i collegamenti con i fascicoli del coniuge, dei figli e del gruppo con cui ha viaggiato, purché i dati relativi alla domanda siano stati registrati dalle autorità
@@ -974,6 +986,14 @@ b.
 
 la SEM informa senza indugio gli Stati Schengen che hanno registrato i dati
 relativi al visto.
+
+Introdotta dal n. I dell’O del 28 set. 2015, in vigore dal 1° gen. 2016 (RU 2015 4235).
+Cfr. nota a piè di pagina relativa all’art. 6 cpv. 1.
+Introdotta dal n. I dell’O del 28 set. 2015, in vigore dal 1° gen. 2016 (RU 2015 4235).
+
+142.512
+
+O VIS
 
 2 Le autorità competenti in materia di cittadinanza sono tenute a informare la SEM
 
@@ -992,12 +1012,6 @@ svizzere o i dati del sistema ORBIS sono inesatti o incompleti o non sono stati
 trattati conformemente al diritto, la SEM è informata immediatamente per scritto.
 2 La SEM adotta immediatamente le misure necessarie.
 
-14
-
-142.512
-
-O VIS
-
 Art. 29
 
 Conservazione dei dati provenienti dal C-VIS
@@ -1006,10 +1020,10 @@ Conservazione dei dati provenienti dal C-VIS
 
 vati nel SIMIC, in ORBIS, nel sistema d’informazione RUMACA del Corpo delle
 guardie di confine o in un sistema d’informazione analogo delle polizie cantonali,
-per una durata limitata al trattamento del caso in esame, conformemente all’articolo 30 del regolamento VIS UE38.
+per una durata limitata al trattamento del caso in esame, conformemente all’articolo 30 del regolamento VIS UE41.
 2 Le autorità di cui agli articoli 17 e 18 sono tenute a distruggere immediatamente i
 dati che hanno ottenuto dalla CO fedpol, a meno che siano necessari ai fini della
-decisione VIS UE39. I dati sono distrutti non appena cessano di essere utili.
+decisione VIS UE42. I dati sono distrutti non appena cessano di essere utili.
 3 L’utilizzo di dati non conforme ai capoversi 1 e 2 costituisce un utilizzo fraudolento di dati ai sensi dell’articolo 120d LStr.
 
 Art. 30
@@ -1022,9 +1036,14 @@ zazione internazionale.
 2 In un caso individuale, i dati seguenti del C-VIS relativi a una persona possono
 
 essere comunicati a uno Stato terzo o a un’organizzazione internazionale ai sensi
-dell’allegato del regolamento VIS UE40 per dimostrare l’identità di un cittadino di
+dell’allegato del regolamento VIS UE43 per dimostrare l’identità di un cittadino di
 uno Stato terzo, anche ai fini del ritorno, se sono adempite le condizioni
 dell’articolo 31 del regolamento VIS UE:
+
+41
+42
+43
+
 a.
 
 nome, cognome, cognome alla nascita, sesso nonché data, luogo e Paese di
@@ -1043,7 +1062,16 @@ d.
 
 indirizzo del domicilio del richiedente;
 
+Cfr. nota a piè di pagina relativa all’art. 2 lett. a.
+Cfr. nota a piè di pagina relativa all’art. 21 cpv. 1.
+Cfr. nota a piè di pagina relativa all’art. 2 lett. a.
+
+15
+
+142.512
 e.
+
+Migrazione
 
 per i minori, nome e cognome dei detentori dell’autorità parentale o del tutore legale.
 
@@ -1060,20 +1088,6 @@ Diritto d’accesso, di rettifica e di cancellazione dei dati
 
 dati registrati in ORBIS o nel C-VIS deve dimostrare la propria identità e presentare
 una domanda scritta alla SEM.
-38
-39
-40
-
-Cfr. nota a piè di pagina relativa all’art. 2 lett. a.
-Cfr. nota a piè di pagina relativa all’art. 21 cpv. 1.
-Cfr. nota a piè di pagina relativa all’art. 2 lett. a.
-
-15
-
-142.512
-
-Migrazione
-
 2 La
 
 SEM tratta la domanda di diritto d’accesso d’intesa con l’autorità che ha
@@ -1126,23 +1140,20 @@ dell’Incaricato federale della protezione dei dati e della trasparenza (IFPDT)
 
 assumerà presumibilmente le sue spese di sussistenza durante il soggiorno riceve
 parimenti le informazioni di cui al capoverso 1.
+
+16
+
+142.512
+
+O VIS
+
 Art. 33
 
 Risarcimento danni
 
 La responsabilità in caso di danni legati alla gestione di ORBIS è retta dalla legge
-del 14 marzo 195841 sulla responsabilità, in particolare dagli articoli 19a–19c, che si
+del 14 marzo 195844 sulla responsabilità, in particolare dagli articoli 19a–19c, che si
 applicano per analogia.
-
-41
-
-16
-
-RS 170.32
-
-142.512
-
-O VIS
 
 Sezione 3:
 Sicurezza dei dati, consulenza in materia di protezione dei dati e
@@ -1154,17 +1165,17 @@ Sicurezza dei dati
 La sicurezza dei dati è retta da:
 a.
 
-l’ordinanza del 14 giugno 199342 relativa alla legge federale sulla protezione
+l’ordinanza del 14 giugno 199345 relativa alla legge federale sulla protezione
 dei dati (OLPD);
 
 b.
 
-il capitolo dell’ordinanza del 9 dicembre 201143 sull’informatica nell’Amministrazione federale (OIAF) dedicato alla sicurezza informatica;
+il capitolo dell’ordinanza del 9 dicembre 201146 sull’informatica nell’Amministrazione federale (OIAF) dedicato alla sicurezza informatica;
 
 c.
 
 le Istruzioni del Consiglio informatico della Confederazione (CIC) del
-27 settembre 200444 sulla sicurezza informatica nell’Amministrazione federale.
+27 settembre 200447 sulla sicurezza informatica nell’Amministrazione federale.
 
 Art. 35
 
@@ -1183,24 +1194,35 @@ che concernenti il C-VIS. Gli accessi a tal fine sono retti dall’allegato 3.
 5 In nessun caso le statistiche devono consentire di trarre conclusioni nei confronti
 
 degli interessati.
+
+44
+45
+46
+47
+
+RS 170.32
+RS 235.11
+RS 172.010.58
+Scaricabili sotto:
+www.isb.admin.ch > Temi > Sicurezza > Basi per la sicurezza > Istruzioni sulla sicurezza
+informatica
+
+17
+
+142.512
 Art. 36
+
+Migrazione
 
 Consulenza in materia di protezione dei dati
 
 1 Il consulente per la protezione dei dati del DFGP contribuisce a far rispettare le
 
 prescrizioni sulla protezione dei dati. Coordina con gli uffici coinvolti l’esecuzione
-dei compiti di cui al capoverso 2.45
+dei compiti di cui al capoverso 2.48
 2 I consulenti per la protezione dei dati degli uffici coinvolti, ciascuno nel proprio
 
 settore, si occupano di:
-
-42
-43
-44
-
-45
-
 a.
 
 informare le persone che trattano i dati;
@@ -1212,19 +1234,6 @@ istruire queste persone;
 c.
 
 effettuare i controlli necessari;
-RS 235.11
-RS 172.010.58
-Scaricabili sotto:
-www.isb.admin.ch > Temi > Sicurezza > Basi per la sicurezza > Istruzioni sulla sicurezza
-informatica
-Nuovo testo giusta il n. II dell’O del 2 set. 2015, in vigore dal 1° ott. 2015
-(RU 2015 3047).
-
-17
-
-142.512
-
-Migrazione
 
 d.
 
@@ -1247,7 +1256,7 @@ rispettive competenze e coordinano la vigilanza sul trattamento dei dati persona
 protezione dei dati; per quest’ultimo funge da referente nazionale.
 3 L’IFPDT è l’autorità nazionale secondo l’articolo 41 paragrafo 1 del regolamento
 
-VIS UE46 e gli articoli 8 paragrafo 5 e 11 della decisione VIS UE47. Gli incombono i
+VIS UE49 e gli articoli 8 paragrafo 5 e 11 della decisione VIS UE50. Gli incombono i
 compiti definiti in tali articoli.
 
 Capitolo 6: Disposizioni finali
@@ -1255,7 +1264,7 @@ Art. 38
 
 Abrogazione di un altro atto normativo
 
-L’ordinanza VIS del 6 luglio 201148 è abrogata.
+L’ordinanza VIS del 6 luglio 201151 è abrogata.
 Art. 39
 
 Modifica di un altro atto normativo
@@ -1267,12 +1276,15 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 20 gennaio 2014.
 
-46
-47
 48
+49
+50
+51
 
 18
 
+Nuovo testo giusta il n. II dell’O del 2 set. 2015, in vigore dal 1° ott. 2015
+(RU 2015 3047).
 Cfr. nota a piè di pagina relativa all’art. 2 lett. a.
 Cfr. nota a piè di pagina relativa all’art. 21 cpv. 1.
 [RU 2011 3861 4379 4451]
@@ -1287,26 +1299,26 @@ Allegato 1
 1. Accordi d’associazione a Schengen
 Gli accordi di associazione alla normativa di Schengen comprendono:
 
-49
-50
-51
 52
 53
 54
+55
+56
+57
 
 a.
 
-Accordo del 26 ottobre 200449 tra la Confederazione Svizzera, l’Unione
+Accordo del 26 ottobre 200452 tra la Confederazione Svizzera, l’Unione
 europea e la Comunità europea, riguardante l’associazione della Svizzera
 all’attuazione, all’applicazione e allo sviluppo dell’acquis di Schengen;
 
 b.
 
-Accordo del 26 ottobre 200450 sotto forma di scambio di lettere tra il Consiglio dell’Unione europea e la Confederazione Svizzera concernente i comitati che assistono la Commissione europea nell’esercizio dei suoi poteri esecutivi;
+Accordo del 26 ottobre 200453 sotto forma di scambio di lettere tra il Consiglio dell’Unione europea e la Confederazione Svizzera concernente i comitati che assistono la Commissione europea nell’esercizio dei suoi poteri esecutivi;
 
 c.
 
-Convenzione del 22 settembre 201151 tra l’Unione europea e la Repubblica
+Convenzione del 22 settembre 201154 tra l’Unione europea e la Repubblica
 d’Islanda, il Principato del Liechtenstein, il Regno di Norvegia e la Confederazione Svizzera sulla partecipazione di tali Stati ai lavori dei comitati che
 assistono la Commissione europea nell’esercizio dei suoi poteri esecutivi per
 quanto riguarda l’attuazione, l’applicazione e lo sviluppo dell’acquis di
@@ -1314,20 +1326,20 @@ Schengen;
 
 d.
 
-Accordo del 17 dicembre 200452 tra la Confederazione Svizzera, la Repubblica d’Islanda e il Regno di Norvegia sull’attuazione, l’applicazione e lo
+Accordo del 17 dicembre 200455 tra la Confederazione Svizzera, la Repubblica d’Islanda e il Regno di Norvegia sull’attuazione, l’applicazione e lo
 sviluppo dell’acquis di Schengen nonché sui criteri e i meccanismi per
 determinare lo Stato competente per l’esame di una domanda di asilo presentata in Svizzera, in Islanda o in Norvegia;
 
 e.
 
-Accordo del 28 aprile 200553 tra la Confederazione Svizzera e il Regno di
+Accordo del 28 aprile 200556 tra la Confederazione Svizzera e il Regno di
 Danimarca sull’attuazione, l’applicazione e lo sviluppo delle parti
 dell’acquis di Schengen basate sulle disposizioni del titolo IV del Trattato
 che istituisce la Comunità europea;
 
 f.
 
-Protocollo del 28 febbraio 200854 tra la Confederazione Svizzera, l’Unione
+Protocollo del 28 febbraio 200857 tra la Confederazione Svizzera, l’Unione
 europea, la Comunità europea e il Principato del Liechtenstein sull’adesione
 del Principato del Liechtenstein all’accordo tra la Confederazione Svizzera,
 l’Unione europea e la Comunità europea, riguardante l’associazione della
@@ -1350,35 +1362,35 @@ Migrazione
 2. Accordi d’associazione a Dublino
 Gli accordi di associazione alla normativa di Dublino comprendono:
 
-55
-56
-57
 58
+59
+60
+61
 
 20
 
 a.
 
-Accordo del 26 ottobre 200455 tra la Confederazione Svizzera e la Comunità
+Accordo del 26 ottobre 200458 tra la Confederazione Svizzera e la Comunità
 europea relativo ai criteri e ai meccanismi che permettono di determinare lo
 Stato competente per l’esame di una domanda di asilo introdotta in uno degli
 Stati membri o in Svizzera;
 
 b.
 
-Accordo del 17 dicembre 200456 tra la Confederazione Svizzera, la Repubblica d’Islanda e il Regno di Norvegia sull’attuazione, l’applicazione e lo
+Accordo del 17 dicembre 200459 tra la Confederazione Svizzera, la Repubblica d’Islanda e il Regno di Norvegia sull’attuazione, l’applicazione e lo
 sviluppo dell’acquis di Schengen nonché sui criteri e i meccanismi per
 determinare lo Stato competente per l’esame di una domanda di asilo presentata in Svizzera, in Islanda o in Norvegia;
 
 c.
 
-Protocollo del 28 febbraio 200857 tra la Confederazione Svizzera, la Comunità europea e il Principato del Liechtenstein dell’accordo tra la Confederazione Svizzera e la Comunità europea relativo ai criteri e ai meccanismi che
+Protocollo del 28 febbraio 200860 tra la Confederazione Svizzera, la Comunità europea e il Principato del Liechtenstein dell’accordo tra la Confederazione Svizzera e la Comunità europea relativo ai criteri e ai meccanismi che
 permettono di determinare lo Stato competente per l’esame di una domanda
 di asilo introdotta in uno degli stati membri o in Svizzera;
 
 d.
 
-Protocollo del 28 febbraio 200858 tra la Confederazione Svizzera, la Comunità europea e il Principato del Liechtenstein sull’adesione del Principato del
+Protocollo del 28 febbraio 200861 tra la Confederazione Svizzera, la Comunità europea e il Principato del Liechtenstein sull’adesione del Principato del
 Liechtenstein all’accordo tra la Confederazione Svizzera e la Comunità
 europea relativo ai criteri e ai meccanismi che permettono di determinare lo
 Stato competente per l’esame di una domanda di asilo introdotta in uno degli
@@ -1393,7 +1405,7 @@ RS 0.142.395.141
 
 O VIS
 
-Allegato 259
+Allegato 262
 (art. 5 cpv. 1, 6 cpv. 1 e 10 cpv. 2 )
 
 Diritti d’accesso a ORBIS
@@ -1405,7 +1417,7 @@ Consultazione in rete
 
 B:
 
-Trattamento e trasferimento dei dati al C-VIS conformemente al regolamento VIS UE60
+Trattamento e trasferimento dei dati al C-VIS conformemente al regolamento VIS UE63
 
 Vuoto:
 
@@ -1464,8 +1476,8 @@ Collaboratore locale, senza competenza decisionale
 – CL
 SC:
 
-59
-60
+62
+63
 
 Uffici dello stato civile e rispettive autorità di vigilanza nonché Ufficio
 federale dello stato civile
@@ -1545,11 +1557,7 @@ SIC
 
 TAF
 
-RSE
-CT
-
-RSE
-CL
+RSE CT RSE CL
 
 DFAE
 
@@ -1903,8 +1911,7 @@ Migrazione
 
 Campi di dati
 
-Durata del
-soggiorno o del transito previsto
+Durata del soggiorno o del transito previsto
 Principali scopi del viaggio
 Date d’arrivo e di partenza dallo spazio
 Schengen previste
@@ -1924,10 +1931,11 @@ Su mandato di rappresentanza di un altro
 Stato Schengen (sì/no)
 Territorio in cui il titolare è autorizzato a
 viaggiare conformemente al codice dei visti
-UE61
+UE64
 Numero d’entrate autorizzate durante il
 periodo di validità
-61
+
+64
 
 24
 
@@ -1945,11 +1953,7 @@ SIC
 
 TAF
 
-RSE
-CT
-
-RSE
-CL
+RSE CT RSE CL
 
 DFAE
 
@@ -1962,82 +1966,66 @@ AFC
 AFD
 
 B
-
-A
-
-B
-
-B
-
-A
-
-A
-
-A
-
-A
-
-A
-
-B
-
-B
-
-B
-
-A
-
-A
-
-A
-
-A
-
 B
 B
 
 A
 A
+A
 
 B
-B
-
-B
-B
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
 B
 B
 
 B
 B
-
-B
 B
 
 A
 A
-
-A
 A
 
 A
 A
+A
 
+A
+A
+A
+
+A
+A
+A
+
+A
+A
+A
+
+B
+B
+B
+
+B
+B
+B
+
+B
+B
+B
+
+A
+A
+A
+
+A
+A
+A
+
+A
+A
+A
+
+A
 A
 A
 
@@ -2342,11 +2330,7 @@ SIC
 
 TAF
 
-RSE
-CT
-
-RSE
-CL
+RSE CT RSE CL
 
 DFAE
 
@@ -2735,9 +2719,9 @@ A
 Autorità competente e ubicazione
 B
 A
+Stato Schengen competente per trattare la
 B
 A
-Stato Schengen competente per trattare la
 domanda
 IV. Dati in caso di rifiuto del visto
 Stato della procedura: rifiutato
@@ -2778,10 +2762,9 @@ Incarti successivi del richiedente
 VII Dati utili alle autorità svizzere
 Data d’emissione della dichiarazione di
 garanzia
+Identità e professione dei familiari
 
 26
-
-B
 
 OCF
 
@@ -2795,11 +2778,7 @@ SIC
 
 TAF
 
-RSE
-CT
-
-RSE
-CL
+RSE CT RSE CL
 
 DFAE
 
@@ -3131,6 +3110,18 @@ A
 A
 A
 
+B
+
+A
+
+B
+
+B
+
+A
+
+A
+
 A
 
 A
@@ -3140,6 +3131,28 @@ A
 B
 
 B
+
+B
+
+A
+
+A
+
+A
+
+A
+
+B
+
+A
+
+B
+
+B
+
+A
+
+A
 
 A
 
@@ -3169,35 +3182,6 @@ Campi di dati
 
 SEM I SEM II MIGRA
 
-Identità e professione dei
-B
-familiari
-Parentela con cittadini
-B
-UE/AELS
-Stato civile
-B
-Copertura delle spese di soggiorno
-B
-Dichiarazione di garanza (sì/no)
-B
-Avviso temporaneo di trasmissione
-B
-Numero personale SIMIC
-B
-Durata del soggiorno autorizzato dal visto (> B
-90 giorni)
-Comunicazione dei visti
-B
-rilasciati
-Fascicolo VIS Mail (avvisi)
-B
-Allegati concernenti il richiedente il visto62 B
-
-62
-
-27
-
 OCF
 
 CP
@@ -3206,17 +3190,161 @@ SC
 
 Fedpol
 
+Parentela con cittadini UE/AELS
+Stato civile
+Copertura delle spese di soggiorno
+Dichiarazione di garanza (sì/no)
+Avviso temporaneo di trasmissione
+Numero personale SIMIC
+Durata del soggiorno autorizzato dal visto
+(> 90 giorni)
+Comunicazione dei visti rilasciati
+Fascicolo VIS Mail (avvisi)
+Allegati concernenti il richiedente il visto65
+
+B
+B
+B
+B
+B
+B
+B
+
+A
+A
+A
+A
+A
+A
+A
+
+B
+B
+B
+B
+B
+B
+B
+
+B
+B
+B
+B
+B
+B
+B
+
+A
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+A
+
+B
+B
+B
+
+A
+
+B
+B
+B
+
+B
+B
+B
+
+A
+
+A
+
+A
+
+A
+
+65
+
+27
+
 SIC
 
 TAF
 
-RSE
-CT
-
-RSE
-CL
+RSE CT RSE CL
 
 DFAE
+
+A
+A
+A
+A
+A
+A
+A
+
+B
+B
+B
+B
+B
+B
+B
+
+B
+B
+B
+B
+B
+B
+B
+
+B
+B
+B
+B
+B
+B
+B
+
+A
+
+B
+B
+B
+
+A
+A
+A
+
+B
+B
+B
 
 CC
 
@@ -3227,162 +3355,20 @@ AFC
 AFD
 
 A
-
-B
-
-B
-
-A
-
-A
-
-A
-
-A
-
-A
-
-B
-
-B
-
-B
-
-A
-
-A
-
-A
-
-A
-
-A
-
-B
-
-B
-
-A
-
-A
-
-A
-
-A
-
-A
-
-B
-
-B
-
-B
-
-A
-
-A
-
-A
-
-A
-
-A
-A
-A
-A
-A
-A
-
-B
-B
-B
-B
-B
-B
-
-B
-B
-B
-B
-B
-B
-
-A
 A
 A
 A
 A
 A
-
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-
-B
-B
-B
-B
-B
-B
-
-B
-B
-B
-B
-B
-B
-
-B
-B
-B
-B
-B
-B
-
-A
-A
-A
-A
 A
-A
 
-A
-A
-A
 A
 A
 A
-
-A
 A
 A
 A
 A
-A
 
 A
 A
@@ -3390,29 +3376,14 @@ A
 A
 A
 A
-
 A
 
-B
-
-B
-
 A
-
 A
-
 A
-
 A
-
 A
-
-B
-
 A
-
-B
-
 A
 
 A
@@ -3420,21 +3391,8 @@ A
 A
 
 A
-
-B
-B
 
-B
-B
-
-B
-B
-
 A
-A
-
-B
-B
 
 Allegati in formato pdf (documenti del richiedente il visto, note) che dopo la scansione di tutti i documenti saranno sostituiti da un fascicolo elettronico.
 
@@ -3465,11 +3423,7 @@ SIC
 
 TAF
 
-RSE
-CT
-
-RSE
-CL
+RSE CT RSE CL
 
 DFAE
 
@@ -3523,8 +3477,7 @@ dell’ordinanza.
 
 2
 
-Indica che nel fascicolo correlato sono consultabili solo i dati
-contrassegnati da un *.
+Indica che nel fascicolo correlato sono consultabili solo i dati contrassegnati da un *.
 
 Servizi
 CO fedpol: Punto d’accesso centrale
@@ -3580,13 +3533,12 @@ statistiche
 
 I. Dati relativi al deposito della domanda
 Numero della domanda
-Stato della procedura: domanda
-depositata
+Stato della procedura: domanda depositata
 Autorità competente, ubicazione
 Su mandato di rappresentanza di un
 altro Stato Schengen (quale?)
-Cognome, cognomi alla nascita
-(o precedenti)
+Cognome, cognomi alla nascita (o
+precedenti)
 Nomi
 Data di nascita
 Luogo di nascita
@@ -3595,7 +3547,7 @@ Nazionalità alla nascita
 Paese di nascita
 Sesso
 
-63
+66
 
 30
 
@@ -3606,26 +3558,22 @@ A
 
 Cfr. nota a piè di pagina relativa all’art. 15 cpv. 1.
 
-SEM II
-visti
+SEM II visti
+
+SEM III asilo
+Applicazione
+del regolamento
+Dublino UE66
 
 A
 A
 
-SEM III
-asilo
+A
 
 SEM IV
 asilo
-
-Applicazione
-del regolamento
-Dublino UE63
-
 Procedura
 d’asilo
-
-A
 
 A
 
@@ -3643,12 +3591,21 @@ OCF
 controllo
 frontiere
 
+A
+A
+
+A1
+A
+
+A
+A
+
 RSE
 
 DFAE
 
-CP
-sul territorio
+CP sul
+territorio
 svizzero
 
 CO fedpol
@@ -3656,19 +3613,10 @@ CO fedpol
 A
 A
 
-A1
-A
-
-A
-A
-
 A
 A
 
 A1
-A
-
-A
 A
 
 A
@@ -3813,31 +3761,27 @@ A
 
 A
 
-SEM II
-visti
+SEM II visti
 
-SEM III
-asilo
-
-SEM IV
-asilo
-
+SEM III asilo
 Applicazione
 del regolamento
 Dublino UE
 
+A
+A
+A
+A
+A
+A
+
+A
+A
+
+SEM IV
+asilo
 Procedura
 d’asilo
-
-A
-A
-A
-A
-A
-A
-
-A
-A
 
 A
 A
@@ -3857,12 +3801,29 @@ OCF
 controllo
 frontiere
 
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+
+A
+A
+
 RSE
 
 DFAE
 
-CP
-sul territorio
+CP sul
+territorio
 svizzero
 
 CO fedpol
@@ -3892,23 +3853,6 @@ A
 A
 A
 A
-A
-A
-
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-
 A
 A
 
@@ -4001,16 +3945,15 @@ Impronte digitali registrate sì/no
 SEM I
 statistiche
 
-SEM III
-asilo
+32
 
-SEM IV
-asilo
-
+SEM III asilo
 Applicazione
 del regolamento
 Dublino UE
 
+SEM IV
+asilo
 Procedura
 d’asilo
 
@@ -4035,11 +3978,17 @@ Luogo e data della decisione
 A
 Autorità competente e ubicazione
 A
+Per conto di un altro Stato Schengen
+(quale?)
+A
+Territorio in cui il titolare del visto è
+autorizzato a spostarsi conformemente
+al codice dei visti UE67
+67
 
-32
+SEM II visti
 
-SEM II
-visti
+Cfr. nota a piè di pagina relativa all’art. 6 cpv. 1.
 
 A
 
@@ -4055,8 +4004,6 @@ i visti
 OCF
 controllo
 frontiere
-
-A
 
 A
 
@@ -4074,9 +4021,36 @@ RSE
 
 DFAE
 
-CP
-sul territorio
+CP sul
+territorio
 svizzero
+
+A
+
+A
+
+A
+
+A
+
+A
+A
+A
+
+A
+A
+A
+
+A
+
+A
+A
+
+A
+
+A
+
+A
 
 CO fedpol
 
@@ -4087,31 +4061,6 @@ A
 A
 
 A
-A
-A
-
-A
-A
-A
-
-A
-
-A
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
 
 A
 
@@ -4127,7 +4076,6 @@ A
 
 A
 A
-
 A
 
 A
@@ -4135,20 +4083,46 @@ A
 
 A
 A
-
-A
 A
 
 A
-A
-
 A
 A
 
 A
 A
+A
 
 A
+A
+A
+
+A
+A
+A
+
+A
+A
+A
+
+A
+A
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
 A
 
 142.512
@@ -4157,11 +4131,6 @@ Ordinanza VIS
 
 Campi di dati
 
-Per conto di un altro Stato Schengen
-(quale?)
-Territorio in cui il titolare del visto è
-autorizzato a spostarsi conformemente
-al codice dei visti UE64
 Numero di entrate autorizzate durante il
 periodo di validità del visto
 Durata di validità del visto: date di
@@ -4177,22 +4146,18 @@ visto
 SEM I
 statistiche
 
-SEM II
-visti
+SEM II visti
 
-A
-
-SEM IV
-asilo
-
+SEM III asilo
 Applicazione
 del regolamento
 Dublino UE
 
-Procedura
-d’asilo
+A
 
 A
+
+33
 
 MIGRA e
 OCF in
@@ -4211,36 +4176,15 @@ A
 
 A
 
-A
+Procedura
+d’asilo
 
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-A
-
-SEM III
-asilo
-
-33
-
-Cfr. nota a piè di pagina relativa all’art. 6 cpv. 1.
+RSE
 
 DFAE
 
-CP
-sul territorio
+CP sul
+territorio
 svizzero
 
 CO fedpol
@@ -4272,22 +4216,6 @@ A
 A
 
 A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
 A
 A
 
@@ -4354,6 +4282,26 @@ A
 A
 A
 
+A1
+A1
+
+A
+A
+A
+
+A1
+A1
+A1
+
+A
+A
+A
+
+A
+A
+A
+
+A1
 A1
 A1
 
@@ -4376,15 +4324,28 @@ III. Dati da indicare in caso di interruzione dell’esame della domanda
 Stato della procedura: interrotta
 A
 A
-A
 Per conto di un altro Stato Schengen
+A
 (quale?)
 Autorità competente e ubicazione
 A
 A
-64
+Luogo e data della decisione
+A
+A
+Stato Schengen competente per l’esame
+A
+della domanda
+IV. Dati da indicare in caso di rifiuto del visto
+Stato della procedura: rifiutato
+A
 
-RSE
+SEM IV
+asilo
+
+A
+
+A
 
 142.512
 
@@ -4392,102 +4353,31 @@ Migrazione
 
 Campi di dati
 
+Per conto di un altro Stato Schengen
+(quale?)
+Autorità competente e ubicazione
 Luogo e data della decisione
-Stato Schengen competente per l’esame
-della domanda
+Motivi del rifiuto
 
 SEM I
 statistiche
 
 A
-
-IV. Dati da indicare in caso di rifiuto del visto
-Stato della procedura: rifiutato
 A
-Per conto di un altro Stato Schengen
-(quale?)
-Autorità competente e ubicazione
-A
-Luogo e data della decisione
-A
-Motivi del rifiuto
 A
 
-SEM II
-visti
+SEM II visti
 
-SEM III
-asilo
-
-SEM IV
-asilo
-
-Applicazione
-del regolamento
-Dublino UE
-
-Procedura
-d’asilo
-
-MIGRA e
-OCF in
-qualità di
-autorità
-rilascianti
-i visti
+SEM III asilo
 
 OCF
 controllo
 frontiere
 
 A
-A
-
-A
-A
-
-A1
-A1
-
-A
-A
-
-A
-A
-
-A1
-A1
-
-A
-A
-
-A
-A
-
-A1
-A1
-
-A
-A
-
-A
-A
-
-A1
-A1
 
 A
 
-A
-A
-A
-
-A
-A
-A
-
-A1
-A1
 A1
 
 A
@@ -4497,83 +4387,6 @@ A
 A
 A
 A
-
-A1
-A1
-A1
-
-A
-A
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-A
-A
-
-A
-A
-A
-
-A
-A
-A
-
-A
-A
-A
-
-A
-A
-A
-
-A
-A
-A
-
-A
-A
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
 A
 
 V. Dati da indicare in caso di annullamento o revoca del visto
@@ -4590,29 +4403,192 @@ A
 Luogo e data della decisione
 A
 A
+A
+A
 Motivi dell’annullamento o della revoca
-A
-A
 (inserire manualmente)
 VI. Dati da indicare in caso di proroga del visto
 Stato della procedura: proroga
 A
+Per conto di un altro Stato Schengen
+(quale?)
+Autorità competente e ubicazione
+A
+Luogo e data della decisione
+A
+Date di inizio e scadenza della proroga
 
 34
 
-A
+SEM IV
+asilo
 
-A
+MIGRA e
+OCF in
+qualità di
+autorità
+rilascianti
+i visti
 
-RSE
+Applicazione
+del regolamento
+Dublino UE
 
 DFAE
 
-CP
-sul territorio
+CP sul
+territorio
 svizzero
 
+A
+
+A
+
+A1
+
+A1
+A1
+A1
+
+A
+A
+A
+
+A
+A
+A
+
+A1
+A1
+A1
+
+A
+A
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+A
+A
+
+A
+A
+A
+
+A
+A
+A
+
+A
+A
+A
+
+A
+A
+A
+
+A
+A
+A
+
+A
+A
+A
+
+Procedura
+d’asilo
+
+RSE
+
 CO fedpol
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+A
+
+A
+
+A
+A
+A
+
+A
+A
+A
+
+A
+A
+A
+
+A
+A
+A
+
+A
+A
+A
+
+A
+A
+A
+
+A
+A
+A
+
+A
 
 142.512
 
@@ -4620,11 +4596,6 @@ Ordinanza VIS
 
 Campi di dati
 
-Per conto di un altro Stato Schengen
-(quale?)
-Autorità competente e ubicazione
-Luogo e data della decisione
-Date di inizio e scadenza della proroga
 Numero della vignetta di visto del visto
 prorogato
 Periodo di proroga della durata autorizzata del soggiorno
@@ -4645,41 +4616,20 @@ Fascicoli successivi del richiedente
 SEM I
 statistiche
 
-A
-A
+SEM II visti
 
-SEM II
-visti
-
-SEM III
-asilo
-
-SEM IV
-asilo
-
+SEM III asilo
 Applicazione
 del regolamento
 Dublino UE
 
-Procedura
-d’asilo
-
-A
-
-A
-
-A
-A
 A
 A
 
 A
 
-A
-
-A
-
-A
+SEM IV
+asilo
 
 MIGRA e
 OCF in
@@ -4692,163 +4642,131 @@ OCF
 controllo
 frontiere
 
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+Procedura
+d’asilo
+
 RSE
 
 DFAE
 
-CP
-sul territorio
+CP sul
+territorio
 svizzero
 
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+A
+
+A
+
+A
+
+A
+A
+
+A
+A
+
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+
+A2
+
+A2
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+A
+
+A
+A1
+
+A
+A
+
+A
+A
+
+A
+A1
+
+A
+
+A
+A
+
 CO fedpol
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-A
-A
-A
-
-A
-A
-A
-A
-
-A
-A
-A
-A
-
-A
-A
-A
-A
-
-A
-A
-A
-A
-
-A
-A
-A
-A
-
-A
-A
-A
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-A
-
-A
-
-A
-
-A
-A
-
-A
-A
-
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-
-A2
-
-A2
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-A
-
-A
-A1
-
-A
-A
-
-A
-A
-
-A
-A1
-
-A
-
-A
-A
 
 A
 
@@ -4859,9 +4777,9 @@ Allegato 4
 (art. 39)
 
 Modifica di un altro atto normativo
-...65
+…68
 
-65
+68
 
 36
 
