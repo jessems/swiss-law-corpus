@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "831.21"
 title: "LOI sur les prestations complémentaires à l'assurance-vieillesse, survivants et invalidité"
 lang: "fr"
-version: "2015-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/c6afb80e-6b30-4023-b1a9-00fc4c003843/html"
+version: "2016-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/16e9a381-8e52-474c-b52a-cc23f7744c3f/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18532"
 format: "portal-html"
 ---
@@ -39,10 +39,10 @@ décrète
 
 <sup>1</sup> Sont considérés comme home au sens de la présente loi, les établissements suivants :
 
-- 1. les établissements médico-sociaux ainsi que les lits pour malades chroniques des hôpitaux et des centres de traitement et de réadaptation, tels que définis par les lois sur la santé publique (LSP)[^6] et sur la planification et le financement des établissements sanitaires d'intérêt public et des réseaux de soins (LPFES)[^7] ;
-- 2. les établissements socio-éducatifs proposant de l'hébergement et reconnus par la loi sur les mesures d'aide et d'intégration pour les personnes handicapées (LAIH)[^8] ;
-- 3. les homes non médicalisés, tels que définis par la loi d'aide aux personnes recourant à l'action médico-sociale (LAPRAMS)[^9] ;
-- 4. les institutions relevant de la loi sur la protection des mineurs (LproMin)[^10] .
+- a. les établissements médico-sociaux ainsi que les lits pour malades chroniques des hôpitaux et des centres de traitement et de réadaptation, tels que définis par les lois sur la santé publique (LSP)[^6] et sur la planification et le financement des établissements sanitaires d'intérêt public et des réseaux de soins (LPFES)[^7] ;
+- b. les établissements socio-éducatifs proposant de l'hébergement et reconnus par la loi sur les mesures d'aide et d'intégration pour les personnes handicapées (LAIH)[^8] ;
+- c. les homes non médicalisés, tels que définis par la loi d'aide aux personnes recourant à l'action médico-sociale (LAPRAMS)[^9] ;
+- d. les institutions relevant de la loi sur la protection des mineurs (LproMin)[^10] .
 
 <sup>2</sup> L'article 25a alinéa 2 de l'OPC-AVS/AI est réservé.
 
@@ -61,8 +61,8 @@ décrète
 
 <sup>1</sup> Le montant mensuel reconnu pour les dépenses personnelles selon l'article 10, alinéa 2, lettre b, LPC, s'élève au moins à :
 
-- a. Fr. 400.- pour une personne séjournant dans un établissement socio-éducatif s'occupant du handicap physique, handicap psychique, handicap mental ou polyhandicap ; (en vigueur au 01.01.2016. Pour l'année 2015 voir les dispositions transitoires ci-dessous)
-- b. Fr. 400.- pour une personne séjournant dans un établissement médico-social ou home non médicalisé à mission psychiatrique ; (en vigueur au 01.01.2016. Pour l'année 2015 voir les dispositions transitoires ci-dessous)
+- a. Fr. 400.- pour une personne séjournant dans un établissement socio-éducatif s'occupant du handicap physique, handicap psychique, handicap mental ou polyhandicap ;
+- b. Fr. 400.- pour une personne séjournant dans un établissement médico-social ou home non médicalisé à mission psychiatrique ;
 - c. Fr. 275.- pour une personne séjournant dans un établissement médico-social ou home non médicalisé à mission gériatrique et/ou psychiatrique de l'âge avancé.
 
 <sup>2</sup> Le Conseil d'Etat peut adapter le montant pour dépenses personnelles, sans excéder toutefois 30% des montants fixés à l'alinéa premier.
@@ -118,14 +118,14 @@ décrète
 [^2]: Ordonnance du 15.01.1971 sur les prestations complémentaires à l'assurance-vieillesse, survivants et invalidité (RS 831.301)
 [^3]: Loi fédérale du 20.12.1946 sur l’assurance-vieillesse et survivants (RS 831.10)
 [^4]: Loi fédérale du 06.10.2000 sur la partie générale du droit des assurances sociales (RS 830.1)
-[^5]: Historique: Modif. 2 du 23.09.2014 (Modification Al. 1 b; entrée en vigueur au 01.01.2015) / Modif. 2 du 23.09.2014 (Introduction Art. 3a, Al. 1 a-b; entrée en vigueur au 01.01.2016) / Modif. 3 du 11.12.2018 (Modification Al. 1, c; entrée en vigueur au 01.01.2019; Introduction Art. 3, Al. 2; entrée en vigueur au 01.01.2019)
+[^5]: Historique: Modif. 2 du 23.09.2014 (Modification Al. 1 b; entrée en vigueur au 01.01.2015) / Modif. 3 du 11.12.2018 (Modification Al. 1, c; entrée en vigueur au 01.01.2019; Introduction Art. 3, Al. 2; entrée en vigueur au 01.01.2019)
 [^6]: Loi du 29.05.1985 sur la santé publique (BLV 800.01)
 [^7]: Loi du 05.12.1978 sur la planification et le financement des établissement sanitaires d'intérêt public (BLV 810.01)
 [^8]: Loi du 10.02.2004 sur les mesures d'aide et d'intégration pour personnes handicapées ( BLV 850.61)
 [^9]: Loi du 24.01.2006 d'aide aux personnes recourant à l'action médico-sociale (BLV 850.11)
 [^10]: Loi du 04.05.2004 sur la protection des mineurs (BLV 850.41)
-[^11]: Historique: Modif. 2 du 23.09.2014 (Modification Al. 1 d; entrée en vigueur au 01.01.2015) / Modif. 2 du 23.09.2014 (Introduction Art. 3a, Al. 1 a-b; entrée en vigueur au 01.01.2016) / Modif. 3 du 11.12.2018 (Introduction Al. 2; entrée en vigueur au 01.01.2019) / Modif. 4 du 08.12.2020 (Modification tArt; entrée en vigueur au 01.03.2021; Modification Al. 1, d; entrée en vigueur au 01.03.2021; Introduction Al. 1, g; entrée en vigueur au 01.03.2021; Modification Al. 2; entrée en vigueur au 01.03.2021; Introduction Art. 6, Al. 3; entrée en vigueur au 01.03.2021)
-[^12]: Historique: Modif. 2 du 23.09.2014 (Introduction Al. 1 c; entrée en vigueur au 01.01.2015) / Modif. 2 du 23.09.2014 (Introduction Al. 1 a-b; entrée en vigueur au 01.01.2016) / Modif. 4 du 08.12.2020 (Introduction Art. 3, Al. 1, g; entrée en vigueur au 01.03.2021; Modification tArt; entrée en vigueur au 01.03.2021; Introduction Art. 6, Al. 3; entrée en vigueur au 01.03.2021) / Modif. 5 du 04.11.2025 (Modification Al. 1; entrée en vigueur au 01.01.2025; Modification Al. 1, a-c; entrée en vigueur au 01.01.2025; Introduction Al. 1, d; entrée en vigueur au 01.01.2025; Introduction Art. 9b; entrée en vigueur au 01.01.2025)
+[^11]: Historique: Modif. 2 du 23.09.2014 (Modification Al. 1 d; entrée en vigueur au 01.01.2015) / Modif. 3 du 11.12.2018 (Introduction Al. 2; entrée en vigueur au 01.01.2019) / Modif. 4 du 08.12.2020 (Modification tArt; entrée en vigueur au 01.03.2021; Modification Al. 1, d; entrée en vigueur au 01.03.2021; Introduction Al. 1, g; entrée en vigueur au 01.03.2021; Modification Al. 2; entrée en vigueur au 01.03.2021; Introduction Art. 6, Al. 3; entrée en vigueur au 01.03.2021)
+[^12]: Historique: Modif. 2 du 23.09.2014 (Introduction Al. 1 c; entrée en vigueur au 01.01.2015; Introduction Al. 1 a-b; entrée en vigueur au 01.01.2016) / Modif. 4 du 08.12.2020 (Introduction Art. 3, Al. 1, g; entrée en vigueur au 01.03.2021; Modification tArt; entrée en vigueur au 01.03.2021; Introduction Art. 6, Al. 3; entrée en vigueur au 01.03.2021) / Modif. 5 du 04.11.2025 (Modification Al. 1; entrée en vigueur au 01.01.2025; Modification Al. 1, a-c; entrée en vigueur au 01.01.2025; Introduction Al. 1, d; entrée en vigueur au 01.01.2025; Introduction Art. 9b; entrée en vigueur au 01.01.2025)
 [^13]: Règlement du 09.01.2008 d'application de la loi du 13.11.2007 sur les prestations complémentaires à l'assurance-vieillesse, survivants et invalidité ( BLV 831.21.1)
 [^14]: Historique: Modif. 4 du 08.12.2020 (Introduction Art. 3, Al. 1, g; entrée en vigueur au 01.03.2021; Modification tArt; entrée en vigueur au 01.03.2021; Introduction Al. 3; entrée en vigueur au 01.03.2021)
 [^15]: Historique: Modif. 5 du 04.11.2025 (Introduction Art. 3a, Al. 1, d; entrée en vigueur au 01.01.2025; Modification tArt; entrée en vigueur au 01.01.2025; Modification Al. 1; entrée en vigueur au 01.01.2025; Introduction Art. 9b; entrée en vigueur au 01.01.2025)
