@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/695"
 title: "Ordonnance du 24 octobre 2012 sur l'organisation des marchés publics de l'administration fédérale (Org-OMP)"
 short: "Org-OMP"
 lang: "fr"
-version: "2015-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/695/20150301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-695-20150301-fr-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/695/20160101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-695-20160101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ de l’administration fédérale
 172.056.15
 
 (Org-OMP)
-du 24 octobre 2012 (Etat le 1er mars 2015)
+du 24 octobre 2012 (Etat le 1er janvier 2016)
 
 Le Conseil fédéral suisse,
 vu les art. 43, al. 2 et 3, et 47, al. 2, de la loi du 21 mars 1997 sur l’organisation
@@ -26,10 +26,8 @@ vu l’art. 35 de la loi fédérale du 16 décembre 1994 sur les marchés public
 arrête:
 
 Chapitre 1
-Section 1
 
 Principes
-Dispositions générales
 
 Art. 1
 
@@ -57,10 +55,12 @@ de construction; au surplus, cette acquisition est régie par l’ordonnance du
 5 décembre 2008 concernant la gestion de l’immobilier et la logistique de la Confédération (OILC)4.
 Art. 2
 
-But
+But et principe du regroupement5
 
-La présente ordonnance vise à garantir que les achats de l’administration fédérale
+1 La présente ordonnance vise à garantir que les achats de l’administration fédérale
+
 soient économiquement efficaces, légaux et durables.
+2 Leur efficacité économique est assurée notamment grâce à leur regroupement.6
 
 RO 2012 5935
 1
@@ -71,6 +71,9 @@ RS 172.056.1
 RS 172.010.1
 4
 RS 172.010.21
+5
+Nouvelle teneur selon le ch. I de l’O du 18 nov. 2015, en vigueur depuis le 1er janv. 2016
+(RO 2015 4873).
 
 1
 
@@ -96,126 +99,33 @@ c.
 catalogue de produits: une liste de biens courants et normalisés établie par
 les services d’achat centraux;
 
-d.
+d.7 …
+Art. 48
 
-controlling des achats: un instrument de gestion qui permet de suivre le
-déroulement des travaux de façon à atteindre les objectifs dans le domaine
-des acquisitions; il est utilisé à tous les niveaux et s’applique aux acquisitions de biens, de services et de travaux de construction; il comprend les
-éléments suivants:
-1. gestion des contrats de la Confédération,
-2. statistique des paiements effectués pour des acquisitions,
-3. monitoring de la durabilité des achats.
+Harmonisation des procédures d’acquisition
 
-Section 2
+1 L’achat de biens et de services obéit à des procédures harmonisées à l’échelle
 
-Principes du controlling des achats
+fédérale conformément à l’annexe 4.
+2 Les procédures comprennent au minimum les étapes suivantes:
 
-Art. 4
-
-Objectifs du controlling des achats
-
-Le controlling des achats de la Confédération vise les objectifs suivants:
 a.
 
-pilotage du respect de la régularité et de la transparence des procédures
-d’adjudication menées au sein des unités de l’administration fédérale centrale et de l’administration fédérale décentralisée;
+lancement de la procédure d’acquisition;
 
 b.
 
-pilotage des acquisitions centré sur la durabilité dans ses dimensions économique, écologique et sociale;
+choix de la procédure d’adjudication;
 
 c.
 
-centralisation des acquisitions; concentration des commandes afin d’obtenir
-des avantages économiques et garantie de procédures d’adjudication professionnelles et conformes à la loi;
+adjudication;
 
 d.
 
-pilotage stratégique des acquisitions par le Conseil fédéral sur la base de
-rapports réguliers concernant le déroulement des procédures d’adjudication.
+conclusion du contrat.
 
-Art. 5
-
-Organe supérieur de controlling des achats
-
-1 Le Conseil fédéral est l’organe supérieur de controlling des achats.
-2 La Conférence des secrétaires généraux (CSG) rédige des recommandations rela-
-
-tives au controlling des achats à l’intention du Conseil fédéral.
-3 Elle rédige ces recommandations en s’appuyant sur les rapports de l’Office fédéral
-
-des constructions et de la logistique (OFCL).
-4 Les services d’achat centraux transmettent les analyses consolidées à l’OFCL.
-
-2
-
-Organisation des marchés publics de l’administration fédérale. O
-
-Art. 6
-
-172.056.15
-
-Gestion des contrats de la Confédération
-
-1 La gestion des contrats de la Confédération est un système assisté par ordinateur
-
-qui assure un pilotage efficace des contrats sur la base de processus fiables, gérés
-électroniquement et couvrant toutes les étapes de la gestion des contrats.
-2 Les services demandeurs utilisent ce système pour saisir notamment les données
-
-suivantes:
-a.
-
-pour tout marché d’une valeur supérieure au seuil déterminant: les informations concernant la publication sur la plate-forme Internet simap.ch (numéro
-d’identification, date, appel d’offres et adjudication), le nom de l’adjudicataire, l’objet du marché, la catégorie dont relève l’acquisition selon la classification CPV5, la valeur du marché et le type de procédure;
-
-b.
-
-pour tout contrat, quelle que soit la valeur du marché: la date, le type de procédure d’adjudication (et, en cas de recours à la procédure de gré à gré au
-sens de la LMP, les informations complémentaires requises), le nom du
-partenaire contractuel, la catégorie dont relève l’acquisition selon la classification CPV et la valeur du contrat.
-
-3 Ces données doivent permettre d’établir des analyses consolidées.
-4 L’OFCL assure la coordination entre les services demandeurs et les fournisseurs de
-
-prestations externes et internes dans les domaines de l’exploitation, de la maintenance et de l’utilisation de l’application de gestion des contrats de la Confédération.
-Art. 7
-
-Statistique des paiements effectués pour des acquisitions
-
-1 La statistique des paiements effectués pour des acquisitions est fondée sur la saisie
-
-de tous les paiements effectués pour la fourniture commerciale de biens, de services
-et de travaux de construction répertoriés dans la classification CPV.
-2 Les services demandeurs sont tenus de saisir dans le système informatique de
-
-paiement tous les paiements effectués, en indiquant le service d’achat, l’objet du
-marché, le bénéficiaire du paiement et le montant versé.
-3 La statistique des paiements effectués pour des acquisitions est générée automati-
-
-quement par le système informatique de paiement.
-Art. 8
-
-Monitoring de la durabilité des achats
-
-1 Le monitoring de la durabilité des achats comprend les données utilisées pour
-
-établir des rapports sur la prise en compte des critères économiques, écologiques et
-sociaux lors de l’adjudication de marchés.
-2 Les services demandeurs saisissent ces données sous forme électronique.
-
-5
-
-Vocabulaire commun pour les marchés publics (Common Procurement Vocabulary) de
-l’UE: recommandation de la Commission du 30 juillet 1996 relative à l’utilisation du
-vocabulaire commun pour les marchés publics (CPV) pour la description de l’objet des
-marchés, JO L 222 du 3 septembre 1996, p. 10.
-
-3
-
-172.056.15
-
-Conseil fédéral et administration fédérale
+Art. 5 à 89
 
 Chapitre 2
 Section 1
@@ -227,8 +137,17 @@ Art. 9
 
 Services d’achat centraux
 
-Sous réserve de l’art. 10, les biens et les services mentionnés dans l’annexe à la
-présente ordonnance sont acquis par l’un des services d’achat centraux suivants:
+Sous réserve de l’art. 10, les biens et les services mentionnés dans l’annexe 1 sont
+acquis par l’un des services d’achat centraux suivants:10
+
+6
+7
+8
+9
+10
+
+2
+
 a.
 
 Groupement armasuisse;
@@ -245,17 +164,31 @@ d.
 
 Centrale des voyages de la Confédération (CVC).
 
+Introduit par le ch. I de l’O du 18 nov. 2015, en vigueur depuis le 1er janv. 2016
+(RO 2015 4873).
+Abrogée par le ch. I de l’O du 18 nov. 2015, avec effet au 1er janv. 2016 (RO 2015 4873).
+Introduit par le ch. I de l’O du 18 nov. 2015, en vigueur depuis le 1er janv. 2016
+(RO 2015 4873).
+Abrogés par le ch. I de l’O du 18 nov. 2015, avec effet au 1er janv. 2016 (RO 2015 4873).
+Nouvelle teneur selon le ch. I de l’O du 18 nov. 2015, en vigueur depuis le 1er janv. 2016
+(RO 2015 4873).
+
+Organisation des marchés publics de l’administration fédérale. O
+
 Art. 10
+
+172.056.15
 
 Autres services d’achat
 
-Les biens et les services ci-après sont acquis par les services suivants:
+1 Les biens et les services ci-après sont acquis par les services suivants:
+
 a.
 
 biens et services pour la coopération internationale au développement, la
 coopération avec les Etats d’Europe de l’Est et la contribution à l’élargissement de l’UE: par les services compétents du Département fédéral des
 affaires étrangères (DFAE) et du Département fédéral de l’économie, de la
-formation et de la recherche (DEFR)6;
+formation et de la recherche (DEFR)11;
 
 b.
 
@@ -271,13 +204,19 @@ d.
 biens et de services dans le domaine de la cryptologie: par le service compétent du Département fédéral de la défense, de la protection de la population
 et des sports (DDPS).
 
+2 Pour les biens et les services dont l’acquisition ne relève pas obligatoirement des
+
+services d’achat centraux tels qu’à l’art. 9, les départements peuvent définir en leur
+sein une unité administrative chargée de centraliser les acquisitions pour l’ensemble
+du département.12
+
 Section 2
 
 Tâches et compétences des services d’achat centraux
 
 Art. 11
 
-Gestion stratégique et opérationnelle des acquisitions
+…13
 
 1 Les services d’achat centraux répondent de la gestion stratégique et opérationnelle
 
@@ -285,30 +224,37 @@ des acquisitions.
 2 Ils accomplissent en particulier les tâches suivantes dans leur domaine de compé-
 
 tence:
+
+11
+12
+13
+
 a.
-
-6
-
-4
 
 ils acquièrent si possible des biens courants et normalisés qui répondent tout
 au long de leur durée de vie à des exigences économiques, écologiques et
 sociales élevées. A cette fin, ils peuvent établir, en accord avec les services
 spécialisés (art. 28 et 29), des catalogues de produits dont l’utilisation est
 obligatoire pour les services demandeurs. Dans l’acquisition de technologies
-La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de
-l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
-
-Organisation des marchés publics de l’administration fédérale. O
-
-172.056.15
-
 de l’information et de la communication (TIC) pour l’administration, ils
 tiennent compte des directives de l’organe de normalisation interne;
+
 b.
 
 ils établissent les catalogues de produits en tenant compte des besoins des
 services demandeurs, proposent en règle générale un choix de produits différents et informent sur leur offre de services;
+
+La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de
+l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
+Introduit par le ch. I de l’O du 18 nov. 2015, en vigueur depuis le 1er janv. 2016
+(RO 2015 4873).
+Abrogé par le ch. I de l’O du 18 nov. 2015, avec effet au 1er janv. 2016 (RO 2015 4873).
+
+3
+
+172.056.15
+
+Conseil fédéral et administration fédérale
 
 c.
 
@@ -316,105 +262,102 @@ ils font en sorte de concentrer les commandes de la Confédération et concluent
 
 d.
 
-ils veillent à ce que les compétences et les processus soient clairs et transparents et appliquent aux acquisitions un système de contrôle interne adéquat.
+ils veillent à ce que les compétences et les processus soient clairs et transparents et appliquent aux acquisitions un système de contrôle interne adéquat;
+
+e.14 ils peuvent établir les documents d’appel d’offres et les contrats pour les
+services demandeurs.
+
+Section 315
+
+Délégations d’une compétence d’acquisition
 
 Art. 12
 
-Controlling des achats
+Types de délégations et compétences en matière d’octroi
+des délégations
 
-1 Les services d’achat centraux prennent des mesures propres à garantir l’efficacité
+1 Il existe trois types de délégations:
 
-du controlling des achats. Ces mesures comprennent notamment:
 a.
 
-l’exploitation du système normalisé de gestion des contrats;
+délégation pour des acquisitions d’une valeur inférieure à la valeur seuil:
+pour l’acquisition permanente de services d’une valeur inférieure à la valeur
+seuil déterminante pour les appels d’offres publics;
 
 b.
 
-la tenue de la statistique des paiements effectués pour les acquisitions;
+délégation liée à un projet d’acquisition spécifique: pour l’acquisition limitée
+dans le temps de biens et de services en relation avec un projet spécifique;
 
 c.
 
-la réalisation du monitoring de la durabilité des achats de la Confédération.
+délégation spéciale: pour l’acquisition permanente de biens et de services
+indépendamment des valeurs seuils.
 
-2 Ils coordonnent ces mesures avec les services demandeurs.
-3 Sur la base des données recueillies par leurs propres soins et par les services
+2 Les délégations au sens de l’al. 1, let. a et b, sont accordées par les services d’achat
 
-demandeurs, ils établissent des analyses consolidées. Ils les transmettent à l’OFCL.
-4 Sur proposition de la Conférence des achats de la Confédération (CA), le Départe-
-
-ment fédéral des finances (DFF) peut édicter les dispositions d’exécution nécessaires
-au controlling des achats.
-5 L’OFCL propose des programmes de formation et de perfectionnement dans le
-
-domaine du controlling des achats.
-
-Section 3
-
-Délégation de la compétence d’acquisition
-
+centraux. Les délégations au sens de l’al. 1, let. c, sont accordées par la Conférence
+des achats de la Confédération (CA).
 Art. 13
 
-Principes
+Conditions d’octroi
 
-1 En accord avec le service demandeur ou avec un autre service de l’administration
+1 Les délégations ne sont octroyées que sur demande et dans des cas exceptionnels
 
-fédérale, le service d’achat central peut confier une acquisition à ce service demandeur ou à cet autre service conformément aux art. 14 et 15.
-2 La délégation est possible si le service à qui la compétence d’acquisition est
+justifiés.
+2 Le délégataire doit en tout cas disposer de solides connaissances en matière de
 
-confiée (bénéficiaire de la délégation) dispose des connaissances nécessaires à
-l’achat.
-3 Le service d’achat central et le bénéficiaire de la délégation fixent les modalités de
-la délégation par écrit.
-4 Le bénéficiaire de la délégation informe le service d’achat central des acquisitions
+marchés publics, conformément à l’annexe 2, ch. 1.
+3 Pour bénéficier d’une délégation liée à un projet d’acquisition spécifique, le délé-
 
-effectuées en vertu de la délégation.
-5 Le service d’achat central vérifie le respect des prescriptions légales.
+gataire doit, en plus de la condition formulée à l’al. 2, prouver qu’il est le seul à
+avoir besoin des biens ou des services à acquérir. Il lui est interdit d’acquérir des
+biens et services pour le compte d’autres unités administratives (effet de regroupement).
+4 Pour bénéficier d’une délégation spéciale, le délégataire doit, en plus de la condi-
 
-5
+tion formulée à l’al. 2, prouver que cette délégation est nécessaire pour préserver
+l’ordre et la sécurité publics ou qu’une acquisition centralisée n’est pas opportune.
+14
+15
 
-172.056.15
+4
 
-Conseil fédéral et administration fédérale
+Introduite par le ch. I de l’O du 18 nov. 2015, en vigueur depuis le 1er janv. 2016
+(RO 2015 4873).
+Nouvelle teneur selon le ch. I de l’O du 18 nov. 2015, en vigueur depuis le 1er janv. 2016
+(RO 2015 4873).
 
-6 La délégation doit être révoquée si les conditions requises ne sont plus remplies ou
-
-si le droit des marchés publics n’est pas respecté.
-7 Le service d’achat central tient une liste des délégations confiées.
+Organisation des marchés publics de l’administration fédérale. O
 
 Art. 14
 
-Délégation limitée dans le temps
+172.056.15
 
-1 Le service d’achat central peut confier au service demandeur ou à un autre service
+Procédure et responsabilités
 
-de l’administration fédérale, pour une durée limitée, l’acquisition d’un bien ou d’un
-service pour lequel il n’existe pas de besoin potentiel équivalent dans d’autres unités
-administratives (achat spécial).
-2 L’OFCL peut confier pour une durée limitée à un autre service d’achat central, sur
+1 Le service demandeur adresse au service compétent une demande de délégation
 
-sa demande, l’acquisition de biens et de services des TIC qui relèvent de sa compétence.
-3 L’OFCL peut confier au service demandeur, pour une durée limitée, l’acquisition
+motivée.
+2 Le service compétent vérifie si les conditions d’octroi d’une délégation sont rem-
 
-de services des TIC qui relèvent de sa compétence, à condition que le montant des
-achats soit inférieur à la valeur seuil déterminante pour les appels d’offres publics.
-Dans un tel cas, il assume, en collaboration avec l’Unité de pilotage informatique de
-la Confédération (UPIC), le rôle de service de coordination, conformément aux
-art. 20 et 21.
+plies. S’il octroie la délégation, il conclut avec le délégataire un accord écrit fixant
+les modalités de celle-ci.
+3 Il tient une liste des délégations qu’il a accordées.
+4 Dès que la délégation a effet, le délégataire assume les responsabilités du service
+
+d’achat central.
+5 Le délégataire veille au respect permanent des conditions d’octroi et des modalités
+
+de la délégation et établit un rapport périodique à l’intention du service compétent.
+6 Le service compétent peut, en se fondant sur les rapports, vérifier par sondage si
+
+les conditions d’octroi de la délégation sont toujours remplies et si les modalités de
+celle-ci sont respectées. Si les conditions d’octroi ne sont plus remplies ou si les
+modalités ne sont plus respectées, le service compétent révoque la délégation.
+7 Au surplus, la procédure et les responsabilités sont régies par l’annexe 2.
+
 Art. 15
-
-Délégation permanente
-
-1 Le service d’achat central peut confier à un service demandeur, à titre permanent,
-
-l’acquisition de biens et services mentionnés dans l’annexe dont l’acquisition centralisée n’est pas opportune. Les délégations permanentes sont décidées par la CA.
-2 Un service demandeur peut demander à la CA l’autorisation d’acquérir lui-même
-
-un bien ou un service mentionné dans l’annexe lorsque cette manière de procéder se
-révèle nécessaire pour préserver l’ordre et la sécurité publics.
-3 Si le service d’achat central ou le service demandeur n’acceptent pas la décision de
-
-la CA, le Secrétariat général du DFF tranche.
+Abrogé
 
 Section 4
 
@@ -424,64 +367,50 @@ Art. 16
 
 Annonce et couverture des besoins
 
-1 Le service demandeur couvre ses besoins de biens et de services indiqués en
+1 Le service demandeur couvre auprès des services d’achat centraux ses besoins
 
-annexe auprès des services d’achat centraux, à moins que la compétence d’acquisition ne lui ait été déléguée ou n’ait été déléguée à un autre service.
+concernant les biens et les services indiqués dans l’annexe 1, à moins que la compétence d’acquisition ne lui ait été déléguée ou n’ait été déléguée à un autre service.16
 2 Avant de décider d’une acquisition, il examine les besoins en tenant compte du
 
-rapport coût/utilité.
+rapport coût-utilité; il intègre les aspects liés aux ressources et à l’environnement.17
 3 Il annonce ses besoins au service d’achat central suffisamment tôt et groupe si
 
 possible ses commandes de biens ou de services de même nature.
+4 Il élabore des documents, en particulier les documents d’appel d’offres et le con-
 
-6
-
-Organisation des marchés publics de l’administration fédérale. O
-
-172.056.15
-
-4 Il assiste le service d’achat central dans l’élaboration des documents requis, en
-
-particulier des documents d’appel d’offres et du contrat. L’étendue de cette obligation de collaborer dépend des connaissances dont dispose le service demandeur.
+trat; il respecte la procédure harmonisée visée à l’art. 4.18
 5 Il s’assure de disposer des connaissances nécessaires sur les biens et les services à
 
 acquérir.
-Art. 17
+16
+17
+18
 
-Controlling des achats
+Nouvelle teneur selon le ch. I de l’O du 18 nov. 2015, en vigueur au 1er janv. 2016
+(RO 2015 4873).
+Nouvelle teneur selon le ch. I de l’O du 18 nov. 2015, en vigueur au 1er janv. 2016
+(RO 2015 4873).
+Nouvelle teneur selon le ch. I de l’O du 18 nov. 2015, en vigueur au 1er janv. 2016
+(RO 2015 4873).
 
-1 Le service demandeur saisit dans les systèmes informatiques ad hoc les données
+5
 
-nécessaires pour la gestion des contrats de la Confédération, la statistique des paiements effectués pour des acquisitions et le monitoring de la durabilité des achats
-visés aux art. 6 à 8.
-2 Il répond de la qualité des données qui concernent ses acquisitions et de la possibi-
+172.056.15
 
-lité de les consolider.
-3 Il coordonne ses mesures avec celles des services d’achat centraux.
+Conseil fédéral et administration fédérale
 
-Art. 18
-
-Procédure en cas de différend
-
-1 Le service demandeur examine immédiatement avec le service d’achat central les
-
-différends, notamment ceux qui portent sur la question de savoir si une acquisition
-constitue une acquisition centralisée au sens de l’art. 9.
-2 Lorsque le service d’achat central et le service demandeur ne parviennent pas à
-
-s’entendre sur une acquisition donnée, le Secrétariat général du DFF tranche après
-avoir consulté la CA.
+Art. 17 et 1819
 
 Chapitre 3
 
 Acquisition décentralisée de services
 
-Art. 19
+Art. 1920
 
-Organisation et compétence
+Principe
 
 Les services demandeurs peuvent acquérir eux-mêmes des services qui ne sont pas
-mentionnés dans l’annexe.
+mentionnés dans l’annexe 1.
 Art. 20
 
 Coordination des acquisitions décentralisées
@@ -503,11 +432,6 @@ b.
 
 l’Office fédéral du personnel, pour les prestations en matière de formation et
 de conseils pour la conduite et l’organisation.
-7
-
-172.056.15
-
-Conseil fédéral et administration fédérale
 
 2 Les départements et la Chancellerie fédérale veillent à coordonner les tâches entre
 
@@ -530,15 +454,105 @@ cadre des contrats conclus par les services de coordination.
 contrats types des services d’achat centraux et des services de coordination.
 Art. 23
 
-Compétences, processus et controlling des achats
+Compétences et processus21
 
 1 Les départements, la Chancellerie fédérale et les offices veillent à ce que les com-
 
 pétences et les processus applicables aux acquisitions de services soient clairs.
-2 L’art. 17 s’applique par analogie.
-3 Les services d’achat centraux établissent des analyses consolidées sur la base des
+19
+20
+21
 
-données recueillies par les services demandeurs. Ils les transmettent à l’OFCL.
+6
+
+Abrogés par le ch. I de l’O du 18 nov. 2015, avec effet au 1er janv. 2016 (RO 2015 4873).
+Nouvelle teneur selon le ch. I de l’O du 18 nov. 2015, en vigueur depuis le 1er janv. 2016
+(RO 2015 4873).
+Nouvelle teneur selon le ch. I de l’O du 18 nov. 2015, en vigueur depuis le 1er janv. 2016
+(RO 2015 4873).
+
+Organisation des marchés publics de l’administration fédérale. O
+
+172.056.15
+
+2 Ils respectent la procédure harmonisée visée à l’art. 4.22
+3 …23
+
+Chapitre 3a24
+Art. 23a
+
+Controlling des achats
+
+Objectifs du controlling des achats
+
+Le controlling des achats est un instrument d’information et de gestion qui fournit en
+temps utile aux organes compétents les instruments et les informations nécessaires.
+Il assure la transparence des acquisitions et vise en particulier à garantir:
+a.
+
+la gestion stratégique et opérationnelle des acquisitions;
+
+b.
+
+la régularité et la légalité des procédures;
+
+c.
+
+la durabilité des marchés publics, dans ses dimensions économique, écologique et sociale.
+
+Art. 23b
+
+Tâches et responsabilités
+
+1 Les services demandeurs saisissent les données mentionnées à l’annexe 3, let. B,
+
+dans les instruments du controlling des achats. Ils garantissent la qualité des données
+et la possibilité de les consolider.
+2 Les départements et la Chancellerie fédérale assurent le controlling des achats en
+
+vertu de l’art. 21, al. 3, OLOGA25.
+3 L’OFCL rédige à l’intention de la Conférence des secrétaires généraux (CSG) un
+
+rapport portant sur toute l’administration fédérale; il signale dans celui-ci les éléments frappants et formule des recommandations. Il s’appuie pour ce faire sur les
+données fournies par les départements et la Chancellerie fédérale. L’établissement
+de ce rapport est coordonné par un groupe de travail interdépartemental Controlling
+des achats (GTI CoA). Le GTI CoA est dirigé par l’OFCL.
+4 La CSG examine le rapport de l’OFCL et peut proposer, à l’intention du Conseil
+
+fédéral, des mesures pour l’ensemble de l’administration fédérale.
+5 Le Conseil fédéral est l’organe supérieur de controlling des achats. Il prend con-
+
+naissance du rapport de l’OFCL et des éventuelles mesures proposées par la CSG et
+charge les départements de mettre en œuvre les mesures décidées.
+6 Les compétences et les responsabilités liées au controlling des achats sont définies
+
+à l’annexe 3.
+7 L’OFCL
+
+est responsable de l’exploitation et la maintenance des applications
+informatiques nécessaires au controlling des achats.
+
+22
+23
+24
+25
+
+Nouvelle teneur selon le ch. I de l’O du 18 nov. 2015, en vigueur depuis le 1er janv. 2016
+(RO 2015 4873).
+Abrogé par le ch. I de l’O du 18 nov. 2015, avec effet au 1er janv. 2016 (RO 2015 4873).
+Introduit par le ch. I de l’O du 18 nov. 2015, en vigueur depuis le 1er janv. 2016
+(RO 2015 4873).
+RS 172.010.1
+
+7
+
+172.056.15
+
+Conseil fédéral et administration fédérale
+
+8 L’OFCL propose des cours de formation et de perfectionnement portant sur le
+
+controlling des achats.
 
 Chapitre 4
 
@@ -551,9 +565,6 @@ Tâches
 1 La CA constitue l’organe stratégique de l’administration fédérale pour les acquisi-
 
 tions de biens et de services. A ce titre, elle remplit en particulier les tâches suivantes:
-
-8
-
 a.
 
 elle adopte les lignes directrices et les stratégies applicables aux marchés
@@ -582,10 +593,6 @@ e.
 
 elle assure la coordination entre les services d’achat centraux et les services
 demandeurs;
-
-Organisation des marchés publics de l’administration fédérale. O
-
-172.056.15
 
 f.
 
@@ -616,21 +623,29 @@ sujets présentant des intérêts communs.
 3 En cas d’intérêts communs, la CA peut collaborer avec les CFF et La Poste Suisse
 
 sur la base d’un partenariat.
+
+8
+
+Organisation des marchés publics de l’administration fédérale. O
+
 Art. 25
+
+172.056.15
 
 Organisation
 
 1 La CA comprend un président et neuf autres membres au maximum.
 2 Ses membres se recrutent en particulier dans les services d’achat centraux, dans
 
-l’UPIC, à l’Office fédéral de l’environnement (OFEV), au Secrétariat d’Etat à l’économie (SECO) et à la Direction du développement et de la coopération (DDC).7
+l’Unité de pilotage informatique de la Confédération (UPIC), à l’Office fédéral de
+l’environnement (OFEV), au Secrétariat d’Etat à l’économie (SECO) et à la Direction du développement et de la coopération (DDC).26
 3 Ils sont nommés pour quatre ans par le Conseil fédéral sur proposition du DFF et
 
 sont rééligibles.
 4 La Poste Suisse SA, les CFF SA, le domaine des EPF, le secrétariat de la Commis-
 
 sion de la concurrence (COMCO) et le Contrôle fédéral des finances (CDF) peuvent
-avoir le statut d’observateurs au sein de la CA.8
+avoir le statut d’observateurs au sein de la CA.27
 5 Elle
 
 peut accueillir des invités permanents, en particulier des représentants
@@ -646,22 +661,8 @@ Comités
 La CA peut mettre en place des comités et leur confier des tâches relevant de son
 domaine de responsabilité, soit pour examen préalable, soit pour exécution.
 
-7
-8
-
-Nouvelle teneur selon le ch. I de l’O du 28 janv. 2015, en vigueur depuis le 1er mars 2015
-(RO 2015 549).
-Nouvelle teneur selon le ch. I de l’O du 28 janv. 2015, en vigueur depuis le 1er mars 2015
-(RO 2015 549).
-
-9
-
-172.056.15
-
 Chapitre 5
 Section 1
-
-Conseil fédéral et administration fédérale
 
 Services et activités de soutien
 Centre de compétences des marchés publics
@@ -679,17 +680,30 @@ a.
 il conseille les services d’achat centraux et les services demandeurs dans les
 questions juridiques ayant trait aux acquisitions et aux contrats;
 
-b.
-
-il soutient et conseille les services d’achat centraux et les services demandeurs dans la planification et la conception, ainsi que durant le déroulement
-administratif et formel des appels d’offres;
-
+b.28 il soutient et conseille les services d’achat et les services demandeurs pour
+les aspects administratifs et formels des procédures d’appel d’offres;
 c.
 
-il élabore le programme de formation et de perfectionnement pour les marchés publics et les contrats et propose des cours de formation et de perfectionnement; ces cours peuvent être ouverts à des collaborateurs des services
+26
+27
+28
+
+il élabore le programme de formation et de perfectionnement pour les marchés publics et les contrats et propose des cours de formation et de perfecNouvelle teneur selon le ch. I de l’O du 28 janv. 2015, en vigueur depuis le 1er mars 2015
+(RO 2015 549).
+Nouvelle teneur selon le ch. I de l’O du 28 janv. 2015, en vigueur depuis le 1er mars 2015
+(RO 2015 549).
+Nouvelle teneur selon le ch. I de l’O du 18 nov. 2015, en vigueur depuis le 1er janv. 2016
+(RO 2015 4873).
+
+9
+
+172.056.15
+
+Conseil fédéral et administration fédérale
+
+tionnement; ces cours peuvent être ouverts à des collaborateurs des services
 d’achat cantonaux et communaux; l’OFCL arrête les tarifs nécessaires à la
 fixation de prix couvrant les coûts;
-
 d.
 
 il fournit des manuels, des listes de contrôle et des contrats types;
@@ -714,13 +728,9 @@ Service des marchés publics écologiques
 tions respectueuses de l’environnement et des ressources naturelles.
 2 Il remplit en particulier les tâches suivantes:
 
-10
-
-a.
-
-il émet des recommandations concernant les critères écologiques applicables
-aux produits faisant l’objet de marchés publics;
-
+a.29 il émet des recommandations concernant les critères écologiques applicables
+aux produits faisant l’objet de marchés publics et fournit des informations
+sur les nouvelles technologies respectueuses des ressources;
 b.
 
 il conseille les services d’achat centraux et les services demandeurs pour
@@ -738,16 +748,10 @@ e.
 
 il participe aux comités traitant des questions de construction durable;
 
-f.
-
-il harmonise autant que possible ses instruments et normes avec ceux des
-autres services fédéraux, des cantons, des communes et des particuliers;
-
-Organisation des marchés publics de l’administration fédérale. O
-
+f.30 il harmonise autant que possible ses instruments et normes avec ceux des
+autres services fédéraux, des cantons et des communes; il dialogue avec
+l’économie privée pour favoriser les acquisitions durables;
 g.
-
-172.056.15
 
 il est membre de l’équipe Gestion des ressources et management environnemental de l’administration fédérale (RUMBA), au sein de laquelle il est
 compétent pour les questions relatives aux marchés publics écologiques.
@@ -762,6 +766,19 @@ Service des technologies de l’information dans les marchés publics
 
 l’emploi des technologies de l’information dans les marchés publics.
 2 Il remplit en particulier les tâches suivantes:
+29
+30
+
+10
+
+Nouvelle teneur selon le ch. I de l’O du 18 nov. 2015, en vigueur depuis le 1er janv. 2016
+(RO 2015 4873).
+Nouvelle teneur selon le ch. I de l’O du 18 nov. 2015, en vigueur depuis le 1er janv. 2016
+(RO 2015 4873).
+
+Organisation des marchés publics de l’administration fédérale. O
+
+172.056.15
 
 a.
 
@@ -780,7 +797,14 @@ d.
 
 il élabore, en collaboration avec la CA et les services d’achat centraux, la
 stratégie en matière d’application des technologies de l’information dans les
-marchés publics et la soumet aux comités compétents pour décision.
+marchés publics et la soumet aux comités compétents pour décision;
+
+e.31 il soutient les activités de formation et de perfectionnement du CCMP pour
+favoriser la mise en œuvre de la stratégie relative à l’utilisation des technologies de l’information dans les marchés publics;
+f.32
+
+il siège au comité «Formation et perfectionnement» de la CA et participe à
+l’offre de formations du CCMP.
 
 3 Il est rattaché administrativement à l’UPIC.
 
@@ -791,7 +815,7 @@ Activités de soutien en matière de conditions de travail
 1 Lorsque la prestation est exécutée en Suisse, la Direction du travail du SECO peut
 
 conseiller les services d’achat centraux et les services demandeurs sur les prescriptions en matière de conditions de travail qui sont visées à l’art. 7, al. 1 de
-l’ordonnance du 11 décembre 1995 sur les marchés publics (OMP)9.
+l’ordonnance du 11 décembre 1995 sur les marchés publics (OMP)33.
 2 Lorsque la prestation est exécutée à l’étranger, la Direction du travail du SECO
 
 peut conseiller les services d’achat centraux et les services demandeurs sur les
@@ -810,8 +834,15 @@ Activités de soutien en matière d’égalité entre femmes et hommes
 
 services d’achat centraux et les services demandeurs en matière d’égalité salariale
 entre femmes et hommes.
-9
 
+31
+32
+33
+
+Introduite par le ch. I de l’O du 18 nov. 2015, en vigueur depuis le 1er janv. 2016
+(RO 2015 4873).
+Introduite par le ch. I de l’O du 18 nov. 2015, en vigueur depuis le 1er janv. 2016
+(RO 2015 4873).
 RS 172.056.11
 
 11
@@ -822,7 +853,7 @@ Conseil fédéral et administration fédérale
 
 2 Le BFEG informe les services intéressés des résultats des contrôles effectués en
 
-vertu de l’art. 6, al. 4, OMP10.
+vertu de l’art. 6, al. 4, OMP34.
 
 Chapitre 6
 
@@ -876,7 +907,7 @@ Exécution
 
 Les unités de l’administration fédérale exécutent la présente ordonnance.
 
-10
+34
 
 12
 
@@ -884,23 +915,63 @@ RS 172.056.11
 
 Organisation des marchés publics de l’administration fédérale. O
 
-Art. 38
+Art. 37a35
 
 172.056.15
+
+Directives de l’OFCL
+
+1 L’OFCL peut édicter des directives sur les procédures d’acquisition, les déléga-
+
+tions et le controlling des achats.
+2 Pour ce faire, il entend préalablement les autres services d’achat centraux ainsi
+
+que, concernant les directives sur les procédures d’acquisition et sur le controlling
+des achats, les départements et la Chancellerie fédérale.
+Art. 38
 
 Surveillance
 
 Les départements et la Chancellerie fédérale surveillent l’exécution du droit des
 marchés publics et de la présente ordonnance dans leur domaine de compétence; ils
 collaborent à cette fin avec les services d’achat centraux et les services de coordination.
+Art. 38a36
+
+Procédure en cas de différend
+
+1 Tout différend survenant dans le champ d’application de la présente ordonnance
+
+est, dans la mesure du possible, réglé à l’amiable.
+2 Si aucun accord n’est trouvé, la décision appartient en dernier ressort:
+
+a.
+
+à la CA pour les différends portant sur l’octroi de délégations pour des
+acquisitions d’une valeur inférieure à la valeur seuil ou de délégations liées à
+un projet d’acquisition spécifique, et pour ceux portant sur la question de
+savoir si une acquisition relève de la responsabilité centrale au sens de
+l’annexe 1;
+
+b.
+
+à la CSG pour les différends portant sur le controlling des achats;
+
+c.
+
+au DFF pour les différends portant sur l’octroi de délégations spéciales;
+
+d.
+
+au DFF, après consultation de la CA, pour les autres différends.
+
 Art. 39
 
 Abrogation et modification du droit en vigueur
 
 1 L’ordonnance du 22 novembre 2006 sur l’organisation des marchés publics de la
 
-Confédération11 est abrogée.
-2 …12
+Confédération37 est abrogée.
+2 …38
 
 Art. 40
 
@@ -909,25 +980,50 @@ Disposition transitoire
 Les départements et la Chancellerie fédérale mettent en place un controlling des
 achats efficace d’ici au 31 décembre 2015. Les travaux nécessaires à cette fin sont
 placés sous la direction du DFF.
-Art. 41
+35
+36
+37
+38
 
-Entrée en vigueur
-
-La présente ordonnance entre en vigueur le 1er janvier 2013.
-
-11
-12
-
+Introduit par le ch. I de l’O du 18 nov. 2015, en vigueur depuis le 1er janv. 2016
+(RO 2015 4873).
+Introduit par le ch. I de l’O du 18 nov. 2015, en vigueur depuis le 1er janv. 2016
+(RO 2015 4873).
 [RO 2006 5613, 2009 6149 ch. III 2, 2010 3175 annexe 3 ch. 3, 2011 6093 annexe ch. 2].
 La mod. peut être consultée au RO 2012 5935.
 
 13
 
 172.056.15
+Art. 40a39
 
 Conseil fédéral et administration fédérale
 
-Annexe
+Dispositions transitoires de la modification du 18 novembre 2015
+
+1 Les délégations accordées par les services d’achat centraux avant le 1er janvier
+
+2016 sont régies par analogie par les art. 12 à 14 et restent valables.
+2 Les services demandeurs saisissent les données relatives aux contrats mentionnées
+
+à l’annexe 3, tableau B, ch. 4, 10 et 11, à partir du 1er janvier 2018.
+Art. 41
+
+Entrée en vigueur
+
+La présente ordonnance entre en vigueur le 1er janvier 2013.
+
+39
+
+14
+
+Introduit par le ch. I de l’O du 18 nov. 2015, en vigueur depuis le 1er janv. 2016
+(RO 2015 4873).
+
+Organisation des marchés publics de l’administration fédérale. O
+
+172.056.15
+Annexe 140
 (art. 9)
 
 Biens et services acquis par les services d’achat centraux
@@ -952,6 +1048,9 @@ des construc- des voyages
 tions et de la de la Confélogistique
 dération
 
+Office fédéral
+des routes
+
 4. Matériel militaire, armes,
 x
 équipements de protection et de défense,
@@ -961,26 +1060,22 @@ pharmaceutiques
 
 x
 
-6. Services de transports, sauf ceux qui
-relèvent de la centrale des voyages
-de la Confédération
-
-x
-
+6. Services de transports, sauf ceux qui x
+relèvent de la centrale des voyages de la
+Confédération
 7. Véhicules à moteur, pièces de
 rechange, moyens de transport,
 y compris entretien et réparation
 
 x
 
-8. Biens et services de sport et de
-détente
+8. Biens et services de sport et
+de détente
 
 x
 
-9. Publications, imprimés et supports
-d’information, y compris documents
-de sécurité et documents d’identité
+9. Publications, imprimés, médias électroniques et supports d’information, y
+compris documents de sécurité et documents d’identité
 
 x
 
@@ -1006,50 +1101,53 @@ diplomatique
 
 x
 
-14. Technologies de l’information et
-de la communication (TIC)
+40
 
-x
+Anciennement annexe. Mise à jour selon le ch. II al. 1 de l’O du 18 nov. 2015, en vigueur
+depuis le 1er janv. 2016 (RO 2015 4873).
 
-14
-
-Office fédéral
-des routes
+15
 
 172.056.15
 
-Organisation des marchés publics de l’administration fédérale. O
+Conseil fédéral et administration fédérale
 
 Groupement
 armasuisse
-
-15. Services informatiques et location
-de services dans le domaine des TIC
 
 Office fédéral Centrale
 des construc- des voyages
 tions et de la de la Confélogistique
 dération
 
+14. Technologies de l’information et de
+la communication (TIC)
+
+x
+
+15. Services informatiques et location de
+services dans le domaine des TIC
+
+x
+
 Office fédéral
 des routes
 
-x
-
-16. TIC pour les systèmes d’information, de conduite, d’exploration
-et d’intervention de l’armée ainsi que
-pour le Service de renseignement de la
-Confédération
-
-x
-
+16. TIC pour les armes, les munitions, x
+le matériel de guerre ou, s’ils sont
+indispensables à des fins de défense ou
+au Service de renseignement de la Confédération, d’autres marchandises, des
+services, des constructions, des travaux
+de recherche ou de développement
 17. Services informatiques et location
-de services dans le domaine des
-systèmes militaires d’information,
-de conduite, d’exploration et
-d’intervention ainsi que pour le
-Service de renseignement de la
-Confédération
+de services dans le domaine des armes,
+des munitions, du matériel de guerre
+ou, s’ils sont indispensables à des fins
+de défense ou au Service
+de renseignement de la Confédération,
+d’autres marchandises, des services,
+des constructions, des travaux de
+recherche ou de développement
 
 x
 
@@ -1059,29 +1157,31 @@ des routes nationales
 x
 
 19. Biens et services pour les parties
-intégrantes des routes nationales
-énumérées dans l’ORN
+intégrantes des routes nationales énumérées dans l’ORN
 
 x
 
 20. Services nécessaires à la fourniture, x
-x
-à l’exploitation et à l’entretien
-selon
-selon
-domaine de domaine de
-des biens
-compétence compétence
+à l’exploitation et à l’entretien des biens selon do-
 
-x
+maine de
+compétence
 
 21. Pour les voyages d’affaires de la
 Confédération: réservation de vols;
-acquisition de prestations d’hôtellerie
-et réservations d’hôtel, notamment par
-des tiers; acquisition de prestations,
-telles que la réservation et la location
-de voitures et de services de limousine
+acquisition de prestations d’hôtellerie et
+réservations d’hôtel, notamment par des
+tiers; acquisition de prestations, telles
+que la réservation et la location de voitures et de services de limousine
+
+16
+
+x
+
+x
+
+selon domaine de
+compétence
 
 selon
 domaine de
@@ -1089,10 +1189,468 @@ compétence
 
 x
 
-15
+172.056.15
+
+Organisation des marchés publics de l’administration fédérale. O
+
+Annexe 241
+(art. 13, al. 2, et 14, al. 7)
+
+Responsabilités en cas de délégation
+Légende:
+D
+R
+E
+
+Décision / niveau de décision
+Responsabilité
+Exécution
+
+Activité
+
+Tâche
+
+1. Conditions
+
+Quel que soit le type de délégation:
+– conformité juridique d’une acquisition;
+– expérience et formation nécessaires des
+personnes participant au projet.
+Exemple de preuve de l’expérience:
+preuve que l’une au moins des personnes
+participant au projet a mené au cours des cinq
+dernières années plusieurs procédures d’appel
+d’offres OMC dans le respect des dispositions
+légales et des autres prescriptions applicables.
+Exemple de preuve de la formation:
+preuve que l’une au moins des personnes
+participant au projet a suivi et réussi la formation «Introduction aux marchés publics» du
+CCMP, de même que les modules
+d’approfondissement relatifs à la délégation en
+question.
+Délégation liée à un projet d’acquisition
+spécifique:
+– preuve qu’à première vue aucun regroupement n’est possible avec des achats faisant
+l’objet d’autres projets d’acquisition dans le
+domaine concerné par la demande de délégation;
+– si une possibilité de regroupement avec
+d’autres achats apparaît après l’octroi de la
+délégation, le délégataire en informe immédiatement le service d’achat central et
+dépose une demande d’extension de la convention de délégation.
+Délégation spéciale:
+– inopportunité d’une acquisition centralisée,
+ou
+– délégation nécessaire pour préserver l’ordre
+et la sécurité publics.
+
+41
+
+Service d’achat
+central
+
+Service
+demandeur
+
+R
+
+Introduite par le ch. II al. 2 de l’O du 18 nov. 2015, en vigueur depuis le 1er janv. 2016
+(RO 2015 4873).
+
+17
 
 172.056.15
 
-16
+Conseil fédéral et administration fédérale
+
+Activité
+
+Tâche
+
+2. Demande
+de délégation
+
+Le service qui demande une délégation de
+compétence justifie sa requête. Il prouve que
+les conditions de l’octroi d’une délégation sont
+réunies. L’organe d’audit interne du service
+concerné (le cas échéant) confirme que ces
+conditions sont réunies. Le chef de l’office
+dont fait partie le service concerné signe la
+demande.
+
+Service d’achat
+central
+
+E; R
+
+3. Examen et
+approbation de
+la demande,
+élaboration de
+l’accord fixant
+les modalités de
+la délégation
+
+D
+En cas de délégation spéciale: CA
+
+4. Tenue d’une
+liste des délégations
+
+E
+En cas de délégation spéciale: CA
+
+5. Exécution
+du projet
+d’acquisition
+selon la procédure définie et
+garantie de la
+régularité de
+l’acquisition
+
+Le délégataire peut solliciter les conseils du
+service juridique du service d’achat central.
+La décision et la responsabilité lui appartiennent.
+
+Service
+demandeur
+
+R, D, E
+
+6. Obligation
+permanente de
+signaler toute
+modification
+
+R
+
+7. Etablissement
+et conclusion du
+contrat
+
+R, D, E
+
+8. Exécution du
+contrat et, le cas
+échéant, réglementation des
+compétences en
+matière de passation de commandes fondées
+sur ce contrat
+
+R, D, E
+
+9. Passation de
+marchés subséquents
+
+R, D, E
+
+10. Rapports
+périodiques
+
+18
+
+Le délégataire établit, à l’intention du service
+compétent, un rapport périodique sur le respect des modalités de la délégation et sur
+les acquisitions effectuées.
+
+R, E
+
+172.056.15
+
+Organisation des marchés publics de l’administration fédérale. O
+
+Activité
+
+Tâche
+
+Service
+demandeur
+
+R, D, E
+
+11. Vérification
+par sondage des
+rapports périodiques
+12. Gestion des
+litiges entre le
+service d’achat
+et des tiers
+
+Service d’achat
+central
+
+Si le délégataire a sollicité les conseils du
+service juridique du service d’achat central
+pour l’exécution du projet d’acquisition
+(ch. 5) et qu’il a suivi ses recommandations,
+il peut de nouveau solliciter ses conseils en cas
+de litige. La décision et la responsabilité lui
+appartiennent.
+
+R, E
+
+19
+
+172.056.15
 
 Conseil fédéral et administration fédérale
+
+Annexe 342
+(art. 23b, al. 1 et 6)
+
+Compétences et responsabilités liées au controlling des achats
+A. Rapport portant sur toute l’administration fédérale
+Légende:
+R:
+C:
+I:
+
+responsabilité;
+collaboration;
+réception d’informations sur le point concerné;
+
+Tâche / activité
+
+Conseil
+fédéral
+
+CSG
+
+Départements GTI CoA OFCL
+
+Services
+demandeurs
+
+Approbation du rapport
+
+R
+
+I
+
+I
+
+Mise en œuvre des mesures
+
+I
+
+I
+
+C
+
+R
+
+C
+
+R
+
+Rédaction du rapport
+
+C
+
+Proposition de mesures
+
+R
+
+Recommandation de mesures
+
+I
+
+Indication des éléments frappants
+
+I
+
+C
+
+R
+
+C
+
+R
+
+Consolidation des données
+
+C
+
+R
+
+Saisie des données dans les instruments du controlling des achats
+
+R
+
+B. Données à saisir par les services demandeurs et les services d’achat
+centraux
+Données à saisir
+
+Adjudications
+de marchés
+d’une valeur
+supérieure à la
+valeur seuil
+OMC
+
+Contrat
+
+1. Champ d’application (acquisition: oui / non)
+2. Procédure d’adjudication appliquée (avec indication exacte des
+dispositions correspondantes de la LMP ou de l’OMP)
+3. Catégorie d’acquisitions standard
+
+x
+x
+
+x
+x
+
+x
+
+x
+
+42
+
+20
+
+Introduite par le ch. II al. 2 de l’O du 18 nov. 2015, en vigueur depuis le 1er janv. 2016
+(RO 2015 4873).
+
+172.056.15
+
+Organisation des marchés publics de l’administration fédérale. O
+
+Données à saisir
+
+Adjudications
+de marchés
+d’une valeur
+supérieure à la
+valeur seuil
+OMC
+
+Contrat
+
+4. Indication selon laquelle l’acquisition concernée:
+– relève de la compétence d’un service d’achat central conformément à l’annexe 1, ou
+– relève de la compétence du service demandeur (acquisition décentralisée) conformément à l’annexe 1, ou
+– fait l’objet d’une délégation accordée au service demandeur
+par le service d’achat central
+5. Valeur d’adjudication / valeur du contrat
+6. Numéro d’identification sur www.simap.ch
+7. Date de l’adjudication
+8. Adjudicataire / partenaire contractuel
+9. Début et fin du contrat
+10. Début du droit d’examiner et du droit de consultation
+11. Généralités:
+– Lien entre le contrat et l’adjudication
+– En cas de contrat-cadre:
+lien entre le contrat-cadre et les contrats conclus sur la base
+de ce dernier
+– En cas de contrat-cadre sur la base duquel plusieurs unités
+administratives peuvent passer des commandes:
+le service adjudicateur règle les compétences relatives à
+l’enregistrement du contrat-cadre et des contrats passés
+sur la base de ce dernier. Il règle également les autorisations
+des unités administratives en matière de passation de commandes
+fondées sur le contrat-cadre.
+
+x
+
+x
+
+x
+x
+x
+x
+
+x
+
+x
+x
+x
+x
+
+21
+
+172.056.15
+
+Conseil fédéral et administration fédérale
+
+Annexe 443
+(art. 4)
+
+Harmonisation des procédures d’acquisition
+Ces procédures sont applicables pour les acquisitions conformes à la LMP / à l’OMP
+Procédure ouverte
+
+Procédure sélective
+
+Procédure sur invitation
+
+Lancement de la procédure d’acquisition (art. 4, al. 2, let. a)
+Analyse des besoins Analyse des besoins Analyse des besoins
+Choix de la procédure d’adjudication (art. 4, al. 2, let. b)
+Elaboration des
+Elaboration des
+Elaboration du
+documents d’appel
+documents d’appel
+cahier des charges
+d’offres
+d’offres
+Publication de
+Réception des offres
+Publication de
+l’appel d’offres
+l’appel d’offres
+Cycle de questionsAu besoin, cycle de
+Cycle de questionsréponses
+questions-réponses
+réponses
+Préqualification,
+invitation à déposer
+une offre
+Au besoin, cycle de
+questions-réponses
+Examen formel des
+Examen formel des
+Examen formel des
+offres
+offres
+offres
+Evaluation des offres Evaluation des offres Evaluation des offres
+Rédaction d’un rapport d’évaluation
+
+Rédaction d’un rapport d’évaluation
+
+Adjudication (art. 4, al. 2, let. c)
+Publication de
+Publication de
+l’adjudication
+l’adjudication
+
+Procédure de gré à gré
+
+Analyse des besoins
+Elaboration du
+cahier des charges
+Réception des offres
+Clarification des
+questions en suspens
+
+Rédaction d’un rapport d’évaluation
+Publication de
+l’adjudication44
+
+Publication de
+l’adjudication45
+
+Conclusion du contrat (art. 4, al. 2, let. d)
+
+43
+44
+45
+
+22
+
+Introduite par le ch. II al. 2 de l’O du 18 nov. 2015, en vigueur depuis le 1er janv. 2016
+(RO 2015 4873).
+Pour les acquisitions entrant dans le champ d’application de la LMP
+Pour les acquisitions entrant dans le champ d’application de la LMP

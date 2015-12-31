@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/695"
 title: "Verordnung vom 24. Oktober 2012 über die Organisation des öffentlichen Beschaffungswesens der Bundesverwaltung (Org-VöB)"
 short: "Org-VöB"
 lang: "de"
-version: "2015-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/695/20150301/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-695-20150301-de-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/695/20160101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-695-20160101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung
 über die Organisation des öffentlichen Beschaffungswesens
 der Bundesverwaltung
 (Org-VöB)
-vom 24. Oktober 2012 (Stand am 1. März 2015)
+vom 24. Oktober 2012 (Stand am 1. Januar 2016)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 43 Absätze 2 und 3 sowie 47 Absatz 2 des Regierungs- und
@@ -25,16 +25,13 @@ das öffentliche Beschaffungswesen (BöB),
 verordnet:
 
 1. Kapitel: Grundlagen
-1. Abschnitt: Allgemeine Bestimmungen
 Art. 1
 
 Gegenstand und Geltungsbereich
 
-1 Diese
+1 Diese Verordnung regelt die Aufgaben und Zuständigkeiten im öffentlichen Be-
 
-Verordnung regelt die Aufgaben und Zuständigkeiten im öffentlichen
-Beschaffungswesen der Bundesverwaltung.
-
+schaffungswesen der Bundesverwaltung.
 2 Sie gilt für:
 
 a.
@@ -52,12 +49,6 @@ Buchstaben a und b RVOV mit Ausnahme des ETH-Rates.
 Beschaffungscontrolling und des 6. Kapitels dieser Verordnung; im Übrigen richtet
 sich die Beschaffung von Bauleistungen nach der Verordnung vom 5. Dezember
 20084 über das Immobilienmanagement und die Logistik des Bundes (VILB).
-Art. 2
-
-Zweck
-
-Mit dieser Verordnung sollen wirtschaftlich effiziente, rechtmässige und nachhaltige
-Beschaffungen der Bundesverwaltung sichergestellt werden.
 
 AS 2012 5935
 1
@@ -72,9 +63,19 @@ SR 172.010.21
 1
 
 172.056.15
-Art. 3
+Art. 2
 
 Bundesrat und Bundesverwaltung
+
+Zweck und Grundsatz der Bündelung5
+
+1 Mit dieser Verordnung sollen wirtschaftlich effiziente, rechtmässige und nachhal-
+
+tige Beschaffungen der Bundesverwaltung sichergestellt werden.
+2 Die Wirtschaftlichkeit wird insbesondere durch Bündelung von Beschaffungen
+
+gewährleistet.6
+Art. 3
 
 Begriffe
 
@@ -85,135 +86,64 @@ zentrale Beschaffungsstelle: Organisationseinheit, die Güter und Dienstleistung
 
 b.
 
-Bedarfsstelle: Organisationseinheit, die Güter und Dienstleistungen zur
-Erfüllung ihrer Aufgaben benötigt;
+Bedarfsstelle: Organisationseinheit, die Güter und Dienstleistungen zur Erfüllung ihrer Aufgaben benötigt;
 
 c.
 
 Produktekatalog: eine Liste marktgängiger und genormter Güter, die von
 den zentralen Beschaffungsstellen festgelegt wird;
 
-d.
+d.7 …
+Harmonisierte Beschaffungsprozesse
 
-Beschaffungscontrolling: Führungsinstrument zur prozessbegleitenden Steuerung der Zielerreichung im Beschaffungsbereich; es wird auf allen Stufen
-eingesetzt und gilt für die Beschaffung von Gütern, Dienstleistungen und
-Bauleistungen; es besteht aus den folgenden Elementen:
-1. Vertragsmanagement Bund,
-2. Statistik Beschaffungszahlungen,
-3. Monitoring nachhaltige Beschaffung.
+Art. 48
 
-2. Abschnitt: Grundlagen des Beschaffungscontrollings
-Art. 4
+1 Die Beschaffung von Gütern und Dienstleistungen erfolgt nach bundesweit harmo-
 
-Ziele des Beschaffungscontrollings
+nisierten Beschaffungsprozessen gemäss Anhang 4.
+2 Die Prozesse enthalten mindestens folgende Etappen:
 
-Das Beschaffungscontrolling ist auf folgende Ziele ausgerichtet:
 a.
 
-Steuerung der Einhaltung der Ordnungsmässigkeit und Transparenz der
-Beschaffungsvorgänge in den Einheiten der zentralen und der dezentralen
-Bundesverwaltung;
+Einleitung des Vergabeverfahrens;
 
 b.
 
-Steuerung der Beschaffung mit Fokus auf die Nachhaltigkeit, welche die Aspekte Wirtschaft, Ökologie und Soziales umfasst;
+Wahl des Beschaffungsverfahrens;
 
 c.
 
-Zentralisierung der Beschaffung; Bündelung der Beschaffungsvolumina zur
-Erzielung wirtschaftlicher Vorteile und Sicherstellung von rechtskonformen
-professionellen Beschaffungsprozessen;
+Zuschlagserteilung;
 
 d.
 
-strategische Steuerung des Beschaffungswesens durch den Bundesrat aufgrund regelmässiger Berichterstattung über die Beschaffungsvorgänge.
+Vertragsabschluss.
 
-Art. 5
+Art. 5–89
 
-Übergeordnetes Beschaffungscontrolling
-
-1 Der Bundesrat nimmt das übergeordnete Beschaffungscontrolling wahr.
-2 Die
-
-Generalsekretärenkonferenz (GSK) erarbeitet zuhanden des Bundesrates
-Handlungsempfehlungen zum Beschaffungscontrolling.
-
-3 Dabei stützt sie sich auf die Berichterstattung des Bundesamtes für Bauten und
-Logistik (BBL).
+5
+6
+7
+8
+9
 
 2
+
+Fassung gemäss Ziff. I der V vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 4873).
+Eingefügt durch Ziff. I der V vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 4873).
+Aufgehoben durch Ziff. I der V vom 18. Nov. 2015, mit Wirkung seit 1. Jan. 2016
+(AS 2015 4873).
+Fassung gemäss Ziff. I der V vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 4873).
+Aufgehoben durch Ziff. I der V vom 18. Nov. 2015, mit Wirkung seit 1. Jan. 2016
+(AS 2015 4873).
 
 Organisation des öffentlichen Beschaffungswesens
 der Bundesverwaltung. V
 
 172.056.15
-
-4 Die zentralen Beschaffungsstellen stellen dem BBL die dafür erforderlichen kon-
-
-solidierten Auswertungen zu.
-Art. 6
-
-Vertragsmanagement Bund
-
-1 Das Vertragsmanagement Bund ist ein informatikbasiertes Vertragsbewirtschaf-
-
-tungssystem, das die Vertragssteuerung effizient und auf der Grundlage von sicheren, durchgängigen und systemgestützten Prozessen abwickelt.
-2 Mit dem Vertragsmanagement Bund erfassen die Bedarfsstellen namentlich fol-
-
-gende Angaben:
-a.
-
-für jede Vergabe über dem Schwellenwert: die Informationen zur Publikation auf der Internetplattform für öffentliche Beschaffungen simap.ch (Identifikationsnummer, Datum, Ausschreibung und Zuschlag), den Zuschlagsempfänger, den Beschaffungsgegenstand und die Beschaffungskategorie
-gemäss CPV-Klassifizierung5, den Beschaffungswert und die Verfahrensart;
-
-b.
-
-für jeden Vertrag, unabhängig vom Auftragswert: das Datum, die zugrundeliegende Verfahrensart (bei freihändigen Verfahren gemäss BöB inkl.
-Zusatzangaben), den Vertragspartner, die Beschaffungskategorie gemäss
-CPV-Klassifizierung und den Vertragswert.
-
-3 Aus diesen Angaben müssen konsolidierte Auswertungen erstellt werden können.
-4 Das BBL koordiniert Betrieb und Unterhalt der Informatikanwendung des Ver-
-
-tragsmanagements Bund sowie dessen Einsatz zwischen den Bedarfsstellen und den
-externen und internen Leistungserbringern.
-Art. 7
-
-Statistik Beschaffungszahlungen
-
-1 Die Statistik Beschaffungszahlungen basiert auf der informatikbasierten Erfassung
-
-aller Zahlungen für kommerzielle Lieferungen, Dienst- und Bauleistungen gemäss
-der CPV-Klassifizierung.
-2 Die
-
-Bedarfsstellen sind verpflichtet, sämtliche getätigten Zahlungen mit den
-Angaben zur Beschaffungsstelle, zum Beschaffungsgegenstand, zum Zahlungsempfänger und zum Betrag ins informatikgestützte Zahlungssystem einzutragen.
-
-3 Die
-
-Statistik Beschaffungszahlungen wird automatisch aus dem informatikgestützten Zahlungssystem generiert.
-Art. 8
-
-Monitoring nachhaltige Beschaffung
-
-1 Das Monitoring nachhaltige Beschaffung umfasst die Kenndaten zur Berichter-
-
-stattung über die Berücksichtigung von Wirtschafts-, Umwelt- und Sozialaspekten
-bei der Vergabe von Aufträgen.
-
-5
-
-CPV = Common Procurement Vocabulary der EU: Empfehlung der Kommission vom
-30. Juli 1996 über die Verwendung des Gemeinsamen Vokabulars für öffentliche Aufträge (CPV) zur Beschreibung des Auftragsgegenstands, ABl. L 222 vom 3.9.1996, S. 10.
-
-3
-
-172.056.15
-
-Bundesrat und Bundesverwaltung
-
-2 Die Kenndaten werden durch die Bedarfsstellen elektronisch erfasst.
 
 2. Kapitel:
 Zentrale Beschaffung von Gütern und Dienstleistungen
@@ -222,8 +152,8 @@ Art. 9
 
 Zentrale Beschaffungsstellen
 
-Die im Anhang dieser Verordnung aufgeführten Güter und Dienstleistungen werden
-von einer der folgenden zentralen Beschaffungsstellen beschafft, unter dem Vorbehalt von Artikel 10:
+Die in Anhang 1 aufgeführten Güter und Dienstleistungen werden von einer der
+folgenden zentralen Beschaffungsstellen beschafft, unter dem Vorbehalt von Artikel 10:10
 a.
 
 Gruppe armasuisse;
@@ -244,18 +174,14 @@ Art. 10
 
 Weitere Beschaffungsstellen
 
-Die folgenden Güter und Dienstleistungen werden von den nachstehenden Stellen
+1 Die folgenden Güter und Dienstleistungen werden von den nachstehenden Stellen
+
 beschafft:
-
-6
-
-4
-
 a.
 
 Güter und Dienstleistungen für die internationale Entwicklungs- und Ostzusammenarbeit und für den Erweiterungsbeitrag: von den zuständigen Stellen
 des Eidgenössischen Departements für auswärtige Angelegenheiten (EDA)
-und des Eidgenössischen Departements für Wirtschaft, Bildung und Forschung (WBF)6;
+und des Eidgenössischen Departements für Wirtschaft, Bildung und Forschung (WBF)11;
 
 b.
 
@@ -272,24 +198,39 @@ d.
 Güter und Dienstleistungen im Bereich der Kryptologie: von der zuständigen
 Stelle des Eidgenössischen Departements für Verteidigung, Bevölkerungsschutz und Sport (VBS).
 
+2 Für Güter und Dienstleistungen, die nicht gemäss Artikel 9 zentral beschafft wer-
+
+den müssen, können die Departemente eine Verwaltungseinheit ihres Departementes
+definieren, welche diese zentral für das gesamte Departement beschafft.12
+
+10
+11
+
+12
+
+Fassung gemäss Ziff. I der V vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 4873).
 Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
 Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst.
+Eingefügt durch Ziff. I der V vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 4873).
 
-Organisation des öffentlichen Beschaffungswesens
-der Bundesverwaltung. V
+3
 
 172.056.15
+
+Bundesrat und Bundesverwaltung
 
 2. Abschnitt:
 Aufgaben und Zuständigkeiten der zentralen Beschaffungsstellen
 Art. 11
 
-Strategisches und operatives Beschaffungsmanagement
+…13
 
 1 Die zentralen Beschaffungsstellen sind verantwortlich für das strategische und
 
 operative Beschaffungsmanagement.
-2 Sie erfüllen in ihrem Zuständigkeitsbereich insbesondere folgende Aufgaben:
+2 Sie erfüllen in ihrem Zuständigkeitsbereich insbesondere folgende Aufgaben:14
 
 a.
 
@@ -313,33 +254,99 @@ d.
 Sie sorgen für klare und transparente Kompetenzen und Prozesse sowie ein
 adäquates internes Kontrollsystem bei der Durchführung von Beschaffungen.
 
+e.15 Sie können die Ausschreibungsunterlagen sowie die Verträge für die Bedarfsstellen erstellen.
+
+3. Abschnitt:16 Delegation von Beschaffungskompetenzen
 Art. 12
 
-Beschaffungscontrolling
+Delegationsarten und Delegationsbefugnis
 
-1 Die zentralen Beschaffungsstellen treffen geeignete Massnahmen für ein effizien-
+1 Es gibt drei Arten von Delegationen:
 
-tes Beschaffungscontrolling. Dazu gehören insbesondere:
+13
+14
+15
+16
+
+4
+
 a.
 
-der Betrieb eines standardisierten Vertragsmanagementsystems;
+unterschwellige Delegationen: für die dauernde Beschaffung von Dienstleistungen bis zum Schwellenwert für öffentliche Ausschreibungen;
 
 b.
 
-das Führen der Statistik Beschaffungszahlungen;
+Projektdelegationen: für die befristete Beschaffung von Gütern und Dienstleistungen in Zusammenhang mit einem spezifischen Projekt;
+
+Aufgehoben durch Ziff. I der V vom 18. Nov. 2015, mit Wirkung seit 1. Jan. 2016
+(AS 2015 4873).
+Fassung gemäss Ziff. I der V vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 4873).
+Eingefügt durch Ziff. I der V vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 4873).
+Fassung gemäss Ziff. I der V vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 4873).
+
+Organisation des öffentlichen Beschaffungswesens
+der Bundesverwaltung. V
 
 c.
 
-das Monitoring der nachhaltigen Beschaffung des Bundes.
+172.056.15
 
-2 Sie koordinieren diese Massnahmen mit den Bedarfsstellen.
-3 Sie erstellen konsolidierte Auswertungen aufgrund der von ihnen und den Bedarfs-
+Sonderdelegationen: für die dauernde Beschaffung von Gütern und Dienstleistungen, unabhängig von den Schwellenwerten.
 
-stellen erhobenen Daten. Sie stellen diese dem BBL zu.
-4 Das Eidgenössische Finanzdepartement (EFD) kann auf Antrag der Beschaffungs-
+2 Delegationen nach Absatz 1 Buchstaben a und b werden durch die zentralen Be-
 
-konferenz des Bundes (BKB) die zum Beschaffungscontrolling nötigen Ausführungsbestimmungen erlassen.
-5 Das BBL bietet Aus- und Weiterbildungen zum Beschaffungscontrolling an.
+schaffungsstellen erteilt, Delegationen nach Absatz 1 Buchstabe c durch die Beschaffungskonferenz des Bundes (BKB).
+Art. 13
+
+Voraussetzungen
+
+1 Delegationen werden nur auf Antrag und in begründeten Ausnahmefällen erteilt.
+2 Die Delegationsempfängerin muss in jedem Fall über fundierte Fachkenntnisse im
+
+öffentlichen Beschaffungswesen gemäss Anhang 2 Ziffer 1 verfügen.
+3 Für den Erhalt einer Projektdelegation muss die Delegationsempfängerin zusätz-
+
+lich zu Absatz 2 nachweisen, dass nur sie Bedarf an den zu beschaffenden Gütern
+oder Dienstleistungen hat; eine Beschaffung von Gütern oder Dienstleistungen durch
+die Delegationsempfängerin für andere Verwaltungseinheiten (Bündelungseffekt) ist
+nicht zulässig.
+4 Für den Erhalt einer Sonderdelegation muss die Delegationsempfängerin zusätzlich
+zu Absatz 2 nachweisen, dass sich die Delegation zur Wahrung der öffentlichen
+Ordnung und Sicherheit als notwendig erweist oder eine zentrale Beschaffung nicht
+zweckmässig ist.
+
+Art. 14
+
+Verfahren und Verantwortlichkeiten
+
+1 Die Bedarfsstelle richtet ihren Antrag auf eine Delegation an die zuständige Stelle
+
+und begründet ihn.
+2 Die zuständige Stelle prüft die Voraussetzungen. Erteilt sie die Delegation, so hält
+
+sie die Modalitäten für deren Ausübung in einer Vereinbarung mit der Delegationsempfängerin schriftlich fest.
+3 Sie führt ein Verzeichnis der von ihr erteilten Delegationen.
+4 Ab
+
+dem Zeitpunkt der Delegation übernimmt die Delegationsempfängerin die
+Verantwortlichkeiten der zentralen Beschaffungsstelle.
+
+5 Die Delegationsempfängerin stellt sicher, dass die Voraussetzungen erfüllt bleiben
+
+und die Modalitäten jederzeit eingehalten werden; sie erstellt zuhanden der zuständigen Stelle periodisch einen Bericht.
+Anhand der Berichte muss die zuständige Stelle in der Lage sein, stichprobeweise
+zu überprüfen, ob die Voraussetzungen für die Delegation weiterhin erfüllt sind und
+die Modalitäten eingehalten werden. Sind die Voraussetzungen nicht mehr erfüllt
+oder werden die Modalitäten nicht eingehalten, so widerruft sie die Delegation.
+
+6
+
+7 Des Weiteren richten sich das Verfahren und die Verantwortlichkeiten nach An-
+
+hang 2.
 
 5
 
@@ -347,75 +354,8 @@ konferenz des Bundes (BKB) die zum Beschaffungscontrolling nötigen Ausführungs
 
 Bundesrat und Bundesverwaltung
 
-3. Abschnitt: Delegation von Beschaffungskompetenzen
-Art. 13
-
-Grundsätze
-
-1 Die
-
-zentrale Beschaffungsstelle kann eine Beschaffung in Absprache mit der
-Bedarfsstelle oder einer anderen Dienststelle der Bundesverwaltung gemäss den
-Artikeln 14 und 15 an diese delegieren.
-
-2 Die Delegation ist zulässig, sofern die Stelle, an welche die Beschaffungskompe-
-
-tenz delegiert wird (Delegationsempfängerin), über die entsprechenden Fachkenntnisse verfügt.
-3 Die zentrale Beschaffungsstelle und die Delegationsempfängerin halten die Moda-
-
-litäten schriftlich fest.
-4 Die Delegationsempfängerin informiert die zentrale Beschaffungsstelle über die
-
-gestützt auf die Delegation durchgeführten Beschaffungen.
-5 Die zentrale Beschaffungsstelle überprüft die Einhaltung der gesetzlichen Vorga-
-
-ben.
-6 Die Delegation ist zu widerrufen, wenn ihre Voraussetzungen nicht mehr erfüllt
-
-sind oder das Beschaffungsrecht nicht eingehalten wird.
-7 Die zentrale Beschaffungsstelle führt ein Verzeichnis der erteilten Delegationen.
-
-Art. 14
-
-Befristete Delegation
-
-1 Die zentrale Beschaffungsstelle kann die Durchführung einer Beschaffung zeitlich
-
-befristet an die Bedarfsstelle oder an andere Dienststellen der Bundesverwaltung
-delegieren, wenn es sich um ein Gut oder eine Dienstleistung handelt, für die nicht
-potenziell mehrere Verwaltungseinheiten den gleichen Bedarf haben (Spezialbeschaffung).
-2 Das BBL kann die Beschaffung von Gütern und Dienstleistungen der IKT, die in
-
-seinem Zuständigkeitsbereich liegt, auf Antrag einer anderen zentralen Beschaffungsstelle befristet an diese delegieren.
-3 Das BBL kann die Beschaffung von Dienstleistungen der IKT, die in seinem
-
-Zuständigkeitsbereich liegt, befristet an die Bedarfsstelle delegieren, sofern die
-Beschaffungen den massgebenden Schwellenwert für eine öffentliche Ausschreibung nicht erreichen. In diesem Fall nimmt es in Zusammenarbeit mit dem Informatiksteuerungsorgan des Bundes (ISB) die Aufgabe einer Koordinationsstelle nach
-den Artikeln 20 und 21 wahr.
 Art. 15
-1 Die
-
-Dauernde Delegation
-
-zentrale Beschaffungsstelle kann die Beschaffung bestimmter Güter oder
-Dienstleistungen gemäss Anhang dauernd einer Bedarfsstelle übertragen, sofern eine
-zentrale Beschaffung nicht zweckmässig ist. Über diese Delegation entscheidet die
-BKB.
-
-6
-
-Organisation des öffentlichen Beschaffungswesens
-der Bundesverwaltung. V
-
-172.056.15
-
-2 Eine Bedarfsstelle kann der BKB beantragen, ein Gut oder eine Dienstleistung
-
-gemäss Anhang selbstständig beschaffen zu können, wenn sich dies zur Wahrung
-der öffentlichen Ordnung und Sicherheit als notwendig erweist.
-3 Ist die zentrale Beschaffungsstelle oder die Bedarfsstelle mit dem Entscheid der
-
-BKB nicht einverstanden, so entscheidet das Generalsekretariat des EFD abschliessend.
+Aufgehoben
 
 4. Abschnitt: Aufgaben und Zuständigkeiten der Bedarfsstellen
 Art. 16
@@ -425,60 +365,58 @@ Bedarfsdeckung und -meldung
 1 Die
 
 Bedarfsstelle deckt ihren Bedarf an Gütern und Dienstleistungen gemäss
-Anhang bei den zentralen Beschaffungsstellen, soweit die Kompetenz zur Beschaffung nicht ihr oder einer anderen Stelle delegiert wurde.
+Anhang 1 bei den zentralen Beschaffungsstellen, soweit die Kompetenz zur Beschaffung nicht ihr oder einer anderen Stelle delegiert wurde.17
 
 2 Sie prüft vor dem Entscheid der Beschaffung den Bedarf unter Berücksichtigung
 
-von Kosten-Nutzen-Überlegungen.
+von Kosten-Nutzen-Überlegungen; dabei werden auch umwelt- und ressourcenbezogene Aspekte berücksichtigt.18
 3 Sie meldet der zentralen Beschaffungsstelle frühzeitig ihren Bedarf. Nach Mög-
 
 lichkeit fasst sie den Bedarf an gleichartigen Gütern oder Dienstleistungen zusammen.
-4 Sie unterstützt die zentrale Beschaffungsstelle bei der Erstellung der Dokumente,
+4 Sie
 
-insbesondere der Ausschreibungsunterlagen und des Vertrags. Der Umfang dieser
-Mitwirkungspflicht hängt vom Fachwissen der Bedarfsstelle ab.
+erstellt Dokumente, insbesondere die Ausschreibungsunterlagen und den
+Vertrag; dabei hält sie den harmonisierten Beschaffungsprozess gemäss Artikel 4
+ein.19
+
 5 Sie stellt das fachliche Wissen über die zu beschaffenden Güter und Dienstleistun-
 
 gen sicher.
-Art. 17
-
-Beschaffungscontrolling
-
-1 Die Bedarfsstelle gibt ihre Daten zum Vertragsmanagement Bund, zur Statistik
-
-Beschaffungszahlungen und zum Monitoring nachhaltige Beschaffung des Bundes
-gemäss den Artikeln 6–8 in die entsprechenden Informatiksysteme ein.
-2 Sie ist für die Qualität und Konsolidierbarkeit ihrer Beschaffungsdaten verant-
-
-wortlich.
-3 Sie koordiniert ihre Massnahmen mit denjenigen der zentralen Beschaffungsstel-
-
-len.
-Art. 18
-
-Verfahren bei Differenzen
-
-1 Die Bedarfsstelle klärt Differenzen, insbesondere darüber, ob es sich um eine
-
-zentrale Beschaffung nach Artikel 9 handelt, umgehend mit der zentralen Beschaffungsstelle ab.
-2 Können sich die zentrale Beschaffungs- und die Bedarfsstelle über eine konkrete
-
-Beschaffung nicht einigen, so entscheidet das Generalsekretariat des EFD nach
-Konsultation der BKB.
-7
-
-172.056.15
-
-Bundesrat und Bundesverwaltung
+Art. 17 und 1820
 
 3. Kapitel: Dezentrale Beschaffung übriger Dienstleistungen
-Art. 19
+Art. 1921
 
 Grundsatz
 
-Die Bedarfsstellen können Dienstleistungen, die nicht im Anhang aufgeführt sind,
+Die Bedarfsstellen können Dienstleistungen, die nicht in Anhang 1 aufgeführt sind,
 selbst beschaffen.
+
+17
+18
+19
+20
+21
+
+6
+
+Fassung gemäss Ziff. I der V vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 4873).
+Fassung gemäss Ziff. I der V vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 4873).
+Fassung gemäss Ziff. I der V vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 4873).
+Aufgehoben durch Ziff. I der V vom 18. Nov. 2015, mit Wirkung seit 1. Jan. 2016
+(AS 2015 4873).
+Fassung gemäss Ziff. I der V vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 4873).
+
+Organisation des öffentlichen Beschaffungswesens
+der Bundesverwaltung. V
+
 Art. 20
+
+172.056.15
 
 Koordination der dezentralen Beschaffungen
 
@@ -521,17 +459,90 @@ Koordinationsstellen beziehen.
 Musterverträgen der zentralen Beschaffungsstellen und der Koordinationsstellen.
 Art. 23
 
-Kompetenzen, Abläufe und Beschaffungscontrolling
+Kompetenzen und Abläufe22
 
 1 Die Departemente, die Bundeskanzlei und die Ämter sorgen bei der Beschaffung
 
 von Dienstleistungen für klare Kompetenzen und Abläufe.
-2 Artikel 17 gilt sinngemäss.
-3 Die zentralen Beschaffungsstellen erstellen konsolidierte Auswertungen aufgrund
+2 Sie halten den harmonisierten Beschaffungsprozess gemäss Artikel 4 ein.23
+3 …24
 
-der von den Bedarfsstellen erhobenen Daten. Sie stellen diese dem BBL zu.
+22
+23
+24
+
+Fassung gemäss Ziff. I der V vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 4873).
+Fassung gemäss Ziff. I der V vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 4873).
+Aufgehoben durch Ziff. I der V vom 18. Nov. 2015, mit Wirkung seit 1. Jan. 2016
+(AS 2015 4873).
+
+7
+
+172.056.15
+
+Bundesrat und Bundesverwaltung
+
+3a. Kapitel:25 Beschaffungscontrolling
+Art. 23a
+
+Ziele des Beschaffungscontrollings
+
+Das Beschaffungscontrolling ist ein Informations- und Führungsinstrument, das die
+notwendigen Instrumente und Informationen zeit- und adressatengerecht zur Verfügung stellt. Es stellt Transparenz über erfolgte Beschaffungen her und ist insbesondere auf folgende Ziele ausgerichtet:
+a.
+
+strategische und operative Steuerung von Beschaffungen;
+
+b.
+
+Einhaltung der Ordnungs- und Rechtmässigkeit;
+
+c.
+
+nachhaltige öffentliche Beschaffung, welche die Aspekte Wirtschaft, Ökologie und Soziales umfasst.
+
+Art. 23b
+
+Aufgaben und Verantwortlichkeiten
+
+1 Die Bedarfsstellen nehmen die in Anhang 3 Buchstabe B genannten Angaben in
+
+die Instrumente des Beschaffungscontrollings auf. Sie stellen die geforderte Qualität
+und die Konsolidierbarkeit der Daten sicher.
+2 Die Departemente und die Bundeskanzlei nehmen das Beschaffungscontrolling
+
+gemäss Artikel 21 Absatz 3 RVOV26 wahr.
+3 Das BBL erstellt einen Bericht auf Stufe Bund zuhanden der Generalsekretären-
+
+konferenz (GSK); es hält darin Auffälligkeiten fest und empfiehlt Massnahmen. Es
+stützt sich dabei auf die verfügbaren Daten der Departemente und der Bundeskanzlei. Die Erstellung des Berichtes auf Stufe Bund wird von einer interdepartementalen
+Arbeitsgruppe Beschaffungscontrolling (IDA BC) koordiniert. Die IDA BC wird
+vom BBL geleitet.
+4 Die GSK prüft den Bericht des BBL und kann zuhanden des Bundesrates Mass-
+
+nahmen für die gesamte Bundesverwaltung vorschlagen.
+5 Der Bundesrat nimmt das übergeordnete Beschaffungscontrolling wahr. Er nimmt
+
+den Bericht des BBL und die von der GSK allenfalls vorgeschlagenen Massnahmen
+zur Kenntnis und beauftragt die Departemente mit der Umsetzung von Massnahmen.
+6 Die Zuständigkeiten und Verantwortlichkeiten im Beschaffungscontrolling sind in
+
+Anhang 3 aufgeführt.
+7 Das BBL ist verantwortlich für Betrieb und Unterhalt der Informatikanwendungen,
+
+die für das Beschaffungscontrolling nötig sind.
+8 Das BBL bietet Aus- und Weiterbildungen zum Beschaffungscontrolling an.
+
+25
+26
 
 8
+
+Eingefügt durch Ziff. I der V vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 4873).
+SR 172.010.1
 
 Organisation des öffentlichen Beschaffungswesens
 der Bundesverwaltung. V
@@ -553,8 +564,7 @@ Sie verabschiedet Leitbilder und Strategien für das öffentliche Beschaffungswe
 
 b.
 
-Sie beschliesst die Aus- und Weiterbildungskonzepte im öffentlichen
-Beschaffungswesen.
+Sie beschliesst die Aus- und Weiterbildungskonzepte im öffentlichen Beschaffungswesen.
 
 c.
 
@@ -617,14 +627,15 @@ Bundesrat und Bundesverwaltung
 
 2 Die Mitglieder rekrutieren sich insbesondere aus den zentralen Beschaffungsstel-
 
-len, dem ISB, dem Bundesamt für Umwelt (BAFU), dem Staatssekretariat für Wirtschaft (SECO) und der Direktion für Entwicklung und Zusammenarbeit (DEZA).7
+len, dem Informatiksteuerungsorgan des Bundes (ISB), dem Bundesamt für Umwelt
+(BAFU), dem Staatssekretariat für Wirtschaft (SECO) und der Direktion für Entwicklung und Zusammenarbeit (DEZA).27
 3 Sie werden auf Antrag des EFD vom Bundesrat für 4 Jahre gewählt und sind
 
 wiederwählbar.
 4 Die Schweizerische Post AG, die SBB AG, der ETH-Bereich, das Sekretariat der
 
 Wettbewerbskommission (WEKO) und die Eidgenössische Finanzkontrolle (EFK)
-können in der BKB den Status von Beobachtern einnehmen.8
+können in der BKB den Status von Beobachtern einnehmen.28
 5 Sie kann ständige Gäste aufnehmen, insbesondere Vertreterinnen und Vertreter
 
 kantonaler und kommunaler Organisationen.
@@ -649,38 +660,39 @@ die Beschaffungsstellen und die Bedarfsstellen in den Bereichen der Güter- und
 Dienstleistungsbeschaffung.
 2 Es hat insbesondere folgende Aufgaben:
 
-7
-8
-
-10
-
 a.
 
 Es berät die Beschaffungsstellen und die Bedarfsstellen bei beschaffungsund vertragsrechtlichen Fragen.
 
-b.
+b.29 Es unterstützt und berät die Beschaffungsstellen und die Bedarfsstellen bei
+der administrativen und formellen Abwicklung öffentlicher Ausschreibungen.
 
-Es unterstützt und berät die Beschaffungsstellen und die Bedarfsstellen bei
-der Planung und Konzeption sowie bei der administrativen und formellen
-Abwicklung öffentlicher Ausschreibungen.
+27
+28
+29
 
-c.
+10
 
-Es konzipiert die Aus- und Weiterbildung in den Bereichen des öffentlichen
-Beschaffungs- und des Vertragswesens und bietet entsprechende Aus- und
-Weiterbildungsveranstaltungen an. Diese Veranstaltungen können für Teilnehmende aus kantonalen und kommunalen Beschaffungsstellen geöffnet
 Fassung gemäss Ziff. I der V vom 28. Jan. 2015, in Kraft seit 1. März 2015
 (AS 2015 549).
 Fassung gemäss Ziff. I der V vom 28. Jan. 2015, in Kraft seit 1. März 2015
 (AS 2015 549).
+Fassung gemäss Ziff. I der V vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 4873).
 
 Organisation des öffentlichen Beschaffungswesens
 der Bundesverwaltung. V
 
 172.056.15
 
+c.
+
+Es konzipiert die Aus- und Weiterbildung in den Bereichen des öffentlichen
+Beschaffungs- und des Vertragswesens und bietet entsprechende Aus- und
+Weiterbildungsveranstaltungen an. Diese Veranstaltungen können für Teilnehmende aus kantonalen und kommunalen Beschaffungsstellen geöffnet
 werden. Zur Festlegung kostendeckender Preise erlässt das BBL die dafür
 notwendigen Tarife.
+
 d.
 
 Es stellt Hilfsmittel wie Handbücher und Checklisten sowie Musterverträge
@@ -705,10 +717,7 @@ umwelt- und ressourcenschonende öffentliche Beschaffung.
 
 2 Sie hat insbesondere folgende Aufgaben:
 
-a.
-
-Sie gibt Empfehlungen für ökologische Produktkriterien ab, die für öffentliche Beschaffungen anwendbar sind.
-
+a.30 Sie gibt Empfehlungen für ökologische Produktkriterien ab, die für öffentliche Beschaffungen anwendbar sind, und informiert über neue ressourcenschonende Technologien.
 b.
 
 Sie berät die zentralen Beschaffungsstellen und die Bedarfsstellen bei der
@@ -726,12 +735,9 @@ e.
 
 Sie wirkt mit in den zuständigen Gremien für nachhaltiges Bauen.
 
-f.
-
-Sie harmonisiert so weit als möglich ihre Instrumente und ihre eingesetzten
-Standards mit denjenigen bei andern Bundesstellen, bei den Kantonen,
-Gemeinden und Privaten.
-
+f.31 Sie harmonisiert so weit als möglich ihre Instrumente und ihre eingesetzten
+Standards mit denjenigen bei andern Bundesstellen, bei den Kantonen und
+den Gemeinden. Sie führt den Dialog mit der Privatwirtschaft, um die nachhaltige Beschaffung zu fördern.
 g.
 
 Sie ist Mitglied der Fachgruppe Ressourcen- und Umweltmanagement der
@@ -740,7 +746,20 @@ Bundesverwaltung (RUMBA) und darin zuständig für Fragen betreffend
 
 3 Sie ist administrativ dem BAFU zugeordnet.
 
+30
+31
+
+Fassung gemäss Ziff. I der V vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 4873).
+Fassung gemäss Ziff. I der V vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 4873).
+
+11
+
+172.056.15
 Art. 29
+
+Bundesrat und Bundesverwaltung
 
 Fachstelle Informationstechnologien im öffentlichen
 Beschaffungswesen
@@ -755,11 +774,6 @@ fördert den Einsatz der Informationstechnologien im öffentlichen Beschaffungsw
 a.
 
 Sie berät anfragende Stellen beim Einsatz geeigneter Informationstechnologien im Prozess der öffentlichen Beschaffungen.
-11
-
-172.056.15
-
-Bundesrat und Bundesverwaltung
 
 b.
 
@@ -776,6 +790,10 @@ d.
 Sie erarbeitet in Zusammenarbeit mit der BKB und den zentralen Beschaffungsstellen die Strategie betreffend den Einsatz von Informationstechnologien im öffentlichen Beschaffungswesen und legt diese den zuständigen
 Gremien zum Beschluss vor.
 
+e.32 Sie unterstützt die Aus- und Weiterbildung des KBB zur Umsetzung der
+Strategie betreffend den Einsatz von Informationstechnologien im öffentlichen Beschaffungswesen.
+f.33 Sie hat Einsitz im Fachausschuss Aus- und Weiterbildung der BKB und
+wirkt mit beim Schulungsangebot des KBB.
 3 Sie ist administrativ dem ISB zugeordnet.
 
 Art. 30
@@ -784,7 +802,7 @@ Unterstützungsleistungen bei Fragen zu Arbeitsbedingungen
 
 1 Wird die Leistung in der Schweiz erbracht, so berät die Direktion für Arbeit des
 
-SECO die zentralen Beschaffungsstellen und die Bedarfsstellen nach Bedarf bezüglich der Vorschriften zu Arbeitsbedingungen gemäss Artikel 7 Absatz 1 der Verordnung vom 11. Dezember 19959 über das öffentliche Beschaffungswesen (VöB).
+SECO die zentralen Beschaffungsstellen und die Bedarfsstellen nach Bedarf bezüglich der Vorschriften zu Arbeitsbedingungen gemäss Artikel 7 Absatz 1 der Verordnung vom 11. Dezember 199534 über das öffentliche Beschaffungswesen (VöB).
 2 Wird die Leistung im Ausland erbracht, so berät die Direktion für Arbeit des
 
 SECO die zentralen Beschaffungsstellen und Bedarfsstellen nach Bedarf bei Fragen
@@ -794,7 +812,24 @@ zur Beachtung der Kernübereinkommen der Internationalen Arbeitsorganisation
 
 verträgliche Beschaffung im In- und Ausland fördern sowie beim Schulungsangebot
 des KBB und bei der Harmonisierung der Instrumente und Standards der Bundesstellen, der Kantone und Gemeinden mitwirken.
+32
+33
+34
+
+12
+
+Eingefügt durch Ziff. I der V vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 4873).
+Eingefügt durch Ziff. I der V vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 4873).
+SR 172.056.11
+
+Organisation des öffentlichen Beschaffungswesens
+der Bundesverwaltung. V
+
 Art. 31
+
+172.056.15
 
 Unterstützungsleistungen bei Fragen zur Gleichstellung von
 Frau und Mann
@@ -805,20 +840,7 @@ die zentralen Beschaffungsstellen und Bedarfsstellen nach Bedarf bei Fragen zur
 Lohngleichheit zwischen Frau und Mann.
 2 Das EBG informiert die interessierten Stellen über die Ergebnisse ihrer Kontroll-
 
-tätigkeit gemäss Artikel 6 Absatz 4 VöB10.
-
-9
-10
-
-12
-
-SR 172.056.11
-SR 172.056.11
-
-Organisation des öffentlichen Beschaffungswesens
-der Bundesverwaltung. V
-
-172.056.15
+tätigkeit gemäss Artikel 6 Absatz 4 VöB35.
 
 6. Kapitel:
 Weitere Zuständigkeiten und Pflichten der beteiligten Stellen
@@ -848,9 +870,7 @@ Art. 35
 
 Aufbewahrung der Unterlagen
 
-Die Beschaffungsstellen und die Bedarfsstellen bewahren alle Unterlagen im
-Zusammenhang mit Vergabeverfahren während mindestens drei Jahren ab rechtskräftigem Abschluss des Vergabeverfahrens auf, soweit nicht weitergehende
-Bestimmungen bestehen.
+Die Beschaffungsstellen und die Bedarfsstellen bewahren alle Unterlagen im Zusammenhang mit Vergabeverfahren während mindestens drei Jahren ab rechtskräftigem Abschluss des Vergabeverfahrens auf, soweit nicht weitergehende Bestimmungen bestehen.
 Art. 36
 
 Weisungen des EFD für Beschaffungen bei fehlendem Wettbewerb
@@ -858,59 +878,128 @@ Weisungen des EFD für Beschaffungen bei fehlendem Wettbewerb
 Das EFD erlässt Weisungen zum Schutz der finanziellen Interessen des Bundes bei
 Beschaffungen ausserhalb des Wettbewerbs, namentlich bei Monopolsituationen.
 
+35
+
+SR 172.056.11
+
+13
+
+172.056.15
+
+Bundesrat und Bundesverwaltung
+
 7. Kapitel: Schlussbestimmungen
 Art. 37
 
 Vollzug
 
 Die Verwaltungseinheiten der Bundesverwaltung vollziehen diese Verordnung.
+Art. 37a36
+
+Weisungen des BBL
+
+1 Das BBL kann Weisungen über die Beschaffungsprozesse, die Delegationen und
+
+das Beschaffungscontrolling erlassen.
+2 Dazu hört es vorgängig die anderen zentralen Beschaffungsstellen und bei den
+
+Weisungen zu den Beschaffungsprozessen und dem Beschaffungscontrolling die
+Departemente und die Bundeskanzlei an.
 Art. 38
 
 Aufsicht
 
 Die Departemente und die Bundeskanzlei beaufsichtigen den Vollzug des öffentlichen Beschaffungsrechts und dieser Verordnung in ihrem Zuständigkeitsbereich; sie
 arbeiten zu diesem Zweck mit den zentralen Beschaffungsstellen sowie den Koordinationsstellen zusammen.
-13
+Art. 38a37
 
-172.056.15
+Verfahren bei Differenzen
+
+1 Meinungsverschiedenheiten im Anwendungsbereich dieser Verordnung sind nach
+
+Möglichkeit in gegenseitigem Einvernehmen auszuräumen.
+2 Kommt keine einvernehmliche Lösung zustande, so entscheidet abschliessend:
+
+a.
+
+die BKB bei Differenzen über die Erteilung von unterschwelligen Delegationen oder von Projektdelegationen sowie bei der Frage, ob es sich um eine
+Beschaffung in zentraler Zuständigkeit gemäss Anhang 1 handelt;
+
+b.
+
+die GSK bei Differenzen im Beschaffungscontrolling;
+
+c.
+
+das EFD bei Differenzen über die Erteilung von Sonderdelegationen;
+
+d.
+
+das EFD nach Konsultation der BKB bei anderen Differenzen.
+
 Art. 39
-
-Bundesrat und Bundesverwaltung
 
 Aufhebung und Änderung bisherigen Rechts
 
-1 Die Verordnung vom 22. November 200611 über die Organisation des öffentlichen
+1 Die Verordnung vom 22. November 200638 über die Organisation des öffentlichen
 
 Beschaffungswesens des Bundes wird aufgehoben.
-2 …12
+2 …39
+
+36
+37
+38
+39
+
+14
+
+Eingefügt durch Ziff. I der V vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 4873).
+Eingefügt durch Ziff. I der V vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 4873).
+[AS 2006 5613, 2009 6149 Ziff. III 2, 2010 3175 Anhang 3 Ziff. 3,
+2011 6093 Anhang Ziff. 2]
+Die Änderung kann unter AS 2012 5935 konsultiert werden.
+
+Organisation des öffentlichen Beschaffungswesens
+der Bundesverwaltung. V
 
 Art. 40
+
+172.056.15
 
 Übergangsbestimmung
 
 Die Departemente und die Bundeskanzlei richten bis zum 31. Dezember 2015 ein
 effizientes Beschaffungscontrolling ein. Die Federführung obliegt dem EFD.
+Art. 40a40
+
+Übergangsbestimmung zur Änderung vom 18. November 2015
+
+1 Delegationen, die vor dem 1. Januar 2016 von den zentralen Beschaffungsstellen
+
+erteilt wurden, gelten entsprechend den Artikeln 12–14 weiter.
+2 Die Bedarfsstellen erfassen die in Anhang 3 Tabelle B Ziffern 4, 10 und 11 in
+
+Bezug auf den Vertrag genannten Angaben ab dem 1. Januar 2018.
 Art. 41
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2013 in Kraft.
 
-11
-12
+40
 
-14
+Eingefügt durch Ziff. I der V vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 4873).
 
-[AS 2006 5613, 2009 6149 Ziff. III 2, 2010 3175 Anhang 3 Ziff. 3,
-2011 6093 Anhang Ziff. 2]
-Die Änderung kann unter AS 2012 5935 konsultiert werden.
+15
 
 172.056.15
 
-Organisation des öffentlichen Beschaffungswesens
-der Bundesverwaltung. V
+Bundesrat und Bundesverwaltung
 
-Anhang
+Anhang 141
 (Art. 9)
 
 Güter und Dienstleistungen, für deren Beschaffung
@@ -919,14 +1008,6 @@ Gruppe
 armasuisse
 
 1. Nahrungsmittel und Getränke
-
-Bundesamt
-für Bauten
-und Logistik
-
-Bundesreise- Bundesamt
-zentrale
-für Strassen
 
 x
 
@@ -966,8 +1047,12 @@ Erholung
 
 x
 
-9. Publikationen, Drucksachen und
-Informationsträger inkl. Sicherheitsdokumente und Ausweisschriften
+Bundesamt
+für Bauten
+und Logistik
+
+9. Publikationen, Drucksachen, elektronische Medien und Informationsträger
+inkl. Sicherheitsdokumente und Ausweisschriften
 
 x
 
@@ -991,44 +1076,53 @@ diplomatischer Kurier
 
 x
 
-14. Informations- und Kommunikationstechnik (IKT)
+41
 
-x
-
-15
-
-172.056.15
-
-Bundesrat und Bundesverwaltung
-
-Gruppe
-armasuisse
-
-15. Informatikdienstleistungen und
-Personalverleih im Bereich IKT
-16. IKT für die Informations-,
-Führungs-, Aufklärungs- und
-Einsatzsysteme der Armee sowie
-für den Nachrichtendienst des Bundes
-
-Bundesamt
-für Bauten
-und Logistik
+16
 
 Bundesreise- Bundesamt
 zentrale
 für Strassen
 
-x
-x
+Ursprünglich: Anhang. Bereinigt gemäss Ziff. II Abs. 1 der V vom 18. Nov. 2015, in
+Kraft seit 1. Jan. 2016 (AS 2015 4873).
+
+172.056.15
+
+Organisation des öffentlichen Beschaffungswesens
+der Bundesverwaltung. V
+
+Gruppe
+armasuisse
+
+Bundesamt
+für Bauten
+und Logistik
+
+14. Informations- und Kommunikationstechnik (IKT)
 
 x
+
+15. Informatikdienstleistungen und
+Personalverleih im Bereich IKT
+
+x
+
+Bundesreise- Bundesamt
+zentrale
+für Strassen
+
+16. IKT für Waffen, Munition, Kriegs- x
+material oder, sofern sie für Verteidigungszwecke oder den Nachrichtendienst des Bundes unerlässlich sind,
+sonstige Waren, Dienstleistungen, Bauten, Forschungen oder Entwicklungen
+x
 17. Informatikdienstleistungen und
-Personalverleih im Bereich der
-militärischen Informations-, Führungs-,
-Aufklärungs- und Einsatzsysteme
-sowie für den Nachrichtendienst
-des Bundes
+Personalverleih im Bereich von Waffen, Munition, Kriegsmaterial oder,
+sofern sie für Verteidigungszwecke
+oder den Nachrichtendienst des Bundes
+unerlässlich sind, sonstigen Waren,
+Dienstleistungen, Bauten, Forschungen
+oder Entwicklungen
 18. IKT für die Bestandteile der
 Nationalstrassen
 
@@ -1056,9 +1150,419 @@ Einkauf, Organisation, Buchung und
 Vermittlung von Mietwagenleistungen
 und Limousinenservices
 
-16
-
 gemäss
 Zuständigkeitsbereich
 
 x
+
+17
+
+172.056.15
+
+Bundesrat und Bundesverwaltung
+
+Anhang 242
+(Art. 13 Abs. 2, 14 Abs. 7)
+
+Verantwortlichkeiten bei Delegationen
+Legende:
+E
+V
+D
+
+Entscheid, resp. Entscheidungsstufe
+Verantwortung
+Durchführung
+
+Aktivität
+
+Aufgabe
+
+1. Voraussetzungen
+
+Bei jeder Art von Delegation:
+– Rechtliche Konformität einer Beschaffung
+– notwendige Erfahrung und Ausbildung der
+Projektbeteiligten:
+Als Nachweis der Erfahrung gilt beispielsweise:
+Nachweis der ordnungs- und rechtskonformen
+Durchführung von mehreren WTO-Ausschreibungen in den letzten 5 Jahren durch
+mindestens eine/n Projektbeteiligte/n.
+Als Nachweis der Ausbildung gilt beispielsweise:
+Besuch des Kurses «Fundierte Grundlagen des
+öffentlichen Beschaffungswesens» des KBB
+und dessen Abschluss mit Zertifikat durch
+mindestens eine/n Projektbeteiligte/n sowie
+der für die konkrete Delegation relevanten
+Vertiefungsmodule.
+Projektdelegation:
+– Nachweis, dass keine unmittelbar ersichtliche Bündelung im beantragten Fachbereich
+mit anderen Beschaffungsprojekten möglich
+ist.
+– Wird das Bündelungspotenzial erst im
+Laufe des Projektes ersichtlich, meldet
+dies die Delegationsempfängerin umgehend der zentralen Beschaffungsstelle
+und stellt einen Antrag auf entsprechende
+Erweiterung der Delegationsvereinbarung.
+Sonderdelegation:
+– Zweckmässigkeit zentraler Beschaffung
+nicht gegeben, oder
+– nötig zur Gewährleistung der öffentlichen
+Ordnung und Sicherheit
+
+42
+
+18
+
+Zentrale Beschaffungsstelle
+
+Bedarfsstelle
+
+V
+
+Eingefügt durch Ziff. II Abs. 2 der V vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 4873).
+
+172.056.15
+
+Organisation des öffentlichen Beschaffungswesens
+der Bundesverwaltung. V
+
+Aktivität
+
+Aufgabe
+
+2. Antrag auf
+Delegation
+erstellen
+
+Die Stelle, die den Antrag stellt, begründet
+diesen. Sie weist nach, dass die Voraussetzungen gegeben sind. Die Interne Revision (sofern
+vorhanden) der betreffenden Stelle bestätigt,
+dass die Voraussetzungen gegeben sind. Die
+Amtsvorsteherin/der Amtsvorsteher der betreffenden Stelle unterzeichnet den Antrag.
+
+Zentrale Beschaffungsstelle
+
+Bedarfsstelle
+
+D; V
+
+3. Prüfung und
+Genehmigung
+des Antrags,
+Erstellung der
+Vereinbarung mit
+Modalitäten
+
+E
+Bei Sonderdelegation: BKB
+
+4. Führung des
+Verzeichnisses
+über Delegationen
+
+D
+Bei Sonderdelegation: BKB
+
+5. DurchfühDie Delegationsempfängerin kann sich dabei
+rung des Bedurch den Rechtsdienst der zentralen Beschafschaffungsfungsstelle beraten lassen. Entscheid und
+projekts gemäss Verantwortung liegen bei der Delegationsempdefiniertem
+fängerin.
+Prozess sowie
+Sicherstellung
+der Rechtmässigkeit der
+Beschaffung
+
+V, E, D
+
+6. Laufende
+Meldepflicht bei
+Änderungen
+
+V
+
+7. Vertragserstellung und
+Abschluss des
+Vertrags
+
+V, E, D
+
+8. Abwicklung
+des Vertragsverhältnisses und
+allfällige Regelung über Abrufkompetenzen
+
+V, E, D
+
+9. Nachfolgebeschaffung bei
+gleichem Bedarf
+
+V, E, D
+
+10. Periodische Die Delegationsempfängerin erstellt zuhanden
+Rapportierung der zuständigen Stelle periodisch einen Rapport
+über die Einhaltung der Delegationsmodalitäten
+sowie über die durchgeführten Beschaffungen.
+
+V, D
+
+19
+
+172.056.15
+
+Aktivität
+
+Bundesrat und Bundesverwaltung
+
+Aufgabe
+
+11. Stichprobeweise Überprüfung der
+periodischen
+Rapportierung
+12. Rechtsstreit
+der Beschaffungsstelle mit
+Dritten
+
+20
+
+Zentrale Beschaffungsstelle
+
+Bedarfsstelle
+
+V, E, D
+
+Hat sich die Delegationsempfängerin vom
+Rechtsdienst der zentralen Beschaffungsstelle
+bei der Durchführung des Beschaffungsprojekts
+(Ziff. 5) beraten lassen und ist sie dessen Empfehlungen gefolgt, so kann sie sich bei einem
+allfälligen Rechtsstreit von diesem weiterhin
+beraten lassen. Entscheid und Verantwortung
+liegen bei der Delegationsempfängerin.
+
+V, D
+
+172.056.15
+
+Organisation des öffentlichen Beschaffungswesens
+der Bundesverwaltung. V
+
+Anhang 343
+(Art. 23b Abs. 1 und 6)
+
+Zuständigkeiten und Verantwortlichkeiten im
+Beschaffungscontrolling
+A. Gesamtbericht Stufe Bund
+Legende:
+V:
+M:
+I:
+
+Verantwortung
+Mitarbeit
+wird informiert
+
+Aufgabe/Tätigkeit
+
+BR
+
+Genehmigung des Berichts
+V
+Umsetzung von Massnahmen
+Erstellung des Berichts
+Vorschlagen von Massnahmen
+Empfehlung von Massnahmen
+Festhalten von Auffälligkeiten
+Konsolidierung der Daten
+Erfassung der Daten in Instrumenten
+des Beschaffungscontrollings
+
+GSK
+
+Departemente IDA BC BBL
+
+Bedarfsstellen
+
+I
+
+I
+V
+M
+
+V
+I
+
+I
+
+I
+
+I
+
+M
+
+V
+
+M
+
+M
+M
+
+V
+V
+V
+
+M
+V
+
+B. Von den Bedarfsstellen und den zentralen Beschaffungsstellen zu
+erfassende Daten:
+Zu erfassende Angabe
+
+Vergabe über
+dem WTOSchwellenwert
+
+1. Anwendungsbereich (Beschaffung: ja/nein)
+x
+2. Angewendetes Beschaffungsverfahren (mit genauer Angabe der
+x
+Rechtsgrundlagen gemäss BöB/VöB)
+3. Standardisierte Beschaffungskategorie
+x
+x
+4. Angabe ob
+– Zuständigkeit der zentralen Beschaffungsstelle gemäss Anhang 1,
+oder
+– Zuständigkeit der Bedarfsstelle (dezentral) gemäss Anhang 1, oder
+– Delegation durch zentrale Beschaffungsstelle an Bedarfsstelle
+5. Zuschlagswert / Vertragswert
+x
+6. Identifikationsnummer simap.ch
+x
+43
+
+Vertrag
+
+x
+x
+x
+x
+
+x
+
+Eingefügt durch Ziff. II Abs. 2 der V vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 4873).
+
+21
+
+172.056.15
+
+Zu erfassende Angabe
+
+Bundesrat und Bundesverwaltung
+
+Vergabe über
+dem WTOSchwellenwert
+
+7. Datum Zuschlag
+x
+8. Zuschlagsempfänger / Vertragspartner
+x
+9. Vertragsbeginn und Vertragsende
+10. Aufnahme des Preisprüfungs- und Einsichtsrechts
+11. Allgemein:
+– Bezug zur Vergabe
+– Bei Rahmenverträgen zusätzlich:
+Verknüpfung von Rahmenvertrag und Einzelverträgen
+– Bei Rahmenverträgen mit mehreren bezugsberechtigten Verwaltungseinheiten:
+Die Vergabestelle legt fest, wo der Rahmenvertrag und die Einzelverträge erfasst werden. Sie regelt die Berechtigungen für die Abrufe der Verwaltungseinheiten.
+
+22
+
+Vertrag
+
+x
+x
+x
+x
+
+Organisation des öffentlichen Beschaffungswesens
+der Bundesverwaltung. V
+
+172.056.15
+
+Anhang 444
+(Art. 4)
+
+Harmonisierte Beschaffungsprozesse
+Diese Prozesse gelten für Beschaffungen gemäss BöB/VöB.
+Offenes Verfahren
+
+Selektives Verfahren
+
+Einladungsverfahren
+
+Freihändiges Verfahren
+
+Einleitung des Vergabeverfahrens (Art. 4 Abs. 2 Bst. a)
+Bedarfsanalyse durch- Bedarfsanalyse durch- Bedarfsanalyse durch- Bedarfsanalyse durchführen
+führen
+führen
+führen
+Wahl des Beschaffungsverfahrens (Art. 4 Abs. 2 Bst. b)
+AusschreibungsAusschreibungsPflichtenheft erstellen Pflichtenheft erstellen
+unterlagen erstellen
+unterlagen erstellen
+Auftrag öffentlich
+Auftrag öffentlich
+Angebote einholen
+Angebot einholen
+ausschreiben
+ausschreiben
+Frage-AntwortEvt. Frage-Antwort- Offene Fragen klären
+Frage-AntwortRunde(n) durchführen Runde(n) durchführen Runde(n) durchführen
+Präqualifikation,
+zur Angebotsabgabe
+einladen
+Evtl. Frage-AntwortRunde(n) durchführen
+Angebote formell
+Angebote formell
+Angebote formell
+prüfen
+prüfen
+prüfen
+Angebote evaluieren Angebote evaluieren Angebote evaluieren
+Evaluationsbericht
+Evaluationsbericht
+Evaluationsbericht
+verfassen
+verfassen
+verfassen
+Zuschlagserteilung (Art. 4 Abs. 2 Bst. c)
+Zuschlag öffentlich
+Zuschlag öffentlich
+bekanntmachen
+bekanntmachen
+
+Zuschlag öffentlich
+bekanntmachen45
+
+Zuschlag öffentlich
+bekanntmachen46
+
+Vertragsabschluss (Art. 4 Abs. 2 Bst. d)
+
+44
+45
+46
+
+Eingefügt durch Ziff. II Abs. 2 der V vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 4873).
+bei Beschaffungen im Anwendungsbereich BöB
+bei Beschaffungen im Anwendungsbereich BöB
+
+23
+
+172.056.15
+
+24
+
+Bundesrat und Bundesverwaltung

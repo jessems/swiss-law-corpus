@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/695"
 title: "Ordinanza del 24 ottobre 2012 concernente l'organizzazione degli acquisti pubblici dell'Amministrazione federale (OOAPub)"
 short: "OOAPub"
 lang: "it"
-version: "2015-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/695/20150301/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-695-20150301-it-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/695/20160101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-695-20160101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza
 concernente l’organizzazione degli acquisti pubblici
 dell’Amministrazione federale
 (OOAPub)
-del 24 ottobre 2012 (Stato 1° marzo 2015)
+del 24 ottobre 2012 (Stato 1° gennaio 2016)
 
 Il Consiglio federale svizzero,
 visti gli articoli 43 capoversi 2 e 3 nonché 47 capoverso 2 della legge federale del
@@ -25,7 +25,6 @@ visto l’articolo 35 della legge federale del 16 dicembre 19942 sugli acquisti 
 ordina:
 
 Capitolo 1: Basi
-Sezione 1: Disposizioni generali
 Art. 1
 
 Oggetto e campo d’applicazione
@@ -70,10 +69,14 @@ Art. 2
 
 Consiglio federale e Amministrazione federale
 
-Scopo
+Scopo e principio della concentrazione5
 
-La presente ordinanza garantisce che gli acquisti dell’Amministrazione federale
+1 La presente ordinanza garantisce che gli acquisti dell’Amministrazione federale
+
 siano efficienti dal punto di vista economico, conformi alla legge e sostenibili.
+2 L’economicità è garantita in particolare attraverso la concentrazione degli acqui-
+
+sti.6
 Art. 3
 
 Definizioni
@@ -92,130 +95,55 @@ servizio richiedente: un’unità organizzativa che necessita di beni e prestazi
 c.
 
 catalogo dei prodotti: un elenco di beni correnti e standardizzati, stabilito
-dal servizio centrale d’acquisto;
+dal servizio centrale d’acquisto.
 
-d.
+d.7 ...
+Processi d’acquisto armonizzati
 
-controllo gestionale degli acquisti: strumento di gestione che consente di
-pilotare continuativamente i processi di conseguimento degli obiettivi nel
-settore degli acquisti; esso viene impiegato a tutti i livelli e si applica ai beni,
-alle prestazioni di servizi e alle prestazioni edili; è composto dai seguenti
-elementi:
-1. gestione dei contratti della Confederazione,
-2. statistica dei pagamenti degli acquisti,
-3. monitoraggio degli acquisti sostenibili.
+Art. 48
+1 L’acquisto
 
-Sezione 2: Principi del controllo gestionale degli acquisti
-Art. 4
-
-Obiettivi del controllo gestionale degli acquisti
-
-Il controllo gestionale degli acquisti persegue i seguenti obiettivi:
-
-2
+di beni e prestazioni di servizi è effettuato sulla base di processi
+d’acquisto armonizzati a livello federale di cui all’allegato 4.
+2 I processi comprendono almeno le seguenti tappe:
 
 a.
 
-pilotaggio dell’osservanza della conformità e della trasparenza nei processi
-di acquisto nelle unità centralizzate e decentralizzate dell’Amministrazione
-federale;
+avvio della procedura d’aggiudicazione;
 
 b.
 
-pilotaggio degli acquisti sostenibili, incentrato sugli aspetti economici, ecologici e sociali;
+scelta della procedura d’acquisto;
 
 c.
 
-centralizzazione degli acquisti; concentrazione del volume degli acquisti per
-ottenere vantaggi economici e la garanzia di processi professionali conformi
-alla legge;
+aggiudicazione;
 
 d.
 
-pilotaggio strategico degli acquisti da parte del Consiglio federale sulla scorta di rendiconti regolari sui processi di acquisto.
+stipulazione del contratto.
+
+Art. 5 a 89
+
+5
+6
+7
+8
+9
+
+2
+
+Nuovo testo giusta il n. I dell’O del 18 nov. 2015, in vigore dal 1° gen. 2016
+(RU 2015 4873).
+Introdotto dal n. I dell’O del 18 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4873).
+Abrogata dal n. I dell’O del 18 nov. 2015, con effetto dal 1° gen. 2016 (RU 2015 4873).
+Nuovo testo giusta il n. I dell’O del 18 nov. 2015, in vigore dal 1° gen. 2016
+(RU 2015 4873).
+Abrogati dal n. I dell’O del 18 nov. 2015, con effetto dal 1° gen. 2016 (RU 2015 4873).
 
 Organizzazione degli acquisti pubblici dell’Amministrazione federale. O
 
-Art. 5
-
 172.056.15
-
-Controllo gestionale degli acquisti sovraordinato
-
-1 Il Consiglio federale assume il controllo gestionale degli acquisti sovraordinato.
-2 La Conferenza dei segretari generali (CSG) elabora all’attenzione del Consiglio
-
-federale raccomandazioni sul controllo gestionale degli acquisti.
-3 A tal fine la CSG si basa sul rendiconto dell’Ufficio federale delle costruzioni e
-
-della logistica (UFCL).
-4 I servizi centrali d’acquisto inoltrano all’UFCL le necessarie valutazioni consoli-
-
-date.
-Art. 6
-
-Gestione dei contratti della Confederazione
-
-1 La gestione dei contratti della Confederazione è un sistema informatizzato che
-
-garantisce un pilotaggio efficace dei contratti in base a processi sicuri, gestiti elettronicamente e che coprono tutte le fasi della gestione dei contratti.
-2 Con questo sistema i servizi richiedenti forniscono in particolare le seguenti indicazioni:
-
-a.
-
-per ogni aggiudicazione che supera il valore soglia, le informazioni concernenti la pubblicazione sulla piattaforma internet per gli acquisti pubblici
-simap.ch (numero di identificazione, data, bando di concorso e aggiudicazione), i destinatari dell’aggiudicazione, l’oggetto dell’acquisto e la categoria di acquisto secondo la classificazione CPV5, il valore dell’acquisto e il
-tipo di procedura;
-
-b.
-
-per ogni contratto, indipendentemente dal valore della commessa, la data, il
-tipo di procedura (nel caso di una trattativa privata ai sensi della LAPub
-anche le indicazioni supplementari), il partner contrattuale, la categoria di
-acquisto secondo la classificazione CPV e il valore dell’acquisto.
-
-3 Le valutazioni consolidate devono poter essere allestite sulla base di queste indica-
-
-zioni.
-4 L’UFCL
-
-coordina l’esercizio e la manutenzione dell’applicazione informatica
-relativa alla gestione dei contratti della Confederazione nonché il suo impiego tra i
-servizi richiedenti e i fornitori di prestazioni esterni e interni.
-Art. 7
-
-Statistica dei pagamenti degli acquisti
-
-1 La statistica dei pagamenti degli acquisti si basa sul rilevamento informatico di
-
-tutti i pagamenti per forniture commerciali, prestazioni di servizi ed edili secondo la
-classificazione CPV.
-2 I servizi richiedenti sono tenuti a registrare nel sistema informatico dei pagamenti
-
-tutti i pagamenti effettuati con le indicazioni concernenti il servizio di acquisto,
-l’oggetto dell’acquisto, il destinatario del pagamento e l’importo.
-5
-
-CPV = Common Procurement Vocabulary dell’UE: Raccomandazione della Commissione del 30 lug. 1996 relativa all’utilizzazione del vocabolario comune per gli appalti
-(CPV) per la descrizione dell’oggetto dell’appalto, GU L 222 del 3.9.1996, pag. 10.
-
-3
-
-172.056.15
-
-Consiglio federale e Amministrazione federale
-
-3 Il sistema informatico dei pagamenti genera automaticamente la statistica dei paga-
-
-menti degli acquisti.
-Art. 8
-
-Monitoraggio degli acquisti sostenibili
-
-1 Il monitoraggio degli acquisti sostenibili comprende i dati specifici concernenti il
-
-resoconto sulla considerazione degli aspetti economici, ambientali e sociali nell’aggiudicazione delle commesse.
-2 I servizi richiedenti rilevano elettronicamente i dati specifici.
 
 Capitolo 2: Acquisto centralizzato di beni e prestazioni di servizi
 Sezione 1: Organizzazione
@@ -223,8 +151,8 @@ Art. 9
 
 Servizi centrali d’acquisto
 
-Fatto salvo l’articolo 10, l’elenco dei beni e delle prestazioni di servizi di cui
-all’allegato sono acquistati dai seguenti servizi centrali d’acquisto:
+Fatto salvo l’articolo 10, i beni e le prestazioni di servizi di cui all’allegato 1 sono
+acquistati da uno dei seguenti servizi centrali d’acquisto:10
 a.
 
 gruppo armasuisse;
@@ -245,17 +173,13 @@ Art. 10
 
 Altri servizi d’acquisto
 
-I beni e le prestazioni di servizi seguenti sono acquistati dai servizi qui appresso:
-
-6
-
-4
+1 I beni e le prestazioni di servizi seguenti sono acquistati dai servizi qui appresso:
 
 a.
 
 beni e prestazioni di servizi destinati all’aiuto internazionale allo sviluppo e
 alla cooperazione con i Paesi dell’Est: dai servizi responsabili del Dipartimento federale degli affari esteri (DFAE) e del Dipartimento federale
-dell’economia, della formazione e della ricerca (DEFR)6;
+dell’economia, della formazione e della ricerca (DEFR)11;
 
 b.
 
@@ -271,25 +195,40 @@ d.
 
 beni e prestazioni di servizi nell’ambito della crittologia: dal servizio responsabile del Dipartimento federale della difesa, della protezione della popolazione e dello sport (DDPS).
 
-La designazione dell’unità amministrativa è stata adattata in applicazione
-dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1),
-con effetto dal 1° gen. 2013.
+2 Per i beni e le prestazioni di servizi per i quali non sussiste l’obbligo di acquisto
 
-Organizzazione degli acquisti pubblici dell’Amministrazione federale. O
+centralizzato secondo l’articolo 9, i dipartimenti possono definire un’unità amministrativa interna agli stessi che li acquisti in modo centralizzato per l’insieme del
+dipartimento.12
+
+10
+11
+
+12
+
+Nuovo testo giusta il n. I dell’O del 18 nov. 2015, in vigore dal 1° gen. 2016
+(RU 2015 4873).
+La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv.
+3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal
+1° gen. 2013.
+Introdotto dal n. I dell’O del 18 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4873).
+
+3
 
 172.056.15
+
+Consiglio federale e Amministrazione federale
 
 Sezione 2: Compiti e competenze dei servizi centrali d’acquisto
 Art. 11
 
-Gestione strategica e operativa degli acquisti
+...13
 
 1 I servizi centrali d’acquisto sono responsabili della gestione strategica e operativa
 
 degli acquisti.
 2 Nell’ambito delle loro competenze essi adempiono in particolare i seguenti com-
 
-piti:
+piti:14
 a.
 
 acquistano, se possibile, beni correnti e standardizzati, che durante il loro
@@ -312,107 +251,111 @@ all’interno della Confederazione e concludono contratti a tale scopo;
 d.
 
 provvedono affinché le competenze e i processi siano chiari e trasparenti e
-gli acquisti siano eseguiti mediante un adeguato sistema di controllo interno.
+gli acquisti siano eseguiti mediante un adeguato sistema di controllo interno;
 
+e.15 possono redigere la documentazione del bando e i contratti per i servizi
+richiedenti.
+
+Sezione 3:16 Delega della competenza in materia di acquisti
 Art. 12
 
-Controllo gestionale degli acquisti
+Tipi di delega e potere di delega
 
-1 I servizi centrali d’acquisto adottano le misure adeguate per un efficiente controllo
+1 Esistono tre tipi di delega:
 
-gestionale degli acquisti, segnatamente:
+13
+14
+15
+16
+
+4
+
 a.
 
-l’esercizio di un sistema standardizzato di gestione dei contratti;
+delega per gli acquisti inferiori al valore soglia: per l’acquisto permanente di
+prestazioni di servizi fino al raggiungimento del valore soglia previsto per i
+bandi pubblici;
 
 b.
 
-la gestione della statistica dei pagamenti degli acquisti;
+delega legata a un progetto: per l’acquisto limitato nel tempo di beni e prestazioni di servizi che riguardano un progetto specifico;
+
+Abrogata dal n. I dell’O del 18 nov. 2015, con effetto dal 1° gen. 2016 (RU 2015 4873).
+Nuovo testo giusta il n. I dell’O del 18 nov. 2015, in vigore dal 1° gen. 2016
+(RU 2015 4873).
+Introdotta dal n. I dell’O del 18 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4873).
+Nuovo testo giusta il n. I dell’O del 18 nov. 2015, in vigore dal 1° gen. 2016
+(RU 2015 4873).
+
+Organizzazione degli acquisti pubblici dell’Amministrazione federale. O
 
 c.
 
-il monitoraggio degli acquisti sostenibili della Confederazione.
+172.056.15
 
-2 Coordinano queste misure con i servizi richiedenti.
-3 Allestiscono le valutazioni consolidate sulla base dei dati da essi rilevati e di quelli
+delega speciale: per l’acquisto permanente di beni e prestazioni di servizio a
+prescindere dai valori soglia.
 
-rilevati dai servizi richiedenti. Le inoltrano all’UFCL.
-4 Il Dipartimento federale delle finanze (DFF) può, su mandato della Conferenza
+2 Le deleghe di cui al capoverso 1 lettere a e b sono concesse dai servizi centrali
 
-degli acquisti della Confederazione (CA), emanare le disposizioni di esecuzione
-necessarie per il controllo gestionale degli acquisti.
-5 L’UFCL offre formazioni e perfezionamenti in materia di controllo gestionale
+d’acquisto, le deleghe di cui al capoverso 1 lettera c dalla Conferenza degli acquisti
+della Confederazione (CA).
+Art. 13
 
-degli acquisti.
+Presupposti
+
+1 Le deleghe sono concesse soltanto su richiesta e in casi eccezionali motivati.
+2 Il destinatario della delega deve in ogni caso disporre di approfondite competenze
+
+specifiche in materia di acquisti pubblici secondo l’allegato 2 numero 1.
+3 Per ottenere la delega legata a un progetto, oltre alla condizione di cui al capover-
+
+so 2 il destinatario deve provare di essere l’unico ad avere bisogno dei beni o delle
+prestazioni di servizi da acquistare; l’acquisto di beni o prestazioni di servizi effettuato dal destinatario della delega per altre unità amministrative (effetto della concentrazione) non è ammesso.
+4 Per ottenere la delega speciale, oltre alla condizione di cui al capoverso 2 il desti-
+
+natario della delega deve provare che la delega è necessaria ai fini della tutela
+dell’ordine e della sicurezza pubblici o che l’acquisto centralizzato non è opportuno.
+Art. 14
+
+Procedura e responsabilità
+
+1 Il
+
+servizio richiedente presenta al servizio competente una richiesta di delega
+motivata.
+
+2 Il servizio competente verifica se i
+
+presupposti sono adempiuti. Se concede la
+delega, esso stabilisce per scritto in un accordo concluso con il destinatario le modalità di esercizio della stessa.
+
+3 Il servizio competente tiene un elenco delle deleghe che ha concesso.
+4 Dal momento in cui la delega ha efficacia, il destinatario assume le responsabilità
+
+del servizio centrale d’acquisto.
+5 Il destinatario della delega garantisce l’adempimento costante dei presupposti e il
+
+rispetto costante delle modalità. Redige periodicamente un rapporto per il servizio
+competente.
+6 Sulla base dei rapporti il servizio competente deve essere in grado di verificare a
+
+campione se i presupposti per la delega sono ancora adempiuti e se le modalità sono
+rispettate. Se i presupposti non sono più adempiuti o le modalità non sono rispettate,
+esso revoca la delega.
+7 La procedura e le responsabilità sono inoltre rette dall’allegato 2.
+
+Art. 1517
+
+17
+
+Abrogato dal n. I dell’O del 18 nov. 2015, con effetto dal 1° gen. 2016 (RU 2015 4873).
 
 5
 
 172.056.15
 
 Consiglio federale e Amministrazione federale
-
-Sezione 3: Delega della competenza in materia di acquisti
-Art. 13
-
-Principi
-
-1 D’intesa con il servizio richiedente, il servizio centrale d’acquisto può delegare un
-
-acquisto a un altro servizio dell’Amministrazione federale conformemente agli articoli 14 e 15.
-2 La delega è ammessa purché il servizio a cui viene delegata la competenza in
-
-materia di acquisti (destinatario della delega) disponga delle corrispondenti competenze specifiche.
-3 Il servizio centrale d’acquisto e il destinatario della delega stabiliscono per scritto
-
-le modalità.
-4 Il destinatario della delega informa il servizio centrale d’acquisto degli acquisti
-
-effettuati.
-5 Il servizio centrale d’acquisto verifica l’osservanza delle disposizioni legali.
-6 La delega deve essere revocata qualora le condizioni richieste non siano più adem-
-
-piute o non venga rispettato il diritto in materia di acquisti pubblici.
-7 Il servizio centrale d’acquisto tiene un elenco delle deleghe concesse.
-
-Art. 14
-
-Delega limitata nel tempo
-
-1 Il servizio centrale d’acquisto può delegare per una durata limitata l’esecuzione di
-
-un acquisto al servizio richiedente o ad altri servizi dell’Amministrazione federale,
-se si tratta di un bene o una prestazione di servizi per cui non sussiste potenzialmente lo stesso bisogno in più unità amministrative (acquisto speciale).
-2 L’UFCL può delegare per una durata limitata l’acquisto di beni e prestazioni di
-servizi delle TIC nell’ambito delle sue competenze a un altro servizio centrale
-d’acquisto, su richiesta di quest’ultimo.
-3 L’UFCL può delegare per una durata limitata l’acquisto di prestazioni di servizi
-
-delle TIC nell’ambito delle sue competenze ai servizi richiedenti, purché gli acquisti
-non raggiungano il valore soglia determinante per un bando pubblico. In tal caso
-assume, in collaborazione con l’Organo direzione informatica della Confederazione
-(ODIC), il compito di un servizio di coordinamento secondo gli articoli 20 e 21.
-Art. 15
-
-Delega permanente
-
-1 I servizi centrali d’acquisto possono trasferire in modo permanente a un servizio
-
-richiedente l’acquisto di determinati beni e prestazioni di servizi di cui all’allegato,
-per i quali l’acquisto centralizzato non sia opportuno. La CA decide in merito a
-questa delega.
-2 Il servizio richiedente può chiedere alla CA di poter acquistare autonomamente un
-bene o una prestazione di servizio di cui all’allegato, se si rivela necessario ai fini
-della tutela dell’ordine e della sicurezza pubblici.
-
-6
-
-Organizzazione degli acquisti pubblici dell’Amministrazione federale. O
-
-172.056.15
-
-3 Se il servizio centrale d’acquisto o il servizio richiedente non condivide la deci-
-
-sione della CA, la Segreteria generale del DFF decide in via definitiva.
 
 Sezione 4: Compiti e competenze dei servizi richiedenti
 Art. 16
@@ -421,56 +364,28 @@ Copertura e comunicazione del fabbisogno
 
 1 Il servizio richiedente copre il suo fabbisogno di beni e prestazioni di servizi di cui
 
-all’allegato presso i servizi centrali d’acquisto, per quanto la competenza relativa
-agli acquisti non gli sia stata delegata o sia stata delegata a un altro servizio.
+all’allegato 1 acquistandoli dai servizi centrali d’acquisto, per quanto la competenza
+relativa agli acquisti non gli sia stata delegata o sia stata delegata a un altro servizio.18
 2 Prima di decidere un acquisto esamina il fabbisogno tenendo conto dei costi e dei
-benefici.
+benefici. A tal fine considera anche gli aspetti legati all’ambiente e alle risorse.19
 3 Comunica quanto prima al servizio centrale d’acquisto il suo fabbisogno. Se possi-
 
 bile, raggruppa il fabbisogno di beni o prestazioni di servizi dello stesso tipo.
-4 Sostiene il servizio centrale d’acquisto nell’allestimento dei documenti, in partico-
+4 Redige documenti, in particolare la documentazione del bando e il contratto, rispet-
 
-lare la documentazione del bando e il contratto. L’estensione di questo obbligo a
-collaborare dipende dalle conoscenze specialistiche del servizio richiedente.
+tando il processo d’acquisto armonizzato di cui all’articolo 4.20
 5 Garantisce le conoscenze tecniche sui beni e le prestazioni di servizi da acquistare.
 
-Art. 17
-
-Controllo gestionale degli acquisti
-
-1 Il servizio richiedente introduce nei corrispondenti sistemi informatici i suoi dati
-
-relativi alla gestione dei contratti della Confederazione, alla statistica dei pagamenti
-degli acquisti e al monitoraggio degli acquisti sostenibili della Confederazione
-conformemente agli articoli 6–8.
-2 È responsabile della qualità e del consolidamento dei suoi dati sugli acquisti.
-3 Coordina le sue misure con quelle dei servizi centrali d’acquisto.
-
-Art. 18
-
-Procedura in caso di divergenze
-
-1 Il servizio richiedente esamina immediatamente con il servizio centrale d’acquisto
-
-le divergenze, in particolare quelle concernenti l’esistenza di un acquisto centralizzato secondo l’articolo 9.
-2 Se il servizio centrale d’acquisto e il servizio richiedente non riescono ad accor-
-
-darsi in merito a un acquisto concreto, decide la Segreteria generale del DFF dopo
-aver consultato la CA.
+Art. 17 e 1821
 
 Capitolo 3: Acquisto decentralizzato di altre prestazioni di servizi
-Art. 19
+Art. 1922
 
 Principio
 
-I servizi richiedenti possono acquistare autonomamente prestazioni di servizi che
-non figurano nell’allegato.
-7
-
-172.056.15
+I servizi richiedenti possono acquistare autonomamente le prestazioni di servizi che
+non figurano nell’allegato 1.
 Art. 20
-
-Consiglio federale e Amministrazione federale
 
 Coordinamento degli acquisti decentralizzati
 
@@ -484,10 +399,32 @@ Servizi di coordinamento
 
 a.
 
+18
+19
+20
+21
+22
+
+6
+
 la Cancelleria federale: per le prestazioni di servizi in materia di traduzione,
 comunicazione e relazioni pubbliche;
 
+Nuovo testo giusta il n. I dell’O del 18 nov. 2015, in vigore dal 1° gen. 2016
+(RU 2015 4873).
+Nuovo testo giusta il n. I dell’O del 18 nov. 2015, in vigore dal 1° gen. 2016
+(RU 2015 4873).
+Nuovo testo giusta il n. I dell’O del 18 nov. 2015, in vigore dal 1° gen. 2016
+(RU 2015 4873).
+Abrogati dal n. I dell’O del 18 nov. 2015, con effetto dal 1° gen. 2016 (RU 2015 4873).
+Nuovo testo giusta il n. I dell’O del 18 nov. 2015, in vigore dal 1° gen. 2016
+(RU 2015 4873).
+
+Organizzazione degli acquisti pubblici dell’Amministrazione federale. O
+
 b.
+
+172.056.15
 
 l’Ufficio federale del personale: per le prestazioni di servizi nei settori della
 formazione, della consulenza alla direzione e all’organizzazione.
@@ -513,15 +450,88 @@ di contratti dei servizi di coordinamento.
 contratti tipo dei servizi centrali d’acquisto e dei servizi di coordinamento.
 Art. 23
 
-Competenze, procedimenti e controllo gestionale degli acquisti
+Competenze e procedimenti23
 
 1 I dipartimenti, la Cancelleria federale e gli uffici federali provvedono a una chiara
 
 definizione delle competenze e dei procedimenti nell’ambito dell’acquisto di prestazioni di servizi.
-2 L’articolo 17 si applica per analogia.
-3 I servizi centrali d’acquisto allestiscono le valutazioni consolidate sulla base dei
+2 Essi rispettano il processo d’acquisto armonizzato di cui all’articolo 4.24
+3 ...25
 
-dati rilevati dai servizi richiedenti. Le inoltrano all’UFCL.
+Capitolo 3a:26 Controllo gestionale degli acquisti
+Art. 23a
+
+Obiettivi del controllo gestionale degli acquisti
+
+Il controllo gestionale degli acquisti è uno strumento di informazione e di gestione
+che mette a disposizione gli strumenti e le informazioni necessarie tempestivamente
+e in forma adeguata al destinatario. Esso assicura la trasparenza degli acquisti effettuati e persegue i seguenti obiettivi:
+
+23
+24
+25
+26
+
+a.
+
+orientamento strategico e operativo degli acquisti;
+
+b.
+
+osservanza della regolarità e della legalità;
+
+c.
+
+sostenibilità dell’acquisto pubblico, incentrata sugli aspetti economici, ecologici e sociali.
+
+Nuovo testo giusta il n. I dell’O del 18 nov. 2015, in vigore dal 1° gen. 2016
+(RU 2015 4873).
+Nuovo testo giusta il n. I dell’O del 18 nov. 2015, in vigore dal 1° gen. 2016
+(RU 2015 4873).
+Abrogato dal n. I dell’O del 18 nov. 2015, con effetto dal 1° gen. 2016 (RU 2015 4873).
+Introdotto dal n. I dell’O del 18 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4873).
+
+7
+
+172.056.15
+Art. 23b
+
+Consiglio federale e Amministrazione federale
+
+Compiti e responsabilità
+
+1 I servizi di acquisto inseriscono i dati menzionati nell’allegato 3 tabella B negli
+
+strumenti del controllo gestionale degli acquisti. Garantiscono la qualità richiesta e il
+consolidamento dei dati.
+2I
+
+dipartimenti e la Cancelleria federale eseguono il controllo gestionale degli
+acquisti conformemente all’articolo 21 capoverso 3 OLOGA27.
+
+3 L’UFCL redige un rapporto a livello di Confederazione per la Conferenza dei
+
+segretari generali (CSG); vi segnala le anomalie e raccomanda misure. Nel farlo, si
+basa sui dati disponibili dei dipartimenti e della Cancelleria federale. La redazione
+del rapporto a livello di Confederazione è coordinata da un gruppo di lavoro interdipartimentale Controllo gestionale degli acquisti (GLI CGA). Il GLI CGA è diretto
+dall’UFCL.
+4 La CSG esamina il rapporto dell’UFCL e può proporre al Consiglio federale misu-
+
+re per l’insieme dell’Amministrazione federale.
+5 Il Consiglio federale assume il controllo gestionale sovraordinato degli acquisti.
+
+Prende atto del rapporto dell’UFCL e di eventuali misure proposte dalla CSG e
+incarica i dipartimenti dell’attuazione di misure.
+6 Le competenze e le responsabilità nell’ambito del controllo gestionale degli acquisti sono definite nell’allegato 3.
+7 L’UFCL
+
+è responsabile dell’esercizio e della manutenzione delle applicazioni
+informatiche necessarie per il controllo gestionale degli acquisti.
+
+8 L’UFCL
+
+offre attività di formazione e perfezionamento inerenti al controllo
+gestionale degli acquisti.
 
 Capitolo 4: Conferenza degli acquisti della Confederazione
 Art. 24
@@ -532,15 +542,14 @@ Compiti
 
 beni e acquisto di prestazioni di servizi. In questo ambito adempie segnatamente i
 seguenti compiti:
-a.
+
+27
 
 8
 
+a.
+
 adotta linee guida e strategie per gli acquisti pubblici;
-
-Organizzazione degli acquisti pubblici dell’Amministrazione federale. O
-
-172.056.15
 
 b.
 
@@ -550,6 +559,12 @@ c.
 
 promuove l’impiego di tecnologie moderne nel settore degli acquisti pubblici e al riguardo collabora con il servizio specializzato Tecnologie dell’informazione nell’ambito degli acquisti pubblici (art. 29). A questo scopo
 dirige il centro di competenza della Confederazione per Simap, che rappresenta la Confederazione nell’Associazione simap.ch;
+
+RS 172.010.1
+
+Organizzazione degli acquisti pubblici dell’Amministrazione federale. O
+
+172.056.15
 
 d.
 
@@ -595,20 +610,24 @@ Art. 25
 Organizzazione
 
 1 La CA si compone di un presidente e di altri nove membri al massimo.
-2 I membri sono scelti in particolare in seno ai servizi centrali d’acquisto, all’ODIC,
-
-all’Ufficio federale dell’ambiente (UFAM), alla Segreteria di Stato dell’economia
-(SECO) e alla Direzione dello sviluppo e della cooperazione (DSC).7
+2 I membri sono scelti in particolare in seno ai servizi centrali d’acquisto, all’Organo
+direzione informatica della Confederazione (ODIC), all’Ufficio federale dell’ambiente (UFAM), alla Segreteria di Stato dell’economia (SECO) e alla Direzione
+dello sviluppo e della cooperazione (DSC).28
 3 I membri sono eletti per quattro anni dal Consiglio federale su proposta del DFF e
 
 sono rieleggibili.
 4 La Posta Svizzera SA, le FFS SA, il settore dei PF, la segreteria della Commis-
 
 sione della concorrenza (COMCO) e il Controllo federale delle finanze (CDF)
-possono assumere lo statuto di osservatore nella CA.8
+possono assumere lo statuto di osservatore nella CA.29
+5 La CA può accogliere ospiti permanenti, in particolare rappresentanti di organizzazioni cantonali e comunali.
+6 La segreteria della CA è diretta dall’UFCL.
+7 La CA adotta un proprio regolamento interno nel quale sono disciplinati i dettagli
 
-7
-8
+riguardanti la sua organizzazione e il suo lavoro.
+
+28
+29
 
 Nuovo testo giusta il n. I dell’O del 28 gen. 2015, in vigore dal 1° mar. 2015
 (RU 2015 549).
@@ -618,15 +637,9 @@ Nuovo testo giusta il n. I dell’O del 28 gen. 2015, in vigore dal 1° mar. 201
 9
 
 172.056.15
+Art. 26
 
 Consiglio federale e Amministrazione federale
-
-5 La CA può accogliere ospiti permanenti, in particolare rappresentanti di organizzazioni cantonali e comunali.
-6 La segreteria della CA è diretta dall’UFCL.
-7 La CA adotta un proprio regolamento interno nel quale sono disciplinati i dettagli
-
-riguardanti la sua organizzazione e il suo lavoro.
-Art. 26
 
 Comitati di esperti
 
@@ -642,18 +655,14 @@ Art. 27
 
 sostiene i servizi d’acquisto e i servizi richiedenti nell’acquisto dei beni e delle
 prestazioni di servizi.
-2 Adempie segnatamente i seguenti compiti:
+2 Adempie in particolare i seguenti compiti:30
 
 a.
 
 consiglia i servizi d’acquisto e i servizi richiedenti su questioni di diritto
 degli acquisti e dei contratti;
 
-b.
-
-sostiene e consiglia i servizi d’acquisto e i servizi richiedenti nell’ambito
-della pianificazione e della strutturazione, nonché del disbrigo amministrativo e formale dei bandi pubblici;
-
+b.31 sostiene e consiglia i servizi d’acquisto e i servizi richiedenti nell’espletamento amministrativo e formale dei bandi pubblici;
 c.
 
 progetta la formazione e il perfezionamento nei settori degli acquisti e dei
@@ -672,12 +681,6 @@ presenta alla stessa per decisione;
 
 3 Il CCAP è aggregato dal profilo amministrativo all’UFCL.
 
-10
-
-Organizzazione degli acquisti pubblici dell’Amministrazione federale. O
-
-172.056.15
-
 Sezione 2: Altri servizi specializzati e prestazioni di sostegno
 Art. 28
 
@@ -686,12 +689,25 @@ Servizio Acquisti pubblici ecologici
 1 Il servizio Acquisti pubblici ecologici promuove principalmente acquisti pubblici
 
 rispettosi dell’ambiente e delle risorse.
-2 Adempie segnatamente i compiti seguenti:
 
-a.
+30
+31
 
-fornisce raccomandazioni concernenti criteri ecologici per categorie di prodotti applicabili agli acquisti pubblici;
+10
 
+Nuovo testo giusta il n. I dell’O del 18 nov. 2015, in vigore dal 1° gen. 2016
+(RU 2015 4873).
+Nuovo testo giusta il n. I dell’O del 18 nov. 2015, in vigore dal 1° gen. 2016
+(RU 2015 4873).
+
+Organizzazione degli acquisti pubblici dell’Amministrazione federale. O
+
+172.056.15
+
+2 Adempie in particolare i seguenti compiti:32
+
+a.33 fornisce raccomandazioni concernenti i criteri ecologici applicabili ai prodotti nell’ambito degli acquisti pubblici e informa sulle nuove tecnologie
+rispettose delle risorse;
 b.
 
 consiglia i servizi centrali d’acquisto e i servizi richiedenti riguardo all’integrazione di aspetti ecologici negli acquisti pubblici;
@@ -709,10 +725,10 @@ e.
 
 collabora con gli organi competenti in materia di edilizia sostenibile;
 
-f.
+f.34
 
-armonizza per quanto possibile i suoi strumenti e standard impiegati con
-quelli di altri servizi federali, dei Cantoni, dei Comuni e dei privati;
+armonizza per quanto possibile i suoi strumenti e standard con quelli di altri
+servizi federali, dei Cantoni e dei Comuni. Instaura un dialogo con l’economia privata per promuovere gli acquisti sostenibili;
 
 g.
 
@@ -728,7 +744,12 @@ degli acquisti pubblici
 1 Il servizio Tecnologie dell’informazione nell’ambito degli acquisti pubblici pro-
 
 muove l’impiego di tecnologie dell’informazione nell’ambito degli acquisti pubblici.
-2 Adempie segnatamente i compiti seguenti:
+2 Adempie in particolare i seguenti compiti:35
+
+32
+33
+34
+35
 
 a.
 
@@ -748,16 +769,30 @@ presso la Confederazione o vi collabora;
 d.
 
 elabora, in collaborazione con la CA e i servizi centrali d’acquisto, la strategia concernente l’impiego di tecnologie dell’informazione nell’ambito degli
-acquisti pubblici e presenta tale strategia alle autorità competenti per decisione.
+acquisti pubblici e presenta tale strategia alle autorità competenti per decisione;
 
-3 Esso è aggregato dal profilo amministrativo all’ODIC.
+Nuovo testo giusta il n. I dell’O del 18 nov. 2015, in vigore dal 1° gen. 2016
+(RU 2015 4873).
+Nuovo testo giusta il n. I dell’O del 18 nov. 2015, in vigore dal 1° gen. 2016
+(RU 2015 4873).
+Nuovo testo giusta il n. I dell’O del 18 nov. 2015, in vigore dal 1° gen. 2016
+(RU 2015 4873).
+Nuovo testo giusta il n. I dell’O del 18 nov. 2015, in vigore dal 1° gen. 2016
+(RU 2015 4873).
 
 11
 
 172.056.15
-Art. 30
 
 Consiglio federale e Amministrazione federale
+
+e.36 sostiene le attività di formazione e perfezionamento del CCAP volte
+all’attuazione della strategia concernente l’impiego di tecnologie dell’informazione nell’ambito degli acquisti pubblici;
+f.37 siede nel comitato di esperti della CA per la formazione e il perfezionamento
+e collabora nell’ambito delle offerte di formazione del CCAP.
+3 Esso è aggregato dal profilo amministrativo all’ODIC.
+
+Art. 30
 
 Prestazioni di sostegno nelle questioni concernenti le condizioni
 di lavoro
@@ -766,7 +801,7 @@ di lavoro
 
 della SECO fornisce consulenza ai servizi centrali d’acquisto e ai servizi richiedenti
 sulle prescrizioni concernenti le condizioni di lavoro di cui all’articolo 7 capoverso 1
-dell’ordinanza dell’11 dicembre 19959 sugli acquisti pubblici (OAPub).
+dell’ordinanza dell’11 dicembre 199538 sugli acquisti pubblici (OAPub).
 2 Se la prestazione è fornita all’estero, in caso di necessità la Direzione del lavoro
 
 della SECO fornisce consulenza ai servizi centrali d’acquisto e ai servizi richiedenti
@@ -788,7 +823,7 @@ necessità, i servizi centrali d’acquisto e i servizi richiedenti nelle questi
 2 L’UFU
 
 informa i servizi interessati sui risultati della sua attività di controllo
-secondo l’articolo 6 capoverso 4 OAPub10.
+secondo l’articolo 6 capoverso 4 OAPub39.
 
 Capitolo 6: Altri obblighi e competenze dei servizi interessati
 Art. 32
@@ -801,6 +836,22 @@ DFF è competente per decidere sulle domande di risarcimento secondo la
 LAPub. Si pronuncia previa consultazione del servizio nella cui sfera d’attività
 rientra il fatto su cui si fonda la domanda.
 
+36
+37
+38
+39
+
+12
+
+Introdotta dal n. I dell’O del 18 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4873).
+Introdotta dal n. I dell’O del 18 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4873).
+RS 172.056.11
+RS 172.056.11
+
+Organizzazione degli acquisti pubblici dell’Amministrazione federale. O
+
+172.056.15
+
 2 L’Amministrazione federale delle dogane decide nel suo settore di competenze su
 
 pretese inferiori a 10 000 franchi.
@@ -811,20 +862,7 @@ Obbligo di annuncio in caso di ostacoli alla libera concorrenza
 Se considera che la libera concorrenza sia ostacolata nel suo settore d’attività, il
 servizio d’acquisto, il servizio richiedente o il servizio di coordinamento lo annuncia
 alla segreteria della COMCO.
-
-9
-10
-
-12
-
-RS 172.056.11
-RS 172.056.11
-
-Organizzazione degli acquisti pubblici dell’Amministrazione federale. O
-
 Art. 34
-
-172.056.15
 
 Impiego dei fondi
 
@@ -850,20 +888,67 @@ Art. 37
 Esecuzione
 
 Le unità amministrative dell’Amministrazione federale sono incaricate dell’esecuzione della presente ordinanza.
+Art. 37a40
+
+Istruzioni dell’UFCL
+
+1 L’UFCL può emanare istruzioni sui processi d’acquisto, sulle deleghe e sul con-
+
+trollo gestionale degli acquisti.
+2 A tal fine consulta previamente gli altri servizi centrali d’acquisto e per le istruzio-
+
+ni sui processi d’acquisto e sul controllo gestionale degli acquisti i dipartimenti e la
+Cancelleria federale.
 Art. 38
 
 Vigilanza
 
 I dipartimenti e la Cancelleria federale vigilano sull’esecuzione della legislazione in
-materia di acquisti pubblici e della presente ordinanza nel settore di loro competenza; collaborano a tale scopo con i servizi centrali d’acquisto e i servizi di coordinamento.
+materia di acquisti pubblici e della presente ordinanza nel settore di loro compe40
+
+Introdotto dal n. I dell’O del 18 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4873).
+
+13
+
+172.056.15
+
+Consiglio federale e Amministrazione federale
+
+tenza; collaborano a tale scopo con i servizi centrali d’acquisto e i servizi di coordinamento.
+Art. 38a41
+
+Procedura in caso di divergenze
+
+1 Le divergenze relative al campo d’applicazione della presente ordinanza devono
+
+essere appianate per quanto possibile mediante intesa.
+2 Se non si giunge a una soluzione amichevole, decide in via definitiva:
+
+a.
+
+la CA in caso di differenze concernenti il conferimento di deleghe per acquisti inferiori al valore soglia o di deleghe legate a progetti oppure di differenze concernenti la questione della competenza centrale di un acquisto di cui
+all’allegato 1;
+
+b.
+
+la CSG in caso di differenze concernenti il controllo gestionale degli acquisti;
+
+c.
+
+il DFF in caso di differenze concernenti il conferimento di deleghe speciali;
+
+d.
+
+il DFF, previa consultazione della CA, in caso di altre differenze.
+
 Art. 39
 
 Abrogazione e modifica del diritto vigente
 
-1 L’ordinanza del 22 novembre 200611 concernente l’organizzazione degli acquisti
+1 L’ordinanza del 22 novembre 200642 concernente l’organizzazione degli acquisti
 
 pubblici della Confederazione è abrogata.
-2 ...12
+2 ...43
 
 Art. 40
 
@@ -872,36 +957,44 @@ Disposizione transitoria
 I Dipartimenti e la Cancelleria federale istituiscono un controllo gestionale degli
 acquisti efficiente entro il 31 dicembre 2015. I lavori necessari a tal fine sono diretti
 dal DFF.
+Art. 40a44
 
-11
-12
+Disposizione transitoria della modifica del 18 novembre 2015
 
-[RU 2006 5613, 2009 6149 n. III 2, 2010 3175 all. 3 n. 3, 2011 6093 all. n. 2]
-La mod. può essere consultata alla RU 2012 5935.
+1 Le deleghe conferite dai servizi centrali d’acquisto anteriormente al 1° gennaio
 
-13
+2016 restano valide conformemente agli articoli 12–14.
+2 Dal 1° gennaio 2018 i servizi richiedenti registrano i dati menzionati in relazione al
 
-172.056.15
+contratto nell’allegato 3 tabella B numeri 4, 10 e 11.
 Art. 41
-
-Consiglio federale e Amministrazione federale
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2013.
 
+41
+42
+43
+44
+
 14
+
+Introdotto dal n. I dell’O del 18 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4873).
+[RU 2006 5613, 2009 6149 n. III 2, 2010 3175 all. 3 n. 3, 2011 6093 all. n. 2]
+La mod. può essere consultata alla RU 2012 5935.
+Introdotto dal n. I dell’O del 18 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4873).
 
 Organizzazione degli acquisti pubblici dell’Amministrazione federale. O
 
 172.056.15
-Allegato
+Allegato 145
 (art. 9)
 
-Beni e prestazioni di servizi il cui acquisto è di competenza
-dei servizi centrali d’acquisto
+Beni e prestazioni di servizi il cui acquisto è di competenza dei
+servizi centrali d’acquisto
 Gruppo
-Armasuisse
+armasuisse
 
 1. Prodotti alimentari e bevande
 
@@ -943,9 +1036,10 @@ nell’ambito dello sport e dello svago
 
 x
 
-9. Pubblicazioni, stampati e supporti
-d’informazione compresi documenti di
-sicurezza e d’identità
+9. Pubblicazioni, stampati, media
+elettronici e supporti d’informazione
+compresi documenti di sicurezza e
+d’identità
 
 x
 
@@ -964,10 +1058,10 @@ EED
 
 x
 
-13. Servizi postali, escluso il corriere
-diplomatico
+45
 
-x
+Originario all. Aggiornato dal n. II cpv. 1 dell’O del 18 nov. 2015, in vigore dal
+1° gen. 2016 (RU 2015 4873).
 
 15
 
@@ -976,7 +1070,7 @@ x
 Consiglio federale e Amministrazione federale
 
 Gruppo
-Armasuisse
+armasuisse
 
 Ufficio
 Centrale
@@ -985,6 +1079,11 @@ costruzioni
 Confederae della
 zione
 logistica
+
+13. Servizi postali, escluso il corriere
+diplomatico
+
+x
 
 14. Tecnologie d’informazione e di
 telecomunicazione (TIC)
@@ -996,20 +1095,26 @@ personale a prestito nel settore TIC
 
 x
 
+16. TIC per le armi, le munizioni, il
+materiale bellico oppure, se sono indispensabili a fini difensivi o per il Servizio delle attività informative della Confederazione, altre merci, le prestazioni di
+servizi, le costruzioni, la ricerca o lo
+sviluppo
+
+x
+
+17. Prestazioni di servizi informatici e
+fornitura di personale a prestito nel
+settore delle armi, delle munizioni, del
+materiale bellico oppure, se sono indispensabili a fini difensivi o per il Servizio delle attività informative della Confederazione, altre merci, le prestazioni di
+servizi, le costruzioni, la ricerca o lo
+sviluppo
+
+x
+
 Ufficio
 federale delle
 strade
 
-16. TIC per i sistemi d’informazione,
-x
-condotta, esplorazione e impiego
-dell’esercito nonché per il Servizio delle
-attività informative della Confederazione
-17. Prestazioni di servizi informatici e x
-fornitura di personale a prestito nel
-settore dei sistemi militari d’informazione, condotta, esplorazione e impiego
-nonché per il Servizio delle attività
-informative della Confederazione
 18. TIC per parti costitutive delle strade
 nazionali
 
@@ -1045,3 +1150,435 @@ settore di
 competenza
 
 x
+
+Organizzazione degli acquisti pubblici dell’Amministrazione federale. O
+
+172.056.15
+
+Allegato 246
+(art. 13 cpv. 2 e 14 cpv. 7)
+
+Responsabilità in caso di deleghe
+Legenda:
+D
+R
+E
+
+Decisione o livello decisionale
+Responsabilità
+Esecuzione
+
+Attività
+
+Compito
+
+1. Presupposti
+
+Per ogni tipo di delega:
+– conformità legale di un acquisto;
+– esperienza e formazione necessarie dei
+partecipanti al progetto.
+È considerata una prova dell’esperienza ad
+esempio:
+la prova che almeno un partecipante al progetto
+ha effettuato negli ultimi 5 anni diversi bandi
+OMC secondo i criteri della regolarità e della
+legalità.
+È considerata una prova della formazione ad
+esempio:
+almeno un partecipante al progetto ha frequentato il corso «Fundierte Grundlagen des öffentlichen Beschaffungswesens» del CCAP e ottenuto il relativo certificato come pure i moduli di
+approfondimento rilevanti per la delega in
+questione.
+Delega legata a un progetto:
+– la prova che nel settore oggetto della richiesta di delega non vi è una possibilità immediata di concentrare gli acquisti integrando
+quelli di altri progetti d’acquisto;
+– se il potenziale di concentrazione emerge
+soltanto nel corso del progetto, il destinatario della delega lo comunica senza indugio
+al servizio centrale d’acquisto e presenta una
+richiesta di estensione dell’accordo di
+delega.
+Delega speciale:
+– non esiste l’opportunità dell’acquisto centralizzato; o
+– esiste la necessità di garantire l’ordine e la
+sicurezza pubblici.
+
+46
+
+Servizio centrale
+d’acquisto
+
+Servizio
+richiedente
+
+R
+
+Introdotto dal n. II cpv. 2 dell’O del 18 nov. 2015, in vigore dal 1° gen. 2016
+(RU 2015 4873).
+
+17
+
+172.056.15
+
+Attività
+
+Consiglio federale e Amministrazione federale
+
+Compito
+
+Servizio centrale
+d’acquisto
+
+2. Redazione
+Il servizio ne fa richiesta fornendo la motivaziodella richiesta di ne. Prova che i presupposti sono adempiuti.
+delega
+L’(eventuale) organo di revisione interno del
+servizio interessato conferma l’adempimento dei
+presupposti. Il capo dell’ufficio di cui fa parte il
+servizio interessato firma la richiesta.
+
+Servizio
+richiedente
+
+E; R
+
+3. Verifica e
+approvazione
+della richiesta,
+redazione
+dell’accordo con
+le modalità
+
+D
+In caso di delega
+speciale: CA
+
+4. Tenuta
+dell’elenco delle
+deleghe
+
+E
+In caso di delega
+speciale: CA
+
+5. Esecuzione
+Il destinatario della delega può richiedere la
+del progetto
+consulenza del servizio giuridico del servizio
+d’acquisto
+centrale d’acquisto. La decisione e la responsasecondo il
+bilità spettano al destinatario della delega.
+processo definito
+e garanzia della
+legalità
+dell’acquisto
+
+R, D, E
+
+6. Obbligo
+permanente di
+comunicazione
+in caso di modifiche
+
+R
+
+7. Redazione e
+stipulazione del
+contratto
+
+R, D, E
+
+8. Esecuzione
+del contratto ed
+eventuali regole
+sulla competenza
+in materia di
+attribuzione delle
+commesse
+
+R, D, E
+
+9. Acquisti
+successivi in
+caso di fabbisogno rimasto
+invariato
+
+R, D, E
+
+10. Rapporti
+periodici
+
+18
+
+Il destinatario della delega redige periodicamente per il servizio competente un rapporto sul
+rispetto delle modalità di delega e sugli acquisti
+effettuati.
+
+R, E
+
+Organizzazione degli acquisti pubblici dell’Amministrazione federale. O
+
+172.056.15
+
+Attività
+
+Servizio
+richiedente
+
+Compito
+
+11. Verifica a
+campione dei
+rapporti periodici
+12. Controversia Se per l’esecuzione di un progetto d’acquisto ha
+giuridica tra il chiesto la consulenza del servizio giuridico del
+servizio
+servizio centrale d’acquisto (n. 5) e ne ha
+d’acquisto e
+seguito le raccomandazioni, il destinatario della
+terzi
+delega può ricorrere nuovamente alla consulenza del suddetto servizio giuridico in caso di
+controversia giuridica. La decisione e la responsabilità spettano al destinatario della delega.
+
+Servizio centrale
+d’acquisto
+
+R, D, E
+
+R, E
+
+19
+
+172.056.15
+
+Consiglio federale e Amministrazione federale
+
+Allegato 347
+(art. 23b cpv. 1 e 6)
+
+Competenze e responsabilità nell’ambito del controllo gestionale
+degli acquisti
+A. Rapporto redatto a livello di Confederazione
+Legenda:
+R:
+C:
+I:
+
+responsabilità
+collaborazione
+ricevimento di informazioni
+
+Compito/attività
+
+Consiglio CSG
+federale
+
+Approvazione del rapporto
+R
+Attuazione delle misure
+Redazione del rapporto
+Proposta di misure
+Raccomandazione di misure
+Indicazione delle anomalie
+Consolidamento dei dati
+Registrazione dei dati negli strumenti del controllo gestionale degli
+acquisti
+
+I
+
+R
+I
+
+Dipartimenti
+
+GLI CGA UFCL
+
+Servizi
+richiedenti
+
+I
+R
+C
+
+I
+
+I
+
+I
+
+C
+
+R
+
+C
+
+C
+C
+
+R
+R
+R
+
+C
+R
+
+B. Dati che devono essere registrati dai servizi richiedenti e dai
+servizi centrali d’acquisto:
+Dati che devono essere registrati
+
+Aggiudicazione Contratto
+superiore al valore
+soglia OMC
+
+1. Campo d’applicazione (acquisto: sì/no)
+2. Procedura d’acquisto applicata (con l’indicazione precisa delle
+basi giuridiche secondo LAPub e OAPub)
+3. Categoria d’acquisto standardizzata
+4. Indicazione se
+– l’acquisto è di competenza del servizio centrale d’acquisto ai
+sensi dell’allegato 1 o
+– l’acquisto è di competenza del servizio richiedente (decentralizzato) ai sensi dell’allegato 1 o
+– il servizio centrale d’acquisto delega l’acquisto al servizio
+richiedente
+5. Valore di aggiudicazione / valore del contratto
+
+x
+x
+
+x
+x
+
+x
+x
+
+x
+x
+
+x
+
+x
+
+47
+
+20
+
+Introdotto dal n. II cpv. 2 dell’O del 18 nov. 2015, in vigore dal 1° gen. 2016
+(RU 2015 4873).
+
+Organizzazione degli acquisti pubblici dell’Amministrazione federale. O
+
+Dati che devono essere registrati
+
+172.056.15
+
+Aggiudicazione Contratto
+superiore al valore
+soglia OMC
+
+6. Numero d’identificazione per simap.ch
+x
+7. Data dell’aggiudicazione
+x
+8. Aggiudicatario / partner contrattuale
+x
+9. Inizio e fine del contratto
+10. Menzione del diritto di verifica del prezzo e del diritto d’esame
+11. In generale:
+– rapporto con l’aggiudicazione
+– in caso di contratti quadro anche:
+rapporto tra contratto quadro e contratti specifici
+– in caso di contratti quadro con diverse unità amministrative
+aventi diritto ad attribuire commesse:
+il servizio di aggiudicazione stabilisce dove registrare il contratto quadro e i contratti specifici. Disciplina le autorizzazioni
+per l’attribuzione delle commesse da parte delle unità amministrative.
+
+x
+x
+x
+x
+
+21
+
+172.056.15
+
+Consiglio federale e Amministrazione federale
+
+Allegato 448
+(art. 4)
+
+Processi d’acquisto armonizzati
+Questi processi si applicano agli acquisti secondo la LAPub e la OAPub.
+Procedura libera
+
+Procedura selettiva
+
+Procedura mediante invito
+
+Procedura mediante trattativa
+privata
+
+Avvio della procedura d’aggiudicazione (art. 4 cpv. 2 lett. a)
+Analisi del fabbisogno Analisi del fabbisogno Analisi del fabbisogno Analisi del fabbisogno
+Scelta della procedura d’acquisto (art. 4 cpv. 2 lett. b)
+Redazione della
+Redazione del
+Redazione del capitoRedazione della
+documentazione
+capitolato d’oneri
+lato d’oneri
+documentazione
+del bando
+del bando
+Bando di concorso
+Bando di concorso
+Ricezione delle offerte Ricezione delle offerte
+per la commessa
+per la commessa
+Chiarimento delle
+Sessione(i) di
+Sessione(i) di
+Eventualmente sesquestioni in sospeso
+domande e risposte
+domande e risposte
+sione(i) di domande
+e risposte
+Prequalifica, invito a
+presentare un’offerta
+Eventualmente sessione (i) di domande
+e risposte
+Verifica formale
+Verifica formale
+Verifica formale
+delle offerte
+delle offerte
+delle offerte
+Valutazione delle
+Valutazione delle
+Valutazione delle
+offerte
+offerte
+offerte
+Redazione del rapRedazione del rapRedazione del rapporto di valutazione
+porto di valutazione
+porto di valutazione
+Aggiudicazione (art. 4 cpv. 2 lett. c)
+Pubblicazione
+Pubblicazione
+dell’aggiudicazione
+dell’aggiudicazione
+
+Pubblicazione
+Pubblicazione
+dell’aggiudicazione49 dell’aggiudicazione50
+
+Stipulazione del contratto (art. 4 cpv. 2 lett. d)
+
+48
+49
+50
+
+22
+
+Introdotto dal n. II cpv. 2 dell’O del 18 nov. 2015, in vigore dal 1° gen. 2016
+(RU 2015 4873).
+Per gli acquisti che rientrano nel campo d’applicazione della LAPub.
+Per gli acquisti che rientrano nel campo d’applicazione della LAPub.
