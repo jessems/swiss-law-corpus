@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "842.1.13"
 title: "Verordnung über die Verbilligung der Krankenkassenprämien"
 lang: "fr"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/23908/fr"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/23909/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5390"
 format: "pdf"
 ---
@@ -133,10 +133,10 @@ Etendue de la réduction (art. 15 LALAMal)
 
 1 Les taux de la réduction des primes sont fixés comme il suit :
 
-a) 16 % de la prime moyenne régionale pour les assuré-e-s ou les familles
+a) 14 % de la prime moyenne régionale pour les assuré-e-s ou les familles
 qui ont un revenu déterminant de moins de 15 % inférieur à la limite
 légale applicable ;
-b) 33 % de la prime moyenne régionale pour les assuré-e-s ou les familles
+b) 31 % de la prime moyenne régionale pour les assuré-e-s ou les familles
 qui ont un revenu déterminant entre 15 et 29,99 % inférieur à la limite
 légale applicable ;
 c) 56 % de la prime moyenne régionale pour les assuré-e-s ou les familles
@@ -155,7 +155,7 @@ légale applicable ;
 e) ...
 2 Pour les enfants et les jeunes adultes en formation jusqu’à 25 ans, le taux
 de la réduction s’élève au minimum à 50 % de la prime moyenne régionale.
-3 Le montant de la prime moyenne pris en compte équivaut à 95 % de celui
+3 Le montant de la prime moyenne pris en compte équivaut à 93 % de celui
 qui est fixé par le Département fédéral de l’intérieur pour le calcul des
 prestations complémentaires à l’AVS et à l’AI, arrondi au franc supérieur.
 4 La réduction ne peut pas dépasser 100 % de la prime nette due par
