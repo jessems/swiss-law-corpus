@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1976/2664_2664_2664"
 title: "Ordinanza del DFI del 29 novembre 1976 sulla consegna di mezzi ausiliari da parte dell'assicurazione per l'invalidità (OMAI)"
 short: "OMAI"
 lang: "it"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/2664_2664_2664/20140101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1976-2664_2664_2664-20140101-it-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/2664_2664_2664/20160101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1976-2664_2664_2664-20160101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ da parte dell’assicurazione per l’invalidità1
 831.232.51
 
 (OMAI)2
-del 29 novembre 1976 (Stato 1° gennaio 2014)
+del 29 novembre 1976 (Stato 1° gennaio 2016)
 
 Il Dipartimento federale dell’interno (DFI),
 visti gli articoli 14 e 14bis dell’ordinanza del 17 gennaio 19613 sull’assicurazione per
@@ -349,8 +349,8 @@ Protesi definitive delle mani e delle braccia
 
 Esoprotesi definitive del seno
 dopo mastectomia o in presenza di una sindrome di Poland o di un’agenesia
-della mammella. Sussidio massimo annuo di 500 franchi per un lato e
-900 franchi per entrambi i lati.
+della mammella. Sussidio massimo annuo di 500 franchi per un lato e 900
+franchi per entrambi i lati.
 
 2
 
@@ -391,9 +391,8 @@ ott. 1992 (RU 1992 2406), dell’8 gen. 1996 (RU 1996 768), dal n. II dell’O d
 19 dic. 1996 (RU 1997 563), dai n. I delle O del DFI del 16 dic. 1999 (RU 2000 616), del
 18 dic. 2000 (RU 2000 3085), del 17 nov. 2003 (RU 2003 4069), dal n. II dell’O del DFI
 del 22 nov. 2007 (RU 2007 6039), dai n. I delle O del DFI del 24 nov. 2009 (RU 2009
-6555), del 17 mar. 2010 (RU 2010 1053), del 25 mag. 2011 (RU 2011 2665), dal n. II
-dell’O del DFI del 28 nov. 2012 (RU 2012 6849) e del 21 nov. 2013, in vigore dal 1° gen.
-2014 (RU 2013 4521).
+6555), del 17 mar. 2010 (RU 2010 1053), del 25 mag. 2011 (RU 2011 2665), dai n. II delle O del DFI del 28 nov. 2012 (RU 2012 6849), del 21 nov. 2013 (RU 2013 4521) e dal n.
+I dell’O del DFI del 18 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4983).
 
 Consegna di mezzi ausiliari da parte dell’assicurazione
 per l’invalidità. O del DFI
@@ -436,9 +435,11 @@ allorché costituiscono un complemento importante di un provvedimento
 sanitario d’integrazione.
 
 5
-5.01
 
 Mezzi ausiliari per il cranio e la testa
+
+5.01
+
 Protesi dell’occhio
 rimborso secondo la convenzione tra l’Ufficio federale delle assicurazioni
 sociali e i fornitori di protesi dell’occhio. È fatto salvo l’articolo 24 capoverso 3 OAI.
@@ -463,18 +464,18 @@ d’integrazione.
 Parrucche
 Sussidio annuo massimo: 1500 franchi.
 
+7
+
+831.232.51
+
 5.07
+
+Assicurazione per la vecchiaia, i superstiti e l’invalidità
 
 Apparecchi acustici in caso d’ipoacusia
 se, grazie a questo apparecchio, l’acutezza uditiva può essere migliorata
 considerevolmente e l’assicurato può comunicare più facilmente con
 l’ambiente circostante. L’assicurato ha diritto a un rimborso forfettario che
-7
-
-831.232.51
-
-Assicurazione per la vecchiaia, i superstiti e l’invalidità
-
 può richiedere al massimo ogni 6 anni, a meno che una modifica sostanziale
 dell’acutezza uditiva renda necessaria la sostituzione dell’apparecchio prima
 del termine. Gli apparecchi acustici devono essere consegnati da specialisti.
@@ -493,6 +494,7 @@ quali è ammesso il versamento di un forfait.
 Per l’acquisto e la riparazione degli apparecchi acustici, gli importi forfettari
 sono versati dietro presentazione dell’importo totale della fattura e dei
 relativi documenti giustificativi.
+
 5.07.1 Apparecchi acustici impiantati o ad ancoraggio osseo
 L’Ufficio federale delle assicurazioni sociali stabilisce la partecipazione
 dell’assicurazione alle componenti esterne degli apparecchi acustici impiantati o ad ancoraggio osseo e agli impianti dell’orecchio medio.
@@ -508,9 +510,6 @@ apparecchi monoauricolari, 800 per gli apparecchi biauricolari. Il forfait
 annuo per le batterie per gli apparecchi acustici ad ancoraggio osseo e per gli
 impianti dell’orecchio medio ammonta a 60 franchi per gli apparecchi
 monoauricolari e a 120 per gli apparecchi biauricolari.
-5.07.2* Regolamentazione dei casi di rigore
-L’Ufficio federale delle assicurazioni sociali definisce in quali casi possono
-essere versati forfait superiori all’importo previsto al N. 5.07 per la protesizzazione con apparecchi monoauricolari e biauricolari.
 
 8
 
@@ -519,6 +518,9 @@ per l’invalidità. O del DFI
 
 831.232.51
 
+5.07.2* Regolamentazione dei casi di rigore
+L’Ufficio federale delle assicurazioni sociali definisce in quali casi possono
+essere versati forfait superiori all’importo previsto al N. 5.07 per la protesizzazione con apparecchi monoauricolari e biauricolari.
 5.07.3 Apparecchi acustici per assicurati di età inferiore ai 18 anni
 L’importo massimo rimborsato per l’apparecchio e la successiva assistenza
 ammonta a 2830 franchi per la protesizzazione con apparecchi monoauricolari e a 4170 per la protesizzazione con apparecchi biauricolari, IVA
@@ -547,15 +549,14 @@ se costituiscono un complemento importante di provvedimenti sanitari
 d’integrazione. Il sussidio massimo per la montatura ammonta a 150 franchi.
 7.02* Lenti a contatto27
 in caso di sostituzione indispensabile di occhiali e se sono subordinate alla
-condizione di costituire un complemento importante di provvedimenti
-sanitari d’integrazione.
+condizione di costituire un complemento importante di provvedimenti sanitari d’integrazione.
 
 8
 
-…
-
 26
 27
+
+…
 
 RS 831.201.26
 RU 1996 2448
@@ -575,9 +576,8 @@ e l’ASTO.
 9.01
 
 Carrozzelle senza motore
-se, anziché una carrozzella, viene fornito un buggy per bambini,
-la partecipazione alle spese per bambini di età inferiore ai 30 mesi ammonta
-a 300 franchi. Consegna in prestito.
+se, anziché una carrozzella, viene fornito un buggy per bambini, la partecipazione alle spese per bambini di età inferiore ai 30 mesi ammonta a 300
+franchi. Consegna in prestito.
 
 9.02
 
@@ -612,10 +612,11 @@ Mezzi ausiliari per ciechi e ipovedenti gravi
 11.02 Cani da guida per ciechi
 Se è comprovato che l’assicurato sa occuparsi di un cane da guida e grazie a
 quest’ultimo può spostarsi da solo fuori di casa sua. L’assicurazione assume
-le spese secondo la convenzione tariffale con le scuole di addestramento
-di cani da guida. Il sussidio mensile per le spese per il cibo ammonta a
-80 franchi, quello per le spese veterinarie a 30 franchi. Se le spese annue
-
+le spese secondo la convenzione tariffale con le scuole di addestramento di
+cani da guida. Il sussidio mensile per le spese per il cibo ammonta a
+80 franchi, quello per le spese veterinarie a 30 franchi. Se le spese annue per
+il veterinario superano i 360 franchi, la differenza è rimborsata soltanto
+dietro presentazione dei documenti giustificativi.
 10
 
 Consegna di mezzi ausiliari da parte dell’assicurazione
@@ -623,22 +624,18 @@ per l’invalidità. O del DFI
 
 831.232.51
 
-per il veterinario superano i 360 franchi, la differenza è rimborsata soltanto
-dietro presentazione dei documenti giustificativi.
 11.03 …
 11.04 Apparecchi per la riproduzione di supporti sonori
-destinati ai ciechi e alle persone fortemente menomate alla vista per
-riprodurre testi registrati su nastro magnetico. Il sussidio massimo ammonta
-a 200 franchi. Consegna in prestito.
+destinati ai ciechi e alle persone fortemente menomate alla vista per riprodurre testi registrati su nastro magnetico. Il sussidio massimo ammonta a
+200 franchi. Consegna in prestito.
 11.05* Apparecchi per la riproduzione di supporti sonori
 destinati ai ciechi e alle persone fortemente menomate alla vista se
 l’invalidità rende necessari tali apparecchi per svolgere un’attività lucrativa
 o per compiere le mansioni consuete. Consegna in prestito.
 11.06 Sistemi di lettura e scrittura
 per ciechi o persone fortemente menomate alla vista che possono leggere
-solo con un tale sistema o cui un tale sistema facilita notevolmente il
-contatto con l’ambiente e dispongono delle capacità intellettuali necessarie
-al suo uso. Le spese di apprendimento della dattilografia sono a carico
+solo con un tale sistema o cui un tale sistema facilita notevolmente il contatto con l’ambiente e dispongono delle capacità intellettuali necessarie al suo
+uso. Le spese di apprendimento della dattilografia sono a carico
 dell’assicurato. Consegna in prestito.
 11.07 Occhiali-lente, binocoli e lenti filtranti
 se solo con questo ausilio le persone colpite da forte ambliopia riescono a
@@ -653,18 +650,12 @@ consegna in prestito.
 12.02 Deambulatori e sostegni ambulatori
 consegna in prestito.
 
-11
-
-831.232.51
-
 13
 
-Assicurazione per la vecchiaia, i superstiti e l’invalidità
-
-Mezzi ausiliari destinati alla sistemazione del posto
-di lavoro, ad eseguire le mansioni consuete o a facilitare
-la formazione scolastica e professionale;
-misure architettoniche quale ausilio per recarsi al lavoro
+Mezzi ausiliari destinati alla sistemazione del posto di lavoro, ad
+eseguire le mansioni consuete o a facilitare la formazione
+scolastica e professionale;misure architettoniche quale ausilio
+per recarsi al lavoro
 
 13.01* Strumenti di lavoro e apparecchi domestici resi necessari dall’invalidità;
 installazioni, accessori e adeguamenti indispensabili all’uso di apparecchi e
@@ -672,6 +663,13 @@ macchine.
 L’assicurato partecipa alle spese di acquisto di modelli standard di apparecchi di cui necessitano anche i non disabili. I mezzi ausiliari le cui spese di
 acquisto sono inferiori a 400 franchi sono a carico dell’assicurato. Il contributo annuo dell’assicurazione all’acquisto di batterie per gli impianti FM
 ammonta a 40 franchi.
+
+11
+
+831.232.51
+
+Assicurazione per la vecchiaia, i superstiti e l’invalidità
+
 13.02* Sedili, letti e sostegni per la posizione eretta adattati individualmente alla
 menomazione
 se sono consegnati apparecchi di cui necessitano anche i non disabili,
@@ -681,13 +679,10 @@ d’acquisto sono inferiori a 400 franchi sono a carico dell’assicurato.
 se sono consegnati apparecchi di cui necessitano anche i non disabili,
 l’assicurato deve partecipare alle spese. I mezzi ausiliari le cui spese
 d’acquisto sono inferiori a 400 franchi sono a carico dell’assicurato.
-13.04* Modifiche architettoniche, rese necessarie dall’invalidità, al posto di
-lavoro e per permettere all’assicurato/a di occuparsi delle sue mansioni
-consuete
-(enumerazione soppressa)
-13.05* Piattaforme elevatrici ed elevatori per scale, rimozione o modifica di
-elementi architettonici all’interno dell’abitazione e attorno ad essa sul
-luogo di lavoro o di formazione scolastica o professionale
+13.04* Modifiche architettoniche, rese necessarie dall’invalidità, al posto di lavoro
+e per permettere all’assicurato/a di occuparsi delle sue mansioni consuete
+13.05* Piattaforme elevatrici ed elevatori per scale, rimozione o modifica di elementi architettonici all’interno dell’abitazione e attorno ad essa sul luogo di
+lavoro o di formazione scolastica o professionale
 se consentono all’assicurato di compiere il tragitto per recarsi sul luogo di
 lavoro o di formazione scolastica o professionale oppure di svolgere le
 mansioni consuete. Consegna in prestito.
@@ -700,24 +695,15 @@ Mezzi ausiliari per ampliare la propria autonomia
 installazioni sanitarie esistenti
 se gli assicurati non sono altrimenti in grado di attendere da soli all’igiene
 del corpo. Consegna in prestito.
-
-12
-
-Consegna di mezzi ausiliari da parte dell’assicurazione
-per l’invalidità. O del DFI
-
-831.232.51
-
 14.02 Elevatori per malati
 per l’uso a domicilio. Consegna in prestito.
-14.03 Letti azionati elettricamente (con staffa ma senza materasso e altri
-accessori)
+14.03 Letti azionati elettricamente (con staffa ma senza materasso e altri accessori)
 per l’uso nell’ambito privato degli assicurati che devono ricorrere a questo
 mezzo per coricarsi e per alzarsi. Consegna in prestito. Non hanno diritto a
 questa prestazione gli assicurati durevolmente degenti.
-Vengono rimborsate le spese d’acquisto di un letto fino a un importo di
-2500 franchi. Il sussidio alle spese di fornitura del letto azionato
-elettricamente è di 250 franchi.
+Vengono rimborsate le spese d’acquisto di un letto fino a un importo di 2500
+franchi. Il sussidio alle spese di fornitura del letto azionato elettricamente è
+di 250 franchi.
 14.04 Modifiche architettoniche nell’appartamento dell’assicurato rese necessarie
 dall’invalidità
 adeguamento della sala da bagno, della doccia e del WC, spostamento o
@@ -725,8 +711,15 @@ soppressione di pareti divisorie, ampliamento o cambiamento di porte,
 installazione di sbarre d’appoggio, di corrimano e di maniglie supplementari,
 soppressione di soglie o costruzione di rampe di soglie, installazione di
 impianti segnaletici per sordi e persone affette da ipoacusia grave e per
-sordomuti. Il sussidio massimo per gli impianti segnaletici ammonta a
-1300 franchi.
+12
+
+Consegna di mezzi ausiliari da parte dell’assicurazione
+per l’invalidità. O del DFI
+
+831.232.51
+
+sordomuti. Il sussidio massimo per gli impianti segnaletici ammonta a 1300
+franchi.
 14.05 Montascale e rampe
 per gli assicurati che senza questi apparecchi non possono lasciare la loro
 abitazione.
@@ -735,39 +728,53 @@ sussidio massimo ammonta a 8000 franchi. In questo caso le spese di riparazione 
 14.06 Cani d’accompagnamento per disabili motori
 se è comprovato che l’assicurato sa occuparsi di un cane d’accompagnamento e grazie a quest’ultimo può vivere a casa sua in modo più autonomo.
 Vi hanno diritto soltanto gli adulti disabili motori che ricevono un assegno
-per grandi invalidi di grado medio o elevato. Al momento della consegna
-del cane d’accompagnamento l’assicurazione versa un sussidio forfetario
-di 15 500 franchi, suddiviso nel modo seguente: 12 500 franchi per
-l’acquisto del cane d’accompagnamento e 3000 franchi per le spese
-per il cibo e il veterinario. La prestazione dell’assicurazione può essere
-richiesta al massimo ogni otto anni, ma una sola volta per lo stesso cane.
-
-13
-
-831.232.51
+per grandi invalidi di grado medio o elevato. Al momento della consegna del
+cane d’accompagnamento l’assicurazione versa un sussidio forfetario di
+15 500 franchi, suddiviso nel modo seguente: 12 500 franchi per l’acquisto
+del cane d’accompagnamento e 3000 franchi per le spese per il cibo e il
+veterinario. La prestazione dell’assicurazione può essere richiesta al
+massimo ogni otto anni, ma una sola volta per lo stesso cane.
 
 15
-
-Assicurazione per la vecchiaia, i superstiti e l’invalidità
 
 Mezzi ausiliari per stabilire contatti con l’ambiente
 
 15.01 ...
 15.02 Apparecchi di comunicazione elettrici ed elettronici
-per assicurati affetti da gravi difficoltà nel parlare o nello scrivere che
-dipendono da un tale apparecchio per mantenere i contatti quotidiani con il
+per assicurati affetti da gravi difficoltà nel parlare o nello scrivere che dipendono da un tale apparecchio per mantenere i contatti quotidiani con il
 loro ambiente e dispongono delle capacità intellettuali e motorie necessarie
 al suo uso. Consegna in prestito.
+Il contributo massimo per le prestazioni necessarie alla consegna (accertamento, installazione e preparazione all’uso) ammonta a 140 franchi all’ora
+(IVA esclusa). Esso include le attività amministrative e di back office del
+fornitore di prestazioni; queste non possono essere fatturate separatamente.
+Per il mezzo ausiliario viene rimborsato il prezzo d’acquisto. Per ciascuna
+consegna di mezzi ausiliari viene inoltre rimborsato un forfait di trattamento
+di 190 franchi (IVA esclusa). Per le trasferte del fornitore di prestazioni sono
+rimborsati al massimo 70 centesimi al km (IVA esclusa).
 15.03 ...
 15.04 Volta pagine
 se l’assicurato, affetto da paralisi, non può leggere libri o giornali da solo e
 necessita di un tale apparecchio. Consegna in prestito.
+
+13
+
+831.232.51
+
+Assicurazione per la vecchiaia, i superstiti e l’invalidità
+
 15.05 Apparecchi per ampliare i contatti con l’ambiente
 se l’assicurato, affetto da grave paralisi, non essendo ricoverato né in un
 ospedale né in un istituto specializzato per malati cronici, può stabilire
 contatti con l’ambiente solo grazie a un tale dispositivo o se questo gli
 permette di spostarsi in modo autonomo nell’abitazione con la carrozzella
 con motore elettrico. Consegna in prestito.
+Il contributo massimo per le prestazioni necessarie alla consegna (accertamento, installazione e preparazione all’uso) ammonta a 140 franchi all’ora
+(IVA esclusa). Esso include le attività amministrative e di back office del
+fornitore di prestazioni; queste non possono essere fatturate separatamente.
+Per il mezzo ausiliario viene rimborsato il prezzo d’acquisto. Per ciascuna
+consegna di mezzi ausiliari viene inoltre rimborsato un forfait di trattamento
+di 190 franchi (IVA esclusa). Per le trasferte del fornitore di prestazioni sono
+rimborsati al massimo 70 centesimi al km (IVA esclusa).
 15.06 Videotelefono SIP
 se una persona sorda o gravemente audiolesa che comunica nella lingua dei
 segni non può altrimenti stabilire i necessari contatti con l’ambiente, o non si
@@ -779,8 +786,8 @@ se l’assicurato non può indossare vestiti confezionati in serie perché affet
 da turbe della crescita o da deformazioni dello scheletro.
 15.08 Caschi di protezione per epilettici ed emofiliaci
 15.09 Protezioni per i gomiti e per le ginocchia per emofiliaci
-15.10 Seggiolini speciali (reha) da bambino per l’auto per bambini
-che non possono sostenere la testa e il busto
+15.10 Seggiolini speciali (reha) da bambino per l’auto per bambini che non
+possono sostenere la testa e il busto
 la partecipazione alle spese per bambini fino a 12 anni compiuti e di altezza
 inferiore a 150 cm ammonta a 200 franchi.
 
