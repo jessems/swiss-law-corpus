@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "251.1"
 title: "Loi d'introduction du code de procédure civile"
 lang: "fr"
-version: "2015-04-01"
-source: "https://www.lexfind.ch/tolv/60155/fr"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/60157/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11383"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ d'introduction du code de procédure civile (LI-CPC)
 
 Etat au
 er
-1 avril 2015
+1 janvier 2016
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu le code de procédure civile (CPC), du 19 décembre 20081);
@@ -339,13 +339,13 @@ support technique approprié.
 
 Le contenu du procès-verbal est adapté en conséquence.
 
+4
+
+251.1
 CHAPITRE 9
 Représentantes et représentants siégeant à la Chambre de
 conciliation (art. 200 CPC)
 Section première: Généralités
-4
-
-251.1
 Conditions de
 nomination
 
@@ -393,14 +393,14 @@ Section 2: Dispositions propres aux représentantes et aux représentants
 des employeurs et des employés en matière de droit du travail
 Nomination
 
-Art. 31 1Au début de chaque période de fonction des autorités judiciaires, le
-Conseil d'Etat nomme 15 représentants des employeurs et 15 représentants
-des employés, sur proposition des organisations représentatives des
+Art. 314) 1Au début de chaque période de fonction des autorités judiciaires, le
+Conseil d'Etat nomme les représentantes et les représentants des employés et
+des employeurs, sur proposition des organisations représentatives des
 employeurs et des employés.
 2
 
-Il tient compte d'une représentation équitable des différents secteurs de
-l'économie.
+Il en détermine le nombre et tient compte d'une représentation équitable des
+différents secteurs de l'économie.
 Perte de la qualité
 d'employeur ou
 d'employé
@@ -408,12 +408,21 @@ d'employé
 Art. 32 Les représentantes et les représentants
 employeurs ou employés sont réputés démissionnaires.
 
+4)
+
 qui
 
 cessent
 
 d'être
 
+er
+
+Teneur selon L du 26 janvier 2016 (FO 2016 N° 6) avec effet au 1 janvier 2016
+
+5
+
+251.1
 Section 3: Dispositions propres aux représentantes et aux représentants
 des bailleurs et des locataires
 Nomination
@@ -422,10 +431,6 @@ Art. 33 1Au début de chaque période de fonction des autorités judiciaires, le
 Conseil d'Etat nomme les représentantes et les représentants des bailleurs et
 des locataires, sur proposition des associations ou des groupements
 professionnels intéressés.
-
-5
-
-251.1
 2
 
 Il en détermine le nombre et tient compte d'une représentation équitable des
@@ -479,11 +484,14 @@ Le commandant de la police neuchâteloise informe le Conseil d'Etat des
 réquisitions reçues.
 2. Modalités
 
+6
+
 Art. 37 Les modalités de l'exécution sont arrêtées, sous l'autorité du tribunal,
 par la personne chargée de l'exécution, en collaboration avec la police
 neuchâteloise et, le cas échéant, les services cantonaux concernés ainsi que
 l'autorité communale compétente.
 
+251.1
 CHAPITRE 11
 Disposition finale
 Abrogation du droit Art. 38
@@ -491,44 +499,38 @@ en vigueur
 
 Les actes législatifs suivants sont abrogés:
 
-a) code de procédure civile neuchâtelois (CPCN), du 30 septembre 19914);
+a) code de procédure civile neuchâtelois (CPCN), du 30 septembre 19915);
 b) loi d'introduction de la loi fédérale sur la fusion, la scission, la transformation
-et le transfert de patrimoine (LILFus), du 28 mars 20065);
-
-4)
-5)
-
-6
-
-RLN XVI 72
-FO 2006 N° 26
-
-251.1
-c) loi sur l'arbitrage (LIA), du 5 octobre19706);
+et le transfert de patrimoine (LILFus), du 28 mars 20066);
+c) loi sur l'arbitrage (LIA), du 5 octobre19707);
 d) décret au sujet de l'adhésion au concordat supprimant l'obligation de fournir
 caution pour les frais de procès, du 19 novembre 1903;
 e) décret portant adhésion au concordat sur l'entraide judiciaire en matière
-civile, du 8 décembre 19757);
+civile, du 8 décembre 19758);
 f) loi portant adhésion au concordat intercantonal sur l'exécution des
-jugements civils, du 20 octobre 19808);
+jugements civils, du 20 octobre 19809);
 g) décret portant adhésion au concordat intercantonal sur l'entraide judiciaire
-pour l'exécution des prétentions de droit public, du 13 octobre 19759).
+pour l'exécution des prétentions de droit public, du 13 octobre 197510).
 
-Entrée en vigueur: 1er janvier 201110).
+Entrée en vigueur: 1er janvier 201111).
 Loi promulguée par le Conseil d'Etat le 21 mai 2010.
 
-6)
+5)
 
+RLN XVI 72
+FO 2006 N° 26
+7)
 RLN IV 398
-RLN VI 303
 8)
-RLN VII 831
+RLN VI 303
 9)
-RLN VI 267
+RLN VII 831
 10)
+RLN VI 267
+11)
 Chiffre III de la L portant adoption d'une nouvelle organisation judiciaire neuchâteloise et
 adaptation (première partie) de la législation cantonale à la réforme de la justice fédérale, du
 27 janvier 2010 (FO 2010 N° 5).
-7)
+6)
 
 7
