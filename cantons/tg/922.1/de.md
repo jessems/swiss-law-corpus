@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "922.1"
 title: "Gesetz über die Jagd und den Schutz wildlebender Säugetiere und Vögel"
 lang: "de"
-version: "1993-01-01"
-source: "https://www.lexfind.ch/tolv/91027/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/91030/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18334"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Gesetz über die Jagd und den Schutz wildlebender
 Säugetiere und Vögel
-vom 13. Mai 1992 (Stand 1. Januar 1993)
+vom 13. Mai 1992 (Stand 1. Januar 2016)
 
 1. Allgemeine Bestimmungen
 § 1
@@ -58,8 +58,8 @@ Höchstzahl der Pächter auf Antrag der Schätzungskommission durch das Departem
 2 Bei der Schätzung der Reviere sind insbesondere die Reviergrösse, der Anteil und
 die Gliederung des Waldes, die Standortbedingungen für das Wild, die Nutzungsmöglichkeiten für die Jagd, der Verlauf der Reviergrenze, die Besiedlung, die Verkehrsverhältnisse, die Lärmeinwirkungen und weitere Störfaktoren sowie die Kosten
 der Massnahmen zur Verhütung von Wildschäden zu berücksichtigen.
-3 Bei der Festlegung der Pächterzahlen sind insbesondere die Reviergrösse, der Anteil und die Gliederung des Waldes sowie die Nutzungsmöglichkeiten für die Jagd
-zu berücksichtigen.
+3 Bei der Festlegung der Pächterzahlen sind insbesondere die Reviergrösse, der Anteil und die Gliederung des Waldes sowie die Nutzungsmöglichkeiten für die Jagd zu
+berücksichtigen.
 
 3. Verpachtung der Reviere
 § 7
@@ -96,20 +96,21 @@ sind nicht gestattet.
 § 10
 Voraussetzungen für Pächter, Beteiligung
 1 Um ein Jagdrevier kann sich nur bewerben, wer jagdberechtigt ist.
-2 Niemand darf an mehr als zwei thurgauischen Jagdrevieren beteiligt sein. Als Be teiligung gilt die Tätigkeit als Pächter oder Jagdaufseher.
+2 Niemand darf an mehr als zwei thurgauischen Jagdrevieren beteiligt sein. Als Beteiligung gilt die Tätigkeit als Pächter oder Jagdaufseher.
 § 11
 Vergabe
-1 Bewirbt sich für ein Revier nur eine Jagdgesellschaft, wird dieses durch die Gemeinde nach dem Wert gemäss § 6 verpachtet.
-2 Bewerben sich mehrere Jagdgesellschaften um das gleiche Revier, hat in erster Linie die Gesellschaft mit der grössten Zahl von Kantonseinwohnern Anspruch auf
-den Zuschlag, sodann jene mit der grösseren Zahl von Pächtern und schliesslich diejenige mit der grösseren Zahl bisheriger Pächter. Einem Kantonseinwohner ist
-gleichgestellt, wer während mindestens drei Pachtperioden als Pächter eines thurgauischen Reviers eingetragen war. Als bisherig gilt, wer in den letzten zwei Jahren
-der ablaufenden Pachtdauer als Pächter eingetragen war.
-3 Ist nach der Regelung gemäss Absatz 2 eine Vergabe nicht möglich, entscheidet
-die Gemeinde, ob die Vergabe nach Ermessen oder durch Los erfolgt.
+1 Bewirbt sich für ein Revier nur eine Jagdgesellschaft, wird dieses durch die
+Gemeinde nach dem Wert gemäss § 6 verpachtet.
+2 Bewerben sich mehrere Jagdgesellschaften um das gleiche Revier, hat in erster Linie die Gesellschaft mit der grössten Zahl von Kantonseinwohnern Anspruch auf den
+Zuschlag, sodann jene mit der grösseren Zahl von Pächtern und schliesslich diejeni ge mit der grösseren Zahl bisheriger Pächter. Einem Kantonseinwohner ist gleichgestellt, wer während mindestens drei Pachtperioden als Pächter eines thurgauischen
+Reviers eingetragen war. Als bisherig gilt, wer in den letzten zwei Jahren der ablau fenden Pachtdauer als Pächter eingetragen war.
+3 Ist nach der Regelung gemäss Absatz 2 eine Vergabe nicht möglich, entscheidet die
+Gemeinde, ob die Vergabe nach Ermessen oder durch Los erfolgt.
 § 12
 Pachtzins
 1 Der Pachtzins ist jährlich im voraus an die Gemeinde zu entrichten.
-2 Zwei Drittel des Pachtzinses stehen der Gemeinde und ein Drittel dem Kanton zu.
+2 Ein Drittel des Pachtzinses steht der Gemeinde und zwei Drittel stehen dem Kanton
+zu. *
 § 13
 Erlöschen der Pacht
 1 Die Pacht eines Jagdreviers erlischt:
@@ -130,7 +131,7 @@ Gesetz Jagd und Schutz wildlebender Säugetiere und Vögel (JG)
 
 wenn ein ordnungsgemässer Jagdbetrieb oder die erforderliche Hege nicht
 gewährleistet sind.
-2 In den Fällen gemäss Ziffern 2, 3 und 4 ist die Jagdgesellschaft vorgängig zu mahnen.
+2 In den Fällen gemäss Ziffern 2, 3 und 4 ist die Jagdgesellschaft vorgängig zu mah nen.
 
 4. Jagd
 § 14
@@ -201,7 +202,8 @@ Jagdverbot an Ruhetagen und während der Nacht
 2 Das Verfolgen oder Erlegen kranker oder verletzter Tiere ist jederzeit zulässig.
 § 21
 Weitere Einschränkungen
-1 Die Jagd ist ohne Schädigung des Grundeigentums und ohne Belästigung der Besitzer auszuüben.
+1 Die Jagd ist ohne Schädigung des Grundeigentums und ohne Belästigung der
+Besitzer auszuüben.
 2 Ohne Bewilligung des Besitzers ist die Jagd untersagt:
 1.
 in Wohn- und Wirtschaftsgebäuden und deren nächster Umgebung;
@@ -251,12 +253,14 @@ ausscheiden.
 § 26
 Weitere Schutzbestimmungen
 1 Der Regierungsrat kann nach Anhören der Gemeinden Vorschriften über den ausreichenden Schutz wildlebender Säugetiere und Vögel vor übermässiger Störung erlassen. Er kann Ruhezonen ausscheiden und andere Massnahmen anordnen.
-2 Werden Hunde bei der Verfolgung von Wild oder verwilderte Katzen im Wald an getroffen, können sie durch Organe der Jagdpolizei oder durch Revierpächter abgeschossen werden.
+2 Werden Hunde bei der Verfolgung von Wild oder verwilderte Katzen im Wald
+angetroffen, können sie durch Organe der Jagdpolizei oder durch Revierpächter abgeschossen werden.
 § 27
 Information, Ausbildung
 1 Der Regierungsrat kann Massnahmen treffen, durch welche die Bevölkerung über
 die Lebensweise der wildlebenden Tiere, deren Bedürfnisse und deren Schutz orientiert wird.
-2 Er regelt die Weiterbildung der Jäger sowie die Aus- und Weiterbildung der Organe der Jagdpolizei.
+2 Er regelt die Weiterbildung der Jäger sowie die Aus- und Weiterbildung der Organe
+der Jagdpolizei.
 
 6
 
@@ -284,9 +288,8 @@ verbieten.
 Selbsthilfemassnahmen
 1 Grundbesitzer dürfen Füchse oder Marder, die sie bedrohen oder schädigen, in Gebäuden, Räumen und in deren allernächster Umgebung erlegen, soweit nicht die öffentliche Ordnung oder die Sicherheit von Personen oder Sachen gefährdet werden.
 2 Stare, Wacholderdrosseln und Amseln, welche zur Zeit der Frucht- und Beerenreife
-in die Weinberge und Obstanlagen einfallen, sowie Sperlinge, Ringeltauben, Türkentauben, verwilderte Haustauben, Rabenkrähen oder Nebelkrähen, welche das
-Saatgut oder Getreide schädigen, dürfen von den Grundbesitzern an Ort und Stelle
-abgeschossen werden.
+in die Weinberge und Obstanlagen einfallen, sowie Sperlinge, Ringeltauben, Türkentauben, verwilderte Haustauben, Rabenkrähen oder Nebelkrähen, welche das Saatgut
+oder Getreide schädigen, dürfen von den Grundbesitzern an Ort und Stelle abgeschossen werden.
 3 Die Grundbesitzer sind befugt, Jagdberechtigte mit der Ausübung des Selbsthilferechtes zu beauftragen.
 4 Der Abschuss darf nur mit den für die Jagd zulässigen Waffen erfolgen.
 5 Das erlegte Wild gehört im Revier dem Pächter, ausserhalb der Reviergrenzen der
@@ -394,3 +397,35 @@ Aufhebung bisherigen Rechtes, ABl. 1992, Seite 923.
 auf den 1. Januar 1993.
 
 9
+
+922.1
+
+Gesetz Jagd und Schutz wildlebender Säugetiere und Vögel (JG)
+
+Änderungstabelle - Nach Paragraph
+Element
+Erlass
+
+Beschluss
+13.05.1992
+
+Inkrafttreten
+01.01.1993
+
+Änderung
+Erstfassung
+
+§ 12 Abs. 2
+
+22.04.2015
+
+01.01.2016
+
+geändert
+
+10
+
+Amtsblatt
+ABl. 20/1992;
+ABl. 38/1992
+18/2015
