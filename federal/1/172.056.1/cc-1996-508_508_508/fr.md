@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/508_508_508"
 title: "Loi fédérale du 16 décembre 1994 sur les marchés publics (LMP)"
 short: "LMP"
 lang: "fr"
-version: "2015-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/508_508_508/20150401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-508_508_508-20150401-fr-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/508_508_508/20160101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-508_508_508-20160101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les marchés publics
 172.056.1
 
 (LMP)
-du 16 décembre 1994 (Etat le 1er avril 2015)
+du 16 décembre 1994 (Etat le 1er janvier 2016)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu l’art. 173, al. 2, de la Constitution1,
@@ -100,7 +100,6 @@ g.9 l’Institut fédéral de métrologie.
 
 rant en Suisse dans les secteurs de l’eau, de l’énergie, des transports et des télécommunications qui, ce faisant, tombent également sous le coup de cette loi selon le
 GPA et d’autres accords internationaux.
-
 3 Il peut déclarer applicable la présente loi ou certaines de ses dispositions à d’autres
 
 marchés publics de la Confédération. Cette application ne s’étend à des soumissionnaires étrangers que si leur pays garantit l’égalité de traitement aux soumissionnaires
@@ -264,13 +263,11 @@ Valeur du marché
 1 Un marché ne peut être subdivisé en vue d’éluder les dispositions de la présente
 
 loi.
-
 2 Si un adjudicateur adjuge plusieurs marchés de construction pour la réalisation
 
 d’un ouvrage, leur valeur totale est déterminante. Le Conseil fédéral fixe la valeur de
 chacun des marchés de construction, qui sont dans tous les cas soumis aux dispositions de la présente loi. Il détermine le pourcentage qu’ils doivent représenter dans
 l’ensemble de l’ouvrage (clause de minimis).
-
 3 Si un adjudicateur adjuge plusieurs marchés similaires de fournitures ou de ser-
 
 vices ou qu’il subdivise un marché de fournitures ou de services en plusieurs lots de
@@ -317,9 +314,9 @@ b.
 
 pour les prestations fournies en Suisse, il n’adjuge le marché qu’à un soumissionnaire observant les dispositions relatives à la protection des travail-
 
-Mis à jour selon l’art. 1 de l’O du DEFR du 2 déc. 2013 sur l’adaptation des valeurs seuils
-des marchés publics pour les années 2014 et 2015, en vigueur du 1er janv. 2014 au
-31 déc. 2015 (RO 2013 4395).
+Mis à jour selon l’art. 1 de l’O du DEFR du 23 nov. 2015 sur l’adaptation des valeurs
+seuils des marchés publics pour les années 2016 et 2017, en vigueur du 1er janv. 2016 au
+31 déc. 2017 (RO 2015 4743).
 Nouvelle expression selon le ch. I 2 de l’O du 15 juin 2012 (Réorganisation des
 départements), en vigueur depuis le 1er janv. 2013 (RO 2012 3655).
 
@@ -353,7 +350,6 @@ Critères de qualification
 1 L’adjudicateur peut exiger des soumissionnaires des preuves attestant leurs capaci-
 
 tés sur les plans financier, économique et technique. Il établit pour ce faire des critères de qualification.
-
 2 Il publie les critères de qualification et la liste des preuves nécessaires dans l’appel
 
 d’offres ou les documents y relatifs.
@@ -364,11 +360,9 @@ Système de contrôle
 1 L’adjudicateur peut créer un système de contrôle et vérifier si les soumissionnaires
 
 présentent les qualifications requises.
-
 2 Les soumissionnaires qui satisfont aux critères requis à l’art. 9 sont inscrits sur une
 
 liste.
-
 3 Le Conseil fédéral règle la procédure.
 
 Art. 11
@@ -415,7 +409,6 @@ Spécifications techniques
 1 L’adjudicateur établit les spécifications techniques nécessaires dans les documents
 
 concernant l’appel d’offres et l’adjudication ainsi que dans les contrats.
-
 2 Ce faisant, il tient compte dans la mesure du possible des normes internationales ou
 
 des normes nationales qui concrétisent des normes internationales.
@@ -481,13 +474,12 @@ Appel d’offres
 1 Chaque marché prévu, passé selon la procédure ouverte ou sélective, doit faire
 
 l’objet d’un appel d’offres séparé.
-
 2 Les adjudicateurs désignés à l’art. 2, al. 2, et les services des automobiles de la
+
 Poste Suisse, pour les marchés qu’ils passent dans le cadre de l’activité qu’ils exercent en Suisse dans le domaine du transport de personnes, peuvent rassembler dans
 une seule publication les marchés prévus durant une certaine période. Ils peuvent
 également, pour ces marchés, lancer un appel d’offres selon un des systèmes de
 contrôle prévus à l’art. 10.12
-
 Art. 19
 
 Prescriptions de forme
@@ -631,13 +623,11 @@ Marchés publics. LF
 2 Les appels d’offres et les adjudications doivent toujours faire l’objet d’une publica-
 
 tion.
-
 3 L’appel d’offres et l’adjudication seront publiés au moins dans la langue officielle
 
 du lieu où est prévue la construction lorsqu’il concernent des marchés de construction et des fournitures y afférentes ainsi que des services en relation avec des projets
 de construction, et dans deux langues officielles au moins lorsqu’ils concernent
 d’autres fournitures et services.
-
 4 Si l’appel d’offres n’est pas rédigé en français, on lui adjoindra un résumé en lan-
 
 gue française, anglaise ou espagnole.
@@ -659,7 +649,6 @@ Droit applicable
 1 La procédure est régie par les dispositions générales de la procédure administrative
 
 fédérale, à moins que la présente loi n’en dispose autrement.
-
 2 Les art. 22a, 24 à 28, 30, 30a et 31 de la loi fédérale du 20 décembre 1968 sur la
 
 procédure administrative16 ne sont pas applicables à la procédure de décision selon
@@ -671,7 +660,6 @@ Recours
 1 Les décisions de l’adjudicateur peuvent faire l’objet d’un recours auprès du Tribu-
 
 nal administratif fédéral.
-
 2 Si un recours est déposé, le tribunal en informe immédiatement l’adjudicateur.
 
 Art. 28
@@ -739,7 +727,6 @@ Décision sur recours
 1 Le Tribunal administratif fédéral statue ou renvoie l’affaire à l’adjudicateur avec
 
 des instructions impératives.
-
 2 Si le recours s’avère fondé et qu’un contrat a déjà été conclu avec le soumission-
 
 naire, le tribunal se limite à constater dans quelle mesure la décision attaquée viole
@@ -757,7 +744,6 @@ Dommages-intérêts
 1 La Confédération ou l’adjudicateur extérieur à l’administration fédérale ordinaire
 
 répondent du dommage qu’ils ont causé en prenant une décision dont la non-conformité au droit a été constatée lors de la procédure prévue à l’art. 32, al. 2, ou 33.
-
 2 La responsabilité selon l’al. 1 se limite aux dépenses nécessaires engagées par le
 
 soumissionnaire en relation avec les procédures d’adjudication et de recours.
@@ -770,7 +756,6 @@ Demande de dommages-intérêts et délais
 1 Le soumissionnaire dépose sa demande de dommages-intérêts auprès de l’adju-
 
 dicateur. Le Conseil fédéral désigne l’organe compétent pour statuer.
-
 19
 20
 21
@@ -790,7 +775,6 @@ Marchés publics. LF
 2 Un recours peut être déposé auprès du Tribunal administratif fédéral contre la
 
 décision de cet organe.22
-
 3 La demande de dommages-intérêts doit être présentée au plus tard dans les douze
 
 mois qui suivent la constatation de la non-conformité au droit lors de la procédure

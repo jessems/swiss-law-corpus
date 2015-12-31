@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/508_508_508"
 title: "Bundesgesetz vom 16. Dezember 1994 über das öffentliche Beschaffungswesen (BöB)"
 short: "BöB"
 lang: "de"
-version: "2015-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/508_508_508/20150401/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-508_508_508-20150401-de-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/508_508_508/20160101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-508_508_508-20160101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 172.056.1
 
 (BöB)
-vom 16. Dezember 1994 (Stand am 1. April 2015)
+vom 16. Dezember 1994 (Stand am 1. Januar 2016)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 173 Absatz 2 der Bundesverfassung1,
@@ -99,12 +99,14 @@ Organisationen, die in der Schweiz Tätigkeiten in den Bereichen der Wasser-, de
 Energie- und der Verkehrsversorgung sowie der Telekommunikation ausüben und
 für diese Tätigkeiten nach dem GPA und andern völkerrechtlichen Verträgen auch
 unter dieses Gesetz fallen.
-3 Er kann dieses Gesetz oder einzelne Bestimmungen auf weitere öffentliche Aufträge des Bundes anwendbar erklären. Gegenüber ausländischen Anbietern und
+
+3 Er kann dieses Gesetz oder einzelne Bestimmungen auf weitere öffentliche Auf-
+
+träge des Bundes anwendbar erklären. Gegenüber ausländischen Anbietern und
 Anbieterinnen gilt eine solche Ausdehnung des Geltungsbereiches nur, soweit
 schweizerischen Anbietern und Anbieterinnen im betreffenden Staat Gegenrecht
 gewährt wird. In jedem Fall gelten die Grundsätze nach Artikel 8. Die Anwendung
 des Rechtsmittelverfahrens (5. Abschnitt) auf solche Aufträge ist ausgeschlossen.
-
 Art. 3
 
 Ausnahmen
@@ -156,8 +158,8 @@ e.
 die Beschaffung von Waffen, Munition oder Kriegsmaterial und die Erstellung von Bauten der Kampf- und Führungsinfrastruktur von Gesamtverteidigung und Armee.
 
 2 Die Auftraggeberin braucht einen Auftrag nicht nach den Bestimmungen dieses
-Gesetzes zu vergeben, wenn:
 
+Gesetzes zu vergeben, wenn:
 a.
 
 dadurch die Sittlichkeit oder die öffentliche Ordnung und Sicherheit gefährdet sind;
@@ -246,8 +248,8 @@ Durchführung ihrer in der Schweiz ausgeübten Tätigkeit im Bereich des
 Personentransports vergeben.10
 
 2 Das Eidgenössische Departement für Wirtschaft, Bildung und Forschung (WBF)11
-
 passt die Schwellenwerte im Einvernehmen mit dem Eidgenössischen Finanzdepartement (EFD) periodisch den Vorgaben des GPA an.
+
 Art. 7
 
 Auftragswert
@@ -255,7 +257,6 @@ Auftragswert
 1 Ein Auftrag darf nicht in der Absicht aufgeteilt werden, die Anwendbarkeit dieses
 
 Gesetzes zu umgehen.
-
 2 Vergibt die Auftraggeberin für die Realisierung eines Bauwerkes mehrere Bauauf-
 
 träge, so ist deren Gesamtwert massgebend. Der Bundesrat legt den Wert der einzelnen Bauaufträge fest, die auf jeden Fall den Bestimmungen dieses Gesetzes unterstehen. Er bestimmt, welchen prozentualen Anteil sie am Gesamtbauwerk ausmachen müssen (Bagatellklausel).
@@ -290,9 +291,9 @@ a.
 4
 
 Die Auftraggeberin achtet in allen Phasen des Verfahrens auf die Gleichbehandlung der inländischen und der ausländischen Anbieter und Anbieterinnen.
-Bereinigt gemäss Art. 1 der V des WBF vom 2. Dez. 2013 über die Anpassung der
-Schwellenwerte im öffentlichen Beschaffungswesen für die Jahre 2014 und 2015, in Kraft
-vom 1. Jan. 2014 bis 31. Dez. 2015 (AS 2013 4395).
+Bereinigt gemäss Art. 1 der V des WBF vom 23. Nov. 2015 über die Anpassung der
+Schwellenwerte im öffentlichen Beschaffungswesen für die Jahre 2016 und 2017, in Kraft
+vom 1. Jan. 2016 bis 31. Dez. 2017 (AS 2015 4743).
 Ausdruck gemäss Ziff. I 2 der V vom 15. Juni 2012 (Neugliederung der Departemente), in
 Kraft seit 1. Jan. 2013 (AS 2012 3655).
 
@@ -330,7 +331,6 @@ Eignungskriterien
 
 weis ihrer finanziellen, wirtschaftlichen und technischen Leistungsfähigkeit zu
 erbringen. Sie stellt dazu Eignungskriterien auf.
-
 2 Sie gibt die Eignungskriterien und die erforderlichen Nachweise in der Ausschrei-
 
 bung oder in den Ausschreibungsunterlagen bekannt.
@@ -342,10 +342,10 @@ Prüfungssystem
 
 Auftraggeberin kann ein Prüfungssystem einrichten und die Anbieter und
 Anbieterinnen auf ihre Eignung hin prüfen.
+
 2 Erfüllen diese die nach Artikel 9 verlangten Kriterien, so werden sie in ein Ver-
 
 zeichnis aufgenommen.
-
 3 Der Bundesrat regelt das Verfahren.
 
 Art. 11
@@ -392,7 +392,6 @@ Technische Spezifikationen
 1 Die Auftraggeberin bezeichnet die erforderlichen technischen Spezifikationen in
 
 den Ausschreibungs-, den Vergabe- und den Vertragsunterlagen.
-
 2 Sie berücksichtigt dabei soweit als möglich internationale Normen oder nationale
 
 Normen, die internationale Normen umsetzen.
@@ -423,10 +422,12 @@ Selektives Verfahren
 
 1 Die Auftraggeberin schreibt den geplanten Auftrag öffentlich aus.
 2 Alle Anbieter und Anbieterinnen können einen Antrag auf Teilnahme einreichen.
-3 Die Auftraggeberin bezeichnet aufgrund der Eignung nach Artikel 9 oder Artikel 10 die Anbieter und Anbieterinnen, die ein Angebot einreichen dürfen.
-4 Sie kann die Zahl der zur Angebotsabgabe Einzuladenden beschränken, wenn sonst
-die Auftragsvergabe nicht effizient abgewickelt werden kann. Dabei muss ein wirksamer Wettbewerb gewährleistet sein.
+3 Die Auftraggeberin bezeichnet aufgrund der Eignung nach Artikel 9 oder Arti-
 
+kel 10 die Anbieter und Anbieterinnen, die ein Angebot einreichen dürfen.
+4 Sie kann die Zahl der zur Angebotsabgabe Einzuladenden beschränken, wenn sonst
+
+die Auftragsvergabe nicht effizient abgewickelt werden kann. Dabei muss ein wirksamer Wettbewerb gewährleistet sein.
 Art. 16
 
 Freihändiges Verfahren
@@ -453,7 +454,6 @@ Ausschreibung
 1 Jeder geplante Auftrag, der im offenen oder im selektiven Verfahren vergeben
 
 wird, muss einzeln ausgeschrieben werden.
-
 2 Auftraggeberinnen nach Artikel 2 Absatz 2 und die Automobildienste der Schwei-
 
 zerischen Post, soweit sie Aufträge zur Durchführung ihrer in der Schweiz ausgeübten Tätigkeit im Bereich des Personentransports vergeben, dürfen statt dessen
@@ -467,7 +467,6 @@ Formvorschriften
 
 gebot schriftlich, vollständig und fristgerecht einreichen. Anträge auf Teilnahme am
 Verfahren können auch per Telegramm, Telex oder Telefax eingereicht werden.
-
 2 Der Bundesrat kann Ausnahmen vorsehen.
 3 Die Auftraggeberin schliesst Angebote und Anträge auf Teilnahme mit wesent-
 
@@ -487,8 +486,8 @@ b.
 kein Angebot erscheint als das wirtschaftlich günstigste nach Artikel 21 Absatz 1.
 
 2 Der Bundesrat regelt das Verfahren nach den Grundsätzen der Vertraulichkeit, der
-Schriftlichkeit und der Gleichbehandlung.
 
+Schriftlichkeit und der Gleichbehandlung.
 Art. 21
 
 Zuschlagskriterien
@@ -514,17 +513,13 @@ Fassung gemäss Ziff. I des BG vom 26. Sept. 2014, in Kraft seit 1. April 2015
 
 Bundesrat und Bundesverwaltung
 
-1bis Teilt
-
-die Auftraggeberin die zu beschaffenden Leistungen in Teilleistungen
+1bis Teilt die Auftraggeberin die zu beschaffenden Leistungen in Teilleistungen
 (Lose) auf, so kann sie festlegen, dass ein einzelner Anbieter oder eine einzelne
 Anbieterin nur eine beschränkte Anzahl Lose erhalten kann. Sie kündigt dies in der
 Ausschreibung an.14
-
 2 Die Zuschlagskriterien sind in den Ausschreibungsunterlagen in der Reihenfolge
 
 ihrer Bedeutung aufzuführen.
-
 3 Der Zuschlag für weitgehend standardisierte Güter kann auch ausschliesslich nach
 
 dem Kriterium des niedrigsten Preises erfolgen.
@@ -535,7 +530,6 @@ Vertragsschluss
 1 Der Vertrag mit dem Anbieter oder der Anbieterin darf nach dem Zuschlag abge-
 
 schlossen werden, es sei denn, das Bundesverwaltungsgericht habe einer Beschwerde die aufschiebende Wirkung nach Artikel 28 Absatz 2 erteilt.
-
 2 Ist ein Beschwerdeverfahren gegen die Zuschlagsverfügung hängig, so teilt die
 
 Auftraggeberin den Vertragsschluss umgehend dem Bundesverwaltungsgericht mit.
@@ -546,7 +540,6 @@ Eröffnung von Verfügungen
 1 Die Auftraggeberin eröffnet summarisch begründete Verfügungen nach Artikel 29
 
 durch Veröffentlichung nach Artikel 24 Absatz 1 oder durch Zustellung.
-
 2 Auf Gesuch hin muss die Auftraggeberin den nicht berücksichtigten Anbietern und
 
 Anbieterinnen umgehend folgendes bekanntgeben:
@@ -605,7 +598,6 @@ Veröffentlichungen
 1 Veröffentlichungen erfolgen in einem vom Bundesrat bezeichneten Publikations-
 
 organ.
-
 2 Ausschreibung und Zuschlag sind immer zu veröffentlichen.
 3 Bei Bauaufträgen und damit verbundenen Lieferungen sowie Dienstleistungen im
 
@@ -630,7 +622,6 @@ Anwendbares Recht
 1 Das Verfahren richtet sich nach den allgemeinen Bestimmungen über die Bundes-
 
 verwaltungsrechtspflege, soweit dieses Gesetz nichts anderes bestimmt.
-
 2 Für das Verfügungsverfahren nach dem 4. Abschnitt sind zudem die Artikel 22a,
 
 24–28, 30, 30a und 31 des Bundesgesetzes vom 20. Dezember 196816 über das
@@ -713,7 +704,6 @@ Beschwerdeentscheid
 1 Das Bundesverwaltungsgericht entscheidet in der Sache selbst oder weist diese mit
 
 verbindlichen Weisungen an die Auftraggeberin zurück.
-
 2 Erweist sich die Beschwerde als begründet und ist der Vertrag mit dem Anbieter
 
 oder der Anbieterin bereits abgeschlossen worden, so stellt das Bundesverwaltungsgericht lediglich fest, inwiefern die angefochtene Verfügung Bundesrecht verletzt.
@@ -758,11 +748,11 @@ Schadenersatzbegehren und Frist
 1 Der Anbieter oder die Anbieterin reicht das Schadenersatzbegehren bei der Auf-
 
 traggeberin ein. Der Bundesrat bezeichnet die für den Entscheid zuständige Stelle.
-
 2 Gegen
 
 deren Verfügung ist die Beschwerde an das Bundesverwaltungsgericht
 zulässig.22
+
 3 Das Schadenersatzbegehren muss spätestens ein Jahr nach Feststellung der Rechts-
 
 widrigkeit im Verfahren nach Artikel 32 Absatz 2 oder Artikel 33 eingereicht werden.
