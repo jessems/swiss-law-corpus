@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/243"
 title: "Verordnung 1 vom 10. Mai 2000 zum Arbeitsgesetz (ArGV 1)"
 short: "ArGV 1"
 lang: "de"
-version: "2014-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/243/20140601/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-243-20140601-de-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/243/20160101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-243-20160101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ zum Arbeitsgesetz
 822.111
 
 (ArGV 1)
-vom 10. Mai 2000 (Stand am 1. Juni 2014)
+vom 10. Mai 2000 (Stand am 1. Januar 2016)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 40 des Arbeitsgesetzes vom 13. März 1964 (Gesetz, ArG)1,
@@ -322,8 +322,7 @@ Aufgehoben durch Ziff. I der V vom 7. April 2004, mit Wirkung seit 1. Jan. 2005
 
 Arbeitnehmerschutz
 
-Eintreffen des Arbeitnehmers oder der Arbeitnehmerin an seinem bzw. ihrem
-Wohnort zu laufen.
+Eintreffen des Arbeitnehmers oder der Arbeitnehmerin an seinem bzw. ihrem Wohnort zu laufen.
 4 Muss sich ein Arbeitnehmer oder eine Arbeitnehmerin auf Anordnung des Arbeit-
 
 gebers oder auf Grund seiner bzw. ihrer beruflichen Tätigkeit von Gesetzes wegen
@@ -826,17 +825,16 @@ Nachtarbeit ohne Wechsel mit Tagesarbeit
 1 Nachtarbeit von mehr als sechs Wochen bis höchstens zwölf Wochen ohne Wech-
 
 sel mit Tagesarbeit nach Artikel 25 Absatz 3 des Gesetzes ist zulässig, sofern:10
-a.11 sie aus betrieblichen Gründen unentbehrlich ist oder die Mehrheit der betroffenen Arbeitnehmer und Arbeitnehmerinnen schriftlich um einen Verzicht
-auf den Wechsel zwischen Tages- und Nachtarbeit ersucht, weil ihnen der
-Wechsel insbesondere aus persönlichen oder familiären Gründen nicht
+a.11 sie aus betrieblichen Gründen unentbehrlich ist oder die Mehrheit der betroffenen Arbeitnehmer und Arbeitnehmerinnen schriftlich um einen Verzicht auf den Wechsel zwischen Tages- und Nachtarbeit ersucht, weil ihnen
+der Wechsel insbesondere aus persönlichen oder familiären Gründen nicht
 zumutbar ist;
 
 10
 11
 
-Fassung gemäss Ziff. I der v vom 30. Juni 2010, in Kraft seit 1. Aug. 2010
+Fassung gemäss Ziff. I der V vom 30. Juni 2010, in Kraft seit 1. Aug. 2010
 (AS 2010 3111).
-Fassung gemäss Ziff. I der v vom 30. Juni 2010, in Kraft seit 1. Aug. 2010
+Fassung gemäss Ziff. I derV vom 30. Juni 2010, in Kraft seit 1. Aug. 2010
 (AS 2010 3111).
 
 13
@@ -860,9 +858,8 @@ von mehr als zwölf Wochen ohne Wechsel mit Tagesarbeit nach
 Artikel 25 Absatz 3 des Gesetzes ist zulässig, sofern:
 a.
 
-sie aus betrieblichen Gründen unentbehrlich ist oder die Mehrheit der betroffenen Arbeitnehmer und Arbeitnehmerinnen schriftlich um einen Verzicht
-auf den Wechsel zwischen Tages- und Nachtarbeit ersucht, weil ihnen der
-Wechsel insbesondere aus persönlichen oder familiären Gründen nicht
+sie aus betrieblichen Gründen unentbehrlich ist oder die Mehrheit der betroffenen Arbeitnehmer und Arbeitnehmerinnen schriftlich um einen Verzicht auf den Wechsel zwischen Tages- und Nachtarbeit ersucht, weil ihnen
+der Wechsel insbesondere aus persönlichen oder familiären Gründen nicht
 zumutbar ist;
 
 b.
@@ -919,9 +916,9 @@ der in 25 und mehr Nächten pro Kalenderjahr zum Einsatz gelangt.
 
 14
 
-Fassung gemäss Ziff. I der v vom 30. Juni 2010, in Kraft seit 1. Aug. 2010
+Fassung gemäss Ziff. I der V vom 30. Juni 2010, in Kraft seit 1. Aug. 2010
 (AS 2010 3111).
-Eingefügt durch Ziff. I der v vom 30. Juni 2010, in Kraft seit 1. Aug. 2010
+Eingefügt durch Ziff. I der V vom 30. Juni 2010, in Kraft seit 1. Aug. 2010
 (AS 2010 3111).
 
 V 1 zum Arbeitsgesetz
@@ -1880,6 +1877,114 @@ nisse und Unterlagen, soweit das für die Erfüllung ihrer Aufgaben notwendig is
 Sofern es für die Ermittlung notwendig ist, kann die zuständige Behörde diese
 Unterlagen und Verzeichnisse mitnehmen. Nach Abschluss der Ermittlungen sind
 diese dem Arbeitgeber zurückzugeben.
+Art. 73a26
+
+Verzicht auf die Arbeitszeiterfassung
+(Art. 46 ArG)
+
+1 Die Sozialpartner können in einem Gesamtarbeitsvertrag vorsehen, dass in den
+
+Verzeichnissen und Unterlagen die Angaben nach Artikel 73 Absatz 1 Buchstaben c–e und h nicht enthalten sein müssen, sofern die betroffenen Arbeitnehmer und
+Arbeitnehmerinnen:
+
+26
+
+28
+
+a.
+
+bei ihrer Arbeit über eine grosse Autonomie verfügen und ihre Arbeitszeiten
+mehrheitlich selber festsetzen können;
+
+b.
+
+über ein Bruttojahreseinkommen, einschliesslich Boni, von mehr als 120 000
+Franken verfügen, wobei sich dieser Betrag bei Teilzeitanstellung anteilsmässig reduziert; und
+
+Eingefügt durch Ziff. I der V vom 4. Nov. 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 4809).
+
+V 1 zum Arbeitsgesetz
+
+c.
+
+822.111
+
+schriftlich individuell vereinbart haben, dass sie auf die Arbeitszeiterfassung
+verzichten.
+
+2 Die Höhe des Betrags nach Absatz 1 Buchstabe b wird an die Entwicklung des
+
+Höchstbetrags des versicherten Verdiensts nach dem UVG angepasst.
+3 Der Arbeitnehmer oder die Arbeitnehmerin oder der Arbeitgeber kann die Verein-
+
+barung nach Absatz 1 Buchstabe c jährlich widerrufen.
+4 Der Gesamtarbeitsvertrag muss von der Mehrheit der repräsentativen Arbeitneh-
+
+merorganisationen, insbesondere der Branche oder des Betriebs, unterzeichnet sein
+und muss Folgendes vorsehen:
+a.
+
+besondere Massnahmen für den Gesundheitsschutz und die Einhaltung der
+gesetzlich festgeschriebenen Ruhezeiten;
+
+b.
+
+die Verpflichtung des Arbeitgebers zur Bezeichnung einer internen Anlaufstelle für Fragen zu den Arbeitszeiten.
+
+5 Der Arbeitgeber hat den Gesamtarbeitsvertrag und die individuellen Verzichtsver-
+
+einbarungen sowie ein Verzeichnis der Arbeitnehmer und Arbeitnehmerinnen, die
+auf die Arbeitszeiterfassung verzichtet haben, mit der Angabe ihrer Bruttojahreseinkommen den Vollzugs- und Aufsichtsorganen zur Verfügung zu halten.
+Art. 73b27
+
+Vereinfachte Arbeitszeiterfassung
+(Art. 46 ArG)
+
+1 Die
+
+Arbeitnehmervertretung einer Branche oder eines Betriebs oder, wo eine
+solche nicht besteht, die Mehrheit der Arbeitnehmer und Arbeitnehmerinnen eines
+Betriebs kann mit dem Arbeitgeber vereinbaren, dass für Arbeitnehmer und Arbeitnehmerinnen, die ihre Arbeitszeiten zu einem namhaften Teil selber festsetzen
+können, einzig die geleistete tägliche Arbeitszeit erfasst werden muss. Bei Nachtund Sonntagsarbeit sind zusätzlich Anfang und Ende dieser Arbeitseinsätze zu
+dokumentieren.
+2 Die Vereinbarung muss Folgendes festlegen:
+
+a.
+
+die Arbeitnehmerkategorien, für welche die vereinfachte Arbeitszeiterfassung gilt;
+
+b.
+
+besondere Bestimmungen zur Einhaltung der Arbeitszeit- und Ruhezeitbestimmungen;
+
+c.
+
+ein paritätisches Verfahren, mit dem die Einhaltung der Vereinbarung überprüft wird.
+
+3 In Betrieben mit weniger als 50 Arbeitnehmern und Arbeitnehmerinnen kann die
+
+vereinfachte Arbeitszeiterfassung nach Absatz 1 auch individuell zwischen dem
+Arbeitgeber und dem Arbeitnehmer oder der Arbeitnehmerin schriftlich vereinbart
+werden. In der Vereinbarung ist auf die geltenden Arbeits- und Ruhezeitbestimmun-
+
+27
+
+Eingefügt durch Ziff. I der V vom 4. Nov. 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 4809).
+
+29
+
+822.111
+
+Arbeitnehmerschutz
+
+gen hinzuweisen. Zusätzlich muss jährlich ein Endjahresgespräch zur Arbeitsbelastung geführt und dokumentiert werden.
+4 Den betroffenen Arbeitnehmern und Arbeitnehmerinnen steht es frei, trotz Vorlie-
+
+gens einer Vereinbarung die Angaben nach Artikel 73 Absatz 1 Buchstaben c–e
+aufzuzeichnen. Der Arbeitgeber hat dafür ein geeignetes Instrument zur Verfügung
+zu stellen.
 Art. 74
 
 Altersausweis
@@ -1892,12 +1997,6 @@ Vollzugs- und Aufsichtsbehörden zu halten.
 
 für nicht in der Schweiz geborene Ausländer und Ausländerinnen von der zuständigen Polizeibehörde unentgeltlich ausgestellt.
 
-28
-
-V 1 zum Arbeitsgesetz
-
-822.111
-
 7. Kapitel: Aufgaben und Organisation der Behörden
 1. Abschnitt: Bund
 Art. 75
@@ -1907,7 +2006,12 @@ SECO
 
 1 Das SECO ist die Fachstelle des Bundes für den Arbeitnehmerschutz. Es hat na-
 
-mentlich folgende Aufgaben:26
+mentlich folgende Aufgaben:28
+
+28
+
+30
+
 a.
 
 Es beaufsichtigt und koordiniert die Durchführung des Gesetzes durch die
@@ -1942,6 +2046,13 @@ Es unterstützt die Bemühungen zur Förderung des Gesundheitsschutzes am
 Arbeitsplatz und es initiiert und fördert Forschungsvorhaben zum Thema
 Arbeit und Gesundheit.
 
+Fassung gemäss Ziff. I der V vom 24. April 2002, in Kraft seit 1. Juni 2002
+(AS 2002 1347).
+
+V 1 zum Arbeitsgesetz
+
+822.111
+
 h.
 
 Es nimmt im Bereich des Arbeitnehmerschutzes die Aufgaben der Öffentlichkeitsarbeit sowie die internationalen Kontakte wahr.
@@ -1954,7 +2065,7 @@ j.
 
 Es führt das Plangenehmigungsverfahren nach den Artikeln 7 und 8 des
 Gesetzes im koordinierten Bundesverfahren nach Artikel 62a–62c des
-Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 199727
+Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 199729
 durch.
 
 2 Soweit es die Aufgaben nach Absatz 1 erfordern, hat das SECO Zutritt zu allen
@@ -1967,20 +2078,7 @@ oder sachlicher Mittel seine Aufgaben nicht erfüllen kann.
 4 Für Gesuche, Bewilligungen und Genehmigungen kann das SECO einheitliche
 
 Formulare vorschreiben.
-26
-27
-
-Fassung gemäss Ziff. I der V vom 24. April 2002, in Kraft seit 1. Juni 2002
-(AS 2002 1347).
-SR 172.010
-
-29
-
-822.111
-
-Arbeitnehmerschutz
-
-Art. 7628
+Art. 7630
 Art. 77
 
 Verfügungen des SECO und Ersatzmassnahmen
@@ -1998,7 +2096,7 @@ darüber Bericht zu erstatten hat.
 3 Kommt der Arbeitgeber nicht innert der gesetzten Frist den Verfügungen und
 
 angeordneten Massnahmen nach, so ergreift das SECO die zur Durchsetzung notwendigen Massnahmen unter Kosten- und Straffolge für den Arbeitgeber.
-4 ...29
+4 ...31
 
 Art. 78
 
@@ -2007,6 +2105,22 @@ Massnahmen der Oberaufsicht
 
 Unterlässt die kantonale Vollzugsbehörde eine notwendige Amtshandlung oder
 widersprechen Verfügungen ganz oder teilweise dem Gesetz, so erteilt das SECO
+29
+30
+31
+
+SR 172.010
+Aufgehoben durch Ziff. I der V vom 6. Juli 2011, mit Wirkung seit 1. Aug. 2011
+(AS 2011 3381).
+Aufgehoben durch Ziff. IV 37 der V vom 22. Aug. 2007 zur formellen Bereinigung des
+Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
+
+31
+
+822.111
+
+Arbeitnehmerschutz
+
 die nötigen Weisungen. Ist Gefahr im Verzug oder liegen erhebliche Rechtsgüterverletzungen vor, trifft das SECO von sich aus die nötigen Massnahmen zur Herbeiführung des gesetzmässigen Zustandes.
 
 2. Abschnitt: Kantone
@@ -2018,12 +2132,6 @@ Aufgaben
 1 Soweit der Vollzug des Gesetzes und der Verordnungen nicht dem Bunde vor-
 
 behalten ist, nehmen die kantonalen Behörden diesen wahr; insbesondere haben sie:
-
-28
-29
-
-30
-
 a.
 
 Kontrollen in den Betrieben über die Einhaltung der Vorschriften des Gesetzes und der Verordnungen durchzuführen;
@@ -2033,16 +2141,7 @@ b.
 Arbeitgeber und Arbeitnehmer, Bauherren, Planer und andere mit Aufgaben
 des Arbeitsgesetzes betraute Personen in Fragen der Anwendung des Gesetzes und der Verordnungen zu beraten;
 
-Aufgehoben durch Ziff. I der V vom 6. Juli 2011, mit Wirkung seit 1. Aug. 2011
-(AS 2011 3381).
-Aufgehoben durch Ziff. IV 37 der V vom 22. Aug. 2007 zur formellen Bereinigung des
-Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
-
-V 1 zum Arbeitsgesetz
-
 c.
-
-822.111
 
 Arbeitgeber, Arbeitnehmer, deren Organisationen sowie weitere Fachorganisationen und andere interessierte Stellen über aktuelle Fragen und Entwicklungen zu informieren.
 
@@ -2079,6 +2178,8 @@ Mitteilungen und Berichterstattung
 
 1 Die Kantone haben dem SECO mitzuteilen:
 
+32
+
 a.
 
 die nach Artikel 41 Absatz 1 des Gesetzes bezeichneten Vollzugsbehörden
@@ -2088,6 +2189,10 @@ b.
 
 die nach Artikel 20a Absatz 1 des Gesetzes den Sonntagen gleichgestellten
 Feiertage;
+
+V 1 zum Arbeitsgesetz
+
+822.111
 
 c.
 
@@ -2107,18 +2212,7 @@ des Berichtsjahres einzureichen.
 
 kantonale Behörde hat dem SECO eine Ausfertigung der erteilten
 Arbeitszeitbewilligungen zuzustellen und ihm Kenntnis zu geben von ihren Verfügungen und Massnahmen, die sie nach den Artikeln 51 Absätze 2 und 3 sowie 52
-und 53 des Gesetzes getroffen hat.30
-
-30
-
-Fassung gemäss Ziff. I der V vom 24. April 2002, in Kraft seit 1. Juni 2002
-(AS 2002 1347).
-
-31
-
-822.111
-
-Arbeitnehmerschutz
+und 53 des Gesetzes getroffen hat.32
 
 3. Abschnitt: Eidgenössische Arbeitskommission
 Art. 81
@@ -2140,7 +2234,7 @@ die Arbeitgeberverbände und die Arbeitnehmerverbände mit je sieben Mitgliedern
 
 d.
 
-die Frauenorganisationen mit einem Mitglied.31
+die Frauenorganisationen mit einem Mitglied.33
 
 2 Den Vorsitz führt der Direktor oder die Direktorin für Arbeit im Staatssekretariat
 
@@ -2154,6 +2248,20 @@ len und Sachverständige beiziehen.
 5 Das Geschäftsreglement der Kommission wird in ihrem Einvernehmen vom WBF
 
 erlassen.
+
+32
+33
+
+Fassung gemäss Ziff. I der V vom 24. April 2002, in Kraft seit 1. Juni 2002
+(AS 2002 1347).
+Fassung gemäss Ziff. I der V vom 6. Juli 2011, in Kraft seit 1. Aug. 2011
+(AS 2011 3381).
+
+33
+
+822.111
+
+Arbeitnehmerschutz
 
 8. Kapitel: Datenschutz und Datenverwaltung
 1. Abschnitt: Schweigepflicht, Datenbekanntgabe und Auskunftsrecht
@@ -2179,17 +2287,6 @@ Bekanntgabe von besonders schützenswerten Personendaten
 wurde oder ihr nicht aus den Umständen ersichtlich ist, muss die betroffene Person
 über die Bekanntgabe und den tatsächlichen Umfang der Personendaten informiert
 werden und es ist ihr Gelegenheit einzuräumen, sich dazu zu äussern.
-31
-
-32
-
-Fassung gemäss Ziff. I der V vom 6. Juli 2011, in Kraft seit 1. Aug. 2011
-(AS 2011 3381).
-
-V 1 zum Arbeitsgesetz
-
-822.111
-
 2 Auf die Einräumung des rechtlichen Gehörs vor der Datenbekanntgabe kann ver-
 
 zichtet werden, wenn die Gefahr besteht, dass Rechtsansprüche oder wichtige Interessen Dritter beeinträchtigt oder die Erfüllung gesetzlicher Aufgaben vereitelt werden, oder wenn der Betroffene innert Frist nicht reagiert oder unauffindbar ist.
@@ -2215,8 +2312,14 @@ erfolgt an die Vollzugs- und Aufsichtsbehörden des Arbeits- und Unfallversicher
 schützenswerte Personendaten bekannt gegeben werden, wenn ein öffentliches oder
 ein erhebliches privates Interesse geltend gemacht werden kann.
 
+34
+
+V 1 zum Arbeitsgesetz
+
+822.111
+
 2. Abschnitt: Informations- und Dokumentationssysteme
-Art. 8532
+Art. 8534
 
 Informations- und Dokumentationssystem des Bundes
 (Art. 44b ArG, Art. 96 UVG)
@@ -2250,15 +2353,6 @@ f.
 die Adressverwaltung.
 
 2 Das System enthält zu jedem Betrieb:
-32
-
-Fassung gemäss Ziff. I der V vom 6. Mai 2009, in Kraft seit 1. Juni 2009 (AS 2009 2399).
-
-33
-
-822.111
-
-Arbeitnehmerschutz
 
 a.
 
@@ -2295,7 +2389,7 @@ d.
 
 Verfügungen, Risikobeurteilungen, Gutachten, Anzeigen und Strafurteile.
 
-Art. 8633
+Art. 8635
 
 Informations- und Dokumentationssysteme der Kantone
 (Art. 44b ArG)
@@ -2307,7 +2401,19 @@ ein Informations- und Dokumentationssystem für industrielle Betriebe.
 
 a.
 
+34
+35
+
 die Daten nach Artikel 85 Absatz 2;
+
+Fassung gemäss Ziff. I der V vom 6. Mai 2009, in Kraft seit 1. Juni 2009 (AS 2009 2399).
+Fassung gemäss Ziff. I der V vom 6. Mai 2009, in Kraft seit 1. Juni 2009 (AS 2009 2399)
+
+35
+
+822.111
+
+Arbeitnehmerschutz
 
 b.
 
@@ -2318,7 +2424,7 @@ c.
 
 Pläne, Planbeschreibungen, Plangenehmigungen und Betriebsbewilligungen.
 
-Art. 8734
+Art. 8736
 
 Datenaustausch und -sicherheit
 (Art. 44 Abs. 2, 44a und 44b ArG)
@@ -2339,20 +2445,7 @@ Abrufverfahren auf alle nicht besonders schützenswerten Personendaten.
 
 SECO und die Kantone ergreifen die erforderlichen Massnahmen, damit
 unbefugte Dritte nicht auf die Daten zugreifen können.
-
-33
-34
-
-34
-
-Fassung gemäss Ziff. I der V vom 6. Mai 2009, in Kraft seit 1. Juni 2009 (AS 2009 2399)
-Fassung gemäss Ziff. I der V vom 6. Mai 2009, in Kraft seit 1. Juni 2009 (AS 2009 2399).
-
-V 1 zum Arbeitsgesetz
-
 Art. 88
-
-822.111
 
 Eingabe, Mutation und Archivierung von Daten
 (Art. 44b ArG)
@@ -2380,10 +2473,20 @@ Strafbestimmung
 Die Strafverfolgung für Verletzungen des Datenschutzes und der Auskunftspflicht
 richtet sich nach dem Bundesgesetz vom 19. Juni 1992 über den Datenschutz.
 
+36
+
+36
+
+Fassung gemäss Ziff. I der V vom 6. Mai 2009, in Kraft seit 1. Juni 2009 (AS 2009 2399).
+
+V 1 zum Arbeitsgesetz
+
+822.111
+
 9. Kapitel: Schlussbestimmungen
 1. Abschnitt: Aufhebung bisherigen Rechts
 Art. 91
-Die Verordnung 1 vom 14. Januar 196635 zum Arbeitsgesetz wird aufgehoben.
+Die Verordnung 1 vom 14. Januar 196637 zum Arbeitsgesetz wird aufgehoben.
 
 2. Abschnitt: Übergangsbestimmungen
 Art. 92
@@ -2392,40 +2495,32 @@ Unter altem Recht erlassene Arbeitszeitbewilligungen
 
 Arbeitszeitbewilligungen, die gestützt auf das bisherige Gesetz erlassen worden
 sind, bleiben bis zu ihrem Ablauf in Kraft, jedoch längstens bis am 31. März 2003.
-Art. 9336
-
-35
-36
-
-[AS 1966 86, 1969 77 Ziff. II Bst. E Ziff. 1 368, 1972 868, 1974 1817, 1977 2367,
-1978 1707, 1979 643, 1989 2483, 2000 187 Art. 22 Abs. 1 Ziff. 8]
-Aufgehoben durch Ziff. IV 37 der V vom 22. Aug. 2007 zur formellen Bereinigung des
-Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
-
-35
-
-822.111
-
-Arbeitnehmerschutz
+Art. 9338
 
 3. Abschnitt: Inkrafttreten
 Art. 94
 1 Diese Verordnung tritt unter Vorbehalt von Absatz 2 am 1. August 2000 in Kraft.
 2 Die Bestimmungen des 8. Kapitels über den Datenschutz und die Datenverwaltung
 
-(Art. 83–91) treten gleichzeitig mit dem Bundesgesetz vom 24. März 200037 über
+(Art. 83–91) treten gleichzeitig mit dem Bundesgesetz vom 24. März 200039 über
 die Schaffung und die Anpassung gesetzlicher Grundlagen für die Bearbeitung von
 Personendaten in Kraft.
 
 37
+38
+39
 
-36
-
+[AS 1966 86, 1969 77 Ziff. II Bst. E Ziff. 1 368, 1972 868, 1974 1817, 1977 2367,
+1978 1707, 1979 643, 1989 2483, 2000 187 Art. 22 Abs. 1 Ziff. 8]
+Aufgehoben durch Ziff. IV 37 der V vom 22. Aug. 2007 zur formellen Bereinigung des
+Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
 AS 2000 1891. Dieses BG ist am 1. Sept. 2000 in Kraft getreten.
+
+37
 
 822.111
 
-V 1 zum Arbeitsgesetz
+Arbeitnehmerschutz
 
 Anhang
 (Art. 28 Abs. 4)
@@ -2435,48 +2530,64 @@ Unentbehrlichkeit von Nacht- oder Sonntagsarbeit
 für einzelne Arbeitsverfahren
 Der Nachweis der Unentbehrlichkeit von dauernder oder regelmässig wiederkehrender Nacht- und Sonntagsarbeit gilt für die nachstehend genannten Arbeitsverfahren
 im bezeichneten Umfang als vermutet:
+
 1. Milchverarbeitung
 Nacht- und Sonntagsarbeit für die Annahme und Behandlung von Milch sowie die
 Herstellung von Milchprodukten und die zugehörigen Reinigungsarbeiten.
+
 2. Müllereien
 Nachtarbeit für die Bedienung der Müllereianlagen.
+
 3. Teigwarenherstellung
 Nachtarbeit für automatisierte Produktionsanlagen inkl. Trocknereien.
+
 4. Herstellung von Bäckerei- und Konditoreiwaren
 Nachtarbeit für die Produktion.
+
 5. Bierbrauereien
 Nacht- und Sonntagsarbeit für Mälzerei und Gärprozess;
 Nachtarbeit für Sudhaus.
-6. Herstellung von Papier, beschichteten und behandelten Papieren, Karton
-und Zellulose
+
+6. Herstellung von Papier, beschichteten und behandelten Papieren,
+Karton und Zellulose
 Nacht- und Sonntagsarbeit für die ganze Produktion von Basisprodukten.
+
 7. Druckereien
 Nacht- und Sonntagsarbeit für den Druck von Tages- und Wochenzeitungen, soweit
 sie einen hohen Aktualitätsbezug aufweisen.
-8. Kunststoffverarbeitung und Folienherstellung durch Spritzgiessen, Blasen,
-Extrudieren, inkl. direkt damit verbundene Veredelungsverfahren
+
+8. Kunststoffverarbeitung und Folienherstellung durch Spritzgiessen,
+Blasen, Extrudieren, inkl. direkt damit verbundene
+Veredelungsverfahren
 Nacht- und Sonntagsarbeit für alle direkten Herstellverfahren.
 
-37
+9. Chemische, chemisch-physikalische und biologische
+Arbeitsverfahren
+Nacht- und Sonntagsarbeit für Verfahren, die aus technischen Gründen nicht unterbrochen werden können;
+Nacht- und Sonntagsarbeit für die Durchführung langfristiger technischer oder wissenschaftlicher Versuche;
+
+38
+
+V 1 zum Arbeitsgesetz
 
 822.111
 
-Arbeitnehmerschutz
-
-9. Chemische, chemisch-physikalische und biologische Arbeitsverfahren
-Nacht- und Sonntagsarbeit für Verfahren, die aus technischen Gründen nicht unterbrochen werden können;
-Nacht- und Sonntagsarbeit für die Durchführung langfristiger technischer oder wissenschaftlicher Versuche;
 Nacht- und Sonntagsarbeit für Arbeiten mit Versuchstieren und die unerlässlichen
 Arbeiten in Gewächshäusern;
 Sonntagsarbeit für die Betreuung von Versuchstieren.
+
 10. Textilindustrie
 Nacht- und Sonntagsarbeit in Spinnereien, Zwirnereien für die Herstellung von Garnen und Zwirnen, inkl. direkt damit verbundene Veredelungsverfahren;
 Nacht- und Sonntagsarbeit in Webereien, Wirkereien und Strickereien für die Herstellung von Geweben und Gestricken, inkl. damit verbundene Veredelungsverfahren;
 Nacht- und Sonntagsarbeit in Stickereien, inkl. damit verbundene Veredelungsverfahren.
+
 11. Kalk- und Zementindustrie
 Nacht- und Sonntagsarbeit für alle Mahl- und Brennprozesse sowie für die Überwachung des Materialzu- oder -wegflusses.
-12. Keramische Industrie (Ziegeleien, Keramik- und Porzellanfabrikation)
+
+12. Keramische Industrie (Ziegeleien, Keramik- und
+Porzellanfabrikation)
 Nacht- und Sonntagsarbeit für Brenn- und Trockenverfahren.
+
 13. Metallindustrie
 Nachtarbeit für
 –
@@ -2495,19 +2606,17 @@ Gründen nicht unterbrochen werden kann;
 
 – für das Bedienen von Druckguss- und Strangpressanlagen;
 Nacht- und Sonntagsarbeit für die Bedienung von Wärmebehandlungsanlagen.
+
 14. Tunnel- und Stollenbau
 Nacht- und Sonntagsarbeit für Vortriebs- und Sicherungsarbeiten.
+
 15. Uhrenindustrie
 Teilweise Sonntagsarbeit für die Überprüfung von mechanischen und automatischen
 Uhrwerken, die anschliessende Reglage sowie für die Chronometer-Prüfung.
-38
-
-V 1 zum Arbeitsgesetz
-
-822.111
 
 16. Elektronikindustrie
 Nacht- und Sonntagsarbeit für die Produktion integrierter Schaltkreise (Mikroelektronik).
+
 17. Glasindustrie
 Nacht- und Sonntagsarbeit zur Verarbeitung von Rohmaterial zu Glas.
 

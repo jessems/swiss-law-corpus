@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/243"
 title: "Ordonnance 1 du 10 mai 2000 relative à la loi sur le travail (OLT 1)"
 short: "OLT 1"
 lang: "fr"
-version: "2014-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/243/20140601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-243-20140601-fr-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/243/20160101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-243-20160101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ relative à la loi sur le travail
 822.111
 
 (OLT 1)
-du 10 mai 2000 (Etat le 1er juin 2014)
+du 10 mai 2000 (Etat le 1er janvier 2016)
 
 Le Conseil fédéral suisse,
 vu l’art. 40 de la loi du 13 mars 1964 sur le travail (loi, LTr)1,
@@ -28,10 +28,12 @@ arrête:
 
 Chapitre 1
 Section 1
-Art. 1
 
 Champ d’application
 Définitions
+
+Art. 1
+
 Travailleurs
 (art. 1 LTr)
 
@@ -122,17 +124,19 @@ effet au 1er janv. 2008 (RO 2007 4959).
 Introduit par le ch. I de l’O du 7 avril 2004, en vigueur depuis le 1er janv. 2005
 (RO 2004 2411).
 
-LF sur le travail. O 1
+L sur le travail. O 1
 
 Section 3
+
+Entreprises exclues du champ d’application
+
 Art. 5
+
+Entreprises agricoles
 
 822.111
 
-Entreprises exclues du champ d’application
-Entreprises agricoles
 (art. 2, al. 1, let. d, LTr)
-
 1 Sont réputées entreprises agricoles les entreprises qui se livrent à l’exploitation de
 
 champs et de prés, à l’arboriculture fruitière, à la viticulture, à la culture maraîchère,
@@ -221,7 +225,8 @@ par le droit public de l’Etat d’envoi;
 b.
 
 le personnel des missions permanentes auprès des organisations internationales avec lesquelles la Suisse a conclu un accord de siège, dans la mesure
-où il accomplit des tâches relevant de la puissance publique ou dans la mesure où ses relations de travail sont réglées par le droit public de l’Etat d’envoi;
+où il accomplit des tâches relevant de la puissance publique ou dans la mesure où ses relations de travail sont réglées par le droit public de l’Etat
+d’envoi;
 
 c.
 
@@ -242,8 +247,7 @@ Fonction dirigeante élevée
 (art. 3, let. d, LTr)
 
 Exerce une fonction dirigeante élevée quiconque dispose, de par sa position et sa
-responsabilité et eu égard à la taille de l’entreprise, d’un pouvoir de décision important, ou est en mesure d’influencer fortement des décisions de portée majeure
-concernant notamment la structure, la marche des affaires et le développement d’une
+responsabilité et eu égard à la taille de l’entreprise, d’un pouvoir de décision important, ou est en mesure d’influencer fortement des décisions de portée majeure concernant notamment la structure, la marche des affaires et le développement d’une
 entreprise ou d’une partie d’entreprise.
 Art. 10
 
@@ -263,13 +267,13 @@ La désignation de l’unité administrative a été adaptée en application de 
 l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a été tenu compte
 de cette mod. dans tout le texte.
 
-LF sur le travail. O 1
+L sur le travail. O 1
 
 822.111
 
-2 Le terme de recherche s’applique, outre à la recherche fondamentale, à la recher-
+2 Le terme de recherche s’applique, outre à la recherche fondamentale, à la re-
 
-che appliquée, mais n’englobe pas leur application pratique, à savoir le développement et la production.
+cherche appliquée, mais n’englobe pas leur application pratique, à savoir le développement et la production.
 3 Le personnel technique et le personnel administratif engagés dans la recherche sont
 
 soumis aux dispositions de la loi et de ses ordonnances concernant la durée du travail et du repos.
@@ -297,14 +301,17 @@ suivie d’une formation complémentaire équivalente.
 
 Chapitre 2
 Section 1
-Art. 13
 
 Durée du travail et du repos
 Dispositions générales
+
+Art. 13
+
 Définition de la durée du travail
 (art. 6, al. 2, art. 9 à 31, LTr)
 
 1 Est réputé durée du travail au sens de la loi le temps pendant lequel le travailleur
+
 doit se tenir à la disposition de l’employeur; le temps qu’il consacre au trajet pour se
 rendre sur son lieu de travail et en revenir n’est pas réputé durée du travail. Sont
 réservées les dispositions concernant l’occupation des femmes enceintes et des
@@ -387,7 +394,7 @@ continu.
 
 6
 
-LF sur le travail. O 1
+L sur le travail. O 1
 
 822.111
 
@@ -409,9 +416,11 @@ de périodes compensatoires de repos prévus par la loi, elle se calcule d’apr
 l’art. 33 de la présente ordonnance.
 
 Section 2
-Art. 18
 
 Pauses et périodes de repos
+
+Art. 18
+
 Pauses
 (art. 15 et 6, al. 2, LTr)
 
@@ -522,17 +531,19 @@ vail effectuées le dimanche est accordé dans un délai de quatre semaines.
 
 8
 
-LF sur le travail. O 1
+L sur le travail. O 1
 
 Section 3
+
+Durée maximale du travail hebdomadaire
+
 Art. 22
+
+Prolongation avec compensation
 
 822.111
 
-Durée maximale du travail hebdomadaire
-Prolongation avec compensation
 (art. 9, al. 3, LTr)
-
 1 La durée maximale de 45 ou de 50 heures de travail hebdomadaire peut être pro-
 
 longée de 4 heures au plus, pour autant qu’elle ne soit pas dépassée en moyenne sur
@@ -573,7 +584,9 @@ Art. 23
 Réduction de la durée maximale du travail hebdomadaire
 (art. 9 et 11 en relation avec art. 20 et 20a, LTr)
 
-1 Pendant les semaines au cours desquelles un ou plusieurs jours fériés légaux assimilés au dimanche tombent un jour ouvrable au cours duquel le travailleur exerce
+1 Pendant les semaines au cours desquelles un ou plusieurs jours fériés légaux assi-
+
+milés au dimanche tombent un jour ouvrable au cours duquel le travailleur exerce
 habituellement son activité, la durée maximale du travail hebdomadaire est réduite
 en proportion égale.
 2 Le travailleur qui exerce son activité un jour férié légal assimilé au dimanche dis-
@@ -586,10 +599,11 @@ Art. 24
 Travail compensatoire
 (art. 11 en relation avec art. 15, 15a, 18, 20 et 20a, LTr)
 
-1 La compensation des heures perdues au sens de l’art. 11 de la loi s’opère, immédiatement avant ou après la période chômée, dans un délai maximal de quatorze
+1 La compensation des heures perdues au sens de l’art. 11 de la loi s’opère, immé-
+
+diatement avant ou après la période chômée, dans un délai maximal de quatorze
 semaines, à moins que l’employeur et le travailleur ne conviennent d’un délai plus
 long, qui ne peut toutefois excéder douze mois. Lorsque le travail est suspendu en
-
 9
 
 822.111
@@ -666,7 +680,7 @@ nécessité de prévenir une avarie inévitable de biens, notamment de matières
 premières ou de denrées alimentaires, pour autant que ne soit pas visée une
 augmentation de la production;
 
-LF sur le travail. O 1
+L sur le travail. O 1
 
 g.
 
@@ -708,7 +722,8 @@ la clientèle.
 
 2 Il y a besoin urgent de travail de nuit au sens de l’art. 17, al. 4, de la loi lorsqu’une
 
-entreprise dont le système d’organisation du temps de travail comporte deux équipes:
+entreprise dont le système d’organisation du temps de travail comporte deux
+équipes:
 a.
 
 est régulièrement tributaire d’une durée d’exploitation de 18 heures en raison de sa charge quotidienne de travail;
@@ -816,7 +831,7 @@ e.
 la durée effective du travail n’excède pas 10 heures dans un intervalle de
 24 heures.
 
-LF sur le travail. O 1
+L sur le travail. O 1
 
 822.111
 
@@ -968,7 +983,7 @@ b.
 Introduit par le ch. I de l’O du 30 juin 2010, en vigueur depuis le 1er août 2010
 (RO 2010 3111).
 
-LF sur le travail. O 1
+L sur le travail. O 1
 
 822.111
 
@@ -1013,9 +1028,11 @@ applicables pour la même période, le travailleur perçoit le supplément qui l
 plus favorable.
 
 Section 8
-Art. 34
 
 Travail en équipes
+
+Art. 34
+
 Travail en équipes et rotation des équipes
 (art. 25, 6, al. 2, et 26, LTr)
 
@@ -1039,9 +1056,9 @@ coïncident pas avec une période de repos ou de repos compensatoire légale.
 
 Protection des travailleurs
 
-4 Les systèmes d’exploitation comportant trois équipes ou plus à la totalité desquel-
+4 Les systèmes d’exploitation comportant trois équipes ou plus à la totalité des-
 
-les le travailleur participe successivement sont soumis aux exigences suivantes:14
+quelles le travailleur participe successivement sont soumis aux exigences suivantes:14
 a.
 
 la durée d’un poste n’excède pas 10 heures, pauses incluses;
@@ -1098,7 +1115,6 @@ repos quotidien compris. Parmi ces jours, 26 jours de repos au minimum, doivent
 tomber un dimanche et inclure au moins la période comprise entre 6 h et 16 h.
 2 Pour autant que le dimanche couvre la période comprise entre le samedi à 23 h et
 le dimanche à 23 h, le nombre de dimanches de repos peut être abaissé:
-
 14
 15
 
@@ -1109,7 +1125,7 @@ Nouvelle teneur selon le ch. I de l’O du 29 oct. 2008, en vigueur depuis le 1e
 Nouvelle teneur selon le ch. I de l’O du 29 oct. 2008, en vigueur depuis le 1er déc. 2008
 (RO 2008 5181).
 
-LF sur le travail. O 1
+L sur le travail. O 1
 
 822.111
 
@@ -1264,7 +1280,7 @@ l’horaire prévu, avec indication des repos et des pauses, de la rotation des
 travail en trois équipes ou davantage ou de travail continu, la demande peut
 renvoyer à des graphiques indiquant les horaires et les plans d’équipes;
 
-LF sur le travail. O 1
+L sur le travail. O 1
 
 822.111
 
@@ -1413,7 +1429,7 @@ c.
 
 à des contraintes excessives d’ordre physique, psychique ou mental;
 
-LF sur le travail. O 1
+L sur le travail. O 1
 
 822.111
 
@@ -1556,7 +1572,7 @@ avec effet au 1er janv. 2008 (RO 2007 4959).
 Nouvelle teneur selon le ch. I de l’O du 30 avril 2014, en vigueur depuis le 1er juin 2014
 (RO 2014 999).
 
-LF sur le travail. O 1
+L sur le travail. O 1
 
 822.111
 
@@ -1704,7 +1720,7 @@ de risque élevé au sens de l’art. 62, al. 4.
 RS 832.30
 RS 822.113
 
-LF sur le travail. O 1
+L sur le travail. O 1
 
 Art. 6522
 
@@ -1840,7 +1856,7 @@ l’entreprise les instructions données par l’autorité d’exécution
 Nouvelle teneur selon le ch. I de l’O du 24 avril 2002, en vigueur depuis le 1er juin 2002
 (RO 2002 1347).
 
-LF sur le travail. O 1
+L sur le travail. O 1
 
 822.111
 
@@ -1928,13 +1944,112 @@ Protection des travailleurs
 plémentaires. L’autorité compétente en la matière peut en disposer si les besoins de
 l’enquête l’exigent. Pièces et registres sont restitués à l’employeur dès la fin de
 l’investigation.
+Art. 73a27
+
+Renonciation à l’enregistrement de la durée du travail
+(art. 46 LTr)
+
+1 Les partenaires sociaux peuvent, dans une convention collective de travail (CCT),
+
+prévoir que les registres et pièces ne contiennent pas les données prévues par
+l’art. 73, al. 1, let. c à e et h, si les travailleurs concernés:
+a.
+
+disposent d’une grande autonomie dans leur travail et peuvent dans la majorité des cas fixer eux-mêmes leurs horaires de travail;
+
+b.
+
+touchent un salaire annuel brut dépassant 120 000 francs (bonus compris) ou
+la part correspondante en cas de travail à temps partiel, et
+
+c.
+
+ont convenu individuellement par écrit de renoncer à l’enregistrement de la
+durée du travail.
+
+2 Le montant du salaire annuel brut visé à l’al. 1, let. b, est adapté à l’évolution du
+
+montant maximum du gain assuré LAA.
+3 L’accord selon l’al. 1, let. c, peut être révoqué chaque année par le travailleur ou
+
+l’employeur.
+4 La CCT doit être signée par la majorité des organisations représentatives de tra-
+
+vailleurs, en particulier dans l’entreprise ou dans la branche, et doit prévoir:
+a.
+
+des mesures particulières pour garantir la protection de la santé et assurer le
+respect de la durée du repos fixée par la loi;
+
+b.
+
+l’obligation de l’employeur de désigner un service interne chargé des questions relatives à la durée du travail.
+
+5 L’employeur tient à la disposition des organes d’exécution et de surveillance la
+
+CCT, les documents attestant les accords individuels de renonciation ainsi qu’un
+registre des travailleurs qui ont renoncé à l’enregistrement de la durée de leur travail
+en indiquant leur salaire annuel brut.
+Art. 73b28
+
+Enregistrement simplifié de la durée du travail
+(art. 46 LTr)
+
+1 Les représentants des travailleurs au sein d’une entreprise ou d’une branche ou, à
+
+défaut, la majorité des travailleurs d’une entreprise peuvent convenir avec l’employeur que seule la durée quotidienne du travail fourni doit être enregistrée pour les
+travailleurs qui peuvent déterminer eux-mêmes une part significative de leurs
+horaires de travail. Le début et la fin des plages de travail de nuit ou du dimanche
+doivent en outre être consignés.
+27
+28
+
+28
+
+Introduit par le ch. I de l’O du 4 nov. 2015, en vigueur depuis le 1er janv. 2016
+(RO 2015 4809).
+Introduit par le ch. I de l’O du 4 nov. 2015, en vigueur depuis le 1er janv. 2016
+(RO 2015 4809).
+
+L sur le travail. O 1
+
+822.111
+
+2 L’accord doit prévoir:
+
+a.
+
+à quelles catégories de travailleurs l’enregistrement simplifié de la durée du
+travail s’applique;
+
+b.
+
+des dispositions particulières pour garantir le respect de la durée du travail et
+du repos;
+
+c.
+
+une procédure paritaire permettant de vérifier le respect de l’accord.
+
+3 Dans
+
+les entreprises qui occupent moins de 50 travailleurs, l’employeur peut
+conclure par écrit avec le travailleur un accord individuel prévoyant l’enregistrement
+simplifié de la durée du travail tel que le prévoit l’al. 1. L’accord doit mentionner les
+dispositions relatives à la durée du travail et du repos en vigueur. Les entreprises
+sont en outre tenues de mener un entretien de fin d’année sur la charge de travail et
+d’en consigner le contenu.
+
+4 Même si un accord a été conclu, les travailleurs concernés sont libres d’enregistrer
+
+les données prévues par l’art. 73, al. 1, let. c à e. L’employeur est tenu de mettre à
+disposition un instrument approprié à cet effet.
 Art. 74
 
 Attestation d’âge
 (art. 29, al. 4, LTr)
 
 1 L’employeur tient une attestation d’âge à la disposition des autorités d’exécution et
-
 de surveillance pour chaque jeune travailleur.
 2 L’attestation d’âge est délivrée gratuitement par l’officier de l’état civil du lieu de
 
@@ -1954,11 +2069,9 @@ SECO
 
 1 Le SECO représente le service de la Confédération auquel ressortit la protection
 
-des travailleurs. Il est notamment chargé:27
+des travailleurs. Il est notamment chargé:29
 
-27
-
-28
+29
 
 a.
 
@@ -1967,14 +2080,24 @@ veiller à l’uniformité de l’application du droit;
 
 b.
 
-d’assurer la formation continue et le perfectionnement professionnel des autorités d’exécution;
+d’assurer la formation continue et le perfectionnement professionnel des
+autorités d’exécution;
 
 c.
 
 de conseiller et d’informer les autorités cantonales d’exécution, les associations patronales et les associations de travailleurs sur l’application de la loi
+
+Nouvelle teneur selon le ch. I de l’O du 24 avril 2002, en vigueur depuis le 1er juin 2002
+(RO 2002 1347).
+
+29
+
+822.111
+
+Protection des travailleurs
+
 et de ses ordonnances, d’une part, et les autres organisations intéressées sur
 les questions générales relevant de la protection des travailleurs, d’autre part;
-
 d.
 
 de procurer les informations sur la protection des travailleurs;
@@ -2000,13 +2123,6 @@ h.
 d’assurer la gestion des relations publiques et des contacts internationaux
 dans le domaine de la protection des travailleurs;
 
-Nouvelle teneur selon le ch. I de l’O du 24 avril 2002, en vigueur depuis le 1er juin 2002
-(RO 2002 1347).
-
-LF sur le travail. O 1
-
-822.111
-
 i.
 
 d’appliquer la loi et ses ordonnances dans les entreprises et les administrations fédérales;
@@ -2016,7 +2132,7 @@ j.
 d’appliquer la procédure d’approbation des plans selon les art. 7 et 8 de la loi
 dans le cadre de la procédure fédérale coordonnée fixée à l’art. 62a à 62c de
 la loi du 21 mars 1997 sur l’organisation du gouvernement et de
-l’administration28.
+l’administration30.
 
 2 Les entreprises donnent au SECO accès à leurs locaux, pour autant que l’exigent
 
@@ -2028,7 +2144,7 @@ de personnel, de formation ou d’infrastructure, dans l’impossibilité d’y 
 4 Le SECO peut prescrire l’emploi de formulaires uniformes pour les demandes,
 
 permis et approbations.
-Art. 7629
+Art. 7631
 Art. 77
 
 Décisions du SECO et mesures compensatoires
@@ -2043,11 +2159,24 @@ mesures provisionnelles.
 
 confirmées ultérieurement et motivées. Un délai est imparti à l’employeur pour
 appliquer la loi et donner confirmation des mesures prises.
+
+30
+31
+
+30
+
+RS 172.010
+Abrogé par le ch. I de l’O du 6 juillet 2011, avec effet au 1er août 2011 (RO 2002 1347).
+
+L sur le travail. O 1
+
+822.111
+
 3 Si l’employeur n’a pas appliqué les décisions ou les mesures prescrites à l’expira-
 
 tion du délai imparti, le SECO ordonne l’exécution aux frais de l’employeur et sous
 réserve de sanctions pénales.
-4 …30
+4 …32
 
 Art. 78
 
@@ -2059,25 +2188,12 @@ en partie ou en totalité contraires à la loi, le SECO donne les directives né
 S’il y a péril en la demeure ou atteinte grave à des biens juridiques, le SECO prend
 les mesures nécessaires au respect de la loi.
 
-28
-29
-30
-
-RS 172.010
-Abrogé par le ch. I de l’O du 6 juillet 2011, avec effet au 1er août 2011 (RO 2002 1347).
-Abrogé par le ch. IV 37 de l’O du 22 août 2007 relative à la mise à jour formelle du droit
-fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
-
-29
-
-822.111
-
 Section 2
-Art. 79
-
-Protection des travailleurs
 
 Cantons
+
+Art. 79
+
 Attributions
 (art. 41 LTr)
 
@@ -2124,17 +2240,26 @@ stabilité requise et garantissent leur indépendance.
 
 3 Le SECO édicte des directives fixant d’une part le niveau de la formation de base
 et de la formation complémentaire, et, d’autre part, les effectifs que chacun des
+
+32
+
+Abrogé par le ch. IV 37 de l’O du 22 août 2007 relative à la mise à jour formelle du droit
+fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
+
+31
+
+822.111
+
+Protection des travailleurs
+
 cantons est tenu d’affecter aux tâches de surveillance, en fonction du nombre
 d’entreprises, du volume et de la complexité des tâches.
-
 Art. 80
 
 Communication et présentation de rapports
 (art. 41 LTr)
 
 1 Les cantons communiquent au SECO:
-
-30
 
 a.
 
@@ -2153,10 +2278,6 @@ d.
 
 les décisions concernant les mesures d’ordre administratif, les décisions pénales et les ordonnances de non-lieu en version intégrale et motivée.
 
-LF sur le travail. O 1
-
-822.111
-
 2 Les
 
 cantons communiquent annuellement au SECO les données que requiert
@@ -2169,7 +2290,7 @@ suivent l’année de référence.
 4 L’autorité cantonale envoie au SECO un exemplaire des permis concernant la
 
 durée du travail qu’elle a délivrés et l’informe des décisions et mesures prises en
-vertu des art. 51, al. 2 et 3, 52 et 53 de la loi.31
+vertu des art. 51, al. 2 et 3, 52 et 53 de la loi.33
 
 Section 3
 
@@ -2193,11 +2314,26 @@ sept représentent les associations patronales, et sept les associations de trav
 
 d.
 
-un représente les organisations féminines.32
+un représente les organisations féminines.34
 
 2 Le directeur en charge de la Direction du travail du Secrétariat d’Etat à l’économie
 
 ou son suppléant assume la présidence.
+
+33
+34
+
+32
+
+Nouvelle teneur selon le ch. I de l’O du 24 avril 2002, en vigueur depuis le 1er juin 2002
+(RO 2002 1347).
+Nouvelle teneur selon le ch. I de l’O du 6 juillet 2011, en vigueur depuis 1er août 2011
+(RO 2002 1347).
+
+L sur le travail. O 1
+
+822.111
+
 3 Les membres de la commission sont nommés pour la période administrative appli-
 
 cable aux autorités fédérales.
@@ -2207,20 +2343,6 @@ d’experts pour l’étude de questions déterminées.
 5 Le Département fédéral de l’économie, de la formation et de la recherche édicte un
 
 règlement intérieur d’entente avec la commission.
-
-31
-32
-
-Nouvelle teneur selon le ch. I de l’O du 24 avril 2002, en vigueur depuis le 1er juin 2002
-(RO 2002 1347).
-Nouvelle teneur selon le ch. I de l’O du 6 juillet 2011, en vigueur depuis 1er août 2011
-(RO 2002 1347).
-
-31
-
-822.111
-
-Protection des travailleurs
 
 Chapitre 8 Protection et gestion des données
 Section 1
@@ -2263,7 +2385,12 @@ ou autorisée exclusivement sous forme de données rendues anonymes.
 sumé lorsque la communication de données revêt pour le destinataire une extrême
 urgence, qu’elle est effectuée dans l’intérêt de la personne concernée et que toute
 prise de position est impossible en temps utile.
+33
+
+822.111
 Art. 84
+
+Protection des travailleurs
 
 Communication de données personnelles non sensibles
 (art. 44a LTr)
@@ -2272,13 +2399,6 @@ Communication de données personnelles non sensibles
 
 20 mars 1981 sur l’assurance-accidents obtiennent la communication générale de
 données personnelles non sensibles.
-
-32
-
-LF sur le travail. O 1
-
-822.111
-
 2 Des données personnelles non sensibles peuvent également, à titre exceptionnel et
 
 sur demande motivée, être communiquées à des tiers, pour autant qu’ils puissent
@@ -2288,7 +2408,7 @@ Section 2
 
 Systèmes d’information et de documentation
 
-Art. 8533
+Art. 8535
 
 Système d’information et de documentation de la Confédération
 (art. 44b LTr, art. 96 LAA)
@@ -2342,7 +2462,9 @@ la date de l’enregistrement dans le système ainsi que la date de l’effaceme
 
 3 Le système peut contenir en outre:
 
-33
+35
+
+34
 
 a.
 
@@ -2364,12 +2486,11 @@ des sanctions pénales.
 Nouvelle teneur selon le ch. I de l’O du 6 mai 2009, en vigueur depuis le 1er juin 2009
 (RO 2009 2399).
 
-33
+L sur le travail. O 1
+
+Art. 8636
 
 822.111
-Art. 8634
-
-Protection des travailleurs
 
 Systèmes d’information et de documentation des cantons
 (art. 44b LTr)
@@ -2394,7 +2515,7 @@ c.
 
 les plans, les descriptifs de plans, les approbations des plans et les autorisations d’exploiter.
 
-Art. 8735
+Art. 8737
 
 Echange de données et sécurité des données
 (art. 44, al. 2, 44a et 44b LTr)
@@ -2429,21 +2550,20 @@ Confédération, par l’autorité compétente en la matière pour le canton.
 aux Archives fédérales, détruites cinq ans après l’expiration de leur validité. Ce délai
 ne s’applique pas aux données rendues anonymes et traitées à des fins de planification, de recherche ou de statistique.
 
-34
+36
+37
+
+Nouvelle teneur selon le ch. I de l’O du 6 mai 2009, en vigueur depuis le 1er juin 2009
+(RO 2009 2399).
+Nouvelle teneur selon le ch. I de l’O du 6 mai 2009, en vigueur depuis le 1er juin 2009
+(RO 2009 2399).
+
 35
 
-34
-
-Nouvelle teneur selon le ch. I de l’O du 6 mai 2009, en vigueur depuis le 1er juin 2009
-(RO 2009 2399).
-Nouvelle teneur selon le ch. I de l’O du 6 mai 2009, en vigueur depuis le 1er juin 2009
-(RO 2009 2399).
-
-LF sur le travail. O 1
-
+822.111
 Art. 89
 
-822.111
+Protection des travailleurs
 
 Protection des données
 (art. 16, al. 2, LPD, art. 44 à 46 LTr)
@@ -2465,7 +2585,7 @@ Dispositions finales
 Abrogation du droit en vigueur
 
 Art. 91
-L’ordonnance 1 du 14 janvier 1966 concernant la loi sur le travail36 est abrogée.
+L’ordonnance 1 du 14 janvier 1966 concernant la loi sur le travail38 est abrogée.
 
 Section 2
 
@@ -2478,7 +2598,7 @@ droit
 
 Les permis concernant la durée de travail délivrés sur la base de l’ancienne loi conserveront leur validité jusqu’à leur expiration, sans excéder toutefois la date du
 31 mars 2003.
-Art. 9337
+Art. 9339
 
 Section 3
 
@@ -2490,32 +2610,32 @@ Art. 94
 
 des données (art. 83 à 91) entrent en vigueur simultanément avec la loi fédérale du
 
+38
+39
+
 36
-37
 
 [RO 1966 85 1587 ch. II, 1969 81 ch. II let. E ch. 1 376, 1972 880, 1974 1817,
 1977 2367, 1978 1707, 1979 643, 1989 2483, 2000 187 art. 22 al. 1 ch. 8]
 Abrogé par le ch. IV 37 de l’O du 22 août 2007 relative à la mise à jour formelle du droit
 fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
 
-35
+L sur le travail. O 1
+
+822.111
+
+24 mars 2000 sur la création et l’adaptation de bases légales concernant le traitement
+de données personnelles40.
+
+40
+
+RO 2000 1891. Cette loi est entrée en vigueur le 1er sept. 2000.
+
+37
 
 822.111
 
 Protection des travailleurs
-
-24 mars 2000 sur la création et l’adaptation de bases légales concernant le traitement
-de données personnelles38.
-
-38
-
-36
-
-RO 2000 1891. Cette loi est entrée en vigueur le 1er sept. 2000.
-
-822.111
-
-LF sur le travail. O 1
 
 Annexe
 (art. 28, al. 4)
@@ -2525,43 +2645,83 @@ du travail de nuit ou du dimanche pour certains procédés
 de travail
 Il y a présomption d’indispensabilité de travail de nuit ou du dimanche à caractère
 régulier ou périodique pour les activités et dans la mesure indiquées ci-après:
-1. Industrie laitière
+
+1.
+
+Industrie laitière
+
 Travail de nuit et du dimanche pour la réception et le traitement du lait, ainsi que
 pour la fabrication de produits laitiers et pour les travaux de nettoyage qui s’y rattachent.
-2. Mouture de céréales
+
+2.
+
+Mouture de céréales
+
 Travail de nuit pour le service des installations de mouture.
-3. Fabrication de pâtes alimentaires
+
+3.
+
+Fabrication de pâtes alimentaires
+
 Travail de nuit dans les installations de production automatisées, installations de
 séchage incluses.
-4. Boulangerie et pâtisserie
+
+4.
+
+Boulangerie et pâtisserie
+
 Travail de nuit pour la production.
-5. Brasseries
+
+5.
+
+Brasseries
+
 Travail de nuit et du dimanche pour préparer le malt et pour régler la fermentation;
 Travail de nuit pour le brassage.
-6. Fabrication de papier, de papier stratifié ou traité, de carton et de cellulose
-Travail de nuit et du dimanche pour toute la production des produits de base.
-7. Imprimerie
-Travail de nuit et du dimanche pour l’impression de quotidiens et d’hebdomadaires,
-pour autant qu’ils présentent un lien étroit avec l’actualité.
-8. Fabrication de matières plastiques et de feuilles au moyen de moulage par
-injection, soufflage ou extrusion, y compris les procédés d’ennoblissement s’y
-rattachant directement
-Travail de nuit et du dimanche pour tous les procédés de fabrication directs.
 
-37
+6.
+
+Fabrication de papier, de papier stratifié ou traité, de carton et
+de cellulose
+
+Travail de nuit et du dimanche pour toute la production des produits de base.
+
+38
+
+L sur le travail. O 1
+
+7.
 
 822.111
 
-Protection des travailleurs
+Imprimerie
 
-9. Procédés de travail chimiques, physiques et biologiques
+Travail de nuit et du dimanche pour l’impression de quotidiens et d’hebdomadaires,
+pour autant qu’ils présentent un lien étroit avec l’actualité.
+
+8.
+
+Fabrication de matières plastiques et de feuilles au moyen de
+moulage par injection, soufflage ou extrusion, y compris les
+procédés d’ennoblissement s’y rattachant directement
+
+Travail de nuit et du dimanche pour tous les procédés de fabrication directs.
+
+9.
+
+Procédés de travail chimiques, physiques et biologiques
+
 Travail de nuit et du dimanche pour les procédés de travail que des raisons techniques empêchent d’interrompre;
 Travail de nuit et du dimanche pour réaliser des essais techniques ou scientifiques de
 longue durée;
 Travail de nuit et du dimanche en rapport avec les animaux de laboratoire et pour les
 activités indispensables dans des serres;
 Travail du dimanche pour prendre soin des animaux de laboratoire.
-10. Industrie textile
+
+10.
+
+Industrie textile
+
 Travail de nuit et du dimanche dans les filatures et le retordage, pour la fabrication
 de fil et de fils retors, y compris les procédés d’ennoblissement s’y rattachant directement;
 Travail de nuit et du dimanche dans les ateliers de tissage ou de tricotage et dans les
@@ -2569,14 +2729,32 @@ bonneteries pour fabriquer des tissus ou des tricots, y compris les procédés
 d’ennoblissement s’y rattachant directement;
 Travail de nuit et du dimanche dans les ateliers de broderies, y compris les procédés
 d’ennoblissement s’y rattachant directement.
-11. Industrie de la chaux et du ciment
+
+11.
+
+Industrie de la chaux et du ciment
+
 Travail de nuit et du dimanche pour toutes les opérations de mouture et de cuisson,
 ainsi que pour surveiller les installations d’alimentation en matières premières et
 d’évacuation des produits finis.
-12. Industrie céramique (tuileries, briqueteries, fabrication de céramique et de
-porcelaine)
+
+12.
+
+Industrie céramique (tuileries, briqueteries, fabrication de
+céramique et de porcelaine)
+
 Travail de nuit et du dimanche pour les procédés de cuisson et de séchage.
-13. Industrie métallurgique
+
+39
+
+822.111
+
+13.
+
+Protection des travailleurs
+
+Industrie métallurgique
+
 Travail de nuit
 –
 
@@ -2599,28 +2777,31 @@ pour le maniement d’installations de coulage sous pression ou de filage;
 Travail de nuit et du dimanche pour le maniement d’installations de traitement
 thermique.
 
-38
+14.
 
-LF sur le travail. O 1
+Construction de tunnels et de galeries
 
-822.111
-
-14. Construction de tunnels et de galeries
 Travail de nuit et du dimanche pour le creusement et les tâches imposées par la
 sécurité.
-15. Industrie horlogère
+
+15.
+
+Industrie horlogère
+
 Travail une partie du dimanche pour le contrôle des mouvements d’horlogerie mécaniques ou automatiques, leur réglage ultérieur, ainsi que pour la vérification des
 chronomètres.
-16. Industrie électronique
+
+16.
+
+Industrie électronique
+
 Travail de nuit et du dimanche pour la production de circuits intégrés (microélectronique).
-17. Industrie du verre
+
+17.
+
+Industrie du verre
+
 Travail de nuit et du dimanche pour la transformation de la matière première en
 verre.
 
-39
-
-822.111
-
 40
-
-Protection des travailleurs
