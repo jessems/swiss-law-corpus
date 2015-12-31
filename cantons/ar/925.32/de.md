@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "925.32"
 title: "Verordnung über die Tiergesundheit"
 lang: "de"
-version: "1999-01-01"
-source: "https://ar.clex.ch/api/de/texts_of_law/925.32/versions/282/show_as_json"
+version: "2016-01-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/925.32/versions/1080/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1755"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Tiergesundheit
 
 (TGV)
 
-vom 16.11.1998 (Stand 01.01.1999)
+vom 16.11.1998 (Stand 01.01.2016)
 
 Der Kantonsrat des Kantons Appenzell A.Rh.,
 
@@ -29,7 +29,7 @@ verordnet:
 
 <sup>1</sup> Die Tierseuchenpolizei wird durch das Veterinäramt unter der Leitung des Kantonstierarztes ausgeübt[^5].
 
-<sup>2</sup> Der Kantonstierarzt wird vom Regierungsrat gewählt. Das Departement Volks- und Landwirtschaft regelt seine Stellvertretung.
+<sup>2</sup> Der Kantonstierarzt wird vom Regierungsrat gewählt. Das Departement Gesundheit und Soziales regelt seine Stellvertretung. \*
 
 <sup>3</sup> Der Regierungsrat kann nach Bedarf amtliche Tierärzte[^6] für bestimmte Gebiete ernennen. Die amtlichen Tierärzte sind dem Veterinäramt unterstellt.
 
@@ -47,9 +47,9 @@ verordnet:
 
 ###### Art. 4 Viehinspektoren[^10]
 
-<sup>1</sup> Jede Gemeinde bildet einen Viehinspektionskreis. Das Departement Volks- und Landwirtschaft kann eine abweichende Einteilung vornehmen.
+<sup>1</sup> Jede Gemeinde bildet einen Viehinspektionskreis. Das Departement Gesundheit und Soziales kann eine abweichende Einteilung vornehmen. \*
 
-<sup>2</sup> Das Departement Volks- und Landwirtschaft ernennt für jeden Viehinspektionskreis einen Viehinspektor und einen Stellvertreter. Die Gemeinden unterbreiten Wahlvorschläge.
+<sup>2</sup> Das Departement Gesundheit und Soziales ernennt für jeden Viehinspektionskreis einen Viehinspektor und einen Stellvertreter. Die Gemeinden unterbreiten Wahlvorschläge. \*
 
 <sup>3</sup> Die Viehinspektoren erfüllen ihre Aufgaben nach den Weisungen des Veterinäramtes. Der Kantonstierarzt sorgt für die Ausbildung der Viehinspektoren.
 
@@ -99,7 +99,7 @@ verordnet:
 
 <sup>1</sup> Die Tiergesundheitskasse kann Entschädigungen leisten, wenn seuchenpolizeiliche Massnahmen einen Minderwert von Tieren verursachen oder wenn Tiere wegen seuchenpolizeilicher Massnahmen einer besonderen tierärztlichen Behandlung bedürfen.
 
-<sup>2</sup> Sie kann mit Bewilligung des Departements Volks- und Landwirtschaft Entschädigungen an Personen ausrichten, die wegen Sperrmassnahmen einen Erwerbsausfall erleiden und dadurch in eine Notlage geraten.
+<sup>2</sup> Sie kann mit Bewilligung des Departements Gesundheit und Soziales Entschädigungen an Personen ausrichten, die wegen Sperrmassnahmen einen Erwerbsausfall erleiden und dadurch in eine Notlage geraten. \*
 
 # (4.) IV. Förderung der Tiergesundheit
 
@@ -111,7 +111,7 @@ verordnet:
 - b) Tiergesundheitsdienste;
 - c) Forschungsprojekte über die Tiergesundheit und die Tierhaltung.
 
-<sup>2</sup> Die Zusprechung von Beiträgen bedarf der Genehmigung des Departements Volks- und Landwirtschaft.
+<sup>2</sup> Die Zusprechung von Beiträgen bedarf der Genehmigung des Departements Gesundheit und Soziales. \*
 
 # (5.) V. Verkehr, Handel und Veranstaltungen mit Tieren
 
@@ -175,7 +175,7 @@ verordnet:
 
 ###### Art. 20 Rechtsschutz
 
-<sup>1</sup> Gegen Verfügungen der seuchenpolizeilichen Organe kann innert 20 Tagen beim Departement Volks- und Landwirtschaft schriftlich Rekurs erhoben werden. Rekurse gegen Massnahmen der Seuchenbekämpfung haben keine aufschiebende Wirkung.
+<sup>1</sup> Gegen Verfügungen der seuchenpolizeilichen Organe kann innert 20 Tagen beim Departement Gesundheit und Soziales schriftlich Rekurs erhoben werden. Rekurse gegen Massnahmen der Seuchenbekämpfung haben keine aufschiebende Wirkung. \*
 
 ###### Art. 21 Ergänzende Bestimmungen
 
@@ -204,12 +204,24 @@ Lf. Nr. / Abl. 698
 | Beschluss | Inkrafttreten | Element | Änderung | Lf. Nr. / Abl. |
 |---|---|---|---|---|
 | 16.11.1998 | 01.01.1999 | Erlass | Erstfassung | 698 |
+| 11.05.2015 | 01.01.2016 | Art. 1 Abs. 2 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 4 Abs. 1 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 4 Abs. 2 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 11 Abs. 2 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 12 Abs. 2 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 20 Abs. 1 | geändert | 1287 / 2015, S. 588 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Lf. Nr. / Abl. |
 |---|---|---|---|---|
 | Erlass | 16.11.1998 | 01.01.1999 | Erstfassung | 698 |
+| Art. 1 Abs. 2 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 4 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 4 Abs. 2 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 11 Abs. 2 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 12 Abs. 2 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 20 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
 
 [^1]: TSG (SR 916.40); vgl. auch eidg. Tierseuchenverordnung vom 27. Juni 1995 (TSV; SR 916.401)
 [^2]: bGS 920.1
