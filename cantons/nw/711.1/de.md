@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "711.1"
 title: "Gesetz zur Erhaltung und Förderung der Gesundheit"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/180988/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/180990/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32114"
 format: "pdf"
 ---
@@ -960,10 +960,9 @@ Art. 51
 
 Urteilsunfähige Patientinnen und Patienten 21
 
-1 Bei urteilsunfähigen Patientinnen und Patienten richtet sich die Reihenfolge der vertretungsberechtigten Personen,
-die Behandlung in dringlichen Fällen, die Behandlung einer psychischen Störung und das Einschreiten der Kindes- und
+Bei urteilsunfähigen Patientinnen und Patienten richtet sich die Reihenfolge der vertretungsberechtigten Personen, die
+Behandlung in dringlichen Fällen, die Behandlung einer psychischen Störung und das Einschreiten der Kindes- und
 Erwachsenenschutzbehörde nach den Art. 378–381 ZGB 11 .
-
 Art. 52
 
 Urteilsfähige, nicht handlungsfähige Patientinnen und Patienten 21
@@ -1428,16 +1427,12 @@ RECHTSSCHUTZ UND STRAFBESTIMMUNGEN
 
 Art. 89
 
-Beschwerde
+Beschwerdeverfahren 24
 
-1 Verfügungen der kantonalen Ämter gemäss Art. 6–10 können binnen 20 Tagen nach erfolgter Zustellung mit
-Beschwerde bei der Direktion angefochten werden.
-2 Verfügungen der Direktion sowie des Gemeinderates können binnen 20 Tagen nach erfolgter Zustellung mit
-Beschwerde beim Regierungsrat angefochten werden.
-3 Beschwerdeentscheide der Direktion sowie Entscheide und Beschwerdeentscheide des Regierungsrates können
-binnen 20 Tagen nach erfolgter Zustellung mit Beschwerde beim Verwaltungsgericht angefochten werden.
-4 Die Beschwerde hat keine aufschiebende Wirkung.
-5 Vorbehalten bleiben die Rechtsmittel der Spezialgesetzgebung.
+1 Beschwerden gegen Verfügungen oder Entscheide, die in Anwendung dieses Erlasses ergehen, haben keine
+aufschiebende Wirkung.
+2 Im Übrigen richtet sich das Verfahren nach dem Verwaltungsrechtspflegegesetz 25 .
+3 Vorbehalten bleiben die Rechtsmittel der Spezialgesetzgebung.
 
 Art. 90
 
@@ -1445,7 +1440,6 @@ Strafbestimmungen
 
 1 Unter Vorbehalt der Strafbestimmungen des Bundesrechts wird mit Busse bis Fr. 100'000.– bestraft, wer vorsätzlich
 oder fahrlässig gegen die Art. 18, 30, 32, 34, 35, 36–38, 45, 47, 49, 50, 55, 60, 63, 71, 72, 80–86 verstösst.
-
 2 Versuch und Gehilfenschaft sind strafbar.
 3 Anstelle einer juristischen Person sind die natürlichen Personen strafbar, die für sie gehandelt haben oder hätten
 handeln sollen. Können diese nicht festgestellt werden, wird die juristische Person oder die Gesellschaft zur Bezahlung
@@ -1524,7 +1518,6 @@ Januar 1997 über die Sozialhilfe (Sozialhilfegesetz) 14 und der Vollziehungsver
 Sozialhilfegesetz betreffend die Leistungen von Investitionsbeiträgen an Heime (Sozialhilfeverordnung 2) 23 .
 2 Die bisherigen Bestimmungen kommen nur für diejenigen Pflegebetten zur Anwendung, die vor Inkrafttreten dieses
 Gesetzes erstellt wurden.
-
 3 Die Amortisation der Darlehen hat ab Inkrafttreten der Änderung vom 22. Oktober 2014 in jährlichen Raten zu
 erfolgen. Die Raten sind derart zu bemessen, dass die Darlehen per 31. Dezember 2032 vollständig getilgt sind. § 16
 der Sozialhilfeverordnung 2 23 ist nicht mehr anwendbar.
@@ -1665,3 +1658,11 @@ Fassung gemäss Landratsbeschluss vom 22. Oktober 2014, A 2014, 1856, A 2015, 52
 23
 
 A 1991, 991, 1588
+
+24
+
+Fassung gemäss Landratsbeschluss vom 27. Mai 2015, A 2015, 881, 1338; in Kraft seit 1. Januar 2016
+
+25
+
+NG 265.1
