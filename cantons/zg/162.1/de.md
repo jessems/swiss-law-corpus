@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "162.1"
 title: "Gesetz über den Rechtsschutz in Verwaltungssachen"
 lang: "de"
-version: "2014-05-03"
-source: "https://bgs.zg.ch/api/de/texts_of_law/162.1/versions/1314/show_as_json"
+version: "2016-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/162.1/versions/1470/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21054"
 format: "lexwork"
 ---
@@ -13,13 +13,13 @@ format: "lexwork"
 
 Gesetz<br>über den Rechtsschutz in Verwaltungssachen
 
-(Verwaltungsrechtspflegegesetz)
+(Verwaltungsrechtspflegegesetz; VRG)
 
-Vom 1. April 1976 (Stand 3. Mai 2014)
+Vom 1. April 1976 (Stand 1. Januar 2016)
 
 Der Kantonsrat des Kantons Zug,
 
-gestützt auf § 55<sup>bis</sup> der Kantonsverfassung[^1],
+gestützt auf § 41 Abs. 1 Bst. b der Kantonsverfassung[^1], \*
 
 beschliesst:
 
@@ -50,6 +50,10 @@ beschliesst:
 <sup>1</sup> Auf die sonstigen Körperschaften und Anstalten des kantonalen öffentlichen Rechtes, auf Beauftragte von Behörden sowie auf Private und privatrechtliche Organisationen, die öffentliche Aufgaben erfüllen und Entscheidungsbefugnisse haben, findet das Gesetz sinngemäss Anwendung.
 
 ## 1.2. Begriffe
+
+###### § 3a \* Eingaben
+
+<sup>1</sup> Als Eingaben im Sinne dieses Gesetzes gelten Vorkehren der Parteien in einem Verfahren vor Verwaltungsbehörden des Kantons und der Gemeinden sowie vor dem kantonalen Verwaltungsgericht, die auf eine bestimmte Rechtswirkung gerichtet sind.
 
 ###### § 4 Entscheide
 
@@ -96,6 +100,32 @@ beschliesst:
 
 <sup>4</sup> Eine Partei hat ein Ausstandsbegehren schriftlich einzureichen, sobald sie vom Ausstandsgrund Kenntnis erhalten hat. Die den Ausstand begründenden Tatsachen sind glaubhaft zu machen.
 
+## 2.2a. Elektronische Eingaben und Zugriff auf E-Government-Dienstleistungen \*
+
+###### § 9a \* Zulässigkeit elektronischer Eingaben
+
+<sup>1</sup> Eingaben können elektronisch eingereicht werden, wenn die Behörde die elektronische Übermittlung im betreffenden Verfahren anbietet.
+
+###### § 9b \* Modalitäten der elektronischen Eingabe
+
+<sup>1</sup> Elektronische Eingaben können online oder mit der elektronischen Identifikationslösung des Kantons Zug eingereicht werden. Eingaben, für welche die schriftliche Form gesetzlich vorgeschrieben ist, sind mit der elektronischen Identifikationslösung des Kantons Zug unter Verwendung von Transaktionscodes oder einer elektronischen Signatur gemäss Vorgaben des Bundesrechts[^4] zu übermitteln. Rechtsmittel und Rechtsbehelfe können über eine nach Bundesrecht[^5] anerkannte Zustellplattform eingereicht werden.
+
+<sup>2</sup> Die Behörde kann in begründeten Ausnahmefällen verlangen, dass die auf elektronischem Weg eingereichte Eingabe und die zugehörigen Dokumente in Papierform nachgereicht werden. Ferner kann sie einzelne Typen von Dokumenten, die sich aus technischen oder betrieblichen Gründen nicht für eine elektronische Übermittlung eignen, von der elektronischen Eingabe ausnehmen.
+
+<sup>3</sup> Der Regierungsrat regelt die Anforderungen an die elektronische Eingabe, insbesondere die zulässigen Kommunikationskanäle, das zum Betrieb der elektronischen Identifikationslösung erforderliche Benutzerkonto, die dafür notwendigen Personendaten und Identifikatoren sowie deren Bearbeitung, die Protokollierung und die zu verwendende elektronische Signatur. Die Zustellung der Kundennummer sowie des Initialpassworts für die Aktivierung des Benutzerkontos erfolgt mit zwei separaten Briefsendungen, wobei das Initialpasswort per Einschreiben zugestellt wird.
+
+###### § 9c \* Zugriff auf eigene Geschäftsfälle und Daten
+
+<sup>1</sup> Die Behörde kann den elektronischen Zugriff auf eigene Geschäftsfälle und Daten anbieten. Der Zugriff erfolgt mittels der elektronischen Identifikationslösung des Kantons Zug.
+
+###### § 9d \* Haftung für die Zugangskennung und das Einmalpasswort
+
+<sup>1</sup> Nutzerinnen und Nutzer der elektronischen Identifikationslösung des Kantons Zug haften für Schäden aus dem Missbrauch ihrer Zugangskennung und ihres Einmalpassworts.
+
+<sup>2</sup> Die Haftung entfällt, wenn die Nutzerinnen und Nutzer glaubhaft darlegen können, dass sie die nach den Umständen notwendigen und zumutbaren Sicherheitsvorkehrungen getroffen haben, um den Missbrauch ihrer Zugangskennung und ihres Einmalpassworts zu verhindern.
+
+<sup>3</sup> Der Regierungsrat regelt die Sicherheitsvorkehrungen im Sinne von Abs 2.
+
 ## 2.3. Fristen
 
 ###### § 10 Berechnung
@@ -130,7 +160,7 @@ beschliesst:
 
 ###### § 14 Untersuchungsprinzip – Ergänzende Bestimmungen
 
-<sup>1</sup> Für das Beweisverfahren, insbesondere die Zeugnispflicht, das Zeugnisverweigerungsrecht, die Urkundenedition, den Augenschein, die Sachverständigen und die Sanktionen bei Nichtbefolgung von Pflichten im Beweisverfahren, gelten sinngemäss die entsprechenden Bestimmungen der Schweizerischen Zivilprozessordnung (ZPO) vom 19. Dezember 2008[^4].
+<sup>1</sup> Für das Beweisverfahren, insbesondere die Zeugnispflicht, das Zeugnisverweigerungsrecht, die Urkundenedition, den Augenschein, die Sachverständigen und die Sanktionen bei Nichtbefolgung von Pflichten im Beweisverfahren, gelten sinngemäss die entsprechenden Bestimmungen der Schweizerischen Zivilprozessordnung (ZPO) vom 19. Dezember 2008[^6].
 
 <sup>2</sup> Die Beweisvorschriften der Steuergesetzgebung bleiben vorbehalten.
 
@@ -147,6 +177,8 @@ beschliesst:
 ###### § 16 Akteneinsicht
 
 <sup>1</sup> Die Parteien haben Anspruch auf Einsicht in die Akten, soweit nicht überwiegende öffentliche oder private Interessen entgegenstehen.
+
+<sup>1a</sup> Die Behörde kann Akten auf elektronischem Weg zur Einsichtnahme freigeben oder zustellen, wenn die Partei ausdrücklich damit einverstanden ist. \*
 
 <sup>2</sup> Die Verweigerung der Einsichtnahme ist in den Akten zu vermerken. Der wesentliche Inhalt eines Aktenstückes, in das die Einsicht verweigert wird, muss soweit mitgeteilt werden, als es ohne Verletzung der zu schützenden Interessen möglich ist.
 
@@ -182,6 +214,8 @@ beschliesst:
 ###### § 21 Mitteilung
 
 <sup>1</sup> Der Entscheid ist den Parteien durch die Post zuzustellen.
+
+<sup>1a</sup> Die Eröffnung kann auf elektronischem Weg erfolgen, wenn die Partei ausdrücklich damit einverstanden ist. Entscheide sind mit einer elektronischen Signatur gemäss Vorgaben des Bundesrechts[^7] zu versehen. Der Regierungsrat regelt die Anforderungen an die elektronische Eröffnung. \*
 
 <sup>2</sup> Teilentscheide sind möglichst gemeinsam zu eröffnen. Die Koordinationspflicht obliegt in der Regel der für das Leitverfahren zuständigen Behörde, namentlich der Baubewilligungsbehörde. \*
 
@@ -582,7 +616,7 @@ können die Kosten herabgesetzt oder ganz erlassen werden.
 
 <sup>1</sup> Das Verwaltungsgericht ist die kantonale Rekursbehörde in kantonalen und gemeindlichen Steuersachen.
 
-<sup>2</sup> Für den Steuerrekurs gelten die besondern Bestimmungen des Steuergesetzes[^5].
+<sup>2</sup> Für den Steuerrekurs gelten die besondern Bestimmungen des Steuergesetzes[^8].
 
 ###### § 75 Nach Bundesrecht
 
@@ -596,8 +630,8 @@ können die Kosten herabgesetzt oder ganz erlassen werden.
 
 <sup>1</sup> Das Verwaltungsgericht beurteilt letztinstanzlich Streitigkeiten vorwiegend vermögensrechtlicher Art nach kantonalem Recht, insbesondere:
 
-- 1. Beschwerden gegen Verfügungen der Familienausgleichskassen nach dem Gesetz über die Kinderzulagen[^6];
-- 2. \* Beschwerden gegen Entscheide der Schätzungskommission nach dem Planungs- und Baugesetz[^7].
+- 1. Beschwerden gegen Verfügungen der Familienausgleichskassen nach dem Gesetz über die Kinderzulagen[^9];
+- 2. \* Beschwerden gegen Entscheide der Schätzungskommission nach dem Planungs- und Baugesetz[^10].
 - 3. \* …
 - 4. \* …
 - 5. \* …
@@ -648,7 +682,7 @@ können die Kosten herabgesetzt oder ganz erlassen werden.
 - 1. vermögensrechtliche Ansprüche Privater gegen Kanton oder Gemeinden, soweit sie sich auf öffentliches Recht stützen und die Gesetzgebung nicht eine andere Behörde als erste Instanz bezeichnet hat;
 - 2. \* …
 - 3. Streitigkeiten aus Konzessionen zwischen einer Körperschaft des öffentlichen Rechts und dem Konzessionär oder zwischen Konzessionären unter sich;
-- 4. Streitigkeiten zwischen dem Beliehenen und andern Nutzungsberechtigten oder der Verleihungsbehörde nach dem Bundesgesetz über die Nutzbarmachung der Wasserkräfte.[^8]
+- 4. Streitigkeiten zwischen dem Beliehenen und andern Nutzungsberechtigten oder der Verleihungsbehörde nach dem Bundesgesetz über die Nutzbarmachung der Wasserkräfte.[^11]
 
 ###### § 82 Zuständigkeit – Versicherungsstreitigkeiten
 
@@ -717,7 +751,7 @@ können die Kosten herabgesetzt oder ganz erlassen werden.
 
 ###### § 94 Geld- und Sicherheitsleistungen
 
-<sup>1</sup> Auf Geldzahlung oder Sicherheitsleistung lautende Entscheide von Verwaltungsbehörden stehen vollstreckbaren gerichtlichen Urteilen im Sinne von Art. 80 des Schuldbetreibungs- und Konkursgesetzes[^9] gleich.
+<sup>1</sup> Auf Geldzahlung oder Sicherheitsleistung lautende Entscheide von Verwaltungsbehörden stehen vollstreckbaren gerichtlichen Urteilen im Sinne von Art. 80 des Schuldbetreibungs- und Konkursgesetzes[^12] gleich.
 
 ###### § 95 Sonstige Leistungen
 
@@ -731,7 +765,7 @@ können die Kosten herabgesetzt oder ganz erlassen werden.
 
 <sup>1</sup> Die Behörde kann die für den Fall des Ungehorsams gesetzlich vorgesehene Strafe androhen.
 
-<sup>2</sup> Enthält der angewendete Erlass keine Strafbestimmungen, so kann die in Art. 292 des Schweizerischen Strafgesetzbuches[^10] vorgesehene Strafe angedroht werden. \*
+<sup>2</sup> Enthält der angewendete Erlass keine Strafbestimmungen, so kann die in Art. 292 des Schweizerischen Strafgesetzbuches[^13] vorgesehene Strafe angedroht werden. \*
 
 # 6. Schluss- und Übergangsbestimmungen
 
@@ -739,11 +773,11 @@ können die Kosten herabgesetzt oder ganz erlassen werden.
 
 ###### § 97
 
-<sup>1</sup> Folgende Erlasse werden geändert:[^11]
+<sup>1</sup> Folgende Erlasse werden geändert:[^14]
 
 ###### § 98 Generalklausel
 
-<sup>1</sup> Hinweise in der geltenden Gesetzgebung auf das Gesetz über das Beschwerdeverfahren vor dem Regierungsrat[^12] gelten als Hinweise auf das vorliegende Gesetz.
+<sup>1</sup> Hinweise in der geltenden Gesetzgebung auf das Gesetz über das Beschwerdeverfahren vor dem Regierungsrat[^15] gelten als Hinweise auf das vorliegende Gesetz.
 
 <sup>2</sup> Wo in der geltenden Gesetzgebung die kantonale Rekurskommission oder die Steuerrekurskommission genannt werden, sind diese Ausdrücke durch «Verwaltungsgericht» zu ersetzen.
 
@@ -753,9 +787,9 @@ können die Kosten herabgesetzt oder ganz erlassen werden.
 
 <sup>1</sup> Auf den Zeitpunkt des Inkrafttretens dieses Gesetzes sind alle mit ihm in Widerspruch stehenden Bestimmungen aufgehoben, insbesondere:
 
-- 1. das Gesetz über das Beschwerdeverfahren vor dem Regierungsrat vom 25. April 1949[^13];
-- 2. die Verordnung über das Verfahren vor der kantonalen Rekurskommission vom 30. Januar 1962[^14];
-- 3. die Verordnung über die Organisation und das Verfahren des kantonalen Versicherungsgerichtes in Militärversicherungssachen vom 23. Dezember 1949[^15].
+- 1. das Gesetz über das Beschwerdeverfahren vor dem Regierungsrat vom 25. April 1949[^16];
+- 2. die Verordnung über das Verfahren vor der kantonalen Rekurskommission vom 30. Januar 1962[^17];
+- 3. die Verordnung über die Organisation und das Verfahren des kantonalen Versicherungsgerichtes in Militärversicherungssachen vom 23. Dezember 1949[^18].
 
 ## 6.3. Übergangsbestimmungen
 
@@ -763,7 +797,7 @@ können die Kosten herabgesetzt oder ganz erlassen werden.
 
 <sup>1</sup> Dieses Gesetz tritt am 1. Januar 1977 in Kraft.
 
-<sup>2</sup> [^16]
+<sup>2</sup> [^19]
 
 ###### § 101 Anhängige Verfahren
 
@@ -779,7 +813,7 @@ können die Kosten herabgesetzt oder ganz erlassen werden.
 
 <sup>1</sup> Alle Rechtsmittelfristen, die am 1. Januar 1977 beginnen oder noch nicht abgelaufen sind, richten sich nach dem für den Rechtsuchenden günstigeren Recht.
 
-###### § 104 Volksabstimmung[^17]
+###### § 104 Volksabstimmung[^20]
 
 Angenommen in der Volksabstimmung vom 13. Juni 1976 (GS 20, 726).
 
@@ -852,20 +886,38 @@ GS 20, 693
 | 23.05.2013 | 03.08.2013 | § 40 Abs. 1 | geändert | GS 2013/042 |
 | 30.01.2014 | 03.05.2014 | § 61 Abs. 1, 2. | geändert | GS 2014/015 |
 | 30.01.2014 | 03.05.2014 | § 61 Abs. 1, 3. | eingefügt | GS 2014/015 |
+| 30.10.2014 | 01.01.2016 | Ingress | geändert | GS 2015/046 |
+| 30.10.2014 | 01.01.2016 | § 3a | eingefügt | GS 2015/046 |
+| 30.10.2014 | 01.01.2016 | Titel 2.2a. | eingefügt | GS 2015/046 |
+| 30.10.2014 | 01.01.2016 | § 9a | eingefügt | GS 2015/046 |
+| 30.10.2014 | 01.01.2016 | § 9b | eingefügt | GS 2015/046 |
+| 30.10.2014 | 01.01.2016 | § 9c | eingefügt | GS 2015/046 |
+| 30.10.2014 | 01.01.2016 | § 9d | eingefügt | GS 2015/046 |
+| 30.10.2014 | 01.01.2016 | § 16 Abs. 1a | eingefügt | GS 2015/046 |
+| 30.10.2014 | 01.01.2016 | § 21 Abs. 1a | eingefügt | GS 2015/046 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 01.04.1976 | 01.01.1977 | Erstfassung | GS 20, 693 |
+| Ingress | 30.10.2014 | 01.01.2016 | geändert | GS 2015/046 |
+| § 3a | 30.10.2014 | 01.01.2016 | eingefügt | GS 2015/046 |
 | § 9 | 26.08.2010 | 01.01.2011 | totalrevidiert | GS 30, 619 |
+| Titel 2.2a. | 30.10.2014 | 01.01.2016 | eingefügt | GS 2015/046 |
+| § 9a | 30.10.2014 | 01.01.2016 | eingefügt | GS 2015/046 |
+| § 9b | 30.10.2014 | 01.01.2016 | eingefügt | GS 2015/046 |
+| § 9c | 30.10.2014 | 01.01.2016 | eingefügt | GS 2015/046 |
+| § 9d | 30.10.2014 | 01.01.2016 | eingefügt | GS 2015/046 |
 | § 10 Abs. 3 | 28.08.2008 | 01.01.2009 | eingefügt | GS 29, 933 |
 | § 10 Abs. 4 | 28.08.2008 | 01.01.2009 | eingefügt | GS 29, 933 |
 | § 13 Abs. 2 | 28.08.2008 | 01.01.2009 | geändert | GS 29, 933 |
 | § 14a | 29.01.1998 | 01.07.1998 | eingefügt | GS 26, 45 |
+| § 16 Abs. 1a | 30.10.2014 | 01.01.2016 | eingefügt | GS 2015/046 |
 | § 19 | 28.08.2008 | 01.01.2009 | totalrevidiert | GS 29, 933 |
 | § 20 Abs. 2 | 28.08.2008 | 01.01.2009 | eingefügt | GS 29, 933 |
 | § 20 Abs. 3 | 28.08.2008 | 01.01.2009 | eingefügt | GS 29, 933 |
+| § 21 Abs. 1a | 30.10.2014 | 01.01.2016 | eingefügt | GS 2015/046 |
 | § 21 Abs. 2 | 29.01.1998 | 01.07.1998 | geändert | GS 26, 45 |
 | § 21a | 28.08.2008 | 01.01.2009 | eingefügt | GS 29, 933 |
 | § 22 Abs. 2 | 28.06.1990 | 01.01.1991 | geändert | GS 23, 621 |
@@ -924,17 +976,20 @@ GS 20, 693
 [^1]: BGS 111.1
 [^2]: BGS 171.1
 [^3]: BGS 151.1
-[^4]: SR 272
-[^5]: Vgl. die §§ 87 ff. des G vom 7. Dez. 1946 über die Kantons- und Gemeindesteuern (BGS 632.1).
-[^6]: BGS 844.4
-[^7]: BGS 721.11
-[^8]: BG vom 22. Dez. 1916 über die Nutzbarmachung der Wasserkräfte (SR 721.80).
-[^9]: BG vom 11. April 1889 über Schuldbetreibung und Konkurs (SR 281.1).
-[^10]: SR 311.0
-[^11]: Die Änderungen wurden in die einzelnen Erlasse publiziert.
-[^12]: G vom 25. April 1949 über das Beschwerdeverfahren vor dem Regierungsrat (GS 16, 301).
-[^13]: G vom 25. April 1949 über das Beschwerdeverfahren vor dem Regierungsrat (GS 16, 301).
-[^14]: GS 18, 247
-[^15]: GS 16, 359
-[^16]: Gegenstandslose UeB.
-[^17]: Gegenstandslose UeB.
+[^4]: SR 943.03
+[^5]: SR 272.1
+[^6]: SR 272
+[^7]: SR 943.03
+[^8]: Vgl. die §§ 87 ff. des G vom 7. Dez. 1946 über die Kantons- und Gemeindesteuern (BGS 632.1).
+[^9]: BGS 844.4
+[^10]: BGS 721.11
+[^11]: BG vom 22. Dez. 1916 über die Nutzbarmachung der Wasserkräfte (SR 721.80).
+[^12]: BG vom 11. April 1889 über Schuldbetreibung und Konkurs (SR 281.1).
+[^13]: SR 311.0
+[^14]: Die Änderungen wurden in die einzelnen Erlasse publiziert.
+[^15]: G vom 25. April 1949 über das Beschwerdeverfahren vor dem Regierungsrat (GS 16, 301).
+[^16]: G vom 25. April 1949 über das Beschwerdeverfahren vor dem Regierungsrat (GS 16, 301).
+[^17]: GS 18, 247
+[^18]: GS 16, 359
+[^19]: Gegenstandslose UeB.
+[^20]: Gegenstandslose UeB.
