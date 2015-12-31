@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "932.11"
 title: "Verordnung über die Jagd und den Schutz wildlebender Säugetiere und Vögel"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/108139/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/108144/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20409"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ Verordnung
 über die Jagd und den Schutz wildlebender Säugetiere und
 Vögel
 (Jagdverordnung)
-Vom 21. Mai 1991 (Stand 1. Januar 2012)
+Vom 21. Mai 1991 (Stand 1. Januar 2016)
 
 Der Regierungsrat des Kantons Zug,
 in Vollziehung des Gesetzes über die Jagd und den Schutz wildlebender
@@ -464,7 +464,8 @@ Die Direktion des Innern richtet nach Massgabe der Arbeits- und Materialaufwendu
 Wildschadenverhütungsmassnahmen im Wald sind nur beitragsberechtigt,
 wenn sie vom Amt für Wald und Wild angeordnet worden sind. *
 3
-Bei Massnahmen, die Kosten von mutmasslich über Fr. 2000.– verursachen, ist das Beitragsgesuch im Voraus einzureichen.
+Beitragsgesuche für Wildschadenverhütungsmassnahmen sind dem Amt
+für Wald und Wild zuhanden der Jahresplanung Waldmanagement im Voraus einzureichen. *
 § 38
 Wildschadenvergütung
 1
@@ -492,10 +493,7 @@ Aufgaben der Jagdpolizei
 1
 Die Jagdpolizeiorgane sorgen für die notwendigen Massnahmen zum
 Schutz des Wildes und zur Erhaltung seiner Lebensräume.
-2
-Sie sind verpflichtet, alle Jagdrechtsverletzungen zur Anzeige zu bringen
-und die geeigneten Massnahmen zur Ermittlung des Täters, zur Feststellung
-des Sachverhalts, zur Sicherung der Beweismittel sowie zur Abwehr weiteren Schadens zu ergreifen.
+
 1)
 
 BGS 162.1
@@ -503,8 +501,12 @@ BGS 162.1
 11
 
 932.11
-3
+2
 
+Sie sind verpflichtet, alle Jagdrechtsverletzungen zur Anzeige zu bringen
+und die geeigneten Massnahmen zur Ermittlung des Täters, zur Feststellung
+des Sachverhalts, zur Sicherung der Beweismittel sowie zur Abwehr weiteren Schadens zu ergreifen.
+3
 Wildhüter sind berechtigt, auf ihren Dienstgängen eine Schusswaffe zu tragen.
 § 41
 Auskunftspflicht
@@ -554,14 +556,14 @@ galte Geissen und Schmaltiere; Fr. 300.–
 Jährlinge und Kitze: Fr. 200.–
 d) * Wildschweine: Fr. 600.–
 e) * Hasen: Fr. 150.–
+12
+
+932.11
 f) * Füchse, Dachse und Steinmarder: Fr. 100.–
 g) * Iltisse: Fr. 300.–
 h) * Baummarder: Fr. 200.–
 i) * Biber: Fr. 1 500.–
 k) * übrige wildlebende Säugetierarten: Fr. 100.– bis Fr. 5 000.–
-12
-
-932.11
 l) * Auerwild: Fr. 4 000.–
 m) * übrige wildlebende Vogelarten: Fr. 100.– bis Fr. 2 500.–
 2
@@ -588,6 +590,16 @@ Aufhebung bisherigen Rechts
 Mit dem Inkrafttreten dieser Verordnung werden die Vollziehungsverordnung zum Gesetz über Jagd und Vogelschutz vom 25. Juni 19581) sowie die
 Verordnung über die Abschätzung und Vergütung von Wildschäden vom
 1. August 19582) aufgehoben.
+
+1)
+2)
+
+GS 17, 483
+GS 17, 499
+
+13
+
+932.11
 § 46
 Änderung bisherigen Rechts
 1
@@ -597,21 +609,15 @@ wird wie folgt geändert:3)
 Inkrafttreten
 1
 Diese Verordnung tritt auf den 1. Juni 1991 in Kraft.
-1)
-2)
-3)
 
-GS 17, 483
-GS 17, 499
-Die Änderungen sind im Reglement aufgenommen; sie werden hier nicht mehr publiziert
-(vgl. BGS 932.13).
-
-13
-
-932.11
 Vom Eidg. Departement des Innern genehmigt am 21. August 1991.
 
+3)
+
 14
+
+Die Änderungen sind im Reglement aufgenommen; sie werden hier nicht mehr publiziert
+(vgl. BGS 932.13).
 
 932.11
 
@@ -1044,6 +1050,7 @@ Beschluss
 08.03.2011
 08.03.2011
 08.03.2011
+25.08.2015
 
 Inkrafttreten
 01.01.2009
@@ -1072,6 +1079,7 @@ Inkrafttreten
 01.01.2012
 01.01.2012
 01.01.2012
+01.01.2016
 
 Element
 § 43 Abs. 1, i)
@@ -1100,6 +1108,7 @@ Element
 § 39 Abs. 2
 § 39 Abs. 3
 § 42 Abs. 1
+§ 37 Abs. 3
 
 Änderung
 geändert
@@ -1111,6 +1120,7 @@ geändert
 geändert
 geändert
 eingefügt
+geändert
 geändert
 geändert
 geändert
@@ -1156,6 +1166,7 @@ GS 31, 71
 GS 31, 71
 GS 31, 71
 GS 31, 71
+GS 2015/055
 
 17
 
@@ -1568,6 +1579,7 @@ Element
 § 37 Abs. 1
 § 37 Abs. 2
 § 37 Abs. 2
+§ 37 Abs. 3
 § 38 Abs. 2
 § 39 Abs. 1
 § 39 Abs. 1
@@ -1598,6 +1610,7 @@ Beschluss
 22.12.1998
 23.02.1999
 08.03.2011
+25.08.2015
 07.09.1994
 09.12.1998
 08.03.2011
@@ -1626,6 +1639,7 @@ Inkrafttreten
 01.01.1999
 01.04.1999
 01.01.2012
+01.01.2016
 07.09.1994
 01.01.1999
 01.01.2012
@@ -1675,6 +1689,7 @@ geändert
 geändert
 geändert
 geändert
+geändert
 eingefügt
 
 GS Fundstelle
@@ -1682,6 +1697,7 @@ GS 31, 71
 GS 26, 191
 GS 26, 327
 GS 31, 71
+GS 2015/055
 GS 24, 473
 GS 26, 251
 GS 31, 71
