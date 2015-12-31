@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "177.22"
 title: "Verordnung des Grossen Rates über die Besoldung des Staatspersonals"
 lang: "de"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/91377/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/91390/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18370"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung des Grossen Rates über die Besoldung des
 Staatspersonals (Besoldungsverordnung)
-vom 18. November 1998 (Stand 1. August 2013)
+vom 18. November 1998 (Stand 1. Januar 2016)
 
 1. Allgemeine Bestimmungen
 1.1. Grundlagen
@@ -378,8 +378,7 @@ der Grundbesoldung.
 3 Die Mitglieder des Regierungsrates dürfen Verwaltungsorganen wirtschaftlicher
 oder gemeinnütziger Unternehmungen und Organisationen nur angehören, wenn
 eine Vertretung im Interesse des Kantons liegt. Im Rechenschaftsbericht ist aufzuführen, welchen Verwaltungsorganen die Mitglieder des Regierungsrates angehören.
-Die Einkünfte aus solchen Mandaten, abgesehen von ordentlichen Sitzungsgeldern
-und Spesenvergütungen, fallen in die Staatskasse.
+Die Einkünfte aus solchen Mandaten fallen in die Staatskasse. *
 § 33 *
 Kantonale Gerichte
 1 Es beziehen als Grundbesoldung in Prozenten des Maximums der obersten Besoldungsklasse:
@@ -521,6 +520,7 @@ Erlass
 § 22 Abs. 3
 § 31 Abs. 3
 § 31 Abs. 4
+§ 32 Abs. 3
 § 33
 § 33
 § 33 Abs. 1, 3.
@@ -543,7 +543,6 @@ Titel 2.2.
 § 39b
 § 39b
 § 39b Abs. 4
-Anhang 1
 
 Beschluss
 18.11.1998
@@ -565,6 +564,7 @@ Beschluss
 25.04.2007
 22.10.2003
 22.10.2003
+22.04.2015
 28.03.2001
 21.03.2007
 12.06.2013
@@ -587,7 +587,6 @@ Beschluss
 22.10.2003
 22.06.2005
 12.06.2013
-12.06.2013
 
 Inkrafttreten
 01.01.2000
@@ -609,6 +608,7 @@ Inkrafttreten
 01.01.2007
 01.06.2004
 01.06.2004
+01.01.2016
 01.05.2001
 01.01.2008
 01.08.2013
@@ -630,7 +630,6 @@ Inkrafttreten
 01.01.2004
 01.01.2004
 01.07.2005
-01.08.2013
 01.08.2013
 
 Änderung
@@ -656,17 +655,18 @@ eingefügt
 geändert
 geändert
 geändert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
 geändert
 aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
 eingefügt
 geändert
 geändert
@@ -675,8 +675,6 @@ eingefügt
 eingefügt
 geändert
 eingefügt
-Name und Inhalt
-geändert
 
 Amtsblatt
 ABl. 49/1998
@@ -698,6 +696,7 @@ ABl. 49/1998
 18/2007
 43/2003
 43/2003
+18/2015
 14/2001
 13/2007
 25/2013
@@ -720,15 +719,27 @@ ABl. 49/1998
 43/2003
 25/2005
 25/2013
-25/2013
 
 13
 
 177.22
+Element
+Anhang 1
 
 14
 
 Besoldungsverordnung (BesVO)
+
+Beschluss
+12.06.2013
+
+Inkrafttreten
+01.08.2013
+
+Änderung
+Amtsblatt
+Name und Inhalt 25/2013
+geändert
 
 177.22
 
@@ -995,7 +1006,7 @@ Lohnklasse
 02
 01
 
-Jahresgrundbesoldung inklusive 13.Monatslohn1)
+Jahresgrundbesoldung inklusive 13.Monatslohn 1)
 Minimum
 Maximum
 128 297
@@ -1054,6 +1065,7 @@ Maximum
 49 985
 
 1) Diese Beträge basieren auf dem Indexstand von 101,8 Punkten (Basis 1993) und
-sind, teilbar durch 13, auf ganze Franken gerundet.
+
+sind, teilbar durch 13, auf ganze Fr. gerundet. Link: Aktueller Stand Lohntabelle
 
 1
