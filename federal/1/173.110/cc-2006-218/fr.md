@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/218"
 title: "Loi du 17 juin 2005 sur le Tribunal fédéral (LTF)"
 short: "LTF"
 lang: "fr"
-version: "2015-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/218/20151101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-218-20151101-fr-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/218/20160101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-218-20160101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur le Tribunal fédéral
 173.110
 
 (LTF)
-du 17 juin 2005 (Etat le 1er novembre 2015)
+du 17 juin 2005 (Etat le 1er janvier 2016)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 188 à 191c de la Constitution1,
@@ -239,12 +239,14 @@ Cour plénière
 a.
 
 d’édicter les règlements relatifs à l’organisation et à l’administration du tribunal, à la répartition des affaires, à l’exercice de la surveillance sur le Tribunal pénal fédéral et le Tribunal administratif fédéral, à la résolution de
-conflits entre les juges, à l’information, aux émoluments judiciaires, aux dépens alloués aux parties et aux indemnités allouées aux mandataires d’office,
-aux experts et aux témoins;
+conflits entre les juges, à l’information, aux émoluments judiciaires, aux
+dépens alloués aux parties et aux indemnités allouées aux mandataires
+d’office, aux experts et aux témoins;
 
 b.
 
-de procéder aux nominations que le règlement n’attribue pas à un autre organe du tribunal;
+de procéder aux nominations que le règlement n’attribue pas à un autre
+organe du tribunal;
 
 c.
 
@@ -473,7 +475,8 @@ Infrastructure
 
 1 Le Département fédéral des finances met à la disposition du Tribunal fédéral les
 
-bâtiments utilisés par celui-ci, les gère et les entretient. Il prend en compte de manière appropriée les besoins du tribunal.
+bâtiments utilisés par celui-ci, les gère et les entretient. Il prend en compte de
+manière appropriée les besoins du tribunal.
 2 Le Tribunal fédéral couvre de manière autonome ses besoins en biens et presta-
 
 tions dans le domaine de la logistique.
@@ -484,7 +487,8 @@ Celle-ci peut prévoir sur des points particuliers une répartition des compéte
 s’écarte de celle prévue aux alinéas précédents.
 Art. 25b7
 
-Protection des données lors de l’utilisation de l’infrastructure électronique
+Protection des données lors de l’utilisation de l’infrastructure
+électronique
 
 1 Les art. 57i à 57q de la loi du 21 mars 1997 sur l’organisation du gouvernement et
 
@@ -515,7 +519,7 @@ Introduit par le ch. I 1 de la LF du 23 juin 2006 concernant la mise à jour de 
 totale de l’organisation judiciaire fédérale, en vigueur depuis le 1er janv. 2007
 (RO 2006 4213; FF 2006 2969).
 Introduit par le ch. II 1 de la LF du 1er oct. 2010 (Protection des données lors de
-l’utilisation de l’infrastructure électronique), en vigueur depuis le 1er avril 2012
+l’utilisation de l’infrastructure électronique), en vigueur depuis le 1er avr. 2012
 (RO 2012 941; FF 2009 7693).
 RS 172.010
 Nouvelle teneur selon le ch. 1 de l’annexe à la LF du 14 déc. 2012, en vigueur depuis le
@@ -642,7 +646,8 @@ s’ils ont un intérêt personnel dans la cause;
 b.
 
 s’ils ont agi dans la même cause à un autre titre, notamment comme membre
-d’une autorité, comme conseil d’une partie, comme expert ou comme témoin;
+d’une autorité, comme conseil d’une partie, comme expert ou comme
+témoin;
 
 c.
 
@@ -651,7 +656,8 @@ durablement ménage commun avec une partie, son mandataire ou une personne qui a
 
 d.
 
-s’ils sont parents ou alliés en ligne directe ou, jusqu’au troisième degré inclus, en ligne collatérale avec une partie, son mandataire ou une personne
+s’ils sont parents ou alliés en ligne directe ou, jusqu’au troisième degré
+inclus, en ligne collatérale avec une partie, son mandataire ou une personne
 qui a agi dans la même cause comme membre de l’autorité précédente;
 
 e.
@@ -769,7 +775,8 @@ sions, les motifs et les moyens de preuve, et être signés.
 2 Les motifs doivent exposer succinctement en quoi l’acte attaqué viole le droit. Si le
 
 recours n’est recevable que lorsqu’il soulève une question juridique de principe ou
-porte sur un cas particulièrement important au sens de l’art. 84 ou 84a, il faut exposer en quoi l’affaire remplit la condition exigée.13
+qu’il porte sur un cas particulièrement important pour d’autres motifs, il faut exposer
+en quoi l’affaire remplit la condition exigée.13 14
 3 Les pièces invoquées comme moyens de preuve doivent être jointes au mémoire,
 
 pour autant qu’elles soient en mains de la partie; il en va de même de la décision
@@ -783,14 +790,14 @@ dans lequel les mémoires et pièces peuvent lui être communiqués par voie él
 prescrites font défaut, ou si le mandataire n’est pas autorisé, le Tribunal fédéral
 impartit un délai approprié à la partie pour remédier à l’irrégularité et l’avertit qu’à
 défaut le mémoire ne sera pas pris en considération.
-6 Si le mémoire est illisible, inconvenant, incompréhensible ou prolixe ou qu’il n’est
-
-pas rédigé dans une langue officielle, le Tribunal fédéral peut le renvoyer à son
 
 12
 13
+14
 
 RS 935.61
+Nouvelle teneur de la phrase selon le ch. I 1 de la L du 20 juin 2014 sur la remise de
+l’impôt, en vigueur depuis le 1er janv. 2016 (RO 2015 9; FF 2013 7549).
 Nouvelle teneur selon le ch. 1 de l’annexe à la LF du 28 sept. 2012 sur l’assistance
 administrative fiscale, en vigueur depuis le 1er fév. 2013 (RO 2013 231; FF 2011 5771).
 
@@ -800,6 +807,9 @@ administrative fiscale, en vigueur depuis le 1er fév. 2013 (RO 2013 231; FF 201
 
 Autorités judiciaires fédérales
 
+6 Si le mémoire est illisible, inconvenant, incompréhensible ou prolixe ou qu’il n’est
+
+pas rédigé dans une langue officielle, le Tribunal fédéral peut le renvoyer à son
 auteur; il impartit à celui-ci un délai approprié pour remédier à l’irrégularité et
 l’avertit qu’à défaut le mémoire ne sera pas pris en considération.
 7 Le mémoire de recours introduit de manière procédurière ou à tout autre égard
@@ -865,19 +875,15 @@ du 18 décembre au 2 janvier inclus.
 2 Cette règle ne s’applique ni aux procédures concernant l’octroi de l’effet suspensif
 
 ou d’autres mesures provisionnelles, ni à la poursuite pour effets de change, ni aux
-questions relatives aux droits politiques (art. 82, let. c), ni à l’entraide pénale internationale ou à l’assistance administrative internationale en matière fiscale.14
-14
 
 12
 
-Nouvelle teneur selon le ch. II de la LF du 26 sept. 2014 (Election du Conseil national),
-en vigueur depuis le 1er nov. 2015 (RO 2015 543; FF 2013 8255).
-
 Tribunal fédéral. L
 
-Art. 47
-
 173.110
+
+questions relatives aux droits politiques (art. 82, let. c), ni à l’entraide pénale internationale ou à l’assistance administrative internationale en matière fiscale.15
+Art. 47
 
 Prolongation
 
@@ -898,7 +904,8 @@ bunal fédéral soit, à l’attention de ce dernier, à La Poste Suisse ou à u
 du Tribunal fédéral confirme la réception du mémoire.
 3 Le délai est également réputé observé si le mémoire est adressé en temps utile à
 
-l’autorité précédente ou à une autorité fédérale ou cantonale incompétente. Le mémoire doit alors être transmis sans délai au Tribunal fédéral.
+l’autorité précédente ou à une autorité fédérale ou cantonale incompétente. Le
+mémoire doit alors être transmis sans délai au Tribunal fédéral.
 4 Le délai pour le versement d’avances ou la fourniture de sûretés est observé si,
 
 avant son échéance, la somme due est versée à La Poste Suisse ou débitée en Suisse
@@ -922,6 +929,17 @@ dans ce délai.
 2 La restitution peut aussi être accordée après la notification de l’arrêt, qui est alors
 annulé.
 
+15
+
+Nouvelle teneur selon le ch. II de la LF du 26 sept. 2014 (Election du Conseil national),
+en vigueur depuis le 1er nov. 2015 (RO 2015 543; FF 2013 8255).
+
+13
+
+173.110
+
+Autorités judiciaires fédérales
+
 Section 6
 
 Valeur litigieuse
@@ -935,12 +953,6 @@ Calcul
 a.
 
 en cas de recours contre une décision finale, par les conclusions restées litigieuses devant l’autorité précédente;
-
-13
-
-173.110
-
-Autorités judiciaires fédérales
 
 b.
 
@@ -993,6 +1005,13 @@ Art. 54
 1 La procédure est conduite dans l’une des langues officielles (allemand, français,
 
 italien, rumantsch grischun), en règle générale dans la langue de la décision attaquée. Si les parties utilisent une autre langue officielle, celle-ci peut être adoptée.
+
+14
+
+Tribunal fédéral. L
+
+173.110
+
 2 Dans les procédures par voie d’action, il est tenu compte de la langue des parties
 
 s’il s’agit d’une langue officielle.
@@ -1002,10 +1021,6 @@ cielle, le Tribunal fédéral peut, avec l’accord des autres parties, renoncer
 une traduction.
 4 Si nécessaire, le Tribunal fédéral ordonne une traduction.
 
-14
-
-Tribunal fédéral. L
-
 Section 8
 
 Procédure probatoire
@@ -1014,11 +1029,9 @@ Art. 55
 
 Principe
 
-173.110
-
 1 La procédure probatoire est régie par les art. 36, 37 et 39 à 65 de la loi fédérale de
 
-procédure civile fédérale du 4 décembre 1947 (PCF)15.
+procédure civile fédérale du 4 décembre 1947 (PCF)16.
 2 Le juge instructeur peut prendre lui-même les mesures probatoires qui s’imposent
 
 ou charger les autorités fédérales ou cantonales compétentes de le faire.
@@ -1056,6 +1069,8 @@ Délibération
 
 1 Le Tribunal fédéral délibère en audience:
 
+16
+
 a.
 
 si le président de la cour l’ordonne ou si un juge le demande;
@@ -1063,6 +1078,14 @@ si le président de la cour l’ordonne ou si un juge le demande;
 b.
 
 s’il n’y a pas unanimité.
+
+RS 273
+
+15
+
+173.110
+
+Autorités judiciaires fédérales
 
 2 Dans les autres cas, le Tribunal fédéral statue par voie de circulation.
 
@@ -1073,17 +1096,6 @@ Publicité
 1 Les éventuels débats ainsi que les délibérations et votes en audience ont lieu en
 
 séance publique.
-
-15
-
-RS 273
-
-15
-
-173.110
-
-Autorités judiciaires fédérales
-
 2 Le Tribunal fédéral peut ordonner le huis clos total ou partiel si la sécurité, l’ordre
 
 public ou les bonnes mœurs sont menacés, ou si l’intérêt d’une personne en cause le
@@ -1133,7 +1145,14 @@ garantie des dépens qui pourraient être alloués à celle-ci.
 sûretés. Si le versement n’est pas fait dans ce délai, il fixe un délai supplémentaire.
 Si l’avance ou les sûretés ne sont pas versées dans ce second délai, le recours est
 irrecevable.
+
+16
+
+Tribunal fédéral. L
+
 Art. 63
+
+173.110
 
 Avance des débours
 
@@ -1144,12 +1163,6 @@ par des actes accomplis d’office par le Tribunal fédéral.
 2 Le juge instructeur fixe un délai approprié pour fournir l’avance. Si le versement
 
 n’est pas fait dans ce délai, il fixe un délai supplémentaire. Si l’avance n’est pas
-16
-
-Tribunal fédéral. L
-
-173.110
-
 versée dans ce second délai, l’acte dont les frais doivent être couverts reste inexécuté.
 Art. 64
 
@@ -1193,8 +1206,8 @@ b.
 entre 200 et 100 000 francs dans les autres contestations.
 
 4 Il est fixé entre 200 et 1000 francs, indépendamment de la valeur litigieuse, dans
-les affaires qui concernent:
 
+les affaires qui concernent:
 a.
 
 des prestations d’assurance sociale;
@@ -1208,26 +1221,21 @@ c.
 des litiges résultant de rapports de travail, pour autant que la valeur litigieuse
 ne dépasse pas 30 000 francs;
 
+17
+
+173.110
 d.
 
+Autorités judiciaires fédérales
+
 des litiges concernant les art. 7 et 8 de la loi du 13 décembre 2002 sur
-l’égalité pour les handicapés16.
+l’égalité pour les handicapés17.
 
 5 Si des motifs particuliers le justifient, le Tribunal fédéral peut majorer ces mon-
 
 tants jusqu’au double dans les cas visés à l’al. 3 et jusqu’à 10 000 francs dans les cas
 visés à l’al. 4.
-
-16
-
-RS 151.3
-
-17
-
-173.110
 Art. 66
-
-Autorités judiciaires fédérales
 
 Recouvrement des frais judiciaires
 
@@ -1273,8 +1281,11 @@ obtiennent gain de cause dans l’exercice de leurs attributions officielles.
 sion de l’autorité précédente sur les dépens. Il peut fixer lui-même les dépens
 d’après le tarif fédéral ou cantonal applicable ou laisser à l’autorité précédente le
 soin de les fixer.
+17
 
 18
+
+RS 151.3
 
 Tribunal fédéral. L
 
@@ -1290,7 +1301,7 @@ Arrêts imposant une prestation pécuniaire
 
 Les arrêts qui imposent le paiement d’une somme d’argent ou la fourniture d’une
 sûreté pécuniaire sont exécutés conformément à la loi fédérale du 11 avril 1889 sur
-la poursuite pour dettes et la faillite17.
+la poursuite pour dettes et la faillite18.
 Art. 70
 
 Autres arrêts
@@ -1306,21 +1317,21 @@ même manière que les jugements passés en force de leurs tribunaux.
 a.
 
 conformément aux art. 41 à 43 de la loi fédérale du 20 décembre 1968 sur la
-procédure administrative18, s’ils ont été rendus dans une cause relevant en
+procédure administrative19, s’ils ont été rendus dans une cause relevant en
 première instance de la compétence d’une autorité administrative fédérale;
 
 b.
 
-conformément aux art. 74 à 78 PCF19, s’ils ont été rendus à la suite d’une
+conformément aux art. 74 à 78 PCF20, s’ils ont été rendus à la suite d’une
 action;
 
 c.
 
 conformément aux art. 74 et 75 de la loi du 19 mars 2010 sur l’organisation
-des autorités pénales20, s’ils ont été rendus dans une affaire pénale relevant
-de la juridiction fédérale.21
+des autorités pénales21, s’ils ont été rendus dans une affaire pénale relevant
+de la juridiction fédérale.22
 
-3 …22
+3 …23
 4 En cas d’exécution défectueuse, un recours peut être déposé devant le Conseil
 
 fédéral. Celui-ci prend les mesures nécessaires.
@@ -1331,15 +1342,15 @@ Dispositions supplétives
 
 Art. 71
 Lorsque la présente loi ne contient pas de dispositions de procédure, les dispositions
-de la PCF23 sont applicables par analogie.
+de la PCF24 sont applicables par analogie.
 
-17
 18
 19
 20
 21
 22
 23
+24
 
 RS 281.1
 RS 172.021
@@ -1384,10 +1395,10 @@ des registres en matière de protection des marques, des dessins et modèles, de
 3. sur le changement de nom,
 4. en matière de surveillance des fondations, à l’exclusion des institutions
 de prévoyance et de libre passage,
-5.24 en matière de surveillance des exécuteurs testamentaires et autres représentants successoraux,
-6.25 les décisions prises dans le domaine de la protection de l’enfant et de
+5.25 en matière de surveillance des exécuteurs testamentaires et autres représentants successoraux,
+6.26 les décisions prises dans le domaine de la protection de l’enfant et de
 l’adulte,
-7.26 …
+7.27 …
 
 Art. 73
 
@@ -1402,11 +1413,11 @@ Valeur litigieuse minimale
 1 Dans les affaires pécuniaires, le recours n’est recevable que si la valeur litigieuse
 
 s’élève au moins à:
-24
-
 25
 
 26
+
+27
 
 20
 
@@ -1439,7 +1450,7 @@ a.
 
 si la contestation soulève une question juridique de principe;
 
-b.27 si une loi fédérale prévoit une instance cantonale unique;
+b.28 si une loi fédérale prévoit une instance cantonale unique;
 c.
 
 s’il porte sur une décision prise par une autorité cantonale de surveillance en
@@ -1449,7 +1460,7 @@ d.
 
 s’il porte sur une décision prise par le juge de la faillite ou du concordat;
 
-e.28 s’il porte sur une décision du Tribunal fédéral des brevets.
+e.29 s’il porte sur une décision du Tribunal fédéral des brevets.
 Art. 75
 
 Autorités précédentes
@@ -1457,17 +1468,17 @@ Autorités précédentes
 1 Le recours est recevable contre les décisions prises par les autorités cantonales de
 
 dernière instance, par le Tribunal administratif fédéral ou par le Tribunal fédéral des
-brevets.29
+brevets.30
 2 Les cantons instituent des tribunaux supérieurs comme autorités cantonales de
 
 dernière instance. Ces tribunaux statuent sur recours, sauf si:
-a.30 une loi fédérale prévoit une instance cantonale unique;
+a.31 une loi fédérale prévoit une instance cantonale unique;
 b.
 
 un tribunal spécialisé dans les litiges de droit commercial statue en instance
 cantonale unique;
 
-c.31 une action ayant une valeur litigieuse d’au moins 100 000 francs est déposée
+c.32 une action ayant une valeur litigieuse d’au moins 100 000 francs est déposée
 directement devant le tribunal supérieur avec l’accord de toutes les parties.
 Art. 76
 
@@ -1480,15 +1491,15 @@ a.
 a pris part à la procédure devant l’autorité précédente ou a été privé de la
 possibilité de le faire; et
 
-b.32 est particulièrement touché par la décision attaquée et a un intérêt digne de
+b.33 est particulièrement touché par la décision attaquée et a un intérêt digne de
 protection à son annulation ou sa modification.
 
-27
 28
 29
 30
 31
 32
+33
 
 Nouvelle teneur selon le ch. II 2 de l’annexe 1 au CPC du 19 déc. 2008, en vigueur depuis
 le 1er janv. 2011 (RO 2010 1739; FF 2006 6841).
@@ -1513,10 +1524,10 @@ Autorités judiciaires fédérales
 
 Chancellerie fédérale, les départements fédéraux et, pour autant que le droit fédéral
 le prévoie, les unités qui leur sont subordonnées, si l’acte attaqué est susceptible de
-violer la législation fédérale dans leur domaine d’attributions.33
+violer la législation fédérale dans leur domaine d’attributions.34
 Art. 77
 
-Arbitrage34
+Arbitrage35
 
 1 Le recours en matière civile est recevable contre les décisions de tribunaux arbi-
 
@@ -1524,17 +1535,17 @@ traux:
 a.
 
 pour l’arbitrage international, aux conditions prévues aux art. 190 à 192 de
-la loi fédérale du 18 décembre 1987 sur le droit international privé35;
+la loi fédérale du 18 décembre 1987 sur le droit international privé36;
 
 b.
 
 pour l’arbitrage interne, aux conditions prévues aux art. 389 à 395 du code
-de procédure civile du 19 décembre 200836.37
+de procédure civile du 19 décembre 200837.38
 
 2 Sont inapplicables dans ces cas les art. 48, al. 3, 90 à 98, 103, al. 2, 105, al. 2, et
 
 106, al. 1, ainsi que l’art. 107, al. 2, dans la mesure où cette dernière disposition
-permet au Tribunal fédéral de statuer sur le fond de l’affaire.38
+permet au Tribunal fédéral de statuer sur le fond de l’affaire.39
 3 Le Tribunal fédéral n’examine que les griefs qui ont été invoqués et motivés par le
 
 recourant.
@@ -1568,12 +1579,12 @@ Exception
 Le recours est irrecevable contre les décisions de la cour des plaintes du Tribunal
 pénal fédéral, sauf si elles portent sur des mesures de contrainte.
 
-33
 34
 35
 36
 37
 38
+39
 
 22
 
@@ -1602,8 +1613,8 @@ dernière instance et par le Tribunal pénal fédéral.
 2 Les cantons instituent des tribunaux supérieurs comme autorités cantonales de
 
 dernière instance. Ces tribunaux statuent sur recours. Sont exceptés les cas dans
-lesquels le code de procédure pénale du 5 octobre 2007 (CPP)39 prévoit un tribunal
-des mesures de contrainte ou un autre tribunal comme instance cantonale unique.40
+lesquels le code de procédure pénale du 5 octobre 2007 (CPP)40 prévoit un tribunal
+des mesures de contrainte ou un autre tribunal comme instance cantonale unique.41
 Art. 81
 
 Qualité pour recourir
@@ -1621,27 +1632,27 @@ a un intérêt juridique à l’annulation ou à la modification de la décision
 1. l’accusé,
 2. le représentant légal de l’accusé,
 3. l’accusateur public,
-4.41 …
-5.42 la partie plaignante, si la décision attaquée peut avoir des effets sur le
+4.42 …
+5.43 la partie plaignante, si la décision attaquée peut avoir des effets sur le
 jugement de ses prétentions civiles,
 6. le plaignant, pour autant que la contestation porte sur le droit de porter
 plainte,
-7.43 le Ministère public de la Confédération et les autorités administratives
-participant à la poursuite et au jugement des affaires pénales administratives selon la loi fédérale du 22 mars 1974 sur le droit pénal administratif44.
+7.44 le Ministère public de la Confédération et les autorités administratives
+participant à la poursuite et au jugement des affaires pénales administratives selon la loi fédérale du 22 mars 1974 sur le droit pénal administratif45.
 
 2 Le Ministère public de la Confédération a aussi qualité pour recourir si le droit
 
 fédéral prescrit que la décision doit être communiquée à lui-même ou à une autre
-autorité fédérale ou si la cause a été déférée pour instruction et jugement aux autorités cantonales.45
+autorité fédérale ou si la cause a été déférée pour instruction et jugement aux autorités cantonales.46
 
-39
 40
 41
 42
 43
-
 44
+
 45
+46
 
 RS 312.0
 Phrase introduite par le ch. II 5 de l’annexe à la LF du 19 mars 2010 sur l’organisation
@@ -1697,17 +1708,18 @@ Exceptions
 
 Le recours est irrecevable contre:
 
-46
 47
-
 48
+
+49
 
 24
 
 a.
 
-les décisions concernant la sûreté intérieure ou extérieure du pays, la neutralité, la protection diplomatique et les autres affaires relevant des relations extérieures, à moins que le droit international ne confère un droit à ce que la
-cause soit46 jugée par un tribunal;
+les décisions concernant la sûreté intérieure ou extérieure du pays, la neutralité, la protection diplomatique et les autres affaires relevant des relations
+extérieures, à moins que le droit international ne confère un droit à ce que la
+cause soit47 jugée par un tribunal;
 
 b.
 
@@ -1721,8 +1733,8 @@ les décisions en matière de droit des étrangers qui concernent:
 donnent droit,
 3. l’admission provisoire,
 4. l’expulsion fondée sur l’art. 121, al. 2, de la Constitution ou le renvoi,
-5.47 les dérogations aux conditions d’admission,
-6.48 la prolongation d’une autorisation frontalière, le déplacement de la résidence dans un autre canton, le changement d’emploi du titulaire d’une
+5.48 les dérogations aux conditions d’admission,
+6.49 la prolongation d’une autorisation frontalière, le déplacement de la résidence dans un autre canton, le changement d’emploi du titulaire d’une
 autorisation frontalière et la délivrance de documents de voyage aux
 étrangers sans pièces de légitimation;
 
@@ -1742,7 +1754,7 @@ Tribunal fédéral. L
 
 173.110
 
-1.49 par le Tribunal administratif fédéral, sauf celles qui concernent des personnes visées par une demande d’extradition déposée par l’Etat dont
+1.50 par le Tribunal administratif fédéral, sauf celles qui concernent des personnes visées par une demande d’extradition déposée par l’Etat dont
 ces personnes cherchent à se protéger,
 2. par une autorité cantonale précédente et dont l’objet porte sur une autorisation à laquelle ni le droit fédéral ni le droit international ne donnent
 droit;
@@ -1754,19 +1766,33 @@ d’autorités ou du personnel de la Confédération;
 f.
 
 les décisions en matière de marchés publics:
-1. si la valeur estimée du mandat à attribuer est inférieure aux seuils déterminants de la loi fédérale du 16 décembre 1994 sur les marchés publics50 ou de l’accord du 21 juin 1999 entre la Confédération suisse et
-la Communauté européenne sur certains aspects relatifs aux marchés
-publics51,
+1. si la valeur estimée du mandat à attribuer est inférieure aux seuils
+déterminants de la loi fédérale du 16 décembre 1994 sur les marchés
+publics51 ou de l’accord du 21 juin 1999 entre la Confédération suisse
+et la Communauté européenne sur certains aspects relatifs aux marchés
+publics52,
 2. si elles ne soulèvent pas une question juridique de principe;
 
-fbis.52 les décisions du Tribunal administratif fédéral concernant les décisions visées à l’art. 32i de la loi fédérale du 20 mars 2009 sur le transport de voyageurs53;
+fbis.53 les décisions du Tribunal administratif fédéral concernant les décisions
+visées à l’art. 32i de la loi fédérale du 20 mars 2009 sur le transport de
+voyageurs54;
 g.
 
 les décisions en matière de rapports de travail de droit public qui concernent
 une contestation non pécuniaire, sauf si elles touchent à la question de
 l’égalité des sexes;
 
-h.54 les décisions en matière d’entraide administrative internationale, à l’exception de l’assistance administrative en matière fiscale;
+h.55 les décisions en matière d’entraide administrative internationale, à l’exception de l’assistance administrative en matière fiscale;
+
+50
+
+51
+52
+53
+
+54
+55
+
 i.
 
 les décisions en matière de service militaire, de service civil ou de service de
@@ -1786,18 +1812,8 @@ l.
 
 les décisions en matière de perception de droits de douane fondée sur le classement tarifaire ou le poids des marchandises;
 
-m. les décisions sur la remise de contributions ou l’octroi d’un sursis de paiement;
-49
-
-50
-51
-52
-
-53
-54
-
 Nouvelle teneur selon le ch. I 2 de la LF du 1er oct. 2010 sur la coordination entre la
-procédure d’asile et la procédure d’extradition, en vigueur depuis le 1er avril 2011
+procédure d’asile et la procédure d’extradition, en vigueur depuis le 1er avr. 2011
 (RO 2011 925; FF 2010 1333).
 RS 172.056.1
 RS 0.172.052.68
@@ -1814,6 +1830,11 @@ administrative fiscale, en vigueur depuis le 1er fév. 2013 (RO 2013 231; FF 201
 
 Autorités judiciaires fédérales
 
+m.56 les décisions sur l’octroi d’un sursis de paiement ou sur la remise de contributions; en dérogation à ce principe, le recours contre les décisions sur la
+remise de l’impôt fédéral direct ou de l’impôt cantonal ou communal sur le
+revenu et sur le bénéfice est recevable, lorsqu’une question juridique de
+principe se pose ou qu’il s’agit d’un cas particulièrement important pour
+d’autres motifs;
 n.
 
 les décisions en matière d’énergie nucléaire qui concernent:
@@ -1826,36 +1847,11 @@ o.
 les décisions en matière de circulation routière qui concernent la réception
 par type de véhicules;
 
-p.55 les décisions du Tribunal administratif fédéral en matière de télécommunications, de radio et de télévision et en matière postale qui concernent:56
+p.57 les décisions du Tribunal administratif fédéral en matière de télécommunications, de radio et de télévision et en matière postale qui concernent:58
 1. une concession ayant fait l’objet d’un appel d’offres public,
-2. un litige découlant de l’art. 11a de la loi du 30 avril 1997 sur les télécommunications57;
-3.58 un litige au sens de l’art. 8 de la loi du 17 décembre 2010 sur la poste59;
-q.
+2. un litige découlant de l’art. 11a de la loi du 30 avril 1997 sur les télécommunications59;
+3.60 un litige au sens de l’art. 8 de la loi du 17 décembre 2010 sur la poste61;
 
-les décisions en matière de médecine de transplantation qui concernent:
-1. l’inscription sur la liste d’attente,
-2. l’attribution d’organes;
-
-r.
-
-les décisions en matière d’assurance-maladie qui ont été rendues par le Tribunal administratif fédéral sur la base de l’art. 3460 de la loi du 17 juin 2005
-sur le Tribunal administratif fédéral (LTAF)61;
-
-s.
-
-les décisions en matière d’agriculture qui concernent:
-1.62 …
-2. la délimitation de zones dans le cadre du cadastre de production;
-
-t.
-
-les décisions sur le résultat d’examens ou d’autres évaluations des capacités,
-notamment en matière de scolarité obligatoire, de formation ultérieure ou
-d’exercice d’une profession;
-
-u.63 les décisions en matière d’offres publiques d’acquisition (art. 22 ss de la loi
-du 24 mars 1995 sur les bourses64);
-55
 56
 57
 58
@@ -1868,8 +1864,27 @@ du 24 mars 1995 sur les bourses64);
 
 26
 
+q.
+
+les décisions en matière de médecine de transplantation qui concernent:
+1. l’inscription sur la liste d’attente,
+2. l’attribution d’organes;
+
+r.
+
+les décisions en matière d’assurance-maladie qui ont été rendues par le Tribunal administratif fédéral sur la base de l’art. 3462 de la loi du 17 juin 2005
+sur le Tribunal administratif fédéral (LTAF)63;
+
+s.
+
+les décisions en matière d’agriculture qui concernent:
+1.64 …
+2. la délimitation de zones dans le cadre du cadastre de production;
+
+Nouvelle teneur selon le ch. I 1 de la L du 20 juin 2014 sur la remise de l’impôt, en
+vigueur depuis le 1er janv. 2016 (RO 2015 9; FF 2013 7549).
 Nouvelle teneur selon l’art. 106 ch. 3 de la LF du 24 mars 2006 sur la radio et la
-télévision, en vigueur depuis le 1er avril 2007 (RO 2007 737; FF 2003 1425).
+télévision, en vigueur depuis le 1er avr. 2007 (RO 2007 737; FF 2003 1425).
 Nouvelle teneur selon le ch. II 1 de l’annexe à la LF du 17 déc. 2010 sur la poste, en
 vigueur depuis le 1er oct. 2012 (RO 2012 4993; FF 2009 4649).
 RS 784.10
@@ -1881,15 +1896,20 @@ RS 173.32. Cet article est abrogé. Voir actuellement l’art. 33 let. i LTAF, e
 l’art. 53 al. 1 de la LF du 18 mars 1994 sur l’assurance maladie (RS 832.10).
 Abrogé par le ch. 1 de l’annexe à la LF du 22 mars 2013, avec effet au 1er janv. 2014
 (RO 2013 3463 3863; FF 2012 1857).
-Introduite par le ch. 3 de l’annexe à la LF du 22 juin 2007 sur la surveillance des marchés
-financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207; FF 2006 2741).
-RS 954.1
 
 Tribunal fédéral. L
 
+t.
+
 173.110
 
-v.65 les décisions du Tribunal administratif fédéral en cas de divergences
+les décisions sur le résultat d’examens ou d’autres évaluations des capacités,
+notamment en matière de scolarité obligatoire, de formation ultérieure ou
+d’exercice d’une profession;
+
+u.65 les décisions relatives aux offres publiques d’acquisition (art. 125 à 141 de la
+loi du 19 juin 2015 sur l’infrastructure des marchés financiers66);
+v.67 les décisions du Tribunal administratif fédéral en cas de divergences
 d’opinion entre des autorités en matière d’entraide judiciaire ou d’assistance
 administrative au niveau national.
 Art. 84
@@ -1904,12 +1924,13 @@ concerne un cas particulièrement important.
 2 Un cas est particulièrement important notamment lorsqu’il y a des raisons de
 supposer que la procédure à l’étranger viole des principes fondamentaux ou comporte d’autres vices graves.
 
-Art. 84a66
+Art. 84a68
 
 Assistance administrative internationale en matière fiscale
 
 Le recours contre une décision rendue en matière d’assistance administrative internationale en matière fiscale n’est recevable que lorsqu’une question juridique de
-principe se pose ou qu’il s’agit pour d’autres motifs d’un cas particulièrement important au sens de l’art. 84, al. 2.
+principe se pose ou qu’il s’agit pour d’autres motifs d’un cas particulièrement
+important au sens de l’art. 84, al. 2.
 Art. 85
 
 Valeur litigieuse minimale
@@ -1923,19 +1944,38 @@ en matière de responsabilité étatique si la valeur litigieuse est inférieure
 
 b.
 
-en matière de rapports de travail de droit public si la valeur litigieuse est inférieure à 15 000 francs.
+en matière de rapports de travail de droit public si la valeur litigieuse est
+inférieure à 15 000 francs.
 
 2 Même lorsque la valeur litigieuse n’atteint pas le montant déterminant, le recours
 est recevable si la contestation soulève une question juridique de principe.
 
+65
+
+66
+67
+68
+
+Introduite par le ch. 3 de l’annexe à la LF du 22 juin 2007 sur la surveillance des marchés
+financiers (RO 2008 5207; FF 2006 2741). Nouvelle teneur selon le ch. 1 de l’annexe à la
+L du 19 juin 2015 sur l’infrastructure des marchés financiers, en vigueur depuis le
+1er janv. 2016 (RO 2015 5339; FF 2014 7235).
+RS 958.1
+Introduite par le ch. 3 de l’annexe à la LF du 22 juin 2007 sur la surveillance des marchés
+financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207; FF 2006 2741).
+Introduit par le ch. 1 de l’annexe à la LF du 28 sept. 2012 sur l’assistance administrative
+fiscale, en vigueur depuis le 1er fév. 2013 (RO 2013 231; FF 2011 5771).
+
+27
+
+173.110
 Art. 86
+
+Autorités judiciaires fédérales
 
 Autorités précédentes en général
 
 1 Le recours est recevable contre les décisions:
-
-65
-66
 
 a.
 
@@ -1951,18 +1991,8 @@ de l’Autorité indépendante d’examen des plaintes en matière de radiotél�
 
 d.
 
-des autorités cantonales de dernière instance, pour autant que le recours devant le Tribunal administratif fédéral ne soit pas ouvert.
-
-Introduite par le ch. 3 de l’annexe à la LF du 22 juin 2007 sur la surveillance des marchés
-financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207; FF 2006 2741).
-Introduit par le ch. 1 de l’annexe à la LF du 28 sept. 2012 sur l’assistance administrative
-fiscale, en vigueur depuis le 1er fév. 2013 (RO 2013 231; FF 2011 5771).
-
-27
-
-173.110
-
-Autorités judiciaires fédérales
+des autorités cantonales de dernière instance, pour autant que le recours
+devant le Tribunal administratif fédéral ne soit pas ouvert.
 
 2 Les cantons instituent des tribunaux supérieurs qui statuent comme autorités pré-
 
@@ -2025,6 +2055,10 @@ a un intérêt digne de protection à son annulation ou à sa modification.
 
 28
 
+Tribunal fédéral. L
+
+173.110
+
 a.
 
 la Chancellerie fédérale, les départements fédéraux ou, pour autant que le
@@ -2041,13 +2075,10 @@ c.
 les communes et les autres collectivités de droit public qui invoquent la violation de garanties qui leur sont reconnues par la constitution cantonale ou la
 Constitution fédérale;
 
-Tribunal fédéral. L
-
 d.
 
-173.110
-
-les personnes, organisations et autorités auxquelles une autre loi fédérale accorde un droit de recours.
+les personnes, organisations et autorités auxquelles une autre loi fédérale
+accorde un droit de recours.
 
 3 En matière de droits politiques (art. 82, let. c), quiconque a le droit de vote dans
 
@@ -2106,25 +2137,17 @@ b.
 
 si l’admission du recours peut conduire immédiatement à une décision finale
 qui permet d’éviter une procédure probatoire longue et coûteuse.
-
-2 En matière d’entraide pénale internationale et en matière d’asile, les décisions
-
-préjudicielles et incidentes ne peuvent pas faire l’objet d’un recours.67 Le recours
-contre les décisions relatives à la détention extraditionnelle ou à la saisie d’objets et
-de valeurs est réservé si les conditions de l’al. 1 sont remplies.
-
-67
-
-Nouvelle teneur selon le ch. I 2 de la LF du 1er oct. 2010 sur la coordination entre la
-procédure d’asile et la procédure d’extradition, en vigueur depuis le 1er avril 2011
-(RO 2011 925; FF 2010 1333).
-
 29
 
 173.110
 
 Autorités judiciaires fédérales
 
+2 En matière d’entraide pénale internationale et en matière d’asile, les décisions
+
+préjudicielles et incidentes ne peuvent pas faire l’objet d’un recours.69 Le recours
+contre les décisions relatives à la détention extraditionnelle ou à la saisie d’objets et
+de valeurs est réservé si les conditions de l’al. 1 sont remplies.
 3 Si le recours n’est pas recevable en vertu des al. 1 et 2 ou qu’il n’a pas été utilisé,
 
 les décisions préjudicielles et incidentes peuvent être attaquées par un recours contre
@@ -2188,27 +2211,30 @@ Etablissement inexact des faits
 
 de façon manifestement inexacte ou en violation du droit au sens de l’art. 95, et si la
 correction du vice est susceptible d’influer sur le sort de la cause.
+
+69
+
+30
+
+Nouvelle teneur selon le ch. I 2 de la LF du 1er oct. 2010 sur la coordination entre la
+procédure d’asile et la procédure d’extradition, en vigueur depuis le 1er avr. 2011
+(RO 2011 925; FF 2010 1333).
+
+Tribunal fédéral. L
+
+173.110
+
 2 Si la décision qui fait l’objet d’un recours concerne l’octroi ou le refus de presta-
 
 tions en espèces de l’assurance-accidents ou de l’assurance militaire, le recours peut
-porter sur toute constatation incomplète ou erronée des faits.68
+porter sur toute constatation incomplète ou erronée des faits.70
 Art. 98
 
 Motifs de recours limités
 
 Dans le cas des recours formés contre des décisions portant sur des mesures provisionnelles, seule peut être invoquée la violation des droits constitutionnels.
-68
-
-30
-
-Nouvelle teneur selon le ch. IV 1 de la LF du 16 déc 2005, en vigueur depuis le
-1er janv. 2007 (RO 2006 2003; FF 2005 2899).
-
-Tribunal fédéral. L
 
 Section 3
-
-173.110
 
 Moyens nouveaux
 
@@ -2235,12 +2261,35 @@ a.
 
 les décisions d’une autorité cantonale de surveillance en matière de poursuite pour dettes et de faillite;
 
-b.69 les décisions en matière d’entraide pénale internationale et d’assistance administrative internationale en matière fiscale;
-c.70 les décisions portant sur le retour d’un enfant fondées sur la Convention européenne du 20 mai 1980 sur la reconnaissance et l’exécution des décisions
-en matière de garde des enfants et le rétablissement de la garde des enfants71
+b.71 les décisions en matière d’entraide pénale internationale et d’assistance
+administrative internationale en matière fiscale;
+c.72 les décisions portant sur le retour d’un enfant fondées sur la Convention européenne du 20 mai 1980 sur la reconnaissance et l’exécution des décisions
+en matière de garde des enfants et le rétablissement de la garde des enfants73
 ou sur la Convention du 25 octobre 1980 sur les aspects civils de
-l’enlèvement international d’enfants72.
-d.73 les décisions du Tribunal fédéral des brevets concernant l’octroi d’une licence visée à l’art. 40d de la loi du 25 juin 1954 sur les brevets74.
+l’enlèvement international d’enfants74.
+
+70
+71
+72
+73
+74
+
+Nouvelle teneur selon le ch. IV 1 de la LF du 16 déc 2005, en vigueur depuis le
+1er janv. 2007 (RO 2006 2003; FF 2005 2899).
+Nouvelle teneur selon le ch. 1 de l’annexe à la LF du 28 sept. 2012 sur l’assistance
+administrative fiscale, en vigueur depuis le 1er fév. 2013 (RO 2013 231; FF 2011 5771).
+Nouvelle teneur selon le ch. 1 de l’annexe à la LF du 21 juin 2013 (Autorité parentale),
+en vigueur depuis le 1er juil. 2014 (RO 2014 357; FF 2011 8315).
+RS 0.211.230.01
+RS 0.211.230.02
+
+31
+
+173.110
+
+Autorités judiciaires fédérales
+
+d.75 les décisions du Tribunal fédéral des brevets concernant l’octroi d’une licence visée à l’art. 40d de la loi du 25 juin 1954 sur les brevets76.
 3 Le délai de recours est de cinq jours contre:
 
 a.
@@ -2254,34 +2303,11 @@ les décisions d’un gouvernement cantonal sur recours concernant des votations
 4 Le délai de recours est de trois jours contre les décisions d’un gouvernement can-
 
 tonal sur recours touchant aux élections au Conseil national.
-
-69
-70
-71
-72
-73
-74
-
-Nouvelle teneur selon le ch. 1 de l’annexe à la LF du 28 sept. 2012 sur l’assistance
-administrative fiscale, en vigueur depuis le 1er fév. 2013 (RO 2013 231; FF 2011 5771).
-Nouvelle teneur selon le ch. 1 de l’annexe à la LF du 21 juin 2013 (Autorité parentale),
-en vigueur depuis le 1er juil. 2014 (RO 2014 357; FF 2011 8315).
-RS 0.211.230.01
-RS 0.211.230.02
-Introduite par le ch. 2 de l’annexe à la LF du 20 mars 2009 sur le TFB, en vigueur depuis
-le 1er janv. 2012 (RO 2010 513, 2011 2241; FF 2008 373).
-RS 232.14
-
-31
-
-173.110
-
-Autorités judiciaires fédérales
-
 5 En matière de recours pour conflit de compétence entre deux cantons, le délai de
+
 recours commence à courir au plus tard le jour où chaque canton a pris une décision
 pouvant faire l’objet d’un recours devant le Tribunal fédéral.
-6 …75
+6 …77
 7 Le recours pour déni de justice ou retard injustifié peut être formé en tout temps.
 
 Art. 101
@@ -2315,9 +2341,25 @@ Effet suspensif
 
 a.
 
+75
+76
+77
+
+32
+
 en matière civile, s’il est dirigé contre un jugement constitutif;
 
-b.76 en matière pénale, s’il est dirigé contre une décision qui prononce une peine
+Introduite par le ch. 2 de l’annexe à la LF du 20 mars 2009 sur le TFB, en vigueur depuis
+le 1er janv. 2012 (RO 2010 513, 2011 2241; FF 2008 373).
+RS 232.14
+Abrogé par le ch. II 2 de l’annexe 1 au CPC du 19 déc. 2008, avec effet au 1er janv. 2011
+(RO 2010 1739; FF 2006 6841).
+
+Tribunal fédéral. L
+
+173.110
+
+b.78 en matière pénale, s’il est dirigé contre une décision qui prononce une peine
 privative de liberté ferme ou une mesure entraînant une privation de liberté;
 l’effet suspensif ne s’étend pas à la décision sur les prétentions civiles;
 c.
@@ -2325,29 +2367,11 @@ c.
 en matière d’entraide pénale internationale, s’il a pour objet une décision de
 clôture ou toute autre décision qui autorise la transmission de renseignements concernant le domaine secret ou le transfert d’objets ou de valeurs;
 
-d.77 en matière d’assistance administrative fiscale internationale.
+d.79 en matière d’assistance administrative fiscale internationale.
 3 Le juge instructeur peut, d’office ou sur requête d’une partie, statuer différemment
 
 sur l’effet suspensif.
-
-75
-76
-77
-
-32
-
-Abrogé par le ch. II 2 de l’annexe 1 au CPC du 19 déc. 2008, avec effet au 1er janv. 2011
-(RO 2010 1739; FF 2006 6841).
-Nouvelle teneur selon le ch. II 5 de l’annexe à la LF du 19 mars 2010 sur l’organisation
-des autorités pénales, en vigueur depuis le 1er janv. 2011 (RO 2010 3267; FF 2008 7371).
-Introduite par le ch. II de la LF du 21 mars 2014, en vigueur depuis le 1er août 2014
-(RO 2014 2309; FF 2013 7501).
-
-Tribunal fédéral. L
-
 Art. 104
-
-173.110
 
 Autres mesures provisionnelles
 
@@ -2365,7 +2389,7 @@ les faits ont été établis de façon manifestement inexacte ou en violation du
 sens de l’art. 95.
 3 Lorsque la décision qui fait l’objet d’un recours concerne l’octroi ou le refus de
 
-prestations en espèces de l’assurance-accidents ou de l’assurance militaire, le Tribunal fédéral n’est pas lié par les faits établis par l’autorité précédente.78
+prestations en espèces de l’assurance-accidents ou de l’assurance militaire, le Tribunal fédéral n’est pas lié par les faits établis par l’autorité précédente.80
 Art. 106
 
 Application du droit
@@ -2383,33 +2407,32 @@ Arrêt
 
 l’affaire à l’autorité précédente pour qu’elle prenne une nouvelle décision. Il peut
 également renvoyer l’affaire à l’autorité qui a statué en première instance.
-3 Si le Tribunal fédéral considère qu’un recours en matière d’entraide pénale interna-
-
-tionale ou d’assistance administrative internationale en matière fiscale est irrecevable, il rend une décision de non-entrée en matière dans les quinze jours qui suivent
-la fin d’un éventuel échange d’écritures. Dans le domaine de l’entraide pénale internationale, le Tribunal fédéral n’est pas lié par ce délai lorsque la procédure d’extradition concerne une personne dont la demande d’asile n’a pas encore fait l’objet
-d’une décision finale entrée en force.79
-4 Le Tribunal fédéral statue sur tout recours contre une décision du Tribunal fédéral
-
-des brevets portant sur l’octroi d’une licence visée à l’art. 40d de la loi du 25 juin
-1954 sur les brevets80 dans le mois qui suit le dépôt du recours.81
 78
 79
 80
-81
 
+Nouvelle teneur selon le ch. II 5 de l’annexe à la LF du 19 mars 2010 sur l’organisation
+des autorités pénales, en vigueur depuis le 1er janv. 2011 (RO 2010 3267; FF 2008 7371).
+Introduite par le ch. II de la LF du 21 mars 2014, en vigueur depuis le 1er août 2014
+(RO 2014 2309; FF 2013 7501).
 Nouvelle teneur selon le ch. IV 1 de la LF du 16 déc 2005, en vigueur depuis le
 1er janv. 2007 (RO 2006 2003; FF 2005 2899).
-Nouvelle teneur selon le ch. 1 de l’annexe à la LF du 28 sept. 2012 sur l’assistance
-administrative fiscale, en vigueur depuis le 1er fév. 2013 (RO 2013 231; FF 2011 5771).
-RS 232.14
-Introduit par le ch. 2 de l’annexe à la LF du 20 mars 2009 sur le TFB, en vigueur depuis
-le 1er janv. 2012 (RO 2010 513, 2011 2241; FF 2008 373).
 
 33
 
 173.110
 
 Autorités judiciaires fédérales
+
+3 Si le Tribunal fédéral considère qu’un recours en matière d’entraide pénale interna-
+
+tionale ou d’assistance administrative internationale en matière fiscale est irrecevable, il rend une décision de non-entrée en matière dans les quinze jours qui suivent
+la fin d’un éventuel échange d’écritures. Dans le domaine de l’entraide pénale internationale, le Tribunal fédéral n’est pas lié par ce délai lorsque la procédure d’extradition concerne une personne dont la demande d’asile n’a pas encore fait l’objet
+d’une décision finale entrée en force.81
+4 Le Tribunal fédéral statue sur tout recours contre une décision du Tribunal fédéral
+
+des brevets portant sur l’octroi d’une licence visée à l’art. 40d de la loi du 25 juin
+1954 sur les brevets82 dans le mois qui suit le dépôt du recours.83
 
 Section 6
 
@@ -2462,6 +2485,20 @@ de la réexaminer.
 
 la décision attaquée.
 
+81
+82
+83
+
+34
+
+Nouvelle teneur selon le ch. 1 de l’annexe à la LF du 28 sept. 2012 sur l’assistance
+administrative fiscale, en vigueur depuis le 1er fév. 2013 (RO 2013 231; FF 2011 5771).
+RS 232.14
+Introduit par le ch. 2 de l’annexe à la LF du 20 mars 2009 sur le TFB, en vigueur depuis
+le 1er janv. 2012 (RO 2010 513, 2011 2241; FF 2008 373).
+
+Tribunal fédéral. L
+
 Section 7
 
 Procédure cantonale
@@ -2469,6 +2506,8 @@ Procédure cantonale
 Art. 110
 
 Jugement par une autorité judiciaire
+
+173.110
 
 Si, en vertu de la présente loi, les cantons sont tenus d’instituer un tribunal comme
 autorité cantonale de dernière instance, ils font en sorte que ce tribunal ou une autre
@@ -2483,17 +2522,11 @@ Unité de la procédure
 être reconnue à quiconque a qualité pour recourir devant le Tribunal fédéral.
 2 Si une autorité fédérale a qualité pour recourir devant le Tribunal fédéral, elle peut
 
-recourir devant les autorités cantonales précédentes ou, pour autant qu’elle le demande, participer à la procédure devant celles-ci.
-
-34
-
-Tribunal fédéral. L
-
-173.110
-
+recourir devant les autorités cantonales précédentes ou, pour autant qu’elle le
+demande, participer à la procédure devant celles-ci.
 3 L’autorité qui précède immédiatement le Tribunal fédéral doit pouvoir examiner au
 
-moins les griefs visés aux art. 95 à 98. …82
+moins les griefs visés aux art. 95 à 98. …84
 Art. 112
 
 Notification des décisions
@@ -2532,6 +2565,17 @@ soit l’annuler.
 
 Tribunal fédéral, le Conseil fédéral détermine quelles décisions les autorités cantonales doivent leur notifier.
 
+84
+
+Phrase abrogée par le ch. II 2 de l’annexe 1 au CPC du 19 déc. 2008, avec effet au
+1er janv. 2011 (RO 2010 1739; FF 2006 6841).
+
+35
+
+173.110
+
+Autorités judiciaires fédérales
+
 Chapitre 5
 
 Recours constitutionnel subsidiaire
@@ -2554,17 +2598,6 @@ Art. 115
 Qualité pour recourir
 
 A qualité pour former un recours constitutionnel quiconque:
-82
-
-Phrase abrogée par le ch. II 2 de l’annexe 1 au CPC du 19 déc. 2008, avec effet au
-1er janv. 2011 (RO 2010 1739; FF 2006 6841).
-
-35
-
-173.110
-
-Autorités judiciaires fédérales
-
 a.
 
 a pris part à la procédure devant l’autorité précédente ou a été privé de la
@@ -2605,31 +2638,24 @@ tionnel, elle doit déposer les deux recours dans un seul mémoire.
 
 concerné.
 
-Chapitre 5a83
-Révision des décisions des cours des affaires pénales
-du Tribunal pénal fédéral
+36
+
+Tribunal fédéral. L
+
+173.110
+
+Chapitre 5a85
+Révision des décisions des cours des affaires pénales du
+Tribunal pénal fédéral
 Art. 119a
 1 Le Tribunal fédéral statue sur les demandes de révision des décisions des cours des
 
 affaires pénales du Tribunal pénal fédéral.
-2 La procédure de révision est régie par le CPP84; l’art. 413, al. 2, let. b, CPP n’est
+2 La procédure de révision est régie par le CPP86; l’art. 413, al. 2, let. b, CPP n’est
 
 pas applicable.
 
-83
-84
-
-36
-
-Introduit par le ch. II 5 de l’annexe à la LF du 19 mars 2010 sur l’organisation des
-autorités pénales, en vigueur depuis le 1er janv. 2011 (RO 2010 3267; FF 2008 7371).
-RS 312.0
-
-Tribunal fédéral. L
-
 Chapitre 6
-
-173.110
 
 Action
 
@@ -2644,14 +2670,14 @@ b.
 
 des contestations de droit civil ou de droit public entre Confédération et cantons ou entre cantons;
 
-c.85 des prétentions portant sur des dommages-intérêts ou sur une indemnité à
+c.87 des prétentions portant sur des dommages-intérêts ou sur une indemnité à
 titre de réparation morale résultant de l’activité officielle de personnes visées
-à l’art. 1, al. 1, let. a à cbis, de la loi du 14 mars 1958 sur la responsabilité86.
+à l’art. 1, al. 1, let. a à cbis, de la loi du 14 mars 1958 sur la responsabilité88.
 2 L’action est irrecevable si une autre loi fédérale habilite une autorité à rendre une
 
 décision sur de telles contestations. Contre cette décision, le recours est recevable en
 dernière instance devant le Tribunal fédéral.
-3 La procédure d’action est régie par la PCF87.
+3 La procédure d’action est régie par la PCF89.
 
 Chapitre 7
 Section 1
@@ -2666,8 +2692,28 @@ Violation de règles de procédure
 La révision d’un arrêt du Tribunal fédéral peut être demandée:
 a.
 
+85
+86
+87
+88
+89
+
 si les dispositions concernant la composition du tribunal ou la récusation
 n’ont pas été observées;
+
+Introduit par le ch. II 5 de l’annexe à la LF du 19 mars 2010 sur l’organisation des
+autorités pénales, en vigueur depuis le 1er janv. 2011 (RO 2010 3267; FF 2008 7371).
+RS 312.0
+Nouvelle teneur selon le ch. II 5 de l’annexe à la LF du 19 mars 2010 sur l’organisation
+des autorités pénales, en vigueur depuis le 1er janv. 2011 (RO 2010 3267; FF 2008 7371).
+RS 170.32
+RS 273
+
+37
+
+173.110
+
+Autorités judiciaires fédérales
 
 b.
 
@@ -2687,25 +2733,7 @@ Art. 122
 Violation de la Convention européenne des droits de l’homme
 
 La révision d’un arrêt du Tribunal fédéral pour violation de la Convention de sauvegarde des droits de l’homme et des libertés fondamentales du 4 novembre 1950
-(CEDH)88 peut être demandée aux conditions suivantes:
-
-85
-86
-87
-88
-
-Nouvelle teneur selon le ch. II 5 de l’annexe à la LF du 19 mars 2010 sur l’organisation
-des autorités pénales, en vigueur depuis le 1er janv. 2011 (RO 2010 3267; FF 2008 7371).
-RS 170.32
-RS 273
-RS 0.101
-
-37
-
-173.110
-
-Autorités judiciaires fédérales
-
+(CEDH)90 peut être demandée aux conditions suivantes:
 a.
 
 la Cour européenne des droits de l’homme a constaté, dans un arrêt définitif,
@@ -2736,13 +2764,19 @@ dans les affaires civiles et les affaires de droit public, si le requérant déc
 qu’il n’avait pas pu invoquer dans la procédure précédente, à l’exclusion des
 faits ou moyens de preuve postérieurs à l’arrêt;
 
-b.89 dans les affaires pénales, si les conditions fixées à l’art. 410, al. 1, let. a et b,
-et 2 CPP90 sont remplies.
+b.91 dans les affaires pénales, si les conditions fixées à l’art. 410, al. 1, let. a et b,
+et 2 CPP92 sont remplies.
 Art. 124
 
 Délai
 
 1 La demande de révision doit être déposée devant le Tribunal fédéral:
+
+90
+91
+92
+
+38
 
 a.
 
@@ -2753,9 +2787,18 @@ b.
 pour violation d’autres règles de procédure, dans les 30 jours qui suivent la
 notification de l’expédition complète de l’arrêt;
 
+RS 0.101
+Nouvelle teneur selon le ch. II 3 de l’annexe 1 au CPP du 5 oct. 2007, en vigueur depuis
+le 1er janv. 2011 (RO 2010 1881; FF 2006 1057).
+RS 312.0
+
+Tribunal fédéral. L
+
+173.110
+
 c.
 
-pour violation de la CEDH91, au plus tard 90 jours après que l’arrêt de la
+pour violation de la CEDH93, au plus tard 90 jours après que l’arrêt de la
 Cour européenne des droits de l’homme est devenu définitif au sens de
 l’art. 44 CEDH;
 
@@ -2768,13 +2811,6 @@ complète de l’arrêt ou dès la clôture de la procédure pénale.
 2 Après dix ans à compter de l’entrée en force de l’arrêt, la révision ne peut plus être
 
 demandée, sauf:
-
-89
-90
-91
-
-38
-
 a.
 
 dans les affaires pénales, pour les motifs visés à l’art. 123, al. 1 et 2, let. b;
@@ -2783,16 +2819,7 @@ b.
 
 dans les autres affaires, pour le motif visé à l’art. 123, al. 1.
 
-Nouvelle teneur selon le ch. II 3 de l’annexe 1 au CPP du 5 oct. 2007, en vigueur depuis
-le 1er janv. 2011 (RO 2010 1881; FF 2006 1057).
-RS 312.0
-RS 0.101
-
-Tribunal fédéral. L
-
 Art. 125
-
-173.110
 
 Péremption
 
@@ -2824,10 +2851,25 @@ Arrêt
 
 dente, il détermine les effets de cette annulation à l’égard d’un nouveau jugement de
 l’autorité précédente rendu entre-temps.
-3 Si le Tribunal fédéral statue à nouveau dans une affaire pénale, l’art. 415 CPP92 est
-applicable par analogie.93
+3 Si le Tribunal fédéral statue à nouveau dans une affaire pénale, l’art. 415 CPP94 est
+applicable par analogie.95
+
+93
+94
+95
+
+RS 0.101
+RS 312.0
+Nouvelle teneur selon le ch. II 3 de l’annexe 1 au CPP du 5 oct. 2007, en vigueur depuis
+le 1er janv. 2011 (RO 2010 1881; FF 2006 1057).
+
+39
+
+173.110
 
 Section 2
+
+Autorités judiciaires fédérales
 
 Interprétation et rectification
 
@@ -2841,24 +2883,11 @@ partie ou d’office, interprète ou rectifie l’arrêt.
 ne peut être demandée que si cette dernière n’a pas encore rendu sa nouvelle décision.
 3 Les art. 126 et 127 sont applicables par analogie.
 
-92
-93
-
-RS 312.0
-Nouvelle teneur selon le ch. II 3 de l’annexe 1 au CPP du 5 oct. 2007, en vigueur depuis
-le 1er janv. 2011 (RO 2010 1881; FF 2006 1057).
-
-39
-
-173.110
-
-Autorités judiciaires fédérales
-
 Chapitre 8
 
 Dispositions finales
 
-Art. 13094
+Art. 13096
 
 Dispositions cantonales d’exécution
 
@@ -2867,8 +2896,8 @@ Dispositions cantonales d’exécution
 suisse les dispositions d’exécution relatives à la compétence, à l’organisation et à la
 procédure des autorités précédentes en matière pénale au sens des art. 80, al. 2, et
 111, al. 3, y compris les dispositions nécessaires pour garantir l’accès au juge prévu
-à l’art. 29a de la Constitution. Si un code de procédure pénale suisse n’est pas encore entré en vigueur six ans après l’entrée en vigueur de la présente loi, le Conseil
-fédéral fixe, après avoir consulté les cantons, le délai dans lequel ceux-ci doivent
+à l’art. 29a de la Constitution. Si un code de procédure pénale suisse n’est pas
+encore entré en vigueur six ans après l’entrée en vigueur de la présente loi, le Conseil fédéral fixe, après avoir consulté les cantons, le délai dans lequel ceux-ci doivent
 édicter les dispositions d’exécution.
 2 Les cantons édictent d’ici à l’entrée en vigueur d’un code de procédure civile
 suisse les dispositions d’exécution relatives à la compétence, à l’organisation et à la
@@ -2887,39 +2916,26 @@ de la Constitution.
 4 Jusqu’à l’adoption de leur législation d’exécution, les cantons peuvent édicter, à
 
 titre provisoire, des dispositions d’exécution sous la forme d’actes législatifs
-non sujets au référendum si cela est nécessaire pour respecter les délais prévus aux
-al. 1 à 3.
-Art. 131
 
-Abrogation et modification du droit en vigueur
-
-1 La loi fédérale d’organisation judiciaire du 16 décembre 194395 est abrogée.
-94
-
-95
+96
 
 40
 
 Nouvelle teneur selon le ch. I 1 de la LF du 23 juin 2006 concernant la mise à jour de la
 révision totale de l’organisation judiciaire fédérale, en vigueur depuis le 1er janv. 2007
 (RO 2006 4213; FF 2006 2969).
-[RS 3 521; RO 1948 473 art. 86, 1955 893 art. 118, 1959 931, 1969 757 art. 80 let. b 787,
-1977 237 ch. II 3 862 art. 52 ch. 2 1323 ch. III, 1978 688 art. 88 ch. 3 1450, 1979 42,
-1980 31 ch. IV 1718 art. 52 ch. 2 1819 art. 12 al. 1, 1982 1676 annexe ch. 13, 1983 1886
-art. 36 ch. 1, 1986 926 art. 59 ch. 1, 1987 226 ch. II 1 1665 ch. II, 1988 1776 annexe
-ch. II 1, 1989 504 art. 33 let. a, 1990 938 ch. III al. 5, 1992 288, 1993 274 art. 75 ch. 1
-1945 annexe ch. 1, 1995 1227 annexe ch. 3 4093 annexe ch. 4, 1996 508 art. 36 750
-art. 17 1445 annexe ch. 2 1498 annexe ch. 2, 1997 1155 annexe ch. 6 2465 app. ch. 5,
-1998 2847 annexe ch. 3 3033 annexe ch. 2, 1999 1118 annexe ch. 1 3071 ch. I 2, 2000
-273 annexe ch. 6 416 ch. I 2 505 ch. I 1 2355 annexe ch. 1 2719, 2001 114 ch. I 4 894 art.
-40 ch. 3 1029 art. 11 al. 2, 2002 863 art. 35 1904 art. 36 ch. 1 2767 ch. II 3988 annexe ch.
-1, 2003 2133 annexe ch. 7 3543 annexe ch. II 4 let. a 4557 annexe ch. II 1, 2004 1985
-annexe ch. II 1 4719 annexe ch. II 1, 2005 5685 annexe ch. 7]
 
 Tribunal fédéral. L
 
 173.110
 
+non sujets au référendum si cela est nécessaire pour respecter les délais prévus aux
+al. 1 à 3.
+Art. 131
+
+Abrogation et modification du droit en vigueur
+
+1 La loi fédérale d’organisation judiciaire du 16 décembre 194397 est abrogée.
 2 Les modifications du droit en vigueur figurent en annexe.
 3 L’Assemblée fédérale peut adapter par une ordonnance les dispositions de lois
 
@@ -2933,21 +2949,54 @@ Droit transitoire
 
 après son entrée en vigueur; elle ne s’applique aux procédures de recours que si
 l’acte attaqué a été rendu après son entrée en vigueur.
-2 Les décisions d’approbation de plans qui sont prises par le Département fédéral de
-
-l’environnement, des transports, de l’énergie et de la communication en ce qui
-concerne la 2e phase de la NLFA (art. 10bis, al. 1, let. b, de l’AF du 4 oct. 1991 sur le
-transit alpin96) peuvent, en dérogation à l’art. 86, al. 1, faire directement l’objet d’un
-recours devant le Tribunal fédéral. Celui-ci peut, dans ces cas, examiner librement
-les faits.
+2 …98
 3 La période de fonction des juges ordinaires et suppléants qui ont été élus sur la
 
-base de l’organisation judiciaire du 16 décembre 194397 ou de l’arrêté fédéral du
-23 mars 1984 concernant l’augmentation du nombre des juges suppléants du Tribunal fédéral98 ou qui seront élus pendant les années 2007 et 2008 prend fin le
-31 décembre 2008.99
+base de l’organisation judiciaire du 16 décembre 194399 ou de l’arrêté fédéral du
+23 mars 1984 concernant l’augmentation du nombre des juges suppléants du Tribunal fédéral100 ou qui seront élus pendant les années 2007 et 2008 prend fin le
+31 décembre 2008.101
 4 La limitation du nombre de juges suppléants au sens de l’art. 1, al. 4, s’applique
 
-dès 2009.100
+dès 2009.102
+
+97
+
+[RS 3 521; RO 1948 473 art. 86, 1955 893 art. 118, 1959 931, 1969 757 art. 80 let. b 787,
+1977 237 ch. II 3 862 art. 52 ch. 2 1323 ch. III, 1978 688 art. 88 ch. 3 1450, 1979 42,
+1980 31 ch. IV 1718 art. 52 ch. 2 1819 art. 12 al. 1, 1982 1676 annexe ch. 13, 1983 1886
+art. 36 ch. 1, 1986 926 art. 59 ch. 1, 1987 226 ch. II 1 1665 ch. II, 1988 1776 annexe
+ch. II 1, 1989 504 art. 33 let. a, 1990 938 ch. III al. 5, 1992 288, 1993 274 art. 75 ch. 1
+1945 annexe ch. 1, 1995 1227 annexe ch. 3 4093 annexe ch. 4, 1996 508 art. 36 750
+art. 17 1445 annexe ch. 2 1498 annexe ch. 2, 1997 1155 annexe ch. 6 2465 app. ch. 5,
+1998 2847 annexe ch. 3 3033 annexe ch. 2, 1999 1118 annexe ch. 1 3071 ch. I 2, 2000
+273 annexe ch. 6 416 ch. I 2 505 ch. I 1 2355 annexe ch. 1 2719, 2001 114 ch. I 4 894 art.
+40 ch. 3 1029 art. 11 al. 2, 2002 863 art. 35 1904 art. 36 ch. 1 2767 ch. II 3988 annexe ch.
+1, 2003 2133 annexe ch. 7 3543 annexe ch. II 4 let. a 4557 annexe ch. II 1, 2004 1985
+annexe ch. II 1 4719 annexe ch. II 1, 2005 5685 annexe ch. 7]
+98
+Abrogé par le ch. 1 de l’annexe à la LF du 26 sept. 2014, avec effet au 1er janv. 2016
+(RO 2015 3205; FF 2013 6441).
+99
+[RS 3 521]
+100 [RO 1984 748, 1992 339, 1993 879]
+101 Introduit par le ch. I 1 de la LF du 23 juin 2006 concernant la mise à jour de la révision
+totale de l’organisation judiciaire fédérale, en vigueur depuis le 1er janv. 2007
+(RO 2006 4213; FF 2006 2969).
+102 Introduit par le ch. I 1 de la LF du 23 juin 2006 concernant la mise à jour de la révision
+totale de l’organisation judiciaire fédérale, en vigueur depuis le 1er janv. 2007
+(RO 2006 4213; FF 2006 2969).
+
+41
+
+173.110
+Art. 132a103
+
+Autorités judiciaires fédérales
+
+Disposition transitoire relative à la modification du 20 juin 2014
+
+La procédure de recours contre des décisions prononcées avant l’entrée en vigueur
+de la modification du 20 juin 2014 de la présente loi est régie par l’ancien droit.
 Art. 133
 
 Référendum et entrée en vigueur
@@ -2955,38 +3004,33 @@ Référendum et entrée en vigueur
 1 La présente loi est sujette au référendum.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1er janvier 2007101
+Date de l’entrée en vigueur: 1er janvier 2007104
 
-96
-97
-98
-99
+103
 
-RS 742.104
-[RS 3 521]
-[RO 1984 748, 1992 339, 1993 879]
-Introduit par le ch. I 1 de la LF du 23 juin 2006 concernant la mise à jour de la révision
-totale de l’organisation judiciaire fédérale, en vigueur depuis le 1er janv. 2007
-(RO 2006 4213; FF 2006 2969).
-100 Introduit par le ch. I 1 de la LF du 23 juin 2006 concernant la mise à jour de la révision
-totale de l’organisation judiciaire fédérale, en vigueur depuis le 1er janv. 2007
-(RO 2006 4213; FF 2006 2969).
-101 Art. 1 let. a de l’O du 1er mars 2006 (RO 2006 1069)
+Introduit par le ch. I 1 de la L du 20 juin 2014 sur la remise de l’impôt, en vigueur depuis
+le 1er janv. 2016 (RO 2015 9; FF 2013 7549).
+104 Art. 1 let. a de l’O du 1er mars 2006 (RO 2006 1069)
 
-41
+42
+
+Tribunal fédéral. L
 
 173.110
-
-Autorités judiciaires fédérales
-
 Annexe
 (art. 131, al. 2)
 
 Modification du droit en vigueur
-…102
+…105
 
-102
-
-42
+105
 
 Les mod. peuvent être consultées au RO 2006 1205.
+
+43
+
+173.110
+
+44
+
+Autorités judiciaires fédérales
