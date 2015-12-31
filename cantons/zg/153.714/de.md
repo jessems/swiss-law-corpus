@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "153.714"
 title: "Verfügung über die Delegation von Entscheidungsbefugnissen der Direktion des Innern an das Amt für Wald und Wild"
 lang: "de"
-version: "2012-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/153.714/versions/746/show_as_json"
+version: "2016-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/153.714/versions/1527/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20885"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verfügung über die Delegation von Entscheidungsbefugnissen der Direktion des Innern an das Amt für Wald und Wild
 
-Vom 21. Dezember 2011 (Stand 1. Januar 2012)
+Vom 21. Dezember 2011 (Stand 1. Januar 2016)
 
 Die Direktion des Innern des Kantons Zug,
 
@@ -36,10 +36,11 @@ verfügt:
 - i) § 28 Bst. f EG Waldgesetz betreffend Zusicherung von Kantonsbeiträgen an den Neubau oder den wesentlichen Ausbau von Waldstrassen, sofern der Kantonsbeitrag den Betrag von Fr. 100’000.– nicht übersteigt;
 - j) § 28 Bst. g EG Waldgesetz betreffend Zusicherung von Kantonsbeiträgen an Massnahmen zur Verbesserung der Bewirtschaftungsstrukturen und an Selbsthilfemassnahmen der Wald- und Holzwirtschaft, sofern der Kantonsbeitrag den Betrag von Fr. 100’000.– nicht übersteigt;
 - k) § 29 Bst. a EG Waldgesetz betreffend Vornahme von Waldfeststellungen.
+- l) \* § 19 Abs. 1 EG Waldgesetz i.V.m. § 3 Abs. 3 Bst. b und § 14 Abs. 1 und 2 des Gesetzes über den Natur- und Landschaftsschutz[^8] betreffend Unterzeichnung der Waldnaturschutzverträge mit den Waldeigentümerinnen und Waldeigentümern.
 
 ###### Ziff. 2
 
-<sup>1</sup> Diese Verfügung tritt am 1. Januar 2012 in Kraft. Auf den gleichen Zeitpunkt wird die Verfügung über die Delegation von Entscheidungsbefugnissen der Direktion des Innern im Bereich des Jagdwesens an das Amt für Fischerei und Jagd vom 29. April 2003[^8] aufgehoben.
+<sup>1</sup> Diese Verfügung tritt am 1. Januar 2012 in Kraft. Auf den gleichen Zeitpunkt wird die Verfügung über die Delegation von Entscheidungsbefugnissen der Direktion des Innern im Bereich des Jagdwesens an das Amt für Fischerei und Jagd vom 29. April 2003[^9] aufgehoben.
 
 GS 31, 367
 
@@ -48,12 +49,14 @@ GS 31, 367
 | Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | 21.12.2011 | 01.01.2012 | Erlass | Erstfassung | GS 31, 367 |
+| 23.12.2015 | 01.01.2016 | Ziff. 1 Abs. 1, l) | eingefügt | GS 2016/001 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 21.12.2011 | 01.01.2012 | Erstfassung | GS 31, 367 |
+| Ziff. 1 Abs. 1, l) | 23.12.2015 | 01.01.2016 | eingefügt | GS 2016/001 |
 
 [^1]: BGS 153.1
 [^2]: BGS 932.1
@@ -62,4 +65,5 @@ GS 31, 367
 [^5]: BGS 931.1
 [^6]: BGS 153.2
 [^7]: SR 923.0
-[^8]: GS 27, 725
+[^8]: BGS 432.1
+[^9]: GS 27, 725
