@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "546.250"
 title: "Gesetz über die Unterstützung Bedürftiger"
 lang: "it"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/44543/it"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/44544/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8273"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Legge sull'assistenza alle persone nel bisogno (Legge
 cantonale sull'assistenza)
-del 3 dicembre 1978 (stato 1 gennaio 2013)
+del 3 dicembre 1978 (stato 1 gennaio 2016)
 
 accettata dal Popolo il 3 dicembre 19781)
 
@@ -86,7 +86,15 @@ Obblighi dell'assistito
 1
 La persona da assistere o assistita è obbligata a dare ogni informazione utile, a produrre i documenti necessari e ad osservare le condizioni poste delle autorità sociali
 per la prestazione assistenziale.
+Art. 4a *
+Garanzia dei contributi
+1
+I contributi ai sensi della presente legge non sono cedibili. Ogni cessione di diritti a
+contributi è nulla.
 
+2
+
+546.250
 2. Prestazioni dei comuni di domicilio e patriziali
 Art. 5 *
 Competenza assistenziale
@@ -96,12 +104,7 @@ bisogno.
 2
 La persona nel bisogno ha il proprio domicilio nel comune nel quale dimora con
 l'intenzione di stabilirsi.
-
-2
-
-546.250
 3
-
 In caso di sola dimora la prestazione assistenziale per cittadini del Cantone e per
 cittadini di altri cantoni spetta al comune nel quale dimora la persona nel bisogno,
 nella misura in cui giusta la legge federale sulla competenza ad assistere le persone
@@ -109,7 +112,7 @@ nel bisogno1) esista un obbligo d'assistenza nel Cantone.
 4
 Per l'assistenza di stranieri con domicilio o dimora nel Cantone fanno stato per ana logia le disposizioni della legge federale.
 5
-Per stranieri che sono solo di transito, l'obbligo di assistenza spetta al Cantone.
+…*
 Art. 6 *
 Domicilio
 1
@@ -129,26 +132,19 @@ Art. 8 *
 
 …
 
-Art. 9
-Obbligo di rimborso nei rapporti intercantonali e internazionali
-1
-Per i suoi attinenti che abitano in altri cantoni o stati è soggetto a un obbligo di rimborso quel comune politico del quale l'interessato è attinente in virtù della legge fe derale e di eventuali trattati internazionali.
+Art. 9 *
+
+…
+
 Art. 10 *
-Attinenza di più comuni
-1
-Se il cittadino assistito è attinente di più comuni del Cantone, è soggetto all'obbligo
-di rimborso quel comune politico, la cui attinenza è stata acquisita per ultima.
+
+…
+
 Art. 11
 Restituzioni
 1
 I contributi versati da parenti con obbligo d'assistenza vanno ripartiti tra il Cantone,
 il comune di domicilio e quel comune politico nel quale l'interessato ha il proprio diritto di cittadinanza, in proporzione alle spese d'assistenza da essi dovute. *
-2
-Se le condizioni di sostanza o di reddito dell'assistito migliorano, egli può essere
-obbligato a restituire senza interessi la prestazione assistenziale. Può esser pretesa
-una restituzione solo in quanto essa non provochi una nuova situazione di bisogno.
-3
-Una prestazione percepita illegalmente dev'essere restituita con gli interessi.
 
 1)
 
@@ -157,14 +153,22 @@ RS 851.1
 3
 
 546.250
-4
+2
 
+Se le condizioni di sostanza o di reddito dell'assistito migliorano, egli deve restituire senza interessi le prestazioni assistenziali percepite negli ultimi 15 anni. La restituzione deve avvenire solo in misura da non provocare una nuova situazione di bisogno. *
+3
+Una prestazione percepita illegalmente dev'essere restituita con gli interessi.
+4
 L'autorità assistente ha diritto alla successione dell'assistito in misura delle sue prestazioni.
 5
-La pretesa di restituzione non si prescrive nei confronti dell'assistito. Nei confronti
-dei suoi eredi essa si prescrive entro un anno da quando hanno adito l'eredità.
+Il diritto alla restituzione cade in prescrizione: *
+a) * nei confronti della persona assistita, 15 anni dopo l'ultimo pagamento di una
+prestazione;
+b) * nei confronti degli eredi della persona assistita, entro un anno da quando hanno adito l'eredità.
 6
 I contributi restituiti vengono ripartiti come le prestazioni assistenziali dei parenti.
+7
+Spese di assistenza versate per la partecipazione a programmi occupazionali o a offerte lavorative del secondo mercato del lavoro non sono soggette all'obbligo di re stituzione. *
 Art. 12
 Notifica
 1
@@ -174,7 +178,7 @@ Il comune che non osserva l'obbligo di notifica perde il diritto a rimborso.
 Art. 13
 Controversie
 1
-Le decisioni e opposizioni governative nel caso di controversie intercantonali e internazionali sono vincolanti per i comuni grigioni partecipanti alla lite.
+…*
 2
 Il Tribunale amministrativo decide controversie risultanti dall'applicazione della
 presente legge.
@@ -183,34 +187,37 @@ Nell'applicazione della legge fanno stato per analogia i principi della legge fe
 
 3. Prestazioni del Cantone
 Art. 14 *
-Contributi del Cantone
+Compiti del Cantone *
 1
-Il Cantone partecipa alle spese nette dei comuni ai sensi della legge sul conguaglio
-degli oneri per determinate prestazioni sociali. 3)
-2
-Il Gran Consiglio accorda un credito annuo per aiuti in casi speciali.
-
+Al Cantone spetta l'obbligo assistenziale per: *
+a) * indigenti di passaggio;
+b) * persone con procedura d'asilo pendente, nonché stranieri ammessi provvisoriamente;
+c) * persone la cui domanda d'asilo è stata respinta con una decisione passata in
+giudicato o persone senza diritto di soggiorno;
 1)
 2)
-3)
 
 4
 
 CSC 546.260
 LF sulla competenza ad assistere le persone nel bisogno, RS 851.1
-CSC 546.300
 
 546.250
+d) * casi straordinari.
+2
+Il Cantone si assume le spese dell'aiuto agli indigenti per persone di cittadinanza
+grigionese che vivono in altri Cantoni o Stati, in ragione della legislazione federale e
+di eventuali trattati internazionali. *
+3
+Esso si occupa dei contatti con servizi extracantonali. *
+
 4. Autorità
 Art. 15
 Autorità comunali, organizzazione
 1
 L'organizzazione dell'aiuto assistenziale è compito dei comuni politici. *
 2
-Restano riservati ordinamenti interni tra il comune politico e il relativo comune patriziale, ove il Dipartimento di giustizia, polizia e sanità abbia permesso allo stesso
-comune patriziale su domanda di svolgere tali compiti per i propri attinenti al posto
-del comune politico. La domanda deve essere presentata entro un anno dall'entrata in
-vigore della legge sul conguaglio degli oneri per determinate prestazioni sociali. 1)
+Restano riservati ordinamenti interni tra il comune politico e il relativo comune patriziale, ove il Dipartimento di giustizia, sicurezza e sanità abbia permesso allo stesso comune patriziale su domanda di svolgere tali compiti per i propri attinenti al po sto del comune politico. La domanda deve essere presentata entro un anno dall'entra ta in vigore della legge sul conguaglio degli oneri per determinate prestazioni sociali.1)
 Art. 16
 Pubblicazioni ufficiali
 1
@@ -234,13 +241,6 @@ Consulenza
 1
 Il competente Organo cantonale di assistenza pubblica è a disposizione delle auto rità comunali per consigli.
 
-5. Disposizioni penali *
-Art. 19a *
-Punibilità
-1
-Se per l'atto non è comminata una pena più grave secondo altre disposizioni, è punito con la multa chi:
-a)
-abusa delle prestazioni assistenziali di istituzioni pubbliche o di pubblica utilità;
 1)
 2)
 
@@ -250,8 +250,14 @@ DEPS
 5
 
 546.250
+5. Disposizioni penali *
+Art. 19a *
+Punibilità
+1
+Se per l'atto non è comminata una pena più grave secondo altre disposizioni, è punito con la multa chi:
+a)
+abusa delle prestazioni assistenziali di istituzioni pubbliche o di pubblica utilità;
 b)
-
 quale persona bisognosa di assistenza non rispetta le istruzioni che le vengono
 impartite in virtù della presente legge.
 2
@@ -265,6 +271,10 @@ Art. 20
 Esecuzione
 1
 Il Gran Consiglio emana un'ordinanza d'esecuzione. 3)
+Art. 20a *
+Disposizione transitoria
+1
+La prescrizione dell'obbligo di restituzione conformemente all'articolo 11 vale anche retroattivamente per l'aiuto del quale si è già beneficiato.
 Art. 21
 Entrata in vigore, abrogazioni e modifiche legislative
 1
@@ -317,6 +327,25 @@ Decisione
 07.12.2011
 07.12.2011
 07.12.2011
+18.11.2014
+18.11.2014
+18.11.2014
+18.11.2014
+18.11.2014
+18.11.2014
+18.11.2014
+18.11.2014
+18.11.2014
+18.11.2014
+18.11.2014
+18.11.2014
+18.11.2014
+18.11.2014
+18.11.2014
+18.11.2014
+18.11.2014
+18.11.2014
+18.11.2014
 
 Entrata in vigore
 01.01.1979
@@ -338,6 +367,25 @@ Entrata in vigore
 01.01.2013
 01.01.2013
 01.01.2013
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 
 Elemento
 atto normativo
@@ -359,6 +407,25 @@ Titolo 6.
 Art. 2 cpv. 3
 Art. 3
 Art. 6 cpv. 3
+Art. 4a
+Art. 5 cpv. 5
+Art. 9
+Art. 10
+Art. 11 cpv. 2
+Art. 11 cpv. 5
+Art. 11 cpv. 5, a)
+Art. 11 cpv. 5, b)
+Art. 11 cpv. 7
+Art. 13 cpv. 1
+Art. 14
+Art. 14 cpv. 1
+Art. 14 cpv. 1, a)
+Art. 14 cpv. 1, b)
+Art. 14 cpv. 1, c)
+Art. 14 cpv. 1, d)
+Art. 14 cpv. 2
+Art. 14 cpv. 3
+Art. 20a
 
 Cambiamento
 prima versione
@@ -380,12 +447,49 @@ introduzione
 modifica
 revisione totale
 modifica
+introduzione
+abrogazione
+abrogazione
+abrogazione
+modifica
+modifica
+introduzione
+introduzione
+introduzione
+abrogazione
+modifica titolo
+modifica
+introduzione
+introduzione
+introduzione
+introduzione
+modifica
+introduzione
+introduzione
 
 Rimando AGS
 2010, 2406
 2010, 2406
 2010, 2406
--
+2014-031
+2014-031
+2014-031
+2014-031
+2014-031
+2014-031
+2014-031
+2014-031
+2014-031
+2014-031
+2014-031
+2014-031
+2014-031
+2014-031
+2014-031
+2014-031
+2014-031
+2014-031
+2014-031
 
 7
 
@@ -399,19 +503,38 @@ Art. 2 cpv. 5
 Art. 2 cpv. 6
 Art. 2 cpv. 7
 Art. 3
+Art. 4a
 Art. 5
+Art. 5 cpv. 5
 Art. 6
 Art. 6 cpv. 3
 Art. 7
 Art. 8
+Art. 9
+Art. 10
 Art. 10
 Art. 11 cpv. 1
+Art. 11 cpv. 2
+Art. 11 cpv. 5
+Art. 11 cpv. 5, a)
+Art. 11 cpv. 5, b)
+Art. 11 cpv. 7
+Art. 13 cpv. 1
 Art. 14
+Art. 14
+Art. 14 cpv. 1
+Art. 14 cpv. 1, a)
+Art. 14 cpv. 1, b)
+Art. 14 cpv. 1, c)
+Art. 14 cpv. 1, d)
+Art. 14 cpv. 2
+Art. 14 cpv. 3
 Art. 15 cpv. 1
 Art. 17 cpv. 1
 Titolo 5.
 Art. 19a
 Titolo 6.
+Art. 20a
 
 8
 
@@ -422,19 +545,38 @@ Decisione
 10.12.2008
 10.12.2008
 07.12.2011
+18.11.2014
 12.06.1994
+18.11.2014
 12.06.1994
 07.12.2011
 12.06.1994
 12.06.1994
+18.11.2014
 12.06.1994
+18.11.2014
 12.06.1994
+18.11.2014
+18.11.2014
+18.11.2014
+18.11.2014
+18.11.2014
+18.11.2014
 12.06.1994
+18.11.2014
+18.11.2014
+18.11.2014
+18.11.2014
+18.11.2014
+18.11.2014
+18.11.2014
+18.11.2014
 12.06.1994
 12.06.1994
 16.06.2010
 16.06.2010
 16.06.2010
+18.11.2014
 
 Entrata in vigore
 01.01.1979
@@ -443,19 +585,38 @@ Entrata in vigore
 01.08.2009
 01.08.2009
 01.01.2013
+01.01.2016
 01.10.1994
+01.01.2016
 01.10.1994
 01.01.2013
 01.10.1994
 01.10.1994
+01.01.2016
 01.10.1994
+01.01.2016
 01.10.1994
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 01.10.1994
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 01.10.1994
 01.10.1994
 01.01.2011
 01.01.2011
 01.01.2011
+01.01.2016
 
 Cambiamento
 prima versione
@@ -464,21 +625,59 @@ introduzione
 introduzione
 introduzione
 revisione totale
+introduzione
 revisione totale
+abrogazione
 revisione totale
 modifica
 abrogazione
 abrogazione
+abrogazione
 revisione totale
+abrogazione
 modifica
+modifica
+modifica
+introduzione
+introduzione
+introduzione
+abrogazione
 revisione totale
+modifica titolo
+modifica
+introduzione
+introduzione
+introduzione
+introduzione
+modifica
+introduzione
 modifica
 modifica
 modifica
+introduzione
 introduzione
 introduzione
 
 Rimando AGS
+2014-031
+2014-031
+2014-031
+2014-031
+2014-031
+2014-031
+2014-031
+2014-031
+2014-031
+2014-031
+2014-031
+2014-031
+2014-031
+2014-031
+2014-031
+2014-031
+2014-031
+2014-031
 2010, 2406
 2010, 2406
 2010, 2406
+2014-031

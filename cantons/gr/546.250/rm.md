@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "546.250"
 title: "Gesetz über die Unterstützung Bedürftiger"
 lang: "rm"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/44543/rm"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/44544/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8273"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Lescha davart il sustegn da persunas basegnusas (lescha
 chantunala da sustegn)
-dals 03-12-1978 (versiun dals 01-01-2013)
+dals 03-12-1978 (versiun dals 01-01-2016)
 
 acceptada dal pievel ils 3 da december 19781)
 
@@ -105,7 +105,15 @@ La persuna che sto vegnir sustegnida e la persuna sustegnida èn obligadas da da
 tut las infurmaziuns utilas, da metter a disposiziun ils documents necessaris sco er da
 dar suatientscha a las cundiziuns da las autoritads socialas ch'èn colliadas cun la
 prestaziun da sustegn.
+Art. 4a *
+Garanzia da las contribuziuns
+1
+Contribuziuns en il senn da questa lescha na pon betg vegnir cedidas. Cessiuns da
+dretgs da contribuziun èn en mintga cas nunvalaivlas.
 
+2
+
+546.250
 2. Prestaziuns da la vischnanca da domicil e da la vischnanca
 burgaisa
 Art. 5 *
@@ -116,12 +124,7 @@ basegnusa ha ses domicil.
 2
 La persuna basegnusa ha ses domicil en la vischnanca, en la quala ella stat cun
 l'intenziun da restar permanentamain.
-
-2
-
-546.250
 3
-
 En cas ch'i sa tracta mo d'ina dimora, è l'agid da sustegn per burgaisas e per burgais
 dal chantun sco er per burgaisas e per burgais d'auters chantuns chaussa da la
 vischnanca, en la quala la persuna basegnusa stat, e quai uschenavant ch'igl exista en
@@ -131,8 +134,7 @@ il sustegn da persunas basegnusas1).
 Per il sustegn da persunas estras cun domicil u cun dimora en il chantun valan las
 disposiziuns da la lescha federala 2) confurm al senn.
 5
-Per persunas estras ch'èn mo da passagi è l'obligaziun da sustegn chaussa dal
-chantun.
+…*
 Art. 6 *
 Domicil
 1
@@ -154,26 +156,18 @@ Art. 8 *
 
 …
 
-Art. 9
-Obligaziun da cumpensaziun en la relaziun internaziunala
-1
-Per lur burgaisas e per lur burgais che vivan en auters chantuns u en auters stadis
-ha – a norma da la lescha federala 4) e d'eventuals contracts internaziunals – quella
-vischnanca politica l'obligaziun da cumpensaziun, en la quala la persuna pertutgada
-ha ses dretg da burgais.
+Art. 9 *
+
+…
+
 Art. 10 *
-Plirs dretgs da burgais
-1
-Sche la persuna sustegnida è burgaisa da pliras vischnancas dal chantun, ha quella
-vischnanca politica l'obligaziun da cumpensaziun, da la quala il dretg da burgais è
-vegnì acquistà sco ultim.
+
+…
 
 1)
 2)
 3)
-4)
 
-CS 851.1
 CS 851.1
 CS 851.1
 CS 851.1
@@ -189,22 +183,26 @@ sustegn ston vegnir repartidas sin il chantun, sin la vischnanca da domicil e si
 quella vischnanca politica, en la quala la persuna pertutgada ha ses dretg da burgais,
 e quai en relaziun dals custs da sustegn che tutgan ad ellas. *
 2
-Sche las relaziuns da facultad e d'entrada da la persuna sustegnida sa
-megliereschan, po ella vegnir obligada da restituir l'agid da sustegn retratg, e quai
-senza tschains. La restituziun duai vegnir fatga mo uschenavant ch'i na vegn betg
-creada ina nova basegnusadad.
+Sche las relaziuns da facultad e da gudogn da la persuna sustegnida sa
+megliereschan, sto ella restituir senza tschains l'agid da sustegn ch'ella ha retratg
+durant ils ultims 15 onns. La restituziun sto avair lieu mo per quant che quai na
+chaschuna nagina nova basegnusadad. *
 3
 In sustegn ch'è vegnì retratg nungiustifitgadamain sto vegnir restituì cun tschains.
 4
 L'autoritad da sustegn ha il dretg sin il relasch da la persuna sustegnida a norma da
 l'agid prestà.
 5
-Il dretg da restituziun envers la persuna sustegnida na surannescha betg ; percunter
-surannescha el envers las ertavlas ed envers ils ertavels entaifer 1 onn dapi il
+Il dretg da restituziun surannescha: *
+a) * envers la persuna sustegnida 15 onns suenter l'ultim pajament d'ina prestaziun;
+b) * envers las ertavlas ed ils ertavels da la persuna sustegnida 1 onn suenter il
 cumenzament da l'ierta.
 6
 Las contribuziuns restituidas vegnan repartidas sco sustegniments da persunas
 parentas.
+7
+Custs da sustegn per la participaziun a programs d'occupaziun u a purschidas da
+lavur dal segund martgà da lavur na suttastattan betg a l'obligaziun da restituziun. *
 Art. 12
 Annunzia
 1
@@ -216,9 +214,7 @@ survegnir ina cumpensaziun va a perder.
 Art. 13
 Dispitas
 1
-Decisiuns e protestas da la regenza en differenzas interchantunalas ed
-internaziunalas èn liantas per las vischnancas grischunas ch'èn participadas vi da la
-dispita.
+…*
 2
 Davart dispitas che resultan da l'applicaziun da la lescha da sustegn decida la
 dretgira administrativa.
@@ -238,12 +234,20 @@ CS 851.1
 546.250
 3. Prestaziuns dal chantun
 Art. 14 *
-Contribuziuns dal chantun
+Incumbensas dal chantun *
 1
-Il chantun sa participescha a las expensas nettas da las vischnancas tenor la lescha
-davart la gulivaziun da grevezzas per prestaziuns socialas determinadas 1).
+Il chantun è obligà da sustegnair: *
+a) * persunas basegnusas ch'èn da passagi;
+b) * persunas en ina procedura d'asil e persunas admessas provisoricamain;
+c) * persunas, da las qualas la dumonda d'asil è vegnida refusada cun vigur legala,
+e persunas che n'han nagin dretg da dimora;
+d) * cas extraordinaris.
 2
-Per gidar en cas spezials conceda il cussegl grond in credit annual.
+Il chantun surpiglia ils custs per sustegnair burgaisas e burgais chantunals che
+abitan en auters chantuns u en auters stadis a norma da la legislaziun federala e
+d'eventuals contracts internaziunals. *
+3
+El è responsabel per il contact cun posts extrachantunals. *
 
 4. Autoritads
 Art. 15
@@ -252,11 +256,11 @@ Autoritads communalas, organisaziun
 L'organisaziun da l'agid da sustegn è chaussa da las vischnancas politicas. *
 2
 Resalvadas restan regulaziuns internas tranter la vischnanca politica e la
-vischnanca burgaisa respectiva, premess ch'il departament da giustia, polizia e
-sanitad ha – sin dumonda – permess a questa vischnanca burgaisa d'ademplir questas
-incumbensas per sias burgaisas e per ses burgais empè da la vischnanca politica. La
-dumonda sto vegnir inoltrada entaifer 1 onn suenter l'entrada en vigur da la lescha
-davart la gulivaziun da grevezzas per prestaziuns socialas determinadas 2).
+vischnanca burgaisa respectiva, premess ch'il departament da giustia, segirezza e
+sanadad ha – sin dumonda – permess a questa vischnanca burgaisa d'ademplir
+questas incumbensas per sias burgaisas e per ses burgais empè da la vischnanca
+politica. La dumonda sto vegnir inoltrada entaifer 1 onn suenter l'entrada en vigur da
+la lescha davart la gulivaziun da grevezzas per prestaziuns socialas determinadas 1).
 Art. 16
 Publicaziuns uffizialas
 1
@@ -269,28 +273,26 @@ Il traffic cun posts extrachantunals sco er cun las vischnancas è chaussa dal
 servetsch social chantunal. Quel ha er da controllar ils rendaquints da las
 vischnancas. *
 2
-Il departament cumpetent3) dat a las autoritads socialas communalas las directivas
+Il departament cumpetent2) dat a las autoritads socialas communalas las directivas
 ch'èn necessarias per exequir questa lescha.
 Art. 18
 Surveglianza da la regenza
 1
 La regenza surveglia l'applicaziun da questa lescha.
-2
-Da vischnancas che n'observan betg las directivas relaschadas po ella – suenter
-ch'ella ha smanatschà quellas – retrair per in tschert temp dal tuttafatg u per part las
-contribuziuns chantunalas ch'èn previsas en questa lescha.
-
 1)
 2)
-3)
 
-DG 546.300
 DG 546.300
 DES
 
 5
 
 546.250
+2
+
+Da vischnancas che n'observan betg las directivas relaschadas po ella – suenter
+ch'ella ha smanatschà quellas – retrair per in tschert temp dal tuttafatg u per part las
+contribuziuns chantunalas ch'èn previsas en questa lescha.
 Art. 19
 Cussegliaziun
 1
@@ -320,6 +322,11 @@ Art. 20
 Execuziun
 1
 Il cussegl grond relascha l'ordinaziun executiva necessaria 3).
+Art. 20a *
+Disposiziun transitorica
+1
+La surannaziun dal dretg da restituziun tenor l'artitgel 11 vala er retroactivamain
+per las prestaziuns da sustegn ch'èn gia vegnidas retratgas.
 Art. 21
 Entrada en vigur, aboliziun e midada dal dretg vertent
 1
@@ -329,16 +336,10 @@ Il fond poveril sto vegnir schlià sur il quint administrativ.
 3
 Il mument da l'entrada en vigur da questa lescha vegn abolida la lescha davart il
 provediment public dals povers dals 24 d'avrigl 19554).
-4
-Il medem mument vegn midà l'artitgel 31bis alinea 1 da la lescha davart il commerzi
-ambulant e la polizia da gieus e da films dals 16 d'october 1966 5) sco suonda6):
-
 1)
 2)
 3)
 4)
-5)
-6)
 
 6
 
@@ -346,8 +347,20 @@ CS 312.0
 DG 350.100
 DG 546.260
 vDG 1431 e revisiun dal CUL 1967, 356
+
+546.250
+4
+
+Il medem mument vegn midà l'artitgel 31bis alinea 1 da la lescha davart il commerzi
+ambulant e la polizia da gieus e da films dals 16 d'october 1966 1) sco suonda2):
+
+1)
+2)
+
 DG 935.100
 Las midadas dal dretg vertent na vegnan betg inditgadas.
+
+7
 
 546.250
 
@@ -372,6 +385,27 @@ Conclus
 07-12-2011
 07-12-2011
 07-12-2011
+18-11-2014
+18-11-2014
+18-11-2014
+18-11-2014
+18-11-2014
+18-11-2014
+18-11-2014
+18-11-2014
+18-11-2014
+18-11-2014
+18-11-2014
+18-11-2014
+18-11-2014
+18-11-2014
+18-11-2014
+18-11-2014
+18-11-2014
+18-11-2014
+18-11-2014
+
+8
 
 Entrada en vigur
 01-01-1979
@@ -393,6 +427,25 @@ Entrada en vigur
 01-01-2013
 01-01-2013
 01-01-2013
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
 
 Element
 relasch
@@ -414,6 +467,25 @@ Titel 6.
 Art. 2 al. 3
 Art. 3
 Art. 6 al. 3
+Art. 4a
+Art. 5 al. 5
+Art. 9
+Art. 10
+Art. 11 al. 2
+Art. 11 al. 5
+Art. 11 al. 5, a)
+Art. 11 al. 5, b)
+Art. 11 al. 7
+Art. 13 al. 1
+Art. 14
+Art. 14 al. 1
+Art. 14 al. 1, a)
+Art. 14 al. 1, b)
+Art. 14 al. 1, c)
+Art. 14 al. 1, d)
+Art. 14 al. 2
+Art. 14 al. 3
+Art. 20a
 
 Modificaziun
 emprima versiun
@@ -435,14 +507,49 @@ integraziun
 midada
 revisiun totala
 midada
+integraziun
+aboliziun
+aboliziun
+aboliziun
+midada
+midada
+integraziun
+integraziun
+integraziun
+aboliziun
+midada dal titel
+midada
+integraziun
+integraziun
+integraziun
+integraziun
+midada
+integraziun
+integraziun
 
 Publicaziun en la CUL
 2010, 2406
 2010, 2406
 2010, 2406
--
-
-7
+2014-031
+2014-031
+2014-031
+2014-031
+2014-031
+2014-031
+2014-031
+2014-031
+2014-031
+2014-031
+2014-031
+2014-031
+2014-031
+2014-031
+2014-031
+2014-031
+2014-031
+2014-031
+2014-031
 
 546.250
 
@@ -454,21 +561,38 @@ Art. 2 al. 5
 Art. 2 al. 6
 Art. 2 al. 7
 Art. 3
+Art. 4a
 Art. 5
+Art. 5 al. 5
 Art. 6
 Art. 6 al. 3
 Art. 7
 Art. 8
+Art. 9
+Art. 10
 Art. 10
 Art. 11 al. 1
+Art. 11 al. 2
+Art. 11 al. 5
+Art. 11 al. 5, a)
+Art. 11 al. 5, b)
+Art. 11 al. 7
+Art. 13 al. 1
 Art. 14
+Art. 14
+Art. 14 al. 1
+Art. 14 al. 1, a)
+Art. 14 al. 1, b)
+Art. 14 al. 1, c)
+Art. 14 al. 1, d)
+Art. 14 al. 2
+Art. 14 al. 3
 Art. 15 al. 1
 Art. 17 al. 1
 Titel 5.
 Art. 19a
 Titel 6.
-
-8
+Art. 20a
 
 Conclus
 03-12-1978
@@ -477,19 +601,38 @@ Conclus
 10-12-2008
 10-12-2008
 07-12-2011
+18-11-2014
 12-06-1994
+18-11-2014
 12-06-1994
 07-12-2011
 12-06-1994
 12-06-1994
+18-11-2014
 12-06-1994
+18-11-2014
 12-06-1994
+18-11-2014
+18-11-2014
+18-11-2014
+18-11-2014
+18-11-2014
+18-11-2014
 12-06-1994
+18-11-2014
+18-11-2014
+18-11-2014
+18-11-2014
+18-11-2014
+18-11-2014
+18-11-2014
+18-11-2014
 12-06-1994
 12-06-1994
 16-06-2010
 16-06-2010
 16-06-2010
+18-11-2014
 
 Entrada en vigur
 01-01-1979
@@ -498,19 +641,38 @@ Entrada en vigur
 01-08-2009
 01-08-2009
 01-01-2013
+01-01-2016
 01-10-1994
+01-01-2016
 01-10-1994
 01-01-2013
 01-10-1994
 01-10-1994
+01-01-2016
 01-10-1994
+01-01-2016
 01-10-1994
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
 01-10-1994
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
 01-10-1994
 01-10-1994
 01-01-2011
 01-01-2011
 01-01-2011
+01-01-2016
 
 Modificaziun
 emprima versiun
@@ -519,21 +681,61 @@ integraziun
 integraziun
 integraziun
 revisiun totala
+integraziun
 revisiun totala
+aboliziun
 revisiun totala
 midada
 aboliziun
 aboliziun
+aboliziun
 revisiun totala
+aboliziun
 midada
+midada
+midada
+integraziun
+integraziun
+integraziun
+aboliziun
 revisiun totala
+midada dal titel
+midada
+integraziun
+integraziun
+integraziun
+integraziun
+midada
+integraziun
 midada
 midada
 midada
+integraziun
 integraziun
 integraziun
 
 Publicaziun en la CUL
+2014-031
+2014-031
+2014-031
+2014-031
+2014-031
+2014-031
+2014-031
+2014-031
+2014-031
+2014-031
+2014-031
+2014-031
+2014-031
+2014-031
+2014-031
+2014-031
+2014-031
+2014-031
 2010, 2406
 2010, 2406
 2010, 2406
+2014-031
+
+9
