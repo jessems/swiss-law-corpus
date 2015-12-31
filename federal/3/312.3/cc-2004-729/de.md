@@ -4,8 +4,8 @@ sr: "312.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/729"
 title: "Verordnung vom 10. November 2004 über die Mitteilung kantonaler Strafentscheide"
 lang: "de"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/729/20120101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-729-20120101-de-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/729/20160101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-729-20160101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,11 +14,12 @@ Verordnung
 
 312.3
 
-vom 10. November 2004 (Stand am 1. Januar 2012)
+vom 10. November 2004 (Stand am 1. Januar 2016)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 445 der Strafprozessordnung2 (StPO),3
 verordnet:
+
 Art. 1
 
 Bestimmungen des Strafgesetzbuches
@@ -63,7 +64,8 @@ das Bundesamt für Verkehr und an die Unfalluntersuchungsstelle nach Artikel 15 
 AS 2004 4865
 1
 Kurztitel aufgehoben durch Ziff. II 1 der V vom 3. Dez. 2010 über die Anpassung des
-Verordnungsrechts im Hinblick auf das Inkrafttreten der Strafprozessordnung, mit Wirkung seit 1. Jan. 2011 (AS 2010 5999).
+Verordnungsrechts im Hinblick auf das Inkrafttreten der Strafprozessordnung, mit
+Wirkung seit 1. Jan. 2011 (AS 2010 5999).
 2
 SR 312.0
 3
@@ -78,13 +80,12 @@ Heute: Art. 182
 
 312.3
 
-Bundesstrafprozess
+Strafprozessrecht
 
 8.
 
 Artikel 240, 241, 242, 243, 244 und 247 (Geldfälschung, Geldverfälschung,
-in Umlaufsetzen falschen Geldes, Nachmachen von Banknoten, Münzen
-oder amtlichen Wertzeichen ohne Fälschungsabsicht, Einführen, Erwerben,
+in Umlaufsetzen falschen Geldes, Nachmachen von Banknoten, Münzen oder amtlichen Wertzeichen ohne Fälschungsabsicht, Einführen, Erwerben,
 Lagern falschen Geldes, Fälschungsgeräte; unrechtmässiger Gebrauch von
 Geräten): Einsendung an das Bundesamt für Polizei;
 
@@ -111,18 +112,18 @@ ergangen sind:
 7
 8
 9
+10
 
 2
 
 1.
 
 Bundesgesetz vom 26. März 1931 über Aufenthalt und Niederlassung der
-Ausländer [BS 1 121]9: Einsendung an das Bundesamt für Migration;
+Ausländer [BS 1 121]9: Einsendung an das Staatssekretariat für Migration10;
 
 2.
 
-Asylgesetz vom 26. Juni 1998 (SR 142.31): Einsendung an das Bundesamt
-für Migration;
+Asylgesetz vom 26. Juni 1998 (SR 142.31): Einsendung an das Staatssekretariat für Migration;
 
 3.
 
@@ -139,23 +140,27 @@ Eidgenössische Institut für Geistiges Eigentum;
 Markenschutzgesetz vom 28. August 1992 (SR 232.11): Einsendung an das
 Eidgenössische Institut für Geistiges Eigentum;
 
-6.
-
-Designgesetz vom 5. Oktober 2001 (SR 232.12): Einsendung an das Eidgenössische Institut für Geistiges Eigentum;
-
 Fassung gemäss Anhang 4 Ziff. II 12 der V vom 4. Dez. 2009 über den Nachrichtendienst
 des Bundes, in Kraft seit 1. Jan. 2010 (AS 2009 6937).
 SR 171.10
 SR 170.32
 Heute: das BG vom 16. Dez. 2005 über die Ausländerinnen und Ausländer (SR 142.20).
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2015
+angepasst. Diese Anpassung wurde im ganzen Text vorgenommen.
 
-Mitteilungsverordnung
+Mitteilung kantonaler Strafentscheide. V
 
 312.3
 
+6.
+
+Designgesetz vom 5. Oktober 2001 (SR 232.12): Einsendung an das Eidgenössische Institut für Geistiges Eigentum;
+
 7.
 
-Bundesgesetz vom 5. Juni 1931 zum Schutz öffentlicher Wappen und anderer öffentlicher Zeichen (SR 232.21): Einsendung an das Eidgenössische Institut für Geistiges Eigentum;
+Bundesgesetz vom 5. Juni 1931 zum Schutz öffentlicher Wappen und anderer öffentlicher Zeichen (SR 232.21): Einsendung an das Eidgenössische
+Institut für Geistiges Eigentum;
 
 8.
 
@@ -165,59 +170,97 @@ Bundesgesetz vom 19. Dezember 1986 gegen den unlauteren Wettbewerb
 9.
 
 Bundesgesetz vom 17. März 1972 über die Förderung von Turnen und Sport
-(SR 415.0): Einsendung an das Bundesamt für Sport;
+[AS 1972 897]11: Einsendung an das Bundesamt für Sport;
 
 10. Kulturgütertransfergesetz vom 20. Juni 2003 (SR 444.1): Einsendung an das
 Bundesamt für Kultur;
 11. Bundesgesetz vom 1. Juli 1966 über den Natur- und Heimatschutz (SR 451):
-Einsendung an das Bundesamt für Umwelt10;
-12. Tierschutzgesetz vom 9. März 1978 [AS 1981 562]11: Einsendung an das
-Bundesamt für Veterinärwesen;
+Einsendung an das Bundesamt für Umwelt12;
+12. Tierschutzgesetz vom 9. März 1978 [AS 1981 562]13: Bundesamt für Lebensmittelsicherheit und Veterinärwesen14;
 13. Waffengesetz vom 20. Juni 1997 (SR 514.54): Einsendung an das Bundesamt für Polizei;
 14. Alkoholgesetz vom 21. Juni 1932 (SR 680), soweit es sich um Handelsverbote gemäss Artikel 41 handelt: Einsendung an die Eidgenössische Alkoholverwaltung;
+14a.15 Eisenbahngesetz vom 20. Dezember 1957 (SR 742.101): Einsendung an
+das Bundesamt für Verkehr;
+14b.16 Seilbahngesetz vom 23. Juni 2006 (SR 743.01), soweit es sich um Seilbahnen handelt, die eine Personenbeförderungskonzession benötigen: Einsendung an das Bundesamt für Verkehr;
 15. Heilmittelgesetz vom 15. Dezember 2000 (SR 812.21): Einsendung an das
 Schweizerische Heilmittelinstitut;
 16. Umweltschutzgesetz vom 7. Oktober 1983 (SR 814.01): Einsendung an das
 Bundesamt für Umwelt;
 17. Gewässerschutzgesetz vom 24. Januar 1991 (SR 814.20): Einsendung an das
 Bundesamt für Umwelt;
-18. Gentechnikgesetz vom 21. März 2003 (SR 814.91): Einsendung an das Bundesamt für Umwelt;
-19. Lebensmittelgesetz vom 9. Oktober 1992 (SR 817.0): Einsendung an das
-Bundesamt für Gesundheit;
-20. Epidemiengesetz vom 18. Dezember 1970 (SR 818.101): Einsendung an das
-Bundesamt für Gesundheit;
-21. Arbeitsgesetz vom 13. März 1964 (SR 822.11): Einsendung an das Staatssekretariat für Wirtschaft;
-22. Bundesgesetz vom 25. Juni 1982 über die berufliche Alters-, Hinterlassenenund Invalidenvorsorge (SR 831.40): Einsendung an das Bundesamt für Sozialversicherungen12;
-10
-
 11
 12
 
+13
+14
+
+15
+16
+
+Heute: Sportförderungsgesetz vom 17. Juni 2011 (SR 415.0).
 Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
 Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst. Die Anpassung
 wurde im ganzen Text vorgenommen.
 Heute: das BG vom 16. Dez. 2005 (SR 455).
 Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
-Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2014 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
+Eingefügt durch Ziff. I der V vom 2. Sept. 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 3159).
+Eingefügt durch Ziff. I der V vom 2. Sept. 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 3159).
 
 3
 
 312.3
 
-Bundesstrafprozess
+Strafprozessrecht
 
+18. Gentechnikgesetz vom 21. März 2003 (SR 814.91): Einsendung an das Bundesamt für Umwelt;
+19. Lebensmittelgesetz vom 9. Oktober 1992 (SR 817.0): Bundesamt für Lebensmittelsicherheit und Veterinärwesen;
+20. Epidemiengesetz vom 18. Dezember 1970 (SR 818.101): Bundesamt für Gesundheit;
+21. Arbeitsgesetz vom 13. März 1964 (SR 822.11): Einsendung an das Staatssekretariat für Wirtschaft;
+22. Bundesgesetz vom 25. Juni 1982 über die berufliche Alters-, Hinterlassenenund Invalidenvorsorge (SR 831.40): Einsendung an das Bundesamt für Sozialversicherungen17;
 23. Waldgesetz vom 4. Oktober 1991 (SR 921.0): Einsendung an das Bundesamt für Umwelt;
 24. Jagdgesetz vom 20. Juni 1986 (SR 922.0): Einsendung an das Bundesamt für
 Umwelt;
 25. Bundesgesetz vom 21. Juni 1991 über die Fischerei (SR 923.0): Einsendung
 an das Bundesamt für Umwelt;
-25bis.13 Revisionsaufsichtsgesetz vom 16. Dezember 2005 (SR 221.302): Einsendung an die Eidgenössische Revisionsaufsichtsbehörde;
-26. Bundesgesetz vom 9. Juni 1977 über das Messwesen (SR 941.20): Einsendung an das Bundesamt für Metrologie (METAS)14;
+25bis.18 Revisionsaufsichtsgesetz vom 16. Dezember 2005 (SR 221.302): Einsendung an die Eidgenössische Revisionsaufsichtsbehörde;
+26. Bundesgesetz vom 9. Juni 1977 über das Messwesen [AS 1977 2394]19:
+Einsendung an das Eidgenössische Institut für Metrologie (METAS)20;
 27. Edelmetallkontrollgesetz vom 20. Juni 1933 (SR 941.31): Einsendung an die
 Eidgenössische Zollverwaltung;
 28. Sprengstoffgesetz vom 25. März 1977 (SR 941.41): Einsendung an das Bundesamt für Polizei;
-28bis.15 Bundesgesetz vom 6. Oktober 1995 über die technischen Handelshemmnisse (SR 946.51): Einsendung an das Staatssekretariat für Wirtschaft.
-29. Bankengesetz vom 8. November 1934 (SR 952.0): Einsendung an die Eidgenössische Finanzmarktaufsicht16;
+28bis.21 Bundesgesetz vom 6. Oktober 1995 über die technischen Handelshemmnisse (SR 946.51): Einsendung an das Staatssekretariat für Wirtschaft.
+29. Bankengesetz vom 8. November 1934 (SR 952.0): Einsendung an die Eidgenössische Finanzmarktaufsicht22;
+
+17
+18
+19
+20
+
+21
+22
+
+4
+
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
+Eingefügt durch Anhang Ziff. II 4 der Revisionsaufsichtsverordnung vom 22. Aug. 2007,
+in Kraft seit 1. Sept. 2007 (AS 2007 3989).
+Heute: das BG vom 17. Juni 2011 (SR 941.20).
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst.
+Eingefügt durch Anhang Ziff. 1 der V vom 19. Mai 2010 über das Inverkehrbringen von
+Produkten nach ausländischen Vorschriften, in Kraft seit 1. Juli 2010 (AS 2010 2631).
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst. Die Anpassung
+wurde im ganzen Text vorgenommen.
+
+Mitteilung kantonaler Strafentscheide. V
+
+312.3
+
 30. Börsengesetz vom 24. März 1995 (SR 954.1): Einsendung an die Eidgenössische Finanzmarktaufsicht.
 Art. 4
 
@@ -230,27 +273,13 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2005 in Kraft.
 
-13
-14
-15
-16
-
-4
-
-Eingefügt durch Anhang Ziff. II 4 der Revisionsaufsichtsverordnung vom 22. Aug. 2007
-(AS 2007 3989).
-Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
-Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
-Eingefügt durch Anhang Ziff. 1 der V vom 19. Mai 2010 über das Inverkehrbringen von
-Produkten nach ausländischen Vorschriften, in Kraft seit 1. Juli 2010 (AS 2010 2631).
-Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
-Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst. Die Anpassung
-wurde im ganzen Text vorgenommen.
-
-Mitteilungsverordnung
+5
 
 312.3
-Anhang17
+
+Strafprozessrecht
+
+Anhang23
 
 Übersicht über die Bestimmungen des Bundesrechts,
 welche die Mitteilungspflicht selbst begründen
@@ -297,37 +326,45 @@ Bevölkerungs- und Zivilschutzgesetz vom 4. Oktober 2002, Artikel 70 Absatz 2 (S
 
 10. Landesversorgungsgesetz vom 8. Oktober 1982, Artikel 50 Absatz 3
 (SR 531);
-11. Eisenbahngesetz vom 20. Dezember 1957, Artikel 88 Absatz 4
-(SR 742.101);
+11. …
 12. Seeschifffahrtsgesetz vom 23. September 1953, Artikel 15 Absatz 3
 (SR 747.30);
 13. Betäubungsmittelgesetz vom 3. Oktober 1951, Artikel 28 Absatz 2
-(SR 812.121);
+(SR 812.121) 24;
 14.–18. …
 19. Landwirtschaftsgesetz vom 29. April 1998, Artikel 166 Absatz 4 (SR 910.1);
 20. Jagdgesetz vom 20. Juni 1986, Artikel 22 Absatz 1 (SR 922.0);
-17
+23
 
-Bereinigt gemäss Anhang Ziff. II 4 der Revisionsaufsichtsverordnung vom 22. Aug. 2007
-(AS 2007 3989) und Anhang Ziff. 4 der V vom 19. Okt. 2011, in Kraft seit 1. Jan. 2012
-(AS 2011 4759).
-
-5
-
-312.3
-
-Bundesstrafprozess
-
-21. Bundesgesetz vom 8. Juni 1923 betreffend die Lotterien und die gewerbsmässigen Wetten, Artikel 52 Absatz 1 (SR 935.51);
-21bis. Revisionsaufsichtsgesetz vom 16. Dezember 2005, Artikel 24 (SR 221.302);
-22. Bundesgesetz vom 26. September 1958 über die Exportrisikogarantie, Artikel 16 Absatz 5 [AS 1959 391]18;
-23. Geldwäschereigesetz vom 10. Oktober 1997, Artikel 29 Absatz 219
-(SR 955.0).
-
-18
-19
+24
 
 6
 
+Bereinigt gemäss Anhang Ziff. II 4 der Revisionsaufsichtsverordnung vom 22. Aug. 2007
+(AS 2007 3989), Anhang Ziff. 4 der V vom 19. Okt. 2011 (AS 2011 4759) und Ziff. I der
+V vom 2. Sept. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 3159).
+Heute: Art. 28 Abs. 3.
+
+Mitteilung kantonaler Strafentscheide. V
+
+312.3
+
+21. Bundesgesetz vom 8. Juni 1923 betreffend die Lotterien und die gewerbsmässigen Wetten, Artikel 52 Absatz 1 (SR 935.51);
+21bis. Revisionsaufsichtsgesetz vom 16. Dezember 2005, Artikel 24 (SR 221.302);
+22. Bundesgesetz vom 26. September 1958 über die Exportrisikogarantie, Artikel 16 Absatz 5 [AS 1959 391]25;
+23. Geldwäschereigesetz vom 10. Oktober 1997, Artikel 29 Absatz 226
+(SR 955.0).
+
+25
+26
+
 Heute: Art. 36 Abs. 4 des BG vom 16. Dez. 2005 über die Schweizerische Exportrisikoversicherung (SR 946.10).
 Heute: Art. 29a Abs. 1 und 2.
+
+7
+
+312.3
+
+8
+
+Strafprozessrecht
