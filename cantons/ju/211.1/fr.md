@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "211.1"
 title: "Loi d'introduction du Code civil suisse"
 lang: "fr"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/48070/fr"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/48071/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9049"
 format: "pdf"
 ---
@@ -1008,39 +1008,52 @@ donation63) et 23 de la loi sur les rapports entre les Eglises et l'Etat62));
 16
 
 211.1
-c) en faveur de l'Etat, pour les droits de mutation et les droits perçus pour la
-constitution de gages (art. 22 de la loi réglant les droits de mutation et les
-droits perçus pour la constitution de gages64));
-d) en faveur de l'Etat, pour les redevances relatives aux concessions
-hydrauliques (art. 14 du décret sur les redevances et les émoluments dus
-pour l'utilisation des eaux65));
-e) en faveur de l'Etablissement d'assurance immobilière et de prévention,
-pour les primes dues au titre de l'assurance incendie obligatoire des
-bâtiments (art. 19 de la loi sur l'assurance immoblière66));
-f) en faveur des communes, pour la taxe immobilière, la taxe des digues, la
-taxe d'épuration des eaux usées et les redevances relatives à la fourniture
-de l'eau potable;
-g) en faveur des communes, pour les contributions des propriétaires fonciers
-aux frais d'équipement (art. 26 du décret concernant les contributions des
-propriétaires fonciers67));
-h) en faveur des syndicats d'améliorations foncières, pour les contributions
+c)
+
+en faveur de l'Etat, pour les droits de mutation et les droits perçus pour
+la constitution de gages (art. 22 de la loi réglant les droits de mutation et
+les droits perçus pour la constitution de gages64));
+d)
+en faveur de l'Etat, pour les redevances relatives aux concessions
+hydrauliques (art. 14 du décret sur les redevances et les émoluments
+dus pour l'utilisation des eaux65));
+e)77) en faveur de l'ECA Jura, pour les primes et contributions dues au titre de
+l'assurance incendie obligatoire des bâtiments (art. 57 de la loi sur la
+protection et l'assurance des bâtiments66));
+f)
+en faveur des communes, pour la taxe immobilière, la taxe des digues,
+la taxe d'épuration des eaux usées et les redevances relatives à la
+fourniture de l'eau potable;
+g)
+en faveur des communes, pour les contributions des propriétaires
+fonciers aux frais d'équipement (art. 26 du décret concernant les
+contributions des propriétaires fonciers67));
+h)
+en faveur des syndicats d'améliorations foncières, pour les contributions
 dues par les propriétaires fonciers (art. 72 de la loi sur les améliorations
 structurelles68));
-i) en faveur de l'Etat et des communes, pour les créances en
+i)
+en faveur de l'Etat et des communes, pour les créances en
 remboursement des subventions octroyées au titre d'améliorations
 structurelles (art. 121 de la loi sur les améliorations structurelles68));
-j) en faveur de l'Etat, pour les crédits d'investissement forestiers octroyés à
-des particuliers pour des travaux liés à un bien-fonds (art. 71, al. 2, de la
-loi sur les forêts32));
-k) en faveur de l'Etat et des communes, pour les créances découlant de
+j)
+en faveur de l'Etat, pour les crédits d'investissement forestiers octroyés
+à des particuliers pour des travaux liés à un bien-fonds (art. 71, al. 2, de
+la loi sur les forêts32));
+k)
+en faveur de l'Etat et des communes, pour les créances découlant de
 l'exécution par substitution (art. 38 de la loi sur les constructions et
 l'aménagement du territoire69) et 50 de la loi sur les déchets70));
-l) en faveur des propriétaires voisins, pour les prétentions à la compensation
-des charges (art. 32 de la loi sur les constructions et l'aménagement du
-territoire69));
+l)
+en faveur des propriétaires voisins, pour les prétentions à la
+compensation des charges (art. 32 de la loi sur les constructions et
+l'aménagement du territoire69));
 m) en faveur des coopératives de remembrement, pour leurs créances à
 l'égard des propriétaires participants (art. 4 du décret concernant le
-remembrement de terrains à bâtir71)).
+remembrement de terrains à bâtir71));
+n)78) en faveur de l'Etat, pour la contribution perçue sur la plus-value résultant
+de mesures d'aménagement du territoire (art. 111g de la loi sur les
+constructions et l'aménagement du territoire69)).
 2
 
 Ces hypothèques légales naissent sans inscription au registre foncier.
@@ -1654,6 +1667,12 @@ enseignants, en vigueur depuis le 1er janvier 2015
 Nouvelle teneur selon le ch. XIV de la loi du 1er octobre 2014 portant modification des
 actes législatifs liés au changement de statut des magistrats, fonctionnaires, employés de
 l’Etat et des enseignants, en vigueur depuis le 1er janvier 2015
+77)
+Nouvelle teneur selon l'article 96, alinéa 1, de la loi du 29 avril 2015 sur la protection et
+l'assurance des bâtiments, en vigueur depuis le 1er janvier 2016 (RSJU 873.11)
+78)
+Introduite par le ch. III de la loi du 9 septembre 2015 portant adaptation de la législation en
+matière de gestion de la zone à bâtir, en vigueur depuis le 1er janvier 2016
 
 26
 
