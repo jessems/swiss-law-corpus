@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "736"
 title: "Planungs- und Bauverordnung"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/60122/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/60123/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11374"
 format: "pdf"
 ---
@@ -12,14 +12,14 @@ format: "pdf"
 Nr. 736
 Planungs- und Bauverordnung
 (PBV)
-vom 29. Oktober 2013 (Stand 1. Januar 2014)
+vom 29. Oktober 2013 (Stand 1. Januar 2016)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf Artikel 52 Absatz 3 des Rohrleitungsgesetzes vom 4. Oktober 1963 1, Artikel
 28 Absatz 1 der Rohrleitungsverordnung vom 2. Februar 20002 sowie die §§ 3 Absatz 2,
-10a, 29, 35 Absatz 2, 54 Absatz 4, 61 Absatz 2, 65 Absatz 5, 77 Absatz 4, 100, 112a Absatz 3, 117b Absatz 3, 133 Absatz 4, 136 Absätze 3 und 4, 139 Absätze 2 und 4, 145
-Absätze 1 und 6, 146 Absatz 3, 149, 157 Absatz 5, 174 Absatz 3, 182 Absatz 1, 184 Absatz 3, 188 Absätze 1 und 3, 192a Absatz 4, 193 Absatz 1, 198, 198a und 212 Absatz 3
-des Planungs- und Baugesetzes vom 7. März 19893,
+10a, 29, 35 Absatz 2, 54 Absatz 4, 61 Absatz 2, 65 Absatz 5, 77 Absatz 4, 100, 112a Absatz 3, 117b Absatz 3, 133 Absatz 4, 136 Absätze 3 und 4, 139 Absätze 2 und 4, 145 Absätze 1 und 6, 146 Absatz 3, 149, 157 Absatz 5, 174 Absatz 3, 182 Absatz 1, 184 Absatz
+3, 188 Absätze 1 und 3, 192a Absatz 4, 193 Absatz 1, 198, 198a und 212 Absatz 3 des
+Planungs- und Baugesetzes vom 7. März 19893,
 auf Antrag des Bau-, Umwelt- und Wirtschaftsdepartementes,
 beschliesst:
 
@@ -474,7 +474,8 @@ a.
 ob und gegebenenfalls in welcher Form Erschliessungsanlagen oder Teile davon
 nach ihrer ordnungsgemässen Erstellung auf die Gemeinde übergehen sollen,
 b.
-wann und mit welchen Modalitäten die Gemeinde den interessierten Grundeigentümerinnen und -eigentümern die angefallenen Kosten unter Abzug ihrer eigenen Beiträge zurückzuerstatten hat.
+wann und mit welchen Modalitäten die Gemeinde den interessierten Grundeigentümerinnen und -eigentümern die angefallenen Kosten unter Abzug ihrer eigenen
+Beiträge zurückzuerstatten hat.
 
 § 22
 
@@ -943,8 +944,8 @@ Die Gemeinde kann bei mangelhaftem Unterhalt, vorschriftswidrigem Betrieb oder u
 
 Zuständige Behörde
 Die Dienststelle Raum und Wirtschaft entscheidet bei allen Bauvorhaben ausserhalb
-der Bauzonen, ob sie zonenkonform sind oder ob für sie eine Ausnahmebewilligung
-gemäss den §§ 180 oder 181 PBG erteilt werden kann. Vorbehalten bleibt § 192a Absätze 3 und 4 PBG.
+der Bauzonen, ob sie zonenkonform sind oder ob für sie eine Ausnahmebewilligung gemäss den §§ 180 oder 181 PBG erteilt werden kann. Vorbehalten bleibt § 192a Absätze 3
+und 4 PBG.
 1
 
 § 52
@@ -1074,18 +1075,15 @@ j.
 Kleinstbauvorhaben wie Treib- und Gartenhäuschen mit maximal 4 m² Grundfläche, Werkzeugtruhen, einzelne Automaten,
 k.
 Fahrnisbauten wie Festhütten, Zirkuszelte, Tribünen sowie Materiallager bis zu einer Dauer von höchstens einem Monat,
-l.
-das Abstellen einzelner Wohnmobile, Wohnwagen oder Boote während der Nichtbetriebszeit auf bestehenden privaten Abstellflächen oder die anderweitige ähnliche Nutzung solcher Abstellflächen, sofern und solange ausreichend Abstellplätze
-für Motorfahrzeuge übrig bleiben und weder Umgebung noch Aussenbereiche erheblich beeinträchtigt werden.
+l. * das Abstellen einzelner Wohnmobile, Wohnwagen oder Boote während der Nichtbetriebszeit auf bestehenden privaten Abstellflächen oder die anderweitige ähnliche Nutzung solcher Abstellflächen, sofern und solange ausreichend Abstellplätze
+für Motorfahrzeuge übrig bleiben und weder Umgebung noch Aussenbereiche erheblich beeinträchtigt werden,
 
 20
 
 Nr. 736
 
-m.
-
-das Aufstellen von Reklamen für örtliche Veranstaltungen sowie für Wahlen und
-Abstimmungen, die gemäss § 6 Unterabsätze d und e der Reklameverordnung
+m. * das Aufstellen von Reklamen für örtliche Veranstaltungen sowie für Wahlen und
+Abstimmungen, die gemäss § 6 Absätze 1d und e sowie 2 der Reklameverordnung
 vom 3. Juni 199723 keiner Bewilligung bedürfen.
 
 5.2 Baubewilligungsverfahren
@@ -1428,9 +1426,8 @@ Die Gemeinden, in denen diese Bestimmungen in Kraft sind, sind mit dem Zeitpunkt
 Inkrafttretens im Beschluss SRL Nr. 736a aufgeführt. Der Regierungsrat erlässt den Beschluss mit der
 Bezeichnung der ersten Gemeinde, in der die neuen Bestimmungen gelten.
 Der Kanton Luzern trat auf den 1. Januar 2014 der Interkantonalen Vereinbarung über die Harmonisierung der Baubegriffe (IVHB) vom 22. September 2005 [SRL Nr. 737 (G 2013 481)] bei und passte
-auf dieses Datum hin das Planungs- und Baugesetz (PBG) (K 2013 1885 und G 2013 490) und mittels Neuerlass die Planungs- und Bauverordnung (PBV) (G 2013 523) an diese Vereinbarung an.
-Gemäss § 68 PBV vom 29. Oktober 2013 gelten für die Gemeinden die folgenden älteren Bestimmungen der PBV, Stand 1. Oktober 2011, bis zu ihrer gemeindeweisen Aufhebung beziehungsweise
-der gemeindeweisen Inkraftsetzung von neuen Bestimmungen durch den Regierungsrat (vgl. SRL Nr.
+auf dieses Datum hin das Planungs- und Baugesetz (PBG) (K 2013 1885 und G 2013 490) und mittels Neuerlass die Planungs- und Bauverordnung (PBV) (G 2013 523) an diese Vereinbarung an. Gemäss § 68 PBV vom 29. Oktober 2013 gelten für die Gemeinden die folgenden älteren Bestimmungen der PBV, Stand 1. Oktober 2011, bis zu ihrer gemeindeweisen Aufhebung beziehungsweise der
+gemeindeweisen Inkraftsetzung von neuen Bestimmungen durch den Regierungsrat (vgl. SRL Nr.
 736a) weiter.
 
 26
@@ -1713,18 +1710,28 @@ Nr. 736
 Änderungstabelle - nach Paragraf
 Element
 Erlass
+§ 54 Abs. 2, l.
+§ 54 Abs. 2, m.
 
 Beschlussdatum
 29.10.2013
+24.11.2015
+24.11.2015
 
 Inkrafttreten
 01.01.2014
+01.01.2016
+01.01.2016
 
 Änderung
 Erstfassung
+geändert
+geändert
 
 Fundstelle G
 G 2013 523
+G 2015 346
+G 2015 346
 
 32
 
@@ -1733,15 +1740,25 @@ Nr. 736
 Änderungstabelle - nach Beschlussdatum
 Beschlussdatum
 29.10.2013
+24.11.2015
+24.11.2015
 
 Inkrafttreten
 01.01.2014
+01.01.2016
+01.01.2016
 
 Element
 Erlass
+§ 54 Abs. 2, l.
+§ 54 Abs. 2, m.
 
 Änderung
 Erstfassung
+geändert
+geändert
 
 Fundstelle G
 G 2013 523
+G 2015 346
+G 2015 346
