@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2014/2"
 title: "Ordonnance du 18 décembre 2013 sur le système central d'information sur les visas et sur le système national d'information sur les visas (Ordonnance VIS, OVIS)"
 short: "OVIS"
 lang: "fr"
-version: "2015-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/2/20151001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2014-2-20151001-fr-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/2/20160101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2014-2-20160101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ sur le système national d’information sur les visas
 142.512
 
 (Ordonnance VIS, OVIS)
-du 18 décembre 2013 (Etat le 1er octobre 2015)
+du 18 décembre 2013 (Etat le 1er janvier 2016)
 
 Le Conseil fédéral suisse,
 vu l’art. 109e de la loi fédérale du 16 décembre 2005 sur les étrangers (LEtr)1,
@@ -911,14 +911,6 @@ VIS Mail
 Les autorités fédérales et cantonales compétentes en matière de visa ainsi que les
 autorités communales auxquelles ces compétences ont été déléguées utilisent VIS
 Mail pour communiquer les types d’informations suivants:
-
-32
-33
-34
-35
-36
-37
-
 a.
 
 messages dans le cadre de la coopération consulaire concernant la demande
@@ -932,7 +924,20 @@ messages concernant des données inexactes saisies dans le C-VIS, conformément 
 c.
 
 information, conformément à l’art. 25, par. 2, du règlement VIS UE, qu’un
-demandeur a acquis la nationalité d’un Etat Schengen.
+demandeur a acquis la nationalité d’un Etat Schengen;
+
+d.38 demande de consultation et réponses relatives à la consultation préalable des
+autorités centrales chargées des visas, conformément aux art. 22, par. 1, du
+code des visas UE39 et 16, par. 2, du règlement VIS UE;
+
+32
+33
+34
+35
+36
+37
+38
+39
 
 RS 142.513
 RS 361.0
@@ -941,12 +946,19 @@ Nouvelle teneur selon le ch. II de l’O du 2 sept. 2015, en vigueur depuis le 1
 (RO 2015 3047).
 RS 366.1
 Cf. note de bas de page relative à l’art. 2, let. a.
+Introduite par le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 1er janv. 2016
+(RO 2015 4235).
+Cf. note de bas de page relative à l’art. 6, al. 1.
 
 13
 
 142.512
 
 Migration
+
+e.40 information sur les visas délivrés par les consulats pour certains pays de
+provenance ou certaines catégories de ressortissants, conformément aux
+art. 31, par. 1, du code des visas UE et 16, par. 3, du règlement VIS UE.
 
 Chapitre 5
 Protection des données, sécurité des données et surveillance
@@ -1007,6 +1019,18 @@ les visas.
 
 relatives au refus de l’octroi sont effacées d’ORBIS par l’autorité qui a refusé le
 visa, dès que la décision d’annulation est définitive.
+
+40
+
+14
+
+Introduite par le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 1er janv. 2016
+(RO 2015 4235).
+
+142.512
+
+O VIS
+
 Art. 28
 
 Qualité des données
@@ -1018,12 +1042,6 @@ sont pas traitées conformément au droit, le SEM doit en être immédiatement i
 par écrit.
 2 Le SEM prend immédiatement les mesures nécessaires.
 
-14
-
-142.512
-
-O VIS
-
 Art. 29
 
 Conservation des données provenant du C-VIS
@@ -1032,11 +1050,11 @@ Conservation des données provenant du C-VIS
 
 conservées dans le SYMIC, dans ORBIS, dans le système d’information RUMACA
 du Corps des gardes-frontière, ou dans un système d’information similaire des
-polices cantonales, pour une durée limitée au traitement du cas considéré, conformément à l’art. 30 du règlement VIS UE38.
+polices cantonales, pour une durée limitée au traitement du cas considéré, conformément à l’art. 30 du règlement VIS UE41.
 2 Les autorités visées aux art. 17 et 18 sont tenues de détruire immédiatement les
 
 données qu’elles ont reçues de la CE fedpol, à moins que ces données ne soient
-nécessaires aux fins de la décision VIS UE39. Les données sont détruites aussitôt
+nécessaires aux fins de la décision VIS UE42. Les données sont détruites aussitôt
 qu’elles ne sont plus utiles.
 3 L’utilisation de données non conforme aux al. 1 et 2 constitue une utilisation
 
@@ -1052,8 +1070,13 @@ tiers ni à une organisation internationale.
 2 Dans des cas particuliers, les données suivantes du C-VIS relatives à une personne
 
 peuvent être communiquées à un Etat tiers ou à une organisation internationale au
-sens de l’annexe du règlement VIS UE40 aux fins de prouver l’identité d’un ressortissant d’un Etat tiers, y compris à des fins de retour, si les conditions fixées à
+sens de l’annexe du règlement VIS UE43 aux fins de prouver l’identité d’un ressortissant d’un Etat tiers, y compris à des fins de retour, si les conditions fixées à
 l’art. 31 du règlement VIS UE sont remplies:
+
+41
+42
+43
+
 a.
 
 le prénom, le nom, le nom de naissance, le sexe ainsi que la date, le lieu et le
@@ -1077,14 +1100,6 @@ e.
 pour les mineurs: les prénom et nom des personnes qui exercent l’autorité
 parentale ou du tuteur légal.
 
-3 Les données d’ORBIS qui ne sont pas transférées dans le C-VIS peuvent être
-
-communiquées dans un cas particulier aux conditions définies à l’art. 105 LEtr.
-
-38
-39
-40
-
 Cf. note de bas de page relative à l’art. 2, let. a.
 Cf. note de bas de page relative à l’art. 21, al. 1.
 Cf. note de bas de page relative à l’art. 2, let. a.
@@ -1094,6 +1109,10 @@ Cf. note de bas de page relative à l’art. 2, let. a.
 142.512
 
 Migration
+
+3 Les données d’ORBIS qui ne sont pas transférées dans le C-VIS peuvent être
+
+communiquées dans un cas particulier aux conditions définies à l’art. 105 LEtr.
 
 Section 2
 
@@ -1170,7 +1189,7 @@ Art. 33
 Responsabilité
 
 La responsabilité en cas de dommages liés à l’exploitation d’ORBIS est régie par la
-loi du 14 mars 1958 sur la responsabilité41, notamment par ses art. 19a à 19c, qui
+loi du 14 mars 1958 sur la responsabilité44, notamment par ses art. 19a à 19c, qui
 s’appliquent par analogie.
 
 Section 3
@@ -1184,16 +1203,16 @@ La sécurité des données est régie par:
 a.
 
 l’ordonnance du 14 juin 1993 relative à la loi fédérale sur la protection des
-données42;
+données45;
 
 b.
 
 le chapitre de l’ordonnance du 9 décembre 2011 sur l’informatique dans
-l’administration fédérale43 relatif à la sécurité informatique;
+l’administration fédérale46 relatif à la sécurité informatique;
 
 c.
 
-les directives du Conseil de l’informatique de la Confédération du 27 septembre 2004 concernant la sécurité informatique dans l’administration fédérale44.
+les directives du Conseil de l’informatique de la Confédération du 27 septembre 2004 concernant la sécurité informatique dans l’administration fédérale47.
 
 Art. 35
 
@@ -1213,10 +1232,10 @@ l’Office fédéral de la statistique. Les accès à cette fin sont réglés à
 
 personnelles par recoupement.
 
-41
-42
-43
 44
+45
+46
+47
 
 RS 170.32
 RS 235.11
@@ -1237,7 +1256,7 @@ Conseillers à la protection des données
 1 Le conseiller à la protection des données du DFJP contribue à faire respecter les
 
 dispositions relatives à la protection des données. Il coordonne l’exécution des
-tâches visées à l’al. 2 avec les offices concernés.45
+tâches visées à l’al. 2 avec les offices concernés.48
 2 Les conseillers à la protection des données des offices concernés veillent, dans
 
 leurs domaines respectifs:
@@ -1275,7 +1294,7 @@ des données personnelles.
 la protection des données; il est le point de contact national de ce dernier.
 3 Le PFPDT est l’autorité nationale au sens de l’art. 41, par. 1, du règlement VIS
 
-UE46 et des art. 8, par. 5, et 11 de la décision VIS UE47. Il est chargé de remplir les
+UE49 et des art. 8, par. 5, et 11 de la décision VIS UE50. Il est chargé de remplir les
 tâches définies dans ces articles.
 
 Chapitre 6
@@ -1286,7 +1305,7 @@ Art. 38
 
 Abrogation d’un autre acte
 
-L’ordonnance VIS du 6 juillet 201148 est abrogée.
+L’ordonnance VIS du 6 juillet 201151 est abrogée.
 Art. 39
 
 Modification d’un autre acte
@@ -1298,10 +1317,10 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 20 janvier 2014.
 
-45
-46
-47
 48
+49
+50
+51
 
 18
 
@@ -1321,30 +1340,30 @@ Annexe 1
 1. Accords d’association à Schengen
 Les accords d’association à Schengen comprennent les accords suivants:
 
-49
-50
-51
 52
 53
 54
+55
+56
+57
 
 a.
 
 Accord du 26 octobre 2004 entre la Confédération suisse, l’Union européenne et la Communauté européenne sur l’association de la Confédération
 suisse à la mise en œuvre, à l’application et au développement de l’acquis de
-Schengen49;
+Schengen52;
 
 b.
 
 Accord du 26 octobre 2004 sous forme d’échange de lettres entre le Conseil
 de l’Union européenne et la Confédération suisse concernant les Comités qui
-assistent la Commission européenne dans l’exercice de ses pouvoirs exécutifs50;
+assistent la Commission européenne dans l’exercice de ses pouvoirs exécutifs53;
 
 c.
 
 Arrangement du 22 septembre 2011 entre l’Union Européenne et la République d’Islande, la Principauté de Liechtenstein, le Royaume de Norvège et
 la Confédération suisse sur la participation de ces Etats aux travaux des comités qui assistent la Commission Européenne dans l’exercice de ses pouvoirs exécutifs dans le domaine de la mise en œuvre, de l’application et du
-développement de l’acquis de Schengen51;
+développement de l’acquis de Schengen54;
 
 d.
 
@@ -1352,18 +1371,18 @@ Accord du 17 décembre 2004 entre la Confédération suisse, la République
 d’Islande et le Royaume de Norvège sur la mise en œuvre, l’application et le
 développement de l’acquis de Schengen et sur les critères et les mécanismes
 permettant de déterminer l’État responsable de l’examen d’une demande
-d’asile introduite en Suisse, en Islande ou en Norvège52;
+d’asile introduite en Suisse, en Islande ou en Norvège55;
 
 e.
 
 Accord du 28 avril 2005 entre la Confédération suisse et le Royaume de Danemark sur la mise en œuvre, l’application et le développement des parties
-de l’acquis de Schengen basées sur les dispositions du Titre IV du Traité instituant la Communauté européenne53;
+de l’acquis de Schengen basées sur les dispositions du Titre IV du Traité instituant la Communauté européenne56;
 
 f.
 
 Protocole du 28 février 2008 entre la Confédération suisse, l’Union européenne, la Communauté européenne et la Principauté de Liechtenstein sur
 l’adhésion de la Principauté de Liechtenstein à l’accord entre la Confédération suisse, l’Union européenne et la Communauté européenne sur l’association de la Confédération suisse à la mise en œuvre, à l’application et au
-développement de l’acquis de Schengen54.
+développement de l’acquis de Schengen57.
 
 RS 0.362.31
 RS 0.362.1
@@ -1381,10 +1400,10 @@ Migration
 2. Accords d’association à Dublin
 Les accords d’association à Dublin comprennent les accords suivants:
 
-55
-56
-57
 58
+59
+60
+61
 
 20
 
@@ -1393,7 +1412,7 @@ a.
 Accord du 26 octobre 2004 entre la Confédération suisse et la Communauté
 européenne relatif aux critères et aux mécanismes permettant de déterminer
 l’Etat responsable de l’examen d’une demande d’asile introduite dans un
-Etat membre ou en Suisse55;
+Etat membre ou en Suisse58;
 
 b.
 
@@ -1401,21 +1420,21 @@ Accord du 17 décembre 2004 entre la Confédération suisse, la République
 d’Islande et le Royaume de Norvège sur la mise en œuvre, l’application et le
 développement de l’acquis de Schengen et sur les critères et les mécanismes
 permettant de déterminer l’Etat responsable de l’examen d’une demande
-d’asile introduite en Suisse, en Islande ou en Norvège56;
+d’asile introduite en Suisse, en Islande ou en Norvège59;
 
 c.
 
 Protocole du 28 février 2008 entre la Confédération suisse, la Communauté
 européenne et la Principauté de Liechtenstein à l’accord entre la Confédération suisse et la Communauté européenne relatif aux critères et mécanismes
 de détermination de l’Etat responsable de l’examen d’une demande d’asile
-présentée dans un Etat membre ou en Suisse57;
+présentée dans un Etat membre ou en Suisse60;
 
 d.
 
 Protocole du 28 février 2008 entre la Confédération suisse, la Communauté
 européenne et la Principauté de Liechtenstein relatif à l’adhésion de la Principauté de Liechtenstein à l’accord entre la Confédération suisse et la Communauté européenne relatif aux critères et mécanismes de détermination de
 l’Etat responsable de l’examen d’une demande d’asile présentée dans un
-Etat membre ou en Suisse58.
+Etat membre ou en Suisse61.
 
 RS 0.142.392.68
 RS 0.362.32
@@ -1426,7 +1445,7 @@ RS 0.142.395.141
 
 O VIS
 
-Annexe 259
+Annexe 262
 (art. 5, al. 1, 6, al. 1, et 10, al. 2)
 
 Droits d’accès à ORBIS
@@ -1439,7 +1458,7 @@ Consulter en ligne
 B:
 
 Traiter et transférer les données au C-VIS conformément au règlement
-VIS UE60
+VIS UE63
 
 Vide:
 
@@ -1497,8 +1516,8 @@ OFJ:
 
 Office fédéral de la justice, Division de l’entraide judiciaire internationale, le Domaine de direction Droit privé
 
-59
-60
+62
+63
 
 Mise à jour selon le ch. II de l’O du 2 sept. 2015, en vigueur depuis le 1er oct. 2015
 (RO 2015 3047).
@@ -2296,7 +2315,7 @@ Sur mandat de représentation d’un
 autre Etat Schengen (oui/non)
 Territoire sur lequel le titulaire est
 autorisé à voyager conformément
-au code des visas UE61
+au code des visas UE64
 Nombre d’entrées autorisées durant
 la période de validité
 Durée de validité du visa: dates du
@@ -2592,7 +2611,7 @@ IV. Données en cas de refus du visa
 Etat de la procédure: refusé
 B
 
-61
+64
 
 25
 
@@ -3576,7 +3595,7 @@ Durée du séjour autorisé par le visa
 Communication des visas délivrés
 Dossier VIS Mail (annonces)
 Annexes concernant le demandeur
-de visa62
+de visa65
 Données tirées du SIS, du RIPOL
 et de l’ASF-SLTD
 Emoluments et frais
@@ -3681,7 +3700,7 @@ B
 
 B
 
-62
+65
 
 28
 
@@ -3791,7 +3810,7 @@ Type de document de voyage
 Autorité émettrice
 Numéro du document
 
-63
+66
 
 30
 
@@ -3805,7 +3824,7 @@ asile
 
 Application
 du règlement
-Dublin UE63
+Dublin UE66
 
 Procédure
 d’asile
@@ -3861,77 +3880,59 @@ OCF
 contrôle
 frontières
 
+A
+
+A
+A
+A
+A
+
+A1
+A
+A1
+
+A*
+A*
+A*
+A*
+A*
+A*
+A*
+A*
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+
 RSE
-
-A
-
-A
-A
-A
-A
-
-A1
-A
-A1
-
-A
-A
-A
-A
-
-A*
-A*
-A*
-A*
-A*
-A*
-A*
-A*
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
 
 DFAE
 
 CP
-sur
-territoire
+sur territoire
 suisse
 
 CE
@@ -3942,10 +3943,27 @@ A
 A
 A
 
+A
+A
+A
+A
+
 A1
 A
 A1
 
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+A
 A
 A
 A
@@ -4252,7 +4270,7 @@ Lieu et date de la décision
 Autorité compétente et localisation
 Pour le compte d’un autre Etat Schengen (lequel)
 Territoire sur lequel le titulaire est autorisé à
-voyager conformément au code des visas UE64
+voyager conformément au code des visas UE67
 Nombre d’entrées autorisées durant la période de
 validité
 Durée de validité du visa: dates du début et de
@@ -4263,7 +4281,7 @@ Visa délivré sur un feuillet séparé (oui/non)
 Vignette visa remplie à la main
 Durée du séjour autorisé par le visa
 
-64
+67
 
 32
 
@@ -4885,9 +4903,9 @@ Annexe 4
 (art. 39)
 
 Modification d’un autre acte
-…65
+…68
 
-65
+68
 
 La mod. peut être consultée au RO 2014 3.
 
