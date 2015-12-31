@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "635.2.1"
 title: "Gesetz über die Erbschafts- und Schenkungssteuer"
 lang: "de"
-version: "2015-07-01"
-source: "https://www.lexfind.ch/tolv/29034/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/29041/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6128"
 format: "pdf"
 ---
@@ -561,8 +561,8 @@ c) das für die Erbschafts- und Schenkungssteuern zuständige Amt 2) (das
 Amt);
 d) der mit dem Inkasso beauftragte Dienst 3).
 1) Heute: Finanzdirektion.
-2) Heute: Amt für Erbschafts- und Schenkungssteuern.
-3) Heute: kantonaler Finanzdienst.
+2) Heute: Kantonale Steuerverwaltung.
+3) Heute: Kantonale Steuerverwaltung.
 
 Art. 28
 
@@ -818,9 +818,9 @@ Erbschafts- und Schenkungssteuer – G
 Art. 45
 
 Beschwerde
-a) Anfechtbare Entscheide
-Gegen Einspracheentscheide kann beim Kantonsgericht Beschwerde
-geführt werden.
+a) Beschwerdefähige Entscheide
+Gegen Einsprache- und Erlassentscheide kann beim Kantonsgericht
+Beschwerde geführt werden.
 Art. 46
 
 b) Verfahren
@@ -957,9 +957,8 @@ Zusatzabgabe und Verzugszinsen auf Gesuch hin ganz oder teilweise
 erlassen werden.
 2 Das Erlassgesuch muss schriftlich begründet und zusammen mit den
 notwendigen Beweismitteln eingereicht werden.
-3 Die Direktion entscheidet endgültig, nachdem sie gegebenenfalls die
-Stellungnahme der Gemeinde eingeholt hat, der die Zusatzabgabe
-geschuldet wird.
+3 Die Direktion entscheidet, nachdem sie gegebenenfalls die Stellungnahme
+der Gemeinde eingeholt hat, der die Zusatzabgaben geschuldet werden.
 4 Ein Erlassgesuch schiebt die Einsprachefrist nicht auf.
 Art. 57
 
@@ -970,6 +969,7 @@ Nachsteuer
 der Schuldnerin oder des Schuldners, unvollständig geblieben, weil die
 zuständige Behörde gewisse Tatsachen und Beweismittel nicht kannte, so
 erhebt das Amt eine Nachsteuer auf der Steuer und der Zusatzabgabe.
+
 18
 
 Erbschafts- und Schenkungssteuer – G
