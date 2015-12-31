@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "760.1"
 title: "Gesetz über die Förderung des öffentlichen Verkehrs"
 lang: "de"
-version: "2014-05-28"
-source: "https://ar.clex.ch/api/de/texts_of_law/760.1/versions/853/show_as_json"
+version: "2016-01-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/760.1/versions/1032/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1973"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Gesetz<br>über die Förderung des öffentlichen Verkehrs
 
-vom 28.04.1991 (Stand 28.05.2014)
+vom 28.04.1991 (Stand 01.01.2016)
 
 Die Landsgemeinde des Kantons Appenzell A.Rh.,
 
@@ -159,9 +159,9 @@ beschliesst:
 
 <sup>2</sup> Er schliesst die Vereinbarungen gemäss Art. 12 ab und bewilligt die Kantonsbeiträge gemäss Art. 15.
 
-###### Art. 19 Departement Volks- und Landwirtschaft
+###### Art. 19 Departement Bau und Volkswirtschaft \*
 
-<sup>1</sup> Das Departement Volks- und Landwirtschaft bereitet die Vorlagen, Vereinbarungen und Beschlüsse des Regierungsrates vor, vollzieht sie und nimmt die nötigen Kontrollen vor.
+<sup>1</sup> Das Departement Bau und Volkswirtschaft bereitet die Vorlagen, Vereinbarungen und Beschlüsse des Regierungsrates vor, vollzieht sie und nimmt die nötigen Kontrollen vor. \*
 
 ###### Art. 20 Verkehrskommission
 
@@ -174,7 +174,7 @@ beschliesst:
 - c) Vertreter der Gemeinden,
 - d) Vertreter der Verkehrsunternehmen.
 
-<sup>3</sup> Die Verkehrskommission berät das Departement Volks- und Landwirtschaft; sie erarbeitet das kantonale Leitbild zur Förderung des öffentlichen Verkehrs, nimmt zu Begehren um Änderungen des Angebots und anderen wesentlichen Neuerungen zuhanden der entscheidenden Behörde Stellung und koordiniert die Förderungsmassnahmen im Sinne von Art. 4.
+<sup>3</sup> Die Verkehrskommission berät das Departement Bau und Volkswirtschaft; sie erarbeitet das kantonale Leitbild zur Förderung des öffentlichen Verkehrs, nimmt zu Begehren um Änderungen des Angebots und anderen wesentlichen Neuerungen zuhanden der entscheidenden Behörde Stellung und koordiniert die Förderungsmassnahmen im Sinne von Art. 4. \*
 
 <sup>4</sup> Die Verkehrskommission kann Experten beiziehen.
 
@@ -204,6 +204,9 @@ Lf. Nr. / Abl. 365
 | 24.03.2014 | 28.05.2014 | Art. 15 Abs. 2 | geändert | 1269 / 2013, S. 1076 |
 | 24.03.2014 | 28.05.2014 | Art. 16 Abs. 2 | geändert | 1269 / 2013, S. 1076 |
 | 24.03.2014 | 28.05.2014 | Art. 16 Abs. 3 | geändert | 1269 / 2013, S. 1076 |
+| 11.05.2015 | 01.01.2016 | Art. 19 | Titel geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 19 Abs. 1 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 20 Abs. 3 | geändert | 1287 / 2015, S. 588 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -213,6 +216,9 @@ Lf. Nr. / Abl. 365
 | Art. 15 Abs. 2 | 24.03.2014 | 28.05.2014 | geändert | 1269 / 2013, S. 1076 |
 | Art. 16 Abs. 2 | 24.03.2014 | 28.05.2014 | geändert | 1269 / 2013, S. 1076 |
 | Art. 16 Abs. 3 | 24.03.2014 | 28.05.2014 | geändert | 1269 / 2013, S. 1076 |
+| Art. 19 | 11.05.2015 | 01.01.2016 | Titel geändert | 1287 / 2015, S. 588 |
+| Art. 19 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 20 Abs. 3 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
 
 [^1]: SR 742.101
 [^2]: SR 742.40
