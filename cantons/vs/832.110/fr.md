@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "832.110"
 title: "Beschluss zur Festlegung des kantonalen Anteils für Spitalleistungen"
 lang: "fr"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/100135/fr"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/100138/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19555"
 format: "pdf"
 ---
@@ -15,39 +15,43 @@ format: "pdf"
 Arrêté
 fixant la part cantonale pour les prestations
 hospitalières
-du 30 mars 2011
+du 25 mars 2015
 Le Conseil d'Etat du canton du Valais
-vu l’article 57 alinéa 3 de la Constitution cantonale;
-vu la loi fédérale sur l’assurance-maladie (LAMal) du 18 mars 1994;
+vu l'article 57 alinéa 3 de la Constitution cantonale;
+vu la loi fédérale sur l'assurance-maladie (LAMal) du 18 mars 1994;
 vu les dispositions transitoires de la modification du 21 décembre 2007
-(Financement hospitalier) de la LAMal;
-sur proposition du Département des finances, des institutions et de la santé,
+(financement hospitalier) de la LAMal;
+vu la loi sur les établissement et institutions sanitaires (LEIS) du 13 mars
+2014, en particulier l'article 12 alinéa 4;
+sur proposition du Département de la santé, des affaires sociales et de la
+culture,
 arrête:
 Art. 1
-Conformément à l’article 49 alinéa 2 de la loi fédérale sur l’assurance-maladie
+Conformément à l'article 49 alinéa 2 de la loi fédérale sur l'assurance-maladie
 (LAMal) du 18 mars 1994 et aux dispositions transitoires de la modification
 du 21 décembre 2007 (al. 5), la participation cantonale aux prestations
 hospitalières (traitements stationnaires) pour les habitants du canton du Valais
-est fixée de la manière suivante durant la période transitoire:
-Prestations hospitalières
-2012 2013 2014 2015 2016
-Participation du Canton du
-52.5% 53.0% 53.5% 54.0% 54.5%
-Valais pour ses habitants
+est fixée à 54% des tarifs pour 2016.
 Art. 2
+Le présent arrêté annule et remplace l'arrêté du 30 mars 2011 fixant la part
+cantonale pour les prestations hospitalières pour l'année 2016.
+Art. 3
 Le présent arrêté sera publié dans le Bulletin officiel. Il entre en vigueur avec
-effet au 1er janvier 2012 et échoit le 31 décembre 2016.
-Ainsi arrêté en Conseil d'Etat, à Sion, le 30 mars 2011.
-Le président du Conseil d’Etat: Jean-Michel Cina
-Le chancelier d’Etat: Philipp Spörri
-Intitulé et modifications
+effet au 1er janvier 2016 et échoit le 31 décembre 2016.
+Ainsi arrêté en Conseil d'Etat à Sion, le 25 mars 2015.
+Le président du Conseil d'Etat: Jean-Michel Cina
+Le chancelier d'Etat: Philipp Spörri
 
-Publication
-BO No 14/2011
+832.110
+-2Intitulé et modifications
+Arrêté fixant la part cantonale pour les
+prestations hospitalières du 25 mars 2015
 
 Powered by TCPDF (www.tcpdf.org)
 
+Publication
+BO No 14/2015
+
 Entrée en
 vigueur
-1.1.2012 au
-31.12.2016
+01.01.2016
