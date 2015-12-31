@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "301.100"
 title: "Gesundheitsgesetz"
 lang: "de"
-version: "2015-07-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/301.100/versions/2101/show_as_json"
+version: "2016-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/301.100/versions/2165/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/121"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesundheitsgesetz
 
 (GesG)
 
-Vom 20.01.2009 (Stand 01.07.2015)
+Vom 20.01.2009 (Stand 01.01.2016)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -326,6 +326,12 @@ beschliesst:
 
 <sup>5</sup> Der Regierungsrat regelt im Übrigen Einzelheiten zu den Rechten und Pflichten der Patientinnen und Patienten.
 
+###### § 28a \* Seelsorge im Spital
+
+<sup>1</sup> Die Spitäler haben die seelsorgerische Betreuung der Patientinnen und Patienten zu gewährleisten.
+
+<sup>2</sup> Die Spitäler sind nach vorheriger Information der Patientinnen und Patienten und auf Ersuchen der Seelsorgenden der Gemeindepfarrämter der drei anerkannten Landeskirchen ermächtigt, diesen Seelsorgenden Name und Adresse der in ihrem Zuständigkeitsbereich wohnenden Angehörigen ihrer Glaubensgemeinschaft bekanntzugeben, wenn die Patientinnen und Patienten dieser Datenbekanntgabe nicht widersprochen haben.
+
 ###### § 29 Einschränkung der Bewegungsfreiheit
 
 <sup>1</sup> Ausnahmsweise kann in Spitälern die Bewegungsfreiheit von Patientinnen und Patienten eingeschränkt werden, wenn dies zur Abwendung einer ernsthaften Gefahr für das Leben oder die körperliche Integrität der betroffenen Person oder Dritter oder zur Beseitigung einer schwerwiegenden Störung des Gemeinschaftslebens erforderlich ist. \*
@@ -334,17 +340,7 @@ beschliesst:
 
 <sup>3</sup> Die betroffene oder eine ihr nahe stehende Person kann gegen eine Massnahme zur Einschränkung der Bewegungsfreiheit jederzeit schriftlich die Kindes- und Erwachsenenschutzbehörde am Sitz der Einrichtung anrufen. Art. 385 Abs. 2 und 3 ZGB sind sinngemäss anwendbar. \*
 
-###### § 30 Forschung
-
-<sup>1</sup> Patientinnen und Patienten dürfen zu Forschungszwecken nur beansprucht werden, wenn sie zuvor entsprechend orientiert wurden und bei
-
-- a) \* Volljährigkeit und Urteilsfähigkeit schriftlich zustimmen,
-- b) \* Minderjährigkeit oder umfassender Beistandschaft sowie Urteilsfähigkeit zusammen mit der gesetzlichen Vertretung schriftlich zustimmen,
-- c) \* Urteilsunfähigkeit die zu ihrer Vertretung bei medizinischen Massnahmen berechtigte Person schriftlich zustimmt, wenn keine anderslautende Anordnung aufgrund eigener Vorsorge vorliegt.
-
-<sup>2</sup> Forschung am Menschen darf nur von wissenschaftlich qualifiziertem Personal bei Vorliegen zweckentsprechender betrieblicher Verhältnisse unter Leitung und Verantwortung einer Ärztin oder eines Arztes oder einer anderen geeigneten und qualifizierten Fachperson ausgeführt werden.
-
-<sup>3</sup> Bei vorhersehbarem Risiko erheblicher oder irreversibler Schädigung oder des Todes ist Forschung am Menschen nicht erlaubt.
+###### § 30 \* …
 
 ###### § 31 Obduktion
 
@@ -358,6 +354,8 @@ beschliesst:
 - b) die zuständige Behörde im Interesse der öffentlichen Gesundheit anordnet.
 
 <sup>4</sup> Vorbehalten bleibt die Gesetzgebung über die Strafrechtspflege.
+
+<sup>4<sup>bis</sup></sup> Die Staatsanwaltschaft ist berechtigt, Amtsärztinnen und Amtsärzten Einsicht in die Obduktionsgutachten der von diesen durchgeführten Leichenschauen zu geben. \*
 
 <sup>5</sup> Absatz 1 und 2 gelten auch für die Entnahme von Organen, Geweben und Zellen nach dem Tod zu Forschungszwecken.
 
@@ -415,10 +413,14 @@ beschliesst:
 
 <sup>1</sup> Ärztinnen und Ärzte, Zahnärztinnen und Zahnärzte, Tierärztinnen und Tierärzte sowie Apothekerinnen und Apotheker, die im Besitz einer Berufsausübungsbewilligung sind, sowie deren Stellvertretungen sind verpflichtet, ambulanten Notfalldienst zu leisten.
 
-<sup>2</sup> Die Organisation des ambulanten Notfalldiensts erfolgt für sämtliche notfalldienstpflichtigen Personen mit Ausnahme der Tierärztinnen und Tierärzte durch die betreffenden Berufsverbände. Sie können
+<sup>2</sup> Die Organisation des ambulanten Notfalldiensts erfolgt für sämtliche notfalldienstpflichtigen Personen mit Ausnahme der Tierärztinnen und Tierärzte durch die betreffenden Berufsverbände. Die pflichtigen Personen haben sich dabei gemäss den vom jeweiligen Berufsverband in ihrer Dienstregion beschlossenen Modalitäten zu beteiligen. Die Berufsverbände können \*
 
 - a) bei Vorliegen wichtiger Gründe Personen vom ambulanten Notfalldienst befreien, sofern die ambulante Notfalldienstversorgung weiterhin sichergestellt ist,
-- b) von den vom ambulanten Notfalldienst befreiten Personen eine zweckgebundene Entschädigung erheben.
+- b) \* von den vom ambulanten Notfalldienst befreiten Personen eine zweckgebundene Entschädigung gemäss den Absätzen 2<sup>bis</sup> und 2<sup>ter</sup> erheben.
+
+<sup>2<sup>bis</sup></sup> Bei den vom Notfalldienst befreiten Ärztinnen und Ärzten sowie Zahnärztinnen und Zahnärzten beträgt die jährliche Ersatzabgabe 1,5 % des AHV-pflichtigen Einkommens aus ärztlicher Tätigkeit am Patienten, maximal Fr. 5'000.–. \*
+
+<sup>2<sup>ter</sup></sup> Bei den vom Notfalldienst befreiten Apothekerinnen und Apothekern beträgt die jährliche Ersatzabgabe 3 % des AHV-pflichtigen Einkommens aus der Apothekertätigkeit, mindestens Fr. 6'000.–, maximal Fr. 10'000.–. \*
 
 <sup>3</sup> Die zuständige Behörde entscheidet bei Streitigkeiten zwischen dem Berufsverband und der notfalldienstpflichtigen Person.
 
@@ -456,6 +458,99 @@ beschliesst:
 - b) Organisation und Vernetzung von Gemeinschaften steuern, koordinieren und fördern,
 - c) eine personelle Beteiligung des Kantons an Projekten und Trägerschaften eingehen,
 - d) finanzielle Mittel einsetzen.
+
+###### § 40b \* Ausbildungsverpflichtung
+
+<sup>1</sup> Der Regierungsrat sorgt in Zusammenarbeit mit den Verbänden für die Sicherstellung von genügend Ausbildungsplätzen und fördert die Aus- und Weiterbildung in den nicht-universitären Gesundheitsberufen (Gesundheitsberufe).
+
+<sup>2</sup> Folgende Leistungserbringer sind nach Massgabe ihres Ausbildungspotenzials zur praktischen Ausbildung verpflichtet:
+
+- a) Spitäler,
+- b) stationäre Pflegeeinrichtungen,
+- c) Organisationen der Krankenpflege und Hilfe zu Hause (Spitex),
+- d) ambulante Pflegeeinrichtungen mit dem Angebot von Tages- oder Nachtstrukturen.
+
+<sup>3</sup> Der Regierungsrat bezeichnet durch Verordnung die Gesundheitsberufe, die einer Ausbildungsverpflichtung unterstehen.
+
+<sup>4</sup> Er kann durch Verordnung die Ausbildungsverpflichtung nach Anhörung der Berufs- und Branchenverbände auf weitere Leistungserbringer mit Berufs- oder Betriebsbewilligung gemäss diesem Gesetz ausdehnen.
+
+###### § 40c \* Ausbildungspotenzial, Soll-Ausbildungsleistung und Erfüllungsmöglichkeiten
+
+<sup>1</sup> Der Regierungsrat legt das Ausbildungspotenzial im jeweiligen Gesundheitsberuf durch Verordnung fest. Dabei berücksichtigt er insbesondere:
+
+- a) die kantonale Versorgungsplanung,
+- b) die Anzahl Ausbildungsplätze in Referenzbetrieben,
+- c) das Rekrutierungspotenzial,
+- d) die Struktur und das Leistungsangebot der Betriebe der Leistungserbringer,
+- e) den Vergleich mit Vorgaben anderer Kantone.
+
+<sup>2</sup> Aus versorgungspolitischen Gründen kann der Regierungsrat die Ausbildungsleistung in einzelnen Gesundheitsberufen höchstens doppelt gewichten.
+
+<sup>3</sup> Die zuständige kantonale Behörde legt für jeden Leistungserbringer anhand der Anzahl Vollzeitstellen die Soll-Ausbildungsleistung fest. Sie verfügt ohne vorherige Anhörung.
+
+<sup>4</sup> Jeder Leistungserbringer kann frei entscheiden, in welchen Gesundheitsberufen er wie viele Personen ausbildet.
+
+<sup>5</sup> Die Soll-Ausbildungsleistung wird im eigenen Betrieb oder von einem beauftragten Leistungserbringer im Kanton Aargau erbracht.
+
+###### § 40d \* Ersatzabgabe (Malus)
+
+<sup>1</sup> Unterschreitet ein Leistungserbringer die Soll-Ausbildungsleistung, hat er auf der durchschnittlichen Differenz zwischen Soll- und Ist-Ausbildungsleistung der letzten drei Jahre eine Ersatzabgabe (Malus) in die Spezialfinanzierung Ausbildungsverpflichtung gemäss § 40f einzubezahlen. Die Höhe der Ersatzabgabe entspricht 200–300 % der durchschnittlichen Ausbildungskosten im jeweiligen Gesundheitsberuf.
+
+<sup>2</sup> Die zuständige kantonale Behörde verfügt die Ersatzabgabe ohne vorherige Anhörung.
+
+<sup>3</sup> Die Ersatzabgabepflicht entfällt, wenn die Differenz gemäss Absatz 1 einen Toleranzwert nicht überschreitet. Wird der Toleranzwert überschritten, kann die Ersatzabgabe vermindert oder ganz erlassen werden, wenn der Leistungserbringer nachweist, dass er alle zumutbaren Anstrengungen zur Erfüllung der Soll-Ausbildungsleistung unternommen hat.
+
+<sup>4</sup> Der Regierungsrat legt durch Verordnung fest:
+
+- a) die prozentuale Höhe der Ersatzabgabe,
+- b) die durchschnittlichen Ausbildungskosten im jeweiligen Gesundheitsberuf,
+- c) den Toleranzwert von höchstens 10 %.
+
+###### § 40e \* Bonus und weitere Beiträge
+
+<sup>1</sup> Aus der Spezialfinanzierung Ausbildungsverpflichtung gemäss § 40f werden von der zuständigen kantonalen Behörde im Rahmen der verfügbaren Mittel folgende Beiträge ausgerichtet:
+
+- a) Beiträge an die Ausbildungskosten (Bonus) für Leistungserbringer, welche die Soll-Ausbildungsleistung übertreffen,
+- b) Beiträge an die Kosten für überbetriebliche Kurse und für Kurse an vergleichbaren dritten Lernorten,
+- c) Beiträge an die Kosten der nicht betriebsinternen Nachhol- und Weiterbildung,
+- d) weitere Beiträge im Rahmen des Zwecks gemäss § 40b Abs. 1.
+
+<sup>2</sup> Der Regierungsrat legt durch Verordnung eine Prioritätenordnung fest.
+
+###### § 40f \* Spezialfinanzierung Ausbildungsverpflichtung
+
+<sup>1</sup> Es wird eine Spezialfinanzierung gemäss § 37 des Gesetzes über die wirkungsorientierte Steuerung von Aufgaben und Finanzen (GAF) vom 5. Juni 2012[^7] mit der Bezeichnung Ausbildungsverpflichtung geführt.
+
+<sup>2</sup> Erträge der Spezialfinanzierung Ausbildungsverpflichtung sind die geleisteten Ersatzabgaben (Malus) gemäss § 40d Abs. 1.
+
+<sup>3</sup> Aufwände der Spezialfinanzierung Ausbildungsverpflichtung sind die Bonuszahlungen und weitere Beiträge gemäss § 40e.
+
+<sup>4</sup> Der Vollzugsaufwand wird im Rahmen der verfügbaren Mittel der Spezialfinanzierung Ausbildungsverpflichtung belastet.
+
+<sup>5</sup> Besteht in zwei aufeinanderfolgenden Rechnungsjahren ein Guthaben von mehr als Fr. 3 Mio., kann der Regierungsrat die prozentuale Höhe der Ersatzabgabe (Malus) gemäss § 40d Abs. 1 auf unter 200 % festlegen.
+
+###### § 40g \* Sanktionen
+
+<sup>1</sup> Bei wiederholter erheblicher Unterschreitung der festgelegten Ausbildungsleistung kann die zuständige kantonale Behörde
+
+- a) den Leistungsauftrag eines Spitals, Geburtshauses oder einer stationären Pflegeeinrichtung im Rahmen der Spital- und Pflegeheimliste sistieren oder kündigen,
+- b) die zuständige Gemeinde der Organisation der Krankenpflege und Hilfe zu Hause (Spitex) oder der ambulanten Pflegeeinrichtung mit dem Angebot von Tages- oder Nachtstrukturen über diesen Umstand informieren. Die Gemeinde trifft geeignete Massnahmen.
+
+###### § 40h \* Rechtsmittel
+
+<sup>1</sup> Gegen Entscheide der zuständigen kantonalen Behörde gemäss den §§ 40b–g kann innert 30 Tagen seit Zustellung Einsprache erhoben werden. Die allgemeinen Bestimmungen zum Beschwerdeverfahren gemäss §§ 41 ff. des Gesetzes über die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz, VRPG) vom 4. Dezember 2007[^8] sind sinngemäss anwendbar, ausgenommen die §§ 45 und 48 Abs. 1 Satz 2 VRPG.
+
+<sup>2</sup> Einspracheentscheide können mit Beschwerde ans Verwaltungsgericht angefochten werden.
+
+###### § 40i \* Selbstregulierung
+
+<sup>1</sup> Bestehen genügend Ausbildungsplätze in den Gesundheitsberufen oder treffen zur Ausbildung verpflichtete Leistungserbringer gemäss § 40b im Rahmen eines Verbands selber geeignete Massnahmen zur Sicherstellung von genügend Ausbildungsplätzen (Selbstregulierung), kann der Regierungsrat die Anwendung der §§ 40b–h durch Verordnung aussetzen.
+
+<sup>2</sup> Leistungserbringer ohne Verbandsmitgliedschaft sind verpflichtet, an der Selbstregulierung teilzunehmen. Der Verband schliesst mit dem Leistungserbringer einen Vertrag ab und kann einen Unkostenbeitrag für den Vertragsabschluss und die Durchführung der Selbstregulierung erheben.
+
+<sup>3</sup> Nötigenfalls verfügt die zuständige kantonale Behörde den Beitritt zur Selbstregulierung.
+
+<sup>4</sup> Bestehen nicht mehr genügend Ausbildungsplätze in den Gesundheitsberufen und besteht keine Selbstregulierung oder erweist sich deren Umsetzung im Hinblick auf die Zielsetzung von § 40b Abs. 1 als nicht genügend, kann der Regierungsrat nach Anhörung der Berufs- und Branchenverbände die §§ 40b–h durch Verordnung wieder zur Anwendung bringen.
 
 # 8. Heilmittel- und Betäubungsmittelwesen
 
@@ -613,6 +708,23 @@ beschliesst:
 
 <sup>6</sup> Die Umsetzung des Schutzes vor Passivrauchen hat innert zwei Jahren seit Inkrafttreten dieses Gesetzes zu erfolgen.
 
+###### § 56b \* Ausbildungsverpflichtung
+
+<sup>1</sup> Für das Jahr 2015 sind ⅔ der Soll-Ausbildungsleistung gemäss § 40c Abs. 3 zu erbringen. Ausgenommen von der Ausbildungspflicht im Jahr 2015 sind Spitäler und stationäre Pflegeeinrichtungen, die in diesem Jahr nicht auf der Spital- oder Pflegeheimliste geführt sind.
+
+<sup>2</sup> Bei der Ermittlung der durchschnittlichen Differenz zwischen Soll- und Ist-Ausbildungsleistung gemäss § 40d Abs. 1 gilt folgende Übergangsregelung:
+
+- a) Pflichterfüllung im Jahr 2015: keine Durchschnittsberechnung,
+- b) Pflichterfüllung im Jahr 2016: Zweijahresdurchschnitt der Jahre 2015 und 2016.
+
+<sup>3</sup> Für Leistungserbringer nach Absatz 1 Satz 2 gilt die Übergangsregelung gemäss Absatz 2 sinngemäss um ein Jahr verschoben.
+
+<sup>4</sup> Leistungserbringer, die während der Übergangszeit gemäss den Absätzen 2 und 3 einen erheblichen Einbruch der Ist-Ausbildungsleistungen aufweisen und dadurch eine erheblich höhere Ersatzabgabe zu bezahlen hätten als nach einer Durchschnittsberechnung der letzten drei Jahre gemäss § 40d Abs. 1, können eine solche Durchschnittsberechnung beantragen.
+
+###### § 56a \* Übergangsrecht zur Änderung vom 23. Juni 2015
+
+<sup>1</sup> Eine Rückforderung der vor dem Inkrafttreten von § 38 Abs. 2<sup>bis</sup> und 2<sup>ter</sup> geleisteten Ersatzabgaben ist ausgeschlossen.
+
 ###### § 57 Vollzug
 
 <sup>1</sup> Der Regierungsrat erlässt die erforderlichen Ausführungsbestimmungen.
@@ -635,7 +747,7 @@ Schmid
 
 *Ablauf der Referendumsfrist: 6. Juli 2009*
 
-*Inkrafttreten: 1. Januar 2010*[^7]
+*Inkrafttreten: 1. Januar 2010*[^9]
 
 2009 S. 194
 
@@ -653,6 +765,23 @@ Schmid
 | 06.12.2011 | 01.01.2013 | § 30 Abs. 1, lit. c) | geändert | 2012/6-03 |
 | 06.12.2011 | 01.01.2013 | § 31 Abs. 2 | geändert | 2012/6-03 |
 | 04.11.2014 | 01.07.2015 | § 40a | eingefügt | 2015/3-04 |
+| 23.06.2015 | 01.01.2016 | § 28a | eingefügt | 2015/6-05 |
+| 23.06.2015 | 01.01.2016 | § 30 | aufgehoben | 2015/6-08 |
+| 23.06.2015 | 01.01.2016 | § 31 Abs. 4<sup>bis</sup> | eingefügt | 2015/6-07 |
+| 23.06.2015 | 01.01.2016 | § 38 Abs. 2 | geändert | 2015/6-04 |
+| 23.06.2015 | 01.01.2016 | § 38 Abs. 2, lit. b) | geändert | 2015/6-04 |
+| 23.06.2015 | 01.01.2016 | § 38 Abs. 2<sup>bis</sup> | eingefügt | 2015/6-04 |
+| 23.06.2015 | 01.01.2016 | § 38 Abs. 2<sup>ter</sup> | eingefügt | 2015/6-04 |
+| 23.06.2015 | 01.01.2016 | § 40b | eingefügt | 2015/6-06 |
+| 23.06.2015 | 01.01.2016 | § 40c | eingefügt | 2015/6-06 |
+| 23.06.2015 | 01.01.2016 | § 40d | eingefügt | 2015/6-06 |
+| 23.06.2015 | 01.01.2016 | § 40e | eingefügt | 2015/6-06 |
+| 23.06.2015 | 01.01.2016 | § 40f | eingefügt | 2015/6-06 |
+| 23.06.2015 | 01.01.2016 | § 40g | eingefügt | 2015/6-06 |
+| 23.06.2015 | 01.01.2016 | § 40h | eingefügt | 2015/6-06 |
+| 23.06.2015 | 01.01.2016 | § 40i | eingefügt | 2015/6-06 |
+| 23.06.2015 | 01.01.2016 | § 56b | eingefügt | 2015/6-06 |
+| 23.06.2015 | 01.01.2016 | § 56a | eingefügt | 2015/6-04 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -660,14 +789,31 @@ Schmid
 |---|---|---|---|---|
 | Erlass | 20.01.2009 | 01.01.2010 | Erstfassung | 2009 S. 194 |
 | § 21 Abs. 2, lit. c) | 06.12.2011 | 01.01.2013 | geändert | 2012/6-03 |
+| § 28a | 23.06.2015 | 01.01.2016 | eingefügt | 2015/6-05 |
 | § 29 Abs. 1 | 06.12.2011 | 01.01.2013 | geändert | 2012/6-03 |
 | § 29 Abs. 2 | 06.12.2011 | 01.01.2013 | geändert | 2012/6-03 |
 | § 29 Abs. 3 | 06.12.2011 | 01.01.2013 | eingefügt | 2012/6-03 |
+| § 30 | 23.06.2015 | 01.01.2016 | aufgehoben | 2015/6-08 |
 | § 30 Abs. 1, lit. a) | 06.12.2011 | 01.01.2013 | geändert | 2012/6-03 |
 | § 30 Abs. 1, lit. b) | 06.12.2011 | 01.01.2013 | geändert | 2012/6-03 |
 | § 30 Abs. 1, lit. c) | 06.12.2011 | 01.01.2013 | geändert | 2012/6-03 |
 | § 31 Abs. 2 | 06.12.2011 | 01.01.2013 | geändert | 2012/6-03 |
+| § 31 Abs. 4<sup>bis</sup> | 23.06.2015 | 01.01.2016 | eingefügt | 2015/6-07 |
+| § 38 Abs. 2 | 23.06.2015 | 01.01.2016 | geändert | 2015/6-04 |
+| § 38 Abs. 2, lit. b) | 23.06.2015 | 01.01.2016 | geändert | 2015/6-04 |
+| § 38 Abs. 2<sup>bis</sup> | 23.06.2015 | 01.01.2016 | eingefügt | 2015/6-04 |
+| § 38 Abs. 2<sup>ter</sup> | 23.06.2015 | 01.01.2016 | eingefügt | 2015/6-04 |
 | § 40a | 04.11.2014 | 01.07.2015 | eingefügt | 2015/3-04 |
+| § 40b | 23.06.2015 | 01.01.2016 | eingefügt | 2015/6-06 |
+| § 40c | 23.06.2015 | 01.01.2016 | eingefügt | 2015/6-06 |
+| § 40d | 23.06.2015 | 01.01.2016 | eingefügt | 2015/6-06 |
+| § 40e | 23.06.2015 | 01.01.2016 | eingefügt | 2015/6-06 |
+| § 40f | 23.06.2015 | 01.01.2016 | eingefügt | 2015/6-06 |
+| § 40g | 23.06.2015 | 01.01.2016 | eingefügt | 2015/6-06 |
+| § 40h | 23.06.2015 | 01.01.2016 | eingefügt | 2015/6-06 |
+| § 40i | 23.06.2015 | 01.01.2016 | eingefügt | 2015/6-06 |
+| § 56b | 23.06.2015 | 01.01.2016 | eingefügt | 2015/6-06 |
+| § 56a | 23.06.2015 | 01.01.2016 | eingefügt | 2015/6-04 |
 
 [^1]: SR 811.11
 [^2]: SR 0.142.112.681
@@ -675,4 +821,6 @@ Schmid
 [^4]: SR 210
 [^5]: SAR 210.100
 [^6]: SAR 970.100
-[^7]: RRB vom 11. November 2009
+[^7]: SAR 612.300
+[^8]: SAR 271.200
+[^9]: RRB vom 11. November 2009
