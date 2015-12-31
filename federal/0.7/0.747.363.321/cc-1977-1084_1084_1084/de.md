@@ -4,8 +4,8 @@ sr: "0.747.363.321"
 eli: "https://fedlex.data.admin.ch/eli/cc/1977/1084_1084_1084"
 title: "Übereinkommen vom 20. Oktober 1972 über die internationalen Regeln zur Verhütung von Zusammenstössen auf See von 1972 (mit Seestrassenordnung und Anhängen)"
 lang: "de"
-version: "2014-03-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/1084_1084_1084/20140320/de/xml/fedlex-data-admin-ch-eli-cc-1977-1084_1084_1084-20140320-de-xml.xml"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/1084_1084_1084/20160101/de/xml/fedlex-data-admin-ch-eli-cc-1977-1084_1084_1084-20160101-de-xml.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ AS**1977** 1084; BBl**1975** I 929
 
 Abgeschlossen in London am 20. Oktober 1972 <br>Von der Bundesversammlung genehmigt am 24. September 1975[^1] <br>Schweizerische Ratifikationsurkunde hinterlegt am 30. Dezember 1975 <br>In Kraft getreten für die Schweiz am 15. Juli 1977
 
-(Stand am 20. März 2014)
+(Stand am 1. Januar 2016)
 
 Die vertragsschliessenden Parteien dieses Übereinkommens
 
@@ -708,6 +708,35 @@ g) Die im Anhang III vorgeschriebenen Anforderungen an Schallsignalanlagen inner
 
 h)[^63] Dauernde Befreiung von der Versetzung der Rundumlichter nach den Vorschriften des Abschnitts 9 Buchstabe b) des Anhanges I.
 
+# Teil F[^64] – Überprüfung der Einhaltung dieses Übereinkommens
+
+## Regel 39Begriffsbestimmungen
+
+a) Der Ausdruck «Audit» bezeichnet ein systematisches, unabhängiges und dokumentiertes Verfahren, das dazu dient, Auditnachweise zu erlangen und objektiv auszuwerten, um zu ermitteln, inwieweit die Auditkriterien erfüllt sind.
+
+b) Der Ausdruck «Auditsystem» bezeichnet das von der Organisation unter Berücksichtigung der von der Organisation ausgearbeiteten Richtlinien eingerichtete Auditsystem der Mitgliedstaaten der IMO.
+
+c) Der Ausdruck «Anwendungscode» bezeichnet den von der Organisation mit Entschliessung A.1070(28) angenommenen Code für die Anwendung der Instrumente der IMO (III‑Code).
+
+d) Der Ausdruck «Auditnorm» bezeichnet den Anwendungscode.
+
+## Regel 40Anwendung
+
+Die Vertragsregierungen wenden bei der Wahrnehmung ihrer Verpflichtungen und Verantwortlichkeiten nach diesem Übereinkommen den Anwendungscode an.
+
+## Regel 41Überprüfung der Anwendung
+
+a) Jede Vertragspartei unterliegt regelmässigen Audits, welche die Organisation nach Massgabe der Auditnorm durchführt, um die Einhaltung und Durchführung dieses Übereinkommens zu überprüfen.
+
+b) Der Generalsekretär der Organisation ist für die verwaltungsmässige Durchführung des Auditsystems auf der Grundlage der von der Organisation ausgearbeiteten Richtlinien verantwortlich.
+
+c) Jede Vertragsregierung ist verantwortlich für die Erleichterung der Durchführung des Audits und die Umsetzung eines Massnahmenprogramms zum Umgang mit den Auditergebnissen auf der Grundlage der von der Organisation ausgearbeiteten Richtlinien.
+
+d) Das Audit jeder Vertragsregierung:
+
+- i) erfolgt auf der Grundlage eines Gesamtzeitplans, der vom Generalsekretär der Organisation erstellt wird, unter Berücksichtigung der von der Organisation ausgearbeiteten Richtlinien; und
+- ii) wird in regelmässigen Abständen unter Berücksichtigung der von der Organisation ausgearbeiteten Richtlinien durchgeführt.
+
 Anhang I
 
 # Anordnung und technische Einzelheiten <br>der Lichter und Signalkörper
@@ -857,7 +886,7 @@ Nicht elektrisch betriebene Lichter müssen so weit wie möglich den Mindestlich
 
 Ungeachtet der Vorschriften des Abschnittes 2 Buchstabe f) dieses Anhanges muss das in Regel 34 Buchstabe b) beschriebene Manöverlicht in derselben vorderen und hinteren Vertikalebene wie das Topplicht oder die Topplichter angebracht sein, und zwar, soweit durchführbar, in einer Mindesthöhe von 2 m senkrecht über dem vorderen Topplicht, vorausgesetzt, dass das Manöverlicht mindestens 2 m senkrecht über oder unter dem hinteren Topplicht geführt werden muss. Auf Fahrzeugen mit nur einem Topplicht muss das Manöverlicht wenn es geführt wird, in einem senkrechten Abstand von mindestens 2 m vom Topplicht dort geführt werden, wo es am besten gesehen werden kann.
 
-## 13. Hochgeschwindigkeitsfahrzeuge[^64]
+## 13. Hochgeschwindigkeitsfahrzeuge[^65]
 
 a) Das Topplicht eines Hochgeschwindigkeitsfahrzeugs kann in niedrigerer Höhe im Verhältnis zur Breite des Fahrzeugs angebracht werden als in Abschnitt 2 Buchstabe a) Ziffer i) vorgeschrieben; allerdings darf der Basiswinkel des gleichschenkligen Dreiecks, das durch die Seitenlichter und das Topplicht gebildet wird, in Vorderansicht nicht weniger als 27° betragen.
 
@@ -1193,7 +1222,7 @@ Geltungsbereich am 20. März 2014
 | Zypern | 4. November | 1980 B | 4. November | 1980 |
 | * | Vorbehalte und Erklärungen. |  |  |  |
 | ** | Einwendungen. |  |  |  |
-|  | Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht. Die englischen Texte können auf der Internetseite der Internationalen Seeschifffahrtsorganisation (OMI): http://www.imo.org/ (s. Legal) eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |
+|  | Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht. Die englischen Texte können auf der Internetseite der Internationalen Seeschifffahrtsorganisation (IMO): http://www.imo.org/ (s. Legal) eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |
 | <sup>a</sup> | Vom 15. Juli 1977 bis zum 30. Juni 1997 war das Übereink. auf Grund einer <br>Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar. Seit <br>dem 1. Juli 1997 bildet Hongkong eine Besondere Verwaltungsregion (SAR) der <br>Volksrepublik China. Auf Grund der chinesischen Erklärung vom 5. Juni 1997 ist das Übereink. seit dem 1. Juli 1997 auch in der SAR Hongkong anwendbar. |  |  |  |
 | <sup>b</sup> | Vom 22. März 1999 bis zum 19. Dez. 1999 war das Übereink. auf Grund einer <br>Ausdehnungserklärung Portugals in Macau anwendbar. Seit dem 20. Dez. 1999 bildet Macau eine Besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund der chinesischen Erklärung vom 11. Dez. 1999 ist das Übereink. seit dem 20. Dez. 1999 auch in der SAR Macau anwendbar. |  |  |  |
 | <sup>c</sup> | Der im Jahre 1977 zwischen den Vereinigten Staaten von Amerika und Panama <br>vereinbarte schrittweise Rückgabeprozess der Kanalzone an Panama wurde am <br>31. Dez. 1999 abgeschlossen. Ab diesem Datum übt Panama die vollständige <br>Hoheitsgewalt über die Kanalzone und den Kanal aus. |  |  |  |
@@ -1205,12 +1234,12 @@ Geltungsbereich am 20. März 2014
 [^4]: SR 0.120
 [^5]: Geänderte Fassung vom 19. Nov. 1981, in Kraft für die Schweiz seit 1. Juni 1983 (AS 1983 876).
 [^6]: Geänderte Fassung vom 19. Nov. 1987, in Kraft für die Schweiz seit 19. Nov. 1989 (AS 1989 1763).
-[^7]: Fassung gemäss Beschluss der Generalversammlung der OMI vom 29. Nov. 2001, in Kraft für die Schweiz seit 29. Nov. 2003 (AS 2025 322).
+[^7]: Fassung gemäss Beschluss der Generalversammlung der IMO vom 29. Nov. 2001, in Kraft für die Schweiz seit 29. Nov. 2003 (AS 2025 322).
 [^8]: Fassung von Satz 2 geändert am 19. Nov. 1981, in Kraft für die Schweiz seit 1. Juni 1983 (AS 1983 876).
 [^9]: Fassung dieses Wortes geändert am 19. Nov. 1981, in Kraft für die Schweiz seit 1. Juni 1983 (AS 1983 876).
 [^10]: Geänderte Fassung vom 19. Nov. 1987, in Kraft für die Schweiz seit 19. Nov. 1989 (AS 1989 1763).
-[^11]: Eingefügt durch Beschluss der Generalversammlung der OMI vom 29. Nov. 2001, in Kraft für die Schweiz seit 29. Nov. 2003 (AS 2025 322).
-[^12]: Fassung gemäss Beschluss der Generalversammlung der OMI vom 29. Nov. 2001, in Kraft für die Schweiz seit 29. Nov. 2003 (AS 2025 322).
+[^11]: Eingefügt durch Beschluss der Generalversammlung der IMO vom 29. Nov. 2001, in Kraft für die Schweiz seit 29. Nov. 2003 (AS 2025 322).
+[^12]: Fassung gemäss Beschluss der Generalversammlung der IMO vom 29. Nov. 2001, in Kraft für die Schweiz seit 29. Nov. 2003 (AS 2025 322).
 [^13]: Eingefügt am 19. Nov. 1987, in Kraft für die Schweiz seit 19. Nov. 1989 (AS 1989 1763).
 [^14]: Geänderte Fassung vom 19. Nov. 1987, in Kraft für die Schweiz seit 19. Nov. 1989 (AS 1989 1763).
 [^15]: Geänderte Fassung vom 19. Nov. 1987; in Kraft für die Schweiz seit 19. Nov. 1989 (AS 1989 1763).
@@ -1219,9 +1248,9 @@ Geltungsbereich am 20. März 2014
 [^18]: Eingefügt am 19. Nov. 1981, in Kraft für die Schweiz seit 1. Juni 1983 (AS 1983 876).
 [^19]: Eingefügt am 19. Nov. 1981, in Kraft für die Schweiz seit 1. Juni 1983 (AS 1983 876).
 [^20]: Fassung dieses Satzteiles geändert am 19. Nov. 1981, in Kraft für die Schweiz seit 1. Juni 1983 (AS 1983 876).
-[^21]: Eingefügt durch Beschluss der Generalversammlung der OMI vom 29. Nov. 2001, in Kraft für die Schweiz seit 29. Nov. 2003 (AS 2025 322).
+[^21]: Eingefügt durch Beschluss der Generalversammlung der IMO vom 29. Nov. 2001, in Kraft für die Schweiz seit 29. Nov. 2003 (AS 2025 322).
 [^22]: Eingefügt am 19. Nov. 1981, in Kraft für die Schweiz seit 1. Juni 1983 (AS 1983 876).
-[^23]: Eingefügt durch Beschluss der Generalversammlung der OMI vom 29. Nov. 2001, in Kraft für die Schweiz seit 29. Nov. 2003 (AS 2025 322).
+[^23]: Eingefügt durch Beschluss der Generalversammlung der IMO vom 29. Nov. 2001, in Kraft für die Schweiz seit 29. Nov. 2003 (AS 2025 322).
 [^24]: Ursprünglich Bst. c. Geänderte Fassung vom 19. Nov. 1981, in Kraft für die Schweiz seit 1. Juni 1983 (AS 1983 876).
 [^25]: Ausdruck eingefügt am 19. Nov. 1981, in Kraft für die Schweiz seit 1. Juni 1983 (AS 1983 876).
 [^26]: Wort gestrichen am 19. Nov. 1981, mit Wirkung für die Schweiz seit 1. Juni 1983 (AS 1983 876).
@@ -1246,15 +1275,15 @@ Geltungsbereich am 20. März 2014
 [^45]: Wörter gestrichen am 19. Nov. 1981, mit Wirkung für die Schweiz seit 1. Juni 1983 (AS 1983 876)
 [^46]: Fassung dieses Satzteiles geändert am 19. Nov. 1981, in Kraft für die Schweiz seit 1. Juni 1983 (AS 1983 876).
 [^47]: Eingefügt am 19. Nov. 1981, in Kraft für die Schweiz seit 1. Juni 1983 (AS 1983 876).
-[^48]: Fassung gemäss Beschluss der Generalversammlung der OMI vom 29. Nov. 2001, in Kraft für die Schweiz seit 29. Nov. 2003 (AS 2025 322).
-[^49]: Fassung gemäss Beschluss der Generalversammlung der OMI vom 29. Nov. 2001, in Kraft für die Schweiz seit 29. Nov. 2003 (AS 2025 322).
+[^48]: Fassung gemäss Beschluss der Generalversammlung der IMO vom 29. Nov. 2001, in Kraft für die Schweiz seit 29. Nov. 2003 (AS 2025 322).
+[^49]: Fassung gemäss Beschluss der Generalversammlung der IMO vom 29. Nov. 2001, in Kraft für die Schweiz seit 29. Nov. 2003 (AS 2025 322).
 [^50]: Eingefügt am 19. Nov. 1981, in Kraft für die Schweiz seit 1. Juni 1983 (AS 1983 876).
 [^51]: Ursprünglich Bst. d.
 [^52]: Ursprünglich Bst. e.
 [^53]: Ursprünglich Bst. f.
 [^54]: Ursprünglich Bst. g.
 [^55]: Verweis geändert am 19. Nov. 1981, in Kraft für die Schweiz seit 1. Juni 1983 (AS 1983 876).
-[^56]: Eingefügt durch Beschluss der Generalversammlung der OMI vom 29. Nov. 2001, in Kraft für die Schweiz seit 29. Nov. 2003 (AS 2025 322).
+[^56]: Eingefügt durch Beschluss der Generalversammlung der IMO vom 29. Nov. 2001, in Kraft für die Schweiz seit 29. Nov. 2003 (AS 2025 322).
 [^57]: Ursprünglich Bst. h dann i.
 [^58]: Ursprünglich Bst. i dann j.
 [^59]: Verweis geändert am 19. Nov. 1981, in Kraft für die Schweiz seit 1. Juni 1983 (AS 1983 876).
@@ -1262,4 +1291,5 @@ Geltungsbereich am 20. März 2014
 [^61]: Fassung dieses Wortes geändert am 19. Nov. 1981, in Kraft für die Schweiz seit 1. Juni 1983 (AS 1983 876).
 [^62]: (AS 1965 695)
 [^63]: Eingefügt am 19. Nov. 1981, in Kraft für die Schweiz seit 1. Juni 1983 (AS 1983 876).
-[^64]: Es wird auf den Internationalen Code für die Sicherheit von Hochgeschwindigkeitsfahrzeugen von 1994 und auf den Internationalen Code für die Sicherheit von Hochgeschwindigkeitsfahrzeugen von 2000 verwiesen.
+[^64]: Eingefügt durch Beschluss der Generalversammlung der IMO vom 4. Dez. 2013, in Kraft für die Schweiz seit 1. Jan. 2016 (AS 2025 324).
+[^65]: Es wird auf den Internationalen Code für die Sicherheit von Hochgeschwindigkeitsfahrzeugen von 1994 und auf den Internationalen Code für die Sicherheit von Hochgeschwindigkeitsfahrzeugen von 2000 verwiesen.
