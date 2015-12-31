@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "232.3"
 title: "Einführungsgesetz zum Kindes- und Erwachsenenschutzrecht"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/133849/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/133852/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23896"
 format: "pdf"
 ---
@@ -38,7 +38,7 @@ A. Kindes- und Erwachsenenschutzkreise
 das Gebiet einer oder mehrerer politischer Gemeinden, die in der
 Regel im gleichen Bezirk liegen.
 
-1. 10. 12 - 78
+1. 1. 16 - 91
 
 1
 
@@ -123,7 +123,7 @@ keine Weisungen gebunden.
 § 11.3 1 Die Mitglieder und Ersatzmitglieder der KESB bilden Weiterbildung
 sich regelmässig weiter.
 2 Die Aufsichtsbehörde gemäss § 13 sorgt für Weiterbildungsangebote. Der Kanton trägt die Kosten.
-1. 10. 12 - 78
+1. 1. 16 - 91
 
 3
 
@@ -225,7 +225,7 @@ Wohnsitz hat.
 2 Kommt die betroffene Person nachträglich in günstige wirtschaftliche Verhältnisse, kann die Gemeinde sie zur Nachzahlung der Kosten
 verpflichten.
 
-1. 10. 12 - 78
+1. 1. 16 - 91
 
 5
 
@@ -317,7 +317,7 @@ der Zuständigkeit für die Entlassung aus der Einrichtung.
 3 Beruht die Unterbringung auf einem Entscheid der KESB, teilt
 ihr die ärztliche Leitung der Einrichtung die Verlegung mit.
 
-1. 10. 12 - 78
+1. 1. 16 - 91
 
 7
 
@@ -411,7 +411,7 @@ des GOG7. Für die Verfahren vor der KESB gelten diese Bestimmungen sinngemäss.
 3 Subsidiär gelten für alle Verfahren die Bestimmungen der ZPO12
 sinngemäss.
 
-1. 10. 12 - 78
+1. 1. 16 - 91
 
 9
 
@@ -518,7 +518,7 @@ Ziff. 3 ZGB),
 w. Stellung eines Strafantrages (Art. 30 Abs. 2 StGB).
 2 Im Zusammenhang mit einem hängigen Verfahren kann das Kollegium aus zureichenden Gründen über Geschäfte gemäss Abs. 1 entscheiden.
 
-1. 10. 12 - 78
+1. 1. 16 - 91
 
 11
 
@@ -630,7 +630,7 @@ b. die Aufgaben der Beiständin oder des Beistands.
 2 Im Übrigen richtet sich der Inhalt des Entscheids sinngemäss
 nach Art. 238 ZPO12.
 
-1. 10. 12 - 78
+1. 1. 16 - 91
 
 13
 
@@ -723,7 +723,7 @@ erwägung
 2 Die Wiedererwägung gemäss Art. 450 d Abs. 2 ZGB ist nur im
 Beschwerdeverfahren vor erster Instanz zulässig.
 
-1. 10. 12 - 78
+1. 1. 16 - 91
 
 15
 
@@ -769,25 +769,30 @@ Einwohnerregistern erheben: Name, Vorname, Geburtsdatum, Heimatort, Geschlecht, 
 bei Zuzug sowie Datum und Zielort bei Wegzug.
 2 Der Regierungsrat regelt die Beschränkung der Zahl der Zugriffsberechtigten, den Schutz des Zugriffs und sorgt für dessen Protokollierung.
 
+Amtliche
+Meldepflichten
+
+§ 74 a.14 Die Kindes- und Erwachsenenschutzbehörden melden
+Regelungen betreffend die elterliche Sorge über minderjährige Personen unentgeltlich der Gemeinde, in der diese Personen als niedergelassen gemeldet sind. Die Meldung umfasst Namen und Adressen der
+sorgeberechtigten Personen.
+
 Vorsorgeauftrag
 
 § 75. Die KESB ist Hinterlegungsort für Vorsorgeaufträge
 (Art. 361 Abs. 3 ZGB).
-
-Strafbestimmungen
-
-§ 76. 1 Mit Busse bis Fr. 5000 wird bestraft, wer im Rahmen der
-Aufnahme eines Inventars
-a. Vermögenswerte beiseiteschafft,
-b. Aktiven oder Passiven verheimlicht oder unzutreffende Angaben
-darüber macht.
-2 Beiständinnen und Beistände sowie Vormundinnen und Vormunde, welche die Fristen gemäss §§ 17 Abs. 2 und 18 Abs. 1 ungenutzt verstreichen lassen, werden mit Busse bis Fr. 1000 bestraft.
 
 16
 
 EG KESR
 
 232.3
+
+§ 76. 1 Mit Busse bis Fr. 5000 wird bestraft, wer im Rahmen der Strafbestimmungen
+Aufnahme eines Inventars
+a. Vermögenswerte beiseiteschafft,
+b. Aktiven oder Passiven verheimlicht oder unzutreffende Angaben
+darüber macht.
+2 Beiständinnen und Beistände sowie Vormundinnen und Vormunde, welche die Fristen gemäss §§ 17 Abs. 2 und 18 Abs. 1 ungenutzt verstreichen lassen, werden mit Busse bis Fr. 1000 bestraft.
 
 8. Abschnitt: Übergangsbestimmungen
 § 77.3 Bis Ende 2012 ist die Gemeindevorsteherschaft zuständig für Zusammenunter
@@ -815,6 +820,15 @@ schaftsbehörden
 § 81. Die KESB stellen die elektronische Übermittlung von Ein- Elektronische
 gaben gemäss Art. 130 ZPO12 innert fünf Jahren ab Inkrafttreten die- Übermittlung
 ses Gesetzes sicher.
+
+1. 1. 16 - 91
+
+17
+
+232.3
+
+EG KESR
+
 § 82. Das bisherige Recht wird gemäss Anhang geändert.
 
 Änderung
@@ -836,15 +850,16 @@ Inkrafttreten: 1. Januar 2013.
 11 SR 210.
 12 SR 272.
 13 Text siehe OS 67, 443.
+14 Eingefügt durch Gesetz über das Meldewesen und die Einwohnerregister vom
+11. Mai 2015 (OS 70, 407; ABl 2014-10-31). In Kraft seit 1. Januar 2016.
+§ 74 wird auf den 1. Januar 2021 aufgehoben.
 2
 
-1. 10. 12 - 78
-
-17
-
-232.3
+18
 
 EG KESR
+
+232.3
 
 Anhang2
 1.
@@ -864,8 +879,6 @@ Anhang2
 14.
 15.
 16.
-
-18
 
 Gemeindegesetz (GG) vom 6. Juni 1926 (LS 131.1): . . .13
 Gesetz über die politischen Rechte (GPR) vom 1. September
@@ -890,3 +903,7 @@ Jugendhilfegesetz vom 14. Juni 1981: . . .13
 Gesetz über Jagd und Vogelschutz vom 12. Mai 1929
 (LS 922.1): . . .13
 Gesetz über die Fischerei vom 5. Dezember 1976 (LS 923.1): . . .13
+
+1. 1. 16 - 91
+
+19
