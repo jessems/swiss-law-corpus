@@ -4,8 +4,8 @@ sr: "312.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/729"
 title: "Ordonnance du 10 novembre 2004 réglant la communication des décisions pénales prises par les autorités cantonales"
 lang: "fr"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/729/20120101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-729-20120101-fr-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/729/20160101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-729-20160101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,11 +15,12 @@ prises par les autorités cantonales1
 
 312.3
 
-du 10 novembre 2004 (Etat le 1er janvier 2012)
+du 10 novembre 2004 (Etat le 1er janvier 2016)
 
 Le Conseil fédéral suisse,
 vu l’art. 445 du code de procédure pénale (CPP)2,3
 arrête:
+
 Art. 1
 
 Dispositions du code pénal
@@ -79,13 +80,13 @@ Nouvelle teneur selon le ch. II 1 de l’O du 3 déc. 2010, en vigueur depuis le
 4
 RS 311.0
 5
-Actuellement «art. 182».
+Actuellement: art. 182.
 
 1
 
 312.3
 
-Procédure pénale fédérale
+Procédure pénale
 
 8.
 
@@ -118,18 +119,19 @@ suivantes:
 7
 8
 9
+10
 
 2
 
 1.
 
 loi fédérale du 26 mars 1931 sur le séjour et l’établissement des étrangers
-[RS 1 113]9: communication à l’Office fédéral des migrations;
+[RS 1 113]9: communication au Secrétariat d’Etat aux migrations10;
 
 2.
 
-loi sur l’asile du 26 juin 1998 (RS 142.31): communication à l’Office fédéral
-des migrations;
+loi sur l’asile du 26 juin 1998 (RS 142.31): communication au Secrétariat
+d’Etat aux migrations;
 
 3.
 
@@ -141,19 +143,22 @@ l’Institut fédéral de la propriété intellectuelle;
 loi du 9 octobre 1992 sur les topographies (RS 231.2): communication à
 l’Institut fédéral de la propriété intellectuelle;
 
-5.
-
-loi du 28 août 1992 sur la protection des marques (RS 232.11): communication à l’Institut fédéral de la propriété intellectuelle;
-
 Nouvelle teneur selon le ch. II 12 de l’annexe 4 à l’O du 4 déc. 2009 sur le Service de
 renseignement de la Confédération, en vigueur depuis le 1er janv. 2010 (RO 2009 6937).
 RS 171.10
 RS 170.32
-Actuellement «LF du 16 déc. 2005 sur les étrangers (RS 142.20)».
+Actuellement: LF du 16 déc. 2005 sur les étrangers (RS 142.20).
+La désignation de l’unité administrative a été adaptée au 1er janv. 2015 en application de
+l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a
+été tenu compte de cette mod. dans tout le texte.
 
-Ordonnance sur la communication
+Communication des décisions pénales prises par les autorités cantonales. O
 
 312.3
+
+5.
+
+loi du 28 août 1992 sur la protection des marques (RS 232.11): communication à l’Institut fédéral de la propriété intellectuelle;
 
 6.
 
@@ -174,63 +179,101 @@ communication au Secrétariat d’Etat à l’économie;
 9.
 
 loi fédérale du 17 mars 1972 encourageant la gymnastique et les sports
-(RS 415.0): communication à l’Office fédéral du sport;
+[RO 1972 909]11: communication à l’Office fédéral du sport;
 
 10. loi du 20 juin 2003 sur le transfert des biens culturels (RS 444.1): communication à l’Office fédéral de la culture;
 11. loi fédérale du 1er juillet 1966 sur la protection de la nature et du paysage
-(RS 451): communication à l’Office fédéral de l’environnement10;
-12. loi fédérale du 9 mars 1978 sur la protection des animaux [RO 1981 562]11:
-communication à l’Office vétérinaire fédéral;
+(RS 451): communication à l’Office fédéral de l’environnement12;
+12. loi fédérale du 9 mars 1978 sur la protection des animaux [RO 1981 562]13:
+communication à l’Office fédéral de la sécurité alimentaire et des affaires
+vétérinaires14;
 13. loi du 20 juin 1997 sur les armes (RS 514.54): communication à l’Office
 fédéral de la police;
 14. loi fédérale du 21 juin 1932 sur l’alcool (RS 680), en tant qu’ils concernent
 les interdictions de faire le commerce prévues à l’art. 41: communication à
 la Régie fédérale des alcools;
+14a.15 loi fédérale du 20 décembre 1957 sur les chemins de fer (RS 742.101):
+communication à l’Office fédéral des transports;
+14b.16 loi du 23 juin 2006 sur les installations à câbles (RS 743.01), en tant qu’ils
+concernent des installations à câbles soumises au régime de la concession
+pour transport de voyageurs: communication à l’Office fédéral des transports;
 15. loi du 15 décembre 2000 sur les produits thérapeutiques (RS 812.21): communication à l’Institut suisse des produits thérapeutiques;
+
+11
+12
+
+13
+14
+
+15
+16
+
+Actuellement: L du 17 juin 2011 sur l’encouragement du sport (RS 415.0).
+La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
+l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a été tenu compte
+de cette mod. dans tout le texte.
+Actuellement: LF du 16 déc. 2005 (RS 455).
+La désignation de l’unité administrative a été adaptée au 1er janv. 2014 en application de
+l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a
+été tenu compte de cette mod. dans tout le texte.
+Introduit par le ch. I de l’O du 2 sept. 2015, en vigueur depuis le 1er janv. 2016
+(RO 2015 3159).
+Introduit par le ch. I de l’O du 2 sept. 2015, en vigueur depuis le 1er janv. 2016
+(RO 2015 3159).
+
+3
+
+312.3
+
+Procédure pénale
+
 16. loi du 7 octobre 1983 sur la protection de l’environnement (RS 814.01):
 communication à l’Office fédéral de l’environnement;
 17. loi fédérale du 24 janvier 1991 sur la protection des eaux (RS 814.20):
 communication à l’Office fédéral de l’environnement;
 18. loi du 21 mars 2003 sur le génie génétique (RS 814.91): communication à
 l’Office fédéral de l’environnement;
-19. loi du 9 octobre 1992 sur les denrées alimentaires (RS 817.0): communication à l’Office fédéral de la santé publique;
+19. loi du 9 octobre 1992 sur les denrées alimentaires (RS 817.0): communication à l’Office fédéral de la sécurité alimentaire et des affaires vétérinaires;
 20. loi du 18 décembre 1970 sur les épidémies (RS 818.101): communication à
 l’Office fédéral de la santé publique;
 21. loi du 13 mars 1964 sur le travail (RS 822.11): communication au Secrétariat
 d’Etat à l’économie;
 22. loi fédérale du 25 juin 1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité (RS 831.40): communication à l’Office fédéral des assurances sociales;
-10
-
-11
-
-La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
-l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a été tenu compte
-de cette modification dans tout le présent texte.
-Actuellement «LF du 16 déc. 2005 (RS 455)».
-
-3
-
-312.3
-
-Procédure pénale fédérale
-
 23. loi du 4 octobre 1991 sur les forêts (RS 921.0): communication à l’Office
 fédéral de l’environnement;
 24. loi du 20 juin 1986 sur la chasse (RS 922.0): communication à l’Office fédéral de l’environnement;
 25. loi fédérale du 21 juin 1991 sur la pêche (RS 923.0): communication à
 l’Office fédéral de l’environnement;
-25bis.12 loi fédérale du 16 décembre 2005 sur la surveillance de la révision
+25bis.17 loi fédérale du 16 décembre 2005 sur la surveillance de la révision
 (RS 221.302): communication à l’Autorité fédérale de surveillance en
 matière de révision;
 26. loi fédérale du 9 juin 1977 sur la métrologie (RS 941.20): communication à
-l’Office fédéral de métrologie13;
+l’Institut fédéral de métrologie18;
 27. loi du 20 juin 1933 sur le contrôle des métaux précieux (RS 941.31): communication à l’Administration fédérale des douanes;
 28. loi du 25 mars 1977 sur les explosifs (RS 941.41): communication à l’Office
 fédéral de la police;
-28bis.14 loi fédérale du 6 octobre 1995 sur les entraves techniques au commerce
+28bis.19 loi fédérale du 6 octobre 1995 sur les entraves techniques au commerce
 (RS 946.51): communication au Secrétariat d’Etat à l’économie;
 29. loi du 8 novembre 1934 sur les banques (RS 952.0): communication à
-l’Autorité fédérale de surveillance des marchés financiers15;
+l’Autorité fédérale de surveillance des marchés financiers20;
+17
+18
+19
+
+4
+
+Introduit par le ch. II 4 de l’annexe à l’O du 22 août 2007 sur la surveillance de
+la révision, en vigueur depuis le 1er sept. 2007 (RO 2007 3989).
+La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de
+l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
+Introduit par le ch. 1 de l’annexe à l’O du 19 mai 2010 sur la mise sur le marché de
+produits fabriqués selon des prescriptions étrangères, en vigueur depuis le 1er juil. 2010
+(RO 2010 2631).
+
+Communication des décisions pénales prises par les autorités cantonales. O
+
+312.3
+
 30. loi du 24 mars 1995 sur les bourses (RS 954.1): communication à l’Autorité
 fédérale de surveillance des marchés financiers.
 Art. 4
@@ -245,30 +288,19 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2005.
 
-12
-13
-14
+20
 
-15
-
-4
-
-Introduit par le ch. II 4 de l’annexe à l’O du 22 août 2007 sur la surveillance de
-la révision (RO 2007 3989).
-La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
-l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
-Introduit par le ch. 1 de l’annexe à l’O du 19 mai 2010 sur la mise sur le marché de
-produits fabriqués selon des prescriptions étrangères, en vigueur depuis le
-1er juillet 2010 (RO 2010 2631).
 La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
 l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a été tenu compte
-de cette modification dans tout le présent texte.
+de cette mod. dans tout le texte.
+
+5
 
 312.3
 
-Ordonnance sur la communication
+Procédure pénale
 
-Annexe16
+Annexe21
 
 Vue d’ensemble des dispositions du droit fédéral énonçant
 l’obligation de communiquer les décisions
@@ -305,8 +337,7 @@ vertu des art. 18 et 18bis PPF;
 
 7.
 
-Loi fédérale du 19 mars 2004 sur le partage des valeurs patrimoniales
-confisquées, art. 6, al. 1 (RS 312.4);
+Loi fédérale du 19 mars 2004 sur le partage des valeurs patrimoniales confisquées, art. 6, al. 1 (RS 312.4);
 
 8.
 
@@ -320,40 +351,48 @@ protection civile, art. 70, al. 2 (RS 520.1);
 
 10. Loi du 8 octobre 1982 sur l’approvisionnement du pays, art. 50, al. 3
 (RS 531);
-11. Loi fédérale du 20 décembre 1957 sur les chemins de fer, art. 88, al. 4
-(RS 742.101);
+11. …
 12. Loi fédérale du 23 septembre 1953 sur la navigation maritime sous pavillon
 suisse, art. 15, al. 3 (RS 747.30);
-13. Loi du 3 octobre 1951 sur les stupéfiants, art. 28, al. 2 (RS 812.121);
+13. Loi du 3 octobre 1951 sur les stupéfiants, art. 28, al. 222 (RS 812.121);
 14. à 18 …
 19. Loi du 29 avril 1998 sur l’agriculture, art. 166, al. 4 (RS 910.1);
 20. Loi du 20 juin 1986 sur la chasse, art. 22, al. 1 (RS 922.0);
 21. Loi fédérale du 8 juin 1923 sur les loteries et les paris professionnels, art. 52,
 al. 1 (RS 935.51);
-16
+21
 
-Mise à jour selon le ch. II 4 de l’annexe à l’O du 22 août 2007 sur la surveillance de la
-révision (RO 2007 3989) et le ch. 4 de l’annexe à l’O du 19 oct. 2011, en vigueur depuis
-le 1er janv. 2012 (RO 2011 4759).
-
-5
-
-312.3
-
-Procédure pénale fédérale
-
-21bis. loi fédérale du 16 décembre 2005 sur la surveillance de la révision, art. 24
-(RS 221.302);
-22. Loi fédérale du 26 septembre 1958 sur la garantie contre les risques à
-l’exportation, art. 16, al. 5 [RO 1959 409]17;
-23. Loi du 10 octobre 1997 sur le blanchiment d’argent, art. 29, al. 218 (RS
-955.0).
-
-17
-18
+22
 
 6
 
-Actuellement «l’art 36 al. 4 de la LF du 16 déc. 2005 sur l’Assurance suisse contre les
-risques à l’exportation (RS 946.11)».
-Actuellement «l’art 29a al. 1 et 2».
+Mise à jour selon le ch. II 4 de l’annexe à l’O du 22 août 2007 sur la surveillance de la
+révision (RO 2007 3989), le ch. 4 de l’annexe à l’O du 19 oct. 2011 (RO 2011 4759) et le
+ch. I de l’O du 2 sept. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 3159).
+Actuellement: l’art 28 al. 3.
+
+Communication des décisions pénales prises par les autorités cantonales. O
+
+312.3
+
+21bis. Loi fédérale du 16 décembre 2005 sur la surveillance de la révision, art. 24
+(RS 221.302);
+22. Loi fédérale du 26 septembre 1958 sur la garantie contre les risques à
+l’exportation, art. 16, al. 5 [RO 1959 409]23;
+23. Loi du 10 octobre 1997 sur le blanchiment d’argent, art. 29, al. 224
+(RS 955.0).
+
+23
+24
+
+Actuellement: l’art 36 al. 4 de la LF du 16 déc. 2005 sur l’Assurance suisse contre les
+risques à l’exportation (RS 946.10).
+Actuellement: l’art 29a al. 1 et 2.
+
+7
+
+312.3
+
+8
+
+Procédure pénale
