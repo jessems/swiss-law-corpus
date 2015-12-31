@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "841"
 title: "Gesetz über die Wohnbau- und Wohneigentumsförderung"
 lang: "de"
-version: "2005-07-01"
-source: "https://www.lexfind.ch/tolv/123159/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/123162/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22170"
 format: "pdf"
 ---
@@ -44,7 +44,7 @@ gesamten Investitionskosten. Für Bauvorhaben von finanzschwachen
 Gemeinden oder von gemeinnützigen Wohnbauträgern kann die Belehnungsgrenze auf 95 Prozent erhöht werden.
 3 Bei Liegenschaften im Verwaltungsvermögen der Gemeinden
 und bei landwirtschaftlichen Heimwesen wird auf eine Grundpfandverschreibung verzichtet.
-1. 7. 05 - 49
+1. 1. 16 - 91
 
 1
 
@@ -124,7 +124,7 @@ Einhaltung dieser Voraussetzungen überprüft wird.
 5 Er bestimmt für den Fall vorübergehender Zweckentfremdungen,
 wie die staatlichen Leistungen zu verzinsen sind und welcher monatliche Mindestbetrag dabei zu entrichten ist.
 
-1. 7. 05 - 49
+1. 1. 16 - 91
 
 3
 
@@ -132,21 +132,34 @@ wie die staatlichen Leistungen zu verzinsen sind und welcher monatliche Mindestb
 
 Gesetz über die Wohnbau- und Wohneigentumsförderung
 
-Wohnbauförderung der
-Gemeinden
+V. Wohnbauförderung der Gemeinden5
+Verhältnis zum
+kommunalen
+Recht6
 
 § 14. 1 Dieses Gesetz ist auf die Wohnbauförderung der Gemeinden anwendbar, soweit sie hierzu keine eigenen Bestimmungen erlassen haben.
 2 Bestimmungen der Gemeinden über die Ausdehnung der Eigentumsbeschränkungen bedürfen der Genehmigung des Regierungsrates.
 
-Strafbestimmung
+Kommunale
+Wohnraumfonds
 
+§ 14 a.5 1 Die Gemeinden können kommunale Fonds zur Bereitstellung von preisgünstigen Mietwohnungen schaffen. Aus den Fonds
+werden zu diesem Zweck Beiträge oder zinslose bzw. zinsgünstige
+Darlehen ausgerichtet an:
+a. den Erwerb von Baugrundstücken,
+b. den Bau, den Erwerb und die Erneuerung von Mietwohnungen.
+2 Rückzahlungen und Zinsen fliessen in die Fonds.
+3 Die Gemeinden regeln die Voraussetzungen für die Gewährung
+von Beiträgen und Darlehen.
+
+VI. Strafbestimmung5
 § 15. Mit Busse bis zu 50 000 Franken wird bestraft, wer vorsätzlich
 a. durch unwahre oder unvollständige Angaben oder in anderer
 Weise zu Unrecht Leistungen nach diesem Gesetz erwirkt,
 b. falsche Angaben über seine persönlichen und finanziellen Verhältnisse macht,
 c. eine Wohnung ihrem Zweck entfremdet.
 
-V. Schlussbestimmungen
+VII.6 Schlussbestimmungen
 Übergangsbestimmungen
 
 § 16. 1 Hängige Gesuche, die vor dem Inkrafttreten dieses Gesetzes eingereicht wurden, werden nach neuem Recht behandelt.
@@ -155,9 +168,13 @@ a. zugesicherte Darlehen zur Förderung des Wohnungsbaus,
 b. zugesicherte Beiträge und übernommene Bürgschaften zur Förderung des Wohneigentums,
 c. bestehende öffentlichrechtliche Eigentumsbeschränkungen.
 
-Aufhebung bisherigen Rechts
+4
 
-§ 17. Das Gesetz über die Förderung des Wohnungsbaus und des
+Gesetz über die Wohnbau- und Wohneigentumsförderung
+
+841
+
+§ 17. Das Gesetz über die Förderung des Wohnungsbaus und des Aufhebung bisherigen Rechts
 Wohneigentums vom 24. September 1989 wird aufgehoben.
 
 1
@@ -166,6 +183,12 @@ OS 59, 306.
 In Kraft seit 1. Juli 2005 (OS 60, 173).
 3 ABl 2003, 1482.
 4 LS 841.1.
+5 Eingefügt durch G vom 2. März 2015 (OS 70, 405; ABl 2014-02-07). In Kraft
+seit 1. Januar 2016.
+6 Fassung gemäss G vom 2. März 2015 (OS 70, 405; ABl 2014-02-07). In Kraft
+seit 1. Januar 2016.
 2
 
-4
+1. 1. 16 - 91
+
+5
