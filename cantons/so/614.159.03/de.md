@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "614.159.03"
 title: "Steuerverordnung Nr. 3: Erhebung der Quellensteuer"
 lang: "de"
-version: "2014-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/614.159.03/versions/4237/show_as_json"
+version: "2016-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/614.159.03/versions/4432/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15468"
 format: "lexwork"
 ---
@@ -13,11 +13,11 @@ format: "lexwork"
 
 Steuerverordnung Nr. 3: Erhebung der Quellensteuer
 
-Vom 27.09.1994 (Stand 01.01.2014)
+Vom 27.09.1994 (Stand 01.01.2016)
 
 Der Regierungsrat des Kantons Solothurn
 
-gestützt auf §§ 118 Absatz 2, 152, 157, 177-179 und 264 Absatz 2 des Gesetzes über die Staats- und Gemeindesteuern (StG) vom 1. Dezember 1985[^1]
+gestützt auf §§ 115<sup>quinquies</sup> Absatz 2, 115<sup>sexies</sup> Absatz 2, 118 Absatz 2, 152, 157, 177-179 und 264 Absatz 2 des Gesetzes über die Staats- und Gemeindesteuern (StG) vom 1. Dezember 1985[^1]\*
 
 beschliesst:
 
@@ -123,6 +123,26 @@ beschliesst:
 <sup>1</sup> Kapitalleistungen nach den §§ 115<sup>quinquies</sup> und 115<sup>sexies</sup> StG unterliegen ungeachtet der staatsvertraglichen Regelung immer der Quellensteuer.
 
 <sup>2</sup> Die Quellensteuer wird zinslos zurückerstattet, wenn der Empfänger oder die Empfängerin der Kapitalleistung innerhalb von drei Jahren seit deren Fälligkeit einen entsprechenden Antrag stellt und dem Antrag eine Bestätigung der zuständigen Steuerbehörde des anspruchsberechtigten Vertragsstaates beilegt, wonach diese von der Kapitalleistung Kenntnis hat.
+
+<sup>3</sup> Die Steuer beträgt mit Einschluss der direkten Bundessteuer:
+
+0.0% von den ersten 10‘000 Franken
+
+1.5% von den nächsten 10‘000 Franken
+
+5.0% von den nächsten 30‘000 Franken
+
+6.0% von den nächsten 25‘000 Franken
+
+7.0% von den nächsten 25‘000 Franken
+
+8.0% von den nächsten 30‘000 Franken
+
+9.0% von den nächsten 70‘000 Franken
+
+9.5% von den nächsten 400‘000 Franken.
+
+Für Kapitalleistungen ab 600‘000 Franken beträgt die Steuer 8,6%.\*
 
 # 3. Behörden und Verfahren
 
@@ -259,12 +279,15 @@ GS 93, 273
 | 14.05.2013 | 01.01.2014 | § 8 | Sachüberschrift geändert | GS 2013, 16 |
 | 14.05.2013 | 01.01.2014 | § 13 Abs. 2<sup>bis</sup> | geändert | GS 2013, 16 |
 | 14.05.2013 | 01.01.2014 | § 13 Abs. 3 | geändert | GS 2013, 16 |
+| 31.08.2015 | 01.01.2016 | Ingress | geändert | GS 2015, 35 |
+| 31.08.2015 | 01.01.2016 | § 11 Abs. 3 | eingefügt | GS 2015, 35 |
 
 # \* Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 27.09.1994 | 01.01.1995 | Erstfassung | GS 93, 273 |
+| Ingress | 31.08.2015 | 01.01.2016 | geändert | GS 2015, 35 |
 | Titel 1. | 14.05.2013 | 01.01.2014 | geändert | GS 2013, 16 |
 | § 1 | 14.05.2013 | 01.01.2014 | Sachüberschrift geändert | GS 2013, 16 |
 | § 1 Abs. 1 | 14.05.2013 | 01.01.2014 | geändert | GS 2013, 16 |
@@ -297,6 +320,7 @@ GS 93, 273
 | § 7 | 14.05.2013 | 01.01.2014 | Sachüberschrift geändert | GS 2013, 16 |
 | § 7 Abs. 2 | 12.09.2000 | 01.01.2001 | geändert | - |
 | § 8 | 14.05.2013 | 01.01.2014 | Sachüberschrift geändert | GS 2013, 16 |
+| § 11 Abs. 3 | 31.08.2015 | 01.01.2016 | eingefügt | GS 2015, 35 |
 | § 12 | 12.09.2000 | 01.01.2001 | totalrevidiert | - |
 | § 13 Abs. 1 | 12.09.2000 | 01.01.2001 | geändert | - |
 | § 13 Abs. 2<sup>bis</sup> | 22.10.2002 | 01.01.2003 | eingefügt | - |
