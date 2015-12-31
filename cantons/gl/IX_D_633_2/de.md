@@ -3,17 +3,17 @@ jurisdiction: "GL"
 number: "IX D/633/2"
 title: "Verordnung zum kantonalen Tierschutz- und Tierseuchengesetz"
 lang: "de"
-version: "2014-02-11"
-source: "https://www.lexfind.ch/tolv/34564/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/34566/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6981"
 format: "pdf"
 ---
 
 IX D/633/2
 Verordnung zum kantonalen Tierschutz- und
-Tierseuchengesetz
-(Veterinärverordnung)
-Vom 17. September 2013 (Stand 11. Februar 2014)
+Tierseuchengesetz *
+(Veterinärverordnung, VetV)
+Vom 17. September 2013 (Stand 1. Januar 2016)
 
 Der Regierungsrat,
 gestützt auf die Artikel 5, 8, 13, 17, 19–23, 26–28, 33, 38 und 39 des Einführungsgesetzes zum Tierschutzgesetz und zum Tierseuchengesetz 1) und
@@ -430,16 +430,13 @@ eine Prüfung gemäss Artikel 24 bestanden haben oder über eine Halterbewilligu
 Die entsprechenden Nachweise sind stets mitzuführen und auf Verlangen
 den zur Kontrolle befugten Personen vorzuweisen.
 Art. 26
+1
+2
 
 Melde- und Registrierstelle; Vereinbarung
 
-1
-
-Als Melde- und Registrierstelle für Hunde wird die Animal Identity Service
-AG (ANIS), Bern, bezeichnet.
-2
-Das Departement schliesst mit der ANIS die entsprechende Vereinbarung
-ab.
+Das Departement bezeichnet eine Melde- und Registrierstelle für Hunde. *
+Es schliesst mit ihr eine entsprechende Vereinbarung ab. *
 
 7
 
@@ -450,10 +447,10 @@ Stammdaten; Datenerfassung und Datenzugriff der Gemeinden
 
 1
 
-Als Stammdaten registriert werden die in Artikel 16 Absatz 3 der eidgenössischen Tierseuchenverordnung aufgeführten Daten.
+Als Stammdaten registriert werden die in Artikel 16 Absatz 4 der eidgenössischen Tierseuchenverordnung aufgeführten Daten. *
 2
-Das Departement kann in der Vereinbarung mit ANIS vorsehen, dass
-zusätzlich zu den Daten gemäss Absatz 1 folgende Angaben registriert werden:
+Das Departement kann in der Vereinbarung mit der Melde- und Registrier stelle vorsehen, dass zusätzlich zu den Daten gemäss Absatz 1 folgende
+Angaben registriert werden: *
 a.
 die Erlangung der bundesrechtlich vorgeschriebenen Sachkundenachweise;
 b.
@@ -478,8 +475,7 @@ Zugriffsberechtigung weiterer Stellen
 
 1
 
-Der Glarner Kantonale Tierschutzverein sowie alle Inhaber oder Inhaberinnen von Bewilligungen zur selbstständigen Berufsausübung als Tierärztin
-oder als Tierarzt im Kanton sind ermächtigt, Einzelabfragen in der ANIS vorzunehmen.
+Der Glarner Kantonale Tierschutzverein und alle zur selbstständigen Berufsausübung im Kanton Glarus berechtigten Tierärzte und Tierärztinnen dürfen Einzelabfragen in der Datenbank vornehmen. *
 2
 Umfassende Nutzungsrechte an den Dienstleistungen der Datenbank haben der kantonstierärztliche Dienst, das Departement und die Gemeinden.
 Art. 30
@@ -488,7 +484,8 @@ Meldepflichten des Kantonstierarztes oder der Kantonstierärztin
 
 1
 
-Der Kantonstierarzt meldet der ANIS beziehungsweise der vom Departement bestimmten Stelle rechtskräftig verfügte Massnahmen zu verhaltensauffälligen Hunden.
+Der Kantonstierarzt meldet der Melde- und Registrierstelle rechtskräftig
+verfügte Massnahmen zu verhaltensauffälligen Hunden. *
 Art. 31
 1
 
@@ -508,16 +505,16 @@ für sechs bis elf Hunde
 b.
 ab zwölf Hunden
 500 Franken.
+4
+Die Einwohnerämter besorgen den Einzug.
+
 8
 
 IX D/633/2
-4
-
-Die Einwohnerämter besorgen den Einzug.
-Die Gemeinden entscheiden nach Massgabe von Artikel 33 Absatz 2 des
-Gesetzes über die Erhebung des Gemeindezuschlages.
 5
 
+Die Gemeinden entscheiden nach Massgabe von Artikel 33 Absatz 2 des
+Gesetzes über die Erhebung des Gemeindezuschlages.
 Art. 32
 
 Übertragung von Hundetaxe und Zuschlag; Rückerstattung
@@ -825,6 +822,76 @@ geändert
 
 SBE 2014 11
 
+15.12.2015
+
+01.01.2016
+
+Erlasstitel
+
+geändert
+
+SBE 2015 56
+
+15.12.2015
+
+01.01.2016
+
+Art. 26 Abs. 1
+
+geändert
+
+SBE 2015 56
+
+15.12.2015
+
+01.01.2016
+
+Art. 26 Abs. 2
+
+geändert
+
+SBE 2015 56
+
+15.12.2015
+
+01.01.2016
+
+Art. 27 Abs. 1
+
+geändert
+
+SBE 2015 56
+
+15.12.2015
+
+01.01.2016
+
+Art. 27 Abs. 2
+
+geändert
+
+SBE 2015 56
+
+15.12.2015
+
+01.01.2016
+
+Art. 29 Abs. 1
+
+geändert
+
+SBE 2015 56
+
+15.12.2015
+
+01.01.2016
+
+Art. 30 Abs. 1
+
+geändert
+
+SBE 2015 56
+
 13
 
 IX D/633/2
@@ -839,6 +906,16 @@ Inkrafttreten
 Änderung
 
 SBE Fundstelle
+
+Erlasstitel
+
+15.12.2015
+
+01.01.2016
+
+geändert
+
+SBE 2015 56
 
 Art. 13 Abs. 1, a.
 
@@ -919,5 +996,65 @@ Art. 25a
 eingefügt
 
 SBE 2014 04
+
+Art. 26 Abs. 1
+
+15.12.2015
+
+01.01.2016
+
+geändert
+
+SBE 2015 56
+
+Art. 26 Abs. 2
+
+15.12.2015
+
+01.01.2016
+
+geändert
+
+SBE 2015 56
+
+Art. 27 Abs. 1
+
+15.12.2015
+
+01.01.2016
+
+geändert
+
+SBE 2015 56
+
+Art. 27 Abs. 2
+
+15.12.2015
+
+01.01.2016
+
+geändert
+
+SBE 2015 56
+
+Art. 29 Abs. 1
+
+15.12.2015
+
+01.01.2016
+
+geändert
+
+SBE 2015 56
+
+Art. 30 Abs. 1
+
+15.12.2015
+
+01.01.2016
+
+geändert
+
+SBE 2015 56
 
 14
