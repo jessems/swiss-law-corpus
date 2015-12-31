@@ -4,8 +4,8 @@ sr: "0.672.916.33"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/17"
 title: "Abkommen vom 13. April 2012 zwischen der Schweizerischen Eidgenossenschaft und der Republik Österreich über die Zusammenarbeit in den Bereichen Steuern und Finanzmarkt (mit Anhang, Schlussakte und Niederschrift)"
 lang: "de"
-version: "2013-02-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/17/20130205/de/pdf-a/fedlex-data-admin-ch-eli-cc-2013-17-20130205-de-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/17/20160101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2013-17-20160101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Abgeschlossen am 13. April 2012
 Von der Bundesversammlung genehmigt am 15. Juni 20121
 In Kraft getreten durch Notenaustausch am 1. Januar 2013
 
-(Stand am 1. Januar 2013)
+(Stand am 1. Januar 2016)
 
 Die Schweizerische Eidgenossenschaft
 und
@@ -44,6 +44,7 @@ Inhalt und Zweck
 1. Mit diesem Abkommen soll durch bilaterale Zusammenarbeit der Vertragsstaaten
 die effektive Besteuerung der betroffenen Personen in der Republik Österreich
 sichergestellt werden. Die Vertragsstaaten sind sich einig, dass die in diesem Abkommen vereinbarte bilaterale Zusammenarbeit in ihrer Wirkung dem automatischen Informationsaustausch im Bereich der Kapitaleinkünfte dauerhaft gleichkommt.
+2. Zu diesem Zweck vereinbaren die Vertragsstaaten eine bilaterale Zusammenarbeit, die im Kern folgende Elemente enthält:
 
 AS 2013 97; BBl 2012 5307
 1
@@ -55,7 +56,6 @@ AS 2013 95
 
 Doppelbesteuerung
 
-2. Zu diesem Zweck vereinbaren die Vertragsstaaten eine bilaterale Zusammenarbeit, die im Kern folgende Elemente enthält:
 a)
 
 Vermögenswerte bei einer schweizerischen Zahlstelle von in der Republik
@@ -174,8 +174,7 @@ einer anderen natürlichen Person über ein Konto oder Depot bei einer
 schweizerischen Zahlstelle.
 
 Eine Sitzgesellschaft gilt ausnahmsweise als nutzungsberechtigte Person,
-wenn der Nachweis erbracht ist, dass sie nach dem Recht des Ortes ihrer Errichtung oder der tatsächlichen Verwaltung selbst effektiv besteuert wird
-oder nach dem österreichischen Recht als intransparent bezüglich ihres Einkommens gilt.
+wenn der Nachweis erbracht ist, dass sie nach dem Recht des Ortes ihrer Errichtung oder der tatsächlichen Verwaltung selbst effektiv besteuert wird oder nach dem österreichischen Recht als intransparent bezüglich ihres Einkommens gilt.
 Eine in der Republik Österreich ansässige natürliche Person gilt nicht als betroffene Person hinsichtlich Vermögenswerten von Personenverbindungen,
 Vermögenseinheiten, Trusts oder Stiftungen, wenn keine feststehende wirtschaftliche Berechtigung an solchen Vermögenswerten besteht.
 Die nutzungsberechtigte Person eines Lebensversicherungsmantels gilt nicht
@@ -196,11 +195,11 @@ Feststellung der Identität der betroffenen Person. Kann die schweizerische
 Zahlstelle die betroffene Person nicht feststellen, so behandelt sie die fragliche natürliche Person als die betroffene Person.
 In den Fällen der Gesamtrechtsnachfolge tritt der Rechtsnachfolger an die
 Stelle der betroffenen Person.
-Ist zumindest eine betroffene Person an einer Kollektivbeziehung oder einem Gemeinschaftskonto beteiligt, so sind die Vermögenswerte der betroffenen Person zuzurechnen. Dies gilt nicht, wenn die schweizerische Zahlstelle sämtliche beteiligten Personen bestimmen kann. In diesem Fall ist eine
-Aufteilung der Vermögenswerte gemäss der Anzahl der Vertragspartner
+Ist zumindest eine betroffene Person an einer Kollektivbeziehung oder einem Gemeinschaftskonto beteiligt, so sind die Vermögenswerte der betroffenen Person zuzurechnen. Dies gilt nicht, wenn die schweizerische
+Zahlstelle sämtliche beteiligten Personen bestimmen kann. In diesem Fall ist
+eine Aufteilung der Vermögenswerte gemäss der Anzahl der Vertragspartner
 vorzunehmen («nach Köpfen») und die Abrechnung entsprechend auszugestalten, es sei denn, die schweizerische Zahlstelle ist über eine abweichende Berechtigungsquote informiert und dokumentiert sie entsprechend.
 Ist zumindest eine betroffene Person an einer Personengesellschaft beteiligt,
-
 4
 
 Zusammenarbeit in den Bereichen Steuern und Finanzmarkt.
@@ -375,8 +374,7 @@ Identität (Name und Geburtsdatum) und Wohnsitz der betroffenen Person;
 
 b)
 
-soweit bekannt, die österreichische Finanzamts- und Steuernummer und/
-oder die österreichische Sozialversicherungsnummer;
+soweit bekannt, die österreichische Finanzamts- und Steuernummer und/ oder die österreichische Sozialversicherungsnummer;
 
 c)
 
@@ -497,8 +495,7 @@ Identität (Name und Geburtsdatum) und Wohnsitz der betroffenen Person;
 
 b)
 
-soweit bekannt, die österreichische Finanzamts- und Steuernummer und/
-oder die österreichische Sozialversicherungsnummer;
+soweit bekannt, die österreichische Finanzamts- und Steuernummer und/ oder die österreichische Sozialversicherungsnummer;
 
 c)
 
@@ -564,8 +561,8 @@ Fehlende flüssige Mittel für die Erhebung der Einmalzahlung
 Zahlstelle nach Artikel 4 der schweizerischen Zahlstelle schriftlich bekannt, dass sie
 die Erhebung der Einmalzahlung nach Artikel 7 wünscht, verfügt sie jedoch zum
 Stichtag 3 nicht über einen ausreichenden Geldbetrag auf dem betreffenden Konto
-bei der schweizerischen Zahlstelle, so muss die schweizerische Zahlstelle der betroffenen Person schriftlich eine Fristverlängerung von längstens acht Wochen für die
-Sicherstellung eines ausreichenden Geldbetrages auf dem Konto einräumen.
+bei der schweizerischen Zahlstelle, so muss die schweizerische Zahlstelle der betroffenen Person schriftlich eine Fristverlängerung von längstens acht Wochen für
+die Sicherstellung eines ausreichenden Geldbetrages auf dem Konto einräumen.
 Zugleich muss sie die betroffene Person auf mögliche Konsequenzen nach Absatz 3
 hinweisen. Dasselbe gilt, wenn die Einmalzahlung auf Grund von Artikel 5 Absatz 3
 erhoben wird.
@@ -608,8 +605,7 @@ Verzugszinsen. Die zuständige schweizerische Behörde leitet nachgeleistete Ein
 2. In Fällen von Absatz 1 tritt für die betroffene Person die Wirkung nach Artikel 7
 Absatz 6 auch ein, wenn die betroffene Person den Berechnungs- oder Abwicklungsfehler ohne grobes Verschulden nicht erkannt hat. Wird der Berechnungsoder Abwicklungsfehler nach Absatz 1 korrigiert, tritt die Wirkung nach Artikel 7
 Absatz 6 in jedem Fall ein.
-3. Ist die Einmalzahlung ohne rechtlichen Grund bezahlt worden, so hat die betroffene Person gegenüber der zuständigen österreichischen Behörde einen Anspruch
-auf Erstattung der Einmalzahlung.
+3. Ist die Einmalzahlung ohne rechtlichen Grund bezahlt worden, so hat die betroffene Person gegenüber der zuständigen österreichischen Behörde einen Anspruch auf Erstattung der Einmalzahlung.
 Art. 14
 
 Wirkung der Bescheinigung
@@ -622,19 +618,18 @@ nach Artikel 7 Absatz 3 oder Artikel 9 Absatz 4 als erbracht. Bestehen Zweifel a
 der Echtheit einer Bescheinigung, so kann die nach österreichischem Recht zuständige österreichische Behörde unter Einschaltung der zuständigen österreichischen
 Behörde die zuständige schweizerische Behörde um Prüfung der Bescheinigung
 ersuchen.
+Art. 15
 
+Zielstaaten abgezogener Vermögenswerte
+
+Die zuständige schweizerische Behörde teilt der zuständigen österreichischen Behörde innerhalb von zwölf Monaten nach dem Stichtag 3 die gemessen am Volumen
 12
 
 Zusammenarbeit in den Bereichen Steuern und Finanzmarkt.
 Abk. mit Österreich
 
-Art. 15
-
 0.672.916.33
 
-Zielstaaten abgezogener Vermögenswerte
-
-Die zuständige schweizerische Behörde teilt der zuständigen österreichischen Behörde innerhalb von zwölf Monaten nach dem Stichtag 3 die gemessen am Volumen
 der Vermögenswerte zehn wichtigsten Staaten oder Territorien in der Reihenfolge
 ihrer Wichtigkeit mit, wohin diejenigen betroffenen Personen, die ihr Konto oder
 Depot zwischen der Unterzeichnung und dem Inkrafttreten dieses Abkommens
@@ -678,23 +673,31 @@ Zinserträgen;
 b)
 
 Dividendenerträgen;
-13
-
-0.672.916.33
-
-Doppelbesteuerung
 
 c)
 
 sonstigen Einkünften als den unter den Buchstaben a und b genannten Erträgen;
 
+13
+
+0.672.916.33
 d)
+
+Doppelbesteuerung
 
 Veräusserungsgewinne.
 
 Der Steuer unterliegen auch Entgelte oder Vorteile, die anstelle der in den Buchstaben a–d genannten Erträge gewährt werden.
 2. Schuldner der Steuer nach Absatz 1 ist die betroffene Person. Der Steuersatz
-beträgt 25 Prozent.
+beträgt:
+a)
+
+für Erträge nach Absatz 1 Buchstabe a aus Geldanlagen und nicht verbrieften sonstigen Forderungen bei schweizerischen Zahlstellen: 25 Prozent;
+
+b)
+
+für alle übrigen Erträge nach Absatz 1: 27,5 Prozent.6
+
 3. Für die Erträge nach Absatz 1, soweit sie der Steuer unterlegen haben, gilt die
 österreichische Einkommensteuer als abgegolten, sofern das österreichische Einkommensteuergesetz für diese Erträge eine abgeltende Wirkung vorsieht.
 Art. 18
@@ -723,18 +726,23 @@ Quellensteuer, so rechnet die schweizerische Zahlstelle diese Quellensteuer an d
 Steuer nach Artikel 17 Absätze 1 und 2 an. Diese Anrechnung darf jedoch den
 Betrag der Steuer nach Artikel 17 Absätze 1 und 2 nicht übersteigen.
 3. Unterliegen Erträge nach Artikel 17 Absatz 1 einer Quellensteuer in einem Drittstaat, so rechnet die schweizerische Zahlstelle diese Quellensteuer an die Steuer
-nach Artikel 17 Absätze 1 und 2 an, soweit das Doppelbesteuerungsabkommen
-zwischen der Republik Österreich und dem Drittstaat die Rückerstattung dieser
-Quellensteuer ausschliesst (Residualsatz). Diese Anrechnung darf jedoch den Betrag
-der Steuer nach Artikel 17 Absätze 1 und 2 nicht übersteigen.
+6
+
 14
+
+Fassung gemäss der durch den BR genehmigten Änd. vom 12. Aug. 2015, in Kraft seit
+1. Jan. 2016 (AS 2015 4291).
 
 Zusammenarbeit in den Bereichen Steuern und Finanzmarkt.
 Abk. mit Österreich
 
-Art. 20
-
 0.672.916.33
+
+nach Artikel 17 Absätze 1 und 2 an, soweit das Doppelbesteuerungsabkommen
+zwischen der Republik Österreich und dem Drittstaat die Rückerstattung dieser
+Quellensteuer ausschliesst (Residualsatz). Diese Anrechnung darf jedoch den Betrag
+der Steuer nach Artikel 17 Absätze 1 und 2 nicht übersteigen.
+Art. 20
 
 Freiwillige Meldung
 
@@ -795,17 +803,16 @@ b)
 
 bei Dividendenerträgen nach Artikel 17 Absatz 1 Buchstabe b:
 (i) im Falle einer Dividende nach Artikel 24 Buchstabe a: auf dem Bruttobetrag der gezahlten oder gutgeschriebenen Dividenden oder dem Verkehrswert der Sachdividende im Zeitpunkt des Zuflusses,
-(ii) im Falle einer Dividende nach Artikel 24 Buchstabe b: auf dem Betrag
-der dort bezeichneten Dividenden,
-(iii) im Falle einer Dividende nach Artikel 24 Buchstabe c: auf dem Betrag
-der dort bezeichneten Einkünfte;
-
 15
 
 0.672.916.33
 
 Doppelbesteuerung
 
+(ii) im Falle einer Dividende nach Artikel 24 Buchstabe b: auf dem Betrag
+der dort bezeichneten Dividenden,
+(iii) im Falle einer Dividende nach Artikel 24 Buchstabe c: auf dem Betrag
+der dort bezeichneten Einkünfte;
 c)
 
 bei sonstigen Einkünften nach Artikel 17 Absatz 1 Buchstabe c:
@@ -837,10 +844,9 @@ Art. 23
 Definition der Zinserträge
 
 1. Für die Zwecke dieses Abkommens gelten als «Zinserträge»:
+a)
 
 16
-
-a)
 
 (i)
 
@@ -851,18 +857,19 @@ Person auf Treuhandkonten gezahlt werden, unabhängig davon, ob sie
 hypothekarisch gesichert sind oder nicht und ob sie ein Recht auf Beteiligung am Gewinn des Schuldners beinhalten oder nicht (Zinsen aus
 Genussrechten). Dies schliesst insbesondere Erträge aus Staatspapieren,
 Anleihen und Schuldverschreibungen einschliesslich der mit diesen Papieren, Anleihen oder Schuldverschreibungen verbundenen Prämien
-und Gewinne ein, nicht aber Zinsen von Darlehen zwischen natürlichen Personen, die nicht im Rahmen ihrer Geschäftstätigkeit handeln.
-Zuschläge für verspätete Zahlungen gelten nicht als Zinserträge,
-(ii) vereinnahmte Optionsprämien (Stillhalterprämien);
-
-b)
-
-bei Verkauf, Rückzahlung oder Einlösung von Forderungen nach Buchstabe a (i) aufgelaufene oder kapitalisierte Zinsen;
+und Gewinne ein, nicht aber Zinsen von Darlehen zwischen natürli-
 
 Zusammenarbeit in den Bereichen Steuern und Finanzmarkt.
 Abk. mit Österreich
 
 0.672.916.33
+
+chen Personen, die nicht im Rahmen ihrer Geschäftstätigkeit handeln.
+Zuschläge für verspätete Zahlungen gelten nicht als Zinserträge,
+(ii) vereinnahmte Optionsprämien (Stillhalterprämien);
+b)
+
+bei Verkauf, Rückzahlung oder Einlösung von Forderungen nach Buchstabe a (i) aufgelaufene oder kapitalisierte Zinsen;
 
 c)
 
@@ -902,27 +909,24 @@ auf ein Konto eingezahlte oder einem Konto gutgeschriebene Dividenden,
 die Einkünfte aus Aktien, Genussaktien oder Genussscheinen (Substanzgenussscheine), Kuxen, Gründeranteilen oder anderen Rechten – ausgenommen Forderungen – mit Gewinnbeteiligung darstellen sowie aus sonstigen Gesellschaftsanteilen stammende Einkünfte, die nach dem Recht des
 Staates, in dem die ausschüttende Gesellschaft ansässig ist, den Einkünften
 aus Aktien steuerlich gleichgestellt sind;
-
-b)
-
-direkte oder über eine Einrichtung nach Artikel 4 Absatz 2 der Richtlinie
-laufende Dividendenerträge, die ausgeschüttet oder thesauriert werden von:
-(i) in einem Mitgliedstaat der Europäischen Union niedergelassenen Organismen für gemeinsame Anlagen,
-
 17
 
 0.672.916.33
 
 Doppelbesteuerung
 
+b)
+
+direkte oder über eine Einrichtung nach Artikel 4 Absatz 2 der Richtlinie
+laufende Dividendenerträge, die ausgeschüttet oder thesauriert werden von:
+(i) in einem Mitgliedstaat der Europäischen Union niedergelassenen Organismen für gemeinsame Anlagen,
 (ii) in einem Mitgliedstaat der Europäischen Union niedergelassenen Einrichtungen, die von der Wahlmöglichkeit nach Artikel 4 Absatz 3 der
 Richtlinie Gebrauch gemacht haben und die schweizerische Zahlstelle
 hiervon unterrichten,
 (iii) ausserhalb des Gebiets der Europäischen Union und der Schweiz errichteten Organismen für gemeinsame Anlagen,
 (iv) schweizerischen Anlagefonds;
-c)
 
-Art. 25
+c)
 
 diesbezügliche Erträge, die bei Verkauf, Rückzahlung oder Einlösung von
 Anteilen an den nachstehend aufgeführten Einrichtungen realisiert werden:
@@ -932,6 +936,9 @@ Richtlinie Gebrauch gemacht haben und die schweizerische Zahlstelle
 hiervon unterrichten,
 (iii) ausserhalb des Gebiets der Europäischen Union und der Schweiz errichteten Organismen für gemeinsame Anlagen,
 (iv) schweizerischen Anlagefonds.
+
+Art. 25
+
 Definition der sonstigen Einkünfte
 
 Für die Zwecke dieses Abkommens gelten als «sonstige Einkünfte»:
@@ -959,14 +966,16 @@ c)
 
 diesbezügliche Erträge, die bei Verkauf, Rückzahlung oder Einlösung von
 Anteilen an den nachstehend aufgeführten Einrichtungen realisiert werden:
-(i) in einem Mitgliedstaat der Europäischen Union niedergelassenen Organismen für gemeinsame Anlagen,
-(ii) in einem Mitgliedstaat der Europäischen Union niedergelassenen Einrichtungen, die von der Wahlmöglichkeit nach Artikel 4 Absatz 3 der
 
 Zusammenarbeit in den Bereichen Steuern und Finanzmarkt.
 Abk. mit Österreich
 
 0.672.916.33
 
+(i)
+
+in einem Mitgliedstaat der Europäischen Union niedergelassenen Organismen für gemeinsame Anlagen,
+(ii) in einem Mitgliedstaat der Europäischen Union niedergelassenen Einrichtungen, die von der Wahlmöglichkeit nach Artikel 4 Absatz 3 der
 Richtlinie Gebrauch gemacht haben und die schweizerische Zahlstelle
 hiervon unterrichten,
 (iii) ausserhalb des Gebiets der Europäischen Union und der Schweiz errichteten Organismen für gemeinsame Anlagen,
@@ -1001,15 +1010,15 @@ Anteilen an den nachstehend aufgeführten Einrichtungen realisiert werden:
 (ii) in einem Mitgliedstaat der Europäischen Union niedergelassenen Einrichtungen, die von der Wahlmöglichkeit nach Artikel 4 Absatz 3 der
 Richtlinie Gebrauch gemacht haben und die schweizerische Zahlstelle
 hiervon unterrichten,
-(iii) ausserhalb des Gebiets der Europäischen Union und der Schweiz errichteten Organismen für gemeinsame Anlagen,
-(iv) schweizerischen Anlagefonds.
-
 19
 
 0.672.916.33
-Art. 27
 
 Doppelbesteuerung
+
+(iii) ausserhalb des Gebiets der Europäischen Union und der Schweiz errichteten Organismen für gemeinsame Anlagen,
+(iv) schweizerischen Anlagefonds.
+Art. 27
 
 Administrative Bestimmungen
 
@@ -1046,10 +1055,6 @@ Bestimmung der Bemessungsgrundlage relevanten Daten im Zusammenhang mit
 diesen Vermögenswerten mitzuteilen. Dies gilt entsprechend bei der Übertragung
 von Vermögenswerten von oder auf ein Konto oder Depot einer österreichischen
 Zahlstelle.
-2. Überträgt die betroffene Person Vermögenswerte von einer schweizerischen
-Zahlstelle auf ein Konto oder Depot bei einer ausländischen Zahlstelle oder teilt sie
-der schweizerischen Zahlstelle mit, dass sie nicht mehr in der Republik Österreich
-
 20
 
 Zusammenarbeit in den Bereichen Steuern und Finanzmarkt.
@@ -1057,6 +1062,9 @@ Abk. mit Österreich
 
 0.672.916.33
 
+2. Überträgt die betroffene Person Vermögenswerte von einer schweizerischen
+Zahlstelle auf ein Konto oder Depot bei einer ausländischen Zahlstelle oder teilt sie
+der schweizerischen Zahlstelle mit, dass sie nicht mehr in der Republik Österreich
 ansässig ist, so weist sie die schweizerische Zahlstelle auf die Deklarationspflicht im
 österreichischen Recht hin.
 Art. 30
@@ -1095,15 +1103,15 @@ Die Schweiz kann zum Zweck der Sicherung der Besteuerung von Kapitalerträgen,
 die in der Schweiz ansässige Personen bei Zahlstellen in der Republik Österreich
 erzielen, von der Republik Österreich im Rahmen der grundsätzlichen Gegenseitigkeit dieses Abkommens die Einführung entsprechender Massnahmen verlangen.
 Diese sind so auszugestalten, wie sie die Republik Österreich gegenüber anderen
-Staaten anwendet. Die Modalitäten werden in einer Vereinbarung zwischen den
-Vertragsstaaten festgelegt.
-
 21
 
 0.672.916.33
-Art. 32
 
 Doppelbesteuerung
+
+Staaten anwendet. Die Modalitäten werden in einer Vereinbarung zwischen den
+Vertragsstaaten festgelegt.
+Art. 32
 
 Verwendung von Informationen
 
@@ -1142,21 +1150,21 @@ durchgeführt.
 4. Die zuständige schweizerische Behörde informiert die zuständige österreichische
 Behörde jeweils in einem zusammenfassenden Bericht über die Resultate und wichtigsten Erkenntnisse der im Vorjahr gestützt auf diesen Artikel durchgeführten
 Kontrollen. Dieser Bericht kann veröffentlicht werden.
-Art. 35
-
-Konsultation
-
-1. Bestehen zwischen den zuständigen Behörden hinsichtlich der Auslegung oder
-Anwendung dieses Abkommens im Einzelfall Schwierigkeiten, so konsultieren sich
-die zuständigen Behörden und bemühen sich um Verständigung auf eine Lösung.
 
 22
 
 Zusammenarbeit in den Bereichen Steuern und Finanzmarkt.
 Abk. mit Österreich
 
+Art. 35
+
 0.672.916.33
 
+Konsultation
+
+1. Bestehen zwischen den zuständigen Behörden hinsichtlich der Auslegung oder
+Anwendung dieses Abkommens im Einzelfall Schwierigkeiten, so konsultieren sich
+die zuständigen Behörden und bemühen sich um Verständigung auf eine Lösung.
 Können sie sich nicht auf eine Lösung einigen, so legen sie die Angelegenheit dem
 gemeinsamen Ausschuss vor.
 2. Die zuständige österreichische Behörde informiert die zuständige schweizerische
@@ -1202,17 +1210,18 @@ Inkrafttreten
 
 1. Jeder Vertragsstaat notifiziert dem anderen Vertragsstaat auf diplomatischem
 Weg, dass die innerstaatlichen gesetzlichen Erfordernisse für das Inkrafttreten dieses
-Abkommens erfüllt sind. Das Abkommen tritt am 1. Januar des dem Eingang der
-späteren dieser Notifikationen folgenden Kalenderjahres in Kraft.
-2. Bezüglich des Teils 3 dieses Abkommens werden Zahlungen erfasst, die ab dem
-Inkrafttreten dieses Abkommens geleistet werden.
 
 23
 
 0.672.916.33
-Art. 40
 
 Doppelbesteuerung
+
+Abkommens erfüllt sind. Das Abkommen tritt am 1. Januar des dem Eingang der
+späteren dieser Notifikationen folgenden Kalenderjahres in Kraft.
+2. Bezüglich des Teils 3 dieses Abkommens werden Zahlungen erfasst, die ab dem
+Inkrafttreten dieses Abkommens geleistet werden.
+Art. 40
 
 Kündigung und Aufhebung
 
@@ -1288,7 +1297,6 @@ Kr  
 
 
 
-
 sl
 
 K8
@@ -1348,7 +1356,6 @@ dann gilt sl' = 0.38
 Es gilt SB' = sl'·Kr .
 Artikel 7 Absatz 5 legt fest, dass die Einmalzahlung in Euro berechnet wird. Alle
 Beträge in diesem Anhang sind somit in Euro.
-
 25
 
 0.672.916.33
@@ -1480,6 +1487,7 @@ Massnahmen der Republik Österreich
 Die Vertragsstaaten erklären, dass im Zeitpunkt der Unterzeichnung des Abkommens zwischen der Schweizerischen Eidgenossenschaft und der Republik Österreich
 über die Zusammenarbeit in den Bereichen Steuern und Finanzmarkt unter reziproken Massnahmen der Republik Österreich solche Massnahmen zu verstehen sind,
 wie sie die Republik Österreich in Anwendung der Richtlinie 2003/48/EG des Rates
+
 28
 
 Zusammenarbeit in den Bereichen Steuern und Finanzmarkt.
@@ -1598,16 +1606,13 @@ Banken erforderlich ist.
 Das Verfahren zur Erhaltung einer Konzession der FMA (Bewilligung/
 Lizenz) für schweizerische Banken in Österreich wird dahingehend vereinfacht und zeitlich beschränkt, dass:
 a) schweizerische Banken für die Erbringung ihrer Dienstleistungen in Österreich eine Konzession erhalten können, welche ihr gesamtes Dienstleistungsangebot umfasst («Universalbanken-Lizenz»);
-
-31
+b) die Frist für die Entscheidung der FMA über das Erteilen einer Konzession drei Monate ab Antragsstellung und Eingang der vollständigen Un31
 
 0.672.916.33
-b)
 
 Doppelbesteuerung
 
-die Frist für die Entscheidung der FMA über das Erteilen einer Konzession drei Monate ab Antragsstellung und Eingang der vollständigen Unterlagen nicht überschreitet und bei längerer Dauer die FMA dies gesondert begründen muss.
-
+terlagen nicht überschreitet und bei längerer Dauer die FMA dies gesondert begründen muss.
 4.
 
 Es wird anerkannt, dass die Rechtsgrundlagen der österreichischen und
