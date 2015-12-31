@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "671.111"
 title: "Reglement über den Fonds zur Förderung der Kultur"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/83487/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/83492/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16906"
 format: "pdf"
 ---
@@ -17,16 +17,16 @@ Verordnung über den Fonds zur Förderung der Kultur
 (Vom 25. Juni 1996)
 
 Der Regierungsrat des Kantons Schwyz,
-gestützt auf § 27 Abs. 3 des Gesetzes über den kantonalen Finanzhaushalt vom
-22. Oktober 1986, 2
+gestützt auf § 44 Abs. 3 des Gesetzes über den kantonalen Finanzhaushalt vom
+20. November 2013 (FHG) 2, 3
 
 beschliesst:
-§13
+§14
 
 1. Zweck
 
 Es besteht ein „Fonds zur Förderung der Kultur“ (Kulturfonds) als Spezialfonds
-im Sinne von § 27 des Gesetzes über den kantonalen Finanzhaushalt. 4
+im Sinne von § 44 des Gesetzes über den kantonalen Finanzhaushalt.
 2
 Die Mittel des Fonds sind zur Förderung des künstlerischen Schaffens und der
 kulturellen Bestrebungen zu verwenden.
@@ -65,13 +65,13 @@ c) Musik,
 d) Bildende Kunst,
 e) Angewandte Kunst,
 f) Foto, Film und Video,
-g) Kunsthandwerk,
-h) Brauchtum, Volks- und Landeskunde.
-SRSZ 1.1.2015
+SRSZ 1.2.2016
 
 1
 
 671.111
+g) Kunsthandwerk,
+h) Brauchtum, Volks- und Landeskunde.
 §5
 
 4. Beiträge
@@ -134,15 +134,18 @@ a) Zusammensetzung
 
 Die Kulturkommission besteht aus sieben Mitgliedern.
 Der Vorsteher des Bildungsdepartementes ist Präsident der Kulturkommission.
-3
-Die Geschäftsstelle und der Vertreter des Amtes für Kultur haben beratende
-Stimme.
+
 1
 2
 
 2
 
 671.111
+Die Geschäftsstelle und der Vertreter des Amtes für Kultur haben beratende
+Stimme.
+
+3
+
 § 11
 
 b) Aufgaben
@@ -168,24 +171,24 @@ Der Aufwand der Kulturkommission wird dem Fonds belastet.
 
 8. Schlussbestimmungen
 
-1
 Die Verordnung über die Förderung des kulturellen Lebens vom 18. Juli 1966 8
 wird aufgehoben.
 2
 Dieser Erlass tritt am 1. Januar 1997 in Kraft. 9
 3
 Er wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
+1
 
 1
 
-GS 19-143 mit Änderung vom 17. Juni 2008 (GS 22-22ab) und vom 17. Dezember 2013 (RRB
-Anpassung an neue Kantonsverfassung, GS 23-97).
+GS 19-143 mit Änderung vom 17. Juni 2008 (GS 22-22ab), vom 17. Dezember 2013 (RRB
+Anpassung an neue Kantonsverfassung, GS 23-97) und vom 9. Dezember 2015 (FHV, GS 2460a).
 2
 SRSZ 144.110.
 3
-Abs. 1 in der Fassung vom 17. Dezember 2013.
+Ingress in der Fassung vom 9. Dezember 2015.
 4
-SRSZ 144.110.
+Abs. 1 in der Fassung vom 9. Dezember 2015.
 5
 Fassung vom 17. Juni 2008.
 6
@@ -195,9 +198,10 @@ Abs. 2 und 3 in der Fassung vom 17. Dezember 2013.
 8
 GS 15-284.
 9
-Änderungen vom 17. Juni 2008 am 1. Juli 2008 (Abl 2008 1339) und vom 17. Dezember
-2013 am 1. Januar 2014 (Abl 2013 2974) in Kraft getreten.
+Änderungen vom 17. Juni 2008 am 1. Juli 2008 (Abl 2008 1339) vom 17. Dezember 2013 am
+1. Januar 2014 (Abl 2013 2974) und vom 9. Dezember 2015 am 1. Januar 2016 (Abl 2015
+2849) in Kraft getreten.
 
-SRSZ 1.1.2015
+SRSZ 1.2.2016
 
 3
