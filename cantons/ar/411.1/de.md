@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "411.1"
 title: "Verordnung zum Gesetz über Schule und Bildung"
 lang: "de"
-version: "2015-01-01"
-source: "https://ar.clex.ch/api/de/texts_of_law/411.1/versions/901/show_as_json"
+version: "2016-01-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/411.1/versions/989/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2183"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>zum Gesetz über Schule und Bildung
 
 (Schulverordnung)
 
-vom 26.03.2001 (Stand 01.01.2015)
+vom 26.03.2001 (Stand 01.01.2016)
 
 Der Kantonsrat von Appenzell Ausserrhoden,
 
@@ -31,7 +31,7 @@ verordnet:
 
 <sup>2</sup> Vereinbarungen, welche für die Volksschulstufe eine Zusammenarbeit unter Gemeinden regeln, bedürfen der Genehmigung des Regierungsrates.
 
-<sup>3</sup> Entsprechende Vereinbarungen von Gemeinden mit privaten Schulen sind durch das Departement Bildung zu genehmigen.
+<sup>3</sup> Entsprechende Vereinbarungen von Gemeinden mit privaten Schulen sind durch das Departement Bildung und Kultur zu genehmigen. \*
 
 ###### Art. 2 Volksschulangebote des Kantons
 
@@ -51,7 +51,7 @@ verordnet:
 
 <sup>2</sup> Kindergartenklassen können von einer oder zwei Lehrpersonen geführt werden. Art. 5 Abs. 2 gilt sinngemäss.
 
-<sup>3</sup> Das Departement Bildung kann auf schriftliches Gesuch hin Organisationsmodelle bewilligen, welche den Unterricht in stufenübergreifenden Lerngruppen organisieren.
+<sup>3</sup> Das Departement Bildung und Kultur kann auf schriftliches Gesuch hin Organisationsmodelle bewilligen, welche den Unterricht in stufenübergreifenden Lerngruppen organisieren. \*
 
 <sup>4</sup> Für die organisatorische Umsetzung im Rahmen der Blockzeiten gilt Art. 35a.
 
@@ -63,7 +63,7 @@ verordnet:
 
 <sup>3</sup> Die Gemeinden können allein oder gemeinsam mit andern Gemeinden für Kinder, die dem Unterricht in der ersten Klasse voraussichtlich nicht zu folgen vermögen, und bei denen eine Rückstellung oder eine Sonderschulung nicht angezeigt ist, ein Einschulungsjahr oder eine Einführungsklasse anbieten. Das Einschulungsjahr dauert ein Jahr zwischen Kindergarten und erster Primarklasse; die Einführungsklasse dauert zwei Jahre zwischen Kindergarten und zweiter Primarklasse. Der Regierungsrat kann dazu weitere Einzelheiten regeln.
 
-<sup>4</sup> Das Departement Bildung kann auf schriftliches Gesuch hin Organisationsmodelle bewilligen, welche den Unterricht in altersdurchmischten und klassen- bzw. stufenübergreifenden Lerngruppen organisieren. \*
+<sup>4</sup> Das Departement Bildung und Kultur kann auf schriftliches Gesuch hin Organisationsmodelle bewilligen, welche den Unterricht in altersdurchmischten und klassen- bzw. stufenübergreifenden Lerngruppen organisieren. \*
 
 ###### Art. 6 Sekundarstufe I
 
@@ -77,7 +77,7 @@ verordnet:
 
 <sup>3</sup> … \*
 
-<sup>4</sup> Das Departement Bildung kann für die Sekundarstufe I andere Organisationsmodelle bewilligen. \*
+<sup>4</sup> Das Departement Bildung und Kultur kann für die Sekundarstufe I andere Organisationsmodelle bewilligen. \*
 
 ###### Art. 7 \* Klassengrössen
 
@@ -105,15 +105,15 @@ verordnet:
 
 <sup>3</sup> Zur Wahrnehmung der Förderangebote stellen die Gemeinden den dafür notwendigen Pensenpool zur Verfügung. Der Regierungsrat erlässt dazu Richtlinien. \*
 
-<sup>4</sup> Die Gemeinden erstellen auf der Basis der vom Regierungsrat erlassenen Richtlinien zu den sonderpädagogischen Angeboten in den Gemeinden ein Konzept, das vom Departement Bildung genehmigt wird. \*
+<sup>4</sup> Die Gemeinden erstellen auf der Basis der vom Regierungsrat erlassenen Richtlinien zu den sonderpädagogischen Angeboten in den Gemeinden ein Konzept, das vom Departement Bildung und Kultur genehmigt wird. \*
 
-<sup>5</sup> Das Departement Bildung unterstützt die Gemeinden durch Beratung und Unterstützung, namentlich durch den Schulpsychologischen Dienst und die zuständige Fachstelle. \*
+<sup>5</sup> Das Departement Bildung und Kultur unterstützt die Gemeinden durch Beratung und Unterstützung, namentlich durch den Schulpsychologischen Dienst und die zuständige Fachstelle. \*
 
 ###### Art. 10 c) Massnahmen des Kantons \*
 
 <sup>1</sup> … \*
 
-<sup>2</sup> Das Departement Bildung ist zuständig für die Erteilung einer Kostengutsprache sowie für den Vollzug der über die Förderangebote in den Gemeinden gemäss Art. 9 hinausgehenden Massnahmen. \*
+<sup>2</sup> Das Departement Bildung und Kultur ist zuständig für die Erteilung einer Kostengutsprache sowie für den Vollzug der über die Förderangebote in den Gemeinden gemäss Art. 9 hinausgehenden Massnahmen. \*
 
 <sup>3–4</sup> … \*
 
@@ -127,27 +127,27 @@ verordnet:
 
 <sup>6</sup> Der Regierungsrat erteilt diesen Zentren Leistungsaufträge, die insbesondere das Basisangebot, die Führungsorganisation, das Rechnungswesen und die Qualitätssicherung regeln. \*
 
-<sup>7</sup> Das Departement Bildung regelt die weiteren Einzelheiten. \*
+<sup>7</sup> Das Departement Bildung und Kultur regelt die weiteren Einzelheiten. \*
 
 ###### Art. 12 \* …
 
 ###### Art. 12a \* Schulen für Hochbegabte
 
-<sup>1</sup> Das Departement Bildung kann auf schriftliches Gesuch der Erziehungsberechtigten hin im Einzelfall, nach Rücksprache mit der Gemeinde, eine Kostengutsprache für den Besuch von Schulen für Hochbegabte erteilen.
+<sup>1</sup> Das Departement Bildung und Kultur kann auf schriftliches Gesuch der Erziehungsberechtigten hin im Einzelfall, nach Rücksprache mit der Gemeinde, eine Kostengutsprache für den Besuch von Schulen für Hochbegabte erteilen. \*
 
 <sup>2</sup> Eine Kostengutsprache wird erteilt, wenn die Hochbegabung ausgewiesen ist und diese im Rahmen des Regelunterrichts nicht entfaltet werden kann.
 
-<sup>3</sup> Anerkannt sind Schulen, die in der Interkantonalen Vereinbarung für Schulen mit spezifisch-strukturierten Angeboten für Hochbegabte[^2] aufgeführt sind und für die der Kanton Appenzell Ausserrhoden Zahlungsbereitschaft deklariert hat. Wenn für eine Begabung kein Schulangebot aufgeführt ist, kann das Departement Bildung weitere Schulen anerkennen.
+<sup>3</sup> Anerkannt sind Schulen, die in der Interkantonalen Vereinbarung für Schulen mit spezifisch-strukturierten Angeboten für Hochbegabte[^2] aufgeführt sind und für die der Kanton Appenzell Ausserrhoden Zahlungsbereitschaft deklariert hat. Wenn für eine Begabung kein Schulangebot aufgeführt ist, kann das Departement Bildung und Kultur weitere Schulen anerkennen. \*
 
 <sup>4</sup> Die betreffende Gemeinde trägt einen Viertel, der Kanton drei Viertel des Schulgeldes. Der Aufenthaltsgemeinde wird kein pauschaler Betriebskostenbeitrag gemäss Art. 45 Schulgesetz ausgerichtet.
 
-<sup>5</sup> Der Regierungsrat erlässt die notwendigen Weisungen. Er kann die Kompetenz an das Departement Bildung delegieren.
+<sup>5</sup> Der Regierungsrat erlässt die notwendigen Weisungen. Er kann die Kompetenz an das Departement Bildung und Kultur delegieren. \*
 
 ###### Art. 13–15 \* …
 
 ###### Art. 16 Musikschulen
 
-<sup>1</sup> Das Departement Bildung schliesst mit den Trägern der Musikschulen Leistungsvereinbarungen ab.
+<sup>1</sup> Das Departement Bildung und Kultur schliesst mit den Trägern der Musikschulen Leistungsvereinbarungen ab. \*
 
 <sup>2</sup> Die Vereinbarungen enthalten die Bedingungen, welche Voraussetzung für die Betriebskostenbeiträge gemäss Art. 45 Abs. 4 Schulgesetz sind.
 
@@ -177,7 +177,7 @@ verordnet:
 
 <sup>1</sup> Die Schulleitungen bestimmen, ob ein Kind in einer Regelklasse oder in einer speziellen Klasse (Einführungsklasse, Einschulungsjahr) eingeschult wird. Sofern das Kind nicht der Regelklasse zugeteilt werden soll oder andere besondere Massnahmen zu treffen sind, etwa Wiederholung des zweiten Kindergartenjahrs, stützt sich die Schulleitung auf die Abklärung von Fachpersonen der sonderpädagogischen Zentren.
 
-<sup>2</sup> Über die Zuweisung zur Sonderschulung entscheidet das Departement Bildung.
+<sup>2</sup> Über die Zuweisung zur Sonderschulung entscheidet das Departement Bildung und Kultur. \*
 
 <sup>3</sup> Bei der Festlegung des Schulangebots haben die Erziehungsberechtigten ein Mitspracherecht.
 
@@ -207,9 +207,9 @@ verordnet:
 
 <sup>1<sup>quinquies</sup></sup> Anderslautende Vereinbarungen zwischen den Gemeinden bleiben vorbehalten. \*
 
-<sup>2</sup> Wenn zwischen zwei Gemeinden keine Vereinbarung über einen abweichenden Schulort von einzelnen Lernenden zustande kommt, kann das Departement Bildung schulpflichtigen Lernenden den Schulbesuch in einer andern Gemeinde bewilligen und die Höhe des Schulgelds für die entlastete Gemeinde festlegen.
+<sup>2</sup> Wenn zwischen zwei Gemeinden keine Vereinbarung über einen abweichenden Schulort von einzelnen Lernenden zustande kommt, kann das Departement Bildung und Kultur schulpflichtigen Lernenden den Schulbesuch in einer andern Gemeinde bewilligen und die Höhe des Schulgelds für die entlastete Gemeinde festlegen. \*
 
-<sup>3</sup> Die Erziehungsberechtigten haben beim Departement Bildung ein Gesuch einzureichen. Gründe für einen abweichenden Schulort können unter anderem unzumutbare Schulwege sein.
+<sup>3</sup> Die Erziehungsberechtigten haben beim Departement Bildung und Kultur ein Gesuch einzureichen. Gründe für einen abweichenden Schulort können unter anderem unzumutbare Schulwege sein. \*
 
 ###### Art. 23 Beiträge der Erziehungsberechtigten \*
 
@@ -260,7 +260,7 @@ verordnet:
 
 <sup>1</sup> Die Lehrenden verfügen über anerkannte Lehrdiplome für die zu unterrichtende Stufe gemäss den Diplomanerkennungen der Erziehungsdirektorenkonferenz.
 
-<sup>2</sup> Das Departement Bildung entscheidet über die Gleichwertigkeit anderer Lehrdiplome.
+<sup>2</sup> Das Departement Bildung und Kultur entscheidet über die Gleichwertigkeit anderer Lehrdiplome. \*
 
 ###### Art. 28 Berufsauftrag
 
@@ -322,7 +322,7 @@ verordnet:
 
 <sup>5</sup> Erteilt eine Schulleiterin oder ein Schulleiter mit einem Teilpensum noch Unterricht, sind die beiden Funktionen anstellungsmässig zu trennen.
 
-<sup>6</sup> Gegen Entscheide der Schulleitung kann innert 20 Tagen bei der Schulkommission, bei Volksschulangeboten des Kantons beim Departement Bildung Rekurs eingereicht werden. \*
+<sup>6</sup> Gegen Entscheide der Schulleitung kann innert 20 Tagen bei der Schulkommission, bei Volksschulangeboten des Kantons beim Departement Bildung und Kultur Rekurs eingereicht werden. \*
 
 <sup>7</sup> Der Regierungsrat erlässt Weisungen zur Schaffung von Schulleitungen, welche als Voraussetzung für die Ausrichtung des Zusatzbeitrags für geleitete Schulen gemäss Art. 56 Abs. 2 Schulgesetz gelten.
 
@@ -330,11 +330,11 @@ verordnet:
 
 <sup>1</sup> Die Evaluation der Schulqualität, der Qualitätssicherung und Qualitätsentwicklung erfolgt für die ganze Volksschule einer Gemeinde, und nicht für einzelne Lehrende.
 
-<sup>2</sup> Die Evaluation besteht aus einer internen und einer externen Beurteilung. Für den internen Teil sind organisatorisch und finanziell die einzelnen Schulen zuständig, für den externen Teil das Departement Bildung. Dieses erlässt Weisungen zur Organisation.
+<sup>2</sup> Die Evaluation besteht aus einer internen und einer externen Beurteilung. Für den internen Teil sind organisatorisch und finanziell die einzelnen Schulen zuständig, für den externen Teil das Departement Bildung und Kultur. Dieses erlässt Weisungen zur Organisation. \*
 
 <sup>3</sup> Die Beurteilung erfolgt in der Regel alle 3–5 Jahre.
 
-<sup>3<sup>bis</sup></sup> Das Departement Bildung führt regelmässig in den Volksschulen rechenschaftsorientierte Erhebungen durch. \*
+<sup>3<sup>bis</sup></sup> Das Departement Bildung und Kultur führt regelmässig in den Volksschulen rechenschaftsorientierte Erhebungen durch. \*
 
 <sup>4</sup> Schulkommission und Gemeinderat werden schriftlich über das Ergebnis der Schulbeurteilung informiert. Die Information kann verbindliche oder empfehlende Massnahmen zur Qualitätssicherung enthalten.
 
@@ -346,7 +346,7 @@ verordnet:
 
 <sup>3–4</sup> … \*
 
-<sup>5</sup> Das Departement Bildung kann für einzelne Schulen oder Gemeinden Abweichungen von den Lehrplänen bewilligen, insbesondere im Rahmen von Schulversuchen.
+<sup>5</sup> Das Departement Bildung und Kultur kann für einzelne Schulen oder Gemeinden Abweichungen von den Lehrplänen bewilligen, insbesondere im Rahmen von Schulversuchen. \*
 
 ###### Art. 35a \* Unterrichtszeit, Stundenpläne
 
@@ -363,19 +363,19 @@ verordnet:
 
 <sup>5</sup> Ergeben sich auf der Sekundarstufe I ausnahmsweise unterrichtsfreie Zwischenlektionen, stehen den Lernenden in diesen Zeiten geeignete Räume und eine Ansprechperson zur Verfügung.
 
-<sup>6</sup> Das Departement Bildung erlässt Rahmenbedingungen zur Umsetzung der Blockzeit, welche mindestens zwei Organisationsmodelle für die Umsetzung im Kindergarten vorsehen. Das Departement Bildung kann auf schriftliches Gesuch der Gemeinde hin in begründeten Fällen Abweichungen von den Vorgaben bewilligen.
+<sup>6</sup> Das Departement Bildung und Kultur erlässt Rahmenbedingungen zur Umsetzung der Blockzeit, welche mindestens zwei Organisationsmodelle für die Umsetzung im Kindergarten vorsehen. Das Departement Bildung und Kultur kann auf schriftliches Gesuch der Gemeinde hin in begründeten Fällen Abweichungen von den Vorgaben bewilligen. \*
 
 ###### Art. 35b \* Tagesstrukturen
 
 <sup>1</sup> Die Gemeinden können bedarfsgerechte Tagesstrukturen einrichten oder unterstützen, welche die Betreuung in der Schule über die eigentliche Unterrichtszeit hinaus sowie den Mittagstisch einschliessen. Die Benützung solcher Tagesstrukturen ist freiwillig. Es kann ein angemessener Kostenbeitrag erhoben werden.
 
-<sup>2</sup> Das Departement Bildung erlässt Rahmenbedingungen zur Umsetzung bedarfsgerechter Tagesstrukturen und kann den Gemeinden die Führung und Organisation der Schule als Tagesschule bewilligen.
+<sup>2</sup> Das Departement Bildung und Kultur erlässt Rahmenbedingungen zur Umsetzung bedarfsgerechter Tagesstrukturen und kann den Gemeinden die Führung und Organisation der Schule als Tagesschule bewilligen. \*
 
 ###### Art. 36 Lehrmittel
 
-<sup>1</sup> Der Einkauf und die Auslieferung der verbindlichen und empfohlenen Lehrmittel erfolgt durch das Departement Bildung. Es kann diese Aufgabe der Lehrmittelverwaltung eines andern Kantons oder Privaten übertragen. \*
+<sup>1</sup> Der Einkauf und die Auslieferung der verbindlichen und empfohlenen Lehrmittel erfolgt durch das Departement Bildung und Kultur. Es kann diese Aufgabe der Lehrmittelverwaltung eines andern Kantons oder Privaten übertragen. \*
 
-<sup>2</sup> Das Departement Bildung kann in Ausnahmefällen eigene Lehrmittel produzieren.
+<sup>2</sup> Das Departement Bildung und Kultur kann in Ausnahmefällen eigene Lehrmittel produzieren. \*
 
 <sup>3</sup> Die Abgabe der Lehrmittel an die Lernenden erfolgt in der Regel leihweise; ausgenommen ist das eigentliche Verbrauchsmaterial. \*
 
@@ -385,7 +385,7 @@ verordnet:
 
 <sup>1</sup> Das Schuljahr beginnt nach den Sommerferien und umfasst 40 Schulwochen.
 
-<sup>2</sup> Mindestens zehn der zwölf Ferienwochen werden für alle Schulen im Kannton einheitlich festgelegt. Das Departement Bildung kann Ausnahmen bewilligen, insbesondere für Grenzgemeinden und private Schulen.
+<sup>2</sup> Mindestens zehn der zwölf Ferienwochen werden für alle Schulen im Kannton einheitlich festgelegt. Das Departement Bildung und Kultur kann Ausnahmen bewilligen, insbesondere für Grenzgemeinden und private Schulen. \*
 
 <sup>3</sup> Die Schulträger haben das Recht, ohne Anrechnung an die Feriendauer höchstens fünf Halbtage pro Jahr als unterrichtsfrei zu erklären, insbesondere für Anlässe von lokaler Bedeutung oder für tageweise Ferienverlängerungen. Diese Halbtage dürfen aber nicht zusammenhängend als zusätzliche Ferien verwendet werden.
 
@@ -395,7 +395,7 @@ verordnet:
 
 <sup>1</sup> Die Pädagogischen Fachstellen übernehmen Aufgaben der Aufsicht, der Steuerung und des Qualitätsmanagements. Ihre Angebote gegenüber Lehrenden, Schulbehörden, Lernenden und Erziehungsberechtigten erfüllen sie im Sinne wirksamer und wirtschaftlicher Dienstleistungen.
 
-<sup>2</sup> Das Departement Bildung erlässt für die einzelnen Fachstellen Pflichtenhefte.
+<sup>2</sup> Das Departement Bildung und Kultur erlässt für die einzelnen Fachstellen Pflichtenhefte. \*
 
 <sup>3</sup> Das Grundangebot gegenüber den Gemeinden und Lehrenden gemäss Art. 38 und 39 ist kostenlos.
 
@@ -424,7 +424,7 @@ verordnet:
 
 ###### Art. 42 Schulmedizinisches Angebot
 
-<sup>1</sup> Der Regierungsrat regelt den ärztlichen und zahnärztlichen Dienst an den öffentlichen Schulen in einer speziellen Verordnung. Die Aufsicht liegt beim Departement Gesundheit.
+<sup>1</sup> Der Regierungsrat regelt den ärztlichen und zahnärztlichen Dienst an den öffentlichen Schulen in einer speziellen Verordnung. Die Aufsicht liegt beim Departement Gesundheit und Soziales. \*
 
 # (7.) VII. Infrastruktur
 
@@ -440,7 +440,7 @@ verordnet:
 
 <sup>2–4</sup> … \*
 
-<sup>5</sup> Die Gemeinden melden dem Departement Bildung jährlich die Anzahl der Lernenden gemäss Abs. 1. Stichtag ist der 1. Januar. \*
+<sup>5</sup> Die Gemeinden melden dem Departement Bildung und Kultur jährlich die Anzahl der Lernenden gemäss Abs. 1. Stichtag ist der 1. Januar. \*
 
 <sup>6</sup> Die Beiträge werden je zur Hälfte im ersten und im dritten Quartal des Kalenderjahres ausbezahlt.
 
@@ -596,18 +596,50 @@ Lf. Nr. / Abl. 1119
 | 24.03.2014 | 01.01.2015 | Art. 47 | Titel geändert | 1272 / 2014, S. 367 |
 | 24.03.2014 | 01.01.2015 | Art. 47 Abs. 1 | geändert | 1272 / 2014, S. 367 |
 | 24.03.2014 | 01.01.2015 | Art. 47 Abs. 2 | geändert | 1272 / 2014, S. 367 |
+| 11.05.2015 | 01.01.2016 | Art. 1 Abs. 3 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 4 Abs. 3 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 5 Abs. 4 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 6 Abs. 4 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 9 Abs. 4 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 9 Abs. 5 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 10 Abs. 2 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 11 Abs. 7 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 12a Abs. 1 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 12a Abs. 3 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 12a Abs. 5 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 16 Abs. 1 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 20 Abs. 2 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 22 Abs. 2 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 22 Abs. 3 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 27 Abs. 2 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 33 Abs. 6 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 34 Abs. 2 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 34 Abs. 3<sup>bis</sup> | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 35 Abs. 5 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 35a Abs. 6 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 35b Abs. 2 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 36 Abs. 1 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 36 Abs. 2 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 37 Abs. 2 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 38 Abs. 2 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 42 Abs. 1 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 44 Abs. 5 | geändert | 1287 / 2015, S. 588 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Lf. Nr. / Abl. |
 |---|---|---|---|---|
 | Erlass | 26.03.2001 | 01.08.2001 | Erstfassung | 1119 |
+| Art. 1 Abs. 3 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
 | Art. 2 Abs. 1 | 24.03.2014 | 01.01.2015 | geändert | 1272 / 2014, S. 367 |
 | Art. 4 | 02.06.2008 | 01.08.2009 | totalrevidiert | 1084 / 2008, S. 495 |
+| Art. 4 Abs. 3 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
 | Art. 5 Abs. 4 | 02.06.2008 | 01.08.2009 | geändert | 1084 / 2008, S. 495 |
+| Art. 5 Abs. 4 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
 | Art. 6 Abs. 1 | 24.09.2007 | 01.01.2008 | geändert | 1055 / 2007, S. 993 |
 | Art. 6 Abs. 3 | 24.03.2014 | 01.01.2015 | aufgehoben | 1272 / 2014, S. 367 |
 | Art. 6 Abs. 4 | 24.09.2007 | 01.01.2008 | geändert | 1055 / 2007, S. 993 |
+| Art. 6 Abs. 4 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
 | Art. 7 | 02.06.2008 | 01.08.2009 | totalrevidiert | 1084 / 2008, S. 495 |
 | Art. 8 | 24.09.2007 | 01.01.2008 | Titel geändert | 1025 / 2007, S. 1012 |
 | Art. 8 Abs. 1 | 24.09.2007 | 01.01.2008 | aufgehoben | 1025 / 2007, S. 1012 |
@@ -619,10 +651,13 @@ Lf. Nr. / Abl. 1119
 | Art. 9 Abs. 2 | 24.09.2007 | 01.01.2008 | aufgehoben | 1025 / 2007, S. 1012 |
 | Art. 9 Abs. 3 | 24.09.2007 | 01.01.2008 | geändert | 1025 / 2007, S. 1012 |
 | Art. 9 Abs. 4 | 24.09.2007 | 01.01.2008 | geändert | 1025 / 2007, S. 1012 |
+| Art. 9 Abs. 4 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
 | Art. 9 Abs. 5 | 24.09.2007 | 01.01.2008 | geändert | 1025 / 2007, S. 1012 |
+| Art. 9 Abs. 5 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
 | Art. 10 | 24.09.2007 | 01.01.2008 | Titel geändert | 1025 / 2007, S. 1012 |
 | Art. 10 Abs. 1 | 24.09.2007 | 01.01.2008 | aufgehoben | 1025 / 2007, S. 1012 |
 | Art. 10 Abs. 2 | 24.09.2007 | 01.01.2008 | geändert | 1025 / 2007, S. 1012 |
+| Art. 10 Abs. 2 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
 | Art. 10 Abs. 3 | 24.09.2007 | 01.01.2008 | aufgehoben | 1025 / 2007, S. 1012 |
 | Art. 10 Abs. 4 | 24.09.2007 | 01.01.2008 | aufgehoben | 1025 / 2007, S. 1012 |
 | Art. 11 Abs. 1 | 24.09.2007 | 01.01.2008 | aufgehoben | 1025 / 2007, S. 1012 |
@@ -632,8 +667,12 @@ Lf. Nr. / Abl. 1119
 | Art. 11 Abs. 5 | 24.09.2007 | 01.01.2008 | aufgehoben | 1025 / 2007, S. 1012 |
 | Art. 11 Abs. 6 | 24.09.2007 | 01.01.2008 | geändert | 1025 / 2007, S. 1012 |
 | Art. 11 Abs. 7 | 24.09.2007 | 01.01.2008 | geändert | 1025 / 2007, S. 1012 |
+| Art. 11 Abs. 7 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
 | Art. 12 | 24.09.2007 | 01.01.2008 | aufgehoben | 1025 / 2007, S. 1012 |
 | Art. 12a | 02.06.2008 | 01.08.2009 | eingefügt | 1084 / 2008, S. 495 |
+| Art. 12a Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 12a Abs. 3 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 12a Abs. 5 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
 | Art. 13 | 24.03.2014 | 01.01.2015 | aufgehoben | 1272 / 2014, S. 367 |
 | Art. 13 Abs. 1, b) | 13.09.2004 | 01.10.2004 | geändert | 899 / 2004, S. 807 |
 | Art. 13 Abs. 1, c) | 13.09.2004 | 01.10.2004 | geändert | 899 / 2004, S. 807 |
@@ -643,12 +682,16 @@ Lf. Nr. / Abl. 1119
 | Art. 13 Abs. 4 | 13.09.2004 | 01.10.2004 | geändert | 899 / 2004, S. 807 |
 | Art. 14 | 24.03.2014 | 01.01.2015 | aufgehoben | 1272 / 2014, S. 367 |
 | Art. 15 | 24.09.2007 | 01.01.2008 | aufgehoben | 1055 / 2007, S. 993 |
+| Art. 16 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
 | Art. 17 | 24.09.2007 | 01.01.2008 | aufgehoben | 1055 / 2007, S. 993 |
+| Art. 20 Abs. 2 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
 | Art. 22 Abs. 1 | 02.06.2008 | 01.08.2009 | geändert | 1084 / 2008, S. 495 |
 | Art. 22 Abs. 1<sup>bis</sup> | 02.06.2008 | 01.08.2009 | eingefügt | 1084 / 2008, S. 495 |
 | Art. 22 Abs. 1<sup>ter</sup> | 02.06.2008 | 01.08.2009 | eingefügt | 1084 / 2008, S. 495 |
 | Art. 22 Abs. 1<sup>quater</sup> | 02.06.2008 | 01.08.2009 | eingefügt | 1084 / 2008, S. 495 |
 | Art. 22 Abs. 1<sup>quinquies</sup> | 02.06.2008 | 01.08.2009 | eingefügt | 1084 / 2008, S. 495 |
+| Art. 22 Abs. 2 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 22 Abs. 3 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
 | Art. 23 | 24.03.2014 | 01.01.2015 | Titel geändert | 1272 / 2014, S. 367 |
 | Art. 23 Abs. 1 | 24.03.2014 | 01.01.2015 | geändert | 1272 / 2014, S. 367 |
 | Art. 23 Abs. 2 | 24.09.2007 | 01.01.2008 | geändert | 1055 / 2007, S. 993 |
@@ -657,27 +700,40 @@ Lf. Nr. / Abl. 1119
 | Art. 23 Abs. 4 | 24.03.2014 | 01.01.2015 | aufgehoben | 1272 / 2014, S. 367 |
 | Art. 26 Abs. 2, d) | 20.02.2012 | 01.01.2013 | geändert | 1207 / 2012, S. 262 |
 | Art. 26 Abs. 2, e) | 20.02.2012 | 01.01.2013 | geändert | 1207 / 2012, S. 262 |
+| Art. 27 Abs. 2 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
 | Art. 29 | 02.06.2008 | 01.08.2009 | aufgehoben | 1090 / 2008, S. 500 |
 | Art. 30 Abs. 1 | 20.02.2012 | 01.01.2013 | geändert | 1207 / 2012, S. 262 |
 | Art. 30 Abs. 1 | 24.03.2014 | 01.01.2015 | geändert | 1272 / 2014, S. 367 |
 | Art. 30 Abs. 3 | 02.06.2008 | 01.08.2009 | geändert | 1084 / 2008, S. 495 |
 | Art. 30 Abs. 4 | 02.06.2008 | 01.08.2009 | aufgehoben | 1084 / 2008, S. 495 |
 | Art. 33 Abs. 6 | 02.06.2008 | 01.08.2009 | geändert | 1084 / 2008, S. 495 |
+| Art. 33 Abs. 6 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 34 Abs. 2 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
 | Art. 34 Abs. 3<sup>bis</sup> | 02.06.2008 | 01.08.2009 | eingefügt | 1084 / 2008, S. 495 |
+| Art. 34 Abs. 3<sup>bis</sup> | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
 | Art. 35 | 02.06.2008 | 01.08.2009 | Titel geändert | 1084 / 2008, S. 495 |
 | Art. 35 Abs. 1 | 02.06.2008 | 01.08.2009 | geändert | 1084 / 2008, S. 495 |
 | Art. 35 Abs. 3 | 02.06.2008 | 01.08.2009 | aufgehoben | 1084 / 2008, S. 495 |
 | Art. 35 Abs. 4 | 02.06.2008 | 01.08.2009 | aufgehoben | 1084 / 2008, S. 495 |
+| Art. 35 Abs. 5 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
 | Art. 35a | 02.06.2008 | 01.08.2009 | eingefügt | 1084 / 2008, S. 495 |
+| Art. 35a Abs. 6 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
 | Art. 35b | 02.06.2008 | 01.08.2009 | eingefügt | 1084 / 2008, S. 495 |
+| Art. 35b Abs. 2 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
 | Art. 36 Abs. 1 | 24.03.2014 | 01.01.2015 | geändert | 1272 / 2014, S. 367 |
+| Art. 36 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 36 Abs. 2 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
 | Art. 36 Abs. 3 | 24.03.2014 | 01.01.2015 | geändert | 1272 / 2014, S. 367 |
 | Art. 36 Abs. 4 | 24.03.2014 | 01.01.2015 | geändert | 1272 / 2014, S. 367 |
+| Art. 37 Abs. 2 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 38 Abs. 2 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
 | Art. 41 | 24.09.2007 | 01.01.2008 | aufgehoben | 1055 / 2007, S. 993 |
+| Art. 42 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
 | Art. 44 Abs. 2 | 24.09.2007 | 01.01.2008 | aufgehoben | 1025 / 2007, S. 1012 |
 | Art. 44 Abs. 3 | 24.09.2007 | 01.01.2008 | aufgehoben | 1025 / 2007, S. 1012 |
 | Art. 44 Abs. 4 | 24.09.2007 | 01.01.2008 | aufgehoben | 1025 / 2007, S. 1012 |
 | Art. 44 Abs. 5 | 24.09.2007 | 01.01.2008 | geändert | 1025 / 2007, S. 1012 |
+| Art. 44 Abs. 5 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
 | Art. 45 Abs. 1 | 24.09.2007 | 01.01.2008 | geändert | 1025 / 2007, S. 1012 |
 | Art. 45 Abs. 2 | 24.09.2007 | 01.01.2008 | geändert | 1025 / 2007, S. 1012 |
 | Art. 45 Abs. 3 | 24.09.2007 | 01.01.2008 | eingefügt | 1025 / 2007, S. 1012 |
