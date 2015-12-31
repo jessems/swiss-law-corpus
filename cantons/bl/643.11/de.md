@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "643.11"
 title: "Verordnung über das Gymnasium (Maturitätsschule und Fachmittelschule)"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/7366/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/7370/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2034"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Verordnung
 über das Gymnasium * (Maturitätsschule und
 Fachmittelschule)
-Vom 13. Mai 2003 (Stand 1. Januar 2015)
+Vom 13. Mai 2003 (Stand 1. Januar 2016)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 74 Absatz 2 der Verfassung des Kantons Basel-Landschaft vom
@@ -52,7 +52,7 @@ der Samstag des Semesterwechsels.
 2
 An den Nachmittagen vor öffentlichen Ruhetagen wird in der Regel gemäss
 Stundenplan unterrichtet.
-1) GS 29.276, SGS 100
+1) SGS 100, GS 29.276
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -99,7 +99,7 @@ Eine Lektion dauert 45 Minuten. *
 Eine Schulwoche dauert von Montag bis Freitag. Der Schulrat des einzelnen
 Gymnasiums kann generell oder für einzelne Anlässe eine abweichende Regelung beschliessen, wenn organisatorische oder räumliche Gründe dies erfordern. *
 3
-Ausfallende Unterrichtszeit ist soweit als möglich vor- oder nachzuholen.
+Ausfallende Unterrichtszeit ist so weit als möglich vor- oder nachzuholen.
 § 6
 Haus- und Absenzenordnung
 1
@@ -163,8 +163,8 @@ Kunst.
 Anmeldung
 1
 Schülerinnen und Schüler melden sich für ein öffentliches Gymnasium bzw.
-eine Fachmittelschule des Kantons Basel-Landschaft, Basel-Stadt, Aargau
-oder Solothurn an.
+eine Fachmittelschule des Kantons Basel-Landschaft an. *
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.0985
@@ -177,15 +177,14 @@ GS 34.0985
 
 Mit der Anmeldung geben sie 2 Prioritäten betreffend Schulort oder Maturitätsprofil an.
 3
-Mindestens ein Schulort muss innerhalb des Kantons Basel-Landschaft
-gewählt werden.
+…*
 4
-Es sind nur Maturitätsprofile wählbar, die im Kanton Basel-Landschaft angeboten werden.
+…*
 § 9
 Klassenbildung
 1
-Die Dienststelle Gymnasien koordiniert die Klassenbildung der Gymnasien in
-interkantonaler Absprache und genehmigt deren Klassenbildungspläne. *
+Die Dienststelle Gymnasien koordiniert die Klassenbildung der Gymnasien
+und genehmigt deren Klassenbildungspläne. *
 2
 Sie berücksichtigt dabei die verfügbaren Kapazitäten, die kantonalen Klassenbildungsnormen sowie die Bestimmungen des Regionalen Schulabkommens vom 19. August 20081), des Vertrags vom 27. November 20012) über das
 Regionale Gymnasium Laufental-Thierstein und des Vertrags vom 2. Juni
@@ -214,13 +213,14 @@ Die Dienststelle Gymnasien teilt den Erziehungsberechtigten bzw. den volljährig
 Kurse der Maturitätsschule *
 1
 Bei der Bildung von Kursen der Maturitätsschule sind zu Beginn eines Kurses
-folgende Kursgrössen einzuhalten (( )* gilt für das Regionale Gymnasium Laufen-Thierstein ): *
+folgende Kursgrössen einzuhalten (( )* gilt für das Regionale Gymnasium Laufen-Thierstein): *
 a.
-Freifachpraktika: Chemie, Physik, Informatik, Biologie: min. 8 (6)* ,
+Freifachpraktika: Chemie, Physik, Informatik, Biologie: min. 8 (6)*,
 max. 12
-1) GS 37.189, SGS 649.2
-2) GS 34.543, SGS 643.12
-3) GS 34.548, SGS 649.221
+
+1) SGS 649.2, GS 37.189
+2) SGS 643.12, GS 34.543
+3) SGS 649.212, GS 34.548
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -232,7 +232,7 @@ GS 34.0985
 b.
 
 Freifächer, die in ein Ergänzungsfach bzw. einen Wahlkurs münden :
-min. 8 (6)* , max. 24
+min. 8 (6)*, max. 24
 c.
 Übrige Freifächer: min. 10 (8)*
 d.
@@ -371,9 +371,9 @@ i.
 das Vorgehen in Konfliktfällen;
 j.
 den Einsatz der finanziellen Mittel;
-k.
-die Massnahmen zur Förderung einer geschlechtergerechten Pädagogik
-und der Gleichstellung der Geschlechter.
+k. * die Massnahmen zur Förderung einer geschlechtergerechten Pädagogik
+und der Gleichstellung der Geschlechter;
+l. * das Medienkonzept.
 3.2 Interne Evaluation
 § 15
 Zielsetzung
@@ -400,7 +400,6 @@ Die Schulleitung führt die interne Evaluation im Auftrag des Schulrates durch.
 3
 Das System der internen Evaluation wird im Rahmen des Schulprogramms
 durch die Schulleitung in Zusammenarbeit mit dem Lehrerinnen- und Lehrerkonvent festgelegt.
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.0985
@@ -1563,6 +1562,66 @@ eingefügt
 
 GS 2014.010
 
+22.12.2015
+
+01.01.2016
+
+§ 14 Abs. 2, lit. k.
+
+geändert
+
+GS 2015.095
+
+22.12.2015
+
+01.01.2016
+
+§ 14 Abs. 2, lit. l.
+
+eingefügt
+
+GS 2015.095
+
+22.12.2015
+
+01.01.2016
+
+§ 8a Abs. 1
+
+geändert
+
+GS 2015.098
+
+22.12.2015
+
+01.01.2016
+
+§ 8a Abs. 3
+
+aufgehoben
+
+GS 2015.098
+
+22.12.2015
+
+01.01.2016
+
+§ 8a Abs. 4
+
+aufgehoben
+
+GS 2015.098
+
+22.12.2015
+
+01.01.2016
+
+§ 9 Abs. 1
+
+geändert
+
+GS 2015.098
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.0985
@@ -1812,6 +1871,36 @@ eingefügt
 
 GS 2014.010
 
+§ 8a Abs. 1
+
+22.12.2015
+
+01.01.2016
+
+geändert
+
+GS 2015.098
+
+§ 8a Abs. 3
+
+22.12.2015
+
+01.01.2016
+
+aufgehoben
+
+GS 2015.098
+
+§ 8a Abs. 4
+
+22.12.2015
+
+01.01.2016
+
+aufgehoben
+
+GS 2015.098
+
 § 9 Abs. 1
 
 14.02.2012
@@ -1831,6 +1920,16 @@ GS 37.833
 geändert
 
 GS 2014.010
+
+§ 9 Abs. 1
+
+22.12.2015
+
+01.01.2016
+
+geändert
+
+GS 2015.098
 
 § 9 Abs. 2
 
@@ -1922,6 +2021,23 @@ Titel geändert
 
 GS 2014.010
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0985
+
+643.11
+
+20
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
 § 10 Abs. 1
 
 28.01.2014
@@ -1961,23 +2077,6 @@ GS 2014.010
 eingefügt
 
 GS 2014.010
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0985
-
-643.11
-
-20
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
 
 § 11
 
@@ -2088,6 +2187,26 @@ GS 37.530
 geändert
 
 GS 37.530
+
+§ 14 Abs. 2, lit. k.
+
+22.12.2015
+
+01.01.2016
+
+geändert
+
+GS 2015.095
+
+§ 14 Abs. 2, lit. l.
+
+22.12.2015
+
+01.01.2016
+
+eingefügt
+
+GS 2015.095
 
 § 21
 
