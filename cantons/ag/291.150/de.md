@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "291.150"
 title: "Dekret über die Entschädigung der Anwälte"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/621/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/622/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/137"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Dekret
 über die Entschädigung der Anwälte (Anwaltstarif)
-Vom 10. November 1987 (Stand 1. Januar 2013)
+Vom 10. November 1987 (Stand 1. Januar 2016)
 
 Der Grosse Rat des Kantons Aargau,
 gestützt auf Art. 96 der Schweizerischen Zivilprozessordnung (Zivilprozessordnung,
@@ -60,50 +60,40 @@ a) * in vermögensrechtlichen Streitsachen:
 1.
 Streitwert bis Fr. 6'160.–
 Fr. 1'110.– + 22,0 % des Strw.
-2. * Streitwert über 6'160.–
-bis 12'300.–
+2. * Streitwert über 6'160.– bis 12'300.–
 Fr. 1'230.– + 20,0 % des Strw.
-3. * Streitwert über 12'300.–
-bis 24'600.–
+3. * Streitwert über 12'300.– bis 24'600.–
 Fr. 1'850.– + 15,0 % des Strw.
-4. * Streitwert über 24'600.–
-bis 49'300.–
+4. * Streitwert über 24'600.– bis 49'300.–
 Fr. 2'590.– + 12,0 % des Strw.
-5. * Streitwert über 49'300.–
-bis 98'600.–
+5. * Streitwert über 49'300.– bis 98'600.–
 Fr. 4'070.– + 9,0 % des Strw.
-6. * Streitwert über 98'600.–
-bis 184'800.–
+6. * Streitwert über 98'600.– bis 184'800.–
 Fr. 6'530.– + 6,4 % des Strw.
-7. * Streitwert über 184'800.–
-bis 369'600.–
-Fr. 10'230.– + 4,4 % des Strw.
-8. * Streitwert über 369'600.–
-bis 739'200.–
-Fr. 14'300.– + 3,3 % des Strw.
-9. * Streitwert über 739'200.–
-bis 1'478'400.–
+7. * Streitwert über 184'800.– bis 369'600.– Fr. 10'230.– + 4,4 % des Strw.
+8. * Streitwert über 369'600.– bis 739'200.– Fr. 14'300.– + 3,3 % des Strw.
+9. * Streitwert über 739'200.– bis
+1'478'400.–
 Fr. 20'240.– + 2,5 % des Strw.
-10. * Streitwert über 1'478'400.–
-bis 3'080'000.–
+10. * Streitwert über 1'478'400.– bis
+3'080'000.–
 Fr. 29'040.– + 1,9 % des Strw.
-11. * Streitwert über 3'080'000.–
-bis 6'160'000.–
+11. * Streitwert über 3'080'000.– bis
+6'160'000.–
 Fr. 44'440.– + 1,4 % des Strw.
 12. über 6'160'000.–
 Fr. 69'080.– + 1,0 % des Strw.
 b) * in Verfahren, die das Vermögen der Parteien weder direkt noch indirekt beeinflussen: nach dem mutmasslichen Aufwand des Anwaltes, nach der Bedeutung und der Schwierigkeit des Falles Fr. 1'210.– bis Fr. 14'740.–.
 c) * Sind im gleichen Verfahren vermögensrechtliche und nicht vermögensrechtliche Ansprüche zu beurteilen, ist die höhere Grundentschädigung massgebend.
 d) * Die Festsetzung familienrechtlicher Unterhalts- und Unterstützungsbeiträge
-sowie partnerschaftsrechtlicher Unterhaltsbeiträge gelten als nicht vermögensrechtliche Streitsachen. Für güterrechtliche Ansprüche gelten dagegen die
-lit. a und c.
+sowie partnerschaftsrechtlicher Unterhaltsbeiträge und der Vorsorgeausgleich
+bei Scheidung und bei Auflösung der eingetragenen Partnerschaft gelten als
+nicht vermögensrechtliche Streitsachen. Für güterrechtliche Ansprüche gelten
+dagegen die Litera a und c.
 2
-Im Vollstreckungsverfahren sowie bei der Vertretung des Geschädigten für Zivilansprüche im Strafverfahren beträgt die Grundentschädigung 10–50 % der Ansätze
-gemäss Absatz 1. In den übrigen summarischen Verfahren sowie in einfachen Gesuchssachen beträgt die Grundentschädigung 25–100 % der Ansätze gemäss Absatz 1. *
-
-2
-
-291.150
+Im Vollstreckungsverfahren beträgt die Grundentschädigung 10–50 % der Ansätze
+gemäss Absatz 1. In den übrigen summarischen Verfahren sowie in einfachen Gesuchssachen beträgt die Grundentschädigung 25–100 % der Ansätze gemäss Absatz
+1. *
 § 4
 2. Streitwert
 1
@@ -113,16 +103,22 @@ Begehren wird auf die Ansprüche abgestellt, die in guten Treuen hätten geltend
 …*
 3
 …*
+2
+
+291.150
 4
-…*
 5
+
 …*
+…*
+
 § 5*
 
 …
 
 § 6*
 3. Ordentliche Zu- und Abschläge *
+1
 Durch die Grundentschädigung sind abgegolten: Instruktion, Aktenstudium, rechtliche Abklärungen, Korrespondenz und Telefongespräche sowie eine Rechtsschrift
 und die Teilnahme an einer behördlichen Verhandlung.
 2
@@ -131,28 +127,25 @@ Partei nicht während des ganzen Verfahrens, vermindert sich die Entschädigung
 gemäss den §§ 3–6 entsprechend den Minderleistungen des Anwaltes.
 3
 Für zusätzliche Rechtsschriften und Verhandlungen erhöht sich die Grundentschädigung um je 5–30 %. Überflüssige Eingaben fallen nicht in Betracht.
-1
-
 § 7*
 4. Ausserordentliche Zu- und Abschläge *
+1
 Erfordert ein Verfahren ausserordentliche Aufwendungen eines Anwaltes, z.B. in
 Rechnungsprozessen, Patentprozessen, Verfahren mit ausserordentlich umfangreichem oder fremdsprachigem Aktenmaterial, bei Vertretung mehrerer Klienten, in
 Verfahren, in denen ausländisches Recht in Frage steht, oder bei ausgedehnten Beweiserhebungen, kann die Entschädigung gemäss den §§ 3–6 um bis zu 50 % erhöht
 werden.
 2
 Erfordert ein Verfahren nur geringe Aufwendungen, vermindert sich die Entschädigung gemäss den §§ 3–6 um bis zu 50 %.
-1
-
 § 8*
 5. Rechtsmittelverfahren *
 Im Rechtsmittelverfahren beträgt die Entschädigung des Anwaltes je nach Aufwand 50–100 % des nach den Regeln für das erstinstanzliche Verfahren berechneten
 Betrags. *
-
 1
 
 3
 
 291.150
+
 2bis. Entschädigung in Verwaltungssachen *
 § 8a * 1. Entschädigung
 1
@@ -164,28 +157,26 @@ Beschwerdeverfahren:
 Streitwert bis Fr. 20'000.–
 Fr. 600.– bis Fr. 4'000.–
 2.
-Streitwert über Fr. 20'000.–
-bis Fr. 50'000.–
-Fr. 1'500.– bis Fr. 6'000.–
+Streitwert über Fr. 20'000.– bis Fr. 50'000.– Fr. 1'500.– bis Fr. 6'000.–
 3.
-Streitwert über Fr. 50'000.–
-bis Fr. 100'000.–
+Streitwert über Fr. 50'000.– bis
+Fr. 100'000.–
 Fr. 3'000.– bis Fr. 10'000.–
 4.
-Streitwert über Fr. 100'000.–
-bis Fr. 500'000.–
+Streitwert über Fr. 100'000.– bis
+Fr. 500'000.–
 Fr. 5'000.– bis Fr. 15'000.–
 5.
-Streitwert über Fr. 500'000.–
-bis Fr. 1'000'000.–
+Streitwert über Fr. 500'000.– bis
+Fr. 1'000'000.–
 Fr. 7'000.– bis Fr. 22'000.–
 6.
-Streitwert über Fr. 1'000'000.–
-bis Fr. 2'000'000.–
+Streitwert über Fr. 1'000'000.– bis
+Fr. 2'000'000.–
 Fr. 8'000.– bis Fr. 30'000.–
 7.
-Streitwert über Fr. 2'000'000.–
-bis Fr. 5'000'000.–
+Streitwert über Fr. 2'000'000.– bis
+Fr. 5'000'000.–
 Fr. 12'000.– bis Fr. 50'000.–
 8.
 über Fr. 5'000'000.–
@@ -196,28 +187,28 @@ Klageverfahren:
 Streitwert bis Fr. 20'000.–
 Fr. 1'800.– bis Fr. 6'000.–
 2.
-Streitwert über Fr. 20'000.–
-bis Fr. 50'000.–
+Streitwert über Fr. 20'000.– bis
+Fr. 50'000.–
 Fr. 3'000.– bis Fr. 10'000.–
 3.
-Streitwert über Fr. 50'000.–
-bis Fr. 100'000.–
+Streitwert über Fr. 50'000.– bis
+Fr. 100'000.–
 Fr. 5'000.– bis Fr. 15'000.–
 4.
-Streitwert über Fr. 100'000.–
-bis Fr. 500'000.–
+Streitwert über Fr. 100'000.– bis
+Fr. 500'000.–
 Fr. 8'000.– bis Fr. 30'000.–
 5.
-Streitwert über Fr. 500'000.–
-bis Fr. 1'000'000.–
+Streitwert über Fr. 500'000.– bis
+Fr. 1'000'000.–
 Fr. 10'000.– bis Fr. 40'000.–
 6.
-Streitwert über Fr. 1'000'000.–
-bis Fr. 2'000'000.–
+Streitwert über Fr. 1'000'000.– bis
+Fr. 2'000'000.–
 Fr. 16'000.– bis Fr. 60'000.–
 7.
-Streitwert über Fr. 2'000'000.–
-bis Fr. 5'000'000.–
+Streitwert über Fr. 2'000'000.– bis
+Fr. 5'000'000.–
 Fr. 24'000.– bis Fr. 100'000.–
 8.
 über Fr. 5'000'000.–
@@ -228,12 +219,14 @@ dem mutmasslichen Aufwand des Anwaltes, nach der Bedeutung und der Schwierigkeit
 3
 In Verfahren, die das Vermögen der Parteien weder direkt noch indirekt beeinflussen und wo das Bundesrecht die Berücksichtigung des Streitwerts untersagt, gelten
 die §§ 3 Abs. 1 lit. b und 6 ff. sinngemäss.
-4
-Sind im gleichen Verfahren vermögensrechtliche und nicht vermögensrechtliche
-Ansprüche zu beurteilen, gilt § 3 Abs. 1 lit. c sinngemäss.
+
 4
 
 291.150
+4
+
+Sind im gleichen Verfahren vermögensrechtliche und nicht vermögensrechtliche
+Ansprüche zu beurteilen, gilt § 3 Abs. 1 lit. c sinngemäss.
 § 8b * 2. Besondere Fälle
 1
 In Streitsachen, die einen ausserordentlichen Aufwand verursachen, kann der
@@ -257,29 +250,33 @@ In Strafsachen bemisst sich die Entschädigung nach dem angemessenen Zeitaufwand
 2bis
 Der Stundenansatz beträgt in der Regel Fr. 220.– und kann in einfachen Fällen
 bis auf Fr. 180.– reduziert und in schwierigen Fällen bis auf Fr. 250.– erhöht werden. Auslagen und Mehrwertsteuer werden separat entschädigt. *
+2ter
+Beim Einsatz von Anwaltspraktikantinnen und -praktikanten wird der Stundenansatz gemäss Absatz 2bis angemessen reduziert. *
 3
-Die Entschädigung in Strafsachen gilt auch für die amtliche Verteidigung und die
-Verbeiständung bezüglich zivilrechtlicher Ansprüche im Strafprozess. *
+Die Entschädigung in Strafsachen gilt auch für die Vertretung der Privatklägerschaft. *
+3bis
+Bei der amtlichen Verteidigung und der unentgeltlichen Vertretung der Privatklägerschaft beträgt der Stundenansatz in der Regel Fr. 200.– und kann in einfachen
+Fällen bis auf Fr. 180.– reduziert werden. Auslagen und Mehrwertsteuer werden
+separat entschädigt. *
 4
 Die Tätigkeiten des Anwaltes der ersten Stunde werden nach den Ansätzen in Absatz 2bis durch den Kanton entschädigt, wenn sich nach einer vorläufigen Festnahme
 durch die Polizei erweist, dass keine amtliche Verteidigung zu gewähren ist.
 Art. 135 Abs. 4 und 5 StPO gelten sinngemäss. *
 
+5
+
+291.150
 4. Unentgeltliche Rechtsvertretung *
 § 10
 1. Entschädigung
 1
-Die Entschädigung der unentgeltlichen Rechtsvertretung bemisst sich nach den
-§§ 3–9. *
+Die Entschädigung der unentgeltlichen Rechtsvertretung in Zivil- und Verwaltungssachen bemisst sich nach den §§ 3–8. *
 2
 …*
 § 11 *
 
 …
 
-5
-
-291.150
 § 12
 3. Verfahren
 1
@@ -308,7 +305,12 @@ Ersatzanspruch
 Neben der Entschädigung sind dem Anwalt sämtliche notwendigen Auslagen (Gerichts- und Betreibungskosten, Vorschüsse, Reisespesen, Porti, Telefon-, Telex- und
 Telefaxgebühren, Kopien usw.) zu ersetzen. Die Entscheidbehörde kann für den
 Auslagenersatz eine Pauschale festsetzen. *
+
+6
+
+291.150
 2
+
 Die Entschädigung für jeden gefahrenen Kilometer wird gemäss Verordnung über
 die Entschädigung von Funktionären des Staates für die Benützung von Privatautomobilen und Privatmotorrädern zu Dienstfahrten (Autoverordnung) vom 18. Dezember 1972 1) verrechnet.
 3
@@ -317,15 +319,8 @@ Die Entschädigung für eine kopierte Seite beträgt Fr. –.50. *
 6. Kostennote
 § 14 *
 
-1)
-
-6
-
 …
 
-AGS Bd. 8 S. 414; aufgehoben (AGS 2001 S. 20)
-
-291.150
 7. Schlussbestimmungen
 § 15 * 1. Anpassung an die Teuerung
 1
@@ -340,18 +335,34 @@ Inkrafttreten der letzten Änderung. *
 Mit dem Inkrafttreten dieses Dekretes sind alle ihm widersprechenden Bestimmungen aufgehoben, insbesondere
 a)
 der Tarif über die Entschädigung der Anwälte und Parteien in zivil-, verwaltungs-, versicherungs- und strafgerichtlichen Streitigkeiten vom 10. März
-1949 1);
+1949 2);
 b)
 das Dekret über die Gewährung eines Teuerungszuschlages zum Anwaltstarif
-vom 7. März 1972 2);
+vom 7. März 1972 3);
 c)
-die Verordnung über die Anpassung des Teuerungszuschlages zum Anwaltstarif vom 2. März 1981 3).
+die Verordnung über die Anpassung des Teuerungszuschlages zum Anwaltstarif vom 2. März 1981 4).
 § 17
 3. Übergangsbestimmung
 Dieses Dekret ist auf alle Verfahren und für das ganze Verfahren in derjenigen
 Instanz anwendbar, in welcher sie bei seinem Inkrafttreten hängig sind.
+1
+
+1)
+2)
+3)
+4)
+
+AGS Bd. 8 S. 414; aufgehoben (AGS 2001 S. 20)
+AGS Bd. 3 S. 607; Bd. 5 S. 245
+AGS Bd. 8 S. 71
+AGS Bd. 10 S. 345
+
+7
+
+291.150
 2
-Die Änderungen dieses Dekrets vom 10. November 1998 4) sind nicht anwendbar
+
+Die Änderungen dieses Dekrets vom 10. November 1998 1) sind nicht anwendbar
 auf Verfahren, die im Zeitpunkt des Inkrafttretens bereits vor einer Instanz hängig
 sind. *
 3
@@ -361,22 +372,6 @@ hängig sind. *
 4
 Die Änderungen dieses Dekrets vom 10. Mai 2011 sind nicht anwendbar auf Verfahren in derjenigen Instanz, bei welcher sie im Zeitpunkt des Inkrafttretens hängig
 sind. *
-1
-
-1)
-2)
-3)
-4)
-
-AGS Bd. 3 S. 607; Bd. 5 S. 245
-AGS Bd. 8 S. 71
-AGS Bd. 10 S. 345
-AGS 1998 S. 261
-
-7
-
-291.150
-
 § 18
 4. Inkrafttreten
 1
@@ -390,12 +385,14 @@ WÜRGLER
 Staatsschreiber
 i.V. SALM
 
-Inkrafttreten: 1. Januar 1988 1)
+Inkrafttreten: 1. Januar 1988 2)
 
 1)
+2)
 
 8
 
+AGS 1998 S. 261
 RRB vom 23. November 1987 (AGS Bd. 12 S. 401).
 
 291.150
@@ -613,8 +610,8 @@ geändert
 geändert
 geändert
 geändert
-totalrevidiert
 Titel geändert
+totalrevidiert
 totalrevidiert
 totalrevidiert
 geändert
@@ -677,8 +674,8 @@ AGS 2003 S.303
 AGS 2003 S. 303
 AGS 2003 S.303
 AGS2003 S. 303
-AGS 2003 S.303
 AGS 2003 S. 303
+AGS 2003 S.303
 AGS 2003 S. 303
 AGS 2003 S. 303
 AGS 2003 S. 303
@@ -738,6 +735,12 @@ Beschluss
 10.05.2011
 10.05.2011
 06.12.2011
+08.12.2015
+08.12.2015
+08.12.2015
+08.12.2015
+08.12.2015
+08.12.2015
 
 10
 
@@ -755,6 +758,12 @@ Inkrafttreten
 01.07.2011
 01.07.2011
 01.01.2013
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 
 Element
 § 8b
@@ -770,6 +779,12 @@ Titel 4.
 § 15 Abs. 1
 § 17 Abs. 4
 § 12 Abs. 1
+§ 3 Abs. 1, lit. d)
+§ 3 Abs. 2
+§ 9 Abs. 2ter
+§ 9 Abs. 3
+§ 9 Abs. 3bis
+§ 10 Abs. 1
 
 Änderung
 eingefügt
@@ -782,6 +797,12 @@ eingefügt
 geändert
 geändert
 geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
 geändert
 eingefügt
 geändert
@@ -800,6 +821,12 @@ AGS 2011/3-26
 AGS 2011/3-26
 AGS 2011/3-26
 AGS 2012/6-5
+AGS 2015/6-33
+AGS 2015/6-33
+AGS 2015/6-33
+AGS 2015/6-33
+AGS 2015/6-33
+AGS 2015/6-33
 
 291.150
 
@@ -833,6 +860,8 @@ Titel 2.
 § 3 Abs. 1, lit. b)
 § 3 Abs. 1, lit. c)
 § 3 Abs. 1, lit. d)
+§ 3 Abs. 1, lit. d)
+§ 3 Abs. 2
 § 3 Abs. 2
 § 3 Abs. 2
 § 4 Abs. 1
@@ -860,13 +889,11 @@ Titel 3.
 § 9 Abs. 2
 § 9 Abs. 2
 § 9 Abs. 2bis
+§ 9 Abs. 2ter
 § 9 Abs. 3
+§ 9 Abs. 3
+§ 9 Abs. 3bis
 § 9 Abs. 4
-Titel 4.
-§ 10 Abs. 1
-§ 10 Abs. 2
-§ 11
-§ 12 Abs. 1
 
 Beschluss
 23.03.2010
@@ -897,8 +924,10 @@ Beschluss
 10.05.2011
 26.08.2003
 14.11.2006
+08.12.2015
 26.08.2003
 23.03.2010
+08.12.2015
 23.03.2010
 23.03.2010
 23.03.2010
@@ -924,13 +953,11 @@ Beschluss
 26.08.2003
 10.05.2011
 10.05.2011
+08.12.2015
 10.05.2011
+08.12.2015
+08.12.2015
 10.05.2011
-10.05.2011
-10.05.2011
-10.11.1998
-23.03.2010
-23.03.2010
 
 Inkrafttreten
 01.01.2011
@@ -961,8 +988,10 @@ Inkrafttreten
 01.07.2011
 01.01.2004
 01.01.2007
+01.01.2016
 01.01.2004
 01.01.2011
+01.01.2016
 01.01.2011
 01.01.2011
 01.01.2011
@@ -988,13 +1017,11 @@ Inkrafttreten
 01.01.2004
 01.07.2011
 01.07.2011
+01.01.2016
 01.07.2011
+01.01.2016
+01.01.2016
 01.07.2011
-01.07.2011
-01.07.2011
-01.01.1999
-01.01.2011
-01.01.2011
 
 Änderung
 geändert
@@ -1028,6 +1055,8 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
 aufgehoben
 aufgehoben
 aufgehoben
@@ -1055,10 +1084,8 @@ eingefügt
 eingefügt
 eingefügt
 geändert
-geändert
-aufgehoben
-aufgehoben
-geändert
+eingefügt
+eingefügt
 
 AGS Fundstelle
 AGS 2010/5-8
@@ -1089,8 +1116,10 @@ AGS 2001 S.12
 AGS 2011/3-26
 AGS 2003 S. 303
 AGS 2006 S. 249
+AGS 2015/6-33
 AGS 2003 S.303
 AGS 2010/5-8
+AGS 2015/6-33
 AGS 2010/5-8
 AGS 2010/5-8
 AGS 2010/5-8
@@ -1116,18 +1145,22 @@ AGS 2011/3-26
 AGS 2003 S. 303
 AGS 2011/3-26
 AGS 2011/3-26
+AGS 2015/6-33
 AGS 2011/3-26
+AGS 2015/6-33
+AGS 2015/6-33
 AGS 2011/3-26
-AGS 2011/3-26
-AGS 2011/3-26
-AGS 1998 S. 264
-AGS 2010/5-8
-AGS 2010/5-8
 
 11
 
 291.150
 Element
+Titel 4.
+§ 10 Abs. 1
+§ 10 Abs. 1
+§ 10 Abs. 2
+§ 11
+§ 12 Abs. 1
 § 12 Abs. 1
 Titel 4bis.
 § 12a
@@ -1145,6 +1178,12 @@ Titel 4bis.
 12
 
 Beschluss
+10.05.2011
+10.05.2011
+08.12.2015
+10.11.1998
+23.03.2010
+23.03.2010
 06.12.2011
 10.11.1998
 10.11.1998
@@ -1160,6 +1199,12 @@ Beschluss
 10.05.2011
 
 Inkrafttreten
+01.07.2011
+01.07.2011
+01.01.2016
+01.01.1999
+01.01.2011
+01.01.2011
 01.01.2013
 01.01.1999
 01.01.1999
@@ -1176,6 +1221,12 @@ Inkrafttreten
 
 Änderung
 geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+geändert
 eingefügt
 eingefügt
 geändert
@@ -1190,6 +1241,12 @@ eingefügt
 eingefügt
 
 AGS Fundstelle
+AGS 2011/3-26
+AGS 2011/3-26
+AGS 2015/6-33
+AGS 1998 S. 264
+AGS 2010/5-8
+AGS 2010/5-8
 AGS 2012/6-5
 AGS 1998 S. 264
 AGS 1998 S. 264
