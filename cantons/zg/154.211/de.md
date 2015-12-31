@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "154.211"
 title: "Vollziehungsverordnung zum Gesetz über das Arbeitsverhältnis des Staatspersonals"
 lang: "de"
-version: "2015-07-18"
-source: "https://bgs.zg.ch/api/de/texts_of_law/154.211/versions/1453/show_as_json"
+version: "2016-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/154.211/versions/1486/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19814"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Vollziehungsverordnung zum Gesetz über das Arbeitsverhältnis des Staatspersona
 
 (Personalverordnung)
 
-Vom 12. Dezember 1994 (Stand 18. Juli 2015)
+Vom 12. Dezember 1994 (Stand 1. Januar 2016)
 
 Der Regierungsrat des Kantons Zug,
 
@@ -362,17 +362,7 @@ beschliesst:
 
 ###### § 31 \* …
 
-###### § 32 Reisechecks
-
-<sup>1</sup> Reisechecks werden mit einer Verbilligung von 20 % abgegeben.
-
-<sup>2</sup> Pro Kalenderjahr dürfen bezogen werden:
-
-- a) \* Von verheirateten oder in eingetragener Partnerschaft lebenden Mitarbeiterinnen und Mitarbeitern Reisechecks im Nennwert von Fr. 1000.–;
-- b) von ledigen Mitarbeiterinnen und Mitarbeitern sowie von Lehrlingen und Pensionierten Reisechecks im Nennwert von Fr. 800.–;
-- c) von Mitarbeiterinnen und Mitarbeitern, die nach den Vorschriften des Gesetzes über die Kinderzulage Anspruch auf Kinderzulagen haben, zusätzliche Reisechecks im Nennwert von Fr. 200.– für jedes Kind.
-
-<sup>3</sup> Bei Teilzeitarbeit oder Beginn bzw. Ende des Arbeitsverhältnisses während des Jahres besteht der Anspruch auf Reisechecks anteilsmässig nach Massgabe des Teilpensums bzw. der Beschäftigungsdauer. \*
+###### § 32 \* …
 
 ###### § 33 \* …
 
@@ -516,6 +506,7 @@ GS 24, 591
 | 07.07.2015 | 18.07.2015 | § 32 Abs. 3 | geändert | GS 2015/033 |
 | 07.07.2015 | 18.07.2015 | § 41 | aufgehoben | GS 2015/033 |
 | 07.07.2015 | 18.07.2015 | § 42 | aufgehoben | GS 2015/033 |
+| 25.08.2015 | 01.01.2016 | § 32 | aufgehoben | GS 2015/055 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -616,6 +607,7 @@ GS 24, 591
 | § 29a | 07.07.2015 | 18.07.2015 | eingefügt | GS 2015/033 |
 | § 30 | 04.10.2011 | 01.01.2012 | aufgehoben | GS 31, 301 |
 | § 31 | 04.10.2011 | 01.01.2012 | aufgehoben | GS 31, 301 |
+| § 32 | 25.08.2015 | 01.01.2016 | aufgehoben | GS 2015/055 |
 | § 32 Abs. 2, a) | 02.10.2007 | 01.01.2008 | geändert | GS 29, 349 |
 | § 32 Abs. 3 | 07.07.2015 | 18.07.2015 | geändert | GS 2015/033 |
 | § 33 | 04.10.2011 | 01.01.2012 | aufgehoben | GS 31, 301 |
