@@ -1,42 +1,42 @@
 ---
 jurisdiction: "FR"
 number: "631.12"
-title: "Gesetz über den Steuerfuss der direkten Kantonssteuern für die Steuerperiode 2015"
+title: "Gesetz über den Steuerfuss der direkten Kantonssteuern für die Steuerperiode 2016"
 lang: "fr"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/180736/fr"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/180739/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32091"
 format: "pdf"
 ---
 
 631.12
 Loi
-du 19 novembre 2014
+du 18 novembre 2015
 
 fixant le coefficient annuel des impôts cantonaux directs de
-la période fiscale 2015
+la période fiscale 2016
 
 Le Grand Conseil du canton de Fribourg
 Vu l’article 2 de la loi du 6 juin 2000 sur les impôts cantonaux directs
 (LICD) ;
-Vu le message du Conseil d’Etat du 6 octobre 2014 ;
+Vu le message du Conseil d’Etat du 6 octobre 2015 ;
 Sur la proposition de cette autorité,
 
 Décrète :
 Art. 1
 1 Le coefficient annuel des impôts sur le revenu et la fortune des personnes
-physiques de la période fiscale 2015 est fixé à 100 % des taux prévus aux
+physiques de la période fiscale 2016 est fixé à 100 % des taux prévus aux
 articles 37 al. 1 et 62 LICD.
-2 Le coefficient annuel des impôts à la source de la période fiscale 2015 est
+2 Le coefficient annuel des impôts à la source de la période fiscale 2016 est
 fixé à 100 % des taux prévus aux articles 81 à 84, 86 et 86a LICD.
 3 Le coefficient annuel des impôts sur le bénéfice et le capital des
-personnes morales et de l’impôt minimal de la période fiscale 2015 est fixé
+personnes morales et de l’impôt minimal de la période fiscale 2016 est fixé
 à 100 % des taux prévus aux articles 110, 113, 114, 121, 122, 126 et 130
 LICD.
 Art. 2
 1 Le Conseil d’Etat fixe la date d’entrée en vigueur de la présente loi. 1)
 2 La présente loi est soumise au referendum législatif. Elle n’est pas
 soumise au referendum financier.
-1) Date d’entrée en vigueur : 1er janvier 2015 (ACE 13.1.2015).
+1) Date d’entrée en vigueur : 1er janvier 2016 (ACE 12.1.2016).
 
 1
