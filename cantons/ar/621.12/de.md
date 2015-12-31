@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "621.12"
 title: "Gesetz über die steuerbegünstigten Arbeitsbeschaffungsreserven"
 lang: "de"
-version: "1989-01-01"
-source: "https://ar.clex.ch/api/de/texts_of_law/621.12/versions/245/show_as_json"
+version: "2016-01-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/621.12/versions/1009/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2053"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die steuerbegünstigten Arbeitsbeschaffungsreserven
 
 (ABRG)
 
-vom 24.04.1988 (Stand 01.01.1989)
+vom 24.04.1988 (Stand 01.01.2016)
 
 Die Landsgemeinde des Kantons Appenzell A.Rh.,
 
@@ -43,7 +43,7 @@ beschliesst:
 
 ###### Art. 4 Freigabe und Verwendung der Reservevermögen[^6]
 
-<sup>1</sup> Soweit das Bundesgesetz für die Freigabe der Reservevermögen durch die Bundesbehörden die Mitwirkung der Kantone vorsieht, gilt das Departement Volks- und Landwirtschaft als zuständige Behörde.
+<sup>1</sup> Soweit das Bundesgesetz für die Freigabe der Reservevermögen durch die Bundesbehörden die Mitwirkung der Kantone vorsieht, gilt das Departement Bau und Volkswirtschaft als zuständige Behörde. \*
 
 ###### Art. 5 Bemessung der Steuervergünstigung[^7]
 
@@ -86,12 +86,14 @@ Lf. Nr. / Abl. 278
 | Beschluss | Inkrafttreten | Element | Änderung | Lf. Nr. / Abl. |
 |---|---|---|---|---|
 | 24.04.1988 | 01.01.1989 | Erlass | Erstfassung | 278 |
+| 11.05.2015 | 01.01.2016 | Art. 4 Abs. 1 | geändert | 1287 / 2015, S. 588 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Lf. Nr. / Abl. |
 |---|---|---|---|---|
 | Erlass | 24.04.1988 | 01.01.1989 | Erstfassung | 278 |
+| Art. 4 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
 
 [^1]: SR 823.33
 [^2]: Vgl. Art. 1 BG
