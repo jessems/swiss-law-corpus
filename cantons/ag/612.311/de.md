@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "612.311"
 title: "Verordnung über die wirkungsorientierte Steuerung von Aufgaben und Finanzen"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/6210/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/6211/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1641"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über die wirkungsorientierte Steuerung von Aufgaben und
 Finanzen (VAF)
-Vom 5. Dezember 2012 (Stand 1. Januar 2015)
+Vom 5. Dezember 2012 (Stand 1. Januar 2016)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die §§ 36 Abs. 2, 42 Abs. 2, 44 und 45 des Gesetzes über die wirkungsorientierte Steuerung von Aufgaben und Finanzen (GAF) vom 5. Juni 2012 1), die
@@ -113,10 +113,11 @@ zweckmässig, können vereinfachte Bewertungssysteme mit pauschalierten Stundena
 
 § 7
 Kostenstellen und Kostenträger
-1
 Jeder Aufgabenbereich mit Globalbudget führt mindestens eine Kostenstelle.
 2
 Kostenträger sind die Leistungen und Vorhaben des Aufgabenbereichs.
+1
+
 § 8
 Kostenstufen
 Die Kosten sind gemäss den nachfolgenden 4 Stufen auszuweisen:
@@ -185,6 +186,7 @@ Herausgabe von Handbüchern zur Rechnungslegung und zum Rechnungswesen inklusive
 612.311
 e)
 f)
+
 g)
 
 Koordination und Unterstützung der zuständigen Instanzen in den Bereichen
@@ -221,27 +223,28 @@ Die zuständige Instanz kann diese Aufgaben delegieren. Bei einer Delegation
 Die zentrale Stelle für das Rechnungswesen ist die Ansprechstelle gegenüber dem
 DFR und der Finanzkontrolle.
 § 13
-Vergaben
+Vergaben und Ausgaben *
 1
 Eine Vergabe stellt die Erteilung eines Auftrags zur Lieferung oder Erstellung von
 Gütern sowie zur Erbringung von Dienstleistungen dar.
 2
-Die Vergabekompetenz bis Fr. 1 Mio. liegt bei den zuständigen Instanzen, darüber
-bei den beauftragten Instanzen.
+Die Vergabe- und Ausgabenkompetenz bis Fr. 1 Mio. liegt bei den zuständigen
+Instanzen, darüber bei den beauftragten Instanzen. *
 3
-Die zuständigen Instanzen regeln die Vergabekompetenz für ihre Aufgabenbereiche; sie informieren darüber die beauftragten Instanzen.
+Die zuständigen Instanzen regeln die Vergabe- und Ausgabenkompetenz für ihre
+Aufgabenbereiche; sie informieren darüber die beauftragten Instanzen. *
 4
-Bei der Spezialfinanzierung Strassenrechnung werden Vergaben gemäss Submissionsrecht über Fr. 5 Mio. dem Regierungsrat vorgelegt.
+Bei der Spezialfinanzierung Strassenrechnung werden Vergaben und Ausgaben
+über Fr. 5 Mio. dem Regierungsrat vorgelegt. *
 5
-Die bei Vergaben abzuschliessenden Verträge werden von den für die Vergabe
-zuständigen Stellen unterzeichnet. Die Verträge sind von mindestens zwei Personen
-zu unterschreiben.
+Die bei Vergaben und Ausgaben abzuschliessenden Verträge werden von den für
+die Vergabe beziehungsweise die Ausgabe zuständigen Stellen unterzeichnet. Die
+Verträge sind von mindestens zwei Personen zu unterschreiben. *
 § 14
 Anweisungen
+1
 Eine Anweisung stellt den Auftrag für eine Buchung zu Lasten oder zu Gunsten
 eines Kontos der Erfolgsrechnung, der Investitionsrechnung oder der Bilanz dar.
-1
-
 5
 
 612.311
@@ -308,6 +311,7 @@ die formelle sowie zeitliche Koordination der Vorlagen.
 
 § 18
 Budgetübertragungen
+1
 Übertragungen gemäss § 15 Abs. 1 GAF werden in der Regel drei Mal jährlich
 zusammen mit den Nachtrags- und Zusatzkrediten und dem Jahresabschluss vorgenommen.
 2
@@ -316,7 +320,6 @@ Differenzen entscheidet die beauftragte Instanz.
 3
 Sämtliche Übertragungen sind im Anhang zum Jahresbericht des Regierungsrats
 auszuweisen.
-1
 
 4. Verpflichtungskredit
 § 19
@@ -379,12 +382,12 @@ Darlehensverträge, Schuldbriefe und Beteiligungspapiere müssen dem DFR zur
 Aufbewahrung übergeben werden.
 § 24
 Guthaben
-1
 Die zuständigen Instanzen stellen die rechtzeitige Rechnungsstellung und die
 Überwachung der in Rechnung gestellten Forderungen sicher. Besondere Regelungen bleiben vorbehalten.
 2
 Zur gemeinsamen Erfüllung dieser Aufgaben können Kompetenzzentren gebildet
 werden.
+1
 
 8
 
@@ -496,9 +499,8 @@ vor der Projektgenehmigung und der Zusicherung des Kantonsbeitrags.
 7. Führungsunterstützung
 § 32
 Grundsatz und Zuständigkeiten
-Die Departemente und die Staatskanzlei stellen das Aufgaben- und Finanzcontrolling in ihren Aufgabenbereichen und Leistungsgruppen sicher; sie halten sich
-hierbei inhaltlich an die Vorgaben des Regierungsrats, technisch an die des DFR
-beziehungsweise der Staatskanzlei. Sie bezeichnen Ansprechpersonen für das Controlling.
+Die Departemente und die Staatskanzlei stellen das Aufgaben- und Finanzcontrolling in ihren Aufgabenbereichen und Leistungsgruppen sicher; sie halten sich hierbei
+inhaltlich an die Vorgaben des Regierungsrats, technisch an die des DFR beziehungsweise der Staatskanzlei. Sie bezeichnen Ansprechpersonen für das Controlling.
 2
 Das DFR erfüllt im Zusammenhang mit der Führungsunterstützung folgende Aufgaben:
 a)
@@ -624,11 +626,29 @@ Anhang 02
 
 02.07.2014
 17.12.2014
+03.08.2015
+03.08.2015
+03.08.2015
+03.08.2015
+03.08.2015
+03.08.2015
 
 01.01.2015
 01.01.2015
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 
 Anhang 03
+Anhang 03
+§ 13
+§ 13 Abs. 2
+§ 13 Abs. 3
+§ 13 Abs. 4
+§ 13 Abs. 5
 Anhang 03
 
 14
@@ -639,49 +659,91 @@ Name und Inhalt
 geändert
 Inhalt geändert
 Inhalt geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+Inhalt geändert
 
 AGS Fundstelle
 AGS 2014/1-2
 AGS 2014/5-4
 AGS 2014/5-4
 AGS 2015/1-5
+AGS 2015/6-11
+AGS 2015/6-11
+AGS 2015/6-11
+AGS 2015/6-11
+AGS 2015/6-11
+AGS 2015/6-11
 
 612.311
 
 Änderungstabelle - Nach Paragraph
 Element
+§ 13
+§ 13 Abs. 2
+§ 13 Abs. 3
+§ 13 Abs. 4
+§ 13 Abs. 5
 § 14 Abs. 5
 Anhang 02
 
 Beschluss
+03.08.2015
+03.08.2015
+03.08.2015
+03.08.2015
+03.08.2015
 03.07.2013
 02.07.2014
 
 Inkrafttreten
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 01.08.2013
 01.01.2015
 
 Anhang 03
 Anhang 03
+Anhang 03
 
 02.07.2014
 17.12.2014
+03.08.2015
 
 01.01.2015
 01.01.2015
+01.01.2016
 
 Änderung
+Titel geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 Name und Inhalt
 geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
 
 AGS Fundstelle
+AGS 2015/6-11
+AGS 2015/6-11
+AGS 2015/6-11
+AGS 2015/6-11
+AGS 2015/6-11
 AGS 2014/1-2
 AGS 2014/5-4
 AGS 2014/5-4
 AGS 2015/1-5
+AGS 2015/6-11
 
 15
 
@@ -1275,7 +1337,7 @@ Rechnung
 7
 
 612.311
-Anhang 3 1 (Stand 1. Januar 2015) 2
+Anhang 3 1 (Stand 1. Januar 2016)
 Liste der intern verrechneten Leistungen (§ 3 Abs. 2 VAF)
 Leistungsbezüger
 
@@ -1303,9 +1365,7 @@ Generalsekretariat
 BKS;
 Volksschule
 
-Gemeindebeiträge
-Massnahmen gegen
-häusliche Gewalt
+Gemeindebeiträge Massnahmen gegen häusliche Gewalt
 
 DVI;
 Generalsekretariat
@@ -1313,9 +1373,7 @@ Generalsekretariat
 DGS;
 Sozialdienst
 
-Gemeindebeiträge
-Massnahmen gegen
-häusliche Gewalt
+Gemeindebeiträge Massnahmen gegen häusliche Gewalt
 
 DVI;
 Generalsekretariat
@@ -1323,18 +1381,14 @@ Generalsekretariat
 DGS;
 Gesundheitsversorgung
 
-Gemeindebeiträge
-Massnahmen gegen
-häusliche Gewalt
+Gemeindebeiträge Massnahmen gegen häusliche Gewalt
 
 DVI;
 AWA
 
 DVI;
 Verrechnung Dienstleistungen
-Vollzug
-Arbeitslosenversicherungsgesetz
-(AVIG)
+Vollzug Arbeitslosenversicherungsgesetz (AVIG)
 
 DVI;
 DVI;
@@ -1342,7 +1396,6 @@ AWA
 Vollzug Arbeitslosenversicherungsgesetz (AVIG)
 
 1
-2
 
 Verrechnung Dienstleistungen
 
@@ -1352,30 +1405,44 @@ Arbeitslosenkasse
 
 DVI;
 Verrechnung Dienstleistungen
-Vollzug
-Arbeitslosenversicherungsgesetz
-(AVIG)
+Vollzug Arbeitslosenversicherungsgesetz (AVIG)
 
 DVI;
-Amt für Migration
-und Integration
+Öffentliche
+Arbeitslosenkasse
 
 DVI;
-AWA
+AWA Amtsleitung
+
+DVI;
+AWA Industrie- und
+Gewerbeaufsicht
+
+DVI;
+Verrechnung Dienstleistungen
+Vollzug Arbeitslosenversicherungsgesetz (AVIG)
 
 Verrechnung Dienstleistungen
-Integration
 
 Anhang 3 zur Verordnung über die wirkungsorientierte Steuerung von Aufgaben und
 Finanzen (VAF) vom 5. Dezember 2012 (SAR 612.311)
-AGS 2015/1-5
 
 1
 
 612.311
+
 Leistungsbezüger
 
 Leistungserbringer Leistung
+
+DVI;
+AWA Industrie- und
+Gewerbeaufsicht
+
+DVI;
+AWA Amtsleitung
+
+Verrechnung Dienstleistungen
 
 DVI;
 Amt für Migration
@@ -1393,13 +1460,12 @@ BVU;
 Tiefbau
 
 Verrechnung Nettoertrag der
-Verkehrssteuern an
-Strassenrechnung
+Verkehrssteuern an Strassenrechnung
 
-BKS; Abteilung
+BKS;
 Hochschulen
 
-BKS; Abteilung
+BKS;
 Hochschulen
 
 Verrechnung Aufwand an
@@ -1421,21 +1487,37 @@ Mittelschulen
 DFR;
 Immobilien Aargau
 
-Verwaltung und
-Bewirtschaftung Sportanlage
-Telli
+Verwaltung und Bewirtschaftung Sportanlage Telli
+
+BKS;
+Berufsbildung und
+Mittelschulen
+
+BKS;
+Volksschule
+
+Kostenanteil Case
+Management Lehrpersonen
+
+BKS;
+Kultur
+
+BVU;
+Landschaft und
+Gewässer
+
+Liegenschaftsunterhalt
+Naturama
 
 BKS;
 Sonderschulung,
-Heime und
-Werkstätten
+Heime und Werkstätten
 
 DFR,
 Statistik Aargau
 
-Spezialauswertungen
-sozialmedizinische
-Institutionen (SOMED)
+Spezialauswertungen sozialmedizinische Institutionen
+(SOMED)
 
 DFR;
 Immobilien
@@ -1463,9 +1545,7 @@ Finanzen
 DFR;
 Finanzen
 
-Zuweisung in
-Spezialfinanzierung
-Sonderlasten
+Zuweisung in Spezialfinanzierung Sonderlasten
 
 DFR;
 Finanzen
@@ -1476,24 +1556,33 @@ Finanzen
 Verrechnung Zinsaufwand an
 Sonderlasten
 
-DFR; Abteilung
+2
+
+612.311
+
+Leistungsbezüger
+
+Leistungserbringer Leistung
+
+DFR;
 Finanzen
 
-DFR; Abteilung
+DFR;
 Finanzen
 
 Verrechnung Aufwand an
 Swisslos-Fonds
 
-DFR; Abteilung
+DFR;
 Finanzen
 
-BKS; Kultur
+BKS;
+Kultur
 
 Gesuchsbearbeitung
 Swisslos-Fonds
 
-DFR
+DFR;
 Finanzen
 
 Finanzkontrolle
@@ -1509,12 +1598,13 @@ Informatik Aargau
 
 Servicelösung Steuerbezug
 
-2
+DFR;
+Steueramt
 
-612.311
-Leistungsbezüger
+DFR;
+Informatik Aargau
 
-Leistungserbringer Leistung
+Servicelösung Veranlagung
 
 DFR;
 Steueramt
@@ -1534,28 +1624,31 @@ Finanzausgleich mit Finanzausgleich juristische
 den Gemeinden
 Personen
 
-DFR;
-Landwirtschaft
-Aargau
-
-BVU;
-Landschaft und
-Gewässer
-
-Bundesanteil an
-Bewirtschaftungsverträge mit
-der Landwirtschaft
-
 DGS;
 Sozialdienst
 
 DGS;
 Asylwesen
 
-Verrechnung öffentliche
-Sozialhilfe (OSH) an
-anerkannte Flüchtlinge
-(Ausweis B)
+Verrechnung öffentliche Sozialhilfe (OSH) an anerkannte
+Flüchtlinge (Ausweis B)
+
+DGS;
+Sozialdienst
+
+DGS;
+AWA Amtsleitung
+
+Kostenanteil iiz aargau
+
+DGS;
+Sozialdienst
+
+DGS;
+Verrechnung Nebenkosten
+Raummiete
+Militär und
+Bevölkerungsschutz
 
 DGS;
 Gesundheitsschutz
@@ -1565,6 +1658,41 @@ Kantonspolizei
 
 Kantonale Notrufzentrale
 (KNZ)
+
+DGS;
+Gesundheitsschutz
+
+DVI;
+Kantonspolizei
+
+Verrechnung PolycomBetriebskosten/Geräte
+
+DGS;
+Gesundheitsversorgung
+
+DGS;
+Generalsekretariat
+
+Verrechnung IT-Kosten
+Clearingstelle
+
+DGS;
+Gesundheitsversorgung
+
+DGS;
+Gesundheitsversorgung
+
+Vollzugsaufwand
+Spezialfinanzierung
+Ausbildungsverpflichtung
+
+3
+
+612.311
+
+Leistungsbezüger
+
+Leistungserbringer Leistung
 
 DGS
 Verbraucherschutz
@@ -1576,16 +1704,6 @@ Gesetzlicher Kantonsanteil an
 Spezialfinanzierung
 Tierseuchen
 
-DGS
-Verbraucherschutz
-
-DGS
-Verbraucherschutz
-
-Finanzierung "Umsetzung
-Hundegesetz"durch einen Teil
-der Hundesteuer
-
 DGS;
 DVI;
 Kantonspolizei
@@ -1594,26 +1712,6 @@ Bevölkerungsschutz
 
 Kantonale Notrufzentrale
 (KNZ)
-
-BVU;
-Generalsekretariat
-
-BVU;
-Tiefbau
-
-Lohnanteil Landerwerb
-gemäss StrG § 5
-
-BVU;
-Umwelt
-
-DFR;
-Landwirtschaft
-Aargau
-
-Fördermassnahmen
-Schleppschlauch, Auszahlung
-durch Landwirtschaft Aargau
 
 BVU;
 Landschaft und
@@ -1644,12 +1742,13 @@ Kantonspolizei
 Leistungen der Kantonspolizei
 für Verkehrssicherheit
 
-3
+BVU;
+Tiefbau
 
-612.311
-Leistungsbezüger
+DVI;
+Kantonspolizei
 
-Leistungserbringer Leistung
+Verrechnung PolycomBetriebskosten/Geräte
 
 BVU;
 Tiefbau
@@ -1657,9 +1756,8 @@ Tiefbau
 DFR;
 Generalsekretariat
 
-Anteilmässiger
-Abschreibungsaufwand
-Projekt RESAP
+Anteilmässiger Abschreibungsaufwand Projekt
+RESAP
 
 BVU;
 Tiefbau
@@ -1693,9 +1791,7 @@ Tiefbau
 DFR;
 Immobilien Aargau
 
-Verwaltung und
-Bewirtschaftung von
-Strassenliegenschaften
+Verwaltung und Bewirtschaftung von Strassenliegenschaften
 
 BVU;
 Tiefbau
@@ -1733,16 +1829,22 @@ Rechtsabteilung
 iur. Beratung/Begleitung
 Rechtsabteilung
 
+4
+
+612.311
+
+Leistungsbezüger
+
+Leistungserbringer Leistung
+
 BVU;
 Tiefbau
 
 BVU;
 Verkehr
 
-Dienstleistungen
-Verkehrsplanung, externe
-Studien und projektbezogene
-Planungsaufwendungen
+Dienstleistungen Verkehrsplanung, externe Studien und
+projektbezogene Planungsaufwendungen
 
 BVU;
 Tiefbau
@@ -1751,6 +1853,15 @@ Finanzkontrolle
 
 Verrechnung
 Revisionstätigkeit
+
+GKA;
+Obergericht,
+Bezirksgerichte
+
+DVI;
+Staatsanwaltschaft
+
+Verrechnung Anklagegebühr
 
 Zuständige
 Instanzen gemäss
@@ -1773,4 +1884,4 @@ Informatik
 Annullationsgebühren
 Kursbesuche IT AG
 
-4
+5
