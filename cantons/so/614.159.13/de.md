@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "614.159.13"
 title: "Steuerverordnung Nr. 13 - Abzüge für Berufskosten"
 lang: "de"
-version: "2009-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/614.159.13/versions/3415/show_as_json"
+version: "2016-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/614.159.13/versions/4436/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15203"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Steuerverordnung Nr. 13: Abzüge für Berufskosten\*
 
-Vom 19.05.1987 (Stand 01.01.2009)
+Vom 19.05.1987 (Stand 01.01.2016)
 
 Der Regierungsrat des Kantons Solothurn
 
@@ -28,19 +28,21 @@ beschliesst:
 - a) die notwendigen Kosten für Fahrten zwischen Wohn- und Arbeitsstätte;
 - b) die notwendigen Mehrkosten für Verpflegung ausserhalb der Wohnstätte und bei Schichtarbeit im Rahmen von §§ 4 und 5 dieser Verordnung;
 - c) die übrigen für die Berufsausübung erforderlichen Kosten;
-- d) die mit dem Beruf zusammenhängenden Weiterbildungs- und Umschulungskosten.
+- d)\* …
 
 <sup>2</sup> …\*
 
+<sup>3</sup> Die Berufskosten können nur abgezogen werden, soweit der Arbeitgeber die entsprechenden Auslagen nicht vergütet.\*
+
 ###### § 2 II. Pauschalabzüge
 
-<sup>1</sup> In dieser Verordnung werden Pauschalansätze für die Berufskosten nach § 1 Absatz 1 Buchstaben a - c festgelegt. Bei den Weiterbildungs- und Umschulungskosten kann nur der tatsächliche Aufwand abgezogen werden.\*
+<sup>1</sup> Diese Verordnung legt für den Abzug der Berufskosten Pauschalansätze fest. Die Pauschalabzüge werden ohne besonderen Nachweis gewährt.\*
 
-<sup>2</sup> Die Pauschalabzüge können nur beansprucht werden, soweit entsprechende Auslagen vom Arbeitgeber nicht vergütet werden.
+<sup>2</sup> …\*
 
 <sup>3</sup> Die Pauschalabzüge, die nicht im Verhältnis zum Einkommen festgesetzt werden, sind angemessen zu kürzen, wenn die unselbständige Erwerbstätigkeit bloss während eines Teils des Jahres, als Teilzeitarbeit oder im Nebenberuf ausgeübt wird. Für die Dauer der Arbeitslosigkeit wird der Abzug nach § 6 dieser Verordnung nicht gekürzt.\*
 
-<sup>4</sup> Die Pauschalabzüge werden ohne besonderen Nachweis gewährt. Verlangt der Steuerpflichtige höhere Abzüge, so hat er die entsprechenden tatsächlichen Auslagen nachzuweisen. Für die Mehrkosten auswärtiger Verpflegung und für Schichtarbeit gelten in jedem Fall die Ansätze nach §§ 4 und 5 dieser Verordnung.
+<sup>4</sup> Anstelle des Pauschalabzuges können die Steuerpflichtigen die übrigen für die Berufsausübung erforderlichen Kosten nach § 1 Absatz 1 Buchstabe c bzw. § 6 nach tatsächlichem Aufwand abziehen. In diesem Fall sind die gesamten Auslagen und deren berufliche Notwendigkeit nachzuweisen.\*
 
 <sup>5</sup> Die Pauschalabzüge gelten auch für den unselbständigerwerbenden Ehegatten. Bei Mitarbeit im Beruf oder im Betrieb des Ehegatten sind die Abzüge aber nur zulässig, wenn ein Arbeitsverhältnis nachgewiesen werden kann, das den Rahmen der ehelichen Beistandspflicht eindeutig übersteigt.
 
@@ -62,7 +64,7 @@ beschliesst:
 
 <sup>3</sup> Wenn der Steuerpflichtige das Motorrad oder das Privatauto zur Berufsausübung benützen muss, können die Kosten der beruflichen Fahrten nach den Ansätzen von Absatz 1 Buchstabe d abgezogen werden, soweit die Kosten nicht vom Arbeitgeber vergütet werden.
 
-<sup>4</sup> Steuerpflichtige, die in einer Steuerperiode den Abzug der tatsächlichen Fahrtkosten geltend machen, können in den folgenden vier Steuerperioden nicht mehr den Pauschalabzug beanspruchen.\*
+<sup>4</sup> …\*
 
 ###### § 4 2. Mehrkosten für Verpflegung und bei Schichtarbeit
 
@@ -91,19 +93,9 @@ beschliesst:
 
 <sup>2</sup> Als übrige Berufskosten, die in der Pauschale enthalten sind, gelten insbesondere die Auslagen für Berufswerkzeuge (inkl. EDV-Hard- und Software), Fachliteratur, privates Arbeitszimmer, Berufskleider, besonderen Schuh- und Kleiderverschleiss sowie die Mehrauslagen bei Schwerarbeit.
 
-<sup>3</sup> Die Kosten des privaten Arbeitszimmers können Steuerpflichtige abziehen, die nachweisbar ein Zimmer ihrer Privatwohnung hauptsächlich und regelmässig für ihre Berufsarbeit benützen müssen, weil am Arbeitsort kein entsprechender Raum zur Verfügung steht. Abziehbar sind die Aufwendungen für Miete beziehungsweise der Anteil Mietwert sowie die Kosten für Heizung, Beleuchtung und Reinigung. Wer die tatsächlichen Kosten des Arbeitszimmers abzieht, kann die Pauschale nach Absatz 1 nicht beanspruchen.
+<sup>3</sup> Die Kosten des privaten Arbeitszimmers können Steuerpflichtige abziehen, die nachweisbar ein Zimmer ihrer Privatwohnung hauptsächlich und regelmässig für ihre Berufsarbeit benützen müssen, weil am Arbeitsort kein entsprechender Raum zur Verfügung steht. Abziehbar sind die Aufwendungen für Miete beziehungsweise der Anteil Mietwert sowie die Kosten für Heizung, Beleuchtung und Reinigung.\*
 
-###### § 6<sup>bis</sup>\* 5. Weiterbildungs- und Umschulungskosten
-
-<sup>1</sup> Als Weiterbildungskosten können die Aufwendungen für jene Weiterbildung abgezogen werden, die objektiv mit der gegenwärtigen Berufsausübung zusammenhängt, zur Erhaltung und Sicherung der beruflichen Stellung und dem beruflichen Fortkommen dient.
-
-<sup>2</sup> Nicht abgezogen werden können die Kosten der Erstausbildung sowie der Weiterbildung, die Voraussetzung ist für den Aufstieg in eine eindeutig höhere Berufsstellung.
-
-<sup>3</sup> Als Umschulungskosten können die Aufwendungen für die durch äussere Umstände veranlasste Umschulung auf einen neuen Beruf im Hinblick auf eine spätere hauptberufliche Tätigkeit abgezogen werden.\*
-
-<sup>4</sup> Voraussetzung ist eine abgeschlossene Erstausbildung in einem öffentlich anerkannten Beruf (abgeschlossenes Studium, Lehrabschluss) oder eine Anlehre mit mindestens 3jähriger Tätigkeit im angelernten Beruf.
-
-<sup>5</sup> Weiterbildungs- und Umschulungskosten können nicht abgezogen werden, soweit sie von Dritten (Arbeitgeber, Arbeitslosenversicherung, Invalidenversicherung) getragen werden oder durch Stipendien gedeckt sind.
+###### § 6<sup>bis</sup>\* …
 
 ###### § 7 IV. Unkosten bei Nebenerwerb
 
@@ -165,6 +157,14 @@ GS 90, 865
 | 23.09.2008 | 01.01.2009 | § 3 Abs. 1, d), 1. | geändert | - |
 | 23.09.2008 | 01.01.2009 | § 3 Abs. 1, d), 5. | geändert | - |
 | 23.09.2008 | 01.01.2009 | § 6 Abs. 1 | geändert | - |
+| 31.08.2015 | 01.01.2016 | § 1 Abs. 1, d) | aufgehoben | GS 2015, 39 |
+| 31.08.2015 | 01.01.2016 | § 1 Abs. 3 | eingefügt | GS 2015, 39 |
+| 31.08.2015 | 01.01.2016 | § 2 Abs. 1 | geändert | GS 2015, 39 |
+| 31.08.2015 | 01.01.2016 | § 2 Abs. 2 | aufgehoben | GS 2015, 39 |
+| 31.08.2015 | 01.01.2016 | § 2 Abs. 4 | geändert | GS 2015, 39 |
+| 31.08.2015 | 01.01.2016 | § 3 Abs. 4 | aufgehoben | GS 2015, 39 |
+| 31.08.2015 | 01.01.2016 | § 6 Abs. 3 | geändert | GS 2015, 39 |
+| 31.08.2015 | 01.01.2016 | § 6<sup>bis</sup> | aufgehoben | GS 2015, 39 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -173,15 +173,21 @@ GS 90, 865
 | Erlass | 19.05.1987 | 01.01.1987 | Erstfassung | GS 90, 865 |
 | Erlasstitel | 26.10.1994 | 01.01.1995 | geändert | - |
 | § 1 Abs. 1 | 26.10.1994 | 01.01.1995 | geändert | - |
+| § 1 Abs. 1, d) | 31.08.2015 | 01.01.2016 | aufgehoben | GS 2015, 39 |
 | § 1 Abs. 2 | 22.08.2000 | 01.01.2001 | aufgehoben | - |
+| § 1 Abs. 3 | 31.08.2015 | 01.01.2016 | eingefügt | GS 2015, 39 |
 | § 2 Abs. 1 | 26.10.1994 | 01.01.1995 | geändert | - |
+| § 2 Abs. 1 | 31.08.2015 | 01.01.2016 | geändert | GS 2015, 39 |
+| § 2 Abs. 2 | 31.08.2015 | 01.01.2016 | aufgehoben | GS 2015, 39 |
 | § 2 Abs. 3 | 22.08.2000 | 01.01.2001 | geändert | - |
+| § 2 Abs. 4 | 31.08.2015 | 01.01.2016 | geändert | GS 2015, 39 |
 | § 3 Abs. 1, b) | 22.08.2000 | 01.01.2001 | geändert | - |
 | § 3 Abs. 1, c) | 23.09.2008 | 01.01.2009 | geändert | - |
 | § 3 Abs. 1, d), 1. | 23.09.2008 | 01.01.2009 | geändert | - |
 | § 3 Abs. 1, d), 5. | 23.09.2008 | 01.01.2009 | geändert | - |
 | § 3 Abs. 2 | 23.09.1997 | 01.01.1998 | geändert | - |
 | § 3 Abs. 4 | 22.08.2000 | 01.01.2001 | geändert | - |
+| § 3 Abs. 4 | 31.08.2015 | 01.01.2016 | aufgehoben | GS 2015, 39 |
 | § 4 Abs. 1 | 22.08.2000 | 01.01.2001 | geändert | - |
 | § 4 Abs. 1, a) | 30.10.2006 | 01.01.2007 | geändert | - |
 | § 4 Abs. 1, b) | 30.10.2006 | 01.01.2007 | geändert | - |
@@ -192,7 +198,9 @@ GS 90, 865
 | § 5 Abs. 1, b) | 09.09.1991 | 01.01.1992 | geändert | - |
 | § 6 | 26.10.1994 | 01.01.1995 | totalrevidiert | - |
 | § 6 Abs. 1 | 23.09.2008 | 01.01.2009 | geändert | - |
+| § 6 Abs. 3 | 31.08.2015 | 01.01.2016 | geändert | GS 2015, 39 |
 | § 6<sup>bis</sup> | 26.10.1994 | 01.01.1995 | eingefügt | - |
+| § 6<sup>bis</sup> | 31.08.2015 | 01.01.2016 | aufgehoben | GS 2015, 39 |
 | § 6<sup>bis</sup> Abs. 3 | 22.08.2000 | 01.01.2001 | geändert | - |
 | § 7 Abs. 1 | 30.10.2006 | 01.01.2007 | geändert | - |
 | § 7 Abs. 4 | 22.09.1992 | 01.01.1993 | geändert | - |
