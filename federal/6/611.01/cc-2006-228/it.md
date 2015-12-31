@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/228"
 title: "Ordinanza del 5 aprile 2006 sulle finanze della Confederazione (OFC)"
 short: "OFC"
 lang: "it"
-version: "2015-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/228/20150101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-228-20150101-it-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/228/20160101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-228-20160101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,12 +16,11 @@ sulle finanze della Confederazione
 611.01
 
 (OFC)
-del 5 aprile 2006 (Stato 1° gennaio 2015)
+del 5 aprile 2006 (Stato 1° gennaio 2016)
 
 Il Consiglio federale svizzero,
-vista la legge federale del 7 ottobre 20051 sulle finanze della Confederazione (LFC);
-visto l’articolo 27e capoverso 7 della legge del 24 marzo 20002 sul personale
-federale (LPers),3
+vista la legge federale del 7 ottobre 20051 sulle finanze della Confederazione
+(LFC),2
 ordina:
 
 Capitolo 1: Consuntivo della Confederazione
@@ -30,17 +29,63 @@ Art. 1
 Campo di applicazione
 (art. 2 LFC)
 
-1 Le disposizioni della presente ordinanza riguardanti le unità amministrative si
+1 Sempre che la legge e l’ordinanza non dispongano altrimenti, le disposizioni della
 
-applicano per analogia all’Assemblea federale, ai tribunali della Confederazione,
-alle commissioni di arbitrato e di ricorso, nonché al Consiglio federale, sempre che
-la legge e l’ordinanza non dispongano altrimenti.
+presente ordinanza riguardanti le unità amministrative si applicano per analogia:
+a.
+
+all’Assemblea federale;
+
+b.
+
+ai tribunali della Confederazione;
+
+c.
+
+alle commissioni di arbitrato e di ricorso;
+
+d.
+
+al Ministero pubblico della Confederazione;
+
+e.
+
+all’autorità di vigilanza sul Ministero pubblico della Confederazione;
+
+f.
+
+al Consiglio federale.3
+
 2 È fatta salva la posizione speciale dell’Assemblea federale, dei tribunali della
 
 Confederazione, del Controllo federale delle finanze (Controllo delle finanze), del
 Ministero pubblico della Confederazione e dell’autorità di vigilanza sul Ministero
 pubblico della Confederazione di cui all’articolo 142 capoversi 2 e 3 della legge del
 13 dicembre 20024 sul Parlamento (LParl).5
+
+RU 2006 1295
+1
+RS 611.0
+2
+Nuovo testo giusta il n. I dell’O del 14 ott. 2015 (Ottimizzazione del Nuovo modello
+contabile e del Nuovo modello di gestione dell’Amministrazione federale), in vigore dal
+1° gen. 2016 (RU 2015 4019).
+3
+Nuovo testo giusta il n. I dell’O del 14 ott. 2015 (Ottimizzazione del Nuovo modello
+contabile e del Nuovo modello di gestione dell’Amministrazione federale), in vigore dal
+1° gen. 2016 (RU 2015 4019).
+4
+RS 171.10
+5
+Nuovo testo giusta il n. I dell’O dell’11 mar. 2011, in vigore dal 1° mag. 2011
+(RU 2011 1387).
+
+1
+
+611.01
+
+Gestione finanziaria
+
 Art. 2
 
 Conti speciali
@@ -52,192 +97,154 @@ b.
 
 la Regia federale degli alcool;
 
-RU 2006 1295
-1
-RS 611.0
-2
-RS 172.220.1
-3
-Nuovo testo giusta il n. III dell’O del 7 giu. 2013, in vigore dal 1° lug. 2013
-(RU 2013 1617).
-4
-RS 171.10
-5
-Nuovo testo giusta il n. I dell’O dell’11 mar. 2011, in vigore dal 1° mag. 2011
-(RU 2011 1387).
-6
-Abrogata dall’art. 39 n. 2 dell’O del 5 dic. 2014 sulle finanze e sulla contabilità nel settore
-dei PF, con effetto dal 1° gen. 2015 (RU 2014 4579).
+c.7
 
-1
+il Fondo per l’infrastruttura ferroviaria;
 
-611.01
-c.
-
-Gestione finanziaria
-
-il Fondo per i grandi progetti ferroviari;
-
-d.7 il fondo infrastrutturale.
-Art. 3
-
-Allegato al conto annuale
-(art. 10 lett. d LFC)
-
-L’allegato al conto annuale contiene ulteriori indicazioni segnatamente su:
-a.
-
-le modifiche ai principi dell’iscrizione a bilancio e della valutazione e le relative ripercussioni;
-
-b.
-
-la situazione dei rischi e la loro gestione;
-
-c.
-
-il freno all’indebitamento;
-
-d.
-
-gli impegni e crediti eventuali;
-
-e.
-
-le assegnazioni e gli impegni di natura finanziaria;
-
-f.
-
-le partecipazioni della Confederazione ad aziende e istituti (specchietto delle
-partecipazioni);
-
-g.8 gli accantonamenti;
-h.9 le limitazioni temporali.
+d.8 il fondo infrastrutturale.
+Art. 39
 
 Capitolo 2: Gestione globale delle finanze federali
 Sezione 1: Pianificazione finanziaria e limiti di spesa
-Art. 4
+Art. 410
 
 Oggetto e obiettivi della pianificazione finanziaria
 (art. 19 LFC)
 
-1 Mediante la pianificazione finanziaria il Consiglio federale regola e controlla il
+1 Mediante la pianificazione finanziaria il Consiglio federale regola il fabbisogno di
 
-fabbisogno di finanziamento a medio termine e le spese. La pianificazione prende in
-considerazione lo sviluppo economico e indica come il fabbisogno di finanziamento
-e le spese possano essere coperti sulla base dei ricavi presumibili.
+finanziamento a medio termine e le spese. La pianificazione prende in considerazione lo sviluppo economico e indica come il fabbisogno di finanziamento e le spese
+possano essere coperti sulla base dei ricavi presumibili.
 2 La pianificazione finanziaria è intesa a:
-
-7
-8
-9
-
-2
 
 a.
 
-garantire la stretta connessione con la pianificazione materiale per articolazione e contenuto;
+essere strettamente connessa alla pianificazione dei compiti e delle prestazioni;
 
 b.
 
-creare le condizioni per preventivi conformi al freno all’indebitamento e tenere conto delle opzioni di politica finanziaria dell’Assemblea federale;
+creare le condizioni per preventivi conformi al freno all’indebitamento e
+tenere conto delle opzioni di politica finanziaria dell’Assemblea federale;
 
 c.
 
 indicare in base a un ordine di priorità come i compiti dello Stato possano
 essere finanziati.
 
-Introdotta dal n. I dell’O del 5 dic. 2008, in vigore dal 1° gen. 2009 (RU 2008 6455).
-Introdotta dal n. I dell’O del 5 dic. 2008, in vigore dal 1° gen. 2009 (RU 2008 6455).
-Introdotta dal n. I dell’O del 5 dic. 2008, in vigore dal 1° gen. 2009 (RU 2008 6455).
-
-Finanze della Confederazione. O
-
-Art. 5
-
-611.01
-
-Contenuto e articolazione dei piani finanziari
-(art. 19 LFC)
-
-1 I piani finanziari indicano in particolare le ripercussioni finanziarie presumibili:
+3 Essa prende in considerazione in particolare le ripercussioni finanziarie presumibili:
 
 a.
 
+6
+7
+
+8
+9
+
+10
+
+2
+
 degli atti normativi, delle decisioni finanziarie e delle assegnazioni dotati di
 efficacia giuridica;
+Abrogata dall’art. 39 n. 2 dell’O del 5 dic. 2014 sulle finanze e sulla contabilità nel settore
+dei PF, con effetto dal 1° gen. 2015 (RU 2014 4579).
+Nuovo testo giusta il n. I dell’O del 14 ott. 2015 (Ottimizzazione del Nuovo modello
+contabile e del Nuovo modello di gestione dell’Amministrazione federale), in vigore dal
+1° gen. 2016 (RU 2015 4019).
+Introdotta dal n. I dell’O del 5 dic. 2008, in vigore dal 1° gen. 2009 (RU 2008 6455).
+Abrogato dal n. I dell’O del 14 ott. 2015 (Ottimizzazione del Nuovo modello contabile e
+del Nuovo modello di gestione dell’Amministrazione federale), con effetto dal
+1° gen. 2016 (RU 2015 4019).
+Nuovo testo giusta il n. I dell’O del 14 ott. 2015 (Ottimizzazione del Nuovo modello
+contabile e del Nuovo modello di gestione dell’Amministrazione federale), in vigore dal
+1° gen. 2016 (RU 2015 4019).
+
+Finanze della Confederazione. O
 
 b.
 
-dei progetti adottati dalla Camera prioritaria;
+611.01
+
+degli atti normativi accolti dall’Assemblea federale ma non ancora dotati di
+efficacia giuridica;
 
 c.
+
+dei progetti di atti normativi accolti dalla Camera prioritaria;
+
+d.
+
+dei progetti di atti normativi sottoposti da una commissione parlamentare a
+una Camera;
+
+e.
 
 dei messaggi adottati dal Consiglio federale a destinazione dell’Assemblea
 federale.
 
-2 I progetti posti in consultazione dal Consiglio federale sono presi in considerazione
+4 I progetti posti in consultazione sono presi in considerazione nella pianificazione
 
-nella pianificazione finanziaria solo se la loro portata finanziaria può essere stimata.
-3 I piani finanziari devono essere articolati per settori di compiti e istituzioni, in
+finanziaria solo se la loro portata finanziaria può essere stimata.
+Art. 511
 
-modo da garantire la comparabilità con il preventivo e il consuntivo della Confederazione.
-4 Per ogni settore di compiti i piani finanziari contengono dati su:
+Piano finanziario di legislatura
+(art. 19 LFC)
+
+1 Il piano finanziario di legislatura presenta:
 
 a.
 
-le basi giuridiche;
+lo sviluppo finanziario presumibile durante la legislatura;
 
 b.
+
+le prospettive finanziarie a medio termine nonché le priorità a medio termine
+del Consiglio federale in materia di politica fiscale e di politica delle uscite;
+
+c.
+
+le prospettive finanziarie a lungo termine nonché gli scenari di sviluppo per
+determinati settori di compiti.
+
+2 La
+
+presentazione dello sviluppo finanziario durante la legislatura comprende
+indicazioni per ogni settore di compiti, concernenti segnatamente:
+a.
 
 gli obiettivi e le strategie;
 
-c.
+b.
 
 il fabbisogno di finanziamento;
 
-d.
-
-lo sviluppo generale, comprese le deroghe sostanziali al piano finanziario
-precedente;
-
-e.
-
-eventuali misure di gestione e correttivi.
-
-Art. 6
-
-Competenze e procedure della pianificazione finanziaria
-(art. 19 LFC)
-
-1 Il Consiglio federale emana istruzioni per:
-
-a.
-
-l’elaborazione del piano finanziario della legislatura;
-
-b.
-
-la rielaborazione della pianificazione finanziaria durante la legislatura;
-
 c.
 
-l’allestimento delle prospettive di bilancio per gli anni seguenti.
+le riforme previste dal programma di legislatura e le conseguenze finanziarie
+che ne derivano.
 
-2 Le unità amministrative stimano le spese e i ricavi, nonché le uscite e le entrate per
+3 Gli scenari di sviluppo per determinati settori di compiti si estendono per numerosi
 
-gli investimenti conformemente alla pianificazione materiale nel proprio settore di
-compiti. Al riguardo prendono in considerazione le opzioni finanziarie di queste
-istruzioni.
-3 Le disposizioni sull’allestimento e i principi del preventivo (art. 18 e 19), nonché
+anni oltre la legislatura e sono elaborati sulla base dell’evoluzione a lungo termine
+delle finanze di tutti e tre i livelli statali, nonché delle assicurazioni sociali.
+4 La Cancelleria federale e l’Amministrazione federale delle finanze (Amministra-
 
-sul calcolo e l’esame delle domande di credito per il preventivo (art. 21 e 22) si
-applicano per analogia.
-Art. 7
+zione delle finanze) provvedono congiuntamente a coordinare quanto a materia e
+durata il programma di legislatura con il piano finanziario di legislatura (art. 146
+cpv. 4 LParl12).
+5 Di regola entro sei mesi dall’adozione del messaggio sul programma di legislatura,
 
-Piano finanziario della legislatura
-(art. 19 LFC)
+il Consiglio federale sottopone all’Assemblea federale decisioni finanziarie pluriennali e periodiche di portata rilevante.
 
-1 La Cancelleria federale e l’Amministrazione federale delle finanze (Amministrazione delle finanze) provvedono congiuntamente all’interconnessione materiale e
+11
+
+12
+
+Nuovo testo giusta il n. I dell’O del 14 ott. 2015 (Ottimizzazione del Nuovo modello
+contabile e del Nuovo modello di gestione dell’Amministrazione federale), in vigore dal
+1° gen. 2016 (RU 2015 4019).
+RS 171.10
 
 3
 
@@ -245,27 +252,30 @@ Piano finanziario della legislatura
 
 Gestione finanziaria
 
-temporale delle opzioni della politica governativa e del piano finanziario della
-legislatura (art. 146 cpv. 2 LParl10).
-2 Di regola entro sei mesi dal messaggio sul programma di legislatura, il Consiglio
+Art. 613
 
-federale sottopone all’Assemblea federale decisioni finanziarie pluriennali e periodiche di portata rilevante.11
-Art. 8
-
-Scenari di sviluppo
+Piano integrato dei compiti e delle finanze
 (art. 19 LFC)
 
-1 Per completare la pianificazione finanziaria il Consiglio federale sottopone perio-
+1 Per il piano integrato dei compiti e delle finanze (PICF) annuale, si applicano per
 
-dicamente, ma almeno ogni quattro anni, scenari di sviluppo a lungo termine per
-determinati settori di compiti.
-2 Gli scenari di sviluppo si estendono su vari anni del periodo del piano finanziario e
+analogia le disposizioni concernenti:
+a.
 
-sono elaborati sulla base dello sviluppo a lungo termine delle finanze di tutti e tre i
-livelli statali, nonché delle assicurazioni sociali.
-3 Gli scenari di sviluppo indicano tendenze di sviluppo con le loro conseguenze
+l’allestimento e i principi del preventivo (art. 18 e 19);
 
-finanziare, nonché possibili misure di gestione e correttivi.
+b.
+
+il calcolo e la verifica delle domande di credito per il preventivo (art. 21 e
+22);
+
+c.
+
+i preventivi globali, i gruppi di prestazioni e i singoli crediti (art. 27a–27c).
+
+2 Il Consiglio federale emana istruzioni sugli articoli 4–6.
+
+Art. 7 e 814
 Art. 9
 
 Limite di spesa
@@ -301,13 +311,19 @@ dall’Assemblea federale.
 
 le, mediante un decreto federale semplice, di modificare la ripartizione tra i crediti
 d’impegno all’interno di un credito complessivo.
-10
-11
+
+13
+
+14
 
 4
 
-RS 171.10
-Introdotto dal n. I dell’O del 5 dic. 2008, in vigore dal 1° gen. 2009 (RU 2008 6455).
+Nuovo testo giusta il n. I dell’O del 14 ott. 2015 (Ottimizzazione del Nuovo modello
+contabile e del Nuovo modello di gestione dell’Amministrazione federale), in vigore dal
+1° gen. 2016 (RU 2015 4019).
+Abrogati dal n. I dell’O del 14 ott. 2015 (Ottimizzazione del Nuovo modello contabile e
+del Nuovo modello di gestione dell’Amministrazione federale), con effetto dal
+1° gen. 2016 (RU 2015 4019).
 
 Finanze della Confederazione. O
 
@@ -317,8 +333,7 @@ Finanze della Confederazione. O
 grazie alla quale il Consiglio federale o l’unità amministrativa può, nell’ambito
 dell’obiettivo delineato dall’Assemblea federale, liberare singoli crediti d’impegno
 sino all’importo del credito stanziato.
-6 Il credito annuo di assegnazione è l’autorizzazione, conferita attraverso il preventivo, di assegnare determinate prestazioni finanziarie durante l’anno di preventivo e
-nell’ambito del credito stanziato.
+6 ... 15
 
 Art. 11
 
@@ -367,15 +382,20 @@ Stanziamento e procedura
 particolare sia congiuntamente con il preventivo o le sue aggiunte.
 2 Le domande di crediti d’impegno per fondi o per costruzioni sono rette dall’ordi-
 
-nanza dell’Assemblea federale del 18 giugno 200412 concernente le domande di
+nanza dell’Assemblea federale del 18 giugno 200416 concernente le domande di
 crediti d’impegno per acquisti di fondi o per costruzioni.
 3 In difetto di disposizioni in atti normativi speciali, spetta all’Amministrazione delle
 
 finanze determinare, sentite le unità amministrative interessate e il dipartimento, in
 quale forma il credito d’impegno deve essere domandato.
 
-12
+15
 
+16
+
+Abrogato dal n. I dell’O del 14 ott. 2015 (Ottimizzazione del Nuovo modello contabile e
+del Nuovo modello di gestione dell’Amministrazione federale), con effetto dal
+1° gen. 2016 (RU 2015 4019).
 RS 611.051
 
 5
@@ -403,9 +423,8 @@ Art. 15
 Controllo degli impegni
 (art. 25 LFC)
 
-1 L’unità amministrativa deve di volta in volta indicare nel registro di controllo
+1 L’unità amministrativa deve indicare nel registro di controllo relativo all’utilizzazione di un credito d’impegno:17
 
-relativo all’utilizzazione di un credito d’impegno:
 a.
 
 il saldo del credito;
@@ -441,12 +460,17 @@ o le fluttuazioni dei tassi di cambio.
 2 Essi sono di regola stanziati secondo la procedura applicata al credito d’impegno
 iniziale.
 
-Art. 1713
+Art. 1718
 
-13
+17
+
+18
 
 6
 
+Nuovo testo giusta il n. I dell’O del 14 ott. 2015 (Ottimizzazione del Nuovo modello
+contabile e del Nuovo modello di gestione dell’Amministrazione federale), in vigore dal
+1° gen. 2016 (RU 2015 4019).
 Abrogato dal n. I dell’O dell’11 mar. 2011, con effetto dal 1° mag. 2011 (RU 2011 1387)
 
 Finanze della Confederazione. O
@@ -475,7 +499,7 @@ tenere conto delle opzioni di politica finanziaria dell’Assemblea federale.
 3 L’Amministrazione delle finanze emana congiuntamente con l’Ufficio federale del
 
 personale (Ufficio del personale) e l’Organo direzione informatica della Confederazione (ODIC) istruzioni tecniche sulla procedura da seguire per le domande per il
-preventivo.14
+preventivo.19
 Art. 19
 
 Principi
@@ -496,56 +520,53 @@ c.
 
 annualità: l’anno del preventivo corrisponde all’anno civile. I crediti inutilizzati decadono alla fine dell’anno del preventivo;
 
-d.
-
-specificazione: le spese e i ricavi, nonché le uscite e le entrate per investimenti sono suddivisi secondo le unità amministrative, l’articolazione per tipi
-del piano contabile generale e, sempre che opportuno, le misure e lo scopo
-dell’impiego. Spetta all’Amministrazione delle finanze, consultato il dipartimento competente, decidere come debbano essere articolati i singoli crediti
-nel progetto di messaggio. Un credito può essere impiegato soltanto per lo
-scopo per il quale è stato stanziato.
-
+d.20 specificazione: un credito può essere utilizzato soltanto per lo scopo per il
+quale è stato stanziato (art. 57 cpv. 2 LFC).
 2 Se più unità amministrative sono interessate al finanziamento di un progetto, si
 
 deve designare un’unità amministrativa che ne abbia la responsabilità. Questa deve
 esporre il preventivo totale.
-3 I principi per la presentazione dei conti (art. 54) si applicano per analogia.
 
-14
+19
+20
 
 Nuovo testo giusta il n. 4 dell’all. all’O del 9 dic. 2011 sull’informatica
 nell’Amministrazione federale, in vigore dal 1° gen. 2012 (RU 2011 6093).
+Nuovo testo giusta il n. I dell’O del 14 ott. 2015 (Ottimizzazione del Nuovo modello
+contabile e del Nuovo modello di gestione dell’Amministrazione federale), in vigore dal
+1° gen. 2016 (RU 2015 4019).
 
 7
 
 611.01
-Art. 20
 
 Gestione finanziaria
+
+3 Spetta all’Amministrazione delle finanze, consultato il dipartimento competente,
+
+decidere come articolare i crediti nel progetto di messaggio.21
+4 I principi per la presentazione dei conti (art. 54) si applicano per analogia.22
+
+Art. 20
 
 Definizioni
 (art. 30, 33, 35 e 36 LFC)
 
 1 Il credito a preventivo autorizza l’unità amministrativa, per l’obiettivo indicato e
 
-sino a concorrenza dell’importo stanziato, durante l’anno del preventivo:
-a.
-
-a effettuare uscite correnti e a contabilizzare spese che non incidono sul finanziamento (credito di spesa);
-
-b.
-
-a effettuare uscite per investimenti (credito per investimenti).
-
+sino a concorrenza dell’importo stanziato, durante l’anno del preventivo a effettuare
+uscite e a sostenere spese che non incidono sul finanziamento.23
 2 Il credito aggiuntivo a un credito a preventivo è un credito a preventivo stanziato
 
 posteriormente a complemento del preventivo.
-3 Il credito globale è un credito di preventivo il cui scopo è definito in termini gene-
+3 Il credito collettivo è un credito a preventivo il cui scopo è definito in termini
 
-rali; è segnatamente proposto per l’esecuzione di una molteplicità di impegni, per
-l’acquisizione centrale di materiale da parte dei servizi di acquisto o per l’agevolazione della gestione creditizia.
+generali; è segnatamente proposto per l’esecuzione di una molteplicità di impegni,
+per l’acquisizione centrale di materiale da parte dei servizi di acquisto o per
+l’agevolazione della gestione creditizia.24
 4 Con la cessione di credito il Consiglio federale o un servizio designato dallo stesso
 
-assegna quote di credito provenienti da un credito globale a singole unità amministrative.
+assegna quote di credito provenienti da un credito collettivo a singole unità amministrative.25
 5 Il trasferimento di credito è la facoltà conferita esplicitamente al Consiglio federa-
 
 le, mediante i decreti sul preventivo e le sue aggiunte, di aumentare un credito a
@@ -555,17 +576,49 @@ aggiuntivo a un credito di preventivo al di là dell’importo stanziato dall’
 federale.
 7 Con il riporto di credito il Consiglio federale riporta all’anno successivo i crediti a
 
-preventivo già stanziati dall’Assemblea federale e non completamente utilizzati.15
+preventivo già stanziati dall’Assemblea federale e non completamente utilizzati.26
+
+21
+
+22
+
+23
+
+24
+
+25
+
+26
+
+8
+
+Nuovo testo giusta il n. I dell’O del 14 ott. 2015 (Ottimizzazione del Nuovo modello
+contabile e del Nuovo modello di gestione dell’Amministrazione federale), in vigore dal
+1° gen. 2016 (RU 2015 4019).
+Introdotto dal n. I dell’O del 14 ott. 2015 (Ottimizzazione del Nuovo modello contabile e
+del Nuovo modello di gestione dell’Amministrazione federale), in vigore dal 1° gen. 2016
+(RU 2015 4019).
+Nuovo testo giusta il n. I dell’O del 14 ott. 2015 (Ottimizzazione del Nuovo modello
+contabile e del Nuovo modello di gestione dell’Amministrazione federale), in vigore dal
+1° gen. 2016 (RU 2015 4019).
+Nuovo testo giusta il n. I dell’O del 14 ott. 2015 (Ottimizzazione del Nuovo modello
+contabile e del Nuovo modello di gestione dell’Amministrazione federale), in vigore dal
+1° gen. 2016 (RU 2015 4019).
+Nuovo testo giusta il n. I dell’O del 14 ott. 2015 (Ottimizzazione del Nuovo modello
+contabile e del Nuovo modello di gestione dell’Amministrazione federale), in vigore dal
+1° gen. 2016 (RU 2015 4019).
+Introdotto dal n. I dell’O del 5 dic. 2008, in vigore dal 1° gen. 2009 (RU 2008 6455).
+
+Finanze della Confederazione. O
+
 Art. 21
+
+611.01
 
 Calcolo e motivazione delle domande di credito per il preventivo
 (art. 32 LFC)
 
-Le domande delle unità amministrative devono soddisfare le seguenti esigenze:
-
-15
-
-8
+1 Le domande delle unità amministrative devono soddisfare le seguenti esigenze:
 
 a.
 
@@ -584,13 +637,10 @@ d.
 determinare la spesa totale presunta e le uscite complessive per investimenti
 presunte, se i progetti si estendono oltre l’anno del preventivo.
 
-Introdotto dal n. I dell’O del 5 dic. 2008, in vigore dal 1° gen. 2009 (RU 2008 6455).
+2 Le domande per i preventivi globali e i singoli crediti contengono inoltre le infor-
 
-Finanze della Confederazione. O
-
+mazioni secondo gli articoli 27b e 27d.27
 Art. 22
-
-611.01
 
 Verifica delle domande di credito
 (art. 32 e 58 LFC)
@@ -599,7 +649,7 @@ Verifica delle domande di credito
 
 domande delle unità amministrative sono conformi ai principi di cui all’articolo 12
 capoverso 4 LFC come anche alle istruzioni e alle esigenze di cui agli articoli 18
-e 21.16
+e 21.28
 2 Essi appianano le divergenze per quanto possibile direttamente con le unità amministrative coinvolgendo i dipartimenti. Il Consiglio federale decide sulle divergenze
 rimanenti.
 
@@ -624,11 +674,28 @@ Crediti aggiuntivi a un credito a preventivo
 
 giuntivi a un credito a preventivo nella sessione estiva (prima aggiunta) o nella
 sessione invernale (seconda aggiunta).
+
+27
+
+28
+
+Introdotto dal n. I dell’O del 14 ott. 2015 (Ottimizzazione del Nuovo modello contabile e
+del Nuovo modello di gestione dell’Amministrazione federale), in vigore dal 1° gen. 2016
+(RU 2015 4019).
+Nuovo testo giusta il n. 4 dell’all. all’O del 9 dic. 2011 sull’informatica
+nell’Amministrazione federale, in vigore dal 1° gen. 2012 (RU 2011 6093).
+
+9
+
+611.01
+
+Gestione finanziaria
+
 2 Fatto salvo l’articolo 34 capoverso 3 LFC, il Consiglio federale autorizza le spese
 
 urgenti e le uscite urgenti per investimenti a titolo di anticipazione, previo consenso
-della Delegazione delle finanze.17
-Art. 2518
+della Delegazione delle finanze.29
+Art. 2530
 
 Urgenza
 (art. 34 LFC)
@@ -643,28 +710,10 @@ Riporti di credito
 1 I riporti di credito sono decisi dal Consiglio federale di regola congiuntamente con
 
 i messaggi concernenti la prima e la seconda aggiunta.
-
-16
-17
-18
-
-Nuovo testo giusta il n. 4 dell’all. all’O del 9 dic. 2011 sull’informatica
-nell’Amministrazione federale, in vigore dal 1° gen. 2012 (RU 2011 6093).
-Nuovo testo giusta il n. I dell’O dell’11 mar. 2011, in vigore dal 1° mag. 2011
-(RU 2011 1387).
-Nuovo testo giusta il n. I dell’O dell’11 mar. 2011, in vigore dal 1° mag. 2011
-(RU 2011 1387).
-
-9
-
-611.01
-
-Gestione finanziaria
-
 2 Il Consiglio federale riprende immutate le proposte dell’Assemblea federale, dei
 
 tribunali della Confederazione, del Controllo delle finanze, del Ministero pubblico
-della Confederazione e dell’autorità di vigilanza sul Ministero pubblico della Confederazione concernenti il riporto dei crediti stanziati con i loro preventivi. 19
+della Confederazione e dell’autorità di vigilanza sul Ministero pubblico della Confederazione concernenti il riporto dei crediti stanziati con i loro preventivi.31
 3 Se un eventuale fabbisogno supplementare supera il residuo di credito inutilizzato
 
 dell’anno precedente, il credito aggiuntivo deve essere domandato per l’intero importo.
@@ -685,6 +734,13 @@ credito aggiuntivo, un riporto di credito o un sorpasso di credito.
 
 devono essere indicate le basi di calcolo più importanti (prezzo, quantità, corso di
 cambio ecc.). Deve essere fornita la prova che:
+
+29
+30
+31
+
+10
+
 a.
 
 la spesa o l’uscita per investimenti non ha potuto essere prevista tempestivamente;
@@ -697,14 +753,254 @@ c.
 
 non si può attendere sino al prossimo preventivo.
 
+Nuovo testo giusta il n. I dell’O dell’11 mar. 2011, in vigore dal 1° mag. 2011
+(RU 2011 1387).
+Nuovo testo giusta il n. I dell’O dell’11 mar. 2011, in vigore dal 1° mag. 2011
+(RU 2011 1387).
+Nuovo testo giusta il n. I dell’O dell’11 mar. 2011, in vigore dal 1° mag. 2011
+(RU 2011 1387).
+
+Finanze della Confederazione. O
+
+611.01
+
 3 Se nella domanda è chiesta un’anticipazione, l’urgenza deve essere provata esau-
 
-stivamente.20
-4 I sorpassi di credito per la spesa non preventivata di cui all’articolo 35 lettera a
+stivamente.32
+4 Nell’ambito della chiusura dei conti le unità amministrative devono motivare:
 
-LFC devono essere motivati dalle unità amministrative nell’ambito della chiusura
-dei conti.
+a.
+
+i sorpassi dei preventivi globali di cui all’articolo 35 lettera a LFC;
+
+b.
+
+i sorpassi di credito per le spese non preventivate di cui all’articolo 35 lettera b LFC.33
+
 5 Le domande devono essere presentate all’Amministrazione delle finanze.
+
+Sezione 4:34 Spese e investimenti dell’Amministrazione
+Art. 27a
+
+Preventivi globali
+(art. 30a cpv. 2 e 3 LFC)
+
+1 Fuori del preventivo globale sono preventivati segnatamente:
+
+a.
+
+i ricavi fiscali nonché i ricavi da regalie e concessioni;
+
+b.
+
+le spese e i ricavi finanziari che raggiungono un determinato valore soglia;
+
+c.
+
+le entrate e le uscite straordinarie secondo gli articoli 13 capoverso 2 e 15
+LFC.
+
+2 L’Amministrazione delle finanze stabilisce i valori soglia di cui al capoverso 1
+
+lettera b. Essa può prevedere per altri casi la preventivazione fuori del preventivo
+globale e deroghe al capoverso 1.
+3 Le uscite e le entrate per investimenti che superano regolarmente il 20 per cento
+
+del preventivo globale o 50 milioni di franchi sono documentate in un preventivo
+globale separato.
+Art. 27b
+
+Gruppi di prestazioni
+(art. 3 cpv. 7, 19 cpv. 1 lett. d nonché 29 cpv. 2 e 3 LFC)
+
+Per ogni gruppo di prestazioni sono definiti:
+
+32
+33
+
+34
+
+a.
+
+il mandato di base;
+
+b.
+
+le quote nel preventivo globale;
+
+c.
+
+gli obiettivi e di regola i parametri e i valori di riferimento;
+
+d.
+
+altre informazioni, in particolare gli indicatori e gli indici.
+
+Nuovo testo giusta il n. I dell’O dell’11 mar. 2011, in vigore dal 1° mag. 2011
+(RU 2011 1387).
+Nuovo testo giusta il n. I dell’O del 14 ott. 2015 (Ottimizzazione del Nuovo modello
+contabile e del Nuovo modello di gestione dell’Amministrazione federale), in vigore dal
+1° gen. 2016 (RU 2015 4019).
+Introdotta dal n. I dell’O del 14 ott. 2015 (Ottimizzazione del Nuovo modello contabile e
+del Nuovo modello di gestione dell’Amministrazione federale), in vigore dal 1° gen. 2016
+(RU 2015 4019).
+
+11
+
+611.01
+
+Gestione finanziaria
+
+Art. 27c
+
+Singoli crediti
+(art. 30a cpv. 5 LFC)
+
+Sono considerati importanti misure a carattere individuale e progetti ai sensi
+dell’articolo 30a capoverso 5 LFC segnatamente:
+a.
+
+i progetti limitati nel tempo se la loro iscrizione nel preventivo globale pregiudica la continuità;
+
+b.
+
+le spese per l’armamento;
+
+c.
+
+il fabbisogno di mezzi finanziari dei settori amministrativi per i quali una
+gestione mediante obiettivi, parametri e valori di riferimento secondo l’articolo 27b lettera c non è adeguata.
+
+Art. 27d
+
+Motivazioni relative al preventivo
+(art. 30a LFC)
+
+1 Nelle motivazioni relative ai preventivi globali e ai singoli crediti sono indicati i
+
+principali fattori determinanti per stabilire l’ammontare dei crediti chiesti e sono
+commentati importanti scostamenti dal preventivo dell’anno corrente nonché
+dall’ultimo consuntivo.
+2 Nelle motivazioni relative ai preventivi globali sono documentati:
+
+a.
+
+le spese per il personale;
+
+b.
+
+la totalità delle spese per beni e servizi e di altre spese d’esercizio nonché le
+quote delle spese per beni e servizi informatici e delle spese di consulenza
+esterna;
+
+c.
+
+le rimanenti spese funzionali;
+
+d.
+
+le uscite per investimenti;
+
+e.
+
+il numero di equivalenti tempo pieno.
+
+3 Per ogni gruppo di prestazioni sono documentate le informazioni di cui all’arti-
+
+colo 27b.
+Art. 27e
+
+Motivazioni relative al consuntivo
+(art. 30a LFC)
+
+1 Nelle motivazioni relative ai preventivi globali e ai singoli crediti sono spiegati gli
+scostamenti dal preventivo nonché scostamenti determinanti dall’ultimo consuntivo.
+2 Per la costituzione, l’ammontare nonché l’impiego o lo scioglimento di riserve è
+
+prevista una documentazione separata.
+3 Per ogni gruppo di prestazioni sono documentati segnatamente:
+
+12
+
+a.
+
+le informazioni di cui all’articolo 27b lettere a–c;
+
+b.
+
+il raggiungimento degli obiettivi in materia di prestazioni e risultati;
+
+c.
+
+il numero di equivalenti a tempo pieno;
+
+d.
+
+le spese di consulenza esterna;
+
+Finanze della Confederazione. O
+
+e.
+
+611.01
+
+le spese per beni e servizi informatici.
+
+4 Se gli obiettivi, i parametri, i valori di riferimento e i valori finanziari di pianifica-
+
+zione decisi dall’Assemblea federale nel quadro dei preventivi globali non sono stati
+rispettati, il Consiglio federale ne presenta i motivi nel messaggio concernente il
+consuntivo della Confederazione.
+Art. 27f
+
+Costituzione di riserve
+(art. 32a LFC)
+
+1 Per la costituzione di riserve, i dipartimenti, d’intesa con l’Amministrazione delle
+
+finanze, presentano al Consiglio federale una proposta a destinazione dell’Assemblea federale.
+2 I miglioramenti della redditività e i maggiori ricavi netti che giustificano la costituzione di riserve generali devono essere adeguatamente presi in considerazione nel
+preventivo successivo e nel piano finanziario.
+
+Art. 27g
+
+Ammontare delle riserve
+(art. 32a LFC)
+
+1 L’ammontare delle riserve è di regola inferiore al 10 per cento delle spese annuali
+
+della Confederazione nel settore amministrativo considerato.
+2 Se tale limite massimo è superato per due anni consecutivi, il Dipartimento federa-
+
+le delle finanze (Dipartimento delle finanze) sottopone al Consiglio federale un
+piano per lo scioglimento delle riserve.
+Art. 27h
+
+Impiego di riserve
+(art. 32a LFC)
+
+1 Le riserve a destinazione vincolata possono essere impiegate solo per il progetto
+
+per il quale sono state costituite. L’importo residuo non utilizzato alla fine del progetto decade.
+2 Le riserve generali possono essere impiegate per il finanziamento di progetti e
+
+misure che, secondo il preventivo o il piano finanziario come pure la convenzione
+sulle prestazioni, richiedono un promovimento particolare oppure che rientrano
+altrimenti nel mandato fondamentale dell’ufficio.
+Art. 27i
+
+Istruzioni complementari
+(art. 30a e 32a LFC)
+
+L’Amministrazione delle finanze emana istruzioni complementari sugli articoli 27a–
+27h. Essa emana congiuntamente con l’Ufficio del personale e l’ODIC le istruzioni
+sugli articoli 27d e 27e.
+
+13
+
+611.01
+
+Gestione finanziaria
 
 Capitolo 3: Gestione finanziaria a livello amministrativo
 Sezione 1: Contabilità
@@ -714,20 +1010,6 @@ Principi
 (art. 38 LFC)
 
 1 Per la contabilità si applicano i seguenti principi:
-
-19
-20
-
-10
-
-Nuovo testo giusta il n. I dell’O dell’11 mar. 2011, in vigore dal 1° mag. 2011
-(RU 2011 1387).
-Nuovo testo giusta il n. I dell’O dell’11 mar. 2011, in vigore dal 1° mag. 2011
-(RU 2011 1387).
-
-Finanze della Confederazione. O
-
-611.01
 
 a.
 
@@ -789,6 +1071,13 @@ Conservazione dei giustificativi
 
 Le unità amministrative conservano i giustificativi congiuntamente con la contabilità
 per 10 anni. Le unità amministrative le cui prestazioni sottostanno all’imposta sul
+
+14
+
+Finanze della Confederazione. O
+
+611.01
+
 valore aggiunto conservano i documenti d’affari relativi agli oggetti immobili per
 20 anni.
 Art. 32
@@ -799,13 +1088,6 @@ Contabilità delle unità amministrative
 1 Le unità amministrative sono responsabili per la regolarità della contabilità nel loro
 
 settore di competenza.
-
-11
-
-611.01
-
-Gestione finanziaria
-
 2 L’Amministrazione delle finanze emana istruzioni sulla strutturazione specialisti-
 
 ca, organizzativa e tecnica del servizio finanze e contabilità delle unità amministrative. Con le sue opzioni mira a standardizzare i processi finanziari.
@@ -813,7 +1095,6 @@ ca, organizzativa e tecnica del servizio finanze e contabilità delle unità amm
 
 delega della contabilità a un’altra unità necessita di una regolamentazione
 scritta. Devono essere disciplinati l’entità delle prestazioni, la competenza, la responsabilità e gli aspetti inerenti alla sicurezza.
-
 Art. 33
 
 Piano contabile generale
@@ -848,6 +1129,12 @@ Nell’inventario dei valori reali e contabili degli immobili figurano tutti i f
 costruzioni e gli impianti (compresi i diritti per sé stanti e permanenti su fondi,
 miniere, quote di comproprietà di un fondo, costruzioni mobiliari e impianti militari).
 
+15
+
+611.01
+
+Gestione finanziaria
+
 Sezione 3: Controlli interni
 Art. 36
 
@@ -860,16 +1147,10 @@ che.
 2 L’Amministrazione delle finanze emana le istruzioni necessarie d’intesa con il
 
 Controllo delle finanze e consultati i dipartimenti.
-12
-
-Finanze della Confederazione. O
-
-611.01
-
 3 I direttori delle unità amministrative sono responsabili per l’introduzione, l’impie-
 
 go e la sorveglianza del sistema di controllo nel loro settore di competenza.
-Art. 3721
+Art. 3735
 
 Disciplinamento della firma dei giustificativi contabili
 (art. 39 LFC)
@@ -896,14 +1177,10 @@ c.
 
 nel caso in cui l’importo complessivo di una fattura è inferiore a 500 franchi;
 
-d.22
-
-per l’approvazione di un conteggio delle spese.
-
+d.36 per l’approvazione di un conteggio delle spese.
 2bis Le unità amministrative verificano mensilmente sulla base di un estratto del libro
-
 giornale la plausibilità dell’importo totale dei conteggi delle spese approvati per ogni
-collaboratore.23
+collaboratore.37
 3 L’Amministrazione delle finanze emana istruzioni sui limiti di tolleranza di cui
 
 all’articolo 2 lettera a numero 3 d’intesa con il Controllo delle finanze.
@@ -912,9 +1189,24 @@ all’articolo 2 lettera a numero 3 d’intesa con il Controllo delle finanze.
 inoltre la merce in arrivo:
 a.
 
+35
+36
+37
+
+16
+
 è esaminata e viene registrata nel sistema quanto a valore e quantità; e
 
+Nuovo testo giusta il n. I dell’O del 5 dic. 2008, in vigore dal 1° gen. 2009
+(RU 2008 6455).
+Introdotta dal n. I dell’O del 13 ott. 2010, in vigore dal 1° gen. 2011 (RU 2010 5013).
+Introdotto dal n. I dell’O del 13 ott. 2010, in vigore dal 1° gen. 2011 (RU 2010 5013).
+
+Finanze della Confederazione. O
+
 b.
+
+611.01
 
 è inclusa nel processo di controllo tra ordinazione e fatturazione gestito da
 un sistema elettronico.
@@ -922,23 +1214,7 @@ un sistema elettronico.
 5 Chi firma i giustificativi contabili ne attesta in tal modo l’esattezza formale e mate-
 
 riale.
-
-21
-22
-23
-
-Nuovo testo giusta il n. I dell’O del 5 dic. 2008, in vigore dal 1° gen. 2009
-(RU 2008 6455).
-Introdotta dal n. I dell’O del 13 ott. 2010, in vigore dal 1° gen. 2011 (RU 2010 5013).
-Introdotto dal n. I dell’O del 13 ott. 2010, in vigore dal 1° gen. 2011 (RU 2010 5013).
-
-13
-
-611.01
-
-Gestione finanziaria
-
-Art. 37a24
+Art. 37a38
 
 Disciplinamento della firma per l’autorizzazione di mandati di
 pagamento e per le rimunerazioni all’interno dell’Amministrazione
@@ -955,7 +1231,7 @@ prestazione.
 4 La competenza per autorizzare mandati di pagamento può essere delegata a un
 
 centro di prestazioni di servizi dell’Amministrazione federale.
-Art. 37b25
+Art. 37b39
 
 Approvazione e autorizzazione per via elettronica del traffico dei
 pagamenti all’interno dell’Amministrazione
@@ -991,10 +1267,23 @@ b.
 il rilascio e la firma di mandati di pagamento.
 
 2 Per i mandati di pagamento, i nomi, le firme e le identificazioni elettroniche delle
+
 persone autorizzate a firmare devono essere comunicati all’Amministrazione delle
 finanze.
 
+38
+39
+
+Introdotto dal n. I dell’O del 5 dic. 2008, in vigore dal 1° gen. 2009 (RU 2008 6455).
+Introdotto dal n. I dell’O del 5 dic. 2008 (RU 2008 6455). Nuovo testo giusta il n. I dell’O
+del 21 mar. 2012, in vigore dal 1° mag. 2012 (RU 2012 1599).
+
+17
+
+611.01
 Art. 39
+
+Gestione finanziaria
 
 Firma e conferma dei conti annui
 (art. 39 LFC)
@@ -1003,20 +1292,6 @@ Firma e conferma dei conti annui
 
 della propria unità amministrativa, con conto economico e bilancio, e li consegnano
 all’Amministrazione delle finanze e al Controllo delle finanze.
-
-24
-25
-
-14
-
-Introdotto dal n. I dell’O del 5 dic. 2008, in vigore dal 1° gen. 2009 (RU 2008 6455).
-Introdotto dal n. I dell’O del 5 dic. 2008 (RU 2008 6455). Nuovo testo giusta il n. I dell’O
-del 21 mar. 2012, in vigore dal 1° mag. 2012 (RU 2012 1599).
-
-Finanze della Confederazione. O
-
-611.01
-
 2 Il capo del Dipartimento federale delle finanze (Dipartimento delle finanze) e il
 
 direttore dell’Amministrazione delle finanze confermano al Controllo delle finanze
@@ -1060,6 +1335,9 @@ Rimunerazione tra unità amministrative
 
 delle finanze può ammettere un computo delle prestazioni
 convenuto tra unità amministrative con effetto compensativo sui crediti, se le prestazioni:
+
+18
+
 a.
 
 sono di importo considerevole;
@@ -1073,96 +1351,181 @@ c.
 
 hanno carattere commerciale.
 
-2 L’Amministrazione delle finanze iscrive le prestazioni computabili in un catalogo
+Finanze della Confederazione. O
 
+611.01
+
+2 L’Amministrazione delle finanze iscrive le prestazioni computabili in un catalogo
 centralizzato delle prestazioni.
 3 Le prestazioni sono computate ai costi integrali. Per i costi di alloggiamento viene
 
 di regola computata una pigione orientata alle condizioni di mercato.
 
-15
+Sezione 5:40 Trattamento di dati personali
+Art. 42
+
+Autorizzazione e scopo
+
+1 L’Amministrazione
+
+delle finanze e l’Ufficio federale delle costruzioni e della
+logistica trattano dati personali in forma cartacea e in uno o più sistemi d’informazione per l’esecuzione dei processi di supporto alle finanze e alla logistica in seno
+all’Amministrazione federale.
+
+2 Il trattamento di dati personali serve ad adempiere i compiti previsti dalla presente
+
+ordinanza, dall’ordinanza del 24 ottobre 201241 concernente l’organizzazione degli
+acquisti pubblici dell’Amministrazione federale e dall’ordinanza del 5 dicembre
+200842 sulla gestione immobiliare e la logistica della Confederazione, in particolare:
+a.
+
+l’allestimento del consuntivo e la gestione globale delle finanze della Confederazione;
+
+b.
+
+la tenuta della contabilità e l’esecuzione del traffico dei pagamenti e
+dell’incasso;
+
+c.
+
+la gestione immobiliare;
+
+d.
+
+l’approvvigionamento di base di prodotti standard e articoli d’assortimento;
+
+e.
+
+la diffusione delle pubblicazioni federali e degli stampati;
+
+f.
+
+l’allestimento e la pubblicazione di dati federali.
+
+Art. 43
+
+Categorie di dati
+
+1 Ai fini dell’adempimento dei compiti possono essere trattati i seguenti dati perso-
+
+nali degli impiegati dell’Amministrazione federale e di terzi:
+
+40
+
+41
+42
+
+a.
+
+le generalità;
+
+b.
+
+le indicazioni sull’assegnazione organizzativa degli impiegati dell’Amministrazione federale;
+
+c.
+
+le indicazioni sulle spese per il personale;
+
+d.
+
+le indicazioni sulla contabilità, sull’esecuzione del traffico dei pagamenti e
+sulla fatturazione;
+
+Nuovo testo giusta il n. I dell’O del 14 ott. 2015 (Ottimizzazione del Nuovo modello
+contabile e del Nuovo modello di gestione dell’Amministrazione federale), in vigore dal
+1° gen. 2016 (RU 2015 4019).
+RS 172.056.15
+RS 172.010.21
+
+19
 
 611.01
 
 Gestione finanziaria
 
-Sezione 5:
-Gestione mediante mandati di prestazione e preventivo globale
-(GEMAP)
-Art. 42
+e.
 
-Preventivo globale
-(art. 43 LFC)
+le indicazioni sullo svolgimento della gestione immobiliare;
 
-1 Nelle motivazioni del preventivo globale devono essere indicate le opzioni che
+f.
 
-stanno alla base delle domande di credito per quanto concerne le prestazioni. Le
-opzioni stabilite annualmente quanto agli obiettivi per i singoli gruppi di prodotti
-sono rette dal mandato di prestazioni o dall’opzione del settore specifico e si basano
-su indicatori misurabili.
-2 I crediti di spesa o d’investimento stanziati nel preventivo globale possono essere
+le indicazioni sull’approvvigionamento di base di prodotti standard e articoli
+d’assortimento;
 
-superati soltanto se necessario per conseguire ricavi supplementari almeno di pari
-ammontare.
-Art. 43
+g.
 
-Deroga ai valori di pianificazione
-(art. 42 cpv. 2 LFC)
+le indicazioni sulla diffusione delle pubblicazioni federali e degli stampati;
 
-Se per i costi e i ricavi di un singolo gruppo di prodotti non sono rispettati i valori di
-pianificazione decisi nel preventivo globale, nel messaggio concernente il consuntivo della Confederazione si deve renderne conto dettagliatamente dei motivi.
+h.
+
+le indicazioni sull’allestimento e sulla pubblicazione di dati federali.
+
+2 I dati personali degli impiegati dell’Amministrazione federale di cui al capoverso 1
+
+possono essere ottenuti dal Sistema d’informazione concernente il personale della
+Confederazione.
 Art. 44
 
-Controlling e rapporto
-(art. 45 LFC)
+Unità amministrative che trattano i dati
 
-1 Il controlling e il rapporto delle unità amministrative GEMAP sono retti dalle
+Tutte le unità amministrative della Confederazione:
+a.
 
-opzioni dei mandati di prestazioni e delle convenzioni sulle prestazioni.
-2 I costi e i ricavi per le prestazioni commerciali devono essere indicati separatamen-
+hanno accesso ai sistemi d’informazione per quanto sia necessario all’adempimento dei loro compiti;
 
-te per gruppo di prodotti.
+b.
+
+trattano i dati nel loro ambito di competenza, necessari per l’assistenza ai
+processi di supporto.
+
 Art. 45
 
-Costituzione di riserve
-(art. 35 lett. a n. 2 e art. 46 LFC)
+Sicurezza dei dati
 
-1 Per la costituzione di riserve, i dipartimenti, d’intesa con l’Amministrazione delle
+1 L’Amministrazione
 
-finanze, presentano al Consiglio federale una proposta a destinazione dell’Assemblea federale.
-2 La costituzione e l’impiego di riserve generali e a destinazione vincolata devono
+delle finanze e l’Ufficio federale delle costruzioni e della
+logistica sono responsabili, ciascuno nel proprio ambito, della sicurezza dei sistemi
+d’informazione.
 
-essere indicati e motivati nel consuntivo della Confederazione.
+2 Tutte le unità amministrative della Confederazione sono responsabili della prote-
+
+zione dei dati.
 Art. 46
 
-Decadenza di riserve a destinazione vincolata
-(art. 46 cpv. 1 lett. a LFC)
+Conservazione dei dati
 
-L’importo residuo delle riserve a destinazione vincolata non utilizzato alla fine del
-progetto decade.
-
-16
-
-Finanze della Confederazione. O
+1 I dati personali sono conservati per dieci anni.
+2 Il termine di conservazione decorre dall’ultimo trattamento dei dati.
+3 Allo scadere di tale termine i dati sono proposti all’Archivio federale.
+4 I dati considerati senza valore archivistico dall’Archivio federale sono distrutti.
 
 Art. 47
 
+Comunicazione
+
+1 La comunicazione dei dati personali di cui all’articolo 43 avviene nella misura in
+
+cui è necessaria all’esecuzione del traffico dei pagamenti e dell’incasso secondo la
+presente ordinanza.
+2 Per il resto, per la comunicazione dei dati degli impiegati dell’Amministrazione
+
+federale ad altri sistemi d’informazione si applicano le condizioni di cui all’articolo 11 dell’ordinanza del 26 ottobre 201143 sulla protezione dei dati personali del
+personale federale.
+
+43
+
+20
+
+RS 172.220.111.4
+
+Finanze della Confederazione. O
+
 611.01
 
-Impiego delle riserve generali
-(art. 46 cpv. 1 lett. b LFC)
-
-Le riserve generali possono essere impiegate per il finanziamento di attività non
-previste al momento dell’allestimento del preventivo. Possono essere impiegate
-anche per versare al personale una gratifica dell’uno per cento al massimo sulle
-retribuzioni nell’anno della costituzione di riserve.
 Art. 48
-
-Istruzioni complementari
-(art. 46 cpv. 1 e 2 LFC)
-
-L’Amministrazione delle finanze può emanare istruzioni per la costituzione,
-l’impiego e il massimale delle riserve.
+Abrogato
 
 Sezione 6: Altre disposizioni
 Art. 49
@@ -1221,11 +1584,6 @@ patrimoniali e per le conseguenze in materia di responsabilità civile della sua
 a.
 
 alla conclusione di contratti assicurativi in casi speciali;
-17
-
-611.01
-
-Gestione finanziaria
 
 b.
 
@@ -1236,9 +1594,19 @@ c.
 all’indennizzo volontario per danni materiali subiti dagli agenti federali
 nell’ambito dell’esercizio delle loro funzioni;
 
-d.
+d.44 alla liquidazione finanziaria dei danni alle persone, dei danni materiali e dei
+danni patrimoniali.
+44
 
-alla liquidazione finanziaria dei danni materiali e patrimoniali.
+Nuovo testo giusta il n. I dell’O del 14 ott. 2015 (Ottimizzazione del Nuovo modello
+contabile e del Nuovo modello di gestione dell’Amministrazione federale), in vigore dal
+1° gen. 2016 (RU 2015 4019).
+
+21
+
+611.01
+
+Gestione finanziaria
 
 4 L’Amministrazione delle finanze coordina il rapporto da presentare al Consiglio
 
@@ -1265,7 +1633,7 @@ Leasing
 cessario per l’impiego economico delle risorse.
 2 L’Amministrazione delle finanze disciplina i dettagli mediante istruzioni.
 
-Art. 52a26
+Art. 52a45
 
 Collaborazione con i privati («Partenariato pubblico-privato»)
 (art. 39 e 57 LFC)
@@ -1280,7 +1648,7 @@ termine con partner privati.
 
 Capitolo 4: Presentazione dei conti
 Sezione 1: Norme di riferimento e principi
-Art. 53
+Art. 5346
 
 Norme di riferimento
 (art. 10 e 48 LFC)
@@ -1288,27 +1656,7 @@ Norme di riferimento
 1 La presentazione dei conti è retta dagli International Public Sector Accounting
 
 Standards (IPSAS).
-2 Nell’allegato 2 sono disciplinate:
-
-a.
-
-26
-
-18
-
-le deroghe agli IPSAS;
-
-Introdotto dal n. I dell’O del 5 dic. 2008, in vigore dal 1° gen. 2009 (RU 2008 6455).
-
-Finanze della Confederazione. O
-
-b.
-
-611.01
-
-le norme di riferimento complementari, sempre che gli IPSAS non contengano alcun disciplinamento.
-
-3 Le deroghe e i complementi di cui al capoverso 2 sono motivati nell’allegato al
+2 Le deroghe agli IPSAS sono disciplinate nell’allegato 2 e motivate nell’allegato al
 
 conto annuale.
 Art. 54
@@ -1317,6 +1665,20 @@ Principi
 (art. 47 LFC)
 
 I seguenti principi si applicano alla presentazione dei conti:
+45
+46
+
+22
+
+Introdotto dal n. I dell’O del 5 dic. 2008, in vigore dal 1° gen. 2009 (RU 2008 6455).
+Nuovo testo giusta il n. I dell’O del 14 ott. 2015 (Ottimizzazione del Nuovo modello
+contabile e del Nuovo modello di gestione dell’Amministrazione federale), in vigore dal
+1° gen. 2016 (RU 2015 4019).
+
+Finanze della Confederazione. O
+
+611.01
+
 a.
 
 essenzialità: devono essere esposte tutte le informazioni necessarie per una
@@ -1349,16 +1711,63 @@ passivo sono soddisfatte.
 2 Si può rinunciare a un’iscrizione a bilancio se un determinato limite di iscrizione
 
 all’attivo o al passivo non è raggiunto. Sempre che non risultino da leggi o ordinanze, gli importi limite sono fissati dall’Amministrazione delle finanze.
-3 L’Amministrazione delle finanze disciplina le condizioni alle quali è ammessa in
+3 L’Amministrazione delle finanze emana istruzioni sulle condizioni alle quali è
 
-via eccezionale un’iscrizione collettiva all’attivo o al passivo.
+ammessa in via eccezionale un’iscrizione collettiva al passivo.47
+4 Le iscrizioni collettive all’attivo sono ammesse per:
+
+a.
+
+le strade nazionali;
+
+b.
+
+il materiale d’armamento;
+
+c.
+
+il mobilio standard;
+
+d.
+
+gli hardware informatici.48
+
+5 L’Amministrazione
+
+delle finanze emana istruzioni sulle iscrizioni collettive
+
+all’attivo.49
+
+47
+
+48
+
+49
+
+Nuovo testo giusta il n. I dell’O del 14 ott. 2015 (Ottimizzazione del Nuovo modello
+contabile e del Nuovo modello di gestione dell’Amministrazione federale), in vigore dal
+1° gen. 2016 (RU 2015 4019).
+Introdotto dal n. I dell’O del 14 ott. 2015 (Ottimizzazione del Nuovo modello contabile e
+del Nuovo modello di gestione dell’Amministrazione federale), in vigore dal 1° gen. 2016
+(RU 2015 4019).
+Introdotto dal n. I dell’O del 14 ott. 2015 (Ottimizzazione del Nuovo modello contabile e
+del Nuovo modello di gestione dell’Amministrazione federale), in vigore dal 1° gen. 2016
+(RU 2015 4019).
+
+23
+
+611.01
+
+Gestione finanziaria
+
 Art. 56
 
 Limiti dell’iscrizione all’attivo e al passivo
 (art. 49 LFC)
 
-1 Le uscite per investimenti sono iscritte all’attivo a partire dai seguenti valori:
+1 Le uscite per investimenti sono iscritte all’attivo, per ogni oggetto, a partire dai
 
+seguenti valori:50
 a.
 
 per gli immobili: a partire da 100 000 franchi;
@@ -1374,19 +1783,14 @@ per gli investimenti immateriali: a partire da 100 000 franchi.
 2 Gli accantonamenti sono costituiti a partire da un importo di 500 000 franchi.
 3 Si devono operare limitazioni temporali:
 
-19
-
-611.01
 a.
-
-Gestione finanziaria
 
 nel settore amministrativo considerato: a partire da un importo di 100 000
 franchi;
 
-b.27 nel settore dei sussidi: a partire da un importo di un milione di franchi
+b.51 nel settore dei sussidi: a partire da un importo di un milione di franchi
 d’intesa con l’Amministrazione delle finanze;
-c.28 nel settore delle entrate fiscali: a partire da un importo di un milione di franchi.
+c.52 nel settore delle entrate fiscali: a partire da un importo di un milione di franchi.
 Art. 57
 
 Principi di valutazione
@@ -1406,14 +1810,44 @@ b.
 
 le grandezze di valutazione determinanti, in particolare la durata di utilizzazione aziendale.
 
-Art. 58
+Art. 5853
 
 Partecipazioni rilevanti
 (art. 50 cpv. 2 lett. b LFC)
 
-Sono considerate rilevanti le partecipazioni di almeno 20 per cento e un capitale
-proprio proporzionale (valore equity) di almeno 100 milioni di franchi.
+Sono considerate rilevanti le partecipazioni che:
+
+50
+
+51
+52
+53
+
+24
+
+a.
+
+raggiungono almeno il 20 per cento; o
+
+b.
+
+permettono di esercitare un’influenza determinante.
+
+Nuovo testo giusta il n. I dell’O del 14 ott. 2015 (Ottimizzazione del Nuovo modello
+contabile e del Nuovo modello di gestione dell’Amministrazione federale), in vigore dal
+1° gen. 2016 (RU 2015 4019).
+Nuovo testo giusta il n. I dell’O del 5 dic. 2008, in vigore dal 1° gen. 2009
+(RU 2008 6455).
+Introdotta dal n. I dell’O del 5 dic. 2008, in vigore dal 1° gen. 2009 (RU 2008 6455).
+Nuovo testo giusta il n. I dell’O del 14 ott. 2015 (Ottimizzazione del Nuovo modello
+contabile e del Nuovo modello di gestione dell’Amministrazione federale), in vigore dal
+1° gen. 2016 (RU 2015 4019).
+
+Finanze della Confederazione. O
+
 Art. 59
+
+611.01
 
 Ammortamenti e rettificazioni di valore
 (art. 51 LFC)
@@ -1442,20 +1876,7 @@ hanno perso una parte o la totalità del loro valore economico.
 5 Gli ammortamenti non pianificati e le rettificazioni di valore sono effettuati soltan-
 
 to se l’importo corrispondente può essere accertato in modo affidabile e comprensibile.
-27
-28
-
-20
-
-Nuovo testo giusta il n. I dell’O del 5 dic. 2008, in vigore dal 1° gen. 2009
-(RU 2008 6455).
-Introdotta dal n. I dell’O del 5 dic. 2008, in vigore dal 1° gen. 2009 (RU 2008 6455).
-
-Finanze della Confederazione. O
-
 Art. 60
-
-611.01
 
 Pubblicazione
 (art. 10 LFC)
@@ -1464,65 +1885,45 @@ L’Amministrazione delle finanze determina come rilevare e trattare le informaz
 che devono essere esposte nell’allegato al conto annuale.
 
 Sezione 3: Generi di finanziamento particolari
-Art. 6129
+Art. 6154
 
 Fondi speciali
 (art. 52 LFC)
 
-1 Di regola i fondi speciali sono iscritti a bilancio sotto il capitale proprio.
-2 Essi sono iscritti a bilancio sotto il capitale di terzi se l’unità amministrativa com-
+1 I fondi speciali sono iscritti a bilancio sotto il capitale proprio se l’unità ammini-
 
-petente non può influenzare né il tipo né il momento dell’utilizzazione dei mezzi.
-Art. 62
+strativa competente può influenzare il tipo o il momento dell’utilizzazione dei mezzi.
+2 Negli altri casi l’iscrizione a bilancio è effettuata sotto il capitale di terzi.
+
+Art. 6255
 
 Finanziamenti speciali
 (art. 53 LFC)
 
-1 I fondi da entrate a destinazione vincolata inutilizzate sono iscritti a bilancio sotto
+1 I finanziamenti speciali sono iscritti a bilancio sotto il capitale proprio se l’unità
 
-il capitale proprio se la legge accorda esplicitamente un margine di manovra per il
-tipo o il momento dell’utilizzazione.
-2 Negli altri casi l’iscrizione a bilancio è effettuata sotto il capitale di terzi.
+amministrativa competente può influenzare il tipo o il momento dell’utilizzazione
+dei mezzi.
+54
 
-Art. 63
+55
 
-Mezzi di terzi e cofinanziamenti
-(art. 54 LFC)
+Nuovo testo giusta il n. I dell’O del 14 ott. 2015 (Ottimizzazione del Nuovo modello
+contabile e del Nuovo modello di gestione dell’Amministrazione federale), in vigore dal
+1° gen. 2016 (RU 2015 4019).
+Nuovo testo giusta il n. I dell’O del 14 ott. 2015 (Ottimizzazione del Nuovo modello
+contabile e del Nuovo modello di gestione dell’Amministrazione federale), in vigore dal
+1° gen. 2016 (RU 2015 4019).
 
-1 Le unità amministrative che intendono contabilizzare le prestazioni finanziarie di
-
-terzi su conti di bilancio al di fuori del conto economico necessitano di
-un’autorizzazione dell’Amministrazione delle finanze.
-2 L’autorizzazione è rilasciata se:
-
-29
-
-a.
-
-la prestazione di terzi;
-1. si basa su un mandato di ricerca e di sviluppo o su un accordo di cooperazione, e
-2. non costituisce un compenso per le prestazioni dell’Amministrazione
-soggette a pagamento;
-
-b.
-
-il mandato o il contratto definisce chiaramente l’obiettivo o l’attività comune
-e li limita sia a livello materiale che temporale; e
-
-c.
-
-risulta dalle circostanze secondo cui il terzo fa dipendere la sua prestazione
-dal conteggio al di fuori del conto economico.
-
-Nuovo testo giusta il n. I dell’O del 5 dic. 2008, in vigore dal 1° gen. 2009
-(RU 2008 6455).
-
-21
+25
 
 611.01
 
 Gestione finanziaria
 
+2 Negli altri casi l’iscrizione a bilancio è effettuata sotto il capitale di terzi.
+
+Art. 6356
 Art. 64
 
 Liberalità
@@ -1551,63 +1952,80 @@ dipartimenti possono demandare la competenza a servizi subordinati.
 
 questa non è più realizzabile, sull’utilizzazione dei mezzi finanziari decide il servizio competente per l’accettazione.
 
-Sezione 4:30 Consuntivo consolidato
-Art. 64a31
+Sezione 4:57 Consuntivo consolidato
+Art. 64a58
 
 Eccezioni al consolidamento
 (art. 55 cpv. 2 lett. a LFC)
 
 La Cassa pensioni della Confederazione PUBLICA e la corporazione Svizzera
 Turismo non sono incluse nella presentazione del consuntivo consolidato.
+Art. 64abis 59
+
+Inclusione nel consolidamento
+(art. 55 cpv. 2 lett. b LFC)
+
+Nel consolidamento integrale sono inclusi:
+
+56
+
+57
+58
+59
+
+26
+
+a.
+
+le imprese in cui la Confederazione detiene una partecipazione superiore al
+50 per cento;
+
+b.
+
+i fondi di compensazione dell’AVS, dell’AI, dell’IPG e dell’AD.
+
+Abrogato dal n. I dell’O del 14 ott. 2015 (Ottimizzazione del Nuovo modello contabile e
+del Nuovo modello di gestione dell’Amministrazione federale), con effetto dal
+1° gen. 2016 (RU 2015 4019).
+Introdotta dal n. I dell’O del 5 dic. 2008, in vigore dal 1° gen. 2009 (RU 2008 6455).
+Nuovo testo giusta il n. 7 dell’all. 3 all’O del 30 giu. 2010, in vigore dal 1° ago. 2010
+(RU 2010 3175).
+Introdotto dal n. I dell’O del 14 ott. 2015 (Ottimizzazione del Nuovo modello contabile e
+del Nuovo modello di gestione dell’Amministrazione federale), in vigore dal 1° gen. 2016
+(RU 2015 4019).
+
+Finanze della Confederazione. O
+
 Art. 64b
+
+611.01
 
 Principi della presentazione dei conti
 (art. 55 cpv. 3 LFC)
 
 I principi di cui all’articolo 54 e le disposizioni sulla iscrizione a bilancio e sulla
 valutazione (art. 55–60) sono applicabili per analogia al consuntivo consolidato.
-Art. 64c
+Art. 64c60
 
 Norme di riferimento per la presentazione dei conti
 (art. 55 cpv. 3 LFC)
 
-1 La presentazione dei conti del consuntivo consolidato è retta dagli International
-
-Public Sector Accounting Standards (IPSAS).
-2 Nell’allegato 3 sono disciplinate:
-
-a.
-
-le deroghe agli IPSAS;
-
-b.
-
-le norme di riferimento complementari, sempre che gli IPSAS non contengano alcun disciplinamento.
-
-3 Le deroghe e i complementi di cui al capoverso 2 sono motivati nell’allegato al
+1 La presentazione dei conti del consuntivo consolidato è retta dagli IPSAS.
+2 Le deroghe agli IPSAS sono disciplinate nell’allegato 3 e motivate nell’allegato al
 
 consuntivo consolidato.
-
-30
-31
-
-22
-
-Introdotta dal n. I dell’O del 5 dic. 2008, in vigore dal 1° gen. 2009 (RU 2008 6455).
-Nuovo testo giusta il n. 7 dell’all. 3 all’O del 30 giu. 2010, in vigore dal 1° ago. 2010
-(RU 2010 3175).
-
-Finanze della Confederazione. O
-
-Art. 64d
-
-611.01
+Art. 64d61
 
 Rapporto
-(art. 55 cpv. 3 LFC)
+(art. 55 LFC)
 
-L’Amministrazione delle finanze prepara per il Consiglio federale il rapporto sul
-consuntivo consolidato e ne disciplina i dettagli mediante istruzioni.
+1 L’Amministrazione delle finanze prepara per il Consiglio federale il rapporto sul
+
+consuntivo consolidato ed emana le relative istruzioni.
+2 Essa
+
+sottopone al Consiglio federale il conto consolidato simultaneamente al
+consuntivo.
 
 Capitolo 5: Compiti e competenze dell’Amministrazione federale
 Sezione 1: Traffico dei pagamenti e gestione della cassa
@@ -1629,7 +2047,25 @@ di pagamento con doppia firma; nel caso di rappresentanze all’estero, l’Ammi
 3 Le unità amministrative sono tenute ad adempiere tempestivamente i loro obblighi
 
 di pagamento.
-Art. 65a32
+
+60
+
+61
+
+Nuovo testo giusta il n. I dell’O del 14 ott. 2015 (Ottimizzazione del Nuovo modello
+contabile e del Nuovo modello di gestione dell’Amministrazione federale), in vigore dal
+1° gen. 2016 (RU 2015 4019).
+Nuovo testo giusta il n. I dell’O del 14 ott. 2015 (Ottimizzazione del Nuovo modello
+contabile e del Nuovo modello di gestione dell’Amministrazione federale), in vigore dal
+1° gen. 2016 (RU 2015 4019).
+
+27
+
+611.01
+
+Gestione finanziaria
+
+Art. 65a62
 
 Approvazione e autorizzazione per via elettronica di pagamenti a
 destinatari esterni all’Amministrazione
@@ -1660,17 +2096,6 @@ autorizzate a tenere proprie casse. L’Amministrazione delle finanze concede gl
 anticipi di cassa necessari.
 2 L’avere in cassa è limitato allo stretto necessario. Tutte le liquidità devono essere
 custodite al sicuro.
-
-32
-
-Introdotto dal n. I dell’O del 21 mar. 2012, in vigore dal 1° mag. 2012 (RU 2012 1599).
-
-23
-
-611.01
-
-Gestione finanziaria
-
 3 Nelle casseforti della Confederazione non possono essere custoditi valori patrimo-
 
 niali privati; sono salvi i depositi di associazioni e comitati del personale federale,
@@ -1683,7 +2108,7 @@ Termini di pagamento e diffide
 (art. 57 LFC)
 
 I termini di pagamento e le diffide sono retti dall’articolo 12 capoversi 2–4
-dell’ordinanza generale dell’8 settembre 200433 sugli emolumenti.
+dell’ordinanza generale dell’8 settembre 200463 sugli emolumenti.
 Art. 68
 
 Servizio centrale d’incasso
@@ -1697,6 +2122,19 @@ loro settore.
 2 I tribunali della Confederazione provvedono autonomamente all’incasso nel pro-
 
 prio settore.
+
+62
+63
+
+28
+
+Introdotto dal n. I dell’O del 21 mar. 2012, in vigore dal 1° mag. 2012 (RU 2012 1599).
+RS 172.041.1
+
+Finanze della Confederazione. O
+
+611.01
+
 3 Se la diffida rimane infruttuosa, le unità
 
 amministrative incaricano il servizio
@@ -1718,16 +2156,6 @@ all’esecuzione per crediti della Confederazione.
 
 o contro di essa incombono all’Amministrazione delle finanze.
 
-33
-
-24
-
-RS 172.041.1
-
-Finanze della Confederazione. O
-
-611.01
-
 Sezione 3: Tesoreria
 Art. 70
 
@@ -1741,7 +2169,7 @@ Confederazione.
 
 collocati presso la Confederazione, sempre che non siano già stabiliti in leggi, ordinanze o contratti. Al riguardo, tiene conto della situazione del mercato, come anche
 del tipo e della durata degli averi.
-Art. 70a34
+Art. 70a64
 
 Rischi di cambio
 (art. 60 LFC)
@@ -1766,6 +2194,17 @@ l’importo dei pagamenti annuali sia certo o possa essere pianificato in antici
 2 Se i pagamenti raggiungono un importo compreso tra i 20 e i 50 milioni di franchi,
 
 previa consultazione dell’Amministrazione delle finanze e secondo il principio di
+
+64
+
+Introdotto dal n. I dell’O del 5 dic. 2008, in vigore dal 1° gen. 2009 (RU 2008 6455).
+
+29
+
+611.01
+
+Gestione finanziaria
+
 economicità, l’unità amministrativa competente decide la concessione della garanzia
 nei singoli casi.
 3 Di regola la garanzia è effettuata dall’Assemblea federale immediatamente dopo lo
@@ -1788,52 +2227,181 @@ deve essere resa credibile.
 3 I titoli devono però essere incassati entro 20 anni; i tagliandi d’interesse, entro
 
 10 anni dopo l’esigibilità.
+Art. 7265
 
-34
+Attività della Cassa di risparmio del personale federale
+(art. 60a cpv. 1 LFC)
 
-Introdotto dal n. I dell’O del 5 dic. 2008, in vigore dal 1° gen. 2009 (RU 2008 6455).
+1 Il Dipartimento delle finanze disciplina in un’ordinanza i principi dell’attività della
 
-25
+Cassa di risparmio del personale federale (CRPF), in particolare:
+a.
+
+il tipo e l’estensione dell’offerta di prestazioni di servizi;
+
+b.
+
+la gestione degli averi non rivendicati;
+
+c.
+
+i principi dell’attribuzione dei costi.
+
+2 L’Amministrazione delle finanze definisce le condizioni generali della CRPF.
+
+Art. 72a66
+
+Persone aventi diritto a un conto
+(art. 60a cpv.. 3 LFC)
+
+1 La CRPF può gestire conti per conto di:
+
+65
+
+66
+
+30
+
+a.
+
+impiegati dell’Amministrazione federale, dei Servizi del Parlamento e dei
+tribunali federali;
+
+b.
+
+impiegati del Ministero pubblico della Confederazione e della segreteria
+dell’autorità di vigilanza sul Ministero pubblico della Confederazione;
+
+c.
+
+magistrati della Confederazione secondo la legge federale del 6 ottobre
+198967 concernente la retribuzione e la previdenza professionale dei magistrati;
+Nuovo testo giusta il n. I dell’O del 14 ott. 2015 (Ottimizzazione del Nuovo modello
+contabile e del Nuovo modello di gestione dell’Amministrazione federale), in vigore dal
+1° gen. 2016 (RU 2015 4019).
+Introdotto dal n. I dell’O del 14 ott. 2015 (Ottimizzazione del Nuovo modello contabile e
+del Nuovo modello di gestione dell’Amministrazione federale), in vigore dal 1° gen. 2016
+(RU 2015 4019).
+
+Finanze della Confederazione. O
+
+611.01
+
+d.
+
+altre persone vicine alla Confederazione;
+
+e.
+
+persone che sulla base di un rapporto con la Confederazione secondo le lettere a–d ricevono una rendita o una pensione da PUBLICA;
+
+f.
+
+persone che operano nel settore dei mercati finanziari in qualità di decisori
+di un’autorità federale di vigilanza.
+
+2 La CRPF non gestisce conti per conto di:
+
+a.
+
+lavoratori a domicilio;
+
+b.
+
+impiegati ausiliari;
+
+c.
+
+persone reclutate e impiegate all’estero;
+
+d.
+
+persone in congedo di lunga durata;
+
+e.
+
+persone assunte a tempo determinato.
+
+3 Il Dipartimento delle finanze precisa la cerchia delle persone aventi diritto a un
+
+conto.
+Art. 72b68
+
+Scioglimento della relazione di conto
+(art. 60b LFC)
+
+1 La CRPC scioglie la relazione di conto in particolare se una persona non ha più
+
+diritto a un conto gestito dalla CRPC.
+2 Essa può sciogliere la relazione di conto in particolare se una persona non adempie
+
+gli obblighi contrattuali nei confronti della CRPC.
+3 Se la relazione di conto non può essere sciolta, la CRPC procede secondo quanto
+
+previsto dall’articolo 60b capoverso 4 LFC.
+Art. 72c69
+
+Organo di revisione della CRPC
+
+Il Controllo federale delle finanze funge da organo di revisione esterno.
+Art. 72d70
+
+Protezione dei dati nella CRPC
+(art. 60c cpv. 6 LFC)
+
+1 La CRPC tratta in forma cartacea e in un sistema d’informazione i seguenti dati dei
+
+suoi clienti:
+a.
+67
+68
+
+69
+
+70
+
+le generalità;
+RS 172.121
+Introdotto dal n. I dell’O del 14 ott. 2015 (Ottimizzazione del Nuovo modello contabile e
+del Nuovo modello di gestione dell’Amministrazione federale), in vigore dal 1° gen. 2016
+(RU 2015 4019).
+Introdotto dal n. I dell’O del 14 ott. 2015 (Ottimizzazione del Nuovo modello contabile e
+del Nuovo modello di gestione dell’Amministrazione federale), in vigore dal 1° gen. 2016
+(RU 2015 4019).
+Introdotto dal n. I dell’O del 14 ott. 2015 (Ottimizzazione del Nuovo modello contabile e
+del Nuovo modello di gestione dell’Amministrazione federale), in vigore dal 1° gen. 2016
+(RU 2015 4019).
+
+31
 
 611.01
 
 Gestione finanziaria
 
-Art. 7235
-
-Cassa di risparmio del personale federale
-
-1 Nel quadro della Tesoreria federale l’Amministrazione delle finanze tiene una
-
-Cassa di risparmio per il personale dell’Amministrazione federale e per altri gruppi
-di persone aggregati alla Confederazione.
-2 Il Dipartimento delle finanze emana un regolamento per la Cassa di risparmio del
-
-personale federale (CRPF) che disciplina i principi della sua attività commerciale.
-3 La CRPF gestisce un sistema d’informazione che può contenere in particolare i
-
-dati seguenti:
-a.
-
-dati personali;
-
 b.
 
-numero d’identificazione non personale;
+il numero d’identificazione non personale;
 
 c.
 
-numero di conto;
+il numero di conto;
 
 d.
 
-tutti i dati necessari secondo la legge del 10 ottobre 199736 sul riciclaggio di
-denaro compresi i dati su procure e aventi economicamente diritto;
+le indicazioni necessarie per l’esecuzione e l’osservanza di altre disposizioni
+giuridiche, comprese le indicazioni su procure e aventi economicamente
+diritto;
 
 e.
 
-dati concernenti tutte le prestazioni di servizi già ottenute e attualmente utilizzate.
+i dati concernenti tutte le prestazioni di servizi già ottenute e attualmente utilizzate.
 
+2 Per evitare averi depositati non rivendicati, la CRPF può scambiare dati personali
+con le autorità competenti del controllo degli abitanti.
+3 I dati del dossier del cliente sono conservati per dieci anni a decorrere dalla fine
+
+della relazione di conto. Allo scadere del termine di conservazione i dati sono
+distrutti.
 Art. 73
 
 Unità amministrative aggregate
@@ -1860,19 +2428,6 @@ investiti esclusivamente in crediti di cui al capoverso 1.
 finanze. Le unità amministrative non sono autorizzate a utilizzarli per coprire spese
 o uscite per investimenti.
 
-35
-36
-
-26
-
-Nuovo testo giusta il n. III dell’O del 7 giu. 2013, in vigore dal 1° lug. 2013
-(RU 2013 1617).
-RS 955.0
-
-Finanze della Confederazione. O
-
-611.01
-
 Capitolo 6: Disposizioni finali
 Art. 75
 
@@ -1885,8 +2440,16 @@ nanza.
 
 a.
 
+32
+
 per la procedura applicabile alle domande per il preventivo (art. 18 cpv. 3);
 
+Finanze della Confederazione. O
+
+611.01
+
+abis.71 per la gestione e il rapporto nel settore amministrativo considerato
+(art. 27i);
 b.
 
 per la strutturazione del servizio finanze e contabilità delle unità amministrative (art. 32 cpv. 2);
@@ -1904,17 +2467,16 @@ e.
 
 per il sistema di controllo interno (art. 36 cpv. 2);
 
-f.37 per i limiti di tolleranza e le esigenze tecniche relative all’approvazione e
+f.72
+
+per i limiti di tolleranza e le esigenze tecniche relative all’approvazione e
 all’autorizzazione per via elettronica (art. 37 cpv. 3, 37b e 65a);
+
 g.
 
 per la rimunerazione tra unità amministrative (art. 41);
 
-h.
-
-per la costituzione, l’impiego e il massimale delle riserve nel settore
-GEMAP (art. 48);
-
+h.73 ...
 i.
 
 per i requisiti formali relativi alla costituzione e alla gestione delle garanzie
@@ -1924,7 +2486,7 @@ j.
 
 per l’assunzione del rischio e la liquidazione dei danni (art. 50 cpv. 3);
 
-k.38 per la conclusione di contratti di leasing (art. 52 cpv. 2) e la collaborazione
+k.74 per la conclusione di contratti di leasing (art. 52 cpv. 2) e la collaborazione
 con privati (art. 52a cpv. 2);
 l.
 
@@ -1940,29 +2502,36 @@ o.
 
 per la pubblicazione nell’allegato al conto annuale (art. 60);
 
-bis.39per il rapporto sul consuntivo consolidato (art. 64d);
-
-o
-
+obis.75per il rapporto sul consuntivo consolidato (art. 64d);
 p.
 
 per l’incasso e l’esecuzione forzata (art. 67–69);
 
-q. 40 per la garanzia dei rischi di cambio (art. 70a).
+q. 76 per la garanzia dei rischi di cambio (art. 70a).
 
-37
-38
-39
-40
+71
 
+72
+73
+
+74
+75
+76
+
+Introdotta dal n. I dell’O del 14 ott. 2015 (Ottimizzazione del Nuovo modello contabile e
+del Nuovo modello di gestione dell’Amministrazione federale), in vigore dal 1° gen. 2016
+(RU 2015 4019).
 Nuovo testo giusta il n. I dell’O del 21 mar. 2012, in vigore dal 1° mag. 2012
 (RU 2012 1599).
+Abrogata dal n. I dell’O del 14 ott. 2015 (Ottimizzazione del Nuovo modello contabile e
+del Nuovo modello di gestione dell’Amministrazione federale), con effetto dal
+1° gen. 2016 (RU 2015 4019).
 Nuovo testo giusta il n. I dell’O del 5 dic. 2008, in vigore dal 1° gen. 2009
 (RU 2008 6455).
 Introdotta dal n. I dell’O del 5 dic. 2008, in vigore dal 1° gen. 2009 (RU 2008 6455).
 Introdotta dal n. I dell’O del 5 dic. 2008, in vigore dal 1° gen. 2009 (RU 2008 6455).
 
-27
+33
 
 611.01
 Art. 76
@@ -1971,17 +2540,17 @@ Gestione finanziaria
 
 Diritto previgente: abrogazione
 
-L’ordinanza dell’11 giugno 199041 sulle finanze della Confederazione è abrogata.
+L’ordinanza dell’11 giugno 199077 sulle finanze della Confederazione è abrogata.
 Art. 77
 
 Modifica del diritto vigente
 
-...42
+...78
 Art. 78
 
 Disposizione transitoria
 
-L’ordinanza dell’11 giugno 199043 sulle finanze della Confederazione continua ad
+L’ordinanza dell’11 giugno 199079 sulle finanze della Confederazione continua ad
 applicarsi:
 a.
 
@@ -1997,11 +2566,11 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° maggio 2006.
 
-41
-42
-43
+77
+78
+79
 
-28
+34
 
 [RU 1990 996, 1993 820 all. n. 4, 1995 3204, 1996 2243 I 42 3043, 1999 1167 all. n. 5,
 2000 198 art. 32 n. 1, 2001 267 art. 33 n. 2, 2003 537, 2004 4471 art. 15]
@@ -2013,84 +2582,82 @@ La mod. può essere consultata alla RU 2006 1295.
 
 Finanze della Confederazione. O
 
-Allegato 144
+Allegato 180
 (art. 33)
 
 Piano contabile generale della Confederazione (articolazione per tipi)
 Bilancio
+
+Conto economico
+
 1
 
 Attivi
 
 2
 
-10 Beni patrimoniali
-100 Liquidità e investimenti di denaro a
-breve termine
-101 Crediti
-102
-104
-107
-109
-
-29
-
 Passivi
-
-20 Capitale di terzi
-200 Impegni correnti
-
-201 Impegni finanziari a
-breve termine
-Investimenti finan204 Limitazione
-ziari a breve termine
-contabile passiva
-Limitazione
-205 Accantonamenti a
-breve termine
-contabile attiva
-206 Impegni finanziari a
-Investimenti finanlungo termine
-ziari a lungo termine
-Crediti verso fondi a 208 Accantonamenti a
-destinazione vincolalungo termine
-ta nel capitale di terzi
-209 Impegni verso fondi
-a destinazione
-vincolata nel
-capitale di terzi
-Bilancio
-
-44
-
-Conto economico
-
-Conto degli investimenti
 
 3
 
 Spese
 
+10
+
+Beni patrimoniali
+Liquidità e investimenti di denaro a
+breve termine
+Crediti
+
+20
+
+Capitale di terzi
+Impegni correnti
+
+30
+
+Impegni finanziari a
+breve termine
+Limitazione
+contabile passiva
+Accantonamenti a
+breve termine
+Impegni finanziari a
+lungo termine
+Impegni verso conti
+speciali
+
+Investimenti finanziari a breve termine
+Limitazione contabile
+attiva
+Investimenti
+finanziari a lungo
+termine
+Crediti verso fondi a
+destinazione
+vincolata nel capitale
+di terzi
+
+80
+
+35
+
 4
+
+Conto degli investimenti
 
 Ricavi
 
 5
 
-Uscite per
-investimenti
+Uscite per investimenti
 
 6
 
-Entrate per
-investimenti
+Entrate per investimenti
 
-30
-
-Spese per il
-personale
-
-40
+Spese per il perso- 40
+nale
 
 Gettito fiscale
 
@@ -2113,8 +2680,7 @@ spese d’esercizio
 
 41
 
-Regalie e
-concessioni
+Regalie e concessioni
 
 52
 
@@ -2145,9 +2711,66 @@ Mutui
 Restituzione di
 mutui
 
+Nuovo testo giusta il n. II dell’O del 14 ott. 2015 (Ottimizzazione del Nuovo modello contabile e del Nuovo modello di gestione dell’Amministrazione federale), in vigore dal 1° gen. 2016 (RU 2015 4019).
+
+611.01
+
+Gestione finanziaria
+
+Bilancio
+1
+
+14
+
+Attivi
+
+Beni amministrativi 29
+Investimenti materiali
+Scorte
+Investimenti immateriali
+Mutui
+Partecipazioni
+
+36
+
+2
+
+Conto economico
+
+Conto degli investimenti
+
+Passivi
+
+3
+
+Spese
+
+4
+
+Ricavi
+
+5
+
+Uscite per investimenti
+
+6
+
+Entrate per investimenti
+
+Impegni verso la
+previdenza del
+personale
+Accantonamenti a
+lungo termine
+Impegni verso fondi
+a destinazione
+vincolata nel capitale di terzi
+
 33
 
 Ammortamenti
+su beni
+amministrativi
 
 43
 
@@ -2162,60 +2785,15 @@ Partecipazioni
 Alienazione di
 partecipazioni
 
-Conto economico
-
-Conto degli investimenti
-
-Nuovo testo giusta il n. II cpv. 1 dell’O del 5 dic. 2008 (RU 2008 6455). Aggiornato dal n. II cpv. 1 dell’O del 21 mar. 2012, in vigore dal 1° mag. 2012
-(RU 2012 1599).
-
-611.01
-
-Gestione finanziaria
-
-1
-
-Attivi
-
-14
-
-Beni amministrativi 29
-
-140 Investimenti
-materiali
-141 Scorte
-142 Investimenti
-immateriali
-144 Mutui
-145 Partecipazioni
-
-30
-
-2
-
-Passivi
-
-3
-
-Spese
-
-4
-
-Ricavi
-
-5
-
-Uscite per
-investimenti
-
-6
-
-Entrate per
-investimenti
-
-Capitale proprio
-
 34
+Capitale proprio
+Fondi a destinazione
+vincolata nel capitale
+proprio
+Fondi speciali nel
+35
+capitale proprio
+Riserve da preventivo globale
 
 Spese finanziarie
 
@@ -2225,66 +2803,81 @@ Ricavi finanziari
 
 56
 
-Contributi agli
-investimenti
-
-66
+Contributi propri 66
+agli investimenti
 
 Restituzioni di
-contributi agli
+contributi propri
+agli investimenti
+
+Versamenti in
+fondi a
+destinazione
+vincolata nel
+capitale di terzi
+Spese di
+riversamento
+
+45
+
+Prelevamenti da
+fondi a
+destinazione
+vincolata nel
+capitale di terzi
+
+57
+
+Contributi
+correnti agli
 investimenti
 
-Uscite straordinarie per investimenti
+67
+
+Contributi
+correnti agli
+investimenti
+
+58
+
+Uscite
+straordinarie per
+investimenti
 
 68
 
-Entrate straordinarie per investimenti
+Entrate
+straordinarie per
+investimenti
+
+Spese
+straordinarie
+
+48
+
+59
 
 Riporto a bilancio 69
 
 Riporto a bilancio
 
-290 Fondi a destinazione
-vincolata nel capitale
-proprio
-291 Fondi speciali
-35
-292 Riserve da
-preventivo globale
-...
-...
-36
-296 Riserve di nuove
+Riserva da restate36
+ment
+Riserve da nuove
 valutazioni
-299 Eccedenza/disavanzo 38
+Altro capitale proprio 38
+Eccedenza/disavanzo
 di bilancio
-
-45
-Versamenti in
-fondi a destinazione vincolata nel
-capitale di terzi
-Spese di riversamento
-
-Prelevamenti da
-58
-fondi a destinazione vincolata nel
-capitale di terzi
-59
-
-Spese
-straordinarie
 
 Ricavi
 straordinari
-
-48
 
 611.01
 
 Finanze della Confederazione. O
 
-Allegato 245
-(art. 53 cpv. 2)
+Allegato 281
+(art. 53 cpv.2 )
 
 Deroghe del conto della Confederazione agli IPSAS
 N.
@@ -2299,163 +2892,57 @@ Deroga
 
 Principio della conformità temporale (Accrual Accounting)
 
-1.1
-
-Gli acconti per merci, prestazioni
-di servizi e materiale d’armamento
-sono contabilizzati all’attivo alla
-data del pagamento (principio
-cash).
-
-1.2
+1
 
 Il compenso della Confederazione
 per la riscossione della ritenuta
 d’imposta UE è contabilizzato
 secondo il principio cash.
-Il fondo comprende inoltre crediti
-e impegni correnti.
-
-2
-
-2
-
-Il fondo per il conto flusso del
-capitale comprende le disponibilità liquide e i mezzi equivalenti.
-Documentazione a tre livelli del
-conto flusso del capitale: attività
-commerciale, investimenti, finanziamenti.
-
-2.1
-
-2.2
-
-15
-
-Strumenti finanziari: pubblicazio- 15
-ne ed esposizione in bilancio
-
-17
-
-Requisito per la rilevazione:
-utilità economica o potenziale di
-utilità per l’adempimento di
-compiti pubblici (service potential).
-La presentazione delle informazioni per segmento è effettuata
-secondo il principio della conformità temporale (Accrual Accounting).
 
 18
 
-45
+Presentazione delle informazioni
+per segmento
 
-17
+18
 
-Nessun livello separato per le
-attività commerciali e gli investimenti, documentazione separata
-delle operazioni finanziarie straordinarie (art. 7 LFC).
-Espressione al netto: nel finanziamento di terzi aggio e disaggio
-vengono reciprocamente compensati e contabilizzati come spese o
-diminuzione di spese.
-Il materiale d’armamento e quello
-della protezione civile non vengono iscritti all’attivo.
+Si rinuncia a fornire una presentazione delle informazioni per
+segmento. Nel commento al conto
+annuale le uscite sono esposte per
+settori di compiti. L’esposizione è
+tuttavia effettuata nell’ottica del
+finanziamento e non nell’ottica dei
+risultati e non fornisce indicazioni
+sui valori di bilancio.
 
-18.1 I dati sui settori di compiti si
-basano sull’ottica di finanziamento.
+23
 
-Nuovo testo giusta il n. II cpv. 1 dell’O del 5 dic. 2008 (RU 2008 6455). Aggiornato dal
-n. I dell’O del 20 gen. 2010 (RU 2010 445) e dal n. II cpv. 2 dell’O del 21 mar. 2012, in
-vigore dal 1° mag. 2012 (RU 2012 1599).
+Reddito derivante da operazioni
+non commerciali
 
-31
+23.1 I ricavi dell’imposta federale
+diretta sono contabilizzati al
+momento del versamento della
+quota della Confederazione da
+parte dei Cantoni (Cash Accounting).
+23.2 I ricavi dell’imposta sul valore
+aggiunto e della tassa sul traffico
+pesante commisurata alle prestazioni (TTPCP) sono contabilizzati
+con un differimento di un trimestre.
+
+81
+
+Nuovo testo giusta il n. II dell’O del 14 ott. 2015 (Ottimizzazione del Nuovo modello
+contabile e del Nuovo modello di gestione dell’Amministrazione federale), in vigore dal
+1° gen. 2016 (RU 2015 4019).
+
+37
 
 611.01
 
 Gestione finanziaria
 
-N.
-
-IPSAS
-
-N.
-
-18
-
-Per ogni segmento vengono
-documentati i risultati nonché i
-relativi attivi e impegni proporzionali.
-Reddito derivante da operazioni
-non commerciali
-
-18.2 Rinuncia alla documentazione dei
-valori di bilancio per dipartimento
-e per settore di compiti.
-
-23
-
-25
-
-Prestazioni a favore dei lavoratori
-
-Deroga
-
-23.1 I ricavi a titolo di imposta federale
-diretta sono contabilizzati al
-momento della consegna della
-quota della Confederazione da
-parte dei Cantoni (Cash
-Accounting).
-23.2 I ricavi dalla tassa d’esenzione
-dall’obbligo militare sono contabilizzati al momento della consegna
-da parte dei Cantoni (Cash
-Accounting).
-25
-Gli impegni per prestazioni di
-previdenza come pure per altre
-prestazioni a favore dei lavoratori
-esigibili a lungo termine sono
-esposti nell’allegato al conto
-annuale negli impegni eventuali
-(rinuncia all’iscrizione a bilancio).
-
-Conto della Confederazione: norme di riferimento
-complementari
-Oggetto
-
-Norma di riferimento
-
-Stato
-
-Valutazione degli strumenti
-finanziari in generale
-
-Direttive della Commissione
-federale delle banche46 del
-14 dicembre 1994 sulle
-prescrizioni concernenti
-l’allestimento dei conti
-(art. 23–27 OBCR)
-(DAC-CFB)
-Numero 23b DAC-CFB
-
-25 marzo 2004
-
-Posizioni strategiche nel
-settore degli strumenti
-finanziari derivati
-
-46
-
-32
-
-Ora: Autorità federale di vigilanza sui mercati finanziari.
-
-31 dicembre 1996
-
-611.01
-
-Finanze della Confederazione. O
-
-Allegato 347
+Allegato 382
 (art. 64c cpv. 2)
 
 Deroghe del consuntivo consolidato della Confederazione
@@ -2472,181 +2959,32 @@ Deroga
 
 Principio della conformità temporale (Accrual Accounting)
 
-1.1
-
-Gli acconti per merci, prestazioni
-di servizi e materiale d’armamento
-sono contabilizzati all’attivo alla
-data del pagamento (Cash Accounting).
-
-1.2
+1
 
 Il compenso della Confederazione
 per la riscossione della ritenuta
 d’imposta UE è contabilizzato
 secondo il principio cash.
-I valori equity (capitale proprio
-proporzionale) delle partecipazioni
-rilevanti si basano sulle singole
-chiusure secondo le rispettive
-norme di riferimento per la presentazione dei conti. Per il consolidamento secondo il metodo equity
-non si effettuano rivalutazioni ai
-sensi dei principi della presentazione dei conti del consuntivo
-consolidato della Confederazione.
-La definizione delle unità considerate secondo il metodo del
-consolidamento integrale è retta
-dall’articolo 55 LFC. Le partecipazioni rilevanti in cui la Confederazione detiene una maggioranza
-del capitale vengono considerate
-nel consolidamento secondo il
-metodo equity (capitale proprio
-proporzionale).
-
-3
-
-Metodi di iscrizione a bilancio e
-di valutazione
-
-3
-
-6
-
-La cerchia di consolidamento
-è definita secondo il principio
-del controllo
-
-6
-
-47
-
-Introdotto dal n. II cpv. 2 dell’O del 5 dic. 2008 (RU 2008 6455). Aggiornato dal n. I
-dell’O del 20 gen. 2010 (RU 2010 445) e dal n. II cpv. 2 dell’O del 21 mar. 2012, in
-vigore dal 1° mag. 2012 (RU 2012 1599).
-
-33
-
-611.01
-
-Gestione finanziaria
-
-N.
-
-IPSAS
-
-N.
-
-Deroga
-
-15
-
-Strumenti finanziari: pubblicazione ed esposizione in bilancio
-
-15
-
-17
-
-Requisito per la rilevazione:
-utilità economica o potenziale di
-utilità per l’adempimento di
-compiti pubblici (service potential).
-Per ogni segmento vengono
-documentati i risultati nonché i
-relativi attivi e impegni proporzionali.
-Reddito derivante da operazioni
-non commerciali
-
-17
-
-Espressione al netto: nel finanziamento di terzi aggio e disaggio
-vengono reciprocamente compensati e contabilizzati come spese o
-diminuzione di spese.
-Il materiale d’armamento e quello
-della protezione civile non vengono iscritti all’attivo.
-
-18
 
 23
 
-25
+Reddito derivante da operazioni
+non commerciali
 
-34
-
-Prestazioni a favore dei lavoratori
-
-18.
-
-Rinuncia alla documentazione dei
-valori di bilancio per dipartimento
-e per settore di compiti.
-
-23.1 I ricavi a titolo di imposta federale
+23.1 I ricavi dell’imposta federale
 diretta sono contabilizzati al
-momento della consegna della
+momento del versamento della
 quota della Confederazione da
 parte dei Cantoni (Cash Accounting).
-23.2 I ricavi dalla tassa d’esenzione
-dall’obbligo militare sono contabilizzati al momento della consegna
-da parte dei Cantoni (Cash
-Accounting).
-25
-Gli impegni delle unità oggetto del
-consolidamento integrale per prestazioni di previdenza come pure
-per altre prestazioni a favore dei
-lavoratori esigibili a lungo termine
-sono esposti nell’allegato al conto
-annuale negli impegni eventuali
-(rinuncia all’iscrizione a bilancio).
+23.2 I ricavi dell’imposta sul valore
+aggiunto e della tassa sul traffico
+pesante commisurata alle prestazioni (TTPCP) sono contabilizzati
+con un differimento di un trimestre.
 
-611.01
+82
 
-Finanze della Confederazione. O
+38
 
-Consuntivo consolidato della Confederazione: norme di
-riferimento complementari
-Oggetto
-
-Norma di riferimento
-
-Stato
-
-Valutazione degli strumenti
-finanziari in generale
-
-Direttive della Commissione
-federale delle banche48 del
-14 dicembre 1994 sulle
-prescrizioni concernenti
-l’allestimento dei conti
-(art. 23–27 OBCR)
-(DAC-CFB)
-International Accounting
-Standards (IAS) 39, strumenti
-finanziari: rilevazione e
-valutazione
-Numero 23b DAC-CFB
-International Accounting
-Standards (IAS) 39, strumenti
-finanziari: rilevazione e
-valutazione
-
-25 marzo 2004
-
-Posizioni strategiche nel
-settore degli strumenti
-finanziari derivati
-
-48
-
-1° gennaio 2005
-
-31 dicembre 1996
-1° gennaio 2005
-
-Ora: Autorità federale di vigilanza sui mercati finanziari.
-
-35
-
-611.01
-
-36
-
-Gestione finanziaria
+Introdotto dal n. II cpv. 2 dell’O del 5 dic. 2008 (RU 2008 6455). Nuovo testo giusta il n.
+II dell’O del 14 ott. 2015 (Ottimizzazione del Nuovo modello contabile e del Nuovo modello di gestione dell’Amministrazione federale), in vigore dal 1° gen. 2016 (RU 2015
+4019).
