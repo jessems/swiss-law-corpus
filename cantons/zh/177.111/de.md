@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "177.111"
 title: "Vollzugsverordnung zum Personalgesetz"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/119843/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/119847/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21707"
 format: "pdf"
 ---
@@ -38,7 +38,7 @@ Mitarbeiterbeurteilung.
 3 Das Obergericht und das Verwaltungsgericht erlassen für ihre
 Bereiche entsprechende Richtlinien.36
 
-1. 1. 15 - 87
+1. 1. 16 - 91
 
 1
 
@@ -128,7 +128,7 @@ von ihr bezeichnete Stelle.
 3 Die Ausschreibung erfolgt in weiblicher und in männlicher oder
 in geschlechtsneutraler Form. Sie enthält gegebenenfalls Hinweise auf
 die Eignung der Stelle für Teilzeitbeschäftigung und für den beruflichen Wiedereinstieg.
-1. 1. 15 - 87
+1. 1. 16 - 91
 
 3
 
@@ -220,7 +220,7 @@ verkürzt werden.
 Kündigung ausschliesslich als Folge einer Neubesetzung der Anstellungs- oder Aufsichtsbehörde erfolgt.
 a.
 
-1. 1. 15 - 87
+1. 1. 16 - 91
 
 5
 
@@ -367,7 +367,7 @@ für das übrige Personal.
 Arbeitsverhältnisses ausbezahlt, sofern nicht an Stelle einer Abfindung
 eine Verlängerung des Anstellungsverhältnisses vereinbart wurde.
 
-1. 1. 15 - 87
+1. 1. 16 - 91
 
 7
 
@@ -443,7 +443,7 @@ mente, die sich mit Angestellten und deren Arbeitsverhältnis befassen. Grundsä
 a. Personalakten
 2 Zu den Personalakten gehören insbesondere
 a. der Personalbogen und andere Akten mit Personalien und Angaben über persönliche Verhältnisse,
-1. 1. 15 - 87
+1. 1. 16 - 91
 
 9
 
@@ -525,7 +525,7 @@ Aufbewahrungspflichten, für die Erteilung von Referenzauskünften
 oder im Zusammenhang mit Ansprüchen des oder der Angestellten
 aus dem Arbeitsverhältnis notwendig oder geeignet sind.
 
-1. 1. 15 - 87
+1. 1. 16 - 91
 
 11
 
@@ -604,7 +604,7 @@ A. Allgemeine Bestimmungen
 1: Administrative Funktionen,
 2: Technische und handwerkliche Funktionen,
 3: Funktionen der Justiz (ohne Rechtspflege) und der Polizei,
-1. 1. 15 - 87
+1. 1. 16 - 91
 
 13
 
@@ -697,7 +697,7 @@ muss vom Amt, Gericht oder Notariat schriftlich bewilligt werden.
 verhältnisses im Verlaufe eines Monats wird der Lohn nach den zum des Ein- und
 Lohn berechtigenden Tagen einschliesslich der Sonntage berechnet. Austritts
 
-1. 1. 15 - 87
+1. 1. 16 - 91
 
 15
 
@@ -796,7 +796,7 @@ Monate vor Fälligkeit erklären, ob die Auszahlung gewünscht wird.
 C. 13. Monatslohn
 § 50. Der 13. Monatslohn wird jeweils im Dezember ausgerichtet. Auszahlung
 
-1. 1. 15 - 87
+1. 1. 16 - 91
 
 17
 
@@ -892,7 +892,7 @@ kommen durch Lohnkürzung oder durch Anrechnung der Taggelder Unfall
 unter die Mindesthöhe gemäss dem massgebenden Bundesrecht und
 dem kantonalen Einführungsrecht fällt.
 
-1. 1. 15 - 87
+1. 1. 16 - 91
 
 19
 
@@ -988,7 +988,7 @@ an die Mittagsverpflegung, insbesondere an Lunch-Checks und die
 Vergünstigungen in Personalrestaurants.
 4 Wenn es im dienstlichen Interesse liegt, können Angestellte Drittpersonen einladen. Es werden die Gesamtkosten vergütet.
 
-1. 1. 15 - 87
+1. 1. 16 - 91
 
 21
 
@@ -1093,7 +1093,7 @@ Vom Beginn des Kalenderjahres an, in dem sie das
 60. Altersjahr vollenden
 6 Wochen
 
-1. 1. 15 - 87
+1. 1. 16 - 91
 
 23
 
@@ -1188,7 +1188,7 @@ der eigenen Partnerschaft
 
 3 Arbeitstage
 
-1. 1. 15 - 87
+1. 1. 16 - 91
 
 25
 
@@ -1344,7 +1344,7 @@ Sinne von Abs. 1 und 2 beschäftigt sind, berücksichtigen, soweit möglich, bei
 kursen werden pro Kalenderjahr höchstens 20 Arbeitstage Urlaub Tätigkeiten
 gewährt. Den Instruktorinnen und Instruktoren sowie für Einsätze in
 Ernstfällen wird die notwendige Zeit gewährt.
-1. 1. 15 - 87
+1. 1. 16 - 91
 
 27
 
@@ -1441,7 +1441,7 @@ Mutterschaftsurlaub angerechnet.
 Gesuch der Angestellten unter Wahrung des Urlaubsanspruches reduziert werden, soweit die dienstlichen Verhältnisse es zulassen.
 4 Der Mutter kann zusätzlich unbezahlter Urlaub gewährt werden.
 
-1. 1. 15 - 87
+1. 1. 16 - 91
 
 29
 
@@ -1533,7 +1533,7 @@ Dienstaussetzung; die Abklärung erfolgt innerhalb der ersten zwei
 Monate Abwesenheit,
 b. bei Feststellung einer möglicherweise länger dauernden Leistungseinbusse am Arbeitsplatz, die auf Krankheit oder Unfall zurückgeführt werden kann.
 
-1. 1. 15 - 87
+1. 1. 16 - 91
 
 31
 
@@ -1619,7 +1619,7 @@ e. die Durchführung einer vertrauensärztlichen Untersuchung verweigert oder ve
 Personalamt oder das zuständige oberste kantonale Gericht den Lohn
 fest.
 
-1. 1. 15 - 87
+1. 1. 16 - 91
 
 33
 
@@ -1703,7 +1703,7 @@ die beiden darauf folgenden Monate weiter ausgerichtet. Hätte ein
 befristetes Arbeitsverhältnis weniger lang gedauert, besteht der Anspruch in beiden Fällen nur bis zum Zeitpunkt der vorgesehenen Beendigung.30
 2 Für die Bemessung ist der volle Lohn, unabhängig von einer vorausgegangenen Kürzung, massgebend. Es besteht kein Anspruch auf Ausrichtung eines Dienstaltersgeschenkes.
 
-1. 1. 15 - 87
+1. 1. 16 - 91
 
 35
 
@@ -1797,7 +1797,7 @@ festgesetzt.
 Sonntage fallen, werden nicht nachgewährt. Die gleiche Regelung gilt
 sinngemäss für Ämter, in denen am Samstag oder Sonntag voll oder
 teilweise gearbeitet wird.
-1. 1. 15 - 87
+1. 1. 16 - 91
 
 37
 
@@ -1892,7 +1892,7 @@ werden.
 Gründen möglich, gilt Arbeitsleistung gemäss Abs. 1 und 2 nicht als
 Überzeit.
 4 Als Überzeit gilt in jedem Fall die durch die Vorgesetzten angeordnete Beanspruchung an dienstfreien Tagen.
-1. 1. 15 - 87
+1. 1. 16 - 91
 
 39
 
@@ -1983,7 +1983,7 @@ unfreiwilligen Arbeitsverhinderungen zusammen mit dem Lohn weiter ausgerichtet.
 dazu ermächtigten Ämter, Gerichte und das Notariatsinspektorat können bei besondern dienstlichen Verhältnissen für Angestellte Pikettdienst anordnen.
 2 Pikettdienst ist entweder Präsenzzeit am Arbeitsort oder Bereitschaft ausserhalb desselben.
 
-1. 1. 15 - 87
+1. 1. 16 - 91
 
 41
 
@@ -2069,7 +2069,7 @@ Arbeitszeugnis
 3 Im Übrigen bestimmen die Direktionen oder die von ihnen ermächtigten Ämter die Zuständigkeiten. Mit dem Ausstellen von Arbeitszeugnissen können insbesondere die Personaldienste beauftragt werden.
 4 Für das Personal der Rechtspflege bestimmen die obersten kantonalen Gerichte die Zuständigkeiten.
 
-1. 1. 15 - 87
+1. 1. 16 - 91
 
 43
 
@@ -2149,7 +2149,7 @@ dung im Eigentum des Kantons. Bei Computerprogrammen liegt das rechte
 Computerausschliessliche Verwendungsrecht beim Kanton. Die Direktion kann programmen
 den Angestellten die Auswertung oder das Verwendungsrecht überlassen.
 
-1. 1. 15 - 87
+1. 1. 16 - 91
 
 45
 
@@ -2229,7 +2229,7 @@ k. erledigt weitere ihm zugewiesene Aufgaben im Personalbereich.
 Direktionen erheben dazu Kennzahlen.
 2 Das Personalamt wertet die Kennzahlen zuhanden des Regierungsrates aus, erstattet diesem regelmässig Bericht und schlägt Massnahmen vor.
 
-1. 1. 15 - 87
+1. 1. 16 - 91
 
 47
 
@@ -2319,7 +2319,7 @@ des Hochbauamtes unterstellt. Das Hausdienstpersonal für alle Gebäude und Räu
 zuständigen Direktionen beziehungsweise Organen der Rechtspflege
 bezeichneten Vorgesetzten der betreffenden Dienststelle unterstellt.
 
-1. 1. 15 - 87
+1. 1. 16 - 91
 
 49
 
@@ -2413,7 +2413,7 @@ Bezirksverwaltung, einschliesslich Universität und Fachhochschulen, der Dienstj
 den Gerichten und Notariaten vor dem Inkrafttreten dieser Verordnung Bestand hatten, werden ungeachtet des Beschäftigungsgrades für
 die Berechnung der Dienstjahre mit berücksichtigt.
 
-1. 1. 15 - 87
+1. 1. 16 - 91
 
 51
 
@@ -2513,7 +2513,9 @@ In Kraft seit 1. Dezember 2011.
 In Kraft seit 1. Januar 2012.
 38 Fassung gemäss RRB vom 10. Dezember 2014 (OS 69, 618; ABl 2014-12-19).
 In Kraft seit 1. Januar 2015.
-1. 1. 15 - 87
+39 Fassung gemäss RRB vom 19. August 2015 (OS 70, 357; ABl 2015-08-28). In
+Kraft seit 1. Januar 2016.
+1. 1. 16 - 91
 
 53
 
@@ -2602,7 +2604,7 @@ Verwaltungsangestellte/r
 Waldarbeiter/in
 Weibel/in
 
-1. 1. 15 - 87
+1. 1. 16 - 91
 
 55
 
@@ -2699,7 +2701,7 @@ Tierpfleger/in
 Verwaltungssekretär/in
 Weibel/in
 
-1. 1. 15 - 87
+1. 1. 16 - 91
 
 57
 
@@ -2799,7 +2801,7 @@ Hauswirtschaftliche/r Betriebsleiter/in
 Hebamme
 Informatiker/in mbA
 Instruktor/in des Zivilschutzes
-1. 1. 15 - 87
+1. 1. 16 - 91
 
 59
 
@@ -2883,10 +2885,11 @@ Techniker/in
 Therapeut/in mbA
 Verwaltungsassistent/in
 Verwaltungssekretär/in mbA
-Klasse 1633, 34
+Klasse 1633, 34, 39
 Adjunkt/in
 Aktivierungsfachfrau/-mann HF mbA
 Architekt/in
+Assistenzstaatsanwalt/-anwältin
 Ausbildner/in
 Berufsberater/in
 Bewegungs- und Tanztherapeut/in HF mbA
@@ -2898,8 +2901,7 @@ Fachfrau/-mann für medizinisch-technische Radiologie HF mbA
 Fachfrau/-mann Operationstechnik HF mbA
 Hauswirtschaftliche/r Betriebsleiter/in mbA
 Hebamme mbA
-Hebamme/Geburtshelfer FH
-1. 1. 15 - 87
+1. 1. 16 - 91
 
 61
 
@@ -2907,6 +2909,7 @@ Hebamme/Geburtshelfer FH
 
 Vollzugsverordnung zum Personalgesetz
 
+Hebamme/Geburtshelfer FH
 Informatikspezialist/in
 Informations- und Dokumentationsspezialist/in
 Ingenieur/in
@@ -2915,7 +2918,6 @@ Juristische/r Sekretär/in
 Küchenchef/in
 Laborant/in mbA
 Landwirtschaftliche/r Betriebsleiter/in
-Leitende/r Bibliothekar/in
 Leitende/r Medizinisch-Technische Assistent/in
 Leiter/in Gebärabteilung
 Leiter/in Labor
@@ -2943,6 +2945,8 @@ Sozialarbeiter/in
 Sozialpädagoge/-pädagogin FH
 Sozialpädagoge/-pädagogin HF mbA
 Steuerkommissär/in
+Stv. Jugendanwalt/-anwältin
+Stv. Staatsanwalt/-anwältin
 Techniker/in
 Therapeut/in mbA
 Verwaltungsassistent/in
@@ -2950,18 +2954,18 @@ Verwaltungssekretär/in mbA
 Wachtmeister des Polizeikorps
 Werkstattchef/in
 Wissenschaftliche/r Mitarbeiter/in
-
 62
 
 Vollzugsverordnung zum Personalgesetz
 
 177.111
 
-Klasse 1733, 36
+Klasse 1733, 36, 39
 Adjunkt/in
 Aktivierungsfachfrau/-mann HF mbA
 Architekt/in
 Assistent/in
+Assistenzstaatsanwalt/-anwältin
 Berufsberater/in
 Bewegungs- und Tanztherapeut/in HF mbA
 Controller/in
@@ -2978,7 +2982,6 @@ Inspektor/in
 Instruktor/in des Zivilschutzes
 Juristische/r Sekretär/in
 Küchenchef/in
-Leitende/r Bibliothekar/in
 Leiter/in Abteilung/Bereich Pflege
 Leiter/in Biomedizinische Analytik
 Leiter/in Gebärabteilung
@@ -3001,7 +3004,7 @@ Rechnungssekretär/in
 Revisor/in
 Sektorleiter/in
 Sozialarbeiter/in
-1. 1. 15 - 87
+1. 1. 16 - 91
 
 63
 
@@ -3012,16 +3015,19 @@ Vollzugsverordnung zum Personalgesetz
 Sozialpädagoge/-pädagogin FH mbA
 Sozialpädagoge/-pädagogin HF mbA
 Steuerkommissär/in
+Stv. Jugendanwalt/-anwältin
+Stv. Staatsanwalt/-anwältin
 Therapeut/in mbA
 Wachtmeister mbA des Polizeikorps
 Werkstattchef/in
 Wissenschaftliche/r Bibliothekar/in
 Wissenschaftliche/r Mitarbeiter/in
-Klasse 1833, 36
+Klasse 1833, 36, 39
 Abteilungschef/in
 Adjunkt/in
 Architekt/in
 Assistent/in
+Assistenzstaatsanwalt/-anwältin
 Ausbildungsleiter/in
 Berufsberater/in
 Chefinstruktor/in des Zivilschutzes
@@ -3038,7 +3044,6 @@ Ingenieur/in
 Inspektor/in
 Juristische/r Sekretär/in
 Küchenchef/in
-Leitende/r Bibliothekar/in
 Leiter/in Abteilung/Bereich Pflege
 Leiter/in Biomedizinische Analytik
 Leiter/in Gebärabteilung
@@ -3050,14 +3055,14 @@ Logopäde/-pädin
 Notariatsassistent/in
 Notar/-Stellvertreter/in
 Organisator/in
-Personalbereichsleiter/in
-Pflegeexperte/-in
 64
 
 Vollzugsverordnung zum Personalgesetz
 
 177.111
 
+Personalbereichsleiter/in
+Pflegeexperte/-in
 Physiotherapeut/in FH mbA
 Psychologe/-login
 Rechnungssekretär/in
@@ -3067,14 +3072,17 @@ Sektorleiter/in
 Sozialarbeiter/in mbA
 Sozialpädagoge/-pädagogin FH mbA
 Steuerkommissär/in
+Stv. Jugendanwalt/-anwältin
+Stv. Staatsanwalt/-anwältin
 Werkstattchef/in
 Wissenschaftliche/r Bibliothekar/in
 Wissenschaftliche/r Mitarbeiter/in
-Klasse 1933, 36
+Klasse 1933, 36, 39
 Abteilungschef/in
 Adjunkt/in
 Architekt/in
 Assistenzarzt/-ärztin
+Assistenzstaatsanwalt/-anwältin
 Ausbildungsleiter/in
 Berufsberater/in mbA
 Chef/in des Rechnungswesens
@@ -3096,12 +3104,7 @@ Leiter/in Gebärabteilung
 Leiter/in Labor
 Leiter/in medizinisch-technische Radiologie
 Leiter/in Operationstechnik
-Leiter/in Therapie
-Logopäde/-pädin
-Notar/-Stellvertreter/in
-Oberassistent/in
-Organisator/in
-1. 1. 15 - 87
+1. 1. 16 - 91
 
 65
 
@@ -3109,6 +3112,11 @@ Organisator/in
 
 Vollzugsverordnung zum Personalgesetz
 
+Leiter/in Therapie
+Logopäde/-pädin
+Notar/-Stellvertreter/in
+Oberassistent/in
+Organisator/in
 Personalbereichsleiter/in
 Pflegewissenschafter/in
 Physiowissenschafter/in
@@ -3117,14 +3125,17 @@ Revisor/in
 Sektorleiter/in
 Sozialarbeiter/in mbA
 Steuerkommissär/in
+Stv. Jugendanwalt/-anwältin
+Stv. Staatsanwalt/-anwältin
 Wissenschaftliche/r Bibliothekar/in
 Wissenschaftliche/r Mitarbeiter/in
-Klasse 2033, 36
+Klasse 2033, 36, 39
 Abteilungschef/in
 Adjutant des Polizeikorps
 Adjunkt/in
 Architekt/in
 Assistenzarzt/-ärztin
+Assistenzstaatsanwalt/-anwältin
 Berufsberater/in mbA
 Bezirksratsschreiber/in
 Chef/in des Rechnungswesens
@@ -3144,6 +3155,12 @@ Leiter/in des Pflegedienstes
 Leiter/in Gebärabteilung
 Leiter/in Labor
 Leiter/in medizinisch-technische Radiologie
+66
+
+Vollzugsverordnung zum Personalgesetz
+
+177.111
+
 Leiter/in Therapie
 Notar/-Stellvertreter/in
 Oberassistent/in
@@ -3152,16 +3169,12 @@ Personalbereichsleiter/in
 Pflegewissenschafter/in
 Physiowissenschafter/in
 Psychologe/-login
-66
-
-Vollzugsverordnung zum Personalgesetz
-
-177.111
-
 Revisor/in
 Schulleiter/in
 Spitalarzt/-ärztin
 Steuerkommissär/in
+Stv. Jugendanwalt/-anwältin
+Stv. Staatsanwalt/-anwältin
 Wissenschaftliche/r Bibliothekar/in
 Wissenschaftliche/r Mitarbeiter/in
 Klasse 2133, 36
@@ -3191,6 +3204,14 @@ Leiter/in medizinisch-technische Radiologie
 Leiter/in Therapie
 Leutnant des Polizeikorps
 Notar/in-Stellvertreter/in
+1. 1. 16 - 91
+
+67
+
+177.111
+
+Vollzugsverordnung zum Personalgesetz
+
 Oberarzt/-ärztin
 Oberassistent/in
 Personalbereichsleiter/in
@@ -3200,15 +3221,6 @@ Steuerkommissär/in mbA
 Wissenschaftliche/r Abteilungsleiter/in
 Wissenschaftliche/r Bibliothekar/in mbA
 Wissenschaftliche/r Mitarbeiter/in mbA
-
-1. 1. 15 - 87
-
-67
-
-177.111
-
-Vollzugsverordnung zum Personalgesetz
-
 Klasse 2233, 36
 Abteilungschef/in
 Adjunkt/in mbA
@@ -3240,7 +3252,14 @@ Steuerkommissär/in mbA
 Wissenschaftliche/r Abteilungsleiter/in
 Wissenschaftliche/r Bibliothekar/in mbA
 Wissenschaftliche/r Mitarbeiter/in mbA
-Klasse 2333, 36
+
+68
+
+Vollzugsverordnung zum Personalgesetz
+
+177.111
+
+Klasse 2333, 36, 39
 Abteilungschef/in
 Adjunkt/in mbA
 Architekt/in mbA
@@ -3251,13 +3270,6 @@ Gerichtsschreiber/in mbA an einem obersten kantonalen Gericht
 Informatikspezialist/in mbA
 Informations- und Dokumentationsspezialist/in mbA
 Ingenieur/in mbA
-Jugendanwalt/-anwältin
-68
-
-Vollzugsverordnung zum Personalgesetz
-
-177.111
-
 Jugendsekretär/in
 Juristische/r Sekretär/in mbA
 Leitende/r Gerichtsschreiber/in an einem Rekursgericht
@@ -3290,17 +3302,7 @@ Richter/in am Steuerrekursgericht
 Staatsanwalt/-anwältin
 Statthalter/in
 Stellvertretende/r Kanzleichef/in des Baurekursgerichts
-Klasse 2533, 36
-Amtschef/in
-Bezirksrichter/in
-Chefrevisor/in
-Chefsteuerkommissär/in
-Hauptabteilungschef/in
-Jugendanwalt/-anwältin
-Leitende/r Arzt/Ärztin
-Notariatsinspektor/in
-Oberarzt/-ärztin
-1. 1. 15 - 87
+1. 1. 16 - 91
 
 69
 
@@ -3308,6 +3310,16 @@ Oberarzt/-ärztin
 
 Vollzugsverordnung zum Personalgesetz
 
+Klasse 2533, 36, 39
+Amtschef/in
+Bezirksrichter/in
+Chefrevisor/in
+Chefsteuerkommissär/in
+Hauptabteilungschef/in
+Leitende/r Arzt/Ärztin
+Leitende/r Jugendanwalt/-anwältin
+Notariatsinspektor/in
+Oberarzt/-ärztin
 Richter/in am Steuerrekursgericht
 Staatsanwalt/-anwältin
 Staatsarchivar/in
@@ -3315,36 +3327,29 @@ Statthalter/in
 Stellvertretende/r Kanzleichef/in des Baurekursgerichts
 Stellvertreter/in des/der Generalsekretärs/-sekretärin
 Verwaltungsdirektor/in
-Klasse 2619, 36
+Klasse 2619, 36, 39
 Abteilungspräsident/in des Steuerrekursgerichts
 Amtschef/in
 Bezirksrichter/in
 Geschäftsleitende/r Notariatsinspektor/in
 Hauptabteilungschef/in
 Kanzleichef/in des Baurekursgerichts
-Jugendstaatsanwalt/-anwältin
 Leitende/r Arzt/Ärztin
 Leitende/r Staatsanwalt/-anwältin
 Major des Polizeikorps
+Oberjugendanwalt/-anwältin
 Sonderstaatsanwalt/-anwältin
 Stellvertreter/in des/der Generalsekretärs/-sekretärin
 Verwaltungsdirektor/in
-Klasse 2719, 36
+Klasse 2719, 36, 39
 Amtschef/in
 Chefarzt/-ärztin
 Hauptabteilungschef/in
-Leitende/r Jugendstaatsanwalt/-anwältin
+Leitende/r Oberjugendanwalt/-anwältin
 Oberstaatsanwalt/-anwältin
 Präsident/in eines Bezirksgerichts
 Präsident/in des Steuerrekursgerichts
 Stellvertreter/in des/der Staatsschreibers/-schreiberin
-Verwaltungsdirektor/in
-Klasse 28
-Amtschef/in
-Chefarzt/-ärztin
-Generalsekretär/in
-Oberstleutnant des Polizeikorps
-Präsident/in des Bezirksgerichts Zürich
 Verwaltungsdirektor/in
 
 70
@@ -3353,13 +3358,20 @@ Vollzugsverordnung zum Personalgesetz
 
 177.111
 
+Klasse 28
+Amtschef/in
+Chefarzt/-ärztin
+Generalsekretär/in
+Oberstleutnant des Polizeikorps
+Präsident/in des Bezirksgerichts Zürich
+Verwaltungsdirektor/in
 Klasse 2933
 Chef/in des Steueramtes
 Kommandant/in (Oberst) des Polizeikorps
 Leitende/r Oberstaatsanwalt/-anwältin
 Staatsschreiber/in
 
-1. 1. 15 - 87
+1. 1. 16 - 91
 
 71
 
@@ -3940,7 +3952,7 @@ Beträge der Lohnklassen
 
 Vollzugsverordnung zum Personalgesetz
 
-1. 1. 15 - 87
+1. 1. 16 - 91
 
 177.111
 
