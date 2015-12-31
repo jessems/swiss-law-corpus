@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "941.11"
 title: "Verordnung über das Mass- und Gewichtswesen"
 lang: "fr"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/99493/fr"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/99499/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19463"
 format: "pdf"
 ---
@@ -15,21 +15,21 @@ format: "pdf"
 
 Ordonnance
 sur les poids et mesures (OPM)
-du 16.08.2000 (état au 01.01.2014)
+du 16.08.2000 (état au 01.01.2016)
 
 Le Conseil-exécutif du canton de Berne,
-vu les articles 13 et 14 de la loi fédérale du 9 juin 1977 sur la métrologie 1) et
-l’ordonnance fédérale du 15 février 2006 sur les tâches et les compétences des
-cantons en matière de métrologie2),
-sur proposition de la Direction de l'économie publique, *
+vu les articles 12, 16, alinéa 1, 17 et 24, alinéa 1 de la loi fédérale du 17 juin
+2011 sur la métrologie (LMétr) 1) ainsi que l'article 2, alinéas 1 et 2 de
+l’ordonnance fédérale du 7 décembre 2012 sur les compétences en matière de
+métrologie (OCMétr)2), *
 arrête:
 
 1 Organisation
 Art. 1
 Surveillance des poids et mesures du canton
 1
-Les poids et mesures du canton sont placés sous la surveillance de l'Office de
-l'économie bernoise (beco). *
+Les poids et mesures du canton sont placés sous la surveillance de l'Office
+de l'économie bernoise (beco). *
 Art. 2 *
 Exécution
 1
@@ -39,8 +39,8 @@ vérificatrices ainsi qu’à leur personnel assistant.
 
 Le beco conclut un contrat de prestations avec les vérificateurs et les
 vérificatrices et règle l’indemnisation de leurs travaux, pour autant que ceux-ci
-ne soient pas couverts par les émoluments et les indemnités au sens de l’article
-7 de la présente ordonnance.
+ne soient pas couverts par les émoluments et prévus dans la législation
+fédérale sur la métrologie. *
 Art. 3 *
 Offices de vérification
 1
@@ -48,6 +48,7 @@ Il existe cinq offices de vérification dans le canton de Berne, auxquels sont
 rattachés les arrondissements de vérification suivants:
 a
 b
+
 1)
 
 Office de vérification BE+1: arrondissements administratifs du HautSimmental et de Gessenay, de Frutigen et du Bas-Simmental, et
@@ -55,25 +56,23 @@ d’Interlaken-Oberhasli,
 Office de vérification BE+2: arrondissement administratif de Thoune et
 communes selon l’annexe 1,
 
-RS 941.20
-RS 941.292
+SR 941.20
+SR 941.206
 * Tableaux des modifications à la fin du document
 00-65
 2)
 
-2
-
 941.11
-
 c
 d
+e
+
+2
 
 Office de vérification BE+3: communes selon l’annexe 2,
 Office de vérification BE+4: arrondissement administratif de la HauteArgovie et communes selon l’annexe 3,
 Office de vérification BE+5: arrondissements administratifs du Jura
 bernois, de Biel-Bienne et du Seeland.
-
-e
 
 Art. 4
 Organisation des offices de vérification
@@ -86,53 +85,27 @@ Celui-ci détermine en particulier la rémunération du personnel assistant, ver
 par le vérificateur ou la vérificatrice, ainsi que les obligations professionnelles
 spéciales lui incombant. L'engagement doit être approuvé par le beco. *
 Art. 5
-Nomination des vérificateurs et vérificatrices, suppléance
+Suppléance *
 1
-Les vérificateurs et les vérificatrices sont des membres des autorités au sens
-de la législation sur le personnel. *
-2
-
-Les vérificateurs et les vérificatrices sont nommés par le beco pour une
-période de fonction de quatre ans. *
-3
-
 Le beco règle la suppléance des vérificateurs et des vérificatrices. *
-
-2 Inspection générale, émoluments et indemnités
-Art. 6
-Inspection générale
-1
-Les vérificateurs et les vérificatrices procèdent à l'inspection générale,
-conformément à la loi fédérale sur la métrologie, à intervalles réguliers, mais au
-moins tous les quatre ans.
-Art. 7
-Emoluments et indemnités
-1
-Les vérificateurs et vérificatrices perçoivent auprès des assujettis les
-émoluments et indemnités fixés dans l’ordonnance du 23 novembre 2005 sur
-les émoluments de vérification et de contrôle en métrologie (ordonnance sur les
-émoluments de vérification)1) pour toute opération de vérification et de
-poinçonnage des instruments de mesure. *
-
-1)
-
-RS 941.298.1
-
-3
-
-941.11
-
 2
 
-Le canton indemnise les vérificateurs et les vérificatrices pour le travail de
-contrôle des contenus et quantités selon l'ordonnance du 8 juin 1998 sur le
-mesurage et la déclaration de quantité des marchandises mesurables dans les
-transactions commerciales (ordonnance sur les déclarations) 2). L'indemnisation
-est régie par le tarif horaire fixé dans l'ordonnance sur les émoluments de
-vérification, moins dix pour cent.
+…*
+
 3
 
 …*
+
+2 Contrôle a posteriori *
+Art. 6
+Contrôle a posteriori *
+1
+Les vérificateurs et les vérificatrices procèdent à un contrôle a posteriori,
+conformément à la loi fédérale sur la métrologie, à intervalles réguliers, mais
+au moins tous les quatre ans. *
+Art. 7 *
+
+…
 
 3 Poursuite pénale
 Art. 8
@@ -146,12 +119,16 @@ Les vérificateurs et vérificatrices ainsi que leur personnel assistant sont te
 de signaler toute infraction au beco. Ce dernier dépose une plainte pénale
 contre les personnes fautives auprès du ministère public compétent. *
 
+3
+
+941.11
+
 4 Voies de droit
 Art. 9
 1
 Les décisions prononcées par les vérificateurs et les vérificatrices ainsi que
-par le beco peuvent faire l'objet, dans les 30 jours à compter de leur notification,
-d'un recours adressé à la Direction de l'économie publique. *
+par le beco peuvent faire l'objet, dans les 30 jours à compter de leur
+notification, d'un recours adressé à la Direction de l'économie publique. *
 2
 
 La procédure de recours est régie par la loi sur la procédure et la juridiction
@@ -168,14 +145,6 @@ Entrée en vigueur
 1
 La présente ordonnance entre en vigueur le 1er janvier 2001.
 
-2)
-
-RS 941.281
-
-4
-
-941.11
-
 A1 Annexe 1: Office de vérification BE+2 (à l'art. 3, lit. b) *
 Art. A1-1 * Office de vérification BE+2
 1
@@ -184,11 +153,15 @@ Freimettigen, Gelterfingen, Gerzensee, Grosshöchstetten, Guggisberg,
 Häutligen, Herbligen, Jaberg, Kaufdorf, Kehrsatz, Kiesen, Kirchdorf (BE),
 Kirchenthurnen, Konolfingen, Landiswil, Langnau im Emmental, Lauperswil,
 Linden, Lohnstorf, Mirchel, Mühledorf (BE), Mühlethurnen, Münsingen,
-Niederhünigen, Niedermuhlern, Noflen, Oberdiessbach, Oberhünigen, Oberthal,
-Oppligen, Riggisberg, Röthenbach im Emmental, Rubigen, Rüderswil,
-Rüeggisberg, Rümligen, Rüschegg, Schangnau, Schlosswil, Schwarzenburg,
-Signau, Tägertschi, Toffen, Trub, Trubschachen, Wald (BE), Walkringen,
-Wichtrach, Worb, Zäziwil. *
+Niederhünigen, Niedermuhlern, Noflen, Oberdiessbach, Oberhünigen,
+Oberthal, Oppligen, Riggisberg, Röthenbach im Emmental, Rubigen,
+Rüderswil, Rüeggisberg, Rümligen, Rüschegg, Schangnau, Schlosswil,
+Schwarzenburg, Signau, Tägertschi, Toffen, Trub, Trubschachen, Wald (BE),
+Walkringen, Wichtrach, Worb, Zäziwil. *
+
+941.11
+
+4
 
 A2 Annexe 2: Office de vérification BE+3 (à l'art. 3, lit. c) *
 Art. A2-1 * Office de vérification BE+3
@@ -206,9 +179,9 @@ Art. A3-1 * Office de vérification BE+4
 Aefligen, Alchenstorf, Bäriswil, Bätterkinden, Burgdorf, Deisswil b. M´buchsee,
 Diemerswil, Ersigen, Fraubrunnen, Heimiswil, Hellsau, Hindelbank,
 Höchstetten, Iffwil, Jegenstorf, Kernenried, Kirchberg (BE), Koppigen, Lyssach,
-Mattstetten, Moosseedorf, Mötschwil, Münchenbuchsee, Niederösch,
-Oberösch, Rüdtligen-Alchenflüh, Rumendingen, Rüti b. Lyssach, UrtenenSchönbühl, Utzenstorf, Wiggiswil, Wiler b. Utzenstorf, Willadingen, Wynigen,
-Zielebach, Zuzwil (BE). *
+Mattstetten, Moosseedorf, Mötschwil, Münchenbuchsee, Rüdtligen-Alchenflüh,
+Rumendingen, Rüti b. Lyssach, Urtenen-Schönbühl, Utzenstorf, Wiggiswil,
+Wiler b. Utzenstorf, Willadingen, Wynigen, Zielebach, Zuzwil (BE). *
 
 Berne, le 16 août 2000
 
@@ -216,14 +189,10 @@ Au nom du Conseil-exécutif,
 la présidente: Andres
 le chancelier: Nuspliger
 
-5
-
-941.11
-
 Approuvée par le Département fédéral de justice et police le 11 septembre
 2000.
 
-6
+5
 
 941.11
 
@@ -255,6 +224,17 @@ Décision
 06.11.2013
 06.11.2013
 13.11.2013
+21.10.2015
+21.10.2015
+21.10.2015
+21.10.2015
+21.10.2015
+21.10.2015
+21.10.2015
+21.10.2015
+21.10.2015
+21.10.2015
+28.10.2015
 
 Entrée en
 vigueur
@@ -284,6 +264,17 @@ vigueur
 01.01.2014
 01.01.2014
 01.01.2014
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 
 Elément
 
@@ -317,6 +308,17 @@ Art. A1-1 al. 1
 Art. A1-1 al. 1
 Art. A3-1 al. 1
 Art. A3-1 al. 1
+Préambule
+Art. 2 al. 2
+Art. 5
+Art. 5 al. 1
+Art. 5 al. 2
+Art. 5 al. 3
+Titre 2
+Art. 6
+Art. 6 al. 1
+Art. 7
+Art. A3-1 al. 1
 
 première version
 modifié
@@ -343,6 +345,17 @@ modifié
 modifié
 modifié
 modifié
+modifié
+modifié
+modifié
+titre modifié
+modifié
+abrogé
+abrogé
+modifié
+titre modifié
+modifié
+abrogé
 modifié
 
 00-65
@@ -371,10 +384,21 @@ modifié
 13-98
 13-98
 13-101
-
-7
+15-84
+15-84
+15-84
+15-84
+15-84
+15-84
+15-84
+15-84
+15-84
+15-84
+15-89
 
 941.11
+
+6
 
 Tableau des modifications par disposition
 Elément
@@ -383,13 +407,23 @@ Décision
 
 Texte législatif
 Préambule
+Préambule
 Art. 1 al. 1
 Art. 2
+Art. 2 al. 2
 Art. 3
 Art. 4 al. 2
+Art. 5
+Art. 5 al. 1
 Art. 5 al. 1
 Art. 5 al. 2
+Art. 5 al. 2
 Art. 5 al. 3
+Art. 5 al. 3
+Titre 2
+Art. 6
+Art. 6 al. 1
+Art. 7
 Art. 7 al. 1
 Art. 7 al. 3
 Art. 8 al. 2
@@ -407,16 +441,27 @@ Titre A3
 Art. A3-1
 Art. A3-1 al. 1
 Art. A3-1 al. 1
+Art. A3-1 al. 1
 
 16.08.2000
 16.09.2009
+21.10.2015
 26.02.2003
 16.09.2009
+21.10.2015
 16.09.2009
 26.02.2003
+21.10.2015
 16.09.2009
+21.10.2015
 26.02.2003
+21.10.2015
 26.02.2003
+21.10.2015
+21.10.2015
+21.10.2015
+21.10.2015
+21.10.2015
 16.09.2009
 16.09.2009
 26.02.2003
@@ -434,18 +479,29 @@ Art. A3-1 al. 1
 16.09.2009
 06.11.2013
 13.11.2013
+28.10.2015
 
 Entrée en
 vigueur
 01.01.2001
 01.01.2010
+01.01.2016
 01.05.2003
 01.01.2010
+01.01.2016
 01.01.2010
 01.05.2003
+01.01.2016
 01.01.2010
+01.01.2016
 01.05.2003
+01.01.2016
 01.05.2003
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 01.01.2010
 01.01.2010
 01.05.2003
@@ -463,6 +519,7 @@ vigueur
 01.01.2010
 01.01.2014
 01.01.2014
+01.01.2016
 
 Modification
 
@@ -476,7 +533,17 @@ modifié
 modifié
 modifié
 modifié
+titre modifié
 modifié
+modifié
+modifié
+abrogé
+modifié
+abrogé
+modifié
+titre modifié
+modifié
+abrogé
 modifié
 abrogé
 modifié
@@ -494,16 +561,27 @@ introduit
 introduit
 modifié
 modifié
+modifié
 
 00-65
 09-106
+15-84
 03-31
 09-106
+15-84
 09-106
 03-31
+15-84
 09-106
+15-84
 03-31
+15-84
 03-31
+15-84
+15-84
+15-84
+15-84
+15-84
 09-106
 09-106
 03-31
@@ -521,3 +599,4 @@ modifié
 09-106
 13-98
 13-101
+15-89

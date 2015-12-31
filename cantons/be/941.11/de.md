@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "941.11"
 title: "Verordnung über das Mass- und Gewichtswesen"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/99493/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/99499/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19463"
 format: "pdf"
 ---
@@ -15,12 +15,13 @@ format: "pdf"
 
 Verordnung
 über das Mass- und Gewichtswesen (MGV)
-vom 16.08.2000 (Stand 01.01.2014)
+vom 16.08.2000 (Stand 01.01.2016)
 
 Der Regierungsrat des Kantons Bern,
-gestützt auf Artikel 13 und 14 des Bundesgesetzes vom 9. Juni 1977 über das
-Messwesen1) und auf die eidgenössische Verordnung vom 15. Februar 2006
-über die Aufgaben und Befugnisse der Kantone im Messwesen 2),
+gestützt auf Artikel 12, Artikel 16 Absatz 1, Artikel 17 und Artikel 24 Absatz 1
+des Bundesgesetzes vom 17. Juni 2011 über das Messwesen (Messgesetz,
+MessG)1) sowie Artikel 2 Absätze 1 und 2 der Verordnung vom 7. Dezember
+2012 über die Zuständigkeiten im Messwesen (ZMessV)2),
 auf Antrag der Volkswirtschaftsdirektion, *
 beschliesst:
 
@@ -38,37 +39,37 @@ deren Assistenzpersonal zuständig.
 2
 
 Das beco schliesst mit den Eichmeisterinnen und Eichmeistern einen Leistungsvertrag ab und regelt die Abgeltung für die Arbeitsaufwendungen, soweit
-diese nicht durch die Gebühren und Entschädigungen gemäss Artikel 7 dieser
-Verordnung abgedeckt sind.
+diese nicht durch die Gebühren gemäss der Bundesgesetzgebung über das
+Messwesen abgedeckt sind. *
 Art. 3 *
 Eichämter
 1
 Im Kanton Bern bestehen fünf Eichämter, denen folgende Eichkreise zugeordnet sind:
 a
 b
-c
 1)
 
 Eichamt BE+1: Verwaltungskreise Obersimmental-Saanen, Frutigen-Niedersimmental und Interlaken Oberhasli,
-Eichamt BE+2: Verwaltungskreis Thun und Gemeinden gemäss Anhang 1,
-Eichamt BE+3: Gemeinden gemäss Anhang 2,
+Eichamt BE+2: Verwaltungskreis Thun und Gemeinden gemäss Anhang
+1,
 
 SR 941.20
-SR 941.292
+SR 941.206
 * Änderungstabellen am Schluss des Erlasses
 00-65
 2)
 
+941.11
+c
+d
+e
+
 2
 
-941.11
-
-d
-
-Eichamt BE+4: Verwaltungskreis Oberaargau und Gemeinden gemäss Anhang 3,
+Eichamt BE+3: Gemeinden gemäss Anhang 2,
+Eichamt BE+4: Verwaltungskreis Oberaargau und Gemeinden gemäss
+Anhang 3,
 Eichamt BE+5: Verwaltungskreise Berner Jura, Biel/Bienne und Seeland.
-
-e
 
 Art. 4
 Organisation der Eichämter
@@ -79,49 +80,26 @@ Die Eichmeisterin oder der Eichmeister steht dem Eichamt vor.
 Die Eichmeisterin oder der Eichmeister kann Assistenzpersonal mittels privatrechtlichem Vertrag anstellen. Dieser bestimmt insbesondere die Entschädigung des Assistenzpersonals durch die Eichmeisterin oder den Eichmeister sowie die besonderen dem Assistenzpersonal obliegenden Berufspflichten. Die
 Anstellung bedarf der Genehmigung durch das beco . *
 Art. 5
-Wahl der Eichmeisterinnen und Eichmeister, Stellvertretung
+Stellvertretung *
 1
-Die Eichmeisterinnen und Eichmeister sind Behördemitglieder im Sinne der
-Personalgesetzgebung. *
-2
-
-Die Eichmeisterinnen und Eichmeister werden für eine Amtsdauer von vier
-Jahren vom beco gewählt. *
-3
-
 Das beco regelt die Stellvertretung der Eichmeisterinnen und Eichmeister. *
-
-2 Nachschau, Gebühren und Entschädigungen
-Art. 6
-Nachschau
-1
-Die Eichmeisterinnen und Eichmeister haben die Nachschau gemäss dem
-Bundesgesetz über das Messwesen regelmässig, mindestens aber alle vier
-Jahre vorzunehmen.
-Art. 7
-Gebühren und Entschädigungen
-1
-Für die amtliche Eichung und Stempelung der Messmittel bezieht die Eichmeisterin oder der Eichmeister von den Gebührenpflichtigen die in der eidgenössischen Verordnung vom 23. November 2005 über die Eich- und Kontrollgebühren im Messwesen (Eichgebührenverordnung 1)) festgesetzten Gebühren
-und Entschädigungen. *
-
-1)
-
-SR 941.298.1
-
-3
-
-941.11
-
 2
 
-Der Aufwand für die Kontrolle der Füllmengen nach der eidgenössischen Verordnung vom 8. Juni 1998 über das Abmessen und die Mengendeklaration von
-Waren in Handel und Verkehr (Deklarationsverordnung) 1) wird der Eichmeisterin
-oder dem Eichmeister durch den Kanton abgegolten. Die Entschädigung richtet
-sich nach dem in der eidgenössischen Eichgebühren-Verordnung festgelegten
-Stundenansatz abzüglich zehn Prozent.
+…*
+
 3
 
 …*
+
+2 Nachträgliche Kontrolle *
+Art. 6
+Nachträgliche Kontrolle *
+1
+Die Eichmeisterinnen und Eichmeister haben die nachträgliche Kontrolle gemäss dem Bundesgesetz über das Messwesen regelmässig, mindestens aber
+alle vier Jahre vorzunehmen. *
+Art. 7 *
+
+…
 
 3 Strafverfolgung
 Art. 8
@@ -134,6 +112,10 @@ Die Eichmeisterinnen und Eichmeister sowie deren Assistenzpersonal haben
 Widerhandlungen dem beco zu melden. Dieses reicht gegen Fehlbare bei der
 zuständigen Staatsanwaltschaft Strafanzeige ein. *
 
+3
+
+941.11
+
 4 Rechtspflege
 Art. 9
 1
@@ -142,34 +124,33 @@ kann innert 30 Tagen seit der Eröffnung bei der Volkswirtschaftsdirektion Besch
 2
 
 Das Beschwerdeverfahren richtet sich nach den Vorschriften des Gesetzes
-über die Verwaltungsrechtspflege2).
+über die Verwaltungsrechtspflege1).
 
 5 Schlussbestimmungen
 Art. 10
 Aufhebung eines Erlasses
 1
-Die Verordnung vom 23. Dezember 1981 über das Mass- und Gewichtswesen
-(BSG 941.11) wird aufgehoben.
+Die Verordnung vom 23. Dezember 1981 über das Mass- und Gewichtswesen (BSG 941.11) wird aufgehoben.
 Art. 11
 Inkrafttreten
 1
 Diese Verordnung tritt am 1. Januar 2001 in Kraft.
 
-1)
-2)
-
-SR 941.281
-BSG 155.21
-
-4
-
-941.11
-
 A1 Anhang 1: Eichamt BE+2 (zu Art. 3 Bst. b) *
 Art. A1-1 * Eichamt BE+2
 1
-Allmendingen, Arni (BE), Belp, Biglen, Bowil, Brenzikofen, Eggiwil, Freimettigen, Gelterfingen, Gerzensee, Grosshöchstetten, Guggisberg, Häutligen, Herbligen, Jaberg, Kaufdorf, Kehrsatz, Kiesen, Kirchdorf (BE), Kirchenthurnen, Konolfingen, Landiswil, Langnau im Emmental, Lauperswil, Linden, Lohnstorf, Mirchel, Mühledorf (BE), Mühlethurnen, Münsingen, Niederhünigen, Niedermuhlern, Noflen, Oberdiessbach, Oberhünigen, Oberthal, Oppligen, Riggisberg, Röthenbach im Emmental, Rubigen, Rüderswil, Rüeggisberg, Rümligen, Rüschegg, Schangnau, Schlosswil, Schwarzenburg, Signau, Tägertschi, Toffen,
+Allmendingen, Arni (BE), Belp, Biglen, Bowil, Brenzikofen, Eggiwil, Freimettigen, Gelterfingen, Gerzensee, Grosshöchstetten, Guggisberg, Häutligen, Herbligen, Jaberg, Kaufdorf, Kehrsatz, Kiesen, Kirchdorf (BE), Kirchenthurnen, Konolfingen, Landiswil, Langnau im Emmental, Lauperswil, Linden, Lohnstorf,
+Mirchel, Mühledorf (BE), Mühlethurnen, Münsingen, Niederhünigen, Niedermuhlern, Noflen, Oberdiessbach, Oberhünigen, Oberthal, Oppligen, Riggisberg,
+Röthenbach im Emmental, Rubigen, Rüderswil, Rüeggisberg, Rümligen, Rüschegg, Schangnau, Schlosswil, Schwarzenburg, Signau, Tägertschi, Toffen,
 Trub, Trubschachen, Wald (BE), Walkringen, Wichtrach, Worb, Zäziwil. *
+
+1)
+
+BSG 155.21
+
+941.11
+
+4
 
 A2 Anhang 2: Eichamt BE+3 (zu Art. 3 Bst. c) *
 Art. A2-1 * Eichamt BE+3
@@ -182,8 +163,7 @@ A3 Anhang 3: Eichamt BE+4 (zu Art. 3 Bst. d) *
 Art. A3-1 * Eichamt BE+4
 1
 Aefligen, Alchenstorf, Bäriswil, Bätterkinden, Burgdorf, Deisswil b. M´buchsee,
-Diemerswil, Ersigen, Fraubrunnen, Heimiswil, Hellsau, Hindelbank, Höchstetten, Iffwil, Jegenstorf, Kernenried, Kirchberg (BE), Koppigen, Lyssach, Mattstetten, Moosseedorf, Mötschwil, Münchenbuchsee, Niederösch, Oberösch, Rüdtligen-Alchenflüh, Rumendingen, Rüti b. Lyssach, Urtenen-Schönbühl, Utzenstorf,
-Wiggiswil, Wiler b. Utzenstorf, Willadingen, Wynigen, Zielebach, Zuzwil (BE). *
+Diemerswil, Ersigen, Fraubrunnen, Heimiswil, Hellsau, Hindelbank, Höchstetten, Iffwil, Jegenstorf, Kernenried, Kirchberg (BE), Koppigen, Lyssach, Mattstetten, Moosseedorf, Mötschwil, Münchenbuchsee, Rüdtligen-Alchenflüh, Rumendingen, Rüti b. Lyssach, Urtenen-Schönbühl, Utzenstorf, Wiggiswil, Wiler b. Utzenstorf, Willadingen, Wynigen, Zielebach, Zuzwil (BE). *
 
 Bern, 16. August 2000
 
@@ -191,13 +171,9 @@ Im Namen des Regierungsrates
 Die Präsidentin: Andres
 Der Staatsschreiber: Nuspliger
 
-5
-
-941.11
-
 Vom Eidgenössischen Justiz- und Polizeidepartement genehmigt am 11. September 2000.
 
-6
+5
 
 941.11
 
@@ -229,6 +205,17 @@ Beschluss
 06.11.2013
 06.11.2013
 13.11.2013
+21.10.2015
+21.10.2015
+21.10.2015
+21.10.2015
+21.10.2015
+21.10.2015
+21.10.2015
+21.10.2015
+21.10.2015
+21.10.2015
+28.10.2015
 
 Inkrafttreten
 01.01.2001
@@ -257,6 +244,17 @@ Inkrafttreten
 01.01.2014
 01.01.2014
 01.01.2014
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 
 Element
 Erlass
@@ -284,6 +282,17 @@ Art. A1-1 Abs. 1
 Art. A1-1 Abs. 1
 Art. A1-1 Abs. 1
 Art. A3-1 Abs. 1
+Art. A3-1 Abs. 1
+Ingress
+Art. 2 Abs. 2
+Art. 5
+Art. 5 Abs. 1
+Art. 5 Abs. 2
+Art. 5 Abs. 3
+Titel 2
+Art. 6
+Art. 6 Abs. 1
+Art. 7
 Art. A3-1 Abs. 1
 
 Änderung
@@ -313,6 +322,17 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+Titel geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+Titel geändert
+geändert
+aufgehoben
+geändert
 
 BAG-Fundstelle
 00-65
@@ -341,22 +361,43 @@ BAG-Fundstelle
 13-98
 13-98
 13-101
-
-7
+15-84
+15-84
+15-84
+15-84
+15-84
+15-84
+15-84
+15-84
+15-84
+15-84
+15-89
 
 941.11
+
+6
 
 Änderungstabelle - nach Artikel
 Element
 Erlass
 Ingress
+Ingress
 Art. 1 Abs. 1
 Art. 2
+Art. 2 Abs. 2
 Art. 3
 Art. 4 Abs. 2
+Art. 5
+Art. 5 Abs. 1
 Art. 5 Abs. 1
 Art. 5 Abs. 2
+Art. 5 Abs. 2
 Art. 5 Abs. 3
+Art. 5 Abs. 3
+Titel 2
+Art. 6
+Art. 6 Abs. 1
+Art. 7
 Art. 7 Abs. 1
 Art. 7 Abs. 3
 Art. 8 Abs. 2
@@ -374,17 +415,28 @@ Titel A3
 Art. A3-1
 Art. A3-1 Abs. 1
 Art. A3-1 Abs. 1
+Art. A3-1 Abs. 1
 
 Beschluss
 16.08.2000
 16.09.2009
+21.10.2015
 26.02.2003
 16.09.2009
+21.10.2015
 16.09.2009
 26.02.2003
+21.10.2015
 16.09.2009
+21.10.2015
 26.02.2003
+21.10.2015
 26.02.2003
+21.10.2015
+21.10.2015
+21.10.2015
+21.10.2015
+21.10.2015
 16.09.2009
 16.09.2009
 26.02.2003
@@ -402,17 +454,28 @@ Beschluss
 16.09.2009
 06.11.2013
 13.11.2013
+28.10.2015
 
 Inkrafttreten
 01.01.2001
 01.01.2010
+01.01.2016
 01.05.2003
 01.01.2010
+01.01.2016
 01.01.2010
 01.05.2003
+01.01.2016
 01.01.2010
+01.01.2016
 01.05.2003
+01.01.2016
 01.05.2003
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 01.01.2010
 01.01.2010
 01.05.2003
@@ -430,6 +493,7 @@ Inkrafttreten
 01.01.2010
 01.01.2014
 01.01.2014
+01.01.2016
 
 Änderung
 Erstfassung
@@ -440,7 +504,17 @@ geändert
 geändert
 geändert
 geändert
+Titel geändert
 geändert
+geändert
+geändert
+aufgehoben
+geändert
+aufgehoben
+geändert
+Titel geändert
+geändert
+aufgehoben
 geändert
 aufgehoben
 geändert
@@ -458,17 +532,28 @@ eingefügt
 eingefügt
 geändert
 geändert
+geändert
 
 BAG-Fundstelle
 00-65
 09-106
+15-84
 03-31
 09-106
+15-84
 09-106
 03-31
+15-84
 09-106
+15-84
 03-31
+15-84
 03-31
+15-84
+15-84
+15-84
+15-84
+15-84
 09-106
 09-106
 03-31
@@ -486,3 +571,4 @@ BAG-Fundstelle
 09-106
 13-98
 13-101
+15-89
