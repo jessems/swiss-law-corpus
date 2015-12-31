@@ -3,179 +3,122 @@ jurisdiction: "NW"
 number: "731.1"
 title: "Einführungsverordnung zum Bundesgesetz über die Arbeit in Industrie, Gewerbe und Handel"
 lang: "de"
-version: "2002-04-01"
-source: "https://www.lexfind.ch/tolv/64352/de"
+version: "2016-01-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/731.1/versions/737/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12330"
-format: "pdf"
+format: "lexwork"
 ---
 
-731.1 Einführungsverordnung zum Bundesgesetz über die Arbeit in Industrie, Gewerbe und
-Handel (Kantonale Arbeitsverordnung)
-vom 26. März 2002 1
+731.1
+
+Einführungsverordnung<br>zum Bundesgesetz über die Arbeit in Industrie, Gewerbe und Handel \*
+
+(Kantonale Arbeitsverordnung, kArV)
+
+vom 26.03.2002 (Stand 01.01.2016)
+
 Der Regierungsrat von Nidwalden,
-gestützt auf Art. 64 der Kantonsverfassung, in Ausführung des Bundesgesetzes vom 13. März 1964 über die Arbeit in
-Industrie, Gewerbe und Handel (Arbeitsgesetz) 2 ,
+
+gestützt auf Art. 64 der Kantonsverfassung, in Ausführung des Bundesgesetzes vom 13. März 1964 über die Arbeit in Industrie, Gewerbe und Handel (Arbeitsgesetz)[^1],
+
 beschliesst:
-§ 1
 
-Direktion
+###### § 1 Direktion
 
-1 Die zuständige Direktion übt im Rahmen der Bundesgesetzgebung die Aufsicht über den Vollzug der
-Arbeitsgesetzgebung aus.
-2 Die Direktion:
+<sup>1</sup> Die zuständige Direktion übt im Rahmen der Bundesgesetzgebung die Aufsicht über den Vollzug der Arbeitsgesetzgebung aus.
 
-1.
+<sup>2</sup> Die Direktion:
 
-entscheidet über die Anwendbarkeit des Arbeitsgesetzes auf einzelne nichtindustrielle Betriebe oder auf einzelne
-Arbeitnehmerinnen oder Arbeitnehmer in industriellen oder nichtindustriellen Betrieben (Art. 41 Abs. 3
-Arbeitsgesetz);
+- 1. entscheidet über die Anwendbarkeit des Arbeitsgesetzes auf einzelne nichtindustrielle Betriebe oder auf einzelne Arbeitnehmerinnen oder Arbeitnehmer in industriellen oder nichtindustriellen Betrieben (Art. 41 Abs. 3 Arbeitsgesetz);
+- 2. verfügt die zwangsweise Schliessung von Betrieben (Art. 52 Abs. 2 Arbeitsgesetz).
 
-2.
+###### § 2 Arbeitsamt
 
-verfügt die zwangsweise Schliessung von Betrieben (Art. 52 Abs. 2 Arbeitsgesetz).
+<sup>1</sup> Das Arbeitsamt ist die zuständige kantonale Behörde im Sinne des Arbeitsgesetzes.
 
-§ 2
+<sup>2</sup> Es ist für alle Massnahmen und Entscheide zuständig, die nicht ausdrücklich einer andern Instanz zugewiesen sind, insbesondere für:
 
-Arbeitsamt
+- 1. Planbegutachtungen für nichtindustrielle Betriebe;
+- 2. Plangenehmigungen und Betriebsbewilligungen (Art. 7 und 8 Arbeitsgesetz);
+- 3. Mitwirkung bei der Bauabnahme auf Begehren der Baubewilligungsbehörde;
+- 4. Bewilligungen für das Aufstellung und die Inbetriebnahme von Dampfkesseln, Dampfgefässen, Druckbehältern sowie Acetylenanlagen gemäss den Verordnungen des Bundesrates[^2];
+- 5. Verfügungen und Anordnungen von Massnahmen im Sinne von Art. 51 Abs. 2 und Art. 52 Arbeitsgesetz, soweit es sich nicht um Betriebsschliessungen handelt;
+- 6. Arbeitszeitbewilligungen;
+- 7. Betriebsinspektionen;
+- 8. Beratungen.
 
-1 Das Arbeitsamt ist die zuständige kantonale Behörde im Sinne des Arbeitsgesetzes.
-2 Es ist für alle Massnahmen und Entscheide zuständig, die nicht ausdrücklich einer andern Instanz zugewiesen sind,
-insbesondere für:
+###### § 3 Beizug weiterer Ämter
 
-1.
+<sup>1</sup> Das Arbeitsamt kann zur Mitwirkung beim Vollzug das Amt für Feuerschutz, die Kantonspolizei sowie weitere Ämter heranziehen.
 
-Planbegutachtungen für nichtindustrielle Betriebe;
+###### § 4 Gemeinderat
 
-2.
+<sup>1</sup> Die Verfahren der Plangenehmigung und der Planbegutachtung werden durch den Gemeinderat koordiniert.
 
-Plangenehmigungen und Betriebsbewilligungen (Art. 7 und 8 Arbeitsgesetz);
+###### § 5 Plangenehmigung
 
-3.
+<sup>1</sup> Gesuche für Plangenehmigungen gemäss Art. 7 und 8 Arbeitsgesetz sind mit dem Baugesuch beim Gemeinderat einzureichen, welcher diese an das Arbeitsamt zur Bearbeitung und Entscheidung weiterleitet.
 
-Mitwirkung bei der Bauabnahme auf Begehren der Baubewilligungsbehörde;
+<sup>2</sup> Der Gemeinderat eröffnet die Plangenehmigung des Arbeitsamtes zusammen mit der Baubewilligung.
 
-4.
+###### § 6 Planbegutachtung
 
-Bewilligungen für das Aufstellung und die Inbetriebnahme von Dampfkesseln, Dampfgefässen, Druckbehältern
-sowie Acetylenanlagen gemäss den Verordnungen des Bundesrates 3 ;
+<sup>1</sup> Der Gemeinderat übermittelt dem Arbeitsamt die Baugesuche für Betriebe, die nicht unter Art. 7 und 8 Arbeitsgesetz fallen, zur Planbegutachtung.
 
-5.
+<sup>2</sup> Das Arbeitsamt begutachtet die Pläne für Bau- und Einrichtungsvorhaben im Hinblick auf den Schutz der Gesundheit der Arbeitnehmerinnen und Arbeitnehmer.
 
-Verfügungen und Anordnungen von Massnahmen im Sinne von Art. 51 Abs. 2 und Art. 52 Arbeitsgesetz, soweit es
-sich nicht um Betriebsschliessungen handelt;
+<sup>3</sup> Das Arbeitsamt kann den Gemeinderat verpflichten, Massnahmen zum Schutz der Gesundheit gestützt auf Art. 6 Arbeitsgesetz als Bedingungen oder Auflagen in die Baubewilligung aufzunehmen.
 
-6.
+###### § 7 Feiertage
 
-Arbeitszeitbewilligungen;
+<sup>1</sup> Die den Sonntagen gleichgestellten Feiertage im Sinne von Art. 20a Arbeitsgesetz werden im Ruhetagsgesetz[^3] festgelegt.
 
-7.
+###### § 8 Gebühren
 
-Betriebsinspektionen;
+<sup>1</sup> Die Gebühren richten sich nach der Gebührengesetzgebung[^4].
 
-8.
+<sup>2</sup> Die Beratungen des Arbeitsamtes sind unentgeltlich.
 
-Beratungen.
+###### § 9 \* Beschwerdeverfahren
 
-§ 3
+<sup>1</sup> Die Beschwerdefrist für Verwaltungsbeschwerden beträgt gemäss Art. 56 Arbeitsgesetz[^5] 30 Tage.
 
-Beizug weiterer Ämter
+<sup>2</sup> Im Übrigen richtet sich das Verfahren nach dem Verwaltungsrechtspflegegesetz[^6].
 
-Das Arbeitsamt kann zur Mitwirkung beim Vollzug das Amt für Feuerschutz, die Kantonspolizei sowie weitere Ämter
-heranziehen.
-§ 4
+###### § 10 Aufhebung bisherigen Rechts
 
-Gemeinderat
+<sup>1</sup> Folgende Erlasse werden aufgehoben:
 
-Die Verfahren der Plangenehmigung und der Planbegutachtung werden durch den Gemeinderat koordiniert.
-§ 5
+- 1. Einführungsverordnung vom 5. März 1966 zum Bundesgesetz über die Arbeit in Industrie, Gewerbe und Handel[^7];
+- 2. Verfügung des Regierungsrates vom 2. Juni 1941 über die Anwendung der Verordnung des Bundesrates vom 9. April 1925 betreffend Aufstellung und Betrieb von Dampfkesseln und Dampfgefässen und der Verordnung des Bundesrates vom 19. März 1938 betreffend Aufstellung und Betrieb von Druckbehältern[^8].
 
-Plangenehmigung
+###### § 11 Inkrafttreten
 
-1 Gesuche für Plangenehmigungen gemäss Art. 7 und 8 Arbeitsgesetz sind mit dem Baugesuch beim Gemeinderat
-einzureichen, welcher diese an das Arbeitsamt zur Bearbeitung und Entscheidung weiterleitet.
-2 Der Gemeinderat eröffnet die Plangenehmigung des Arbeitsamtes zusammen mit der Baubewilligung.
-
-§ 6
-
-Planbegutachtung
-
-1 Der Gemeinderat übermittelt dem Arbeitsamt die Baugesuche für Betriebe, die nicht unter Art. 7 und 8 Arbeitsgesetz
-fallen, zur Planbegutachtung.
-
-2 Das Arbeitsamt begutachtet die Pläne für Bau- und Einrichtungsvorhaben im Hinblick auf den Schutz der Gesundheit
-der Arbeitnehmerinnen und Arbeitnehmer.
-3 Das Arbeitsamt kann den Gemeinderat verpflichten, Massnahmen zum Schutz der Gesundheit gestützt auf Art. 6
-Arbeitsgesetz als Bedingungen oder Auflagen in die Baubewilligung aufzunehmen.
-
-§ 7
-
-Feiertage
-
-Die den Sonntagen gleichgestellten Feiertage im Sinne von Art. 20a Arbeitsgesetz werden im Ruhetagsgesetz 4
-festgelegt.
-§ 8
-
-Gebühren
-
-1 Die Gebühren richten sich nach der Gebührengesetzgebung 5 .
-2 Die Beratungen des Arbeitsamtes sind unentgeltlich.
-
-§ 9
-
-Beschwerde
-
-1 Verfügungen des Arbeitsamtes können binnen 30 Tagen nach erfolgter Zustellung mit Beschwerde bei der
-zuständigen Direktion angefochten werden.
-2 Verfügungen der zuständigen Direktion können binnen 30 Tagen nach erfolgter Zustellung mit Beschwerde beim
-Regierungsrat angefochten werden.
-3 Beschwerdeentscheide des Regierungsrates sowie der zuständigen Direktion können binnen 20 Tagen nach
-erfolgter Zustellung mit Beschwerde beim Verwaltungsgericht angefochten werden.
-
-§ 10
-
-Aufhebung bisherigen Rechts
-
-Folgende Erlasse werden aufgehoben:
-1.
-
-Einführungsverordnung vom 5. März 1966 zum Bundesgesetz über die Arbeit in Industrie, Gewerbe und Handel 6 ;
-
-2.
-
-Verfügung des Regierungsrates vom 2. Juni 1941 über die Anwendung der Verordnung des Bundesrates vom 9.
-April 1925 betreffend Aufstellung und Betrieb von Dampfkesseln und Dampfgefässen und der Verordnung des
-Bundesrates vom 19. März 1938 betreffend Aufstellung und Betrieb von Druckbehältern 7 .
-
-§ 11
-
-Inkrafttreten
-
-Diese Verordnung tritt am 1. April 2002 in Kraft.
-Endnoten
-1
+<sup>1</sup> Diese Verordnung tritt am 1. April 2002 in Kraft.
 
 A 2002, 441
 
-2
+# Änderungstabelle - Nach Beschluss
 
-SR 822.11
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 26.03.2002 | 01.04.2002 | Erlass | Erstfassung | A 2002, 441 |
+| 03.11.2015 | 01.01.2016 | Erlasstitel | geändert | A 2015, 1771 |
+| 03.11.2015 | 01.01.2016 | § 9 | totalrevidiert | A 2015, 1771 |
 
-3
+# Änderungstabelle - Nach Artikel
 
-SR 832.312.11; 832.312.12; 832.312.13
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 26.03.2002 | 01.04.2002 | Erstfassung | A 2002, 441 |
+| Erlasstitel | 03.11.2015 | 01.01.2016 | geändert | A 2015, 1771 |
+| § 9 | 03.11.2015 | 01.01.2016 | totalrevidiert | A 2015, 1771 |
 
-4
-
-NG 921.1
-
-5
-
-NG 265.5
-
-6
-
-A 1966, 255
-
-7
-
-A 1941, 577
+[^1]: SR 822.11
+[^2]: SR 832.312.11; 832.312.12; 832.312.13
+[^3]: NG 921.1
+[^4]: NG 265.5
+[^5]: SR 822.11
+[^6]: NG 265.1
+[^7]: A 1966, 255
+[^8]: A 1941, 577
