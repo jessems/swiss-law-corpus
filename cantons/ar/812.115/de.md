@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "812.115"
 title: "Vorläufige Verordnung über die Pflegefinanzierung"
 lang: "de"
-version: "2011-01-01"
-source: "https://ar.clex.ch/api/de/texts_of_law/812.115/versions/436/show_as_json"
+version: "2016-01-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/812.115/versions/1047/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2659"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Vorläufige Verordnung<br>über die Pflegefinanzierung
 
-vom 22.06.2010 (Stand 01.01.2011)
+vom 22.06.2010 (Stand 01.01.2016)
 
 Der Regierungsrat von Appenzell Ausserrhoden,
 
@@ -97,7 +97,7 @@ verordnet:
 - b) der Krankenversicherung;
 - c) der zuständigen Gemeinde.
 
-<sup>2</sup> Das Amt für Soziale Einrichtungen im Departement Gesundheit führt das Controlling durch.
+<sup>2</sup> Das Amt für Soziale Einrichtungen im Departement Gesundheit und Soziales führt das Controlling durch. \*
 
 ###### Art. 11 Qualität und Wirtschaftlichkeit
 
@@ -168,12 +168,14 @@ Lf. Nr. / Abl. 1162
 | Beschluss | Inkrafttreten | Element | Änderung | Lf. Nr. / Abl. |
 |---|---|---|---|---|
 | 22.06.2010 | 01.01.2011 | Erlass | Erstfassung | 1162 |
+| 11.05.2015 | 01.01.2016 | Art. 10 Abs. 2 | geändert | 1287 / 2015, S. 588 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Lf. Nr. / Abl. |
 |---|---|---|---|---|
 | Erlass | 22.06.2010 | 01.01.2011 | Erstfassung | 1162 |
+| Art. 10 Abs. 2 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
 
 [^1]: KVG (SR 832.10)
 [^2]: bGS 111.1
