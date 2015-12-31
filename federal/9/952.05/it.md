@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/648"
 title: "Ordinanza dell'Autorità federale di vigilanza sui mercati finanziari del 30 agosto 2012 sull'insolvenza di banche e società di intermediazione mobiliare (Ordinanza FINMA sull'insolvenza bancaria, OIB-FINMA)"
 short: "OIB-FINMA"
 lang: "it"
-version: "2015-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/648/20150101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-648-20150101-it-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/648/20160101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-648-20160101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ di valori mobiliari
 952.05
 
 (Ordinanza FINMA sull’insolvenza bancaria, OIB-FINMA)
-del 30 agosto 2012 (Stato 1° gennaio 2015)
+del 30 agosto 2012 (Stato 1° gennaio 2016)
 
 L’Autorità federale di vigilanza sui mercati finanziari (FINMA),
 visti gli articoli 28 capoverso 2 e 34 capoverso 3 della legge dell’8 novembre 19341
@@ -71,7 +71,6 @@ RS 211.423.4
 1
 
 952.05
-
 Art. 3
 
 Banche e casse di risparmio
@@ -266,22 +265,21 @@ interessi non si oppongano al conferimento del mandato.
 3 La FINMA definisce i dettagli del mandato, segnatamente le spese, il rendiconto e
 
 il controllo del liquidatore del fallimento.
-
-4
-
-O FINMA sull’insolvenza bancaria
-
 Art. 13
-
-952.05
 
 Compiti e competenze del liquidatore del fallimento
 
 Il liquidatore del fallimento conduce la procedura. In particolare:
 a.
 
+4
+
 crea i presupposti tecnici e amministrativi per la conduzione della procedura
 di fallimento;
+
+O FINMA sull’insolvenza bancaria
+
+952.05
 
 b.
 
@@ -336,12 +334,6 @@ deve essere nominato in seno alla delegazione dei creditori.
 
 nonché le indennità dei singoli membri.
 
-5
-
-952.05
-
-Banche e casse di risparmio
-
 Sezione 2: Attivi del fallimento
 Art. 16
 
@@ -351,6 +343,13 @@ Formazione dell’inventario
 
 liquidatore del fallimento allestisce un inventario dei beni appartenenti alla
 massa del fallimento.
+
+5
+
+952.05
+
+Banche e casse di risparmio
+
 2 La formazione dell’inventario è retta dagli articoli 221–229 della legge federale
 
 dell’11 aprile 18897 sulla esecuzione e sul fallimento (LEF), salvo disposizione
@@ -393,6 +392,12 @@ diritto di realizzazione, al liquidatore del fallimento, che deve menzionarli ne
 
 utili realizzati da tali beni patrimoniali. Un’eventuale eccedenza confluisce nella
 massa del fallimento.
+Art. 19
+
+Eccezioni all’obbligo di notifica
+
+La FINMA può decidere che i crediti della banca iscritti nei libri non siano notificati
+dai loro debitori.
 
 7
 
@@ -402,15 +407,9 @@ RS 281.1
 
 O FINMA sull’insolvenza bancaria
 
-Art. 19
+Art. 20
 
 952.05
-
-Eccezioni all’obbligo di notifica
-
-La FINMA può decidere che i crediti della banca iscritti nei libri non siano notificati
-dai loro debitori.
-Art. 20
 
 Rivendicazione di terzi
 
@@ -457,6 +456,10 @@ LEF o di realizzare i crediti corrispondenti e le altre pretese ai sensi dell’
 6 Se concede ai creditori la possibilità di richiedere la cessione, il liquidatore del
 
 fallimento impartisce a tale scopo un congruo termine.
+7 La realizzazione secondo l’articolo 31 è esclusa in caso di revocazioni secondo il
+
+capoverso 3 come pure in caso di pretese fondate sulla responsabilità secondo
+l’articolo 39 LBCR.
 
 8
 9
@@ -467,14 +470,9 @@ RS 281.1
 7
 
 952.05
+Art. 22
 
 Banche e casse di risparmio
-
-7 La realizzazione secondo l’articolo 31 è esclusa in caso di revocazioni secondo il
-
-capoverso 3 come pure in caso di pretese fondate sulla responsabilità secondo
-l’articolo 39 LBCR.
-Art. 22
 
 Continuazione di procedure civili e amministrative pendenti
 
@@ -520,6 +518,15 @@ della FINMA.
 
 dura di pignoramento si applica l’articolo 230 capoversi 3 e 4 LEF11.
 
+Sezione 3: Passivi del fallimento
+Art. 24
+
+Maggioranza dei creditori
+
+1 Se esistono crediti comuni nei confronti della banca, il possesso comune deve
+
+essere trattato come un creditore distinto dagli aventi diritto.
+
 10
 11
 
@@ -532,14 +539,6 @@ O FINMA sull’insolvenza bancaria
 
 952.05
 
-Sezione 3: Passivi del fallimento
-Art. 24
-
-Maggioranza dei creditori
-
-1 Se esistono crediti comuni nei confronti della banca, il possesso comune deve
-
-essere trattato come un creditore distinto dagli aventi diritto.
 2 I crediti solidali devono essere accreditati in parti uguali a tutti i creditori solidali,
 
 purché la banca non goda di un diritto di compensazione. I singoli riparti sono
@@ -592,10 +591,6 @@ norma di legge. Al riguardo può effettuare accertamenti propri e invitare i cre
 produrre ulteriori prove.
 2 Sono da considerare a norma di legge:
 
-12
-13
-14
-
 a.
 
 i crediti risultanti dal registro fondiario, compresi gli interessi correnti; e
@@ -603,6 +598,16 @@ i crediti risultanti dal registro fondiario, compresi gli interessi correnti; e
 b.
 
 i crediti iscritti nei libri della banca ai sensi dell’articolo 8.
+
+3 Il
+
+liquidatore del fallimento si procura la dichiarazione di un banchiere o
+dell’organo scelto dai proprietari della banca in relazione ai crediti non iscritti nei
+libri.
+
+12
+13
+14
 
 Nuovo testo giusta il n. I dell’O della FINMA del 27 mar. 2014, in vigore dal
 1° gen. 2015 (RU 2014 1309).
@@ -612,14 +617,9 @@ RS 831.425
 9
 
 952.05
+Art. 27
 
 Banche e casse di risparmio
-
-3 Il liquidatore del fallimento si procura la dichiarazione di un banchiere o
-dell’organo scelto dai proprietari della banca in relazione ai crediti non iscritti nei
-libri.
-
-Art. 27
 
 Collocazione in graduatoria
 
@@ -668,6 +668,10 @@ ria può essere consultata.
 3 Può prevedere che la consultazione avvenga presso l’ufficio dei fallimenti del foro
 
 del fallimento.
+4 Comunica a ogni creditore i cui crediti non sono stati inseriti nella graduatoria
+
+come notificati o come iscritti nei libri della banca o nel registro fondiario i motivi
+per i quali i suoi crediti sono stati rigettati del tutto o in parte.
 
 15
 
@@ -677,13 +681,9 @@ RS 281.1
 
 O FINMA sull’insolvenza bancaria
 
-952.05
-
-4 Comunica a ogni creditore i cui crediti non sono stati inseriti nella graduatoria
-
-come notificati o come iscritti nei libri della banca o nel registro fondiario i motivi
-per i quali i suoi crediti sono stati rigettati del tutto o in parte.
 Art. 30
+
+952.05
 
 Contestazione della graduatoria
 
@@ -743,6 +743,11 @@ Cessione dei diritti
 sulla massa del fallimento ai sensi dell’articolo 260 LEF18 il termine entro il quale il
 creditore cessionario deve far valere il diritto. Allo spirare infruttuoso del termine la
 cessione si estingue.
+2 I creditori cessionari informano senza indugio il liquidatore del fallimento e, dopo
+
+la conclusione della procedura di fallimento, la FINMA sul risultato dell’azione
+proposta.
+
 16
 17
 18
@@ -757,10 +762,6 @@ RS 281.1
 
 Banche e casse di risparmio
 
-2 I creditori cessionari informano senza indugio il liquidatore del fallimento e, dopo
-
-la conclusione della procedura di fallimento, la FINMA sul risultato dell’azione
-proposta.
 3 Se nessun creditore esige una cessione o se il termine per far valere i diritti tra-
 
 scorre infruttuoso, il liquidatore del fallimento e, dopo la conclusione della procedura di fallimento, la FINMA, decide sull’eventuale ulteriore realizzazione di questi
@@ -818,19 +819,20 @@ allestisce uno stato di ripartizione provvisorio e lo sottopone per approvazione
 FINMA.
 2 Se tutti gli attivi sono stati realizzati e tutti i processi inerenti alla determinazione
 dell’attivo e del passivo della massa sono stati liquidati, il liquidatore del fallimento
-
+compila lo stato di ripartizione definitivo e il conto finale e li sottopone per approvazione alla FINMA. Non è necessario tenere conto dell’esito dei processi intentati da
+singoli creditori ai sensi dell’articolo 260 LEF20.
 19
+20
 
 12
 
 RS 957.1
+RS 281.1
 
 O FINMA sull’insolvenza bancaria
 
 952.05
 
-compila lo stato di ripartizione definitivo e il conto finale e li sottopone per approvazione alla FINMA. Non è necessario tenere conto dell’esito dei processi intentati da
-singoli creditori ai sensi dell’articolo 260 LEF20.
 3 Dopo l’approvazione dello stato di ripartizione, il liquidatore del fallimento effet-
 
 tua i pagamenti ai creditori.
@@ -887,10 +889,13 @@ Beni scoperti successivamente
 
 beni o altre pretese che fino a tal momento non facevano parte della massa del
 fallimento, la FINMA incarica un liquidatore del fallimento di riprendere la procedura di fallimento senza ulteriori formalità.
-20
+2 I beni patrimoniali o le pretese scoperti successivamente sono ripartiti tra i credito-
+
+ri che hanno subito perdite e dei quali il liquidatore del fallimento conosce i dati
+necessari per il versamento. Il liquidatore del fallimento può invitare i creditori a
+
 21
 
-RS 281.1
 RS 281.1
 
 13
@@ -899,10 +904,6 @@ RS 281.1
 
 Banche e casse di risparmio
 
-2 I beni patrimoniali o le pretese scoperti successivamente sono ripartiti tra i credito-
-
-ri che hanno subito perdite e dei quali il liquidatore del fallimento conosce i dati
-necessari per il versamento. Il liquidatore del fallimento può invitare i creditori a
 fornirgli i dati aggiornati, pena la perenzione del loro diritto. Impartisce a tale scopo
 un congruo termine.
 3 Qualora appaia evidente che i costi derivanti dalla riapertura della procedura di
@@ -958,16 +959,16 @@ sia essa stessa ad assolverne le funzioni.
 che intende nominare sia in grado – in termini di tempo e competenze professionali
 – di adempiere al mandato con diligenza, efficacia ed efficienza, e che conflitti di
 interessi non non si oppongano al conferimento del mandato.
+3 La FINMA stabilisce le attribuzioni dell’incaricato del risanamento e se questi
+
+possa agire in luogo degli organi bancari. Durante la procedura di risanamento,
+l’incaricato può contrarre impegni a carico della banca in vista del risanamento.
 14
 
 O FINMA sull’insolvenza bancaria
 
 952.05
 
-3 La FINMA stabilisce le attribuzioni dell’incaricato del risanamento e se questi
-
-possa agire in luogo degli organi bancari. Durante la procedura di risanamento,
-l’incaricato può contrarre impegni a carico della banca in vista del risanamento.
 4 La FINMA definisce le modalità del mandato, in particolare per quanto riguarda le
 spese, il rendiconto e il controllo dell’incaricato del risanamento.
 
@@ -1034,12 +1035,6 @@ le disposizioni delle sezioni 3 e 4 del presente capitolo che trovano applicazio
 
 3 La FINMA può richiedere che il piano di risanamento comporti altri elementi.
 
-15
-
-952.05
-
-Banche e casse di risparmio
-
 Sezione 2: Omologazione del piano di risanamento
 Art. 45
 
@@ -1048,6 +1043,12 @@ Omologazione
 1 La FINMA omologa mediante decisione il piano di risanamento se sono soddisfat-
 
 te le condizioni previste dalla LBCR e dalla presente ordinanza.
+15
+
+952.05
+
+Banche e casse di risparmio
+
 2 Pubblica l’omologazione e le grandi linee del piano di risanamento e indica in che
 
 modo i creditori interessati e i proprietari possono consultare il piano di risanamento.
@@ -1096,15 +1097,10 @@ Principi della conversione di capitale di terzi in capitale proprio
 
 Se il piano di risanamento prevede una conversione di capitale di terzi in capitale
 proprio:
+
 22
 
 16
-
-RS 220
-
-O FINMA sull’insolvenza bancaria
-
-952.05
 
 a.
 
@@ -1116,6 +1112,12 @@ operativa;
 b.
 
 il capitale azionario deve essere integralmente ridotto prima della conversione di capitale di terzi in capitale proprio;
+
+RS 220
+
+O FINMA sull’insolvenza bancaria
+
+952.05
 
 c.
 
@@ -1158,16 +1160,6 @@ Oltre o al posto della conversione di capitale di terzi in capitale proprio, la 
 può disporre una riduzione parziale o integrale del credito. Gli articoli 48 lettere a–c
 e 49 si applicano per analogia.
 
-23
-
-RS 281.1
-
-17
-
-952.05
-
-Banche e casse di risparmio
-
 Sezione 4: Continuazione di taluni servizi bancari
 Art. 51
 
@@ -1178,10 +1170,19 @@ Continuazione di servizi bancari
 parte dei beni patrimoniali o delle relazioni contrattuali della banca a un altro soggetto di diritto tra cui una banca transitoria, il piano di risanamento deve segnatamente:
 a.
 
+23
+
 designare il o i soggetti di diritto cui vanno trasferiti siffatti servizi bancari
 ed elementi patrimoniali;
 
+RS 281.1
+
+17
+
+952.05
 b.
+
+Banche e casse di risparmio
 
 descrivere i valori patrimoniali, segnatamente gli attivi, i passivi e le relazioni contrattuali che sono in parte da trasferire, nonché la loro contropartita;
 
@@ -1231,14 +1232,7 @@ banca di rilevanza sistemica, con l’omologazione del piano di risanamento, tut
 beni patrimoniali o le relazioni contrattuali da trasferire passano, unitamente a tutti i
 diritti e gli obblighi da essi derivanti, al nuovo o ai nuovi soggetti di diritto con
 effetto al momento dell’omologazione del piano di risanamento.
-
-18
-
-O FINMA sull’insolvenza bancaria
-
 Art. 52
-
-952.05
 
 Banca transitoria
 
@@ -1250,32 +1244,24 @@ singoli servizi bancari ad essa trasferiti.
 derogare alle condizioni ordinarie di autorizzazione in occasione del rilascio.
 L’autorizzazione può essere prolungata.
 
-Capitolo 4:
-Protezione dei sistemi e delle infrastrutture del mercato finanziario
+18
+
+O FINMA sull’insolvenza bancaria
+
+952.05
+
+Capitolo 4:24 Protezione delle infrastrutture del mercato finanziario
 Art. 53
-
-Istruzioni impartite da persone che partecipano a un sistema
-di pagamento o di gestione delle operazioni su titoli
-
-Sono istruzioni impartite da persone che partecipano a un sistema di pagamento o di
-gestione delle operazioni su titoli ai sensi dell’articolo 27 capoverso 2 LBCR segnatamente le istruzioni che:
-a.
-
-riguardano direttamente il regolamento di pagamenti o di transazioni di
-valori mobiliari; oppure
-
-b.
-
-servono per il reperimento di mezzi finanziari o garanzie richiesti conformemente alle regole del sistema.
-
+Abrogato
 Art. 54
 
-Vincolatività delle istruzioni impartite nel quadro di sistemi
-di pagamento o di gestione di operazioni su titoli
+Vincolatività delle istruzioni impartite a una controparte centrale,
+un depositario centrale o un sistema di pagamento
 
 1 Sono misure che possono limitare la vincolatività giuridica di un’istruzione ai sensi
 
-dell’articolo 27 capoverso 2 LBCR:
+dell’articolo 89 capoverso 2 della legge del 19 giugno 201525 sull’infrastruttura
+finanziaria (LInFi):
 a.
 
 la dichiarazione di fallimento secondo gli articoli 33–37g LBCR; e
@@ -1297,108 +1283,13 @@ a.
 
 le disposizioni sul netting in accordi quadro o bilaterali;
 
-b
+b.
 
 le disposizioni sulla compensazione e sul netting nonché gli accordi
-sull’insolvenza dei sistemi di pagamento o di gestione di operazioni su titoli
-di cui all’articolo 27 capoverso 1 LBCR.
+sull’insolvenza di controparti centrali, depositari centrali e sistemi di pagamento ai sensi dell’articolo 89 capoverso 1 LInFi26.
 
-19
-
-952.05
-
-Banche e casse di risparmio
-
-Capitolo 5: Differimento della disdetta dei contratti finanziari
-Art. 56
-
-Contratti finanziari
-
-1 Sono considerati contratti finanziari ai sensi del presente capitolo:
-
-a.
-
-i seguenti contratti concernenti valori mobiliari e diritti valori («securities»):
-contratti sull’acquisto, sulla vendita, sul riacquisto, sul prestito di valori
-mobiliari e diritti valori e sulla negoziazione di opzioni su valori mobiliari e
-diritti valori, indipendentemente dal fatto che siano singoli, in gruppi o
-indici;
-
-b.
-
-i seguenti contratti riguardanti materie prime («commodities»): contratti
-sull’acquisto e sulla vendita con futura fornitura di materie prime nonché
-sulla negoziazione di opzioni su materie prime e sulla fornitura di materie
-prime;
-
-c.
-
-i seguenti contratti a termine («futures» e «forwards»): contratti
-sull’acquisto, sulla vendita o sul trasferimento di beni, servizi, diritti o interessi a un prezzo preventivamente determinato e a una data futura;
-
-d.
-
-i seguenti contratti concernenti il commercio di scambio («swaps»): contratti
-su operazioni «swap» relative a divise, monete, metalli preziosi e crediti
-come pure valori mobiliari, diritti valori, materie prime e i relativi indici; e
-
-e.
-
-tutti gli altri contratti equiparabili in termini di effetto ai contratti di cui alle
-lettere a–d.
-
-2 Sono inoltre considerati contratti finanziari tutti i contratti di cui al capoverso 1
-
-stipulati sotto forma di accordi quadro («master agreement»).
-Art. 57
-
-Differimento
-
-1 Se,
-
-in occasione del trasferimento di servizi bancari, contratti finanziari sono
-trasferiti integralmente o parzialmente a un altro soggetto di diritto, la FINMA può
-differire la disdetta dei contratti e l’esercizio dei diritti di disdetta.
-
-2 Il differimento può essere disposto solo in relazione ai contratti finanziari che
-
-collegano la disdetta o il diritto di disdetta a misure di risanamento o protezione
-disposte dall’autorità.
-3
-
-Il differimento può essere disposto al massimo per una durata di 48 ore. La FINMA
-stabilisce esplicitamente l’inizio e la fine del differimento.
-4 Il differimento non è valido se dal comportamento:
-
-20
-
-a.
-
-della banca oggetto della procedura di risanamento emerge prima, durante o
-dopo il differimento un altro motivo che comporti la disdetta o il diritto di
-disdetta;
-
-b.
-
-del soggetto di diritto che si assume integralmente o in parte i contratti
-finanziari emerge, dopo l’assunzione, un motivo indipendente che comporti
-la disdetta o il diritto di disdetta.
-
-O FINMA sull’insolvenza bancaria
-
-952.05
-
-5 La controparte della banca oggetto della procedura di risanamento può esercitare il
-
-proprio diritto di disdetta contrattuale nei confronti di quest’ultima:
-a.
-
-subito dopo la scadenza del differimento; e
-
-b.
-
-subito dopo aver preso atto che il contratto finanziario con essa stipulato non
-è stato trasferito.
+Capitolo 5: …
+Art. 56 e 5727
 
 Capitolo 6: Chiusura della procedura
 Art. 58
@@ -1408,6 +1299,24 @@ Rapporto finale
 1 Il liquidatore del fallimento o l’incaricato del risanamento presenta alla FINMA un
 
 rapporto finale sommario sull’andamento della procedura di fallimento o di risanamento.
+24
+25
+26
+27
+
+Nuovo testo giusta il n. II 1 dell’all. 2 all’O FINMA del 3 dic. 2015 sull’infrastruttura
+finanziaria, in vigore dal 1° gen. 2016 (RU 2015 5509).
+RS 958.1
+RS 958.1
+Abrogati dal n. II 1 dell’all. 2 all’O FINMA del 3 dic. 2015 sull’infrastruttura finanziaria,
+con effetto dal 1° gen. 2016 (RU 2015 5509).
+
+19
+
+952.05
+
+Banche e casse di risparmio
+
 2 Il rapporto finale del liquidatore del fallimento contiene inoltre:
 
 a.
@@ -1417,7 +1326,7 @@ considerazioni sulla liquidazione di tutti i processi inerenti alla determinazio
 b.
 
 indicazioni sullo stato dei diritti ceduti ai creditori secondo l’articolo 260
-LEF24; nonché
+LEF28; nonché
 
 c.
 
@@ -1443,23 +1352,13 @@ dopo la chiusura o la sospensione della procedura di fallimento o di risanamento
 
 singoli atti previste da leggi specifiche.
 
-24
-
-RS 281.1
-
-21
-
-952.05
-
-Banche e casse di risparmio
-
 Capitolo 7: Disposizioni finali
 Art. 60
 
 Abrogazione e modifica del diritto vigente
 
-1 L’ordinanza FINMA del 30 giugno 200525 sul fallimento bancario è abrogata.
-2 ...26
+1 L’ordinanza FINMA del 30 giugno 200529 sul fallimento bancario è abrogata.
+2 …30
 
 Art. 61
 
@@ -1473,10 +1372,12 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° novembre 2012.
 
-25
-26
+28
+29
+30
 
-22
+20
 
+RS 281.1
 [RU 2005 3539, 2008 5613 n. I 3, 2009 1769].
 La mod. può essere consultata alla RU 2012 5573.

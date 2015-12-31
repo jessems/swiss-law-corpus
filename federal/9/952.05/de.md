@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/648"
 title: "Verordnung der Eidgenössischen Finanzmarktaufsicht vom 30. August 2012 über die Insolvenz von Banken und Wertpapierhäusern (Bankeninsolvenzverordnung-FINMA, BIV-FINMA)"
 short: "BIV-FINMA"
 lang: "de"
-version: "2015-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/648/20150101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-648-20150101-de-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/648/20160101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-648-20160101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung
 der Eidgenössischen Finanzmarktaufsicht
 über die Insolvenz von Banken und Effektenhändlern
 (Bankeninsolvenzverordnung-FINMA, BIV-FINMA)
-vom 30. August 2012 (Stand am 1. Januar 2015)
+vom 30. August 2012 (Stand am 1. Januar 2016)
 
 Die Eidgenössische Finanzmarktaufsicht (FINMA),
 gestützt auf die Artikel 28 Absatz 2 und 34 Absatz 3 des Bankengesetzes
@@ -53,6 +53,13 @@ Pfandbriefzentralen nach dem PfG.
 2 Für natürliche und juristische Personen, die ohne die erforderliche Bewilligung
 
 tätig sind, sind die Bestimmungen zur Bankensanierung (Art. 40–57) nicht anwendbar. Die FINMA kann sie jedoch dann für anwendbar erklären, wenn ein hinreichendes öffentliches Interesse vorliegt.
+Art. 3
+
+Universalität
+
+1 Wird ein Konkurs- oder ein Sanierungsverfahren eröffnet, so erstreckt es sich auf
+
+sämtliche verwertbaren Vermögenswerte, die der Bank zu diesem Zeitpunkt gehören, unabhängig davon, ob sie sich im In- oder im Ausland befinden.
 
 AS 2012 5573
 1
@@ -65,15 +72,9 @@ SR 211.423.4
 1
 
 952.05
-Art. 3
 
 Banken und Sparkassen
 
-Universalität
-
-1 Wird ein Konkurs- oder ein Sanierungsverfahren eröffnet, so erstreckt es sich auf
-
-sämtliche verwertbaren Vermögenswerte, die der Bank zu diesem Zeitpunkt gehören, unabhängig davon, ob sie sich im In- oder im Ausland befinden.
 2 Alle in- und ausländischen Gläubiger und Gläubigerinnen der Bank und ihrer
 
 ausländischen Zweigniederlassungen sind in gleicher Weise und mit gleichen Privilegien berechtigt, am in der Schweiz eröffneten Konkurs- oder Sanierungsverfahren
@@ -115,6 +116,11 @@ hervorgeht, dass die eingesehenen Informationen ausschliesslich zur Wahrung der
 eigenen unmittelbaren Vermögensinteressen verwendet werden. Für den Fall der
 Zuwiderhandlung kann vorgängig auf die Strafdrohung nach Artikel 48 des Finanzmarktaufsichtsgesetzes vom 22. Juni 20074 und Artikel 292 des Schweizerischen
 Strafgesetzbuches5 hingewiesen werden.
+5 Der oder die Sanierungsbeauftragte oder der Konkursliquidator oder die Kon-
+
+kursliquidatorin und, nach Abschluss des Sanierungs- oder Konkursverfahrens, die
+FINMA entscheiden über die Akteneinsicht.
+
 4
 5
 
@@ -125,13 +131,9 @@ SR 311.0
 
 Bankeninsolvenzverordnung-FINMA
 
-952.05
-
-5 Der oder die Sanierungsbeauftragte oder der Konkursliquidator oder die Konkurs-
-
-liquidatorin und, nach Abschluss des Sanierungs- oder Konkursverfahrens, die
-FINMA entscheiden über die Akteneinsicht.
 Art. 6
+
+952.05
 
 Anzeige an die FINMA
 
@@ -184,6 +186,9 @@ Anerkennung ausländischer Konkursdekrete und Massnahmen
 1 Anerkennt die FINMA ein ausländisches Konkursdekret oder eine ausländische
 
 Insolvenzmassnahme nach Artikel 37g BankG, so sind für das in der Schweiz befindliche Vermögen die Bestimmungen dieser Verordnung anwendbar.
+2 Die FINMA kann einem Anerkennungsersuchen auch ohne Vorliegen des Gegen-
+
+rechts entsprechen, sofern dies im Interesse der betroffenen Gläubiger und Gläubigerinnen liegt.
 
 6
 
@@ -195,9 +200,6 @@ SR 172.021
 
 Banken und Sparkassen
 
-2 Die FINMA kann einem Anerkennungsersuchen auch ohne Vorliegen des Gegen-
-
-rechts entsprechen, sofern dies im Interesse der betroffenen Gläubiger und Gläubigerinnen liegt.
 3 Sie bestimmt den einheitlichen Insolvenzort in der Schweiz und den Kreis der
 
 Gläubiger und Gläubigerinnen nach Artikel 37g Absatz 4 BankG.
@@ -1281,37 +1283,25 @@ Bewilligung kann verlängert werden.
 
 Banken und Sparkassen
 
-4. Kapitel: Schutz der Systeme und der Finanzmarktinfrastrukturen
+4. Kapitel:24 Schutz der Finanzmarktinfrastrukturen
 Art. 53
-
-Weisungen von Teilnehmern oder Teilnehmerinnen
-eines Zahlungs- oder Effektenabwicklungssystems
-
-Weisungen von Teilnehmern oder Teilnehmerinnen eines Zahlungs- oder Effektenabwicklungssystems nach Artikel 27 Absatz 2 BankG sind insbesondere Instruktionen, die:
-a.
-
-unmittelbar die Abwicklung von Zahlungen oder Effektentransaktionen
-betreffen; oder
-
-b.
-
-der Bereitstellung der nach den Regeln des Systems erforderlichen finanziellen Mittel oder Sicherheiten dienen.
-
+Aufgehoben
 Art. 54
 
-Verbindlichkeit von Weisungen in Zahlungs- oder
-Effektenabwicklungssystemen
+Verbindlichkeit von Weisungen an eine zentrale Gegenpartei,
+einen Zentralverwahrer oder ein Zahlungssystemsystem
 
 1 Massnahmen, welche die rechtliche Verbindlichkeit einer Weisung im Sinne von
 
-Artikel 27 Absatz 2 BankG einschränken können, sind:
+Artikel 89 Absatz 2 des Finanzmarktinfrastrukturgesetzes vom 19. Juni 201525
+(FinfraG) einschränken können, sind:
 a.
 
 die Eröffnung des Konkurses nach den Artikeln 33–37g BankG; und
 
 b.
 
-Schutzmassnahmen nach Artikel 26 Absatz 1 Buchstaben f–h BankG.
+die Schutzmassnahmen nach Artikel 26 Absatz 1 Buchstaben f–h BankG.
 
 2 Die FINMA ordnet in ihrer Verfügung den Zeitpunkt, ab dem die Massnahmen
 
@@ -1320,103 +1310,19 @@ Art. 55
 
 Aufrechnungsvereinbarungen
 
-Aufrechnungsvereinbarungen nach Artikel 27 Absatz 3 BankG umfassen insbesondere:
+Aufrechnungsvereinbarungen nach Artikel 27 Absatz 1 BankG umfassen insbesondere:
 a.
 
 Netting-Bestimmungen in bilateralen oder in Rahmenvereinbarungen;
 
-b
+b.
 
 Verrechnungs- und Netting-Bestimmungen sowie Ausfallvereinbarungen
-von Zahlungs- oder Effektenabwicklungssystemen nach Artikel 27 Absatz 1
-BankG.
+von zentralen Gegenparteien, Zentralverwahrern und Zahlungssystemen
+nach Artikel 89 Absatz 1 FinfraG26.
 
-5. Kapitel: Aufschub der Beendigung von Finanzverträgen
-Art. 56
-
-Finanzverträge
-
-1 Als Finanzverträge im Sinne dieses Kapitels gelten:
-
-a.
-
-20
-
-folgende Verträge betreffend Wertpapiere und Wertrechte (Securities): Verträge über den Kauf, den Verkauf, den Rückkauf, die Leihe von Wertpapieren und Wertrechten und den Handel mit Optionen auf Wertpapieren und
-Wertrechten, unabhängig davon, ob einzeln, in Gruppen oder als Indizes;
-
-Bankeninsolvenzverordnung-FINMA
-
-952.05
-
-b.
-
-folgende Verträge betreffend Rohstoffe (Commodities): Verträge über den
-Kauf und Verkauf mit künftiger Lieferung von Rohstoffen sowie den Handel
-mit Optionen auf Rohstoffen beziehungsweise auf Rohstofflieferungen;
-
-c.
-
-folgende Verträge betreffend den Terminhandel (Futures und Forwards):
-Verträge über den Kauf, Verkauf oder Transfer von Gütern, Diensten, Rechten oder Zinsen zu einem im Voraus bestimmten Preis und künftigen Datum;
-
-d.
-
-folgende Verträge betreffend den Tauschhandel (Swaps): Verträge über
-Swapgeschäfte bezüglich Devisen, Währungen, Edelmetalle, Kredite sowie
-Wertpapiere, Wertrechte, Rohstoffe und deren Indizes; und
-
-e.
-
-alle anderen Verträge mit gleicher Wirkung wie diejenigen nach Buchstaben a–d.
-
-2 Als Finanzverträge gelten überdies die in Absatz 1 genannten Verträge in Form
-
-von Rahmenvereinbarungen (Master Agreements).
-Art. 57
-
-Aufschub
-
-1 Werden bei der Übertragung von Bankdienstleistungen Finanzverträge ganz oder
-
-teilweise auf einen anderen Rechtsträger übertragen, so kann die FINMA die Beendigung von Verträgen und die Ausübung von Rechten zur Beendigung solcher
-Verträge aufschieben.
-2 Der Aufschub kann nur bezüglich Finanzverträgen angeordnet werden, die die
-
-Beendigung oder das Recht zur Beendigung an behördlich angeordnete Sanierungsoder Schutzmassnahmen knüpfen.
-3 Der Aufschub kann für längstens 48 Stunden angeordnet werden. Die FINMA legt
-
-den Beginn und das Ende des Aufschubs ausdrücklich fest.
-4 Der Aufschub gilt nicht, wenn sich aus dem Verhalten:
-
-a.
-
-der sich im Sanierungsverfahren befindlichen Bank vor, während oder nach
-dem Aufschub ein anderer Grund ergibt, der die Beendigung oder das Recht
-zur Beendigung nach sich zieht;
-
-b.
-
-des Rechtsträgers, der die Finanzverträge ganz oder teilweise übernimmt,
-nach deren Übernahme ein von der Übertragung unabhängiger Grund ergibt,
-der die Beendigung oder das Recht zur Beendigung nach sich zieht.
-
-5 Die Gegenpartei der sich im Sanierungsverfahren befindlichen Bank kann dieser
-
-gegenüber von ihrem Recht zur Vertragsbeendigung Gebrauch machen:
-a.
-
-sofort nach Ablauf des Aufschubs; und
-
-b.
-
-sofort nachdem sie darüber Kenntnis erhalten hat, dass der mit ihr geschlossene Finanzvertrag nicht transferiert wurde.
-
-21
-
-952.05
-
-Banken und Sparkassen
+5. Kapitel: …
+Art. 56 und 5727
 
 6. Kapitel: Abschluss des Verfahrens
 Art. 58
@@ -1427,6 +1333,24 @@ Schlussbericht
 
 beauftragte berichtet der FINMA summarisch über den Verlauf des Konkurs- oder
 des Sanierungsverfahrens.
+24
+25
+26
+27
+
+20
+
+Fassung gemäss Anhang 2 Ziff. II 1 der Finanzmarktinfrastrukturverordnung-FINMA
+vom 3. Dez. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5509).
+SR 958.1
+SR 958.1
+Aufgehoben durch Anhang 2 Ziff. II 1 der Finanzmarktinfrastrukturverordnung-FINMA
+vom 3. Dez. 2015, mit Wirkung seit 1. Jan. 2016 (AS 2015 5509).
+
+Bankeninsolvenzverordnung-FINMA
+
+952.05
+
 2 Der Schlussbericht des Konkursliquidators oder der Konkursliquidatorin enthält
 
 zudem:
@@ -1437,7 +1361,7 @@ Ausführungen über die Erledigung sämtlicher die Feststellung der Aktivund Pas
 b.
 
 Angaben über den Stand der an Gläubiger und Gläubigerinnen abgetretenen
-Rechtsansprüche nach Artikel 260 SchKG24; sowie
+Rechtsansprüche nach Artikel 260 SchKG28; sowie
 
 c.
 
@@ -1466,8 +1390,8 @@ Art. 60
 
 Aufhebung und Änderung bisherigen Rechts
 
-1 Die Bankenkonkursverordnung-FINMA vom 30. Juni 200525 wird aufgehoben.
-2 …26
+1 Die Bankenkonkursverordnung-FINMA vom 30. Juni 200529 wird aufgehoben.
+2 …30
 
 Art. 61
 
@@ -1475,30 +1399,24 @@ Art. 61
 
 Für Verfahren, die bei Inkrafttreten dieser Verordnung rechtshängig sind, gelten die
 Vorschriften dieser Verordnung.
-24
-25
-26
-
-22
-
-SR 281.1
-[AS 2005 3539, 2008 5613 Ziff. I 3, 2009 1769]
-Die Änderung kann unter AS 2012 5573 konsultiert werden.
-
-Bankeninsolvenzverordnung-FINMA
-
 Art. 62
-
-952.05
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. November 2012 in Kraft.
 
-23
+28
+29
+30
+
+SR 281.1
+[AS 2005 3539, 2008 5613 Ziff. I 3, 2009 1769]
+Die Änderung kann unter AS 2012 5573 konsultiert werden.
+
+21
 
 952.05
 
-24
+22
 
 Banken und Sparkassen
