@@ -4,8 +4,8 @@ sr: "923.31"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/2417_2417_2417"
 title: "Ordonnance du DETEC du 9 octobre 1997 sur la pêche dans le lac Supérieur de Constance"
 lang: "fr"
-version: "2015-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2417_2417_2417/20150601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2417_2417_2417-20150601-fr-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2417_2417_2417/20160101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2417_2417_2417-20160101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ sur la pêche dans le lac Supérieur de Constance1
 
 923.31
 
-du 9 octobre 1997 (Etat le 1er juin 2015)
+du 9 octobre 1997 (Etat le 1er janvier 2016)
 
 Le Département fédéral de l’environnement, des transports, de l’énergie et
 de la communication (DETEC)2,
@@ -789,9 +789,6 @@ b.
 
 diamètre minimal du fil: 0,20 mm;
 
-c.
-
-hauteur maximale: 4 m;
 Nouvelle teneur selon le ch. I de l’O du DETEC du 17 avr. 2015, en vigueur depuis le
 1er juin 2015 (RO 2015 1217).
 Nouvelle teneur selon le ch. I de l’O du DETEC du 1er déc. 2009, en vigueur depuis le
@@ -804,7 +801,11 @@ disp. est applicable jusqu’au 31 déc. 2015 (RO 2015 1217).
 
 Pêche dans le lac Supérieur de Constance. O du DETEC
 
+c.
+
 923.31
+
+hauteur maximale: 4 m;
 
 d.35 longueur maximale du filet: 100 m.36
 7bis En dérogation à l’al. 7, du 1er avril, 12 heures, au 31 mai, 12 heures, il est possible de tendre les filets seulement au delà du littoral et s’ils ne mettent pas en danger des sites avérés de frai des sandres, et du 15 novembre, 12 heures, au 10 janvier,
@@ -850,14 +851,6 @@ Fils dormants
 l’année, sans limitation du nombre des hameçons.
 2 Les fils dormants doivent être relevés chaque jour.
 
-Art. 18
-
-Engins de pêche à la ligne
-
-1 La ligne (hameçons et fil avec ou sans canne) peut avoir au plus deux hameçons
-
-auxquels seront accrochés, pour pêcher, des appâts naturels ou artificiels. La gambe
-ne peut comporter plus de cinq hameçons.
 35
 36
 37
@@ -872,9 +865,16 @@ Introduit par le ch. I de l’O du DETEC du 1er déc. 2009, en vigueur depuis le
 11
 
 923.31
+Art. 18
 
 Pêche
 
+Engins de pêche à la ligne
+
+1 La ligne (hameçons et fil avec ou sans canne) peut avoir au plus deux hameçons
+
+auxquels seront accrochés, pour pêcher, des appâts naturels ou artificiels. La gambe
+ne peut comporter plus de cinq hameçons.
 2 Un pêcheur n’a pas le droit d’utiliser simultanément plus de deux lignes. Il est
 
 interdit d’utiliser d’autres lignes en plus de la gambe.
@@ -917,17 +917,6 @@ Filoche (trouble, filet à cerceau demi-circulaire et manche)
 
 Les filoches (troubles, filets à cerceau demi-circulaire et manche) peuvent être utilisées pour ramener à terre les poissons capturés.
 
-Section 3
-
-Dispositions spéciales relatives à la capture des géniteurs
-
-Art. 22
-
-Capture des géniteurs de corégones (Blaufelchen)
-
-1 Pour capturer des géniteurs de corégones (Blaufelchen), seuls peuvent être utilisés
-
-des filets flottant librement (art. 10). Le filin de ces filets doit avoir une longueur de
 38
 39
 40
@@ -945,6 +934,17 @@ Pêche dans le lac Supérieur de Constance. O du DETEC
 
 923.31
 
+Section 3
+
+Dispositions spéciales relatives à la capture des géniteurs
+
+Art. 22
+
+Capture des géniteurs de corégones (Blaufelchen)
+
+1 Pour capturer des géniteurs de corégones (Blaufelchen), seuls peuvent être utilisés
+
+des filets flottant librement (art. 10). Le filin de ces filets doit avoir une longueur de
 5 m au plus. Chaque filet doit être muni d’au moins quatre bignets placés à intervalles réguliers. Si la capture réglementaire des géniteurs l’exige, les cantons de SaintGall et de Thurgovie peuvent accorder des dérogations en ce qui concerne la longueur du filin et le nombre des filets.
 2 …41
 
@@ -986,9 +986,18 @@ mesures doivent éventuellement être prises. Les cantons de Saint-Gall et de Th
 3 Les mesures isolées ou combinées arrêtées par le comité spécial peuvent concer-
 
 ner:
-
 41
 42
+
+Abrogé par le ch. I de l’O du 14 déc. 2012, avec effet au 1er fév. 2013 (RO 2013 53).
+Abrogés par le ch. I de l’O du DETEC du 28 nov. 2003, avec effet au 1er janv. 2004
+(RO 2003 5507).
+
+13
+
+923.31
+
+Pêche
 
 a.
 
@@ -1002,16 +1011,6 @@ c.
 
 la détermination de la longueur du filin;
 
-Abrogé par le ch. I de l’O du 14 déc. 2012, avec effet au 1er fév. 2013 (RO 2013 53).
-Abrogés par le ch. I de l’O du DETEC du 28 nov. 2003, avec effet au 1er janv. 2004
-(RO 2003 5507).
-
-13
-
-923.31
-
-Pêche
-
 d.43 le remplacement des filets flottants à mailles de 38 mm minimum selon les
 art. 10, al. 1, et 11, al. 1, par des filets à mailles de 40 mm minimum ou de
 44 mm minimum.
@@ -1019,6 +1018,7 @@ art. 10, al. 1, et 11, al. 1, par des filets à mailles de 40 mm minimum ou de
 
 que le poids de la capture aura baissé à 20 kg par couble et par jour.44
 5 Le membre suisse du comité spécial communique sans tarder les mesures arrêtées
+
 aux cantons de Saint-Gall et de Thurgovie, qui en informent par décision particulière
 les détenteurs d’un permis de pêche professionnelle délivré par ces cantons. D’autres
 restrictions applicables aux cantons de Saint-Gall et de Thurgovie sont réservées.
@@ -1065,25 +1065,11 @@ protection
 1 Les périodes de protection et les longueurs minimales suivantes s’appliquent aux
 
 espèces de poissons mentionnées ci-après:
-Espèce
-
-a.
-
 43
 44
 45
 
 14
-
-Corégone
-
-Période de protection
-
-Longueur minimale
-
-du 15 octobre au 10 janvier
-
-30 cm
 
 Nouvelle teneur selon le ch. I de l’O du DETEC du 14 déc. 2010, en vigueur depuis le
 1er janv. 2011 (RO 2010 6403).
@@ -1102,6 +1088,14 @@ Période de protection
 
 Longueur minimale
 
+Corégone
+
+du 15 octobre au 10 janvier
+
+30 cm
+
+b.
+
 Ombre de rivière
 
 du 1er février au 30 avril
@@ -1116,13 +1110,15 @@ Truite
 
 50 cm
 
+–
+
+–
+
+a.
+
 d.
 
 Truite arc-en-ciel
-
-–
-
-–
 
 e.
 
@@ -1132,22 +1128,17 @@ f.
 
 Sandre
 
-b.
-
-g.46
-h.
-i.
-j.
-
 du 1er avril au 31 mai
 
 40 cm
 
-Perche
+g.46 Perche
 
 du 20 avril au 10 mai
 
 –
+
+h.
 
 Carpe
 
@@ -1155,11 +1146,15 @@ Carpe
 
 25 cm
 
+i.
+
 Tanche
 
 –
 
 20 cm
+
+j.
 
 Anguille
 
@@ -1190,7 +1185,6 @@ pour déterminer avec précision les longueurs minimales.
 de 50 perches par jour. Pendant la période allant du 11 mai au 15 octobre, les
 perches de plus de 13 cm de long, et en dehors de cette période toutes les perches
 capturées, seront ramenées à terre.50
-
 46
 47
 48
@@ -1214,9 +1208,8 @@ Nouvelle teneur selon le ch. I de l’O du DETEC du 17 avr. 2015, en vigueur dep
 
 Pêche
 
-9 Les personnes qui pêchent avec des engins de pêche sportive n’ont pas le droit de
+9 …51
 
-capturer plus de douze corégones par jour.51
 Art. 28
 
 Zones de protection
@@ -1271,6 +1264,7 @@ leur embarcation lorsque les gardes-pêche responsables le leur ordonnent.
 
 autorisés ou utilisés en violation des prescriptions ou dont le transport est prohibé,
 les autres moyens de capture et les poissons pêchés avec eux doivent être immédiatement confisqués par les gardes-pêche. Il faudra ensuite estimer la valeur des poissons pêchés avec ces engins. Les engins qui se composent de plusieurs parties sont
+considérés comme un seul engin. Cette mesure s’applique également aux pêcheurs
 51
 52
 53
@@ -1288,7 +1282,6 @@ Pêche dans le lac Supérieur de Constance. O du DETEC
 
 923.31
 
-considérés comme un seul engin. Cette mesure s’applique également aux pêcheurs
 étrangers. Dans ce cas, les objets confisqués ainsi que les poissons capturés devront
 être immédiatement remis au garde-pêche du pays dont le pêcheur est ressortissant.
 4 Les propriétaires de poissonneries et d’entreprises de restauration ont l’obligation

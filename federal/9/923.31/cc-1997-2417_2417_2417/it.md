@@ -4,8 +4,8 @@ sr: "923.31"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/2417_2417_2417"
 title: "Ordinanza del DATEC del 9 ottobre 1997 concernente la pesca nel Lago Superiore di Costanza"
 lang: "it"
-version: "2015-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2417_2417_2417/20150601/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2417_2417_2417-20150601-it-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2417_2417_2417/20160101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2417_2417_2417-20160101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ nel Lago Superiore di Costanza1
 
 923.31
 
-del 9 ottobre 1997 (Stato 1° giugno 2015)
+del 9 ottobre 1997 (Stato 1° gennaio 2016)
 
 Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle
 comunicazioni (DATEC)2,
@@ -214,11 +214,11 @@ Attrezzi ammessi per la pesca professionale
 
 1 L’esercizio della pesca professionale è permesso soltanto con gli attrezzi seguenti:
 
+a.
+
 6
 7
 8
-
-a.
 
 sul declivio, con:
 1. complessi di reti tese (art. 12),
@@ -228,10 +228,6 @@ sul declivio, con:
 5. bertovelli (art. 16),
 6. palamiti (art. 17),
 7. gli attrezzi ammessi per pescatori sportivi (art. 6);
-
-b.
-
-in alto lago, con:
 
 Nuovo testo giusta il n. I dell’O del DATEC del 15 ott. 2001, in vigore dal 1° gen. 2002
 (RU 2001 3581).
@@ -243,24 +239,18 @@ Abrogato dal n. I dell’O del DATEC del 28 nov. 2003, con effetto dal 1° gen. 
 3
 
 923.31
+b.
 
 Pesca
 
-1.
-2.
-3.
-4.
-5.
-6.
-7.
-
-complessi di reti flottanti libere (art. 10),
-complessi di reti flottanti ancorate (art. 11),
-complessi di reti per le trote (art. 13),
-reti di fondo (art. 14),
-bertovelli (art. 16),
-palamiti (art. 17),
-gli attrezzi ammessi per pescatori sportivi (art. 6).
+in alto lago, con:
+1. complessi di reti flottanti libere (art. 10),
+2. complessi di reti flottanti ancorate (art. 11),
+3. complessi di reti per le trote (art. 13),
+4. reti di fondo (art. 14),
+5. bertovelli (art. 16),
+6. palamiti (art. 17),
+7. gli attrezzi ammessi per pescatori sportivi (art. 6).
 
 2 Se la presente ordinanza limita il numero degli attrezzi autorizzati in virtù di cia-
 
@@ -314,7 +304,6 @@ controllato la magliatura, l’altezza e lo spessore del filo.
 maglie orizzontalmente per un’altezza di 5 maglie e appendendovi un peso di 1 kg.
 La dimensione minima è rispettata se la misura media dei lati delle maglie corrisponde alla misura minima o la supera. La rete è bagnata quando è rimasta a bagno
 per almeno 12 ore immediatamente prima della misurazione.
-
 4
 
 Pesca nel Lago Superiore di Costanza. O del DATEC
@@ -1123,7 +1112,6 @@ anguilla
 50 cm. 43
 
 2 I periodi di divieto iniziano e finiscono sempre alle ore 12.00 dei giorni indicati.
-
 41
 42
 43
@@ -1163,9 +1151,8 @@ determinare la lunghezza minima.
 giorno. Nel periodo dall’11 maggio al 15 ottobre vanno tirati fuori dall’acqua i pesci
 persici catturati di lunghezza superiore ai 13 cm e negli altri periodi tutti i pesci
 persici catturati.46
-9 Un pescatore che si serve di lenze non può catturare più di dodici coregoni al
+9 ...47
 
-giorno.47
 Art. 28
 
 Zone di protezione
@@ -1185,12 +1172,13 @@ Impiego di pesci da esca
 
 pesci bianchi che provengono dal Lago di Costanza e per i quali non sono stabiliti né
 periodi di divieto né lunghezze minime.
-
+2 È vietato utilizzare pesci da esca vivi.49
 44
 45
 46
 47
 48
+49
 
 Nuovo testo giusta il n. I dell’O del DATEC del 1° dic. 2009, in vigore dal 1° gen. 2010
 (RU 2009 6859).
@@ -1202,14 +1190,14 @@ Introdotto dal n. I dell’O del DATEC del 17 apr. 2015, in vigore dal 1° giu. 
 31 dic. 2015 (RU 2015 1217).
 Introdotto dal n. I dell’O del DATEC del 30 ago. 1999, in vigore dal 15 set. 1999
 (RU 1999 2221).
+Nuovo testo giusta il n. I dell’O del DATEC del 15 ott. 2001, in vigore dal 1° gen. 2003
+(RU 2001 3581).
 
 15
 
 923.31
 
 Pesca
-
-2 È vietato utilizzare pesci da esca vivi.49
 
 Capitolo 4: Esecuzione
 Art. 30
@@ -1263,14 +1251,13 @@ pescatori di professione sono tenuti a registrare sull’apposito formulario, in
 giornata, le catture (peso totale dei pesci non eviscerati e non squamati) ripartite
 secondo la specie e a consegnare il formulario al competente organo di vigilanza
 sulla pesca entro il giorno 5 del mese successivo. I competenti organi di vigilanza
+sulla pesca raccolgono i risultati mensili dei pescatori di professione assoggettati al
+loro circondario e ogni trimestre, entro il giorno 10 del mese che segue, li trasmettono, servendosi dell’apposito formulario, all’autorità cantonale competente.
 
-49
 50
 
 16
 
-Nuovo testo giusta il n. I dell’O del DATEC del 15 ott. 2001, in vigore dal 1° gen. 2003
-(RU 2001 3581).
 La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16
 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1). Di detta mod. è tenuto
 conto in tutto il presente testo.
@@ -1279,8 +1266,6 @@ Pesca nel Lago Superiore di Costanza. O del DATEC
 
 923.31
 
-sulla pesca raccolgono i risultati mensili dei pescatori di professione assoggettati al
-loro circondario e ogni trimestre, entro il giorno 10 del mese che segue, li trasmettono, servendosi dell’apposito formulario, all’autorità cantonale competente.
 Quest’ultima, a sua volta, invia la statistica trimestrale delle catture all’UFAM, entro
 il giorno 15 del mese successivo.51
 3 I pescatori sportivi compilano una statistica delle catture secondo le disposizioni
