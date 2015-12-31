@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "720.200"
 title: "Gesetz über die Gemeinde- und Kirchensteuern"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/51168/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/51169/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9689"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 720.200
 
 Gesetz über die Gemeinde- und Kirchensteuern (GKStG)
-Vom 31. August 2006 (Stand 1. Januar 2013)
+Vom 31. August 2006 (Stand 1. Januar 2016)
 
 Der Grosse Rat des Kantons Graubünden1),
 gestützt auf Art. 31 und Art. 94 der Kantonsverfassung2),
@@ -208,8 +208,7 @@ b)
 der Kanton und seine unselbständigen Anstalten;
 c)
 die selbständigen kantonalen Anstalten für Grundstücke, die unmittelbar öffentlichen Zwecken dienen;
-d)
-der Bezirk, der Kreis, die Gemeinde (mit deren Anstalten) und die Bürgergemeinde für Grundstücke im eigenen Gebiet;
+d) * der Bezirk, die Region, die Gemeinde (mit deren Anstalten) und die Bürgergemeinde für Grundstücke im eigenen Gebiet;
 e)
 die Landeskirchen und ihre Kirchgemeinden sowie die kirchlichen Stiftungen
 für Grundstücke im eigenen Gebiet, die unmittelbar kirchlichen Zwecken dienen sowie für die Pfarrhäuser;
@@ -524,6 +523,7 @@ Beschluss
 31.08.2012
 31.08.2012
 31.08.2012
+13.01.2015
 
 Inkrafttreten
 01.01.2007
@@ -531,6 +531,7 @@ Inkrafttreten
 01.01.2013
 01.01.2013
 01.01.2013
+01.01.2016
 
 Element
 Erlass
@@ -538,6 +539,7 @@ Art. 4 Abs. 5
 Art. 8 Abs. 2, b)
 Art. 9 Abs. 1, b)
 Art. 21 Abs. 4
+Art. 11 Abs. 1, d)
 
 Änderung
 Erstfassung
@@ -545,9 +547,10 @@ eingefügt
 geändert
 geändert
 geändert
+geändert
 
 AGS Fundstelle
--
+2015-005
 
 11
 
@@ -559,6 +562,7 @@ Erlass
 Art. 4 Abs. 5
 Art. 8 Abs. 2, b)
 Art. 9 Abs. 1, b)
+Art. 11 Abs. 1, d)
 Art. 21 Abs. 4
 
 12
@@ -568,6 +572,7 @@ Beschluss
 31.08.2012
 31.08.2012
 31.08.2012
+13.01.2015
 31.08.2012
 
 Inkrafttreten
@@ -575,6 +580,7 @@ Inkrafttreten
 01.01.2013
 01.01.2013
 01.01.2013
+01.01.2016
 01.01.2013
 
 Änderung
@@ -583,6 +589,8 @@ eingefügt
 geändert
 geändert
 geändert
+geändert
 
 AGS Fundstelle
+2015-005
 -
