@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "412.21"
 title: "Verordnung über die Anstellung der Lehrenden an den Volksschulen"
 lang: "de"
-version: "2009-08-01"
-source: "https://ar.clex.ch/api/de/texts_of_law/412.21/versions/882/show_as_json"
+version: "2016-01-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/412.21/versions/992/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2166"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Anstellung der Lehrenden an den Volksschulen
 
 (Anstellungsverordnung Volksschule)
 
-vom 02.06.2008 (Stand 01.08.2009)
+vom 02.06.2008 (Stand 01.01.2016)
 
 Der Kantonsrat von Appenzell Ausserrhoden,
 
@@ -50,7 +50,7 @@ beschliesst:
 - c) Arbeitspensum;
 - d) Besoldungseinstufung.
 
-<sup>3</sup> Die Arbeitgeber melden dem Departement Bildung die Anstellung und Kündigung von Lehrenden. Das Departement Bildung überprüft und genehmigt insbesondere die Lehrdiplome und die Besoldungseinstufung.
+<sup>3</sup> Die Arbeitgeber melden dem Departement Bildung und Kultur die Anstellung und Kündigung von Lehrenden. Das Departement Bildung und Kultur überprüft und genehmigt insbesondere die Lehrdiplome und die Besoldungseinstufung. \*
 
 ###### Art. 4 Befristete und unbefristete Arbeitsverhältnisse
 
@@ -200,7 +200,7 @@ Die Bereiche Unterrichten und weitere Arbeiten Klasse machen insgesamt 85% der G
 
 <sup>2</sup> Das Mitarbeitendengespräch dient der Förderung und der Motivation der Lehrenden und gibt ihnen Gelegenheit, Anliegen vorzubringen. Im Mitarbeitendengespräch werden Ziele und allfällige Entwicklungsmassnahmen vereinbart und überprüft.
 
-<sup>3</sup> Das Departement Bildung erlässt Weisungen.
+<sup>3</sup> Das Departement Bildung und Kultur erlässt Weisungen. \*
 
 ###### Art. 20 Beratung
 
@@ -312,26 +312,26 @@ Vorbehalten ist die Regelung gemäss Art. 22 Abs. 6.
 
 <sup>1</sup> Lehrpersonen und Schulleitung haben das Recht und die Pflicht auf Fort- und Weiterbildung. Planung, Realisierung und Auswertung der Weiterbildung sind Teil des Berufsauftrags und stehen mit diesem im Zusammenhang.
 
-<sup>2</sup> Für die Fort- und Weiterbildung ist in der Regel die unterrichtsfreie Zeit zu verwenden. Über Ausnahmen entscheidet bei Angeboten des Kantons das Departement Bildung, bei Angeboten der Gemeinden die Schulkommission.
+<sup>2</sup> Für die Fort- und Weiterbildung ist in der Regel die unterrichtsfreie Zeit zu verwenden. Über Ausnahmen entscheidet bei Angeboten des Kantons das Departement Bildung und Kultur, bei Angeboten der Gemeinden die Schulkommission. \*
 
 <sup>3</sup> Die Weiterbildung kann in folgenden Formen stattfinden:
 
 - a) in gemeinde- oder schulinternen Fort- und Weiterbildungen;
 - b) durch individuelle Fort- und Weiterbildung in Kursen öffentlicher oder privater Anbieterinnen und Anbieter;
-- c) an Arbeitstagungen oder Kursen, welche die Schule oder das Departement Bildung anordnet;
+- c) \* an Arbeitstagungen oder Kursen, welche die Schule oder das Departement Bildung und Kultur anordnet;
 - d) in der Intensivweiterbildung;
 - e) an Veranstaltungen der Organisationen von Lehrenden;
 - f) in der Mitarbeit an Projekten der Schulentwicklung oder in Arbeitsgruppen.
 
 <sup>4</sup> Der Regierungsrat erlässt Weisungen zur Kostenbeteiligung und Spesenregelung der Lehrenden bei freiwilligen Weiterbildungsangeboten.
 
-###### Art. 27 Angebote des Departements Bildung
+###### Art. 27 Angebote des Departements Bildung und Kultur \*
 
-<sup>1</sup> Das Departement Bildung kann obligatorische Fort- und Weiterbildungen organisieren, welche in engem Zusammenhang mit laufenden Projekten der Schulentwicklung oder mit der Einführung neuer Lehrmittel und Lehrformen stehen. Es kann Lehrende bis zu drei Tagen pro Jahr zum Besuch solcher Weiterbildungen verpflichten. Die Kosten trägt der Kanton.
+<sup>1</sup> Das Departement Bildung und Kultur kann obligatorische Fort- und Weiterbildungen organisieren, welche in engem Zusammenhang mit laufenden Projekten der Schulentwicklung oder mit der Einführung neuer Lehrmittel und Lehrformen stehen. Es kann Lehrende bis zu drei Tagen pro Jahr zum Besuch solcher Weiterbildungen verpflichten. Die Kosten trägt der Kanton. \*
 
-<sup>2</sup> Das Departement Bildung kann freiwillige Fort- und Weiterbildungen anbieten. Die Kosten trägt der Kanton. Die Lehrenden können verpflichtet werden, einen Beitrag an die Kosten zu leisten und insbesondere auch einen Teil der Spesen selber zu tragen.
+<sup>2</sup> Das Departement Bildung und Kultur kann freiwillige Fort- und Weiterbildungen anbieten. Die Kosten trägt der Kanton. Die Lehrenden können verpflichtet werden, einen Beitrag an die Kosten zu leisten und insbesondere auch einen Teil der Spesen selber zu tragen. \*
 
-<sup>3</sup> Das Departement Bildung kann Zusatz- oder Kaderausbildungen im Schulbereich mit Beiträgen unterstützen.
+<sup>3</sup> Das Departement Bildung und Kultur kann Zusatz- oder Kaderausbildungen im Schulbereich mit Beiträgen unterstützen. \*
 
 ###### Art. 28 Angebote der Arbeitgeber
 
@@ -370,7 +370,7 @@ Vorbehalten ist die Regelung gemäss Art. 22 Abs. 6.
 
 ###### Art. 32 Weiterbildungsveranstaltungen der Organisationen von Lehrenden
 
-<sup>1</sup> Die Organisationen der Lehrenden können für Weiterbildungen, welche alle Lehrenden oder diejenigen einzelner Stufen betreffen, an höchstens zwei Unterrichtstagen pro Jahr Veranstaltungen durchführen. Die Lehrenden sind zur Teilnahme verpflichtet. Das Departement Bildung kann Beiträge an die Kosten bewilligen.
+<sup>1</sup> Die Organisationen der Lehrenden können für Weiterbildungen, welche alle Lehrenden oder diejenigen einzelner Stufen betreffen, an höchstens zwei Unterrichtstagen pro Jahr Veranstaltungen durchführen. Die Lehrenden sind zur Teilnahme verpflichtet. Das Departement Bildung und Kultur kann Beiträge an die Kosten bewilligen. \*
 
 # (7.) VII. Übrige Anstellungsbedingungen
 
@@ -556,12 +556,30 @@ Lf. Nr. / Abl. 1085
 | Beschluss | Inkrafttreten | Element | Änderung | Lf. Nr. / Abl. |
 |---|---|---|---|---|
 | 02.06.2008 | 01.01.2009 | Erlass | Erstfassung | 1085 |
+| 11.05.2015 | 01.01.2016 | Art. 3 Abs. 3 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 19 Abs. 3 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 26 Abs. 2 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 26 Abs. 3, c) | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 27 | Titel geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 27 Abs. 1 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 27 Abs. 2 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 27 Abs. 3 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 32 Abs. 1 | geändert | 1287 / 2015, S. 588 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Lf. Nr. / Abl. |
 |---|---|---|---|---|
 | Erlass | 02.06.2008 | 01.01.2009 | Erstfassung | 1085 |
+| Art. 3 Abs. 3 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 19 Abs. 3 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 26 Abs. 2 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 26 Abs. 3, c) | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 27 | 11.05.2015 | 01.01.2016 | Titel geändert | 1287 / 2015, S. 588 |
+| Art. 27 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 27 Abs. 2 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 27 Abs. 3 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 32 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
 
 [^1]: Schulgesetz (bGS 411.0)
 [^2]: PG (bGS 142.21)
