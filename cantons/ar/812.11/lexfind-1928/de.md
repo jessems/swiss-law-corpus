@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "812.11"
 title: "Gesetz über den Spitalverbund Appenzell Ausserrhoden"
 lang: "de"
-version: "2012-01-01"
-source: "https://ar.clex.ch/api/de/texts_of_law/812.11/versions/587/show_as_json"
+version: "2016-01-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/812.11/versions/1044/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1928"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über den Spitalverbund Appenzell Ausserrhoden
 
 (Spitalverbundgesetz; SVARG)
 
-vom 19.09.2011 (Stand 01.01.2012)
+vom 19.09.2011 (Stand 01.01.2016)
 
 Der Kantonsrat von Appenzell Ausserrhoden,
 
@@ -146,9 +146,9 @@ beschliesst:
 
 <sup>2</sup> Er übt die Aufsicht des Kantons über den SVAR aus.
 
-###### Art. 13 Departement Gesundheit
+###### Art. 13 Departement Gesundheit und Soziales \*
 
-<sup>1</sup> Das Departement Gesundheit bereitet die Geschäfte des Regierungsrates vor.
+<sup>1</sup> Das Departement Gesundheit und Soziales bereitet die Geschäfte des Regierungsrates vor. \*
 
 <sup>2</sup> Es beaufsichtigt zuhanden des Regierungsrates die Aufgabenerfüllung des SVAR, insbesondere bezüglich Wirksamkeit, Wirtschaftlichkeit und Rechtmässigkeit der Tätigkeiten des SVAR.
 
@@ -330,12 +330,16 @@ Lf. Nr. / Abl. 1199 / 2011, S. 1104
 | Beschluss | Inkrafttreten | Element | Änderung | Lf. Nr. / Abl. |
 |---|---|---|---|---|
 | 19.09.2011 | 01.01.2012 | Erlass | Erstfassung | 1199 / 2011, S. 1104 |
+| 11.05.2015 | 01.01.2016 | Art. 13 | Titel geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 13 Abs. 1 | geändert | 1287 / 2015, S. 588 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Lf. Nr. / Abl. |
 |---|---|---|---|---|
 | Erlass | 19.09.2011 | 01.01.2012 | Erstfassung | 1199 / 2011, S. 1104 |
+| Art. 13 | 11.05.2015 | 01.01.2016 | Titel geändert | 1287 / 2015, S. 588 |
+| Art. 13 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
 
 [^1]: KV (bGS 111.1)
 [^2]: bGS 811.1
