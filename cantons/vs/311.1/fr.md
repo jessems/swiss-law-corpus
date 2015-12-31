@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "311.1"
 title: "Einführungsgesetz zum Schweizerischen Strafgesetzbuch"
 lang: "fr"
-version: "2015-07-03"
-source: "https://www.lexfind.ch/tolv/96816/fr"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/96818/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19067"
 format: "pdf"
 ---
@@ -1033,22 +1033,10 @@ Règlements communaux
 Dans les limites de la législation fédérale et de l'article 61 de la présente loi,
 les communes sont compétentes pour légiférer sur les contraventions de
 police.
-Art. 61
+Art. 61 7
+Abrogé.
+
 Prostitution de rue
-1
-La prostitution de rue est interdite aux endroits suivants:
-a) dans les rues ayant un caractère prépondérant d'habitation;
-b) aux lieux d'arrêt des transports publics durant les heures d'exploitation;
-c) dans les parcs accessibles au public ainsi que dans leurs environs
-immédiats;
-d) aux alentours des lieux de culte, écoles et hôpitaux.
-2
-Dans son règlement de police, la commune peut, en outre, réglementer les
-lieux, heures et modes d'exercice de la prostitution et édicter des dispositions
-pour lutter contre ses manifestations secondaires fâcheuses.
-3
-Les infractions à ces dispositions sont passibles de la peine prévue à l'article
-199 du code pénal; le tribunal de police est compétent pour en connaître.
 
 Chapitre 6: Dispositions transitoires et finales
 Art. 62
@@ -1062,9 +1050,7 @@ thérapeutique (art. 59 à 61 ou 63 CP).
 2
 Dans l'affirmative, le juge ordonne cette mesure. Dans le cas contraire,
 l'internement se poursuit conformément au nouveau droit.
-
-311.1
-- 19 Art. 63
+Art. 63
 Casier judiciaire cantonal
 Après l'introduction complète du casier judiciaire informatisé, les fiches du
 casier judiciaire cantonal servent exclusivement à l'exécution des peines.
@@ -1073,7 +1059,9 @@ Régime transitoire
 Les dispositions de la présente loi définissant les compétences des autorités
 judiciaires et administratives s'appliquent à l'exécution des jugements pénaux
 prononcés en application de l'ancien droit.
-Art. 65
+
+311.1
+- 19 Art. 65
 Modification du droit en vigueur
 1. La loi d'organisation judiciaire du 27 juin 2000 est modifiée comme il suit:
 (devenu caduc par la loi sur l'organisation de la Justice du 11 février 2009 ;
@@ -1119,9 +1107,7 @@ de libération conditionnelle du 26 mars 1997;
 e) le règlement concernant l'examen des condamnés présentant un risque
 accru du 9 avril 1997;
 f) le règlement sur le patronage du 14 octobre 1992;
-
-311.1
-- 20 g) l'ordonnance d'application de l'ordonnance 3 relative au code pénal suisse
+g) l'ordonnance d'application de l'ordonnance 3 relative au code pénal suisse
 sur le travail d'intérêt général (OTIG) du 18 août 1999.
 2
 L'article 68 alinéa 2 de la présente loi demeure réservé.
@@ -1133,7 +1119,9 @@ les dispositions d'exécution nécessaires.
 2
 Jusqu'à l'entrée en vigueur des ordonnances et règlements prévus par la
 présente loi, demeurent en force, dans la mesure où leurs dispositions ne
-contreviennent pas aux règles susmentionnées, les ordonnances et règlements
+
+311.1
+- 20 contreviennent pas aux règles susmentionnées, les ordonnances et règlements
 du Conseil d'Etat adoptés en exécution de la loi d'application du code pénal
 suisse du 16 mai 1990.
 Art. 69
@@ -1155,64 +1143,56 @@ Intitulé et modifications
 Loi d'application du code pénal suisse
 1
 
+Publication
+RO/VS 2006, 24;
+320
+BO No 45/2008
+
 Nouvelle teneur selon ch. II de la
 modification du 9.10.2008 de la loi sur
 l'organisation des Conseils et les rapports entre
 les pouvoirs
 2
 Nouvelle teneur selon l'art. 47 ch. 5 de la loi
+BO No 13/2009
 d'application du code de procédure pénale
+26/2010
 suisse du 11.02.2009
 3
 Nouvelle teneur selon ch. III de la loi
+BO No 39/2012
 modifiant le droit applicable à la poursuite et
 au jugement des contraventions de droit
 cantonal et communal, et au prononcé des
 amendes d'ordre du 13.09.2012
 4
 Nouvelle teneur selon le décret du 13.12.2012
+BO No 51/2012
 (valable jusqu'au 31.12.2017)
+5
+Modification du 13 novembre 2014
+BO No 51/2014; BO
+No 4/2015
+6
+Modification du 12 mars 2015
+BO No 14/2015; BO
+No 27/2015
+7
+Modification (Loi sur la prostitution (LProst) BO No 14/2015; BO
+du 12 mars 2015, art. 34)
+No 40/2015
 
-Publication
-RO/VS 2006, 24;
-320
-BO No 45/2008
+Powered by TCPDF (www.tcpdf.org)
 
 Entrée en
 vigueur
 1.01.2007
 1.03.2009
 
-BO No 13/2009
-26/2010
-
 1.01.2011
-
-BO No 39/2012
-
 1.01.2013
 
-BO No 51/2012
-
 1.01.2013
-
-311.1
-- 21 -
-
-Powered by TCPDF (www.tcpdf.org)
-
-5
-
-Modification du 13 novembre 2014
-
-6
-
-Modification du 12 mars 2015
-
-BO No 51/2014; BO
-No 4/2015
-BO No 14/2015; BO
-No 27/2015
-
 01.01.2015
 03.07.2015
+01.01.2016
