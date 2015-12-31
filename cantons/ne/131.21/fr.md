@@ -3,26 +3,30 @@ jurisdiction: "NE"
 number: "131.21"
 title: "Arrêté fixant les émoluments prévus par la loi sur le droit de cité neuchâtelois à percevoir par l'Etat et les communes"
 lang: "fr"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/60591/fr"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/60592/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11467"
 format: "pdf"
 ---
 
 131.21
-19
-novembre
-2014
+6
+juillet
+2015
 
 Arrêté
 fixant les émoluments prévus par la loi sur le droit de cité
 neuchâtelois à percevoir par l'Etat et les communes
 
+Etat au
+er
+1 janvier 2016
+
 Le Conseil d’Etat de la République et Canton de Neuchâtel,
 vu l'article 65 de la loi sur le droit de cité neuchâtelois (LDCN), du 7 novembre
 19551);
 sur la proposition du conseiller d'Etat, chef du Département de la justice, de la
-sécurité et des finances,
+sécurité et de la culture,
 arrête:
 
 Emoluments
@@ -43,12 +47,12 @@ Naturalisation ordinaire
 Demande individuelle de personnes
 célibataires âgées de moins de 20 ans ..........
 
-300.–
+500.–
 
 100.–
 
-1.070.–
-1.170.–
+1.270.–
+1.370.–
 
 150.–
 150.–
@@ -56,8 +60,8 @@ célibataires âgées de moins de 20 ans ..........
 Demande individuelle avec ou sans enfant ....
 Demande de couple avec ou sans enfant ……
 
-920.–
-1.020.–
+1.120.–
+1.220.–
 
 100.–
 150.–
@@ -70,7 +74,7 @@ Agrégation ....................................................
 
 Libération .....................................................
 
-200.–
+350.–
 
 Naturalisation ordinaire (1ère génération)
 Demande individuelle avec ou sans enfant ....
@@ -86,11 +90,11 @@ sans enfant) ou de couple (avec ou sans enfant).
 2
 
 S'ajoutent à cet émolument les frais d'enquête complémentaire et les frais de
-reconsidération de décision communale ou cantonale, facturés à 100 francs
-par heure, minimum 200 francs pour les frais de reconsidération de décision.
+reconsidération de décision communale et cantonale, facturés à 100 francs par
+heure, minimum 200 francs pour les frais de reconsidération de décision.
 o
 
-FO 2014 N 47
+FO 2015 N 27
 1)
 RSN 131.0
 
@@ -110,13 +114,13 @@ Les émoluments sont à la charge de la personne qui sollicite l'acte.
 Ils sont perçus au dépôt de la demande de naturalisation ou de
 reconsidération et ne sont, en aucun cas, même partiellement, remboursables.
 Art. 3 L'arrêté fixant les émoluments prévus par la loi sur le droit de cité
-neuchâtelois à percevoir par l'Etat et les communes, du 21 décembre 20112),
+neuchâtelois à percevoir par l'Etat et les communes, du 19 novembre 20142),
 est abrogé.
 Art. 4
 
 1
 
-Le présent arrêté entre en vigueur le 1er janvier 2015.
+Le présent arrêté entre en vigueur au 1er janvier 2016.
 
 2
 
@@ -127,4 +131,4 @@ neuchâteloise.
 
 2
 
-FO 2011 N° 51
+FO 2015 N° 27
