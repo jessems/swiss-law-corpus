@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "350.500"
 title: "Gesetz über den Justizvollzug im Kanton Graubünden"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/51985/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/51988/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9811"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Gesetz über den Justizvollzug im Kanton Graubünden
 (Justizvollzugsgesetz; JVG)
-Vom 27. August 2009 (Stand 1. Januar 2013)
+Vom 27. August 2009 (Stand 1. Januar 2016)
 
 Der Grosse Rat des Kantons Graubünden1),
 gestützt auf Art. 31 der Kantonsverfassung2),
@@ -123,11 +123,9 @@ aus einer Verwertung fällt dem Kanton zu.
 Art. 7 *
 Kostentragung
 1
-Die Kosten des Vollzugs der Freiheitsstrafen gehen zu Lasten des Kantons.
+Die Kosten des Vollzugs von Freiheitsstrafen und strafrechtlichen Massnahmen gehen zu Lasten des Kantons, soweit nicht die Betroffenen oder Dritte für die Bezahlung aufkommen. *
 2
-Die Kosten des Vollzugs von Massnahmen gehen zu Lasten der Gemeinde, in der
-die Betroffenen ihren letzten Wohnsitz oder Aufenthalt hatten, soweit nicht die
-Betroffenen oder Dritte für die Bezahlung aufkommen.
+…*
 3
 Verurteilte in günstigen finanziellen Verhältnissen können durch das urteilende Gericht oder durch das Amt zu Beiträgen an die Vollzugskosten verpflichtet werden.
 Art. 8
@@ -783,6 +781,8 @@ Beschluss
 16.06.2010
 07.12.2011
 07.12.2011
+18.11.2014
+18.11.2014
 
 Inkrafttreten
 01.01.2010
@@ -797,6 +797,8 @@ Inkrafttreten
 01.01.2011
 01.01.2013
 01.01.2013
+01.01.2016
+01.01.2016
 
 Element
 Erlass
@@ -811,6 +813,8 @@ Art. 18
 Art. 20 Abs. 2
 Art. 13 Abs. 1, i)
 Art. 17 Abs. 4
+Art. 7 Abs. 1
+Art. 7 Abs. 2
 
 Änderung
 Erstfassung
@@ -825,6 +829,8 @@ totalrevidiert
 geändert
 geändert
 geändert
+geändert
+aufgehoben
 
 AGS Fundstelle
 2010, 2403
@@ -835,7 +841,8 @@ AGS Fundstelle
 2010, 2403
 2010, 2403
 2010, 2403
--
+2014-031
+2014-031
 
 17
 
@@ -847,6 +854,8 @@ Erlass
 Art. 5 Abs. 3
 Art. 5 Abs. 4
 Art. 7
+Art. 7 Abs. 1
+Art. 7 Abs. 2
 Art. 13 Abs. 1, c)
 Art. 13 Abs. 1, i)
 Art. 16
@@ -863,6 +872,8 @@ Beschluss
 16.06.2010
 16.06.2010
 16.06.2010
+18.11.2014
+18.11.2014
 16.06.2010
 07.12.2011
 16.06.2010
@@ -877,6 +888,8 @@ Inkrafttreten
 01.01.2011
 01.01.2011
 01.01.2011
+01.01.2016
+01.01.2016
 01.01.2011
 01.01.2013
 01.01.2011
@@ -892,6 +905,8 @@ geändert
 eingefügt
 totalrevidiert
 geändert
+aufgehoben
+geändert
 geändert
 totalrevidiert
 geändert
@@ -904,6 +919,8 @@ AGS Fundstelle
 2010, 2403
 2010, 2403
 2010, 2403
+2014-031
+2014-031
 2010, 2403
 2010, 2403
 2010, 2403
