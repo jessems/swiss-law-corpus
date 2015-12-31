@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "861.41"
 title: "Verordnung zum Sozialhilfegesetz"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/113866/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/113871/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20984"
 format: "pdf"
 ---
@@ -16,11 +16,11 @@ Kanton Zug
 Verordnung
 zum Sozialhilfegesetz
 (Sozialhilfeverordnung)
-Vom 20. Dezember 1983 (Stand 1. Januar 2015)
+Vom 20. Dezember 1983 (Stand 1. Januar 2016)
 
 Der Regierungsrat des Kantons Zug,
-in Vollziehung des Gesetzes über die Sozialhilfe im Kanton Zug (Sozialhilfegesetz, SHG) vom 16. Dezember 19821), gestützt auf § 47 Bst. d der
-Kantonsverfassung2),
+in Vollziehung des Gesetzes über die Sozialhilfe im Kanton Zug (Sozialhilfegesetz, SHG) vom 16. Dezember 19821), gestützt auf § 47 Abs. 1 Bst. d
+der Kantonsverfassung2), *
 beschliesst:
 
 1. Organisation
@@ -161,58 +161,47 @@ bis 10 Prozent
 
 4
 
-Für Erwerbstätige zwischen dem vollendeten 16. und dem vollendeten
-25. Altersjahr betragen die Einkommensfreibeträge die Hälfte des Betrags
-nach Abs. 3.
+Für Erwerbstätige bis zum vollendeten 25. Altersjahr betragen die Einkommensfreibeträge die Hälfte des Betrags nach Abs. 3. *
 § 9b *
 Integrationszulage während der Dauer von Lehrverhältnissen
 1
-Zwischen dem vollendeten 16. und dem vollendeten 25. Altersjahr wird
-während der Dauer eines Lehrverhältnisses eine Integrationszulage ausbezahlt.
-
-3
-
-861.41
+Bis zum vollendeten 25. Altersjahr wird während der Dauer eines Lehrverhältnisses eine Integrationszulage ausbezahlt.
+*
 2
-
 Die Integrationszulage beträgt:
 a) im 1. Lehrjahr: 150 Franken
 b) im 2. Lehrjahr: 200 Franken
-c) im 3. Lehrjahr: 250 Franken
-d) im 4. Lehrjahr: 300 Franken
+3
+
+861.41
+c)
+d)
+
+im 3. Lehrjahr: 250 Franken
+im 4. Lehrjahr: 300 Franken
+
 § 9c *
 Integrationszulage für Nichterwerbstätige
 1
-Nichterwerbstätige, die namentlich an einem Integrations-, Beschäftigungs- oder Qualifikationsprogramm teilnehmen oder ein Praktikum absolvieren (Integrationsleistung), erhalten eine Integrationszulage.
+Nichterwerbstätige, die namentlich an einem Integrations-, Beschäftigungs- oder Qualifikationsprogramm teilnehmen oder ein Praktikum absolvieren oder die sich besonders um ihre soziale Integration bemühen, erhalten eine Integrationszulage. *
 2
 Die Integrationszulage beträgt:
-a) mindestens 150 Franken und höchstens 300 Franken monatlich;
-b) für Nichterwerbstätige zwischen dem vollendeten 16. und dem vollendeten 25. Altersjahr die Hälfte des Betrags nach Abs. 2 Bst. a.
+a) * mindestens 100 Franken und höchstens 300 Franken monatlich;
+b) * für Nichterwerbstätige bis zum vollendeten 25. Altersjahr die Hälfte
+des Betrags nach Abs. 2 Bst. a.
 § 9d *
-Integrationszulage für nichterwerbstätige Alleinerziehende
-1
-Alleinerziehende, die wegen ihrer Betreuungsaufgaben weder eine Erwerbstätigkeit ausüben noch eine Integrationsleistung erbringen können, erhalten eine Integrationszulage von 200 Franken monatlich.
-2
-Die Zulage wird bis zum vollendeten 3. Altersjahr des Kindes ausgerichtet.
-3
-Bei nachweislich erhöhtem Betreuungsaufwand des Kindes wird die Zulage bis maximal zum vollendeten 6. Altersjahr ausgerichtet.
+
+…
+
 § 9e *
-Minimale Integrationszulage
-1
-Nichterwerbstätige, die trotz nachgewiesenen Bemühungen nicht in der
-Lage sind, eine Integrationsleistung zu erbringen, erhalten eine minimale
-Integrationszulage von 100 Franken monatlich.
-2
-Für Nichterwerbstätige zwischen dem vollendeten 16. und dem vollendeten 25. Altersjahr beträgt die minimale Integrationszulage 50 Franken monatlich.
+
+…
+
 § 9f *
 Berücksichtigung der Integrationszulagen
 1
 Ist das Einkommen einer Person höher als deren Bedarf zuzüglich Einkommensfreibetrag und Integrationszulagen, sind Unterstützungsleistungen
 ausgeschlossen.
-
-4
-
-861.41
 § 9g *
 
 Obergrenze der kumulierten Einkommensfreibeträge und
@@ -228,7 +217,12 @@ Unterstützungsleistungen
 1
 Die zuständige Behörde erteilt im Einzelfall Auflagen und Weisungen zur
 Sicherstellung der zweckmässigen Verwendung von Unterstützungsleistungen und zum Schutz der Angehörigen.
+
+4
+
+861.41
 2
+
 Bei der Unterstützung von Familien mit einem oder mehreren Kindern
 kann insbesondere die Hinterlegung von Motorfahrzeug-Kontrollschildern
 verlangt werden, wenn der Betrieb des Motorfahrzeuges eine zweckwidrige
@@ -251,15 +245,7 @@ Die Nothilfe umfasst die Mittel und Betreuung, die in zeitlicher und sachlicher 
 Sie wird grundsätzlich in Form von Sachleistungen wie Obdach, Nahrung,
 Kleidung, medizinischer Notversorgung und Beratung ausgerichtet. Statt
 einzelner Sachleistungen können ausnahmsweise auch Geldzahlungen geleistet werden.
-1)
-
-BGS 861.42
-
-5
-
-861.41
 4
-
 Die Art, der Umfang und die Dauer der Nothilfe richten sich im Einzelnen
 nach den jeweils geltenden Empfehlungen der Konferenz der kantonalen
 Sozialdirektoren und Sozialdirektorinnen (SODK).
@@ -274,7 +260,15 @@ Unterstützung wird in der Regel in Form von Geldleistungen ausgerichtet. *
 Besteht Gefahr, dass Unterstützung nicht zweckentsprechend verwendet
 wird, so kann sie auf andere Weise, insbesondere in der Form von direkten
 Zahlungen an Dritte, gewährt werden.
+1)
+
+BGS 861.42
+
+5
+
+861.41
 3
+
 Bei stationärer Unterbringung sind subsidiäre oder definitive Gutsprachen
 zu erteilen, soweit die Kostendeckung nicht aus eigenen Mitteln (§ 19 SHG,
 § 5 SHV) gesichert ist. Zahlungen haben direkt an die betreffende Institution zu erfolgen.
@@ -300,17 +294,16 @@ Der Empfänger von Unterstützung hat im Sinne von § 25 Abs. 4 SHG unterschrift
 Zuständigkeit
 1
 Wurden einem Bedürftigen nacheinander von mehreren Gemeinden Unterstützungen ausgerichtet, so hat in der Regel die letztunterstützende Gemeinde die Rückerstattungsforderungen geltend zu machen.
-6
-
-861.41
 2
-
 Ist in einem Fall auch der Kanton für Rückerstattungsforderungen zuständig (§ 30 Abs. 2 Bst. f SHG), so verständigt er sich mit der letztunterstützenden Gemeinde.
 § 15 *
 
 …
 
 5. Heimaufenthalte
+
+6
+
 § 16 *
 
 …
@@ -319,6 +312,7 @@ Ist in einem Fall auch der Kanton für Rückerstattungsforderungen zuständig (�
 
 …
 
+861.41
 § 18 *
 
 …
@@ -354,19 +348,16 @@ Aufzuhebender Erlass
 1
 Auf den Zeitpunkt des Inkrafttretens dieser Verordnung ist die Vollziehungsverordnung zum Gesetz über das Armenwesen vom 30. Mai 19471)
 aufgehoben.
-1)
-
-GS 15, 545
-
-7
-
-861.41
 § 26
 Inkrafttreten
 1
 Diese Verordnung tritt am 1. Januar 1984 in Kraft.
 
-8
+1)
+
+GS 15, 545
+
+7
 
 861.41
 
@@ -409,6 +400,8 @@ Beschluss
 23.09.2014
 23.09.2014
 
+8
+
 Inkrafttreten
 01.01.1984
 01.01.1999
@@ -561,8 +554,6 @@ GS 2014/053
 GS 2014/053
 GS 2014/053
 
-9
-
 861.41
 Beschluss
 23.09.2014
@@ -573,8 +564,14 @@ Beschluss
 23.09.2014
 23.09.2014
 23.09.2014
-
-10
+15.12.2015
+15.12.2015
+15.12.2015
+15.12.2015
+15.12.2015
+15.12.2015
+15.12.2015
+15.12.2015
 
 Inkrafttreten
 01.01.2015
@@ -585,6 +582,14 @@ Inkrafttreten
 01.01.2015
 01.01.2015
 01.01.2015
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 
 Element
 § 9c
@@ -595,6 +600,14 @@ Element
 Titel 2.2.
 § 9h
 Titel 2.3.
+Ingress
+§ 9a Abs. 4
+§ 9b Abs. 1
+§ 9c Abs. 1
+§ 9c Abs. 2, a)
+§ 9c Abs. 2, b)
+§ 9d
+§ 9e
 
 Änderung
 eingefügt
@@ -605,6 +618,14 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
 
 GS Fundstelle
 GS 2014/053
@@ -615,12 +636,23 @@ GS 2014/053
 GS 2014/053
 GS 2014/053
 GS 2014/053
+GS 2015/066
+GS 2015/066
+GS 2015/066
+GS 2015/066
+GS 2015/066
+GS 2015/066
+GS 2015/066
+GS 2015/066
+
+9
 
 861.41
 
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+Ingress
 §1
 § 1 Abs. 2
 § 1 Abs. 3
@@ -640,25 +672,27 @@ Titel 2.
 §9
 Titel 2.1.
 § 9a
+§ 9a Abs. 4
 § 9b
+§ 9b Abs. 1
 § 9c
+§ 9c Abs. 1
+§ 9c Abs. 2, a)
+§ 9c Abs. 2, b)
 § 9d
+§ 9d
+§ 9e
 § 9e
 § 9f
 § 9g
 Titel 2.2.
 § 9h
-Titel 2.3.
-§ 10 Abs. 1
-§ 10 Abs. 5
-§ 11 Abs. 1
-§ 12
-§ 13 Abs. 2
-§ 15
-§ 16
+
+10
 
 Beschluss
 20.12.1983
+15.12.2015
 09.12.1998
 09.12.1998
 27.11.2007
@@ -678,25 +712,25 @@ Beschluss
 23.09.2014
 23.09.2014
 23.09.2014
+15.12.2015
+23.09.2014
+15.12.2015
+23.09.2014
+15.12.2015
+15.12.2015
+15.12.2015
+23.09.2014
+15.12.2015
+23.09.2014
+15.12.2015
 23.09.2014
 23.09.2014
 23.09.2014
 23.09.2014
-23.09.2014
-23.09.2014
-23.09.2014
-23.09.2014
-23.09.2014
-27.11.2007
-27.01.2009
-27.11.2007
-27.11.2007
-27.11.2007
-27.11.2007
-16.11.2010
 
 Inkrafttreten
 01.01.1984
+01.01.2016
 01.01.1999
 01.01.1999
 01.01.2008
@@ -716,25 +750,25 @@ Inkrafttreten
 01.01.2015
 01.01.2015
 01.01.2015
+01.01.2016
+01.01.2015
+01.01.2016
+01.01.2015
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2015
+01.01.2016
+01.01.2015
+01.01.2016
 01.01.2015
 01.01.2015
 01.01.2015
 01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2008
-01.07.2009
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2011
 
 Änderung
 Erstfassung
+geändert
 Titel geändert
 geändert
 aufgehoben
@@ -754,25 +788,25 @@ totalrevidiert
 Titel geändert
 eingefügt
 eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
+geändert
 eingefügt
 geändert
 eingefügt
 geändert
-totalrevidiert
+geändert
+geändert
+eingefügt
 aufgehoben
+eingefügt
 aufgehoben
-aufgehoben
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 
 GS Fundstelle
 GS 22, 437
+GS 2015/066
 GS 26, 251
 GS 26, 251
 GS 29, 475
@@ -792,27 +826,32 @@ GS 29, 475
 GS 2014/053
 GS 2014/053
 GS 2014/053
+GS 2015/066
+GS 2014/053
+GS 2015/066
+GS 2014/053
+GS 2015/066
+GS 2015/066
+GS 2015/066
+GS 2014/053
+GS 2015/066
+GS 2014/053
+GS 2015/066
 GS 2014/053
 GS 2014/053
 GS 2014/053
 GS 2014/053
-GS 2014/053
-GS 2014/053
-GS 2014/053
-GS 2014/053
-GS 2014/053
-GS 29, 475
-GS 30, 99
-GS 29, 475
-GS 29, 475
-GS 29, 475
-GS 29, 475
-GS 30, 691
-
-11
 
 861.41
 Element
+Titel 2.3.
+§ 10 Abs. 1
+§ 10 Abs. 5
+§ 11 Abs. 1
+§ 12
+§ 13 Abs. 2
+§ 15
+§ 16
 § 17
 § 18
 § 19
@@ -822,9 +861,15 @@ Element
 § 23
 § 24
 
-12
-
 Beschluss
+23.09.2014
+27.11.2007
+27.01.2009
+27.11.2007
+27.11.2007
+27.11.2007
+27.11.2007
+16.11.2010
 27.11.2007
 27.11.2007
 27.11.2007
@@ -835,6 +880,14 @@ Beschluss
 16.11.2010
 
 Inkrafttreten
+01.01.2015
+01.01.2008
+01.07.2009
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2011
 01.01.2008
 01.01.2008
 01.01.2008
@@ -845,6 +898,14 @@ Inkrafttreten
 01.01.2011
 
 Änderung
+eingefügt
+geändert
+eingefügt
+geändert
+totalrevidiert
+aufgehoben
+aufgehoben
+aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
@@ -855,6 +916,14 @@ aufgehoben
 aufgehoben
 
 GS Fundstelle
+GS 2014/053
+GS 29, 475
+GS 30, 99
+GS 29, 475
+GS 29, 475
+GS 29, 475
+GS 29, 475
+GS 30, 691
 GS 29, 475
 GS 29, 475
 GS 29, 475
@@ -863,3 +932,5 @@ GS 30, 691
 GS 30, 691
 GS 30, 691
 GS 30, 691
+
+11
