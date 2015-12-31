@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "411.13"
 title: "Weisungen zu Aufgaben und Anstellung der Schulleitungen der Volksschulen"
 lang: "de"
-version: "2012-08-01"
-source: "https://www.lexfind.ch/tolv/9543/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/9544/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2664"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Weisungen
 zu Aufgaben und Anstellung der
 Schulleitungen der Volksschulen
 (Weisungen Schulleitung Volksschule)
-vom 1. Mai 2012 (Stand 1. August 2012)
+vom 1. Mai 2012 (Stand 1. Januar 2016)
 
 Der Regierungsrat von Appenzell Ausserrhoden,
 gestützt auf Art. 33 Abs. 7 der Verordnung vom 26. März 2001 zum Gesetz
@@ -57,7 +57,7 @@ die Förderung der pädagogischen Zusammenarbeit der Lehrenden.
 
 1)
 
-bGS 411.1 Art. 33 abs. 7
+bGS 411.1 Art. 33 Abs. 7
 Art. 33 Abs. 1 Schulverordnung, bGS 411.1
 * vgl. Änderungstabelle am Schluss des Erlasses
 Lf. Nr. / Abl. 1220 / 2012, S. 562
@@ -122,7 +122,7 @@ das Erstellen eines Finanzplanes im Auftrag der Behörden.
 Art. 23 Anstellungsverordnung Volksschule, bGS 412.21 Art. 23
 Art. 25 Anstellungsverordnung Volksschule, bGS 412.21 Art. 25
 3)
-Insb. Art. 19 Abs. 2 Schulverordnung, bGS 412.21 Art. 19 abs. 2 und Art. 8 Abs. 1
+Insb. Art. 19 Abs. 2 Schulverordnung, bGS 412.21 Art. 19 Abs. 2 und Art. 8 Abs. 1
 und Art. 9 Abs. 1 Weisungen zur Art der Beurteilung der Lernenden vom 28. August
 2001 / 18. September 2001
 2)
@@ -153,8 +153,8 @@ Anforderungen
 Schulleiterinnen und Schulleiter verfügen über eine pädagogische Grundausbildung, Unterrichtserfahrung sowie über eine anerkannte Schulleitungsausbildung, welche dem Profil der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren1) entspricht.
 2
 
-Ausnahmen bedürfen einer Genehmigung des Departements Bildung.
-
+Ausnahmen bedürfen einer Genehmigung des Departements Bildung und
+Kultur. *
 Art. 6
 
 Mitarbeitende der Schulleiterin oder des Schulleiters
@@ -179,30 +179,33 @@ Kriterien für die Festlegung des Stellenumfangs der Schulleitung
 Der Stellenumfang der Schulleitung richtet sich nach Art. 33 Abs. 3 der
 Schulverordnung2) und beinhaltet die Beschäftigungsgrade der Schulleiterin
 oder des Schulleiters und der unterstellten Mitarbeitenden nach Art. 6.
+
+1)
+
+2)
+
+Profil für Zusatzausbildungen Schulleitung vom 29. Oktober 2009 (Rechtssammlung
+der EDK, Nr. 4.2.2.7.3
+Art. 33 Abs. 1 Schulverordnung, bGS 411.1 Art. 33 Abs. 1
+
+3
+
+411.13
+
+Ausserrhodische Gesetzessammlung
+
 2
 
 Die Gemeinden legen den Stellenumfang der Schulleitung unter Beachtung
 des Minimalwertes (Art. 8) nach den folgenden Kriterien fest:
 a)
-1)
-
-2)
-
-Grösse der Schule (Anzahl Lernende und Lehrende);
-
-Profil für Zusatzausbildungen Schulleitung vom 29. Oktober 2009 (Rechtssammlung
-der EDK, Nr. 4.2.2.7.3
-Art. 33 Abs. 1 Schulverordnung, bGS 411.1 Art. 33 abs. 1
-
-3
-
-411.13
 b)
 
 c)
 
 3
 
+Grösse der Schule (Anzahl Lernende und Lehrende);
 Komplexität der von einer Schulleiterin oder einem Schulleiter geführten Schuleinheit (insb. unterrichtete Schulstufen, Anzahl der betreuten
 Gemeinden);
 Aufgaben und Verantwortung in kommunalen Projektvorhaben. Übersteigt die Projektarbeit den zeitlichen Rahmen des Berufsauftrags, soll
@@ -213,8 +216,6 @@ Der Stellenumfang ist periodisch zu überprüfen.
 
 Art. 8
 1
-
-Ausserrhodische Gesetzessammlung
 
 Minimalwert für den Stellenumfang der Schulleitung
 
@@ -240,30 +241,24 @@ Der minimale Stellenumfang ist spätestens dann anzupassen, wenn die
 Vorgaben nach Abs. 1 mehr als 5 % unterschritten werden. Massgebend
 sind die Durchschnittswerte der letzten drei Jahre.
 Art. 9
+1
 
 Anstellung
 
-1
-
 Erteilen Schulleiterinnen oder Schulleiter nebst ihrer Schulleitungsfunktion
 auch Unterricht, so werden für die beiden Arbeitsbereiche separate Arbeitsverträge abgeschlossen.
-2
-
-Sind Lehrende als Mitarbeitende der Schulleiterin oder des Schulleiters
-nach Art. 6 tätig, so kann dies mit einer Verschiebung der Arbeitszeiten zwischen Aufgabenbereichen1) oder einer separaten schriftlichen Vereinbarung2) entschädigt werden.
-
-1)
-2)
 
 4
-
-Art. 18 Abs. 4 Anstellungsverordnung Volksschule, bGS 412.21 Art. 18 abs. 4
-Art. 18 Abs. 5 Anstellungsverordnung Volksschule, bGS 412.21 Art. 18 abs. 5
 
 Ausserrhodische Gesetzessammlung
 
 411.13
 
+2
+
+Sind Lehrende als Mitarbeitende der Schulleiterin oder des Schulleiters
+nach Art. 6 tätig, so kann dies mit einer Verschiebung der Arbeitszeiten zwischen Aufgabenbereichen1) oder einer separaten schriftlichen Vereinbarung2)
+entschädigt werden.
 3
 
 Die Summe der Beschäftigungsgrade von Lehrenden nach Abs. 2 beträgt
@@ -300,21 +295,27 @@ der Berufserfahrung der Schulleiterin oder des Schulleiters.
 Im Anhang werden Empfehlungen für die konkrete Festlegung der Besoldungshöhe gemacht.
 Art. 11
 
-Zusammenarbeit mit dem Departement Bildung
+Zusammenarbeit mit dem Departement Bildung und Kultur *
 
 1
 
-Die Mitarbeitenden der zuständigen Stellen des Departements Bildung unterstützen die Schulleitungen im Rahmen ihrer Zuständigkeit und den verfügbaren Ressourcen in pädagogischen, organisatorischen, personellen und
-rechtlichen Fragen.
+Die Mitarbeitenden der zuständigen Stellen des Departements Bildung und
+Kulturunterstützen die Schulleitungen im Rahmen ihrer Zuständigkeit und
+den verfügbaren Ressourcen in pädagogischen, organisatorischen, personellen und rechtlichen Fragen. *
 2
 
 Es finden regelmässig Zusammenkünfte zwischen den Schulleitungen und
-den zuständigen Mitarbeitenden des Departements Bildung statt. Sie dienen
-dem Informationsaustausch sowie der Beratung und Unterstützung. Das Departement Bildung erstellt ein Konzept.
+den zuständigen Mitarbeitenden des Departements Bildung und Kultur statt.
+Sie dienen dem Informationsaustausch sowie der Beratung und Unterstützung. Das Departement Bildung und Kultur erstellt ein Konzept. *
 3
 
-Das Departement Bildung kann die Teilnahme an Anlässen nach Abs. 2 als
-obligatorisch erklären.
+Das Departement Bildung und Kultur kann die Teilnahme an Anlässen nach
+Abs. 2 als obligatorisch erklären. *
+1)
+2)
+
+Art. 18 Abs. 4 Anstellungsverordnung Volksschule, bGS 412.21 Art. 18 Abs. 4
+Art. 18 Abs. 5 Anstellungsverordnung Volksschule, bGS 412.21 Art. 18 Abs. 5
 
 5
 
@@ -327,7 +328,7 @@ Ausserrhodische Gesetzessammlung
 
 1
 
-Ausbildungen, welche Schulleiterinnen oder Schulleitern gemäss altrechtlicher Bestimmung1) anerkannt wurden, gelten für die betreffenden Personen
+Ausbildungen, welche Schulleiterinnen oder Schulleitern gemäss altrechtlicher Bestimmung3) anerkannt wurden, gelten für die betreffenden Personen
 weiterhin als anerkannt.
 2
 
@@ -349,11 +350,95 @@ Inkrafttreten
 
 Diese Weisungen treten am 1. August 2012 in Kraft.
 
-1)
+3)
 
 Weisungen zur Schaffung von Schulleitungen vom 18. September 2001
 
 6
+
+Ausserrhodische Gesetzessammlung
+
+411.13
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+11.05.2015
+11.05.2015
+11.05.2015
+11.05.2015
+11.05.2015
+
+Inkrafttreten
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+
+Element
+Art. 5 Abs. 2
+Art. 11
+Art. 11 Abs. 1
+Art. 11 Abs. 2
+Art. 11 Abs. 3
+
+Änderung
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+
+Lf. Nr. / Abl.
+1287 / 2015, S. 588
+1287 / 2015, S. 588
+1287 / 2015, S. 588
+1287 / 2015, S. 588
+1287 / 2015, S. 588
+
+7
+
+411.13
+
+Ausserrhodische Gesetzessammlung
+
+Änderungstabelle - Nach Artikel
+Element
+Art. 5 Abs. 2
+Art. 11
+Art. 11 Abs. 1
+Art. 11 Abs. 2
+Art. 11 Abs. 3
+
+8
+
+Beschluss
+11.05.2015
+11.05.2015
+11.05.2015
+11.05.2015
+11.05.2015
+
+Inkrafttreten
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+
+Änderung
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+
+Lf. Nr. / Abl.
+1287 / 2015, S. 588
+1287 / 2015, S. 588
+1287 / 2015, S. 588
+1287 / 2015, S. 588
+1287 / 2015, S. 588
 
 Anhang
 
