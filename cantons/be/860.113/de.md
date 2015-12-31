@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "860.113"
 title: "Verordnung über die Angebote zur sozialen Integration"
 lang: "de"
-version: "2015-08-01"
-source: "https://www.lexfind.ch/tolv/102624/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/102631/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19855"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über die Angebote zur sozialen Integration (ASIV)
-vom 02.11.2011 (Stand 01.08.2015)
+vom 02.11.2011 (Stand 01.01.2016)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 71a Absatz 2 des Gesetzes vom 11. Juni 2001 über die öffentliche Sozialhilfe (Sozialhilfegesetz, SHG)1),
@@ -29,8 +29,7 @@ Gegenstand
 Diese Verordnung regelt die Bereitstellung von Leistungsangeboten der institutionellen Sozialhilfe zur sozialen Integration in den Bereichen der familienergänzenden Kinderbetreuung und der offenen Kinder- und Jugendarbeit.
 2
 
-Sie legt die Voraussetzungen fest, welche die bereitgestellten Angebote erfüllen müssen, damit die Aufwendungen zum Lastenausgleich zugelassen werden
-können.
+Sie legt die Voraussetzungen fest, welche die bereitgestellten Angebote erfüllen müssen, damit die Aufwendungen zum Lastenausgleich zugelassen werden können.
 3
 
 Diese Verordnung begründet keinen Rechtsanspruch auf Leistungen, die in
@@ -57,9 +56,9 @@ BSG 213.223
 11-133
 2)
 
-2
-
 860.113
+
+2
 
 2
 
@@ -125,7 +124,8 @@ Die Bestimmungen dieses Abschnitts sollen sicherstellen, dass Kinder in Angebote
 2
 
 Sie gelten für Kindertagesstätten und Tagesfamilienorganisationen, die mit
-Beiträgen von Kanton und Gemeinden über den Lastenausgleich finanziert werden.
+Beiträgen von Kanton und Gemeinden über den Lastenausgleich finanziert
+werden.
 Art. 7
 Wirkungsziele
 1
@@ -157,8 +157,7 @@ a
 Vorrang haben Kinder von Eltern, die zur Existenzsicherung erwerbstätig
 sein müssen, und Kinder, die aufgrund der sozialen Situation im Elternhaus dringend eine familienergänzende Betreuung benötigen.
 b
-Falls darüber hinaus Plätze vorhanden sind, können Kinder aufgenommen
-werden, die wegen der Erwerbstätigkeit der Eltern oder für ihre soziale Integration eine familienergänzende Betreuung benötigen.
+Falls darüber hinaus Plätze vorhanden sind, können Kinder aufgenommen werden, die wegen der Erwerbstätigkeit der Eltern oder für ihre soziale Integration eine familienergänzende Betreuung benötigen.
 3
 Kinder aus andern Kantonen sind nur aufzunehmen, wenn die Plätze nicht mit
 Kindern aus bernischen Gemeinden besetzt werden können.
@@ -167,9 +166,9 @@ Kindern aus bernischen Gemeinden besetzt werden können.
 Die Gemeinden stellen sicher, dass bei Aufnahme von Kindern mit Wohnsitz
 ausserhalb des Kantons für diese mindestens die Vollkosten bezahlt werden.
 
-4
-
 860.113
+
+4
 
 Art. 9
 2. Altersgruppen
@@ -224,16 +223,8 @@ unterstehen der Aufsicht dieses Amts, auch wenn sie zusätzlich über Plätze
 verfügen, die über den Lastenausgleich finanziert werden.
 4
 
-Tagesfamilienorganisationen
+Tagesfamilienorganisationen unterstehen der Aufsicht der zuständigen
 Gemeinde.
-
-unterstehen
-
-der Aufsicht
-
-der
-
-zuständigen
 
 5
 
@@ -286,9 +277,9 @@ bis 12 Plätze: zwei Betreuungspersonen, davon mindestens eine ausgebildete,
 13 bis 18 Plätze: drei Betreuungspersonen, davon mindestens zwei ausgebildete,
 19 bis 24 Plätze: vier Betreuungspersonen, davon mindestens zwei ausgebildete,
 
-6
-
 860.113
+
+6
 
 d
 
@@ -308,20 +299,18 @@ bis zu 1,5 Plätze.
 Art. 17
 4. Randstunden
 1
-In den Randstunden ist die Anzahl Betreuungspersonen nach dem Betreuungsschlüssel gemäss Artikel 16 Absatz 1 auf die Anzahl der anwesenden Kin der abzustimmen.
+In den Randstunden ist die Anzahl Betreuungspersonen nach dem Betreuungsschlüssel gemäss Artikel 16 Absatz 1 auf die Anzahl der anwesenden Kinder abzustimmen.
 2
 
-Bei stark reduzierter Kinderzahl in Randstunden genügt die Anwesenheit einer
-geeigneten Betreuungsperson.
+Bei stark reduzierter Kinderzahl in Randstunden genügt die Anwesenheit einer geeigneten Betreuungsperson.
 3
 
-Lernende sowie Praktikantinnen und Praktikanten gelten in der Regel nicht als
-geeignet im Sinne von Absatz 2.
+Lernende sowie Praktikantinnen und Praktikanten gelten in der Regel nicht
+als geeignet im Sinne von Absatz 2.
 Art. 18
 5. Qualifikation des Personals
 1
-Als ausgebildete Betreuungspersonen gelten Personen mit einem eidgenössischen Fähigkeitszeugnis als Fachfrau oder Fachmann Betreuung (Fachrichtung
-Kinderbetreuung) oder einer anderen gleichwertigen Ausbildung.
+Als ausgebildete Betreuungspersonen gelten Personen mit einem eidgenössischen Fähigkeitszeugnis als Fachfrau oder Fachmann Betreuung (Fachrichtung Kinderbetreuung) oder einer anderen gleichwertigen Ausbildung.
 2
 
 Betreuungspersonen ohne pädagogische oder sozialpädagogische Ausbildung müssen über Erfahrung und Grundkompetenzen im Umgang mit Kindern
@@ -335,8 +324,7 @@ Art. 19
 Standort, Räumlichkeiten und Einrichtungen müssen den Bedürfnissen der jeweiligen Altersstufe der Kinder entsprechen.
 2
 
-Es ist ausreichend Platz für Gemeinschaftsaktivitäten, Rückzugsmöglichkeiten
-und Aktivitäten im Freien vorzusehen.
+Es ist ausreichend Platz für Gemeinschaftsaktivitäten, Rückzugsmöglichkeiten und Aktivitäten im Freien vorzusehen.
 
 7
 
@@ -399,9 +387,9 @@ und werden den Eltern von den Leistungserbringern separat in Rechnung gestellt.
 
 SR 210
 
-8
-
 860.113
+
+8
 
 Art. 22
 Bemessungsgrundlagen
@@ -510,9 +498,9 @@ Zur Ermittlung des massgebenden Einkommens und der Abzüge für Unterhaltsbeitr�
 Wenn das Einkommen des laufenden Jahres um mehr als 20 Prozent tiefer ist
 als das Vorjahreseinkommen, bildet auf Antrag der Eltern das tiefere Einkommen ab Eintritt der Änderung die neue Bemessungsgrundlage.
 
-10
-
 860.113
+
+10
 
 Art. 28
 Betreuungsdauer
@@ -521,7 +509,7 @@ Die zur Gebührenberechnung massgebende Betreuungsdauer entspricht für
 Kindertagesstätten der Anzahl Betreuungstage, bei der Betreuung in Tagesfamilien der Anzahl Betreuungsstunden.
 2
 
-Die Gebühren sind auch geschuldet, wenn das Kind aus Gründen, die in seiner Person oder in der Verantwortung seiner Eltern liegen, weniger Betreuungstage oder -stunden in Anspruch genommen hat als vereinbart.
+Die Gebühren sind auch geschuldet, wenn das Kind aus Gründen, die in seiner Person oder in der Verantwortung seiner Eltern liegen, weniger Betreu ungstage oder -stunden in Anspruch genommen hat als vereinbart.
 Art. 29
 Minimal- und Maximaltarif
 1
@@ -535,8 +523,8 @@ Franken und für die Betreuung durch Tagesfamilien 9.07 Franken. *
 Art. 30
 Gebührenberechnung
 1
-Die tatsächliche Gebühr für die Betreuung eines Kindes pro Stunde wird linear
-zwischen dem Minimal- und dem Maximalansatz entsprechend dem massgebenden Einkommen festgelegt.
+Die tatsächliche Gebühr für die Betreuung eines Kindes pro Stunde wird linear zwischen dem Minimal- und dem Maximalansatz entsprechend dem
+massgebenden Einkommen festgelegt.
 2
 
 Die Berechnung der für ein Kind pro Betreuungsstunde zu erhebenden Gebühr erfolgt gemäss der Formel A im Anhang.
@@ -552,7 +540,8 @@ a
 20 Betreuungstage zu neun Betreuungsstunden als Monatspauschale,
 wenn die Betreuung an allen Wochentagen erfolgt,
 b
-neun Betreuungsstunden als Tagespauschale, wenn die Betreuung an einzelnen Wochentagen erfolgt.
+neun Betreuungsstunden als Tagespauschale, wenn die Betreuung an
+einzelnen Wochentagen erfolgt.
 2
 Bei teilzeitlicher Nutzung des Angebots werden folgende Anteile der Tagespauschale verrechnet:
 a
@@ -575,8 +564,7 @@ Art. 32
 Bei der Betreuung in Tagesfamilien wird die Gebühr auf Grund der tatsächlichen oder der vereinbarten Betreuungsstunden berechnet.
 2
 
-Die Tagesfamilienorganisation wählt beim Abschluss des Betreuungsvertrages
-die massgebende Abrechnungsart.
+Die Tagesfamilienorganisation wählt beim Abschluss des Betreuungsvertrages die massgebende Abrechnungsart.
 Art. 33
 Fälligkeit und Verzugsfolgen
 1
@@ -607,15 +595,14 @@ b
 c
 d
 
-der Betriebsbeitrag in der Höhe des tatsächlichen Aufwands ohne Verpflegungskosten bis maximal zur Höhe der Normkosten, abzüglich der Erträge
-gemäss Artikel 38,
+der Betriebsbeitrag in der Höhe des tatsächlichen Aufwands ohne Verpflegungskosten bis maximal zur Höhe der Normkosten, abzüglich der Erträge gemäss Artikel 38,
 die Ausbildungspauschale,
 die Aufbaupauschale,
 die Pauschale für die Risikoabdeckung bei ungenügender Auslastung.
 
-12
-
 860.113
+
+12
 
 Art. 37
 Normkosten
@@ -625,14 +612,10 @@ Anrechenbar sind die Normkosten für die gemäss Ermächtigung zugelassenen und 
 
 Die Normkosten für die Betreuung je Kind und Stunde betragen bei maximal
 neun Stunden pro Tag und 240 Tagen pro Jahr *
-a
-b
-
-in Kindertagesstätten 11.79 Franken und
-in Tagesfamilien 9.07 Franken.
+a * in Kindertagesstätten 11.91 Franken und
+b * in Tagesfamilien 9.16 Franken.
 3
-Die vollen Normkosten können nur geltend gemacht werden, sofern das Angebot bei Kindertagesstätten mindestens 11,5 Stunden pro Tag und mindestens
-235 Tage pro Jahr zur Verfügung steht.
+Die vollen Normkosten können nur geltend gemacht werden, sofern das Angebot bei Kindertagesstätten mindestens 11,5 Stunden pro Tag und mindestens 235 Tage pro Jahr zur Verfügung steht.
 4
 
 Für Angebote mit kürzeren Öffnungszeiten werden die Normkosten proportional gekürzt.
@@ -676,8 +659,9 @@ Auslastung betragen abhängig von der Auslastung maximal fünf Prozent der
 Normkosten für nicht besetzte Plätze. .
 2
 
-Die Pauschale für die Risikoabdeckung kann nur soweit geltend gemacht werden als die Institution, unter Berücksichtigung des Selbstbehalts der Gemeinde,
-ungedeckte Kosten hat.
+Die Pauschale für die Risikoabdeckung kann nur soweit geltend gemacht
+werden als die Institution, unter Berücksichtigung des Selbstbehalts der
+Gemeinde, ungedeckte Kosten hat.
 Art. 41
 Selbstbehalt
 1
@@ -690,8 +674,9 @@ Gebührenertrag aller Leistungsangebote im ganzen Kanton pro Betreuungstag
 oder pro Betreuungsstunde in die Berechnung einbezogen.
 3
 
-Das SOA ermittelt jährlich die durchschnittlichen Gebührenerträge und gibt sie
-den Gemeinden jeweils für die Lastenausgleichsabrechnung des Folgejahrs bekannt.
+Das SOA ermittelt jährlich die durchschnittlichen Gebührenerträge und gibt
+sie den Gemeinden jeweils für die Lastenausgleichsabrechnung des Folgejahrs
+bekannt.
 Art. 42
 Gewinn und Verlust
 1
@@ -707,9 +692,9 @@ Die GEF kann die Ansätze gemäss den Artikeln 37 Absatz 2 und 39 jeweils
 auf Jahresbeginn im Umfang der vom Regierungsrat für das Kantonspersonal
 beschlossenen Anhebung der Gehälter anpassen.
 
-14
-
 860.113
+
+14
 
 3 Offene Kinder- und Jugendarbeit
 3.1 Allgemeines
@@ -717,8 +702,7 @@ Art. 44
 Zweck
 1
 Die offene Kinder- und Jugendarbeit bezweckt, die Kinder und Jugendlichen
-zu stützen, zu fördern und ihnen einen angemessenen Platz in der Gesellschaft
-zu ermöglichen.
+zu stützen, zu fördern und ihnen einen angemessenen Platz in der Gesellschaft zu ermöglichen.
 Art. 45
 Wirkungsziele
 1
@@ -745,14 +729,16 @@ von Kindern und Jugendlichen sowie an deren Umfeld.
 Art. 47
 Leistungsangebote des Kantons
 1
-Der Kanton stellt Angebote bereit, die insbesondere folgende Aufgaben betreffen:
+Der Kanton stellt Angebote bereit, die insbesondere folgende Aufgaben
+betreffen:
 a
 b
 c
 d
 e
 
-Vernetzung und Zusammenarbeit der Leistungserbringer und der in der offenen Kinder- und Jugendarbeit tätigen Personen,
+Vernetzung und Zusammenarbeit der Leistungserbringer und der in der
+offenen Kinder- und Jugendarbeit tätigen Personen,
 Fort- und Weiterbildung der in der offenen Kinder- und Jugendarbeit tätigen Personen,
 inhaltliche Weiterentwicklung der offenen Kinder- und Jugendarbeit,
 Wahrnehmung der Öffentlichkeitsarbeit,
@@ -803,12 +789,12 @@ und die beratende Unterstützung.
 Art. 52
 4. Entwicklung und Fachberatung
 1
-Der Leistungsbereich Entwicklung und Fachberatung richtet sich primär an Institutionen, Behörden sowie Gemeinwesen und umfasst die Förderung von geeigneten Rahmenbedingungen und Strukturen für die Anliegen von Kindern und
-Jugendlichen.
-
-16
+Der Leistungsbereich Entwicklung und Fachberatung richtet sich primär an Institutionen, Behörden sowie Gemeinwesen und umfasst die Förderung von geeigneten Rahmenbedingungen und Strukturen für die Anliegen von Kindern
+und Jugendlichen.
 
 860.113
+
+16
 
 Art. 53
 Zusammenarbeit
@@ -863,8 +849,7 @@ wird.
 
 3
 
-Der Nettoaufwand entspricht dem Personal- und Sachaufwand für das Leistungsangebot abzüglich des Ertrags mit Ausnahme freiwilliger zweckbestimmter
-Zuwendungen Dritter sowie Mitgliederbeiträgen an die Leistungserbringer.
+Der Nettoaufwand entspricht dem Personal- und Sachaufwand für das Leistungsangebot abzüglich des Ertrags mit Ausnahme freiwilliger zweckbestimmter Zuwendungen Dritter sowie Mitgliederbeiträgen an die Leistungserbringer.
 4
 
 Beträgt der Personalaufwand weniger als 70 Prozent des anrechenbaren Beitrags, so wird der anrechenbare Beitrag so weit gekürzt, bis die Personalkosten
@@ -875,7 +860,7 @@ Höchstbetrag der anrechenbaren Beiträge
 Der in den Ermächtigungen festgelegte Höchstbetrag besteht aus *
 a*
 
-einem Grundbetrag von 76.66 Franken multipliziert mit der Anzahl Kinder
+einem Grundbetrag von 77.43 Franken multipliziert mit der Anzahl Kinder
 und Jugendliche bis zum vollendeten zwanzigsten Altersjahr des entsprechenden Einzugsgebiets,
 b
 einem Zusatzbetrag gemäss Soziallastenindex und
@@ -905,9 +890,9 @@ Praktikanten (Praktikantenverordnung, PAV)1) als Obergrenze.
 
 BSG 153.012.1
 
-18
-
 860.113
+
+18
 
 3.4 Verfahren
 Art. 61
@@ -972,7 +957,8 @@ Die Artikel 9 und 21 bis 32 treten am 1. August 2012 in Kraft.
 
 3
 
-Sie ist in Anwendung der Artikel 7 und 8 des Publikationsgesetzes vom 18. Januar 1993 (PuG)1) amtlich zu veröffentlichen (ausserordentliche Veröffentlichung).
+Sie ist in Anwendung der Artikel 7 und 8 des Publikationsgesetzes vom 18.
+Januar 1993 (PuG)1) amtlich zu veröffentlichen (ausserordentliche Veröffentlichung).
 
 Bern, 2. November 2011
 
@@ -984,9 +970,9 @@ Im Namen des Regierungsrates
 Der Präsident: Pulver
 Der Staatsschreiber: Nuspliger
 
-20
-
 860.113
+
+20
 
 Änderungstabelle - nach Beschluss
 Beschluss
@@ -1010,6 +996,9 @@ Beschluss
 27.04.2015
 27.04.2015
 27.04.2015
+25.01.2016
+25.01.2016
+25.01.2016
 
 Inkrafttreten
 01.01.2012
@@ -1032,6 +1021,9 @@ Inkrafttreten
 01.08.2015
 01.01.2015
 01.01.2015
+01.01.2016
+01.01.2016
+01.01.2016
 
 Element
 Erlass
@@ -1054,9 +1046,15 @@ Art. 29 Abs. 1
 Art. 29 Abs. 2
 Art. 37 Abs. 2
 Art. 59 Abs. 1, a
+Art. 37 Abs. 2, a
+Art. 37 Abs. 2, b
+Art. 59 Abs. 1, a
 
 Änderung
 Erstfassung
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -1098,6 +1096,9 @@ BAG-Fundstelle
 15-38
 15-38
 15-38
+16-010
+16-010
+16-010
 
 21
 
@@ -1123,7 +1124,10 @@ Art. 29 Abs. 2
 Art. 37 Abs. 2
 Art. 37 Abs. 2
 Art. 37 Abs. 2
+Art. 37 Abs. 2, a
+Art. 37 Abs. 2, b
 Art. 59 Abs. 1
+Art. 59 Abs. 1, a
 Art. 59 Abs. 1, a
 
 Beschluss
@@ -1145,8 +1149,11 @@ Beschluss
 17.03.2012
 03.03.2014
 27.04.2015
+25.01.2016
+25.01.2016
 03.03.2014
 27.04.2015
+25.01.2016
 
 Inkrafttreten
 01.01.2012
@@ -1167,11 +1174,17 @@ Inkrafttreten
 01.01.2012
 01.01.2014
 01.01.2015
+01.01.2016
+01.01.2016
 01.01.2014
 01.01.2015
+01.01.2016
 
 Änderung
 Erstfassung
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -1211,8 +1224,11 @@ BAG-Fundstelle
 12-32
 14-33
 15-38
+16-010
+16-010
 14-33
 15-38
+16-010
 
 1
 
