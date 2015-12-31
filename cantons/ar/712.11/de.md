@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "712.11"
 title: "Verordnung über das öffentliche Beschaffungswesen"
 lang: "de"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/7329/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/244379/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2028"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung
 über das öffentliche Beschaffungswesen
-vom 13. September 2004 (Stand 1. Januar 2005)
+vom 13. September 2004 (Stand 1. Januar 2016)
 
 Der Kantonsrat des Kantons Appenzell A.Rh.,
 gestützt auf Art. 7 Abs. 2 des Gesetzes vom 24. September 2000 über das
@@ -37,14 +37,11 @@ Nicht dieser Verordnung unterstehen Aufträge, wenn:
 a)
 b)
 c)
-
-die öffentliche Ordnung und Sicherheit gefährdet sind;
-der Schutz von Leben und Gesundheit von Mensch, Tier und Pflanzen
-es erfordert;
-Schutzrechte des geistigen Eigentums verletzt würden.
-
 Art. 2
 
+die öffentliche Ordnung und Sicherheit gefährdet sind;
+der Schutz von Leben und Gesundheit von Mensch, Tier und Pflanzen es erfordert;
+Schutzrechte des geistigen Eigentums verletzt würden.
 Begriffe
 
 1
@@ -55,16 +52,16 @@ Es wird zwischen einem Staatsvertragsbereich und einem von Staatsverträgen nich
 Im Staatsvertragsbereich werden die Aufträge auf Grund internationaler
 Verpflichtungen erfasst.2)
 1)
-2)
 
 bGS 712.1
 Übereinkommen vom 8. Dezember 1994 über das öffentliche Beschaffungswesen
-(SR 0.632.231.422); Abkommen vom 21. Juni 1999 zwischen der europäischen Gemeinschaft und der Schweizerischen Eidgenossenschaft über bestimmte Aspekte
+(SR 0.632.231.422); Abkommen vom 21. Juni 1999 zwischen der europäischen
+Gemeinschaft und der Schweizerischen Eidgenossenschaft über bestimmte Aspekte
 des öff. Beschaffungswesens (SR 0.172.052.68)
-
-881
-
+* vgl. Änderungstabelle am Schluss des Erlasses
+Lf. Nr. / Abl. 881
 1
+2)
 
 712.11
 
@@ -83,7 +80,7 @@ Anbietende werden gleich behandelt und nicht diskriminiert.
 
 2
 
-Soweit kein Gegenrecht besteht und das Binnenmarktgesetz1) dies zulässt,
+Soweit kein Gegenrecht besteht und das Binnenmarktgesetz 3) dies zulässt,
 kann von den Grundsätzen der Gleichbehandlung und Nichtdiskriminierung
 abgewichen werden.
 Art. 4
@@ -93,7 +90,8 @@ Vertraulichkeit
 1
 
 Sämtliche Angaben und Unterlagen der Anbietenden werden vertraulich
-behandelt. Während des Vergabeverfahrens wird keine Akteneinsicht gewährt.
+behandelt. Während des Vergabeverfahrens wird keine Akteneinsicht
+gewährt.
 2
 
 Sämtliche Angaben und Unterlagen der Anbietenden dürfen ohne deren
@@ -119,7 +117,7 @@ einhalten.
 
 Die Auftraggeberin oder der Auftraggeber kann die Bekanntgabe der Namen aller an der Ausführung des Auftrages beteiligten Unternehmen verlangen.
 
-1)
+3)
 
 2
 
@@ -180,10 +178,12 @@ Abreden getroffen haben, die den wirksamen Wettbewerb beseitigen
 oder erheblich beeinträchtigen;
 sich bei der Produktion nicht an Vorschriften über den Umweltschutz
 halten, die mit denjenigen in der Schweiz vergleichbar sind;
-sich in einem Konkursverfahren befinden oder ihnen der Konkurs angedroht wurde;
-sich beruflich fehl verhalten haben und dies in einem gerichtlichen Verfahren festgestellt worden ist;
-wesentliche Formvorschriften dieser Verordnung und des Vergabeverfahrens verletzt haben, wie insbesondere Nichteinhaltung der Eingabefrist, fehlende Unterschriften, Unvollständigkeit des Angebotes oder
-Änderung der Ausschreibungsunterlagen.
+sich in einem Konkursverfahren befinden oder ihnen der Konkurs
+angedroht wurde;
+sich beruflich fehl verhalten haben und dies in einem gerichtlichen
+Verfahren festgestellt worden ist;
+wesentliche Formvorschriften dieser Verordnung und des Vergabeverfahrens verletzt haben, wie insbesondere Nichteinhaltung der Eingabefrist, fehlende Unterschriften, Unvollständigkeit des Angebotes
+oder Änderung der Ausschreibungsunterlagen.
 3
 
 712.11
@@ -347,12 +347,15 @@ aufgrund unvorhersehbarer Ereignisse die Beschaffung so dringlich
 wird, dass kein offenes, selektives oder Einladungsverfahren durchgeführt werden kann;
 aufgrund unvorhersehbarer Ereignisse zur Ausführung oder Abrundung eines zuvor im Wettbewerb vergebenen Auftrages zusätzliche
 Leistungen notwendig werden, deren Trennung vom ursprünglichen
-Auftrag aus technischen oder wirtschaftlichen Gründen für die Auftraggeberin oder den Auftraggeber mit erheblichen Schwierigkeiten verbunden wäre. Der Wert der zusätzlichen Leistung darf höchstens die
-Hälfte des Wertes des ursprünglichen Auftrages ausmachen;
-Leistungen zur Ersetzung, Ergänzung oder Erweiterung bereits erbrachter Leistungen der ursprünglichen Anbieterin oder dem ursprünglichen Anbieter vergeben werden müssen, weil einzig dadurch die Austauschbarkeit mit schon vorhandenem Material oder Dienstleistungen
-gewährleistet ist;
+Auftrag aus technischen oder wirtschaftlichen Gründen für die Auftraggeberin oder den Auftraggeber mit erheblichen Schwierigkeiten
+verbunden wäre. Der Wert der zusätzlichen Leistung darf höchstens
+die Hälfte des Wertes des ursprünglichen Auftrages ausmachen;
+Leistungen zur Ersetzung, Ergänzung oder Erweiterung bereits erbrachter Leistungen der ursprünglichen Anbieterin oder dem ursprünglichen Anbieter vergeben werden müssen, weil einzig dadurch
+die Austauschbarkeit mit schon vorhandenem Material oder Dienstleistungen gewährleistet ist;
 die Auftraggeberin oder der Auftraggeber Erstanfertigungen von Gütern (Prototypen) oder neuartigen Dienstleistungen beschafft, die auf
-ihr oder sein Ersuchen im Rahmen eines Forschungs-, Versuchs-, Studien- oder Neuentwicklungsauftrages hergestellt oder entwickelt werden;
+ihr oder sein Ersuchen im Rahmen eines Forschungs-, Versuchs-,
+Studien- oder Neuentwicklungsauftrages hergestellt oder entwickelt
+werden;
 die Auftraggeberin oder der Auftraggeber einen neuen gleichartigen
 Auftrag vergibt, der sich auf einen Grundauftrag bezieht, der im offenen, selektiven oder Einladungsverfahren vergeben wurde und in der
 Ausschreibung für das Grundobjekt darauf hingewiesen wurde, dass
@@ -367,6 +370,7 @@ j)
 k)
 
 l)
+
 m)
 
 n)
@@ -376,16 +380,22 @@ n)
 die Auftraggeberin oder der Auftraggeber Güter an Warenbörsen beschafft;
 die Auftraggeberin oder der Auftraggeber Güter im Rahmen einer
 günstigen, zeitlich befristeten Gelegenheit zu einem Preis beschaffen
-kann, der erheblich unter den üblichen Preisen liegt, insbesondere bei
-Liquidationsverkäufen;
-aufgrund eines Planungs- oder Gesamtleistungswettbewerbs der Vertrag mit der Gewinnerin oder dem Gewinner geschlossen werden soll,
-vorausgesetzt, dass die Organisation des Wettbewerbs den Grundsätzen des Gesetzes über das öffentliche Beschaffungswesen und dieser
-Verordnung entspricht. Dies gilt insbesondere mit Bezug auf die Veröffentlichung einer Einladung an angemessen qualifizierte Anbieterinnen
-und Anbieter zur Teilnahme. Für die Beurteilung ist eine unabhängige
-Jury einzusetzen.
-die Einhaltung übergeordneter Grundsätze wie Geheimhaltung, Berufsgeheimnis oder Schutz der Persönlichkeit sonst nicht möglich ist;
-die Auftraggeberin oder der Auftraggeber im Voraus die Absicht bekannt gegeben hat, den Vertrag mit der Gewinnerin oder dem Gewinner eines Studien-, Planungs- oder Gesamtleistungswettbewerbes abzuschliessen;
-die Vereinbarkeit mit technischen Systemen von Bund, anderen Kantonen und Gemeinden sichergestellt werden muss.
+kann, der erheblich unter den üblichen Preisen liegt, insbesondere
+bei Liquidationsverkäufen;
+aufgrund eines Planungs- oder Gesamtleistungswettbewerbs der
+Vertrag mit der Gewinnerin oder dem Gewinner geschlossen werden
+soll, vorausgesetzt, dass die Organisation des Wettbewerbs den
+Grundsätzen des Gesetzes über das öffentliche Beschaffungswesen
+und dieser Verordnung entspricht. Dies gilt insbesondere mit Bezug
+auf die Veröffentlichung einer Einladung an angemessen qualifizierte
+Anbieterinnen und Anbieter zur Teilnahme. Für die Beurteilung ist eine unabhängige Jury einzusetzen.
+die Einhaltung übergeordneter Grundsätze wie Geheimhaltung,
+Berufsgeheimnis oder Schutz der Persönlichkeit sonst nicht möglich
+ist;
+die Auftraggeberin oder der Auftraggeber im Voraus die Absicht bekannt gegeben hat, den Vertrag mit der Gewinnerin oder dem Gewinner eines Studien-, Planungs- oder Gesamtleistungswettbewerbes
+abzuschliessen;
+die Vereinbarkeit mit technischen Systemen von Bund, anderen
+Kantonen und Gemeinden sichergestellt werden muss.
 
 2
 
@@ -412,7 +422,6 @@ Form der Ausschreibung
 
 Im offenen und im selektiven Verfahren werden Aufträge mindestens im
 kantonalen Amtsblatt ausgeschrieben.
-
 7
 
 712.11
@@ -421,7 +430,8 @@ Ausserrhodische Gesetzessammlung
 
 2
 
-Im freihändigen Verfahren und im Einladungsverfahren wird direkt zur Angebotsabgabe eingeladen.
+Im freihändigen Verfahren und im Einladungsverfahren wird direkt zur
+Angebotsabgabe eingeladen.
 3
 
 Wer Aufträge vergibt und ein Verzeichnis über geeignete Anbieterinnen
@@ -558,7 +568,7 @@ Ohne besonderen Grund dürfen die Fristen nicht kürzer als 14 Tage sein.
 
 3
 
-Für Aufträge im Staatsvertragsbereich gelten die in den internationalen Abkommen festgelegten Fristen.1)
+Für Aufträge im Staatsvertragsbereich gelten die in den internationalen Abkommen festgelegten Fristen.4)
 
 V. Teilnahme
 Art. 22
@@ -588,13 +598,14 @@ Anzahl nicht kleiner als drei sein.
 Führt die Auftraggeberin oder der Auftraggeber ein Verzeichnis über geeignete Anbietende, kann sie oder er neben der Ausschreibung aus dem Verzeichnis jene Anbietenden auswählen, die sie oder er zur Angebotsabgabe
 einlädt.
 
-1)
-
-10
+4)
 
 Übereinkommen vom 8. Dezember 1994 über das öffentliche Beschaffungswesen
-(SR 0.632.231.422); Abkommen vom 21. Juni 1999 zwischen der europäischen Gemeinschaft und der Schweizerischen Eidgenossenschaft über bestimmte Aspekte
+(SR 0.632.231.422); Abkommen vom 21. Juni 1999 zwischen der europäischen
+Gemeinschaft und der Schweizerischen Eidgenossenschaft über bestimmte Aspekte
 des öff. Beschaffungswesen (SR 0.172.052.68)
+
+10
 
 Ausserrhodische Gesetzessammlung
 
@@ -725,9 +736,9 @@ Verhandlungen zwischen der Auftraggeberin oder dem Auftraggeber und
 den Anbietenden über Preise, Preisnachlässe oder Änderungen des Leistungsinhaltes sind nicht gestattet.
 2
 
-12
-
 Im freihändigen Verfahren sind Verhandlungen zulässig.
+
+12
 
 Ausserrhodische Gesetzessammlung
 
@@ -768,7 +779,8 @@ Innovationsgehalt;
 Ästhetik;
 Umweltverträglichkeit;
 Erfahrung;
-Vereinbarkeit mit technischen Systemen von Bund, Kantonen und Gemeinden.
+Vereinbarkeit mit technischen Systemen von Bund, Kantonen und
+Gemeinden.
 
 3
 
@@ -786,7 +798,7 @@ Der Zuschlag wird den Anbietenden mit einer kurzen Begründung eröffnet.
 2
 
 Bei Aufträgen, die der Interkantonalen Vereinbarung über das öffentliche
-Beschaffungswesen1) unterstehen, eröffnet die Auftraggeberin oder der Auftraggeber den Anbietenden auf Gesuch hin die wesentlichen Gründe für ihre
+Beschaffungswesen5) unterstehen, eröffnet die Auftraggeberin oder der Auftraggeber den Anbietenden auf Gesuch hin die wesentlichen Gründe für ihre
 Nichtberücksichtigung.
 3
 
@@ -795,7 +807,7 @@ Nicht eröffnet werden Angaben, soweit:
 a)
 b)
 
-1)
+5)
 
 öffentliche Interessen verletzt werden;
 berechtigte Interessen der Anbietenden oder der lautere Wettbewerb
@@ -846,8 +858,7 @@ c)
 d)
 
 kein Angebot eingereicht wurde, das die in der Ausschreibung und in
-den Ausschreibungsunterlagen festgelegten Kriterien und technischen
-Anforderungen erfüllt;
+den Ausschreibungsunterlagen festgelegten Kriterien und technischen Anforderungen erfüllt;
 aufgrund veränderter Rahmen- oder Randbedingungen oder wegen
 wegfallender Wettbewerbshindernisse günstigere Angebote zu erwarten sind;
 eine wesentliche Änderung des Projektes erforderlich wurde;
@@ -872,7 +883,7 @@ b)
 die Beschwerdefrist unbenutzt abgelaufen ist;
 der Beschwerde die aufschiebende Wirkung nicht erteilt wurde.
 
-Ist eine Beschwerde ohne aufschiebende Wirkung hängig, teilt die Auftraggeberin oder der Auftraggeber den Vertragsschluss umgehend der Verwaltungsgerichtspräsidentin oder dem Verwaltungsgerichtspräsidenten mit.
+Ist eine Beschwerde ohne aufschiebende Wirkung hängig, teilt die Auftraggeberin oder der Auftraggeber den Vertragsschluss umgehend der Einzelrichterin oder dem Einzelrichter des Obergerichts mit.
 14
 
 Ausserrhodische Gesetzessammlung
@@ -927,11 +938,12 @@ Statistik
 1
 
 Wer Aufträge im Staatsvertragsbereich erteilt, erstellt gemäss Weisungen
-des Departements Bau und Umwelt jährlich eine Statistik über die meldepflichtigen Aufträge.
+des Departements Bau und Volkswirtschaft jährlich eine Statistik über die
+meldepflichtigen Aufträge. *
 2
 
-Die Statistik ist dem Departement Bau und Umwelt einzureichen, welches
-die einzelnen Angaben zusammenfasst und gesamthaft an das interkantonale Organ zu Handen des Bundes weiterleitet.
+Die Statistik ist dem Departement Bau und Volkswirtschaft einzureichen,
+welches die einzelnen Angaben zusammenfasst und gesamthaft an das interkantonale Organ zu Handen des Bundes weiterleitet. *
 
 15
 
@@ -991,19 +1003,73 @@ Aufhebung bisherigen Rechts und Inkrafttreten
 
 1
 
-Die Verordnung vom 13. November 2000 über das öffentliche Beschaffungswesen1) wird aufgehoben.
+Die Verordnung vom 13. November 2000 über das öffentliche Beschaffungswesen6) wird aufgehoben.
 2
 
-Der Regierungsrat bestimmt das Inkrafttreten.2)
+Der Regierungsrat bestimmt das Inkrafttreten.7)
 
-1)
+6)
 
 If. Nr. 741
 1. Januar 2005 (RRB vom 14. September 2004; Abl. 2004, S. 825)
 
-2)
+7)
 
 16
+
+Ausserrhodische Gesetzessammlung
+
+712.11
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+11.05.2015
+11.05.2015
+
+Inkrafttreten
+01.01.2016
+01.01.2016
+
+Element
+Art. 40 Abs. 1
+Art. 40 Abs. 2
+
+Änderung
+geändert
+geändert
+
+Lf. Nr. / Abl.
+1287 / 2015, S. 588
+1287 / 2015, S. 588
+
+17
+
+712.11
+
+Ausserrhodische Gesetzessammlung
+
+Änderungstabelle - Nach Artikel
+Element
+Art. 40 Abs. 1
+Art. 40 Abs. 2
+
+18
+
+Beschluss
+11.05.2015
+11.05.2015
+
+Inkrafttreten
+01.01.2016
+01.01.2016
+
+Änderung
+geändert
+geändert
+
+Lf. Nr. / Abl.
+1287 / 2015, S. 588
+1287 / 2015, S. 588
 
 712.1
 
