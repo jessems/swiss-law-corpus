@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "177.111"
 title: "Vollzugsverordnung zum Personalgesetz"
 lang: "de"
-version: "2015-01-01"
-source: "https://zh.odat.ch/cc/177.111-087.html"
+version: "2016-01-01"
+source: "https://zh.odat.ch/cc/177.111-091.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21707"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -811,7 +811,7 @@ Als Lohn im Sinne der Bestimmungen des VI. Abschnitts gelten der Grundlohn zuzü
 
 <sup>3</sup> Für familiäre Ereignisse wird wie folgt Urlaub gewährt: Ereignis Urlaub
 
-- a. 3 Arbeitstage Eigene Hochzeit oder Eintragung der eigenen Partnerschaft
+- a. Eigene Hochzeit oder Eintragung 3 Arbeitstage der eigenen Partnerschaft
 
 | Ereignis | Urlaub |
 |---|---|
@@ -2172,13 +2172,15 @@ Verwaltungsassistent/in
 
 Verwaltungssekretär/in mbA
 
-# Klasse 16[^29][^30]
+# Klasse 16[^29][^30][^31]
 
 Adjunkt/in
 
 Aktivierungsfachfrau/-mann HF mbA
 
 Architekt/in
+
+Assistenzstaatsanwalt/-anwältin
 
 Ausbildner/in
 
@@ -2219,8 +2221,6 @@ Küchenchef/in
 Laborant/in mbA
 
 Landwirtschaftliche/r Betriebsleiter/in
-
-Leitende/r Bibliothekar/in
 
 Leitende/r Medizinisch-Technische Assistent/in
 
@@ -2276,6 +2276,10 @@ Sozialpädagoge/-pädagogin HF mbA
 
 Steuerkommissär/in
 
+Stv. Jugendanwalt/-anwältin
+
+Stv. Staatsanwalt/-anwältin
+
 Techniker/in
 
 Therapeut/in mbA
@@ -2290,7 +2294,7 @@ Werkstattchef/in
 
 Wissenschaftliche/r Mitarbeiter/in
 
-# Klasse 17[^29][^3]
+# Klasse 17[^29][^3][^31]
 
 Adjunkt/in
 
@@ -2299,6 +2303,8 @@ Aktivierungsfachfrau/-mann HF mbA
 Architekt/in
 
 Assistent/in
+
+Assistenzstaatsanwalt/-anwältin
 
 Berufsberater/in
 
@@ -2331,8 +2337,6 @@ Instruktor/in des Zivilschutzes
 Juristische/r Sekretär/in
 
 Küchenchef/in
-
-Leitende/r Bibliothekar/in
 
 Leiter/in Abteilung/Bereich Pflege
 
@@ -2372,9 +2376,7 @@ Psychologe/-login
 
 Rechnungssekretär/in
 
-Revisor/in
-
-Sektorleiter/in
+Revisor/in Sektorleiter/in
 
 Sozialarbeiter/in
 
@@ -2383,6 +2385,10 @@ Sozialpädagoge/-pädagogin FH mbA
 Sozialpädagoge/-pädagogin HF mbA
 
 Steuerkommissär/in
+
+Stv. Jugendanwalt/-anwältin
+
+Stv. Staatsanwalt/-anwältin
 
 Therapeut/in mbA
 
@@ -2394,7 +2400,7 @@ Wissenschaftliche/r Bibliothekar/in
 
 Wissenschaftliche/r Mitarbeiter/in
 
-# Klasse 18[^29][^3]
+# Klasse 18[^29][^3][^31]
 
 Abteilungschef/in
 
@@ -2403,6 +2409,8 @@ Adjunkt/in
 Architekt/in
 
 Assistent/in
+
+Assistenzstaatsanwalt/-anwältin
 
 Ausbildungsleiter/in
 
@@ -2435,8 +2443,6 @@ Inspektor/in
 Juristische/r Sekretär/in
 
 Küchenchef/in
-
-Leitende/r Bibliothekar/in
 
 Leiter/in Abteilung/Bereich Pflege
 
@@ -2482,13 +2488,17 @@ Sozialpädagoge/-pädagogin FH mbA
 
 Steuerkommissär/in
 
+Stv. Jugendanwalt/-anwältin
+
+Stv. Staatsanwalt/-anwältin
+
 Werkstattchef/in
 
 Wissenschaftliche/r Bibliothekar/in
 
 Wissenschaftliche/r Mitarbeiter/in
 
-# Klasse 19[^29][^3]
+# Klasse 19[^29][^3][^31]
 
 Abteilungschef/in
 
@@ -2497,6 +2507,8 @@ Adjunkt/in
 Architekt/in
 
 Assistenzarzt/-ärztin
+
+Assistenzstaatsanwalt/-anwältin
 
 Ausbildungsleiter/in
 
@@ -2566,11 +2578,15 @@ Sozialarbeiter/in mbA
 
 Steuerkommissär/in
 
+Stv. Jugendanwalt/-anwältin
+
+Stv. Staatsanwalt/-anwältin
+
 Wissenschaftliche/r Bibliothekar/in
 
 Wissenschaftliche/r Mitarbeiter/in
 
-# Klasse 20[^29][^3]
+# Klasse 20[^29][^3][^31]
 
 Abteilungschef/in
 
@@ -2581,6 +2597,8 @@ Adjunkt/in
 Architekt/in
 
 Assistenzarzt/-ärztin
+
+Assistenzstaatsanwalt/-anwältin
 
 Berufsberater/in mbA
 
@@ -2643,6 +2661,10 @@ Schulleiter/in
 Spitalarzt/-ärztin
 
 Steuerkommissär/in
+
+Stv. Jugendanwalt/-anwältin
+
+Stv. Staatsanwalt/-anwältin
 
 Wissenschaftliche/r Bibliothekar/in
 
@@ -2782,7 +2804,7 @@ Wissenschaftliche/r Bibliothekar/in mbA
 
 Wissenschaftliche/r Mitarbeiter/in mbA
 
-# Klasse 23[^29][^3]
+# Klasse 23[^29][^3][^31]
 
 Abteilungschef/in
 
@@ -2803,8 +2825,6 @@ Informatikspezialist/in mbA
 Informations- und Dokumentationsspezialist/in mbA
 
 Ingenieur/in mbA
-
-Jugendanwalt/-anwältin
 
 Jugendsekretär/in
 
@@ -2870,7 +2890,7 @@ Statthalter/in
 
 Stellvertretende/r Kanzleichef/in des Baurekursgerichts
 
-# Klasse 25[^29][^3]
+# Klasse 25[^29][^3][^31]
 
 Amtschef/in
 
@@ -2882,9 +2902,9 @@ Chefsteuerkommissär/in
 
 Hauptabteilungschef/in
 
-Jugendanwalt/-anwältin
-
 Leitende/r Arzt/Ärztin
+
+Leitende/r Jugendanwalt/-anwältin
 
 Notariatsinspektor/in
 
@@ -2904,7 +2924,7 @@ Stellvertreter/in des/der Generalsekretärs/-sekretärin
 
 Verwaltungsdirektor/in
 
-# Klasse 26[^31][^3]
+# Klasse 26[^32][^3][^31]
 
 Abteilungspräsident/in des Steuerrekursgerichts
 
@@ -2918,13 +2938,13 @@ Hauptabteilungschef/in
 
 Kanzleichef/in des Baurekursgerichts
 
-Jugendstaatsanwalt/-anwältin
-
 Leitende/r Arzt/Ärztin
 
 Leitende/r Staatsanwalt/-anwältin
 
 Major des Polizeikorps
+
+Oberjugendanwalt/-anwältin
 
 Sonderstaatsanwalt/-anwältin
 
@@ -2932,7 +2952,7 @@ Stellvertreter/in des/der Generalsekretärs/-sekretärin
 
 Verwaltungsdirektor/in
 
-# Klasse 27[^31][^3]
+# Klasse 27[^32][^3][^31]
 
 Amtschef/in
 
@@ -2940,7 +2960,7 @@ Chefarzt/-ärztin
 
 Hauptabteilungschef/in
 
-Leitende/r Jugendstaatsanwalt/-anwältin
+Leitende/r Oberjugendanwalt/-anwältin
 
 Oberstaatsanwalt/-anwältin
 
@@ -2976,7 +2996,7 @@ Leitende/r Oberstaatsanwalt/-anwältin
 
 Staatsschreiber/in
 
-# Anhang 2:[^32]
+# Anhang 2:[^33]
 
 # Beträge der Lohnklassen
 
@@ -3080,11 +3100,12 @@ Staatsschreiber/in
 [^28]: Text siehe OS 55, 296.
 [^29]: Fassung gemäss RRB vom 2. Dezember 2009 (OS 65, 1; ABl 2009, 2421). In Kraft seit 1. Juli 2010.
 [^30]: Fassung gemäss Berichtigung vom 12. März 2010 (OS 65, 155). In Kraft seit 1. Juli 2010.
-[^31]: Fassung gemäss RRB vom 8. Dezember 2004 (OS 59, 451). In Kraft seit 1. Januar 2005.
-[^32]: Fassung gemäss RRB vom 2. November 2011 (OS 66, 978; ABl 2011, 3236). In Kraft seit 1. Januar 2012.
-[^33]: Aufgehoben; OS 48, 389.
-[^34]: Fassung gemäss RRB vom 16. Mai 2001 (OS 56, 607). In Kraft seit 1. Juli 2001.
-[^35]: Fassung gemäss RRB vom 24. Juli 2002 (OS 57, 271). In Kraft seit 1. September 2002.
-[^36]: Fassung gemäss RRB vom 4. Juni 2008 (OS 63, 341; ABl 2008, 905). In Kraft seit 1. Juli 2008.
-[^37]: Fassung gemäss RRB vom 3. Dezember 2008 (OS 63, 665; ABl 2008, 2285). In Kraft seit 1. Januar 2009.
-[^38]: Fassung gemäss RRB vom 17. November 2010 (OS 65, 997; ABl 2010, 2610). In Kraft seit 1. Januar 2011.
+[^31]: Fassung gemäss RRB vom 19. August 2015 (OS 70, 357; ABl 2015-08-28). In Kraft seit 1. Januar 2016.
+[^32]: Fassung gemäss RRB vom 8. Dezember 2004 (OS 59, 451). In Kraft seit 1. Januar 2005.
+[^33]: Fassung gemäss RRB vom 2. November 2011 (OS 66, 978; ABl 2011, 3236). In Kraft seit 1. Januar 2012.
+[^34]: Aufgehoben; OS 48, 389.
+[^35]: Fassung gemäss RRB vom 16. Mai 2001 (OS 56, 607). In Kraft seit 1. Juli 2001.
+[^36]: Fassung gemäss RRB vom 24. Juli 2002 (OS 57, 271). In Kraft seit 1. September 2002.
+[^37]: Fassung gemäss RRB vom 4. Juni 2008 (OS 63, 341; ABl 2008, 905). In Kraft seit 1. Juli 2008.
+[^38]: Fassung gemäss RRB vom 3. Dezember 2008 (OS 63, 665; ABl 2008, 2285). In Kraft seit 1. Januar 2009.
+[^39]: Fassung gemäss RRB vom 17. November 2010 (OS 65, 997; ABl 2010, 2610). In Kraft seit 1. Januar 2011.
