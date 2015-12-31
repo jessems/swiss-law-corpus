@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "815.13"
 title: "Verordnung über die Fleischkontrolle"
 lang: "de"
-version: "1996-11-18"
-source: "https://ar.clex.ch/api/de/texts_of_law/815.13/versions/336/show_as_json"
+version: "2016-01-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/815.13/versions/1055/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1880"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Fleischkontrolle
 
 (FKV)
 
-vom 18.11.1996 (Stand 18.11.1996)
+vom 18.11.1996 (Stand 01.01.2016)
 
 Der Kantonsrat des Kantons Appenzell A.Rh.,
 
@@ -29,7 +29,7 @@ verordnet:
 
 ###### Art. 2 Kontrollorgane
 
-<sup>1</sup> Die Kontrolle wird unter Aufsicht des Departements Gesundheit ausgeübt durch:
+<sup>1</sup> Die Kontrolle wird unter Aufsicht des Departements Gesundheit und Soziales ausgeübt durch: \*
 
 - a) den Kantonstierarzt;
 - b) die Fleischinspektoren;
@@ -43,7 +43,7 @@ verordnet:
 
 ###### Art. 4 Fleischinspektoren und Fleischkontrolleure
 
-<sup>1</sup> Die Fleischinspektoren und Fleischkontrolleure werden vom Departement Gesundheit ernannt. Der Regierungsrat regelt ihre Entschädigung.
+<sup>1</sup> Die Fleischinspektoren und Fleischkontrolleure werden vom Departement Gesundheit und Soziales ernannt. Der Regierungsrat regelt ihre Entschädigung. \*
 
 <sup>2</sup> Wer sich als Fleischinspektor oder Fleischkontrolleur bewirbt, muss über ein entsprechendes Diplom[^6] verfügen. Ausserkantonale Diplome für Fleischkontrolleure werden anerkannt.
 
@@ -93,9 +93,9 @@ verordnet:
 
 ###### Art. 11 Rechtsschutz
 
-<sup>1</sup> Gegen Verfügungen im Rahmen der Schlachttier- und Fleischuntersuchung kann innert fünf Tagen schriftlich Einsprache beim Kantonstierarzt geführt werden. Gegen den Einspracheentscheid steht innert fünf Tagen der Rekurs an das Departement Gesundheit offen.
+<sup>1</sup> Gegen Verfügungen im Rahmen der Schlachttier- und Fleischuntersuchung kann innert fünf Tagen schriftlich Einsprache beim Kantonstierarzt geführt werden. Gegen den Einspracheentscheid steht innert fünf Tagen der Rekurs an das Departement Gesundheit und Soziales offen. \*
 
-<sup>2</sup> Gegen andere Verfügungen der Kontrollorgane kann innert zwanzig Tagen Rekurs an das Departement Gesundheit erhoben werden.
+<sup>2</sup> Gegen andere Verfügungen der Kontrollorgane kann innert zwanzig Tagen Rekurs an das Departement Gesundheit und Soziales erhoben werden. \*
 
 ###### Art. 12 Ergänzende Bestimmungen
 
@@ -120,12 +120,20 @@ Lf. Nr. / Abl. 614
 | Beschluss | Inkrafttreten | Element | Änderung | Lf. Nr. / Abl. |
 |---|---|---|---|---|
 | 18.11.1996 | 18.11.1996 | Erlass | Erstfassung | 614 |
+| 11.05.2015 | 01.01.2016 | Art. 2 Abs. 1 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 4 Abs. 1 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 11 Abs. 1 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 11 Abs. 2 | geändert | 1287 / 2015, S. 588 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Lf. Nr. / Abl. |
 |---|---|---|---|---|
 | Erlass | 18.11.1996 | 18.11.1996 | Erstfassung | 614 |
+| Art. 2 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 4 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 11 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 11 Abs. 2 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
 
 [^1]: LMG (SR 817.0)
 [^2]: FHyV (SR 817.190)
