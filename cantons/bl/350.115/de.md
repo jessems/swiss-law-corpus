@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "350.115"
 title: "Reglement über die Versicherungsprämien und die Brandschutzabgaben"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/9671/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/9672/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2702"
 format: "pdf"
 ---
@@ -15,8 +15,7 @@ format: "pdf"
 
 Reglement über die Versicherungsprämien und die
 Brandschutzabgaben
-Vom 18. Februar 2015 (Stand 1. Januar 2015)
-
+Vom 18. Februar 2015 (Stand 1. Januar 2016)
 Die Verwaltungskommission der Basellandschaftlichen Gebäudeversicherung,
 gestützt auf § 6 Absatz 3 des Sachversicherungsgesetzes vom 12. Januar
 19811),
@@ -24,6 +23,8 @@ beschliesst:
 § 1
 1
 Der Index der Versicherungswerte für das Jahr 2015 beträgt 137 Punkte.
+2
+Der Index der Versicherungswerte für das Jahr 2016 beträgt 137 Punkte. *
 
 1 Gebäude-Feuer- und Gebäude-Elementarschadenversicherung,
 Tarifsätze (Versicherungsprämie, Brandschutzabgabe) je CHF 1'000
@@ -61,12 +62,8 @@ Minimalbetrag pro Objekt:
 CHF 3.35
 3
 Während der Bauzeit gilt Gebäudeklasse 1.
-§ 3
-Betriebszuschläge (aufgrund Nutzungszweck des Gebäudes)
-1
-Für die Feuer- und Elementarschadenversicherung wird ein Betriebszuschlag
-erhoben.
-1) SGS 350, GS 27.690
+
+1) GS 27.690, SGS 350
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -76,59 +73,61 @@ GS 2015.020
 
 350.115
 
+§ 3
+Betriebszuschläge (aufgrund Nutzungszweck des Gebäudes)
+1
+Für die Feuer- und Elementarschadenversicherung wird ein Betriebszuschlag
+erhoben.
 2
-
 Versicherungsprämiensatz:
 a.
 Betriebsklasse 1
-b.
+-b.
 Betriebsklasse 2
+CHF --.19
 c.
 Betriebsklasse 3
+CHF --.39
 d.
 Betriebsklasse 4
+CHF --.65
 e.
 Betriebsklasse 5
+CHF --.97
 f.
 Betriebsklasse 6
+CHF 1.94
 g.
 Betriebsklasse 7
+CHF 3.24
 h.
 Betriebsklasse 8
+CHF 4.54
 3
 Brandschutzabgabesatz:
 a.
 Betriebsklasse 1
-b.
+-b.
 Betriebsklasse 2
+CHF --.08
 c.
 Betriebsklasse 3
+CHF --.15
 d.
 Betriebsklasse 4
+CHF --.25
 e.
 Betriebsklasse 5
+CHF --.38
 f.
 Betriebsklasse 6
+CHF --.76
 g.
 Betriebsklasse 7
+CHF 1.26
 h.
 Betriebsklasse 8
-
--CHF --.19
-CHF --.39
-CHF --.65
-CHF --.97
-CHF 1.94
-CHF 3.24
-CHF 4.54
--CHF --.08
-CHF --.15
-CHF --.25
-CHF --.38
-CHF --.76
-CHF 1.26
 CHF 1.76
-
 § 4
 1
 Gebäudeklassen, Betriebszuschläge und allfällige Rabatte für schadenverhütende Massnahmen sind auf der Versicherungspolice aufgeführt.
@@ -217,6 +216,16 @@ Erstfassung
 
 GS 2015.020
 
+16.09.2015
+
+01.01.2016
+
+§ 1 Abs. 2
+
+eingefügt
+
+GS 2016.087
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2015.020
@@ -245,6 +254,16 @@ Erlass
 Erstfassung
 
 GS 2015.020
+
+§ 1 Abs. 2
+
+16.09.2015
+
+01.01.2016
+
+eingefügt
+
+GS 2016.087
 
 * Änderungstabellen am Schluss des Erlasses
 
