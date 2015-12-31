@@ -4,8 +4,8 @@ sr: "832.107.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/538"
 title: "Ordonnance du 12 septembre 2014 sur la correction des primes"
 lang: "fr"
-version: "2015-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/538/20150101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2014-538-20150101-fr-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/538/20160101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2014-538-20160101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ sur la correction des primes
 
 832.107.21
 
-du 12 septembre 2014 (Etat le 1er janvier 2015)
+du 12 septembre 2014 (Etat le 1er janvier 2016)
 
 Le Conseil fédéral suisse,
 vu l’art. 106c, al. 1 et 2, de la loi fédérale du 18 mars 1994
@@ -87,12 +87,13 @@ les primes.
 
 temps que la nouvelle prime de l’assurance obligatoire des soins. Ils comptabilisent
 le supplément unique de prime séparément des primes.
-4 L’assureur qui ne soumet pas à l’OFSP de demande d’approbation pour le supplé-
+4 L’assureur qui ne soumet pas à l’OFSP de demande d’approbation pour le sup-
 
-ment unique de prime doit prouver qu’il disposera encore de réserves suffisantes au
-sens de l’art. 78a, al. 1, de l’ordonnance du 27 juin 1995 sur l’assurance-maladie
-(OAMal)2 après avoir versé sa contribution dans le fonds visé à l’art. 106a, al. 1,
-LAMal. Il en apporte la preuve conformément à l’art. 78b, al. 3, OAMal.
+plément unique de prime doit prouver qu’il disposera encore de réserves suffisantes
+au sens de l’art. 11, al. 1, de l’ordonnance du 18 novembre 2015 sur la surveillance
+de l’assurance-maladie (OSAMal)2 après avoir versé sa contribution dans le fonds
+visé à l’art. 106a, al. 1, LAMal. Il en apporte la preuve conformément à l’art. 12,
+al. 3, OSAMal.3
 Art. 6
 
 Prélèvement, déduction et versement effectués par l’assureur
@@ -120,23 +121,27 @@ l’institution commune.
 
 ments de prime et des diminutions de prime par assureur. Celui-ci le compense avec
 la redistribution des taxes d’incitation.
+
+2
+3
+
+2
+
+RS 832.121
+Nouvelle teneur selon le ch. 4 de l’annexe à l’O du 18 nov. 2015 sur la surveillance de
+l’assurance-maladie, en vigueur depuis le 1er janv. 2016 (RO 2015 5165).
+
+Correction des primes. O
+
+832.107.21
+
 3 Lorsqu’un assuré change d’assureur en cours d’année, l’ancien assureur commu-
 
 nique au nouvel assureur si l’assuré fait partie de l’effectif déterminant au sens de
 l’art. 2, al. 1.
 4 L’OFSP publie chaque année les montants compensés par canton.
 
-2
-
-2
-
-RS 832.102
-
-Correction des primes. O
-
 Art. 8
-
-832.107.21
 
 Institution commune
 
