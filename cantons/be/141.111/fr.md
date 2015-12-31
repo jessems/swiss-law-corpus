@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "141.111"
 title: "Verordnung über die Stimmkreise"
 lang: "fr"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/129071/fr"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/129073/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22985"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance
 sur les circonscriptions politiques (OCP)
-du 04.09.2013 (état au 01.01.2014)
+du 04.09.2013 (état au 01.01.2016)
 
 Le Conseil-exécutif du canton de Berne,
 vu l’article 38, alinéa 2 de la loi du 5 juin 2012 sur les droits politiques (LDP) 1),
@@ -36,7 +36,7 @@ b
 c
 d
 e
-f
+f*
 g
 h
 
@@ -48,20 +48,20 @@ Wiggiswil et Deisswil bei Münchenbuchsee (arrondissement administratif
 de Berne-Mittelland), chef-lieu: Wiggiswil,
 Mötschwil et Rüti bei Lyssach (arrondissement administratif de
 l’Emmental), chef-lieu: Mötschwil,
-Höchstetten et Hellsau (arrondissement administratif de l’Emmental), cheflieu: Höchstetten,
-Ersigen, Niederösch et Oberösch (arrondissement administratif de
-l’Emmental), chef-lieu: Ersigen,
-Büren an der Aare et Meienried (arrondissement administratif du Seeland),
-chef-lieu: Büren,
+Höchstetten et Hellsau (arrondissement administratif de l’Emmental),
+chef-lieu: Höchstetten,
+…
+Büren an der Aare et Meienried (arrondissement administratif du
+Seeland), chef-lieu: Büren,
 Münchenwiler et Clavaleyres (arrondissement administratif de BerneMittelland), chef-lieu: Münchenwiler.
 
 RSB 141.1
 * Tableaux des modifications à la fin du document
 13-70
 
-2
-
 141.111
+
+2
 
 Art. 3
 Circonscription d’Eriz
@@ -102,10 +102,12 @@ le chancelier: Auer
 Tableau des modifications par date de décision
 Décision
 04.09.2013
+28.10.2015
 
 Entrée en
 vigueur
 01.01.2014
+01.01.2016
 
 Elément
 
@@ -114,14 +116,17 @@ Modification
 Référence ROB
 
 Texte législatif
+Art. 2 al. 1, f
 
 première version
+abrogé
 
 13-70
-
-4
+15-89
 
 141.111
+
+4
 
 Tableau des modifications par disposition
 Elément
@@ -129,17 +134,22 @@ Elément
 Décision
 
 Texte législatif
+Art. 2 al. 1, f
 
 04.09.2013
+28.10.2015
 
 Entrée en
 vigueur
 01.01.2014
+01.01.2016
 
 Modification
 
 Référence ROB
 
 première version
+abrogé
 
 13-70
+15-89
