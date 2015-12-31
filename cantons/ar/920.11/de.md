@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "920.11"
 title: "Pflanzenschutzverordnung"
 lang: "de"
-version: "2013-05-01"
-source: "https://www.lexfind.ch/tolv/6551/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/6552/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1766"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 920.11
 
 Pflanzenschutzverordnung
-vom 1. Dezember 1998 (Stand 1. Mai 2013)
+vom 1. Dezember 1998 (Stand 1. Januar 2016)
 
 Der Regierungsrat des Kantons Appenzell A.Rh.,
 gestützt auf Art. 178 des Bundesgesetzes vom 29. April 1998 über die Landwirtschaft 1), auf die Verordnung vom 5. März 1962 über Pflanzenschutz 2)
@@ -44,7 +44,7 @@ angezeigt erscheinen, um das Auftreten und die Ausdehnung von Pflanzenkrankheite
 Sie unterhält einen Pflanzenschutz-Beratungsdienst5).
 
 LwG (SR 910.1)
-Pflanzenschutzverordnung (PSV; SR 916.20
+Pflanzenschutzverordnung (PSV; SR 916.20)
 bGS 920.1
 4)
 Art. 150 LwG; Art. 1 PSV, Art. 2 V über die Bekämpfung der San-José-Schildlaus,
@@ -179,8 +179,8 @@ Rechtsschutz1)
 
 1
 
-Gegen Verfügungen der Zentralstelle für Pflanzenschutz kann beim Departement Volks- und Landwirtschaft innert 20 Tagen schriftlich Rekurs erhoben
-werden. Rekurse gegen Pflanzenschutzmassnahmen haben keine aufschiebende Wirkung.
+Gegen Verfügungen der Zentralstelle für Pflanzenschutz kann beim Departement Bau und Volkswirtschaft innert 20 Tagen schriftlich Rekurs erhoben
+werden. Rekurse gegen Pflanzenschutzmassnahmen haben keine aufschiebende Wirkung. *
 Art. 9
 
 Aufgehobene Erlasse
@@ -219,11 +219,19 @@ Inkrafttreten
 Element
 Anhang 1
 
+11.05.2015
+
+01.01.2016
+
+Art. 8 Abs. 1
+
 Änderung
 Name und Inhalt geändert
+geändert
 
 Lf. Nr. / Abl.
 1251 / 2013, S. 468
+1287 / 2015, S. 588
 
 5
 
@@ -233,20 +241,25 @@ Ausserrhodische Gesetzessammlung
 
 Änderungstabelle - Nach Artikel
 Element
+Art. 8 Abs. 1
 Anhang 1
 
 6
 
 Beschluss
+11.05.2015
 16.04.2013
 
 Inkrafttreten
+01.01.2016
 01.05.2013
 
 Änderung
+geändert
 Name und Inhalt geändert
 
 Lf. Nr. / Abl.
+1287 / 2015, S. 588
 1251 / 2013, S. 468
 
 Anhang
