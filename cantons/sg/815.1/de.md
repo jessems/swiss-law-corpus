@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "815.1"
 title: "Verordnung zum Bundesgesetz über die direkte Bundessteuer"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/815.1/versions/1857/show_as_json"
+version: "2016-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/815.1/versions/1998/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16572"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>zum Bundesgesetz über die direkte Bundessteuer
 
-vom 08.11.1994 (Stand 01.01.2015)
+vom 08.11.1994 (Stand 01.01.2016)
 
 Landammann und Regierungsrat des Kantons St.Gallen
 
@@ -39,12 +39,12 @@ als Verordnung:[^3]
 
 - a) Veranlagung der Steuerpflichtigen und Erhebung der Quellensteuern;
 - b) die Verfolgung von Steuerhinterziehungen und von Verletzungen von Verfahrenspflichten;[^7]
-- c) die Vertretung des Kantons bei der Festsetzung der Ansätze für die Quellenbesteuerung natürlicher Personen[^8], bei der Festlegung von Bezugsminima[^9] und in der Eidgenössischen Erlasskommission für die direkte Bundessteuer;[^10]
+- c)\* die Vertretung des Kantons bei der Festsetzung der Ansätze für die Quellenbesteuerung natürlicher Personen[^8] und bei der Festlegung von Bezugsminima;[^9]
 - d) …
-- e) die periodischen Steuerablieferungen und jährlichen Abrechnungen mit dem Bund;[^11]
-- f) der Erlass von Steuerbeträgen bis zu der vom Eidgenössischen Finanzdepartement festgesetzten Höhe;
-- g) die Repartition der kantonalen Anteile an der direkten Bundessteuer;[^12]
-- h) die öffentliche Bekanntgabe der allgemeinen Fälligkeits- und Zahlungstermine sowie der kantonalen Einzahlungsstellen zu Beginn des Jahres.[^13]
+- e) die periodischen Steuerablieferungen und jährlichen Abrechnungen mit dem Bund;[^10]
+- f)\* der Erlass von Steuerbeträgen;
+- g) die Repartition der kantonalen Anteile an der direkten Bundessteuer;[^11]
+- h) die öffentliche Bekanntgabe der allgemeinen Fälligkeits- und Zahlungstermine sowie der kantonalen Einzahlungsstellen zu Beginn des Jahres.[^12]
 
 ###### Art. 3 Gemeindesteuerämter
 
@@ -84,7 +84,7 @@ als Verordnung:[^3]
 
 <sup>3</sup> Die Kosten des Beschwerdeverfahrens richten sich nach den für die kantonalen Steuern massgebenden Bestimmungen.
 
-###### Art. 8 Quellensteuern[^14]
+###### Art. 8 Quellensteuern[^13]
 
 <sup>1</sup> Das Einsprache- und das Beschwerdeverfahren bei den Quellensteuern richtet sich nach den für die kantonalen Quellensteuern massgebenden Bestimmungen.
 
@@ -98,21 +98,21 @@ als Verordnung:[^3]
 
 ###### Art. 10 Bezug
 
-<sup>1</sup> Steuern und Steuerbussen werden in einem Betrag[^15] bezogen.
+<sup>1</sup> Steuern und Steuerbussen werden in einem Betrag[^14] bezogen.
 
 ###### Art. 11\* …
 
-###### Art. 12 Inventar und Siegelung[^16]
+###### Art. 12 Inventar und Siegelung[^15]
 
 <sup>1</sup> Inventaraufnahme und Siegelung erfolgen durch das kantonale Steueramt sowie durch die Inventarisationsbeamten und Urkundspersonen der politischen Gemeinden nach Weisungen des kantonalen Steueramtes.\*
 
-###### Art. 13 Löschung im Handelsregister[^17]
+###### Art. 13 Löschung im Handelsregister[^16]
 
-<sup>1</sup> Das Handelsregisteramt teilt dem kantonalen Steueramt die Löschungsanmeldung einer juristischen Person[^18] unverzüglich mit.\*
+<sup>1</sup> Das Handelsregisteramt teilt dem kantonalen Steueramt die Löschungsanmeldung einer juristischen Person[^17] unverzüglich mit.\*
 
-###### Art. 14 Eintragung im Grundbuch[^19]
+###### Art. 14 Eintragung im Grundbuch[^18]
 
-<sup>1</sup> Das Grundbuchamt reicht dem kantonalen Steueramt bei der Veräusserung eines Grundstücks einer in der Schweiz ausschliesslich aufgrund von Grundbesitz im Sinn von Art. 4 Abs. 1 lit. c und Art. 51 Abs. 1 lit. c DBG[^20] steuerpflichtigen Person vor dem Grundbucheintrag die Ausweise über den Rechtsgrund der Veräusserung ein.\*
+<sup>1</sup> Das Grundbuchamt reicht dem kantonalen Steueramt bei der Veräusserung eines Grundstücks einer in der Schweiz ausschliesslich aufgrund von Grundbesitz im Sinn von Art. 4 Abs. 1 lit. c und Art. 51 Abs. 1 lit. c DBG[^19] steuerpflichtigen Person vor dem Grundbucheintrag die Ausweise über den Rechtsgrund der Veräusserung ein.\*
 
 <sup>2</sup> Das kantonale Steueramt erteilt dem Grundbuchamt die schriftliche Zustimmung zum Grundbucheintrag.\*
 
@@ -120,7 +120,7 @@ als Verordnung:[^3]
 
 ###### Art. 15 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Die Verordnung über die Erhebung der eidgenössischen Wehrsteuer vom 6. Oktober 1945[^21] wird aufgehoben.
+<sup>1</sup> Die Verordnung über die Erhebung der eidgenössischen Wehrsteuer vom 6. Oktober 1945[^20] wird aufgehoben.
 
 ###### Art. 16 Vollzugsbeginn
 
@@ -135,6 +135,8 @@ nGS 39–93
 | Erlass | Grunderlass | 39–93 | 08.11.1994 | 01.01.1995 |
 | Art. 1 | geändert | 39–92 | 10.08.2004 | *keine Angabe* |
 | Art. 2 | geändert | 44–50 | 20.01.2009 | *keine Angabe* |
+| Art. 2, Abs. 1, c) | geändert | 2016-019 | 24.11.2015 | 01.01.2016 |
+| Art. 2, Abs. 1, f) | geändert | 2016-019 | 24.11.2015 | 01.01.2016 |
 | Art. 3, Abs. 1, b) | geändert | 33–117 | 20.10.1998 | *keine Angabe* |
 | Art. 3, Abs. 1, c) | geändert | 33–117 | 20.10.1998 | *keine Angabe* |
 | Art. 5 | geändert | 36–24 | 12.12.2000 | *keine Angabe* |
@@ -177,6 +179,8 @@ nGS 39–93
 | 04.12.2012 | 01.01.2013 | Art. 9 | geändert | 48–43 |
 | 16.12.2014 | 01.01.2015 | Art. 5 | aufgehoben | 2015-044 |
 | 16.12.2014 | 01.01.2015 | Art. 11 | aufgehoben | 2015-044 |
+| 24.11.2015 | 01.01.2016 | Art. 2, Abs. 1, c) | geändert | 2016-019 |
+| 24.11.2015 | 01.01.2016 | Art. 2, Abs. 1, f) | geändert | 2016-019 |
 
 [^1]: SR 642.11.
 [^2]: SR 642.118.2.
@@ -187,15 +191,14 @@ nGS 39–93
 [^7]: Art. 182 Abs. 4 des BG über die direkte Bundessteuer vom 14. Dezember 1990, SR 642.11.
 [^8]: Art. 85 Abs. 2 des BG über die direkte Bundessteuer vom 14. Dezember 1990, SR 642.11.
 [^9]: Art. 92 Abs. 5 des BG über die direkte Bundessteuer vom 14. Dezember 1990, SR 642.11.
-[^10]: Art. 102 Abs. 4 des BG über die direkte Bundessteuer vom 14. Dezember 1990, SR 642.11.
-[^11]: Art. 89, 101 und 196 des BG über die direkte Bundessteuer vom 14. Dezember 1990, SR 642.11.
-[^12]: Art. 111 Abs. 2 und Art. 197 des BG über die direkte Bundessteuer vom 14. Dezember 1990, SR 642.11.
-[^13]: Art. 163 Abs. 3 des BG über die direkte Bundessteuer vom 14. Dezember 1990, SR 642.11.
-[^14]: Art. 139 Abs. 2 des BG über die direkte Bundessteuer vom 14. Dezember 1990, SR 642.11.
-[^15]: Art. 161 Abs. 1 des BG über die direkte Bundessteuer vom 14. Dezember 1990, SR 642.11.
-[^16]: Art. 159 Abs. 1 des BG über die direkte Bundessteuer vom 14. Dezember 1990, SR 642.11.
-[^17]: Art. 171 des BG über die direkte Bundessteuer vom 14. Dezember 1990, SR 642.11.
-[^18]: Art. 49 des BG über die direkte Bundessteuer vom 14. Dezember 1990, SR 642.11.
-[^19]: Art. 172 des BG über die direkte Bundessteuer vom 14. Dezember 1990, SR 642.11.
-[^20]: BG über die direkte Bundessteuer vom 14. Dezember 1990, SR 642.11
-[^21]: nGS 11–107 (sGS 815.1).
+[^10]: Art. 89, 101 und 196 des BG über die direkte Bundessteuer vom 14. Dezember 1990, SR 642.11.
+[^11]: Art. 111 Abs. 2 und Art. 197 des BG über die direkte Bundessteuer vom 14. Dezember 1990, SR 642.11.
+[^12]: Art. 163 Abs. 3 des BG über die direkte Bundessteuer vom 14. Dezember 1990, SR 642.11.
+[^13]: Art. 139 Abs. 2 des BG über die direkte Bundessteuer vom 14. Dezember 1990, SR 642.11.
+[^14]: Art. 161 Abs. 1 des BG über die direkte Bundessteuer vom 14. Dezember 1990, SR 642.11.
+[^15]: Art. 159 Abs. 1 des BG über die direkte Bundessteuer vom 14. Dezember 1990, SR 642.11.
+[^16]: Art. 171 des BG über die direkte Bundessteuer vom 14. Dezember 1990, SR 642.11.
+[^17]: Art. 49 des BG über die direkte Bundessteuer vom 14. Dezember 1990, SR 642.11.
+[^18]: Art. 172 des BG über die direkte Bundessteuer vom 14. Dezember 1990, SR 642.11.
+[^19]: BG über die direkte Bundessteuer vom 14. Dezember 1990, SR 642.11
+[^20]: nGS 11–107 (sGS 815.1).
