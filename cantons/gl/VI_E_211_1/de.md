@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VI E/211/1"
 title: "Gesetz über die Jagd und den Schutz wildlebender Säugetiere und Vögel"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/38051/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/194109/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7494"
 format: "pdf"
 ---
@@ -13,58 +13,59 @@ VI E/211/1
 Gesetz über die Jagd und den Schutz wildlebender
 Säugetiere und Vögel *
 (Kantonales Jagdgesetz)
-Vom 6. Mai 1979 (Stand 1. Januar 2009)
+Vom 6. Mai 1979 (Stand 1. Januar 2016)
 
 (Erlassen von der Landsgemeinde am 6. Mai 1979)1)
 Art. 1 *
 
 Rechtsgrundlagen
 
-1
-
 Die Jagd ist im Kanton Glarus ein Regal des Staates. Ihre Ausübung wird
 im Rahmen der eidgenössischen Gesetzgebung über die Jagd und den
 Schutz wild lebender Säugetiere und Vögel durch dieses Gesetz und seine
 Ausführungsbestimmungen geregelt.
+1
+
 Art. 2
 
 Jagdsystem
-
-1
 
 Die Jagd wird nach dem Patentsystem ausgeübt.
 2
 Das Recht zur Ausübung der Jagd wird mit dem Bezug des Jagdpatentes
 erworben, welches von der kantonalen Jagdbehörde ausgestellt wird. *
+1
+
 Art. 3
 
 Aufgaben des Kantons
 
-1
-
 Dem Kanton obliegen insbesondere folgende Aufgaben:
 a.
-Regelung und Planung der Jagd gemäss Artikel 3 Absatz 1 des Bundesgesetzes sowie Überwachung des Jagdwesens;
+Regelung und Planung der Jagd gemäss Artikel 3 Absatz 1 des
+Bundesgesetzes sowie Überwachung des Jagdwesens;
 b.
-die Jagdverwaltung, die Jagdpolizei und die Organisation der Wildhut;
+die Jagdverwaltung, die Jagdpolizei und die Organisation der
+Wildhut;
 c.
 die Erhaltung eines gesunden Wildbestandes;
 d.
 die Erhaltung geschützter Wild- und Vogelarten;
 e.
-die Erhaltung, der Schutz und die Verbesserung des Lebensraumes
-der freilebenden Tiere.
+die Erhaltung, der Schutz und die Verbesserung des Lebensraumes der freilebenden Tiere.
+1
+
 Art. 4 *
 
 Verhütung von Wildschäden
-
-1
 
 Der Kanton sorgt dafür, dass der Wildbestand auf einem für die Land- und
 Forstwirtschaft erträglichen Mass gehalten wird. Der am Wald verursachte
 Wildschaden darf die Verjüngung mit standortsgemässen Baumarten nicht
 gefährden. Der Regierungsrat trifft Massnahmen zur Verhütung von Wildschäden. Er kann jederzeit Massnahmen gegen einzelne geschützte oder
 jagdbare Tiere, welche erhebliche Schäden anrichten, anordnen oder bewilligen. Ausgenommen sind geschützte Tiere, die der Bundesrat nach Artikel 13 Absatz 4 des Bundesgesetzes bestimmt. Die einschlägigen Bestimmungen des Kantonalen Waldgesetzes 2) bleiben vorbehalten.
+1
+
 1)
 2)
 
@@ -80,58 +81,64 @@ Art. 4a *
 
 Vergütung von Wildschäden
 
+Der Kanton entschädigt angemessen die durch jagdbares Wild verursachten Schäden an Wald, landwirtschaftlichen Kulturen und Nutztieren. Ausgenommen sind Schäden durch Tiere, gegen welche nach Artikel 12 Absatz 3
+des Bundesgesetzes sowie Artikel 9 Absatz 1 der Jagdverordnung2) Selbsthilfemassnahmen ergriffen werden dürfen. Eine Entschädigung wird abgelehnt, wenn der Geschädigte die ihm zumutbaren Abwehrmassnahmen nicht
+getroffen hat. Bund und Kanton entschädigen den durch bestimmte geschützte Wildarten verursachten Schaden im Rahmen der Bundesgesetzgebung (Art. 13 Abs. 4 Bundesgesetz).
 1
 
-Der Kanton entschädigt angemessen die durch jagdbares Wild verursachten Schäden an Wald, landwirtschaftlichen Kulturen und Nutztieren. Ausgenommen sind Schäden durch Tiere, gegen welche nach Artikel 12 Absatz 3
-des Bundesgesetzes sowie Artikel 9 Absatz 1 der Jagdverordnung1) Selbsthilfemassnahmen ergriffen werden dürfen. Eine Entschädigung wird abgelehnt, wenn der Geschädigte die ihm zumutbaren Abwehrmassnahmen nicht
-getroffen hat. Bund und Kanton entschädigen den durch bestimmte geschützte Wildarten verursachten Schaden im Rahmen der Bundesgesetzgebung (Art. 13 Abs. 4 Bundesgesetz).
 Art. 4b *
 
 Finanzierung der Entschädigungen für Wildschadenverhütung
 und -vergütung
-
-1
 
 Zum Zwecke einer möglichst ausgeglichenen Finanzierung der Schadenverhütungsmassnahmen und der Wildschäden unterhält der Kanton einen
 Wildschadenfonds. Dieser wird gespiesen
 a.
 durch einen jährlichen Zuschlag von maximal 10 Prozent zur Patenttaxe;
 b.
-durch einen jährlichen Beitrag von 10 Prozent aus den Einnahmen, die
-der Kanton aus dem Wildabschuss erzielt.
+durch einen jährlichen Beitrag von 10 Prozent aus den Einnahmen,
+die der Kanton aus dem Wildabschuss erzielt.
 2
 Über die Verhütung und Vergütung von Wildschäden erlässt der Landrat
-eine Verordnung2).
+eine Verordnung3).
+1
+
 Art. 5
 
 Zuständigkeit des Landrates
 
-1
-
-Der Landrat erlässt eine Verordnung, in welcher die erforderlichen Vorschriften über die Ausübung der Jagd enthalten sind. Er legt, soweit hiefür
+Der Landrat erlässt eine Verordnung, in welcher die erforderlichen Vorschriften über die Ausübung der Jagd enthalten sind. Er legt, soweit hierfür
 nicht der Bund zuständig ist, die Bannbezirke fest. *
 2
 Er erlässt insbesondere Bestimmungen über:
 a.
 die Patentarten und -taxen;
 b.
-die Voraussetzungen über Erteilung, Verweigerung und Entzug der Patente;
+die Voraussetzungen über Erteilung, Verweigerung und Entzug der
+Patente;
 c.
 das jagdbare und zu schützende Wild;
-d. * den Schutz der wildlebenden Säugetiere und Vögel vor Störungen
+d. *
+den Schutz der wildlebenden Säugetiere und Vögel vor Störungen
 (Art. 7 Abs. 4 Bundesgesetz);
-e. * die Jagdzeiten und die Schontage;
-f. * die zulässigen Waffen und Munition sowie die Waffenkontrolle;
-g. * verbotene Jagd- und Hilfsmittel.
+e. *
+die Jagdzeiten und die Schontage;
+f. *
+die zulässigen Waffen und Munition sowie die Waffenkontrolle;
+g. *
+verbotene Jagd- und Hilfsmittel.
+1
+
 Art. 6 *
 
 Aufsicht
 
+Das zuständige Departement übt die unmittelbare Aufsicht über den
+Vollzug der Jagdgesetzgebung aus.
 1
 
-Das zuständige Departement übt die unmittelbare Aufsicht über den Vollzug der Jagdgesetzgebung aus.
-1)
 2)
+3)
 
 2
 
@@ -142,8 +149,6 @@ VI E/211/1
 Art. 7
 
 Zuständigkeit des Regierungsrates
-
-1
 
 Der Regierungsrat erlässt Bestimmungen über:
 a.
@@ -172,66 +177,87 @@ und Tier einschränkende Verfügungen zu erlassen.
 4
 Zum Schutze bestimmter Wildarten oder zur allgemeinen Wildhege kann
 der Regierungsrat, nach Anhören der betroffenen Gemeinden, Schongebiete, Schutzzonen und Vogelschutzgebiete schaffen. *
+1
+
 Art. 8
 
 Jagdkommission
-
-1
 
 Zur Begutachtung und Vorberatung aller das Jagdwesen sowie den Wildund Vogelschutz betreffenden Fragen wählt der Regierungsrat eine Jagdkommission und die Ersatzmitglieder.
 2
 Diese besteht aus dem Vorsteher des für das Jagdwesen zuständigen Departements als Vorsitzendem, einem Vertreter der Wildhut, vier Vertretern
 der organisierten Jäger sowie je einem Vertreter des Glarner Bauernverbandes, der für den Wald zuständigen kantonalen Verwaltungsbehörde, des
 Waldwirtschaftsverbandes, der Naturschutzvereinigungen und des Tierschutzes. *
+1
+
 Art. 9 *
 
 Wildhüter; Hegekommission
-
-1
 
 Für die eidgenössischen Jagdbanngebiete, die kantonalen Schongebiete
 und das offene Jagdgebiet werden Wildhüter bestellt. Das zuständige Departement erlässt ein Dienstreglement.
 2
 Es ernennt die Hegekommission und erlässt ein Hegereglement.
-Art. 10
-
-Interkantonale Vereinbarungen
-
 1
 
-Der Regierungsrat ist ermächtigt, mit andern Kantonen Vereinbarungen
-über das Jagdwesen abzuschliessen.
+Art. 9a *
+
+Entschädigung von Dienstleistungen
+
+Für Dienstleistungen der kantonalen Jagdbehörde und der Wildhut werden
+Gebühren erhoben, insbesondere für:
+a.
+Einsätze bei Schadenfällen;
+b.
+von Dritten veranlasste Massnahmen;
+c.
+Führungen und Öffentlichkeitsarbeit.
+2
+Die Höhe der Gebühren bemisst sich nach dem Zeit- und Sachaufwand.
+1
 
 3
 
 VI E/211/1
-Art. 10a * Rechtsschutz
+3
+
+Der Regierungsrat regelt die Einzelheiten.
+
+Art. 10
+
+Interkantonale Vereinbarungen
+
+Der Regierungsrat ist ermächtigt, mit andern Kantonen Vereinbarungen
+über das Jagdwesen abzuschliessen.
 1
 
+Art. 10a * Rechtsschutz
 Der Rechtsschutz gegen Verfügungen gestützt auf dieses Gesetz und seine Ausführungserlasse richtet sich unter Vorbehalt der nachfolgenden Abweichung nach dem Verwaltungsrechtspflegegesetz 1).
 2
 Die Frist zur Erhebung von Beschwerden beim zuständigen Departement
 gegen Schätzungsentscheide betreffend die Vergütung von Wildschäden
 beträgt zehn Tage.
+1
+
 Art. 11
 
 Strafbestimmung
 
-1
-
 Übertretungen dieses Gesetzes und der gestützt darauf erlassenen Verordnungen, Beschlüsse und Verfügungen werden, soweit nicht die Strafbestimmungen des Bundes zur Anwendung kommen, vom Richter mit Haft oder
 Busse bestraft.
-Art. 12
 1
+
+Art. 12
 
 Inkrafttreten, Aufhebung bisherigen Rechts
 
 Dieses Gesetz tritt am 1. Juli 1980 in Kraft.
-2
 Mit dem Inkrafttreten dieses Gesetzes werden alle ihm widersprechenden
 Bestimmungen, insbesondere das Vollziehungsgesetz vom 5. Mai 19632)
 zum Bundesgesetz über Jagd und Vogelschutz sowie der Beschluss der
 Landsgemeinde vom 3. Mai 19593) betreffend Bannung des Gebietes BergliBitziberg in der Gemeinde Glarus gegen jegliche Jagd, aufgehoben.
+1
+2
 
 1)
 2)
@@ -476,6 +502,16 @@ totalrevidiert
 
 SBE X/7 518
 
+03.05.2015
+
+01.01.2016
+
+Art. 9a
+
+eingefügt
+
+SBE 2015 34
+
 5
 
 VI E/211/1
@@ -680,6 +716,16 @@ Art. 9
 totalrevidiert
 
 SBE X/1 50
+
+Art. 9a
+
+03.05.2015
+
+01.01.2016
+
+eingefügt
+
+SBE 2015 34
 
 Art. 10a
 
