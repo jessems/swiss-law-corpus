@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "261.11"
 title: "Reglement zur Ausführung des Gesetzes vom 20. September 1967 über das Notariat"
 lang: "fr"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/29191/fr"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/29193/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6152"
 format: "pdf"
 ---
@@ -14,6 +14,7 @@ Règlement
 du 7 octobre 1986
 
 d’exécution de la loi du 20 septembre 1967 sur le notariat
+
 Le Conseil d’Etat du canton de Fribourg
 Vu la loi du 20 septembre 1967 sur le notariat (LN), notamment son article
 80 ;
@@ -31,13 +32,9 @@ Arrête :
 CHAPITRE PREMIER
 Organisation du notariat
 Art. 1
-
 Octroi de la patente (art. 4 LN)
-
 1 Le candidat qui requiert l’octroi d’une patente de notaire doit produire au
-
 Service de la justice (ci-après : le Service) les pièces suivantes :
-
 a) une attestation selon laquelle il a l’exercice des droits civils ;
 b) un certificat de mœurs ;
 c) un extrait du casier judiciaire ;
@@ -105,14 +102,13 @@ n’apparaît plus suffisante.
 261.11
 
 Notariat – R
+4
 
 Les sûretés sont fournies par période de dix ans ; elles doivent être
 fournies ou conservées pour la période de dix ans qui suit l’expiration de
 l’office du notaire concerné.
 5 Au surplus, les dispositions régissant les sûretés à fournir par le personnel
 de l’Etat sont applicables par analogie.
-4
-
 Art. 7
 Dépôts (art. 27 LN)
 1 Le notaire a l’obligation de conserver séparément de ses propres deniers
@@ -126,18 +122,14 @@ vue de paiements à brève échéance.
 l’intérêt des sommes pour le versement desquelles il est en retard (art. 27
 al. 2 et 32 al. 2 LN, 400 al. 2 CO).
 Art. 8
-
 Comptabilité (art. 28 LN)
-
 1 Le notaire tient une comptabilité en la forme commerciale indiquant les
-
 créances et les dettes qu’il a à l’égard de clients ou de tiers et qui résultent
 de son office.
 2 Il tient également une comptabilité auxiliaire relative à ses émoluments,
 honoraires, débours et aux provisions versées par les clients.
 3 Les livres doivent être tenus constamment à jour.
 4 Les inspecteurs peuvent donner des instructions à ce sujet.
-
 Art. 9
 
 Inspection (art. 36-37 LN)
@@ -158,11 +150,8 @@ Notariat – R
 CHAPITRE II
 Forme des actes notariés
 Art. 10
-
 Contrôle de l’identité et de la capacité (art. 24, 49 al. 4 LN)
-
 1 Le notaire doit indiquer dans l’acte comment il a contrôlé l’identité des
-
 parties (par exemple : connaissance personnelle, témoignage d’un tiers
 connu du notaire, pièce de légitimation).
 2 Il mentionne comment il s’est assuré de la validité et de l’étendue des
@@ -170,11 +159,8 @@ pouvoirs de toute personne intervenant comme mandataire, autorisant ou à
 un autre titre (par exemple : acte de nomination, extrait du registre du
 commerce).
 Art. 11
-
 Procurations (art. 56 LN)
-
 1 Le notaire ne doit accepter que des procurations qui :
-
 a) identifient suffisamment les mandants et les mandataires par leur nom,
 prénom, filiation et domicile, à moins qu’il ne s’agisse d’une
 procuration en blanc ;
@@ -205,16 +191,14 @@ Service est compétent pour fixer des normes relatives à la qualité du papier.
 
 4
 
-261.11
-
 Notariat – R
+
+261.11
 
 2 Les feuilles d’un même acte sont jointes et signées par le notaire et les
 
 parties.
-
 3 Les pièces annexées (par exemple : procurations, autorisations, extraits)
-
 sont jointes à la minute.
 4 Si, au lieu de recopier le contenu d’un extrait du registre foncier dans la
 minute, le notaire renvoie à un extrait annexé, il doit mentionner les articles
@@ -232,39 +216,37 @@ compétent pour fixer des normes relatives à la qualité du papier.
 l’établissement des expéditions.
 Art. 14
 Ecriture et formules
-Le Service peut, au besoin, édicter des prescriptions concernant le
+1 Le Service peut, au besoin, édicter des prescriptions concernant le
 matériel d’écriture.
 2 La Chambre des notaires peut, en accord avec le Service, prescrire
 l’emploi de formules telles que récépissé de dépôt de dispositions pour
 cause de mort, procuration, note d’émoluments, d’honoraires et débours et
 avis d’instrumentation.
-1
-
 CHAPITRE III
 Registres et conservations des actes
 Art. 15
 
 Registres (art. 76 LN)
 a) Enumération
-
 Le notaire tient les registres suivants :
 – registre A : pour les minutes et pour les actes délivrés en brevet, à
 l’exception des légalisations et des vidimus ;
 – registre B : pour les actes concernant les dispositions pour cause de
 mort ;
-–
-
-registre C : pour les titres déposés.
+– registre C : pour les titres déposés.
 
 5
 
-Notariat – R
-
 261.11
 
+Notariat – R
+
 Art. 16
+
 b) Contenu
+
 1 Le notaire inscrit dans le registre approprié, jour par jour, sans blanc ni
+
 interligne, et par ordre de numérotation, tous les actes et titres qu’il reçoit.
 2 Le registre B contient la mention des testaments et pactes successoraux
 reçus par le notaire, des testaments olographes déposés chez lui (art. 147
@@ -278,7 +260,6 @@ Conservation des actes (art. 70, 76 LN)
 agréé par le Service.
 2 Il en est de même pour les copies des actes délivrés en brevet.
 3 La procuration concernant un cautionnement (art. 493 al. 6 CO) reste
-
 annexée à l’acte et une copie en est gardée avec la copie de l’acte de
 cautionnement.
 4 Les copies des actes en brevet doivent être déclarées conformes à
@@ -303,28 +284,25 @@ des dispositions pour cause de mort.
 être annoncés au Registre central des testaments ; cette annonce n’a pas lieu
 en cas de refus du disposant.
 3 Le notaire est tenu de contrôler mensuellement, sur la base de la liste des
-décès publiée chaque mois dans la Feuille officielle par le Service des
+décès publiée chaque mois dans la Feuille officielle par le Service cantonal
 6
 
 261.11
 
 Notariat – R
 
-impôts sur les successions et les donations, si les personnes dont il a
-instrumenté les dispositions pour cause de mort ou qui les lui ont remises
-en dépôt vivent encore.
+des contributions, si les personnes dont il a instrumenté les dispositions
+pour cause de mort ou qui les lui ont remises en dépôt vivent encore.
 4 A l’occasion de l’ouverture d’un testament et de l’établissement d’un
 certificat d’héritiers, le notaire interroge le Registre central des testaments
 sur l’existence de dispositions pour cause de mort enregistrées.
 Art. 20
 Propriété des actes et registres
-Les actes et registres notariaux, ainsi que leurs annexes, sont une
+1 Les actes et registres notariaux, ainsi que leurs annexes, sont une
 propriété publique confiée aux soins des notaires.
 2 Si un acte notarié est reçu par plusieurs notaires, il doit ressortir de l’acte
 quel est le notaire qui a la garde de la minute ; les autres notaires doivent
 conserver une copie.
-1
-
 CHAPITRE IV
 Dépôt des actes et registres
 Art. 21
@@ -367,9 +345,10 @@ Notariat – R
 4 Le notaire désigné est compétent pour établir les expéditions ultérieures
 
 qui pourraient être demandées.
-
 Art. 24
+
 Suspension d’un notaire (art. 13bis, 42 LN)
+
 Lorsque le Conseil d’Etat suspend un notaire de ses fonctions, il indique
 dans son arrêté si et dans quelle mesure les dispositions des articles 21 à 23
 ci-dessus sont applicables.
@@ -382,27 +361,21 @@ pièces déposées aux Archives ou chez le notaire désigné.
 CHAPITRE V
 Dispositions diverses
 Art. 26
-
 Frais
-
 1 Les frais de l’inventaire de l’étude sont à la charge du notaire ou de ses
-
 héritiers.
-
 2 Le notaire supporte les frais d’inspection de son étude.
 3 Les frais d’inventaire et d’inspection sont fixés entre 500 et 1000 francs,
-
 débours non compris.
-
 Art. 27
 Abrogation
 Le règlement d’exécution du 29 décembre 1967 de la loi sur le notariat du
 20 septembre 1967 est abrogé.
 Art. 28
+...
 
 Disposition transitoire
 
-...
 Art. 29
 
 Entrée en vigueur
