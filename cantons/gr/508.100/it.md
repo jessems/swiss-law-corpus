@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "508.100"
 title: "Verordnung über das Bestattungswesen"
 lang: "it"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/45179/it"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/45181/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8419"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 508.100
 
 Ordinanza sulle sepolture
-del 27 ottobre 1998 (stato 1 gennaio 2007)
+del 27 ottobre 1998 (stato 1 gennaio 2016)
 
 emanata dal Governo il 27 ottobre 1998
 ai sensi dell'art. 5 della legge sull'igiene pubblica del Cantone dei Grigioni del 2 dicembre 19841)
@@ -59,19 +59,20 @@ tomba.
 L'Ufficio competente può permettere eccezioni su richiesta motivata dei familiari o
 del comune. *
 Art. 6
-Collaborazione del medico distrettuale
+Collaborazione del medico delegato *
 1
-Prima dell'esumazione dev'essere presente il medico distrettuale, che darà i necessari ordini di polizia sanitaria.
+Prima dell'esumazione dev'essere presente il medico delegato, che darà i necessari
+ordini di polizia sanitaria. *
 Art. 7
 Trasporto di cadaveri esumati
 1
-Il trasporto di una salma esumata è possibile solo con il permesso del medico distrettuale e secondo le sue istruzioni.
+Il trasporto di una salma esumata è possibile solo con il permesso del medico dele gato e secondo le sue istruzioni. *
 
 3. Carte di passo per cadaveri
 Art. 8
 Rilascio
 1
-Le carte di passo per cadaveri sono rilasciate dai medici distrettuali e dai loro sostituti.
+Le carte di passo per cadaveri sono rilasciate dai medici delegati e dai loro sostituti. *
 
 4. Disposizione finale
 Art. 9
@@ -94,21 +95,41 @@ Tabella modifiche - Secondo decisione
 Decisione
 27.10.1998
 24.10.2006
+23.06.2015
+23.06.2015
+23.06.2015
+23.06.2015
 
 Entrata in vigore
 01.12.1998
 01.01.2007
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 
 Elemento
 atto normativo
 Art. 5 cpv. 2
+Art. 6
+Art. 6 cpv. 1
+Art. 7 cpv. 1
+Art. 8 cpv. 1
 
 Cambiamento
 prima versione
 modifica
+modifica titolo
+modifica
+modifica
+modifica
 
 Rimando AGS
 2006, 4297
+2015-019
+2015-019
+2015-019
+2015-019
 
 3
 
@@ -118,20 +139,40 @@ Tabella modifiche - Secondo articolo
 Elemento
 atto normativo
 Art. 5 cpv. 2
+Art. 6
+Art. 6 cpv. 1
+Art. 7 cpv. 1
+Art. 8 cpv. 1
 
 4
 
 Decisione
 27.10.1998
 24.10.2006
+23.06.2015
+23.06.2015
+23.06.2015
+23.06.2015
 
 Entrata in vigore
 01.12.1998
 01.01.2007
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 
 Cambiamento
 prima versione
 modifica
+modifica titolo
+modifica
+modifica
+modifica
 
 Rimando AGS
 2006, 4297
+2015-019
+2015-019
+2015-019
+2015-019
