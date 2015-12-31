@@ -3,15 +3,15 @@ jurisdiction: "LU"
 number: "739"
 title: "Reklameverordnung"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/60091/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/60093/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11369"
 format: "pdf"
 ---
 
 Nr. 739
 Reklameverordnung
-vom 3. Juni 1997 (Stand 1. Januar 2014)
+vom 3. Juni 1997 (Stand 1. Januar 2016)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf Artikel 106 Absatz 2 des Strassenverkehrsgesetzes vom 19. Dezember
@@ -109,29 +109,32 @@ diese nicht wie Reklameanschlagstellen benützt werden.
 
 Ausnahmen
 Keiner Bewilligung bedürfen unter dem Vorbehalt der bundesrechtlichen Regelung für
-Strassenreklamen
+Strassenreklamen, insbesondere der Vorschriften zur Verkehrssicherheit, *
 a.
 Fremdreklamen an Reklameanschlagstellen,
 1
 
 Nr. 739
-b.
 
 3
 
+b.
+
 unbeleuchtete, flach an der Fassade angebrachte Firmenanschriften von höchstens
 0,5 m²,
+c.
 Reklamen für besondere Verkaufs- und Dienstleistungsangebote von höchstens
 1,2 m²,
+d.
 Reklamen für örtliche Veranstaltungen wie gesellschaftliche oder sportliche Anlässe, Ausstellungen usw. von höchstens 1,2 m² während 6 Wochen vor und 5 Tagen nach der Veranstaltung,
+e.
 Reklamen für Wahlen und Abstimmungen von höchstens 3,5 m² während 6 Wochen vor und 5 Tagen nach dem Wahl- oder Abstimmungstag,
+f.
 Reklamen, die während der Bauzeit über den Bau, die Bauherrschaft, die am Bau
 beteiligten oder die vom Bau betroffenen Unternehmungen und Firmen orientieren.
-
-c.
-d.
-e.
-f.
+2
+Die Gemeinden können in ihren Bau- und Zonenreglementen vorsehen, dass Reklamen
+gemäss Absatz 1d bis höchstens 3,5 m² keiner Bewilligung bedürfen. *
 
 2.2 Bewilligungsverfahren
 § 7*
@@ -154,7 +157,8 @@ Es ist durch den Gesuchsteller oder die Gesuchstellerin und durch den Grundeigen
 3
 
 Soweit der Gemeinde die Kompetenz zur Bewilligung von Reklamen nicht übertragen
-worden ist, leitet sie das Gesuch mit ihrem Antrag an die Dienststelle Raum und Wirtschaft weiter. *
+worden ist, leitet sie das Gesuch mit ihrem Antrag an die Dienststelle Raum und
+Wirtschaft weiter. *
 
 § 9
 
@@ -166,9 +170,6 @@ ein Situationsplan (Auszug aus dem nachgeführten Grundbuchplan) im Massstab
 b.
 eine massstäbliche Skizze oder Fotomontage mit Angaben über Art, Ausführung,
 Grösse, Farbe und Text der Reklame,
-c.
-eine Bewilligung der zuständigen Behörde, wenn die Reklame öffentlichen Grund
-beansprucht.
 1
 
 5
@@ -180,8 +181,11 @@ den §§ 7 und 8 die Bezeichnung «Dienststelle Raumentwicklung, Wirtschaftsför
 
 Nr. 739
 
-2
+c.
 
+eine Bewilligung der zuständigen Behörde, wenn die Reklame öffentlichen Grund
+beansprucht.
+2
 Wenn es zur Prüfung des Gesuchs notwendig ist, können weitere Unterlagen einverlangt werden.
 
 § 10
@@ -227,11 +231,6 @@ nicht 90 Tage vor Ablauf der Geltungsdauer etwas anderes verfügt.
 2
 
 Die Bewilligungsbehörde kann eine Verlängerung im Sinn von Absatz 1 in der Bewilligung ausschliessen, wenn eine Reklame – etwa für örtliche Veranstaltungen oder für besondere Verkaufsangebote – nur für einen bestimmten Zeitraum vorgesehen ist.
-3
-
-Die Bewilligung erlischt,
-a.
-wenn der Bewilligungsnehmer oder die Bewilligungsnehmerin darauf verzichtet,
 6
 7
 8
@@ -243,17 +242,21 @@ SRL Nr. 760
 SRL Nr. 709a
 
 Nr. 739
-b.
-c.
 
 5
 
+3
+
+Die Bewilligung erlischt,
+a.
+wenn der Bewilligungsnehmer oder die Bewilligungsnehmerin darauf verzichtet,
+b.
 wenn die Bewilligungsbehörde dies innert der in Absatz 1 genannten Frist verfügt,
+c.
 wenn in den Fällen von Absatz 2 die Geltungsdauer der Reklamebewilligung ausläuft,
+d.
 wenn von der Bewilligung innert eines Jahres seit rechtskräftiger Erteilung kein
 Gebrauch gemacht wird; die Bewilligungsbehörde kann in diesem Fall die Bewilligung ausnahmsweise um ein Jahr verlängern.
-
-d.
 
 § 13
 
@@ -278,6 +281,14 @@ durch Reklamen nach Massgabe des Strassengesetzes vom 21. März 1995 (§ 25).
 Gegen alle in Anwendung dieser Verordnung getroffenen Entscheide kann innert 20 Tagen seit Zustellung beim Kantonsgericht 10 Verwaltungsgerichtsbeschwerde eingereicht
 werden.
 
+10
+
+Gemäss Änderung vom 30. April 2013, in Kraft seit dem 1. Juni 2013 (G 2013 187), wurde die Bezeichnung «Verwaltungsgericht» durch «Kantonsgericht» ersetzt.
+
+6
+
+Nr. 739
+
 3 Zulässigkeit und Ausgestaltung der Reklamen
 3.1 Bestimmungen für alle Reklamearten
 § 15
@@ -288,18 +299,7 @@ a.
 wenn sie die Verkehrssicherheit beeinträchtigen, mit Signalen oder Markierungen
 verwechselt werden oder durch ihre Ausgestaltung deren Wirkung herabsetzen
 könnten,
-1
-
-10
-
-Gemäss Änderung vom 30. April 2013, in Kraft seit dem 1. Juni 2013 (G 2013 187), wurde die Bezeichnung «Verwaltungsgericht» durch «Kantonsgericht» ersetzt.
-
-6
-
-Nr. 739
-
 b.
-
 wenn sie durch ihre Ausgestaltung oder Häufung das Orts- oder Landschaftsbild
 beeinträchtigen ,
 c.
@@ -309,6 +309,8 @@ e.
 wenn sie gegen Sitte und Anstand verstossen, insbesondere die menschliche Würde und Integrität verletzen.
 2
 In den Fällen von Absatz 1a ist die Signalisationsverordnung (Art. 96 f.) massgebend. *
+1
+
 3
 
 Weitere bau- oder planungsrechtliche Vorschriften des kantonalen und kommunalen
@@ -336,13 +338,16 @@ sowie zur Wirkungsdistanz stehen.
 1
 
 2
+3
 
 …*
 
-3
-
 Bei Einkaufszentren, Hochhäusern und dergleichen, in denen sich eine Vielzahl von
 Betrieben befindet, sind die Reklamen in geeigneter Form zusammenzufassen und in ihrer Grösse unter Wahrung der Gleichbehandlung der Betriebe zu beschränken.
+
+Nr. 739
+
+7
 
 3.2 Bestimmungen für einzelne Reklamearten
 § 18 *
@@ -351,15 +356,10 @@ Eigenreklamen
 Pro Betrieb oder Firma ist eine Eigenreklame je Fassade zulässig. An der strassenseitigen Fassade sind weitere Eigenreklamen gestattet, wenn sie parallel zur Strasse angebracht werden.
 1
 
-Nr. 739
-
-7
-
 § 19 *
 
 Fremdreklamen
-Fremdreklamen dürfen grundsätzlich nur an bewilligten Reklameanschlagstellen
-gemäss § 3 Absatz 6 angebracht werden.
+Fremdreklamen dürfen grundsätzlich nur an bewilligten Reklameanschlagstellen gemäss § 3 Absatz 6 angebracht werden.
 1
 
 2
@@ -395,6 +395,16 @@ Unterhalt
 Der Bewilligungsnehmer oder die Bewilligungsnehmerin ist für den ordnungsgemässen Unterhalt der Reklamen und der Reklameanschlagstellen verantwortlich.
 1
 
+11
+
+Gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003
+(G 2003 89), wurde die Bezeichnung «Bau- und Verkehrsdepartement» durch «Bau-, Umwelt- und
+Wirtschaftsdepartement» ersetzt.
+
+8
+
+Nr. 739
+
 2
 
 Die Bewilligungsbehörde kann Anordnungen treffen oder die Reklamebewilligung widerrufen, wenn die Reklame nicht ordnungsgemäss unterhalten wird.
@@ -405,16 +415,6 @@ Wiederherstellung des rechtmässigen Zustands
 Wer den Bestimmungen dieser Verordnung oder einer gestützt auf diese Verordnung erlassenen Verfügung zuwiderhandelt oder eine Bedingung oder Auflage nicht erfüllt, hat
 auf seine Kosten den rechtswidrigen Zustand zu beseitigen.
 1
-
-11
-
-Gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003
-(G 2003 89), wurde die Bezeichnung «Bau- und Verkehrsdepartement» durch «Bau-, Umwelt- und
-Wirtschaftsdepartement» ersetzt.
-
-8
-
-Nr. 739
 
 2
 
@@ -456,21 +456,25 @@ Aufhebung bisherigen Rechts
 Die Reklameverordnung des Kantons Luzern vom 8. September 1975 13 wird aufgehoben.
 1
 
-§ 28
-1
-
 12
 13
-
-Inkrafttreten
-Die Verordnung tritt am 1. Juli 1997 in Kraft. Sie ist zu veröffentlichen.
 
 SRL Nr. 40
 G 1975 165 (SRL Nr. 739)
 
 Nr. 739
 
+§ 28
+1
+
+Inkrafttreten
+Die Verordnung tritt am 1. Juli 1997 in Kraft. Sie ist zu veröffentlichen.
+
 9
+
+10
+
+Nr. 739
 
 Änderungstabelle - nach Paragraf
 Element
@@ -478,6 +482,8 @@ Erlass
 Ingress
 § 3 Abs. 2
 §6
+§ 6 Abs. 1
+§ 6 Abs. 2
 §7
 § 8 Abs. 1
 § 8 Abs. 3
@@ -499,6 +505,8 @@ Beschlussdatum
 10.02.2006
 10.02.2006
 01.02.2011
+24.11.2015
+24.11.2015
 11.12.2007
 11.12.2007
 11.12.2007
@@ -520,6 +528,8 @@ Inkrafttreten
 01.03.2006
 01.03.2006
 15.02.2011
+01.01.2016
+01.01.2016
 01.01.2008
 01.01.2008
 01.01.2008
@@ -542,6 +552,8 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
+geändert
 geändert
 geändert
 geändert
@@ -562,6 +574,8 @@ G 1997 149
 G 2006 34
 G 2006 34
 G 2011 74
+G 2015 346
+G 2015 346
 G 2007 445
 G 2007 445
 G 2007 445
@@ -578,9 +592,9 @@ G 2006 34
 G 2006 34
 G 1999 338
 
-10
-
 Nr. 739
+
+11
 
 Änderungstabelle - nach Beschlussdatum
 Beschlussdatum
@@ -603,6 +617,8 @@ Beschlussdatum
 11.12.2007
 11.12.2007
 01.02.2011
+24.11.2015
+24.11.2015
 
 Inkrafttreten
 01.07.1997
@@ -624,6 +640,8 @@ Inkrafttreten
 01.01.2008
 01.01.2008
 15.02.2011
+01.01.2016
+01.01.2016
 
 Element
 Erlass
@@ -645,6 +663,8 @@ Ingress
 § 8 Abs. 3
 § 11 Abs. 3
 §6
+§ 6 Abs. 1
+§ 6 Abs. 2
 
 Änderung
 Erstfassung
@@ -666,6 +686,8 @@ geändert
 geändert
 geändert
 geändert
+geändert
+eingefügt
 
 Fundstelle G
 G 1997 149
@@ -687,3 +709,5 @@ G 2007 445
 G 2007 445
 G 2007 445
 G 2011 74
+G 2015 346
+G 2015 346
