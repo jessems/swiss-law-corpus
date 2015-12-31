@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.221.111"
 title: "Verordnung über die Organisation und die Aufgaben der Volkswirtschaftsdirektion"
 lang: "fr"
-version: "2015-07-01"
-source: "https://www.lexfind.ch/tolv/127882/fr"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/127888/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22801"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Ordonnance
 sur l'organisation et les tâches de la Direction de l'économie publique
 (Ordonnance d'organisation ECO, OO ECO)
-du 18.10.1995 (état au 01.07.2015)
+du 18.10.1995 (état au 01.01.2016)
 
 Le Conseil-exécutif du canton de Berne,
 vu les articles 21, 25, 27 et 50, lettre b de la loi du 20 juin 1995 sur
@@ -28,8 +28,8 @@ arrête:
 1 Tâches de la Direction de l'économie publique
 Art. 1
 1
-La Direction de l'économie publique accomplit, sous réserve de la compétence
-d'autres Directions, toutes les tâches qui relèvent *
+La Direction de l'économie publique accomplit, sous réserve de la
+compétence d'autres Directions, toutes les tâches qui relèvent *
 a
 
 de l'agriculture, de la formation et de la vulgarisation agricoles, des
@@ -41,10 +41,10 @@ prévention des dommages causés par les éléments ainsi que des régales
 de la chasse et de la pêche,
 c * de la politique économique et de la police économique dans les domaines
 du développement économique, du tourisme, du logement, de la politique
-régionale, du marché du travail, de l'assurance-chômage et des conditions
-de travail,
-d * de l'environnement, notamment l'air, le rayonnement non ionisant, le sol, la
-nature, la pêche, la chasse et la régénération des eaux, ainsi que de la
+régionale, du marché du travail, de l'assurance-chômage et des
+conditions de travail,
+d * de l'environnement, notamment l'air, le rayonnement non ionisant, le sol,
+la nature, la pêche, la chasse et la régénération des eaux, ainsi que de la
 protection contre le bruit et de la prévention des accidents majeurs dans
 les entreprises industrielles et artisanales.
 2
@@ -59,11 +59,12 @@ RSB 152.01
 * Tableaux des modifications à la fin du document
 95-93
 
-2
-
 152.221.111
-
 b
+c*
+d
+
+2
 
 est chargée d'assurer la coordination intercantonale ainsi que la liaison
 avec les autorités fédérales dans son propre domaine d'activité;
@@ -71,9 +72,6 @@ avec les autorités fédérales dans son propre domaine d'activité;
 statue dans tous les cas relevant de son domaine d'activité qui n'ont pas
 été délégués expressément au Conseil-exécutif, au Grand Conseil ou à
 une autre autorité.
-
-c*
-d
 
 2 Structure
 Art. 2
@@ -178,9 +176,9 @@ w* …
 Le Conseil-exécutif et la Direction de l'économie publique peuvent instituer
 d'autres commissions consultatives non permanentes.
 
-4
-
 152.221.111
+
+4
 
 3 Conduite
 Art. 5
@@ -254,8 +252,8 @@ veille à leur exécution et prépare les affaires parlementaires;
 f
 assure la liaison avec le Conseil-exécutif, la Chancellerie d'Etat, les
 organes du Grand Conseil, les Directions ainsi que les autorités de la
-Confédération et d'autres cantons dans la mesure où cette tâche n'est pas
-attribuée à un autre service;
+Confédération et d'autres cantons dans la mesure où cette tâche n'est
+pas attribuée à un autre service;
 g
 gère le Service juridique de la Direction et représente celle-ci, de même
 que le Conseil-exécutif, dans les limites des compétences de la Direction,
@@ -270,16 +268,16 @@ assure la liaison avec l'Assurance immobilière du canton de Berne.
 2
 …*
 Art. 8
-Office de l'agriculture et de la nature (OAN) *
+*
 1
-L'Office de l'agriculture et de la nature s'occupe notamment *
+L’Office de l’agriculture et de la nature s’occupe notamment a à e
+inchangées, *
 a
 b*
 c*
 d
 e
 f*
-
 g*
 h*
 
@@ -293,43 +291,41 @@ la viticulture ainsi que des mesures phytosanitaires agricoles,
 du contrôle et de la consultation en matière d'économie laitière,
 de la production animale, de la santé et de la protection des animaux, de
 l’exercice de la profession vétérinaire, des médicaments vétérinaires, des
-affaires canines, de l’hygiène des viandes, de l’assurance et du commerce
-du bétail,
+affaires canines, de l’assurance et du commerce du bétail,
+de l’exécution de la législation fédérale sur les denrées alimentaires dans
+les domaines de la production primaire de denrées alimentaires d’origine
+animale et de l’abattage,
 de la direction spécialisée de la protection du sol et de la mise en œuvre
 de cette dernière dans les domaines de l’agriculture et de l’exploitation
 forestière,
-du droit foncier agricole, du droit en matière de bail à ferme agricole, de
-l’aménagement du territoire et de la construction en zone agricole ainsi
-que de la réparation des dommages causés par les éléments,
-
-6
 
 152.221.111
 
-i
+6
 
-de la conservation de la variété des plantes et des animaux sauvages
-dans leur milieu naturel,1)
-k
-de la protection de la nature, notamment de la protection des espèces et
+i*
+
+du droit foncier agricole, du droit en matière de bail à ferme agricole, de
+l’aménagement du territoire et de la construction en zone agricole ainsi
+que de la réparation des dommages causés par les éléments,
+k * de la conservation de la variété des plantes et des animaux sauvages
+dans leur milieu naturel,
+l * de la protection de la nature, notamment de la protection des espèces et
 des biotopes, des mises sous protection et de la compensation
-écologique,2)
-l
-de la pêche et de la chasse, notamment de la protection et de l'exploitation
-des effectifs des poissons et du gibier ainsi que de la gestion des
-régales,3)
-m de la régénération des eaux publiques,4)
-n
-des tâches de police ayant trait à la protection de la nature, à la pêche et à
-la chasse,5)
-o
-des activités ayant trait aux finances, à la comptabilité, au personnel, à
-l'informatique, au contrôle de gestion, ainsi que d'autres tâches interoffices
-relevant de sa compétence.6)
+écologique,
+m * de la pêche et de la chasse, notamment de la protection et de
+l'exploitation des effectifs des poissons et du gibier ainsi que de la gestion
+des régales,
+n * de la régénération des eaux publiques,
+o * des tâches de police ayant trait à la protection de la nature, à la pêche et
+à la chasse,
+p * des activités ayant trait aux finances, à la comptabilité, au personnel, à
+l'informatique, au contrôle de gestion, ainsi que d'autres tâches
+interoffices relevant de sa compétence.
 2
 Les centres de formation et de vulgarisation en matière d'agriculture et
-d'économie ménagère rurale sont subordonnés à l'Office de l'agriculture et de la
-nature. *
+d'économie ménagère rurale sont subordonnés à l'Office de l'agriculture et de
+la nature. *
 3
 
 La Fondation bernoise de crédit agricole est rattachée administrativement à
@@ -346,13 +342,6 @@ e*
 f*
 g*
 
-1)
-2)
-3)
-4)
-5)
-6)
-
 de la conservation des forêts et des fonctions de celle-ci,
 de l'économie forestière et de la gestion des forêts domaniales,
 des améliorations foncières forestières et d'autres améliorations
@@ -362,21 +351,16 @@ forestières de même que de la prévention des dommages causés par les
 …
 de tâches de police ayant trait aux forêts,
 des activités ayant trait aux finances, à la comptabilité, au personnel, à
-l'informatique, au contrôle de gestion, ainsi que d'autres tâches interoffices
-relevant de sa compétence.
+l'informatique, au contrôle de gestion, ainsi que d'autres tâches
+interoffices relevant de sa compétence.
 
-Anciennes lettres h à n
-Anciennes lettres h à n
-Anciennes lettres h à n
-Anciennes lettres h à n
-Anciennes lettres h à n
-Anciennes lettres h à n
-
-7
 Art. 9a *
 
-152.221.111
 …
+
+7
+
+152.221.111
 
 Art. 10 *
 Office de l'économie bernoise (beco)
@@ -386,15 +370,15 @@ a
 
 du développement économique sous les aspects régional et structurel
 ainsi que de la promotion de l'économie et de la technologie;
-b * des relations économiques extérieures et de l’application des prescriptions
-de police économique ayant un rapport avec l’étranger;
+b * des relations économiques extérieures et de l’application des
+prescriptions de police économique ayant un rapport avec l’étranger;
 c
-du tourisme, à savoir du développement de l'infrastructure touristique et de
-la réglementation des métiers du tourisme;
+du tourisme, à savoir du développement de l'infrastructure touristique et
+de la réglementation des métiers du tourisme;
 d
 de la surveillance du marché dans l'ensemble du droit régissant le
-commerce et l'industrie, notamment l'ouverture des magasins, les crédits à
-la consommation, les poids et mesures, la déclaration des prix et
+commerce et l'industrie, notamment l'ouverture des magasins, les crédits
+à la consommation, les poids et mesures, la déclaration des prix et
 l'hôtellerie et la restauration;
 e
 du logement, à savoir de l'encouragement à la construction et l'accession
@@ -419,8 +403,8 @@ de la statistique et de l'observation des développements relevant de sa
 compétence;
 k
 des activités ayant trait aux finances, à la comptabilité, au personnel, à
-l'informatique, au contrôle de gestion, ainsi que d'autres tâches interoffices
-relevant de sa compétence.
+l'informatique, au contrôle de gestion, ainsi que d'autres tâches
+interoffices relevant de sa compétence.
 2
 …*
 3
@@ -429,14 +413,13 @@ L'Office de l'économie bernoise assure la gestion des offices régionaux de
 placement (ORP), du service de logistique des mesures de marché du travail
 (LMMT), de la Caisse cantonale de chômage et du Bureau de contrôle des
 chronomètres. *
-
-8
-
-152.221.111
-
 Art. 11 *
 
 …
+
+152.221.111
+
+8
 
 5 Personnel
 Art. 12
@@ -481,7 +464,7 @@ Art. T1-1 *
 1
 Les affaires pour lesquelles des subventions ont été promises avant le 1 er
 janvier 2001 en vertu de la loi fédérale du 20 mars 1970 sur l'amélioration du
-logement dans les régions de montagne 4) restent dans la compétence de
+logement dans les régions de montagne4) restent dans la compétence de
 l'Office du développement économique.
 
 1)
@@ -502,9 +485,9 @@ Au nom du Conseil-exécutif,
 la présidente: Schaer
 le chancelier: Nuspliger
 
-10
-
 152.221.111
+
+10
 
 Tableau des modifications par date de décision
 Décision
@@ -753,6 +736,18 @@ Décision
 18.09.2013
 24.06.2015
 24.06.2015
+04.11.2015
+04.11.2015
+04.11.2015
+04.11.2015
+04.11.2015
+04.11.2015
+04.11.2015
+04.11.2015
+04.11.2015
+04.11.2015
+04.11.2015
+04.11.2015
 
 152.221.111
 Entrée en
@@ -782,6 +777,18 @@ vigueur
 01.01.2014
 01.07.2015
 01.07.2015
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 
 Elément
 
@@ -814,6 +821,18 @@ Art. 8 al. 1, b
 Art. 8 al. 1, f
 Art. 1 al. 1, d
 Art. 10 al. 1, g
+Art. 8
+Art. 8 al. 1
+Art. 8 al. 1, f
+Art. 8 al. 1, g
+Art. 8 al. 1, h
+Art. 8 al. 1, i
+Art. 8 al. 1, k
+Art. 8 al. 1, l
+Art. 8 al. 1, m
+Art. 8 al. 1, n
+Art. 8 al. 1, o
+Art. 8 al. 1, p
 
 modifié
 abrogé
@@ -840,6 +859,18 @@ modifié
 modifié
 modifié
 modifié
+titre modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
 
 04-91
 04-91
@@ -866,10 +897,22 @@ modifié
 13-73
 15-50
 15-50
-
-12
+15-91
+15-91
+15-91
+15-91
+15-91
+15-91
+15-91
+15-91
+15-91
+15-91
+15-91
+15-91
 
 152.221.111
+
+12
 
 Tableau des modifications par disposition
 Elément
@@ -913,10 +956,10 @@ Art. 6 al. 1
 Art. 7 al. 1, i
 Art. 7 al. 2
 Art. 8
+Art. 8
+Art. 8 al. 1
 Art. 8 al. 1
 Art. 8 al. 1, b
-Art. 8 al. 1, c
-Art. 8 al. 1, f
 
 18.10.1995
 20.09.2000
@@ -955,9 +998,9 @@ Art. 8 al. 1, f
 27.10.2004
 22.12.1999
 22.10.2003
+04.11.2015
 08.11.2006
-18.09.2013
-08.11.2006
+04.11.2015
 18.09.2013
 
 Entrée en
@@ -999,9 +1042,9 @@ vigueur
 01.01.2005
 01.03.2000
 01.01.2004
+01.01.2016
 01.02.2007
-01.01.2014
-01.02.2007
+01.01.2016
 01.01.2014
 
 Modification
@@ -1045,7 +1088,7 @@ modifié
 abrogé
 abrogé
 titre modifié
-modifié
+titre modifié
 modifié
 modifié
 modifié
@@ -1087,9 +1130,9 @@ modifié
 04-91
 00-10
 03-97
+15-91
 07-8
-13-73
-07-8
+15-91
 13-73
 
 13
@@ -1100,8 +1143,20 @@ Elément
 
 Décision
 
+Art. 8 al. 1, c
+Art. 8 al. 1, f
+Art. 8 al. 1, f
+Art. 8 al. 1, g
 Art. 8 al. 1, g
 Art. 8 al. 1, h
+Art. 8 al. 1, h
+Art. 8 al. 1, i
+Art. 8 al. 1, k
+Art. 8 al. 1, l
+Art. 8 al. 1, m
+Art. 8 al. 1, n
+Art. 8 al. 1, o
+Art. 8 al. 1, p
 Art. 8 al. 2
 Art. 8 al. 3
 Art. 9
@@ -1126,8 +1181,20 @@ Titre T1
 Art. T1-1
 Annexe 1
 
+08.11.2006
+18.09.2013
+04.11.2015
 29.10.2008
+04.11.2015
 29.10.2008
+04.11.2015
+04.11.2015
+04.11.2015
+04.11.2015
+04.11.2015
+04.11.2015
+04.11.2015
+04.11.2015
 22.10.2003
 22.10.2003
 11.12.1996
@@ -1154,8 +1221,20 @@ Annexe 1
 
 Entrée en
 vigueur
+01.02.2007
+01.01.2014
+01.01.2016
 01.01.2009
+01.01.2016
 01.01.2009
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 01.01.2004
 01.01.2004
 01.01.1998
@@ -1188,6 +1267,18 @@ modifié
 modifié
 modifié
 modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
 titre modifié
 modifié
 modifié
@@ -1210,8 +1301,20 @@ introduit
 introduit
 Contenu modifié
 
+07-8
+13-73
+15-91
 08-125
+15-91
 08-125
+15-91
+15-91
+15-91
+15-91
+15-91
+15-91
+15-91
+15-91
 03-97
 03-97
 97-11
