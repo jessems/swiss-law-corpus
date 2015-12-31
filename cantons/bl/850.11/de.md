@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "850.11"
 title: "Sozialhilfeverordnung"
 lang: "de"
-version: "2014-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/850.11/versions/1374/show_as_json"
+version: "2016-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/850.11/versions/1602/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3436"
 format: "lexwork"
 ---
@@ -15,11 +15,11 @@ Sozialhilfeverordnung
 
 (SHV)
 
-Vom 25.09.2001 (Stand 01.01.2014)
+Vom 25.09.2001 (Stand 01.01.2016)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
-gestützt auf § 74 Absatz 2 der Kantonsverfassung[^1] sowie gestützt auf die §§ 6 Absatz 3, 7 Absatz 3, 18 Absatz 1 und 34 Absatz 2 des Sozialhilfegesetzes (SHG) vom 21. Juni 2001[^2], \*
+gestützt auf § 74 Absatz 2 der Kantonsverfassung[^1] sowie gestützt auf die §§ 4c Absatz 3, 6 Absatz 3, 7 Absatz 3, 11 Absatz 4, 18 Absatz 1, 33 Absatz 4, 34 Absatz 2 und 42a Absatz 8 des Sozialhilfegesetzes (SHG) vom 21. Juni 2001[^2], \*
 
 beschliesst:
 
@@ -63,40 +63,48 @@ beschliesst:
 
 ###### § 8 \* Umfang des Grundbedarfs (§ 6 Abs. 1 SHG)
 
-<sup>1</sup> Der Grundbedarf deckt pauschal die Aufwendungen ab für Nahrung und auswärtige Verpflegung, Kleidung und Berufsbekleidung, persönliche Auslagen, Haushaltsverbrauchsmaterial, Post, Telefon, Radio- und TV-Gebühren, Elektrizität, Gas, Kehrichtgebühren, Prämien für Hausrat- und Haftpflichtversicherung sowie deren Selbstbehalte, U-Abo, Unterhalt von Velo oder Mofa, Haustiere, Hobbies, Spielsachen, Geschenke, Vereinsbeiträge und Ähnliches.
+<sup>1</sup> Der Grundbedarf deckt pauschal die Aufwendungen für Nahrungsmittel, Getränke und Tabakwaren, Bekleidung und Schuhe, Energieverbrauch ohne Wohnnebenkosten, laufende Haushaltsführung inklusive Kehrichtgebühren, kleine Haushaltsgegenstände, Gesundheitspflege ohne Selbstbehalte und Franchisen, Verkehrsauslagen inklusive Umweltschutzabonnement, Nachrichtenübermittlung, Bildung und Unterhaltung, Körperpflege, persönliche Ausstattung, auswärts eingenommene Getränke und Übriges. \*
 
 ###### § 9 \* Mass des Grundbedarfs bei Haushalt (§ 6 Abs. 3 SHG)
 
 <sup>1</sup> Das Mass der Unterstützungen an die Aufwendungen für den Grundbedarf beträgt monatlich bei einem Haushalt mit \*
 
-- a. 1 Person: CHF 1'077;
-- b. 2 Personen: CHF 1'650;
-- c. 3 Personen: CHF 2'008;
-- d. 4 Personen: CHF 2'305;
-- e. 5 Personen: CHF 2'579;
-- f. 6 Personen: CHF 2'853;
-- g. 7 Personen: CHF 3'127;
-- h. mit mehr Personen: monatlich zusätzlich CHF 274 pro weitere Person.
+- a. \* 1 Person: CHF 986;
+- b. \* 2 Personen: CHF 1'509;
+- c. \* 3 Personen: CHF 1'834;
+- d. \* 4 Personen: CHF 2'110;
+- e. \* 5 Personen: CHF 2'386;
+- f. \* pro weitere Person: plus CHF 200.
+- g. \* …
+- h. \* …
 
-<sup>2</sup> Wohnen unterstützte Personen zusammen mit nicht unterstützten Personen im selben Haushalt, wird die Unterstützung an ihre Aufwendungen für den Grundbedarf entsprechend ihrem Anteil an der Haushaltsgrösse gemäss Absatz 1 reduziert (Kopfquote). \*
+<sup>2</sup> Wohnen unterstützte Personen mit einer anderen Person in einem Konkubinat, wird die Unterstützung für den Grundbedarf entsprechend ihrem Anteil an der Haushaltsgrösse gemäss Absatz 1 reduziert (Kopfquote). \*
 
-<sup>3</sup> Wohnen unterstützte Personen, die zwischen 18 und 25 Jahre alt sind, in einem 1-Personen-Haushalt, beträgt die Unterstützung an ihre Aufwendungen für den Grundbedarf monatlich CHF 825. \*
+<sup>2<sup>bis</sup></sup> Wohnen unterstützte Personen mit anderen Personen in einer Wohngemeinschaft, wird die Unterstützung für den Grundbedarf gemäss Absatz 1 Buchstabe a. um 10% gekürzt. \*
+
+<sup>2<sup>ter</sup></sup> Wohnen unterstützte volljährige Kinder im Haushalt der nicht unterstützten Eltern oder umgekehrt, wird die Unterstützung für den Grundbedarf entsprechend ihrem Anteil an der Haushaltsgrösse gemäss Absatz 1 reduziert (Kopfquote) und um 20% gekürzt. \*
+
+<sup>3</sup> Wohnen unterstützte Personen, die zwischen 18 und 25 Jahre alt sind, in einem 1-Personen-Haushalt, beträgt die Unterstützung an ihre Aufwendungen für den Grundbedarf in der Regel monatlich CHF 755. \*
 
 ###### § 10 Mass des Grundbedarfs ohne Haushalt (§ 6 Abs. 2 SHG)
 
 <sup>1</sup> Bei Personen in einem Heim, in einer Klinik oder in einer ähnlichen Einrichtung richtet sich das Mass der Unterstützungen an die Aufwendungen für den Grundbedarf nach den aktuellen Bedürfnissen der unterstützten Person und beträgt monatlich höchstens CHF 360.
 
-<sup>2</sup> Bei Personen ohne Niederlassung im Kanton richtet sich das Mass der Unterstützungen an die Aufwendungen für den Grundbedarf nach deren aktuellen Bedürfnissen, die eine menschenwürdige Existenz sicherstellen. \*
+<sup>2</sup> Bei bedürftigen Personen, die keinen Unterstützungswohnsitz und keinen Aufenthaltsort haben, sowie bei Personen, die sich gemäss § 21 SHG in einer stationären Therapie befinden, richtet sich das Mass der Unterstützung an die Aufwendungen für den Grundbedarf nach deren aktuellen Bedürfnissen. \*
 
 ###### § 11 Angemessene Wohnungskosten (§ 6 Abs. 1 SHG)
 
-<sup>1</sup> Die Angemessenheit der Wohnungskosten richtet sich nach der Haushaltsgrösse, nach den örtlichen Wohnungsmarktverhältnissen sowie nach dem Wohnkostenindex.
+<sup>1</sup> Die Angemessenheit der Wohnungskosten richtet sich nach der Haushaltsgrösse und nach den örtlichen Wohnungsmarktverhältnissen. \*
 
 <sup>2</sup> Die Sozialhilfebehörden teilen dem Amt die angemessenen Wohnungskosten in ihrer Gemeinde mit und aktualisieren die Angaben bei veränderten Verhältnissen.
 
-<sup>3</sup> Wohnen unterstützte Personen zusammen mit nicht unterstützten Personen im selben Haushalt, wird die Unterstützung an ihre Wohnungskosten entsprechend ihrem Anteil an den angemessenen Wohnungskosten gemäss Absatz 1 reduziert (Kopfquote). \*
+<sup>3</sup> Wohnen unterstützte Personen mit anderen Personen im selben Haushalt, wird die Unterstützung an ihre Wohnungskosten entsprechend ihrem Anteil an den angemessenen Wohnungskosten gemäss Absatz 1 reduziert (Kopfquote). \*
 
-<sup>4</sup> Wohnen unterstützte Personen, die zwischen 18 und 25 Jahre alt sind, in einem 1-Personen-Haushalt, beträgt die Unterstützung an ihre Wohnungskosten die Hälfte der angemessenen Wohnungskosten gemäss Absatz 1 für einen 2-Personen-Haushalt. \*
+<sup>3<sup>bis</sup></sup> Wohnen unterstützte volljährige Kinder im Haushalt der nicht unterstützten Eltern oder umgekehrt, werden grundsätzlich keine Wohnungskosten angerechnet. \*
+
+<sup>4</sup> Wohnen unterstützte Personen, die zwischen 18 und 25 Jahre alt sind, in einem 1-Personen-Haushalt, beträgt die Unterstützung an die Wohnungskosten in der Regel die Hälfte der angemessenen Wohnungskosten gemäss Absatz 1 für einen 2-Personen- Haushalt. \*
+
+<sup>5</sup> Übersteigen die effektiven Wohnungskosten die angemessenen Wohnungskosten gemäss Absatz 1, werden in der Regel die effektiven Kosten während 6 Monaten übernommen. \*
 
 ###### § 12 Aufwendungen für obligatorische Versicherungen (§ 6 Abs. 1 SHG)
 
@@ -158,13 +166,17 @@ beschliesst:
 - b. zweckmässige Wohnausstattung,
 - c. ausserordentliche Erwerbsunkosten,
 - c<sup>bis</sup>. \* ausserordentliche Aufwendungen für die Teilnahme an einem Förderungsprogramm oder für die Ausübung einer Beschäftigung,
-- d. Aktivitäten von Kindern und Jugendlichen,
+- d. \* Aufwendungen für Freizeitaktivitäten von Kindern bis maximal CHF 600 pro Kind und Jahr,
+- d<sup>bis</sup>. \* Aufwendungen von Kindern für notwendige schulische Belange,
+- d<sup>ter</sup>. \* Aufwendungen für den Besuch von Spielgruppen,
 - e. \* ...
 - f. Verwandtschaftskontakte bei ausserordentlichen Fällen,
 - g. Urlaub in absoluten Ausnahmefällen,
 - h. Einlagerung der Möbel bei Heimaufenthalt oder Zwangsräumung,
-- i. Umzugskosten bei Wohnungswechsel innerhalb der Gemeinde,
-- k. bei Wegzug aus der Gemeinde die Umzugskosten, ein Zehrgeld für einen Monat in der Höhe von § 9 sowie ein Monatsmietzins.
+- i. \* angemessene Umzugskosten bei Wohnungswechsel innerhalb der Gemeinde,
+- k. \* bei Wegzug aus der Gemeinde angemessene Umzugskosten, ein Zehrgeld für 1 Monat in der Höhe von § 9 sowie die angemessenen Wohnungskosten der Zuzugsgemeinde für 1 Monat,
+- l \* Prämien für die Haftpflicht- und Hausratversicherung,
+- m. \* Gebühren für Personalausweise.
 
 ###### § 16 Freie Einkünfte und freie Vermögensbeträge (§ 7 Abs. 3 SHG)
 
@@ -175,21 +187,61 @@ beschliesst:
 - c. ein angemessenes Mass von Genugtuungssummen und Integritätsentschädigungen.
 - d. \* Gefälligkeitszuwendungen bei der Teilnahme an einem Förderungsprogramm oder bei der Ausübung einer Beschäftigung.
 
-<sup>2</sup> Die freien Vermögensbeträge betragen bei einem Haushalt mit
+<sup>2</sup> Die freien Vermögensbeträge betragen für \*
 
-- a. 1 Person: CHF 2'200;
-- b. 2 Personen: CHF 3'400;
-- c. 3 Personen: CHF 4'200;
-- d. 4 Personen: CHF 4'700;
-- e. 5 und mehr Personen: CHF 5'300.
+- a. \* 1 unterstützte Person: CHF 2'200;
+- b. \* 2 unterstützte Personen: CHF 3'400;
+- c. \* 3 unterstützte Personen: CHF 4'200;
+- d. \* 4 unterstützte Personen: CHF 4'700;
+- e. \* 5 und mehr unterstützte Personen: CHF 5'300.
 
-<sup>3</sup> Der freie Vermögensbetrag beträgt bei einer Person ohne eigenen Haushalt CHF 2'200.
+<sup>3</sup> … \*
+
+<sup>4</sup> Der Vermögensfreibetrag wird nur einmal pro Unterstützungsperiode, in der Regel bei Unterstützungsbeginn, gewährt. \*
 
 ###### § 17 \* …
 
+###### § 17a \* Pflichten der unterstützten Person (§ 11 Abs. 2 SHG)
+
+<sup>1</sup> Die unterstützte Person ist insbesondere verpflichtet,
+
+- a. die zur Bemessung der Unterstützung benötigten Auskünfte vollständig und wahrheitsgetreu zu geben, Einsicht in die zweckdienlichen Unterlagen zu gewähren sowie die notwendige Vollmacht zu unterzeichnen;
+- b. unaufgefordert Veränderungen der unterstützungsrelevanten Sachverhalte umgehend zu melden;
+- c. alle Ansprüche gemäss § 5 SHG, die ihr möglicherweise zustehen, geltend zu machen und sich so zu verhalten, dass diese nicht verjähren oder verwirken;
+- d. Forderungen bis zum Umfang der Unterstützung abzutreten;
+- e. im Falle unabtretbarer Forderungen die Schuldnerin oder den Schuldner zur Auszahlung an das Gemeinwesen zu ermächtigen;
+- f. sich um den Erhalt der Arbeitsstelle zu bemühen;
+- g. sich um eine Erwerbstätigkeit zu bemühen;
+- h. eine zumutbare Arbeitsstelle anzunehmen;
+- i. an angeordneten Förderungsprogrammen teilzunehmen oder angeordnete Beschäftigungen auszuüben;
+- j. ihre Einkünfte sowie die ausgerichtete Unterstützung bestimmungsgemäss zu verwenden;
+- k. die Nummernschilder des Motorfahrzeuges zu deponieren.
+
 ###### § 18 \* Herabsetzung (§ 11 Abs. 3 SHG)
 
-<sup>1</sup> Die Unterstützung darf aufgrund schuldhafter Verletzung der Pflichten höchstens um einen Fünftel des Masses des Grundbedarfs gemäss § 9 herabgesetzt werden.
+<sup>1</sup> Die Unterstützung darf aufgrund schuldhafter Verletzung der Pflichten höchstens um 30% des Masses des Grundbedarfs gemäss § 9 herabgesetzt werden. \*
+
+<sup>2</sup> Die Herabsetzung ist anzudrohen und angemessen zu befristen. \*
+
+<sup>3</sup> Die Unterstützung ist befristet bis maximal 1 Jahr auf Nothilfe herabzusetzen, wenn \*
+
+- a. die Unterstützung aufgrund schuldhafter Pflichtverletzung gemäss Absatz 1 um das Höchstmass herabgesetzt wurde,
+- b. die Pflichtverletzung andauert oder erneut Pflichten verletzt werden, und
+- c. die Herabsetzung auf Nothilfe angedroht wurde.
+
+<sup>4</sup> Verletzen unterstützte Personen schuldhaft ihre Pflichten gemäss § 17a Buchstaben c, f, h und i, wird die Unterstützung nach vorgängiger Androhung direkt auf Nothilfe herabgesetzt. \*
+
+<sup>5</sup> Neben den Wohnungskosten und den Kosten gemäss § 13 umfasst die Nothilfe gemäss den Absätzen 3 und 4 pro Person und Tag CHF 10 für die Aufwendungen an den Lebensunterhalt. \*
+
+<sup>6</sup> Auf besondere Bedürfnisse ist Rücksicht zu nehmen. \*
+
+###### § 18a \* Nothilfe (§ 4c Abs. 2 SHG)
+
+<sup>1</sup> Die Nothilfe gemäss § 4c SHG umfasst in erster Linie die Kosten der Heimreise.
+
+<sup>2</sup> In zweiter Linie umfasst die Nothilfe eine angemessene Unterbringung, medizinische Notversorgung und CHF 8 pro Person und Tag. Diese decken pauschal alle Aufwendungen für den Lebensunterhalt ab und sind nach Möglichkeit in Form von Sachleistungen abzugeben.
+
+<sup>3</sup> Auf besondere Bedürfnisse ist Rücksicht zu nehmen.
 
 ## 2.3 Besondere Bestimmungen
 
@@ -219,29 +271,68 @@ beschliesst:
 
 ###### § 23 Entschädigungen unter den Gemeinden (§ 4 Abs. 2 und § 31 Abs. 2 SHG)
 
-<sup>1</sup> Unterstützt eine Gemeinde eine Person, die in einer anderen basellandschaftlichen Gemeinde Niederlassung hat, entschädigt diese jener die dabei entstandenen Kosten. \*
+<sup>1</sup> Unterstützt eine Gemeinde eine Person, die in einer anderen basellandschaftlichen Gemeinde ihren Unterstützungswohnsitz hat, wird diese kostenpflichtig und entschädigt die entstandenen Kosten. \*
 
-###### § 24 Rückerstattung (§ 13 Abs. 1 SHG)
+###### § 24 Rückerstattung (§ 13 SHG) \*
 
-<sup>1</sup> Eine alleinstehende Person hat bezogene Unterstützungsleistungen zurückzuerstatten,
+<sup>1</sup> Die wirtschaftlichen Verhältnisse einer unterstützten Person haben sich gebessert, wenn ein Einkommensüberschuss oder Vermögen vorhanden ist. \*
 
-- a. wenn sie nach Abzug der AHV-, ALV-, Pensionskassen- und NBU-Beiträge sowie nach Abzug der Kinderzulagen mehr als CHF 75'000 Jahreseinkommen erzielt, oder
-- b. wenn sie über Vermögenswerte von mehr als insgesamt CHF 40'000 verfügt oder verfügte.
+- a. \* …
+- b. \* …
 
-<sup>2</sup> Ein Ehepaar oder ein Paar in eingetragener Partnerschaft hat bezogene Unterstützungsleistungen zurückzuerstatten, \*
+<sup>2</sup> Massgebend für die Berechnung des Einkommensüberschusses sind die anerkannten effektiven Einnahmen und Ausgaben des im Zeitpunkt der Überprüfung laufenden Kalenderjahres. \*
 
-- a. wenn es nach Abzug der AHV-, ALV-, Pensionskassen- und NBU-Beiträge sowie nach Abzug der Kinderzulagen mehr als CHF 120'000 Jahreseinkommen erzielt, oder
-- b. wenn es über Vermögenswerte von mehr als insgesamt CHF 60'000 verfügt oder verfügte.
+- a. \* …
+- b. \* …
 
-<sup>3</sup> Kapitalabfindungen aus Pensionskassen oder aus privater Vorsorge sind vom Vermögen abzuziehen und als Rente dem Jahreseinkommen zuzurechnen. \*
+<sup>3</sup> Für die Rückerstattung wird die Hälfte vom Einkommensüberschuss herangezogen. \*
 
-###### § 24a \* Aufwandspauschale (§ 33 Abs. 3 SHG)
+<sup>4</sup> Anerkannte Einnahmen gemäss Absatz 2 sind: \*
 
-<sup>1</sup> Die einbehaltene Aufwandspauschale für eine Rückerstattung aufgrund wirtschaftlicher Verhältnisse beträgt jährlich 10% des vereinnahmten Betrags, jedoch höchstens jährlich CHF 5'000.
+- a. Nettoeinkommen;
+- b. 13. Monatslohn, Bonus und Gratifikation;
+- c. Kinder- und Erziehungszulagen;
+- d. Renten- und Pensionsansprüche;
+- e. Taggelder;
+- f. Mieterträge;
+- g. Vermögenserträge;
+- h. Unterhaltsansprüche.
+
+<sup>5</sup> Anerkannte Ausgaben gemäss Absatz 2 sind: \*
+
+- a. allgemeiner Lebensbedarf pro Jahr:
+  -  alleinstehend
+  -  verheiratet, eingetragene Partnerschaft, gefestigtes Konkubinat
+  -  erste 2 Kinder je
+  -  weitere 2 Kinder je
+  -  jedes weitere Kind
+- b. Mietzins inkl. Nebenkosten;
+- c. Hypothekarzins;
+- d. Nebenkosten bei selbstbewohntem Eigentum im Umfang von jährlich CHF 1‘680;
+- e. Gebäudeunterhaltskosten;
+- f. Gewinnungskosten von maximal CHF 3‘000 pro Jahr;
+- g. Grundversicherung der Kranken- und Unfallversicherung;
+- h. weitere Gesundheitskosten, jedoch maximal CHF 2‘500 pro Person/Jahr;
+- i. Fremdbetreuungskosten von Kindern;
+- j. Bundes-, Staats- und Gemeindesteuern.
+
+<sup>6</sup> Für die Rückerstattung wird das Vermögen abzüglich der Freibeträge berücksichtigt. Als Freibeträge gelten: \*
+
+- a. bei alleinstehenden Personen
+- b. bei Ehepaaren, eingetragener Partnerschaft, gefestigten Konkubinatspaaren
+- c. für jedes Kind zusätzlich
+
+<sup>7</sup> Im Rahmen der Rückerstattungsüberprüfung gilt die Mitwirkungspflicht der unterstützten Person gemäss § 11 Absatz 2 SHG sinngemäss. \*
+
+###### § 24a \* Aufwandsentschädigung (§ 33 Abs. 4 SHG) \*
+
+<sup>1</sup> Der Tarif nach Zeitaufwand beträgt CHF 90 pro Stunde. \*
+
+<sup>2</sup> Auslagen für Porti und Kopien werden zusätzlich in Rechnung gestellt. Für Fotokopien wird CHF 1 pro Kopie erhoben. Die Auslagen für Porti werden nach effektiven Kosten festgelegt. \*
 
 # 3 Eingliederung
 
-###### § 25 \* Meldung der Personen für Anreizbeiträge (§ 17 und § 34 Abs. 3 SHG)
+###### § 25 \* Meldung der Personen für Anreizbeiträge (§ 17 und § 34 Abs. 3 SHG))
 
 <sup>1</sup> Die Sozialhilfebehörden teilen dem Amt die Personen, für die Anreizbeiträge ausgerichtet werden sollen, mit und reichen den Entwurf des entsprechenden Arbeitsvertrags ein.
 
@@ -249,11 +340,11 @@ beschliesst:
 
 <sup>3</sup> Im Falle einer positiven Stellungnahme richtet der Kanton die Vergütung aus.
 
-###### § 25a \* Betreuungspauschale (§ 18 Abs. 1 SHG)
+###### § 25a \* Betreuungspauschale (§ 18 Abs. 1 SHG))
 
 <sup>1</sup> Die Betreuungspauschale beträgt monatlich CHF 400.
 
-###### § 25b \* Kantonsvergütungen (§ 34 Abs. 2 SHG)
+###### § 25b \* Kantonsvergütungen (§ 34 Abs. 2 SHG))
 
 <sup>1</sup> Die Ausrichtung der Kantonsvergütungen setzt voraus, dass die Förderungsprogramme und Beschäftigungen geeignet sind, ihren gesetzlichen Zweck zu erfüllen, und dass sie in den Kosten angemessen sind.
 
@@ -268,56 +359,77 @@ beschliesst:
 
 <sup>2</sup> Es führt eine Internet-Plattform mit Informationen über geeignete Förderungsprogramme und Beschäftigungen insbesondere hinsichtlich deren Inhalte, Zielgruppen und Kosten.
 
-###### § 26 \* Befreiung von der Rückerstattungspflicht (§§ 16 - 19 SHG)
-
-<sup>1</sup> Die Kosten für die Förderungsprogramme, für die Beschäftigungen sowie für die Anreizbeiträge unterliegen keiner Rückerstattungspflicht.
+###### § 26 \* …
 
 # 3.01 Verfügungen \*
 
 ###### § 26a \* Unterstützungsausrichtung ohne Verfügung
 
-<sup>1</sup> Unterstützungen aufgrund der §§ 13 und 15 können ohne Verfügung ausgerichtet werden, wenn sie nicht mehr als CHF 300 pro Einzelausrichtung betragen und nicht an andere Kantone oder an das Ausland weiterverrechenbar sind.
+<sup>1</sup> Vollumfänglich gutgeheissene Anträge gestützt auf die §§ 13, 14a, 14d und 15 können ohne Verfügung ausgerichtet werden, sofern diese nicht an andere Kantone oder an das Ausland weiterverrechenbar sind. \*
 
 # 4 Aufsicht und Fortbildung
 
-###### § 27 Meldung der Unterstützungen (§ 42 Abs. 1 SHG)
+###### § 27 Meldung der Unterstützungen (§ 42 Abs. 1 SHG))
 
-<sup>1</sup> Die Sozialhilfebehörden teilen jede ergangene Unterstützungsverfügung innert 2 Wochen dem Amt mit und ergänzen sie mit Angaben über die Personalien, den Familienstand, Massnahmen des Kindes- und Erwachsenenschutzrechts, die Nationalität und den Aufenthaltsstatus sowie über allfällige familienrechtliche Unterhalts- und Unterstützungsbeiträge (Grundmeldung). \*
+<sup>1</sup> Die Sozialhilfebehörden teilen folgende Verfügungen innert 2 Wochen dem Amt mit: \*
 
-<sup>2</sup> Sie teilen dem Amt innert 2 Wochen mit (Nachtragsmeldung):
+- a. \* Neuunterstützungen;
+- b. \* Beendigungen;
+- c. \* Verfügungen über Pflichtverletzungen (Herabsetzungen der Unterstützung) sowie Verfügungen über die Ausrichtung von Nothilfe;
+- d. \* Verfügungen über Förderungsprogramme und Beschäftigungen sowie über die Ausrichtung von Anreizbeiträgen;
+- e. \* alle Verfügungen im Rahmen des Asyl- und Flüchtlingsbereiches, betreffend Drogentherapien gemäss § 21 SHG sowie des Zuständigkeitsgesetzes (ZUG, SR 851.1).
 
-- a. jede Änderung der Unterstützungsverfügung;
-- a.<sup>bis</sup> \* jede Verfügung über einmalige zweckgerichtete Unterstützungen,
-- a.<sup>ter</sup> \* die Jahresendverfügung bei Lohnschwankungen,
-- a4. \* jede Verfügung über die Teilnahme an Förderungsprogrammen, über die Ausübung von Beschäftigungen oder über die Ausrichtung von Anreizbeiträgen;[^7]
-- b. die Aufhebung der Unterstützungsverfügung;
-- c. jede Änderung in den persönlichen Verhältnissen der unterstützten Personen, die keine Änderung oder Aufhebung der Unterstützungsverfügung zur Folge hat.
+<sup>2</sup> … \*
 
-<sup>2<sup>bis</sup></sup> Sie teilen dem Amt bis zum 30. April die Unterstützungsverfügungen mit, die per 1. Januar an veränderte Sätze der §§ 9 und 10 Absatz 1 oder an veränderte Kranken- und Unfallversicherungsprämien angepasst worden sind (Modifikationsmeldung). \*
+<sup>2<sup>bis</sup></sup> … \*
 
-<sup>3</sup> Sie teilen dem Amt nach 1 Jahr seit der letzten Grund- oder Nachtragsmeldung das weitere Bestehen der Unterstützungsverfügung mit (Statusmeldung).
+<sup>3</sup> … \*
 
-###### § 28 Meldung der Überbrückungshilfen (§ 15 und § 42 Abs. 1 SHG)
+###### § 28 Meldung der Überbrückungshilfen (§ 15 und § 42 Abs. 1 SHG))
 
 <sup>1</sup> Die Sozialhilfebehörden teilen jede ergangene Verfügung über Überbrückungshilfen innert 2 Wochen dem Amt mit und ergänzen sie mit Angaben über die Personalien, den Familienstand, Massnahmen des Kindes- und Erwachsenenschutzrechts, die Nationalität und den Aufenthaltsstatus sowie über allfällige familienrechtliche Unterhalts- und Unterstützungsbeiträge. \*
 
 <sup>2</sup> Sie teilen dem Amt spätestens nach 1 Jahr die Rückzahlung der Überbrückungshilfe mit.
 
-###### § 29 Prüfungen des Amtes (§ 42 Abs. 1 SHG)
+###### § 29 Prüfungen des Amtes (§ 42 Abs. 1 SHG))
 
-<sup>1</sup> Das Amt prüft die Meldungen hinsichtlich des ordnungsgemässen und angemessenen Vollzugs der Sozialhilfegesetzgebung.
+<sup>1</sup> Das Amt prüft den ordnungsgemässen und angemessenen Vollzug der Sozialhilfegesetzgebung. \*
 
 <sup>2</sup> Es lädt die Sozialhilfebehörden widrigenfalls ein, ergangene Unterstützungsverfügungen zu ändern.
 
-###### § 30 Überprüfungen in den Gemeinden (§ 42 Abs. 1 SHG)
+###### § 30 Überprüfungen in den Gemeinden (§ 42 Abs. 1 SHG))
 
 <sup>1</sup> Das Amt kann in den Gemeinden Prüfungen hinsichtlich des ordnungsgemässen und angemessenen Vollzugs der Sozialhilfegesetzgebung vornehmen.
 
 <sup>2</sup> Es kann in sämtliche Akten Einsicht nehmen. Die Behördemitglieder sind ihm zur Auskunft verpflichtet.
 
-###### § 31 Fortbildung (§ 42 Abs. 2 SHG)
+###### § 31 Fortbildung (§ 42 Abs. 2 SHG))
 
 <sup>1</sup> Das Amt sorgt für die Fortbildung der Personen, die in den Gemeinden mit dem Vollzug der Unterstützung bedürftiger Personen und mit der Eingliederung unterstützungsberechtigter Personen betraut sind.
+
+###### § 31a \* Modalitäten der Leistungsabklärung (§ 42a SHG))
+
+<sup>1</sup> Personen, die mit der Leistungsabklärung betraut sind, verfügen über die erforderlichen Rechtskenntnisse, insbesondere im Bereich des Sozialhilferechts und des Verfahrensrechts.
+
+<sup>2</sup> Aufträge für Leistungsabklärungen werden schriftlich durch die Sozialhilfebehörde erteilt.
+
+<sup>3</sup> Sie müssen namentlich folgende Angaben enthalten:
+
+- a. die erforderlichen Personendaten der betroffenen Person;
+- b. eine Beschreibung des Verdachts und die ihn begründenden Tatsachen;
+- c. die Ergebnisse der bereits erfolgten Abklärungen;
+- d. eine klare Umschreibung der erforderlichen Abklärungen und der Beweismittel, die eingesetzt werden dürfen;
+- e. bei Beweismittel gemäss § 42a Absatz 6 SHG) eine zeitliche Begrenzung.
+
+<sup>4</sup> Treten im Verlauf einer Leistungsabklärung neue Verdachtsmomente auf, die ebenfalls anhand einer Leistungsabklärung abgeklärt werden sollen, so ist dafür ein neuer Auftrag erforderlich.
+
+<sup>5</sup> Die Personen, die mit der Leistungsabklärung betraut sind, erstatten der Sozialhilfebehörde Bericht, übergeben die verwertbaren Beweismittel und vernichten die untauglichen unverzüglich.
+
+<sup>6</sup> Die betroffene Person wird von der Sozialhilfebehörde nach Abschluss der Leistungsabklärung über die gesammelten Daten informiert.
+
+<sup>7</sup> Die Sozialhilfebehörden erstatten dem Kantonalen Sozialamt jährlich Bericht über die erfolgten Leistungsabklärungen und deren Ergebnisse.
+
+<sup>8</sup> Der Bericht enthält Angaben über die Anzahl der Leistungsabklärungen, die Ergebnisse, die Sanktionen, die Dauer und Kosten der Abklärungen, eingereichte Strafanzeigen sowie gegebenenfalls die Namen der beauftragten Dritten.
 
 # 5 Schlussbestimmungen
 
@@ -329,40 +441,40 @@ beschliesst:
 
 - a. zur Deckung eines Aufwandüberschusses im Fürsorgebereich verwendet werden,
 - b. ins Eigenkapital überführt werden, oder
-- c. in einen Fonds gemäss § 19 Absatz 2 der Verordnung vom 24. November 1998[^8] über den Finanzhaushalt und das Rechnungswesen der Gemeinden (Gemeindefinanzverordnung) überführt werden.
+- c. in einen Fonds gemäss § 19 Absatz 2 der Verordnung vom 24. November 1998[^7] über den Finanzhaushalt und das Rechnungswesen der Gemeinden (Gemeindefinanzverordnung) überführt werden.
 
 ###### § 33 Änderung der Genehmigungsverordnung
 
-<sup>1</sup> Die Verordnung vom 9. März 1999[^9] über die Genehmigung der Gemeindereglemente wird wie folgt geändert: ...[^10]
+<sup>1</sup> Die Verordnung vom 9. März 1999[^8] über die Genehmigung der Gemeindereglemente wird wie folgt geändert: ...[^9]
 
 ###### § 34 Änderung der Dienstordnung der Finanz- und Kichendirektion
 
-<sup>1</sup> Die Dienstordnung vom 21. Dezember 1999[^11] der Finanz- und Kirchendirektion wird wie folgt geändert: ...[^12]
+<sup>1</sup> Die Dienstordnung vom 21. Dezember 1999[^10] der Finanz- und Kirchendirektion wird wie folgt geändert: ...[^11]
 
 ###### § 35 Änderung der Personalverordnung
 
-<sup>1</sup> Die Verordnung vom 19. Dezember 2000[^13] zum Gesetz über die Arbeitsverhältnisse der Mitarbeiterinnen und Mitarbeiter des Kantons (Personalverordnung) wird wie folgt geändert: ...[^14]
+<sup>1</sup> Die Verordnung vom 19. Dezember 2000[^12] zum Gesetz über die Arbeitsverhältnisse der Mitarbeiterinnen und Mitarbeiter des Kantons (Personalverordnung) wird wie folgt geändert: ...[^13]
 
 ###### § 36 Änderung von Bezeichnungen in weiteren Erlassen
 
 <sup>1</sup> Die Bezeichnung «Fürsorgeamt» wird in folgenden Bestimmungen durch "Kantonales Sozialamt" ersetzt:
 
-- a. § 1 der Verordnung vom 6. April 1999[^15] über die Zuordnung der Dienststellen,
-- b. §§ 11, 15 und 16 der Kantonalen Asylverordnung vom 20. Februar 2001[^16].
+- a. § 1 der Verordnung vom 6. April 1999[^14] über die Zuordnung der Dienststellen,
+- b. §§ 11, 15 und 16 der Kantonalen Asylverordnung vom 20. Februar 2001[^15].
 
-<sup>2</sup> Die Bezeichnung «Kantonales Armensekretariat» wird im Regierungsratsbeschluss vom 9. Februar 1951[^17] betreffend Bezeichnung der zuständigen Behörden gemäss Artikel 217 Ziffer 2 des Schweizerischen Strafgesetzbuches durch «Kantonales Sozialamt» ersetzt.
+<sup>2</sup> Die Bezeichnung «Kantonales Armensekretariat» wird im Regierungsratsbeschluss vom 9. Februar 1951[^16] betreffend Bezeichnung der zuständigen Behörden gemäss Artikel 217 Ziffer 2 des Schweizerischen Strafgesetzbuches durch «Kantonales Sozialamt» ersetzt.
 
 ###### § 37 Änderung der Gemeindefinanzverordnung
 
-<sup>1</sup> Die Verordnung vom 24. November 1998[^18] über den Finanzhaushalt und das Rechnungswesen der Gemeinden (Gemeindefinanzverordnung) wird wie folgt geändert: ...[^19]
+<sup>1</sup> Die Verordnung vom 24. November 1998[^17] über den Finanzhaushalt und das Rechnungswesen der Gemeinden (Gemeindefinanzverordnung) wird wie folgt geändert: ...[^18]
 
 ###### § 38 Änderung der Finanzausgleichsverordnung
 
-<sup>1</sup> Die Regierungsratsverordnung vom 21. Dezember 1982[^20] über die Durchführung des Finanzausgleichs wird wie folgt geändert: ...[^21]
+<sup>1</sup> Die Regierungsratsverordnung vom 21. Dezember 1982[^19] über die Durchführung des Finanzausgleichs wird wie folgt geändert: ...[^20]
 
 ###### § 39 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Die Verordnung vom 25. November 1997[^22] über Art und Mass der Fürsorgeunterstützungen wird aufgehoben.
+<sup>1</sup> Die Verordnung vom 25. November 1997[^21] über Art und Mass der Fürsorgeunterstützungen wird aufgehoben.
 
 ###### § 40 Inkrafttreten
 
@@ -432,6 +544,79 @@ GS 34.0262
 | 19.11.2013 | 01.01.2014 | § 25c | eingefügt | GS 38.301 |
 | 19.11.2013 | 01.01.2014 | § 26 | totalrevidiert | GS 38.301 |
 | 19.11.2013 | 01.01.2014 | § 27 Abs. 2, Bst. a4. | eingefügt | GS 38.301 |
+| 24.11.2015 | 01.01.2016 | Ingress | geändert | GS 2015.072 |
+| 24.11.2015 | 01.01.2016 | § 8 Abs. 1 | geändert | GS 2015.072 |
+| 24.11.2015 | 01.01.2016 | § 9 Abs. 1, Bst. a. | geändert | GS 2015.072 |
+| 24.11.2015 | 01.01.2016 | § 9 Abs. 1, Bst. b. | geändert | GS 2015.072 |
+| 24.11.2015 | 01.01.2016 | § 9 Abs. 1, Bst. c. | geändert | GS 2015.072 |
+| 24.11.2015 | 01.01.2016 | § 9 Abs. 1, Bst. d. | geändert | GS 2015.072 |
+| 24.11.2015 | 01.01.2016 | § 9 Abs. 1, Bst. e. | geändert | GS 2015.072 |
+| 24.11.2015 | 01.01.2016 | § 9 Abs. 1, Bst. f. | geändert | GS 2015.072 |
+| 24.11.2015 | 01.01.2016 | § 9 Abs. 1, Bst. g. | aufgehoben | GS 2015.072 |
+| 24.11.2015 | 01.01.2016 | § 9 Abs. 1, Bst. h. | aufgehoben | GS 2015.072 |
+| 24.11.2015 | 01.01.2016 | § 9 Abs. 2 | geändert | GS 2015.072 |
+| 24.11.2015 | 01.01.2016 | § 9 Abs. 2<sup>bis</sup> | eingefügt | GS 2015.072 |
+| 24.11.2015 | 01.01.2016 | § 9 Abs. 2<sup>ter</sup> | eingefügt | GS 2015.072 |
+| 24.11.2015 | 01.01.2016 | § 9 Abs. 3 | geändert | GS 2015.072 |
+| 24.11.2015 | 01.01.2016 | § 10 Abs. 2 | geändert | GS 2015.072 |
+| 24.11.2015 | 01.01.2016 | § 11 Abs. 1 | geändert | GS 2015.072 |
+| 24.11.2015 | 01.01.2016 | § 11 Abs. 3 | geändert | GS 2015.072 |
+| 24.11.2015 | 01.01.2016 | § 11 Abs. 3<sup>bis</sup> | eingefügt | GS 2015.072 |
+| 24.11.2015 | 01.01.2016 | § 11 Abs. 4 | geändert | GS 2015.072 |
+| 24.11.2015 | 01.01.2016 | § 11 Abs. 5 | eingefügt | GS 2015.072 |
+| 24.11.2015 | 01.01.2016 | § 15 Abs. 1, Bst. d. | geändert | GS 2015.072 |
+| 24.11.2015 | 01.01.2016 | § 15 Abs. 1, Bst. d<sup>bis</sup>. | eingefügt | GS 2015.072 |
+| 24.11.2015 | 01.01.2016 | § 15 Abs. 1, Bst. d<sup>ter</sup>. | eingefügt | GS 2015.072 |
+| 24.11.2015 | 01.01.2016 | § 15 Abs. 1, Bst. i. | geändert | GS 2015.072 |
+| 24.11.2015 | 01.01.2016 | § 15 Abs. 1, Bst. k. | geändert | GS 2015.072 |
+| 24.11.2015 | 01.01.2016 | § 15 Abs. 1, Bst. l | eingefügt | GS 2015.072 |
+| 24.11.2015 | 01.01.2016 | § 15 Abs. 1, Bst. m. | eingefügt | GS 2015.072 |
+| 24.11.2015 | 01.01.2016 | § 16 Abs. 2 | geändert | GS 2015.072 |
+| 24.11.2015 | 01.01.2016 | § 16 Abs. 2, Bst. a. | geändert | GS 2015.072 |
+| 24.11.2015 | 01.01.2016 | § 16 Abs. 2, Bst. b. | geändert | GS 2015.072 |
+| 24.11.2015 | 01.01.2016 | § 16 Abs. 2, Bst. c. | geändert | GS 2015.072 |
+| 24.11.2015 | 01.01.2016 | § 16 Abs. 2, Bst. d. | geändert | GS 2015.072 |
+| 24.11.2015 | 01.01.2016 | § 16 Abs. 2, Bst. e. | geändert | GS 2015.072 |
+| 24.11.2015 | 01.01.2016 | § 16 Abs. 3 | aufgehoben | GS 2015.072 |
+| 24.11.2015 | 01.01.2016 | § 16 Abs. 4 | eingefügt | GS 2015.072 |
+| 24.11.2015 | 01.01.2016 | § 17a | eingefügt | GS 2015.072 |
+| 24.11.2015 | 01.01.2016 | § 18 Abs. 1 | geändert | GS 2015.072 |
+| 24.11.2015 | 01.01.2016 | § 18 Abs. 2 | eingefügt | GS 2015.072 |
+| 24.11.2015 | 01.01.2016 | § 18 Abs. 3 | eingefügt | GS 2015.072 |
+| 24.11.2015 | 01.01.2016 | § 18 Abs. 4 | eingefügt | GS 2015.072 |
+| 24.11.2015 | 01.01.2016 | § 18 Abs. 5 | eingefügt | GS 2015.072 |
+| 24.11.2015 | 01.01.2016 | § 18 Abs. 6 | eingefügt | GS 2015.072 |
+| 24.11.2015 | 01.01.2016 | § 18a | eingefügt | GS 2015.072 |
+| 24.11.2015 | 01.01.2016 | § 23 Abs. 1 | geändert | GS 2015.072 |
+| 24.11.2015 | 01.01.2016 | § 24 | Titel geändert | GS 2015.072 |
+| 24.11.2015 | 01.01.2016 | § 24 Abs. 1 | geändert | GS 2015.072 |
+| 24.11.2015 | 01.01.2016 | § 24 Abs. 1, Bst. a. | aufgehoben | GS 2015.072 |
+| 24.11.2015 | 01.01.2016 | § 24 Abs. 1, Bst. b. | aufgehoben | GS 2015.072 |
+| 24.11.2015 | 01.01.2016 | § 24 Abs. 2 | geändert | GS 2015.072 |
+| 24.11.2015 | 01.01.2016 | § 24 Abs. 2, Bst. a. | aufgehoben | GS 2015.072 |
+| 24.11.2015 | 01.01.2016 | § 24 Abs. 2, Bst. b. | aufgehoben | GS 2015.072 |
+| 24.11.2015 | 01.01.2016 | § 24 Abs. 3 | geändert | GS 2015.072 |
+| 24.11.2015 | 01.01.2016 | § 24 Abs. 4 | eingefügt | GS 2015.072 |
+| 24.11.2015 | 01.01.2016 | § 24 Abs. 5 | eingefügt | GS 2015.072 |
+| 24.11.2015 | 01.01.2016 | § 24 Abs. 6 | eingefügt | GS 2015.072 |
+| 24.11.2015 | 01.01.2016 | § 24 Abs. 7 | eingefügt | GS 2015.072 |
+| 24.11.2015 | 01.01.2016 | § 24a | Titel geändert | GS 2015.072 |
+| 24.11.2015 | 01.01.2016 | § 24a Abs. 1 | geändert | GS 2015.072 |
+| 24.11.2015 | 01.01.2016 | § 24a Abs. 2 | eingefügt | GS 2015.072 |
+| 24.11.2015 | 01.01.2016 | § 26 | aufgehoben | GS 2015.072 |
+| 24.11.2015 | 01.01.2016 | § 26a Abs. 1 | geändert | GS 2015.072 |
+| 24.11.2015 | 01.01.2016 | § 27 Abs. 1 | geändert | GS 2015.072 |
+| 24.11.2015 | 01.01.2016 | § 27 Abs. 1, Bst. a. | eingefügt | GS 2015.072 |
+| 24.11.2015 | 01.01.2016 | § 27 Abs. 1, Bst. b. | eingefügt | GS 2015.072 |
+| 24.11.2015 | 01.01.2016 | § 27 Abs. 1, Bst. c. | eingefügt | GS 2015.072 |
+| 24.11.2015 | 01.01.2016 | § 27 Abs. 1, Bst. d. | eingefügt | GS 2015.072 |
+| 24.11.2015 | 01.01.2016 | § 27 Abs. 1, Bst. e. | eingefügt | GS 2015.072 |
+| 24.11.2015 | 01.01.2016 | § 27 Abs. 2 | aufgehoben | GS 2015.072 |
+| 24.11.2015 | 01.01.2016 | § 27 Abs. 2<sup>bis</sup> | aufgehoben | GS 2015.072 |
+| 24.11.2015 | 01.01.2016 | § 27 Abs. 3 | aufgehoben | GS 2015.072 |
+| 24.11.2015 | 01.01.2016 | § 29 Abs. 1 | geändert | GS 2015.072 |
+| 24.11.2015 | 01.01.2016 | § 31a | eingefügt | GS 2015.072 |
+| 15.12.2015 | 01.01.2016 | § 9 Abs. 2<sup>bis</sup> | geändert | GS 2015.087 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -439,6 +624,7 @@ GS 34.0262
 |---|---|---|---|---|
 | Erlass | 25.09.2001 | 01.01.2002 | Erstfassung | GS 34.0262 |
 | Ingress | 19.11.2013 | 01.01.2014 | geändert | GS 38.301 |
+| Ingress | 24.11.2015 | 01.01.2016 | geändert | GS 2015.072 |
 | § 2 Abs. 2 | 18.10.2005 | 01.01.2006 | eingefügt | GS 35.708 |
 | § 2 Abs. 3 | 26.05.2009 | 01.06.2009 | aufgehoben | GS 36.1105 |
 | Titel 2. | 19.11.2013 | 01.01.2014 | aufgehoben | GS 38.301 |
@@ -447,14 +633,34 @@ GS 34.0262
 | § 7 | 19.11.2013 | 01.01.2014 | aufgehoben | GS 38.301 |
 | § 7a | 19.11.2013 | 01.01.2014 | aufgehoben | GS 38.301 |
 | § 8 | 03.06.2003 | 01.07.2003 | totalrevidiert | GS 34.1067 |
+| § 8 Abs. 1 | 24.11.2015 | 01.01.2016 | geändert | GS 2015.072 |
 | § 9 | 06.09.2005 | 01.01.2006 | totalrevidiert | GS 35.654 |
 | § 9 Abs. 1 | 05.07.2011 | 01.01.2012 | geändert | GS 37.604 |
+| § 9 Abs. 1, Bst. a. | 24.11.2015 | 01.01.2016 | geändert | GS 2015.072 |
+| § 9 Abs. 1, Bst. b. | 24.11.2015 | 01.01.2016 | geändert | GS 2015.072 |
+| § 9 Abs. 1, Bst. c. | 24.11.2015 | 01.01.2016 | geändert | GS 2015.072 |
+| § 9 Abs. 1, Bst. d. | 24.11.2015 | 01.01.2016 | geändert | GS 2015.072 |
+| § 9 Abs. 1, Bst. e. | 24.11.2015 | 01.01.2016 | geändert | GS 2015.072 |
+| § 9 Abs. 1, Bst. f. | 24.11.2015 | 01.01.2016 | geändert | GS 2015.072 |
+| § 9 Abs. 1, Bst. g. | 24.11.2015 | 01.01.2016 | aufgehoben | GS 2015.072 |
+| § 9 Abs. 1, Bst. h. | 24.11.2015 | 01.01.2016 | aufgehoben | GS 2015.072 |
 | § 9 Abs. 2 | 24.10.2006 | 01.01.2007 | eingefügt | GS 35.1011 |
+| § 9 Abs. 2 | 24.11.2015 | 01.01.2016 | geändert | GS 2015.072 |
+| § 9 Abs. 2<sup>bis</sup> | 24.11.2015 | 01.01.2016 | eingefügt | GS 2015.072 |
+| § 9 Abs. 2<sup>bis</sup> | 15.12.2015 | 01.01.2016 | geändert | GS 2015.087 |
+| § 9 Abs. 2<sup>ter</sup> | 24.11.2015 | 01.01.2016 | eingefügt | GS 2015.072 |
 | § 9 Abs. 3 | 05.07.2011 | 01.01.2012 | geändert | GS 37.604 |
+| § 9 Abs. 3 | 24.11.2015 | 01.01.2016 | geändert | GS 2015.072 |
 | § 10 Abs. 2 | 06.04.2004 | 01.04.2004 | geändert | GS 35.74 |
 | § 10 Abs. 2 | 27.04.2010 | 01.07.2010 | geändert | GS 37.66 |
+| § 10 Abs. 2 | 24.11.2015 | 01.01.2016 | geändert | GS 2015.072 |
+| § 11 Abs. 1 | 24.11.2015 | 01.01.2016 | geändert | GS 2015.072 |
 | § 11 Abs. 3 | 24.10.2006 | 01.01.2007 | eingefügt | GS 35.1011 |
+| § 11 Abs. 3 | 24.11.2015 | 01.01.2016 | geändert | GS 2015.072 |
+| § 11 Abs. 3<sup>bis</sup> | 24.11.2015 | 01.01.2016 | eingefügt | GS 2015.072 |
 | § 11 Abs. 4 | 16.10.2007 | 01.01.2008 | eingefügt | GS 36.309 |
+| § 11 Abs. 4 | 24.11.2015 | 01.01.2016 | geändert | GS 2015.072 |
+| § 11 Abs. 5 | 24.11.2015 | 01.01.2016 | eingefügt | GS 2015.072 |
 | § 12 Abs. 1, Bst. b. | 27.09.2011 | 01.11.2011 | geändert | GS 37.644 |
 | § 13 Abs. 1, Bst. a. | 19.11.2013 | 01.01.2014 | geändert | GS 38.301 |
 | § 13 Abs. 1, Bst. b. | 24.10.2006 | 01.01.2007 | geändert | GS 35.1011 |
@@ -468,53 +674,104 @@ GS 34.0262
 | § 14d | 03.06.2003 | 01.07.2003 | eingefügt | GS 34.1067 |
 | § 15 Abs. 1, Bst. a. | 27.04.2010 | 01.07.2010 | geändert | GS 37.66 |
 | § 15 Abs. 1, Bst. c<sup>bis</sup>. | 19.11.2013 | 01.01.2014 | eingefügt | GS 38.301 |
+| § 15 Abs. 1, Bst. d. | 24.11.2015 | 01.01.2016 | geändert | GS 2015.072 |
+| § 15 Abs. 1, Bst. d<sup>bis</sup>. | 24.11.2015 | 01.01.2016 | eingefügt | GS 2015.072 |
+| § 15 Abs. 1, Bst. d<sup>ter</sup>. | 24.11.2015 | 01.01.2016 | eingefügt | GS 2015.072 |
 | § 15 Abs. 1, Bst. e. | 03.06.2003 | 01.07.2003 | aufgehoben | GS 34.1067 |
+| § 15 Abs. 1, Bst. i. | 24.11.2015 | 01.01.2016 | geändert | GS 2015.072 |
+| § 15 Abs. 1, Bst. k. | 24.11.2015 | 01.01.2016 | geändert | GS 2015.072 |
+| § 15 Abs. 1, Bst. l | 24.11.2015 | 01.01.2016 | eingefügt | GS 2015.072 |
+| § 15 Abs. 1, Bst. m. | 24.11.2015 | 01.01.2016 | eingefügt | GS 2015.072 |
 | § 16 Abs. 1, Bst. a. | 06.09.2005 | 01.01.2006 | geändert | GS 35.654 |
 | § 16 Abs. 1, Bst. b. | 06.09.2005 | 01.01.2006 | geändert | GS 35.654 |
 | § 16 Abs. 1, Bst. d. | 19.11.2013 | 01.01.2014 | eingefügt | GS 38.301 |
+| § 16 Abs. 2 | 24.11.2015 | 01.01.2016 | geändert | GS 2015.072 |
+| § 16 Abs. 2, Bst. a. | 24.11.2015 | 01.01.2016 | geändert | GS 2015.072 |
+| § 16 Abs. 2, Bst. b. | 24.11.2015 | 01.01.2016 | geändert | GS 2015.072 |
+| § 16 Abs. 2, Bst. c. | 24.11.2015 | 01.01.2016 | geändert | GS 2015.072 |
+| § 16 Abs. 2, Bst. d. | 24.11.2015 | 01.01.2016 | geändert | GS 2015.072 |
+| § 16 Abs. 2, Bst. e. | 24.11.2015 | 01.01.2016 | geändert | GS 2015.072 |
+| § 16 Abs. 3 | 24.11.2015 | 01.01.2016 | aufgehoben | GS 2015.072 |
+| § 16 Abs. 4 | 24.11.2015 | 01.01.2016 | eingefügt | GS 2015.072 |
 | § 17 | 24.10.2006 | 01.01.2007 | aufgehoben | GS 35.1011 |
+| § 17a | 24.11.2015 | 01.01.2016 | eingefügt | GS 2015.072 |
 | § 18 | 06.09.2005 | 01.01.2006 | totalrevidiert | GS 35.654 |
+| § 18 Abs. 1 | 24.11.2015 | 01.01.2016 | geändert | GS 2015.072 |
+| § 18 Abs. 2 | 24.11.2015 | 01.01.2016 | eingefügt | GS 2015.072 |
+| § 18 Abs. 3 | 24.11.2015 | 01.01.2016 | eingefügt | GS 2015.072 |
+| § 18 Abs. 4 | 24.11.2015 | 01.01.2016 | eingefügt | GS 2015.072 |
+| § 18 Abs. 5 | 24.11.2015 | 01.01.2016 | eingefügt | GS 2015.072 |
+| § 18 Abs. 6 | 24.11.2015 | 01.01.2016 | eingefügt | GS 2015.072 |
+| § 18a | 24.11.2015 | 01.01.2016 | eingefügt | GS 2015.072 |
 | § 19 | 16.10.2007 | 01.01.2008 | aufgehoben | GS 36.308 |
 | § 20 | 27.04.2010 | 01.07.2010 | totalrevidiert | GS 37.66 |
 | § 21 Abs. 1, Bst. e. | 16.10.2007 | 01.01.2008 | geändert | GS 36.308 |
 | § 23 Abs. 1 | 27.04.2010 | 01.07.2010 | geändert | GS 37.66 |
 | § 23 Abs. 1 | 27.04.2010 | 01.07.2010 | geändert | GS 37.66 |
+| § 23 Abs. 1 | 24.11.2015 | 01.01.2016 | geändert | GS 2015.072 |
+| § 24 | 24.11.2015 | 01.01.2016 | Titel geändert | GS 2015.072 |
+| § 24 Abs. 1 | 24.11.2015 | 01.01.2016 | geändert | GS 2015.072 |
+| § 24 Abs. 1, Bst. a. | 24.11.2015 | 01.01.2016 | aufgehoben | GS 2015.072 |
+| § 24 Abs. 1, Bst. b. | 24.11.2015 | 01.01.2016 | aufgehoben | GS 2015.072 |
 | § 24 Abs. 2 | 19.12.2006 | 01.01.2007 | geändert | GS 35.1105 |
+| § 24 Abs. 2 | 24.11.2015 | 01.01.2016 | geändert | GS 2015.072 |
+| § 24 Abs. 2, Bst. a. | 24.11.2015 | 01.01.2016 | aufgehoben | GS 2015.072 |
+| § 24 Abs. 2, Bst. b. | 24.11.2015 | 01.01.2016 | aufgehoben | GS 2015.072 |
 | § 24 Abs. 3 | 03.06.2003 | 01.07.2003 | eingefügt | GS 34.1067 |
+| § 24 Abs. 3 | 24.11.2015 | 01.01.2016 | geändert | GS 2015.072 |
+| § 24 Abs. 4 | 24.11.2015 | 01.01.2016 | eingefügt | GS 2015.072 |
+| § 24 Abs. 5 | 24.11.2015 | 01.01.2016 | eingefügt | GS 2015.072 |
+| § 24 Abs. 6 | 24.11.2015 | 01.01.2016 | eingefügt | GS 2015.072 |
+| § 24 Abs. 7 | 24.11.2015 | 01.01.2016 | eingefügt | GS 2015.072 |
 | § 24a | 18.10.2005 | 01.01.2006 | eingefügt | GS 35.708 |
+| § 24a | 24.11.2015 | 01.01.2016 | Titel geändert | GS 2015.072 |
+| § 24a Abs. 1 | 24.11.2015 | 01.01.2016 | geändert | GS 2015.072 |
+| § 24a Abs. 2 | 24.11.2015 | 01.01.2016 | eingefügt | GS 2015.072 |
 | § 25 | 19.11.2013 | 01.01.2014 | totalrevidiert | GS 38.301 |
 | § 25a | 19.11.2013 | 01.01.2014 | totalrevidiert | GS 38.301 |
 | § 25b | 19.11.2013 | 01.01.2014 | eingefügt | GS 38.301 |
 | § 25c | 19.11.2013 | 01.01.2014 | eingefügt | GS 38.301 |
 | § 26 | 19.11.2013 | 01.01.2014 | totalrevidiert | GS 38.301 |
+| § 26 | 24.11.2015 | 01.01.2016 | aufgehoben | GS 2015.072 |
 | Titel 3.01 | 03.06.2003 | 01.07.2003 | eingefügt | GS 34.1067 |
 | § 26a | 03.06.2003 | 01.07.2003 | eingefügt | GS 34.1067 |
+| § 26a Abs. 1 | 24.11.2015 | 01.01.2016 | geändert | GS 2015.072 |
 | § 27 Abs. 1 | 04.12.2012 | 01.01.2013 | geändert | wg. GS 37.1145 |
+| § 27 Abs. 1 | 24.11.2015 | 01.01.2016 | geändert | GS 2015.072 |
+| § 27 Abs. 1, Bst. a. | 24.11.2015 | 01.01.2016 | eingefügt | GS 2015.072 |
+| § 27 Abs. 1, Bst. b. | 24.11.2015 | 01.01.2016 | eingefügt | GS 2015.072 |
+| § 27 Abs. 1, Bst. c. | 24.11.2015 | 01.01.2016 | eingefügt | GS 2015.072 |
+| § 27 Abs. 1, Bst. d. | 24.11.2015 | 01.01.2016 | eingefügt | GS 2015.072 |
+| § 27 Abs. 1, Bst. e. | 24.11.2015 | 01.01.2016 | eingefügt | GS 2015.072 |
+| § 27 Abs. 2 | 24.11.2015 | 01.01.2016 | aufgehoben | GS 2015.072 |
 | § 27 Abs. 2, Bst. a.<sup>bis</sup> | 03.06.2003 | 01.07.2003 | eingefügt | GS 34.1067 |
 | § 27 Abs. 2, Bst. a.<sup>ter</sup> | 03.06.2003 | 01.07.2003 | eingefügt | GS 34.1067 |
 | § 27 Abs. 2, Bst. a4. | 19.11.2013 | 01.01.2014 | eingefügt | GS 38.301 |
 | § 27 Abs. 2<sup>bis</sup> | 03.06.2003 | 01.07.2003 | eingefügt | GS 34.1067 |
+| § 27 Abs. 2<sup>bis</sup> | 24.11.2015 | 01.01.2016 | aufgehoben | GS 2015.072 |
+| § 27 Abs. 3 | 24.11.2015 | 01.01.2016 | aufgehoben | GS 2015.072 |
 | § 28 Abs. 1 | 04.12.2012 | 01.01.2013 | geändert | wg. GS 37.1145 |
+| § 29 Abs. 1 | 24.11.2015 | 01.01.2016 | geändert | GS 2015.072 |
+| § 31a | 24.11.2015 | 01.01.2016 | eingefügt | GS 2015.072 |
 
-[^1]: SGS 100, GS 29.276
-[^2]: SGS 850, GS 34.143
-[^3]: SGS 850, GS 34.0143
+[^1]: GS 29.276, SGS 100
+[^2]: GS 34.143, SGS 850
+[^3]: GS 34.0143, SGS 850
 [^4]: SR 851.1
-[^5]: SGS 180, GS 24.293
+[^5]: GS 24.293, SGS 180
 [^6]: Verordnung des Eidgenössischen Departements des Innern vom 29. Dezember 1997 über die Vergütung von Krankheits- und Behinderungskosten bei den Ergänzungsleistungen (ELKV), SR 831.301.1.
-[^7]: eigentlich a<sup>quater</sup>
-[^8]: SGS 180.10, GS 33.414
-[^9]: SGS 140.25, GS 33.634
-[^10]: GS 34.271
-[^11]: SGS 142.11, GS 33.996
-[^12]: GS 34.271
-[^13]: SGS 150.11, GS 33.1471
-[^14]: GS 34.272
-[^15]: SGS 140.11, GS 33.641
-[^16]: SGS 850.19, GS 34.49
-[^17]: SGS 241.11, A 1951 I 106
-[^18]: SGS 180.10, GS 33.414
-[^19]: GS 34.272
-[^20]: SGS 331.14, GS 28.274
-[^21]: GS 34.273
-[^22]: GS 32.950, SGS 851.12
+[^7]: GS 33.414, SGS 180.10
+[^8]: GS 33.0634, SGS 140.25
+[^9]: GS 34.271
+[^10]: GS 33.0996, SGS 142.11
+[^11]: GS 34.271
+[^12]: GS 33.1471, SGS 150.11
+[^13]: GS 34.272
+[^14]: GS 33.0641, SGS 140.11
+[^15]: GS 34.49, SGS 850.19
+[^16]: A 1951 I 106, SGS 241.11
+[^17]: GS 33.414, SGS 180.10
+[^18]: GS 34.272
+[^19]: GS 28.274, SGS 331.14
+[^20]: GS 34.273
+[^21]: GS 32.950, SGS 851.12
