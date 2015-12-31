@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "721.0"
 title: "Baugesetz"
 lang: "fr"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/108062/fr"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/108076/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20386"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Loi
 sur les constructions * (LC)
-du 09.06.1985 (état au 01.01.2015)
+du 09.06.1985 (état au 01.01.2016)
 
 Le Grand Conseil du canton de Berne,
 sur proposition du Conseil-exécutif,
@@ -52,14 +52,14 @@ ainsi que les modifications importantes de terrains.
 La réalisation des projets soumis à l’octroi d’un permis de construire ne peut
 commencer que lorsque la décision portant sur le permis et les autres
 autorisations nécessaires ou sur l’autorisation globale est entrée en force. Les
-dispositions relatives aux mesures provisionnelles sont réservées, en particulier
-le début anticipé des travaux.
+dispositions relatives aux mesures provisionnelles sont réservées, en
+particulier le début anticipé des travaux.
 * Tableaux des modifications à la fin du document
 1985 d 186 | f 195
 
-2
-
 721.0
+
+2
 
 Art. 1b *
 
@@ -107,24 +107,24 @@ La coordination entre la procédure d'octroi du permis de construire et les
 autres procédures est régie par la loi de coordination.
 2
 
-Font exception les procédures d'octroi du permis de construire menées par les
-petites communes (art. 33, 2e al.). Elles sont soumises aux règles suivantes:
+Font exception les procédures d'octroi du permis de construire menées par
+les petites communes (art. 33, 2 e al.). Elles sont soumises aux règles
+suivantes:
 a
-b
 
 Le permis de construire n'est délivré qu'une fois octroyées les autres
 autorisations exigées par la législation pour le projet.
-L'autorité d'octroi du permis de construire peut déroger à la lettre a si, pour
-des motifs particuliers, il apparaît plus judicieux de modifier la chronologie
-de l'octroi des autorisations; ce cas est régi par l'article 38, 4 e alinéa, lettre
-a.
 
 3
 
 721.0
 
-c
+b
 
+L'autorité d'octroi du permis de construire peut déroger à la lettre a si,
+pour des motifs particuliers, il apparaît plus judicieux de modifier la
+chronologie de l'octroi des autorisations; ce cas est régi par l'article 38, 4 e
+alinéa, lettre a.
 La commune traite sans délai les demandes de permis de construire. Une
 fois en possession des documents nécessaires, l'autorité d'octroi du
 permis de construire rend sa décision dans les 30 jours.
@@ -132,14 +132,15 @@ Si, en plus du permis de construire, d'autres autorisations sont attaquées,
 les procédures sont regroupées dans le cadre de la procédure de recours
 en matière de construction et réglées par le biais d'une décision globale.
 
+c
 d
 
 Art. 3
 Droits acquis *
 1
 Les bâtiments et installations autorisés sous l'empire de l'ancienne loi, de
-même que ceux n'ayant nécessité aucune autorisation, ne sont pas affectés par
-de nouveaux plans et prescriptions.
+même que ceux n'ayant nécessité aucune autorisation, ne sont pas affectés
+par de nouveaux plans et prescriptions.
 2
 
 Les bâtiments et installations peuvent être entretenus, rénovés, transformés
@@ -160,15 +161,8 @@ Art. 4
 Affectation
 1 Généralités *
 1
-L'affectation des différentes zones est régie
+L'affectation des différentes zones est régie par la réglementation
 fondamentale en matière de construction (art. 69 ss).
-
-par
-
-la
-
-réglementation
-
 2
 
 Si l'affectation de la zone à bâtir n'est pas précisée, celle-ci est réputée zone
@@ -180,19 +174,19 @@ peuvent être construits dans une telle zone.
 
 Les prescriptions fédérales en matière d'affectation (art. 15 à 17 LAT 1)) et
 celles de la présente loi (art. 71 à 87) sont réservées.
+1)
+
+RS 700
+
+721.0
+
+4
+
 Art. 5
 2 Lacs et rivières, forêts, territoires hors zone *
 1
 L'aménagement des lacs et rivières ainsi que de leurs rives est régi par
 l'article 11.
-1)
-
-RS 700
-
-4
-
-721.0
-
 2
 
 La définition et l'utilisation de l'aire forestière sont réglementées par la
@@ -236,20 +230,20 @@ Dans les zones présentant un danger de degré indéterminé, ce degré devra
 construire.
 5
 
-Si un projet de construction est situé dans une zone de danger rouge ou bleue
-ou si un projet de construction particulièrement sensible est situé dans une
-zone de danger jaune, le maître d’ouvrage doit démontrer que les mesures de
-protection nécessaires sont prises.
-6
-
-Le propriétaire du fonds peut apporter la preuve que les dangers qui
-menacent le bien-fonds ou son accès ont été écartés par des mesures de
-sécurité.
+Si un projet de construction est situé dans une zone de danger rouge ou
+bleue ou si un projet de construction particulièrement sensible est situé dans
+une zone de danger jaune, le maître d’ouvrage doit démontrer que les mesures
+de protection nécessaires sont prises.
 
 5
 
 721.0
 
+6
+
+Le propriétaire du fonds peut apporter la preuve que les dangers qui
+menacent le bien-fonds ou son accès ont été écartés par des mesures de
+sécurité.
 Art. 7
 
 Equipement technique
@@ -278,11 +272,12 @@ bâtir et des autres terrains auxquels elles doivent servir selon les plans
 d'aménagement.
 4
 
-Les propriétaires voisins doivent adapter leurs installations d'équipement entre
-elles et, au besoin, les établir en commun. Des possibilités de raccordement au
-réseau doivent être prévues en nombre suffisant dans les zones industrielles
-proches d'une ligne de chemin de fer. Lorsqu'un plan de quartier (art. 88 ss)
-existe ou qu'il est prescrit, l'équipement doit y être conforme.
+Les propriétaires voisins doivent adapter leurs installations d'équipement
+entre elles et, au besoin, les établir en commun. Des possibilités de
+raccordement au réseau doivent être prévues en nombre suffisant dans les
+zones industrielles proches d'une ligne de chemin de fer. Lorsqu'un plan de
+quartier (art. 88 ss) existe ou qu'il est prescrit, l'équipement doit y être
+conforme.
 Art. 8
 2 Prescriptions détaillées *
 1
@@ -294,20 +289,21 @@ soient pas excessives par rapport à leur destination.
 a
 b
 c
-d
 
 Il réglemente notamment
 les cas où la route existante peut être considérée comme suffisante,
 même si elle ne répond pas aux exigences d'un nouvel équipement;
-les assouplissements possibles dans des cas particuliers ou les exigences
-plus sévères;
+les assouplissements possibles dans des cas particuliers ou les
+exigences plus sévères;
 la possibilité d'une exécution par étapes;
-les conditions permettant de restreindre la circulation sur certaines routes
-dans les quartiers d'habitation.
+
+721.0
+d
 
 6
 
-721.0
+les conditions permettant de restreindre la circulation sur certaines routes
+dans les quartiers d'habitation.
 
 1.2 Intégration et forme
 Art. 9
@@ -361,16 +357,16 @@ présentant une valeur culturelle, historique ou esthétique. Ils comprennent
 notamment les sites, les ensembles bâtis, les constructions, les jardins, les
 installations, les détails d'architecture intérieure, l'agencement des pièces et les
 équipements fixes.
-2
-
-Les monuments historiques sont dignes de protection lorsqu'ils présentent des
-qualités architectoniques si importantes et des caractéristiques si remarquables
-qu'ils doivent être conservés dans leur intégrité.
 
 7
 
 721.0
 
+2
+
+Les monuments historiques sont dignes de protection lorsqu'ils présentent
+des qualités architectoniques si importantes et des caractéristiques si
+remarquables qu'ils doivent être conservés dans leur intégrité.
 3
 
 Ils sont dignes de conservation lorsqu'ils doivent être préservés en raison de
@@ -412,17 +408,17 @@ de protection ou des monuments historiques dignes de conservation qui se
 trouvent dans le périmètre de protection d'un site ou qui font partie d'un
 ensemble bâti inventorié dans le recensement architectural, le service cantonal
 spécialisé doit toujours être associé à la procédure.
+
+721.0
+
+8
+
 2
 
 S'il s'agit de monuments historiques dignes de conservation qui ne font pas
 partie du périmètre de protection d'un site ou d'un ensemble bâti inventorié
 dans le recensement architectural, la participation des communes à la
 procédure suffit.
-
-8
-
-721.0
-
 Art. 10d *
 
 5 Inventaires
@@ -458,12 +454,17 @@ recensement architectural.
 2
 
 Les compléments apportés à un recensement architectural, en dehors d'une
-révision totale et moins de six mois avant le dépôt d'une demande de permis de
-construire, n'ont aucune incidence sur le projet de construction en question.
+révision totale et moins de six mois avant le dépôt d'une demande de permis
+de construire, n'ont aucune incidence sur le projet de construction en question.
 3
 
 En cas de découvertes telles que celles mentionnées à l'article 10f, le
 complément apporté à un recensement architectural est réservé.
+
+9
+
+721.0
+
 Art. 10f * 6 Découvertes
 1
 Si, notamment au cours de travaux de construction ou de terrassement, une
@@ -476,11 +477,6 @@ participant aux travaux ou par l'autorité qui en a eu connaissance.
 
 Le service spécialisé compétent prend immédiatement les mesures
 nécessaires, notamment pour ne pas retarder les travaux.
-
-9
-
-721.0
-
 3
 
 Si les découvertes concernent des objets non encore recensés et si ces
@@ -518,6 +514,16 @@ Distances
 1
 Les constructions et installations ne doivent pas dépasser les frontières
 nationales, cantonales ou communales.
+1)
+2)
+
+RSB 704.1
+Ancien alinéa 4
+
+721.0
+
+10
+
 2
 
 Les distances à la limite à respecter par rapport à d'autres constructions et
@@ -526,24 +532,10 @@ communales.
 3
 
 Les distances par rapport aux routes sont régies par la loi du 4 juin 2008 sur
-les routes (LR)3) et par les prescriptions communales s'y rapportant; les
+les routes (LR)1) et par les prescriptions communales s'y rapportant; les
 distances par rapport aux lacs et rivières sont régies par la loi sur
-l'aménagement des eaux4)et celles par rapport à la forêt, par la législation sur
+l'aménagement des eaux2)et celles par rapport à la forêt, par la législation sur
 les forêts. *
-1)
-2)
-3)
-4)
-
-RSB 704.1
-Ancien alinéa 4
-RSB 732.11
-RSB 751.11
-
-10
-
-721.0
-
 4
 
 Les dispositions particulières relatives aux distances à la limite figurant dans
@@ -577,11 +569,21 @@ a
 b
 c
 
+1)
+2)
+
 imposer une proportion suffisante d'espaces verts;
 prescrire ou restreindre, dans l'intérêt d'une affectation conforme à la
 zone, la plantation, la conservation et l'entretien d'arbres et de haies;
 interdire un aménagement des abords ou du paysage susceptible d'altérer
 l'aspect initial du paysage ou de la localité.
+
+RSB 732.11
+RSB 751.11
+
+11
+
+721.0
 
 Art. 15
 Aires de loisirs et places de jeux; réduits
@@ -600,11 +602,6 @@ suffisamment grande, doit être prévue; son maintien et son entretien doivent
 Tant qu'il n'y a pas de places de jeux et d'aires de loisirs suffisants près des
 maisons locatives et des ensembles d'habitation, les surfaces utilisées à cet
 effet ne peuvent pas être bâties ou aménagées dans un autre but.
-
-11
-
-721.0
-
 4
 
 Les communes peuvent prescrire qu'en cas de construction d'ensembles de
@@ -634,9 +631,14 @@ détruits ou utilisés pour l'aménagement de places de stationnement.
 Art. 17
 2 Parkings suffisants
 1
-Le Conseil-exécutif définit les dimensions d'un parking considéré comme étant
-suffisant. Il veille à ce que les places de stationnement n'aient pas des
+Le Conseil-exécutif définit les dimensions d'un parking considéré comme
+étant suffisant. Il veille à ce que les places de stationnement n'aient pas des
 dimensions excessives par rapport à leur destination.
+
+721.0
+
+12
+
 2
 
 Les critères suivants sont déterminants pour ce qui est des dimensions des
@@ -646,8 +648,8 @@ b
 
 l'accès possible aux moyens de transport publics et leur part à l'ensemble
 des moyens de transport utilisés;
-l'utilisation possible des mêmes parkings pour les besoins d'entreprises ou
-de branches d'entreprises différentes, à des moments différents.
+l'utilisation possible des mêmes parkings pour les besoins d'entreprises
+ou de branches d'entreprises différentes, à des moments différents.
 
 Art. 18
 3 Prescriptions communales
@@ -655,17 +657,14 @@ Art. 18
 Dans leurs prescriptions, les communes peuvent notamment
 a
 
+b
+
+c
+
 limiter ou interdire l'aménagement de places de stationnement privées
 dans les parties du territoire devant être déchargées ou libérées de la
 circulation ou laisser la possibilité d'un aménagement à l'écart de ces
 parties du territoire;
-
-12
-
-721.0
-
-b
-
 ordonner l'aménagement de places de stationnement destinées à une
 région particulière sous forme d'installations collectives lorsque des motifs
 liés à l'aménagement local ou à la sécurité routière l'imposent,
@@ -678,23 +677,26 @@ produit est lié à une affectation particulière. Cette dernière doit être
 calculée en fonction de la valeur que représente pour le maître d'ouvrage
 l'inexécution de l'obligation d'aménager des places de stationnement.
 
-c
-
 Art. 19
 
 Bâtiments et installations de nature particulière
 1 Principes
 1
 Les projets de construction qui s'écartent notablement de la réglementation
-fondamentale de la commune en matière de construction (art. 69 ss) (bâtiments
-et installations de nature particulière) ne peuvent être autorisés qu'en vertu d'un
-plan de quartier (art. 88 ss).
+fondamentale de la commune en matière de construction (art. 69 ss)
+(bâtiments et installations de nature particulière) ne peuvent être autorisés
+qu'en vertu d'un plan de quartier (art. 88 ss).
 2
 
 Sont réputés de nature particulière les bâtiments et installations suivants,
 définis en détail à l'article 20, les maisons-tours, les immeubles élevés, les
 centres d'achat, les places de dépôt et de stationnement ainsi que les projets
 de construction désignés par le Conseil-exécutif sur la base du 1 er alinéa.
+
+13
+
+721.0
+
 3
 
 Le propriétaire foncier qui se propose de réaliser un projet de construction du
@@ -707,18 +709,12 @@ Art. 20
 1
 Sont réputés maisons-tours
 a
-b
 
 les bâtiments comportant plus de huit étages au-dessus du niveau moyen
 du terrain aménagé ainsi que
+b
 les bâtiments dont la hauteur est supérieure à 30 m.
-
-13
-
-721.0
-
 2
-
 Sont réputés immeubles élevés les bâtiments dont la hauteur maximale
 dépasse la hauteur autorisée dans la zone où la hauteur maximale est
 immédiatement supérieure, ou dont la hauteur est supérieure à la hauteur
@@ -727,33 +723,38 @@ réglementation fondamentale est plus élevé (à l'exception des zones
 industrielles et des zones faisant obligatoirement l'objet d'un plan).
 3
 
-Les centres d'achat doivent faire l'objet d'un plan de quartier, lorsque, dans les
-quartiers commerçants, ils excèdent les mesures de police des constructions
-(dimension des bâtiments, utilisation, part affectée au commerce) prescrites
-pour le terrain à bâtir ou lorsque, hors des quartiers commerçants, leur surface
-de vente dépasse 500 m². Sont réputés «quartiers commerçants» les zones
-commerçantes et les centres délimités dans les plans d'affectation (art. 57, 2 e
-al.) ainsi que les centre-ville et les centres de quartier existants, dans la mesure
-où les entreprises de service y sont déjà installées en grand nombre. Les
-modalités de détail sont régies par ordonnance du Conseil-exécutif.
+Les centres d'achat doivent faire l'objet d'un plan de quartier, lorsque, dans
+les quartiers commerçants, ils excèdent les mesures de police des
+constructions (dimension des bâtiments, utilisation, part affectée au commerce)
+prescrites pour le terrain à bâtir ou lorsque, hors des quartiers commerçants,
+leur surface de vente dépasse 500 m². Sont réputés «quartiers commerçants»
+les zones commerçantes et les centres délimités dans les plans d'affectation
+(art. 57, 2e al.) ainsi que les centre-ville et les centres de quartier existants,
+dans la mesure où les entreprises de service y sont déjà installées en grand
+nombre. Les modalités de détail sont régies par ordonnance du Conseilexécutif.
 4
 
 a
 b
 c
 d
-e
 
 Un plan de quartier n'est pas nécessaire dans les cas suivants:
 pour les projets de construction au sens de l'article 19, 2 e alinéa, lorsqu'ils
 sont prévus dans la réglementation fondamentale;
 pour les centres d'achat qui ne sont pas régis par le 3 e alinéa;
-pour les constructions en forme de tour telles que les clochers d'église, les
-châteaux d'eau, les tours panoramiques publiques de même que les
+pour les constructions en forme de tour telles que les clochers d'église,
+les châteaux d'eau, les tours panoramiques publiques de même que les
 cheminées élevées, les mâts, etc.;
 pour les constructions industrielles en zone industrielle, les bâtiments à
 destination artisanale en zone exclusivement artisanale ainsi que les
 bâtiments à destination agricole, si leur hauteur ne dépasse pas 30 m;
+
+721.0
+e
+
+14
+
 pour les places de dépôt et de stationnement en zone industrielle (surface
 illimitée), et hors des zones industrielles lorsque leur surface ne dépasse
 pas 5000 m².
@@ -768,11 +769,6 @@ de manière à ne présenter aucun danger pour les personnes ou les choses.
 
 Les bâtiments et installations destinés à l'habitation et au travail doivent
 répondre aux prescriptions sanitaires.
-
-14
-
-721.0
-
 3
 
 Les logements d'ouvriers, les cantines, les installations de chantier ainsi que
@@ -813,7 +809,13 @@ a
 l'accès menant de la rue aux locaux ouverts au public (salles de
 conférence et de fête, locaux de vente et de service, salles de détente,
 parkings couverts, etc.) doit être praticable en fauteuil roulant;
+
+15
+
+721.0
+
 b
+
 des places de stationnement doivent être réservées aux véhicules à
 moteur des handicapés et signalées en tant que telles;
 c
@@ -823,11 +825,6 @@ doit tenir compte des besoins des usagers handicapés.
 Les bâtiments et installations, ouverts au public, destinés au sport, au jeu et à
 la détente, doivent être conçus de manière à être accessibles aux personnes
 handicapées et utilisables par elles.
-
-15
-
-721.0
-
 3
 
 Les bâtiments et installations existants doivent être adaptés à ces normes au
@@ -870,6 +867,10 @@ Dans les prescriptions légales qu'il édicte en matière de construction et
 d'exploitation, le Conseil-exécutif tient compte des exigences posées dans la
 législation sur l'énergie.
 
+721.0
+
+16
+
 1.4 Dérogations
 Art. 26
 
@@ -879,11 +880,6 @@ Généralités
 Des dérogations à certaines prescriptions en matière de construction peuvent
 être accordées, pour autant que des circonstances particulières le justifient et
 qu'il ne soit pas porté atteinte à un intérêt public. *
-
-16
-
-721.0
-
 2
 
 Les dérogations ne doivent pas porter atteinte aux intérêts importants des
@@ -928,17 +924,18 @@ lorsque le maître de l'ouvrage justifie d'un intérêt suffisant;
 lorsqu'aucun intérêt public ou lié aux rapports de voisinage ne s'y oppose;
 dans le cas de constructions placées au bord des eaux ou des forêts,
 lorsque l’autorité compétente a donné son accord.
+
+17
 2
+
+721.0
+
 L'autorisation peut être révoquée en tout temps sans dédommagement.
+
 3
 
 Les articles 81 à 84 s'appliquent aux dérogations accordées pour de petites
 constructions hors de la zone à bâtir. La législation sur les forêts est réservée.
-
-17
-
-721.0
-
 Art. 29
 Dispositions annexes et mention au registre foncier
 1
@@ -976,19 +973,19 @@ Art. 30
 Définition
 1
 Lorsqu'une dérogation, un plan de quartier ou toute autre mesure s'écartant
-fondamentalement des prescriptions locales en matière de construction valent à
-un propriétaire foncier un avantage particulier au détriment d'un voisin, il doit
+fondamentalement des prescriptions locales en matière de construction valent
+à un propriétaire foncier un avantage particulier au détriment d'un voisin, il doit
 indemniser ce voisin lorsque le préjudice subi est considérable.
 2
 
 Est débiteur de la compensation des charges, le propriétaire du bien-fonds au
 moment où la décision relative à la demande de permis est rendue en dernière
-instance, ou le titulaire du droit de superficie s'il s'agit d'un bâtiment construit en
-vertu d'un tel droit.
-
-18
+instance, ou le titulaire du droit de superficie s'il s'agit d'un bâtiment construit
+en vertu d'un tel droit.
 
 721.0
+
+18
 
 3
 
@@ -1001,15 +998,16 @@ Procédure
 Si le maître de l'ouvrage requiert un avantage particulier au sens de l'article
 30, ce fait doit être signalé dans la publication ou communiqué par un avis
 spécial aux voisins concernés; ces derniers doivent être invités à annoncer à
-l'autorité désignée d'éventuelles demandes en compensation des charges dans
-le délai d'opposition ou dans le délai indiqué dans l'avis.
+l'autorité désignée d'éventuelles demandes en compensation des charges
+dans le délai d'opposition ou dans le délai indiqué dans l'avis.
 2
 
-L'autorité communale compétente communique aux personnes ayant annoncé
-une demande en compensation des charges la date de commencement des
-travaux immédiatement après le relevé du gabarit d'implantation ou, pour les
-projets qui ne nécessitent pas de gabarit d'implantation, sitôt après réception de
-l'avis du maître de l'ouvrage concernant le commencement des travaux.
+L'autorité communale compétente communique aux personnes ayant
+annoncé une demande en compensation des charges la date de
+commencement des travaux immédiatement après le relevé du gabarit
+d'implantation ou, pour les projets qui ne nécessitent pas de gabarit
+d'implantation, sitôt après réception de l'avis du maître de l'ouvrage concernant
+le commencement des travaux.
 3
 
 A la communication doit être joint l’avis qu’une action en compensation des
@@ -1022,8 +1020,8 @@ a
 b
 
 Le droit à la compensation des charges est périmé
-lorsque la demande n'a pas été annoncée dans les délais, pour autant que
-la publication du projet ou l'avis ait contenu une commination de
+lorsque la demande n'a pas été annoncée dans les délais, pour autant
+que la publication du projet ou l'avis ait contenu une commination de
 péremption;
 lorsque le délai imparti pour introduire l'action n'a pas été observé.
 
@@ -1080,8 +1078,8 @@ Les objets sur lesquels ne porte pas le premier permis de construire partiel
 doivent être examinés dans le cadre d’un autre permis partiel.
 Art. 32d * 5 Permis de construire général
 1
-Un permis de construire général peut être demandé lorsque le projet est d’une
-certaine importance ou que la situation juridique manque de clarté.
+Un permis de construire général peut être demandé lorsque le projet est
+d’une certaine importance ou que la situation juridique manque de clarté.
 2
 
 Le permis de construire général peut porter sur l’affectation prévue,
@@ -1090,9 +1088,9 @@ construction, son intégration dans les environs immédiats ou sur des élément
 analogues.
 3
 
-Le permis de construire général perd sa validité lorsque, dans les trois ans qui
-suivent son octroi entré en force, la demande de permis de construire portant
-sur le projet d’exécution n’a pas été déposée.
+Le permis de construire général perd sa validité lorsque, dans les trois ans
+qui suivent son octroi entré en force, la demande de permis de construire
+portant sur le projet d’exécution n’a pas été déposée.
 Art. 33 *
 Compétence
 1
@@ -1103,9 +1101,9 @@ grandes communes) selon le dernier recensement.
 
 RS 741.21
 
-20
-
 721.0
+
+20
 
 2
 
@@ -1119,8 +1117,8 @@ Sur demande, le service compétent de la Direction de la justice, des affaires
 communales et des affaires ecclésiastiques accorde la pleine compétence
 d’octroi du permis de construire aux communes de moins de 10'000 habitants
 qui disposent d’une administration appropriée en matière de construction. Les
-prescriptions valables pour les grandes communes s’appliquent aux communes
-dotées de cette pleine compétence. *
+prescriptions valables pour les grandes communes s’appliquent aux
+communes dotées de cette pleine compétence. *
 4
 
 Au sein de la commune, l'octroi du permis de construire relève de la
@@ -1174,8 +1172,8 @@ a*
 les particuliers qui sont directement touchés par le projet de construction
 dans leurs intérêts personnels dignes de protection;
 b* …
-c * les autorités des communes, les organes des groupements de communes,
-du canton et de la Confédération.
+c * les autorités des communes, les organes des groupements de
+communes, du canton et de la Confédération.
 3
 Les oppositions doivent être motivées et déposées par écrit auprès de
 l'autorité d'octroi du permis de construire. *
@@ -1192,8 +1190,8 @@ b * poursuivent un but non lucratif.
 Leurs éventuelles activités économiques servent le but non lucratif. *
 3
 
-L’organe exécutif suprême de l’organisation privée est compétent pour décider
-d’une opposition. *
+L’organe exécutif suprême de l’organisation privée est compétent pour
+décider d’une opposition. *
 4
 
 Les organisations privées peuvent habiliter de manière générale leurs
@@ -1201,8 +1199,8 @@ structures, lorsque celles-ci sont indépendantes sur le plan juridique, à fair
 opposition s’agissant de leur champ d’activité local. *
 Art. 35b *
 
-3 Oppositions collectives, oppositions individuelles multicopiées ou
-en grande partie identiques
+3 Oppositions collectives, oppositions individuelles multicopiées
+ou en grande partie identiques
 1
 Les oppositions collectives et les oppositions individuelles multicopiées ou en
 grande partie identiques doivent indiquer le nom de la personne autorisée à
@@ -1222,9 +1220,9 @@ Art. 35c * 4 Motifs d’opposition
 Les personnes visées à l’article 35, alinéa 2, lettre a doivent justifier d’un
 intérêt digne de protection à l’appui de chacun de leurs griefs.
 
-22
-
 721.0
+
+22
 
 2
 
@@ -1245,8 +1243,8 @@ raison du nombre élevé d’oppositions. *
 Art. 35e * Début anticipé des travaux
 1
 L’autorité d’octroi du permis de construire peut autoriser le début des travaux
-dès l’expiration du délai d’opposition, pour autant que l’issue de la procédure ne
-puisse pas les influencer.
+dès l’expiration du délai d’opposition, pour autant que l’issue de la procédure
+ne puisse pas les influencer.
 Art. 36 *
 
 Décision relative à la demande de permis de construire
@@ -1259,7 +1257,7 @@ construire est déposée.
 
 Il convient toutefois de suspendre la décision et d'appliquer l'article 62a, 3 e
 alinéa lorsque le projet de construction se trouve en contradiction avec des
-plans d'affectation (art. 57, 2 e al.) déjà mis à l'enquête publique au moment où
+plans d'affectation (art. 57, 2e al.) déjà mis à l'enquête publique au moment où
 la demande a été déposée.
 3
 
@@ -1287,8 +1285,8 @@ c*
 
 lesdites prescriptions ont été décidées par l'organe communal compétent,
 les prescriptions concernant le projet ne sont pas contestées et
-le service compétent de la Direction de la justice, des affaires communales
-et des affaires ecclésiastiques donne son accord.
+le service compétent de la Direction de la justice, des affaires
+communales et des affaires ecclésiastiques donne son accord.
 
 Art. 38
 3 Examen; objets *
@@ -1337,24 +1335,22 @@ imposer des obligations de droit public, notamment des conditions posées
 par les pouvoirs publics;
 RSB 155.21
 
-24
-
 721.0
-
 b
+c
+
+24
 
 réaliser des mesures qui ne sont pas prévues par le droit public ou qui ne
 sont pas liées au projet;
 indemniser la renonciation au recours ou un autre comportement ayant
 une influence sur la procédure.
 
-c
-
 Art. 39 *
 5 Autres éléments du contenu et notification *
 1
-L'exposé des motifs et l'indication des voies de recours sont régis par la loi sur
-la procédure et la juridiction administratives1).
+L'exposé des motifs et l'indication des voies de recours sont régis par la loi
+sur la procédure et la juridiction administratives 1).
 2
 
 La décision, accompagnée des autres autorisations, est notifiée
@@ -1390,10 +1386,11 @@ dans leur opposition et l'autorité communale compétente ont qualité pour
 recourir.
 3
 
-Les recours en matière de construction sont traités sans retard par la Direction
-des travaux publics, des transports et de l'énergie. Elle examine librement le
-projet de construction et peut, après avoir entendu les parties, modifier d'office
-la décision attaquée si celle-ci est entachée de vices importants.
+Les recours en matière de construction sont traités sans retard par la
+Direction des travaux publics, des transports et de l'énergie. Elle examine
+librement le projet de construction et peut, après avoir entendu les parties,
+modifier d'office la décision attaquée si celle-ci est entachée de vices
+importants.
 4
 
 Les décisions et les décisions sur recours peuvent être publiées selon les
@@ -1454,22 +1451,22 @@ eu égard à des conditions prouvées.
 Il perd sa validité lorsque l'exécution du projet de construction n'a pas
 commencé dans les trois ans qui suivent l'octroi exécutoire ou qu'elle est
 interrompue pendant plus d'un an. Les cas prévus dans le décret concernant la
-procédure d'octroi du permis de construire 1), dans lesquels le permis de
+procédure d'octroi du permis de construire1), dans lesquels le permis de
 construire ne peut être utilisé pour des raisons légales, sont réservés. *
 
 1)
 
 RSB 725.1
 
-26
-
 721.0
+
+26
 
 3
 
 L'autorité chargée de l'octroi du permis de construire peut, après avoir
-entendu les autorités concernées, prolonger la durée de validité de deux ans au
-plus. Une prolongation est toutefois exclue si, depuis l'octroi du permis, une
+entendu les autorités concernées, prolonger la durée de validité de deux ans
+au plus. Une prolongation est toutefois exclue si, depuis l'octroi du permis, une
 modification fondamentale est survenue dans la situation de fait ou de droit. *
 Art. 43
 Révocation du permis de construire *
@@ -1484,10 +1481,10 @@ Si d'importants travaux ont déjà été effectués en vertu du permis de
 construire, la révocation n'est possible que
 a
 
-lorsque des intérêts prépondérants le commandent; dans ce cas, le maître
-de l'ouvrage doit être indemnisé conformément aux dispositions régissant
-l'expropriation matérielle (art. 130), les conditions devant toutefois être
-remplies;
+lorsque des intérêts prépondérants le commandent; dans ce cas, le
+maître de l'ouvrage doit être indemnisé conformément aux dispositions
+régissant l'expropriation matérielle (art. 130), les conditions devant
+toutefois être remplies;
 b
 lorsque le requérant a obtenu le permis de construire en induisant
 l'autorité en erreur.
@@ -1568,9 +1565,9 @@ projet autorisé, l'autorité compétente de la police des constructions ordonne
 l'arrêt des travaux; elle peut prononcer une interdiction d'utilisation lorsque les
 circonstances le commandent. Ces décisions sont immédiatement exécutoires.
 
-28
-
 721.0
+
+28
 
 2
 
@@ -1586,10 +1583,10 @@ qu'aux organisations de droit privé au sens de l'article 35a, auteurs de la
 dénonciation, la possibilité d'exercer les droits de partie;
 b
 la décision de rétablissement de l'état antérieur est suspendue lorsque
-l'obligé dépose dans les 30 jours à compter de la notification une demande
-de permis de construire. L'autorité peut prolonger ce délai pour de justes
-motifs. Une telle demande est exclue lorsque le projet a déjà fait l'objet
-d'une décision entrée en force de chose jugée;
+l'obligé dépose dans les 30 jours à compter de la notification une
+demande de permis de construire. L'autorité peut prolonger ce délai pour
+de justes motifs. Une telle demande est exclue lorsque le projet a déjà fait
+l'objet d'une décision entrée en force de chose jugée;
 c
 lors d'une procédure d'octroi du permis au sens de la lettre b ci-dessus, il
 convient d'examiner si le projet de construction peut être autorisé du
@@ -1619,9 +1616,9 @@ Il existe, en faveur de la commune, une hypothèque légale au sens de l’artic
 Art. 48 *
 Décisions de l'autorité cantonale de surveillance *
 1
-Si une autorité communale manque à ses obligations en matière de police des
-constructions et que des intérêts publics s'en trouvent menacés, il incombe au
-préfet d'ordonner à sa place les mesures nécessaires.
+Si une autorité communale manque à ses obligations en matière de police
+des constructions et que des intérêts publics s'en trouvent menacés, il incombe
+au préfet d'ordonner à sa place les mesures nécessaires.
 
 29
 
@@ -1632,8 +1629,8 @@ Voies de recours
 1
 Les décisions rendues conformément aux articles 45 à 48, de même que les
 décisions sur les frais peuvent faire l'objet d'un recours devant la Direction
-cantonale des travaux publics, des transports et de l'énergie dans les 30 jours à
-compter de leur notification. *
+cantonale des travaux publics, des transports et de l'énergie dans les 30 jours
+à compter de leur notification. *
 2
 
 Les décisions sur recours rendues par la Direction des travaux publics, des
@@ -1650,11 +1647,12 @@ Art. 50
 Faits constitutifs d'infractions
 1
 Celui qui en tant que responsable, notamment en qualité de maître de
-l'ouvrage, architecte, ingénieur, conducteur de travaux ou entrepreneur, exécute
-ou fait exécuter un projet de construction sans permis de construire ou en
-violation des conditions, charges ou prescriptions ou celui qui ne se conforme
-pas aux instructions exécutoires qui lui ont été données dans une décision de
-police des constructions est puni d'une amende allant de 1000 à 40'000 francs.
+l'ouvrage, architecte, ingénieur, conducteur de travaux ou entrepreneur,
+exécute ou fait exécuter un projet de construction sans permis de construire ou
+en violation des conditions, charges ou prescriptions ou celui qui ne se
+conforme pas aux instructions exécutoires qui lui ont été données dans une
+décision de police des constructions est puni d'une amende allant de 1000 à
+40'000 francs.
 2
 
 Celui qui n’utilise pas les formules officielles de déclaration spontanée en
@@ -1663,10 +1661,10 @@ d’une amende allant de 1000 à 40'000 francs. *
 3
 
 Dans les cas graves, notamment lorsqu’un projet de construction est réalisé
-malgré le refus exécutoire du permis de construire, que les prescriptions ont été
-violées par cupidité ou qu’il y a récidive, l’amende peut être portée à 100'000
-francs au plus. En outre, les gains illicites sont confisqués conformément aux
-articles 70 et 71 du Code pénal suisse2). *
+malgré le refus exécutoire du permis de construire, que les prescriptions ont
+été violées par cupidité ou qu’il y a récidive, l’amende peut être portée à
+100'000 francs au plus. En outre, les gains illicites sont confisqués
+conformément aux articles 70 et 71 du Code pénal suisse 2). *
 4
 
 Dans les cas de peu de gravité, l'amende est comprise entre 50 et 1000
@@ -1675,24 +1673,23 @@ Art. 51 *
 Prescription
 1
 Les infractions au sens de l’article 50 se prescrivent par sept ans.
-
 1)
 2)
 
 RS 281.1
 RS 311.0
 
-30
-
 721.0
+
+30
 
 Art. 52
 Autres dispositions
 1
 Si l'infraction a été commise dans la gestion d'une personne morale, d'une
 société collective ou d'une société en commandite, celles-ci répondent
-solidairement des amendes, des gains devant être confisqués, des émoluments
-et des frais.
+solidairement des amendes, des gains devant être confisqués, des
+émoluments et des frais.
 2
 
 En procédure pénale, elles ont les droits d'une partie.
@@ -1738,8 +1735,8 @@ b
 A cet effet, ils doivent notamment
 protéger les bases naturelles de la vie (sol, air, eau, forêt, climat) et le
 milieu vital de la faune et de la flore;
-préserver les terres cultivables, les surfaces agricoles formant un tout ainsi
-que les exploitations agricoles;
+préserver les terres cultivables, les surfaces agricoles formant un tout
+ainsi que les exploitations agricoles;
 
 31
 
@@ -1782,8 +1779,8 @@ L'aménagement local consiste à organiser le territoire communal. Il incombe
 aux communes.
 2
 
-La région d'aménagement ou la conférence régionale (art. 97 ss) se charge de
-l'aménagement sur un territoire plus important, comprenant plusieurs
+La région d'aménagement ou la conférence régionale (art. 97 ss) se charge
+de l'aménagement sur un territoire plus important, comprenant plusieurs
 communes et constituant une unité économique et géographique cohérente. *
 3
 
@@ -1797,9 +1794,9 @@ Le Conseil-exécutif exerce, par la Direction de la justice, des affaires
 communales et des affaires ecclésiastiques, la haute surveillance sur
 l'aménagement du territoire. *
 
-32
-
 721.0
+
+32
 
 Art. 56
 Obligation d'informer et de renseigner
@@ -1822,16 +1819,16 @@ Art. 57
 Plans
 1
 Les plans directeurs des communes, des régions d'aménagement ou des
-conférences régionales et du canton, le plan directeur au sens de la loi fédérale
-du 22 juin 1979 sur l'aménagement du territoire (LAT) 1) ainsi que les
+conférences régionales et du canton, le plan directeur au sens de la loi
+fédérale du 22 juin 1979 sur l'aménagement du territoire (LAT) 1) ainsi que les
 conceptions et les plans sectoriels cantonaux ont force obligatoire pour les
 autorités. *
 2
 
 La réglementation fondamentale en matière de construction, les plans de
-quartier des communes, des régions d'aménagement ou des conférences
-régionales et du canton sont des plans d'affectation. Ils ont force obligatoire
-pour chacun. *
+quartier des communes, des conférences régionales et du canton sont des
+plans d’affectation. Ils se basent sur les données de référence de la
+mensuration officielle et ont force obligatoire. *
 
 2.1.2 Procédure pour l'élaboration de plans et de prescriptions
 Art. 58
@@ -1910,9 +1907,9 @@ Les projets qui concernent la réglementation fondamentale en matière de
 construction ou un plan de quartier doivent faire l'objet d'un dépôt public
 pendant au moins 30 jours.
 
-34
-
 721.0
+
+34
 
 2
 
@@ -1929,8 +1926,8 @@ les intéressés doivent en être informés et se voir offrir la possibilité de
 opposition ou recours.
 4
 
-Le 3e alinéa s'applique par analogie aux modifications de peu d'importance qui
-sont apportées aux plans ou aux prescriptions.
+Le 3e alinéa s'applique par analogie aux modifications de peu d'importance
+qui sont apportées aux plans ou aux prescriptions.
 Art. 60a * Information
 1
 Lors de l'édiction de la réglementation fondamentale, le conseil communal
@@ -1943,7 +1940,8 @@ Si l'aménagement se traduit par la mise en place d'installations de
 l'équipement de détail ou qu'il prévoit la création d'une zone à planification
 obligatoire, l'information portera également sur les coûts d'aménagement liés
 au plan de quartier, sur les frais d'acquisition de terrain et d'installations
-d'équipement et sur la participation financière prévue des propriétaires fonciers.
+d'équipement et sur la participation financière prévue des propriétaires
+fonciers.
 3
 
 La réglementation fondamentale en matière de construction et les plans de
@@ -1953,10 +1951,10 @@ Art. 61 *
 Approbation
 1
 Les plans et prescriptions des communes et des régions d'aménagement ou
-des conférences régionales requièrent l'approbation du service compétent de la
-Direction de la justice, des affaires communales et des affaires ecclésiastiques.
-Celui-ci en vérifie la compatibilité avec la loi et les plans supérieurs. Il statue sur
-les oppositions avec un plein pouvoir d'examen. *
+des conférences régionales requièrent l'approbation du service compétent de
+la Direction de la justice, des affaires communales et des affaires
+ecclésiastiques. Celui-ci en vérifie la compatibilité avec la loi et les plans
+supérieurs. Il statue sur les oppositions avec un plein pouvoir d'examen. *
 2
 
 Les accords entre organisations privées et requérants sont régis par l’article
@@ -1969,10 +1967,11 @@ Les accords entre organisations privées et requérants sont régis par l’arti
 3
 
 Après avoir entendu le conseil communal, la région d'aménagement ou la
-conférence régionale ainsi que les personnes concernées, le service compétent
-de la Direction de la justice, des affaires communales et des affaires
+conférence régionale ainsi que les personnes concernées, le service
+compétent de la Direction de la justice, des affaires communales et des affaires
 ecclésiastiques peut modifier dans sa décision les plans et prescriptions qui ne
-remplissent pas les conditions d'approbation. L'article 65, alinéa 1 est réservé. *
+remplissent pas les conditions d'approbation. L'article 65, alinéa 1 est
+réservé. *
 4
 
 Si le service compétent de la Direction de la justice, des affaires communales
@@ -1985,9 +1984,10 @@ Un émolument est perçu pour le traitement des oppositions téméraires. *
 
 6
 
-Le Conseil-exécutif peut prescrire que les plans de zones et leurs
-modifications soient également déposés sous forme numérique pour
-approbation. Il définit le modèle de données à utiliser. *
+Le règlement de construction, les plans de zones et les plans de quartier ainsi
+que leurs modifications doivent par ailleurs être déposés sous forme
+numérique pour approbation. Le service spécialisé du canton définit le modèle
+de données à utiliser. *
 Art. 61a * Voies de droit
 1
 L’arrêté d’approbation est susceptible de recours devant la Direction de la
@@ -2023,10 +2023,10 @@ Si l’arrêté d’approbation n’est que partiellement attaqué, l’effet su
 s’étend aux parties non attaquées que si l’issue de la procédure peut les
 influencer.
 
-36
+721.0
 3
 
-721.0
+36
 
 L’instance de recours constate, d’office ou sur demande,
 
@@ -2052,11 +2052,11 @@ sur l'aménagement du territoire1).
 Une fois que les requérants ont présenté une demande de permis de
 construire ou fait part, sous la forme d'un avant-projet, de leur intention de bâtir,
 la décision portant création de la zone réservée doit être publiée dans un délai
-de trois mois. Dans le cas contraire, la collectivité ne peut, pendant les cinq ans
-qui suivent, créer une telle zone à l'encontre du même projet que celui qui a été
-porté à sa connaissance sous forme de demande de permis de construire ou
-d'avant-projet, à moins que la situation n'ait subi entre-temps des modifications
-fondamentales.
+de trois mois. Dans le cas contraire, la collectivité ne peut, pendant les cinq
+ans qui suivent, créer une telle zone à l'encontre du même projet que celui qui
+a été porté à sa connaissance sous forme de demande de permis de construire
+ou d'avant-projet, à moins que la situation n'ait subi entre-temps des
+modifications fondamentales.
 3
 
 Le conseil communal, l’organe compétent de la conférence régionale, le
@@ -2090,9 +2090,9 @@ Sont compétents pour prolonger le délai
 a*
 b*
 
-le service compétent de la Direction de la justice, des affaires communales
-et des affaires ecclésiastiques, s’il s’agit d’une zone réservée communale
-ou régionale;
+le service compétent de la Direction de la justice, des affaires
+communales et des affaires ecclésiastiques, s’il s’agit d’une zone
+réservée communale ou régionale;
 la Direction dont relève le service qui a décidé la création de la zone
 réservée, si celle-ci est cantonale.
 
@@ -2108,8 +2108,8 @@ La commune ou la conférence régionale qui publie des plans ou des
 prescriptions nouveaux ou modifiés rend sans tarder sa décision y relative et
 demande l’approbation du service compétent de la Direction de la justice, des
 affaires communales et des affaires ecclésiastiques. A la demande du
-requérant, le préfet impartit à la commune ou à la conférence régionale un délai
-approprié pour ce faire. *
+requérant, le préfet impartit à la commune ou à la conférence régionale un
+délai approprié pour ce faire. *
 3
 
 Les procédures d'octroi du permis de construire sont suspendues pendant la
@@ -2123,24 +2123,24 @@ Procédure *
 1
 Les décisions portant création d'une zone réservée et la prolongation de leur
 durée de validité doivent faire l'objet d'une publication au même titre que les
-plans et prescriptions (art. 60). La publication doit désigner le territoire concerné
-et le but poursuivi par la création de la zone réservée.
+plans et prescriptions (art. 60). La publication doit désigner le territoire
+concerné et le but poursuivi par la création de la zone réservée.
 2
 
 Par voie d'opposition écrite, il est possible de faire valoir dans les 30 jours qui
 suivent la publication que la zone réservée ou sa durée de validité est sans
 raison d'être ou bien que le but poursuivi, figurant dans la publication, est
-inopportun. L'opposition doit être motivée. L'article 35, 2 e alinéa, s'applique pour
-ce qui est de la qualité pour former opposition.
+inopportun. L'opposition doit être motivée. L'article 35, 2 e alinéa, s'applique
+pour ce qui est de la qualité pour former opposition.
 3
 
 La détermination d’une zone réservée cantonale est susceptible de recours
 devant la Direction dont dépend le service qui a rendu la décision portant
 création d’une telle zone. *
 
-38
-
 721.0
+
+38
 
 4
 
@@ -2180,9 +2180,9 @@ e
 équipement et mise en valeur de zones destinées à la détente;
 remaniement parcellaire de terrains à bâtir et rectification des limites ainsi
 que libération de servitudes;
-mise à disposition de terrains pour la construction d'habitations et maintien
-de l'espace réservé à l'habitat conformément aux dispositions de la
-législation spéciale;
+mise à disposition de terrains pour la construction d'habitations et
+maintien de l'espace réservé à l'habitat conformément aux dispositions de
+la législation spéciale;
 soutien de l'application des mesures prises en matière d'équipement et
 autres sur la base de la planification agricole.
 
@@ -2205,8 +2205,8 @@ des paysages.
 Dans la mesure où les monuments historiques et les objets relevant de la
 protection particulière des paysages (à l'exception des objets archéologiques)
 sont déterminés dans les plans et prescriptions communaux, il n'est pas
-possible d'en désigner d'autres dans le cadre de la procédure d'octroi du permis
-de construire. La modification du nombre des objets bénéficiant d'une
+possible d'en désigner d'autres dans le cadre de la procédure d'octroi du
+permis de construire. La modification du nombre des objets bénéficiant d'une
 protection particulière est régie par les prescriptions relatives au remaniement
 des plans.
 Art. 65
@@ -2233,9 +2233,9 @@ l'exécution par substitution selon le 2e alinéa, lettre c. *
 Art. 66 *
 Organisation, compétences
 1
-Le conseil communal est l'autorité chargée de l'aménagement. Il remplit toutes
-les fonctions qui ne sont pas conférées à un autre organe communal en vertu
-de la loi ou du règlement communal.
+Le conseil communal est l'autorité chargée de l'aménagement. Il remplit
+toutes les fonctions qui ne sont pas conférées à un autre organe communal en
+vertu de la loi ou du règlement communal.
 2
 
 Le corps électoral communal est compétent pour édicter ou modifier la
@@ -2247,28 +2247,40 @@ Le conseil communal adopte les plans de quartier concernant une zone à
 planification obligatoire ou réglant uniquement les installations d'équipement de
 détail.
 
-40
-
 721.0
+
+40
 
 4
 
-Les communes dotées d'un conseil général ou d'un conseil de ville peuvent lui
-attribuer
+Les communes dotées d'un conseil général ou d'un conseil de ville peuvent
+lui attribuer
 a
-
-b
-c
 
 la compétence exclusive d'édicter, de modifier ou d'abroger des plans de
 quartier, dans la mesure où ceux-ci ne divergent pas de la réglementation
 fondamentale pour ce qui est de la nature et du degré de l'affectation
 admissible;
+b
 la compétence d'édicter ou de modifier la réglementation fondamentale en
 matière de construction, sous réserve de la votation populaire facultative;
+c
 la compétence d'édicter, de modifier ou d'abroger les autres plans de
 quartier, sous réserve de la votation populaire facultative.
+5
+Le conseil communal est seul compétent pour arrêter les adaptations de
+plans d’affectation qui sont nécessaires en raison d’un premier relevé ou d’un
+renouvellement de la mensuration officielle. *
+6
 
+Les plans d’affectation de la commune qui ne sont disponibles ni auprès de la
+commune, ni auprès de la préfecture compétente, ni auprès de l’Office des
+affaires communales et de l’organisation du territoire et qui restent introuvables
+30 jours après la parution d’un appel au public lancé dans la feuille officielle
+d’avis et dans la feuille officielle cantonale, peuvent être abrogés par décision
+du conseil communal. Cette décision doit être publiée dans la feuille officielle
+d’avis et communiquée pour information à la préfecture compétente et à
+l’Office des affaires communales et de l’organisation du territoire. *
 Art. 67
 Dispense de l'aménagement local obligatoire
 1
@@ -2284,50 +2296,48 @@ sur la base de l'ancien droit doivent être déclarés zone à bâtir avant le 3
 décembre 1987 au plus tard; à défaut, ils sont réputés zone agricole.
 3
 
+1)
+
 …*
 
-2.2.2 Etudes de base et plans directeurs
-Art. 68
-Définition et portée
-1
-Toutes les données essentielles pour décrire la situation réelle et l'organisation
-future du territoire communal doivent être réunies dans une étude de base
-élaborée en vue de l'aménagement local. L'article 6 de la loi fédérale sur
-l'aménagement du territoire2) est applicable par analogie.
-2
-
-Les plans directeurs font concorder les zones d'affectation, l'équipement et les
-voies de communication. Ils peuvent porter notamment sur
-a
-b
-c
-d
-1)
-2)
-
-la protection du paysage, des sites, des monuments naturels et culturels;
-l'agencement du milieu bâti, des centres d'agglomérations et des quartiers
-ainsi que des zones destinées à la détente;
-les bâtiments, les installations et l'infrastructure publics;
-l'équipement et les communications;
 RSB 723.13
-RS 700
 
 41
 
 721.0
 
-e
-f
+2.2.2 Etudes de base et plans directeurs
+Art. 68
+Définition et portée
+1
+Toutes les données essentielles pour décrire la situation réelle et
+l'organisation future du territoire communal doivent être réunies dans une étude
+de base élaborée en vue de l'aménagement local. L'article 6 de la loi fédérale
+sur l'aménagement du territoire2) est applicable par analogie.
+2
 
+Les plans directeurs font concorder les zones d'affectation, l'équipement et
+les voies de communication. Ils peuvent porter notamment sur
+a
+b
+
+la protection du paysage, des sites, des monuments naturels et culturels;
+l'agencement du milieu bâti, des centres d'agglomérations et des quartiers
+ainsi que des zones destinées à la détente;
+c
+les bâtiments, les installations et l'infrastructure publics;
+d
+l'équipement et les communications;
+e
 le développement économique et l'agriculture;
+f
 les mesures d'aménagement prévues à un moment ultérieur.
 3
 Les plans directeurs ont un caractère obligatoire pour les autorités
 communales. Sur proposition de la commune, les autorités chargées de
-l'approbation peuvent étendre la portée de ce caractère obligatoire aux organes
-régionaux, aux autorités cantonales et aux organismes responsables de
-l'équipement.
+l'approbation peuvent étendre la portée de ce caractère obligatoire aux
+organes régionaux, aux autorités cantonales et aux organismes responsables
+de l'équipement.
 
 2.2.3 Réglementation fondamentale en matière de construction
 Art. 69
@@ -2346,14 +2356,23 @@ c
 d
 e
 f
-g
+2)
 
 la nature et le degré de l'affectation en matière de construction (art. 4);
 l'équipement technique (art. 7 et 8);
 la protection du paysage et des sites (art. 9 et 10);
-les projets de construction sur les lacs et rivières et sur leurs rives (art. 11);
+les projets de construction sur les lacs et rivières et sur leurs rives (art.
+11);
 les distances à la limite et aux autres bâtiments (art. 12);
 l'ordre des constructions et la forme architecturale (art. 13);
+RS 700
+
+721.0
+
+42
+
+g
+
 l'aménagement des abords (art. 14), des aires de loisirs, des places de
 jeux et des réduits (art. 15);
 h
@@ -2370,15 +2389,10 @@ etc.
 3
 Elles ne sont pas habilitées à édicter des prescriptions sur les projets de
 construction non soumis à l’octroi d’un permis de construire au sens de l’article
-1b dans leur réglementation fondamentale en matière de construction. De telles
-prescriptions ne sont admises que si elles portent sur des périmètres concernés
-par la protection des sites et du paysage ou qu’elles figurent dans les plans de
-quartier. *
-
-42
-
-721.0
-
+1b dans leur réglementation fondamentale en matière de construction. De
+telles prescriptions ne sont admises que si elles portent sur des périmètres
+concernés par la protection des sites et du paysage ou qu’elles figurent dans
+les plans de quartier. *
 4
 
 Elles peuvent prévoir dans le règlement de construction ou dans des
@@ -2395,11 +2409,11 @@ dispositions prises en matière de police des constructions;
 émoluments pour la participation des organes communaux à la répartition
 ou à la perception des sommes destinées à couvrir les frais de
 l'équipement mis en place dans l'intérêt des propriétaires fonciers;
-contributions dues par les propriétaires pour les installations d'équipement,
-au sens de l'article 111, et pour les ouvrages et mesures d'intérêt public au
-sens de l'article 141;
-taxes de remplacement au sens de l'article 18, lettre c, en cas de libération
-de l'obligation d'aménager des places de stationnement;
+contributions dues par les propriétaires pour les installations
+d'équipement, au sens de l'article 111, et pour les ouvrages et mesures
+d'intérêt public au sens de l'article 141;
+taxes de remplacement au sens de l'article 18, lettre c, en cas de
+libération de l'obligation d'aménager des places de stationnement;
 taxes de raccordement et d'utilisation des installations d'antennes
 collectives.
 
@@ -2407,10 +2421,18 @@ Art. 70
 Règlement-norme sur les constructions
 1
 Dans les communes n'ayant pas de règlement de construction, le décret
-concernant le règlement-norme sur les constructions 1) régit les objets énumérés
-à l'article 69 selon les besoins des communes où la situation ne présente pas
-de problèmes particuliers.
+concernant le règlement-norme sur les constructions 1) régit les objets
+énumérés à l'article 69 selon les besoins des communes où la situation ne
+présente pas de problèmes particuliers.
+
+1)
+
+RSB 723.13
+
+43
 2
+
+721.0
 
 Le règlement-norme contient notamment
 
@@ -2430,22 +2452,14 @@ construction en tant que droit public.
 3
 Lorsque les prescriptions communales ne traitent pas d'un fait important en
 droit des constructions ou ne le traitent que de façon lacunaire, le règlementnorme sur les constructions s'applique en tant que droit complémentaire s'il
-contient des dispositions appropriées à la situation de la commune en question.
-
-1)
-
-RSB 723.13
-
-43
-
-721.0
-
+contient des dispositions appropriées à la situation de la commune en
+question.
 Art. 71
 Plan de zones
 1
 Le plan de zones délimite la zone à bâtir et ses subdivisions, la zone agricole,
-la zone de fermes, la zone de hameaux ou la zone de maintien de l'habitat rural
-ainsi que les autres zones d'affectation. Il désigne en outre les zones à
+la zone de fermes, la zone de hameaux ou la zone de maintien de l'habitat
+rural ainsi que les autres zones d'affectation. Il désigne en outre les zones à
 protéger, les zones de danger et les zones de nuisances. *
 2
 
@@ -2470,15 +2484,19 @@ et équipés.
 Les zones à bâtir ne doivent pas être définies au détriment des surfaces
 nécessaires au titre des plans d'alimentation.
 3
+4
 
 …*
-
-4
 
 Les communes peuvent subdiviser la zone à bâtir en zones dont l'affectation
 est équivalente, notamment en zones d'habitation, zones commerciales, zones
 centrales ou zones de vieux quartiers, zones industrielles et artisanales, zones
 hôtelières et zones mixtes.
+
+721.0
+
+44
+
 5
 
 D'autres zones d'affectation, telles que les zones de maisons de vacances,
@@ -2493,11 +2511,6 @@ communes peuvent désigner des zones d'habitation dans lesquelles il sera
 prescrit qu'une partie au moins des appartements seront des appartements
 destinés à servir d'habitation durable et non de logement de vacances, ou dans
 lesquelles une réglementation analogue sera prescrite.
-
-44
-
-721.0
-
 2
 
 Les parties de la zone à bâtir dans lesquelles les constructions doivent être
@@ -2511,8 +2524,8 @@ Art. 74
 3 Transports publics
 1
 Les zones destinées à un nombre important d'habitants ou de places de
-travail ne peuvent être affectées à la construction que si leur raccordement à un
-moyen de transports publics est assuré.
+travail ne peuvent être affectées à la construction que si leur raccordement à
+un moyen de transports publics est assuré.
 2
 
 Les zones industrielles doivent si possible être pourvues d'embranchements
@@ -2527,17 +2540,22 @@ l'intérieur de ce terrain peuvent être conçues librement aux conditions posé
 ci-après.
 2
 
-La liberté de conception présuppose que
-
 a
 b
+c
 
+La liberté de conception présuppose que
 la nature et le degré d'affectation de la zone soient respectés;
 l'aménagement en commun de terrains de jeu ainsi que de places de
 stationnement pour véhicules soit en principe prévu;
-c
 il ne soit pas porté atteinte à des intérêts prépondérants;
+
+45
+
+721.0
+
 d
+
 l'exécution des constructions soit au besoin garantie par des conventions
 de droit privé.
 3
@@ -2549,13 +2567,9 @@ a
 b
 
 La liberté de conception est exclue
-pour des bâtiments et installations de nature particulière (art. 19 s.) et pour
-les zones à planification obligatoire (art. 92 ss);
+pour des bâtiments et installations de nature particulière (art. 19 s.) et
+pour les zones à planification obligatoire (art. 92 ss);
 pour les autres zones désignées dans la réglementation fondamentale.
-
-45
-
-721.0
 
 Art. 76
 Zones de maisons de vacances
@@ -2574,8 +2588,8 @@ vacances. L'article 93 est applicable par analogie. *
 3
 
 Le règlement de quartier peut exclure ou lier à des prestations spéciales des
-propriétaires fonciers la desserte de la zone par les services publics tels que les
-services de voirie, de déneigement et de déglacement. Les propriétaires
+propriétaires fonciers la desserte de la zone par les services publics tels que
+les services de voirie, de déneigement et de déglacement. Les propriétaires
 doivent si nécessaire organiser eux-mêmes leurs propres services en
 garantissant notamment l'évacuation irréprochable des déchets.
 4
@@ -2589,6 +2603,15 @@ La construction de la zone doit se faire par étapes.
 La construction, l'exploitation et l'entretien des installations d'équipement ne
 doivent pas constituer une charge pour la commune, le canton, l'agriculture et
 la sylviculture. *
+
+1)
+
+RS 700
+
+721.0
+
+46
+
 Art. 77
 Zones affectées à des besoins publics (espaces d'utilité publique)
 1
@@ -2597,27 +2620,18 @@ terrains ou parties de terrains utilisés ou nécessaires pour les bâtiments et
 installations d'intérêt public (espaces d'utilité publique). De telles zones doivent
 être réservées notamment pour les objets suivants:
 a
-b
-c
-d
-
-1)
 
 bâtiments administratifs, écoles, hôpitaux, foyers, églises, cimetières,
 installations des services publics;
+b
 installations collectives de la protection civile;
+c
 bâtiments et installations des institutions culturelles et d'utilité publique, de
 même que l'aménagement de centres de localités ou de quartiers;
+d
 parcs, jardins, terrains de jeux et de sport, installations de stations
 touristiques;
-RS 700
-
-46
-
-721.0
-
 e
-
 pistes de ski, terrains pour la mise en place de remonte-pentes et de
 téléphériques ainsi que pour l'aménagement des voies d'accès et des
 places de stationnement destinées aux usagers de ces moyens de
@@ -2648,6 +2662,11 @@ Les communes peuvent prévoir dans leur réglementation fondamentale la
 construction de bâtiments tels que foyers pour les organisations de jeunesse,
 halles de sport, etc. Pour ces bâtiments, elles doivent élaborer des
 prescriptions de police des constructions plus détaillées.
+
+47
+
+721.0
+
 Art. 79
 Zones de verdure
 1
@@ -2669,11 +2688,6 @@ La zone agricole comprend les terrains qui se prêtent à l'exploitation agricol
 ou à l'horticulture productrice et sont nécessaires à l'accomplissement des
 différentes tâches dévolues à l'agriculture ou les terrains qui, dans l'intérêt
 général, doivent être exploités par l'agriculture.
-
-47
-
-721.0
-
 2
 
 Des constructions, des installations et des objets sont autorisés dans la zone
@@ -2699,13 +2713,18 @@ de ce qui peut être admis au titre du développement interne.
 Un plan d'affectation communal (plan des zones à protéger, plan de zones ou
 plan de quartier) est requis de la commune pour l'appréciation des demandes
 de permis de construire. Si les plans d'aménagement communaux répondent
-aux critères énoncés à l'article 80b, l'obligation de présenter un plan régional au
-sens de l'alinéa 1 disparaît.
+aux critères énoncés à l'article 80b, l'obligation de présenter un plan régional
+au sens de l'alinéa 1 disparaît.
+
+721.0
+
+48
+
 Art. 80b * 3 Critères applicables à la délimitation des périmètres
 1
 Il convient de prêter attention à la limitation des immissions ainsi qu'à la
-protection des sites et du paysage lors de la délimitation de périmètres destinés
-aux constructions et aux installations au sens de l'article 80a.
+protection des sites et du paysage lors de la délimitation de périmètres
+destinés aux constructions et aux installations au sens de l'article 80a.
 2
 
 Les constructions et installations doivent autant que possible jouxter des sites
@@ -2728,13 +2747,8 @@ Art. 80c * 4 Coûts de l'infrastructure
 1
 La commune n'est pas tenue d'assumer les coûts engendrés par la
 construction, l'exploitation et l'entretien d'installations d'équipement
-supplémentaires destinées à des constructions et à des installations au sens de
-l'article 80a.
-
-48
-
-721.0
-
+supplémentaires destinées à des constructions et à des installations au sens
+de l'article 80a.
 Art. 81
 Exceptions en vertu de l'article 24 LAT *
 1
@@ -2742,9 +2756,10 @@ Des dérogations aux prescriptions régissant l'affectation peuvent être
 accordées hors de la zone à bâtir pour la construction de bâtiments et
 installations ou pour le changement de leur affectation lorsque
 a
-b
 
-leur implantation hors de la zone à bâtir est imposée par leur destination et
+leur implantation hors de la zone à bâtir est imposée par leur destination
+et
+b
 qu'aucun intérêt prépondérant ne s'y oppose.
 2
 …*
@@ -2761,6 +2776,11 @@ se trouve en contradiction avec des intérêts liés à l'agriculture;
 entraîne pour les pouvoirs publics des travaux d'équipement coûteux.
 4
 L'article 29 régit les dispositions annexes à la dérogation.
+
+49
+
+721.0
+
 Art. 82 *
 
 Constructions et installations qui ne sont plus conformes à
@@ -2768,14 +2788,14 @@ l'affectation de la zone
 1
 Hors de la zone à bâtir, la rénovation, la transformation partielle,
 l'agrandissement mesuré et la reconstruction de constructions et d'installations
-qui peuvent être utilisées conformément à leur destination mais qui ne sont plus
-conformes à l'affectation de la zone sont régis par l'article 24c LAT.
+qui peuvent être utilisées conformément à leur destination mais qui ne sont
+plus conformes à l'affectation de la zone sont régis par l'article 24c LAT.
 Art. 83 *
 Utilisation sans rapport avec l'agriculture *
 1
-L'utilisation de bâtiments d'habitation agricoles conservés dans leur substance
-à des fins d'habitation sans rapport avec l'agriculture est autorisée aux
-conditions énoncées à l'article 24d, alinéa 1 LAT. *
+L'utilisation de bâtiments d'habitation agricoles conservés dans leur
+substance à des fins d'habitation sans rapport avec l'agriculture est autorisée
+aux conditions énoncées à l'article 24d, alinéa 1 LAT. *
 2
 
 Le changement complet d'affectation de constructions et d'installations est
@@ -2794,10 +2814,7 @@ l'administration cantonale. *
 
 …*
 
-49
 3
-
-721.0
 
 …*
 
@@ -2815,6 +2832,11 @@ bâtiments ou des logements liés à une entreprise agricole, ainsi que l'espace
 environnant nécessaire à l'exploitation, peuvent être déclarés zone de fermes
 pour autant que l'existence durable de l'entreprise ne soit pas contraire à
 l'aménagement local.
+
+721.0
+
+50
+
 2
 
 En principe, les prescriptions régissant l'affectation de la zone agricole sont
@@ -2825,8 +2847,8 @@ conventionnelle et s'ils ne nuisent pas notablement à l'habitation.
 
 Il est autorisé de supprimer une zone de fermes avant l'échéance d'un délai
 de 15 ans uniquement si les moyens d'existence de l'entreprise agricole ne
-suffisent plus ou si la modification des besoins en matière d'aménagement local
-l'exige d'urgence.
+suffisent plus ou si la modification des besoins en matière d'aménagement
+local l'exige d'urgence.
 4
 
 En cas de suppression anticipée, des redevances restent dues pour
@@ -2849,11 +2871,6 @@ de protection et l'espace qui les entoure.
 Les communes définissent les restrictions en matière de construction et
 d'affectation qui sont nécessaires pour atteindre le but visé par les mesures de
 protection.
-
-50
-
-721.0
-
 3
 
 Dans les zones à protéger, seuls sont admis les projets qui sont compatibles
@@ -2866,6 +2883,11 @@ Zones de nuisances; espaces de transition
 Les zones de nuisances sont des parties du territoire qui sont exposées à un
 degré élevé aux effets de la pollution atmosphérique, du bruit, des vibrations,
 etc. Dans ces zones, l'article 24, 3e alinéa, est applicable.
+
+51
+
+721.0
+
 2
 
 Les communes peuvent édicter des prescriptions restrictives portant sur un
@@ -2887,35 +2909,28 @@ quartier la construction, l'organisation, la préservation et la protection de
 certaines parties du territoire communal. Le plan de quartier peut porter
 notamment sur les aspects suivants:
 a
-b
-c
-d
-e
-
-f
-g
 
 l'équipement technique du quartier et les prestations que doivent fournir à
 cet effet la commune et les propriétaires fonciers;
+b
 les installations publiques, les embranchements de voies ferrées
 industrielles, les systèmes de communication, etc.;
+c
 le centre des agglomérations et des quartiers;
+d
 la nature, le nombre, l'emplacement et la forme architecturale des
 bâtiments et groupes de bâtiments;
+e
 les espaces extérieurs (y compris les rues, les ruelles, les places, les
 passages) et les abords des bâtiments et installations (pour ce qui est
 notamment des plantations, des jardins, des terrains de jeux, des cours
 intérieures et des places de stationnement pour véhicules);
+f
 les bâtiments et installations devant être conservés ou reconstruits pour
 des raisons liées à l'aspect du site ou du paysage;
+g
 la rénovation de la vieille ville ou du quartier;
-
-51
-
-721.0
-
 h
-
 la préservation de certaines parties du territoire telles que les rives des
 lacs et des rivières, les lisières des forêts, les points de vue, les terrains
 réservés au ski (pistes pour l'entraînement, la descente, le ski de fond et
@@ -2927,6 +2942,11 @@ Le plan de quartier peut comporter, avec l'accord du service compétent de la
 Direction des travaux publics, des transports et de l’énergie, des indications
 concernant la circulation et la signalisation routière. Le caractère impératif de
 ces dispositions est régi par la législation sur la circulation routière. *
+
+721.0
+
+52
+
 3
 
 Si les dépenses destinées à l'acquisition de terrain et à l'équipement
@@ -2964,28 +2984,28 @@ Lorsqu'un plan de quartier diverge de la réglementation fondamentale en ce
 qui concerne la nature et le degré de l'affectation, il doit en être fait mention
 dans le projet. Ces modifications doivent être insérées par le conseil communal
 dans la réglementation fondamentale après leur entrée en force.
-
-52
-
-721.0
-
 4
 
-Pour ce qui est notamment des bâtiments et installations de nature particulière
-(art. 19 s.), des zones à planification obligatoire (art. 92 ss) et des cas où les
-propriétaires fonciers sont tenus d'assurer eux-mêmes l'équipement technique
-(art. 109 ss) le plan de quartier peut réserver des conventions particulières
-entre la commune et les propriétaires fonciers ou les déclarer partie intégrante
-du plan de quartier.
+Pour ce qui est notamment des bâtiments et installations de nature
+particulière (art. 19 s.), des zones à planification obligatoire (art. 92 ss) et des
+cas où les propriétaires fonciers sont tenus d'assurer eux-mêmes l'équipement
+technique (art. 109 ss) le plan de quartier peut réserver des conventions
+particulières entre la commune et les propriétaires fonciers ou les déclarer
+partie intégrante du plan de quartier.
 Art. 90
 
 Alignements
 1 Généralités
 1
-Dans les plans de quartier, l'alignement peut déterminer la distance obligatoire
-des constructions par rapport aux rues, voies ferrées, canalisations, lacs et
-rivières, etc. Il prévaut sur les prescriptions générales en matière de distances à
-la limite.
+Dans les plans de quartier, l'alignement peut déterminer la distance
+obligatoire des constructions par rapport aux rues, voies ferrées, canalisations,
+lacs et rivières, etc. Il prévaut sur les prescriptions générales en matière de
+distances à la limite.
+
+53
+
+721.0
+
 2
 
 Les communes déterminent si et dans quelle mesure certains éléments de
@@ -3015,18 +3035,6 @@ Art. 91
 Un alignement architectural peut prescrire la construction à la limite,
 déterminer l'emplacement et la forme des bâtiments ou régler l'alignement
 d'une rangée de façades.
-1)
-2)
-3)
-
-RSB 732.11
-RSB 211.1
-RS 210
-
-53
-
-721.0
-
 2
 
 L'alignement arrière et intérieur détermine la profondeur horizontale autorisée
@@ -3041,6 +3049,18 @@ Art. 91a * Remaniement parcellaire de terrains à bâtir
 Si le nouveau régime du plan d'affectation nécessite une modification des
 conditions de propriété, le remaniement parcellaire du terrain à bâtir a lieu en
 même temps que l'édiction du plan de quartier.
+
+1)
+2)
+3)
+
+RSB 732.11
+RSB 211.1
+RS 210
+
+721.0
+
+54
 
 2.2.5 Plan de quartier pour les zones à planification obligatoire
 Art. 92 *
@@ -3064,22 +3084,15 @@ préalable un plan de quartier entré en force (art. 88). Cependant, lorsque les
 sont respectés, l'autorité communale peut
 a
 b*
-c*
 
 autoriser un projet individuel avant d'édicter le plan de quartier;
 renoncer à édicter le plan de quartier lorsqu'un projet est issu d'un
 concours organisé conformément à des règles de procédure reconnues;
-renoncer, avec l'accord du service compétent de la Direction de la justice,
+c * renoncer, avec l'accord du service compétent de la Direction de la justice,
 des affaires communales et des affaires ecclésiastiques, à édicter le plan
 de quartier, si un projet global est conforme à l'objectif d'aménagement
 dans l'ensemble de la zone à planification obligatoire.
-
-54
-
-721.0
-
 2
-
 Si une zone a été bâtie sans que soit édicté un plan de quartier, de nouveaux
 projets ne sont autorisés que s'ils sont conformes aux éléments de la
 réglementation fondamentale et aux éventuelles directives et qu'ils s'intègrent
@@ -3098,6 +3111,11 @@ quartier.
 Si le plan de quartier ne touche qu'une partie de la zone, il convient de
 démontrer que la construction projetée s'intègre judicieusement dans
 l'aménagement général de cette même zone.
+
+55
+
+721.0
+
 Art. 94 *
 Procédure *
 1
@@ -3117,13 +3135,13 @@ l'expiration du délai d'opposition. L'approbation est régie par l'article 61.
 4
 
 Si un des délais fixés aux 2 e et 3e alinéas n'est pas respecté, les propriétaires
-fonciers peuvent présenter le projet de plan de quartier qu'ils ont élaboré à leurs
-frais et ont le droit d'exiger qu'il fasse immédiatement l'objet d'une procédure
-d'examen préalable, de mise à l'enquête publique et d'approbation.
+fonciers peuvent présenter le projet de plan de quartier qu'ils ont élaboré à
+leurs frais et ont le droit d'exiger qu'il fasse immédiatement l'objet d'une
+procédure d'examen préalable, de mise à l'enquête publique et d'approbation.
 5
 
-A la demande des propriétaires fonciers, le conseil communal peut leur confier
-d'emblée l'élaboration du plan de quartier.
+A la demande des propriétaires fonciers, le conseil communal peut leur
+confier d'emblée l'élaboration du plan de quartier.
 Art. 95 *
 Voies de droit *
 1
@@ -3131,21 +3149,16 @@ Les propriétaires fonciers peuvent recourir dans les 30 jours auprès de la
 Direction de la justice, des affaires communales et des affaires ecclésiastiques
 pour refus injustifié du plan de quartier ou, en tout temps, pour retard dans la
 procédure ou déni de justice.
-
-55
-
-721.0
-
 2
 
 Si la commune est restée inactive, la Direction peut ordonner au service
 compétent de la Direction de la justice, des affaires communales et des affaires
-ecclésiastiques d'édicter le plan de quartier par substitution. Il tient alors compte
-des prescriptions communales (art. 92, 1 er al.). Les propriétaires fonciers
-peuvent présenter un projet de construction en guise de base. *
+ecclésiastiques d'édicter le plan de quartier par substitution. Il tient alors
+compte des prescriptions communales (art. 92, 1 er al.). Les propriétaires
+fonciers peuvent présenter un projet de construction en guise de base. *
 3
 
-Dans les cas prévus par l'article 94, 4 e et 5e alinéas, l'Office des affaires
+Dans les cas prévus par l'article 94, 4e et 5e alinéas, l'Office des affaires
 communales et de l'organisation de territoire peut approuver le plan de quartier
 ébauché par les propriétaires fonciers.
 4
@@ -3158,6 +3171,11 @@ Pour autant que la limite fixée selon l'article 60a, 2 e alinéa aux frais de l
 procédure d'édiction des plans ne soit pas dépassée, le conseil communal
 approuve le crédit nécessaire pour les frais de la procédure d'édiction du plan
 de quartier.
+
+721.0
+
+56
+
 2
 
 Si le plan de quartier a valeur de permis de construire, la commune prélève
@@ -3174,9 +3192,9 @@ prêter leur concours en temps utile.
 Art. 97
 Région d'aménagement *
 1
-Les communes se regroupent en associations de droit public ou de droit privé,
-appelées régions d'aménagement, pour accomplir conjointement des tâches
-relatives à l'aménagement du territoire. *
+Les communes se regroupent en associations de droit public ou de droit
+privé, appelées régions d'aménagement, pour accomplir conjointement des
+tâches relatives à l'aménagement du territoire. *
 2
 
 La constitution d'un syndicat de communes de droit public est régie par les
@@ -3185,22 +3203,14 @@ régions d'aménagement organisées en application du droit privé, les organes
 compétents des communes affiliées sont habilités à donner à leurs
 représentants et représentantes des instructions qui peuvent être
 contraignantes. *
-1)
-
-RSB 170.11
-
-56
-
-721.0
-
 3
 
 Chaque commune fait partie d'une région d'aménagement au moins. Sur
-proposition de la Direction de la justice, des affaires communales et des affaires
-ecclésiastiques, le Conseil-exécutif peut rattacher le territoire d'une commune à
-une région d'aménagement existante en vue de la planification directrice
-régionale. La commune concernée et les régions d'aménagement entrant en
-ligne de compte sont entendues au préalable. *
+proposition de la Direction de la justice, des affaires communales et des
+affaires ecclésiastiques, le Conseil-exécutif peut rattacher le territoire d'une
+commune à une région d'aménagement existante en vue de la planification
+directrice régionale. La commune concernée et les régions d'aménagement
+entrant en ligne de compte sont entendues au préalable. *
 4
 
 La commune dont le territoire a été rattaché à une région d'aménagement est
@@ -3212,6 +3222,15 @@ Le cas échéant, la conférence régionale instituée en application des
 dispositions de la loi sur les communes se substitue aux régions
 d'aménagement existantes au sens de l'article 97, alinéa 1 pour harmoniser
 l'urbanisation et les transports.
+
+1)
+
+RSB 170.11
+
+57
+
+721.0
+
 2
 
 La conférence régionale est en outre compétente pour élaborer le plan
@@ -3235,22 +3254,14 @@ communes affiliées au processus de décision. *
 Elles élaborent:
 
 a
-b*
-c*
 
 les études de base nécessaires à l'accomplissement des tâches liées à
 l'aménagement;
-les plans qui leur sont délégués par les lois et ordonnances tels que
+b * les plans qui leur sont délégués par les lois et ordonnances tels que
 programmes de développement régional, plans directeurs de l’énergie,
 etc.;
-…
-
-57
-
-721.0
-
+c* …
 3
-
 Elles adoptent les plans importants pour le développement territorial régional
 (plans directeurs complets ou partiels, conceptions régionales, plans sectoriels,
 etc.) dans les domaines du développement régional, de l'environnement, du
@@ -3259,8 +3270,8 @@ l'élimination. Les plans directeurs régionaux ont force obligatoire (art. 57, 
 pour les communes affiliées et pour celles dont le territoire a été rattaché à une
 région d'aménagement (art. 97, al. 3). Sur demande de la région
 d'aménagement ou de la conférence régionale, l'autorité chargée de
-l'approbation peut rendre les plans obligatoires pour les autorités cantonales qui
-ont donné leur accord. *
+l'approbation peut rendre les plans obligatoires pour les autorités cantonales
+qui ont donné leur accord. *
 4
 
 Les communes membres peuvent, conformément aux statuts ou à un
@@ -3271,6 +3282,11 @@ d’aménagement ou aux conférences régionales. *
 Lorsque l'économie d'une commune se trouve particulièrement grevée par
 une mesure adoptée dans l'intérêt régional, une répartition des charges au
 niveau régional peut avoir lieu.
+
+721.0
+
+58
+
 Art. 98a * Conception régionale des transports et de l'urbanisation
 1
 La conception régionale des transports et de l'urbanisation (CRTU) porte sur
@@ -3285,9 +3301,9 @@ La CRTU contient le projet d'agglomération au sens du droit fédéral.
 Après avoir entendu les conférences régionales, le Conseil-exécutif fixe le
 calendrier de l'élaboration des CRTU et édicte des consignes relatives à leur
 contenu. Il se fonde en particulier sur le plan directeur cantonal. Les consignes
-portent notamment sur les principes et les grandes lignes du développement de
-la démographie, du milieu bâti et des transports, les projets générant un trafic
-important et la qualité de la desserte par les transports publics.
+portent notamment sur les principes et les grandes lignes du développement
+de la démographie, du milieu bâti et des transports, les projets générant un
+trafic important et la qualité de la desserte par les transports publics.
 4
 
 Le Conseil-exécutif harmonise les CRTU entre elles et avec les plans
@@ -3295,11 +3311,6 @@ cantonaux. Chaque conférence régionale arrête ensuite les mesures de sa
 CRTU, le cas échéant après les avoir remaniées, sous forme de plan directeur
 régional partiel qu'elle soumet pour approbation au service cantonal compétent
 en application de l'article 61.
-
-58
-
-721.0
-
 5
 
 Dans les régions non dotées d’une conférence régionale, le Conseil-exécutif
@@ -3312,8 +3323,8 @@ sous forme de plan directeur régional partiel qu’elles soumettent pour
 approbation au service cantonal compétent en application de l’article 61. *
 6
 
-Le Conseil-exécutif édicte la CRTU si elle n'a pas été élaborée dans les délais
-ou qu'elle ne respecte pas les consignes au sens de l'alinéa 3.
+Le Conseil-exécutif édicte la CRTU si elle n'a pas été élaborée dans les
+délais ou qu'elle ne respecte pas les consignes au sens de l'alinéa 3.
 Art. 98b * Plan de quartier régional
 1
 Afin de sauvegarder des intérêts régionaux, la conférence régionale peut
@@ -3327,20 +3338,6 @@ de quartier communaux.
 Les articles 58 ss s'appliquent par analogie à la procédure. La votation
 populaire facultative est réservée (art. 150 et 152 LCo 1)).
 
-2.4. Aménagement cantonal
-Art. 99
-Organisation et tâches
-1
-Le Conseil-exécutif désigne les études de base, conceptions et plans
-sectoriels destinés à définir le développement du territoire cantonal, et il charge
-les directions de leur élaboration. Il surveille la coordination des activités qui ont
-une incidence sur l'organisation du territoire cantonal et tranche en cas de litige.
-2
-
-Les directions et services spécialisés du canton élaborent les études de base
-et adoptent les plans nécessaires à l'accomplissement des tâches ayant une
-incidence sur l'organisation du territoire.
-
 1)
 
 RSB 170.11
@@ -3349,6 +3346,20 @@ RSB 170.11
 
 721.0
 
+2.4. Aménagement cantonal
+Art. 99
+Organisation et tâches
+1
+Le Conseil-exécutif désigne les études de base, conceptions et plans
+sectoriels destinés à définir le développement du territoire cantonal, et il charge
+les directions de leur élaboration. Il surveille la coordination des activités qui
+ont une incidence sur l'organisation du territoire cantonal et tranche en cas de
+litige.
+2
+
+Les directions et services spécialisés du canton élaborent les études de base
+et adoptent les plans nécessaires à l'accomplissement des tâches ayant une
+incidence sur l'organisation du territoire.
 3
 
 La Direction de la justice, des affaires communales et des affaires
@@ -3359,15 +3370,16 @@ cantonales liées à l'aménagement du territoire *
 a*
 
 en élaborant le plan directeur conformément à la loi fédérale sur
-l'aménagement du territoire et en représentant les intérêts des communes,
-des régions d'aménagement ou des conférences régionales et du canton
-lors de la procédure de conciliation menée avec la Confédération;
+l'aménagement du territoire et en représentant les intérêts des
+communes, des régions d'aménagement ou des conférences régionales
+et du canton lors de la procédure de conciliation menée avec la
+Confédération;
 b
 en préparant les rapports sur l'aménagement du territoire à l'intention du
 Grand Conseil et
 c
-en ordonnant des mesures provisionnelles lorsque des intérêts majeurs de
-l'aménagement du territoire paraissent menacés; l'article 65, 2 e alinéa,
+en ordonnant des mesures provisionnelles lorsque des intérêts majeurs
+de l'aménagement du territoire paraissent menacés; l'article 65, 2e alinéa,
 lettre c, est réservé.
 4
 L'introduction des procédures de recours au Tribunal fédéral dans les cas
@@ -3387,27 +3399,27 @@ législature le rapport sur l'aménagement du territoire.
 
 Le rapport décrit l'état de l'aménagement du territoire dans le canton et
 expose l'essentiel des travaux et des mesures envisagés.
+
+721.0
+
+60
+
 3
 
 Le Conseil-exécutif peut, en présentant le rapport, soumettre à l'examen du
-Grand Conseil des questions de principe touchant à l'aménagement du territoire
-cantonal.
+Grand Conseil des questions de principe touchant à l'aménagement du
+territoire cantonal.
 4
 
 Le rapport sur l'aménagement du territoire doit être publié dans la forme
 appropriée.
-
-60
-
-721.0
-
 Art. 101 *
 
 Cofinancement d’infrastructures de transport par la Confédération;
 organisme responsable
 1
-Le canton est l’organisme responsable ayant droit à des contributions pour les
-infrastructures de transport des agglomérations cofinancées par la
+Le canton est l’organisme responsable ayant droit à des contributions pour
+les infrastructures de transport des agglomérations cofinancées par la
 Confédération en application des articles 17a à 17d de la loi fédérale du 22
 mars 1985 concernant l’utilisation de l’impôt sur les huiles minérales à
 affectation obligatoire (LUMin)1).
@@ -3441,22 +3453,13 @@ plan de quartier cantonal: *
 a*
 b
 c
-d
-e
-f*
+
 1)
 
 les ouvrages publics, installations de communication et places de tir;
 les zones industrielles, lieux de décharge et d'extraction de matériaux;
 les mesures destinées à l'agencement des sites, du paysage et des rives
 (art. 9 à 11);
-les mesures destinées à l'équipement et à la mise en valeur des zones
-réservées à la détente (art. 116 ss);
-les zones affectées à des besoins publics, les zones destinées aux
-installations de sport et de loisirs, les zones de verdure et zones à
-protéger;
-les mesures destinées à la réalisation de pôles de développement (PDE)
-qui sont désignés dans le plan directeur cantonal.
 
 RS 725.116.2
 
@@ -3464,10 +3467,19 @@ RS 725.116.2
 
 721.0
 
-2
+d
 
-Un plan de quartier cantonal déploie les mêmes effets juridiques que les plans
-de quartier communaux. *
+les mesures destinées à l'équipement et à la mise en valeur des zones
+réservées à la détente (art. 116 ss);
+e
+les zones affectées à des besoins publics, les zones destinées aux
+installations de sport et de loisirs, les zones de verdure et zones à
+protéger;
+f * les mesures destinées à la réalisation de pôles de développement (PDE)
+qui sont désignés dans le plan directeur cantonal.
+2
+Un plan de quartier cantonal déploie les mêmes effets juridiques que les
+plans de quartier communaux. *
 3
 
 La décision de la Direction de la justice, des affaires communales et des
@@ -3505,22 +3517,22 @@ sectoriels cantonaux soient pris en considération. *
 Elle organise en collaboration avec les régions d'aménagement ou les
 conférences régionales la procédure de participation (art. 58) relative au plan
 directeur. *
+
+721.0
+
+62
+
 3
 
 Le Conseil-exécutif adopte le plan directeur et ses modifications sur
-proposition de la Direction de la justice, des affaires communales et des affaires
-ecclésiastiques. *
+proposition de la Direction de la justice, des affaires communales et des
+affaires ecclésiastiques. *
 4
 
 La décision du Conseil-exécutif entraîne l'entrée en force du plan directeur
 pour le canton alors que seule l'approbation du Conseil fédéral lui confère force
-obligatoire pour les autorités de la Confédération et des cantons voisins (art. 11,
-2e al., LAT).
-
-62
-
-721.0
-
+obligatoire pour les autorités de la Confédération et des cantons voisins (art.
+11, 2e al., LAT).
 5
 
 Le plan directeur est porté à la connaissance du Grand Conseil lorsqu'il a subi
@@ -3552,42 +3564,40 @@ b
 l'équipement de détail, qui relie plusieurs biens-fonds aux installations de
 l'équipement général.
 3
-Les voies d'accès et les raccordements des maisons relient un bâtiment ou un
-groupe homogène de bâtiments au réseau d'équipement.
+Les voies d'accès et les raccordements des maisons relient un bâtiment ou
+un groupe homogène de bâtiments au réseau d'équipement.
 Art. 107
 Délimitation
 1
-Les installations d'équipement général sont les installations ainsi définies dans
-les plans directeurs ou dans les plans de quartier de la commune ou qui, à
-défaut, font de par leur nature partie des réseaux principaux.
+Les installations d'équipement général sont les installations ainsi définies
+dans les plans directeurs ou dans les plans de quartier de la commune ou qui,
+à défaut, font de par leur nature partie des réseaux principaux.
+
+63
 2
+
+721.0
 
 L'équipement général comprend notamment les éléments suivants:
 
 a*
-b
-c
-d
-e
 
 les routes cantonales et les routes de jonction entre les localités ou entre
 les parties d'une localité;
-les artères principales, les rues commerçantes et les places dans le centre
-des localités;
+b
+les artères principales, les rues commerçantes et les places dans le
+centre des localités;
+c
 les rues collectrices destinées à alléger la circulation dans les quartiers;
+d
 les rues utilisées par les transports publics;
+e
 les rues destinées avant tout à permettre l'accès aux bâtiments et
 installations publics.
-
-63
-
-721.0
-
 3
-
 Les prescriptions régissant l'équipement de détail ne s'appliquent pas aux
-voies d'accès ou aux raccordements des maisons, ni aux installations de jeux et
-de loisirs qui sont reliées à l'équipement de détail.
+voies d'accès ou aux raccordements des maisons, ni aux installations de jeux
+et de loisirs qui sont reliées à l'équipement de détail.
 Art. 108 * Compétence; programme d'équipement
 1
 La commune élabore les projets et assure la construction des installations
@@ -3617,41 +3627,39 @@ après une sommation infructueuse. Les décisions rendues en matière
 d'exécution par substitution sont susceptibles de recours à la Direction
 spécialisée compétente. Les décisions sur recours de cette dernière peuvent
 être attaquées devant le Tribunal administratif. *
+
+721.0
+
+64
+
 Art. 108a * Droit à l'équipement technique
 1
 S'il existe un plan de quartier ou qu'il n'est pas nécessaire, les dispositions
 suivantes sont applicables:
 a
 
-b
-
 Les propriétaires dont les immeubles couvrent au total au moins 50 pour
 cent de la superficie du périmètre, jouxtent un terrain viabilisé ou font
 l'objet d'un équipement technique anticipé prévu dans le cadre d'un plan
 de quartier ont droit à l'équipement.
+b
 Le droit à l'équipement n'est effectif qu'une fois expiré le délai fixé dans le
 programme d'équipement, mais au plus tard 15 ans après la mise en zone
 entrée en force.
-
-64
-
-721.0
-
 c
-
 Les propriétaires fonciers font valoir, auprès du préfet, ledit droit en même
 temps qu'ils demandent qu'un délai soit imparti à la commune et qu'ils
-sollicitent une autorisation de réaliser eux-mêmes l'équipement une fois ce
-délai expiré.
+sollicitent une autorisation de réaliser eux-mêmes l'équipement une fois
+ce délai expiré.
 d
 Les requérants peuvent exiger que la collectivité publique leur cède le
 droit d'expropriation qu'elle détient.
 2
 Une fois que les requérants ont aménagé les installations et dès que celles-ci
 sont devenues de plein droit la propriété de la commune, qui doit en assurer
-l'entretien conformément à l'article 109, 2e alinéa, cette dernière leur rembourse
-les frais, déduction faite de la part incombant aux propriétaires fonciers et des
-taxes de raccordement.
+l'entretien conformément à l'article 109, 2e alinéa, cette dernière leur
+rembourse les frais, déduction faite de la part incombant aux propriétaires
+fonciers et des taxes de raccordement.
 Art. 109
 
 Construction par les propriétaires fonciers
@@ -3661,21 +3669,29 @@ Le conseil communal peut confier par voie contractuelle aux propriétaires
 fonciers intéressés l’élaboration des plans et la construction des installations
 d’équipement. Les règles suivantes s’appliquent dans ce cas:
 a
+b
+
+c
+d*
 
 les installations doivent être construites conformément à un plan de
 quartier déjà adopté ou prévu;
-b
 l'organe communal compétent doit fixer de manière exécutoire le montant
 des prestations fournies par la commune pour la mise en place des
 installations en question, le moment de leur versement ainsi que la part
 des propriétaires fonciers (art. 112, 1er al.);
-c
 l'élaboration des plans et la construction des installations sont placées
 sous la surveillance de la commune;
-d * les installations doivent être achevées sans délai, mais au plus tard dans
+les installations doivent être achevées sans délai, mais au plus tard dans
 les deux ans qui suivent le début des travaux. Le conseil communal peut
 prolonger ce délai en cas de circonstances particulières.
+
+65
+
+721.0
+
 2
+
 Une fois achevées, les installations deviennent de plein droit la propriété de la
 commune, qui doit en assurer l'entretien. Le conseil communal constate le
 transfert de propriété dans une décision qu'il notifie aux anciens propriétaires;
@@ -3686,16 +3702,11 @@ juridique au registre foncier.
 Le règlement communal peut charger les propriétaires des biens-fonds
 riverains du nettoyage, du déneigement, du déglacement des trottoirs, des
 escaliers et des voies de communication interne, etc.
-
-65
-
-721.0
-
 4
 
 Les dispositions du présent article sont applicables par analogie aux
-installations dont la mise en place incomberait à un organe particulier chargé de
-l'équipement technique. Cet organe agit en accord avec la commune.
+installations dont la mise en place incomberait à un organe particulier chargé
+de l'équipement technique. Cet organe agit en accord avec la commune.
 Art. 110
 2 Frais *
 1
@@ -3710,8 +3721,8 @@ installations terminées. *
 3
 
 Les montants dus par les autres propriétaires fonciers sont échus au moment
-où leur bien-fonds est affecté à la construction, mais au plus tard un an après la
-réception officielle des installations terminées. *
+où leur bien-fonds est affecté à la construction, mais au plus tard un an après
+la réception officielle des installations terminées. *
 Art. 111
 Contributions d'équipement des propriétaires fonciers *
 1
@@ -3733,9 +3744,9 @@ dispositions permettant d'assurer que les charges imposées ne seront pas
 disproportionnées et que les intérêts des organes particuliers responsables de
 l'équipement seront sauvegardés.
 
-66
-
 721.0
+
+66
 
 Art. 112
 
@@ -3753,15 +3764,15 @@ l'équipement de détail, pour l'équipement des zones de maisons de
 vacances et des zones destinées aux installations de sport et de loisirs
 situées en dehors du secteur bâti;
 b
-jusqu'à 80 pour cent au plus des frais de construction des rues collectrices
-de quartiers;
+jusqu'à 80 pour cent au plus des frais de construction des rues
+collectrices de quartiers;
 c
 jusqu'à 50 pour cent au plus des frais de construction des autres rues
 remplissant une fonction d'équipement partielle.
 2
 La contribution de chaque propriétaire foncier est déterminée en fonction de
-l'avantage retiré, généralement selon les possibilités d'affectation définies par le
-droit des constructions.
+l'avantage retiré, généralement selon les possibilités d'affectation définies par
+le droit des constructions.
 3
 
 Les propriétaires fonciers qui occasionnent des frais d'équipement
@@ -3782,14 +3793,14 @@ des frais incombant aux propriétaires fonciers (art. 112, 1 er al.). *
 2
 
 La décision concernant la participation financière est rendue publique. Elle est
-susceptible de recours devant le préfet. La qualification de la route (équipement
-général ou équipement de détail) sur laquelle est fondée la décision peut être
-contestée par voie de recours dans la mesure où elle ne fait pas encore l’objet
-d’une décision exécutoire. *
+susceptible de recours devant le préfet. La qualification de la route
+(équipement général ou équipement de détail) sur laquelle est fondée la
+décision peut être contestée par voie de recours dans la mesure où elle ne fait
+pas encore l’objet d’une décision exécutoire. *
 3
 
-La décision sur recours du préfet est susceptible de recours devant le Tribunal
-administratif. *
+La décision sur recours du préfet est susceptible de recours devant le
+Tribunal administratif. *
 
 67
 
@@ -3820,17 +3831,17 @@ recours.
 Les décisions sur les contributions qui n'ont fait l'objet d'aucune opposition
 deviennent aussitôt exécutoires; les autres deviennent exécutoires lorsque les
 oppositions et recours ont été définitivement vidés. Les décisions exécutoires
-sont assimilées à un titre de mainlevée d'opposition au sens de l'article 80 de la
-loi fédérale sur la poursuite pour dettes et la faillite 1).
+sont assimilées à un titre de mainlevée d'opposition au sens de l'article 80 de
+la loi fédérale sur la poursuite pour dettes et la faillite 1).
 Art. 115
 3 Péremption; sûreté *
 1
-La commune perd son droit aux contributions si, dans un délai de deux ans au
-plus après l'achèvement de la construction d'une route, elle n'a pas notifié aux
-propriétaires fonciers intéressés son plan des contributions ou sa décision sur
-la participation financière. Lorsque les frais de construction d'une route ne sont
-pas connus en temps utile, la commune peut se réserver le droit de rectifier les
-montants fixés dans sa décision.
+La commune perd son droit aux contributions si, dans un délai de deux ans
+au plus après l'achèvement de la construction d'une route, elle n'a pas notifié
+aux propriétaires fonciers intéressés son plan des contributions ou sa décision
+sur la participation financière. Lorsque les frais de construction d'une route ne
+sont pas connus en temps utile, la commune peut se réserver le droit de
+rectifier les montants fixés dans sa décision.
 2
 
 Il existe, en faveur de la commune, une hypothèque légale au sens de l’article
@@ -3840,18 +3851,18 @@ Il existe, en faveur de la commune, une hypothèque légale au sens de l’artic
 
 RS 281.1
 
-68
-
 721.0
+
+68
 
 3.2 Equipement et mise en valeur des zones destinées à la détente
 Art. 116
 Principes
 1
-Les zones destinées à la détente, qui sont désignées dans le plan directeur au
-sens de la loi sur l'aménagement du territoire (art. 103 ss), notamment celles
-qui sont situées dans les agglomérations urbaines, doivent être équipées et
-mises en valeur en fonction des besoins de la population.
+Les zones destinées à la détente, qui sont désignées dans le plan directeur
+au sens de la loi sur l'aménagement du territoire (art. 103 ss), notamment
+celles qui sont situées dans les agglomérations urbaines, doivent être équipées
+et mises en valeur en fonction des besoins de la population.
 2
 
 Il faut en particulier prendre les mesures suivantes:
@@ -3916,8 +3927,8 @@ entretien conforme aux règles de l’art est remis en cause et si de ce fait, d
 intérêts publics s’en trouvent considérablement atteints, la Direction de la
 justice, des affaires communales et des affaires ecclésiastiques peut, après
 sommation restée sans effet, ordonner l’exécution par substitution aux frais des
-assujettis. Pour les pistes cyclables, les chemins pour piétons et les chemins de
-randonnée pédestre, la compétence appartient à la Direction des travaux
+assujettis. Pour les pistes cyclables, les chemins pour piétons et les chemins
+de randonnée pédestre, la compétence appartient à la Direction des travaux
 publics, des transports et de l’énergie. *
 
 3.3 Remaniement parcellaire de terrains à bâtir, rectification de limites,
@@ -3947,9 +3958,9 @@ une répartition judicieuse.
 
 RSB 732.11
 
-70
-
 721.0
+
+70
 
 4
 
@@ -3972,8 +3983,8 @@ justice, des affaires communales et des affaires ecclésiastiques ou
 d'entente avec lui.
 2
 La décision portant introduction de la procédure de remaniement est
-mentionnée au registre foncier. Le bureau du registre foncier communique cette
-opération aux propriétaires fonciers intéressés. Durant la procédure de
+mentionnée au registre foncier. Le bureau du registre foncier communique
+cette opération aux propriétaires fonciers intéressés. Durant la procédure de
 remaniement parcellaire, les modifications juridiques et objectives susceptibles
 de compromettre le remaniement sont interdites. *
 3
@@ -3990,10 +4001,11 @@ remaniement.
 Art. 122
 4 Syndicat de remaniement
 1
-Le syndicat de remaniement est constitué lorsque la majorité des propriétaires
-concernés ont donné leur accord. Les propriétaires fonciers qui n'ont pas pris
-part à la décision d'introduction sont considérés comme ayant donné leur
-accord s'ils n'ont pas préalablement refusé par écrit la création du syndicat.
+Le syndicat de remaniement est constitué lorsque la majorité des
+propriétaires concernés ont donné leur accord. Les propriétaires fonciers qui
+n'ont pas pris part à la décision d'introduction sont considérés comme ayant
+donné leur accord s'ils n'ont pas préalablement refusé par écrit la création du
+syndicat.
 2
 
 Les statuts du syndicat et le plan du périmètre du remaniement sont soumis à
@@ -4031,10 +4043,11 @@ Art. 123
 1
 Le conseil communal peut ordonner d'office un remaniement parcellaire si la
 décision d'introduction n'aboutit ni à un remaniement de gré à gré, ni à la
-constitution d'un syndicat de remaniement. Le service compétent de la Direction
-des travaux publics, des transports et de l'énergie peut prononcer la même
-ordonnance sur proposition du service compétent de la Direction de la justice,
-des affaires communales et des affaires ecclésiastiques ou d'entente avec lui. *
+constitution d'un syndicat de remaniement. Le service compétent de la
+Direction des travaux publics, des transports et de l'énergie peut prononcer la
+même ordonnance sur proposition du service compétent de la Direction de la
+justice, des affaires communales et des affaires ecclésiastiques ou d'entente
+avec lui. *
 2
 
 Le conseil communal ou le service compétent de la Direction des travaux
@@ -4055,9 +4068,9 @@ travaux publics, des transports et de l'énergie. Suite à l'approbation, le tra
 des droits de propriété s'opère de plein droit. Il doit être porté au registre
 foncier. *
 
-72
-
 721.0
+
+72
 
 Art. 125
 Rectification des limites
@@ -4094,12 +4107,12 @@ La procédure est introduite par une décision de libération ou de transfert
 rendue par le conseil communal après qu’il a entendu les propriétaires fonciers
 intéressés. La décision est susceptible de recours devant la commission
 d’estimation en matière d’expropriation compétente à raison du lieu. Les
-décisions sur recours rendues par cette dernière peuvent être attaquées devant
-le Tribunal administratif. *
+décisions sur recours rendues par cette dernière peuvent être attaquées
+devant le Tribunal administratif. *
 3
 
-Le propriétaire du fonds dominant doit être indemnisé selon les principes de la
-législation en matière d'expropriation. Le propriétaire du fonds servant doit
+Le propriétaire du fonds dominant doit être indemnisé selon les principes de
+la législation en matière d'expropriation. Le propriétaire du fonds servant doit
 verser une contribution correspondant à l'avantage qu'il retire. En cas de litige,
 le juge compétent en matière d'expropriation statue. *
 4
@@ -4164,17 +4177,19 @@ Art. 130
 Expropriation matérielle
 1 Généralités
 1
-Les restrictions de la propriété telles que l'incorporation permanente d'un bienfonds dans une zone affectée à des besoins publics, dans une zone de verdure
-ou dans une zone à protéger confèrent au propriétaire foncier le droit à une
-indemnité lorsque, par leur effet, ces restrictions équivalent à une expropriation.
+Les restrictions de la propriété telles que l'incorporation permanente d'un
+bien-fonds dans une zone affectée à des besoins publics, dans une zone de
+verdure ou dans une zone à protéger confèrent au propriétaire foncier le droit à
+une indemnité lorsque, par leur effet, ces restrictions équivalent à une
+expropriation.
 2)
 
 RSB 711.0
 
-74
+721.0
 2
 
-721.0
+74
 
 L'indemnité est due
 
@@ -4204,9 +4219,9 @@ n'entraîne en principe aucun droit au titre de l'expropriation matérielle.
 A l'échéance d'un délai de 10 ans à compter de la publication du plan, le
 propriétaire foncier dont les intérêts seraient manifestement lésés par la
 prolongation de la durée de validité du plan peut exiger de la collectivité
-compétente soit qu'elle acquière la surface définie pour la réalisation du plan ou
-en obtienne l'acquisition par l'expropriant, soit qu'elle la libère par l'abrogation
-ou la modification du plan.
+compétente soit qu'elle acquière la surface définie pour la réalisation du plan
+ou en obtienne l'acquisition par l'expropriant, soit qu'elle la libère par
+l'abrogation ou la modification du plan.
 Art. 132
 3 Demande de restitution
 1
@@ -4229,10 +4244,10 @@ Art. 133
 Renonciation à l'expropriation
 1
 Si la collectivité entend renoncer au droit d'expropriation ou à l'opération qui
-fonde l'obligation d'indemniser, elle signale au bénéficiaire de l'indemnité qu'elle
-veut abroger ou modifier les plans ou prescriptions déterminants (annonce de
-planification); elle doit le faire durant le délai de versement légal ou, le cas
-échéant, durant le délai prolongé par le juge compétent en matière
+fonde l'obligation d'indemniser, elle signale au bénéficiaire de l'indemnité
+qu'elle veut abroger ou modifier les plans ou prescriptions déterminants
+(annonce de planification); elle doit le faire durant le délai de versement légal
+ou, le cas échéant, durant le délai prolongé par le juge compétent en matière
 d'expropriation.
 2
 
@@ -4256,11 +4271,11 @@ force, en indiquant qu'il peut, dans les trois mois qui suivent la réception
 de l'avis, demander au juge compétent en matière d'expropriation une
 nouvelle fixation de l'indemnité.
 3
-Si la collectivité omet de communiquer à temps l'annonce de planification ou si
-les plans ou prescriptions déterminants ne sont pas abrogés ou modifiés dans
-les délais, l'indemnité fixée par le juge est assimilée à une dépense liée de la
-collectivité débitrice. Il en est de même pour l'indemnité fixée à nouveau par le
-juge sur demande de l'ayant droit (2e al., lit. d).
+Si la collectivité omet de communiquer à temps l'annonce de planification ou
+si les plans ou prescriptions déterminants ne sont pas abrogés ou modifiés
+dans les délais, l'indemnité fixée par le juge est assimilée à une dépense liée
+de la collectivité débitrice. Il en est de même pour l'indemnité fixée à nouveau
+par le juge sur demande de l'ayant droit (2e al., lit. d).
 Art. 134
 Prescription du droit à l'indemnité
 1
@@ -4270,8 +4285,8 @@ dans tous les cas par 20 ans à compter de la naissance de ce droit.
 2
 
 Il est encore possible de faire valoir au cours de la procédure d'expropriation
-formelle le droit à une indemnité au titre d'une restriction apportée à la propriété
-avant l'expropriation formelle.
+formelle le droit à une indemnité au titre d'une restriction apportée à la
+propriété avant l'expropriation formelle.
 3
 
 a
@@ -4279,18 +4294,16 @@ a
 La prescription est interrompue
 par l'exercice du droit par écrit auprès du débiteur;
 
-76
-
 721.0
-
 b
+c
+
+76
 
 par une déclaration écrite adressée au bénéficiaire de l'indemnité par
 laquelle le débiteur renonce à l'exception de prescription pour une durée
 déterminée;
 dans les cas prévus à l'article 135 du Code des obligations1).
-
-c
 
 Art. 135 *
 
@@ -4356,8 +4369,8 @@ pour les tâches en découlant (art. 64).
 2
 
 Les dépenses engagées pour l'aménagement régional sont prises en charge
-par les régions d'aménagement ou les conférences régionales et les communes
-membres. *
+par les régions d'aménagement ou les conférences régionales et les
+communes membres. *
 3
 
 Le canton assume les dépenses engagées pour l'aménagement cantonal, y
@@ -4401,9 +4414,9 @@ contraire de la présente loi.
 
 Les modalités de détail sont réglées par voie d'ordonnance.
 
-78
-
 721.0
+
+78
 
 Art. 140 * 2 Autres prescriptions *
 1
@@ -4441,7 +4454,7 @@ contribution pour les ouvrages et mesures d'intérêt public qui leur apportent 
 avantage particulier. La contribution doit être proportionnelle à l'avantage retiré.
 3
 
-Les règlements prévus au 2e alinéa sont obligatoirement soumis à
+Les règlements prévus au 2 e alinéa sont obligatoirement soumis à
 l'approbation du corps électoral.
 Art. 142
 Compensation d'avantages dus à l'aménagement
@@ -4474,8 +4487,8 @@ c
 les contributions des propriétaires fonciers (décret sur les contributions
 des propriétaires fonciers3));
 d
-le remaniement parcellaire des terrains à bâtir, la rectification des limites et
-la libération de servitudes (décret sur le remaniement parcellaire de
+le remaniement parcellaire des terrains à bâtir, la rectification des limites
+et la libération de servitudes (décret sur le remaniement parcellaire de
 terrains à bâtir4));
 e* …
 2
@@ -4503,9 +4516,9 @@ d
 L'ordonnance sur les constructions5) porte en particulier sur:
 les exigences en matière d'équipement technique;
 l'agencement des sites et du paysage, y compris les prescriptions
-concernant les antennes extérieures et collectives ainsi que l'entreposage,
-le transport et la démolition de véhicules, machines et engins hors
-d'usage;
+concernant les antennes extérieures et collectives ainsi que
+l'entreposage, le transport et la démolition de véhicules, machines et
+engins hors d'usage;
 l'aménagement des abords des bâtiments, y compris les aires de loisir et
 les places de jeu ainsi que les places de stationnement pour véhicules;
 les exigences relatives aux projets de construction en matière de sécurité,
@@ -4518,9 +4531,9 @@ RSB 732.123.44
 RSB 728.1
 RSB 721.1
 
-80
-
 721.0
+
+80
 
 e
 f
@@ -4567,12 +4580,14 @@ Le Conseil-exécutif fixe la date de l'entrée en vigueur 1) de la présente loi
 L'entrée en vigueur entraîne l'abrogation de la loi du 7 juin 1970 sur les
 constructions.
 Art. 146
-Adaptation de plans et de prescriptions communaux et régionaux *
+
+Adaptation de plans et de prescriptions communaux et
+régionaux *
 1
 Les plans et prescriptions des communes et des régions d'aménagement ou
 des conférences régionales doivent au besoin être adaptés à la première
-occasion aux dispositions de la loi sur l'aménagement du territoire et à celles de
-la présente loi. *
+occasion aux dispositions de la loi sur l'aménagement du territoire et à celles
+de la présente loi. *
 
 1)
 
@@ -4600,15 +4615,15 @@ cc la suppression pure et simple des dispositions contraires au droit
 nouveau;
 dd les modifications matérielles expressément prescrites par le droit
 fédéral ou cantonal, selon leur nature et leur contenu.
-La modification matérielle des plans et prescriptions qui relèvent de la libre
-décision de la commune, de la région d'aménagement ou la conférence
-régionales ne constitue pas une adaptation rédactionnelle.
+La modification matérielle des plans et prescriptions qui relèvent de la
+libre décision de la commune, de la région d'aménagement ou la
+conférence régionales ne constitue pas une adaptation rédactionnelle.
 L'organe compétent est le conseil communal, le comité directeur de la
 région d'aménagement ou le directoire de la conférence régionale. La
 procédure d'opposition, l'approbation et les recours contre l'arrêté
 d'approbation sont régis par les articles 60 ss. Les oppositions et les
-recours ne peuvent toutefois avoir pour objet que l'étendue ou la nature de
-l'adaptation prévue.
+recours ne peuvent toutefois avoir pour objet que l'étendue ou la nature
+de l'adaptation prévue.
 
 Art. 147 *
 
@@ -4631,9 +4646,9 @@ Les délais en cours à l'entrée en vigueur de la présente loi sont régis par
 droit nouveau si les délais prévus y sont plus longs; dans le cas contraire,
 l'ancien droit reste applicable.
 
-82
-
 721.0
+
+82
 
 Art. 149
 
@@ -4695,9 +4710,9 @@ transformation en une zone à planification obligatoire soumise au régime du
 nouveau droit. *
 2
 
-Si ce délai n'a pas été mis à profit, la planification obligatoire est caduque et la
-zone peut être construite conformément aux dispositions de la réglementation
-fondamentale en cas de refus définitif du plan de quartier.
+Si ce délai n'a pas été mis à profit, la planification obligatoire est caduque et
+la zone peut être construite conformément aux dispositions de la
+réglementation fondamentale en cas de refus définitif du plan de quartier.
 3
 
 La planification obligatoire est également caduque lorsque le conseil
@@ -4707,8 +4722,8 @@ nouveau droit. La renonciation doit être publiée.
 Art. 151
 Zone de fermes
 1
-Le propriétaire d'une exploitation agricole sise à l'intérieur d'une zone à bâtir et
-conforme aux critères énoncés à l'article 85, 1 er alinéa, peut demander à
+Le propriétaire d'une exploitation agricole sise à l'intérieur d'une zone à bâtir
+et conforme aux critères énoncés à l'article 85, 1 er alinéa, peut demander à
 l'autorité communale compétente la création d'une zone de fermes.
 2
 
@@ -4731,13 +4746,13 @@ dressé par la commune.
 
 Tant que les monuments historiques ne sont désignés ni par un recensement
 architectural (art. 10d), ni par des plans ou des prescriptions (art. 64a), ils sont
-déterminés dans le cadre de la procédure d'octroi du permis de construire; pour
-les monuments sis en zone à bâtir, cette disposition ne vaut que pendant le
-délai de transition conformément au 1er alinéa.
-
-84
+déterminés dans le cadre de la procédure d'octroi du permis de construire;
+pour les monuments sis en zone à bâtir, cette disposition ne vaut que pendant
+le délai de transition conformément au 1er alinéa.
 
 721.0
+
+84
 
 3
 
@@ -4751,7 +4766,7 @@ Les zones à bâtir existantes doivent être viabilisées dans les 15 ans qui
 suivent l'entrée en vigueur de la présente disposition.
 2
 
-La commune édicte un programme d'équipement (art. 108, 3e al.) dans un
+La commune édicte un programme d'équipement (art. 108, 3 e al.) dans un
 délai de trois ans.
 
 T1 Dispositions transitoires de la modification du 18.06.1997 *
@@ -5008,7 +5023,7 @@ modifié
 1993 d 425 | f 445
 1993 d 425 | f 445
 
-86
+721.0
 Décision
 10.11.1993
 10.11.1993
@@ -5055,7 +5070,7 @@ Décision
 22.03.1994
 22.03.1994
 
-721.0
+86
 Entrée en
 vigueur
 01.01.1994
@@ -5192,10 +5207,10 @@ modifié
 modifié
 modifié
 introduit
-modifié
-titre modifié
 titre modifié
 modifié
+modifié
+titre modifié
 modifié
 modifié
 
@@ -5408,8 +5423,8 @@ modifié
 introduit
 modifié
 modifié
-titre modifié
 modifié
+titre modifié
 introduit
 titre modifié
 titre modifié
@@ -5479,11 +5494,11 @@ introduit
 94-76
 94-76
 94-76
-
-88
-Décision
 
 721.0
+Décision
+
+88
 
 22.03.1994
 22.03.1994
@@ -5569,8 +5584,8 @@ vigueur
 01.01.1998
 01.01.1998
 01.01.1998
-01.09.1997
 01.01.1998
+01.09.1997
 01.01.1998
 01.01.1998
 01.01.1998
@@ -5687,8 +5702,8 @@ modifié
 modifié
 modifié
 modifié
-modifié
 titre modifié
+modifié
 abrogé
 introduit
 modifié
@@ -5899,8 +5914,8 @@ modifié
 modifié
 modifié
 modifié
-modifié
 titre modifié
+modifié
 introduit
 introduit
 introduit
@@ -5954,7 +5969,7 @@ titre modifié
 01-65
 01-65
 
-90
+721.0
 Décision
 04.04.2001
 04.04.2001
@@ -6001,7 +6016,7 @@ Décision
 25.11.2004
 25.11.2004
 
-721.0
+90
 Entrée en
 vigueur
 01.11.2001
@@ -6107,8 +6122,8 @@ introduit
 modifié
 modifié
 modifié
-titre modifié
 modifié
+titre modifié
 modifié
 modifié
 modifié
@@ -6426,7 +6441,7 @@ introduit
 07-103
 07-103
 
-92
+721.0
 Décision
 17.06.2007
 17.06.2007
@@ -6473,7 +6488,7 @@ Décision
 04.06.2008
 04.06.2008
 
-721.0
+92
 Entrée en
 vigueur
 01.01.2008
@@ -6848,10 +6863,10 @@ modifié
 titre modifié
 modifié
 introduit
-modifié
 titre modifié
 modifié
 modifié
+modifié
 
 08-123
 08-123
@@ -6898,7 +6913,7 @@ modifié
 09-64
 09-64
 
-94
+721.0
 Décision
 28.01.2009
 28.01.2009
@@ -6945,7 +6960,7 @@ Décision
 16.06.2011
 16.06.2011
 
-721.0
+94
 Entrée en
 vigueur
 01.09.2009
@@ -7141,6 +7156,10 @@ Décision
 17.03.2014
 17.03.2014
 17.03.2014
+08.06.2015
+08.06.2015
+08.06.2015
+08.06.2015
 
 721.0
 Entrée en
@@ -7150,6 +7169,10 @@ vigueur
 01.01.2015
 01.01.2015
 01.01.2015
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 
 Elément
 
@@ -7162,11 +7185,19 @@ Art. 11 al. 1
 Art. 11 al. 2
 Art. 11 al. 3
 Art. 11 al. 4
+Art. 57 al. 2
+Art. 61 al. 6
+Art. 66 al. 5
+Art. 66 al. 6
 
 modifié
 modifié
 modifié
 modifié
+introduit
+modifié
+modifié
+introduit
 introduit
 
 11-116
@@ -7174,10 +7205,14 @@ introduit
 14-89
 14-89
 14-89
-
-96
+15-86
+15-86
+15-86
+15-86
 
 721.0
+
+96
 
 Tableau des modifications par disposition
 Elément
@@ -7639,9 +7674,9 @@ introduit
 10-75
 09-64
 
-98
-
 721.0
+
+98
 
 Elément
 
@@ -7912,6 +7947,7 @@ Art. 57 al. 1
 Art. 57 al. 1
 Art. 57 al. 2
 Art. 57 al. 2
+Art. 57 al. 2
 Art. 58 al. 2
 Art. 58 al. 3
 Art. 58 al. 5
@@ -7927,7 +7963,6 @@ Art. 59 al. 3
 Art. 59 al. 3
 Art. 59 al. 3
 Art. 59 al. 4
-Art. 60 al. 2
 Art. 60 al. 2
 Art. 60 al. 2
 
@@ -7957,6 +7992,7 @@ Art. 60 al. 2
 17.06.2007
 25.11.2004
 17.06.2007
+08.06.2015
 22.03.1994
 22.03.1994
 25.11.2004
@@ -7974,7 +8010,6 @@ Art. 60 al. 2
 18.06.1997
 22.03.1994
 18.06.1997
-28.01.2009
 
 Entrée en
 vigueur
@@ -8004,6 +8039,7 @@ vigueur
 01.01.2008
 01.08.2005
 01.01.2008
+01.01.2016
 01.01.1995
 01.01.1995
 01.08.2005
@@ -8021,7 +8057,6 @@ vigueur
 01.01.1998
 01.01.1995
 01.01.1998
-01.09.2009
 
 Modification
 
@@ -8031,12 +8066,12 @@ modifié
 modifié
 modifié
 modifié
+modifié
 titre modifié
 modifié
 modifié
 modifié
 modifié
-modifié
 introduit
 modifié
 modifié
@@ -8046,6 +8081,7 @@ modifié
 modifié
 modifié
 introduit
+modifié
 modifié
 modifié
 modifié
@@ -8067,7 +8103,6 @@ modifié
 modifié
 modifié
 abrogé
-modifié
 modifié
 modifié
 modifié
@@ -8098,6 +8133,7 @@ modifié
 07-103
 05-49
 07-103
+15-86
 94-76
 94-76
 05-49
@@ -8115,16 +8151,16 @@ modifié
 97-130
 94-76
 97-130
-09-64
-
-100
 
 721.0
+
+100
 
 Elément
 
 Décision
 
+Art. 60 al. 2
 Art. 60a
 Art. 60a al. 3
 Art. 61
@@ -8139,6 +8175,7 @@ Art. 61 al. 3
 Art. 61 al. 3
 Art. 61 al. 4
 Art. 61 al. 5
+Art. 61 al. 6
 Art. 61 al. 6
 Art. 61a
 Art. 61a
@@ -8167,9 +8204,8 @@ Art. 63 al. 4
 Art. 64
 Art. 64a
 Art. 64a
-Art. 65 al. 1
-Art. 65 al. 2, b
 
+28.01.2009
 22.03.1994
 28.01.2009
 17.09.1992
@@ -8185,6 +8221,7 @@ Art. 65 al. 2, b
 17.06.2007
 25.11.2004
 28.01.2009
+08.06.2015
 23.06.1993
 22.03.1994
 10.04.2008
@@ -8212,11 +8249,10 @@ Art. 65 al. 2, b
 22.03.1994
 22.03.1994
 08.09.1999
-18.06.1997
-18.06.1997
 
 Entrée en
 vigueur
+01.09.2009
 01.01.1995
 01.09.2009
 15.12.1992
@@ -8232,6 +8268,7 @@ vigueur
 01.01.2008
 01.08.2005
 01.09.2009
+01.01.2016
 01.01.1994
 01.01.1995
 01.01.2009
@@ -8259,28 +8296,28 @@ vigueur
 01.01.1995
 01.01.1995
 01.01.2001
-01.01.1998
-01.01.1998
 
 Modification
 
 Référence ROB
 
+modifié
 introduit
-introduit
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
 introduit
 modifié
 modifié
 modifié
 modifié
+modifié
+modifié
+modifié
 introduit
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
 introduit
 modifié
 modifié
@@ -8307,10 +8344,9 @@ introduit
 modifié
 titre modifié
 introduit
-modifié
-modifié
 modifié
 
+09-64
 94-76
 09-64
 1992 d 332 | f 346
@@ -8326,6 +8362,7 @@ modifié
 07-103
 05-49
 09-64
+15-86
 1993 d 425 | f 445
 94-76
 08-109
@@ -8353,8 +8390,6 @@ modifié
 94-76
 94-76
 00-123
-97-130
-97-130
 
 101
 
@@ -8364,11 +8399,15 @@ Elément
 
 Décision
 
+Art. 65 al. 1
+Art. 65 al. 2, b
 Art. 65 al. 2, c
 Art. 65 al. 2, c
 Art. 65 al. 3
 Art. 66
 Art. 66
+Art. 66 al. 5
+Art. 66 al. 6
 Art. 67 al. 1
 Art. 67 al. 3
 Art. 69 al. 3
@@ -8404,16 +8443,16 @@ Art. 84 al. 2
 Art. 84 al. 2
 Art. 84 al. 3
 Art. 84 al. 3
-Art. 84 al. 3
-Art. 88 al. 2
-Art. 88 al. 3
-Art. 88 al. 4
 
+18.06.1997
+18.06.1997
 23.06.1993
 29.10.1997
 23.06.1993
 22.03.1994
 18.06.1997
+08.06.2015
+08.06.2015
 10.11.1993
 25.11.2004
 28.01.2009
@@ -8449,18 +8488,18 @@ Art. 88 al. 4
 25.11.2004
 24.03.1993
 04.04.2001
-25.11.2004
-28.01.2009
-22.03.1994
-22.03.1994
 
 Entrée en
 vigueur
+01.01.1998
+01.01.1998
 01.01.1994
 01.01.1998
 01.01.1994
 01.01.1995
 01.01.1998
+01.01.2016
+01.01.2016
 01.01.1994
 01.08.2005
 01.09.2009
@@ -8496,10 +8535,6 @@ vigueur
 01.08.2005
 01.01.1993
 01.11.2001
-01.08.2005
-01.09.2009
-01.01.1995
-01.01.1995
 
 Modification
 
@@ -8507,9 +8542,13 @@ Référence ROB
 
 modifié
 modifié
+modifié
+modifié
 introduit
 modifié
 modifié
+introduit
+introduit
 modifié
 abrogé
 introduit
@@ -8517,12 +8556,12 @@ abrogé
 modifié
 modifié
 abrogé
-modifié
 modifié
 modifié
 modifié
 modifié
 titre modifié
+modifié
 introduit
 introduit
 introduit
@@ -8531,8 +8570,8 @@ abrogé
 abrogé
 introduit
 modifié
-titre modifié
 modifié
+titre modifié
 modifié
 modifié
 titre modifié
@@ -8543,18 +8582,18 @@ modifié
 modifié
 modifié
 abrogé
-modifié
-modifié
-abrogé
-modifié
 modifié
 modifié
 
+97-130
+97-130
 1993 d 425 | f 445
 97-96
 1993 d 425 | f 445
 94-76
 97-130
+15-86
+15-86
 1993 d 696 | f 714
 05-49
 09-64
@@ -8590,19 +8629,19 @@ modifié
 05-49
 1993 d 247 | f 260
 01-65
-05-49
-09-64
-94-76
-94-76
-
-102
 
 721.0
+
+102
 
 Elément
 
 Décision
 
+Art. 84 al. 3
+Art. 88 al. 2
+Art. 88 al. 3
+Art. 88 al. 4
 Art. 88 al. 5
 Art. 88 al. 6
 Art. 90 al. 2
@@ -8643,11 +8682,11 @@ Art. 99 al. 3
 Art. 99 al. 3, a
 Art. 99 al. 3, a
 Art. 99 al. 5
-Art. 99 al. 5
-Art. 101
-Art. 101
-Art. 101 al. 3
 
+25.11.2004
+28.01.2009
+22.03.1994
+22.03.1994
 22.03.1994
 28.01.2009
 04.06.2008
@@ -8688,13 +8727,13 @@ Art. 101 al. 3
 25.11.2004
 17.06.2007
 10.11.1993
-28.01.2009
-25.11.2004
-28.11.2006
-17.06.2007
 
 Entrée en
 vigueur
+01.08.2005
+01.09.2009
+01.01.1995
+01.01.1995
 01.01.1995
 01.09.2009
 01.01.2009
@@ -8735,15 +8774,15 @@ vigueur
 01.08.2005
 01.01.2008
 01.01.1994
-01.09.2009
-01.08.2005
-01.01.2008
-01.01.2008
 
 Modification
 
 Référence ROB
 
+abrogé
+modifié
+modifié
+modifié
 introduit
 introduit
 modifié
@@ -8783,12 +8822,12 @@ introduit
 modifié
 modifié
 modifié
-modifié
-abrogé
-abrogé
-introduit
 modifié
 
+05-49
+09-64
+94-76
+94-76
 94-76
 09-64
 08-131
@@ -8829,10 +8868,6 @@ modifié
 05-49
 07-103
 1993 d 696 | f 714
-09-64
-05-49
-07-87
-07-103
 
 103
 
@@ -8842,6 +8877,10 @@ Elément
 
 Décision
 
+Art. 99 al. 5
+Art. 101
+Art. 101
+Art. 101 al. 3
 Art. 102 al. 1
 Art. 102 al. 1, a
 Art. 102 al. 1, f
@@ -8882,11 +8921,11 @@ Art. 113
 Art. 113 al. 1
 Art. 113 al. 2
 Art. 113 al. 3
-Art. 113 al. 4
-Art. 114
-Art. 114 al. 1
-Art. 115
 
+28.01.2009
+25.11.2004
+28.11.2006
+17.06.2007
 25.11.2004
 14.02.1989
 25.11.2004
@@ -8927,13 +8966,13 @@ Art. 115
 22.03.1994
 10.04.2008
 10.04.2008
-22.03.1994
-22.03.1994
-29.10.2008
-22.03.1994
 
 Entrée en
 vigueur
+01.09.2009
+01.08.2005
+01.01.2008
+01.01.2008
 01.08.2005
 01.01.1990
 01.08.2005
@@ -8974,15 +9013,15 @@ vigueur
 01.01.1995
 01.01.2009
 01.01.2009
-01.01.1995
-01.01.1995
-01.01.2009
-01.01.1995
 
 Modification
 
 Référence ROB
 
+abrogé
+abrogé
+introduit
+modifié
 modifié
 modifié
 introduit
@@ -9023,11 +9062,11 @@ titre modifié
 modifié
 modifié
 modifié
-modifié
-titre modifié
-modifié
-titre modifié
 
+09-64
+05-49
+07-87
+07-103
 05-49
 1989 d 106 | f 106
 05-49
@@ -9068,19 +9107,19 @@ titre modifié
 94-76
 08-109
 08-109
-94-76
-94-76
-08-123
-94-76
-
-104
 
 721.0
+
+104
 
 Elément
 
 Décision
 
+Art. 113 al. 4
+Art. 114
+Art. 114 al. 1
+Art. 115
 Art. 115 al. 2
 Art. 117 al. 1
 Art. 117 al. 1
@@ -9121,11 +9160,11 @@ Art. 126 al. 2
 Art. 126 al. 2
 Art. 126 al. 3
 Art. 130 al. 2, b
-Art. 130 al. 2, c
-Art. 133 al. 2, b
-Art. 135
-Art. 137 al. 1
 
+22.03.1994
+22.03.1994
+29.10.2008
+22.03.1994
 16.06.2011
 10.11.1993
 25.11.2004
@@ -9166,13 +9205,13 @@ Art. 137 al. 1
 29.10.2008
 28.03.2006
 25.11.2004
-28.01.2009
-18.06.1997
-22.03.1994
-10.04.2008
 
 Entrée en
 vigueur
+01.01.1995
+01.01.1995
+01.01.2009
+01.01.1995
 01.01.2012
 01.01.1994
 01.08.2005
@@ -9213,36 +9252,15 @@ vigueur
 01.01.2009
 01.01.2010
 01.08.2005
-01.09.2009
-01.01.1998
-01.01.1995
-01.01.2009
 
 Modification
 
 Référence ROB
 
 modifié
+titre modifié
 modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-introduit
-modifié
+titre modifié
 modifié
 modifié
 modifié
@@ -9264,9 +9282,30 @@ modifié
 modifié
 introduit
 modifié
-abrogé
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 modifié
 
+94-76
+94-76
+08-123
+94-76
 11-116
 1993 d 696 | f 714
 05-49
@@ -9307,10 +9346,6 @@ modifié
 08-123
 08-134, 09-90
 05-49
-09-64
-97-130
-94-76
-08-109
 
 105
 
@@ -9320,6 +9355,10 @@ Elément
 
 Décision
 
+Art. 130 al. 2, c
+Art. 133 al. 2, b
+Art. 135
+Art. 137 al. 1
 Art. 137 al. 2
 Art. 138 al. 2
 Art. 138 al. 2
@@ -9360,11 +9399,11 @@ Art. 149 al. 1
 Art. 150
 Art. 150 al. 1
 Art. 150 al. 2, a
-Art. 150a al. 1
-Art. 151 al. 2
-Art. 152
-Art. 152
 
+28.01.2009
+18.06.1997
+22.03.1994
+10.04.2008
 17.09.1992
 25.11.2004
 17.06.2007
@@ -9405,13 +9444,13 @@ Art. 152
 22.03.1994
 18.06.1997
 29.10.1997
-22.03.1994
-10.11.1993
-22.03.1994
-08.09.1999
 
 Entrée en
 vigueur
+01.09.2009
+01.01.1998
+01.01.1995
+01.01.2009
 15.12.1992
 01.08.2005
 01.01.2008
@@ -9452,15 +9491,15 @@ vigueur
 01.01.1995
 01.01.1998
 01.01.1998
-01.01.1995
-01.01.1994
-01.01.1995
-01.01.2001
 
 Modification
 
 Référence ROB
 
+introduit
+modifié
+abrogé
+modifié
 modifié
 modifié
 modifié
@@ -9500,12 +9539,12 @@ modifié
 modifié
 modifié
 modifié
-modifié
-introduit
-modifié
-introduit
 modifié
 
+09-64
+97-130
+94-76
+08-109
 1992 d 332 | f 346
 05-49
 07-103
@@ -9546,25 +9585,29 @@ modifié
 94-76
 97-130
 97-96
-94-76
-1993 d 696 | f 714
-94-76
-00-123
-
-106
 
 721.0
+
+106
 
 Elément
 
 Décision
 
+Art. 150a al. 1
+Art. 151 al. 2
+Art. 152
+Art. 152
 Art. 153
 Titre T1
 Art. T1-1
 Titre T2
 Art. T2-1
 
+22.03.1994
+10.11.1993
+22.03.1994
+08.09.1999
 22.03.1994
 18.06.1997
 18.06.1997
@@ -9573,6 +9616,10 @@ Art. T2-1
 
 Entrée en
 vigueur
+01.01.1995
+01.01.1994
+01.01.1995
+01.01.2001
 01.01.1995
 01.01.1998
 01.01.1998
@@ -9584,11 +9631,19 @@ Modification
 Référence ROB
 
 introduit
+modifié
+introduit
+modifié
+introduit
 introduit
 introduit
 introduit
 introduit
 
+94-76
+1993 d 696 | f 714
+94-76
+00-123
 94-76
 97-130
 97-130
