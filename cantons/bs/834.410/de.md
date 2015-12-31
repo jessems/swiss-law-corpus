@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "834.410"
 title: "Verordnung über die Krankenversicherung im Kanton Basel-Stadt"
 lang: "de"
-version: "2015-05-31"
-source: "https://www.lexfind.ch/tolv/11616/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/11617/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2997"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Krankenversicherung: Verordnung
 834.410
 
 Verordnung über die Krankenversicherung im Kanton BaselStadt (KVO)
-Vom 25. November 2008 (Stand 31. Mai 2015)
+Vom 25. November 2008 (Stand 1. Januar 2016)
 Der Regierungsrat des Kantons Basel-Stadt,
 gestützt auf das Gesetz über die Krankenversicherung im Kanton
 Basel-Stadt (GKV) vom 15. November 1989 1), auf § 8 des Spitalgesetzes vom 26. März 1981 2), auf das Gesetz über die Harmonisierung und
@@ -30,10 +30,7 @@ Krankenpflegeversicherung (KVG)
 Zuständige Departemente
 
 Die Durchführung von Aufgaben im Bereich der obligatorischen
-Krankenpflegeversicherung
-(nachfolgend
-Krankenversicherung)
-gemäss dem Bundesgesetz über die Krankenversicherung (KVG) vom
+Krankenpflegeversicherung (nachfolgend Krankenversicherung) gemäss dem Bundesgesetz über die Krankenversicherung (KVG) vom
 18. März 1994 obliegt zum einen Teil dem Gesundheitsdepartement
 und zum anderen Teil dem Departement für Wirtschaft, Soziales und
 Umwelt (Amt für Sozialbeiträge). Die beiden Departemente regeln
@@ -722,8 +719,7 @@ KVG
 Das Amt für Sozialbeiträge vollzieht das Versicherungsobligatorium
 gemäss KVG. Es
 a)
-informiert über die obligatorische Krankenversicherung
-gemäss KVG,
+informiert über die obligatorische Krankenversicherung gemäss KVG,
 b)
 überprüft regelmässig die Einhaltung der Versicherungspflicht gemäss KVG,
 c)
@@ -737,8 +733,7 @@ welchen im Kanton Basel-Stadt tätige Krankenversicherer
 gemäss Vorjahreszahlen ausweisen.
 2
 Das Amt für Sozialbeiträge stellt, zusammen mit dem Einwohneramt, dem Zivilstandsamt und dem Amt für Wirtschaft und Arbeit sicher, dass die in Art. 3 und Art. 6a Abs. 1 KVG genannten Personen
-über die Versicherungspflicht informiert werden. Die genannten
-Behörden stellen ihm laufend die dazu erforderlichen Personendaten
+über die Versicherungspflicht informiert werden. Die genannten Behörden stellen ihm laufend die dazu erforderlichen Personendaten
 elektronisch zur Verfügung).
 3
 Zur Überprüfung der Einhaltung der Versicherungspflicht gemäss
@@ -791,8 +786,7 @@ rechtlichen Voraussetzungen erfüllt sind.
 § 16.
 
 Anspruchsentstehung bei Zuzug aus einem anderen
-Kanton oder aus dem Ausland sowie bei Personen
-gemäss Art. 65a lit. a bis c KVG
+Kanton oder aus dem Ausland sowie bei Personen gemäss Art. 65a lit. a bis c KVG
 
 Bei Zuzug in den Kanton Basel-Stadt aus einem anderen Kanton,
 richtet sich ein allfälliger Anspruch auf Beiträge an die Krankenversicherungsprämien bis zum Ende des entsprechenden Kalenderjahres
@@ -1004,9 +998,7 @@ die Höhe desselben. 45)
 2
 Im Anschluss orientieren die Krankenversicherer die bei ihnen versicherten anspruchsberechtigten Personen über den gemäss Abs. 1 gemeldeten Anspruch und reduzieren die Krankenversicherungsprämien entsprechend.
 3
-Das Amt für Sozialbeiträge meldet einem im Kanton Basel-Stadt
-tätigen Krankenversicherer auf Anfrage den gesamten Verfügungsbestand der bei diesem Krankenversicherer nach KVG versicherten
-Personen für den Abgleich der Datenbestände. 46)
+Das Amt für Sozialbeiträge meldet einem im Kanton Basel-Stadt tätigen Krankenversicherer auf Anfrage den gesamten Verfügungsbestand der bei diesem Krankenversicherer nach KVG versicherten Personen für den Abgleich der Datenbestände. 46)
 1
 
 § 26a. 47)
@@ -1228,7 +1220,7 @@ Anhang 2
 
 834.410
 
-Anhang zu § 22 Abs. 2 1
+Anhang zu § 22 Abs. 21
 T1
 
 T2
@@ -1282,11 +1274,11 @@ sene
 
 01
 
-115
+117
 
-322
+329
 
-340
+349
 
 24'375
 
@@ -1306,11 +1298,11 @@ sene
 
 02
 
-109
+111
 
-302
+308
 
-319
+328
 
 25'625
 
@@ -1330,11 +1322,11 @@ sene
 
 03
 
-102
+104
 
-283
+289
 
-295
+303
 
 26'875
 
@@ -1354,11 +1346,11 @@ sene
 
 04
 
-95
+96
 
-263
+269
 
-272
+279
 
 28'125
 
@@ -1378,11 +1370,11 @@ sene
 
 05
 
-89
+90
 
-244
+249
 
-250
+257
 
 29'375
 
@@ -1402,11 +1394,11 @@ sene
 
 06
 
-84
+85
 
-225a
+229 a
 
-229
+235
 
 30'625
 
@@ -1426,11 +1418,11 @@ sene
 
 07
 
-78
+79
 
-225 a
+229 a
 
-204
+210
 
 31'875
 
@@ -1450,11 +1442,11 @@ sene
 
 08
 
-72
+73
 
-225 a
+229 a
 
-182
+187
 
 33'125
 
@@ -1474,11 +1466,11 @@ sene
 
 09
 
-66
+67
 
-225 a
+229 a
 
-161
+165
 
 34'375
 
@@ -1498,11 +1490,11 @@ sene
 
 10
 
-60
+61
 
-225 a
+229 a
 
-138
+142
 
 35'625
 
@@ -1522,11 +1514,11 @@ sene
 
 11
 
-58 a
+59 a
 
-225 a
+229 a
 
-116
+119
 
 36'875
 
@@ -1546,11 +1538,11 @@ sene
 
 12
 
-58 a
+59 a
 
-225 a
+229 a
 
-92
+94
 
 38'125
 
@@ -1570,11 +1562,11 @@ sene
 
 13
 
-58 a
+59 a
 
-225 a
+229 a
 
-70
+72
 
 39'375
 
@@ -1594,11 +1586,11 @@ sene
 
 14
 
-58 a
+59 a
 
-225 a
+229 a
 
-48
+49
 
 40'625
 
@@ -1618,11 +1610,11 @@ sene
 
 15
 
-58 a
+59 a
 
-225 a
+229 a
 
-24
+25
 
 41'875
 
@@ -1642,11 +1634,11 @@ sene
 
 16
 
-58 a
+59 a
 
-225 a
+229 a
 
-23
+24
 
 43'125
 
@@ -1666,11 +1658,11 @@ sene
 
 17
 
-58 a
+59 a
 
-225 a
+229 a
 
-22
+23
 
 44'375
 
@@ -1690,17 +1682,17 @@ sene
 
 18
 
-58 a
+59 a
 
-225 a
+229 a
 
-21
+22
 
 PH = Personenhaushalt
-a = Beitragshöhe entspricht der Hälfte von 90% der erwarteten Durchschnittsprämie der
-jeweiligen Personenkategorie gemäss Art. 21 Abs. 1 dieser Verordnung.
+a = Beitragshöhe entspricht der Hälfte von 90% der erwarteten Durchschnittsprämie der jeweiligen
+Personenkategorie gemäss Art. 21 Abs. 1 dieser Verordnung.
 
 1
 
-Tabelle T3 in der Fassung des RRB vom 30. 9. 2014 (wirksam seit 1. 1. 2015).
+Tabelle T3 in der Fassung des RRB vom 29. 9. 2015 (wirksam seit 1. 1. 2016).
 1
