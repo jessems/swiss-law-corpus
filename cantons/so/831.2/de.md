@@ -3,15 +3,15 @@ jurisdiction: "SO"
 number: "831.2"
 title: "Sozialverordnung"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/81016/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/81017/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16394"
 format: "pdf"
 ---
 
 831.2
 Sozialverordnung (SV)
-Vom 29. Oktober 2007 (Stand 1. Januar 2015)
+Vom 29. Oktober 2007 (Stand 1. Januar 2016)
 
 Der Regierungsrat des Kantons Solothurn
 gestützt auf § 173 des Sozialgesetzes (SG) vom 31. Januar 2007 1)
@@ -488,7 +488,9 @@ b)* im Kindes- und Erwachsenenschutz, jede Beistandschaft und Vormundschaft, die
 des Kantons Solothurn geführt wird, unabhängig davon, ob von einer Amts- oder Privatperson geführt.
 Davon abzuziehen sind Dossiers, die von professionellen Dritten im Auftrag der Sozialregionen geführt werden.
 3
-Für die Aufwändungen der Anlaufstelle (Intake) haben sich die Einwohnergemeinden mit zwei Franken pro Einwohner oder Einwohnerin zu beteiligen.
+Für die Aufwändungen der Anlaufstelle (Intake) haben sich die
+Einwohnergemeinden mit zwei Franken pro Einwohner oder Einwohnerin
+zu beteiligen.
 4
 Die Pauschalen werden gekürzt oder gestrichen, sofern
 a)
@@ -820,7 +822,8 @@ Die Ausgleichskasse des Kantons Solothurn informiert die möglichen anspruchsber
 3.3.2. Ergänzungsleistungen für Familien1)*
 § 66bis* Bruttoeinkommen, § 85bis SG
 1
-Das Bruttoeinkommen umfasst die Bruttoerwerbseinkommen aus selbstständiger und unselbstständiger Tätigkeit.
+Das Bruttoeinkommen umfasst die Bruttoerwerbseinkommen aus
+selbstständiger und unselbstständiger Tätigkeit.
 2
 Nicht darunter fallen:
 a)
@@ -866,10 +869,10 @@ gelegt wurde, verändert;
 c)
 die gesetzlichen Berechnungsgrössen verändert wurden;
 d)
-eine voraussichtlich längere Zeit dauernde Verminderung oder Erhöhung der anrechenbaren Ausgaben und anrechenbaren Einnahmen
-oder des anrechenbaren Vermögens eintritt; massgebend sind die
-neuen, auf ein Jahr umgerechneten dauernden Ausgaben und Einnahmen oder das bei Eintritt der Veränderung anrechenbare Vermögen; macht die Änderung weniger als 500 Franken pro Monat aus,
-so wird auf eine Anpassung verzichtet.
+eine voraussichtlich längere Zeit dauernde Verminderung oder Erhöhung der anrechenbaren Ausgaben und anrechenbaren Einnahmen oder des anrechenbaren Vermögens eintritt; massgebend sind
+die neuen, auf ein Jahr umgerechneten dauernden Ausgaben und
+Einnahmen oder das bei Eintritt der Veränderung anrechenbare Vermögen; macht die Änderung weniger als 500 Franken pro Monat
+aus, so wird auf eine Anpassung verzichtet.
 6
 Es besteht kein Anspruch auf Vergütung von Krankheits- und Behinderungskosten.
 
@@ -1126,7 +1129,9 @@ Oberamt.
 Das Departement des Innern
 a)
 genehmigt die Formulare für Mietzinserhöhungen (Art. 269 d OR)
-und für die Kündigung des Vermieters (Art. 266 l OR) und sorgt dafür, dass in den Gemeinden Formulare in genügender Zahl zur Verfügung stehen (Art. 9 Abs 2 und Art. 19 Abs. 4 VMWG);
+und für die Kündigung des Vermieters (Art. 266 l OR) und sorgt
+dafür, dass in den Gemeinden Formulare in genügender Zahl zur
+Verfügung stehen (Art. 9 Abs 2 und Art. 19 Abs. 4 VMWG);
 b)
 leitet die Aus- und Weiterbildung der Mitglieder der Schlichtungsstellen;
 c)
@@ -1262,9 +1267,9 @@ k)*
 Eigentum, Besitz und Benutzung eines Autos: Wer ein Auto nicht
 aus gesundheitlichen oder beruflichen Gründen zu Eigentum hat,
 besitzt oder benutzt, dem werden die Sozialhilfeleistungen um den
-Wert der Aufwendungen (Vermögenswert und Betriebskosten) gekürzt. Wird ein Auto von verwandten oder bekannten Personen zur
-Verfügung gestellt, wird der Wert dieser Naturalleistung als Einnahme berechnet. Um den anrechenbaren Wert zu berechnen, gelten in
-beiden Fällen allgemein anerkannte Taxschemen.
+Wert der Aufwendungen (Vermögenswert und Betriebskosten)
+gekürzt. Wird ein Auto von verwandten oder bekannten Personen
+zur Verfügung gestellt, wird der Wert dieser Naturalleistung als Einnahme berechnet. Um den anrechenbaren Wert zu berechnen, gelten in beiden Fällen allgemein anerkannte Taxschemen.
 l)*
 Auslagen für Urlaub und Erholungsaufenthalte werden nicht über
 Sozialhilfe finanziert.
@@ -1280,9 +1285,8 @@ a)
 Grundbedarf für den Lebensunterhalt (GBL): Die Ansätze gelten mit
 einer Kürzung von 20%.
 b)
-Wohnkosten: Diese werden grundsätzlich nur bis zur Hälfte der ortsüblichen Höhe vergütet. Dieser Kostenrahmen kann ausnahmsweise
-überschritten werden, wenn nachweislich kein Wohnraum innerhalb
-dieses Preissegments verfügbar ist.
+Wohnkosten: Diese werden grundsätzlich nur bis zur Hälfte der
+ortsüblichen Höhe vergütet. Dieser Kostenrahmen kann ausnahmsweise überschritten werden, wenn nachweislich kein Wohnraum innerhalb dieses Preissegments verfügbar ist.
 c)
 Integrationszulage: Wird eine Berufsausbildung absolviert, kann
 eine Integrationszulage von maximal 100 Franken ausgerichtet werden.
@@ -1425,6 +1429,10 @@ Diese Verordnung tritt nach Genehmigung der einschlägigen Bestimmungen durch de
 Einspruchsrecht des Kantonsrates.
 2
 Die §§ 38 und 39 treten auf den 1. Januar 2009 in Kraft.
+3
+§ 63 tritt für die Jahre 2016 bis 2019 ausser Kraft. Es erfolgen während
+dieser Zeit keine Anpassungen des Betrages für die persönlichen Auslagen;
+dieser wird auf dem Niveau des Jahres 2015 plafoniert.*
 
 1)
 2)
@@ -1751,6 +1759,7 @@ Element
 23.09.2014
 23.09.2014
 23.09.2014
+25.08.2015
 
 01.01.2015
 01.01.2015
@@ -1774,6 +1783,7 @@ Element
 01.01.2015
 01.01.2015
 01.01.2015
+01.01.2016
 
 § 93 Abs. 1
 § 93 Abs. 1, a)
@@ -1797,6 +1807,7 @@ Titel 3.3.1.
 Titel 3.3.2.
 § 66bis
 § 66ter
+§ 101 Abs. 3
 
 Änderung
 geändert
@@ -1837,6 +1848,7 @@ eingefügt
 eingefügt
 eingefügt
 geändert
+eingefügt
 eingefügt
 eingefügt
 eingefügt
@@ -1883,6 +1895,7 @@ GS 2014, 43
 GS 2014, 43
 GS 2014, 43
 GS 2014, 43
+GS 2015, 33
 
 29
 
@@ -2189,6 +2202,7 @@ Inkrafttreten
 § 99bis
 § 99bis Abs. 1
 § 100
+§ 101 Abs. 3
 
 16.09.2014
 16.09.2014
@@ -2213,6 +2227,7 @@ Inkrafttreten
 25.08.2014
 03.09.2012
 07.12.2009
+25.08.2015
 
 01.01.2015
 01.01.2015
@@ -2237,6 +2252,7 @@ Inkrafttreten
 01.01.2015
 01.01.2013
 01.01.2010
+01.01.2016
 
 Änderung
 geändert
@@ -2281,6 +2297,7 @@ eingefügt
 aufgehoben
 geändert
 aufgehoben
+eingefügt
 
 GS Fundstelle
 GS 2012, 81
@@ -2311,6 +2328,6 @@ GS 2014, 41
 GS 2014, 41
 GS 2014, 32
 GS 2012, 55
--
+GS 2015, 33
 
 31
