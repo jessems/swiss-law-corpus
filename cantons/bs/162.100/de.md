@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "162.100"
 title: "Personalgesetz"
 lang: "de"
-version: "2013-10-01"
-source: "https://www.lexfind.ch/tolv/15263/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/15265/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3603"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Personalgesetz
 
 Personalgesetz
-Vom 17. November 1999 (Stand 1. Oktober 2013)
+Vom 17. November 1999 (Stand 1. Januar 2016)
 Der Grosse Rat des Kantons Basel-Stadt,
 auf Antrag des Regierungsrates,
 beschliesst:
@@ -613,22 +613,49 @@ auch gänzlich aufgehoben werden.
 § 35.
 
 Beendigung des Arbeitsverhältnisses infolge Alter und
-vorzeitiger Ruhestand 11)
+vorzeitiger Ruhestand
 
 Falls keine anders lautende Abmachung zwischen Arbeitgeber und
-Arbeitnehmer bzw. Arbeitnehmerin getroffen wurde, endet das
+Arbeitnehmerin bzw. Arbeitnehmer getroffen wurde, endet das
 Arbeitsverhältnis grundsätzlich am letzten Tag des Monats, in dem die
-Mitarbeiterin oder der Mitarbeiter das 63. Altersjahr vollendet hat. 12)
+Mitarbeiterin oder der Mitarbeiter das 65. Altersjahr vollendet hat.
 2
-In personal-, arbeitsmarkt- und finanzpolitisch ausserordentlichen Situationen kann der Regierungsrat Mitarbeiterinnen und Mitarbeiter,
-welche das 58. Altersjahr vollendet haben, vorzeitig pensionieren. Die
-vorzeitige Pensionierung erfolgt zu den Bedingungen, wie wenn die
-versicherte Person das 63. Altersjahr erreicht hätte. Der Arbeitgeber
-vergütet der Pensionskasse die Mehrbelastung im Deckungskapital. 13)
+Eine vorzeitige Pensionierung ab Alter 58 oder eine aufgeschobene
+Pensionierung bis Alter 70 sind möglich. Die Pensionierung kann auch
+in Teilschritten erfolgen.
 3
+In personal-, arbeitsmarkt- und finanzpolitisch ausserordentlichen Situationen kann der Regierungsrat Mitarbeiterinnen und Mitarbeiter,
+welche das 58. Altersjahr vollendet haben, vorzeitig pensionieren. Das
+Altersguthaben der Mitarbeiterin bzw. des Mitarbeiters ist so zu erhöhen, dass dieselbe Rente resultiert, wie sie im Alter 65 unter Einrechnung eines Zinses von 1% versichert ist. Der Arbeitgeber vergütet der
+Pensionskasse die hierzu notwendige Einmaleinlage.
+4
 Erfolgt die vorzeitige Pensionierung im gegenseitigen Einvernehmen, so kann der Arbeitgeber zwecks Erhöhung der Rentenansprüche gegenüber der Pensionskasse eine Einmaleinlage zugunsten der
 versicherten Person leisten. Die Zuständigkeit liegt beim Regierungsrat.
+5
+Für Schichtdienstleistende, die nach Wirksamwerden des neuen Pensionskassengesetzes und spätestens 2036 mit Alter 64 oder früher in
+Pension gehen, leistet der Arbeitgeber eine Einmaleinlage. Diese beträgt 17% des durchschnittlich versicherten Schichtlohns, multipliziert
+mit den vollen in der PKBS vor dem 1. Januar 2008 zurückgelegten
+Beitragsjahren. Die Beitragsjahre zählen frühestens ab Alter 25. Der
+durchschnittliche Schichtlohn bestimmt sich als Summe der seit 1. Januar 2008 von Arbeitgeber auf den Schichtzulagen geleisteten Sparbeiträge, dividiert durch 17% und die Anzahl Jahre seit 1. Januar 2008.
+Allfällige Besitzstandsleistungen werden bis fünf Jahre nach Wirksamwerden des neuen Pensionskassengesetzes voll in Abzug gebracht, für
+weitere fünf Jahre mit linear sinkendem Anteil. 11)
 1
+
+§ 34: Titel in der Fassung von § 61 Abs. 2 Ziff. 1 des Pensionskassengesetzes
+vom 28 6. 2007 (wirksam seit 1. 1. 2008; Geschäftsnr. 05.1314).
+§ 34 Abs. 1 in der Fassung von § 61 Abs. 2 Ziff. 1 des Pensionskassengesetzes
+vom 28. 6. 2007 (wirksam seit 1. 1. 2008; Geschäftsnr. 05.1314).
+11)
+Eingefügt am 4. Juni 2014, wirksam seit 1. Januar 2016 (KB 12.06.2014)
+9)
+
+10)
+
+10
+
+162.100
+
+Personalgesetz
 
 § 36.
 Die Anstellungsbehörde setzt eine Abfindung fest:
@@ -640,33 +667,10 @@ wenn die Zuweisung eines anderen Aufgabenbereichs gemäss
 2
 Eine Abfindung kann vereinbart werden, wenn das Arbeitsverhältnis
 im gegenseitigen Einvernehmen aufgelöst wird.
-1
-
-§ 34: Titel in der Fassung von § 61 Abs. 2 Ziff. 1 des Pensionskassengesetzes
-vom 28 6. 2007 (wirksam seit 1. 1. 2008; Geschäftsnr. 05.1314).
-10)
-§ 34 Abs. 1 in der Fassung von § 61 Abs. 2 Ziff. 1 des Pensionskassengesetzes
-vom 28. 6. 2007 (wirksam seit 1. 1. 2008; Geschäftsnr. 05.1314).
-11)
-§ 35: Titel in der Fassung von § 61 Abs. 2 Ziff. 1 des Pensionskassengesetzes
-vom 28. 6. 2007 (wirksam seit 1. 1. 2008; Geschäftsnr. 05.1314).
-12)
-§ 35 Abs. 1 in der Fassung von § 61 Abs. 2 Ziff. 1 des Pensionskassengesetzes
-vom 28. 6. 2007 (wirksam seit 1. 1. 2008; Geschäftsnr. 05.1314).
-13)
-§ 35 Abs. 2 in der Fassung von § 61 Abs. 2 Ziff. 1 des Pensionskassengesetzes
-vom 28. 6. 2007 (wirksam seit 1. 1. 2008; Geschäftsnr. 05.1314).
-9)
-
-10
-
-162.100
-
-Personalgesetz
-
+3
 Die Abfindung beträgt maximal einen Jahreslohn. In Ausnahmefällen kann diese Abfindung mit Genehmigung des Regierungsrates auf
 maximal zwei Jahreslöhne erhöht werden. In der Summe der Abfindung enthalten sind auch allfällige Massnahmen zur Unterstützung einer beruflichen Neuorientierung.
-3
+1
 
 § 37.
 
@@ -723,11 +727,11 @@ und deren Entscheid nach § 43 beim Verwaltungsgericht angefochten
 werden. Der Rekurs ist innert 10 Tagen nach der Zustellung der Verfügung schriftlich anzumelden. Zudem ist binnen 30 Tagen, vom gleichen Zeitpunkt an gerechnet, eine schriftliche Rekursbegründung einzureichen. Diese Fristen sind nicht erstreckbar.
 1
 
-14)
+12)
 
 Ein Entscheid über den Entzug oder die Wiederherstellung der aufschiebenden Wirkung auf Antrag einer Partei kann nicht mittels Rekurses selbständig angefochten werden.
 3
-Die Anstellungsbehörde kann gegen einen Entscheid der Personalrekurskommission selbständig Rekurs beim Verwaltungsgericht erheben. 15)
+Die Anstellungsbehörde kann gegen einen Entscheid der Personalrekurskommission selbständig Rekurs beim Verwaltungsgericht erheben. 13)
 4
 Der Rechtsschutz vor allen Rekursinstanzen soll den Grundsatz eines raschen und einfachen Verfahrens befolgen. Das Verfahren ist
 kostenlos, ausser bei Mutwilligkeit.
@@ -752,9 +756,9 @@ vor der Personalrekurskommission vertreten lassen, wenn sie nachweisbar aus ents
 verhindert oder die Streitsache kompliziert ist.
 1
 
-14)
+12)
 
-15)
+13)
 
 § 40 Abs. 1 in der Fassung von Abschn. II Ziff. 2 des GRB vom 14. 10. 2009
 (wirksam seit 29. 11. 2009; Geschäftsnr. 08.2094).
@@ -773,13 +777,13 @@ je die Arbeitgeber- und die Arbeitnehmerschaft.
 5
 Die Personalrekurskommission trifft ihren Entscheid nach geheimer
 Beratung. Beurteilt sie eine Kündigung oder eine fristlose Auflösung
-des Arbeitsverhältnisses als widerrechtlich, so ordnet sie die Weiterbeschäftigung an. Der Entscheid wird unter kurzer Begründung den Parteien mündlich eröffnet. 16)
+des Arbeitsverhältnisses als widerrechtlich, so ordnet sie die Weiterbeschäftigung an. Der Entscheid wird unter kurzer Begründung den Parteien mündlich eröffnet. 14)
 6
 Nach der Verhandlung wird den Parteien ein Dispositiv des Entscheids zugestellt. Wird beim Verwaltungsgericht gegen den Entscheid
 Rekurs erhoben, wird die schriftliche Begründung des mündlichen
-Entscheids nachgeholt. 17)
+Entscheids nachgeholt. 15)
 7
-Nach Erhalt des begründeten Entscheids, welcher von der Personalrekurskommission zugestellt wird, hat die bzw. der Rekurrierende innert 30 Tagen beim Verwaltungsgericht die Rekursbegründung einzureichen. Diese Frist ist nicht erstreckbar. 18)
+Nach Erhalt des begründeten Entscheids, welcher von der Personalrekurskommission zugestellt wird, hat die bzw. der Rekurrierende innert 30 Tagen beim Verwaltungsgericht die Rekursbegründung einzureichen. Diese Frist ist nicht erstreckbar. 16)
 8
 Erscheint die Partei, welche Rekurs erhoben hat, unentschuldigt
 nicht zur Verhandlung, so wird das Verfahren als erledigt abgeschrieben.
@@ -790,7 +794,7 @@ Nach Abschluss der Untersuchung erstattet sie der vorgesetzten Behörde der besc
 sich die Beschwerde richtet, Parteistellung.
 4
 
-§ 42. 19)
+§ 42. 17)
 
 Regierungsrat
 
@@ -799,25 +803,25 @@ Regierungsrat
 Verwaltungsgericht
 
 Das Verwaltungsgericht ist zuständig zur Beurteilung von Rekursen
-gegen Entscheide der Personalrekurskommission. 20)
+gegen Entscheide der Personalrekurskommission. 18)
 1
 
 § 41 Abs. 5 in der Fassung des GRB vom 18. 1. 2006 (wirksam seit 1. 1. 2006,
 publiziert am 21. 1. 2006; Geschäftsnr. 04.0683).
 § 41 Abs. 6 (beigefügt durch GRB vom 18. 1. 2006, dadurch wurde der bisherige Abs. 6 zu Abs. 8) in der Fassung von Abschn. II Ziff. 2 des GRB vom 14.
 10. 2009 (wirksam seit 29. 11. 2009; Geschäftsnr. 08.2094).
-18)
+16)
 § 41 Abs. 7 (beigefügt durch GRB vom 18. 1. 2006, dadurch wurde der bisherige Abs. 7 zu Abs. 9) in der Fassung von Abschn. II Ziff. 2 des GRB vom 14.
 10. 2009 (wirksam seit 29. 11. 2009; Geschäftsnr. 08.2094).
-19)
+17)
 § 42 aufgehoben durch Abschn. II Ziff. 2 des GRB vom 14. 10. 2009 (wirksam
 seit 29. 11. 2009; Geschäftsnr. 08.2094).
-20)
+18)
 § 43 Abs. 1 in der Fassung von Abschn. II Ziff. 2 des GRB vom 14. 10. 2009
 (wirksam seit 29. 11. 2009; Geschäftsnr. 08.2094).
-16)
+14)
 
-17)
+15)
 
 13
 
@@ -838,7 +842,7 @@ VIII. Änderungsbestimmungen
 
 Aufhebung und Änderung bisherigen Rechts
 
-21)
+19)
 
 a)
 
@@ -874,12 +878,12 @@ Wirksamkeit
 
 Dieses Gesetz ist zu publizieren; es unterliegt dem Referendum.
 2
-Der Regierungsrat bestimmt nach Eintritt der Rechtskraft den Zeitpunkt der Wirksamkeit. 22)
+Der Regierungsrat bestimmt nach Eintritt der Rechtskraft den Zeitpunkt der Wirksamkeit. 20)
 1
 
 § 44 lit. b–p enthält hier nicht abgedruckte, sondern an Ort und Stelle be rücksichtigte Änderungen und Ergänzungen anderer Erlasse.
-22)
+20)
 Wirksam seit 1. 7. 2000.
-21)
+19)
 
 14
