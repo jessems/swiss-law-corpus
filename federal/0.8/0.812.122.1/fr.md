@@ -4,8 +4,8 @@ sr: "0.812.122.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/1238_1238_1238"
 title: "Convention du 16 novembre 1989 contre le dopage (avec annexe)"
 lang: "fr"
-version: "2015-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1238_1238_1238/20150101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1238_1238_1238-20150101-fr-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1238_1238_1238/20160101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1238_1238_1238-20160101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,7 @@ Approuvée par l’Assemblée fédérale le 22 septembre 19921
 Instrument de ratification déposé par la Suisse le 5 novembre 1992
 Entrée en vigueur pour la Suisse le 1er janvier 1993
 
-(Etat le 1er janvier 2015)
+(Etat le 1er janvier 2016)
 
 Préambule
 Les Etats membres du Conseil de l’Europe, les autres Etats parties à la Convention
@@ -30,9 +30,8 @@ entre ses membres afin de sauvegarder et de promouvoir les idéaux et les princi
 qui sont leur patrimoine commun et de favoriser leur progrès économique et social;
 conscients que le sport doit jouer un rôle important dans la protection de la santé,
 dans l’éducation morale et physique et dans la promotion de la compréhension internationale;
-préoccupés par l’emploi de plus en plus répandu de produits et de méthodes de
-dopage parmi les sportifs dans l’ensemble du sport et par ses conséquences pour la
-santé des pratiquants et pour l’avenir du sport;
+préoccupés par l’emploi de plus en plus répandu de produits et de méthodes de dopage parmi les sportifs dans l’ensemble du sport et par ses conséquences pour la santé
+des pratiquants et pour l’avenir du sport;
 attentifs au fait que ce problème met en danger les principes éthiques et les valeurs
 éducatives consacrés par la Charte olympique, la Charte internationale du sport et de
 l’éducation physique de l’Unesco et la Résolution (76) 41 du Comité des Ministres
@@ -115,9 +114,9 @@ sport.
 
 2
 
-Conv. contre le dopage
-
 0.812.122.1
+
+Dopage. Conv.
 
 2) Elles veillent à ce qu’il y ait application pratique de cette Convention et, en particulier, à satisfaire aux exigences de l’article 7, en confiant, le cas échéant, la mise
 en œuvre de certaines dispositions de la présente Convention à une autorité sportive
@@ -211,8 +210,8 @@ psychologique fondés sur des bases scientifiques et respectueux de l’intégri
 personne humaine.
 Art. 7
 
-Collaboration avec les organisations sportives concernant
-les mesures que celles-ci doivent prendre
+Collaboration avec les organisations sportives concernant les
+mesures que celles-ci doivent prendre
 
 1) Les Parties s’engagent à encourager leurs organisations sportives et, à travers
 celles-ci, les organisations sportives internationales, à élaborer et appliquer toutes les
@@ -226,7 +225,7 @@ a)
 
 règlements antidopage sur la base des règlements adoptés par les organisations sportives internationales compétentes;
 
-Conv. contre le dopage
+Dopage. Conv.
 
 0.812.122.1
 
@@ -347,9 +346,9 @@ s’avère nécessaire, à l’initiative du Secrétaire Général ou d’une Pa
 
 6
 
-Conv. contre le dopage
-
 0.812.122.1
+
+Dopage. Conv.
 
 6) La majorité des Parties constitue le quorum nécessaire pour tenir une réunion du
 groupe de suivi.
@@ -461,7 +460,7 @@ l’instrument de ratification, d’acceptation ou d’approbation.
 
 8
 
-Conv. contre le dopage
+Dopage. Conv.
 
 0.812.122.1
 
@@ -555,19 +554,19 @@ adhérer à celle-ci.
 
 10
 
-Conv. contre le dopage
+Dopage. Conv.
 
 0.812.122.1
 Annexe4
 
 La liste des interdictions 2015/Code mondial antidopage:
-substances et méthodes interdites en permanence
-(en et hors compétition)
+substances et méthodes interdites en permanence (en et
+hors compétition)
 
 4
 
-Cette annexe et ses mod. ne sont pas publiées ni au RO (RO 2015 413). L’annexe peut
-être obtenue auprès de l’Office fédéral du sport, 2532 Macolin
+Cette annexe n’est pas publiée au RO (RO 2016 263). Elle peut être obtenue auprès de
+l’Office fédéral du sport, 2532 Macolin
 
 11
 
@@ -779,7 +778,7 @@ RO 1995 4421, 1998 880, 1999 2857, 2000 2584, 2002 473, 2003 2371, 2004 1307,
 
 0.812.122.1
 
-Conv. contre le dopage
+Dopage. Conv.
 
 Etats parties
 
@@ -797,8 +796,8 @@ Monténégro
 Norvège
 Pays-Bas b
 Curaçao
-Partie caraïbe (Bonaire,
-Sint Eustatius et Saba)
+Partie caraïbe (Bonaire, Sint
+Eustatius et Saba)
 Sint Maarten
 Pologne
 Portugal
@@ -914,10 +913,10 @@ Ukraine
 2002
 
 * Réserves et déclarations.
-Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et
-en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies:
-http://untreaty.un.org/ ou obtenus à la Direction du droit international public (DDIP),
-Section des traités internationaux, 3003 Berne.
+Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais
+peuvent être consultés à l’adresse du site Internet des Nations Unies: http://untreaty.un.org
+ou obtenus à la Direction du droit international public (DDIP), Section des traités
+internationaux, 3003 Berne.
 a La convention ne s’applique pas au Grœnland, ni aux Iles Féroé
 b Pour le Royaume en Europe
 

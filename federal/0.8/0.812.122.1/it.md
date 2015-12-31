@@ -4,8 +4,8 @@ sr: "0.812.122.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/1238_1238_1238"
 title: "Convenzione del 16 novembre 1989 contro il doping (con all.)"
 lang: "it"
-version: "2015-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1238_1238_1238/20150101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1238_1238_1238-20150101-it-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1238_1238_1238/20160101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1238_1238_1238-20160101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,16 +20,14 @@ Approvata dall’Assemblea federale il 22 settembre 19922
 Ratificata con strumento depositato dalla Svizzera il 5 novembre 1992
 Entrata in vigore per la Svizzera il 1° gennaio 1993
 
-(Stato 1° gennaio 2015)
+(Stato 1° gennaio 2016)
 
 Preambolo
-Gli Stati membri del Consiglio d’Europa, gli altri Stati Parte della Convenzione
-culturale europea3 come pure gli altri Stati firmatari della presente Convenzione;
+Gli Stati membri del Consiglio d’Europa, gli altri Stati Parte della Convenzione culturale europea3 come pure gli altri Stati firmatari della presente Convenzione;
 considerato che lo scopo del Consiglio d’Europa è di realizzare un’unione più stretta
 tra i suoi membri al fine di salvaguardare e promuovere gli ideali e i principi che costituiscono il loro patrimonio comune e di favorire il loro progresso economico e
 sociale;
-consapevoli dell’importanza del ruolo dello sport nella tutela della salute,
-nell’educazione morale e fisica e nel promovimento della mutua comprensione internazionale;
+consapevoli dell’importanza del ruolo dello sport nella tutela della salute, nell’educazione morale e fisica e nel promovimento della mutua comprensione internazionale;
 preoccupati dall’impiego viepiù diffuso di prodotti e di metodi di doping tra gli
 sportivi in ogni tipo di sport e dalle sue conseguenze per la salute degli sportivi e per
 il futuro dello sport;
@@ -58,13 +56,11 @@ RS 0.440.1
 
 Sostanze terapeutiche. Materiale medico e di laboratorio
 
-ricordando che il Comitato dei ministri del Consiglio d’Europa ha già adottato la
-Risoluzione (67) 12 sul doping degli atleti, la raccomandazione n. R (79) 8 concernente il doping nello sport, la raccomandazione n. R (84) 19 relativa alla Carta europea contro il doping nello sport e la raccomandazione n. R (88) 12 concernente
+ricordando che il Comitato dei ministri del Consiglio d’Europa ha già adottato la Risoluzione (67) 12 sul doping degli atleti, la raccomandazione n. R (79) 8 concernente il doping nello sport, la raccomandazione n. R (84) 19 relativa alla Carta europea contro il doping nello sport e la raccomandazione n. R (88) 12 concernente
 l’istituzione di controlli antidoping senza preavviso al di fuori delle competizioni;
 ricordando la Raccomandazione n. 5 sul doping adottata dalla 2a Conferenza internazionale dei ministri e alti funzionari responsabili dell’educazione fisica e dello
 sport, organizzata dall’UNESCO a Mosca (1988);
-decisi, tuttavia, a proseguire e a rafforzare la loro cooperazione nell’intento di
-ridurre e, in seguito, eliminare il doping nello sport tenendo conto dei valori etici e
+decisi, tuttavia, a proseguire e a rafforzare la loro cooperazione nell’intento di ridurre e, in seguito, eliminare il doping nello sport tenendo conto dei valori etici e
 delle misure pratiche previste da questi strumenti,
 hanno convenuto quanto segue:
 
@@ -88,10 +84,9 @@ o di metodi di doping;
 
 b)
 
-per «classi farmacologiche di agenti dopanti o di metodi di doping»
-s’intende, fatto salvo il capoverso 2 qui sotto, le classi di agenti dopanti e di
-metodi di doping vietati dalle organizzazioni sportive internazionali competenti e figuranti nelle liste approvate dal gruppo permanente di vigilanza
-giusta l’articolo 11 capoverso 1 lettera b;
+per «classi farmacologiche di agenti dopanti o di metodi di doping» s’intende, fatto salvo il capoverso 2 qui sotto, le classi di agenti dopanti e di metodi di doping vietati dalle organizzazioni sportive internazionali competenti
+e figuranti nelle liste approvate dal gruppo permanente di vigilanza giusta
+l’articolo 11 capoverso 1 lettera b;
 
 c)
 
@@ -104,11 +99,11 @@ presente Convenzione è applicabile.
 
 2
 
-Conv. contro il doping
+0.812.122.1
+
+Doping. Conv.
 
 Art. 3
-
-0.812.122.1
 
 Coordinazione interna
 
@@ -119,23 +114,18 @@ alcune disposizioni della Convenzione ad un’autorità sportiva del governo o a
 non governativa designata a tal fine, oppure ad un’organizzazione sportiva.
 Art. 4
 
-Misure destinate a limitare la disponibilità e l’uso di agenti
-e di metodi dopanti proibiti
+Misure destinate a limitare la disponibilità e l’uso di agenti e di metodi dopanti proibiti
 
 (1) Le parti adottano, a seconda dei casi, una legislazione, regolamenti o misure
 amministrative atte a ridurre la disponibilità (e segnatamente disposizioni destinate a
-controllare la circolazione, la detenzione, l’importazione, la distribuzione e la
-vendita) come pure l’impiego nello sport di agenti e metodi dopanti proibiti e, in
-particolare, di steroidi anabolizzanti.
+controllare la circolazione, la detenzione, l’importazione, la distribuzione e la vendita) come pure l’impiego nello sport di agenti e metodi dopanti proibiti e, in particolare, di steroidi anabolizzanti.
 (2) A tal fine le Parti o, se del caso, le organizzazioni non governative competenti
 subordinano i criteri per la fornitura di sovvenzioni pubbliche alle organizzazioni
 sportive all’applicazione effettiva, da parte di queste ultime, delle norme antidoping.
 (3) Inoltre, le Parti:
 a)
 
-aiutano le loro organizzazioni sportive a finanziare i controlli e le analisi
-antidoping, sia mediante sovvenzioni o sussidi diretti, sia tenendo conto del
-costo di tali controlli e analisi nel fissare l’ammontare globale delle sovvenzioni o dei sussidi da concedere a queste organizzazioni;
+aiutano le loro organizzazioni sportive a finanziare i controlli e le analisi antidoping, sia mediante sovvenzioni o sussidi diretti, sia tenendo conto del costo di tali controlli e analisi nel fissare l’ammontare globale delle sovvenzioni o dei sussidi da concedere a queste organizzazioni;
 
 b)
 
@@ -145,9 +135,7 @@ nello sport, e ciò durante il periodo della loro sospensione;
 
 c)
 
-promuovono e, se del caso, facilitano l’esecuzione, da parte dello loro
-organizzazioni sportive, dei controlli antidoping richiesti dalle competenti
-organizzazioni sportive internazionali, sia durante che al di fuori delle competizioni; e
+promuovono e, se del caso, facilitano l’esecuzione, da parte dello loro organizzazioni sportive, dei controlli antidoping richiesti dalle competenti organizzazioni sportive internazionali, sia durante che al di fuori delle competizioni; e
 
 d)
 
@@ -186,8 +174,7 @@ prendere le misure adeguate per ingaggiare e conservare, formare e riqualificare
 
 b)
 
-intraprendere appropriati programmi di ricerca e di sviluppo sugli agenti
-dopanti e sui metodi impiegati o presumibilmente utilizzati a fini di doping
+intraprendere appropriati programmi di ricerca e di sviluppo sugli agenti dopanti e sui metodi impiegati o presumibilmente utilizzati a fini di doping
 nello sport, come pure negli ambiti della biochimica e della farmacologia
 analitica, per perseguire una migliore comprensione delle conseguenze delle
 differenti sostanze sull’organismo umano e dei loro effetti sulle prestazioni
@@ -213,18 +200,16 @@ le organizzazioni sportive regionali, nazionali e internazionali interessate, ri
 relative all’elaborazione di programmi d’allenamento fisiologico e psicologico poggianti su criteri scientifici tutelanti l’integrità della persona umana.
 Art. 7
 
-Collaborazione con le organizzazioni sportive in materia
-di provvedimenti da attuare
+Collaborazione con le organizzazioni sportive in materia di provvedimenti da attuare
 
 (1) Le Parti s’impegnano ad incoraggiare le loro organizzazioni sportive e, mediante
-queste, le organizzazioni sportive internazionali, ad elaborare e applicare tutte le
-misure appropriate di loro competenza per lottare contro il doping nello sport.
+queste, le organizzazioni sportive internazionali, ad elaborare e applicare tutte le misure appropriate di loro competenza per lottare contro il doping nello sport.
 (2) A tal fine incoraggiano le loro organizzazioni sportive a chiarire e armonizzare i
 loro diritti, obblighi e rispettivi doveri, in particolare mediante l’armonizzazione:
 
 4
 
-Conv. contro il doping
+Doping. Conv.
 
 0.812.122.1
 
@@ -245,17 +230,14 @@ dei loro metodi di controllo antidoping;
 d)
 
 delle loro procedure disciplinari, mediante l’applicazione dei principi riconosciuti a livello internazionale della giustizia naturale e garantendo il rispetto
-dei diritti fondamentali degli sportivi sospettati. Tali principi sono
-segnatamente i seguenti:
+dei diritti fondamentali degli sportivi sospettati. Tali principi sono segnatamente i seguenti:
 i) l’organo incaricato dell’istruzione dev’essere distinto dall’organo disciplinare,
 ii) le persone sospettate hanno diritto ad un processo equo e ad essere assistite o rappresentate,
-iii) devono esservi disposizioni chiare ed applicabili praticamente che
-permettano di fare appello contro ogni sentenza;
+iii) devono esservi disposizioni chiare ed applicabili praticamente che permettano di fare appello contro ogni sentenza;
 
 e)
 
-delle loro procedure d’applicazione di sanzioni effettive ai responsabili, medici, veterinari, allenatori, fisioterapisti e altri responsabili o complici di
-infrazioni ai regolamenti antidoping da parte degli sportivi;
+delle loro procedure d’applicazione di sanzioni effettive ai responsabili, medici, veterinari, allenatori, fisioterapisti e altri responsabili o complici di infrazioni ai regolamenti antidoping da parte degli sportivi;
 
 f)
 
@@ -272,8 +254,7 @@ essere effettuati in modo uguale per tutti gli sportivi e dovranno comprendere t
 
 b)
 
-concludere, con le organizzazioni sportive di altri Paesi, accordi che permettano di sottoporre uno sportivo che si allena in uno di questi Paesi a test
-praticati da un ente di controllo antidoping abilitato di quel Paese;
+concludere, con le organizzazioni sportive di altri Paesi, accordi che permettano di sottoporre uno sportivo che si allena in uno di questi Paesi a test praticati da un ente di controllo antidoping abilitato di quel Paese;
 
 c)
 
@@ -310,8 +291,7 @@ sportive.
 (2) Le Parti s’impegnano a:
 a)
 
-incoraggiare le loro organizzazioni sportive ad operare a favore dell’applicazione delle disposizioni della presente Convenzione in seno a tutte le organizzazioni sportive internazionali a cui esse sono affiliate, segnatamente
-rifiutando di omologare i primati mondiali o regionali che non sono corredati
+incoraggiare le loro organizzazioni sportive ad operare a favore dell’applicazione delle disposizioni della presente Convenzione in seno a tutte le organizzazioni sportive internazionali a cui esse sono affiliate, segnatamente rifiutando di omologare i primati mondiali o regionali che non sono corredati
 di risultati negativi di un test antidoping autentificato;
 
 b)
@@ -323,16 +303,12 @@ c)
 
 istituire una cooperazione bilaterale e multilaterale tra i loro organismi, autorità e organizzazioni competenti, per raggiungere, anche sul piano internazionale, gli obiettivi menzionati all’articolo 4 capoverso 1.
 
-(3) Le Parti che dispongono di laboratori creati o funzionanti conformemente ai
-criteri definiti all’articolo 5, s’impegnano ad aiutare le altre Parti ad acquisire l’esperienza, la competenza e i procedimenti tecnici necessari per creare i loro propri laboratori.
+(3) Le Parti che dispongono di laboratori creati o funzionanti conformemente ai criteri definiti all’articolo 5, s’impegnano ad aiutare le altre Parti ad acquisire l’esperienza, la competenza e i procedimenti tecnici necessari per creare i loro propri laboratori.
 Art. 9
 
 Comunicazione d’informazioni
 
-Ogni Parte trasmette al Segretario Generale del Consiglio d’Europa, in una delle
-lingue ufficiali del Consiglio d’Europa, tutte le informazioni pertinenti relative alle
-misure legislative o di altra natura che avrà preso nell’intento di conformarsi alle
-disposizioni della presente Convenzione.
+Ogni Parte trasmette al Segretario Generale del Consiglio d’Europa, in una delle lingue ufficiali del Consiglio d’Europa, tutte le informazioni pertinenti relative alle misure legislative o di altra natura che avrà preso nell’intento di conformarsi alle disposizioni della presente Convenzione.
 Art. 10
 
 Gruppo permanente di vigilanza
@@ -352,9 +328,9 @@ Convenzione. In seguito, si riunisce ogni qual volta ciò sia necessario, su ini
 del Segretario generale o di una Parte.
 6
 
-Conv. contro il doping
-
 0.812.122.1
+
+Doping. Conv.
 
 (6) La maggioranza delle Parti costituisce il quorum necessario per la tenuta di una
 seduta del gruppo.
@@ -371,11 +347,10 @@ rivedere in permanenza le disposizioni della presente Convenzione ed esaminare l
 b)
 
 approvare la lista, ed ogni eventuale revisione, delle classi farmacologiche di
-agenti dopanti e di metodi di doping proibiti dalle organizzazioni sportive
-internazionali competenti menzionate all’articolo 2 capoversi 1 e 2, come
-pure i criteri di abilitazione dei laboratori, ed eventuali revisioni, adottati
-dalle medesime organizzazioni, menzionate all’articolo 5 capoverso 1 lettera
-a e fissare la data dell’entrata in vigore delle decisioni prese;
+agenti dopanti e di metodi di doping proibiti dalle organizzazioni sportive internazionali competenti menzionate all’articolo 2 capoversi 1 e 2, come pure
+i criteri di abilitazione dei laboratori, ed eventuali revisioni, adottati dalle
+medesime organizzazioni, menzionate all’articolo 5 capoverso 1 lettera a e
+fissare la data dell’entrata in vigore delle decisioni prese;
 
 c)
 
@@ -420,8 +395,7 @@ una Parte, dal Comitato dei Ministri del Consiglio d’Europa o dal gruppo perma
 Sostanze terapeutiche. Materiale medico e di laboratorio
 
 (2) Ogni proposta d’emendamento è comunicata dal Segretario generale del Consiglio d’Europa agli Stati menzionati all’articolo 14 e ad ogni Stato che ha aderito o
-che è stato invitato ad aderire alla presente Convenzione giusta le disposizioni
-dell’articolo 16.
+che è stato invitato ad aderire alla presente Convenzione giusta le disposizioni dell’articolo 16.
 (3) Ogni emendamento proposto da una Parte o dal Comitato dei Ministri è comunicato al gruppo permanente di vigilanza almeno due mesi prima della riunione in
 cui l’emendamento deve essere esaminato. Se del caso, il gruppo permanente sottopone al Comitato dei ministri il suo parere concernente l’emendamento proposto
 dopo aver consultato le competenti organizzazioni sportive.
@@ -444,8 +418,7 @@ firma senza riserva di ratifica, d’accettazione o d’approvazione, o
 
 b)
 
-firma con riserva di ratifica, d’accettazione o d’approvazione, seguita da
-ratifica, accettazione o approvazione.
+firma con riserva di ratifica, d’accettazione o d’approvazione, seguita da ratifica, accettazione o approvazione.
 
 (2) Gli strumenti di ratifica, d’accettazione o d’approvazione saranno depositati
 presso il Segretario Generale del Consiglio d’Europa.
@@ -453,13 +426,13 @@ Art. 15
 (1) La Convenzione entrerà in vigore il primo giorno del mese che segue lo scadere
 del periodo di un mese dopo la data in cui cinque Stati, di cui almeno quattro membri del Consiglio d’Europa, avranno espresso il loro accordo ad essere vincolati dalla
 Convenzione giusta le disposizioni dell’articolo 14.
-(2) Per ogni Stato firmatario che esprimerà ulteriormente il proprio accordo ad
-essere vincolato dalla Convenzione, questa entrerà in vigore il primo giorno del
-mese che segue lo scadere del periodo di un mese dopo la data della firma o del deposito dello strumento di ratifica, d’accettazione o d’approvazione.
+(2) Per ogni Stato firmatario che esprimerà ulteriormente il proprio accordo ad essere vincolato dalla Convenzione, questa entrerà in vigore il primo giorno del mese
+che segue lo scadere del periodo di un mese dopo la data della firma o del deposito
+dello strumento di ratifica, d’accettazione o d’approvazione.
 
 8
 
-Conv. contro il doping
+Doping. Conv.
 
 0.812.122.1
 
@@ -467,8 +440,7 @@ Art. 16
 (1) Dopo l’entrata in vigore della presente Convenzione, il Comitato dei ministri del
 Consiglio d’Europa, dopo aver consultato le Parti, potrà invitare ogni Stato non
 membro ad aderire alla Convenzione, mediante una decisione presa a maggioranza
-prevista dall’articolo 20 lettera d dello Statuto del Consiglio d’Europa4 e all’unanimità dei rappresentanti degli Stati contraenti che dispongono di un seggio nel
-Comitato.
+prevista dall’articolo 20 lettera d dello Statuto del Consiglio d’Europa4 e all’unanimità dei rappresentanti degli Stati contraenti che dispongono di un seggio nel Comitato.
 (2) Per ogni Stato aderente, la Convenzione entrerà in vigore il primo giorno del
 mese che segue lo scadere del periodo di un mese dopo la data di deposito dello
 strumento d’adesione presso il Segretario Generale del Consiglio d’Europa.
@@ -476,21 +448,19 @@ Art. 17
 (1) Ogni Stato può, al momento della firma o al momento del deposito del suo strumento di ratifica, d’accettazione, d’approvazione o di adesione, designare il o i territori ai quali si applicherà la Convenzione.
 (2) In qualsiasi momento ulteriore, ogni Stato può, mediante dichiarazione all’attenzione del Segretario Generale del Consiglio d’Europa, estendere l’applicazione della
 presente Convenzione a qualsiasi altro territorio designato nella dichiarazione. Per
-questo territorio, la Convenzione entrerà in vigore il primo giorno del mese che
-segue lo scadere del periodo di un mese dopo la data di ricezione di detta dichiarazione da parte del Segretario Generale.
-(3) Qualsiasi dichiarazione formulata in virtù dei due paragrafi precedenti potrà
-essere ritirata, per quanto concerne qualsiasi territorio designato in detta dichiarazione, mediante notifica all’attenzione del Segretario Generale. Il ritiro avrà effetto il
-primo giorno del mese che segue lo scadere del periodo di sei mesi dopo la data di
-ricezione della notifica da parte del Segretario Generale.
+questo territorio, la Convenzione entrerà in vigore il primo giorno del mese che segue lo scadere del periodo di un mese dopo la data di ricezione di detta dichiarazione
+da parte del Segretario Generale.
+(3) Qualsiasi dichiarazione formulata in virtù dei due paragrafi precedenti potrà essere ritirata, per quanto concerne qualsiasi territorio designato in detta dichiarazione,
+mediante notifica all’attenzione del Segretario Generale. Il ritiro avrà effetto il primo
+giorno del mese che segue lo scadere del periodo di sei mesi dopo la data di ricezione della notifica da parte del Segretario Generale.
 Art. 18
-(1) Ogni Parte può, in qualsiasi momento, denunciare la presente Convenzione
-inviando una notifica all’attenzione del Segretario Generale del Consiglio d’Europa.
+(1) Ogni Parte può, in qualsiasi momento, denunciare la presente Convenzione inviando una notifica all’attenzione del Segretario Generale del Consiglio d’Europa.
 (2) La denuncia ha effetto il primo giorno del mese che segue lo scadere del periodo
 di sei mesi dopo la data di ricezione della notifica da parte del Segretario Generale.
 Art. 19
 Il Segretario Generale del Consiglio d’Europa notifica alle Parti e agli altri Stati
-membri del Consiglio d’Europa, agli altri Stati Parte alla Convenzione culturale
-europea, agli Stati che hanno partecipato all’elaborazione della presente Convenzione e ad ogni Stato che vi ha aderito o che è stato invitato ad aderire:
+membri del Consiglio d’Europa, agli altri Stati Parte alla Convenzione culturale europea, agli Stati che hanno partecipato all’elaborazione della presente Convenzione e
+ad ogni Stato che vi ha aderito o che è stato invitato ad aderire:
 
 4
 
@@ -539,8 +509,7 @@ data in cui la denuncia ha effetto;
 
 i)
 
-ogni altro atto, notifica o comunicazione che si riferisce alla presente
-Convenzione.
+ogni altro atto, notifica o comunicazione che si riferisce alla presente Convenzione.
 
 In fede di che, i sottoscritti plenipotenziari hanno firmato la presente Convenzione.
 Fatto a Strasburgo il 16 novembre 1989 in francese e in inglese, i due testi fanno
@@ -553,18 +522,18 @@ aderirvi.
 
 10
 
-Conv. contro il doping
+Doping. Conv.
 
 0.812.122.1
 Allegato5
 
-Elenco dei divieti 2015/Codice mondiale contro il doping: agenti
+Elenco dei divieti 2016/Codice mondiale contro il doping: agenti
 dopanti e metodi di doping vietati in permanenza (in e fuori
 competizione)
 
 5
 
-L’all. non è pubblicato nella RU (RU 2015 413). L’all. è ottenibile presso l’Ufficio
+L’all. non è pubblicato nella RU (RU 2016 263). L’all. è ottenibile presso l’Ufficio
 federale dello sport, 2532 Macolin.
 
 11
@@ -768,7 +737,7 @@ DFAE (www.dfae.admin.ch/trattati).
 
 0.812.122.1
 
-Conv. contro il doping
+Doping. Conv.
 
 Stati partecipanti
 
@@ -778,6 +747,8 @@ Dichiarazione di
 successione (S)
 Firmato senza riserva
 di ratificazione (F)
+
+Entrata in vigore
 
 Malta
 Paesi Bassi* b
@@ -885,24 +856,17 @@ Ungheria
 1° marzo
 1990
 
-*
-
-a
-b
-
-Entrata in vigore
-
 2012
 1000
 2009
 
-Riserve e dichiarazioni.
+* Riserve e dichiarazioni.
 Le riserve e le dichiarazioni non sono pubblicate nella RU. Il testo, in francese e inglese,
 può essere consultato sul sito Internet del Consiglio d’Europa: http://conventions.coe.int
 oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione
 Trattati internazionali, 3003 Berna.
-Non si applica alle isole Färoer né alla Groenlandia.
-Per il Regno in Europa.
+a Non si applica alle isole Färoer né alla Groenlandia.
+b Per il Regno in Europa.
 
 13
 
