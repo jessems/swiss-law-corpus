@@ -3,54 +3,56 @@ jurisdiction: "BL"
 number: "185"
 title: "Finanzausgleichsgesetz"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/11238/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/11251/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2942"
 format: "pdf"
 ---
 
-185
-
 1
 
-Finanzausgleichsgesetz (FAG)
-Vom 25. Juni 2009 (Stand 1. Januar 2015)
+185
 
+Finanzausgleichsgesetz (FAG)
+Vom 25. Juni 2009 (Stand 1. Januar 2016)
 Der Landrat des Kantons Basel-Landschaft,
 gestützt auf § 135 der Kantonsverfassung vom 17. Mai 19841),
 beschliesst:2)
 
-1 Allgemeine Bestimmung
+1 Allgemeine Bestimmungen *
 § 1
 Zweck
 1
 Dieses Gesetz hat zum Zweck, ausgewogene Verhältnisse in der Steuerbelastung sowie in den Leistungen der Einwohnergemeinden zu gewährleisten.
 2
-Es ist laufend auf seine Wirksamkeit hin zu prüfen.
-§ 2
+Es ist regelmässig auf seine Effektivität und seine Effizienz hin zu überprüfen. *
+§ 2*
 Regelungsbereich
 1
-Dieses Gesetz regelt
+Dieses Gesetz regelt:
 a.
-den Finanzausgleich unter den Einwohnergemeinden,
+den jährlichen Ressourcenausgleich unter den Einwohnergemeinden;
 b.
-die Äufnung des Ausgleichsfonds durch die Einwohnergemeinden sowie
-die Beiträge daraus an die Einwohnergemeinden,
+die Härtebeiträge an die Einwohnergemeinden;
 c.
-die Abgeltung von Sonderlasten der Einwohnergemeinden durch den
-Kanton.
-§ 3
-Konsultativkommission
+die jährliche Lastenabgeltung an die Einwohnergemeinden;
+d.
+die Kompensationsleistungen zwischen dem Kanton und den Einwohnergemeinden;
+e.
+die Übergangsbeiträge an die Einwohnergemeinden.
+§ 2a *
+Ausgleichsfonds
 1
-Der Regierungsrat setzt eine Konsultativkommission «Aufgabenteilung und
-Finanzausgleich» ein.
+Es besteht ein kantonaler Fonds für Teile des Ressourcenausgleichs, für die
+Härtebeiträge und für die Übergangsbeiträge (kurz: Ausgleichsfonds).
 2
-Die Kommission ist aus Vertreterinnen und Vertretern der Verwaltung und der
-Gemeinden zusammengesetzt und berät zuhanden des Regierungsrats Fragen
-der Aufgabenteilung zwischen dem Kanton und den Gemeinden sowie des Finanzausgleichs unter den Gemeinden.
-
+Alle Einwohnergemeinden entrichten jährlich einen Beitrag nach Massgabe
+der Einwohnerzahl in den Ausgleichsfonds. Der Beitrag wird jährlich vom Regierungsrat nach Massgabe des zu erwartenden Bedarfs festgelegt.
+3
+Der Regierungsrat legt den Höchstbetrag des Beitrags in der Verordnung fest.
+Er berücksichtigt dabei die Empfehlungen der Konsultativkommission.
 1) GS 29.276, SGS 100
-2) Vom Landrat mit Vierfünftelmehr beschlossen. Referendumsfrist unbenützt abgelaufen am 27. August 2009.
+2) Vom Landrat mit 4/5-Mehr beschlossen. Referendumsfrist unbenützt abgelaufen am 27. August 2009.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -60,138 +62,126 @@ GS 36.1176
 
 185
 
-2 Finanzausgleich
+§ 3*
+Konsultativkommission
+1
+Der Regierungsrat setzt eine Konsultativkommission «Aufgabenteilung und
+Finanzausgleich» (kurz: Konsultativkommission) ein.
+2
+Die Konsultativkommission ist aus Vertreterinnen und Vertretern der Verwaltung und der Gemeinden zusammengesetzt und gibt Empfehlungen zu Fragen
+des Finanzausgleichs sowie zur Aufgabenteilung zwischen Kanton und
+Gemeinden ab.
+
+2 Ressourcenausgleich *
 § 4
 Definitionen
 1
-Der fiktive Einkommenssteuerfuss ist die Summe der Einkommenssteuererträge der Einwoh-nergemeinden geteilt durch die Summe ihrer auf 100% hochgerechneten Einkommenssteuerer-träge.
+Der fiktive Einkommenssteuerfuss ist die Summe der Einkommenssteuererträge der Einwohnergemeinden geteilt durch die Summe ihrer auf 100% hochgerechneten Einkommenssteuererträge.
 2
 Der fiktive Vermögenssteuerfuss sowie die fiktiven Ertrags- und Kapitalsteuersätze sind analog zum fiktiven Einkommenssteuerfuss definiert.
 3
 Die Steuerkraft einer Einwohnergemeinde ist die Summe ihrer mit den fiktiven
-Steuerfüssen und -sätzen umgerechneten Steuererträge geteilt durch ihre Einwohnerzahl.
+Steuerfüssen und -sätzen umgerechneten Steuererträge geteilt durch ihre
+Einwohnerzahl.
 4
-Das Ausgleichsniveau ist 93,5% des Dreijahresdurchschnitts der Steuerkräfte
-aller Einwohnergemeinden.
-§ 5
+…*
+§ 5*
 Horizontaler Ausgleich
 1
-Die Einwohnergemeinden, deren Steuerkraft über dem Ausgleichsniveau
-liegt, leisten Beiträge an diejenigen Einwohnergemeinden, deren Steuerkraft
-darunter liegt.
+Einwohnergemeinden, deren Steuerkraft über einem bestimmten Ausgleichsniveau liegt (kurz: Gebergemeinden), leisten Beiträge in den horizontalen Ausgleich an Einwohnergemeinden, deren Steuerkraft darunter liegt (kurz: Empfängergemeinden).
 2
-Die Höhe des Beitrags an eine Einwohnergemeinde entspricht der Differenz
-ihrer Steuerkraft zum Ausgleichsniveau multipliziert mit ihrer Einwohnerzahl.
-Vorbehalten bleibt § 6 Absatz 3 Satz 2. *
+Der Regierungsrat legt in der Verordnung die Höhe des Ausgleichsniveaus
+fest. Er berücksichtigt dabei die Empfehlung der Konsultativkommission. *
 3
-Die Höhe des Beitrags gemäss Absatz 2 wird vermindert, wenn der effektive
-Einkommenssteuerfuss unter dem Durchschnitt derjenigen der leistenden Einwohnergemeinden (kurz: Durchschnittssteuerfuss) liegt. Die Verminderung entspricht der Differenz zwischen dem effektiven Steuerertrag und demjenigen,
-der mit dem Durchschnittssteuerfuss erzielt würde.
-§ 6
-Beitragsleistung
+Das Ausgleichsniveau gilt jeweils für 3 Jahre, erstmals für die Jahre 2016 bis
+2018.
+§ 6*
+Gebergemeinden
 1
-Die beitragsleistenden Einwohnergemeinden tragen die Summe der ausgerichteten Beiträge anteilsmässig nach Massgabe ihrer Steuerkraft multipliziert
-mit ihrer Einwohnerzahl.
+Die Gebergemeinden leisten als Beitrag 15% ihrer Steuerkraft (kurz: Abschöpfungssatz) multipliziert mit ihrer Einwohnerzahl. Vorbehalten bleibt Absatz 2.
 2
-Der Pro-Kopf-Anteil einer beitragsleistenden Einwohnergemeinde darf nicht
-mehr als 80% der Differenz zwischen ihrer Steuerkraft und dem Ausgleichsniveau betragen. Übersteigende Teile tragen die übrigen beitragsleistenden Einwohnergemeinden anteilsmässig nach Massgabe ihrer Steuerkraft multipliziert
-mit ihrer Einwohnerzahl.
-
+Ist der Abschöpfungssatz grösser als 60% der Differenz zwischen ihrer Steuerkraft und dem Ausgleichsniveau, leistet die Gebergemeinde als Beitrag 60%
+dieser Differenz multipliziert mit ihrer Einwohnerzahl.
+3
+…*
 * Änderungstabellen am Schluss des Erlasses
 
 GS 36.1176
-
-3
 
 185
 
 3
 
-Damit es bei keiner der beitragleistenden Einwohnergemeinden zu einer über
-Gebühr liegenden Abschöpfung der vorhandenen Steuerkraft kommt, darf der
-Pro-Kopf-Anteil der beitragleistenden Einwohnergemeinden nicht mehr als
-einen in der Verordnung festgelegten Prozentsatz von höchstens 17% ihrer
-Steuerkraft betragen. Übersteigende Teile tragen die beitragsempfangenden
-Einwohnergemeinden anteilsmässig nach Massgabe ihrer Einwohnerzahl,
-höchstens jedoch im Umfang der Differenz zwischen dem Ausgleichsniveau
-und ihrer Steuerkraft multipliziert mit ihrer Einwohnerzahl. *
-§ 7
-Zusatzbeiträge
+§ 6a *
+Empfängergemeinden
 1
-Die 36 Einwohnergemeinden mit der tiefsten Steuerkraft erhalten Zusatzbeiträge für einen zusätzlichen Ausgleich.
+Die Empfängergemeinden erhalten die Summe der Beiträge gemäss § 6. Vorbehalten bleibt Absatz 2.
 2
-Die Höhe des Zusatzbeitrags richtet sich nach der Steuerkraft multipliziert mit
-der Einwohnerzahl. Der Regierungsrat regelt die Einzelheiten; er kann Steuerkraftkategorien bilden.
-3
-Einwohnergemeinden gemäss Absatz 1, deren effektiver Einkommenssteuerfuss unter dem Durchschnittssteuerfuss liegt, erhalten keinen Zusatzbeitrag.
-§ 8
-Einzelbeitrag
+Ist die Summe kleiner oder grösser als die Differenz der Steuerkraft der Empfängergemeinden zum Ausgleichsniveau multipliziert mit ihrer Einwohnerzahl,
+erhalten die Empfängergemeinden einen zusätzlichen bzw. einen reduzierten
+Beitrag.
+§ 6b *
+Zusatz, Reduktion, Ausgleichsfonds
 1
-Eine Einwohnergemeinde erhält einen Einzelbeitrag, wenn sie sonst alle oder
-einzelne ihrer Aufgaben nur bei einer unzumutbaren Belastung erfüllen könnte.
+Der zusätzliche Beitrag beträgt pro Einwohner höchstens die Differenz bis
+zum Ausgleichsniveau und ist zudem bei demjenigen Wert begrenzt, der einem
+Abschöpfungssatz von 17% entsprechen würde. Er wird dem Ausgleichsfonds
+entnommen.
+2
+Die Reduktion des Beitrags pro Einwohner entspricht der Differenz bis zum
+Ausgleichsniveau. Sie wird in den Ausgleichsfonds eingelegt.
+§ 7*
+
+…
+
+2bis Härtebeitrag *
+§ 8
+Härtebeitrag *
+1
+Eine Einwohnergemeinde erhält einen Härtebeitrag aus dem Ausgleichsfonds, wenn sie sonst alle oder einzelne ihrer Aufgaben nur bei einer unzumutbaren Belastung erfüllen könnte. *
 2
 Voraussetzungen für die Beitragsausrichtung sind eine angemessene Ausschöpfung der Eigenfinanzierungsmöglichkeiten sowie ein gemäss der
 Gemeindefinanzverordnung geführtes Rechnungswesen.
-§ 9
-Ausgleichsfonds
-1
-Alle Einwohnergemeinden entrichten jährlich einen Beitrag nach Massgabe
-ihrer Einwohnerzahl in einen kantonalen Fonds (kurz: Ausgleichsfonds).
-2
-Der Regierungsrat legt den Beitrag jährlich nach Massgabe des zu erwartenden Bedarfs fest. Der Beitrag darf 30 Fr. pro Einwohnerin oder Einwohner nicht
-übersteigen.
-3
-Aus dem Ausgleichsfonds werden die Zusatz- und die Einzelbeiträge ausgerichtet.
+§ 9*
 
-3 Sonderlasten
-§ 10
-Grundsatz
+…
+
+3 Lastenabgeltung *
+§ 10 *
+
+…
+
+§ 11 *
+Bildung
 1
-Der Kanton gilt den Einwohnergemeinden einzelne ihrer Lasten ab, sofern
-diese überdurchschnittlich hoch sind (kurz: Sonderlasten).
+Einwohnergemeinden, die eine überdurchschnittliche Bildungslast aufweisen,
+erhalten eine Lastenabgeltung für die Bildung.
 * Änderungstabellen am Schluss des Erlasses
 
 GS 36.1176
 
-4
-
 185
 
+4
+
+Die Berechnung der Lastenabgeltung richtet sich nach:
+a.
+der gewichteten Kindergarten- und Primarschülerzahl gemessen an der
+Einwohnerzahl sowie
+b.
+der Bevölkerungsdichte und der geographischen Lage.
+c.
+…
+3
+…
 2
 
-Für folgende Bereiche werden Sonderlasten abgegolten:
-a.
-Bildung,
-b.
-Sozialhilfe,
-c.
-Nicht-Siedlungsfläche,
-d.
-kumulierte Sonderlasten.
-§ 11
-Bildung
-1
-Einwohnergemeinden, die gemessen an ihrer Einwohnerzahl eine grössere,
-gewichtete Anzahl Kindergarten- und Primarschülerinnen und -schüler aufweisen als der entsprechende kantonale Durchschnitt, erhalten einen Beitrag als
-Sonderlastabgeltung für die Bildung.
-2
-Die gewichtete Anzahl ist die Summe
-a.
-der einfachen Anzahl der deutschsprachigen Schülerinnen und Schüler
-im Kindergarten und in Regelklassen,
-b.
-der eineinhalbfachen Anzahl der fremdsprachigen Schülerinnen und
-Schüler im Kindergarten und in Regelklassen, und
-c.
-der zweifachen Anzahl der Schülerinnen und Schüler mit besonderer Indikation in Regelklassen sowie der Schülerinnen und Schüler in Einführungs- oder Kleinklassen.
-3
-Der Beitrag richtet sich nach der gewichteten Anzahl Schülerinnen oder Schüler über dem kantonalen Durchschnitt.
 § 12
 Sozialhilfe
 1
 Einwohnergemeinden, deren Sozialindex höher ist als der kantonale, mit den
 Einwohnerzahlen gewichtete Durchschnitt der Sozialindices, erhalten einen
-Beitrag als Sonderlastabgeltung für die Sozialhilfe.
+Beitrag als Lastenabgeltung für die Sozialhilfe. *
 2
 Der Beitrag richtet sich nach der Anzahl Indexpunkte über dem kantonalen
 Durchschnitt.
@@ -201,38 +191,35 @@ Der Regierungsrat regelt die Definition des Sozialindex'.
 Nicht-Siedlungsfläche
 1
 Einwohnergemeinden, deren Anteil Nicht-Siedlungsfläche an der Gesamtfläche grösser ist als der entsprechende kantonale Durchschnitt, erhalten einen
-Beitrag als Sonderlastabgeltung für die Nicht-Siedlungsfläche.
+Beitrag als Lastenabgeltung für die Nicht-Siedlungsfläche. *
 2
 Der Beitrag richtet sich nach der Fläche über dem kantonalen Durchschnitt.
-§ 14
-Berechnung
+§ 14 *
+Gesamtbetrag, Berechnung
 1
-Der Regierungsrat regelt die Berechnungsgrundlagen und Berechnungsweisen der Beiträge gemäss den §§ 11-13.
+Als Beiträge gemäss den §§ 11 bis 13 werden insgesamt CHF 22,68 Millionen ausgeschüttet.
 2
-Er orientiert sich dabei an empirischen Grenz- oder Durchschnittskosten.
+Der Regierungsrat legt in der Verordnung für die §§ 11 bis 13 fest:
+a.
+die Aufteilung der CHF 22,68 Millionen auf die einzelnen Lastenabgeltungen unter Berücksichtigung der Empfehlungen der Konsultativkommission;
+b.
+die Berechnungsgrundlagen und Berechnungsweisen der Lastenabgeltungen.
+§ 15 *
+
+…
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 36.1176
 
-5
-
 185
 
-§ 15
-Kumulierte Sonderlasten
-1
-Einwohnergemeinden, deren Summe der Sonderlasten gemäss den §§ 11-13
-90% oder mehr des entsprechenden kantonalen Durchschnitts beträgt, erhalten einen Beitrag als Abgeltung für die kumulierten Sonderlasten.
-2
-Der Beitrag richtet sich nach der Anzahl Prozentpunkte über 90% des kantonalen Durchschnitts und bemisst sich anteilsmässig an der Summe gemäss
-Absatz 3.
-3
-Die Summe der auszurichtenden Beiträge beträgt 20% der Summe der gemäss den §§ 11-14 berechneten Abgeltungen. Die für diese Abgeltungen auszurichtenden Beiträge werden anteilsmässig vermindert.
-
+5
 4 Kompensationsleistungen *
+
 § 15a * Leistung der Einwohnergemeinden
 1
-Zur Kompensation der Aufgabenverschiebungen «Realschulbautenübernahme» und «Kindes- und Erwachsenenschutzbehörde» leisten die Einwohnergemeinden dem Kanton jährlich 7'550'000 Franken. *
+Zur Kompensation der Aufgabenverschiebungen «Realschulbautenübernahme» und «Kindes- und Erwachsenenschutzbehörde» leisten die Einwohnergemeinden dem Kanton jährlich CHF 7'550'000. *
 a. * …
 b. * …
 c. * …
@@ -245,20 +232,39 @@ Der einzelne Gemeindeanteil richtet sich nach der Einwohnerzahl.
 Zur Kompensation der Aufgabenverschiebung «6. Primarschuljahr» leistet der
 Kanton den Einwohnergemeinden:
 a.
-im Jahr 2015 14'537'500 Franken,
+im Jahr 2015 CHF 14'537'500,
 b.
-in den folgenden Jahren jährlich 34'890'000 Franken.
+in den folgenden Jahren jährlich CHF 34'890'000.
 2
 Der Anteil einer Einwohnergemeinde richtet sich nach deren Anzahl Primarschülerinnen und -schüler.
+§ 15c * Leistungen des Kantons, Ergänzungsleistungen
+1
+Zur Kompensation der Aufgabenverschiebung «EL-AHV/EL-IV» leistet der
+Kanton den Einwohnergemeinden jährlich CHF 14,3 Millionen.
+2
+Der einzelne Gemeindeanteil richtet sich nach der Einwohnerzahl.
 
 5 Schlussbestimmungen
 § 16
 Änderung des Gesetzes über den öffentlichen Verkehr
 1
-Das Gesetz vom 18. April 1985 1) zur Förderung des öffentlichen Verkehrs
-wird wie folgt geändert: ...2)
-1) GS 29.89, SGS 480
-2) GS 36.1180
+Das Gesetz vom 18. April 19851) zur Förderung des öffentlichen Verkehrs
+wird wie folgt geändert: ... 2)
+§ 17
+Änderung des Ergänzungsleistungsgesetzes
+1
+Das Ergänzungsleistungsgesetz vom 15. Februar 1973 3) zur AHV und zur IV
+wird wie folgt geändert: ... 4)
+
+1)
+2)
+3)
+4)
+
+GS 29.89, SGS 480
+GS 36.1180
+GS 25.130, SGS 833
+GS 36.1180
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -268,35 +274,40 @@ GS 36.1176
 
 6
 
-§ 17
-Änderung des Ergänzungsleistungsgesetzes
-1
-Das Ergänzungsleistungsgesetz vom 15. Februar 1973 1) zur AHV und zur IV
-wird wie folgt geändert: ...2)
 § 18
 Änderung des Sozialhilfegesetzes
 1
-Das Gesetz vom 21. Juni 2001 3) über die Sozial-, die Jugend- und die Behindertenhilfe (Sozialhilfegesetz, SHG) wird wie folgt geändert: ...4)
+Das Gesetz vom 21. Juni 2001 1) über die Sozial-, die Jugend- und die Behindertenhilfe (Sozialhilfegesetz, SHG) wird wie folgt geändert: ... 2)
 § 19
 Aufhebung bisherigen Rechts
 1
-Das Finanzausgleichsgesetz vom 5. Juni 20035) wird aufgehoben.
+Das Finanzausgleichsgesetz vom 5. Juni 20033) wird aufgehoben.
 § 20
-Inkrafttreten
+In-Kraft-Treten
 1
 Dieses Gesetz tritt am 1. Januar 2010 in Kraft.
+§ 21 *
+Übergangsbeiträge
+1
+Zur Abfederung des Übergangs zum neuen Recht erhalten Einwohnergemeinden, die durch die neuen Regelungen schlechter gestellt sind als durch
+die vormaligen, abgestufte Beiträge aus dem Ausgleichsfonds (kurz: Übergangsbeiträge).
+2
+Die Übergangsbeiträge richten sich nach der Differenz zwischen:
+a.
+den effektiv erhaltenen Finanzausgleichsbeträgen in den Jahren 2010 bis
+2014 und
+b.
+den nach den neuen Regelungen berechneten, hypothetischen Finanzausgleichsbeträgen in den Jahren 2010 bis 2014.
+3
+Die Übergangsbeiträge betragen im Jahr 2016 80%, im Jahr 2017 60%, im
+Jahr 2018 40% und im Jahr 2019 20% der Differenz gemäss Absatz 2.
+4
+In der Verordnung werden die Differenzbeträge gemäss Absatz 2 für die
+betroffenen Einwohnergemeinden festgeschrieben.
 
-1)
-2)
-3)
-4)
-5)
-
-GS 25.130, SGS 833
-GS 36.1180
-GS 34.143, SGS 850
-GS 36.1180
-GS 34.1130, SGS 185
+1) GS 34.143, SGS 850
+2) GS 36.1180
+3) GS 34.1130, SGS 185
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -477,6 +488,226 @@ Name und Inhalt geändert
 
 GS 2014.119
 
+24.09.2015
+
+01.01.2016
+
+Titel 1
+
+geändert
+
+GS 2015.081
+
+24.09.2015
+
+01.01.2016
+
+§ 1 Abs. 2
+
+geändert
+
+GS 2015.081
+
+24.09.2015
+
+01.01.2016
+
+§2
+
+totalrevidiert
+
+GS 2015.081
+
+24.09.2015
+
+01.01.2016
+
+§ 2a
+
+eingefügt
+
+GS 2015.081
+
+24.09.2015
+
+01.01.2016
+
+§3
+
+totalrevidiert
+
+GS 2015.081
+
+24.09.2015
+
+01.01.2016
+
+Titel 2
+
+geändert
+
+GS 2015.081
+
+24.09.2015
+
+01.01.2016
+
+§ 4 Abs. 4
+
+aufgehoben
+
+GS 2015.081
+
+24.09.2015
+
+01.01.2016
+
+§5
+
+totalrevidiert
+
+GS 2015.081
+
+24.09.2015
+
+01.01.2016
+
+§6
+
+totalrevidiert
+
+GS 2015.081
+
+24.09.2015
+
+01.01.2016
+
+§ 6a
+
+eingefügt
+
+GS 2015.081
+
+24.09.2015
+
+01.01.2016
+
+§ 6b
+
+eingefügt
+
+GS 2015.081
+
+24.09.2015
+
+01.01.2016
+
+§7
+
+aufgehoben
+
+GS 2015.081
+
+24.09.2015
+
+01.01.2016
+
+Titel 2bis
+
+eingefügt
+
+GS 2015.081
+
+24.09.2015
+
+01.01.2016
+
+§8
+
+Titel geändert
+
+GS 2015.081
+
+24.09.2015
+
+01.01.2016
+
+§ 8 Abs. 1
+
+geändert
+
+GS 2015.081
+
+24.09.2015
+
+01.01.2016
+
+§9
+
+aufgehoben
+
+GS 2015.081
+
+24.09.2015
+
+01.01.2016
+
+Titel 3
+
+geändert
+
+GS 2015.081
+
+24.09.2015
+
+01.01.2016
+
+§ 10
+
+aufgehoben
+
+GS 2015.081
+
+24.09.2015
+
+01.01.2016
+
+§ 11
+
+totalrevidiert
+
+GS 2015.081
+
+24.09.2015
+
+01.01.2016
+
+§ 12 Abs. 1
+
+geändert
+
+GS 2015.081
+
+24.09.2015
+
+01.01.2016
+
+§ 13 Abs. 1
+
+geändert
+
+GS 2015.081
+
+24.09.2015
+
+01.01.2016
+
+§ 14
+
+totalrevidiert
+
+GS 2015.081
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 36.1176
@@ -484,6 +715,73 @@ GS 36.1176
 185
 
 8
+Beschluss
+
+Inkraft seit
+
+Element
+
+Wirkung
+
+Publiziert mit
+
+24.09.2015
+
+01.01.2016
+
+§ 15
+
+aufgehoben
+
+GS 2015.081
+
+24.09.2015
+
+01.01.2016
+
+§ 21
+
+eingefügt
+
+GS 2015.081
+
+24.09.2015
+
+01.01.2016
+
+Anhang 1
+
+Inhalt geändert
+
+GS 2015.081
+
+28.01.2016
+
+01.01.2016
+
+§ 15c
+
+eingefügt
+
+GS 2016.003
+
+28.01.2016
+
+01.01.2016
+
+Anhang 1
+
+Inhalt geändert
+
+GS 2016.003
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 36.1176
+
+185
+
+9
 
 Änderungstabelle - Nach Artikel
 Element
@@ -506,6 +804,86 @@ Erstfassung
 
 GS 36.1176
 
+Titel 1
+
+24.09.2015
+
+01.01.2016
+
+geändert
+
+GS 2015.081
+
+§ 1 Abs. 2
+
+24.09.2015
+
+01.01.2016
+
+geändert
+
+GS 2015.081
+
+§2
+
+24.09.2015
+
+01.01.2016
+
+totalrevidiert
+
+GS 2015.081
+
+§ 2a
+
+24.09.2015
+
+01.01.2016
+
+eingefügt
+
+GS 2015.081
+
+§3
+
+24.09.2015
+
+01.01.2016
+
+totalrevidiert
+
+GS 2015.081
+
+Titel 2
+
+24.09.2015
+
+01.01.2016
+
+geändert
+
+GS 2015.081
+
+§ 4 Abs. 4
+
+24.09.2015
+
+01.01.2016
+
+aufgehoben
+
+GS 2015.081
+
+§5
+
+24.09.2015
+
+01.01.2016
+
+totalrevidiert
+
+GS 2015.081
+
 § 5 Abs. 2
 
 17.11.2011
@@ -516,6 +894,16 @@ eingefügt
 
 GS 37.816
 
+§6
+
+24.09.2015
+
+01.01.2016
+
+totalrevidiert
+
+GS 2015.081
+
 § 6 Abs. 3
 
 17.11.2011
@@ -525,6 +913,146 @@ GS 37.816
 eingefügt
 
 GS 37.816
+
+§ 6a
+
+24.09.2015
+
+01.01.2016
+
+eingefügt
+
+GS 2015.081
+
+§ 6b
+
+24.09.2015
+
+01.01.2016
+
+eingefügt
+
+GS 2015.081
+
+§7
+
+24.09.2015
+
+01.01.2016
+
+aufgehoben
+
+GS 2015.081
+
+Titel 2bis
+
+24.09.2015
+
+01.01.2016
+
+eingefügt
+
+GS 2015.081
+
+§8
+
+24.09.2015
+
+01.01.2016
+
+Titel geändert
+
+GS 2015.081
+
+§ 8 Abs. 1
+
+24.09.2015
+
+01.01.2016
+
+geändert
+
+GS 2015.081
+
+§9
+
+24.09.2015
+
+01.01.2016
+
+aufgehoben
+
+GS 2015.081
+
+Titel 3
+
+24.09.2015
+
+01.01.2016
+
+geändert
+
+GS 2015.081
+
+§ 10
+
+24.09.2015
+
+01.01.2016
+
+aufgehoben
+
+GS 2015.081
+
+§ 11
+
+24.09.2015
+
+01.01.2016
+
+totalrevidiert
+
+GS 2015.081
+
+§ 12 Abs. 1
+
+24.09.2015
+
+01.01.2016
+
+geändert
+
+GS 2015.081
+
+§ 13 Abs. 1
+
+24.09.2015
+
+01.01.2016
+
+geändert
+
+GS 2015.081
+
+§ 14
+
+24.09.2015
+
+01.01.2016
+
+totalrevidiert
+
+GS 2015.081
+
+§ 15
+
+24.09.2015
+
+01.01.2016
+
+aufgehoben
+
+GS 2015.081
 
 Titel 4
 
@@ -646,15 +1174,73 @@ eingefügt
 
 GS 2014.119
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 36.1176
+
+185
+
+10
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
+§ 15c
+
+28.01.2016
+
+01.01.2016
+
+eingefügt
+
+GS 2016.003
+
+§ 21
+
+24.09.2015
+
+01.01.2016
+
+eingefügt
+
+GS 2015.081
+
 Anhang 1
 
 18.09.2014
 
 01.01.2015
 
-Name und Inhalt geändert
+Name und Inhalt geän-
 
 GS 2014.119
+
+dert
+Anhang 1
+
+24.09.2015
+
+01.01.2016
+
+Inhalt geändert
+
+GS 2015.081
+
+Anhang 1
+
+28.01.2016
+
+01.01.2016
+
+Inhalt geändert
+
+GS 2016.003
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -689,6 +1275,22 @@ GS-Nr.
 In Kraft seit
 
 Bemerkungen
+
+28.01.2016
+
+2016.003
+
+01.01.2016
+
+LRV 2015/329
+
+24.09.2015
+
+2015.081
+
+01.01.2016
+
+LRV 2015/161
 
 18.09.2014
 
@@ -726,4 +1328,4 @@ wg. Kindesschutz; EG ZGB
 
 01.08.2011
 
-wg. Übernahme Sek-schulbauten
+wg. Übernahme Sek-Schulbauten
