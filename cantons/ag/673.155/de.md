@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "673.155"
 title: "Verordnung über die Beitragsleistung aus dem Fonds zur Verhütung von Elementarschäden"
 lang: "de"
-version: "2012-07-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/673.155/versions/1451/show_as_json"
+version: "2016-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/673.155/versions/2199/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1311"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Beitragsleistung aus dem Fonds zur Verhütung von Elemen
 
 (Elementarfondsverordnung, EFV)
 
-Vom 02.05.2007 (Stand 01.07.2012)
+Vom 02.05.2007 (Stand 01.01.2016)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -33,7 +33,7 @@ gestützt auf §§ 37 Abs. 3 und 41 des Gesetzes über die Gebäudeversicherung 
 
 ###### § 3 Beitragsleistung
 
-<sup>1</sup> Die Beitragsleistung setzt die Zusicherung der Beiträge durch die Gebäudeversicherung vor Beginn der Projektrealisierung voraus.
+<sup>1</sup> Die Beitragsleistung erfolgt im Rahmen der vorhandenen Mittel und setzt die Zusicherung der Beiträge durch die Gebäudeversicherung vor Beginn der Projektrealisierung voraus. \*
 
 <sup>2</sup> Die Zuständigkeit zum Beschluss über die Beitragszusicherung richtet sich nach dem Geschäftsreglement der Gebäudeversicherung.
 
@@ -73,8 +73,8 @@ gestützt auf §§ 37 Abs. 3 und 41 des Gesetzes über die Gebäudeversicherung 
 
 <sup>1</sup> Keine Beiträge werden ausgerichtet an Kosten für
 
-- a) Schutzmassnahmen des übergeordneten Elementarschadenschutzes, wie Rückhaltebecken und Bachverbauungen,
-- b) \* Objektschutz beziehungsweise eine koordinierte Objektschutzmassnahme, wenn Massnahmen des übergeordneten Elementarschadenschutzes zweckmässiger sind beziehungsweise innert nützlicher Frist realisiert werden,
+- a) \* …
+- b) \* Objektschutz, wenn koordinierte Objektschutzmassnahmen oder Massnahmen des übergeordneten Elementarschadenschutzes zweckmässiger sind beziehungsweise innert nützlicher Frist realisiert werden,
 - c) Unterhalt und Reparatur von Schutzmassnahmen.
 
 ###### § 9 Bemessung der Beiträge
@@ -96,6 +96,20 @@ gestützt auf §§ 37 Abs. 3 und 41 des Gesetzes über die Gebäudeversicherung 
 - a) \* Name der Gebäudeeigentümerin beziehungsweise des Gebäudeeigentümers und Bezeichnung des Gebäudes beim Objektschutz beziehungsweise der betroffenen Gebäude bei einer koordinierten Objektschutzmassnahme,
 - b) Beschrieb der Schutzmassnahme mit Planunterlagen,
 - c) \* Kostenvoranschlag. Im Falle einer koordinierten Objektschutzmassnahme können zusätzlich Kostenvoranschläge der die einzelnen Gebäude betreffenden Objektschutzmassnahmen eingefordert werden.
+
+# 3<sup>bis</sup>. Unterstützung von Wasserbauprojekten \*
+
+###### § 10a \* Wasserbauprojekte
+
+<sup>1</sup> An Wasserbauprojekte, die den koordinierten Objektschutz in der Bauzone bezwecken, werden Beiträge in Höhe von 5 % der Projektkosten ausgerichtet.
+
+<sup>2</sup> Das Beitragsgesuch muss eine Kostenübersicht, einen Beschrieb des Projekts sowie eine Bestätigung enthalten, dass die Voraussetzungen für die Beitragsleistung erfüllt sind.
+
+# 3<sup>ter</sup>. Übergangsbestimmung \*
+
+###### § 10b \* Übergangsbestimmung
+
+<sup>1</sup> Wasserbauprojekte gemäss § 10a, die zum Zeitpunkt des Inkrafttretens der Rechtsänderung vom 9. Dezember 2015 bereits bewilligt sind, sind beitragsberechtigt, wenn die Bauabnahme noch nicht erfolgt ist.
 
 # 4. Schlussbestimmungen
 
@@ -130,20 +144,34 @@ Dr. Grünenfelder
 | 09.05.2012 | 01.07.2012 | § 9 Abs. 3 | eingefügt | 2012/3-19 |
 | 09.05.2012 | 01.07.2012 | § 10 Abs. 1, lit. a) | geändert | 2012/3-19 |
 | 09.05.2012 | 01.07.2012 | § 10 Abs. 1, lit. c) | geändert | 2012/3-19 |
+| 09.12.2015 | 01.01.2016 | § 3 Abs. 1 | geändert | 2015/6-36 |
+| 09.12.2015 | 01.01.2016 | § 8 Abs. 1, lit. a) | aufgehoben | 2015/6-36 |
+| 09.12.2015 | 01.01.2016 | § 8 Abs. 1, lit. b) | geändert | 2015/6-36 |
+| 09.12.2015 | 01.01.2016 | Titel 3<sup>bis</sup>. | eingefügt | 2015/6-36 |
+| 09.12.2015 | 01.01.2016 | § 10a | eingefügt | 2015/6-36 |
+| 09.12.2015 | 01.01.2016 | Titel 3<sup>ter</sup>. | eingefügt | 2015/6-36 |
+| 09.12.2015 | 01.01.2016 | § 10b | eingefügt | 2015/6-36 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 02.05.2007 | 01.01.2008 | Erstfassung | 2007 S. 189 |
+| § 3 Abs. 1 | 09.12.2015 | 01.01.2016 | geändert | 2015/6-36 |
 | § 7 Abs. 1, lit. a) | 09.05.2012 | 01.07.2012 | geändert | 2012/3-19 |
 | § 7 Abs. 1, lit. b) | 09.05.2012 | 01.07.2012 | geändert | 2012/3-19 |
+| § 8 Abs. 1, lit. a) | 09.12.2015 | 01.01.2016 | aufgehoben | 2015/6-36 |
 | § 8 Abs. 1, lit. b) | 09.05.2012 | 01.07.2012 | geändert | 2012/3-19 |
+| § 8 Abs. 1, lit. b) | 09.12.2015 | 01.01.2016 | geändert | 2015/6-36 |
 | § 9 Abs. 1, lit. a) | 09.05.2012 | 01.07.2012 | geändert | 2012/3-19 |
 | § 9 Abs. 1, lit. b) | 09.05.2012 | 01.07.2012 | aufgehoben | 2012/3-19 |
 | § 9 Abs. 3 | 09.05.2012 | 01.07.2012 | eingefügt | 2012/3-19 |
 | § 10 Abs. 1, lit. a) | 09.05.2012 | 01.07.2012 | geändert | 2012/3-19 |
 | § 10 Abs. 1, lit. c) | 09.05.2012 | 01.07.2012 | geändert | 2012/3-19 |
+| Titel 3<sup>bis</sup>. | 09.12.2015 | 01.01.2016 | eingefügt | 2015/6-36 |
+| § 10a | 09.12.2015 | 01.01.2016 | eingefügt | 2015/6-36 |
+| Titel 3<sup>ter</sup>. | 09.12.2015 | 01.01.2016 | eingefügt | 2015/6-36 |
+| § 10b | 09.12.2015 | 01.01.2016 | eingefügt | 2015/6-36 |
 
 [^1]: SAR 673.100
 [^2]: Die Wegleitungen können bezogen werden bei der Vereinigung Kantonaler Feuerversicherungen, Bundesgasse 20, Postfach, 3001 Bern oder auf der Homepage der Aargauischen Gebäudeversicherung http://www.agv-ag.ch/elementarschaden/dienstleistungen/wegleitungen-vkf/
