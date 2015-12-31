@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "172.110.5"
 title: "Organisationsverordnung der Gesundheitsdirektion"
 lang: "de"
-version: "2014-05-01"
-source: "https://zh.odat.ch/cc/172.110.5-085.html"
+version: "2016-01-01"
+source: "https://zh.odat.ch/cc/172.110.5-092.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23844"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -12,7 +12,7 @@ license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 
 Organisationsverordnung der Gesundheitsdirektion (OV GD)
 
-(vom 27. Oktober 2011)[^1][^2]
+(vom 27. Oktober 2011)<sup>1, 2</sup>
 
 Die Gesundheitsdirektion verfügt:
 
@@ -33,19 +33,22 @@ Diese Verordnung regelt:
 
 ###### § 2 Verwaltungseinheiten
 
-<sup>1</sup> Die Direktion gliedert sich in folgende Verwaltungseinheiten (Organigramm siehe Anhang 1):[^3] Geschäftsfelder:
+<sup>1</sup> Die Direktion gliedert sich in folgende Verwaltungseinheiten (Organigramm siehe Anhang 1):<sup>7</sup>
 
-- 1. Generalsekretariat (GS),
-- 2. Gesundheitsversorgung (GV),
-- 3. Medizin (MED),
-- 4. Dienstleistung (DL). Betriebe:
-- 1. Psychiatrische Universitätsklinik Zürich (PUK),
-- 2. Integrierte Psychiatrie Winterthur – Zürcher Unterland (ipw),
-- 3. Kinder- und Jugendpsychiatrischer Dienst (KJPD). Ämter:
-- 1. Kantonsapotheke (KAZ),
-- 2. Kantonale Heilmittelkontrolle (KHZ),
-- 3. Kantonales Labor (KLZ),
-- 4. Veterinäramt (VETA).
+- a. Geschäftsfelder:
+  - 1. Generalsekretariat (GS),
+  - 2. Gesundheitsversorgung (GV),
+  - 3. Medizin (MED),
+  - 4. Dienstleistung (DL).
+- b. Betriebe:
+  - 1. Psychiatrische Universitätsklinik Zürich (PUK),
+  - 2. Integrierte Psychiatrie Winterthur – Zürcher Unterland (ipw).
+  - 3. . . . <sup>9</sup>
+- c. Ämter:
+  - 1. Kantonsapotheke (KAZ),
+  - 2. Kantonale Heilmittelkontrolle (KHZ),
+  - 3. Kantonales Labor (KLZ),
+  - 4. Veterinäramt (VETA).
 
 <sup>2</sup> Untereinheiten der Geschäftsfelder gemäss lit. a werden als Abteilungen, Untereinheiten der Abteilungen als Bereiche bezeichnet.
 
@@ -116,7 +119,7 @@ Die Generalsekretärin oder der Generalsekretär sowie die Stellvertretenden Gen
 
 ###### § 12 b. Handeln im eigenen Namen
 
-<sup>1</sup> Die Generalsekretärin oder der Generalsekretär, die Stellvertretenden Generalsekretärinnen und -sekretäre sowie die oder der Personalbeauftragte in Personalgeschäften sind ermächtigt, im Rahmen von Mitberichtsverfahren, Verfahren zur Einholung besonderer Stellungnahmen und Antragsbereinigungsverfahren im Sinne von §§ 39 und 40 der Verordnung über die Organisation des Regierungsrates und der kantonalen Verwaltung (VOG RR)[^4] Dokumente in eigenem Namen zu unterzeichnen, sofern deren Inhalt nicht von erheblicher politischer Bedeutung ist.
+<sup>1</sup> Die Generalsekretärin oder der Generalsekretär, die Stellvertretenden Generalsekretärinnen und -sekretäre sowie die oder der Personalbeauftragte in Personalgeschäften sind ermächtigt, im Rahmen von Mitberichtsverfahren, Verfahren zur Einholung besonderer Stellungnahmen und Antragsbereinigungsverfahren im Sinne von §§ 39 und 40 der Verordnung über die Organisation des Regierungsrates und der kantonalen Verwaltung (VOG RR)<sup>4</sup> Dokumente in eigenem Namen zu unterzeichnen, sofern deren Inhalt nicht von erheblicher politischer Bedeutung ist.
 
 <sup>2</sup> Die Berechtigung kann im Rahmen von Regelungen im Sinne von § 15 Abs. 2 weiter delegiert werden.
 
@@ -128,7 +131,7 @@ Die Generalsekretärin oder der Generalsekretär sowie die Stellvertretenden Gen
 - b. den Abschluss von Verträgen, sofern die finanziellen Auswirkungen im Rahmen ihrer Ausgabenkompetenzen gemäss Anhang 5 liegen,
 - c. die Übernahme von Aufträgen, welche die Voraussetzungen von § 10 erfüllen und die zu einmaligen Einnahmen bis höchstens Fr. 500 000 oder zu wiederkehrenden Einnahmen bis höchstens Fr. 100 000 führen,
 - d. den Entscheid über die Führung eines Prozesses oder über den Abschluss eines Vergleichs bei einem Streitwert bzw. einer Verpflichtung des Kantons bis Fr. 250 000,
-- e. Annahmen von Erbschaften und Zuwendungen Dritter in den Fällen von § 49 Abs. 3 der Finanzcontrollingverordnung (FCV)[^5] bis zu einem Wert von Fr. 250 000 pro Zuwendung.
+- e. Annahmen von Erbschaften und Zuwendungen Dritter in den Fällen von § 49 Abs. 3 der Finanzcontrollingverordnung (FCV) <sup>5</sup> bis zu einem Wert von Fr. 250 000 pro Zuwendung.
 
 <sup>2</sup> Die Begründung neuer Mietverhältnisse sowie die Erneuerung oder Ablösung bestehender Mietverhältnisse unterstehen dem Standardprozess der Immobilienverordnung.
 
@@ -189,7 +192,7 @@ Die Betriebe, Ämter und administrativ angegliederten Einheiten stellen Medienmi
 
 ###### § 20 IDG-Gesuche
 
-<sup>1</sup> Die Verwaltungseinheiten behandeln Gesuche um Informationszugang gemäss IDG[^6] in ihrem Aufgabenbereich. Sie informieren die IDG-Ansprechperson der Direktion jährlich über die behandelten Gesuche.
+<sup>1</sup> Die Verwaltungseinheiten behandeln Gesuche um Informationszugang gemäss IDG<sup>3</sup> in ihrem Aufgabenbereich. Sie informieren die IDG-Ansprechperson der Direktion jährlich über die behandelten Gesuche.
 
 <sup>2</sup> Betrifft ein Gesuch Belange der gesamten Direktion oder den Aufgabenbereich mehrerer Verwaltungseinheiten, ist es der IDG-Ansprechperson der Direktion zu überweisen.
 
@@ -199,20 +202,58 @@ Die Betriebe, Ämter und administrativ angegliederten Einheiten stellen Medienmi
 
 Bis zum Erlass neuer Regelungen betreffend die Unterschriftsberechtigung und die Ausgabenkompetenz im Geschäftsfeld, in der Abteilung, im Betrieb oder Amt im Sinne von §§ 15 Abs. 2 und 16 Abs. 2, längstens aber bis ein Jahr nach Inkrafttreten der vorliegenden Verordnung, gelten die bisherigen Regelungen.
 
+<sup>1</sup> OS 66, 927 ; Begründung siehe
+
+ABl 2011, 3185.
+
+<sup>2</sup> Inkrafttreten: 1. November 2011.
+
+<sup>3</sup> LS 170.4.
+
+<sup>4</sup> LS 172.11.
+
+<sup>5</sup> LS 611.2.
+
+<sup>6</sup> LS 916.21.
+
+<sup>7</sup> Fassung gemäss Vfg. vom 25. Februar 2014 (
+
+OS 69, 215;
+
+ABl 2014-03-14 ). In Kraft seit 1. Mai 2014.
+
+<sup>8</sup> Fassung gemäss Vfg. vom 14. Dezember 2015 (
+
+OS 71, 59;
+
+ABl 2015-12-18 ). In Kraft seit 1. Januar 2016.
+
+<sup>9</sup> Aufgehoben durch Vfg. vom 14. Dezember 2015 (
+
+OS 71, 59;
+
+ABl 2015-12-18 ). In Kraft seit 1. Januar 2016.
+
 Gesundheitsdirektion
 
-*(§ 2)*
+<sup>8</sup>
+
+<sup>7</sup>
+
+(§ 2)
+
+## Anhang 1: Organigramm
 
 ## Anhang 2: Übersicht über die administrativ angegliederten Einheiten (Kommissionen des Regierungsrates und Konsultativorgane der Gesundheitsdirektion)
 
-(§ 3)[^3]
+(§ 3)<sup>7</sup>
 
 | Kommissionen des Regierungsrates | Geschäftsfeld/Amt |
 |---|---|
 | Tierschutzkommission | Veterinäramt |
 | Tierversuchskommission | Veterinäramt |
-| Schadenskommission nach § 8 Abs. 4 des Kantonalen Tierseuchengesetzes vom 24. September 2012<sup>[^7]</sup> | Veterinäramt |
-| Kommission für Aidsfragen | Medizin |
+| Schätzungskommission<sup>8</sup>nach § 8 Abs. 4 des Kantonalen Tierseuchengesetzes vom 24. September 2012<sup>6</sup> | Veterinäramt |
+| Kommission HIV und andere übertragbare Krankheiten<sup>8</sup> | Medizin |
 | Kantonale Ethikkommission | Generalsekretariat |
 | Fachkommission nichtärztliche Psychotherapie | Medizin |
 
@@ -225,53 +266,61 @@ Gesundheitsdirektion
 
 ## Anhang 3: Kernauftrag der Geschäftsfelder und ihrer Untereinheiten
 
-(§ 8)[^3]
+(§ 8)<sup>7</sup>
 
 | Verwaltungseinheit | Kernaufgaben |
 |---|---|
 | Generalsekretariat |  |
 | Politik und Aufsicht | – Beratung und Unterstützung der Direktionsvorsteherin / des Direktionsvorstehers in fachlicher/politischer Hinsicht – Aufsicht über verselbstständigte Anstalten – Parlamentarische Geschäfte – Geschäfte mit strategisch-politischer Bedeutung – Geschäftsbericht – Juristische Leitung der Ethikkommission |
 | Projekte und Entwicklung | – Strategische Projekte – Unterstützung von Entwicklungen des Gesundheitswesens – Vernetzung – Strategisches Controlling und Qualitätsmanagement – Administration Generalsekretariat |
-| Personal Kommunikation | – HR-seitige Zuständigkeit für das GD-interne Personal – Umsetzung gesamtkantonale HR-Strategie – Einheitlicher Vollzug der personalrechtlichen Bestimmungen – Personalrechtliche Beratung und Unterstützung der Betriebe und Ämter, Aufsicht – Personaladministration/Personalcontrolling/ Case Management – interne und externe Kommunikation – Unterstützung und Beratung im Bereich Kommunikation – Konzeption und Betreuung des Intra- und Internetauftritts |
+| Personal | – HR-seitige Zuständigkeit für das GD-interne Personal – Umsetzung gesamtkantonale HR-Strategie – Einheitlicher Vollzug der personalrechtlichen Bestimmungen – Personalrechtliche Beratung und Unterstützung der Betriebe und Ämter, Aufsicht – Personaladministration/Personalcontrolling/ Case Management |
+| Kommunikation | – interne und externe Kommunikation – Unterstützung und Beratung im Bereich Kommunikation – Konzeption und Betreuung des Intra- und Internetauftritts |
 
-## Verwaltungseinheit Kernaufgaben Gesundheitsversorgung
+## Verwaltungseinheit Kernaufgaben Gesundheitsversorgung <sup>8</sup>
 
-| Planung | – Spitalplanung – Leistungsaufträge (Vergabe und Kontrolle) – Versorgungsanalyse – Versorgungsentwicklung – Investitionen und Kredite |
+| Versorgungsplanung | – Spitalplanung – Leistungscontrolling – Qualitätscontrolling – Versorgungsanalyse und -entwicklung – Optimierung Schnitt- und Nahtstellen – Weiterentwicklung Leistungsgruppen insbesondere SPLG |
 |---|---|
-| Finanzierung | – Tarife – Leistungsfinanzierung – Kontrakte – Datenerhebung und Datenmanagement |
-| Medizin |  |
+| Datenanalyse | – Datenerhebung und Datenmanagement – Bedarfsprognosen – Datenanalysen – Versorgungsmonitoring und Kenndaten – SPLG-Grouper |
+| Finanzierung | – Investitionen und Kredite – Abrechnung und Kontrolle Kantonsanteil der stationären IV- und KVG-Leistungen (Listenspitäler) – Erfassung und Abrechnung Gemeinwirtschaftlicher Leistungen – Eigentümerbeiträge |
+
+## Medizin
+
 | Kantonsärztlicher Dienst | – Übertragbare Krankheiten inkl. Impfwesen – Bewilligungswesen Personen/Institutionen –Aufsicht – Besondere und ausserordentliche Lagen |
+|---|---|
 | Gesundheitsberufe | – Tätigkeitsbereich der Berufe – Bedarfsübersicht der Berufe |
 | Prävention | – Prävention und Gesundheitsförderung (delegiert an ISPMZ) |
-| Dienstleistung |  |
-| Recht | – Rechtsetzung – Rechtsberatung – Verwaltungsinterne Rechtspflege – Prämienverbilligung – Befreiung vom Versicherungsobligatorium |
+
+## Verwaltungseinheit Kernaufgaben Dienstleistung <sup>8</sup>
+
+| Recht | – Rechtsetzung – Rechtsberatung – Prämienverbilligung – Befreiung vom OKP-Versicherungsobligatorium – Kontrolle Kantonsanteil der stationären IV- und KVG-Leistungen (Nicht-Listenspitäler) |
+|---|---|
+| Rechtsmittel | – Verwaltungsinterne Rechtspflege |
+| Kantonszahnärztlicher Dienst | – Bewilligungswesen Personen/Institutionen –Aufsicht |
 | Controlling und Logistik | – Finanz- und Entwicklungsplanung – Rechnungswesen – Rechnungs- und Kodierrevision –Registratur –Informatik – Infrastruktur |
 
 ## Anhang 4: Kernauftrag der Ämter
 
-(§ 8)[^3]
+(§ 8)<sup>7</sup>
 
 | Amt | Kernaufgaben |
 |---|---|
 | Kantonsapotheke | – Beschaffung und Verkauf/Abgabe von pharmazeutischen Produkten (bewirtschaftete und nicht bewirtschaftete) – Herstellung, Betreuung und Abgabe nicht steriler und steriler Arzneiformen – Klinische Studien – Vorhalteleistungen (Notfallleistungen) – Fachberatung und Wissensvermittlung |
 | Kantonale Heilmittelkontrolle | – Kontrolle der Heilmittelherstellung, des Heilmittelgrosshandels und der Heilmittelabgabe – Marktüberwachung von Heilmitteln – Erteilen verschiedener Bewilligungen: – Detailhandelsbewilligungen – Versandhandelsbewilligungen für öffentliche Apotheken – kantonale Herstellungsbewilligungen – Berufsausübungsbewilligungen – Betäubungsmittelbewilligungen – Bewilligungen zur Lagerung von Blut und Blutprodukten |
-| Kantonales Labor<sup>[^3]</sup> | – Vollzug der Lebensmittelgesetzgebung: Chemische, mikrobiologische und physikalische Untersuchung von Lebensmitteln, Verbrauchs- und Gebrauchsgegenständen, Betriebskontrollen für Sicherheit, Hygiene und Schutz vor Täuschung, – Vollzug der Chemikaliengesetzgebung: Sicherheit von Chemikalien durch Betriebs- und Marktkontrollen, – Kontrolle des Badewassers – Umsetzung des Werbeverbots für Suchtmittel |
+| Kantonales Labor<sup>7</sup> | – Vollzug der Lebensmittelgesetzgebung: Chemische, mikrobiologische und physikalische Untersuchung von Lebensmitteln, Verbrauchs- und Gebrauchsgegenständen, Betriebskontrollen für Sicherheit, Hygiene und Schutz vor Täuschung, – Vollzug der Chemikaliengesetzgebung: Sicherheit von Chemikalien durch Betriebs- und Marktkontrollen, – Kontrolle des Badewassers – Umsetzung des Werbeverbots für Suchtmittel |
 | Veterinäramt | – Prävention und Bekämpfung von Tierseuchen – Tierschutz und Wahrnehmung der Parteirechte in Strafverfahren – Öffentliche Sicherheit bei der Haltung von Hunden – Lebensmittelsicherheit bei der tierischen Primärproduktion sowie beim Schlachten und Zerlegen – Heilmittel und Medizinalberufe soweit sie Tiere und die tierärztliche Tätigkeiten betreffen – Findeltiermeldestelle |
 
 ## Anhang 5: Ausgabenkompetenzen
 
-(§ 16)[^3]
+(§ 16)<sup>7</sup>
 
 Die Leitungen der Geschäftsfelder, der Abteilungen sowie der Betriebe und Ämter und die oder der Personalbeauftragte bzw. bei deren Abwesenheit deren Stellvertreterinnen und Stellvertreter verfügen im Rahmen des Budgets über folgende Ausgabenkompetenzen:
 
 | Art der Ausgabe | Betrag |
 |---|---|
-| Neue oder gebundene einmalige Ausgaben Neue oder gebundene wiederkehrende Ausgaben Gebundene wiederkehrende Ausgaben, sofern sie zulasten eines der in Anhang 1 FCV aufgeführten Konten des kantonalen Kontenplans zu verbuchen sind Gebundene einmalige oder wiederkehrende Ausgaben, sofern sie aufgrund einer der in Anhang 2 FCV aufgeführten Bestimmungen bewilligt werden Ausgaben, deren Höhe sich aus einem Vertrag exakt ergibt | bis Fr. 250 000 bis Fr. 50 000 pro Jahr unbegrenzt unbegrenzt unbegrenzt |
+| Neue oder gebundene einmalige Ausgaben | bis Fr. 250 000 |
+| Neue oder gebundene wiederkehrende Ausgaben | bis Fr. 50 000 pro Jahr |
+| Gebundene wiederkehrende Ausgaben, sofern sie zulasten eines der in Anhang 1 FCV aufgeführten Konten des kantonalen Kontenplans zu verbuchen sind | unbegrenzt |
+| Gebundene einmalige oder wiederkehrende Ausgaben, sofern sie aufgrund einer der in Anhang 2 FCV aufgeführten Bestimmungen bewilligt werden | unbegrenzt |
+| Ausgaben, deren Höhe sich aus einem Vertrag exakt ergibt | unbegrenzt |
 
-[^1]: OS 66, 927; Begründung siehe ABl 2011, 3185.
-[^2]: Inkrafttreten: 1. November 2011.
-[^3]: Fassung gemäss Vfg. vom 25. Februar 2014 (OS 69, 215; ABl 2014-03-14). In Kraft seit 1. Mai 2014.
-[^4]: LS 172.11.
-[^5]: LS 611.2.
-[^6]: LS 170.4.
-[^7]: LS 916.21.
+[^1]:
