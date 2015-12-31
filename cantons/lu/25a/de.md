@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "25a"
 title: "Verordnung zum Registergesetz"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/62220/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/62221/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11757"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 25a
 Verordnung
 zum Registergesetz
 (Registerverordnung)
-vom 27. November 2009 (Stand 1. Januar 2015)
+vom 27. November 2009 (Stand 1. Januar 2016)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf die §§ 9, 10 Absatz 5, 11 Absatz 4, 20 Absatz 3 und 22 des Registergesetzes
@@ -168,6 +168,7 @@ Element
 Erlass
 § 4 Abs. 6
 Anhang 1
+Anhang 1
 Anhang 2
 Anhang 3
 
@@ -175,6 +176,7 @@ Beschlussdatum
 27.11.2009
 01.02.2011
 11.11.2014
+17.11.2015
 11.11.2014
 11.11.2014
 
@@ -182,6 +184,7 @@ Inkrafttreten
 01.01.2010
 01.03.2011
 01.01.2015
+01.01.2016
 01.01.2015
 01.01.2015
 
@@ -191,11 +194,13 @@ geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
 
 Fundstelle G
 G 2009 431
 G 2011 56
 G 2014 374
+G 2015 329
 G 2014 374
 G 2014 374
 
@@ -210,6 +215,7 @@ Beschlussdatum
 11.11.2014
 11.11.2014
 11.11.2014
+17.11.2015
 
 Inkrafttreten
 01.01.2010
@@ -217,6 +223,7 @@ Inkrafttreten
 01.01.2015
 01.01.2015
 01.01.2015
+01.01.2016
 
 Element
 Erlass
@@ -224,10 +231,12 @@ Erlass
 Anhang 1
 Anhang 2
 Anhang 3
+Anhang 1
 
 Änderung
 Erstfassung
 geändert
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -238,15 +247,16 @@ G 2011 56
 G 2014 374
 G 2014 374
 G 2014 374
+G 2015 329
 
 Nr. 25a-A1
 
 1
 Anhang 1
-(Stand 01.01.2015)
+(Stand 01.01.2016)
 
 Zugriffsberechtigungen kantonale Einwohnerplattform
-(§ 9 Registergesetz; § 4 Registerverordnung)
+(§ 9 Registergesetz;§ 4 Registerverordnung)
 A1-1 Merkmalsgruppen
 Merkmale (ohne Identifikatoren)
 
@@ -739,19 +749,16 @@ Nr. 25a-A1
 
 A1-2 Ereignisgruppen
 Ereignisgruppen
-
-Ereignisse
-
 A
 
 Namen
-
-Namensänderung
 
 B
 
 Natürliche Bevölkerungsbewegung
 
+Ereignisse
+Namensänderung
 Geburt
 Tod
 Verschollenerklärung
@@ -822,12 +829,6 @@ Ereignisgruppen
 
 Raum
 
-Historie
-
-Export
-
-Abo
-
 (1)
 
 (2)
@@ -888,42 +889,93 @@ Kindes- und Erwachsenenschutzbehörden
 
 M2
 
+–
+
+X
+
+X
+
+A bis F
+
+KT
+
+X
+
+X
+
+X
+
+Sozialberatungszentren
+
+M2
+
+–
+
+X
+
+X
+
+A bis F
+
+KT
+
+X
+
+X
+
+X
+
 Betreibungsämter
 
 M2
 
 –
+
 –
 
-X
 –
 
-X
-–
-
-A bis F
 B, E
 
 KT
-KT
 
 X
-X
 
-X
 –
 
-X
 –
+
+Kirchgemeinden der Landeskirchen
+
+M1
+
+–
+
+–
+
+–
+
+B, C, E,
+F, G
+
+GD
+
+X
+
+X
+
+X
 
 Stellen
 Lustat Statistik Luzern
 Zentrale Statistikstelle und registerführende Stelle
 
 Identifikatoren
-AHVN EGID
+AHVN EGID EWID
 
-EWID
+Historie Export
+
+Abo
 
 Gemeinden
 
@@ -969,21 +1021,14 @@ X
 
 –
 
+Bildungs- und Kulturdepartement
+DS Volksschulbildung
+
 M2
 
 X
 
 –
-
-–
-
-X
-
-X
-
-X
-
-X
 
 –
 
@@ -997,6 +1042,8 @@ X
 
 X
 
+DS Gymnasialbildung
+
 M2
 
 X
@@ -1004,6 +1051,9 @@ X
 –
 
 –
+
+A, B, D,
+E, F
 
 KT
 
@@ -1013,6 +1063,8 @@ X
 
 X
 
+DS Berufs- und Weiterbildung
+
 M2
 
 X
@@ -1021,34 +1073,41 @@ X
 
 –
 
+A, B, D,
+E, F
+
+KT
+
+X
+
+X
+
+X
+
+DS Berufs- und Weiterbildung: Fachstelle Stipendien
+
+M2
+
+X
+
 –
-A, B, D,
-E, F
-A, B, D,
-E, F
+
+–
+
 B bis F
 
 KT
 
-M2
-
-KT
-
 X
 
 X
 
 X
 
-Bildungs- und Kulturdepartement
-DS Volksschulbildung
-DS Gymnasialbildung
-DS Berufs- und Weiterbildung
-DS Berufs- und Weiterbildung: Fachstelle Stipendien
 Finanzdepartement
 DS Finanzen
 
-M7
+M5
 
 –
 
@@ -1056,7 +1115,7 @@ M7
 
 –
 
-A, B
+A, B, E
 
 KT
 
@@ -1086,6 +1145,7 @@ X
 
 X
 
+Gesundheits- und Sozialdepartement
 DS Gesundheit und Sport
 
 M5
@@ -1146,6 +1206,47 @@ KT
 
 –
 
+DS Soziales und Gesellschaft: Sozialhilfe / Asyl- und
+Flüchtlingswesen
+
+M4
+
+–
+
+–
+
+–
+
+B, C, D
+
+KT
+
+–
+
+–
+
+–
+–
+
+DS Soziales und Gesellschaft: Soziale Einrichtungen
+
+M4
+
+X
+
+–
+
+–
+
+A, B, D,
+E, F
+
+KT
+
+X
+
+–
+
 DS Soziales und Gesellschaft: Opferhilfe
 
 M6
@@ -1160,7 +1261,7 @@ B, E
 
 KT
 
-–
+X
 
 –
 
@@ -1326,6 +1427,49 @@ X
 
 X
 
+– = keine Berechtigung
+
+X = Berechtigung
+
+(1) Merkmalsgruppe gemäss Anhang A1-1
+(2) AHV-Versichertennummer
+(3) Eidgenössischer Gebäudeidentifikator
+(4) Eidgenössischer Wohnungsidentifikator
+(5) Bezug von Ereignismeldungen gemäss Anhang A1-2 (beschränkt auf Merkmale gemäss zugewiesener Merkmalsgruppe)
+(6) Raum: Zugriffsberechtigung beschränkt auf einzelne Gemeinden (GD) oder Zugriffsberechtigung für den ganzen Kanton (KT)
+(7) Historie: Berechtigung, bisherige Verläufe einer Person auf den Merkmalen zu verfolgen, für die Zugriffsberechtigung besteht
+(8) Export: Berechtigung zum elektronischen Export von Daten (das Ausdrucken von Listen ist für alle Stellen möglich)
+(9) Abo: Berechtigung zum automatischen Bezug von Daten und Ereignismeldungen im Abonnement
+
+4
+
+Nr. 25a-A1
+
+Merkmalsgruppe
+
+Ereignisgruppen
+
+Raum
+
+(1)
+
+(2)
+
+(3)
+
+(4)
+
+(5)
+
+(6)
+
+(7)
+
+(8)
+
+(9)
+
+Justiz- und Sicherheitsdepartement
 Luzerner Polizei
 
 M2
@@ -1420,17 +1564,13 @@ A, B, D, E
 
 KT
 
-–
+X
 
 X
 
 X
 
 DS Militär, Zivilschutz und Justizvollzug: Zivilschutz
-DS Militär, Zivilschutz und Justizvollzug: Vollzugs- und
-Bewährungsdienste
-DS Gemeinden, Handelsregister und Staatsarchiv (GHS):
-Handelsregister
 
 M7
 
@@ -1450,6 +1590,9 @@ X
 
 X
 
+DS Militär, Zivilschutz und Justizvollzug: Vollzugs- und
+Bewährungsdienste
+
 M2
 
 –
@@ -1467,6 +1610,9 @@ X
 X
 
 –
+
+DS Gemeinden, Handelsregister und Staatsarchiv (GHS):
+Handelsregister
 
 M4
 
@@ -1526,6 +1672,7 @@ KT
 
 –
 
+Gerichte
 Kantonsgericht
 
 M2
@@ -1626,25 +1773,18 @@ KT
 
 –
 
-Gesundheits- und Sozialdepartement
-
-Justiz- und Sicherheitsdepartement
-
-Gerichte
+Stellen
 
 – = keine Berechtigung
 
 X = Berechtigung
 
-(1) Merkmalsgruppe gemäss Anhang A1-1
-(2) AHV-Versichertennummer
-(3) Eidgenössischer Gebäudeidentifikator
-(4) Eidgenössischer Wohnungsidentifikator
-(5) Bezug von Ereignismeldungen gemäss Anhang A1-2 (beschränkt auf Merkmale gemäss zugewiesener Merkmalsgruppe)
-(6) Raum: Zugriffsberechtigung beschränkt auf einzelne Gemeinden (GD) oder Zugriffsberechtigung für den ganzen Kanton (KT)
-(7) Historie: Berechtigung, bisherige Verläufe einer Person auf den Merkmalen zu verfolgen, für die Zugriffsberechtigung besteht
-(8) Export: Berechtigung zum elektronischen Export von Daten (das Ausdrucken von Listen ist für alle Stellen möglich)
-(9) Abo: Berechtigung zum automatischen Bezug von Daten und Ereignismeldungen im Abonnement
+Identifikatoren
+AHVN EGID EWID
+
+Historie Export
+
+Abo
 
 Nr. 25a-A2
 
