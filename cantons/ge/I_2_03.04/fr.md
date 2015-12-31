@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 2 03.04"
 title: "Règlement concernant l’installation, l'exploitation et le contrôle des appareils automatiques"
 lang: "fr"
-version: "2014-05-15"
-source: "https://www.lexfind.ch/tolv/170717/fr"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/170718/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30975"
 format: "pdf"
 ---
@@ -22,7 +22,7 @@ du 1 er juillet 1958
 Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu la loi sur l’exercice des professions ou industries permanentes, ambulantes et temporaires, du 27 octobre 1923;
 vu la loi sur les constructions et les installations diverses, du 14 avril 1988;
-vu la loi sur la restauration, le débit de boissons et l’hébergement, du 17 décembre 1987, (11)
+vu la loi sur la restauration, le débit de boissons, l’hébergement et le divertissement, du 19 mars 2015, (16)
 arrête :
 
 Chapitre I Dispositions générales
@@ -141,10 +141,12 @@ Entrée en vigueur
 18.05.2010
 03.09.2012
 15.05.2014
+28.10.2015
 
 18.05.2010
 03.09.2012
 15.05.2014
+01.01.2016
 
 Modifications :
 1. n.t. : 2°cons.
@@ -163,3 +165,4 @@ n.t. : intitulé du règlement, 2, 5A/2, 6/2, 7, 10/1, 14/1, 15
 13. n.t. : rectification selon 7C/1, B 2 05 (2/1)
 14. n.t. : rectification selon 7C/1, B 2 05 (1/1)
 15. n.t. : rectification selon 7C/1, B 2 05 (1/1, 2/1)
+16. n.t. : 3°cons.
