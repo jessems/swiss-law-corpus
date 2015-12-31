@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "922.15"
 title: "Verordnung über die Ausübung der Jagd in den Jahren 2012 bis 2015"
 lang: "fr"
-version: "2015-07-01"
-source: "https://www.lexfind.ch/tolv/19656/fr"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/19657/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4543"
 format: "pdf"
 ---
@@ -465,9 +465,9 @@ Exercice de la chasse de 2012 à 2015 – O
 922.15
 
 10 Le tir des laies qui conduisent des marcassins rayés est interdit.
-1) Chasse prolongée jusqu’au 31.1.2015 par ordonnance du 15.1.2015 (ROF
+1) Chasse prolongée jusqu’au 31.1.2016 par ordonnance du 11.12.2015 (ROF
 
-2015_003).
+2015_143).
 
 Art. 16
 Chasse du gibier à plumes en plaine
