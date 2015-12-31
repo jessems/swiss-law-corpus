@@ -4,8 +4,8 @@ sr: "910.181"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/2519_2519_2519"
 title: "Ordonnance du DEFR du 22 septembre 1997 sur l'agriculture biologique"
 lang: "fr"
-version: "2015-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2519_2519_2519/20150801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2519_2519_2519-20150801-fr-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2519_2519_2519/20160101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2519_2519_2519-20160101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ sur l’agriculture biologique
 
 910.181
 
-du 22 septembre 1997 (Etat le 1er août 2015)
+du 22 septembre 1997 (Etat le 1er janvier 2016)
 
 Le Département fédéral de l’économie, de la formation et de la recherche (DEFR)1,
 vu les art. 11, al. 2, 12, al. 2, 13, al. 3bis, 15, al. 2, 16a, al. 1 et 2, 16h, 16k, al. 1,
@@ -755,7 +755,8 @@ a.
 l’autorité ou l’organisme de certification visé à l’annexe 4 pour les importations effectuées selon l’art. 23 de l’ordonnance sur l’agriculture biologique;
 
 b.39 l’autorité ou l’organisme de certification de l’exportateur dans le pays
-d’origine pour les importations effectuées selon les art. 23a et 24 de l’ordonnance sur l’agriculture biologique.
+d’origine pour les importations effectuées selon l’art. 23a de l’ordonnance
+sur l’agriculture biologique.
 2 L’autorité ou l’organisme de certification visé à l’al. 1 doit, avant de délivrer le
 
 certificat de contrôle:
@@ -768,8 +769,8 @@ avoir vérifié tous les documents de contrôle pertinents ainsi que les documen
 
 Introduite par le ch. I de l’O du DEFR du 25 nov. 2002, en vigueur depuis le
 1er janv. 2003 (RO 2002 4292).
-Nouvelle teneur selon le ch. I de l’O du DEFR du 18 nov. 2009, en vigueur depuis le
-1er janv. 2010 (RO 2009 6337).
+Nouvelle teneur selon le ch. I de l’O du DEFR du 28 oct. 2015, en vigueur depuis le
+1er janv. 2016 (RO 2015 4519).
 
 11
 
@@ -786,74 +787,8 @@ des produits biologiques41 et abrogeant le règlement (CEE) no 2092/91.
 certificat de contrôle que le produit concerné a été produit conformément aux dispositions de l’ordonnance sur l’agriculture biologique ou du règlement CE.42
 4 …43
 
-Art. 16b
-
-Confirmation de l’autorisation individuelle
-
-1 Pour les importations effectuées selon l’art. 24 de l’ordonnance sur l’agriculture
-
-biologique, la rubrique 16 doit être remplie par l’organisme de certification de
-l’importateur.44
-2 Il n’est pas nécessaire de remplir la rubrique 16 lorsque:
-
-a.
-
-l’importateur présente à son organisme de certification l’original d’une autorisation individuelle délivrée par l’OFAG45 et encore valable;
-
-b.
-
-l’OFAG a transmis directement à l’organisme de certification de
-l’importateur un justificatif attestant qu’une autorisation individuelle a été
-délivrée pour l’envoi concerné.
-
-3 Le justificatif mentionné à l’al. 2, let. b, doit contenir les indications suivantes:
-
-40
-41
-42
-43
-44
-45
-
-12
-
-a.
-
-numéro de l’autorisation individuelle d’importer et échéance de cette autorisation;
-
-b.
-
-nom et adresse de l’importateur;
-
-c.
-
-pays d’origine;
-
-d.
-
-nom et adresse de l’autorité ou de l’organisme de certification à l’étranger;
-
-e.
-
-désignation des produits concernés.
-
-Nouvelle teneur selon le ch. I de l’O du DEFR du 1er mai 2009, en vigueur depuis le
-1er juil. 2009 (RO 2009 2577).
-JO L 189 du 20.7.2007, p. 1; modifié en dernier lieu par le R (CE) no 967/2008 du Conseil du 29 sept. 2008, JO L 264 du 3.10.2008, p. 1.
-Nouvelle teneur selon le ch. I de l’O du DEFR du 1er mai 2009, en vigueur depuis le
-1er juil. 2009 (RO 2009 2577).
-Abrogé par le ch. I de l’O du DEFR du 31 oct. 2012, avec effet au 1er janv. 2013
-(RO 2012 6357).
-Nouvelle teneur selon le ch. I de l’O du DEFR du 10 nov. 2004, en vigueur depuis le
-1er janv. 2005 (RO 2004 4895).
-Nouvelle expression selon le ch. I de l’O du DEFR du 29 oct. 2014, en vigueur depuis le
-1er janv. 2015 (RO 2014 3979). Il a été tenu compte de cette mod. dans tout le texte.
-
-Agriculture biologique. O du DEFR
-
+Art. 16b44
 Art. 16c
-
-910.181
 
 Exigences relatives au certificat de contrôle
 
@@ -861,8 +796,8 @@ Exigences relatives au certificat de contrôle
 
 selon le modèle à l’annexe V du règlement (CE) no 1235/2008 de la Commission du
 8 décembre 2008 portant modalités d’application du règlement (CE) no 834/2007 du
-Conseil46 en rapport avec la réglementation sur l’ importation de produits biologiques en provenance de pays tiers. Il doit être rédigé en allemand, en français, en
-italien ou en anglais.47
+Conseil45 en rapport avec la réglementation sur l’ importation de produits biologiques en provenance de pays tiers. Il doit être rédigé en allemand, en français, en
+italien ou en anglais.46
 2 Les modifications apportées après coup doivent être authentifiées par l’autorité ou
 
 l’organisme de certification ayant délivré le certificat.
@@ -879,14 +814,44 @@ Vérification du certificat de contrôle et de l’envoi
 
 organisme de certification. Celui-ci ne peut commercialiser et préparer l’envoi que
 lorsque l’organisme de certification a examiné ledit envoi et rempli la rubrique 17 du
-certificat de contrôle.48
+certificat de contrôle.47
+40
+41
+42
+43
+44
+45
+46
+47
+
+12
+
+Nouvelle teneur selon le ch. I de l’O du DEFR du 1er mai 2009, en vigueur depuis le
+1er juil. 2009 (RO 2009 2577).
+JO L 189 du 20.7.2007, p. 1; modifié en dernier lieu par le R (CE) no 967/2008 du Conseil du 29 sept. 2008, JO L 264 du 3.10.2008, p. 1.
+Nouvelle teneur selon le ch. I de l’O du DEFR du 1er mai 2009, en vigueur depuis le
+1er juil. 2009 (RO 2009 2577).
+Abrogé par le ch. I de l’O du DEFR du 31 oct. 2012, avec effet au 1er janv. 2013
+(RO 2012 6357).
+Abrogé par le ch. I de l’O du DEFR du 28 oct. 2015, avec effet au 1er janv. 2016
+(RO 2015 4519).
+JO L 334 du 12.12.2008, p. 25.
+Nouvelle teneur selon le ch. I de l’O du DEFR du 1er mai 2009, en vigueur depuis le
+1er juil. 2009 (RO 2009 2577).
+Nouvelle teneur selon le ch. I de l’O du DEFR du 21 mai 2014, en vigueur depuis le
+1er juil. 2014 (RO 2014 1589).
+
+Agriculture biologique. O du DEFR
+
+910.181
+
 2 Après la réception de l’envoi, le premier titulaire confirme par la déclaration faite
 
 sous la rubrique 18 du certificat de contrôle que l’envoi a été reçu conformément à
 l’annexe 1, ch. 8.5, de l’ordonnance sur l’agriculture biologique. Il transmet ensuite
 l’original à l’importateur mentionné sous la rubrique 11 du certificat de contrôle.
 L’importateur est tenu de conserver le certificat de contrôle durant au moins deux
-ans.49
+ans.48
 Art. 16e
 
 Préparation d’un envoi avant le dédouanement
@@ -904,26 +869,6 @@ dure visée à l’art. 16d, al. 1, doit être achevée avant la subdivision.
 2 L’importateur doit présenter un certificat de contrôle partiel à son organisme de
 
 certification pour chaque lot issu de cette subdivision.
-
-46
-47
-48
-49
-
-JO L 334 du 12.12.2008, p. 25.
-Nouvelle teneur selon le ch. I de l’O du DEFR du 1er mai 2009, en vigueur depuis le
-1er juil. 2009 (RO 2009 2577).
-Nouvelle teneur selon le ch. I de l’O du DEFR du 21 mai 2014, en vigueur depuis le
-1er juil. 2014 (RO 2014 1589).
-Nouvelle teneur selon le ch. I de l’O du DEFR du 25 mai 2011, en vigueur depuis le
-1er juil. 2011 (RO 2011 2369).
-
-13
-
-910.181
-
-Promotion de l’agriculture en général
-
 3 Le certificat de contrôle partiel doit être établi conformément aux indications à
 
 l’annexe 9, partie B.
@@ -944,9 +889,23 @@ gnent les lots concernés et sont présentés à l’organisme de certification 
 
 rubrique 15 du certificat de contrôle partiel que l’envoi a été reçu conformément à
 l’annexe 1, ch. 8.5, de l’ordonnance sur l’agriculture biologique. Il doit conserver le
-certificat de contrôle partiel durant deux ans au moins.50
+certificat de contrôle partiel durant deux ans au moins.49
 
-Section 2b51
+48
+49
+
+Nouvelle teneur selon le ch. I de l’O du DEFR du 25 mai 2011, en vigueur depuis le
+1er juil. 2011 (RO 2011 2369).
+Nouvelle teneur selon le ch. I de l’O du DEFR du 25 mai 2011, en vigueur depuis le
+1er juil. 2011 (RO 2011 2369).
+
+13
+
+910.181
+
+Promotion de l’agriculture en général
+
+Section 2b50
 Système d’information sur les semences et le matériel de multiplication
 végétatif issus de la culture biologique
 Art. 16g
@@ -982,25 +941,16 @@ lorsqu’une des variétés enregistrées n’est plus disponible.
 3 L’exploitant du système d’information peut radier un enregistrement si l’offreur ne
 
 remplit pas les conditions prévues à l’al. 2.
-50
-51
-
-14
-
-Nouvelle teneur selon le ch. I de l’O du DEFR du 25 mai 2011, en vigueur depuis le
-1er juil. 2011 (RO 2011 2369).
-Introduite par le ch. I de l’O du DEFR du 26 nov. 2003, en vigueur depuis le
-1er janv. 2004 (RO 2003 5357).
-
-Agriculture biologique. O du DEFR
-
 Art. 16h
-
-910.181
 
 Informations enregistrées
 
 Chaque enregistrement doit contenir au moins les indications suivantes:
+
+50
+
+14
+
 a.
 
 le nom scientifique de l’espèce et la désignation de la variété;
@@ -1026,7 +976,14 @@ f.
 
 le nom et/ou le numéro de code du service ou de l’autorité de contrôle compétent(e) pour l’entreprise en question.
 
+Introduite par le ch. I de l’O du DEFR du 26 nov. 2003, en vigueur depuis le
+1er janv. 2004 (RO 2003 5357).
+
+Agriculture biologique. O du DEFR
+
 Art. 16i
+
+910.181
 
 Liste des semences et du matériel de multiplication végétatif
 disponibles en quantité suffisante
@@ -1070,30 +1027,41 @@ d.
 les traitements chimiques prescrits pour des raisons tenant à la santé des
 plantes conformément à l’art. 13a, al. 6, de l’ordonnance sur l’agriculture
 biologique.
-15
 
-910.181
-
-Section 352
-
-Promotion de l’agriculture en général
+Section 351
 
 Dispositions finales
 
-Art. 1753
-Art. 1854
+Art. 1752
+Art. 1853
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 1998.
 
-Disposition transitoire de la modification du 2 novembre 200655
+51
+52
+53
+
+Introduite par le ch. I de l’O du DEFR du 7 nov. 2001, en vigueur depuis le 1er janv. 2002
+(RO 2002 228).
+Abrogé par le ch. V 16 de l’O du 22 août 2007 relative à la mise à jour formelle du droit
+fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
+Anciennement art. 5.
+
+15
+
+910.181
+
+Promotion de l’agriculture en général
+
+Disposition transitoire de la modification du 2 novembre 200654
 Les produits biologiques peuvent encore être produits et remis selon les dispositions
 actuelles de l’annexe 3, parties A et B, jusqu’au 31 décembre 2007. Les stocks
 existants au 31 décembre 2007 peuvent être écoulés jusqu’à leur épuisement.
 
-Disposition transitoire de la modification du 1er décembre 201156
-Dispositions transitoires de la modification du 31 octobre 201257
+Disposition transitoire de la modification du 1er décembre 201155
+Dispositions transitoires de la modification du 31 octobre 201256
 1 Lorsque des aliments pour animaux doivent être achetés pour compléter la base
 
 fourragère de l’exploitation destinée à des non ruminants et que des aliments biologiques ne sont pas disponibles en quantité suffisante, l’achat de matières premières
@@ -1109,9 +1077,8 @@ biologiques pour animaux.
 
 droit actuel peuvent être mis en circulation jusqu’à épuisement des stocks et utilisés
 pour l’alimentation des animaux jusqu’à la date limite de consommation.
+4 Le délai visé à l’al. 1 est prolongé jusqu’au 31 décembre 2018.57
 
-52
-53
 54
 55
 56
@@ -1119,15 +1086,12 @@ pour l’alimentation des animaux jusqu’à la date limite de consommation.
 
 16
 
-Introduite par le ch. I de l’O du DEFR du 7 nov. 2001, en vigueur depuis le 1er janv. 2002
-(RO 2002 228).
-Abrogé par le ch. V 16 de l’O du 22 août 2007 relative à la mise à jour formelle du droit
-fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
-Anciennement art. 5.
 RO 2006 5165
 RO 2011 5975. Abrogée par le ch. I de l’O du DEFR du 31 oct. 2012, avec effet au
 1er janv. 2013 (RO 2012 6357).
 RO 2012 6357
+Introduit par le ch. I de l’O du DEFR du 28 oct. 2015, en vigueur depuis le 1er janv. 2016
+(RO 2015 4519).
 
 Agriculture biologique. O du DEFR
 
@@ -1763,8 +1727,8 @@ viande
 Non admis
 
 Nouvelle teneur selon le ch. III al. 2 de l’O du DEFR du 31 oct. 2012 (RO 2012 6357).
-Mise à jour selon le ch. I de l’O du DEFR du 15 mai 2013, en vigueur depuis le
-1er juil. 2013 (RO 2013 1731).
+Mise à jour selon le ch. I de l’O du DEFR du 15 mai 2013 (RO 2013 1731) et le ch. II de
+l’O du DEFR du 28 oct. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4519).
 RS 817.022.31
 
 910.181
@@ -1857,6 +1821,11 @@ Admis
 Non admis
 E 341 (i) Phosphate monocalcique Admis uniquement en tant Non admis
 que poudre à lever
+Production biologique
+E 392* Extrait de romarin
+Production biologique
+uniquement
+uniquement
 E 400
 Acide alginique
 Admis
@@ -1872,12 +1841,6 @@ Alginate de potassium
 Admis
 Admis uniquement dans
 les produits laitiers
-E 406
-Agar-agar
-Admis
-Admis uniquement dans
-les produits laitiers et les
-produits à base de viande
 
 27
 
@@ -1895,7 +1858,16 @@ d’origine végétale
 d’origine animale
 
 Admis uniquement dans
+les produits laitiers et les
+produits à base de viande
+Admis uniquement dans
 les produits laitiers
+Admis
+
+E 406
+
+Agar-agar
+
 Admis
 
 E 407
@@ -2037,8 +2009,8 @@ Admis uniquement comme
 agent de coagulation
 Carbonate de calcium
 Admis
-Admis
 Hydroxyde de calcium
+Admis
 Sulfate de calcium
 Admis uniquement comme
 agent de coagulation
@@ -2705,8 +2677,9 @@ SENASA,
 
 Nouvelle teneur selon le ch. I al. 2 de l’O du DEFR du 23 oct. 2013 (RO 2013 3885).
 Mise à jour selon le ch. II al. 2 de l’O du DEFR du 29 oct. 2014 (RO 2014 3979), le ch. I
-des O du DEFR du 20 mai 2015 (RO 2015 1749) et du 30 juin 2015, en vigueur depuis le
-1er août 2015 (RO 2015 2305).
+des O du DEFR du 20 mai 2015 (RO 2015 1749), du 30 juin 2015 (RO 2015 2305) et le
+ch. II de l’O du DEFR du 28 oct. 2015, en vigueur depuis le 1er janv. 2016
+(RO 2015 4519).
 
 910.181
 
@@ -3052,9 +3025,9 @@ Agriculture biologique. O du DEFR
 
 Provenance:
 
-Les produits des catégories A et E et les composants de la catégorie C et D, issus
-d’un mode de production biologique, doivent avoir été produits dans l’UE ou y avoir
-été importés:
+Les produits des catégories A et E et les composants des catégories C et D issus d’un
+mode de production biologique doivent avoir été produits dans l’UE ou y avoir été
+importés:
 a.
 
 de Suisse;
@@ -3063,20 +3036,14 @@ b.
 
 d’un pays tiers reconnu en vertu des art. 33, al. 2, 38, let. d, et 40 du règlement (CE) no 834/200769, en relation avec l’annexe III du règlement (CE)
 no 1235/200870, dans la mesure où cette reconnaissance est applicable au
-produit concerné;
+produit concerné, ou
 
 c.
 
 d’un pays tiers, les produits doivent avoir été certifiés par une autorité ou un
 organisme de contrôle reconnus comme équivalents par l’UE en application
 de l’art. 33, al. 3, du règlement (CE) no 834/2007, en relation avec l’annexe
-IV du règlement (CE) no 1235/2008, et cette reconnaissance doit être applicable à la catégorie de produits et au rayon géographique de validité concernés; ou
-
-d.
-
-d’un pays tiers, dans la mesure où un pays membre de l’UE a autorisé la
-commercialisation du produit concerné en application de l’art. 19 du
-règlement (CE) no 1235/2008.
+IV du règlement (CE) no 1235/2008, et cette reconnaissance doit être applicable à la catégorie de produits et au rayon géographique de validité concernés.
 
 3. Prescriptions de production:
 Règlement (CE) no 834/2007 du Conseil du 28 juin 2007
@@ -3091,13 +3058,14 @@ Services ou autorités de contrôle prévus à l’art. 27 du règlement (CE) no
 
 70
 
-R (CE) no 834/2007 du Conseil du 28 juin 2007 relatif à la production biologique et à
-l’étiquetage des produits biologiques et abrogeant le R (CEE) no 2092/91, JO L 189 du
-20.7.2007, p. 1; modifié en dernier lieu par le R (CE) no 967/2008 du Conseil du 29 sept.
-2008, JO L 264 du 3.10.2008, p. 1.
-R (CE) no 1235/2008 de la Commission du 8 déc. 2008 portant modalités d’application du
-R (CE) no 834/2007 du Conseil en ce qui concerne le régime d’importation de produits
-biologiques en provenance des pays tiers, JO L 334 du 12.12.2008, p. 25.
+Règlement (CE) no 834/2007 du Conseil du 28 juin 2007 relatif à la production biologique et à l’étiquetage des produits biologiques et abrogeant le règlement (CEE)
+no 2092/91, JO L 189 du 20.7.2007, p. 1; modifié en dernier lieu par le règlement (UE)
+no 517/2013, JO L 158 du 10.06.2013, p. 1.
+Règlement (CE) no 1235/2008 de la Commission du 8 décembre 2008 portant modalités
+d’application du règlement (CE) no 834/2007 du Conseil en ce qui concerne le régime
+d’importation de produits biologiques en provenance des pays tiers, JO L 334 du
+12.12.2008, p. 25; modifié en dernier lieu par le règlement d’exécution (UE) 2015/931,
+JO L 151 du 18.06.2015, p. 1.
 
 43
 
@@ -3635,33 +3603,32 @@ Numéro de code
 
 Nom
 
+Adresse internet
+
 JP-BIO-001
 
-Hyogo prefectural Organic Agriculture Socie- www.hyoyuken.org
-ty (HOAS)
+Hyogo prefectural Organic Agriculture
+Society (HOAS)
 AFAS Certification Center Co., Ltd.
-www.afasseq.com
-NPO Kagoshima Organic Agriculture Associa- www.koaa.or.jp
-tion
+NPO Kagoshima Organic Agriculture
+Association
 Center of Japan Organic Farmers Group
-www.yu-ki.or.jp
-Japan Organic & Natural Foods Association http://jona-japan.org/english/
+Japan Organic & Natural Foods Association
 Ecocert Japan Ltd.
-http://ecocert.co.jp
-Japan Certification Services, Inc.
-www.pure-foods.co.jp
-OCIA Japan
-www.ocia-jp.com
+
+www.hyoyuken.org
 
 JP-BIO-002
 JP-BIO-003
 JP-BIO-004
 JP-BIO-005
 JP-BIO-006
-JP-BIO-007
-JP-BIO-008
 
-Adresse Internet
+www.afasseq.com
+www.koaa.or.jp
+www.yu-ki.or.jp
+http://jona-japan.org/english/
+http://ecocert.co.jp
 
 49
 
@@ -3673,10 +3640,16 @@ Numéro de code
 
 Nom
 
-Adresse Internet
+Adresse internet
 
+JP-BIO-007
+
+Bureau Veritas Japan, Inc.
+
+JP-BIO-008
 JP-BIO-009
 
+OCIA Japan
 Overseas Merchandise Inspection Co. Ltd.
 
 JP-BIO-010
@@ -3685,16 +3658,21 @@ JP-BIO-011
 JP-BIO-014
 
 Organic Farming Promotion Association
-ASAC Stands for Axis’ System for Auditing
-and Certification and Association for Sustainable Agricultural Certification
+ASAC Stands for Axis' System for Auditing
+and Certification and Association for
+Sustainable Agricultural Certification
 Environmentally Friendly Rice Network
 Ooita Prefecture Organic Agricultural
 Research Center
 AINOU
 
-www.omicnet.com/
-index.html.en
-www3.ocn.ne.jp/~yusuikyo
+http://certification.
+bureauveritas.jp/
+cer-business/jas/nintei_list.html
+www.ocia-jp.com
+http://www.omicnet.com/
+omicnet/services-en/organiccertification-en.html
+http://yusuikyo.web.fc2.com/
 www.axis-asac.net
 
 JP-BIO-015
@@ -3713,8 +3691,10 @@ JP-BIO-020
 Center for Eco-design Certification Co. Ltd.
 Organic Certification Association
 Japan Eco-system Farming Association
-Hiroshima Environment and Health Association
-Assistant Center of Certification and Inspection for Sustainability
+Hiroshima Environment and Health
+Association
+Assistant Center of Certification and
+Inspection for Sustainability
 Organic Certification Organization Co. Ltd.
 Rice Research Organic Food Institute
 Aya town miyazaki, Japan
@@ -3748,8 +3728,8 @@ www.jp.sgs.com/ja/
 home_jp_v2.htm
 www12.ocn.ne.jp/~aiyuken/
 ninntei20110201.html
-www.eco-de.co.jp/list.html
-www.yuukinin.jimdo.com
+www.eco-de.co.jp/ list.html
+http://yuukinin.org
 www.npo-jefa.com
 www.kanhokyo.or.jp/jigyo/
 jigyo_05A.html
@@ -3757,25 +3737,27 @@ www.accis.jp
 
 www.oco45.net
 http://inasaku.or.tv
-www.town.aya.miyazaki.jp/
-ayatown/organicfarming/
+www.town.aya. miyazaki.jp/
+ayatown/ organicfarming/
 index.html
+www.tokukaigi.or.jp/ yuuki/
 Tokushima Organic Certified Association
-www.tokukaigi.or.jp/yuuki/
 Association of Certified Organic Hokkaido
 www.acohorg.org/
-NPO Kumamoto Organic Agriculture Associa- www.kumayuken.org/jas/
-tion
+NPO Kumamoto Organic Agriculture
+www.kumayuken.org/jas/
+Association
 certification/index.html
-Hokkaido Organic Promoters Association
 www.hosk.jp/CCP.html
-Association of organic agriculture certification www8.ocn.ne.jp/~koaa/
+Hokkaido Organic Promoters Association
+www8.ocn.ne.jp/~koaa/
+Association of organic agriculture
 jisseki.html
-Kochi corporation NPO
+certification Kochi corporation NPO
 LIFE Co., Ltd.
-www.life-silver.com/jas/“
-www.vaw.ne.jp/aso/woca
+www.life-silver.com/jas/"
 Wakayama Organic Certified Association
+www.vaw.ne.jp/aso/woca
 Shimane Organic Agriculture Association
 www.shimane-yuki.or.jp/
 index.html
@@ -3972,7 +3954,7 @@ www.suoloesalute.it
 www.ccpb.it
 
 6. Autorité délivrant le certificat de contrôle: comme au ch. 5.
-7. Admission valable jusqu’au 31 décembre 2015.
+7. Durée de validité de l’admission: jusqu’au 31 décembre 2016.
 
 53
 
