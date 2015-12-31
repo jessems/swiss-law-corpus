@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/251"
 title: "Ordonnance du DFF du 4 avril 2007 sur les douanes (OD-DFF)"
 short: "OD-DFF"
 lang: "fr"
-version: "2014-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/251/20140701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-251-20140701-fr-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/251/20160101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-251-20160101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les douanes
 631.011
 
 (OD-DFF)
-du 4 avril 2007 (Etat le 1er juillet 2014)
+du 4 avril 2007 (Etat le 1er janvier 2016)
 
 Le Département fédéral des finances (DFF),
 vu les art. 3, al. 5, 8, al. 1, let. b, 73, al. 2, 74, al. 4, 97, al. 3, de la loi
@@ -54,7 +54,7 @@ RS 631.01
 1 5363 annexe ch. 2. RO 2010 635 art. 28]. Voir actuellement l’O du 17 fév. 2010
 (RS 172.215.1).
 4
-Nouvelle teneur selon le ch. I de l’O du DFF du 2 avril 2014, en vigueur depuis le
+Nouvelle teneur selon le ch. I de l’O du DFF du 2 avr. 2014, en vigueur depuis le
 1er juil. 2014 (RO 2014 983).
 
 1
@@ -63,7 +63,7 @@ Nouvelle teneur selon le ch. I de l’O du DFF du 2 avril 2014, en vigueur depui
 
 Section 2
 
-Régime général
+Régime général douanier
 
 Trafic touristique
 
@@ -130,9 +130,9 @@ La personne assujettie à l’obligation de déclarer est le détenteur des anim
 
 2
 
-Abrogé par le ch. I de l’O du DFF du 2 avril 2014, avec effet au 1er juil. 2014
+Abrogé par le ch. I de l’O du DFF du 2 avr.2014, avec effet au 1er juil. 2014
 (RO 2014 983).
-Abrogé par le ch. I de l’O du DFF du 2 avril 2014, avec effet au 1er juil. 2014
+Abrogé par le ch. I de l’O du DFF du 2 avr. 2014, avec effet au 1er juil. 2014
 (RO 2014 983).
 
 Douanes. O du DFF
@@ -216,7 +216,7 @@ mises bas, des morts ou des ventes, doivent y être inscrites avec mention de la
 
 631.011
 
-Régime général
+Régime général douanier
 
 2 Le détenteur des animaux doit présenter le registre au bureau de douane lors du
 
@@ -275,14 +275,16 @@ durée du pacage frontalier.
 Douanes. O du DFF
 
 Section 4
+
+Dette douanière
+
 Art. 15
+
+Modalités de paiement
 
 631.011
 
-Dette douanière
-Modalités de paiement
 (art. 73, al. 2, LD)
-
 1 La dette douanière peut être payée comme suit:
 
 a.
@@ -328,7 +330,7 @@ sur les taux de l’intérêt moratoire et de l’intérêt rémunératoire8.
 8
 
 Nouvelle teneur selon le ch. I de l’O du DFF du 25 fév. 2011, en vigueur depuis le
-1er avril 2011 (RO 2011 1073).
+1er avr. 2011 (RO 2011 1073).
 RS 641.207.1
 
 5
@@ -337,7 +339,7 @@ RS 641.207.1
 
 Section 5
 
-Régime général
+Régime général douanier
 
 Réalisation du gage douanier et vente des titres
 
@@ -408,8 +410,8 @@ Abrogé par le ch. I de l’O du DFF du 27 juin 2012, avec effet au 1er août 20
 (RO 2012 3845).
 Nouvelle teneur du renvoi selon le ch. I de l’O du DFF du 27 juin 2012, en vigueur depuis
 le 1er août 2012 (RO 2012 3845).
-Nouvelle teneur selon le ch. I de l’O du DFF du 27 juin 2012, en vigueur depuis le 1er
-août 2012 (RO 2012 3845).
+Nouvelle teneur selon le ch. I de l’O du DFF du 27 juin 2012, en vigueur depuis le
+1er août 2012 (RO 2012 3845).
 Nouvelle teneur du renvoi selon le ch. I de l’O du DFF du 27 juin 2012, en vigueur depuis
 le 1er août 2012 (RO 2012 3845).
 RS 220
@@ -490,7 +492,7 @@ le 1er août 2012 (RO 2012 3845).
 
 631.011
 
-Régime général
+Régime général douanier
 
 4 Si la seconde vente aux enchères ne permet pas non plus la vente du gage douanier,
 on procède à une vente de gré à gré.
@@ -557,8 +559,8 @@ Abrogés par le ch. I de l’O du DFF du 27 juin 2012, avec effet au 1er août 2
 Nouvelle teneur du renvoi selon le ch. I de l’O du DFF du 27 juin 2012, en vigueur depuis
 le 1er août 2012 (RO 2012 3845).
 Nouvelle teneur du renvoi selon le ch. I de l’O du DFF du 25 fév. 2011, en vigueur depuis
-le 1er avril 2011 (RO 2011 1073).
-Introduit par le ch. I de l’O du DFF du 25 fév. 2011, en vigueur depuis le 1er avril 2011
+le 1er avr. 2011 (RO 2011 1073).
+Introduit par le ch. I de l’O du DFF du 25 fév. 2011, en vigueur depuis le 1er avr. 2011
 (RO 2011 1073).
 
 Douanes. O du DFF
@@ -632,15 +634,15 @@ Région gardes-frontière IV avec commandement à Lugano-Paradiso: elle
 comprend le canton du Tessin;
 
 Nouvelle teneur du renvoi selon le ch. I de l’O du DFF du 25 fév. 2011, en vigueur depuis
-le 1er avril 2011 (RO 2011 1073).
-Introduit par le ch. I de l’O du DFF du 25 fév. 2011, en vigueur depuis le 1er avril 2011
+le 1er avr. 2011 (RO 2011 1073).
+Introduit par le ch. I de l’O du DFF du 25 fév. 2011, en vigueur depuis le 1er avr. 2011
 (RO 2011 1073).
 
 9
 
 631.011
 
-Régime général
+Régime général douanier
 
 e.
 
@@ -677,7 +679,7 @@ Douanes. O du DFF
 
 631.011
 Annexe 125
-(art. 2)
+(art. 3)
 
 Tarif des douanes pour le trafic touristique
 Groupe
@@ -687,12 +689,13 @@ Désignation des marchandises
 
 1
 
-Viandes et préparations de viandes, à l’exception
-du gibier
+Viandes et préparations de viandes, à l’exception du
+gibier
+– jusqu’à 10 kg par personne
+– quantité excédant 10 kg par personne
 
-17.— par kg
-
-2
+17.– par kg
+23.– par kg
 
 Beurre, crème
 
@@ -700,10 +703,11 @@ Beurre, crème
 
 3
 
-Huiles, graisses, margarine pour l’alimentation
-humaine
+Huiles, graisses, margarine pour l’alimentation humaine
 
 2.— par kg/l
+
+4
 
 Boissons alcoolisées:
 – d’une teneur en alcool n’excédant pas 18 % vol.
@@ -719,13 +723,6 @@ Tabacs manufacturés:
 0.25 par pièce
 0.10 par gr
 
-4
-
-5
-
-Taux forfaitaire
-en francs
-
 6
 
 Carburants
@@ -739,16 +736,24 @@ Autres marchandises
 exemptes de
 droits
 
+2
+
+5
+
 25
 
-Nouvelle teneur selon le ch. II de l’O du DFF du 2 avril 2014, en vigueur depuis le
-1er juil. 2014 (RO 2014 983).
+Taux forfaitaire
+en francs
+
+Nouvelle teneur selon le ch. II de l’O du DFF du 2 avr. 2014 (RO 2014 983). Mise à jour
+selon le ch. I de l’O du DFF du 5 déc. 2015, en vigueur depuis le 1er janv. 2016
+(RO 2015 5655).
 
 11
 
 631.011
 
-Régime général
+Régime général douanier
 
 Annexe 226
 (art. 27, al. 1)
@@ -758,68 +763,66 @@ Fonctions
 
 Grades
 
-Chef de division principale
 Chef du Corps des gardes-frontière
-
 Brigadier du Cgfr
-
-Chef de division
-Commandant du Corps des gardes-frontière
-d’une grande région
+(chef de division principale et vice-directeur)
+Suppléant du chef du Corps des gardesfrontière
 
 Colonel du Cgfr
 
-Chef de section
 Commandant du Corps des gardes-frontière
-d’une région moyenne
-Commandant du Corps des gardes-frontière
-d’une petite région
 
-Lieutenant-colonel du Cgfr ou
-major du Cgfr
+Colonel du Cgfr ou lieutenantcolonel du Cgfr
 
-Suppléant du commandant du Corps
-des gardes-frontière
-Suppléant du chef de section
+Chef d’un domaine de commandement
 
-Major du Cgfr, capitaine du Cgfr
-ou premier-lieutenant du Cgfr
+Lieutenant-colonel du Cgfr ou major
+du Cgfr
 
-Chef de groupe de service
+Suppléant du commandant du Corps des
+gardes-frontière
+Suppléant du chef d’un domaine de
+commandement
+
+Major du Cgfr ou capitaine du Cgfr
+
+Chef d’un domaine spécialisé
 Officier d’engagement
-Officier d’état-major
-Chef d’office spécialisé
+Chef d’un domaine de service
+Officier de liaison
+Officier
 
-Capitaine du Cgfr ou
-premier-lieutenant du Cgfr
+Capitaine du Cgfr
 
 Spécialiste
 
-Capitaine du Cgfr,
-premier-lieutenant du Cgfr,
-lieutenant du Cgfr,
-adjudant d’état-major du Cgfr,
-adjudant du Cgfr ou
-sergent-major du Cgfr
-
-Suppléant du chef de groupe de service
-
-Adjudant d’état-major du Cgfr,
-adjudant du Cgfr ou
-sergent-major du Cgfr
+Premier-lieutenant du Cgfr, lieutenant du Cgfr, adjudant d’état-major
+du Cgfr, adjudant du Cgfr ou sergentmajor du Cgfr
 
 Chef de service
 
-Adjudant d’état-major du Cgfr,
-adjudant du Cgfr ou
-sergent-major du Cgfr
+Adjudant du Cgfr
+
+Chef de poste
+
+Premier-lieutenant du Cgfr, lieutenant du Cgfr ou adjudant du Cgfr
+
+Chef d’équipe de la Formation spéciale
+(SOFO)
+
+Adjudant du Cgfr
+
+Suppléant du chef de poste
+Chef d’équipe
+
+Sergent-major du Cgfr
 
 26
 
 12
 
-Mise à jour selon le ch. II de l’O du DFF du 25 fév. 2011, en vigueur depuis le
-1er avril 2011 (RO 2011 1073).
+Nouvelle teneur selon le ch. I de l’O du DFF du 17 sept. 2015, en vigueur depuis le
+1er janv. 2016 (RO 2015 4039).
 
 631.011
 
@@ -829,44 +832,29 @@ Fonctions
 
 Grades
 
-Chef de poste
-Chef de centrale d’engagement
-Chef d’équipe dans la Formation spéciale
-
-Adjudant du Cgfr
-
-Suppléant du chef de poste
-Suppléant du chef de centrale d’engagement
-Observateur
-Chef d’équipe
+Suppléant du chef d’équipe
 Chef du trafic touristique
 
-Sergent-major du Cgfr
+Sergent-major du Cgfr ou sergent du
+Cgfr
 
-Suppléant du chef d’équipe
+Chef d’engagement
 Opérateur
-
-Sergent-major du Cgfr ou
-sergent du Cgfr
+Collaborateur spécialisé
 
 Sergent du Cgfr
-Chef d’engagement
-Chef de l’équipe de vérification des automobiles
-(EVA)
-Suppléant du chef EVA
-Collaborateur spécialisé affecté à des tâches
-spéciales
+
 Garde-frontière
 Collaborateur spécialisé
 
-Caporal du Cgfr, appointé du Cgfr
-ou garde-frontière
+Caporal du Cgfr, appointé du Cgfr ou
+garde-frontière
 
 13
 
 631.011
 
-Régime général
+Régime général douanier
 
 Annexe 3
 (art. 30)
