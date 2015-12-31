@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "571.111"
 title: "Gesundheitsverordnung"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/82004/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/82010/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16637"
 format: "pdf"
 ---
@@ -21,6 +21,7 @@ gestützt auf § 62 Abs. 3 des Gesundheitsgesetzes (GesG) vom 16. Oktober
 2002, 2
 
 beschliesst:
+
 I. Allgemeine Bestimmungen
 §1
 
@@ -42,7 +43,8 @@ für den Schutz vor Passivrauchen (§ 9a Abs. 3 GesG).
 Das Amt für Gesundheit und Soziales ist das zuständige Amt (§ 6 Abs. 2
 GesG).
 3
-Die Bezirksärztinnen und Bezirksärzte unterstehen fachtechnisch der Kantonsärztin oder dem Kantonsarzt (§ 7 Abs. 1 GesG).
+Die Bezirksärzte unterstehen fachtechnisch dem Kantonsarzt (§ 7 Abs. 1
+GesG).
 1
 
 II. Gesundheitsförderung und Krankenpflege
@@ -59,20 +61,28 @@ Ambulante Dienste
 Kantonale ambulante Dienste sind (§ 10 Abs. 1 GesG):
 a) der Sozialpsychiatrische Dienst (SPD),
 b) der Kinder- und Jugendpsychiatrische Dienst (KJPD),
-SRSZ 1.1.2015
+SRSZ 1.2.2016
 
 1
 
 571.111
-c) die Frühberatungs- und Therapiestellen für Kinder (F+T);
-d) das Care Team (CT);
-e) Kinderspitex.
+c)
+d)
+e)
+f)
 
-§5
+die Frühberatungs- und Therapiestellen für Kinder (F+T);
+das Care Team (CT);
+Kinderspitex;
+die psychiatrischen Tageskliniken.
+
+§55
 
 Rettungswesen und medizinische Katastrophenhilfe
 
-Der Regierungsrat erlässt ein Konzept über den koordinierten Sanitätsdienst.
+Der Regierungsrat erlässt die erforderlichen Konzepte über den koordinierten
+Sanitätsdienst.
+2
 Das Departement des Innern ist zuständig für die Organisation und den Einsatz
 von zwei mobilen Sanitätshilfsstellen und des CareTeams.
 3
@@ -80,40 +90,38 @@ Das Departement des Innern erlässt Richtlinien über die Sanitätsdienstlichen
 Ersteinsatzelemente (SEE) in den Gemeinden und über den Sanitätsdienst bei
 Grossanlässen.
 1
-2
 
 §6
 
 Patientenverfügung
 
-Von urteilsfähigen Patientinnen und Patienten schriftlich verfasste Verfügungen, worin sie gewisse Behandlungsmethoden und Eingriffe, insbesondere die
-Ergreifung lebensverlängernder Massnahmen oder im Falle des Todes die Vornahme einer Obduktion oder die Entnahme eines Organs erlauben oder ablehnen, sind zu befolgen.
+Von urteilsfähigen Patienten schriftlich verfasste Verfügungen, worin sie gewisse Behandlungsmethoden und Eingriffe, insbesondere die Ergreifung lebensverlängernder Massnahmen oder im Falle des Todes die Vornahme einer Obduktion
+oder die Entnahme eines Organs erlauben oder ablehnen, sind zu befolgen.
 2
 Schriftliche Patientenverfügungen sind unbeachtlich:
-a) wenn die Patientin oder der Patient im Zeitpunkt der beabsichtigten Massnahme urteilsfähig ist und die Patientenverfügung widerruft,
-b) wenn Anhaltspunkte dafür bestehen, dass die Patientin oder der Patient vor
-Eintritt der Urteilsunfähigkeit den Willen geändert hat,
+a) wenn der Patient im Zeitpunkt der beabsichtigten Massnahme urteilsfähig ist
+und die Patientenverfügung widerruft,
+b) wenn Anhaltspunkte dafür bestehen, dass der Patient vor Eintritt der Urteilsunfähigkeit den Willen geändert hat,
 c) soweit sie gegen gesetzliche Vorschriften verstossen.
 3
-Wenn eine Klarstellung mit der Patientin oder dem Patienten nicht möglich ist,
-sind die nächsten Angehörigen oder die Lebenspartnerin bzw. der Lebenspartner
-anzuhören.
+Wenn eine Klarstellung mit dem Patienten nicht möglich ist, sind die nächsten
+Angehörigen oder der Lebenpartner anzuhören.
 4
 Im Übrigen sind die entsprechenden Richtlinien der Schweizerischen Akademie der Medizinischen Wissenschaften massgebend.
 1
 
-§ 6a 5
+§ 6a 6
 
 Transplantationen
 
 Die Transplantation von Organen, Geweben oder Zellen richtet sich nach den
-Bestimmungen des Transplantationsgesetzes 6.
+Bestimmungen des Transplantationsgesetzes 7.
 2
 Der Regierungsrat kann die Aufgaben der unabhängigen Instanz gemäss Art.
 13 Abs. 2 Bst. i des Transplantationsgesetzes mit Vereinbarung der zuständigen Behörde eines andern Kantons übertragen und die weiteren Einzelheiten
 regeln.
 3
-Das Amt für Gesundheit und Soziales stellt sicher, dass in den Schwyzer Spitälern, in denen Spenderinnen und Spender betreut werden, die mit einer Transplantation zusammenhängenden Tätigkeiten organisiert und koordiniert werden.
+Das Amt für Gesundheit und Soziales stellt sicher, dass in den Schwyzer Spitälern, in denen Spender betreut werden, die mit einer Transplantation zusammenhängenden Tätigkeiten organisiert und koordiniert werden.
 1
 
 2
@@ -122,31 +130,32 @@ Das Amt für Gesundheit und Soziales stellt sicher, dass in den Schwyzer Spitäl
 III. Gesundheitsberufe
 
 A. Allgemeine Bestimmungen
-§77
+§78
 
 Bewilligungspflichtige Berufe
 
 Eine Berufsausübungsbewilligung benötigen folgende medizinische Fachpersonen, sofern sie ihre Tätigkeit in eigener fachlicher Verantwortung ausüben (§ 18
 Abs. 2 GesG):
-a) Akupunkteurinnen und Akupunkteure,
-b) Apothekerinnen und Apotheker,
-c) Ärztinnen und Ärzte,
-d) Chiropraktorinnen und Chiropraktoren,
-e) Drogistinnen und Drogisten,
-f) Ergotherapeutinnen und Ergotherapeuten,
-g) Ernährungsberaterinnen und Ernährungsberater,
-h) Hebammen und Entbindungspfleger,
-i) Pflegefachfrauen und Pflegefachmänner,
-j) Leiterinnen und Leiter von medizinischen Laboratorien,
-k) Logopädinnen und Logopäden,
-l) medizinische Masseurinnen und medizinische Masseure,
-m) Osteopathinnen und Osteopathen,
-n) Physiotherapeutinnen und Physiotherapeuten,
-o) Podologinnen und Podologen,
-p) Psychotherapeutinnen und Psychotherapeuten,
-q) Rettungssanitäterinnen und Rettungssanitäter,
-r) Zahnärztinnen und Zahnärzte,
-s) Dentalhygienikerinnen und Dentalhygieniker.
+a) Akupunkteure,
+b) Apotheker,
+c) Ärzte,
+d) Chiropraktoren,
+e) Drogisten,
+f) Ergotherapeuten,
+g) Ernährungsberater,
+h) Hebammen,
+i) Pflegefachmänner,
+j) Leiter von medizinischen Laboratorien,
+k) Logopäden,
+l) medizinische Masseure,
+m) Osteopathen,
+n) Physiotherapeuten,
+o) Podologen,
+p) Psychotherapeuten,
+q) Rettungssanitäter,
+r) Zahnärzte,
+s) Dentalhygieniker;
+t) Naturheilpraktiker.
 §8
 
 Gesuch
@@ -168,7 +177,7 @@ Bei Bedarf können weitere Unterlagen, insbesondere Beglaubigungen, verlangt
 werden.
 1
 
-SRSZ 1.1.2015
+SRSZ 1.2.2016
 
 3
 
@@ -180,12 +189,12 @@ Umfang von höchstens einem Jahr anerkennen.
 
 3
 
-§9
+§99
 
 Diplome und Fähigkeitsausweise
 
 Diplome und Fähigkeitsausweise sind im Original oder in einer beglaubigten
-Abschrift vorzulegen.
+Abschrift vorzulegen, sofern der Gesuchsteller nicht in einem nationalen Register über Gesundheitsberufe erfasst ist.
 2
 Unterlagen, die nicht in einer schweizerischen Amtssprache abgefasst sind,
 sind in einer beglaubigten Übersetzung einzureichen.
@@ -207,91 +216,91 @@ oder des Betriebes müssen dem Amt für Gesundheit und Soziales innert 30
 Tagen gemeldet werden.
 1
 
-§ 11
+§ 11 10
 
 Veröffentlichungen
 
-Die Erteilung einer Berufsausübungsbewilligung sowie das Erlöschen bei Entzug
-oder Verzicht ist im Amtsblatt zu veröffentlichen.
+Die Erteilung einer Berufsausübungsbewilligung ist im Amtsblatt zu veröffentlichen. Vorbehalten bleibt § 23 Abs. 2 GesG.
 § 12
 
 Besondere Pflichten
 
 Fachpersonen mit einer Berufsausübungsbewilligung sind verpflichtet:
 a) eine dafür zuständige Fachperson beizuziehen, wenn der gesundheitliche
-Zustand der Patientin oder des Patienten eine spezifische Abklärung oder
-Behandlung erfordert,
-b) die Patientinnen und Patienten insbesondere dann zu informieren, falls kein
-Anspruch auf Leistungen der obligatorischen Krankenpflegeversicherung besteht.
-§ 13 8
+Zustand des Patienten eine spezifische Abklärung oder Behandlung erfordert,
+b) die Patienten insbesondere dann zu informieren, falls kein Anspruch auf
+Leistungen der obligatorischen Krankenpflegeversicherung besteht.
+§ 13 11
 
 Geltungsdauer der Bewilligung
 
-Die Berufsausübungsbewilligung erlischt, wenn die bewilligte selbstständige
-Tätigkeit
-a) nicht innert einem Jahr seit Erteilung der Bewilligung aufgenommen wird;
-oder
-
-1
+Die Bewilligung zur selbstständigen Berufsausübung wird bis zum Ablauf des
+70. Altersjahres befristet. Auf Gesuch hin wird sie für jeweils drei Jahre erneuert, wenn die Voraussetzungen nach § 22 GesG weiterhin erfüllt sind.
 
 4
 
 571.111
-b) während zwei Jahren nicht mehr ausgeübt wird.
-2
-Die Bewilligung zur selbstständigen Berufsausübung wird bis zum Ablauf des
-70. Altersjahres befristet. Auf Gesuch hin wird die Bewilligung für jeweils drei
-Jahre erneuert, wenn die Voraussetzungen nach § 22 GesG weiterhin erfüllt sind.
 
 B. Besondere Bestimmungen für einzelne bewilligungspflichtige Berufe
-§ 14 9
+§ 14 12
 
-Ärztinnen und Ärzte
+Ärzte
 
-Ärztinnen und Ärzte sind berechtigt, Gesundheitsstörungen, ihre Ursachen und
-Erscheinungsformen festzustellen und zu behandeln sowie ihnen vorzubeugen.
+Ärzte sind berechtigt, Gesundheitsstörungen, ihre Ursachen und Erscheinungsformen festzustellen und zu behandeln sowie ihnen vorzubeugen.
 2
-Die Erteilung einer Berufsausübungsbewilligung setzt voraus, dass die Gesuchstellenden im Besitz eines eidgenössischen Diploms und eines Weiterbildungstitels sind.
+Die Erteilung einer Berufsausübungsbewilligung setzt voraus, dass die Gesuchstellenden die Bewilligungsvoraussetzungen gemäss Art. 36 Medizinalberufegesetz 13 erfüllen.
 3
-Einer Bewilligung zur selbstständigen ärztlichen Tätigkeit bedürfen:
-a) die Ärztinnen und Ärzte mit privater Praxis,
-b) die Chefärztinnen und -ärzte, Co-Chefärztinnen und -ärzte, Leitende Ärztinnen und Ärzte sowie Konsiliar- und Belegärztinnen und -ärzte der öffentlichen und privaten Spitäler und der ambulanten Dienste.
+Einer Bewilligung zur ärztlichen Tätigkeit bedürfen:
+a) die Ärzte in privater Praxis;
+b) die Chefärzte, Co-Chefärzte, Leitende Ärzte sowie Konsiliar- und Belegärzte
+der öffentlichen und privaten Spitäler und der ambulanten Dienste.
 1
 
-§ 15
+§ 15 14
 
-Apothekerinnen und Apotheker
+Apotheker
 
-Apothekerinnen und Apotheker sind zur Herstellung und Abgabe von Heilmitteln und weiteren Produkten, zur Beratung über Arzneimittel sowie zur Leitung
-einer Apotheke gemäss den eidgenössischen, interkantonalen und kantonalen
-Vorschriften berechtigt.
+Apotheker sind zur Herstellung und Abgabe von Heilmitteln und weiteren Produkten, zur Anwendung verschreibungspflichtiger Arzneimittel, zur Beratung
+über Arzneimittel sowie zur Leitung einer Apotheke gemäss den eidgenössischen, interkantonalen und kantonalen Vorschriften berechtigt.
 2
-Die Erteilung einer Berufsausübungsbewilligung setzt voraus, dass die Gesuchstellenden im Besitz eines eidgenössischen Diploms sind.
+Die Erteilung einer Berufsausübungsbewilligung setzt voraus, dass die Gesuchstellenden die Bewilligungsvoraussetzungen gemäss Art. 36 MedBG erfüllen.
 3
-Die Apotheke kann ohne zusätzliche Bewilligung als Apotheke und Drogerie
+Mit Bewilligung des Amtes für Gesundheit und Soziales sind Apotheker, die
+über eine genügende fachliche Aus- und Weiterbildung verfügen, befugt, ohne
+ärztliche Verschreibung an gesunden Personen ab 16 Jahren folgende Impfungen
+vorzunehmen:
+a) Impfung gegen Grippe;
+b) Impfung gegen Frühsommer-Meningoenzephalitis (FSME);
+c) Folgeimpfungen Hepatitis A, Hepatitis B und Hepatitis A und B, wenn die
+erste Impfung durch einen Arzt erfolgt ist.
+4
+Die Apotheke kann ohne zusätzliche Bewilligung als Apotheke oder Drogerie
 geführt werden. Die beiden Bereiche müssen für das Publikum erkennbar voneinander getrennt sein.
 1
 
-§ 16
+§ 16 15
 
-Zahnärztinnen und Zahnärzte
+Zahnärzte
 
-Zahnärztinnen und Zahnärzte sind berechtigt, die erforderlichen konservierenden, chirurgischen, prothetischen und orthopädischen Massnahmen zur Vorbeugung, Feststellung und Behandlung von Krankheiten, Anomalien und Verletzungen der Zähne, des Kiefers und der Mundhöhle zu treffen.
+Zahnärzte sind berechtigt, die erforderlichen konservierenden, chirurgischen,
+prothetischen und orthopädischen Massnahmen zur Vorbeugung, Feststellung
+und Behandlung von Krankheiten, Anomalien und Verletzungen der Zähne, des
+Kiefers und der Mundhöhle zu treffen.
 2
-Die Erteilung einer Berufsausübungsbewilligung setzt voraus, dass die Gesuchstellenden im Besitz eines eidgenössischen Diploms sind.
+Die Erteilung einer Berufsausübungsbewilligung setzt voraus, dass die Gesuchstellenden die Bewilligungsvoraussetzungen gemäss Art. 36 MedBG erfüllen.
 1
 
-§ 17 10
+§ 17 16
 
-Chiropraktorinnen und Chiropraktoren
+Chiropraktoren
 
-Chiropraktorinnen und Chiropraktoren sind berechtigt:
+Chiropraktoren sind berechtigt:
 a) nach chiropraktorischem Befund Krankheiten und Funktionsstörungen des
 Bewegungsapparates mit chiropraktorischen Techniken zu behandeln,
 
 1
 
-SRSZ 1.1.2015
+SRSZ 1.2.2016
 
 5
 
@@ -301,48 +310,33 @@ c) die für ihre Tätigkeit nötigen Laboruntersuchungen durchzuführen,
 d) eine Röntgenanlage für diagnostische Zwecke im Rahmen von Buchstabe a)
 zu betreiben, sofern sie im Besitz der notwendigen Betriebsbewilligung gemäss der eidgenössischen Strahlenschutzgesetzgebung sind.
 2
-Die Erteilung einer Berufsausübungsbewilligung setzt voraus, dass die Gesuchstellenden im Besitz eines eidgenössischen Diploms und eines Weiterbildungstitels sind.
-§ 18
+Die Erteilung einer Berufsausübungsbewilligung setzt voraus, dass die Gesuchstellenden die Bewilligungsvoraussetzungen gemäss Art. 36 MedBG erfüllen.
+§ 18 17
 
-Psychotherapeutinnen und Psychotherapeuten
+Psychotherapeuten
 
-Psychotherapeutinnen und Psychotherapeuten ohne ärztliche Grundausbildung
-sind zur Feststellung und Behandlung psychischer Störungen und Krankheiten
-mit psychotherapeutischen Methoden berechtigt.
+Psychotherapeuten ohne ärztliche Grundausbildung sind zur Feststellung und
+Behandlung psychischer Störungen und Krankheiten mit psychotherapeutischen
+Methoden berechtigt.
 2
-Die Erteilung einer Berufsausübungsbewilligung setzt voraus, dass sich die Gesuchstellenden über folgende Voraussetzungen ausweisen können:
-a) Eine Grundausbildung, in der Regel in Psychologie als Hauptfach unter Einschluss der Psychopathologie oder einer anderen gleichwertigen Fächerverbindung mit Abschluss an einer schweizerischen Hochschule. Das Amt für
-Gesundheit und Soziales kann eine abweichende Grundausbildung ausnahmsweise anerkennen, wenn die Gesuchstellenden eine dem Hochschulabschluss gleichwertige Ausbildung im Fach Psychologie nachweisen.
-b) Eine fachliche Weiterbildung nach Studienabschluss, die umfasst:
-- eine integrale Spezialausbildung zur Psychotherapeutin oder zum Psychotherapeuten. Diese muss auf einer wissenschaftlich anerkannten Psychotherapiemethode basieren, deren Wirksamkeit sich über ein breites Anwendungsgebiet erstreckt. Die Ausbildung muss die Anwendung der gewählten Methode auf die eigene Person sowie auf andere Personen unter
-fachlicher Kontrolle umfassen.
-- eine Praxistätigkeit von mindestens zwei Jahren in einer Einrichtung der
-psychosozialen Gesundheitsversorgung, in der Kinder, Jugendliche und
-Erwachsene mit psychischen Krankheiten und seelischen Störungen psychotherapeutisch behandelt werden, wie zum Beispiel in psychiatrischen
-Kliniken oder Polikliniken oder in einer anderen anerkannten psychotherapeutischen Einrichtung.
+Die Erteilung einer Berufsausübungsbewilligung setzt voraus, dass die Gesuchstellenden die Bewilligungsvoraussetzungen gemäss Art. 24 Psychologieberufegesetz 18 erfüllen.
 1
 
 § 19
 
-Hebammen und Entbindungspfleger
+Hebammen
 
-Hebammen und Entbindungspfleger sind berechtigt:
+Hebammen sind berechtigt:
 a) Schwangere zu beraten, zu überwachen und sie auf die Geburt vorzubereiten,
 b) die Geburt zu leiten,
 c) die Wöchnerinnen und die Neugeborenen zu pflegen,
 d) Still- und Laktationsberatungen anzubieten,
 e) bei entsprechendem Nachweis (SDK und SRK) die Versorgung von Geburtsverletzungen und Episiotomien zu erbringen.
-
-1
-
-6
-
-571.111
-Die Erteilung einer Berufsausübungsbewilligung setzt voraus, dass die Gesuchstellenden die in der KVV 11 genannten Bedingungen erfüllen.
-3
-Die Gemeinden können den Hebammen und Entbindungspflegern für Hausgeburten und für Wochenbettpflege bei ambulanten Geburten eine Entschädigung
-ausrichten.
 2
+Die Erteilung einer Berufsausübungsbewilligung setzt voraus, dass die Gesuchstellenden die in der KVV 19 genannten Bedingungen erfüllen.
+3
+Die Gemeinden können den Hebammen für Hausgeburten und für Wochenbettpflege bei ambulanten Geburten eine Entschädigung ausrichten.
+1
 
 § 20
 
@@ -355,111 +349,110 @@ b) die Behandlungspflege nach ärztlicher Anordnung sowie die Grundpflege
 auszuüben,
 c) die Ausübung der Lebensaktivitäten zu unterstützen, Präventionsmassnahmen durchzuführen sowie die Patienten zu informieren und zu beraten.
 2
-Die Erteilung einer Berufsausübungsbewilligung setzt voraus, dass die Gesuchstellenden die in der KVV 12 genannten Bedingungen erfüllen.
+Die Erteilung einer Berufsausübungsbewilligung setzt voraus, dass die Gesuchstellenden die in der KVV 20 genannten Bedingungen erfüllen.
 1
 
 § 21
 
-Physiotherapeutinnen und Physiotherapeuten
+Physiotherapeuten
 
-Physiotherapeutinnen und Physiotherapeuten sind berechtigt, Kranke, Verletzte
-und Behinderte durch Techniken der aktiven und passiven Krankengymnastik, durch Massage oder durch anerkannte physikalische Behandlungsmethoden
-zu behandeln und ihre Bewegungsfunktion zu erhalten oder zu verbessern.
-2
-Die Erteilung einer Berufsausübungsbewilligung setzt voraus, dass die Gesuchstellenden die in der KVV 13 genannten Bedingungen erfüllen.
+Physiotherapeuten sind berechtigt, Kranke, Verletzte und Behinderte durch
+Techniken der aktiven und passiven Krankengymnastik, durch Massage oder
+
 1
 
+6
+
+571.111
+durch anerkannte physikalische Behandlungsmethoden zu behandeln und ihre
+Bewegungsfunktion zu erhalten oder zu verbessern.
+2
+Die Erteilung einer Berufsausübungsbewilligung setzt voraus, dass die Gesuchstellenden die in der KVV 21 genannten Bedingungen erfüllen.
 § 22
 
-Ergotherapeutinnen und Ergotherapeuten
+Ergotherapeuten
 
-Ergotherapeutinnen und Ergotherapeuten sind berechtigt, physisch und psychisch Kranke oder Behinderte im Hinblick darauf zu behandeln, die Selbstständigkeit/Handlungsfähigkeit in persönlichen, sozialen und beruflichen Lebensbereichen wieder zu erlangen und zu erhalten.
+Ergotherapeuten sind berechtigt, physisch und psychisch Kranke oder Behinderte im Hinblick darauf zu behandeln, die Selbstständigkeit/Handlungsfähigkeit
+in persönlichen, sozialen und beruflichen Lebensbereichen wieder zu erlangen
+und zu erhalten.
 2
-Die Erteilung einer Berufsausübungsbewilligung setzt voraus, dass die Gesuchstellenden die in der KVV 14 genannten Bedingungen erfüllen.
+Die Erteilung einer Berufsausübungsbewilligung setzt voraus, dass die Gesuchstellenden die in der KVV 22 genannten Bedingungen erfüllen.
 1
 
 § 23
 
-Rettungssanitäterinnen und Rettungssanitäter
+Rettungssanitäter
 
-Rettungssanitäterinnen und Rettungssanitäter sind berechtigt, selbstständig
-und in Zusammenarbeit mit anderen Fachleuten die präklinische Versorgung zu
-gewährleisten und dazu im Bereich des Notrufs, der lebensrettenden Sofortmassnahmen, der Bergung, der ausserklinischen Pflege, des Transports und der
-Notfallaufnahme des Spitals tätig zu sein. In medizinischen Belangen unterstehen sie der ärztlichen Verantwortung, im Bereich der Rettungstechnik und der
-ausserklinischen Pflege handeln sie eigenständig.
-
-1
-
-SRSZ 1.1.2015
-
-7
-
-571.111
+Rettungssanitäter sind berechtigt, selbstständig und in Zusammenarbeit mit
+anderen Fachleuten die präklinische Versorgung zu gewährleisten und dazu im
+Bereich des Notrufs, der lebensrettenden Sofortmassnahmen, der Bergung, der
+ausserklinischen Pflege, des Transports und der Notfallaufnahme des Spitals
+tätig zu sein. In medizinischen Belangen unterstehen sie der ärztlichen Verantwortung, im Bereich der Rettungstechnik und der ausserklinischen Pflege handeln sie eigenständig.
+2
 Die Erteilung einer Berufsausübungsbewilligung setzt voraus, dass die Gesuchstellenden im Besitz eines eidgenössischen Fähigkeitsausweises sind und eine
 mindestens zweijährige praktische Tätigkeit unter fachlicher Aufsicht seit Erlangen des Fähigkeitsausweises nachweisen können.
-
-2
+1
 
 § 24
 
-Drogistinnen und Drogisten
+Drogisten
 
-Drogistinnen und Drogisten sind berechtigt, gemäss den eidgenössischen,
-interkantonalen und kantonalen Vorschriften Arzneimittel und weitere Produkte
-herzustellen und abzugeben sowie eine Drogerie zu führen.
+Drogisten sind berechtigt, gemäss den eidgenössischen, interkantonalen und
+kantonalen Vorschriften Arzneimittel und weitere Produkte herzustellen und
+abzugeben sowie eine Drogerie zu führen.
 2
-Die Erteilung einer Berufsausübungsbewilligung setzt voraus, dass die Gesuchstellenden im Besitz eines Diploms der höheren Fachprüfung für Drogistinnen
-und Drogisten sind.
+Die Erteilung einer Berufsausübungsbewilligung setzt voraus, dass die Gesuchstellenden im Besitz eines Diploms der höheren Fachprüfung für Drogisten sind.
 1
 
 § 25
 
-Logopädinnen und Logopäden
+Logopäden
 
-Logopädinnen und Logopäden sind berechtigt, Prävention, Abklärungen und
-Behandlungen von Patienten mit komplexen Sprach-, Sprech-, Stimm- oder
-Schluckstörungen unter Berücksichtigung des klinisch-medizinischen Zustandes
-sowie die Beratung der Angehörigen durchzuführen.
+Logopäden sind berechtigt, Prävention, Abklärungen und Behandlungen von
+Patienten mit komplexen Sprach-, Sprech-, Stimm- oder Schluckstörungen unter
+Berücksichtigung des klinisch-medizinischen Zustandes sowie die Beratung der
+Angehörigen durchzuführen.
 2
-Die Erteilung einer Berufsausübungsbewilligung setzt voraus, dass die Gesuchstellenden die in der KVV 15 genannten Bedingungen erfüllen.
+Die Erteilung einer Berufsausübungsbewilligung setzt voraus, dass die Gesuchstellenden die in der KVV 23 genannten Bedingungen erfüllen.
 1
 
 § 26
 
-Ernährungsberaterinnen und Ernährungsberater
+Ernährungsberater
 
-Ernährungsberaterinnen und Ernährungsberater sind berechtigt, Ernährungsberatungen im Bereiche der Gesundheitsvorsorge und der Gesundheitsförderung
-vorzunehmen sowie Patientinnen und Patienten zu beraten und Ernährungstherapien zu planen, durchzuführen und zu überwachen.
-2
-Die Erteilung einer Berufsausübungsbewilligung setzt voraus, dass die Gesuchstellenden die in der KVV 16 genannten Bedingungen erfüllen.
+Ernährungsberater sind berechtigt, Ernährungsberatungen im Bereiche der
+Gesundheitsvorsorge und der Gesundheitsförderung vorzunehmen sowie Patien-
+
 1
 
-§ 27 17
+SRSZ 1.2.2016
 
-Medizinische Masseurinnen und medizinische Masseure
+7
 
-Medizinische Masseurinnen und medizinische Masseure sind berechtigt,
-selbstständig Massagen durchzuführen sowie Methoden der physikalischen
-Therapie mit Mitteln wie Wasser, Wärme, Licht und Strom anzuwenden.
+571.111
+tinnen und Patienten zu beraten und Ernährungstherapien zu planen, durchzuführen und zu überwachen.
+2
+Die Erteilung einer Berufsausübungsbewilligung setzt voraus, dass die Gesuchstellenden die in der KVV 24 genannten Bedingungen erfüllen.
+§ 27 25
+
+Medizinische Masseure
+
+Medizinische Masseure sind berechtigt, selbstständig Massagen durchzuführen
+sowie Methoden der physikalischen Therapie mit Mitteln wie Wasser, Wärme,
+Licht und Strom anzuwenden.
 2
 Die Erteilung einer Berufsausübungsbewilligung setzt voraus, dass die Gesuchstellenden im Besitz des eidgenössischen Fachausweises der Organisation der
 Arbeitswelt Medizinischer Masseure oder eines von einer gesamtschweizerischen
 Stelle anerkannten Fachausweises sind.
 1
 
-§ 28
+§ 28 26
 
-Podologinnen und Podologen
+Podologen
 
-Podologinnen und Podologen sind berechtigt zur:
+Podologen sind berechtigt zur:
 a) manuellen und maschinellen unblutigen Entfernung von Hühneraugen oder
 Hornhaut an den Füssen,
-
-1
-
-8
-
-571.111
 b) mechanischen Behandlung von eingewachsenen Nägeln und krankhaften
 Nagelveränderungen,
 c) Nagelprothetik und Spangentechnik,
@@ -467,15 +460,16 @@ d) Anbringung von Entlastungsorthesen und -verbänden,
 e) Anwendung und Abgabe von Fussbandagen, -einlagen, -stützen und Kompressionsstrümpfen sowie Wundverbänden,
 f) klassische Fuss- und Unterschenkelmassage.
 2
-Die Erteilung einer Berufsausübungsbewilligung setzt voraus, dass die Gesuchstellenden im Besitz eines von einer gesamtschweizerischen Stelle oder vom
-Amt für Gesundheit und Soziales anerkannten Fähigkeitsausweises sind.
+Die Erteilung einer Berufsausübungsbewilligung setzt voraus, dass die Gesuchstellenden im Besitz eines eidgenössisch anerkannten Diploms einer höheren
+Fachschule oder eines gleichwertigen, von einer gesamtschweizerischen Stelle
+anerkannten Diploms sind.
+1
+
 § 29
 
-Akupunkteurinnen und Akupunkteure
+Akupunkteure
 
-Akupunkteurinnen und Akupunkteure sind zur Vorbeugung, Feststellung und
-Behandlung von Krankheiten, Verletzungen und anderen gesundheitlichen Störungen mittels der Methoden der Traditionellen Chinesischen Medizin (TCM)
-berechtigt.
+Akupunkteure sind zur Vorbeugung, Feststellung und Behandlung von Krankheiten, Verletzungen und anderen gesundheitlichen Störungen mittels der Methoden der Traditionellen Chinesischen Medizin (TCM) berechtigt.
 2
 Die Gesuchstellenden haben eine mindestens dreijährige Fachausbildung
 nachzuweisen, welche in der Regel 1150 Lerneinheiten in Grundlagen TCM,
@@ -485,53 +479,48 @@ Psychosomatik, Notfallmedizin, System und Gesetzgebung des Gesundheitswesens sow
 b) Anamnese, Diagnosestellung, Meridiansysteme, Elementenlehre, Punktlokalisation und saubere Nadeltechnik nach den Regeln der Akupunktur.
 1
 
-§ 30 18
+8
 
-Osteopathinnen und Osteopathen
+571.111
+§ 30 27
 
-Osteopathinnen und Osteopathen sind insbesondere berechtigt, Blockierungen
-und Einschränkungen der Körpersysteme durch manuelle Behandlung des Skeletts, der Gefässe, der Muskeln und der inneren Organe zu behandeln. Sie sind
-befugt, einen osteopathischen Befund zu erstellen. Weitergehende diagnostische
-Massnahmen bleiben Ärzten und Chiropraktoren vorbehalten. Insbesondere sind
-Osteopathinnen und Osteopathen nicht befugt, andere Interventionen, zum
-Beispiel Injektionen oder Manipulationen durch Impulse vorzunehmen.
+Osteopathen
+
+Osteopathen sind insbesondere berechtigt, Blockierungen und Einschränkungen der Körpersysteme durch manuelle Behandlung des Skeletts, der Gefässe,
+der Muskeln und der inneren Organe zu behandeln. Sie sind befugt, einen osteopathischen Befund zu erstellen. Weitergehende diagnostische Massnahmen
+bleiben Ärzten und Chiropraktoren vorbehalten. Insbesondere sind Osteopathinnen und Osteopathen nicht befugt, andere Interventionen, zum Beispiel Injektionen oder Manipulationen durch Impulse vorzunehmen.
 2
 Die Erteilung einer Berufsausübungsbewilligung setzt voraus, dass die Gesuchstellenden im Besitz eines eidgenössischen oder eines von einer gesamtschweizerischen Stelle anerkannten Fähigkeitsausweises sind.
 1
 
 § 31
 
-Leiterinnen und Leiter von medizinischen Laboratorien
+Leiter . medizinischen Laboratorien
 
-Leiterinnen und Leiter von medizinischen Laboratorien sind zur Führung eines
-Labors zur Durchführung von medizinischen und pharmazeutischen Analysen
-berechtigt. Verboten sind diagnostische und therapeutische Tätigkeiten an Patientinnen und Patienten.
+Leiter von medizinischen Laboratorien sind zur Führung eines Labors zur
+Durchführung von medizinischen und pharmazeutischen Analysen berechtigt.
+Verboten sind diagnostische und therapeutische Tätigkeiten an Patientinnen und
+Patienten.
 2
-Die Erteilung einer Berufsausübungsbewilligung setzt voraus, dass die Gesuchstellenden die in der KVV 19 genannten Bedingungen erfüllen.
+Die Erteilung einer Berufsausübungsbewilligung setzt voraus, dass die Gesuchstellenden die in der KVV 28 genannten Bedingungen erfüllen.
 1
 
-SRSZ 1.1.2015
+§ 31a 29
 
-9
+Dentalhygieniker
 
-571.111
-§ 31a 20
-
-Dentalhygienikerinnen und Dentalhygieniker
-
-Dentalhygienikerinnen und Dentalhygieniker sind berechtigt:
+Dentalhygieniker sind berechtigt:
 a) selbstständig Zahnreinigungen und Zahnsteinentfernungen vorzunehmen;
 b) Patientinnen und Patienten über Mundhygiene und Zahnprophylaxe zu beraten und anzuleiten;
-c) auf Verordnung einer Zahnärztin oder eines Zahnarztes bzw. einer Ärztin oder
-eines Arztes paradontaltherapeutische Leistungen zu erbringen, soweit diese
-Behandlung keine zahnärztlichen Fachkenntnisse voraussetzt;
-d) die von der Kantonsapothekerin oder vom Kantonsapotheker bezeichneten
-Arzneimittel anzuwenden.
+c) auf Verordnung eines Zahnarztes bzw. eines Arztes paradontaltherapeutische
+Leistungen zu erbringen, soweit diese Behandlung keine zahnärztlichen
+Fachkenntnisse voraussetzt;
+d) die vom Kantonsapotheker bezeichneten Arzneimittel anzuwenden.
 2
-Dentalhygienikerinnen und Dentalhygieniker dürfen keine medizinischen Risikopatientinnen und -patienten behandeln und keine Diagnosen stellen. Bei
-Verdacht auf Komplikationen oder Erkrankungen der Zähne oder der Mundhöhle
-ist eine Zahnärztin oder ein Zahnarzt beizuziehen oder die Patientin oder der
-Patient an eine solche Medizinalperson zu verweisen.
+Dentalhygieniker dürfen keine medizinischen Risikopatienten behandeln und
+keine Diagnosen stellen. Bei Verdacht auf Komplikationen oder Erkrankungen
+der Zähne oder der Mundhöhle ist ein Zahnarzt beizuziehen oder der Patient an
+eine solche Medizinalperson zu verweisen.
 3
 Die Erteilung einer Berufsausübungsbewilligung setzt voraus, dass die Gesuchstellenden:
 a) im Besitz eines eidgenössisch anerkannten Diploms oder eines als gleichwertig anerkannten Ausweises sind;
@@ -539,8 +528,28 @@ b) nach Erlangen des Diploms eine mindestens zweijährige praktische Tätigkeit
 unter fachlicher Aufsicht ausgeübt haben.
 1
 
+§ 31b 30
+
+Naturheilpraktiker
+
+Naturheilpraktiker sind berechtigt, die Heilmethoden der Alternativmedizin
+anzuwenden, soweit sie diese im Rahmen ihrer Aus- und Weiterbildung erworben
+
+1
+
+SRSZ 1.2.2016
+
+9
+
+571.111
+haben, und die vom Schweizerischen Heilmittelinstitut bezeichneten, nicht
+verschreibungspflichtigen Arzneimittel selbstständig abgeben.
+2
+Die Erteilung einer Berufsausübungsbewilligung setzt voraus, dass die Gesuchstellenden im Besitz eines Diploms einer eidgenössisch anerkannten Ausbildung
+sind.
+
 C. Stellvertretung und unselbstständige Tätigkeiten
-§ 32 21
+§ 32 31
 
 Stellvertretung
 
@@ -558,26 +567,20 @@ Dauer der Stellvertretung dem Amt für Gesundheit und Soziales eingereicht
 werden.
 1
 
-§ 33
+§ 33 32
 
 Unselbstständige Tätigkeiten
 
 Die unselbstständige Berufsausübung der bewilligungspflichtigen Berufe bedarf keiner Bewilligung. Unselbstständige Fachpersonen arbeiten im Namen und
-auf Rechnung der zur selbstständigen Berufsausübung zugelassenen Fachperson.
-
-1
-
-10
-
-571.111
+auf Rechnung der zur selbstständigen Berufsausübung zugelassenen Fachperson. Vorbehalten bleibt § 20 Bst. b GesG.
+2
 Die zur selbstständigen Berufsausübung zugelassene Fachperson darf nur
 Verrichtungen übertragen, zu deren Ausführung sie selbst berechtigt ist. Sie hat
 sich zu vergewissern, dass die für sie Tätigen die übertragene Verrichtung beherrschen. Sie muss ferner die Ausführung überwachen und in der Regel anwesend sein.
-
-2
+1
 
 IV. Medizinische Organisationen und Einrichtungen
-§ 34 22
+§ 34 33
 
 Bewilligungspflichtige Betriebe
 
@@ -587,11 +590,16 @@ b) medizinische Institute und Laboratorien,
 c) Ergo- und Physiotherapie-Organisationen,
 c) Krankentransport- und Rettungsdienste,
 d) Organisationen der Krankenpflege und Hilfe zu Hause,
-e) Einrichtungen, die der ambulanten Krankenpflege durch Ärztinnen und Ärzte
-dienen.
-2
-Für Spitäler und ähnliche Einrichtungen bleiben die besonderen Bestimmungen, insbesondere der Spitalverordnung, 23 vorbehalten.
+e) Einrichtungen, die der ambulanten Krankenpflege durch Ärzte dienen.
+
 1
+
+10
+
+571.111
+Für Spitäler und ähnliche Einrichtungen bleiben die besonderen Bestimmungen, insbesondere der Spitalverordnung, 34 vorbehalten.
+
+2
 
 § 35
 
@@ -604,12 +612,12 @@ b) der Nachweis über die Eignung der Räumlichkeiten, Einrichtungen und Ausrüs
 c) der Nachweis über den Einsatz von fachlich hinreichend ausgebildetem Personal,
 d) die allfälligen Berufsausübungsbewilligungen oder Betriebsbewilligungen
 anderer Kantone,
-e) der Nachweis, dass die Bestimmungen der KVV 24 und der KLV25 erfüllt sind.
+e) der Nachweis, dass die Bestimmungen der KVV 35 und der KLV 36 erfüllt sind.
 2
 Das Amt für Gesundheit und Soziales kann bei Bedarf weitere Unterlagen verlangen.
 1
 
-§ 36
+§ 36 37
 
 Betriebsführung
 
@@ -618,162 +626,177 @@ muss den Betrieb persönlich führen und während der Öffnungszeiten in der
 Regel anwesend sein. Bei unumgänglicher Abwesenheit hat sie sich durch eine
 Fachperson mit entsprechender Berufsausübungsbewilligung vertreten zu lassen.
 2
-Die Inhaberin oder der Inhaber der Betriebsbewilligung sorgt dafür, dass der
-Betrieb vorschriftsgemäss geführt wird und dass die Dienstleistungen ausschliesslich durch Personen angeboten werden, die dafür über die erforderliche
-fachliche Qualifikation sowie über die erforderliche Berufsausübungsbewilligung
+Der Inhaber der Betriebsbewilligung sorgt dafür, dass der Betrieb vorschriftsgemäss geführt wird und dass die Dienstleistungen ausschliesslich durch Personen angeboten werden, die dafür über die erforderliche fachliche Qualifikation
 verfügen.
-1
-
-SRSZ 1.1.2015
-
-11
-
-571.111
+3
 Jede Tatsache, die für die Betriebsbewilligung von Belang ist, namentlich:
 a) Eröffnung, Wiedereröffnung, Verlegung und Aufgabe der Tätigkeit oder des
 Betriebes,
 b) Wechsel bei der verantwortlichen fachlichen Betriebsleitung,
 c) Vergrösserung des Betriebes oder Änderung der Tätigkeit,
 ist dem Amt für Gesundheit und Soziales innert 30 Tagen zu melden.
-
-3
-
-§ 37
-
-Inspektionen
-
-Das Amt für Gesundheit und Soziales kann jederzeit und ohne Voranmeldung
-Inspektionen der Betriebsräumlichkeiten und –einrichtungen durchführen oder
-durchführen lassen. Vorbehalten bleibt die Zuständigkeit anderer Stellen nach
-besonderen Vorschriften.
-2
-Den Inspektorinnen und Inspektoren ist Zugang zu allen Räumlichkeiten und
-Einrichtungen zu gewähren. Die Aufzeichnungen sind auf Verlangen herauszugeben.
 1
 
+§ 37 38
+
 V. Schlussbestimmungen
-§ 38
+§ 38 39
 
 Änderung eines Erlasses
 
-Die Vollziehungsverordnung zum Bundesgesetz über den Verkehr mit Giften
-(Giftgesetz) vom 3. September 1973 26 wird wie folgt geändert:
+Die Heilmittelverordnung vom 14. Dezember 2010 40 wird wie folgt geändert:
 
-§9
-Mit der Bewilligung zur selbstständigen Berufsausübung an Ärzte, Zahnärzte und
-Tierärzte sowie mit der Bewilligung zur Führung einer Apotheke oder Drogerie
-wird gleichzeitig ohne besonderes Gesuch die allgemeine Bewilligung A bzw. B
-zum Verkehr mit allen Giften erteilt (Art. 31 und 32 der Giftverordnung27).
+§ 13 Abs. 1
+1
+Die Führung einer Patientenapotheke durch Medizinalpersonen und Naturheilpraktiker bedarf einer kantonalen Bewilligung.
+SRSZ 1.2.2016
+
+11
+
+571.111
 § 39
 
 Aufhebung von Erlassen
 
 Folgende Erlasse werden aufgehoben:
-a) Verordnung über die Zulassung medizinischer Fachpersonen und Organisationen vom 25. November 1997,28
+a) Verordnung über die Zulassung medizinischer Fachpersonen und Organisationen vom 25. November 1997, 41
 b) Verordnung über die Stellvertreter und Assistenten von Medizinalpersonen
-vom 17. Dezember 1979,29
-c) Verordnung über das Hebammenwesen vom 23. Mai 1989.30
+vom 17. Dezember 1979, 42
+c) Verordnung über das Hebammenwesen vom 23. Mai 1989. 43
 § 40
 
 Inkrafttreten
 
-Diese Verordnung tritt am 1. Januar 2004 in Kraft.31 Sie wird im Amtsblatt
+Diese Verordnung tritt am 1. Januar 2004 in Kraft. 44 Sie wird im Amtsblatt
 veröffentlicht und in die Gesetzsammlung aufgenommen.
-12
 
-571.111
 1
 
 GS 20-492 mit Änderungen vom 3. Juli 2007 (GS 21-135), vom 12. Januar 2010 (GS 22-90),
-vom 3. November 2010 (PflegefinanzierungsV, GS 22-123b), vom 14. Dezember 2010 (HeilmittelV, GS 22-133a) und vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS
-23-97).
+vom 3. November 2010 (PflegefinanzierungsV, GS 22-123b), vom 14. Dezember 2010 (HeilmittelV, GS 22-133a) vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 2397) und vom 9. Dezember 2015 (GS 24-59).
 2
 SRSZ 571.110.
 3
+
 Abs. 1 in der Fassung vom 12. Januar 2010.
-4
-
-Bst. d neu eingefügt am 3. Juli 2007 und Bst. e neu eingefügt am 3. November 2010.
-
+Bst. d neu eingefügt am 3. Juli 2007; Bst. e neu eingefügt am 3. November 2010 und Bst. f
+neu eingefügt am 9. Dezember 2015.
 5
-
-Neu eingefügt am 12. Januar 2010.
-
+Abs. 1 in der Fassung vom 9. Dezember 2015.
 6
-
+Neu eingefügt am 12. Januar 2010.
+7
 Bundesgesetz über die Transplantation von Organen, Geweben und Zellen vom 8. Oktober 2004
 (SR 810.21).
-7
-Bst. s neu eingefügt am 14. Dezember 2010.
 8
-
-Abs. 1 in der Fassung vom 12. Januar 2010 und Abs. 2 in der Fassung vom 14. Dezember
-2010.
+Bst. s neu eingefügt am 14. Dezember 2010; Bst. t neu eingefügt am 9. Dezember 2015.
 9
-Abs. 3 Bst. b in der Fassung vom 12. Januar 2010.
+Abs. 1 in der Fassung vom 9. Dezember 2015.
 10
+Fassung vom 9. Dezember 2015.
+4
 
-Abs. 2 in der Fassung vom 12. Januar 2010.
-Art. 45 KVV.
-12
-Art. 49 KVV.
 11
 
+Fassung vom 9. Dezember 2015.
+Abs. 3 Bst. b in der Fassung vom 12. Januar 2010; Abs. 2 und Abs. 3 Einleitungssatz und Bst.
+a in der Fassung vom 9. Dezember 2015.
 13
-
-Art. 47 KVV.
-
+Bundesgesetz über die universitären Medizinalberufe vom 23. Juni 2006 (Medizinalberufegesetz, MedBG, SR 811.11)
 14
-
-Art. 48 KVV.
-
+Abs. 1 bis 3 in der Fassung vom und Abs. 4 neu eingefügt am 9. Dezember 2015.
 15
-
-Art. 50 KVV.
-Art. 50a KVV.
-17
-Abs. 2 in der Fassung vom 12. Januar 2010.
+Abs. 2 in der Fassung vom 9. Dezember 2015.
 16
+Abs. 2 in der Fassung vom 9. Dezember 2015.
+12
 
+17
+
+Abs. 2 in der Fassung vom 9. Dezember 2015.
+Bundesgesetz über die Psychologieberufe vom 18. März 2011 (Psychologieberufegesetz, PsyG,
+SR 935.81).
+19
+Art. 45 KVV.
+20
+Art. 49 KVV.
+21
+Art. 47 KVV.
+22
+Art. 48 KVV.
+23
+Art. 50 KVV.
+24
+Art. 50a KVV.
+25
+Abs. 2 in der Fassung vom 12. Januar 2010.
+26
+Abs. 2 in der Fassung vom 9. Dezember 2015.
 18
+
+12
+
+571.111
+27
+28
 
 Abs. 2 in der Fassung vom 12. Januar 2010.
 Art. 53 KVV.
-20
-Neu eingefügt am 14. Dezember 2010.
-19
 
-21
+29
+
+Neu eingefügt am 14. Dezember 2010.
+
+30
+
+Neu eingefügt am 9. Dezember 2015.
+
+31
 
 Abs. 2 in der Fassung vom 12. Januar 2010.
+Abs. 1 in der Fassung vom 9. Dezember 2015.
+33
 Abs. 1 Bst. c in der Fassung vom 12. Januar 2010.
-23
+32
+
+34
+35
+
 Abl 2003 1698.
-22
-
-24
-
 Art. 51 ff. KVV;
+
+36
+
 Verordnung des EDI über Leistungen in der obligatorischen Krankenpflegeversicherung (KLV)
 vom 29. September 1995, SR 832.112.31.
-26
-SRSZ 573.311.
-27
-SR 813.01.
-28
+37
+Abs. 2 in der Fassung vom 9. Dezember 2015.
+38
+
+Aufgehoben am 9. Dezember 2015.
+
+39
+
+Fassung vom 9. Dezember 2015.
+SRSZ 573.211.
+
+40
+41
+42
+
 GS 19-247.
-29
 GS 17-191.
-30
+
+43
+
 GS 17-838.
-31
 Abl 2003 2094; Änderungen: vom 3. Juli 2007 am 1. Juli 2007 (Abl 2007 1259), vom 12.
 Januar 2010 am 1. Januar 2010 sowie am 1. Mai 2010 (§ 2 Abs. 1 Satz 2) (Abl 2010 69), vom
 3. November 2010 am 1. Januar 2011 (Abl 2010 2425), vom 14. Dezember 2010 am 1. Januar
-2011 (Abl 2010 2777) und vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) in
-Kraft getreten.
-25
+2011 (Abl 2010 2777) vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) und vom
+9. Dezember 2015 am 1. Januar 2016 (Abl 2015 2836) in Kraft getreten.
+44
 
-SRSZ 1.1.2015
+SRSZ 1.2.2016
 
 13
