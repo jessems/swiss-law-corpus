@@ -3,143 +3,76 @@ jurisdiction: "OW"
 number: "651.114"
 title: "Weisungen über den Treffsicherheitsnachweis"
 lang: "de"
-version: "2014-04-01"
-source: "https://www.lexfind.ch/tolv/65080/de"
+version: "2016-01-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/651.114/versions/1057/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12587"
-format: "pdf"
+format: "lexwork"
 ---
 
 651.114
-Ausführungsbestimmungen
-über den Treffsicherheitsnachweis
-vom 11. März 2014 (Stand 1. April 2014)
-Der Regierungsrat des Kantons Obwalden,
-gestützt auf Artikel 4 des Jagdgesetzes vom 20. Mai 1973 1) sowie Artikel
-2, 6 und 17 der Jagdverordnung vom 25. Januar 1991 2),
-beschliesst:
-Art. 1
 
-Grundsatz
+Weisungen<br>über den Treffsicherheitsnachweis
 
-1
+vom 01.01.2016 (Stand 01.01.2016)
 
-Für den Patenterwerb ist die Treffsicherheit für eine auf der Jagd verwendeten Jagdwaffe (Kugel- und/oder Schrotschuss) nachzuweisen. Der
-Nachweis ist jährlich zu erfüllen.
-2
+Das Bau- und Raumentwicklungsdepartement des Kantons Obwalden erlässt,
 
-Es ist folgendes Schiessprogramm zu erfüllen:
-a.
-Kugelschiessen auf Scheibe mit Zehnerwertung:
-1.
-Scheibendistanz mindestens 100 m,
-2.
-Mindestanforderung: 4 Treffer in Folge, als Treffer gelten die
-Punkte 10, 9 und 8,
-3.
-Stellung: frei wählbar, Schiessgestelle sind nicht erlaubt;
-b.
-Schrotschiessen auf dreiteilige Kippscheibe oder Scheibe mit gleichwertiger elektronischer Trefferanzeige auf eine Distanz von ca. 30 m
-oder auf Rollhase:
-1.
-Mindestanforderung: 4 Treffer in Folge, als Treffer gelten bei
-der Kippscheibe die vordere und/oder mittlere Klappe,
-2.
-Doublieren gestattet.
-3
+gestützt auf Artikel 3 Absatz 1 Buchstabe h der Jagdverordnung vom 25. Januar 1991[^1],
 
-Wer nur das Hochjagdpatent ohne Winterjagd und Wasserwildjagd löst,
-hat nur das Schiessprogramm Kugel zu erfüllen.
-4
+folgende Weisungen:
 
-Das Schiessprogramm kann bis zur Erfüllung wiederholt werden.
+###### Art. 1 Grundsatz
 
-5
+<sup>1</sup> Für den Patenterwerb ist die Treffsicherheit für eine auf der Jagd verwendeten Jagdwaffe (Kugel- und/oder Schrotschuss) nachzuweisen. Der Nachweis ist jährlich zu erfüllen.
 
-Als Nachweis der Treffsicherheit gilt auch die erfolgreich absolvierte
-Schiessprüfung während der Jagdausbildung.
-1)
-2)
+<sup>2</sup> Es ist folgendes Schiessprogramm zu erfüllen:
 
-GDB 651.1
-GDB 651.11
+- a. Kugelschiessen auf Scheibe mit Zehnerwertung:
+  -  Scheibendistanz mindestens 100 m,
+  -  Mindestanforderung: 4 Treffer in Folge, als Treffer gelten die Punkte 10, 9 und 8,
+  -  Stellung: frei wählbar, Schiessgestelle sind nicht erlaubt;
+- b. Schrotschiessen auf dreiteilige Kippscheibe oder Scheibe mit gleichwertiger elektronischer Trefferanzeige auf eine Distanz von ca. 30 m oder auf Rollhase:
+  -  Mindestanforderung: 4 Treffer in Folge, als Treffer gelten bei der Kippscheibe die vordere und/oder mittlere Klappe,
+  -  Doublieren gestattet.
 
-OGS 2014, 5
+<sup>3</sup> Wer nur das Hochjagdpatent ohne Winterjagd und Wasserwildjagd löst, hat nur das Schiessprogramm Kugel zu erfüllen.
 
-651.114
-Art. 2
+<sup>4</sup> Das Schiessprogramm kann bis zur Erfüllung wiederholt werden.
 
-Bestätigung
+<sup>5</sup> Als Nachweis der Treffsicherheit gilt auch die erfolgreich absolvierte Schiessprüfung während der Jagdausbildung.
 
-1
+###### Art. 2 Bestätigung
 
-Das Amt für Wald und Landschaft stellt ein Formular zur Verfügung, auf
-welchem der Schütze bzw. die Schützin sowie eine vom Amt für Wald und
-Landschaft zugelassene Standaufsicht die Erfüllung des Schiessprogramms mit ihrer Unterschrift bestätigen.
-Art. 3
+<sup>1</sup> Das Amt für Wald und Landschaft stellt ein Formular zur Verfügung, auf welchem der Schütze bzw. die Schützin sowie eine vom Amt für Wald und Landschaft zugelassene Standaufsicht die Erfüllung des Schiessprogramms mit ihrer Unterschrift bestätigen.
 
-Schiessorte
+###### Art. 3 Schiessorte
 
-1
+<sup>1</sup> Der Nachweis der Treffsicherheit ist in einer vom Amt für Wald und Landschaft anerkannten Jagdschiessanlage oder an einem vom Amt für Wald und Landschaft anerkannten Schiessanlass zu erbringen.
 
-Der Nachweis der Treffsicherheit ist in einer vom Amt für Wald und
-Landschaft anerkannten Jagdschiessanlage oder an einem vom Amt für
-Wald und Landschaft anerkannten Schiessanlass zu erbringen.
-Art. 4
-1
+###### Art. 4 Anerkennung fremder Treffsicherheitsnachweise
 
-Anerkennung fremder Treffsicherheitsnachweise
+<sup>1</sup> Das Amt für Wald und Landschaft anerkennt ausserkantonale Nachweise der Treffsicherheit.
 
-Das Amt für Wald und Landschaft kann gleichwertige ausserkantonale
-Nachweise der Treffsicherheit anerkennen.
+**Informationen zum Erlass**
 
-2
+Ursprüngliche Fundstelle: OGS 2016, 14
 
-651.114
+Ursprüngliches Inkrafttreten: 1. Januar 2016
 
-Änderungstabelle - Nach Beschluss
-Beschluss
+Die Ausführungsbestimmungen über den Treffsicherheitsnachweis vom 11. März 2014 (OGS 2014, 5) wurden mit den Ausführungsbestimmungen über die Gebühren der Hegejagd auf Steinwild vom 12. April 2016 (OGS 2016, 28) rückwirkend auf den 1. Januar 2016 aufgehoben.
 
-Inkrafttreten
+OGS 2016, 14
 
-Element
+# Änderungstabelle - Nach Beschluss
 
-Änderung
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 01.01.2016 | 01.01.2016 | Erlass | Erstfassung | OGS 2016, 14 |
 
-Fundstelle
+# Änderungstabelle - Nach Artikel
 
-11.03.2014
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 01.01.2016 | 01.01.2016 | Erstfassung | OGS 2016, 14 |
 
-01.04.2014
-
-Erlass
-
-Erstfassung
-
-OGS 2014, 5
-
-3
-
-651.114
-
-Änderungstabelle - Nach Artikel
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-Fundstelle
-
-Erlass
-
-11.03.2014
-
-01.04.2014
-
-Erstfassung
-
-OGS 2014, 5
-
-4
+[^1]: GDB 651.11
