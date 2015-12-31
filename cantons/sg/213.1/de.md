@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "213.1"
 title: "Volksschulgesetz"
 lang: "de"
-version: "2015-08-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/213.1/versions/1903/show_as_json"
+version: "2016-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/213.1/versions/1963/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16116"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Volksschulgesetz
 
 (VSG)
 
-vom 13.01.1983 (Stand 01.08.2015)
+vom 13.01.1983 (Stand 01.01.2016)
 
 Der Grosse Rat des Kantons St.Gallen
 
@@ -66,7 +66,7 @@ als Gesetz:[^3]
 
 <sup>2</sup> Führt eine Schulgemeinde nur einen Teil der Volksschule, so konstituiert sie sich als Primarschulgemeinde oder als Oberstufenschulgemeinde. Sie kann die von ihr geführten Schultypen in den Namen aufnehmen.\*
 
-<sup>3</sup> Der katholische Konfessionsteil kann als Oberstufenschulgemeinde in der politischen Gemeinde St.Gallen eine Sekundarschule und eine Realschule führen.[^5] Er erhält dafür einen pauschalen Staatsbeitrag je Schülerin und Schüler mit Schulpflicht in einer st.gallischen Gemeinde. Dieser entspricht höchstens 25 Prozent der durchschnittlichen Betriebskosten je Oberstufenschülerin und -schüler im Kanton; die Regierung setzt den Beitragssatz fest.\*
+<sup>3</sup> Der katholische Konfessionsteil kann als Oberstufenschulgemeinde in der politischen Gemeinde St.Gallen eine Sekundarschule und eine Realschule führen.[^5]\*
 
 ###### Art. 5\* Gründung
 
@@ -1248,6 +1248,7 @@ nGS 18–9
 | Art. 2 | geändert | 43–85 | 31.07.2007 | *keine Angabe* |
 | Art. 4, Abs. 2 | geändert | 30–71 | 22.06.1995 | *keine Angabe* |
 | Art. 4, Abs. 3 | geändert | 43–38 | 23.09.2007 | *keine Angabe* |
+| Art. 4, Abs. 3 | geändert | 2015-076 | 05.08.2014 | 01.01.2016 |
 | Art. 5 | geändert | 30–71 | 22.06.1995 | *keine Angabe* |
 | Art. 8, Abs. 1 | geändert | 43–85 | 31.07.2007 | *keine Angabe* |
 | Art. 8, Abs. 3 | geändert | 30–71 | 22.06.1995 | *keine Angabe* |
@@ -1743,6 +1744,7 @@ nGS 18–9
 | 19.11.2013 | 01.01.2015 | Art. 43<sup>bis</sup> | eingefügt | 2014-061 |
 | 19.11.2013 | 01.01.2015 | Art. 50 | aufgehoben | 2014-061 |
 | 19.11.2013 | 01.01.2015 | Art. 129, Abs. 1, g) | geändert | 2014-061 |
+| 05.08.2014 | 01.01.2016 | Art. 4, Abs. 3 | geändert | 2015-076 |
 | 18.11.2014 | 01.08.2015 | Art. 27, Abs. 2 | geändert | 2015-057 |
 | 18.11.2014 | 01.08.2015 | Art. 33, Abs. 3 | geändert | 2015-057 |
 | 18.11.2014 | 01.08.2015 | Art. 56, Abs. 1 | geändert | 2015-057 |
