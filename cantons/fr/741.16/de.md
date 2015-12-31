@@ -3,18 +3,16 @@ jurisdiction: "FR"
 number: "741.16"
 title: "Tarif für die Benützung der Kanalisationen der Kantonsstrassen für die Abwasserableitung"
 lang: "de"
-version: "1993-01-01"
-source: "https://www.lexfind.ch/tolv/25669/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/215246/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5663"
 format: "pdf"
 ---
 
 741.16
-Tarif
-vom 7. Dezember 1992
-
-für die Benützung der Kanalisationen der Kantonsstrassen
-für die Abwasserableitung
+Tarif für die Benützung der Kanalisationen der
+Kantonsstrassen für die Abwasserableitung
+vom 07.12.1992 (Fassung in Kraft getreten am 01.01.2016)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf den Artikel 110 des Strassengesetzes vom 15. Dezember 1967;
@@ -24,32 +22,41 @@ auf Antrag der Baudirektion,
 
 beschliesst:
 Art. 1
+1
 Die Gebühr für den Anschluss an die Kanalisationen der Kantonsstrassen
 wird nach folgendem Tarif festgelegt:
 a) für neue Gebäude: 10 ‰ der veranschlagten Baukosten;
-b) für alte Gebäude: eine Pauschalgebühr von 1000 Franken;
+b) für alte Gebäude: eine Pauschalgebühr von 5000 Franken;
 c) für umgebaute Gebäude: 10 ‰ der Umbaukosten; wurde zwischen dem
-1. Juli 1972 und dem Umbau keine Gebühr bezahlt, so ist zusätzlich
-eine Pauschalgebühr von 1000 Franken zu bezahlen;
+1. Juli 1972 und dem Umbau keine Gebühr bezahlt, so muss zusätzlich
+eine Pauschalgebühr von 5000 Franken bezahlt werden;
 d) für die Dächer, Plätze, Wege und Entwässerungen: eine Grundgebühr
-von 10 Franken/m2, die mit den folgenden Abflussbeiwerten
-multipliziert wird:
-– Dächer, asphaltierte Plätze und Wege: 0,9
-– Plätze und Wege ohne Belag: 0,7
-– Entwässerungen [0,2 x (Verzögerungskoeffizient) 0,08]: 0,016;
+von 10 Franken/m², die mit den folgenden Abflussbeiwerten multipliziert wird:
+1.
+Dächer, asphaltierte Plätze und Wege:
+0,9
+2.
+Plätze und Wege ohne Belag:
+0,7
+3.
+Entwässerungen [0,2 x (Verzögerungskoeffizient) 0,08]:
+0,016
 e) für die Brunnen: eine Gebühr von 200 Franken je 5 Minutenliter.
 Art. 2
-Der Anschluss von Gebäuden des Staates und seiner Anstalten, die der
-Verwaltung zugeteilt sind, ist gebührenfrei.
+1
+Der Anschluss von Gebäuden des Staates und seiner Anstalten, die der Verwaltung zugeteilt sind, ist gebührenfrei.
 
 1
 
 741.16
+
+Kantonsstrassen, Abwasserableitung - T
+
 Art. 3
-1 Für die durch Vereinbarung geregelten, wichtigen und dauernden
-Anschlüsse für unverschmutztes Abwasser wird eine Verwaltungsgebühr
-sowie eine finanzielle Beteiligung erhoben; diese wird unter
-Berücksichtigung folgender Elemente festgesetzt:
+1
+Für die durch Vereinbarung geregelten, wichtigen und dauernden Anschlüsse für unverschmutztes Abwasser wird eine Verwaltungsgebühr sowie eine
+finanzielle Beteiligung erhoben; diese wird unter Berücksichtigung folgender
+Elemente festgesetzt:
 a) mögliche Abflussmenge des Sammelkanals;
 b) jeweilige Einleitung der Benützer;
 c) Baukosten des Sammelkanals;
@@ -57,29 +64,109 @@ d) Indexierung dieser Kosten oder die Zinsen, die von der Erstellung an
 bis zur Unterzeichnung der Vereinbarung oder bis zum tatsächlichen
 Anschluss bekannt sind;
 e) die auf 75 Jahre festgelegte Lebensdauer der Kanalisation;
-f) Benützungsdauer des Anschlusses in bezug auf die Lebensdauer der
+f)
+Benützungsdauer des Anschlusses in bezug auf die Lebensdauer der
 Kanalisation.
-2 In der Vereinbarung werden ausser dem Betrag der Beteiligung auch das
-Eigentumsrecht sowie die Bedingungen für den Unterhalt und die
-Erneuerung des Sammelkanals festgelegt.
-3 Eine Gebühr nach Artikel 1 und eine Verwaltungsgebühr nach Artikel 5
-werden auch dann erhoben, wenn die Lebensdauer des Sammelkanals
-erreicht ist und der Kanal als wertlos betrachtet wird.
-
+2
+In der Vereinbarung werden ausser dem Betrag der Beteiligung auch das
+Eigentumsrecht sowie die Bedingungen für den Unterhalt und die Erneuerung des Sammelkanals festgelegt.
+3
+Eine Gebühr nach Artikel 1 und eine Verwaltungsgebühr nach Artikel 5
+werden auch dann erhoben, wenn die Lebensdauer des Sammelkanals erreicht ist und der Kanal als wertlos betrachtet wird.
 Art. 4
+1
 Für die Abgeltung des Einleitungsrechts durch eine Gemeinde oder eine
 andere öffentlich-rechtliche Körperschaft wird der Zinssatz auf den durch
-den Staat für den Bau der Kanalisation investierten Kosten in
-Übereinstimmung mit dem für die Finanzbeziehungen zwischen dem Staat
-und den Gemeinden geltenden Zinssatz auf 4,5 % festgesetzt; er kann
-periodisch angepasst werden.
+den Staat für den Bau der Kanalisation investierten Kosten in Übereinstimmung mit dem für die Finanzbeziehungen zwischen dem Staat und den
+Gemeinden geltenden Zinssatz auf 4,5 % festgesetzt; er kann periodisch
+angepasst werden.
 Art. 5
-Die Verwaltungsgebühr für die Anschlussbewilligung oder für die
-Vereinbarung beträgt 80 Franken.
-Art. 6
-1 Dieser Tarif tritt am 1. Januar 1993 in Kraft.
-2 Er ist im Amtsblatt zu veröffentlichen, in die Amtliche Gesetzessammlung
+1
+Die Verwaltungsgebühr für die Anschlussbewilligung oder für die Vereinbarung beträgt mindestens 100 Franken.
+Art. 5a
+1
+Die Gebühren und Abgaben werden jeweils auf den nächstfolgenden Jahresanfang an den Landesindex der Konsumentenpreise angepasst, sofern im
+September der Anstieg des Index seit dem Inkrafttreten dieses Tarifs oder der
+letzten Anpassung 5 % oder mehr beträgt (Referenzindex: September
+2015 = 97,7 Pkt.; Basis Dezember 2010 = 100 Pkt.).
+2
 
+741.16
+
+Kantonsstrassen, Abwasserableitung - T
+
+Art. 6
+1
+Dieser Tarif tritt am 1. Januar 1993 in Kraft.
+2
+Er ist im Amtsblatt zu veröffentlichen, in die Amtliche Gesetzessammlung
 aufzunehmen und im Sonderdruck herauszugeben.
 
-2
+3
+
+741.16
+
+Kantonsstrassen, Abwasserableitung - T
+Änderungstabelle – Nach Beschlussdatum
+Beschluss
+07.12.1992
+07.12.2015
+07.12.2015
+07.12.2015
+
+Berührtes Element
+Erlass
+Art. 1
+Art. 5
+Art. 5a
+
+Änderungstyp
+Grunderlass
+geändert
+geändert
+eingefügt
+
+Inkrafttreten
+01.01.1993
+01.01.2016
+01.01.2016
+01.01.2016
+
+Quelle (ASF seit 2002)
+BL/AGS 1992 f 542 / d 542
+2015_132
+2015_132
+2015_132
+
+Inkrafttreten
+01.01.1993
+01.01.2016
+01.01.2016
+01.01.2016
+
+Quelle (ASF seit 2002)
+BL/AGS 1992 f 542 / d 542
+2015_132
+2015_132
+2015_132
+
+Änderungstabelle – Nach Artikel
+Berührtes Element
+Erlass
+Art. 1
+Art. 5
+Art. 5a
+
+Änderungstyp
+Grunderlass
+geändert
+geändert
+eingefügt
+
+Beschluss
+07.12.1992
+07.12.2015
+07.12.2015
+07.12.2015
+
+4
