@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "412.113"
 title: "Reglement über die Promotion an den öffentlichen Schulen"
 lang: "de"
-version: "2015-08-01"
-source: "https://www.lexfind.ch/tolv/101513/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/101517/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19772"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Kanton Zug
 
 Reglement
 über die Promotion an den öffentlichen Schulen *
-Vom 5. Juni 1982 (Stand 1. August 2015)
+Vom 5. Juni 1982 (Stand 1. Januar 2016)
 
 Der Bildungsrat des Kantons Zug,
 gestützt auf § 17 Abs. 2 des Schulgesetzes vom 27. September 1990 1) und
@@ -150,8 +150,8 @@ Zeugnis zu unterlassen. *
 Orientierungsgespräche
 1
 Die Klassenlehrperson orientiert die Erziehungsberechtigten und ihr Kind
-über die Leistungsanforderungen, die Leistungserfüllung, den Lernfortschritt und die Leistungsentwicklung in den Fachkompetenzen sowie den Lern-,
-Selbst- und Sozialkompetenzen. Als Grundlage dienen die Beobachtungsund Beurteilungsunterlagen.
+über die Leistungsanforderungen, die Leistungserfüllung, den Lernfortschritt und die Leistungsentwicklung in den Fachkompetenzen sowie den
+Lern-, Selbst- und Sozialkompetenzen. Als Grundlage dienen die Beobachtungs- und Beurteilungsunterlagen.
 2
 Orientierungsgespräche finden in der 1. bis 4. Primarklasse sowie in der
 1. und 2. Klasse der Sekundarstufe I statt. *
@@ -361,8 +361,7 @@ Entwicklung des Schülers massgebend. *
 3
 Folgende Kriterien sind aufgrund einer Gesamtbeurteilung massgebend: *
 a) * die Leistungen des Schülers in den Fächern Mathematik, Deutsch,
-Französisch, Englisch, Welt- und Umweltkunde, Naturlehre unter
-Berücksichtigung der Niveauzugehörigkeit und der Leistungsentwicklung, wobei
+Französisch, Englisch, Welt- und Umweltkunde, Naturlehre unter Berücksichtigung der Niveauzugehörigkeit und der Leistungsentwicklung, wobei
 1.
 Realschüler überwiegend gute Leistungen erbringen;
 2.
@@ -482,8 +481,10 @@ Entwicklung des Schülers.
 2
 Für den Zuweisungsentscheid sind folgende Kriterien massgebend:
 a) Besuch des Niveaus A in den Niveaufächern;
-b) die Leistungen in den Fächern, welche die Erfahrungsnote bilden und
-der Verlauf der Entwicklung des Schülers im ersten Semester des
+b) * die Leistungen in den Fächern, welche die Erfahrungsnote bilden. Für
+den Eintritt ins Kurzzeitgymnasium gilt bei der Erfahrungsnote ein
+Orientierungswert von 5.2, für den Eintritt in die Fach- und die Wirtschaftsmittelschule gilt ein Orientierungswert von 5.0;
+b1) * der Verlauf der Entwicklung des Schülers im ersten Semester des
 Schuljahres, an dessen Ende ein Übertritt in eine kantonale Mittelschule beabsichtigt ist;
 c) die Lern-, Sozial- und Selbstkompetenzen des Schülers;
 d) die Neigungen und Interessen des Schülers.
@@ -496,12 +497,16 @@ Voraussetzung für die Berechnung der Erfahrungsnote ist der Besuch des
 Niveaus A in den Niveaufächern. *
 2
 Die Erfahrungsnote wird mit den Zeugnisnoten wie folgt berechnet: Die
-Summe aus Deutsch plus Französisch plus Englisch plus Arithmetik/Algebra plus Geometrie plus Durchschnitt aus Welt- und Umweltkunde und
-Naturlehre wird durch sechs geteilt. *
+Summe aus Deutsch plus Französisch plus Englisch plus Arithmetik/Algebra plus Geometrie plus Durchschnitt aus Welt- und Umweltkunde und Naturlehre wird durch sechs geteilt. *
+3
+Die Erfahrungsnote ist auszuweisen. *
 § 28a *
 
 …
 
+11
+
+412.113
 § 28b *
 Zuweisungsgespräch und Zuweisungsentscheid *
 1
@@ -513,9 +518,6 @@ entsprechen.
 Der Zuweisungsentscheid wird von den Erziehungsberechtigten und der
 Klassenlehrperson unter Einbezug der Wünsche und Vorstellungen des
 Schülers bis spätestens 15. März gefällt.
-11
-
-412.113
 § 29 *
 
 …*
@@ -546,6 +548,9 @@ Für die Wirtschaftsmittelschule und die Fachmittelschule wird der Unterrichtsst
 5
 Die Übertrittskommission II trifft aufgrund der Ergebnisse beim Abklärungstest sowie aufgrund der weiteren Vorakten bis spätestens Mitte Mai
 den beschwerdefähigen Zuweisungsentscheid. *
+12
+
+412.113
 § 30a *
 Spezialfälle
 1
@@ -554,12 +559,7 @@ Ergebnisse ausserkantonaler Zuweisungsverfahren werden anerkannt.
 Bei Schülern, die erst im Verlauf des Schuljahres in die 2. oder 3. Klasse
 der Sekundarschule eingetreten sind, ist die Beurteilung durch die ehemalige Klassenlehrperson beim Zuweisungsentscheid nach Möglichkeit mit zu
 berücksichtigen.
-
-12
-
-412.113
 3
-
 Ist es einer Klassenlehrperson aufgrund eines späteren Eintritts eines
 Schülers in die 2. oder 3. Klasse der Sekundarschule nicht möglich, eine
 Zuweisung vorzunehmen, entscheidet die Übertrittskommission II individuell über das Zuweisungsverfahren.
@@ -576,11 +576,25 @@ Rektoren der kantonalen Mittelschulen. Anlässlich dieser Konferenz werden
 die Beobachtungen ausgetauscht.
 2
 Bei Bedarf kann die Klassenlehrperson der 1. Klasse der kantonalen Mittelschule ein Einzelgespräch mit der Lehrperson der 2. und 3. Sekundarklasse führen.
+§ 30b bis * Standardaufgaben
+1
+Den Lehrpersonen stehen im Sinne einer Hilfestellung Standardaufgaben
+zur Überprüfung der Lernziele und der eigenen Notengebung zur Verfügung.
+2
+Ergebnisse der Standardaufgaben dürfen nicht zur Berechnung der Zeugnisnoten verwendet werden.
 § 30c *
 Rechtsmittel
 1
 Das Rechtsmittelverfahren richtet sich nach den Bestimmungen des Schulgesetzes1) und des Verwaltungsrechtspflegegesetzes2) .
+1)
+2)
 
+BGS 412.11
+BGS 162.1
+
+13
+
+412.113
 6. Schlussbestimmungen
 § 31
 1
@@ -588,21 +602,7 @@ Dieses Reglement tritt vorbehältlich der Genehmigung durch den Regierungsrat au
 2
 Gleichzeitig werden alle widersprechenden Vorschriften über die Promotion an der Volksschule, insbesondere die Verordnung III zum Schulgesetz
 über die Abgabe der Schulzeugnisse in der Volksschule vom 28. Januar
-19713) in der Fassung vom 13. August 19814), aufgehoben.
-
-1)
-2)
-3)
-4)
-
-BGS 412.11
-BGS 162.1
-GS 20, 7
-GS 22, 187
-
-13
-
-412.113
+19711) in der Fassung vom 13. August 19812), aufgehoben.
 § 32
 Übergangsbestimmung *
 1
@@ -618,8 +618,21 @@ Die im Zusammenhang mit dem Projekt «Sek I plus: Neugestaltung 9.
 Schuljahr» eingefügten Bestimmungen in den §§ 7 Abs. 4, 22 Abs. 1c, 22
 Abs. 3 Bst. f, 22 Abs. 4 und 22a sind bis zum Schuljahr 2021/22 umzusetzen. Ab dem Schuljahr 2015/16 können diese Bestimmungen angewendet
 werden. Sie gelten spätestens für die Schüler der 3. Klassen der Sekundarstufe I im Schuljahr 2021/22. *
+6
+Die Ausführungen zum Orientierungswert im Zusammenhang mit dem
+Übertrittsverfahren gelten erstmals für die Schülerinnen und Schüler der
+2. Klassen im Schuljahr 2015/16 für die Übertritte am Ende der 3. Klasse
+ans Kurzzeitgymnasium, an die Fachmittelschule und an die Wirtschaftsmittelschule. Für die Schülerinnen und Schüler der 1. Klassen im Schuljahr
+2015/16 gelten sie erstmals für den Übertritt am Ende der 2. Klasse ans
+Kurzzeitgymnasium. *
+
+1)
+2)
 
 14
+
+GS 20, 7
+GS 22, 187
 
 412.113
 
@@ -1448,6 +1461,11 @@ Beschluss
 01.08.2015
 01.08.2015
 01.08.2015
+02.09.2015
+02.09.2015
+02.09.2015
+02.09.2015
+02.09.2015
 
 Inkrafttreten
 01.08.2015
@@ -1456,6 +1474,11 @@ Inkrafttreten
 01.08.2015
 01.08.2015
 01.08.2015
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 
 Element
 § 22a
@@ -1464,6 +1487,11 @@ Element
 § 32 Abs. 3
 § 32 Abs. 4
 § 32 Abs. 5
+§ 27f Abs. 2, b)
+§ 27f Abs. 2, b1)
+§ 28 Abs. 3
+§ 30b bis
+§ 32 Abs. 6
 
 Änderung
 eingefügt
@@ -1471,6 +1499,11 @@ aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
 eingefügt
 
 GS Fundstelle
@@ -1480,6 +1513,11 @@ GS 2015/036
 GS 2015/036
 GS 2015/036
 GS 2015/036
+GS 2015/048
+GS 2015/048
+GS 2015/048
+GS 2015/048
+GS 2015/048
 
 19
 
@@ -2106,9 +2144,12 @@ Titel 5.
 § 27d
 § 27e
 § 27f
+§ 27f Abs. 2, b)
+§ 27f Abs. 2, b1)
 § 28
 § 28 Abs. 1
 § 28 Abs. 2
+§ 28 Abs. 3
 § 28a
 § 28a
 § 28b
@@ -2132,9 +2173,6 @@ Titel 5.
 § 30 Abs. 4
 § 30 Abs. 5
 § 30a
-§ 30b
-§ 30c
-§ 32
 
 Beschluss
 20.03.2013
@@ -2147,9 +2185,12 @@ Beschluss
 20.03.2013
 20.03.2013
 20.03.2013
+02.09.2015
+02.09.2015
 28.02.2011
 20.03.2013
 20.03.2013
+02.09.2015
 28.02.2011
 20.03.2013
 20.03.2013
@@ -2173,9 +2214,6 @@ Beschluss
 20.03.2013
 20.03.2013
 20.03.2013
-20.03.2013
-20.03.2013
-18.08.1999
 
 Inkrafttreten
 01.08.2013
@@ -2188,9 +2226,12 @@ Inkrafttreten
 01.08.2013
 01.08.2013
 01.08.2013
+01.01.2016
+01.01.2016
 01.08.2011
 01.08.2013
 01.08.2013
+01.01.2016
 01.08.2011
 01.08.2013
 01.08.2013
@@ -2214,9 +2255,6 @@ Inkrafttreten
 01.08.2013
 01.08.2013
 01.08.2013
-01.08.2013
-01.08.2013
-01.08.2000
 
 Änderung
 eingefügt
@@ -2229,9 +2267,12 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+geändert
+eingefügt
 eingefügt
 geändert
 geändert
+eingefügt
 eingefügt
 aufgehoben
 eingefügt
@@ -2255,9 +2296,6 @@ geändert
 eingefügt
 eingefügt
 eingefügt
-eingefügt
-eingefügt
-Titel geändert
 
 GS Fundstelle
 GS 2013/044
@@ -2270,9 +2308,12 @@ GS 2013/044
 GS 2013/044
 GS 2013/044
 GS 2013/044
+GS 2015/048
+GS 2015/048
 GS 31, 83
 GS 2013/044
 GS 2013/044
+GS 2015/048
 GS 31, 83
 GS 2013/044
 GS 2013/044
@@ -2296,51 +2337,73 @@ GS 2013/044
 GS 2013/044
 GS 2013/044
 GS 2013/044
-GS 2013/044
-GS 2013/044
-GS 26, 405
 
 23
 
 412.113
 Element
+§ 30b
+§ 30b bis
+§ 30c
+§ 32
 § 32 Abs. 1
 § 32 Abs. 2
 § 32 Abs. 3
 § 32 Abs. 4
 § 32 Abs. 4
 § 32 Abs. 5
+§ 32 Abs. 6
 
 24
 
 Beschluss
+20.03.2013
+02.09.2015
+20.03.2013
+18.08.1999
 01.08.2015
 01.08.2015
 01.08.2015
 14.01.2009
 01.08.2015
 01.08.2015
+02.09.2015
 
 Inkrafttreten
+01.08.2013
+01.01.2016
+01.08.2013
+01.08.2000
 01.08.2015
 01.08.2015
 01.08.2015
 01.02.2009
 01.08.2015
 01.08.2015
+01.01.2016
 
 Änderung
+eingefügt
+eingefügt
+eingefügt
+Titel geändert
 aufgehoben
 aufgehoben
 aufgehoben
 eingefügt
 aufgehoben
+eingefügt
 eingefügt
 
 GS Fundstelle
+GS 2013/044
+GS 2015/048
+GS 2013/044
+GS 26, 405
 GS 2015/036
 GS 2015/036
 GS 2015/036
 GS 30, 265
 GS 2015/036
 GS 2015/036
+GS 2015/048
