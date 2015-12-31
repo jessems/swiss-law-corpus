@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "612.2"
 title: "Gesetz über die Staatsstrassenrechnung und die leistungsabhängige Schwerverkehrsabgabe"
 lang: "de"
-version: "2015-01-01"
-source: "https://ar.clex.ch/api/de/texts_of_law/612.2/versions/861/show_as_json"
+version: "2016-01-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/612.2/versions/1002/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2001"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Gesetz<br>über die Staatsstrassenrechnung und die leistungsabhängige Schwerverkehrsabgabe
 
-vom 13.09.2004 (Stand 01.01.2015)
+vom 13.09.2004 (Stand 01.01.2016)
 
 Der Kantonsrat des Kantons Appenzell A.Rh.,
 
@@ -52,7 +52,7 @@ beschliesst:
 
 <sup>2</sup> Der Regierungsrat beschliesst über neue Ausgaben für die Ausführung einzelner Projekte bis zum Betrag von Fr. 2 Millionen sowie für Projektierungen und den vorsorglichen Erwerb von Liegenschaften für den Strassenbau.
 
-<sup>3</sup> Das Departement Bau und Umwelt beschliesst über neue Ausgaben für die Ausführung einzelner Projekte bis zum Betrag von Fr. 500 000.–.
+<sup>3</sup> Das Departement Bau und Volkswirtschaft beschliesst über neue Ausgaben für die Ausführung einzelner Projekte bis zum Betrag von Fr. 500 000.–. \*
 
 <sup>4</sup> Die Kreditlimiten (Stand 1. Januar 2005) sind jährlich der Bauteuerung anzupassen.
 
@@ -92,6 +92,7 @@ Lf. Nr. / Abl. 887
 | 24.09.2007 | 01.01.2008 | Art. 2 Abs. 1, b) | geändert | 1018 / 2007, S. 995 |
 | 24.09.2007 | 01.01.2008 | Art. 5 Abs. 2 | geändert | 1018 / 2007, S. 995 |
 | 16.06.2014 | 01.01.2015 | Art. 2 Abs. 1, b) | geändert | 1266 / 2014, S. 688 |
+| 11.05.2015 | 01.01.2016 | Art. 4 Abs. 3 | geändert | 1287 / 2015, S. 588 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -101,6 +102,7 @@ Lf. Nr. / Abl. 887
 | Art. 1 Abs. 1<sup>bis</sup> | 24.09.2007 | 01.01.2008 | eingefügt | 1018 / 2007, S. 995 |
 | Art. 2 Abs. 1, b) | 24.09.2007 | 01.01.2008 | geändert | 1018 / 2007, S. 995 |
 | Art. 2 Abs. 1, b) | 16.06.2014 | 01.01.2015 | geändert | 1266 / 2014, S. 688 |
+| Art. 4 Abs. 3 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
 | Art. 5 Abs. 2 | 24.09.2007 | 01.01.2008 | geändert | 1018 / 2007, S. 995 |
 
 [^1]: KV (bGS 111.1)
