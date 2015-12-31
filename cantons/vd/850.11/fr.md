@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "850.11"
 title: "LOI d'aide aux personnes recourant à l'action médico-sociale"
 lang: "fr"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/126795/fr"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/126806/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22652"
 format: "pdf"
 ---
 
-Adopté le 24.01.2006, entrée en vigueur le 01.05.2006 - Etat au 01.01.2014 (en vigueur)
+Adopté le 24.01.2006, entrée en vigueur le 01.05.2006 - Etat au 01.01.2016 (en vigueur)
 
 LOI
 d'aide aux personnes recourant à l'action médico-sociale
@@ -352,15 +352,16 @@ Home non médicalisé
 Un home non médicalisé est un home au bénéfice d'une autorisation d'exploiter au sens de l'article 23 et qui accueille au
 minimum six personnes, qui ne peuvent se suffire à elles-mêmes et ne nécessitent pas de soins continus.
 Art. 23
-Autorisation d'exploiter d'un home non médicalisé
+Autorisation d'exploiter d'un home non médicalisé10
 1
 Pour obtenir une autorisation d'exploiter, un home non médicalisé doit répondre aux conditions cumulatives suivantes :
-a. remplir les conditions prévues par le règlement Arelatives à la qualité de la prise en charge;
-b. conclure un contrat type d'hébergement avec le bénéficiaire, dont les modalités sont fixées par le règlement;
+a. remplir les conditions prévues par le règlement Arelatives à la qualité de la prise en charge ;
+b. conclure un contrat type d'hébergement avec le bénéficiaire, dont les modalités sont fixées par le règlement ;
 c. être dirigé par une ou des personnes justifiant de connaissances professionnelles reconnues suffisantes par le
-département;
-d. disposer du personnel qualifié pour assumer l'encadrement et l'animation;
-e. passer une convention tarifaire avec le département.
+département ;
+d. disposer du personnel qualifié pour assumer l'encadrement et l'animation ;
+e. passer une convention tarifaire avec le département ;
+f. appliquer les dispositions edictées par le Conseil d'Etat en matière de conditions de travail minimales.
 2
 L'autorisation d'exploiter est accordée pour une durée déterminée; elle est renouvelable.
 3
@@ -548,7 +549,7 @@ lettre a) de la Constitution cantonale et en fixera, par voie d'arrêté, la dat
 Entrée en vigueur : 01.05.2006
 
 en vigueur
-Etat au 01.01.2014
+Etat au 01.01.2016
 
 Tableau des modifications ( LAPRAMS )
 
@@ -584,8 +585,15 @@ bloc le 06.05.2008
 
 ev le 31.12.2008
 
-(RA/FAO 12.09.2008)
-Actes liés
+EMPL :
+Législature 2007-2012,
+TOME 4 Conseil d'Etat 217
+
+1er débat :
+TOME 4 Grand Conseil 497
+
+2ème débat :
+TOME 5 Grand Conseil 17
 
 Art.
 35
@@ -611,12 +619,25 @@ Abrogation
 
 historique
 
+850.11-02
+
 modif. en
 bloc le 28.10.2008
 
 (RA/FAO 11.11.2008)
 
-850.11-02
+EMPL :
+Législature 2007-2012,
+TOME 6 Conseil d'Etat 368
+
+1er débat :
+TOME 6 Grand Conseil 356
+
+2ème débat :
+TOME 6 Grand Conseil 499
+
+(RA/FAO 12.09.2008)
+Actes liés
 
 ev le 01.01.2009
 
@@ -735,14 +756,14 @@ Alinéa(s)
 
 7
 
+4
+
 En vigueur le
 
 Etat
 Modification
 
 historique
-
-4
 
 Abrogation
 
@@ -772,9 +793,11 @@ Modification
 
 historique
 
-20a
-
 Introduction
+
+historique
+
+20a
 
 850.11-06
 
@@ -782,8 +805,6 @@ modif. en
 bloc le 13.12.2011
 
 (RA/FAO 23.12.2011)
-
-historique
 
 ev le 01.01.2012
 
@@ -875,17 +896,43 @@ En vigueur le
 Alinéa(s)
 1,2
 
-(RA/FAO 20.12.2013)
+850.11-10
 
-Etat
-Modification
+modif. en
+bloc le 08.12.2015
+
+(RA/FAO 20.12.2013)
 
 historique
 
 ev le 01.01.2014
 
-(RA/FAO 11.03.2014)
 Actes liés
+
+Etat
+Modification
+
+(RA/FAO 15.12.2015)
+
+(RA/FAO 11.03.2014)
+
+historique
+
+ev le 01.01.2016
+
+(RA/FAO 08.03.2016)
+Actes liés
+
+Art.
+23
+
+Alinéa(s)
+1f
+
+En vigueur le
+
+Etat
+Introduction
 
 historique
 
