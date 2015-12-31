@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/745"
 title: "Bundesgesetz vom 18. Juni 2004 über die Sammlungen des Bundesrechts und das Bundesblatt (Publikationsgesetz, PublG)"
 short: "PublG"
 lang: "de"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/745/20100101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-745-20100101-de-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/745/20160101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-745-20160101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,16 +17,19 @@ und das Bundesblatt
 170.512
 
 (Publikationsgesetz, PublG)
-vom 18. Juni 2004 (Stand am 1. Januar 2010)
+vom 18. Juni 2004 (Stand am 1. Januar 2016)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 173 Absatz 2 der Bundesverfassung (BV)1,
 nach Einsicht in die Botschaft des Bundesrates vom 22. Oktober 20032,
 beschliesst:
 
-1. Abschnitt: Gegenstand
+1. Abschnitt: Allgemeine Bestimmungen3
 Art. 1
-Dieses Gesetz regelt die Veröffentlichung:
+
+Gegenstand4
+
+Dieses Gesetz regelt die Veröffentlichung durch die Bundeskanzlei:5
 a.
 
 der Sammlungen des Bundesrechts (Amtliche Sammlung des Bundesrechts,
@@ -34,7 +37,51 @@ AS und Systematische Sammlung des Bundesrechts, SR);
 
 b.
 
-des Bundesblatts (BBl).
+des Bundesblatts (BBl);
+
+c.6
+
+von anderen Texten mit einem Zusammenhang zur Gesetzgebung.
+
+Art. 1a7
+
+Online-Veröffentlichung
+
+1 Die
+
+Veröffentlichung nach diesem Gesetz erfolgt zentral über eine öffentlich
+zugängliche Online-Plattform (Publikationsplattform).
+
+2 …8
+
+AS 2004 4929
+1
+SR 101
+2
+BBl 2003 7711
+3
+Fassung gemäss Ziff. I des BG vom 26. Sept. 2014, in Kraft seit 1. Jan. 2016
+(AS 2015 3977; BBl 2013 7057).
+4
+Eingefügt durch Ziff. I des BG vom 26. Sept. 2014, in Kraft seit 1. Jan. 2016
+(AS 2015 3977; BBl 2013 7057).
+5
+Fassung gemäss Ziff. I des BG vom 26. Sept. 2014, in Kraft seit 1. Jan. 2016
+(AS 2015 3977; BBl 2013 7057).
+6
+Eingefügt durch Ziff. I des BG vom 26. Sept. 2014, in Kraft seit 1. Jan. 2016
+(AS 2015 3977; BBl 2013 7057).
+7
+Eingefügt durch Ziff. I des BG vom 26. Sept. 2014, in Kraft seit 1. Jan. 2016
+(AS 2015 3977; BBl 2013 7057).
+8
+Noch nicht in Kraft.
+
+1
+
+170.512
+
+Bündesbehörden im Allgemeinen
 
 2. Abschnitt: Amtliche Sammlung des Bundesrechts
 Art. 2
@@ -63,18 +110,6 @@ e.
 die übrigen rechtsetzenden Erlasse der Bundesbehörden sowie von Organisationen und Personen des öffentlichen oder des privaten Rechts, die mit
 Verwaltungsaufgaben betraut sind, jedoch nicht der Bundesverwaltung angehören;
 
-AS 2004 4929
-1
-SR 101
-2
-BBl 2003 7711
-
-1
-
-170.512
-
-Amtliche Veröffentlichungen
-
 f.
 
 die dem fakultativen Referendum unterstehenden Bundesbeschlüsse;
@@ -95,104 +130,137 @@ Völkerrechtliche Verträge und Beschlüsse des internationalen Rechts
 
 a.
 
-die völkerrechtlichen Verträge, die dem Referendum nach den Artikeln 140
-Absatz 1 Buchstabe b und 141 Absatz 1 Buchstabe d BV unterstehen;
+die völkerrechtlichen Verträge und die Beschlüsse des internationalen
+Rechts, die dem obligatorischen Referendum nach Artikel 140 Absatz 1
+Buchstabe b oder dem fakultativen Referendum nach Artikel 141 Absatz 1
+Buchstabe d BV unterstehen;
 
 b.
 
-die übrigen völkerrechtlichen Verträge, die Recht setzen oder zur Rechtsetzung ermächtigen;
-
-c.
-
-die rechtsetzenden oder zur Rechtsetzung ermächtigenden Beschlüsse von
-Organisationen und Organen, die durch völkerrechtliche Verträge eingesetzt
-worden sind.
+die übrigen völkerrechtlichen Verträge und Beschlüsse des internationalen
+Rechts, die Recht setzen oder zur Rechtsetzung ermächtigen.9
 
 2 Der
 
 Bundesrat kann beschliessen, dass auch nicht rechtsetzende Verträge und
 Beschlüsse in der AS veröffentlicht werden.
 
-3 Verträge, deren Geltungsdauer sechs Monate nicht übersteigt, sowie Verträge von
+3 Der Bundesrat legt die Voraussetzungen fest, unter denen Verträge und Beschlüs-
 
-beschränkter Tragweite werden nicht veröffentlicht. Der Bundesrat regelt die Ausnahmen.
+se, deren Geltungsdauer sechs Monate nicht übersteigt, sowie solche von beschränkter Tragweite nicht in der AS veröffentlicht werden.10
 Art. 4
 
-Verträge zwischen Bund und Kantonen
+Verträge zwischen Bund und Kantonen sowie zwischen Kantonen11
 
 In der AS werden veröffentlicht:
 a.
 
+9
+10
+11
+
+2
+
 Verträge zwischen Bund und Kantonen, die Recht setzen oder zur Rechtsetzung ermächtigen;
+Fassung gemäss Ziff. I des BG vom 26. Sept. 2014, in Kraft seit 1. Jan. 2016
+(AS 2015 3977; BBl 2013 7057).
+Fassung gemäss Ziff. I des BG vom 26. Sept. 2014, in Kraft seit 1. Jan. 2016
+(AS 2015 3977; BBl 2013 7057).
+Fassung gemäss Ziff. I des BG vom 26. Sept. 2014, in Kraft seit 1. Jan. 2016
+(AS 2015 3977; BBl 2013 7057).
+
+Publikationsgesetz
 
 b.
 
-andere Verträge zwischen Bund und Kantonen, sofern der Bundesrat dies
-beschliesst.
+170.512
 
-Art. 5
+andere Verträge zwischen Bund und Kantonen, sofern der Bundesrat dies
+beschliesst;
+
+c.12 Verträge zwischen Kantonen, die vom Bund allgemeinverbindlich erklärt
+worden sind (Art. 48a BV).
+Art. 513
 
 Veröffentlichung durch Verweis
 
 1 Texte nach den Artikeln 2–4, die sich wegen ihres besonderen Charakters für die
 
 Veröffentlichung in der AS nicht eignen, werden nur mit Titel sowie Fundstelle
-oder Bezugsquelle aufgenommen, namentlich wenn sie:
+oder Bezugsquelle aufgenommen, namentlich wenn:
 a.
 
-nur einen kleinen Kreis von Personen betreffen;
+sie nur einen kleinen Kreis von Personen betreffen;
 
 b.
 
-von technischer Natur sind und sich nur an Fachleute wenden;
+sie technischer Natur sind und sich nur an Fachleute wenden;
 
 c.
 
-in einem anderen Format veröffentlicht werden müssen.
+sie in einem Format veröffentlicht werden müssen, das sich für die Veröffentlichung in der AS nicht eignet; oder
 
-2 Ebenfalls nur mit Titel sowie Fundstelle oder Bezugsquelle werden Texte in die
+d.
 
-AS aufgenommen, wenn:
+ein Bundesgesetz oder eine Verordnung der Bundesversammlung die Veröffentlichung ausserhalb der AS anordnet.
 
-2
+2 Texte nach den Artikeln 2–4, die in einem anderen in der Schweiz unentgeltlich
 
-a.
+zugänglichen Publikationsorgan veröffentlicht sind, werden nur mit dem Titel sowie
+der Fundstelle in diesem Organ oder der Bezugsquelle in die AS aufgenommen.
+3 Die Artikel 6–10 und 14 sind anwendbar.
 
-ein Bundesgesetz oder eine Verordnung der Bundesversammlung die Veröffentlichung ausserhalb der AS anordnet;
-
-b.
-
-sie in einem in der Schweiz zugänglichen offiziellen Organ veröffentlicht
-sind.
-
-Publikationsgesetz
-
-170.512
-
-3 Texte nach den Absätzen 1 und 2 werden in einem anderen Publikationsorgan oder
-
-als Sonderdruck veröffentlicht oder von der zuständigen Amtsstelle auf Verlangen
-abgegeben. Die Artikel 6–10 und 14 sind anwendbar.
-Art. 6
+Art. 614
 
 Ausnahmen von der Publikationspflicht
 
-Erlasse und völkerrechtliche Verträge, die im Interesse der Landesverteidigung
-geheim gehalten werden müssen, werden in der AS nicht veröffentlicht.
-Art. 7
+1 Erlasse des Bundes sowie völkerrechtliche Verträge und Beschlüsse des internatio-
 
-Ordentliche und ausserordentliche Veröffentlichung
+nalen Rechts, die zur Wahrung der inneren oder äusseren Sicherheit der Schweiz
+oder aufgrund völkerrechtlicher Verpflichtungen der Schweiz geheim gehalten
+werden müssen, werden in der AS nicht veröffentlicht.
+2 Soweit die Texte nach Absatz 1 individuelle Pflichten vorsehen, werden nur jene
+
+Personen verpflichtet, denen die entsprechenden Bestimmungen bekannt gegeben
+werden.
+Art. 715
+
+Ordentliche, dringliche und ausserordentliche Veröffentlichung
 
 1 Die Texte nach den Artikeln 2–4 werden mindestens fünf Tage vor dem Inkraft-
 
 treten in der AS veröffentlicht.
-2 Verträge, deren Inkrafttreten zum Zeitpunkt der Genehmigung noch nicht bekannt
 
-ist, werden unmittelbar nach dem Bekanntwerden ihres Inkrafttretens veröffentlicht.
-3 Ein Erlass wird vorerst im ausserordentlichen Verfahren veröffentlicht, wenn dies
+12
+13
+14
+15
 
-zur Sicherstellung der Wirkung, wegen Dringlichkeit (Art. 165 BV) oder wegen
-ausserordentlicher Umstände erforderlich ist.
+Eingefügt durch Ziff. I des BG vom 26. Sept. 2014, in Kraft seit 1. Jan. 2016
+(AS 2015 3977; BBl 2013 7057).
+Fassung gemäss Ziff. I des BG vom 26. Sept. 2014, in Kraft seit 1. Jan. 2016, mit
+Ausnahme von Abs. 1 Einleitungssatz (AS 2015 3977; BBl 2013 7057).
+Fassung gemäss Ziff. I des BG vom 26. Sept. 2014, in Kraft seit 1. Jan. 2016
+(AS 2015 3977; BBl 2013 7057).
+Fassung gemäss Ziff. I des BG vom 26. Sept. 2014, in Kraft seit 1. Jan. 2016
+(AS 2015 3977; BBl 2013 7057).
+
+3
+
+170.512
+
+Bündesbehörden im Allgemeinen
+
+2 Verträge und Beschlüsse nach den Artikeln 3 und 4, deren Inkrafttreten zum Zeit-
+
+punkt der Genehmigung noch nicht bekannt ist, werden unmittelbar nach dem
+Bekanntwerden ihres Inkrafttretens veröffentlicht.
+3 Ein Text wird ausnahmsweise spätestens am Tag des Inkrafttretens veröffentlicht
+
+(dringliche Veröffentlichung), wenn dies zur Sicherstellung der Wirkung erforderlich ist.
+4 Ist die Publikationsplattform nicht zugänglich, so werden die Texte mit anderen
+
+Mitteln veröffentlicht (ausserordentliche Veröffentlichung).
 Art. 8
 
 Rechtswirkungen der Veröffentlichung
@@ -209,48 +277,68 @@ bleibt vorbehalten.
 ein Erlass im ausserordentlichen Verfahren veröffentlicht, so bleibt der
 betroffenen Person der Nachweis offen, dass sie den Erlass nicht kannte und ihn
 trotz pflichtgemässer Sorgfalt nicht kennen konnte.
-Art. 9
+Art. 916
 
-Massgebende Fassung
-
-1 Für Erlasse und für Verträge zwischen Bund und Kantonen ist die in der gedruck-
-
-ten Ausgabe der AS veröffentlichte Fassung massgebend. Erscheint ein Text dort
-nur mit Titel sowie Fundstelle oder Bezugsquelle, so ist die Fassung, auf die verwiesen wird, massgebend.
-2 Welche Fassung von völkerrechtlichen Verträgen und Beschlüssen massgebend ist,
-
-richtet sich nach deren Bestimmungen.
 Art. 10
 
 Formelle Berichtigungen
 
-1 Die Bundeskanzlei berichtigt in der AS bei Erlassen des Bundesrates sowie seiner
+1 Die Bundeskanzlei berichtigt in der AS sinnverändernde Fehler und Formulierun-
 
-Departemente und Ämter sinnverändernde Fehler und Formulierungen, die nicht
-dem Beschluss der erlassenden Behörde entsprechen.
+gen, die nicht dem Beschluss der erlassenden Behörde entsprechen:
+a.
 
-3
+in Erlassen des Bundes, mit Ausnahme der Erlasse der Bundesversammlung:
+in eigener Verantwortung;
 
-170.512
+b.
 
-Amtliche Veröffentlichungen
+in völkerrechtlichen Verträgen und Beschlüssen des internationalen Rechts:
+im Einvernehmen mit den Vertragspartnern.17
 
 2 Für die Berichtigung von Erlassen der Bundesversammlung gilt Artikel 58 des
 
-Parlamentsgesetzes vom 13. Dezember 20023.
+Parlamentsgesetzes vom 13. Dezember 200218.
+3 Fehler in Erlassen der Bundesversammlung, die bei der Veröffentlichung entstan-
+
+den sind, berichtigt die Bundeskanzlei im Einvernehmen mit der Redaktionskommission der Bundesversammlung in der AS.19
+
+16
+17
+18
+19
+
+4
+
+Aufgehoben durch Ziff. I des BG vom 26. Sept. 2014, mit Wirkung seit 1. Jan. 2016
+(AS 2015 3977; BBl 2013 7057).
+Fassung gemäss Ziff. I des BG vom 26. Sept. 2014, in Kraft seit 1. Jan. 2016
+(AS 2015 3977; BBl 2013 7057).
+SR 171.10
+Eingefügt durch Ziff. I des BG vom 26. Sept. 2014, in Kraft seit 1. Jan. 2016
+(AS 2015 3977; BBl 2013 7057).
+
+Publikationsgesetz
+
+170.512
 
 3. Abschnitt: Systematische Sammlung des Bundesrechts
-Art. 11
+Art. 1120
 
 Inhalt
 
-1 Die SR ist eine bereinigte und nach Sachgebieten geordnete Sammlung der Erlas-
+Die SR ist eine bereinigte, nach Sachgebieten geordnete und laufend nachgeführte
+Sammlung:
+a.
 
-se, völkerrechtlichen Verträge und Beschlüsse sowie Verträge zwischen Bund und
-Kantonen, die in der AS veröffentlicht wurden und noch gelten, sowie der Kantonsverfassungen. Sie wird periodisch nachgeführt.
-2 Der Bundesrat regelt, in welchen Fällen Texte mit kurzer Geltungsdauer nicht in
+der in der AS veröffentlichten Texte, mit Ausnahme der nicht rechtsetzenden
+Bundesbeschlüsse über die Genehmigung von völkerrechtlichen Verträgen
+oder von Beschlüssen des internationalen Rechts; und
 
-die SR aufgenommen werden.
+b.
+
+der Kantonsverfassungen.
+
 Art. 12
 
 Formlose Berichtigungen und Anpassungen
@@ -265,30 +353,24 @@ Fundstellen oder Abkürzungen in der SR formlos an.
 
 3 Für die Berichtigung von Erlassen der Bundesversammlung gilt Artikel 58 des
 
-Parlamentsgesetzes vom 13. Dezember 20024.
+Parlamentsgesetzes vom 13. Dezember 200221.
 
 4. Abschnitt: Bundesblatt
 Art. 13
 1 Im Bundesblatt werden veröffentlicht:
 
-3
-4
-
-4
-
 a.
 
 die Botschaften und Entwürfe des Bundesrates zu Erlassen der Bundesversammlung;
 
-b.
+b.22 die Berichte und die Entwürfe von Kommissionen der Bundesversammlung
+zu Erlassen der Bundesversammlung und die entsprechenden Stellungnahmen des Bundesrates;
+c. 23 …
 
-die Berichte und Entwürfe von Kommissionen der Bundesversammlung zu
-Erlassen der Bundesversammlung;
-
-c.
-
-weitere Berichte oder Stellungnahmen des Bundesrates, von Kommissionen
-der Bundesversammlung oder der eidgenössischen Gerichte;
+20
+21
+22
+23
 
 d.
 
@@ -299,35 +381,99 @@ e.
 die Bundesgesetze und die dem fakultativen Referendum unterstehenden
 Bundesbeschlüsse;
 
+Fassung gemäss Ziff. I des BG vom 26. Sept. 2014, in Kraft seit 1. Jan. 2016
+(AS 2015 3977; BBl 2013 7057).
 SR 171.10
-SR 171.10
+Fassung gemäss Ziff. I des BG vom 26. Sept. 2014, in Kraft seit 1. Jan. 2016
+(AS 2015 3977; BBl 2013 7057).
+Aufgehoben durch Ziff. I des BG vom 26. Sept. 2014, mit Wirkung seit 1. Jan. 2016
+(AS 2015 3977; BBl 2013 7057).
 
-Publikationsgesetz
+5
 
 170.512
-
 f.
+
+Bündesbehörden im Allgemeinen
 
 die einfachen Bundesbeschlüsse, die nicht nach Artikel 2 Buchstabe h in der
 AS veröffentlicht werden;
 
+fbis.24 Weisungen des Bundesrates;
 g.
 
 weitere Texte, die nach der Bundesgesetzgebung aufzunehmen sind.
 
-2 Im Bundesblatt können ferner Beschlüsse, Weisungen und Mitteilungen des Bun-
+2 Im Bundesblatt können ferner veröffentlicht werden:
 
-desrates, der Bundesverwaltung sowie von Organisationen und Personen des öffentlichen oder des privaten Rechts, die mit Verwaltungsaufgaben betraut sind, jedoch
-nicht der Bundesverwaltung angehören, veröffentlicht werden.
+a.
+
+Berichte, Stellungnahmen oder Vereinbarungen des Bundesrates, der Kommissionen der Bundesversammlung oder der eidgenössischen Gerichte,
+soweit sie nicht nach Absatz 1 veröffentlicht werden müssen;
+
+b.
+
+Beschlüsse und Mitteilungen des Bundesrates;
+
+c.
+
+Beschlüsse, Weisungen und Mitteilungen der Bundesverwaltung sowie von
+Organisationen und Personen des öffentlichen oder des privaten Rechts, die
+mit Verwaltungsaufgaben betraut sind, jedoch nicht der Bundesverwaltung
+angehören.25
+
 3 Soweit es zweckmässig erscheint, kann die Veröffentlichung auf Titel sowie Fund-
 
 stelle oder Bezugsquelle (Art. 5) beschränkt werden.
 4 Für die Berichtigung der Texte gilt Artikel 10 sinngemäss.
 
+4a. Abschnitt:26
+Weitere auf der Publikationsplattform veröffentlichte Texte
+Art. 13a
+1 Auf der Publikationsplattform werden des Weiteren veröffentlicht:
+
+a.27 …
+b.
+
+die Unterlagen zu Vernehmlassungen und Anhörungen im Sinne des Vernehmlassungsgesetzes vom 18. März 200528;
+
+c.
+
+vergangene Fassungen des Bundesrechts;
+
+d.
+
+Übersetzungen amtlicher Veröffentlichungen insbesondere in rätoromanischer und in englischer Sprache.
+
+2 Der Bundesrat kann vorsehen, dass weitere Texte, die einen Zusammenhang mit
+
+der Gesetzgebung haben, auf der Publikationsplattform veröffentlicht werden.
+
+24
+25
+26
+27
+28
+
+6
+
+Eingefügt durch Ziff. I des BG vom 26. Sept. 2014, in Kraft seit 1. Jan. 2016
+(AS 2015 3977; BBl 2013 7057).
+Fassung gemäss Ziff. I des BG vom 26. Sept. 2014, in Kraft seit 1. Jan. 2016
+(AS 2015 3977; BBl 2013 7057).
+Eingefügt durch Ziff. I des BG vom 26. Sept. 2014, in Kraft seit 1. Jan. 2016
+(AS 2015 3977; BBl 2013 7057).
+Noch nicht in Kraft.
+SR 172.061
+
+Publikationsgesetz
+
+170.512
+
 5. Abschnitt: Gemeinsame Bestimmungen
 Art. 14
 
-Veröffentlichung in den Amtssprachen
+Sprachen der veröffentlichten Texte29
 
 1 Die Veröffentlichung erfolgt gleichzeitig in den Amtssprachen Deutsch, Franzö-
 
@@ -349,41 +495,133 @@ die Betroffenen diese Texte ausschliesslich in der Originalsprache benützen.
 desverwaltung sowie von Organisationen und Personen des öffentlichen oder des
 privaten Rechts nach Artikel 13 Absatz 2 nur in der Amtssprache des betroffenen
 Sprachgebietes veröffentlicht werden, sofern sie von ausschliesslich lokaler Bedeutung sind.
-Art. 155
-Art. 16
+4 Für die Übersetzung der Unterlagen zu Vernehmlassungen und Anhörungen gilt
 
-Gedruckte und elektronische Form
+die Gesetzgebung über das Vernehmlassungsverfahren30.31
+5 Die Veröffentlichung von Texten in Rätoromanisch richtet sich nach Artikel 11 des
 
-1 Die Sammlungen des Bundesrechts und das Bundesblatt werden in gedruckter und
+Sprachengesetzes vom 5. Oktober 200732.33
+6 Auf
 
-in elektronischer Form veröffentlicht.
+der Publikationsplattform veröffentlichte Texte von besonderer Tragweite
+oder internationalem Interesse können in weiteren Sprachen, insbesondere in Englisch, veröffentlicht werden.34
 
-5
+Art. 14a35
 
-Aufgehoben durch Anhang Ziff. II 1 des Sprachengesetzes vom 5. Okt. 2007,
-mit Wirkung seit 1. Jan. 2010 (SR 441.1).
+Erlasse der Bundesversammlung
 
-5
+1 Die Bundeskanzlei veröffentlicht im BBl sowie in der AS Erlasse der Bundesver-
+
+sammlung in den drei Amtssprachen in der von den Räten angenommenen endgültigen Fassung.
+
+29
+30
+31
+32
+33
+34
+35
+
+Fassung gemäss Ziff. I des BG vom 26. Sept. 2014, in Kraft seit 1. Jan. 2016
+(AS 2015 3977; BBl 2013 7057).
+SR 172.061 und 172.061.1
+Eingefügt durch Ziff. I des BG vom 26. Sept. 2014, in Kraft seit 1. Jan. 2016
+(AS 2015 3977; BBl 2013 7057).
+SR 441.1
+Eingefügt durch Ziff. I des BG vom 26. Sept. 2014, in Kraft seit 1. Jan. 2016
+(AS 2015 3977; BBl 2013 7057).
+Eingefügt durch Ziff. I des BG vom 26. Sept. 2014, in Kraft seit 1. Jan. 2016
+(AS 2015 3977; BBl 2013 7057).
+Eingefügt durch Ziff. I des BG vom 26. Sept. 2014, in Kraft seit 1. Jan. 2016
+(AS 2015 3977; BBl 2013 7057).
+
+7
 
 170.512
 
-Amtliche Veröffentlichungen
+Bündesbehörden im Allgemeinen
 
-2 Bei Texten, die nur mit Titel sowie Fundstelle oder Bezugsquelle veröffentlicht
+2 Dabei ist sie nur befugt, die Information über die Referendumsfrist, den Ablauf der
 
-werden, kann sich die Veröffentlichung auf die gedruckte oder die elektronische
-Form beschränken.
-3 Sofern die Gesetzgebung nichts anderes bestimmt, werden Texte mit Personen-
+Referendumsfrist und die Inkraftsetzung hinzuzufügen, fehlende AS-, BBl- und SRReferenzen zu ergänzen sowie gestalterische Anpassungen vorzunehmen.
+Art. 1536
 
-daten im Sinne von Artikel 3 Buchstabe a des Bundesgesetzes vom 19. Juni 19926
-über den Datenschutz in der elektronischen Form anonymisiert veröffentlicht.
-Art. 17
+Massgebende Fassung
 
-Umfang der Veröffentlichung
+1 Für Erlasse des Bundes, Verträge zwischen Bund und Kantonen sowie Verträge
 
-Der Bund beschränkt sich auf die Veröffentlichung der Texte in der Form, wie sie
-von den zuständigen Organen beschlossen worden ist.
-Art. 18
+zwischen Kantonen (Art. 2 und 4)ist die in der AS veröffentlichte Fassung massgebend. Wird ein Text durch Verweis veröffentlicht, so ist die Fassung massgebend,
+auf die verwiesen wird.
+2 Die auf der Publikationsplattform veröffentlichte Fassung ist massgebend.
+3 Welche Fassung von völkerrechtlichen Verträgen und von Beschlüssen des inter-
+
+nationalen Rechts massgebend ist, richtet sich nach deren Bestimmungen.
+Art. 1637
+
+Gedruckte Fassungen
+
+1 Die auf der Publikationsplattform veröffentlichten Texte können in gedruckter
+
+Form bezogen werden.
+2 Der Bundesrat legt fest, zu welchen Bedingungen periodische Ausgaben von auf
+
+der Publikationsplattform veröffentlichten Texten in gedruckter Form erstellt und
+vertrieben werden.
+3 Er legt die Mindestanzahl an gedruckten Exemplaren fest, die von den in der AS
+
+und im BBl veröffentlichten Texten bereitgestellt werden, sowie die Stellen, bei
+denen sie hinterlegt werden.
+Art. 16a38
+
+Datensicherheit
+
+Der Bundesrat legt die notwendigen Massnahmen fest, um die Authentizität, die
+Integrität und die Aufbewahrung der auf der Publikationsplattform veröffentlichten
+Texte sowie den störungsfreien Betrieb der Publikationsplattform zu gewährleisten;
+er berücksichtigt dabei den Stand der Technik.
+Art. 16b39
+
+Datenschutz
+
+1 Veröffentlichungen nach diesem Gesetz können Personendaten enthalten; insbe-
+
+sondere können sie auch besonders schützenswerte Personendaten nach Artikel 3
+Buchstabe c des Bundesgesetzes vom 19. Juni 199240 über den Datenschutz ent-
+
+36
+37
+38
+39
+40
+
+8
+
+Fassung gemäss Ziff. I des BG vom 26. Sept. 2014, in Kraft seit 1. Jan. 2016
+(AS 2015 3977; BBl 2013 7057).
+Fassung gemäss Ziff. I des BG vom 26. Sept. 2014, in Kraft seit 1. Jan. 2016
+(AS 2015 3977; BBl 2013 7057).
+Eingefügt durch Ziff. I des BG vom 26. Sept. 2014, in Kraft seit 1. Jan. 2016
+(AS 2015 3977; BBl 2013 7057).
+Eingefügt durch Ziff. I des BG vom 26. Sept. 2014, in Kraft seit 1. Jan. 2016
+(AS 2015 3977; BBl 2013 7057).
+SR 235.1
+
+Publikationsgesetz
+
+170.512
+
+halten, sofern dies für eine in einem Bundesgesetz vorgesehene Veröffentlichung
+notwendig ist.
+2 Texte, die besonders schützenswerte Personendaten enthalten, dürfen online nicht
+
+länger öffentlich zugänglich sein und nicht mehr Informationen enthalten, als es ihr
+Zweck erfordert.
+3 Der Bundesrat legt die weiteren notwendigen Massnahmen fest, um bei der On-
+
+line-Veröffentlichung den Schutz von besonders schützenswerten Personendaten
+sicherzustellen; er berücksichtigt dabei den Stand der Technik.
+Art. 1741
+Art. 1842
 
 Einsichtnahme
 
@@ -391,64 +629,68 @@ Bei der Bundeskanzlei und bei den von den Kantonen bezeichneten Stellen können
 eingesehen werden:
 a.
 
-die Sammlungen des Bundesrechts und das Bundesblatt;
+die Inhalte der Publikationsplattform; und
 
 b.
 
-die im ausserordentlichen Verfahren veröffentlichten Erlasse, die noch nicht
-in die AS aufgenommen worden sind (Art. 7 Abs. 3).
+die ausserordentlich veröffentlichten Erlasse, die noch nicht in die AS aufgenommen worden sind (Art. 7 Abs. 4).
 
-Art. 19
+Art. 1943
 
 Gebühren
 
-1 Der Bundesrat regelt die Gebühren für die Abgabe der Veröffentlichungen nach
+1 Die Konsultation der Publikationsplattform sowie die Einsichtnahme im Sinne von
 
-diesem Gesetz. Er kann für Drittanbieter besondere Bedingungen vorsehen.
-2 Die
+Artikel 18 sind unentgeltlich.
+2 Der Bundesrat regelt die Gebühren für die Abgabe von gedruckten Texten und von
 
-Konsultation der Sammlungen des Bundesrechts und des Bundesblatts in
-elektronischer Form ist unentgeltlich.
+elektronischen Daten nach diesem Gesetz.
+Art. 19a44
+
+Drittanbieter
+
+Der Bundesrat kann für Drittanbieter besondere Bedingungen vorsehen, insbesondere Auflagen für die Verwertung von Daten.
+
+41
+42
+43
+44
+
+Aufgehoben durch Ziff. I des BG vom 26. Sept. 2014, mit Wirkung seit 1. Jan. 2016
+(AS 2015 3977; BBl 2013 7057).
+Fassung gemäss Ziff. I des BG vom 26. Sept. 2014, in Kraft seit 1. Jan. 2016
+(AS 2015 3977; BBl 2013 7057).
+Fassung gemäss Ziff. I des BG vom 26. Sept. 2014, in Kraft seit 1. Jan. 2016
+(AS 2015 3977; BBl 2013 7057).
+Eingefügt durch Ziff. I des BG vom 26. Sept. 2014, in Kraft seit 1. Jan. 2016
+(AS 2015 3977; BBl 2013 7057).
+
+9
+
+170.512
+
+Bündesbehörden im Allgemeinen
 
 6. Abschnitt: Schlussbestimmungen
+Art. 19b45
+
+Vollzug
+
+1 Die Bundeskanzlei führt die Publikationsplattform.
+2 Sie erfüllt die weiteren Aufgaben nach diesem Gesetz, soweit nicht andere Verwal-
+
+tungseinheiten zuständig sind.
 Art. 20
 
 Aufhebung bisherigen Rechts
 
-Das Publikationsgesetz vom 21. März 19867 wird aufgehoben.
+Das Publikationsgesetz vom 21. März 198646 wird aufgehoben.
 Art. 21
 
 Änderung bisherigen Rechts
 
 Die nachstehenden Bundesgesetze werden wie folgt geändert:
-1. Bundesgesetz vom 17. Dezember 19768 über die politischen Rechte
-Art. 32 Abs. 2
-…
-
-6
-7
-8
-
-6
-
-SR 235.1
-[AS 1987 600]
-SR 161.1. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
-
-Publikationsgesetz
-
-170.512
-
-Art. 52 Abs. 3 zweiter Satz
-…
-2. Berufsbildungsgesetz vom 13. Dezember 20029
-Art. 19 Abs. 4
-…
-Art. 28 Abs. 2 vierter Satz
-…
-3. Bundesgesetz vom 21. Juni 199110 über Radio und Fernsehen
-Art. 6 Abs. 3 Bst. b
-…
+…47
 Art. 22
 
 Referendum und Inkrafttreten
@@ -456,23 +698,17 @@ Referendum und Inkrafttreten
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Januar 200511
+Datum des Inkrafttretens: 1. Januar 200548
 
-9
+45
+46
+47
+48
+
 10
 
-11
-
-SR 412.10. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
-[AS 1992 601, 1993 3354, 1997 2187 Anhang Ziff. 4, 2000 1891 Ziff. VIII 2, 2001 2790
-Anhang Ziff. 2, 2002 1904 Art. 36 Ziff. 2, 2004 297 Ziff. I 3 1633 Ziff. I 9, 2006 1039
-Art. 2. AS 2007 737 Anhang Ziff. I]
-BRB vom 17. Nov. 2004 (AS 2004 4936)
-
-7
-
-170.512
-
-8
-
-Amtliche Veröffentlichungen
+Eingefügt durch Ziff. I des BG vom 26. Sept. 2014, in Kraft seit 1. Jan. 2016
+(AS 2015 3977; BBl 2013 7057).
+[AS 1987 600]
+Die Änd. können unter AS 2004 4929 konsultiert werden.
+BRB vom 17. Nov. 2004

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/745"
 title: "Loi fédérale du 18 juin 2004 sur les recueils du droit fédéral et la Feuille fédérale (Loi sur les publications officielles, LPubl)"
 short: "LPubl"
 lang: "fr"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/745/20100101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-745-20100101-fr-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/745/20160101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-745-20160101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les recueils du droit fédéral et la Feuille fédérale
 170.512
 
 (Loi sur les publications officielles, LPubl)
-du 18 juin 2004 (Etat le 1er janvier 2010)
+du 18 juin 2004 (Etat le 1er janvier 2016)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu l’art. 173, al. 2, de la Constitution (Cst.)1,
@@ -25,10 +25,13 @@ arrête:
 
 Section 1
 
-Objet
+Dispositions générales3
 
 Art. 1
-La présente loi régit la publication:
+
+Objet4
+
+La présente loi régit la publication par la Chancellerie fédérale:5
 a.
 
 des recueils du droit fédéral (Recueil officiel du droit fédéral, RO et Recueil
@@ -36,7 +39,49 @@ systématique du droit fédéral, RS);
 
 b.
 
-de la Feuille fédérale (FF).
+de la Feuille fédérale (FF);
+
+c.6
+
+d’autres textes présentant un lien avec la législation.
+
+Art. 1a7
+
+Publication en ligne
+
+1 La publication au sens de la présente loi est effectuée de manière centralisée sur
+
+une plate-forme en ligne accessible au public (plate-forme).
+2 …8
+
+RO 2004 4929
+1
+RS 101
+2
+FF 2003 7047
+3
+Nouvelle teneur selon le ch. I de la LF du 26 sept. 2014, en vigueur depuis le
+1er janv. 2016 (RO 2015 3977; FF 2013 6325).
+4
+Introduit par le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er janv. 2016
+(RO 2015 3977; FF 2013 6325).
+5
+Nouvelle teneur selon le ch. I de la LF du 26 sept. 2014, en vigueur depuis le
+1er janv. 2016 (RO 2015 3977; FF 2013 6325).
+6
+Introduite par le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er janv. 2016
+(RO 2015 3977; FF 2013 6325).
+7
+Introduit par le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er janv. 2016
+(RO 2015 3977; FF 2013 6325).
+8
+Entre en vigueur ultérieurement.
+
+1
+
+170.512
+
+Dispositions générales des autorités fédérales
 
 Section 2
 
@@ -81,47 +126,52 @@ h.
 
 les arrêtés fédéraux simples, si l’Assemblée fédérale le décide.
 
-RO 2004 4929
-1
-RS 101
-2
-FF 2003 7047
-
-1
-
-170.512
 Art. 3
 
-Publications officielles
-
-Traités internationaux et décisions relevant du droit international
+Traités et décisions de droit international9
 
 1 Sont publiés dans le RO, pour autant qu’ils lient la Suisse:
 
 a.
 
-les traités internationaux qui sont soumis au référendum en vertu de
-l’art. 140, al. 1, let. b, Cst. ou sujets au référendum en vertu de l’art. 141,
-al. 1, let. d, Cst.;
+les traités et décisions de droit international qui sont soumis au référendum
+en vertu de l’art. 140, al. 1, let. b, Cst., ou qui sont sujets au référendum en
+vertu de l’art. 141, al. 1, let. d, Cst.;
 
 b.
 
-les autres traités internationaux qui contiennent des règles de droit ou qui
-autorisent à en édicter;
-
-c.
-
-les décisions d’organes et d’organisations institués par des traités internationaux, pour autant qu’elles contiennent des règles de droit ou qu’elles autorisent à en édicter.
+les autres traités et décisions de droit international qui contiennent des règles
+de droit ou qui autorisent à en édicter.10
 
 2 Le Conseil fédéral peut décider qu’un traité ou une décision qui ne contiennent pas
 
 de règles de droit sont publiés dans le RO.
-3 Les traités dont la durée de validité ne dépasse pas six mois ainsi que les traités de
+3 Le Conseil fédéral détermine les conditions auxquelles les traités et décisions de
 
-portée mineure ne sont pas publiés. Le Conseil fédéral règle les exceptions.
+portée mineure ou dont la durée de validité ne dépasse pas six mois ne sont pas
+publiés dans le RO.11
+
+9
+10
+11
+
+2
+
+Nouvelle teneur selon le ch. I de la LF du 26 sept. 2014, en vigueur depuis le
+1er janv. 2016 (RO 2015 3977; FF 2013 6325).
+Nouvelle teneur selon le ch. I de la LF du 26 sept. 2014, en vigueur depuis le
+1er janv. 2016 (RO 2015 3977; FF 2013 6325).
+Nouvelle teneur selon le ch. I de la LF du 26 sept. 2014, en vigueur depuis le
+1er janv. 2016 (RO 2015 3977; FF 2013 6325).
+
+L sur les publications officielles
+
 Art. 4
 
-Conventions entre Confédération et cantons
+170.512
+
+Conventions entre Confédération et cantons et
+conventions intercantonales12
 
 Sont publiées dans le RO:
 a.
@@ -132,9 +182,11 @@ règles de droit ou autorisent à en édicter;
 b.
 
 d’autres conventions entre la Confédération et les cantons, si le Conseil
-fédéral le décide.
+fédéral le décide;
 
-Art. 5
+c.13 les conventions intercantonales auxquelles la Confédération a donné force
+obligatoire générale (art. 48a Cst.).
+Art. 514
 
 Publication sous la forme d’un renvoi
 
@@ -153,51 +205,71 @@ s’ils ont un caractère technique et ne s’adressent qu’à des spécialiste
 
 c.
 
-s’ils doivent être publiés dans un autre format.
+s’ils doivent être publiés dans un format qui n’est pas adapté à une publication dans le RO; ou
 
-2 Sont aussi mentionnés dans le RO uniquement par leur titre et par l’adjonction
+d.
 
-d’une référence ou du nom de l’organisme auprès duquel ils peuvent être obtenus,
-les textes:
-a.
+s’ils doivent être publiés ailleurs que dans le RO en vertu d’une loi fédérale
+ou d’une ordonnance de l’Assemblée fédérale.
 
-qui sont publiés ailleurs que dans le RO en vertu d’une loi fédérale ou d’une
-ordonnance de l’Assemblée fédérale;
+2 Les textes visés aux art. 2 à 4 qui sont publiés dans un autre organe de publication
 
-b.
+accessible gratuitement en Suisse sont mentionnés dans le RO uniquement par leur
+titre et par une référence à cet organe ou par le nom de l’organisme auprès duquel ils
+peuvent être obtenus.
+3 Les art. 6 à 10 et 14 sont applicables.
 
-qui sont publiés dans un organe officiel disponible en Suisse.
-
-3 Les textes visés aux al. 1 et 2 sont publiés dans un autre organe de publication ou
-
-sous la forme d’un tirage spécial, ou délivrés, sur demande, par le service administratif compétent. Les art. 6 à 10 et 14 sont applicables.
-
-2
-
-170.512
-
-Loi
-
-Art. 6
+Art. 615
 
 Dérogation au principe de la publication obligatoire
 
-Les actes et les traités internationaux qui doivent être tenus secrets dans l’intérêt de
-la défense nationale ne sont pas publiés dans le RO.
-Art. 7
+1 Ne sont pas publiés dans le RO les actes de la Confédération ainsi que les traités et
 
-Publication ordinaire et publication extraordinaire
+décisions de droit international qui doivent être tenus secrets pour préserver la
+sécurité intérieure ou extérieure de la Suisse ou en raison d’obligations internationales.
+
+12
+13
+14
+15
+
+Nouvelle teneur selon le ch. I de la LF du 26 sept. 2014, en vigueur depuis le
+1er janv. 2016 (RO 2015 3977; FF 2013 6325).
+Introduit par le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er janv. 2016
+(RO 2015 3977; FF 2013 6325).
+Nouvelle teneur selon le ch. I de la LF du 26 sept. 2014, en vigueur depuis le
+1er janv. 2016, sauf la ph. introductive de l’al. 1 (RO 2015 3977; FF 2013 6325).
+Nouvelle teneur selon le ch. I de la LF du 26 sept. 2014, en vigueur depuis le
+1er janv. 2016 (RO 2015 3977; FF 2013 6325).
+
+3
+
+170.512
+
+Dispositions générales des autorités fédérales
+
+2 Dans la mesure où les textes visés à l’al. 1 contiennent des obligations individuel-
+
+les, les dispositions les concernant ne lient que les personnes auxquelles elles ont été
+communiquées.
+Art. 716
+
+Publication ordinaire, urgente et extraordinaire
 
 1 Les textes visés aux art. 2 à 4 sont publiés dans le RO au moins cinq jours avant
 
 leur entrée en vigueur.
-2 Les traités et les conventions dont la date d’entrée en vigueur n’est pas encore
+2 Les traités et décisions au sens des art. 3 et 4 dont la date d’entrée en vigueur n’est
 
-connue au moment de leur approbation sont publiés dès que cette date est connue.
-3 Un acte est publié au préalable selon la procédure extraordinaire si cela se révèle
+pas encore connue au moment de leur approbation, sont publiés dès que cette date
+est connue.
+3 Exceptionnellement, un texte peut être publié au plus tard le jour de son entrée en
 
-nécessaire pour qu’il puisse déployer pleinement ses effets, parce qu’il y a urgence
-(art. 165 Cst.) ou en raison de circonstances extraordinaires.
+vigueur (publication urgente) si cela est nécessaire pour lui permettre de déployer
+pleinement ses effets.
+4 Si la plate-forme n’est pas disponible, la publication s’effectue par d’autres
+moyens (publication extraordinaire).
+
 Art. 8
 
 Effets juridiques de la publication
@@ -213,56 +285,67 @@ réservé.
 en droit de prouver qu’elle n’avait pas connaissance de l’acte considéré et qu’elle ne
 pouvait pas en avoir connaissance malgré le devoir de diligence qui lui incombait.
 
-Art. 9
-
-Version faisant foi
-
-1 Pour les actes et les conventions entre la Confédération et les cantons, la version
-
-publiée dans l’édition imprimée du RO fait foi. Si un texte n’y est mentionné que par
-son titre et par l’adjonction d’une référence ou de l’organisme auprès duquel il peut
-être obtenu, la version à laquelle il est renvoyé fait foi.
-2 Les traités internationaux et les décisions relevant du droit international précisent
-
-quelle version fait foi.
+Art. 917
 Art. 10
 
 Corrections formelles
 
-1 S’agissant des actes édictés par le Conseil fédéral, ses départements et ses offices,
+1 La Chancellerie fédérale corrige dans le RO les erreurs qui entraînent un change-
 
-la Chancellerie fédérale corrige dans le RO les erreurs qui entraînent un changement
-de sens ainsi que les formulations qui ne correspondent pas aux décisions prises par
-l’autorité qui a édicté l’acte considéré.
-2 La correction des erreurs figurant dans les actes édictés par l’Assemblée fédérale
+ment de sens ainsi que les formulations qui ne correspondent pas aux décisions
+prises par l’autorité:
 
-est régie par l’art. 58 de la loi du 13 décembre 2002 sur le Parlement3.
-3
+16
+17
 
-RS 171.10
+4
 
-3
+a.
+
+lorsqu’elles concernent un acte de la Confédération, pour autant qu’il ne
+s’agisse pas d’un acte de l’Assemblée fédérale: sous sa propre responsabilité;
+
+b.
+
+lorsqu’elles concernent un traité ou une décision de droit international: avec
+l’accord des autres parties contractantes.18
+
+Nouvelle teneur selon le ch. I de la LF du 26 sept. 2014, en vigueur depuis le
+1er janv. 2016 (RO 2015 3977; FF 2013 6325).
+Abrogé par le ch. I de la LF du 26 sept. 2014, avec effet au 1er janv. 2016
+(RO 2015 3977; FF 2013 6325).
+
+L sur les publications officielles
 
 170.512
 
-Publications officielles
+2 La correction des erreurs figurant dans les actes édictés par l’Assemblée fédérale
+
+est régie par l’art. 58 de la loi du 13 décembre 2002 sur le Parlement19.
+3 La Chancellerie fédérale corrige dans le RO, avec l’accord de la Commission de
+
+rédaction de l’Assemblée fédérale, les erreurs qui sont survenues dans un acte de
+l’Assemblée fédérale pendant le processus de publication.20
 
 Section 3
 
 Recueil systématique du droit fédéral
 
-Art. 11
+Art. 1121
 
 Contenu
 
-1 Le RS est une collection consolidée, classée par matières; il comprend les actes, les
+Le RS est une collection consolidée, classée par matières et mise à jour en permanence, comprenant:
+a.
 
-traités internationaux, les décisions relevant du droit international et les conventions
-entre la Confédération et les cantons qui ont été publiés dans le RO et sont en
-vigueur ainsi que les constitutions cantonales. Il est mis à jour périodiquement.
-2 Le Conseil fédéral règle les cas dans lesquels les textes dont la durée de validité est
+les textes publiés dans le RO, à l’exception des arrêtés fédéraux portant
+approbation de traités ou décisions de droit international et ne contenant pas
+de règles de droit;
 
-courte ne sont pas publiés dans le RS.
+b.
+
+les constitutions cantonales.
+
 Art. 12
 
 Corrections et adaptations sans procédure formelle
@@ -275,7 +358,7 @@ qui n’entraînent aucun changement de sens.
 dénominations des unités administratives, les renvois, les références et les abréviations.
 3 La correction des erreurs figurant dans les actes édictés par l’Assemblée fédérale
 
-est régie par l’art. 58 de la loi du 13 décembre 2002 sur le Parlement4.
+est régie par l’art. 58 de la loi du 13 décembre 2002 sur le Parlement22.
 
 Section 4
 
@@ -284,24 +367,34 @@ Feuille fédérale
 Art. 13
 1 Sont publiés dans la Feuille fédérale:
 
-4
-
-4
-
 a.
+
+18
+19
+20
+21
+22
 
 les messages et les projets du Conseil fédéral concernant les actes de
 l’Assemblée fédérale;
 
-b.
+Nouvelle teneur selon le ch. I de la LF du 26 sept. 2014, en vigueur depuis le
+1er janv. 2016 (RO 2015 3977; FF 2013 6325).
+RS 171.10
+Introduit par le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er janv. 2016
+(RO 2015 3977; FF 2013 6325).
+Nouvelle teneur selon le ch. I de la LF du 26 sept. 2014, en vigueur depuis le
+1er janv. 2016 (RO 2015 3977; FF 2013 6325).
+RS 171.10
 
-les rapports et les projets de commissions de l’Assemblée fédérale concernant les actes de l’Assemblée fédérale;
+5
 
-c.
+170.512
 
-d’autres rapports ou des avis du Conseil fédéral, de commissions de
-l’Assemblée fédérale ou des tribunaux fédéraux;
+Dispositions générales des autorités fédérales
 
+b.23 les rapports et les projets des commissions de l’Assemblée fédérale concernant les actes de l’Assemblée fédérale, et les avis afférents du Conseil fédéral;
+c.24 …
 d.
 
 les arrêtés fédéraux relatifs aux modifications constitutionnelles et les arrêtés
@@ -317,24 +410,79 @@ f.
 les arrêtés fédéraux simples qui ne sont pas publiés dans le RO en vertu de
 l’art. 2, let. h;
 
+fbis.25 les instructions du Conseil fédéral;
 g.
 
 les autres textes qui doivent être publiés en vertu de la législation fédérale.
 
-RS 171.10
+2 Peuvent en outre être publiés dans la Feuille fédérale:
 
-170.512
+a.
 
-Loi
+les rapports, avis ou conventions du Conseil fédéral, des commissions de
+l’Assemblée fédérale ou des tribunaux fédéraux qui ne sont pas publiés en
+vertu de l’al. 1;
 
-2 Peuvent en outre être publiées dans la Feuille fédérale les décisions, instructions et
-communications du Conseil fédéral, de l’administration fédérale ainsi que d’organisations ou de personnes de droit public ou de droit privé qui sont chargées de tâches
-administratives mais ne font pas partie de l’administration fédérale.
+b.
+
+les décisions et communications du Conseil fédéral;
+
+c.
+
+les décisions, instructions et communications de l’administration fédérale
+ainsi que d’organisations ou de personnes de droit public ou privé qui sont
+chargées de tâches administratives mais ne font pas partie de l’administration fédérale.26
+
 3 Dans les cas appropriés, la publication d’un texte peut se limiter à la mention du
 
 titre et à l’adjonction d’une référence ou de l’organisme auprès duquel il peut être
 obtenu (art. 5).
 4 L’art. 10 s’applique par analogie à la correction des textes.
+
+Section 4a27 Autres textes publiés sur la plate-forme
+Art. 13a
+1 Sont également publiés sur la plate-forme les textes suivants:
+
+a.28 …
+23
+24
+25
+26
+27
+
+6
+
+Nouvelle teneur selon le ch. I de la LF du 26 sept. 2014, en vigueur depuis le
+1er janv. 2016 (RO 2015 3977; FF 2013 6325).
+Abrogée par le ch. I de la LF du 26 sept. 2014, avec effet au 1er janv. 2016
+(RO 2015 3977; FF 2013 6325).
+Introduite par le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er janv. 2016
+(RO 2015 3977; FF 2013 6325).
+Nouvelle teneur selon le ch. I de la LF du 26 sept. 2014, en vigueur depuis le
+1er janv. 2016 (RO 2015 3977; FF 2013 6325).
+Introduite par le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er janv. 2016
+(RO 2015 3977; FF 2013 6325).
+
+L sur les publications officielles
+
+b.
+
+170.512
+
+les documents relatifs aux procédures de consultation et aux auditions au
+sens de la loi du 18 mars 2005 sur la consultation29;
+
+c.
+
+les versions antérieures du droit fédéral;
+
+d.
+
+les traductions des publications officielles, en particulier en langues romanche ou anglaise.
+
+2 Le Conseil fédéral peut prévoir la publication sur la plate-forme d’autres textes
+
+présentant un lien avec la législation.
 
 Section 5
 
@@ -342,7 +490,7 @@ Dispositions communes
 
 Art. 14
 
-Publication dans les langues officielles
+Langues de publication30
 
 1 La publication a lieu simultanément dans les langues officielles que sont l’alle-
 
@@ -354,7 +502,7 @@ duquel ils peuvent être obtenus, ne seront pas publiés dans les trois langues 
 a.
 
 les dispositions contenues dans ces textes n’imposent pas directement des
-obligations aux personnes concernées, ou
+obligations aux personnes concernées; ou
 
 b.
 
@@ -366,107 +514,204 @@ nant soit de l’administration fédérale soit d’une organisation ou d’une 
 droit public ou de droit privé (art. 13, al. 2) ne seront publiées que dans la langue
 officielle de la région linguistique concernée, pour autant qu’elles revêtent une
 importance exclusivement locale.
-Art. 155
-Art. 16
+4 La traduction des documents relatifs aux procédures de consultation et aux auditi-
 
-Publication sous forme imprimée et publication sous forme
-électronique
+ons est régie par la législation sur la procédure de consultation31.32
+5 La publication des textes en langue romanche est régie par l’art. 11 de la loi du
 
-1 Les recueils du droit fédéral et la Feuille fédérale sont publiés sous forme impri-
+5 octobre 2007 sur les langues33.34
+6 Les textes publiés sur la plate-forme qui sont de portée majeure ou d’intérêt inter-
 
-mée et sous forme électronique.
-2 Les textes dont la publication se limite à la mention du titre et à l’adjonction d’une
+national peuvent être publiés dans d’autres langues, en particulier en anglais.35
+28
+29
+30
+31
+32
+33
+34
 
-référence ou de l’organisme auprès duquel ils peuvent être obtenus, peuvent n’être
-publiés que sous forme imprimée ou sous forme électronique.
+Entre en vigueur ultérieurement.
+RS 172.061
+Nouvelle teneur selon le ch. I de la LF du 26 sept. 2014, en vigueur depuis le
+1er janv. 2016 (RO 2015 3977; FF 2013 6325).
+RS 172.061 et 172.061.1
+Introduit par le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er janv. 2016
+(RO 2015 3977; FF 2013 6325).
+RS 441.1
+Introduit par le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er janv. 2016
+(RO 2015 3977; FF 2013 6325).
 
-5
+7
 
-Abrogé par le ch. II 1 de l'annexe à la loi du 5 oct. 2007 sur les langues, avec effet au
-1er janv. 2010 (RS 441.1).
+170.512
+Art. 14a36
 
-5
+Dispositions générales des autorités fédérales
+
+Actes de l’Assemblée fédérale
+
+1 La Chancellerie fédérale publie, dans la FF et le RO, les actes de l’Assemblée
+
+fédérale dans les trois langues officielles, conformément à la version définitive
+adoptée par les conseils.
+2 Elle est uniquement habilitée à y ajouter les informations relatives au délai réfé-
+
+rendaire, à l’échéance du délai référendaire et à l’entrée en vigueur, à compléter les
+renvois manquants au RO, à la FF et au RS, ainsi qu’à procéder à des modifications
+purement formelles.
+Art. 1537
+
+Version faisant foi
+
+1 Pour les actes de la Confédération, pour les conventions entre la Confédération et
+
+les cantons et pour les conventions intercantonales (art. 2 et 4), la version publiée
+dans le RO fait foi. Si un texte est publié sous forme de renvoi, la version à laquelle
+il est renvoyé fait foi.
+2 La version publiée sur la plate-forme fait foi.
+3 Les traités et décisions de droit international précisent quelle version fait foi.
+
+Art. 1638
+
+Version imprimée
+
+1 Les textes publiés sur la plate-forme peuvent être obtenus sous forme imprimée.
+2 Le Conseil fédéral détermine les conditions auxquelles il y a lieu d’établir, à des
+fins de commercialisation, des éditions périodiques imprimées des textes publiés sur
+la plate-forme.
+3 Le
+
+Conseil fédéral détermine le nombre minimal d’exemplaires imprimés des
+textes publiés dans le RO et dans la FF qu’il y a lieu d’établir, et leurs dépositaires.
+Art. 16a39
+
+Sécurité des données
+
+Le Conseil fédéral arrête les mesures garantissant l’authenticité, l’intégrité et la
+conservation des textes publiés sur la plate-forme ainsi que le bon fonctionnement
+de celle-ci, en tenant compte de l’état de la technique.
+
+35
+36
+37
+38
+39
+
+8
+
+Introduit par le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er janv. 2016
+(RO 2015 3977; FF 2013 6325).
+Introduit par le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er janv. 2016
+(RO 2015 3977; FF 2013 6325).
+Nouvelle teneur selon le ch. I de la LF du 26 sept. 2014, en vigueur depuis le
+1er janv. 2016 (RO 2015 3977; FF 2013 6325).
+Nouvelle teneur selon le ch. I de la LF du 26 sept. 2014, en vigueur depuis le
+1er janv. 2016 (RO 2015 3977; FF 2013 6325).
+Introduit par le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er janv. 2016
+(RO 2015 3977; FF 2013 6325).
+
+L sur les publications officielles
+
+Art. 16b40
 
 170.512
 
-Publications officielles
+Protection des données
 
-3 A moins que la législation n’en dispose autrement, les textes sous forme électroni-
+1 Les publications au sens de la présente loi peuvent contenir des données personnel-
 
-que qui contiennent des données personnelles au sens de l’art. 3, let. a, de la loi
-fédérale du 19 juin 1992 sur la protection des données6 sont publiés sous une forme
-anonyme.
-Art. 17
+les; elles peuvent contenir en particulier des données sensibles au sens de l’art. 3,
+let. c, de la loi fédérale du 19 juin 1992 sur la protection des données41, lorsque cela
+est nécessaire en vertu d’une obligation de publication prévue par une loi fédérale.
+2 Les textes contenant des données sensibles ne doivent pas rester accessibles en
 
-Etendue de la publication
+ligne au public plus longtemps ni contenir davantage d’informations que cela n’est
+nécessaire au regard de leur finalité.
+3 Le Conseil fédéral arrête les autres mesures qui sont nécessaires pour garantir la
 
-La Confédération publie les textes uniquement sous la forme arrêtée par les organes
-compétents.
-Art. 18
+protection des données sensibles qui font l’objet d’une publication en ligne, en
+tenant compte de l’état de la technique.
+Art. 1742
+Art. 1843
 
 Consultation
 
-Les textes suivants peuvent être consultés dans les bureaux de la Chancellerie fédérale et dans ceux des services désignés par les cantons:
+Peuvent être consultés dans les bureaux de la Chancellerie fédérale et dans ceux des
+services désignés par les cantons:
 a.
 
-les recueils du droit fédéral et la Feuille fédérale;
+le contenu de la plate-forme;
 
 b.
 
-les actes publiés selon la procédure extraordinaire qui ne figurent pas encore
-dans le RO (art. 7, al. 3).
+les textes faisant l’objet d’une publication extraordinaire (art. 7, al. 4), qui ne
+sont pas encore publiés dans le RO.
 
-Art. 19
+Art. 1944
 
 Emoluments
 
-1 Le Conseil fédéral fixe les émoluments exigibles pour la remise des publications
+1 La consultation de la plate-forme et la consultation au sens de l’art. 18 sont gra-
 
-visées dans la présente loi. Il peut fixer des conditions spéciales applicables aux tiers
-diffuseurs.
-2 La consultation des recueils du droit fédéral et de la Feuille fédérale publiés sous
-forme électronique est gratuite.
+tuites.
+2 Le Conseil fédéral fixe les émoluments exigibles pour la remise des textes im-
+
+primés et des données électroniques visées par la présente loi.
+Art. 19a45
+
+Tiers diffuseurs
+
+Le Conseil fédéral peut prévoir des conditions spéciales applicables aux tiers diffuseurs, en particulier des obligations liées à l’utilisation des données.
+
+40
+41
+42
+43
+44
+45
+
+Introduit par le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er janv. 2016
+(RO 2015 3977; FF 2013 6325).
+RS 235.1
+Abrogé par le ch. I de la LF du 26 sept. 2014, avec effet au 1er janv. 2016
+(RO 2015 3977; FF 2013 6325).
+Nouvelle teneur selon le ch. I de la LF du 26 sept. 2014, en vigueur depuis le
+1er janv. 2016 (RO 2015 3977; FF 2013 6325).
+Nouvelle teneur selon le ch. I de la LF du 26 sept. 2014, en vigueur depuis le
+1er janv. 2016 (RO 2015 3977; FF 2013 6325).
+Introduit par le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er janv. 2016
+(RO 2015 3977; FF 2013 6325).
+
+9
+
+170.512
+
+Dispositions générales des autorités fédérales
 
 Section 6
 
 Dispositions finales
 
+Art. 19b46
+
+Exécution
+
+1 La Chancellerie fédérale gère la plate-forme.
+2 Elle exécute les autres tâches prévues par la présente loi, dans la mesure où elles ne
+
+relèvent pas d’une autre unité administrative.
 Art. 20
 
 Abrogation du droit en vigueur
 
-La loi du 21 mars 1986 sur les publications officielles7 est abrogée.
-
-6
-7
-
-6
-
-RS 235.1
-[RO 1987 600]
-
-170.512
-
-Loi
-
+La loi du 21 mars 1986 sur les publications officielles47 est abrogée.
 Art. 21
 
 Modification du droit en vigueur
 
 Les lois mentionnées ci-après sont modifiées comme suit:
-1. Loi fédérale du 17 décembre 1976 sur les droits politiques8
-Art. 32, al. 2
-...
-Art. 52, al. 3, 2e phrase
-...
-2. Loi fédérale du 13 décembre 2002 sur la formation professionnelle9
-Art. 19, al. 4
-...
-Art. 28, al. 2, 4e phrase
-...
-3. Loi fédérale du 21 juin 1991 sur la radio et la télévision10
-Art. 6, al. 3, let. b
-...
+…48
 Art. 22
 
 Référendum et entrée en vigueur
@@ -474,25 +719,17 @@ Référendum et entrée en vigueur
 1 La présente loi est sujette au référendum.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1er janvier 200511
+Date de l’entrée en vigueur: 1er janvier 200549
 
-8
-9
+46
+47
+48
+49
+
 10
 
-11
-
-RS 161.1. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
-RS 412.10. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
-[RO 1992 601, 1993 3354, 1997 2187 annexe ch. 4, 2000 1891 ch. VIII 2, 2001 2790
-annexe ch. 2, 2002 1904 art. 36 ch. 2, 2004 297 ch. I 3 1633 ch. I 9, 2006 1039 art. 2. RO
-2007 737 annexe ch. I].
-ACF du 17 nov. 2004 (RO 2004 4936)
-
-7
-
-170.512
-
-8
-
-Publications officielles
+Introduit par le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er janv. 2016
+(RO 2015 3977; FF 2013 6325).
+[RO 1987 600]
+Les mod. peuvent être consultées au RO 2004 4929.
+ACF du 17 nov. 2004
