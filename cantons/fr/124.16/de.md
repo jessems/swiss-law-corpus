@@ -3,238 +3,171 @@ jurisdiction: "FR"
 number: "124.16"
 title: "Verordnung über den Preis der amtlichen Veröffentlichungen"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/29384/de"
+version: "2016-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/124.16/versions/5058/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6184"
-format: "pdf"
+format: "lexwork"
 ---
 
 124.16
-Verordnung
-vom 11. November 2008
 
-über den Preis der amtlichen Veröffentlichungen
+Verordnung über den Preis der amtlichen Veröffentlichungen
+
+vom 11.11.2008 (Fassung in Kraft getreten am 01.01.2016)
 
 Der Staatsrat des Kantons Freiburg
-gestützt auf den Artikel 11 des Gesetzes vom 16. Oktober 2001 über die
-Veröffentlichung der Erlasse (VEG);
+
+gestützt auf den Artikel 11 des Gesetzes vom 16. Oktober 2001 über die Veröffentlichung der Erlasse (VEG);
+
 in Erwägung:
-Da die eidgenössischen Räte beschlossen haben, die indirekte
-Unterstützung gewisser Veröffentlichungen aufzuheben, sind die
-Versandkosten des Amtsblattes, für das der Bund nun keine finanzielle
-Unterstützung mehr zahlt, seit dem 1. Januar 2008 beträchtlich gestiegen.
-Des Weiteren sind die Preise der übrigen amtlichen Veröffentlichungen seit
-2002 nicht mehr dem Landesindex der Konsumentenpreise angepasst
-worden.
-Aus diesen Gründen ist es angezeigt, die Preise der amtlichen
-Veröffentlichungen zu erhöhen.
+
+Da die eidgenössischen Räte beschlossen haben, die indirekte Unterstützung gewisser Veröffentlichungen aufzuheben, sind die Versandkosten des Amtsblattes, für das der Bund nun keine finanzielle Unterstützung mehr zahlt, seit dem 1. Januar 2008 beträchtlich gestiegen.
+
+Des Weiteren sind die Preise der übrigen amtlichen Veröffentlichungen seit 2002 nicht mehr dem Landesindex der Konsumentenpreise angepasst worden.
+
+Aus diesen Gründen ist es angezeigt, die Preise der amtlichen Veröffentlichungen zu erhöhen.
+
 Auf Antrag der Staatskanzlei,
 
 beschliesst:
-1. GRUNDPREIS
-Art. 1
 
-Amtliche Sammlung
+# 1 Grundpreis
 
-1 Die Amtliche Sammlung des Kantons Freiburg (ASF) kostet:
+###### Art. 1 Amtliche Sammlung
 
-Fr.
+<sup>1</sup> Die Amtliche Sammlung des Kantons Freiburg (ASF) kostet:
 
-a) Jahresabonnement für die Ausgabe in einer Sprache
-b) Jahresabonnement für die Ausgaben in beiden Sprachen
-2 Einzelne Erlasse werden als Sonderdruck verkauft (Art. 4).
+- a) Jahresabonnement für die Ausgabe in einer Sprache: Fr. 200
+- b) Jahresabonnement für die Ausgaben in beiden Sprachen: Fr. 300
 
-200.–
-300.–
+<sup>2</sup> Einzelne Erlasse werden als Sonderdruck verkauft (Art. 4).
 
-Art. 2
-Systematische Gesetzessammlung
-Die Systematische Gesetzessammlung des Kantons Freiburg (SGF) kostet
-pro Sprache:
-1
+###### Art. 2 Systematische Gesetzessammlung
 
-Amtliche Veröffentlichungen, Preis – V
+<sup>1</sup> Die Systematische Gesetzessammlung des Kantons Freiburg (SGF) kostet pro Sprache:
 
-124.16
-Fr.
+- a) Ganze Sammlung: Fr. 1070
+- b) Teil 1: Fr. 170
+- c) Teil 2: Fr. 140
+- d) Teil 3: Fr. 70
+- e) Teil 4: Fr. 120
+- f) Teil 5: Fr. 70
+- g) Teil 6: Fr. 70
+- h) Teil 7: Fr. 140
+- i) Teil 8: Fr. 140
+- j) Teil 9: Fr. 170
+- k) Nachführung aller Teile, je Halbjahr: Fr. 80
+- l) Nachführung eines Teils, je Halbjahr: nach Umfang
 
-a)
-b)
-c)
-d)
-e)
-f)
-g)
-h)
-i)
-j)
-k)
-l)
+###### Art. 3 Amtsblatt
 
-Ganze Sammlung
-Teil 1
-Teil 2
-Teil 3
-Teil 4
-Teil 5
-Teil 6
-Teil 7
-Teil 8
-Teil 9
-Nachführung aller Teile, je Halbjahr
-Nachführung eines Teils, je Halbjahr
+<sup>1</sup> Die Preise für das Amtsblatt (ABl) sind die folgenden:
 
-1070.–
-170.–
-140.–
-70.–
-120.–
-70.–
-70.–
-140.–
-140.–
-170.–
-80.–
-nach Umfang
+- a) Jahresabonnement Papier: Fr. 87
+- b) Jahresabonnement digital (elektronische Version + E-Paper): Fr. 78
+- c) kombiniertes Jahresabonnement (Papier + digital): Fr. 97
+- d) Einzelnummer Papier: Fr. 2
 
-Art. 3
-Amtsblatt
-1 Die Preise für das Amtsblatt (ABl) sind die folgenden:
-Fr.
+<sup>2</sup> Der Preis für die Veröffentlichung von Texten im Amtsblatt wird mit der Zustimmung der Staatskanzlei festgelegt.
 
-a) einfaches Jahresabonnement
-(gedruckte oder elektronische Version)
-85.–
-b) kombiniertes Jahresabonnement
-(gedruckte und elektronische Version)
-100.–
-c) Einzelnummer (nur gedruckte Version)
-2.–
-2 Der Preis für die Veröffentlichung von Texten im Amtsblatt wird mit der
-Zustimmung der Staatskanzlei festgelegt.
-Art. 4
+###### Art. 4 Sonderdrucke
 
-Sonderdrucke
+<sup>1</sup> Die Staatskanzlei legt den Preis der Sonderdrucke je nach Seitenzahl fest.
 
-1 Die Staatskanzlei legt den Preis der Sonderdrucke je nach Seitenzahl fest.
-2
+<sup>2</sup> Die Preise sind Bruttopreise. Zusätzlich werden die Kosten für Verpackung und Versand in Rechnung gestellt.
 
-Die Preise sind Bruttopreise. Zusätzlich werden die Kosten für
-Verpackung und Versand in Rechnung gestellt.
-Art. 5
+###### Art. 5 Übrige amtliche Veröffentlichungen
 
-Übrige amtliche Veröffentlichungen
+<sup>1</sup> Die Staatskanzlei legt den Preis der übrigen amtlichen Veröffentlichungen fest.
 
-1 Die Staatskanzlei legt den Preis der übrigen amtlichen Veröffentlichungen
+<sup>2</sup> Der Preis des Amtlichen Tagblattes der Sitzungen des Grossen Rates wird auf Antrag des Grossratssekretariats festgelegt.
 
-fest.
-2 Der Preis des Amtlichen Tagblattes der Sitzungen des Grossen Rates wird
+# 2 Unentgeltlichkeit
 
-auf Antrag des Grossratssekretariats festgelegt.
+###### Art. 6 Amtliche Sammlung
 
-2
+<sup>1</sup> Ein Gratisabonnement der Amtlichen Sammlung erhalten auf Verlangen:
 
-Amtliche Veröffentlichungen, Preis – V
+- a) die Mitglieder des Staatsrats und des Grossen Rates;
+- b) das Grossratssekretariat;
+- c) die Gerichtsbehörden des Kantons;
+- d) die Oberämter;
+- e) die Gemeinden des Kantons;
+- f) die freiburgischen National- und Ständeräte und -rätinnen;
+- g) die Bundeskanzlei, die eidgenössischen Gerichte und die interessierten Bundesämter;
+- h) die schweizerischen Universitäten.
 
-124.16
+<sup>2</sup> Inwieweit die Direktionen und die ihnen unterstellten Verwaltungseinheiten ein Gratisabonnement erhalten, wird von der Staatskanzlei festgelegt.
 
-2. UNENTGELTLICHKEIT
-Art. 6
-Amtliche Sammlung
-1 Ein Gratisabonnement der Amtlichen Sammlung erhalten auf Verlangen:
-a) die Mitglieder des Staatsrats und des Grossen Rates;
-b) das Grossratssekretariat;
-c) die Gerichtsbehörden des Kantons;
-d) die Oberämter;
-e) die Gemeinden des Kantons;
-f) die freiburgischen National- und Ständeräte und -rätinnen;
-g) die Bundeskanzlei, die eidgenössischen Gerichte und die interessierten
-Bundesämter;
-h) die schweizerischen Universitäten.
-2
-Inwieweit die Direktionen
-und
-die
-ihnen
-unterstellten
-Verwaltungseinheiten ein Gratisabonnement erhalten, wird von der
-Staatskanzlei festgelegt.
-Art. 7
+###### Art. 7 Systematische Gesetzessammlung
 
-Systematische Gesetzessammlung
+<sup>1</sup> Die gesamte Systematische Gesetzessammlung und die Nachführungen erhalten auf Verlangen gratis:
 
-1 Die gesamte Systematische Gesetzessammlung und die Nachführungen
+- a) der Grosse Rat;
+- b) die Mitglieder des Staatsrats;
+- c) die Gerichtsbehörden des Kantons;
+- d) die Oberämter;
+- e) die freiburgischen National- und Ständeräte und -rätinnen;
+- f) die Bundeskanzlei und die eidgenössischen Gerichte;
+- g) die schweizerischen Universitäten.
 
-erhalten auf Verlangen gratis:
-a) der Grosse Rat;
-b) die Mitglieder des Staatsrats;
-c) die Gerichtsbehörden des Kantons;
-d) die Oberämter;
-e) die freiburgischen National- und Ständeräte und -rätinnen;
-f) die Bundeskanzlei und die eidgenössischen Gerichte;
-g) die schweizerischen Universitäten.
-2
-Inwieweit die Direktionen
-und
-die
-ihnen
-unterstellten
-Verwaltungseinheiten gratis die gesamte Systematische Gesetzessammlung
-und ihre Nachführungen erhalten, wird von der Staatskanzlei festgelegt.
-Art. 8
+<sup>2</sup> Inwieweit die Direktionen und die ihnen unterstellten Verwaltungseinheiten gratis die gesamte Systematische Gesetzessammlung und ihre Nachführungen erhalten, wird von der Staatskanzlei festgelegt.
 
-Amtsblatt
+###### Art. 8 Amtsblatt
 
-1 Ein Gratisabonnement des Amtsblatts erhalten von Amts wegen:
+<sup>1</sup> Ein Gratisabonnement des Amtsblatts erhalten von Amts wegen:
 
-a) die Gemeinden des Kantons;
-b) die Oberämter;
+- a) die Gemeinden des Kantons;
+- b) die Oberämter;
+- c) die Gerichtsbehörden des Kantons.
 
-3
+<sup>2</sup> Ein Gratisabonnement des Amtsblatts erhalten auf Verlangen:
 
-Amtliche Veröffentlichungen, Preis – V
+- a) die Mitglieder des Staatsrats und des Grossen Rates;
+- b) das Grossratssekretariat;
+- c) die freiburgischen National- und Ständeräte und -rätinnen;
+- d) die Bundeskanzlei, die eidgenössischen Gerichte und die interessierten Bundesämter;
+- e) die schweizerischen Universitäten.
 
-124.16
+<sup>3</sup> Die Direktionen und ihre Verwaltungseinheiten erhalten auf Verlangen ein kostenloses digitales Jahresabonnement.
 
-c) die Gerichtsbehörden des Kantons.
-2 Ein Gratisabonnement des Amtsblatts erhalten auf Verlangen:
-a) die Mitglieder des Staatsrats und des Grossen Rates;
-b) das Grossratssekretariat;
-c) die freiburgischen National- und Ständeräte und -rätinnen;
-d) die Bundeskanzlei, die eidgenössischen Gerichte und die interessierten
-Bundesämter;
-e) die schweizerischen Universitäten.
-3
-Inwieweit die Direktionen
-und
-die
-ihnen
-unterstellten
-Verwaltungseinheiten ein Gratisabonnement erhalten, wird von der
-Staatskanzlei festgelegt.
-3. PREISERMÄSSIGUNG
-Art. 9
+# 3 Preisermässigung
 
-Systematische Gesetzessammlung
+###### Art. 9 Systematische Gesetzessammlung
 
-1 Die Systematische Gesetzessammlung einschliesslich der Nachführungen
+<sup>1</sup> Die Systematische Gesetzessammlung einschliesslich der Nachführungen wird zum halben Preis abgegeben an:
 
-wird zum halben Preis abgegeben an:
-a) die Gemeinden des Kantons;
-b) die Mitglieder des Grossen Rats.
-2 Studierende und Personen, die im Kanton ein Anwalts- oder
-Notariatspraktikum machen, erhalten einen Rabatt von 10 %.
-4. SCHLUSSBESTIMMUNGEN
-Art. 10
+- a) die Gemeinden des Kantons;
+- b) die Mitglieder des Grossen Rats.
 
-Aufhebung bisherigen Rechts
+<sup>2</sup> Studierende und Personen, die im Kanton ein Anwalts- oder Notariatspraktikum machen, erhalten einen Rabatt von 10 %.
 
-Der Beschluss vom 4. Dezember 2001 über den Preis der amtlichen
-Veröffentlichungen der Erlasse (SGF 124.16) wird aufgehoben.
-Art. 11
+# 4 Schlussbestimmungen
 
-Inkrafttreten
+###### Art. 10 Aufhebung bisherigen Rechts
 
-Diese Verordnung tritt am 1. Januar 2009 in Kraft.
+<sup>1</sup> Der Beschluss vom 4. Dezember 2001 über den Preis der amtlichen Veröffentlichungen der Erlasse (SGF 124.16) wird aufgehoben.
 
-4
+###### Art. 11 Inkrafttreten
+
+<sup>1</sup> Diese Verordnung tritt am 1. Januar 2009 in Kraft.
+
+2008_130
+
+# Änderungstabelle – Nach Beschlussdatum
+
+| Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
+|---|---|---|---|---|
+| 11.11.2008 | Erlass | Grunderlass | 01.01.2009 | 2008_130 |
+| 14.12.2010 | Art. 3 | geändert | 01.01.2011 | 2010_145 |
+| 30.11.2015 | Art. 3 | geändert | 01.01.2016 | 2015_124 |
+| 30.11.2015 | Art. 8 | geändert | 01.01.2016 | 2015_124 |
+
+# Änderungstabelle – Nach Artikel
+
+| Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
+|---|---|---|---|---|
+| Erlass | Grunderlass | 11.11.2008 | 01.01.2009 | 2008_130 |
+| Art. 3 | geändert | 14.12.2010 | 01.01.2011 | 2010_145 |
+| Art. 3 | geändert | 30.11.2015 | 01.01.2016 | 2015_124 |
+| Art. 8 | geändert | 30.11.2015 | 01.01.2016 | 2015_124 |
