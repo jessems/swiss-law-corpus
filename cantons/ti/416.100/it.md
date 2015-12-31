@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "416.100"
 title: "Legge sull’orientamento scolastico e professionale e sulla formazione professionale e continua"
 lang: "it"
-version: "2015-06-01"
-source: "https://www.lexfind.ch/tolv/119099/it"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/119102/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21581"
 format: "pdf"
 ---
@@ -656,19 +656,20 @@ Gestione del fondo
 67
 Art. 36d 1Gli averi del fondo sono gestiti in un conto di bilancio del Cantone.
 2La gestione del fondo è affidata a una commissione tripartita, nominata dal Consiglio di Stato, di
-rappresentanti delle OML imprenditoriali e sindacali e del Cantone, con il compito, con voto
-unanime, di:
+rappresentanti delle OML imprenditoriali e sindacali e del Cantone, con il compito, con la
+maggioranza qualificata di 7/9 dei membri, di:
 a) definire annualmente l’aliquota sulla massa salariale;
 b) stabilire le misure al beneficio del finanziamento del fondo;
+68
 c) decidere le esenzioni parziali o totali dal pagamento e il loro grado.
 Risarcimento di danni
-68
+69
 Art. 36e Danni causati dai datori di lavoro, che violano intenzionalmente o per negligenza le
 prescrizioni sul fondo, sono risarciti da essi al fondo per il tramite della rispettiva cassa, applicando
 per analogia le disposizioni in materia della legislazione federale sull’assicurazione per la
 vecchiaia e per i superstiti.
 Regolamento d’applicazione
-69
+70
 Art. 36f Il Consiglio di Stato emana il regolamento sul fondo che disciplina segnatamente:
 a) l’assoggettamento delle aziende, ai sensi della legislazione sull’AVS, o la loro esenzione
 parziale o totale;
@@ -683,16 +684,16 @@ al fondo, nell’ordine, riservata l’azione penale nei casi gravi:
 2. la multa fino a 10'000.-- franchi;
 g) l’entrata in vigore e la durata.
 Capitale iniziale
-70
+71
 Art. 36g Al fondo è attribuita una dotazione di cassa iniziale di 6’000'000.-- di franchi versata dal
 Cantone nel relativo conto di bilancio.
-71
+72
 
 Capitolo VIII
 Commissione cantonale per la formazione professionale
 Commissione cantonale per
 la formazione professionale
-72
+73
 1Il Consiglio di Stato nomina ogni quattro anni una commissione cantonale per la
 Art. 37
 formazione professionale, comprendente in particolare rappresentanti delle OML, padronali e
@@ -703,29 +704,30 @@ b) pronunciarsi a titolo consultivo sulle questioni di carattere generale;
 c) proporre misure di adeguamento e di riforma del sistema.
 2La Commissione è organo consultivo del Consiglio di Stato anche in materia di orientamento
 scolastico e professionale.
-73
+74
 
 Capitolo IX
 Rimedi giuridici
-Autorità di ricorso
 67
 
 Art. introdotto dalla L 18.3.2009; in vigore dal 1.7.2009 - BU 2009, 246.
-Art. introdotto dalla L 18.3.2009; in vigore dal 1.7.2009 - BU 2009, 246.
+Cpv. modificato dalla L 16.12.2015; in vigore dal 1.1.2016 - BU 2016, 67.
 69
 Art. introdotto dalla L 18.3.2009; in vigore dal 1.7.2009 - BU 2009, 246.
 70
 Art. introdotto dalla L 18.3.2009; in vigore dal 1.7.2009 - BU 2009, 246.
 71
-Capitolo introdotto dalla L 17.10.2006; in vigore dal 1.1.2007 - BU 2006, 554.
+Art. introdotto dalla L 18.3.2009; in vigore dal 1.7.2009 - BU 2009, 246.
 72
-Art. introdotto dalla L 17.10.2006; in vigore dal 1.1.2007 - BU 2006, 554.
+Capitolo introdotto dalla L 17.10.2006; in vigore dal 1.1.2007 - BU 2006, 554.
 73
+Art. introdotto dalla L 17.10.2006; in vigore dal 1.1.2007 - BU 2006, 554.
+74
 Capitolo introdotto dalla L 17.10.2006; in vigore dal 1.1.2007 - BU 2006, 554.
 68
 
-74
-
+Autorità di ricorso
+75
 1Per i rimedi di diritto si applicano per analogia le disposizioni della legge del 1°
 Art. 38
 febbraio 1990 sulla scuola.
@@ -733,40 +735,40 @@ febbraio 1990 sulla scuola.
 cantonali è dato reclamo all’istituzione che ha emesso la decisione; la decisione su reclamo è
 impugnabile dapprima al Consiglio di Stato, e poi al Tribunale cantonale amministrativo.
 3Nelle procedure di reclamo e di ricorso in materia di valutazioni scolastiche e esami di cui al
-75
-capoverso 2 non vi sono ferie.
 76
+capoverso 2 non vi sono ferie.
+77
 
 Capitolo X
 Disposizioni finali
 Norme finali
-77
+78
 1Trascorso il termine per l’esercizio del diritto di referendum, la presente legge,
 Art. 39
 unitamente al suo allegato di modifica e di abrogazione di altre leggi, è pubblicata nel Bollettino
 ufficiale delle leggi e degli atti esecutivi del Cantone Ticino.
-2Il Consiglio di Stato fissa la data dell’entrata in vigore. 78
+2Il Consiglio di Stato fissa la data dell’entrata in vigore. 79
 
 Pubblicata nel BU 1998, 327.
 
 La denominazione dei titoli è stata modificata in capitoli dalla L 17.10.2006; in vigore dal 1.1.2007 BU 2006, 554.
-79
+80
 
 Norma transitoria
 Il fondo cantonale per la formazione professionale versa per l’anno 2015 un contributo
 straordinario al Cantone Ticino pari a 1’600’000.– franchi.
 
-74
+75
 
 Art. modificato dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 27; precedente modifica: BU
 2006, 554.
-75
-Cpv. introdotto dalla L 24.9.2013; in vigore dal 1.3.2014 - BU 2013, 474.
 76
-Capitolo introdotto dalla L 17.10.2006; in vigore dal 1.1.2007 - BU 2006, 554.
+Cpv. introdotto dalla L 24.9.2013; in vigore dal 1.3.2014 - BU 2013, 474.
 77
-Numero dell’articolo modificato dalla L 17.10.2006; in vigore dal 1.1.2007 - BU 2006, 554.
+Capitolo introdotto dalla L 17.10.2006; in vigore dal 1.1.2007 - BU 2006, 554.
 78
-Entrata in vigore: 1° settembre 1998 - BU 1998, 333.
+Numero dell’articolo modificato dalla L 17.10.2006; in vigore dal 1.1.2007 - BU 2006, 554.
 79
+Entrata in vigore: 1° settembre 1998 - BU 1998, 333.
+80
 Norma transitoria introdotta dalla L 17.12.2014; in vigore dal 1.1.2015 - BU 2015, 35.
