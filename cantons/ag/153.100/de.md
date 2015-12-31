@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "153.100"
 title: "Gesetz über die Organisation des Regierungsrates und der kantonalen Verwaltung"
 lang: "de"
-version: "2015-03-01"
-source: "https://www.lexfind.ch/tolv/3091/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/215381/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/966"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Gesetz
 über die Organisation des Regierungsrates und der
 kantonalen Verwaltung (Organisationsgesetz)
-Vom 26. März 1985 (Stand 1. März 2015)
+Vom 26. März 1985 (Stand 1. Januar 2016)
 
 Der Grosse Rat des Kantons Aargau,
 gestützt auf § 94 Abs. 1 der Kantonsverfassung,
@@ -43,7 +43,7 @@ Sie dürfen auch nicht in der Verwaltung, Geschäftsleitung oder Kontrollstelle 
 Körperschaften mitwirken, die einen Erwerb bezwecken. Vorbehalten bleiben Mandate in öffentlichen oder gemeinnützigen Unternehmungen, die der Wahrnehmung
 besonderer öffentlicher Interessen von Kanton oder Bund dienen.
 * Änderungstabellen am Schluss des Erlasses
-AGS Bd. 11 S. 565
+Bd. 11 S. 565
 
 1
 
@@ -55,9 +55,7 @@ a)
 Beteiligungen an Unternehmen des privaten Rechts, die mindestens 5 % des
 Gesellschaftskapitals oder des Stimmrechts ausmachen,
 b)
-Tätigkeiten in Führungs- und Aufsichtsgremien von Körperschaften, Anstalten
-und Stiftungen des privaten und des öffentlichen Rechts sowie die Art dieser
-Tätigkeiten (amtlich oder privat),
+Tätigkeiten in Führungs- und Aufsichtsgremien von Körperschaften, Anstalten und Stiftungen des privaten und des öffentlichen Rechts sowie die Art dieser Tätigkeiten (amtlich oder privat),
 c)
 Vertretungsmandate für den Kanton in Organisationen des privaten und des
 öffentlichen Rechts (Konferenzen, Konkordate usw.).
@@ -68,7 +66,8 @@ Die Staatskanzlei führt darüber ein öffentliches Register.
 § 3
 Zugehörigkeit zur Bundesversammlung
 1
-Nicht mehr als ein Mitglied des Regierungsrates darf der Bundesversammlung angehören.
+Nicht mehr als ein Mitglied des Regierungsrates darf der Bundesversammlung
+angehören.
 2
 Wer als Regierungsratsmitglied schon bisher der Bundesversammlung angehörte,
 hat den Vorrang für die Ausübung beider Ämter.
@@ -89,8 +88,7 @@ Verwaltungsorganisation
 1
 Der Regierungsrat schafft im Rahmen dieses Gesetzes eine zweckmässige Verwaltungsorganisation, soweit diese nicht durch andere gesetzliche Bestimmungen festgelegt ist.
 2
-Er passt die Verwaltungsorganisation, namentlich die Gliederung der Departemente
-und die Zuteilung der freien Aufgaben, veränderten Voraussetzungen an.
+Er passt die Verwaltungsorganisation, namentlich die Gliederung der Departemente und die Zuteilung der freien Aufgaben, veränderten Voraussetzungen an.
 § 5a *
 
 2
@@ -101,14 +99,17 @@ und die Zuteilung der freien Aufgaben, veränderten Voraussetzungen an.
 § 5b * Organisation der beruflichen Vorsorge
 1
 Der Grosse Rat kann für die Pensionskassen des kantonalen Personals und der
-Lehrkräfte der Volksschulen selbstständige öffentliche Anstalten mit eigener Rechtspersönlichkeit schaffen.
+Lehrkräfte der Volksschulen selbstständige öffentliche Anstalten mit eigener
+Rechtspersönlichkeit schaffen.
 2
 Die Pensionskassen versichern im Sinne der beruflichen Vorsorge das Alter sowie
 die Risiken Invalidität und Tod der Mitarbeiterinnen und Mitarbeiter des Kantons
-und der Lehrkräfte an den Volksschulen. Die beiden Personalkategorien sind gleich wertig zu behandeln.
+und der Lehrkräfte an den Volksschulen. Die beiden Personalkategorien sind gleichwertig zu behandeln.
 3
 Der Grosse Rat regelt Organisation, Verwaltung und Kontrolle der Anstalten sowie
-die Leistungen, die Finanzierung, das Verhältnis zu den Versicherten und Anspruchsberechtigten sowie die Frage der Aufnahme weiterer Arbeitgeber. Er kann diese Re gelung teilweise den Organen der Anstalten überlassen. Die Regelungen der Anstalten bedürfen zu ihrer Gültigkeit der Genehmigung durch den Grossen Rat.
+die Leistungen, die Finanzierung, das Verhältnis zu den Versicherten und Anspruchsberechtigten sowie die Frage der Aufnahme weiterer Arbeitgeber. Er kann
+diese Regelung teilweise den Organen der Anstalten überlassen. Die Regelungen der
+Anstalten bedürfen zu ihrer Gültigkeit der Genehmigung durch den Grossen Rat.
 § 5c *
 
 Umwandlung der Aargauischen Pensionskasse in eine selbstständige öffentliche Anstalt
@@ -124,7 +125,8 @@ von Absatz 1 sinngemäss auf die Aargauische Lehrerwitwen- und -waisenkasse
 § 5d * Organisation der kantonalen Unfallversicherung
 1
 Der Grosse Rat kann für die Unfallversicherung des kantonalen Personals, der vom
-Kanton ganz oder teilweise besoldeten Lehrerschaft und des Personals gemeinnützi ger Institutionen sowie der Schülerinnen und Schüler bzw. Studentinnen und Studenten an aargauischen Lehranstalten durch Dekret eine eigene Organisation als selbständige öffentliche Anstalt mit eigener Rechtspersönlichkeit schaffen.
+Kanton ganz oder teilweise besoldeten Lehrerschaft und des Personals gemeinnütziger Institutionen sowie der Schülerinnen und Schüler bzw. Studentinnen und Studenten an aargauischen Lehranstalten durch Dekret eine eigene Organisation als
+selbständige öffentliche Anstalt mit eigener Rechtspersönlichkeit schaffen.
 § 6
 Sitz der Verwaltung
 1
@@ -151,8 +153,8 @@ Die Oberaufsicht des Grossen Rates bleibt vorbehalten.
 § 9*
 Auslagerung von Vollzugsaufgaben
 1
-Der Regierungsrat kann Teile des Vollzugs öffentlicher Aufgaben an Dritte übertragen. Soweit die Vorschriften über das Submissionsverfahren 1) nicht zur Anwendung
-kommen, gelten die entsprechenden Bestimmungen über die Arbeits- und Umweltschutzbedingungen sinngemäss.
+Der Regierungsrat kann Teile des Vollzugs öffentlicher Aufgaben an Dritte übertragen. Soweit die Vorschriften über das öffentliche Beschaffungswesen 1) nicht zur
+Anwendung kommen, gelten die entsprechenden Bestimmungen über die Arbeitsund Umweltschutzbedingungen sinngemäss.
 2
 Der Regierungsrat überwacht die Erfüllung solcher Aufgaben mittels Kontrolle der
 Leistungsvereinbarung, mittels Beteiligung oder durch andere geeignete Massnahmen. Er stellt den Rechtsschutz sicher.
@@ -165,8 +167,9 @@ Der Regierungsrat erlässt Richtlinien zur Steuerung und Kontrolle der Beteiligu
 § 10
 Internationale und interkantonale Verträge
 1
-Der Regierungsrat handelt die internationalen und interkantonalen Verträge aus und
-legt sie dem Grossen Rat zur Genehmigung vor, soweit er nicht nach diesem oder einem andern Gesetz für den endgültigen Abschluss zuständig ist.
+Der Regierungsrat handelt die internationalen und interkantonalen Verträge aus
+und legt sie dem Grossen Rat zur Genehmigung vor, soweit er nicht nach diesem
+oder einem andern Gesetz für den endgültigen Abschluss zuständig ist.
 2
 Bei Verträgen oder Vertragsänderungen von geringfügiger Tragweite ist er zum
 endgültigen Abschluss ermächtigt.
@@ -176,20 +179,19 @@ Abschluss. Vorbehalten bleiben spezielle Bestimmungen in kantonalen Gesetzen
 oder in den Verträgen selbst. *
 § 11 *
 
-…
-
-§ 12 * Information
-1
-Der Regierungsrat ist verpflichtet, die Öffentlichkeit nach den Vorschriften des Gesetzes über die Information der Öffentlichkeit, den Datenschutz und das Archivwesen (IDAG) vom 24. Oktober 2006 2) zu informieren.
 1)
-2)
 
 4
 
-Submissionsdekret (SubmD) vom 26. November 1996 (SAR 150.910)
-SAR 150.700
+…
+
+Interkantonale Vereinbarung über das öffentliche Beschaffungswesen (IVöB) vom 15. November 2019 (SAR 150.960) sowie Dekret über das öffentliche Beschaffungswesen (DöB)
+vom 23. März 2021 (SAR 150.920)
 
 153.100
+§ 12 * Information
+1
+Der Regierungsrat ist verpflichtet, die Öffentlichkeit nach den Vorschriften des Gesetzes über die Information der Öffentlichkeit, den Datenschutz und das Archivwesen (IDAG) vom 24. Oktober 2006 2) zu informieren.
 § 13
 Vollzug und Rechtspflege
 1
@@ -202,7 +204,7 @@ erfüllen können. Der Weiterzug mittels Verwaltungsbeschwerde bleibt vorbehalte
 3
 Der Regierungsrat stellt die Befolgung von § 90 Abs. 5 der Kantonsverfassung sicher und regelt den Erlass von Richtlinien und Weisungen. *
 4
-Bearbeitung, Archivierung und Schutz von Akten und Daten der kantonalen Verwaltung erfolgen nach den Vorschriften des Gesetzes über die Information der Öf fentlichkeit, den Datenschutz und das Archivwesen (IDAG). *
+Bearbeitung, Archivierung und Schutz von Akten und Daten der kantonalen Verwaltung erfolgen nach den Vorschriften des Gesetzes über die Information der Öffentlichkeit, den Datenschutz und das Archivwesen (IDAG). *
 
 1.2. Der Regierungsrat als Kollegium
 § 14
@@ -228,6 +230,14 @@ auch dieser verhindert, so wird er durch das amtsälteste Mitglied vertreten.
 Protokoll
 1
 Über die Sitzungen des Regierungsrates wird ein Protokoll geführt.
+
+2)
+
+SAR 150.700
+
+5
+
+153.100
 § 18
 Abstimmungen
 1
@@ -239,10 +249,6 @@ Der Regierungsrat entscheidet mit Stimmenmehrheit.
 4
 Bei Stimmengleichheit zählt die Stimme des Vorsitzenden doppelt.
 5
-
-153.100
-5
-
 Für das Zurückkommen auf einen Beschluss ist die Zustimmung von mindestens
 drei Mitgliedern erforderlich.
 § 19
@@ -275,6 +281,14 @@ die Bestimmungen über die Departemente sinngemäss. *
 Der Staatsschreiber bereitet die Sitzungen des Regierungsrates vor.
 3
 Die Staatskanzlei unterstützt den Parlamentsdienst bei der Erfüllung seiner Aufgaben. *
+
+1)
+
+6
+
+SAR 271.200
+
+153.100
 § 23
 Rechtsdienst
 1
@@ -284,13 +298,6 @@ administrativ der Staatskanzlei unterstellt.
 Der Rechtskonsulent ist der Berater des Regierungsrates in Rechtsfragen. Er bereitet für den Regierungsrat die Beschwerdenerledigung vor und prüft die Regierungsgeschäfte in rechtlicher Hinsicht.
 3
 Der Rechtsdienst instruiert Beschwerden gegen Entscheide der Departemente. *
-1)
-
-6
-
-SAR 271.200
-
-153.100
 § 24
 Weitere Stabsstellen
 1
@@ -323,6 +330,10 @@ Vermeidung von Interessenkollisionen anzustreben.
 Vorbereitung
 1
 Soweit der Regierungsrat als Gesamtbehörde entscheidet, haben ihm die Departemente über die in ihren Aufgabenkreis fallenden Angelegenheiten Bericht zu erstatten und Antrag zu stellen.
+
+7
+
+153.100
 § 29
 Departementsleitung
 1
@@ -332,12 +343,7 @@ seinem Departement.
 § 30 * Generalsekretariate
 1
 Die allgemeinen Geschäfte eines Departements werden durch dessen Generalsekretariat geführt.
-
-7
-
-153.100
 2
-
 Das Generalsekretariat steht unter der Leitung des Generalsekretärs oder der Generalsekretärin, der oder die als Stabschef oder Stabschefin bei der Führung mitwirkt.
 § 31 * Vertretung und Kompetenzaufteilung
 1
@@ -355,7 +361,7 @@ Die Ämter und unselbstständigen Staatsanstalten handeln in dem ihnen übertrag
 § 33
 Abteilungschef
 1
-Der Abteilungschef führt seine Abteilung nach den Grundsätzen einer rechtmässi gen und rationellen Verwaltung und im Rahmen der vom Departementsvorsteher ge setzten Ziele. Das Gleiche gilt sinngemäss für die unteren Führungsstufen.
+Der Abteilungschef führt seine Abteilung nach den Grundsätzen einer rechtmässigen und rationellen Verwaltung und im Rahmen der vom Departementsvorsteher gesetzten Ziele. Das Gleiche gilt sinngemäss für die unteren Führungsstufen.
 § 34
 Kommissionen
 1
@@ -370,17 +376,19 @@ Der Regierungsrat ist befugt, für die Vorberatung wichtiger Vorlagen oder für 
 4
 Der Regierungsrat legt bei den auf Amtsdauer gewählten Kommissionen Beginn
 und Ende der jeweiligen Amtsperiode fest. *
-§ 35
-Verwaltungsräte
-1
-Vom Kanton abgeordnete Mitglieder in Verwaltungsräten dürfen diesen während
-höchstens 20 Jahren und bis zum 70. Altersjahr angehören.
-2
-Diese Regelung gilt für Regierungsräte während ihrer Amtszeit nicht.
 
 8
 
 153.100
+§ 35
+Verwaltungsräte
+1
+Vom Kanton abgeordnete Mitglieder in Verwaltungsräten dürfen bei Amtsantritt
+das 70. Altersjahr noch nicht vollendet und noch nicht 16 Jahre dem Verwaltungsrat
+angehört haben. *
+2
+Diese Regelung gilt für Regierungsräte während ihrer Amtszeit nicht.
+
 4. Bezirksorganisation
 § 36
 Bezirke; Bestand, Änderungen und Bezirkshauptorte
@@ -434,7 +442,7 @@ Zofingen
 
 Zurzach
 
-Bad Zurzach *
+Bad Zurzach 1) *
 
 § 37
 Kreise
@@ -443,6 +451,15 @@ Kreise
 2
 Die Zuteilung der Gemeinden zu Kreisen erfolgt nach Anhörung der betroffenen
 Gemeinden durch Dekret. *
+
+1)
+
+Zusammenschluss der Gemeinden Bad Zurzach, Baldingen, Böbikon, Kaiserstuhl, Rekingen, Rietheim, Rümikon und Wislikofen zur Gemeinde Zurzach per 1. Januar 2022 (GRB
+2020-1646)
+
+9
+
+153.100
 § 38
 
 Grundbuchämter und Nachführungsgeometerinnen und Nachführungsgeometer *
@@ -458,9 +475,6 @@ Der Grosse Rat legt die Anzahl der Grundbuchämter fest. *
 
 …
 
-9
-
-153.100
 § 40a * Stellvertretung Bezirksämter
 1
 Die Bezirksamtmänner sowie ihre Stellvertreterinnen und Stellvertreter können
@@ -488,41 +502,38 @@ zwischen den Departementen Koordinationsstellen wie Arbeitsgruppen und Projektle
 2
 In die Koordinationsstellen können auch Mitglieder berufen werden, die der Verwaltung nicht angehören.
 
-6. Übergangs- und Schlussbestimmungen
-§ 44
-Verwaltungsrechtspflegegesetz
-1
-Das Gesetz über die Verwaltungsrechtspflege vom 9. Juli 1968 2) wird wie folgt ergänzt:
-Text im betreffenden Erlass eingefügt.
-§ 45
-Inkrafttreten, Vollzug
-1
-Dieses Gesetz ist in der Gesetzessammlung zu publizieren. Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens und erlässt die zur Ausführung dieses Gesetzes erforderlichen Bestimmungen.
 1)
-
-2)
 
 10
 
 Materiell überholt aufgrund der mit § 102 der Verfassung des Kantons Aargau (Fassung
 vom 16. März 2010) aufgehobenen Bezirksämter.
-AGS Bd. 7 S. 199
 
 153.100
+6. Übergangs- und Schlussbestimmungen
+§ 44
+Verwaltungsrechtspflegegesetz
+1
+Das Gesetz über die Verwaltungsrechtspflege vom 9. Juli 1968 1) wird wie folgt ergänzt:
+Text im betreffenden Erlass eingefügt.
+§ 45
+Inkrafttreten, Vollzug
+1
+Dieses Gesetz ist in der Gesetzessammlung zu publizieren. Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens und erlässt die zur Ausführung dieses Gesetzes erforderlichen Bestimmungen.
 § 46
 Aufhebung bisherigen Rechts
 1
 …*
 2
-Das Gesetz über die Einrichtung der Bezirksämter vom 16. März 1854 1) ist aufgehoben.
+Das Gesetz über die Einrichtung der Bezirksämter vom 16. März 1854 2) ist aufgehoben.
 3
-Das Dekret über die Zugehörigkeit eines Mitgliedes des Regierungsrates zur Bundesversammlung vom 25. Februar 1969 2) ist aufgehoben.
+Das Dekret über die Zugehörigkeit eines Mitgliedes des Regierungsrates zur Bundesversammlung vom 25. Februar 1969 3) ist aufgehoben.
 4
 Die Bestimmungen des Dekretes über die Organisation und Geschäftsführung des
-Regierungsrates und seiner Departemente vom 17. März 1969 3) sind mit Ausnahme
-von § 23 4) aufgehoben.
+Regierungsrates und seiner Departemente vom 17. März 1969 4) sind mit Ausnahme
+von § 23 5) aufgehoben.
 5
-Die Verordnung über die Finanzverwaltung der Landeskirchen und der Kirchgemeinden vom 9. Januar 1929 5) ist aufgehoben.
+Die Verordnung über die Finanzverwaltung der Landeskirchen und der Kirchgemeinden vom 9. Januar 1929 6) ist aufgehoben.
 § 47 *
 
 …
@@ -534,25 +545,32 @@ RICKENBACH
 Staatsschreiber
 i.V. SALM
 
-Angenommen in der Volksabstimmung vom 22. September 1985.
-Inkrafttreten: 1. Januar 1986 6)
-
 1)
 2)
 3)
 4)
-
 5)
+
 6)
 
+AGS Bd. 7 S. 199
 AGS Bd. 1 S. 121
 AGS Bd. 7 S. 171
 AGS Bd. 7 S. 229, 795
 § 23 wurde gemäss § 50 lit. c des Dekrets über den Finanzhaushalt des Kantons Aargau (Finanzhaushaltsdekret, FHD) vom 19. März 1991, in Kraft seit 1. September 1993, aufgehoben. (AGS Bd. 14 S. 421)
 AGS Bd. 2 S. 407
-RRB vom 21. Oktober 1985 (AGS Bd. 11 S. 576).
 
 11
+
+153.100
+Angenommen in der Volksabstimmung vom 22. September 1985.
+Inkrafttreten: 1. Januar 1986 7)
+
+7)
+
+12
+
+RRB vom 21. Oktober 1985 (AGS Bd. 11 S. 576).
 
 153.100
 
@@ -630,6 +648,7 @@ Inkrafttreten
 06.12.2011
 05.06.2012
 26.08.2014
+30.06.2015
 
 01.07.2011
 01.07.2011
@@ -640,8 +659,7 @@ Inkrafttreten
 01.01.2013
 01.08.2013
 01.03.2015
-
-12
+01.01.2016
 
 Element
 § 5b
@@ -684,6 +702,7 @@ Element
 § 7 Abs. 1
 § 9a
 § 10 Abs. 3
+§ 35 Abs. 1
 
 Änderung
 eingefügt
@@ -718,36 +737,36 @@ aufgehoben
 geändert
 
 AGS Fundstelle
-AGS 1997 S. 346
-AGS 1997 S. 346
-AGS 1999 S. 115
-AGS 1999 S. 115
-AGS 2002 S. 351
-AGS 2002 S. 351
-AGS 2002 S. 384
-AGS 2005 S. 226
-AGS 2005 S. 226
-AGS 2005 S. 226
-AGS 2005 S. 226
-AGS 2005 S. 227
-AGS 2005 S. 227
-AGS 2005 S. 227
-AGS 2005 S. 227
-AGS 2005 S. 227
-AGS 2005 S. 227
-AGS 2005 S. 227
-AGS 2007 S. 174
-AGS 2008 S. 66
-AGS 2008 S. 66
-AGS 2008 S. 355
-AGS 2010/5-3
-AGS 2010/5-3
-AGS 2010/5-3
-AGS 2010/5-3
-AGS 2010/5-3
-AGS 2010/5-3
-AGS 2011/3-4
-AGS 2011/3-4
+1997 S. 346
+1997 S. 346
+1999 S. 115
+1999 S. 115
+2002 S. 351
+2002 S. 351
+2002 S. 384
+2005 S. 226
+2005 S. 226
+2005 S. 226
+2005 S. 226
+2005 S. 227
+2005 S. 227
+2005 S. 227
+2005 S. 227
+2005 S. 227
+2005 S. 227
+2005 S. 227
+2007 S. 174
+2008 S. 66
+2008 S. 66
+2008 S. 355
+2010/5-03
+2010/5-03
+2010/5-03
+2010/5-03
+2010/5-03
+2010/5-03
+2011/3-04
+2011/3-04
 
 aufgehoben
 geändert
@@ -758,16 +777,20 @@ eingefügt
 geändert
 eingefügt
 eingefügt
+geändert
 
-AGS 2011/3-4
-AGS 2011/3-4
-AGS 2011/3-4
-AGS 2011/6-5
-AGS 2011/6-8
-AGS 2011/6-11
-AGS 2012/5-2
-AGS 2013/1-9
-AGS 2015/1-3
+2011/3-04
+2011/3-04
+2011/3-04
+2011/6-05
+2011/6-08
+2011/6-11
+2012/5-02
+2013/1-09
+2015/1-03
+2015/6-10
+
+13
 
 153.100
 
@@ -798,6 +821,7 @@ Element
 § 30
 § 31
 § 34 Abs. 4
+§ 35 Abs. 1
 § 36 Abs. 1
 § 36 Abs. 2, Tabelle,
 "Zurzach" / "Gemeinde"
@@ -813,6 +837,8 @@ Element
 § 40a Abs. 1
 § 46 Abs. 1
 § 47
+
+14
 
 Beschluss
 02.07.2002
@@ -840,6 +866,7 @@ Beschluss
 11.01.2005
 11.01.2005
 03.05.2011
+30.06.2015
 21.09.2010
 21.09.2010
 
@@ -869,6 +896,7 @@ Inkrafttreten
 01.08.2005
 01.08.2005
 01.01.2012
+01.01.2016
 01.07.2011
 01.07.2011
 
@@ -898,37 +926,39 @@ geändert
 totalrevidiert
 totalrevidiert
 eingefügt
+geändert
 aufgehoben
 geändert
 
 AGS Fundstelle
-AGS 2002 S. 384
-AGS 1999 S. 115
-AGS 2011/6-11
-AGS 2005 S. 226
-AGS 1997 S. 346
-AGS 2002 S. 351
-AGS 2007 S. 174
-AGS 2005 S. 226
-AGS 2012/5-2
-AGS 1997 S. 346
-AGS 2013/1-9
-AGS 2015/1-3
-AGS 2005 S. 226
-AGS 2008 S. 66
-AGS 2005 S. 226
-AGS 2008 S. 66
-AGS 2005 S. 227
-AGS 2005 S. 227
-AGS 2008 S. 355
-AGS 2005 S. 227
-AGS 2005 S. 227
-AGS 2005 S. 227
-AGS 2005 S. 227
-AGS 2005 S. 227
-AGS 2011/6-5
-AGS 2011/3-4
-AGS 2011/3-4
+2002 S. 384
+1999 S. 115
+2011/6-11
+2005 S. 226
+1997 S. 346
+2002 S. 351
+2007 S. 174
+2005 S. 226
+2012/5-02
+1997 S. 346
+2013/1-09
+2015/1-03
+2005 S. 226
+2008 S. 66
+2005 S. 226
+2008 S. 66
+2005 S. 227
+2005 S. 227
+2008 S. 355
+2005 S. 227
+2005 S. 227
+2005 S. 227
+2005 S. 227
+2005 S. 227
+2011/6-05
+2015/6-10
+2011/3-04
+2011/3-04
 
 21.09.2010
 21.09.2010
@@ -969,17 +999,15 @@ geändert
 aufgehoben
 aufgehoben
 
-AGS 2011/3-4
-AGS 2011/3-4
-AGS 2010/5-3
-AGS 1999 S. 115
-AGS 2011/6-8
-AGS 2010/5-3
-AGS 2010/5-3
-AGS 2010/5-3
-AGS 2010/5-3
-AGS 2010/5-3
-AGS 2011/3-4
-AGS 2002 S. 351
-
-13
+2011/3-04
+2011/3-04
+2010/5-03
+1999 S. 115
+2011/6-08
+2010/5-03
+2010/5-03
+2010/5-03
+2010/5-03
+2010/5-03
+2011/3-04
+2002 S. 351
