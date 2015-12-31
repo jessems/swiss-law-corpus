@@ -4,8 +4,8 @@ sr: "0.916.113.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1994/1804_1804_1804"
 title: "Accord international de 1992 sur le sucre, du 20 mars 1992 (avec annexe)"
 lang: "fr"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1804_1804_1804/20140101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1994-1804_1804_1804-20140101-fr-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1804_1804_1804/20160101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1994-1804_1804_1804-20160101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,11 +19,12 @@ Approuvé par l’Assemblée fédérale le 28 septembre 19931
 Instrument de ratification déposé par la Suisse le 27 janvier 1994
 Entré en vigueur à titre définitif pour la Suisse le 10 décembre 1996
 
-(Etat le 1er janvier 2014)
+(Etat le 1er janvier 2016)
 
 Chapitre premier
-Objectifs
 Art. 1
+
+Objectifs
 
 Objectifs
 
@@ -49,8 +50,7 @@ d)
 d’encourager l’augmentation de la demande de sucre, en particulier pour des
 utilisations nouvelles.
 
-Chapitre II
-Définitions
+Chapitre II Définitions
 Art. 2
 
 Définitions
@@ -72,7 +72,7 @@ Le terme «Membre» désigne une Partie au présent Accord.
 4.
 
 Par «vote spécial», il convient d’entendre un vote requérant les deux tiers au
-moins des suffrages exprimés par les Membres présents et votants, à condi-
+moins des suffrages exprimés par les Membres présents et votants, à condition que ces suffrages soient exprimés par les deux tiers au moins des Membres présents et votants.
 
 RO 1994 1804; FF 1993 II 349
 1
@@ -84,7 +84,6 @@ RO 1994 1803
 
 Production agricole
 
-tion que ces suffrages soient exprimés par les deux tiers au moins des Membres présents et votants.
 5.
 
 Par «vote à la majorité simple», il convient d’entendre un vote requérant
@@ -119,8 +118,7 @@ international de 1977 sur le sucre.
 englobe à la fois le sucre échangé sur le marché libre et le sucre échangé en
 application d’arrangements spéciaux tels que ceux qui sont définis au chapitre IX de l’Accord international de 1977 sur le sucre.
 
-Chapitre III
-Organisation internationale du sucre
+Chapitre III Organisation internationale du sucre
 Art. 3
 
 Maintien en existence, siège et structure de l’Organisation
@@ -133,6 +131,11 @@ fonctions définis dans le présent Accord.
 2. L’Organisation a son siège à Londres, à moins que le Conseil, par un vote spécial, n’en décide autrement.
 3. L’Organisation exerce ses fonctions par l’intermédiaire du Conseil international
 du sucre, de son Comité administratif, de son Directeur exécutif et de son personnel.
+Art. 4
+
+Membres de l’Organisation
+
+Chaque Partie au présent Accord est Membre de l’Organisation.
 
 2
 
@@ -142,14 +145,9 @@ RO 1991 454
 
 Ac. International de 1992 sur le sucre
 
-Art. 4
+Art. 5
 
 0.916.113.1
-
-Membres de l’Organisation
-
-Chaque Partie au présent Accord est Membre de l’Organisation.
-Art. 5
 
 Participation d’organisations intergouvernementales
 
@@ -191,22 +189,23 @@ a)
 
 qu’il conclura aussitôt que possible avec l’Organisation un accord comme
 celui qui est visé au paragraphe 4 du présent article; et
-3
 
-0.916.113.1
 b)
-
-Production agricole
 
 qu’en attendant la conclusion d’un tel accord, il accordera les exonérations
 prévues au paragraphe 5 du présent article.
+
+3
+
+0.916.113.1
+
+Production agricole
 
 7. Le Conseil s’efforce de conclure, avant le transfert du siège, l’accord visé au
 paragraphe 4 du présent article avec le gouvernement du pays dans lequel le siège de
 l’Organisation doit être transféré.
 
-Chapitre IV
-Conseil international du sucre
+Chapitre IV Conseil international du sucre
 Art. 7
 
 Composition du Conseil international du sucre
@@ -239,6 +238,9 @@ Art. 9
 Président et Vice-Président du Conseil
 
 1. Pour chaque année, le Conseil élit parmi les délégations un président et un viceprésident, qui peuvent être réélus et ne sont pas rémunérés par l’Organisation.
+2. En l’absence du Président, ses fonctions sont assumées par le Vice-Président. En
+cas d’absence temporaire simultanée du Président et du Vice-Président, ou en cas
+d’absence permanente de l’un ou de l’autre ou des deux, le Conseil peut élire, parmi
 
 3
 
@@ -250,9 +252,6 @@ Ac. International de 1992 sur le sucre
 
 0.916.113.1
 
-2. En l’absence du Président, ses fonctions sont assumées par le Vice-Président. En
-cas d’absence temporaire simultanée du Président et du Vice-Président, ou en cas
-d’absence permanente de l’un ou de l’autre ou des deux, le Conseil peut élire, parmi
 les délégations, de nouveaux titulaires de ces fonctions, temporaires ou permanentes
 selon le cas.
 3. Ni le Président ni aucun autre membre du Bureau qui préside une réunion n’a le
@@ -304,6 +303,8 @@ l’article 11 et conformément aux dispositions de l’article 25. Il n’a pas
 diviser ces voix.
 2. Par notification écrite adressée au Président, tout Membre peut autoriser tout
 autre Membre à représenter ses intérêts et à utiliser ses voix à toute réunion du
+Conseil. Copie de ces autorisations est soumise à l’examen de toute commission de
+vérification des pouvoirs créée en application du règlement intérieur du Conseil.
 
 5
 
@@ -311,8 +312,6 @@ autre Membre à représenter ses intérêts et à utiliser ses voix à toute ré
 
 Production agricole
 
-Conseil. Copie de ces autorisations est soumise à l’examen de toute commission de
-vérification des pouvoirs créée en application du règlement intérieur du Conseil.
 3. Un Membre autorisé par un autre Membre à utiliser les voix que celui-ci détient
 au titre de l’article 11 et conformément aux dispositions de l’article 25 utilise ces
 voix comme il y est autorisé et en conformité avec le paragraphe 2 du présent article.
@@ -350,15 +349,15 @@ Relations avec le Fonds commun pour les produits de base
 1. L’Organisation utilise au mieux les mécanismes du Fonds commun pour les produits de base.
 2. En ce qui concerne la mise en œuvre de tout projet en application du paragraphe
 1 du présent article, l’Organisation ne joue pas le rôle d’agent d’exécution et n’assume aucune obligation financière au titre de garanties données par des Membres ou
-par d’autres entités. L’appartenance à l’Organisation n’entraîne, pour aucun Mem6
+par d’autres entités. L’appartenance à l’Organisation n’entraîne, pour aucun Membre, aucune responsabilité du fait des emprunts contractés ou des prêts consentis par
+tout autre Membre ou toute autre entité dans le cadre de tels projets.
+6
 
 Ac. International de 1992 sur le sucre
 
-0.916.113.1
-
-bre, aucune responsabilité du fait des emprunts contractés ou des prêts consentis par
-tout autre Membre ou toute autre entité dans le cadre de tels projets.
 Art. 16
+
+0.916.113.1
 
 Admission d’observateurs
 
@@ -378,8 +377,7 @@ constitué par la présence de plus de la moitié des Membres, les Membres ainsi
 titre de l’article 11 et conformément aux dispositions de l’article 25. Tout Membre
 représenté conformément au paragraphe 2 de l’article 12 est considéré comme présent.
 
-Chapitre V
-Comité administratif
+Chapitre V Comité administratif
 Art. 18
 
 Composition du Comité administratif
@@ -395,15 +393,15 @@ voix indiquées à l’article 11 et conformément aux dispositions de l’artic
 Membres nommés au Comité administratif conformément aux dispositions des
 paragraphes 1 ou 2 du présent article ne prennent pas part à cette élection.
 4. Aucun Membre ne peut siéger au Comité administratif s’il n’a pas versé intégralement ses contributions conformément à l’article 26.
+5. Chaque Membre du Comité administratif nomme un représentant et peut également nommer un ou plusieurs suppléants et conseillers. En outre, tous les Membres
+du Conseil peuvent assister aux réunions du Comité en qualité d’observateurs et être
+invités à prendre la parole.
 7
 
 0.916.113.1
 
 Production agricole
 
-5. Chaque Membre du Comité administratif nomme un représentant et peut également nommer un ou plusieurs suppléants et conseillers. En outre, tous les Membres
-du Conseil peuvent assister aux réunions du Comité en qualité d’observateurs et être
-invités à prendre la parole.
 6. Le Comité administratif élit son président et son vice-président pour chaque
 année. Le Président n’a pas le droit de vote; il est rééligible. En l’absence du Président, ses fonctions sont exercées par le Vice-Président.
 7. Le Comité administratif se réunit normalement trois fois par an.
@@ -440,14 +438,15 @@ autre Membre du Comité.
 Comité administratif pour lequel il a voté ou auquel il a attribué ses voix conformément aux dispositions du présent article, un Membre peut retirer ses voix à ce membre pour le reste de l’année. Il peut alors attribuer ces voix à un autre membre du
 Comité administratif, mais ne peut les lui retirer pendant le reste de l’année. Le
 membre du Comité administratif auquel les voix ont été retirées conserve son siège
+au Comité pendant le reste de l’année. Toute mesure prise en application des dispositions du présent paragraphe prend effet après que le Président du Comité administratif en a été avisé par écrit.
+
 8
 
 Ac. International de 1992 sur le sucre
 
-0.916.113.1
-
-au Comité pendant le reste de l’année. Toute mesure prise en application des dispositions du présent paragraphe prend effet après que le Président du Comité administratif en a été avisé par écrit.
 Art. 20
+
+0.916.113.1
 
 Délégation de pouvoirs du Conseil au Comité administratif
 
@@ -500,14 +499,7 @@ Quorum aux réunions du Comité administratif
 Pour toute réunion du Comité administratif, le quorum est constitué par la présence
 de plus de la moitié des Membres du Comité, les Membres ainsi présents représentant les deux tiers au moins du total des voix de l’ensemble des Membres du Comité.
 
-9
-
-0.916.113.1
-
-Production agricole
-
-Chapitre VI
-Directeur exécutif et personnel
+Chapitre VI Directeur exécutif et personnel
 Art. 23
 
 Directeur exécutif et personnel
@@ -516,6 +508,13 @@ Directeur exécutif et personnel
 d’engagement.
 2. Le Directeur exécutif est le plus haut fonctionnaire de l’Organisation; il est responsable de l’exécution des tâches qui lui incombent dans l’application du présent
 Accord.
+
+9
+
+0.916.113.1
+
+Production agricole
+
 3. Le Conseil, après avoir consulté le Directeur exécutif, nomme également tout
 autre haut fonctionnaire par un vote spécial, et fixe ses conditions d’engagement.
 4. Le Directeur exécutif nomme les autres Membres du personnel conformément
@@ -532,9 +531,9 @@ s’abstiennent de tout acte incompatible avec leur situation de fonctionnaires 
 personnel et ne pas chercher à les influencer dans l’exécution de leurs tâches.
 
 Chapitre VII
-Finances
 Art. 24
 
+Finances
 Dépenses
 
 1. Les dépenses des délégations au Conseil, au Comité administratif ou à tout
@@ -544,18 +543,14 @@ Toutefois, si un Membre demande des services spéciaux, le Conseil peut lui en
 réclamer le paiement.
 3. Des comptes appropriés sont tenus pour l’administration du présent Accord.
 
-10
-
-Ac. International de 1992 sur le sucre
-
 Art. 25
-
-0.916.113.1
 
 Adoption du budget administratif et contributions des Membres
 
 1. Aux fins du présent article, les Membres détiennent 2000 voix.
 2. a)
+
+10
 
 Chaque Membre détient le nombre de voix spécifiées dans l’annexe, ajusté
 de la façon prévue à l’alinéa d) ci-après.
@@ -574,11 +569,15 @@ d)
 
 Les voix indiquées dans l’annexe qui ne sont pas attribuées au moment de
 l’entrée en vigueur du présent Accord sont réparties entre les Membres
+
+Ac. International de 1992 sur le sucre
+
+0.916.113.1
+
 autres que ceux qui détiennent six voix comme indiqué dans l’annexe. Les
 voix non attribuées sont réparties selon le rapport qui existe entre le nombre
 de leurs voix indiquées dans l’annexe et le nombre total de voix de tous les
 Membres détenant plus de six voix.
-
 3. Les voix sont révisées annuellement selon la procédure indiquée ci-après:
 a)
 
@@ -606,12 +605,7 @@ Pour la deuxième année après l’entrée en vigueur du présent Accord et les
 années suivantes, les voix de chaque Membre sont ajustées en fonction de
 l’évolution de sa part dans le total des bases composites de tonnage de l’ensemble des Membres par rapport à l’année précédente.
 
-11
-
-0.916.113.1
 c)
-
-Production agricole
 
 Les Membres qui détiennent six voix ne bénéficient d’un ajustement à la
 hausse en vertu des dispositions de l’alinéa b) ci-dessus que si leur part du
@@ -625,6 +619,13 @@ ou ces Membres ne figurent pas dans l’annexe du présent Accord, le Conseil d�
 du nombre de voix à lui ou à leur attribuer. Après l’acceptation par le ou les Membres considérés ne figurant pas dans l’annexe du nombre de voix qui lui ou leur sont
 attribuées par le Conseil, les voix des Membres existants sont recalculées de façon
 que le total des voix reste de 2000.
+
+11
+
+0.916.113.1
+
+Production agricole
+
 5. En cas de retrait d’un ou de Membres, les voix de ce ou de ces Membres sont
 réparties entre les Membres restants au prorata de leur part dans le total des voix de
 l’ensemble des Membres restants de façon que le total des voix de l’ensemble des
@@ -659,17 +660,6 @@ présent article.
 premières années après avoir tenu compte des dispositions du paragraphe 6 du présent article.
 9. La contribution de chaque Membre au budget administratif est calculée en multipliant la contribution par voix par le nombre de voix qu’il détient au titre du présent
 article, à savoir:
-
-4
-
-12
-
-[RO 1991 454]
-
-Ac. International de 1992 sur le sucre
-
-0.916.113.1
-
 a)
 
 Pour ceux qui sont Membres au moment de l’adoption finale du budget
@@ -686,6 +676,16 @@ inchangées.
 10. Si le présent Accord entre en vigueur plus de huit mois avant le début de sa
 première année complète, le Conseil adopte, à sa première session, un budget administratif pour la période allant jusqu’au début de cette première année complète.
 Dans les autres cas, le premier budget administratif couvre à la fois la période initiale et la première année complète.
+4
+
+12
+
+[RO 1991 454]
+
+Ac. International de 1992 sur le sucre
+
+0.916.113.1
+
 11. Le Conseil peut prendre, par vote spécial, les mesures qu’il juge appropriées
 pour atténuer les effets, sur le montant des contributions des Membres, d’une participation éventuellement réduite au moment de l’adoption du budget administratif
 pour la première année d’application du présent Accord ou de toute diminution
@@ -717,14 +717,8 @@ Vérification et publication des comptes
 
 Aussitôt que possible après la fin de chaque année, les comptes financiers de l’Organisation pour ladite année, certifiés par un vérificateur indépendant, sont présentés
 au Conseil pour approbation et publication.
-13
 
-0.916.113.1
-
-Production agricole
-
-Chapitre VIII
-Engagement général des Membres
+Chapitre VIII Engagement général des Membres
 Art. 28
 
 Engagement des Membres
@@ -732,7 +726,13 @@ Engagement des Membres
 Les Membres s’engagent à prendre les mesures nécessaires pour pouvoir remplir les
 obligations que le présent Accord leur impose, et à coopérer pleinement en vue
 d’atteindre ses objectifs.
+
+13
+
+0.916.113.1
 Art. 29
+
+Production agricole
 
 Conditions de travail
 
@@ -752,8 +752,7 @@ Obligations financières des Membres
 Les obligations financières de chaque Membre vis-à-vis de l’Organisation et des
 autres Membres se limitent à ses obligations concernant les contributions aux budgets administratifs adoptés par le Conseil dans le cadre du présent Accord.
 
-Chapitre IX
-Information et études
+Chapitre IX Information et études
 Art. 32
 
 Information et études
@@ -766,14 +765,7 @@ des fonctions que le présent Accord lui confère. Au besoin, l’Organisation u
 renseignements pertinents qu’elle peut obtenir d’autres sources. L’Organisation ne
 publie aucun renseignement qui permettrait d’identifier les opérations de particuliers
 ou de sociétés qui produisent, traitent ou écoulent du sucre.
-
-14
-
-Ac. International de 1992 sur le sucre
-
 Art. 33
-
-0.916.113.1
 
 Situation du marché, consommation et statistiques
 
@@ -784,6 +776,12 @@ aux Membres. A cette fin, il se réunit normalement deux fois par an. Le Comité
 compte, dans son examen, de tous les renseignements pertinents rassemblés par
 l’Organisation en application de l’article 32.
 3. Le Comité est chargé des tâches suivantes:
+14
+
+Ac. International de 1992 sur le sucre
+
+0.916.113.1
+
 a)
 
 établissement de statistiques du sucre et analyse statistique de la production,
@@ -808,8 +806,7 @@ d)
 
 4. Le Conseil examine chaque année un projet de programme de travail, accompagné d’estimations concernant les ressources nécessaires, qui est établi par le Directeur exécutif.
 
-Chapitre X
-Recherche-développement
+Chapitre X Recherche-développement
 Art. 34
 
 Recherche-développement
@@ -819,14 +816,7 @@ assistance à la fois pour la recherche concernant l’économie sucrière et po
 avec des organisations internationales et des organismes de recherche, à condition de
 n’assumer aucune obligation financière supplémentaire.
 
-15
-
-0.916.113.1
-
-Production agricole
-
-Chapitre XI
-Préparatifs en vue d’un nouvel accord
+Chapitre XI Préparatifs en vue d’un nouvel accord
 Art. 35
 
 Préparatifs en vue d’un nouvel accord
@@ -839,13 +829,18 @@ Conférence des Nations Unies sur le commerce et le développement de réunir un
 conférence de négociation.
 
 Chapitre XII
-Dispositions finales
 Art. 36
 
+Dispositions finales
 Dépositaire
 
 Le Secrétaire général de l’Organisation des Nations Unies est désigné comme dépositaire du présent Accord.
+15
+
+0.916.113.1
 Art. 37
+
+Production agricole
 
 Signature
 
@@ -867,13 +862,6 @@ Notification d’application à titre provisoire
 moment, notifier au dépositaire qu’il appliquera le présent Accord à titre provisoire,
 soit quand celui-ci entrera en vigueur conformément à l’article 40, soit, s’il est déjà
 en vigueur, à une date spécifiée.
-
-16
-
-Ac. International de 1992 sur le sucre
-
-0.916.113.1
-
 2. Un gouvernement qui a notifié, conformément au paragraphe 1 du présent article,
 qu’il appliquera le présent Accord quand celui-ci entrera en vigueur ou, s’il est déjà
 en vigueur, à une date spécifiée, est dès lors Membre à titre provisoire jusqu’à ce
@@ -894,6 +882,12 @@ présent article.
 3. Si, au 1er janvier 1993, les pourcentages requis pour l’entrée en vigueur du présent Accord, conformément au paragraphe 1 ou au paragraphe 2 du présent article,
 ne sont pas atteints, le Secrétaire général de l’Organisation des Nations Unies invitera les gouvernements au nom desquels auront été déposés un instrument de ratification, d’acceptation ou d’approbation ou une notification d’application provisoire, à
 décider si le présent Accord entrera en vigueur entre eux, à titre définitif ou à titre
+16
+
+Ac. International de 1992 sur le sucre
+
+0.916.113.1
+
 provisoire et, en totalité ou en partie, à la date qu’ils pourront fixer. Si l’Accord est
 entré en vigueur à titre provisoire conformément aux dispositions du présent paragraphe, il entrera ultérieurement en vigueur à titre définitif dès que les conditions
 indiquées au paragraphe 1 du présent article seront remplies, sans qu’il soit nécessaire de prendre une autre décision.
@@ -910,13 +904,7 @@ Les gouvernements de tous les Etats peuvent adhérer au présent Accord aux cond
 de ces conditions d’adhésion. L’adhésion se fait par le dépôt d’un instrument
 d’adhésion auprès du dépositaire. Les instruments d’adhésion doivent indiquer que
 le gouvernement accepte toutes les conditions fixées par le Conseil.
-
-17
-
-0.916.113.1
 Art. 42
-
-Production agricole
 
 Retrait
 
@@ -946,6 +934,12 @@ Amendement
 au présent Accord. Il peut fixer la date à partir de laquelle chaque Membre notifiera
 au dépositaire qu’il accepte l’amendement. L’amendement prend effet 100 jours
 après que le dépositaire a reçu des notifications d’acceptation de Membres détenant
+17
+
+0.916.113.1
+
+Production agricole
+
 au moins les deux tiers du nombre total des voix de l’ensemble des Membres au titre
 de l’article 11 et conformément aux dispositions de l’article 25, ou à une date ultérieure que le Conseil peut avoir fixée par un vote spécial. Le Conseil peut assigner
 aux Membres un délai pour faire savoir au dépositaire qu’ils acceptent l’amendement; si l’amendement n’est pas entré en vigueur à l’expiration de ce délai, il est
@@ -964,12 +958,6 @@ Durée, prorogation et fin de l’Accord
 1. Le présent Accord restera en vigueur jusqu’au 31 décembre 1995, à moins qu’il
 ne soit prorogé en application du paragraphe 2 du présent article ou qu’il n’y soit
 mis fin auparavant en application du paragraphe 3 de ce même article.
-18
-
-Ac. International de 1992 sur le sucre
-
-0.916.113.1
-
 2. Le Conseil peut, par un vote spécial, proroger le présent Accord au-delà du
 31 décembre 1995, pour des périodes successives ne dépassant pas deux ans chaque
 fois.5 Les Membres qui n’acceptent pas une prorogation ainsi décidée le font savoir
@@ -981,7 +969,26 @@ qu’il le faut pour procéder à sa liquidation; elle dispose des pouvoirs et e
 fonctions nécessaires à cette fin.
 5. Le Conseil notifie au dépositaire toute décision prise au titre du paragraphe 2 ou
 du paragraphe 3 du présent article.
+
+5
+
+18
+
+Cet Ac. a été prorogé par les Résolutions du Conseil international du sucre du
+1er déc. 1995 jusqu’au 31 déc. 1997 (RO 1996 1116), du 29 mai 1997 jusqu’au
+31 déc. 1999 (RO 1997 2450), du 27 mai 1999 jusqu’au 31 déc. 2001 (RO 1999 2513), du
+30 mai 2001 jusqu’au 31 déc. 2003 (RO 2001 2746), du 29 mai 2003 jusqu’au
+31 déc. 2005 (RO 2003 2451), du 26 mai 2005 jusqu’au 31 déc. 2007 (RO 2005 2643), du
+31 mai 2007 jusqu’au 31 déc. 2009 (RO 2007 3625), du 28 mai 2009 jusqu’au
+31 déc. 2011 (RO 2009 3435), du 2 juin 2011 jusqu’au 31 déc. 2013 (RO 2013 197), du
+6 juin 2013 jusqu’au 31 déc. 2015 (RO 2013 2105) et du 25 juin 2015 jusqu’au
+31 déc. 2017 (RO 2015 2643).
+
+Ac. International de 1992 sur le sucre
+
 Art. 46
+
+0.916.113.1
 
 Mesures transitoires
 
@@ -996,18 +1003,8 @@ Fait à Genève, le vingt mars mil neuf cent quatre-vingt-douze.
 Les textes du présent Accord en langues anglaise, arabe, chinoise, espagnole, française et russe font également foi.
 (Suivent les signatures)
 
-5
-
 6
 
-Cet Ac. a été prorogé par les Résolutions du Conseil international du sucre du
-1er déc. 1995 jusqu’au 31 déc. 1997 (RO 1996 1116), du 29 mai 1997 jusqu’au
-31 déc. 1999 (RO 1997 2450), du 27 mai 1999 jusqu’au 31 déc. 2001 (RO 1999 2513), du
-30 mai 2001 jusqu’au 31 déc. 2003 (RO 2001 2746), du 29 mai 2003 jusqu’au
-31 déc. 2005 (RO 2003 2451), du 26 mai 2005 jusqu’au 31 déc. 2007 (RO 2005 2643), du
-31 mai 2007 jusqu’au 31 déc. 2009 (RO 2007 3625), du 28 mai 2009 jusqu’au
-31 déc. 2011 (RO 2009 3435), du 2 juin 2011 jusqu’au 31 déc. 2013 (RO 2013 197) et du
-6 juin 2013 jusqu’au 31 déc. 2015 (RO 2013 2105).
 [RO 1991 454]
 
 19
@@ -1146,15 +1143,10 @@ Total
 
 2000
 
-* Ne participe pas à la Conférence des Nations Unies sur le sucre, 1992, mais est inclus en sa
-qualité de Membre de l’Organisation internationale du sucre créée en vertu de l’Accord
-international de 1987 sur le sucre
-
-21
-
-0.916.113.1
-
-Production agricole
+* Ne participe pas à la Conférence des Nations Unies sur le
+sucre, 1992, mais est inclus en sa qualité de Membre de
+l’Organisation internationale du sucre créée en vertu de
+l’Accord international de 1987 sur le sucre
 
 Champ d’application le 18 décembre 20127
 Etats parties
@@ -1179,6 +1171,98 @@ Cuba
 Egypte
 Emirats arabes unis
 Equateur
+
+22 décembre
+24 décembre
+27 mars
+27 septembre
+24 janvier
+10 décembre
+20 février
+13 décembre
+26 avril
+15 avril
+11 octobre
+3 mars
+23 mars
+14 octobre
+20 octobre
+11 mai
+29 décembre
+
+7
+
+Entrée en vigueur
+
+1992
+1992
+2007 A
+1993 A
+1994 A
+1996
+2006 A
+1996
+2007 A
+1993
+1996 A
+2008 A
+1993 A
+1994
+1998 A
+2007 A
+1993 A
+
+10 décembre
+10 décembre
+27 mars
+10 décembre
+10 décembre
+10 décembre
+20 février
+13 décembre
+26 avril
+10 décembre
+10 décembre
+3 mars
+10 décembre
+10 décembre
+20 octobre
+11 mai
+10 décembre
+
+1996
+1996
+2007
+1996
+1996
+1996
+2006
+1996
+2007
+1996
+1996
+2008
+1996
+1996
+1998
+2007
+1996
+
+RO 1994 1804, 1999 1406, 2001 2746, 2003 2451, 2005 2643, 2007 3625, 2009 3435,
+2013 197. Une version du champ d’application mise à jour est publiée sur le site web du
+DFAE (www.dfae.admin.ch/traites).
+
+21
+
+0.916.113.1
+
+Production agricole
+
+Etats parties
+
+Ratification
+Adhésion (A)
+
 Ethiopie
 Fidji
 Ghana
@@ -1200,24 +1284,26 @@ Mozambique
 Nigéria
 Ouganda
 Pakistan
+Paraguay
+Philippines
+Roumanie
+Russie
+République dominicaine
+Serbie
+Suisse
+Swaziland
+Tanzanie
+Tchad
+Thaïlande
+Trinité-et-Tobago
+Tunisie
+Turquie
+Ukraine
+Union européenne (UE)
+Vietnam
+Zambie
+Zimbabwe
 
-22 décembre
-24 décembre
-27 mars
-27 septembre
-24 janvier
-10 décembre
-20 février
-13 décembre
-26 avril
-15 avril
-11 octobre
-3 mars
-23 mars
-14 octobre
-20 octobre
-11 mai
-29 décembre
 8 août
 21 décembre
 28 août
@@ -1239,164 +1325,6 @@ Pakistan
 19 octobre
 9 mars
 22 janvier
-
-7
-
-22
-
-Entrée en vigueur
-
-1992
-1992
-2007 A
-1993 A
-1994 A
-1996
-2006 A
-1996
-2007 A
-1993
-1996 A
-2008 A
-1993 A
-1994
-1998 A
-2007 A
-1993 A
-2002 A
-1992
-2008 A
-2006
-1992
-1998 A
-1993
-1993
-2002 A
-1993
-1995 A
-1994 A
-1993 A
-2009 A
-1992
-1997 A
-1998 A
-2005 A
-1999 A
-2007 A
-2002 A
-
-10 décembre
-10 décembre
-27 mars
-10 décembre
-10 décembre
-10 décembre
-20 février
-13 décembre
-26 avril
-10 décembre
-10 décembre
-3 mars
-10 décembre
-10 décembre
-20 octobre
-11 mai
-10 décembre
-8 août
-10 décembre
-28 août
-31 mai
-10 décembre
-27 octobre
-10 décembre
-10 décembre
-29 avril
-10 décembre
-10 décembre
-10 décembre
-10 décembre
-8 avril
-10 décembre
-16 juin
-9 juin
-18 janvier
-19 octobre
-9 mars
-22 janvier
-
-1996
-1996
-2007
-1996
-1996
-1996
-2006
-1996
-2007
-1996
-1996
-2008
-1996
-1996
-1998
-2007
-1996
-2002
-1996
-2008
-2006
-1996
-1998
-1996
-1996
-2002
-1996
-1996
-1996
-1996
-2009
-1996
-1997
-1998
-2005
-1999
-2007
-2002
-
-RO 1994 1804, 1999 1406, 2001 2746, 2003 2451, 2005 2643, 2007 3625, 2009 3435,
-2013 197.
-Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(www.dfae.admin.ch/traites).
-
-0.916.113.1
-
-Ac. International de 1992 sur le sucre
-
-Etats parties
-
-Ratification
-Adhésion (A)
-
-Paraguay
-Philippines
-Roumanie
-Russie
-République dominicaine
-Serbie
-Suisse
-Swaziland
-Tanzanie
-Tchad
-Thaïlande
-Trinité-et-Tobago
-Tunisie
-Turquie
-Ukraine
-Union européenne (UE)
-Vietnam
-Zambie
-Zimbabwe
-
 19 septembre
 14 novembre
 10 décembre
@@ -1419,6 +1347,27 @@ Zimbabwe
 
 Entrée en vigueur
 
+2002 A
+1992
+2008 A
+2006
+1992
+1998 A
+1993
+1993
+2002 A
+1993
+1995 A
+1994 A
+1993 A
+2009 A
+1992
+1997 A
+1998 A
+2005 A
+1999 A
+2007 A
+2002 A
 2005 A
 1996 A
 1999 A
@@ -1439,6 +1388,27 @@ Entrée en vigueur
 2000
 1994 A
 
+8 août
+10 décembre
+28 août
+31 mai
+10 décembre
+27 octobre
+10 décembre
+10 décembre
+29 avril
+10 décembre
+10 décembre
+10 décembre
+10 décembre
+8 avril
+10 décembre
+16 juin
+9 juin
+18 janvier
+19 octobre
+9 mars
+22 janvier
 19 septembre
 10 décembre
 10 décembre
@@ -1459,6 +1429,31 @@ Entrée en vigueur
 21 juin
 10 décembre
 
+Les Etats suivants appliquent l’accord selon l’art. 39 à titre provisoire:
+El Salvador
+22
+
+2002
+1996
+2008
+2006
+1996
+1998
+1996
+1996
+2002
+1996
+1996
+1996
+1996
+2009
+1996
+1997
+1998
+2005
+1999
+2007
+2002
 2005
 1996
 1999
@@ -1479,8 +1474,10 @@ Entrée en vigueur
 2000
 1996
 
-Les Etats suivants appliquent l’accord selon l’art. 39 à titre provisoire:
-El Salvador
+Ac. International de 1992 sur le sucre
+
+0.916.113.1
+
 Panama
 Soudan
 

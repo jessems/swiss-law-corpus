@@ -4,8 +4,8 @@ sr: "0.916.113.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1994/1804_1804_1804"
 title: "Accordo internazionale sullo zucchero del 1992, del 20 marzo 1992 (con All.)"
 lang: "it"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1804_1804_1804/20140101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1994-1804_1804_1804-20140101-it-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1804_1804_1804/20160101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1994-1804_1804_1804-20160101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvato dall’Assemblea federale il 28 settembre 19932
 Applicato a titolo provvisorio dalla Svizzera dal 20 gennaio 1993
 Ratificato dalla Svizzera con strumento depositato il 27 gennaio 1994
 
-(Stato 1° gennaio 2014)
+(Stato 1° gennaio 2016)
 
 Capitolo I
 Obiettivi
@@ -72,8 +72,7 @@ Per «membro» s’intende una Parte al presente Accordo;
 
 RU 1994 1804 ; FF 1993 II 317
 1
-Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
-presente Raccolta.
+Dal testo originale francese.
 2
 RU 1994 1803
 
@@ -81,7 +80,7 @@ RU 1994 1803
 
 0.916.113.1
 
-Agricoltura
+Produzione agricola
 
 4.
 
@@ -103,8 +102,7 @@ Per «anno» s’intende l’anno civile;
 7.
 
 Il termine «zucchero» indica lo zucchero in tutte le forme commerciali riconosciute, ottenuto dalla canna da zucchero o dalla barbabietola da zucchero,
-comprese le melasse commestibili o meno, gli sciroppi e qualsiasi altra forma di zucchero liquido, ma non le melasse finali, né gli zuccheri non
-centrifugati di qualità inferiore prodotti con metodi primitivi;
+comprese le melasse commestibili o meno, gli sciroppi e qualsiasi altra forma di zucchero liquido, ma non le melasse finali, né gli zuccheri non centrifugati di qualità inferiore prodotti con metodi primitivi;
 
 8.
 
@@ -142,7 +140,7 @@ composizione, i suoi poteri e le sue funzioni sono definiti nel presente Accordo
 
 RU 1991 454
 
-Zucchero. Acc. internazionale del 1992
+Acc. internazionale del 1992 sullo Zucchero
 
 Art. 4
 
@@ -197,7 +195,7 @@ conferma scritta con la quale esso s’impegna a:
 
 0.916.113.1
 
-Agricoltura
+Produzione agricola
 
 a)
 
@@ -234,8 +232,8 @@ conformemente alla delega da parte del Consiglio del predetto Accordo al Consigl
 dell’Accordo internazionale sullo zucchero del 1984 e a quello dell’Accordo internazionale del 1987, in virtù dell’articolo 8 paragrafo 1 di quest’ultimo.
 2. Il Consiglio approva con votazione speciale i regolamenti necessari per
 l’esecuzione delle disposizioni del presente Accordo e con esso compatibili, in particolare il regolamento interno del Consiglio e dei suoi comitati, il regolamento
-finanziario e lo statuto del personale dell’Organizzazione. Il Consiglio può prevedere, nel suo regolamento interno, una procedura che gli consenta di prendere decisioni
-su questioni specifiche, senza riunirsi.
+finanziario e lo statuto del personale dell’Organizzazione. Il Consiglio può prevedere, nel suo regolamento interno, una procedura che gli consenta di prendere
+decisioni su questioni specifiche, senza riunirsi.
 3. Il Consiglio raccoglie e conserva la documentazione necessaria per l’adempimento delle funzioni conferitegli dal presente Accordo, e qualsiasi altra documentazione ritenuta idonea.
 4. Il Consiglio pubblica una relazione annuale e qualsiasi altra informazione giudicata idonea.
 Art. 9
@@ -246,7 +244,7 @@ Presidente e vicepresidente del Consiglio
 
 4
 
-Zucchero. Acc. internazionale del 1992
+Acc. internazionale del 1992 sullo Zucchero
 
 0.916.113.1
 
@@ -305,7 +303,7 @@ dell’articolo 11 e conformemente alle disposizioni dell’articolo 25. Non è 
 
 0.916.113.1
 
-Agricoltura
+Produzione agricola
 
 riunioni del Consiglio. Una copia di tale autorizzazione è sottoposta all’esame di
 ogni commissione per la verifica delle credenziali istituita in applicazione del regolamento interno del Consiglio.
@@ -353,7 +351,7 @@ per i prodotti di base.
 paragrafo 1 del presente articolo, l’Organizzazione non svolge il ruolo di agente esecutivo e non assume alcun impegno finanziario a titolo di garanzie prestate dai
 6
 
-Zucchero. Acc. internazionale del 1992
+Acc. internazionale del 1992 sullo Zucchero
 
 0.916.113.1
 
@@ -376,10 +374,9 @@ Il numero legale richiesto per le riunioni del Consiglio è costituito dalla pre
 più dei due terzi dei Membri, purché i membri presenti detengano almeno i due terzi
 del totale dei voti di tutti i Membri ai sensi dell’articolo 11 e conformemente alle
 disposizioni dell’articolo 25. Se il giorno fissato per l’apertura di una sessione del
-Consiglio non si raggiunge il numero legale o se, nel corso di una sessione del
-Consiglio, non si raggiunge il numero legale in tre riunioni consecutive, il Consiglio
-è convocato sette giorni dopo; a quella data e per il resto della sessione, il numero legale è costituito dalla presenza di più della metà dei Membri, purché i Membri
-presenti rappresentino più della metà del totale dei voti di tutti i Membri ai sensi
+Consiglio non si raggiunge il numero legale o se, nel corso di una sessione del Consiglio, non si raggiunge il numero legale in tre riunioni consecutive, il Consiglio è
+convocato sette giorni dopo; a quella data e per il resto della sessione, il numero
+legale è costituito dalla presenza di più della metà dei Membri, purché i Membri presenti rappresentino più della metà del totale dei voti di tutti i Membri ai sensi
 dell’articolo 11 e conformemente alle disposizioni dell’articolo 25. Ogni Membro
 rappresentato giusta l’articolo 12 paragrafo 2 è considerato come presente.
 
@@ -406,7 +403,7 @@ completamente i suoi contributi conformemente all’articolo 26.
 
 0.916.113.1
 
-Agricoltura
+Produzione agricola
 
 5. Ogni Membro del Comitato amministrativo nomina un rappresentante e può
 parimenti nominare uno o più supplenti e consiglieri. Inoltre, tutti i Membri del
@@ -447,7 +444,7 @@ disposizioni del presente articolo, un Membro può ritirare i propri voti a suo 
 per il resto dell’anno. Egli può attribuirli ad un altro Membro del Comitato amministrativo, al quale non può però ritirarli durante il resto dell’anno. Il Membro del
 8
 
-Zucchero. Acc. internazionale del 1992
+Acc. internazionale del 1992 sullo Zucchero
 
 0.916.113.1
 
@@ -513,7 +510,7 @@ rappresentino almeno i due terzi del totale dei voti di tutti i membri del Comit
 
 0.916.113.1
 
-Agricoltura
+Produzione agricola
 
 Capitolo VI
 Direttore esecutivo e personale
@@ -561,7 +558,7 @@ Adozione del bilancio amministrativo e contributi dei Membri
 
 10
 
-Zucchero. Acc. internazionale del 1992
+Acc. internazionale del 1992 sullo Zucchero
 
 2. a)
 
@@ -606,8 +603,7 @@ Membro sono, per ogni categoria summenzionata, la media di questa categoria rife
 dall’edizione più recente dell’Annuario dello zucchero dell’Organizzazione.
 La parte di ciascun Membro nel totale delle basi composite di tonnellaggio
 di tutti i Membri è calcolata dal Direttore esecutivo. Tutti i dati menzionati
-più sopra sono comunicati ai Membri al momento in cui si effettuano i
-calcoli.
+più sopra sono comunicati ai Membri al momento in cui si effettuano i calcoli.
 
 b)
 
@@ -622,14 +618,13 @@ in virtù delle disposizioni del paragrafo b) più sopra, unicamente se la loro
 parte nel totale delle basi composite di tonnellaggio di tutti i membri supera
 lo 0,3 per cento.
 
+4. In caso di adesione di un Membro o di Membri dopo l’entrata in vigore del presente Accordo, i voti di questo Membro o di questi Membri sono determinati conformemente all’allegato adeguato in funzione dei paragrafi 2 e 3 qui sopra. Se detto
 11
 
 0.916.113.1
 
-Agricoltura
+Produzione agricola
 
-4. In caso di adesione di un Membro o di Membri dopo l’entrata in vigore del
-presente Accordo, i voti di questo Membro o di questi Membri sono determinati conformemente all’allegato adeguato in funzione dei paragrafi 2 e 3 qui sopra. Se detto
 Membro o detti Membri non figurano nell’allegato del presente Accordo, il Consiglio decide il numero di voti che saranno attribuiti. Dopo l’accettazione, da parte del
 Membro o dei Membri in questione che non figurano nell’allegato, del numero di
 voti attribuiti dal Consiglio, i voti dei membri esistenti sono ricalcolati in modo che
@@ -653,8 +648,8 @@ dell’Accordo internazionale sullo zucchero del 1987, moltiplicato per 1,66.
 
 c)
 
-Per stabilire l’importo del contributo per voto, i voti non attribuiti in applicazione del paragrafo 6b) più sopra non sono ripartiti tra gli altri Membri.
-Di conseguenza, il contributo per voto è determinato in funzione del totale
+Per stabilire l’importo del contributo per voto, i voti non attribuiti in applicazione del paragrafo 6b) più sopra non sono ripartiti tra gli altri Membri. Di
+conseguenza, il contributo per voto è determinato in funzione del totale
 diminuito di questi voti.
 
 7. Le disposizioni dell’articolo 26 paragrafo 2, concernenti la sospensione dei diritti
@@ -666,25 +661,26 @@ conto nel corso dei primi due anni delle disposizioni del paragrafo 6 del presen
 articolo.
 9. Il contributo di ogni Membro al bilancio amministrativo è calcolato moltiplicando il contributo per voto per il numero di voti detenuto da tale Membro ai sensi del
 presente articolo, ossia:
-
-12
-
 a)
 
 per coloro che sono Membri al momento dell’adozione definitiva del bilancio amministrativo, il numero di voti da essi detenuto a quel momento;
 
 b)
 
-per coloro che diventano Membri dopo l’adozione del bilancio amministrativo, il numero di voti ad essi attribuito al momento della loro adesione, adattato proporzionalmente al rimanente periodo di applicazione del bilancio
+per coloro che diventano Membri dopo l’adozione del bilancio amministrativo, il numero di voti ad essi attribuito al momento della loro adesione,
+adattato proporzionalmente al rimanente periodo di applicazione del bilancio
 o dei bilanci. I contributi stabiliti per gli altri Membri restano invariati.
-
-Zucchero. Acc. internazionale del 1992
-
-0.916.113.1
 
 10. Se il presente Accordo entra in vigore più di otto mesi prima dell’inizio del
 primo anno completo, il Consiglio adotta, nel corso della sua prima sessione, un
 bilancio amministrativo per il periodo che va fino all’inizio di questo primo anno
+
+12
+
+Acc. internazionale del 1992 sullo Zucchero
+
+0.916.113.1
+
 completo. Negli altri casi il primo bilancio amministrativo copre sia il periodo iniziale che il primo anno completo.
 11. Il Consiglio può prendere, con votazione speciale, i provvedimenti che ritiene
 opportuni per attenuare gli effetti che un’eventuale partecipazione limitata al presente Accordo al momento dell’adozione del bilancio di gestione per il primo esercizio del presente Accordo o una diminuzione rilevante dei partecipanti all’Organizzazione potrebbero avere sui contributi dei membri.
@@ -702,16 +698,15 @@ esigibili alla data di adesione.
 è esigibile conformemente al paragrafo 1 del presente articolo, un Membro non ha
 versato per intero il proprio contributo al bilancio di gestione, il Direttore esecutivo
 gli chiede di effettuare il pagamento il più presto possibile. Se, allo scadere di due
-mesi dalla richiesta del Direttore esecutivo, il Membro non ha ancora versato il
-proprio contributo, i suoi diritti di voto in seno al Consiglio e al Comitato esecutivo
+mesi dalla richiesta del Direttore esecutivo, il Membro non ha ancora versato il proprio contributo, i suoi diritti di voto in seno al Consiglio e al Comitato esecutivo
 sono sospesi fino al versamento integrale del contributo.
 3. Il Consiglio può decidere, con votazione speciale, che un Membro che non ha
 pagato il suo contributo da due anni sia privato dei diritti riconosciuti ai Membri e
 cessi di essere considerato ai fini del bilancio. Questo Membro sarà sempre tenuto a
 versare il proprio contributo e a far fronte a qualsiasi altro obbligo finanziario che gli
-incombe in virtù del presente Accordo. Quando procede al pagamento degli
-arretrati, i suoi diritti vengono ripristinati. I versamenti tardivi effettuati dai membri
-sono dedotti anzitutto dai loro arretrati e non dai contributi correnti.
+incombe in virtù del presente Accordo. Quando procede al pagamento degli arretrati,
+i suoi diritti vengono ripristinati. I versamenti tardivi effettuati dai membri sono
+dedotti anzitutto dai loro arretrati e non dai contributi correnti.
 Art. 27
 
 Verifica e pubblicazione dei conti
@@ -719,12 +714,6 @@ Verifica e pubblicazione dei conti
 Il più presto possibile dopo la fine di ciascun esercizio, i conti finanziari
 dell’Organizzazione per tale esercizio, certificati da un controllore indipendente,
 sono presentati al Consiglio per essere approvati e pubblicati.
-
-13
-
-0.916.113.1
-
-Agricoltura
 
 Capitolo VIII
 Impegno generale dei membri
@@ -735,7 +724,13 @@ Impegno dei Membri
 I Membri si impegnano a prendere i provvedimenti necessari per poter adempiere gli
 obblighi imposti dal presente Accordo e a cooperare pienamente per raggiungere i
 suoi obiettivi.
+
+13
+
+0.916.113.1
 Art. 29
+
+Produzione agricola
 
 Condizioni di lavoro
 
@@ -769,14 +764,7 @@ gravanti lo zucchero e gli altri edulcoranti su scala mondiale.
 attribuite dal presente Accordo. All’occorrenza, l’Organizzazione utilizza le informazioni pertinenti che può ottenere da altre fonti. L’Organizzazione non pubblica
 alcuna informazione che consenta di identificare le operazioni di privati o di imprese
 che producono, lavorano e commercializzano lo zucchero.
-
-14
-
-Zucchero. Acc. internazionale del 1992
-
 Art. 33
-
-0.916.113.1
 
 Situazione del mercato, consumo e statistiche
 
@@ -787,6 +775,13 @@ esecutivo.
 esame delle informazioni pertinenti raccolte dall’Organizzazione conformemente
 all’articolo 32.
 3. Il Comitato è incaricato dei compiti seguenti:
+
+14
+
+Acc. internazionale del 1992 sullo Zucchero
+
+0.916.113.1
+
 a)
 
 elaborazione di statistiche sullo zucchero e analisi statistica della produzione, del consumo, delle scorte, del commercio internazionale e del prezzo
@@ -828,16 +823,16 @@ Art. 35
 
 Preparativi per un nuovo accordo
 
-1. Il Consiglio può studiare la possibilità di negoziare un nuovo accordo internazionale sullo zucchero, compreso un eventuale accordo che contenga disposizioni eco15
-
-0.916.113.1
-
-Agricoltura
-
-nomiche, riferire in merito ai Membri ed elaborare le raccomandazioni che ritiene
+1. Il Consiglio può studiare la possibilità di negoziare un nuovo accordo internazionale sullo zucchero, compreso un eventuale accordo che contenga disposizioni economiche, riferire in merito ai Membri ed elaborare le raccomandazioni che ritiene
 opportune.
 2. Il Consiglio può, quando lo ritiene opportuno, invitare il Segretario generale della
 Conferenza delle Nazioni Unite sul commercio e lo sviluppo a riunire una conferenza di negoziazione.
+
+15
+
+0.916.113.1
+
+Produzione agricola
 
 Capitolo XII
 Disposizioni finali
@@ -876,14 +871,7 @@ che applicherà il presente Accordo al momento della sua entrata in vigore o, se
 in vigore, ad una data determinata, diventa da quel momento Membro provvisorio,
 fino a quando non abbia depositato il proprio strumento di ratifica, di accettazione,
 d’approvazione o d’adesione, diventando in tal modo Membro.
-
-16
-
-Zucchero. Acc. internazionale del 1992
-
 Art. 40
-
-0.916.113.1
 
 Entrata in vigore
 
@@ -893,6 +881,12 @@ un’altra data, se a tale data i governi, che detengono il 60 per cento dei vot
 del presente articolo, il presente Accordo entrerà in vigore a titolo provvisorio,
 sempre che a tale data siano stati depositati gli strumenti di ratifica, di accettazione o
 approvazione, o le notifiche di applicazione provvisoria a nome di governi che
+16
+
+Acc. internazionale del 1992 sullo Zucchero
+
+0.916.113.1
+
 soddisfino le condizioni in materia di percentuale indicate al paragrafo 1 del presente
 articolo.
 3. Se il 1° gennaio 1993 non saranno raggiunte le percentuali richieste per l’entrata
@@ -906,17 +900,15 @@ successivamente in via definitiva quando saranno adempiute le condizioni di cui 
 paragrafo 1 del presente articolo, senza che sia necessaria un’ulteriore decisione.
 4. Per ogni governo che abbia depositato uno strumento di ratifica, accettazione,
 approvazione o adesione, o una notifica di applicazione provvisoria dopo l’entrata in
-vigore del presente Accordo, conformemente ai paragrafi 1, 2 e 3 del presente
-articolo, lo strumento sarà valido alla data del deposito e la notifica di applicazione
+vigore del presente Accordo, conformemente ai paragrafi 1, 2 e 3 del presente articolo, lo strumento sarà valido alla data del deposito e la notifica di applicazione
 provvisoria secondo le disposizioni dell’articolo 39 paragrafo 1.
 Art. 41
 
 Adesione
 
-I governi di tutti gli Stati possono aderire al presente Accordo alle condizioni stabilite dal Consiglio. Con la sua adesione, uno Stato viene iscritto nell’allegato del
-presente Accordo, con l’indicazione del numero dei voti di cui dispone sulla base
-delle sue condizioni d’adesione. L’adesione avviene mediante il deposito di uno
-strumento d’adesione presso il depositario. Gli strumenti di adesione devono attestare che il governo accetta tutte le condizioni stabilite dal Consiglio.
+I governi di tutti gli Stati possono aderire al presente Accordo alle condizioni stabilite dal Consiglio. Con la sua adesione, uno Stato viene iscritto nell’allegato del presente Accordo, con l’indicazione del numero dei voti di cui dispone sulla base delle
+sue condizioni d’adesione. L’adesione avviene mediante il deposito di uno strumento d’adesione presso il depositario. Gli strumenti di adesione devono attestare
+che il governo accetta tutte le condizioni stabilite dal Consiglio.
 Art. 42
 
 Recesso
@@ -927,13 +919,7 @@ tenuto ad informare contemporaneamente, per scritto, il Consiglio della decision
 presa.
 2. Il recesso di cui al presente articolo è valido 30 giorni dopo il ricevimento della
 notifica da parte del depositario.
-
-17
-
-0.916.113.1
 Art. 43
-
-Agricoltura
 
 Liquidazione dei conti
 
@@ -943,7 +929,15 @@ ha cessato di essere parte al presente Accordo. L’Organizzazione conserva le s
 già versate da tale Membro. Quest’ultimo è tenuto a corrispondere le somme dovute
 all’Organizzazione.
 2. Alla fine del presente Accordo, un Membro che si trovi nella condizione di cui al
-paragrafo 1 del presente articolo non ha diritto ad alcuna parte del ricavo della liquidazione, né degli altri averi dell’Organizzazione. Egli non può essere nemmeno
+paragrafo 1 del presente articolo non ha diritto ad alcuna parte del ricavo della liqui-
+
+17
+
+0.916.113.1
+
+Produzione agricola
+
+dazione, né degli altri averi dell’Organizzazione. Egli non può essere nemmeno
 chiamato a coprire alcuna parte del disavanzo eventuale dell’Organizzazione.
 Art. 44
 
@@ -974,6 +968,11 @@ sia prorogato giusta il paragrafo 2 del presente articolo o non vi si ponga fine
 conformemente al paragrafo 3 del presente articolo.
 2. Il Consiglio può, con votazione speciale, prorogare il presente Accordo oltre il 31
 dicembre 1995, per periodi successivi non superiori a due anni.4 I Membri che non
+accettino la proroga decisa ne informano il Consiglio per scritto e cessano di essere
+parte al presente Accordo a contare dall’inizio del periodo di proroga.
+3. Il Consiglio può in qualsiasi momento, con votazione speciale, decidere di porre
+fine al presente Accordo alla data e alle condizioni da esso decise.
+
 4
 
 18
@@ -984,15 +983,14 @@ Questo Acc. è stato prorogato dalle Ris. del Consiglio internazionale dello zuc
 2001 fino al 31 dic. 2003 (RU 2001 2746), del 29 mag. 2003 fino al 31 dic. 2005
 (RU 2003 1451), del 26 mag. 2005 fino al 31 dic. 2007 (RU 2005 2643), del 31 mag.
 2007 fino al 31 dic. 2009 (RU 2007 3625), del 28 mag. 2009 fino al 31 dic. 2011
+(RU 2009 3435), del 2 giu. 2011 fino al 31 dic. 2013 (RU 2013 197), del 6 giu. 2013
+fino al 31 dic. 2015 (RU 2013 2105) e del 25 giu. 2015 fino al 31 dic. 2017 (RU 2015
+2643).
 
-Zucchero. Acc. internazionale del 1992
+Acc. internazionale del 1992 sullo Zucchero
 
 0.916.113.1
 
-accettino la proroga decisa ne informano il Consiglio per scritto e cessano di essere
-parte al presente Accordo a contare dall’inizio del periodo di proroga.
-3. Il Consiglio può in qualsiasi momento, con votazione speciale, decidere di porre
-fine al presente Accordo alla data e alle condizioni da esso decise.
 4. Alla fine del presente Accordo, l’Organizzazione continua ad esistere per il
 periodo necessario alla sua liquidazione; essa esercita i poteri e le funzioni necessari
 a tale fine.
@@ -1018,15 +1016,13 @@ fanno tutti egualmente fede.
 
 5
 
-(RU 2009 3435), del 2 giu. 2011 fino al 31 dic. 2013 (RU 2013 197) e del 6 giu. 2013
-fino al 31 dic. 2015 (RU 2013 2105).
 [RU 1991 454]
 
 19
 
 0.916.113.1
 
-Agricoltura
+Produzione agricola
 
 Allegato
 
@@ -1161,9 +1157,9 @@ dell’Acc. internazionale sullo zucchero del 1987.
 
 0.916.113.1
 
-Zucchero. Acc. internazionale del 1992
+Acc. internazionale del 1992 sullo Zucchero
 
-Campo d'applicazione del 18 dicembre 20126
+Campo d’applicazione del 18 dicembre 20126
 Stati partecipanti
 
 Ratifica
@@ -1181,7 +1177,7 @@ Colombia
 Congo (Brazzaville)
 Corea (Sud)
 Costa Rica
-Côte d'Ivoire
+Côte d’Ivoire
 Croazia
 Cuba
 Dominicana, Repubblica
@@ -1382,7 +1378,7 @@ DFAE (www.dfae.admin.ch/trattati).
 
 0.916.113.1
 
-Agricoltura
+Produzione agricola
 
 Stati partecipanti
 
