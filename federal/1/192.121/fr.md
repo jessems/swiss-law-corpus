@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/861"
 title: "Ordonnance du 7 décembre 2007 relative à la loi fédérale sur les privilèges, les immunités et les facilités, ainsi que sur les aides financières accordés par la Suisse en tant qu'État hôte (Ordonnance sur l'État hôte, OLEH)"
 short: "OLEH"
 lang: "fr"
-version: "2013-07-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/861/20130715/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-861-20130715-fr-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/861/20160101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-861-20160101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ relative à la loi fédérale sur les privilèges, les immunités et
 les facilités, ainsi que sur les aides financières accordés par
 la Suisse en tant qu’Etat hôte*
 (Ordonnance sur l’Etat hôte, OLEH)
-du 7 décembre 2007 (Etat le 15 juillet 2013)
+du 7 décembre 2007 (Etat le 1er janvier 2016)
 
 Le Conseil fédéral suisse,
 vu l’art. 33 de la loi du 22 juin 2007 sur l’Etat hôte (LEH)1,
@@ -51,9 +51,9 @@ d.
 
 les modalités d’octroi des aides financières et des autres mesures de soutien.
 
-2 Les conditions d’entrée sur le territoire suisse, de séjour et de travail des domesti-
+2 Les conditions d’entrée sur le territoire suisse, de séjour et de travail des domes-
 
-ques privés sont réglées dans l’ordonnance du 6 juin 2011 sur les domestiques
+tiques privés sont réglées dans l’ordonnance du 6 juin 2011 sur les domestiques
 privés2.3
 Art. 2
 
@@ -156,9 +156,9 @@ RS 0.191.01
 RS 0.191.02
 RS 0.191.2
 
-Ordonnance sur l'Etat hôte
-
 192.121
+
+O sur l’Etat hôte
 
 Chapitre 2
 Section 1
@@ -317,9 +317,9 @@ des immunités et des facilités accordés ou tout autre sujet concernant le sta
 
 4
 
-Ordonnance sur l'Etat hôte
-
 192.121
+
+O sur l’Etat hôte
 
 institutionnel concerné, conformément aux usages diplomatiques, à l’exclusion de
 toute intervention de la personne bénéficiaire.
@@ -328,7 +328,8 @@ Art. 10
 Etendue des privilèges, des immunités et des facilités
 
 L’étendue des privilèges, des immunités et des facilités octroyés aux personnes
-appelées, à titre permanent ou non, en qualité officielle auprès de l’un des bénéficiaires institutionnels mentionnés à l’art. 6, al. 1, est déterminée en fonction de la catégorie de personnes à laquelle elles appartiennent, conformément au droit international et aux usages internationaux. Ces personnes sont réparties dans les différentes
+appelées, à titre permanent ou non, en qualité officielle auprès de l’un des bénéficiaires institutionnels mentionnés à l’art. 6, al. 1, est déterminée en fonction de la
+catégorie de personnes à laquelle elles appartiennent, conformément au droit international et aux usages internationaux. Ces personnes sont réparties dans les différentes
 catégories prévues par le droit international.
 Art. 11
 
@@ -477,11 +478,11 @@ et de la catégorie de personnes à laquelle elles appartiennent.
 
 6
 
-Ordonnance sur l'Etat hôte
+192.121
+
+O sur l’Etat hôte
 
 Art. 14
-
-192.121
 
 Personnalités exerçant un mandat international
 
@@ -528,20 +529,21 @@ dernier est requis.
 2 La demande de prise de fonctions est adressée au DFAE par le bénéficiaire institu-
 
 tionnel concerné.
-Art. 17
+Art. 1714
 
 Conditions de séjour
 
-1 Le DFAE délivre une carte de légitimation aux membres du personnel des bénéfi-
-
-ciaires institutionnels établis en Suisse qui bénéficient de privilèges et d’immunités
+1 Le DFAE délivre une carte de légitimation aux personnes suivantes:
 
 12
 13
+14
 
 RS 192.126
 Nouvelle teneur selon l’annexe à l’O du 6 juin 2011 sur les domestiques privés, en
 vigueur depuis le 1er juil. 2011 (RO 2011 2425).
+Nouvelle teneur selon le ch. I de l’O du 11 nov. 2015, en vigueur depuis le 1er janv. 2016
+(RO 2015 5063).
 
 7
 
@@ -549,21 +551,31 @@ vigueur depuis le 1er juil. 2011 (RO 2011 2425).
 
 Organisations internationales
 
-et aux personnes autorisées à les accompagner. Il détermine les conditions d’octroi
-et les différents types de cartes de légitimation.
-2 L’autorité cantonale compétente de police des étrangers délivre un titre de séjour
+a.
 
-du droit ordinaire, conformément à la législation en vigueur, aux personnes appelées
-en qualité officielle qui bénéficient uniquement d’exemptions fiscales et aux personnes autorisées à les accompagner.
-3 La carte de légitimation du DFAE sert de titre de séjour en Suisse, atteste des
+aux membres du personnel des bénéficiaires institutionnels établis en Suisse
+qui bénéficient de privilèges et d’immunités et aux personnes autorisées à les
+accompagner;
 
-privilèges et des immunités dont jouit son titulaire et exempte ce dernier de
-l’obligation du visa pour la durée de ses fonctions.
+b.
+
+aux membres du personnel des bénéficiaires institutionnels établis en Suisse
+qui ne bénéficient pas d’immunités et aux personnes autorisées à les accompagner, si le bénéficiaire institutionnel s’est vu accorder l’exemption des
+prescriptions relatives au séjour en Suisse au sens de l’art. 3, al. 1, let. i,
+LEH et si les personnes n’ont pas la nationalité suisse et ne sont pas, au
+moment de l’engagement, au bénéfice d’une autorisation de séjour, d’une
+autorisation d’établissement ou d’une autorisation frontalière valable.
+
+2 Il détermine les autres conditions d’octroi et les différents types de cartes de légi-
+
+timation.
+3 La carte de légitimation du DFAE sert de titre de séjour en Suisse, atteste d’éven-
+
+tuels privilèges et immunités dont jouit son titulaire et exempte ce dernier de l’obligation du visa pour la durée de ses fonctions.
 4 Les personnes bénéficiaires qui sont titulaires d’une carte de légitimation du DFAE
 
-et qui n’ont pas la nationalité suisse sont exemptées de l’obligation de s’annoncer
-aux autorités cantonales compétentes pour le contrôle de l’habitant. Elles peuvent
-toutefois s’annoncer sure une base volontaire.14
+et n’ont pas la nationalité suisse sont exemptées de l’obligation de s’annoncer aux
+autorités cantonales compétentes pour le contrôle de l’habitant. Elles peuvent toutefois s’annoncer sur une base volontaire.
 Art. 18
 
 Conditions de travail
@@ -573,43 +585,41 @@ Conditions de travail
 nal, à déterminer les conditions de travail qui s’appliquent à leur personnel.
 2 Les membres des missions diplomatiques, des postes consulaires, des missions
 
-permanentes ou autres représentations auprès des organisations intergouvernementales et des missions spéciales qui ont la nationalité suisse ou qui sont résidents permanents en Suisse lors de leur engagement sont soumis au droit du travail suisse.
+permanentes ou autres représentations auprès des organisations intergouvernementales et des missions spéciales qui ont la nationalité suisse ou qui sont résidents
+permanents en Suisse lors de leur engagement sont soumis au droit du travail suisse.
 Une élection de droit pour l’application d’une législation étrangère n’est possible
 que dans le cadre défini par le droit suisse.
-3 Les membres du personnel local des missions diplomatiques, des postes consulai-
+3 Les membres du personnel local des missions diplomatiques, des postes consu-
 
-res, des missions permanentes ou autres représentations auprès des organisations
+laires, des missions permanentes ou autres représentations auprès des organisations
 intergouvernementales et des missions spéciales sont soumis au droit du travail
 suisse, quel que soit le lieu de leur recrutement. Une élection de droit pour
 l’application d’une législation étrangère est possible dans le cadre défini par le droit
 suisse. En particulier, lorsque le membre du personnel local a la nationalité de l’Etat
 accréditant ou de l’Etat d’envoi et a été recruté dans ledit Etat, les relations de travail
-peuvent être soumises au droit dudit Etat. 15
+peuvent être soumises au droit dudit Etat.15
 Art. 19
 
 Prévoyance sociale
 
 Dans la mesure où, en vertu du droit international, le bénéficiaire institutionnel n’est
 pas soumis, en tant qu’employeur, à la législation sociale suisse obligatoire et où les
-membres du personnel du bénéficiaire institutionnel ne sont pas soumis à cette
-législation, le bénéficiaire institutionnel détermine les modalités de protection
-sociale applicables à son personnel conformément au droit international et met en
-place son propre régime d’assurances sociales.
-14
 15
 
 8
 
-Nouvelle teneur selon le ch. I de l’O du 26 juin 2013, en vigueur depuis le 15 juil. 2013
-(RO 2013 2107).
 Nouvelle teneur selon l’annexe à l’O du 6 juin 2011 sur les domestiques privés, en
 vigueur depuis le 1er juil. 2011 (RO 2011 2425).
 
-Ordonnance sur l'Etat hôte
-
-Art. 20
-
 192.121
+
+O sur l’Etat hôte
+
+membres du personnel du bénéficiaire institutionnel ne sont pas soumis à cette
+législation, le bénéficiaire institutionnel détermine les modalités de protection
+sociale applicables à son personnel conformément au droit international et met en
+place son propre régime d’assurances sociales.
+Art. 20
 
 Personnes autorisées à accompagner
 
@@ -630,8 +640,7 @@ ou une personne à charge par le bénéficiaire institutionnel concerné;
 c.
 
 le concubin du titulaire principal (personnes non mariées, au sens du droit
-suisse, de sexe opposé), lorsque le concubin est considéré comme un partenaire officiel ou une personne à charge par le bénéficiaire institutionnel
-concerné;
+suisse, de sexe opposé), lorsque le concubin est considéré comme un partenaire officiel ou une personne à charge par le bénéficiaire institutionnel concerné;
 
 d.
 
@@ -640,8 +649,7 @@ les enfants célibataires du titulaire principal jusqu’à l’âge de 25 ans;
 e.
 
 les enfants célibataires, jusqu’à l’âge de 25 ans, du conjoint, du partenaire ou
-du concubin du titulaire principal lorsque le conjoint, le partenaire ou le
-concubin en a officiellement la charge.
+du concubin du titulaire principal lorsque le conjoint, le partenaire ou le concubin en a officiellement la charge.
 
 2 Les personnes suivantes peuvent, à titre exceptionnel, être autorisées par le DFAE
 
@@ -671,6 +679,11 @@ d.
 
 les enfants célibataires âgés de plus de 25 ans du conjoint, du partenaire ou
 du concubin du titulaire principal qui sont entièrement à la charge du titulaire principal;
+9
+
+192.121
+
+Organisations internationales
 
 e.
 
@@ -678,21 +691,42 @@ les ascendants du titulaire principal, de son conjoint, de son partenaire ou de
 son concubin au sens de l’al. 1, qui sont entièrement à la charge du titulaire
 principal;
 
-9
-
-192.121
 f.
-
-Organisations internationales
 
 d’autres personnes qui sont entièrement à la charge du titulaire principal, à
 titre exceptionnel, lorsqu’elles ne peuvent pas être confiées à des tiers dans
 leur Etat d’origine (cas de force majeure).
 
+2bis Une exemption à l’obligation de faire ménage commun avec le titulaire principal
+
+peut être accordée:
+a.
+
+aux personnes visées aux al. 1, let. d et e, et 2, let. c et d: si elles ont leur
+domicile à l’étranger à des fins de formation;
+
+b.
+
+aux personnes visées aux al. 1 et 2: à la demande du bénéficiaire institutionnel concerné et pour une durée maximale d’un an, si le titulaire principal
+employé par un bénéficiaire institutionnel au sens de l’art. 2, al. 1, let. a, b
+et i, LEH se rend, pour des raisons professionnelles, à un lieu d’affectation
+où la présence continue de la famille n’est pas possible ou n’est pas souhaitable pour des raisons de sécurité et si la famille doit renoncer à un ménage
+commun pour cette raison;
+
+c.
+
+aux personnes visées à l’al. 1, let. a et b: si une action en divorce, une action
+en séparation de corps, une procédure de protection de l’union conjugale ou
+une action en dissolution judiciaire du partenariat enregistré du titulaire
+principal est en cours; pendant ce temps, le ménage commun n’est pas exigé
+non plus pour les enfants selon l’al. 1, let. d et e, si la personne visée à
+l’al. 1, let. a et b, détient la garde, ni pour les enfants selon l’al. 2, let. c et d;
+les dispositions prévues par le droit fiscal suisse sont réservées.16
+
 3 Les domestiques privés peuvent être autorisés par le DFAE à accompagner le
 
 titulaire principal s’ils remplissent les conditions prévues dans l’ordonnance du 6
-juin 2011 sur les domestiques privés16.17
+juin 2011 sur les domestiques privés17.18
 4 Les demandes visant à autoriser les personnes mentionnées dans le présent article à
 
 accompagner le titulaire principal doivent être présentées avant l’entrée en Suisse de
@@ -702,6 +736,23 @@ ces personnes.
 titulaire principal remplit les conditions requises au sens du présent article. Toute
 question pouvant se poser à ce sujet se règle entre le DFAE et le bénéficiaire institutionnel concerné, conformément aux usages diplomatiques, à l’exclusion de toute
 intervention de la personne bénéficiaire.
+
+16
+17
+18
+
+10
+
+Introduit par le ch. I de l’O du 11 nov. 2015, en vigueur depuis le 1er janv. 2016
+(RO 2015 5063).
+RS 192.126
+Nouvelle teneur selon l’annexe à l’O du 6 juin 2011 sur les domestiques privés, en
+vigueur depuis le 1er juil. 2011 (RO 2011 2425).
+
+192.121
+
+O sur l’Etat hôte
+
 Art. 21
 
 Accès au marché du travail des personnes appelées en qualité
@@ -709,11 +760,8 @@ officielle
 
 1 Les personnes appelées en qualité officielle auprès d’un bénéficiaire institutionnel
 doivent en principe exercer leurs fonctions officielles à plein temps. Sont réservées
-les dispositions particulières applicables aux consuls honoraires en vertu de la
-Convention de Vienne du 24 avril 1963 sur les relations consulaires18, ainsi que
-celles qui s’appliquent aux personnes dont les fonctions sont limitées à un mandat
-particulier, telles que les avocats participant aux procédures devant les tribunaux
-internationaux ou les tribunaux arbitraux.
+les dispositions particulières applicables aux consuls honoraires en vertu de la Convention de Vienne du 24 avril 1963 sur les relations consulaires19, ainsi que celles
+qui s’appliquent aux personnes dont les fonctions sont limitées à un mandat particulier, telles que les avocats participant aux procédures devant les tribunaux internationaux ou les tribunaux arbitraux.
 2 Les personnes appelées en qualité officielle auprès d’un bénéficiaire institutionnel
 peuvent, à titre exceptionnel, être autorisées par les autorités cantonales compétentes
 à exercer une activité lucrative accessoire, jusqu’à un maximum de 10 heures par
@@ -725,33 +773,60 @@ compétente rend sa décision en accord avec le DFAE.
 être considéré comme une activité lucrative accessoire acceptable. Sont en revanche
 considérées comme incompatibles avec les fonctions officielles, notamment, toutes
 les activités de nature commerciale.
-4 La
+4 La personne appelée en qualité officielle qui exerce une activité lucrative accessoire ne bénéficie pas de privilèges ni d’immunités pour ce qui concerne cette activité. Elle ne bénéficie notamment pas de l’immunité de juridiction pénale, civile ou
+administrative ni de l’immunité d’exécution lorsqu’il s’agit d’une action concernant
+l’activité lucrative accessoire.20
+5 Elle est soumise au droit suisse pour ce qui concerne l’activité lucrative accessoire;
 
-personne appelée en qualité officielle qui exerce une activité lucrative
-accessoire ne bénéficie pas de privilèges ni d’immunités pour ce qui concerne cette
-activité. Elle ne bénéficie notamment pas de l’immunité de juridiction pénale, civile
-ou administrative ni de l’immunité d’exécution lorsqu’il s’agit d’une action concernant l’activité lucrative accessoire. La personne appelée en qualité officielle est
-soumiseau droit suisse pour ce qui concerne l’activité lucrative accessoire; elle est
+elle est en particulier soumise, pour ce qui concerne cette activité lucrative accessoire et sous réserve de dispositions contraires de conventions de sécurité sociale, à
+la législation suisse relative:
 
-16
-17
-18
+19
+20
+21
 
-10
+a.
 
-RS 192.126
-Nouvelle teneur selon l’annexe à l’O du 6 juin 2011 sur les domestiques privés, en
-vigueur depuis le 1er juil. 2011 (RO 2011 2425).
+à l’assurance-vieillesse et survivants et à l’assurance-invalidité;
+
+b.
+
+à l’assurance en cas d’accidents;
+
+c.
+
+aux allocations pour perte de gain;
+
+d.
+
+aux allocations familiales;
+
+e.
+
+à l’assurance-chômage; et
+
+f.
+
+à l’assurance maternité.21
+
 RS 0.191.02
+Nouvelle teneur selon le ch. I de l’O du 11 nov. 2015, en vigueur depuis le 1er janv. 2016
+(RO 2015 5063).
+Introduit par le ch. I de l’O du 11 nov. 2015, en vigueur depuis le 1er janv. 2016
+(RO 2015 5063).
 
-Ordonnance sur l'Etat hôte
+11
 
 192.121
 
-en particulier soumise, pour ce qui concerne cette activité lucrative accessoire, à la
-législation suisse de sécurité sociale et les revenus de l’activité lucrative accessoire
-sont imposables en Suisse, sous réserve de dispositions contraires de conventions
-bilatérales de double imposition ou de conventions de sécurité sociale.
+Organisations internationales
+
+6 Les
+
+revenus de l’activité lucrative accessoire sont imposables en Suisse, sous
+réserve de dispositions contraires de conventions bilatérales visant à éviter les
+doubles impositions.22
+
 Art. 22
 
 Accès facilité au marché du travail des personnes autorisées à
@@ -789,7 +864,8 @@ e.
 les enfants célibataires du conjoint, du partenaire ou du concubin du titulaire
 principal au sens de l’art. 20, al. 1, let. e s’ils sont entrés en Suisse avant
 l’âge de 21 ans en tant que personne autorisée à accompagner le titulaire
-principal; ils peuvent faire usage de l’accès facilité au marché du travail jusqu’à l’âge de 25 ans. Au-delà de 25 ans, ils doivent régler leurs conditions
+principal; ils peuvent faire usage de l’accès facilité au marché du travail
+jusqu’à l’âge de 25 ans. Au-delà de 25 ans, ils doivent régler leurs conditions
 de séjour et de travail en Suisse conformément à la législation sur le séjour
 et l’établissement des étrangers.
 
@@ -806,25 +882,57 @@ travail).
 bénéfice d’un permis spécial appelé «permis Ci» délivré par l’autorité cantonale
 compétente en échange de leur carte de légitimation, sur simple présentation d’un
 contrat de travail ou d’une proposition de travail ou sur déclaration de vouloir exercer une activité indépendante avec description de cette dernière. L’activité indépendante ne peut être effectivement exercée que si le titulaire du permis Ci a obtenu des
-autorités compétentes les autorisations nécessaires pour exercer la profession ou
-l’activité en question.
 
-11
+22
+
+12
+
+Introduit par le ch. I de l’O du 11 nov. 2015, en vigueur depuis le 1er janv. 2016
+(RO 2015 5063).
 
 192.121
 
-Organisations internationales
+O sur l’Etat hôte
 
+autorités compétentes les autorisations nécessaires pour exercer la profession ou
+l’activité en question.
 4 Les personnes visées à l’al. 1 qui exercent une activité lucrative en Suisse sont
 
 soumises au droit suisse pour cette activité. Elles ne bénéficient en particulier pas de
-privilèges ni d’immunités, elles sont soumises à la législation suisse de sécurité
-sociale et les revenus de l’activité lucrative sont imposables en Suisse sous réserve
-de dispositions contraires de conventions bilatérales de double imposition ou de
-conventions de sécurité sociale.
-5 Le DFAE règle pour le surplus les modalités de mise en œuvre, d’entente avec
+privilèges ni d’immunités dans le cadre de cette activité.23
+5 Elles sont soumises, sous réserve de dispositions contraires de conventions de
 
-l’Office fédéral des migrations.
+sécurité sociale, à la législation suisse relative:
+a.
+
+à l’assurance-vieillesse et survivants et à l’assurance-invalidité;
+
+b.
+
+à l’assurance en cas d’accidents;
+
+c.
+
+aux allocations pour perte de gain;
+
+d.
+
+aux allocations familiales;
+
+e.
+
+à l’assurance-chômage; et
+
+f.
+
+à l’assurance maternité.24
+
+6 Les revenus de l’activité lucrative sont imposables en Suisse, sous réserve de
+
+dispositions contraires de conventions bilatérales visant à éviter les doubles impositions.25
+7 Le DFAE règle pour le surplus les modalités de mise en œuvre, d’entente avec le
+
+Secrétariat d’Etat aux migrations.26
 
 Chapitre 4
 Modalités d’octroi des privilèges, des immunités et des facilités
@@ -841,10 +949,28 @@ les privilèges, les immunités et les facilités qui sont octroyés au bénéfi
 lités, et conclure à cet effet des accords internationaux, lorsque l’activité du bénéficiaire institutionnel est prévue pour une durée maximale d’un an:
 a.
 
+23
+24
+25
+26
+
 aux missions spéciales, aux personnes appelées en qualité officielle auprès
 d’elles et aux personnes autorisées à accompagner ces dernières;
+Nouvelle teneur selon le ch. I de l’O du 11 nov. 2015, en vigueur depuis le 1er janv. 2016
+(RO 2015 5063).
+Nouvelle teneur selon le ch. I de l’O du 11 nov. 2015, en vigueur depuis le 1er janv. 2016
+(RO 2015 5063).
+Introduit par le ch. I de l’O du 11 nov. 2015, en vigueur depuis le 1er janv. 2016
+(RO 2015 5063).
+Introduit par le ch. I de l’O du 11 nov. 2015, en vigueur depuis le 1er janv. 2016
+(RO 2015 5063).
 
+13
+
+192.121
 b.
+
+Organisations internationales
 
 aux conférences internationales, aux personnes appelées en qualité officielle
 auprès d’elles et aux personnes autorisées à accompagner ces dernières.
@@ -862,8 +988,6 @@ s’établir en Suisse.
 personnes autorisées à accompagner ces dernières par la conclusion d’un accord
 entre le Conseil fédéral et le bénéficiaire institutionnel:
 
-12
-
 a.
 
 les organisations intergouvernementales;
@@ -880,8 +1004,6 @@ d.
 
 les secrétariats ou autres organes créés par un traité international;
 
-Ordonnance sur l'Etat hôte
-
 e.
 
 les tribunaux internationaux;
@@ -889,8 +1011,6 @@ les tribunaux internationaux;
 f.
 
 les tribunaux arbitraux.
-
-192.121
 
 3 Les privilèges, les immunités et les facilités sont accordés aux bénéficiaires institutionnels suivants, aux personnes appelées en qualité officielle auprès d’eux et
 aux personnes autorisées à accompagner ces dernières par décision unilatérale du
@@ -930,6 +1050,12 @@ Procédures
 au DFAE, avec copie à l’autorité compétente du canton intéressé.
 2 La requête doit contenir les éléments suivants:
 
+14
+
+192.121
+
+O sur l’Etat hôte
+
 a.
 
 le projet d’acte d’acquisition indiquant le mode d’acquisition (achat, donation, contrat de bail de longue durée, etc.);
@@ -960,13 +1086,7 @@ doit pas, en règle générale, dépasser 200 m2.
 ment exiger la réciprocité si l’acquisition est effectuée par un Etat étranger pour les
 besoins officiels de sa mission diplomatique, de ses postes consulaires ou de ses
 missions permanentes auprès des organisations intergouvernementales en Suisse.
-
-13
-
-192.121
 Art. 26
-
-Organisations internationales
 
 Décision
 
@@ -1011,10 +1131,15 @@ Modalités
 1 Les modalités d’octroi des aides financières et des autres mesures de soutien sont
 
 déterminées, pour chaque crédit, dans le cadre de la procédure d’octroi des crédits.
-2 Les modalités d’octroi de l’indemnité équitable versée aux cantons pour les tâches
+15
 
-qu’ils accomplissent en exécution de l’art. 20, let. f, LEH font l’objet d’un arrangement à conclure avec chaque canton concerné. Le DFAE est compétent pour conclure ces arrangements. Il réserve, le cas échéant, l’octroi des crédits y relatifs par les
-Chambres fédérales.
+192.121
+
+Organisations internationales
+
+2 Les modalités d’octroi de l’indemnité équitable versée aux cantons pour les tâches
+qu’ils accomplissent en exécution de l’art. 20, let. f, LEH font l’objet d’un arrangement à conclure avec chaque canton concerné. Le DFAE est compétent pour conclure ces arrangements. Il réserve, le cas échéant, l’octroi des crédits y relatifs par
+les Chambres fédérales.
 
 Chapitre 7
 
@@ -1023,21 +1148,11 @@ Organisations internationales non gouvernementales
 Art. 29
 Les organisations internationales non gouvernementales (OING) qui souhaitent
 bénéficier des mesures prévues par la législation fédérale, en particulier des exonérations fiscales mentionnées dans la loi fédérale du 14 décembre 1990 sur l’impôt
-fédéral direct19 et des facilités d’engagement de personnel étranger prévues par la
+fédéral direct27 et des facilités d’engagement de personnel étranger prévues par la
 législation suisse, doivent remplir les conditions posées par la loi applicable et
 adresser leur demande à l’autorité compétente désignée par la loi applicable.
 
-19
-
-14
-
-RS 642.11
-
-Ordonnance sur l'Etat hôte
-
 Chapitre 8
-
-192.121
 
 Compétences du DFAE
 
@@ -1045,6 +1160,11 @@ Art. 30
 1 En plus des compétences particulières dont il dispose en vertu de la présente
 
 ordonnance, le DFAE:
+
+27
+
+16
+
 a.
 
 négocie les accords à conclure en application de la LEH ou de la présente
@@ -1069,9 +1189,12 @@ peut retirer les privilèges, les immunités et les facilités à une personne p
 
 e.
 
-détermine dans chaque cas particulier si une personne tombe sous la catégorie de «personne bénéficiaire» au sens de l’art. 2, al. 2, let. a et c, LEH,
-conformément au droit international, et lui attribue la carte de légitimation
-correspondant à sa fonction;
+détermine dans chaque cas particulier si une personne tombe sous la catégorie de «personne bénéficiaire» au sens de l’art. 2, al. 2, let. a et c, LEH, conformément au droit international, et lui attribue la carte de légitimation correspondant à sa fonction;
+RS 642.11
+
+192.121
+
+O sur l’Etat hôte
 
 f.
 
@@ -1086,17 +1209,13 @@ conformément à l’art. 20, let. f, LEH;
 
 h.
 
-conclut les accords bilatéraux qui sont nécessaires pour permettre aux membres des missions diplomatiques, des missions permanentes ou autres représentations auprès des organisations intergouvernementales et des postes
+conclut les accords bilatéraux qui sont nécessaires pour permettre aux
+membres des missions diplomatiques, des missions permanentes ou autres
+représentations auprès des organisations intergouvernementales et des postes
 consulaires suisses à l’étranger de bénéficier des mêmes privilèges, immunités et facilités que ceux qui sont consentis aux représentations étrangères de
 même catégorie en Suisse.
 
 2 Le DFAE règle la répartition interne des compétences.
-
-15
-
-192.121
-
-Organisations internationales
 
 Chapitre 9
 
@@ -1113,26 +1232,21 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2008.
 
-16
-
-Ordonnance sur l'Etat hôte
+17
 
 192.121
+
+Organisations internationales
+
 Annexe
 (art. 31)
 
 Modification du droit en vigueur
 Les ordonnances mentionnées ci-après sont modifiées comme suit:
-…20
+…28
 
-20
-
-Les mod. peuvent être consultées au RO 2007 6657.
-
-17
-
-192.121
+28
 
 18
 
-Organisations internationales
+Les mod. peuvent être consultées au RO 2007 6657.
