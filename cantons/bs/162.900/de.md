@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "162.900"
 title: "Verordnung betreffend die Anstellung juristischer Volontäre in der Verwaltung und an den Gerichten des Kantons Basel-Stadt"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/14983/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/14985/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3554"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Volontärsverordnung
 
 Verordnung betreffend die Anstellung juristischer Volontäre
 in der Verwaltung und an den Gerichten des Kantons BaselStadt (Volontärsverordnung)
-Vom 19. April 1988 (Stand 1. Januar 2009)
+Vom 19. April 1988 (Stand 1. Januar 2016)
 Der Regierungsrat des Kantons Basel-Stadt,
 gestützt auf § 3 Abs. 1 des Personalgesetzes vom 17. November
 1999 1), 2)
@@ -136,26 +136,23 @@ vom 16. 9. 2003 (wirksam seit 21. 9. 2001).
 
 Volontärsverordnung
 
-§ 9.
+§ 9. 9)
 
 162.900
 
 Vorsorge
 
-Die Volontäre sind nach den Bestimmungen des Bundesgesetzes
-über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge
-vom 25. Juni 1982 (BVG) bei der Pensionskasse des Basler Staatspersonals zu versichern.
-1
-
 Diese Verordnung ist zu publizieren; sie wird rückwirkend auf den 1.
-April 1988 wirksam. 9) Gleichzeitig werden das Reglement über den
+April 1988 wirksam. 10) Gleichzeitig werden das Reglement über den
 Vorbereitungsdienst auf den Gerichten vom 10. Februar 1955 und das
 Reglement über den Vorbereitungsdienst beim Grundbuchamt und
 bei der Staatsanwaltschaft sowie bei andern staatlichen Verwaltungen
 vom 21. Juni 1927 aufgehoben.
 
-9)
-
+Aufgehoben am 22. Dezember 2015, wirksam seit 1. Januar 2016 (KB
+30.12.2015)
+10)
 Publiziert am 23. 4. 1988.
+9)
 
 3
