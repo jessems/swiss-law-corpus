@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/43/359_375_369"
 title: "Militärstrafgesetz vom 13. Juni 1927 (MStG)"
 short: "MStG"
 lang: "de"
-version: "2015-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/43/359_375_369/20150101/de/pdf-a/fedlex-data-admin-ch-eli-cc-43-359_375_369-20150101-de-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/43/359_375_369/20160101/de/pdf-a/fedlex-data-admin-ch-eli-cc-43-359_375_369-20160101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Militärstrafgesetz
 321.0
 
 (MStG)
-vom 13. Juni 1927 (Stand am 1. Januar 2015)
+vom 13. Juni 1927 (Stand am 1. Januar 2016)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 60 und 123 Absätze 1 und 3 der Bundesverfassung1,2
@@ -4941,18 +4941,14 @@ zu drei Jahren oder Geldstrafe erkannt werden.
 2. Handelt der Täter fahrlässig, so ist die Strafe Freiheitsstrafe bis zu
 drei Jahren oder Geldstrafe. In leichten Fällen erfolgt disziplinarische
 Bestrafung.
-Art. 167
+Art. 167220
 
 Verbreiten
 menschlicher
-Krankheiten220
+Krankheiten
 
-1. Wer vorsätzlich eine gefährliche übertragbare menschliche Krankheit verbreitet, wird mit Freiheitsstrafe bis zu fünf Jahren oder Geldstrafe nicht unter 30 Tagessätzen bestraft.
-Hat der Täter aus gemeiner Gesinnung gehandelt, so ist die Strafe
-Freiheitsstrafe von einem Jahr bis zu fünf Jahren.
-2. Handelt der Täter fahrlässig, so ist die Strafe Freiheitsstrafe bis zu
-drei Jahren oder Geldstrafe. In leichten Fällen erfolgt disziplinarische
-Bestrafung.
+Wer aus gemeiner Gesinnung eine gefährliche übertragbare menschliche Krankheit verbreitet, wird mit Freiheitsstrafe von einem bis zu
+fünf Jahren bestraft.
 Art. 168
 
 Verbreiten einer
@@ -4961,11 +4957,14 @@ Tierseuche221
 1. Wer vorsätzlich eine Seuche unter Haustieren verbreitet, wird mit
 Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.
 Hat der Täter aus gemeiner Gesinnung einen grossen Schaden verursacht, so ist die Strafe Freiheitsstrafe von einem Jahr bis zu fünf Jahren.
+2. Handelt der Täter fahrlässig, so ist die Strafe Freiheitsstrafe bis zu
+drei Jahren oder Geldstrafe. In leichten Fällen erfolgt disziplinarische
+Bestrafung.
 
 220
 
-Fassung gemäss Ziff. II 1 Abs. 25 des BG vom 21. März 2003, in Kraft seit 1. Jan. 2007
-(AS 2006 3389; BBl 1999 1979).
+Fassung gemäss Art. 86 Ziff. 2 des Epidemiengesetzes vom 28. Sept. 2012 , in Kraft seit
+1. Jan. 2016 (AS 2015 1435; BBl 2011 311).
 221 Fassung gemäss Ziff. II 1 Abs. 25 des BG vom 21. März 2003, in Kraft seit 1. Jan. 2007
 (AS 2006 3389; BBl 1999 1979).
 
@@ -4975,9 +4974,6 @@ Fassung gemäss Ziff. II 1 Abs. 25 des BG vom 21. März 2003, in Kraft seit 1. J
 
 Militärstrafgesetz
 
-2. Handelt der Täter fahrlässig, so ist die Strafe Freiheitsstrafe bis zu
-drei Jahren oder Geldstrafe. In leichten Fällen erfolgt disziplinarische
-Bestrafung.
 Art. 169
 1 Wer vorsätzlich das Trinkwasser für Menschen oder Haustiere mit
 Verunreinigung
@@ -6010,9 +6006,8 @@ gegenüber Offizieren sind der unmittelbar vorgesetzten Kommandostelle des straf
 
 Fünfter Abschnitt: Rechtsmittel249
 Art. 206
-Beschwerde1.
-Disziplinarinstanz
-beschwerde.
+1. Disziplinarbeschwerde.
+Beschwerdeinstanz
 
 249
 
@@ -6122,9 +6117,8 @@ für die Disziplinargerichtsbeschwerde sind anzugeben.
 5 Das Beschwerdeverfahren ist kostenlos.
 
 Art. 209
-Beschwerde2.
-Disziplinarinstanz
-gerichtsbeschwerde.
+2. Disziplinargerichtsbeschwerde.
+Beschwerdeinstanz
 
 1 Gegen Entscheide über Disziplinarbeschwerden, die auf Arrest oder
 
@@ -6193,10 +6187,9 @@ sinngemäss.
 7 Der Entscheid ist endgültig.
 
 Art. 211
-Fristen,
-Wieder3. Gemeinsame
-herstellung
+3. Gemeinsame
 Bestimmungen.
+Fristen, Wiederherstellung
 
 1 Die vom Gesetz bestimmten Fristen können nicht erstreckt werden.
 2 Bei der Berechnung von mehrtägigen Fristen für die Einreichung der
