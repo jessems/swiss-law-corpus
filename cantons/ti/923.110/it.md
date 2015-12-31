@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "923.110"
 title: "Regolamento di applicazione della Legge cantonale sulla pesca e sulla protezione dei pesci e dei gamberi indigeni"
 lang: "it"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/100047/it"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/100051/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19530"
 format: "pdf"
 ---
@@ -79,18 +79,19 @@ Lett. modificata dal R 4.11.2003; in vigore dal 1.1.2004 - BU 2003, 292.
 Nota marginale introdotta dal R 28.10.1997; in vigore dal 1.1.1998 - BU 1997, 567.
 2
 
-3Nei tratti di fiume elencati al cpv. 1 lett. a), b) e c) è vietato entrare in acqua dal 15 marzo al 30
-
-aprile.
-Orari di pesca
 7
+
+3…
+
+Orari di pesca
+8
 1La pesca è autorizzata durante gli orari seguenti:
 Art. 4
 dalle ore 06.00 alle 19.00 nel mese di marzo;
 dalle ore 05.00 alle 20.00 nel mese di aprile;
 dalle ore 04.00 alle 21.00 nei mesi di maggio, giugno e luglio;
 dalle ore 04.30 alle 20.30 nel mese di agosto;
-8
+9
 dalle ore 05.30 alle 19.00 nel mese di settembre.
 2Durante il periodo in cui vige l'ora estiva i summenzionati orari, d'inizio e termine di pesca, sono
 posticipati di un'ora.
@@ -101,7 +102,7 @@ Attrezzi di cattura permessi
 Art. 5
 gli attrezzi di pesca sono regolati negli allegati 1, 2 e 3 al presente regolamento.
 2Le patenti di tipo P1 danno diritto all’uso di tutti gli attrezzi indicati agli allegati 1 e 2; mentre le
-patenti di tipo P2 danno diritto all’uso di tutti gli attrezzi indicati agli allegati 1 e 2, fatta eccezione 9
+patenti di tipo P2 danno diritto all’uso di tutti gli attrezzi indicati agli allegati 1 e 2, fatta eccezione i
 per le reti volanti.
 3La patente di categoria D1 dà diritto all’uso dei seguenti attrezzi:
 –
@@ -132,15 +133,17 @@ f) l’uso di ami più piccoli del numero sette per la pesca con esche naturali;
 g) usare ami con più punte (ancoretta) fatta eccezione per la pesca con pesciolino naturale,
 artificiale e cucchiaino;
 
+h) usare ami muniti di ardiglione (ritegno), fatta eccezione per i laghi alpini e bacini vari
+indicati sulla cartina allegata alla patente ed elencati nel libretto di statistica nei quali
+è consentito l’ardiglione per le esche artificiali e per il pesciolino;17
+
 7
 
+Cpv. abrogato dal R 4.11.2015; in vigore dal 1.1.2016 - BU 2015, 495.
 Art. modificato dal R 19.12.2007; in vigore dal 1.1.2008 - BU 2007, 732; precedenti modifiche: BU
 1997, 567.
-8
-Cpv. modificato dal R 14.10.2014; in vigore dal 1.1.2015 - BU 2014, 570.
 9
-Cpv. modificato dal R 19.10.2010; in vigore dal 1.1.2011 - BU 2010, 424; precedenti modifiche: BU
-2004, 354; BU 2005, 369; BU 2007, 732.
+Cpv. modificato dal R 14.10.2014; in vigore dal 1.1.2015 - BU 2014, 570.
 10
 Cpv. modificato dal R 14.10.2014; in vigore dal 1.1.2015 - BU 2014, 570.
 11
@@ -156,10 +159,8 @@ Cpv. modificato dal R 16.10.2001; in vigore dal 21.12.2001 - BU 2001, 405.
 Cpv. abrogato dal R 16.10.2001; in vigore dal 21.12.2001 - BU 2001, 405.
 16
 Art. modificato dal R 11.11.1998; in vigore dal 1.1.1999 - BU 1999, 5.
+8
 
-h) usare ami muniti di ardiglione (ritegno), fatta eccezione per i laghi alpini e bacini vari
-indicati sulla cartina allegata alla patente ed elencati nel libretto di statistica nei quali
-è consentito l’ardiglione per le esche artificiali e per il pesciolino;17
 i)
 usare l’attrezzo denominato “cane”, eccezion fatta per i laghi alpini a contare dal 1° luglio;
 l)
@@ -198,11 +199,13 @@ Art. 8
 nell'apposito libretto il pescato giornaliero come pure le giornate di pesca senza catture.
 2I detentori di patenti del tipo D e T, nonché i minori di 14 anni e i motulesi su sedie a rotelle,
 devono iscrivere con inchiostro indelebile nell’apposito libretto:
-a) all’inizio dell’attività, la data della giornata di pesca ed il relativo settore;
-b) al termine di ogni battuta prima di lasciare il luogo di pesca, ogni cattura effettuata nei corsi
-d’acqua, bacini e laghi alpini;
-c) prima dello sbarco, rispettivamente al termine della battuta di pesca dalla riva, le catture
-effettuate nei laghi Verbano e Ceresio.22
+a) all’inizio dell’attività, la data della giornata di pesca e il relativo settore;
+b) al più tardi al termine di ogni battuta prima di lasciare il luogo di pesca, ogni pesce trattenuto
+nei corsi d’acqua, bacini e laghi alpini e ogni esemplare di trota marmorata e di temolo
+catturato accidentalmente e poi rilasciato;
+c) prima dello sbarco, rispettivamente al termine della battuta di pesca dalla riva, i pesci
+22
+trattenuti nei laghi Verbano e Ceresio.
 3Le registrazioni sono da eseguire secondo le modalità fissate dall’Ufficio.
 4I libretti di statistica devono essere inviati all'Ufficio entro il 15 gennaio dell'anno successivo.
 Gare di pesca
@@ -215,31 +218,23 @@ b) definizione del campo di gara;
 c) numero previsto di partecipanti;
 d) orari;
 e) tipo di pasturazione e quantitativi previsti.
+3L'autorizzazione viene negata in particolare nei seguenti casi:
+a) documentazione incompleta;
+b) assenza di garanzie di corretto svolgimento;
 17
 
 Lett. modificata dal R 14.10.2014; in vigore dal 1.1.2015 - BU 2014, 570; precedente modifica: BU
 2008, 685.
-18
-Lett. modificata dal R 19.12.2007; in vigore dal 1.1.2008 - BU 2007, 732.
-19
-Lett. introdotta dal R 16.10.2001; in vigore dal 21.12.2001 - BU 2001, 405.
-20
-Cpv. modificato dal R 9.11.2011; in vigore dal 1.1.2012 - BU 2011, 543.
-21
-Cpv. modificato dal R 24.10.2006; in vigore dal 1.1.2007 - BU 2006, 457.
-22
-Cpv. modificato dal R 14.10.2014; in vigore dal 1.1.2015 - BU 2014, 570; precedenti modifiche: BU
-1997, 567; BU 2006, 457; BU 2009, 548; BU 2013, 429.
+18 Lett. modificata dal R 19.12.2007; in vigore dal 1.1.2008 - BU 2007, 732.
+19 Lett. introdotta dal R 16.10.2001; in vigore dal 21.12.2001 - BU 2001, 405.
+20 Cpv. modificato dal R 9.11.2011; in vigore dal 1.1.2012 - BU 2011, 543.
+21 Cpv. modificato dal R 24.10.2006; in vigore dal 1.1.2007 - BU 2006, 457.
+22 Cpv. modificato dal R 4.11.2015; in vigore dal 1.1.2016 - BU 2015, 495; precedenti modifiche: BU
+1997, 567; BU 2006, 457; BU 2009, 598; BU 2013, 429; BU 2014, 570.
 
-3L'autorizzazione viene negata in particolare nei seguenti casi:
-
-a)
-b)
 c)
 d)
 
-documentazione incompleta;
-assenza di garanzie di corretto svolgimento;
 contrasto con la legislazione sulla pesca e sulla protezione delle acque;
 l'organizzatore non può garantire lo smercio del pesce catturato o l'eliminazione del pesce
 non commerciabile.
@@ -294,6 +289,10 @@ breve durata, direttamente all’Ufficio.
 6L’istanza di rilascio revoca la patente ottenuta in contrasto ai disposti dell’art. 15 della Legge
 cantonale sulla pesca.
 Rendiconti annuali
+32
+1I Comuni trasmettono all’Ufficio, entro il 1° novembre di ogni anno, i rendiconti
+Art. 13
+concernenti le patenti di pesca e i libretti di statistica rilasciati nel rispettivo Comune.
 23
 
 Cpv. modificato dal R 28.10.1997; in vigore dal 1.1.1998 - BU 1997, 567.
@@ -313,16 +312,13 @@ Cpv. modificato dal R 15.11.2005; in vigore dal 1.1.2006 - BU 2005, 370.
 Cpv. modificato dal R 9.12.2009; in vigore dal 1.1.2010 - BU 2009, 548.
 31
 Cpv. modificato dal R 9.12.2009; in vigore dal 1.1.2010 - BU 2009, 548.
+32
+Art. modificato dal R 9.12.2009; in vigore dal 1.1.2010 - BU 2009, 548.
 24
 
-32
-
-1I Comuni trasmettono all’Ufficio, entro il 1° novembre di ogni anno, i rendiconti
-Art. 13
-concernenti le patenti di pesca e i libretti di statistica rilasciati nel rispettivo Comune.
 2Essi sono tenuti a conservare per un periodo minimo di 5 anni tutti i documenti relativi al rilascio
-delle patenti e dei libretti di statistica.
 
+delle patenti e dei libretti di statistica.
 Condizioni particolari per il rilascio delle
 patenti di tipo P
 33
@@ -375,10 +371,11 @@ Rimborso della patente
 Art. 17
 La tassa delle patenti di tipo P può essere rimborsata in caso di decesso o malattia
 grave del titolare, previa richiesta all'Ufficio entro tre mesi dalla data di rilascio.
+TITOLO IV
+Fondo per la fauna ittica e la pesca
+Amministrazione del Fondo
+33
 
-32
-
-Art. modificato dal R 9.12.2009; in vigore dal 1.1.2010 - BU 2009, 548.
 Art. modificato dal R 19.12.2007; in vigore dal 1.1.2008 - BU 2007, 732; precedenti modifiche: BU
 2003, 292; BU 2006, 457.
 34
@@ -396,15 +393,12 @@ Cpv. modificato dal R 9.12.2009; in vigore dal 1.1.2010 - BU 2009, 548.
 Nota marginale modificata dal R 9.12.2009; in vigore dal 1.1.2010 - BU 2009, 548.
 40
 Art. modificato dal R 9.12.2009; in vigore dal 1.1.2010 - BU 2009, 548.
-33
 
-TITOLO IV
-Fondo per la fauna ittica e la pesca
-Amministrazione del Fondo
 1L'Ufficio amministra il Fondo per la fauna ittica e la pesca.
 Art. 18
 2L'Ufficio concede finanziamenti o sussidi fino a fr. 10’000.--; la Divisione dell'ambiente fino a fr.
 50’000.--.
+
 TITOLO V
 Protezione e valorizzazione
 Zone di protezione
@@ -465,8 +459,8 @@ Cpv. abrogato dal R 28.10.1997; in vigore dal 1.1.1998 - BU 1997, 567.
 44
 Cpv. modificato dal R 9.11.1999; in vigore dal 1.1.2000 - BU 1999, 366.
 45
-Cpv. modificato dal R 14.10.2008; in vigore dal 1.1.2009 - BU 2008, 685; precedente modifica: BU
-1999, 366.
+Cpv. modificato dal R 14.10.2008; in vigore dal 1.1.2009 - BU 2008, 685; precedente
+modifica: BU 1999, 366.
 42
 
 46
@@ -479,29 +473,29 @@ trota fario
 cm 24
 
 trota lacustre
-trota mormorata
-
-cm 40
-specie protetta
-nei corsi d’acqua
-cm 22
-cm 22
-
+trota marmorata
 trota iridea
-salmerino
-fontinalis
+salmerino fontinalis
 salmerino alpino
 
+cm 40
+specie protetta nei
+corsi d’acqua
+cm 22
+cm 22
 cm 0
 
 salmerino
-namaycush (trota
-canadese)
+namaycush
+(trota canadese)
 temolo
 coregone
 pesce persico
 
 cm 28
+specie protetta
+cm 30
+cm 18
 
 anguilla
 luccio
@@ -509,37 +503,42 @@ luccio
 specie protetta
 cm 45
 
-specie protetta
-cm 30
-cm 18
+ad eccezione del fiume Ticino dalla
+confluenza del canale di scarico della
+centrale AET di Personico alla foce,
+nonché del fiume Moesa, dove vige la
+misura minima di 30 cm
 
-ad eccezione del fiume Ticino dalla confluenza
-del canale di scarico della centrale AET di
-Personico alla foce, nonché del fiume Moesa,
-dove vige la misura minima di 30 cm
+ad eccezione dei laghi Cadagno,
+Gottardo, Gottardo Pompe, Naret
+Grande, Ritom, Rodont (San Carlo),
+Tom e Tremorgio, dove vige la misura
+minima di cm 24
 
-ad eccezione dei laghi Cadagno, Gottardo,
-Gottardo Pompe, Naret Grande, Ritom, Rodont
-(San Carlo), Tom e Tremorgio, dove vige la
-misura minima di cm 24
-
-ad eccezione del lago di Vogorno, dove vige la
-misura minima di cm 15
+ad eccezione del lago di Vogorno,
+dove vige la misura minima di cm 15
 
 2Nell’esercizio della pesca è vietato avere con sé pesci di lunghezze inferiori a quelle minime
 
 previste per le relative specie nelle acque in cui si svolge la battuta di pesca. È pure vietato farne
 uso quale esca.
-3Per le trote e i salmerini è consentita la cattura di un numero complessivo massimo di 12
-esemplari per giornata. Alla cattura del dodicesimo esemplare, il pescatore deve sospendere ogni
-attività di pesca. Non è consentito rilasciare pesci trattenuti vivi negli appositi contenitori allo scopo
-di catturarne altri. Nel calcolo non vengono computati i salmerini alpini di lunghezza inferiore ai 24
-cm catturati nei laghi in cui vige la misura minima di 0 cm. Se trattenuti, essi devono comunque
+3Nei corsi d’acqua è consentita la cattura giornaliera massima complessiva di 10 esemplari tra
+trote e salmerini.
+Nei bacini e laghi alpini vari, numerati sulla cartina allegata alla patente ed elencati nel libretto di
+statistica, è consentita la cattura giornaliera massima complessiva di 12 esemplari tra trote e
+salmerini. Nel calcolo non vengono computati i salmerini alpini di lunghezza inferiore ai 24 cm
+catturati nei laghi in cui vige la misura minima di 0 cm. Se trattenuti, essi devono comunque
 essere iscritti nella statistica.
-4Nei corsi d’acqua la trota marmorata è considerata specie protetta e gli esemplari di qualsiasi
-taglia catturati devono essere rilasciati con la massima cura. Le catture devono comunque essere
-segnalate nella statistica di pesca secondo le modalità indicate nella stessa.
-5Nei laghi Verbano e Ceresio e nel fiume Tresa valgono le disposizioni previste dagli allegati 1, 2 e
+Nel caso in cui si peschi durante la stessa giornata sia in corsi d’acqua che in bacini o laghi alpini,
+il numero complessivo massimo di catture tra trote e salmerini è di 12 esemplari, dei quali al
+massimo 10 catturati nei corsi d’acqua.
+Il pescatore deve sospendere l’attività di pesca in uno di questi due ambienti al raggiungimento
+della rispettiva quota massima giornaliera.
+4Durante l’esercizio della pesca nei corsi d’acqua un pescatore non può avere con sé più di 10
+salmonidi.
+5Non è consentito rilasciare pesci trattenuti vivi negli appositi contenitori allo scopo di catturarne
+altri.
+6Nei laghi Verbano e Ceresio e nel fiume Tresa valgono le disposizioni previste dagli allegati 1, 2 e
 3.
 Uso e commercio di pesci da esca
 47
@@ -555,28 +554,26 @@ b) nei laghi alpini e bacini vari indicati sulla cartina allegata alla patente e
 libretto di statistica, unicamente laddove l’uso del pesciolino morto è reso
 impraticabile dalla presenza di ostacoli sommersi quali vegetazione acquatica,
 legname, sassaie;
-c) a condizione che vengano innescati solo per la bocca.48
+46
+
+Art. modificato dal R 4.11.2015; in vigore dal 1.1.2016 - BU 2015, 495; precedenti modifiche: BU
+1997, 567; BU 1999, 5; BU 2001, 405; BU 2002, 23; BU 2004, 352; BU 2004, 376; BU 2005, 370; BU
+2006, 457; BU 2007, 372; BU 2011, 543; BU 2012, 497; BU 2014, 570.
+47
+Art. modificato dal R 9.11.2011; in vigore dal 1.1.2012 - BU 2011, 543; precedenti modifiche: BU
+2004, 354; BU 2005, 370.
+
+c)
+
+a condizione che vengano innescati solo per la bocca.48
+
 Ripopolamenti
 1L’Ufficio allestisce i piani di ripopolamento sulla base dei rilevamenti della popolazione
 Art. 24
 ittica e della statistica di pesca, nonché emana le direttive in merito alle attività delle piscicolture
 49
 che producono materiale da ripopolamento.
-46
-
-Art. modificato dal R 14.10.2014; in vigore dal 1.1.2015 - BU 2014, 570; precedenti modifiche: BU
-1997, 567; BU 1999, 5; BU 2001, 405; BU 2002, 23; BU 2004, 352; BU 2004, 376; BU 2005, 370; BU
-2006, 457; BU 2007, 732; BU 2011, 543; BU 2012, 497.
-47
-Art. modificato dal R 9.11.2011; in vigore dal 1.1.2012 - BU 2011, 543; precedenti modifiche: BU
-2004, 354; BU 2005, 370.
-48
-Cpv. modificato dal R 14.10.2014; in vigore dal 1.1.2015 - BU 2014, 570.
-49
-Cpv. modificato dal R 26.10.2004; in vigore dal 1.1.2005 - BU 2004, 380.
-
 2Ogni immissione di pesci o gamberi nelle acque libere o con esse comunicanti deve essere
-
 autorizzata dall'Ufficio.
 3Le immissioni devono avvenire alla presenza di un rappresentante designato dall'Ufficio che
 redige un rapporto di semina.
@@ -626,20 +623,25 @@ conto di un’equa rappresentanza delle cerchie interessate. Essa è presieduta 
 Dipartimento del territorio.
 2Ogni qualvolta le circostanze lo esigano, alle riunioni della Commissione possono essere
 convocati esperti.
-3La Commissione si riunisce almeno una volta all'anno.
-TITOLO VII
-Disposizioni varie, penali e rimedi giuridici
+48
 
-Reati
-
+Cpv. modificato dal R 14.10.2014; in vigore dal 1.1.2015 - BU 2014, 570.
+Cpv. modificato dal R 26.10.2004; in vigore dal 1.1.2005 - BU 2004, 380.
 50
-
 Art. modificato dal R 14.10.2008; in vigore dal 1.1.2009 - BU 2008, 685; precedente modifica: BU
 1999, 5.
 51
 Art. introdotto dal R 4.11.2003; in vigore dal 1.1.2004 - BU 2003, 292.
 52
 Cpv. modificato dal R 26.10.2004; in vigore dal 1.1.2005 - BU 2004, 380.
+49
+
+3La Commissione si riunisce almeno una volta all'anno.
+
+TITOLO VII
+Disposizioni varie, penali e rimedi giuridici
+
+Reati
 
 53
 
@@ -681,65 +683,59 @@ Art. 1
 1Periodi di divieto e lunghezze minime60
 
 Specie
-Periodo di divieto
-Lunghezza minima
 Trota(3)
-dal 26 settembre al 20 dicembre
-40 cm
 Salmerino(3)
-dal 15 novembre al 24 gennaio
-25 cm
 Coregone lavarello(3)
-dal 15 novembre al 24 gennaio
-30 cm
 Coregone bondella(3)
-dal 15 novembre al 24 gennaio
-25 cm
 Temolo
-specie protetta
-(3)
-Luccio
-dal 15 marzo al 30 aprile
-45 cm
+Luccio(3)
 Pesce persico(3)
-dal 1° aprile al 31 maggio
-18 cm
 Persico trota(2)
-dal 1° maggio al 30 giugno
-20 cm
 Lucioperca(3)
-dal 1° aprile al 31 maggio
-40 cm
 Carpa
-dal 1° giugno al 30 giugno
-30 cm
 Agone(1)
-dal 15 maggio al 15 giugno
-20 cm
 Tinca
-dal 1° giugno al 30 giugno
-25 cm
 Anguilla
-specie protetta
 Alborella
-specie protetta
 Pigo
-specie protetta
 Barbo
-dal 15 maggio al 15 giugno
-nessuna
 Gambero indigeno
-specie protetta
-(1) La pesca con reti dell’agone è vietata. Gli agoni accidentalmente
-
-catturati da
-pescatori con reti devono essere consegnati al Centro di raccolta carcasse a
-Giubiasco, secondo le indicazioni del Veterinario cantonale, per la loro distruzione. Il
-consumo degli agoni catturati dai pescatori dilettanti deve attenersi alle disposizioni
-emanate dal Laboratorio cantonale. Il commercio di agoni catturati nel Verbano è
-vietato.
 
 53
+
+Periodo di divieto
+dal 26 settembre al 20 dicembre
+dal 15 novembre al 24 gennaio
+dal 15 novembre al 24 gennaio
+dal 15 novembre al 24 gennaio
+specie protetta
+dal 15 marzo al 30 aprile
+dal 1° aprile al 31 maggio
+dal 1° maggio al 30 giugno
+dal 1° aprile al 31 maggio
+dal 1° giugno al 30 giugno
+dal 15 maggio al 15 giugno
+dal 1° giugno al 30 giugno
+specie protetta
+specie protetta
+specie protetta
+dal 15 maggio al 15 giugno
+specie protetta
+
+Lunghezza minima
+40 cm
+25 cm
+30 cm
+25 cm
+45 cm
+18 cm
+20 cm
+40 cm
+30 cm
+20 cm
+25 cm
+
+nessuna
 
 Art. modificato dal R 23.12.2014; in vigore dal 1.1.2015 - BU 2014, 597.
 Art. modificato dal R 18.2.2014; in vigore dal 1.3.2014 - BU 2014, 120.
@@ -761,6 +757,8 @@ Cpv. modificato dal R 14.10.2014; in vigore dal 1.1.2015 - BU 2014, 570; precede
 2011, 543; BU 2012, 497; BU 2013, 429.
 54
 
+(1)
+
 (2)
 (3)
 
@@ -769,6 +767,12 @@ Cpv. modificato dal R 14.10.2014; in vigore dal 1.1.2015 - BU 2014, 570; precede
 –
 –
 
+La pesca con reti dell’agone è vietata. Gli agoni accidentalmente catturati da
+pescatori con reti devono essere consegnati al Centro di raccolta carcasse a
+Giubiasco, secondo le indicazioni del Veterinario cantonale, per la loro distruzione. Il
+consumo degli agoni catturati dai pescatori dilettanti deve attenersi alle disposizioni
+emanate dal Laboratorio cantonale. Il commercio di agoni catturati nel Verbano è
+vietato.
 I persici trota di misura catturati devono essere uccisi prima di lasciare il luogo di
 cattura.
 Ai titolari di patenti tipo D e T è consentita la cattura giornaliera di un massimo di:
@@ -834,6 +838,11 @@ posa a partire dalle ore 15.30; levata entro le ore 09.30, fatta eccezione per l
 tramagli che possono essere posati e levati senza limitazione di orario nei giorni feriali, escluso il
 sabato. La posa non può comunque avvenire nello stesso luogo della levata che va effettuata
 quotidianamente.
+61
+
+Art. modificato dal R 14.10.2014; in vigore dal 1.1.2015 - BU 2014, 570; precedenti modifiche: BU
+2007, 732; BU 2013, 429.
+
 4Durante il periodo in cui vige l’ora estiva gli orari indicati sono posticipati di un’ora.
 
 Attrezzi di pesca consentiti
@@ -842,11 +851,6 @@ Art. 3
 2L’uso del pesciolino vivo da esca è consentito unicamente per gli attrezzi delle categorie traina e
 62
 canna, con modalità che non pregiudichino il movimento del pesciolino.
-
-61
-
-Art. modificato dal R 14.10.2014; in vigore dal 1.1.2015 - BU 2014, 570; precedenti modifiche: BU
-2007, 732; BU 2013, 429.
 
 Controllo e segnalazione degli attrezzi di pesca
 63
@@ -879,44 +883,35 @@ Ausiliari
 Art. 5
 Nell’esercizio della pesca con reti o con attrezzi della categoria traina il pescatore può
 farsi aiutare da un’altra persona senza patenti.
-
 Attrezzi e sistemi vietati
 66
-
 Art. 6
 Nel lago Maggiore è vietato fare uso di attrezzi e sistemi non consentiti nel presente
 allegato; in particolare è vietato:
-
 –
-
+l’uso di attrezzi o sistemi per infilzare il pesce, compresa la cosiddetta pesca a strappo. In
+particolare è vietato l’uso di esche del tipo «cosacco» o «ciuffo» se non con una sola
+ancoretta montata in coda di dimensioni non eccedenti i 10 mm dalle punte al gambo degli
+ami;
 –
+l’uso di ami muniti di ardiglione, fatta eccezione per gli attrezzi delle categorie traina e canna;
 –
-–
-–
-–
-–
-
-–
-
-l’uso di attrezzi o sistemi per infilzare il pesce, compresa la cosiddetta pesca a
-strappo. In particolare è vietato l’uso di esche del tipo «cosacco» o «ciuffo» se non
-con una sola ancoretta montata in coda di dimensioni non eccedenti i 10 mm dalle
-punte al gambo degli ami;
-l’uso di ami muniti di ardiglione, fatta eccezione per gli attrezzi delle categorie traina e
-canna;
 la pesca subacquea;
-l’uso di apparecchi e sistemi per lo stordimento e l’uccisione in acqua di pesci o
-gamberi;
+–
+l’uso di apparecchi e sistemi per lo stordimento e l’uccisione in acqua di pesci o gamberi;
+–
 lasciare incustodita la canna da pesca con la lenza gettata nell’acqua;
+–
 tagliare la testa e la pinna caudale ai pesci catturati prima di giungere all’abitazione;
-posare qualsiasi tipo di rete nelle acque interne ai porti, alle darsene e ai pontili
-d’attracco quando questi siano disposti in modo da racchiudere, anche solo
-superficialmente, uno specchio d’acqua con un unico lato libero a lago. Inoltre dai
-seguenti porti deve essere mantenuta una distanza minima di 50 m: Ascona
-(Patriziale), Brissago, Mappo, Porto Ronco;
-avere con sé pesci sottomisura, fatta eccezione per quanto previsto dall’art. 21 cpv.
-4. È pure vietato farne uso quale esca.
-
+–
+posare qualsiasi tipo di rete nelle acque interne ai porti, alle darsene e ai pontili d’attracco
+quando questi siano disposti in modo da racchiudere, anche solo superficialmente, uno
+specchio d’acqua con un unico lato libero a lago. Inoltre dai seguenti porti deve essere
+mantenuta una distanza minima di 50 m: Ascona (Patriziale), Brissago (Porto Resiga),
+Mappo, Porto Ronco (Crodolo);
+–
+avere con sé pesci sottomisura, fatta eccezione per quanto previsto dall’art. 21 cpv. 4. È pure
+vietato farne uso quale esca.
 Tabella 1:
 
 62
@@ -935,11 +930,8 @@ Cpv. modificato dal R 19.12.2007; in vigore dal 1.1.2008 - BU 2007, 732.
 65
 Art. modificato dal R 22.10.2013; in vigore dal 1.1.2014 - BU 2013, 429.
 66
-Art. modificato dal R 14.10.2014; in vigore dal 1.1.2015 - BU 2014, 570; precedenti modifiche: BU
-2007, 732; BU 2008, 685; BU 2012, 497; BU 2013, 429.
-67
-Tabella modificata dal R 14.10.2014; in vigore dal 1.1.2015 - BU 2014, 570; precedenti modifiche: BU
-2007, 732; BU 2008, 239; BU 2009, 186; BU 2009, 548; BU 2010, 424; BU 2011, 543; BU 2012, 497.
+Art. modificato dal R 4.11.2015; in vigore dal 1.1.2016 - BU 2015, 495; precendenti modifiche: BU
+2007, 792; BU 2008, 685; BU 2012, 497; BU 2013, 429; BU 2014, 570.
 
 Allegato 1: art. 3
 Attrezzo
@@ -1145,11 +1137,16 @@ Specie varie
 Diametro massimo Proibito durante il divieto del luccio,
 0,8 m
 della tinca, della carpa e del pesce
-persico.
 
 5. Bertovelli
 Bertovello
 
+67
+
+Tabella modificata dal R 14.10.2014; in vigore dal 1.1.2015 - BU 2014, 570; precedenti modifiche: BU
+2007, 732; BU 2008, 239; BU 2009, 186; BU 2009, 548; BU 2010, 424; BU 2011, 543; BU 2012, 497.
+
+persico.
 (1)
 
 Nel rispetto del limite massimo di lunghezza di ciascun attrezzo, ciascun pescatore
@@ -1257,7 +1254,6 @@ Salmerino(2)
 Coregone(2)
 Luccio(2)
 Pesce persico(2)
-Persico trota(1)
 68
 
 Periodo di divieto
@@ -1266,7 +1262,6 @@ dal 15 novembre al 24 gennaio
 dal 15 novembre al 24 gennaio
 dal 15 marzo al 30 aprile
 dal 1° aprile al 31 maggio
-dal 1° maggio al 30 giugno
 
 Lunghezza minima
 40 cm
@@ -1274,7 +1269,6 @@ Lunghezza minima
 30 cm
 45 cm
 18 cm
-20 cm
 
 Allegato modificato dal R 9.12.2009; in vigore dal 1.1.2010 - BU 2009, 548; precedenti modifiche: BU
 1999, 366; BU 2003, 292; BU 2004, 354 e 380; BU 2005, 379; 2006, 459 e 478.
@@ -1284,6 +1278,9 @@ Art. modificato dal R 24.10.2012; in vigore dal 1.1.2013 - BU 2012, 497.
 Cpv. modificato dal R 14.10.2014; in vigore dal 1.1.2015 - BU 2014, 570; precedente modifica: BU
 2013, 429.
 
+Persico trota(1)
+dal 1° maggio al 30 giugno
+20 cm
 Lucioperca(2)
 dal 1° aprile al 31 maggio
 40 cm
@@ -1371,18 +1368,16 @@ sabato. La posa non può comunque avvenire nello stesso luogo della levata che v
 quotidianamente.
 4Durante il periodo in cui vige l’ora estiva gli orari indicati sono posticipati di un’ora.
 Attrezzi di pesca consentiti
-1Gli attrezzi di pesca consentiti sono elencati nella tabella 1.
-Art. 3
 71
 
 Art. modificato dal R 14.10.2014; in vigore dal 1.1.2015 - BU 2014, 570; precedenti modifiche: BU
 2007, 732; BU 2013, 429.
 
+1Gli attrezzi di pesca consentiti sono elencati nella tabella 1.
+Art. 3
 2L’uso del pesciolino vivo da esca è consentito unicamente per gli attrezzi delle categorie traina e
-
-canna, con modalità che non pregiudichino il movimento del pesciolino.
-
 72
+canna, con modalità che non pregiudichino il movimento del pesciolino.
 
 Controllo e segnalazione degli attrezzi di pesca
 73
@@ -1443,6 +1438,8 @@ Tabella 3: Attrezzi professionali consentiti nelle acque del Lago di Lugano (Cer
 Allegato 2: art 3
 Attrezzo
 
+72
+
 Specie di riferimento Maglia
 minima
 
@@ -1455,9 +1452,6 @@ massima
 Limitazioni stagionali e altre
 prescrizioni
 
-1. Reti volanti(1)
-72
-
 Cpv. modificato dal R 14.10.2014; in vigore dal 1.1.2015 - BU 2014, 570; precedente modifica: BU
 2013, 429.
 73
@@ -1469,6 +1463,7 @@ Art. modificato dal R 22.10.2013; in vigore dal 1.1.2014 - BU 2013, 429.
 Art. modificato dal R 14.10.2014; in vigore dal 1.1.2015 - BU 2014, 570; precedenti modifiche: BU
 2007, 732; BU 2008, 685; BU 2012, 497; BU 2013, 429.
 
+1. Reti volanti(1)
 1.1
 
 Riadaresc
@@ -1770,7 +1765,6 @@ Ponte Tresa fino a monte dello sbarramento di regolazione delle acque nella stes
 per i mesi da marzo a settembre, quelli previsti dall’art. 4 cpv. 1 del Regolamento;
 per i mesi da ottobre a febbraio, dalle ore 08.00 alle ore 17.00.
 3Durante il periodo in cui vige l’ora estiva, gli orari indicati sono posticipati di un’ora.
-
 76
 
 Allegato modificato dal R 15.11.2005; in vigore dal 1.1.2006 - BU 2005, 384; precedenti modifiche: BU
@@ -1887,3 +1881,9 @@ Disposizioni finali
 Art. 8
 Per quanto non esplicitamente indicato, valgono le norme contenute nella Convenzione
 per la pesca nelle acque italo-svizzere del 19 marzo 1986 e nel Regolamento.
+
+i
+
+Cpv. modificato dal R 19.10.2010; in vigore dal 1.1.2011 - BU 2010, 424; precedenti modifiche: BU
+2004, 354; BU 2005, 369; BU 2007, 732.
+i
