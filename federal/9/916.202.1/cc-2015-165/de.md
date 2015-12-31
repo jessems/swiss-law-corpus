@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/165"
 title: "Verordnung des BLW vom 13. März 2015 über die vorübergehenden Pflanzenschutzmassnahmen (VvPM)"
 short: "VvPM"
 lang: "de"
-version: "2015-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/165/20150701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-165-20150701-de-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/165/20160101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-165-20160101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung des BLW
 über die vorübergehenden Pflanzenschutzmassnahmen
 (VvPM)
-vom 13. März 2015 (Stand am 1. Juli 2015)
+vom 13. März 2015 (Stand am 1. Januar 2016)
 
 Das Bundesamt für Landwirtschaft (BLW),
 gestützt auf die Artikel 12 Absatz 1 und 52 Absatz 6 der Pflanzenschutzverordnung
@@ -130,6 +130,7 @@ Bei den Pflanzen muss es sich um auf natürliche oder künstliche Weise
 kleinwüchsig gehaltene Pflanzen der Gattungen Chamaecyparis Spach,
 Juniperus L. handeln oder im Falle von Pinus L. entweder um Wurzelschösslinge der Art Pinus parviflora Sieb. & Zucc. (Pinus pentaphylla
 Mayr) oder um Edelreiser dieser Art handeln, die auf eine Unterlage einer
+
 3
 
 916.202.1
@@ -1432,6 +1433,14 @@ Einfuhr gemäss Abschnitt I Teil A Punkt 1 erfüllen.
 
 PSV begleitet sind, aus welchem hervor geht, dass sie einer vollständigen phytosanitären Kontrolle in einem EU-Mitgliedstaat unterzogen worden sind, müssen Kartoffelknollen aus Drittstaaten beim Eingang in die Schweiz vom EPSD gemäss
 Abschnitt I Teil A Punkt 5 der Anlage kontrolliert und freigegeben werden.
+IV
+1 Kartoffelknollen, die aus abgegrenzten Gebieten innerhalb der Schweiz gemäss
+
+Kapitel VII oder innerhalb der EU gemäss Durchführungsbeschluss 2012/270/EU13
+
+13
+
+Durchführungsbeschluss der Kommission vom 16. Mai 2012 über Dringlichkeitsmassnahmen zum Schutz der Union gegen die Einschleppung und Ausbreitung von Epitrix
 
 29
 
@@ -1439,10 +1448,6 @@ Abschnitt I Teil A Punkt 5 der Anlage kontrolliert und freigegeben werden.
 
 Landwirtschaftliche Produktion
 
-IV
-1 Kartoffelknollen, die aus abgegrenzten Gebieten innerhalb der Schweiz gemäss
-
-Kapitel VII oder innerhalb der EU gemäss Durchführungsbeschluss 2012/270/EU13
 stammen und die innerhalb dieser Gebiete oder in den in Kapitel VI genannten
 Anlagen verpackt wurden, dürfen nur dann in Verkehr gebracht werden, wenn sie
 die Bedingungen in Abschnitt I Teil B Punkt 1 der Anlage erfüllen.
@@ -1482,25 +1487,22 @@ verlassen.
 
 2 Die kantonalen Pflanzenschutzdienste stellen sicher, dass die in der Verpackungs-
 
-anlage gemäss Kapitel IV Absatz 2 für die Kartoffelknollen gemäss Absatz 1 ver13
-
-30
-
-Durchführungsbeschluss der Kommission vom 16. Mai 2012 über Dringlichkeitsmassnahmen zum Schutz der Union gegen die Einschleppung und Ausbreitung von Epitrix
-cucumeris (Harris), Epitrix similaris (Gentner), Epitrix subcrinita (Lec.) und Epitrix
-tuberis (Gentner), ABl. L 132 vom 23.5.2012, S. 18.
-
-Vorübergehenden Pflanzenschutzmassnahmen. V des BLW
-
-916.202.1
-
-wendeten Maschinen nach jeder Nutzung auf geeignete Weise dekontaminiert und
+anlage gemäss Kapitel IV Absatz 2 für die Kartoffelknollen gemäss Absatz 1 verwendeten Maschinen nach jeder Nutzung auf geeignete Weise dekontaminiert und
 gereinigt werden.
 3 Die kantonalen Pflanzenschutzdienste stellen sicher, dass die Bodenabfälle oder
 
 sonstigen Abfälle, die aufgrund der Erfüllung der Anforderungen gemäss Kapitel IV
 Absatz 1 und der Absätze 1 und 2 des vorliegenden Kapitels anfallen, so entsorgt
 werden, dass gewährleistet ist, dass sich die spezifizierten Organismen nicht ausserhalb eines abgegrenzten Gebiets ansiedeln oder ausbreiten können.
+cucumeris (Harris), Epitrix similaris (Gentner), Epitrix subcrinita (Lec.) und Epitrix
+tuberis (Gentner), ABl. L 132 vom 23.5.2012, S. 18.
+
+30
+
+Vorübergehenden Pflanzenschutzmassnahmen. V des BLW
+
+916.202.1
+
 VI
 Ausserhalb der betreffenden abgegrenzten Gebiete gelegene Verpackungsanlagen
 gemäss Kapitel IV Absatz 2, die für Kartoffelknollen aus diesen Gebieten eingesetzt
@@ -1540,12 +1542,6 @@ von Absatz 1, so übermittelt er dem EPSD unverzüglich alle relevanten Angaben
 über das oder die abgegrenzten Gebiete, entsprechende geografische Hinweise und
 kartografisches Material sowie eine Beschreibung der in diesen abgegrenzten Gebieten ergriffenen Massnahmen.
 
-31
-
-916.202.1
-
-Landwirtschaftliche Produktion
-
 Anlage zu Abschnitt 5
 I.
 Importe aus Drittstaaten und Inverkehrbringen
@@ -1557,9 +1553,14 @@ aus Drittstaaten
 Unbeschadet der Bestimmungen nach Artikel 7 Absätze 1, 2 und 3, Artikel 9
 Absätze 1, 2 und 4 und Artikel 16 Absatz 1 PSV muss Kartoffelknollen aus
 Drittstaaten, in denen einer oder mehrere der spezifizierten Organismen bekanntermassen auftritt bzw. auftreten, ein Pflanzenschutzzeugnis gemäss
+31
+
+916.202.1
+
+Landwirtschaftliche Produktion
+
 Anhang 7 und Artikel 11 PSV (im Folgenden «das Zeugnis») beiliegen, das
 die Angaben gemäss Punkt 2 und Punkt 3 enthält.
-
 2.
 
 Das Zeugnis muss im Feld «Zusätzliche Erklärung» entweder die Angaben
@@ -1595,15 +1596,11 @@ Die Kartoffelknollen sind am Ort des Eingangs in die Schweiz oder in
 Vereinbarung mit dem EPSD am Bestimmungsort einer phytosanitären Kontrolle zu unterziehen, damit bestätigt wird, dass sie die Anforderungen in den
 Punkten 1 bis 4 erfüllen.
 
-32
-
-Vorübergehenden Pflanzenschutzmassnahmen. V des BLW
-
-916.202.1
-
 Teil B
 Bedingungen für das Inverkehrbringen
 1.
+
+32
 
 Kartoffelknollen, die aus abgegrenzten Gebieten stammen, dürfen nur dann
 aus solchen Gebieten in nicht abgegrenzte Gebiete in Verkehr gebracht werden, wenn die folgenden Bedingungen erfüllt sind:
@@ -1613,16 +1610,28 @@ einem amtlich zugelassenen Erzeuger gemäss Anhang 4 Teil A
 Abschnitt II Ziffer 18.5 PSV angebaut wurden oder aus amtlich
 zugelassenen gemeinsamen Lager oder Versandzentren gemäss
 Anhang 4 Teil A Abschnitt II Ziffer 18.5 PSV stammen,
-ii) wenn sie aus der EU stammen: wurden an einem gemäss Richtlinie 92/90/EWG14 registrierten Erzeugungsort oder von einem
+
+Vorübergehenden Pflanzenschutzmassnahmen. V des BLW
+
+916.202.1
+
+ii)
+
+b.
+
+c.
+d.
+
+wenn sie aus der EU stammen: wurden an einem gemäss Richtlinie 92/90/EWG14 registrierten Erzeugungsort oder von einem
 gemäss Richtlinie 93/50/EWG15 registrierten Erzeuger angebaut
 oder aus einer gemäss Richtlinie 93/50/EWG registrierten Sammel- oder Versandstelle in Verkehr gebracht; und
-b. sie wurden gewaschen oder abgebürstet, so dass höchstens 0,1 % Erde
+sie wurden gewaschen oder abgebürstet, so dass höchstens 0,1 % Erde
 verbleiben, oder sie wurden einem gleichwertigen Verfahren unterzogen, das speziell dem Zweck diente, dasselbe Ergebnis zu erzielen und
 die betreffenden spezifizierten Organismen zu entfernen, und um
 sicherzustellen, dass kein Risiko einer Ausbreitung der spezifizierten
 Organismen besteht; und
-c. das Verpackungsmaterial, in dem die Kartoffelknollen verbracht werden, ist sauber; und
-d. den Kartoffelknollen
+das Verpackungsmaterial, in dem die Kartoffelknollen verbracht werden, ist sauber; und
+den Kartoffelknollen
 i) liegt ein Pflanzenpass bei gemäss Artikel 34 PSV, falls das abgegrenzte Gebiet, aus welchem die Kartoffelknollen stammen, sich
 innerhalb der Schweiz befindet,
 ii) liegt ein EU-Pflanzenpass bei gemäss Richtlinie 92/105/EWG16,
@@ -1634,6 +1643,14 @@ stammen, sich in der EU befindet.
 Für die Verbringung von Kartoffelknollen in die Verpackungsanlage gemäss
 Kapitel IV Absatz 2, müssen zusätzlich zu Punkt 1 Buchstabe a folgende
 Bedingungen erfüllt sein:
+a. die Kartoffelknollen wurden auf Feldern angebaut, die zu geeigneten
+Zeitpunkten innerhalb der Vegetationsperiode mit Insektiziden zur Bekämpfung der spezifizierten Organismen behandelt wurden; und
+b. vor der Ernte wurden auf diesen Feldern zu geeigneten Zeitpunkten
+amtliche Kontrollen durchgeführt, bei denen keine spezifizierten Organismen festgestellt wurden; und
+c. der Erzeuger hat die zuständigen amtlichen Stellen vorab über seine
+Absicht in Kenntnis gesetzt, die Kartoffelknollen gemäss diesem Punkt
+zu verbringen, sowie über das Datum der geplanten Verbringung; und
+d. die Kartoffelknollen werden in geschlossenen Fahrzeugen oder in geschlossenen, sauberen Verpackungen in die Verpackungsanlage ver-
 
 14
 
@@ -1655,18 +1672,14 @@ Richtlinie 2005/17/EG, ABl. L 57 vom 3.3.2005, S. 23.
 
 916.202.1
 
+e.
+f.
+
+3.
+
 Landwirtschaftliche Produktion
 
-a.
-
-die Kartoffelknollen wurden auf Feldern angebaut, die zu geeigneten
-Zeitpunkten innerhalb der Vegetationsperiode mit Insektiziden zur Bekämpfung der spezifizierten Organismen behandelt wurden; und
-vor der Ernte wurden auf diesen Feldern zu geeigneten Zeitpunkten
-amtliche Kontrollen durchgeführt, bei denen keine spezifizierten Organismen festgestellt wurden; und
-der Erzeuger hat die zuständigen amtlichen Stellen vorab über seine
-Absicht in Kenntnis gesetzt, die Kartoffelknollen gemäss diesem Punkt
-zu verbringen, sowie über das Datum der geplanten Verbringung; und
-die Kartoffelknollen werden in geschlossenen Fahrzeugen oder in geschlossenen, sauberen Verpackungen in die Verpackungsanlage verbracht, und zwar auf eine Art und Weise, die gewährleistet, dass die
+bracht, und zwar auf eine Art und Weise, die gewährleistet, dass die
 spezifizierten Organismen nicht freigesetzt werden oder sich ausbreiten
 können; und
 während der Verbringung zur Verpackungsanlage liegt den Kartoffelknollen ein Dokument bei, dem Ursprung und Bestimmungsort der
@@ -1674,15 +1687,6 @@ Knollen zu entnehmen sind und; und
 unmittelbar nach der Ankunft in der Verpackungsanlage werden die
 Kartoffelknollen der Behandlung gemäss Punkt 1 Buchstabe b dieses
 Abschnitts unterzogen.
-
-b.
-c.
-d.
-
-e.
-f.
-
-3.
 
 Kartoffelknollen, die gemäss Abschnitt I aus Drittstaaten eingeführt wurden,
 in denen einer oder mehrere der spezifizierten Organismen bekanntermassen
@@ -1714,15 +1718,9 @@ zwischen ihnen einschliesst.
 Bei der Abgrenzung des Befallsgebietes und der Pufferzone stützen sich die
 kantonale Pflanzenschutzdienste auf anerkannte wissenschaftliche Grundsätze und berücksichtigen folgende Aspekte: die Biologie der spezifizierten
 Organismen, den Befallsgrad, die Verteilung der Wirtspflanzen, Hinweise
-
-34
-
-Vorübergehenden Pflanzenschutzmassnahmen. V des BLW
-
-916.202.1
-
 auf das Auftreten der spezifizierten Organismen und deren Fähigkeit, sich
 auf natürlichem Wege auszubreiten.
+
 4.
 
 Wird das Auftreten eines spezifizierten Organismus ausserhalb des Befallsgebietes festgestellt, so sind die Grenzen des Befallsgebietes und der Pufferzone zu überprüfen und entsprechend zu ändern.
@@ -1733,6 +1731,12 @@ Wird bei den Erhebungen gemäss Kapitel VII Absatz 1 der spezifierte Schadorgani
 Jahren nicht festgestellt, so bestätigt der betreffende Kanton, dass der Organismus in diesem Gebiet nicht mehr auftritt und dass das Gebiet nicht mehr
 als abgegrenzt gilt. Der EPSD teilt dies anschliessend der europäischen
 Kommission mit.
+
+34
+
+Vorübergehenden Pflanzenschutzmassnahmen. V des BLW
+
+916.202.1
 
 Teil B
 Amtliche Massnahmen in abgegrenzten Gebieten
@@ -1799,8 +1803,8 @@ Ausfuhr durchgeführte Begasung einzutragen.
 
 Die Schnittblumen von Orchidaceae werden anlässlich ihrer Einfuhr Kontrollen unterworfen, die nach Artikel 18 PSV durchgeführt werden.
 
-Bereinigt gemäss Ziff. I der V des BLW vom 12. Juni 2015, in Kraft seit 1. Juli 2015
-(AS 2015 2009)
+Bereinigt gemäss Ziff. I der V des BLW vom 12. Juni 2015 (AS 2015 2009) und vom
+14. Dez. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5801).
 
 Vorübergehenden Pflanzenschutzmassnahmen. V des BLW
 
@@ -3425,6 +3429,9 @@ Catharanthus
 67
 
 916.202.1
+
+Landwirtschaftliche Produktion
+
 Myrtus communis L.
 Nerium oleander L.
 Olea europaea L.
@@ -3437,6 +3444,708 @@ Spartium junceum L.
 Vinca
 Westringia fruticosa (Willd.) Druce
 
+Abschnitt 5
+Anoplophora glabripennis (Motschulsky)
+I
+Begriffe
+In diesem Abschnitt bedeuten:
+a.
+
+spezifizierte Pflanzen: zum Anpflanzen bestimmte Pflanzen mit einem
+Stammdurchmesser, an seiner stärksten Stelle, von 1 cm oder mehr, ausgenommen Samen, von Acer spp., Aesculus spp., Alnus spp., Betula spp., Carpinus spp., Cercidiphyllum spp., Corylus spp., Fagus spp., Fraxinus spp.,
+Koelreuteria spp., Platanus spp., Populus spp., Salix spp., Tilia spp. und
+Ulmus spp.;
+
+b.
+
+spezifiziertes Holz: ganz oder teilweise aus den spezifizierten Pflanzen gewonnenes Holz, das die nachstehenden Kriterien erfüllt:
+i) es handelt sich um Holz, Holzverpackungsmaterial ausgenommen, einschliesslich Holz, das die natürliche Rundung seiner Oberfläche nicht
+behalten hat, und
+ii) unter einer der folgenden Warenbezeichnungen aufgeführt ist:
+HS-Code
+
+4401.1020
+4401.2200
+ex
+
 68
+
+4401.3900
+
+Warenbezeichnung
+
+Brennholz in Form von Rundlingen, Scheiten, Zweigen,
+Reisigbündeln oder ähnlichen Formen
+Holz, anderes als Nadelholz, in Form von Plättchen oder
+Schnitzeln
+andere Holzabfälle und anderer Holzausschuss, nicht zu
+Pellets, Briketts, Scheiten oder ähnlichen Formen zusammengepresst
+
+Vorübergehenden Pflanzenschutzmassnahmen. V des BLW
+
+916.202.1
+
+HS-Code
+
+Warenbezeichnung
+
+ex
+
+Rohholz, auch entrindet, vom Splint befreit oder zweioder vierseitig grob zugerichtet, mit Farbe, Beize, Kreosot
+oder anderen Konservierungsmitteln behandelt
+Buchenrohholz (Fagus spp.), auch entrindet, vom Splint
+befreit oder zwei- oder vierseitig grob zugerichtet
+Anderes Rohholz als Nadelholz, auch entrindet, vom
+Splint befreit oder zwei- oder vierseitig grob zugerichtet
+Von anderen als Nadelbäumen stammende Holzpfähle,
+gespalten; Pfähle und Pflöcke aus Holz, gespitzt, nicht in
+der Längsrichtung gesägt
+Bahnschwellen aus Holz
+Buchenholz (Fagus spp.), in der Längsrichtung gesägt
+oder gesäumt, gemessert oder geschält, auch gehobelt,
+geschliffen oder an den Enden verbunden, mit einer Dicke
+von mehr als 6 mm
+Ahornholz (Acer spp.), in der Längsrichtung gesägt oder
+gesäumt, gemessert oder geschält, auch gehobelt, geschliffen oder an den Enden verbunden, mit einer Dicke von
+mehr als 6 mm
+Eschenholz (Fraxinus spp.), in der Längsrichtung gesägt
+oder gesäumt, gemessert oder geschält, auch gehobelt,
+geschliffen oder an den Enden verbunden, mit einer Dicke
+von mehr als 6 mm
+Holz, anderes als Nadelholz, in der Längsrichtung gesägt
+oder gesäumt, gemessert oder geschält, auch gehobelt,
+geschliffen oder an den Enden verbunden, mit einer Dicke
+von mehr als 6 mm
+Vorgefertigte Gebäude aus Holz
+
+4403.1090
+4403.9200
+
+ex
+
+4403.99
+
+ex
+
+4404.2000
+4406
+4407.92
+
+4407.93
+
+4407.95
+
+ex
+
+4407.99
+
+9406.0010
+
+c.
+
+spezifiziertes Holzverpackungsmaterial: ganz oder teilweise aus den spezifizierten Pflanzen gewonnenes Holzverpackungsmaterial;
+
+d.
+
+Ort der Erzeugung: der Ort der Erzeugung im Sinne des internationalen
+FAO-Standards für phytosanitäre Massnahmen Nr. 536 (im Folgenden
+«ISPM»);
+
+e.
+
+spezifizierter Organismus: Anoplophora glabripennis (Motschulsky);
+
+f.
+
+Wirtspflanzen: Pflanzen, die zu den in Anlage I aufgeführten Arten zählen.
+
+II
+Einfuhr der spezifizierten Pflanzen
+1 Unbeschadet der Bestimmungen nach den Artikeln 9 Absätze 1 und 4, 15 Absät-
+
+ze 1 und 6 und 16 Absätze 1 und 2 PSV gilt für die Einfuhr aus Drittstaaten, in
+
+36
+
+Der ISPM Nr. 5 «Glossary of phytosanitary terms» (Ausgabe vom 25.6.2015) kann unter
+www.ippc.int > Core Activities > Standard Setting > Adopted Standards kostenlos abgerufen werden.
+
+69
+
+916.202.1
+
+Landwirtschaftliche Produktion
+
+denen der spezifizierte Organismus bekanntermassen vorkommt, dass spezifizierte
+Pflanzen nur in die Schweiz eingeführt werden dürfen, wenn:
+a.
+
+sie den besonderen Bedingungen für die Einfuhr gemäss Anlage II Abschnitt 1 Teil A Nummer 1 entsprechen;
+
+b.
+
+sie beim Eintritt in die Schweiz vom EPSD oder gegebenenfalls am Ort des
+Eintritts in die EU von der zuständigen amtlichen Stelle gemäss Anlage II
+Abschnitt 1 Teil A Nummer 2 auf das Vorhandensein des spezifizierten Organismus untersucht wurden, wobei keine Anzeichen des Organismus festgestellt wurden.
+
+2 Spezifizierte Pflanzen, die aus abgegrenzten Gebieten der EU gemäss Artikel 7 des
+
+Durchführungsbeschlusses (EU) 2015/89337 stammen oder in solche Gebiete eingeführt wurden, dürfen nur in die Schweiz eingeführt werden, wenn sie die Bedingungen gemäss Artikel 4 des Durchführungsbeschlusses (EU) 2015/893 erfüllen und
+ihnen ein EG-Pflanzenpass gemäss der Richtlinie 92/105/EWG38 beiliegt.
+III
+Einfuhr von spezifiziertem Holz und spezifiziertem Holzverpackungsmaterial
+1 Unbeschadet der Bestimmungen nach den Artikeln 9 Absätze 1 und 4, 15 Absät-
+
+ze 1 und 6 und 16 Absätze 1 und 2 PSV gilt für die Einfuhr aus Drittstaaten, in
+denen der spezifizierte Organismus bekanntermassen vorkommt, dass spezifiziertes
+Holz nur in die Schweiz eingeführt werden darf, wenn:
+a.
+
+es den besonderen Bedingungen für die Einfuhr gemäss Anlage II Abschnitt
+I Teil B Nummern 1 und 2 entspricht;
+
+b.
+
+es beim Eintritt in die Schweiz vom EPSD oder gegebenenfalls am Ort des
+Eintritts in die EU von der zuständigen amtlichen Stelle gemäss Anlage II
+Abschnitt 1 Teil B Nummer 3 auf das Vorhandensein des spezifizierten Organismus untersucht wurde, wobei keine Anzeichen des Organismus festgestellt wurden.
+
+2 Spezifiziertes Holz ausser in Form von Plättchen, Schnitzeln, Spänen, Holzabfall
+
+oder Holzausschuss, das aus abgegrenzten Gebieten der EU gemäss Artikel 7 des
+Durchführungsbeschlusses (EU) 2015/89339 stammt, oder spezifiziertes Holz, dessen natürliche Oberflächenrundung ganz oder teilweise erhalten ist und das nicht aus
+abgegrenzten Gebieten stammt, aber in solche Gebiete eingebracht wurde, darf nur
+dann in die Schweiz eingeführt werden, wenn es die Bedingungen gemäss Artikel 5
+37
+
+38
+
+39
+
+70
+
+Durchführungsbeschluss (EU) 2015/893 der Kommission vom 9. Juni 2015 über Massnahmen zum Schutz der Union gegen die Einschleppung und Ausbreitung von Anoplophora glabripennis (Motschulsky), Fassung gemäss ABl. L 146 vom 11.6.2015, S. 16.
+Richtlinie 92/105/EWG der Kommission vom 3. Dezember 1992 über eine begrenzte
+Vereinheitlichung der bei der Verbringung bestimmter Pflanzen, Pflanzenerzeugnisse
+oder anderer Gegenstände innerhalb der Gemeinschaft zu verwendenden Pflanzenpässe,
+zur Festlegung des Verfahrens für ihre Ausstellung sowie der Kriterien und des Verfahrens betreffend Austauschpässe, ABl. L 4 vom 8.1.1993, S. 22; zuletzt geändert durch
+Richtlinie 2005/17/EG, ABl. L 57 vom 3.3.2005, S. 23.
+Siehe Fussnote zu Anhang 3 Abschnitt 5 Kapitel II Absatz 2.
+
+Vorübergehenden Pflanzenschutzmassnahmen. V des BLW
+
+916.202.1
+
+des Durchführungsbeschlusses (EU) 2015/893 erfüllt und ihm ein EG-Pflanzenpass
+gemäss der Richtlinie 92/105/EWG40 beiliegt.
+3 Spezifiziertes Holzverpackungsmaterial, das aus abgegrenzten Gebieten der EU
+
+gemäss Artikel 7 des Durchführungsbeschlusses (EU) 2015/893 stammt, darf nur
+dann in die Schweiz eingeführt werden, wenn es:
+a.
+
+einer der zugelassenen Behandlungen gemäss Anhang I des internationalen
+Standards für phytosanitäre Massnahmen Nr. 15 der FAO «Regelungen für
+Holzverpackungsmaterial im internationalen Handel»41 unterzogen worden
+ist; und
+
+b.
+
+eine Markierung gemäss Anhang II dieses internationalen Standards aufweist, aus der hervorgeht, dass das spezifizierte Holzverpackungsmaterial
+einer zugelassenen phytosanitären Behandlung im Einklang mit diesem
+Standard unterzogen wurde.
+
+IV
+Verbringung spezifizierter Pflanzen
+1 Spezifizierte Pflanzen, die aus abgegrenzten Gebieten gemäss Kapitel VII stam-
+
+men, dürfen nur dann innerhalb der Schweiz verbracht werden, wenn sie den Bedingungen gemäss Anlage II Abschnitt 2 Teil A Nummer 1 entsprechen.
+2 Spezifizierte Pflanzen, die nicht in abgegrenzten Gebieten gewachsen sind, aber in
+
+solche Gebiete eingeführt wurden, dürfen innerhalb der Schweiz nur verbracht
+werden, wenn sie die Bedingungen in Anlage II Abschnitt 2 Teil A Nummer 2
+erfüllen.
+3 Spezifizierte Pflanzen, die gemäss Kapitel II aus Drittstaaten eingeführt wurden, in
+
+denen der spezifizierte Organismus bekanntermassen vorkommt, dürfen nur dann
+innerhalb der Schweiz verbracht werden, wenn sie die Bedingungen gemäss Anlage II Abschnitt 2 Teil A Nummer 3 erfüllen.
+V
+Verbringung von spezifiziertem Holz und spezifiziertem Holzverpackungsmaterial
+1 Unbeschadet der Bestimmungen nach den Artikeln 9 Absätze 1 und 4, 15 Absatz 1
+
+und 16 Absätze 1 und 2 PSV darf spezifiziertes Holz, das aus abgegrenzten Gebieten
+gemäss Kapitel VII stammt, darf nur dann innerhalb der Schweiz verbracht werden,
+wenn es den entsprechenden Bedingungen gemäss Anlage II Abschnitt 2 Teil B
+Nummern 1, 2 und 3 entspricht.
+2 Spezifiziertes Holz, das die Rundung seiner Oberfläche ganz oder teilweise behal-
+
+ten hat und das nicht in abgegrenzten Gebieten gewachsen ist, aber in solche Gebiete
+
+40
+41
+
+Siehe Fussnote zu Anhang 3 Abschnitt 5 Kapitel II Abs. 2.
+Der ISPM Nr. 15 «Regulation of wood packaging material in international trade» (Ausgabe vom 15.11.2013) kann unter www.ippc.int > Core Activities > Standard Setting >
+Adopted Standards kostenlos abgerufen werden.
+
+71
+
+916.202.1
+
+Landwirtschaftliche Produktion
+
+eingeführt wurde, darf innerhalb der Schweiz nur verbracht werden, wenn es die
+Bedingungen in Anlage II Abschnitt 2 Teil B Nummern 1 und 3 erfüllt.
+3 Spezifiziertes Holzverpackungsmaterial, das aus abgegrenzten Gebieten gemäss
+
+Kapitel VII stammt, darf nur dann innerhalb der Schweiz verbracht werden, wenn es
+die Bedingungen in Anlage II Abschnitt 2 Teil C erfüllt.
+VI
+Erhebungen zu dem spezifizierten Organismus
+1 Jedes Jahr führen die zuständigen Stellen der Kantone in ihrem Hoheitsgebiet
+
+amtliche Erhebungen zum Vorkommen des spezifizierten Organismus und zu Anzeichen dafür durch, dass Wirtspflanzen von diesem Schadorganismus befallen sind.
+2 Sie teilen die Ergebnisse dieser Erhebungen dem EPSD jährlich bis 31. Dezember
+
+mit.
+VII
+Abgegrenzte Gebiete
+1 Wird das Vorkommen des spezifizierten Organismus in einem Gebiet durch die
+
+Ergebnisse der Erhebungen gemäss Kapitel VI Absatz 1 bestätigt oder gibt es andere
+Hinweise auf das Vorkommen dieses Schadorganismus, so richten die Kantone
+gemäss Anlage III Teil A Nummer 1 unverzüglich abgegrenzte Gebiete ein, die aus
+einem Befallsherd, einer Fokuszone und einer Pufferzone bestehen.
+2 Sind
+
+die in Anlage III Teil B Nummer 1 festgelegten Bedingungen erfüllt, so
+müssen keine abgegrenzten Gebiete nach Absatz 1 festgelegt werden; die Kantone
+treffen die unter Anlage III Teil B Nummer 2 festgelegten Massnahmen.
+
+3 Die Kantone treffen in den abgegrenzten Gebieten die nötigen Massnahmen ge-
+
+mäss Artikel 42 Absätze 1–2, 4 und 6 PSV.
+VIII
+Berichterstattung
+1 Die betroffenen Kantone übermitteln bis 31. Dezember jedes Jahres dem EPSD
+
+einen Bericht einschliesslich einer aktuellen Liste aller abgegrenzten Gebiete nach
+Kapitel VII, Erläuterungen, geografischer Angaben und der Darstellung der Grenzen
+auf einer Karte sowie Angaben zu bereits getroffenen oder geplanten Massnahmen.
+2 Kommt ein Kanton aufgrund von Kapitel VII Absatz 2 zum Schluss, dass kein
+
+abgegrenztes Gebiet festgelegt werden muss, so informiert er den EPSD unverzüglich und übermittelt ihm einen Bericht, der die Daten und Gründe zur Rechtfertigung
+seiner Position enthalten.
+3 Möchte ein Kanton Eindämmungsmassnahmen anstelle von Tilgungsmassnahmen
+
+durchführen, informiert er den EPSD unverzüglich unter Angabe der Gründe darüber.
+
+72
+
+Vorübergehenden Pflanzenschutzmassnahmen. V des BLW
+
+916.202.1
+
+Anlage I zu Abschnitt 5
+Arten von Wirtspflanzen gemäss Kapitel I Buchstabe f
+Acer spp.
+Aesculus spp.
+Albizia spp.
+Alnus spp.
+Betula spp.
+Buddleja spp.
+Carpinus spp.
+Celtis spp.
+Cercidiphyllum spp.
+Corylus spp.
+Elaeagnus spp.
+Fagus spp.
+Fraxinus spp.
+Hibiscus spp.
+Koelreuteria spp.
+Malus spp.
+Melia spp.
+Morus spp.
+Platanus spp.
+Populus spp.
+Prunus spp.
+Pyrus spp.
+Quercus rubra
+Robinia spp.
+Salix spp.
+Sophora spp.
+Sorbus spp.
+Tilia spp.
+Ulmus spp.
+
+73
+
+916.202.1
+
+Landwirtschaftliche Produktion
+
+Anlage II zu Abschnitt 5
+1. Spezifische Einfuhrvorschriften
+Teil A
+Spezifizierte Pflanzen
+1.
+
+74
+
+Spezifizierten Pflanzen mit Ursprung in Drittstaaten, in denen der spezifizierte Organismus bekanntermassen vorkommt, muss ein Pflanzenschutzzeugnis gemäss Artikel 11 und Anhang 7 PSV beigelegt sein; im Feld «Zusätzliche Erklärung» des Zeugnisses wird angegeben, dass:
+a. die Pflanzen immer an einem Erzeugungsort gestanden haben, den die
+nationale Pflanzenschutzorganisation des Ursprungslandes registriert
+hat und überwacht und der in einem Gebiet liegt, das die genannte Organisation nach den einschlägigen internationalen Standards für phytosanitäre Massnahmen als schadorganismenfrei anerkannt hat. Die Bezeichnung des schadorganismenfreien Gebiets wird im Feld
+«Ursprungsort» eingetragen; oder
+b. die Pflanzen vor der Ausfuhr mindestens zwei Jahre lang oder, im Fall
+von Pflanzen, die jünger als zwei Jahre sind, ununterbrochen an einem
+Erzeugungsort gestanden haben, der nach internationalen Standards für
+phytosanitäre Massnahmen als frei von dem spezifizierten Organismus
+anerkannt wurde, und:
+i) der bei der nationalen Pflanzenschutzorganisation des Ursprungslandes registriert ist und von dieser überwacht wird, und
+ii) der mindestens zweimal jährlich zu geeigneter Zeit einer gründlichen amtlichen Untersuchung auf Anzeichen des spezifizierten
+Organismus unterzogen wurde, wobei keine Anzeichen des Organismus gefunden wurden, und
+iii) an dem die Pflanzen auf einer Produktionsfläche gestanden haben,
+– auf der ein vollständiger physischer Schutz gegen die Einschleppung des spezifizierten Organismus bestand oder
+– auf der geeignete Präventivbehandlungen angewandt wurden
+und die von einer Pufferzone mit einem Radius von mindestens zwei Kilometern umgeben war, in der jedes Jahr zu geeigneter Zeit amtliche Erhebungen zu Vorkommen oder Anzeichen des spezifizierten Organismus durchgeführt werden;
+wurden Anzeichen des spezifizierten Organismus gefunden,
+so werden unverzüglich Massnahmen zu dessen Ausrottung
+getroffen, damit die Befallsfreiheit der Pufferzone wiederhergestellt wird, und
+iv) an dem Sendungen mit Pflanzen unmittelbar vor der Ausfuhr einer
+gründlichen amtlichen Untersuchung auf den spezifizierten Organismus unterzogen wurden, insbesondere die Stämme und Zweige
+der Pflanzen. Diese Untersuchung schliesst eine gezielte destruktive Probenahme ein; bei Sendungen mit Pflanzen, deren Ursprungsorte sich zum Zeitpunkt ihrer Erzeugung in einer Pufferzone befanden, in der das Vorkommen oder Anzeichen des
+spezifizierten Organismus festgestellt worden war, wird eine de-
+
+Vorübergehenden Pflanzenschutzmassnahmen. V des BLW
+
+916.202.1
+
+struktive Probenahme an den Pflanzen dieser Sendung in dem in
+nachstehender Tabelle dargelegten Umfang durchgeführt:
+Anzahl der Pflanzen pro Partie
+
+c.
+
+2.
+
+Umfang der destruktiven Probenahme
+(Zahl der zu zerkleinernden Pflanzen)
+
+1–4500
+
+10 % der Partiegrösse
+
+> 4500
+
+450
+
+oder
+die Pflanzen aus Unterlagen gezogen wurden, die die Anforderungen
+unter b erfüllen und mit Edelreisern veredelt wurden, die folgende Anforderungen erfüllen:
+i) zum Zeitpunkt der Ausfuhr haben die Edelreiser an der dicksten
+Stelle nicht mehr als 1 cm Durchmesser,
+ii) die veredelten Pflanzen wurden gemäss Buchstabe b Ziffer iv untersucht.
+
+Spezifizierte Pflanzen, die gemäss Nummer 1 eingeführt werden sollen,
+werden am Eingangsort oder an einem anderen geeigneten Ort gemäss Artikel 15 Absatz 6 PSV gründlich amtlich untersucht. Die angewandten Untersuchungsmethoden müssen sicherstellen, dass jedes Anzeichen des spezifizierten Organismus, insbesondere in Stämmen und Zweigen der Pflanzen,
+erkannt wird. Diese Untersuchung schliesst gegebenenfalls eine gezielte destruktive Probenahme ein.
+
+Teil B
+Spezifiziertes Holz
+1.
+
+Spezifiziertes Holz ausser in Form von Plättchen, Schnitzeln, Spänen, Holzabfall oder Holzausschuss mit Ursprung in Drittstaaten, in denen der spezifizierte Organismus bekanntermassen vorkommt, muss ein Pflanzenschutzzeugnis gemäss Artikel 11 und Anhang 7 PSV beigelegt sein; im Feld
+«Zusätzliche Erklärung» des Zeugnisses wird angegeben, dass:
+a. das Holz aus von der nationalen Pflanzenschutzorganisation des Ursprungslandes nach den einschlägigen internationalen Normen für phytosanitäre Massnahmen anerkannten schadorganismenfreien Gebieten
+stammt, in denen der spezifizierte Organismus bekanntermassen nicht
+vorkommt; die Bezeichnung des schadorganismenfreien Gebiets wird
+im Feld «Ursprungsort» eingetragen; oder
+b. das Holz entrindet und sachgerecht auf eine Mindesttemperatur von
+56 °C für mindestens 30 Minuten ohne Unterbrechung im gesamten
+Holzquerschnitt (einschliesslich des Holzkerns) erhitzt worden ist; dies
+muss dadurch nachgewiesen werden, dass die Markierung «HT» nach
+üblichem Handelsbrauch auf dem Holz oder jeglicher Umhüllung angegeben wird.
+
+75
+
+916.202.1
+
+Landwirtschaftliche Produktion
+
+2.
+
+Spezifiziertes Holz in Form von Plättchen, Schnitzeln, Spänen, Holzabfall
+oder Holzausschuss mit Ursprung in Drittstaaten, in denen der spezifizierte
+Organismus bekanntermassen vorkommt, muss ein Pflanzenschutzzeugnis
+gemäss Artikel 11 und Anhang 7 PSV beigelegt sein; im Feld «Zusätzliche
+Erklärung» des Zeugnisses wird angegeben, dass:
+a. das Holz aus von der nationalen Pflanzenschutzorganisation des Ursprungslandes nach den einschlägigen internationalen Normen für
+Pflanzenschutzmassnahmen anerkannten schadorganismenfreien Gebieten stammt, in denen der spezifizierte Organismus bekanntermassen
+nicht vorkommt. Die Bezeichnung des schadorganismenfreien Gebiets
+wird im Feld «Ursprungsort» eingetragen; oder
+b. das Holz entrindet und sachgerecht auf eine Mindesttemperatur von
+56 °C für mindestens 30 Minuten ohne Unterbrechung im gesamten
+Holzquerschnitt (einschliesslich des Holzkerns) erhitzt worden ist; oder
+c. das Holz in Teile von höchstens 2,5 cm Stärke und Breite zerkleinert
+worden ist.
+
+3.
+
+Spezifiziertes Holz, das gemäss den Nummern 1 und 2 eingeführt werden
+soll, wird am Eingangsort oder an einem anderen geeigneten Ort gemäss Artikel 15 Absatz 6 PSV gründlich amtlich untersucht.
+
+2. Bedingungen für die Verbringung
+Teil A.
+Spezifizierte Pflanzen
+1.
+
+76
+
+Spezifizierte Pflanzen, die aus abgegrenzten Gebieten stammen, dürfen nur
+dann innerhalb der Schweiz verbracht werden, wenn ihnen ein Pflanzenpass
+beiliegt, der gemäss den Bestimmungen von Artikel 34 PSV erstellt und
+überreicht wurde, und wenn sie vor der Verbringung mindestens zwei Jahre
+lang oder im Fall von Pflanzen, die jünger als zwei Jahre sind, ununterbrochen auf einem Produktionsbetrieb gestanden haben:
+a. der gemäss Artikel 29 PSV registriert ist; und
+b. die mindestens zweimal jährlich zu geeigneter Zeit einer gründlichen
+amtlichen Untersuchung auf Anzeichen des spezifizierten Organismus
+unterzogen wurde, wobei keine Anzeichen des spezifizierten Organismus gefunden wurden; gegebenenfalls muss diese Untersuchung eine
+gezielte destruktive Probenahme der Stämme und Zweige der Pflanzen
+einschliessen; und
+c. auf dem die Pflanzen auf einer Produktionsfläche gestanden haben:
+i) auf der ein vollständiger physischer Schutz gegen die Einschleppung des spezifizierten Organismus bestand, oder
+ii) auf der eine geeignete Präventivbehandlung angewandt oder bei
+jeder Partie spezifizierter Pflanzen eine gezielte destruktive Probenahme in dem in nachstehender Tabelle dargelegten Umfang
+durchgeführt wurde, und wo auf jeden Fall im Umkreis von mindestens einem Kilometer um den Standort jedes Jahr zu geeigneter
+
+Vorübergehenden Pflanzenschutzmassnahmen. V des BLW
+
+916.202.1
+
+Zeit eine amtliche Erhebung zu Vorkommen oder Anzeichen des
+spezifizierten Organismus durchgeführt wurde, wobei keine spezifizierten Organismen oder Anzeichen davon festgestellt wurden.
+Anzahl der Pflanzen pro Partie
+
+Umfang der destruktiven Probenahme
+(Zahl der zu zerkleinernden Pflanzen)
+
+1–4500
+
+10 % der Partiegrösse
+
+> 4500
+
+450
+
+Unterlagen, die die Anforderungen gemäss Ziffer i dieses Buchstabens
+erfüllen, können mit Edelreisern veredelt werden, die nicht unter diesen
+Bedingungen gewachsen sind, sofern diese an der dicksten Stelle nicht
+mehr als 1 cm Durchmesser aufweisen.
+2.
+
+Spezifizierte Pflanzen, die nicht aus abgegrenzten Gebieten stammen, aber
+an einen Erzeugungsort in solchen Gebieten eingebracht werden, dürfen unter der Bedingung innerhalb der Schweiz verbracht werden, dass dieser Erzeugungsort den Anforderungen gemäss Nummer 1 Buchstabe c entspricht,
+und nur, wenn den Pflanzen ein Pflanzenpass beigefügt ist, der gemäss den
+Bestimmungen von Artikel 34 PSV erstellt und überreicht wurde.
+
+3.
+
+Spezifizierte Pflanzen, die gemäss Abschnitt 1 Teil A aus Drittstaaten eingeführt wurden, in denen der spezifizierte Organismus bekanntermassen vorkommt, dürfen nur dann innerhalb der Schweiz verbracht werden, wenn
+ihnen ein Pflanzenpass beigefügt ist, der gemäss den Bestimmungen von Artikel 34 PSV erstellt und überreicht wurde.
+
+Teil B.
+Spezifiziertes Holz
+1.
+
+Spezifiziertes Holz ausser in Form von Plättchen, Schnitzeln, Spänen, Holzabfall oder Holzausschuss, das aus abgegrenzten Gebieten stammt, oder spezifiziertes Holz, dessen natürliche Oberflächenrundung ganz oder teilweise
+erhalten ist und das nicht aus abgegrenzten Gebieten stammt, aber in solche
+Gebiete eingebracht wurde, darf nur dann innerhalb der Schweiz verbracht
+werden, wenn ihm ein Pflanzenpass beiliegt, der gemäss den Bestimmungen
+von Artikel 34 PSV erstellt und überreicht wurde. Dieser Pflanzenpass darf
+nur ausgestellt werden, wenn das betreffende Holz:
+a. entrindet ist; und
+b. sachgerecht auf eine Mindesttemperatur von 56 °C für mindestens 30
+Minuten ohne Unterbrechung im gesamten Holzquerschnitt (einschliesslich des Holzkerns) erhitzt worden ist; dies muss dadurch nachgewiesen werden, dass die Markierung «HT» nach üblichem Handelsbrauch auf dem Holz oder jeglicher Umhüllung angegeben wird.
+
+2.
+
+Spezifiziertes Holz in Form von Plättchen, Schnitzeln, Spänen, Holzabfall
+oder Holzausschuss, das aus abgegrenzten Gebieten stammt, darf nur dann
+innerhalb der Schweiz verbracht werden, wenn ihm ein Pflanzenpass bei77
+
+916.202.1
+
+Landwirtschaftliche Produktion
+
+liegt, der gemäss den Bestimmungen von Artikel 34 PSV erstellt und überreicht wurde und es:
+a. entrindet und sachgerecht auf eine Mindesttemperatur von 56 °C für
+mindestens 30 Minuten ohne Unterbrechung im gesamten Holzquerschnitt (einschliesslich des Holzkerns) erhitzt; oder
+b. in Teile von höchstens 2,5 cm Stärke und Breite zerkleinert worden ist.
+3.
+
+Sind im Fall der Nummern 1 oder 2 innerhalb des abgegrenzten Gebiets
+keine Behandlungs- oder Verarbeitungseinrichtungen verfügbar, darf das
+spezifizierte Holz unter amtlicher Kontrolle und in einer Weise geschlossen
+gehandhabt, die die Verbreitung des spezifizierten Organismus verhindert, in
+die nächstgelegene Einrichtung ausserhalb des abgegrenzten Gebiets verbracht werden, sodass die unverzügliche Behandlung oder Verarbeitung gemäss den genannten Punkten sichergestellt ist.
+Die infolge der Erfüllung der Nummern 1 und 2 entstehenden Abfallmaterialien sind in einer Weise zu entsorgen, die gewährleistet, dass sich der spezifizierte Organismus nicht ausserhalb des abgegrenzten Gebiets verbreiten
+kann.
+Die zuständige amtliche Stelle muss eine intensive Überwachung auf das
+Vorkommen des spezifizierten Organismus durch Kontrollen zu geeigneten
+Zeiten an Wirtspflanzen im Umkreis von mindestens einem Kilometer Radius um die Behandlungs- oder Verarbeitungseinrichtung durchführen.
+
+Teil C
+Spezifiziertes Holzverpackungsmaterial
+1.
+
+Spezifiziertes Holzverpackungsmaterial, das aus abgegrenzten Gebieten
+stammt, darf nur dann innerhalb der Schweiz verbracht werden, wenn es:
+a. einer der zugelassenen Behandlungen gemäss Anhang I des internationalen Standards für phytosanitäre Massnahmen Nr. 15 der FAO «Regelungen für Holzverpackungsmaterial im internationalen Handel»42 unterzogen worden ist; und
+b. eine Markierung gemäss Anhang II dieses internationalen Standards
+aufweist, aus der hervorgeht, dass das spezifizierte Holzverpackungsmaterial einer zugelassenen phytosanitären Behandlung im Einklang
+mit diesem Standard unterzogen wurde.
+
+2.
+
+Sind innerhalb des abgegrenzten Gebiets keine Behandlungseinrichtungen
+verfügbar, darf das spezifizierte Holzverpackungsmaterial unter amtlicher
+Kontrolle und in einer Weise geschlossen gehandhabt, die die Verbreitung
+des spezifizierten Organismus verhindert, in die nächstgelegene Behandlungseinrichtung ausserhalb des abgegrenzten Gebiets verbracht werden, so-
+
+42
+
+78
+
+Der ISPM Nr. 15 « Regulation of wood packaging material in international trade» (Ausgabe vom 15.11.2013) kann unter www.ippc.int > Core Activities > Standard Setting >
+Adopted Standards kostenlos abgerufen werden.
+
+Vorübergehenden Pflanzenschutzmassnahmen. V des BLW
+
+916.202.1
+
+dass die unverzügliche Behandlung und Kennzeichnung gemäss Ziffer 1
+Buchstaben a und b sichergestellt ist.
+3.
+
+Die infolge der Erfüllung dieser Nummer entstehenden Abfallmaterialien
+sind in einer Weise zu entsorgen, die gewährleistet, dass sich der spezifizierte Organismus nicht ausserhalb des abgegrenzten Gebiets verbreiten kann.
+
+4.
+
+Die zuständige amtliche Stelle muss eine intensive Überwachung auf das
+Vorkommen des spezifizierten Organismus durch Kontrollen zu geeigneten
+Zeiten an Wirtspflanzen im Umkreis von mindestens einem Kilometer Radius um die Behandlungseinrichtung durchführen.
+
+Anlage III zu Abschnitt 5
+Teil A
+Einrichtung abgegrenzter Gebiete
+1.
+
+Abgegrenzte Gebiete bestehen aus folgenden Zonen:
+a. einem Befallsherd, also der Zone, in der das Auftreten des spezifizierten Organismus bestätigt wurde und die alle Pflanzen umfasst, die
+durch diesen Schadorganismus verursachte Symptome aufweisen; und
+b. einer Fokuszone, mit einem Radius von mindestens 200 m und maximal 500 m über die Grenze des Befallsherdes hinaus; und
+c. einer Pufferzone, welche die Fokuszone umschliesst, mit einem Radius
+von mindestens 2 km über die Grenze des Befallsherdes hinaus.
+
+2.
+
+Die genaue Abgrenzung der Zonen muss soliden wissenschaftlichen
+Grundsätzen folgen und die Biologie des spezifizierten Organismus, das
+Ausmass des Befalls, die genaue Verteilung der Wirtspflanzen in dem betreffenden Gebiet sowie die Daten über das Vorkommen des Schadorganismus berücksichtigen. Ist die zuständige amtliche Stelle angesichts der Umstände des Ausbruchs, der Ergebnisse spezifischer Untersuchungen oder der
+unmittelbaren Anwendung von Tilgungsmassnahmen der Ansicht, dass die
+Tilgung des Schadorganismus möglich ist, kann der Radius der Pufferzone
+auf nicht weniger als 1 km um die Grenze des Befallsgebietes reduziert werden; ist eine Tilgung des Schadorganismus nicht mehr möglich, darf der Radius nicht unter 2 km verringert werden.
+
+3.
+
+Wird das Auftreten des spezifizierten Organismus ausserhalb des Befallsherdes festgestellt, so werden die Grenzen des Befallsherdes, der Fokus- und
+der Pufferzone überprüft und entsprechend geändert.
+
+4.
+
+Wird in einem abgegrenzten Gebiet anlässlich der Erhebungen gemäss
+Kapitel VI Absatz 1 und der Überwachung des spezifizierten Organismus
+über einen Zeitraum, der mindestens einen Lebenszyklus und ein zusätzliches Jahr umfasst, aber auf jeden Fall nicht weniger als vier aufeinanderfolgende Jahre beträgt, nicht mehr festgestellt, kann die Abgrenzung aufgehoben werden. Die genaue Länge eines Lebenszyklus ist abhängig von den
+vorliegenden Daten für das betreffende Gebiet oder eine vergleichbare Klimazone.
+79
+
+916.202.1
+5.
+
+Landwirtschaftliche Produktion
+
+Die Abgrenzung darf auch in Fällen aufgehoben werden, in denen bei weiteren Untersuchungen festgestellt wird, dass die Bedingungen gemäss Anlage III Teil B Nummer 1 erfüllt sind.
+
+Teil B
+Bedingungen, unter denen kein abgegrenztes Gebiet eingerichtet
+werden muss
+1.
+
+In Übereinstimmung mit Kapitel VII Absatz 2 muss kein abgegrenztes
+Gebiet gemäss Kapitel VII Absatz 1 eingerichtet werden, wenn folgende
+Bedingungen erfüllt sind:
+a. die Datenlage zeigt, dass der spezifizierte Organismus mit den Pflanzen
+oder dem Holz, auf denen bzw. dem er gefunden wurde, eingeschleppt
+wurde, und es gibt Anzeichen dafür, dass diese Pflanzen oder dieses
+Holz vor der Einbringung in das entsprechende Gebiet befallen waren,
+oder es handelt sich um einen Einzelfall, der direkt mit einer spezifizierten Pflanze oder spezifiziertem Holz verknüpft bzw. nicht verknüpft
+ist, wobei nicht damit gerechnet wird, dass es zur Etablierung des
+Schadorganismus kommt; und
+b. es wird bestätigt, dass der spezifizierte Organismus sich nicht etablieren
+konnte und dass die Verbreitung und erfolgreiche Fortpflanzung des
+Schadoganismus aufgrund seiner Biologie sowie der Ergebnisse spezifischer Untersuchungen und Tilgungsmassnahmen – etwa durch vorbeugende Fällung und Entsorgung spezifizierter Pflanzen nach einer
+Untersuchung – unmöglich ist.
+
+2.
+
+Sind die Bedingungen unter Nummer 1 erfüllt, muss kein abgegrenztes
+Gebiet eigenrichtet werden, sofern vom Kanton folgende Massnahmen getroffen werden:
+a. Sofortmassnahmen zur Sicherstellung der umgehenden Tilgung des
+spezifizierten Organismus, mit denen dessen Ausbreitung unmöglich
+gemacht wird;
+b. Überwachung über einen Zeitraum, der mindestens einen Lebenszyklus
+des spezifizierten Organismus und ein zusätzliches Jahr umfasst, wobei
+die Überwachung mindestens vier aufeinanderfolgende Jahre abdecken
+muss, in einem Umkreis von mindestens 1 km um die befallenen Pflanzen oder die Stelle, an der dieser Schadorganismus festgestellt wurde;
+mindestens im ersten Jahr muss die Überwachung regelmässig und intensiv sein;
+c. Vernichtung der befallenen Pflanzen- und Holzmaterialien;
+d. Rückverfolgung des Befalls bis zum Ursprung und weitmögliche Verfolgung der Pflanzen bzw. des Holzes, die mit dem Befall in Verbindung stehenden, sowie ihre Untersuchung auf Anzeichen eines Befalls;
+diese Untersuchung schliesst eine gezielte destruktive Probenahme ein;
+e. Massnahmen zur Sensibilisierung der Öffentlichkeit für die Bedrohung
+durch den Schadorganismus;
+
+80
+
+Vorübergehenden Pflanzenschutzmassnahmen. V des BLW
+
+f.
+
+916.202.1
+
+jegliche andere Massnahme, die zur Tilgung des spezifizierten Organismus beitragen kann, unter Berücksichtigung des ISPM Nr. 943, und
+Anwendung eines integrierten Konzepts nach den Grundsätzen des
+ISPM Nr. 1444.
+
+Die Massnahmen gemäss der Buchstaben a bis f sind in einem Bericht
+gemäss Kapitel VIII zu präsentieren.
+
+43
+
+44
+
+Der ISPM Nr. 9 «Guidelines for pest eradication programmes» (Ausgabe vom
+15.12.2011) kann unter www.ippc.int > Core Activities > Standard Setting > Adopted
+Standards kostenlos abgerufen werden.
+Der ISPM Nr. 14 «The use of integrated measures in a systems approach for pest risk
+management» (Ausgabe vom 8.1.2014) kann unter www.ippc.int > Core Activities >
+Standard Setting > Adopted Standards kostenlos abgerufen werden.
+
+81
+
+916.202.1
+
+82
 
 Landwirtschaftliche Produktion
