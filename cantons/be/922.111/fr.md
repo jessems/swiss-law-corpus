@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "922.111"
 title: "Jagdverordnung"
 lang: "fr"
-version: "2013-06-01"
-source: "https://www.lexfind.ch/tolv/100515/fr"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/100522/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19601"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance
 sur la chasse (OCh)
-du 26.02.2003 (état au 01.06.2013)
+du 26.02.2003 (état au 01.01.2016)
 
 Le Conseil-exécutif du canton de Berne,
 vu l'article 7, alinéa 4 et l'article 34 de la loi du 25 mars 2002 sur la chasse et la
@@ -65,7 +65,7 @@ RSB 922.11
 * Tableaux des modifications à la fin du document
 03-29
 
-2
+922.111
 2
 
 a
@@ -74,7 +74,8 @@ c
 d
 e
 
-922.111
+2
+
 Elle indique pour chaque zone de gestion du gibier:
 les populations à atteindre et leurs structures,
 la limite visée des dommages causés par la faune sauvage,
@@ -89,9 +90,9 @@ Exécution de la planification de la chasse
 1
 L'Inspection de la chasse constate chaque année, d'entente avec les services
 concernés, pour chaque zone de gestion du gibier si sont intervenues des
-modifications essentielles des bases de la planification de la chasse au sens de
-l'article 3, alinéa 1, qui rendent nécessaires une adaptation de la planification
-de la chasse.
+modifications essentielles des bases de la planification de la chasse au sens
+de l'article 3, alinéa 1, qui rendent nécessaires une adaptation de la
+planification de la chasse.
 2
 
 Là où tel est le cas, l'Inspection de la chasse exécute la planification de la
@@ -134,11 +135,11 @@ reconnus.
 Art. 7
 Autorisations spéciales
 1
-L'Inspection de la chasse peut attribuer des autorisations de chasse spéciales,
-limitées dans le temps et l'espace, pour des animaux isolés ou des espèces
-particulières ainsi que pour la fauconnerie à des organes de surveillance et à
-des personnes ou groupes de personnes autorisés à se procurer une patente
-de chasse.
+L'Inspection de la chasse peut attribuer des autorisations de chasse
+spéciales, limitées dans le temps et l'espace, pour des animaux isolés ou des
+espèces particulières ainsi que pour la fauconnerie à des organes de
+surveillance et à des personnes ou groupes de personnes autorisés à se
+procurer une patente de chasse.
 2
 
 Elle fixe dans l'autorisation les dispositions dérogeant aux prescriptions
@@ -147,7 +148,8 @@ générales sur la chasse et la manière d'établir le rapport.
 
 Pour les autorisations spéciales, un émolument peut être perçu dont le
 montant dépend de l'importance de l'autorisation pour la gestion de la faune
-sauvage et de la valeur qu'elle représente pour le ou la titulaire de l'autorisation.
+sauvage et de la valeur qu'elle représente pour le ou la titulaire de
+l'autorisation.
 Art. 8
 Mesures de défense personnelle autorisées
 1
@@ -156,9 +158,9 @@ domestiques, les cultures agricoles ou les propriétés foncières exploitées e
 propre subissent des dommages causés par les renards, les blaireaux, les
 fouines et les martres, les ratons laveurs, les corneilles noires, les corbeaux
 freux, les pies, les geais, les tourterelles turques, les étourneaux, les merles et
-les pigeons domestiques retournés à l'état sauvage, est autorisée à effaroucher
-ou, si nécessaire, à tirer ou à capturer puis à tuer les animaux causant ces
-dommages. *
+les pigeons domestiques retournés à l'état sauvage, est autorisée à
+effaroucher ou, si nécessaire, à tirer ou à capturer puis à tuer les animaux
+causant ces dommages. *
 2
 
 Elle prend toutes les précautions pour épargner à l'animal des souffrances
@@ -173,16 +175,16 @@ des fusils de petit calibre.
 
 Des personnes qui ont réussi un examen de chasse reconnu peuvent prêter
 assistance lors de l'exécution des mesures de défense personnelle.
+
+922.111
+
+4
+
 5
 
 Les renards, les blaireaux, les fouines et les martres, ainsi que les ratons
 laveurs tirés dans le cadre de la défense personnelle doivent être annoncés
 dans les deux jours au ou à la garde-faune.
-
-4
-
-922.111
-
 Art. 9
 Mesures de défense personnelle interdites
 1
@@ -290,9 +292,9 @@ L'affût de nuit est réservé.1)
 
 Ancien alinéa 2
 
-6
-
 922.111
+
+6
 
 Art. 15
 Restrictions de lieu
@@ -302,8 +304,8 @@ a
 
 dans les zones de protection de la faune sauvage ou dans les réserves
 naturelles caractérisées par une interdiction de chasser, désignées de
-manière particulière dans l'ordonnance du 26 février 2003 sur la protection
-de la faune sauvage (OPFS)2),
+manière particulière dans l'ordonnance du 26 février 2003 sur la
+protection de la faune sauvage (OPFS)2),
 b
 dans les zones désignées par la Direction de l'économie publique sur la
 base de l'article 36 et dans les aires d'accès aux ouvrages de passage à
@@ -321,8 +323,8 @@ titulaires d'une patente de chasse bernoise.
 4
 
 Les titulaires d’une autorisation de chasser peuvent chasser le renard, le
-blaireau, la fouine, le chien viverrin ou le raton laveur avec le consentement des
-habitants et habitantes des bâtiments habités en permanence concernés, y
+blaireau, la fouine, le chien viverrin ou le raton laveur avec le consentement
+des habitants et habitantes des bâtiments habités en permanence concernés, y
 compris à l’intérieur du rayon de 100 mètres visé à l’alinéa 1, lettre c. *
 Art. 16
 Exceptions
@@ -369,9 +371,9 @@ cette décision en indiquant la possibilité de recourir auprès de la Direction
 l'économie publique.
 2
 
-Lors de la procédure de recours, la Direction de l'économie publique peut faire
-appel, pour l'examen spécialisé, à un groupe d'experts composé d'au maximum
-trois spécialistes, nommé par la CCPFS.
+Lors de la procédure de recours, la Direction de l'économie publique peut
+faire appel, pour l'examen spécialisé, à un groupe d'experts composé d'au
+maximum trois spécialistes, nommé par la CCPFS.
 3
 
 Les membres du groupe d'experts perçoivent la même indemnisation que les
@@ -394,10 +396,10 @@ b
 trois tirs à balle sur une cible à 100 m de distance au moins et
 cinq tirs à grenaille sur une cible à 20 m de distance au moins.
 3
-Le lieu et la date du tir de réglage doivent être inscrits avant le premier tir dans
-le carnet de contrôle des animaux tirés. Sur demande, le tir de réglage doit être
-établi par présentation d'une feuille de stand ou d'une attestation émanant de la
-société de chasseurs ou de tir.
+Le lieu et la date du tir de réglage doivent être inscrits avant le premier tir
+dans le carnet de contrôle des animaux tirés. Sur demande, le tir de réglage
+doit être établi par présentation d'une feuille de stand ou d'une attestation
+émanant de la société de chasseurs ou de tir.
 4
 
 L'Inspection de la chasse peut reconnaître comme valable un tir de réglage
@@ -410,9 +412,9 @@ a
 
 35 mètres pour le tir à grenaille et à balle pour canons lisses,
 
-8
-
 922.111
+
+8
 
 b
 
@@ -432,8 +434,8 @@ est réservé.
 2
 
 Il est permis d’amener à pied l’arme non chargée dans le territoire de chasse
-ou de la remporter non chargée la veille ou le lendemain d’un jour de chasse en
-empruntant les chemins ordinaires.
+ou de la remporter non chargée la veille ou le lendemain d’un jour de chasse
+en empruntant les chemins ordinaires.
 3
 
 Les armes à feu et les munitions ne peuvent être transportées que
@@ -545,9 +547,9 @@ par d'autres offices ou par des tiers.
 Les droits d'accès à la banque de données doivent être attribués nommément
 au sein de l'Inspection de la chasse.
 
-10
-
 922.111
+
+10
 
 4 Gibier tombé
 Art. 23
@@ -556,23 +558,21 @@ Sont réputés gibier tombé le gibier mort, malade, blessé ou des parties de c
 gibier, ainsi que les jeunes sujets abandonnés ou orphelins.
 2
 
-Le gibier tombé doit être immédiatement annoncé au ou à la garde-faune ou à
-la police cantonale.
+Le gibier tombé doit être immédiatement annoncé au ou à la garde-faune ou
+à la police cantonale.
 3
 
 L'Inspection de la chasse décide de son utilisation ultérieure.
 
 4
 
-L'Office de l'agriculture et de la nature conclut avec une organisation
-appropriée une convention de prestations sur l'exploitation de l'Etablissement
-cantonal d'élevage du gibier de Landshut et lui remet les animaux capables de
-survie pour soins. *
+…*
+
 5
 
-Le gibier tombé ne peut être enlevé que moyennant annonce immédiate au ou
-à la garde-faune. Le gibier tombé inutilisable peut être laissé à celui ou celle qui
-l'a trouvé, pour autant qu'il ne soit pas utilisé par le canton.
+Le gibier tombé ne peut être enlevé que moyennant annonce immédiate au
+ou à la garde-faune. Le gibier tombé inutilisable peut être laissé à celui ou celle
+qui l'a trouvé, pour autant qu'il ne soit pas utilisé par le canton.
 
 5 Aspects financiers
 5.1 Création et gestion de la Caisse pour la protection de la faune
@@ -580,10 +580,11 @@ sauvage
 Art. 24
 Création et placement du patrimoine
 1
-Le service chargé par l'Office de l'agriculture et de la nature de la gestion de la
-Caisse pour la protection de la faune sauvage fait ouvrir pour les transactions
-financières un compte sous le nom «Caisse pour la protection de la faune
-sauvage du canton de Berne» auprès d'une institution bancaire de son choix. *
+Le service chargé par l'Office de l'agriculture et de la nature de la gestion de
+la Caisse pour la protection de la faune sauvage fait ouvrir pour les
+transactions financières un compte sous le nom «Caisse pour la protection de
+la faune sauvage du canton de Berne» auprès d'une institution bancaire de son
+choix. *
 2
 
 Il place le patrimoine de manière à ce que soient garantis la sécurité, un
@@ -594,21 +595,21 @@ que des liquidités.
 Il concède au canton des possibilités appropriées d'intervention auprès de
 l'institution bancaire afin que les droits du mandant et les devoirs de
 surveillance puissent être garantis.
-
-11
-
-922.111
-
 Art. 25
 
 Fixation du supplément destiné à la protection et du patrimoine de
 la Caisse
 1
 La Direction de l'économie publique fixe, après consultation du service
-mandaté, le montant du supplément destiné à la protection de la faune sauvage
-de manière à ce que le patrimoine de la Caisse pour la protection de la faune
-sauvage soit, à la fin de l'exercice annuel, d'au moins 100'000 francs et au
-maximum de 500'000 francs.
+mandaté, le montant du supplément destiné à la protection de la faune
+sauvage de manière à ce que le patrimoine de la Caisse pour la protection de
+la faune sauvage soit, à la fin de l'exercice annuel, d'au moins 100'000 francs
+et au maximum de 500'000 francs.
+
+11
+
+922.111
+
 Art. 26
 Mesures donnant droit à des contributions, bénéficiaires
 1
@@ -637,30 +638,33 @@ g
 les frais de gestion de la Caisse pour la protection de la faune sauvage.
 2
 Peuvent être bénéficiaires de contributions tous les organes responsables de
-droit privé ou tous les particuliers qui exécutent des mesures de protection de la
-faune sauvage au sens de l'alinéa 1.
+droit privé ou tous les particuliers qui exécutent des mesures de protection de
+la faune sauvage au sens de l'alinéa 1.
 Art. 27
 Conditions et charges
 1
 Le service chargé de la gestion de la Caisse pour la protection de la faune
-sauvage peut lier le versement des contributions à des conditions et charges en
-rapport avec l'objet de la mesure.
+sauvage peut lier le versement des contributions à des conditions et charges
+en rapport avec l'objet de la mesure.
 Art. 28
 Décompte final
 1
 Par le décompte final annuel, le ou la bénéficiaire rend compte de l'affectation
 des contributions touchées.
-
-12
-
-922.111
-
 Art. 29
 Garantie de l'objectif des contributions
 1
 Les dispositions de la loi du 16 septembre 1992 sur les subventions
 cantonales (LCSu)1) sont applicables par analogie pour la garantie de l'objectif
 des contributions.
+
+1)
+
+RSB 641.1
+
+922.111
+
+12
 
 5.2 Diverses prestations financières et remboursement
 Art. 30
@@ -700,14 +704,6 @@ En cas de ventes insuffisantes de patentes supplémentaires, la Direction de
 l'économie publique peut réduire de 40 francs au maximum la taxe régalienne
 par patente supplémentaire.
 
-1)
-
-RSB 641.1
-
-13
-
-922.111
-
 6 Commission de la chasse et de la protection de la faune sauvage
 (CCPFS)
 Art. 34
@@ -725,7 +721,13 @@ de la protection de la nature et des oiseaux (une personne par domaine),
 de l'économie forestière (deux personnes),
 de l'agriculture (une personne),
 de la protection des animaux (une personne).
+
+13
+
+922.111
+
 2
+
 Les membres de la CCPFS sont choisis de manière à ce que les intérêts du
 sport et du tourisme soient aussi représentés.
 3
@@ -761,10 +763,6 @@ Art. 36
 La Direction de l'économie publique édictera dans une ordonnance de
 direction d'autres prescriptions d'exécution, en particulier sur
 a
-
-les catégories d'animaux pouvant être chassés,
-
-14
 b
 c
 d
@@ -776,7 +774,7 @@ i
 k
 l
 
-922.111
+les catégories d'animaux pouvant être chassés,
 l'émission d'autorisations de chasser,
 l'affût de nuit,
 l'utilisation de chiens de chasse,
@@ -787,6 +785,10 @@ le contrôle des animaux tirés et l'obligation de présenter les pièces,
 les animaux inutilisables,
 les examens,
 les émoluments de tir pour tirs d'assainissement.
+
+922.111
+
+14
 
 9 Dispositions transitoires et dispositions finales
 Art. 37
@@ -815,8 +817,8 @@ Les actes législatifs suivants sont abrogés:
 2.
 3.
 
-ordonnance du 25 mars 1992 sur la chasse et sur la protection du gibier et
-des oiseaux (OCh) (RSB 922.111),
+ordonnance du 25 mars 1992 sur la chasse et sur la protection du gibier
+et des oiseaux (OCh) (RSB 922.111),
 ordonnance du 4 juin 1975 concernant les examens d'aptitude des
 chasseurs (RSB 922.21),
 ordonnance du 14 octobre 1992 sur l'examen complémentaire pour les
@@ -827,16 +829,8 @@ Entrée en vigueur
 1
 La présente ordonnance entre en vigueur le 1er mai 2003.
 
-1)
-2)
-
-BSG 922.51
-BSG 426.111
-
-15
 Berne, le 26 février 2003
 
-922.111
 Au nom du Conseil-exécutif,
 la présidente: Zölch
 le chancelier: Nuspliger
@@ -844,7 +838,13 @@ le chancelier: Nuspliger
 Approuvée par le Département fédéral de l'environnement, des transports, de
 l'énergie et de la communication le 26 mars 2003
 
-16
+1)
+2)
+
+BSG 922.51
+BSG 426.111
+
+15
 
 922.111
 
@@ -872,6 +872,7 @@ Décision
 20.02.2013
 20.02.2013
 20.02.2013
+04.12.2013
 
 Entrée en
 vigueur
@@ -897,6 +898,7 @@ vigueur
 01.06.2013
 01.06.2013
 01.06.2013
+01.01.2016
 
 Elément
 
@@ -926,6 +928,7 @@ Art. 8 al. 1
 Art. 10
 Art. 22 al. 3
 Annexe 1
+Art. 23 al. 4
 
 première version
 modifié
@@ -949,6 +952,7 @@ modifié
 modifié
 introduit
 Contenu modifié
+abrogé
 
 03-29
 03-97
@@ -972,10 +976,11 @@ Contenu modifié
 13-31
 13-31
 13-31
-
-17
+14-11
 
 922.111
+
+16
 
 Tableau des modifications par disposition
 Elément
@@ -996,6 +1001,7 @@ Art. 19
 Art. 22 al. 3
 Titre 3.6
 Art. 22a
+Art. 23 al. 4
 Art. 23 al. 4
 Art. 24 al. 1
 Art. 34 al. 3
@@ -1020,6 +1026,7 @@ Annexe 2
 13.04.2011
 13.04.2011
 22.10.2003
+04.12.2013
 22.10.2003
 22.10.2003
 22.10.2003
@@ -1045,6 +1052,7 @@ vigueur
 01.09.2011
 01.09.2011
 01.01.2004
+01.01.2016
 01.01.2004
 01.01.2004
 01.01.2004
@@ -1072,6 +1080,7 @@ introduit
 introduit
 introduit
 modifié
+abrogé
 modifié
 modifié
 modifié
@@ -1095,6 +1104,7 @@ Contenu modifié
 11-46
 11-46
 03-97
+14-11
 03-97
 03-97
 03-97
