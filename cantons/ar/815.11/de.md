@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "815.11"
 title: "Verordnung über die Lebensmittelkontrolle"
 lang: "de"
-version: "1996-09-09"
-source: "https://ar.clex.ch/api/de/texts_of_law/815.11/versions/337/show_as_json"
+version: "2016-01-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/815.11/versions/1053/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1884"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Lebensmittelkontrolle
 
 (LKV)
 
-vom 09.09.1996 (Stand 09.09.1996)
+vom 09.09.1996 (Stand 01.01.2016)
 
 Der Kantonsrat des Kantons Appenzell A.Rh.,
 
@@ -37,9 +37,9 @@ verordnet:
 - b) der Lebensmittelinspektor;
 - c) die Lebensmittelkontrolleure.
 
-<sup>2</sup> Die Kontrollorgane werden vom Regierungsrat gewählt und stehen unter der Aufsicht des Departements Gesundheit.
+<sup>2</sup> Die Kontrollorgane werden vom Regierungsrat gewählt und stehen unter der Aufsicht des Departements Gesundheit und Soziales. \*
 
-<sup>3</sup> Das Departement Gesundheit sorgt für die Aus- und Weiterbildung der Kontrollorgane.
+<sup>3</sup> Das Departement Gesundheit und Soziales sorgt für die Aus- und Weiterbildung der Kontrollorgane. \*
 
 ###### Art. 3 Aufgaben der Kontrollorgane
 
@@ -63,7 +63,7 @@ verordnet:
 
 ###### Art. 6 Information der Öffentlichkeit
 
-<sup>1</sup> Der Kantonschemiker informiert in Absprache mit dem Departement Gesundheit die Öffentlichkeit über den Umlauf gesundheitsgefährdender Lebensmittel und Gebrauchsgegenstände und gibt ihr Verhaltensempfehlungen[^5].
+<sup>1</sup> Der Kantonschemiker informiert in Absprache mit dem Departement Gesundheit und Soziales die Öffentlichkeit über den Umlauf gesundheitsgefährdender Lebensmittel und Gebrauchsgegenstände und gibt ihr Verhaltensempfehlungen[^5]. \*
 
 <sup>2</sup> Die Betreiber öffentlicher Wasserversorgungsanlagen informieren ihre Bezüger mindestens einmal im Jahr über die Qualität des Trinkwassers.
 
@@ -73,15 +73,15 @@ verordnet:
 
 ###### Art. 8 Strafverfolgung
 
-<sup>1</sup> Die Kontrollorgane zeigen Widerhandlungen gegen Vorschriften des Lebensmittelrechts dem Verhöramt an. In leichten Fällen können sie von einer Strafanzeige absehen und den Verantwortlichen verwarnen.
+<sup>1</sup> Die Kontrollorgane zeigen Widerhandlungen gegen Vorschriften des Lebensmittelrechts der Staatsanwaltschaft an. In leichten Fällen können sie von einer Strafanzeige absehen und den Verantwortlichen verwarnen.
 
-<sup>2</sup> Die Kontrollorgane beschlagnahmen zuhanden des Verhöramtes die als Beweismittel geeigneten Gegenstände und sind zu diesem Zwecke befugt, Räume und Behältnisse zu durchsuchen. Sie können die Mitwirkung der Kantonspolizei verlangen.
+<sup>2</sup> Die Kontrollorgane beschlagnahmen zuhanden der Staatsanwaltschaft die als Beweismittel geeigneten Gegenstände und sind zu diesem Zwecke befugt, Räume und Behältnisse zu durchsuchen. Sie können die Mitwirkung der Kantonspolizei verlangen.
 
 ###### Art. 9 Rechtsschutz
 
-<sup>1</sup> Gegen Verfügungen über Massnahmen nach Art. 28 bis 30 LMG kann innert fünf Tagen beim Kantonschemiker Einsprache geführt werden. Gegen den Einspracheentscheid steht innert zehn Tagen der Rekurs an das Departement Gesundheit offen.
+<sup>1</sup> Gegen Verfügungen über Massnahmen nach Art. 28 bis 30 LMG kann innert fünf Tagen beim Kantonschemiker Einsprache geführt werden. Gegen den Einspracheentscheid steht innert zehn Tagen der Rekurs an das Departement Gesundheit und Soziales offen. \*
 
-<sup>2</sup> Gegen andere Verfügungen der Kontrollorgane kann innert zwanzig Tagen Rekurs an das Departement Gesundheit erhoben werden.
+<sup>2</sup> Gegen andere Verfügungen der Kontrollorgane kann innert zwanzig Tagen Rekurs an das Departement Gesundheit und Soziales erhoben werden. \*
 
 ###### Art. 10 Interkantonale Verträge
 
@@ -108,12 +108,22 @@ Lf. Nr. / Abl. 607
 | Beschluss | Inkrafttreten | Element | Änderung | Lf. Nr. / Abl. |
 |---|---|---|---|---|
 | 09.09.1996 | 09.09.1996 | Erlass | Erstfassung | 607 |
+| 11.05.2015 | 01.01.2016 | Art. 2 Abs. 2 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 2 Abs. 3 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 6 Abs. 1 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 9 Abs. 1 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 9 Abs. 2 | geändert | 1287 / 2015, S. 588 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Lf. Nr. / Abl. |
 |---|---|---|---|---|
 | Erlass | 09.09.1996 | 09.09.1996 | Erstfassung | 607 |
+| Art. 2 Abs. 2 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 2 Abs. 3 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 6 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 9 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 9 Abs. 2 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
 
 [^1]: LMG (SR 817.0)
 [^2]: KV (bGS (111.1)
