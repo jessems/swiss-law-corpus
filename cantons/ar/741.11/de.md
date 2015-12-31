@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "741.11"
 title: "Wasserbauverordnung"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/8672/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/244250/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2392"
 format: "pdf"
 ---
@@ -13,10 +13,11 @@ format: "pdf"
 
 Wasserbauverordnung
 (WBauV)
-vom 5. Dezember 2006 (Stand 1. Januar 2007)
+vom 5. Dezember 2006 (Stand 1. Januar 2016)
 
 Der Regierungsrat von Appenzell Ausserrhoden,
-gestützt auf Art. 34 des Gesetzes vom 25. September 2006 über den Wasserbau und die Gewässernutzung1),
+gestützt auf Art. 34 des Gesetzes vom 25. September 2006 über den
+Wasserbau und die Gewässernutzung1),
 beschliesst:
 
 I. Allgemeine Bestimmungen
@@ -33,8 +34,9 @@ die Darstellung entspricht jener in den Grundbuchplänen.
 2
 
 Im Gewässerkataster enthaltene Gewässer gelten, soweit die Rechtsnatur
-noch nicht rechtskräftig festgelegt worden ist, vermutungsweise als öffentliche Gewässer. Ist die Rechtsnatur eines Gewässers umstritten, können betroffene Grundeigentümerinnen und Grundeigentümer vom Departement
-Bau und Umwelt einen Entscheid verlangen3).
+noch nicht rechtskräftig festgelegt worden ist, vermutungsweise als öffentliche Gewässer. Ist die Rechtsnatur eines Gewässers umstritten, können
+betroffene Grundeigentümerinnen und Grundeigentümer vom Departement
+Bau und Volkswirtschaft einen Entscheid verlangen3). *
 Art. 2
 
 Überwachung der Gewässer
@@ -53,9 +55,9 @@ WBauG (bGS 741.1)
 Art. 8 lit. a WBauG
 3)
 Art. 3 Abs. 3 WBauG
+* vgl. Änderungstabelle am Schluss des Erlasses
+Lf. Nr. / Abl. 971
 2)
-
-971
 
 1
 
@@ -72,7 +74,8 @@ Periodisch anfallende, kleinere Unterhaltsarbeiten
 
 1
 
-Periodisch anfallende, kleinere Unterhaltsmassnahmen wie Bestockungspflege oder Geschieberäumungen können durch die Fachstelle ohne die gemäss Perimeterverordnung vorgesehenen Meldungen1) erfolgen. Der Kostenverteiler wird dadurch nicht tangiert.
+Periodisch anfallende, kleinere Unterhaltsmassnahmen wie Bestockungspflege oder Geschieberäumungen können durch die Fachstelle ohne die gemäss Perimeterverordnung vorgesehenen Meldungen 4) erfolgen. Der
+Kostenverteiler wird dadurch nicht tangiert.
 Art. 4
 
 Vereinfachtes Verfahren
@@ -114,7 +117,7 @@ Hydrologisches Gutachten.
 
 Die Fachstelle kann zusätzliche Unterlagen wie Detailpläne oder geologische Gutachten verlangen.
 
-1)
+4)
 
 2
 
@@ -135,9 +138,9 @@ Konzessionsprojekt berührt ist und ein schutzwürdiges Interesse an dessen
 Realisierung, Verhinderung oder Änderung hat.
 2
 
-Das Departement Bau und Umwelt versucht, die Einsprachen auf dem
-Wege der Verständigung zu erledigen. Bei wesentlichen Änderungen ist die
-öffentliche Auflage zu wiederholen.
+Das Departement Bau und Volkswirtschaft versucht, die Einsprachen auf
+dem Wege der Verständigung zu erledigen. Bei wesentlichen Änderungen
+ist die öffentliche Auflage zu wiederholen. *
 Art. 7
 
 Konzessionserteilung
@@ -163,10 +166,10 @@ entgegenstehen.
 2
 
 Streitigkeiten über die Abtretungspflicht entscheidet der Regierungsrat.
-Vorbehalten bleibt die Zuständigkeit des Bundesgerichts1).
+Vorbehalten bleibt die Zuständigkeit des Bundesgerichts5).
 3
 
-Im Übrigen ist die Enteignung nach dem Bundesgesetz über die Enteignung durchzuführen2).
+Im Übrigen ist die Enteignung nach dem Bundesgesetz über die Enteignung durchzuführen6).
 Art. 9
 
 Konzessionsbestimmungen
@@ -177,8 +180,8 @@ Konzessionsbestimmungen wie Inhalt, Dauer, Erneuerung, Verwirkung und
 Folgen des Erlöschens der Konzession werden unter Beachtung der Bestimmungen der Bundesgesetzgebung durch den Regierungsrat im Einzelfall
 festgelegt.
 
-1)
-2)
+5)
+6)
 
 Art. 46 Abs. 2 und 3 Wasserrechtsgesetz (WRG; SR 721.80)
 EntG (SR 711)
@@ -199,12 +202,12 @@ rechtskräftig vorliegt.
 2
 
 Zuständigkeit und Verfahren zur Erteilung der Baubewilligung richten sich
-nach dem Gesetz über die Raumplanung und das Baurecht1).
+nach dem Gesetz über die Raumplanung und das Baurecht7).
 3
 
 Das Konzessionierungs- und das Baubewilligungsverfahren sind inhaltlich
 zu koordinieren. Die Bauentscheide von Gemeinde und Kanton werden
-gleichzeitig mit dem Konzessionsentscheid des Regierungsrats eröffnet. Einheitliche Rechtsmittelinstanz für alle Verfahren ist das Verwaltungsgericht.
+gleichzeitig mit dem Konzessionsentscheid des Regierungsrats eröffnet. Einheitliche Rechtsmittelinstanz für alle Verfahren ist das Obergericht.
 Art. 11
 
 Abgabe für Wasserentnahmen
@@ -232,15 +235,69 @@ V. Inkrafttreten
 Art. 13
 1
 
-Die Verordnung tritt mit dem Gesetz in Kraft2).
+Die Verordnung tritt mit dem Gesetz in Kraft8).
 
-1)
+7)
 
 Baugesetz (bGS 721.1)
 1. Januar 2007
 
-2)
+8)
 
 4
 
 (5.)
+
+Ausserrhodische Gesetzessammlung
+
+741.11
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+11.05.2015
+11.05.2015
+
+Inkrafttreten
+01.01.2016
+01.01.2016
+
+Element
+Art. 1 Abs. 2
+Art. 6 Abs. 2
+
+Änderung
+geändert
+geändert
+
+Lf. Nr. / Abl.
+1287 / 2015, S. 588
+1287 / 2015, S. 588
+
+5
+
+741.11
+
+Ausserrhodische Gesetzessammlung
+
+Änderungstabelle - Nach Artikel
+Element
+Art. 1 Abs. 2
+Art. 6 Abs. 2
+
+6
+
+Beschluss
+11.05.2015
+11.05.2015
+
+Inkrafttreten
+01.01.2016
+01.01.2016
+
+Änderung
+geändert
+geändert
+
+Lf. Nr. / Abl.
+1287 / 2015, S. 588
+1287 / 2015, S. 588
