@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "500.000"
 title: "Gesetz über das Gesundheitswesen des Kantons Graubünden"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/45928/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/45930/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8571"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Gesetz über das Gesundheitswesen des Kantons
 Graubünden (Gesundheitsgesetz)
-Vom 2. Dezember 1984 (Stand 1. Januar 2013)
+Vom 2. Dezember 1984 (Stand 1. Januar 2016)
 
 Vom Volke angenommen am 2. Dezember 19841)
 
@@ -107,15 +107,13 @@ Art. 8 *
 
 500.000
 Art. 9
-5. Bezirksärzte *
+5. Amtsärzte *
 1
-Die Bezirksärzte und ihre Stellvertreter werden von der Regierung im Nebenamt
-auf vier Jahre gewählt. Sie sind die gesundheitspolizeilichen Aufsichts- und
-Vollzugsorgane des Departementes und erfüllen die gerichtsärztlichen und anderen
-amtsärztlichen Aufgaben.
+Die Amtsärzte und ihre Stellvertreter werden von der Regierung im Nebenamt auf
+vier Jahre gewählt. Sie sind die gesundheitspolizeilichen Aufsichts- und Vollzugsorgane des Departementes und erfüllen die gerichtsärztlichen und anderen amtsärztlichen Aufgaben. *
 2
-Jeder im Kanton praktizierende Arzt kann zur Übernahme amtlicher Aufgaben verpflichtet werden, wenn besondere Fachkenntnisse erforderlich sind oder der Bezirksarzt beziehungsweise sein Stellvertreter im Ausstand ist oder nicht zur Verfügung
-steht.
+Jeder im Kanton praktizierende Arzt kann zur Übernahme amtlicher Aufgaben verpflichtet werden, wenn besondere Fachkenntnisse erforderlich sind oder der Amtsarzt beziehungsweise sein Stellvertreter im Ausstand ist oder nicht zur Verfügung
+steht. *
 3
 Die Regierung regelt durch Verordnung die Rechte und Pflichten der Bezirksärzte.
 Art. 10 *
@@ -133,7 +131,7 @@ Die Gemeinden sind zuständig für die örtliche öffentliche Gesundheitspflege 
 Gesundheitspolizei sowie für Aufgaben, die ihnen durch eidgenössische und kantonale Gesetze übertragen sind.
 2
 Sie überwachen insbesondere die Umwelt- und Wohnhygiene, treffen Massnahmen
-gegen allgemein gesundheitsgefährdende und gesundheitsschädliche Beeinträchtigungen, besorgen das Friedhof- und Bestattungswesen und sorgen für stationäre Angebote für die Pflege und Betreuung von Langzeitpatienten und von betagten Personen, die häusliche Pflege und Betreuung, die Mütter- und Väterberatung, die Säug lingspflege, den schulärztlichen und den schulzahnärztlichen Dienst. *
+gegen allgemein gesundheitsgefährdende und gesundheitsschädliche Beeinträchtigungen, besorgen das Friedhof- und Bestattungswesen und sorgen für stationäre Angebote für die Pflege und Betreuung von Langzeitpatienten und von betagten Personen, die häusliche Pflege und Betreuung, den schulärztlichen Dienst und den schulzahnärztlichen Dienst. *
 3
 Die Gemeinden können diese Aufgaben auch an geeignete öffentliche oder private
 Institutionen sowie an Privatpersonen übertragen oder im Rahmen von Gemeindeverbindungen lösen.
@@ -150,11 +148,11 @@ a)
 gemeindeübergreifende Aufgaben;
 b)
 die fachliche Unterstützung der Gemeinden;
-c)
-die Koordination der Aktivitäten der Gemeinden.
+c) * die Koordination der Aktivitäten der Gemeinden;
+d) * die unentgeltliche Beratung der Mütter und Väter in der Pflege und Betreuung
+von Säuglingen und Kleinkindern.
 2
 Er kann einzelne Aufgaben Dritten übertragen. *
-
 3
 
 500.000
@@ -488,9 +486,9 @@ mit der Erfüllung des 70sten Altersjahres.
 2
 
 Die Bewilligung erlischt mit der Erfüllung des 70sten Altersjahres nicht, wenn die
-betreffende Person aufgrund eines bezirksärztlichen Zeugnisses den Nachweis erbringt, sowohl in physischer als auch in psychischer Hinsicht in der Lage zu sein,
-weiterhin den Beruf ausüben zu können. Der Nachweis ist jeweils alle zwei Jahre
-einzureichen.
+betreffende Person aufgrund eines amtsärztlichen Zeugnisses den Nachweis erbringt,
+sowohl in physischer als auch in psychischer Hinsicht in der Lage zu sein, weiterhin
+den Beruf ausüben zu können. Der Nachweis ist jeweils alle zwei Jahre einzureichen. *
 Art. 31
 Verweigerung, Entzug
 1
@@ -1092,6 +1090,13 @@ Beschluss
 31.08.2012
 31.08.2012
 31.08.2012
+18.11.2014
+18.11.2014
+18.11.2014
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
 
 Inkrafttreten
 01.04.2006
@@ -1139,6 +1144,13 @@ Inkrafttreten
 01.01.2013
 01.01.2013
 01.01.2013
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 
 Element
 Art. 53 Abs. 2
@@ -1186,6 +1198,13 @@ Art. 19
 Art. 23
 Art. 25 Abs. 1
 Art. 26
+Art. 12 Abs. 2
+Art. 13 Abs. 1, c)
+Art. 13 Abs. 1, d)
+Art. 9
+Art. 9 Abs. 1
+Art. 9 Abs. 2
+Art. 30a Abs. 2
 
 Änderung
 aufgehoben
@@ -1233,6 +1252,13 @@ totalrevidiert
 totalrevidiert
 geändert
 aufgehoben
+geändert
+geändert
+eingefügt
+Titel geändert
+geändert
+geändert
+geändert
 
 AGS Fundstelle
 2006, 1799
@@ -1244,7 +1270,13 @@ AGS Fundstelle
 2010, 2405
 2010, 2405
 2010, 2405
--
+2014-031
+2014-031
+2014-031
+2015-005
+2015-005
+2015-005
+2015-005
 
 17
 
@@ -1265,11 +1297,17 @@ Art. 6a Abs. 1, g)
 Art. 7
 Art. 8
 Art. 9
+Art. 9
+Art. 9 Abs. 1
+Art. 9 Abs. 2
 Art. 10
 Art. 11
 Art. 12 Abs. 2
+Art. 12 Abs. 2
 Titel 3.
 Art. 13 Abs. 1
+Art. 13 Abs. 1, c)
+Art. 13 Abs. 1, d)
 Art. 13 Abs. 2
 Art. 13 Abs. 3
 Art. 14
@@ -1307,12 +1345,6 @@ Art. 28d
 Titel 6.
 Titel 6.1.
 Art. 29
-Art. 29a
-Art. 29b
-Art. 30
-Art. 30a
-Art. 31 Abs. 1, a)
-Art. 31 Abs. 3
 
 18
 
@@ -1330,11 +1362,17 @@ Beschluss
 19.10.2005
 19.10.2005
 19.10.2005
+13.01.2015
+13.01.2015
+13.01.2015
 19.10.2005
 19.10.2005
 04.03.2001
+18.11.2014
 19.10.2005
 19.10.2005
+18.11.2014
+18.11.2014
 19.10.2005
 19.10.2005
 19.10.2005
@@ -1372,12 +1410,6 @@ Beschluss
 19.10.2005
 19.10.2005
 19.10.2005
-19.10.2005
-19.10.2005
-19.10.2005
-19.10.2005
-19.10.2005
-19.10.2005
 
 Inkrafttreten
 01.01.1985
@@ -1393,11 +1425,17 @@ Inkrafttreten
 01.04.2006
 01.04.2006
 01.04.2006
+01.01.2016
+01.01.2016
+01.01.2016
 01.04.2006
 01.04.2006
 01.01.2002
+01.01.2016
 01.04.2006
 01.04.2006
+01.01.2016
+01.01.2016
 01.04.2006
 01.04.2006
 01.04.2006
@@ -1435,12 +1473,6 @@ Inkrafttreten
 01.04.2006
 01.04.2006
 01.04.2006
-01.04.2006
-01.04.2006
-01.04.2006
-01.04.2006
-01.04.2006
-01.04.2006
 
 Änderung
 Erstfassung
@@ -1456,11 +1488,17 @@ eingefügt
 totalrevidiert
 aufgehoben
 Titel geändert
+Titel geändert
+geändert
+geändert
 aufgehoben
 aufgehoben
 geändert
 geändert
 geändert
+geändert
+geändert
+eingefügt
 eingefügt
 eingefügt
 totalrevidiert
@@ -1498,21 +1536,28 @@ eingefügt
 geändert
 eingefügt
 totalrevidiert
-eingefügt
-eingefügt
-totalrevidiert
-eingefügt
-geändert
-eingefügt
 
 AGS Fundstelle
 2006, 1799
+2015-005
+2015-005
+2015-005
+2014-031
+2014-031
+2014-031
 2010, 2405
 2010, 2491
 -
 
 500.000
 Element
+Art. 29a
+Art. 29b
+Art. 30
+Art. 30a
+Art. 30a Abs. 2
+Art. 31 Abs. 1, a)
+Art. 31 Abs. 3
 Art. 32
 Titel 6.2.
 Art. 33
@@ -1564,6 +1609,13 @@ Beschluss
 19.10.2005
 19.10.2005
 19.10.2005
+13.01.2015
+19.10.2005
+19.10.2005
+19.10.2005
+19.10.2005
+19.10.2005
+19.10.2005
 19.10.2005
 16.06.2011
 19.10.2005
@@ -1611,6 +1663,13 @@ Inkrafttreten
 01.04.2006
 01.04.2006
 01.04.2006
+01.01.2016
+01.04.2006
+01.04.2006
+01.04.2006
+01.04.2006
+01.04.2006
+01.04.2006
 01.04.2006
 01.01.2012
 01.04.2006
@@ -1654,6 +1713,13 @@ Inkrafttreten
 01.04.2006
 
 Änderung
+eingefügt
+eingefügt
+totalrevidiert
+eingefügt
+geändert
+geändert
+eingefügt
 totalrevidiert
 eingefügt
 totalrevidiert
@@ -1701,6 +1767,7 @@ aufgehoben
 aufgehoben
 
 AGS Fundstelle
+2015-005
 2010, 2405
 2010, 2405
 2010, 2405
