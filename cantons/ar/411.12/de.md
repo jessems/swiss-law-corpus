@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "411.12"
 title: "Verordnung zu den Förderangeboten in den Gemeinden"
 lang: "de"
-version: "2003-08-01"
-source: "https://ar.clex.ch/api/de/texts_of_law/411.12/versions/326/show_as_json"
+version: "2016-01-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/411.12/versions/988/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2181"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>zu den Förderangeboten in den Gemeinden
 
-vom 08.04.2003 (Stand 01.08.2003)
+vom 08.04.2003 (Stand 01.01.2016)
 
 Der Regierungsrat des Kantons Appenzell A.Rh.,
 
@@ -67,7 +67,7 @@ verordnet:
 
 <sup>4</sup> Der Eintritt in das Einschulungsjahr oder in die Einführungsklasse erfolgt in der Regel nach dem letzten Kindergartenjahr. In Einzelfällen ist auch ein späterer Zeitpunkt möglich.
 
-<sup>5</sup> Das Departement Bildung kann zum Einschulungsjahr und zur Einführungsklasse Rahmenbedingungen, namentlich einen Rahmenlehrplan, erlassen.
+<sup>5</sup> Das Departement Bildung und Kultur kann zum Einschulungsjahr und zur Einführungsklasse Rahmenbedingungen, namentlich einen Rahmenlehrplan, erlassen. \*
 
 ###### Art. 6 Kleinklassen
 
@@ -139,7 +139,7 @@ verordnet:
 
 <sup>3</sup> Erweisen sich angeordnete Massnahmen als ungenügend, ist die oder der Lernende durch die Schulleitung mit dem Einverständnis der Erziehungsberechtigten beim Schulpsychologischen Dienst anzumelden.
 
-<sup>4</sup> Das Departement Bildung kann neben dem Schulpsychologischen Dienst weitere Massnahmen zur Förderung von Lernenden, welche zu weitergehenden Leistungen fähig sind, anbieten oder unterstützen.
+<sup>4</sup> Das Departement Bildung und Kultur kann neben dem Schulpsychologischen Dienst weitere Massnahmen zur Förderung von Lernenden, welche zu weitergehenden Leistungen fähig sind, anbieten oder unterstützen. \*
 
 # (6.) VI. Massnahmen für fremdsprachige Lernende, welche keine oder nur geringe Deutschkenntnisse haben
 
@@ -176,9 +176,9 @@ verordnet:
 - e) Angaben zu den Rahmenbedingungen (etwa zu den Lehrenden und der Anzahl Lernender);
 - f) Massnahmen der Gemeinden zur Qualitätssicherung.
 
-<sup>2</sup> Das Departement Bildung stellt den Gemeinden eine standardisierte Vorlage zur Verfügung und genehmigt die Konzepte.
+<sup>2</sup> Das Departement Bildung und Kultur stellt den Gemeinden eine standardisierte Vorlage zur Verfügung und genehmigt die Konzepte. \*
 
-<sup>3</sup> Die Gemeinden erstatten dem Departement Bildung jeweils auf Ende eines Schuljahres Bericht zu den Förderangeboten. Das Departement Bildung kann einzelne Massnahmen der Gemeinden auf ihre Wirksamkeit überprüfen.
+<sup>3</sup> Die Gemeinden erstatten dem Departement Bildung und Kultur jeweils auf Ende eines Schuljahres Bericht zu den Förderangeboten. Das Departement Bildung und Kultur kann einzelne Massnahmen der Gemeinden auf ihre Wirksamkeit überprüfen. \*
 
 # (8.) VIII. Schlussbestimmungen
 
@@ -193,11 +193,19 @@ Lf. Nr. / Abl. 831
 | Beschluss | Inkrafttreten | Element | Änderung | Lf. Nr. / Abl. |
 |---|---|---|---|---|
 | 08.04.2003 | 01.08.2003 | Erlass | Erstfassung | 831 |
+| 11.05.2015 | 01.01.2016 | Art. 5 Abs. 5 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 12 Abs. 4 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 15 Abs. 2 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 15 Abs. 3 | geändert | 1287 / 2015, S. 588 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Lf. Nr. / Abl. |
 |---|---|---|---|---|
 | Erlass | 08.04.2003 | 01.08.2003 | Erstfassung | 831 |
+| Art. 5 Abs. 5 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 12 Abs. 4 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 15 Abs. 2 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 15 Abs. 3 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
 
 [^1]: Schulverordnung (bGS 411.1)
