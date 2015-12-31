@@ -5,1063 +5,486 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/862"
 title: "Ordinanza del 21 novembre 2007 sulle prestazioni della Confederazione nel campo dell'esecuzione delle pene e delle misure (OPPM)"
 short: "OPPM"
 lang: "it"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/862/20120101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-862-20120101-it-pdf-a.pdf"
-format: "pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/862/20160101/it/xml/fedlex-data-admin-ch-eli-cc-2007-862-20160101-it-xml-2.xml"
+format: "akn"
 ---
 
-Ordinanza
-sulle prestazioni della Confederazione nel
-campo dell’esecuzione delle pene e delle misure
-
 341.1
+
+Ordinanza<br>sulle prestazioni della Confederazione nel<br>campo dell’esecuzione delle pene e delle misure
 
 (OPPM)
-del 21 novembre 2007 (Stato 1° gennaio 2012)
+
+del 21 novembre 2007 (Stato 1° gennaio 2016) (Stato 1° gennaio 2016)
 
 Il Consiglio federale svizzero,
-visti gli articoli 3 capoverso 1 lettera a, 4 capoverso 2, 6, 7 capoversi 2 e 3, 9
-capoverso 2 e 18 capoverso 1 della legge federale del 5 ottobre 19841 sulle
-prestazioni della Confederazione nel campo dell’esecuzione delle pene e delle
-misure (LPPM),
+
+visti gli articoli 3 capoverso 1 lettera a, 4 capoverso 2, 6, 7 capoversi 2 e 3, 9<br>capoverso 2 e 18 capoverso 1 della legge federale del 5 ottobre 1984[^1] sulle <br>prestazioni della Confederazione nel campo dell’esecuzione delle pene e delle misure (LPPM),
+
 ordina:
 
-Capitolo 1: Sussidi d’esercizio agli istituti d’educazione
-Sezione 1: Disposizioni generali
-Art. 12
+# Capitolo 1: Sussidi d’esercizio agli istituti d’educazione
 
-Condizioni per il riconoscimento
+## Sezione 1: Disposizioni generali
 
-1 L’Ufficio federale di giustizia (UFG) concede sussidi d’esercizio (art. 5 LPPM) ai
+###### Art. 1[^2] Condizioni per il riconoscimento
 
-Cantoni a favore di istituti per fanciulli, adolescenti e giovani adulti (istituti
-d’educazione) che ha riconosciuto in virtù dei loro gruppi abitativi sussidiabili.
-2 L’UFG riconosce gli istituti d’educazione che adempiono le seguenti condizioni:
+<sup>1</sup> L’Ufficio federale di giustizia (UFG) concede sussidi d’esercizio (art. 5 LPPM) ai Cantoni a favore di istituti per fanciulli, adolescenti e giovani adulti (istituti d’educazione) che ha riconosciuto in virtù dei loro gruppi abitativi sussidiabili.
 
-a.
+<sup>2</sup>
 
-una pianificazione cantonale o intercantonale dell’esecuzione delle pene e
-delle misure o dell’aiuto alla gioventù dimostra che l’istituto risponde a una
-necessità (art. 3 cpv. 1 lett. a LPPM). Alla prova della necessità si applica
-l’articolo 2;
+L’UFG riconosce gli istituti d’educazione che adempiono le seguenti condizioni:
 
-b.
+- a. una pianificazione cantonale o intercantonale dell’esecuzione delle pene e delle misure o dell’aiuto alla gioventù dimostra che l’istituto risponde a una necessità (art. 3 cpv. 1 lett. a LPPM). Alla prova della necessità si applica l’articolo 2;
+- b. l’organo responsabile, l’organizzazione di gestione e l’impostazione pedagogica, nonché l’edificio e i suoi equipaggiamenti garantiscono l’esercizio a lungo termine e conforme allo scopo dell’istituto;
+- c. l’istituto dispone almeno di un gruppo abitativo socio-pedagogico stazionario di almeno sette posti;
+- d. almeno un terzo dei giorni di permanenza sono giorni riconosciuti. Sono considerati riconosciuti i giorni di permanenza ripartiti su fanciulli, adolescenti e giovani adulti ai sensi dell’articolo 5 capoverso 1 lettera b LPPM e dell’articolo 4 della presente ordinanza. I giorni di permanenza delle persone per le quali l’assicurazione per l’invalidità versa dei sussidi non sono riconosciuti;
+- e. la persona responsabile della direzione dell’istituto dispone di una formazione completa riconosciuta ai sensi dell’articolo 3;
+- f. almeno i tre quarti del personale che esplica un’attività pedagogica devono disporre di una formazione riconosciuta ai sensi dell’articolo 3; la persona responsabile della direzione dell’istituto nonché i collaboratori che seguono una formazione parallela all’impiego sono compresi in questi tre quarti. In via eccezionale e nella misura in cui almeno i due terzi del personale che esplica un’attività pedagogica dispongono di una formazione riconosciuta, l’esigenza dei tre quarti può essere provvisoriamente sospesa;
+- g. l’istituto è aperto a collocandi provenienti da diversi Cantoni;
+- h. l’istituto è conforme al diritto federale.
 
-l’organo responsabile, l’organizzazione di gestione e l’impostazione pedagogica, nonché l’edificio e i suoi equipaggiamenti garantiscono l’esercizio a
-lungo termine e conforme allo scopo dell’istituto;
+<sup>3</sup>
 
-c.
+Un singolo gruppo abitativo ha diritto ai sussidi se:
 
-l’istituto dispone almeno di un gruppo abitativo socio-pedagogico stazionario di almeno sette posti;
+- a. dispone di personale socio‑pedagogico il cui effettivo è appropriato al numero dei collocati e al grado di difficoltà della loro assistenza;
+- b. offre un’assistenza completa, sull’arco di tutto l’anno e delle 24 ore. Sono ammessi al massimo 14 giorni di vacanze aziendali all’anno.
 
-d.
+<sup>4</sup> Gli istituti d’educazione con scuole speciali, la cui clientela è principalmente stata collocata per una formazione speciale, non sono riconosciuti.
 
-almeno un terzo dei giorni di permanenza sono giorni riconosciuti. Sono
-considerati riconosciuti i giorni di permanenza ripartiti su fanciulli, adolescenti e giovani adulti ai sensi dell’articolo 5 capoverso 1 lettera b LPPM e
-dell’articolo 4 della presente ordinanza. I giorni di permanenza delle persone
+###### Art. 2 Prova della necessità
 
-RU 2007 6685
-1
-RS 341
-2
-Nuovo testo giusta il n. I dell'O del 19 ott. 2011, in vigore dal 1° gen. 2012
-(RU 2011 4725).
+<sup>1</sup>
 
-1
+La prova della necessità (art. 3 cpv. 1 lett. a LPPM) contiene le indicazioni su:
 
-341.1
+- a. l’evoluzione della necessità di posti nonché il grado di occupazione dei singoli istituti durante gli ultimi cinque anni;
+- b. l’offerta attuale di posti;
+- c. lo scambio intercantonale di collocamenti;
+- d. l’evoluzione futura della necessità di posti.
 
-Esecuzione delle pene
+<sup>2</sup> Per valutare la necessità l’UFG consulta le statistiche dell’Ufficio federale di statistica (UST), segnatamente le statistiche riguardanti la giustizia penale.
 
-per le quali l’assicurazione per l’invalidità versa dei sussidi non sono riconosciuti;
-e.
+<sup>3</sup> I Cantoni forniscono all’UST i dati necessari per l’allestimento delle pertinenti statistiche.
 
-la persona responsabile della direzione dell’istituto dispone di una formazione completa riconosciuta ai sensi dell’articolo 3;
-
-f.
-
-almeno i tre quarti del personale che esplica un’attività pedagogica devono
-disporre di una formazione riconosciuta ai sensi dell’articolo 3; la persona
-responsabile della direzione dell’istituto nonché i collaboratori che seguono
-una formazione parallela all’impiego sono compresi in questi tre quarti. In
-via eccezionale e nella misura in cui almeno i due terzi del personale che esplica un’attività pedagogica dispongono di una formazione riconosciuta,
-l’esigenza dei tre quarti può essere provvisoriamente sospesa;
-
-g.
-
-l’istituto è aperto a collocandi provenienti da diversi Cantoni;
-
-h.
-
-l’istituto è conforme al diritto federale.
-
-3 Un singolo gruppo abitativo ha diritto ai sussidi se:
-
-a.
-
-dispone di personale socio-pedagogico il cui effettivo è appropriato al numero dei collocati e al grado di difficoltà della loro assistenza;
-
-b.
-
-offre un’assistenza completa, sull’arco di tutto l’anno e delle 24 ore. Sono
-ammessi al massimo 14 giorni di vacanze aziendali all’anno.
-
-4 Gli istituti d’educazione con scuole speciali, la cui clientela è principalmente stata
-
-collocata per una formazione speciale, non sono riconosciuti.
-Art. 2
-
-Prova della necessità
-
-1 La prova della necessità (art. 3 cpv. 1 lett. a LPPM) contiene le indicazioni su:
-
-a.
-
-l’evoluzione della necessità di posti nonché il grado di occupazione dei singoli istituti durante gli ultimi cinque anni;
-
-b.
-
-l’offerta attuale di posti;
-
-c.
-
-lo scambio intercantonale di collocamenti;
-
-d.
-
-l’evoluzione futura della necessità di posti.
-
-2 Per
-
-valutare la necessità l’UFG consulta le statistiche dell’Ufficio federale di
-statistica (UST), segnatamente le statistiche riguardanti la giustizia penale.
-
-3 I Cantoni forniscono all’UST i dati necessari per l’allestimento delle pertinenti
-
-statistiche.
-Art. 3
-
-Formazioni riconosciute
+###### Art. 3 Formazioni riconosciute
 
 Sono riconosciute le formazioni seguenti:
-a.
 
-2
+- a. una formazione parallela all’impiego iniziata o conclusa nell’ambito del lavoro sociale (educazione specializzata, assistenza sociale, animazione socioculturale) in una scuola specializzata superiore o in una scuola universitaria professionale;
+- b. una formazione universitaria completa adeguata alla funzione nell’istituto d’educazione o una formazione equivalente con, dopo la conclusione degli studi, un’attività professionale educativa specifica di almeno sei mesi come educatore svolta presso un’istituzione.
 
-una formazione parallela all’impiego iniziata o conclusa nell’ambito del
-lavoro sociale (educazione specializzata, assistenza sociale, animazione
-socioculturale) in una scuola specializzata superiore o in una scuola universitaria professionale;
+###### Art. 4 Fanciulli e adolescenti il cui comportamento sociale è gravemente turbato
 
-Prestazioni della Confederazione. O
+Sono considerati fanciulli e adolescenti il cui comportamento sociale è particolarmente turbato (art. 2 cpv. 2 e 5 cpv. 1 lett. b n. 2 LPPM) i fanciulli a partire dai sette anni e gli adolescenti:[^3]
 
-b.
+- a. che sono stati collocati in un istituto d’educazione da un’autorità attiva nel settore dell’aiuto alla gioventù conformemente all’articolo 310 in combinato disposto con l’articolo 314*a* o conformemente all’articolo 405*a* del Codice civile[^4];
+- b.[^5] che sono collocati durevolmente dai genitori in un istituto d’educazione, a condizione che una perizia raccomandi la collocazione stazionaria per ragioni familiari o sociali e un’autorità attiva nel campo dell’aiuto alla gioventù abbia approvato tale collocazione; o
+- c. il cui disturbo di comportamento necessita dell’osservazione e diagnosi in un istituto d’educazione.
 
-Art. 4
-
-341.1
-
-una formazione universitaria completa adeguata alla funzione nell’istituto
-d’educazione o una formazione equivalente con, dopo la conclusione degli
-studi, un’attività professionale educativa specifica di almeno sei mesi come
-educatore svolta presso un’istituzione.
-Fanciulli e adolescenti il cui comportamento sociale è gravemente
-turbato
-
-Sono considerati fanciulli e adolescenti il cui comportamento sociale è particolarmente turbato (art. 2 cpv. 2 e 5 cpv. 1 lett. b n. 2 LPPM) i fanciulli a partire dai sette
-anni e gli adolescenti:3
-a.
-
-che sono stati collocati in un istituto d’educazione da un’autorità attiva nel
-settore dell’aiuto alla gioventù conformemente all’articolo 310 in combinato
-disposto con l’articolo 314a o conformemente all’articolo 405a del Codice
-civile4;
-
-b.5 che sono collocati durevolmente dai genitori in un istituto d’educazione, a
-condizione che una perizia raccomandi la collocazione stazionaria per ragioni familiari o sociali e un’autorità attiva nel campo dell’aiuto alla gioventù
-abbia approvato tale collocazione; o
-c.
-
-il cui disturbo di comportamento necessita dell’osservazione e diagnosi in un
-istituto d’educazione.
-
-Art. 5
-
-Condizioni supplementari per il riconoscimento di istituti privati
+###### Art. 5 Condizioni supplementari per il riconoscimento di istituti privati
 
 Gli istituti d’educazione privati, oltre alle condizioni di cui all’articolo 1 capoverso 2, devono adempiere le condizioni seguenti:
-a.
 
-il responsabile è una persona giuridica riconosciuta di pubblica utilità. Uno
-dei suoi scopi principali è di gestire un istituto d’educazione per fanciulli e
-adolescenti penalmente collocati o il cui comportamento sociale è gravemente turbato;
+- a. il responsabile è una persona giuridica riconosciuta di pubblica utilità. Uno dei suoi scopi principali è di gestire un istituto d’educazione per fanciulli e adolescenti penalmente collocati o il cui comportamento sociale è gravemente turbato;
+- b. il Cantone riconosce l’istituto d’educazione e versa, eventualmente con altri Cantoni, un sussidio adeguato per l’esercizio;
+- c. il finanziamento dell’esercizio è assicurato.
 
-b.
+###### Art. 6 Condizioni e oneri inerenti al riconoscimento
 
-il Cantone riconosce l’istituto d’educazione e versa, eventualmente con altri
-Cantoni, un sussidio adeguato per l’esercizio;
+L’UFG subordina il riconoscimento a condizioni e lo vincola a oneri che assicurano un esercizio conforme allo scopo dell’istituto d’educazione.
 
-c.
+###### Art. 7 Modifiche delle condizioni di riconoscimento;<br>revoca del riconoscimento.
 
-il finanziamento dell’esercizio è assicurato.
+<sup>1</sup> L’autorità cantonale competente comunica per scritto e senza indugio all’UFG qualsiasi modifica della situazione di fatto o giuridica che è stata determinante per il riconoscimento.
 
-Art. 6
+<sup>2</sup> L’UFG adegua la decisione di riconoscimento alla nuova situazione.[^6]
 
-Condizioni e oneri inerenti al riconoscimento
+<sup>3</sup> Revoca il riconoscimento se le condizioni (art. 1 cpv. 2 e 3) non sono più adempiute o se, nonostante un avvertimento, l’istituto d’educazione non osserva più le condizioni e gli oneri.[^7]
 
-L’UFG subordina il riconoscimento a condizioni e lo vincola a oneri che assicurano
-un esercizio conforme allo scopo dell’istituto d’educazione.
+<sup>4</sup> Può revocare il riconoscimento qualora il beneficiario dei sussidi li abbia ottenuti affermando cose false o occultando fatti.
 
-3
-4
-5
+<sup>5</sup> ...[^8]
 
-Nuovo testo giusta il n. I dell'O del 19 ott. 2011, in vigore dal 1° gen. 2012
-(RU 2011 4725).
-RS 210
-Nuovo testo giusta il n. I dell'O del 19 ott. 2011, in vigore dal 1° gen. 2012
-(RU 2011 4725).
+###### Art. 8 Inizio e fine del diritto al sussidio
 
-3
+<sup>1</sup> Il diritto al sussidio inizia al più presto il 1° gennaio dell’anno civile seguente il riconoscimento.
 
-341.1
+<sup>2</sup>
 
-Esecuzione delle pene
+Il diritto al sussidio termina:
 
-Art. 7
+- a. per i singoli gruppi abitativi, con la loro soppressione;
+- b. per gli istituti d’educazione, con la chiusura dell’istituto o con la revoca del riconoscimento.[^9]
 
-Modifiche delle condizioni di riconoscimento;
-revoca del riconoscimento.
+## Sezione 2: Calcolo
 
-1 L’autorità cantonale competente comunica per scritto e senza indugio all’UFG
+###### Art. 9 Sussidi forfetari
 
-qualsiasi modifica della situazione di fatto o giuridica che è stata determinante per il
-riconoscimento.
-2 L’UFG adegua la decisione di riconoscimento alla nuova situazione.6
-3 Revoca il riconoscimento se le condizioni (art. 1 cpv. 2 e 3) non sono più adem-
+<sup>1</sup> I sussidi d’esercizio destinati a istituti d’educazione sono calcolati sulla base di importi forfetari.
 
-piute o se, nonostante un avvertimento, l’istituto d’educazione non osserva più le
-condizioni e gli oneri.7
-4 Può revocare il riconoscimento qualora il beneficiario dei sussidi li abbia ottenuti
+<sup>2</sup> Il sussidio d’esercizio ammonta al 30 per cento dei costi del personale determinanti dell’istituto.[^10]
 
-affermando cose false o occultando fatti.
-5 ...8
+<sup>3</sup> I costi del personale determinanti risultano dall’effettivo del personale determinante moltiplicato per 94 340 franchi per posto al 100 per cento. Tale importo soggiace a un’indicizzazione annuale corrispondente alla compensazione del rincaro per il personale federale.[^11]
 
-Art. 8
+<sup>4</sup> L’effettivo del personale determinante è calcolato in base alle offerte sussidiabili dell’istituto, secondo la chiave di ripartizione seguente:
 
-Inizio e fine del diritto al sussidio
+|  | per unità: | Effettivo di personale determinante in <br>percentuale di occupazione: |  |
+|---|---|---|---|
+| a. Offerta di base | [tab] | [tab] | [tab] |
+| 1. gruppo abitativo socio-pedagogico <br>stazionario | gruppo | 460 % | [tab] |
+| 2. istituto di piccole dimensioni<br>(un gruppo abitativo) | istituto | 100 % | [tab] |
+| 3. gruppo più numeroso in un istituto di <br>piccole dimensioni | posto,<br>dall’11° posto | 10 % | [tab] |
+| b. Offerta supplementare | [tab] |  |  |
+| 1. gruppo ammissione d’urgenza/diagnosi | gruppo | 200 % |  |
+| 2. carattere chiuso | gruppo | 150 % |  |
+| 3. reparto disciplinare | posto | 10 % |  |
+| 4. formazione professionale con scuola interna | posto | 50 % |  |
+| 5. formazione professionale senza scuola <br>interna | posto | 40 % |  |
+| 6. struttura diurna, forfait | gruppo | 200 % |  |
+| 7. livello progressivo | posto | 25 % | .[^12] |
 
-1 Il diritto al sussidio inizia al più presto il 1° gennaio dell’anno civile seguente il
+<sup>5</sup> Per il calcolo dei sussidi d’esercizio fanno stato i giorni di permanenza determinanti nel periodo dal 1° gennaio fino al 31 dicembre dell’anno civile precedente. Tali giorni sono definiti all’interno di fasce percentuali e determinano il coefficiente per l’ammontare dei sussidi conformemente ai livelli seguenti:
 
-riconoscimento.
-2 Il diritto al sussidio termina:
+| Livello | Fascia percentuale<br>dei giorni di permanenza determinanti | Coefficiente |
+|---|---|---|
+| 1 | 100 % | 100 % |
+| 2 | 95–99 % | 97 % |
+| 3 | 90–94 % | 92 % |
+| 4 | 85–89 % | 87 % |
+| 5 | 80–84 % | 82 % |
 
-a.
+ecc.[^13]
 
-per i singoli gruppi abitativi, con la loro soppressione;
+<sup>6</sup> Se la quota di tre quarti di cui all’articolo 1 capoverso 2 lettera f non è raggiunta, i costi del personale determinanti sono ridotti del 10 per cento per il periodo effettivo durante il quale la quota non è stata raggiunta.[^14]
 
-b.
+## Sezione 3: Accordo di prestazione
 
-per gli istituti d’educazione, con la chiusura dell’istituto o con la revoca del
-riconoscimento.9
+###### Art. 10
 
-Sezione 2: Calcolo
-Art. 9
+<sup>1</sup>
 
-Sussidi forfetari
+L’UFG e l’autorità cantonale competente concludono un accordo di prestazione (art. 7 cpv. 3 LPPM). L’accordo di prestazione contiene le indicazioni seguenti:[^15]
 
-1 I sussidi d’esercizio destinati a istituti d’educazione sono calcolati sulla base di
+- a.[^16] l’elenco degli istituti d’educazione riconosciuti;
+- b.[^17] le offerte sussidiabili di ogni istituto;
+- c.[^18] i costi del personale determinanti per ogni istituto;
+- d. la fascia dei giorni di permanenza riconosciuti;
+- e. il sussidio d’esercizio forfetario annuale per ogni istituto;
+- f. le conseguenze in caso di inadempienza provvisoria della quota di tre quarti di cui all’articolo 1 capoverso 2 lettera f.
 
-importi forfetari.
-2 Il sussidio d’esercizio ammonta al 30 per cento dei costi del personale determinanti
+<sup>2</sup> L’accordo di prestazione ha una durata di quattro anni. È rinnovato se l’UFG, esaminando le condizioni per il riconoscimento, constata che continuano ad essere adempite.
 
-dell’istituto.10
-3 I costi del personale determinanti risultano dall’effettivo del personale determi-
+<sup>3</sup> ...[^19]
 
-nante moltiplicato per 94 340 franchi per posto al 100 per cento. Tale importo sog-
+# Capitolo 2: Sussidi di costruzione
 
-6
-7
-8
-9
-10
+## Sezione 1: Disposizioni generali
 
-4
+###### Art. 11 Prova della necessità
 
-Nuovo testo giusta il n. I dell'O del 19 ott. 2011, in vigore dal 1° gen. 2012
-(RU 2011 4725).
-Nuovo testo giusta il n. I dell'O del 19 ott. 2011, in vigore dal 1° gen. 2012
-(RU 2011 4725).
-Abrogato dal n. I dell'O del 19 ott. 2011, con effetto dal 1° gen. 2012 (RU 2011 4725).
-Nuovo testo giusta il n. I dell'O del 19 ott. 2011, in vigore dal 1° gen. 2012
-(RU 2011 4725).
-Nuovo testo giusta il n. I dell'O del 19 ott. 2011, in vigore dal 1° gen. 2012
-(RU 2011 4725).
+I sussidi di costruzione della Confederazione sono concessi soltanto se una pianificazione cantonale o intercantonale dell’esecuzione delle pene e delle misure o dell’aiuto alla gioventù dimostra che l’istituto risponde a una necessità (art. 3 cpv. 1 lett. a LPPM). Alla prova della necessità si applica l’articolo 2.
 
-341.1
+###### Art. 12 Metodo di calcolo
 
-Prestazioni della Confederazione. O
+<sup>1</sup> La Confederazione calcola di regola i suoi sussidi ai costi riconosciuti di costruzione, di ampliamento e di trasformazione secondo il metodo dei sussidi forfetari per singolo posto (art. 4 cpv. 2 LPPM).
 
-giace a un’indicizzazione annuale corrispondente alla compensazione del rincaro per
-il personale federale.11
-4 L’effettivo del personale determinante è calcolato in base alle offerte sussidiabili
+<sup>2</sup> I costi effettivi sono presi in considerazione in casi particolari, segnatamente quando l’applicazione del sussidio forfetario per singolo posto comporta una variazione superiore al 30 per cento rispetto ai costi effettivi.
 
-dell’istituto, secondo la chiave di ripartizione seguente:
-per unità:
+###### Art. 13 Costi di costruzione riconosciuti
 
-a. Offerta di base
-1. gruppo abitativo socio-pedagogico
-stazionario
-2. istituto di piccole dimensioni
-(un gruppo abitativo)
-3. gruppo più numeroso in un istituto di
-piccole dimensioni
-b. Offerta supplementare
-1. gruppo ammissione d’urgenza/diagnosi
+<sup>1</sup>
 
-Effettivo di personale
-determinante in
-percentuale di occupazione:
+Sono considerati costi di costruzione riconosciuti (art. 4 cpv. 1 LPPM) le spese necessarie per:
 
-gruppo
+- a. la costruzione, l’ampliamento o la trasformazione degli edifici, compresi gli alloggi del personale indispensabili all’esercizio dell’istituto;
+- b. l’acquisto di immobili, senza i costi del terreno, di urbanizzazione e accessori;
+- c. i lavori preparatori e di sistemazione esterna;
+- d. gli impianti sportivi e per il tempo libero;
+- e. l’acquisto delle prime attrezzature d’esercizio e della prima mobilia.
 
-460 %
+<sup>2</sup> I costi di costruzione di un’azienda agricola o industriale sono riconosciuti nella misura in cui sono indispensabili alla formazione o all’occupazione dei collocati.
 
-istituto
+<sup>3</sup> I costi accessori di costruzione e per i lavori di manutenzione non sono riconosciuti.
 
-100 %
+<sup>4</sup> L’UFG emana direttive per il calcolo dei costi di costruzione riconosciuti.[^20]
 
-posto,
-dall’11°
-posto
-
-10 %
-
-gruppo
-
-200 %
-
-2. carattere chiuso
-
-gruppo
-
-150 %
-
-3. reparto disciplinare
-
-posto
-
-10 %
-
-4. formazione professionale con scuola interna
-
-posto
-
-50 %
-
-5. formazione professionale senza scuola
-interna
-6. struttura diurna, forfait
-
-posto
-
-40 %
-
-gruppo
-
-200 %
-
-7. livello progressivo
-
-posto
-
-25 %.12
-
-5 Per il calcolo dei sussidi d’esercizio fanno stato i giorni di permanenza determi-
-
-nanti nel periodo dal 1° gennaio fino al 31 dicembre dell’anno civile precedente.
-Tali giorni sono definiti all’interno di fasce percentuali e determinano il coefficiente
-per l’ammontare dei sussidi conformemente ai livelli seguenti:
-Livello
-
-Fascia percentuale
-dei giorni di permanenza determinanti
-
-1
-2
-3
-4
-5
-
-100 %
-95–99 %
-90–94 %
-85–89 %
-80–84 %
-
-11
-12
-
-Coefficiente
-
-100 %
-97 %
-92 %
-87 %
-82 %
-
-Nuovo testo giusta il n. I dell'O del 19 ott. 2011, in vigore dal 1° gen. 2012
-(RU 2011 4725).
-Nuovo testo giusta il n. I dell'O del 19 ott. 2011, in vigore dal 1° gen. 2012
-(RU 2011 4725).
-
-5
-
-341.1
-
-Esecuzione delle pene
-
-ecc.13
-6 Se la quota di tre quarti di cui all’articolo 1 capoverso 2 lettera f non è raggiunta, i
-
-costi del personale determinanti sono ridotti del 10 per cento per il periodo effettivo
-durante il quale la quota non è stata raggiunta.14
-
-Sezione 3: Accordo di prestazione
-Art. 10
-1 L’UFG e l’autorità cantonale competente concludono un accordo di prestazione
-
-(art. 7 cpv. 3 LPPM). L’accordo di prestazione contiene le indicazioni seguenti:15
-a.16 l’elenco degli istituti d’educazione riconosciuti;
-b.17 le offerte sussidiabili di ogni istituto;
-c.18 i costi del personale determinanti per ogni istituto;
-d.
-
-la fascia dei giorni di permanenza riconosciuti;
-
-e.
-
-il sussidio d’esercizio forfetario annuale per ogni istituto;
-
-f.
-
-le conseguenze in caso di inadempienza provvisoria della quota di tre quarti
-di cui all’articolo 1 capoverso 2 lettera f.
-
-2 L’accordo di prestazione ha una durata di quattro anni. È rinnovato se l’UFG,
-
-esaminando le condizioni per il riconoscimento, constata che continuano ad essere
-adempite.
-3 ...19
-
-Capitolo 2: Sussidi di costruzione
-Sezione 1: Disposizioni generali
-Art. 11
-
-Prova della necessità
-
-I sussidi di costruzione della Confederazione sono concessi soltanto se una pianificazione cantonale o intercantonale dell’esecuzione delle pene e delle misure o
-13
-14
-15
-16
-17
-18
-19
-
-6
-
-Nuovo testo giusta il n. I dell'O del 19 ott. 2011, in vigore dal 1° gen. 2012
-(RU 2011 4725).
-Nuovo testo giusta il n. I dell'O del 19 ott. 2011, in vigore dal 1° gen. 2012
-(RU 2011 4725).
-Nuovo testo giusta il n. I dell'O del 19 ott. 2011, in vigore dal 1° gen. 2012
-(RU 2011 4725).
-Nuovo testo giusta il n. I dell'O del 19 ott. 2011, in vigore dal 1° gen. 2012
-(RU 2011 4725).
-Nuovo testo giusta il n. I dell'O del 19 ott. 2011, in vigore dal 1° gen. 2012
-(RU 2011 4725).
-Nuovo testo giusta il n. I dell'O del 19 ott. 2011, in vigore dal 1° gen. 2012
-(RU 2011 4725).
-Abrogato dal n. I dell'O del 19 ott. 2011, con effetto dal 1° gen. 2012 (RU 2011 4725).
-
-Prestazioni della Confederazione. O
-
-341.1
-
-dell’aiuto alla gioventù dimostra che l’istituto risponde a una necessità (art. 3 cpv. 1
-lett. a LPPM). Alla prova della necessità si applica l’articolo 2.
-Art. 12
-
-Metodo di calcolo
-
-1 La Confederazione calcola di regola i suoi sussidi ai costi riconosciuti di costru-
-
-zione, di ampliamento e di trasformazione secondo il metodo dei sussidi forfetari per
-singolo posto (art. 4 cpv. 2 LPPM).
-2I
-
-costi effettivi sono presi in considerazione in casi particolari, segnatamente
-quando l’applicazione del sussidio forfetario per singolo posto comporta una variazione superiore al 30 per cento rispetto ai costi effettivi.
-Art. 13
-
-Costi di costruzione riconosciuti
-
-1 Sono considerati costi di costruzione riconosciuti (art. 4 cpv. 1 LPPM) le spese
-
-necessarie per:
-a.
-
-la costruzione, l’ampliamento o la trasformazione degli edifici, compresi gli
-alloggi del personale indispensabili all’esercizio dell’istituto;
-
-b.
-
-l’acquisto di immobili, senza i costi del terreno, di urbanizzazione e accessori;
-
-c.
-
-i lavori preparatori e di sistemazione esterna;
-
-d.
-
-gli impianti sportivi e per il tempo libero;
-
-e.
-
-l’acquisto delle prime attrezzature d’esercizio e della prima mobilia.
-
-2 I costi di costruzione di un’azienda agricola o industriale sono riconosciuti nella
-
-misura in cui sono indispensabili alla formazione o all’occupazione dei collocati.
-3 I costi accessori di costruzione e per i lavori di manutenzione non sono riconosciuti.
-4 Per il resto il calcolo dei costi di costruzione riconosciuti è retto dalle direttive
-
-della Conferenza dei sussidi federali versati per le costruzioni.
-Art. 14
-
-Limite inferiore dei sussidi di costruzione
+###### Art. 14 Limite inferiore dei sussidi di costruzione
 
 Non sono concessi sussidi federali inferiori a 100 000 franchi (art. 4 cpv. 4 LPPM).
-Art. 15
 
-Determinazione dei sussidi forfetari e dei supplementi; adeguamento
-all’evoluzione dei costi e al rincaro
+###### Art. 15 Determinazione dei sussidi forfetari e dei supplementi; adeguamento all’evoluzione dei costi e al rincaro
 
-1 D’intesa con il Dipartimento federale delle finanze (DFF), il Dipartimento di giu-
+<sup>1</sup> D’intesa con il Dipartimento federale delle finanze (DFF), il Dipartimento di giustizia e polizia (DFGP) determina i sussidi forfetari e i supplementi ai sensi delle sezioni 2 e 3. Le cerchie interessate devono essere previamente sentite nell’ambito di un’indagine conoscitiva secondo l’articolo 10 della legge del 18 marzo 2005[^21] sulla consultazione.
 
-stizia e polizia (DFGP) determina i sussidi forfetari e i supplementi ai sensi delle
-sezioni 2 e 3. Le cerchie interessate devono essere previamente sentite nell’ambito di
-un’indagine conoscitiva secondo l’articolo 10 della legge del 18 marzo 200520 sulla
-consultazione.
+<sup>2</sup> Il DFGP esamina periodicamente i sussidi forfetari e i supplementi fissati e, d’intesa con il DFF, li adegua. Nel frattempo l’UFG li adatta annualmente in funzione dell’evoluzione dell’indice svizzero dei prezzi delle costruzioni.
 
-20
+<sup>3</sup> Nel singolo caso, l’UFG al momento del deposito del conteggio finale, al termine dei lavori di costruzione, d’ampliamento o di trasformazione, adatta i costi riconosciuti al rincaro secondo le proprie direttive (art. 13 cpv. 4).[^22]
 
-RS 172.061
+## Sezione 2: Istituti d’educazione
 
-7
+###### Art. 16 Condizioni per la concessione di sussidi
 
-341.1
+<sup>1</sup> La Confederazione accorda i sussidi di costruzione agli istituti d’educazione riconosciuti sussidiabili ai sensi dell’articolo 1.
 
-Esecuzione delle pene
+<sup>2</sup> Se i sussidi di costruzione sono versati a un nuovo istituto d’educazione che al momento del conteggio finale è in esercizio da meno di tre anni, al termine dei tre anni d’esercizio è esaminato se è stata raggiunta la media necessaria di giorni di permanenza (art. 1 cpv. 2 lett. i). In caso contrario, è chiesta la restituzione dell’insieme del sussidio di costruzione versato.
 
-2 Il DFGP esamina periodicamente i sussidi forfetari e i supplementi fissati e, d’in-
+###### Art. 17 Sussidi forfetari per singolo posto
 
-tesa con il DFF, li adegua. Nel frattempo l’UFG li adatta annualmente in funzione
-dell’evoluzione dell’indice svizzero dei prezzi delle costruzioni.
-3 Nel singolo caso, l’UFG al momento del deposito del conteggio finale, al termine
+<sup>1</sup> Il DFGP fissa un sussidio forfetario per singolo posto «istituto d’educazione».
 
-dei lavori di costruzione, d’ampliamento o di trasformazione, adatta i costi riconosciuti al rincaro secondo le direttive della Conferenza dei sussidi federali versati per
-le costruzioni.
+<sup>2</sup> Per i settori determinanti dell’istituto i sussidi forfetari sono stabiliti in franchi, per superficie computabile massima. Servono da criterio i costi di una nuova costruzione calcolati sulla base dei valori di diversi istituti di riferimento.
 
-Sezione 2: Istituti d’educazione
-Art. 16
+<sup>3</sup> Un progetto di costruzione beneficia del sussidio forfetario completo per singolo posto se realizza tutti i settori dell’istituto tipo considerato. In mancanza di alcuni settori il sussidio forfetario è proporzionalmente ridotto. Ciò vale anche per i supplementi, esclusi quelli per gli alloggi del personale e per la palestra.
 
-Condizioni per la concessione di sussidi
+<sup>4</sup> In caso di costruzione di un nuovo istituto i sussidi forfetari per singolo posto sono versati soltanto se i limiti di superficie definiti dal DFGP sono raggiunti.
 
-1 La Confederazione accorda i sussidi di costruzione agli istituti d’educazione rico-
+###### Art. 18 Supplementi e riduzioni
 
-nosciuti sussidiabili ai sensi dell’articolo 1.
-2 Se i sussidi di costruzione sono versati a un nuovo istituto d’educazione che al
+<sup>1</sup>
 
-momento del conteggio finale è in esercizio da meno di tre anni, al termine dei tre
-anni d’esercizio è esaminato se è stata raggiunta la media necessaria di giorni di permanenza (art. 1 cpv. 2 lett. i). In caso contrario, è chiesta la restituzione dell’insieme
-del sussidio di costruzione versato.
-Art. 17
+Il DFGP fissa supplementi per:
 
-Sussidi forfetari per singolo posto
+- a. la costruzione degli alloggi del personale indispensabili all’esercizio dell’istituto; il supplemento tiene conto del livello generale dei prezzi nella costruzione di abitazioni;
+- b. la costruzione di una palestra; il supplemento corrisponde ai costi per la costruzione di una palestra semplice con una superficie di 260 m<sup>2</sup>;
+- c. la costruzione di un impianto scolastico;
+- d. i laboratori indispensabili all’esercizio dell’istituto secondo l’impostazione e che superano i valori delle superfici già contenute nell’istituto tipo; per i laboratori utilizzati per la produzione e che a causa del loro ampliamento necessitano di una superficie maggiore è versato un ulteriore supplemento;
+- e. l’infrastruttura minima necessaria di istituti d’educazione con non più di 15 posti; il supplemento è stabilito percentualmente;
+- f. lavori di sistemazione esterna e le attrezzature mobili delle nuove costruzioni; i supplementi sono calcolati come quote percentuali dei sussidi forfetari per singolo posto;
+- g. i costi supplementari dovuti al carattere chiuso di un istituto ed eccedenti gli abituali limiti di sicurezza previsti per un istituto (supplemento relativo alla sicurezza); il supplemento relativo alla sicurezza è fissato per singolo posto.[^23]
 
-1 Il DFGP fissa un sussidio forfetario per singolo posto «istituto d’educazione».
-2 Per i settori determinanti dell’istituto i sussidi forfetari sono stabiliti in franchi, per
+<sup>2</sup> In caso di trasformazione i sussidi forfetari per singolo posto incluso un eventuale supplemento per la sicurezza sono ridotti secondo un coefficiente di correzione. Il coefficiente di correzione prende in considerazione il grado d’intervento e la quota oggetto di rinnovamento. I sussidi per le sistemazioni esterne e le attrezzature mobili sono calcolati in base ai costi effettivi riconosciuti.
 
-superficie computabile massima. Servono da criterio i costi di una nuova costruzione
-calcolati sulla base dei valori di diversi istituti di riferimento.
-3 Un progetto di costruzione beneficia del sussidio forfetario completo per singolo
+<sup>3</sup> In caso di istituti d’educazione, che adempiono soltanto in parte i compiti previsti dall’articolo 2 LPPM, il sussidio forfetario è ridotto proporzionalmente al numero di giorni di permanenza non riconosciuti (art. 1 cpv. 2 lett. i e art. 4 cpv. 3 LPPM).
 
-posto se realizza tutti i settori dell’istituto tipo considerato. In mancanza di alcuni
-settori il sussidio forfetario è proporzionalmente ridotto. Ciò vale anche per i supplementi, esclusi quelli per gli alloggi del personale e per la palestra.
-4 In caso di costruzione di un nuovo istituto i sussidi forfetari per singolo posto sono
+## Sezione 3: Stabilimenti per adulti
 
-versati soltanto se i limiti di superficie definiti dal DFGP sono raggiunti.
-Art. 18
+###### Art. 19 Sussidi forfetari per singolo posto
 
-Supplementi e riduzioni
+<sup>1</sup>
 
-1 Il DFGP fissa supplementi per:
+Il DFGP determina i sussidi forfetari per singolo posto per i tre stabilimenti tipo seguenti:
 
-8
+- a. «stabilimento chiuso»;
+- b. «stabilimento aperto»;
+- c. «carcere».[^24]
 
-a.
+<sup>1bis</sup> Gli stabilimenti del tipo «stabilimento chiuso» e «stabilimento aperto» servono esclusivamente all’esecuzione delle pene e delle misure secondo la LPPM, mentre lo stabilimento del tipo «carcere» serve solo in parte a tale scopo.[^25]
 
-la costruzione degli alloggi del personale indispensabili all’esercizio
-dell’istituto; il supplemento tiene conto del livello generale dei prezzi nella
-costruzione di abitazioni;
+<sup>2</sup> Per ogni settore determinante degli stabilimenti, l’ammontare dei sussidi forfetari per singolo posto è stabilito in franchi per superficie determinante massima. Servono da criterio i costi di una nuova costruzione calcolati sulla base dei valori di diversi stabilimenti di riferimento.
 
-b.
+<sup>3</sup> Un progetto di costruzione beneficia del sussidio forfetario completo per singolo posto se realizza tutti i settori dello stabilimento tipo considerato. In mancanza di alcuni settori il sussidio forfetario è proporzionalmente ridotto. Ciò vale anche per il supplemento relativo alla sicurezza.
 
-la costruzione di una palestra; il supplemento corrisponde ai costi per la costruzione di una palestra semplice con una superficie di 260 m2;
+<sup>4</sup> In caso di costruzione di un nuovo stabilimento i sussidi forfetari per singolo posto sono versati soltanto se i limiti di superficie definiti dal DFGP sono raggiunti.
 
-c.
+###### Art. 20[^26] Supplementi relativi alla sicurezza
 
-la costruzione di un impianto scolastico;
+<sup>1</sup> I costi supplementari dovuti al rafforzamento del carattere chiuso dello stabilimento e quelli eccedenti gli abituali limiti delle misure di sicurezza di uno stabilimento sono compensati con un supplemento relativo alla sicurezza per singolo posto.
 
-Prestazioni della Confederazione. O
+<sup>2</sup> Per i posti del massimo livello di sicurezza è concesso un ulteriore supplemento per la sicurezza.
 
-341.1
+###### Art. 20a[^27] Supplementi per piccoli stabilimenti e riduzioni per grandi <br>stabilimenti
 
-d.
+<sup>1</sup>
 
-i laboratori indispensabili all’esercizio dell’istituto secondo l’impostazione e
-che superano i valori delle superfici già contenute nell’istituto tipo; per i
-laboratori utilizzati per la produzione e che a causa del loro ampliamento
-necessitano di una superficie maggiore è versato un ulteriore supplemento;
+È concesso un supplemento percentuale del prezzo di settore per l’infrastruttura minima necessaria nei seguenti piccoli stabilimenti:
 
-e.
+- a. stabilimenti del tipo «carcere» con un massimo di 39 posti;
+- b. stabilimenti del tipo «aperto» e «chiuso» con un massimo di 49 posti.
 
-l’infrastruttura minima necessaria di istituti d’educazione con non più di
-15 posti; il supplemento è stabilito percentualmente;
+<sup>2</sup> Per gli stabilimenti con oltre 200 posti i prezzi di settore sono ridotti percentualmente.
 
-f.
+###### Art. 20b[^28] Supplementi per lavori di sistemazione esterna e le attrezzature mobili in caso di nuova costruzione e di trasformazione
 
-lavori di sistemazione esterna e le attrezzature mobili delle nuove costruzioni; i supplementi sono calcolati come quote percentuali dei sussidi forfetari per singolo posto;
+<sup>1</sup> In caso di costruzione di un nuovo stabilimento sono concessi supplementi per le sistemazioni esterne e le attrezzature mobili; i supplementi sono calcolati sotto forma di quote percentuali dei rispettivi sussidi forfetari per singolo posto.
 
-g.
+<sup>2</sup> In caso di trasformazione di uno stabilimento, i sussidi forfetari sono ridotti secondo un coefficiente di correzione. Il coefficiente di correzione prende in considerazione il grado d’intervento e la parte oggetto di rinnovamento. I sussidi per le sistemazioni esterne e per le attrezzature mobili sono calcolati in base ai costi effettivi riconosciuti.
 
-i costi supplementari dovuti al carattere chiuso di un istituto ed eccedenti gli
-abituali limiti di sicurezza previsti per un istituto (supplemento relativo alla
-sicurezza); il supplemento relativo alla sicurezza è fissato per singolo posto.21
+###### Art. 20c[^29] Supplementi per la costruzione di spazi destinati all’attività sportiva, di locali terapeutici e di locali destinati alla formazione
 
-2 In caso di trasformazione i sussidi forfetari per singolo posto incluso un eventuale
+<sup>1</sup> Per la costruzione di spazi destinati all’attività sportiva è concesso un supplemento calcolato in base alla superficie.
 
-supplemento per la sicurezza sono ridotti secondo un coefficiente di correzione. Il
-coefficiente di correzione prende in considerazione il grado d’intervento e la quota
-oggetto di rinnovamento. I sussidi per le sistemazioni esterne e le attrezzature mobili
-sono calcolati in base ai costi effettivi riconosciuti.
-3 In caso di istituti d’educazione, che adempiono soltanto in parte i compiti previsti
+<sup>2</sup> Per la costruzione di locali terapeutici negli stabilimenti chiusi, destinati specificamente all’esecuzione delle misure di cui all’articolo 59 capoverso 3 del Codice penale[^30], è concesso un supplemento calcolato in base alla superficie.
 
-dall’articolo 2 LPPM, il sussidio forfetario è ridotto proporzionalmente al numero di
-giorni di permanenza non riconosciuti (art. 1 cpv. 2 lett. i e art. 4 cpv. 3 LPPM).
+<sup>3</sup> Per la costruzione di locali supplementari destinati alla formazione è concesso un supplemento calcolato in base alla superficie.
 
-Sezione 3: Stabilimenti per adulti
-Art. 19
+<sup>4</sup> Per le aziende industriali che a causa del loro orientamento necessitano di una superficie maggiore, il valore di superficie tipo per il settore «lavoro» è aumentato.
 
-Sussidi forfetari per singolo posto
+###### Art. 20d[^31] Sussidio forfetario per stabilimenti destinati solo parzialmente all’esecuzione delle pene e delle misure
 
-1 Il DFGP determina i sussidi forfetari per singolo posto per i tre stabilimenti tipo
+In caso di stabilimenti che adempiono soltanto in parte i compiti previsti dall’articolo 2 LPPM, il sussidio forfetario è ridotto proporzionalmente al numero di giorni di permanenza dei collocati penalmente (art. 4 cpv. 3 LPPM).
 
-seguenti:
-a.
+# Capitolo 3: Progetti sperimentali
 
-«stabilimento chiuso»;
+###### Art. 21 Condizione per la concessione di sussidi
 
-b.
+La Confederazione può concedere sussidi per progetti sperimentali (art. 8 LPPM) in particolare se questi ultimi hanno lo scopo di gettare basi essenziali per l’applicazione generale, indispensabili a innovazioni nell’esecuzione delle pene e misure e nell’aiuto alla gioventù.
 
-«stabilimento aperto»;
+###### Art. 22 Determinazione del sussidio; condizioni e oneri
 
-c.
+<sup>1</sup> L’UFG definisce in ogni singolo caso le spese riconosciute.
 
-«carcere».22
+<sup>2</sup> Subordina la concessione di sussidi a condizioni e la vincola a oneri che garantiscono una destinazione adeguata dei fondi e una valutazione corretta dei progetti sperimentali.
 
-1bis Gli stabilimenti del tipo «stabilimento chiuso» e «stabilimento aperto» servono
+###### Art. 23 Valutazione
 
-esclusivamente all’esecuzione delle pene e delle misure secondo la LPPM, mentre lo
-stabilimento del tipo «carcere» serve solo in parte a tale scopo.23
-2 Per ogni settore determinante degli stabilimenti, l’ammontare dei sussidi forfetari
+<sup>1</sup> Per la valutazione di un progetto sperimentale è possibile effettuare studi riguardanti la recidiva.
 
-per singolo posto è stabilito in franchi per superficie determinante massima. Servono
+<sup>2</sup> L’UST mette a disposizione i dati necessari per tali studi.
 
-21
-22
-23
+<sup>3</sup> I costi per i rilevamenti, effettuati dopo lo scadere della durata massima dei sussidi di cinque anni, sono a carico del richiedente.
 
-Nuovo testo giusta il n. I dell'O del 19 ott. 2011, in vigore dal 1° gen. 2012
-(RU 2011 4725).
-Nuovo testo giusta il n. I dell'O del 19 ott. 2011, in vigore dal 1° gen. 2012
-(RU 2011 4725).
-Introdotto dal n. I dell'O del 19 ott. 2011, in vigore dal 1° gen. 2012 (RU 2011 4725).
+# Capitolo 4: Sussidi al Centro svizzero di competenze in materia d'esecuzione di sanzioni penali[^32]
 
-9
+###### Art. 24
 
-341.1
+<sup>1</sup> Su domanda ed entro i limiti dei crediti stanziati, l’UFG versa sussidi al Centro svizzero di competenze in materia d'esecuzione di sanzioni penali (art. 10*a* LPPM).
 
-Esecuzione delle pene
+<sup>2</sup> I sussidi servono al finanziamento della formazione e del perfezionamento del personale preposto all’esecuzione delle pene, nella misura in cui i siano conformi agli standard determinati.
 
-da criterio i costi di una nuova costruzione calcolati sulla base dei valori di diversi
-stabilimenti di riferimento.
-3 Un progetto di costruzione beneficia del sussidio forfetario completo per singolo
+# Capitolo 5: Organizzazione e procedura
 
-posto se realizza tutti i settori dello stabilimento tipo considerato. In mancanza di
-alcuni settori il sussidio forfetario è proporzionalmente ridotto. Ciò vale anche per il
-supplemento relativo alla sicurezza.
-4 In caso di costruzione di un nuovo stabilimento i sussidi forfetari per singolo posto
+###### Art. 25 Organo decisionale e per la conclusione di accordi di prestazione
 
-sono versati soltanto se i limiti di superficie definiti dal DFGP sono raggiunti.
-Art. 2024
+<sup>1</sup> L’UFG prende le decisioni per il riconoscimento del diritto ai sussidi nonché per l’assegnazione e il versamento dei sussidi.
 
-Supplementi relativi alla sicurezza
+<sup>2</sup>
 
-1 I costi supplementari dovuti al rafforzamento del carattere chiuso dello stabili-
+Gli aiuti finanziari sono assegnati e versati nel singolo caso:
 
-mento e quelli eccedenti gli abituali limiti delle misure di sicurezza di uno stabilimento sono compensati con un supplemento relativo alla sicurezza per singolo
-posto.
-2 Per i posti del massimo livello di sicurezza è concesso un ulteriore supplemento
+- a. dall’UFG, fino a 3 milioni di franchi;
+- b. dall’UFG d’intesa con l’Amministrazione federale delle finanze, oltre i 3 milioni di franchi.
 
-per la sicurezza.
-Art. 20a25
+<sup>3</sup> L’UFG firma gli accordi di prestazione con l’autorità cantonale competente.
 
-Supplementi per piccoli stabilimenti e riduzioni per grandi
-stabilimenti
-
-1 È concesso un supplemento percentuale del prezzo di settore per l’infrastruttura
-
-minima necessaria nei seguenti piccoli stabilimenti:
-a.
-
-stabilimenti del tipo «carcere» con un massimo di 39 posti;
-
-b.
-
-stabilimenti del tipo «aperto» e «chiuso» con un massimo di 49 posti.
-
-2 Per gli stabilimenti con oltre 200 posti i prezzi di settore sono ridotti percentual-
-
-mente.
-Art. 20b26
-
-Supplementi per lavori di sistemazione esterna e le attrezzature
-mobili in caso di nuova costruzione e di trasformazione
-
-1 In caso di costruzione di un nuovo stabilimento sono concessi supplementi per le
-
-sistemazioni esterne e le attrezzature mobili; i supplementi sono calcolati sotto
-forma di quote percentuali dei rispettivi sussidi forfetari per singolo posto.
-2 In caso di trasformazione di uno stabilimento, i sussidi forfetari sono ridotti secon-
-
-do un coefficiente di correzione. Il coefficiente di correzione prende in considerazione il grado d’intervento e la parte oggetto di rinnovamento. I sussidi per le sistemazioni esterne e per le attrezzature mobili sono calcolati in base ai costi effettivi
-riconosciuti.
-
-24
-25
-26
-
-10
-
-Nuovo testo giusta il n. I dell'O del 19 ott. 2011, in vigore dal 1° gen. 2012
-(RU 2011 4725).
-Introdotto dal n. I dell'O del 19 ott. 2011, in vigore dal 1° gen. 2012 (RU 2011 4725).
-Introdotto dal n. I dell'O del 19 ott. 2011, in vigore dal 1° gen. 2012 (RU 2011 4725).
-
-Prestazioni della Confederazione. O
-
-Art. 20c27
-
-341.1
-
-Supplementi per la costruzione di spazi destinati all’attività sportiva,
-di locali terapeutici e di locali destinati alla formazione
-
-1 Per la costruzione di spazi destinati all’attività sportiva è concesso un supplemento
-
-calcolato in base alla superficie.
-2 Per la costruzione di locali terapeutici negli stabilimenti chiusi, destinati specifi-
-
-camente all’esecuzione delle misure di cui all’articolo 59 capoverso 3 del Codice
-penale28, è concesso un supplemento calcolato in base alla superficie.
-3 Per la costruzione di locali supplementari destinati alla formazione è concesso un
-supplemento calcolato in base alla superficie.
-4 Per le aziende industriali che a causa del loro orientamento necessitano di una
-
-superficie maggiore, il valore di superficie tipo per il settore «lavoro» è aumentato.
-Art. 20d29
-
-Sussidio forfetario per stabilimenti destinati solo parzialmente
-all’esecuzione delle pene e delle misure
-
-In caso di stabilimenti che adempiono soltanto in parte i compiti previsti dall’articolo 2 LPPM, il sussidio forfetario è ridotto proporzionalmente al numero di giorni
-di permanenza dei collocati penalmente (art. 4 cpv. 3 LPPM).
-
-Capitolo 3: Progetti sperimentali
-Art. 21
-
-Condizione per la concessione di sussidi
-
-La Confederazione può concedere sussidi per progetti sperimentali (art. 8 LPPM) in
-particolare se questi ultimi hanno lo scopo di gettare basi essenziali per l’applicazione generale, indispensabili a innovazioni nell’esecuzione delle pene e misure e
-nell’aiuto alla gioventù.
-Art. 22
-
-Determinazione del sussidio; condizioni e oneri
-
-1 L’UFG definisce in ogni singolo caso le spese riconosciute.
-2 Subordina la concessione di sussidi a condizioni e la vincola a oneri che garanti-
-
-scono una destinazione adeguata dei fondi e una valutazione corretta dei progetti
-sperimentali.
-Art. 23
-
-Valutazione
-
-1 Per la valutazione di un progetto sperimentale è possibile effettuare studi riguar-
-
-danti la recidiva.
-2 L’UST mette a disposizione i dati necessari per tali studi.
-
-27
-28
-29
-
-Introdotto dal n. I dell'O del 19 ott. 2011, in vigore dal 1° gen. 2012 (RU 2011 4725).
-RS 311.0
-Introdotto dal n. I dell'O del 19 ott. 2011, in vigore dal 1° gen. 2012 (RU 2011 4725).
-
-11
-
-341.1
-
-Esecuzione delle pene
-
-3 I costi per i rilevamenti, effettuati dopo lo scadere della durata massima dei sussidi
-
-di cinque anni, sono a carico del richiedente.
-
-Capitolo 4:
-Sussidi al Centro svizzero di formazione per il personale dei
-penitenziari
-Art. 24
-1 Su domanda ed entro i limiti dei crediti stanziati, l’UFG versa sussidi al Centro
-svizzero di formazione per il personale dei penitenziari (art. 10a LPPM).
-2 I sussidi servono al finanziamento della formazione e del perfezionamento del
-personale preposto all’esecuzione delle pene, nella misura in cui i siano conformi
-agli standard determinati.
-
-Capitolo 5: Organizzazione e procedura
-Art. 25
-
-Organo decisionale e per la conclusione di accordi di prestazione
-
-1 L’UFG prende le decisioni per il riconoscimento del diritto ai sussidi nonché per
-
-l’assegnazione e il versamento dei sussidi.
-2 Gli aiuti finanziari sono assegnati e versati nel singolo caso:
-
-a.
-
-dall’UFG, fino a 3 milioni di franchi;
-
-b.
-
-dall’UFG d’intesa con l’Amministrazione federale delle finanze, oltre i
-3 milioni di franchi.
-
-3 L’UFG firma gli accordi di prestazione con l’autorità cantonale competente.
-
-Art. 26
-
-Autorità cantonale competente
+###### Art. 26 Autorità cantonale competente
 
 Per l’ambito dei sussidi d’esercizio agli istituti d’educazione e dei sussidi di costruzione agli istituti privati ogni Cantone designa un’unica autorità cantonale responsabile del contatto con l’UFG.
-Art. 27
 
-Procedura per la presentazione delle domande e per l’annuncio di
-progetti di costruzione
+###### Art. 27 Procedura per la presentazione delle domande e per l’annuncio di progetti di costruzione
 
-1 Le domande di sussidi di costruzione e l’annuncio di progetti di costruzione devo-
+<sup>1</sup> Le domande di sussidi di costruzione e l’annuncio di progetti di costruzione devono essere indirizzati, con i documenti necessari, all’autorità cantonale competente.
 
-no essere indirizzati, con i documenti necessari, all’autorità cantonale competente.
-2 L’autorità cantonale esamina le domande o i progetti e li trasmette all’UFG unita-
+<sup>2</sup> L’autorità cantonale esamina le domande o i progetti e li trasmette all’UFG unitamente al suo parere.
 
-mente al suo parere.
-3 L’UFG permette all’autorità cantonale di assistere alle deliberazioni sulle domande
+<sup>3</sup> L’UFG permette all’autorità cantonale di assistere alle deliberazioni sulle domande o sui progetti e la porta a conoscenza delle corrispondenze relative.
 
-o sui progetti e la porta a conoscenza delle corrispondenze relative.
+###### Art. 28 Termini
 
-12
+<sup>1</sup> Le domande di sussidi di costruzione devono essere presentate all’UFG al più tardi sei mesi prima dell’inizio dei lavori. Il richiedente deve annunciare il progetto all’UFG prima di conferire un mandato di progettazione e mettere a punto con esso l’impostazione generale e il programma dei locali.
 
-Prestazioni della Confederazione. O
+<sup>2</sup>
 
-Art. 28
+Le altre domande devono pure essere presentate all’UFG e precisamente:
 
-341.1
+- a. entro il 1° marzo se concernono il riconoscimento di istituti d’educazione e di nuove offerte di istituti riconosciuti;
+- b. entro il 1° marzo o il 1° settembre se concernono i sussidi per progetti sperimentali;
+- c. entro il 1° marzo se concernono i sussidi per il Centro svizzero di competenze in materia d'esecuzione di sanzioni penali.
 
-Termini
+###### Art. 29 Assegnazione di sussidi di costruzione forfetari
 
-1 Le domande di sussidi di costruzione devono essere presentate all’UFG al più tardi
+<sup>1</sup> Quando il programma dei locali è stato messo a punto e approvato, l’UFG comunica il probabile ammontare dei sussidi forfetari.
 
-sei mesi prima dell’inizio dei lavori. Il richiedente deve annunciare il progetto
-all’UFG prima di conferire un mandato di progettazione e mettere a punto con esso
-l’impostazione generale e il programma dei locali.
-2 Le altre domande devono pure essere presentate all’UFG e precisamente:
+<sup>2</sup> Dopo l’approvazione del progetto e dei relativi crediti da parte delle autorità cantonali competenti, il sussidio è assegnato a titolo definitivo.
 
-a.
+<sup>3</sup> In caso di progetti di organi responsabili privati l’assegnazione definitiva ha luogo soltanto dopo l’approvazione da parte delle autorità cantonali.
 
-entro il 1° marzo se concernono il riconoscimento di istituti d’educazione e
-di nuove offerte di istituti riconosciuti;
+###### Art. 30 Sussidi differiti e restituzione di sussidi
 
-b.
+<sup>1</sup>
 
-entro il 1° marzo o il 1° settembre se concernono i sussidi per progetti sperimentali;
+La Confederazione può accordare sussidi di costruzione a cose fatte se:
 
-d.
+- a. un istituto, in seguito a un cambiamento di destinazione, entra totalmente o parzialmente nel campo d’applicazione dell’articolo 2 LPPM e, per questa ragione, l’ente responsabile è tenuto a rimborsare sussidi di costruzione concessi in virtù di altre leggi federali; o
+- b. i motivi di una riduzione dei sussidi (art. 4 cpv. 3 LPPM) o di una restituzione di questi ultimi (art. 12 cpv. 2 LPPM) non esistono più.
 
-entro il 1° marzo se concernono i sussidi per il Centro svizzero di formazione per il personale dei penitenziari.
+<sup>2</sup>
 
-Art. 29
+I sussidi devono essere proporzionalmente restituiti (art. 12 cpv. 2 LPPM), se:
 
-Assegnazione di sussidi di costruzione forfetari
+- a. l’istituto viene parzialmente usato per uno scopo diverso da quello previsto; o
+- b. un fattore determinante per il calcolo del sussidio, in particolare la quota dei giorni di permanenza riconosciuti, si è profondamente modificato.
 
-1 Quando il programma dei locali è stato messo a punto e approvato, l’UFG comu-
+<sup>3</sup> L’UFG può esigere che il beneficiario di sussidi di costruzione per un istituto privato garantisca le pretese della Confederazione alla restituzione mediante ipoteche di un ammontare equivalente.
 
-nica il probabile ammontare dei sussidi forfetari.
-2 Dopo l’approvazione del progetto e dei relativi crediti da parte delle autorità can-
+###### Art. 31 Assegnazione parziale di sussidi di costruzione
 
-tonali competenti, il sussidio è assegnato a titolo definitivo.
-3 In caso di progetti di organi responsabili privati l’assegnazione definitiva ha luogo
+Se i crediti annui relativi sono insufficienti, l’UFG può ripartire su parecchi anni l’assegnazione di sussidi di costruzione.
 
-soltanto dopo l’approvazione da parte delle autorità cantonali.
-Art. 30
+###### Art. 32 Versamento dei sussidi d’esercizio; acconti
 
-Sussidi differiti e restituzione di sussidi
+<sup>1</sup> La metà del sussidio d’esercizio forfetario fissato nell’accordo di prestazione è versato al Cantone entro il 31 maggio dell’anno in corso. Il conteggio finale è effettuato entro il 30 novembre dell’anno in corso.
 
-1 La Confederazione può accordare sussidi di costruzione a cose fatte se:
+<sup>2</sup> L’autorità cantonale competente deve provvedere al versamento dei sussidi sotto forma di acconti e conteggi finali all’istituto d’educazione sussidiabile.
 
-a.
+###### Art. 33 Collaborazione dei beneficiari di sussidi
 
-un istituto, in seguito a un cambiamento di destinazione, entra totalmente o
-parzialmente nel campo d’applicazione dell’articolo 2 LPPM e, per questa
-ragione, l’ente responsabile è tenuto a rimborsare sussidi di costruzione concessi in virtù di altre leggi federali; o
+<sup>1</sup> I beneficiari di sussidi della Confederazione fanno figurare questi ultimi distintamente nel bilancio e nel conto d’esercizio annui dell’istituto (art. 11 LPPM).
 
-b.
+<sup>2</sup> Essi forniscono all’UFG tutte le informazioni determinanti per la concessione di sussidi. Su domanda permettono di consultare i libri, le pezze giustificative e altri documenti e li producono.
 
-i motivi di una riduzione dei sussidi (art. 4 cpv. 3 LPPM) o di una restituzione di questi ultimi (art. 12 cpv. 2 LPPM) non esistono più.
+<sup>3</sup> L’UFG può procedere a ispezioni o incaricarne l’autorità cantonale competente.
 
-2 I sussidi devono essere proporzionalmente restituiti (art. 12 cpv. 2 LPPM), se:
+# Capitolo 6: Disposizioni finali
 
-a.
+###### Art. 34 Abrogazione del diritto previgente
 
-l’istituto viene parzialmente usato per uno scopo diverso da quello previsto;
-o
+L’ordinanza del 29 ottobre 1986[^33] sulle prestazioni della Confederazione nel campo dell’esecuzione delle pene e delle misure è abrogata.
 
-b.
+###### Art. 35 Disposizione transitoria
 
-un fattore determinante per il calcolo del sussidio, in particolare la quota dei
-giorni di permanenza riconosciuti, si è profondamente modificato.
+<sup>1</sup> Per gli istituti d’educazione riconosciuti al momento dell’entrata in vigore della presente ordinanza la condizione per il riconoscimento secondo cui almeno i tre quarti del personale che esplica un’attività pedagogica devono disporre di una formazione riconosciuta (art. 1 cpv. 2 lett. f e art. 3) è applicabile al più tardi a partire dal 1° gennaio 2012. Sino a quel momento si applica il diritto vigente[^34].
 
-3 L’UFG può esigere che il beneficiario di sussidi di costruzione per un istituto
+<sup>2</sup> Per i primi cinque anni dopo l’entrata in vigore della presente ordinanza gli accordi di prestazione (art. 10 cpv. 2) sono conclusi per una durata da uno a cinque anni.
 
-privato garantisca le pretese della Confederazione alla restituzione mediante ipoteche di un ammontare equivalente.
+<sup>3</sup>
 
-13
+I sussidi di costruzione sono garantiti secondo il diritto previgente se:
 
-341.1
-Art. 31
+- a.
+  entro la fine dell’anno precedente l’entrata in vigore del nuovo diritto:
+  - 1. è stata presentata una domanda di sussidio;
+  - 2. i costi di costruzione figurano nel preventivo, e
+  - 3. le autorità cantonali competenti hanno autorizzato il finanziamento del progetto di costruzione; e
+- b. i lavori di costruzione iniziano o inizieranno al più tardi entro due anni dall’entrata in vigore.
 
-Esecuzione delle pene
-
-Assegnazione parziale di sussidi di costruzione
-
-Se i crediti annui relativi sono insufficienti, l’UFG può ripartire su parecchi anni
-l’assegnazione di sussidi di costruzione.
-Art. 32
-
-Versamento dei sussidi d’esercizio; acconti
-
-1 La metà del sussidio d’esercizio forfetario fissato nell’accordo di prestazione è
-
-versato al Cantone entro il 31 maggio dell’anno in corso. Il conteggio finale è effettuato entro il 30 novembre dell’anno in corso.
-2 L’autorità cantonale competente deve provvedere al versamento dei sussidi sotto
-
-forma di acconti e conteggi finali all’istituto d’educazione sussidiabile.
-Art. 33
-
-Collaborazione dei beneficiari di sussidi
-
-1 I beneficiari di sussidi della Confederazione fanno figurare questi ultimi distinta-
-
-mente nel bilancio e nel conto d’esercizio annui dell’istituto (art. 11 LPPM).
-2 Essi forniscono all’UFG tutte le informazioni determinanti per la concessione di
-
-sussidi. Su domanda permettono di consultare i libri, le pezze giustificative e altri
-documenti e li producono.
-3 L’UFG può procedere a ispezioni o incaricarne l’autorità cantonale competente.
-
-Capitolo 6: Disposizioni finali
-Art. 34
-
-Abrogazione del diritto previgente
-
-L’ordinanza del 29 ottobre 198630 sulle prestazioni della Confederazione nel campo
-dell’esecuzione delle pene e delle misure è abrogata.
-Art. 35
-
-Disposizione transitoria
-
-1 Per gli istituti d’educazione riconosciuti al momento dell’entrata in vigore della
-
-presente ordinanza la condizione per il riconoscimento secondo cui almeno i tre
-quarti del personale che esplica un’attività pedagogica devono disporre di una formazione riconosciuta (art. 1 cpv. 2 lett. f e art. 3) è applicabile al più tardi a partire
-dal 1° gennaio 2012. Sino a quel momento si applica il diritto vigente31.
-2 Per i primi cinque anni dopo l’entrata in vigore della presente ordinanza gli accordi
-
-di prestazione (art. 10 cpv. 2) sono conclusi per una durata da uno a cinque anni.
-
-30
-31
-
-14
-
-[RU 1986 1941, 1989 1857, 1995 217, 1996 2243 I 37, 1999 2387 I 1, 2001 2393, 2004
-1419].
-[RU 1986 1941, 1989 1857, 1995 217, 1996 2243 I 37, 1999 2387 I 1, 2001 2393, 2004
-1419].
-
-Prestazioni della Confederazione. O
-
-341.1
-
-3 I sussidi di costruzione sono garantiti secondo il diritto previgente se:
-
-a.
-
-entro la fine dell’anno precedente l’entrata in vigore del nuovo diritto:
-1. è stata presentata una domanda di sussidio;
-2. i costi di costruzione figurano nel preventivo, e
-3. le autorità cantonali competenti hanno autorizzato il finanziamento del
-progetto di costruzione; e
-
-b.
-
-i lavori di costruzione iniziano o inizieranno al più tardi entro due anni
-dall’entrata in vigore.
-
-Art. 36
-
-Entrata in vigore
+###### Art. 36 Entrata in vigore
 
 L’ordinanza entra in vigore il 1° gennaio 2008.
 
-15
-
-341.1
-
-16
-
-Esecuzione delle pene
+[^1]: RS 341
+[^2]: Nuovo testo giusta il n. I dell’O del 19 ott. 2011, in vigore dal 1° gen. 2012 (RU 2011 4725).
+[^3]: Nuovo testo giusta il n. I dell’O del 19 ott. 2011, in vigore dal 1° gen. 2012 (RU 2011 4725).
+[^4]: RS 210
+[^5]: Nuovo testo giusta il n. I dell’O del 19 ott. 2011, in vigore dal 1° gen. 2012 (RU 2011 4725).
+[^6]: Nuovo testo giusta il n. I dell’O del 19 ott. 2011, in vigore dal 1° gen. 2012 (RU 2011 4725).
+[^7]: Nuovo testo giusta il n. I dell’O del 19 ott. 2011, in vigore dal 1° gen. 2012 (RU 2011 4725).
+[^8]: Abrogato dal n. I dell’O del 19 ott. 2011, con effetto dal 1° gen. 2012 (RU 2011 4725).
+[^9]: Nuovo testo giusta il n. I dell’O del 19 ott. 2011, in vigore dal 1° gen. 2012 (RU 2011 4725).
+[^10]: Nuovo testo giusta il n. I dell’O del 19 ott. 2011, in vigore dal 1° gen. 2012 (RU 2011 4725).
+[^11]: Nuovo testo giusta il n. I dell’O del 19 ott. 2011, in vigore dal 1° gen. 2012 (RU 2011 4725).
+[^12]: Nuovo testo giusta il n. I dell’O del 19 ott. 2011, in vigore dal 1° gen. 2012 (RU 2011 4725).
+[^13]: Nuovo testo giusta il n. I dell’O del 19 ott. 2011, in vigore dal 1° gen. 2012 (RU 2011 4725).
+[^14]: Nuovo testo giusta il n. I dell’O del 19 ott. 2011, in vigore dal 1° gen. 2012 (RU 2011 4725).
+[^15]: Nuovo testo giusta il n. I dell’O del 19 ott. 2011, in vigore dal 1° gen. 2012 (RU 2011 4725).
+[^16]: Nuovo testo giusta il n. I dell’O del 19 ott. 2011, in vigore dal 1° gen. 2012 (RU 2011 4725).
+[^17]: Nuovo testo giusta il n. I dell’O del 19 ott. 2011, in vigore dal 1° gen. 2012 (RU 2011 4725).
+[^18]: Nuovo testo giusta il n. I dell’O del 19 ott. 2011, in vigore dal 1° gen. 2012 (RU 2011 4725).
+[^19]: Abrogato dal n. I dell’O del 19 ott. 2011, con effetto dal 1° gen. 2012 (RU 2011 4725).
+[^20]: Nuovo testo giusta il n. II dell’O del 25 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 5023).
+[^21]: RS 172.061
+[^22]: Nuovo testo giusta il n. II dell’O del 25 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 5023).
+[^23]: Nuovo testo giusta il n. I dell’O del 19 ott. 2011, in vigore dal 1° gen. 2012 (RU 2011 4725).
+[^24]: Nuovo testo giusta il n. I dell’O del 19 ott. 2011, in vigore dal 1° gen. 2012 (RU 2011 4725).
+[^25]: Introdotto dal n. I dell’O del 19 ott. 2011, in vigore dal 1° gen. 2012 (RU 2011 4725).
+[^26]: Nuovo testo giusta il n. I dell’O del 19 ott. 2011, in vigore dal 1° gen. 2012 (RU 2011 4725).
+[^27]: Introdotto dal n. I dell’O del 19 ott. 2011, in vigore dal 1° gen. 2012 (RU 2011 4725).
+[^28]: Introdotto dal n. I dell’O del 19 ott. 2011, in vigore dal 1° gen. 2012 (RU 2011 4725).
+[^29]: Introdotto dal n. I dell’O del 19 ott. 2011, in vigore dal 1° gen. 2012 (RU 2011 4725).
+[^30]: RS 311.0
+[^31]: Introdotto dal n. I dell’O del 19 ott. 2011, in vigore dal 1° gen. 2012 (RU 2011 4725).
+[^32]: La denominazione è stata adeguata in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 25 apr. 2017. Di questo adeguamento è stato tenuto conto in tutto il presente testo.
+[^33]: [RU 1986 1941, 1989 1857, 1995 217, 1996 2243 I 37, 1999 2387 I 1, 2001 2393, 2004 1419].
+[^34]: [RU 1986 1941, 1989 1857, 1995 217, 1996 2243 I 37, 1999 2387 I 1, 2001 2393, 2004 1419].

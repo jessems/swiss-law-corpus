@@ -5,1049 +5,486 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/862"
 title: "Verordnung vom 21. November 2007 über die Leistungen des Bundes für den Straf- und Massnahmenvollzug (LSMV)"
 short: "LSMV"
 lang: "de"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/862/20120101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-862-20120101-de-pdf-a.pdf"
-format: "pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/862/20160101/de/xml/fedlex-data-admin-ch-eli-cc-2007-862-20160101-de-xml-2.xml"
+format: "akn"
 ---
 
-Verordnung
-über die Leistungen des Bundes
-für den Straf- und Massnahmenvollzug
-
 341.1
+
+Verordnung<br>über die Leistungen des Bundes <br>für den Straf- und Massnahmenvollzug
 
 (LSMV)
-vom 21. November 2007 (Stand am 1. Januar 2012)
+
+vom 21. November 2007 (Stand am 1. Januar 2016)
 
 Der Schweizerische Bundesrat,
-gestützt auf die Artikel 3 Absatz 1 Buchstabe a, 4 Absatz 2, 6, 7 Absätze 2 und 3,
-9 Absatz 2 sowie 18 Absatz 1 des Bundesgesetzes vom 5. Oktober 19841 über die
-Leistungen des Bundes für den Straf- und Massnahmenvollzug (LSMG),
+
+gestützt auf die Artikel 3 Absatz 1 Buchstabe a, 4 Absatz 2, 6, 7 Absätze 2 und 3, <br>9 Absatz 2 sowie 18 Absatz 1 des Bundesgesetzes vom 5. Oktober 1984[^1] über die Leistungen des Bundes für den Straf- und Massnahmenvollzug (LSMG),
+
 verordnet:
 
-1. Kapitel: Betriebsbeiträge an Erziehungseinrichtungen
-1. Abschnitt: Allgemeine Bestimmungen
-Art. 12
+# 1. Kapitel: Betriebsbeiträge an Erziehungseinrichtungen
 
-Anerkennungsvoraussetzungen
+## 1. Abschnitt: Allgemeine Bestimmungen
 
-1 Das Bundesamt für Justiz (BJ) gewährt Betriebsbeiträge (Art. 5 LSMG) an die
+###### Art. 1[^2] Anerkennungsvoraussetzungen
 
-Kantone zugunsten von Einrichtungen für Kinder, Jugendliche und junge Erwachsene (Erziehungseinrichtungen), die es für ihre beitragsberechtigten Wohngruppen
-anerkannt hat.
-2 Es anerkennt eine Erziehungseinrichtung, wenn die folgenden Voraussetzungen
+<sup>1</sup> Das Bundesamt für Justiz (BJ) gewährt Betriebsbeiträge (Art. 5 LSMG) an die Kantone zugunsten von Einrichtungen für Kinder, Jugendliche und junge Erwachsene (Erziehungseinrichtungen), die es für ihre beitragsberechtigten Wohngruppen anerkannt hat.
 
-erfüllt sind:
-a.
+<sup>2</sup>
 
-Eine kantonale oder interkantonale Planung des Straf- und Massnahmenvollzugs oder der Jugendhilfe weist den Bedarf für die Einrichtung nach (Art. 3
-Abs. 1 Bst. a LSMG). Für den Bedarfsnachweis gilt Artikel 2.
+Es anerkennt eine Erziehungseinrichtung, wenn die folgenden Voraussetzungen erfüllt sind:
 
-b.
+- a. Eine kantonale oder interkantonale Planung des Straf- und Massnahmenvollzugs oder der Jugendhilfe weist den Bedarf für die Einrichtung nach (Art. 3 Abs. 1 Bst. a LSMG). Für den Bedarfsnachweis gilt Artikel 2.
+- b. Die Trägerschaft, die Betriebsorganisation, das pädagogische Konzept sowie die bauliche und betriebliche Infrastruktur gewährleisten den zweckmässigen und langfristigen Betrieb der Einrichtung.
+- c. Die Einrichtung verfügt über mindestens eine stationäre sozialpädagogische Wohngruppe von mindestens sieben Plätzen.
+- d. Mindestens ein Drittel aller Aufenthaltstage sind anerkannte Aufenthaltstage. Anerkannt sind Aufenthaltstage, die auf Kinder, Jugendliche und junge Erwachsene nach Artikel 5 Absatz 1 Buchstabe b LSMG und nach Artikel 4 dieser Verordnung entfallen. Aufenthaltstage von Personen, für die die Invalidenversicherung Beiträge an den Aufenthalt leistet, sind nicht anerkannt.
+- e. Die für die Leitung der Einrichtung verantwortliche Person verfügt über eine abgeschlossene anerkannte Ausbildung im Sinne von Artikel 3.
+- f. Mindestens drei Viertel des erzieherisch tätigen Personals verfügen über eine anerkannte Ausbildung im Sinne von Artikel 3; die für die Leitung der Einrichtung verantwortliche Person sowie jene Mitarbeiterinnen und Mitarbeiter, die in berufsbegleitender Ausbildung stehen, werden mitgezählt. In Ausnahmefällen kann vorübergehend von der Erfüllung der Dreiviertelsquote abgesehen werden, wenn mindestens zwei Drittel des erzieherisch tätigen Personals über eine anerkannte Ausbildung verfügen.
+- g. Die Einrichtung steht Eingewiesenen aus verschiedenen Kantonen offen.
+- h. Die Einrichtung ist bundesrechtskonform.
 
-Die Trägerschaft, die Betriebsorganisation, das pädagogische Konzept sowie
-die bauliche und betriebliche Infrastruktur gewährleisten den zweckmässigen und langfristigen Betrieb der Einrichtung.
+<sup>3</sup>
 
-c.
+Die einzelne Wohngruppe muss für die Beitragsberechtigung die folgenden Voraussetzungen erfüllen:
 
-Die Einrichtung verfügt über mindestens eine stationäre sozialpädagogische
-Wohngruppe von mindestens sieben Plätzen.
+- a. Sie verfügt über einen Bestand an sozialpädagogischem Personal, welcher der Anzahl der Eingewiesenen und dem Schwierigkeitsgrad ihrer Betreuung angemessen ist.
+- b. Sie bietet eine ganzjährige vierundzwanzigstündige Betreuung an. Pro Jahr sind höchstens 14 Tage Betriebsferien zulässig.
 
-d.
+<sup>4</sup> Nicht anerkannt werden Einrichtungen mit Sonderschulen, deren Klientel hauptsächlich zur Sonderschulung eingewiesen ist.
 
-Mindestens ein Drittel aller Aufenthaltstage sind anerkannte Aufenthaltstage. Anerkannt sind Aufenthaltstage, die auf Kinder, Jugendliche und junge
-Erwachsene nach Artikel 5 Absatz 1 Buchstabe b LSMG und nach Artikel 4
-dieser Verordnung entfallen. Aufenthaltstage von Personen, für die die Invalidenversicherung Beiträge an den Aufenthalt leistet, sind nicht anerkannt.
+###### Art. 2 Bedarfsnachweis
 
-AS 2007 6685
-1
-SR 341
-2
-Fassung gemäss Ziff. I der V vom 19. Okt. 2011, in Kraft seit 1. Jan. 2012
-(AS 2011 4725).
+<sup>1</sup>
 
-1
+Der Bedarfsnachweis (Art. 3 Abs. 1 Bst. a LSMG) muss Angaben enthalten über:
 
-341.1
+- a. die Entwicklung des Platzbedarfs sowie den Auslastungsgrad der einzelnen Einrichtungen während der vergangenen fünf Jahre;
+- b. das gegenwärtige Platzangebot;
+- c. den interkantonalen Austausch von Platzierungen;
+- d. die zukünftige Entwicklung des Platzbedarfs.
 
-Strafvollzug
+<sup>2</sup> Das BJ zieht zur Beurteilung des Bedarfsnachweises die Statistiken des Bundesamtes für Statistik (BFS) bei, namentlich die Strafrechtspflegestatistiken.
 
-e.
+<sup>3</sup> Die Kantone liefern dem BFS die nötigen Daten für die Erstellung der massgebenden Statistiken.
 
-Die für die Leitung der Einrichtung verantwortliche Person verfügt über eine
-abgeschlossene anerkannte Ausbildung im Sinne von Artikel 3.
-
-f.
-
-Mindestens drei Viertel des erzieherisch tätigen Personals verfügen über eine anerkannte Ausbildung im Sinne von Artikel 3; die für die Leitung der
-Einrichtung verantwortliche Person sowie jene Mitarbeiterinnen und Mitarbeiter, die in berufsbegleitender Ausbildung stehen, werden mitgezählt. In
-Ausnahmefällen kann vorübergehend von der Erfüllung der Dreiviertelsquote abgesehen werden, wenn mindestens zwei Drittel des erzieherisch tätigen Personals über eine anerkannte Ausbildung verfügen.
-
-g.
-
-Die Einrichtung steht Eingewiesenen aus verschiedenen Kantonen offen.
-
-h.
-
-Die Einrichtung ist bundesrechtskonform.
-
-3 Die einzelne Wohngruppe muss für die Beitragsberechtigung die folgenden Vor-
-
-aussetzungen erfüllen:
-a.
-
-Sie verfügt über einen Bestand an sozialpädagogischem Personal, welcher
-der Anzahl der Eingewiesenen und dem Schwierigkeitsgrad ihrer Betreuung
-angemessen ist.
-
-b.
-
-Sie bietet eine ganzjährige vierundzwanzigstündige Betreuung an. Pro Jahr
-sind höchstens 14 Tage Betriebsferien zulässig.
-
-4 Nicht anerkannt werden Einrichtungen mit Sonderschulen, deren Klientel haupt-
-
-sächlich zur Sonderschulung eingewiesen ist.
-Art. 2
-
-Bedarfsnachweis
-
-1 Der Bedarfsnachweis (Art. 3 Abs. 1 Bst. a LSMG) muss Angaben enthalten über:
-
-a.
-
-die Entwicklung des Platzbedarfs sowie den Auslastungsgrad der einzelnen
-Einrichtungen während der vergangenen fünf Jahre;
-
-b.
-
-das gegenwärtige Platzangebot;
-
-c.
-
-den interkantonalen Austausch von Platzierungen;
-
-d.
-
-die zukünftige Entwicklung des Platzbedarfs.
-
-2 Das BJ zieht zur Beurteilung des Bedarfsnachweises die Statistiken des Bundes-
-
-amtes für Statistik (BFS) bei, namentlich die Strafrechtspflegestatistiken.
-3 Die Kantone liefern dem BFS die nötigen Daten für die Erstellung der massgeben-
-
-den Statistiken.
-Art. 3
-
-Anerkannte Ausbildungen
+###### Art. 3 Anerkannte Ausbildungen
 
 Folgende Ausbildungen werden anerkannt:
-a.
 
-2
+- a. begonnene berufsbegleitende oder abgeschlossene Ausbildung in sozialer Arbeit (Sozialpädagogik, Sozialarbeit, soziokulturelle Animation) an einer höheren Fachschule oder einer Fachhochschule;
+- b. für die Aufgabe in der Erziehungseinrichtung geeignete abgeschlossene universitäre Ausbildung oder eine gleichwertige Ausbildung, mit einer berufsfeldspezifischen Tätigkeit nach Studienabschluss von mindestens sechs Monaten im stationären Bereich als Erzieherin oder Erzieher.
 
-begonnene berufsbegleitende oder abgeschlossene Ausbildung in sozialer
-Arbeit (Sozialpädagogik, Sozialarbeit, soziokulturelle Animation) an einer
-höheren Fachschule oder einer Fachhochschule;
+###### Art. 4 Im Sozialverhalten erheblich gestörte Kinder und Jugendliche
 
-Leistungen des Bundes für den Straf- und Massnahmenvollzug. V
+Als Kinder und Jugendliche, die in ihrem Sozialverhalten erheblich gestört sind, (Art. 2 Abs. 2 und 5 Abs. 1 Bst. b Ziff. 2 LSMG) gelten Kinder ab 7 Jahren und Jugendliche:[^3]
 
-341.1
+- a. die von einer in der Jugendhilfe tätigen Behörde nach Artikel 310 in Verbindung mit Artikel 314*a* oder nach Artikel 405*a* des Zivilgesetzbuches[^4] in eine Erziehungseinrichtung eingewiesen werden;
+- b.[^5] die von den Eltern zu einer längerfristigen Betreuung in eine Erziehungseinrichtung eingewiesen werden, vorausgesetzt dass ein Fachgutachten die stationäre Einweisung aufgrund einer familiären und sozialen Indikation empfiehlt und eine in der Jugendhilfe tätige Behörde zugestimmt hat; oder
+- c. deren Verhaltensstörung eine stationäre Abklärung erfordert.
 
-b.
+###### Art. 5 Zusätzliche Voraussetzungen für die Anerkennung privater <br>Einrichtungen
 
-für die Aufgabe in der Erziehungseinrichtung geeignete abgeschlossene universitäre Ausbildung oder eine gleichwertige Ausbildung, mit einer berufsfeldspezifischen Tätigkeit nach Studienabschluss von mindestens sechs Monaten im stationären Bereich als Erzieherin oder Erzieher.
+Private Erziehungseinrichtungen müssen zusätzlich zu den Voraussetzungen nach Artikel 1 Absatz 2 die folgenden Voraussetzungen erfüllen:
 
-Art. 4
+- a. Der Träger ist eine juristische Person mit gemeinnützigem Charakter. Einer seiner Hauptzwecke liegt in der Führung einer Erziehungseinrichtung für Kinder und Jugendliche, die strafrechtlich eingewiesen oder in ihrem Sozialverhalten erheblich gestört sind.
+- b. Der Kanton anerkennt die Einrichtung und leistet, allenfalls zusammen mit anderen Kantonen, einen angemessenen Beitrag an den Betrieb.
+- c. Die Finanzierung des Betriebes ist gesichert.
 
-Im Sozialverhalten erheblich gestörte Kinder und Jugendliche
-
-Als Kinder und Jugendliche, die in ihrem Sozialverhalten erheblich gestört sind,
-(Art. 2 Abs. 2 und 5 Abs. 1 Bst. b Ziff. 2 LSMG) gelten Kinder ab 7 Jahren und
-Jugendliche:3
-a.
-
-die von einer in der Jugendhilfe tätigen Behörde nach Artikel 310 in Verbindung mit Artikel 314a oder nach Artikel 405a des Zivilgesetzbuches4 in eine
-Erziehungseinrichtung eingewiesen werden;
-
-b.5 die von den Eltern zu einer längerfristigen Betreuung in eine Erziehungseinrichtung eingewiesen werden, vorausgesetzt dass ein Fachgutachten die
-stationäre Einweisung aufgrund einer familiären und sozialen Indikation
-empfiehlt und eine in der Jugendhilfe tätige Behörde zugestimmt hat; oder
-c.
-
-deren Verhaltensstörung eine stationäre Abklärung erfordert.
-
-Art. 5
-
-Zusätzliche Voraussetzungen für die Anerkennung privater
-Einrichtungen
-
-Private Erziehungseinrichtungen müssen zusätzlich zu den Voraussetzungen nach
-Artikel 1 Absatz 2 die folgenden Voraussetzungen erfüllen:
-a.
-
-Der Träger ist eine juristische Person mit gemeinnützigem Charakter. Einer seiner
-Hauptzwecke liegt in der Führung einer Erziehungseinrichtung für Kinder
-und Jugendliche, die strafrechtlich eingewiesen oder in ihrem Sozialverhalten erheblich gestört sind.
-
-b.
-
-Der Kanton anerkennt die Einrichtung und leistet, allenfalls zusammen mit
-anderen Kantonen, einen angemessenen Beitrag an den Betrieb.
-
-c.
-
-Die Finanzierung des Betriebes ist gesichert.
-
-Art. 6
-
-Bedingungen und Auflagen der Anerkennung
+###### Art. 6 Bedingungen und Auflagen der Anerkennung
 
 Das BJ knüpft an die Anerkennung Bedingungen und Auflagen, die den zweckmässigen Betrieb der Einrichtung sichern.
 
-3
-4
-5
+###### Art. 7 Änderungen in den Anerkennungsvoraussetzungen; Widerruf der Anerkennung
 
-Fassung gemäss Ziff. I der V vom 19. Okt. 2011, in Kraft seit 1. Jan. 2012
-(AS 2011 4725).
-SR 210
-Fassung gemäss Ziff. I der V vom 19. Okt. 2011, in Kraft seit 1. Jan. 2012
-(AS 2011 4725).
+<sup>1</sup> Die zuständige kantonale Behörde teilt jede Änderung in den tatsächlichen oder rechtlichen Verhältnissen, die für die Anerkennung massgeblich waren, dem BJ unverzüglich schriftlich mit.
 
-3
+<sup>2</sup> Das BJ passt die Anerkennungsverfügung den geänderten Verhältnissen an.[^6]
 
-341.1
+<sup>3</sup> Es widerruft die Anerkennung, wenn die Voraussetzungen (Art. 1 Abs. 2 und 3) nicht mehr erfüllt sind oder die Erziehungseinrichtung Bedingungen oder Auflagen trotz Mahnung nicht erfüllt.[^7]
 
-Strafvollzug
+<sup>4</sup> Es kann die Anerkennung widerrufen, wenn die Einrichtung Beiträge durch Vorspiegelung oder Verheimlichung von Tatsachen erwirkt hat.
 
-Art. 7
+<sup>5</sup> …[^8]
 
-Änderungen in den Anerkennungsvoraussetzungen; Widerruf der
-Anerkennung
+###### Art. 8 Beginn und Ende der Beitragsberechtigung
 
-1 Die zuständige kantonale Behörde teilt jede Änderung in den tatsächlichen oder
+<sup>1</sup> Die Beitragsberechtigung beginnt frühestens am 1. Januar des der Anerkennung folgenden Kalenderjahres.
 
-rechtlichen Verhältnissen, die für die Anerkennung massgeblich waren, dem BJ
-unverzüglich schriftlich mit.
-2 Das BJ passt die Anerkennungsverfügung den geänderten Verhältnissen an.6
-3 Es widerruft die Anerkennung, wenn die Voraussetzungen (Art. 1 Abs. 2 und 3)
+<sup>2</sup>
 
-nicht mehr erfüllt sind oder die Erziehungseinrichtung Bedingungen oder Auflagen
-trotz Mahnung nicht erfüllt.7
-4 Es kann die Anerkennung widerrufen, wenn die Einrichtung Beiträge durch Vor-
+Sie endet:
 
-spiegelung oder Verheimlichung von Tatsachen erwirkt hat.
-5 …8
+- a. für die einzelne Wohngruppe: mit deren Aufhebung;
+- b. für die Erziehungseinrichtung: mit der Einstellung des Betriebs oder mit dem Widerruf der Anerkennung.[^9]
 
-Art. 8
+## 2. Abschnitt: Bemessung
 
-Beginn und Ende der Beitragsberechtigung
+###### Art. 9 Pauschalen
 
-1 Die Beitragsberechtigung beginnt frühestens am 1. Januar des der Anerkennung
+<sup>1</sup> Die Betriebsbeiträge an Erziehungseinrichtungen werden mittels Pauschalen festgelegt.
 
-folgenden Kalenderjahres.
-2 Sie endet:
+<sup>2</sup> Der Betriebsbeitrag beträgt 30 Prozent der massgeblichen Personalkosten der Einrichtung.[^10]
 
-a.
+<sup>3</sup> Die massgeblichen Personalkosten ergeben sich aus der massgeblichen Personaldotation multipliziert mit 94 340 Franken pro 100 Stellenprozent. Dieser Betrag unterliegt einer jährlichen Indexierung, die dem Teuerungsausgleich für das Bundespersonal entspricht.[^11]
 
-für die einzelne Wohngruppe: mit deren Aufhebung;
+<sup>4</sup> Die massgebliche Personaldotation wird aufgrund der beitragsberechtigten Angebote der Einrichtung nach dem folgenden Schlüssel berechnet:
 
-b.
+|  | pro Einheit: | massgebliche<br>Personaldotation <br>in Stellenprozenten: |
+|---|---|---|
+| a. Grundangebot | [tab] | [tab] |
+| 1. stationäre sozialpädagogische Wohngruppe | Gruppe | 460 % |
+| 2. Kleinsteinrichtung<br>(eine Wohngruppe) | Einrichtung | 100 % |
+| 3. erhöhte Gruppengrösse der<br>Kleinsteinrichtung | Platz,<br>ab 11. Platz | 10 % |
+| b. Zusatzangebot | [tab] | [tab] |
+| 1. Notaufnahmegruppe/Abklärung | Gruppe | 200 % |
+| 2. Geschlossenheit | Gruppe | 150 % |
+| 3. Disziplinarabteilung | Platz | 10 % |
+| 4. berufliche Ausbildung mit interner <br>Berufsschule | Platz | 50 % |
+| 5. berufliche Ausbildung ohne interne <br>Berufsschule | Platz | 40 % |
+| 6. Tagesstruktur pauschal | Gruppe | 200 % |
+| 7. Progressionsstufe | Platz | 25 %.[^12] |
 
-für die Erziehungseinrichtung: mit der Einstellung des Betriebs oder mit
-dem Widerruf der Anerkennung.9
+<sup>5</sup> Die Betriebsbeiträge werden aufgrund der massgeblichen Aufenthaltstage im Zeitraum vom 1. Januar bis zum 31. Dezember des vorangehenden Kalenderjahres berechnet. Sie werden in Bandbreiten festgehalten und bestimmen den Faktor für die Beitragshöhe gemäss folgender Einstufung:
 
-2. Abschnitt: Bemessung
-Art. 9
+| Stufe | Bandbreite in Prozent <br>der massgeblichen <br>Aufenthaltstage | Faktor |
+|---|---|---|
+| 1 | 100 % | 100 % |
+| 2 | 95–99 % | 97 % |
+| 3 | 90–94 % | 92 % |
+| 4 | 85–89 % | 87 % |
+| 5 | 80–84 % | 82 % |
 
-Pauschalen
+usw.[^13]
 
-1 Die Betriebsbeiträge an Erziehungseinrichtungen werden mittels Pauschalen fest-
+<sup>6</sup> Bei Nichterfüllung der Dreiviertelsquote nach Artikel 1 Absatz 2 Buchstabe f wird das Total der massgeblichen Personalkosten für die effektive Dauer der Nichterreichung um 10 Prozent gekürzt.[^14]
 
-gelegt.
-2 Der
+## 3. Abschnitt: Leistungsvereinbarung
 
-Betriebsbeitrag beträgt 30 Prozent der massgeblichen Personalkosten der
-Einrichtung.10
+###### Art. 10
 
-6
-7
-8
-9
-10
+<sup>1</sup>
 
-4
+Das BJ und die zuständige kantonale Behörde schliessen eine Leistungsvereinbarung ab (Art. 7 Abs. 3 LSMG). Die Leistungsvereinbarung enthält die folgenden Angaben:[^15]
 
-Fassung gemäss Ziff. I der V vom 19. Okt. 2011, in Kraft seit 1. Jan. 2012
-(AS 2011 4725).
-Fassung gemäss Ziff. I der V vom 19. Okt. 2011, in Kraft seit 1. Jan. 2012
-(AS 2011 4725).
-Aufgehoben durch Ziff. I der V vom 19. Okt. 2011, mit Wirkung seit 1. Jan. 2012
-(AS 2011 4725).
-Fassung gemäss Ziff. I der V vom 19. Okt. 2011, in Kraft seit 1. Jan. 2012
-(AS 2011 4725).
-Fassung gemäss Ziff. I der V vom 19. Okt. 2011, in Kraft seit 1. Jan. 2012
-(AS 2011 4725).
+- a.[^16] die Liste der anerkannten Erziehungseinrichtungen;
+- b.[^17] die beitragsberechtigten Angebote jeder Einrichtung;
+- c.[^18] die massgeblichen Personalkosten jeder Einrichtung;
+- d. die Bandbreite der anerkannten Aufenthaltstage;
+- e. der pauschalierte jährliche Betriebsbeitrag für jede Einrichtung;
+- f. die Konsequenzen bei vorübergehendem Nichteinhalten der Dreiviertelsquote nach Artikel 1 Absatz 2 Buchstabe f.
 
-341.1
+<sup>2</sup> Die Leistungsvereinbarung hat eine Dauer von vier Jahren. Sie wird erneuert, wenn das BJ die Anerkennungsvoraussetzungen überprüft und festgestellt hat, dass sie weiterhin erfüllt sind.
 
-Leistungen des Bundes für den Straf- und Massnahmenvollzug. V
+<sup>3</sup> …[^19]
 
-3 Die massgeblichen Personalkosten ergeben sich aus der massgeblichen Personal-
+# 2. Kapitel: Baubeiträge
 
-dotation multipliziert mit 94 340 Franken pro 100 Stellenprozent. Dieser Betrag
-unterliegt einer jährlichen Indexierung, die dem Teuerungsausgleich für das Bundespersonal entspricht.11
-4 Die massgebliche Personaldotation wird aufgrund der beitragsberechtigten Ange-
+## 1. Abschnitt: Allgemeine Bestimmungen
 
-bote der Einrichtung nach dem folgenden Schlüssel berechnet:
-pro Einheit:
+###### Art. 11 Bedarfsnachweis
 
-a. Grundangebot
-1. stationäre sozialpädagogische Wohngruppe
-2. Kleinsteinrichtung
-(eine Wohngruppe)
-3. erhöhte Gruppengrösse der
-Kleinsteinrichtung
-b. Zusatzangebot
-1. Notaufnahmegruppe/Abklärung
-2. Geschlossenheit
-3. Disziplinarabteilung
-4. berufliche Ausbildung mit interner
-Berufsschule
-5. berufliche Ausbildung ohne interne
-Berufsschule
-6. Tagesstruktur pauschal
-7. Progressionsstufe
+Baubeiträge des Bundes werden nur gewährt, wenn eine kantonale oder interkantonale Planung des Straf- und Massnahmenvollzugs oder der Jugendhilfe den Bedarf für die Einrichtung nachweist (Art. 3 Abs. 1 Bst. a LSMG). Für den Bedarfsnachweis gilt Artikel 2.
 
-massgebliche
-Personaldotation
-in Stellenprozenten:
-
-Gruppe
-Einrichtung
-
-460 %
-100 %
+###### Art. 12 Berechnungsmethode
 
-Platz,
-ab 11. Platz
+<sup>1</sup> Der Bund berechnet seine Beiträge an die anerkannten Kosten von Neu-, Aus- und Umbauten in der Regel nach der Methode der Platzkostenpauschale (Art. 4 Abs. 2 LSMG).
 
-10 %
+<sup>2</sup> Die Beiträge können in besonderen Fällen auf der Grundlage der Schlussabrechnung bemessen werden, namentlich wenn die Anwendung der Platzkostenpauschale zu einer Abweichung von mehr als 30 Prozent gegenüber den veranschlagten anrechenbaren Kosten führt.
 
-Gruppe
-Gruppe
-Platz
-Platz
+###### Art. 13 Anerkannte Baukosten
 
-200 %
-150 %
-10 %
-50 %
+<sup>1</sup>
 
-Platz
+Als anerkannte Baukosten (Art. 4 Abs. 1 LSMG) gelten die notwendigen Kosten für:
 
-40 %
+- a. Neu-, Aus- oder Umbau von Gebäuden, einschliesslich der betrieblich unerlässlichen Personalunterkünfte;
+- b. den Erwerb von Liegenschaften ohne Land-, Erschliessungs- und Baunebenkosten;
+- c. Vorbereitungs- und Umgebungsarbeiten;
+- d. Sport- und Freizeitanlagen;
+- e. die erstmalige Einrichtung und Ausstattung des Betriebs.
 
-Gruppe
-Platz
+<sup>2</sup> Die Baukosten für einen landwirtschaftlichen oder einen gewerblichen Betrieb werden anerkannt, soweit der Betrieb für die Ausbildung oder Beschäftigung der Eingewiesenen unerlässlich ist.
 
-200 %
-25 %.12
+<sup>3</sup> Baunebenkosten und Kosten für Unterhaltsarbeiten werden nicht anerkannt.
 
-5 Die
+<sup>4</sup> Das BJ erlässt Richtlinien für die Berechnung der anerkannten Baukosten.[^20]
 
-Betriebsbeiträge werden aufgrund der massgeblichen Aufenthaltstage im
-Zeitraum vom 1. Januar bis zum 31. Dezember des vorangehenden Kalenderjahres
-berechnet. Sie werden in Bandbreiten festgehalten und bestimmen den Faktor für die
-Beitragshöhe gemäss folgender Einstufung:
+###### Art. 14 Untergrenze für Baubeiträge
 
-11
-12
+Bundesbeiträge von weniger als 100 000 Franken werden nicht ausgerichtet (Art. 4 Abs. 4 LSMG).
 
-Fassung gemäss Ziff. I der V vom 19. Okt. 2011, in Kraft seit 1. Jan. 2012
-(AS 2011 4725).
-Fassung gemäss Ziff. I der V vom 19. Okt. 2011, in Kraft seit 1. Jan. 2012
-(AS 2011 4725).
+###### Art. 15 Festlegung der Pauschalen und Zuschläge; <br>Anpassung an Kostenentwicklung und Teuerung
 
-5
+<sup>1</sup> Das Eidgenössische Justiz- und Polizeidepartement (EJPD) legt die Pauschalen und Zuschläge nach dem 2. und 3. Abschnitt im Einvernehmen mit dem Eidgenössischen Finanzdepartement (EFD) fest. Vorgängig führt es eine Anhörung bei den interessierten Kreisen nach Artikel 10 des Vernehmlassungsgesetzes vom 18. März 2005[^21] durch.
 
-341.1
+<sup>2</sup> Es überprüft die von ihm festgelegten Pauschalen und Zuschläge periodisch und passt sie im Einvernehmen mit dem EFD an. In der Zwischenzeit passt das BJ sie jährlich der Kostenentwicklung nach dem Schweizerischen Baupreisindex an.
 
-Strafvollzug
+<sup>3</sup> Im Einzelfall passt das BJ bei der Schlusszahlung nach Ende des Neu-, Aus- oder Umbaus die anerkannten Kosten nach seinen Richtlinien (Art. 13 Abs. 4) der Teuerung an.[^22]
 
-Stufe
+## 2. Abschnitt: Erziehungseinrichtungen
 
-Bandbreite in Prozent
-der massgeblichen
-Aufenthaltstage
+###### Art. 16 Beitragsvoraussetzungen
 
-1
-2
-3
-4
-5
+<sup>1</sup> Der Bund gewährt Baubeiträge an Erziehungseinrichtungen, die er nach Artikel 1 als beitragsberechtigt anerkannt hat.
 
-100 %
-95–99 %
-90–94 %
-85–89 %
-80–84 %
+<sup>2</sup> Werden Baubeiträge an eine neu eröffnete Erziehungseinrichtung ausgerichtet, die zum Zeitpunkt der Schlussabrechnung weniger als drei Jahre in Betrieb ist, so wird nach Ablauf von drei Jahren Betriebsdauer überprüft, ob der benötigte Durchschnitt der massgeblichen Aufenthaltstage (Art. 1 Abs. 2 Bst. i) erreicht wurde. Ist dies nicht der Fall, so wird der gesamte ausgerichtete Baubeitrag zurückgefordert.
 
-Faktor
+###### Art. 17 Platzkostenpauschale
 
-100 %
-97 %
-92 %
-87 %
-82 %
+<sup>1</sup> Das EJPD legt eine Platzkostenpauschale «Erziehungseinrichtung» fest.
 
-usw.13
-6 Bei Nichterfüllung der Dreiviertelsquote nach Artikel 1 Absatz 2 Buchstabe f
+<sup>2</sup> Die Pauschalbeiträge werden für die massgebenden Einrichtungsbereiche in einem Frankenbetrag pro maximal anrechenbare Fläche festgelegt. Dabei wird auf die Neubaukosten, errechnet auf der Basis der Werte verschiedener Referenzeinrichtungen, abgestellt.
 
-wird das Total der massgeblichen Personalkosten für die effektive Dauer der Nichterreichung um 10 Prozent gekürzt.14
+<sup>3</sup> Werden alle Bereiche in einem Bauvorhaben entsprechend der Modelleinrichtung realisiert, so wird die volle Platzkostenpauschale ausgerichtet. Fehlen gewisse Bereiche, so wird die Platzkostenpauschale anteilsmässig gekürzt. Dies gilt auch für die Zuschläge, ausgenommen die Zuschläge für die Personalunterkunft und für die Turnhalle.
 
-3. Abschnitt: Leistungsvereinbarung
-Art. 10
-1 Das BJ und die zuständige kantonale Behörde schliessen eine Leistungsverein-
+<sup>4</sup> Die Platzkostenpauschale für Neubauten wird nur ausgerichtet, wenn die vom EJPD festgelegten Flächen nicht unterschritten werden.
 
-barung ab (Art. 7 Abs. 3 LSMG). Die Leistungsvereinbarung enthält die folgenden
-Angaben:15
-a.16 die Liste der anerkannten Erziehungseinrichtungen;
-b.17 die beitragsberechtigten Angebote jeder Einrichtung;
-c.18 die massgeblichen Personalkosten jeder Einrichtung;
-d.
+###### Art. 18 Zuschläge und Kürzungen
 
-13
-14
-15
-16
-17
-18
+<sup>1</sup>
 
-6
+Das EJPD legt Zuschläge fest für:
 
-die Bandbreite der anerkannten Aufenthaltstage;
+- a. den Bau einer betrieblich unerlässlichen Personalunterkunft; der Zuschlag orientiert sich am Preisniveau des allgemeinen Wohnungsbaus;
+- b. den Bau einer Turnhalle; der Zuschlag entspricht den Kosten für den Bau einer einfachen Halle von 260 m<sup>2</sup> Fläche;
+- c. den Bau einer Schulanlage;
+- d. Werkstätten, die gemäss Konzept betrieblich unerlässlich sind und über die bereits in der Modelleinrichtung enthaltenen Flächenwerte hinausgehen; für Werkstätten, die der Produktion dienen und die aufgrund ihres Ausbaus eine entsprechend grössere Fläche beanspruchen, wird ein weiterer Zuschlag gewährt;
+- e. die notwendige minimale Infrastruktur von Erziehungseinrichtungen mit 15 oder weniger Plätzen; der Zuschlag wird prozentual ausgestaltet;
+- f. Umgebungsarbeiten und die bewegliche Ausstattung von Neubauten; die Zuschläge sind als Prozentanteile der Platzkostenpauschale zu bemessen;
+- <sup>g.</sup> die Mehrkosten, die für die Geschlossenheit einer Einrichtung aufgewendet werden müssen und die den üblichen Rahmen der Sicherheitsvorkehrungen einer Einrichtung übersteigen (Sicherheitszuschlag); der Sicherheitszuschlag wird pro Platz festgelegt.[^23]
 
-e.
+<sup>2</sup> Bei Umbauten werden die Platzkostenpauschalen einschliesslich eines allfälligen Sicherheitszuschlags um einen Korrekturfaktor gekürzt. Der Faktor berücksichtigt den Eingriffsgrad und den Anteil Veränderung. Die Beiträge für Umgebungsarbeiten und die bewegliche Ausstattung richten sich nach den effektiv anfallenden anerkannten Kosten.
 
-der pauschalierte jährliche Betriebsbeitrag für jede Einrichtung;
+<sup>3</sup> Bei Erziehungseinrichtungen, die nur teilweise Aufgaben nach Artikel 2 LSMG erfüllen, wird die Pauschale proportional zum Anteil nicht anerkannter Aufenthaltstage (Art. 1 Abs. 2 Bst. i) gekürzt (Art. 4 Abs. 3 LSMG).
 
-f.
+## 3. Abschnitt: Anstalten für Erwachsene
 
-die Konsequenzen bei vorübergehendem Nichteinhalten der Dreiviertelsquote nach Artikel 1 Absatz 2 Buchstabe f.
+###### Art. 19 Platzkostenpauschale
 
-Fassung gemäss Ziff. I der V vom 19. Okt. 2011, in Kraft seit 1. Jan. 2012
-(AS 2011 4725).
-Fassung gemäss Ziff. I der V vom 19. Okt. 2011, in Kraft seit 1. Jan. 2012
-(AS 2011 4725).
-Fassung gemäss Ziff. I der V vom 19. Okt. 2011, in Kraft seit 1. Jan. 2012
-(AS 2011 4725).
-Fassung gemäss Ziff. I der V vom 19. Okt. 2011, in Kraft seit 1. Jan. 2012
-(AS 2011 4725).
-Fassung gemäss Ziff. I der V vom 19. Okt. 2011, in Kraft seit 1. Jan. 2012
-(AS 2011 4725).
-Fassung gemäss Ziff. I der V vom 19. Okt. 2011, in Kraft seit 1. Jan. 2012
-(AS 2011 4725).
+<sup>1</sup>
 
-Leistungen des Bundes für den Straf- und Massnahmenvollzug. V
+Das EJPD legt Platzkostenpauschalen für die folgenden drei Modellanstalten fest:
 
-341.1
+- a. «geschlossene Anstalt»;
+- b. «offene Anstalt»;
+- c. «Gefängnis».[^24]
 
-2 Die Leistungsvereinbarung hat eine Dauer von vier Jahren. Sie wird erneuert, wenn
+<sup>1bis</sup> Die Modellanstalten «geschlossene Anstalt» und «offene Anstalt» dienen ausschliesslich, die Modellanstalt «Gefängnis» nur teilweise dem Straf- und Massnahmenvollzug gemäss LSMG.[^25]
 
-das BJ die Anerkennungsvoraussetzungen überprüft und festgestellt hat, dass sie
-weiterhin erfüllt sind.
-3 …19
+<sup>2</sup> Die Platzkostenpauschalen werden für die massgebenden Anstaltsbereiche in einem Frankenbetrag pro maximal anrechenbare Fläche festgelegt. Dabei wird auf die Kosten eines Neubaus, errechnet auf der Basis der Werte verschiedener Referenzanstalten, abgestellt.
 
-2. Kapitel: Baubeiträge
-1. Abschnitt: Allgemeine Bestimmungen
-Art. 11
+<sup>3</sup> Werden alle Bereiche in einem Bauvorhaben entsprechend der massgebenden Modellanstalt realisiert, so wird die volle Platzkostenpauschale ausgerichtet. Fehlen gewisse Bereiche, so wird die Pauschale anteilsmässig gekürzt. Dies gilt auch für den Sicherheitszuschlag.
 
-Bedarfsnachweis
+<sup>4</sup> Platzkostenpauschalen für Neubauten werden nur ausgerichtet, wenn die vom EJPD festgelegten Flächen nicht unterschritten werden.
 
-Baubeiträge des Bundes werden nur gewährt, wenn eine kantonale oder interkantonale Planung des Straf- und Massnahmenvollzugs oder der Jugendhilfe den Bedarf
-für die Einrichtung nachweist (Art. 3 Abs. 1 Bst. a LSMG). Für den Bedarfsnachweis gilt Artikel 2.
-Art. 12
+###### Art. 20[^26] Sicherheitszuschläge
 
-Berechnungsmethode
+<sup>1</sup> Für die Mehrkosten, die für die erhöhte Geschlossenheit einer Anstalt aufgewendet werden müssen und die den üblichen Rahmen der Sicherheitsvorkehrungen einer Anstalt übersteigen, wird ein Sicherheitszuschlag pro Platz festgelegt.
 
-1 Der Bund berechnet seine Beiträge an die anerkannten Kosten von Neu-, Aus- und
+<sup>2</sup> Für Plätze höchster Sicherheitsstufe wird ein weiterer Sicherheitszuschlag gewährt.
 
-Umbauten in der Regel nach der Methode der Platzkostenpauschale (Art. 4 Abs. 2
-LSMG).
-2 Die Beiträge können in besonderen Fällen auf der Grundlage der Schlussabrech-
+###### Art. 20a[^27] Zuschläge für kleine und Kürzungen für grosse Einrichtungen
 
-nung bemessen werden, namentlich wenn die Anwendung der Platzkostenpauschale
-zu einer Abweichung von mehr als 30 Prozent gegenüber den veranschlagten anrechenbaren Kosten führt.
-Art. 13
+<sup>1</sup>
 
-Anerkannte Baukosten
+Für die notwendige minimale Infrastruktur folgender kleiner Anstalten wird ein prozentualer Zuschlag bei den Bereichspreisen gewährt:
 
-1 Als anerkannte Baukosten (Art. 4 Abs. 1 LSMG) gelten die notwendigen Kosten
+- a. Anstalten vom Typ «Gefängnis» mit höchstens 39 Plätzen;
+- b. Anstalten vom Typ «offen» und vom Typ «geschlossen» mit höchstens 49 Plätzen.
 
-für:
-a.
+<sup>2</sup> Bei Anstalten mit über 200 Haftplätzen werden die Bereichspreise prozentual reduziert.
 
-Neu-, Aus- oder Umbau von Gebäuden, einschliesslich der betrieblich unerlässlichen Personalunterkünfte;
+###### Art. 20b[^28] Zuschläge für Umgebungsarbeiten und die bewegliche Ausstattung bei Neu- und Umbauten
 
-b.
+<sup>1</sup> Bei Neubauten werden für Umgebungsarbeiten und die bewegliche Ausstattung Zuschläge gewährt; diese sind als Prozentanteile der jeweiligen Platzkostenpauschalen zu bemessen.
 
-den Erwerb von Liegenschaften ohne Land-, Erschliessungs- und Baunebenkosten;
+<sup>2</sup> Bei Umbauten werden die Pauschalen um einen Korrekturfaktor verringert. Der Faktor berücksichtigt den Eingriffsgrad und den Anteil der Veränderung. Die Beiträge für Umgebungsarbeiten und für die bewegliche Ausstattung richten sich nach den effektiv anfallenden anerkannten Kosten.
 
-c.
+###### Art. 20c[^29] Zuschläge für Bauten für die sportliche Betätigung, <br>für Therapie- und Bildungsräume
 
-Vorbereitungs- und Umgebungsarbeiten;
+<sup>1</sup> Für Bauten für die sportliche Betätigung wird ein flächenmässiger Zuschlag gewährt.
 
-d.
+<sup>2</sup> Für den Bau von Therapieräumen in geschlossenen Anstalten, die speziell für den Vollzug von Massnahmen gemäss Artikel 59 Absatz 3 des Strafgesetzbuchs[^30] benötigt werden, wird ein flächenmässiger Zuschlag gewährt.
 
-Sport- und Freizeitanlagen;
+<sup>3</sup> Für den Bau von zusätzlichen Räumen für die Bildung wird ein flächenmässiger Zuschlag gewährt.
 
-e.
+<sup>4</sup> Für gewerbliche Betriebe, die aufgrund ihrer Ausrichtung einen grösseren Flächenbedarf aufweisen, wird der Modellflächenwert für den Bereich «Arbeit» erhöht.
 
-die erstmalige Einrichtung und Ausstattung des Betriebs.
+###### Art. 20d[^31] Pauschale bei Anstalten, die nur teilweise dem Straf- und <br>Massnahmenvollzug dienen
 
-2 Die Baukosten für einen landwirtschaftlichen oder einen gewerblichen Betrieb
+Bei Anstalten, die nur teilweise Aufgaben nach Artikel 2 LSMG erfüllen, wird die Pauschale proportional zum Anteil der Aufenthaltstage ausgerichtet, die auf strafrechtlich Eingewiesene entfallen (Art. 4 Abs. 3 LSMG).
 
-werden anerkannt, soweit der Betrieb für die Ausbildung oder Beschäftigung der
-Eingewiesenen unerlässlich ist.
+# 3. Kapitel: Modellversuche
 
-19
+###### Art. 21 Beitragsvoraussetzung
 
-Aufgehoben durch Ziff. I der V vom 19. Okt. 2011, mit Wirkung seit 1. Jan. 2012
-(AS 2011 4725).
+Der Bund kann Beiträge an Modellversuche (Art. 8 LSMG) gewähren, insbesondere wenn die Versuche zum Ziel haben, wesentliche und zur allgemeinen Anwendung bestimmte Grundlagen für Neuerungen im Straf- und Massnahmenvollzug sowie in der Jugendhilfe bereitzustellen.
 
-7
+###### Art. 22 Festlegung des Beitrags; Bedingungen und Auflagen
 
-341.1
+<sup>1</sup> Das BJ legt die anerkannten Projektkosten im Einzelfall fest.
 
-Strafvollzug
+<sup>2</sup> Es knüpft an die Beiträge Bedingungen und Auflagen, die eine zweckmässige Verwendung und eine zuverlässige Auswertung der Versuche sichern.
 
-3 Baunebenkosten und Kosten für Unterhaltsarbeiten werden nicht anerkannt.
-4 Im
+###### Art. 23 Auswertung
 
-Übrigen richtet sich die Berechnung der anerkannten Baukosten nach den
-Bemessungsrichtlinien der Bausubventionskonferenz.
-Art. 14
+<sup>1</sup> Für die Auswertung eines Modellversuchs können Rückfallstudien durchgeführt werden.
 
-Untergrenze für Baubeiträge
+<sup>2</sup> Das BFS stellt die nötigen Daten für die Studien zur Verfügung.
 
-Bundesbeiträge von weniger als 100 000 Franken werden nicht ausgerichtet (Art. 4
-Abs. 4 LSMG).
-Art. 15
+<sup>3</sup> Die Kosten für Erhebungen, die nach Ablauf der maximalen Beitragsdauer von fünf Jahren durchgeführt werden, trägt der Gesuchssteller.
 
-Festlegung der Pauschalen und Zuschläge;
-Anpassung an Kostenentwicklung und Teuerung
+# 4. Kapitel: Beiträge an das Schweizerisches Kompetenzzentrum für den Justizvollzug[^32]
 
-1 Das Eidgenössische Justiz- und Polizeidepartement (EJPD) legt die Pauschalen
+###### Art. 24
 
-und Zuschläge nach dem 2. und 3. Abschnitt im Einvernehmen mit dem Eidgenössischen Finanzdepartement (EFD) fest. Vorgängig führt es eine Anhörung bei den
-interessierten Kreisen nach Artikel 10 des Vernehmlassungsgesetzes vom 18. März
-200520 durch.
-2 Es überprüft die von ihm festgelegten Pauschalen und Zuschläge periodisch und
+<sup>1</sup> Das BJ richtet auf Gesuch hin im Rahmen der bewilligten Kredite Beiträge (Art. 10*a* LSMG) an das Schweizerisches Kompetenzzentrum für den Justizvollzug aus.
 
-passt sie im Einvernehmen mit dem EFD an. In der Zwischenzeit passt das BJ sie
-jährlich der Kostenentwicklung nach dem Schweizerischen Baupreisindex an.
-3 Im Einzelfall passt das BJ bei der Schlusszahlung nach Ende des Neu-, Aus- oder
+<sup>2</sup> Die Beiträge werden für die Aus- und Weiterbildung des Strafvollzugspersonals ausgerichtet unter der Voraussetzung, dass sich diese an den massgebenden Standards orientiert.
 
-Umbaus die anerkannten Kosten nach den Bemessungsrichtlinien der Bausubventionskonferenz der Teuerung an.
+# 5. Kapitel: Organisation und Verfahren
 
-2. Abschnitt: Erziehungseinrichtungen
-Art. 16
+###### Art. 25 Instanz fürVerfügungen und den Abschluss von Leistungsvereinbarungen
 
-Beitragsvoraussetzungen
+<sup>1</sup> Das BJ trifft die Verfügungen über die Anerkennung der Beitragsberechtigung und über die Zusprechung und Ausrichtung von Beiträgen.
 
-1 Der Bund gewährt Baubeiträge an Erziehungseinrichtungen, die er nach Artikel 1
+<sup>2</sup>
 
-als beitragsberechtigt anerkannt hat.
-2 Werden Baubeiträge an eine neu eröffnete Erziehungseinrichtung ausgerichtet, die
+Finanzhilfen werden im Einzelfall zugesprochen und ausbezahlt:
 
-zum Zeitpunkt der Schlussabrechnung weniger als drei Jahre in Betrieb ist, so wird
-nach Ablauf von drei Jahren Betriebsdauer überprüft, ob der benötigte Durchschnitt
-der massgeblichen Aufenthaltstage (Art. 1 Abs. 2 Bst. i) erreicht wurde. Ist dies
-nicht der Fall, so wird der gesamte ausgerichtete Baubeitrag zurückgefordert.
-Art. 17
+- a. bis 3 Millionen Franken: vom BJ allein;
+- b. über 3 Millionen Franken: vom BJ im Einvernehmen mit der Eidgenössischen Finanzverwaltung.
 
-Platzkostenpauschale
+<sup>3</sup> Das BJ unterzeichnet die Leistungsvereinbarungen mit der zuständigen kantonalen Behörde.
 
-1 Das EJPD legt eine Platzkostenpauschale «Erziehungseinrichtung» fest.
-2 Die Pauschalbeiträge werden für die massgebenden Einrichtungsbereiche in einem
+###### Art. 26 Zuständige kantonale Behörden
 
-Frankenbetrag pro maximal anrechenbare Fläche festgelegt. Dabei wird auf die
-Neubaukosten, errechnet auf der Basis der Werte verschiedener Referenzeinrichtungen, abgestellt.
-20
+Jeder Kanton bezeichnet für den Bereich der Betriebsbeiträge an Erziehungseinrichtungen und für Baubeiträge an private Einrichtungen eine einzige kantonale Behörde, die für den Kontakt mit dem BJ zuständig ist.
 
-8
+###### Art. 27 Verfahren für die Einreichung von Gesuchen und für die Anmeldung von Bauprojekten
 
-SR 172.061
+<sup>1</sup> Gesuche um Beiträge und die Anmeldung von Bauvorhaben sind mit den erforderlichen Unterlagen über die zuständige kantonale Behörde einzureichen.
 
-Leistungen des Bundes für den Straf- und Massnahmenvollzug. V
+<sup>2</sup> Die kantonale Behörde prüft die Gesuche oder Vorhaben und leitet sie mit ihrer Stellungnahme an das BJ weiter.
 
-341.1
+<sup>3</sup> Das BJ räumt der kantonalen Behörde die Möglichkeit ein, an den Verhandlungen über das Gesuch oder das Vorhaben teilzunehmen, und bringt ihr entsprechende Korrespondenzen zur Kenntnis.
 
-3 Werden alle Bereiche in einem Bauvorhaben entsprechend der Modelleinrichtung
+###### Art. 28 Fristen
 
-realisiert, so wird die volle Platzkostenpauschale ausgerichtet. Fehlen gewisse Bereiche, so wird die Platzkostenpauschale anteilsmässig gekürzt. Dies gilt auch für die
-Zuschläge, ausgenommen die Zuschläge für die Personalunterkunft und für die
-Turnhalle.
-4 Die Platzkostenpauschale für Neubauten wird nur ausgerichtet, wenn die vom
+<sup>1</sup> Gesuche um Baubeiträge sind spätestens sechs Monate vor Baubeginn dem BJ einzureichen. Der Gesuchsteller muss das Vorhaben vor Erteilung eines Projektierungsauftrages dem BJ anmelden sowie die Grundkonzeption und das Raumprogramm mit dem BJ bereinigen.
 
-EJPD festgelegten Flächen nicht unterschritten werden.
-Art. 18
+<sup>2</sup>
 
-Zuschläge und Kürzungen
+Die übrigen Gesuche sind ebenfalls dem BJ einzureichen, und zwar für:
 
-1 Das EJPD legt Zuschläge fest für:
+- a. die Anerkennung von Erziehungseinrichtungen sowie neuer Angebote anerkannter Einrichtungen: auf den 1. März;
+- b. Beiträge an Modellversuche: auf den 1. März oder 1. September;
+- c. Beiträge an das Schweizerisches Kompetenzzentrum für den Justizvollzug: auf den 1. März.
 
-a.
+###### Art. 29 Zusicherung pauschalierter Baubeiträge
 
-den Bau einer betrieblich unerlässlichen Personalunterkunft; der Zuschlag
-orientiert sich am Preisniveau des allgemeinen Wohnungsbaus;
+<sup>1</sup> Im Falle von Pauschalbeiträgen gibt das BJ die mutmassliche Beitragshöhe nach Bereinigung und Genehmigung des Raumprogrammes bekannt.
 
-b.
+<sup>2</sup> Die definitive Zusicherungsverfügung erfolgt nach Genehmigung des Projektes und nach Genehmigung der entsprechenden Kredite durch die zuständigen kantonalen Behörden.
 
-den Bau einer Turnhalle; der Zuschlag entspricht den Kosten für den Bau
-einer einfachen Halle von 260 m2 Fläche;
+<sup>3</sup> Bei Projekten privater Trägerschaften erfolgt die definitive Zusicherung erst, wenn die Zustimmung der kantonalen Behörden vorliegt.
 
-c.
+###### Art. 30 Nachträgliche Gewährung und Rückerstattung von Baubeiträgen
 
-den Bau einer Schulanlage;
+<sup>1</sup>
 
-d.
+Der Bund kann Baubeiträge auch nachträglich gewähren, wenn:
 
-Werkstätten, die gemäss Konzept betrieblich unerlässlich sind und über die
-bereits in der Modelleinrichtung enthaltenen Flächenwerte hinausgehen; für
-Werkstätten, die der Produktion dienen und die aufgrund ihres Ausbaus eine
-entsprechend grössere Fläche beanspruchen, wird ein weiterer Zuschlag gewährt;
+- a. eine Einrichtung nach einer Zweckänderung ganz oder teilweise im Sinne von Artikel 2 LSMG verwendet wird und der Träger deshalb Baubeiträge nach anderen Bundesgesetzen zurückerstatten muss; oder
+- b. die Gründe für eine Herabsetzung (Art. 4 Abs. 3 LSMG) oder Rückerstattung (Art. 12 Abs. 2 LSMG) dahinfallen.
 
-e.
+<sup>2</sup>
 
-die notwendige minimale Infrastruktur von Erziehungseinrichtungen mit 15
-oder weniger Plätzen; der Zuschlag wird prozentual ausgestaltet;
+Der Beitragsempfänger muss Baubeiträge anteilmässig zurückerstatten (Art. 12 Abs. 2 LSMG), wenn:
 
-f.
+- a. die Einrichtung teilweise zweckentfremdet wird; oder
+- b. ein für die Beitragsberechnung massgeblicher Sachverhalt, insbesondere der Anteil der anerkannten Aufenthaltstage, sich wesentlich verändert hat.
 
-Umgebungsarbeiten und die bewegliche Ausstattung von Neubauten; die
-Zuschläge sind als Prozentanteile der Platzkostenpauschale zu bemessen;
+<sup>3</sup> Das BJ kann verlangen, dass der Empfänger von Baubeiträgen für eine private Einrichtung die Rückerstattungsansprüche des Bundes durch Grundpfandverschreibungen in der Höhe der Beiträge sichert.
 
-g.
+###### Art. 31 Teilzusicherung von Baubeiträgen
 
-die Mehrkosten, die für die Geschlossenheit einer Einrichtung aufgewendet
-werden müssen und die den üblichen Rahmen der Sicherheitsvorkehrungen
-einer Einrichtung übersteigen (Sicherheitszuschlag); der Sicherheitszuschlag
-wird pro Platz festgelegt.21
+Reichen die jährlichen Kredite für die Zusicherung von Baubeiträgen nicht aus, so kann das BJ die Zusicherung von Baubeiträgen auf mehrere Jahre verteilen.
 
-2 Bei Umbauten werden die Platzkostenpauschalen einschliesslich eines allfälligen
+###### Art. 32 Auszahlung der Betriebsbeiträge; Vorschüsse
 
-Sicherheitszuschlags um einen Korrekturfaktor gekürzt. Der Faktor berücksichtigt
-den Eingriffsgrad und den Anteil Veränderung. Die Beiträge für Umgebungsarbeiten
-und die bewegliche Ausstattung richten sich nach den effektiv anfallenden anerkannten Kosten.
-3 Bei Erziehungseinrichtungen, die nur teilweise Aufgaben nach Artikel 2 LSMG
+<sup>1</sup> Die Hälfte des in der Leistungsvereinbarung festgelegten pauschalierten Betriebsbeitrags wird bis zum 31. Mai des Beitragsjahres an den Kanton ausbezahlt. Die Schlusszahlung erfolgt bis zum 30. November des Beitragsjahres.
 
-erfüllen, wird die Pauschale proportional zum Anteil nicht anerkannter Aufenthaltstage (Art. 1 Abs. 2 Bst. i) gekürzt (Art. 4 Abs. 3 LSMG).
+<sup>2</sup> Die zuständige kantonale Behörde ist für die Weiterleitung der Beiträge in Form von Akonto- und Schlusszahlungen an die beitragsberechtigten Erziehungseinrichtungen besorgt.
 
-21
+###### Art. 33 Mitwirkung der Beitragsempfänger
 
-Fassung gemäss Ziff. I der V vom 19. Okt. 2011, in Kraft seit 1. Jan. 2012
-(AS 2011 4725).
+<sup>1</sup> Die Beitragsempfänger weisen die Bundesbeiträge in der Bilanz und Betriebsrechnung der Einrichtung jährlich gesondert aus (Art. 11 LSMG).
 
-9
+<sup>2</sup> Sie erteilen dem BJ alle Auskünfte, die für die Beitragsgewährung von Bedeutung sind. Sie gewähren auf Verlangen Einblick in die Bücher, Belege und anderen Dokumente und geben diese heraus.
 
-341.1
+<sup>3</sup> Das BJ kann Inspektionen vornehmen oder die zuständige kantonale Behörde damit beauftragen.
 
-Strafvollzug
+# 6. Kapitel: Schlussbestimmungen
 
-3. Abschnitt: Anstalten für Erwachsene
-Art. 19
+###### Art. 34 Aufhebung bisherigen Rechts
 
-Platzkostenpauschale
+Die Verordnung vom 29. Oktober 1986[^33] über die Leistungen des Bundes für den Straf- und Massnahmenvollzug wird aufgehoben.
 
-1 Das EJPD legt Platzkostenpauschalen für die folgenden drei Modellanstalten fest:
+###### Art. 35 Übergangsbestimmung
 
-a.
+<sup>1</sup> Für Erziehungseinrichtungen, die zum Zeitpunkt des Inkrafttretens dieser Verordnung anerkannt sind, gilt spätestens ab dem 1. Januar 2012 als Anerkennungsvoraussetzung, dass drei Viertel ihres erzieherisch tätigen Personals über eine anerkannte Ausbildung verfügen müssen (Art. 1 Abs. 2 Bst. f und Art. 3); bis dahin gilt das bisherige Recht[^34].
 
-«geschlossene Anstalt»;
+<sup>2</sup> In den ersten fünf Jahren nach Inkrafttreten dieser Verordnung werden die Leistungsvereinbarungen (Art. 10 Abs. 2) gestaffelt auf eine Dauer von ein bis fünf Jahren abgeschlossen.
 
-b.
+<sup>3</sup>
 
-«offene Anstalt»;
+Baubeiträge werden nach bisherigem Recht zugesichert, wenn:
 
-c.
+- a.
+  bis Ende des Jahres, das dem Inkrafttreten des neuen Rechts vorangeht:
+  - 1. ein Beitragsgesuch eingereicht wurde,
+  - 2. die Baukosten mittels Kostenvoranschlag ausgewiesen sind, und
+  - 3. die zuständigen kantonalen Behörden die Finanzierung des Bauprojektes bewilligt haben, und
+- b. der Baubeginn spätestens zwei Jahre nach Inkrafttreten erfolgt ist oder erfolgen wird.
 
-«Gefängnis».22
-
-1bis Die Modellanstalten «geschlossene Anstalt» und «offene Anstalt» dienen ausschliesslich, die Modellanstalt «Gefängnis» nur teilweise dem Straf- und Massnahmenvollzug gemäss LSMG.23
-3 Werden
-
-alle Bereiche in einem Bauvorhaben entsprechend der massgebenden
-Modellanstalt realisiert, so wird die volle Platzkostenpauschale ausgerichtet. Fehlen
-gewisse Bereiche, so wird die Pauschale anteilsmässig gekürzt. Dies gilt auch für
-den Sicherheitszuschlag.
-
-4 Platzkostenpauschalen
-
-für Neubauten werden nur ausgerichtet, wenn die vom
-EJPD festgelegten Flächen nicht unterschritten werden.
-Art. 2024
-
-Sicherheitszuschläge
-
-1 Für die Mehrkosten, die für die erhöhte Geschlossenheit einer Anstalt aufgewendet
-
-werden müssen und die den üblichen Rahmen der Sicherheitsvorkehrungen einer
-Anstalt übersteigen, wird ein Sicherheitszuschlag pro Platz festgelegt.
-2 Für Plätze höchster Sicherheitsstufe wird ein weiterer Sicherheitszuschlag gewährt.
-
-Art. 20a25
-
-Zuschläge für kleine und Kürzungen für grosse Einrichtungen
-
-1 Für die notwendige minimale Infrastruktur folgender kleiner Anstalten wird ein
-
-prozentualer Zuschlag bei den Bereichspreisen gewährt:
-a.
-
-Anstalten vom Typ «Gefängnis» mit höchstens 39 Plätzen;
-
-b.
-
-Anstalten vom Typ «offen» und vom Typ «geschlossen» mit höchstens
-49 Plätzen.
-
-2 Bei
-
-Anstalten mit über 200 Haftplätzen werden die Bereichspreise prozentual
-reduziert.
-
-22
-23
-24
-25
-
-10
-
-Fassung gemäss Ziff. I der V vom 19. Okt. 2011, in Kraft seit 1. Jan. 2012
-(AS 2011 4725).
-Eingefügt durch Ziff. I der V vom 19. Okt. 2011, in Kraft seit 1. Jan. 2012
-(AS 2011 4725).
-Fassung gemäss Ziff. I der V vom 19. Okt. 2011, in Kraft seit 1. Jan. 2012
-(AS 2011 4725).
-Eingefügt durch Ziff. I der V vom 19. Okt. 2011, in Kraft seit 1. Jan. 2012
-(AS 2011 4725).
-
-Leistungen des Bundes für den Straf- und Massnahmenvollzug. V
-
-Art. 20b26
-
-341.1
-
-Zuschläge für Umgebungsarbeiten und die bewegliche Ausstattung
-bei Neu- und Umbauten
-
-1 Bei Neubauten werden für Umgebungsarbeiten und die bewegliche Ausstattung
-
-Zuschläge gewährt; diese sind als Prozentanteile der jeweiligen Platzkostenpauschalen zu bemessen.
-2 Bei Umbauten werden die Pauschalen um einen Korrekturfaktor verringert. Der
-
-Faktor berücksichtigt den Eingriffsgrad und den Anteil der Veränderung. Die Beiträge für Umgebungsarbeiten und für die bewegliche Ausstattung richten sich nach
-den effektiv anfallenden anerkannten Kosten.
-Art. 20c27
-
-Zuschläge für Bauten für die sportliche Betätigung,
-für Therapie- und Bildungsräume
-
-1 Für Bauten für die sportliche Betätigung wird ein flächenmässiger Zuschlag ge-
-
-währt.
-2 Für den Bau von Therapieräumen in geschlossenen Anstalten, die speziell für den
-
-Vollzug von Massnahmen gemäss Artikel 59 Absatz 3 des Strafgesetzbuchs28 benötigt werden, wird ein flächenmässiger Zuschlag gewährt.
-3 Für den Bau von zusätzlichen Räumen für die Bildung wird ein flächenmässiger
-
-Zuschlag gewährt.
-4 Für gewerbliche Betriebe, die aufgrund ihrer Ausrichtung einen grösseren Flä-
-
-chenbedarf aufweisen, wird der Modellflächenwert für den Bereich «Arbeit» erhöht.
-Art. 20d29
-
-Pauschale bei Anstalten, die nur teilweise dem Straf- und
-Massnahmenvollzug dienen
-
-Bei Anstalten, die nur teilweise Aufgaben nach Artikel 2 LSMG erfüllen, wird die
-Pauschale proportional zum Anteil der Aufenthaltstage ausgerichtet, die auf strafrechtlich Eingewiesene entfallen (Art. 4 Abs. 3 LSMG).
-
-26
-27
-28
-29
-
-Eingefügt durch Ziff. I der V vom 19. Okt. 2011, in Kraft seit 1. Jan. 2012
-(AS 2011 4725).
-Eingefügt durch Ziff. I der V vom 19. Okt. 2011, in Kraft seit 1. Jan. 2012
-(AS 2011 4725).
-SR 311.0
-Eingefügt durch Ziff. I der V vom 19. Okt. 2011, in Kraft seit 1. Jan. 2012
-(AS 2011 4725).
-
-11
-
-341.1
-
-Strafvollzug
-
-3. Kapitel: Modellversuche
-Art. 21
-
-Beitragsvoraussetzung
-
-Der Bund kann Beiträge an Modellversuche (Art. 8 LSMG) gewähren, insbesondere
-wenn die Versuche zum Ziel haben, wesentliche und zur allgemeinen Anwendung
-bestimmte Grundlagen für Neuerungen im Straf- und Massnahmenvollzug sowie in
-der Jugendhilfe bereitzustellen.
-Art. 22
-
-Festlegung des Beitrags; Bedingungen und Auflagen
-
-1 Das BJ legt die anerkannten Projektkosten im Einzelfall fest.
-2 Es knüpft an die Beiträge Bedingungen und Auflagen, die eine zweckmässige Ver-
-
-wendung und eine zuverlässige Auswertung der Versuche sichern.
-Art. 23
-
-Auswertung
-
-1 Für die Auswertung eines Modellversuchs können Rückfallstudien durchgeführt
-
-werden.
-2 Das BFS stellt die nötigen Daten für die Studien zur Verfügung.
-3 Die Kosten für Erhebungen, die nach Ablauf der maximalen Beitragsdauer von
-
-fünf Jahren durchgeführt werden, trägt der Gesuchssteller.
-
-4. Kapitel: Beiträge an das Schweizerische Ausbildungszentrum
-für das Strafvollzugspersonal
-Art. 24
-1 Das
-
-BJ richtet auf Gesuch hin im Rahmen der bewilligten Kredite Beiträge
-(Art. 10a LSMG) an das Schweizerische Ausbildungszentrum für das Strafvollzugspersonal aus.
-
-2 Die Beiträge werden für die Aus- und Weiterbildung des Strafvollzugspersonals
-
-ausgerichtet unter der Voraussetzung, dass sich diese an den massgebenden Standards orientiert.
-
-5. Kapitel: Organisation und Verfahren
-Art. 25
-
-Instanz für Verfügungen und den Abschluss von Leistungsvereinbarungen
-
-1 Das BJ trifft die Verfügungen über die Anerkennung der Beitragsberechtigung und
-
-über die Zusprechung und Ausrichtung von Beiträgen.
-
-12
-
-Leistungen des Bundes für den Straf- und Massnahmenvollzug. V
-
-341.1
-
-2 Finanzhilfen werden im Einzelfall zugesprochen und ausbezahlt:
-
-a.
-
-bis 3 Millionen Franken: vom BJ allein;
-
-b.
-
-über 3 Millionen Franken: vom BJ im Einvernehmen mit der Eidgenössischen Finanzverwaltung.
-
-3 Das BJ unterzeichnet die Leistungsvereinbarungen mit der zuständigen kantonalen
-
-Behörde.
-Art. 26
-
-Zuständige kantonale Behörden
-
-Jeder Kanton bezeichnet für den Bereich der Betriebsbeiträge an Erziehungseinrichtungen und für Baubeiträge an private Einrichtungen eine einzige kantonale
-Behörde, die für den Kontakt mit dem BJ zuständig ist.
-Art. 27
-
-Verfahren für die Einreichung von Gesuchen und für die Anmeldung
-von Bauprojekten
-
-1 Gesuche um Beiträge und die Anmeldung von Bauvorhaben sind mit den erforder-
-
-lichen Unterlagen über die zuständige kantonale Behörde einzureichen.
-2 Die kantonale Behörde prüft die Gesuche oder Vorhaben und leitet sie mit ihrer
-
-Stellungnahme an das BJ weiter.
-3 Das BJ räumt der kantonalen Behörde die Möglichkeit ein, an den Verhandlungen
-
-über das Gesuch oder das Vorhaben teilzunehmen, und bringt ihr entsprechende
-Korrespondenzen zur Kenntnis.
-Art. 28
-
-Fristen
-
-1 Gesuche um Baubeiträge sind spätestens sechs Monate vor Baubeginn dem BJ
-
-einzureichen. Der Gesuchsteller muss das Vorhaben vor Erteilung eines Projektierungsauftrages dem BJ anmelden sowie die Grundkonzeption und das Raumprogramm mit dem BJ bereinigen.
-2 Die übrigen Gesuche sind ebenfalls dem BJ einzureichen, und zwar für:
-
-a.
-
-die Anerkennung von Erziehungseinrichtungen sowie neuer Angebote anerkannter Einrichtungen: auf den 1. März;
-
-b.
-
-Beiträge an Modellversuche: auf den 1. März oder 1. September;
-
-c.
-
-Beiträge an das Schweizerische Ausbildungszentrum für das Strafvollzugspersonal: auf den 1. März.
-
-Art. 29
-
-Zusicherung pauschalierter Baubeiträge
-
-1 Im Falle von Pauschalbeiträgen gibt das BJ die mutmassliche Beitragshöhe nach
-
-Bereinigung und Genehmigung des Raumprogrammes bekannt.
-
-13
-
-341.1
-
-Strafvollzug
-
-2 Die definitive Zusicherungsverfügung erfolgt nach Genehmigung des Projektes
-
-und nach Genehmigung der entsprechenden Kredite durch die zuständigen kantonalen Behörden.
-3 Bei Projekten privater Trägerschaften erfolgt die definitive Zusicherung erst, wenn
-
-die Zustimmung der kantonalen Behörden vorliegt.
-Art. 30
-
-Nachträgliche Gewährung und Rückerstattung von Baubeiträgen
-
-1 Der Bund kann Baubeiträge auch nachträglich gewähren, wenn:
-
-a.
-
-eine Einrichtung nach einer Zweckänderung ganz oder teilweise im Sinne
-von Artikel 2 LSMG verwendet wird und der Träger deshalb Baubeiträge
-nach anderen Bundesgesetzen zurückerstatten muss; oder
-
-b.
-
-die Gründe für eine Herabsetzung (Art. 4 Abs. 3 LSMG) oder Rückerstattung (Art. 12 Abs. 2 LSMG) dahinfallen.
-
-2 Der Beitragsempfänger muss Baubeiträge anteilmässig zurückerstatten (Art. 12
-
-Abs. 2 LSMG), wenn:
-a.
-
-die Einrichtung teilweise zweckentfremdet wird; oder
-
-b.
-
-ein für die Beitragsberechnung massgeblicher Sachverhalt, insbesondere der
-Anteil der anerkannten Aufenthaltstage, sich wesentlich verändert hat.
-
-3 Das BJ kann verlangen, dass der Empfänger von Baubeiträgen für eine private
-
-Einrichtung die Rückerstattungsansprüche des Bundes durch Grundpfandverschreibungen in der Höhe der Beiträge sichert.
-Art. 31
-
-Teilzusicherung von Baubeiträgen
-
-Reichen die jährlichen Kredite für die Zusicherung von Baubeiträgen nicht aus, so
-kann das BJ die Zusicherung von Baubeiträgen auf mehrere Jahre verteilen.
-Art. 32
-
-Auszahlung der Betriebsbeiträge; Vorschüsse
-
-1 Die Hälfte des in der Leistungsvereinbarung festgelegten pauschalierten Betriebs-
-
-beitrags wird bis zum 31. Mai des Beitragsjahres an den Kanton ausbezahlt. Die
-Schlusszahlung erfolgt bis zum 30. November des Beitragsjahres.
-2 Die zuständige kantonale Behörde ist für die Weiterleitung der Beiträge in Form
-
-von Akonto- und Schlusszahlungen an die beitragsberechtigten Erziehungseinrichtungen besorgt.
-Art. 33
-
-Mitwirkung der Beitragsempfänger
-
-1 Die Beitragsempfänger weisen die Bundesbeiträge in der Bilanz und Betriebsrech-
-
-nung der Einrichtung jährlich gesondert aus (Art. 11 LSMG).
-
-14
-
-Leistungen des Bundes für den Straf- und Massnahmenvollzug. V
-
-341.1
-
-2 Sie erteilen dem BJ alle Auskünfte, die für die Beitragsgewährung von Bedeutung
-
-sind. Sie gewähren auf Verlangen Einblick in die Bücher, Belege und anderen
-Dokumente und geben diese heraus.
-3 Das
-
-BJ kann Inspektionen vornehmen oder die zuständige kantonale Behörde
-damit beauftragen.
-
-6. Kapitel: Schlussbestimmungen
-Art. 34
-
-Aufhebung bisherigen Rechts
-
-Die Verordnung vom 29. Oktober 198630 über die Leistungen des Bundes für den
-Straf- und Massnahmenvollzug wird aufgehoben.
-Art. 35
-
-Übergangsbestimmung
-
-1 Für Erziehungseinrichtungen, die zum Zeitpunkt des Inkrafttretens dieser Verord-
-
-nung anerkannt sind, gilt spätestens ab dem 1. Januar 2012 als Anerkennungsvoraussetzung, dass drei Viertel ihres erzieherisch tätigen Personals über eine anerkannte
-Ausbildung verfügen müssen (Art. 1 Abs. 2 Bst. f und Art. 3); bis dahin gilt das
-bisherige Recht31.
-2 In den ersten fünf Jahren nach Inkrafttreten dieser Verordnung werden die Leis-
-
-tungsvereinbarungen (Art. 10 Abs. 2) gestaffelt auf eine Dauer von ein bis fünf
-Jahren abgeschlossen.
-3 Baubeiträge werden nach bisherigem Recht zugesichert, wenn:
-
-a.
-
-bis Ende des Jahres, das dem Inkrafttreten des neuen Rechts vorangeht:
-1. ein Beitragsgesuch eingereicht wurde,
-2. die Baukosten mittels Kostenvoranschlag ausgewiesen sind, und
-3. die zuständigen kantonalen Behörden die Finanzierung des Bauprojektes bewilligt haben, und
-
-b.
-
-der Baubeginn spätestens zwei Jahre nach Inkrafttreten erfolgt ist oder erfolgen wird.
-
-Art. 36
-
-Inkrafttreten
+###### Art. 36 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2008 in Kraft.
 
-30
-31
-
-[AS 1986 1941, 1989 1857, 1995 217 Ziff. I 1, 1996 2243 Ziff. I 37, 1999 2387 Ziff. I 1,
-2001 2393, 2004 1419]
-[AS 1986 1941, 1989 1857, 1995 217 Ziff. I 1, 1996 2243 Ziff. I 37, 1999 2387 Ziff. I 1,
-2001 2393, 2004 1419]
-
-15
-
-341.1
-
-16
-
-Strafvollzug
+[^1]: SR 341
+[^2]: Fassung gemäss Ziff. I der V vom 19. Okt. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 4725).
+[^3]: Fassung gemäss Ziff. I der V vom 19. Okt. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 4725).
+[^4]: SR 210
+[^5]: Fassung gemäss Ziff. I der V vom 19. Okt. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 4725).
+[^6]: Fassung gemäss Ziff. I der V vom 19. Okt. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 4725).
+[^7]: Fassung gemäss Ziff. I der V vom 19. Okt. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 4725).
+[^8]: Aufgehoben durch Ziff. I der V vom 19. Okt. 2011, mit Wirkung seit 1. Jan. 2012 (AS 2011 4725).
+[^9]: Fassung gemäss Ziff. I der V vom 19. Okt. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 4725).
+[^10]: Fassung gemäss Ziff. I der V vom 19. Okt. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 4725).
+[^11]: Fassung gemäss Ziff. I der V vom 19. Okt. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 4725).
+[^12]: Fassung gemäss Ziff. I der V vom 19. Okt. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 4725).
+[^13]: Fassung gemäss Ziff. I der V vom 19. Okt. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 4725).
+[^14]: Fassung gemäss Ziff. I der V vom 19. Okt. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 4725).
+[^15]: Fassung gemäss Ziff. I der V vom 19. Okt. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 4725).
+[^16]: Fassung gemäss Ziff. I der V vom 19. Okt. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 4725).
+[^17]: Fassung gemäss Ziff. I der V vom 19. Okt. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 4725).
+[^18]: Fassung gemäss Ziff. I der V vom 19. Okt. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 4725).
+[^19]: Aufgehoben durch Ziff. I der V vom 19. Okt. 2011, mit Wirkung seit 1. Jan. 2012 (AS 2011 4725).
+[^20]: Fassung gemäss Ziff. II der V vom 25. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5023).
+[^21]: SR 172.061
+[^22]: Fassung gemäss Ziff. II der V vom 25. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5023).
+[^23]: Fassung gemäss Ziff. I der V vom 19. Okt. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 4725).
+[^24]: Fassung gemäss Ziff. I der V vom 19. Okt. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 4725).
+[^25]: Eingefügt durch Ziff. I der V vom 19. Okt. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 4725).
+[^26]: Fassung gemäss Ziff. I der V vom 19. Okt. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 4725).
+[^27]: Eingefügt durch Ziff. I der V vom 19. Okt. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 4725).
+[^28]: Eingefügt durch Ziff. I der V vom 19. Okt. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 4725).
+[^29]: Eingefügt durch Ziff. I der V vom 19. Okt. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 4725).
+[^30]: SR 311.0
+[^31]: Eingefügt durch Ziff. I der V vom 19. Okt. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 4725).
+[^32]: Die Bezeichnung wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 25. April 2017 angepasst. Diese Änd. wurde im ganzen Erlass berücksichtigt.
+[^33]: [AS 1986 1941, 1989 1857, 1995 217 Ziff. I 1, 1996 2243 Ziff. I 37, 1999 2387 Ziff. I 1, 2001 2393, 2004 1419]
+[^34]: [AS 1986 1941, 1989 1857, 1995 217 Ziff. I 1, 1996 2243 Ziff. I 37, 1999 2387 Ziff. I 1, 2001 2393, 2004 1419]
