@@ -3,316 +3,158 @@ jurisdiction: "OW"
 number: "720.31"
 title: "Verordnung über die Strassenbeiträge"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/67833/de"
+version: "2016-01-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/720.31/versions/1764/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13221"
-format: "pdf"
+format: "lexwork"
 ---
 
 720.31
-Verordnung
-über die Strassenbeiträge
+
+Verordnung<br>über die Strassenbeiträge
+
 (Strassenbeitragsverordnung)
-vom 29. Juni 2007 (Stand 1. Januar 2014)
+
+vom 29.06.2007 (Stand 01.01.2016)
+
 Der Kantonsrat des Kantons Obwalden,
-gestützt auf Artikel 10 Absatz 2 des Kantonsstrassengesetzes vom 11.
-Mai 19581) sowie Artikel 7 des Verkehrsabgabegesetzes vom 24. September 19722),
+
+gestützt auf Artikel 10 Absatz 2 des Kantonsstrassengesetzes vom 11. Mai 1958[^1] sowie Artikel 7 des Verkehrsabgabegesetzes vom 24. September 1972[^2],
+
 beschliesst:
-1. Allgemeine Bestimmungen
-Art. 1
-
-Zweck
-
-1
-
-Diese Verordnung regelt die Ausrichtung der Kantonsbeiträge nach dem
-Verkehrsabgabegesetz3) und die Verteilung des Mineralölsteueranteils innerhalb des Kantons nach dem Kantonsstrassengesetz4).
-Art. 2
-
-Beitragsberechtigte Körperschaften
-
-1
-
-Beitragsberechtigt sind nach Massgabe dieser Verordnung die Einwohnergemeinden und die übrigen öffentlich-rechtlichen Körperschaften für
-ihre dem allgemeinen Motorfahrzeugverkehr dauernd geöffneten Strassen; saisonale Sperrungen sind ohne Einschränkung der Beitragsberechtigung gestattet.
-Art. 3
-1
-
-Strassenverzeichnis
-
-Der Regierungsrat entscheidet nach Anhören der betroffenen Einwohnergemeinden über das neue Strassenverzeichnis sowie über die Klassierung und Gewichtung der Strassen.
-1)
-2)
-3)
-4)
 
-GDB 720.3
-GDB 771.1
-GDB 771.1
-GDB 720.3
+# 1. Allgemeine Bestimmungen
 
-OGS 2007, 38
+###### Art. 1 Zweck
 
-720.31
-2
+<sup>1</sup> Diese Verordnung regelt die Ausrichtung der Kantonsbeiträge nach dem Verkehrsabgabegesetz[^3] und die Verteilung des Mineralölsteueranteils innerhalb des Kantons nach dem Kantonsstrassengesetz[^4].
 
-Das Hoch- und Tiefbauamt führt das Verzeichnis der Gemeindestrassen. Das Amt für Wald und Raumentwicklung führt das Verzeichnis der
-beitragsberechtigten Strassen der übrigen öffentlich-rechtlichen Körperschaften.
-3
+###### Art. 2 Beitragsberechtigte Körperschaften
 
-Die Einwohnergemeinden melden dem Hoch- und Tiefbauamt, die übrigen öffentlich-rechtlichen Körperschaften dem Amt für Wald und Raumentwicklung, bis zum 31. Januar:
-a.
-neue Strassen mit Klassierungsvorschlag;
-b.
-Änderungen der Eigentums- und Unterhaltsverhältnisse;
-c.
-Strassen, die mit Fahrverboten belegt oder von Fahrverboten befreit
-werden;
-d.
-Begehren um Änderung der Klassierung.
-4
+<sup>1</sup> Beitragsberechtigt sind nach Massgabe dieser Verordnung die Einwohnergemeinden und die übrigen öffentlich-rechtlichen Körperschaften für ihre dem allgemeinen Motorfahrzeugverkehr dauernd geöffneten Strassen; saisonale Sperrungen sind ohne Einschränkung der Beitragsberechtigung gestattet.
 
-Die Aufnahme neuer Strassen der öffentlich-rechtlichen Körperschaften
-und die Einstufung in die Klassen G I und D I bedürfen der Zustimmung
-des Regierungsrats.
-5
+###### Art. 3 Strassenverzeichnis
 
-Für die Bemessung der Beiträge und Anteile im laufenden Jahr sind die
-am 1. Januar bestehenden Eigentums-, Unterhalts- und Signalisationsverhältnisse massgebend.
-6
+<sup>1</sup> Der Regierungsrat entscheidet nach Anhören der betroffenen Einwohnergemeinden über das neue Strassenverzeichnis sowie über die Klassierung und Gewichtung der Strassen.
 
-Das Hoch- und Tiefbauamt verteilt aufgrund beider Verzeichnisse die
-zur Verfügung stehenden Mittel und bedient die Gemeinden mit den nachgeführten Verzeichnissen.
-Art. 4
+<sup>2</sup> Das Tiefbauamt[^5] führt das Verzeichnis der Gemeindestrassen. Das Amt für Wald und Landschaft führt das Verzeichnis der beitragsberechtigten Strassen der übrigen öffentlich-rechtlichen Körperschaften.
 
-Strassenklassierung und Gewichtung
+<sup>3</sup> Die Einwohnergemeinden melden dem Tiefbauamt, die übrigen öffentlich-rechtlichen Körperschaften dem Amt für Wald und Landschaft, bis zum 31. Januar:
 
-1
+- a. neue Strassen mit Klassierungsvorschlag;
+- b. Änderungen der Eigentums- und Unterhaltsverhältnisse;
+- c. Strassen, die mit Fahrverboten belegt oder von Fahrverboten befreit werden;
+- d. Begehren um Änderung der Klassierung.
 
-Die Strassen werden wie folgt klassiert und gewichtet:
-a.
-Kategorie G: Gemeindestrassen:
-1.
-Klasse G I: Besonders wichtige Strassen
-Gewichtung 1,3
-2.
-Klasse G II: Übrige Strassen
-Gewichtung 1,0
-3.
-Klasse G III: Kein Eigentum, nur Unterhalt
-Gewichtung 0,4
-b.
-Kategorie D: Strassen der übrigen öffentlich-rechtlichen Körperschaften:
-1.
-Klasse D I: Besonders wichtige Strassen
-Gewichtung 1,1
-2.
-Klasse D II: Übrige Strassen
-Gewichtung 0,9
-2
+<sup>4</sup> Die Aufnahme neuer Strassen der öffentlich-rechtlichen Körperschaften und die Einstufung in die Klassen G I und D I bedürfen der Zustimmung des Regierungsrats.
 
-Strassen der Klasse D I mit Funktion einer Ortsverbindung werden wie
-Strassen der Klasse G I gewichtet.
+<sup>5</sup> Für die Bemessung der Beiträge und Anteile im laufenden Jahr sind die am 1. Januar bestehenden Eigentums-, Unterhalts- und Signalisationsverhältnisse massgebend.
 
-2
+<sup>6</sup> Das Tiefbauamt verteilt aufgrund beider Verzeichnisse die zur Verfügung stehenden Mittel und bedient die Gemeinden mit den nachgeführten Verzeichnissen.
 
-720.31
-3
+###### Art. 4 Strassenklassierung und Gewichtung
 
-Die Gewichtung ist so anzupassen, dass der Anteil der Einwohnergemeinden an Strassen der Kategorie G mindestens 50 Prozent des gesamten beitragsberechtigten und gewichteten Strassennetzes (Kategorie G und D) beträgt.
-Art. 5
+<sup>1</sup> Die Strassen werden wie folgt klassiert und gewichtet:
 
-Zweckentfremdungsverbot
+- a. Kategorie G: Gemeindestrassen:
+  -  Klasse G I: Besonders wichtige Strassen
+  -  Klasse G II: Übrige Strassen
+  -  Klasse G III: Kein Eigentum, nur Unterhalt
+- b. Kategorie D: Strassen der übrigen öffentlich-rechtlichen Körperschaften:
+  -  Klasse D I: Besonders wichtige Strassen
+  -  Klasse D II: Übrige Strassen
 
-1
+<sup>2</sup> Strassen der Klasse D I mit Funktion einer Ortsverbindung werden wie Strassen der Klasse G I gewichtet.
 
-Die gemäss dieser Verordnung ausgerichteten Kantonsbeiträge sind für
-den Neubau, Ausbau und Unterhalt der Strassen zu verwenden und dürfen nicht zweckentfremdet werden.
-2
+<sup>3</sup> Die Gewichtung ist so anzupassen, dass der Anteil der Einwohnergemeinden an Strassen der Kategorie G mindestens 50 Prozent des gesamten beitragsberechtigten und gewichteten Strassennetzes (Kategorie G und D) beträgt.
 
-Aufwendungen für zur Strasse gehörende Anlagen (z.B. Trottoirs, Sicherheitseinrichtungen, Beleuchtung usw.) sind keine Zweckentfremdung.
-3
+###### Art. 5 Zweckentfremdungsverbot
 
-Werden Kantonsbeiträge zweckentfremdet, so sind sie dem Kanton
-samt Zins zurückzuzahlen.
-2. Mineralölsteueranteile
-Art. 6
+<sup>1</sup> Die gemäss dieser Verordnung ausgerichteten Kantonsbeiträge sind für den Neubau, Ausbau und Unterhalt der Strassen zu verwenden und dürfen nicht zweckentfremdet werden.
 
-Anteilsberechtigung
+<sup>2</sup> Aufwendungen für zur Strasse gehörende Anlagen (z.B. Trottoirs, Sicherheitseinrichtungen, Beleuchtung usw.) sind keine Zweckentfremdung.
 
-1
+<sup>3</sup> Werden Kantonsbeiträge zweckentfremdet, so sind sie dem Kanton samt Zins zurückzuzahlen.
 
-Die Einwohnergemeinden sowie die übrigen öffentlich-rechtlichen Körperschaften haben Anspruch auf den Kantonsanteil an der Mineralölsteuer für ihre beitragsberechtigten Strassen.
-Art. 7
+# 2. Mineralölsteueranteile
 
-Mittel
+###### Art. 6 Anteilsberechtigung
 
-1
+<sup>1</sup> Die Einwohnergemeinden sowie die übrigen öffentlich-rechtlichen Körperschaften haben Anspruch auf den Kantonsanteil an der Mineralölsteuer für ihre beitragsberechtigten Strassen.
 
-Verteilt werden die Mittel aus den Mineralölsteuererträgen gemäss Art. 3
-der Verordnung über die Verteilung der nicht werkgebundenen Mineralölsteueranteile5).
-2
+###### Art. 7 Mittel
 
-Mittel, die der Bund mit den Mineralölsteueranteilen ausschüttet, die
-aber nicht aus den Mineralölsteuererträgen stammen oder die er als Kompensationszahlungen für andere entfallende Bundesleistungen bezeichnet, werden vor der Verteilung an die Gemeinden in Abzug gebracht.
-3
+<sup>1</sup> Verteilt werden die Mittel aus den Mineralölsteuererträgen gemäss Art. 3 der Verordnung über die Verteilung der nicht werkgebundenen Mineralölsteueranteile[^6].
 
-Der Kantonsanteil am Reinertrag der Autobahnvignette wird für Aufgaben der Kantonspolizei verwendet.
-Art. 8
+<sup>2</sup> Mittel, die der Bund mit den Mineralölsteueranteilen ausschüttet, die aber nicht aus den Mineralölsteuererträgen stammen oder die er als Kompensationszahlungen für andere entfallende Bundesleistungen bezeichnet, werden vor der Verteilung an die Gemeinden in Abzug gebracht.
 
-Aufteilung zwischen den Gemeinden und Auszahlung
+<sup>3</sup> Der Kantonsanteil am Reinertrag der Autobahnvignette wird für Aufgaben der Kantonspolizei verwendet.
 
-1
+###### Art. 8 Aufteilung zwischen den Gemeinden und Auszahlung
 
-Die Gemeindeanteile werden im Verhältnis der gewichteten Strassenlängen berechnet.
-5)
+<sup>1</sup> Die Gemeindeanteile werden im Verhältnis der gewichteten Strassenlängen berechnet.
 
-SR 725.116.25
-3
+<sup>2</sup> Die anteilsmässige Auszahlung an die Gemeinden erfolgt innert 30 Tagen nach Eingang des Bundesbeitrags oder von Teilzahlungen.
 
-720.31
-2
+<sup>3</sup> Sobald das sich beim Bund in Bearbeitung befindliche neue Verzeichnis des Strassennetzes für die Mineralölsteuer-Verteilung massgebend wird, gilt dieses auch für die Verteilung an die Gemeinden. Der Regierungsrat regelt die Einzelheiten unter sinngemässer Anwendung dieser Verordnung.
 
-Die anteilsmässige Auszahlung an die Gemeinden erfolgt innert 30 Tagen nach Eingang des Bundesbeitrags oder von Teilzahlungen.
-3
+###### Art. 9 Aufteilung innerhalb der Gemeinde
 
-Sobald das sich beim Bund in Bearbeitung befindliche neue Verzeichnis
-des Strassennetzes für die Mineralölsteuer-Verteilung massgebend wird,
-gilt dieses auch für die Verteilung an die Gemeinden. Der Regierungsrat
-regelt die Einzelheiten unter sinngemässer Anwendung dieser Verordnung.
-Art. 9
+<sup>1</sup> Die Gemeinden haben den Anteil der öffentlich-rechtlichen Körperschaften im Verhältnis der gewichteten Strassenlängen gemäss Strassenverzeichnis weiterzuleiten.
 
-Aufteilung innerhalb der Gemeinde
+<sup>2</sup> Hat eine Gemeinde triftige Gründe für eine andere interne Verteilung, so kann sie von Absatz 1 abweichen und hat die Einzelheiten in einem Reglement zu regeln.
 
-1
+# 3. Übergangs- und Schlussbestimmungen
 
-Die Gemeinden haben den Anteil der öffentlich-rechtlichen Körperschaften im Verhältnis der gewichteten Strassenlängen gemäss Strassenverzeichnis weiterzuleiten.
-2
+###### Art. 10 Befristung der Geltungsdauer
 
-Hat eine Gemeinde triftige Gründe für eine andere interne Verteilung, so
-kann sie von Absatz 1 abweichen und hat die Einzelheiten in einem Reglement zu regeln.
-3. Übergangs- und Schlussbestimmungen
-Art. 10
+<sup>1</sup> Sollten an der Verordnung über die Verteilung der nicht werkgebundenen Mineralölsteueranteile[^7] Änderungen vorgenommen werden, die eine sinngemässe Verteilung der Mittel gemäss der vorliegenden Verordnung über die Strassenbeiträge verunmöglichen, so tritt diese ausser Kraft.
 
-Befristung der Geltungsdauer
+<sup>2</sup> Der Regierungsrat bestimmt nach Anhören der Gemeinden den Zeitpunkt des Ausserkrafttretens.
 
-1
+###### Art. 10a \* …
 
-Sollten an der Verordnung über die Verteilung der nicht werkgebundenen Mineralölsteueranteile6) Änderungen vorgenommen werden, die eine
-sinngemässe Verteilung der Mittel gemäss der vorliegenden Verordnung
-über die Strassenbeiträge verunmöglichen, so tritt diese ausser Kraft.
-2
+###### Art. 11 Aufhebung bisherigen Rechts
 
-Der Regierungsrat bestimmt nach Anhören der Gemeinden den Zeitpunkt des Ausserkrafttretens.
-Art. 10a *
+<sup>1</sup> Die Verordnung über Strassenbeiträge (Strassenbeitragsverordnung) vom 29. März 1996[^8] wird aufgehoben.
 
-Kompensation des rückläufigen Kantonsanteils an der Mineralölsteuer
+###### Art. 12 Inkrafttreten
 
-1
+<sup>1</sup> Der Regierungsrat bestimmt, wann diese Verordnung in Kraft tritt.[^9]
 
-Zur Kompensation des rückläufigen Kantonsanteils an den nicht werkgebundenen Beiträgen aus dem Ertrag der Mineralölsteuer 7) wird ab 1. Januar 2014 zusätzlich ein jährlicher Kantonsbeitrag von 1 Million Franken
-zur Verteilung an die beitragsberechtigten Körperschaften zur Verfügung
-gestellt.
+**Informationen zum Erlass**
 
-6)
-7)
-
-4
-
-SR 725.116.25
-SR 725.116.2
-
-720.31
-2
-
-Die Kompensationsleistung wird erbracht bis der Beschluss über das Ergänzungsnetz des Sachplanes Verkehr des Bundes rechtskräftig ist und
-die damit verbundene Vergrösserung des Hauptstrassennetzes im Kanton
-Obwalden mit der Aufklassierung der Panoramastrasse (Giswil – Sörenberg) umgesetzt ist, so dass sich die Kompensation in Folge der erwarteten Aufstockung des Mineralölsteueranteils durch das geänderte Verteilkriterium der Hauptstrassenlänge erübrigt.
-Art. 11
-
-Aufhebung bisherigen Rechts
-
-1
-
-Die Verordnung über Strassenbeiträge (Strassenbeitragsverordnung)
-vom 29. März 19968) wird aufgehoben.
-Art. 12
-1
-
-Inkrafttreten
-
-Der Regierungsrat bestimmt, wann diese Verordnung in Kraft tritt. 9)
-
-Informationen zum Erlass
 Ursprüngliche Fundstelle: OGS 2007, 38, 50 und 83
+
 geändert durch:
-- Nachtrag vom 28. Juni 2013 in Kraft seit 1. Januar 2014 (OGS 2013,
-33), Botschaft und Entwurf des Regierungsrats vom 6. Mai 2013, Sitzung
-des Kantonsrats vom 28. Juni 2013 (23.13.02)
 
-8)
-9)
-
-OGS 1997, 10, OGS 2002, 56
-Vom Regierungsrat auf 1. Januar 2008 in Kraft gesetzt (OGS 2007, 83)
-5
-
-720.31
-
-Änderungstabelle - Nach Beschluss
-Beschluss
-
-Inkrafttreten
-
-Element
-
-Änderung
-
-Fundstelle
-
-29.06.2007
-28.06.2013
-
-01.01.2008
-01.01.2014
-
-Erlass
-Art. 10a
-
-Erstfassung
-eingefügt
+- Nachtrag vom 28. Juni 2013, in Kraft seit 1. Januar 2014 (OGS 2013, 33), Botschaft und Entwurf des Regierungsrats vom 6. Mai 2013, Sitzung des Kantonsrats vom 28. Juni 2013 (23.13.02),
+- Nachtrag vom 2. Dezember 2015, in Kraft seit 1. Januar 2016 (OGS 2015, 65), Botschaft und Entwurf des Regierungsrats vom 13. Oktober 2015, Sitzung des Kantonsrats vom 2. Dezember 2015 (23.15.06)
 
 OGS 2007, 38
-OGS 2013, 33
 
-6
+# Änderungstabelle - Nach Beschluss
 
-720.31
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 29.06.2007 | 01.01.2008 | Erlass | Erstfassung | OGS 2007, 38 |
+| 28.06.2013 | 01.01.2014 | Art. 10a | eingefügt | OGS 2013, 33 |
+| 02.12.2015 | 01.01.2016 | Art. 10a | aufgehoben | OGS 2015, 65 |
 
-Änderungstabelle - Nach Artikel
-Element
+# Änderungstabelle - Nach Artikel
 
-Beschluss
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 29.06.2007 | 01.01.2008 | Erstfassung | OGS 2007, 38 |
+| Art. 10a | 28.06.2013 | 01.01.2014 | eingefügt | OGS 2013, 33 |
+| Art. 10a | 02.12.2015 | 01.01.2016 | aufgehoben | OGS 2015, 65 |
 
-Inkrafttreten
-
-Änderung
-
-Fundstelle
-
-Erlass
-Art. 10a
-
-29.06.2007
-28.06.2013
-
-01.01.2008
-01.01.2014
-
-Erstfassung
-eingefügt
-
-OGS 2007, 38
-OGS 2013, 33
-
-7
+[^1]: GDB 720.3
+[^2]: GDB 771.1
+[^3]: GDB 771.1
+[^4]: GDB 720.3
+[^5]: Gestützt auf Art. 11c Abs. 3 des Publikationsgesetzes (GDB 131.1) formlos auf den 1. Januar 2023 angepasst (OGS 2022, 25). Die Anpassung wurde im ganzen Erlass vorgenommen.
+[^6]: Neu: Art. 26 bis 30 Verordnung über die Verwendung der zweckgebundenen Mineralölsteuer im Strassenverkehr (MinVV; SR 725.116.21)
+[^7]: Neu: Verordnung über die Verwendung der zweckgebundenen Mineralölsteuer im Strassenverkehr (MinVV;SR 725.116.21)
+[^8]: OGS 1997, 10, OGS 2002, 56
+[^9]: Vom Regierungsrat auf 1. Januar 2008 in Kraft gesetzt (OGS 2007, 83)
