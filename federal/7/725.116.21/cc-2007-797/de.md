@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/797"
 title: "Verordnung vom 7. November 2007 über die Verwendung der zweckgebundenen Mineralölsteuer und weiterer für den Strassenverkehr zweckgebundener Mittel (MinVV)"
 short: "MinVV"
 lang: "de"
-version: "2012-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/797/20121001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-797-20121001-de-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/797/20160101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-797-20160101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung
 über die Verwendung der
 zweckgebundenen Mineralölsteuer im Strassenverkehr1
 (MinVV)
-vom 7. November 2007 (Stand am 1. Oktober 2012)
+vom 7. November 2007 (Stand am 1. Januar 2016)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 48, 49a Absatz 3, 60 und 62a Absatz 3 des Bundesgesetzes
@@ -31,14 +31,21 @@ verordnet:
 Art. 1
 1 Diese Verordnung regelt die Verwendung der zweckgebundenen Mineralölsteuer
 
-für die Finanzierung der Nationalstrassen, für die Beiträge an die Kosten der
-Hauptstrassen, für die Beiträge an Massnahmen zur Verbesserung der Verkehrsinfrastruktur in Städten und Agglomerationen und für die nicht werkgebundenen
+für die Finanzierung der Nationalstrassen, für die Beiträge an die Kosten der Hauptstrassen, für die Beiträge an Massnahmen zur Verbesserung der Verkehrsinfrastruktur in Städten und Agglomerationen und für die nicht werkgebundenen
 Beiträge sowie die Finanzaufsicht im Bereich der Nationalstrassen.
 2 Nicht
 
 durch diese Verordnung geregelt werden die übrigen werkgebundenen
 Beiträge und die Beiträge an die Forschung im Strassenwesen.
 
+2. Kapitel: Nationalstrassen
+1. Abschnitt: Bau und Ausbau
+Art. 2
+
+Festlegung der Bau- und Ausbaukosten
+
+Im Ausführungsprojekt wird festgelegt, welche Aufwendungen ganz oder teilweise
+als Bau- und Ausbaukosten gelten.
 AS 2007 5987
 1
 Fassung gemäss Art. 12 der V vom 29. Juni 2011 über die Verwendung der zweckgebundenen Mineralölsteuer für Massnahmen im Luftverkehr, in Kraft seit 1. Aug. 2011
@@ -53,18 +60,9 @@ SR 725.13
 1
 
 725.116.21
-
-Öffentliche Werke
-
-2. Kapitel: Nationalstrassen
-1. Abschnitt: Bau und Ausbau
-Art. 2
-
-Festlegung der Bau- und Ausbaukosten
-
-Im Ausführungsprojekt wird festgelegt, welche Aufwendungen ganz oder teilweise
-als Bau- und Ausbaukosten gelten.
 Art. 35
+
+Verkehrswege
 
 Interessen des Natur- und Heimatschutzes
 
@@ -110,6 +108,12 @@ Beitragssätze
 Bei der Fertigstellung des beschlossenen Nationalstrassennetzes richtet sich die
 Beteiligung des Bundes an den anrechenbaren Baukosten nach den in Anhang 1
 festgelegten Beitragssätzen.
+Art. 6
+
+Landerwerb
+
+Das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation (UVEK) regelt die Einzelheiten des Landerwerbs bei der Fertigstellung des
+beschlossenen Nationalstrassennetzes.
 
 5
 6
@@ -120,17 +124,11 @@ Fassung gemäss Ziff. I der V vom 22. Aug. 2012, in Kraft seit 1. Okt. 2012
 (AS 2012 4605).
 SR 451
 
-Verwendung der zweckgebundenen Mineralölsteuer im Strassenverkehr
+Verwendung der zweckgebundenen Mineralölsteuer im Strassenverkehr. V
 
-Art. 6
+Art. 7
 
 725.116.21
-
-Landerwerb
-
-Das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation (UVEK) regelt die Einzelheiten des Landerwerbs bei der Fertigstellung des
-beschlossenen Nationalstrassennetzes.
-Art. 7
 
 Auszahlung
 
@@ -176,23 +174,23 @@ Betrieblicher und projektfreier baulicher Unterhalt
 1 Als Kosten des betrieblichen und des projektfreien baulichen Unterhalts gelten die
 
 Aufwendungen für:
+a.
 
 7
+8
 
+die Bestandteile der Nationalstrassen nach Artikel 2 NSV8, ausgenommen
+die Fahrbahn eines unter- oder überführenden Verkehrsweges, die Nebenanlagen, die polizeilichen Betriebsmittel der Zentren für Schwerverkehrskontrollen sowie die Einrichtungen für die anderen Verkehrskontrollen;
+
+SR 725.111
 SR 725.111
 
 3
 
 725.116.21
-
-Öffentliche Werke
-
-a.
-
-die Bestandteile der Nationalstrassen nach Artikel 2 NSV8, ausgenommen
-die Fahrbahn eines unter- oder überführenden Verkehrsweges, die Nebenanlagen, die polizeilichen Betriebsmittel der Zentren für Schwerverkehrskontrollen sowie die Einrichtungen für die anderen Verkehrskontrollen;
-
 b.
+
+Verkehrswege
 
 die der Nationalstrasse dienenden weiteren Anlagen ungeachtet der Eigentumsverhältnisse nach Artikel 8 Absatz 1 Buchstabe b dieser Verordnung.
 
@@ -243,24 +241,22 @@ Finanzkontrolle durch die Kantone
 
 1 Bei der Fertigstellung des beschlossenen Nationalstrassennetzes haben die Kantone
 
-ihre die Nationalstrassen betreffenden Tätigkeiten, soweit sie vom Bund mitfinan8
-9
-
-4
-
-SR 725.111
-SR 814.318.142.1
-
-Verwendung der zweckgebundenen Mineralölsteuer im Strassenverkehr
-
-725.116.21
-
-ziert werden, durch ein Finanzkontrollorgan überprüfen zu lassen, insbesondere den
+ihre die Nationalstrassen betreffenden Tätigkeiten, soweit sie vom Bund mitfinanziert werden, durch ein Finanzkontrollorgan überprüfen zu lassen, insbesondere den
 Landerwerb sowie die Vergabe und die Ausführung von Bauarbeiten.
 2 Das kantonale Finanzkontrollorgan wacht insbesondere darüber, dass die Pflicht
 
 zur wirtschaftlichen Verwendung der zur Verfügung stehenden Mittel von allen
 Vollzugsorganen eingehalten wird.
+9
+
+4
+
+SR 814.318.142.1
+
+Verwendung der zweckgebundenen Mineralölsteuer im Strassenverkehr. V
+
+725.116.21
+
 3 Die Revisionsberichte der kantonalen Finanzkontrollorgane sind dem ASTRA und
 
 der Eidgenössischen Finanzkontrolle auf Verlangen zur Verfügung zu stellen.
@@ -307,17 +303,16 @@ Beitragsbemessung
 stärke je nach Verkehrsaufkommen bis zu einem Gewicht acht, der Faktor Höhenlage und Bergstrassencharakter je nach Topografie bis zu einem Gewicht sechs
 bewertet ist. Der Faktor Höhenlage und Bergstrassencharakter wird viermal höher
 gewichtet als der Faktor Verkehrsstärke (Art. 14 Abs. 3 IFG).
+3 Das UVEK kann Anhang 2 anpassen, wenn sich einzelne Faktoren geringfügig
+
+ändern.
 
 5
 
 725.116.21
-
-Öffentliche Werke
-
-3 Das UVEK kann Anhang 2 anpassen, wenn sich einzelne Faktoren geringfügig
-
-ändern.
 Art. 18
+
+Verkehrswege
 
 Hauptstrassen in Berggebieten und Randregionen
 
@@ -376,7 +371,8 @@ a.
 
 die Kosten für besondere Massnahmen, die auf Wunsch eines Beteiligten
 getroffen werden und für das Vorhaben nicht unbedingt notwendig sind,
-wobei der technische Fortschritt und die üblichen Standards angemessen miteinzubeziehen sind;
+wobei der technische Fortschritt und die üblichen Standards angemessen
+miteinzubeziehen sind;
 
 b.
 
@@ -386,7 +382,7 @@ c.
 
 die Kosten der Beschaffung und die Verzinsung von Baukrediten.
 
-Verwendung der zweckgebundenen Mineralölsteuer im Strassenverkehr
+Verwendung der zweckgebundenen Mineralölsteuer im Strassenverkehr. V
 
 Art. 22
 
@@ -454,7 +450,7 @@ Eingefügt durch Ziff. I der V vom 12. Jan. 2011, in Kraft seit 1. März 2011
 
 725.116.21
 
-Öffentliche Werke
+Verkehrswege
 
 a.
 
@@ -526,7 +522,7 @@ auf die Kantone verteilt:
 
 8
 
-Verwendung der zweckgebundenen Mineralölsteuer im Strassenverkehr
+Verwendung der zweckgebundenen Mineralölsteuer im Strassenverkehr. V
 
 725.116.21
 
@@ -604,7 +600,7 @@ SR 725.111
 
 725.116.21
 
-Öffentliche Werke
+Verkehrswege
 
 a.
 
@@ -657,8 +653,7 @@ ist der Zeitwert des Bauwerks.
 
 c.
 
-Grundstücke und Bauwerke, welche die Kantone weiterhin für ihre Aufgabenerfüllung für die Nationalstrassen benötigen (Art. 56 Abs. 4 NSV),
-verbleiben entschädigungslos im Eigentum der Kantone.
+Grundstücke und Bauwerke, welche die Kantone weiterhin für ihre Aufgabenerfüllung für die Nationalstrassen benötigen (Art. 56 Abs. 4 NSV), verbleiben entschädigungslos im Eigentum der Kantone.
 
 2 Werden die Grundstücke oder Bauwerke innert 15 Jahren veräussert, so ist der Bund
 am Verkaufserlös anteilsmässig im Verhältnis seines seinerzeitigen Anteils nach
@@ -674,7 +669,7 @@ Eigentumsübertragung auf den Bund.
 
 SR 725.111
 
-Verwendung der zweckgebundenen Mineralölsteuer im Strassenverkehr
+Verwendung der zweckgebundenen Mineralölsteuer im Strassenverkehr. V
 
 725.116.21
 
@@ -747,7 +742,7 @@ Die Änd. kann unter AS 2007 5987 konsultiert werden.
 
 725.116.21
 
-Öffentliche Werke
+Verkehrswege
 
 Anhang 1
 (Art. 5)
@@ -825,30 +820,26 @@ von Städten
 
 65
 
-Verwendung der zweckgebundenen Mineralölsteuer im Strassenverkehr
-
 725.116.21
-Anhang 2
+
+Verwendung der zweckgebundenen Mineralölsteuer im Strassenverkehr. V
+
+Anhang 221
 (Art. 16 und 17)
 
 Hauptstrassennetz, für das der Bund Globalbeiträge gewährt
-Nummerierung und Streckenbezeichnung nach Anhang 2 der Durchgangsstrassenverordnung vom 18. Dezember 199121
 Legende:
 N
-SN
-g (S/V)
-g (T/H)
-
-=
-=
-=
-=
-
-Nationalstrasse
-Städtische Nationalstrasse (Expressstrasse)
-durchschnittliches Gewicht Verkehrsstärke
-durchschnittliches Gewicht Höhenlage und Bergstrassencharakter
-
+= Nationalstrasse
+H
+= Hauptstrasse
+(#)
+= Landesgrenze/Kantonsgrenze #
+(N1//H4) = Verzweigung/Anschluss Nationalstrasse//Knoten Hauptstrasse
+(…)
+= Streckenunterbruch
+g (S/V) = Durchschnittliches Gewicht Verkehrsstärke
+g (T/H) = Durchschnittliches Gewicht Höhenlage und Bergstrassencharakter
 Kanton Strasse Nr. Strassenstrecke
 
 ZH
@@ -859,16 +850,13 @@ ZH
 338
 388
 
-Ktsgr. Aargau–Bülach-Anschluss N 1
-Winterthur Wülflingen
-Ktsgr. Schaffhausen–Feuerthalen–
-Langwiesen–Ktsgr. Thurgau
-Anschluss SN Zürich–Meilen–
-Ktsgr. St. Gallen (Feldbach)
-Ktsgr. Zug (Sihlbrugg)–Hirzel–
-Anschluss N 3 Wädenswil
-Ktsgr. Schwyz–Samstagern–Anschluss
-N 3 Richterswil
+(AG)–Weiach–Rorbas–Pfungen–
+Winterthur-Wülflingen (N1).
+(SH)–Feuerthalen–(TG).
+Zürich-Wiedikon (N3)–Meilen–
+Feldbach–(SG).
+(ZG)–Hirzel–Wädenswil (N3).
+(SZ)–Samstagern–Richterswil (N3).
 Prozentualer Anteil
 
 BE
@@ -881,148 +869,156 @@ BE
 11
 
 219
-
-21
-
-Anschluss N 1 Kirchberg–Langenthal–
-Aegerten–Ktsgr. Aargau
-Anschluss N 5 Mooswald–Lyss–
-Anschluss N 1 Schönbühl.
-Anschluss N 8 Unterbach–
-Innertkirchen
-Anschluss H 11–Handegg–Ktsgr.
-Wallis (Grimselpass)
-Ktsgr. Neuenburg–Gampelen–
-Müntschemier–Ktsgr. Freiburg
-(Anschluss N 1 Kerzers).
-Anschluss N 6 Muri–Langnau–
-Trubschachen–(Dürrenbach)–Ktsgr.
-Luzern.
-Ktsgr. Luzern–Kröschenbrunnen–
-Ktsgr. Luzern
-Ktsgr. Waadt–Saanen–Zweisimmen–
-Reidenbach–Anschluss N 6 Wimmis.
-Anschluss H 6 Innertkirchen–Gadmen–
-Ktsgr. Uri (Sustenpass)
-Anschluss H 11 Reidenbach–Jaunpass–
-Ktsgr. Freiburg
-
-Länge km g (S/V) 4xg (T/H)
-
-Total km
-gewichtet
-
-24,52
-
-2,97
-
-4,99
-
-195,30
-
-2,58
-
-2,19
-
-4,33
-
-16,83
-
-29,15
-
-3,75
-
-4,54
-
-241,72
-
-8,38
-
-4,36
-
-5,45
-
-82,20
-
-2,79
-
-4,16
-
-4,38
-
-23,80
-
-67,41
-
-559,85
-2.15
-
-30,94
-
-2,11
-
-4,45
-
-202,80
-
-66,90
-
-3,28
-
-8,29
-
-773,58
-
-47,13
-
-2,49
-
-5,26
-
-365,24
-
-75,46
-
-2,01
-
-10,60
-
-951,64
-
-10,57
-
-2,00
-
-12,53
-
-153,66
-
-SR 741.272
-
-13
-
-725.116.21
-
-Öffentliche Werke
-
-Kanton Strasse Nr. Strassenstrecke
-
 223
 226
 18
 30
 
-Anschluss N 8 Spiez–Kandersteg
-(Autoverlad BLS)
-Anschluss N 8 Brünig–Hüsen–
-Anschluss H 6 Meiringen (Balm)
-Frontière cantonale Neuchâtel
-(La Cibourg)–frontière cantonale Jura
-(Les Rochat)
-Jonction H 18–La Cibourg–St-Imier–
-jonction N 16 Sonceboz
-Prozentualer Anteil
+Kirchberg (N1)–Langenthal–Aegerten–
+(AG).
+Mooswald (N5)–Lyss–
+Schönbühl (N1)–(…)–
+Unterbach (N8)–Meiringen (H226)–
+Innertkirchen (H11)–Handegg–
+Grimselpass – (VS).
+(NE)–Gampelen–Müntschemier–(FR)–
+(…)–Muri (N6)–Langnau–
+Trubschachen–(LU)–(…)–(LU)–
+Kröschenbrunnen–(LU).
+(VD)–Saanen–Zweisimmen–Boltingen
+(H219)–Reidenbach–Wimmis (N6)–
+(…)–Innertkirchen (H6)–Gadmen–
+Sustenpass–(UR).
+Boltigen (H11)–Jaunpass–(FR).
+Spiez (N8)–Kandersteg.
+Brünigpass (N8)–Hausen–Meiringen
+(H6).
+(NE)–La Cibourg–(JU).
+La Cibourg (H18)–St-Imier–
+Sonceboz–(N16).
 
+Länge km g (S/V)
+
+Total km
+gewichtet
+
+23,96
+2,58
+
+2,66
+2,33
+
+5,01
+4,33
+
+183,99
+17,19
+
+28,99
+8,25
+2,68
+
+3,01
+3,30
+2,25
+
+4,55
+5,38
+4,27
+
+219,13
+71,60
+17,46
+
+66,46
+
+509,37
+1,96
+
+29,68
+
+2,09
+
+4,47
+
+194,71
+
+64,28
+
+3,12
+
+8,45
+
+743,28
+
+46,59
+
+2,27
+
+5,25
+
+350,12
+
+74,12
+10,57
+24,51
+
+2,01
+2,00
+2,14
+
+10,45
+12,53
+7,62
+
+923,715
+153,66
+239,31
+
+6,62
+4,30
+
+2,00
+2,00
+
+7,47
+8,71
+
+62,69
+46,10
+
+26,02
+
+2,00
+
+6,11
+
+286,69
+21
+
+4×g
+(T/H)
+
+211,12
+2924,69
+
+Fassung gemäss Ziff. I der V vom 19. Juni 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 2271).
+
+13
+
+725.116.21
+
+Verkehrswege
+
+Kanton Strasse Nr. Strassenstrecke
+
+Länge km g (S/V)
+
+4×g
+(T/H)
+
+Prozentualer Anteil
 LU
 
 2
@@ -1031,18 +1027,13 @@ LU
 
 2b
 
-Anschluss N 2 Luzern-Kriens/LuzernSüd–Luzern Pilatusplatz–Meggen–
-Ktsgr. Schwyz
-Anschluss N 2 Luzern-Zentrum–
-Anschluss H 2 Luzern Pilatusplatz
-Ktsgr. Bern–Dürrenbach–Ktsgr. Bern.
-Ktsgr. Bern–(Kröschenbrunnen)–
-Wissenbach–Wiggen–Wohlhusen–
-Werthenstein Langnauerbrücke
-(Anschluss Autostrasse)–Malters–
-Anschluss N 2 Emmen-Süd
-Ktsgr. Schwyz–Greppen–Weggis–
-Vitznau–Ktsgr. Schwyz
+Luzern-Kriens (N2)–LuzernPilatusplatz (H4)–Meggen–(SZ).
+Luzern-Zentrum (N2)–LuzernPilatusplatz (H2).
+(BE)–Dürrenbach–(BE)–(…)–(BE)–
+Wiggen–Schüpfheim–Wohlhusen–
+Werthenstein–Malters–Emmen-Süd
+(N2).
+(SZ)–Greppen–Weggis–Vitznau–(SZ).
 Prozentualer Anteil
 
 UR
@@ -1052,16 +1043,12 @@ UR
 17
 19
 
-Anschluss N 4 Flüelen–Altdorf –
-Anschluss N 2 Erstfeld
-Ktsgr. Bern–Färnigen–Anschluss N 2
-Wassen (Sustenpass)
-Ktsgr. Glarus–Klausenpass–
-Unterschächen–Anschluss H 2 Altdorf
-Ktsgr. Wallis–Tiefenbach–Anschluss
-N 2 Hospental (Furkapass).
-Anschluss N 2 Andermatt-Nord–Ktsgr.
-Graubünden (Oberalppass)
+Flüelen (N4)–Altdorf–Erstfeld (N2).
+(BE)–Färnigen–Wassen (N2).
+(GL)–Klausenpass–Unterschächen–
+Altdorf (H2).
+(VS)–Realp–Hospental (N2)–(…)–
+Andermatt-Nord (N2)–(GR).
 Prozentualer Anteil
 
 SZ
@@ -1070,113 +1057,93 @@ SZ
 8
 
 388
+2b
+371
+
+(LU)–Küssnacht–Küssnacht (N4).
+(SG)–Tuggen–(SG)–(…)–
+(SG)–Hurden–Pfäffikon (N3)–(…)–
+Schindellegi (N3)–Biberbrugg–
+Rothenthurm–Sattel–Chaltbach–
+Schwyz (N4).
+(ZH)–Schindellegi (H8).
+Küssnacht (H2)–(LU)–(…)–(LU)–
+Gersau–Brunnen-Nord (N4).
+Goldau (N4)–Steinerberg–Sattel (H8).
+Prozentualer Anteil
+
+OW
+
+374
+
+(NW)–Engelberg.
+Prozentualer Anteil
+
+NW
+
+374
+
+Stans-Süd (N2)–Wolfenschiessen–
+(OW).
+Prozentualer Anteil
+
+GL
+
+17
+
+Näfels (N17)–Glarus–Linthal–(UR).
+Prozentualer Anteil
 
 14
-
-Ktsgr. Luzern–Küssnacht –
-Anschluss N 4 Küssnacht
-Ktsgr. St.Gallen–Hurden–
-Anschluss N 3 Pfäffikon.
-Anschluss N 3 Schindellegi–
-Biberbrugg–Rothenthurm–Sattel–
-Chaltbach– Anschluss N 4 Schwyz
-Ktsgr. Zürich (Samstagern)–Anschluss
-H 8 Schindellegi
-
-Länge km g (S/V) 4xg (T/H)
 
 Total km
 gewichtet
 
-24,74
+11,24
+10,44
 
-2,30
+2,88
 
-7,59
+4,32
 
-244,66
+75,12
 
-6,69
+0,30
 
-2,00
-
-7,47
-
-63,35
-
-4,30
-
-2,00
-
-8,71
-
-46,10
-
-26,32
-
-2,00
-
-6,14
-
-214,19
-
-293,06
-
-3 015,22
-11.57
-
-10,76
-
-3,30
-
-4,31
-
-81,95
-
-0,94
-
-6,46
+3,18
 
 4,00
 
-9,78
+2,17
 
-48,76
-
-2,21
-
-5,50
-
-376,22
-
+48,51
 12,19
 
+2,36
 2,00
 
+5,45
 5,64
 
+378,80
 93,04
 
-72,64
+71,43
 
-560,98
-2.15
+549,12
+2,11
 
-8,42
+8,01
+18,40
 
-2,09
-
-4,83
-
-58,22
-
-18,65
-
+2,21
 2,00
 
-15,65
+4,71
+15,69
 
-329,13
+55,37
+325,57
 
 36,59
 
@@ -1186,93 +1153,100 @@ gewichtet
 
 530,82
 
-29,18
+29,01
 
 2,00
 
-15,64
+15,65
 
-514,62
+511,96
 
-92,83
+92,00
 
-1 432,79
-5.50
+1423,71
+5,47
 
-6,54
+6,25
 
-2,39
+2,77
 
-5,24
+5,29
 
-49,95
+50,41
 
-31,35
-
-2,57
-
-7,13
-
-304,01
-
+31,81
 2,49
 
-2,30
+2,65
+2,15
 
+7,41
 6,12
 
-20,96
+319,94
+20,59
 
-Verwendung der zweckgebundenen Mineralölsteuer im Strassenverkehr
+15,20
+11,47
+
+2,00
+2,00
+
+7,03
+5,25
+
+137,22
+83,15
+
+67,23
+9,30
+
+611,31
+2,35
+2,00
+
+8,53
+
+9,30
+
+10,56
+
+97,90
+0,38
+2,00
+
+4,33
+
+10,56
+36,38
+36,38
+
+97,90
+
+66,81
+66,81
+0,26
+
+2,47
+
+6,61
+
+330,29
+330,29
+1,27
+
+Verwendung der zweckgebundenen Mineralölsteuer im Strassenverkehr. V
 
 Kanton Strasse Nr. Strassenstrecke
-
-2b
-
-371
-
-Anschluss H 2 Küssnacht–Ktsgr.
-Luzern.
-Ktsgr. Luzern–Gersau–Anschluss N 4
-Brunnen-Nord
-Anschluss N 4 Goldau–Anschluss H 8
-Sattel
-Prozentualer Anteil
-
-OW
-
-374
-
-Ktsgr. Nidwalden–Engelberg
-Prozentualer Anteil
-
-NW
-
-374
-
-Anschluss N 2 Stans Süd–
-Wolfenschiessen–Ktsgr. Obwalden
-Prozentualer Anteil
-
-GL
-
-17
-
-Anschluss N 3 Niederurnen–
-Näfels–Glarus–Linthal–Ktsgr.
-Uri (Klausenpass)
-Prozentualer Anteil
 
 ZG
 
 4
 338
 
-Ktsgr. Zürich–Sihlbrugg–Walterswil–
-Anschluss Zimbel N 4a–Baar–
-Neufeld–Stadttunnel Zug
-Anschluss H 4 Sihlbrugg–Ktsgr.
-Zürich
+(ZH)–Sihlbrugg–Walterswil–Baar
+(N4)–(…)–Baar (N4)–Neufeld–Zug.
+Sihlbrugg (H4) – (ZH).
 Prozentualer Anteil
 
 FR
@@ -1283,124 +1257,107 @@ FR
 190
 505
 
-Ktsgr. Bern–Anschluss N 1 Kerzers
+(BE)–Kerzers (N1).
 Rive droite de la Sarine–Pont de la
-Poya–jonction N 12 Fribourg Nord1
-Jonction N 12 Bulle–Charmey–
-Jaun (FR)
-Jonction H 189 La Tour-de-Trême–
-Montbovon–frontière cantonale Vaud
-Jaun (FR)–Ktsgr. Bern (Jaunpass)
+Poya–Fribourg-Nord (N12).
+Bulle (N12)–Charmey–Jaun.
+La Tour-de-Trême (H189)–Montbovon
+–(VD).
+Jaun–(BE).
 Prozentualer Anteil
+
+SO
+
+2
+5
+5a
+
+Olten (H5)–(AG).
+Egerkingen (N2)–Hägendorf–Olten
+(H2)–(…)–Olten (H2)–Schönenwerd–
+Wöschnau–(AG).
+Solothurn-West (N5)–Kreisel Bielstrasse.
+Prozentualer Anteil
+
+BS
+
+320
+
+Rheinhafen–Neuhausstrasse–BaselKleinhüningen (N2).
+Prozentualer Anteil
+
+BL
+
+2
+18
+
+Liestal (N2)–Sissach (N2)–(…)–
+Sissach (N2)–Umfahrung Sissach.
+(JU)–Liesberg–Laufen–Aesch–Hagnau
+(N2).
+Prozentualer Anteil
+
+SH
+
+13
+332
+15
+
+Schaffhausen-Süd (N4)–(ZH)–(…)–
+(TG)–Stein a. Rhein–(TG).
+(D)–Ramsen–Hemishofen–(TG).
+(D)–Thayngen–Schaffhausen Nord
+(N4).
+Prozentualer Anteil
+
+Länge km g (S/V)
+
+8,79
+0,08
+
+3,34
+2,65
 
 725.116.21
 
-Länge km g (S/V) 4xg (T/H)
+4×g
+(T/H)
 
 Total km
 gewichtet
 
-15,32
-
-2,02
-
-7,00
-
-138,19
-
-11,63
-
-2,00
-
-5,29
-
-84,77
-
-67,33
-9,30
-
-597,88
-2.29
-2,00
-
-8,53
-
-9,30
-
-10,74
-
-97,90
-0.38
-2,00
-
-4,33
-
-10,74
-
-37,55
-
-97,90
-
-68,06
-68,06
-0.26
-
-2,25
-
-6,53
-
-37,55
-
-329,60
-329,60
-1.26
-
-9,46
-
-5,23
-
-5,75
-
-103,92
-
-0,08
-
-4,18
-
+5,81
 10,61
 
-1,15
+80,43
+1,10
 
-9,54
+8,87
 
-105,08
-0.40
+81,53
+0,31
 
-4,37
+3,12
 
-2,11
+2,0
 
-6,56
+4,92
 
-37,93
+21,60
 
-1,21
+2,24
+24,68
 
-2,54
+2,18
+2,08
 
-8,04
+14,32
+9,15
 
-12,76
+36,96
+277,30
 
-24,82
-
-2,57
-
-7,80
-
-257,25
-
-16,27
+16,28
 4,39
 
 2,00
@@ -1409,73 +1366,106 @@ gewichtet
 6,59
 12,71
 
-139,81
+139,88
 64,56
 
-51,06
+50,71
 
-512,31
-1.97
+540,30
+2,08
+
+0,89
+
+4,58
+
+4,01
+
+8,59
+
+20,52
+
+2,90
+
+4,97
+
+161,38
+
+1,69
+
+4,96
+
+15,10
+
+33,95
+
+23,10
+2,32
+
+202,95
+0,78
+2,11
+
+7,08
+
+2,32
+
+21,27
+21,27
+0,08
+
+12,27
+
+3,96
+
+13,54
+
+214,63
+
+28,96
+
+4,15
+
+7,39
+
+334,00
+
+41,22
+
+548,63
+2,11
+
+1,82
+4,72
+
+2,29
+2,00
+
+5,10
+4,58
+
+13,46
+31,01
+
+6,22
+
+3,79
+
+4,62
+
+52,31
+
+12,76
+
+96,78
+0,37
 
 15
 
 725.116.21
 
-Öffentliche Werke
+Verkehrswege
 
 Kanton Strasse Nr. Strassenstrecke
-
-SO
-
-2
-5
-5a
-
-Anschluss H 5 Olten–Ktsgr. Aargau
-(Aarburg)
-Anschluss N 2 Egerkingen–
-Hägendorf–Olten–Schönenwerd–
-Wöschnau–Ktsgr. Aargau
-Westtangente Solothurn (Verbindung
-N 5–abgelöste H 5)2
-Prozentualer Anteil
-
-BS
-
-320
-
-Rheinhafen–Neuhausstrasse–Anschluss
-N 2 Basel-Kleinhüningen
-Prozentualer Anteil
-
-BL
-
-2
-18
-
-Anschluss N 2 Liestal–Liestal–
-Anschluss N 2 Sissach–Umfahrung
-Sissach
-Frontière cantonale Jura–Liesberg–
-Laufen–Aesch–Anschluss N 2 Hagnau
-Prozentualer Anteil
-
-SH
-
-13
-
-332
-15
-
-Anschluss N 4 Schaffhausen-Süd–
-Ktsgr. Zürich.
-Ktsgr. Thurgau (Wagenhausen) –Stein
-a. Rhein–Ktsgr. Thurgau
-Landesgrenze Ramsen–Hemishofen–
-Ktsgr. Thurgau
-Landesgrenze–Thayngen–Anschluss
-N 4 Schaffhausen Nord
-Prozentualer Anteil
 
 AR
 
@@ -1483,348 +1473,199 @@ AR
 8
 447
 448
-
 462
 
-Ktsgr. St. Gallen (Gossau)–Anschluss
-H 8 Herisau
-Ktsgr. St. Gallen (Winkeln)–Herisau–
-Waldstatt–Ktsgr. St. Gallen
-Ktsgr. St. Gallen–Teufen–Anschluss
-H 448 (Gais)
-Ktsgr. St. Gallen–Schwägalp–
-Anschluss H 462 Urnäsch–Ktsgr.
-Appenzell i. Rh.
-Ktsgr. Appenzell i. Rh.–Anschluss
-H 447 (Gais)
-Anschluss H 448 Urnäsch–Anschluss
-H 8 Waldstatt
+(SG)–Herisau (H8).
+(SG)–Herisau–Waldstatt–(SG).
+(SG)–Teufen–Gais (H448).
+(SG)–Schwägalp–Urnäsch (H462)–
+(AI)–(…)–(AI)–Gais (H447).
+Urnäsch (H448)–Waldstatt (H8).
 Prozentualer Anteil
-
-16
-
-Länge km g (S/V) 4xg (T/H)
-
-Total km
-gewichtet
-
-0,88
-
-4,31
-
-4,01
-
-7,35
-
-20,85
-
-3,17
-
-4,32
-
-156,12
-
-0
-
-0
-
-0
-
-0
-
-21,74
-
-2,39
-
-163,47
-0.63
-2,00
-
-6,98
-
-2,39
-
-21,46
-21,46
-0.08
-
-13,12
-
-4,11
-
-9,65
-
-180,39
-
-30,85
-
-3,71
-
-7,21
-
-336,95
-
-43,96
-
-517,34
-1.98
-
-2,07
-
-2,67
-
-4,97
-
-15,83
-
-4,72
-
-2,00
-
-4,58
-
-31,01
-
-7,13
-
-2,78
-
-4,59
-
-52,55
-
-13,92
-
-99,39
-0.38
-
-1,36
-
-2,60
-
-5,77
-
-11,35
-
-11,28
-
-2,19
-
-6,46
-
-97,60
-
-11,14
-
-2,04
-
-8,74
-
-120,16
-
-12,94
-
-2,00
-
-8,96
-
-141,76
-
-6,23
-
-2,00
-
-6,88
-
-55,37
-
-42,95
-
-426,23
-1.64
-
-Verwendung der zweckgebundenen Mineralölsteuer im Strassenverkehr
-
-Kanton Strasse Nr. Strassenstrecke
 
 AI
 
 448
 
-Ktsgr. Appenzell a. Rh.–Gonten–
-Appenzell–Ktsgr. Appenzell a. Rh.
+(AR)–Gonten–Appenzell–(AR).
 Prozentualer Anteil
 
 SG
 
 8
 
+13
 16
-
 17
 470
 433
 447
 448
 
-Anschluss N1 St.Gallen-Winkeln–
-Ktsgr. Appenzell a. Rh. (Herisau).
-Ktsgr. Appenzell a. Rh.–St. Peterzell–
-Anschluss H 16 Lichtensteig.
-Anschluss H 16 Wattwil–Neuhaus–
-Anschluss N3 Zubringer Schmerikon.
-Anschluss Eschenbach–Rapperswil–
-Ktsgr. Schwyz
-Anschluss N 1 Wil–Ktsgr. Thurgau.
-Ktsgr. Thurgau–Bütschwil–
-Lichtensteig–Neu St. Johann–
-Wildhaus–Gams–Buchs–Anschluss
-N 13–Landesgrenze
-Ktsgr. Zürich (Feldbach)–Kempraten–
-Jona–Anschluss H 8 Jona
-Anschluss N 1 Gossau–Ktsgr.
-Appenzell a. Rh.
-Anschluss H 16 Gams–Anschluss
-N 13 Haag–Landesgrenze
-Anschluss N 1 St. GallenKreuzbleiche–Ktsgr.
-Appenzell a. Rh. (Liebegg)
-Anschluss H 16 Neu St. Johann–
-Rietbad–Ktsgr. Appenzell a. Rh.
-(Schwägalp)
+St. Gallen-Winkeln (N1)–(AR)–(…)–
+(AR)–St. Peterzell–Lichtensteig
+(H16)–(…)–(H16)–Neuhaus–
+Eschenbach–(…)–Reichenburg (N3)–
+(SZ)–(…)–(SZ)–Schmerikon–Jona
+(H8)–Rapperswil–(SZ).
+(TG)–Meggenhus (N1).
+Wil (N1)–(TG)–(…)–(TG)–Bütschwil
+–Lichtensteig–Neu St. Johann–
+Wildhaus–Gams– Buchs–Buchs (N13).
+(ZH)–Kempraten–Jona–Jona (H8).
+Gossau (N1)–(AR).
+Gams (H16)–Haag (N13)–(FL).
+St. Gallen-Kreuzbleiche (N1)–(AR).
+Neu St. Johann (H16)–Rietbad–(AR).
 Prozentualer Anteil
 
 GR
 
 3
-
 19
 27
 28
-
 29
 416
+417
 
-Anschluss N 13 Chur Süd–Anschluss
-abgelöste H 3 Chur Rosenhügel–
-Lenzerheide–Tiefencastel–Julierpass–
-Silvaplana–Malojapass–Castasegna–
-Confine nazionale
-Ktsgr. Uri (Oberalppass)–Disentis–
-Flims–Anschluss N 13 Reichenau
-Anschluss H 3 Silvaplana–Punt Muragl
-–Samedan–Zernez–Martina–
-Landesgrenze
-Klosters (Autoverlad)–Davos–
-Flüelapass–Anschluss H 27 Susch.
-Anschluss H 27 Zernez–Ofenpass–
-Müstair–Landesgrenze
-Anschluss H 27 (Punt Muragl)–Passo
-del Bernina–Poschiavo–Campocologno
-–Confine nazionale
-Anschluss H 19 Disentis–
-Lukmanierpass–Ktsgr. Tessin
+Chur-Süd (N13)–Lenzerheide–
+Tiefencastel–Julierpass–Silvaplana–
+Malojapass–Castasegna–(I).
+(UR)–Disentis–Flims–Reichenau
+(N13).
+Silvaplana (H3)–Punt Muragl–
+Samedan–Zernez–Martina–(A).
+Klosters–Davos–Flüelapass–Susch
+(H27)–(…)–Zernez (H27)–Ofenpass–
+Müstair–(I).
+Punt Muragl (H27)–Passo del Bernina–
+Poschiavo–Campocologno–(I).
+Disentis (H19)–Lukmanierpass–(TI).
+Thusis-Süd (N13)–Sils i. D–
+Alvaschein–Tiefencastel (H3)–(…)–
+Wiesen–Davos (H28).
+Prozentualer Anteil
 
-725.116.21
+16
 
-Länge km g (S/V) 4xg (T/H)
+Länge km g (S/V)
 
+4×g
+(T/H)
+
+Total km
+gewichtet
+
+1,36
+11,28
+11,14
+
+2,43
+2,25
+2,18
+
+5,77
+6,46
+8,74
+
+11,11
+98,30
+120,48
+
+12,94
+6,23
+
+2,00
+2,00
+
+8,96
+6,88
+
+141,76
+55,37
+
+42,95
 13,25
 
+427,02
+1,64
 2,00
 
 7,00
 
 13,25
 
-Total km
-gewichtet
-
 119,25
 119,25
-0.46
+0,46
 
-44,68
+46,97
+2,60
 
-2,98
+2,68
+4,97
 
-7,15
+7,10
+6,36
 
-452,89
+459,64
+29,50
 
-65,94
-
-2,17
-
-7,21
-
-618,19
-
+65,34
 7,61
-
-3,58
-
-6,90
-
-79,68
-
-3,89
-
-2,86
-
-4,93
-
-30,29
-
-4,44
-
-2,00
-
-4,84
-
-30,36
-
-2,56
-
-2,11
-
-5,89
-
-20,45
-
+3,36
+3,97
+2,29
 10,61
 
+2,22
+2,93
+2,52
+2,00
+2,20
 2,00
 
+7,20
+6,90
+5,03
+4,38
+6,03
 8,87
 
+615,71
+74,78
+25,33
+25,36
+18,82
 115,25
 
-139,71
+142,74
 
-1 347,11
-5.17
+1364,39
+5,24
 
-105,33
+106,36
 
-2,00
+2,01
 
-13,17
+13,24
 
-1598,01
+1622,14
 
-71,85
+71,71
 
-2,00
+2,01
 
-11,70
+11,69
 
-984,40
+982,07
 
-89,39
+88,34
 
-2,03
+2,05
 
-14,06
+14,05
 
 1438,73
 
@@ -1837,36 +1678,33 @@ gewichtet
 1275,44
 
 49,62
-
-2,01
-
-12,84
-
-736,75
-
 19,96
 
 2,00
+2,00
 
+12,84
 16,05
 
+736,48
 360,38
 
-17
+44,83
 
-725.116.21
+2,00
 
-Öffentliche Werke
+14,37
+
+733,68
+
+455,12
+
+7132,06
+27,42
+
+Verwendung der zweckgebundenen Mineralölsteuer im Strassenverkehr. V
 
 Kanton Strasse Nr. Strassenstrecke
-
-417
-
-Anschluss N 13 Thusis-Süd–Sils i. D–
-Alvaschein–Anschluss H 3 Tiefencastel (Schinstrasse).
-Anschluss H 3 Tiefencastel–Wiesen–
-Anschluss H 28 Davos (Landwasserstrasse)
-Prozentualer Anteil
 
 AG
 
@@ -1874,26 +1712,19 @@ AG
 2
 5
 7
-
 24
 295
 
-Ktsgr. Bern–Murgenthal–Anschluss
-N 1 Rothrist
-Ktsgr. Solothurn–Aarburg–Anschluss
-N 1 Rothrist
-Ktsgr. Solothurn (Wöschnau)–Aarau–
-Brugg–Untersiggenthal (Stilli)–
-Döttingen–Landesgrenze Koblenz
-Anschluss N 3 Eiken–Laufenburg–
-Anschluss H 5 Koblenz. Anschluss H 5
-Koblenz–Zurzach–Kaiserstuhl–Ktsgr.
-Zürich
-Anschluss N 1 Aarau-West–
-Unterentfelden–Anschluss H 5 Aarau
-Abzweigung H 5 Station Siggenthal–
-Untersiggenthal–Baden–Anschluss N 1
-Neuenhof
+(BE)–Murgenthal–Rothrist (N1).
+(SO)–Aarburg–Rothrist (N1).
+(SO)–Aarau–Rohr–Aarau-Ost (N1)–
+Brugg–Untersiggenthal–Döttingen–
+(D).
+Eiken (N3)–Laufenburg–Koblenz (H5)
+–(…)–Koblenz (H5)–Zurzach–Kaiserstuhl–(ZH).
+Aarau-West (N1)–Unterentfelden–
+Aarau (H5).
+Station Siggenthal (H5)–Untersiggenthal–Baden–Neuenhof (N1).
 Prozentualer Anteil
 
 TG
@@ -1905,20 +1736,14 @@ TG
 332
 474
 
-Ktsgr. Zürich–Neuparadies–
-Diessenhofen–Rheinklingen–
-Wagenhausen–Ktsgr. Schaffhausen.
-Ktsgr. Schaffhausen–Eschenz–Steckborn–
-Kreuzlingen–Romanshorn–Anschluss N 1
-Zubringer Wiedehorn
-Anschluss N 7 Grüneck–Weinfelden–
-Sulgen–Anschluss H 474 Amriswil
-Ktsgr. St.Gallen (Wil)–Rickenbach–
-Ktsgr. St. Gallen
-Ktsgr. Schaffhausen (Hemishofen)–
-Anschluss H 13 Wagenhausen
-Anschluss H 14 Amriswil–Anschluss
-N 1 Zubringer Arbon-West
+(ZH)–Neuparadies–Diessenhofen–
+Rheinklingen–Wagenhausen–(SH)–
+(…) –(SH)–Eschenz–Steckborn–Kreuzlingen–Romanshorn–Arbon-West–(SG).
+Grüneck (N7)–Weinfelden–Sulgen–
+Amriswil (H474).
+(SG)–Rickenbach–(SG).
+(SH)–Wagenhausen (H13).
+Amriswil (H14)–Arbon-West (H13).
 Prozentualer Anteil
 
 TI
@@ -1927,183 +1752,188 @@ TI
 394
 398
 399
-
-18
-
-Biforcazione H 405/406 (Bivio di
-Quartino)–Locarno–Brissago–Confine
-nazionale Valmara
-Confine nazionale Gaggiolo–Stabio Est
-Confine nazionale Ponte Tresa–
-raccordo H 399 Agno
-Raccordo H 398 Agno–raccordo N 2
-Lugano Nord–Lugano (Cassarate)3
-
-Länge km g (S/V) 4xg (T/H)
-
-45,06
-
-2,00
-
-14,36
-
-455,51
-
-Total km
-gewichtet
-
-736,99
-7 130,71
-27.35
-
-8,05
-
-2,46
-
-4,18
-
-53,38
-
-3,63
-
-4,61
-
-4,53
-
-33,15
-
-38,63
-
-3,32
-
-4,81
-
-313,82
-
-40,10
-
-2,02
-
-5,21
-
-289,71
-
-6,63
-
-3,97
-
-4,43
-
-55,75
-
-10,82
-
-3,07
-
-4,82
-
-85,36
-
-107,85
-
-831,17
-3.19
-
-63,86
-
-2,05
-
-4,17
-
-397,04
-
-25,08
-
-2,43
-
-4,11
-
-164,12
-
-0,59
-
-4,18
-
-7,29
-
-6,78
-
-0,94
-
-2,00
-
-7,21
-
-8,61
-
-7,96
-
-2,00
-
-4,27
-
-49,96
-
-98,43
-
-626,51
-2.40
-
-22,03
-3,20
-
-3,87
-2,54
-
-13,14
-4,07
-
-374,79
-21,11
-
-4,88
-
-4,89
-
-5,69
-
-51,64
-
-4,72
-
-3,16
-
-4,86
-
-37,87
-
-Verwendung der zweckgebundenen Mineralölsteuer im Strassenverkehr
-
-Kanton Strasse Nr. Strassenstrecke
-
 405
 406
 416
 560
 
-Confine nazionale–Dirinella–Gerra–
-Gambarogno–raccordo H 13/406
-(Bivio di Quartino)
-Biforcazione H 13/405 (Bivio di
-Quartino)–Cadenazzo–raccordo N 2
-Bellinzona Sud
-Confine cantonale coi Grigioni–
-Passo del Lucomagno–Olivone–
-raccordo N 2 Biasca
-Confine nazionale–Camedo–Intragna–
-Tegna–raccordo H 13 Locarno
-(Centovalli)
+Bivio di Quartino (H405/406)–
+Locarno –Brissago–(I).
+(I)–Stabio Est.
+(I)–Agno (H399).
+Agno (H398)–Lugano Nord (N2)–
+(…)–Lugano Nord (N2)–Lugano
+(Cassarate).
+(I)–Dirinella–Gerra–Gambarogno–
+Bivio di Quartino (H13/406).
+Bivio di Quartino (H13/405)–
+Cadenazzo–Bellinzona Sud (N2).
+(GR)–Passo del Lucomagno–Olivone–
+Biasca (N2).
+(I)–Camedo–Intragna–Tegna–Ascona
+(N13).
 Prozentualer Anteil
+
+Länge km g (S/V)
+
+725.116.21
+
+4×g
+(T/H)
+
+Total km
+gewichtet
+
+7,83
+3,46
+
+2,42
+4,39
+
+4,18
+11,68
+
+51,67
+55,59
+
+38,63
+
+3,35
+
+4,81
+
+314,94
+
+39,92
+
+2,07
+
+5,21
+
+290,67
+
+6,35
+
+3,79
+
+4,45
+
+52,34
+
+10,02
+
+3,01
+
+4,88
+
+79,04
+
+106,20
+
+844,24
+3,25
+
+68,05
+
+2,24
+
+4,29
+
+444,14
+
+24,24
+0,59
+0,94
+7,96
+
+2,67
+3,99
+2,00
+2,44
+
+4,11
+7,29
+7,21
+4,27
+
+164,34
+6,67
+8,61
+53,42
+
+101,78
+
+677,19
+2,60
+
+22,03
+3,04
+4,88
+
+3,68
+3,43
+4,59
+
+13,14
+4,07
+5,69
+
+370,56
+22,78
+50,17
+
+7,31
+
+3,20
+
+11,57
+
+107,86
+
+12,48
+
+2,00
+
+6,22
+
+102,62
+
+7,61
+
+5,01
+
+4,02
+
+68,74
+
+41,06
+
+2,00
+
+9,72
+
+481,43
+
+18,37
+
+2,12
+
+8,74
+
+199,64
+
+116,78
+
+1403,81
+5,40
+
+17
+
+725.116.21
+
+Verkehrswege
+
+Kanton Strasse Nr. Strassenstrecke
 
 VD
 
@@ -2113,20 +1943,19 @@ VD
 144
 190
 123
+181
 
-Jonction N 9 Lausanne-Vennes–
-Payerne–jonction N 1 Payerne
-Jonction N 9 Aigle–Le Sépey–Col des
-Mosses–Château-d’Oex–Rougemont–
-frontière cantonale Berne
-Frontière cantonale Valais (St-Triphon)
-–jonction N 9 St-Triphon
-Jonction N 9 Villeneuve–Noville–
-Chessel–frontière cantonale Valais
-Frontière cantonale Fribourg–
-Rossinière–jonction H 11 Châteaud’Oex
-Jonction N 1 Nyon–St-Cergue–
-La Cure–frontière nationale
+Lausanne-Vennes (N9)–Payerne
+(H181).
+Aigle (N9)–Le Sépey–Col des Mosses–
+Château-d’Oex–Rougemont–(BE).
+(VS)–St-Triphon (N9).
+Villeneuve (N9)–(VS).
+(FR)–Rossinière–Château-d’Oex
+(H11).
+Nyon (N1)–St-Cergue–
+La Cure–(F).
+Payerne (H1)–Payerne (N1).
 Prozentualer Anteil
 
 VS
@@ -2140,218 +1969,38 @@ VS
 203
 206a
 212
-
-Ktsgr. Bern (Grimselpass)–Anschluss
-H 19 Gletsch
-Anschluss N 9 Brig–Münster (Goms)–
-Gletsch–Ktsgr. Uri (Furkapass)
-Frontière nationale St-Gingolph–
-Bouveret–jonction H 144.
-Jonction H 201 Monthey–frontière
-cantonale Vaud (St-Triphon).
-Jonction N 9 Martigny–Sembrancher–
-Orsières–Col du Grand-St-Bernard–
-frontière nationale.
-Frontière cantonale Vaud–Jonction
-H 21
-Frontière nationale (Col de Morgins)–
-jonction H 21 Monthey
-Jonction H 21 Martigny–La Forclaz–
-Trient–frontière nationale
-Déviation Sion Est–La Muraz
-Anschluss N 9 Visp-West–
-Stalden/Illas–Saas Grund
-
-725.116.21
-
-Länge km g (S/V) 4xg (T/H)
-
-Total km
-gewichtet
-
-12,48
-
-2,00
-
-6,22
-
-102,67
-
-8,00
-
-5,27
-
-4,11
-
-75,04
-
-41,55
-
-2,00
-
-9,73
-
-487,18
-
-18,37
-
-2,12
-
-8,74
-
-199,62
-
-115,23
-
-1 349,91
-5.18
-
-42,71
-
-2,09
-
-5,44
-
-321,71
-
-44,46
-
-2,04
-
-11,00
-
-579,58
-
-0,54
-
-3,71
-
-5,96
-
-5,21
-
-6,72
-
-2,18
-
-4,06
-
-41,98
-
-8,92
-
-2,00
-
-9,00
-
-98,14
-
-19,25
-
-2,01
-
-8,20
-
-196,59
-
-122,60
-
-1 243,21
-4.77
-
-6,02
-
-2,00
-
-16,43
-
-110,87
-
-59,64
-
-2,00
-
-12,75
-
-879,75
-
-55.97
-
-2.03
-
-11.57
-
-761.44
-
-0,13
-
-2,00
-
-11,20
-
-1,71
-
-18.37
-
-2.07
-
-10.62
-
-233.12
-
-21,54
-3,80
-
-2,00
-2,71
-
-13,26
-11,76
-
-328,77
-55,00
-
-24,04
-
-2,00
-
-14,20
-
-389,37
-
-19
-
-725.116.21
-
-Öffentliche Werke
-
-Kanton Strasse Nr. Strassenstrecke
-
 213
 509
 
-Anschluss H 212 (Stalden/Illas)–Täsch
-Anschluss N 9 Gampel–Goppenstein
-(Autoverlad)
+(BE)–Gletsch (H19).
+Brig-Glis (N9)–Fiesch–Münster–
+Gletsch–(UR).
+(F)–Bouveret–Les Evouettes (H144)–
+(…)–Monthey (H201)–(VD)–(…)–
+Martigny-Expo (N9)–Sembrancher–
+Orsières–Col du Grand-St-Bernard–
+(F).
+(VD)–Les Evouettes (H21).
+Pas de Morgins (F)–Monthey (H21).
+Martigny (H21)–La Forclaz–Trient–
+(F).
+Sion Est (N9)–La Muraz.
+Visp-West (N9)–Stalden–Saas Grund.
+Stalden (H212)–Täsch.
+Gampel (N9)–Goppenstein.
 Prozentualer Anteil
 
 NE
 
 10
-
 18
 20
 
-Frontière nationale–Les Verrières–
-Fleurier–Rochefort–jonction H 20
-Neuchâtel-Vauseyon.
-Jonction N 5 Thielle–frontière
-cantonale Berne
-Jonction H 20 La Chaux-de-Fonds–
-frontière cantonale Berne (La Cibourg)
-Frontière nationale–Col des Roches–
-Le Locle–La Chaux-de-Fonds–Vue des
-Alpes–jonction N 5 Neuchâtel-Centre.
+(F)–Les Verrières–Fleurier–Rochefort–
+Neuchâtel-Vauseyon (H20)–(…)–
+Thielle (N5)–(BE).
+La Chaux-de-Fonds (N20)–(BE).
+(F)–Col des Roches–Le Locle–La Chauxde-Fonds–Neuchâtel-Vauseyon (H20)
 Prozentualer Anteil
 
 GE
@@ -2361,153 +2010,247 @@ GE
 106
 111
 
-Frontière nationale–Meyrin–jonction
-H 105/106 Genève-Cornavin
-Jonction H 101/106 Genève-Cornavin–
-Vésenaz–La Pallanterie–Maisons
-Neuves–frontière nationale
-Jonction H 101/105 Genève-Cornavin–
-Grand-Saconnex–frontière nationale
-Jonction N 1a la Praille (Plan-lesOuates)–Carouge–Pont d’Arve –
-Florissant–Thônex–frontière nationale
+(F)–Meyrin (N1)–(…)–Meyrin (N1)–
+Genève-Cornavin (H105/106).
+Genève-Cornavin (H101/106)–Vésenaz
+–La Pallanterie–Maisons Neuves–(F).
+Genève-Cornavin (H101/105)–Aéroport (N1)–(…)–Aéroport (N1)–(F).
+La Praille (N1)–Carouge–Pont d’Arve–
+Florissant–Thônex–(F).
 Prozentualer Anteil
+
+18
+
+Länge km g (S/V)
+
+4×g
+(T/H)
+
+Total km
+gewichtet
+
+38,08
+
+2,21
+
+5,35
+
+287,78
+
+44,27
+0,25
+4,64
+
+2,02
+3,83
+2,06
+
+11,03
+8,28
+7,16
+
+577,50
+2,99
+42,74
+
+8,92
+
+2,00
+
+9,00
+
+98,14
+
+19,13
+4,08
+
+2,00
+2,06
+
+8,21
+5,99
+
+195,21
+32,81
+
+119,35
+
+1237,17
+4,76
+
+6,02
+
+2,00
+
+16,43
+
+110,87
+
+51,92
+
+2,00
+
+12,07
+
+737,06
+
+53,21
+0,32
+18,37
+
+2,13
+2,00
+2,14
+
+11,87
+20,46
+10,64
+
+744,97
+7,18
+234,68
+
+21,54
+3,41
+19,14
+21,18
+10,38
+
+2,00
+2,14
+2,00
+2,00
+2,01
+
+13,26
+12,25
+13,01
+13,53
+14,60
+
+328,77
+49,09
+287,29
+328,96
+172,32
+
+211,70
+
+3134,58
+12,05
+
+39,23
+6,78
+
+2,07
+2,06
+
+7,80
+8,98
+
+387,10
+74,85
+
+27,11
+
+3,89
+
+13,42
+
+469,03
+
+73,12
+
+930,97
+3,58
+
+7,45
+
+5,73
+
+6,03
+
+87,68
+
+11,72
+
+3,91
+
+5,40
+
+109,13
+
+5,47
+
+3,12
+
+6,17
+
+50,79
+
+7,62
+
+3,36
+
+5,63
+
+68,55
+
+32,26
+
+316,15
+1,22
+
+Verwendung der zweckgebundenen Mineralölsteuer im Strassenverkehr. V
+
+Kanton Strasse Nr. Strassenstrecke
 
 JU
 
 18
 
-Frontière cantonale Berne (Les Rochat)
-–Saignelégier–jonction N 16 Glovelier.
-Jonction N 16 Delémont-Est–
-Soyhières–frontière cantonale Bâle
-Campagne
+(BE)–Saignelégier–Glovelier (N16)–
+(…)–Delémont-Est (N16)–Soyhières–
+(BL).
 Prozentualer Anteil
 
 CH
-1
-2
-3
-
-20
 
 Total
 
-Länge km g (S/V) 4xg (T/H)
+Länge km g (S/V)
+
+42,90
+
+2,07
+
+725.116.21
+
+4×g
+(T/H)
 
 Total km
 gewichtet
 
-21,09
+7,76
 
-2,00
+421,70
 
-12,38
+42,90
 
-303,35
+421,70
+1,62
 
-10,91
+2237,17
 
-2,00
+26 013,17
 
-14,71
-
-182,23
-
-221,50
-
-3 245,61
-12.45
-
-39,78
-
-2,06
-
-7,40
-
-376,27
-
-6,78
-
-2,00
-
-8,98
-
-74,44
-
-28,10
-
-3,44
-
-13,52
-
-476,38
-
-74,65
-
-927,10
-3.56
-
-7,75
-
-6,00
-
-4,77
-
-83,54
-
-11,72
-
-4,01
-
-4,57
-
-100,57
-
-5,91
-
-3,84
-
-6,21
-
-59,38
-
-7,64
-
-3,88
-
-5,62
-
-72,66
-
-33,02
-
-43,47
-
-316,15
-1.21
-
-2,02
-
-7,72
-
-423,51
-
-43,47
-
-423,51
-1.62
-
-2261,64
-
-26 067,77
-
-Strecke Rive droite de la Sarine–Pont de la Poya noch nicht in Betrieb
-ganze Strecke noch nicht in Betrieb
-Strecke Lugano Nord–Lugano (Cassarate) noch nicht in Betrieb
-
-Verwendung der zweckgebundenen Mineralölsteuer im Strassenverkehr
+19
 
 725.116.21
+
+Verkehrswege
+
 Anhang 3
 (Art. 18)
 
@@ -2528,12 +2271,11 @@ Wallis
 Neuenburg
 Jura
 
-21
+20
+
+Verwendung der zweckgebundenen Mineralölsteuer im Strassenverkehr. V
 
 725.116.21
-
-Öffentliche Werke
-
 Anhang 4
 (Art. 19)
 
@@ -2551,11 +2293,14 @@ Hochfelden, Höri, Hüntwangen, Kloten, Lufingen, Nürensdorf, Opfikon, Rafz,
 Rorbas, Wallisellen, Wasterkingen, Wil (ZH), Winkel, Boppelsen, Buchs (ZH),
 Dällikon, Dänikon, Dielsdorf, Hüttikon, Neerach, Niederglatt, Niederhasli, Niederweningen, Oberglatt, Oberweningen, Otelfingen, Regensberg, Regensdorf, Rümlang, Schleinikon, Schöfflisdorf, Stadel, Steinmaur, Weiach, Bubikon, Gossau (ZH),
 Grüningen, Seegräben, Adliswil, Horgen, Kilchberg (ZH), Langnau am Albis,
-Oberrieden, Richterswil, Rüschlikon, Thalwil, Wädenswil, Erlenbach (ZH), Herrliberg, Hombrechtikon, Küsnacht (ZH), Männedorf, Meilen, Oetwil am See, Stäfa,
-Uetikon am See, Zumikon, Zollikon, Fehraltorf, Illnau-Effretikon, Kyburg, Lindau,
-Russikon, Dübendorf, Egg, Fällanden, Greifensee, Maur, Mönchaltorf, Schwerzenbach, Uster, Volketswil, Wangen-Brüttisellen, Brütten, Aesch (ZH), Birmensdorf
-(ZH), Dietikon, Geroldswil, Oberengstringen, Oetwil an der Limmat, Schlieren,
-Uitikon, Unterengstringen, Urdorf, Weiningen (ZH), Zürich, Feusisberg, Freienbach, Wollerau, Bellikon, Bergdietikon, Killwangen, Neuenhof, Remetschwil,
+Oberrieden, Richterswil, Rüschlikon, Thalwil, Wädenswil, Erlenbach (ZH),
+Herrliberg, Hombrechtikon, Küsnacht (ZH), Männedorf, Meilen, Oetwil am See,
+Stäfa, Uetikon am See, Zumikon, Zollikon, Fehraltorf, Illnau-Effretikon, Kyburg,
+Lindau, Russikon, Dübendorf, Egg, Fällanden, Greifensee, Maur, Mönchaltorf,
+Schwerzenbach, Uster, Volketswil, Wangen-Brüttisellen, Brütten, Aesch (ZH),
+Birmensdorf (ZH), Dietikon, Geroldswil, Oberengstringen, Oetwil an der Limmat,
+Schlieren, Uitikon, Unterengstringen, Urdorf, Weiningen (ZH), Zürich, Feusisberg,
+Freienbach, Wollerau, Bellikon, Bergdietikon, Killwangen, Neuenhof, Remetschwil,
 Spreitenbach, Würenlos, Ehrendingen, Arni (AG), Berikon, Bremgarten (AG),
 Eggenwil, Fischbach-Göslikon, Hermetschwil-Staffeln, Jonen, Oberlunkhofen,
 Oberwil-Lieli, Rudolfstetten-Friedlisberg, Unterlunkhofen, Widen, Zufikon, Islisberg, Rottenschwil, Kaiserstuhl
@@ -2565,11 +2310,11 @@ Mattstetten, Moosseedorf, Münchenbuchsee, Schalunen, Urtenen-Schönbühl, Gross
 Wichtrach, Frauenkappelen, Laupen, Neuenegg, Belp, Kaufdorf, Kehrsatz, Toffen,
 Bösingen, Schmitten (FR), Wünnewil-Flamatt
 
-22
-
-Verwendung der zweckgebundenen Mineralölsteuer im Strassenverkehr
+21
 
 725.116.21
+
+Verkehrswege
 
 Biel/Bienne
 Gemeinden: Biel/Bienne, Evilard, Busswil bei Büren, Pieterlen, Plagne, Vauffelin,
@@ -2580,7 +2325,8 @@ Interlaken
 Gemeinden: Bönigen, Gsteigwiler, Interlaken, Matten bei Interlaken, Ringgenberg
 (BE), Unterseen, Wilderswil
 Thun
-Gemeinden: Spiez, Seftigen, Uttigen, Heimberg, Hilterfingen, Oberhofen am Thunersee, Steffisburg, Thierachern, Thun, Uetendorf
+Gemeinden: Spiez, Seftigen, Uttigen, Heimberg, Hilterfingen, Oberhofen am
+Thunersee, Steffisburg, Thierachern, Thun, Uetendorf
 Luzern
 Gemeinden: Emmen, Rothenburg, Adligenswil, Buchrain, Dierikon, Ebikon, Gisikon, Honau, Horw, Kriens, Littau, Luzern, Meggen, Root, Udligenswil, Küssnacht
 (SZ), Hergiswil (NW)
@@ -2598,16 +2344,17 @@ Unterägeri, Walchwil, Zug
 Bulle
 Gemeinden: Bulle, Echarlens, Marsens, Morlon, Le Pâquier (FR), Riaz, Vuadens
 
-23
+22
+
+Verwendung der zweckgebundenen Mineralölsteuer im Strassenverkehr. V
 
 725.116.21
 
-Öffentliche Werke
-
 Freiburg
-Gemeinden: Arconciel, Avry, Belfaux, Corminboeuf, Corpataux-Magnedens, Cottens (FR), Ependes (FR), Farvagny, Ferpicloz, Freiburg, Givisiez, Granges-Paccot,
-Grolley, Marly, Matran, Neyruz (FR), Le Mouret, Rossens (FR), Senèdes, Villarssur-Glâne, Villarsel-sur-Marly, Hauterive (FR), La Brillaz, La Sonnaz, Courtepin,
-Misery-Courtion, Düdingen, Giffers, Tafers, Tentlingen
+Gemeinden: Arconciel, Avry, Belfaux, Corminboeuf, Corpataux-Magnedens,
+Cottens (FR), Ependes (FR), Farvagny, Ferpicloz, Freiburg, Givisiez, GrangesPaccot, Grolley, Marly, Matran, Neyruz (FR), Le Mouret, Rossens (FR), Senèdes,
+Villars-sur-Glâne, Villarsel-sur-Marly, Hauterive (FR), La Brillaz, La Sonnaz,
+Courtepin, Misery-Courtion, Düdingen, Giffers, Tafers, Tentlingen
 Grenchen
 Gemeinden: Lengnau (BE), Bettlach, Grenchen
 Olten–Zofingen
@@ -2636,11 +2383,11 @@ Hasel, Wittlingen, Lörrach, Maulburg, Schallbach, Wittlingen, Rümmingen,
 Fischingen, Binzen, Eimeldingen, Weil am Rhein, Rheinfelden (Baden), Inzlingen,
 Grenzach-Wyhlen, Kembs
 
-24
-
-Verwendung der zweckgebundenen Mineralölsteuer im Strassenverkehr
+23
 
 725.116.21
+
+Verkehrswege
 
 Schaffhausen
 Gemeinden: Dachsen, Feuerthalen, Flurlingen, Laufen-Uhwiesen, Löhningen, Büttenhardt, Dörflingen, Lohn (SH), Stetten (SH), Thayngen, Beringen, Neuhausen am
@@ -2670,13 +2417,15 @@ Gemeinden: Bonaduz, Domat/Ems, Rhäzüns, Felsberg, Tamins, Trin, Chur, Malix,
 Haldenstein, Igis, Mastrils, Trimmis, Untervaz, Zizers, Malans
 Aarau
 Gemeinden: Niedergösgen, Erlinsbach (SO), Eppenberg-Wöschnau, Gretzenbach,
-Schönenwerd, Aarau, Biberstein, Buchs (AG), Erlinsbach (AG), Gränichen, Hirschthal, Küttigen, Muhen, Oberentfelden, Rohr (AG), Suhr, Unterentfelden, Schöftland
+Schönenwerd, Aarau, Biberstein, Buchs (AG), Erlinsbach (AG), Gränichen,
+Hirschthal, Küttigen, Muhen, Oberentfelden, Rohr (AG), Suhr, Unterentfelden,
+Schöftland
 
-25
+24
+
+Verwendung der zweckgebundenen Mineralölsteuer im Strassenverkehr. V
 
 725.116.21
-
-Öffentliche Werke
 
 Baden–Brugg
 Gemeinden: Baden, Birmenstorf (AG), Ennetbaden, Fislisbach, Freienwil, Gebenstorf, Mellingen, Niederrohrdorf, Oberrohrdorf, Obersiggenthal, Turgi, Untersiggenthal, Wettingen, Würenlingen, Birr, Birrhard, Brugg, Hausen (AG), Lupfig, Mülligen, Riniken, Umiken, Windisch
@@ -2705,11 +2454,11 @@ Gemeinden: Ascona, Brione sopra Minusio, Cavigliano, Cugnasco, Gerra
 Muralto, Orselina, Ronco sopra Ascona, Tegna, Tenero-Contra, Verscio, Avegno,
 Gordevio, Maggia
 
-26
-
-Verwendung der zweckgebundenen Mineralölsteuer im Strassenverkehr
+25
 
 725.116.21
+
+Verkehrswege
 
 Lugano
 Gemeinden: Agno, Aranno, Barbengo, Bedano, Bedigliora, Bioggio, Bissone,
@@ -2733,8 +2482,7 @@ Montorfano, Villa Guardia, Beregazzo con Figliaro, Capiago Intimiano, Lurate
 Caccivio, Grandate, Casnate con Bernate, Senna Comasco, Luisago, Oltrona di San
 Mamette, Bulgarograsso, Cassina Rizzardi, Fino Mornasco, Brienno
 Lausanne
-Gemeinden: Aubonne, Boussens, Cossonay, Daillens, Mex (VD), Penthalaz,
-Penthaz, Sullens, Vufflens-la-Ville, Assens, Bioley-Orjulaz, Bottens, Bretigny-surMorrens, Cugy (VD), Echallens, Etagnières, Froideville, Malapalud, Morrens (VD),
+Gemeinden: Aubonne, Boussens, Cossonay, Daillens, Mex (VD), Penthalaz, Penthaz, Sullens, Vufflens-la-Ville, Assens, Bioley-Orjulaz, Bottens, Bretigny-surMorrens, Cugy (VD), Echallens, Etagnières, Froideville, Malapalud, Morrens (VD),
 Poliez-le-Grand, Saint-Barthélemy (VD), Villars-Tiercelin, Belmont-sur-Lausanne,
 Cheseaux-sur-Lausanne, Crissier, Epalinges, Jouxtens-Mézery, Lausanne, Le Montsur-Lausanne, Paudex, Prilly, Pully, Renens (VD), Romanel-sur-Lausanne, Cully,
 Grandvaux, Lutry, Savigny, Villette (Lavaux), Aclens, Bremblens, Buchillon, Bussigny-près-Lausanne, Bussy-Chardonney, Chavannes-près-Renens, Chigny, Denens,
@@ -2744,11 +2492,11 @@ Vevey–Montreux
 Gemeinden: Attalens, Bossonnens, Châtel-Saint-Denis, Remaufens, Noville, Rennaz, Villeneuve (VD), Blonay, Chardonne, Corseaux, Corsier-sur-Vevey, Jongny,
 Montreux, Saint-Légier-La Chiésaz, La Tour-de-Peilz, Vevey, Veytaux
 
-27
+26
+
+Verwendung der zweckgebundenen Mineralölsteuer im Strassenverkehr. V
 
 725.116.21
-
-Öffentliche Werke
 
 Yverdon-les-Bains
 Gemeinden: Grandson, Chamblon, Cheseaux-Noréaz, Montagny-près-Yverdon,
@@ -2780,11 +2528,11 @@ Meinier, Meyrin, Onex, Perly-Certoux, Plan-les-Ouates, Pregny-Chambésy, Presing
 Veyrier
 Ausländische Gemeinden: Gex, Messery, Échenevex, Grilly, Chens-sur-Léman,
 Cessy, Douvaine, Crozet, Sauverny, Versonnex, Ballaison, Ségny, Bons-enChablais, Chevry, Loisin, Ornex, Veigy-Foncenex, Prévessin-Moëns, Sergy, SaintGenis-Pouilly, Thoiry, Machilly, Ferney-Voltaire, Saint-Cergues, Saint-Jean-deGonville, Juvigny, Cranves-Sales, Ville-la-Grand, Lucinges, Ambilly, Annemasse,
-28
-
-Verwendung der zweckgebundenen Mineralölsteuer im Strassenverkehr
+27
 
 725.116.21
+
+Verkehrswege
 
 Vétraz-Monthoux, Gaillard, Fillinges, Bonne, Étrembières, Monnetier-Mornex,
 Arthaz-Pont-Notre-Dame, Reignier, Nangy, Bossey, Marcellaz, Saint-Julien-enGenevois, Collonges-sous-Salève, Viry, Archamps, Feigères, Valleiry, Neydens,
@@ -2795,37 +2543,21 @@ Vicques
 Isolierte Städte
 Lyss, Langenthal, Einsiedeln, Davos, Martigny
 
-29
+28
 
 725.116.21
 
-Öffentliche Werke
+Verwendung der zweckgebundenen Mineralölsteuer im Strassenverkehr. V
 
 Anhang 5
 (Art. 28 und 31)
 
 Allgemeine Beiträge im Strassenwesen: Berechnungsmodell Strassenlasten
+Kanton
+
 Total Strassenlasten der Kantone
 in 1 000 Fr.
 2002–2004
-
-Summe zu verteilen
-(40 %) in Fr.
-(ungewichtet)
-
-Mittlere
-Wohnbevölkerung
-2002–2004
-
-Strassenlasten im
-Mittel (Fr. pro Kopf
-und Jahr)
-
-Index
-
-Masszahl
-
-Verteilung in Fr.
 
 1
 
@@ -2847,6 +2579,7 @@ LU
 UR
 SZ
 …
+CH
 
 2 263 519
 1 473 690
@@ -2854,6 +2587,7 @@ SZ
 76 620
 217 703
 …
+13 208 516
 
 24 202 219
 15 757 126
@@ -2861,6 +2595,7 @@ SZ
 819 241
 2 327 746
 …
+141 229 360
 
 1 269 984
 958 574
@@ -2868,6 +2603,7 @@ SZ
 34 683
 133 505
 …
+7 400 715
 
 594.11
 512.46
@@ -2875,6 +2611,7 @@ SZ
 736.38
 543.56
 …
+ø 594.92
 
 99.86
 86.14
@@ -2882,6 +2619,7 @@ SZ
 123.78
 91.37
 …
+100.00
 
 24 169 112
 13 573 042
@@ -2889,6 +2627,7 @@ SZ
 1 014 041
 2 126 774
 …
+153 350 402
 
 22 258 749
 12 500 209
@@ -2896,31 +2635,38 @@ SZ
 933 890
 1 958 671
 …
-
-CH
-
-13 208 516
-
 141 229 360
-
-7 400 715
-
-ø 594.92
-
-100.00
-
-153 350 402
-
-141 229 360
-
-Kanton
 
 1
 2
 3
 
-30
+29
+
+Summe zu verteilen
+(40 %) in Fr.
+(ungewichtet)
+
+Mittlere
+Wohnbevölkerung
+2002–2004
+
+Strassenlasten im
+Mittel (Fr. pro Kopf
+und Jahr)
 
 Berechnung: Einzelwert «Strassenlasten im Mittel» * 100/ø «Strassenlasten im Mittel»
 Berechnung: Einzelwert «Summe zu verteilen» * Einzelwert «Index»/100
 Berechnung: Einzelwert «Masszahl»/Total «Masszahl» * Total «Summe zu verteilen»
+
+Index
+
+Masszahl
+
+Verteilung in Fr.
+
+725.116.21
+
+30
+
+Öffentliche Werke
