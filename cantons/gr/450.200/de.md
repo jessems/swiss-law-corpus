@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "450.200"
 title: "Gesetz über Ausbildungsbeiträge"
 lang: "de"
-version: "2007-08-01"
-source: "https://www.lexfind.ch/tolv/46385/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/46387/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8686"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 450.200
 
 Gesetz über Ausbildungsbeiträge (Stipendiengesetz, StipG)
-Vom 5. Dezember 2006 (Stand 1. August 2007)
+Vom 5. Dezember 2006 (Stand 1. Januar 2016)
 
 Der Grosse Rat des Kantons Graubünden1),
 gestützt auf Art. 31 der Kantonsverfassung2),
@@ -196,8 +196,8 @@ dieses Gesetzes und der Verordnung obliegen der Fachstelle.
 Art. 18
 Datenbearbeitung und Amtshilfe
 1
-Die Fachstelle und die Behörden von Kanton, Bezirken, Kreisen und Gemeinden,
-welche Daten gemäss Absatz 2 bearbeiten, geben Daten weiter, die für die Durchführung dieses Gesetzes von Bedeutung sind.
+Die Fachstelle und die Behörden von Kanton, Bezirken, Regionen und Gemeinden,
+welche Daten gemäss Absatz 2 bearbeiten, geben Daten weiter, die für die Durchführung dieses Gesetzes von Bedeutung sind. *
 2
 Es sind folgende Daten von gesuchstellenden Personen und von diesen gegenüber
 eine Unterhalts- oder Unterstützungspflicht treffenden Personen weiterzugeben:
@@ -304,37 +304,45 @@ Mit RB vom 19. Juni 2007 auf das Schuljahr 2007/2008 in Kraft gesetzt.
 Änderungstabelle - Nach Beschluss
 Beschluss
 05.12.2006
+13.01.2015
 
 8
 
 Inkrafttreten
 01.08.2007
+01.01.2016
 
 Element
 Erlass
+Art. 18 Abs. 1
 
 Änderung
 Erstfassung
+geändert
 
 AGS Fundstelle
--
+2015-005
 
 450.200
 
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+Art. 18 Abs. 1
 
 Beschluss
 05.12.2006
+13.01.2015
 
 Inkrafttreten
 01.08.2007
+01.01.2016
 
 Änderung
 Erstfassung
+geändert
 
 AGS Fundstelle
--
+2015-005
 
 9
