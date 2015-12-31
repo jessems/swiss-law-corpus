@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "913.1"
 title: "Gesetz über das Verfahren bei Boden- und Waldverbesserungen"
 lang: "fr"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/101063/fr"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/101070/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19710"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Loi
 sur la procédure des améliorations foncières et forestières (LPAF)
-du 16.06.1997 (état au 01.01.2012)
+du 16.06.1997 (état au 01.01.2016)
 
 Le Grand Conseil du canton de Berne,
 vu l'article 703 du Code civil suisse 1) du 10 décembre 1907, les articles 77, 4 e
@@ -65,9 +65,9 @@ RSB 721.0
 2)
 3)
 
-2
-
 913.1
+
+2
 
 Art. 2
 Organisme responsable
@@ -99,9 +99,10 @@ Périmètre
 La superficie totale sur laquelle porte le projet constitue le périmètre.
 2
 
-Le périmètre s'étend sur une superficie de terre dont les limites sont naturelles
-ou économiques, et comprend tous les immeubles qui sont nécessaires à la
-mise en œuvre rationnelle du projet ou qui en retirent un avantage.
+Le périmètre s'étend sur une superficie de terre dont les limites sont
+naturelles ou économiques, et comprend tous les immeubles qui sont
+nécessaires à la mise en œuvre rationnelle du projet ou qui en retirent un
+avantage.
 3
 
 Pour la réalisation de mesures d'aménagement, d'autres zones peuvent être
@@ -120,14 +121,7 @@ opposition non réglée contre la délimitation du périmètre.
 
 Lorsque l'opposition fait l'objet d'une décision entrée en force qui entraîne une
 modification essentielle du périmètre, les propriétaires votent une nouvelle fois.
-Art. 6
 
-2. Règles régissant le vote des personnes non organisées en
-collectivité
-1
-Ont le droit de vote les propriétaires des immeubles constituant le périmètre.
-Les copropriétés et les propriétés communes ne sont représentées que par une
-voix.
 1)
 
 RSB 161.1
@@ -136,6 +130,14 @@ RSB 161.1
 
 913.1
 
+Art. 6
+
+2. Règles régissant le vote des personnes non organisées en
+collectivité
+1
+Ont le droit de vote les propriétaires des immeubles constituant le périmètre.
+Les copropriétés et les propriétés communes ne sont représentées que par
+une voix.
 2
 
 La mise en œuvre d'un projet est décidée lorsque la majorité des propriétaires
@@ -181,15 +183,15 @@ Approbation
 1
 Le projet et les statuts requièrent l'approbation de la Direction de l'économie
 publique.
+
+913.1
+
+4
+
 2
 
 La Direction de l'économie publique examine le projet et les statuts quant à
 leur conformité au droit, à leur opportunité et à l'intérêt public.
-
-4
-
-913.1
-
 Art. 11
 Collectivité de personnes en qualité d'organisme responsable
 1
@@ -203,8 +205,8 @@ Cette collectivité se substitue aux initiateurs ou initiatrices et prend les
 mesures nécessaires à l'approbation et à la mise en œuvre du projet.
 3
 
-Sauf prescriptions contraires, les dispositions relatives à la société simple sont
-applicables par analogie.
+Sauf prescriptions contraires, les dispositions relatives à la société simple
+sont applicables par analogie.
 4
 
 L'approbation a pour effet, à condition que trois membres au moins en fassent
@@ -228,8 +230,8 @@ de l'économie publique peut relever de leurs fonctions les organes, les
 membres ou les mandataires du syndicat.
 2
 
-Dans ce cas, le service compétent de la Direction de l'économie publique peut
-gérer d'office les affaires du syndicat aux frais de ce dernier si, à défaut, la
+Dans ce cas, le service compétent de la Direction de l'économie publique
+peut gérer d'office les affaires du syndicat aux frais de ce dernier si, à défaut, la
 réalisation du projet serait compromise.
 3
 
@@ -293,6 +295,15 @@ de l'économie publique.
 
 Pour de justes motifs, la Direction de l'économie publique peut ordonner
 d'office la modification du projet.
+Art. 17a * Abornement
+1
+Les immeubles concernés par une amélioration foncière ou forestière doivent
+faire l’objet d’un nouvel abornement au terme de celle-ci.
+
+913.1
+
+6
+
 Art. 18
 Dissolution
 1
@@ -304,11 +315,6 @@ préalablement rendue publique.
 
 La Direction de l'économie publique peut ordonner la dissolution si le syndicat
 est dépassé par l'ampleur de ses tâches ou qu'il n'ait plus de raison d'être.
-
-6
-
-913.1
-
 Art. 19
 Approbation de projets achevés
 1
@@ -317,8 +323,8 @@ publique lorsqu'ils ont pour effet la modification de droits réels ou la consti
 de droits réels nouveaux.
 2
 
-L'approbation a pour effet le transfert de la propriété, des droits réels limités et
-des restrictions de droit public de la propriété tels qu'ils sont prévus dans le
+L'approbation a pour effet le transfert de la propriété, des droits réels limités
+et des restrictions de droit public de la propriété tels qu'ils sont prévus dans le
 nouveau régime.
 
 4 Frais et garantie du projet
@@ -329,8 +335,8 @@ Avant la constitution du syndicat, les communes supportent les frais de la
 mise à l'enquête du projet et de l'organisation de l'assemblée des propriétaires.
 2
 
-Les propriétaires supportent les frais de réalisation non couverts en proportion
-des avantages qu'ils retirent de la réalisation du projet.
+Les propriétaires supportent les frais de réalisation non couverts en
+proportion des avantages qu'ils retirent de la réalisation du projet.
 3
 
 Les contributions aux frais calculées conformément aux dispositions de la
@@ -346,30 +352,27 @@ Contribution supplémentaire, droit de gage légal
 1
 L'organisme responsable d'un projet collectif peut décider qu'en cas de plusvalue découlant de la réalisation du projet, une contribution supplémentaire doit
 être versée pendant 15 années au plus.
-2
-
-Il existe, en faveur de l’organisme responsable, une hypothèque légale au
-sens de l’article 109b, lettre c de la loi du 28 mai 1911 sur l’introduction du Code
-civil suisse (LiCCS)1) pour garantir les parts aux frais pour les améliorations
-foncières ou forestières et pour une attribution majorée. *
-3
-
-1)
-
-…*
-
-RSB 211.1
 
 7
 
 913.1
 
+2
+
+Il existe, en faveur de l’organisme responsable, une hypothèque légale au
+sens de l’article 109b, lettre c de la loi du 28 mai 1911 sur l’introduction du
+Code civil suisse (LiCCS)1) pour garantir les parts aux frais pour les
+améliorations foncières ou forestières et pour une attribution majorée. *
+3
+
+…*
+
 Art. 22
 Exemption d'émolument
 1
 Dans le cadre d'un projet d'amélioration foncière ou forestière, la constitution,
-l'extinction ou la modification de droits réels, même situés hors du périmètre, ne
-peuvent donner lieu à aucune contribution publique telle que l'émolument
+l'extinction ou la modification de droits réels, même situés hors du périmètre,
+ne peuvent donner lieu à aucune contribution publique telle que l'émolument
 d'inscription au registre foncier ou l'impôt sur les mutations.
 2
 
@@ -406,6 +409,14 @@ drainage et d'irrigation, ne constitue pas une désaffectation, mais doit être
 financée par la personne qui en prend l'initiative, et elle requiert l'approbation
 de l'organisme responsable.
 
+1)
+
+RSB 211.1
+
+913.1
+
+8
+
 5 Dispositions particulières sur les remaniements
 Art. 25
 Procédure de décision et champ d'application
@@ -415,26 +426,20 @@ indépendamment du type d'organisme responsable, par la disposition de
 l'article 6, 2e alinéa.
 2
 
+Cela vaut en particulier pour les projets visant
+
 a
 
-Cela vaut en particulier pour les projets visant
 au remembrement de parcelles agricoles aux fins d'une nouvelle
-répartition des surfaces d'exploitation, sans que les droits réels touchés ne
-soient modifiés;
-
-8
-
-913.1
-
+répartition des surfaces d'exploitation, sans que les droits réels touchés
+ne soient modifiés;
 b
-
 à l'exploitation en commun de parcelles forestières.
-Dans la décision d'approbation de projets tels que décrits au 2 e alinéa, la
-Direction de l'économie publique ordonne les mesures de garantie nécessaires.
-Elle peut prévoir notamment qu'en règle générale le nouveau régime vaudra
-pour une durée de 15 ans au plus.
 3
-
+Dans la décision d'approbation de projets tels que décrits au 2 e alinéa, la
+Direction de l'économie publique ordonne les mesures de garantie
+nécessaires. Elle peut prévoir notamment qu'en règle générale le nouveau
+régime vaudra pour une durée de 15 ans au plus.
 4
 
 Les autres dispositions du présent chapitre s'appliquent aux projets décrits au
@@ -460,13 +465,19 @@ Dans le calcul de cette valeur, il peut faire entrer les plus-values issues de
 travaux de construction.
 3
 
-Pour l'acquisition des terrains destinés aux routes cantonales ou nationales, la
-Direction de l'économie publique a le droit
+Pour l'acquisition des terrains destinés aux routes cantonales ou nationales,
+la Direction de l'économie publique a le droit
 a
-b
 
 d'ordonner une réduction supplémentaire contre indemnisation pour une
 somme équivalente à la valeur vénale ou
+
+9
+
+913.1
+
+b
+
 d'ordonner l'expropriation si une réduction supplémentaire n'est pas
 appropriée et que seuls les immeubles de quelques propriétaires sont
 nécessaires.
@@ -477,14 +488,9 @@ Nouvelle répartition, droit de préemption et transfert de la
 possession
 1
 Les immeubles concernés par un remaniement parcellaire doivent faire l'objet
-d'une nouvelle répartition conforme à l'affectation de la zone dans laquelle ils se
-trouvent et, en règle générale, à leur valeur, à leur vocation et aux principes de
-la gestion d'entreprise.
-
-9
-
-913.1
-
+d'une nouvelle répartition conforme à l'affectation de la zone dans laquelle ils
+se trouvent et, en règle générale, à leur valeur, à leur vocation et aux principes
+de la gestion d'entreprise.
 2
 
 Lors de la mise en vente d'immeubles agricoles situés dans le périmètre,
@@ -523,6 +529,11 @@ publique de la même manière.
 L'organisme responsable peut mettre à l'enquête publique d'autres
 documents, à titre d'information, notamment les règles fondamentales à
 respecter lors de l'élaboration des plans.
+
+913.1
+
+10
+
 Art. 31
 Opposition
 1
@@ -540,11 +551,6 @@ formées contre la définition du périmètre.
 
 Dans les autres cas, l'organisme responsable rend une décision susceptible
 d'être contestée par voie de recours.
-
-10
-
-913.1
-
 Art. 32
 Recours
 1
@@ -569,8 +575,8 @@ Art. 33
 Qualité pour former opposition et pour recourir
 1
 Ont qualité pour former opposition et pour recourir les propriétaires des
-immeubles ou d’autres titulaires de droits réels qui sont particulièrement atteints
-par le projet et peuvent faire valoir un intérêt digne de protection. *
+immeubles ou d’autres titulaires de droits réels qui sont particulièrement
+atteints par le projet et peuvent faire valoir un intérêt digne de protection. *
 2
 
 Le même droit revient aux organisations et autorités dont la qualité est définie
@@ -579,6 +585,14 @@ par le droit fédéral ou par la législation sur les constructions.
 
 Le 1er alinéa vaut également dans les cas où s'appliquent les dispositions de
 la loi de coordination.
+
+1)
+
+RSB 155.21
+
+11
+
+913.1
 
 7 Dispositions d'application et dispositions finales
 Art. 34
@@ -594,19 +608,8 @@ Il édicte les dispositions nécessaires à l'exécution de la présente loi.
 Art. 35
 Modification d'un acte législatif
 1
-La loi du 21 juin 1995 sur le droit foncier rural et le bail à ferme agricole 2)
+La loi du 21 juin 1995 sur le droit foncier rural et le bail à ferme agricole 1)
 (LDFB) est modifiée comme suit:
-
-1)
-2)
-
-RSB 155.21
-RSB 215.124.1
-
-11
-
-913.1
-
 Art. 36
 Abrogation d'actes législatifs
 1
@@ -636,9 +639,13 @@ entrée en vigueur le 1er janvier 1998
 Approuvée par le Département fédéral de justice et police le 21 novembre
 1997.
 
-12
+1)
+
+RSB 215.124.1
 
 913.1
+
+12
 
 Tableau des modifications par date de décision
 Décision
@@ -648,6 +655,7 @@ Décision
 11.06.2009
 16.06.2011
 16.06.2011
+08.06.2015
 
 Entrée en
 vigueur
@@ -657,6 +665,7 @@ vigueur
 01.01.2011
 01.01.2012
 01.01.2012
+01.01.2016
 
 Elément
 
@@ -670,6 +679,7 @@ Art. 33 al. 1
 Art. 3
 Art. 21 al. 2
 Art. 21 al. 3
+Art. 17a
 
 première version
 modifié
@@ -677,6 +687,7 @@ modifié
 modifié
 modifié
 abrogé
+introduit
 
 97-128
 08-109
@@ -684,6 +695,7 @@ abrogé
 09-147
 11-116
 11-116
+15-86
 
 13
 
@@ -696,6 +708,7 @@ Décision
 
 Texte législatif
 Art. 3
+Art. 17a
 Art. 21 al. 2
 Art. 21 al. 3
 Art. 32 al. 1
@@ -703,6 +716,7 @@ Art. 33 al. 1
 
 16.06.1997
 11.06.2009
+08.06.2015
 16.06.2011
 16.06.2011
 10.04.2008
@@ -712,6 +726,7 @@ Entrée en
 vigueur
 01.01.1998
 01.01.2011
+01.01.2016
 01.01.2012
 01.01.2012
 01.01.2009
@@ -723,6 +738,7 @@ Référence ROB
 
 première version
 modifié
+introduit
 modifié
 abrogé
 modifié
@@ -730,6 +746,7 @@ modifié
 
 97-128
 09-147
+15-86
 11-116
 11-116
 08-109
