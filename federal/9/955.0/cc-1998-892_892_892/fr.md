@@ -5,17 +5,17 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/892_892_892"
 title: "Loi fédérale du 10 octobre 1997 concernant la lutte contre le blanchiment d'argent et le financement du terrorisme (Loi sur le blanchiment d'argent, LBA)"
 short: "LBA"
 lang: "fr"
-version: "2015-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/892_892_892/20150101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-892_892_892-20150101-fr-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/892_892_892/20160101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-892_892_892-20160101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 955.0
 Loi fédérale
-concernant la lutte contre le blanchiment d’argent
-et le financement du terrorisme dans le secteur financier
+concernant la lutte contre le blanchiment d’argent et le
+financement du terrorisme*
 (Loi sur le blanchiment d’argent, LBA)1
-du 10 octobre 1997 (Etat le 1er janvier 2015)
+du 10 octobre 1997 (Etat le 1er janvier 2016)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 95 et 98 de la Constitution2,3
@@ -37,22 +37,30 @@ Art. 2
 
 Champ d’application
 
-1 La présente loi s’applique aux intermédiaires financiers.
+1 La présente loi s’applique:
+
+a.
+
+aux intermédiaires financiers;
+
+b.
+
+aux personnes physiques ou morales qui, à titre professionnel, négocient des
+biens et reçoivent des espèces en paiement (négociants).7
+
 2 Sont réputés intermédiaires financiers:
 
 a.
 
 les banques au sens de la loi fédérale sur les banques et les caisses
-d’épargne7;
-
-b.8 les directions de fonds pour autant qu’elles gèrent des comptes de parts ou
-qu’elles distribuent elles-mêmes des parts de placements collectifs;
+d’épargne8;
 
 RO 1998 892
+*
+Les termes désignant des personnes s’appliquent également aux femmes et aux hommes.
 1
-Nouvelle teneur selon le ch. I 4 de la LF du 3 oct. 2008 sur la mise en œuvre des
-recommandations révisées du Groupe d’action financière, en vigueur depuis le
-1er fév. 2009 (RO 2009 361; FF 2007 5919).
+Nouvelle teneur selon le ch. I 7 de la LF du 12 déc. 2014 sur la mise en œuvre des recommandations du Groupe d’action financière, révisées en 2012, en vigueur depuis le
+1er janv. 2016 (RO 2015 1389; FF 2014 585).
 2
 RS 101
 3
@@ -61,16 +69,15 @@ Nouvelle teneur selon le ch. I de la LF du 21 juin 2013, en vigueur depuis le 1e
 4
 FF 1996 III 1057
 5
-Nouvelle teneur selon le ch. I 4 de la LF du 3 oct. 2008 sur la mise en œuvre des
-recommandations révisées du Groupe d’action financière, en vigueur depuis le
-1er fév. 2009 (RO 2009 361; FF 2007 5919).
+Nouvelle teneur selon le ch. I 4 de la LF du 3 oct. 2008 sur la mise en œuvre des recommandations révisées du Groupe d’action financière, en vigueur depuis le 1er fév. 2009
+(RO 2009 361; FF 2007 5919).
 6
 RS 311.0
 7
-RS 952.0
+Nouvelle teneur selon le ch. I 7 de la LF du 12 déc. 2014 sur la mise en œuvre des recommandations du Groupe d’action financière, révisées en 2012, en vigueur depuis le
+1er janv. 2016 (RO 2015 1389; FF 2014 585).
 8
-Nouvelle teneur selon le ch. 3 de l’annexe à la LF du 28 sept. 2012, en vigueur depuis le
-1er mars 2013 (RO 2013 585; FF 2012 3383).
+RS 952.0
 
 1
 
@@ -78,25 +85,48 @@ Nouvelle teneur selon le ch. 3 de l’annexe à la LF du 28 sept. 2012, en vigue
 
 Blanchiment d’argent
 
-bbis.9les sociétés d’investissement à capital variable, les sociétés en commandite
+b.9 les directions de fonds pour autant qu’elles gèrent des comptes de parts ou
+qu’elles distribuent elles-mêmes des parts de placements collectifs;
+bbis.10 les sociétés d’investissement à capital variable, les sociétés en commandite
 de placements collectifs, les sociétés d’investissement à capital fixe et les
 gestionnaires de placements collectifs au sens de la loi du 23 juin 2006 sur
-les placements collectifs10 pour autant qu’ils distribuent eux-mêmes des
+les placements collectifs11 pour autant qu’ils distribuent eux-mêmes des
 parts de placements collectifs;
-c.11 les institutions d’assurance au sens de la loi du 17 décembre 2004 sur la surveillance des assurances12 si elles exercent une activité en matière
+c.12 les institutions d’assurance au sens de la loi du 17 décembre 2004 sur la surveillance des assurances13 si elles exercent une activité en matière
 d’assurance directe sur la vie ou si elles proposent ou distribuent des parts de
 placements collectifs;
 d.
 
 les négociants en valeurs mobilières au sens de la loi du 24 mars 1995 sur les
-bourses13;
+bourses14;
 
-e.14 les maisons de jeu au sens de la loi du 18 décembre 1998 sur les maisons de
-jeu15.
+dbis.15 les contreparties centrales et les dépositaires centraux au sens de la loi du
+19 juin 2015 sur l’infrastructure des marchés financiers16;
+dter.17 les systèmes de paiement pour autant qu’ils doivent obtenir une autorisation
+de l’Autorité fédérale de surveillance des marchés financiers (FINMA) selon
+l’art. 4, al. 2, de la loi sur l’infrastructure des marchés financiers;
+e.18 les maisons de jeu au sens de la loi du 18 décembre 1998 sur les maisons de
+jeu19.
 3 Sont en outre réputées intermédiaires financiers les personnes qui, à titre profes-
 
 sionnel, acceptent, gardent en dépôt ou aident à placer ou à transférer des valeurs
 patrimoniales appartenant à des tiers, en particulier les personnes qui:
+
+9
+10
+
+11
+12
+13
+14
+15
+16
+17
+18
+19
+
+2
+
 a.
 
 effectuent des opérations de crédits (portant notamment sur des crédits à la
@@ -106,29 +136,39 @@ b.
 
 fournissent des services dans le domaine du trafic des paiements, notamment
 en procédant à des virements électroniques pour le compte de tiers, ou qui
+
+Nouvelle teneur selon le ch. 3 de l’annexe à la LF du 28 sept. 2012, en vigueur depuis le
+1er mars 2013 (RO 2013 585; FF 2012 3383).
+Introduite par le ch. II 9 de l’annexe à la LF du 23 juin 2006 sur les placements collectifs
+(RO 2006 5379; FF 2005 5993). Nouvelle teneur selon le ch. 3 de l’annexe à la LF du
+28 sept. 2012, en vigueur depuis le 1er mars 2013 (RO 2013 585; FF 2012 3383).
+RS 951.31
+Nouvelle teneur selon le ch. II 9 de l’annexe à la LF du 23 juin 2006 sur les placements
+collectifs, en vigueur depuis le 1er janv. 2007 (RO 2006 379; FF 2005 5993).
+RS 961.01
+RS 954.1
+Introduite par le ch. 12 de l’annexe à la L du 19 juin 2015 sur l’infrastructure des marchés
+financiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
+RS 958.1
+Introduite par le ch. 12 de l’annexe à la L du 19 juin 2015 sur l’infrastructure des marchés
+financiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
+Introduite par le ch. 4 de l’annexe à la LF du 18 déc. 1998 sur les maisons de jeu, en
+vigueur depuis le 1er avril 2000 (RO 2000 677; FF 1997 III 137).
+RS 935.52
+
+L sur le blanchiment d’argent
+
+955.0
+
 émettent ou gèrent des moyens de paiement comme les cartes de crédit et les
 chèques de voyage;
-
 c.
 
 font le commerce, pour leur propre compte ou pour celui de tiers, de billets
 de banque ou de monnaies, d’instruments du marché monétaire, de devises,
 de métaux précieux, de matières premières ou de valeurs mobilières (papiers-valeurs et droits-valeurs) et de leurs dérivés;
 
-d.16 …
-
-9
-
-10
-11
-12
-13
-14
-15
-16
-
-2
-
+d.20 …
 e.
 
 pratiquent la gestion de fortune;
@@ -140,24 +180,6 @@ effectuent des placements en tant que conseillers en matière de placement;
 g.
 
 conservent ou gèrent des valeurs mobilières.
-
-Introduite par le ch. II 9 de l’annexe à la LF du 23 juin 2006 sur les placements collectifs
-(RO 2006 5379; FF 2005 5993). Nouvelle teneur selon le ch. 3 de l’annexe à la LF du
-28 sept. 2012, en vigueur depuis le 1er mars 2013 (RO 2013 585; FF 2012 3383).
-RS 951.31
-Nouvelle teneur selon le ch. II 9 de l’annexe à la LF du 23 juin 2006 sur les placements
-collectifs, en vigueur depuis le 1er janv. 2007 (RO 2006 379; FF 2005 5993).
-RS 961.01
-RS 954.1
-Introduite par le ch. 4 de l’annexe à la LF du 18 déc. 1998 sur les maisons de jeu, en
-vigueur depuis le 1er avril 2000 (RO 2000 677; FF 1997 III 137).
-RS 935.52
-Abrogée par le ch. II 8 de l’annexe à la LF du 17 déc. 2004 sur la surveillance des
-assurances, avec effet au 1er janv. 2006 (RO 2005 5269; FF 2003 3353).
-
-L sur le blanchiment d’argent
-
-955.0
 
 4 Ne sont pas visés par la présente loi:
 
@@ -178,11 +200,68 @@ d.
 
 les intermédiaires financiers visés à l’al. 3 qui fournissent des services exclusivement aux intermédiaires financiers énumérés à l’al. 2 ou à des intermédiaires financiers étrangers soumis à une surveillance équivalente.
 
+Art. 2a21
+
+Définitions
+
+1 Sont réputées personnes politiquement exposées au sens de la présente loi:
+
+20
+21
+
+a.
+
+les personnes qui sont ou ont été chargées de fonctions publiques dirigeantes
+à l’étranger, en particulier les chefs d’Etat ou de gouvernement, les politiciens de haut rang au niveau national, les hauts fonctionnaires de l’administration, de la justice, de l’armée ou des partis au niveau national, les organes
+suprêmes d’entreprises étatiques d’importance nationale (personnes politiquement exposées à l’étranger);
+
+b.
+
+les personnes qui sont ou ont été chargées de fonctions publiques dirigeantes
+au niveau national en Suisse dans la politique, l’administration, l’armée ou la
+justice, ainsi que les membres du conseil d’administration ou de la direction
+d’entreprises étatiques d’importance nationale (personnes politiquement exposées en Suisse);
+
+c.
+
+les personnes qui sont ou ont été chargées de fonctions dirigeantes dans des
+organisations intergouvernementales ou au sein de fédérations sportives internationales, en particulier les secrétaires généraux, les directeurs, les sousdirecteurs, les membres du conseil d’administration, ou les personnes exerAbrogée par le ch. II 8 de l’annexe à la LF du 17 déc. 2004 sur la surveillance des assurances, avec effet au 1er janv. 2006 (RO 2005 5269; FF 2003 3353).
+Introduit par le ch. I 7 de la LF du 12 déc. 2014 sur la mise en œuvre des recommandations du Groupe d’action financière, révisées en 2012, en vigueur depuis le 1er janv. 2016
+(RO 2015 1389; FF 2014 585).
+
+3
+
+955.0
+
+Blanchiment d’argent
+
+çant d’autres fonctions équivalentes (personnes politiquement exposées au
+sein d’organisations internationales).
+2 Sont réputées proches de personnes politiquement exposées les personnes phy-
+
+siques qui, de manière reconnaissable, sont proches des personnes au sens de l’al. 1
+pour des raisons familiales, personnelles ou relevant de relations d’affaires.
+3 Sont réputées ayants droit économiques d’une personne morale exerçant une activi-
+
+té opérationnelle les personnes physiques qui, en dernier lieu, contrôlent la personne
+morale, du fait qu’elles détiennent directement ou indirectement, seules ou de concert avec un tiers, une participation d’au moins 25 % du capital ou des voix ou
+qu’elles la contrôlent d’une autre manière. Si ces personnes ne peuvent pas être
+identifiées, il y a lieu d’identifier le membre le plus haut placé de l’organe de direction.
+4 Les personnes politiquement exposées en Suisse ne sont plus considérées comme
+
+politiquement exposées au sens de la présente loi 18 mois après qu’elles ont cessé
+d’exercer leur fonction. Les obligations de diligence générales des intermédiaires
+financiers restent réservées.
+5 On entend par fédérations sportives internationales au sens de l’al. 1, let. c, les
+
+organisations non gouvernementales reconnues par le Comité International Olympique qui administrent un ou plusieurs sports officiels sur le plan mondial, ainsi que
+le Comité International Olympique.
+
 Chapitre 2
 Section 1
 
-Obligations des intermédiaires financiers
-Obligations de diligence
+Obligations22
+Obligations de diligence des intermédiaires financiers23
 
 Art. 3
 
@@ -193,70 +272,74 @@ Vérification de l’identité du cocontractant
 fier l’identité du cocontractant sur la base d’une pièce justificative. Lorsque le
 cocontractant est une personne morale, l’intermédiaire financier doit prendre connaissance des dispositions régissant le pouvoir d’engager le cocontractant et vérifier
 l’identité des personnes établissant la relation d’affaires au nom de la personne
-morale.17
+morale.24
 2 L’intermédiaire qui effectue une opération de caisse n’est tenu de vérifier l’identité
 
 du cocontractant que si une transaction ou plusieurs transactions paraissant liées
 entre elles atteignent une somme importante.
+22
+
+23
+
+24
+
+4
+
+Nouvelle teneur selon le ch. I 7 de la LF du 12 déc. 2014 sur la mise en œuvre des recommandations du Groupe d’action financière, révisées en 2012, en vigueur depuis le
+1er janv. 2016 (RO 2015 1389; FF 2014 585).
+Nouvelle teneur selon le ch. I 7 de la LF du 12 déc. 2014 sur la mise en œuvre des recommandations du Groupe d’action financière, révisées en 2012, en vigueur depuis le
+1er janv. 2016 (RO 2015 1389; FF 2014 585).
+Phrase introduite par le ch. I 4 de la LF du 3 oct. 2008 sur la mise en œuvre des recommandations révisées du Groupe d’action financière, en vigueur depuis le 1er fév. 2009
+(RO 2009 361; FF 2007 5919).
+
+L sur le blanchiment d’argent
+
+955.0
+
 3 Les institutions d’assurance doivent vérifier l’identité du cocontractant lorsque la
 
 prime unique, la prime périodique ou le total des primes atteint une somme importante.
 4 Lorsqu’il existe des indices de blanchiment d’argent ou de financement du terro-
 
 risme dans les cas prévus aux al. 2 et 3, l’identité du cocontractant doit être vérifiée
-même si les sommes déterminantes ne sont pas atteintes.18
+même si les sommes déterminantes ne sont pas atteintes.25
 5 L’Autorité fédérale de surveillance des marchés financiers (FINMA), la Commis-
 
 sion fédérale des maisons de jeu et les organismes d’autorégulation fixent dans leur
 domaine les sommes considérées comme importantes au sens des al. 2 et 3 et, au
-besoin, les adaptent.19
-
-17
-
-18
-
-19
-
-Phrase introduite par le ch. I 4 de la LF du 3 oct. 2008 sur la mise en œuvre des
-recommandations révisées du Groupe d’action financière, en vigueur depuis le
-1er fév. 2009 (RO 2009 361; FF 2007 5919).
-Nouvelle teneur selon le ch. I 4 de la LF du 3 oct. 2008 sur la mise en œuvre des
-recommandations révisées du Groupe d’action financière, en vigueur depuis le
-1er fév. 2009 (RO 2009 361; FF 2007 5919).
-Nouvelle teneur selon le ch. 17 de l’annexe à la LF du 22 juin 2007 sur la surveillance des
-marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207; FF 2006 2741).
-
-3
-
-955.0
-
-Blanchiment d’argent
-
-Art. 4
+besoin, les adaptent.26
+Art. 427
 
 Identification de l’ayant droit économique
 
-1 L’intermédiaire financier doit requérir du cocontractant une déclaration écrite indi-
+1 L’intermédiaire financier doit identifier l’ayant droit économique avec la diligence
 
-quant qui est l’ayant droit économique, si:
+requise par les circonstances. Si le cocontractant est une société cotée en bourse ou
+une filiale détenue majoritairement par une telle société, l’intermédiaire financier
+peut renoncer à ladite identification.
+2 L’intermédiaire
+
+financier doit requérir du cocontractant une déclaration écrite
+indiquant la personne physique qui est l’ayant droit économique, si:
 a.
 
-le cocontractant n’est pas l’ayant droit économique ou qu’il y a un doute à ce
-sujet;
+le cocontractant n’est pas l’ayant droit économique ou qu’il y ait un doute à
+ce sujet;
 
 b.
 
-le cocontractant est une société de domicile;
+le cocontractant est une société de domicile ou une personne morale exerçant
+une activité opérationnelle;
 
 c.
 
 une opération de caisse d’une somme importante au sens de l’art. 3, al. 2, est
 effectuée.
 
-2 En ce qui concerne les comptes globaux ou les dépôts globaux, il doit exiger que le
+3 L’intermédiaire financier doit exiger du cocontractant qui détient des comptes
 
-cocontractant lui fournisse une liste complète des ayants droit économiques et lui
-communique immédiatement toute modification de cette liste.
+globaux ou des dépôts globaux qu’il lui fournisse une liste complète des ayants droit
+économiques et lui communique immédiatement toute modification de cette liste.
 Art. 5
 
 Renouvellement de la vérification de l’identité du cocontractant ou
@@ -267,27 +350,40 @@ de l’identification de l’ayant droit économique
 du cocontractant ou de l’ayant droit économique, la vérification d’identité ou l’identification prévues aux art. 3 et 4 doivent être renouvelées.
 2 Dans le cas d’une assurance susceptible de rachat, l’institution d’assurance doit
 renouveler l’identification de l’ayant droit économique lorsque, en cas de sinistre ou
+25
+
+26
+27
+
+Nouvelle teneur selon le ch. I 4 de la LF du 3 oct. 2008 sur la mise en œuvre des recommandations révisées du Groupe d’action financière, en vigueur depuis le 1er fév. 2009
+(RO 2009 361; FF 2007 5919).
+Nouvelle teneur selon le ch. 17 de l’annexe à la L du 22 juin 2007 sur la surveillance des
+marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207; FF 2006 2741).
+Nouvelle teneur selon le ch. I 7 de la LF du 12 déc. 2014 sur la mise en œuvre des recommandations du Groupe d’action financière, révisées en 2012, en vigueur depuis le
+1er janv. 2016 (RO 2015 1389; FF 2014 585).
+
+5
+
+955.0
+
+Blanchiment d’argent
+
 de rachat, l’ayant droit n’est pas la personne qui a été mentionnée lors de la conclusion du contrat.
+Art. 628
 
-Art. 620
-
-Obligations de clarification
+Obligations de diligence particulières
 
 1 L’intermédiaire
 
 financier est tenu d’identifier l’objet et le but de la relation
-d’affaires souhaitée par le cocontractant. L’étendue des informations à collecter est
-fonction du risque que représente le cocontractant.
+d’affaires souhaitée par le cocontractant. L’étendue des informations à collecter, le
+niveau hiérarchique compétent pour décider de l’ouverture ou de la poursuite d’une
+relation d’affaires ainsi que la fréquence des contrôles sont fonction du risque que
+représente le cocontractant.
 
-2 L’intermédiaire financier doit clarifier l’arrière-plan économique et le but d’une
-transaction ou d’une relation d’affaires lorsque:
+2 L’intermédiaire financier doit clarifier l’arrière-plan et le but d’une transaction ou
 
-20
-
-21
-
-4
-
+d’une relation d’affaires lorsque:
 a.
 
 la transaction ou la relation d’affaires paraissent inhabituelles, sauf si leur
@@ -296,26 +392,55 @@ légalité est manifeste;
 b.
 
 des indices laissent supposer que des valeurs patrimoniales proviennent d’un
-crime, qu’une organisation criminelle (art. 260ter, ch. 1, CP21) exerce un
-pouvoir de disposition sur ces valeurs ou que celles-ci servent au financement du terrorisme (art. 260quinquies, al. 1, CP).
+crime ou d’un délit fiscal qualifié au sens de l’art. 305bis, ch. 1bis, CP29,
+qu’une organisation criminelle (art. 260ter, ch. 1, CP) exerce un pouvoir de
+disposition sur ces valeurs ou que celles-ci servent au financement du terrorisme (art. 260quinquies, al. 1, CP);
 
-Nouvelle teneur selon le ch. I 4 de la LF du 3 oct. 2008 sur la mise en œuvre des
-recommandations révisées du Groupe d’action financière, en vigueur depuis le
-1er fév. 2009 (RO 2009 361; FF 2007 5919).
-RS 311.0
+c.
 
-L sur le blanchiment d’argent
+la transaction ou la relation d’affaires comportent un risque accru;
 
+d.
+
+les données concernant un cocontractant, un ayant droit économique ou un
+signataire autorisé d’une relation d’affaires ou d’une transaction concordent
+avec celles qui ont été transmises à l’intermédiaire financier par la FINMA
+en vertu de l’art. 22a, al. 2, par un organisme d’autorégulation en vertu de
+l’art. 22a, al. 2, let. c, ou par la Commission fédérale des maisons de jeu en
+vertu de l’art. 22a, al. 3, ou présentent de grandes similitudes.
+
+3 Les relations d’affaires avec des personnes politiquement exposées à l’étranger,
+
+ainsi qu’avec les personnes qui leur sont proches au sens de l’art. 2a, al. 2, sont
+réputées comporter dans tous les cas un risque accru.
+4 Les relations d’affaires avec des personnes politiquement exposées en Suisse ou
+
+avec des personnes politiquement exposées au sein d’organisations internationales,
+ainsi qu’avec les personnes qui leur sont proches au sens de l’art. 2a, al. 2, sont
+réputées comporter un risque accru en relation avec un ou plusieurs autres critères de
+risque.
 Art. 7
-
-955.0
 
 Obligation d’établir et de conserver des documents
 
 1 L’intermédiaire financier doit établir des documents relatifs aux transactions effec-
 
 tuées ainsi qu’aux clarifications requises en vertu de la présente loi de manière à ce
-que des tiers experts en la matière puissent se faire une idée objective sur les transactions et les relations d’affaires ainsi que sur le respect des dispositions de la présente loi.
+que des tiers experts en la matière puissent se faire une idée objective sur les trans28
+
+29
+
+6
+
+Nouvelle teneur selon le ch. I 7 de la LF du 12 déc. 2014 sur la mise en œuvre des recommandations du Groupe d’action financière, révisées en 2012, en vigueur depuis le
+1er janv. 2016 (RO 2015 1389; FF 2014 585).
+RS 311.0
+
+L sur le blanchiment d’argent
+
+955.0
+
+actions et les relations d’affaires ainsi que sur le respect des dispositions de la présente loi.
 2 Il conserve les documents de manière à pouvoir satisfaire, dans un délai raisonna-
 
 ble, aux éventuelles demandes d’informations ou de séquestre présentées par les
@@ -323,7 +448,7 @@ autorités de poursuite pénale.
 3 Il conserve les documents dix ans après la cessation de la relation d’affaires ou
 
 après la fin de la transaction.
-Art. 7a22
+Art. 7a30
 
 Valeurs patrimoniales de faible valeur
 
@@ -336,9 +461,71 @@ Art. 8
 Mesures organisationnelles
 
 Les intermédiaires financiers prennent dans leur domaine les mesures nécessaires
-pour empêcher le blanchiment d’argent et le financement du terrorisme.23 Ils veillent
+pour empêcher le blanchiment d’argent et le financement du terrorisme.31 Ils veillent
 notamment à ce que leur personnel reçoive une formation suffisante et à ce que des
 contrôles soient effectués.
+
+Section 1a32 Obligations de diligence des négociants
+Art. 8a
+1 Les négociants visés à l’art. 2, al. 1, let. b, doivent remplir les obligations suivantes
+
+s’ils reçoivent plus de 100 000 francs en espèces dans le cadre d’une opération de
+négoce:
+a.
+
+vérification de l’identité du cocontractant (art. 3, al. 1);
+
+b.
+
+identification de l’ayant droit économique (art. 4, al. 1 et 2, let. a et b);
+
+c.
+
+établissement et conservation des documents (art. 7).
+
+2 Ils doivent clarifier l’arrière-plan et le but d’une opération lorsque:
+
+a.
+
+30
+
+31
+
+32
+
+l’opération paraît inhabituelle, sauf si sa légalité est manifeste;
+
+Introduit par le ch. I 4 de la LF du 3 oct. 2008 sur la mise en œuvre des recommandations
+révisées du Groupe d’action financière, en vigueur depuis le 1er fév. 2009 (RO 2009 361;
+FF 2007 5919).
+Nouvelle teneur selon le ch. I 4 de la LF du 3 oct. 2008 sur la mise en œuvre des recommandations révisées du Groupe d’action financière, en vigueur depuis le 1er fév. 2009
+(RO 2009 361; FF 2007 5919).
+Introduite par le ch. I 7 de la LF du 12 déc. 2014 sur la mise en œuvre des recommandations du Groupe d’action financière, révisées en 2012, en vigueur depuis le 1er janv. 2016
+(RO 2015 1389; FF 2014 585).
+
+7
+
+955.0
+
+Blanchiment d’argent
+
+b.
+
+des indices laissent supposer que des valeurs patrimoniales proviennent d’un
+crime ou d’un délit fiscal qualifié au sens de l’art. 305bis, ch. 1bis, CP33, ou
+qu’une organisation criminelle (art. 260ter, ch. 1, CP) exerce un pouvoir de
+disposition sur ces valeurs.
+
+3 Les négociants doivent remplir les obligations prévues aux al. 1 et 2 même si le
+
+paiement en espèces est effectué en plusieurs tranches d’un montant inférieur à
+100 000 francs, mais qui, additionnées, dépassent ce montant.
+4 Ils ne doivent pas remplir ces obligations lorsque les paiements dépassant 100 000
+
+francs sont effectués par le biais d’un intermédiaire financier.
+5 Le Conseil fédéral précise les obligations définies aux al. 1 et 2 et en règle les
+
+modalités d’application.
 
 Section 2
 
@@ -353,112 +540,157 @@ Obligation de communiquer
 matière de blanchiment d’argent au sens de l’art. 23 (bureau de communication):
 a.
 
-22
-
-23
-
-24
-
 s’il sait ou présume, sur la base de soupçons fondés, que les valeurs patrimoniales impliquées dans la relation d’affaires:
 1. ont un rapport avec une des infractions mentionnées aux art. 260ter,
-ch. 1, ou 305bis CP24,
+ch. 1, ou 305bis CP34,
+2.35 proviennent d’un crime ou d’un délit fiscal qualifié au sens de
+l’art. 305bis, ch. 1bis, CP,
+3. sont soumises au pouvoir de disposition d’une organisation criminelle,
+4. servent au financement du terrorisme (art. 260quinquies, al. 1, CP);
 
-Introduit par le ch. I 4 de la LF du 3 oct. 2008 sur la mise en œuvre des
-recommandations révisées du Groupe d’action financière, en vigueur depuis le
-1er fév. 2009 (RO 2009 361; FF 2007 5919).
-Nouvelle teneur selon le ch. I 4 de la LF du 3 oct. 2008 sur la mise en œuvre des
-recommandations révisées du Groupe d’action financière, en vigueur depuis le
-1er fév. 2009 (RO 2009 361; FF 2007 5919).
-RS 311.0
-
-5
-
-955.0
-
-Blanchiment d’argent
-
-2.
-3.
-4.
 b.
 
-proviennent d’un crime,
-sont soumises au pouvoir de disposition d’une organisation criminelle,
-servent au financement du terrorisme (art. 260quinquies, al. 1, CP);
-
 s’il rompt des négociations visant à établir une relation d’affaires en raison
-de soupçons fondés conformément à la let. a.25
+de soupçons fondés conformément à la let. a.
 
-1bis Dans toute communication effectuée en vertu de l’al. 1, le nom de l’intermédiaire financier doit apparaître; en revanche, le nom des employés chargés du
-dossier peut ne pas être mentionné, pour autant que le bureau de communication et
-l’autorité de poursuite pénale gardent la possibilité de prendre rapidement contact
-avec eux.26
-2 Les avocats et les notaires ne sont pas soumis à l’obligation de communiquer leurs
+c.36 s’il sait ou présume, sur la base des clarifications effectuées en vertu de
+l’art. 6, al. 2, let. d, que les données concernant une personne ou une organisation transmises par la FINMA, par la Commission fédérale des maisons de
+jeu ou par un organisme d’autorégulation concordent avec celles concernant
 
-soupçons dans la mesure où ils sont astreints au secret professionnel en vertu de
-l’art. 321 du code pénal.
-Art. 10
+33
+34
+35
 
-Blocage des avoirs
+36
 
-1 L’intermédiaire financier doit bloquer immédiatement les valeurs patrimoniales qui
+8
 
-lui sont confiées si elles ont un lien avec les informations communiquées en vertu de
-l’art. 9.27
-2 Il maintient le blocage des avoirs jusqu’à la réception d’une décision de l’autorité
-
-de poursuite pénale compétente, mais au maximum durant cinq jours ouvrables à
-compter du moment où il a informé le bureau de communication.
-3 …28
-
-Art. 10a29
-
-Interdiction d’informer
-
-1 L’intermédiaire financier ne doit informer ni les personnes concernées ni des tiers
-
-du fait qu’il a effectué une communication en vertu de l’art. 9 tant que dure le blocage des avoirs qu’il a décidé.
-2 Lorsque l’intermédiaire financier n’est pas en mesure de procéder lui-même au
-
-blocage, il peut informer l’intermédiaire financier soumis à la présente loi qui est en
-mesure de le faire.
-25
-
-26
-
-27
-
-28
-
-29
-
-6
-
-Nouvelle teneur selon le ch. I 4 de la LF du 3 oct. 2008 sur la mise en œuvre des
-recommandations révisées du Groupe d’action financière, en vigueur depuis le
-1er fév. 2009 (RO 2009 361; FF 2007 5919).
-Introduit par le ch. I 4 de la LF du 3 oct. 2008 sur la mise en œuvre des
-recommandations révisées du Groupe d’action financière, en vigueur depuis le
-1er fév. 2009 (RO 2009 361; FF 2007 5919).
-Nouvelle teneur selon le ch. I 4 de la LF du 3 oct. 2008 sur la mise en œuvre des
-recommandations révisées du Groupe d’action financière, en vigueur depuis le
-1er fév. 2009 (RO 2009 361; FF 2007 5919).
-Abrogé par selon le ch. I 4 de la LF du 3 oct. 2008 sur la mise en œuvre des
-recommandations révisées du Groupe d’action financière, avec effet au 1er fév. 2009
-(RO 2009 361; FF 2007 5919).
-Introduit par le ch. I 4 de la LF du 3 oct. 2008 sur la mise en œuvre des
-recommandations révisées du Groupe d’action financière, en vigueur depuis le
-1er fév. 2009 (RO 2009 361; FF 2007 5919).
+RS 311.0
+RS 311.0
+Nouvelle teneur selon le ch. I 7 de la LF du 12 déc. 2014 sur la mise en œuvre des recommandations du Groupe d’action financière, révisées en 2012, en vigueur depuis le
+1er janv. 2016 (RO 2015 1389; FF 2014 585).
+Introduite par le ch. I 7 de la LF du 12 déc. 2014 sur la mise en œuvre des recommandations du Groupe d’action financière, révisées en 2012, en vigueur depuis le 1er janv. 2016
+(RO 2015 1389; FF 2014 585).
 
 L sur le blanchiment d’argent
 
 955.0
 
+un cocontractant, un ayant droit économique ou un signataire autorisé d’une
+relation d’affaires ou d’une transaction.37
+1bis Le négociant informe immédiatement le bureau de communication s’il sait ou
+présume, sur la base de soupçons fondés, que les espèces utilisées lors d’une opération de négoce:
+
+a.
+
+ont un rapport avec une des infractions mentionnées aux art. 260ter, ch. 1, ou
+305bis CP;
+
+b.
+
+proviennent d’un crime ou d’un délit fiscal qualifié au sens de l’art. 305bis,
+ch. 1bis, CP; ou
+
+c.
+
+sont soumises au pouvoir de disposition d’une organisation criminelle.38
+
+1ter Dans
+
+les communications effectuées en vertu des al. 1 et 1bis, le nom de
+l’intermédiaire financier ou du négociant doit apparaître. En revanche, le nom des
+employés de l’intermédiaire financier ou du négociant chargés du dossier peut ne pas
+être mentionné, pour autant que le bureau de communication et l’autorité de poursuite pénale gardent la possibilité de prendre rapidement contact avec eux.39
+2 Les avocats et les notaires ne sont pas soumis à l’obligation de communiquer leurs
+
+soupçons dans la mesure où ils sont astreints au secret professionnel en vertu de
+l’art. 321 du code pénal.
+Art. 9a40
+
+Ordres des clients portant sur les valeurs patrimoniales
+communiquées
+
+Pendant l’analyse effectuée par le bureau de communication selon l’art. 23, al. 2,
+l’intermédiaire financier exécute les ordres des clients portant sur les valeurs patrimoniales communiquées en vertu de l’art. 9, al. 1, let. a, de la présente loi ou en
+vertu de l’art. 305ter, al. 2, CP41.
+
+37
+
+38
+
+39
+
+40
+
+41
+
+Nouvelle teneur selon le ch. I 4 de la LF du 3 oct. 2008 sur la mise en œuvre des recommandations révisées du Groupe d’action financière, en vigueur depuis le 1er fév. 2009
+(RO 2009 361; FF 2007 5919).
+Introduit par le ch. I 4 de la LF du 3 oct. 2008 sur la mise en œuvre des recommandations
+révisées du Groupe d’action financière (RO 2009 361; FF 2007 5919). Nouvelle teneur
+selon le ch. I 7 de la LF du 12 déc. 2014 sur la mise en œuvre des recommandations du
+Groupe d’action financière, révisées en 2012, en vigueur depuis le 1er janv. 2016
+(RO 2015 1389; FF 2014 585).
+Introduit par le ch. I 7 de la LF du 12 déc. 2014 sur la mise en œuvre des recommandations du Groupe d’action financière, révisées en 2012, en vigueur depuis le 1er janv. 2016
+(RO 2015 1389; FF 2014 585).
+Introduit par le ch. I 7 de la LF du 12 déc. 2014 sur la mise en œuvre des recommandations du Groupe d’action financière, révisées en 2012, en vigueur depuis le 1er janv. 2016
+(RO 2015 1389; FF 2014 585).
+RS 311.0
+
+9
+
+955.0
+
+Blanchiment d’argent
+
+Art. 1042
+
+Blocage des avoirs
+
+1 L’intermédiaire financier bloque les valeurs patrimoniales qui lui sont confiées et
+
+qui ont un lien avec les informations communiquées en vertu de l’art. 9, al. 1, let. a,
+de la présente loi ou de l’art. 305ter, al. 2, CP43 dès que le bureau de communication
+lui notifie qu’il a transmis ces informations à une autorité de poursuite pénale.
+1bis L’intermédiaire financier bloque immédiatement les valeurs patrimoniales qui lui
+sont confiées et qui ont un lien avec les informations communiquées en vertu de
+l’art. 9, al. 1, let. c.
+2 Il maintient le blocage des avoirs jusqu’à la réception d’une décision de l’autorité
+
+de poursuite pénale compétente, mais durant cinq jours ouvrables au plus à compter
+du moment où le bureau de communication lui a notifié avoir transmis les informations à une autorité de poursuite pénale dans le cas de l’al. 1 ou du moment ou il a
+informé le bureau de communication dans le cas de l’al. 1bis.
+Art. 10a44
+
+Interdiction d’informer
+
+1 L’intermédiaire financier ne doit informer ni les personnes concernées, ni aucun
+
+tiers, du fait qu’il a effectué une communication en vertu de l’art. 9 de la présente loi
+ou de l’art. 305ter, al. 2, CP45. L’organisme d’autorégulation auquel l’intermédiaire
+financier est affilié n’est pas considéré comme un tiers. Il en va de même de la
+FINMA et de la Commission fédérale des maisons de jeux en ce qui concerne les
+intermédiaires financiers assujettis à leur surveillance.46
+2 Lorsque l’intermédiaire financier n’est pas en mesure de procéder lui-même au
+
+blocage, il peut informer l’intermédiaire financier soumis à la présente loi qui est en
+mesure de le faire.
 3 L’intermédiaire financier peut également informer un autre intermédiaire financier
 
 soumis à la présente loi du fait qu’il a effectué une communication en vertu de
 l’art. 9, si cela est nécessaire au respect des obligations découlant de la présente loi
 et que tous les deux remplissent l’une des conditions suivantes:
+
+42
+
+43
+44
+
+45
+46
+
+10
+
 a.
 
 fournir à un client des services communs en relation avec la gestion des
@@ -468,10 +700,31 @@ b.
 
 faire partie du même groupe de sociétés.
 
+Nouvelle teneur selon le ch. I 7 de la LF du 12 déc. 2014 sur la mise en œuvre des recommandations du Groupe d’action financière, révisées en 2012, en vigueur depuis le
+1er janv. 2016 (RO 2015 1389; FF 2014 585).
+RS 311.0
+Introduit par le ch. I 4 de la LF du 3 oct. 2008 sur la mise en œuvre des recommandations
+révisées du Groupe d’action financière, en vigueur depuis le 1er fév. 2009 (RO 2009 361;
+FF 2007 5919).
+RS 311.0
+Nouvelle teneur selon le ch. I 7 de la LF du 12 déc. 2014 sur la mise en œuvre des recommandations du Groupe d’action financière, révisées en 2012, en vigueur depuis le
+1er janv. 2016 (RO 2015 1389; FF 2014 585).
+
+L sur le blanchiment d’argent
+
+955.0
+
 4 Un intermédiaire financier qui a été informé au sens de l’al. 2 ou de l’al. 3 est
 
 soumis à l’interdiction d’informer prévue à l’al. 1.
-Art. 1130
+5 Le négociant ne doit informer ni les personnes concernées ni des tiers du fait qu’il
+
+a effectué une communication en vertu de l’art. 9.47
+6 L’intermédiaire financier n’est pas soumis à l’interdiction d’informer au sens des
+
+al. 1 et 5 lorsqu’il s’agit de sauvegarder ses propres intérêts dans le cadre d’une
+procédure civile, pénale ou administrative.48
+Art. 1149
 
 Exclusion de la responsabilité pénale et civile
 
@@ -482,10 +735,10 @@ violation du secret de fonction, du secret professionnel ou du secret d’affair
 être rendu responsable de violation de contrat.
 2 L’al. 1 s’applique également à l’intermédiaire financier qui procède à une commu-
 
-nication au sens de l’art. 305ter, al. 2, CP31, et aux organismes d’autorégulation qui
+nication au sens de l’art. 305ter, al. 2, CP50, et aux organismes d’autorégulation qui
 procèdent à une dénonciation au sens de l’art. 27, al. 4.
 
-Section 332
+Section 351
 
 Remise d’informations
 
@@ -494,7 +747,7 @@ Art. 11a
 
 le bureau de communication a besoin d’informations supplémentaires
 pour l’analyse d’une communication reçue en vertu de l’art. 9 de la présente loi ou
-de l’art. 305ter, al. 2, CP33, l’intermédiaire financier auteur de la communication doit,
+de l’art. 305ter, al. 2, CP52, l’intermédiaire financier auteur de la communication doit,
 pour autant qu’il dispose de ces informations, les lui fournir sur demande.
 2 Lorsque l’analyse montre qu’outre l’intermédiaire financier auteur de la communi-
 
@@ -503,22 +756,28 @@ fournir toutes les informations y afférentes au bureau de communication à la d
 3 Le bureau de communication fixe le délai dans lequel les intermédiaires financiers
 
 visés aux al. 1 et 2 doivent fournir les informations demandées.
+47
 
-30
+48
 
-31
-32
-33
+49
 
-Nouvelle teneur selon le ch. I 4 de la LF du 3 oct. 2008 sur la mise en œuvre des
-recommandations révisées du Groupe d’action financière, en vigueur depuis le
-1er fév. 2009 (RO 2009 361; FF 2007 5919).
+50
+51
+52
+
+Introduit par le ch. I 7 de la LF du 12 déc. 2014 sur la mise en œuvre des recommandations du Groupe d’action financière, révisées en 2012, en vigueur depuis le 1er janv. 2016
+(RO 2015 1389; FF 2014 585).
+Introduit par le ch. I 7 de la LF du 12 déc. 2014 sur la mise en œuvre des recommandations du Groupe d’action financière, révisées en 2012, en vigueur depuis le 1er janv. 2016
+(RO 2015 1389; FF 2014 585).
+Nouvelle teneur selon le ch. I 4 de la LF du 3 oct. 2008 sur la mise en œuvre des recommandations révisées du Groupe d’action financière, en vigueur depuis le 1er fév. 2009
+(RO 2009 361; FF 2007 5919).
 RS 311.0
 Introduite par le ch. I de la LF du 21 juin 2013, en vigueur depuis le 1er nov. 2013
 (RO 2013 3493; FF 2012 6449).
 RS 311.0
 
-7
+11
 
 955.0
 
@@ -538,17 +797,14 @@ Section 1
 Surveillance
 Dispositions générales
 
-Art. 1234
+Art. 1253
 
 Compétence
 
 Les organes suivants veillent à ce que les intermédiaires financiers respectent les
 obligations définies au chapitre 2:
-a.
-
-s’agissant des intermédiaires financiers visés à l’art. 2, al. 2, let. a à d, la
+a.54 s’agissant des intermédiaires financiers visés à l’art. 2, al. 2, let. a à dter, la
 FINMA;
-
 b.
 
 s’agissant des intermédiaires financiers visés à l’art. 2, al. 2, let. e, la Commission fédérale des maisons de jeu;
@@ -560,7 +816,7 @@ s’agissant des intermédiaires financiers visés à l’art. 2, al. 3:
 2. la FINMA, si les intermédiaires financiers ne sont pas affiliés à un
 organisme d’autorégulation reconnu.
 
-Art. 1335
+Art. 1355
 Art. 14
 
 Obligation d’obtenir une autorisation et de s’affilier
@@ -568,14 +824,15 @@ Obligation d’obtenir une autorisation et de s’affilier
 1 Tout intermédiaire financier visé à l’art. 2, al. 3, qui n’est pas affilié à un orga-
 
 nisme d’autorégulation reconnu doit demander à la FINMA l’autorisation d’exercer
-son activité.36
+son activité.56
 2 L’autorisation lui est accordée s’il remplit les conditions suivantes:
 
-34
-35
-36
+53
+54
+55
+56
 
-8
+12
 
 a.
 
@@ -586,45 +843,99 @@ b.
 disposer de prescriptions internes et d’une organisation propres à garantir le
 respect des obligations découlant de la présente loi;
 
-c.
-
-jouir d’une bonne réputation et présenter toutes garanties de respecter les
-obligations découlant de la présente loi, cette disposition s’appliquant aussi
-aux personnes chargées de l’administration ou de la direction de ses affaires.
-Nouvelle teneur selon le ch. 17 de l’annexe à la LF du 22 juin 2007 sur la surveillance des
+Nouvelle teneur selon le ch. 17 de l’annexe à la L du 22 juin 2007 sur la surveillance des
 marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207; FF 2006 2741).
-Abrogé par le ch. 17 de l’annexe à la LF du 22 juin 2007 sur la surveillance des marchés
+Nouvelle teneur selon le ch. 12 de l’annexe à la L du 19 juin 2015 sur l’infrastructure des
+marchés financiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
+Abrogé par le ch. 17 de l’annexe à la L du 22 juin 2007 sur la surveillance des marchés
 financiers, avec effet au 1er janv. 2009 (RO 2008 5207; FF 2006 2741).
-Nouvelle teneur selon le ch. 17 de l’annexe à la LF du 22 juin 2007 sur la surveillance des
+Nouvelle teneur selon le ch. 17 de l’annexe à la L du 22 juin 2007 sur la surveillance des
 marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207; FF 2006 2741).
 
 L sur le blanchiment d’argent
 
+c.
+
 955.0
+
+jouir d’une bonne réputation et présenter toutes garanties de respecter les
+obligations découlant de la présente loi, cette disposition s’appliquant aussi
+aux personnes chargées de l’administration ou de la direction de ses affaires.
 
 3 Les avocats et les notaires agissant en qualité d’intermédiaires financiers doivent
 
 s’affilier à un organisme d’autorégulation.
-Art. 1537
+Art. 1557
 
-Section 238
+Obligation de contrôler incombant aux négociants
+
+1 Les négociants qui doivent remplir les obligations de diligence visées à l’art. 8a
+
+chargent un organe de révision de vérifier qu’ils respectent les obligations définies
+au chapitre 2.
+2 Des réviseurs selon l’art. 5 ou des entreprises de révision selon l’art. 6 de la loi du
+
+16 décembre 2005 sur la surveillance de la révision58 peuvent être mandatés en
+qualité d’organe de révision s’ils possèdent les connaissances techniques requi-ses et
+l’expérience nécessaire.
+3 Les négociants sont tenus de fournir à l’organe de révision tous les renseignements
+
+et documents nécessaires au contrôle.
+4 L’organe de révision vérifie que les obligations fixées dans la présente loi sont
+
+respectées et établit un rapport à l’intention de l’organe responsable du négociant
+soumis au contrôle.
+5 Si un négociant ne remplit pas son obligation de communiquer, l’organe de révi-
+
+sion prévient immédiatement le bureau de communication lorsque des soupçons
+fondés permettent de présumer:
+a.59 qu’une infraction mentionnée aux art. 260ter, ch. 1, ou 305bis CP60 a été
+commise;
+
+57
+
+58
+59
+60
+
+b.
+
+que des valeurs patrimoniales proviennent d’un crime ou d’un délit fiscal
+qualifié au sens de l’art. 305bis, ch. 1bis, CP; ou
+
+c.
+
+que des valeurs patrimoniales sont soumises au pouvoir de disposition d’une
+organisation criminelle.
+
+Nouvelle teneur selon le ch. I 7 de la LF du 12 déc. 2014 sur la mise en œuvre des recommandations du Groupe d’action financière, révisées en 2012, en vigueur depuis le
+1er janv. 2016 (RO 2015 1389; FF 2014 585).
+RS 221.302
+Rectifiée par la Commission de rédaction de l’Ass. féd. (art. 58, al. 1, LParl; RS 171.10).
+RS 311.0
+
+13
+
+955.0
+
+Blanchiment d’argent
+
+Section 261
 Obligation de communiquer des autorités de surveillance
 Art. 16
 1 La FINMA et la Commission fédérale des maisons de jeu préviennent immédiate-
 
-ment le bureau de communication lorsque des soupçons fondés permettent de présumer:39
-a.40 qu’une infraction mentionnée aux art. 260ter, ch. 1, 305bis ou 305ter, al. 1,
-CP41 a été commise;
-b.
-
-que des valeurs patrimoniales proviennent d’un crime;
-
+ment le bureau de communication lorsque des soupçons fondés permettent de présumer:62
+a.63 qu’une infraction mentionnée aux art. 260ter, ch. 1, 305bis ou 305ter, al. 1,
+CP64 a été commise;
+b.65 que des valeurs patrimoniales proviennent d’un crime ou d’un délit fiscal
+qualifié au sens de l’art. 305bis, ch. 1bis, CP;
 c.
 
 que des valeurs patrimoniales sont soumises au pouvoir de disposition d’une
 organisation criminelle; ou
 
-d.42 que des valeurs patrimoniales servent au financement du terrorisme
+d.66 que des valeurs patrimoniales servent au financement du terrorisme
 (art. 260quinquies, al. 1, CP).
 2 L’obligation
 
@@ -632,37 +943,7 @@ de communiquer au sens de l’al. 1 est valable pour autant que
 l’intermédiaire financier ou l’organisme d’autorégulation n’aient pas déjà signalé le
 cas au bureau de communication.
 
-37
-38
-39
-
-40
-
-41
-42
-
-Abrogé par le ch. 17 de l’annexe à la LF du 22 juin 2007 sur la surveillance des marchés
-financiers, avec effet au 1er janv. 2009 (RO 2008 5207; FF 2006 2741).
-Nouvelle teneur selon le ch. 17 de l’annexe à la LF du 22 juin 2007 sur la surveillance des
-marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207; FF 2006 2741).
-Nouvelle teneur selon le ch. I 4 de la LF du 3 oct. 2008 sur la mise en œuvre des
-recommandations révisées du Groupe d’action financière, en vigueur depuis le
-1er fév. 2009 (RO 2009 361; FF 2007 5919).
-Nouvelle teneur selon le ch. I 4 de la LF du 3 oct. 2008 sur la mise en œuvre des
-recommandations révisées du Groupe d’action financière, en vigueur depuis le
-1er fév. 2009 (RO 2009 361; FF 2007 5919).
-RS 311.0
-Introduite par le ch. I 4 de la LF du 3 oct. 2008 sur la mise en œuvre des
-recommandations révisées du Groupe d’action financière, en vigueur depuis
-le 1er fév. 2009 (RO 2009 361; FF 2007 5919).
-
-9
-
-955.0
-
-Blanchiment d’argent
-
-Section 343
+Section 367
 Surveillance des intermédiaires financiers visés à l’art. 2, al. 2
 Art. 17
 
@@ -673,15 +954,47 @@ intermédiaires financiers visés à l’art. 2, al. 2, qui sont assujettis à l
 les obligations de diligence définies au chapitre 2 et en règlent les modalités
 d’application, pour autant qu’aucun organisme d’autorégulation ne l’ait fait.
 
+61
+62
+
+63
+
+64
+65
+
+66
+
+67
+
+14
+
+Nouvelle teneur selon le ch. 17 de l’annexe à la L du 22 juin 2007 sur la surveillance des
+marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207; FF 2006 2741).
+Nouvelle teneur selon le ch. I 4 de la LF du 3 oct. 2008 sur la mise en œuvre des recommandations révisées du Groupe d’action financière, en vigueur depuis le 1er fév. 2009
+(RO 2009 361; FF 2007 5919).
+Nouvelle teneur selon le ch. I 4 de la LF du 3 oct. 2008 sur la mise en œuvre des recommandations révisées du Groupe d’action financière, en vigueur depuis le 1er fév. 2009
+(RO 2009 361; FF 2007 5919).
+RS 311.0
+Nouvelle teneur selon le ch. I 7 de la LF du 12 déc. 2014 sur la mise en œuvre des recommandations du Groupe d’action financière, révisées en 2012, en vigueur depuis le
+1er janv. 2016 (RO 2015 1389; FF 2014 585).
+Introduite par le ch. I 4 de la LF du 3 oct. 2008 sur la mise en œuvre des recommandations révisées du Groupe d’action financière, en vigueur depuis le 1er fév. 2009
+(RO 2009 361; FF 2007 5919).
+Nouvelle teneur selon le ch. 17 de l’annexe à la L du 22 juin 2007 sur la surveillance des
+marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207; FF 2006 2741).
+
+L sur le blanchiment d’argent
+
+955.0
+
 Section 3a
-Surveillance des intermédiaires financiers visés à l’art. 2, al. 344
+Surveillance des intermédiaires financiers visés à l’art. 2, al. 368
 Art. 18
 
-Tâches de la FINMA45
+Tâches de la FINMA69
 
 1 Dans le cadre de la surveillance des intermédiaires financiers visés à l’art. 2, al. 3,
 
-la FINMA assume les tâches suivantes:46
+la FINMA assume les tâches suivantes:70
 a.
 
 elle octroie ou retire la reconnaissance aux organismes d’autorégulation;
@@ -712,40 +1025,25 @@ elle tient un registre des intermédiaires financiers qui lui sont directement
 soumis et des personnes auxquelles elle a refusé l’autorisation d’exercer
 l’activité d’intermédiaire financier.
 
-2 …47
+2 …71
 3 Les organismes d’autorégulation doivent, en vue de garantir le respect du secret
 
 professionnel, faire effectuer les contrôles au sens de la présente loi (contrôles LBA)
-43
-44
-45
-46
-47
-
-10
-
-Nouvelle teneur selon le ch. 17 de l’annexe à la LF du 22 juin 2007 sur la surveillance des
-marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207; FF 2006 2741).
-Introduit par le ch. 17 de l’annexe à la LF du 22 juin 2007 sur la surveillance des marchés
-financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207; FF 2006 2741).
-Nouvelle teneur selon le ch. 17 de l’annexe à la LF du 22 juin 2007 sur la surveillance des
-marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207; FF 2006 2741).
-Nouvelle teneur selon le ch. 17 de l’annexe à la LF du 22 juin 2007 sur la surveillance des
-marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207; FF 2006 2741).
-Abrogé par le ch. 7 de l’annexe à la LF du 20 juin 2014 (Concentration de la surveillance
-des entreprises de révision et des sociétés d’audit), avec effet au 1er janv. 2015
-(RO 2014 4073; FF 2013 6147).
-
-L sur le blanchiment d’argent
-
-955.0
-
 auprès des avocats et des notaires par des avocats et des notaires. Le Conseil fédéral
 fixe les conditions particulières pour l’octroi de l’agrément les concernant selon
-l’art. 9a, al. 5, de la loi du 16 décembre 2005 sur la surveillance de la révision48.49
+l’art. 9a, al. 5, de la loi du 16 décembre 2005 sur la surveillance de la révision72.73
 4 Les avocats et les notaires chargés des contrôles LBA doivent impérativement
 
 remplir les conditions suivantes:
+
+68
+69
+70
+71
+
+72
+73
+
 a.
 
 détenir le brevet d’avocat ou de notaire;
@@ -754,15 +1052,35 @@ b.
 
 offrir toutes les garanties d’une activité de révision irréprochable;
 
+Introduit par le ch. 17 de l’annexe à la L du 22 juin 2007 sur la surveillance des marchés
+financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207; FF 2006 2741).
+Nouvelle teneur selon le ch. 17 de l’annexe à la L du 22 juin 2007 sur la surveillance des
+marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207; FF 2006 2741).
+Nouvelle teneur selon le ch. 17 de l’annexe à la L du 22 juin 2007 sur la surveillance des
+marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207; FF 2006 2741).
+Abrogé par le ch. 7 de l’annexe à la LF du 20 juin 2014 (Concentration de la surveillance
+des entreprises de révision et des sociétés d’audit), avec effet au 1er janv. 2015
+(RO 2014 4073; FF 2013 6147).
+RS 221.302
+Nouvelle teneur selon le ch. 7 de l’annexe à la LF du 20 juin 2014 (Concentration de la
+surveillance des entreprises de révision et des sociétés d’audit), en vigueur depuis le
+1er janv. 2015 (RO 2014 4073; FF 2013 6147).
+
+15
+
+955.0
+
+Blanchiment d’argent
+
 c.
 
 justifier des connaissances requises en matière de législation sur le blanchiment d’argent ainsi que de l’expérience et de la formation continue adéquates;
 
 d.
 
-justifier de leur indépendance à l’égard du membre faisant l’objet du contrôle.50
+justifier de leur indépendance à l’égard du membre faisant l’objet du contrôle.74
 
-Art. 18a51
+Art. 18a75
 
 Registre public
 
@@ -772,75 +1090,130 @@ sont affiliés à un organisme d’autorégulation. Ce registre est accessible a
 sous forme électronique.
 2 La FINMA rend ces données accessibles par procédure d’appel.
 
-Art. 1952
-Art. 19a53
+Art. 1976
+Art. 19a77
 
 Audit
 
 Les intermédiaires financiers visés à l’art. 2, al. 3, assujettis à la surveillance directe
 de la FINMA, doivent charger une société d’audit agréée par l’Autorité fédérale de
 surveillance en matière de révision selon l’art. 9a de la loi du 16 décembre 2005 sur
-la surveillance de la révision54 de procéder à un audit conformément à l’art. 24 de la
-loi du 22 juin 2007 sur la surveillance des marchés financiers55.
+la surveillance de la révision78 de procéder à un audit conformément à l’art. 24 de la
+loi du 22 juin 2007 sur la surveillance des marchés financiers79.
+Art. 19b80
+Art. 2081
 
-48
-49
+Conséquences du retrait de l’autorisation
 
-50
+Lorsque la FINMA, en vertu de l’art. 37 de la loi du 22 juin 2007 sur la surveillance
+des marchés financiers82 retire son autorisation à un intermédiaire au sens de l’art. 2,
+74
 
-51
-52
-53
+75
+76
+77
 
-54
-55
+78
+79
+80
 
-RS 221.302
-Nouvelle teneur selon le ch. 7 de l’annexe à la LF du 20 juin 2014 (Concentration de la
-surveillance des entreprises de révision et des sociétés d’audit), en vigueur depuis le
-1er janv. 2015 (RO 2014 4073; FF 2013 6147).
+81
+82
+
+16
+
 Introduit par le ch. 7 de l’annexe à la LF du 20 juin 2014 (Concentration de la surveillance des entreprises de révision et des sociétés d’audit), en vigueur depuis le
 1er janv. 2015 (RO 2014 4073; FF 2013 6147).
-Introduit par le ch. 17 de l’annexe à la LF du 22 juin 2007 sur la surveillance des marchés
+Introduit par le ch. 17 de l’annexe à la L du 22 juin 2007 sur la surveillance des marchés
 financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207; FF 2006 2741).
-Abrogé par le ch. 17 de l’annexe à la LF du 22 juin 2007 sur la surveillance des marchés
+Abrogé par le ch. 17 de l’annexe à la L du 22 juin 2007 sur la surveillance des marchés
 financiers, avec effet au 1er janv. 2009 (RO 2008 5207; FF 2006 2741).
-Introduit par le ch. 17 de l’annexe à la LF du 22 juin 2007 sur la surveillance des marchés
+Introduit par le ch. 17 de l’annexe à la L du 22 juin 2007 sur la surveillance des marchés
 financiers (RO 2008 5207; FF 2006 2741). Nouvelle teneur selon le ch. 7 de l’annexe à la
 LF du 20 juin 2014 (Concentration de la surveillance des entreprises de révision et des
 sociétés d’audit), en vigueur depuis le 1er janv. 2015 (RO 2014 4073; FF 2013 6147).
 RS 221.302
 RS 956.1
+Introduit par le ch. 17 de l’annexe à la L du 22 juin 2007 sur la surveillance des marchés
+financiers (RO 2008 5207; FF 2006 2741). Abrogé par le ch. 9 de l’annexe à la LF du
+20 juin 2014 (Concentration de la surveillance des entreprises de révision et des sociétés
+d’audit), avec effet au 1er janv. 2015 (RO 2014 4073; FF 2013 6147).
+Nouvelle teneur selon le ch. 17 de l’annexe à la L du 22 juin 2007 sur la surveillance des
+marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207; FF 2006 2741).
+RS 956.1
 
-11
+L sur le blanchiment d’argent
+
+955.0
+
+al. 3, soumis à sa surveillance directe, les personnes morales, les sociétés en nom
+collectif et les sociétés en commandite sont dissoutes et les raisons individuelles,
+radiées du registre du commerce.
+Art. 21 et 2283
+
+Section 3b84
+Transmission de données relatives à des activités terroristes
+Art. 22a
+1 Le Département fédéral des finances (DFF) transmet à la FINMA et à la Commis-
+
+sion fédérale des maisons de jeu les données communiquées et publiées par un autre
+Etat concernant des personnes et des organisations qui, conformément à la résolution 1373 du Conseil de sécurité (2001)85, ont été listées dans cet Etat comme
+menant ou soutenant des activités terroristes.
+2 La FINMA transmet les données reçues du DFF:
+
+a.
+
+aux intermédiaires financiers au sens de l’art. 2, al. 2, assujettis à sa surveillance;
+
+b.
+
+aux intermédiaires financiers au sens de l’art. 2, al. 3, assujettis à sa surveillance;
+
+c.
+
+aux organismes d’autorégulation à l’attention des intermédiaires financiers
+qui leurs sont affiliés.
+
+3 L’obligation de transmettre les données au sens de l’al. 2, let. a, vaut également
+
+pour la Commission fédérale des maisons de jeu.
+4 Le DFF ne transmet aucune donnée à la FINMA et à la Commission fédérale des
+
+maisons de jeu si, après consultation du Département fédéral des affaires étrangères,
+du Département fédéral de justice et police, du Département fédéral de la défense, de
+la protecion de la population et des sports et du Département fédéral de l’économie,
+de la formation et de la recherche, il doit présumer qu’il en résulterait une violation
+des droits de l’homme ou des principes de l’Etat de droit.
+
+83
+84
+
+85
+
+Abrogés par le ch. 17 de l’annexe à la L du 22 juin 2007 sur la surveillance des marchés
+financiers, avec effet au 1er janv. 2009 (RO 2008 5207; FF 2006 2741).
+Introduite par le ch. I 7 de la LF du 12 déc. 2014 sur la mise en œuvre des recommandations du Groupe d’action financière, révisées en 2012, en vigueur depuis le 1er janv. 2016
+(RO 2015 1389; FF 2014 585).
+www.un.org  Français  Paix et sécurité  Conseil de sécurité  Résolutions 
+2001  1373
+
+17
 
 955.0
 
 Blanchiment d’argent
 
-Art. 19b56
-Art. 2057
-
-Conséquences du retrait de l’autorisation
-
-Lorsque la FINMA, en vertu de l’art. 37 de la loi du 22 juin 2007 sur la surveillance
-des marchés financiers58 retire son autorisation à un intermédiaire au sens de l’art. 2,
-al. 3, soumis à sa surveillance directe, les personnes morales, les sociétés en nom
-collectif et les sociétés en commandite sont dissoutes et les raisons individuelles,
-radiées du registre du commerce.
-Art. 21 et 2259
-
 Section 4
 Bureau de communication en matière de blanchiment d’argent
 Art. 23
-1 L’Office fédéral de la police60 gère le Bureau de communication en matière de
+1 L’Office fédéral de la police86 gère le Bureau de communication en matière de
 
 blanchiment d’argent.
 2 Le
 
 bureau de communication vérifie et analyse les informations qui lui sont
 communiquées. Au besoin, il requiert des informations supplémentaires en vertu de
-l’art. 11a.61
+l’art. 11a.87
 
 3 Il gère son propre système de traitement des données relatives au blanchiment
 
@@ -848,56 +1221,61 @@ d’argent.
 4 Le bureau de communication dénonce immédiatement le cas à l’autorité de pour-
 
 suite pénale compétente lorsque des soupçons fondés permettent de présumer:
-
-56
-
-57
-58
-59
-60
-
-61
-62
-
-12
-
 a.
 
-qu’une infraction au sens des art. 260ter, ch. 1, 305bis ou 305ter, al. 1, CP62 a
+qu’une infraction au sens des art. 260ter, ch. 1, 305bis ou 305ter, al. 1, CP88 a
 été commise;
 
-b.
-
-que des valeurs patrimoniales proviennent d’un crime;
-
+b.89 que des valeurs patrimoniales proviennent d’un crime ou d’un délit fiscal
+qualifié au sens de l’art. 305bis, ch. 1bis, CP;
 c.
 
 que des valeurs patrimoniales sont soumises au pouvoir de disposition d’une
 organisation criminelle;
-Introduit par le ch. 17 de l’annexe à la LF du 22 juin 2007 sur la surveillance des marchés
-financiers (RO 2008 5207; FF 2006 2741). Abrogé par le ch. 9 de l’annexe à la LF du
-20 juin 2014 (Concentration de la surveillance des entreprises de révision et des sociétés
-d’audit), avec effet au 1er janv. 2015 (RO 2014 4073; FF 2013 6147).
-Nouvelle teneur selon le ch. 17 de l’annexe à la LF du 22 juin 2007 sur la surveillance des
-marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207; FF 2006 2741).
-RS 956.1
-Abrogés par le ch. 17 de l’annexe à la LF du 22 juin 2007 sur la surveillance des marchés
-financiers, avec effet au 1er janv. 2009 (RO 2008 5207; FF 2006 2741).
+
+d.
+
+que des valeurs patrimoniales servent au financement du terrorisme
+(art. 260quinquies, al. 1, CP).90
+
+5 Le bureau de communication indique à l’intermédiaire financier, dans un délai de
+
+20 jours ouvrables, s’il transmet ou non les informations communiquées en vertu de
+l’art. 9, al. 1, let. a, à une autorité de poursuite pénale.91
+6 Le bureau de communication indique à l’intermédiaire financier s’il transmet ou
+non les informations communiquées en vertu de l’art. 305ter, al. 2, CP à une autorité
+de poursuite pénale.92
+
+86
+
+87
+88
+89
+
+90
+
+91
+
+92
+
+18
+
 La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
 l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a été tenu compte
 de cette mod. dans tout le texte.
 Nouvelle teneur selon le ch. I de la LF du 21 juin 2013, en vigueur depuis le 1er nov. 2013
 (RO 2013 3493; FF 2012 6449).
 RS 311.0
+Nouvelle teneur selon le ch. I 7 de la LF du 12 déc. 2014 sur la mise en œuvre des recommandations du Groupe d’action financière, révisées en 2012, en vigueur depuis le
+1er janv. 2016 (RO 2015 1389; FF 2014 585).
+Nouvelle teneur selon le ch. I 4 de la LF du 3 oct. 2008 sur la mise en œuvre des recommandations révisées du Groupe d’action financière, en vigueur depuis le 1er fév. 2009
+(RO 2009 361; FF 2007 5919).
+Introduit par le ch. I 7 de la LF du 12 déc. 2014 sur la mise en œuvre des recommandations du Groupe d’action financière, révisées en 2012, en vigueur depuis le 1er janv. 2016
+(RO 2015 1389; FF 2014 585).
+Introduit par le ch. I 7 de la LF du 12 déc. 2014 sur la mise en œuvre des recommandations du Groupe d’action financière, révisées en 2012, en vigueur depuis le 1er janv. 2016
+(RO 2015 1389; FF 2014 585).
 
 L sur le blanchiment d’argent
-
-d.
-
-955.0
-
-que des valeurs patrimoniales servent au financement du terrorisme
-(art. 260quinquies, al. 1, CP).63
 
 Section 5
 
@@ -906,6 +1284,8 @@ Organismes d’autorégulation
 Art. 24
 
 Reconnaissance
+
+955.0
 
 1 Les organismes d’autorégulation doivent satisfaire aux exigences suivantes pour
 
@@ -921,17 +1301,17 @@ les obligations définies au chap. 2;
 
 c.
 
-garantir que les personnes et les organes chargés du contrôle:64
+garantir que les personnes et les organes chargés du contrôle:93
 1. disposent des connaissances professionnelles requises,
 2. présentent toutes garanties quant à une activité de contrôle irréprochable,
 3. sont indépendantes de la direction et de l’administration des intermédiaires financiers qu’ils doivent contrôler;
 
-d.65 garantir que les sociétés d’audit qu’ils ont chargées d’effectuer les contrôles
+d.94 garantir que les sociétés d’audit qu’ils ont chargées d’effectuer les contrôles
 remplissent les mêmes conditions d’agrément que celles requises pour les
 sociétés d’audit agréées pour auditer les intermédiaires financiers directement assujettis à la FINMA au sens de l’art. 19a.
 2 Les organismes d’autorégulation des entreprises de transport concessionnaires au
 
-sens de la loi du 20 mars 2009 sur le transport de voyageurs66 doivent être indépendants de la direction.67
+sens de la loi du 20 mars 2009 sur le transport de voyageurs95 doivent être indépendants de la direction.96
 Art. 25
 
 Règlement
@@ -941,35 +1321,14 @@ Règlement
 
 sont affiliés les obligations de diligence définies au chap. 2 et règlent les modalités
 d’application.
-
-63
-
-64
-
-65
-
-66
-67
-
-Nouvelle teneur selon le ch. I 4 de la LF du 3 oct. 2008 sur la mise en œuvre des
-recommandations révisées du Groupe d’action financière, en vigueur depuis le
-1er fév. 2009 (RO 2009 361; FF 2007 5919).
-Nouvelle teneur selon le ch. 7 de l’annexe à la LF du 20 juin 2014 (Concentration de la
-surveillance des entreprises de révision et des sociétés d’audit), en vigueur depuis le
-1er janv. 2015 (RO 2014 4073; FF 2013 6147).
-Introduite par le ch. 7 de l’annexe à la LF du 20 juin 2014 (Concentration de la surveillance des entreprises de révision et des sociétés d’audit), en vigueur depuis le
-1er janv. 2015 (RO 2014 4073; FF 2013 6147).
-RS 745.1
-Nouvelle teneur selon le ch. II 3 de l’annexe à la LF du 17 déc. 2010 sur l’organisation de
-la Poste, en vigueur depuis le 1er oct. 2012 (RO 2012 5043; FF 2009 4731).
-
-13
-
-955.0
-
-Blanchiment d’argent
-
 3 Ils définissent en outre dans ce règlement:
+
+93
+
+94
+
+95
+96
 
 a.
 
@@ -982,6 +1341,20 @@ la manière de contrôler si les obligations définies au chap. 2 sont respecté
 c.
 
 des sanctions appropriées.
+Nouvelle teneur selon le ch. 7 de l’annexe à la LF du 20 juin 2014 (Concentration de la
+surveillance des entreprises de révision et des sociétés d’audit), en vigueur depuis le
+1er janv. 2015 (RO 2014 4073; FF 2013 6147).
+Introduite par le ch. 7 de l’annexe à la LF du 20 juin 2014 (Concentration de la surveillance des entreprises de révision et des sociétés d’audit), en vigueur depuis le
+1er janv. 2015 (RO 2014 4073; FF 2013 6147).
+RS 745.1
+Nouvelle teneur selon le ch. II 3 de l’annexe à la LF du 17 déc. 2010 sur l’organisation de
+la Poste, en vigueur depuis le 1er oct. 2012 (RO 2012 5043; FF 2009 4731).
+
+19
+
+955.0
+
+Blanchiment d’argent
 
 Art. 26
 
@@ -992,8 +1365,8 @@ Listes
 liés et celle des personnes auxquelles ils refusent l’affiliation.
 2 Ils communiquent ces listes et toutes les modifications qui y sont apportées à la
 
-FINMA.68
-Art. 2769
+FINMA.97
+Art. 2798
 
 Echange d’informations et obligation de dénoncer
 
@@ -1024,54 +1397,53 @@ qu’ils exercent dans le cadre de la présente loi et lui communiquent une list
 décisions de sanction rendues pendant la période faisant l’objet du rapport.
 4 Les organisations d’autorégulation dénoncent immédiatement le cas au bureau de
 
-communication lorsque des soupçons fondés permettent de présumer:70
+communication lorsque des soupçons fondés permettent de présumer:99
 a.
 
-qu’une infraction au sens des art. 260ter, ch. 1, ou 305bis du code pénal71 a
+qu’une infraction au sens des art. 260ter, ch. 1, ou 305bis du code pénal100 a
 été commise;
 
-b.
-
-que des valeurs patrimoniales proviennent d’un crime;
-
+b.101 que des valeurs patrimoniales proviennent d’un crime ou d’un délit fiscal
+qualifié au sens de l’art. 305bis, ch. 1bis, CP;
 c.
 
 que des valeurs patrimoniales sont soumises au pouvoir de disposition d’une
 organisation criminelle; ou
 
-d.72 que des valeurs patrimoniales servent au financement du terrorisme
+d.102 que des valeurs patrimoniales servent au financement du terrorisme
 (art. 260quinquies, al. 1, CP).
-68
-69
-70
-
-71
-
-14
-
-Nouvelle teneur selon le ch. 17 de l’annexe à la LF du 22 juin 2007 sur la surveillance des
-marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207; FF 2006 2741).
-Nouvelle teneur selon le ch. 17 de l’annexe à la LF du 22 juin 2007 sur la surveillance des
-marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207; FF 2006 2741).
-Nouvelle teneur selon le ch. I 4 de la LF du 3 oct. 2008 sur la mise en œuvre des
-recommandations révisées du Groupe d’action financière, en vigueur depuis le
-1er fév. 2009 (RO 2009 361; FF 2007 5919).
-RS 311.0
-
-L sur le blanchiment d’argent
-
-955.0
-
 5 Les organismes d’autorégulation sont dispensés de l’obligation d’informer au sens
 
 de l’al. 4 si un intermédiaire financier qui leur est affilié y a déjà satisfait.
-Art. 2873
+97
+
+Nouvelle teneur selon le ch. 17 de l’annexe à la L du 22 juin 2007 sur la surveillance des
+marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207; FF 2006 2741).
+98
+Nouvelle teneur selon le ch. 17 de l’annexe à la L du 22 juin 2007 sur la surveillance des
+marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207; FF 2006 2741).
+99
+Nouvelle teneur selon le ch. I 4 de la LF du 3 oct. 2008 sur la mise en œuvre des recommandations révisées du Groupe d’action financière, en vigueur depuis le 1er fév. 2009
+(RO 2009 361; FF 2007 5919).
+100 RS 311.0
+101 Nouvelle teneur selon le ch. I 7 de la LF du 12 déc. 2014 sur la mise en œuvre des recommandations du Groupe d’action financière, révisées en 2012, en vigueur depuis le
+1er janv. 2016 (RO 2015 1389; FF 2014 585).
+102 Introduite par le ch. I 4 de la LF du 3 oct. 2008 sur la mise en œuvre des recommandations révisées du Groupe d’action financière, en vigueur depuis le 1er fév. 2009
+(RO 2009 361; FF 2007 5919).
+
+20
+
+L sur le blanchiment d’argent
+
+Art. 28103
+
+955.0
 
 Retrait de la reconnaissance
 
 1 La FINMA ne retire la reconnaissance d’un organisme d’autorégulation en vertu de
 
-l’art. 37 de la loi du 22 juin 2007 sur la surveillance des marchés financiers74
+l’art. 37 de la loi du 22 juin 2007 sur la surveillance des marchés financiers104
 qu’après sommation préalable.
 2 Lorsque la reconnaissance est retirée à un organisme d’autorégulation, les inter-
 
@@ -1092,59 +1464,66 @@ Collaboration entre les autorités suisses
 
 Art. 29
 
-Echange d'informations entre les autorités75
+Echange d'informations entre les autorités105
 
 1 La FINMA, la Commission fédérale des maisons de jeu et le bureau de communi-
 
 cation peuvent échanger tous les renseignements et documents nécessaires à
-l’application de la présente loi.76
-2 …77
-3 Le bureau de communication informe la FINMA et la Commission fédérale des
+l’application de la présente loi.106
+2 Si le bureau de communication ou les offices centraux de police criminelle de la
 
-maisons de jeu des décisions rendues par les autorités cantonales de poursuite
-pénale.78
-72
+Confédération en font la demande, les autorités fédérales, cantonales et communales
+leur transmettent toutes les données dont ils ont besoin pour effectuer les analyses en
+relation avec la lutte contre le blanchiment d’argent, les infractions préalables au
+blanchiment d’argent, la criminalité organisée ou le financement du terrorisme. Ces
+données comprennent notamment des informations financières ainsi que d’autres
+données sensibles et profils de la personnalité collectés dans des procédures pénales,
+pénales administratives ou administratives, y compris dans des procédures pendantes.107
+2bis Le bureau de communication peut, au cas par cas, donner des renseignements
+aux autorités visées à l’al. 2, pour autant qu’ils soient utilisés exclusivement aux fins
+de la lutte contre le blanchiment d’argent, les infractions préalables au blanchiment
+103
+104
+105
 
-73
-74
-75
+106
+107
 
-76
-77
-
-78
-
-Introduite par le ch. I 4 de la LF du 3 oct. 2008 sur la mise en œuvre des
-recommandations révisées du Groupe d’action financière, en vigueur depuis le
-1er fév. 2009 (RO 2009 361; FF 2007 5919).
-Nouvelle teneur selon le ch. 17 de l’annexe à la LF du 22 juin 2007 sur la surveillance des
+Nouvelle teneur selon le ch. 17 de l’annexe à la L du 22 juin 2007 sur la surveillance des
 marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207; FF 2006 2741).
 RS 956.1
-Introduit par le ch. I 4 de la LF du 3 oct. 2008 sur la mise en œuvre des
-recommandations révisées du Groupe d’action financière, en vigueur depuis le
-1er fév. 2009 (RO 2009 361; FF 2007 5919).
-Nouvelle teneur selon le ch. 17 de l’annexe à la LF du 22 juin 2007 sur la surveillance des
+Introduit par le ch. I 4 de la LF du 3 oct. 2008 sur la mise en œuvre des recommandations
+révisées du Groupe d’action financière, en vigueur depuis le 1er fév. 2009 (RO 2009 361;
+FF 2007 5919).
+Nouvelle teneur selon le ch. 17 de l’annexe à la L du 22 juin 2007 sur la surveillance des
 marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207; FF 2006 2741).
-Abrogé par le ch. I 4 de la LF du 3 oct. 2008 sur la mise en œuvre des
-recommandations révisées du Groupe d’action financière, avec effet au 1er fév. 2009
-(RO 2009 361; FF 2007 5919).
-Nouvelle teneur selon le ch. 17 de l’annexe à la LF du 22 juin 2007 sur la surveillance des
-marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207; FF 2006 2741).
+Nouvelle teneur selon le ch. I 7 de la LF du 12 déc. 2014 sur la mise en œuvre des recommandations du Groupe d’action financière, révisées en 2012, en vigueur depuis le
+1er janv. 2016 (RO 2015 1389; FF 2014 585).
 
-15
+21
 
 955.0
 
 Blanchiment d’argent
 
-Art. 29a79
+d’argent, la criminalité organisée ou le financement du terrorisme. L’art. 30,
+al. 2 à 5, est applicable par analogie.108
+2ter Le bureau de communication ne peut transmettre aux autorités visées à l’al. 2 des
+
+informations provenant d’un homologue étranger qu’aux fins mentionnées à l’al. 2bis
+et avec l’autorisation expresse de ce dernier.109
+3 Le bureau de communication informe la FINMA et la Commission fédérale des
+
+maisons de jeu des décisions rendues par les autorités cantonales de poursuite
+pénale.110
+Art. 29a111
 
 Autorités pénales
 
 1 Les autorités pénales annoncent sans délai au bureau de communication toutes les
 
 procédures pendantes en rapport avec les art. 260ter, ch. 1, 260quinquies, al. 1, 305bis et
-305ter, al. 1, CP80. Elles lui font parvenir sans délai les jugements et les décisions de
+305ter, al. 1, CP112. Elles lui font parvenir sans délai les jugements et les décisions de
 non-lieu correspondants, y compris leur motivation.
 2 De plus, elles annoncent sans délai au bureau de communication les décisions
 
@@ -1160,13 +1539,39 @@ poursuite pénale compétentes. Elles consultent les autorités de poursuite pé
 compétentes avant une transmission éventuelle des renseignements et des documents
 qu’elles ont reçus.
 
+108
+
+109
+
+110
+111
+
+112
+
+22
+
+Introduit par le ch. I 7 de la LF du 12 déc. 2014 sur la mise en œuvre des recommandations du Groupe d’action financière, révisées en 2012, en vigueur depuis le 1er janv. 2016
+(RO 2015 1389; FF 2014 585).
+Introduit par le ch. I 7 de la LF du 12 déc. 2014 sur la mise en œuvre des recommandations du Groupe d’action financière, révisées en 2012, en vigueur depuis le 1er janv. 2016
+(RO 2015 1389; FF 2014 585).
+Nouvelle teneur selon le ch. 17 de l’annexe à la L du 22 juin 2007 sur la surveillance des
+marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207; FF 2006 2741).
+Introduit par le ch. I 4 de la LF du 3 oct. 2008 sur la mise en œuvre des recommandations
+révisées du Groupe d’action financière, en vigueur depuis le 1er fév. 2009 (RO 2009 361;
+FF 2007 5919).
+RS 311.0
+
+L sur le blanchiment d’argent
+
 Section 2
 
 Collaboration avec les autorités étrangères
 
-Art. 3081
+Art. 30113
 
 Collaboration avec les homologues étrangers
+
+955.0
 
 1 Le bureau de communication peut transmettre à un homologue étranger les don-
 
@@ -1200,28 +1605,8 @@ communication.
 
 2 Il peut notamment transmettre les informations suivantes:
 
-79
-
-80
-81
-
-16
-
-Introduit par le ch. I 4 de la LF du 3 oct. 2008 sur la mise en œuvre des recommandations
-révisées du Groupe d’action financière, en vigueur depuis le 1er fév. 2009 (RO 2009 361;
-FF 2007 5919).
-RS 311.0
-Nouvelle teneur selon le ch. I de la LF du 21 juin 2013, en vigueur depuis le 1er nov. 2013
-(RO 2013 3493; FF 2012 6449).
-
-L sur le blanchiment d’argent
-
-955.0
-
-a.
-
-le nom de l’intermédiaire financier, dans la mesure où l’anonymat de la personne qui a adressé une communication ou qui a respecté le devoir d’informer visé par la présente loi est garanti;
-
+a.114 le nom de l’intermédiaire financier ou du négociant, dans la mesure où
+l’anonymat de la personne qui a adressé une communication ou qui a respecté le devoir d’informer visé par la présente loi est garanti;
 b.
 
 le nom du titulaire du compte, le numéro de compte et le montant des avoirs
@@ -1246,9 +1631,22 @@ elles utiliseront ces informations exclusivement:
 d’argent et les infractions préalables au blanchiment, contre la criminalité organisée ou contre le financement du terrorisme, ou
 2. dans le but d’ouvrir une procédure pénale pour blanchiment d’argent ou
 infraction préalable au blanchiment, pour criminalité organisée ou
+
+113
+
+Nouvelle teneur selon le ch. I de la LF du 21 juin 2013, en vigueur depuis le 1er nov. 2013
+(RO 2013 3493; FF 2012 6449).
+114 Nouvelle teneur selon le ch. I 7 de la LF du 12 déc. 2014 sur la mise en œuvre des recommandations du Groupe d’action financière, révisées en 2012, en vigueur depuis le
+1er janv. 2016 (RO 2015 1389; FF 2014 585).
+
+23
+
+955.0
+
+Blanchiment d’argent
+
 financement du terrorisme, ou afin de justifier une demande d’entraide
 judiciaire dans le cadre d’une telle procédure pénale;
-
 b.
 
 elles n’utiliseront pas ces informations dans le but de poursuivre des infractions qui ne constituent pas, en vertu du droit suisse, des infractions préalables au blanchiment d’argent;
@@ -1268,14 +1666,11 @@ demande l’autorisation préalable du ministère public chargé de conduire la 
 6 Le bureau de communication est habilité à régler les modalités de la collaboration
 
 avec ses homologues étrangers.
-Art. 3182
+Art. 31115
 
 Refus d’informer
 
 Le bureau de communication refuse d’informer son homologue étranger:
-
-82
-
 a.
 
 si la requête ne présente aucun lien avec la Suisse;
@@ -1289,36 +1684,49 @@ suisse exige le dépôt d’une demande d’entraide judiciaire ou une autre pro
 c.
 
 si les intérêts nationaux ou la sécurité et l’ordre publics sont compromis.
-Nouvelle teneur selon le ch. I de la LF du 21 juin 2013, en vigueur depuis le 1er nov. 2013
-(RO 2013 3493; FF 2012 6449).
 
-17
-
-955.0
-Art. 31a83
-
-Blanchiment d’argent
+Art. 31a116
 
 Dispositions applicables de la loi fédérale du 7 octobre 1994
 sur les Offices centraux de police criminelle de la Confédération
 
 Les dispositions des sections 1 et 4 de la loi fédérale du 7 octobre 1994 sur les
-Offices centraux de police criminelle de la Confédération84 s’appliquent par analogie
-dans la mesure où la présente loi ne règle pas le traitement des données et l’octroi de
-l’assistance administrative par le bureau de communication.
+Offices centraux de police criminelle de la Confédération117 s’appliquent par analogie dans la mesure où la présente loi ne règle pas le traitement des données et
+l’octroi de l’assistance administrative par le bureau de communication.
 Art. 32
 
-Collaboration avec les autorités de poursuite pénale étrangères 85
+Collaboration avec les autorités de poursuite pénale étrangères 118
 
 1 La collaboration du bureau de communication avec les autorités étrangères de
 
 poursuite pénale est régie par l’art. 13, al. 2, de la loi fédérale du 7 octobre 1994 sur
-les Offices centraux de police criminelle de la Confédération86.
-2 …87
+les Offices centraux de police criminelle de la Confédération119.
+115
+116
+117
+118
+119
+
+24
+
+Nouvelle teneur selon le ch. I de la LF du 21 juin 2013, en vigueur depuis le 1er nov. 2013
+(RO 2013 3493; FF 2012 6449).
+Introduit par le ch. I de la LF du 21 juin 2013, en vigueur depuis le 1er nov. 2013
+(RO 2013 3493; FF 2012 6449).
+RS 360
+Nouvelle teneur selon le ch. I de la LF du 21 juin 2013, en vigueur depuis le 1er nov. 2013
+(RO 2013 3493; FF 2012 6449).
+RS 360
+
+L sur le blanchiment d’argent
+
+955.0
+
+2 …120
 3 Le bureau de communication n’est pas autorisé à transmettre aux autorités de
 
-poursuite pénale étrangères le nom de la personne qui lui a adressé la communication de l’intermédiaire financier ou qui a respecté le devoir d’informer visé à
-l’art. 11a.88
+poursuite pénale étrangères le nom de la personne qui lui a adressé la communication de l’intermédiaire financier ou du négociant ou qui a respecté le devoir
+d’informer visé à l’art. 11a.121
 
 Chapitre 5
 
@@ -1329,7 +1737,7 @@ Art. 33
 Principe
 
 Le traitement des données personnelles est régi par la loi fédérale du 19 juin 1992
-sur la protection des données89.
+sur la protection des données122.
 Art. 34
 
 Fichiers en rapport avec l’obligation de communiquer
@@ -1340,46 +1748,45 @@ ments se rapportant aux communications.
 2 Ils ne peuvent transmettre des données de ces fichiers qu’à la FINMA, à la Com-
 
 mission fédérale des maisons de jeu, aux organismes d’autorégulation, au bureau de
-communication et aux autorités de poursuite pénale.90
-83
-84
-85
-86
-87
-88
+communication et aux autorités de poursuite pénale.123
+3 Les personnes concernées n’ont pas de droit d’accès au sens de l’art. 8 de la loi
 
-89
-90
-
-18
-
-Introduit par le ch. I de la LF du 21 juin 2013, en vigueur depuis le 1er nov. 2013
-(RO 2013 3493; FF 2012 6449).
-RS 360
-Nouvelle teneur selon le ch. I de la LF du 21 juin 2013, en vigueur depuis le 1er nov. 2013
-(RO 2013 3493; FF 2012 6449).
-RS 360
-Abrogé par le ch. I de la LF du 21 juin 2013, avec effet au 1er nov. 2013 (RO 2013 3493;
-FF 2012 6449).
-Introduit par le ch. I 4 de la LF du 3 oct. 2008 sur la mise en œuvre des
-recommandations révisées du Groupe d’action financière (RO 2009 361; FF 2007 5919).
-Nouvelle teneur selon le ch. I de la LF du 21 juin 2013, en vigueur depuis le 1er nov. 2013
-(RO 2013 3493; FF 2012 6449).
-RS 235.1
-Nouvelle teneur selon le ch. 17 de l’annexe à la LF du 22 juin 2007 sur la surveillance des
-marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207; FF 2006 2741).
-
-L sur le blanchiment d’argent
-
-955.0
-
-3 Tant que dure le blocage des avoirs prévu à l’art. 10, al. 1 et 2, les personnes con-
-
-cernées n’ont pas de droit d’accès au sens de l’art. 8 de la loi fédérale du 19 juin
-1992 sur la protection des données91.
+fédérale du 19 juin 1992 sur la protection des données124, d’une part, entre le moment où des informations sont communiquées en vertu de l’art. 9, al. 1, de la présente loi ou en vertu de l’art. 305ter, al. 2, CP125, et celui où le bureau de communication informe l’intermédiaire financier conformément à l’art. 23, al. 5 ou 6, d’autre
+part, tant que dure le blocage des avoirs prévu à l’art. 10.126
 4 Les données doivent être détruites cinq ans après avoir été communiquées aux
 
 autorités compétentes.
+
+120
+121
+
+122
+123
+124
+125
+126
+
+Abrogé par le ch. I de la LF du 21 juin 2013, avec effet au 1er nov. 2013 (RO 2013 3493;
+FF 2012 6449).
+Introduit par le ch. I 4 de la LF du 3 oct. 2008 sur la mise en œuvre des recommandations
+révisées du Groupe d’action financière (RO 2009 361; FF 2007 5919). Nouvelle teneur
+selon le ch. I 7 de la LF du 12 déc. 2014 sur la mise en œuvre des recommandations du
+Groupe d’action financière, révisées en 2012, en vigueur depuis le 1er janv. 2016
+(RO 2015 1389; FF 2014 585).
+RS 235.1
+Nouvelle teneur selon le ch. 17 de l’annexe à la L du 22 juin 2007 sur la surveillance des
+marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207; FF 2006 2741).
+RS 235.1
+RS 311.0
+Nouvelle teneur selon le ch. I 7 de la LF du 12 déc. 2014 sur la mise en œuvre des recommandations du Groupe d’action financière, révisées en 2012, en vigueur depuis le
+1er janv. 2016 (RO 2015 1389; FF 2014 585).
+
+25
+
+955.0
+
+Blanchiment d’argent
+
 Art. 35
 
 Traitement des données par le bureau de communication
@@ -1387,14 +1794,14 @@ Traitement des données par le bureau de communication
 1 Le traitement des données personnelles par le bureau de communication est régi
 
 par la loi fédérale du 7 octobre 1994 sur les Offices centraux de police criminelle de
-la Confédération92. Le droit des particuliers d’obtenir des renseignements est régi
+la Confédération127. Le droit des particuliers d’obtenir des renseignements est régi
 par l’art. 8 de la loi fédérale du 13 juin 2008 sur les systèmes d’information de
-police de la Confédération93.94
+police de la Confédération128.129
 2 Le bureau de communication, la FINMA, la Commission fédérale des maisons de
 
 jeu et les autorités de poursuite pénale peuvent échanger des informations au moyen
-d’une procédure d’appel.95
-Art. 35a96
+d’une procédure d’appel.130
+Art. 35a131
 
 Vérification
 
@@ -1427,38 +1834,33 @@ l’entraide judiciaire internationale en matière pénale.
 
 chaque système d’information.
 
-91
-92
-93
-94
+127
+128
+129
 
-95
-96
-
-RS 235.1
 RS 360
 RS 361
 Nouvelle teneur selon le ch. 9 de l’annexe 1 à la LF du 13 juin 2008 sur les systèmes
 d’information de police de la Confédération, en vigueur depuis le 5 déc. 2008
 (RO 2008 4989; FF 2006 4819).
-Nouvelle teneur selon le ch. 17 de l’annexe à la LF du 22 juin 2007 sur la surveillance des
+130 Nouvelle teneur selon le ch. 17 de l’annexe à la L du 22 juin 2007 sur la surveillance des
 marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207; FF 2006 2741).
-Introduit par le ch. 9 de l’annexe 1 à la LF du 13 juin 2008 sur les systèmes d’information
+131 Introduit par le ch. 9 de l’annexe 1 à la LF du 13 juin 2008 sur les systèmes d’information
 de police de la Confédération, en vigueur depuis le 5 déc. 2008 (RO 2008 4989; FF 2006
 4819).
 
-19
+26
 
-955.0
+L sur le blanchiment d’argent
 
 Chapitre 6
 
-Blanchiment d’argent
+955.0
 
 Dispositions pénales et voies de droit
 
-Art. 3697
-Art. 3798
+Art. 36132
+Art. 37133
 
 Violation de l’obligation de communiquer
 
@@ -1466,16 +1868,24 @@ Violation de l’obligation de communiquer
 
 enfreint l’obligation de communiquer prévue à l’art. 9.
 2 Si l’auteur agit par négligence, il est puni d’une amende de 150 000 francs au plus.
-3 En cas de récidive dans les cinq ans suivant une condamnation entrée en force,
+3 …134
 
-l’amende est de 10 000 francs au moins.
-Art. 38 à 4099
+Art. 38135
+
+Violation de l’obligation de contrôler
+
+1 Un négociant est puni d’une amende de 100 000 francs au plus s’il enfreint inten-
+
+tionnellement l’obligation prévue à l’art. 15 de mandater un organe de révision.
+2 S’il agit par négligence, il est puni d’une amende de 10 000 francs au plus.
+
+Art. 39 et 40136
 
 Chapitre 7
 
 Dispositions finales
 
-Art. 41100
+Art. 41137
 
 Mise en œuvre
 
@@ -1486,7 +1896,34 @@ présente loi.
 
 des dispositions d’exécution dans les domaines de portée restreinte, notamment de
 nature technique.
+
+132
+133
+134
+135
+
+136
+137
+
+Abrogé par le ch. 17 de l’annexe à la L du 22 juin 2007 sur la surveillance des marchés
+financiers, avec effet au 1er janv. 2009 (RO 2008 5207; FF 2006 2741).
+Nouvelle teneur selon le ch. 17 de l’annexe à la L du 22 juin 2007 sur la surveillance des
+marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207; FF 2006 2741).
+Abrogé par le ch. 12 de l’annexe à la L du 19 juin 2015 sur l’infrastructure des marchés
+financiers, avec effet au 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
+Nouvelle teneur selon le ch. I 7 de la LF du 12 déc. 2014 sur la mise en œuvre des recommandations du Groupe d’action financière, révisées en 2012, en vigueur depuis le
+1er janv. 2016 (RO 2015 1389; FF 2014 585).
+Abrogés par le ch. 17 de l’annexe à la L du 22 juin 2007 sur la surveillance des marchés
+financiers, avec effet au 1er janv. 2009 (RO 2008 5207; FF 2006 2741).
+Nouvelle teneur selon le ch. I 4 de la LF du 3 oct. 2008 sur la mise en œuvre des recommandations révisées du Groupe d’action financière, en vigueur depuis le 1er janv. 2010
+(RO 2009 361 6401; FF 2007 5919).
+
+27
+
+955.0
 Art. 42
+
+Blanchiment d’argent
 
 Dispositions transitoires
 
@@ -1503,26 +1940,6 @@ approbation.
 visés à l’art. 2, al. 3, seront, s’ils ne sont pas affiliés à un organisme d’autorégulation
 reconnu, soumis à la surveillance directe de l’autorité de contrôle, auprès de laquelle
 ils devront déposer une demande d’autorisation (art. 14).
-97
-
-Abrogé par le ch. 17 de l’annexe à la LF du 22 juin 2007 sur la surveillance des marchés
-financiers, avec effet au 1er janv. 2009 (RO 2008 5207; FF 2006 2741).
-98
-Nouvelle teneur selon le ch. 17 de l’annexe à la LF du 22 juin 2007 sur la surveillance des
-marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207; FF 2006 2741).
-99
-Abrogés par le ch. 17 de l’annexe à la LF du 22 juin 2007 sur la surveillance des marchés
-financiers, avec effet au 1er janv. 2009 (RO 2008 5207; FF 2006 2741).
-100 Nouvelle teneur selon le ch. I 4 de la LF du 3 oct. 2008 sur la mise en œuvre des
-recommandations révisées du Groupe d’action financière, en vigueur depuis le
-1er janv. 2010 (RO 2009 361 6401; FF 2007 5919).
-
-20
-
-L sur le blanchiment d’argent
-
-955.0
-
 4 Les avocats et les notaires agissant en qualité d’intermédiaires financiers doivent
 
 s’affilier à un organisme d’autorégulation dans les deux ans qui suivent l’entrée en
@@ -1531,7 +1948,7 @@ Art. 43
 
 Modification du droit en vigueur
 
-…101
+…138
 Art. 44
 
 Référendum et entrée en vigueur
@@ -1539,18 +1956,12 @@ Référendum et entrée en vigueur
 1 La présente loi est sujette au référendum facultatif.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1er avril 1998102
+Date de l’entrée en vigueur: 1er avril 1998139
 
-101
-102
+138
+139
+
+28
 
 La mod. peut être consultée au RO 1998 892.
 ACF du 16 mars 1998
-
-21
-
-955.0
-
-22
-
-Blanchiment d’argent
