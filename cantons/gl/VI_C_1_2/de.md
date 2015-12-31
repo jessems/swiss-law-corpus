@@ -3,15 +3,15 @@ jurisdiction: "GL"
 number: "VI C/1/2"
 title: "Verordnung zum Steuergesetz"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/33200/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/33203/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6780"
 format: "pdf"
 ---
 
 VI C/1/2
 Verordnung zum Steuergesetz
-Vom 28. Februar 2001 (Stand 1. Januar 2015)
+Vom 28. Februar 2001 (Stand 1. Januar 2016)
 
 Der Landrat,
 gestützt auf Artikel 251 des Steuergesetzes vom 7. Mai 2000 (StG)1),
@@ -414,15 +414,15 @@ Entschädigungen
 
 1
 
-Die Entschädigung des Präsidiums richtet sich nach dem Beschluss über
-die Besoldung der Behördenmitglieder 2) und dem Beschluss über die Taggelder und Reiseentschädigungen für Behörde- und Kommissionsmitglieder3).
+Die Entschädigung des Präsidenten oder der Präsidentin und der Mitglieder richtet sich nach Artikel 16 der Lohnverordnung 2). *
 2
-Die Entschädigung der Mitglieder richtet sich nach dem Beschluss über
-die Taggelder und Reiseentschädigungen für Behörde- und Kommissionsmitglieder.
+…… *
 3
-Die Entschädigung des Sekretärs oder der Sekretärin richtet sich nach der
-Verordnung über die Besoldungen der Staatsbediensteten 4) und wird von
-der Steuerrekurskommission unter Beizug der für das Personalwesen zuständigen Verwaltungsbehörde festgelegt. *
+Die Entlöhnung des Sekretärs oder der Sekretärin richtet sich nach der
+Lohnverordnung und wird von der Steuerrekurskommission unter Beizug der
+für das Personalwesen zuständigen Verwaltungsbehörde festgelegt. Zusätzlich erhält er oder sie eine dem Pensum entsprechende Spesenzulage von
+10 Prozent des entsprechenden Lohnbandmaximums für sämtliche mit der
+Funktion zusammenhängenden Auslagen. *
 
 1.5. Das Inventar
 Art. 33 *
@@ -432,15 +432,12 @@ Todesfallmeldung
 1
 
 Das kantonale Zivilstandsamt meldet die Todesfälle der kantonalen Steuerverwaltung.
+
 1)
 2)
-3)
-4)
 
 GS I A/1/1
-GS II C/1/1; nun Lohnverordnung
-GS II C/1/2; nun Lohnverordnung II C/1/1
-GS II C/2/1; nun Lohnverordnung II C/1/1
+GS II C/1/1
 
 7
 
@@ -651,7 +648,8 @@ Die Steuerrekurskommission ist zuständig für Beschwerden gegen Einspracheentsc
 2000 anhängig gemacht werden. Die vor dem 31. Dezember 2000 eingereichten Beschwerden werden durch das Verwaltungsgericht als einzige
 kantonale Beschwerdeinstanz entschieden.
 3
-Im Übrigen gelten die Übergangsbestimmungen des Steuergesetzes sinngemäss.
+Im Übrigen gelten die Übergangsbestimmungen des Steuergesetzes
+sinngemäss.
 Art. 55
 1
 
@@ -804,6 +802,36 @@ aufgehoben
 
 SBE 2014 48
 
+30.09.2015
+
+01.01.2016
+
+Art. 32 Abs. 1
+
+geändert
+
+SBE 2015 42
+
+30.09.2015
+
+01.01.2016
+
+Art. 32 Abs. 2
+
+aufgehoben
+
+SBE 2015 42
+
+30.09.2015
+
+01.01.2016
+
+Art. 32 Abs. 3
+
+geändert
+
+SBE 2015 42
+
 12
 
 VI C/1/2
@@ -859,6 +887,26 @@ totalrevidiert
 
 SBE IX/6 295
 
+Art. 32 Abs. 1
+
+30.09.2015
+
+01.01.2016
+
+geändert
+
+SBE 2015 42
+
+Art. 32 Abs. 2
+
+30.09.2015
+
+01.01.2016
+
+aufgehoben
+
+SBE 2015 42
+
 Art. 32 Abs. 3
 
 15.02.2006
@@ -868,6 +916,16 @@ Art. 32 Abs. 3
 geändert
 
 SBE IX/6 295
+
+Art. 32 Abs. 3
+
+30.09.2015
+
+01.01.2016
+
+geändert
+
+SBE 2015 42
 
 Art. 33
 
