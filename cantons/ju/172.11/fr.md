@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "172.11"
 title: "Loi d’organisation du Gouvernement et de l’administration cantonale"
 lang: "fr"
-version: "2015-08-01"
-source: "https://www.lexfind.ch/tolv/47043/fr"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/47045/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8843"
 format: "pdf"
 ---
@@ -37,9 +37,8 @@ Efficacité et
 Art. 2 1 Dans les limites de la Constitution et de la loi, le Gouvernement
 et les services de l'administration cantonale agissent de façon diligente
 et rationnelle.
-2
+2 A cet effet, ils planifient leurs tâches, en fonction des objectifs et buts à
 
-A cet effet, ils planifient leurs tâches, en fonction des objectifs et buts à
 atteindre. Ils sont tenus de coordonner leurs travaux et de collaborer
 dans toute la mesure commandée par l'intérêt général. Ils évaluent
 régulièrement les résultats obtenus et procèdent aux améliorations
@@ -92,16 +91,14 @@ l'administration
 cantonale
 
 Art. 5 1 Le Gouvernement veille à ce que l'activité de l'administration
-cantonale soit conforme aux principes énoncés aux articles 1er et 2 de la
+cantonale soit conforme aux principes énoncés aux articles 1 er et 2 de la
 présente loi.
-2
+2 Il coordonne et surveille de façon constante et systématique l'activité de
 
-Il coordonne et surveille de façon constante et systématique l'activité de
 l'administration cantonale et celle d'autres institutions ou personnes
 chargées de tâches administratives.
-3
+3 Sous réserve des dispositions spéciales, en particulier de la législation
 
-Sous réserve des dispositions spéciales, en particulier de la législation
 relative au personnel, il engage les employés de l’Etat ainsi que toute
 personne chargée d'une fonction publique cantonale.14)
 Participation à
@@ -110,11 +107,9 @@ législative
 
 Art. 6 1 Le Gouvernement dirige la phase préliminaire de la procédure
 législative.
-2
+2 Il peut présenter au Parlement tout projet de revision constitutionnelle,
 
-Il peut présenter au Parlement tout projet de revision constitutionnelle,
 de loi ou de décret (art. 90, al. 1, CJU).
-
 3
 
 Il répond, sous réserve des compétences du Parlement, aux
@@ -142,18 +137,16 @@ matière déterminée son pouvoir réglementaire à un chef de département
 et au chancelier, lorsque la délégation porte sur des points secondaires
 ou de nature principalement technique et n'affecte pas un principe
 juridique fondamental.
-4
+4 Il est interdit aux chefs de département et au chancelier de déléguer à
 
-Il est interdit aux chefs de département et au chancelier de déléguer à
 leur tour leur pouvoir réglementaire.
 Circulaires
 
 Art. 8 1 Le Gouvernement et, avec son approbation, les chefs de
 département peuvent édicter, sous forme de circulaires, des instructions
 relatives à l'interprétation et à l'application de la législation.
-2
+2 Les circulaires sont édictées à l'usage interne de l'administration. Elles
 
-Les circulaires sont édictées à l'usage interne de l'administration. Elles
 ne doivent créer aucune obligation ni droits nouveaux pour les
 particuliers. L'article 10, alinéa 1, lettre f, de la loi concernant les
 publications officielles3) est réservé.
@@ -179,12 +172,10 @@ les
 
 actes
 
-2
+2 L'importance des affaires doit être appréciée notamment en fonction de
 
-L'importance des affaires doit être appréciée notamment en fonction de
 leur portée économique, sociale, politique et de leurs conséquences pour
 les particuliers.
-
 Délégation de
 compétences
 administratives
@@ -222,14 +213,11 @@ Gouvernement
 
 Art. 14 1 Le Gouvernement peut désigner en son sein des délégations
 pour traiter certaines affaires.
-2
+2 Les délégations sont formées de trois membres; leur mandat ne peut
 
-Les délégations sont formées de trois membres; leur mandat ne peut
 excéder la durée d'une législature; il peut être reconduit.
+3 Les délégations sont chargées de préparer des dossiers à l'intention du
 
-3
-
-Les délégations sont chargées de préparer des dossiers à l'intention du
 Gouvernement et de lui soumettre des propositions.
 4
 
@@ -298,7 +286,6 @@ Gouvernement peut ordonner des mesures provisionnelles.
 
 S'il n'est pas possible de tenir une séance extraordinaire, il décide,
 sous réserve de ratification du Gouvernement.
-
 Suppléance du
 président
 
@@ -328,9 +315,8 @@ Art. 23 Le chancelier est nommé par le Gouvernement.
 Direction
 
 Art. 24 1 Le chancelier dirige la Chancellerie d'Etat.
-2
+2 Dans cette fonction, il accomplit les tâches énumérées à l'article 34 de
 
-Dans cette fonction, il accomplit les tâches énumérées à l'article 34 de
 la présente loi.
 
 5
@@ -344,7 +330,6 @@ président dans l'accomplissement de leurs tâches.
 concernant
 l'activité
 gouvernementale 2
-
 Le chancelier accomplit notamment les tâches suivantes
 
 a) il assiste le président du Gouvernement et les chefs de département
@@ -401,32 +386,27 @@ offices
 Art. 29 1 L'administration cantonale est divisée en cinq départements.
 2
 
-Chaque département comprend des services fixes regroupés en blocs
-de base ainsi que des services mobiles9).
-
-3
-
-Les services fixes et mobiles sont définis par voie de décret9).
-
+Les départements comprennent des services ou des offices fixes
+regroupés en bloc de base ainsi que des services ou des offices mobiles.
+Ils peuvent comprendre des délégués.16)
+3 Ces entités sont définies par voie de décret.16)
 4
 
 Les services peuvent être subdivisés en sections et les offices en
 bureaux.
-
 Répartition des
 départements
 
 Art. 30 1 Chaque membre du Gouvernement, y compris le président,
 dirige un département.
-2
+2 Le
 
-Le Gouvernement répartit les départements et attribue les services
+Gouvernement répartit les départements et attribue les services
 mobiles au début de chaque législature,
 en tenant compte en
 priorité des impératifs d'une gestion efficace. Lors d'un renouvellement
 partiel, il peut être procédé, pour la même raison, à des mutations dans
-la répartition des départements telle que faite au début de la législature.9)
-
+la répartition des départements telle que faite au début de la législature. 9)
 3
 
 A défaut d'entente, les membres du Gouvernement sont tenus
@@ -444,9 +424,8 @@ subordonnés
 Art. 31 1 Les départements et les services et offices subordonnés
 préparent les objets à liquider par l'instance supérieure et lui adressent
 des propositions.
-2
+2 Ils exercent les pouvoirs de décision, de contrôle et de surveillance qui
 
-Ils exercent les pouvoirs de décision, de contrôle et de surveillance qui
 leur sont attribués par la législation ou qui leur sont délégués par le
 Gouvernement.
 Tâches
@@ -462,9 +441,8 @@ l'exécution n'est pas attribuée à une instance administrative déterminée.
 
 172.11
 
-2
+2 Sont réservées les tâches administratives attribuées par la législation à
 
-Sont réservées les tâches administratives attribuées par la législation à
 des particuliers ou à des institutions spéciales de droit public ou privé.
 Conflits de
 compétence au
@@ -503,9 +481,7 @@ e) ils informent l'administration des activités de leurs services et offices;
 f) ils exercent les compétences qui leur sont attribuées par la
 législation.
 
-2
-
-En plus des tâches définies à l'article 34 de la présente loi :
+2 En plus des tâches définies à l'article 34 de la présente loi :
 
 a) ils contribuent à l'élaboration des projets et à la préparation des
 décisions du département;
@@ -521,9 +497,8 @@ et d'office
 Art. 36 1 Au besoin, les chefs de service et d'office se réunissent sous la
 présidence du chancelier pour s'informer mutuellement et examiner les
 problèmes relatifs à leur collaboration et à leur coordination.
-2
+2 La conférence peut faire des propositions aux chefs de département et
 
-La conférence peut faire des propositions aux chefs de département et
 au Gouvernement.
 
 8
@@ -537,30 +512,22 @@ Parlement
 
 Art. 379) 1 Dans les limites de la présente loi, le Parlement institue par
 décret les services, offices, sections et bureaux.
-2
+2 Il arrête les blocs départementaux fixes et les services mobiles.
+3 Il définit les principales tâches des départements, de la Chancellerie et
 
-Il arrête les blocs départementaux fixes et les services mobiles.
-
-3
-
-Il définit les principales tâches des départements, de la Chancellerie et
 des services et offices qui leur sont subordonnés.
-
-4
+4 Il peut aussi supprimer des unités administratives citées à l'alinéa 1.
 
 Le pouvoir
 d'organisation du
 Gouvernement et
 de l'administration
 
-Il peut aussi supprimer des unités administratives citées à l'alinéa 1.
-
 Art. 38 1 Dans les limites de la présente loi et des décrets du Parlement,
 le Gouvernement précise au besoin l'organisation et les compétences
 des départements et des organes qui leur sont subordonnés.
-2
+2 Le Gouvernement, les chefs de département, le chancelier, les chefs
 
-Le Gouvernement, les chefs de département, le chancelier, les chefs
 de service et d'office peuvent édicter sous la forme de circulaires, des
 prescriptions de détail portant en particulier sur l'organisation et la
 gestion administratives. L'article 8, alinéa 2, est réservé.
@@ -582,12 +549,9 @@ législature.
 Lorsqu'une personne est nommée en cours de législature pour une
 durée de quatre ans à une fonction au sens de l'alinéa 1, celle-ci se
 termine à la fin de la législature en cours.
+3 Le Gouvernement peut, par voie d'arrêté, déroger dans une situation
 
-3
-
-Le Gouvernement peut, par voie d'arrêté, déroger dans une situation
 particulière aux alinéas 1 et 2.
-
 Clause
 abrogatoire
 
@@ -621,45 +585,42 @@ RSJU 175.1
 3)
 RSJU 170.51
 4)
-Abrogée par la section 1 de la loi du 11 septembre 1980, en vigueur depuis le 1er
+Abrogée par la section 1 de la loi du 11 septembre 1980, en vigueur depuis le 1 er
 janvier 1981
 5)
 Abrogé par le ch. ll, alinéa 1, de la loi du 13 décembre 2006, en vigueur depuis le 1er
 mars 2007
 6)
-Introduit par le ch. l de la loi du 20 décembre 1990, en vigueur depuis le 1er juillet
+Introduit par le ch. l de la loi du 20 décembre 1990, en vigueur depuis le 1 er juillet
 1991
 7)
 Abrogé par la section 1 de la loi du 25 octobre 1990, en vigueur depuis le 15 janvier
 1991. Introduit par le ch. l de la loi du 20 décembre 1990, en vigueur depuis le 1er
 juillet 1991
 8)
-Abrogé par le ch. l de la loi du 20 décembre 1990, en vigueur depuis le 1er juillet
+Abrogé par le ch. l de la loi du 20 décembre 1990, en vigueur depuis le 1 er juillet
 1991
 9)
-Nouvelle teneur selon la section 1 de la loi du 25 octobre 1990, en vigueur depuis
-le 15 janvier 1991
-10)
-5 décembre 1978
-11)
-Nouvelle teneur selon le ch. IV de la loi du 1er septembre 2010 modifiant les actes
-législatifs liés à la prolongation de la législature, en vigueur depuis le 1er décembre
+Nouvelle teneur selon la section 1 de la loi du 25 octobre 1990, en vigueur depuis le
+15 janvier 1991
+10) 5 décembre 1978
+11) Nouvelle teneur selon le ch. IV de la loi du 1 er septembre 2010 modifiant les actes
+législatifs liés à la prolongation de la législature, en vigueur depuis le 1 er décembre
 2010
-12)
-Introduit par le ch. IV de la loi du 1er septembre 2010 modifiant les actes législatifs
-liés à la prolongation de la législature, en vigueur depuis le 1er décembre 2010
-13)
-Nouvelle teneur du titre selon le ch. IV de la loi du 1er septembre 2010 modifiant les
+12) Introduit par le ch. IV de la loi du 1er septembre 2010 modifiant les actes législatifs
+liés à la prolongation de la législature, en vigueur depuis le 1 er décembre 2010
+13) Nouvelle teneur du titre selon le ch. IV de la loi du 1 er septembre 2010 modifiant les
 actes législatifs liés à la prolongation de la législature, en vigueur depuis le
 1er décembre 2010
-14)
-Nouvelle teneur selon le ch. III de la loi du 1er octobre 2014 portant modification des
+14) Nouvelle teneur selon le ch. III de la loi du 1 er octobre 2014 portant modification des
 actes législatifs liés au changement de statut des magistrats, fonctionnaires,
 employés de l’Etat et des enseignants, en vigueur depuis le 1er janvier 2015
-15)
-Introduit par le ch. IV de la loi du 17 décembre 2014 modifiant les actes législatifs
+15) Introduit par le ch. IV de la loi du 17 décembre 2014 modifiant les actes législatifs
 liés au rattachement du Secrétariat du Parlement à la Chancellerie d'Etat, en
 vigueur depuis le 1er août 2015
+16) Nouvelle teneur selon le ch. I de la loi du 17 décembre 2014 modifiant les actes
+législatifs liés à la création de postes de déléguée dans l'administration cantonale,
+en vigueur depuis le 1er janvier 2016
 2)
 
 10
