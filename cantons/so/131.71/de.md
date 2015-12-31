@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "131.71"
 title: "Gesetz über den direkten Finanzausgleich"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/76307/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/76309/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15269"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Gesetz über den direkten
 Finanzausgleich
 (Finanzausgleichsgesetz)
-Vom 2. Dezember 1984 (Stand 1. Januar 2011)
+Vom 2. Dezember 1984 (Stand 1. Januar 2016)
 
 Der Kantonsrat von Solothurn
 gestützt auf Artikel 62 der Kantonsverfassung vom 23. Oktober 1887
@@ -120,7 +120,8 @@ und der nicht eigenwirtschaftlich geführten Spezialfinanzierungen;
 2.
 Abschreibungen und Rücklagen, die das zulässige, anrechenbare Mass überschreiten;
 3.
-Erschliessungsbeiträge nach § 108 Baugesetz, die von der Gemeinde nicht in einem zumutbaren Ausmass erhoben werden;
+Erschliessungsbeiträge nach § 108 Baugesetz, die von der
+Gemeinde nicht in einem zumutbaren Ausmass erhoben werden;
 4.
 Aufbau eines Bilanzfehlbetrages oder eines Vorschusses;
 5.
@@ -367,7 +368,8 @@ Diese Ausgleichsbeiträge sind auf maximal sechs Jahre beschränkt.
 a) Grundsatz
 1
 Die Finanzierung der Ausgleichsbeiträge, der Investitionsbeiträge und der
-besonderen Beiträge erfolgt über den Finanzausgleichsfonds der Einwohnergemeinden.*
+besonderen Beiträge erfolgt über den Finanzausgleichsfonds der
+Einwohnergemeinden.*
 2
 Der Finanzausgleichsfonds wird gespiesen durch Abgaben des Staates sowie der nach § 11 Absatz 3 pflichtigen Einwohnergemeinden.
 § 32
@@ -378,8 +380,8 @@ einen Stand aufweisen, der in der Regel die Hälfte der durchschnittlichen
 Jahresauszahlungen nicht überschreitet.
 § 33* 2. Abgabe des Staates
 1
-Die Abgabe des Staates an den Finanzausgleich der Einwohnergemeinden beträgt jährlich gleichviel wie die Summe der Abgaben der nach § 11
-Absatz 3 pflichtigen Einwohnergemeinden.
+Die Abgabe des Staates an den Finanzausgleich der Einwohnergemeinden
+beträgt jährlich gleichviel wie die Summe der Abgaben der nach § 11 Absatz 3 pflichtigen Einwohnergemeinden.
 1)
 
 Die Paragraphennummern wurden im ganzen Erlass gemäss RRB 2010/980 vom 1.
@@ -529,7 +531,8 @@ Konfessionsangehörigen;
 b)
 entlastet finanzschwache Kirchgemeinden;
 c)
-stellt den Kantonalorganisationen Mittel zur weiteren Unterstützung ihrer Kirchgemeinden sowie zur Erfüllung regionaler und kantonaler Aufgaben zur Verfügung.
+stellt den Kantonalorganisationen Mittel zur weiteren Unterstützung ihrer Kirchgemeinden sowie zur Erfüllung regionaler und
+kantonaler Aufgaben zur Verfügung.
 
 9
 
@@ -631,7 +634,8 @@ des Finanzausgleichs, die ihr vom Regierungsrat oder vom zuständigen Departemen
 1
 Das zuständige Departement ist befugt, den von ihm errechneten Beitrag
 an eine Gemeinde - mit Ausnahme der Kirchgemeinden - zu kürzen oder
-die von ihm errechnete Abgabe einer Gemeinde zu erhöhen, falls die Gemeinde:
+die von ihm errechnete Abgabe einer Gemeinde zu erhöhen, falls die
+Gemeinde:
 a)
 sich nicht leitbildgerecht verhält;
 b)
@@ -652,15 +656,17 @@ ist die Finanzausgleichskommission anzuhören.
 Beiträge oder Abgaben, die aufgrund unrichtiger Angaben oder Berechnungen bestimmt und ausbezahlt oder eingefordert wurden, sind durch
 das zuständige Departement zu berichtigen.
 2
-Das zuständige Departement hat dabei entstehende Differenzbeträge
-unter Vorbehalt von § 77 von den Gemeinden einzufordern beziehungsweise an die Gemeinden auszubezahlen.
+Das zuständige Departement hat dabei entstehende Differenzbeträge unter Vorbehalt von § 77 von den Gemeinden einzufordern beziehungsweise
+an die Gemeinden auszubezahlen.
 3
-Liegt die Eröffnung eines Beitrages oder einer Abgabe mehr als drei Jahre zurück, so werden keine Berichtigungen mehr vorgenommen.
+Liegt die Eröffnung eines Beitrages oder einer Abgabe mehr als drei Jahre
+zurück, so werden keine Berichtigungen mehr vorgenommen.
 § 75
 3. Sicherung der Zweckverwendung von Investitionsbeiträgen
 1
 Investitionsbeiträge sind bei Zweckentfremdung innert 25 Jahren nach
-Auszahlung auf Beschluss der Finanzausgleichskommission durch die Gemeinden zurückzuerstatten und fliessen in den Finanzausgleichsfonds.
+Auszahlung auf Beschluss der Finanzausgleichskommission durch die
+Gemeinden zurückzuerstatten und fliessen in den Finanzausgleichsfonds.
 Über eine allfällige Verzinsung entscheidet die Finanzausgleichskommission.
 2
 Die Gemeinden sind verpflichtet, Zweckentfremdungen dem zuständigen
@@ -842,8 +848,8 @@ Der Anspruch auf Investitionsbeiträge nach altem Recht erlischt drei Jahre
 nach Inkrafttreten dieser Gesetzesänderung.
 § 98ter Bilanzfehlbetrag
 1
-Der am 1. Januar 2001 bilanzierte Bilanzfehlbetrag und Vorschuss wird
-bis zu dessen vollständigem Abbau nach altem Recht behandelt.
+Der am 1. Januar 2001 bilanzierte Bilanzfehlbetrag und Vorschuss wird bis
+zu dessen vollständigem Abbau nach altem Recht behandelt.
 § 98quater Fremdfinanzierungskosten über das zulässige anrechenbare Mass
 1
 Für die am 1. Januar 2001 bestehenden übermässigen Fremdfinanzierungskosten wird während drei Finanzausgleichsjahren nach Inkrafttreten
@@ -854,12 +860,29 @@ dieser Gesetzesänderung kein Abzug vom Steuerbedarf gemäss § 7 Absatz
 23. Juni 2010*
 § 98quinquies* Übergangsfinanzierung Kanton
 1
-Die Abgabe des Staates an den Finanzausgleich der Einwohnergemeinden beträgt in Ergänzung zu § 33 in den Jahren 2011 bis 2014 zusätzliche
-15 Millionen Franken jährlich.
+Die Abgabe des Staates an den Finanzausgleich der Einwohnergemeinden
+beträgt in Ergänzung zu § 33 in den Jahren 2011 bis 2014 zusätzliche 15
+Millionen Franken jährlich.
 2
 Der Kantonsrat kann eine Verlängerung der Übergangsfinanzierung um
 maximal ein Jahr bis Ende 2015 beschliessen, sofern die Revision des Finanzausgleichs nicht auf das Jahr 2015 in Kraft treten kann.
 
+6.3quater. Übergangsbestimmungen zur Teilrevision vom
+30. November 2014*
+§ 98sexies*
+Geltungsbereich
+1
+Mit dem Inkraftreten des Gesetzes über den Finanz- und Lastenausgleich
+der Einwohnergemeinden (Finanz- und Lastenausgleichsgesetz, FILAG EG)
+vom 30. November 20141) hat das vorliegende Gesetz für die Einwohnergemeinden keine Geltung mehr.
+
+1)
+
+BGS 131.73.
+
+15
+
+131.71
 6.4. Inkrafttreten
 § 99
 Inkrafttreten
@@ -868,10 +891,10 @@ Dieses Gesetz tritt nach Annahme durch das Volk auf den durch den Regierungsrat 
 2
 Mit dem Inkrafttreten sind alle widersprechenden Vorschriften aufgehoben.
 
-15
+16
 
 131.71
-Änderungstabelle - Nach Beschluss
+* Änderungstabelle - Nach Beschluss
 Beschluss
 02.07.1989
 16.02.1992
@@ -922,8 +945,7 @@ Beschluss
 27.08.2002
 27.08.2002
 27.08.2002
-
-16
+27.08.2002
 
 Inkrafttreten
 01.01.1990
@@ -959,6 +981,7 @@ Inkrafttreten
 01.01.1996
 01.01.1996
 01.04.1997
+01.01.2004
 01.01.2004
 01.01.2004
 01.01.2004
@@ -1026,156 +1049,58 @@ Element
 § 21
 § 22
 § 23 Abs. 3
-
-Änderung
-aufgehoben
-aufgehoben
-totalrevidiert
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-totalrevidiert
-totalrevidiert
-geändert
-geändert
-geändert
-geändert
-totalrevidiert
-geändert
-geändert
-eingefügt
-eingefügt
-totalrevidiert
-geändert
-geändert
-geändert
-geändert
-totalrevidiert
-geändert
-totalrevidiert
-aufgehoben
-aufgehoben
-geändert
-
-GS Fundstelle
--
-
-131.71
-Beschluss
-27.08.2002
-27.08.2002
-27.08.2002
-27.08.2002
-27.08.2002
-27.08.2002
-27.08.2002
-27.08.2002
-27.08.2002
-27.08.2002
-27.08.2002
-27.08.2002
-27.08.2002
-27.08.2002
-27.08.2002
-27.08.2002
-27.08.2002
-27.08.2002
-24.06.2004
-09.03.2010
-23.06.2010
-23.06.2010
-
-Inkrafttreten
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.08.2005
-01.01.2010
-01.01.2011
-01.01.2011
-
-Element
 Titel 2.5bis.
-§ 30bis
-§ 31 Abs. 1
-§ 37 Abs. 1
-§ 37 Abs. 2
-§ 71 Abs. 2
-§ 75 Abs. 2bis
-§ 75 Abs. 3
-Titel 6.2bis.
-Titel 6.3.
-§ 92
-§ 93
-§ 94
-§ 95
-§ 96
-§ 97
-§ 98
-Titel 6.3bis.
-§ 83
-§ 30ter
-Titel 6.3ter.
-§ 98quinquies
 
 Änderung
+aufgehoben
+aufgehoben
+totalrevidiert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+totalrevidiert
+totalrevidiert
+geändert
+geändert
+geändert
+geändert
+totalrevidiert
+geändert
+geändert
 eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-eingefügt
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
 eingefügt
 totalrevidiert
-eingefügt
-eingefügt
+geändert
+geändert
+geändert
+geändert
+totalrevidiert
+geändert
+totalrevidiert
+aufgehoben
+aufgehoben
+geändert
 eingefügt
 
 GS Fundstelle
@@ -1184,7 +1109,114 @@ GS Fundstelle
 17
 
 131.71
-Änderungstabelle - Nach Artikel
+Beschluss
+27.08.2002
+27.08.2002
+27.08.2002
+27.08.2002
+27.08.2002
+27.08.2002
+27.08.2002
+27.08.2002
+27.08.2002
+27.08.2002
+27.08.2002
+27.08.2002
+27.08.2002
+27.08.2002
+27.08.2002
+27.08.2002
+27.08.2002
+24.06.2004
+09.03.2010
+23.06.2010
+23.06.2010
+30.11.2014
+30.11.2014
+
+18
+
+Inkrafttreten
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+01.08.2005
+01.01.2010
+01.01.2011
+01.01.2011
+01.01.2016
+01.01.2016
+
+Element
+§ 30bis
+§ 31 Abs. 1
+§ 37 Abs. 1
+§ 37 Abs. 2
+§ 71 Abs. 2
+§ 75 Abs. 2bis
+§ 75 Abs. 3
+Titel 6.2bis.
+Titel 6.3.
+§ 92
+§ 93
+§ 94
+§ 95
+§ 96
+§ 97
+§ 98
+Titel 6.3bis.
+§ 83
+§ 30ter
+Titel 6.3ter.
+§ 98quinquies
+Titel 6.3quater.
+§ 98sexies
+
+Änderung
+eingefügt
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
+totalrevidiert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+
+GS Fundstelle
+GS 2014, 67
+GS 2014, 67
+
+131.71
+* Änderungstabelle - Nach Artikel
 Element
 §1
 § 2 Abs. 1, a)
@@ -1235,8 +1267,7 @@ Titel 2.5bis.
 § 60
 § 61
 § 71
-
-18
+§ 71 Abs. 2
 
 Beschluss
 27.08.2002
@@ -1288,6 +1319,7 @@ Beschluss
 29.01.1995
 29.01.1995
 29.01.1995
+27.08.2002
 
 Inkrafttreten
 01.01.2004
@@ -1339,6 +1371,7 @@ Inkrafttreten
 01.01.1996
 01.01.1996
 01.01.1996
+01.01.2004
 
 Änderung
 totalrevidiert
@@ -1390,13 +1423,15 @@ aufgehoben
 aufgehoben
 aufgehoben
 totalrevidiert
+geändert
 
 GS Fundstelle
 -
 
+19
+
 131.71
 Element
-§ 71 Abs. 2
 § 75 Abs. 2bis
 § 75 Abs. 3
 § 76
@@ -1418,9 +1453,12 @@ Titel 6.3.
 Titel 6.3bis.
 Titel 6.3ter.
 § 98quinquies
+Titel 6.3quater.
+§ 98sexies
+
+20
 
 Beschluss
-27.08.2002
 27.08.2002
 27.08.2002
 29.01.1995
@@ -1442,9 +1480,10 @@ Beschluss
 27.08.2002
 23.06.2010
 23.06.2010
+30.11.2014
+30.11.2014
 
 Inkrafttreten
-01.01.2004
 01.01.2004
 01.01.2004
 01.01.1996
@@ -1466,9 +1505,10 @@ Inkrafttreten
 01.01.2004
 01.01.2011
 01.01.2011
+01.01.2016
+01.01.2016
 
 Änderung
-geändert
 eingefügt
 geändert
 totalrevidiert
@@ -1487,14 +1527,15 @@ aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
+eingefügt
+eingefügt
 eingefügt
 eingefügt
 eingefügt
 
 GS Fundstelle
--
-
-19
+GS 2014, 67
+GS 2014, 67
 
 131.71
 Anhang
