@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "171.100"
 title: "Kantonales Datenschutzgesetz"
 lang: "de"
-version: "2008-10-01"
-source: "https://www.lexfind.ch/tolv/49650/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/49651/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9382"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 171.100
 
 Kantonales Datenschutzgesetz (KDSG)
-Vom 10. Juni 2001 (Stand 1. Oktober 2008)
+Vom 10. Juni 2001 (Stand 1. Januar 2016)
 
 Vom Volke angenommen am 10. Juni 20011)
 Art. 1
@@ -22,15 +22,14 @@ Dieses Gesetz dient dem Schutz von Personen vor widerrechtlichem Bearbeiten
 von Personendaten durch Behörden.
 2
 Als Behörden im Sinne dieses Gesetzes gelten:
-a)
-Behörden und Amtsstellen des Kantons und der Bezirke;
-b)
-öffentlich-rechtliche Anstalten, Stiftungen und Körperschaften des Kantons
-und der Bezirke;
+a) * Behörden und Amtsstellen des Kantons, der Bezirke, Regionen, Gemeinden
+und Gemeindeverbindungen;
+b) * öffentlich-rechtliche Anstalten, Stiftungen und Körperschaften des Kantons,
+der Bezirke, Regionen und Gemeinden;
 c)
 Private, soweit ihnen öffentliche Aufgaben übertragen sind.
 3
-Die Bestimmungen dieses Gesetzes gelten auch für Gemeinden, Gemeindeverbindungen und Kreise.
+…*
 4
 Die Ausschlussgründe des Bundesgesetzes über den Datenschutz 2) gelten
 sinngemäss.
@@ -123,7 +122,7 @@ SR 235.1
 171.100
 3
 
-Entscheide der Departemente, der Gemeinde-, Kreis- und Bezirksbehörden, der
+Entscheide der Departemente, der Gemeinde-, Bezirks- und Regionalbehörden, der
 Gemeindeverbindungen sowie der selbständigen öffentlich-rechtlichen Anstalten
 und Körperschaften können beim Verwaltungsgericht mit Beschwerde angefochten
 werden. *
@@ -223,6 +222,10 @@ Beschluss
 31.08.2006
 31.08.2006
 31.08.2006
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
 
 Inkrafttreten
 01.05.2002
@@ -231,6 +234,10 @@ Inkrafttreten
 01.10.2008
 01.10.2008
 01.10.2008
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 
 Element
 Erlass
@@ -239,6 +246,10 @@ Art. 5 Abs. 3
 Art. 6 Abs. 3
 Art. 6 Abs. 4
 Art. 10a
+Art. 1 Abs. 2, a)
+Art. 1 Abs. 2, b)
+Art. 1 Abs. 3
+Art. 6 Abs. 3
 
 Änderung
 Erstfassung
@@ -247,9 +258,16 @@ eingefügt
 geändert
 eingefügt
 eingefügt
+geändert
+geändert
+aufgehoben
+geändert
 
 AGS Fundstelle
--
+2015-005
+2015-005
+2015-005
+2015-005
 
 5
 
@@ -258,8 +276,12 @@ AGS Fundstelle
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+Art. 1 Abs. 2, a)
+Art. 1 Abs. 2, b)
+Art. 1 Abs. 3
 Art. 5 Abs. 2
 Art. 5 Abs. 3
+Art. 6 Abs. 3
 Art. 6 Abs. 3
 Art. 6 Abs. 4
 Art. 10a
@@ -268,27 +290,43 @@ Art. 10a
 
 Beschluss
 10.06.2001
+13.01.2015
+13.01.2015
+13.01.2015
 31.08.2006
 31.08.2006
 31.08.2006
+13.01.2015
 31.08.2006
 31.08.2006
 
 Inkrafttreten
 01.05.2002
+01.01.2016
+01.01.2016
+01.01.2016
 01.10.2008
 01.10.2008
 01.10.2008
+01.01.2016
 01.10.2008
 01.10.2008
 
 Änderung
 Erstfassung
 geändert
+geändert
+aufgehoben
+geändert
 eingefügt
+geändert
 geändert
 eingefügt
 eingefügt
 
 AGS Fundstelle
+2015-005
+2015-005
+2015-005
+2015-005
 -
