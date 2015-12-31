@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "400.100"
 title: "Legge della scuola"
 lang: "it"
-version: "2015-08-01"
-source: "https://www.lexfind.ch/tolv/118891/it"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/118898/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21547"
 format: "pdf"
 ---
@@ -919,40 +919,39 @@ allievi di altra lingua che non sono in grado di seguire normalmente l’insegna
 iniziative per favorire l’integrazione scolastica degli allievi provenienti da paesi non italofoni, nella
 62
 salvaguardia della loro identità culturale.
-2Sullo stipendio dei docenti il Cantone può concedere un sussidio corrispondente a quello attribuito
-per il personale insegnante del Comune o consorzio.
-3Le modalità organizzative dei corsi e delle attività sono disciplinate dal Consiglio di Stato. 63
+63
+2… .
+3Le modalità organizzative dei corsi e delle attività sono disciplinate dal Consiglio di Stato.64
 TITOLO VII
 Educazione permanente
-64
+65
 
 Art. 73-79 ...
 
 TITOLO VIII
-Insegnamento privato
-Libertà dell’insegnamento privato
-1L’insegnamento privato è libero nei limiti della Costituzione federale.
-Art. 80
-2Agli allievi in età d’obbligo scolastico l’insegnamento dev’essere impartito in lingua italiana; deroghe
-possono essere concesse eccezionalmente dal Consiglio di Stato per sopperire ai bisogni di famiglie
-residenti temporaneamente nel Cantone: la lingua italiana deve essere comunque insegnata.
-Scuole dell’infanzia, scuole elementari
-65
-e scuole medie private parificate e non parificate
-1Le scuole dell’infanzia, le scuole elementari e le scuole medie private possono avere lo
-Art. 81
 66
-statuto di scuola parificata o di scuola non parificata.
-2Lo statuto di scuola parificata è riconosciuto alle scuole private i cui requisiti corrispondono a quelli
-delle scuole pubbliche.
-Disposizioni comuni:
-a) finalità
-1Le scuole dell’infanzia, le scuole elementari e le scuole medie private devono perseguire
-Art. 82
-le finalità della scuola pubblica e devono conferire ai propri allievi una formazione generale di livello
+Finanziamento cantonale delle scuole comunali
+Tipologia dei contributi
 67
-equivalente a quello conseguibile nei corrispondenti gradi di scuola pubblica.
-b) autorizzazione
+Art. 79a 1Il Cantone riconosce ai Comuni un contributo annuo per sezione di scuola comunale che
+considera le diverse attività di insegnamento. L’importo di riferimento del contributo è definito
+annualmente dal Consiglio di Stato ed è diverso:
+a) per le sezioni di scuola dell’infanzia con refezione;
+b) per le sezioni di scuola dell’infanzia senza refezione;
+c) per le sezioni di scuola elementare.
+2Il Cantone riconosce ai Comuni un contributo particolare per ogni unità didattica settimanale impartita
+dai docenti di appoggio e dai docenti di lingua e di integrazione scolastica nelle scuole dell’infanzia e
+nelle scuole elementari, nonché dai supplenti dei docenti comunali assenti per formazione continua.
+L’importo è definito annualmente dal Consiglio di Stato.
+3Il Cantone riconosce ai Comuni un contributo particolare per i congedi di formazione o ricerca dei
+docenti comunali preavvisati favorevolmente dal Consiglio di Stato, il quale ne definisce annualmente
+l’importo.
+4Il Consiglio di Stato può prevedere tramite norme esecutive eventuali altri contributi particolari per
+altri oneri delle scuole comunali che esulano da quanto previsto ai capoversi precedenti.
+Perequazione e versamento dei contributi
+68
+Art. 79b 1I contributi di cui all’art. 79a sono calcolati in base ai disposti dell’art. 11 della legge sulla
+perequazione finanziaria intercomunale del 25 giugno 2002.
 59
 
 Titolo modificato dalla L 20.9.2004; in vigore dal 17.12.2004 - BU 2004, 448.
@@ -962,55 +961,111 @@ Art. abrogato dalla L 18.12.2003; in vigore dal 1.9.2004 - BU 2004, 246.
 62
 Cpv. modificato dalla L 5.10.1993; in vigore dal 2.9.1993 - BU 1993, 399.
 63
-Cpv. introdotto dalla L 5.10.1993; in vigore dal 2.9.1993 - BU 1993, 399.
+Cpv. abrogato dal DL 16.12.2015; in vigore dal 1.1.2016 - BU 2016, 68.
 64
-Art. abrogati dalla L 4.2.1998; in vigore dal 1.9.1998 - BU 1998, 332.
+Cpv. introdotto dalla L 5.10.1993; in vigore dal 2.9.1993 - BU 1993, 399.
 65
-Nota marginale modificata dalla L 7.11.2011; in vigore dal 1.7.2015 - BU 2011, 651.
+Art. abrogati dalla L 4.2.1998; in vigore dal 1.9.1998 - BU 1998, 332.
 66
-Cpv. modificato dalla L 7.11.2011; in vigore dal 1.7.2015 - BU 2011, 651.
+Titolo modificato dal DL 16.12.2015; in vigore dal 1.1.2016 - BU 2016, 68.
 67
-Cpv. modificato dalla L 7.11.2011; in vigore dal 1.7.2015 - BU 2011, 651.
+Art. introdotto dal DL 16.12.2015; in vigore dal 1.1.2016 - BU 2016, 68.
 60
 
-2L’apertura e l’esercizio di scuole dell’infanzia, di scuole elementari e di scuole medie private sono
-68
+2I contributi sono versati in tre rate nei mesi di febbraio, luglio e novembre di ogni anno.
 
+Riduzione lineare
+69
+Art. 79c I contributi calcolati in base agli art. 79a e 79b sono ridotti linearmente di una quota fissa
+per tipo di contributo determinata annualmente dal Consiglio di Stato ritenuto che l’insieme delle quote
+fisse di riduzione corrisponde al 22% del totale del finanziamento cantonale delle scuole comunali
+prima della riduzione lineare.
+70
+
+TITOLO IX
+Insegnamento privato
+Libertà dell’insegnamento privato
+1L’insegnamento privato è libero nei limiti della Costituzione federale.
+Art. 80
+2Agli allievi in età d’obbligo scolastico l’insegnamento dev’essere impartito in lingua italiana; deroghe
+possono essere concesse eccezionalmente dal Consiglio di Stato per sopperire ai bisogni di famiglie
+residenti temporaneamente nel Cantone: la lingua italiana deve essere comunque insegnata.
+Scuole dell’infanzia, scuole elementari
+71
+e scuole medie private parificate e non parificate
+1Le scuole dell’infanzia, le scuole elementari e le scuole medie private possono avere lo
+Art. 81
+72
+statuto di scuola parificata o di scuola non parificata.
+2Lo statuto di scuola parificata è riconosciuto alle scuole private i cui requisiti corrispondono a quelli
+delle scuole pubbliche.
+Disposizioni comuni:
+a) finalità
+1Le scuole dell’infanzia, le scuole elementari e le scuole medie private devono perseguire
+Art. 82
+le finalità della scuola pubblica e devono conferire ai propri allievi una formazione generale di livello
+73
+equivalente a quello conseguibile nei corrispondenti gradi di scuola pubblica.
+b) autorizzazione
+2L’apertura e l’esercizio di scuole dell’infanzia, di scuole elementari e di scuole medie private sono
+74
 subordinati all’autorizzazione del Consiglio di Stato, previo accertamento dei requisiti.
 3L’autorizzazione dev’essere limitata o revocata quando i requisiti non sono più adempiuti.
 c) requisiti
 4Chi intende aprire una scuola dell’infanzia, una scuola elementare o una scuola media privata deve
 presentare al Consiglio di Stato un’istanza accompagnata dai seguenti documenti: atto d’origine, atto
-69
+75
 di nascita, certificato di sanità ed estratto del casellario giudiziale.
 5L’obbligo di presentare i documenti suddetti si estende a tutti i docenti e al direttore della scuola i
 quali devono inoltre presentare i titoli di idoneità alla professione.
 6L’edificio e i locali in cui l’insegnamento è impartito devono soddisfare alle norme della Legge sulla
-70
+76
 promozione della salute e il coordinamento sanitario.
 Disposizioni speciali per le scuole parificate:
 a) requisiti
 1I titoli d’idoneità dei docenti devono essere quelli richiesti per l’insegnamento nelle scuole
 Art. 83
 pubbliche.
+68
+
+Art. introdotto dal DL 16.12.2015; in vigore dal 1.1.2016 - BU 2016, 68.
+Art. introdotto dal DL 16.12.2015; in vigore dal 1.1.2016 - BU 2016, 68.
+70
+Titolo modificato dal DL 16.12.2015; in vigore dal 1.1.2016 - BU 2016, 68.
+71
+Nota marginale modificata dalla L 7.11.2011; in vigore dal 1.7.2015 - BU 2011, 651.
+72
+Cpv. modificato dalla L 7.11.2011; in vigore dal 1.7.2015 - BU 2011, 651.
+73
+Cpv. modificato dalla L 7.11.2011; in vigore dal 1.7.2015 - BU 2011, 651.
+74
+Cpv. modificato dalla L 7.11.2011; in vigore dal 1.7.2015 - BU 2011, 651.
+75
+Cpv. modificato dalla L 7.11.2011; in vigore dal 1.7.2015 - BU 2011, 651; precedente modifica: BU 2010,
+513.
+76
+Cpv. modificato dalla L 20.9.2004; in vigore dal 17.12.2004 - BU 2004, 448.
+69
+
 2Per quanto riguarda l’idoneità dei docenti, il programma, gli orari, le valutazioni, gli stabili, gli arredi
+
 didattici e le prescrizioni igieniche, l’insegnamento privato deve uniformarsi alla presente Legge, alle
 leggi speciali e ai rispettivi regolamenti.
 b) vigilanza
 3L’insegnamento privato nella scuola dell’infanzia, nella scuola elementare e nella scuola media è
-71
+77
 sottoposto alla vigilanza generale e didattica dello Stato.
 c) certificato cantonale
 4I certificati delle scuole private parificate sono rilasciati dalle competenti autorità cantonali.
 Art. 84
 
-72
+78
 
 …
 
 Disposizioni speciali per le scuole non parificate:
 a) vigilanza
-73
+79
 1Le scuole dell’infanzia, le scuole elementari e le scuole medie non parificate sono
 Art. 85
 sottoposte alla vigilanza generale dello Stato.
@@ -1020,7 +1075,7 @@ parificate alle scuole obbligatorie pubbliche o private parificate è subordinat
 accertamento.
 c) passaggio alle scuole medie superiori
 3Il passaggio di allievi dalle scuole medie non parificate alle scuole medie superiori pubbliche è
-74
+80
 subordinato al superamento di esami d’ammissione.
 Scuole medie superiori private:
 a) autorizzazione
@@ -1030,29 +1085,11 @@ all’autorizzazione del Consiglio di Stato.
 b) requisiti
 2Chi intende aprire una scuola media superiore privata deve presentare al Consiglio di Stato
 un’istanza accompagnata dai seguenti documenti: atto d’origine, atto di nascita, certificato di sanità e
-
-68
-
-Cpv. modificato dalla L 7.11.2011; in vigore dal 1.7.2015 - BU 2011, 651.
-Cpv. modificato dalla L 7.11.2011; in vigore dal 1.7.2015 - BU 2011, 651; precedente modifica: BU 2010,
-513.
-70
-Cpv. modificato dalla L 20.9.2004; in vigore dal 17.12.2004 - BU 2004, 448.
-71
-Cpv. modificato dalla L 7.11.2011; in vigore dal 1.7.2015 - BU 2011, 651.
-72
-Art. abrogato dalla L 23.2.2015; in vigore dal 1.6.2015 - BU 2015, 194; precedente modifica: BU 1993, 41.
-73
-Art. modificato dalla L 7.11.2011; in vigore dal 1.7.2015 - BU 2011, 651.
-74
-Cpv. modificato dalla L 20.9.2004; in vigore dal 17.12.2004 - BU 2004, 448.
-69
-
 estratto del casellario giudiziale. Tale obbligo si estende a tutti i docenti e al direttore della scuola i
-75
+81
 quali devono inoltre presentare i titoli di idoneità alla professione.
 3L’edificio e i locali in cui l’insegnamento è impartito devono soddisfare alle norme della Legge sulla
-76
+82
 promozione della salute e il coordinamento sanitario e dei relativi regolamenti.
 c) passaggio alle scuole pubbliche
 4Il passaggio di allievi dalle scuole medie superiori private alle scuole medie superiori pubbliche è
@@ -1061,27 +1098,46 @@ Scuole professionali private
 Art. 87
 L’istituzione e l’esercizio di scuole professionali private, così come il riconoscimento degli
 esami finali, sono disciplinati dalla legislazione federale sulla formazione professionale.
-…77
-
 Art. 88
+
+…83
 
 Servizi scolastici
 Art. 89
 Gli allievi delle scuole private beneficiano gratuitamente dei servizi scolastici previsti per le
 scuole pubbliche:
 a) orientamento scolastico e professionale;
-78
+84
 b) …
-c) servizio medico scolastico;
-d) servizio dentistico scolastico.
+77
+
+Cpv. modificato dalla L 7.11.2011; in vigore dal 1.7.2015 - BU 2011, 651.
+Art. abrogato dalla L 23.2.2015; in vigore dal 1.6.2015 - BU 2015, 194; precedente modifica: BU 1993, 41.
 79
+Art. modificato dalla L 7.11.2011; in vigore dal 1.7.2015 - BU 2011, 651.
+80
+Cpv. modificato dalla L 20.9.2004; in vigore dal 17.12.2004 - BU 2004, 448.
+81
+Cpv. modificato dalla L 18.10.2010; in vigore dal 14.12.2010 - BU 2010, 513.
+82
+Cpv. modificato dalla L 20.9.2004; in vigore dal 17.12.2004 - BU 2004, 448.
+83
+Art. abrogato dalla L 7.11.2011; in vigore dal 1.7.2015 - BU 2011, 651.
+78
+
+c)
+d)
+
+servizio medico scolastico;
+servizio dentistico scolastico.
+85
 
 Art. 89a 1Agli allievi domiciliati nel Cantone in età d’obbligo scolastico, che frequentano gli ultimi
 due anni di scuola dell’infanzia, le scuole elementari e le scuole medie private in Ticino, il Cantone
-80
+86
 versa un contributo annuale per il materiale scolastico.
 2Per il riconoscimento del contributo annuale - interamente a carico del Cantone - fa stato il domicilio
-81
+87
 dell’allievo in Ticino al 1° novembre.
 Insegnamento nelle famiglie
 Art. 90
@@ -1090,46 +1146,135 @@ autorizzare che l’insegnamento obbligatorio sia impartito presso le famiglie, 
 che esso corrisponda alle esigenze della Costituzione federale, della presente Legge, delle
 disposizioni esecutive e dei programmi.
 Penalità
-82
+88
 Art. 91
 Chi contravviene alle disposizioni del presente titolo, in particolare senza autorizzazione fa
 impartire od impartisce l’insegnamento privato, è punito dal Consiglio di Stato con una multa da fr.
 1000.-- a fr. 10'000.--, secondo la legge del 20 aprile 2010 di procedura per le contravvenzioni. Resta
 riservata l’azione penale.
-TITOLO IX
+89
+
+TITOLO X
+Banche dati scolastiche
+Sistemi d’informazione per la gestione amministrativa
+delle scuole e degli allievi e degli istituti
+90
+Art. 91a 1Il Dipartimento competente, tramite le unità amministrative definite dal regolamento,
+gestisce le seguenti banche dati:
+a) «Gestione amministrativa scuole cantonali» (GAS cantonale), per la gestione amministrativa dei
+docenti delle scuole cantonali, in particolare per quanto riguarda la gestione dei concorsi, della
+carriera professionale, delle procedure interne, delle assenze e degli orari;
+b) «Gestione amministrativa scuole comunali» (GAS comunale), per la gestione amministrativa dei
+docenti delle scuole comunali, in particolare per quanto riguarda la gestione della carriera
+professionale, delle procedure interne, delle assenze e degli orari;
+c) «Gestione allievi gestione istituti» (GAGI), per la gestione amministrativa e del curricolo formativo
+degli allievi, nonché per la gestione amministrativa degli istituti scolastici e dei relativi servizi
+centrali.
+2Le banche dati GAS cantonale, GAS comunale e GAGI contengono i dati personali necessari
+all’adempimento dei compiti legali degli organi interessati, inclusi dati meritevoli di particolare
+protezione, segnatamente relativi allo stato di salute, alle sanzioni penali limitatamente all’iscrizione
+a casellario giudiziale e amministrative, ai provvedimenti disciplinari, nonché alla sfera famigliare se
+strettamente necessari per la gestione ordinaria della scuola.
+3Le banche dati GAS e GAGI possono servire all’allestimento di statistiche.
+Procedura di richiamo
+91
+Art. 91b Mediante procedura di richiamo, gli organi responsabili possono rendere accessibili i
+seguenti dati personali alle seguenti categorie di persone:
+84
+
+Lett. abrogata dalla L 18.12.2003; in vigore dal 1.9.2004 - BU 2004, 246.
+Art. introdotto dalla L 3.6.2002; in vigore dall’anno scolastico 2002/03 - BU 2002, 222.
+86
+Cpv. modificato dalla L 7.11.2011; in vigore dal 1.7.2015 - BU 2011, 651.
+87
+Cpv. modificato dalla L 22.2.2011; in vigore dal 1.9.2011 - BU 2011, 238.
+88
+Art. modificato dalla L 20.4.2010; in vigore dal 1.1.2011 - BU 2010, 260.
+89
+Titolo modificato dal DL 16.12.2015; in vigore dal 1.1.2016 - BU 2016, 68; precedente modifica: BU 2015,
+523.
+90
+Art. introdotto dalla L 12.10.2015; in vigore dal 1.1.2016 - BU 2015, 523.
+91
+Art. introdotto dalla L 12.10.2015; in vigore dal 1.1.2016 - BU 2015, 523.
+85
+
+a.
+b.
+c.
+d.
+
+quelli necessari all’adempimento dei compiti di gestione dei docenti e degli allievi ai membri di
+organi scolastici e di conduzione degli istituti nonché al loro personale amministrativo;
+quelli necessari all’adempimento dei compiti di gestione degli allievi ai docenti e ai supplenti;
+quelli necessari all’adempimento dei compiti di gestione dei docenti e degli allievi ai singoli
+servizi dipartimentali;
+quelli necessari all’adempimento dei compiti di ricerca o di manutenzione del sistema ai
+servizi interni ed esterni incaricati di queste incombenze.
+
+Trasmissione di dati a organi pubblici e a privati
+92
+Art. 91c 1I dati personali inerenti ad allievi e docenti possono essere trasmessi a organi pubblici
+solo se l’autorità competente è autorizzata dalla legge e se i dati nel caso specifico sono indispensabili
+all’organo richiedente per l’adempimento dei suoi compiti legali oppure se la persona interessata o il
+suo rappresentante legale, nel singolo caso, hanno dato il loro consenso libero e informato.
+2La trasmissione a privati di dati personali di allievi, liste di classe comprese, o di docenti è possibile
+solo se l’autorità competente è autorizzata dalla legge, oppure se la persona interessata o il suo
+rappresentante legale hanno dato il loro consenso libero e informato.
+3I dati possono essere trasmessi in forma anonimizzata a terzi a scopo di statistica e di ricerca sulla
+base di convenzioni specifiche.
+Conservazione e sicurezza dei dati
+93
+Art. 91d 1I dati degli allievi possono essere conservati al massimo fino a 4 anni a partire dalla fine
+della carriera scolastica e in seguito solo in forma anonimizzata ai fini della statistica e della ricerca
+educativa; quelli meritevoli di particolare protezione possono essere conservati al massimo fino a 4
+anni dalla conclusione del rispettivo ciclo scolastico e in seguito solo in forma anonimizzata ai fini della
+statistica e della ricerca educativa; quelli di carattere penale possono essere conservati al massimo
+fino alla cancellazione dal casellario giudiziale.
+2I dati riguardanti il personale scolastico possono essere conservati al massimo fino 10 anni dalla fine
+del rapporto d’impiego e in seguito solo in forma anonimizzata ai fini della statistica e della ricerca
+educativa; quelli di carattere penale possono essere conservati al massimo fino alla cancellazione dal
+casellario giudiziale.
+3Il dipartimento adotta i provvedimenti tecnici e organizzativi necessari per proteggere i sistemi
+informativi contro la perdita, il furto, l’elaborazione e la consultazione illecite dei dati.
+Diritto suppletivo e norme esecutive
+94
+Art. 91e 1Per la protezione e la sicurezza dei dati sono applicabili, oltre alle disposizioni del diritto
+federale e della presente legge, le norme della legge sulla protezione dei dati del 9 marzo 1987.
+2Il Consiglio di Stato definisce tramite regolamento le norme di dettaglio concernenti segnatamente le
+categorie di dati personali elaborati, i diritti di accesso, la procedura di richiamo, la trasmissione di dati
+a terzi e le misure di sicurezza.
+95
+
+TITOLO XI
 Contenzioso
 Ricorso contro le decisioni degli
 organi scolastici cantonali e degli
 organi preposti alla conduzione degli istituti
-
-75
-
-Cpv. modificato dalla L 18.10.2010; in vigore dal 14.12.2010 - BU 2010, 513.
-Cpv. modificato dalla L 20.9.2004; in vigore dal 17.12.2004 - BU 2004, 448.
-77
-Art. abrogato dalla L 7.11.2011; in vigore dal 1.7.2015 - BU 2011, 651.
-78
-Lett. abrogata dalla L 18.12.2003; in vigore dal 1.9.2004 - BU 2004, 246.
-79
-Art. introdotto dalla L 3.6.2002; in vigore dall’anno scolastico 2002/03 - BU 2002, 222.
-80
-Cpv. modificato dalla L 7.11.2011; in vigore dal 1.7.2015 - BU 2011, 651.
-81
-Cpv. modificato dalla L 22.2.2011; in vigore dal 1.9.2011 - BU 2011, 238.
-82
-Art. modificato dalla L 20.4.2010; in vigore dal 1.1.2011 - BU 2010, 260.
-76
-
-83
-
+96
 Art. 92
 Contro le decisioni degli organi scolastici cantonali e degli organi preposti alla conduzione
 degli istituti è dato ricorso al Consiglio di Stato.
 Ricorso contro le decisioni del Dipartimento
-84
+92
+
+Art. introdotto dalla L 12.10.2015; in vigore dal 1.1.2016 - BU 2015, 523.
+Art. introdotto dalla L 12.10.2015; in vigore dal 1.1.2016 - BU 2015, 523.
+94
+Art. introdotto dalla L 12.10.2015; in vigore dal 1.1.2016 - BU 2015, 523.
+95
+Titolo modificato dal DL 16.12.2015; in vigore dal 1.1.2016 - BU 2016, 68; precedente modifica: BU 2015,
+523.
+96
+Art. modificato dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 26.
+93
+
+97
+
 1Contro le decisioni del Dipartimento è dato ricorso al Consiglio di Stato.
 Art. 93
 2Il ricorso non ha effetto sospensivo.
+
 Ricorso contro le decisioni
 dei municipi e delle delegazioni
 scolastiche consortili
@@ -1138,7 +1283,7 @@ Contro le decisioni dei municipi e delle delegazioni scolastiche consortili è d
 Consiglio di Stato.
 Ricorso contro le decisioni
 del Consiglio di Stato
-85
+98
 1Contro le decisioni del Consiglio di Stato è dato ricorso al Tribunale cantonale
 Art. 95
 amministrativo.
@@ -1149,22 +1294,23 @@ Art. 96
 2Nelle scuole elementari è dato ricorso all’ispettore scolastico; in tutte le altre scuole è dato ricorso
 alla direzione dell’istituto scolastico.
 3Contro le decisioni dell’ispettore scolastico e della direzione dell’istituto scolastico è dato ricorso al
-86
+99
 Consiglio di Stato, la cui decisione è impugnabile davanti al Tribunale cantonale amministrativo.
 4Il ricorso contro le valutazioni degli esami finali di tirocinio è disciplinato dalla Legge cantonale sulla
 formazione professionale.
-87
+100
 
 Norme applicabili e riserva
-88
-1Ai ricorsi è applicabile la legge sulla procedura amministrativa del 24 settembre 2013; il
+101 1
 Art. 97
+Ai ricorsi è applicabile la legge sulla procedura amministrativa del 24 settembre 2013; il
 termine di ricorso è di quindici giorni.
 1aNelle procedure di reclamo e di ricorso in materia di valutazioni scolastiche e esami (art. 96) non vi
 sono ferie.
-2...89
+2...102
+103
 
-TITOLO X
+TITOLO XII
 Disposizioni transitorie
 Art. 98
 Fino all’entrata in funzione dell’Istituto cantonale per l’abilitazione e l’aggiornamento dei
@@ -1172,25 +1318,32 @@ docenti le condizioni di assunzione nelle scuole cantonali sono quelle definite 
 della Legge della scuola del 29 maggio 1958, e dall’art. 22 cpv. 1 e 2 a) della Legge sulla scuola
 media del 21 ottobre 1974, ritenuto che i candidati all’abilitazione all’insegnamento nella scuola media
 devono essere in possesso di titoli accademici.
-TITOLO XI
-Disposizioni abrogative e finali
+104
+
+TITOLO XIII
+Disposizione abrogative e finali
 Modifica di leggi esistenti
-83
+
+97
 
 Art. modificato dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 26.
 Art. modificato dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 26.
-85
-Art. modificato dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 26.
-86
+99
 Cpv. modificato dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 26.
-87
+100
 Nota marginale modificata dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 26.
-88
+101
 Art. modificato dalla L 24.9.2013; in vigore dal 1.3.2014 - BU 2013, 474; precedente modifica: BU 2009,
 26.
-89
+102
 Cpv. abrogato dalla L 23.2.2015; in vigore dal 1.6.2015 - BU 2015, 194.
-84
+103
+Titolo modificato dal DL 16.12.2015; in vigore dal 1.1.2016 - BU 2016, 68; precedente modifica: BU
+2015, 523.
+104
+Titolo modificato dal DL 16.12.2015; in vigore dal 1.1.2016 - BU 2016, 68; precedente modifica: BU
+2015, 523.
+98
 
 Art. 99
 La Legge della scuola del 29 maggio 1958, la Legge sulla scuola media del 21 ottobre
@@ -1209,65 +1362,65 @@ modificati come segue:
 A. Legge della scuola, del 29 maggio 1958
 B. Legge sulla scuola media
 
-90
+105
 
-91
+106
 
 C. Legge sulle scuole medie superiori e sulla scuola tecnica superiore
 
-92
+107
 
 D. Decreto legislativo concernente l’istituzione, con sede a Bellinzona, di una scuola tecnica
-93
+108
 media per la formazione dei tecnici elettromeccanici
 E. Decreto legislativo concernente l’istituzione di scuole commerciali d’attesa
 
-94
+109
 
 F. Decreto legislativo concernente l’istituzione di una scuola cantonale preparatoria alle
-95
+110
 carriere dell’aviazione civile
 G. Decreto legislativo concernente l’istituzione della scuola cantonale propedeutica per le
-96
+111
 professioni sanitarie e sociali di Lugano
 H. Decreto legislativo sulla scuola cantonale dei tecnici dell’abbigliamento di Lugano
 
-97
+112
 
 I. Decreto legislativo concernente l’istituzione della scuola cantonale di segretariato d’albergo
-98
+113
 di Bellinzona
-L. Decreto legislativo concernente l’istituzione del Corso di formazione per programmatore99
+L. Decreto legislativo concernente l’istituzione del Corso di formazione per programmatore114
 analista in informatica di gestione presso la Scuola cantonale di commercio di Bellinzona
 Entrata in vigore
 Art. 100 Trascorsi i termini per l’esercizio del diritto di referendum, la presente legge è pubblicata
 nel Bollettino ufficiale delle leggi e degli atti esecutivi.
-100
+115
 Il Consiglio di Stato fissa la data dell’entrata in vigore.
 
-90
+105
 
 Le modifiche sono inserite nella L menzionata.
 Le modifiche sono inserite nella L menzionata.
-92
+107
 Le modifiche sono inserite nella L menzionata.
-93
+108
 Le modifiche sono inserite nella L menzionata.
-94
+109
 Le modifiche sono inserite nella L menzionata.
-95
+110
 Le modifiche sono inserite nella L menzionata.
-96
+111
 Le modifiche sono inserite nella L menzionata.
-97
+112
 Le modifiche sono inserite nella L menzionata.
-98
+113
 Le modifiche sono inserite nella L menzionata.
-99
+114
 Le modifiche sono inserite nella L menzionata.
-100
+115
 Entrata in vigore: 2 settembre 1991 - BU 1991, 287.
-91
+106
 
 Norma transitoria:
 BU 2011, 238 (22 febbraio 2011)
