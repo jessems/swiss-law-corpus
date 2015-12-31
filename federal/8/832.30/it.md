@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1983/1968_1968_1968"
 title: "Ordinanza del 19 dicembre 1983 sulla prevenzione degli infortuni e delle malattie professionali (Ordinanza sulla prevenzione degli infortuni, OPI)"
 short: "OPI"
 lang: "it"
-version: "2015-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1968_1968_1968/20151001/it/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1968_1968_1968-20151001-it-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1968_1968_1968/20160101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1968_1968_1968-20160101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ e delle malattie professionali
 832.30
 
 (Ordinanza sulla prevenzione degli infortuni, OPI)
-del 19 dicembre 1983 (Stato 1° ottobre 2015)
+del 19 dicembre 1983 (Stato 1° gennaio 2016)
 
 Il Consiglio federale svizzero,
 visto l’articolo 81 della legge federale del 6 ottobre 20001 sulla parte generale
@@ -77,7 +77,7 @@ Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 200
 
 832.30
 
-Prevenzione degli infortuni e delle malattie professionali
+Assicurazione contro le malattie e gli infortuni
 
 2 Le prescrizioni sulla prevenzione degli infortuni professionali non sono applicabili:
 
@@ -200,7 +200,7 @@ Nuovo testo giusta il n. I dell’O del 1° apr. 2015, in vigore dal 1° ott. 20
 
 832.30
 
-Prevenzione degli infortuni e delle malattie professionali
+Assicurazione contro le malattie e gli infortuni
 
 ria. Il datore di lavoro deve provvedere affinché tali dispositivi siano sempre in
 perfetto stato e pronti all’uso.
@@ -336,7 +336,7 @@ Nuovo testo giusta il n. I dell’O del 1° apr. 2015, in vigore dal 1° ott. 20
 
 832.30
 
-Prevenzione degli infortuni e delle malattie professionali
+Assicurazione contro le malattie e gli infortuni
 
 Sezione 2: Obblighi del lavoratore
 Art. 11
@@ -465,7 +465,7 @@ RS 822.116
 
 832.30
 
-Prevenzione degli infortuni e delle malattie professionali
+Assicurazione contro le malattie e gli infortuni
 
 4 Gli organi di esecuzione esaminano la qualifica degli specialisti della sicurezza sul
 lavoro.
@@ -595,7 +595,7 @@ Nuovo testo giusta il n. I dell’O del 6 ott. 1997, in vigore dal 1° gen. 1998
 
 832.30
 
-Prevenzione degli infortuni e delle malattie professionali
+Assicurazione contro le malattie e gli infortuni
 
 Capitolo 3: Esigenze di sicurezza
 Sezione 1: Edifici ed altre opere
@@ -731,7 +731,7 @@ Nuovo testo giusta il n. II dell’O del 29 ott. 2008, in vigore dal 1° dic. 20
 
 832.30
 
-Prevenzione degli infortuni e delle malattie professionali
+Assicurazione contro le malattie e gli infortuni
 
 medesimo, al numero dei piani, ai pericoli che presenta l’azienda e al numero delle
 persone.
@@ -864,7 +864,7 @@ Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 200
 
 832.30
 
-Prevenzione degli infortuni e delle malattie professionali
+Assicurazione contro le malattie e gli infortuni
 
 3 Le attrezzature di lavoro che presentano rischi per i lavoratori in caso di contatto
 
@@ -986,7 +986,7 @@ RS 822.113
 832.30
 Art. 32b60
 
-Prevenzione degli infortuni e delle malattie professionali
+Assicurazione contro le malattie e gli infortuni
 
 Manutenzione delle attrezzature di lavoro
 
@@ -1118,7 +1118,7 @@ Nuovo testo giusta il n. I dell’O del 1° apr. 2015, in vigore dal 1° ott. 20
 
 832.30
 
-Prevenzione degli infortuni e delle malattie professionali
+Assicurazione contro le malattie e gli infortuni
 
 3 Gli abiti di lavoro e i dispositivi di protezione individuale a cui aderiscono sostanze
 
@@ -1240,7 +1240,7 @@ Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 200
 
 832.30
 
-Prevenzione degli infortuni e delle malattie professionali
+Assicurazione contro le malattie e gli infortuni
 
 Titolo secondo: Organizzazione
 Capitolo 1: Sicurezza sul lavoro
@@ -1372,7 +1372,7 @@ Nuovo testo giusta il n. I dell’O del 1° apr. 2015, in vigore dal 1° ott. 20
 
 832.30
 
-Prevenzione degli infortuni e delle malattie professionali
+Assicurazione contro le malattie e gli infortuni
 
 21. impianti nucleari e altre aziende nelle quali sono manipolate materie radioattive o sono emesse radiazioni ionizzanti; è riservato l’articolo 2 capoverso 2 lettera c;
 22. aziende dell’industria tessile;
@@ -1518,7 +1518,7 @@ Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 200
 
 832.30
 
-Prevenzione degli infortuni e delle malattie professionali
+Assicurazione contro le malattie e gli infortuni
 
 Art. 52a95
 
@@ -1651,7 +1651,7 @@ Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 200
 
 832.30
 
-Prevenzione degli infortuni e delle malattie professionali
+Assicurazione contro le malattie e gli infortuni
 
 2 La commissione di coordinamento sottopone annualmente all’approvazione del
 
@@ -1778,7 +1778,7 @@ Nuovo testo giusta il n. I dell’O del 6 ott. 1997, in vigore dal 1° gen. 1998
 
 832.30
 
-Prevenzione degli infortuni e delle malattie professionali
+Assicurazione contro le malattie e gli infortuni
 
 provvedimenti necessari mediante decisione e fissa al datore di lavoro un congruo
 termine per eseguirli.
@@ -1898,7 +1898,7 @@ Nuovo testo giusta il n. I dell’O del 1° apr. 2015, in vigore dal 1° ott. 20
 
 832.30
 
-Prevenzione degli infortuni e delle malattie professionali
+Assicurazione contro le malattie e gli infortuni
 
 Capitolo 3:116 Banca dati della Commissione di coordinamento
 Art. 69a
@@ -2032,7 +2032,7 @@ richiesta, l’INSAI o la SECO forniscono agli assicuratori estratti di questi p
 832.30
 Art. 69h
 
-Prevenzione degli infortuni e delle malattie professionali
+Assicurazione contro le malattie e gli infortuni
 
 Mandati di prestazione per la gestione della banca dei dati inerente
 all’esecuzione
@@ -2126,31 +2126,35 @@ L’INSAI può autorizzare deroghe all’obbligo d’annunciare i nuovi lavorato
 
 stati oggetto di una decisione sulla loro idoneità devono essere visitati il più tardi
 30 giorni dopo il ricevimento della comunicazione dell’INSAI.
-3 I lavoratori chiamati a svolgere compiti in aria compressa, ad esempio i lavori eseguiti mediante scafandri o cassoni, devono immediatamente essere annunciati. La
-visita d’entrata deve aver luogo prima dell’entrata in servizio. Il lavoratore non deve
-essere occupato in tali lavori prima che l’INSAI si sia pronunciato sulla sua idoneità.
+3 I lavoratori chiamati a svolgere lavori in condizioni di sovrappressione quali lavori
+
+di costruzione in aria compressa e lavori in immersione devono immediatamente
+essere annunciati. La visita d’entrata deve aver luogo prima dell’entrata in servizio.
+Il lavoratore non deve essere occupato in tali lavori prima che la Suva si sia pronunciata in merito.120
 4 L’INSAI può anche fare effettuare visite d’entrata prima dell’inizio dei lavori per
 
 altre attività e esposizioni o effettuarle esso stesso, se lavori di corta durata possono
 già mettere in pericolo il lavoratore o se la decisione sulla sua idoneità è rilevante
-per continuare la formazione del lavoratore.120
+per continuare la formazione del lavoratore.121
 
 120
 
-Introdotto dal n. I dell’O del 1° giu. 1993, in vigore dal 1° lug. 1993 (RU 1993 1895).
+Nuovo testo giusta l’art. 61 dell’O del 15 apr. 2015 sulla sicurezza dei lavoratori nei
+lavori in condizioni di sovrappressione, in vigore dal 1° gen. 2016 (RU 2015 1187).
+121 Introdotto dal n. I dell’O del 1° giu. 1993, in vigore dal 1° lug. 1993 (RU 1993 1895).
 
 33
 
 832.30
 Art. 73
 
-Prevenzione degli infortuni e delle malattie professionali
+Assicurazione contro le malattie e gli infortuni
 
 Visita di controllo
 
 1 Secondo il risultato della visita medica e le condizioni di lavoro, l’lNSAI prescrive
 
-visite di controllo periodiche.121
+visite di controllo periodiche.122
 2 I lavoratori che, alla data fissata per una visita di controllo, non esercitano un lavo-
 
 ro sottoposto al controllo obbligatorio, devono essere esaminati soltanto qualora
@@ -2158,7 +2162,7 @@ vengano riassegnati a tali lavori. In questo caso la visita di controllo deve av
 entro 30 giorni dopo la ripresa dell’attività in causa.
 Art. 74
 
-Controlli a esposizione cessata122
+Controlli a esposizione cessata123
 
 Se lo esigono motivi di natura medica, l’INSAI può ordinare che il lavoratore venga
 sottoposto a controlli medici dopo la cessazione dell’attività nociva alla salute.
@@ -2175,11 +2179,11 @@ Libretti di controllo
 
 1 Per i lavoratori cui si applicano le prescrizioni sulle visite profilattiche e che sono
 
-esposti a rischi particolari, l’INSAI può introdurre libretti personali di controllo.123
+esposti a rischi particolari, l’INSAI può introdurre libretti personali di controllo.124
 2 Il datore di lavoro deve iscrivere nel libretto la natura del pericolo e il periodo
 
 durante il quale il lavoratore vi è stato esposto. L’INSAI vi registra le decisioni
-riguardanti l’idoneità del lavoratore (art. 78) e la data della prossima visita di controllo o del prossimo controllo a esposizione cessata.124
+riguardanti l’idoneità del lavoratore (art. 78) e la data della prossima visita di controllo o del prossimo controllo a esposizione cessata.125
 3 Il datore di lavoro conserva il libretto di controllo. Allo scioglimento dei rapporti di
 
 lavoro, lo consegna al lavoratore, per il nuovo datore di lavoro.
@@ -2195,15 +2199,15 @@ sua idoneità (art. 78).
 
 corrispondente malattia professionale oppure se questa si aggrava o se il lavoratore
 subisce un infortunio professionale a causa di un rischio inerente alla sua persona, le
-121
+122
 
 Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 2001
 (RU 2001 1393).
-122 Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 2001
-(RU 2001 1393).
 123 Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 2001
 (RU 2001 1393).
-124 Nuovo testo del per. giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 2001
+124 Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 2001
+(RU 2001 1393).
+125 Nuovo testo del per. giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 2001
 (RU 2001 1393).
 
 34
@@ -2213,7 +2217,7 @@ O sulla prevenzione degli infortuni
 832.30
 
 prestazioni pecuniarie gli sono ridotte o rifiutate giusta l’articolo 21 capoverso 1
-LPGA.125
+LPGA.126
 
 Capitolo 3: Esclusione di lavoratori in pericolo
 Art. 78
@@ -2230,10 +2234,10 @@ l’INSAI ne informa il lavoratore e il datore di lavoro.
 mente minacciata dalla prosecuzione dell’attività esercitata fino a quel momento.
 Essa può essere temporanea o permanente. La decisione deve richiamare
 l’attenzione del lavoratore sulle possibilità di essere consigliato e indennizzato
-(art. 82, 83 e 86).126
-3 …127
+(art. 82, 83 e 86).127
+3 …128
 
-Art. 79128
+Art. 79129
 
 Obbligo d’annunciare
 
@@ -2249,16 +2253,16 @@ Effetti delle decisioni
 
 termine stabiliti per una nuova visita di controllo (art. 73). La validità cessa però in
 anticipo se nel frattempo l’idoneità è messa in dubbio in seguito a sintomi di malattia
-o ad infortunio.129 In questo caso, il datore di lavoro deve informare l’INSAI.
+o ad infortunio.130 In questo caso, il datore di lavoro deve informare l’INSAI.
 2 Se la decisione accerta un’idoneità condizionale, il lavoratore deve rispettare le
 
 condizioni impostegli per proteggere la salute.
 
-125
 126
 127
 128
 129
+130
 
 Nuovo testo giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003
 (RU 2002 3921).
@@ -2275,14 +2279,14 @@ Nuovo testo del per. giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1°
 
 832.30
 
-Prevenzione degli infortuni e delle malattie professionali
+Assicurazione contro le malattie e gli infortuni
 
 3 Se la decisione accerta un’inidoneità temporanea o permanente, il lavoratore non
 
-deve iniziare il lavoro pericoloso o deve attendere la scadenza del termine stabilito.130 Se è già assegnato a un lavoro di siffatto genere, deve abbandonarlo nel termine stabilito dall’INSAI.
+deve iniziare il lavoro pericoloso o deve attendere la scadenza del termine stabilito.131 Se è già assegnato a un lavoro di siffatto genere, deve abbandonarlo nel termine stabilito dall’INSAI.
 4 Il datore di lavoro è solidalmente responsabile dell’esecuzione della decisione.
 
-Art. 81131
+Art. 81132
 
 Inosservanza di una decisione
 
@@ -2296,12 +2300,12 @@ Art. 82
 Il lavoratore, che è durevolmente o temporaneamente escluso da un lavoro, può
 chiedere consiglio all’INSAI. Quest’ultimo deve informarlo esaustivamente sulla
 portata pratica dell’esclusione e indicargli gli organismi cui può rivolgersi per cercarsi un impiego adeguato.
-Art. 82a132
+Art. 82a133
 
 Emolumenti
 
 La regolamentazione conformemente all’articolo 72a dell’ordinanza del 20 dicembre
-1982133 sull’assicurazione contro gli infortuni si applica per analogia.
+1982134 sull’assicurazione contro gli infortuni si applica per analogia.
 
 Sezione 2: Indennità giornaliera di transizione
 Art. 83
@@ -2313,14 +2317,14 @@ un’indennità giornaliera se l’esclusione gli cagiona, a breve termine, grav
 economiche, segnatamente dovendo abbandonare l’impiego e non avendo più diritto
 al salario.
 
-130
+131
 
 Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 2001
 (RU 2001 1393).
-131 Nuovo testo giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003
+132 Nuovo testo giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003
 (RU 2002 3921).
-132 Introdotto dal n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3921).
-133 RS 832.202
+133 Introdotto dal n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3921).
+134 RS 832.202
 
 36
 
@@ -2342,16 +2346,16 @@ Art. 85
 Pagamento
 
 1 L’indennità giornaliera di transizione è pagata mensilmente e posticipatamente.
-2 …134
+2 …135
 
-Sezione 3: Indennità per cambiamento d’occupazione135
+Sezione 3: Indennità per cambiamento d’occupazione136
 Art. 86
 
 Diritto
 
 1 Il lavoratore che è definitivamente o temporaneamente escluso da un lavoro o che è
 
-stato dichiarato soltanto condizionalmente idoneo a svolgerlo riceve dall’assicuratore un’indennità per cambiamento d’occupazione qualora:136
+stato dichiarato soltanto condizionalmente idoneo a svolgerlo riceve dall’assicuratore un’indennità per cambiamento d’occupazione qualora:137
 a.
 
 a cagione della decisione, nonostante la consulenza individuale, l’erogazione
@@ -2359,7 +2363,7 @@ di una indennità giornaliera di transizione e l’impegno che da lui può esser
 ragionevolmente preteso affinché compensi lo svantaggio economico sul
 mercato del lavoro, le sue possibilità di guadagno rimangano considerevolmente ridotte;
 
-b.137 abbia esercitato, presso un datore di lavoro assoggettato all’assicurazione,
+b.138 abbia esercitato, presso un datore di lavoro assoggettato all’assicurazione,
 l’attività pericolosa durante almeno 300 giorni nel corso dei due anni immediatamente precedenti l’emanazione della decisione o il cambiamento
 d’occupazione effettivamente avvenuto per motivi medici;
 c.
@@ -2373,33 +2377,33 @@ transizione.
 2 Se durante il termine biennale previsto nel capoverso 1 lettera b il lavoratore è stato
 
 impedito di esercitare l’attività pericolosa durante più di un mese a cagione di malattia, di maternità, di infortunio, di servizio militare o di disoccupazione, il termine è
-prolungato di un periodo equivalente a quello dell’impedimento.138
-134
+prolungato di un periodo equivalente a quello dell’impedimento.139
 135
+136
 
 Abrogato dal n. I dell’O dell’11 set. 2002, con effetto dal 1° gen. 2003 (RU 2002 3921).
 Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 2001
 (RU 2001 1393).
-136 Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 2001
-(RU 2001 1393).
 137 Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 2001
 (RU 2001 1393).
 138 Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 2001
+(RU 2001 1393).
+139 Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 2001
 (RU 2001 1393).
 
 37
 
 832.30
 
-Prevenzione degli infortuni e delle malattie professionali
+Assicurazione contro le malattie e gli infortuni
 
 3 Il
 
 lavoratore, se non ha esercitato l’attività pericolosa durante il periodo di
 300 giorni previsto nel capoverso 1 lettera b unicamente poiché il genere di tale
-lavoro lo escludeva praticamente, ha nondimeno diritto all’indennità per cambiamento d’occupazione se ha esercitato regolarmente questa attività.139
+lavoro lo escludeva praticamente, ha nondimeno diritto all’indennità per cambiamento d’occupazione se ha esercitato regolarmente questa attività.140
 
-Art. 87140
+Art. 87141
 
 Importo e durata
 
@@ -2416,7 +2420,7 @@ parzialmente, in tali prestazioni.
 3 L’indennità per cambiamento d’occupazione è pagata durante quattro anni al mas-
 
 simo.
-Art. 88141
+Art. 88142
 
 Versamento
 
@@ -2424,21 +2428,21 @@ L’indennità per cambiamento d’occupazione è versata ogni mese in anticipo.
 
 Sezione 4:
 Riduzione dell’indennità giornaliera di transizione o dell’indennità
-per cambiamento d’occupazione142
+per cambiamento d’occupazione143
 Art. 89
 1 L’indennità giornaliera di transizione o l’indennità per cambiamento d’occupa-
 
 zione, se concorrente con altre prestazioni di assicurazioni sociali, è ridotta giusta
-l’articolo 69 LPGA.143
+l’articolo 69 LPGA.144
 2 L’indennità per cambiamento d’occupazione è ridotta o rifiutata giusta l’articolo 21
 capoversi 1 e 4 LPGA se l’avente diritto ha aggravato la sua situazione sul mercato
-del lavoro:144
-139
+del lavoro:145
 140
 141
 142
 143
 144
+145
 
 38
 
@@ -2474,7 +2478,7 @@ disattendendo una decisione d’idoneità condizionale.
 
 Titolo quinto: Finanziamento
 Capitolo 1: Sicurezza sul lavoro
-Art. 90145
+Art. 90146
 
 Spese a carico del datore di lavoro
 
@@ -2498,7 +2502,7 @@ le spese dell’INSAI per:
 3. la gestione del premio supplementare per la prevenzione degli infortuni
 e delle malattie professionali;
 
-c.146 le spese delle organizzazioni specializzate (art. 51) per l’attività svolta nel
+c.147 le spese delle organizzazioni specializzate (art. 51) per l’attività svolta nel
 campo della sicurezza sul lavoro, in virtù del contratto con l’lNSAI;
 d.
 
@@ -2508,21 +2512,21 @@ e.
 
 le spese degli assicuratori per l’esecuzione di mandati speciali della commissione di coordinamento;
 
-145
+146
 
 Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 2001
 (RU 2001 1393).
-146 Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 2001
+147 Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 2001
 (RU 2001 1393).
 
 39
 
 832.30
 
-Prevenzione degli infortuni e delle malattie professionali
+Assicurazione contro le malattie e gli infortuni
 
-f.147 le spese degli organi d’esecuzione per l’applicazione della legge federale del
-12 giugno 2009148 sulla sicurezza dei prodotti nell’ambito della sicurezza sul
+f.148 le spese degli organi d’esecuzione per l’applicazione della legge federale del
+12 giugno 2009149 sulla sicurezza dei prodotti nell’ambito della sicurezza sul
 lavoro.
 Art. 92
 
@@ -2547,7 +2551,7 @@ di coordinamento allestisce il proprio preventivo.
 4 Il preventivo della commissione di coordinamento serve a determinare la somma e
 
 il pagamento delle indennità agli organi esecutivi e a preparare la proposta al Consiglio federale per un’eventuale modificazione del premio supplementare.
-Art. 94149
+Art. 94150
 
 Fissazione del premio supplementare
 
@@ -2564,17 +2568,17 @@ successivo al loro incasso.
 
 esterno, la riscossione e il versamento del premio supplementare. Il rapporto di quest’organo deve almeno recare informazioni circa l’ammontare del premio supplementare riscosso e dei corrispondenti premi netti. Esso deve essere consegnato alla
 commissione di coordinamento entro la fine di giugno dell’anno successivo a quello
-dell’esercizio contabile.150
+dell’esercizio contabile.151
 
-147
+148
 
 Introdotta dal n. II1 dell’O del 27 mar. 2002 (RU 2002 853). Nuovo testo giusta il n. II 9
 dell’all. 4 all’O del 19 mag. 2010 sulla sicurezza dei prodotti, in vigore dal 1° lug. 2010
 (RU 2010 2583).
-148 RS 930.11
-149 Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 2001
+149 RS 930.11
+150 Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 2001
 (RU 2001 1393).
-150 Nuovo testo del per. giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 2001
+151 Nuovo testo del per. giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 2001
 (RU 2001 1393).
 
 40
@@ -2613,12 +2617,12 @@ Calcolo del premio supplementare
 premio supplementare per la prevenzione degli infortuni non professionali
 (art. 88 cpv. 2 LAINF) deve essere calcolato in modo da consentire agli assicuratori
 partecipanti alla gestione dell’assicurazione contro gli infortuni il pagamento almeno
-della loro quota parte annua all’upi (art. 59).151
+della loro quota parte annua all’upi (art. 59).152
 
 2 L’INSAI e gli altri assicuratori presentano al Consiglio federale proposte concer-
 
 nenti l’entità del premio supplementare. Il Consiglio federale consulta le organizzazioni interessate.
-Art. 99152
+Art. 99153
 
 Fissazione del premio supplementare
 
@@ -2630,35 +2634,35 @@ Destinazione del premio supplementare
 
 1 Gli assicuratori possono utilizzare il premio supplementare unicamente per:
 
-a.153 pagare la propria aliquota all’upi;
+a.154 pagare la propria aliquota all’upi;
 b.
 
 finanziare provvedimenti propri o di terzi per la prevenzione degli infortuni
 non professionali;
 
-151
+152
 
 Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 2001
 (RU 2001 1393).
-152 Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 2001
-(RU 2001 1393).
 153 Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 2001
+(RU 2001 1393).
+154 Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 2001
 (RU 2001 1393).
 
 41
 
 832.30
 
-Prevenzione degli infortuni e delle malattie professionali
+Assicurazione contro le malattie e gli infortuni
 
-c.154 riunire i dati statistici speciali destinati all’upi alfine di prevenire gli infortuni non professionali.
+c.155 riunire i dati statistici speciali destinati all’upi alfine di prevenire gli infortuni non professionali.
 2 Gli assicuratori tengono un conteggio separato concernente la destinazione del
 
 premio supplementare.
-Art. 101155
+Art. 101156
 
 Titolo sesto: …
-Art. 102 e 103156
+Art. 102 e 103157
 
 Titolo settimo: Disposizioni finali
 Art. 104
@@ -2673,34 +2677,34 @@ Diritto previgente: abrogazioni
 
 Sono abrogate:
 
-154
 155
 156
 157
 158
 159
 160
+161
 
 42
 
 a.
 
-l’ordinanza del 23 dicembre 1960157 concernente la prevenzione delle malattie professionali;
+l’ordinanza del 23 dicembre 1960158 concernente la prevenzione delle malattie professionali;
 
 b.
 
-l’ordinanza dell’8 maggio 1968158 sul coordinamento dell’esecuzione della
+l’ordinanza dell’8 maggio 1968159 sul coordinamento dell’esecuzione della
 legge sull’assicurazione in caso di malattia e di infortunio e della legge sul
 lavoro nel campo della prevenzione degli infortuni e delle malattie professionali;
 
 c.
 
-l’ordinanza del Dipartimento federale dell’interno del 9 febbraio 1970159
+l’ordinanza del Dipartimento federale dell’interno del 9 febbraio 1970160
 concernente l’esecuzione di misure preventive contro gli infortuni nell’agricoltura;
 
 d.
 
-l’ordinanza del Dipartimento federale dell’interno del 14 gennaio 1965160
+l’ordinanza del Dipartimento federale dell’interno del 14 gennaio 1965161
 concernente composizione e diarie della Commissione tecnica prevista
 all’articolo 22 dell’O II sull’assicurazione contro gli infortuni e le indennità
 da versare ai suoi membri.
@@ -2722,8 +2726,8 @@ Art. 106
 
 Diritto previgente: modifiche
 
-...161
-Art. 107162
+...162
+Art. 107163
 Art. 108
 
 Disposizioni transitorie
@@ -2732,7 +2736,7 @@ Disposizioni transitorie
 
 in vigore della presente ordinanza come anche le decisioni cresciute in giudicato
 relative all’assoggettamento di imprese alle prescrizioni su misure d’ordine medico
-dell’ordinanza del 23 dicembre 1960163 concernente la prevenzione delle malattie
+dell’ordinanza del 23 dicembre 1960164 concernente la prevenzione delle malattie
 professionali. Ciò vale anche per le decisioni d’idoneità.
 2 Gli edifici e le altre costruzioni esistenti come anche le istallazioni e gli apparecchi
 tecnici esistenti non rispondenti alle esigenze della presente ordinanza devono essere
@@ -2748,14 +2752,14 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 1984.
 
-Disposizione finale della modifica del 1° giugno 1993164
+Disposizione finale della modifica del 1° giugno 1993165
 La commissione di coordinamento informa il Dipartimento federale dell’Interno,
 entro un anno a partire dall’entrata in vigore di questa modificazione, dell’elaborazione delle direttive ai sensi dell’articolo 11b.
 
-161
 162
 163
 164
+165
 
 Le mod. possono essere consultate alla RU 1983 1968.
 Abrogato dal n. I dell’O del 1° apr. 2015, con effetto dal 1° ott. 2015 (RU 2015 1091).
@@ -2768,4 +2772,4 @@ RU 1993 1895
 
 44
 
-Prevenzione degli infortuni e delle malattie professionali
+Assicurazione contro le malattie e gli infortuni
