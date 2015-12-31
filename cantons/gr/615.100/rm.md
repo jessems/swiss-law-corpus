@@ -3,232 +3,109 @@ jurisdiction: "GR"
 number: "615.100"
 title: "Verordnung über die Ausstellung von Ausweisen für Schweizer Staatsangehörige"
 lang: "rm"
-version: "2012-11-01"
-source: "https://www.lexfind.ch/tolv/43952/rm"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/263333/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8170"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-615.100
+Ordinaziun davart l'emissiun da documents d'identitad per burgaisas svizras e burgais svizzers
 
-Ordinaziun davart l'emissiun da documents d'identitad per
-burgaisas svizras e burgais svizzers
-dals 09-02-2010 (versiun dals 01-11-2012)
+dals 09-02-2010 (versiun dals 01-01-2016)
 
-en execuziun da la legislaziun federala davart ils documents d'identitad 1)
+en execuziun da la legislaziun federala davart ils documents d'identitad[^1]
+
 relaschada da la regenza ils 9 da favrer 2010
-Art. 1 *
-Autoritad emettenta
-1
-L'autoritad emettenta en il senn da la legislaziun federala davart ils documents
-d'identitad2) è l'uffizi da migraziun e da dretg civil.
-Art. 2
-Polizia locala, avis da perdita
-1
-Polizia locala en il senn da la legislaziun federala davart ils documents d'identitad
-da las burgaisas e dals burgais svizzers 3) per retschaiver in avis d'avair pers in
-document d'identitad è la polizia chantunala dal Grischun.
-Art. 3
-Passaports provisorics
-1
-L'uffizi da migraziun e da dretg civil emetta sin dumonda passaports provisorics
-durant las uras d'avertura ordinarias en il center da documents d'identitad a Cuira. *
-2
-En ils centers regiunals da documents d'identitad na vegnan emess nagins
-passaports provisorics.
-Art. 4
-Dumonda
-1
-Tut ils geners da dumondas ch'èn previs dal dretg federal èn admess.
-2
-I n'è betg admess da duvrar fotografias digitalas fatgas ordaifer ils centers da
-documents d'identitad.
 
-1)
-2)
-3)
+###### Art. 1 \* Autoritad emettenta
 
-CS 143.1
-CS 143.1
-CS 143.1
+<sup>1</sup> L'autoritad emettenta en il senn da la legislaziun federala davart ils documents d'identitad[^2] è l'uffizi da migraziun e da dretg civil.
 
-* tabellas da las modificaziuns a la fin dal relasch
+###### Art. 2 Polizia locala, avis da perdita
 
-1
+<sup>1</sup> Polizia locala en il senn da la legislaziun federala davart ils documents d'identitad da las burgaisas e dals burgais svizzers[^3] per retschaiver in avis d'avair pers in document d'identitad è la polizia chantunala dal Grischun.
 
-615.100
-Art. 5 *
-Dumonda extrachantunala
-1
-Burgaisas svizras e burgais svizzers cun domicil en il district da la Moesa han il
-dretg da retrair ils passaports e da laschar registrar las datas biometricas en il
-chantun Tessin. L'uffizi da migraziun e da dretg civil è autorisà da far las cunvegnas
-necessarias.
-Art. 6 *
-Obligaziun da las vischnancas da dar infurmaziuns
-1
-Las vischnancas ston dar a l'uffizi da migraziun e da dretg civil gratuitamain las
-infurmaziuns davart datas persunalas dals registers d'abitantas e d'abitants ch'èn
-necessarias per emetter ils documents d'identitad.
-Art. 7
-(...) Cartas d'identitad *
-1
-Las cartas d'identitad pon vegnir retratgas tar las vischnancas u directamain tar ils
-centers chantunals da documents d'identitad. *
-2
-…*
-3
-…*
-Art. 8
-Repartiziun da las taxas per las cartas d'identitad
-1
-Las taxas ordinarias per las cartas d'identitad che tutgan al chantun vegnan
-repartidas tranter las autoritads petentas e las autoritads emettentas en tala moda che
-las autoritads petentas survegnan 25 pertschient da la part da las taxas.
-2
-La facturaziun da l'uffizi da migraziun e da dretg civil a las autoritads petentas
-vegn fatga per regla ina giada il mais. *
-Art. 9
-Custs extraordinaris en cas da dumondas tras las vischnancas
-1
-En cas ch'igl èn vegnids inoltrads formulars da dumonda per cartas d'identitad che
-n'èn betg emplenids tenor las directivas da la confederaziun, po l'uffizi da migraziun
-e da dretg civil metter a quint a las autoritads petentas ina pauschala da spesas da
-20 francs. *
-2
-Quests custs na dastga l'autoritad petenta betg adossar vinavant a las persunas
-petentas.
-Art. 10
-Entrada en vigur
-1
-Questa ordinaziun entra en vigur il 1. da mars 2010, il medem mument sco la
-legislaziun federala davart ils documents d'identitad revedida.
-2
-Per quest termin vegn abolida l'ordinaziun davart l'emissiun d'attests d'identitad per
-burgaisas svizras e burgais svizzers dals 25 da november 20021).
+###### Art. 3 Passaports provisorics
 
-1)
+<sup>1</sup> L'uffizi da migraziun e da dretg civil emetta sin dumonda passaports provisorics durant las uras d'avertura ordinarias en il center da documents d'identitad a Cuira. \*
 
-2
+<sup>2</sup> En ils centers regiunals da documents d'identitad na vegnan emess nagins passaports provisorics.
 
-CUL 2002, FUC 2002, 3867
+###### Art. 4 Dumonda
 
-615.100
+<sup>1</sup> Tut ils geners da dumondas ch'èn previs dal dretg federal èn admess.
+
+<sup>2</sup> I n'è betg admess da duvrar fotografias digitalas fatgas ordaifer ils centers da documents d'identitad.
+
+###### Art. 5 \* Dumonda extrachantunala
+
+<sup>1</sup> Burgaisas svizras e burgais svizzers cun domicil en la regiun Moesa han il dretg da retrair ils passaports e da laschar registrar las datas biometricas en il chantun Tessin. L'uffizi da migraziun e da dretg civil è autorisà da far las cunvegnas necessarias. \*
+
+###### Art. 6 \* Obligaziun da las vischnancas da dar infurmaziuns
+
+<sup>1</sup> Las vischnancas ston dar a l'uffizi da migraziun e da dretg civil gratuitamain las infurmaziuns davart datas persunalas dals registers d'abitantas e d'abitants ch'èn necessarias per emetter ils documents d'identitad.
+
+###### Art. 7 (...) Cartas d'identitad \*
+
+<sup>1</sup> Las cartas d'identitad pon vegnir retratgas tar las vischnancas u directamain tar ils centers chantunals da documents d'identitad. \*
+
+<sup>2</sup> … \*
+
+<sup>3</sup> … \*
+
+###### Art. 8 Repartiziun da las taxas per las cartas d'identitad
+
+<sup>1</sup> Las taxas ordinarias per las cartas d'identitad che tutgan al chantun vegnan repartidas tranter las autoritads petentas e las autoritads emettentas en tala moda che las autoritads petentas survegnan 25 pertschient da la part da las taxas.
+
+<sup>2</sup> La facturaziun da l'uffizi da migraziun e da dretg civil a las autoritads petentas vegn fatga per regla ina giada il mais. \*
+
+###### Art. 9 Custs extraordinaris en cas da dumondas tras las vischnancas
+
+<sup>1</sup> En cas ch'igl èn vegnids inoltrads formulars da dumonda per cartas d'identitad che n'èn betg emplenids tenor las directivas da la confederaziun, po l'uffizi da migraziun e da dretg civil metter a quint a las autoritads petentas ina pauschala da spesas da 20 francs. \*
+
+<sup>2</sup> Quests custs na dastga l'autoritad petenta betg adossar vinavant a las persunas petentas.
+
+###### Art. 10 Entrada en vigur
+
+<sup>1</sup> Questa ordinaziun entra en vigur il 1. da mars 2010, il medem mument sco la legislaziun federala davart ils documents d'identitad revedida.
+
+<sup>2</sup> Per quest termin vegn abolida l'ordinaziun davart l'emissiun d'attests d'identitad per burgaisas svizras e burgais svizzers dals 25 da november 2002[^4].
 
 Tabella da las modificaziuns - tenor conclus
-Conclus
-09-02-2010
-27-03-2012
-27-03-2012
-27-03-2012
-27-03-2012
-25-09-2012
-25-09-2012
-25-09-2012
-25-09-2012
-25-09-2012
-25-09-2012
 
-Entrada en vigur
-01-03-2010
-29-03-2012
-29-03-2012
-29-03-2012
-29-03-2012
-01-11-2012
-01-11-2012
-01-11-2012
-01-11-2012
-01-11-2012
-01-11-2012
-
-Element
-relasch
-Art. 7
-Art. 7 al. 1
-Art. 7 al. 2
-Art. 7 al. 3
-Art. 1
-Art. 3 al. 1
-Art. 5
-Art. 6
-Art. 8 al. 2
-Art. 9 al. 1
-
-Modificaziun
-emprima versiun
-midada dal titel
-midada
-aboliziun
-aboliziun
-revisiun totala
-midada
-revisiun totala
-revisiun totala
-midada
-midada
-
-Publicaziun en la CUL
--
-
-3
-
-615.100
+| Conclus | Entrada en vigur | Element | Modificaziun | Publicaziun en la CUL |
+|---|---|---|---|---|
+| 09-02-2010 | 01-03-2010 | relasch | emprima versiun | - |
+| 27-03-2012 | 29-03-2012 | Art. 7 | midada dal titel | - |
+| 27-03-2012 | 29-03-2012 | Art. 7 al. 1 | midada | - |
+| 27-03-2012 | 29-03-2012 | Art. 7 al. 2 | aboliziun | - |
+| 27-03-2012 | 29-03-2012 | Art. 7 al. 3 | aboliziun | - |
+| 25-09-2012 | 01-11-2012 | Art. 1 | revisiun totala | - |
+| 25-09-2012 | 01-11-2012 | Art. 3 al. 1 | midada | - |
+| 25-09-2012 | 01-11-2012 | Art. 5 | revisiun totala | - |
+| 25-09-2012 | 01-11-2012 | Art. 6 | revisiun totala | - |
+| 25-09-2012 | 01-11-2012 | Art. 8 al. 2 | midada | - |
+| 25-09-2012 | 01-11-2012 | Art. 9 al. 1 | midada | - |
+| 23-06-2015 | 01-01-2016 | Art. 5 al. 1 | midada | 2015-019 |
 
 Tabella da las modificaziuns - tenor element
-Element
-relasch
-Art. 1
-Art. 3 al. 1
-Art. 5
-Art. 6
-Art. 7
-Art. 7 al. 1
-Art. 7 al. 2
-Art. 7 al. 3
-Art. 8 al. 2
-Art. 9 al. 1
 
-4
+| Element | Conclus | Entrada en vigur | Modificaziun | Publicaziun en la CUL |
+|---|---|---|---|---|
+| relasch | 09-02-2010 | 01-03-2010 | emprima versiun | - |
+| Art. 1 | 25-09-2012 | 01-11-2012 | revisiun totala | - |
+| Art. 3 al. 1 | 25-09-2012 | 01-11-2012 | midada | - |
+| Art. 5 | 25-09-2012 | 01-11-2012 | revisiun totala | - |
+| Art. 5 al. 1 | 23-06-2015 | 01-01-2016 | midada | 2015-019 |
+| Art. 6 | 25-09-2012 | 01-11-2012 | revisiun totala | - |
+| Art. 7 | 27-03-2012 | 29-03-2012 | midada dal titel | - |
+| Art. 7 al. 1 | 27-03-2012 | 29-03-2012 | midada | - |
+| Art. 7 al. 2 | 27-03-2012 | 29-03-2012 | aboliziun | - |
+| Art. 7 al. 3 | 27-03-2012 | 29-03-2012 | aboliziun | - |
+| Art. 8 al. 2 | 25-09-2012 | 01-11-2012 | midada | - |
+| Art. 9 al. 1 | 25-09-2012 | 01-11-2012 | midada | - |
 
-Conclus
-09-02-2010
-25-09-2012
-25-09-2012
-25-09-2012
-25-09-2012
-27-03-2012
-27-03-2012
-27-03-2012
-27-03-2012
-25-09-2012
-25-09-2012
-
-Entrada en vigur
-01-03-2010
-01-11-2012
-01-11-2012
-01-11-2012
-01-11-2012
-29-03-2012
-29-03-2012
-29-03-2012
-29-03-2012
-01-11-2012
-01-11-2012
-
-Modificaziun
-emprima versiun
-revisiun totala
-midada
-revisiun totala
-revisiun totala
-midada dal titel
-midada
-aboliziun
-aboliziun
-midada
-midada
-
-Publicaziun en la CUL
--
+[^1]: CS 143.1
+[^2]: CS 143.1
+[^3]: CS 143.1
+[^4]: CUL 2002, FUC 2002, 3867
