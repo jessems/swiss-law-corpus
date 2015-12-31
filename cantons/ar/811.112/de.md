@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "811.112"
 title: "Verordnung über die Gesundheitsvorsorge in Schulen und Heimen für Kinder und Jugendliche"
 lang: "de"
-version: "2013-01-01"
-source: "https://ar.clex.ch/api/de/texts_of_law/811.112/versions/816/show_as_json"
+version: "2016-01-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/811.112/versions/1040/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1943"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Gesundheitsvorsorge in Schulen und Heimen für Kinder und Jugendliche
 
-vom 08.03.1994 (Stand 08.03.1994)
+vom 08.03.1994 (Stand 01.01.2016)
 
 Der Regierungsrat des Kantons Appenzell A.Rh.,
 
@@ -49,7 +49,7 @@ verordnet:
 
 ###### Art. 4 Impfungen
 
-<sup>1</sup> Impfungen werden bei Schuleintritt und vor Schulaustritt nach den Richtlinien des BAG und den Weisungen des Departements Gesundheit vorgenommen.
+<sup>1</sup> Impfungen werden bei Schuleintritt und vor Schulaustritt nach den Richtlinien des BAG und den Weisungen des Departements Gesundheit und Soziales vorgenommen. \*
 
 <sup>2</sup> Impfungen sind freiwillig; die Eltern sind darüber rechtzeitig schriftlich zu orientieren.
 
@@ -69,7 +69,7 @@ verordnet:
 
 <sup>2</sup> Diese organisieren im Einverständnis mit der Schulkommission die Zahnuntersuchungen sowie die vorbeugenden Massnahmen.
 
-<sup>3</sup> Die Gemeinden orientieren das Departement Gesundheit über die Organisation des zahnärztlichen Dienstes.
+<sup>3</sup> Die Gemeinden orientieren das Departement Gesundheit und Soziales über die Organisation des zahnärztlichen Dienstes. \*
 
 # (3.) III. Ärztlicher und zahnärztlicher Dienst an Privatschulen und Heimen für Kinder und Jugendliche
 
@@ -77,7 +77,7 @@ verordnet:
 
 <sup>1</sup> Privatschulen und Heime organisieren den ärztlichen und zahnärztlichen Dienst selbst.
 
-<sup>2</sup> Sie orientieren darüber das Departement Gesundheit, das im Bedarfsfall ergänzende Regelungen treffen kann.
+<sup>2</sup> Sie orientieren darüber das Departement Gesundheit und Soziales, das im Bedarfsfall ergänzende Regelungen treffen kann. \*
 
 <sup>3</sup> Die Bestimmungen über den ärztlichen und zahnärztlichen Dienst an den öffentlichen Schulen und Kindergärten gelten sinngemäss.
 
@@ -97,9 +97,9 @@ verordnet:
 
 ###### Art. 11 Zuständigkeit; Rechenschaftsberichte
 
-<sup>1</sup> Die Sanitätskommission beaufsichtigt die ärztlichen und zahnärztlichen Dienste in den Schulen und Heimen; sie orientiert gegebenenfalls das Departement Bildung.
+<sup>1</sup> Die Sanitätskommission beaufsichtigt die ärztlichen und zahnärztlichen Dienste in den Schulen und Heimen; sie orientiert gegebenenfalls das Departement Bildung und Kultur. \*
 
-<sup>2</sup> Die ärztlichen und zahnärztlichen Dienste erstatten dem Departement Gesundheit und der Schulkommission jährlich einen Bericht über ihre Tätigkeit.
+<sup>2</sup> Die ärztlichen und zahnärztlichen Dienste erstatten dem Departement Gesundheit und Soziales und der Schulkommission jährlich einen Bericht über ihre Tätigkeit. \*
 
 # (6.) VI. Schlussbestimmungen
 
@@ -117,13 +117,23 @@ Lf. Nr. / Abl. 477
 |---|---|---|---|---|
 | 08.03.1994 | 08.03.1994 | Erlass | Erstfassung | 477 |
 | 08.03.1994 | 08.03.1994 | Art. 9 Abs. 1 | geändert | 477 |
+| 11.05.2015 | 01.01.2016 | Art. 4 Abs. 1 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 7 Abs. 3 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 8 Abs. 2 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 11 Abs. 1 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 11 Abs. 2 | geändert | 1287 / 2015, S. 588 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Lf. Nr. / Abl. |
 |---|---|---|---|---|
 | Erlass | 08.03.1994 | 08.03.1994 | Erstfassung | 477 |
+| Art. 4 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 7 Abs. 3 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 8 Abs. 2 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
 | Art. 9 Abs. 1 | 08.03.1994 | 08.03.1994 | geändert | 477 |
+| Art. 11 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 11 Abs. 2 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
 
 [^1]: bGS 411.0
 [^2]: bGS 811.11
