@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/187"
 title: "Erwerbsersatzverordnung vom 24. November 2004 (EOV)"
 short: "EOV"
 lang: "de"
-version: "2015-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/187/20150101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-187-20150101-de-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/187/20160101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-187-20160101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ zum Erwerbsersatzgesetz
 834.11
 
 (EOV)
-vom 24. November 2004 (Stand am 1. Januar 2015)
+vom 24. November 2004 (Stand am 1. Januar 2016)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 81 des Bundesgesetzes vom 6. Oktober 20001
@@ -86,7 +86,7 @@ Entschädigung für Arbeitnehmerinnen und Arbeitnehmer
 
 1 Die Entschädigung wird auf Grund des letzten vor dem Einrücken erzielten und
 
-auf den Tag umgerechneten massgebenden Lohn berechnet. Für die Umrechnung
+auf den Tag umgerechneten massgebenden Lohns berechnet. Für die Umrechnung
 werden Tage nicht berücksichtigt, an denen eine Person kein oder nur ein vermindertes Erwerbseinkommen erzielt hat wegen:
 a.
 
@@ -133,6 +133,11 @@ Einkommen
 1 Als Arbeitnehmerinnen und Arbeitnehmer mit regelmässigem Einkommen gelten
 
 Personen, die:
+
+3
+
+2
+
 a.
 
 in einem unbefristeten oder mindestens für ein Jahr eingegangenen Arbeitsverhältnis stehen und deren Einkommen keinen starken Schwankungen ausgesetzt ist;
@@ -142,19 +147,15 @@ b.
 ihre Arbeit infolge Krankheit, Unfall, Arbeitslosigkeit, Dienst, Mutterschaft,
 oder aus anderen von ihnen nicht verschuldeten Gründen unterbrochen haben.
 
-2 Das pro Tag erzielte vordienstliche Durchschnittseinkommen wird wie folgt er-
-
-mittelt:
-3
-
-2
-
 SR 831.101
+
+Erwerbsersatzgesetz. V
 
 834.11
 
-Erwerbsersatz. V
+2 Das pro Tag erzielte vordienstliche Durchschnittseinkommen wird wie folgt er-
 
+mittelt:
 a.
 
 Für im Stundenlohn Beschäftigte wird der letzte vor dem Dienstantritt erzielte Stundenlohn mit den in der letzten normalen Arbeitswoche vor dem
@@ -212,8 +213,6 @@ hätten.
 eine selbstständig erwerbende Person nach dem Bundesgesetz vom
 20. Dezember 19464 über die Alters- und Hinterlassenenversicherung (AHVG) nicht
 beitragspflichtig, so wird die Entschädigung auf Grund des Erwerbseinkommens
-berechnet, das sie während des Jahres erzielt hat, das dem Einrücken vorangegangen
-ist.
 4
 
 SR 831.10
@@ -221,9 +220,12 @@ SR 831.10
 3
 
 834.11
-Art. 8
 
 Erwerbsersatz
+
+berechnet, das sie während des Jahres erzielt hat, das dem Einrücken vorangegangen
+ist.
+Art. 8
 
 Entschädigung für Personen, die gleichzeitig Arbeitnehmerinnen
 oder Arbeitnehmer und Selbstständigerwerbende sind
@@ -270,9 +272,10 @@ Zusätzliche Kosten für die Kinderbetreuung
 (Art. 7 Abs. 1 EOG)
 
 Als Kosten für die Kinderbetreuung werden insbesondere vergütet:
-a.
 
 4
+
+a.
 
 Auslagen für Mahlzeiten der Kinder ausser Hause;
 
@@ -284,6 +287,10 @@ c.
 
 Löhne für Familien- oder Haushalthilfen;
 
+Erwerbsersatzgesetz. V
+
+834.11
+
 d.
 
 Entgelte für Kinderkrippen, Tages- oder Schulhorte;
@@ -291,10 +298,6 @@ Entgelte für Kinderkrippen, Tages- oder Schulhorte;
 e.
 
 Reisekosten von Dritten, welche die Kinder im Haushalt der Dienst leistenden Person betreuen.
-
-834.11
-
-Erwerbsersatz. V
 
 Art. 13
 
@@ -346,6 +349,17 @@ besonderen Formulare folgenden Stellen ab:
 5
 6
 
+SR 836.1
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst. Die Anpassung
+wurde im ganzen Text vorgenommen.
+
+5
+
+834.11
+
+Erwerbsersatz
+
 a.
 
 den militärischen Stäben und Einheiten;
@@ -357,17 +371,8 @@ den aufbietenden Stellen des Zivilschutzes;
 c.
 
 der Vollzugsstelle des Bundes für den Zivildienst sowie ihren Vollzugsbeauftragten;
-SR 836.1
-Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
-Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst. Die Anpassung
-wurde im ganzen Text vorgenommen.
 
-5
-
-834.11
 d.
-
-Erwerbsersatz
 
 dem Bundesamt für Sport.
 
@@ -418,17 +423,17 @@ kel 17 Absatz 1 EOG befugt sind, machen den Entschädigungsanspruch bei der
 zuständigen Ausgleichskasse geltend und holen, soweit nötig, die Bescheinigung
 über die anspruchsberechtigten Diensttage und die Lohnbescheinigung selbst ein.
 Die Artikel 15–17 gelten sinngemäss.
+
+6
+
+Erwerbsersatzgesetz. V
+
+834.11
+
 2 Besteht Anspruch auf eine Betriebszulage für ein mitarbeitendes Familienmitglied
 
 nach Artikel 14, so gilt Artikel 17 Absatz 1 Buchstabe b EOG sinngemäss auch für
 den Betriebsinhaber oder die Betriebsinhaberin.
-
-6
-
-834.11
-
-Erwerbsersatz. V
-
 Art. 19
 
 Zuständige Ausgleichskasse
@@ -481,13 +486,6 @@ Auszahlung der Entschädigung
 1 Nach Eingang des Anmeldeformulars zahlt die Ausgleichskasse oder der Arbeit-
 
 geber unverzüglich den entsprechenden Betrag aus oder verrechnet ihn nach Artikel 19 Absatz 2 ATSG oder Artikel 20 Absatz 2 AHVG7.
-2 Artikel 19 Absatz 2 ATSG ist auch anwendbar, wenn der Dienst ganz oder teil-
-
-weise in die Freizeit der Arbeitnehmerin oder des Arbeitnehmers fällt oder der
-Arbeitgeber seinen Sitz im Ausland hat.
-3 Die Entschädigungen werden auf ein Bank- oder Postkonto ausbezahlt. Auf Ge-
-
-such kann bar ausbezahlt werden.
 
 7
 
@@ -499,6 +497,13 @@ SR 831.10
 
 Erwerbsersatz
 
+2 Artikel 19 Absatz 2 ATSG ist auch anwendbar, wenn der Dienst ganz oder teil-
+
+weise in die Freizeit der Arbeitnehmerin oder des Arbeitnehmers fällt oder der
+Arbeitgeber seinen Sitz im Ausland hat.
+3 Die Entschädigungen werden auf ein Bank- oder Postkonto ausbezahlt. Auf Ge-
+
+such kann bar ausbezahlt werden.
 4 Als Zahlungsnachweise gelten die kasseninternen Belege, Verrechnungsausweise
 
 der Postfinance oder Belastungsanzeigen der Bank.
@@ -553,12 +558,6 @@ der Geburt mindestens drei Wochen im Spital verbleiben muss.
 2 Der Aufschub beginnt mit dem Tag der Geburt und endet am Tag, an welchem das
 
 Neugeborene zur Mutter zurückkehrt oder stirbt.
-Art. 25
-
-Ende des Anspruchs bei Wiederaufnahme der Arbeit
-(Art. 16d EOG)
-
-Der Anspruch auf Entschädigung endet am Tag der Wiederaufnahme einer Erwerbstätigkeit, unabhängig vom Beschäftigungsgrad.
 
 8
 
@@ -566,9 +565,16 @@ Der Anspruch auf Entschädigung endet am Tag der Wiederaufnahme einer Erwerbstä
 
 SR 831.111
 
+Erwerbsersatzgesetz. V
+
+Art. 25
+
 834.11
 
-Erwerbsersatz. V
+Ende des Anspruchs bei Wiederaufnahme der Arbeit
+(Art. 16d EOG)
+
+Der Anspruch auf Entschädigung endet am Tag der Wiederaufnahme einer Erwerbstätigkeit, unabhängig vom Beschäftigungsgrad.
 
 2. Abschnitt: Mindestversicherungsdauer
 Art. 26
@@ -596,6 +602,12 @@ Herabsetzung der Mindestversicherungsdauer bei vorzeitiger Geburt
 (Art. 16b Abs. 2 EOG)
 
 Bei vorzeitiger Geburt wird die in Artikel 16b Absatz 1 Buchstabe a EOG festgesetzte Versicherungsdauer herabgesetzt:
+
+9
+10
+
+11
+
 a.
 
 auf 8 Monate, wenn die Geburt zwischen dem 8. und 9. Schwangerschaftsmonat erfolgt;
@@ -607,19 +619,6 @@ auf 7 Monate, wenn die Geburt zwischen dem 7. und 8. Schwangerschaftsmonat erfol
 c.
 
 auf 6 Monate, wenn die Geburt vor dem 7. Schwangerschaftsmonat erfolgt.
-
-3. Abschnitt: Mindesterwerbsdauer
-Art. 28
-
-Anrechnung ausländischer Beschäftigungszeiten
-(Art. 16b Abs. 1 Bst. b EOG)
-
-Zur Bestimmung der Mindesterwerbsdauer gemäss Artikel 16b Absatz 1 Buchstabe b EOG werden auch Zeiten berücksichtigt, während der die anspruchsberechtigte Mutter in einem Staat erwerbstätig war:
-
-9
-10
-
-11
 
 SR 0.142.112.681
 Verordnung (EWG) Nr. 574/72 des Rates vom 21. März 1972 über die Durchführung der
@@ -637,6 +636,13 @@ Bern bezogen werden. Massgeblich ist hingegen allein die im Amtsblatt der EG pub
 
 Erwerbsersatz
 
+3. Abschnitt: Mindesterwerbsdauer
+Art. 28
+
+Anrechnung ausländischer Beschäftigungszeiten
+(Art. 16b Abs. 1 Bst. b EOG)
+
+Zur Bestimmung der Mindesterwerbsdauer gemäss Artikel 16b Absatz 1 Buchstabe b EOG werden auch Zeiten berücksichtigt, während der die anspruchsberechtigte Mutter in einem Staat erwerbstätig war:
 a.
 
 für den das Abkommen vom 21. Juni 199912 zwischen der Schweizerischen
@@ -677,18 +683,6 @@ unfähigkeit die erforderliche Mindesterwerbsdauer nach Artikel 16b Absatz 1 Buc
 Geburt bezogen hat:
 a.
 
-eine Entschädigung für Erwerbsausfall bei Krankheit oder Unfall einer Sozial- oder Privatversicherung; oder
-
-b.
-
-Taggelder der Invalidenversicherung.
-
-2 Erfüllt eine arbeitsunfähige Mutter die Voraussetzungen von Absatz 1 nicht, so hat
-
-sie Anspruch auf die Entschädigung, wenn sie im Zeitpunkt der Geburt noch in
-einem gültigen Arbeitsverhältnis steht, ihr Anspruch auf Lohnfortzahlung jedoch vor
-diesem Zeitpunkt schon erschöpft war.
-
 12
 13
 
@@ -697,6 +691,8 @@ diesem Zeitpunkt schon erschöpft war.
 15
 
 10
+
+eine Entschädigung für Erwerbsausfall bei Krankheit oder Unfall einer Sozial- oder Privatversicherung; oder
 
 SR 0.142.112.681
 Verordnung (EWG) Nr. 574/72 des Rates vom 21. März 1972 über die Durchführung der
@@ -709,9 +705,19 @@ Eine provisorische, konsolidierte Fassung des Textes der Verordnungen (EWG) Nr.
 Bern, bezogen werden. Massgeblich ist hingegen allein die im Amtsblatt der EG publizierte Fassung.
 SR 837.0
 
+Erwerbsersatzgesetz. V
+
+b.
+
 834.11
 
-Erwerbsersatz. V
+Taggelder der Invalidenversicherung.
+
+2 Erfüllt eine arbeitsunfähige Mutter die Voraussetzungen von Absatz 1 nicht, so hat
+
+sie Anspruch auf die Entschädigung, wenn sie im Zeitpunkt der Geburt noch in
+einem gültigen Arbeitsverhältnis steht, ihr Anspruch auf Lohnfortzahlung jedoch vor
+diesem Zeitpunkt schon erschöpft war.
 
 4. Abschnitt: Berechnung der Entschädigung
 Art. 31
@@ -760,6 +766,12 @@ Selbstständigerwerbende sind
 Die Entschädigung wird auf Grund der Summe der Einkommen aus unselbstständiger und selbstständiger Tätigkeit berechnet, die nach den Artikeln 7 Absatz 1 und 30
 ermittelt werden.
 
+11
+
+834.11
+
+Erwerbsersatz
+
 5. Abschnitt:
 Geltendmachung des Anspruchs, Festsetzung und Auszahlung
 der Entschädigung
@@ -776,13 +788,6 @@ die Festsetzung und Auszahlung der Entschädigung zuständig ist.
 
 keit ausgeübt haben, bescheinigt der Arbeitgeber auf dem Anmeldeformular den für
 die Berechnung der Entschädigung massgebenden Lohn, den während des Entschädigungsanspruchs ausgerichteten Lohn sowie die Dauer der Beschäftigung.
-
-11
-
-834.11
-
-Erwerbsersatz
-
 3 Für Mütter, die im Zeitpunkt der Geburt arbeitslos oder arbeitsunfähig sind, vor
 
 der Arbeitslosigkeit oder Arbeitsunfähigkeit aber eine Erwerbstätigkeit ausgeübt
@@ -810,10 +815,25 @@ Art. 3617
 Beitragssatz
 (Art. 27 EOG)
 
-1 Der Beitrag vom Erwerbseinkommen beträgt 0,5 Prozent. Im Bereich der sinken-
+1 Der Beitrag vom Erwerbseinkommen beträgt 0,45 Prozent. Im Bereich der sinken-
 
-den Skala nach den Artikeln 16 und 21 AHVV18 werden die Beiträge wie folgt
-berechnet:
+den Skala nach Artikel 21 AHVV18 werden die Beiträge wie folgt berechnet:
+
+16
+17
+18
+
+12
+
+SR 831.10
+Fassung gemäss Ziff. I der V vom 2. Sept. 2015, in Kraft vom 1. Jan. 2016 bis
+31. Dez. 2020 (AS 2015 3079).
+SR 831.101
+
+834.11
+
+Erwerbsersatzgesetz. V
+
 Jährliches Erwerbseinkommen in Franken
 von mindestens
 
@@ -831,6 +851,11 @@ aber weniger als
 38 000
 40 300
 42 600
+44 900
+47 200
+49 500
+51 800
+54 100
 
 17 200
 21 900
@@ -844,49 +869,6 @@ aber weniger als
 40 300
 42 600
 44 900
-
-16
-17
-18
-
-12
-
-Beitragsansatz in Prozenten
-des Erwerbseinkommens
-
-0,269
-0,276
-0,282
-0,288
-0,295
-0,301
-0,314
-0,327
-0,340
-0,353
-0,365
-0,378
-
-SR 831.10
-Fassung gemäss Ziff. I der V vom 24. Sept. 2010, in Kraft vom 1. Jan. 2011 bis zum
-31. Dez. 2015 (AS 2010 4589)
-SR 831.101
-
-834.11
-
-Erwerbsersatz. V
-
-Jährliches Erwerbseinkommen in Franken
-von mindestens
-
-aber weniger als
-
-44 900
-47 200
-49 500
-51 800
-54 100
-
 47 200
 49 500
 51 800
@@ -896,15 +878,27 @@ aber weniger als
 Beitragsansatz in Prozenten
 des Erwerbseinkommens
 
-0,397
-0,417
-0,436
-0,455
-0,474.19
+0,242
+0,248
+0,254
+0,260
+0,265
+0,271
+0,283
+0,294
+0,306
+0,317
+0,329
+0,340
+0,358
+0,375
+0,392
+0,410
+0,427
 
-2 Nichterwerbstätige entrichten einen Beitrag von 23–1150 Franken im Jahr. Die
+2 Nichterwerbstätige entrichten einen Beitrag von 21–1050 Franken im Jahr. Die
 
-Artikel 28–30 AHVV gelten sinngemäss.20
+Artikel 28–30 AHVV gelten sinngemäss.
 Art. 37
 
 Beitragsabrechnung für Arbeitnehmerinnen und Arbeitnehmer
@@ -921,39 +915,30 @@ den Erwerbsersatz und die Arbeitslosenversicherung oder schreibt ihm diese Beitr
 3 Sie vergütet dem Arbeitgeber zusammen mit der Entschädigung den darauf entfal-
 
 lenden Arbeitgeberbeitrag für landwirtschaftliche Arbeitnehmer nach Artikel 18
-Absatz 1 FLG21 oder schreibt ihm diesen Beitrag gut. Sie belastet den entsprechenden Betrag dem Konto der Beitragseinnahmen gemäss FLG.
+Absatz 1 FLG19 oder schreibt ihm diesen Beitrag gut. Sie belastet den entsprechenden Betrag dem Konto der Beitragseinnahmen gemäss FLG.
 4 Von den Entschädigungen, welche die Ausgleichskasse Arbeitnehmerinnen und
 
 Arbeitnehmern direkt oder einem nicht beitragspflichtigen Arbeitgeber auszahlt,
 zieht sie die Arbeitnehmerbeiträge für die AHV, die Invalidenversicherung, den
 Erwerbsersatz und die Arbeitslosenversicherung ab. Sie trägt die beitragspflichtige
-Entschädigung im individuellen Konto der versicherten Person als Erwerbseinkommen ein.
-5 Von der Zulage für Betreuungskosten werden keine Arbeitnehmerbeiträge abge-
-
-zogen.
-6 Artikel 34d AHVV22 über den geringfügigen Lohn ist nicht anwendbar.23
 
 19
-20
-21
-22
-23
 
-Fassung gemäss Ziff. I der V vom 15. Okt. 2014, in Kraft vom 1. Jan. 2015 bis zum
-31. Dez. 2015 (AS 2014 3349).
-Fassung gemäss Anhang Ziff. 3 der V vom 19. Okt. 2011, in Kraft seit 1. Jan. 2012
-(AS 2011 4759).
 SR 836.1
-SR 831.101
-Fassung gemäss Ziff. I der V vom 30. Sept. 2009, in Kraft seit 1. Jan. 2010
-(AS 2009 5191).
 
 13
 
 834.11
-Art. 38
 
 Erwerbsersatz
+
+Entschädigung im individuellen Konto der versicherten Person als Erwerbseinkommen ein.
+5 Von der Zulage für Betreuungskosten werden keine Arbeitnehmerbeiträge abge-
+
+zogen.
+6 Artikel 34d AHVV20 über den geringfügigen Lohn ist nicht anwendbar.21
+
+Art. 38
 
 Beitragsabrechnung für Selbstständigerwerbende
 und Nichterwerbstätige
@@ -964,7 +949,7 @@ und Nichterwerbstätige
 Invalidenversicherung und den Erwerbsersatz zum gleichen Ansatz wie für Arbeitnehmerinnen und Arbeitnehmer ab. Sie trägt die beitragspflichtige Entschädigung
 im individuellen Konto der versicherten Person als Erwerbseinkommen ein.
 2 Von der Zulage für Betreuungskosten werden keine Beiträge abgezogen.
-3 Artikel 19 AHVV24 über die geringfügigen Entgelte aus Nebenerwerb ist nicht anwendbar.
+3 Artikel 19 AHVV22 über die geringfügigen Entgelte aus Nebenerwerb ist nicht anwendbar.
 
 Art. 39
 
@@ -977,7 +962,7 @@ Art. 40
 Uneinbringliche Rückerstattungen
 (Art. 20 EOG)
 
-Für uneinbringliche Rückerstattungen ist Artikel 79bis AHVV25 anwendbar.
+Für uneinbringliche Rückerstattungen ist Artikel 79bis AHVV23 anwendbar.
 Art. 41
 
 Deckung der Verwaltungskosten
@@ -989,27 +974,31 @@ Nichterwerbstätigen gelten die gleichen Ansätze wie in der Alters- und Hinterl
 2 Allfällige Zuschüsse aus dem Ausgleichsfonds des Erwerbsersatzes an die Ver-
 
 waltungskosten der Ausgleichskassen werden durch das Eidgenössische Departement des Innern festgesetzt.
+
+20
+21
+22
+23
+
+14
+
+SR 831.101
+Fassung gemäss Ziff. I der V vom 30. Sept. 2009, in Kraft seit 1. Jan. 2010
+(AS 2009 5191).
+SR 831.101
+SR 831.101
+
+Erwerbsersatzgesetz. V
+
 Art. 42
+
+834.11
 
 Anwendbare Bestimmungen
 
 Soweit im EOG und in dieser Verordnung nichts Abweichendes bestimmt wird,
 gelten die Vorschriften des Vierten Abschnittes sowie die Artikel 34–43, 200–203,
-205–211, 212bis und 213 AHVV26 sinngemäss.
-
-24
-25
-26
-
-14
-
-SR 831.101
-SR 831.101
-SR 831.101
-
-834.11
-
-Erwerbsersatz. V
+205–211, 212bis und 213 AHVV24 sinngemäss.
 
 4. Kapitel: Schlussbestimmungen
 Art. 43
@@ -1019,7 +1008,7 @@ Vollzug
 1 Das Eidgenössische Departement des Innern ist mit dem Vollzug beauftragt.
 2 Es kann Ausführungsbestimmungen für die Durchführungsstellen, sowie, im Ein-
 
-vernehmen mit dem Eidgenössischen Departement für Verteidigung, Bevölkerungsschutz und Sport und dem Eidgenössischen Departement für Wirtschaft, Bildung und Forschung27, Weisungen an die Rechnungsführer der Armee und des
+vernehmen mit dem Eidgenössischen Departement für Verteidigung, Bevölkerungsschutz und Sport und dem Eidgenössischen Departement für Wirtschaft, Bildung und Forschung25, Weisungen an die Rechnungsführer der Armee und des
 Zivilschutzes, die Organisatoren der Kaderbildung von Jugend und Sport (J+S) und
 die Vollzugsstellen des Zivildienstes erlassen.
 Art. 44
@@ -1029,18 +1018,18 @@ Aufhebung bisherigen Rechts
 Folgende Verordnungen werden aufgehoben:
 1.
 
-Verordnung vom 24. Dezember 195928 zur Erwerbsersatzordnung (EOV)
+Verordnung vom 24. Dezember 195926 zur Erwerbsersatzordnung (EOV)
 
 2.
 
-Verordnung vom 31. Juli 197229 über die Erwerbsausfallentschädigung an
+Verordnung vom 31. Juli 197227 über die Erwerbsausfallentschädigung an
 Teilnehmer der Leiterkurse von «Jugend und Sport»
 
 Art. 45
 
 Änderung bisherigen Rechts
 
-…30
+…28
 Art. 46
 
 Übergangsbestimmung
@@ -1048,19 +1037,16 @@ Art. 46
 Die tägliche Grundentschädigung für zivildienstleistende Personen, die am 31. Dezember 2003 mindestens 103 Tage Dienst im Sinne von Artikel 1a Absätze 1–3
 EOG geleistet haben, wird während der restlichen Diensttage nach Artikel 10 EOG
 berechnet.
-Art. 47
 
-Inkrafttreten
+24
+25
 
-Diese Verordnung tritt am 1. Juli 2005 in Kraft.
+26
 
 27
-
 28
 
-29
-30
-
+SR 831.101
 Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
 Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst.
 [AS 1959 2143, 1964 337, 1969 315, 1973 2153, 1976 63, 1981 1020 Art. 5,
@@ -1072,7 +1058,12 @@ Die Änderungen können unter AS 2005 1251 konsultiert werden.
 15
 
 834.11
-
-16
+Art. 47
 
 Erwerbsersatz
+
+Inkrafttreten
+
+Diese Verordnung tritt am 1. Juli 2005 in Kraft.
+
+16

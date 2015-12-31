@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/187"
 title: "Ordinanza del 24 novembre 2004 sulle indennità di perdita di guadagno (OIPG)"
 short: "OIPG"
 lang: "it"
-version: "2015-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/187/20150101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-187-20150101-it-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/187/20160101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-187-20160101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ indennità di perdita di guadagno
 834.11
 
 (OIPG)
-del 24 novembre 2004 (Stato 1° gennaio 2015)
+del 24 novembre 2004 (Stato 1° gennaio 2016)
 
 Il Consiglio federale svizzero,
 visto l’articolo 81 della legge federale del 6 ottobre 20001 sulla parte generale
@@ -809,10 +809,15 @@ Art. 3616
 Contributi
 (art. 27 LIPG)
 
-1 I contributi ammontano allo 0,5 per cento del reddito dell’attività lucrativa. Nei
+1 I contributi ammontano allo 0,45 per cento del reddito dell’attività lucrativa. Nei
 
-limiti della tavola scalare giusta gli articoli 16 e 21 OAVS17, i contributi sono calcolati come segue:
+limiti della tavola scalare di cui all’articolo 21 OAVS17, i contributi sono calcolati
+come segue:
 Reddito annuo dell’attività lucrativa
+
+Tasso di contributo in percentuale
+del reddito dell’attività lucrativa
+
 di almeno fr.
 
 ma inferiore a fr.
@@ -829,7 +834,6 @@ ma inferiore a fr.
 38 000
 40 300
 42 600
-44 900
 
 17 200
 21 900
@@ -843,7 +847,6 @@ ma inferiore a fr.
 40 300
 42 600
 44 900
-47 200
 
 15
 16
@@ -851,26 +854,22 @@ ma inferiore a fr.
 
 12
 
-Tasso di contributo in percentuale
-del reddito dell’attività lucrativa
-
-0,269
-0,276
-0,282
-0,288
-0,295
-0,301
-0,314
-0,327
+0,242
+0,248
+0,254
+0,260
+0,265
+0,271
+0,283
+0,294
+0,306
+0,317
+0,329
 0,340
-0,353
-0,365
-0,378
-0,397
 
 RS 831.10
-Nuovo testo giusta il n. I dell’O del 24 set. 2010, vigore dal 1° gen. 2011 fino
-al 31 dic. 2015 (RU 2010 4589).
+Nuovo testo giusta il n. I dell’O del 2 set. 2015, in vigore dal 1° gen. 2016 con effetto sino
+al 31 dic. 2020 (RU 2015 3079).
 RS 831.101
 
 834.11
@@ -878,33 +877,35 @@ RS 831.101
 Indennità di perdita di guadagno. O
 
 Reddito annuo dell’attività lucrativa
+
+Tasso di contributo in percentuale
+del reddito dell’attività lucrativa
+
 di almeno fr.
 
 ma inferiore a fr.
 
+44 900
 47 200
 49 500
 51 800
 54 100
 
+47 200
 49 500
 51 800
 54 100
 56 400
 
-Tasso di contributo in percentuale
-del reddito dell’attività lucrativa
+0,358
+0,375
+0,392
+0,410
+0,427
 
-0,417
-0,436
-0,455
-0,474
+2 Le persone che non esercitano un’attività lucrativa versano un contributo da 21 a
 
-.18
-
-2 Le persone che non esercitano un’attività lucrativa versano un contributo da 23 a
-
-1150 franchi annui. Gli articoli 28–30 OAVS si applicano per analogia.19
+1050 franchi annui. Gli articoli 28–30 OAVS si applicano per analogia.
 Art. 37
 
 Conteggio dei contributi per i lavoratori salariati
@@ -921,7 +922,7 @@ ta di guadagno e per l’assicurazione contro la disoccupazione prelevati sull�
 direttamente assieme al rimborso dell’indennità o attraverso un accredito ad hoc.
 3 I contributi per gli assegni familiari nell’agricoltura versati dal datore di lavoro
 
-sulla base dell’indennità gli vengono rimborsati o assieme a quest’ultima o attraverso un accredito ad hoc, conformemente all’articolo 18 capoverso 1 LAF20. La cassa
+sulla base dell’indennità gli vengono rimborsati o assieme a quest’ultima o attraverso un accredito ad hoc, conformemente all’articolo 18 capoverso 1 LAF18. La cassa
 di compensazione addebita il montante corrispondente al conto dei contributi prelevati in virtù della LAF.
 4 La cassa di compensazione deduce dalle indennità che versa o direttamente a
 lavoratori salariati oppure a datori di lavoro non soggetti all’obbligo di versare
@@ -932,18 +933,12 @@ persona assicurata come reddito da attività lucrativa.
 5 Sull’assegno per spese di custodia non sono prelevati contributi a carico dei lavora-
 
 tori salariati.
-6 L’articolo 34d OAVS21 concernente il salario di poco conto non è applicabile.22
+6 L’articolo 34d OAVS19 concernente il salario di poco conto non è applicabile.20
 
 18
 19
 20
-21
-22
 
-Nuovo testo giusta il n. I dell’O del 15 ott. 2014, in vigore dal 1° gen. 2015 fino
-al 31 dic. 2015 (RU 2014 3349).
-Nuovo testo giusta il n. 3 dell’all. all’O del 19 ott. 2011, in vigore dal 1° gen. 2012
-(RU 2011 4759).
 RS 836.1
 RS 831.101
 Nuovo testo giusta il n. I dell’O del 30 set. 2009, in vigore dal 1° gen. 2010
@@ -965,7 +960,7 @@ e per le persone che non esercitano un’attività lucrativa
 l’assicurazione per l’invalidità e per l’indennità di perdita di guadagno applicando la
 stessa aliquota valida per i lavoratori salariati. Inscrive l’indennità soggetta a contributi sul conto individuale della persona assicurata come reddito da attività lucrativa.
 2 Sull’assegno per spese di custodia non sono prelevati contributi.
-3 L’articolo 19 OAVS23 concernente le rimunerazioni di poco momento provenienti
+3 L’articolo 19 OAVS21 concernente le rimunerazioni di poco momento provenienti
 da attività accessorie non è applicabile.
 
 Art. 39
@@ -981,7 +976,7 @@ Crediti per restituzione di rendite irrecuperabili
 (art. 20 LIPG)
 
 Ai crediti per restituzione di rendite irrecuperabili è applicato l’articolo 79bis
-OAVS24.
+OAVS22.
 Art. 41
 
 Copertura delle spese di amministrazione
@@ -1001,11 +996,11 @@ Disposizioni applicabili
 
 Se la LIPG e la presente ordinanza non stabiliscono altrimenti, sono applicabili per
 analogia le disposizioni del capo quarto come pure degli articoli 34–43, 200–203,
-205–211, 212bis e 213 OAVS25.
+205–211, 212bis e 213 OAVS23.
 
+21
+22
 23
-24
-25
 
 14
 
@@ -1027,7 +1022,7 @@ Esecuzione
 
 pure, d’accordo con il Dipartimento federale della difesa, della protezione della
 popolazione e dello sport e il Dipartimento federale dell’economia, della formazione
-e della ricerca26, raccomandazioni rivolte ai contabili dell’esercito e della protezione
+e della ricerca24, raccomandazioni rivolte ai contabili dell’esercito e della protezione
 civile, ai responsabili per l’organizzazione della formazione di monitori per Gioventù e Sport (G+S) e agli organi responsabili dell’esecuzione del servizio civile.
 Art. 44
 
@@ -1036,19 +1031,19 @@ Diritto previgente: abrogazione
 Le seguenti ordinanze sono abrogate:
 1.
 
-ordinanza del 24 dicembre 195927 sulle indennità per perdita di guadagno
+ordinanza del 24 dicembre 195925 sulle indennità per perdita di guadagno
 (OIPG)
 
 2.
 
-ordinanza del 31 luglio 197228 sulle indennità per perdita di guadagno ai
+ordinanza del 31 luglio 197226 sulle indennità per perdita di guadagno ai
 partecipanti ai corsi per monitori di «Gioventù e Sport»
 
 Art. 45
 
 Modifica del diritto vigente
 
-…29
+…27
 Art. 46
 
 Disposizione transitoria
@@ -1062,16 +1057,16 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° luglio 2005.
 
-26
+24
 
+25
+
+26
 27
 
-28
-29
-
-La designazione dell’unità amministrativa è adattata in applicazione dell’art. 16 cpv. 3
-dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal
-1° gen. 2013.
+La designazione dell’unità amministrativa è stata adattata in applicazione
+dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1),
+con effetto dal 1° gen. 2013.
 [RU 1959 2240, 1964 332, 1969 324, 1973 2056 2153, 1976 63, 1981 1020 art. 5,
 1983 919 art. 5, 1987 1397, 1992 1842, 1994 2177, 1996 2685 app. 3 n. 9, 1999 1854,
 2002 723 all. 2 n. 8 3350 3942, 2003 5215 n. II, 2004 4377]
