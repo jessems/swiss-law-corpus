@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "620.0"
 title: "Gesetz über die Steuerung von Finanzen und Leistungen"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/111327/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/111335/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20711"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Gesetz
 über die Steuerung von Finanzen und Leistungen (FLG)
-vom 26.03.2002 (Stand 01.01.2015)
+vom 26.03.2002 (Stand 01.01.2016)
 
 Der Grosse Rat des Kantons Bern,
 auf Antrag des Regierungsrates,
@@ -68,17 +68,17 @@ das verfassungs- und gesetzmässige staatliche Handeln,
 * Änderungstabellen am Schluss des Erlasses
 03-115
 
-2
-
 620.0
+
+2
 
 b
 
 den mittelfristigen Ausgleich der Laufenden Rechnung (Art. 101 Abs. 1 der
 Kantonsverfassung, KV1)),
 c
-das mittelfristige Abtragen des Bilanzfehlbetrags durch Überschüsse in der
-Laufenden Rechnung,
+das mittelfristige Abtragen des Bilanzfehlbetrags durch Überschüsse in
+der Laufenden Rechnung,
 d
 die Berücksichtigung der Konjunkturlage (Art. 101 Abs. 1 KV),
 e
@@ -157,7 +157,8 @@ f
 Gutschriften an Organisationseinheiten dürfen nicht an Mitarbeiterinnen
 und Mitarbeiter ausgeschüttet werden.
 g
-Leistungsbereinigte Mehrkosten oder Mindererträge der Vorjahre sind auszugleichen.
+Leistungsbereinigte Mehrkosten oder Mindererträge der Vorjahre sind
+auszugleichen.
 h
 Gutschriften werden im Geschäftsbericht ausgewiesen.
 4
@@ -188,9 +189,9 @@ Organisatorische Grundsätze
 Das Finanz- und Rechnungswesen wird für den gesamten Geltungsbereich
 dieses Gesetzes einheitlich aufgebaut und nach einheitlichen Richtlinien geführt.
 
-4
-
 620.0
+
+4
 
 2
 
@@ -206,7 +207,8 @@ Der Regierungsrat regelt die Einzelheiten durch Verordnung.
 Art. 7
 Revisionstauglichkeit
 1
-Der Regierungsrat und die Verwaltung stellen die Revisionstauglichkeit des Finanz- und Rechnungswesens und der Finanzinformationssysteme sicher.
+Der Regierungsrat und die Verwaltung stellen die Revisionstauglichkeit des
+Finanz- und Rechnungswesens und der Finanzinformationssysteme sicher.
 
 2.1.2 Finanzbuchhaltung
 Art. 8
@@ -285,9 +287,9 @@ lange keine Mittel zuzuführen, als der Höchstbestand überschritten ist.
 Die Einlagen in eine Spezialfinanzierung dürfen die zweckgebundenen Einnahmen bzw. die veranschlagten oder gesetzlich vorgeschriebenen Beträge
 nicht übersteigen.
 
-6
-
 620.0
+
+6
 
 4
 
@@ -318,7 +320,8 @@ Das Verwaltungsvermögen wird nach dem Grundsatz einer finanz- und volkswirtscha
 dem jeweiligen Restbuchwert der Ausgaben abgeschrieben.
 2
 
-Zusätzliche Abschreibungen auf dem Verwaltungsvermögen sind vorzunehmen, soweit es die Finanz- und Konjunkturlage erlauben. Diese sind in den Voranschlag einzustellen.
+Zusätzliche Abschreibungen auf dem Verwaltungsvermögen sind vorzunehmen, soweit es die Finanz- und Konjunkturlage erlauben. Diese sind in den
+Voranschlag einzustellen.
 3
 
 Auf Darlehen und Beteiligungen sind nach kaufmännischen Grundsätzen
@@ -354,33 +357,30 @@ periodisch die Kosten den Erlösen gegenüber.
 Art. 20
 Betriebliche Bilanz
 1
-Die betriebliche Bilanz enthält die betrieblichen Aktiven und Passiven des
-Kantons.
+Die betriebliche Bilanz gliedert sich nach der Bilanzstruktur der Finanzbuchhaltung. *
 2
 
-Die Aktiven setzen sich zusammen aus dem Umlaufvermögen und dem Anlagevermögen.
+…*
+
 3
 
-Das Umlaufvermögen umfasst alle Vermögenswerte, die nicht zum dauernden
-Verbleib im Betrieb bestimmt sind. Dazu gehören insbesondere die Vorräte, die
-Forderungen, die Kassenbestände und die Guthaben bei Geldinstituten.
+…*
+
 4
 
-Das Anlagevermögen umfasst die langfristig gebundenen Vermögenswerte,
-die zur Durchführung des betrieblichen Leistungserstellungsprozesses notwendig sind.
+…*
+
 5
 
-Die Passiven setzen sich zusammen aus dem Fremdkapital und dem Eigenkapital.
+…*
+
 6
 
-Rückstellungen sind als Teil des Fremdkapitals erkennbare, genau umschriebene und quantifizierbare Verlustrisiken oder Verbindlichkeiten, die am Bilanzstichtag wahrscheinlich oder sicher, aber hinsichtlich ihrer Höhe oder dem Zeitpunkt des Eintritts unbestimmt sind.
+…*
+
 7
 
-Die Verpflichtungen für Spezialfinanzierungen sind zweckgebundene Reserven im Eigenkapital.
-
-8
-
-620.0
+…*
 
 Art. 21
 Kosten- und Erlösrechnung
@@ -394,6 +394,11 @@ Die Kosten- und Erlösrechnung setzt sich zusammen aus der Kostenartenrechnung, 
 
 Der Kostenartenplan hat für den gesamten Geltungsbereich dieses Gesetzes
 einen einheitlichen Aufbau. Vorbehalten bleibt Artikel 36.
+
+620.0
+
+8
+
 Art. 22
 Deckungsbeitragsrechnung
 1
@@ -405,7 +410,8 @@ Gesetzes und für alle Führungsstufen einen gleich gestuften Deckungsbeitragsau
 Art. 23
 Kalkulation
 1
-Die Kalkulation besteht in der Berechnung der Kosten einer betrieblichen Leistungseinheit.
+Die Kalkulation besteht in der Berechnung der Kosten einer betrieblichen
+Leistungseinheit.
 2
 
 Sie dient insbesondere der Festsetzung von Gebühren und Preisen, der Beurteilung der Wirtschaftlichkeit von Leistungen, der Berechnung der Kosten von
@@ -423,19 +429,21 @@ Leistungsverrechnung
 1
 Die Leistungsverrechnung erfolgt nach den Bestimmungen über die Leistungsrechnung (Art. 41).
 
-9
-
-620.0
-
 2.1.4 Hilfsrechnungen
 Art. 26
 Anlagenbuchhaltung
 1
-Die Anlagenbuchhaltung umfasst den detaillierten Ausweis aller Vermögenswerte, die über mehrere Voranschlags- und Rechnungsperioden genutzt und bilanziert werden. *
+Die Anlagenbuchhaltung umfasst den detaillierten Ausweis aller Vermögenswerte, die über mehrere Voranschlags- und Rechnungsperioden genutzt und
+bilanziert werden. *
 2
 
 Ausgehend von den Werten der Anlagegüter werden Abschreibungen berechnet, welche als Aufwand in die Finanzbuchhaltung und als Kosten in die
 Betriebsbuchhaltung einfliessen.
+
+9
+
+620.0
+
 Art. 27
 Zeiterfassung und -zurechnung
 1
@@ -469,20 +477,17 @@ Einnahmenverzicht
 Der Einnahmenverzicht gilt als Ausgabe im Sinne von Artikel 42 ff.
 2
 
+Auf Einnahmen kann ganz oder teilweise verzichtet werden, wenn
+
 a
 b
 c
+d*
 
-Auf Einnahmen kann ganz oder teilweise verzichtet werden, wenn
 die zuständige Stelle die Uneinbringlichkeit feststellt oder annehmen
 muss,
 die Bezahlung für die Pflichtigen eine unzumutbare Härte darstellt,
 die besondere Gesetzgebung dies vorsieht,
-
-10
-d*
-
-620.0
 der Kanton ein wesentliches Interesse am Verzicht hat.
 
 Art. 32
@@ -496,10 +501,17 @@ Die Verjährung wird durch jede Einforderungshandlung unterbrochen.
 3
 
 Im Übrigen sind für die Unterbrechung der Verjährung die Vorschriften von Artikel 135 bis 138 des Obligationenrechts1) sinngemäss anwendbar. *
+1)
+
+SR 220
+
+620.0
+
+10
+
 4
 
-Die Verjährung steht still, wenn die zahlungspflichtige Person keinen Wohnsitz
-in der Schweiz hat oder aus anderen Gründen in der Schweiz nicht belangt
+Die Verjährung steht still, wenn die zahlungspflichtige Person keinen Wohnsitz in der Schweiz hat oder aus anderen Gründen in der Schweiz nicht belangt
 werden kann.
 5
 
@@ -518,37 +530,33 @@ Art. 35
 Legate und unselbstständige Stiftungen
 1
 Legate und unselbstständige Stiftungen sind Vermögen des Kantons ohne
-eigene Rechtspersönlichkeit, die ihm Private freiwillig für einen bestimmten Verwendungszweck übertragen.
+eigene Rechtspersönlichkeit, die ihm Private freiwillig für einen bestimmten
+Verwendungszweck übertragen.
 2
 
 Die Gesetzgebung kann die Zuweisung öffentlicher Mittel an Legate und unselbstständige Stiftungen vorsehen.
 3
 
 Mittel aus Legaten und unselbstständigen Stiftungen können im Rahmen der
-Zweckbestimmung zur Erfüllung gesetzlicher Aufgaben des Kantons ergänzend
-verwendet werden.
+Zweckbestimmung zur Erfüllung gesetzlicher Aufgaben des Kantons ergänzend verwendet werden.
 4
 
 Legate und unselbstständige Stiftungen, deren Zweckbestimmung entfällt
 oder nicht mehr sachgerecht verfolgt werden kann, werden durch den Regierungsrat mit anderen Legaten oder unselbstständigen Stiftungen mit ähnlicher
 Zweckbestimmung zusammengelegt.
-1)
+5
 
-SR 220
+Der Regierungsrat kann in den Fällen von Absatz 4 die Zweckbestimmung
+von Legaten und unselbstständigen Stiftungen ändern oder ergänzen, wenn
+eine Zusammenlegung nach Absatz 4 nicht möglich ist.
+6
+
+Die Ausgabenbefugnisse des Volkes und des Grossen Rates bei Ausgaben
+zu Lasten von Legaten und unselbstständigen Stiftungen sind an den Regierungsrat delegiert. Im Übrigen gelten die ordentlichen Ausgabenbefugnisse.
 
 11
 
 620.0
-
-5
-
-Der Regierungsrat kann in den Fällen von Absatz 4 die Zweckbestimmung von
-Legaten und unselbstständigen Stiftungen ändern oder ergänzen, wenn eine
-Zusammenlegung nach Absatz 4 nicht möglich ist.
-6
-
-Die Ausgabenbefugnisse des Volkes und des Grossen Rates bei Ausgaben zu
-Lasten von Legaten und unselbstständigen Stiftungen sind an den Regierungsrat delegiert. Im Übrigen gelten die ordentlichen Ausgabenbefugnisse.
 
 2.1.7 Besondere Rechnung
 Art. 36
@@ -580,10 +588,6 @@ Rechnung gemäss Artikel 36.
 
 In Abweichung von Artikel 36 Absatz 2 regelt die Justizleitung die Art und Weise der Rechnungsführung durch Reglement. Die fachliche und technische Integration in das Finanz- und Rechnungswesen des Kantons und in die gesamtstaatlichen Prozesse ist zu gewährleisten.
 
-12
-
-620.0
-
 2.2 Leistungsrechnung
 Art. 37
 Funktion der Leistungsrechnung
@@ -598,6 +602,10 @@ Leistungs- und Erlösrechnung (KLER).
 
 Die Leistungsrechnung bestimmt die Struktur der Kostenträgerrechnung.
 
+620.0
+
+12
+
 Art. 38
 Produkt
 1
@@ -605,15 +613,16 @@ Ein Produkt entspricht einer bestimmten nach aussen erbrachten oder einer
 als Querschnittsleistung definierten Leistung des Kantons.
 2
 
+Es wird im Wesentlichen festgelegt durch *
+
 a
-b
-c
+b*
+c*
 d
 
-Das Produkt wird im Wesentlichen festgelegt durch
 seine verbale Umschreibung,
-die Leistungsziele,
-die Indikatoren als relevante und aussagekräftige Messgrössen zur Erfassung von qualitativen und quantitativen Zielvorgaben,
+die Leistungen,
+…
 die Kosten und Erlöse.
 
 Art. 39
@@ -623,17 +632,18 @@ Die Produktgruppe fasst ein oder mehrere Produkte eines Aufgabenbereichs
 zusammen.
 2
 
+Sie wird im Wesentlichen festgelegt durch *
+
 a
-b
-c
-d
+b*
+c*
+d*
 e
 
-Die Produktgruppe wird im Wesentlichen festgelegt durch
 ihre verbale Umschreibung,
-die Wirkungsziele,
-die Leistungsziele,
-die Indikatoren als relevante und aussagekräftige Messgrössen zur Erfassung von qualitativen und quantitativen Zielvorgaben,
+die Wirkungen,
+die Leistungen,
+…
 die Kosten und Erlöse.
 
 Art. 40
@@ -645,11 +655,6 @@ Sachleistungen werden erfasst und den Produkten zugerechnet.
 
 Für die Zeiterfassung und -zurechnung wird eine Hilfsrechnung geführt (Art.
 27).
-
-13
-
-620.0
-
 3
 
 Der Regierungsrat und die Verwaltung stellen geeignete Instrumente für die
@@ -663,7 +668,12 @@ Die Leistungsverrechnung umfasst die Erfassung und Verrechnung von Leistungen, d
 Sie dient der objektiven Zurechnung von internen Leistungen auf Kostenträger.
 3
 
-Der Regierungsrat regelt die Grundsätze der Leistungsverrechnung durch Verordnung.
+Der Regierungsrat regelt die Grundsätze der Leistungsverrechnung durch
+Verordnung.
+
+13
+
+620.0
 
 3 Ausgaben, Ausgabenbewilligungen
 3.1 Grundsätze
@@ -692,18 +702,13 @@ der Einnahmenverzicht (Art. 31).
 4
 Nicht als Ausgabe gilt die Anlage, d. h. ein Finanzvorfall, dem ein frei realisierbarer Wert gegenübersteht und der bloss zur Umschichtung innerhalb des Finanzvermögens führt, ohne dessen Höhe zu verändern, namentlich
 a
+b
 
 der vorsorgliche Grundstückerwerb durch den Kanton für die Sicherung
 zukünftigen Raumbedarfs,
-
-14
-
-620.0
-
-b
-
 die Gewährung von Darlehen und der Erwerb von Beteiligungen, wenn sie
-den allgemein anerkannten kaufmännischen Grundsätzen in Bezug auf Sicherheit und Ertrag entsprechen oder wenn das öffentliche Interesse an
+den allgemein anerkannten kaufmännischen Grundsätzen in Bezug auf
+Sicherheit und Ertrag entsprechen oder wenn das öffentliche Interesse an
 der mit dem Darlehen oder der Beteiligung unterstützten Aufgabenerfüllung nicht überwiegt.
 
 Art. 43
@@ -723,7 +728,13 @@ ein Rechtssatz,
 ein Volksbeschluss,
 ein Beschluss des Grossen Rates, der der fakultativen Volksabstimmung
 untersteht.
+
+620.0
+
+14
+
 2
+
 Der Regierungsrat kann ausnahmsweise eine Ausgabe, für deren Bewilligung
 er grundsätzlich zuständig ist, dem Grossen Rat zum Beschluss unterbreiten,
 falls die Rechtsgrundlage für die Ausgabe durch einen Beschluss des Grossen
@@ -747,11 +758,6 @@ Bei einmaligen Ausgaben bestimmt sich die Ausgabenbefugnis nach der Gesamtausgab
 
 Ausgaben, die sich gegenseitig bedingen, müssen zusammengerechnet werden. In die Ausgabenbewilligung sind diejenigen Aufwendungen aufzunehmen,
 die in einem sachlichen und zeitlichen Zusammenhang stehen.
-
-15
-
-620.0
-
 3
 
 Zeitlich gestaffelte Ausgaben, die einem Zweck dienen, der in einem bestimmten, absehbaren Zeitraum definitiv erreicht sein wird, sind zusammenzurechnen.
@@ -766,6 +772,11 @@ Ausgaben, die einer fortgesetzten, dauernden Aufgabe dienen, sind wiederkehrende
 
 Für die Bestimmung der Ausgabenbefugnis bei wiederkehrenden Ausgaben
 wird auf den Nettoaufwand abgestellt, der in einem Jahr anfällt.
+
+15
+
+620.0
+
 Art. 48 *
 Neue und gebundene Ausgaben
 1
@@ -780,13 +791,13 @@ Eine Ausgabe ist gebunden, wenn sie nicht nach Absatz 1 neu ist.
 3
 
 Ausgabenbewilligungen des Regierungsrates einschliesslich des Vortrags
-dazu, welcher die Gebundenheit einlässlich begründet, sind der Finanzkommission des Grossen Rates zur Kenntnis zu bringen, wenn diese Ausgaben, wären
-sie neu, in die Zuständigkeit des Grossen Rates fallen würden. *
+dazu, welcher die Gebundenheit einlässlich begründet, sind der Finanzkommission des Grossen Rates zur Kenntnis zu bringen, wenn diese Ausgaben,
+wären sie neu, in die Zuständigkeit des Grossen Rates fallen würden. *
 4
 
 Ausgabenbewilligungen des Regierungsrates sind überdies im Amtsblatt zu
-veröffentlichen, wenn die bewilligten gebundenen Ausgaben, wären sie neu, der
-fakultativen Volksabstimmung unterstehen würden.
+veröffentlichen, wenn die bewilligten gebundenen Ausgaben, wären sie neu,
+der fakultativen Volksabstimmung unterstehen würden.
 
 3.3 Formen von Ausgabenbewilligungen
 Art. 49
@@ -801,10 +812,6 @@ Die ordentliche Form der Ausgabenbewilligung ist der Verpflichtungskredit.
 3
 
 Ein Verpflichtungskredit ist grundsätzlich vor der Realisierung zu bewilligen.
-
-16
-
-620.0
 
 Art. 50
 
@@ -833,6 +840,11 @@ Die jährlichen Fälligkeiten aus Verpflichtungskrediten sind brutto im Aufgaben
 
 Die Ablösung von Verpflichtungskrediten durch Zahlungen erfolgt im Rahmen
 des Voranschlagskredites durch die zuständige Stelle der Direktion.
+
+620.0
+
+16
+
 3
 
 Wer über einen Verpflichtungskredit verfügt, führt Kontrollen über die Aufteilung in Objekt- oder Voranschlagskredite, die eingegangenen Verpflichtungen
@@ -865,11 +877,6 @@ zur Verlängerung der Gültigkeitsdauer.
 3
 Über die Verwendung von Rahmenkrediten wird jährlich im Geschäftsbericht
 Rechenschaft abgelegt.
-
-17
-
-620.0
-
 Art. 54
 Zusatzkredit
 1
@@ -889,6 +896,11 @@ eingeholt werden, falls die Ausgabenbewilligung eine Preisstands- oder Wechselku
 
 Ist das Einholen eines Zusatzkredits beim zuständigen Organ vor dem Eingehen der Verpflichtung nur mit bedeutenden nachteiligen Folgen möglich, dürfen
 unaufschiebbare Verpflichtungen durch die sachlich zuständige Stelle eingegangen werden.
+
+17
+
+620.0
+
 5
 
 Übersteigt infolge des Zusatzkredits die Gesamtausgabe neu die abschliessende Ausgabenbefugnis des Grossen Rates, so orientiert der Regierungsrat
@@ -911,11 +923,6 @@ Staatsbeiträge für den bezeichneten Zweck bis zur festgelegten Höhe zu
 leisten.
 2
 Nicht beanspruchte Voranschlagskredite verfallen unter Vorbehalt der Kreditübertragung (Art. 56) am Ende des Rechnungsjahrs.
-
-18
-
-620.0
-
 Art. 56
 Kreditübertragung
 1
@@ -929,7 +936,9 @@ vorliegt und höchstens ein Drittel der gesamten Projektkosten übertragen werde
 
 3
 
-Der Regierungsrat passt gleichzeitig mit der Kreditübertragung in der Betriebsrechnung die entsprechenden Positionen in der Erfolgsrechnung, der Investitionsrechnung und bei den Staatsbeiträgen an. *
+Der Regierungsrat passt gleichzeitig mit der Kreditübertragung in der
+Betriebsrechnung die entsprechenden Positionen in der Erfolgsrechnung, der
+Investitionsrechnung und bei den Staatsbeiträgen an. *
 4
 
 Die Kreditübertragungen werden dem Grossen Rat im Rahmen des Geschäftsberichts zur Kenntnis gebracht. *
@@ -939,7 +948,11 @@ Nachkredit
 1 Grundsatz
 1
 Nachkredite werden auf dem Saldo der Produktgruppe bewilligt.
+
+620.0
 2
+
+18
 
 Ein Nachkredit ist erforderlich, wenn voraussichtlich
 
@@ -951,16 +964,16 @@ b
 der Saldo einer Produktgruppe einen tieferen Erlösüberschuss erzielen
 wird, als im Voranschlag beschlossen.
 3
-Nachkredite werden vom Grossen Rat in Nachträgen zum Voranschlag bewilligt. Vorbehalten bleiben die Befugnisse des Regierungsrates gemäss Artikel 58
-und 59.
+Nachkredite werden vom Grossen Rat in Nachträgen zum Voranschlag bewilligt. Vorbehalten bleiben die Befugnisse des Regierungsrates gemäss Artikel
+58 und 59.
 4
+
+Der Antrag für einen Nachkredit muss folgende Angaben enthalten:
 
 a
 b
 c
 d
-
-Der Antrag für einen Nachkredit muss folgende Angaben enthalten:
 
 die Auswirkungen auf den Saldo der Laufenden Rechnung,
 die Auswirkungen auf den Saldo der Investitionsrechnung,
@@ -968,17 +981,12 @@ die Auswirkungen auf die Leistungsrechnung,
 allfällig vorgesehene Kompensationen und die Auswirkungen der Kompensationen auf die Leistungsrechnung,
 5
 Die Überschreitungen der Voranschlagskredite in der Verwaltungsrechnung
-werden vom Grossen Rat im Rahmen der Genehmigung des Geschäftsberichts
-genehmigt.
-
-19
-
-620.0
-
+werden vom Grossen Rat im Rahmen der Genehmigung des Geschäftsberichts genehmigt.
 Art. 58
 2 Unaufschiebbare Verpflichtungen
 1
-Der Regierungsrat kann bereits vor der Bewilligung des Nachkredits Verpflichtungen eingehen, wenn ein Aufschub für den Kanton erhebliche nachteilige Folgen hätte.
+Der Regierungsrat kann bereits vor der Bewilligung des Nachkredits Verpflichtungen eingehen, wenn ein Aufschub für den Kanton erhebliche nachteilige
+Folgen hätte.
 Art. 59
 3 Kreditüberschreitungen
 1
@@ -987,6 +995,10 @@ Produktgruppe nicht übersteigen.
 2
 
 Der Grosse Rat genehmigt die vom Regierungsrat bewilligten Kreditüberschreitungen im Rahmen der Genehmigung des Geschäftsberichts.
+
+19
+
+620.0
 
 4 Steuerungsinstrumente und Steuerung
 Art. 60
@@ -1024,21 +1036,12 @@ die Mittelflussrechnung.
 3
 Er enthält für jede Direktion und die Staatskanzlei
 a
-1)
-
-die Verwaltungsrechnung,
-BSG 152.01
-
-20
-
-620.0
-
 b
 
+die Verwaltungsrechnung,
 die Kosten-, Leistungs- und Erlösrechnung der Produktgruppen.
-Er umfasst das nächste Voranschlagsjahr und die drei darauf folgenden Kalenderjahre.
 4
-
+Er umfasst das nächste Voranschlagsjahr und die drei darauf folgenden Kalenderjahre.
 5
 
 Der Aufgaben- und Finanzplan ist formell ein Bericht. Er wird dem Grossen
@@ -1049,13 +1052,21 @@ Voranschlag
 Der Voranschlag dient der kurzfristigen Steuerung von Finanzen und Leistungen.
 2
 
-Er enthält auf Stufe Gesamtstaat
-
 a
+1)
+
+Er enthält auf Stufe Gesamtstaat
+Aussagen über die Abstimmung mit den Richtlinien der Regierungspolitik,
+BSG 152.01
+
+620.0
+
+20
+
 b
 
-Aussagen über die Abstimmung mit den Richtlinien der Regierungspolitik,
-Aussagen über die Abstimmung mit dem kantonalen Richtplan und mit wesentlichen Sachplanungen,
+Aussagen über die Abstimmung mit dem kantonalen Richtplan und mit
+wesentlichen Sachplanungen,
 c
 finanz- und wirtschaftspolitische Eckdaten,
 d
@@ -1081,80 +1092,43 @@ die Kosten-, Leistungs- und Erlösrechnung der Produktgruppen.
 Der Voranschlag ist
 a
 
-b
-
-1)
-
 bezüglich der Saldi der Laufenden Rechnung und der Investitionsrechnung des Kantons und der Direktionen sowie der Staatskanzlei, der Vermögensveränderungen der Spezialfinanzierungen, der Werte der Besonderen Rechnungen und der Saldi jeder einzelnen Produktgruppe sowie
 bezüglich der Rahmenwerte für Staatsbeiträge formell ein Beschlussesantrag des Regierungsrates an den Grossen Rat,
+b
 bezüglich der übrigen Teile und Kennziffern ein Bericht des Regierungsrates an den Grossen Rat (Art. 58 ff. des Gesetzes vom 8. November 1988
 über den Grossen Rat; GRG1)).
+5
+Der Grosse Rat behandelt den Voranschlag spätestens im November des
+vorangehenden Jahres. Beschliesst der Grosse Rat den Voranschlag nicht, so
+unterbreitet der Regierungsrat in der nächsten Session einen neuen Voranschlag. Bis zum Beschluss über den Voranschlag durch den Grossen Rat ist
+der Regierungsrat ermächtigt, die für die Erfüllung der öffentlichen Aufgaben
+unerlässlichen Ausgaben zu tätigen.
+Art. 63
+Geschäftsbericht
+1
+Der Geschäftsbericht enthält den Bericht des Regierungsrates über die Verwaltungstätigkeit sowie die Jahresrechnung. *
+2
+
+…*
+
+3
+
+…*
+
+4
+
+…*
+
+1)
 
 Aufgehoben durch G vom 4. 6. 2013 über den Grossen Rat, BSG 151.21
 
 21
+5
 
 620.0
 
-5
-
-Der Grosse Rat behandelt den Voranschlag spätestens im November des vorangehenden Jahres. Beschliesst der Grosse Rat den Voranschlag nicht, so unterbreitet der Regierungsrat in der nächsten Session einen neuen Voranschlag.
-Bis zum Beschluss über den Voranschlag durch den Grossen Rat ist der Regierungsrat ermächtigt, die für die Erfüllung der öffentlichen Aufgaben unerlässlichen Ausgaben zu tätigen.
-Art. 63
-Geschäftsbericht
-1
-Der Geschäftsbericht dient der Rechenschaftsablage über die Verwaltungstätigkeit und das Finanzgebaren eines Kalenderjahres.
-2
-
-Er enthält auf Stufe Gesamtstaat
-
-a
-
-den Bericht des Regierungsrates über die Geschäftstätigkeit mit einer
-Würdigung,
-b
-Übersichten über das Personal, die Gesetzgebungsprojekte und die Informatikprojekte,
-c
-ökonomische Eckdaten,
-d
-die Bilanz,
-e
-die Verwaltungsrechnung,
-f
-die Spezialfinanzierungen,
-g * die Besonderen Rechnungen, wobei die Gerichtsbehörden und die Staatsanwaltschaft über ihre Tätigkeiten in einem separaten Tätigkeitsbericht informieren,
-h
-das Kreditwesen,
-i
-die Mittelflussrechnung,
-k
-den Anhang zur Jahresrechnung (Art. 15).
-3
-Er enthält für jede Direktion und die Staatskanzlei
-a
-
-den Bericht über die Schwerpunkte der Tätigkeit (inkl. wesentliche Problempunkte und ergriffene Massnahmen),
-b
-Übersichten über das Personal, die Evaluationen und die Bearbeitung parlamentarischer Vorstösse,
-c
-die Verwaltungsrechnung,
-d
-die Kosten-, Leistungs- und Erlösrechnung der Produktgruppen.
-4
-Der Geschäftsbericht enthält weiter
-a
-b
-c
-
-die konsolidierten Abschlüsse der Beteiligungsgesellschaften des Kantons,
-ein Verzeichnis über wichtige Berichte und Gutachten,
-den Prüfbericht der Finanzkontrolle.
-5
 Der Geschäftsbericht wird dem Grossen Rat zur Genehmigung unterbreitet.
-
-22
-
-620.0
 
 Art. 64 *
 Parlamentarische Steuerung
@@ -1196,19 +1170,20 @@ für Leistungen von geringem Aufwand ausserhalb von Verwaltungs- und
 Verwaltungsjustizverfahren.
 2
 Die Gesetzgebung kann weitere Ausnahmen von der Gebührenpflicht vorsehen.
+
+620.0
+
+22
+
 Art. 68
 Gebührentarife
 1
 Die Tarife werden in Verordnungen des Regierungsrates und in Dekreten des
 Grossen Rates festgelegt.
-
-23
-
-620.0
-
 2
 
-Werden Gebühren ohne entsprechende staatliche Leistungen des Kantons erhoben, legt das Gesetz den Rahmen der Gebühren fest.
+Werden Gebühren ohne entsprechende staatliche Leistungen des Kantons
+erhoben, legt das Gesetz den Rahmen der Gebühren fest.
 3
 
 Die Tarife können wie folgt ausgestaltet sein:
@@ -1220,8 +1195,7 @@ Die Gebühr wird mit einem fixen Betrag festgelegt (fixer Tarif),
 Die Gebühr ist im Einzelfall innerhalb einer Ober- und Untergrenze festzulegen (Rahmentarif),
 c
 Die Gebühr bemisst sich nach dem für die konkrete Leistung gebotenen
-Aufwand für Arbeiten von Mitarbeiterinnen und Mitarbeitern der kantonalen
-Verwaltung (Tarif nach Aufwand).
+Aufwand für Arbeiten von Mitarbeiterinnen und Mitarbeitern der kantonalen Verwaltung (Tarif nach Aufwand).
 4
 Die Tarife bezeichnen die Gebühren in Frankenbeträgen oder in Taxpunkten.
 Art. 69
@@ -1237,7 +1211,8 @@ zum objektiven Wert der Leistung steht, wird die Gebühr im Tarif höchstens mit
 dem objektiven Wert der Leistung festgesetzt.
 3
 
-Von Kosten deckenden Gebühren kann im Tarif in folgenden Fällen zudem abgesehen werden:
+Von Kosten deckenden Gebühren kann im Tarif in folgenden Fällen zudem
+abgesehen werden:
 a
 
 wenn eine Kosten deckende Gebühr im Widerspruch zur Zielsetzung der
@@ -1257,16 +1232,15 @@ verrechnet werden.
 
 …*
 
+23
+
+620.0
+
 Art. 70
 2 für Justizverfahren
 1
 Die Tarife für Gerichts- und Verwaltungsjustizverfahren können sich auf den
 Streitwert beziehen, wo ein solcher ermittelt werden kann.
-
-24
-
-620.0
-
 Art. 71
 
 Bemessung im Einzelfall
@@ -1318,7 +1292,12 @@ Vom 31. Tag an ist ein Verzugszins in der Höhe des jeweils gültigen Verzugszin
 Die Gesetzgebung kann Fälligkeit und Höhe des Zinssatzes abweichend regeln.
 4
 
-Verzugszinse von geringer Höhe werden nicht erhoben. Der Regierungsrat regelt den Grenzwert durch Verordnung.
+Verzugszinse von geringer Höhe werden nicht erhoben. Der Regierungsrat
+regelt den Grenzwert durch Verordnung.
+
+620.0
+
+24
 
 6 Zuständigkeiten
 Art. 75
@@ -1326,29 +1305,22 @@ Grosser Rat
 1
 Der Grosse Rat ist zuständig für
 a
-b
-c*
 
 die Oberaufsicht über alle Behörden, Organisationseinheiten und Anstalten im Geltungsbereich dieses Gesetzes,
+b
 den Beschluss des Voranschlags (Art. 62 Abs. 4 Bst. a),
-die Genehmigung des Aufgaben- und Finanzplans (Art. 61 Abs. 5),
-
-25
-
-620.0
-
+c * die Genehmigung des Aufgaben- und Finanzplans (Art. 61 Abs. 5),
 d
-e
-f
-g
-h
-i
-
 die Bewilligung von Besonderen Rechnungen (Art. 36 Abs. 1),
+e
 die Verbindlicherklärung von Finanzplänen (Art. 36 Abs. 4),
+f
 die Genehmigung des Geschäftsberichts (Art. 63 Abs. 5),
+g
 die Bewilligung von Nachkrediten,
+h
 die Genehmigung von Kreditüberschreitungen (Art. 59 Abs. 2),
+i
 den Beschluss über Ausgaben im Rahmen seiner verfassungsmässigen
 Ausgabenbefugnisse,
 k
@@ -1378,13 +1350,10 @@ d
 e
 f
 g
-h
-i*
-k
-l
 
 die Verabschiedung des Voranschlags (Art. 62 Abs. 4), des Aufgaben- und
-Finanzplans (Art. 61 Abs. 5) und des Geschäftsberichts (Art. 63 Abs. 5) zu handen des Grossen Rates,
+Finanzplans (Art. 61 Abs. 5) und des Geschäftsberichts (Art. 63 Abs. 5)
+zuhanden des Grossen Rates,
 …
 den Beschluss von Kreditübertragungen (Art. 56),
 die Antragstellung für Nachkredite (Art. 57),
@@ -1392,20 +1361,23 @@ das Eingehen von unaufschiebbaren Verpflichtungen (Art. 58),
 die Bewilligung von Kreditüberschreitungen (Art. 59 Abs. 1),
 den Beschluss über Ausgaben im Rahmen seiner verfassungsmässigen
 Ausgabenbefugnisse,
+
+25
+
+620.0
+
+h
+i*
+k
+
 die Umwandlung von Verwaltungsvermögen in Finanzvermögen,
 …
 die Zusammenlegung von unselbstständigen Stiftungen und Legaten und
 die Änderung der Zweckbestimmung (Art. 35 Abs. 4 und 5),
+l
 die Annahme von Legaten und unselbstständigen Stiftungen, sofern die
 Zuwendung 200'000 Franken übersteigt oder wenn der Kanton mit der Annahme Verpflichtungen eingehen muss,
-
-26
-
-620.0
-
-m
-
-den Beschluss des periodischen Programms zur Aufgabenüberprüfung
+m den Beschluss des periodischen Programms zur Aufgabenüberprüfung
 und die Berichterstattung an den Grossen Rat über die Ergebnisse von
 Aufgabenüberprüfungen,
 n
@@ -1418,57 +1390,59 @@ Art. 77
 Der Regierungsrat regelt durch Verordnung
 a
 b
+c
+d
+e
+f
+g
+h
+i
+k
+l
+m
+n
+o
+p
+q
+r
+s*
+t
+u
 
 die Anreizsysteme (Art. 4)
 die inhaltlichen und organisatorischen Grundsätze der Haushalts- und
 Rechnungsführung (Art. 5 und 6),
-c
 die Zeiterfassung und -zuordnung (Art. 27),
-d
 weitere Hilfsrechnungen (Art. 28),
-e
 das Inkasso (Art. 30),
-f
 die Besonderen Rechnungen (Art. 36),
-g
 die Grundsätze der Führung der Leistungsrechnung,
-h
 die Gliederung des Verwaltungs- und Finanzvermögens,
-i
 die Gliederung und den Aufbau von Aufgaben- und Finanzplan, Voranschlag und Geschäftsbericht,
-k
 die Bewertung von Vermögen,
-l
 die Abschreibungen (Art. 17),
-m das Anweisungsverfahren,
-n
+das Anweisungsverfahren,
 den Zahlungsverkehr und die Vermögensverwaltung,
-o
 die Führung der Anlagenbuchhaltung (Art. 26),
-p
 die Grundsätze der Leistungsverrechnung (Art. 41 Abs. 3),
-q
 den dezentralisierten Bereich der Statistik sowie die Koordination und Zuständigkeiten innerhalb der Verwaltung,
-r
 die Ausgabenbefugnisse der ihm unterstellten Organisationseinheiten,
-s* …
-t
+…
 den Bezug, die Reduktion und den Erlass von Gebühren (Art. 73),
-u
 den Verzicht auf die Erhebung von Verzugszinsen (Art. 74 Abs. 4).
+
+620.0
+
+26
+
 2
+
 Der Regierungsrat erlässt die Gebührentarife durch Verordnung, soweit das
 Gesetz nicht ausdrücklich den Grossen Rat als zuständig erklärt.
 3
 
 Der Regierungsrat kann seine Rechtsetzungsbefugnisse gemäss Absatz 1
-Buchstaben a bis e, g bis q sowie t und u ganz oder teilweise an die Direktionen
-übertragen.
-
-27
-
-620.0
-
+Buchstaben a bis e, g bis q sowie t und u ganz oder teilweise an die Direktionen übertragen.
 Art. 78
 3 Ausgabenbefugnisse
 1
@@ -1496,13 +1470,12 @@ k
 l
 m
 n
-o
-p
 
 die Leitung und Koordination der Haushalts- und Rechnungsführung,
 die Organisation des Rechnungswesens,
 die Organisation der Belegaufbewahrung,
-der Erlass von Weisungen über die Haushalts- und Rechnungsführung sowie über das Rechnungswesen,
+der Erlass von Weisungen über die Haushalts- und Rechnungsführung
+sowie über das Rechnungswesen,
 die Antragstellung an den Regierungsrat für den Aufgaben- und Finanzplan, den Voranschlag und den Geschäftsbericht,
 die Abgabe eines Mitberichts zu Entwürfen für Erlasse, Beschlüsse und
 Verträge,
@@ -1511,16 +1484,21 @@ die den Finanzhaushalt betreffen,
 die Führung der Konzernbuchhaltung und der Tresorerie,
 die Aufnahme der Finanzierungsmittel und das Festsetzen der Konditionen,
 die Verwaltung sowie die sichere und wirtschaftliche Anlage des Vermögens inklusive der Fondsmittel,
-das Erstellen der Finanzstatistik, die Koordination weiterer statistischer Erhebungen durch die zuständigen Stellen der Direktionen sowie der Kontakt mit statistischen Diensten ausserhalb der Kantonsverwaltung,
+das Erstellen der Finanzstatistik, die Koordination weiterer statistischer
+Erhebungen durch die zuständigen Stellen der Direktionen sowie der Kontakt mit statistischen Diensten ausserhalb der Kantonsverwaltung,
 der Erlass von Weisungen über die Bewertung der Darlehen und Beteiligungen des Verwaltungsvermögens sowie der Vorräte,
 die Weiterentwicklung der Kosten-, Leistungs- und Erlösrechnung,
+
+27
+
+620.0
+
+o
+p
+
 die Formulierung von Anforderungen an Finanzinformationssysteme,
 die Ausbildung der Finanzverantwortlichen der Direktionen, Anstalten und
 Amtsstellen.
-
-28
-
-620.0
 
 Art. 80
 Zuständige Stellen
@@ -1531,19 +1509,19 @@ a
 die Kredite und die ihnen anvertrauten Vermögenswerte sparsam und
 wirtschaftlich zu verwenden,
 b
-die finanziellen Ansprüche des Kantons gegenüber Dritten fristgerecht geltend zu machen,
+die finanziellen Ansprüche des Kantons gegenüber Dritten fristgerecht
+geltend zu machen,
 c
 die Kontrollen der Verpflichtungs- und Voranschlagskredite sowie der
 sonstigen Bücher und der Anlagenbuchhaltung vorschriftsgemäss zu führen,
 d
-die Unterlagen und Abrechnungen für die Haushaltsführung bereitzustellen
-und
+die Unterlagen und Abrechnungen für die Haushaltsführung bereitzustellen und
 e
 alle Aufgaben hinsichtlich Notwendigkeit, Zweckmässigkeit, finanzieller
 Auswirkungen und deren Tragbarkeit periodisch zu überprüfen.
 2
-Die zuständigen Stellen bewilligen die gebundenen Ausgaben für betragsmässig bestimmte Abgaben, Gebühren, Prämien, Taxen, Mitgliederbeiträge, Löhne
-und Sozialzulagen sowie Energiekosten.
+Die zuständigen Stellen bewilligen die gebundenen Ausgaben für betragsmässig bestimmte Abgaben, Gebühren, Prämien, Taxen, Mitgliederbeiträge,
+Löhne und Sozialzulagen sowie Energiekosten.
 
 7 Übergangsbestimmungen
 Art. 81
@@ -1559,9 +1537,14 @@ e
 Verbesserung der Grundlagen und Verfahren zur politischen Steuerung
 des Kantons,
 Schaffung optimaler Rahmenbedingungen zur Führung der Verwaltung,
-Förderung einer bedarfs- und dienstleistungsorientierten, effektiven und effizienten Tätigkeit der Verwaltung,
+Förderung einer bedarfs- und dienstleistungsorientierten, effektiven und
+effizienten Tätigkeit der Verwaltung,
 Förderung des Verantwortungsbewusstseins der Mitarbeiterinnen und Mitarbeiter der Verwaltung,
 Erhöhung der Transparenz der staatlichen Leistungen.
+
+620.0
+
+28
 
 Art. 82
 
@@ -1571,15 +1554,11 @@ Gestaffelte Einführung von NEF 2000
 Soweit der Regierungsrat bei einer gestaffelten Einführung von NEF 2000 das
 vorliegende Gesetz noch nicht in Kraft gesetzt hat, gilt für die betreffenden Direktionen und die Staatskanzlei das Gesetz vom 10. November 1987 über den
 Finanzhaushalt (Finanzhaushaltgesetz, FHG) weiter.
-
-29
-
-620.0
-
 2
 
 Für Kalenderjahre, deren Voranschlag nach den Bestimmungen des FHG erstellt und genehmigt worden ist, erstellen die betreffenden Direktionen oder die
-Staatskanzlei die Jahresrechnung ebenfalls nach den Bestimmungen des FHG.
+Staatskanzlei die Jahresrechnung ebenfalls nach den Bestimmungen des
+FHG.
 3
 
 Bis zum Inkrafttreten des vorliegenden Gesetzes für alle Direktionen und für
@@ -1602,12 +1581,18 @@ Sie führen eine Besondere Rechnung gemäss Artikel 36 ohne Kosten-, Leistungs- 
 3
 
 Der Regierungsrat regelt das Haushalts- und Rechnungswesen der dezentralen Justizverwaltung innert fünf Jahren seit dem Inkrafttreten des Gesetzes für
-die Justiz-, Gemeinde- und Kirchendirektion definitiv durch Verordnung. Er kann
-dabei
+die Justiz-, Gemeinde- und Kirchendirektion definitiv durch Verordnung. Er
+kann dabei
 a
-b
 
 die dezentrale Justizverwaltung vollumfänglich den Regeln dieses Gesetzes unterstellen,
+
+29
+
+620.0
+
+b
+
 für die dezentrale Justizverwaltung eine Besondere Rechnung gemäss Artikel 36 mit einer abweichenden Kosten-, Leistungs- und Erlösrechnung
 beschliessen.
 
@@ -1618,10 +1603,6 @@ Art. 85 *
 Art. 85a *
 
 …
-
-30
-
-620.0
 
 Art. 86
 6 Grosser Rat *
@@ -1642,8 +1623,7 @@ Art. 88
 Abweichungen von gesetzlichen und fachlichen Anforderungen in
 der Einführungsphase
 1
-Der Regierungsrat ist befugt, in den ersten fünf Jahren seit dem ersten teilweisen Inkrafttreten des Gesetzes von gesetzlichen und fachlichen Anforderungen
-an die Haushaltsführung abzuweichen. Er kann namentlich
+Der Regierungsrat ist befugt, in den ersten fünf Jahren seit dem ersten teilweisen Inkrafttreten des Gesetzes von gesetzlichen und fachlichen Anforderungen an die Haushaltsführung abzuweichen. Er kann namentlich
 a
 b
 c
@@ -1657,6 +1637,11 @@ Anpassung der Gesetzgebung
 1
 Der Regierungsrat bringt innert zweier Jahre seit dem Inkrafttreten des Gesetzes durch Verordnung die finanztechnischen Bestimmungen und die Verweisungen auf das Finanzhaushaltsrecht in Gesetzen, Dekreten, Verordnungen
 und anderen Erlassen mit diesem Gesetz und seinen Ausführungsbestimmungen in Übereinstimmung.
+
+620.0
+
+30
+
 Art. 90
 Berichterstattung und Evaluation
 1
@@ -1668,11 +1653,6 @@ Der letzte Bericht enthält eine kritische Gesamtwürdigung der Verwaltungsrefor
 verwaltungswissenschaftlicher, betriebswirtschaftlicher und rechtlicher Sicht.
 Soweit erforderlich, legt der Regierungsrat dem Grossen Rat gleichzeitig eine
 Vorlage zu einer Revision der Gesetzgebung vor.
-
-31
-
-620.0
-
 3
 
 Das Büro des Grossen Rates unterbreitet dem Grossen Rat spätestens im
@@ -1694,14 +1674,31 @@ Folgende Erlasse werden geändert:
 4.
 5.
 
+1)
+2)
+3)
+4)
+
+5)
+
 Gesetz vom 8. November 1988 über den Grossen Rat 1) (Grossratsgesetz;
 GRG):
-Gesetz vom 20. Juni 1995 über die Organisation des Regierungsrates und
-der Verwaltung2) (Organisationsgesetz, OrG):
+Gesetz vom 20. Juni 1995 über die Organisation des Regierungsrates
+und der Verwaltung2) (Organisationsgesetz, OrG):
 Gesetz vom 5. November 1992 über das öffentliche Dienstrecht (Personalgesetz, PG)3)
 Gesetz vom 21. Januar 1998 über die Berufsbildung und Berufsberatung 4)
 (BerG):
 Wirtschaftsförderungsgesetz vom 12. März 19975) (WFG):
+
+Aufgehoben durch G vom 4. 6. 2013 über den Grossen Rat, BSG 151.21
+BSG 152.01
+Aufgehoben durch Personalgesetz vom 16. 9. 2004; BSG 153.01
+Aufgehoben durch G vom 14. 6. 2005 über die Berufsbildung, die Weiterbildung und die Berufs beratung, BSG 435.11
+BSG 901.1
+
+31
+
+620.0
 
 Art. 92
 Aufhebung von Erlassen
@@ -1718,24 +1715,6 @@ Art. 93
 Inkrafttreten
 1
 Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.
-
-1)
-2)
-3)
-4)
-
-5)
-
-Aufgehoben durch G vom 4. 6. 2013 über den Grossen Rat, BSG 151.21
-BSG 152.01
-Aufgehoben durch Personalgesetz vom 16. 9. 2004; BSG 153.01
-Aufgehoben durch G vom 14. 6. 2005 über die Berufsbildung, die Weiterbildung und die Berufsberatung, BSG 435.11
-BSG 901.1
-
-32
-
-620.0
-
 2
 
 Er kann das Gesetz als Ganzes oder in Teilen zeitlich und nach Organisationseinheiten gestaffelt in Kraft setzen.
@@ -1746,9 +1725,9 @@ Im Namen des Grossen Rates
 Die Präsidentin: Egger-Jenzer
 Der Vizestaatsschreiber: Krähenbühl
 
-33
-
 620.0
+
+32
 
 RRB Nr. 3231 vom 19. November 2003:
 1. Auf den 1. Januar 2004: Artikel 36 und Artikel 91 Ziffer 3 (Änderung des Gesetzes über das öffentliche Dienstrecht, Personalgesetz, PG).
@@ -1775,7 +1754,7 @@ Artikel 41 Ziffer des Gesetzes vom 26. März 2002 über die Steuerung von Finanz
 
 BAG 15-52
 
-34
+33
 
 620.0
 
@@ -1855,18 +1834,18 @@ Inkrafttreten
 01.01.2015
 01.01.2015
 01.01.2015
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 01.01.2015
 01.01.2015
 01.01.2015
 01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
+01.01.2016
 
 Element
 Erlass
@@ -1899,18 +1878,18 @@ Art. 6
 Art. 11 Abs. 1
 Art. 12a
 Art. 15
+Art. 20 Abs. 1
+Art. 20 Abs. 2
+Art. 20 Abs. 3
+Art. 20 Abs. 4
+Art. 20 Abs. 5
+Art. 20 Abs. 6
+Art. 20 Abs. 7
 Art. 26 Abs. 1
 Art. 29
 Art. 31 Abs. 2, d
 Art. 32 Abs. 3
-Art. 50 Abs. 1
-Art. 50 Abs. 2
-Art. 50 Abs. 3
-Art. 51 Abs. 5
-Art. 52
-Art. 54 Abs. 2
-Art. 56 Abs. 3
-Art. 56 Abs. 4
+Art. 38 Abs. 2
 
 Änderung
 Erstfassung
@@ -1944,15 +1923,15 @@ geändert
 eingefügt
 geändert
 geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
 geändert
 eingefügt
-geändert
-geändert
-aufgehoben
-aufgehoben
-geändert
-geändert
-geändert
 geändert
 geändert
 
@@ -2000,27 +1979,99 @@ BAG-Fundstelle
 14-88
 14-88
 
-35
+620.0
 Beschluss
 28.11.2013
 28.11.2013
 28.11.2013
 28.11.2013
+28.11.2013
+28.11.2013
+28.11.2013
+28.11.2013
+28.11.2013
+28.11.2013
+28.11.2013
+28.11.2013
+28.11.2013
+28.11.2013
+28.11.2013
+28.11.2013
+28.11.2013
+28.11.2013
+28.11.2013
+28.11.2013
+28.11.2013
+28.11.2013
 
-620.0
+34
 Inkrafttreten
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 01.01.2015
 01.01.2015
 01.01.2015
 01.01.2015
 
 Element
+Art. 38 Abs. 2, b
+Art. 38 Abs. 2, c
+Art. 39 Abs. 2
+Art. 39 Abs. 2, b
+Art. 39 Abs. 2, c
+Art. 39 Abs. 2, d
+Art. 50 Abs. 1
+Art. 50 Abs. 2
+Art. 50 Abs. 3
+Art. 51 Abs. 5
+Art. 52
+Art. 54 Abs. 2
+Art. 56 Abs. 3
+Art. 56 Abs. 4
+Art. 63 Abs. 1
+Art. 63 Abs. 2
+Art. 63 Abs. 3
+Art. 63 Abs. 4
 Art. 76 Abs. 1, i
 Art. 76 Abs. 2
 Art. 79 Abs. 1
 Art. 79 Abs. 1, i
 
 Änderung
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
 aufgehoben
 geändert
 geändert
@@ -2031,8 +2082,26 @@ BAG-Fundstelle
 14-88
 14-88
 14-88
+14-88
+14-88
+14-88
+14-88
+14-88
+14-88
+14-88
+14-88
+14-88
+14-88
+14-88
+14-88
+14-88
+14-88
+14-88
+14-88
+14-88
+14-88
 
-36
+35
 
 620.0
 
@@ -2043,12 +2112,26 @@ Art. 6
 Art. 11 Abs. 1
 Art. 12a
 Art. 15
+Art. 20 Abs. 1
+Art. 20 Abs. 2
+Art. 20 Abs. 3
+Art. 20 Abs. 4
+Art. 20 Abs. 5
+Art. 20 Abs. 6
+Art. 20 Abs. 7
 Art. 26 Abs. 1
 Art. 29
 Art. 31 Abs. 2, d
 Art. 32 Abs. 3
 Art. 36
 Art. 36a
+Art. 38 Abs. 2
+Art. 38 Abs. 2, b
+Art. 38 Abs. 2, c
+Art. 39 Abs. 2
+Art. 39 Abs. 2, b
+Art. 39 Abs. 2, c
+Art. 39 Abs. 2, d
 Art. 48
 Art. 48 Abs. 3
 Art. 50 Abs. 1
@@ -2063,7 +2146,190 @@ Art. 56 Abs. 3
 Art. 56 Abs. 4
 Art. 61 Abs. 2, b
 Art. 61 Abs. 5
+Art. 63 Abs. 1
+Art. 63 Abs. 2
 Art. 63 Abs. 2, g
+
+Beschluss
+26.03.2002
+28.11.2013
+28.11.2013
+28.11.2013
+28.11.2013
+28.11.2013
+28.11.2013
+28.11.2013
+28.11.2013
+28.11.2013
+28.11.2013
+28.11.2013
+28.11.2013
+28.11.2013
+28.11.2013
+28.11.2013
+11.06.2009
+11.06.2009
+28.11.2013
+28.11.2013
+28.11.2013
+28.11.2013
+28.11.2013
+28.11.2013
+28.11.2013
+04.06.2013
+09.04.2004
+28.11.2013
+28.11.2013
+28.11.2013
+28.11.2013
+28.11.2013
+28.11.2013
+09.02.2004
+19.01.2009
+28.11.2013
+28.11.2013
+04.06.2013
+04.06.2013
+28.11.2013
+28.11.2013
+20.11.2012
+
+Inkrafttreten
+01.01.2004
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2011
+01.01.2011
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.06.2014
+01.01.2005
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2005
+01.06.2010
+01.01.2015
+01.01.2015
+01.06.2014
+01.06.2014
+01.01.2016
+01.01.2016
+01.06.2013
+
+Änderung
+Erstfassung
+geändert
+geändert
+eingefügt
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
+eingefügt
+geändert
+Titel geändert
+eingefügt
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+
+BAG-Fundstelle
+03-115
+14-88
+14-88
+14-88
+14-88
+14-88
+14-88
+14-88
+14-88
+14-88
+14-88
+14-88
+14-88
+14-88
+14-88
+14-88
+09-147 | 10-44
+09-147| 10-44
+14-88
+14-88
+14-88
+14-88
+14-88
+14-88
+14-88
+13-86
+04-48
+14-88
+14-88
+14-88
+14-88
+14-88
+14-88
+04-48
+09-86
+14-88
+14-88
+13-86
+13-86
+14-88
+14-88
+13-23
+
+620.0
+Element
+Art. 63 Abs. 3
+Art. 63 Abs. 4
 Art. 64
 Art. 67 Abs. 1, b
 Art. 69 Abs. 5
@@ -2080,34 +2346,15 @@ Art. 79 Abs. 1, i
 Art. 84 Abs. 1
 Art. 85
 Art. 85a
+Art. 86
+Art. 90 Abs. 1
+Art. 90 Abs. 3
+Art. 90 Abs. 3
 
+36
 Beschluss
-26.03.2002
 28.11.2013
 28.11.2013
-28.11.2013
-28.11.2013
-28.11.2013
-28.11.2013
-28.11.2013
-28.11.2013
-11.06.2009
-11.06.2009
-04.06.2013
-09.04.2004
-28.11.2013
-28.11.2013
-28.11.2013
-28.11.2013
-28.11.2013
-28.11.2013
-09.02.2004
-19.01.2009
-28.11.2013
-28.11.2013
-04.06.2013
-04.06.2013
-20.11.2012
 04.06.2013
 20.11.2012
 11.06.2009
@@ -2124,34 +2371,14 @@ Beschluss
 28.03.2006
 27.10.2010
 11.06.2009
+31.03.2008
+04.09.2006
+09.02.2004
+04.09.2006
 
 Inkrafttreten
-01.01.2004
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2011
-01.01.2011
-01.06.2014
-01.01.2005
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2005
-01.06.2010
-01.01.2015
-01.01.2015
-01.06.2014
-01.06.2014
-01.06.2013
+01.01.2016
+01.01.2016
 01.06.2014
 01.06.2013
 01.01.2011
@@ -2168,78 +2395,38 @@ Inkrafttreten
 01.01.2010
 01.01.2011
 01.01.2011
+01.12.2008
+01.04.2007
+01.01.2005
+01.04.2007
 
 Änderung
-Erstfassung
+aufgehoben
+aufgehoben
 geändert
 geändert
-eingefügt
+aufgehoben
 geändert
 geändert
 geändert
-eingefügt
+aufgehoben
+aufgehoben
 geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
 Titel geändert
-eingefügt
 geändert
 geändert
 geändert
-aufgehoben
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
 
 BAG-Fundstelle
-03-115
 14-88
 14-88
-14-88
-14-88
-14-88
-14-88
-14-88
-14-88
-09-147 | 10-44
-09-147| 10-44
-13-86
-04-48
-14-88
-14-88
-14-88
-14-88
-14-88
-14-88
-04-48
-09-86
-14-88
-14-88
-13-86
-13-86
-13-23
 13-86
 13-23
 09-147 | 10-44
@@ -2256,34 +2443,6 @@ BAG-Fundstelle
 08-134 | 09-90
 10-109
 09-147 | 10-44
-
-37
-Element
-Art. 86
-Art. 90 Abs. 1
-Art. 90 Abs. 3
-Art. 90 Abs. 3
-
-620.0
-Beschluss
-31.03.2008
-04.09.2006
-09.02.2004
-04.09.2006
-
-Inkrafttreten
-01.12.2008
-01.04.2007
-01.01.2005
-01.04.2007
-
-Änderung
-Titel geändert
-geändert
-geändert
-geändert
-
-BAG-Fundstelle
 08-102
 07-36
 04-48
