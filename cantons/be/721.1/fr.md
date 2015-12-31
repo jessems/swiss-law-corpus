@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "721.1"
 title: "Bauverordnung"
 lang: "fr"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/108421/fr"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/108425/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20417"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance
 sur les constructions (OC)
-du 06.03.1985 (état au 01.01.2015)
+du 06.03.1985 (état au 01.01.2016)
 
 Le Conseil-exécutif du canton de Berne,
 vu les articles 144 de la loi du 9 juin 1985 sur les constructions (LC) 1), 54 du
@@ -3144,18 +3144,16 @@ La préfecture informe l’Office des affaires communales et de l’organisation
 territoire des recours formés contre les prescriptions et les plans à approuver. *
 Art. 120a * 1.4 Plans de zones sous forme numérique, modèle de données
 1
-Lors de toute révision totale de leur réglementation fondamentale en matière
-de construction, ainsi que lors de révisions partielles redéfinissant l’étendue de
-la zone à bâtir, les communes doivent également remettre leur plan de zones
-sous forme numérique pour approbation.
+…*
 2
 
-Le Conseil-exécutif définit le modèle de données à utiliser par voie d’arrêté.
+…*
 
 3
 
-Si la version numérique d’un plan de zones et sa version papier ne concordent
-pas, la version papier conservée par l’autorité d’approbation est déterminante.
+Si la version numérique d’un règlement de construction, d’un plan de zones ou
+d’un plan de quartier et sa version papier ne concordent pas, la version papier
+conservée par l’autorité d’approbation est déterminante. *
 Art. 121
 2 Plans de quartier cantonaux
 1
@@ -3712,7 +3710,7 @@ modifié
 modifié
 modifié
 modifié
-titre modifié
+modifié
 
 1985 d 106 | f 112
 1987 d 81 | f 83
@@ -3902,7 +3900,7 @@ Art. 102
 Art. 103
 Art. 108a
 
-modifié
+titre modifié
 introduit
 introduit
 introduit
@@ -4148,12 +4146,12 @@ modifié
 titre modifié
 titre modifié
 modifié
-titre modifié
 modifié
 titre modifié
 modifié
-modifié
 titre modifié
+titre modifié
+modifié
 introduit
 titre modifié
 titre modifié
@@ -4169,8 +4167,8 @@ introduit
 modifié
 modifié
 abrogé
-titre modifié
 modifié
+titre modifié
 modifié
 modifié
 modifié
@@ -4963,6 +4961,9 @@ Décision
 07.05.2014
 18.06.2014
 02.07.2014
+11.11.2015
+11.11.2015
+11.11.2015
 
 721.1
 Entrée en
@@ -4992,6 +4993,9 @@ vigueur
 01.08.2014
 01.01.2015
 01.08.2014
+01.01.2016
+01.01.2016
+01.01.2016
 
 Elément
 
@@ -5024,6 +5028,9 @@ Art. 54b
 Art. 54c
 Art. 89 al. 3
 Art. 49 al. 2
+Art. 120a al. 1
+Art. 120a al. 2
+Art. 120a al. 3
 
 modifié
 modifié
@@ -5049,6 +5056,9 @@ modifié
 introduit
 introduit
 introduit
+modifié
+abrogé
+abrogé
 modifié
 
 11-55
@@ -5076,6 +5086,9 @@ modifié
 14-48
 14-65
 14-65
+15-95
+15-95
+15-95
 
 70
 
@@ -5237,10 +5250,10 @@ modifié
 modifié
 modifié
 abrogé
-modifié
 titre modifié
 modifié
 titre modifié
+modifié
 introduit
 modifié
 modifié
@@ -5706,20 +5719,20 @@ modifié
 modifié
 modifié
 modifié
-titre modifié
 modifié
 titre modifié
-modifié
-modifié
-modifié
 modifié
 titre modifié
 modifié
 modifié
 modifié
-modifié
 titre modifié
 modifié
+modifié
+modifié
+modifié
+modifié
+titre modifié
 modifié
 modifié
 modifié
@@ -6293,6 +6306,9 @@ Art. 120 al. 4
 Art. 120 al. 4
 Art. 120 al. 4
 Art. 120a
+Art. 120a al. 1
+Art. 120a al. 2
+Art. 120a al. 3
 Art. 121 al. 1
 Art. 121 al. 3
 Art. 121 al. 3
@@ -6307,9 +6323,6 @@ Art. 121a al. 3
 Art. 122 al. 3
 Art. 122 al. 3
 Art. 122 al. 4
-Art. 122 al. 5
-Art. 122 al. 6
-Art. 122a
 
 25.05.2005
 24.10.2007
@@ -6338,6 +6351,9 @@ Art. 122a
 29.10.2008
 14.10.2009
 24.06.2009
+11.11.2015
+11.11.2015
+11.11.2015
 10.11.1993
 02.12.1992
 10.11.1993
@@ -6352,9 +6368,6 @@ Art. 122a
 10.11.1993
 26.10.1994
 25.05.2005
-24.10.2007
-18.09.2013
-26.10.1994
 
 Entrée en
 vigueur
@@ -6385,6 +6398,9 @@ vigueur
 01.01.2009
 01.01.2010
 01.09.2009
+01.01.2016
+01.01.2016
+01.01.2016
 01.01.1994
 31.12.1992
 01.01.1994
@@ -6399,9 +6415,6 @@ vigueur
 01.01.1994
 01.01.1995
 01.08.2005
-01.01.2008
-01.01.2014
-01.01.1995
 
 Modification
 
@@ -6434,6 +6447,9 @@ modifié
 modifié
 modifié
 introduit
+abrogé
+abrogé
+modifié
 modifié
 modifié
 modifié
@@ -6448,9 +6464,6 @@ modifié
 modifié
 modifié
 modifié
-introduit
-introduit
-introduit
 
 05-59
 07-119
@@ -6479,6 +6492,9 @@ introduit
 08-122
 09-119
 09-71
+15-95
+15-95
+15-95
 1993 d 682 | f 725
 1992 d 440 | f 461
 1993 d 682 | f 725
@@ -6493,9 +6509,6 @@ introduit
 1993 d 682 | f 725
 94-127
 05-59
-07-119
-13-80
-94-127
 
 76
 
@@ -6505,6 +6518,9 @@ Elément
 
 Décision
 
+Art. 122 al. 5
+Art. 122 al. 6
+Art. 122a
 Art. 122a
 Art. 122a al. 1
 Art. 122b
@@ -6531,6 +6547,9 @@ Art. T5-1
 Titre T6
 Art. T6-1
 
+24.10.2007
+18.09.2013
+26.10.1994
 10.06.1998
 24.06.2009
 26.10.1994
@@ -6559,6 +6578,9 @@ Art. T6-1
 
 Entrée en
 vigueur
+01.01.2008
+01.01.2014
+01.01.1995
 01.09.1998
 01.09.2009
 01.01.1995
@@ -6589,6 +6611,9 @@ Modification
 
 Référence ROB
 
+introduit
+introduit
+introduit
 modifié
 introduit
 introduit
@@ -6615,6 +6640,9 @@ introduit
 introduit
 introduit
 
+07-119
+13-80
+94-127
 98-41
 09-71
 94-127

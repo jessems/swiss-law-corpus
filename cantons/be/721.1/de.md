@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "721.1"
 title: "Bauverordnung"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/108421/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/108425/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20417"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 721.1
 
 Bauverordnung (BauV)
-vom 06.03.1985 (Stand 01.01.2015)
+vom 06.03.1985 (Stand 01.01.2016)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 144 des Baugesetzes vom 9. Juni 1985 (BauG 1)), Artikel 54
@@ -2639,17 +2639,15 @@ ein Bericht des Gemeinderates über die unerledigten Einsprachen mit begründete
 Das Regierungsstatthalteramt gibt dem Amt für Gemeinden und Raumordnung von Beschwerden Kenntnis, die gegen die zur Genehmigung eingereichten Vorschriften und Pläne erhoben worden sind. *
 Art. 120a * 1.4 Digitale Zonenpläne, Datenmodell
 1
-Bei einer Gesamtrevision ihrer baurechtlichen Grundordnung und bei Teilrevisionen, welche den Umfang des Baugebietes neu festlegen, müssen die
-Gemeinden den Zonenplan auch in digitalisierter Form zur Genehmigung einreichen.
+…*
 2
 
-Der Regierungsrat legt das anzuwendende Datenmodell durch Beschluss fest.
+…*
 
 3
 
-Stimmen die digitalen Daten und die Papierfassung eines Zonenplans nicht
-überein, gilt die bei der Genehmigungsbehörde aufbewahrte Papierfassung als
-massgebend.
+Stimmen die digitalen Daten und die Papierfassung eines Baureglements, eines Zonenplans oder einer Überbauungsordnung nicht überein, so gilt die bei
+der Genehmigungsbehörde aufbewahrte Papierfassung als massgebend. *
 Art. 121
 2 Kantonale Überbauungsordnungen
 1
@@ -2660,11 +2658,6 @@ nach Artikel 58 des Baugesetzes durch. *
 Es legt die aufgrund des Mitwirkungsverfahrens bereinigten Entwürfe für
 kantonale Überbauungsordnungen in den Gemeinden des berührten Gebietes
 öffentlich auf und führt die Einspracheverhandlungen durch.
-
-53
-
-721.1
-
 3
 
 Die Justiz-, Gemeinde- und Kirchendirektion beschliesst die Überbauungsordnung. In ihrem Beschluss setzt sie sich mit den unerledigten Einsprachen auseinander. *
@@ -2672,7 +2665,10 @@ Die Justiz-, Gemeinde- und Kirchendirektion beschliesst die Überbauungsordnung.
 
 …*
 
+53
 5
+
+721.1
 
 …*
 
@@ -2711,15 +2707,15 @@ Vor dem Beschluss ist den davon betroffenen Grundeigentümern, soweit sie
 der Änderung nicht unterschriftlich zugestimmt haben, mit eingeschriebenem
 Brief eine Frist von wenigstens zehn Tagen zur Einreichung einer Einsprache
 anzusetzen.
+3
+
+Die abgeänderten Vorschriften und Pläne sind dem Amt für Gemeinden und
+Raumordnung in der mit ihm abgesprochenen Anzahl Exemplaren zur Genehmigung und zum Entscheid über die unerledigten Einsprachen zuzustellen. *
 
 54
 
 721.1
 
-3
-
-Die abgeänderten Vorschriften und Pläne sind dem Amt für Gemeinden und
-Raumordnung in der mit ihm abgesprochenen Anzahl Exemplaren zur Genehmigung und zum Entscheid über die unerledigten Einsprachen zuzustellen. *
 4
 
 Für die geringfügige Änderung von kantonalen Überbauungsordnungen gelten
@@ -3145,8 +3141,8 @@ geändert
 geändert
 geändert
 geändert
-Titel geändert
 geändert
+Titel geändert
 
 BAG-Fundstelle
 1985 d 106 | f 112
@@ -3581,12 +3577,12 @@ geändert
 Titel geändert
 Titel geändert
 geändert
-Titel geändert
 geändert
 Titel geändert
 geändert
-geändert
 Titel geändert
+Titel geändert
+geändert
 eingefügt
 Titel geändert
 Titel geändert
@@ -3602,8 +3598,8 @@ eingefügt
 geändert
 geändert
 aufgehoben
-Titel geändert
 geändert
+Titel geändert
 geändert
 geändert
 geändert
@@ -4406,6 +4402,9 @@ Beschluss
 07.05.2014
 18.06.2014
 02.07.2014
+11.11.2015
+11.11.2015
+11.11.2015
 
 721.1
 Inkrafttreten
@@ -4432,6 +4431,9 @@ Inkrafttreten
 01.08.2014
 01.01.2015
 01.08.2014
+01.01.2016
+01.01.2016
+01.01.2016
 
 Element
 Art. 53 Abs. 1
@@ -4457,6 +4459,9 @@ Art. 54b
 Art. 54c
 Art. 89 Abs. 3
 Art. 49 Abs. 2
+Art. 120a Abs. 1
+Art. 120a Abs. 2
+Art. 120a Abs. 3
 
 Änderung
 geändert
@@ -4481,6 +4486,9 @@ geändert
 eingefügt
 eingefügt
 eingefügt
+geändert
+aufgehoben
+aufgehoben
 geändert
 
 BAG-Fundstelle
@@ -4507,6 +4515,9 @@ BAG-Fundstelle
 14-48
 14-65
 14-65
+15-95
+15-95
+15-95
 
 67
 
@@ -4665,10 +4676,10 @@ geändert
 geändert
 geändert
 aufgehoben
-geändert
 Titel geändert
 geändert
 Titel geändert
+geändert
 eingefügt
 geändert
 geändert
@@ -5084,10 +5095,10 @@ geändert
 geändert
 geändert
 geändert
-Titel geändert
 geändert
 Titel geändert
 geändert
+Titel geändert
 geändert
 geändert
 geändert
@@ -5169,8 +5180,8 @@ geändert
 
 geändert
 geändert
-Titel geändert
 geändert
+Titel geändert
 geändert
 geändert
 geändert
@@ -5707,6 +5718,9 @@ Art. 120 Abs. 4
 Art. 120 Abs. 4
 Art. 120 Abs. 4
 Art. 120a
+Art. 120a Abs. 1
+Art. 120a Abs. 2
+Art. 120a Abs. 3
 Art. 121 Abs. 1
 Art. 121 Abs. 3
 Art. 121 Abs. 3
@@ -5725,9 +5739,6 @@ Art. 122 Abs. 5
 Art. 122 Abs. 6
 Art. 122a
 Art. 122a
-Art. 122a Abs. 1
-Art. 122b
-Art. 122b Abs. 1
 
 721.1
 Beschluss
@@ -5755,6 +5766,9 @@ Beschluss
 29.10.2008
 14.10.2009
 24.06.2009
+11.11.2015
+11.11.2015
+11.11.2015
 10.11.1993
 02.12.1992
 10.11.1993
@@ -5773,9 +5787,6 @@ Beschluss
 18.09.2013
 26.10.1994
 10.06.1998
-24.06.2009
-26.10.1994
-25.05.2005
 
 Inkrafttreten
 01.01.2008
@@ -5802,6 +5813,9 @@ Inkrafttreten
 01.01.2009
 01.01.2010
 01.09.2009
+01.01.2016
+01.01.2016
+01.01.2016
 01.01.1994
 31.12.1992
 01.01.1994
@@ -5820,9 +5834,6 @@ Inkrafttreten
 01.01.2014
 01.01.1995
 01.09.1998
-01.09.2009
-01.01.1995
-01.08.2005
 
 Änderung
 geändert
@@ -5849,6 +5860,9 @@ geändert
 geändert
 geändert
 eingefügt
+aufgehoben
+aufgehoben
+geändert
 geändert
 geändert
 geändert
@@ -5864,9 +5878,6 @@ geändert
 geändert
 geändert
 eingefügt
-eingefügt
-eingefügt
-geändert
 eingefügt
 eingefügt
 geändert
@@ -5896,6 +5907,9 @@ BAG-Fundstelle
 08-122
 09-119
 09-71
+15-95
+15-95
+15-95
 1993 d 682 | f 725
 1992 d 440 | f 461
 1993 d 682 | f 725
@@ -5914,12 +5928,12 @@ BAG-Fundstelle
 13-80
 94-127
 98-41
-09-71
-94-127
-05-59
 
 73
 Element
+Art. 122a Abs. 1
+Art. 122b
+Art. 122b Abs. 1
 Art. 122b Abs. 1
 Art. 122b Abs. 1,
 b
@@ -5947,17 +5961,29 @@ Art. T6-1
 721.1
 Beschluss
 24.06.2009
+26.10.1994
+25.05.2005
+24.06.2009
 25.05.2005
 
 Inkrafttreten
 01.09.2009
+01.01.1995
+01.08.2005
+01.09.2009
 01.08.2005
 
 Änderung
+eingefügt
+eingefügt
+geändert
 geändert
 geändert
 
 BAG-Fundstelle
+09-71
+94-127
+05-59
 09-71
 05-59
 
