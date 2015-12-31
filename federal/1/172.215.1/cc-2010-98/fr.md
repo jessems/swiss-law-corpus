@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/98"
 title: "Ordonnance du 17 février 2010 sur l'organisation du Département fédéral des finances (Org DFF)"
 short: "Org DFF"
 lang: "fr"
-version: "2015-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/98/20150301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2010-98-20150301-fr-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/98/20160101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2010-98-20160101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordonnance
 sur l’organisation du Département fédéral des finances
 (Org DFF)
-du 17 février 2010 (Etat le 1er mars 2015)
+du 17 février 2010 (Etat le 1er janvier 2016)
 
 Le Conseil fédéral suisse,
 vu les art. 43, al. 2, et 47, al. 2, de la loi fédérale du 21 mars 1997 sur l’organisation
@@ -434,17 +434,14 @@ e.
 elle représente la Confédération en vue de recouvrer des créances contestées
 ou de repousser des prétentions pécuniaires infondées;
 
-f.
-
-elle coordonne la gestion des risques et des assurances de la Confédération;
-
+f.24 elle coordonne la gestion des risques et assure la gestion centralisée des
+assurances de la Confédération;
 g.
-
-elle entretient au nom de la Confédération des relations avec la BNS dans les
-domaines ne relevant pas de la compétence du SFI.
 
 Art. 9
 
+elle entretient au nom de la Confédération des relations avec la BNS dans les
+domaines ne relevant pas de la compétence du SFI.
 Dispositions particulières
 
 1 L’AFF assume les tâches particulières suivantes:
@@ -463,13 +460,20 @@ elle établit les statistiques financières des administrations publiques;
 
 d.
 
-elle gère le Centre de services en matière de finances du DFF.
+elle gère le Centre de services en matière de finances du DFF;
 
+e.25 elle donne l’approbation du DFF nécessaire à la conclusion des contrats
+d’assurance.
 2 L’AFF définit les modalités de la gestion budgétaire, de la comptabilité et des
 
 paiements de l’administration fédérale. Elle édicte les directives requises en la
 matière.
-3 Les unités suivantes sont subordonnées à l’AFF:24
+3 Les unités suivantes sont subordonnées à l’AFF:26
+
+23
+24
+25
+26
 
 a.
 
@@ -491,19 +495,12 @@ l’Office AI pour les assurés résidant à l’étranger;
 e.
 
 la Monnaie fédérale (Swissmint).
-
-4 Les unités mentionnées à l’al. 3 sont gérées selon les principes de la gestion par
-
-mandat de prestations et enveloppe budgétaire (GMEB).25
-
-23
-24
-25
-
 Nouvelle teneur selon le ch. I de l’O du 17 août 2011, en vigueur depuis le 1er sept. 2011
 (RO 2011 3787).
-Nouvelle teneur selon le ch. I de l’O du 17 août 2011, en vigueur depuis le 1er sept. 2011
-(RO 2011 3787).
+Nouvelle teneur selon le ch. I de l’O du 1er juil. 2015, en vigueur depuis le 1er janv. 2016
+(RO 2015 2241).
+Introduite par le ch. I de l’O du 1er juil. 2015, en vigueur depuis le 1er janv. 2016
+(RO 2015 2241).
 Nouvelle teneur selon le ch. I de l’O du 17 août 2011, en vigueur depuis le 1er sept. 2011
 (RO 2011 3787).
 
@@ -512,6 +509,8 @@ Nouvelle teneur selon le ch. I de l’O du 17 août 2011, en vigueur depuis le 1
 172.215.1
 
 Conseil fédéral et administration fédérale
+
+4 ...27
 
 Section 4
 
@@ -533,15 +532,17 @@ b.
 il assure l’utilisation efficace et économique des ressources financières et
 humaines;
 
-c.26 il encourage au sein de l’administration fédérale l’égalité entre hommes et
+c.28 il encourage au sein de l’administration fédérale l’égalité entre hommes et
 femmes;
-d.27 …
-e.28 il assure une formation et un perfectionnement du personnel adaptés aux besoins et axés sur la pratique, à l’exception de la formation spécialisée.
+d.29 …
+e.30 il assure une formation et un perfectionnement du personnel adaptés aux besoins et axés sur la pratique, à l’exception de la formation spécialisée.
 2 Dans ce cadre, l’OFPER exerce en particulier les fonctions suivantes:
 
-26
 27
+
 28
+29
+30
 
 8
 
@@ -575,11 +576,8 @@ f.
 
 il informe les employés de l’administration fédérale sur les questions relatives au personnel;
 
-g.
-
-il coordonne et évalue les dispositions de droit du personnel et de droit de la
-prévoyance qui s’appliquent aux unités administratives autonomes.
-
+Abrogé par le ch. 2 de l’annexe à l’O du 14 oct. 2015 (Optimisation du nouveau modèle
+comptable de la Confédération et nouveau modèle de gestion de l’administration fédérale), avec effet au le 1er janv. 2016 (RO 2016 4019).
 Nouvelle teneur selon le ch. II 3 de l’annexe à l’O du 4 juin 2010 sur les langues, en
 vigueur depuis le 1er juil. 2010 (RO 2010 2653).
 Abrogée par le ch. II 2 de l’O du 27 août 2014, avec effet au 1er oct. 2014
@@ -589,9 +587,14 @@ depuis le 1er juil. 2010 (RO 2010 2653).
 
 Organisation du DFF. O
 
-Art. 11
+g.
 
 172.215.1
+
+il coordonne et évalue les dispositions de droit du personnel et de droit de la
+prévoyance qui s’appliquent aux unités administratives autonomes.
+
+Art. 11
 
 Dispositions particulières
 
@@ -651,25 +654,21 @@ b.
 elle assure, en collaboration avec les cantons, l’harmonisation formelle des
 impôts directs de la Confédération, des cantons et des communes;
 
-c.29 elle informe sur les questions fiscales nationales et, en concertation avec le
+c.31 elle informe sur les questions fiscales nationales et, en concertation avec le
 SFI, sur les questions de mise en œuvre du droit fiscal international;
 d.
 
 elle contribue à un climat fiscal favorable et au développement du système
 fiscal.
 
-Art. 1330
+Art. 1332
 
 Tâches particulières
 
 L’AFC assume les tâches particulières suivantes:
-a.
 
-29
-30
-
-elle soutient le SFI dans la négociation de traités internationaux concernant
-la fiscalité et applique ces traités; elle coordonne avec le SFI les contacts nécessaires;
+31
+32
 
 Nouvelle teneur selon le ch. I de l’O du 17 août 2011, en vigueur depuis le 1er sept. 2011
 (RO 2011 3787).
@@ -681,6 +680,11 @@ Nouvelle teneur selon le ch. I de l’O du 17 août 2011, en vigueur depuis le 1
 172.215.1
 
 Conseil fédéral et administration fédérale
+
+a.
+
+elle soutient le SFI dans la négociation de traités internationaux concernant
+la fiscalité et applique ces traités; elle coordonne avec le SFI les contacts nécessaires;
 
 b.
 
@@ -754,19 +758,20 @@ Art. 15
 Tâches particulières
 
 L’AFD assume les tâches particulières suivantes:
-a.
 
 10
+
+Organisation du DFF. O
+
+172.215.1
+
+a.
 
 elle négocie, en concertation avec le SFI et conformément à ses directives,
 des traités internationaux portant sur des questions de technique douanière,
 pour autant qu’il ne s’agisse pas de questions de politique économique extérieure relevant du SECO, et les fait appliquer;
 
-Organisation du DFF. O
-
 b.
-
-172.215.1
 
 elle représente, en concertation avec le SFI et le SECO et conformément à
 leurs directives, la Suisse au sein d’organisations et d’organes internationaux
@@ -826,6 +831,11 @@ l’administration fédérale;
 g.
 
 il assure les services de communication vocale et de transmission des données au sein de l’administration fédérale ainsi que la connexion de cette dernière à Internet;
+11
+
+172.215.1
+
+Conseil fédéral et administration fédérale
 
 h.
 
@@ -835,19 +845,15 @@ l’informatique;
 i.
 
 il collabore avec des organisations actives dans la fourniture de services informatiques et représente la Confédération au sein de ces organisations.
-11
 
-172.215.1
 Art. 18
-
-Conseil fédéral et administration fédérale
 
 Dispositions particulières
 
-1 L’OFIT est géré selon les principes de la GMEB.
-2 Il facture ses services à ses clients et veille à garantir la transparence des coûts vis-
+1 ...33
+2 L’OFIT facture ses services à ses clients et veille à garantir la transparence des
 
-à-vis du DFF.
+coûts vis-à-vis du DFF.34
 3 Il fournit des prestations interdépartementales conformément aux directives du CI.
 4 Il peut également proposer ses prestations à d’autres services fédéraux, ainsi qu’à
 
@@ -867,7 +873,7 @@ suivants:
 a.
 
 en application de l’art. 6 de l’ordonnance du 5 décembre 2008 concernant la
-gestion de l’immobilier et la logistique de la Confédération (OILC)31, il assure la mise à disposition de locaux, en particulier pour:
+gestion de l’immobilier et la logistique de la Confédération (OILC)35, il assure la mise à disposition de locaux, en particulier pour:
 1. l’administration fédérale,
 2. l’Assemblée fédérale et les Services du Parlement,
 3. les tribunaux fédéraux,
@@ -883,13 +889,27 @@ processus de logistique, il couvre les besoins:
 
 2 Dans ce cadre, l’OFCL exerce en particulier les fonctions suivantes:
 
-31
+a.
+
+33
+
+34
+
+35
 
 12
 
-a.
-
 il assure une gestion globale de l’immobilier;
+
+Abrogé par le ch. 2 de l’annexe à l’O du 14 oct. 2015 (Optimisation du nouveau modèle
+comptable de la Confédération et nouveau modèle de gestion de l’administration fédérale), avec effet au 1er janv. 2016 (RO 2016 4019).
+Nouvelle teneur selon le ch. 2 de l’annexe à l’O du 14 oct. 2015 (Optimisation du nouveau modèle comptable de la Confédération et nouveau modèle de gestion de
+l’administration fédérale), en vigueur depuis le 1er janv. 2016 (RO 2016 4019).
+RS 172.010.21
+
+Organisation du DFF. O
+
+172.215.1
 
 b.
 
@@ -904,13 +924,7 @@ d.
 
 il assure le conditionnement et l’édition de données de la Confédération.
 
-RS 172.010.21
-
-Organisation du DFF. O
-
 Art. 20
-
-172.215.1
 
 Dispositions particulières
 
@@ -926,16 +940,16 @@ b.
 il dirige la Commission des achats de la Confédération (CA) et assure son
 secrétariat;
 
-c.32 il dirige le Centre de compétence des marchés publics;
+c.36 il dirige le Centre de compétence des marchés publics;
 d.
 
-il est l’autorité d’exécution de la Confédération conformément à l’ordonnance du 27 novembre 2000 sur les produits de construction33 et dirige le secrétariat de la commission des produits de construction.
+il est l’autorité d’exécution de la Confédération conformément à l’ordonnance du 27 novembre 2000 sur les produits de construction37 et dirige le secrétariat de la commission des produits de construction.
 
 2 Il peut également proposer ses prestations à des tiers aux conditions de la législa-
 
 tion sur les finances de la Confédération.
 
-Section 934
+Section 938
 
 Unité de pilotage informatique de la Confédération
 
@@ -945,6 +959,10 @@ Art. 20a
 l’art. 7, al. 2, OLOGA.
 2 Elle est dirigée par le délégué au pilotage informatique.
 3 Elle poursuit les buts suivants:
+
+36
+37
+38
 
 a.
 
@@ -957,7 +975,19 @@ encourager, grâce au recours aux technologies de l’information et de la
 communication par les gouvernements et les administrations publiques de
 toute la Suisse, une administration efficace, proche des citoyens et des milieux économiques;
 
+Nouvelle teneur selon le ch. I de l’O du 17 août 2011, en vigueur depuis le 1er sept. 2011
+(RO 2011 3787).
+RS 933.01
+Introduite par le ch. I de l’O du 17 août 2011 (RO 2011 3787). Nouvelle teneur selon le
+ch. 3 de l’annexe à l’O du 9 déc. 2011 sur l’informatique dans l’administration fédérale,
+en vigueur depuis le 1er janv. 2012 (RO 2011 6093).
+
+13
+
+172.215.1
 c.
+
+Conseil fédéral et administration fédérale
 
 favoriser l’exploitation sûre d’infrastructures informatiques importantes en
 Suisse.
@@ -965,27 +995,7 @@ Suisse.
 4 Dans la poursuite de ses objectifs, l’UPIC assume en particulier les tâches et les
 
 fonctions énumérées dans l’ordonnance du 9 décembre 2011 sur l’informatique dans
-l’administration fédérale35.
-
-32
-33
-34
-
-35
-
-Nouvelle teneur selon le ch. I de l’O du 17 août 2011, en vigueur depuis le 1er sept. 2011
-(RO 2011 3787).
-RS 933.01
-Introduite par le ch. I de l’O du 17 août 2011 (RO 2011 3787). Nouvelle teneur selon le
-ch. 3 de l’annexe à l’O du 9 déc. 2011 sur l’informatique dans l’administration fédérale,
-en vigueur depuis le 1er janv. 2012 (RO 2011 6093).
-RS 172.010.58
-
-13
-
-172.215.1
-
-Conseil fédéral et administration fédérale
+l’administration fédérale39.
 
 Chapitre 3
 Section 1
@@ -1031,7 +1041,7 @@ d.
 
 elle achète, stocke et vend de l’alcool à haut degré;
 
-e.36 …
+e.40 …
 Art. 22
 
 Dispositions particulières
@@ -1051,8 +1061,22 @@ elle verse la dîme de l’alcool aux cantons à des fins de prévention.
 2 Dans le domaine du commerce de l’alcool à haut degré, elle gère le centre de profit
 
 «Alcosuisse».
+3 Elle est rattachée administrativement à l’AFD.41
+
+39
+40
+
+14
+
+RS 172.010.58
+Abrogée par le ch. II 1 de l’O du 31 août 2011, avec effet au 1er nov. 2011
+(RO 2011 4325).
+
+Organisation du DFF. O
 
 Section 2
+
+172.215.1
 
 Autorité fédérale de surveillance des marchés financiers
 
@@ -1063,29 +1087,16 @@ marchés financiers.
 2 Son
 
 rôle, ses tâches, ses compétences et son organisation sont régis par la
-FINMA37.
-
-36
-37
-
-14
-
-Abrogée par le ch. II 1 de l’O du 31 août 2011, avec effet au 1er nov. 2011
-(RO 2011 4325).
-RS 956.1
-
-Organisation du DFF. O
+FINMA42.
 
 Section 3
-
-172.215.1
 
 Caisse fédérale de pensions PUBLICA
 
 Art. 24
 1 La Caisse fédérale de pensions PUBLICA gère la prévoyance sociale des em-
 
-ployeurs visés à l’art. 4 de la loi du 20 décembre 2006 relative à PUBLICA38;
+ployeurs visés à l’art. 4 de la loi du 20 décembre 2006 relative à PUBLICA43;
 2 Son rôle, ses tâches, ses compétences et son organisation sont régis par la loi
 
 relative à PUBLICA.
@@ -1124,6 +1135,21 @@ Avis à l’intention du Conseil fédéral
 Dans le cadre de la procédure de co-rapport, le CDF peut émettre de lui-même des
 avis à l’intention du Conseil fédéral.
 
+41
+42
+43
+
+Introduit par le ch. I de l’O du 1er juil. 2015, en vigueur depuis le 1er janv. 2016
+(RO 2015 2241).
+RS 956.1
+RS 172.222.1
+
+15
+
+172.215.1
+
+Conseil fédéral et administration fédérale
+
 Chapitre 4
 
 Dispositions finales
@@ -1138,20 +1164,8 @@ Art. 28
 Abrogation du droit en vigueur
 
 L’ordonnance du 11 décembre 2000 sur l’organisation du Département fédéral des
-finances39 est abrogée.
-38
-39
-
-RS 172.222.1
-[RO 2001 267, 2003 1801 art. 19 2122 3687 annexe ch. II 1, 2007 1409, 2008 2181 ch. II
-1 5363 annexe ch. 2]
-
-15
-
-172.215.1
+finances44 est abrogée.
 Art. 29
-
-Conseil fédéral et administration fédérale
 
 Modification du droit en vigueur
 
@@ -1162,7 +1176,12 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er mars 2010.
 
+44
+
 16
+
+[RO 2001 267, 2003 1801 art. 19 2122 3687 annexe ch. II 1, 2007 1409, 2008 2181 ch. II
+1 5363 annexe ch. 2]
 
 Organisation du DFF. O
 
@@ -1171,9 +1190,9 @@ Annexe
 (art. 29)
 
 Modification du droit en vigueur
-…40
+…45
 
-40
+45
 
 Les mod. peuvent être consultées au RO 2010 635.
 
