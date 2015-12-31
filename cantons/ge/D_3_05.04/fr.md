@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 3 05.04"
 title: "Règlement d’application de diverses dispositions de la loi générale sur les contributions publiques"
 lang: "fr"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/177275/fr"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/177276/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31586"
 format: "pdf"
 ---
@@ -291,49 +291,49 @@ verser à d’autres communes, où ils réalisent un revenu ou ont de la fortune
 total des impôts personnes physiques qu’elle a encaissé au cours du dernier exercice connu, et pour autant que le taux de ses centimes additionnels ait été supérieur au taux moyen
 pondéré des centimes de toutes les communes.
 2 Le taux de la part privilégiée est augmenté de 10% si cet excédent a été supérieur à 25% dudit total.
-Art. 11C(237) Taux de la part privilégiée
-La part privilégiée de chaque commune, qui ne peut être abaissée de plus de 5 points d'une année à l'autre, est la suivante pour l'année 2015 :
+Art. 11C(239) Taux de la part privilégiée
+La part privilégiée de chaque commune, qui ne peut être abaissée de plus de 5 points d'une année à l'autre, est la suivante pour l'année 2016 :
 1. Aire-la-Ville
 
 80% 24. Gy
 
-68%
+74%
 
 2. Anières
 
-25% 25. Hermance
+20% 25. Hermance
 
-53%
+64%
 
 3. Avully
 
 80% 26. Jussy
 
-47%
+50%
 
 4. Avusy
 
 80% 27. Laconnex
 
-63%
+59%
 
 5. Bardonnex
 
-77% 28. Lancy
+78% 28. Lancy
 
-55%
+57%
 
 6. Bellevue
 
-45% 29. Meinier
+40% 29. Meinier
 
-69%
+76%
 
 7. Bernex
 
 80% 30. Meyrin
 
-38%
+42%
 
 8. Carouge
 
@@ -345,33 +345,33 @@ La part privilégiée de chaque commune, qui ne peut être abaissée de plus de 
 
 80% 32. Perly-Certoux
 
-55%
+54%
 
 10. Céligny
 
-28% 33. Plan-les-Ouates
+27% 33. Plan-les-Ouates
 
 20%
 
 11. Chancy
 
-80% 34. Pregny-Chambésy 26%
+80% 34. Pregny-Chambésy 27%
 
 12. Chêne-Bougeries 25% 35. Presinge
 
-36%
+31%
 
 13. Chêne-Bourg
 
-72% 36. Puplinge
+75% 36. Puplinge
 
-79%
+77%
 
 14. Choulex
 
-58% 37. Russin
+53% 37. Russin
 
-63%
+58%
 
 15. Collex-Bossy
 
@@ -387,17 +387,17 @@ La part privilégiée de chaque commune, qui ne peut être abaissée de plus de 
 
 20% 40. Thônex
 
-54%
+59%
 
 18. Confignon
 
 80% 41. Troinex
 
-68%
+63%
 
 19. Corsier
 
-28% 42. Vandœuvres
+29% 42. Vandœuvres
 
 20%
 
@@ -409,7 +409,7 @@ La part privilégiée de chaque commune, qui ne peut être abaissée de plus de 
 
 21. Genève
 
-27% 44. Versoix
+28% 44. Versoix
 
 79%
 
@@ -417,33 +417,29 @@ La part privilégiée de chaque commune, qui ne peut être abaissée de plus de 
 
 20% 45. Veyrier
 
-42%
+46%
 
-23. Grand-Saconnex 42%
+23. Grand-Saconnex 45%
 
-Art. 12(237) Péréquation centimes additionnels 2015
-Le nombre de centimes additionnels à percevoir en 2015 au profit du fonds de péréquation financière intercommunale est de 43,5. Une part, égale à 20% de l'impôt cantonal sur le
+Art. 12(239) Péréquation centimes additionnels 2016
+Le nombre de centimes additionnels à percevoir en 2016 au profit du fonds de péréquation financière intercommunale est de 43,5. Une part, égale à 20% de l'impôt cantonal sur le
 bénéfice et le capital des personnes morales, leur sert de base d'application.
 
 Chapitre II(26) Taxe professionnelle communale
 Art. 12A(26) Coefficients applicables au chiffre des affaires
 1 Les coefficients sur le chiffre des affaires sont les suivants :
 N°
-1.
 
 Groupes professionnels
-a) location de locaux meublés, sous-location et affermage de locaux (meublés et non meublés)
-b) (203)
 
-Chiffre des affaires (‰)
-
-4,9(221)
-
-c) location, sous-location et affermage d’emplacements publicitaires
-
-4,9(221)
-
+1. Location de locaux meublés et d'emplacements publicitaires, sous-location et affermage de locaux (meublés et non meublés) et d'emplacements
+publicitaires
 2. (213)
+
+Chiffre des affaires
+(‰)
+3,6(240)
+
 3. Agences de voyages
 a) s/commissions
 
@@ -493,11 +489,15 @@ b) parkings
 
 15. Banques, sociétés financières, gérants de fortune, bureaux de change, intermédiaires et conseillers en investissements et en placements financiers
 a) s/intérêts actifs
-1,6
+
+3,0
+
 b) s/commissions et autres produits
+
+4,1(240)
+
 16. Bars, dancings et discothèques
 
-6,0(238)
 0,6(235)
 
 17. (235)
@@ -505,7 +505,7 @@ b) s/commissions et autres produits
 19. (142)
 20. Blanchisseries, teintureries et salons-lavoirs
 
-0,7(221)
+0,6(240)
 
 21. (142)
 22. Broderie, mercerie, tissus
@@ -535,38 +535,38 @@ c) gain sur transfert de personnes physiques
 31. Transports locaux
 a) camionnages, déménagements
 
-0,6(221)
+0,9
 
 b) taxis et transports de personnes
 
-0,8(221)
+0,7
 
 c) ambulances
 
-0,9(221)
+0,5(240)
 
 32. Caoutchouc, matière plastique (fabrication et commerce de gros)
 
-0,8(221)
+0,4(240)
 
 33. (108)
 34. Carrosseries
 
-0,7(221)
+1,1(240)
 
 35. (108)
 36. (108)
 37. Chauffage et climatisation
 38. Chaussures, maroquinerie, sellerie (réparation et vente)
+39. Chenils, pensions pour animaux, zoos
 
 0,8(235)
 1,9(235)
-
-39. Chenils, pensions pour animaux, zoos
-40. Laboratoires d’analyses
-
 0,6(235)
-1,9(227)
+
+40. Laboratoires d'analyse, instituts de radiologie
+
+1,9(240)
 
 41. (124)
 42. Cinémas
@@ -586,7 +586,7 @@ c) ambulances
 48. (108)
 49. Coutelleries, articles de ménage
 
-0,3(207)
+0,2(240)
 
 50. (235)
 51. Artisanat : bois, poterie, céramique, etc.
@@ -599,9 +599,9 @@ c) ambulances
 1,6(235)
 
 54. (108)
-55. Produits exotiques et matières premières (commerces de gros)
+55. Matières premières : commerce de gros
 
-0,2(232)
+0,1(240)
 
 56. (124)
 57. (114)
@@ -617,7 +617,7 @@ c) ambulances
 a) installation et détail, appareils électroménagers
 
 0,9(235)
-0,5(221)
+1,0(240)
 0,7(221)
 
 b) fabrication et gros
@@ -629,10 +629,10 @@ c) centrales de production
 1,7(183)
 
 64. Entrepreneurs : entreprise générale, génie civil, maçonnerie, carrelage, gypserie-peinture
-65. Entreprises de garde et de police
+65. Entreprises de sécurité
 
 0,6(235)
-0,5(221)
+0,5(240)
 
 66. Produits alimentaires
 a) vente au détail
@@ -655,7 +655,7 @@ b) gros
 1,7(235)
 0,7(235)
 0,4(221)
-0,5(221)
+0,3(240)
 
 72. (213)
 73. (221)
@@ -663,10 +663,12 @@ b) gros
 75. (108)
 76. Habillement
 a) détail
+
+2,0
+
 b) fabrication et gros
 
-2,1(221)
-0,7(221)
+0,4(240)
 
 77. (221)
 78. Horlogerie, bijouterie, orfèvrerie (détail)
@@ -674,10 +676,10 @@ b) fabrication et gros
 80. Horticulteurs, jardiniers-paysagistes, pépiniéristes
 81. Hôtels
 
-1,2(221)
+1,0(240)
 1,7(221)
 0,4(227)
-1,6(221)
+1,3(240)
 
 82. (213)
 83. (213)
@@ -731,11 +733,11 @@ b) fabrication et gros
 
 106. (108)
 107. Casinos
+108. Antiquaires, galeries de tableaux et d’objets d’art
 
 6,0(225)
-
-108. Antiquaires, galeries de tableaux et d’objets d’art
 0,9(232)
+
 109. (213)
 110. Vente d’animaux et produits y relatifs
 111. Opticiens, acousticiens
@@ -1642,6 +1644,8 @@ a. : 12A/1 (n° : 5, 9, 17, 28, 50, 52, 132)
 237. n.t. : 11C, 12
 238. n.t. : 12A/1 (n° : 15, 91, 95, 97, 99, 104, 110, 115, 117, 124, 125, 128, 131, 139, 143, 146, 154, 164);
 a. : 12A/1 (n° : 103)
+239. n.t. : 11C, 12
+240. n.t. : 12A/1 (n° : 1, 15, 20, 31, 32, 34, 40, 49, 55, 62, 65, 71, 76, 78, 81)
 
 15.02.2014 15.02.2014
 03.12.2014 01.01.2015
@@ -1650,3 +1654,6 @@ a. : 12A/1 (n° : 103)
 04.03.2013 04.03.2013
 04.12.2013 01.01.2014
 18.12.2013 01.01.2014
+
+14.10.2015 01.01.2016
+16.12.2015 01.01.2016
