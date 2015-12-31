@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "806"
 title: "Verordnung über die anderen bewilligungspflichtigen Berufe im Gesundheitswesen und über die bewilligungspflichtigen Betriebe mit solchen Berufsleuten"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/59040/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/184841/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11176"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Verordnung
 Gesundheitswesen und über die
 bewilligungspflichtigen Betriebe mit solchen
 Berufsleuten
-vom 28. April 2009 (Stand 1. Januar 2015)
+vom 28. April 2009 (Stand 1. Januar 2016)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf die §§ 16 Absatz 1, 17 Absatz 2, 20 Absätze 1c und 2, 21, 22 Absatz 1, 23
@@ -55,9 +55,9 @@ Nr. 806
 
 2
 
-Die fachlich selbständige und gewerbsmässige Ausübung der Akupunktur und nicht bewilligungspflichtiger Tätigkeiten durch Personen, die nicht Ärztinnen und Ärzte, Zahnärztinnen und -ärzte oder Tierärztinnen und -ärzte sind, richtet sich nach der Verordnung
-über die Ausübung der Akupunktur und anderer Methoden der Komplementärmedizin
-vom 16. Dezember 20083.
+Die fachlich selbständige und gewerbsmässige Ausübung der Akupunktur und nicht bewilligungspflichtiger Tätigkeiten durch Personen, die nicht Ärztinnen und Ärzte, Zahnärztinnen und -ärzte, Chiropraktorinnen und Chiropraktoren oder Tierärztinnen und
+-ärzte sind, richtet sich nach der Verordnung über die Ausübung der Akupunktur und
+anderer Methoden der Komplementärmedizin vom 16. Dezember 2008 3. *
 3
 
 Die fachlich selbständige und gewerbsmässige Ausübung der Psychotherapie durch
@@ -77,8 +77,8 @@ Die in dieser Verordnung für die anderen bewilligungspflichtigen Berufe im Gesu
 § 3
 
 Melde- und Hinweispflichten
-Eröffnung, Verlegung und Aufgabe der Praxis oder des Betriebes sind der zuständigen
-Behörde gemäss § 11 rechtzeitig zu melden.
+Aufnahme, Verlegung und Einstellung der fachlich selbständigen Tätigkeit oder des
+Betriebes sowie Namenswechsel sind der gemäss § 11 zuständigen Dienststelle umgehend zu melden. *
 1
 
 2
@@ -114,20 +114,20 @@ Nr. 806
 Angehörige ausländischer Staaten, die aufgrund staatsvertraglicher Bestimmungen
 während längstens 90 Tagen pro Kalenderjahr einen anderen bewilligungspflichtigen
 Beruf im Gesundheitswesen in der Schweiz ohne Bewilligung selbständig ausüben dürfen, müssen sich gemäss dem Verfahren melden, das im Bundesgesetz über die Meldepflicht und die Nachprüfung der Berufsqualifikationen von Dienstleistungserbringerinnen und -erbringern in reglementierten Berufen vom 14. Dezember 2012 8 festgelegt ist.
-Sie dürfen ihren Beruf erst ausüben, wenn die zuständige Dienststelle nach § 11 die Erfüllung der entsprechenden Voraussetzungen bestätigt hat. *
+Sie dürfen ihren Beruf erst ausüben, wenn die nach § 11 zuständige Dienststelle die Erfüllung der entsprechenden Voraussetzungen bestätigt hat. *
 
 § 4
 
 Anwesenheitspflicht
 Berufsleute gemäss § 11 haben in der Regel während der Öffnungszeiten der Praxis
-oder des Betriebs anwesend zu sein. Das Gesundheits- und Sozialdepartement kann darüber Weisungen erlassen.
+oder des Betriebes anwesend zu sein. Die gemäss § 11 zuständige Dienststelle kann darüber Weisungen erlassen. *
 1
 
 § 5
 
 Fortbildungspflicht
 Berufsleute gemäss § 11 haben sich entsprechend den Anforderungen ihrer Tätigkeit
-fortzubilden. Soweit nötig, kann die zuständige Behörde gemäss § 11 einen entsprechenden Nachweis verlangen.
+fortzubilden. Soweit nötig, kann die gemäss § 11 zuständige Dienststelle einen entsprechenden Nachweis verlangen. *
 1
 
 2
@@ -135,24 +135,43 @@ fortzubilden. Soweit nötig, kann die zuständige Behörde gemäss § 11 einen e
 Vorbehalten bleiben besondere Bestimmungen über die Fortbildung.
 
 § 6
-1
 
 Betriebliche Voraussetzungen
-Berufsleute gemäss § 11 müssen über geeignete Einrichtungen verfügen.
+Berufsleute gemäss § 11 müssen über die Einrichtungen verfügen, die nach den geltenden Grundsätzen ihres Berufes für die Erbringung ihrer Leistungen erforderlich sind. *
+1
 
 § 7
 
 Behandlung von Kranken und Verunfallten
-Soweit diese Verordnung nichts anderes bestimmt, dürfen Kranke und Verunfallte nur
-gemäss den ärztlichen Anordnungen behandelt werden.
+Soweit diese Verordnung nichts anderes bestimmt, dürfen kranke und verunfallte Menschen und Tiere nur gemäss den ärztlichen beziehungsweise tierärztlichen Anordnungen
+behandelt werden. *
 1
 
 § 8
 
 Aufzeichnungspflicht
 Über die berufliche Tätigkeit sind Aufzeichnungen zu machen. Diese müssen Angaben
-zur Person oder zum Tier und die Diagnose sowie den Zeitpunkt und die Art der Behandlung enthalten.
+zur Person oder zum Tier und die Diagnose sowie den Zeitpunkt und die Art der Behandlung enthalten. Die Aufzeichnungen sind in deutscher Sprache zu verfassen. *
 1
+
+2
+
+Die Dokumentation kann in schriftlicher oder elektronischer Form geführt werden. Die
+Aufzeichnungen müssen nachvollziehbar, datiert und jederzeit einsehbar sein; Änderungen müssen rückverfolgbar sein. *
+
+8
+
+SR 935.01
+
+4
+
+Nr. 806
+
+3
+
+Inhaberinnen und Inhaber einer Bewilligung sorgen dafür, dass die Dokumentationen
+auch im Fall der Aufgabe der Tätigkeit oder des Betriebes für die Patientinnen und Patienten und die Tierhalterinnen und -halter zugänglich bleiben. Dies gilt sinngemäss auch
+für den Fall ihres Todes. *
 
 § 9
 
@@ -162,19 +181,12 @@ Zur Stellvertretung ist befugt, wer die Voraussetzungen zur selbständigen Beruf
 
 2
 
-Für Entscheide im Zusammenhang mit einer Stellvertreterbewilligung sind die Behörden gemäss § 11 zuständig.
-8
-
-SR 935.01
-
-4
-
-Nr. 806
+Für Entscheide im Zusammenhang mit einer Stellvertreterbewilligung sind die Dienststellen gemäss § 11 zuständig. *
 
 § 10
 1
 
-Berufsbezeichnungen
+Berufsbezeichnungen, Titel und Bekanntmachungen *
 Zulässig sind nur die Berufsbezeichnungen, die in dieser Verordnung genannt sind.
 
 2
@@ -183,6 +195,25 @@ Unzulässig sind Berufsbezeichnungen, die nur einen Teilbereich eines in dieser 
 3
 
 Vorbehalten bleiben Berufsbezeichnungen, die nach dem Berufsbildungsrecht des Bundes zugelassen sind.
+4
+
+Akademische Titel sind so zu verwenden, wie sie verliehen wurden. Titel, die über die
+akademische Qualifikation täuschen können, dürfen nur unter Nennung des Namens
+oder des Ortes der verleihenden Hochschule oder des Herkunftsstaates verwendet werden. *
+5
+
+Bei Bekanntmachungen, insbesondere auf dem Praxisschild und im Internet, sind die
+Berufsleute mit Berufsausübungsbewilligung namentlich zu nennen. Bei Betrieben, die
+nicht den fachlich selbständigen Berufspersonen selber gehören, ist zusätzlich auch der
+Inhaber oder die Inhaberin des Betriebes anzuführen. *
+6
+
+Berufsleute nach § 11 machen nur Werbung, die objektiv ist, dem öffentlichen Bedürfnis entspricht und weder irreführend noch aufdringlich ist. Insbesondere dürfen sie nicht
+auf die Tätigkeiten eines universitären Medizinalberufes oder eines anderen bewilligungspflichtigen Berufes im Gesundheitswesen hinweisen. *
+
+Nr. 806
+
+5
 
 2 Bewilligungspflichtige Berufe und Betriebe
 2.1 Allgemeines
@@ -216,31 +247,39 @@ k.
 Pflegefachmann oder -fachfrau,
 l.
 Physiotherapeut oder -therapeutin,
-m.
-Podologe oder Podologin,
-n.
-Rettungssanitäter oder -sanitäterin.
-2
-Die Dienststelle Gesundheit und Sport ist zuständig für alle Entscheide im Zusammenhang mit der Berufsausübungsbewilligung und allenfalls der Betriebsbewilligung
-sowie für die Publikation der erteilten Bewilligungen, der Entzüge oder des anderweitigen Erlöschens von Bewilligungen gemäss § 21 des Gesundheitsgesetzes. Vorbehalten
-bleibt die Betriebsbewilligung für Organisationen der Krankenpflege und der Hilfe zu
-Hause gemäss § 36 Absatz 3.
+m. Podologe oder Podologin,
+n. * Rettungssanitäter oder -sanitäterin,
+o. * Zahntechniker oder -technikerin.
+1bis
+Eine Berufsausübungsbewilligung des Veterinärdienstes benötigt, wer die Tierphysiotherapie fachlich selbständig und gewerbsmässig ausübt. *
 1
 
-9
+1ter
 
-Gemäss Änderung der SRL Nr. 37 vom 28. Oktober 2014, in Kraft seit dem 1. Januar 2015
-(G 2014 369), wurde in den §§ 11, 12, 17, 20–24, 39 und 43 die Bezeichnung «Dienststelle Gesundheit» durch «Dienststelle Gesundheit und Sport» ersetzt.
+Die Beschäftigung von Berufsleuten gemäss den Absätzen 1 und 1 bis unter fachlicher
+Kontrolle bedarf keiner Bewilligung. Der Bewilligungsinhaber oder die Bewilligungsinhaberin sorgt für eine den Fähigkeiten des Assistenten oder der Assistentin angemessene
+fachliche Kontrolle. Er oder sie hat in der Regel anwesend zu sein. *
+2
 
-Nr. 806
-
-5
+Die zuständige Dienststelle ist verantwortlich für alle Entscheide im Zusammenhang
+mit der Berufsausübungs-, der Stellvertretungs- und allenfalls der Betriebsbewilligung
+sowie für die Publikation der erteilten Bewilligungen, der Entzüge oder des anderweitigen Erlöschens von Bewilligungen gemäss § 21 des Gesundheitsgesetzes. Vorbehalten
+bleibt die Betriebsbewilligung für Organisationen der Krankenpflege und der Hilfe zu
+Hause gemäss § 36 Absatz 3. *
 
 § 12
 1
 
+9
+
 Bewilligungsgesuch
-Das Bewilligungsgesuch ist bei der Dienststelle Gesundheit und Sport einzureichen. *
+Das Bewilligungsgesuch ist der gemäss § 11 zuständigen Dienststelle einzureichen. *
+Gemäss Änderung der SRL Nr. 37 vom 28. Oktober 2014, in Kraft seit dem 1. Januar 2015
+(G 2014 369), wurde in den §§ 11, 12, 17, 20–24, 39 und 43 die Bezeichnung «Dienststelle Gesundheit» durch «Dienststelle Gesundheit und Sport» ersetzt.
+
+6
+
+Nr. 806
 
 2
 
@@ -256,7 +295,13 @@ gleichwertige Sicherheiten,
 Ausserdem ist die Praxis- oder Betriebsadresse anzugeben.
 3
 
-Die Dienststelle Gesundheit und Sport kann weitere Unterlagen verlangen. *
+Die zuständige Dienststelle kann weitere Unterlagen verlangen, namentlich eine beglaubigte Übersetzung von nicht in deutscher Sprache abgefassten Urkunden. *
+3bis
+
+Gesuchstellerinnen und Gesuchsteller, die nicht deutscher Muttersprache sind, haben
+den Nachweis über gute Kenntnisse der deutschen Sprache zu erbringen, in der Regel in
+Form eines offiziellen Sprachdiploms mit Sprachniveau mindestens B2 gemäss dem
+Gemeinsamen Europäischen Referenzrahmen für Sprachen. *
 
 2.2 Augenoptiker oder -optikerin
 § 13
@@ -291,20 +336,20 @@ Die Bewilligungsinhaberinnen und -inhaber
 a.
 müssen Aufzeichnungen machen über die nach ärztlicher Verordnung oder eigener
 Brillenglasbestimmung angefertigten Brillen und Kontaktlinsen,
+
+Nr. 806
+
+7
+
 b.
+
 müssen eine augenärztliche Untersuchung empfehlen, wenn sie krankhafte oder
 altersbedingte Augenveränderungen vermuten,
 c.
 müssen ärztliche Rezepte befolgen,
-
-6
-
-Nr. 806
-
 d.
-e.
-
 dürfen keine Heilbehandlungen am Auge vornehmen,
+e.
 dürfen keine Arzneimittel abgeben; davon ausgenommen sind die Mittel, die üblicherweise bei der Anpassung von Kontaktlinsen abgegeben werden,
 f.
 dürfen ohne vorgängige augenärztliche Untersuchung keine erstmalige Anpassung
@@ -344,17 +389,17 @@ a.
 Zahnreinigungen und Zahnsteinentfernungen sowie lokale Fluoridierungen vorzunehmen,
 b.
 Patientinnen und Patienten über Mundhygiene und Prophylaxe zu beraten und anzuleiten,
-c.
-im Rahmen der Berufsausübung diejenigen Arzneimittel anzuwenden, die von der
-Dienststelle Gesundheit und Sport bezeichnet werden.
 1
+
+8
 
 Nr. 806
 
-7
+c.
 
+im Rahmen der Berufsausübung diejenigen Arzneimittel anzuwenden, die von der
+Dienststelle Gesundheit und Sport bezeichnet werden.
 2
-
 Dentalhygienische Leistungen, welche über den Tätigkeitsbereich von Absatz 1 hinausgehen, insbesondere paradontaltherapeutische Leistungen, dürfen vom Dentalhygieniker
 oder von der Dentalhygienikerin nur auf Verordnung eines zugelassenen Zahnarztes oder
 einer zugelassenen Zahnärztin beziehungsweise eines zugelassenen Arztes oder einer zugelassenen Ärztin erbracht werden. Solche Leistungen dürfen nur so weit gehen, als diese Behandlungen keine zahnärztlichen Fachkenntnisse voraussetzen.
@@ -401,9 +446,9 @@ anderer begründeter vorübergehender Verhinderung durch einen Drogisten oder ei
 Drogistin mit einem Fähigkeitsausweis gemäss § 18 vertreten lassen. Er oder sie hat vorgängig die Bewilligung der Dienststelle Gesundheit und Sport einzuholen. Die Bewilligung ist zu befristen. Sie kann verlängert werden.
 1
 
-8
-
 Nr. 806
+
+9
 
 2
 
@@ -427,8 +472,7 @@ c.
 eine zweijährige praktische Tätigkeit bei einem Entbindungshelfer oder einer
 Hebamme , der oder die nach der eidgenössischen Verordnung über die Krankenversicherung vom 27. Juni 199510 zugelassen ist, in der geburtshilflichen Abteilung eines Spitals oder in einer fachärztlichen Praxis unter der Leitung eines Entbindungshelfers oder einer Hebamme nachweist.
 2
-Hebammen und Entbindungshelfern, die ihren Beruf während dreier Jahre nicht mehr
-ausgeübt haben, wird die selbständige Berufsausübung erst nach einer Fortbildung bewilligt, die von der Dienststelle Gesundheit und Sport festgelegt wird.
+…*
 1
 
 3
@@ -459,19 +503,16 @@ Patientinnen und Patienten in Notfällen in ein Spital einzuweisen,
 c. * der Dienststelle Gesundheit und Sport jährlich die betreuten Geburten zu melden.
 1
 
+§ 23 *
 10
+
+…
 
 SR 832.102. Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
 
+10
+
 Nr. 806
-
-9
-
-§ 23
-
-Fortbildung
-Hebammen und Entbindungshelfer, die ihren Beruf fachlich selbständig ausüben, müssen die von der Dienststelle Gesundheit und Sport festgelegten periodischen Fortbildungskurse besuchen.
-1
 
 § 24
 
@@ -513,16 +554,23 @@ mit dem Ziel, deren körperliche oder geistige Selbständigkeit zu verbessern od
 
 2
 
+Die Behandlung wird in der Regel nach ärztlicher Anordnung ausgeführt.
+
+3
+
+Die Dienststelle Gesundheit und Sport kann Ergotherapeutinnen und -therapeuten mit
+den entsprechenden Fachkenntnissen die Anwendung der Dry-Needling-Methode bewilligen. *
+
 11
 
-Die Behandlung wird in der Regel nach ärztlicher Anordnung ausgeführt.
 SR 311.0
-
-10
 
 Nr. 806
 
-2.7 Ernährungsberater oder -beraterin
+11
+
+2.7 Ernährungsberater oder -beraterin und
+Organisationen der Ernährungsberatung *
 § 27
 
 Bewilligungsvoraussetzungen
@@ -539,6 +587,11 @@ eine zweijährige praktische Tätigkeit bei einem Ernährungsberater oder einer 
 Krankenversicherung zugelassen ist, oder in einem Spital, einer Arztpraxis oder
 einer anderen privaten oder öffentlichen Organisation unter der Leitung eines Ernährungsberaters oder einer Ernährungsberaterin nachweist, welcher oder welche
 die Zulassungsvoraussetzungen der Verordnung über die Krankenversicherung erfüllt.
+2
+Organisationen der Ernährungsberatung erhalten eine Betriebsbewilligung, wenn sie
+durch eine Person geleitet werden, die eine Bewilligung gemäss Absatz 1 besitzt, über
+das Fachpersonal verfügen, das für die Erbringung der Leistungen notwendig ist, und
+entsprechend eingerichtet sind. *
 1
 
 § 28
@@ -556,6 +609,14 @@ Bewilligungsvoraussetzungen und Tätigkeitsbereich
 Eine Bewilligung als Leiter oder Leiterin eines Laboratoriums für medizinisch-chemische, hämatologische, histologische, zytologische oder mikrobiologische Untersuchungen erhält, wer die Voraussetzungen der Artikel 53 und 54 der eidgenössischen Verordnung über die Krankenversicherung erfüllt.
 1
 
+12
+
+SR 832.112.31
+
+12
+
+Nr. 806
+
 2.9 Logopäde oder Logopädin
 § 30
 
@@ -563,14 +624,6 @@ Bewilligungsvoraussetzungen
 Eine Bewilligung als Logopäde oder Logopädin erhält, wer die Voraussetzungen von
 Artikel 50 der eidgenössischen Verordnung über die Krankenversicherung erfüllt.
 1
-
-12
-
-SR 832.112.31
-
-Nr. 806
-
-11
 
 § 31
 
@@ -602,19 +655,19 @@ Eine Bewilligung als Osteopath oder Osteopathin erhält, wer das interkantonale 
 und Osteopathen in der Schweiz vom 23. November 200613 erworben hat.
 1
 
+13
+
+vgl. www.gdk-cds.ch in der Rubrik «Bildung»
+
+Nr. 806
+
+13
+
 § 35
 
 Tätigkeitsbereich
 Die Bewilligung berechtigt dazu, osteopathische Diagnosen zu stellen sowie Patientinnen und Patienten im Fachgebiet selbständig oder auf ärztliche Überweisung hin zu behandeln.
 1
-
-13
-
-vgl. www.gdk-cds.ch in der Rubrik «Bildung»
-
-12
-
-Nr. 806
 
 2.12 Pflegefachmann oder -fachfrau und Organisationen
 der Krankenpflege und der Hilfe zu Hause (Spitex)
@@ -638,17 +691,13 @@ für einen bestimmten Tätigkeitsbereich ausgestellt.
 3
 
 Organisationen der Krankenpflege und der Hilfe zu Hause kann von der Gemeinde, in
-der sie ihren Sitz haben, eine Betriebsbewilligung erteilt werden, wenn sie
-a.
-ihren örtlichen, zeitlichen, sachlichen und personellen Tätigkeitsbereich festgelegt
-haben,
-b.
-über das erforderliche Fachpersonal verfügen, das eine dem Tätigkeitsbereich entsprechende Ausbildung hat,
-c.
-über Einrichtungen verfügen, die dem Tätigkeitsbereich entsprechen,
-d.
-an Massnahmen zur Qualitätssicherung nach Artikel 77 der eidgenössischen Verordnung über die Krankenversicherung teilnehmen, welche gewährleisten, dass
-eine dem Tätigkeitsbereich entsprechende, qualitativ hochstehende und zweckmässige Krankenpflege erbracht wird.
+der sie ihren Sitz haben, eine Betriebsbewilligung erteilt werden, wenn sie durch eine
+Person geleitet werden, die eine Bewilligung gemäss Absatz 1 besitzt, über das Fachpersonal verfügen, das für die Erbringung der Leistungen notwendig ist, und entsprechend
+eingerichtet sind. *
+a. * …
+b. * …
+c. * …
+d. * …
 
 § 37
 1
@@ -664,11 +713,12 @@ Sie dürfen diagnostische und therapeutische Verrichtungen nur nach ärztlicher 
 
 SR 412.10
 
+14
+
 Nr. 806
 
-13
-
-2.13 Physiotherapeut oder -therapeutin
+2.13 Physiotherapeut oder -therapeutin und
+Organisationen der Physiotherapie *
 § 38
 
 Bewilligungsvoraussetzungen
@@ -683,6 +733,10 @@ c.
 eine zweijährige praktische Tätigkeit bei einem Physiotherapeuten oder einer Physiotherapeutin , der oder die nach der eidgenössischen Verordnung über die Krankenversicherung zugelassen ist, in einer physikalisch-therapeutischen Spezialabteilung eines Spitals oder in einer fachärztlichen Praxis unter der Leitung eines
 Physiotherapeuten oder einer Physiotherapeutin nachweist, welcher oder welche
 die Zulassungsvoraussetzungen der Verordnung über die Krankenversicherung erfüllt.
+2
+Organisationen der Physiotherapie erhalten eine Betriebsbewilligung, wenn sie durch
+eine Person geleitet werden, die eine Bewilligung gemäss Absatz 1 besitzt, über das
+Fachpersonal verfügen, das für die Erbringung der Leistungen notwendig ist, und entsprechend eingerichtet sind. *
 1
 
 § 39
@@ -698,13 +752,31 @@ Die Dienststelle Gesundheit und Sport kann Physiotherapeutinnen und -therapeuten
 mit den entsprechenden Fachkenntnissen die Anwendung der Dry-Needling-Methode
 bewilligen. *
 
+2.13a Tierphysiotherapeut oder -therapeutin *
+§ 39a *
+
+Bewilligungsvoraussetzungen
+Eine Bewilligung als Tierphysiotherapeut oder -therapeutin erhält, wer das eidgenössische Diplom der Höheren Fachprüfung des Schweizerischen Verbandes für Tierphysiotherapie oder ein gleichwertiges Diplom erworben hat.
+1
+
+Nr. 806
+
+15
+
+§ 39b *
+
+Tätigkeitsbereich
+Die Bewilligung als Tierphysiotherapeut oder -therapeutin berechtigt dazu, funktionelle Störungen im Körper von Tieren mit anerkannten physikalischen Heilmethoden zu behandeln.
+1
+
 2.14 Podologe oder Podologin
 § 40
 
 Bewilligungsvoraussetzungen
-Eine Bewilligung als Podologe oder Podologin erhält, wer den eidgenössischen Fähigkeitsausweis als diplomierter Podologe HF oder als diplomierte Podologin HF oder
-einen vom Bundesamt für Berufsbildung und Technologie als gleichwertig anerkannten
-ausländischen Fähigkeitsausweis erworben hat.
+Eine Bewilligung als Podologe oder Podologin erhält, *
+a. * wer mindestens das eidgenössische Fähigkeitszeugnis als Podologe oder als Podologin oder einen vom Schweizerischen Roten Kreuz als gleichwertig anerkannten
+ausländischen Fähigkeitsausweis erworben hat und
+b. * eine zweijährige praktische Tätigkeit bei einem Podologen oder bei einer Podologin mit Berufsausübungsbewilligung nachweist.
 1
 
 § 41
@@ -714,10 +786,6 @@ Die Bewilligung berechtigt zu Arbeiten am Fuss, insbesondere an dessen Epidermis
 den Zehen und den Zehennägeln. Dabei können Massnahmen zum Schutz, zur Aufrechterhaltung und zur Verbesserung der Bewegungsfähigkeit der Patientinnen und Patienten
 durchgeführt werden.
 1
-
-14
-
-Nr. 806
 
 2
 
@@ -730,9 +798,17 @@ c.
 komplementäre Leistungen bei chirurgischen und physiotherapeutischen Behandlungen des Bewegungsapparates.
 3
 Chirurgische Eingriffe sind untersagt.
+4
 
-2.15 Rettungssanitäter oder -sanitäterin und
-Rettungsorganisationen
+Das selbständige Erbringen von Leistungen für Risikogruppen, das Erstellen von fachlich komplexen Behandlungsplänen und die Interpretation von fachlich komplexen ärztlichen Diagnosen und Verordnungen ist Bewilligungsinhaberinnen und -inhabern vorbehalten, welche über den eidgenössischen Fähigkeitsausweis als diplomierter Podologe
+HF oder als diplomierte Podologin HF oder einen vom Schweizerischen Roten Kreuz als
+gleichwertig anerkannten ausländischen Fähigkeitsausweis verfügen. Der Begriff «Risikogruppen» richtet sich nach der Definition der Risikogruppen des Schweizerischen Podologen-Verbands. *
+
+16
+
+Nr. 806
+
+2.15 Rettungssanitäter oder -sanitäterin und Transportund Rettungsunternehmen *
 § 42
 
 Bewilligungsvoraussetzungen
@@ -744,9 +820,22 @@ b.
 das Diplom einer vom Schweizerischen Roten Kreuz anerkannten Schule oder ein
 von dieser Stelle als gleichwertig anerkanntes Diplom erworben hat.
 2
-Rettungsorganisationen erhalten eine Betriebsbewilligung, wenn sie die Minimalanforderungen der Richtlinien des Interverbandes für Rettungswesen zur Anerkennung von
-Rettungsdiensten15 erfüllen.
+Transport- und Rettungsorganisationen erhalten eine Betriebsbewilligung, wenn sie die
+Minimalanforderungen der Richtlinien des Interverbandes für Rettungswesen (IVR) zur
+Anerkennung von Rettungsdiensten erfüllen. *
 1
+
+3
+
+Die Dienststelle Gesundheit und Sport kann Transportorganisationen von der Bewilligungspflicht befreien, wenn sie generell keine vital gefährdeten Personen und keine Personen transportieren, bei denen während des Transports eine vitale Gefährdung wahrscheinlich ist. *
+4
+
+Keine Bewilligung benötigen First-Responder-Gruppen, deren Tätigkeit sich auf die
+erste Hilfe bei einem Herz-Kreislauf-Stillstand mittels Herz-Lungen-Wiederbelebung
+(CPR) und automatisierten externen Defibrillatoren (AED) beschränkt. Die Dienststelle
+Gesundheit und Sport bewilligt den Anschluss der Gruppen an die Sanitätsnotrufzentrale, wenn die Betriebskonzepte den Anforderungen des IVR entsprechen. Sie holt dazu
+die Empfehlung eines durch den IVR zertifizierten Rettungsdienstes ein, der über eine
+Bewilligung nach dieser Verordnung verfügt. *
 
 § 43
 
@@ -759,13 +848,9 @@ im Rahmen der Berufsausübung diejenigen Arzneimittel anzuwenden, die von der
 Dienststelle Gesundheit und Sport bezeichnet werden.
 1
 
-15
-
-vgl. www.ivr.ch
-
 Nr. 806
 
-15
+17
 
 2.16 Zahntechniker oder -technikerin
 § 44
@@ -806,8 +891,8 @@ Zahnarztes oder einer Zahnärztin Einproben selbständig vornehmen.
 § 46
 
 Strafbestimmungen
-Wer vorsätzlich oder fahrlässig die Bestimmungen der §§ 2–4, 6–8, 9 Absatz 1, 10 Absätze 1 und 2, 11, 14, 15, 17, 19, 20, 22, 26, 28, 29, 31, 33, 35, 37, 39, 41, 43 und 45
-übertritt oder bei deren Übertretung Hilfe leistet, wird, soweit nicht besondere Strafbestimmungen anwendbar sind, mit Busse bestraft.
+Wer vorsätzlich oder fahrlässig die Bestimmungen der §§ 2–4, 6–8, 9 Absatz 1, 10 Absätze 1 und 2, 11, 14, 15, 17, 19, 20, 22, 26, 28, 29, 31, 33, 35, 37, 39, 39b, 41, 43 und
+45 übertritt oder bei deren Übertretung Hilfe leistet, wird, soweit nicht besondere Strafbestimmungen anwendbar sind, mit Busse bestraft. *
 1
 
 § 47
@@ -817,7 +902,7 @@ Die vor dem Inkrafttreten dieser Verordnung erteilten Bewilligungen bleiben in K
 soweit die Gesetzgebung nichts anderes vorsieht.
 1
 
-16
+18
 
 Nr. 806
 
@@ -832,19 +917,19 @@ Inkrafttreten dieser Verordnung zu erfüllen.
 Aufhebung bisherigen Rechts
 Folgende Erlasse werden aufgehoben:
 a.
-Verordnung über die Berufe der Gesundheitspflege vom 17. Dezember 198516,
+Verordnung über die Berufe der Gesundheitspflege vom 17. Dezember 1985 15,
 b.
-Verordnung über die Ausübung des Berufes einer Dentalhygienikerin vom 27. Februar 197017,
+Verordnung über die Ausübung des Berufes einer Dentalhygienikerin vom 27. Februar 197016,
 c.
-Verordnung über die Zuständigkeiten im Gesundheitswesen vom 9. Dezember 200818.
+Verordnung über die Zuständigkeiten im Gesundheitswesen vom 9. Dezember 200817.
 1
 
 § 49
 1
 
+15
 16
 17
-18
 
 Inkrafttreten
 Die Verordnung tritt am 1. Juni 2009 in Kraft. Sie ist zu veröffentlichen.
@@ -855,70 +940,305 @@ G 2008 451 (SRL Nr. 801)
 
 Nr. 806
 
-17
+19
 
 Änderungstabelle - nach Paragraf
 Element
 Erlass
+§ 1 Abs. 2
+§ 3 Abs. 1
 § 3 Abs. 4
+§ 3 Abs. 4
+§ 4 Abs. 1
+§ 5 Abs. 1
+§ 6 Abs. 1
+§ 7 Abs. 1
+§ 8 Abs. 1
+§ 8 Abs. 2
+§ 8 Abs. 3
+§ 9 Abs. 2
+§ 10
+§ 10 Abs. 4
+§ 10 Abs. 5
+§ 10 Abs. 6
 § 11
+§ 11 Abs. 1, n.
+§ 11 Abs. 1, o.
+§ 11 Abs. 1bis
+§ 11 Abs. 1ter
+§ 11 Abs. 2
+§ 12 Abs. 1
 § 12 Abs. 1
 § 12 Abs. 3
+§ 12 Abs. 3
+§ 12 Abs. 3bis
 § 13 Abs. 1, b.
 § 15
+§ 21 Abs. 2
 § 22 Abs. 2, c.
+§ 23
+§ 26 Abs. 3
+Titel 2.7
+§ 27 Abs. 2
 § 32
+§ 36 Abs. 3
+§ 36 Abs. 3, a.
+§ 36 Abs. 3, b.
+§ 36 Abs. 3, c.
+§ 36 Abs. 3, d.
+Titel 2.13
+§ 38 Abs. 2
 § 39 Abs. 2
+Titel 2.13a
+§ 39a
+§ 39b
+§ 40 Abs. 1
+§ 40 Abs. 1, a.
+§ 40 Abs. 1, b.
+§ 41 Abs. 4
+Titel 2.15
+§ 42 Abs. 2
+§ 42 Abs. 3
+§ 42 Abs. 4
+§ 46 Abs. 1
 
 Beschlussdatum
 28.04.2009
+17.11.2015
+17.11.2015
 29.10.2013
+17.11.2015
+17.11.2015
+17.11.2015
+17.11.2015
+17.11.2015
+17.11.2015
+17.11.2015
+17.11.2015
+17.11.2015
+17.11.2015
+17.11.2015
+17.11.2015
+17.11.2015
 18.01.2011
+17.11.2015
+17.11.2015
+17.11.2015
+17.11.2015
+17.11.2015
 18.01.2011
+17.11.2015
 18.01.2011
+17.11.2015
+17.11.2015
 09.12.2011
 16.04.2013
+17.11.2015
 18.01.2011
+17.11.2015
+17.11.2015
+17.11.2015
+17.11.2015
 13.03.2012
+17.11.2015
+17.11.2015
+17.11.2015
+17.11.2015
+17.11.2015
+17.11.2015
+17.11.2015
 09.12.2011
+17.11.2015
+17.11.2015
+17.11.2015
+17.11.2015
+17.11.2015
+17.11.2015
+17.11.2015
+17.11.2015
+17.11.2015
+17.11.2015
+17.11.2015
+17.11.2015
 
 Inkrafttreten
 01.06.2009
+01.01.2016
+01.01.2016
 01.12.2013
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 01.02.2011
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 01.02.2011
+01.01.2016
 01.02.2011
+01.01.2016
+01.01.2016
 01.01.2012
 01.05.2013
+01.01.2016
 01.02.2011
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 01.04.2012
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 01.01.2012
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 
 Änderung
 Erstfassung
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+Titel geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
 eingefügt
 geändert
 geändert
 geändert
 geändert
 geändert
+eingefügt
+geändert
+geändert
+aufgehoben
+geändert
+aufgehoben
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
 geändert
 geändert
 eingefügt
+eingefügt
+geändert
 
 Fundstelle G
 G 2009 97
+G 2015 334
+G 2015 334
 G 2013 570
+G 2015 334
+G 2015 334
+G 2015 334
+G 2015 334
+G 2015 334
+G 2015 334
+G 2015 334
+G 2015 334
+G 2015 334
+G 2015 334
+G 2015 334
+G 2015 334
+G 2015 334
 G 2011 34
+G 2015 334
+G 2015 334
+G 2015 334
+G 2015 334
+G 2015 334
 G 2011 34
+G 2015 334
 G 2011 34
+G 2015 334
+G 2015 334
 G 2011 398
 G 2013 162
+G 2015 334
 G 2011 34
+G 2015 334
+G 2015 334
+G 2015 334
+G 2015 334
 G 2012 81
+G 2015 334
+G 2015 334
+G 2015 334
+G 2015 334
+G 2015 334
+G 2015 334
+G 2015 334
 G 2011 398
+G 2015 334
+G 2015 334
+G 2015 334
+G 2015 334
+G 2015 334
+G 2015 334
+G 2015 334
+G 2015 334
+G 2015 334
+G 2015 334
+G 2015 334
+G 2015 334
 
-18
+20
 
 Nr. 806
 
@@ -934,6 +1254,53 @@ Beschlussdatum
 13.03.2012
 16.04.2013
 29.10.2013
+17.11.2015
+17.11.2015
+17.11.2015
+17.11.2015
+17.11.2015
+17.11.2015
+17.11.2015
+17.11.2015
+17.11.2015
+17.11.2015
+17.11.2015
+17.11.2015
+17.11.2015
+17.11.2015
+17.11.2015
+17.11.2015
+17.11.2015
+17.11.2015
+17.11.2015
+17.11.2015
+17.11.2015
+17.11.2015
+17.11.2015
+17.11.2015
+17.11.2015
+17.11.2015
+17.11.2015
+17.11.2015
+17.11.2015
+17.11.2015
+17.11.2015
+17.11.2015
+17.11.2015
+17.11.2015
+17.11.2015
+17.11.2015
+17.11.2015
+17.11.2015
+17.11.2015
+17.11.2015
+17.11.2015
+17.11.2015
+17.11.2015
+17.11.2015
+17.11.2015
+17.11.2015
+17.11.2015
 
 Inkrafttreten
 01.06.2009
@@ -946,6 +1313,53 @@ Inkrafttreten
 01.04.2012
 01.05.2013
 01.12.2013
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 
 Element
 Erlass
@@ -958,6 +1372,53 @@ Erlass
 § 32
 § 15
 § 3 Abs. 4
+§ 1 Abs. 2
+§ 3 Abs. 1
+§ 3 Abs. 4
+§ 4 Abs. 1
+§ 5 Abs. 1
+§ 6 Abs. 1
+§ 7 Abs. 1
+§ 8 Abs. 1
+§ 8 Abs. 2
+§ 8 Abs. 3
+§ 9 Abs. 2
+§ 10
+§ 10 Abs. 4
+§ 10 Abs. 5
+§ 10 Abs. 6
+§ 11 Abs. 1, n.
+§ 11 Abs. 1, o.
+§ 11 Abs. 1bis
+§ 11 Abs. 1ter
+§ 11 Abs. 2
+§ 12 Abs. 1
+§ 12 Abs. 3
+§ 12 Abs. 3bis
+§ 21 Abs. 2
+§ 23
+§ 26 Abs. 3
+Titel 2.7
+§ 27 Abs. 2
+§ 36 Abs. 3
+§ 36 Abs. 3, a.
+§ 36 Abs. 3, b.
+§ 36 Abs. 3, c.
+§ 36 Abs. 3, d.
+Titel 2.13
+§ 38 Abs. 2
+Titel 2.13a
+§ 39a
+§ 39b
+§ 40 Abs. 1
+§ 40 Abs. 1, a.
+§ 40 Abs. 1, b.
+§ 41 Abs. 4
+Titel 2.15
+§ 42 Abs. 2
+§ 42 Abs. 3
+§ 42 Abs. 4
+§ 46 Abs. 1
 
 Änderung
 Erstfassung
@@ -970,6 +1431,53 @@ eingefügt
 geändert
 geändert
 eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+Titel geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+aufgehoben
+aufgehoben
+eingefügt
+geändert
+eingefügt
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
 
 Fundstelle G
 G 2009 97
@@ -982,3 +1490,50 @@ G 2011 398
 G 2012 81
 G 2013 162
 G 2013 570
+G 2015 334
+G 2015 334
+G 2015 334
+G 2015 334
+G 2015 334
+G 2015 334
+G 2015 334
+G 2015 334
+G 2015 334
+G 2015 334
+G 2015 334
+G 2015 334
+G 2015 334
+G 2015 334
+G 2015 334
+G 2015 334
+G 2015 334
+G 2015 334
+G 2015 334
+G 2015 334
+G 2015 334
+G 2015 334
+G 2015 334
+G 2015 334
+G 2015 334
+G 2015 334
+G 2015 334
+G 2015 334
+G 2015 334
+G 2015 334
+G 2015 334
+G 2015 334
+G 2015 334
+G 2015 334
+G 2015 334
+G 2015 334
+G 2015 334
+G 2015 334
+G 2015 334
+G 2015 334
+G 2015 334
+G 2015 334
+G 2015 334
+G 2015 334
+G 2015 334
+G 2015 334
+G 2015 334
