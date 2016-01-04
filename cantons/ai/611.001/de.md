@@ -3,379 +3,199 @@ jurisdiction: "AI"
 number: "611.001"
 title: "Standeskommissionsbeschluss über die Rechnungslegung"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/6199/de"
+version: "2016-01-05"
+source: "https://ai.clex.ch/api/de/texts_of_law/611.001/versions/1262/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1640"
-format: "pdf"
+format: "lexwork"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – März 2015
-1
-
 611.001
 
-Standeskommissionsbeschluss
-über die Rechnungslegung
-vom 22. Oktober 2013
+Standeskommissionsbeschluss über die Rechnungslegung
+
+vom 22.10.2013 (Stand 05.01.2016)
 
 Die Standeskommission,
-gestützt auf Art. 30 Abs. 5 der Verfassung für den Eidgenössischen Stand Appenzell I.Rh. vom 24. Wintermonat 1872,1
+
+gestützt auf Art. 30 Abs. 5 der Verfassung für den Eidgenössischen Stand Appenzell I.Rh. vom 24. Wintermonat 1872,
+
 beschliesst:
-Art. 1
-1
 
-Dieser Beschluss regelt die Rechnungslegung der kantonalen Verwaltung und der
-unselbständigen öffentlich-rechtlichen Anstalten des Kantons.
+###### Art. 1 Zweck
 
-Zweck
+<sup>1</sup> Dieser Beschluss regelt die Rechnungslegung der kantonalen Verwaltung und der unselbständigen öffentlich-rechtlichen Anstalten des Kantons.
 
-2
+<sup>2</sup> Die Körperschaften des Kantons sind eingeladen, sich dieser Rechnungslegung anzuschliessen. Der Kanton leistet für die Einführung administrative Unterstützung.
 
-Die Körperschaften des Kantons sind eingeladen, sich dieser Rechnungslegung
-anzuschliessen. Der Kanton leistet für die Einführung administrative Unterstützung.
-Art. 2
-1
+###### Art. 2 Grundsätze der Rechnungslegung
 
-Die Rechnungslegung erfolgt nach den Grundsätzen der Bruttodarstellung, Periodengerechtigkeit, Fortführung, Wesentlichkeit, Verständlichkeit, Zuverlässigkeit,
-Vergleichbarkeit und Stetigkeit.
-2
+<sup>1</sup> Die Rechnungslegung erfolgt nach den Grundsätzen der Bruttodarstellung, Periodengerechtigkeit, Fortführung, Wesentlichkeit, Verständlichkeit, Zuverlässigkeit, Vergleichbarkeit und Stetigkeit.
 
-Es gilt insbesondere:
+<sup>2</sup> Es gilt insbesondere:
 
-a)
+- a) Aufwände, Erträge, Aktiven und Passiven sowie Investitionsausgaben und -einnahmen sind getrennt voneinander und ohne gegenseitige Verrechnung in voller Höhe auszuweisen (Bruttodarstellung).
+- b) Alle Aufwände und Erträge sind in derjenigen Periode zu erfassen, in der sie verursacht werden (Periodengerechtigkeit).
+- c) In der Rechnungslegung ist von der Annahme der Fortführung der Staatstätigkeit auszugehen (Fortführung).
+- d) Sämtliche Informationen, die für die Beurteilung der Vermögens-, Finanz- und Ertragslage notwendig sind, werden offengelegt (Wesentlichkeit).
+- e) Die Informationen sollen klar und verständlich sein (Verständlichkeit).
+- f) Die Informationen sollen sachlich richtig, glaubwürdig, willkürfrei und wertfrei dargestellt werden (Richtigkeit und Neutralität).
+- g) Die Rechnungslegung soll den wirtschaftlichen Gehalt abbilden (wirtschaftliche Betrachtungsweise), die zugrundeliegenden Schätzungen sind vorsichtig vorzunehmen (Vorsicht).
+- h) Die Rechnungen sollen über die Zeit vergleichbar sein (Vergleichbarkeit).
+- i) Die Grundsätze der Rechnungslegung sollen möglichst über einen längeren Zeitraum unverändert bleiben (Stetigkeit).
 
-b)
-c)
-d)
-e)
-f)
-g)
+###### Art. 3 Budget und Rechnung
 
-h)
+<sup>1</sup> Das Budget besteht aus Erfolgsrechnung, Investitionsrechnung und Anhang.
 
-Aufwände, Erträge, Aktiven und Passiven sowie Investitionsausgaben und
--einnahmen sind getrennt voneinander und ohne gegenseitige Verrechnung in
-voller Höhe auszuweisen (Bruttodarstellung).
-Alle Aufwände und Erträge sind in derjenigen Periode zu erfassen, in der sie
-verursacht werden (Periodengerechtigkeit).
-In der Rechnungslegung ist von der Annahme der Fortführung der Staatstätigkeit auszugehen (Fortführung).
-Sämtliche Informationen, die für die Beurteilung der Vermögens-, Finanz- und
-Ertragslage notwendig sind, werden offengelegt (Wesentlichkeit).
-Die Informationen sollen klar und verständlich sein (Verständlichkeit).
-Die Informationen sollen sachlich richtig, glaubwürdig, willkürfrei und wertfrei
-dargestellt werden (Richtigkeit und Neutralität).
-Die Rechnungslegung soll den wirtschaftlichen Gehalt abbilden (wirtschaftliche
-Betrachtungsweise), die zugrundeliegenden Schätzungen sind vorsichtig vorzunehmen (Vorsicht).
-Die Rechnungen sollen über die Zeit vergleichbar sein (Vergleichbarkeit).
+<sup>2</sup> Die Jahresrechnung besteht aus Erfolgsrechnung, Investitionsrechnung, Geldflussrechnung, Bilanz und Anhang.
 
-1 Mit Revision vom 24. März 2015.
+<sup>3</sup> Es gilt die Grobgliederung des Kontenrahmens für das Harmonisierte Rechnungslegungsmodell für die Kantone und Gemeinden (HRM2) in der Ausgabe von 2008.
 
-Grundsätze der
-Rechnungslegung
+<sup>4</sup> Die Standeskommission legt jährlich ein Budget und eine Jahresrechnung vor. Diese richten sich nach dem Kalenderjahr und enthalten die Vorjahreszahlen und, soweit vorhanden, die budgetierten Angaben. Sie sind zusammen mit je einem schriftlichen Finanzkommentar zu veröffentlichen, die Rechnung zusätzlich mit dem Bericht des Revisionsorgans.
 
-Gesetzessammlung Appenzell I. Rh. – März 2015
+###### Art. 4 Erfolgsrechnung
 
-611.001
+<sup>1</sup> Die Erfolgsrechnung enthält den Aufwand und den Ertrag. Sie wird nach der Artengliederung dargestellt.
 
-i)
+<sup>2</sup> In der ersten Stufe wird das ordentliche Ergebnis mit dem betrieblichen und dem finanziellen Erfolg ausgewiesen, in der zweiten Stufe ein allfälliges ausserordentliches Ergebnis samt allen Reserveänderungen.
 
-2
+<sup>3</sup> Als ausserordentlich gelten Erträge oder Aufwände, mit denen man nicht rechnen und auf die kein Einfluss genommen werden konnte.
 
-Die Grundsätze der Rechnungslegung sollen möglichst über einen längeren
-Zeitraum unverändert bleiben (Stetigkeit).
-Art. 3
+<sup>4</sup> Als Reserveveränderungen sind nur Vorfinanzierungen und zusätzliche Abschreibungen möglich.
 
-Budget
-Rechnung
+###### Art. 5 Investitionsrechnung
 
-und
+<sup>1</sup> Die Investitionsrechnung enthält die Ausgaben und Einnahmen für Investitionen im Verwaltungsvermögen.
 
-1
+<sup>2</sup> Wertvermehrende Investitionen mit einem Betrag ab Fr. 100‘000.-- sind zu aktivieren. Ausgaben unterhalb der Aktivierungsgrenze sind der Erfolgsrechnung zu belasten. \*
 
-Das Budget besteht aus Erfolgsrechnung, Investitionsrechnung und Anhang.
+###### Art. 6 Geldflussrechnung
 
-2
+<sup>1</sup> Die Geldflussrechnung gibt Aufschluss über die Herkunft und die Verwendung der verfügbaren Mittel.
 
-Die Jahresrechnung besteht aus Erfolgsrechnung, Investitionsrechnung, Geldflussrechnung, Bilanz und Anhang.
-3
+<sup>2</sup> Sie ist gegliedert nach der Betriebs-, Investitions- und Finanzierungstätigkeit.
 
-Es gilt die Grobgliederung des Kontenrahmens für das Harmonisierte Rechnungslegungsmodell für die Kantone und Gemeinden (HRM2) in der Ausgabe von 2008.
-4
+<sup>3</sup> Der Saldo aus der Geldflussrechnung entspricht der Veränderung der verfügbaren Mittel.
 
-Die Standeskommission legt jährlich ein Budget und eine Jahresrechnung vor.
-Diese richten sich nach dem Kalenderjahr und enthalten die Vorjahreszahlen und,
-soweit vorhanden, die budgetierten Angaben. Sie sind zusammen mit je einem
-schriftlichen Finanzkommentar zu veröffentlichen, die Rechnung zusätzlich mit dem
-Bericht des Revisionsorgans.
-Art. 4
-Erfolgsrechnung
+###### Art. 7 Bilanz
 
-1
+<sup>1</sup> Die Bilanz enthält auf der Aktivseite das Finanz- und Verwaltungsvermögen, auf der Passivseite das Fremd- und Eigenkapital.
 
-Die Erfolgsrechnung enthält den Aufwand und den Ertrag. Sie wird nach der Artengliederung dargestellt.
-2
+<sup>2</sup> Das Verwaltungsvermögen umfasst alle Vermögenswerte, die unmittelbar der öffentlichen Aufgabenerfüllung dienen. Das übrige Vermögen ist Finanzvermögen.
 
-In der ersten Stufe wird das ordentliche Ergebnis mit dem betrieblichen und dem
-finanziellen Erfolg ausgewiesen, in der zweiten Stufe ein allfälliges ausserordentliches Ergebnis samt allen Reserveänderungen.
-3
+<sup>3</sup> Spezialfinanzierungen sind zweckgebundene Einnahmen zur Erfüllung einer spezifischen öffentlichen Aufgabe. Sie bedürfen einer gesetzlichen Grundlage und sind nach Massgabe der Verfügungsfreiheit dem Fremd- oder dem Eigenkapital zuzuordnen.
 
-Als ausserordentlich gelten Erträge oder Aufwände, mit denen man nicht rechnen
-und auf die kein Einfluss genommen werden konnte.
-4
+###### Art. 8 Anhang
 
-Als Reserveveränderungen sind nur Vorfinanzierungen und zusätzliche Abschreibungen möglich.
-Art. 51
-Investitionsrechnung
+<sup>1</sup> Der Anhang der Jahresrechnung enthält alle Angaben, die für die Beurteilung der Vermögens-, Finanz- und Ertragslage sowie der finanziellen Risiken notwendig sind, insbesondere
 
-1
+- a) einen Hinweis auf die Grundlagen gemäss HRM2 und allfällige Abweichungen davon;
+- b) die Rechnungslegungsgrundsätze, einschliesslich der wesentlichen Bilanzierungs- und Bewertungsgrundsätze;
+- c) die von der Jahresrechnung umfassten Organisationseinheiten;
+- d) wesentliche Ereignisse nach dem Bilanzstichtag;
+- e) die Finanzkennzahlen;
+- f) die Erfolgsrechnung nach funktionaler Gliederung;
+- g) Kreditüberschreitungen mit Begründung;
+- h) Verpflichtungskredite, unterteilt in beanspruchte und offene Anteile;
+- i) den Eigenkapitalnachweis, den Anlagespiegel zu den materiellen und immateriellen Anlagen im Verwaltungs- und Finanzvermögen, den Beteiligungsspiegel, den Rückstellungsspiegel und den Gewährleistungsspiegel.
 
-Die Investitionsrechnung enthält die Ausgaben und Einnahmen für Investitionen im
-Verwaltungsvermögen.
-2
+<sup>2</sup> Der Anhang des Budgets enthält alle Angaben, die für die Beurteilung der beantragten Budget- und Investitionskredite notwendig sind, namentlich die Angaben gemäss Abs. 1 lit. a–c.
 
-Wertvermehrende Investitionen mit einem Betrag ab Fr. 100‘000.— sind zu aktivieren. Ausgaben unterhalb der Aktivierungsgrenze sind der Erfolgsrechnung zu belasten.
-Art. 6
-Geldflussrechnung
+###### Art. 9 Bilanzierung und Bewertung
 
-1
+<sup>1</sup> Vermögenswerte sind zu bilanzieren, wenn sie einen Nutzen für die Erbringung einer öffentlichen Aufgabe oder einen künftigen wirtschaftlichen Nutzen haben.
 
-Die Geldflussrechnung gibt Aufschluss über die Herkunft und die Verwendung der
-verfügbaren Mittel.
-2
+<sup>2</sup> Verpflichtungen sind zu bilanzieren, wenn sie auf einem Ereignis in der Vergangenheit beruhen und ihre Erfüllung voraussichtlich zu einem Mittelabfluss führt. Für Verpflichtungen mit Unsicherheiten in Fälligkeit oder Höhe sind Rückstellungen vorzunehmen.
 
-Sie ist gegliedert nach der Betriebs-, Investitions- und Finanzierungstätigkeit.
+<sup>3</sup> Das Finanzvermögen ist zu Verkehrswerten zu bewerten, das Verwaltungsvermögen zu Anschaffungs- oder Herstellungswerten und die Verpflichtungen zu Nominalwerten. Liegenschaften im Finanzvermögen werden bei einem Ereignis, das die Werte massgeblich beeinflusst, oder in der Regel alle fünf Jahre neu bewertet.
 
-1 Abgeändert (Abs. 2) durch StKB vom 24. März 2015 (Inkrafttreten: 1. Januar 2015).
+###### Art. 10 Finanzkennzahlen
 
-Gesetzessammlung Appenzell I. Rh. – März 2015
-3
+<sup>1</sup> Für die Beurteilung der finanziellen Lage sind in erster Linie massgeblich:
 
-611.001
+- a) Nettoverschuldungsquotient;
+- b) Selbstfinanzierungsgrad;
+- c) Zinsbelastungsanteil.
 
-3
+###### Art. 11 Abschreibungen und Wertberichtigungen
 
-Der Saldo aus der Geldflussrechnung entspricht der Veränderung der verfügbaren
-Mittel.
-Art. 7
-1
+<sup>1</sup> Verwaltungsvermögen, das infolge der Nutzung einen Wertverzehr erfährt, ist während der voraussichtlichen Nutzungsdauer degressiv abzuschreiben. Die anzuwendenden Nutzungsdauern und Abschreibungssätze ergeben sich aus dem Anhang.
 
-Die Bilanz enthält auf der Aktivseite das Finanz- und Verwaltungsvermögen, auf
-der Passivseite das Fremd- und Eigenkapital.
+<sup>2</sup> Darüber hinausgehende zusätzliche Abschreibungen sind zulässig, aber höchstens im Umfang des Ertragsüberschusses gemäss erster Stufe der Erfolgsrechnung und soweit dieser nicht anderweitig verwendet wird. Sie sind, wie auch die sich in den Folgejahren ergebenden Minderabschreibungen, in der zweiten Stufe der Erfolgsrechnung auszuweisen (Reserveveränderungen).
 
-Bilanz
+<sup>3</sup> Ist bei einer Vermögensposition eine dauernde Wertminderung absehbar, ist der Bilanzwert zu berichtigen.
 
-2
+###### Art. 12 Vorfinanzierungen
 
-Das Verwaltungsvermögen umfasst alle Vermögenswerte, die unmittelbar der öffentlichen Aufgabenerfüllung dienen. Das übrige Vermögen ist Finanzvermögen.
-3
+<sup>1</sup> Für bewilligte Investitionen können zweckgebundene Vorfinanzierungsreserven gebildet werden.
 
-Spezialfinanzierungen sind zweckgebundene Einnahmen zur Erfüllung einer spezifischen öffentlichen Aufgabe. Sie bedürfen einer gesetzlichen Grundlage und sind
-nach Massgabe der Verfügungsfreiheit dem Fremd- oder dem Eigenkapital zuzuordnen.
-Art. 8
-1
+<sup>2</sup> Vorfinanzierungen dürfen höchstens im Umfang des Ertragsüberschusses gemäss erster Stufe der Erfolgsrechnung vorgenommen werden, soweit dieser nicht anderweitig verwendet wird.
 
-Der Anhang der Jahresrechnung enthält alle Angaben, die für die Beurteilung der
-Vermögens-, Finanz- und Ertragslage sowie der finanziellen Risiken notwendig
-sind, insbesondere
-a)
-b)
-c)
-d)
-d)
-f)
-g)
-h)
-i)
+<sup>3</sup> Sie sind ab Nutzungsbeginn, verteilt über die Nutzungsdauer, zugunsten der zweiten Stufe der Erfolgsrechnung aufzulösen.
 
-Anhang
+###### Art. 13 Investitionsbeiträge
 
-einen Hinweis auf die Grundlagen gemäss HRM2 und allfällige Abweichungen
-davon;
-die Rechnungslegungsgrundsätze, einschliesslich der wesentlichen Bilanzierungs- und Bewertungsgrundsätze;
-die von der Jahresrechnung umfassten Organisationseinheiten;
-wesentliche Ereignisse nach dem Bilanzstichtag;
-die Finanzkennzahlen;
-die Erfolgsrechnung nach funktionaler Gliederung;
-Kreditüberschreitungen mit Begründung;
-Verpflichtungskredite, unterteilt in beanspruchte und offene Anteile;
-den Eigenkapitalnachweis, den Anlagespiegel zu den materiellen und immateriellen Anlagen im Verwaltungs- und Finanzvermögen, den Beteiligungsspiegel,
-den Rückstellungsspiegel und den Gewährleistungsspiegel.
+<sup>1</sup> Investitionen sind unter Einbezug allfälliger Beiträge Dritter auszuweisen.
 
-2
+<sup>2</sup> An Dritte gewährte Investitionsbeiträge sind, sofern bei einer Zweckentfremdung der mitfinanzierten Investition ein Rückerstattungsanspruch entsteht, zu bilanzieren und während der Nutzungsdauer wie Verwaltungsvermögen abzuschreiben.
 
-Der Anhang des Budgets enthält alle Angaben, die für die Beurteilung der beantragten Budget- und Investitionskredite notwendig sind, namentlich die Angaben
-gemäss Abs. 1 lit. a - c.
-Art. 9
-1
+###### Art. 14 Steuererträge
 
-Vermögenswerte sind zu bilanzieren, wenn sie einen Nutzen für die Erbringung
-einer öffentlichen Aufgabe oder einen künftigen wirtschaftlichen Nutzen haben.
-2
+<sup>1</sup> Steuererträge sind auf der Basis der Rechnungsstellung zu verbuchen.
 
-Verpflichtungen sind zu bilanzieren, wenn sie auf einem Ereignis in der Vergangenheit beruhen und ihre Erfüllung voraussichtlich zu einem Mittelabfluss führt. Für
-Verpflichtungen mit Unsicherheiten in Fälligkeit oder Höhe sind Rückstellungen vorzunehmen.
+###### Art. 15 Übergangsrecht
 
-Bilanzierung und
-Bewertung
+<sup>1</sup> Die Jahresrechnung für 2014 wird noch nach bisherigem Recht ausgewiesen.
 
-Gesetzessammlung Appenzell I. Rh. – März 2015
+<sup>2</sup> Die Rechnungslegung für 2015 erfolgt vollständig nach neuem Recht. Die Budgetierung für 2015 wird also gemäss neuer Regelung vorgenommen.
 
-611.001
+###### Art. 16 Inkrafttreten
 
-4
+<sup>1</sup> Dieser Beschluss tritt auf den 1. Januar 2015 in Kraft.
 
-3
+# A1. Anhang 1: Nutzungsdauer und Abschreibungssätze
 
-Das Finanzvermögen ist zu Verkehrswerten zu bewerten, das Verwaltungsvermögen zu Anschaffungs- oder Herstellungswerten und die Verpflichtungen zu Nominalwerten. Liegenschaften im Finanzvermögen werden bei einem Ereignis, das die
-Werte massgeblich beeinflusst, oder in der Regel alle fünf Jahre neu bewertet.
-Art. 10
-Finanzkennzahlen
+###### Art. A1-1
 
-Für die Beurteilung der finanziellen Lage sind in erster Linie massgeblich:
+<sup>1</sup>
 
-Abschreibungen
-und Wertberichtigungen
+| Anlagekategorie | Nutzungsdauer | Abschreibungssatz |
+|---|---|---|
+| Unüberbaute Grundstücke | keine Abschreibung | 0% |
+| Wasserbau | 40 Jahre | 10% |
+| Strassen inklusive Brücken | 40 Jahre | 10% |
+| Abwasseranlagen |  |  |
+| - Kanalbauten \* | 50 Jahre | 8% |
+| - Regenbecken | 50 Jahre | 8% |
+| - Bauten Pumpwerke | 50 Jahre | 8% |
+| - Bauten Abwasseranlagen | 50 Jahre | 8% |
+| - techn. Anlagen Pumpwerk | 15 Jahre | 25% |
+| - techn. Anlagen Abwasseranlagen | 15 Jahre | 25% |
+| - genereller Entwässerungsplan | 15 Jahre | 25% |
+| Abfallanlagen | 40 Jahre | 10% |
+| Hochbauten | 25 Jahre | 15% |
+| Mobilien, Maschinen, Fahrzeuge | 4 Jahre | 60% |
+| Investitionsbeiträge | gemäss Nutzungsdauer beim Empfänger |  |
+| Anlagen im Bau | keine Abschreibung |  |
+| Immaterielle Anlagen | 5 Jahre | 50% |
+| Informatik | 3 Jahre | 60% |
+| Darlehen | keine Abschreibung | 0% |
+| Beteiligungen | keine Abschreibung | 0% |
 
-1
+cGS -
 
-a)
-b)
-c)
+# Änderungstabelle – Nach Beschluss
 
-Nettoverschuldungsquotient;
-Selbstfinanzierungsgrad;
-Zinsbelastungsanteil.
-Art. 11
+| Beschluss | Inkrafttreten | Element | Änderung | cGS Publikation |
+|---|---|---|---|---|
+| 22.10.2013 | 01.01.2015 | Erlass | Erstfassung | - |
+| 24.03.2015 | 01.01.2015 | Art. 5 Abs. 2 | geändert | - |
+| 05.01.2016 | 05.01.2016 | Art. A1-1 Abs. 1, Tabelle, "- Kanalbauten" | geändert | - |
 
-Verwaltungsvermögen, das infolge der Nutzung einen Wertverzehr erfährt, ist während der voraussichtlichen Nutzungsdauer degressiv abzuschreiben. Die anzuwendenden Nutzungsdauern und Abschreibungssätze ergeben sich aus dem Anhang.
-2
+# Änderungstabelle – Nach Artikel
 
-Darüber hinausgehende zusätzliche Abschreibungen sind zulässig, aber höchstens
-im Umfang des Ertragsüberschusses gemäss erster Stufe der Erfolgsrechnung und
-soweit dieser nicht anderweitig verwendet wird. Sie sind, wie auch die sich in den
-Folgejahren ergebenden Minderabschreibungen, in der zweiten Stufe der Erfolgsrechnung auszuweisen (Reserveveränderungen).
-3
-
-Ist bei einer Vermögensposition eine dauernde Wertminderung absehbar, ist der
-Bilanzwert zu berichtigen.
-Art. 12
-Vorfinanzierungen
-
-1
-
-Für bewilligte Investitionen können zweckgebundene Vorfinanzierungsreserven
-gebildet werden.
-2
-
-Vorfinanzierungen dürfen höchstens im Umfang des Ertragsüberschusses gemäss
-erster Stufe der Erfolgsrechnung vorgenommen werden, soweit dieser nicht anderweitig verwendet wird.
-3
-
-Sie sind ab Nutzungsbeginn, verteilt über die Nutzungsdauer, zugunsten der zweiten Stufe der Erfolgsrechnung aufzulösen.
-Art. 13
-Investitionsbeiträge
-
-1
-
-Investitionen sind unter Einbezug allfälliger Beiträge Dritter auszuweisen.
-
-2
-
-An Dritte gewährte Investitionsbeiträge sind, sofern bei einer Zweckentfremdung
-der mitfinanzierten Investition ein Rückerstattungsanspruch entsteht, zu bilanzieren
-und während der Nutzungsdauer wie Verwaltungsvermögen abzuschreiben.
-
-Gesetzessammlung Appenzell I. Rh. – März 2015
-5
-
-611.001
-
-Art. 14
-Steuererträge sind auf der Basis der Rechnungsstellung zu verbuchen.
-
-Steuererträge
-
-Art. 15
-1
-
-Die Jahresrechnung für 2014 wird noch nach bisherigem Recht ausgewiesen.
-
-Übergangsrecht
-
-2
-
-Die Rechnungslegung für 2015 erfolgt vollständig nach neuem Recht. Die Budgetierung für 2015 wird also gemäss neuer Regelung vorgenommen.
-Art. 16
-Dieser Beschluss tritt auf den 1. Januar 2015 in Kraft.
-
-Inkrafttreten
-
-Gesetzessammlung Appenzell I. Rh. – März 2015
-
-611.001
-
-6
-
-Anhang
-Anlagekategorie
-Unüberbaute Grundstücke
-Wasserbau
-Strassen inklusive Brücken
-Abwasseranlagen
-- Kanalbauten
-- Regenbecken
-- Bauten Pumpwerke
-- Bauten Abwasseranlagen
-- techn. Anlagen Pumpwerk
-- techn. Anlagen Abwasseranlagen
-- genereller Entwässerungsplan
-Abfallanlagen
-Hochbauten
-Mobilien, Maschinen, Fahrzeuge
-Investitionsbeiträge
-Anlagen im Bau
-Immaterielle Anlagen
-Informatik
-Darlehen
-Beteiligungen
-
-Nutzungsdauer
-keine Abschreibung
-40 Jahre
-40 Jahre
-80 Jahre
-50 Jahre
-50 Jahre
-50 Jahre
-15 Jahre
-15 Jahre
-15 Jahre
-40 Jahre
-25 Jahre
-4 Jahre
-gemäss Nutzungsdauer beim Empfänger
-keine Abschreibung
-5 Jahre
-3 Jahre
-keine Abschreibung
-keine Abschreibung
-
-Abschreibungssatz
-0%
-10%
-10%
-5%
-8%
-8%
-8%
-25%
-25%
-25%
-10%
-15%
-60%
-
-50%
-60%
-0%
-0%
+| Element | Beschluss | Inkrafttreten | Änderung | cGS Publikation |
+|---|---|---|---|---|
+| Erlass | 22.10.2013 | 01.01.2015 | Erstfassung | - |
+| Art. 5 Abs. 2 | 24.03.2015 | 01.01.2015 | geändert | - |
+| Art. A1-1 Abs. 1, Tabelle, "- Kanalbauten" | 05.01.2016 | 05.01.2016 | geändert | - |
