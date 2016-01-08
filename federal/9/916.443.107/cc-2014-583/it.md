@@ -4,8 +4,8 @@ sr: "916.443.107"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/583"
 title: "Ordinanza delll'USAV del 21 ottobre 2014 che istituisce provvedimenti per prevenire l'introduzione della peste suina africana da taluni Stati membri dell'Unione europea"
 lang: "it"
-version: "2015-10-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/583/20151014/it/pdf-a/fedlex-data-admin-ch-eli-cc-2014-583-20151014-it-pdf-a.pdf"
+version: "2016-01-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/583/20160109/it/pdf-a/fedlex-data-admin-ch-eli-cc-2014-583-20160109-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,13 +14,14 @@ Ordinanza dellʼUSAV
 che istituisce provvedimenti per prevenire lʼintroduzione
 della peste suina africana da taluni Stati membri
 dell’Unione europea
-del 21 ottobre 2014 (Stato 14 ottobre 2015)
+del 21 ottobre 2014 (Stato 9 gennaio 2016)
 
 L’Ufficio federale della sicurezza alimentare e di veterinaria (USAV),
 visto lʼarticolo 24 capoverso 3 lettera a della legge del 1° luglio 19661
 sulle epizoozie;
-visto lʼarticolo 33 capoverso 2 lettere a e c dellʼordinanza del 18 aprile 20072
-concernente lʼimportazione, il transito e lʼesportazione di animali e prodotti animali,
+visto lʼarticolo 5 capoverso 4 dellʼordinanza del 18 novembre 20152 concernente
+l’importazione, il transito e l’esportazione di animali e prodotti animali nel traffico
+con Stati membri dell’UE, Islanda e Norvegia,3
 ordina:
 
 Art. 1
@@ -41,36 +42,45 @@ Importazione di suini vivi
 2 In deroga al capoverso 1, il divieto non si applica all’importazione di suini vivi
 
 provenienti dalle zone elencate nel numero 1 dell’allegato e conformi alle condizioni
-di cui all’articolo 8 paragrafo 2 della decisione di esecuzione 2014/709/UE3.
+di cui all’articolo 8 paragrafo 2 della decisione di esecuzione 2014/709/UE4.5
 3 All’importazione, i suini vivi di cui al capoverso 2 devono essere accompagnati dal
 
 pertinente certificato sanitario, sul quale deve figurare la dicitura:
 «Suini conformi all’articolo 8, paragrafo 2, della decisione di esecuzione
 2014/709/UE della Commissione (*).
 (*) GU L 295 dell’11.10.2014, p. 63.»
-
 RU 2014 3355
 1
 RS 916.40
 2
-RS 916.443.10
+RS 916.443.11
 3
-Decisione di esecuzione della Commissione, del 9 ottobre 2014, recante misure di
-protezione contro la peste suina africana in taluni Stati membri e che abroga la decisione
-di esecuzione 2014/178/UE della Commissione, versione della GU L 295
-dellʼ11.10.2014, pag. 63.
+Nuovo testo giusta il n. I dellʼO dellʼUSAV del 7 gen. 2016, in vigore dal 9 gen. 2016
+(RU 2016 7).
+4
+Decisione di esecuzione 2014/709/UE della Commissione, del 9 ottobre 2014, recante
+misure di protezione contro la peste suina africana in taluni Stati membri e che abroga la
+decisione di esecuzione 2014/178/UE, GU L 295 dellʼ11.10.2014, pag. 63; modificata da
+ultimo dalla decisione di esecuzione (UE) 2015/2433, GU L 334 del 22.12.2015, pag. 46.
+5
+Nuovo testo giusta il n. I dellʼO dellʼUSAV del 7 gen. 2016, in vigore dal 9 gen. 2016
+(RU 2016 7).
 
 1
 
 916.443.107
-Art. 3
+Art. 36
 
 Produzione agricola
 
 Importazione di sperma, ovuli ed embrioni di suini
 
-L’importazione di sperma, ovuli ed embrioni di suini provenienti dalle zone elencate
-nei numeri 2, 3 e 4 dell’allegato è vietata.
+1 L’importazione di sperma, ovuli ed embrioni di suini provenienti dalle zone elen-
+
+cate nei numeri 2−4 dell’allegato è vietata.
+2 L’importazione di embrioni di suini prodotti per monta naturale provenienti dalle
+
+zone elencate nel numero 1 dell’allegato è vietata.
 Art. 4
 
 Importazione di carni fresche di suini e di taluni preparati e prodotti
@@ -84,7 +94,7 @@ e 4 dell’allegato è vietata.
 
 di suini e di taluni preparati e prodotti a base di carni suine provenienti dalle zone
 elencate nei numeri 2, 3 e 4 dell’allegato e conformi alle condizioni di cui
-all’articolo 11 paragrafi 2 e 3 della decisione di esecuzione 2014/709/UE4.
+all’articolo 11 paragrafi 2 e 3 della decisione di esecuzione 2014/709/UE7.
 Art. 5
 
 Deroga all’importazione di carni fresche di suini e di taluni preparati
@@ -93,7 +103,7 @@ e prodotti a base di carni suine
 1 In deroga all’articolo 4, il divieto non si applica all’importazione di carni fresche di
 suini e di preparati e prodotti a base di carni suine provenienti dalle zone elencate
 nei numeri 2, 3 e 4 dell’allegato e conformi alle condizioni di cui all’articolo 13
-della decisione di esecuzione 2014/709/UE5.
+della decisione di esecuzione 2014/709/UE8.
 2 All’importazione, i prodotti di cui al capoverso 1 devono essere accompagnati dal
 
 pertinente certificato sanitario richiesto per gli scambi in seno all’Unione europea,
@@ -113,24 +123,25 @@ vietata.
 2 In deroga al capoverso 1, il divieto non si applica all’importazione di sottoprodotti
 
 di origine animale conformi alle condizioni di cui all’articolo 10 paragrafo 2 della
-decisione di esecuzione 2014/709/UE6 e corredati del pertinente documento commerciale.
 
-4
-5
 6
+7
+8
 
 2
 
-Cfr. nota a piè di pagina relativa allʼart. 2 cpv. 2.
+Nuovo testo giusta il n. I dellʼO dellʼUSAV del 7 gen. 2016, in vigore dal 9 gen. 2016
+(RU 2016 7).
 Cfr. nota a piè di pagina relativa allʼart. 2 cpv. 2.
 Cfr. nota a piè di pagina relativa allʼart. 2 cpv. 2.
 
 Provvedimenti per prevenire lʼintroduzione della peste suina africana
 da taluni Stati membri dell’UE. O dellʼUSAV
 
-Art. 7
-
 916.443.107
+
+decisione di esecuzione 2014/709/UE9 e corredati del pertinente documento commerciale.
+Art. 7
 
 Importazione di suini selvatici vivi, di carni fresche di suini selvatici,
 di preparati di carni di suini selvatici e di prodotti a base di carni
@@ -143,7 +154,7 @@ Art. 8
 
 Abrogazione di un altro atto normativo
 
-L’ordinanza dell’USAV del 9 aprile 20147 che istituisce provvedimenti per prevenire lʼintroduzione della peste suina africana da taluni Stati membri dellʼUnione
+L’ordinanza dell’USAV del 9 aprile 201410 che istituisce provvedimenti per prevenire lʼintroduzione della peste suina africana da taluni Stati membri dellʼUnione
 europea è abrogata.
 Art. 9
 
@@ -151,8 +162,10 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 22 ottobre 2014.
 
-7
+9
+10
 
+Cfr. nota a piè di pagina relativa allʼart. 2 cpv. 2.
 [RU 2014 927 2859]
 
 3
@@ -161,8 +174,8 @@ La presente ordinanza entra in vigore il 22 ottobre 2014.
 
 Produzione agricola
 
-Allegato8
-(art. 2 cpv. 1 e 2, 3, 4 cpv. 1 e 2, 5 cpv. 1, 6 cpv. 1 e 7)
+Allegato11
+(art. 2 cpv. 1 e 2, 3, 4, 5 cpv. 1, 6 cpv. 1 e 7)
 
 Stati membri e zone interessate
 1
@@ -173,13 +186,26 @@ di suini selvatici infetta dalla peste suina africana
 Estonia
 
 Le seguenti zone in Estonia:
-–
 
-8
+11
 
 4
 
+–
+
+la città (linn) di Keila;
+
+–
+
 la città (linn) di Kunda;
+
+–
+
+la città (linn) di Loksa;
+
+–
+
+la città (linn) di Maardu;
 
 –
 
@@ -191,11 +217,19 @@ la città (linn) di Pärnu;
 
 –
 
-la contea (maakond) di Harjumaa;
+la città (linn) di Saue;
+
+–
+
+la città (linn) di Tallin;
 
 –
 
 la contea (maakond) di Läänemaa;
+
+–
+
+la parte del comune (vald) di Kuusalu situata a nord della strada 1 (E20);
 
 –
 
@@ -215,11 +249,27 @@ il comune (vald) di Haljala;
 
 –
 
-il comune (vald) di Koonga;
+il comune (vald) di Harku;
 
 –
 
-il comune (vald) di Laekvere;
+il comune (vald) di Jõelähtme;
+
+–
+
+il comune (vald) di Keila;
+
+–
+
+il comune (vald) di Kernu;
+
+–
+
+il comune (vald) di Kiili;
+
+–
+
+il comune (vald) di Koonga;
 
 –
 
@@ -227,11 +277,41 @@ il comune (vald) di Lavassaare;
 
 –
 
+il comune (vald) di Nissi;
+
+–
+
+il comune (vald) di Padise;
+
+–
+
 il comune (vald) di Paikuse;
+
+Nuovo testo giusta il n. II dellʼO dellʼUSAV del 7 gen. 2016, in vigore dal 9 gen. 2016
+(RU 2016 7).
+
+Provvedimenti per prevenire lʼintroduzione della peste suina africana
+da taluni Stati membri dell’UE. O dellʼUSAV
+
+–
+
+il comune (vald) di Raasiku;
+
+–
+
+il comune (vald) di Rae;
 
 –
 
 il comune (vald) di Rägavere;
+
+–
+
+il comune (vald) di Saku;
+
+–
+
+il comune (vald) di Saue;
 
 –
 
@@ -244,14 +324,6 @@ il comune (vald) di Sindi;
 –
 
 il comune (vald) di Sõmeru;
-
-–
-
-il comune (vald) di Surju;
-
-–
-
-il comune (vald) di Tahkuranna;
 
 –
 
@@ -271,17 +343,15 @@ il comune (vald) di Varbla;
 
 –
 
-il comune (vald) di Vihula;
-
-Nuovo testo giusta il n. I dellʼO dellʼUSAV del 12 ott. 2015, in vigore dal 14 ott. 2015
-(RU 2015 3943).
-
-Provvedimenti per prevenire lʼintroduzione della peste suina africana
-da taluni Stati membri dell’UE. O dellʼUSAV
+il comune (vald) di Vasalemma;
 
 –
 
-il comune (vald) di Vinni;
+il comune (vald) di Vihula;
+
+–
+
+il comune (vald) di Viimsi;
 
 –
 
@@ -296,16 +366,11 @@ Lettonia
 Le seguenti zone in Lettonia:
 –
 
-nel comune (novads) di Krimuldas, la frazione (pagasts) di Krimuldas;
+nel comune (novads) di Ogres, le frazioni (pagasti) di Suntažu e Ogresgala;
 
 –
 
-nel comune (novads) di Ogres, le frazioni (pagasti) di Lauberes, Suntažu,
-Ķeipenes, Taurupes, Ogresgala e Mazozolu;
-
-–
-
-nel comune (novads) di Priekuļu, le frazioni (pagasti) di Priekuļu e Veselavas;
+il comune (novads) di Ādažu;
 
 –
 
@@ -313,7 +378,11 @@ il comune (novads) di Amatas;
 
 –
 
-il comune (novads) di Cēsu;
+il comune (novads) di Carnikavas;
+
+–
+
+il comune (novads) di Garkalnes;
 
 –
 
@@ -330,10 +399,6 @@ il comune (novads) di Jaunjelgavas;
 –
 
 il comune (novads) di Ķeguma;
-
-–
-
-il comune (novads) di Lielvārdes;
 
 –
 
@@ -354,11 +419,9 @@ il comune (novads) di Ropažu;
 –
 
 il comune (novads) di Salas;
+5
 
-–
-
-il comune (novads) di Sējas;
-
+916.443.107
 –
 
 il comune (novads) di Siguldas;
@@ -373,6 +436,8 @@ il comune (novads) di Viesītes.
 
 1.3
 
+Produzione agricola
+
 Lituania
 
 Le seguenti zone in Lituania:
@@ -385,12 +450,6 @@ nel comune distrettuale (rajono savivaldybė) di Jurbarkas, le frazioni
 
 nel comune distrettuale (rajono savivaldybė) di Pakruojis, le frazioni
 (seniūnija) di Klovainių, Rozalimo e Pakruojo;
-
-5
-
-916.443.107
-
-Produzione agricola
 
 –
 
@@ -459,6 +518,11 @@ tracciata dalla strada n. 19 e prolungata dalla strada n. 685) nella provincia
 i comuni (gminy) di Czyże, Hajnówka con la città di Hajnówka, Dubicze
 Cerkiewne, Kleszczele e Czeremcha nella provincia (powiat) di Hajnówka;
 
+Provvedimenti per prevenire lʼintroduzione della peste suina africana
+da taluni Stati membri dell’UE. O dellʼUSAV
+
+916.443.107
+
 –
 
 i comuni (gminy) di Grodzisk, Dziadkowice e Milejczyce nella provincia
@@ -466,12 +530,14 @@ i comuni (gminy) di Grodzisk, Dziadkowice e Milejczyce nella provincia
 
 –
 
-i comuni (gminy) di Kobylin-Borzymy, Kulesze Kościelne, Sokoły, Wysokie Mazowieckie con la città di Wysokie Mazowieckie, Nowe Piekuty, Szepietowo, Klukowo e Ciechanowiec nella provincia (powiat) di Wysokie
+i comuni (gminy) di Kobylin-Borzymy, Kulesze Kościelne, Sokoły,
+Wysokie Mazowieckie con la città di Wysokie Mazowieckie, Nowe Piekuty,
+Szepietowo, Klukowo e Ciechanowiec nella provincia (powiat) di Wysokie
 Mazowieckie;
 
 –
 
-i comuni (gminy) di Krasnopol e Puńsk nella provincia (powiat) di Sejny;
+la provincia (powiat) di Sejny;
 
 –
 
@@ -485,9 +551,6 @@ il comune (gminy) di Rutki nella provincia (powiat) di Zambrów;
 
 i comuni (gminy) di Suchowola e Korycin nella provincia (powiat) di
 Sokółka;
-
-Provvedimenti per prevenire lʼintroduzione della peste suina africana
-da taluni Stati membri dell’UE. O dellʼUSAV
 
 –
 
@@ -507,8 +570,6 @@ la provincia (powiat) di Mońki.
 
 2
 2.1
-
-916.443.107
 
 Rischio riconducibile alla presenza del virus della peste suina
 africana nella popolazione di suini selvatici
@@ -549,19 +610,32 @@ la contea (maakond) di Raplamaa;
 
 –
 
-la parte del comune (vald) di Palamuse situata a est della ferrovia TallinnTartu,
+la parte del comune (vald) di Kuusalu situata a sud della strada 1 (E20);
 
 –
 
-la parte del comune (vald) di Pärsti situata a ovest della strada 24126;
+la parte del comune (vald) di Palamuse situata a est della linea ferroviaria
+Tallinn–Tartu;
 
 –
 
-la parte del comune (vald) di Suure-Jaani situata a ovest della strada 49;
+la parte del comune (vald) di Pärsti situata a ovest della strada n. 24126;
 
 –
 
-la parte del comune (vald) di Tabivere situata a est della ferrovia TallinnTartu;
+la parte del comune (vald) di Suure-Jaani situata a ovest della strada n. 49;
+
+–
+
+la parte del comune (vald) di Tabivere situata a est della linea ferroviaria
+Tallinn–Tartu;
+7
+
+916.443.107
+
+8
+
+Produzione agricola
 
 –
 
@@ -569,14 +643,14 @@ la parte del comune (vald) di Tamsalu situata a nord-est della linea ferroviaria
 
 –
 
-la parte del comune (vald) di Tartu situata a est della ferrovia Tallinn-Tartu;
+la parte del comune (vald) di Tartu situata a est della linea ferroviaria
+Tallinn–Tartu;
 
 –
 
-la parte del comune (vald) di Viiratsi situata a ovest della linea tracciata dalla parte occidentale della strada n. 92 fino all'incrocio con la strada n. 155;
-dalla strada n. 155 fino all'incrocio con la strad n. 24156; dalla strada
-n. 24156 fino all'attraversamento del fiume Verilaske e dal fiume Verilaske
-fino al confine meridionale del comune (vald);
+la parte del comune (vald) di Viiratsi situata a ovest della linea tracciata
+dalla parte occidentale della strada n. 92 fino all’incrocio con la strada
+n. 155; dalla strada n. 155 fino all’incrocio con la strada n. 24156; dalla strada n. 24156 fino all’attraversamento del fiume Verilaske e dal fiume Verilaske fino al confine meridionale del comune (vald);
 
 –
 
@@ -584,7 +658,15 @@ il comune (vald) di Abja;
 
 –
 
+il comune (vald) di Aegviidu;
+
+–
+
 il comune (vald) di Alatskivi;
+
+–
+
+il comune (vald) di Anija;
 
 –
 
@@ -594,9 +676,6 @@ il comune (vald) di Häädemeeste;
 
 il comune (vald) di Haaslava;
 
-7
-
-916.443.107
 –
 
 il comune (vald) di Halliste;
@@ -620,6 +699,18 @@ il comune (vald) di Kasepää;
 –
 
 il comune (vald) di Kõpu;
+
+–
+
+il comune (vald) di Kose;
+
+–
+
+il comune (vald) di Kõue;
+
+–
+
+il comune (vald) di Laekvere;
 
 –
 
@@ -659,7 +750,18 @@ il comune (vald) di Saare;
 
 –
 
+il comune (vald) di Surju;
+
+–
+
+il comune (vald) di Tahkuranna;
+
+–
+
 il comune (vald) di Tapa;
+
+Provvedimenti per prevenire lʼintroduzione della peste suina africana
+da taluni Stati membri dell’UE. O dellʼUSAV
 
 –
 
@@ -671,21 +773,22 @@ il comune (vald) di Vara;
 
 –
 
+il comune (vald) di Vinni;
+
+–
+
 il comune (vald) di Võnnu.
 
 2.2
 
-Produzione agricola
+916.443.107
 
 Lettonia
 
 Le seguenti zone in Lettonia:
-
-8
-
 –
 
-nel comune (novads) di Krimuldas, la frazione (pagasts) di Lēdurgas;
+il comune (novads) di Krimuldas;
 
 –
 
@@ -694,12 +797,12 @@ Limbažu e Umurgas;
 
 –
 
-nel comune (novads) di Ogres, le frazioni (pagasti) di Krapes, Madlienas e
-Menģeles;
+nel comune (novads) di Ogres, le frazioni (pagasti) di Krapes, Ķeipenes,
+Lauberes, Madlienas, Mazozolu, Menģeles e Taurupes;
 
 –
 
-nel comune (novads) di Priekuļu, le frazioni (pagasti) di Liepas e Mārsnēnu;
+il comune (novads) di Priekuļu;
 
 –
 
@@ -725,12 +828,13 @@ il comune (novads) di Apes;
 
 il comune (novads) di Baltinavas;
 
-Provvedimenti per prevenire lʼintroduzione della peste suina africana
-da taluni Stati membri dell’UE. O dellʼUSAV
-
 –
 
 il comune (novads) di Balvi;
+
+–
+
+il comune (novads) di Cēsu;
 
 –
 
@@ -770,6 +874,10 @@ il comune (novads) di Krustpils;
 
 –
 
+il comune (novads) di Lielvārdes;
+
+–
+
 il comune (novads) di Līvānu;
 
 –
@@ -779,7 +887,9 @@ il comune (novads) di Lubānas;
 –
 
 il comune (novads) di Madonas;
+9
 
+916.443.107
 –
 
 il comune (novads) di Pārgaujas;
@@ -795,6 +905,14 @@ il comune (novads) di Raunas;
 –
 
 il comune (novads) di Rugāju;
+
+–
+
+il comune (novads) di Saulkrastu;
+
+–
+
+il comune (novads) di Sējas;
 
 –
 
@@ -826,34 +944,33 @@ la città (republikas pilsēta) di Valmiera.
 
 2.3
 
-916.443.107
+Produzione agricola
 
 Lituania
 
 Le seguenti zone in Lituania:
+
+10
+
 –
 
-nel comune distrettuale (rajono savivaldybė) di Anykščiai, le frazioni (seniūnija) di Andrioniškis, Anykščiai, Debeikiai, Kavarskas, Kurkliai, Skiemonys, Traupis, Troškūnai e la parte di Svėdasai situata a sud della strada
-n. 118;
+nel comune distrettuale (rajono savivaldybė) di Anykščiai, le frazioni
+(seniūnija) di Andrioniškis, Anykščiai, Debeikiai, Kavarskas, Kurkliai,
+Skiemonys, Traupis, Troškūnai e la parte di Svėdasai situata a sud della
+strada n. 118;
 
 –
 
 nel comune distrettuale (rajono savivaldybė) di Jonava, le frazioni (seniūnija) di Šilų, Bukonių e nella frazione (seniūnija) di Žeimių, i villaggi (kaimas)
 di Biliuškiai, Drobiškiai, Normainiai II, Normainėliai, Juškonys, Pauliukai,
 Mitėniškiai, Zofijauka e Naujokai;
-9
-
-916.443.107
-
-10
-
-Produzione agricola
 
 –
 
-nel comune distrettuale (rajono savivaldybė) di Kaišiadorys, le frazioni (seniūnija) di Kaišiadorių apylinkės, Kruonio, Nemaitonių, Paparčių, Žąslių,
+nel comune distrettuale (rajono savivaldybė) di Kaišiadorys, le frazioni
+(seniūnija) di Kaišiadorių apylinkės, Kruonio, Nemaitonių, Paparčių, Žąslių,
 Žiežmarių, Žiežmarių apylinkės e la parte della frazione (seniūnija) di
-Rumšiškių situata a sud dell'autostrada A1;
+Rumšiškių situata a sud dell’autostrada A1;
 
 –
 
@@ -872,6 +989,11 @@ Truskavos, Šėtos e Kėdainių miesto;
 nel comune distrettuale (rajono savivaldybė) di Panevėžys, le frazioni
 (seniūnija) di Karsakiškio, Miežiškių, Paįstrio, Panevėžio, Ramygalos,
 Raguvos, Vadoklių e Velžio;
+
+Provvedimenti per prevenire lʼintroduzione della peste suina africana
+da taluni Stati membri dell’UE. O dellʼUSAV
+
+916.443.107
 
 –
 
@@ -942,12 +1064,7 @@ il comune (savivaldybė) di Birštonas;
 
 il comune (savivaldybė) di Elektrėnai.
 
-Provvedimenti per prevenire lʼintroduzione della peste suina africana
-da taluni Stati membri dell’UE. O dellʼUSAV
-
 2.4
-
-916.443.107
 
 Polonia
 
@@ -967,20 +1084,21 @@ provincia (powiat) di Sokółka;
 
 –
 
-i comuni (gminy) di Giby e Sejny, con la città di Sejny, nella provincia
-(powiat) di Sejny;
-
-–
-
-i comuni (gminy) di Lipsk e Płaska nella provincia (powiat) di Augustów;
+il comune (gminy) di Lipsk nella provincia (powiat) di Augustów;
 
 –
 
 i comuni (gminy) di Narew, Narewka e Białowieża nella provincia (powiat)
 di Hajnówka.
 
+11
+
+916.443.107
+
 3
 3.1
+
+Produzione agricola
 
 Rischio riconducibile alle aziende suinicole infette dal virus della
 peste suina africana e alla popolazione di suini selvatici infetta da
@@ -988,6 +1106,9 @@ tale virus: zone con situazione epidemiologica instabile
 Estonia
 
 Le seguenti zone in Estonia:
+
+12
+
 –
 
 la città (linn) di Elva;
@@ -1042,17 +1163,12 @@ la parte del comune (vald) di Tamsalu situata a sud-ovest della linea ferroviari
 
 la parte del comune (vald) di Tartu situata a ovest della ferrovia Tallinn–
 Tartu;
-11
-
-916.443.107
-
-Produzione agricola
 
 –
 
 la parte del comune (vald) di Viiratsi situata a est della linea tracciata dalla
-parte occidentale della strada n. 92 fino all'incrocio con la strada n. 155; dalla strada n. 155 fino all'incrocio con la strada n. 24156; dalla strada n. 24156
-fino all'attraversamento del fiume Verilaske e dal fiume Verilaske fino al
+parte occidentale della strada n. 92 fino all’incrocio con la strada n. 155; dalla strada n. 155 fino all’incrocio con la strada n. 24156; dalla strada n. 24156
+fino all’attraversamento del fiume Verilaske e dal fiume Verilaske fino al
 confine meridionale del comune (vald);
 
 –
@@ -1094,6 +1210,9 @@ il comune (vald) di Põltsamaa;
 –
 
 il comune (vald) di Puhja;
+
+Provvedimenti per prevenire lʼintroduzione della peste suina africana
+da taluni Stati membri dell’UE. O dellʼUSAV
 
 –
 
@@ -1137,12 +1256,11 @@ il comune (vald) di Väike-Maarja.
 
 3.2
 
+916.443.107
+
 Lettonia
 
 Le seguenti zone in Lettonia:
-
-12
-
 –
 
 nel comune (novads) di Limbažu, le frazioni (pagasti) di Viļķenes, Pāles e
@@ -1164,9 +1282,6 @@ il comune (novads) di Alojas;
 –
 
 il comune (novads) di Beverīinas;
-
-Provvedimenti per prevenire lʼintroduzione della peste suina africana
-da taluni Stati membri dell’UE. O dellʼUSAV
 
 –
 
@@ -1223,7 +1338,9 @@ il comune (novads) di Rūjienas;
 –
 
 il comune (novads) di Strenču;
+13
 
+916.443.107
 –
 
 il comune (novads) di Valkas;
@@ -1250,11 +1367,14 @@ la città (republikas pilsēta) di Rēzekne.
 
 3.3
 
-916.443.107
+Produzione agricola
 
 Lituania
 
 Le seguenti zone in Lituania:
+
+14
+
 –
 
 nel comune distrettuale (rajono savivaldybė) di Anykščiai, la frazione
@@ -1273,12 +1393,7 @@ Gireliai, Jagėlava, Juljanava, Kuigaliai, Liepkalniai, Martyniškiai, Milašiš
 
 nel comune distrettuale (rajono savivaldybė) di Kaišiadorys, le frazioni
 (seniūnija) di Palomenės, Pravieniškių e la parte della frazione (seniūnija) di
-Rumšiškių situata a nord dell'autostrada A1;
-13
-
-916.443.107
-
-Produzione agricola
+Rumšiškių situata a nord dell’autostrada A1;
 
 –
 
@@ -1330,6 +1445,9 @@ il comune distrettuale (rajono savivaldybė) di Trakai;
 
 il comune distrettuale (rajono savivaldybė) di Utena;
 
+Provvedimenti per prevenire lʼintroduzione della peste suina africana
+da taluni Stati membri dell’UE. O dellʼUSAV
+
 –
 
 il comune distrettuale (rajono savivaldybė) di Zarasai;
@@ -1340,6 +1458,8 @@ il comune (savivaldybe) di Visaginas.
 
 3.4
 
+916.443.107
+
 Polonia
 
 Le seguenti zone in Polonia:
@@ -1349,7 +1469,8 @@ Nel voivodato della Podlachia:
 
 –
 
-i comuni (gminy) di Gródek e Michałowo nella provincia (powiat) di Białystok;
+i comuni (gminy) di Gródek e Michałowo nella provincia (powiat) di
+Białystok;
 
 –
 
@@ -1362,4 +1483,10 @@ tale virus: zone dove la malattia è endemica
 Le seguenti zone in Italia:
 tutto il territorio della Sardegna.
 
-14
+15
+
+916.443.107
+
+16
+
+Produzione agricola
