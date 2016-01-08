@@ -4,8 +4,8 @@ sr: "916.443.107"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/583"
 title: "Verordnung des BLV vom 21. Oktober 2014 über Massnahmen zur Verhinderung der Einschleppung der Afrikanischen Schweinepest aus bestimmten Mitgliedstaaten der Europäischen Union"
 lang: "de"
-version: "2015-10-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/583/20151014/de/pdf-a/fedlex-data-admin-ch-eli-cc-2014-583-20151014-de-pdf-a.pdf"
+version: "2016-01-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/583/20160109/de/pdf-a/fedlex-data-admin-ch-eli-cc-2014-583-20160109-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,13 +14,13 @@ Verordnung des BLV
 über Massnahmen zur Verhinderung der Einschleppung
 der Afrikanischen Schweinepest aus bestimmten
 Mitgliedstaaten der Europäischen Union
-vom 21. Oktober 2014 (Stand am 14. Oktober 2015)
+vom 21. Oktober 2014 (Stand am 9. Januar 2016)
 
 Das Bundesamt für Lebensmittelsicherheit und Veterinärwesen (BLV),
 gestützt auf Artikel 24 Absatz 3 Buchstabe a des Tierseuchengesetzes vom
 1. Juli 19661
-und auf Artikel 33 Absatz 2 Buchstaben a und c der Verordnung vom
-18. April 20072 über die Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten,
+und auf Artikel 5 Absatz 4 der Verordnung vom 18. November 20152 über die
+Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr mit den EUMitgliedstaaten, Island und Norwegen,3
 verordnet:
 
 Art. 1
@@ -42,36 +42,46 @@ Einfuhr von lebenden Schweinen
 verboten.
 2 In Abweichung von Absatz 1 ist die Einfuhr von lebenden Schweinen aus den im
 
-Anhang Ziffer 1 aufgeführten Gebieten vom Verbot ausgenommen, wenn die Bedingungen von Artikel 8 Absatz 2 des Durchführungsbeschlusses 2014/709/EU3
-erfüllt sind.
+Anhang Ziffer 1 aufgeführten Gebieten vom Verbot ausgenommen, wenn die Bedingungen von Artikel 8 Absatz 2 des Durchführungsbeschlusses 2014/709/EU4
+erfüllt sind.5
 3 Die
 
 Einfuhr von lebenden Schweinen nach Absatz 2 muss von einer Gesundheitsbescheinigung begleitet sein, die folgenden Hinweis enthalten muss:
-«Schweine entsprechen Artikel 8 Absatz 2 des Durchführungsbeschlusses 2014/
-709/EU der Kommission (*).
-(*) ABl. L 295 vom 11.10.2014, S. 63.»
 
 AS 2014 3355
 1
 SR 916.40
 2
-SR 916.443.10
+SR 916.443.11
 3
-Durchführungsbeschluss 2014/709/EU der Kommission vom 9. Okt. 2014 mit tierseuchenrechtlichen Massnahmen zur Bekämpfung der Afrikanischen Schweinepest
-in bestimmten Mitgliedstaaten und zur Aufhebung des Durchführungsbeschlusses
-2014/178/EU, Fassung gemäss ABl. L 295 vom 11.10.2014, S. 63.
+Fassung gemäss Ziff. I der V des BLV vom 7. Jan. 2016, in Kraft seit 9. Jan. 2016
+(AS 2016 7).
+4
+Durchführungsbeschluss 2014/709/EU der Kommission vom 9. Oktober 2014 mit tierseuchenrechtlichen Massnahmen zur Bekämpfung der Afrikanischen Schweinepest in bestimmten Mitgliedstaaten und zur Aufhebung des Durchführungsbeschlusses
+2014/178/EU, ABl. L 295 vom 11.10.2014, S. 63; zuletzt geändert durch Durchführungsbeschluss (EU) 2015/2433, ABl. L 334 vom 22.12.2015, S. 46.
+5
+Fassung gemäss Ziff. I der V des BLV vom 7. Jan. 2016, in Kraft seit 9. Jan. 2016
+(AS 2016 7).
 
 1
 
 916.443.107
-Art. 3
 
 Landwirtschaftliche Produktion
 
+«Schweine entsprechen Artikel 8 Absatz 2 des Durchführungsbeschlusses 2014/
+709/EU der Kommission (*).
+(*) ABl. L 295 vom 11.10.2014, S. 63.»
+Art. 36
+
 Einfuhr von Schweinesperma, -eizellen und -embryonen
 
-Die Einfuhr von Schweinesperma, -eizellen und -embryonen aus den im Anhang
-Ziffern 2, 3 und 4 aufgeführten Gebieten ist verboten.
+1 Die Einfuhr von Schweinesperma, -eizellen und -embryonen aus den im Anhang
+
+Ziffern 2–4 aufgeführten Gebieten ist verboten.
+2 Die Einfuhr von durch Natursprung erzeugten Schweineembryonen aus den im
+
+Anhang Ziffer 1 aufgeführten Gebieten ist verboten.
 Art. 4
 
 Einfuhr von frischem Schweinefleisch und von bestimmten
@@ -89,7 +99,7 @@ Abweichung von Absatz 1 ist die Einfuhr von frischem Schweinefleisch,
 Schweinefleischzubereitungen und Schweinefleischerzeugnissen von Schweinen aus
 Haltungsbetrieben, die in den im Anhang Ziffern 2, 3 und 4 aufgeführten Gebieten
 liegen, vom Verbot ausgenommen, wenn die Bedingungen von Artikel 11 Absätze 2
-und 3 des Durchführungsbeschlusses 2014/709/EU4 erfüllt sind.
+und 3 des Durchführungsbeschlusses 2014/709/EU7 erfüllt sind.
 
 Art. 5
 
@@ -103,7 +113,7 @@ Abweichung von Artikel 4 ist die Einfuhr von frischem Schweinefleisch,
 Schweinefleischzubereitungen und Schweinefleischerzeugnissen von Schweinen aus
 Haltungsbetrieben, die in den im Anhang Ziffern 2, 3 und 4 aufgeführten Gebieten
 liegen, vom Verbot ausgenommen, wenn die Bedingungen von Artikel 13 des
-Durchführungsbeschlusses 2014/709/EU5 erfüllt sind.
+Durchführungsbeschlusses 2014/709/EU8 erfüllt sind.
 
 2 Die
 
@@ -111,7 +121,24 @@ Einfuhr nach Absatz 1 muss von der entsprechenden Genusstauglichkeitsbescheinigu
 «Erzeugnisse entsprechen dem Durchführungsbeschluss 2014/709/EU der Kommission vom 9. Oktober 2014 mit tierseuchenrechtlichen Massnahmen zur Bekämpfung
 der Afrikanischen Schweinepest in bestimmten Mitgliedstaaten (*).
 (*) ABl. L 295 vom 11.10.2014, S. 63.»
+
+6
+7
+8
+
+2
+
+Fassung gemäss Ziff. I der V des BLV vom 7. Jan. 2016, in Kraft seit 9. Jan. 2016
+(AS 2016 7).
+Siehe Fussnote zu Art. 2 Abs. 2.
+Siehe Fussnote zu Art. 2 Abs. 2.
+
+Massnahmen zur Verhinderung der Einschleppung der Afrikanischen
+Schweinepest aus bestimmten Mitgliedstaaten der EU. V des BLV
+
 Art. 6
+
+916.443.107
 
 Einfuhr von tierischen Nebenprodukten von Tieren der
 Schweinegattung
@@ -122,22 +149,9 @@ Einfuhr von Sendungen mit tierischen Nebenprodukten von Tieren der
 Schweinegattung aus Haltungsbetrieben, die in den im Anhang Ziffern 2, 3 und 4
 aufgeführten Gebieten liegen, ist verboten.
 
-4
-5
-
-2
-
-Siehe Fussnote zu Art. 2 Abs. 2.
-Siehe Fussnote zu Art. 2 Abs. 2.
-
-Massnahmen zur Verhinderung der Einschleppung der Afrikanischen
-Schweinepest aus bestimmten Mitgliedstaaten der EU. V des BLV
-
-916.443.107
-
 2 In Abweichung von Absatz 1 ist die Einfuhr von tierischen Nebenprodukten vom
 
-Verbot ausgenommen, wenn die Bedingungen von Artikel 10 Absatz 2 des Durchführungsbeschlusses 2014/709/EU6 erfüllt sind und den Sendungen ein entsprechendes Handelspapier beiliegt.
+Verbot ausgenommen, wenn die Bedingungen von Artikel 10 Absatz 2 des Durchführungsbeschlusses 2014/709/EU9 erfüllt sind und den Sendungen ein entsprechendes Handelspapier beiliegt.
 Art. 7
 
 Einfuhr von lebenden Wildschweinen, von frischem
@@ -153,7 +167,7 @@ Art. 8
 
 Aufhebung eines anderen Erlasses
 
-Die Verordnung des BLV vom 9. April 20147 über Massnahmen zur Verhinderung
+Die Verordnung des BLV vom 9. April 201410 über Massnahmen zur Verhinderung
 der Einschleppung der Afrikanischen Schweinepest aus bestimmten Mitgliedstaaten
 der Europäischen Union wird aufgehoben.
 Art. 9
@@ -162,8 +176,8 @@ Inkrafttreten
 
 Diese Verordnung tritt am 22. Oktober 2014 in Kraft.
 
-6
-7
+9
+10
 
 Siehe Fussnote zu Art. 2 Abs. 2.
 [AS 2014 927 2859]
@@ -174,8 +188,8 @@ Siehe Fussnote zu Art. 2 Abs. 2.
 
 Landwirtschaftliche Produktion
 
-Anhang8
-(Art. 2 Abs. 1 und 2, 3, 4 Abs. 1 und 2, 5 Abs. 1, 6 Abs. 1, 7)
+Anhang11
+(Art. 2 Abs. 1 und 2, 3, 4, 5 Abs. 1, 6 Abs. 1, 7)
 
 Betroffene Mitgliedstaaten und Gebiete
 1
@@ -186,14 +200,25 @@ Afrikanischen Schweinepest infizierten Wildschweinpopulation
 Estland
 
 Die folgenden Gebiete in Estland:
+–
 
-8
+11
 
 4
+
+Keila linn;
 
 –
 
 Kunda linn;
+
+–
+
+Loksa linn;
+
+–
+
+Maardu linn;
 
 –
 
@@ -205,11 +230,19 @@ Pärnu linn;
 
 –
 
-Harjumaa maakond;
+Saue linn;
+
+–
+
+Tallinn linn;
 
 –
 
 Läänemaa maakond;
+
+–
+
+der nördlich der Strasse Nr. 1 (E20) gelegene Teil der Kuusalu vald;
 
 –
 
@@ -229,11 +262,27 @@ Haljala vald;
 
 –
 
-Koonga vald;
+Harku vald;
 
 –
 
-Laekvere vald;
+Jõelähtme vald;
+
+–
+
+Keila vald;
+
+–
+
+Kernu vald;
+
+–
+
+Kiili vald;
+
+–
+
+Koonga vald;
 
 –
 
@@ -241,11 +290,41 @@ Lavassaare vald;
 
 –
 
+Nissi vald;
+
+–
+
+Padise vald;
+
+–
+
 Paikuse vald;
+
+Fassung gemäss Ziff. II der V des BLV vom 7. Jan. 2016, in Kraft seit 9. Jan. 2016
+(AS 2016 7).
+
+Massnahmen zur Verhinderung der Einschleppung der Afrikanischen
+Schweinepest aus bestimmten Mitgliedstaaten der EU. V des BLV
+
+–
+
+Raasiku vald;
+
+–
+
+Rae vald;
 
 –
 
 Rägavere vald;
+
+–
+
+Saku vald;
+
+–
+
+Saue vald;
 
 –
 
@@ -258,14 +337,6 @@ Sindi vald;
 –
 
 Sõmeru vald;
-
-–
-
-Surju vald;
-
-–
-
-Tahkuranna vald;
 
 –
 
@@ -285,17 +356,15 @@ Varbla vald;
 
 –
 
-Vihula vald;
-
-Fassung gemäss Ziff. I der V des BLV vom 12. Okt. 2015, in Kraft seit 14. Okt. 2015
-(AS 2015 3943).
-
-Massnahmen zur Verhinderung der Einschleppung der Afrikanischen
-Schweinepest aus bestimmten Mitgliedstaaten der EU. V des BLV
+Vasalemma vald;
 
 –
 
-Vinni vald;
+Vihula vald;
+
+–
+
+Viimsi vald;
 
 –
 
@@ -310,15 +379,11 @@ Lettland
 Die folgenden Gebiete in Lettland:
 –
 
-im Krimuldas novads die pagasts Krimuldas;
+im Ogres novads die pagasti Suntažu und Ogresgala;
 
 –
 
-im Ogres novads die pagasti Lauberes, Suntažu, Ķeipenes, Taurupes, Ogresgala und Mazozolu;
-
-–
-
-im Priekuļu novads die pagasti Priekuļu und Veselavas;
+Ādažu novads;
 
 –
 
@@ -326,7 +391,11 @@ Amatas novads;
 
 –
 
-Cēsu novads;
+Carnikavas novads;
+
+–
+
+Garkalnes novads;
 
 –
 
@@ -343,10 +412,6 @@ Jaunjelgavas novads;
 –
 
 Ķeguma novads;
-
-–
-
-Lielvārdes novads;
 
 –
 
@@ -367,11 +432,9 @@ Ropažu novads;
 –
 
 Salas novads;
+5
 
-–
-
-Sējas novads;
-
+916.443.107
 –
 
 Siguldas novads;
@@ -385,6 +448,8 @@ Vecumnieku novads;
 Viesītes novads.
 
 1.3
+
+Landwirtschaftliche Produktion
 
 Litauen
 
@@ -402,11 +467,6 @@ Pakruojo;
 –
 
 im Panevežys rajono savivaldybė die seniūnijos Krekenavos, Upytės, Naujamiesčio und Smilgių;
-5
-
-916.443.107
-
-Landwirtschaftliche Produktion
 
 –
 
@@ -453,14 +513,14 @@ In der województwo podlaskie:
 
 –
 
-im powiat augustowski die gminy Augustów mit der Stadt Augustów, Nowinka, Sztabin und Bargłów Kościelny;
+im powiat augustowski die gminy Augustów mit der Stadt Augustów, Nowinka, Płaska, Sztabin und Bargłów Kościelny;
 
 –
 
 im powiat białostocki die gminy Choroszcz, Juchnowiec Kościelny, Suraż,
 Turośń Kościelna, Tykocin, Łapy, Poświętne, Zawady, Dobrzyniewo Duże
 und ein Teil von Zabłudów (der südwestliche Teil der gmina, abgegrenzt
-durch die durch die Strasse Nr. 19 geschaffene und die Strasse Nr. 685 verlängerte Linie);
+durch die durch die Strasse Nr. 19 gebildete und die Strasse Nr. 685 verlängerte Linie);
 
 –
 
@@ -471,6 +531,11 @@ Dubicze Cerkiewne, Kleszczele und Czeremcha;
 
 im powiat siemiatycki die gminy Grodzisk, Dziadkowice und Milejczyce;
 
+Massnahmen zur Verhinderung der Einschleppung der Afrikanischen
+Schweinepest aus bestimmten Mitgliedstaaten der EU. V des BLV
+
+916.443.107
+
 –
 
 im powiat wysokomazowiecki die gminy Kobylin-Borzymy, Kulesze
@@ -478,7 +543,7 @@ Kościelne, Sokoły, Wysokie Mazowieckie mit der Stadt Wysokie Mazowieckie, Nowe
 
 –
 
-im powiat sejnénski die gminy Krasnopol und Puńsk;
+powiat sejneński;
 
 –
 
@@ -509,19 +574,14 @@ powiat M. Suwałki;
 
 powiat moniecki.
 
-Massnahmen zur Verhinderung der Einschleppung der Afrikanischen
-Schweinepest aus bestimmten Mitgliedstaaten der EU. V des BLV
-
 2
 2.1
-
-916.443.107
 
 Risiko hervorgerufen durch die mit dem Virus der
 Afrikanischen Schweinepest infizierte Wildschweinpopulation
 Estland
 
-Die folgenden Gebiete in Estland:
+Die folgenden Gebiete in Estland
 –
 
 Kallaste linn;
@@ -556,11 +616,15 @@ Raplamaa maakond;
 
 –
 
+der südlich der Strasse Nr. 1 (E20) gelegene Teil der Kuusalu vald;
+
+–
+
 der östlich der Bahnlinie Tallinn–Tartu gelegene Teil der Palamuse vald;
 
 –
 
-der westlich der Strasse Nr. 24126 gelegene Teil der Pärsti vald;
+der westlich der Strasse Nr. 24 126 gelegene Teil der Pärsti vald;
 
 –
 
@@ -583,7 +647,15 @@ der östlich der Bahnlinie Tallinn–Tartu gelegene Teil der Tartu vald;
 der Teil der Viiratsi vald, der westlich der Linie gelegen ist, die gebildet
 wird durch den westlichen Teil der Strasse Nr. 92 bis zur Kreuzung mit der
 Strasse Nr. 155, dann die Strasse Nr. 155 bis zur Kreuzung mit der Strasse
-Nr. 24156, dann die Strasse Nr. 24156 bis zur Querung des Flusses Verilaske, dann den Fluss Verilaske bis zur südlichen Grenze der vald;
+7
+
+916.443.107
+
+Landwirtschaftliche Produktion
+
+Nr. 24 156, dann die Strasse Nr. 24 156 bis zur Querung des Flusses Verilaske, dann den Fluss Verilaske bis zur südlichen Grenze der vald;
+
+8
 
 –
 
@@ -591,11 +663,23 @@ Abja vald;
 
 –
 
+Aegviidu vald;
+
+–
+
 Alatskivi vald;
 
 –
 
+Anija vald;
+
+–
+
 Häädemeeste vald;
+
+–
+
+Haaslava vald;
 
 –
 
@@ -623,15 +707,24 @@ Kõpu vald;
 
 –
 
+Kose vald;
+
+–
+
+Kõue vald;
+
+–
+
+Laekvere vald;
+
+–
+
 Luunja vald;
 
 –
 
 Mäksa vald;
 
-7
-
-916.443.107
 –
 
 Meeksi vald;
@@ -662,6 +755,14 @@ Saare vald;
 
 –
 
+Surju vald;
+
+–
+
+Tahkuranna vald;
+
+–
+
 Tapa vald;
 
 –
@@ -674,21 +775,25 @@ Vara vald;
 
 –
 
+Vinni vald;
+
+–
+
 Võnnu vald.
+
+Massnahmen zur Verhinderung der Einschleppung der Afrikanischen
+Schweinepest aus bestimmten Mitgliedstaaten der EU. V des BLV
 
 2.2
 
-Landwirtschaftliche Produktion
+916.443.107
 
 Lettland
 
 Die folgenden Gebiete in Lettland:
-
-8
-
 –
 
-im Krimuldas novads die pagasts Lēdurgas;
+Krimuldas novads;
 
 –
 
@@ -696,11 +801,11 @@ im Limbažu novads die pagasti Skultes, Vidridžu, Limbažu und Umurgas;
 
 –
 
-im Ogres novads die pagasti Krapes, Madlienas und Menģeles;
+im Ogres novads die pagasti Krapes, Ķeipenes, Lauberes, Madlienas, Mazozolu, Menģeles und Taurupes;
 
 –
 
-im Priekuļu novads die pagasti Liepas und Mārsnēnu;
+Priekuļu novads;
 
 –
 
@@ -729,6 +834,10 @@ Baltinavas novads;
 –
 
 Balvi novads;
+
+–
+
+Cēsu novads;
 
 –
 
@@ -766,8 +875,9 @@ Kokneses novads;
 
 Krustpils novads;
 
-Massnahmen zur Verhinderung der Einschleppung der Afrikanischen
-Schweinepest aus bestimmten Mitgliedstaaten der EU. V des BLV
+–
+
+Lielvārdes novads;
 
 –
 
@@ -799,6 +909,16 @@ Rugāju novads;
 
 –
 
+Saulkrastu novads;
+
+–
+
+Sējas novads;
+9
+
+916.443.107
+–
+
 Skrīveru novads;
 
 –
@@ -827,11 +947,14 @@ Valmiera republikas pilsēta.
 
 2.3
 
-916.443.107
+Landwirtschaftliche Produktion
 
 Litauen
 
 Die folgenden Gebiete in Litauen:
+
+10
+
 –
 
 im Anykščiai rajono savivaldybė die seniūnijos Andrioniškis, Anykščiai,
@@ -845,8 +968,7 @@ im Jonava rajono savivaldybė die seniūnijos Šilų und Bukonių, in der seniū
 –
 
 im Kaišiadorys rajono savivaldybė die seniūnijos Kaišiadorių apylinkės,
-Kruonio, Nemaitonių, Paparčių, Žąslių, Žiežmarių, Žiežmarių apylinkės
-sowie der südlich der Strasse N. A1 gelegene Teil der seniūnija Rumšiškių;
+Kruonio, Nemaitonių, Paparčių, Žąslių, Žiežmarių, Žiežmarių apylinkės sowie der südlich der Strasse N. A1 gelegene Teil der seniūnija Rumšiškių;
 
 –
 
@@ -864,12 +986,6 @@ Kėdainių miesto;
 
 im Panevėžys rajono savivaldybė die seniūnijos Karsakiškio, Miežiškių,
 Paįstrio, Panevėžio, Ramygalos, Raguvos, Vadoklių und Velžio;
-
-9
-
-916.443.107
-
-Landwirtschaftliche Produktion
 
 –
 
@@ -899,6 +1015,9 @@ Panevėžys miesto savivaldybė;
 –
 
 Vilnius miesto savivaldybė;
+
+Massnahmen zur Verhinderung der Einschleppung der Afrikanischen
+Schweinepest aus bestimmten Mitgliedstaaten der EU. V des BLV
 
 –
 
@@ -942,18 +1061,17 @@ Elektrėnai savivaldybė.
 
 2.4
 
+916.443.107
+
 Polen
 
 Die folgenden Gebiete in Polen:
 In der województwo podlaskie:
-
-10
-
 –
 
 im powiat białostocki die gminy Czarna Białostocka, Supraśl, Wasilków und
 ein Teil von Zabłudów (der nordöstliche Teil der gmina, abgegrenzt durch
-die durch die Strasse Nr. 19 geschaffene und die Strasse Nr. 685 verlängerte
+die durch die Strasse Nr. 19 gebildete und die Strasse Nr. 685 verlängerte
 Linie);
 
 –
@@ -963,29 +1081,20 @@ und Sidra;
 
 –
 
-im powiat sejnénski die gminy Giby und Sejny mit der Stadt Sejny;
-
-–
-
-im powiat augustowski die gminy Lipsk und Płaska;
+im powiat augustowski die gmina Lipsk;
 
 –
 
 im powiat hajnowski die gminy Narew, Narewka und Białowieża.
 
-Massnahmen zur Verhinderung der Einschleppung der Afrikanischen
-Schweinepest aus bestimmten Mitgliedstaaten der EU. V des BLV
-
 3
 
 3.1
 
-916.443.107
-
 Risiko hervorgerufen durch mit dem Virus der Afrikanischen
-Schweinepest infizierte Schweinehaltungsbetriebe und durch die
-mit diesem Virus infizierte Wildschweinpopulation: Gebiete mit
-instabiler epidemiologischer Lage
+Schweinepest infizierte Schweinehaltungsbetriebe und
+durch die mit diesem Virus infizierte Wildschweinpopulation:
+Gebiete mit instabiler epidemiologischer Lage
 Estland
 
 Die folgenden Gebiete in Estland:
@@ -1012,7 +1121,9 @@ Järvamaa maakond;
 –
 
 Valgamaa maakond;
+11
 
+916.443.107
 –
 
 Võrumaa maakond;
@@ -1044,9 +1155,8 @@ der westlich der Bahnlinie Tallinn–Tartu gelegene Teil der Tartu vald;
 –
 
 der Teil der Viiratsi vald, der östlich der Linie gelegen ist, die gebildet wird
-durch den westlichen Teil der Strasse Nr. 92 bis zur Kreuzung mit der
-Strasse Nr. 155, dann die Strasse Nr. 155 bis zur Kreuzung mit der Strasse
-Nr. 24156, dann die Strasse Nr. 24156 bis zur Querung des Flusses Verilaske, dann den Fluss Verilaske bis zur südlichen Grenze der vald;
+durch den westlichen Teil der Strasse Nr. 92 bis zur Kreuzung mit der Strasse Nr. 155, dann die Strasse Nr. 155 bis zur Kreuzung mit der Strasse
+Nr. 24 156, dann die Strasse Nr. 24 156 bis zur Querung des Flusses Verilaske, dann den Fluss Verilaske bis zur südlichen Grenze der vald;
 
 –
 
@@ -1092,9 +1202,6 @@ Puhja vald;
 
 Puurmani vald;
 
-11
-
-916.443.107
 –
 
 Rakke vald;
@@ -1117,7 +1224,7 @@ Tähtvere vald;
 
 –
 
-Tarvastu vald,
+Tarvastu vald;
 
 –
 
@@ -1133,13 +1240,15 @@ Väike-Maarja vald.
 
 3.2
 
-Landwirtschaftliche Produktion
-
 Lettland
 
 Die folgenden Gebiete in Lettland:
-
 12
+
+Landwirtschaftliche Produktion
+
+Massnahmen zur Verhinderung der Einschleppung der Afrikanischen
+Schweinepest aus bestimmten Mitgliedstaaten der EU. V des BLV
 
 –
 
@@ -1229,9 +1338,6 @@ Vārkavas novads;
 
 Viļānu novads;
 
-Massnahmen zur Verhinderung der Einschleppung der Afrikanischen
-Schweinepest aus bestimmten Mitgliedstaaten der EU. V des BLV
-
 –
 
 Zilupes novads;
@@ -1262,8 +1368,17 @@ im Jonava rajono savivaldybė die seniūnijos Upninkų, Ruklos, Dumsių,
 Užusalių, Kulvos und in der seniūnija Žeimiai die kaimai Akliai, Akmeniai,
 Barsukinė, Blauzdžiai, Gireliai, Jagėlava, Juljanava, Kuigaliai, Liepkalniai,
 Martyniškiai, Milašiškiai, Mimaliai, Naujasodis, Normainiai I, Paduobiai,
-Palankesiai, Pamelnytėlė, Pėdžiai, Skrynės, Svalkeniai, Terespolis,
+
+13
+
+916.443.107
+
+Landwirtschaftliche Produktion
+
+Palankesiai, Pamelnytėlė, Pėdžiai, Skrynės, Svalkeniai,
 Varpėnai, Žeimių gst., Žieveliškiai und Žeimių miestelis;
+
+Terespolis,
 
 –
 
@@ -1329,13 +1444,7 @@ Zarasai rajono savivaldybė;
 
 Visaginas savivaldybė.
 
-13
-
-916.443.107
-
 3.4
-
-Landwirtschaftliche Produktion
 
 Polen
 
@@ -1353,9 +1462,9 @@ im powiat białostocki die gminy Gródek und Michałowo;
 im powiat sokólski die gminy Krynki, Kuźnica, Sokółka und Szudziałowo.
 
 Risiko hervorgerufen durch mit dem Virus der Afrikanischen
-Schweinepest infizierte Schweinehaltungsbetriebe und durch die
-mit diesem Virus infizierte Wildschweinpopulation: Gebiete,
-in denen die Krankheit endemisch vorkommt
+Schweinepest infizierte Schweinehaltungsbetriebe und
+durch die mit diesem Virus infizierte Wildschweinpopulation:
+Gebiete, in denen die Krankheit endemisch vorkommt
 
 Die folgenden Gebiete in Italien:
 Alle Gebiete Sardiniens.
