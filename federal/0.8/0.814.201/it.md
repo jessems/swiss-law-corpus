@@ -4,8 +4,8 @@ sr: "0.814.201"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/207"
 title: "Protocollo del 17 giugno 1999 su acqua e salute della Convenzione del 1992 sulla protezione e l'utilizzazione dei corsi d'acqua transfrontalieri e dei laghi internazionali"
 lang: "it"
-version: "2012-11-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/207/20121129/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-207-20121129-it-pdf-a.pdf"
+version: "2016-01-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/207/20160113/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-207-20160113-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approvato dall’Assemblea federale il 23 giugno 20062
 Ratificato con strumenti depositati dalla Svizzera il 27 ottobre 2006
 Entrato in vigore per la Svizzera il 25 gennaio 2007
 
-(Stato 29 novembre 2012)
+(Stato 13 gennaio 2016)
 
 Le Parti al presente Protocollo,
 rammentando che l’acqua è un elemento essenziale per la vita e che la disponibilità
@@ -46,8 +46,7 @@ consci anche che la sorveglianza delle patologie legate all’utilizzo idrico e 
 
 RU 2007 1277; FF 2004 6049
 1
-I testi originali tedesco e francese sono pubblicati sotto lo stesso numero nell’ediz. ted. e
-franc. della presente Raccolta.
+Dai testi originali tedesco e francese.
 2
 RU 2007 1275
 
@@ -103,8 +102,7 @@ RS 0.814.20
 RS 0.814.06
 RS 0.814.04
 
-Protezione e utilizzazione dei corsi d’acqua transfrontalieri
-e dei laghi internazionali. Prot. su acqua e salute
+Acqua e salute. Prot.
 
 Art. 1
 
@@ -168,8 +166,7 @@ b)
 
 un sistema di raccolta e di depurazione che serve una serie di nuclei domestici o di imprese e che eventualmente garantisce anche la raccolta, il trasporto, il trattamento e lo smaltimento o il riutilizzo delle acque reflue industriali,
 
-che sia fornito da un ente del settore pubblico, da un’impresa privata o da una
-partnership dei due settori;
+che sia fornito da un ente del settore pubblico, da un’impresa privata o da una partnership dei due settori;
 10. l’espressione «piano di gestione idrica» designa un piano per lo sviluppo, la
 gestione, la protezione e/o l’utilizzo delle acque all’interno di una zona di territorio o
 di una falda acquifera sotterranea, ivi compresa la protezione degli ecosistemi associati;
@@ -206,8 +203,7 @@ sotto dello Stato;
 
 4
 
-Protezione e utilizzazione dei corsi d’acqua transfrontalieri
-e dei laghi internazionali. Prot. su acqua e salute
+Acqua e salute. Prot.
 
 0.814.201
 
@@ -340,8 +336,7 @@ relazione ad un’azione proposta, devono rispettare le disposizioni del paragra
 presente articolo rispetto alla medesima azione.
 6
 
-Protezione e utilizzazione dei corsi d’acqua transfrontalieri
-e dei laghi internazionali. Prot. su acqua e salute
+Acqua e salute. Prot.
 
 0.814.201
 
@@ -472,8 +467,7 @@ non pregiudichi la salute umana e alla protezione degli ecosistemi acquatici.
 
 8
 
-Protezione e utilizzazione dei corsi d’acqua transfrontalieri
-e dei laghi internazionali. Prot. su acqua e salute
+Acqua e salute. Prot.
 
 0.814.201
 
@@ -610,8 +604,7 @@ istituisce e mantiene in vigore accordi, compresi eventuali accordi giuridici e
 istituzionali, per il controllo, la promozione del conseguimento ed eventualmente l’esecuzione di altre norme e livelli di prestazione per i quali vengono
 definiti i traguardi di cui al paragrafo 2 del presente articolo.
 
-Protezione e utilizzazione dei corsi d’acqua transfrontalieri
-e dei laghi internazionali. Prot. su acqua e salute
+Acqua e salute. Prot.
 
 Art. 7
 
@@ -660,15 +653,14 @@ significativi rischi di epidemie o casi di tale natura, compresi quelli
 derivanti da incidenti di inquinamento idrico o fenomeni meteorologici
 estremi,
 ii) notificare, in maniera chiara e tempestiva, alle autorità pubbliche competenti le suddette epidemie, incidenti o rischi,
-
+iii) in caso di un eventuale e imminente rischio per la salute pubblica dovuto a una patologia connessa con l’utilizzo idrico, divulgare al pubblico
+potenzialmente interessato tutte le informazioni a disposizione delle
 11
 
 0.814.201
 
 Protezione dell’equilibrio ecologico
 
-iii) in caso di un eventuale e imminente rischio per la salute pubblica dovuto a una patologia connessa con l’utilizzo idrico, divulgare al pubblico
-potenzialmente interessato tutte le informazioni a disposizione delle
 autorità pubbliche che potrebbero consentire al medesimo di impedire
 l’insorgenza di tale rischio o di limitarne le conseguenze,
 iv) fornire raccomandazioni alle autorità pubbliche competenti ed eventualmente al pubblico sulle misure preventive o correttive;
@@ -724,16 +716,15 @@ sanità pubblica.
 tecnico necessario per la gestione delle risorse idriche e per l’esercizio dei sistemi di
 fornitura idrica e di raccolta e depurazione e promuovono l’aggiornamento e il
 perfezionamento delle conoscenze e delle specializzazioni di tale personale. Le
+attività di istruzione e di formazione comprendono gli aspetti pertinenti riguardanti
+la salute pubblica.
 
 12
 
-Protezione e utilizzazione dei corsi d’acqua transfrontalieri
-e dei laghi internazionali. Prot. su acqua e salute
+Acqua e salute. Prot.
 
 0.814.201
 
-attività di istruzione e di formazione comprendono gli aspetti pertinenti riguardanti
-la salute pubblica.
 4. Le Parti promuovono:
 a)
 
@@ -790,17 +781,18 @@ b)
 la richiesta di informazioni sia manifestamente infondata o sia formulata in
 modo troppo generico; oppure
 
-13
-
-0.814.201
 c)
-
-Protezione dell’equilibrio ecologico
 
 le informazioni riguardino una documentazione in corso di completamento o
 comunicazioni interne delle autorità pubbliche, sempre che siffatta deroga
 sia prevista dalla legge o dalla prassi nazionale, tenuto conto dell’interesse
 pubblico cui è preordinata la rivelazione dell’informazione.
+
+13
+
+0.814.201
+
+Protezione dell’equilibrio ecologico
 
 5. Ai sensi del presente Protocollo le autorità pubbliche non sono tenute a pubblicare o a divulgare informazioni al pubblico qualora tale diffusione pregiudichi:
 a)
@@ -866,17 +858,13 @@ Azione internazionale congiunta e coordinata
 
 In forza dell’articolo 11 lettera a) le Parti promuovono la cooperazione nell’ambito
 di azioni internazionali per:
-a)
 
 14
 
+a)
+
 la definizione di traguardi comunemente accettati per le materie di cui
 all’articolo 6 paragrafo 2;
-
-Protezione e utilizzazione dei corsi d’acqua transfrontalieri
-e dei laghi internazionali. Prot. su acqua e salute
-
-0.814.201
 
 b)
 
@@ -884,6 +872,10 @@ l’elaborazione di indicatori ai fini dell’articolo 7 paragrafo 1 lettera b) 
 dimostrare in che misura le azioni intraprese contro le patologie connesse
 con l’utilizzo idrico abbiano dato risultati per la prevenzione, il controllo e la
 riduzione delle patologie medesime;
+
+Acqua e salute. Prot.
+
+0.814.201
 
 c)
 
@@ -938,12 +930,6 @@ intervenire in caso di epidemie o di casi di patologie connesse con l’utilizzo
 idrico e di rischi significativi di tali epidemie o casi, in particolare se dovuti
 a incidenti di inquinamento idrico o a fenomeni meteorologici estremi;
 
-15
-
-0.814.201
-
-Protezione dell’equilibrio ecologico
-
 c)
 
 sulla base dei principi dell’uguaglianza e della reciprocità, adeguano i propri
@@ -952,7 +938,12 @@ al fine di eliminare ogni eventuale incongruenza con i principi di base del
 presente Protocollo e di definire i rapporti e la condotta reciproci per quanto
 concerne le finalità del presente Protocollo;
 
+15
+
+0.814.201
 d)
+
+Protezione dell’equilibrio ecologico
 
 si consultano reciprocamente, su richiesta di una di esse, sull’importanza di
 eventuali effetti negativi per la salute umana che una patologia connessa con
@@ -968,9 +959,6 @@ Sostegno internazionale alle azioni nazionali
 Nell’ambito della cooperazione e dell’assistenza reciproche per l’attuazione di piani
 nazionali e locali a norma dell’articolo 11 lettera b) le Parti valutano, in particolare,
 come meglio contribuire ad incentivare:
-
-16
-
 a)
 
 la preparazione di piani di gestione idrica a livello transfrontaliero, nazionale
@@ -1016,19 +1004,21 @@ i)
 la garanzia qualità per le attività di monitoraggio, compresa la comparabilità
 tra i laboratori.
 
-Protezione e utilizzazione dei corsi d’acqua transfrontalieri
-e dei laghi internazionali. Prot. su acqua e salute
-
 Art. 15
-
-0.814.201
 
 Controllo dell’osservanza delle disposizioni
 
 Le Parti controllano la conformità delle Parti alle disposizioni del presente Protocollo sulla base dei riesami e delle valutazioni di cui all’articolo 7. Nel corso della
 prima riunione le Parti istituiscono accordi multilaterali di natura non contenziosa,
 extragiudiziale e consultiva per il controllo della conformità. Tali accordi consentono un’adeguata partecipazione del pubblico.
+
+16
+
+Acqua e salute. Prot.
+
 Art. 16
+
+0.814.201
 
 Riunione delle Parti
 
@@ -1072,12 +1062,6 @@ stabiliscono le modalità di partecipazione degli altri organismi internazionali
 competenti, governativi e non governativi, alle riunioni e alle altre attività
 afferenti al conseguimento degli obiettivi del presente Protocollo;
 
-17
-
-0.814.201
-
-Protezione dell’equilibrio ecologico
-
 g)
 
 valutano la necessità di adottare ulteriori disposizioni in materia di accesso
@@ -1094,6 +1078,12 @@ congiuntamente ai sensi del presente Protocollo e della Convenzione, e istituisc
 i)
 
 discutono e adottano linee guida e raccomandazioni che promuovano l’attuazione delle disposizioni del presente Protocollo;
+
+17
+
+0.814.201
+
+Protezione dell’equilibrio ecologico
 
 j)
 
@@ -1152,14 +1142,6 @@ Modifica del Protocollo
 1. Qualsiasi Parte può proporre modificazioni del presente Protocollo.
 2. Le proposte di modificazione del presente Protocollo sono valutate nel corso di
 una riunione delle Parti.
-
-18
-
-Protezione e utilizzazione dei corsi d’acqua transfrontalieri
-e dei laghi internazionali. Prot. su acqua e salute
-
-0.814.201
-
 3. Il testo delle proposte di modificazione del presente Protocollo deve essere
 comunicato per iscritto al segretariato, che lo trasmette a tutte le Parti almeno novanta giorni prima della riunione alla quale sarà presentato per l’adozione.
 4. Ogni modificazione del presente Protocollo è adottata all’unanimità dei rappresentanti delle Parti convenuti alla riunione. Il segretariato comunica le modificazioni
@@ -1167,7 +1149,13 @@ adottate al depositario, che le trasmette a tutte le Parti per l’accettazione.
 susseguente la ricezione, presso il depositario, degli strumenti di accettazione di
 almeno due terzi di queste Parti. Successivamente esse entrano in vigore, per qualsiasi altra Parte, nel novantesimo giorno successivo a quello in cui essa ha depositato
 il proprio strumento di accettazione delle modificazioni.
+18
+
+Acqua e salute. Prot.
+
 Art. 19
+
+0.814.201
 
 Diritto di voto
 
@@ -1200,12 +1188,7 @@ b)
 in ogni altro caso, il deferimento della controversia alla Corte internazionale
 di giustizia, salvo che le Parti accettino l’arbitrato o altre forme di composizione delle controversie.
 
-19
-
-0.814.201
 Art. 21
-
-Protezione dell’equilibrio ecologico
 
 Sottoscrizione
 
@@ -1218,7 +1201,13 @@ per l’Europa ai sensi del paragrafo 8 della risoluzione del Consiglio economic
 sociale 36 (IV) del 28 marzo 1947, nonché per le organizzazioni d’integrazione
 economica regionale costituite da Stati sovrani, membri della Commissione economica per l’Europa o del Comitato regionale per l’Europa dell’Organizzazione mondiale della sanità, che abbiano loro trasferito competenze attinenti a materie disciplinate dal presente Protocollo, ivi inclusa la competenza a concludere trattati su tali
 materie.
+
+19
+
+0.814.201
 Art. 22
+
+Protezione dell’equilibrio ecologico
 
 Ratifica, accettazione, approvazione o adesione
 
@@ -1245,13 +1234,6 @@ Entrata in vigore
 1. Il presente Protocollo entra in vigore il novantesimo giorno successivo al deposito del sedicesimo strumento di ratifica, di accettazione, di approvazione o di adesione.
 2. Ai fini del paragrafo 1, lo strumento depositato da un’organizzazione d’integrazione economica regionale non viene computato in aggiunta a quelli depositati dagli
 Stati membri dell’organizzazione stessa.
-20
-
-Protezione e utilizzazione dei corsi d’acqua transfrontalieri
-e dei laghi internazionali. Prot. su acqua e salute
-
-0.814.201
-
 3. Per ogni Stato od organizzazione di cui all’articolo 21 che ratifichi, accetti o
 approvi il presente Protocollo o aderisca allo stesso successivamente al deposito del
 sedicesimo strumento di ratifica, accettazione, approvazione o adesione, il Protocollo entra in vigore il novantesimo giorno successivo a quello in cui lo Stato stesso
@@ -1263,7 +1245,14 @@ Denuncia
 Ciascuna Parte può, con notifica scritta al depositario, denunciare in ogni momento
 il presente Protocollo dopo che siano trascorsi tre anni dal giorno in cui esso è entrata in vigore nei suoi confronti. Gli effetti della denuncia decorrono dal novantesimo
 giorno successivo alla sua ricezione presso il depositario.
+
+20
+
+Acqua e salute. Prot.
+
 Art. 25
+
+0.814.201
 
 Depositario
 
@@ -1286,7 +1275,7 @@ Fatto a Londra, il diciassette giugno millenovencentonovantanove.
 
 Protezione dell’equilibrio ecologico
 
-Campo d’applicazione il 29 novembre 20128
+Campo d’applicazione il 13 gennaio 20168
 Stati partecipanti
 
 Ratifica
@@ -1312,6 +1301,7 @@ Paesi Bassi
 Portogallo
 Romania
 Russia
+Serbia
 Slovacchia
 Spagna
 Svizzera
@@ -1338,6 +1328,7 @@ Ungheria
 6 settembre
 5 gennaio
 31 dicembre
+16 aprile
 2 ottobre
 24 settembre
 27 ottobre
@@ -1370,6 +1361,7 @@ Entrata in vigore
 2006
 2001
 1999
+2013 A
 2001
 2009
 2006
@@ -1396,13 +1388,14 @@ Entrata in vigore
 5 dicembre
 4 agosto
 4 agosto
+15 luglio
 4 agosto
 23 dicembre
 25 gennaio
 4 agosto
 4 agosto
 
-RU 2007 1277, 2010 3615 e 2013 285.
+RU 2007 1277, 2010 3615, 2013 285 e 2016 379.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
 DFAE (www.dfae.admin.ch/trattati).
 
@@ -1426,6 +1419,7 @@ DFAE (www.dfae.admin.ch/trattati).
 2006
 2005
 2005
+2013
 2005
 2009
 2007
