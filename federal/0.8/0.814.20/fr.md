@@ -4,8 +4,8 @@ sr: "0.814.20"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/835_835_835"
 title: "Convention du 17 mars 1992 sur la protection et l'utilisation des cours d'eau transfrontières et des lacs internationaux (avec annexes)"
 lang: "fr"
-version: "2013-02-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/835_835_835/20130206/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-835_835_835-20130206-fr-pdf-a.pdf"
+version: "2016-01-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/835_835_835/20160113/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-835_835_835-20160113-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,8 @@ Conclue à Helsinki le 17 mars 1992
 Approuvée par l’Assemblée fédérale le 2 juin 19941
 Instrument de ratification déposé par la Suisse le 23 mai 1995
 Entrée en vigueur pour la Suisse le 6 octobre 1996
-(Etat le 6 février 2013)
+
+(Etat le 13 janvier 2016)
 
 Préambule
 Les Parties à la présente Convention,
@@ -67,6 +68,7 @@ pour l’Europe à ses quarante-deuxième et quarante-quatrième sessions, respe
 (Sofia (Bulgarie), 16 octobre – 3 novembre 1989),
 soulignant que la coopération entre pays membres en matière de protection et d’utilisation des eaux transfrontières doit se traduire en priorité par l’élaboration d’accords entre pays riverains des mêmes eaux, surtout lorsqu’il n’en existe pas encore,
 sont convenues de ce qui suit:
+
 Art. 1
 
 Définitions
@@ -125,7 +127,9 @@ lorsqu’elles sont persistantes.
 présente Convention).
 
 Partie I
+
 Dispositions applicables à toutes les Parties
+
 Art. 2
 
 Dispositions générales
@@ -366,13 +370,15 @@ nationale.
 Protection et utilisation des cours d’eau transfrontières
 et des lacs internationaux. Conv.
 
-0.814.20
-
 Partie II
+
 Dispositions applicables aux Parties riveraines
+
 Art. 9
 
 Coopération bilatérale et multilatérale
+
+0.814.20
 
 1. Les Parties riveraines concluent, sur une base d’égalité et de réciprocité, des
 accords bilatéraux ou multilatéraux ou d’autres arrangements, quand il n’en existe
@@ -602,13 +608,15 @@ qu’ils puissent obtenir copie de ces informations contre paiement de frais rai
 Protection et utilisation des cours d’eau transfrontières
 et des lacs internationaux. Conv.
 
-0.814.20
-
 Partie III
+
 Dispositions institutionnelles et dispositions finales
+
 Art. 17
 
 Réunion des Parties
+
+0.814.20
 
 1. La première réunion des Parties est convoquée un an au plus tard après la date
 d’entrée en vigueur de la présente Convention. Par la suite, des réunions ordinaires
@@ -644,8 +652,7 @@ l’adoptent par consensus;
 
 e)
 
-examinent et adoptent des propositions d’amendements à la présente
-Convention;
+examinent et adoptent des propositions d’amendements à la présente Convention;
 
 f)
 
@@ -769,8 +776,7 @@ son instrument d’adhésion, ledit Etat indique avoir obtenu l’accord de la R
 des Parties pour adhérer à la Convention, et précise la date à laquelle il a reçu notification de cet accord. La Réunion des Parties n’examinera aucune demande émanant
 de Membres de l’Organisation des Nations Unies qui sollicitent son accord pour
 adhérer à la Convention avant que le présent paragraphe ne soit entré en vigueur à
-l’égard de tous les Etats et de toutes les organisations qui étaient Parties à la
-Convention au 28 novembre 2003.
+l’égard de tous les Etats et de toutes les organisations qui étaient Parties à la Convention au 28 novembre 2003.
 4.4 Toute organisation visée à l’art. 23 qui devient Partie à la présente Convention
 sans qu’aucun de ses Etats membres n’en soit Partie est liée par toutes les obligations qui découlent de la Convention. Lorsqu’un ou plusieurs Etats membres d’une
 telle organisation sont Parties à la présente Convention, cette organisation et ses
@@ -1104,18 +1110,18 @@ cet effet de la même manière que le premier.
 
 Protection de l’équilibre écologique
 
-Champ d’application le 29 novembre 20127
+Champ d’application le 13 janvier 20167
 Etats parties
 
 Ratification
 Adhésion (A)
 
-Albanie
+Albanie a
 Allemagne* a
 Autriche* a
-Azerbaïdjan
+Azerbaïdjan a
 Bélarus
-Belgique
+Belgique a
 Bosnie et Herzégovine a
 Bulgarie a
 Croatie a
@@ -1127,12 +1133,14 @@ France* a
 Grèce
 Hongrie a
 Italie a
-Kazakhstan
+Kazakhstan a
 Lettonie a
 Liechtenstein* a
 Lituanie* a
 Luxembourg a
+Macédoine a
 Moldova a
+Monténégro a
 Norvège a
 Ouzbékistan a
 Pays-Bas* a b
@@ -1143,9 +1151,10 @@ Roumanie a
 Russie
 Serbie a
 Slovaquie
-Slovénie
+Slovénie a
 Suède a
 Suisse a
+Turkménistan
 
 5 janvier
 30 janvier
@@ -1169,7 +1178,9 @@ Suisse a
 19 novembre
 28 avril
 7 juin
+28 juillet
 4 janvier
+23 juin
 1er avril
 4 septembre
 14 mars
@@ -1183,6 +1194,7 @@ Suisse a
 13 avril
 5 août
 23 mai
+29 août
 
 7
 
@@ -1212,7 +1224,9 @@ Entrée en vigueur
 1997 A
 2000
 1994
+2015 A
 1994 A
+2014 A
 1993
 2007 A
 1995
@@ -1226,6 +1240,7 @@ Entrée en vigueur
 1999 A
 1993
 1995
+2012 A
 
 6 octobre
 6 octobre
@@ -1249,7 +1264,9 @@ Entrée en vigueur
 17 février
 27 juillet
 6 octobre
+26 octobre
 6 octobre
+21 septembre
 6 octobre
 3 décembre
 6 octobre
@@ -1263,6 +1280,7 @@ Entrée en vigueur
 12 juillet
 6 octobre
 6 octobre
+27 novembre
 
 1996
 1996
@@ -1286,7 +1304,9 @@ Entrée en vigueur
 1998
 2000
 1996
+2015
 1996
+2014
 1996
 2007
 1996
@@ -1300,15 +1320,16 @@ Entrée en vigueur
 1999
 1996
 1996
+2012
 
-RO 1997 855 et 2004 4007, 2010 3613, 2013 283 377.
+RO 1997 855 et 2004 4007, 2010 3613, 2013 283 377, 2016 377.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
+0.814.20
+
 Protection et utilisation des cours d’eau transfrontières
 et des lacs internationaux. Conv.
-
-0.814.20
 
 Etats parties
 
@@ -1317,39 +1338,28 @@ Adhésion (A)
 
 Entrée en vigueur
 
-Turkménistan
-Ukraine
+Ukraine a
 Union européenne (UE)
 
-29 août
-2012 A
 8 octobre
 1999 A
 14 septembre 1995
 
-27 novembre
 6 janvier
 6 octobre
 
-*
-
-a
-b
-c
-
-2012
 2000
 1996
 
-Réserves et déclarations.
-Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en
-anglais peuvent être consultés à l’adresse du site Internet des Nations Unies:
-http://untreaty.un.org/ ou obtenus à la Direction du droit international public (DDIP),
+* Réserves et déclarations.
+Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais
+peuvent être consultés à l’adresse du site Internet des Nations Unies: http://untreaty.un.org/
+ou obtenus à la Direction du droit international public (DDIP),
 Section des traités internationaux, 3003 Berne.
-Cet Etat partie a accepté la décision III/1 du 28 novembre 2003
-(amendements aux art. 25 et 26 de la convention).
-Pour le Royaume en Europe
-La mod. n’est pas applicable aux Iles Féroé et Groenland
+a Cet Etat partie a accepté la décision III/1 du 28 novembre 2003 (amendements aux art. 25 et
+26 de la convention).
+b Pour le Royaume en Europe
+c La mod. n’est pas applicable aux Iles Féroé et Groenland
 
 23
 
