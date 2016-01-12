@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "681.121"
 title: "Geschäfts- und Organisationsreglement der Aargauischen Kantonalbank"
 lang: "de"
-version: "2008-08-27"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/681.121/versions/471/show_as_json"
+version: "2016-01-13"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/681.121/versions/2212/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/96"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Geschäfts- und Organisationsreglement der Aargauischen Kantonalbank
 
-Vom 03.04.2008 (Stand 27.08.2008)
+Vom 03.04.2008 (Stand 13.01.2016)
 
 Der Bankrat der Aargauischen Kantonalbank,
 
@@ -82,23 +82,25 @@ erlässt das folgende Geschäfts- und Organisationsreglement:
 
 - a) Festlegung von Strategie, Planung, Rechnungslegungsgrundsätzen und Budget sowie Erlass eines Reglements über die Führung und Kontrolle des Unternehmens (Corporate Governance-Reglement); dieses Reglement trägt anerkannten Standards Rechnung und wird öffentlich zugänglich gemacht,
 - b) Erstellung von Jahresbericht und Jahresrechnung. Der Jahresbericht enthält neben den gesetzlichen und regulatorischen Angaben die massgebenden Informationen zur Corporate Governance und gibt Auskunft über die Durchführung der Selbstevaluation des Bankrats sowie über den Verfahrensablauf und die Häufigkeit von internen Hinweisen von Unregelmässigkeiten, Korruption oder Gesetzesverletzungen,
-- c) Erlass und jährliche Neubeurteilung einer Risikopolitik und Definition der Risikobereitschaft, die systematische Risikoanalyse und die Sicherstellung der internen Kontrolle sowie die Festlegung eines Gesamtländerplafonds für sämtliche Auslandengagements eingeschlossen; periodische Überwachung und Erörterung der Einschätzung der Geschäftsleitung über die eingegangenen Risiken und über die Angemessenheit und Wirksamkeit der internen Kontrolle,
-- d) Erlass eines Kreditreglements und Überwachung der Klumpenrisiken,
-- e) Erlass eines Handelsreglements,
-- f) Erlass eines Reglements über das Asset- und Liability-Managment,
+- c) \* Erlass und jährliche Neubeurteilung einer Risikopolitik, welche die Grundzüge des Risikomanagements sowie die Zuständigkeit und das Verfahren für die Bewilligung von risikobehafteten Geschäften regelt,
+- d) \* Erlass der weiteren aus der Risikopolitik abgeleiteten Reglemente Interne Kontrolle und Risikomanagement, Kredite, Handel, Liquiditäts- und Bilanzstrukturmanagement sowie Business Continuity Management,
+- e) \* Definition von risikopolitischen Vorgaben, welche die Risikobereitschaft sowie die daraus abgeleiteten Risikolimiten und Schwellenwerte für die relevanten Risikokategorien definieren,
+- f) \* Reglementierung, Einrichtung, Aufrechterhaltung, Überwachung und regelmässige Überprüfung einer angemessenen internen Kontrolle, welche der Grösse, Komplexität, Struktur und dem Risikoprofil der Bank angepasst ist,
 - g) Wahl und Abberufung der banken- und börsengesetzlichen Revisionsstelle und des Leiters der Internen Revision,
 - h) Behandlung der Berichte der banken- und börsengesetzlichen beziehungsweise der vom Regierungsrat eingesetzten Revisionsstelle und der Internen Revision,
 - i) Erlass eines Reglements für die Interne Revision,
-- k) Erlass eines Personalreglements,
-- l) Festlegung der Entschädigung der Mitglieder des Bankrats und der Ausschüsse[^2],
+- k) \* Erlass eines Vergütungsreglements für die Geschäftsleitung[^2], eines Personalreglements sowie eines Bonusreglements,
+- l) Festlegung der Entschädigung der Mitglieder des Bankrats und der Ausschüsse[^3],
 - m) Erlass eines Reportingreglements,
-- n) Genehmigung der Reglemente der Geschäftsleitung über die Compliance und die operationellen Risiken,
-- o) Entscheid über den Erwerb oder die Veräusserung von Bankinstituten sowie von Beteiligungen, welche den Wert von Fr. 500'000.– übersteigen,
+- n) \* Genehmigung des Reglements der Geschäftsleitung über die Compliance,
+- o) \* Entscheid über den Erwerb oder die Veräusserung von Bankinstituten sowie von Beteiligungen, welche den Wert von Fr. 500'000.– übersteigen; Antrag an den Regierungsrat bei Käufen und bei Verkäufen von Beteiligungen ab einem Gesamtvolumen von Fr. 20 Mio.,
 - p) Entscheid über Erwerb, Veräusserung, Tausch und Belastung von Liegenschaften zur Ausübung der Banktätigkeit.
+
+<sup>1<sup>bis</sup></sup> Der Bankrat sorgt für den Vollzug seiner Beschlüsse und übt die allgemeine Aufsicht über die Geschäftsleitung aus, sofern diese nicht in die Tätigkeit eines seiner Ausschüsse fällt. \*
 
 <sup>2</sup> Der Bankrat bespricht jährlich seine Zielerreichung und Arbeitsweise (Selbstevaluation) und dokumentiert dies schriftlich.
 
-<sup>3</sup> Der Bankrat plant seine Nachfolge, legt die Kriterien für die Auswahl fest und schlägt dem Regierunsrat Kandidierende vor. Er strebt dabei eine angemessene Staffelung unter den Amtszeiten an.
+<sup>3</sup> Der Bankrat plant seine Nachfolge, legt die Kriterien für die Auswahl fest und schlägt dem Regierungsrat Kandidierende vor. Er strebt dabei eine angemessene Staffelung unter den Amtszeiten an. \*
 
 <sup>4</sup> Der Bankrat sorgt für eine geeignete Einführung neu gewählter Mitglieder und für eine aufgabenbezogene Weiterbildung.
 
@@ -106,7 +108,9 @@ erlässt das folgende Geschäfts- und Organisationsreglement:
 
 ###### § 9 Ausschüsse
 
-<sup>1</sup> Der Bankrat organisiert seine Arbeitsweise im Rahmen der gesetzlichen Bestimmungen selber. Er setzt aus seiner Mitte einen Prüfungs- und Risikoausschuss, einen Strategieausschuss und einen Leitenden Ausschuss (allgemeine Geschäftsführungsaufsicht, Nominations- und Entschädigungsauschuss) ein und kann diesen oder einzelnen Mitgliedern namentlich die Vorbereitung und die Ausführung seiner Beschlüsse oder einzelne Überwachungsaufgaben zuweisen.
+<sup>1</sup> Der Bankrat organisiert seine Arbeitsweise im Rahmen der gesetzlichen Bestimmungen selber. Er setzt aus seiner Mitte einen Prüfungs- und Risikoausschuss, einen Strategieausschuss und einen Personal- und Vergütungsausschuss ein und kann diesen oder einzelnen Mitgliedern namentlich die Vorbereitung und die Ausführung seiner Beschlüsse oder einzelne Überwachungsaufgaben zuweisen. \*
+
+<sup>1<sup>bis</sup></sup> Die Präsidentin oder der Präsident des Bankrats nimmt Einsitz im Strategie- sowie im Personal- und Vergütungsausschuss. \*
 
 <sup>2</sup> Der Bankrat bestimmt in separaten Reglementen die Verfahren der Ausschüsse und sorgt für eine angemessene Berichterstattung an seine Mitglieder.
 
@@ -139,7 +143,8 @@ erlässt das folgende Geschäfts- und Organisationsreglement:
 - a) Erarbeitung einer effizienten Aufbau- und Ablauforganisation,
 - b) Aufbau eines wirkungsvollen internen Kontrollsystems,
 - c) Steuerung von Risiko und Ertrag, die Kompetenz zur Mittelaufnahme und für Absicherungsgeschäfte im Rahmen der vom Bankrat festgelegten Limiten eingeschlossen,
-- d) Reporting an den Bankrat und die Ausschüsse gemäss Reportingreglement insbesondere über die Entwicklung des Geschäftsgangs, die Ertragslage, die Risikoexposition, die Angemessenheit und die Wirksamkeit der internen Kontrolle sowie über den Stand von Projekten der Bank,
+- c<sup>bis</sup>) \* Konkretisierung, Einrichtung und Umsetzung geeigneter Prozesse für die Identifikation, Messung, Bewertung, Beurteilung und Kontrolle der durch die Bank innerhalb der vom Bankrat festgelegten Risikopolitik und risikopolitischen Vorgaben eingegangenen Risiken,
+- d) \* Reporting an den Bankrat und die Ausschüsse gemäss Reportingreglement insbesondere über die Entwicklung des Geschäftsgangs, die Ertragslage, die Risikosituation, die Angemessenheit und die Wirksamkeit des internen Kontrollsystems sowie über den Stand von Projekten der Bank,
 - e) Orientierung der Präsidentin oder des Präsidenten des Bankrats über erhebliche Änderungen in der Risikobeurteilung und bei extremen Marktsituationen,
 - f) Vorbereitung der Geschäfte des Bankrats und der Ausschüsse,
 - g) Teilnahme an den Sitzungen des Bankrats und der Ausschüsse mit beratender Stimme,
@@ -147,7 +152,7 @@ erlässt das folgende Geschäfts- und Organisationsreglement:
 - i) Festsetzung der Zinssätze und der Geschäftsbedingungen,
 - k) Anschaffungen im Rahmen der bewilligten Budgets beziehungsweise Überschreitungskompetenz beim Sachaufwand von 3 % p.a. (ohne Emissionsaufwand),
 - l) Entscheid über den Erwerb oder die Veräusserung von Beteiligungen bis zum Wert von Fr. 500'000.– sowie bei Strukturänderungen bestehender Beteiligungen aufgrund eines im Beteiligungsgrundvertrag vereinbarten Schlüssels,
-- m) Erlass von Reglementen über die operationellen Risiken und über die Compliance; dieses sieht eine Regelung vor, welches internen Hinweisgebern von Unregelmässigkeiten, Korruption oder Gesetzesverletzungen den direkten Weg zur oder zum Vorsitzenden des Prüfungs- und Risikoausschusses ermöglicht.
+- m) \* Erlass des Reglements über die Compliance; dieses sieht eine Regelung vor, welche internen Hinweisgebern von Unregelmässigkeiten, Korruption oder Gesetzesverletzungen den direkten Weg zur oder zum Vorsitzenden des Prüfungs- und Risikoausschusses ermöglicht.
 
 ###### § 13 Direktionspräsidium
 
@@ -199,7 +204,7 @@ erlässt das folgende Geschäfts- und Organisationsreglement:
 
 ###### § 20
 
-<sup>1</sup> Dieses Reglement tritt mit der Genehmigung durch den Regierungrat in Kraft und wird öffentlich zugänglich gemacht.
+<sup>1</sup> Dieses Reglement tritt mit der Genehmigung durch den Regierungsrat in Kraft und wird öffentlich zugänglich gemacht. \*
 
 Aarau, 3. April 2008
 
@@ -207,9 +212,9 @@ Bankrat
 
 Aargauische Kantonalbank
 
-*Von der Eidg. Bankenkommission genehmigt am: 11. Juni 2008*
+*Von der Eidg. Finanzmarktaufsicht genehmigt am: 31. August 2015*
 
-*Vom Regierungsrat genehmigt am: 27. August 2008*
+*Vom Regierungsrat genehmigt am: 13. Januar 2016*
 
 2008 S. 314
 
@@ -218,12 +223,43 @@ Aargauische Kantonalbank
 | Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | 03.04.2008 | 27.08.2008 | Erlass | Erstfassung | 2008 S. 314 |
+| 19.11.2015 | 13.01.2016 | § 8 Abs. 1, lit. c) | geändert | 2016/1-05 |
+| 19.11.2015 | 13.01.2016 | § 8 Abs. 1, lit. d) | geändert | 2016/1-05 |
+| 19.11.2015 | 13.01.2016 | § 8 Abs. 1, lit. e) | geändert | 2016/1-05 |
+| 19.11.2015 | 13.01.2016 | § 8 Abs. 1, lit. f) | geändert | 2016/1-05 |
+| 19.11.2015 | 13.01.2016 | § 8 Abs. 1, lit. k) | geändert | 2016/1-05 |
+| 19.11.2015 | 13.01.2016 | § 8 Abs. 1, lit. n) | geändert | 2016/1-05 |
+| 19.11.2015 | 13.01.2016 | § 8 Abs. 1, lit. o) | geändert | 2016/1-05 |
+| 19.11.2015 | 13.01.2016 | § 8 Abs. 1<sup>bis</sup> | eingefügt | 2016/1-05 |
+| 19.11.2015 | 13.01.2016 | § 8 Abs. 3 | geändert | 2016/1-05 |
+| 19.11.2015 | 13.01.2016 | § 9 Abs. 1 | geändert | 2016/1-05 |
+| 19.11.2015 | 13.01.2016 | § 9 Abs. 1<sup>bis</sup> | eingefügt | 2016/1-05 |
+| 19.11.2015 | 13.01.2016 | § 12 Abs. 2, lit. c<sup>bis</sup>) | eingefügt | 2016/1-05 |
+| 19.11.2015 | 13.01.2016 | § 12 Abs. 2, lit. d) | geändert | 2016/1-05 |
+| 19.11.2015 | 13.01.2016 | § 12 Abs. 2, lit. m) | geändert | 2016/1-05 |
+| 19.11.2015 | 13.01.2016 | § 20 Abs. 1 | geändert | 2016/1-05 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 03.04.2008 | 27.08.2008 | Erstfassung | 2008 S. 314 |
+| § 8 Abs. 1, lit. c) | 19.11.2015 | 13.01.2016 | geändert | 2016/1-05 |
+| § 8 Abs. 1, lit. d) | 19.11.2015 | 13.01.2016 | geändert | 2016/1-05 |
+| § 8 Abs. 1, lit. e) | 19.11.2015 | 13.01.2016 | geändert | 2016/1-05 |
+| § 8 Abs. 1, lit. f) | 19.11.2015 | 13.01.2016 | geändert | 2016/1-05 |
+| § 8 Abs. 1, lit. k) | 19.11.2015 | 13.01.2016 | geändert | 2016/1-05 |
+| § 8 Abs. 1, lit. n) | 19.11.2015 | 13.01.2016 | geändert | 2016/1-05 |
+| § 8 Abs. 1, lit. o) | 19.11.2015 | 13.01.2016 | geändert | 2016/1-05 |
+| § 8 Abs. 1<sup>bis</sup> | 19.11.2015 | 13.01.2016 | eingefügt | 2016/1-05 |
+| § 8 Abs. 3 | 19.11.2015 | 13.01.2016 | geändert | 2016/1-05 |
+| § 9 Abs. 1 | 19.11.2015 | 13.01.2016 | geändert | 2016/1-05 |
+| § 9 Abs. 1<sup>bis</sup> | 19.11.2015 | 13.01.2016 | eingefügt | 2016/1-05 |
+| § 12 Abs. 2, lit. c<sup>bis</sup>) | 19.11.2015 | 13.01.2016 | eingefügt | 2016/1-05 |
+| § 12 Abs. 2, lit. d) | 19.11.2015 | 13.01.2016 | geändert | 2016/1-05 |
+| § 12 Abs. 2, lit. m) | 19.11.2015 | 13.01.2016 | geändert | 2016/1-05 |
+| § 20 Abs. 1 | 19.11.2015 | 13.01.2016 | geändert | 2016/1-05 |
 
 [^1]: SAR 681.100
-[^2]: Genemigung durch Regierungsrat gemäss § 14 lit. b AKBG
+[^2]: Genehmigung durch Regierungsrat gemäss § 14 lit. b AKBG
+[^3]: Genehmigung durch Regierungsrat gemäss § 14 lit. b AKBG
