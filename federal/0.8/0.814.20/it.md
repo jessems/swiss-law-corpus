@@ -4,8 +4,8 @@ sr: "0.814.20"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/835_835_835"
 title: "Convenzione del 17 marzo 1992 sulla protezione e l'utilizzazione dei corsi d'acqua transfrontalieri e dei laghi internazionali (con All.)"
 lang: "it"
-version: "2013-02-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/835_835_835/20130206/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-835_835_835-20130206-it-pdf-a.pdf"
+version: "2016-01-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/835_835_835/20160113/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-835_835_835-20160113-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvata dall’Assemblea federale il 2 giugno 19942
 Ratificata dalla Svizzera con strumento depositato il 23 maggio 1995
 Entrata in vigore per la Svizzera il 6 ottobre 1996
 
-(Stato 6 febbraio 2013)
+(Stato 13 gennaio 2016)
 
 Preambolo
 Le Parti alla presente Convenzione,
@@ -48,7 +48,7 @@ l’Europa di incoraggiare la cooperazione internazionale ai fini della prevenzi
 controllo e della riduzione dell’inquinamento delle acque transfrontaliere e dell’utilizzazione durevole di queste acque, e richiamando a tal fine la Dichiarazione di
 principio della CEE sulla prevenzione dell’inquinamento delle acque, compreso l’inRU 1997 835; FF 1994 I 233
 1
-Il testo originale francese è pubblicato nell’ediz. franc. della presente Raccolta.
+Dal testo originale francese.
 2
 RU 1997 834
 
@@ -66,6 +66,7 @@ Facendo riferimento alle decisioni I (42) e I (44) adottate dalla Commissione ec
 Sottolineando che la cooperazione tra i Paesi membri in materia di protezione e di
 utilizzazione delle acque transfrontaliere deve essere prioritaria mediante la elaborazione di accordi tra Paesi rivieraschi delle stesse acque, in particolare se tali accordi non esistono ancora,
 hanno convenuto quanto segue:
+
 Art. 1
 
 Definizioni
@@ -91,7 +92,6 @@ transfrontaliere;
 rivierasche;
 6. L’espressione «sostanze pericolose» significa le sostanze tossiche, cancerogene,
 mutagene, teratogene o bio-accumulative, soprattutto quando sono persistenti;
-
 2
 
 Protezione e utilizzazione dei corsi d’acqua transfrontalieri
@@ -101,7 +101,7 @@ e dei laghi internazionali. Conv.
 
 7. La definizione dell’espressione «tecnologia disponibile ottimale» figura all’annesso I della presente Convenzione.
 
-Parte I
+Parte I:
 Disposizioni applicabili a tutte le parti
 Art. 2
 
@@ -336,7 +336,7 @@ Le disposizioni della presente Convenzione non pregiudicano né i diritti né gl
 obblighi delle Parti di tutelare, in conformità al loro ordinamento nazionale ed ai
 regolamenti supranazionali applicabili, le informazioni protette dal segreto industriale e commerciale, compresa la proprietà intellettuale o inerenti alla sicurezza nazionale.
 
-Parte II
+Parte II:
 Disposizioni applicabili alle Parti rivierasche
 Art. 9
 
@@ -573,7 +573,7 @@ informazioni in ogni momento ragionevole e possa venirne gratuitamente a conosce
 possibile ottenere copie di queste informazioni dietro pagamento di un ragionevole
 corrispettivo.
 
-Parte III
+Parte III:
 Disposizioni istituzionali e disposizioni finali
 Art. 17
 
@@ -738,7 +738,7 @@ e dei laghi internazionali. Conv.
 
 0.814.20
 
-3.3 Ogni altro Stato non contemplato nel paragrafo 2, che è Membro delle Nazioni
+3. Ogni altro Stato non contemplato nel paragrafo 2, che è Membro delle Nazioni
 Unite, può aderire alla Convenzione con l’accordo della riunione delle Parti. Nel suo
 strumento di adesione, lo Stato in questione dichiara di avere ottenuto l’accordo
 della riunione delle Parti per aderire alla Convenzione e precisa la data in cui tale
@@ -746,15 +746,15 @@ consenso gli è stato notificato. La riunione delle Parti non prenderà in esame
 domanda inoltrata da Stati membri che chiedono il suo accordo per l’adesione alla
 Convenzione fino a quando il presente paragrafo non sarà entrato in vigore per tutti
 gli Stati e tutte le Organizzazioni che erano parte alla presente Convenzione il 28
-novembre 2003.
-4.4 Ogni Organizzazione di cui all’articolo 23 che diviene Parte alla presente Convenzione senza che nessuno degli Stati membri di detta Convenzione ne sia Parte è
+novembre 2003.3
+4. Ogni Organizzazione di cui all’articolo 23 che diviene Parte alla presente Convenzione senza che nessuno degli Stati membri di detta Convenzione ne sia Parte è
 vincolata da tutti gli obblighi che derivano dalla Convenzione. Quando uno o più
 Stati membri di tale Organizzazione sono parti alla presente Convenzione, tale
-Organizzazione ed i suoi Stati membri stabiliscono di comune accordo le loro rispettive responsabilità nella esecuzione degli obblighi contratti in virtù della Convenzione. In tal caso, l’Organizzazione e gli Stati membri non sono abilitati ad esercitare congiuntamente i diritti che derivano dalla presente Convenzione.
-5.5 Nei loro strumenti di ratifica, di accettazione, di approvazione o di adesione, le
+Organizzazione ed i suoi Stati membri stabiliscono di comune accordo le loro rispettive responsabilità nella esecuzione degli obblighi contratti in virtù della Convenzione. In tal caso, l’Organizzazione e gli Stati membri non sono abilitati ad esercitare congiuntamente i diritti che derivano dalla presente Convenzione.4
+5. Nei loro strumenti di ratifica, di accettazione, di approvazione o di adesione, le
 Organizzazioni d’integrazione economica regionale di cui all’articolo 23 indicano la
 portata della loro competenza nei confronti delle materie che sono oggetto della presente Convenzione. Inoltre, queste Organizzazioni informano il Depositario di ogni
-modifica importante della portata della loro competenza.
+modifica importante della portata della loro competenza.5
 Art. 26
 
 Entrata in vigore
@@ -764,11 +764,11 @@ data di deposito del sedicesimo strumento di ratifica, di accettazione, di appro
 2. Ai fini del paragrafo 1 del presente articolo, lo strumento depositato da una
 Organizzazione d’integrazione economica regionale non si aggiunge a quelli che
 sono depositati dagli Stati membri di questa organizzazione.
-3.6 Nei confronti di ciascun Stato o Organizzazione di cui all’articolo 23 o al paragrafo 3 dell’articolo 25 che ratifica, accetta o approva la presente Convenzione o vi
+3. Nei confronti di ciascun Stato o Organizzazione di cui all’articolo 23 o al paragrafo 3 dell’articolo 25 che ratifica, accetta o approva la presente Convenzione o vi
 aderisce dopo il deposito del sedicesimo strumento di ratifica, di accettazione, di
 approvazione o di adesione, la Convenzione entra in vigore il novantesimo giorno
 successivo alla data di deposito da parte di questo Stato o Organizzazione del suo
-strumento di ratifica, di accettazione, di approvazione o di adesione.
+strumento di ratifica, di accettazione, di approvazione o di adesione.6
 
 3
 4
@@ -1063,49 +1063,50 @@ reso la sentenza oppure, se quest’ultimo non può esserne investito, ad un alt
 
 Protezione dell’equilibrio ecologico
 
-Campo d'applicazione il 29 novembre 20127
+Campo d’applicazione il 13 gennaio 20167
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 
-Albania
+Albania a
 Austria* a
-Azerbaigian
+Azerbaigian a
 Belarus
-Belgio
-Bosnia e Erzegovinaa
-Bulgariaa
-Ceca, Repubblicaa
-Croaziaa
+Belgio a
+Bosnia e Erzegovina a
+Bulgaria a
+Ceca, Repubblica a
+Croazia a
 Danimarca* a b
-Estoniaa
-Finlandiaa
+Estonia a
+Finlandia a
 Francia* a
 Germania* a
 Grecia
-Italiaa
-Kazakstan
-Lettoniaa
+Italia a
+Kazakstan a
+Lettonia a
 Liechtenstein* a
 Lituania* a
-Lussemburgoa
-Moldovaa
-Norvegiaa
+Lussemburgo a
+Macedonia a
+Moldova a
+Montenegro a
+Norvegia a
 Paesi Bassi*a c
-Poloniaa
-Portogalloa
-Romaniaa
+Polonia a
+Portogallo a
+Romania a
 Russia
-Serbiaa
+Serbia a
 Slovacchia
-Slovenia
+Slovenia a
 Spagna* a
-Sveziaa
+Svezia a
 Svizzeraa
 Turkmenistan
-Ucraina
-Ungheriaa
+Ucraina a
 
 5 gennaio
 25 luglio
@@ -1128,7 +1129,9 @@ Ungheriaa
 19 novembre
 28 aprile
 7 giugno
+28 luglio
 4 gennaio
+23 giugno
 1° aprile
 14 marzo
 15 marzo
@@ -1143,7 +1146,6 @@ Ungheriaa
 23 maggio
 29 agosto
 8 ottobre
-2 settembre
 
 7
 
@@ -1172,7 +1174,9 @@ Entrata in vigore
 1997 A
 2000
 1994
+2015 A
 1994 A
+2014 A
 1993
 1995
 2000
@@ -1187,7 +1191,6 @@ Entrata in vigore
 1995
 2012 A
 1999 A
-1994
 
 6 ottobre
 1996
@@ -1227,8 +1230,11 @@ Entrata in vigore
 2000
 6 ottobre
 1996
+26 ottobre
+2015
 6 ottobre
 1996
+21 settembre 2014
 6 ottobre
 1996
 6 ottobre
@@ -1255,10 +1261,8 @@ Entrata in vigore
 27 novembre 2012
 6 gennaio
 2000
-6 ottobre
-1996
 
-RU 1997 835, 2004 4007, 2010 3613 e 2013 283 377.
+RU 1997 835, 2004 4007, 2010 3613, 2013 283 377 e 2016 377.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
 DFAE (www.dfae.admin.ch/trattati).
 
@@ -1272,38 +1276,37 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Ungheria a
 Unione europea
-Uzbekistana
+Uzbekistan a
 
+2 settembre
 14 settembre
 4 settembre
 
-*
-
-a
-b
-c
-
 Entrata in vigore
 
+1994
 1995
 2007 A
 
 6 ottobre
+6 ottobre
 3 dicembre
 
 1996
+1996
 2007
 
-Riserve e dichiarazioni.
+* Riserve e dichiarazioni.
 Le riserve e dichiarazioni non sono pubblicate nella RU. I testi francese e inglese possono
 essere consultati sul sito internet dell’Organizzazione delle Nazioni Unite:
 http://untreaty.un.org/ oppure ottenuti presso la Direzione del diritto internazionale
 pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
-Questo Stato partecipante ha accettato la dec. III/1 del 28 nov. 2003 (emendamento agli
+a Questo Stato partecipante ha accettato la dec. III/1 del 28 nov. 2003 (emendamento agli
 art. 25 e 26).
-L’emendamento non vale né per le isole Faeröer né per la Groenlandia.
-Al Regno in Europa.
+b L’emendamento non vale né per le isole Faeröer né per la Groenlandia.
+c Al Regno in Europa.
 
 21
 
