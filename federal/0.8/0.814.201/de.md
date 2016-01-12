@@ -4,8 +4,8 @@ sr: "0.814.201"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/207"
 title: "Protokoll vom 17. Juni 1999 über Wasser und Gesundheit zu dem Übereinkommen von 1992 zum Schutz und zur Nutzung grenzüberschreitender Wasserläufe und internationaler Seen"
 lang: "de"
-version: "2012-11-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/207/20121129/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-207-20121129-de-pdf-a.pdf"
+version: "2016-01-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/207/20160113/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-207-20160113-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Von der Bundesversammlung genehmigt am 23. Juni 20061
 Ratifikationsurkunde von der Schweiz hinterlegt am 27. Oktober 2006
 In Kraft getreten für die Schweiz am 25. Januar 2007
 
-(Stand am 29. November 2012)
+(Stand am 13. Januar 2016)
 
 Die Vertragsparteien dieses Protokolls,
 eingedenk dessen, dass Wasser zur Aufrechterhaltung des Lebens unentbehrlich ist
@@ -31,8 +31,7 @@ Deckung des menschlichen Grundbedarfs ausreichen, eine Grundvoraussetzung für
 bessere Gesundheit wie für nachhaltige Entwicklung darstellt;
 in Anerkennung des Nutzens, welcher der menschlichen Gesundheit und dem
 menschlichen Wohlbefinden aus gesundheitlich unbedenklichem und sauberem
-Wasser und aus einer ausgeglichenen, gut funktionierenden Wasserumwelt
-erwächst;
+Wasser und aus einer ausgeglichenen, gut funktionierenden Wasserumwelt erwächst;
 im Bewusstsein dessen, dass es sich bei oberirdischem Wasser und Grundwasser um
 erneuerbare Vorkommen handelt, die sich von den schädlichen Auswirkungen
 menschlicher Tätigkeiten auf ihre Menge und ihre Qualität nur begrenzt erholen
@@ -44,9 +43,7 @@ eingedenk der Tatsache, dass die Verhütung, Bekämpfung und Verringerung wasser
 verstärkte Zusammenarbeit auf allen Ebenen und zwischen allen Bereichen sowohl
 innerhalb der Länder als auch unter den Staaten zufriedenstellend bewältigt werden
 können;
-ferner eingedenk der Tatsache, dass die Überwachung wasserbedingter Krankheiten
-und die Einrichtung von Frühwarn- und Reaktionssystemen wichtige Aspekte der
-Verhütung, Bekämpfung und Verringerung wasserbedingter Krankheiten darstellen;
+
 AS 2007 1277; BBl 2004 6831
 1
 AS 2007 1275
@@ -57,9 +54,10 @@ AS 2007 1275
 
 Schutz des ökologischen Gleichgewichts
 
-unter Zugrundelegung der Schlussfolgerungen der Konferenz der Vereinten Nationen über Umwelt und Entwicklung (Rio de Janeiro, 1992), insbesondere der Erklärung von Rio über Umwelt und Entwicklung und der Agenda 21, sowie des Programms zur weiteren Umsetzung der Agenda 21 (New York, 1997) und des
-nachfolgenden Beschlusses der Kommission für nachhaltige Entwicklung über die
-nachhaltige Bewirtschaftung von Süsswasser (New York, 1998);
+ferner eingedenk der Tatsache, dass die Überwachung wasserbedingter Krankheiten
+und die Einrichtung von Frühwarn- und Reaktionssystemen wichtige Aspekte der
+Verhütung, Bekämpfung und Verringerung wasserbedingter Krankheiten darstellen;
+unter Zugrundelegung der Schlussfolgerungen der Konferenz der Vereinten Nationen über Umwelt und Entwicklung (Rio de Janeiro, 1992), insbesondere der Erklärung von Rio über Umwelt und Entwicklung und der Agenda 21, sowie des Programms zur weiteren Umsetzung der Agenda 21 (New York, 1997) und des nachfolgenden Beschlusses der Kommission für nachhaltige Entwicklung über die nachhaltige Bewirtschaftung von Süsswasser (New York, 1998);
 angeregt durch die einschlägigen Bestimmungen des Übereinkommens von 19922
 zum Schutz und zur Nutzung grenzüberschreitender Wasserläufe und internationaler
 Seen und unter Betonung der Notwendigkeit, sowohl eine breitere Anwendung der
@@ -88,7 +86,6 @@ ermutigt durch die zahlreichen Errungenschaften der Mitgliedstaaten der Wirtscha
 für Europa der Weltgesundheitsorganisation bei der Verschmutzungsbekämpfung
 und der Erhaltung und Wiederherstellung einer Wasserumwelt, die imstande ist, die
 menschliche Gesundheit und das menschliche Wohlbefinden zu unterstützen;
-sind wie folgt übereingekommen:
 
 2
 3
@@ -100,12 +97,13 @@ SR 0.814.20
 SR 0.814.06
 SR 0.814.04
 
-Schutz und Nutzung grenzüberschreitender Wasserläufe und
-internationaler Seen. Prot. über Wasser und Gesundheit
-
-Art. 1
+Wasser und Gesundheit. Prot.
 
 0.814.201
+
+sind wie folgt übereingekommen:
+
+Art. 1
 
 Ziel
 
@@ -140,16 +138,16 @@ durch Veränderungen in der Menge oder Qualität von Gewässern unter der Hoheit
 solche Auswirkungen eine grenzüberschreitende Beeinträchtigung darstellen oder
 nicht;
 7. bedeutet «grenzüberschreitende Beeinträchtigung» jede beträchtliche schädliche
-Auswirkung auf die Umwelt in einem Gebiet unter der Hoheitsgewalt einer Vertragspartei des Übereinkommens aufgrund einer durch menschliche Tätigkeiten
-verursachten Veränderung des Zustands grenzüberschreitender Gewässer, deren
-natürlicher Ursprung sich ganz oder zum Teil innerhalb eines Gebiets unter der
-Hoheitsgewalt einer anderen Vertragspartei des Übereinkommens befindet. Zu
-3
+Auswirkung auf die Umwelt in einem Gebiet unter der Hoheitsgewalt einer Ver3
 
 0.814.201
 
 Schutz des ökologischen Gleichgewichts
 
+tragspartei des Übereinkommens aufgrund einer durch menschliche Tätigkeiten
+verursachten Veränderung des Zustands grenzüberschreitender Gewässer, deren
+natürlicher Ursprung sich ganz oder zum Teil innerhalb eines Gebiets unter der
+Hoheitsgewalt einer anderen Vertragspartei des Übereinkommens befindet. Zu
 diesen Auswirkungen auf die Umwelt zählen Auswirkungen auf die menschliche
 Gesundheit und die Sicherheit des Menschen, auf die Pflanzen- und Tierwelt, auf
 Boden, Luft, Wasser, Klima, Landschaft und geschichtliche Denkmäler oder andere
@@ -166,8 +164,7 @@ ein System für die Trinkwasserversorgung mehrerer Haushalte oder Unternehmen un
 
 b)
 
-ein System für die Beseitigung des Abwassers mehrerer Haushalte oder
-Unternehmen und gegebenenfalls auch für die Sammlung, den Transport, die
+ein System für die Beseitigung des Abwassers mehrerer Haushalte oder Unternehmen und gegebenenfalls auch für die Sammlung, den Transport, die
 Aufbereitung und die Entsorgung oder Wiederverwendung von Industrieabwässern,
 
 wobei es unerheblich ist, ob es durch ein Organ des öffentlichen Sektors, ein Unternehmen des Privatsektors oder durch gemeinschaftliches Tätigwerden beider Sektoren bereitgestellt wird;
@@ -178,6 +175,9 @@ Verbindung stehenden Ökosysteme;
 11. bedeutet «Öffentlichkeit» eine oder mehrere natürliche oder juristische Personen
 und, in Übereinstimmung mit innerstaatlichen Rechtsvorschriften oder innerstaatlicher Praxis, deren Vereinigungen, Organisationen und Gruppen;
 12. bedeutet «öffentliche Instanz»:
+
+4
+
 a)
 
 Regierung auf nationaler, regionaler und anderer Ebene,
@@ -196,19 +196,15 @@ unter Ziffer a) oder b) genannten Organs oder einer dort genannten Person
 öffentliche Zuständigkeiten haben, öffentliche Aufgaben wahrnehmen oder
 öffentliche Dienste erbringen,
 
+Wasser und Gesundheit. Prot.
+
 d)
-
-die Institutionen aller in Artikel 21 näher bestimmten Organisationen der
-regionalen Wirtschaftsintegration, die Vertragsparteien sind.
-
-Diese Begriffsbestimmung umfasst keine Gremien oder Institutionen, die in gerichtlicher oder gesetzgebender Eigenschaft tätig sind;
-4
-
-Schutz und Nutzung grenzüberschreitender Wasserläufe und
-internationaler Seen. Prot. über Wasser und Gesundheit
 
 0.814.201
 
+die Institutionen aller in Artikel 21 näher bestimmten Organisationen der regionalen Wirtschaftsintegration, die Vertragsparteien sind.
+
+Diese Begriffsbestimmung umfasst keine Gremien oder Institutionen, die in gerichtlicher oder gesetzgebender Eigenschaft tätig sind;
 13. bezieht sich «örtlich» auf alle relevanten Ebenen von Gebietseinheiten unterhalb
 der staatlichen Ebene;
 14. bedeutet «Übereinkommen» das am 17. März 19925 in Helsinki beschlossene
@@ -264,9 +260,6 @@ Allgemeine Bestimmungen
 
 1. Die Vertragsparteien treffen alle angemessenen Massnahmen zur Verhütung,
 Bekämpfung und Verringerung wasserbedingter Krankheiten im Rahmen von sektorübergreifenden Wasserbewirtschaftungssystemen, die auf die nachhaltige Nutzung von Wasservorkommen, eine die menschliche Gesundheit nicht gefährdende
-Qualität des in der Umwelt vorhandenen Wassers und den Schutz der Wasserökosysteme abzielen.
-2. Die Vertragsparteien treffen insbesondere alle angemessenen Massnahmen, um
-folgendes sicherzustellen:
 5
 
 SR 0.814.20
@@ -277,6 +270,9 @@ SR 0.814.20
 
 Schutz des ökologischen Gleichgewichts
 
+Qualität des in der Umwelt vorhandenen Wassers und den Schutz der Wasserökosysteme abzielen.
+2. Die Vertragsparteien treffen insbesondere alle angemessenen Massnahmen, um
+folgendes sicherzustellen:
 a)
 
 eine bedarfsgerechte Versorgung mit gesundheitlich unbedenklichem Trinkwasser, das keine Mikroorganismen, Parasiten und Stoffe enthält, die aufgrund ihrer Menge oder Konzentration eine mögliche Gefährdung für die
@@ -328,24 +324,22 @@ eine nachhaltige Entwicklung;
 
 bei dieser Bewertung werden die unterschiedlichen neuen Auswirkungen aller
 vorgeschlagenen Massnahmen auf die verschiedenen Umweltmedien berücksichtigt.
+
+6
+
+Wasser und Gesundheit. Prot.
+
+0.814.201
+
 5. Die Vertragsparteien treffen alle angemessenen Massnahmen zur Schaffung
 stabiler und zum Handeln ermächtigender rechtlicher, verwaltungsmässiger und
 wirtschaftlicher Rahmenbedingungen, die es dem öffentlichen, privaten und freiwilligen Sektor ermöglichen, ihren Beitrag zur Verbesserung der Wasserbewirtschaftung zu leisten, um wasserbedingte Krankheiten zu verhüten, zu bekämpfen und zu
 verringern.
-6
-
-Schutz und Nutzung grenzüberschreitender Wasserläufe und
-internationaler Seen. Prot. über Wasser und Gesundheit
-
-0.814.201
-
 6. Die Vertragsparteien ersuchen die öffentlichen Instanzen, die Massnahmen
 erwägen oder die Massnahmen anderer genehmigen, die gegebenenfalls beträchtliche Auswirkungen auf die Umwelt eines in den Geltungsbereich dieses Protokolls
 fallenden Gewässers haben, alle denkbaren Auswirkungen dieser Massnahmen auf
 die öffentliche Gesundheit gebührend zu berücksichtigen.
-7. Ist eine Vertragspartei auch Vertragspartei des Übereinkommens über die
-Umweltverträglichkeitsprüfung im grenzüberschreitenden Rahmen, so muss die
-Erfüllung der Bedingungen des Übereinkommens in Bezug auf eine vorgeschlagene
+7. Ist eine Vertragspartei auch Vertragspartei des Übereinkommens über die Umweltverträglichkeitsprüfung im grenzüberschreitenden Rahmen, so muss die Erfüllung der Bedingungen des Übereinkommens in Bezug auf eine vorgeschlagene
 Massnahme durch die öffentlichen Instanzen dieser Vertragspartei der in Absatz 6
 genannten Bedingung in Bezug auf diese Massnahme genügen.
 8. Dieses Protokoll lässt das Recht der Vertragsparteien unberührt, strengere als die
@@ -379,17 +373,8 @@ dem Verursacherprinzip, wonach die Kosten für die Verhütung, Bekämpfung und V
 
 c)
 
-Die Staaten haben nach der Charta der Vereinten Nationen6 und den Grundsätzen des Völkerrechts das souveräne Recht, ihre eigenen Naturschätze
-gemäss ihrer eigenen Umwelt- und Entwicklungspolitik zu nutzen, sowie die
+Die Staaten haben nach der Charta der Vereinten Nationen6 und den Grundsätzen des Völkerrechts das souveräne Recht, ihre eigenen Naturschätze gemäss ihrer eigenen Umwelt- und Entwicklungspolitik zu nutzen, sowie die
 Pflicht, dafür zu sorgen, dass durch Tätigkeiten, die innerhalb ihres Hoheitsbereichs oder unter ihrer Kontrolle ausgeübt werden, der Umwelt in anderen
-Staaten oder in Gebieten ausserhalb der nationalen Hoheitsbereiche kein
-Schaden zugefügt wird.
-
-d)
-
-Wasservorkommen sind so zu bewirtschaften, dass der Bedarf der heutigen
-Generation gedeckt werden kann, ohne künftigen Generationen die Fähigkeit
-zu nehmen, ihren eigenen Bedarf zu decken.
 
 SR 0.120
 
@@ -398,6 +383,17 @@ SR 0.120
 0.814.201
 
 Schutz des ökologischen Gleichgewichts
+
+Staaten oder in Gebieten ausserhalb der nationalen Hoheitsbereiche kein
+Schaden zugefügt wird.
+
+8
+
+d)
+
+Wasservorkommen sind so zu bewirtschaften, dass der Bedarf der heutigen
+Generation gedeckt werden kann, ohne künftigen Generationen die Fähigkeit
+zu nehmen, ihren eigenen Bedarf zu decken.
 
 e)
 
@@ -408,8 +404,7 @@ sein können als Abhilfemassnahmen.
 
 f)
 
-Massnahmen zur Bewirtschaftung der Wasservorkommen sollen auf der
-untersten dafür angemessenen Verwaltungsebene ergriffen werden.
+Massnahmen zur Bewirtschaftung der Wasservorkommen sollen auf der untersten dafür angemessenen Verwaltungsebene ergriffen werden.
 
 g)
 
@@ -423,8 +418,8 @@ und bewusstseinsbildende Massnahmen gefördert werden.
 
 i)
 
-Der Zugang zu Informationen und die Öffentlichkeitsbeteiligung an Entscheidungsprozessen in Bezug auf Fragen, die Wasser und Gesundheit
-betreffen, sind notwendig, um unter anderem die Qualität und die Umsetzung der Entscheidungen zu verbessern, das Problembewusstsein der Öffentlichkeit zu schärfen, der Öffentlichkeit die Möglichkeit zu geben, ihre
+Der Zugang zu Informationen und die Öffentlichkeitsbeteiligung an Entscheidungsprozessen in Bezug auf Fragen, die Wasser und Gesundheit betreffen, sind notwendig, um unter anderem die Qualität und die Umsetzung
+der Entscheidungen zu verbessern, das Problembewusstsein der Öffentlichkeit zu schärfen, der Öffentlichkeit die Möglichkeit zu geben, ihre
 Anliegen zum Ausdruck zu bringen, und es den öffentlichen Instanzen zu
 ermöglichen, diese Anliegen gebührend zu berücksichtigen. Dieser Zugang
 und diese Beteiligung sollen durch einen angemessenen Zugang zur gerichtlichen und verwaltungsmässigen Überprüfung einschlägiger Entscheidungen
@@ -445,28 +440,20 @@ Besondere Berücksichtigung soll der Schutz der für wasserbedingte Krankheiten 
 l)
 
 Alle Teile der Bevölkerung, vor allem diejenigen, die unter Benachteiligung
-oder sozialer Ausgrenzung leiden, sollen einen gleichberechtigten und
-sowohl in quantitativer als auch in qualitativer Hinsicht bedarfsgerechten
-Zugang zu Wasser erhalten.
+oder sozialer Ausgrenzung leiden, sollen einen gleichberechtigten und sowohl in quantitativer als auch in qualitativer Hinsicht bedarfsgerechten Zugang zu Wasser erhalten.
+
+Wasser und Gesundheit. Prot.
+
+0.814.201
 
 m) Natürliche und juristische Personen und Institutionen im öffentlichen wie im
 privaten Sektor sollen dafür, dass sie privatrechtliche und öffentlich-rechtliche Rechte und Ansprüche auf Wasser haben, einen Beitrag zum Schutz der
 Wasserumwelt und zur Erhaltung der Wasservorkommen leisten.
-
-8
-
-Schutz und Nutzung grenzüberschreitender Wasserläufe und
-internationaler Seen. Prot. über Wasser und Gesundheit
-
 n)
 
 Art. 6
 
-0.814.201
-
-Bei der Durchführung dieses Protokolls sollen örtliche Probleme und
-Bedürfnisse und das auf dieser Ebene vorhandene Wissen gebührend
-berücksichtigt werden.
+Bei der Durchführung dieses Protokolls sollen örtliche Probleme und Bedürfnisse und das auf dieser Ebene vorhandene Wissen gebührend berücksichtigt werden.
 Ziele und Zieldaten
 
 1. Um das Ziel dieses Protokolls zu erreichen, streben die Vertragsparteien folgendes an:
@@ -514,8 +501,13 @@ oder deren sonstige Abwasserbeseitigung verbessert werden soll;
 e)
 
 das jeweilige Leistungsniveau, das durch diese kollektiven Systeme und
-durch sonstige Mittel der Wasserversorgung und Abwasserbeseitigung
-erreicht werden soll;
+durch sonstige Mittel der Wasserversorgung und Abwasserbeseitigung erreicht werden soll;
+
+9
+
+0.814.201
+
+Schutz des ökologischen Gleichgewichts
 
 f)
 
@@ -523,12 +515,7 @@ die Anwendung einer anerkannten guten Praxis auf das Management der
 Wasserversorgung und Abwasserbeseitigung, einschliesslich des Schutzes
 der für Trinkwasserzwecke genutzten Gewässer;
 
-9
-
-0.814.201
 g)
-
-Schutz des ökologischen Gleichgewichts
 
 vorkommende Einleitungen von:
 i) unbehandeltem Abwasser, und
@@ -544,8 +531,7 @@ i)
 
 die Entsorgung oder Wiederverwendung von Klärschlamm aus kollektiven
 Abwasserbeseitigungssystemen oder anderen Abwasserbeseitigungsanlagen
-und die Qualität des zu Bewässerungszwecken verwendeten Abwassers
-unter Berücksichtigung der von der Weltgesundheitsorganisation und dem
+und die Qualität des zu Bewässerungszwecken verwendeten Abwassers unter Berücksichtigung der von der Weltgesundheitsorganisation und dem
 Umweltprogramm der Vereinten Nationen aufgestellten Leitlinien für die
 gefahrlose Nutzung von Abwasser und Ausscheidungen in der Landwirtschaft und in der Aquakultur;
 
@@ -580,23 +566,21 @@ und gibt sie bekannt.
 4. Ist für die Verwirklichung eines Ziels eine lange Umsetzungsphase vorgesehen,
 so werden mittelfristige oder gestaffelte Zielvorgaben festgesetzt.
 5. Um die Verwirklichung der Ziele nach Absatz 2 zu fördern:
-a)
 
 10
 
-trifft jede Vertragspartei nationale oder örtliche Vorkehrungen zur Koordinierung der Arbeit ihrer zuständigen Behörden;
-
-Schutz und Nutzung grenzüberschreitender Wasserläufe und
-internationaler Seen. Prot. über Wasser und Gesundheit
+Wasser und Gesundheit. Prot.
 
 0.814.201
+
+a)
+
+trifft jede Vertragspartei nationale oder örtliche Vorkehrungen zur Koordinierung der Arbeit ihrer zuständigen Behörden;
 
 b)
 
 stellt jede Vertragspartei im grenzüberschreitenden, nationalen und/oder örtlichen Rahmen Gewässerbewirtschaftungspläne auf, und zwar vorzugsweise
-auf der Grundlage von Einzugsgebieten oder Grundwasserleitern. Dabei
-treffen die Vertragsparteien angemessene praktische und/oder sonstige Vorkehrungen für die Öffentlichkeitsbeteiligung in einem transparenten und
-gerechten Rahmen; ferner stellen sie sicher, dass das Ergebnis der Öffentlichkeitsbeteiligung gebührend berücksichtigt wird. Diese Pläne können in
+auf der Grundlage von Einzugsgebieten oder Grundwasserleitern. Dabei treffen die Vertragsparteien angemessene praktische und/oder sonstige Vorkehrungen für die Öffentlichkeitsbeteiligung in einem transparenten und gerechten Rahmen; ferner stellen sie sicher, dass das Ergebnis der Öffentlichkeitsbeteiligung gebührend berücksichtigt wird. Diese Pläne können in
 andere einschlägige Pläne, Programme oder Dokumente aufgenommen werden, die für sonstige Zwecke erarbeitet werden, vorausgesetzt, sie ermöglichen es der Öffentlichkeit, deutlich zu erkennen, wie und bis zu welchen
 Zieldaten die in diesem Artikel genannten Ziele jeweils verwirklicht werden
 sollen;
@@ -611,9 +595,7 @@ d)
 
 trifft jede Vertragspartei Vorkehrungen, gegebenenfalls auch rechtlicher und
 institutioneller Art, für die Überwachung, die Förderung der Erreichung und
-erforderlichenfalls für die Durchsetzung der sonstigen Normen und des
-jeweiligen Leistungsniveaus, für welche Ziele nach Absatz 2 aufgestellt
-werden, und erhält diese Vorkehrungen aufrecht.
+erforderlichenfalls für die Durchsetzung der sonstigen Normen und des jeweiligen Leistungsniveaus, für welche Ziele nach Absatz 2 aufgestellt werden, und erhält diese Vorkehrungen aufrecht.
 
 Art. 7
 
@@ -640,7 +622,6 @@ häufigerer Überprüfungen nach Artikel 6 Absatz 2 beinhalten die Überprüfung
 nach diesem Absatz auch eine Überprüfung der Ziele nach Artikel 6 Absatz 2 in der
 Absicht, sie unter Berücksichtigung wissenschaftlicher und technischer Erkenntnisse
 zu verbessern.
-
 11
 
 0.814.201
@@ -648,13 +629,11 @@ zu verbessern.
 Schutz des ökologischen Gleichgewichts
 
 5. Jede Vertragspartei reicht bei dem in Artikel 17 genannten Sekretariat einen zur
-Weitergabe an die anderen Vertragsparteien bestimmten Bericht ein, der eine
-Zusammenfassung der erhobenen und bewerteten Daten sowie die Bewertung der
+Weitergabe an die anderen Vertragsparteien bestimmten Bericht ein, der eine Zusammenfassung der erhobenen und bewerteten Daten sowie die Bewertung der
 erzielten Fortschritte enthält. Diese Berichte entsprechen den von der Tagung der
 Vertragsparteien festgelegten Leitlinien. Diese Leitlinien sehen vor, dass die Vertragsparteien für diesen Zweck einschlägige Informationen enthaltende Berichte
 nutzen können, die für andere internationale Foren erstellt wurden.
-6. Die Tagung der Vertragsparteien bewertet die bei der Durchführung dieses Protokolls gemachten Fortschritte auf der Grundlage dieser zusammenfassenden
-Berichte.
+6. Die Tagung der Vertragsparteien bewertet die bei der Durchführung dieses Protokolls gemachten Fortschritte auf der Grundlage dieser zusammenfassenden Berichte.
 Art. 8
 
 Reaktionssysteme
@@ -670,11 +649,9 @@ ii) den zuständigen öffentlichen Instanzen solche Ausbrüche, ein solches
 Auftreten oder solche Gefahren umgehend und zweifelsfrei gemeldet
 werden,
 iii) im Fall einer unmittelbaren Bedrohung der öffentlichen Gesundheit
-durch wasserbedingte Krankheiten der möglicherweise betroffenen
-Öffentlichkeit alle einer öffentlichen Instanz vorliegenden Informationen, welche die Öffentlichkeit dabei unterstützen könnten, Schaden zu
-verhüten oder zu mildern, zur Verfügung gestellt werden,
-iv) den zuständigen öffentlichen Instanzen und gegebenenfalls der Öffentlichkeit Empfehlungen über Verhütungs- und Abhilfemassnahmen
-gegeben werden;
+durch wasserbedingte Krankheiten der möglicherweise betroffenen Öffentlichkeit alle einer öffentlichen Instanz vorliegenden Informationen,
+welche die Öffentlichkeit dabei unterstützen könnten, Schaden zu verhüten oder zu mildern, zur Verfügung gestellt werden,
+iv) den zuständigen öffentlichen Instanzen und gegebenenfalls der Öffentlichkeit Empfehlungen über Verhütungs- und Abhilfemassnahmen gegeben werden;
 
 b)
 
@@ -695,8 +672,7 @@ Vertragspartei die in Absatz 1 genannten Überwachungs- und Frühwarnsysteme,
 Notfallpläne und Reaktionskapazitäten geschaffen.
 12
 
-Schutz und Nutzung grenzüberschreitender Wasserläufe und
-internationaler Seen. Prot. über Wasser und Gesundheit
+Wasser und Gesundheit. Prot.
 
 Art. 9
 
@@ -756,6 +732,7 @@ a)
 
 die Aufstellung von Zielen und Zieldaten für deren Verwirklichung sowie
 die Entwicklung von Gewässerbewirtschaftungsplänen nach Artikel 6;
+
 13
 
 0.814.201
@@ -794,8 +771,7 @@ allgemein gehalten ist; oder
 
 c)
 
-wenn die Informationen Materialien betreffen, die noch fertig gestellt werden müssen, oder wenn sie die interne Kommunikation zwischen öffentlichen Instanzen betreffen, sofern eine derartige Ausnahme nach innerstaatlichem Recht vorgesehen ist oder gängiger Praxis entspricht, wobei das
-öffentliche Interesse an der Herausgabe dieser Informationen zu berücksichtigen ist.
+wenn die Informationen Materialien betreffen, die noch fertig gestellt werden müssen, oder wenn sie die interne Kommunikation zwischen öffentlichen Instanzen betreffen, sofern eine derartige Ausnahme nach innerstaatlichem Recht vorgesehen ist oder gängiger Praxis entspricht, wobei das öffentliche Interesse an der Herausgabe dieser Informationen zu berücksichtigen ist.
 
 5. Aufgrund dieses Protokolls ist eine öffentliche Instanz dann nicht dazu verpflichtet, Informationen zu veröffentlichen oder sie der Öffentlichkeit zur Verfügung
 zu stellen, wenn die Herausgabe dieser Informationen negative Auswirkungen hätte:
@@ -804,8 +780,7 @@ zu stellen, wenn die Herausgabe dieser Informationen negative Auswirkungen hätt
 
 a)
 
-auf die Vertraulichkeit von Vorgängen bei öffentlichen Instanzen, sofern
-eine derartige Vertraulichkeit nach innerstaatlichem Recht vorgesehen ist;
+auf die Vertraulichkeit von Vorgängen bei öffentlichen Instanzen, sofern eine derartige Vertraulichkeit nach innerstaatlichem Recht vorgesehen ist;
 
 b)
 
@@ -818,16 +793,13 @@ auf laufende Gerichtsverfahren, die Möglichkeit einer Person, ein faires Verfah
 d)
 
 auf die Vertraulichkeit gewerblicher oder wirtschaftlicher Informationen,
-sofern eine derartige Vertraulichkeit zum Schutz eines begründeten wirtschaftlichen Interesses rechtlich geschützt ist. In diesem Rahmen werden
-Informationen über Emissionen und Einleitungen, die für den Schutz der
-Umwelt von Belang sind, herausgegeben;
+sofern eine derartige Vertraulichkeit zum Schutz eines begründeten wirtschaftlichen Interesses rechtlich geschützt ist. In diesem Rahmen werden Informationen über Emissionen und Einleitungen, die für den Schutz der Umwelt von Belang sind, herausgegeben;
 
 e)
 
 auf Urheberrechte;
 
-Schutz und Nutzung grenzüberschreitender Wasserläufe und
-internationaler Seen. Prot. über Wasser und Gesundheit
+Wasser und Gesundheit. Prot.
 
 0.814.201
 
@@ -871,42 +843,35 @@ Nach Artikel 11 Buchstabe a fördern die Vertragsparteien die Zusammenarbeit bei
 internationalen Massnahmen in Bezug auf:
 a)
 
-die Entwicklung von vereinbarten Zielen für die in Artikel 6 Absatz 2
-genannten Angelegenheiten;
+die Entwicklung von vereinbarten Zielen für die in Artikel 6 Absatz 2 genannten Angelegenheiten;
 
 b)
 
 die Entwicklung von Indikatoren für die Zwecke des Artikels 7 Absatz 1
-Buchstabe b, um zu zeigen, inwieweit Massnahmen zur Verhütung,
-Bekämpfung und Verringerung wasserbedingter Krankheiten erfolgreich
-waren;
+Buchstabe b, um zu zeigen, inwieweit Massnahmen zur Verhütung, Bekämpfung und Verringerung wasserbedingter Krankheiten erfolgreich waren;
 
 c)
 
 die Schaffung von gemeinsamen oder aufeinander abgestimmten Überwachungs- und Frühwarnsystemen, Notfallplänen und Reaktionskapazitäten als
 Teil oder zur Ergänzung der nach Artikel 8 aufrechterhaltenen nationalen
 Systeme, um auf Ausbrüche und das Auftreten wasserbedingter Krankheiten
-und auf beträchtliche Gefahren solcher Ausbrüche und eines solchen Auftretens, insbesondere dann, wenn sie auf Wasserverschmutzung oder auf
-extreme Wetterverhältnisse zurückzuführen sind, reagieren zu können;
+und auf beträchtliche Gefahren solcher Ausbrüche und eines solchen Auftretens, insbesondere dann, wenn sie auf Wasserverschmutzung oder auf extreme Wetterverhältnisse zurückzuführen sind, reagieren zu können;
 
+d)
+
+gegenseitige Hilfe bei der Reaktion auf Ausbrüche und das Auftreten wasserbedingter Krankheiten und auf beträchtliche Gefahren solcher Ausbrüche
+und eines solchen Auftretens, insbesondere dann, wenn sie auf Fälle von
 15
 
 0.814.201
 
 Schutz des ökologischen Gleichgewichts
 
-d)
-
-gegenseitige Hilfe bei der Reaktion auf Ausbrüche und das Auftreten wasserbedingter Krankheiten und auf beträchtliche Gefahren solcher Ausbrüche
-und eines solchen Auftretens, insbesondere dann, wenn sie auf Fälle von
 Wasserverschmutzung oder auf extreme Wetterverhältnisse zurückzuführen
 sind;
-
 e)
 
-die Entwicklung von sektorübergreifenden Informationssystemen und
-Datenbanken, den Austausch von Informationen und von technischen und
-juristischen Kenntnissen und Erfahrungen;
+die Entwicklung von sektorübergreifenden Informationssystemen und Datenbanken, den Austausch von Informationen und von technischen und juristischen Kenntnissen und Erfahrungen;
 
 f)
 
@@ -932,9 +897,8 @@ bekämpfen und zu verringern. Insbesondere:
 
 a)
 
-tauschen sie mit den anderen Vertragsparteien, die Anrainer desselben
-Gewässers sind, Informationen und Kenntnisse über das grenzüberschreitende Gewässer und über die mit ihm verbundenen Probleme und Risiken
-aus;
+tauschen sie mit den anderen Vertragsparteien, die Anrainer desselben Gewässers sind, Informationen und Kenntnisse über das grenzüberschreitende
+Gewässer und über die mit ihm verbundenen Probleme und Risiken aus;
 
 b)
 
@@ -950,16 +914,15 @@ passen sie auf der Grundlage der Gleichberechtigung und Gegenseitigkeit
 ihre Übereinkünfte und sonstigen Vereinbarungen in Bezug auf ihre grenzüberschreitenden Gewässer an, um Widersprüche zu den wesentlichen
 Grundsätzen dieses Protokolls zu beseitigen und ihre gegenseitigen Beziehungen und ihr Verhalten in Bezug auf die Ziele dieses Protokolls festzulegen;
 
-Schutz und Nutzung grenzüberschreitender Wasserläufe und
-internationaler Seen. Prot. über Wasser und Gesundheit
-
 d)
-
-0.814.201
 
 konsultieren sie einander auf Ersuchen einer Vertragspartei hinsichtlich der
 Bedeutung jeder schädlichen Auswirkung auf die menschliche Gesundheit,
 die eine wasserbedingte Krankheit darstellen kann.
+
+Wasser und Gesundheit. Prot.
+
+0.814.201
 
 2. Sind die betreffenden Vertragsparteien auch Vertragsparteien des Übereinkommens, so findet die Zusammenarbeit und Hilfe bezüglich der grenzüberschreitenden
 Auswirkungen wasserbedingter Krankheiten, die grenzüberschreitende Beeinträchtigungen darstellen, in Übereinstimmung mit dem Übereinkommen statt.
@@ -1018,20 +981,18 @@ Art. 15
 Die Vertragsparteien überprüfen auf der Grundlage der in Artikel 7 genannten
 Überprüfungen und Bewertungen die Einhaltung dieses Protokolls durch die Vertragsparteien. Die Vertragsparteien verständigen sich auf ihrer ersten Tagung mehrseitig über eine Auseinandersetzungen vermeidende, aussergerichtliche und auf
 Konsultationen beruhende Vorgehensweise bei der Überprüfung der Einhaltung des
+Protokolls. Diese Vereinbarungen lassen eine angemessene Öffentlichkeitsbeteiligung zu.
 
 17
 
 0.814.201
+Art. 16
 
 Schutz des ökologischen Gleichgewichts
 
-Protokolls. Diese Vereinbarungen lassen eine angemessene Öffentlichkeitsbeteiligung zu.
-Art. 16
-
 Tagung der Vertragsparteien
 
-1. Die erste Tagung der Vertragsparteien wird spätestens 18 Monate nach Inkrafttreten dieses Protokolls einberufen. Danach finden ordentliche Tagungen in bestimmten von den Vertragsparteien festzulegenden Abständen statt, jedoch mindestens alle drei Jahre, soweit zur Verwirklichung der Ziele des Absatzes 2 keine
-andere Regelung notwendig ist. Die Vertragsparteien halten eine ausserordentliche
+1. Die erste Tagung der Vertragsparteien wird spätestens 18 Monate nach Inkrafttreten dieses Protokolls einberufen. Danach finden ordentliche Tagungen in bestimmten von den Vertragsparteien festzulegenden Abständen statt, jedoch mindestens alle drei Jahre, soweit zur Verwirklichung der Ziele des Absatzes 2 keine andere Regelung notwendig ist. Die Vertragsparteien halten eine ausserordentliche
 Tagung ab, wenn sie dies im Verlauf einer ordentlichen Tagung beschliessen oder
 wenn eine Vertragspartei schriftlich darum ersucht; allerdings muss dieses Ersuchen
 innerhalb von sechs Monaten, nachdem es allen Vertragsparteien mitgeteilt wurde,
@@ -1045,9 +1006,7 @@ dieses Protokolls; vor diesem Hintergrund:
 
 a)
 
-prüfen sie ihre Verfahren und methodischen Konzepte zur Verhütung,
-Bekämpfung und Verringerung wasserbedingter Krankheiten, fördern die
-Konvergenz dieser Verfahren und Konzepte und stärken die grenzüberschreitende und internationale Zusammenarbeit in Übereinstimmung mit den
+prüfen sie ihre Verfahren und methodischen Konzepte zur Verhütung, Bekämpfung und Verringerung wasserbedingter Krankheiten, fördern die Konvergenz dieser Verfahren und Konzepte und stärken die grenzüberschreitende und internationale Zusammenarbeit in Übereinstimmung mit den
 Artikeln 11, 12, 13 und 14;
 
 b)
@@ -1062,8 +1021,7 @@ sind sie über die bei der Durchführung des Übereinkommens erzielten Fortschri
 
 d)
 
-tauschen sie mit der Tagung der Vertragsparteien des Übereinkommens
-Informationen aus und prüfen die Möglichkeiten gemeinsamer Massnahmen;
+tauschen sie mit der Tagung der Vertragsparteien des Übereinkommens Informationen aus und prüfen die Möglichkeiten gemeinsamer Massnahmen;
 
 e)
 
@@ -1078,13 +1036,12 @@ g)
 
 prüfen sie unter Berücksichtigung der Erfahrungen, die über diese Angelegenheiten in anderen internationalen Foren gewonnen wurden, inwieweit
 weitere Bestimmungen über den Zugang zu Informationen, die Öffentlichkeitsbeteiligung an Entscheidungsprozessen und den öffentlichen
+Zugang zur gerichtlichen und verwaltungsmässigen Überprüfung von Entscheidungen im Geltungsbereich dieses Protokolls notwendig sind;
 
-Schutz und Nutzung grenzüberschreitender Wasserläufe und
-internationaler Seen. Prot. über Wasser und Gesundheit
+Wasser und Gesundheit. Prot.
 
 0.814.201
 
-Zugang zur gerichtlichen und verwaltungsmässigen Überprüfung von Entscheidungen im Geltungsbereich dieses Protokolls notwendig sind;
 h)
 
 legen sie ein Arbeitsprogramm fest, einschliesslich der im Rahmen dieses
@@ -1099,8 +1056,7 @@ Protokolls fördern, und nehmen sie an;
 j)
 
 beraten sie auf der ersten Tagung die Geschäftsordnung für ihre Tagungen
-und beschliessen sie durch Konsens. Diese Geschäftsordnung enthält
-Bestimmungen zur Förderung einer harmonischen Zusammenarbeit mit
+und beschliessen sie durch Konsens. Diese Geschäftsordnung enthält Bestimmungen zur Förderung einer harmonischen Zusammenarbeit mit
 der Tagung der Vertragsparteien des Übereinkommens;
 
 k)
@@ -1140,9 +1096,7 @@ setzen die Tagung der Vertragsparteien entsprechend davon in Kenntnis;
 
 b)
 
-berichten den Vertragsparteien über die Bestandteile des in Artikel 16
-Absatz 3 genannten Arbeitsprogramms und über die Modalitäten seiner
-Umsetzung.
+berichten den Vertragsparteien über die Bestandteile des in Artikel 16 Absatz 3 genannten Arbeitsprogramms und über die Modalitäten seiner Umsetzung.
 
 Art. 18
 
@@ -1150,17 +1104,16 @@ Art. 18
 
 1. Jede Vertragspartei kann Änderungen dieses Protokolls vorschlagen.
 2. Vorschläge zur Änderung dieses Protokolls werden auf einer Tagung der Vertragsparteien geprüft.
-
-19
+3. Der Wortlaut einer vorgeschlagenen Änderung dieses Protokolls wird dem Sekretariat schriftlich vorgelegt; dieses übermittelt ihn allen Vertragsparteien spätestens
+neunzig Tage vor der Tagung, auf der er zur Beschlussfassung vorgeschlagen wird.
+4. Eine Änderung dieses Protokolls wird von den Vertretern der auf der Tagung
+anwesenden Vertragsparteien durch Konsens beschlossen. Die beschlossene Ände19
 
 0.814.201
 
 Schutz des ökologischen Gleichgewichts
 
-3. Der Wortlaut einer vorgeschlagenen Änderung dieses Protokolls wird dem Sekretariat schriftlich vorgelegt; dieses übermittelt ihn allen Vertragsparteien spätestens
-neunzig Tage vor der Tagung, auf der er zur Beschlussfassung vorgeschlagen wird.
-4. Eine Änderung dieses Protokolls wird von den Vertretern der auf der Tagung
-anwesenden Vertragsparteien durch Konsens beschlossen. Die beschlossene Änderung wird vom Sekretariat an den Verwahrer übermittelt, der sie an alle Vertragsparteien zur Annahme weiterleitet. Die Änderung tritt für die Vertragsparteien, die
+rung wird vom Sekretariat an den Verwahrer übermittelt, der sie an alle Vertragsparteien zur Annahme weiterleitet. Die Änderung tritt für die Vertragsparteien, die
 sie angenommen haben, am neunzigsten Tag nach dem Zeitpunkt in Kraft, zu dem
 zwei Drittel dieser Vertragsparteien ihre Urkunde über die Annahme der Änderung
 beim Verwahrer hinterlegt haben. Für jede andere Vertragspartei tritt die Änderung
@@ -1188,9 +1141,6 @@ Lösung herbeizuführen.
 dieses Protokolls oder beim Beitritt zu ihm oder jederzeit danach kann eine Vertragspartei dem Verwahrer schriftlich erklären, dass sie für eine nicht nach Absatz 1
 beigelegte Streitigkeit eines der folgenden Mittel der Streitbeilegung gegenüber
 jeder anderen Vertragspartei, welche dieselbe Verpflichtung übernimmt, als obligatorisch anerkennt:
-
-20
-
 a)
 
 Sind die Vertragsparteien auch Vertragsparteien des Übereinkommens und
@@ -1203,18 +1153,19 @@ in allen anderen Fällen wird die Streitigkeit dem Internationalen Gerichtshof
 vorgelegt, sofern die Vertragsparteien nicht ein Schiedsverfahren oder eine
 andere Form der Streitbeilegung vereinbaren.
 
-Schutz und Nutzung grenzüberschreitender Wasserläufe und
-internationaler Seen. Prot. über Wasser und Gesundheit
-
 Art. 21
-
-0.814.201
 
 Unterzeichnung
 
 Dieses Protokoll liegt anlässlich der Dritten Ministerkonferenz über Umwelt und
 Gesundheit am 17. und 18. Juni 1999 in London und danach bis zum 18. Juni 2000
 am Sitz der Vereinten Nationen in New York für die Mitgliedstaaten der Wirtschaftskommission für Europa, für die Mitgliedstaaten des Regionalkomitees für
+20
+
+Wasser und Gesundheit. Prot.
+
+0.814.201
+
 Europa der Weltgesundheitsorganisation, für Staaten, die nach Nummer 8 der Entschliessung 36 (IV) des Wirtschafts- und Sozialrats vom 28. März 1947 bei der
 Wirtschaftskommission für Europa beratenden Status haben, und für Organisationen
 der regionalen Wirtschaftsintegration, die aus souveränen Staaten, welche Mitglieder der Wirtschaftskommission für Europa oder des Regionalkomitees für Europa
@@ -1248,17 +1199,15 @@ Kraft.
 2. Für die Zwecke des Absatzes 1 zählt eine von einer Organisation der regionalen
 Wirtschaftsintegration hinterlegte Urkunde nicht als zusätzliche Urkunde zu den von
 den Mitgliedstaaten der Organisation hinterlegten Urkunden.
-
-21
-
-0.814.201
-
-Schutz des ökologischen Gleichgewichts
-
 3. Für alle in Artikel 21 genannten Staaten oder Organisationen, die nach Hinterlegung der sechzehnten Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde dieses Protokoll ratifizieren, annehmen oder genehmigen oder ihm beitreten, tritt das Protokoll am neunzigsten Tag nach dem Zeitpunkt der Hinterlegung
 der Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde durch den Staat
 oder die Organisation in Kraft.
+21
+
+0.814.201
 Art. 24
+
+Schutz des ökologischen Gleichgewichts
 
 Rücktritt
 
@@ -1288,10 +1237,9 @@ Geschehen zu London am 17. Juni 1999.
 
 0.814.201
 
-Schutz und Nutzung grenzüberschreitender Wasserläufe und
-internationaler Seen. Prot. über Wasser und Gesundheit
+Wasser und Gesundheit. Prot.
 
-Geltungsbereich am 29. November 20127
+Geltungsbereich am 13. Januar 20167
 Vertragsstaaten
 
 Ratifikation
@@ -1319,6 +1267,7 @@ Portugal
 Rumänien
 Russland
 Schweiz
+Serbien
 Slowakei
 Spanien
 Tschechische Republik
@@ -1360,6 +1309,8 @@ Ungarn
 31. Dezember 1999
 27. Oktober
 2006
+16. April
+2013 B
 2. Oktober
 2001
 24. September 2009
@@ -1404,6 +1355,8 @@ Ungarn
 2005
 25. Januar
 2007
+15. Juli
+2013
 4. August
 2005
 23. Dezember 2009
@@ -1416,7 +1369,7 @@ Ungarn
 
 7
 
-AS 2007 1277, 2010 3615 und 2013 285.
+AS 2007 1277, 2010 3615, 2013 285 und 2016 379.
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
 EDA (www.eda.admin.ch/vertraege).
 
