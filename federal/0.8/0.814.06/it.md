@@ -4,8 +4,8 @@ sr: "0.814.06"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/610"
 title: "Convenzione del 25 febbraio 1991 sulla valutazione dell'impatto ambientale in un contesto transfrontaliero (Conv. di Espoo) (con appendici)"
 lang: "it"
-version: "2015-03-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/610/20150310/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-610-20150310-it-pdf-a.pdf"
+version: "2016-01-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/610/20160114/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-610-20160114-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approvata dall’Assemblea federale il 13 giugno 19962
 Ratificata con strumenti depositati dalla Svizzera il 16 settembre 1996
 Entrata in vigore per la Svizzera il 10 settembre 1997
 
-(Stato 10 marzo 2015)
+(Stato 14 gennaio 2016)
 
 Le Parti alla presente Convenzione,
 consapevoli delle reciproche incidenze delle attività economiche e delle loro conseguenze sull’ambiente,
@@ -107,9 +107,9 @@ dell’Organizzazione delle Nazioni Unite del 17 nov. 2014 (RU 2015 769).
 Correzione del 10 mar. 2015 giusta lo scambio di note con Segretario generale
 dell’Organizzazione delle Nazioni Unite del 17 nov. 2014 (RU 2015 769).
 
-Valutazione dell’impatto ambientale in un contesto transfrontaliero. Conv.
-
 0.814.06
+
+Conv. di Espoo
 
 viii) l’espressione «impatto transfrontaliero» significa ogni impatto, e non esclusivamente un impatto di natura mondiale, derivante, entro i limiti di una zona che dipende dalla giurisdizione di una Parte, da una attività prevista la cui
 origine fisica sia situata in tutto o in Parte nella zona dipendente dalla giurisdizione di un’altra Parte;
@@ -122,7 +122,8 @@ Art. 2
 
 Disposizioni generali
 
-1.7 Le Parti adottano, individualmente o insieme, ogni misura appropriata ed efficace per prevenire, ridurre e gestire un impatto transfrontaliero pregiudizievole importante che potrebbe derivare all’ambiente da attività previste.
+1. Le Parti adottano, individualmente o insieme, ogni misura appropriata ed efficace
+per prevenire, ridurre e gestire un impatto transfrontaliero pregiudizievole importante che potrebbe derivare all’ambiente da attività previste.7
 2. Ciascuna Parte adotta i provvedimenti giuridici, amministrativi o altri, necessari
 per attuare le disposizioni della presente Convenzione, compresa, per quanto riguarda le attività previste figuranti sulla lista contenuta nell’appendice I che possono
 avere un impatto pregiudizievole transfrontaliero importante, l’istituzione di una
@@ -144,7 +145,7 @@ questione saranno trattate in tal modo. L’Appendice III contiene direttive gen
 
 7
 
-Nuovo testo giusta la dec. II/14 del 27 feb. 2001, in vigore per la Svizzera dal
+Nuovo testo giusta la Dec. II/14 del 27 feb. 2001, in vigore per la Svizzera dal
 26 ago. 2014 (RU 2014 3167). Vedi anche il campo d’applicazione di detto emendamento
 alla fine del presente testo.
 Correzione del 10 mar. 2015 giusta lo scambio di note con Segretario generale
@@ -204,9 +205,9 @@ procedura di valutazione dell’impatto ambientale.
 4. Se la Parte colpita fa sapere che non ha intenzione di partecipare alla procedura di
 valutazione dell’impatto ambientale, oppure se non risponde entro il termine specifi4
 
-Valutazione dell’impatto ambientale in un contesto transfrontaliero. Conv.
-
 0.814.06
+
+Conv. di Espoo
 
 cato nella notifica, le norme dei paragrafi 5 a 8 del presente articolo e quelle degli
 articoli 4 a 7 non si applicano. In tal caso, non è pregiudicato il diritto della Parte di
@@ -228,7 +229,7 @@ pregiudizievole importante che potrebbe avere.
 informazione che può ragionevolmente essere ottenuta, concernente l’ambiente
 soggetto alla sua giurisdizione e suscettibile di essere colpito, qualora queste informazioni siano necessarie per costituire il fascicolo di valutazione dell’impatto ambientale. Le informazioni sono comunicate rapidamente e, se opportuno, tramite un
 organo comune, qualora esso esista.
-7.8 Se una Parte ritiene che un’attività proposta figurante nella lista contenuta
+7. Se una Parte ritiene che un’attività proposta figurante nella lista contenuta
 nell’Appendice I avrebbe su di essa un impatto transfrontaliero pregiudizievole
 importante e qualora non ne sia stata data notifica in attuazione delle disposizioni del
 paragrafo 1 del presente articolo, le Parti interessate si scambiano, a richiesta della
@@ -239,7 +240,7 @@ riescono a raggiungere un accordo, una qualunque delle due parti può sottoporre
 questione a una Commissione d’inchiesta in conformità con le disposizioni
 dell’Appendice IV affinché quest’ultima pronunci un parere sull’eventualità di un
 impatto transfrontaliero pregiudizievole importante, a meno che non decidano di
-comune accordo di fare appello ad un altro metodo per risolvere la questione.
+comune accordo di fare appello ad un altro metodo per risolvere la questione.8
 8. Le Parti interessate vigilano affinché il pubblico della Parte colpita, nelle zone
 suscettibili di essere colpite, sia informato dell’attività prevista ed abbia la possibilità di formulare osservazioni o obiezioni in proposito e che queste osservazioni o
 obiezioni siano trasmesse all’Autorità competente della Parte di origine, sia direttamente, sia, se del caso, tramite la Parte di origine.
@@ -262,13 +263,13 @@ dell’Organizzazione delle Nazioni Unite del 17 nov. 2014 (RU 2015 769).
 
 Protezione dell’equilibrio ecologico
 
-2.9 La Parte di origine comunica alla Parte colpita, se opportuno, tramite un organo
+2. La Parte di origine comunica alla Parte colpita, se opportuno, tramite un organo
 comune, qualora esso esista, la documentazione sulla valutazione dell’impatto
 ambientale. Le Parti interessate adottano disposizioni affinché tale documentazione
 sia distribuita alle Autorità e al pubblico della Parte colpita nelle zone suscettibili di
 essere colpite e affinché le osservazioni formulate siano trasmesse all’autorità competente della Parte di origine, sia direttamente, sia, se del caso, tramite la Parte di
 origine, entro un termine ragionevole prima che una decisione definitiva sia adottata
-riguardo all’attività prevista.
+riguardo all’attività prevista.9
 Art. 5
 
 Consultazioni in base alla documentazione sulla valutazione
@@ -318,9 +319,9 @@ presa su questa attività e che avrebbero potuto influire sensibilmente su tale 
 Correzione del 10 mar. 2015 giusta lo scambio di note con Segretario generale
 dell’Organizzazione delle Nazioni Unite del 17 nov. 2014 (RU 2015 769).
 
-Valutazione dell’impatto ambientale in un contesto transfrontaliero. Conv.
-
 0.814.06
+
+Conv. di Espoo
 
 ne, giungano a conoscenza di una Parte interessata prima che abbiano inizio i lavori
 relativi a tale attività, la Parte in questione ne informa immediatamente l’altra Parte
@@ -390,14 +391,14 @@ Art. 11
 
 Riunione delle Parti
 
-1.10 Le Parti si riuniscono per quanto possibile in occasione delle sessioni annue dei
+1. Le Parti si riuniscono per quanto possibile in occasione delle sessioni annue dei
 Consiglieri dei governi dei Paesi della Comunità economica europea per i problemi
 ambientali e dell’acqua. La prima riunione delle Parti è convocata al massimo un
 anno dopo la data di entrata in vigore della presente Convenzione. Successivamente
 le Parti si riuniscono in ogni altro momento che esse ritengono necessario in una
 delle loro riunioni o qualora una di loro ne faccia domanda per iscritto, sotto riserva
 che tale domanda sia appoggiata da almeno un terzo delle Parti entro sei mesi dalla
-sua comunicazione a tali Parti da parte del Segretariato.
+sua comunicazione a tali Parti da parte del Segretariato.10
 2. Le Parti seguono costantemente l’attuazione della presente Convenzione e, tenendo ben presente questo obiettivo:
 a)
 
@@ -442,9 +443,9 @@ dell’Organizzazione delle Nazioni Unite del 17 nov. 2014 (RU 2015 769).
 Correzione del 10 mar. 2015 giusta lo scambio di note con Segretario generale
 dell’Organizzazione delle Nazioni Unite del 17 nov. 2014 (RU 2015 769).
 
-Valutazione dell’impatto ambientale in un contesto transfrontaliero. Conv.
-
 0.814.06
+
+Conv. di Espoo
 
 2. Salvo quanto disposto dal paragrafo 1 del presente articolo, le organizzazioni di
 integrazione economica regionale dispongono, nei settori di loro competenza, per
@@ -541,41 +542,35 @@ Ratifica, accettazione, approvazione ed adesione
 1. La presente Convenzione è sottoposta alla ratifica, all’accettazione o all’approvazione degli Stati firmatari e delle Organizzazioni d’integrazione economica regionale firmatarie.
 2. La presente Convenzione è aperta all’adesione degli Stati e delle Organizzazioni
 di cui all’articolo 16 a decorrere dal 3 settembre 1991.
-3.12 Ogni altro Stato non menzionato al paragrafo 2 del presente articolo membro
+3. Ogni altro Stato non menzionato al paragrafo 2 del presente articolo membro
 dell’Organizzazione delle Nazioni Unite può aderire alla Convenzione con l’accordo
-della riunione delle Parti. La riunione delle Parti non esamina né approva la doman12
+della riunione delle Parti. La riunione delle Parti non esamina né approva la domanda di adesione di detto Stato prima dell’entrata in vigore delle disposizioni del
 
 10
 
-Introdotto dalla dec. II/14 del 27 feb. 2001, in vigore per la Svizzera dal 26 ago. 2014
-(RU 2014 3167). Vedi anche il campo d’applicazione di detto emendamento alla fine del
-presente testo.
-
-Valutazione dell’impatto ambientale in un contesto transfrontaliero. Conv.
-
 0.814.06
 
-da di adesione di detto Stato prima dell’entrata in vigore delle disposizioni del
-presente paragrafo per tutti gli Stati e le Organizzazioni che erano Parti della Convenzione al 27 febbraio 2001.
-4.13 Gli strumenti di ratifica, di accettazione, di approvazione o di adesione sono
+Conv. di Espoo
+
+presente paragrafo per tutti gli Stati e le Organizzazioni che erano Parti della Convenzione al 27 febbraio 2001.12
+4. Gli strumenti di ratifica, di accettazione, di approvazione o di adesione sono
 depositati presso il Segretario generale dell’Organizzazione delle Nazioni Unite che
-svolge funzioni di Depositario.
-5.14 Ogni Organizzazione di cui all’articolo 16 che diviene Parte alla presente
-Convenzione senza che nessuno dei suoi Stati membri ne sia Parte, è soggetta a tutti
-gli obblighi che derivano dalla presente Convenzione. Se uno o più Stati membri di
-tale Organizzazione sono Parti alla presente Convenzione, questa Organizzazione ed
-i suoi Stati membri stabiliscono le loro rispettive responsabilità per quanto riguarda
+svolge funzioni di Depositario.13
+5. Ogni Organizzazione di cui all’articolo 16 che diviene Parte alla presente Convenzione senza che nessuno dei suoi Stati membri ne sia Parte, è soggetta a tutti gli
+obblighi che derivano dalla presente Convenzione. Se uno o più Stati membri di tale
+Organizzazione sono Parti alla presente Convenzione, questa Organizzazione ed i
+suoi Stati membri stabiliscono le loro rispettive responsabilità per quanto riguarda
 l’esecuzione degli obblighi stipulati ai sensi della presente Convenzione. In tal caso,
-l’Organizzazione e gli Stati membri non sono abilitati ad esercitare contemporaneamente i diritti derivanti dalla presente Convenzione.
-6.15 Nei loro strumenti di ratifica, di accettazione, di approvazione o di adesione, le
+l’Organizzazione e gli Stati membri non sono abilitati ad esercitare contemporaneamente i diritti derivanti dalla presente Convenzione.14
+6. Nei loro strumenti di ratifica, di accettazione, di approvazione o di adesione, le
 Organizzazioni d’integrazione economica regionale di cui all’articolo 16 indicano la
 portata delle loro competenze per le materie trattate dalla presente Convenzione.
 Inoltre queste Organizzazioni informano il Depositario di ogni pertinente modifica
-della portata della loro competenza.
-7.16 Si ritiene che ogni Stato o Organizzazione che ratifica, accetta o approva la
+della portata della loro competenza.15
+7. Si ritiene che ogni Stato o Organizzazione che ratifica, accetta o approva la
 presente Convenzione ratifica, accetta o approva contestualmente l’emendamento
 alla Convenzione di cui alla decisione II/14 adottata dalla seconda riunione delle
-Parti.
+Parti.16
 Art. 18
 
 Entrata in vigore
@@ -589,16 +584,20 @@ sedicesimo strumento di ratifica, di accettazione, di approvazione o di adesione
 presente Convenzione entra in vigore il novantesimo giorno successivo alla data di
 deposito, da parte di detto Stato o di detta Organizzazione, del suo strumento di
 ratifica, di accettazione, di approvazione o di adesione.
+12
 
 13
 14
 15
 16
 
-Precedentemente par. 3.
-Precedentemente par. 4.
-Precedentemente par. 5.
-Introdotto dalla dec. II/14 del 27 feb. 2001, in vigore per la Svizzera dal 26 ago. 2014
+Introdotto dalla Dec. II/14 del 27 feb. 2001, in vigore per la Svizzera dal 26 ago. 2014
+(RU 2014 3167). Vedi anche il campo d’applicazione di detto emendamento alla fine del
+presente testo.
+Originario par. 3.
+Originario par. 4.
+Originario par. 5.
+Introdotto dalla Dec. II/14 del 27 feb. 2001, in vigore per la Svizzera dal 26 ago. 2014
 (RU 2014 3167). Vedi anche il campo d’applicazione di detto emendamento alla fine del
 presente testo.
 
@@ -632,7 +631,7 @@ Fatto a Espoo (Finlandia), il venticinque febbraio millenovecentonovantuno.
 
 12
 
-Valutazione dell’impatto ambientale in un contesto transfrontaliero. Conv.
+Conv. di Espoo
 
 0.814.06
 Appendice I
@@ -698,13 +697,13 @@ minerali metallici o di carbone.
 
 14
 
-Valutazione dell’impatto ambientale in un contesto transfrontaliero. Conv.
+Conv. di Espoo
 
 0.814.06
 Appendice II
 
-Contenuto della documentazione
-sulla valutazione dell’impatto ambientale
+Contenuto della documentazione sulla valutazione dell’impatto
+ambientale
 L’informazione che deve essere contenuta nella documentazione concernente la
 valutazione dell’impatto ambientale deve includere come minimo, in conformità con
 l’articolo 4:
@@ -796,7 +795,7 @@ grande distanza.
 Aggiornata dalla correzione del 10 mar. 2015 giusta lo scambio di note con Segretario
 generale dell’Organizzazione delle Nazioni Unite del 17 nov. 2014 (RU 2015 769).
 
-Valutazione dell’impatto ambientale in un contesto transfrontaliero. Conv.
+Conv. di Espoo
 
 0.814.06
 Appendice IV20
@@ -874,7 +873,7 @@ alla procedura d’inchiesta ed al Segretariato.
 
 18
 
-Valutazione dell’impatto ambientale in un contesto transfrontaliero. Conv.
+Conv. di Espoo
 
 0.814.06
 Appendice V21
@@ -957,7 +956,7 @@ vista di assicurare la compatibilità dei dati e delle informazioni ottenute.
 Aggiornata dalla correzione del 10 mar. 2015 giusta lo scambio di note con Segretario
 generale dell’Organizzazione delle Nazioni Unite del 17 nov. 2014 (RU 2015 769).
 
-Valutazione dell’impatto ambientale in un contesto transfrontaliero. Conv.
+Conv. di Espoo
 
 0.814.06
 Appendice VII
@@ -1039,11 +1038,11 @@ Tribunale a tal fine istituito nella stessa maniera del primo.
 
 22
 
-Valutazione dell’impatto ambientale in un contesto transfrontaliero. Conv.
-
 0.814.06
 
-Campo d’applicazione della Convenzione il 20 maggio 201023
+Conv. di Espoo
+
+Campo d’applicazione il 14 gennaio 201623
 Stati partecipanti
 
 Ratifica
@@ -1069,7 +1068,6 @@ Finlandia
 Francia* **
 Germania
 Grecia
-Guinea-Bissau
 Irlanda**
 Italia**
 Kazakstan
@@ -1079,6 +1077,7 @@ Liechtenstein*
 Lituania
 Lussemburgo**
 Macedonia
+Malta
 Moldova
 Montenegro
 Norvegia**
@@ -1106,7 +1105,6 @@ Portogallo
 15 giugno
 8 agosto
 24 febbraio
-19 maggio
 25 luglio
 19 gennaio
 11 gennaio
@@ -1116,6 +1114,7 @@ Portogallo
 11 gennaio
 29 agosto
 31 agosto
+20 ottobre
 4 gennaio
 9 luglio
 23 giugno
@@ -1147,7 +1146,6 @@ Entrata in vigore
 2001
 2002
 1998
-2010 A
 2002
 1995
 2001 A
@@ -1157,6 +1155,7 @@ Entrata in vigore
 2001 A
 1995
 1999
+2010 A
 1994 A
 2009 A
 1993
@@ -1184,7 +1183,6 @@ Entrata in vigore
 13 settembre
 6 novembre
 25 maggio
-17 agosto
 23 ottobre
 10 settembre
 11 aprile
@@ -1194,6 +1192,7 @@ Entrata in vigore
 11 aprile
 10 settembre
 29 novembre
+18 gennaio
 10 settembre
 7 ottobre
 10 settembre
@@ -1221,7 +1220,6 @@ Entrata in vigore
 2001
 2002
 1998
-2010
 2002
 1997
 2001
@@ -1231,6 +1229,7 @@ Entrata in vigore
 2001
 1997
 1999
+2011
 1997
 2009
 1997
@@ -1238,7 +1237,7 @@ Entrata in vigore
 1997
 2000
 
-Completa quelli in RU 2003 4114, 2006 3443 e 2010 2301.
+RU 2003 4093, 2006 3443, 2010 2301 e 2016 375.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
 DFAE (www.dfae.admin.ch/trattati).
 
@@ -1337,26 +1336,21 @@ Entrata in vigore
 
 * Riserve e dichiarazioni.
 ** Obiezioni.
-Le riserve e dichiarazioni non sono pubblicate nella RU. I testi originali si possono
-consultare sotto: http://treaties.un.org/ od ottenere presso il DDIP/DFAE, Sezione trattati
-internazionali, 3003 Berna.
-a
-30.09.1993: successione alla firma della Cecoslovacchia che aveva firmato la Conv.
-il 30.08.1991.
-b
-Per il Regno in Europa.
-c
-28.05.1993: successione alla firma della Cecoslovacchia che aveva firmato la Conv.
-il 30.08.1991.
+Le riserve e dichiarazioni non sono pubblicate nella RU. I testi originali si possono consultare sotto: http://treaties.un.org/ od ottenere presso il DDIP/DFAE, Sezione trattati internazionali, 3003 Berna.
+a 30.09.1993: successione alla firma della Cecoslovacchia che aveva firmato la Conv. il
+30.08.1991.
+b Per il Regno in Europa.
+c 28.05.1993: successione alla firma della Cecoslovacchia che aveva firmato la Conv. il
+30.08.1991.
 
 24
 
-Valutazione dell’impatto ambientale in un contesto transfrontaliero. Conv.
-
 0.814.06
 
-Campo d’applicazione dell’emendamento degli art. 1 n. x e 17
-il 17 settembre 2014
+Conv. di Espoo
+
+Campo d’applicazione dell’emendamento degli art. 1 n. x e 17 il 17
+settembre 2014
 Stati partecipanti
 
 Ratifica
