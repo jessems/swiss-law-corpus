@@ -4,8 +4,8 @@ sr: "0.814.06"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/610"
 title: "Convention du 25 février 1991 sur l'évaluation de l'impact sur l'environnement dans un contexte transfrontière (Convention d'Espoo) (avec appendices)"
 lang: "fr"
-version: "2015-03-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/610/20150310/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-610-20150310-fr-pdf-a.pdf"
+version: "2016-01-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/610/20160114/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-610-20160114-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approuvée par l’Assemblée fédérale le 13 juin 19961
 Instrument de ratification déposé par la Suisse le 16 septembre 1996
 Entrée en vigueur pour la Suisse le 10 septembre 1997
 
-(Etat le 10 mars 2015)
+(Etat le 14 janvier 2016)
 
 Les Parties à la présente Convention,
 conscientes des incidences réciproques des activités économiques et de leurs conséquences sur l’environnement,
@@ -113,10 +113,9 @@ général de l’Organisation des Nations Unies (RO 2015 769).
 Erratum du 10 mars 2015 selon l’échange de notes du 17 nov. 2014 avec le Secrétaire
 général de l’Organisation des Nations Unies (RO 2015 769).
 
-Evaluation de l’impact sur l’environnement dans un contexte transfrontière.
-Conv.
-
 0.814.06
+
+Conv. d’Espoo
 
 viii) l’expression «impact transfrontière» désigne tout impact, et non pas exclusivement un impact de caractère mondial, qu’aurait dans les limites d’une
 zone relevant de la juridiction d’une Partie une activité proposée ont
@@ -151,6 +150,7 @@ des discussions sur le point de savoir si une ou plusieurs activités proposées
 sont pas inscrites sur la liste figurant à l’appendice I sont susceptibles d’avoir un
 impact transfrontière préjudiciable important et doivent donc être traitées comme si
 elles étaient inscrites sur cette liste. Si ces Parties s’accordent à reconnaître qu’il en
+est bien ainsi, l’activité ou les activités en question sont traitées de la sorte.
 6
 
 7
@@ -167,7 +167,6 @@ général de l’Organisation des Nations Unies (RO 2015 769).
 
 Protection de l’équilibre écologique
 
-est bien ainsi, l’activité ou les activités en question sont traitées de la sorte.
 L’appendice III contient des directives générales concernant les critères applicables
 pour déterminer si une activité proposée est susceptible d’avoir un impact préjudiciable important.
 6. Conformément aux dispositions de la présente Convention, la Partie d’origine
@@ -213,10 +212,10 @@ titre du par. 3 du présent article, compte tenu de la nature de l’activité p
 Peuvent y être incluses les informations mentionnées au par. 5 du présent article.
 3. La Partie touchée répond à la Partie d’origine dans le délai spécifié dans la notification pour accuser réception de celle-ci et indique si elle a l’intention de participer
 à la procédure d’évaluation de l’impact sur l’environnement.
+
 4
 
-Evaluation de l’impact sur l’environnement dans un contexte transfrontière.
-Conv.
+Conv. d’Espoo
 
 0.814.06
 
@@ -256,7 +255,8 @@ autre méthode pour régler cette question.
 8. Les Parties concernées veillent à ce que le public de la Partie touchée, dans les
 zones susceptibles d’être touchées, soit informé de l’activité proposée et ait la possibilité de formuler des observations ou des objections à son sujet et à ce que ces
 observations ou objections soient transmises à l’autorité compétente de la Partie
-
+d’origine, soit directement, soit, s’il y a lieu, par l’intermédiaire de la Partie
+d’origine.
 8
 9
 
@@ -268,12 +268,9 @@ général de l’Organisation des Nations Unies (RO 2015 769).
 5
 
 0.814.06
+Art. 4
 
 Protection de l’équilibre écologique
-
-d’origine, soit directement, soit, s’il y a lieu, par l’intermédiaire de la Partie
-d’origine.
-Art. 4
 
 Constitution du dossier d’évaluation de l’impact sur l’environnement
 
@@ -323,6 +320,8 @@ Décision définitive
 1. Les Parties veillent à ce qu’au moment de prendre une décision définitive au sujet
 de l’activité proposée, les résultats de l’évaluation de l’impact sur l’environnement,
 y compris le dossier correspondant, ainsi que les observations reçues à son sujet en
+application du par. 8 de l’art. 3 et du par. 2 de l’art. 4 et l’issue des consultations
+visées à l’art. 5, soient dûment pris en considération.
 
 10
 
@@ -331,13 +330,10 @@ y compris le dossier correspondant, ainsi que les observations reçues à son su
 Erratum du 10 mars 2015 selon l’échange de notes du 17 nov. 2014 avec le Secrétaire
 général de l’Organisation des Nations Unies (RO 2015 769).
 
-Evaluation de l’impact sur l’environnement dans un contexte transfrontière.
-Conv.
-
 0.814.06
 
-application du par. 8 de l’art. 3 et du par. 2 de l’art. 4 et l’issue des consultations
-visées à l’art. 5, soient dûment pris en considération.
+Conv. d’Espoo
+
 2. La Partie d’origine communique à la Partie touchée la décision définitive prise au
 sujet de l’activité proposée ainsi que les motifs et considérations sur lesquels elle
 repose.
@@ -378,15 +374,6 @@ programmes de recherche spécifiques visant:
 
 11
 
-Erratum du 10 mars 2015 selon l’échange de notes du 17 nov. 2014 avec le Secrétaire
-général de l’Organisation des Nations Unies (RO 2015 769).
-
-7
-
-0.814.06
-
-Protection de l’équilibre écologique
-
 a)
 
 à améliorer les méthodes qualitatives et quantitatives utilisées pour évaluer
@@ -396,6 +383,15 @@ b)
 
 à permettre de mieux comprendre les relations de cause à effet et leur rôle
 dans la gestion intégrée de l’environnement;
+
+Erratum du 10 mars 2015 selon l’échange de notes du 17 nov. 2014 avec le Secrétaire
+général de l’Organisation des Nations Unies (RO 2015 769).
+
+7
+
+0.814.06
+
+Protection de l’équilibre écologique
 
 c)
 
@@ -432,11 +428,6 @@ un tiers au moins des Parties dans les six mois suivant sa communication auxdite
 Parties par le secrétariat.
 2. Les Parties suivent en permanence l’application de la présente Convention et, en
 ayant cet objectif présent à l’esprit:
-
-12
-
-8
-
 a)
 
 examinent leurs politiques et leurs démarches méthodologiques dans le
@@ -451,15 +442,21 @@ l’application d’accords bilatéraux et multilatéraux ou d’autres arrangem
 touchant l’évaluation de l’impact sur l’environnement dans un contexte
 transfrontière, auxquels une ou plusieurs d’entre elles sont parties;
 
+c)13 sollicitent, s’il y a lieu, les services d’organismes internationaux et de comités scientifiques compétents au sujet des questions méthodologiques et techniques intéressant la réalisation des objectifs de la présente Convention;
+12
+13
+
+8
+
+Erratum du 10 mars 2015 selon l’échange de notes du 17 nov. 2014 avec le Secrétaire
+général de l’Organisation des Nations Unies (RO 2015 769).
 Erratum du 10 mars 2015 selon l’échange de notes du 17 nov. 2014 avec le Secrétaire
 général de l’Organisation des Nations Unies (RO 2015 769).
 
-Evaluation de l’impact sur l’environnement dans un contexte transfrontière.
-Conv.
-
 0.814.06
 
-c)13 sollicitent, s’il y a lieu, les services d’organismes internationaux et de comités scientifiques compétents au sujet des questions méthodologiques et techniques intéressant la réalisation des objectifs de la présente Convention;
+Conv. d’Espoo
+
 d)
 
 à leur première réunion, étudient et adoptent par consensus le règlement
@@ -515,11 +512,13 @@ quatre-vingt-dix jours à l’avance.
 3. Les Parties n’épargnent aucun effort pour parvenir à un accord par consensus au
 sujet de tout amendement qu’il est proposé d’apporter à la présente Convention. Si
 tous les efforts en ce sens sont demeurés vains et si aucun accord ne s’est dégagé,
+l’amendement est adopté en dernier ressort par un vote à la majorité des trois quarts
+des Parties présentes et votantes.
+4.14 Les amendements à la présente Convention adoptés conformément au par. 3 du
+présent article sont soumis par le Dépositaire à toutes les Parties aux fins de ratification, d’approbation ou d’acceptation. Ils entrent en vigueur à l’égard des Parties qui
+14
 
-13
-
-Erratum du 10 mars 2015 selon l’échange de notes du 17 nov. 2014 avec le Secrétaire
-général de l’Organisation des Nations Unies (RO 2015 769).
+Nouvelle teneur selon l’erratum du 19 fév. 2013 (RO 2013 671).
 
 9
 
@@ -527,10 +526,6 @@ général de l’Organisation des Nations Unies (RO 2015 769).
 
 Protection de l’équilibre écologique
 
-l’amendement est adopté en dernier ressort par un vote à la majorité des trois quarts
-des Parties présentes et votantes.
-4.14 Les amendements à la présente Convention adoptés conformément au par. 3 du
-présent article sont soumis par le Dépositaire à toutes les Parties aux fins de ratification, d’approbation ou d’acceptation. Ils entrent en vigueur à l’égard des Parties qui
 les ont ratifiés, approuvés ou acceptés le quatre-vingt-dixième jour suivant la
 réception par le Dépositaire de la notification de leur ratification, approbation ou
 acceptation par les trois quarts au moins de ces Parties. Par la suite, ils entrent en
@@ -573,21 +568,17 @@ de la Commission économique pour l’Europe en vertu du par. 8 de la résolutio
 (IV) du Conseil économique et social du 28 mars 1947 et des organisations
 d’intégration économique régionale constituées par des Etats souverains membres de
 la Commission économique pour l’Europe, qui leur ont transféré compétence pour
-14
-
-10
-
-Nouvelle teneur selon l’erratum du 19 fév. 2013 (RO 2013 671).
-
-Evaluation de l’impact sur l’environnement dans un contexte transfrontière.
-Conv.
-
-0.814.06
-
 des matières dont traite la présente Convention, y compris la compétence pour
 conclure des traités sur ces matières, à Espoo (Finlande) du 25 février au 1er mars
 1991, puis au Siège de l’Organisation des Nations Unies à New York jusqu’au
 2 septembre 1991.
+
+10
+
+0.814.06
+
+Conv. d’Espoo
+
 Art. 17
 
 Ratification, acceptation, approbation et adhésion
@@ -617,6 +608,14 @@ indiquent l’étendue de leur compétence à l’égard des matières dont trai
 Convention. En outre ces organisations informent le Dépositaire de toute modification pertinente de l’étendue de leur compétence.
 7.19 Tout Etat ou organisation qui ratifie, accepte ou approuve la présente Convention est réputé ratifier, accepter ou approuver simultanément l’amendement à la
 Convention énoncé dans la décision II/14 adoptée à la deuxième réunion des Parties.
+Art. 18
+
+Entrée en vigueur
+
+1. La présente Convention entre en vigueur le quatre-vingt-dixième jour suivant la
+date du dépôt du seizième instrument de ratification, d’acceptation, d’approbation ou
+d’adhésion.
+
 15
 16
 17
@@ -634,15 +633,9 @@ Introduit par la D II/14 du 27 fév. 2001, en vigueur pour la Suisse depuis le 2
 11
 
 0.814.06
-Art. 18
 
 Protection de l’équilibre écologique
 
-Entrée en vigueur
-
-1. La présente Convention entre en vigueur le quatre-vingt-dixième jour suivant la
-date du dépôt du seizième instrument de ratification, d’acceptation, d’approbation ou
-d’adhésion.
 2. Aux fins du par. 1 du présent article, l’instrument déposé par une organisation
 d’intégration économique régionale ne s’ajoute pas à ceux déposés par les Etats
 membres de cette organisation.
@@ -677,11 +670,9 @@ Fait à Espoo (Finlande), le vingt-cinq février mille neuf cent quatre-vingt-on
 
 12
 
-Evaluation de l’impact sur l’environnement dans un contexte transfrontière.
-Conv.
+Conv. d’Espoo
 
 0.814.06
-
 Appendice I
 
 Liste d’activités
@@ -710,6 +701,7 @@ principale d’une longueur égale ou supérieure à 2100 mètres.
 le passage de bateaux de plus de 1350 tonnes.
 10. Installations d’élimination des déchets: incinération, traitement chimique ou
 mise en décharge de déchets toxiques et dangereux.
+11. Grands barrages et réservoirs.
 20
 
 21
@@ -732,7 +724,6 @@ en particulier, il est interdit de s’arrêter et de stationner sur la chaussé
 
 Protection de l’équilibre écologique
 
-11. Grands barrages et réservoirs.
 12. Travaux de captage d’eaux souterraines si le volume annuel d’eau à capter
 atteint ou dépasse 10 millions de mètres cubes.
 13. Installations pour la fabrication de papier et de pâte à papier produisant au
@@ -746,11 +737,9 @@ chimiques.
 
 14
 
-Evaluation de l’impact sur l’environnement dans un contexte transfrontière.
-Conv.
+Conv. d’Espoo
 
 0.814.06
-
 Appendice II22
 
 Contenu du dossier d’évaluation de l’impact sur
@@ -855,8 +844,7 @@ avec le Secrétaire général de l’Organisation des Nations Unies (RO 2015 769
 
 0.814.06
 
-Evaluation de l’impact sur l’environnement dans un contexte transfrontière.
-Conv.
+Conv. d’Espoo
 
 Appendice IV24
 
@@ -936,11 +924,9 @@ ce délai d’une durée qui ne devrait pas excéder deux mois.
 
 18
 
-Evaluation de l’impact sur l’environnement dans un contexte transfrontière.
-Conv.
+Conv. d’Espoo
 
 0.814.06
-
 Appendice V25
 
 Analyse à posteriori
@@ -1031,8 +1017,7 @@ avec le Secrétaire général de l’Organisation des Nations Unies (RO 2015 769
 
 0.814.06
 
-Evaluation de l’impact sur l’environnement dans un contexte transfrontière.
-Conv.
+Conv. d’Espoo
 
 Appendice VII
 
@@ -1077,13 +1062,13 @@ b)
 lui permettent, si cela est nécessaire, de citer et d’entendre des témoins ou
 des experts.
 
+10. Les parties et les arbitres protègent le secret de tout renseignement qu’ils reçoivent à titre confidentiel pendant la procédure d’arbitrage.
 21
 
 0.814.06
 
 Protection de l’équilibre écologique
 
-10. Les parties et les arbitres protègent le secret de tout renseignement qu’ils reçoivent à titre confidentiel pendant la procédure d’arbitrage.
 11. Le tribunal arbitral peut, à la demande de l’une des parties, recommander des
 mesures conservatoires.
 12. Si l’une des parties au différend ne se présente pas devant le tribunal arbitral ou
@@ -1113,12 +1098,11 @@ cet effet de la même manière que le premier.
 
 22
 
-Evaluation de l’impact sur l’environnement dans un contexte transfrontière.
-Conv.
-
 0.814.06
 
-Champ d’application le 20 mai 201027
+Conv. d’Espoo
+
+Champ d’application le 14 janvier 201627
 Etats parties
 
 Ratification
@@ -1144,7 +1128,6 @@ Estonie
 Finlande
 France* **
 Grèce
-Guinée-Bissau
 Hongrie
 Irlande**
 Italie**
@@ -1155,6 +1138,7 @@ Liechtenstein*
 Lituanie
 Luxembourg**
 Macédoine
+Malte
 Moldova
 Monténégro
 Norvège**
@@ -1163,6 +1147,7 @@ Pologne
 Portugal
 République tchèqueb
 Roumanie
+Royaume-Uni*
 
 4 octobre
 8 août
@@ -1184,7 +1169,6 @@ Roumanie
 10 août
 15 juin
 24 février
-19 mai
 11 juillet
 25 juillet
 19 janvier
@@ -1195,6 +1179,7 @@ Roumanie
 11 janvier
 29 août
 31 août
+20 octobre
 4 janvier
 9 juillet
 23 juin
@@ -1203,6 +1188,7 @@ Roumanie
 6 avril
 26 février
 29 mars
+10 octobre
 
 27
 
@@ -1228,7 +1214,6 @@ Entrée en vigueur
 1995
 2001
 1998
-2010 A
 1997
 2002
 1995
@@ -1239,6 +1224,7 @@ Entrée en vigueur
 2001 A
 1995
 1999
+2010 A
 1994 A
 2009 A
 1993
@@ -1247,6 +1233,7 @@ Entrée en vigueur
 2000
 2001
 2001
+1997
 
 10 septembre
 6 novembre
@@ -1268,7 +1255,6 @@ Entrée en vigueur
 10 septembre
 13 septembre
 25 mai
-17 août
 9 octobre
 23 octobre
 10 septembre
@@ -1279,6 +1265,7 @@ Entrée en vigueur
 11 avril
 10 septembre
 29 novembre
+18 janvier
 10 septembre
 7 octobre
 10 septembre
@@ -1287,6 +1274,7 @@ Entrée en vigueur
 5 juillet
 27 mai
 27 juin
+8 janvier
 
 1997
 2002
@@ -1308,7 +1296,6 @@ Entrée en vigueur
 1997
 2001
 1998
-2010
 1997
 2002
 1997
@@ -1319,6 +1306,7 @@ Entrée en vigueur
 2001
 1997
 1999
+2011
 1997
 2009
 1997
@@ -1327,9 +1315,10 @@ Entrée en vigueur
 2000
 2001
 2001
+1998
 
-RO 2003 4114, 2006 3443 et 2010 2301. Une version du champ d’application mise à jour
-est publiée sur le site web du DFAE (www.dfae.admin.ch/traites
+RO 2003 4114, 2006 3443, 2010 2301, 2016 375. Une version du champ d’application
+mise à jour est publiée sur le site web du DFAE (www.dfae.admin.ch/traites
 
 23
 
@@ -1342,7 +1331,6 @@ Etats parties
 Ratification
 Adhésion (A)
 
-Royaume-Uni*
 Gibraltar
 Guernesey
 Ile de Man
@@ -1355,7 +1343,6 @@ Suisse
 Union européenne*
 Ukraine
 
-10 octobre
 10 octobre
 10 octobre
 10 octobre
@@ -1374,7 +1361,6 @@ Entrée en vigueur
 1997
 1997
 1997
-1997
 2007 A
 1999
 1998 A
@@ -1387,7 +1373,6 @@ Entrée en vigueur
 8 janvier
 8 janvier
 8 janvier
-8 janvier
 17 mars
 17 février
 3 novembre
@@ -1396,7 +1381,6 @@ Entrée en vigueur
 10 septembre
 18 octobre
 
-1998
 1998
 1998
 1998
@@ -1423,10 +1407,9 @@ la Convention le 30 août 1991.
 
 24
 
-Evaluation de l’impact sur l’environnement dans un contexte transfrontière.
-Conv.
-
 0.814.06
+
+Conv. d’Espoo
 
 Champ d’application de l’amendement des art. 1, al. x et 17 le
 17 septembre 201428

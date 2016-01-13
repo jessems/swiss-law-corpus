@@ -4,8 +4,8 @@ sr: "0.814.06"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/610"
 title: "Übereinkommen vom 25. Februar 1991 über die Umweltverträglichkeitsprüfung im grenzüberschreitenden Rahmen (Übereinkommen von Espoo) (mit Anhängen)"
 lang: "de"
-version: "2015-03-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/610/20150310/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-610-20150310-de-pdf-a.pdf"
+version: "2016-01-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/610/20160114/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-610-20160114-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Von der Bundesversammlung genehmigt am 13. Juni 19962
 Schweizerische Ratifikationsurkunde hinterlegt am 16. September 1996
 In Kraft getreten für die Schweiz am 10. September 1997
 
-(Stand am 10. März 2015)
+(Stand am 14. Januar 2016)
 
 Die Parteien dieses Übereinkommens,
 in Anbetracht der Wechselbeziehung zwischen wirtschaftlichen Aktivitäten und
@@ -96,7 +96,6 @@ die Gesundheit und Sicherheit des Menschen, auf die Flora und Fauna, auf
 Boden, Luft und Wasser, auf das Klima, die Landschaft und auf Denkmäler
 oder sonstige Bauten oder die Wechselwirkung zwischen diesen Faktoren;
 hierzu gehören auch Wirkungen auf das kulturelle Erbe oder sozioökonomische Gegebenheiten infolge von Veränderungen an diesen Faktoren;
-viii) «grenzüberschreitende Auswirkungen» jede – nicht nur globale – Auswirkung eines Vorhabens innerhalb des Zuständigkeitsbereichs einer Partei,
 
 4
 5
@@ -111,10 +110,11 @@ betrifft nur den französischen Text (AS 2015 769).
 Die Berichtigung vom 10. März 2015 gemäss Notenaustausch vom 17. Nov. 2014 betrifft
 nur den französischen und italienischen Text (AS 2015 769).
 
-Umweltverträglichkeitsprüfung im grenzüberschreitenden Rahmen. Übereink.
+Übereink. von Espoo
 
 0.814.06
 
+viii) «grenzüberschreitende Auswirkungen» jede – nicht nur globale – Auswirkung eines Vorhabens innerhalb des Zuständigkeitsbereichs einer Partei,
 deren eigentlicher Ursprung ganz oder teilweise im Zuständigkeitsbereich
 einer anderen Partei liegt;
 ix) «zuständige Behörde» die nationale Behörde bzw. Behörden, die von einer
@@ -141,8 +141,8 @@ in Kenntnis gesetzt werden.
 5. Die beteiligten Parteien nehmen auf Veranlassung einer dieser Parteien Gespräche darüber auf, ob nicht in Anhang I aufgeführte Vorhaben erhebliche, grenzüberschreitende Auswirkungen haben könnten und daher so behandelt werden sollten, als
 seien sie darin aufgeführt. Falls sich diese Parteien hierauf einigen, sind die Projekte
 entsprechend zu behandeln. Anhang III enthält eine allgemeine Anleitung zur Festlegung von Kriterien für die Ermittlung erheblicher, nachteiliger Auswirkungen.
-6. Entsprechend diesem Übereinkommen gibt die Ursprungspartei der Öffentlichkeit in den voraussichtlich betroffenen Gebieten Gelegenheit, bei den Vorhaben an
-den jeweiligen Verfahren zur UVP mitzuwirken, und stellt sicher, dass die Öffent7
+
+7
 
 8
 
@@ -158,7 +158,8 @@ Berichtigung vom 10. März 2015 gemäss Notenaustausch vom 17. Nov. 2014
 
 Schutz des ökologischen Gleichgewichts
 
-lichkeit der betroffenen Partei die gleiche Gelegenheit hierzu erhält wie die Öffentlichkeit der Ursprungspartei.
+6. Entsprechend diesem Übereinkommen gibt die Ursprungspartei der Öffentlichkeit in den voraussichtlich betroffenen Gebieten Gelegenheit, bei den Vorhaben an
+den jeweiligen Verfahren zur UVP mitzuwirken, und stellt sicher, dass die Öffentlichkeit der betroffenen Partei die gleiche Gelegenheit hierzu erhält wie die Öffentlichkeit der Ursprungspartei.
 7. Als Mindestforderung sind die nach diesem Übereinkommen geforderten Umweltverträglichkeitsprüfungen in der Projektplanungsphase durchzuführen. In angemessenem Umfang werden die Parteien bestrebt sein, die Grundsätze der UVP auf
 Strategien, Pläne und Programme anzuwenden.
 8. Dieses Übereinkommen berührt nicht das Recht der Parteien, innerstaatliche
@@ -197,19 +198,19 @@ gemäss Absatz 3 dieses Artikels unter Berücksichtigung der Art des Vorhabens,
 und kann die in Absatz 5 dieses Artikels aufgeführten Angaben enthalten.
 3. Die betroffene Partei bestätigt der Ursprungspartei innerhalb der in der Benachrichtigung angegebenen Frist den Eingang der Benachrichtigung und gibt an, ob sie
 am Verfahren der UVP mitwirken will.
-4.9 Falls die betroffene Partei mitteilt, dass sie am Verfahren der UVP nicht mitwirken will, oder wenn sie sich nicht innerhalb der in der Benachrichtigung angegebenen Frist äussert, finden die nachstehenden Absätze 5–8 sowie die Artikel 4–7 keine
-Anwendung. Unter diesen Umständen bleibt das Recht der Ursprungspartei, darüber
-9
+4.9 Falls die betroffene Partei mitteilt, dass sie am Verfahren der UVP nicht mitwirken will, oder wenn sie sich nicht innerhalb der in der Benachrichtigung angegebe9
 
 4
 
 Die Berichtigung vom 10. März 2015 gemäss Notenaustausch vom 17. Nov. 2014 betrifft
 nur den französischen Text (AS 2015 769).
 
-Umweltverträglichkeitsprüfung im grenzüberschreitenden Rahmen. Übereink.
+Übereink. von Espoo
 
 0.814.06
 
+nen Frist äussert, finden die nachstehenden Absätze 5–8 sowie die Artikel 4–7 keine
+Anwendung. Unter diesen Umständen bleibt das Recht der Ursprungspartei, darüber
 zu entscheiden, ob sie eine UVP aufgrund ihrer innerstaatlichen Rechtsvorschriften
 und Praktiken durchführen will, unberührt.
 5. Die Ursprungspartei übermittelt, sofern dies noch nicht geschehen ist, der betroffenen Partei nach Eingang einer Mitteilung derselben, dass sie am Verfahren der
@@ -240,12 +241,6 @@ wird und Gelegenheit zur Stellungnahme und zur Äusserung von Einwänden erhält
 sowie zur Übermittlung dieser Stellungnahmen bzw. Einwände auf direktem Wege
 an die zuständige Behörde der Ursprungspartei oder – soweit zweckmässig – über
 die Ursprungspartei selbst.
-Art. 4
-
-Ausarbeitung der Dokumentation zur UVP
-
-1. Die der zuständigen Behörde der Ursprungspartei vorzulegende Dokumentation
-zur UVP muss mindestens die in Anhang II aufgeführten Angaben enthalten.
 
 10
 
@@ -255,9 +250,14 @@ nur den französischen und italienischen Text (AS 2015 769).
 5
 
 0.814.06
+Art. 4
 
 Schutz des ökologischen Gleichgewichts
 
+Ausarbeitung der Dokumentation zur UVP
+
+1. Die der zuständigen Behörde der Ursprungspartei vorzulegende Dokumentation
+zur UVP muss mindestens die in Anhang II aufgeführten Angaben enthalten.
 2.11 Die Ursprungspartei übermittelt der betroffenen Partei – gegebenenfalls über
 eine gemeinsame Stelle, soweit eine solche besteht – die Dokumentation zur UVP.
 Die beteiligten Parteien veranlassen die Verteilung der Dokumentation an die Behörden und an die Öffentlichkeit der betroffenen Partei in den voraussichtlich betroffenen Gebieten sowie die Übermittlung von Stellungnahmen an die zuständige
@@ -298,7 +298,7 @@ Endgültige Entscheidung
 gemäss Artikel 3 Absatz 8 und Artikel 4 Absatz 2 dazu übermittelten Stellungnahmen und das Ergebnis der in Artikel 5 genannten Beratungen angemessen berücksichtigt werden.
 2. Die Ursprungspartei übermittelt der betroffenen Partei die endgültige Entscheidung über das Vorhaben zusammen mit den für die Entscheidung massgebenden
 Gründen und Überlegungen.
-3. Falls einer beteiligten Partei über die erheblichen, grenzüberschreitenden Auswirkungen eines Vorhabens zusätzliche Informationen, die zum Zeitpunkt der Entscheidung über das betreffende Vorhaben noch nicht vorlagen und die sich wesentlich auf die Entscheidung hätten auswirken können, bekannt werden, bevor die
+
 11
 
 6
@@ -306,10 +306,11 @@ Gründen und Überlegungen.
 Die Berichtigung vom 10. März 2015 gemäss Notenaustausch vom 17. Nov. 2014 betrifft
 nur den französischen und italienischen Text (AS 2015 769).
 
-Umweltverträglichkeitsprüfung im grenzüberschreitenden Rahmen. Übereink.
+Übereink. von Espoo
 
 0.814.06
 
+3. Falls einer beteiligten Partei über die erheblichen, grenzüberschreitenden Auswirkungen eines Vorhabens zusätzliche Informationen, die zum Zeitpunkt der Entscheidung über das betreffende Vorhaben noch nicht vorlagen und die sich wesentlich auf die Entscheidung hätten auswirken können, bekannt werden, bevor die
 Arbeit am Projekt aufgenommen worden ist, unterrichtet diese Partei unverzüglich
 die andere(n) beteiligte(n) Partei(en). Falls eine der beteiligten Parteien darum
 ersucht, werden Beratungen über die Frage durchgeführt, ob die Entscheidung
@@ -352,10 +353,6 @@ b)
 zu einem besseren Verständnis der kausalen Beziehungen und deren Rolle
 bei einer ganzheitlichen Umweltgestaltung zu gelangen,
 
-c)
-
-im Bestreben, Auswirkungen weitestgehend zu beschränken bzw. zu verhindern, die wirksame Durchführung der Entscheidungen über Vorhaben zu beurteilen und zu überwachen,
-
 Die Berichtigung vom 10. März 2015 gemäss Notenaustausch vom 17. Nov. 2014 betrifft
 nur den französischen Text (AS 2015 769).
 
@@ -364,6 +361,10 @@ nur den französischen Text (AS 2015 769).
 0.814.06
 
 Schutz des ökologischen Gleichgewichts
+
+c)
+
+im Bestreben, Auswirkungen weitestgehend zu beschränken bzw. zu verhindern, die wirksame Durchführung der Entscheidungen über Vorhaben zu beurteilen und zu überwachen,
 
 d)
 
@@ -409,23 +410,23 @@ Rahmen, denen eine oder mehrere der Parteien beigetreten sind,
 
 c)14 suchen sie gegebenenfalls die Mitwirkung kompetenter internationaler Gremien und wissenschaftlicher Ausschüsse bei methodischen und fachlichen
 Fragen in Zusammenhang mit der Verwirklichung der Ziele dieses Übereinkommens,
-d)
-
 13
 14
 
 8
-
-beraten sie auf ihrer ersten Konferenz die Geschäftsordnung für ihre Konferenzen und beschliessen sie durch Konsens,
 
 Berichtigung vom 10. März 2015 gemäss Notenaustausch vom 17. Nov. 2014
 (AS 2015 769).
 Die Berichtigung vom 10. März 2015 gemäss Notenaustausch vom 17. Nov. 2014 betrifft
 nur den französischen und italienischen Text (AS 2015 769).
 
-Umweltverträglichkeitsprüfung im grenzüberschreitenden Rahmen. Übereink.
+Übereink. von Espoo
 
 0.814.06
+
+d)
+
+beraten sie auf ihrer ersten Konferenz die Geschäftsordnung für ihre Konferenzen und beschliessen sie durch Konsens,
 
 e)
 
@@ -478,9 +479,7 @@ zu diesem Übereinkommen einen Konsens zu erzielen. Wenn alle Möglichkeiten zur
 Herbeiführung eines Konsenses erschöpft sind und keine Einigung erzielt wurde,
 wird die Änderung notfalls auf dem Abstimmungswege durch eine DreiviertelMehrheit der auf der Konferenz vertretenen und abstimmenden Parteien angenommen.
 4.15 Die entsprechend Absatz 3 dieses Artikels angenommenen Änderungen dieses
-Übereinkommens werden vom Depositar allen Parteien zur Ratifizierung, Genehmigung oder Annahme vorgelegt. Für die Parteien, die sie ratifiziert, genehmigt oder
-angenommen haben, treten sie am neunzigsten Tage nach dem Zeitpunkt in Kraft, an
-dem von mindestens Dreivierteln der Parteien eine Ratifikations- oder Genehmi15
+Übereinkommens werden vom Depositar allen Parteien zur Ratifizierung, Genehmi15
 
 Bereinigt gemäss Berichtigung vom 19. Febr. 2013 (AS 2013 671).
 
@@ -490,7 +489,9 @@ Bereinigt gemäss Berichtigung vom 19. Febr. 2013 (AS 2013 671).
 
 Schutz des ökologischen Gleichgewichts
 
-gungsurkunde oder eine Annahmeerklärung beim Depositar hinterlegt wurde. Danach treten sie für jede andere Vertragspartei am neunzigsten Tag nach dem Zeitpunkt in Kraft, zu dem sie ihre Ratifikations-, Genehmigungsurkunde oder eine
+gung oder Annahme vorgelegt. Für die Parteien, die sie ratifiziert, genehmigt oder
+angenommen haben, treten sie am neunzigsten Tage nach dem Zeitpunkt in Kraft, an
+dem von mindestens Dreivierteln der Parteien eine Ratifikations- oder Genehmigungsurkunde oder eine Annahmeerklärung beim Depositar hinterlegt wurde. Danach treten sie für jede andere Vertragspartei am neunzigsten Tag nach dem Zeitpunkt in Kraft, zu dem sie ihre Ratifikations-, Genehmigungsurkunde oder eine
 Annahmeerklärung hinterlegt hat.
 5. Im Sinne dieses Artikels sind «vertretene und abstimmende Parteien» die Parteien, die anwesend sind und entweder eine Ja- oder eine Neinstimme abgeben.
 6. Das in Absatz 3 dieses Artikels beschriebene Abstimmungsverfahren soll einer
@@ -532,10 +533,9 @@ Organisationen der regionalen Wirtschaftsintegration, die von souveränen Mitgli
 ihre Mitgliedstaaten die Zuständigkeit für Angelegenheiten übertragen haben, die
 von diesem Übereinkommen erfasst werden, einschliesslich der Befugnis zum
 Abschluss von Verträgen über diese Angelegenheiten.
-
 10
 
-Umweltverträglichkeitsprüfung im grenzüberschreitenden Rahmen. Übereink.
+Übereink. von Espoo
 
 Art. 17
 
@@ -624,7 +624,7 @@ Geschehen zu Espoo (Finnland) am fünfundzwanzigsten Februar neunzehnhunderteinu
 
 12
 
-Umweltverträglichkeitsprüfung im grenzüberschreitenden Rahmen. Übereink.
+Übereink. von Espoo
 
 0.814.06
 Anhang I
@@ -681,7 +681,7 @@ von Erzen öder Kohle.
 
 14
 
-Umweltverträglichkeitsprüfung im grenzüberschreitenden Rahmen. Übereink.
+Übereink. von Espoo
 
 0.814.06
 Anhang II23
@@ -774,7 +774,7 @@ die erhebliche, grenzüberschreitende Wirkungen in grosser Entfernung vom Durchf
 Bereinigt durch Berichtigung vom 10. März 2015 gemäss Notenaustausch vom
 17. Nov. 2014 (AS 2015 769).
 
-Umweltverträglichkeitsprüfung im grenzüberschreitenden Rahmen. Übereink.
+Übereink. von Espoo
 
 0.814.06
 Anhang IV25
@@ -851,7 +851,7 @@ anerkannte wissenschaftliche Grundsätze zu stützen. Die Untersuchungskommissio
 
 0.814.06
 
-Umweltverträglichkeitsprüfung im grenzüberschreitenden Rahmen. Übereink.
+Übereink. von Espoo
 
 Anhang V26
 
@@ -935,7 +935,7 @@ Eichung von Überwachungsinstrumenten und Vereinheitlichung der Methoden zur Gew
 Bereinigt durch Berichtigung vom 10. März 2015 gemäss Notenaustausch vom
 17. Nov. 2014 (AS 2015 769).
 
-Umweltverträglichkeitsprüfung im grenzüberschreitenden Rahmen. Übereink.
+Übereink. von Espoo
 
 0.814.06
 Anhang VII
@@ -1013,11 +1013,11 @@ gebildet wird.
 
 22
 
-Umweltverträglichkeitsprüfung im grenzüberschreitenden Rahmen. Übereink.
-
 0.814.06
 
-Geltungsbereich des Übereinkommens am 20. Mai 201028
+Übereink. von Espoo
+
+Geltungsbereich am 14. Januar 201628
 Vertragsstaaten
 
 Ratifikation
@@ -1041,7 +1041,6 @@ Europäische Union*
 Finnland
 Frankreich* **
 Griechenland
-Guinea-Bissau
 Irland**
 Italien**
 Kanada*
@@ -1052,6 +1051,7 @@ Lettland
 Liechtenstein*
 Litauen
 Luxemburg**
+Malta
 Mazedonien
 Moldau
 Montenegro
@@ -1093,8 +1093,6 @@ Serbien
 2001
 24. Februar
 1998
-19. Mai
-2010 B
 25. Juli
 2002
 19. Januar
@@ -1115,6 +1113,8 @@ Serbien
 2001 B
 29. August
 1995
+20. Oktober
+2010 B
 31. August
 1999
 4. Januar
@@ -1159,8 +1159,6 @@ Serbien
 13. September 2001
 25. Mai
 1998
-17. August
-2010
 23. Oktober
 2002
 10. September 1997
@@ -1177,6 +1175,8 @@ Serbien
 11. April
 2001
 10. September 1997
+18. Januar
+2011
 29. November 1999
 10. September 1997
 7. Oktober
@@ -1196,7 +1196,9 @@ Serbien
 
 28
 
-AS 2003 4114, 2006 3443 und 2010 2301. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
+AS 2003 4093, 2006 3443, 2010 2301 und 2016 375.
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (www.eda.admin.ch/vertraege).
 
 23
 
@@ -1288,9 +1290,9 @@ Für das Königreich in Europa.
 28. Mai 1993: Nachfolge zur Unterzeichnung der Tschechoslowakei vom 30. Aug. 1991.
 30. Sept. 1993: Nachfolge zur Unterzeichnung der Tschechoslowakei vom 30. Aug. 1991.
 
-Umweltverträglichkeitsprüfung im grenzüberschreitenden Rahmen. Übereink.
-
 0.814.06
+
+Übereink. von Espoo
 
 Geltungsbereich der Änderung der Art. 1 Ziff. x) und 17
 am 17. September 201429
