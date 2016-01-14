@@ -4,8 +4,8 @@ sr: "0.518.61"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/93"
 title: "Vertrag vom 2. April 2013 über den Waffenhandel"
 lang: "de"
-version: "2015-07-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/93/20150730/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-93-20150730-de-pdf-a.pdf"
+version: "2016-01-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/93/20160115/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-93-20160115-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Schweizerische Ratifikationsurkunde hinterlegt am 30. Januar 2015
 Vorläufige Anwendung von Artikel 6 und 7 durch die Schweiz ab dem 30. Januar 2015
 In Kraft getreten für die Schweiz am 30. April 2015
 
-(Stand am 30. Juli 2015)
+(Stand am 15. Januar 2016)
 
 Präambel
 Die Vertragsstaaten dieses Vertrags,
@@ -767,7 +767,7 @@ Geschehen zu New York am 2. April 2013.
 
 Schutz der Kriegsopfer
 
-Geltungsbereich am 30. Juli 201515
+Geltungsbereich am 15. Januar 201615
 Vertragsstaaten
 
 Ratifikation
@@ -795,6 +795,7 @@ El Salvador
 Estland
 Finnland
 Frankreich
+Ghana
 Grenada
 Guinea
 Guyana
@@ -811,10 +812,7 @@ Litauen
 Luxemburg
 Mali
 Malta
-Mauritius
-Mazedonien
-Mexiko
-Montenegro
+Mauretanien
 
 19. März
 2014
@@ -854,6 +852,7 @@ Montenegro
 2014
 2. April
 2014
+22. Dezember 2015
 21. Oktober
 2013
 21. Oktober
@@ -883,13 +882,7 @@ Montenegro
 3. Dezember 2013
 2. April
 2014
-23. Juli
-2015
-6. März
-2014
-25. September 2013
-18. August
-2014
+23. September 2015
 
 24. Dezember 2014
 24. Dezember 2014
@@ -917,6 +910,8 @@ Montenegro
 2. April
 2014
 24. Dezember 2014
+21. März
+2016
 24. Dezember 2014
 24. Dezember 2014
 24. Dezember 2014
@@ -934,18 +929,14 @@ Montenegro
 24. Dezember 2014
 24. Dezember 2014
 24. Dezember 2014
-21. Oktober
-2015
-24. Dezember 2014
-24. Dezember 2014
-24. Dezember 2014
+22. Dezember 2015
 
 15
 
 16
 
-AS 2015 595 1291 und 2733. Eine aktualisierte Fassung des Geltungsbereiches findet
-sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
+AS 2015 595 1291 2733 und 2016 423. Eine aktualisierte Fassung des Geltungsbereiches
+findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 0.518.61
 
@@ -957,6 +948,11 @@ Ratifikation
 
 Inkrafttreten
 
+Mauritius
+Mazedonien
+Mexiko
+Moldau
+Montenegro
 Neuseeland* b
 Niederlande
 Karibische Gebiete (Bonaire,
@@ -976,6 +972,7 @@ Schweden
 Schweiz*
 Senegal
 Serbien
+Seychellen
 Sierra Leone
 Slowakei
 Slowenien
@@ -984,16 +981,31 @@ St. Kitts und Nevis
 St. Lucia
 St. Vincent und die Grenadinen
 Südafrika
+Togo
 Trinidad und Tobago
 Tschad
 Tschechische Republik
+Tuvalu
 Ungarn
 Uruguay
-Vereinigtes Königreich
 
+23. Juli
+2015
+6. März
+2014
+25. September 2013
+28. September 2015
+18. August
+2014
 2. September 2014
 18. Dezember 2014
 
+21. Oktober
+2015
+24. Dezember 2014
+24. Dezember 2014
+27. Dezember 2015
+24. Dezember 2014
 24. Dezember 2014
 14. Dezember 2014
 
@@ -1024,6 +1036,7 @@ Vereinigtes Königreich
 2015
 25. September 2014
 5. Dezember 2014
+2. November 2015
 12. August
 2014
 2. April
@@ -1037,15 +1050,16 @@ Vereinigtes Königreich
 3. Juni
 2014
 22. Dezember 2014
+8. Oktober
+2015
 25. September 2013
 25. März
 2015
 25. September 2014
+4. September 2015
 2. April
 2014
 25. September 2014
-2. April
-2014
 
 24. Dezember 2014
 22. Oktober
@@ -1067,6 +1081,8 @@ Vereinigtes Königreich
 2015
 24. Dezember 2014
 24. Dezember 2014
+31. Januar
+2016
 24. Dezember 2014
 24. Dezember 2014
 24. Dezember 2014
@@ -1075,25 +1091,46 @@ Vereinigtes Königreich
 24. Dezember 2014
 24. Dezember 2014
 24. Dezember 2014
+6. Januar
+2016
 24. Dezember 2014
 23. Juni
 2015
 24. Dezember 2014
+3. Dezember 2015
 24. Dezember 2014
 24. Dezember 2014
-24. Dezember 2014
-
-* Vorbehalte und Erklärungen.
-Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite der
-Vereinten Nationen: http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
-a Der Vertrag gilt nicht für die Färöer und Grönland.
-b Der Vertrag gilt nicht für Tokelau.
 
 17
 
 0.518.61
 
 Schutz der Kriegsopfer
+
+Vertragsstaaten
+
+Ratifikation
+
+Vereinigtes Königreich
+Zentralafrikanische Republik
+
+2. April
+7. Oktober
+
+Inkrafttreten
+
+2014
+2015 B
+
+24. Dezember 2014
+5. Januar
+2016
+
+* Vorbehalte und Erklärungen.
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite der
+Vereinten Nationen: http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+a Der Vertrag gilt nicht für die Färöer und Grönland.
+b Der Vertrag gilt nicht für Tokelau.
 
 Erklärungen der Schweiz
 Die Schweiz hat am 30. Januar 2015 beim Generalsekretär der Vereinten Nationen
@@ -1116,16 +1153,7 @@ Absatz 3 Handlungen mit ein, die im Rahmen internationaler oder nicht internatio
 von 1949 sowie für die Vertragsstaaten der einschlägigen Abkommen Kriegsverbrechen, wie sie im IV. Haager Abkommen von 190716 sowie in dessen beigefügten
 Ordnung, in den Zusatzprotokollen von 197717 zu den Genfer Abkommen und im
 Römer Statut des Internationalen Strafgerichtshofs von 199818 beschrieben sind.
-Erklärung zu Art. 6 Abs. 3
-Gemäss der Auslegung der Schweiz bedeutet der Begriff «Kenntnis» in Artikel 6
-Absatz 3 im Lichte von Ziel und Zweck dieses Vertrags und in Übereinstimmung
-mit der ihm gewöhnlich zukommenden Bedeutung, dass der betroffene Vertragsstaat
-den Transfer nicht genehmigt, wenn er über zuverlässige Informationen verfügt, die
-wesentlichen Grund zur Annahme geben, dass die Waffen oder Güter zur Begehung
-der aufgeführten Verbrechen verwendet würden.
-Erklärung zu Art. 7 Abs. 3
-Gemäss der Auslegung der Schweiz beinhaltet der Begriff «überwiegendes Risiko»
-in Artikel 7 Absatz 3 im Lichte von Ziel und Zweck dieses Vertrags und in Übereinstimmung mit der diesem Begriff in diesem Vertrag in allen gleichermassen verbindlichen Sprachversionen gewöhnlich zukommenden Bedeutung die Verpflichtung für
+
 16
 17
 18
@@ -1140,6 +1168,16 @@ Vertrag über den Waffenhandel
 
 0.518.61
 
+Erklärung zu Art. 6 Abs. 3
+Gemäss der Auslegung der Schweiz bedeutet der Begriff «Kenntnis» in Artikel 6
+Absatz 3 im Lichte von Ziel und Zweck dieses Vertrags und in Übereinstimmung
+mit der ihm gewöhnlich zukommenden Bedeutung, dass der betroffene Vertragsstaat
+den Transfer nicht genehmigt, wenn er über zuverlässige Informationen verfügt, die
+wesentlichen Grund zur Annahme geben, dass die Waffen oder Güter zur Begehung
+der aufgeführten Verbrechen verwendet würden.
+Erklärung zu Art. 7 Abs. 3
+Gemäss der Auslegung der Schweiz beinhaltet der Begriff «überwiegendes Risiko»
+in Artikel 7 Absatz 3 im Lichte von Ziel und Zweck dieses Vertrags und in Übereinstimmung mit der diesem Begriff in diesem Vertrag in allen gleichermassen verbindlichen Sprachversionen gewöhnlich zukommenden Bedeutung die Verpflichtung für
 den betroffenen Vertragsstaat, die Ausfuhr nicht zu genehmigen, sofern er feststellt,
 dass die Wahrscheinlichkeit des Eintretens einer der in Absatz 1 genannten negativen Folgen selbst nach der Prüfung der durch die Massnahmen zur Risikominderung
 erwarteten Auswirkungen grösser ist als die Wahrscheinlichkeit ihres Nichteintretens
