@@ -4,8 +4,8 @@ sr: "0.518.61"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/93"
 title: "Traité du 2 avril 2013 sur le commerce des armes"
 lang: "fr"
-version: "2015-07-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/93/20150730/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-93-20150730-fr-pdf-a.pdf"
+version: "2016-01-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/93/20160115/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-93-20160115-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Instrument de ratification déposé par la Suisse le 30 janvier 2015
 Application provisoire des art. 6 et 7 par la Suisse à partir du 30 janvier 2015
 Entré en vigueur pour la Suisse le 30 avril 2015
 
-(Etat le 30 juillet 2015)
+(Etat le 15 janvier 2016)
 
 Préambule
 Les Etats Parties au présent Traité,
@@ -496,18 +496,18 @@ coopérer entre eux pour empêcher que le transfert d’armes classiques visées
 (1) ne fasse l’objet de pratiques de corruption.
 7. Les Etats Parties sont encouragés à procéder à des échanges d’informations et
 d’expérience sur les leçons tirées concernant tout aspect du présent Traité.
+
+9
+
+0.518.61
 Art. 16
+
+Protection des victimes de la guerre
 
 Assistance internationale
 
 1. Aux fins de mise en œuvre du présent Traité, chaque Etat Partie peut solliciter
 une assistance notamment juridique ou législative, une aide au renforcement de ses
-9
-
-0.518.61
-
-Protection des victimes de la guerre
-
 capacités institutionnelles, et une assistance technique, matérielle ou financière.
 Cette assistance peut comprendre une aide à la gestion des stocks, à la conduite des
 programmes de désarmement, démobilisation et réintégration, à l’élaboration de lois
@@ -531,6 +531,9 @@ fonctionnement, ainsi que pour régir le financement de tout organe subsidiaire
 qu’elle peut mettre en place ainsi que les dispositions financières régissant le fonctionnement du secrétariat. Lors de chaque session ordinaire, elle adopte un budget
 pour la période financière jusqu’à la prochaine session ordinaire.
 4. La Conférence des Etats Parties:
+
+10
+
 a)
 
 examine la mise en œuvre du présent Traité, y compris les évolutions intervenues dans le domaine des armes classiques;
@@ -562,16 +565,13 @@ g)
 
 s’acquitte de toute autre fonction relative au présent Traité.
 
-5. La Conférence des Etats Parties tient des réunions extraordinaires si elle le juge
-nécessaire, ou à la demande écrite de tout Etat Partie pour autant qu’elle soit soutenue par au moins deux tiers des Etats Parties.
-
-10
-
 Commerce des armes. Tr.
 
-Art. 18
-
 0.518.61
+
+5. La Conférence des Etats Parties tient des réunions extraordinaires si elle le juge
+nécessaire, ou à la demande écrite de tout Etat Partie pour autant qu’elle soit soutenue par au moins deux tiers des Etats Parties.
+Art. 18
 
 Secrétariat
 
@@ -626,16 +626,14 @@ pourront uniquement être examinés par la Conférence des Etats Parties tous le
 ans.
 2. Toute proposition d’amendement au présent Traité est présentée par écrit au
 secrétariat, qui la diffuse à tous les Etats Parties, au moins cent quatre-vingts jours
-avant la prochaine réunion de la Conférence des Etats Parties à laquelle les amendements pourront être examinés conformément au par. 1. L’amendement est examiné à la prochaine Conférence des Etats Parties à laquelle les amendements pourront
-être examinés conformément au par. 1 si, au plus tard cent vingt jours après la distri-
-
 11
 
 0.518.61
 
 Protection des victimes de la guerre
 
-bution du texte par le secrétariat, la majorité des Etats Parties informe le secrétariat
+avant la prochaine réunion de la Conférence des Etats Parties à laquelle les amendements pourront être examinés conformément au par. 1. L’amendement est examiné à la prochaine Conférence des Etats Parties à laquelle les amendements pourront
+être examinés conformément au par. 1 si, au plus tard cent vingt jours après la distribution du texte par le secrétariat, la majorité des Etats Parties informe le secrétariat
 qu’ils sont favorables à l’examen de la proposition.
 3. Les Etats Parties font tout leur possible pour parvenir à un consensus sur chaque
 amendement. Si aucun accord n’est trouvé malgré les efforts déployés, l’amendement est, en dernier ressort, adopté par un vote majoritaire des trois quarts des Etats
@@ -675,16 +673,15 @@ Art. 23
 Application à titre provisoire
 
 Tout Etat peut, au moment de la signature ou du dépôt de son instrument de ratification, d’acceptation, d’approbation ou d’adhésion, déclarer qu’il appliquera l’art. 6 et
-l’art. 7 à titre provisoire en attendant l’entrée en vigueur du présent Traité à son
-égard.
-
 12
 
 Commerce des armes. Tr.
 
-Art. 24
-
 0.518.61
+
+l’art. 7 à titre provisoire en attendant l’entrée en vigueur du présent Traité à son
+égard.
+Art. 24
 
 Durée et dénonciation
 
@@ -725,14 +722,13 @@ Textes faisant foi
 L’original du présent Traité, dont les textes anglais, arabe, chinois, espagnol, français et russe font également foi, est déposé auprès du Secrétaire général de l’Organisation des Nations Unies.
 Fait à New York, le deux avril deux mil treize.
 (Suivent les signatures)
-
 13
 
 0.518.61
 
 Protection des victimes de la guerre
 
-Champ d’application le 30 juillet 20156
+Champ d’application le 15 janvier 20166
 Etats parties
 
 Ratification
@@ -761,6 +757,7 @@ Espagne
 Estonie
 Finlande
 France
+Ghana
 Grenade
 Guinée
 Guyana
@@ -776,7 +773,6 @@ Liechtenstein*
 Lituanie
 Luxembourg
 Macédoine
-Mali
 
 22 décembre
 19 mars
@@ -802,6 +798,7 @@ Mali
 2 avril
 2 avril
 2 avril
+22 décembre
 21 octobre
 21 octobre
 4 juillet
@@ -817,7 +814,6 @@ Mali
 18 décembre
 3 juin
 6 mars
-3 décembre
 
 6
 
@@ -849,6 +845,7 @@ Entrée en vigueur
 2014
 2014
 2014
+2015
 2013
 2014
 2013
@@ -864,7 +861,6 @@ Entrée en vigueur
 2014
 2014
 2014
-2013
 
 24 décembre
 24 décembre
@@ -890,6 +886,7 @@ Entrée en vigueur
 24 décembre
 2 avril
 24 décembre
+21 mars
 24 décembre
 24 décembre
 24 décembre
@@ -905,7 +902,6 @@ Entrée en vigueur
 24 décembre
 24 décembre
 24 décembre
-24 décembre
 
 2014
 2014
@@ -931,6 +927,7 @@ Entrée en vigueur
 2014
 2014
 2014
+2016
 2014
 2014
 2014
@@ -946,9 +943,8 @@ Entrée en vigueur
 2014
 2014
 2014
-2014
 
-RO 2015 595 1291 2733.
+RO 2015 595 1291 2733, 2016 423.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
@@ -962,9 +958,12 @@ Ratification
 
 Entrée en vigueur
 
+Mali
 Malte
 Maurice
+Mauritanie
 Mexique
+Moldova
 Monténégro
 Niger
 Nigéria
@@ -979,6 +978,7 @@ Pologne
 Portugal
 Roumanie
 Royaume-Uni
+République centrafricaine
 République dominicaine
 République tchèque
 Saint-Kitts-et-Nevis
@@ -987,6 +987,7 @@ Saint-Vincent-et-les Grenadines
 Sainte-Lucie
 Samoa
 Serbie
+Seychelles
 Sierra Leone
 Slovaquie
 Slovénie
@@ -994,12 +995,17 @@ Suède
 Suisse*
 Sénégal
 Tchad
+Togo
 Trinité-et-Tobago
+Tuvalu
 Uruguay
 
+3 décembre
 2 avril
 23 juillet
+23 septembre
 25 septembre
+28 septembre
 18 août
 24 juillet
 12 août
@@ -1009,9 +1015,12 @@ Uruguay
 9 avril
 18 décembre
 
+2013
 2014
 2015
+2015
 2013
+2015
 2014
 2015
 2013
@@ -1022,8 +1031,11 @@ Uruguay
 2014
 
 24 décembre
-21 octobre
 24 décembre
+21 octobre
+22 décembre
+24 décembre
+27 décembre
 24 décembre
 22 octobre
 24 décembre
@@ -1034,8 +1046,11 @@ Uruguay
 14 décembre
 
 2014
+2014
+2015
 2015
 2014
+2015
 2014
 2015
 2014
@@ -1050,6 +1065,7 @@ Uruguay
 25 septembre
 2 avril
 2 avril
+7 octobre
 7 août
 25 septembre
 15 décembre
@@ -1058,6 +1074,7 @@ Uruguay
 25 septembre
 3 juin
 5 décembre
+2 novembre
 12 août
 2 avril
 2 avril
@@ -1065,7 +1082,9 @@ Uruguay
 30 janvier
 25 septembre
 25 mars
+8 octobre
 25 septembre
+4 septembre
 25 septembre
 
 2014
@@ -1073,6 +1092,7 @@ Uruguay
 2014
 2014
 2014
+2015 A
 2014
 2014
 2014
@@ -1081,14 +1101,17 @@ Uruguay
 2014
 2014
 2014
+2015
 2014
 2014
 2014
 2014
 2015
 2014
+2015
 2015
 2013
+2015
 2014
 
 24 décembre
@@ -1096,6 +1119,7 @@ Uruguay
 24 décembre
 24 décembre
 24 décembre
+5 janvier
 24 décembre
 24 décembre
 24 décembre
@@ -1104,6 +1128,7 @@ Uruguay
 24 décembre
 24 décembre
 24 décembre
+31 janvier
 24 décembre
 24 décembre
 24 décembre
@@ -1111,7 +1136,9 @@ Uruguay
 30 avril
 24 décembre
 23 juin
+6 janvier
 24 décembre
+3 décembre
 24 décembre
 
 2014
@@ -1119,6 +1146,7 @@ Uruguay
 2014
 2014
 2014
+2016
 2014
 2014
 2014
@@ -1127,6 +1155,7 @@ Uruguay
 2014
 2014
 2014
+2016
 2014
 2014
 2014
@@ -1134,7 +1163,9 @@ Uruguay
 2015
 2014
 2015
+2016
 2014
+2015
 2014
 
 * Réserves et déclarations.
@@ -1142,14 +1173,29 @@ Les réserves et déclarations ne sont pas publiées au RO, à l’exception de 
 Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet des
 Nations Unies: http://treaties.un.org/ ou obtenus à la Direction du droit international public
 (DDIP), Section des traités internationaux, 3003 Berne.
-a Le Traité ne s’applique pas aux îles Féroé et au Groenland.
-b Le Traité ne s’applique pas au Tokélaou.
 
 15
 
 0.518.61
 
+Etats parties
+a
+b
+
+16
+
 Protection des victimes de la guerre
+
+Ratification
+
+Le Traité ne s’applique pas aux îles Féroé et au Groenland.
+Le Traité ne s’applique pas au Tokélaou.
+
+Entrée en vigueur
+
+Commerce des armes. Tr.
+
+0.518.61
 
 Déclarations de la Suisse
 Le 30 janvier 2015, la Suisse a déposé auprès du Secrétaire général de l’Organisation des Nations Unies les déclarations suivantes:
@@ -1187,15 +1233,15 @@ même s’il a examiné l’effet attendu des mesures d’atténuation des risqu
 8
 9
 
-16
-
 RS 0.515.112
 RS 0.518.521; 0.518.522; 0.518.523
 RS 0.312.1
 
-Commerce des armes. Tr.
+17
 
 0.518.61
+
+Protection des victimes de la guerre
 
 Déclaration portant sur l’art. 26, par. 2
 Selon l’interprétation de la Suisse, l’art. 26, par. 2, vise à assurer que ce traité ne
@@ -1207,12 +1253,6 @@ défense, conformément à la Convention de Vienne de 1969 sur le droit des trai
 
 10
 
-RS 0.111
-
-17
-
-0.518.61
-
 18
 
-Protection des victimes de la guerre
+RS 0.111
