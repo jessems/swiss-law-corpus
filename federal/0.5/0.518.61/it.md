@@ -4,8 +4,8 @@ sr: "0.518.61"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/93"
 title: "Trattato del 2 aprile 2013 sul commercio delle armi"
 lang: "it"
-version: "2015-07-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/93/20150730/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-93-20150730-it-pdf-a.pdf"
+version: "2016-01-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/93/20160115/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-93-20160115-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Applicazione provvisoria degli articoli 6 e 7 da parte della Svizzera a partire 
 30 gennaio 2015
 Entrato in vigore per la Svizzera il 30 aprile 2015
 
-(Stato 30 luglio 2015)
+(Stato 15 gennaio 2016)
 
 Preambolo
 Gli Stati Parte al presente Trattato,
@@ -106,18 +106,17 @@ che la pace e la sicurezza internazionale e la giustizia non siano messe in
 pericolo, ai sensi dell’articolo 2 paragrafo 3 dello Statuto delle Nazioni
 Unite,
 
+–
+
+l’astensione nelle relazioni internazionali dalla minaccia o dall’uso della forza, sia contro l’integrità territoriale o l’indipendenza politica di ogni Stato,
 RS 0.311.54
 
 Commercio delle armi. Tratt.
 
 0.518.61
 
-–
-
-l’astensione nelle relazioni internazionali dalla minaccia o dall’uso della forza, sia contro l’integrità territoriale o l’indipendenza politica di ogni Stato,
 sia in qualunque altra maniera incompatibile con i fini delle Nazioni Unite,
 ai sensi dell’articolo 2 paragrafo 4 dello Statuto delle Nazioni Unite,
-
 –
 
 il non intervento in questioni che appartengono essenzialmente alla competenza interna di uno Stato, ai sensi dell’articolo 2 paragrafo 7 dello Statuto
@@ -725,7 +724,7 @@ Fatto a New York, il 2 aprile 2013.
 
 Protezione delle vittime della guerra
 
-Campo d’applicazione il 30 luglio 20157
+Campo d’applicazione il 15 gennaio 20167
 Stati partecipanti
 
 Ratifica
@@ -744,6 +743,7 @@ Bosnia ed Erzegovina
 Bulgaria
 Burkina Faso
 Ceca, Repubblica
+Centrafricana, Repubblica
 Ciad
 Costa d’Avorio
 Costa Rica
@@ -756,6 +756,7 @@ Estonia
 Finlandia
 Francia
 Germania
+Ghana
 Giamaica
 Giappone
 Grenada
@@ -767,10 +768,6 @@ Italia
 Lettonia
 Liberia
 Liechtenstein*
-Lituania
-Lussemburgo
-Macedonia
-Mali
 
 19 marzo
 12 agosto
@@ -785,6 +782,7 @@ Mali
 2 aprile
 3 giugno
 25 settembre
+7 ottobre
 25 marzo
 26 febbraio
 25 settembre
@@ -797,6 +795,7 @@ Mali
 2 aprile
 2 aprile
 2 aprile
+22 dicembre
 3 giugno
 9 maggio
 21 ottobre
@@ -808,10 +807,6 @@ Mali
 2 aprile
 21 aprile
 16 dicembre
-18 dicembre
-3 giugno
-6 marzo
-3 dicembre
 
 7
 
@@ -832,6 +827,7 @@ Entrata in vigore
 2014
 2014
 2014
+2015 A
 2015
 2015
 2013
@@ -844,6 +840,7 @@ Entrata in vigore
 2014
 2014
 2014
+2015
 2014
 2014
 2013
@@ -855,10 +852,6 @@ Entrata in vigore
 2014
 2015
 2014
-2014
-2014
-2014
-2013
 
 24 dicembre
 24 dicembre
@@ -873,6 +866,7 @@ Entrata in vigore
 24 dicembre
 24 dicembre
 24 dicembre
+5 gennaio
 23 giugno
 27 maggio
 24 dicembre
@@ -885,6 +879,7 @@ Entrata in vigore
 2 aprile
 24 dicembre
 24 dicembre
+21 marzo
 24 dicembre
 24 dicembre
 24 dicembre
@@ -896,12 +891,8 @@ Entrata in vigore
 24 dicembre
 20 luglio
 24 dicembre
-24 dicembre
-24 dicembre
-24 dicembre
-24 dicembre
 
-RU 2015 595 1291 e 2733.
+RU 2015 595 1291 2733 e 2016 423.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
 DFAE (www.dfae.admin.ch/trattati).
 
@@ -918,6 +909,7 @@ DFAE (www.dfae.admin.ch/trattati).
 2014
 2014
 2014
+2016
 2015
 2015
 2014
@@ -930,6 +922,7 @@ DFAE (www.dfae.admin.ch/trattati).
 2014
 2014
 2014
+2016
 2014
 2014
 2014
@@ -940,10 +933,6 @@ DFAE (www.dfae.admin.ch/trattati).
 2014
 2014
 2015
-2014
-2014
-2014
-2014
 2014
 
 0.518.61
@@ -955,9 +944,17 @@ Stati partecipanti
 Ratifica
 Adesione
 
+Entrata in vigore
+
+Lituania
+Lussemburgo
+Macedonia
+Mali
 Malta
+Mauritania
 Maurizio
 Messico
+Moldova
 Montenegro
 Niger
 Nigeria
@@ -977,6 +974,7 @@ Saint Lucia
 Saint Vincent e Grenadine
 Samoa
 San Marino
+Seicelle
 Senegal
 Serbia
 Sierra Leone
@@ -986,13 +984,19 @@ Spagna
 Sudafrica
 Svezia
 Svizzera*
+Togo
 Trinidad e Tobago
-Ungheria
-Uruguay
+Tuvalu
 
+18 dicembre
+3 giugno
+6 marzo
+3 dicembre
 2 aprile
+23 settembre
 23 luglio
 25 settembre
+28 settembre
 18 agosto
 24 luglio
 12 agosto
@@ -1001,8 +1005,14 @@ Uruguay
 18 dicembre
 
 2014
+2014
+2014
+2013
+2014
+2015
 2015
 2013
+2015
 2014
 2015
 2013
@@ -1011,8 +1021,14 @@ Uruguay
 2014
 
 24 dicembre
+24 dicembre
+24 dicembre
+24 dicembre
+24 dicembre
+22 dicembre
 21 ottobre
 24 dicembre
+27 dicembre
 24 dicembre
 22 ottobre
 24 dicembre
@@ -1021,8 +1037,14 @@ Uruguay
 14 dicembre
 
 2014
+2014
+2014
+2014
+2014
+2015
 2015
 2014
+2015
 2014
 2015
 2014
@@ -1042,6 +1064,7 @@ Uruguay
 3 giugno
 3 giugno
 29 luglio
+2 novembre
 25 settembre
 5 dicembre
 12 agosto
@@ -1051,9 +1074,9 @@ Uruguay
 22 dicembre
 16 giugno
 30 gennaio
+8 ottobre
 25 settembre
-2 aprile
-25 settembre
+4 settembre
 
 2014
 2014
@@ -1067,6 +1090,7 @@ Uruguay
 2014
 2014
 2015
+2015
 2014
 2014
 2014
@@ -1076,9 +1100,9 @@ Uruguay
 2014
 2014
 2015
+2015
 2013
-2014
-2014
+2015
 
 24 dicembre
 24 dicembre
@@ -1092,6 +1116,7 @@ Uruguay
 24 dicembre
 24 dicembre
 27 ottobre
+31 gennaio
 24 dicembre
 24 dicembre
 24 dicembre
@@ -1101,9 +1126,9 @@ Uruguay
 24 dicembre
 24 dicembre
 30 aprile
+6 gennaio
 24 dicembre
-24 dicembre
-24 dicembre
+3 dicembre
 
 2014
 2014
@@ -1117,6 +1142,7 @@ Uruguay
 2014
 2014
 2015
+2016
 2014
 2014
 2014
@@ -1126,9 +1152,26 @@ Uruguay
 2014
 2014
 2015
+2016
 2014
-2014
-2014
+2015
+
+15
+
+0.518.61
+
+Protezione delle vittime della guerra
+
+Stati partecipanti
+
+Ratifica
+Adesione
+
+Ungheria
+Uruguay
+
+2 aprile
+25 settembre
 
 *
 
@@ -1136,6 +1179,15 @@ a
 b
 
 Entrata in vigore
+
+2014
+2014
+
+24 dicembre
+24 dicembre
+
+2014
+2014
 
 Riserve e dichiarazioni.
 Le riserve e dichiarazioni non sono pubblicate nella RU, ad eccezione di quelle della
@@ -1145,12 +1197,6 @@ Direzione del diritto internazionale pubblico (DDIP), Sezione trattati internazi
 3003 Berna.
 Il Trattato non si applica alle Isole Färöer e alla Groenlandia.
 Il Trattato non si applica al Tokélau.
-
-15
-
-0.518.61
-
-Protezione delle vittime della guerra
 
 Dichiarazioni della Svizzera
 Il 30 gennaio 2015, la Svizzera ha depositato le seguenti dichiarazioni presso il
@@ -1174,18 +1220,6 @@ guerra descritti come tali da altri accordi di cui gli Stati sono parte: la Conv
 IV dell’Aja del 19078 e il relativo regolamento, i protocolli aggiuntivi del 19779 alle
 Convenzioni di Ginevra e lo Statuto di Roma della Corte penale internazionale del
 199810.
-Dichiarazione ad art. 6 par. 3
-La Svizzera ritiene che il termine «conoscenza» dell’articolo 6 paragrafo 3 – tenuto
-conto dell’oggetto e dell’obiettivo del presente Trattato e secondo il significato
-comunemente attribuito al termine – implica che lo Stato Parte non autorizzerà il
-trasferimento se dispone di informazioni affidabili, le quali permettono di avere dei
-validi motivi di credere che le armi o i beni possano essere impiegati per commettere
-uno dei crimini elencati nell’articolo.
-Dichiarazione ad art. 7 par. 3
-La Svizzera ritiene che il termine «rischio rilevante» dell’articolo 7 paragrafo 3 –
-tenuto conto dell’oggetto e dell’obiettivo del presente Trattato e secondo il significato del termine comunemente attribuito in tutte le versioni linguistiche del medesimo
-– implica un obbligo dello Stato Parte a negare l’autorizzazione all’esportazione se
-ritiene più probabile il verificarsi, che non il non verificarsi, di una delle conseguen-
 
 8
 9
@@ -1201,7 +1235,18 @@ Commercio delle armi. Tratt.
 
 0.518.61
 
-ze negative di cui al paragrafo 1, anche dopo aver valutato i possibili effetti di misure di attenuazione dei rischi.
+Dichiarazione ad art. 6 par. 3
+La Svizzera ritiene che il termine «conoscenza» dell’articolo 6 paragrafo 3 – tenuto
+conto dell’oggetto e dell’obiettivo del presente Trattato e secondo il significato
+comunemente attribuito al termine – implica che lo Stato Parte non autorizzerà il
+trasferimento se dispone di informazioni affidabili, le quali permettono di avere dei
+validi motivi di credere che le armi o i beni possano essere impiegati per commettere
+uno dei crimini elencati nell’articolo.
+Dichiarazione ad art. 7 par. 3
+La Svizzera ritiene che il termine «rischio rilevante» dell’articolo 7 paragrafo 3 –
+tenuto conto dell’oggetto e dell’obiettivo del presente Trattato e secondo il significato del termine comunemente attribuito in tutte le versioni linguistiche del medesimo
+– implica un obbligo dello Stato Parte a negare l’autorizzazione all’esportazione se
+ritiene più probabile il verificarsi, che non il non verificarsi, di una delle conseguenze negative di cui al paragrafo 1, anche dopo aver valutato i possibili effetti di misure di attenuazione dei rischi.
 Dichiarazione ad art. 26 par. 2
 La Svizzera ritiene che l’articolo 26 paragrafo 2 ha lo scopo di assicurare che, in una
 controversia di diritto privato, il presente Trattato non venga invocato come motivo
