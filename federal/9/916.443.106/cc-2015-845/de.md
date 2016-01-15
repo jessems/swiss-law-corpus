@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/845"
 title: "Verordnung des EDI vom 18. November 2015 über die Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr mit Drittstaaten (EDAV-DS-EDI)"
 short: "EDAV-DS-EDI"
 lang: "de"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20160101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20160101-de-pdf-a.pdf"
+version: "2016-01-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20160116/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20160116-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung des EDI
 über die Ein-, Durch- und Ausfuhr von Tieren und
 Tierprodukten im Verkehr mit Drittstaaten
 (EDAV-DS-EDI)
-vom 18. November 2015 (Stand am 1. Januar 2016)
+vom 18. November 2015 (Stand am 16. Januar 2016)
 
 Das Eidgenössische Departement des Innern (EDI),
 gestützt auf die Artikel 5 Absätze 2 und 3, 8 Absatz 3, 13 Absatz 1, 15 Absatz 1,
@@ -261,8 +261,8 @@ Fassung gemäss ABl. L 195 vom 2.6.2004, S. 12.
 
 4
 
-Bereinigt gemäss Ziff. I der V des BLV vom 21. Dez. 2015, in Kraft seit 1. Jan. 2016
-(AS 2015 5939).
+Bereinigt gemäss Ziff. I der V des BLV vom 21. Dez. 2015 (AS 2015 5939) und vom
+14. Jan. 2016, in Kraft seit 16. Jan. 2016 (AS 2016 55).
 
 4
 
@@ -972,16 +972,7 @@ der Verordnungen (EG) Nr. 853/2004 und (EG) Nr. 854/2004 des
 Europäischen Parlaments und des Rates, Fassung gemäss ABl. L 292
 vom 1.11.2013, S. 10.
 
-75. Durchführungsverordnung (EU)
-Nr. 322/2014
-
-Durchführungsverordnung (EU) Nr. 322/2014 der Kommission vom
-28. März 2014 zum Erlass von Sondervorschriften für die Einfuhr von
-Lebens- und Futtermitteln, deren Ursprung oder Herkunft Japan ist,
-nach dem Unfall im Kernkraftwerk Fukushima, ABl. L 95 vom
-29.3.2014, S. 1; geändert durch Durchführungsverordnung (EU)
-2015/328, ABl. L 58 vom 3.3.2015, S. 50.
-
+75. …
 76. Durchführungsverordnung (EU)
 Nr. 750/2014
 
@@ -1011,6 +1002,15 @@ schluss (EU)
 2015/2217
 die Einschleppung des Maul- und Klauenseuche-Virus aus Libyen und
 Marokko, Fassung gemäss ABl. L 314 vom 1.12.2015, S. 60.
+81. Durchführungsverordnung
+(EU) 2016/6
+
+Durchführungsverordnung (EU) 2016/6 der Kommission vom
+5. Januar 2016 mit besonderen Bedingungen für die Einfuhr von
+Lebens- und Futtermitteln, deren Ursprung oder Herkunft Japan ist,
+nach dem Unfall im Kernkraftwerk Fukushima und zur Aufhebung
+der Durchführungsverordnung (EU) Nr. 322/2014, Fassung gemäss
+ABl. L 3 vom 6.1.2016, S. 5.
 
 13
 
