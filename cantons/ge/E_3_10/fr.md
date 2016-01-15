@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 3 10"
 title: "Loi sur le Tribunal des prud’hommes"
 lang: "fr"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/174912/fr"
+version: "2016-01-16"
+source: "https://www.lexfind.ch/tolv/174913/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31369"
 format: "pdf"
 ---
@@ -33,7 +33,9 @@ c) les actions en constatation de l’existence ou de l’inexistence d’un rap
 d) les litiges relatifs à l’interprétation ou à l’application d’une convention collective de travail, à la demande des parties contractantes ou de l’une d’entre elles; (2)
 e) les litiges entre les parties à une convention collective de travail et un employeur ou un travailleur, au sens de l’article 357b CO (exécution commune); (2)
 f) les litiges qui lui sont soumis par une organisation professionnelle, lorsque celle-ci a la qualité pour agir selon le droit fédéral et que le litige concerne les rapports de travail; (2)
-g) les litiges qu’une autre loi lui attribue. (2)
+g) les litiges impliquant des tiers lorsque ces derniers répondent solidairement en vertu d’un contrat, d’une convention collective de travail ou de la loi, lorsque cette solidarité
+porte sur une matière pour laquelle le tribunal serait compétent en vertu du présent article;(4)
+h) les litiges qu’une autre loi lui attribue. (4)
 2 Ne sont pas du ressort du tribunal :
 a) les actions en responsabilité dirigées contre les employeurs sur la base de l’article 328, alinéa 2, du code des obligations;
 b) les litiges relatifs aux assurances sociales fédérales et cantonales;
@@ -62,11 +64,11 @@ informatique; publicité; relations publiques; économie domestique et aides fam
 2 Si l’employeur déploie son activité dans plusieurs domaines, c’est l’activité exercée par le salarié qui détermine l’attribution au groupe.
 Art. 4 Prestation de serment
 Avant d’entrer en fonction, les juges prud’hommes prêtent, devant le Conseil d’Etat, le serment prévu à l’article 12 de la loi sur l’organisation judiciaire.
-Art. 5 (2) Désignation des membres de la Chambre des relations collectives de travail
-Les assesseurs de la Chambre des relations collectives de travail sont élus parmi les juges prud’hommes conformément à l’article 4 de la loi concernant la Chambre des relations
-collectives de travail, du 29 avril 1999.
+Art. 5 (4) Désignation des membres de la Chambre des relations collectives de travail
+Les assesseurs et suppléants de la Chambre des relations collectives de travail sont élus parmi les juges prud’hommes conformément à l’article 4 de la loi concernant la Chambre des
+relations collectives de travail, du 29 avril 1999.
 Art. 6 Réunion constitutive
-1 Après la prestation de serment et au plus tard dans la semaine qui suit, chaque groupe tient une réunion constitutive.
+1 Après la prestation de serment et au plus tard dans la quinzaine qui suit, chaque groupe tient une séance constitutive. (4)
 2 Un président et un vice-président sont élus pour une année dans chaque groupe. Si le président est employeur, le vice-président doit être salarié et réciproquement. Est élu celui qui
 obtient un nombre de suffrages égal aux deux tiers des voix des juges présents. Si cette majorité n’est pas atteinte lors des 2 premiers tours de scrutin, le 3e tour a lieu à la majorité
 absolue et le tour suivant à la majorité relative. A la demande d’un juge, il est procédé à l’élection à bulletin secret.
@@ -74,7 +76,8 @@ absolue et le tour suivant à la majorité relative. A la demande d’un juge, i
 même mode de scrutin.
 4 Le président et le vice-président du groupe, de même que les autres présidents de tribunal, doivent être titulaires d'un brevet d'avocat ou au bénéfice d’une formation spécifique
 attestée par un brevet dont les modalités sont fixées par le règlement.
-5 Sont ensuite élus selon le même mode de scrutin, pour la durée de la législature, les juges prud’hommes rattachés à la chambre des prud’hommes de la Cour de justice.
+5 Sont ensuite élus selon le même mode de scrutin, pour la durée de la législature, les juges prud’hommes rattachés à la chambre des prud’hommes de la Cour de justice. En cas de
+vacance en cours de législature, il est pourvu aux remplacements nécessaires selon la même procédure.(4)
 Art. 7 (1) Désignation des conciliateurs
 1 Le collège des présidents et vice-présidents de groupe détermine, en collaboration avec le greffe, le nombre des conciliateurs et des conciliateurs-assesseurs, et les désigne.
 2 En cas de besoin, le greffe saisit le collège des présidents et des vice-présidents de groupe, afin qu’il désigne de nouveaux conciliateurs et conciliateurs-assesseurs.
@@ -91,10 +94,11 @@ Art. 9 Président du tribunal
 2 Si le président est employeur, le vice-président doit être salarié et inversement. Si le président est employeur, son successeur doit être salarié et inversement.
 3 Le président est chargé de représenter le tribunal au sein de la conférence des présidents prévue à l'article 43, alinéa 1, de la loi sur l’organisation judiciaire.
 4 Il exerce les compétences attribuées au président par l’article 29, alinéa 4, de la loi sur l’organisation judiciaire.
+
 Art. 10 Incompatibilités
 1 Un salarié et son employeur ne peuvent siéger ensemble dans le même groupe de prud’hommes.
-
 2 Un juge prud’homme ne peut ni représenter, ni assister une partie en justice lorsque la cause est portée devant son propre groupe professionnel.
+3 Les mêmes règles s’appliquent par analogie lorsque le juge prud’homme siège à la chambre des prud’hommes de la Cour de justice. (4)
 
 Chapitre III Degrés d’instance
 Art. 11 Conciliation
@@ -102,17 +106,18 @@ Art. 11 Conciliation
 2 Les conciliateurs siègent seuls. Ils se suppléent entre eux.
 3 Lorsqu’une demande est fondée sur la loi fédérale sur l’égalité entre femmes et hommes, du 24 mars 1995, l’autorité de conciliation est composée d’un conciliateur qui la préside et
 de 2 conciliateurs-assesseurs, un homme et une femme. Lorsque l’homme est employeur, la femme doit être salariée et inversement. (1)
-4 Lorsque la compétence du tribunal est fondée sur l’article 1, alinéa 1, lettres d, e ou f, la Chambre des relations collectives de travail est l’autorité de conciliation. Si la tentative de
-conciliation échoue, la Chambre des relations collectives de travail propose aux parties de s’ériger en tribunal arbitral. (2)
+4 Lorsque la compétence du tribunal est fondée sur l’article 1, alinéa 1, lettres d, e ou f, la Chambre des relations collectives de travail est l’autorité de conciliation. Il en va de même
+lorsque la compétence du tribunal est fondée sur l’article 1, alinéa 1, lettre g, lorsque le litige présente un caractère collectif au sens des lettres d à f. Si la tentative de conciliation
+échoue, la Chambre des relations collectives de travail propose aux parties de s’ériger en tribunal arbitral.(4)
 Art. 12 Tribunal
 1 Le tribunal est composé du président ou du vice-président du groupe, ou d’un président de tribunal désigné par le groupe, d'un juge prud’homme employeur et d'un juge prud’homme
 salarié.
 2 Dans la mesure du possible, les causes sont attribuées alternativement à un tribunal présidé par un employeur et à un tribunal présidé par un salarié.
 3 En cas de besoin, un président de tribunal peut assurer, à titre exceptionnel, la présidence d’un tribunal d’un autre groupe que le sien.
 4 Lorsqu’une demande est fondée sur la loi fédérale sur l’égalité entre femmes et hommes, du 24 mars 1995, le tribunal comprend au moins une personne de chaque sexe.
-5 Lorsque sa compétence est fondée sur l’article 1, alinéa 1, lettres d, e ou f, le tribunal est composé du président ou du vice-président du tribunal, de 2 juges prud’hommes employeurs
-et de 2 juges prud’hommes salariés. Les juges prud’hommes employeurs et salariés sont pris parmi les assesseurs de la Chambre des relations collectives de travail, au sens de
-l’article 5.(2)
+5 Lorsque sa compétence est fondée sur l’article 1, alinéa 1, lettres d, e ou f, le tribunal est composé d’un président ou vice-président de groupe, d’un juge prud’homme employeur et
+d’un juge prud’homme salarié. Les juges prud’hommes employeurs et salariés sont pris parmi les assesseurs et suppléants de la Chambre des relations collectives de travail, au sens
+de l’article 5.(4)
 
 Titre II Procédure
 Art. 13 Dispositions applicables
@@ -169,7 +174,6 @@ Art. 23 Procédures
 Chapitre III Frais
 Art. 24 Frais
 1 La procédure de conciliation est gratuite.
-
 2 L'article 19 de la loi d'application du code civil suisse et d’autres lois fédérales en matière civile, du 11 octobre 2012, règle les frais dans la procédure au fond. (3)
 3 Les parties sont dispensées de faire enregistrer les pièces produites devant le tribunal des prud’hommes.
 Art. 25 Délivrance de copies et d'attestations
@@ -214,8 +218,10 @@ Entrée en vigueur
 27.09.2011
 
 11.10.2012
+13.11.2015
 
 01.01.2013
+16.01.2016
 
 Modifications :
 1. n.t. : 7, 11/1, 11/3, 21/2
@@ -223,3 +229,5 @@ Modifications :
 n.t. : 5, 16;
 a. : 21/2 (d. : 21/3 >> 21/2)
 3. n.t. : 13/2, 24/2
+4. n. : (d. : 1/1g >> 1/1h) 1/1g, 10/3;
+n.t. : 5, 6/1, 6/5, 11/4, 12/5
