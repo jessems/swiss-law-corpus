@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/845"
 title: "Ordonnance du DFI du 18 novembre 2015 réglant les échanges d'importation, de transit et d'exportation d'animaux et de produits animaux avec les pays tiers (OITE-PT-DFI)"
 short: "OITE-PT-DFI"
 lang: "fr"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20160101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20160101-fr-pdf-a.pdf"
+version: "2016-01-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20160116/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20160116-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ réglant les échanges d’importation, de transit et
 d’exportation d’animaux et de produits animaux
 avec les pays tiers
 (OITE-PT-DFI)
-du 18 novembre 2015 (Etat le 1er janvier 2016)
+du 18 novembre 2015 (Etat le 16 janvier 2016)
 
 Le Département fédéral de l’intérieur (DFI),
 vu les art. 5, al. 2 et 3, 8, al. 3, 13, al. 1, 15, al. 1, 20, al. 2, 21, al. 3, 30, al. 2,
@@ -271,8 +271,8 @@ modifiée en dernier lieu par la directive 2004/41/CE, JO L 195 du
 
 4
 
-Mise à jour selon le ch. I de l’O de l’OSAV du 21 déc. 2015, en vigueur depuis le
-1er janv. 2016 (RO 2015 5939).
+Mise à jour selon le ch. I des O de l’OSAV du 21 déc. 2015 (RO 2015 5939) et du
+14 janv. 2016, en vigueur depuis le 16 janv. 2016 (RO 2016 55).
 
 4
 
@@ -982,24 +982,13 @@ no 854/2004, version du JO L 292 du 1.11.2013, p. 10
 Echanges d’importation, de transit et d’exportation d’animaux
 et de produits animaux avec les pays tiers. O du DFI
 
-916.443.106
-
 Acte législatif de l’UE
+
+916.443.106
 
 Titre et date de publication du texte législatif et de l’acte modificateur
 
-75. Règlement
-d’exécution (UE)
-no 322/2014
-
-Règlement d’exécution (UE) no 322/2014 de la Commission du
-28 mars 2014 imposant des conditions particulières à l’importation
-de denrées alimentaires et d’aliments pour animaux originaires ou en
-provenance du Japon à la suite de l’accident survenu à la centrale
-nucléaire de Fukushima, JO L 95 du 29.3.2014, p. 1; modifié en
-dernier lieu par le règlement d’exécution (UE) 2015/328, JO L 58 du
-3.3.2015, p. 50
-
+75. …
 76. Règlement
 d’exécution (UE)
 no 750/2014
@@ -1042,6 +1031,17 @@ Décision d’exécution (UE) 2015/2217 de la Commission du
 27 novembre 2015 relative à des mesures visant à prévenir
 l’introduction du virus de la fièvre aphteuse dans l’Union à partir de la
 Libye et du Maroc, version du JO L 314 du 1.12.2015, p. 60.
+
+81. Règlement
+d’exécution
+(UE) 2016/6
+
+Règlement d’exécution (UE) 2016/6 de la Commission du
+5 janvier 2016 imposant des conditions particulières à l’importation de
+denrées alimentaires et d’aliments pour animaux originaires ou en
+provenance du Japon à la suite de l’accident survenu à la centrale
+nucléaire de Fukushima, et abrogeant le règlement d’exécution (UE)
+no 322/2014, version du JO L 3 du 6.1.2016, p. 5.
 
 13
 
