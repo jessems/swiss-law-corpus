@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 5 05"
 title: "Loi sur l’exercice des droits politiques"
 lang: "fr"
-version: "2015-07-01"
-source: "https://www.lexfind.ch/tolv/169883/fr"
+version: "2016-01-16"
+source: "https://www.lexfind.ch/tolv/169884/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30888"
 format: "pdf"
 ---
@@ -829,7 +829,7 @@ rapports de travail de droit public. (53)
 3 Ne sont pas éligibles, les employeurs ou salariés qui ont subi une condamnation criminelle ou correctionnelle pour des faits portant atteinte à la probité et à l’honneur, sont tombés en
 faillite ou ont fait l’objet d’un acte de défaut de biens délivré dans des conditions portant atteinte à la probité et à l’honneur.
 Art. 122 (17) Mode d’élection
-1 Les groupes professionnels sont composés chacun de 30 à 60 prud’hommes employeurs et d’un nombre égal de prud’hommes salariés.
+1 Les groupes professionnels sont composés chacun de 15 à 45 prud’hommes employeurs et d’un nombre égal de prud’hommes salariés. (68)
 2 Le nombre de juges à élire dans chaque groupe professionnel est fixé par le Conseil d’Etat, après consultation des organisations professionnelles, au moins 3 mois avant les
 élections.
 3 Les prud’hommes sont élus par le Grand Conseil au scrutin de liste.
@@ -1317,6 +1317,7 @@ a. : 106/4 (d. : 106/5 >> 106/4), 163/3, 176/3 ( d. : 176/4-5 >> 176/3-4)
 n.t. : 21/2, 29A/1, 29A/2, 29A/5, 30B, 41/1c, 41/1d, 41/1e, 50/1b, 56/b, 65A/1, 81/3, 82/1, 164/3, 164/4, 184/1;
 a. : 20, 42/2, 81/2 (sous-note)
 67. n.t. : 9, 57/3, 103/2, 172/1
+68. n.t. : 122/1
 
 13.03.2014 01.06.2014
 11.04.2014 14.06.2014
@@ -1326,3 +1327,4 @@ a. : 20, 42/2, 81/2 (sous-note)
 18.12.2014 01.07.2015
 
 23.01.2015 21.03.2015
+13.11.2015 16.01.2016
