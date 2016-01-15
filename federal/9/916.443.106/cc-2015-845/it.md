@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/845"
 title: "Ordinanza del DFI del 18 novembre 2015 concernente l'importazione, il transito e l'esportazione di animali e prodotti animali nel traffico con Paesi terzi (OITE-PT-DFI)"
 short: "OITE-PT-DFI"
 lang: "it"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20160101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20160101-it-pdf-a.pdf"
+version: "2016-01-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20160116/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20160116-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza del DFI
 concernente l’importazione, il transito e l’esportazione
 di animali e prodotti animali nel traffico con Paesi terzi
 (OITE-PT-DFI)
-del 18 novembre 2015 (Stato 1° gennaio 2016)
+del 18 novembre 2015 (Stato 16 gennaio 2016)
 
 Il Dipartimento federale dell’interno (DFI),
 visti gli articoli 5 capoversi 2 e 3, 8 capoverso 3, 13 capoverso 1, 15 capoverso 1,
@@ -264,8 +264,8 @@ della GU L 195 del 2.6.2004, pag. 12.
 
 4
 
-Aggiornato dal n. I dell’O dell’USAV del 21 dic. 2015, in vigore dal 1° gen. 2016
-(RU 2015 5939).
+Aggiornato dai n. I delle O dell’USAV del 21 dic. 2015 (RU 2015 5939) e del
+14 gen. 2016, in vigore dal 16 gen. 2016 (RU 2016 55).
 
 4
 
@@ -915,6 +915,7 @@ di certificati sanitari per tali importazioni, versione della GU L 281 del
 n. 1079/2013
 2013, che fissa disposizioni transitorie per l’applicazione dei regolamenti (CE) n. 853/2004 e (CE) n. 854/2004 del Parlamento europeo e
 del Consiglio, versione della GU L 292 del 1.11.2013, pag. 10.
+75. ...
 
 12
 
@@ -927,18 +928,6 @@ Atto normativo di base UE
 
 Titolo e data di pubblicazione dell’atto normativo di base nonché atti modificatori con
 date di pubblicazione
-
-75. Regolamento di
-esecuzione (UE)
-n. 322/2014
-
-Regolamento di esecuzione (UE) n. 322/2014 della Commissione, del
-28 marzo 2014, che impone condizioni speciali per l’importazione di
-alimenti per animali e prodotti alimentari originari del Giappone o da
-esso provenienti, a seguito dell’incidente alla centrale nucleare di
-Fukushima, GU L 95 del 29.3.2014, pag. 1; modificato da ultimo dal
-regolamento di esecuzione (UE) 2015/328, GU L 58 del 3.3.2015,
-pag. 50.
 
 76. Regolamento di
 esecuzione (UE)
@@ -981,6 +970,17 @@ Decisione di esecuzione (UE) 2015/2217 della Commissione, del
 27 novembre 2015, relativa a misure volte a impedire l’introduzione
 nell’Unione del virus dell’afta epizootica dalla Libia e dal Marocco,
 versione della GU L 314 del 1.12.2015, pag. 60.
+
+81. Regolamento di
+esecuzione
+(UE) 2016/6
+
+Regolamento di esecuzione (UE) 2016/6 della Commissione, del
+5 gennaio 2016, che impone condizioni speciali per l’importazione di
+alimenti per animali e prodotti alimentari originari del Giappone o da
+esso provenienti, a seguito dell’incidente alla centrale nucleare di
+Fukushima e che abroga il regolamento di esecuzione (UE)
+n. 322/2014, versione della GU L 3 del 6.1.2016, pag. 5.
 
 13
 
