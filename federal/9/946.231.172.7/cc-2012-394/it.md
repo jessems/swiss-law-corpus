@@ -4,15 +4,15 @@ sr: "946.231.172.7"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/394"
 title: "Ordinanza dell' 8 giugno 2012 che istituisce provvedimenti nei confronti della Siria"
 lang: "it"
-version: "2015-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/394/20150701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-394-20150701-it-pdf-a.pdf"
+version: "2016-01-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/394/20160119/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-394-20160119-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 946.231.172.7
 Ordinanza
 che istituisce provvedimenti nei confronti della Siria
-dell’8 giugno 2012 (Stato 1° luglio 2015)
+dell’8 giugno 2012 (Stato 19 gennaio 2016)
 
 Il Consiglio federale svizzero,
 visto l’articolo 2 della legge del 22 marzo 20021 sugli embarghi (LEmb),
@@ -452,8 +452,8 @@ Sono vietati i pagamenti della Banca Europea d’Investimento relativi a contrat
 mutuo esistenti con lo Stato siriano o un’autorità dello Stato siriano.
 Art. 12
 
-Divieti concernenti le obbligazioni pubbliche o garantite
-dalle autorità pubbliche
+Divieti concernenti le obbligazioni pubbliche o garantite dalle
+autorità pubbliche
 
 1 È vietato vendere o acquistare, direttamente o indirettamente, obbligazioni pubbli-
 
@@ -703,8 +703,8 @@ averi e delle risorse economiche bloccati.
 10
 
 La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv.
-3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal
-1° gen. 2015. Di detta mod. é tenuto conto in tutto il presente testo.
+3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1°
+gen. 2015. Di detta mod. é tenuto conto in tutto il presente testo.
 Nuovo testo giusta il n. I dell’O del 17 dic. 2014, in vigore dal 17 dic. 2014
 (RU 2015 45).
 
@@ -1249,8 +1249,8 @@ Provvedimenti nei confronti della Siria. O
 Allegato 4
 (art. 5 cpv. 3–4)
 
-Attrezzature e tecnologie impiegate per la costruzione
-di nuove centrali per la produzione di energia elettrica
+Attrezzature e tecnologie impiegate per la costruzione di nuove
+centrali per la produzione di energia elettrica
 Voce di tariffa:
 
 Designazione
@@ -1277,8 +1277,8 @@ Commercio con l’estero
 Allegato 5
 (art. 6 cpv. 1)
 
-Attrezzature, tecnologie e software impiegati a scopo
-di sorveglianza
+Attrezzature, tecnologie e software impiegati a scopo di
+sorveglianza
 Nota generale
 Nonostante il disposto del presente allegato, quest’ultimo non si applica a:
 a)
@@ -1492,17 +1492,19 @@ Commercio con l’estero
 Allegato 742
 (art. 10 cpv. 1, 17 cpv. 1)
 
-Persone fisiche interessate dalle sanzioni finanziarie e
-dal divieto di entrata e di transito nonché imprese e
-organizzazioni interessate dalle sanzioni finanziarie
+Persone fisiche interessate dalle sanzioni finanziarie e dal divieto
+di entrata e di transito nonché imprese e organizzazioni
+interessate dalle sanzioni finanziarie
 
 42
 
 28
 
 L’all. e le sue mod. non sono pubblicati nella RU (RU 2013 255 583 1369 3675, 2014
-1891 2477 2941 4699, 2015 807 987 1681 2081 e 2227). È possibile ordinare il contenuto
-dell’allegato presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna oppure consultarlo al seguente indirizzo Internet: www.seco.admin.ch > Temi > Politica economica esterna > Sanzioni / Embarghi.
+1891 2477 2941 4699, 2015 807 987 1681 2081 2227 e 2016 267). È possibile ordinare il
+contenuto dell’all. presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna
+oppure consultarlo al seguente indirizzo Internet: www.seco.admin.ch > Temi > Politica
+economica esterna > Sanzioni/Embarghi.
 
 Provvedimenti nei confronti della Siria. O
 
@@ -1707,9 +1709,9 @@ ex 9504 90 80
 
 Designazione delle merci
 
-Articoli ed attrezzature per il biliardo, il bowling automatico, i giochi
-per casinò ed i giochi azionati da monete o banconote, se il prezzo
-unitario di vendita è superiore a 600 CHF
+Articoli ed attrezzature per il biliardo, il bowling automatico, i giochi per
+casinò ed i giochi azionati da monete o banconote, se il prezzo unitario
+di vendita è superiore a 600 CHF
 
 31
 
