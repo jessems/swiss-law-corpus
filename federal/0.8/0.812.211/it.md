@@ -4,8 +4,8 @@ sr: "0.812.211"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/1046_1046_1046"
 title: "Protocollo del 16 novembre 1989 alla Convenzione concernente l'elaborazione d'una Farmacopea europea"
 lang: "it"
-version: "2006-12-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1046_1046_1046/20061207/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1046_1046_1046-20061207-it-pdf-a.pdf"
+version: "2016-01-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1046_1046_1046/20160120/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1046_1046_1046-20160120-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,14 +18,15 @@ alla Convenzione concernente l’elaborazione
 d’una Farmacopea europea
 Concluso a Strasburgo il 16 novembre 1989
 Firmato dalla Svizzera il 16 novembre 19892
-Entrato in vigore per la Svizzera il 1o novembre 1992
+Entrato in vigore per la Svizzera il 1° novembre 1992
 
-(Stato 3 gennaio 2007)
+(Stato 20 gennaio 2016)
 
 Preambolo
-Gli Stati membri del Consiglio d’Europa, partecipanti alla Convenzione del 22 luglio
-19643 concernente l’elaborazione d’una Farmacopea europea, elaborata nell’ambito
-dell’Accordo parziale del Consiglio d’Europa in campo sociale e della sanità pubblica, di seguito detta «Convenzione»,
+Gli Stati membri del Consiglio d’Europa,
+partecipanti alla Convenzione del 22 luglio 19643 concernente l’elaborazione d’una
+Farmacopea europea, elaborata nell’ambito dell’Accordo parziale del Consiglio
+d’Europa in campo sociale e della sanità pubblica, di seguito detta «Convenzione»,
 vista la Convenzione e segnatamente le disposizioni del suo articolo 1;
 considerato che la Comunità economica europea ha approvato una regolamentazione, segnatamente sotto forma di direttive, applicabile alle materie oggetto della
 Convenzione e che essa è competente in questo campo;
@@ -33,6 +34,7 @@ considerato che per applicare l’articolo 1 della Convenzione è necessario che
 Comunità economica europea possa partecipare alla stessa;
 considerato che a tal fine occorre modificare alcune disposizioni della Convenzione,
 hanno convenuto quanto segue:
+
 Art. 1
 Agli articoli 3 e 5 paragrafo 1 della Convenzione, le parole «delegazioni nazionali»
 sono sostituite dal termine «delegazioni».
@@ -40,12 +42,11 @@ Art. 2
 Il paragrafo 3 dell’articolo 5 della Convenzione è sostituito dal testo seguente:
 «3. La Commissione, a voto segreto, elegge dai propri membri un Presidente con la
 maggioranza dei due terzi dei voti delle delegazioni. Il mandato presidenziale e le
-condizioni del suo rinnovo sono disciplinati nel regolamento interno della Commissione. Durante il suo mandato, il Presidente non potrà essere membro di una delegazione.»
+condizioni del suo rinnovo sono disciplinati nel regolamento interno della Commis-
 
 RU 1993 1046
 1
-Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
-presente Raccolta.
+Dal testo originale francese.
 2
 Senza riserva di ratifica
 3
@@ -55,8 +56,9 @@ RS 0.812.21
 
 0.812.211
 
-Sostanze terapeutiche
+Sostanze terapeutiche. Materiale medico e di laboratorio
 
+sione. Durante il suo mandato, il Presidente non potrà essere membro di una delegazione.»
 Art. 3
 L’articolo 7 della Convenzione è sostituito dal testo seguente:
 «1. Ogni delegazione nazionale disporrà di un voto.
@@ -71,8 +73,7 @@ parteciperà al voto al posto delle delegazioni dei suoi Stati membri e disporr�
 numero di voti uguale a quello delle delegazioni dei suoi Stati membri.
 Ciò nonostante, se una Parte contraente detiene da sola la maggioranza richiesta, le
 Parti contraenti si impegneranno a rinegoziare le modalità di voto al più presto
-cinque anni dopo l’entrata in vigore del protocollo, nel caso in cui una di esse
-presenti la domanda presso il Segretario generale del Consiglio d’Europa.»
+cinque anni dopo l’entrata in vigore del protocollo, nel caso in cui una di esse presenti la domanda presso il Segretario generale del Consiglio d’Europa.»
 Art. 4
 L’articolo 10 della Convenzione è completato da un paragrafo 3 del seguente tenore:
 «3. Le modalità concernenti un’eventuale partecipazione finanziaria della Comunità
@@ -88,20 +89,22 @@ All’articolo 13 della Convenzione è aggiunto un nuovo paragrafo 4 del seguent
 tenore:
 «4. I paragrafi 1, 2 e 3 si applicheranno mutatis mutandis alla Comunità economica
 europea.»
+
+2
+
+Elaborazione d’una Farmacopea europea. Prot.
+
+0.812.211
+
 Art. 7
 1. Il presente Protocollo è aperto alla firma degli Stati membri del Consiglio
 d’Europa che hanno firmato la Convenzione o vi hanno aderito e possono esprimere
 il loro consenso ad essere vincolati mediante:
 a)
-2
 
 firma senza riserva di ratifica, d’accettazione o d’approvazione; o
 
-Elaborazione d’una Farmacopea europea – Prot.
-
 b)
-
-0.812.211
 
 firma con riserva di ratifica, d’accettazione o d’approvazione, seguita da ratifica, accettazione o approvazione.
 
@@ -137,23 +140,29 @@ ogni altra azione, notificazione o comunicazione relativa al presente Protocollo
 In fede di che i sottoscritti, debitamente autorizzati a tal fine, hanno firmato il presente Protocollo.
 Fatto a Strasburgo, il 16 novembre 1989, in francese e in inglese, i due testi facenti
 ugualmente fede, in un solo esemplare da depositare negli archivi del Consiglio
-d’Europa. Il Segretario Generale del Consiglio d’Europa ne trasmetterà copia certificata conforme a ciascuno degli Stati membri del Consiglio d’Europa, agli altri Stati
-contraenti della Convenzione e alla Comunità economica europea.
-(Seguono le firme)
-
-3
+d’Europa. Il Segretario Generale del Consiglio d’Europa ne trasmetterà copia certifi3
 
 0.812.211
 
-Sostanze terapeutiche
+Sostanze terapeutiche. Materiale medico e di laboratorio
 
-Campo d’applicazione il 7 dicembre 20064
+cata conforme a ciascuno degli Stati membri del Consiglio d’Europa, agli altri Stati
+contraenti della Convenzione e alla Comunità economica europea.
+(Seguono le firme)
+
+4
+
+0.812.211
+
+Elaborazione d’una Farmacopea europea. Prot.
+
+Campo d’applicazione il 20 gennaio 20164
 Stati partecipanti
 
 Ratifica
 Adesione (A)
-Firmato senza riserva
-di ratificazione (F)
+Firma senza riserva
+di ratifica (Fi)
 
 Austria
 Belgio
@@ -161,7 +170,6 @@ Bosnia e Erzegovina
 Bulgaria
 Ceca, Repubblica
 Cipro
-Comunità europea (CE/UE/CEE)
 Croazia
 Danimarca
 Estonia
@@ -180,8 +188,11 @@ Malta
 Montenegro
 Norvegia
 Paesi Bassi
-Antille olandesi
 Aruba
+Curaçao
+Parte caraibica (Bonaire,
+Sant’Eustachio e Saba)
+Sint Maarten
 Polonia
 Portogallo
 Regno Unito
@@ -191,7 +202,6 @@ Slovacchia
 Slovenia
 Spagna
 Svezia
-Svizzera
 
 22 agosto
 4 aprile
@@ -199,7 +209,6 @@ Svizzera
 22 settembre
 19 marzo
 10 dicembre
-21 giugno
 14 settembre
 16 novembre
 16 gennaio
@@ -220,22 +229,6 @@ Svizzera
 29 gennaio
 29 gennaio
 29 gennaio
-20 settembre
-18 settembre
-26 febbraio
-23 giugno
-28 febbraio
-3 novembre
-7 gennaio
-27 gennaio
-16 novembre
-16 novembre
-
-4
-
-4
-
-Entrata in vigore
 
 1991
 1991
@@ -243,7 +236,6 @@ Entrata in vigore
 2004 A
 1998 A
 1991
-1994 A
 1994 A
 1989 F
 2002 A
@@ -264,16 +256,6 @@ Entrata in vigore
 1992
 1992
 1992
-2006 A
-1992
-1991
-2003 A
-2001 A
-1995 A
-1993 A
-1992
-1989 F
-1989 F
 
 1° novembre 1992
 1° novembre 1992
@@ -283,7 +265,6 @@ Entrata in vigore
 20 giugno
 1998
 1° novembre 1992
-22 settembre 1994
 15 dicembre 1994
 1° novembre 1992
 17 aprile
@@ -309,6 +290,33 @@ Entrata in vigore
 1° novembre 1992
 1° novembre 1992
 1° novembre 1992
+
+29 gennaio
+29 gennaio
+20 settembre
+18 settembre
+26 febbraio
+23 giugno
+28 febbraio
+3 novembre
+7 gennaio
+27 gennaio
+16 novembre
+
+1992
+1992
+2006 A
+1992
+1991
+2003 A
+2001 A
+1995 A
+1993 A
+1992
+1989 F
+
+1° novembre 1992
+1° novembre 1992
 21 dicembre 2006
 1° novembre 1992
 1° novembre 1992
@@ -321,43 +329,42 @@ Entrata in vigore
 1993
 1° novembre 1992
 1° novembre 1992
-1° novembre 1992
 
-Una versione del campo d’applicazione aggiornata è pubblicata sul sito Internet del
-DFAE (http://www.eda.admin.ch/eda/i/home/foreign/intagr/dabase.html).
-
-0.812.211
-
-Elaborazione d’una Farmacopea europea – Prot.
-
-Stati partecipanti
-
-Ratifica
-Adesione (A)
-Firmato senza riserva
-di ratificazione (F)
-
-Turchia
-Ungheria
-
-22 novembre
-9 giugno
+4
 
 Entrata in vigore
 
-1993 A
-1990 A
-
-23 febbraio
-10 settembre
-
-1994
-1999
+RU 1993 1046, 2004 721, 2007 27 e 2016 467.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (www.dfae.admin.ch/trattati).
 
 5
 
 0.812.211
 
+Sostanze terapeutiche. Materiale medico e di laboratorio
+
+Stati partecipanti
+
+Ratifica
+Adesione (A)
+Firma senza riserva
+di ratifica (Fi)
+
+Svizzera
+Turchia
+Ucraina
+
+16 novembre
+22 novembre
+
 6
 
-Sostanze terapeutiche
+Entrata in vigore
+
+1989 F
+1993 A
+
+1° novembre 1992
+23 febbraio
+1994
