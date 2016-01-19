@@ -4,8 +4,8 @@ sr: "0.812.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/1974/744_745_745"
 title: "Convention du 22 juillet 1964 relative à l'élaboration d'une Pharmacopée européenne"
 lang: "fr"
-version: "2010-04-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/744_745_745/20100421/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1974-744_745_745-20100421-fr-pdf-a.pdf"
+version: "2016-01-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/744_745_745/20160120/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1974-744_745_745-20160120-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,29 +20,29 @@ Approuvée par l’Assemblée fédérale le 17 décembre 19642
 Instrument de ratification déposé par la Suisse le 6 octobre 1965
 Entrée en vigueur pour la Suisse le 8 mai 19743
 
-(Etat le 21 avril 2010)
+(Etat le 20 janvier 2016)
 
 Les Gouvernements du Royaume de Belgique, de la République Française, de la
 République Fédérale d’Allemagne, de la République Italienne, du Grand-Duché de
-Luxembourg, du Royaume des Pays-Bas, de la Confédération Suisse et du Royaume-Uni de Grande-Bretagne et d’Irlande du Nord,
-Considérant que les Parties au Traité de Bruxelles du 17 mars 1948 tel qu’il a été
+Luxembourg, du Royaume des Pays-Bas, de la Confédération Suisse et du RoyaumeUni de Grande-Bretagne et d’Irlande du Nord,
+considérant que les Parties au Traité de Bruxelles du 17 mars 1948 tel qu’il a été
 amendé le 23 octobre 19544, se sont déclarées résolues à resserrer les liens sociaux
 qui les unissent et à associer leurs efforts par la voie de consultations directes et au
 sein des Institutions spécialisées, afin d’élever le niveau de vie de leurs peuples et de
 faire progresser d’une manière harmonieuse les activités nationales dans le domaine
 social;
-Considérant que les activités sociales régies par le Traité de Bruxelles et exercées
+considérant que les activités sociales régies par le Traité de Bruxelles et exercées
 jusqu’en 1959 sous les auspices de l’organisation du Traité de Bruxelles et de
-l’Union de l’Europe Occidentale se poursuivent actuellement dans le cadre du
-Conseil de l’Europe, en vertu de la décision prise le 21 octobre 1959 par le Conseil
-de l’Union de l’Europe Occidentale et de la Résolution (59) 23 adoptée le 16 novembre 1959 par le Comité des Ministres du Conseil de l’Europe;
-Considérant que la Confédération Suisse participe depuis le 6 mai 1964 aux activités
+l’Union de l’Europe Occidentale se poursuivent actuellement dans le cadre du Conseil de l’Europe, en vertu de la décision prise le 21 octobre 1959 par le Conseil de
+l’Union de l’Europe Occidentale et de la Résolution (59) 23 adoptée le 16 novembre
+1959 par le Comité des Ministres du Conseil de l’Europe;
+considérant que la Confédération Suisse participe depuis le 6 mai 1964 aux activités
 dans le domaine de la santé publique exercées conformément à la Résolution précitée;
-Considérant que le but du Conseil de l’Europe est de réaliser une union plus étroite
+considérant que le but du Conseil de l’Europe est de réaliser une union plus étroite
 entre ses Membres, afin notamment de favoriser le progrès économique et social par
 la conclusion d’accords et par l’adoption d’une action commune dans les domaines
 économique, social, culturel, scientifique, juridique et administratif;
-Considérant qu’ils se sont efforcés de favoriser, dans toute la mesure du possible, le
+considérant qu’ils se sont efforcés de favoriser, dans toute la mesure du possible, le
 progrès non seulement dans le domaine social mais aussi dans celui connexe de la
 santé publique, et qu’ils ont entrepris l’harmonisation de leurs législations nationales
 en application des dispositions précitées;
@@ -53,7 +53,7 @@ Voir aussi le Prot. du 16 nov. 1989 (RS 0.812.211).
 2
 RO 1974 744
 3
-La convention a été appliquée provisoirement dès le 1er mars 1966.
+La Conv. a été appliquée provisoirement dès le 1er mars 1966.
 4
 La Suisse n’est pas partie à ce traité.
 
@@ -63,17 +63,18 @@ La Suisse n’est pas partie à ce traité.
 
 Substances thérapeutiques. Matériel médical et de laboratoire
 
-Considérant que de telles mesures sont à présent plus que jamais nécessaires en ce
+considérant que de telles mesures sont à présent plus que jamais nécessaires en ce
 qui concerne la fabrication, la circulation et la distribution des médicaments en
 Europe;
-Convaincus qu’il est souhaitable et nécessaire d’harmoniser les spécifications des
+convaincus qu’il est souhaitable et nécessaire d’harmoniser les spécifications des
 substances médicamenteuses qui, en tant que telles ou sous forme de préparations
 pharmaceutiques, présentent un intérêt général et sont importantes pour les populations des pays européens;
-Convaincus par ailleurs qu’il est nécessaire d’arriver à une mise au point plus rapide
+convaincus par ailleurs qu’il est nécessaire d’arriver à une mise au point plus rapide
 des spécifications relatives aux substances médicamenteuses nouvelles qui apparaissent sur le marché en nombre toujours croissant;
-Estimant que le meilleur moyen d’atteindre cet objectif est l’établissement progressif
+estimant que le meilleur moyen d’atteindre cet objectif est l’établissement progressif
 d’une pharmacopée commune aux pays européens intéressés,
-Sont convenus de ce qui suit:
+sont convenus de ce qui suit:
+
 Art. 1
 
 Elaboration d’une Pharmacopée Européenne
@@ -82,8 +83,7 @@ Les Parties Contractantes s’engagent:
 (a) à élaborer progressivement une Pharmacopée qui sera commune aux pays
 intéressés et qui s’intitulera «Pharmacopée Européenne»;
 (b) à prendre les mesures nécessaires pour que les monographies qui seront arrêtées en vertu des dispositions des art. 6 et 7 de la présente Convention et qui
-constitueront la Pharmacopée Européenne, deviennent des normes officielles
-applicables sur leurs territoires respectifs5.
+constitueront la Pharmacopée Européenne5, deviennent des normes officielles applicables sur leurs territoires respectifs.
 Art. 2
 
 Organes chargés de l’élaboration de la Pharmacopée européenne
@@ -105,10 +105,11 @@ délégations nationales nommées par les Parties Contractantes.
 
 2
 
-La Pharmacopée européenne n’est pas publiée au RO; elle peut être consultée à
-Swissmedic, Institut suisse des produits thérapeutiques, Division pharmacopée
+La Pharmacopée européenne n’est pas publiée au RO. Elle peut être obtenue à l’OFCL,
+Vente des publications fédérales, 3003 Berne, aux conditions fixées par l’O du
+19 nov. 2014 sur les émoluments des publications (RS 172.041.11).
 
-Elaboration d’une Pharmacopée européenne
+Elaboration d’une Pharmacopée européenne. Conv.
 
 Art. 4
 
@@ -131,9 +132,7 @@ Composition de la Commission
 
 1. La Commission sera composée de délégations nationales nommées par les Parties
 Contractantes. Chaque délégation comprendra trois membres au plus, choisis pour
-leur compétence dans les questions traitées par la Commission. Chaque Partie
-Contractante pourra nommer un nombre égal de suppléants ayant des compétences
-similaires.
+leur compétence dans les questions traitées par la Commission. Chaque Partie Contractante pourra nommer un nombre égal de suppléants ayant des compétences similaires.
 2. La Commission établira son Règlement intérieur.
 3. La Commission élira son Président parmi ses membres, par vote secret. Le mandat du Président et les conditions de renouvellement de ce mandat seront réglés par
 le Règlement intérieur de la Commission, étant entendu que le mandat du premier
@@ -150,8 +149,7 @@ de la Commission consisteront:
 (c) A faire le nécessaire pour la préparation des monographies à inclure dans la
 Pharmacopée Européenne et à adopter ces monographies;
 (d) A recommander la fixation des délais dans lesquels ses décisions d’ordre
-technique relatives à la Pharmacopée Européenne devront être mises en
-application sur les territoires des Parties Contractantes.
+technique relatives à la Pharmacopée Européenne devront être mises en application sur les territoires des Parties Contractantes.
 
 3
 
@@ -209,7 +207,7 @@ Général du Conseil de l’Europe.
 
 4
 
-Elaboration d’une Pharmacopée européenne
+Elaboration d’une Pharmacopée européenne. Conv.
 
 0.812.21
 
@@ -293,9 +291,9 @@ certifiée conforme à chacun des Etats signataires et adhérents.
 
 0.812.21
 
-Elaboration d’une Pharmacopée européenne
+Elaboration d’une Pharmacopée européenne. Conv.
 
-Champ d’application le 21 avril 20106
+Champ d’application le 20 janvier 20166
 Etats parties
 
 Ratification
@@ -328,8 +326,11 @@ Malte
 Monténégro
 Norvège
 Pays-Bas
-Antilles néerlandaises
-Arubaa
+Aruba
+Curaçao
+Partie caraïbe (Bonaire, Sint
+Eustatius et Saba)
+Sint Maarten
 Pologne
 Portugal
 République tchèque
@@ -337,11 +338,6 @@ Roumanie
 Royaume-Uni
 Ile de Man
 Serbie
-Slovaquie
-Slovénie
-Suède
-Suisse
-Turquie
 
 20 décembre
 11 juillet
@@ -369,23 +365,7 @@ Turquie
 21 août
 3 février
 3 février
-24 décembre
-20 septembre
-21 avril
-19 mars
-23 juin
-4 décembre
-30 juin
-28 février
-3 novembre
-7 janvier
-6 février
-6 octobre
-22 novembre
-
-6
-
-Entrée en vigueur
+3 février
 
 1973
 1978 A
@@ -413,19 +393,7 @@ Entrée en vigueur
 1975 A
 1967
 1967
-1985
-2006 A
-1989 A
-1998 A
-2003 A
-1970
-1978
-2001 A
-1995 A
-1993 A
-1975 A
-1965
-1993 A
+1967
 
 8 mai
 12 octobre
@@ -453,19 +421,7 @@ Entrée en vigueur
 22 novembre
 8 mai
 8 mai
-1er janvier
-21 décembre
-22 juillet
-20 juin
-24 septembre
 8 mai
-3 juillet
-29 mai
-4 février
-8 avril
-7 mai
-8 mai
-23 février
 
 1974
 1978
@@ -493,7 +449,40 @@ Entrée en vigueur
 1975
 1974
 1974
-1986
+1974
+
+3 février
+3 février
+20 septembre
+21 avril
+19 mars
+23 juin
+4 décembre
+30 juin
+28 février
+
+1967
+1967
+2006 A
+1989 A
+1998 A
+2003 A
+1970
+1978
+2001 A
+
+8 mai
+8 mai
+21 décembre
+22 juillet
+20 juin
+24 septembre
+8 mai
+3 juillet
+29 mai
+
+1974
+1974
 2006
 1989
 1998
@@ -501,14 +490,15 @@ Entrée en vigueur
 1974
 1978
 2001
-1996
-1993
-1975
-1974
-1994
 
+6
+
+Entrée en vigueur
+
+RO 1974 745, 1979 1260, 1985 823, 1987 1223, 2004 719, 2006 4255, 2010 2199,
+2016 465.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.dfae.admin.ch/traites).
+(www.dfae.admin.ch/traites).
 
 7
 
@@ -523,27 +513,55 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
-Union européenne (UE)
+Slovaquie
+Slovénie
+Suède
+Suisse
+Turquie
+Ukraine
+Union européenne
 
+3 novembre
+7 janvier
+6 février
+6 octobre
+22 novembre
+17 décembre
 21 juin
 
 *
-a
 
 Entrée en vigueur
 
+1995 A
+1993 A
+1975 A
+1965
+1993 A
+2012 A
 1994 A
 
-22 septembre 1994
+4 février
+8 avril
+7 mai
+8 mai
+23 février
+18 mars
+22 septembre
+
+1996
+1993
+1975
+1974
+1994
+2013
+1994
 
 Déclaration, voir ci-après.
-Au 1er janv. 1986 l’île d’Aruba, qui faisait partie des Antilles néerlandaises, a acquis son
-autonomie interne au sein du Royaume des Pays-Bas. Ce changement n’affecte que le
-fonctionnement des relations constitutionnelles internes au sein du Royaume.
 
 Déclaration
 Danemark
-Le gouvernement danois déclare que jusqu’à décision ultérieure, la convention ne
+Le gouvernement danois déclare, que jusqu’à décision ultérieure, la convention ne
 s’appliquera pas aux îles Féroé.
 
 8

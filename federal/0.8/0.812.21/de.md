@@ -4,8 +4,8 @@ sr: "0.812.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/1974/744_745_745"
 title: "Übereinkommen vom 22. Juli 1964 über die Ausarbeitung einer Europäischen Pharmakopöe"
 lang: "de"
-version: "2010-04-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/744_745_745/20100421/de/pdf-a/fedlex-data-admin-ch-eli-cc-1974-744_745_745-20100421-de-pdf-a.pdf"
+version: "2016-01-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/744_745_745/20160120/de/pdf-a/fedlex-data-admin-ch-eli-cc-1974-744_745_745-20160120-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,34 +20,34 @@ Von der Bundesversammlung genehmigt am 17. Dezember 19643
 Schweizerische Ratifikationsurkunde hinterlegt am 6. Oktober 1965
 In Kraft getreten für die Schweiz am 8. Mai 19744
 
-(Stand am 21. April 2010)
+(Stand am 20. Januar 2016)
 
 Die Regierungen des Königreichs Belgien, der Französischen Republik,
 der Bundesrepublik Deutschland, der Italienischen Republik, des Grossherzogtums
-Luxemburg, des Königreichs der Niederlande, der Schweizerischen Eidgenossenschaft und des Vereinigten Königreichs Grossbritannien und Nordirland,
+Luxemburg, des Königreichs der Niederlande, der Schweizerischen
+Eidgenossenschaft und des Vereinigten Königreichs Grossbritannien und
+Nordirland,
 in der Erwägung, dass die Vertragsstaaten des Brüsseler Vertrages vom 17. März
 1948, abgeändert am 23. Oktober 19545, ihre Entschlossenheit bekundet haben, die
 sie vereinenden sozialen Bande zu festigen sowie gemeinsam jede Anstrengung zu
 unternehmen, um im Wege unmittelbarer Konsultationen sowie im Rahmen von
 Sonderorganisationen den Lebensstandard ihrer Völker zu heben und in ihren Staaten einen gegenseitig abgestimmten Fortschritt auf dem Gebiet der sozialen Tätigkeit
 zu erzielen;
-in der Erwägung, dass die vom Brüsseler Vertrag geregelte soziale Tätigkeit, die bis
-1959 im Rahmen der Organisation des Brüsseler Vertrages und der Westeuropäischen Union ausgeübt wurde, nunmehr im Rahmen des Europarates auf Grund eines
-am 21. Oktober 1959 vom Rat der Westeuropäischen Union gefassten Beschlusses
-sowie der am 16. November 1959 vom Ministerkomitee des Europarates angenommene Resolution (59) 23 weitergeführt wird;
+in der Erwägung, dass die vom Brüsseler Vertrag geregelte soziale Tätigkeit, die
+bis 1959 im Rahmen der Organisation des Brüsseler Vertrages und der Westeuropäischen Union ausgeübt wurde, nunmehr im Rahmen des Europarates auf
+Grund eines am 21. Oktober 1959 vom Rat der Westeuropäischen Union gefassten
+Beschlusses sowie der am 16. November 1959 vom Ministerkomitee des Europarates angenommene Resolution (59) 23 weitergeführt wird;
 in der Erwägung, dass die Schweizerische Eidgenossenschaft seit dem 6. Mai 1964
 an den auf Grund der genannten Resolution durchgeführten Arbeiten auf dem Gebiet
 des Gesundheitswesens teilnimmt;
-in der Erwägung, dass es das Ziel des Europarates ist, eine engere Verbindung
-zwischen seinen Mitgliedern herbeizuführen, um unter anderem durch den Abschluss von Übereinkünften und durch gemeinsames Vorgehen auf den Gebieten der
-Wirtschaft, der sozialen Fürsorge, der Kultur, der Wissenschaft, des Rechts und der
-Verwaltung den wirtschaftlichen und sozialen Fortschritt zu fördern;
 
+in der Erwägung, dass es das Ziel des Europarates ist, eine engere Verbindung
+zwischen seinen Mitgliedern herbeizuführen, um unter anderem durch den
 AS 1974 744; BBl 1964 II 825
 1
 Mit den deutschen Behörden gemeinsam erstellte Übersetzung. Der französische
-Originaltext findet sich unter der gleichen Nummer in der entsprechenden Ausgabe dieser
-Sammlung.
+Originaltext findet sich unter der gleichen Nummer in der entsprechenden Ausgabe
+dieser Sammlung.
 2
 Siehe auch die Änd. durch das Prot. vom 16. Nov. 1989, in Kraft getreten für die Schweiz
 am 1. Nov. 1992 (SR 0.812.211).
@@ -64,7 +64,11 @@ Die Schweiz ist diesem Vertrag nicht beigetreten.
 
 Therapeutische Substanzen. Medizinisches und Laboratoriumsmaterial
 
-in der Erwägung, dass sie bestrebt sind, den Fortschritt nicht nur auf sozialem Gebiet, sondern auch auf dem verwandten Gebiet der Volksgesundheit soweit als
+Abschluss von Übereinkünften und durch gemeinsames Vorgehen auf den Gebieten
+der Wirtschaft, der sozialen Fürsorge, der Kultur, der Wissenschaft, des Rechts und
+der Verwaltung den wirtschaftlichen und sozialen Fortschritt zu fördern;
+in der Erwägung, dass sie bestrebt sind, den Fortschritt nicht nur auf sozialem
+Gebiet, sondern auch auf dem verwandten Gebiet der Volksgesundheit soweit als
 möglich zu fördern, und dass sie sich anschicken, ihre Rechtsvorschriften auf Grund
 der genannten Bestimmungen aufeinander abzustimmen;
 in der Erwägung, dass für die Herstellung, den Handel und die Verteilung von
@@ -79,6 +83,7 @@ in der Annahme, dass dieses Ziel am besten durch die schrittweise Aufstellung ei
 den beteiligten europäischen Staaten gemeinsamen Pharmakopöe erreicht werden
 kann,
 sind wie folgt übereingekommen:
+
 Art. 1
 
 Ausarbeitung einer Europäischen Pharmakopöe
@@ -88,9 +93,9 @@ Die Vertragsparteien verpflichten sich,
 gemeinsam gelten und den Namen «Europäische Pharmakopöe» erhalten
 soll;
 (b) die notwendigen Massnahmen zu treffen, damit die auf Grund der Artikel 6
-und 7 angenommenen Monographien, welche die Europäische Pharmakopöe
-bilden werden, amtliche, innerhalb ihrer Hoheitsgebiete anwendbare Normen
-darstellen6
+und 7 angenommenen Monographien, welche die Europäische Pharmakopöe6 bilden werden, amtliche, innerhalb ihrer Hoheitsgebiete anwendbare
+Normen darstellen.
+
 Art. 2
 
 Mit der Ausarbeitung der Europäischen Pharmakopöe
@@ -98,24 +103,25 @@ beauftragte Organe
 
 Die Ausarbeitung der Europäischen Pharmakopöe wird von folgenden Organen
 besorgt:
-(a) das Komitee für das Gesundheitswesen, das auf Grund der in der Präambel
-erwähnten Resolution (59) 23 im Rahmen des Europarates tätig ist und im
-Folgenden als «Komitee für das Gesundheitswesen» bezeichnet wird;
-(b) die europäische Pharmakopöekommission, die zu diesem Zweck vom Komitee für das Gesundheitswesen geschaffen und im folgenden als «Kommission» bezeichnet wird.
 
 6
 
 2
 
-Die Europäische Pharmakopöe wird in der AS nicht veröffentlicht; sie kann bei der
-Abteilung Pharmakopöe der Swissmedic (Schweizerisches Heilmittelinstitut), eingesehen
-werden.
+Die Europäische Pharmakopöe wird in der AS nicht veröffentlicht. Sie kann beim BBL,
+Verkauf Bundespublikationen, 3003 Bern, zu den in der Gebührenverordnung Publikationen vom 19. Nov. 2014 (SR 172.041.11) vorgesehenen Bedingungen bezogen werden.
 
 Ausarbeitung einer Europäischen Pharmakopöe. Übereink.
 
-Art. 3
-
 0.812.21
+
+(a) das Komitee für das Gesundheitswesen, das auf Grund der in der Präambel
+erwähnten Resolution (59) 23 im Rahmen des Europarates tätig ist und im
+Folgenden als «Komitee für das Gesundheitswesen» bezeichnet wird;
+(b) die europäische Pharmakopöekommission, die zu diesem Zweck vom
+Komitee für das Gesundheitswesen geschaffen und im folgenden als
+«Kommission» bezeichnet wird.
+Art. 3
 
 Zusammensetzung des Komitees für das Gesundheitswesen
 
@@ -151,19 +157,21 @@ Art. 6
 Befugnisse der Kommission
 
 Vorbehaltlich des Artikels 4 hat die Kommission folgende Befugnisse:
-(a) sie bestimmt die allgemeinen Grundsätze, die bei der Ausarbeitung der Europäischen Pharmakopöe anzuwenden sind;
+(a) sie bestimmt die allgemeinen Grundsätze, die bei der Ausarbeitung der
+Europäischen Pharmakopöe anzuwenden sind;
+
+3
+
+0.812.21
+
+Therapeutische Substanzen. Medizinisches und Laboratoriumsmaterial
+
 (b) sie beschliesst über die hierzu geeigneten Untersuchungsmethoden;
 (c) sie veranlasst die Ausarbeitung der in die Europäische Pharmakopöe aufzunehmenden Monographien und nimmt diese an;
 (d) sie empfiehlt die Festsetzung der Fristen, innerhalb derer ihre Beschlüsse
 fachlicher Art, die sich auf die Europäische Pharmakopöe beziehen, in den
 Hoheitsgebieten der Vertragsstaaten durchzuführen sind.
-
-3
-
-0.812.21
 Art. 7
-
-Therapeutische Substanzen. Medizinisches und Laboratoriumsmaterial
 
 Beschlüsse der Kommission
 
@@ -201,16 +209,15 @@ Finanzen
 Massgabe des Absatzes 2 zu Lasten der Vertragsparteien.
 2. Bis zum Abschluss einer entsprechenden, von allen Vertragsstaaten genehmigten
 Sondervereinbarung gelten für die finanzielle Regelung der auf Grund dieses Übereinkommens durchgeführten Arbeiten die Bestimmungen für den Voranschlag des
-Teilabkommens für das Sozialwesen, soweit sich dieser Voranschlag auf Arbeiten
-bezieht, die unter die in der Präambel erwähnte Resolution (59) 23 fallen.
-
 4
 
 Ausarbeitung einer Europäischen Pharmakopöe. Übereink.
 
-Art. 11
-
 0.812.21
+
+Teilabkommens für das Sozialwesen, soweit sich dieser Voranschlag auf Arbeiten
+bezieht, die unter die in der Präambel erwähnte Resolution (59) 23 fallen.
+Art. 11
 
 Inkrafttreten
 
@@ -274,8 +281,9 @@ Art. 17
 
 Vorläufige Anwendung
 
-Um jegliche Verzögerung in der Durchführung dieses Übereinkommens zu vermeiden, kommen die Unterzeichnerstaaten überein, es bis zu seinem Inkrafttreten nach
-Artikel 11 vom Tag der Unterzeichnung an in Übereinstimmung mit ihren verfassungsmässigen Vorschriften vorläufig anzuwenden.
+Um jegliche Verzögerung in der Durchführung dieses Übereinkommens zu vermeiden, kommen die Unterzeichnerstaaten überein, es bis zu seinem Inkrafttreten
+nach Artikel 11 vom Tag der Unterzeichnung an in Übereinstimmung mit ihren
+verfassungsmässigen Vorschriften vorläufig anzuwenden.
 Zu Urkund dessen haben die hierzu gehörig befugten Unterzeichneten dieses Übereinkommen unterschrieben.
 Geschehen zu Strassburg, am 22. Juli 1964, in englischer und französischer Sprache,
 wobei jeder Wortlaut gleichermassen verbindlich ist, in einer einzigen Urschrift, die
@@ -284,13 +292,19 @@ im Archiv des Europarates hinterlegt wird. Der Generalsekretär des Europarates
 beglaubigte Abschriften.
 (Es folgen die Unterschriften)
 
+Geltungsbereich am 20. Januar 20167
+
+7
+
 6
+
+AS 1974 744, 1979 1260, 1985 823, 1987 1223, 2004 719, 2006 4255, 2010 2199 und
+2016 465. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 0.812.21
 
 Ausarbeitung einer Europäischen Pharmakopöe. Übereink.
 
-Geltungsbereich am 21. April 20107
 Vertragsstaaten
 
 Ratifikation
@@ -305,7 +319,7 @@ Bulgarien
 Dänemark*
 Deutschland
 Estland
-Europäische Union (EU)
+Europäische Union
 Finnland
 Frankreich
 Griechenland
@@ -320,8 +334,11 @@ Malta
 Mazedonien
 Montenegro
 Niederlande
-Arubaa
-Niederländische Antillen
+Aruba
+Curaçao
+Karibische Gebiete (Bonaire,
+Sint Eustatius und Saba)
+Sint Maarten
 Norwegen
 Österreich
 Polen
@@ -333,9 +350,6 @@ Serbien
 Slowakei
 Slowenien
 Spanien
-Tschechische Republik
-Türkei
-Ungarn
 
 26. Juni
 1969
@@ -350,7 +364,7 @@ Ungarn
 1994 B
 3. Juni
 1982 B
-14. April
+20. April
 1971
 6. Juni
 1984 B
@@ -375,34 +389,10 @@ Ungarn
 2006 N
 3. Februar
 1967
-24. Dezember 1985
 3. Februar
 1967
-21. August
-1975 B
-11. Juli
-1978 B
-20. September 2006 B
-21. April
-1989 B
-23. Juni
-2003 B
-6. Februar
-1975 B
-6. Oktober
-1965
-28. Februar
-2001 B
-3. November 1995 B
-7. Januar
-1993 B
-7. Mai
-1987 B
-19. März
-1998 B
-22. November 1993 B
-9. Juni
-1999 B
+3. Februar
+1967
 
 8. Mai
 1974
@@ -439,8 +429,38 @@ Ungarn
 2006
 8. Mai
 1974
-1. Januar
-1986
+8. Mai
+1974
+8. Mai
+1974
+
+3. Februar
+1967
+3. Februar
+1967
+21. August
+1975 B
+11. Juli
+1978 B
+20. September 2006 B
+21. April
+1989 B
+23. Juni
+2003 B
+6. Februar
+1975 B
+6. Oktober
+1965
+28. Februar
+2001 B
+3. November 1995 B
+7. Januar
+1993 B
+7. Mai
+1987 B
+
+8. Mai
+1974
 8. Mai
 1974
 22. November 1975
@@ -462,16 +482,6 @@ Ungarn
 1993
 8. August
 1987
-20. Juni
-1998
-23. Februar
-1994
-10. September 1999
-
-7
-
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/vertraege).
 
 7
 
@@ -487,31 +497,43 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Tschechische Republik
+Türkei
+Ukraine
+Ungarn
 Vereinigtes Königreich
 Insel Man
 Zypern
 
+19. März
+1998 B
+22. November 1993 B
+17. Dezember 2012 B
+9. Juni
+1999 B
 4. Dezember 1970
 30. Juni
 1978
 7. Dezember 1976 B
 
+20. Juni
+1998
+23. Februar
+1994
+18. März
+2013
+10. September 1999
 8. Mai
-3. Juli
-8. März
-
-*
-a
-
 1974
+3. Juli
 1978
+8. März
 1977
 
-Erklärungen siehe hiernach.
-Am 1. Januar 1986 erhielt die Insel Aruba, die ein Teil der Niederländischen Antillen war,
+* Erklärungen siehe hiernach.
+a Am 1. Januar 1986 erhielt die Insel Aruba, die ein Teil der Niederländischen Antillen war,
 die innere Autonomie innerhalb des Königreichs der Niederlande. Diese Änderung betrifft
-nur die internen verfassungsrechtlichen Beziehungen innerhalb des Königreichs der
-Niederlande.
+nur die internen verfassungsrechtlichen Beziehungen innerhalb des Königreichs der Niederlande.
 
 Erklärungen
 Dänemark
