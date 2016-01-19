@@ -4,8 +4,8 @@ sr: "0.812.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/1974/744_745_745"
 title: "Convenzione del 22 luglio 1964 concernente l'elaborazione d'una Farmacopea europea"
 lang: "it"
-version: "2010-04-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/744_745_745/20100421/it/pdf-a/fedlex-data-admin-ch-eli-cc-1974-744_745_745-20100421-it-pdf-a.pdf"
+version: "2016-01-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/744_745_745/20160120/it/pdf-a/fedlex-data-admin-ch-eli-cc-1974-744_745_745-20160120-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,11 +20,12 @@ Approvata dall’Assemblea federale il 17 dicembre 19643
 Ratificata dalla Svizzera con strumento depositato il 6 ottobre 1965
 Entrata in vigore per la Svizzera l’8 maggio 19744
 
-(Stato 21 aprile 2010)
+(Stato 20 gennaio 2016)
 
-I Governi del Regno del Belgio, della Repubblica Francese, della Repubblica Federale di Germania, della Repubblica Italiana, del Gran Ducato del Lussemburgo, del
-Regno dei Paesi Bassi, della Confederazione Svizzera, del Regno Unito di Gran
-Bretagna e d’Irlanda del Nord,
+I Governi del Regno del Belgio, della Repubblica Francese, della Repubblica
+Federale di Germania, della Repubblica Italiana, del Gran Ducato del
+Lussemburgo, del Regno dei Paesi Bassi, della Confederazione Svizzera, del Regno
+Unito di Gran Bretagna e d’Irlanda del Nord,
 considerato che le Parti al Trattato di Bruxelles del 17 marzo 1948, emendato il
 23 ottobre 19545, si sono dichiarate pronte a rafforzare i vincoli sociali che già le
 legano nonché ad unire i loro sforzi, mediante consultazioni dirette nelle istituzioni
@@ -43,12 +44,11 @@ culturale, scientifico, giuridico ed amministrativo;
 considerato che essi stessi si son sforzati d’agevolare al possibile il progresso non
 solo nel campo sociale ma anche nel campo affine della sanità pubblica e che conseguentemente hanno impreso ad armonizzare le loro pertinenti legislazioni;
 considerato che tutte queste misure appaiono oggi più che mai necessarie per quanto
-concerne la fabbricazione, la circolazione e la distribuzione dei medicinali in
-Europa;
+concerne la fabbricazione, la circolazione e la distribuzione dei medicinali in Europa;
+
 RU 1974 745; FF 1964 2033
 1
-Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
-presente Raccolta.
+Dal testo originale francese.
 2
 Vedi anche il Prot. del 16 nov. 1989 (RS 0.812.211).
 3
@@ -62,7 +62,7 @@ La Svizzera non partecipa a questo trattato.
 
 0.812.21
 
-Sostanze terapeutiche
+Sostanze terapeutiche. Materiale medico e di laboratorio
 
 persuasi che è auspicabile, anzi indispensabile, conseguire la concordanza nelle
 specificazioni delle sostanze medicamentose che, come tali o come preparati farmaceutici, presentano un interesse generale e sono importanti per le popolazioni dei
@@ -73,6 +73,7 @@ crescente;
 sicuri che la miglior via per raggiungere quest’obiettivo è l’elaborazione progressiva
 d’una farmacopea comune ai Paesi europei interessati;
 hanno convenuto quanto segue:
+
 Art. 1
 
 Elaborazione d’una Farmacopea europea
@@ -81,8 +82,8 @@ Le Parti si obbligano:
 (a) ad elaborare progressivamente una Farmacopea comune ai Paesi interessati,
 da intitolare «Farmacopea europea»;
 (b) a provvedere affinché le monografie, redatte giusta gli articoli 6 e 7 della
-presente convenzione e costituenti assieme la Farmacopea europea, abbiano
-a divenire norme ufficiali applicabili sui loro rispettivi territori6.
+presente convenzione e costituenti assieme la Farmacopea europea6, abbiano
+a divenire norme ufficiali applicabili sui loro rispettivi territori.
 Art. 2
 
 Organi della Farmacopea europea
@@ -104,20 +105,22 @@ Competenze del Comitato di sanità
 
 1. Il Comitato di sanità assumerà la vigilanza generale sull’operato della Commissione, la quale pertanto dovrà presentargli un rapporto su ciascuna delle proprie
 sessioni.
-2. Ogni decisione commissionale non tecnica né procedurale dovrà essere approvata
-dal Comitato di sanità, il quale, ove non l’approvasse, del tutto o in parte, la rinvierà
-per riesame alla Commissione.
+
 6
 
 2
 
-La Farmacopea europea non é pubblicata nella RU. Può essere consultata a Swissmedic,
-Istituto svizzero dei prodotti terapeutici, Divisione farmacopea.
+La Farmacopea europea non é pubblicata nella RU. Può essere ottenuta presso l’UFCL,
+Vendita di pubblicazioni federali, 3003 Berna, alle condizioni previste dall’O del
+19 nov. 2014 sugli emolumenti per le pubblicazioni (RS 172.041.11).
 
-Elaborazione d’una Farmacopea europea – Conv.
+Elaborazione d’una Farmacopea europea. Conv.
 
 0.812.21
 
+2. Ogni decisione commissionale non tecnica né procedurale dovrà essere approvata
+dal Comitato di sanità, il quale, ove non l’approvasse, del tutto o in parte, la rinvierà
+per riesame alla Commissione.
 3. Il Comitato di sanità, fondandosi sulle raccomandazioni commissionali di cui
 all’articolo 6 (d), stabilirà i termini per la messa in vigore, sui territori delle Parti,
 delle decisioni tecniche concernenti la Farmacopea europea.
@@ -154,7 +157,13 @@ monografie (art. 6), la Commissione deciderà all’unanimità dei votanti, purc
 questi rappresentino la maggioranza semplice delle delegazioni con diritto di voto.
 3. Le altre decisioni della Commissione saranno prese alla maggioranza dei due
 terzi dei votanti, purché questi rappresentino la maggioranza semplice delle delegazioni con diritto di voto.
+
+3
+
+0.812.21
 Art. 8
+
+Sostanze terapeutiche. Materiale medico e di laboratorio
 
 Sede ed adunanze della Commissione
 
@@ -163,12 +172,6 @@ Sede ed adunanze della Commissione
 almeno due volte l’anno.
 3. Delibererà a porte chiuse impiegando l’una o l’altra delle lingue ufficiali del
 Consiglio d’Europa.
-3
-
-0.812.21
-
-Sostanze terapeutiche
-
 4. Il Comitato di sanità potrà delegare un osservatore alle sessioni della Commissione.
 Art. 9
 
@@ -211,17 +214,17 @@ aderire alla Convenzione.
 2. Esso, sei anni dopo l’entrata in vigore, potrà parimente invitare, nei modi che
 riterrà adeguati, altri Stati europei non membri del Consiglio d’Europa ad aderire
 alla convenzione.
-3. L’adesione si effettuerà mediante il deposito, presso il Segretario generale del
-Consiglio d’Europa, di uno strumento d’adesione, che esplicherà i suoi effetti tre
-mesi dopo.
 
 4
 
-Elaborazione d’una Farmacopea europea – Conv.
-
-Art. 13
+Elaborazione d’una Farmacopea europea. Conv.
 
 0.812.21
+
+3. L’adesione si effettuerà mediante il deposito, presso il Segretario generale del
+Consiglio d’Europa, di uno strumento d’adesione, che esplicherà i suoi effetti tre
+mesi dopo.
+Art. 13
 
 Applicazione territoriale
 
@@ -266,15 +269,14 @@ Applicazione provvisoria
 
 Nell’attesa dell’entrata in vigore della convenzione conformemente all’articolo 11,
 gli Stati firmatari, per evitare ogni ritardo d’attuazione, convengono di applicarla, a
-titolo provvisorio, giusta le loro norme costituzionali, già a contare dal momento
-della firma.
-
 5
 
 0.812.21
 
-Sostanze terapeutiche
+Sostanze terapeutiche. Materiale medico e di laboratorio
 
+titolo provvisorio, giusta le loro norme costituzionali, già a contare dal momento
+della firma.
 In fede di che, i sottoscritti, debitamente autorizzati, hanno firmato la presente convenzione.
 Fatto a Strasburgo, il 22 luglio 1964, in francese ed inglese, i due testi facendo
 ugualmente fede, e in un solo esemplare da depositare negli archivi del Consiglio
@@ -285,9 +287,9 @@ d’Europa. Il Segretario generale del Consiglio d’Europa ne trasmetterà copi
 
 0.812.21
 
-Elaborazione d’una Farmacopea europea – Conv.
+Elaborazione d’una Farmacopea europea. Conv.
 
-Campo d’applicazione il 21 aprile 20107
+Campo d’applicazione il 20 gennaio 20167
 Stati partecipanti
 
 Ratifica
@@ -299,6 +301,7 @@ Austria
 Belgio
 Bosnia e Erzegovina
 Bulgaria
+Ceca, Repubblica
 Cipro
 Croazia
 Danimarca*
@@ -318,31 +321,31 @@ Malta
 Montenegro
 Norvegia
 Paesi Bassi
-Antille olandesi
-Arubaa
+Aruba
+Curaçao
+Parte caraibica (Bonaire,
+Sant’Eustachio e Saba)
+Sint Maarten
 Polonia
 Portogallo
 Regno Unito
 Isola di Man
-Repubblica Ceca
 Romania
 Serbia
 Slovacchia
 Slovenia
-Spagna
-Svezia
-Svizzera
 
 11 luglio
 26 giugno
 29 dicembre
 22 settembre
+19 marzo
 7 dicembre
 14 settembre
 18 aprile
 16 gennaio
 3 giugno
-14 aprile
+20 aprile
 20 dicembre
 6 giugno
 16 maggio
@@ -357,28 +360,13 @@ Svizzera
 21 agosto
 3 febbraio
 3 febbraio
-24 dicembre
-20 settembre
-21 aprile
-4 dicembre
-30 giugno
-19 marzo
-23 giugno
-28 febbraio
-3 novembre
-7 gennaio
-7 maggio
-6 febbraio
-6 ottobre
-
-7
-
-Entrata in vigore
+3 febbraio
 
 1978 A
 1969
 1994 A
 2004 A
+1998 A
 1976 A
 1994 A
 1975 A
@@ -399,24 +387,13 @@ Entrata in vigore
 1975 A
 1967
 1967
-1985
-2006 A
-1989 A
-1970
-1978
-1998 A
-2003 A
-2001 A
-1995 A
-1993 A
-1987 A
-1975 A
-1965
+1967
 
 12 ottobre
 8 maggio
 30 marzo
 23 dicembre
+20 giugno
 8 marzo
 15 dicembre
 19 luglio
@@ -437,24 +414,13 @@ Entrata in vigore
 22 novembre
 8 maggio
 8 maggio
-1° gennaio
-21 dicembre
-22 luglio
-8 maggio
-3 luglio
-20 giugno
-24 settembre
-29 maggio
-4 febbraio
-8 aprile
-8 agosto
-7 maggio
 8 maggio
 
 1978
 1974
 1995
 2004
+1998
 1977
 1994
 1975
@@ -475,28 +441,66 @@ Entrata in vigore
 1975
 1974
 1974
-1986
+1974
+
+3 febbraio
+3 febbraio
+20 settembre
+21 aprile
+4 dicembre
+30 giugno
+23 giugno
+28 febbraio
+3 novembre
+7 gennaio
+
+1967
+1967
+2006 A
+1989 A
+1970
+1978
+2003 A
+2001 A
+1995 A
+1993 A
+
+8 maggio
+8 maggio
+21 dicembre
+22 luglio
+8 maggio
+3 luglio
+24 settembre
+29 maggio
+4 febbraio
+8 aprile
+
+1974
+1974
 2006
 1989
 1974
 1978
-1998
 2003
 2001
 1996
 1993
-1987
-1975
-1974
 
+7
+
+Entrata in vigore
+
+RU 1974 745, 1979 1260, 1985 823, 1987 1223, 2004 719, 2006 4255, 2010 2199 e 2016
+465.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (http://www.dfae.admin.ch/trattati).
+DFAE (www.dfae.admin.ch/trattati).
 
 7
 
 0.812.21
 
-Sostanze terapeutiche
+Sostanze terapeutiche. Materiale medico e di laboratorio
 
 Stati partecipanti
 
@@ -505,39 +509,53 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Spagna
+Svezia
+Svizzera
 Turchia
+Ucraina
 Ungheria
-Unione europea (CE/UE/CEE)
+Unione europea
 
+7 maggio
+6 febbraio
+6 ottobre
 22 novembre
+17 dicembre
 9 settembre
 21 giugno
 
-*
-a
-
 Entrata in vigore
 
+1987 A
+1975 A
+1965
 1993 A
+2012 A
 1999 A
 1994 A
 
+8 agosto
+7 maggio
+8 maggio
 23 febbraio
+18 marzo
 10 settembre
 22 settembre
 
+1987
+1975
+1974
 1994
+2013
 1999
 1994
 
-Dichiarazione, vedi qui appresso.
-Il 1° gen. 1986 l’isola di Aruba, che faceva parte delle Antille olandesi, ha ottenuto
-l’autonomia interna in seno al Regno dei Paesi Bassi. Questo cambiamento ha effetti
-unicamente sulle relazioni di diritto costituzionale interne al Regno.
+* Dichiarazione, vedi qui appresso.
 
 Dichiarazione
 Danimarca
 Il Governo danese dichiara che, fino a decisione ulteriore, la convenzione non si
-applica alle Isole Faeröer.
+applica alle Isole Färöer.
 
 8
