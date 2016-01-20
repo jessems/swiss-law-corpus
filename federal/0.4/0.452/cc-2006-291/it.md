@@ -4,8 +4,8 @@ sr: "0.452"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/291"
 title: "Convenzione europea del 6 novembre 2003 sulla protezione degli animali nel trasporto internazionale (riveduta)"
 lang: "it"
-version: "2010-09-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/291/20100913/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-291-20100913-it-pdf-a.pdf"
+version: "2016-01-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/291/20160121/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-291-20160121-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvata dall’Assemblea federale il 18 marzo 20052
 Strumento di ratifica depositato dalla Svizzera il 23 settembre 2005
 Entrata in vigore per la Svizzera il 24 marzo 2006
 
-(Stato 13 settembre 2010)
+(Stato 21 gennaio 2016)
 
 Preambolo
 Gli Stati membri del Consiglio d’Europa, firmatari della presente Convenzione,
@@ -45,8 +45,7 @@ hanno convenuto quanto segue:
 
 RU 2006 1857; FF 2004 3497
 1
-Il testo originale francese è pubblicato sotto lo stesso numero nell'ediz. franc. della
-presente Raccolta.
+Dal testo originale francese.
 2
 RU 2006 1855
 
@@ -888,7 +887,7 @@ Convenzione del 13 dicembre 1968 non divenisse effettiva all’entrata in vigore
 presente Convenzione, uno Stato contraente o la Comunità europea può dichiarare,
 3
 
-RU 1970 1211, 1990 97 art. 1-3
+RU 1970 1211, 1990 97 art. 1–3
 
 17
 
@@ -987,11 +986,13 @@ Convenzione.
 
 Protezione della natura e del paesaggio
 
-Campo d'applicazione il 13 settembre 20105
+Campo d’applicazione il 21 gennaio 20165
 Stati partecipanti
 
 Ratifica
 
+Bulgaria
+Cipro
 Estonia
 Germania
 Grecia
@@ -999,9 +1000,12 @@ Lussemburgo*
 Norvegia*
 Paesi Bassi*
 Romania
+Slovenia
 Svezia*
-Svizzera
+Svizzera*
 
+2 febbraio
+10 maggio
 16 maggio
 8 febbraio
 13 settembre
@@ -1009,11 +1013,14 @@ Svizzera
 2 marzo
 7 febbraio
 17 luglio
+12 maggio
 6 novembre
 23 settembre
 
 Entrata in vigore
 
+2006
+2010
 2008
 2007
 2005
@@ -1021,9 +1028,12 @@ Entrata in vigore
 2004
 2008
 2006
+2014
 2003
 2005
 
+3 agosto
+11 novembre
 17 novembre
 9 agosto
 14 marzo
@@ -1031,9 +1041,12 @@ Entrata in vigore
 14 marzo
 8 agosto
 18 gennaio
+13 novembre
 14 marzo
 24 marzo
 
+2006
+2010
 2008
 2007
 2006
@@ -1041,19 +1054,20 @@ Entrata in vigore
 2006
 2008
 2007
+2014
 2006
 2006
 
-*
-
-Riserve e dichiarazioni.
-Le riserve e dichiarazioni non sono pubblicate nella RU. I testi francesi e inglesi si
-possono consultare sul sito Internet del Consiglio d’Europa http://conventions.coe.int od
-ottenere alla Direzione del diritto internazionale pubblico (DDIP), Sezione trattati
+* Riserve e dichiarazioni.
+Le riserve e dichiarazioni non sono pubblicate nella RU. Il testo, in francese e inglese, può
+essere consultato sul sito Internet del Consiglio d’Europa: http://conventions.coe.int oppure
+ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati
 internazionali, 3003 Berna.
 
 5
 
-RU 2006 1877 e 2010 4059. Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del DFAE (http://www.dfae.admin.ch/trattati).
-
 20
+
+RU 2006 1857, 2010 4059 e 2016 419.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (www.dfae.admin.ch/trattati).
