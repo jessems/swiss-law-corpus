@@ -4,8 +4,8 @@ sr: "0.810.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/20"
 title: "Zusatzprotokoll vom 12. Januar 1998 zum Übereinkommen zum Schutz der Menschenrechte und der Menschenwürde im Hinblick auf die Anwendung von Biologie und Medizin über das Verbot des Klonens von menschlichen Lebewesen (Zusatzprotokoll über das Verbot des Klonens menschlicher Lebewesen)"
 lang: "de"
-version: "2012-05-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/20/20120522/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-20-20120522-de-pdf-a.pdf"
+version: "2016-01-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/20/20160121/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-20-20160121-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -25,7 +25,7 @@ Von der Bundesversammlung genehmigt am 20. März 20082
 Ratifikationsurkunde von der Schweiz hinterlegt am 24. Juli 2008
 In Kraft getreten für die Schweiz am 1. November 2008
 
-(Stand am 22. Mai 2012)
+(Stand am 21. Januar 2016)
 
 Die Mitgliedstaaten des Europarats, die anderen Staaten und die Europäische
 Gemeinschaft, die dieses Zusatzprotokoll zu dem Übereinkommen zum Schutz der
@@ -46,7 +46,7 @@ in Anbetracht der ernsten Schwierigkeiten medizinischer, psychologischer und
 sozialer Art, die eine solche bewusste biomedizinische Praxis für alle Beteiligten mit
 sich bringen könnte,
 
-AS 2009 83
+AS 2009 83; BBl 2002 271
 1
 Der französische Originaltext findet sich unter der gleichen Nummer in der entsprechenden Ausgabe dieser Sammlung.
 2
@@ -61,6 +61,7 @@ Medizin und Menschenwürde
 in Anbetracht des zwecks des Übereinkommens über Menschenrechte und Biomedizin3, insbesondere des Grundsatzes in Artikel 1, der den Schutz der Würde und
 der Identität aller menschlichen Lebewesen zum Ziel hat,
 sind wie folgt übereingekommen:
+
 Art. 1
 (1) Verboten ist jede Intervention, die darauf gerichtet ist, ein menschliches Lebewesen zu erzeugen, das mit einem anderen lebenden oder toten menschlichen Lebewesen genetisch identisch ist.
 (2) Im Sinne dieses Artikels bedeutet der Ausdruck «menschliches Lebewesen, das
@@ -81,7 +82,6 @@ mindestens vier Mitgliedstaaten des Europarats, nach Artikel 4 ihre Zustimmung
 ausgedrückt haben, durch das Protokoll gebunden zu sein.
 (2) Für jeden Unterzeichner, der später seine Zustimmung ausdrückt, durch das
 Protokoll gebunden zu sein, tritt es am ersten Tag des Monats in Kraft, der auf einen
-Zeitabschnitt von drei Monaten nach Hinterlegung der Ratifikations-, Annahmeoder Genehmigungsurkunde folgt.
 3
 
 2
@@ -92,6 +92,7 @@ Zusatzprotokoll über das Verbot des Klonens menschlicher Lebewesen
 
 0.810.21
 
+Zeitabschnitt von drei Monaten nach Hinterlegung der Ratifikations-, Annahmeoder Genehmigungsurkunde folgt.
 Art. 6
 (1) Nach Inkrafttreten dieses Protokolls kann jeder Staat, welcher dem Übereinkommen beigetreten ist, auch diesem Protokoll beitreten.
 (2) Der Beitritt erfolgt durch Hinterlegung einer Beitrittsurkunde beim Generalsekretär des Europarats und wird am ersten Tag des Monats wirksam, der auf einen
@@ -128,20 +129,20 @@ Archiv des Europarats hinterlegt wird. Der Generalsekretär des Europarats über
 Erarbeitung dieses Protokolls teilgenommen haben, jedem zum Beitritt zu dem
 Übereinkommen eingeladenen Staat und der Europäischen Gemeinschaft beglaubigte Abschriften.
 (Es folgen die Unterschriften)
-
 3
 
 0.810.21
 
 Medizin und Menschenwürde
 
-Geltungsbereich am 22. Mai 20124
+Geltungsbereich am 21. Januar 20164
 Vertragsstaaten
 
 Ratifikation
 
 Inkrafttreten
 
+Bosnien und Herzegowina
 Bulgarien
 Estland
 Finnland
@@ -154,6 +155,7 @@ Litauen
 Mazedonien
 Moldau
 Montenegro
+Norwegen
 Portugal
 Rumänien
 Schweiz
@@ -164,6 +166,8 @@ Tschechische Republik
 Ungarn
 Zypern
 
+4. Juni
+2015
 30. Oktober
 2006
 8. Februar
@@ -181,6 +185,8 @@ Zypern
 3. September 2009
 26. November 2002
 8. Dezember 2010
+26. Mai
+2015
 13. August
 2001
 24. April
@@ -199,6 +205,8 @@ Zypern
 20. März
 2002
 
+1. Oktober
+2015
 1. Februar
 2007
 1. Juni
@@ -223,6 +231,7 @@ Zypern
 2003
 1. April
 2011
+1. September 2015
 1. Dezember 2001
 1. August
 2001
@@ -244,5 +253,5 @@ Zypern
 
 4
 
-AS 2009 83 und 2012 3225. Eine aktualisierte Fassung des Geltungsbereiches findet sich
-auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
+AS 2009 83, 2012 3225 und 2016 461. Eine aktualisierte Fassung des Geltungsbereiches
+findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).

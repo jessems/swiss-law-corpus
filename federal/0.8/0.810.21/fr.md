@@ -4,8 +4,8 @@ sr: "0.810.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/20"
 title: "Protocole additionnel du 12 janvier 1998 à la Convention pour la protection des Droits de l'Homme et de la dignité de l'être humain à l'égard des applications de la biologie et de la médecine, portant interdiction du clonage d'êtres humains (Protocole additionnel portant interdiction du clonage d'êtres humains)"
 lang: "fr"
-version: "2012-05-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/20/20120522/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-20-20120522-fr-pdf-a.pdf"
+version: "2016-01-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/20/20160121/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-20-20160121-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -23,7 +23,7 @@ Approuvé par l’Assemblée fédérale le 20 mars 20081
 Instrument de ratification déposé par la Suisse le 24 juillet 2008
 Entré en vigueur pour la Suisse le 1er novembre 2008
 
-(Etat le 22 mai 2012)
+(Etat le 21 janvier 2016)
 
 Les Etats membres du Conseil de l’Europe, les autres Etats et la Communauté
 européenne, signataires du présent Protocole additionnel à la Convention pour la
@@ -47,7 +47,7 @@ en particulier le principe énoncé à l’art. 1 visant à protéger l’être 
 dignité et son identité,
 sont convenus de ce qui suit:
 
-RO 2009 83
+RO 2009 83; FF 2002 271
 1
 RO 2009 81
 2
@@ -85,15 +85,14 @@ par le Protocole, celui-ci entrera en vigueur le premier jour du mois qui suit
 l’expiration d’une période de trois mois après la date du dépôt de l’instrument de
 ratification, d’acceptation ou d’approbation.
 Art. 6
-(1) Après l’entrée en vigueur du présent Protocole, tout Etat qui a adhéré à la
-Convention pourra adhérer également au présent Protocole.
+(1) Après l’entrée en vigueur du présent Protocole, tout Etat qui a adhéré à la Convention pourra adhérer également au présent Protocole.
 (2) L’adhésion s’effectuera par le dépôt, près le Secrétaire Général du Conseil de
 l’Europe, d’un instrument d’adhésion qui prendra effet le premier jour du mois qui
 suit l’expiration d’une période de trois mois après la date de son dépôt.
 
 2
 
-Interdiction du clonage d’êtres humains. Prot. add.
+Prot. add. portant interdiction du clonage d’êtres humains
 
 0.810.21
 
@@ -104,9 +103,8 @@ une notification au Secrétaire Général du Conseil de l’Europe.
 période de trois mois après la date de réception de la notification par le Secrétaire
 Général.
 Art. 8
-Le Secrétaire Général du Conseil de l’Europe notifiera aux Etats membres du
-Conseil de l’Europe, à la Communauté européenne, à tout Signataire, à toute Partie
-et à tout autre Etat qui a été invité à adhérer à la Convention:
+Le Secrétaire Général du Conseil de l’Europe notifiera aux Etats membres du Conseil de l’Europe, à la Communauté européenne, à tout Signataire, à toute Partie et à
+tout autre Etat qui a été invité à adhérer à la Convention:
 a)
 
 toute signature;
@@ -141,11 +139,12 @@ non membres qui ont participé à l’élaboration du présent Protocole, à tou
 
 Médecine et dignité de l’être humain
 
-Champ d’application le 22 mai 20123
+Champ d’application le 21 janvier 20163
 Etats parties
 
 Ratification
 
+Bosnie et Herzégovine
 Bulgarie
 Chypre
 Croatie
@@ -161,6 +160,7 @@ Lituanie
 Macédoine
 Monténégro
 Moldova
+Norvège
 Portugal
 République tchèque
 Roumanie
@@ -168,6 +168,7 @@ Slovaquie
 Slovénie
 Suisse
 
+4 juin
 30 octobre
 20 mars
 28 novembre
@@ -183,6 +184,7 @@ Suisse
 3 septembre
 8 décembre
 26 novembre
+26 mai
 13 août
 22 juin
 24 avril
@@ -196,6 +198,7 @@ Suisse
 
 Entrée en vigueur
 
+2015
 2006
 2002
 2003
@@ -211,6 +214,7 @@ Entrée en vigueur
 2009
 2010
 2002
+2015
 2001
 2001
 2001
@@ -218,6 +222,7 @@ Entrée en vigueur
 1998
 2008
 
+1er octobre
 1er février
 1er juillet
 1er mars
@@ -233,6 +238,7 @@ Entrée en vigueur
 1er janvier
 1er avril
 1er mars
+1er septembre
 1er décembre
 1er octobre
 1er août
@@ -240,6 +246,7 @@ Entrée en vigueur
 1er mars
 1er novembre
 
+2015
 2007
 2002
 2004
@@ -255,6 +262,7 @@ Entrée en vigueur
 2010
 2011
 2003
+2015
 2001
 2001
 2001
@@ -262,5 +270,6 @@ Entrée en vigueur
 2001
 2008
 
-RO 2009 83 et 2012 3225. Une version du champ d’application mise à jour est publiée sur
-le site web du DFAE (www.dfae.admin.ch/traites).
+RO 2009 83, 2012 3225, 2016 461.
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(www.dfae.admin.ch/traites).
