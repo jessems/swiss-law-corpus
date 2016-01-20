@@ -4,8 +4,8 @@ sr: "0.452"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/291"
 title: "Europäisches Übereinkommen vom 6. November 2003 über den Schutz von Tieren beim internationalen Transport (revidiert)"
 lang: "de"
-version: "2010-09-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/291/20100913/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-291-20100913-de-pdf-a.pdf"
+version: "2016-01-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/291/20160121/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-291-20160121-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 18. März 20052
 Ratifikationsurkunde von der Schweiz hinterlegt am 23. September 2005
 In Kraft getreten für die Schweiz am 24. März 2006
 
-(Stand am 13. September 2010)
+(Stand am 21. Januar 2016)
 
 Präambel
 Die Mitgliedstaaten des Europarats, die dieses Übereinkommen unterzeichnen,
@@ -45,7 +45,7 @@ sind wie folgt übereingekommen:
 
 AS 2006 1857; BBl 2004 3709
 1
-Übersetzung des französischen Originaltextes (AS 2006 1857).
+Übersetzung des französischen Originaltextes.
 2
 AS 2006 1855
 
@@ -637,8 +637,8 @@ um zu gewährleisten, dass eine angemessene Zwangslüftung aufrechterhalten wird
 3. Die Tiere dürfen nicht auf offenem Deck transportiert werden, es sei denn in
 Transportbehältnissen oder in anderen Aufbauten, die ausreichenden Schutz vor
 Seewasser bieten.
-4. Werden die Tiere auf das Schiff und vom Schiff getrieben, sind geeignete Treibgänge, Rampen und Verbindungsstege zwischen dem Hafenkai und den Tierdecks
-des Schiffes bereitzustellen.
+4. Werden die Tiere auf das Schiff und vom Schiff getrieben, sind geeignete
+Treibgänge, Rampen und Verbindungsstege zwischen dem Hafenkai und den Tierdecks des Schiffes bereitzustellen.
 5. Das Verladen von Tieren auf Tiertransportschiffe und das Ausladen von Tieren
 von Tiertransportschiffen ist von einem ermächtigten Tierarzt zu überwachen.
 6. Die Tierräume sowie Rampen und Laufgänge sind beim Ver- und Ausladen
@@ -975,11 +975,12 @@ Schutz von Tieren beim internationalen Transport. Europäisches Übereink.
 
 0.452
 
-Geltungsbereich am 13. September 20105
+Geltungsbereich am 21. Januar 20165
 Vertragsstaaten
 
 Ratifikation
 
+Bulgarien
 Deutschland
 Estland
 Griechenland
@@ -988,8 +989,11 @@ Niederlande*
 Norwegen*
 Rumänien
 Schweden*
-Schweiz
+Schweiz*
+Slowenien
+Zypern
 
+2. Februar
 8. Februar
 16. Mai
 13. September
@@ -999,9 +1003,12 @@ Schweiz
 17. Juli
 6. November
 23. September
+12. Mai
+10. Mai
 
 Inkrafttreten
 
+2006
 2007
 2008
 2005
@@ -1011,7 +1018,10 @@ Inkrafttreten
 2006
 2003
 2005
+2014
+2010
 
+3. August
 9. August
 17. November
 14. März
@@ -1021,7 +1031,10 @@ Inkrafttreten
 18. Januar
 14. März
 24. März
+13. November
+11. November
 
+2006
 2007
 2008
 2006
@@ -1031,19 +1044,18 @@ Inkrafttreten
 2007
 2006
 2006
+2014
+2010
 
-*
-
-Vorbehalte und Erklärungen.
-Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht.
-Die französischen und englischen Texte können auf der Internetseite des Europarates:
+* Vorbehalte und Erklärungen.
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
+und englischen Texte können auf der Internet-Seite des Europarates:
 http://conventions.coe.int eingesehen oder bei der Direktion für Völkerrecht, Sektion
 Staatsverträge, 3003 Bern, bezogen werden.
 
 5
 
-AS 2006 1877 und 2010 4059. Eine aktualisierte Fassung des Geltungsbereiches findet
-sich auf der Internetseite des EDA (http://www.eda.admin.ch/vertraege).
+AS 2006 1857, 2010 4059 und 2016 419. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 21
 
