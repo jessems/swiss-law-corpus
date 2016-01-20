@@ -4,8 +4,8 @@ sr: "0.732.011"
 eli: "https://fedlex.data.admin.ch/eli/cc/1958/505_527_527"
 title: "Statut de l'Agence internationale de l'énergie atomique du 26 octobre 1956 (avec annexe)"
 lang: "fr"
-version: "2014-06-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1958/505_527_527/20140612/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1958-505_527_527-20140612-fr-pdf-a.pdf"
+version: "2016-01-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1958/505_527_527/20160121/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1958-505_527_527-20160121-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,11 +20,11 @@ Approuvé par l’Assemblée fédérale le 18 mars 19571
 Instrument de ratification déposé par la Suisse le 5 avril 1957
 Entré en vigueur pour la Suisse le 29 juillet 1957
 
-(Etat le 12
+(Etat le 21
 
 Art. I
 
-juin 2014)
+janvier 2016)
 
 Création de l’Agence
 
@@ -46,11 +46,9 @@ A. L’Agence a pour attributions:
 1.
 
 d’encourager et de faciliter, dans le monde entier, le développement et
-l’utilisation pratique de l’énergie atomique à des fins pacifiques et la recherche dans ce domaine; si elle y est invitée, d’agir comme intermédiaire pour
-obtenir d’un de ses membres qu’il fournisse à un autre membre des services,
-des produits, de l’équipement ou des installations; et d’accomplir toutes opérations ou de rendre tous services de nature à contribuer au développement
-ou à l’utilisation pratique de l’énergie atomique à des fins pacifiques ou à la
-recherche dans ce domaine;
+l’utilisation pratique de l’énergie atomique à des fins pacifiques et la recherche dans ce domaine; si elle y est invitée, d’agir comme intermédiaire
+pour obtenir d’un de ses membres qu’il fournisse à un autre membre des services, des produits, de l’équipement ou des installations; et d’accomplir
+toutes opérations ou de rendre tous services de nature à contribuer au développement ou à l’utilisation pratique de l’énergie atomique à des fins pacifiques ou à la recherche dans ce domaine;
 
 2.
 
@@ -82,10 +80,11 @@ pacifiques;
 
 5.
 
-d’instituer et d’appliquer des mesures visant à garantir que les produits fissiles spéciaux et autres produits, les services, l’équipement, les installations et
-les renseignements fournis par l’Agence ou à sa demande ou sous sa direction ou sous son contrôle ne sont pas utilisés de manière à servir à des fins
-militaires; et d’étendre l’application de ces garanties, à la demande des parties, à tout accord bilatéral ou multilatéral ou, à la demande d’un Etat, à telle
-ou telle des activités de cet Etat dans le domaine de l’énergie atomique;
+d’instituer et d’appliquer des mesures visant à garantir que les produits fissiles spéciaux et autres produits, les services, l’équipement, les installations
+et les renseignements fournis par l’Agence ou à sa demande ou sous sa direction ou sous son contrôle ne sont pas utilisés de manière à servir à des
+fins militaires; et d’étendre l’application de ces garanties, à la demande des
+parties, à tout accord bilatéral ou multilatéral ou, à la demande d’un Etat, à
+telle ou telle des activités de cet Etat dans le domaine de l’énergie atomique;
 
 6.
 
@@ -159,13 +158,17 @@ Art. IV
 Membres
 
 A. Les membres fondateurs de l’Agence sont ceux des Etats Membres des Nations
-Unies ou d’une institution spécialisée qui signent le présent statut dans les quatre-vingt-dix jours qui suivent le moment où il est ouvert à la signature, et qui déposent un instrument de ratification.
+Unies ou d’une institution spécialisée qui signent le présent statut dans les
+quatre-vingt-dix jours qui suivent le moment où il est ouvert à la signature, et qui
+déposent un instrument de ratification.
 B. Les autres membres de l’Agence sont les Etats qui, Membres ou non des Nations
 Unies ou d’une institution spécialisée, déposent un instrument d’acceptation du
 présent statut, une fois leur admission approuvée par la Conférence générale sur la
 recommandation du Conseil des gouverneurs. En recommandant et en approuvant
-l’admission d’un Etat, le Conseil des gouverneurs et la Conférence générale s’assurent que cet Etat est capable de s’acquitter des obligations qui incombent aux membres de l’Agence et disposé à le faire, en tenant dûment compte de sa capacité et de
-son désir d’agir conformément aux buts et principes de la Charte des Nations Unies2.
+l’admission d’un Etat, le Conseil des gouverneurs et la Conférence générale s’assurent que cet Etat est capable de s’acquitter des obligations qui incombent aux
+membres de l’Agence et disposé à le faire, en tenant dûment compte de sa capacité
+et de son désir d’agir conformément aux buts et principes de la Charte des Nations
+Unies2.
 C. L’Agence est fondée sur le principe de l’égalité souveraine de tous ses membres
 et, afin d’assurer à tous les droits et privilèges qui découlent de la qualité de membre
 de l’Agence, chacun est tenu de remplir de bonne foi les obligations assumées par
@@ -201,8 +204,8 @@ questions ou catégories de questions à trancher à la majorité des deux tiers
 prises à la majorité des membres présents et votants. Le quorum est constitué par la
 majorité des membres.
 D. La Conférence générale peut discuter toutes questions ou affaires qui rentrent
-dans le cadre du présent statut ou concernent les pouvoirs et fonctions de l’un quelconque des organes prévus dans le présent statut, et faire sur ces questions ou affaires des recommandations aux membres de l’Agence, au Conseil des gouverneurs ou
-à la fois aux membres de l’Agence et au Conseil des gouverneurs.
+dans le cadre du présent statut ou concernent les pouvoirs et fonctions de l’un quelconque des organes prévus dans le présent statut, et faire sur ces questions ou affaires des recommandations aux membres de l’Agence, au Conseil des gouverneurs
+ou à la fois aux membres de l’Agence et au Conseil des gouverneurs.
 E. La Conférence générale:
 1.
 
@@ -243,8 +246,8 @@ Conseil avec ses recommandations, pour qu’il les lui soumette à nouveau;
 
 approuve les règles et restrictions dans le cadre desquelles le Conseil peut
 contracter des emprunts, conformément au par. G de l’art. XIV; approuve les
-règles suivant lesquelles l’Agence peut accepter des contributions volontaires; et approuve, conformément au par. F de l’art. XIV, l’usage qui peut être
-fait du fonds général mentionné dans ce paragraphe;
+règles suivant lesquelles l’Agence peut accepter des contributions volontaires; et approuve, conformément au par. F de l’art. XIV, l’usage qui peut
+être fait du fonds général mentionné dans ce paragraphe;
 
 9.
 
@@ -334,8 +337,7 @@ du présent article exercent leurs fonctions de la fin de la session annuelle or
 de la Conférence générale qui suit leur désignation à la fin de la session annuelle
 ordinaire suivante de la Conférence générale.
 D.6 Les membres représentés au Conseil des gouverneurs en application de l’alinéa
-A-2 du présent article exercent leurs fonctions de la fin de la session annuelle ordinaire de la Conférence générale au cours de laquelle ils sont élus à la fin de la
-deuxième session annuelle ordinaire que la Conférence générale tient par la suite.
+A-2 du présent article exercent leurs fonctions de la fin de la session annuelle ordinaire de la Conférence générale au cours de laquelle ils sont élus à la fin de la deuxième session annuelle ordinaire que la Conférence générale tient par la suite.
 E. Chaque membre du Conseil des gouverneurs dispose d’une voix. Les décisions
 sur le montant du budget de l’Agence sont prises à la majorité des deux tiers des
 membres présents et votants, comme il est prévu au par. H de l’art. XIV. Les décisions sur les autres questions, y compris la détermination de nouvelles questions ou
@@ -431,8 +433,9 @@ les renseignements qui pourraient, à son avis, être utiles à l’Agence.
 B. Chaque membre met à la disposition de l’Agence tous les renseignements scientifiques qui sont le fruit de l’aide accordée par l’Agence en vertu de l’art. XI.
 C. L’Agence rassemble et met à la disposition de ses membres, sous une forme
 accessible, les renseignements qu’elle a reçus en vertu des par. A et B du présent
-article. Elle prend des mesures positives pour encourager l’échange, entre ses membres, de renseignements sur la nature et l’utilisation de l’énergie atomique à des fins
-pacifiques, et, à cet effet, sert d’intermédiaire entre ses membres.
+article. Elle prend des mesures positives pour encourager l’échange, entre ses
+membres, de renseignements sur la nature et l’utilisation de l’énergie atomique à des
+fins pacifiques, et, à cet effet, sert d’intermédiaire entre ses membres.
 Art. IX
 
 Fourniture de produits
@@ -780,10 +783,8 @@ manutention visés au par. E ci-dessous.
 
 2.
 
-Les dépenses, autres que celles qui sont visées à l’al. 1 du présent paragraphe, relatives aux produits, aux installations, au matériel et à l’équipement
-acquis ou implantés par l’Agence dans l’exercice de ses attributions, ainsi
-que le coût des produits, des services, de l’équipement et des installations
-fournis par elle au titre d’accords avec un ou plusieurs de ses membres.
+Les dépenses, autres que celles qui sont visées à l’al. 1 du présent paragraphe, relatives aux produits, aux installations, au matériel et à l’équipement acquis ou implantés par l’Agence dans l’exercice de ses attributions,
+ainsi que le coût des produits, des services, de l’équipement et des installations fournis par elle au titre d’accords avec un ou plusieurs de ses membres.
 
 C. Pour arrêter le montant des dépenses visées à l’al. B-1, b, ci-dessus, le Conseil
 des gouverneurs déduit les sommes recouvrables en vertu d’accords relatifs à
@@ -904,8 +905,9 @@ Energie nucléaire
 C. Les amendements prennent effet à l’égard de tous les membres quand ils sont:
 (i)
 
-approuvés par la Conférence générale à la majorité des deux tiers des membres présents et votants, après examen des observations présentées par le
-Conseil des gouverneurs sur chaque amendement proposé;
+approuvés par la Conférence générale à la majorité des deux tiers des
+membres présents et votants, après examen des observations présentées par
+le Conseil des gouverneurs sur chaque amendement proposé;
 
 (ii) acceptés par les deux tiers des membres conformément à leurs règles constitutionnelles respectives. L’acceptation se fait par le dépôt d’un instrument
 d’acceptation auprès du gouvernement dépositaire mentionné au par. C de
@@ -986,7 +988,8 @@ E. Le présent statut, indépendamment de l’annexe, entrera en vigueur lorsque
 dix-huit Etats auront déposé leurs instruments de ratification conformément au
 par. B du présent article, à condition que parmi ces dix-huit Etats figurent au moins
 trois des Etats suivants: Canada, Etats-Unis d’Amérique, France, Royaume-Uni de
-Grande-Bretagne et d’Irlande du Nord et Union des Républiques socialistes soviétiques. Les instruments de ratification et les instruments d’acceptation déposés ultérieurement prendront effet à la date de leur réception.
+Grande-Bretagne et d’Irlande du Nord et Union des Républiques socialistes soviétiques. Les instruments de ratification et les instruments d’acceptation déposés
+ultérieurement prendront effet à la date de leur réception.
 F. Le gouvernement dépositaire informera sans retard tous les Etats signataires du
 présent statut de la date du dépôt de chaque instrument de ratification et de la date
 d’entrée en vigueur du statut. Le gouvernement dépositaire informera sans retard
@@ -1012,10 +1015,10 @@ RS 0.120
 Energie nucléaire
 
 B. Les accords conclus entre l’Agence et l’un ou plusieurs de ses membres, les
-accords entre l’Agence et une ou plusieurs autres organisations et les accords
-conclus entre les membres sous réserve de l’approbation de l’Agence seront enregistrés auprès de l’Agence. Ces accords seront enregistrés par l’Agence auprès des
-Nations Unies si leur enregistrement est prescrit par l’Art. 102 de la Charte des
-Nations Unies.
+accords entre l’Agence et une ou plusieurs autres organisations et les accords conclus entre les membres sous réserve de l’approbation de l’Agence seront enregistrés
+auprès de l’Agence. Ces accords seront enregistrés par l’Agence auprès des Nations
+Unies si leur enregistrement est prescrit par l’Art. 102 de la Charte des Nations
+Unies.
 Art. XXIII
 
 Textes faisant foi et copies certifiées conformes
@@ -1113,9 +1116,8 @@ b.
 
 Energie nucléaire
 
-entamera des négociations avec les Nations Unies pour préparer,
-conformément à l’art. XVI du présent statut, un projet d’accord à soumettre à la Conférence générale à sa première session et au Conseil des
-gouverneurs à sa première réunion;
+entamera des négociations avec les Nations Unies pour préparer, conformément à l’art. XVI du présent statut, un projet d’accord à soumettre
+à la Conférence générale à sa première session et au Conseil des gouverneurs à sa première réunion;
 fera des recommandations à la Conférence générale, à sa première session, et au Conseil des gouverneurs, à sa première réunion, au sujet des
 relations, dont il est question à l’art. XVI du présent statut, entre
 l’Agence et d’autres organisations internationales.
@@ -1124,13 +1126,13 @@ l’Agence et d’autres organisations internationales.
 
 Agence internationale de l’énergie atomatique. Statut
 
-Champ d’application le 12 juin 20149
+Champ d’application le 21 janvier 20169
 Etats parties
 
 Ratification
 Adhésion (A)
 Déclaration de
-succession (S)
+sucession (S)
 
 Afghanistan
 Afrique du Sud
@@ -1138,6 +1140,7 @@ Albanie
 Algérie
 Allemagne
 Angola
+Antigua-et-Barbuda
 Arabie Saoudite
 Argentine*
 Arménie
@@ -1147,6 +1150,7 @@ Azerbaïdjan
 Bahamas
 Bahreïn
 Bangladesh
+Barbade
 Bélarus
 Belgique
 Belize
@@ -1167,8 +1171,6 @@ Chine
 Chypre
 Colombie
 Congo (Brazzaville)
-Congo (Kinshasa)
-Corée (Sud)
 
 31 mai
 6 juin
@@ -1176,6 +1178,7 @@ Corée (Sud)
 24 décembre
 1er octobre
 9 novembre
+14 octobre
 13 décembre
 3 octobre
 27 septembre
@@ -1185,6 +1188,7 @@ Corée (Sud)
 7 janvier
 23 juin
 27 septembre
+20 novembre
 8 avril
 29 avril
 31 mars
@@ -1205,8 +1209,6 @@ Corée (Sud)
 7 juin
 30 septembre
 15 juillet
-10 octobre
-8 août
 
 9
 
@@ -1218,6 +1220,7 @@ Entrée en vigueur
 1963 A
 1957
 1999 A
+2015 A
 1962 A
 1957
 1993 A
@@ -1227,6 +1230,7 @@ Entrée en vigueur
 2014 A
 2009 A
 1972 A
+2015 A
 1957
 1958
 2006 A
@@ -1247,8 +1251,6 @@ Entrée en vigueur
 1965 A
 1960
 2009 A
-1961 A
-1957
 
 29 juillet
 29 juillet
@@ -1256,6 +1258,7 @@ Entrée en vigueur
 24 décembre
 1er octobre
 9 novembre
+14 octobre
 13 décembre
 3 octobre
 27 septembre
@@ -1265,6 +1268,7 @@ Entrée en vigueur
 7 janvier
 23 juin
 27 septembre
+20 novembre
 29 juillet
 29 avril
 31 mars
@@ -1285,8 +1289,6 @@ Entrée en vigueur
 7 juin
 30 septembre
 15 juillet
-10 octobre
-8 août
 
 1957
 1957
@@ -1294,6 +1296,7 @@ Entrée en vigueur
 1963
 1957
 1999
+2015
 1962
 1957
 1993
@@ -1303,6 +1306,7 @@ Entrée en vigueur
 2014
 2009
 1972
+2015
 1957
 1958
 2006
@@ -1323,11 +1327,9 @@ Entrée en vigueur
 1965
 1960
 2009
-1961
-1957
 
 RO 1970 112, 1972 2404, 1977 2138, 1978 36, 1984 268, 1987 1141, 1991 2217,
-2005 1579, 2010 55, 2014 2005.
+2005 1579, 2010 55, 2014 2005, 2016 501.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
@@ -1342,13 +1344,16 @@ Etats parties
 Ratification
 Adhésion (A)
 Déclaration de
-succession (S)
+sucession (S)
 
+Congo (Kinshasa)
+Corée (Sud)
 Costa Rica
 Côte d’Ivoire
 Croatie
 Cuba
 Danemark
+Djibouti
 Dominique
 Egypte
 El Salvador
@@ -1367,6 +1372,7 @@ Géorgie
 Ghana
 Grèce
 Guatemala
+Guyana
 Haïti
 Honduras
 Hongrie
@@ -1384,16 +1390,15 @@ Japon
 Jordanie
 Kazakhstan
 Kenya
-Kirghizistan
-Koweït
-Laos
-Lesotho
 
+10 octobre
+8 août
 25 mars
 19 novembre
 12 février
 1er octobre
 16 juillet
+6 mars
 17 février
 4 septembre
 22 novembre
@@ -1412,6 +1417,7 @@ Lesotho
 28 septembre
 30 septembre
 29 mars
+27 janvier
 7 octobre
 24 février
 8 août
@@ -1429,20 +1435,19 @@ Lesotho
 18 avril
 14 février
 12 juillet
-10 septembre
-1er décembre
-4 novembre
-13 juillet
 
 22
 
 Entrée en vigueur
 
+1961 A
+1957
 1965
 1963 A
 1993 A
 1957
 1957
+2015 A
 2012 A
 1957
 1957
@@ -1461,6 +1466,7 @@ Entrée en vigueur
 1960 A
 1957
 1957
+2015 A
 1957
 2003 A
 1957
@@ -1478,16 +1484,15 @@ Entrée en vigueur
 1966 A
 1994 A
 1965 A
-2003 A
-1964 A
-2011
-2009 A
 
+10 octobre
+8 août
 25 mars
 19 novembre
 12 février
 1er octobre
 29 juillet
+6 mars
 17 février
 4 septembre
 22 novembre
@@ -1506,6 +1511,7 @@ Entrée en vigueur
 28 septembre
 30 septembre
 29 juillet
+27 janvier
 7 octobre
 24 février
 8 août
@@ -1523,16 +1529,15 @@ Entrée en vigueur
 18 avril
 14 février
 12 juillet
-10 septembre
-1er décembre
-4 novembre
-13 juillet
 
+1961
+1957
 1965
 1963
 1993
 1957
 1957
+2015
 2012
 1957
 1957
@@ -1551,6 +1556,7 @@ Entrée en vigueur
 1960
 1957
 1957
+2015
 1957
 2003
 1957
@@ -1568,10 +1574,6 @@ Entrée en vigueur
 1966
 1994
 1965
-2003
-1964
-2011
-2009
 
 0.732.011
 
@@ -1582,10 +1584,12 @@ Etats parties
 Ratification
 Adhésion (A)
 Déclaration de
-succession (S)
+sucession (S)
 
-Entrée en vigueur
-
+Kirghizistan
+Koweït
+Laos
+Lesotho
 Lettonie
 Liban
 Libéria
@@ -1624,13 +1628,11 @@ Palaos
 Panama
 Papouasie-Nouvelle-Guinée
 Paraguay
-Pays-Bas
-Aruba
-Curaçao
-Partie caraïbe (Bonaire,
-Sint Eustatius et Saba)
-Sint Maarten
 
+10 septembre
+1er décembre
+4 novembre
+13 juillet
 10 avril
 29 juin
 5 octobre
@@ -1669,10 +1671,13 @@ Sint Maarten
 2 mars
 4 avril
 30 septembre
-30 juillet
-30 juillet
-30 juillet
 
+Entrée en vigueur
+
+2003 A
+1964 A
+2011
+2009 A
 1997 A
 1961
 1962
@@ -1711,10 +1716,11 @@ Sint Maarten
 1966
 2012 A
 1957
-1957
-1957
-1957
 
+10 septembre
+1er décembre
+4 novembre
+13 juillet
 10 avril
 29 juin
 5 octobre
@@ -1753,10 +1759,11 @@ Sint Maarten
 2 mars
 4 avril
 30 septembre
-30 juillet
-30 juillet
-30 juillet
 
+2003
+1964
+2011
+2009
 1997
 1961
 1962
@@ -1795,21 +1802,7 @@ Sint Maarten
 1966
 2012
 1957
-1957
-1957
-1957
 
-30 juillet
-30 juillet
-
-1957
-1957
-
-30 juillet
-30 juillet
-
-1957
-1957
 23
 
 0.732.011
@@ -1821,8 +1814,14 @@ Etats parties
 Ratification
 Adhésion (A)
 Déclaration de
-succession (S)
+sucession (S)
 
+Pays-Bas
+Aruba
+Curaçao
+Partie caraïbe (Bonaire,
+Sint Eustatius et Saba)
+Sint Maarten
 Pérou
 Philippines
 Pologne
@@ -1860,12 +1859,26 @@ Tunisie
 Turquie
 Ukraine*
 Uruguay
-Venezuela*
-Vietnam
-Yémen
-Zambie
-Zimbabwe
+Vanuatu
 
+30 juillet
+30 juillet
+30 juillet
+
+1957
+1957
+1957
+
+30 juillet
+30 juillet
+30 juillet
+
+1957
+1957
+1957
+
+30 juillet
+30 juillet
 30 septembre
 2 septembre
 31 juillet
@@ -1903,16 +1916,10 @@ Zimbabwe
 19 juillet
 31 juillet
 22 janvier
-19 août
-20 juillet
-14 octobre
-8 janvier
-1er août
+9 septembre
 
-24
-
-Entrée en vigueur
-
+1957
+1957
 1957
 1958
 1957
@@ -1950,12 +1957,10 @@ Entrée en vigueur
 1957
 1957
 1963
-1957
-1976 S
-1994 A
-1969 A
-1986
+2015 A
 
+30 juillet
+30 juillet
 30 septembre
 2 septembre
 31 juillet
@@ -1993,12 +1998,10 @@ Entrée en vigueur
 29 juillet
 31 juillet
 22 janvier
-19 août
-2 juillet
-14 octobre
-8 janvier
-1er août
+9 septembre
 
+1957
+1957
 1957
 1958
 1957
@@ -2036,28 +2039,56 @@ Entrée en vigueur
 1957
 1957
 1963
+2015
+
+24
+
+Entrée en vigueur
+
+0.732.011
+
+Agence internationale de l’énergie atomatique. Statut
+
+Etats parties
+
+Ratification
+Adhésion (A)
+Déclaration de
+sucession (S)
+
+Venezuela*
+Vietnam
+Yémen
+Zambie
+Zimbabwe
+
+19 août
+20 juillet
+14 octobre
+8 janvier
+1er août
+
+Entrée en vigueur
+
+1957
+1976 S
+1994 A
+1969 A
+1986
+
+19 août
+2 juillet
+14 octobre
+8 janvier
+1er août
+
 1957
 1976
 1994
 1969
 1986
 
-Agence internationale de l’énergie atomatique. Statut
-
-Etats parties
-
-*
-
-Ratification
-Adhésion (A)
-Déclaration de
-succession (S)
-
-0.732.011
-
-Entrée en vigueur
-
-Réserves et déclarations.
+* Réserves et déclarations.
 Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au
 RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet
 des Nations Unies: http://untreaty.un.org ou obtenus à la Direction du droit international
