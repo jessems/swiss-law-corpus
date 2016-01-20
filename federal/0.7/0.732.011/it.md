@@ -4,8 +4,8 @@ sr: "0.732.011"
 eli: "https://fedlex.data.admin.ch/eli/cc/1958/505_527_527"
 title: "Statuto dell'Agenzia internazionale dell'energia nucleare, del 26 ottobre 1956 (con All.)"
 lang: "it"
-version: "2014-06-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1958/505_527_527/20140612/it/pdf-a/fedlex-data-admin-ch-eli-cc-1958-505_527_527-20140612-it-pdf-a.pdf"
+version: "2016-01-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1958/505_527_527/20160121/it/pdf-a/fedlex-data-admin-ch-eli-cc-1958-505_527_527-20160121-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvato dall’Assemblea federale il 18 marzo 19572
 Istrumento di ratificazione depositato per la Svizzera il 5 aprile 1957
 Entrato in vigore per la Svizzera il 29 luglio 1957
 
-(Stato 12 giugno 2014)
+(Stato 21 gennaio 2016)
 
 Art. I
 
@@ -64,8 +64,7 @@ dell’energia nucleare a scopi di pace;
 
 RU 1958 527; FF 1957 1829 ediz. ted. 853 ediz. franc.
 1
-Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
-presente Raccolta.
+Dal testo originale francese.
 2
 RU 1958 525
 
@@ -318,12 +317,12 @@ Asia del Sud-Est e Pacifico
 Estremo Oriente;
 
 Ora: Consiglio dei governatori.
-Nuovo testo approvato dalla Conferenza generale dell’Agenzia il 28 set. 1970 e dall’Ass.
-fed. il 5 giu. 1973, in vigore per la Svizzera dal 1° giu. 1973 (RU 1973 1194 1193; FF
-1972 II 1137).
-Nuovo testo approvato dalla Conferenza generale dell’Agenzia il 27 set. 1984 e dall’Ass.
-fed. il 19 giu. 1986, in vigore per la Svizzera dal 28 dic. 1989 (RU 1990 566 565; FF
-1985 II 145).
+Nuovo testo approvato dalla Conferenza generale dell’Agenzia il 28 set. 1970 e
+dall’AF il 5 giu. 1973, in vigore per la Svizzera dal 1° giu. 1973 (RU 1973 1194 1193;
+FF 1972 II 1137).
+Nuovo testo approvato dalla Conferenza generale dell’Agenzia il 27 set. 1984 e
+dall’AF il 19 giu. 1986, in vigore per la Svizzera dal 28 dic. 1989 (RU 1990 566 565;
+FF 1985 II 145).
 
 5
 
@@ -374,15 +373,15 @@ Le adunanze sono fatte nella sede dell’Agenzia, eccetto che il Consiglio non d
 
 6
 
-Nuovo testo approvato dalla Conferenza generale dell’Agenzia il 28 set. 1970 e dall’Ass.
-fed. il 5 giu. 1973, in vigore per la Svizzera dal 1° giu. 1973 (RU 1973 1194 1193; FF
-1972 II 1137).
-Nuovo testo approvato dalla Conferenza generale dell’Agenzia il 28 set. 1970 e dall’Ass.
-fed. il 5 giu. 1973, in vigore per la Svizzera dal 1° giu. 1973 (RU 1973 1194 1193; FF
-1972 II 1137).
-Nuovo testo approvato dalla Conferenza generale dell’Agenzia il 28 set. 1970 e dall’Ass.
-fed. il 5 giu. 1973, in vigore per la Svizzera dal 1° giu. 1973 (RU 1973 1194 1193; FF
-1972 II 1137).
+Nuovo testo approvato dalla Conferenza generale dell’Agenzia il 28 set. 1970 e
+dall’AF il 5 giu. 1973, in vigore per la Svizzera dal 1° giu. 1973 (RU 1973 1194 1193;
+FF 1972 II 1137).
+Nuovo testo approvato dalla Conferenza generale dell’Agenzia il 28 set. 1970 e
+dall’AF il 5 giu. 1973, in vigore per la Svizzera dal 1° giu. 1973 (RU 1973 1194 1193;
+FF 1972 II 1137).
+Nuovo testo approvato dalla Conferenza generale dell’Agenzia il 28 set. 1970 e
+dall’AF il 5 giu. 1973, in vigore per la Svizzera dal 1° giu. 1973 (RU 1973 1194 1193;
+FF 1972 II 1137).
 Ora: Consiglio dei governatori.
 Ora: Consiglio dei governatori.
 Ora: Consiglio dei governatori.
@@ -1103,7 +1102,7 @@ RS 0.120
 Agenzia internazionale dell’energia nucleare. Statuto
 
 0.732.011
-Allegato I
+Allegato
 
 Commissione preparatoria
 A. Il primo giorno nel quale il presente Statuto sarà aperto alla firma, si istituirà una
@@ -1213,7 +1212,7 @@ Ora: Consiglio dei governatori.
 
 Agenzia internazionale dell’energia nucleare. Statuto
 
-Campo d’applicazione il 12 giugno 201464
+Campo d’applicazione il 21 gennaio 201664
 Stati partecipanti
 
 Ratifica
@@ -1225,6 +1224,7 @@ Afghanistan
 Albania
 Algeria
 Angola
+Antigua e Barbuda
 Arabia Saudita
 Argentina*
 Armenia
@@ -1234,6 +1234,7 @@ Azerbaigian
 Bahama
 Bahrein
 Bangladesh
+Barbados
 Belarus
 Belgio
 Belize
@@ -1261,6 +1262,7 @@ Congo (Brazzaville)
 23 agosto
 24 dicembre
 9 novembre
+14 ottobre
 13 dicembre
 3 ottobre
 27 settembre
@@ -1270,6 +1272,7 @@ Congo (Brazzaville)
 7 gennaio
 23 giugno
 27 settembre
+20 novembre
 8 aprile
 29 aprile
 31 marzo
@@ -1301,6 +1304,7 @@ Entrata in vigore
 1957
 1963 A
 1999 A
+2015 A
 1962 A
 1957
 1993 A
@@ -1310,6 +1314,7 @@ Entrata in vigore
 2014 A
 2009 A
 1972 A
+2015 A
 1957
 1958
 2006 A
@@ -1337,6 +1342,7 @@ Entrata in vigore
 23 agosto
 24 dicembre
 9 novembre
+14 ottobre
 13 dicembre
 3 ottobre
 27 settembre
@@ -1346,6 +1352,7 @@ Entrata in vigore
 7 gennaio
 23 giugno
 27 settembre
+20 novembre
 29 luglio
 29 aprile
 31 marzo
@@ -1373,6 +1380,7 @@ Entrata in vigore
 1957
 1963
 1999
+2015
 1962
 1957
 1993
@@ -1382,6 +1390,7 @@ Entrata in vigore
 2014
 2009
 1972
+2015
 1957
 1958
 2006
@@ -1405,7 +1414,7 @@ Entrata in vigore
 2009
 
 RU 1970 112, 1972 2178, 1977 2138, 1978 36, 1984 268, 1987 1141, 1991 2217, 2005
-1579, 2010 55 e 2014 2005.
+1579, 2010 55, 2014 2005 e 2016 501.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
 DFAE (www.dfae.admin.ch/trattati).
 
@@ -1425,7 +1434,7 @@ successione (S)
 Congo (Kinshasa)
 Corea (Sud)
 Costa Rica
-Côte d'Ivoire
+Côte d’Ivoire
 Croazia
 Cuba
 Danimarca
@@ -1448,9 +1457,11 @@ Germania
 Ghana
 Giamaica
 Giappone
+Gibuti
 Giordania
 Grecia
 Guatemala
+Guyana
 Haiti
 Honduras
 India*
@@ -1491,9 +1502,11 @@ Kenya
 28 settembre
 29 dicembre
 16 luglio
+6 marzo
 18 aprile
 30 settembre
 29 marzo
+27 gennaio
 7 ottobre
 24 febbraio
 16 luglio
@@ -1538,9 +1551,11 @@ Entrata in vigore
 1960 A
 1965 A
 1957
+2015 A
 1966 A
 1957
 1957
+2015 A
 1957
 2003 A
 1957
@@ -1581,9 +1596,11 @@ Entrata in vigore
 28 settembre
 29 dicembre
 29 luglio
+6 marzo
 18 aprile
 30 settembre
 29 luglio
+27 gennaio
 7 ottobre
 24 febbraio
 29 luglio
@@ -1624,9 +1641,11 @@ Entrata in vigore
 1960
 1965
 1957
+2015
 1966
 1957
 1957
+2015
 1957
 2003
 1957
@@ -1695,7 +1714,9 @@ Curaçao
 Parte caraibica (Bonaire,
 Sant’Eustachio e Saba)
 Sint Maarten
-Papua Nuova Guinea
+Pakistan
+Palau
+Panama
 
 10 settembre
 1° dicembre
@@ -1855,20 +1876,27 @@ Papua Nuova Guinea
 
 30 luglio
 30 luglio
-4 aprile
+2 maggio
+2 marzo
+2 marzo
 
 1957
 1957
-2012 A
+1957
+2007 A
+1966
 
 30 luglio
 30 luglio
-4 aprile
+29 luglio
+2 marzo
+2 marzo
 
 1957
 1957
-2012
-
+1957
+2007
+1966
 23
 
 0.732.011
@@ -1884,9 +1912,7 @@ successione (S)
 
 Entrata in vigore
 
-Pakistan
-Palau
-Panama
+Papua Nuova Guinea
 Paraguay
 Perù
 Polonia
@@ -1926,13 +1952,13 @@ Ucraina*
 Uganda
 Ungheria
 Uruguay
+Uzbekistan
+Vanuatu
+Venezuela*
+Vietnam
 
-2 maggio
-1957
-2 marzo
-2007 A
-2 marzo
-1966
+4 aprile
+2012 A
 30 settembre 1957
 30 settembre 1957
 31 luglio
@@ -2001,13 +2027,16 @@ Uruguay
 1957
 22 gennaio
 1963
-
-29 luglio
+26 gennaio
+1994 A
+9 settembre 2015 A
+19 agosto
 1957
-2 marzo
-2007
-2 marzo
-1966
+20 luglio
+1976 S
+
+4 aprile
+2012
 30 settembre 1957
 30 settembre 1957
 31 luglio
@@ -2076,6 +2105,13 @@ Uruguay
 1957
 22 gennaio
 1963
+26 gennaio
+1994
+9 settembre 2015
+19 agosto
+1957
+2 luglio
+1976
 
 24
 
@@ -2090,49 +2126,34 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
-Uzbekistan
-Venezuela*
-Vietnam
 Yemen
 Zambia
 Zimbabwe
 
-26 gennaio
-19 agosto
-20 luglio
 14 ottobre
 8 gennaio
 1° agosto
-
-*
 
 Entrata in vigore
 
 1994 A
-1957
-1976 S
-1994 A
 1969 A
 1986
 
-26 gennaio
-19 agosto
-2 luglio
 14 ottobre
 8 gennaio
 1° agosto
 
 1994
-1957
-1976
-1994
 1969
 1986
 
-Riserve e dichiarazioni.
-Le riserve e le dichiarazioni, non sono pubblicate nella RU, ad ececzione di quelle della
-Svizzera. Il testo, in inglese, può essere consultato sul sito Internet dell’Agenzia internazionale dell’energia atomica (AIEA): www.iaea.org oppure ottenuto presso la Direzione
-del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
+* Riserve e dichiarazioni.
+Le riserve e le dichiarazioni, non sono pubblicate nella RU, ad eccezione di quelle della
+Svizzera. Il testo, in inglese, può essere consultato sul sito Internet dell’Agenzia
+internazionale dell’energia atomica (AIEA): www.iaea.org oppure ottenuto presso la
+Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003
+Berna.
 
 Riserve e dichiarazioni
 Svizzera65

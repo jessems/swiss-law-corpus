@@ -4,8 +4,8 @@ sr: "0.732.011"
 eli: "https://fedlex.data.admin.ch/eli/cc/1958/505_527_527"
 title: "Statut der Internationalen Atomenergie-Agentur vom 26. Oktober 1956 (mit Anhang)"
 lang: "de"
-version: "2014-06-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1958/505_527_527/20140612/de/pdf-a/fedlex-data-admin-ch-eli-cc-1958-505_527_527-20140612-de-pdf-a.pdf"
+version: "2016-01-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1958/505_527_527/20160121/de/pdf-a/fedlex-data-admin-ch-eli-cc-1958-505_527_527-20160121-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 18. März 19572
 Schweizerische Ratifikationsurkunde hinterlegt am 5. April 1957
 In Kraft getreten für die Schweiz am 29. Juli 1957
 
-(Stand am 12. Juni 2014)
+(Stand am 21. Januar 2016)
 
 Art. I
 
@@ -192,9 +192,11 @@ finden die Tagungen am Sitz der Agentur statt.
 B. Auf diesen Tagungen ist jedes Mitglied durch einen Delegierten vertreten, der
 von Stellvertretern und Beratern begleitet sein darf. Die Teilnahmekosten jeder
 Delegation werden vom betreffenden Mitglied getragen.
-C. Die Generalkonferenz wählt zu Beginn jeder Tagung einen Präsidenten und die
-sonstigen Mitglieder ihres Büros. Diese bleiben für die Dauer der Tagung im Amt.
-Die Generalkonferenz beschliesst im Rahmen dieses Statuts ihre eigene Geschäftsordnung. Jedes Mitglied hat eine Stimme. Beschlüsse gemäss Artikel XIV Buchstabe H, Artikel XVIII Buchstabe C und Artikel XIX Buchstabe B werden mit
+C. Die Generalkonferenz wählt zu Beginn jeder Tagung einen Präsidenten und
+die sonstigen Mitglieder ihres Büros. Diese bleiben für die Dauer der Tagung im
+Amt. Die Generalkonferenz beschliesst im Rahmen dieses Statuts ihre eigene
+Geschäftsordnung. Jedes Mitglied hat eine Stimme. Beschlüsse gemäss Artikel XIV
+Buchstabe H, Artikel XVIII Buchstabe C und Artikel XIX Buchstabe B werden mit
 Zweidrittelmehrheit der anwesenden und abstimmenden Mitglieder gefasst. Beschlüsse über sonstige Fragen, einschliesslich der Festlegung zusätzlicher Fragen
 oder Fragenkomplexe, über die eine Beschlussfassung mit Zweidrittelmehrheit
 erfolgen muss, werden mit einfacher Mehrheit der anwesenden und abstimmenden
@@ -330,8 +332,7 @@ ihnen nicht eines der vorgenannten zehn Mitglieder zugehört:
 
 Die Generalkonferenz wählt in den Gouverneursrat:
 a) Zwanzig Mitglieder der Agentur, wobei sie gebührend darauf achtet,
-dass im Gesamtgouverneursrat die Mitglieder aus den unter Buchstabe
-A Ziffer 1 dieses Artikels aufgeführten geographischen Räumen angemessen vertreten sind, in der Weise, dass dem Rat in dieser Kategorie
+dass im Gesamtgouverneursrat die Mitglieder aus den unter Buchstabe A Ziffer 1 dieses Artikels aufgeführten geographischen Räumen angemessen vertreten sind, in der Weise, dass dem Rat in dieser Kategorie
 stets fünf Vertreter des geographischen Raumes «Lateinamerika», vier
 Vertreter des Raumes «Westeuropa», drei Vertreter des Raumes «Osteuropa», vier Vertreter des Raumes «Afrika», zwei Vertreter des Raumes «Mittlerer Osten und Südasien», ein Vertreter des Raumes «Südostasien und Pazifik» und ein Vertreter des Raumes «Ferner Osten»
 angehören. Kein Mitglied dieser Kategorie kann nach Ablauf seiner
@@ -665,8 +666,7 @@ setzt die Bestimmungen und Bedingungen, einschliesslich der Kosten fest,
 zu denen Materialien, Dienstleistungen, Ausrüstungen und Einrichtungen
 von der Agentur selbst geliefert werden, ebenso wie die Bestimmungen und
 Bedingungen, die, sofern die fraglichen Materialien, Dienstleistungen, Ausrüstungen und Einrichtungen durch ein Mitglied besorgt werden, zwischen
-diesem Mitglied und dem das Projekt unterbreitenden Mitglied oder der
-betreffenden Mitgliedergruppe vereinbart werden;
+diesem Mitglied und dem das Projekt unterbreitenden Mitglied oder der betreffenden Mitgliedergruppe vereinbart werden;
 
 4.
 
@@ -716,7 +716,8 @@ er die wirksame Anwendung der in diesem Artikel vorgesehenen Sicherheitsmassrege
 
 2.
 
-die Einhaltung aller von der Agentur vorgeschriebenen Massnahmen für Gesundheitsschutz und Sicherheit zu fordern;
+die Einhaltung aller von der Agentur vorgeschriebenen Massnahmen für
+Gesundheitsschutz und Sicherheit zu fordern;
 
 3.
 
@@ -739,7 +740,8 @@ verlangen, dass alles wiedergewonnene oder als Nebenprodukt anfallende
 besondere spaltbare Material, soweit es die für die genannten Verwendungszwecke benötigten Mengen übersteigt, bei der Agentur hinterlegt wird, um
 eine Anhäufung dieses Materials zu verhindern, jedoch mit der Massgabe,
 dass späterhin dieses bei der Agentur hinterlegte besondere spaltbare Material dem betreffenden Mitglied oder den betreffenden Mitgliedern auf Antrag
-dieses Mitglieds oder dieser Mitglieder unverzüglich für Verwendung gemäss den oben genannten Bestimmungen zurückzugeben ist;
+dieses Mitglieds oder dieser Mitglieder unverzüglich für Verwendung
+gemäss den oben genannten Bestimmungen zurückzugeben ist;
 
 6.
 
@@ -817,7 +819,8 @@ Finanzen
 
 A. Das Direktionskomitee45 unterbreitet der Generalkonferenz jährlich einen
 Budgetentwurf über die Ausgaben der Agentur. Um die Arbeit des Direktionskomitees46 in dieser Hinsicht zu erleichtern, wird der Budgetentwurf
-vom Generaldirektor aufgestellt. Genehmigt die Generalkonferenz den Budgetentwurf nicht, so weist sie ihn mit ihren Empfehlungen an das Direktionskomitee47 zurück. Das Direktionskomitee48 unterbreitet sodann der Generalkonferenz einen neuen Budgetentwurf zur Genehmigung.
+vom Generaldirektor aufgestellt. Genehmigt die Generalkonferenz den
+Budgetentwurf nicht, so weist sie ihn mit ihren Empfehlungen an das Direktionskomitee47 zurück. Das Direktionskomitee48 unterbreitet sodann der Generalkonferenz einen neuen Budgetentwurf zur Genehmigung.
 B. Die Ausgaben der Agentur werden in folgende Kategorien eingeteilt:
 1.
 
@@ -870,10 +873,8 @@ für die Materialien, Dienstleistungen, Ausrüstungen und Einrichtungen auf, die
 Agentur den Mitgliedern zur Verfügung stellt, einschliesslich angemessener einheitlicher Lagerungs- und Handhabungsspesen. Dieser Spesentarif wird so angelegt,
 dass die Agentur ausreichende Einnahmen erzielt, um die unter Buchstabe B Ziffer 2
 dieses Artikels bezeichneten Ausgaben und Kosten zu decken, abzüglich aller freiwilligen Beiträge, welche das Direktionskomitee52 gemäss Buchstabe F diesem
-Zweck zuführen kann. Die Einnahmen aus diesen Gebühren fliessen in einen speziellen Fonds, der dazu dient, alle von den Mitgliedern gestellten Materialien,
-Dienstleistungen, Ausrüstungen oder Einrichtungen zu bezahlen sowie die sonstigen
-unter Buchstabe B Ziffer 2 bezeichneten Ausgaben zu bestreiten, die der Agentur
-erwachsen könnten.
+Zweck zuführen kann. Die Einnahmen aus diesen Gebühren fliessen in einen speziellen Fonds, der dazu dient, alle von den Mitgliedern gestellten Materialien, Dienstleistungen, Ausrüstungen oder Einrichtungen zu bezahlen sowie die sonstigen unter
+Buchstabe B Ziffer 2 bezeichneten Ausgaben zu bestreiten, die der Agentur erwachsen könnten.
 F. Jeder Überschuss der unter Buchstabe E bezeichneten Einnahmen über die dort
 bezeichneten Ausgaben und Kosten sowie alle freiwilligen Beiträge an die Agentur
 fliessen einem allgemeinen Fonds zu, über dessen Verwendung das Direktionskomitee53 mit Genehmigung der Generalkonferenz entscheidet.
@@ -984,8 +985,9 @@ durch Hinterlegung einer Annahmeurkunde bei der in Artikel XXI Buchstabe C genan
 
 D. Ein Mitglied kann jederzeit nach Ablauf von fünf Jahren, nachdem dieses Statut
 gemäss Artikel XXI Buchstabe E in Kraft getreten ist, sowie jederzeit, wenn es eine
-Änderung dieses Statuts nicht annehmen will, aus der Agentur austreten, indem es
-eine entsprechende schriftliche Mitteilung an die in Artikel XXI Buchstabe C genannte aufbewahrende Regierung richtet; diese benachrichtigt unverzüglich das
+Änderung dieses Statuts nicht annehmen will, aus der Agentur austreten, indem
+es eine entsprechende schriftliche Mitteilung an die in Artikel XXI Buchstabe C
+genannte aufbewahrende Regierung richtet; diese benachrichtigt unverzüglich das
 Direktionskomitee61 und sämtliche Mitglieder.
 E. Der Austritt eines Mitglieds aus der Agentur berührt weder seine vertraglichen
 Verpflichtungen aus Artikel XI noch seine budgetmässigen Verpflichtungen für das
@@ -1029,10 +1031,10 @@ Ausdruck «besonderes spaltbares Material» schliesst jedoch Ausgangsmaterial ni
 2.
 
 bedeutet der Ausdruck «mit den Isotopen 235 oder 233 angereichertes Uran»
-alles Uran, das die Isotope 235 oder 233 oder beide so reichlich enthält, dass
-das Häufigkeitsverhältnis der Summe dieser Isotope zum Isotop 238 höher
-liegt als das in der Natur auftretende Verhältnis des Isotops 235 zum Isotop
-238;
+alles Uran, das die Isotope 235 oder 233 oder beide so reichlich enthält,
+dass das Häufigkeitsverhältnis der Summe dieser Isotope zum Isotop 238
+höher liegt als das in der Natur auftretende Verhältnis des Isotops 235 zum
+Isotop 238;
 
 3.
 
@@ -1111,7 +1113,7 @@ Geschehen am Sitz der Vereinten Nationen am sechsundzwanzigsten Tag des Monats O
 Internationale Atomenergie-Agentur. Statut
 
 0.732.011
-Anhang I
+Anhang
 
 Vorbereitende Kommission
 A. Am ersten Tag, an dem dieses Statut zur Unterzeichnung aufgelegt wird, wird
@@ -1196,7 +1198,7 @@ dieses Statuts vorgesehenen Beziehungen der Agentur zu anderen internationalen O
 
 Internationale Atomenergie-Agentur. Statut
 
-Geltungsbereich am 12. Juni 201465
+Geltungsbereich am 21. Januar 201665
 Vertragsstaaten
 
 Ratifikation
@@ -1210,6 +1212,7 @@ Afghanistan
 Albanien
 Algerien
 Angola
+Antigua und Barbuda
 Argentinien*
 Armenien
 Aserbaidschan
@@ -1218,6 +1221,7 @@ Australien
 Bahamas
 Bahrain
 Bangladesch
+Barbados
 Belarus
 Belgien
 Belize
@@ -1238,10 +1242,9 @@ Dänemark
 Deutschland
 Dominica
 Dominikanische Republik
+Dschibuti
 Ecuador
 El Salvador
-Eritrea
-Estland
 
 31. Mai
 1957
@@ -1250,6 +1253,8 @@ Estland
 1957
 24. Dezember 1963 B
 9. November 1999 B
+14. Oktober
+2015 B
 3. Oktober
 1957
 27. September 1993 B
@@ -1263,6 +1268,7 @@ Estland
 23. Juni
 2009 B
 27. September 1972 B
+20. November 2015 B
 8. April
 1957
 29. April
@@ -1300,12 +1306,11 @@ Estland
 2012 B
 11. Juli
 1957
+6. März
+2015 B
 3. März
 1958
 22. November 1957
-20. Dezember 2002 B
-31. Januar
-1992 B
 
 29. Juli
 1957
@@ -1314,6 +1319,8 @@ Estland
 1957
 24. Dezember 1963
 9. November 1999
+14. Oktober
+2015
 3. Oktober
 1957
 27. September 1993
@@ -1327,6 +1334,7 @@ Estland
 23. Juni
 2009
 27. September 1972
+20. November 2015
 29. Juli
 1957
 29. April
@@ -1364,19 +1372,16 @@ Estland
 2012
 29. Juli
 1957
+6. März
+2015
 3. März
 1958
 22. November 1957
-20. Dezember 2002
-31. Januar
-1992
 
 65
 
 AS 1970 109, 1972 2350, 1977 2138, 1978 36, 1984 268, 1987 1141, 1991 2217,
-2005 1579, 2010 55 und 2014 2005.
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (www.eda.admin.ch/vertraege).
+2005 1579, 2010 55, 2014 2005 und 2016 501. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 23
 
@@ -1392,6 +1397,8 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Eritrea
+Estland
 Fidschi
 Finnland
 Frankreich
@@ -1400,6 +1407,7 @@ Georgien
 Ghana
 Griechenland
 Guatemala
+Guyana
 Haiti
 Heiliger Stuhl
 Honduras
@@ -1432,11 +1440,10 @@ Kuwait
 Laos
 Lesotho
 Lettland
-Libanon
-Liberia
-Libyen
-Liechtenstein
 
+20. Dezember 2002 B
+31. Januar
+1992 B
 2. November 2012 B
 7. Januar
 1958 B
@@ -1450,6 +1457,8 @@ Liechtenstein
 30. September 1957
 29. März
 1957
+27. Januar
+2015 B
 7. Oktober
 1957
 20. August
@@ -1506,13 +1515,10 @@ Liechtenstein
 2009 B
 10. April
 1997 B
-29. Juni
-1961
-5. Oktober
-1962
-9. September 1963
-13. Dezember 1968 B
 
+20. Dezember 2002
+31. Januar
+1992
 2. November 2012
 7. Januar
 1958
@@ -1526,6 +1532,8 @@ Liechtenstein
 30. September 1957
 29. Juli
 1957
+27. Januar
+2015
 7. Oktober
 1957
 20. August
@@ -1582,12 +1590,6 @@ Liechtenstein
 2009
 10. April
 1997
-29. Juni
-1961
-5. Oktober
-1962
-9. September 1963
-13. Dezember 1968
 
 24
 
@@ -1603,6 +1605,10 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Libanon
+Liberia
+Libyen
+Liechtenstein
 Litauen
 Luxemburg
 Madagaskar
@@ -1642,11 +1648,13 @@ Palau
 Panama
 Papua-Neuguinea
 Paraguay
-Peru
-Philippinen
-Polen
-Portugal
 
+29. Juni
+1961
+5. Oktober
+1962
+9. September 1963
+13. Dezember 1968 B
 18. November 1993 B
 29. Januar
 1958
@@ -1690,6 +1698,12 @@ Portugal
 30. Juli
 1957
 
+29. Juni
+1961
+5. Oktober
+1962
+9. September 1963
+13. Dezember 1968
 18. November 1993
 29. Januar
 1958
@@ -1756,12 +1770,6 @@ Portugal
 4. April
 2012 B
 30. September 1957
-30. September 1957
-2. September 1958
-31. Juli
-1957
-12. Juli
-1957
 
 30. Juli
 1957
@@ -1786,13 +1794,6 @@ Portugal
 4. April
 2012
 30. September 1957
-30. September 1957
-2. September 1958
-31. Juli
-1957
-29. Juli
-1957
-
 25
 
 0.732.011
@@ -1807,6 +1808,10 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Peru
+Philippinen
+Polen
+Portugal
 Ruanda
 Rumänien
 Russland
@@ -1843,12 +1848,16 @@ Ukraine*
 Ungarn
 Uruguay
 Usbekistan
+Vanuatu
 Venezuela*
 Vereinigte Arabische Emirate
-Vereinigte Staaten*
-Vereinigtes Königreich*
-Vietnam
 
+30. September 1957
+2. September 1958
+31. Juli
+1957
+12. Juli
+1957
 4. September 2012 B
 12. April
 1957
@@ -1910,17 +1919,18 @@ Vietnam
 1963
 26. Januar
 1994 B
+9. September 2015 B
 19. August
 1957
 15. Januar
 1976 B
-29. Juli
-1957
-29. Juli
-1957
-20. Juli
-1976 N
 
+30. September 1957
+2. September 1958
+31. Juli
+1957
+29. Juli
+1957
 4. September 2012
 29. Juli
 1957
@@ -1982,15 +1992,10 @@ Vietnam
 1963
 26. Januar
 1994
+9. September 2015
 19. August
 1957
 15. Januar
-1976
-29. Juli
-1957
-29. Juli
-1957
-2. Juli
 1976
 
 26
@@ -2005,30 +2010,42 @@ Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
 
+Vereinigte Staaten*
+Vereinigtes Königreich*
+Vietnam
 Zentralafrikanische Republik
 Zypern
 
+29. Juli
+29. Juli
+20. Juli
 5. Januar
 7. Juni
-
-*
 
 Inkrafttreten
 
+1957
+1957
+1976 N
 2001 B
 1965 B
 
+29. Juli
+29. Juli
+2. Juli
 5. Januar
 7. Juni
 
+1957
+1957
+1976
 2001
 1965
 
-Vorbehalte und Erklärungen.
+* Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden mit Ausnahme derjenigen der Schweiz in der AS
 nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite
-der Vereinten Nationen: http://untreaty.un.org/ eingesehen oder bei der Direktion für
-Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+der Vereinten Nationen: http://untreaty.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
 
 Vorbehalte und Erklärungen
 Schweiz66
