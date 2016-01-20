@@ -4,8 +4,8 @@ sr: "0.810.22"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/136"
 title: "Protocole additionnel du 24 janvier 2002 à la Convention sur les Droits de l'Homme et la biomédecine relatif à la transplantation d'organes et de tissus d'origine humaine"
 lang: "fr"
-version: "2013-04-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/136/20130403/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2010-136-20130403-fr-pdf-a.pdf"
+version: "2016-01-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/136/20160121/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2010-136-20160121-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approuvé par l’Assemblée fédérale le 12 juin 20091
 Instrument de ratification déposé par la Suisse le 10 novembre 2009
 Entré en vigueur pour la Suisse le 1er mars 2010
 
-(Etat le 3 avril 2013)
+(Etat le 21 janvier 2016)
 
 Préambule
 Les Etats membres du Conseil de l’Europe,
@@ -47,8 +47,7 @@ services de santé mis à la disposition de la population,
 considérant que, compte tenu de l’insuffisance d’organes et de tissus, des mesures
 appropriées devraient être prises afin d’en augmenter le don, notamment par l’information du public sur l’importance de la transplantation d’organes et de tissus et par
 la promotion de la coopération en Europe dans ce domaine,
-considérant par ailleurs les problèmes éthiques, psychologiques et socioculturels
-inhérents à la transplantation d’organes et de tissus,
+
 RO 2010 867; FF 2008 7229
 1
 Art. 1 al. 1 de l’AF du 12 juin 2009 (RO 2010 863).
@@ -61,6 +60,8 @@ RS 0.810.2
 
 Médecine et dignité de l’être humain
 
+considérant par ailleurs les problèmes éthiques, psychologiques et socioculturels
+inhérents à la transplantation d’organes et de tissus,
 considérant qu’un usage impropre de la transplantation d’organes ou de tissus pourrait menacer la vie, le bien-être ou la dignité humaine,
 considérant que la transplantation d’organes et de tissus devrait être effectuée dans
 des conditions protégeant les droits et libertés des donneurs, des donneurs potentiels
@@ -115,14 +116,14 @@ au sang et à ses dérivés.
 
 le terme «transplantation» désigne l’ensemble de la procédure comportant le
 prélèvement d’un organe ou de tissus sur une personne et la greffe de cet
-organe ou de ces tissus sur une autre personne, y compris tout processus de
-préparation, de préservation et de conservation;
 
 Transplantation d’organes et de tissus d’origine humaine. Prot. add.
 
-–
-
 0.810.22
+
+organe ou de ces tissus sur une autre personne, y compris tout processus de
+préparation, de préservation et de conservation;
+–
 
 sous réserve des dispositions de l’art. 20, le terme «prélèvement» désigne le
 prélèvement aux fins de greffe.
@@ -166,19 +167,19 @@ Santé et sécurité
 Les professionnels impliqués dans la transplantation d’organes ou de tissus doivent
 prendre toute mesure raisonnable afin de réduire au minimum les risques de transmission d’une maladie au receveur et d’éviter toute atteinte qui pourrait rendre
 l’organe ou le tissu impropre à la greffe.
+
+3
+
+0.810.22
 Art. 7
+
+Médecine et dignité de l’être humain
 
 Suivi médical
 
 Un suivi médical approprié est proposé au donneur vivant comme au receveur après
 la transplantation.
-
-3
-
-0.810.22
 Art. 8
-
-Médecine et dignité de l’être humain
 
 Information des professionnels de la santé et du public
 
@@ -223,15 +224,15 @@ préalable de manière adéquate du but et de la nature du prélèvement ainsi q
 conséquences et de ses risques.
 Ils sont également informés des droits et garanties prévus par la loi pour la protection du donneur. En particulier, ils sont informés du droit à recevoir – de la part d’un
 professionnel de la santé ayant une expérience appropriée et ne participant ni au
-prélèvement de cet organe ou de ces tissus ni aux étapes ultérieures de la transplantation – une information indépendante sur les risques du prélèvement.
 
 4
 
 Transplantation d’organes et de tissus d’origine humaine. Prot. add.
 
-Art. 13
-
 0.810.22
+
+prélèvement de cet organe ou de ces tissus ni aux étapes ultérieures de la transplantation – une information indépendante sur les risques du prélèvement.
+Art. 13
 
 Consentement du donneur vivant
 
@@ -241,8 +242,8 @@ instance officielle.
 La personne concernée peut à tout moment retirer librement son consentement.
 Art. 14
 
-Protection des personnes qui n’ont pas la capacité de consentir
-au prélèvement d’organe ou de tissu
+Protection des personnes qui n’ont pas la capacité de consentir au
+prélèvement d’organe ou de tissu
 
 (1) Aucun prélèvement d’organe ou de tissu ne peut être effectué sur une personne
 n’ayant pas la capacité de consentir conformément à l’art. 13 du présent Protocole.
@@ -251,8 +252,7 @@ prélèvement de tissus régénérables sur une personne qui n’a pas la capaci
 consentir peut être autorisé si les conditions suivantes sont réunies:
 i)
 
-on ne dispose pas d’un donneur compatible jouissant de la capacité de
-consentir;
+on ne dispose pas d’un donneur compatible jouissant de la capacité de consentir;
 
 ii)
 
@@ -282,15 +282,16 @@ Un prélèvement d’organe ou de tissus sur une personne décédée ne peut êt
 que si le décès a été dûment constaté, conformément à la loi.
 Les médecins constatant le décès d’une personne doivent être distincts de ceux
 participant directement au prélèvement d’organes ou de tissus sur cette personne ou
-aux étapes ultérieures de la transplantation, ainsi que de ceux chargés de soigner
-d’éventuels receveurs de ces organes ou tissus.
 
 5
 
 0.810.22
-Art. 17
 
 Médecine et dignité de l’être humain
+
+aux étapes ultérieures de la transplantation, ainsi que de ceux chargés de soigner
+d’éventuels receveurs de ces organes ou tissus.
+Art. 17
 
 Consentement et autorisations
 
@@ -311,12 +312,12 @@ Les Parties prennent toute mesure appropriée visant à favoriser le don d’org
 de tissus.
 
 Chapitre V
-Greffe d’un organe ou de tissus prélevés dans un but autre
-que le don en vue d’une greffe
+Greffe d’un organe ou de tissus prélevés dans un but autre que le don
+en vue d’une greffe
 Art. 20
 
-Greffe d’un organe ou de tissus prélevés dans un but autre
-que le don en vue d’une greffe
+Greffe d’un organe ou de tissus prélevés dans un but autre que le don
+en vue d’une greffe
 
 (1) Lorsqu’un organe ou des tissus sont prélevés sur une personne dans un but autre
 que le don en vue d’une greffe, ils ne peuvent être greffés que si les conséquences et
@@ -338,6 +339,10 @@ un avantage comparable, en particulier:
 
 6
 
+Transplantation d’organes et de tissus d’origine humaine. Prot. add.
+
+0.810.22
+
 –
 
 l’indemnisation de la perte de revenus subie par un donneur vivant et de
@@ -349,11 +354,7 @@ médicaux y relatifs;
 le paiement des frais exposés pour la réalisation des actes médicaux et des
 prestations techniques connexes exécutés dans le cadre de la transplantation;
 
-Transplantation d’organes et de tissus d’origine humaine. Prot. add.
-
 –
-
-0.810.22
 
 la réparation en cas de préjudice injustifié consécutif au prélèvement
 d’organes ou de tissus sur un donneur vivant.
@@ -397,18 +398,17 @@ Réparation d’un dommage injustifié
 La personne ayant subi un dommage injustifié résultant d’une transplantation a droit
 à une réparation équitable dans les conditions et selon les modalités prévues par
 la loi.
+7
+
+0.810.22
 Art. 26
+
+Médecine et dignité de l’être humain
 
 Sanctions
 
 Les Parties prévoient des sanctions appropriées dans les cas de manquement aux
 dispositions du présent Protocole.
-
-7
-
-0.810.22
-
-Médecine et dignité de l’être humain
 
 Chapitre IX Coopération entre les Parties
 Art. 27
@@ -469,8 +469,7 @@ Art. 32
 
 Adhésion
 
-(1) Après l’entrée en vigueur du présent Protocole, tout Etat qui a adhéré à la
-Convention pourra adhérer également au présent Protocole.
+(1) Après l’entrée en vigueur du présent Protocole, tout Etat qui a adhéré à la Convention pourra adhérer également au présent Protocole.
 (2) L’adhésion s’effectuera par le dépôt, près le Secrétaire Général du Conseil de
 l’Europe, d’un instrument d’adhésion qui prendra effet le premier jour du mois qui
 suit l’expiration d’une période de trois mois après la date de son dépôt.
@@ -487,9 +486,8 @@ Art. 34
 
 Notification
 
-Le Secrétaire Général du Conseil de l’Europe notifiera aux Etats membres du
-Conseil de l’Europe, à la Communauté européenne, à tout Signataire, à toute Partie
-et à tout autre Etat qui a été invité à adhérer à la Convention:
+Le Secrétaire Général du Conseil de l’Europe notifiera aux Etats membres du Conseil de l’Europe, à la Communauté européenne, à tout Signataire, à toute Partie et à
+tout autre Etat qui a été invité à adhérer à la Convention:
 a)
 
 toute signature;
@@ -531,13 +529,14 @@ non membres qui ont participé à l’élaboration du présent Protocole, à tou
 
 Transplantation d’organes et de tissus d’origine humaine. Prot. add.
 
-Champ d’application le 3 avril 20133
+Champ d’application le 21 janvier 20163
 Etats parties
 
 Ratification
 
 Bulgarie
 Croatie
+Espagne
 Estonie
 Finlande
 Géorgie
@@ -551,6 +550,7 @@ Suisse*
 
 30 octobre
 28 novembre
+22 décembre
 17 septembre
 30 novembre
 18 décembre
@@ -562,12 +562,11 @@ Suisse*
 19 janvier
 10 novembre
 
-*
-
 Entrée en vigueur
 
 2006
 2003
+2014
 2003
 2009
 2002
@@ -581,6 +580,7 @@ Entrée en vigueur
 
 1er février
 1er mai
+1er avril
 1er mai
 1er mars
 1er mai
@@ -594,6 +594,7 @@ Entrée en vigueur
 
 2007
 2006
+2015
 2006
 2010
 2006
@@ -605,7 +606,7 @@ Entrée en vigueur
 2006
 2010
 
-Réserves et déclarations, voir ci-après.
+*Réserves et déclarations, voir ci-après.
 
 Réserve et déclarations
 Suisse4
@@ -626,7 +627,7 @@ est le père, la mère ou un enfant du donneur.
 4
 5
 
-RO 2010 867, 2013 1087.
+RO 2010 867, 2013 1087, 2016 463.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 Art. 1 al. 3 de l’AF du 12 juin 2009 (RO 2010 863).
