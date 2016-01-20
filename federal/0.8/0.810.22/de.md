@@ -4,8 +4,8 @@ sr: "0.810.22"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/136"
 title: "Zusatzprotokoll vom 24. Januar 2002 über die Transplantation menschlicher Organe und Gewebe zum Übereinkommen über Menschenrechte und Biomedizin"
 lang: "de"
-version: "2013-04-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/136/20130403/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-136-20130403-de-pdf-a.pdf"
+version: "2016-01-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/136/20160121/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-136-20160121-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,32 +22,28 @@ Von der Bundesversammlung genehmigt am 12. Juni 20092
 Schweizerische Ratifikationsurkunde hinterlegt am 10. November 2009
 In Kraft getreten für die Schweiz am 1. März 2010
 
-(Stand am 3. April 2013)
+(Stand am 21. Januar 2016)
 
 Präambel
 Die Mitgliedstaaten des Europarats,
 die übrigen Staaten
 und die Europäische Gemeinschaft,
 die dieses Zusatzprotokoll zum Übereinkommen über den Schutz der Menschenrechte und der Menschenwürde bei biologischen und medizinischen Anwendungen
-(nachfolgend als «Übereinkommen über Menschenrechte und Biomedizin3»
-bezeichnet) unterzeichnen;
+(nachfolgend als «Übereinkommen über Menschenrechte und Biomedizin3» bezeichnet) unterzeichnen;
 in der Erwägung, dass der Europarat die Beziehungen zwischen seinen Mitgliedern
 intensivieren will und eines der Mittel zur Erreichung dieses Zieles darin besteht, die
 Menschenrechte und Grundfreiheiten zu wahren und weiterzuentwickeln;
 in der Erwägung, dass das Übereinkommen über Menschenrechte und Biomedizin
 gemäss Artikel 1 die Würde und die Identität ausnahmslos aller Menschen schützen
-und dafür sorgen soll, dass die Integrität aller Menschen und ihre übrigen Grundrechte und Grundfreiheiten im Rahmen von biologischen und medizinischen
-Anwendungen gewährleistet sind;
+und dafür sorgen soll, dass die Integrität aller Menschen und ihre übrigen Grundrechte und Grundfreiheiten im Rahmen von biologischen und medizinischen Anwendungen gewährleistet sind;
 in der Erwägung, dass die Fortschritte in der Medizin, insbesondere im Bereich
 der Organ- und Gewebetransplantation, dazu beitragen, Leben zu retten oder die
 Lebensqualität erheblich zu verbessern;
-in der Erwägung, dass die Transplantation von Organen und Geweben fester
-Bestandteil der Gesundheitsversorgung für die Bevölkerung ist;
+in der Erwägung, dass die Transplantation von Organen und Geweben fester Bestandteil der Gesundheitsversorgung für die Bevölkerung ist;
 in der Erwägung, dass angesichts des Mangels an Organen und Geweben geeignete
 Schritte unternommen werden sollten, um die Zahl der Organ- und Gewebespenden
 zu erhöhen, insbesondere durch Aufklärung der Bevölkerung über die Bedeutung
-der Organ- und Gewebetransplantation und durch die Förderung der europäischen
-Zusammenarbeit in diesem Bereich;
+
 AS 2010 867; BBl 2008 7951
 1
 Der Originaltext findet sich unter der gleichen Nummer in der französischen Ausgabe
@@ -63,6 +59,8 @@ SR 0.810.2
 
 Medizin und Menschenwürde
 
+der Organ- und Gewebetransplantation und durch die Förderung der europäischen
+Zusammenarbeit in diesem Bereich;
 in der Erwägung der mit der Transplantation von Organen und Geweben verbundenen ethischen, psychischen und soziokulturellen Probleme;
 in der Erwägung, dass Missbräuche im Bereich der Organ- bzw. Gewebetransplantation das Leben, das Wohlbefinden oder die Würde von Menschen gefährden
 könnten;
@@ -111,7 +109,7 @@ c)
 
 auf Blut und Blutbestandteile.
 
-Transplantation menschlicher Organe und Gewebe. Zusatzprot.
+Transplantation menschlicher Organe und Gewebe. Zusatzprotokoll
 
 0.810.22
 
@@ -174,8 +172,7 @@ Art. 8
 
 Aufklärung der medizinischen Fachpersonen und der Öffentlichkeit
 
-Die Vertragsparteien stellen den medizinischen Fachpersonen und der breiten
-Öffentlichkeit Informationen über den Bedarf an Organen und Geweben zur Verfügung. Zudem informieren sie über die Voraussetzungen für die Entnahme und
+Die Vertragsparteien stellen den medizinischen Fachpersonen und der breiten Öffentlichkeit Informationen über den Bedarf an Organen und Geweben zur Verfügung. Zudem informieren sie über die Voraussetzungen für die Entnahme und
 Transplantation von Organen und Geweben und über die Frage des Einwilligungsverfahrens, insbesondere im Hinblick auf eine Entnahme bei Verstorbenen.
 
 Kapitel III:
@@ -215,7 +212,7 @@ Schutz des Spenders aufzuklären. Zu informieren sind sie dabei namentlich über
 Recht auf unabhängige medizinische Beratung über die Risiken der Entnahme durch
 eine medizinische Fachperson mit relevanter Erfahrung, die weder an der Organ4
 
-Transplantation menschlicher Organe und Gewebe. Zusatzprot.
+Transplantation menschlicher Organe und Gewebe. Zusatzprotokoll
 
 0.810.22
 
@@ -225,8 +222,7 @@ Art. 13
 
 Einwilligung des Lebendspenders
 
-Unter Vorbehalt der Artikel 14 und 15 darf ein Organ oder Gewebe bei einem
-Lebendspender nur entnommen werden, nachdem die betroffene Person ihre freie
+Unter Vorbehalt der Artikel 14 und 15 darf ein Organ oder Gewebe bei einem Lebendspender nur entnommen werden, nachdem die betroffene Person ihre freie
 Einwilligung nach Aufklärung und eigens für diesen Fall entweder in schriftlicher
 Form oder vor einer amtlichen Stelle erteilt hat.
 Die betroffene Person kann ihre Einwilligung jederzeit frei widerrufen.
@@ -255,9 +251,8 @@ Art. 15
 der in Frage kommende Spender lehnt nicht ab.
 Entnahme von Zellen bei Lebendspendern
 
-Es kann gesetzlich verankert werden, dass die Bestimmungen von Artikel 14
-Absatz 2 Ziffern ii und iii auf Zellen nicht anzuwenden sind, wenn feststeht, dass
-ihre Entnahme für den Spender nur ein geringes Risiko und eine geringe Belastung
+Es kann gesetzlich verankert werden, dass die Bestimmungen von Artikel 14 Absatz 2 Ziffern ii und iii auf Zellen nicht anzuwenden sind, wenn feststeht, dass ihre
+Entnahme für den Spender nur ein geringes Risiko und eine geringe Belastung
 bedeutet.
 
 Kapitel IV:
@@ -325,7 +320,7 @@ eines finanziellen Gewinns oder eines vergleichbaren Vorteils verwendet werden.
 
 6
 
-Transplantation menschlicher Organe und Gewebe. Zusatzprot.
+Transplantation menschlicher Organe und Gewebe. Zusatzprotokoll
 
 0.810.22
 
@@ -333,8 +328,7 @@ Nicht betroffen sind von dieser Bestimmung Zahlungen, die keinen finanziellen
 Gewinn oder vergleichbaren Vorteil darstellen, insbesondere:
 –
 
-Entschädigungen an Lebendspender für Verdienstausfall und sonstige
-berechtigte Ausgaben, die durch die Entnahme oder die damit verbundenen
+Entschädigungen an Lebendspender für Verdienstausfall und sonstige berechtigte Ausgaben, die durch die Entnahme oder die damit verbundenen
 medizinischen Untersuchungen entstehen;
 
 –
@@ -343,8 +337,7 @@ angemessene Zahlungen zur Abgeltung medizinischer oder technischer Leistungen im
 
 –
 
-Entschädigungen für einen erlittenen Schaden infolge der Entnahme von
-Organen und Gewebe bei Lebendspendern.
+Entschädigungen für einen erlittenen Schaden infolge der Entnahme von Organen und Gewebe bei Lebendspendern.
 
 (2) Werbung, welche den Bedarf oder die Verfügbarkeit an Organen oder Geweben
 zum Gegenstand hat, ist verboten, wenn damit ein finanzieller Gewinn oder ein
@@ -428,7 +421,7 @@ Protokolls und anschliessend in Zeitabständen, die der Ausschuss bestimmen kann
 
 8
 
-Transplantation menschlicher Organe und Gewebe. Zusatzprot.
+Transplantation menschlicher Organe und Gewebe. Zusatzprotokoll
 
 0.810.22
 
@@ -505,9 +498,9 @@ eingeladenen Staaten und der Europäischen Gemeinschaft beglaubigte Abschriften.
 
 0.810.22
 
-Transplantation menschlicher Organe und Gewebe. Zusatzprot.
+Transplantation menschlicher Organe und Gewebe. Zusatzprotokoll
 
-Geltungsbereich am 3. April 20134
+Geltungsbereich am 21. Januar 20164
 Vertragsstaaten
 
 Ratifikation
@@ -525,6 +518,7 @@ Moldau
 Montenegro
 Schweiz*
 Slowenien
+Spanien
 Ungarn
 
 30. Oktober
@@ -543,6 +537,7 @@ Ungarn
 10. November 2009
 19. Januar
 2006
+22. Dezember 2014
 30. November 2006
 
 1. Februar
@@ -556,9 +551,8 @@ Ungarn
 1. Juli
 1. März
 1. Mai
+1. April
 1. März
-
-*
 
 2007
 2006
@@ -571,9 +565,10 @@ Ungarn
 2010
 2010
 2006
+2015
 2007
 
-Vorbehalte und Erklärungen siehe hiernach.
+* Vorbehalte und Erklärungen siehe hiernach.
 
 Vorbehalte und Erklärungen
 Schweiz5
@@ -590,8 +585,8 @@ der die Entnahme regenerierbarer Gewebe oder Zellen ausnahmsweise auch zugunsten
 5
 6
 
-AS 2010 867, 2013 1087. Eine aktualisierte Fassung des Geltungsbereichs findet sich auf
-der Internetseite des EDA (www.eda.admin.ch/vertraege).
+AS 2010 867, 2013 1087 und 2016 463. Eine aktualisierte Fassung des Geltungsbereichs
+findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 Art. 1 Abs. 1 des BB vom 12. Juni 2009 (AS 2010 863).
 SR 810.21
 
