@@ -4,8 +4,8 @@ sr: "0.452"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/291"
 title: "Convention européenne du 6 novembre 2003 sur la protection des animaux en transport international (révisée)"
 lang: "fr"
-version: "2010-09-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/291/20100913/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-291-20100913-fr-pdf-a.pdf"
+version: "2016-01-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/291/20160121/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-291-20160121-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,33 +21,32 @@ Approuvée par l’Assemblée fédérale le 18 mars 20051
 Instrument de ratification déposé par la Suisse le 23 septembre 2005
 Entrée en vigueur pour la Suisse le 24 mars 2006
 
-(Etat le 13
-
-septembre 2010)
+(Etat le 21 janvier 2016)
 
 Préambule
-Les Etats membres du Conseil de l’Europe, signataires de la présente Convention,
+Les États membres du Conseil de l’Europe, signataires de la présente Convention,
 considérant que le but du Conseil de l’Europe est de réaliser une union plus étroite
 entre ses membres afin de sauvegarder et de promouvoir les idéaux et les principes
-qui sont leur patrimoine commun;
+qui sont leur patrimoine commun,
 conscients que toute personne a l’obligation morale de respecter tous les animaux et
-de prendre dûment en considération leur aptitude à souffrir;
-motivés par le désir de sauvegarder le bien-être des animaux pendant le transport;
-convaincus que le transport international est compatible avec le bien-être des animaux dans la mesure où les exigences de bien-être de ces derniers sont satisfaites;
+de prendre dûment en considération leur aptitude à souffrir,
+motivés par le désir de sauvegarder le bien-être des animaux pendant le transport,
+convaincus que le transport international est compatible avec le bien-être des animaux dans la mesure où les exigences de bien-être de ces derniers sont satisfaites,
 considérant par conséquent que, lorsque les exigences de bien-être des animaux ne
 peuvent être satisfaites, une alternative au transport d’animaux vivants doit être mise
-en œuvre;
+en œuvre,
 considérant cependant que, d’une façon générale, pour des raisons de bien-être des
 animaux, la durée pendant laquelle les animaux, y compris les animaux d’abattage,
-sont transportés devrait être réduite autant que possible;
+sont transportés devrait être réduite autant que possible,
 considérant que les opérations de chargement et de déchargement sont celles qui
-risquent le plus de causer des blessures ou du stress;
+risquent le plus de causer des blessures ou du stress,
 considérant qu’un progrès en cette matière peut être atteint par l’adoption de dispositions communes en matière de transports internationaux des animaux,
 sont convenus de ce qui suit:
 
 RO 2006 1857; FF 2004 3497
-1
 RO 2006 1855
+
+1
 
 1
 
@@ -62,7 +61,7 @@ Définitions
 
 1. On entend par «transport international» tout mouvement qui suppose le passage
 d’un pays à un autre, à l’exclusion toutefois des transports de moins de 50 km ainsi
-que des mouvements entre les Etats membres de la Communauté européenne.
+que des mouvements entre les États membres de la Communauté européenne.
 2. On entend par «vétérinaire autorisé» un vétérinaire désigné par l’autorité compétente.
 3. On entend par «personne responsable du transport des animaux» la personne qui
 a la maîtrise de l’organisation et de la réalisation de l’ensemble du transport, que les
@@ -85,7 +84,7 @@ Espèces
 
 1. La présente Convention s’applique aux transports internationaux de tous les
 animaux vertébrés.
-2. A l’exception de l’art. 4, par. 1, et de l’art. 9, par. 1 et 2, let. a et c, les dispositions de la présente Convention ne s’appliquent pas:
+2. À l’exception de l’art. 4, par. 1, et de l’art. 9, par. 1 et 2, let. a et c, les dispositions de la présente Convention ne s’appliquent pas:
 a.
 
 quand un seul animal est accompagné par la personne qui en a la responsabilité durant le transport;
@@ -105,7 +104,7 @@ d’un contrôle et d’une surveillance efficaces.
 
 2
 
-Protection des animaux en transport international - Conv. européenne
+Protection des animaux en transport international. Conv. européenne
 
 0.452
 
@@ -206,7 +205,7 @@ façon à permettre un accès aux animaux afin de les inspecter et, si nécessai
 abreuver, de les alimenter et de prendre soin d’eux.
 4
 
-Protection des animaux en transport international - Conv. européenne
+Protection des animaux en transport international. Conv. européenne
 
 0.452
 
@@ -327,7 +326,7 @@ la mise bas, et pendant au moins une semaine après la mise bas;
 les très jeunes mammifères ne doivent pas être transportés avant que
 l’ombilic soit complètement cicatrisé.
 
-Protection des animaux en transport international - Conv. européenne
+Protection des animaux en transport international. Conv. européenne
 
 0.452
 
@@ -381,12 +380,12 @@ d’expédition.
 
 Protection de la nature et du paysage
 
-4. A l’arrivée au point de destination, les animaux doivent être déchargés aussitôt
+4. À l’arrivée au point de destination, les animaux doivent être déchargés aussitôt
 que possible, recevoir de l’eau en quantité adéquate et, si nécessaire, être alimentés
 et pouvoir se reposer.
 Art. 13
 
-Equipement et procédures
+Équipement et procédures
 
 1. Le chargement et le déchargement doivent se faire en utilisant une rampe, un
 ascenseur ou un box de chargement conçu de manière appropriée, sauf lorsque les
@@ -424,12 +423,12 @@ coups de pied.
 
 8
 
-Protection des animaux en transport international - Conv. européenne
+Protection des animaux en transport international. Conv. européenne
 
 0.452
 
-3. Les animaux eux-mêmes ne doivent pas être suspendus par des moyens mécaniques, ni soulevés ou traînés par la tête, les oreilles, les cornes, les bois, les pattes, la
-queue ou la toison ou par toute autre méthode douloureuse.
+3. Les animaux eux-mêmes ne doivent pas être suspendus par des moyens mécaniques, ni soulevés ou traînés par la tête, les oreilles, les cornes, les bois, les pattes,
+la queue ou la toison ou par toute autre méthode douloureuse.
 4. Les instruments destinés à guider les animaux doivent être utilisés exclusivement
 à cet effet. L’utilisation d’appareils administrant des décharges électriques doit, dans
 la mesure du possible, être évitée. En tout état de cause, ces appareils ne peuvent
@@ -538,7 +537,7 @@ leur âge, à des intervalles convenables.
 
 10
 
-Protection des animaux en transport international - Conv. européenne
+Protection des animaux en transport international. Conv. européenne
 
 0.452
 
@@ -640,7 +639,7 @@ primaire, doit être prévue afin d’assurer le maintien d’une ventilation fo
 
 12
 
-Protection des animaux en transport international - Conv. européenne
+Protection des animaux en transport international. Conv. européenne
 
 0.452
 
@@ -675,13 +674,13 @@ la taille et à l’espèce des animaux doivent être prévus.
 14. Des dispositions doivent être prises en vue d’isoler les animaux qui tombent
 malades ou se blessent au cours du transport.
 15. En cas d’urgence, il doit être possible de mettre à mort un animal conformément
-aux dispositions de l’art. 25 de la présente Convention. A cette fin, un moyen de
+aux dispositions de l’art. 25 de la présente Convention. À cette fin, un moyen de
 mise à mort approprié à l’espèce doit être disponible.
 Art. 29
 
 Dispositions spéciales concernant le transport effectué
-dans des véhicules routiers ou des wagons chargés sur des navires
-transrouliers
+dans des véhicules routiers ou des wagons chargés sur des
+navires transrouliers
 
 1. Lorsque les animaux sont transportés dans des véhicules routiers ou des wagons
 chargés sur des navires transrouliers, en particulier sur des ponts fermés, des mesures particulières doivent être prises pour assurer une aération suffisante pour les
@@ -713,7 +712,7 @@ adéquate doit être prévue afin d’assurer le maintien d’une ventilation fo
 aliments en cas de retards imprévus ou dans d’autres circonstances si cela est nécessaire.
 7. En cas d’urgence, si le transport dure plus de deux heures, il doit être possible de
 mettre à mort un animal conformément aux dispositions de l’art. 25 de la présente
-Convention. A cette fin, un moyen de mise à mort approprié à l’espèce doit être
+Convention. À cette fin, un moyen de mise à mort approprié à l’espèce doit être
 disponible.
 Art. 30
 
@@ -734,7 +733,7 @@ compétente ayant reçu des instructions sur leur utilisation. Le commandant de 
 doit être informé le plus rapidement possible de toute administration de médicaments pendant le vol.
 14
 
-Protection des animaux en transport international - Conv. européenne
+Protection des animaux en transport international. Conv. européenne
 
 0.452
 
@@ -759,13 +758,13 @@ l’Europe.
 Général du Conseil de l’Europe.
 3. Toute Partie a le droit de désigner un ou plusieurs représentants pour participer à
 ces consultations. Les Parties communiquent le(s) nom(s) de leur(s) représentant(s)
-au Secrétaire Général du Conseil de l’Europe au moins un mois avant chaque réunion. Chaque Partie dispose d’un droit de vote. Tout Etat partie à la Convention a
+au Secrétaire Général du Conseil de l’Europe au moins un mois avant chaque réunion. Chaque Partie dispose d’un droit de vote. Tout État partie à la Convention a
 une voix.
 4. Dans les domaines relevant de sa compétence, la Communauté européenne, dès
 l’instant où celle-ci devient partie à la Convention, exerce son droit de vote avec un
-nombre de voix égal au nombre de ses Etats membres qui sont parties à la présente
+nombre de voix égal au nombre de ses États membres qui sont parties à la présente
 Convention; la Communauté européenne n’exerce pas son droit de vote dans les cas
-où ses Etats membres exercent le leur, et réciproquement.
+où ses États membres exercent le leur, et réciproquement.
 5. Les Parties peuvent rechercher les conseils d’experts. Elles peuvent, de leur
 propre initiative ou à la demande de l’organe concerné, inviter un organe international ou national, gouvernemental ou non gouvernemental, techniquement qualifié
 dans les domaines couverts par la Convention, qui sera représenté par un observateur
@@ -803,7 +802,7 @@ examiner, à la demande d’une ou de plusieurs Parties, les questions concernan
 
 d.
 
-faire des recommandations au Comité des Ministres concernant des Etats à
+faire des recommandations au Comité des Ministres concernant des États à
 inviter à adhérer à la présente Convention.
 
 Protocoles techniques
@@ -823,8 +822,8 @@ Adoption et entrée en vigueur
 et, ensuite, transmis au Comité des Ministres pour approbation. Après cette approbation, ce texte est communiqué aux Parties pour acceptation.
 2. Un protocole technique entre en vigueur, à l’égard des Parties qui l’ont accepté,
 le premier jour du mois qui suit l’expiration d’une période d’un mois après la date à
-laquelle trois Parties, dont au moins deux Etats membres du Conseil de l’Europe,
-auront fait part au Secrétaire Général de l’acceptation de ce texte. A l’égard de toute
+laquelle trois Parties, dont au moins deux États membres du Conseil de l’Europe,
+auront fait part au Secrétaire Général de l’acceptation de ce texte. À l’égard de toute
 Partie qui l’accepte ensuite, le Protocole entre en vigueur le premier jour du mois qui
 suit l’expiration d’une période d’un mois après la date à laquelle la Partie a fait part
 au Secrétariat Général de son acceptation.
@@ -836,17 +835,18 @@ Amendements
 
 1. Tout amendement à un protocole technique à la présente Convention, proposé par
 une Partie ou par le Comité des Ministres, est communiqué au Secrétaire Général du
-Conseil de l’Europe et transmis par ses soins aux Etats membres du Conseil de
-l’Europe, à la Communauté européenne et à chaque Etat non membre qui a adhéré
+Conseil de l’Europe et transmis par ses soins aux États membres du Conseil de
+l’Europe, à la Communauté européenne et à chaque État non membre qui a adhéré
 16
 
-Protection des animaux en transport international - Conv. européenne
+Protection des animaux en transport international. Conv. européenne
 
 0.452
 
 ou qui a été invité à adhérer à la présente Convention, conformément aux dispositions de l’art. 38.
-2. Tout amendement proposé conformément aux dispositions du paragraphe précédent est examiné, au moins six mois après la date de sa transmission par le Secrétaire Général, lors d’une consultation multilatérale où cet amendement peut être adopté
-à la majorité des deux tiers des Parties. Le texte adopté est communiqué aux Parties.
+2. Tout amendement proposé conformément aux dispositions du paragraphe précédent est examiné, au moins six mois après la date de sa transmission par le Secrétaire Général, lors d’une consultation multilatérale où cet amendement peut être
+adopté à la majorité des deux tiers des Parties. Le texte adopté est communiqué aux
+Parties.
 3. Le premier jour du mois suivant l’expiration d’une période de dix-huit mois après
 son adoption lors d’une consultation multilatérale, à moins qu’un tiers des Parties
 n’aient notifié des objections, tout amendement entre en vigueur à l’égard des Parties n’ayant notifié aucune objection.
@@ -869,24 +869,24 @@ Vice-Président de la Cour ou, si ce dernier est ressortissant de l’une des pa
 différend, par le plus ancien des juges à la Cour qui ne sont pas ressortissants de
 l’une des parties au différend. Il sera procédé de la même manière si les arbitres ne
 peuvent se mettre d’accord sur le choix d’un surarbitre.
-En cas de différend entre deux parties dont l’une est un Etat membre de la Communauté européenne, elle-même Partie, l’autre partie adresse la demande d’arbitrage à
-la fois à cet Etat membre et à la Communauté, qui lui notifient conjointement, dans
-un délai de trois mois après la réception de la demande, si l’Etat membre ou la
-Communauté, ou l’Etat membre et la Communauté conjointement, se constituent
-parties au différend. A défaut d’une telle notification dans ledit délai, l’Etat membre
+En cas de différend entre deux parties dont l’une est un État membre de la Communauté européenne, elle-même Partie, l’autre partie adresse la demande d’arbitrage à
+la fois à cet État membre et à la Communauté, qui lui notifient conjointement, dans
+un délai de trois mois après la réception de la demande, si l’État membre ou la
+Communauté, ou l’État membre et la Communauté conjointement, se constituent
+parties au différend. À défaut d’une telle notification dans ledit délai, l’État membre
 et la Communauté sont réputés n’être qu’une seule et même partie au différend pour
 l’application des dispositions régissant la constitution et la procédure du tribunal
-arbitral. Il en est de même lorsque l’Etat membre et la Communauté se constituent
+arbitral. Il en est de même lorsque l’État membre et la Communauté se constituent
 conjointement parties au différend.
 3. Le tribunal arbitral fixera sa procédure. Ses décisions seront prises à la majorité
 des voix. Sa sentence, qui sera basée sur la présente Convention, est définitive.
-4. La procédure de règlement des différends ne s’applique pas aux différends relatifs aux questions qui relèvent de la compétence de la Communauté européenne ou
 17
 
 0.452
 
 Protection de la nature et du paysage
 
+4. La procédure de règlement des différends ne s’applique pas aux différends relatifs aux questions qui relèvent de la compétence de la Communauté européenne ou
 qui concernent la définition de l’étendue de cette compétence, entre des Parties qui
 sont membres de la Communauté européenne ou entre ces membres et la Communauté.
 
@@ -895,38 +895,36 @@ Art. 37
 
 Signature, ratification, acceptation, approbation
 
-1. La présente Convention est ouverte à la signature des Etats membres du Conseil
+1. La présente Convention est ouverte à la signature des États membres du Conseil
 de l’Europe et à celle de la Communauté européenne. Elle sera soumise à ratification, acceptation ou approbation. Les instruments de ratification, d’acceptation ou
 d’approbation seront déposés près le Secrétaire Général du Conseil de l’Europe.
-2. Aucun Etat Partie à la Convention européenne sur la protection des animaux en
+2. Aucun État Partie à la Convention européenne sur la protection des animaux en
 transport international2, ouverte à la signature à Paris le 13 décembre 1968, ne peut
 déposer son instrument de ratification, d’acceptation ou d’approbation sans avoir
 auparavant dénoncé la dite Convention ou la dénoncer simultanément.
 3. La présente Convention entrera en vigueur six mois après la date à laquelle
-quatre Etats auront exprimé leur consentement à être liés par la présente Convention,
+quatre États auront exprimé leur consentement à être liés par la présente Convention,
 conformément aux dispositions des paragraphes précédents.
-4. Si, en application des deux paragraphes précédents, la dénonciation de la
-Convention du 13 décembre 1968 ne devient pas effective au moment de l’entrée en
-vigueur de la présente Convention, un Etat contractant ou la Communauté européenne peut, lors du dépôt de son instrument de ratification, d’acceptation ou
+4. Si, en application des deux paragraphes précédents, la dénonciation de la Convention du 13 décembre 1968 ne devient pas effective au moment de l’entrée en
+vigueur de la présente Convention, un État contractant ou la Communauté européenne peut, lors du dépôt de son instrument de ratification, d’acceptation ou
 d’approbation, déclarer qu’il continuera à appliquer la Convention du 13 décembre
 1968 jusqu’à l’entrée en vigueur de la présente Convention.
-5. Pour tout Etat signataire ou pour la Communauté européenne qui aura exprimé
+5. Pour tout État signataire ou pour la Communauté européenne qui aura exprimé
 ultérieurement son consentement à être lié par elle, la présente Convention entrera
 en vigueur six mois après la date du dépôt de son instrument de ratification,
 d’acceptation ou d’approbation.
 Art. 38
 
-Adhésion d’Etats non membres
+Adhésion d’États non membres
 
 1. Après l’entrée en vigueur de la présente Convention, le Comité des Ministres du
-Conseil de l’Europe pourra inviter tout Etat non membre du Conseil de l’Europe à
+Conseil de l’Europe pourra inviter tout État non membre du Conseil de l’Europe à
 adhérer à la présente Convention, par une décision prise à la majorité prévue à
 l’art. 20, let. d du Statut du Conseil de l’Europe du 5 mai 19493 et à l’unanimité des
-représentants des Etats contractants ayant le droit de siéger au Comité des Ministres.
-2. Pour tout Etat adhérant, la présente Convention entrera en vigueur six mois après
+représentants des États contractants ayant le droit de siéger au Comité des Ministres.
+2. Pour tout État adhérant, la présente Convention entrera en vigueur six mois après
 le dépôt de l’instrument d’adhésion auprès du Secrétaire Général du Conseil de
 l’Europe.
-
 2
 3
 
@@ -935,7 +933,7 @@ l’Europe.
 RO 1970 1211
 RS 0.192.030
 
-Protection des animaux en transport international - Conv. européenne
+Protection des animaux en transport international. Conv. européenne
 
 Art. 39
 
@@ -943,10 +941,10 @@ Art. 39
 
 Clause territoriale
 
-1. Tout Etat ou la Communauté européenne peut, au moment de la signature ou au
+1. Tout État ou la Communauté européenne peut, au moment de la signature ou au
 moment du dépôt de l’instrument de ratification, d’acceptation, d’approbation ou
 d’adhésion, désigner le ou les territoires auxquels s’appliquera la présente Convention.
-2. Tout Etat ou la Communauté européenne peut à tout autre moment, par une
+2. Tout État ou la Communauté européenne peut à tout autre moment, par une
 déclaration adressée au Secrétaire Général du Conseil de l’Europe, étendre l’application de la présente Convention à tout autre territoire désigné dans la déclaration.
 La présente Convention entrera en vigueur à l’égard de ce territoire six mois après la
 date de réception de la déclaration par le Secrétaire Général.
@@ -964,9 +962,8 @@ Art. 41
 
 Notifications
 
-Le Secrétaire Général du Conseil de l’Europe notifiera aux Etats membres du
-Conseil de l’Europe, à la Communauté européenne et à tout Etat ayant adhéré ou
-ayant été invité à adhérer à la présente Convention:
+Le Secrétaire Général du Conseil de l’Europe notifiera aux États membres du Conseil de l’Europe, à la Communauté européenne et à tout État ayant adhéré ou ayant
+été invité à adhérer à la présente Convention:
 a.
 
 toute signature;
@@ -983,8 +980,7 @@ art. 37 et 38;
 
 d.
 
-tout autre acte, notification ou communication ayant trait à la présente
-Convention.
+tout autre acte, notification ou communication ayant trait à la présente Convention.
 
 19
 
@@ -997,85 +993,98 @@ Convention.
 Fait à Chişinau, le 6 novembre 2003, en français et en anglais, les deux textes faisant
 également foi, en un seul exemplaire qui sera déposé dans les archives du Conseil de
 l’Europe. Le Secrétaire Général du Conseil de l’Europe en communiquera copie
-certifiée conforme à chacun des Etats membres du Conseil de l’Europe, à la Communauté européenne, ainsi qu’à tout Etat invité à y adhérer à la présente Convention.
+certifiée conforme à chacun des États membres du Conseil de l’Europe, à la Communauté européenne, ainsi qu’à tout État invité à y adhérer à la présente Convention.
 (Suivent les signatures)
 
 20
 
 0.452
 
-Protection des animaux en transport international - Conv. européenne
+Protection des animaux en transport international. Conv. européenne
 
-Champ d’application le 13 septembre 20104
-Etats parties
+Champ d’application le 21 janvier 20164
+États parties
 
 Ratification
 
 Allemagne
+Bulgarie
+Chypre
 Estonie
 Grèce
 Luxembourg*
 Norvège*
 Pays-Bas*
 Roumanie
+Slovénie
 Suède*
-Suisse
+Suisse*
 
 8 février
+2 février
+10 mai
 16 mai
 13 septembre
 2 mai
 2 mars
 7 février
 17 juillet
+12 mai
 6 novembre
 23 septembre
 
 Entrée en vigueur
 
 2007
+2006
+2010
 2008
 2005
 2005
 2004
 2008
 2006
+2014
 2003
 2005
 
 9 août
+3 août
+11 novembre
 17 novembre
 14 mars
 14 mars
 14 mars
 8 août
 18 janvier
+13 novembre
 14 mars
 24 mars
 
 2007
+2006
+2010
 2008
 2006
 2006
 2006
 2008
 2007
+2014
 2006
 2006
 
-*
-
-Réserves et déclarations.
-Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en
-anglais pourront être consultés à l’adresse du site Internet du Conseil de l’Europe:
+* Réserves et déclarations.
+Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais
+peuvent être consultés à l’adresse du site Internet du Conseil de l’Europe:
 http://conventions.coe.int ou obtenus à la Direction du droit international public (DDIP),
 Section des traités internationaux, 3003 Berne.
 
 4
 
-RO 2006 1877 et 2010 4059.
+RO 2006 1857, 2010 4059, 2016 419.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.dfae.admin.ch/traites).
+(www.dfae.admin.ch/traites).
 
 21
 
