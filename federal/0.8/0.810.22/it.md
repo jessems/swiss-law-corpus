@@ -4,8 +4,8 @@ sr: "0.810.22"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/136"
 title: "Protocollo aggiuntivo del 24 gennaio 2002 alla Convenzione sui diritti dell'uomo e la biomedicina, relativo al trapianto di organi e di tessuti di origine umana"
 lang: "it"
-version: "2013-04-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/136/20130403/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-136-20130403-it-pdf-a.pdf"
+version: "2016-01-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/136/20160121/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-136-20160121-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,11 +17,11 @@ Protocollo aggiuntivo
 alla Convenzione sui diritti dell’uomo e la biomedicina,
 relativo al trapianto di organi e di tessuti di origine umana
 Concluso a Strasburgo il 24 gennaio 2002
-Approvato dall'Assemblea federale il 12 giugno 20092
+Approvato dall’Assemblea federale il 12 giugno 20092
 Strumento di ratifica depositato dalla Svizzera il 10 novembre 2009
 Entrato in vigore per la Svizzera il 1° marzo 2010
 
-(Stato 3 aprile 2013)
+(Stato 21 gennaio 2016)
 
 Preambolo
 Gli Stati membri del Consiglio d’Europa,
@@ -30,26 +30,24 @@ e la Comunità europea,
 firmatari del presente Protocollo aggiuntivo alla Convenzione per la protezione dei
 diritti dell’uomo e la dignità dell’essere umano riguardo alle applicazioni della
 biologia e della medicina (qui di seguito, «Convenzione sui diritti dell’uomo e la
-biomedicina3»),
+biomedicina3»);
 considerando che lo scopo del Consiglio d’Europa è di realizzare un’unione più
 stretta fra i suoi membri e che uno dei mezzi per raggiungere questo scopo è la tutela
-e lo sviluppo dei diritti dell’uomo e delle libertà fondamentali,
+e lo sviluppo dei diritti dell’uomo e delle libertà fondamentali;
 considerando che l’obiettivo della Convenzione sui diritti dell’uomo e la biomedicina, ai sensi dell’articolo 1, è di proteggere l’essere umano nella sua dignità e
 nella sua identità e di garantire a ogni persona, senza discriminazioni, il rispetto
-della sua integrità e dei suoi altri diritti e libertà fondamentali riguardo alle applicazioni della biologia e della medicina,
+della sua integrità e dei suoi altri diritti e libertà fondamentali riguardo alle applicazioni della biologia e della medicina;
 considerando che i progressi compiuti nelle scienze mediche, in particolare nel
 campo del trapianto di organi e tessuti, contribuiscono a salvare vite umane o a
-migliorarne sensibilmente la qualità,
+migliorarne sensibilmente la qualità;
 considerando che il trapianto di organi e di tessuti è parte integrante dei servizi
-sanitari messi a disposizione della popolazione,
+sanitari messi a disposizione della popolazione;
 considerando che, data la scarsità di organi e tessuti, sarebbe necessario adottare
-misure appropriate volte a incentivare le donazioni in particolare attraverso l’informazione del pubblico sull’importanza dei trapianti di organi e tessuti e la promozione della cooperazione europea in questo campo,
-considerando inoltre i problemi etici, psicologici e socioculturali inerenti al trapianto
-di organi e tessuti,
+misure appropriate volte a incentivare le donazioni in particolare attraverso l’informazione del pubblico sull’importanza dei trapianti di organi e tessuti e la promozione della cooperazione europea in questo campo;
+
 RU 2010 867; FF 2008 6957
 1
-Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
-presente Raccolta.
+Dal testo originale francese.
 2
 Art. 1 cpv. 1 del DF del 12 giu. 2009 (RU 2010 863).
 3
@@ -59,17 +57,19 @@ RS 0.810.2
 
 0.810.22
 
-Medicina e dignità dell'essere umano
+Medicina e dignità umana
 
-considerando che un uso improprio del trapianto di organi o tessuti potrebbe minacciare la vita, il benessere o la dignità umana,
+considerando inoltre i problemi etici, psicologici e socioculturali inerenti al trapianto
+di organi e tessuti;
+considerando che un uso improprio del trapianto di organi o tessuti potrebbe minacciare la vita, il benessere o la dignità umana;
 considerando che il trapianto di organi e di tessuti dovrebbe essere effettuato in
 condizioni tali da proteggere i diritti e le libertà dei donatori di fatto e potenziali
 nonché dei riceventi, e che le istituzioni devono essere in grado di garantire il
-rispetto di tali condizioni,
+rispetto di tali condizioni;
 riconoscendo che, facilitando il trapianto di organi e tessuti in Europa nell’interesse
 dei pazienti, occorre vigilare sul rispetto dei diritti e delle libertà individuali e impedire la commercializzazione di parti del corpo umano correlata all’ottenimento, allo
-scambio e all’assegnazione di organi e tessuti,
-prendendo in considerazione i precedenti lavori del Comitato dei Ministri e dell’Assemblea parlamentare del Consiglio d’Europa in questo campo,
+scambio e all’assegnazione di organi e tessuti;
+prendendo in considerazione i precedenti lavori del Comitato dei Ministri e dell’Assemblea parlamentare del Consiglio d’Europa in questo campo;
 nel fermo proposito di adottare nel campo del trapianto di organi e di tessuti le
 misure atte a garantire la dignità dell’essere umano così come i diritti e le libertà
 fondamentali della persona,
@@ -111,13 +111,13 @@ al sangue e ai suoi derivati.
 2
 
 il termine «trapianto» designa l’intera procedura attraverso la quale un organo o un tessuto viene prelevato da una persona e trapiantato su un’altra, e
-comprende qualsiasi processo di preparazione, preservazione e conservazione;
 
 Trapianto di organi e di tessuti di origine umana. Prot. aggiuntivo
 
-–
-
 0.810.22
+
+comprende qualsiasi processo di preparazione, preservazione e conservazione;
+–
 
 fatte salve le disposizioni dell’articolo 20, il termine «prelievo» si riferisce al
 prelievo a scopo di trapianto.
@@ -163,13 +163,12 @@ Art. 7
 Controllo postoperatorio
 
 Dopo il trapianto, al donatore vivente e al ricevente viene offerto un controllo postoperatorio appropriato.
-
 3
 
 0.810.22
 Art. 8
 
-Medicina e dignità dell'essere umano
+Medicina e dignità umana
 
 Informazione degli operatori sanitari e del pubblico
 
@@ -214,19 +213,19 @@ protezione del donatore. In particolare, sono informati sul diritto di ottenere 
 parere indipendente in merito ai rischi del prelievo da parte di un operatore sanitario
 con esperienza appropriata nel settore, che non partecipa né al prelievo dell’organo o
 del tessuto, né alle successive procedure di trapianto.
-
-4
-
-Trapianto di organi e di tessuti di origine umana. Prot. aggiuntivo
-
 Art. 13
-
-0.810.22
 
 Consenso del donatore vivente
 
 Fatte salve le disposizioni degli articoli 14 e 15 del presente Protocollo, un organo o
 tessuto può essere prelevato da un donatore vivente soltanto se quest’ultimo è stato
+
+4
+
+Trapianto di organi e di tessuti di origine umana. Prot. aggiuntivo
+
+0.810.22
+
 informato in modo esauriente e specifico e ha dato il proprio consenso liberamente,
 per scritto o dinanzi a un organismo ufficiale.
 La persona interessata è libera di revocare il proprio consenso in qualsiasi momento.
@@ -270,20 +269,19 @@ decesso è stato debitamente accertato conformemente alla legge.
 I medici che accertano il decesso di un persona non possono partecipare direttamente al prelievo di organi o di tessuti da tale persona né tanto meno alle successive
 procedure di trapianto, e neppure avere in cura i potenziali riceventi di tali organi o
 tessuti.
-
-5
-
-0.810.22
 Art. 17
-
-Medicina e dignità dell'essere umano
 
 Consenso e autorizzazioni
 
 È consentito prelevare organi o tessuti dal corpo di una persona deceduta soltanto se
 il consenso o le autorizzazioni richieste dalla legge sono state ottenute.
 Il prelievo non deve essere effettuato se la persona deceduta vi si era opposta.
+5
+
+0.810.22
 Art. 18
+
+Medicina e dignità umana
 
 Rispetto del corpo umano
 
@@ -321,9 +319,6 @@ Divieto del profitto
 o di vantaggi comparabili.
 Questa disposizione non riguarda i pagamenti che non costituiscono né un profitto
 né un vantaggio comparabile, in particolare:
-
-6
-
 –
 
 l’indennizzo di donatori viventi per la perdita di guadagno e per ogni altra
@@ -334,17 +329,20 @@ spesa giustificata causata dal prelievo o dagli esami medici a esso correlati;
 il pagamento di spese documentate per prestazioni mediche e prestazioni
 tecniche a esse connesse, eseguite nell’ambito del trapianto;
 
-Trapianto di organi e di tessuti di origine umana. Prot. aggiuntivo
-
 –
-
-0.810.22
 
 il risarcimento in caso di danno ingiustificato causato dal prelievo di organi
 o tessuti da un donatore vivente.
 
 (2) È vietato svolgere attività pubblicitarie in relazione al fabbisogno o alla disponibilità di organi o di tessuti al fine di offrire o cercare di trarre un profitto o un vantaggio paragonabile.
+
+6
+
+Trapianto di organi e di tessuti di origine umana. Prot. aggiuntivo
+
 Art. 22
+
+0.810.22
 
 Divieto del traffico di organi e tessuti
 
@@ -383,12 +381,6 @@ Sanzioni
 Le Parti stabiliscono sanzioni appropriate per i casi di violazione delle disposizioni
 sancite nel presente Protocollo.
 
-7
-
-0.810.22
-
-Medicina e dignità dell'essere umano
-
 Capitolo IX: Cooperazione tra le Parti
 Art. 27
 
@@ -398,6 +390,12 @@ Le Parti adottano le misure atte a garantire un’efficace cooperazione reciproc
 materia di trapianti di organi e tessuti, anche attraverso lo scambio d’informazioni.
 In particolare adottano misure atte a facilitare il trasporto rapido e sicuro degli
 organi e dei tessuti da o verso il proprio territorio.
+
+7
+
+0.810.22
+
+Medicina e dignità umana
 
 Capitolo X:
 Relazione tra il presente Protocollo e la Convenzione,
@@ -435,12 +433,6 @@ quattro Stati membri del Consiglio d’Europa, avranno espresso il proprio conse
 essere vincolati dal Protocollo, conformemente alle disposizioni dell’articolo 30.
 (2) Per ogni Stato firmatario che esprimerà ulteriormente il proprio consenso a
 essere vincolato dal Protocollo, quest’ultimo entrerà in vigore il primo giorno del
-8
-
-Trapianto di organi e di tessuti di origine umana. Prot. aggiuntivo
-
-0.810.22
-
 mese che segue la scadenza di un periodo di tre mesi dalla data di deposito dello
 strumento di ratifica, accettazione o approvazione.
 Art. 32
@@ -452,7 +444,13 @@ Convenzione potrà aderire anche al presente Protocollo.
 (2) L’adesione avverrà depositando presso il Segretario Generale del Consiglio
 d’Europa uno strumento di adesione che avrà effetto il primo giorno del mese che
 segue la scadenza di un periodo di tre mesi dalla data di deposito.
+8
+
+Trapianto di organi e di tessuti di origine umana. Prot. aggiuntivo
+
 Art. 33
+
+0.810.22
 
 Denuncia
 
@@ -497,9 +495,9 @@ Stato invitato ad aderire alla Convenzione e alla Comunità europea.
 
 0.810.22
 
-Medicina e dignità dell'essere umano
+Medicina e dignità umana
 
-Campo d’applicazione il 3 aprile 20134
+Campo d’applicazione il 21 gennaio 20164
 Stati partecipanti
 
 Ratifica
@@ -514,6 +512,7 @@ Macedonia
 Moldova
 Montenegro
 Slovenia
+Spagna
 Svizzera*
 Ungheria
 
@@ -527,10 +526,9 @@ Ungheria
 5 febbraio
 19 marzo
 19 gennaio
+22 dicembre
 10 novembre
 30 novembre
-
-*
 
 Entrata in vigore
 
@@ -544,6 +542,7 @@ Entrata in vigore
 2008
 2010
 2006
+2014
 2009
 2006
 
@@ -557,6 +556,7 @@ Entrata in vigore
 1° giugno
 1° luglio
 1° maggio
+1° aprile
 1° marzo
 1° marzo
 
@@ -570,22 +570,25 @@ Entrata in vigore
 2008
 2010
 2006
+2015
 2010
 2007
 
-Riserve e dichiarazioni, vedi qui appresso.
+* Riserve e dichiarazioni, vedi qui appresso.
 
 Riserve e dichiarazioni
 Svizzera5
 Riserve concernenti gli articoli 9, 10 e 14 del Protocollo aggiuntivo:
-1. L’articolo 9 si applica con riserva dell'articolo 12 della legge dell'8 ottobre 20046
+1. L’articolo 9 si applica con riserva dell’articolo 12 della legge dell’8 ottobre 20046
 sui trapianti, il quale non prevede il principio della sussidiarietà del donatore
 vivente.
-2. L’articolo 10 si applica con riserva dell'articolo 12 della legge dell'8 ottobre 2004
-sui trapianti, il quale non prevede l'esigenza di stretti rapporti personali tra il donatore e il ricevente o, in assenza di tali rapporti, l'approvazione di un appropriato
+2. L’articolo 10 si applica con riserva dell’articolo 12 della legge dell’8 ottobre 2004
+sui trapianti, il quale non prevede l’esigenza di stretti rapporti personali tra il donatore e il ricevente o, in assenza di tali rapporti, l’approvazione di un appropriato
 organismo indipendente.
-3. L’articolo 14 paragrafo 2 capoverso ii si applica con riserva dell'articolo 13 capoverso 2 lettera d della legge dell'8 ottobre 2004 sui trapianti, il quale ammette eccezioni per i prelievi di tessuti o cellule rigenerabili anche se il ricevente è un genitore
-o un figlio del donatore.
+3. L’articolo 14 paragrafo 2 capoverso ii si applica con riserva dell’articolo 13
+capoverso 2 lettera d della legge dell’8 ottobre 2004 sui trapianti, il quale ammette
+eccezioni per i prelievi di tessuti o cellule rigenerabili anche se il ricevente è un
+genitore o un figlio del donatore.
 
 4
 
@@ -594,7 +597,7 @@ o un figlio del donatore.
 
 10
 
-Completa quello in RU 2010 867 e 2013 1087.
+RU 2010 867, 2013 1087 e 2016 463.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
 DFAE (www.dfae.admin.ch/trattati).
 Art. 1 cpv. 3 del DF del 12 giu. 2009 (RU 2010 863).
