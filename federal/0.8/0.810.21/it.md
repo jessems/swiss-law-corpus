@@ -4,8 +4,8 @@ sr: "0.810.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/20"
 title: "Protocollo aggiuntivo del 12 gennaio 1998 alla Convenzione per la protezione dei diritti dell'uomo e della dignità dell'essere umano riguardo alle applicazioni della biologia e della medicina sul divieto di clonazione di esseri umani (Protocollo aggiuntivo sul divieto di clonazione di esseri umani)"
 lang: "it"
-version: "2012-05-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/20/20120522/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-20-20120522-it-pdf-a.pdf"
+version: "2016-01-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/20/20160121/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-20-20160121-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -23,7 +23,7 @@ Approvato dall’Assemblea federale il 20 marzo 20082
 Strumento di ratifica depositato dalla Svizzera il 24 luglio 2008
 Entrato in vigore per la Svizzera il 1° novembre 2008
 
-(Stato 22 maggio 2012)
+(Stato 21 gennaio 2016)
 
 Gli Stati membri del Consiglio d’Europa, gli altri Stati e la Comunità europea,
 firmatari del presente Protocollo aggiuntivo alla Convenzione per la protezione dei
@@ -47,10 +47,9 @@ in particolare il principio sancito all’articolo 1 che mira a proteggere l’e
 nella sua dignità e nella sua identità,
 hanno convenuto quanto segue:
 
-RU 2009 83
+RU 2009 83; FF 2002 245
 1
-Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
-presente Raccolta.
+Dal testo originale francese.
 2
 RU 2009 81
 3
@@ -60,7 +59,7 @@ RS 0.810.2
 
 0.810.21
 
-Medicina e dignità dell'essere umano
+Medicina e dignità umana
 
 Art. 1
 (1) È vietato ogni intervento che ha lo scopo di creare un essere umano geneticamente identico a un altro essere umano vivo o morto.
@@ -96,7 +95,7 @@ mese che segue la scadenza di un periodo di tre mesi dopo la data del suo deposi
 
 2
 
-Divieto di clonazione di esseri umani. Prot. aggiuntivo
+Prot. aggiuntivo sul divieto di clonazione di esseri umani
 
 0.810.21
 
@@ -138,13 +137,14 @@ Protocollo, a ogni Stato invitato ad aderire alla Convenzione e alla Comunità e
 
 0.810.21
 
-Medicina e dignità dell'essere umano
+Medicina e dignità umana
 
-Campo d’applicazione il 22 maggio 20124
+Campo d’applicazione il 21 gennaio 20164
 Stati partecipanti
 
 Ratifica
 
+Bosnia ed Erzegovina
 Bulgaria
 Ceca, Repubblica
 Cipro
@@ -159,6 +159,7 @@ Lituania
 Macedonia
 Moldova
 Montenegro
+Norvegia
 Portogallo
 Romania
 Slovacchia
@@ -167,6 +168,7 @@ Spagna
 Svizzera
 Ungheria
 
+4 giugno
 30 ottobre
 22 giugno
 20 marzo
@@ -181,6 +183,7 @@ Ungheria
 3 settembre
 26 novembre
 8 dicembre
+26 maggio
 13 agosto
 24 aprile
 22 ottobre
@@ -195,6 +198,7 @@ Ungheria
 
 Entrata in vigore
 
+2015
 2006
 2001
 2002
@@ -209,6 +213,7 @@ Entrata in vigore
 2009
 2002
 2010
+2015
 2001
 2001
 1998
@@ -217,6 +222,7 @@ Entrata in vigore
 2008
 2002
 
+1° ottobre
 1° febbraio
 1° ottobre
 1° luglio
@@ -231,6 +237,7 @@ Entrata in vigore
 1° gennaio
 1° marzo
 1° aprile
+1° settembre
 1° dicembre
 1° agosto
 1° marzo
@@ -239,10 +246,11 @@ Entrata in vigore
 1° novembre
 1° maggio
 
-RU 2009 83 e 2012 3225.
+RU 2009 83, 2012 3225 e 2016 461.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
 DFAE (www.dfae.admin.ch/trattati).
 
+2015
 2007
 2001
 2002
@@ -257,6 +265,7 @@ DFAE (www.dfae.admin.ch/trattati).
 2010
 2003
 2011
+2015
 2001
 2001
 2001
