@@ -4,8 +4,8 @@ sr: "0.732.321.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/1360_1360_1360"
 title: "Übereinkommen vom 26. September 1986 über die frühzeitige Benachrichtigung bei nuklearen Unfällen"
 lang: "de"
-version: "2013-12-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1360_1360_1360/20131204/de/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1360_1360_1360-20131204-de-pdf-a.pdf"
+version: "2016-01-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1360_1360_1360/20160122/de/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1360_1360_1360-20160122-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 3. März 19882
 Schweizerische Ratifikationsurkunde hinterlegt am 31. Mai 1988
 In Kraft getreten für die Schweiz am 1. Juli 1988
 
-(Stand am 4. Dezember 2013)
+(Stand am 22. Januar 2016)
 
 Die Vertragsstaaten dieses Übereinkommens,
 im Bewusstsein, dass in einer Reihe von Staaten nukleare Tätigkeiten durchgeführt
@@ -36,6 +36,7 @@ Strahlungsfolgen auf ein Mindestmass beschränkt werden können,
 im Hinblick auf die Nützlichkeit zweiseitiger und mehrseitiger Vereinbarungen über
 den Informationsaustausch in diesem Bereich,
 haben folgendes vereinbart:
+
 Art. 1
 
 Anwendungsbereich
@@ -390,7 +391,7 @@ Angenommen von der Generalkonferenz der Internationalen Atomenergie-Organisation
 
 Kernenergie
 
-Geltungsbereich am 4. Dezember 20134
+Geltungsbereich am 22. Januar 20164
 Vertragsstaaten
 
 Ratifikation
@@ -403,7 +404,7 @@ Ratifikationsvorbehalt (U)
 6. Juli
 Albanien
 30. September
-Algerien
+Algerien*
 15. Januar
 Angola
 22. Dezember
@@ -413,9 +414,9 @@ Armenien
 24. August
 Australien*
 22. September
-Bahrain
+Bahrain*
 5. Mai
-Bangladesch*
+Bangladesch
 7. Januar
 Belarus*
 26. Januar
@@ -427,10 +428,12 @@ Bosnien und Herzegowina
 30. Juni
 Botsuana
 11. November
-Brasilien*
+Brasilien
 4. Dezember
 Bulgarien
 24. Februar
+Burkina Faso
+7. August
 Chile
 15. November
 China*
@@ -460,7 +463,7 @@ Gabun
 19. Februar
 Georgien
 6. Oktober
-Griechenland
+Griechenland*
 6. Juni
 Guatemala
 8. August
@@ -487,6 +490,7 @@ Inkrafttreten
 2011 B
 1990
 1988
+2014 B
 2005
 1987
 1991
@@ -525,6 +529,7 @@ Inkrafttreten
 1991
 26. März
 1988
+6. September 2014
 15. Dezember 2005
 11. Oktober
 1987
@@ -566,8 +571,7 @@ Inkrafttreten
 8. September 1988
 
 AS 1988 1360, 1989 398, 1990 1622, 1991 2218, 2005 1849, 2007 3595, 2010 1629,
-2012 383 und 2014 127. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf
-der Internetseite des EDA (www.eda.admin.ch/vertraege).
+2012 383, 2014 127 und 2016 505. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 0.732.321.1
 
@@ -593,7 +597,7 @@ Japan
 Jordanien
 Kambodscha
 Kamerun
-Kanada
+Kanada*
 Kasachstan
 Katar
 Kolumbien
@@ -601,6 +605,8 @@ Korea (Süd-)
 Kroatien
 Kuba*
 Kuwait
+Laos
+Lesotho
 Lettland
 Libanon
 Libyen
@@ -622,7 +628,6 @@ Mosambik
 Myanmar*
 Neuseeland
 Nicaragua*
-Niederlande
 
 28. Januar
 12. November
@@ -644,6 +649,8 @@ Niederlande
 29. September
 8. Januar
 13. Mai
+10. Mai
+17. September
 28. Dezember
 17. April
 13. August
@@ -665,7 +672,6 @@ Niederlande
 18. Dezember
 11. März
 11. November
-23. September
 
 Inkrafttreten
 
@@ -689,6 +695,8 @@ Inkrafttreten
 1992 N
 1991
 2003 B
+2013 B
+2013 B
 1992 B
 1997
 2009 B
@@ -710,7 +718,6 @@ Inkrafttreten
 1997 B
 1987 B
 1993 B
-1991
 
 28. Februar
 1988
@@ -749,6 +756,10 @@ Inkrafttreten
 1991
 13. Juni
 2003
+9. Juni
+2013
+17. Oktober
+2013
 28. Januar
 1993
 18. Mai
@@ -784,9 +795,6 @@ Inkrafttreten
 11. April
 1987
 12. Dezember 1993
-24. Oktober
-1991
-
 9
 
 0.732.321.1
@@ -801,9 +809,15 @@ Nachfolgeerklärung (N)
 Unterzeichnet ohne
 Ratifikationsvorbehalt (U)
 
+Niederlande
+Aruba
+Curaçao
+Karibische Gebiete (Bonaire,
+Sint Eustatius und Saba)
+Sint Maarten
 Nigeria
 Norwegen
-Oman
+Oman*
 Österreich
 Pakistan*
 Panama
@@ -835,13 +849,24 @@ Türkei*
 Ukraine*
 Ungarn
 Uruguay
+Venezuela*
 Vereinigte Arabische Emirate*
 Vereinigte Staaten*
-Vereinigtes Königreich*
-Vietnam*
-Weltgesundheitsorganisation
-(WHO)*
 
+23. September
+23. September
+10. Oktober
+
+1991
+1991
+2010
+
+24. Oktober
+24. Oktober
+10. Oktober
+
+10. Oktober
+10. Oktober
 10. August
 26. September
 9. Juli
@@ -876,11 +901,12 @@ Weltgesundheitsorganisation
 26. Januar
 10. März
 21. Dezember
+22. September
 2. Oktober
 19. September
-9. Februar
-29. September
 
+2010
+2010
 1990
 1986 U
 2009 B
@@ -915,11 +941,14 @@ Weltgesundheitsorganisation
 1987
 1987
 1989 B
+2014 B
 1987 B
 1988
-1990
-1987 B
 
+10. Oktober
+2010
+10. Oktober
+2010
 10. September 1990
 27. Oktober
 1986
@@ -985,23 +1014,19 @@ Weltgesundheitsorganisation
 1987
 21. Januar
 1990
+22. Oktober
+2014
 2. November 1987
 20. Oktober
 1988
-12. März
-1990
-30. Oktober
-1987
-
-10. August
-
-1988 B
-
-10. September 1988
 
 10
 
 Inkrafttreten
+
+1991
+1991
+2010
 
 0.732.321.1
 
@@ -1009,21 +1034,39 @@ Frühzeitige Benachrichtigung bei nuklearen Unfällen. Übereink.
 
 Vertragsstaaten
 
-Weltorganisation für
-Meteorologie (WMO)*
-Zypern
-*
-
 Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
 Unterzeichnet ohne
 Ratifikationsvorbehalt (U)
 
+Inkrafttreten
+
+Vereinigtes Königreich*
+Vietnam*
+Weltgesundheitsorganisation
+(WHO)*
+Weltorganisation für
+Meteorologie (WMO)*
+Zypern
+
+9. Februar
+29. September
+
+1990
+1987 B
+
+12. März
+30. Oktober
+
+10. August
+
+1988 B
+
+10. September 1988
+
 17. April
 4. Januar
-
-Inkrafttreten
 
 1990 B
 1989 B
@@ -1032,13 +1075,16 @@ Inkrafttreten
 4. Februar
 
 1990
+1987
+
+1990
 1989
 
-Vorbehalte und Erklärungen.
-Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Der englische
-Text kann auf der Internetseite der Internationalen Atomenergie Agentur (IAEA):
-http://ola.iaea.org/OLA eingesehen oder bei der Direktion für Völkerrecht,
-Sektion Staatsverträge, 3003 Bern, bezogen werden.
+* Vorbehalte und Erklärungen.
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die englischen
+Texte können auf der Internetseite der Internationalen Atomenergie-Organisation (IAEA)
+www.iaea.org/Publications/Documents/Conventions/ eingesehen oder bei der Direktion für
+Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
 
 11
 

@@ -4,8 +4,8 @@ sr: "0.732.321.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/1360_1360_1360"
 title: "Convenzione del 26 settembre 1986 sulla tempestiva notifica di un incidente nucleare"
 lang: "it"
-version: "2013-12-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1360_1360_1360/20131204/it/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1360_1360_1360-20131204-it-pdf-a.pdf"
+version: "2016-01-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1360_1360_1360/20160122/it/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1360_1360_1360-20160122-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvata dall’Assemblea federale il 3 marzo 19882
 Istrumenti di ratificazione depositati dalla Svizzera il 31 maggio 1988
 Entrata in vigore per la Svizzera il 1° luglio 1988
 
-(Stato 4 dicembre 2013)
+(Stato 22 gennaio 2016)
 
 Gli Stati Parte alla presente Convenzione,
 essendo a conoscenza che in un certo numero di Stati vengono svolte attività nucleari;
@@ -31,8 +31,9 @@ convinti della necessità per gli Stati di fornire al più presto informazioni p
 sugli incidenti nucleari, in modo che le conseguenze radiologiche attraverso le
 frontiere possano essere limitate il più possibile;
 notando l’utilità di intese bilaterali e multilaterali per quanto riguarda lo scambio di
-informazioni in questo settore;
+informazioni in questo settore,
 hanno convenuto quanto segue:
+
 Art. 1
 
 Campo d’applicazione
@@ -59,8 +60,7 @@ ogni impianto di gestione delle scorie radioattive;
 
 RU 1988 1360; FF 1987 III 81
 1
-Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
-presente Raccolta.
+Dal testo originale francese.
 2
 RU 1988 1359
 
@@ -142,7 +142,7 @@ a)
 il momento, la localizzazione esatta se del caso, e la natura dell’incidente
 nucleare;
 
-Notifica di un incidente nucleare. Conv.
+Tempestiva notifica di un incidente nucleare. Conv.
 
 0.732.321.1
 
@@ -264,7 +264,7 @@ per il quale questa dichiarazione sia in vigore.
 
 RS 0.732.011
 
-Notifica di un incidente nucleare. Conv.
+Tempestiva notifica di un incidente nucleare. Conv.
 
 0.732.321.1
 
@@ -383,7 +383,7 @@ L’originale della presente Convenzione, le cui versioni araba, cinese, frances
 inglese, russa e spagnola fanno ugualmente fede, sarà depositato presso il Direttore
 6
 
-Notifica di un incidente nucleare. Conv.
+Tempestiva notifica di un incidente nucleare. Conv.
 
 0.732.321.1
 
@@ -400,7 +400,7 @@ Adottata dalla Conferenza generale dell’Agenzia Internazionale per l’Energia
 
 Energia nucleare
 
-Campo d’applicazione il 4 dicembre 20134
+Campo d’applicazione il 22 gennaio 20164
 Stati partecipanti
 
 Ratifica
@@ -411,25 +411,26 @@ Firmato senza riserva
 di ratificazione (F)
 
 Albania
-Algeria
+Algeria*
 Angola
 Arabia Saudita*
 Argentina*
 Armenia
 Australia*
 Austria
-Bahrein
-Bangladesh*
+Bahrein*
+Bangladesh
 Belarus*
 Belgio
 Bolivia*
 Bosnia e Erzegovina
 Botswana
-Brasile*
+Brasile
 Bulgaria
+Burkina Faso
 Cambogia
 Camerun
-Canada
+Canada*
 Ceca, Repubblica
 Cile
 Cina*
@@ -444,6 +445,7 @@ Cuba*
 Danimarca
 Dominicana, Repubblica
 Egitto*
+El Salvador*
 
 30 settembre
 15 gennaio
@@ -462,6 +464,7 @@ Egitto*
 11 novembre
 4 dicembre
 24 febbraio
+7 agosto
 5 aprile
 17 gennaio
 18 gennaio
@@ -470,7 +473,6 @@ Egitto*
 10 settembre
 4 gennaio
 28 marzo
-14 novembre
 
 2003 A
 2004
@@ -489,6 +491,7 @@ Egitto*
 2011 A
 1990
 1988
+2014 A
 2012 A
 2006
 1990
@@ -497,7 +500,6 @@ Egitto*
 1987
 1989 A
 2003 A
-2006 A
 
 30 ottobre
 15 febbraio
@@ -516,6 +518,7 @@ Egitto*
 11 dicembre
 4 gennaio
 26 marzo
+6 settembre
 5 maggio
 16 febbraio
 18 febbraio
@@ -524,7 +527,6 @@ Egitto*
 11 ottobre
 4 febbraio
 28 aprile
-14 dicembre
 
 2003
 2004
@@ -543,6 +545,7 @@ Egitto*
 2011
 1991
 1988
+2014
 2012
 2006
 1990
@@ -551,8 +554,8 @@ Egitto*
 1987
 1989
 2003
-2006
 
+14 novembre
 8 giugno
 16 settembre
 29 settembre
@@ -560,7 +563,9 @@ Egitto*
 26 settembre
 29 aprile
 6 luglio
+26 gennaio
 
+2006 A
 1990 A
 1991
 1992 S
@@ -568,7 +573,9 @@ Egitto*
 1986 F
 2010 A
 1988
+2005 A
 
+14 dicembre
 9 luglio
 17 ottobre
 8 ottobre
@@ -576,7 +583,9 @@ Egitto*
 27 ottobre
 29 maggio
 6 agosto
+26 febbraio
 
+2006
 1990
 1991
 1991
@@ -584,6 +593,7 @@ Egitto*
 1986
 2010
 1988
+2005
 
 4
 
@@ -592,13 +602,13 @@ Egitto*
 Entrata in vigore
 
 RU 1988 1360, 1989 398, 1990 1622, 1991 2218, 2005 1849, 2007 3595, 2010 1629,
-2012 383 e 2013 127.
+2012 383, 2014 127 e 2016 505.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
 DFAE (www.dfae.admin.ch/trattati).
 
 0.732.321.1
 
-Notifica di un incidente nucleare. Conv.
+Tempestiva notifica di un incidente nucleare. Conv.
 
 Stati partecipanti
 
@@ -609,7 +619,6 @@ successione (S)
 Firmato senza riserva
 di ratificazione (F)
 
-El Salvador*
 Emirati Arabi Uniti*
 Estonia
 Filippine
@@ -620,7 +629,7 @@ Georgia
 Germania*
 Giappone
 Giordania
-Grecia
+Grecia*
 Guatemala
 India*
 Indonesia*
@@ -632,6 +641,8 @@ Israele*
 Italia*
 Kazakistan
 Kuwait
+Laos
+Lesotho
 Lettonia
 Libano
 Libia
@@ -649,8 +660,8 @@ Moldova
 Monaco*
 Mongolia
 Montenegro
+Mozambico
 
-26 gennaio
 2 ottobre
 9 maggio
 5 maggio
@@ -673,6 +684,8 @@ Montenegro
 8 febbraio
 10 marzo
 13 maggio
+10 maggio
+17 settembre
 28 dicembre
 17 aprile
 13 agosto
@@ -690,10 +703,10 @@ Montenegro
 19 luglio
 11 giugno
 21 marzo
+30 ottobre
 
 Entrata in vigore
 
-2005 A
 1987 A
 1994 A
 1997 A
@@ -716,6 +729,8 @@ Entrata in vigore
 1990
 2010 A
 2003 A
+2013 A
+2013 A
 1992 A
 1997
 2009 A
@@ -733,8 +748,8 @@ Entrata in vigore
 1989
 1987
 2007 S
+2009 A
 
-26 febbraio
 2 novembre
 9 giugno
 5 giugno
@@ -757,6 +772,8 @@ Entrata in vigore
 11 marzo
 9 aprile
 13 giugno
+9 giugno
+17 ottobre
 28 gennaio
 18 maggio
 12 settembre
@@ -774,8 +791,8 @@ Entrata in vigore
 19 agosto
 12 luglio
 3 giugno
+29 novembre
 
-2005
 1987
 1994
 1997
@@ -798,6 +815,8 @@ Entrata in vigore
 1990
 2010
 2003
+2013
+2013
 1993
 1997
 2009
@@ -815,7 +834,7 @@ Entrata in vigore
 1989
 1987
 2006
-
+2009
 9
 
 0.732.321.1
@@ -831,8 +850,6 @@ successione (S)
 Firmato senza riserva
 di ratificazione (F)
 
-Mozambico
-30 ottobre
 Myanmar*
 18 dicembre
 Nicaragua*
@@ -843,19 +860,29 @@ Norvegia
 26 settembre
 Nuova Zelanda
 11 marzo
-Oman
+Oman*
 9 luglio
-Organizzazione delle Nazioni Unite 19 ottobre
+Organizzazione delle Nazioni Unite
 per l’Alimentazione e
 l’Agricoltura (FAO)*
+19 ottobre
 Organizzazione Meteorologica
-17 aprile
 Mondiale (OMM)*
+17 aprile
 Organizzazione mondiale della
-10 agosto
 sanità (PMS)*
+10 agosto
 Paesi Bassi
 23 settembre
+Aruba
+23 settembre
+Curaçao
+10 ottobre
+Parte caraibica (Bonaire,
+Sant’Eustachio e Saba)
+10 ottobre
+Sint Maarten
+10 ottobre
 Pakistan*
 11 settembre
 Panama
@@ -902,40 +929,35 @@ Svizzera
 31 maggio
 Tagikistan
 1° settembre
-Tanzania
-27 gennaio
-Thailandia*
-21 marzo
-
 10
 
 Entrata in vigore
 
-2009 A
 1997 A
 1993 A
 1990
 1986 F
 1987 A
 2009 A
-1990 A
 
-29 novembre
 18 gennaio
 12 dicembre
 10 settembre
 27 ottobre
 11 aprile
 8 agosto
-19 novembre
 
-2009
 1998
 1993
 1990
 1986
 1987
 2009
+
+1990 A
+
+19 novembre
+
 1990
 
 1990 A
@@ -945,12 +967,22 @@ Entrata in vigore
 1990
 
 1988 A
+1991
+1991
+2010
 
 10 settembre
+24 ottobre
+24 ottobre
+10 ottobre
 
 1988
-
 1991
+1991
+2010
+
+2010
+2010
 1989 A
 1999
 2013
@@ -974,10 +1006,9 @@ Entrata in vigore
 1987
 1988
 2011 A
-2005 A
-1989
 
-24 ottobre
+10 ottobre
+10 ottobre
 12 ottobre
 2 maggio
 8 marzo
@@ -1001,10 +1032,9 @@ Entrata in vigore
 30 marzo
 1° luglio
 1° ottobre
-26 febbraio
-21 aprile
 
-1991
+2010
+2010
 1989
 1999
 2013
@@ -1028,12 +1058,10 @@ Entrata in vigore
 1987
 1988
 2011
-2005
-1989
 
 0.732.321.1
 
-Notifica di un incidente nucleare. Conv.
+Tempestiva notifica di un incidente nucleare. Conv.
 
 Stati partecipanti
 
@@ -1044,50 +1072,65 @@ successione (S)
 Firmato senza riserva
 di ratificazione (F)
 
+Tanzania
+Thailandia*
 Tunisia
 Turchia*
 Ucraina*
 Ungheria
 Uruguay
+Venezuela*
 Vietnam*
 
+27 gennaio
+21 marzo
 24 febbraio
 3 gennaio
 26 gennaio
 10 marzo
 21 dicembre
+22 settembre
 29 settembre
 
 *
 
 Entrata in vigore
 
+2005 A
+1989
 1989
 1991
 1987
 1987
 1989 A
+2014 A
 1987 A
 
+26 febbraio
+21 aprile
 27 marzo
 3 febbraio
 26 febbraio
 10 aprile
 21 gennaio
+22 ottobre
 30 ottobre
 
+2005
+1989
 1989
 1991
 1987
 1987
 1990
+2014
 1987
 
 Riserve e dichiarazioni.
-Le riserve e le dichiarazioni non sono pubblicate nella RU. I testi inglesi possono essere
-consultati sul sito Internet dell'Agenzia Internazionale per l’Energia Atomica (IAEA)
-www.iaea.org/Publications/Documents/Infcircs/, oppure ottenuti presso la Direzione del
-diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
+Le riserve e dichiarazioni non sono pubblicate nella RU. Il testo, in inglese, può essere
+consultato sul sito Internet dell’Agenzia internazionale per l’energia atomica (AIEA)
+www.iaea.org/Publications/Documents/Conventions/ oppure ottenuto presso la Direzione
+del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
 
 11
 
