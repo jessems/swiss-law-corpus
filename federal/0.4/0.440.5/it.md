@@ -4,8 +4,8 @@ sr: "0.440.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/1996/2965_2965_2965"
 title: "Convenzione europea del 16 gennaio 1992 per la salvaguardia del patrimonio archeologico (riveduta)"
 lang: "it"
-version: "2013-05-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2965_2965_2965/20130524/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2965_2965_2965-20130524-it-pdf-a.pdf"
+version: "2016-01-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2965_2965_2965/20160122/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2965_2965_2965-20160122-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,31 +21,30 @@ Approvata dall’Assemblea federale il 6 dicembre 19952
 Ratificata dalla Svizzera con strumento depositato il 27 marzo 1996
 Entrata in vigore per la Svizzera il 28 settembre 1996
 
-(Stato 24 maggio 2013)
+(Stato 22 gennaio 2016)
 
 Preambolo
 Gli Stati membri del Consiglio d’Europa e gli altri Stati, parti contraenti della Convenzione culturale europea, firmatari della presente Convenzione (riveduta),
-Considerato che lo scopo del Consiglio d’Europa è di realizzare un’unione più stretta
+considerato che lo scopo del Consiglio d’Europa è di realizzare un’unione più stretta
 tra i suoi Membri al fine, in particolare, di salvaguardare e promuovere gli ideali e i
 principi che sono loro patrimonio comune;
-Vista la Convenzione culturale europea, firmata a Parigi il 19 dicembre 19543, e in
+vista la Convenzione culturale europea, firmata a Parigi il 19 dicembre 19543, e in
 particolare gli articoli 1 e 5;
-Vista la Convenzione per la salvaguardia del patrimonio architettonico europeo, firmata a Granada il 3 ottobre 19854;
-Vista la Convenzione europea sui delitti concernenti i beni culturali, firmata a Delfi
-il 23 giugno 1985;
-Viste le raccomandazioni dell’Assemblea parlamentare relative all’archeologia, e in
+vista la Convenzione per la salvaguardia del patrimonio architettonico europeo, firmata a Granada il 3 ottobre 19854;
+vista la Convenzione europea sui delitti concernenti i beni culturali, firmata a Delfi il
+23 giugno 1985;
+viste le raccomandazioni dell’Assemblea parlamentare relative all’archeologia, e in
 particolare le Raccomandazioni 848 (1978), 921 (1981) e 1072 (1988);
-Vista la Raccomandazione no. R (89) 5 relativa alla protezione e alla valorizzazione
+vista la Raccomandazione no. R (89) 5 relativa alla protezione e alla valorizzazione
 del patrimonio archeologico nel contesto della pianificazione urbana e rurale;
-Ricordando che il patrimonio archeologico è un elemento essenziale per la conoscenza del passato delle civiltà;
-Riconoscendo che il patrimonio archeologico europeo, testimone della storia antica,
-è gravemente minacciato dal moltiplicarsi dei grandi lavori di pianificazione del territorio e dai rischi naturali, dagli scavi clandestini o privi di carattere scientifico, o
+ricordando che il patrimonio archeologico è un elemento essenziale per la conoscenza del passato delle civiltà;
+riconoscendo che il patrimonio archeologico europeo, testimone della storia antica, è
+gravemente minacciato dal moltiplicarsi dei grandi lavori di pianificazione del territorio e dai rischi naturali, dagli scavi clandestini o privi di carattere scientifico, o
 dall’insufficiente informazione del pubblico;
 
 RU 1996 2965; FF 1995 III 429
 1
-Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc della
-presente Raccolta.
+Dal testo originale francese.
 2
 RU 1996 2964
 3
@@ -59,13 +58,13 @@ RS 0.440.4
 
 Arti. Cultura
 
-Affermando l’importanza di istituire, laddove non esistano ancora, procedure di
+affermando l’importanza di istituire, laddove non esistano ancora, procedure di
 controllo amministrativo e scientifico, e la necessità di integrare la protezione dell’archeologia nelle politiche di pianificazione urbana e rurale, e di sviluppo culturale;
-Sottolineando che la responsabilità della protezione del patrimonio archeologico
+sottolineando che la responsabilità della protezione del patrimonio archeologico
 incombe non solo allo Stato direttamente interessato, ma anche all’insieme dei paesi
 europei, al fine di ridurre i rischi di degrado e promuovere la conservazione, favorendo gli scambi di esperti e d’esperienze;
-Vista la necessità di completare i principi formulati dalla Convenzione europea per
-la salvaguardia del patrimonio archeologico, firmata a Londra il 6 marzo 19695, in
+vista la necessità di completare i principi formulati dalla Convenzione europea per la
+salvaguardia del patrimonio archeologico, firmata a Londra il 6 marzo 19695, in
 seguito all’evoluzione delle politiche di pianificazione del territorio nei paesi europei,
 hanno convenuto quanto segue:
 
@@ -97,13 +96,14 @@ Identificazione del patrimonio e misure di protezione
 Art. 2
 Ogni Parte si impegna ad adottare, secondo le modalità proprie a ciascuno Stato, un
 regime giuridico per la protezione del patrimonio archeologico che preveda:
+
 5
 
 2
 
 [RU 1970 1223. RU 1996 2785]
 
-Salvaguardia del patrimonio archeologico. Conv.
+Salvaguardia del patrimonio archeologico. Conv. europea
 
 0.440.5
 
@@ -210,9 +210,9 @@ ad aumentare i mezzi materiali dell’archeologia preventiva:
 a) adottando disposizioni utili affinché, in caso di importanti lavori pubblici o privati di sistemazione, siano previsti fondi, provenienti in
 maniera appropriata dal settore pubblico e da quello privato, che si
 assumano la totalità dei costi delle operazioni archeologiche necessarie
-legate a questi lavori;
+legate a questi lavori,
 
-Salvaguardia del patrimonio archeologico. Conv.
+Salvaguardia del patrimonio archeologico. Conv. europea
 
 b)
 
@@ -291,7 +291,7 @@ impedire che essi acquistino elementi del patrimonio archeologico sospettati
 di provenire da scoperte incontrollate, da scavi illeciti o di essere stati sottratti a scavi ufficiali;
 iv) per i musei e le altre istituzioni analoghe situate sul territorio di una delle
 Parti, ma la cui politica d’acquisto non è soggetta al controllo dello Stato:
-a) a trasmettere loro il testo della presente Convenzione (riveduta);
+a) a trasmettere loro il testo della presente Convenzione (riveduta),
 b) a fare tutto il possibile per garantire il rispetto da parte dei suddetti
 musei e istituzioni dei principi formulati nel paragrafo 3 qui sopra;
 v)
@@ -317,7 +317,7 @@ a prestarsi una mutua assistenza tecnica e scientifica, sotto forma di uno
 scambio di esperienze e di esperti nelle materie relative al patrimonio
 archeologico;
 
-Salvaguardia del patrimonio archeologico. Conv.
+Salvaguardia del patrimonio archeologico. Conv. europea
 
 ii)
 
@@ -420,7 +420,7 @@ indirizzata al Segretario Generale. Il ritiro avrà effetto sei mesi dopo la dat
 
 RS 0.192.030
 
-Salvaguardia del patrimonio archeologico. Conv.
+Salvaguardia del patrimonio archeologico. Conv. europea
 
 0.440.5
 
@@ -462,7 +462,7 @@ o alla Comunità economica europea invitati ad aderire alla presente Convenzione
 
 Arti. Cultura
 
-Campo d’applicazione il 24 maggio 20139
+Campo d’applicazione il 22 gennaio 20169
 Stati partecipanti
 
 Ratifica
@@ -471,6 +471,7 @@ Adesione (A)
 Albania
 Andorra
 Armenia
+Austria
 Azerbaigian
 Belgio
 Bosnia ed Erzegovina
@@ -486,6 +487,7 @@ Georgia
 Germania
 Grecia
 Irlanda
+Italia
 Lettonia
 Liechtenstein
 Lituania
@@ -505,12 +507,11 @@ Regno Unito
 Isola di Man
 Jersey
 Romania
-Santa Sede
-Serbia
 
 19 febbraio
 26 giugno
 17 dicembre
+23 gennaio
 28 marzo
 8 ottobre
 14 dicembre
@@ -526,6 +527,7 @@ Serbia
 22 gennaio
 10 luglio
 18 marzo
+30 giugno
 29 luglio
 1° luglio
 7 dicembre
@@ -540,6 +542,7 @@ Serbia
 2008
 1998
 2004
+2015
 2000 A
 2010
 2010
@@ -555,6 +558,7 @@ Serbia
 2003
 2006
 1997
+2015
 2003
 1996
 1999
@@ -569,6 +573,7 @@ Serbia
 20 agosto
 27 dicembre
 18 giugno
+24 luglio
 29 settembre
 9 aprile
 15 giugno
@@ -584,6 +589,7 @@ Serbia
 23 luglio
 11 gennaio
 19 settembre
+31 dicembre
 30 gennaio
 2 gennaio
 8 giugno
@@ -598,6 +604,7 @@ Serbia
 2008
 1998
 2005
+2015
 2000
 2011
 2011
@@ -613,6 +620,7 @@ Serbia
 2003
 2007
 1997
+2015
 2004
 1997
 2000
@@ -632,8 +640,6 @@ Serbia
 19 settembre
 19 settembre
 20 novembre
-7 maggio
-14 settembre
 
 2007
 2007
@@ -643,8 +649,6 @@ Serbia
 2000
 2000
 1997
-1999
-2009
 
 12 dicembre
 12 dicembre
@@ -654,8 +658,6 @@ Serbia
 20 marzo
 20 marzo
 21 maggio
-8 novembre
-15 marzo
 
 2007
 2007
@@ -665,8 +667,6 @@ Serbia
 2001
 2001
 1998
-1999
-2010
 
 9
 
@@ -674,19 +674,23 @@ Serbia
 
 Entrata in vigore
 
-RU 1996 2965, 2003 2427, 2006 789, 2010 3855 e 2013 1589.
+RU 1996 2965, 2003 2427, 2006 789, 2010 3855, 2013 1589 e 2016 417.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
 DFAE (www.dfae.admin.ch/trattati).
 
 0.440.5
 
-Salvaguardia del patrimonio archeologico. Conv.
+Salvaguardia del patrimonio archeologico. Conv. europea
 
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 
+Russia
+San Marino
+Santa Sede
+Serbia
 Slovacchia
 Slovenia
 Spagna
@@ -696,6 +700,10 @@ Turchia
 Ucraina
 Ungheria
 
+12 ottobre
+12 novembre
+7 maggio
+14 settembre
 31 ottobre
 7 maggio
 31 marzo
@@ -705,8 +713,15 @@ Ungheria
 26 febbraio
 9 febbraio
 
+a
+b
+
 Entrata in vigore
 
+2011
+2015
+1999
+2009
 2000
 1999
 2011
@@ -716,6 +731,10 @@ Entrata in vigore
 2004
 1993
 
+13 aprile
+13 maggio
+8 novembre
+15 marzo
 1° maggio
 8 novembre
 1° ottobre
@@ -725,6 +744,10 @@ Entrata in vigore
 27 agosto
 25 maggio
 
+2012
+2016
+1999
+2010
 2001
 1999
 2011
@@ -734,8 +757,8 @@ Entrata in vigore
 2004
 1995
 
-a La Conv. non s’applica alle Isole Färöer né alla Groenlandia.
-b Per il Regno in Europa.
+La Conv. non s’applica alle Isole Färöer né alla Groenlandia.
+Per il Regno in Europa.
 
 11
 

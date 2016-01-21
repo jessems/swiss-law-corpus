@@ -4,8 +4,8 @@ sr: "0.440.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/1996/2965_2965_2965"
 title: "Europäisches Übereinkommen vom 16. Januar 1992 zum Schutz des archäologischen Erbes (revidierte Fassung)"
 lang: "de"
-version: "2013-05-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2965_2965_2965/20130524/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2965_2965_2965-20130524-de-pdf-a.pdf"
+version: "2016-01-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2965_2965_2965/20160122/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2965_2965_2965-20160122-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 6. Dezember 19952
 Schweizerische Ratifikationsurkunde hinterlegt am 27. März 1996
 Für die Schweiz in Kraft getreten am 28. September 1996
 
-(Stand am 24. Mai 2013)
+(Stand am 22. Januar 2016)
 
 Präambel
 Die Mitgliedstaaten des Europarats und die anderen Staaten, Vertragsparteien des
@@ -56,7 +56,7 @@ SR 0.440.4
 
 0.440.5
 
-Kunst, Kultur
+Kunst. Kultur
 
 in Bekräftigung der Tatsache, dass es wichtig ist, geeignete verwaltungsmässige und
 wissenschaftliche Überwachungsverfahren einzuführen, soweit sie noch nicht vorhanden sind, und dass es notwendig ist, den Schutz des archäologischen Erbes in
@@ -99,7 +99,7 @@ gleichviel ob an Land oder unter Wasser.
 
 [AS 1970 1227. AS 1996 2785]
 
-Schutz des archäologischen Erbes
+Schutz des archäologischen Erbes. Europäisches Übereink.
 
 0.440.5
 
@@ -118,8 +118,8 @@ ii)
 sie schafft archäologische Schutzzonen auch dort, wo auf der Erdoberfläche
 oder unter Wasser keine Überreste sichtbar sind, um die von künftigen Generationen zu untersuchenden Zeugnisse der Vergangenheit zu erhalten;
 
-iii) sie verpflichtet den Entdecker eines zufälligen Fundes von Elementen archäologischen Erbes, den Fund den zuständigen Behörden zu melden, und
-stellt den Fund zu Untersuchungszwecken zur Verfügung.
+iii) sie verpflichtet den Entdecker eines zufälligen Fundes von Elementen archäologischen Erbes, den Fund den zuständigen Behörden zu melden, und stellt
+den Fund zu Untersuchungszwecken zur Verfügung.
 Art. 3
 Zur Bewahrung des archäologischen Erbes und um die wissenschaftliche Bedeutung
 archäologischer Forschungsarbeit zu gewährleisten, verpflichtet sich jede Vertragspartei,
@@ -147,7 +147,7 @@ Staates dies vorsieht.
 
 0.440.5
 
-Kunst, Kultur
+Kunst. Kultur
 
 Art. 4
 Jede Vertragspartei verpflichtet sich, Massnahmen zum physischen Schutz des
@@ -196,7 +196,7 @@ v)
 sicherzustellen, dass die Öffnung archäologischer Stätten für die Öffentlichkeit, insbesondere notwendige bauliche Vorkehrungen für die Aufnahme
 grosser Besucherzahlen, den archäologischen und wissenschaftlichen Charakter der Stätten und ihrer Umgebung nicht nachteilig beeinflusst.
 
-Schutz des archäologischen Erbes
+Schutz des archäologischen Erbes. Europäisches Übereink.
 
 0.440.5
 
@@ -243,7 +243,7 @@ beeinträchtigt wird;
 0.440.5
 ii)
 
-Kunst, Kultur
+Kunst. Kultur
 
 die zentrale Erfassung von Informationen über bereits laufende archäologische Forschungs- und Ausgrabungsarbeiten zu fördern und zur Aufstellung
 internationaler Forschungsprogramme beizutragen.
@@ -284,7 +284,7 @@ a. diesen Museen und Einrichtungen den Wortlaut dieses (revidierten)
 
 6
 
-Schutz des archäologischen Erbes
+Schutz des archäologischen Erbes. Europäisches Übereink.
 
 b.
 v)
@@ -337,7 +337,7 @@ SR 0.192.030
 0.440.5
 ii)
 
-Kunst, Kultur
+Kunst. Kultur
 
 dem Ministerkomitee des Europarates Massnahmen zur Durchführung des
 (revidierten) Übereinkommens vorschlagen, darunter auch mehrseitige Tätigkeiten, eine Revision oder Änderung des (revidierten) Übereinkommens
@@ -372,7 +372,7 @@ dass er das Übereinkommen vom 6. Mai 1969 bis zum Inkrafttreten dieses (revidie
 
 [AS 1970 1227. AS 1996 2785]
 
-Schutz des archäologischen Erbes
+Schutz des archäologischen Erbes. Europäisches Übereink.
 
 0.440.5
 
@@ -408,7 +408,7 @@ SR 0.192.030
 
 0.440.5
 
-Kunst, Kultur
+Kunst. Kultur
 
 i)
 
@@ -434,9 +434,9 @@ eingeladen werden, beglaubigte Abschriften.
 
 0.440.5
 
-Schutz des archäologischen Erbes
+Schutz des archäologischen Erbes. Europäisches Übereink.
 
-Geltungsbereich am 24. Mai 20139
+Geltungsbereich am 22. Januar 20169
 Vertragsstaaten
 
 Ratifikation
@@ -460,6 +460,7 @@ Georgien
 Griechenland
 Heiliger Stuhl
 Irland
+Italien
 Kroatien
 Lettland
 Liechtenstein
@@ -474,15 +475,14 @@ Karibische Gebiete (Bonaire,
 Sint Eustatius und Saba)
 Sint Maarten
 Norwegen
+Österreich
 Polen
 Portugal
 Rumänien
+Russland
+San Marino
 Schweden
 Schweiz
-Serbien
-Slowakei
-Slowenien
-Spanien
 
 19. Februar
 2008
@@ -511,6 +511,8 @@ Spanien
 1999
 18. März
 1997
+30. Juni
+2015
 6. August
 2004
 29. Juli
@@ -557,6 +559,7 @@ Spanien
 2007
 8. November 1999
 19. September 1997
+31. Dezember 2015
 7. Februar
 2005
 30. Januar
@@ -581,47 +584,44 @@ Spanien
 11. Juni
 2007
 20. September 1995
+23. Januar
+2015
 30. Januar
 1996
 5. August
 1998
 20. November 1997
+12. Oktober
+2011
+12. November 2015
 11. Oktober
 1995
 27. März
 1996
-14. September 2009
-31. Oktober
-2000
-7. Mai
-1999
-31. März
-2011
 
 12. Dezember 2007
 12. Dezember 2007
 21. März
 1996
+24. Juli
+2015
 31. Juli
 1996
 6. Februar
 1999
 21. Mai
 1998
+13. April
+2012
+13. Mai
+2016
 12. April
 1996
 28. September 1996
-15. März
-2010
-1. Mai
-2001
-8. November 1999
-1. Oktober
-2011
 
 9
 
-AS 1996 2965, 2003 2427, 2006 789, 2010 3855 und 2013 1589.
+AS 1996 2965, 2003 2427, 2006 789, 2010 3855, 2013 1589 und 2016 417.
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
 EDA (www.eda.admin.ch/vertraege).
 
@@ -629,7 +629,7 @@ EDA (www.eda.admin.ch/vertraege).
 
 0.440.5
 
-Kunst, Kultur
+Kunst. Kultur
 
 Vertragsstaaten
 
@@ -638,6 +638,10 @@ Beitritt (B)
 
 Inkrafttreten
 
+Serbien
+Slowakei
+Slowenien
+Spanien
 Tschechische Republik
 Türkei
 Ukraine
@@ -647,6 +651,13 @@ Insel Man
 Jersey
 Zypern
 
+14. September 2009
+31. Oktober
+2000
+7. Mai
+1999
+31. März
+2011
 22. März
 2000
 29. November 1999
@@ -660,6 +671,13 @@ Zypern
 26. April
 2000
 
+15. März
+2010
+1. Mai
+2001
+8. November 1999
+1. Oktober
+2011
 23. September 2000
 30. Mai
 2000
