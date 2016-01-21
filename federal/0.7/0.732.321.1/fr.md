@@ -4,8 +4,8 @@ sr: "0.732.321.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/1360_1360_1360"
 title: "Convention du 26 septembre 1986 sur la notification rapide d'un accident nucléaire"
 lang: "fr"
-version: "2013-12-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1360_1360_1360/20131204/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1360_1360_1360-20131204-fr-pdf-a.pdf"
+version: "2016-01-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1360_1360_1360/20160122/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1360_1360_1360-20160122-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,9 +20,9 @@ Approuvée par l’Assemblée fédérale le 3 mars 19881
 Instrument de ratification déposé par la Suisse le 31 mai 1988
 Entrée en vigueur pour la Suisse le 1er juillet 1988
 
-(Etat le 4
+(Etat le 22
 
-décembre 2013)
+janvier 2016)
 
 Les Etats Parties à la présente Convention,
 sachant que des activités nucléaires sont menées dans un certain nombre d’Etats,
@@ -35,6 +35,7 @@ convaincus de la nécessité pour les Etats de fournir les informations pertinen
 les accidents nucléaires aussitôt que possible de façon que les conséquences radiologiques transfrontières puissent être limitées le plus possible,
 notant l’utilité des arrangements bilatéraux et multilatéraux sur l’échange d’informations dans ce domaine,
 sont convenus de ce qui suit:
+
 Art. 1
 
 Champ d’application
@@ -57,10 +58,6 @@ c)
 
 toute installation de gestion des déchets radioactifs;
 
-d)
-
-le transport et le stockage de combustibles nucléaires ou de déchets radioactifs,
-
 RO 1988 1360
 1
 RO 1988 1359
@@ -70,6 +67,10 @@ RO 1988 1359
 0.732.321.1
 
 Energie nucléaire
+
+d)
+
+le transport et le stockage de combustibles nucléaires ou de déchets radioactifs,
 
 e)
 
@@ -136,6 +137,10 @@ données suivantes, dans la mesure où l’Etat Partie notificateur les possède
 
 2
 
+Notification rapide d’un accident nucléaire. Conv.
+
+0.732.321.1
+
 a)
 
 le moment, la localisation exacte quand cela est approprié, et la nature de
@@ -144,10 +149,6 @@ l’accident nucléaire;
 b)
 
 l’installation ou l’activité en cause;
-
-Notification rapide d’un accident nucléaire. Conv.
-
-0.732.321.1
 
 c)
 
@@ -303,8 +304,7 @@ Art. 13
 
 Application provisoire
 
-Un Etat peut, lors de la signature ou à une date ultérieure précédant l’entrée en vigueur de la présente Convention pour lui, déclarer qu’il appliquera la présente
-Convention à titre provisoire.
+Un Etat peut, lors de la signature ou à une date ultérieure précédant l’entrée en vigueur de la présente Convention pour lui, déclarer qu’il appliquera la présente Convention à titre provisoire.
 Art. 14
 
 Amendements
@@ -395,20 +395,20 @@ quatre-vingt-six.
 
 Energie nucléaire
 
-Champ d’application le 4 décembre 20133
+Champ d’application le 22 janvier 20163
 Etats parties
 
 Ratification
 Adhésion (A)
 Déclaration de
 succession (S)
-Signature sans
-réserve de ratification
-(Si)
+Signature
+sans réserve de
+ratification (Si)
 
 Afrique du Sud*
 Albanie
-Algérie
+Algérie*
 Allemagne*
 Angola
 Arabie Saoudite*
@@ -416,32 +416,31 @@ Argentine*
 Arménie
 Australie*
 Autriche
-Bangladesh*
-Bahreïn
+Bahreïn*
+Bangladesh
 Bélarus*
 Belgique
 Bolivie*
 Bosnie et Herzégovine
 Botswana
-Brésil*
+Brésil
 Bulgarie
+Burkina Faso
 Cambodge
 Cameroun
-Canada
+Canada*
 Chili
 Chine*
 Chypre
 Colombie
-Communauté européenne de
-l’énergie atomique
+Communauté européenne
+de l’énergie atomique
 (CEEA/EURATOM)*
 Corée (Sud)
 Costa Rica
 Croatie
 Cuba*
 Danemark
-Egypte*
-El Salvador*
 
 10 août
 30 septembre
@@ -453,8 +452,8 @@ El Salvador*
 24 août
 22 septembre
 18 février
-7 janvier
 5 mai
+7 janvier
 26 janvier
 4 janvier
 22 août
@@ -462,6 +461,7 @@ El Salvador*
 11 novembre
 4 décembre
 24 février
+7 août
 5 avril
 17 janvier
 18 janvier
@@ -480,8 +480,8 @@ El Salvador*
 1993 A
 1987
 1988
-1988 A
 2011 A
+1988 A
 1987
 1999
 2003 A
@@ -489,6 +489,7 @@ El Salvador*
 2011 A
 1990
 1988
+2014 A
 2012 A
 2006
 1990
@@ -507,8 +508,8 @@ El Salvador*
 24 septembre
 23 octobre
 20 mars
-7 février
 4 juin
+7 février
 26 février
 4 février
 21 septembre
@@ -516,6 +517,7 @@ El Salvador*
 11 décembre
 4 janvier
 26 mars
+6 septembre
 5 mai
 16 février
 18 février
@@ -534,8 +536,8 @@ El Salvador*
 1993
 1987
 1988
-1988
 2011
+1988
 1987
 1999
 2003
@@ -543,6 +545,7 @@ El Salvador*
 2011
 1991
 1988
+2014
 2012
 2006
 1990
@@ -557,8 +560,6 @@ El Salvador*
 29 septembre
 8 janvier
 26 septembre
-6 juillet
-26 janvier
 
 2006 A
 1990 A
@@ -566,8 +567,6 @@ El Salvador*
 1992 S
 1991
 1986 Si
-1988
-2005 A
 
 14 décembre
 9 juillet
@@ -575,8 +574,6 @@ El Salvador*
 8 octobre
 8 février
 27 octobre
-6 août
-26 février
 
 2006
 1990
@@ -584,8 +581,6 @@ El Salvador*
 1991
 1991
 1986
-1988
-2005
 
 3
 
@@ -594,12 +589,13 @@ El Salvador*
 Entrée en vigueur
 
 RO 1988 1367, 1989 398, 1990 1622, 1991 2218, 2005 1849, 2007 3595, 2010 1629,
-2012 383 et 2014 127. Une version du champ d’application mise à jour est publiée sur le
-site web du DFAE (www.dfae.admin.ch/traites).
-
-Notification rapide d’un accident nucléaire. Conv.
+2012 383, 2014 127, 2016 505.
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(www.dfae.admin.ch/traites).
 
 0.732.321.1
+
+Notification rapide d’un accident nucléaire. Conv.
 
 Etats parties
 
@@ -607,12 +603,12 @@ Ratification
 Adhésion (A)
 Déclaration de
 succession (S)
-Signature sans
-réserve de ratification
-(Si)
+Signature
+sans réserve de
+ratification (Si)
 
-Entrée en vigueur
-
+Egypte*
+El Salvador*
 Emirats arabes unis*
 Espagne*
 Estonie
@@ -621,7 +617,7 @@ Finlande
 France*
 Gabon
 Géorgie
-Grèce
+Grèce*
 Guatemala
 Hongrie
 Inde*
@@ -636,6 +632,8 @@ Japon
 Jordanie
 Kazakhstan
 Koweït
+Laos
+Lesotho
 Lettonie
 Liban
 Libye
@@ -651,82 +649,97 @@ Mauritanie
 Mexique
 Moldova
 Monaco*
-Mongolie
-Monténégro
-Mozambique
-Myanmar*
 
+6 juillet
+26 janvier
 2 octobre
-1987 A
-13 septembre 1989
+13 septembre
 9 mai
-1994 A
-19 septembre 1988
-11 décembre 1986
+19 septembre
+11 décembre
 6 mars
-1989
 19 février
-2008 A
 6 octobre
-2010 A
 6 juin
-1991
 8 août
-1988
 10 mars
-1987
 28 janvier
-1988
-12 novembre 1993
+12 novembre
 9 octobre
-2000
 21 juillet
-1988
-13 septembre 1991
-27 septembre 1989
+13 septembre
+27 septembre
 25 mai
-1989
 8 février
-1990
 9 juin
-1987
-11 décembre 1987
+11 décembre
 10 mars
-2010 A
 13 mai
-2003 A
-28 décembre 1992 A
-17 avril
-1997
-13 août
-2009 A
-19 avril
-1994
-16 novembre 1994 A
-26 septembre 2000
-20 septembre 1996 S
-1er septembre 1987 Si
-1er octobre
-2007
-7 octobre
-1993
-17 août
-1992 A
-19 septembre 2011 A
 10 mai
-1988
+17 septembre
+28 décembre
+17 avril
+13 août
+19 avril
+16 novembre
+26 septembre
+20 septembre
+1er septembre
+1er octobre
+7 octobre
+17 août
+19 septembre
+10 mai
 7 mai
-1998 A
 19 juillet
-1989
-11 juin
-1987
-21 mars
-2007 S
-30 octobre
-2009 A
-18 décembre 1997 A
 
+Entrée en vigueur
+
+1988
+2005 A
+1987 A
+1989
+1994 A
+1988
+1986
+1989
+2008 A
+2010 A
+1991
+1988
+1987
+1988
+1993
+2000
+1988
+1991
+1989
+1989
+1990
+1987
+1987
+2010 A
+2003 A
+2013 A
+2013 A
+1992 A
+1997
+2009 A
+1994
+1994 A
+2000
+1996 S
+1987 Si
+2007
+1993
+1992 A
+2011 A
+1988
+1998 A
+1989
+
+6 août
+26 février
 2 novembre
 14 octobre
 9 juin
@@ -750,6 +763,8 @@ Myanmar*
 11 janvier
 9 avril
 13 juin
+9 juin
+17 octobre
 28 janvier
 18 mai
 12 septembre
@@ -765,11 +780,9 @@ Myanmar*
 10 juin
 7 juin
 19 août
-12 juillet
-3 juin
-29 novembre
-18 janvier
 
+1988
+2005
 1987
 1989
 1994
@@ -793,6 +806,8 @@ Myanmar*
 1988
 2010
 2003
+2013
+2013
 1993
 1997
 2009
@@ -808,94 +823,134 @@ Myanmar*
 1988
 1998
 1989
-1987
-2006
-2009
-1998
 9
 
 0.732.321.1
 
-Energie nucléaire
-
 Etats parties
+
+Energie nucléaire
 
 Ratification
 Adhésion (A)
 Déclaration de
 succession (S)
-Signature sans
-réserve de ratification
-(Si)
+Signature
+sans réserve de
+ratification (Si)
 
+Mongolie
+11 juin
+Monténégro
+21 mars
+Mozambique
+30 octobre
+Myanmar*
+18 décembre
 Nicaragua*
+11 novembre
 Nigéria
+10 août
 Norvège
+26 septembre
 Nouvelle-Zélande
-Oman
+11 mars
+Oman*
+9 juillet
 Organisation des Nations Unies
-pour l’alimentation et
-l’agriculture (FAO)*
+pour l’alimentation et l’agriculture
+(FAO)*
+19 octobre
 Organisation météorologique
 mondiale (OMM)*
+17 avril
 Organisation mondiale de la santé
 (OMS)*
-Pakistan*
-Panama
-Paraguay
-Pays-Bas
-Pérou*
-Philippines
-Pologne
-Portugal
-Qatar
-République dominicaine
-République tchèque
-Roumanie*
-Royaume-Uni*
-Russie*
-Saint-Vincent-et-les Grenadines
-Sénégal
-Serbie
-Singapour
-Slovaquie*
-Slovénie
-Sri Lanka*
-Suède
-Suisse
-Tadjikistan
-Tanzanie
-Thaïlande*
-Tunisie
-Turquie*
-Ukraine*
-Uruguay
-
-11 novembre
 10 août
-26 septembre
-11 mars
-9 juillet
+Pakistan*
+11 septembre
+Panama
+1er avril
+Paraguay
+6 février
+Pays-Bas
+23 septembre
+Aruba
+23 septembre
+Curaçao
+10 octobre
+Partie caraïbe (Bonaire,
+Sint Eustatius et Saba)
+10 octobre
+Sint Maarten
+10 octobre
+Pérou*
+17 juillet
+Philippines
+5 mai
+Pologne
+24 mars
+Portugal
+30 avril
+Qatar
+4 novembre
+République dominicaine
+29 avril
+République tchèque
+24 mars
+Roumanie*
+12 juin
+Royaume-Uni*
+9 février
+Russie*
+23 décembre
+Saint-Vincent-et-les Grenadines
+18 septembre
+Sénégal
+24 décembre
+Serbie
+5 février
+Singapour
+15 décembre
+Slovaquie*
+10 février
+Slovénie
+7 juillet
+Sri Lanka*
+11 janvier
+10
 
+Entrée en vigueur
+
+1987
+2007 S
+2009 A
+1997 A
 1993 A
 1990
 1986 Si
 1987 A
 2009 A
 
+12 juillet
+3 juin
+29 novembre
+18 janvier
 12 décembre
 10 septembre
 27 octobre
 11 avril
 8 août
 
+1987
+2006
+2009
+1998
 1993
 1990
 1986
 1987
 2009
-
-19 octobre
 
 1990 A
 
@@ -903,19 +958,58 @@ Uruguay
 
 1990
 
-17 avril
-
 1990 A
 
 18 mai
 
 1990
 
+1988 A
+1989 A
+1999
+2013
+1991
+1991
+2010
+
 10 septembre
 12 octobre
 2 mai
 8 mars
 24 octobre
+24 octobre
+10 octobre
+
+1988
+1989
+1999
+2013
+1991
+1991
+2010
+
+2010
+2010
+1995 A
+1997 A
+1988
+1993
+2005 A
+2010 A
+1993 S
+1990 A
+1990
+1986
+2001 A
+2008
+2002 S
+1997 A
+1993 S
+1992 S
+1991 A
+
+10 octobre
+10 octobre
 17 août
 5 juin
 24 avril
@@ -933,21 +1027,9 @@ Uruguay
 1er janvier
 25 juin
 11 février
-30 mars
-1er juillet
-1er octobre
-26 février
-21 avril
-27 mars
-3 février
-26 février
-21 janvier
 
-1988
-1989
-1999
-2013
-1991
+2010
+2010
 1995
 1997
 1988
@@ -965,73 +1047,6 @@ Uruguay
 1993
 1991
 1991
-1987
-1988
-2011
-2005
-1989
-1989
-1991
-1987
-1990
-
-10
-
-Entrée en vigueur
-
-10 août
-1988 A
-11 septembre 1989 A
-1er avril
-1999
-6 février
-2013
-23 septembre 1991
-17 juillet
-1995 A
-5 mai
-1997 A
-24 mars
-1988
-30 avril
-1993
-4 novembre 2005 A
-29 avril
-2010 A
-24 mars
-1993 S
-12 juin
-1990 A
-9 février
-1990
-23 décembre 1986
-18 septembre 2001 A
-24 décembre 2008
-5 février
-2002 S
-15 décembre 1997 A
-10 février
-1993 S
-7 juillet
-1992 S
-11 janvier
-1991 A
-27 février
-1987
-31 mai
-1988
-1er septembre 2011 A
-27 janvier
-2005 A
-21 mars
-1989
-24 février
-1989
-3 janvier
-1991
-26 janvier
-1987
-21 décembre 1989 A
 
 0.732.321.1
 
@@ -1043,29 +1058,77 @@ Ratification
 Adhésion (A)
 Déclaration de
 succession (S)
-Signature sans
-réserve de ratification
-(Si)
+Signature
+sans réserve de
+ratification (Si)
 
+Suède
+Suisse
+Tadjikistan
+Tanzanie
+Thaïlande*
+Tunisie
+Turquie*
+Ukraine*
+Uruguay
+Venezuela*
 Vietnam*
 
+27 février
+31 mai
+1er septembre
+27 janvier
+21 mars
+24 février
+3 janvier
+26 janvier
+21 décembre
+22 septembre
 29 septembre
-
-*
 
 Entrée en vigueur
 
+1987
+1988
+2011 A
+2005 A
+1989
+1989
+1991
+1987
+1989 A
+2014 A
 1987 A
 
+30 mars
+1er juillet
+1er octobre
+26 février
+21 avril
+27 mars
+3 février
+26 février
+21 janvier
+22 octobre
 30 octobre
 
 1987
+1988
+2011
+2005
+1989
+1989
+1991
+1987
+1990
+2014
+1987
 
-Réserves et déclarations.
+* Réserves et déclarations.
 Les réserves et déclarations ne sont pas publiées au RO. Les textes en anglais peuvent être
 consultés à l’adresse du site Internet de l’Agence internationale de l’énergie atomique
-(AIEA): http://ola.iaea.org/OLA/treaties/multi.asp ou obtenus à la Direction du droit
-international public (DDIP), Section des traités internationaux, 3003 Berne.
+(AIEA) www.iaea.org/Publications/Documents/Conventions ou obtenus à la Direction du
+droit international public (DDIP), Section des traités internationaux, 3003 Berne.
 
 11
 
