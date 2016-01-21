@@ -4,13 +4,14 @@ sr: "0.455"
 eli: "https://fedlex.data.admin.ch/eli/cc/1982/802_802_802"
 title: "Convenzione del 19 settembre 1979 per la conservazione della vita selvatica e dei suoi biotopi in Europa (con All.)"
 lang: "it"
-version: "2010-06-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/802_802_802/20100610/it/pdf-a/fedlex-data-admin-ch-eli-cc-1982-802_802_802-20100610-it-pdf-a.pdf"
+version: "2016-01-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/802_802_802/20160122/it/pdf-a/fedlex-data-admin-ch-eli-cc-1982-802_802_802-20160122-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-0.455
 Traduzione1
+
+0.455
 
 Convenzione
 per la conservazione della vita selvatica e dei suoi biotopi
@@ -20,7 +21,7 @@ Approvata dall’Assemblea federale l’11 dicembre 19802
 Istrumenti di ratificazione depositati dalla Svizzera il 12 marzo 1981
 Entrata in vigore per la Svizzera il 1° giugno 1982
 
-(Stato 10 giugno 2010)
+(Stato 22 gennaio 2016)
 
 Preambolo
 Gli Stati membri del Consiglio d’Europa e gli altri firmatari della presente
@@ -43,10 +44,10 @@ Consci delle numerose domande d’azione comune di governi e istanze internazion
 1972, e dell’Assemblea Consultiva del Consiglio d’Europa;
 Desiderosi in particolare di seguire, nel campo della Conservazione della vita selvatica, le raccomandazioni della Risoluzione numero 2 della seconda Conferenza
 ministeriale europea sull’ambiente,
+Hanno convenuto quanto segue:
 RU 1982 802; FF 1980 III 198
 1
-Il testo originale francese è pubblicato sotto lo stessso numero nell’ediz franc. della
-presente Raccolta.
+Dal testo originale francese.
 2
 Art. 1 cpv. 1 del DF dell’11 dic. 1980 (RU 1982 801).
 
@@ -55,8 +56,6 @@ Art. 1 cpv. 1 del DF dell’11 dic. 1980 (RU 1982 801).
 0.455
 
 Protezione della natura e del paesaggio
-
-Hanno convenuto quanto segue:
 
 Capitolo I
 Disposizioni generali
@@ -89,7 +88,7 @@ minacciati nella loro esistenza.
 
 2
 
-Conservazione della vita selvatica e dei suoi biotopi
+Conservazione della vita selvatica e dei suoi biotopi in Europa. Conv.
 
 0.455
 
@@ -205,7 +204,7 @@ sulle deroghe fatte in virtù del paragrafo precedente. Tale rapporto deve menzi
 
 4
 
-Conservazione della vita selvatica e dei suoi biotopi
+Conservazione della vita selvatica e dei suoi biotopi in Europa. Conv.
 
 –
 
@@ -309,7 +308,7 @@ possono informare il Segretario Generale del Consiglio d’Europa, tre mesi inna
 riunione del Comitato, della loro intenzione di farsi rappresentare da osservatori.
 6
 
-Conservazione della vita selvatica e dei suoi biotopi
+Conservazione della vita selvatica e dei suoi biotopi in Europa. Conv.
 
 0.455
 
@@ -402,7 +401,7 @@ obiezioni.
 
 8
 
-Conservazione della vita selvatica e dei suoi biotopi
+Conservazione della vita selvatica e dei suoi biotopi in Europa. Conv.
 
 0.455
 
@@ -482,7 +481,7 @@ ratificazione, d’accettazione, d’approvazione o d’adesione, formulare una 
 riserve riguardo a certe specie enumerate negli allegati I a III e/o, per talune di
 10
 
-Conservazione della vita selvatica e dei suoi biotopi
+Conservazione della vita selvatica e dei suoi biotopi in Europa. Conv.
 
 0.455
 
@@ -571,9 +570,9 @@ a firmare la presente Convenzione o ad aderirvi.
 
 0.455
 
-Conservazione della vita selvatica e dei suoi biotopi
+Conservazione della vita selvatica e dei suoi biotopi in Europa. Conv.
 
-Campo d’applicazione il 10 giugno 20103
+Campo d’applicazione il 22 gennaio 20163
 Stati partecipanti
 
 Ratifica
@@ -585,7 +584,8 @@ Armenia
 Austria
 Azerbaigian
 Belgio*
-Bosnia e Erzegovina
+Bielorussia*
+Bosnia ed Erzegovina
 Bulgaria*
 Burkina Faso
 Ceca, Repubblica*
@@ -613,10 +613,8 @@ Monaco
 Montenegro
 Norvegia* **
 Paesi Bassi*
-Polonia *
+Polonia*
 Portogallo
-Regno Unito* **
-Akrotiri e Dhekelia
 
 13 gennaio
 13 ottobre
@@ -624,6 +622,7 @@ Akrotiri e Dhekelia
 2 maggio
 28 marzo
 24 agosto
+19 febbraio
 17 novembre
 31 gennaio
 14 giugno
@@ -654,8 +653,6 @@ Akrotiri e Dhekelia
 28 ottobre
 13 settembre
 3 febbraio
-28 maggio
-24 ottobre
 
 3
 
@@ -667,6 +664,7 @@ Entrata in vigore
 1983
 2000 A
 1990
+2013 A
 2008
 1991 A
 1990 A
@@ -697,8 +695,6 @@ Entrata in vigore
 1980
 1995
 1982
-1982
-2001
 
 1° maggio
 1999
@@ -709,8 +705,10 @@ Entrata in vigore
 1° luglio
 2000
 1° dicembre 1990
+1° giugno
+2013
 1° marzo
-2008
+2009
 1° maggio
 1991
 1° ottobre
@@ -760,14 +758,12 @@ Entrata in vigore
 01° gennaio 1996
 1° giugno
 1982
-1° settembre 1982
-24 ottobre
-2001
 
-RU 1982 813 2077, 1984 231, 1985 371, 1986 522, 1987 1028, 1989 181, 1990 1301,
-1991 1029 1911, 1992 1407, 1994 1741, 1996 727 2582, 2004 4999, 2008 3309 e 2010
-3253. Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (http://www.dfae.admin.ch/trattati).
+RU 1982 802 2077, 1984 231, 1985 371, 1986 522, 1987 1028, 1989 181, 1990 1301,
+1991 1029 1895, 1992 1390, 1994 1742, 1996 727 2560, 2004 4999, 2008 3257, 2010
+3253 e 2016 421.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (www.dfae.admin.ch/trattati).
 
 13
 
@@ -780,6 +776,8 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Regno Unito* **
+Akrotiri e Dhekelia
 Isola di Man
 Jersey
 Romania
@@ -796,6 +794,8 @@ Ucraina*
 Ungheria*
 Unione europea
 
+28 maggio
+24 ottobre
 24 agosto
 25 ottobre
 18 maggio
@@ -814,6 +814,8 @@ Unione europea
 
 Entrata in vigore
 
+1982
+2001
 1992
 2002
 1993 A
@@ -830,6 +832,8 @@ Entrata in vigore
 1989 A
 1982
 
+1° settembre
+24 ottobre
 24 agosto
 25 ottobre
 1° settembre
@@ -846,6 +850,8 @@ Entrata in vigore
 1° marzo
 1° settembre
 
+1982
+2001
 1992
 2002
 1993
@@ -862,30 +868,27 @@ Entrata in vigore
 1990
 1982
 
-Riserve e dichiarazioni.
-
-*
-
+* Riserve e dichiarazioni.
 ** Obiezioni.
-
-Le riserve e dichiarazioni non sono pubblicate nella RU. Il testo, in francese e inglese, può
-essere consultato sul sito Internet del Consiglio d’Europa: http://conventions.coe.int oppure
-ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati
-internazionali, 3003 Berna.
+Le riserve e le dichiarazioni non sono pubblicate nella RU. Il testo, in francese e inglese,
+può essere consultato sul sito Internet del Consiglio d’Europa: http://conventions.coe.int
+oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione
+Trattati internazionali, 3003 Berna.
 
 14
 
-Conservazione della vita selvatica e dei suoi biotopi
+Conservazione della vita selvatica e dei suoi biotopi in Europa. Conv.
 
 0.455
 Allegato I4
 
 Specie di flora assolutamente protette
-(Med.)=nel Mediterraneo
+(Med.) = nel Mediterraneo
 
 Algae
 Chlorophyta
 Caulerpa ollivieri (Med.)
+
 Fucophycea
 Cystoseira amentacea (inclus var. stricta et var. spicata) (Med.)
 Cystoseira mediterranea (Med.)
@@ -894,6 +897,7 @@ Cystoseira spinosa (inclus C. adriatica) (Med.)
 Cystoseira zosteroides (Med.)
 Laminaria rodriguezii (Med.)
 Laminaria ochroleuca (Med.)
+
 Rhodophyta
 Goniolithon byssoides (Med.)
 Lithophyllum lichenoides (Med.)
@@ -904,13 +908,12 @@ Pteridophyta
 Aspleniaceae
 Asplenium hemionitis L.
 Asplenium jahandiezii (Litard.) Rouy
+
 Blechnaceae
 Woodwardia radicans (L.) Sm.
+
 Dicksoniaceae
 Culcita macrocarpa C. Presl
-Dryopteridaceae
-Dryopteris corleyi Fraser-Jenk.
-
 4
 
 Nuovo testo giusta l’emendamento del 5 dic. 1997, in vigore dal 6 mar. 1998
@@ -922,27 +925,35 @@ Nuovo testo giusta l’emendamento del 5 dic. 1997, in vigore dal 6 mar. 1998
 
 Protezione della natura e del paesaggio
 
+Dryopteridaceae
+Dryopteris corleyi Fraser-Jenk.
+
 Hymenophyllaceae
 Trichomanes speciosum Willd.
+
 Isoetaceae
 Isoetes boryana Durieu
 Isoetes malinverniana Ces. & De Not.
+
 Marsileaceae
 Marsilea batardae Launert
 Marsilea quadrifolia L.
 Marsilea strigosa Willd.
 Pilularia minuta Durieu ex Braun
+
 Ophioglossaceae
 Botrychium matricariifolium A. Braun ex Koch
 Botrychium multifidum (S. G. Gmelin) Rupr.
 Botrychium simplex Hitchc.
 Ophioglossum polyphyllum A. Braun
+
 Salviniaceae
 Salvinia natans (L.) All.
 
 Gymnospermae
 Cupressaceae
 Tetraclinis articulata (Vahl) Masters
+
 Pinaceae
 Abies nebrodensis (Lojac.) Mattei
 
@@ -951,29 +962,35 @@ Alismataceae
 Alisma wahlenbergii (O. R. Holmb.) Juz.
 Caldesia parnassifolia (L.) Parl.
 Luronium natans (L.) Raf.
+
+16
+
+Conservazione della vita selvatica e dei suoi biotopi in Europa. Conv.
+
+0.455
+
 Amaryllidaceae
 Leucojum nicaeense Ard.
 Narcissus angustifolius Curt.
 Narcissus longispathus Pugsley
 Narcissus nevadensis Pugsley
-16
-
-Conservazione della vita selvatica e dei suoi biotopi
-
-0.455
-
 Narcissus scaberulus Henriq.
 Narcissus triandrus L.
 Narcissus viridiflorus Schousboe
 Sternbergia candida B. Mathew & Baytop
+
 Apocynaceae
 Rhazya orientalis (Decaisne) A. DC.
+
 Araceae
 Arum purpureospathum Boyce
+
 Aristolochiaceae
 Aristolochia samsunensis Davis
+
 Asclepiadaceae
 Vincetoxicum pannonicum (Borhidi) Holub
+
 Boraginaceae
 Alkanna pinardii Boiss.
 Anchusa crispa Viv. (inclu. A. litoreae Moris)
@@ -989,6 +1006,13 @@ Onosma tornensis Javorka
 Onosma troodi Kotschy
 Solenanthus albanicus (Degen et al.) Degen & Baldacci
 Symphytum cycladense Pawl.
+
+17
+
+0.455
+
+Protezione della natura e del paesaggio
+
 Campanulaceae
 Asyneuma giganteum (Boiss.) Bornm.
 Campanula abietina Griseb. et Schenk.
@@ -1000,15 +1024,9 @@ Campanula morettiana Reichenb.
 Campanula romanica Savul.
 Campanula sabatia De Not.
 Jasione lusitanica A. DC.
-
-17
-
-0.455
-
-Protezione della natura e del paesaggio
-
 Physoplexis comosa (L.) Schur
 Trachelium asperuloides Boiss. & Orph.
+
 Caryophyllaceae
 Arenaria nevadensis Boiss. & Reuter
 Arenaria provincialis Chater & Halliday
@@ -1030,6 +1048,12 @@ Petrocoptis grandiflora Rothm.
 Petrocoptis montsicciana O. Bolos Rivas Mart.
 Petrocoptis pseudoviscosa Fernandez Casas
 Saponaria halophila Hedge & Hub.-Mor.
+18
+
+Conservazione della vita selvatica e dei suoi biotopi in Europa. Conv.
+
+0.455
+
 Silene cretacea Fisch. ex Spreng.
 Silene furcata Raf. subsp. angustiflora (Rupr.) Walters
 Silene haussknechtii Heldr. ex Hausskn.
@@ -1042,6 +1066,7 @@ Silene rothmaleri Pinto da Silva
 Silene salsuginea Hub.-Mor.
 Silene sangaria Coode & Cullen
 Silene velutina Pourret ex Loisel.
+
 Chenopodiaceae
 Beta adanensis Pamuk. apud Aellen
 Beta trojana Pamuk. apud Aellen
@@ -1052,23 +1077,26 @@ Microcnemum coralloides (Loscos & Pardo) subsp. anatolicum Wagenitz
 Salicornia veneta Pignatti & Lausi
 Salsola anatolica Aellen
 Suaeda cucullata Aellen
-18
-
-Conservazione della vita selvatica e dei suoi biotopi
-
-0.455
 
 Cistaceae
 Helianthemum alypoides Losa & Rivas Goday
 Helianthemum arcticum (Grosser) Janch.
 Helianthemum caput-felis Boiss.
 Tuberaria major (Willk.) Pinto da Silva & Roseira
+
 Compositae
 Achillea glaberrima Klok.
 Achillea thracica Velen.
 Anacyclus latealatus Hub.-Mor.
 Andryala levitomentosa (E. I. Nayardy) P. D. Sell
 Anthemis glaberrima (Rech. f.) Greuter
+
+19
+
+0.455
+
+Protezione della natura e del paesaggio
+
 Anthemis halophila Boiss. & Bal.
 Anthemis trotzkiana Claus ex Bunge.
 Artemisia granatensis Boiss.
@@ -1103,13 +1131,13 @@ Centaurea peucedanifolia Boiss. & Orph.
 Centaurea pineticola Iljin.
 Centaurea pinnata Pau
 Centaurea pontica Prodan & E. I. Nayardy
-19
+Centaurea pseudoleucolepis Kleop
+20
+
+Conservazione della vita selvatica e dei suoi biotopi in Europa. Conv.
 
 0.455
 
-Protezione della natura e del paesaggio
-
-Centaurea pseudoleucolepis Kleop
 Centaurea pulvinata (G. Blanca) G. Blanca
 Centaurea tchihatcheffii Fich. & Mey.
 Crepis crocifolia Boiss. & Heldr.
@@ -1137,12 +1165,21 @@ Senecio nevadensis Boiss. & Reuter
 Serratula tanaitica P. Smirn.
 Sonchus erzincanicus Matthews
 Wagenitzia lancifolia (Sieber ex Sprengel) Dostal
+
 Convolvulaceae
 Convolvulus argyrothamnos Greuter
 Convolvulus pulvinatus Sa’ad
+
 Cruciferae
 Alyssum akamasicum B. L. Burtt
 Alyssum borzaeanum E. I. Nayardy
+
+21
+
+0.455
+
+Protezione della natura e del paesaggio
+
 Alyssum pyrenaicum Lapeyr. (Ptilotrichum pyrenaicum [Lapeyr.] Boiss.)
 Arabis kennedyae Meikle
 Armoracia macrocarpa (Waldst. & Kit.) Kit. ex Baumg.
@@ -1154,12 +1191,6 @@ Brassica hilarionis Post
 Brassica insularis Moris
 Brassica macrocarpa Guss.
 Brassica sylvestris (I.) Mill. subsp. taurica Tzvel.
-20
-
-Conservazione della vita selvatica e dei suoi biotopi
-
-0.455
-
 Braya purpurasceus (R. Br.) Bunge
 Cochlearia polonica Fröhlich
 Coincya rupestris Rouy (Hutera rupestris P. Porta)
@@ -1183,43 +1214,60 @@ Sisymbrium confertum Stev.
 Sisymbrium supinum L.
 Thlaspi cariense A. Carlström
 Thlaspi jankae A. Kern
+
+22
+
+Conservazione della vita selvatica e dei suoi biotopi in Europa. Conv.
+
+0.455
+
 Cyperaceae
 Carex secalina Willd. ex Wahlenb.
 Eleocharis carniolica Koch
+
 Dioscoreaceae
 Borderea chouardii (Gaussen) Heslot
+
 Dipsacaceae
 Dipsacus cephalarioides Mathews & Kupicha
+
 Droseraceae
 Aldrovanda vesiculosa L.
+
 Ericaceae
 Vaccinium arctostaphylos L.
+
 Euphorbiaceae
 Euphorbia margalidiana Kuhbier & Lewejohann
 Euphorbia nevadensis Boiss. & Reuter
+
 Gentianaceae
 Centaurium rigualii Esteve Chueca
-21
+Centaurium somedanum Lainz
+Gentiana liguistica R. de Vilm. Chopinet
+Gentianella anglica (Pugsley) E. F. Warburg
+
+Geraniaceae
+Erodium astragaloides Boiss. & Reuter
+Erodium chrysanthum L’Herit. ex DC.
+Erodium paularense Fernandez-Gonzalez & Izco
+Erodium rupicola Boiss
+
+Gesneriaceae
+Haberlea rhodopensis Friv.
+Jankaea heldreichii (Boiss.) Boiss.
+Ramonda serbica Pancic
+
+Gramineae
+Avenula hackelii (Henriq.) Holub
+Bromus bromoideus (Lej.) Crepin
+
+23
 
 0.455
 
 Protezione della natura e del paesaggio
 
-Centaurium somedanum Lainz
-Gentiana liguistica R. de Vilm. Chopinet
-Gentianella anglica (Pugsley) E. F. Warburg
-Geraniaceae
-Erodium astragaloides Boiss. & Reuter
-Erodium chrysanthum L’Herit. ex DC.
-Erodium paularense Fernandez-Gonzalez & Izco
-Erodium rupicola Boiss.
-Gesneriaceae
-Haberlea rhodopensis Friv.
-Jankaea heldreichii (Boiss.) Boiss.
-Ramonda serbica Pancic
-Gramineae
-Avenula hackelii (Henriq.) Holub
-Bromus bromoideus (Lej.) Crepin
 Bromus grossus Desf. ex DC.
 Bromus interruptus (Hackel) Druce
 Bromus moesiacus Velen.
@@ -1237,28 +1285,32 @@ Stipa danubialis Dihoru & Roman
 Stipa styriaca Martinovsky
 Stipa syreistschikowii P. Smirn.
 Trisetum subalpestre (Hartm.) Neuman
+
 Grossulariaceae
 Ribes sardoum Martelli
+
 Hypericaceae
 Hypericum aciferum (Greuter) N. K. B. Robson
 Hypericum salsugineum Robson & Hub.-Mor.
+
 Iridaceae
 Crocus abantensis T. Baytop & Mathew
 Crocus cyprius Boiss. & Kotschy
-22
-
-Conservazione della vita selvatica e dei suoi biotopi
-
-0.455
-
 Crocus etruscus Parl.
 Crocus hartmannianus Holmboe
 Crocus robertianus C. D. Brickell
 Gladiolus felicis Mirek
 Iris marsica Ricci & Colasante
+
 Labiatae
 Dracocephalum austriacum L.
 Dracocephalum ruyschiana L.
+24
+
+Conservazione della vita selvatica e dei suoi biotopi in Europa. Conv.
+
+0.455
+
 Micromeria taygetea P. H. Davis
 Nepeta dirphya (Boiss.) Heldr. ex Halacsy
 Nepeta sphaciotica P. H. Davis
@@ -1282,6 +1334,7 @@ Thymus aznavourii Velen.
 Thymus camphoratus Hoffmanns. & Link
 Thymus carnosus Boiss.
 Thymus cephalotos L.
+
 Leguminosae
 Anthyllis hystrix Cardona, Contandr. & E. Sierra
 Astragalus aitosensis Ivanisch.
@@ -1293,15 +1346,15 @@ Astragalus macrocarpus DC. subsp. lefkarensis Agerer-Kirchoff & Meikle
 Astragalus maritimus Moris
 Astragalus peterfii Jav.
 Astragalus physocalyx Fischer
-Astragalus psedopurpureus Gusul.
-Astragalus setosulus Gontsch.
-Astragalus tanaiticus C. Koch.
-23
+25
 
 0.455
 
 Protezione della natura e del paesaggio
 
+Astragalus psedopurpureus Gusul.
+Astragalus setosulus Gontsch.
+Astragalus tanaiticus C. Koch.
 Astragalus tremolsianus Pau
 Astragalus verrucosus Moris
 Cytisus aeolicus Guss. ex Lindl.
@@ -1321,9 +1374,11 @@ Trigonella arenicola Hub.-Mor.
 Trigonella halophila Boiss.
 Trigonella polycarpa Boiss. & Heldr.
 Vicia bifoliolata J. D. Rodriguez
+
 Lentibulariaceae
 Pinguicula crystallina Sibth. & Sm.
 Pinguicula nevadensis (Lindb.) Casper
+
 Liliaceae
 Allium grosii Font Quer
 Allium regelianum A. Beck.
@@ -1332,6 +1387,13 @@ Androcymbium europaeum (Lange) K. Richter
 Androcymbium rechingeri Greuter
 Asparagus lycaonicus Davis
 Asphodelus bento-rainhae Pinto da Silva
+
+26
+
+Conservazione della vita selvatica e dei suoi biotopi in Europa. Conv.
+
+0.455
+
 Chionodoxa lochiae Meikle
 Chionodoxa luciliae Boiss.
 Colchicum arenarium Waldst. & Kit.
@@ -1347,12 +1409,6 @@ Fritillaria euboeica (Rix Doerfler) Rix
 Fritillaria graeca Boiss.
 Fritillaria gussichiae (Degen & Doerfler) Rix
 Fritillaria montana Hoppe.
-24
-
-Conservazione della vita selvatica e dei suoi biotopi
-
-0.455
-
 Fritillaria obliqua Ker-Gawl.
 Fritillaria rhodocanakis Orph. ex Baker
 Fritillaria tuntasia Heldr. ex Halacsy
@@ -1367,19 +1423,32 @@ Tulipa goulimya Sealy & Turrill
 Tulipa hungarica Borbas
 Tulipa praecox Ten.
 Tulipa sprengeri Baker
+
 Linaceae
 Linum dolomiticum Borbas
+
 Lythraceae
 Lythrum flexuosum Lag.
+
+27
+
+0.455
+
+Protezione della natura e del paesaggio
+
 Lythrum thesioides M. Bieb.
+
 Malvaceae
 Kosteletzkya pentacarpos (L.) Ledeb.
+
 Najadaceae
 Caulinia tenuissima (A. br. ex Magnus) Tzvel.
 Najas flexilis (Willd.) Rostk. & W. L. Schmidt
 Najas tenuissima (A. Braun) Magnus
+
 Oleaceae
 Syringa josikaea Jacq. fil.
+
 Orchidaceae
 Cephalanthera cucullata Boiss. & Heldr.
 Comperia comperiana (Steven) Aschers. & Graebner
@@ -1393,29 +1462,33 @@ Ophrys kotschyi Fleischm. & Soo
 Ophrys lunulata Parl.
 Ophrys lycia Renz & Taub.
 Ophrys oestrifera Bieb.
-25
-
-0.455
-
-Protezione della natura e del paesaggio
-
 Ophrys taurica (Aggeenko) Nevski
 Orchis provincialis Balb.
 Orchis punctulata Stev. ex Lindl.
 Platanthera obtusata (Pursh) Lindl. subsp. oligantha (Turcz.) Hulten
 Spiranthes aestivalis (Poiret) L. C. M. Richard
 Steveniella satyrioides (Stev.) Schlechter.
+
 Paeoniaceae
 Paeonia cambessedesii (Willk.) Willk.
 Paeonia clusii F. C. Stern subsp. rhodia (Stearn) Tzanoudakis
 Paeonia officinalis L. subsp. banatica (Rochel) Soo
 Paeonia parnassica Tzanoudakis
+28
+
+Conservazione della vita selvatica e dei suoi biotopi in Europa. Conv.
+
+0.455
+
 Paeonia tenuifolia L.
+
 Palmae
 Phoenix theophrasti Greuter
+
 Papaveraceae
 Papaver lapponicum (Tolm.) Nordh.
 Rupicapnos africana (Lam.) Pomel
+
 Plumbaginaceae
 Armeria pseudarmeria (Murray) Mansfeld
 Armeria rouyana Daveau
@@ -1423,37 +1496,42 @@ Armeria soleirolii (Duby) Godron
 Armeria velutina Welv. ex Boiss. & Reuter
 Limonium anatolicum Hedge
 Limonium tamaricoides Bokhari
+
 Polemoniaceae
 Polemonium boreale Adams
+
 Polygonaceae
 Polygonum praelongum Coode & Cullen
 Rheum rhaponticum L.**
 Rumex rupestris Le Gall
+
 Posidoniacea
 Posidonia oceanica (Med.)
+
 Primulaceae
 Androsace cylindrica DC.
 Androsace mathildae Levier
 Androsace pyrenaica Lam.
 Cyclamen coum Mill.
-26
-
-Conservazione della vita selvatica e dei suoi biotopi
-
-0.455
-
 Cyclamen kuznetzovii Kotov et Czernova.
 Cyclamen mirabile Hildebr.
 Lysimachia minoricensis J. D. Rodriguez
 Primula apennina Widmer
 Primula deorum Velen.
 Primula frondosa Janka
+29
+
+0.455
+
+Protezione della natura e del paesaggio
+
 Primula egaliksensis Wormsk.
 Primula glaucescens Moretti
 Primula palinuri Petagna
 Primula spectabilis Tratt.
 Primula wulfeniana Scot subsp. baumgarteniana (Degen & Moesz) Ludi
 Soldanella villosa Darracq
+
 Ranunculaceae
 Aconitum corsicum Gayer
 Aconitum flerovii Steinb.
@@ -1475,21 +1553,23 @@ Pulsatilla slavica G. Reuss
 Ranunculus fontanus C. Presl
 Ranunculus kykkoensis Meikle
 Ranunculus weyleri Mares
+
 Resedaceae
 Reseda decursiva Forssk. Gibraltar
+
 Rosaceae
 Crataegus dikmensis Pojark
 Geum bulgaricum Panc.
 Potentilla delphinensis Gren. & Godron
 Potentilla emilii-popii E. I. Nayardy
-Potentilla silesiaca Uechtr.
-Pyrus anatolica Browicz
+30
 
-27
+Conservazione della vita selvatica e dei suoi biotopi in Europa. Conv.
 
 0.455
 
-Protezione della natura e del paesaggio
+Potentilla silesiaca Uechtr.
+Pyrus anatolica Browicz
 
 Rubiaceae
 Galium cracoviense Ehrend.
@@ -1498,8 +1578,10 @@ Galium litorale Guss.
 Galium moldavicum (Dobrescu) Franco
 Galium rhodopeum Velen.
 Galium viridiflorum Boiss. & Reuter
+
 Santalaceae
 Thesium ebracteatum Hayne
+
 Saxifragaceae
 Saxifraga berica (Beguinot) D. A. Webb
 Saxifraga cintrana Kuzinsky ex Willk.
@@ -1509,6 +1591,7 @@ Saxifraga presolanensis Engl.
 Saxifraga tombeanensis Boiss. ex Engl.
 Saxifraga valdensis DC.
 Saxifraga vayredana Luizet
+
 Scrophulariaceae
 Antirrhinum charidemi Lange
 Euphrasia marchesettii Wettst. ex Marches.
@@ -1522,6 +1605,12 @@ Linaria ricardoi Cout.
 Linaria tursica B. Valdes & Cabezudo
 Lindernia procumbens (Krocker) Philcox
 Odontites granatensis Boiss.
+31
+
+0.455
+
+Protezione della natura e del paesaggio
+
 Pedicularis sudetica Willd.
 Verbascum afyonense Hub.-Mor.
 Verbascum basivelatum Hub.-Mor.
@@ -1533,34 +1622,40 @@ Veronica euxina Turrill
 Veronica oetaea L.-A. Gustavsson
 Veronica turrilliana Stoj. et Stef.
 
-28
-
-Conservazione della vita selvatica e dei suoi biotopi
-
-0.455
-
 Selaginaceae
 Globularia stygia Orph. ex Boiss.
+
 Solanaceae
 Atropa baetica Willk.
 Mandragora officinarum L.
+
 Thymelaeaceae
 Daphne arbuscula Celak.
 Daphne petraea Leybold
 Daphne rodriguezii Texidor
 Thymelea broterana Coutinho
+
 Trapaceae
 Trapa natans L.
+
 Typhaceae
 Typha minima Funk
 Typha shuttleworthii Koch & Sonder
+
 Ulmaceae
 Zelkova abelicea (Lam.) Boiss.
+
 Umbelliferae
 Angelica heterocarpa Lloyd
 Angelica palustris (Besser) Hoffman
 Apium bermejoi Llorens
 Apium repens (Jacq.) Lag.
+32
+
+Conservazione della vita selvatica e dei suoi biotopi in Europa. Conv.
+
+0.455
+
 Athamanta cortiana Ferrarini
 Bupleurum capillare Boiss. & Heldr.
 Bupleurum dianthifolium Guss.
@@ -1578,15 +1673,10 @@ Rouya polygama (Desf.) Coincy
 Seseli intricatum Boiss.
 Thorella verticillatinundata (Thore) Briq.
 
-29
-
-0.455
-
-Protezione della natura e del paesaggio
-
 Valerianaceae
 Centranthus kellererii (Stoj. Stef. et Georg.) J.K.B. Richardson.
 Centranthus trinervis (Viv.) Beguinot
+
 Violaceae
 Viola athois W. Becker
 Viola cazorlensis Gandoger
@@ -1594,10 +1684,18 @@ Viola cryana Gillot
 Viola delphinantha Boiss.
 Viola hispida Lam.
 Viola jaubertiana Mares & Vigineix
+
 Zannichelliacea
 Cymodocea nodosa (Med.)
+
 Zosteracea
 Zostera marina (Med.)
+
+33
+
+0.455
+
+Protezione della natura e del paesaggio
 
 Bryophyta
 Bryopsida: Anthocerotae
@@ -1607,60 +1705,70 @@ Notothylas orbicularis (Schwein.) Sull.
 Bryopsida: Hepaticae
 Aytoniaceae
 Mannia triandra (Scop.) Grolle
+
 Cephaloziaceae
 Cephalozia macounii (Aust.) Aust.
+
 Codoniaceae
 Petalophyllum ralfsii (Wils.) Nees et Gott. ex Lehm.
+
 Frullaniaceae
 Frullania parvistipula Steph.
+
 Gymnomitriaceae
 Marsupella profunda Lindb.
 
-30
-
-Conservazione della vita selvatica e dei suoi biotopi
-
-0.455
-
 Jungermanniaceae
 Jungermannia handelii (Schiffn.) Amak.
+
 Ricciaceae
 Riccia breidleri Jur. ex Steph.
+
 Riellaceae
 Riella helicophylla (Mont.) Hook.
+
 Scapaniaceae
 Scapania massalongi (K. Muell.) K. Muell.
 
 Bryopsida: Musci
 Amblystegiaceae
 Drepanocladus vernicosus (Mitt.) Warnst.
+
 Bruchiaceae
 Bruchia vogesiaca Schwaegr.
+
+34
+
+Conservazione della vita selvatica e dei suoi biotopi in Europa. Conv.
+
+0.455
+
 Buxbaumiaceae
 Buxbaumia viridis (Moug. ex Lam. & DC.) Brid. ex Moug. & Nestl.
+
 Dicranaceae
 Atractylocarpus alpinus (Schimp. ex Milde) Lindb.
 Cynodontium suecicum (H. Arn. & C. Jens) I. Hag.
 Dicranum viride (Sull. & Lesq.) Lindb.
+
 Fontinalaceae
 Dichelyma capillaceum (With.) Myr.
+
 Funariaceae
 Pyramidula tetragona (Brid.) Brid.
+
 Hookeriaceae
 Distichophyllum carinatum Dix. & Nich.
+
 Meesiaceae
 Meesia longiseta Hedw.
+
 Orthotrichaceae
 Orthotrichum rogeri Brid.
 
-31
-
-0.455
-
-Protezione della natura e del paesaggio
-
 Sphagnaceae
 Sphagnum pylaisii Brid.
+
 Splachnaceae
 Tayloria rudolphiana (Garov.) B. S. G.
 
@@ -1668,14 +1776,24 @@ Specie endemiche della regione macaronesica
 Pteridophyta
 Aspleniaceae
 Asplenium azoricum Lovis
+
 Dryopteridaceae
 Polystichum drepanum (Swartz) C. Presl
+
 Hymenophyllaceae
 Hymenophyllum maderensis Gibby & Lowis
+
 Isoetaceae
 Isoetes azorica Durieu ex Milde
+35
+
+0.455
+
+Protezione della natura e del paesaggio
+
 Lycopodiaceae
 Diphasium maderense (Wilce.) Rothm.
+
 Marsileaceae
 Marsilea azorica Launert
 
@@ -1687,36 +1805,43 @@ Angiospermae
 Agavaceae
 Dracaena draco (L.) L.
 
-32
-
-Conservazione della vita selvatica e dei suoi biotopi
-
-0.455
-
 Asclepiadaceae
 Caralluma burchardii N. E. Brown
 Ceropegia chrysantha Svent.
+
 Berberidaceae
 Berberis maderensis Lowe
+
 Boraginaceae
 Echium gentianoides Webb ex Coincy
 Echium handiense Svent.
 Echium pininana Webb et Berth.
 Myosotis azorica H. C. Watson
 Myosotis maritima Hochst. ex Seub.
+
 Campanulaceae
 Azorina vidalii (H. C. Watson) Feer
 Musschia aurea (L. f.) DC.
 Musschia wollastonii Lowe
+
 Caprifoliaceae
 Sambucus palmensis Link
+
+36
+
+Conservazione della vita selvatica e dei suoi biotopi in Europa. Conv.
+
+0.455
+
 Caryophyllaceae
-Cerastium azoricum Hochst.
+Cerastium azoricum Hochst
 Silene nocteolens Webb et Berth.
+
 Cistaceae
 Cistus chinamadensis Bañares & Romero
 Helianthemum bystropogophyllum Svent.
 Helianthemum teneriffae Cosson
+
 Compositae
 Andryala crithmifolia Ait.
 Argyranthemum lidii Humphries
@@ -1731,12 +1856,6 @@ Cheirolophus duranii (Burchard) Holub
 Cheirolophus falsisectus Montelongo et Moraleda
 Cheirolophus ghomerythus (Svent.) Holub
 Cheirolophus junonianus (Svent.) Holub
-33
-
-0.455
-
-Protezione della natura e del paesaggio
-
 Cheirolophus metlesicsii Montelongo
 Cheirolophus santosabreui Santos
 Cheirolophus satarataensis (Svent.) Holub
@@ -1750,6 +1869,12 @@ Onopordum carduelinum Bolle
 Onopordum nogalesii Svent.
 Pericallis hadrosomus Svent.
 Pericallis malvifolia (L’Hér) B. Nord.
+37
+
+0.455
+
+Protezione della natura e del paesaggio
+
 Phagnalon benetii Lowe
 Senecio hermosae Pitard
 Sonchus gandogeri Pitard
@@ -1758,49 +1883,58 @@ Sventenia bupleuroides Font Quer
 Tanacetum o’shanahanii Febles. Marrero et Suárez
 Tanacetum ptarmiciflorum (Webb) Schultz Bip.
 Tolpis glabrescens Kämmer
+
 Convolvulaceae
 Convolvulus caput-medusae Lowe
 Convolvulus lopez-socasi Svent.
 Convolvulus massonii A. Dietr.
 Pharbitis preauxii Webb
+
 Crassulaceae
 Aeonium balsamiferum Webb et Berth.
 Aeonium gomeraense Praeger
 Aeonium saundersii Bolle
 Aichrysum dumosum (Lowe) Praeg.
 Monanthes wildpretii Bañares & Scholz
+
 Cruciferae
 Crambe arborea Webb ex Christ
 Crambe laevigata DC. ex Christ
 Crambe scoparia Svent.
 Crambe sventenii B. Petters. ex. Bramw. & Sunding
-Parolinia schizogynoides Svent.
-Sinapidendron sempervivifolium Mnzs.
+Parolinia schizogynoides Svent
+Sinapidendron sempervivifolium Mnzs
+
 Cyperaceae
 Carex malato-belizii Raymond
 
-34
+Dipsacaceae
+Scabiosa nitens Roem. & Schult
 
-Conservazione della vita selvatica e dei suoi biotopi
+38
+
+Conservazione della vita selvatica e dei suoi biotopi in Europa. Conv.
 
 0.455
 
-Dipsacaceae
-Scabiosa nitens Roem. & Schult.
 Ericaceae
-Daboecia azorica Tutin & Warb.
+Daboecia azorica Tutin & Warb
 Erica scoparia L. subsp. azorica (Hochst.) D. A. Webb
+
 Euphorbiaceae
-Euphorbia bourgaeana Gay ex Boiss.
+Euphorbia bourgaeana Gay ex Boiss
 Euphorbia handiensis Burchard
 Euphorbia lambii Svent.
 Euphorbia stygiana H. C. Watson
+
 Geraniaceae
 Geranium maderense Yeo
+
 Gramineae
 Agrostis gracilaxa Franco
 Deschampsia maderensis (Hack. et Bornm.) Buschm.
-Phalaris maderensis (Mnzs.) Mnzs.
+Phalaris maderensis (Mnzs.) Mnzs
+
 Labiatae
 Micromeria glomerata P. Pérez
 Micromeria leucantha Svent. ex Pérez
@@ -1809,7 +1943,8 @@ Sideritis cystosiphon Svent.
 Sideritis discolor (Webb ex de Noe) Bolle
 Sideritis infernalis Bolle
 Sideritis marmorea Bolle
-Teucrium abutiloides l’Her.
+Teucrium abutiloides l’Her
+
 Leguminosae
 Adenocarpus ombriosus Ceb. & Ort.
 Anthyllis lemanniana Lowe
@@ -1820,36 +1955,43 @@ Genista benehoavensis (Bolle ex Svent.) Del Arco
 Lotus azoricus P. W. Ball
 Lotus callis-viridis D. Bramwell & D. H. Davis
 Lotus eremiticus Santos
-Lotus kunkelii (E. Chueca) D. Bramwell et al.
-Lotus maculatus Breitfeld
-Lotus pyranthus P. Perez
-Teline nervosa (Esteve) A. Hansen et Sund.
-35
+39
 
 0.455
 
 Protezione della natura e del paesaggio
 
+Lotus kunkelii (E. Chueca) D. Bramwell et al.
+Lotus maculatus Breitfeld
+Lotus pyranthus P. Perez
+Teline nervosa (Esteve) A. Hansen et Sund.
 Teline rosmarinifolia Webb & Berthel.
-Teline salsoloides Arco & Acebes.
+Teline salsoloides Arco & Acebes
 Vicia dennesiana H. C. Watson
+
 Liliaceae
 Androcymbium psammophilum Svent.
-Smilax divaricata Sol. ex Wats.
+Smilax divaricata Sol. ex Wats
+
 Myricaceae
-Myrica rivas-martinezii Santos.
+Myrica rivas-martinezii Santos
+
 Oleaceae
 Jasminium azoricum L.
-Picconia azorica (Tutin) Knbol.
+Picconia azorica (Tutin) Knbol
+
 Orchidaceae
 Barlia metlesicsiaca Teschner
 Goodyera macrophylla Lowe
-Orchis scopulorum Summerh.
+Orchis scopulorum Summerh
+
 Pittosporaceae
 Pittosporum coriaceum Dryander ex Aiton
+
 Plantaginaceae
 Plantago famarae Svent.
 Plantago malato-belizii Lawalree
+
 Plumbaginaceae
 Limonium arborescens (Brouss.) Kuntze
 Limonium dendroides Svent.
@@ -1858,82 +2000,94 @@ Limonium perezii (Stapf) Hubb
 Limonium preauxii (Webb et Berth.) O. Kuntze
 Limonium spectabile (Svent.) Kunkel & Sunding
 Limonium sventenii Santos & Fernandez Galvan
-Polygonaceae
-Rumex azoricus Rech.
-Rhamnaceae
-Frangula azorica Tutin
-Rosaceae
-Bencomia brachystachya Svent.
-Bencomia exstipulata Svent.
+40
 
-36
-
-Conservazione della vita selvatica e dei suoi biotopi
+Conservazione della vita selvatica e dei suoi biotopi in Europa. Conv.
 
 0.455
 
+Polygonaceae
+Rumex azoricus Rech
+
+Rhamnaceae
+Frangula azorica Tutin
+
+Rosaceae
+Bencomia brachystachya Svent.
+Bencomia exstipulata Svent.
 Bencomia sphaerocarpa Svent.
 Chamaemeles coriacea Lindl.
 Dendriopoterium pulidoi Svent.
 Marcetella maderensis (Bornm.) Svent.
 Prunus lusitanica subsp. azorica (Moui.). Franco
+
 Rutaceae
-Ruta microcarpa Svent.
+Ruta microcarpa Svent
+
 Santalaceae
 Kunkeliella canariensis Stearn
 Kunkeliella psilotoclada (Svent.) Stearn
 Kunkeliella subsucculenta Kammer
+
 Sapotaceae
 Sideroxylon marmulano Banks ex Lowe
+
 Saxifragaceae
-Saxifraga portosanctana Boiss.
+Saxifraga portosanctana Boiss
+
 Scrophulariaceae
 Euphrasia azorica H. C. Watson
 Euphrasia grandiflora Hochst.
 Isoplexis chalcantha Svent. & O’Shanahan
 Isoplexis isabelliana (Webb & Berthel.) Masferrer
+
 Selaginaceae
 Globularia ascanii D. Bramwell & Kunkel
-Globularia sarcophylla Svent.
-Solanaceae
-Solanum lidii Sunding
-Umbelliferae
-Ammi trifoliatum (Wats.) Trel.
-Bunium brevifolium Lowe
-Bupleurum handiense (Bolle) Kunkel
-Chaerophylum azoricum Trel.
-Monizia edulis Lowe
-Ferula latipinna Santos
-Sanicula azorica Gunthn. ex Seub.
-Violaceae
-Viola paradoxa Lowe
+Globularia sarcophylla Svent
 
-37
+41
 
 0.455
 
 Protezione della natura e del paesaggio
 
+Solanaceae
+Solanum lidii Sunding
+
+Umbelliferae
+Ammi trifoliatum (Wats.) Trel.
+Bunium brevifolium Lowe
+Bupleurum handiense (Bolle) Kunkel
+Chaerophylum azoricum Trel
+Monizia edulis Lowe
+Ferula latipinna Santos
+Sanicula azorica Gunthn. ex Seub
+
+Violaceae
+Viola paradoxa Lowe
+
 Bryophyta
 Bryopsida: Musci
 Echinodiaceae
 Echinodium spinosum (Mitt.) Jur.
+
 Pottiaceae
 Bryoerythrophyllum machadoanum (Sergio) M. Hill
+
 Thamniaceae
 Thamnobryum fernandesii Sergio
 
-38
+42
 
 0.455
 
-Conservazione della vita selvatica e dei suoi biotopi
+Conservazione della vita selvatica e dei suoi biotopi in Europa. Conv.
 
 Allegato II5
 
 Specie faunistiche assolutamente protette
 Vertebrati
-(Med.)=nel Mediterraneo
+(Med.) = nel Mediterraneo
 
 Mammiferi
 Insectivora
@@ -1946,9 +2100,11 @@ Crocidura canariensis
 Talpidae
 Desmana moschata
 Galemys pyrenaicus (Desmana pyrenaica)
+
 Microchiroptera
-alle Arten ausser
+tutte le specie ad eccezione di
 Pipistrellus pipistrellus
+
 Rodentia
 Sciuridae
 Pteromys volans (Sciuropterus russicus)
@@ -1960,34 +2116,36 @@ Cricetus cricetus
 Mesocricetus newtoni
 Microtus bavaricus (Pitymys bavaricus)*)
 Microtus cabrerae
-Microtus tatricus
-Spalax graecus
-Gliridae
-Dryomis laniger
-Myomimus roachi (Myomimus bulgaricus)
+
 5
 
 Nuovo testo giusta l’emendamento del 1° dic. 2001, in vigore dal 1° mar. 2002
 (RU 2008 3257).
 
-39
+43
 
 0.455
 
 Protezione della natura e del paesaggio
 
+Microtus tatricus
+Spalax graecus
+Gliridae
+Dryomis laniger
+Myomimus roachi (Myomimus bulgaricus)
 Zapodidae
 Sicista betulina
 Sicista subtilis
 Hystricidae
 Hystrix cristata
+
 Carnivora
 Canidae
 Alopex lagopus
 Canis lupus
 Cuon alpinus
 Ursidae
-alle Arten
+tutte le specie
 Mustelidae
 Gulo gulo
 Mustela eversmannii
@@ -2000,13 +2158,22 @@ Felis silvestris
 Lynx pardinus (Lynx pardina)*)
 Panthera pardus
 Panthera tigris
+
 Pinnipedia
 Odobenidae
 Odobenus rosmarus
 Phocidae
+
+44
+
+Conservazione della vita selvatica e dei suoi biotopi in Europa. Conv.
+
+0.455
+
 Monachus monachus
 Phoca hispida saimensis
 Phoca hispida ladogensis
+
 Artiodactyla
 Cervidae
 Cervus elaphus corsicanus
@@ -2017,11 +2184,6 @@ Gazella subgutturosa
 Gazella dorcas
 Ovibos moschatus
 Rupicapra rupicapra ornata
-40
-
-Conservazione della vita selvatica e dei suoi biotopi
-
-0.455
 
 Cetacea
 Monodontidae
@@ -2043,6 +2205,13 @@ Phocaenidae
 Phocoena phocoena
 Physeteridae
 Kogia breviceps
+
+45
+
+0.455
+
+Protezione della natura e del paesaggio
+
 Kogia simus (Med.)
 Physeter macrocephalus (Med.)
 Ziphiidae
@@ -2062,26 +2231,29 @@ Balaenidae
 Balaena mysticetus
 Eubalaena glacialis
 
-41
-
-0.455
-
-Protezione della natura e del paesaggio
-
 Uccelli
 Gaviiformes
 Gaviidae
 tutte le specie
+
 Podicipediformes
 Podicipedidae
 Podiceps auritus
 Podiceps grisegena
 Podiceps nigricollis (caspicus)
 Podiceps ruficollis
+
 Procellariiformes
 Hydrobatidae
 tutte le specie
 Procellariidae
+
+46
+
+Conservazione della vita selvatica e dei suoi biotopi in Europa. Conv.
+
+0.455
+
 Bulweria bulwerii
 Procellaria diomedea
 Pterodroma madeira
@@ -2089,12 +2261,14 @@ Pterodroma feae
 Puffinus assimilis baroli
 Puffinus puffinus
 Puffinus yelkouan
+
 Pelecaniformes
 Phalacrocoracidae
-Phalacrocorax aristotelis (Méd.)
+Phalacrocorax aristotelis (Med.)
 Phalacrocorax pygmaeus
 Pelecanidae
 tutte le specie
+
 Ciconiiformes
 Ardeidae
 Ardea purpurea
@@ -2107,21 +2281,22 @@ Ixobrychus minutus
 Nycticorax nycticorax
 Ciconiidae
 tutte le specie
-
-42
-
-Conservazione della vita selvatica e dei suoi biotopi
-
-0.455
-
 Threskiornithidae
 tutte le specie
 Phoenicopteridae
 Phoenicopterus ruber
+
 Anseriformes
 Anatidae
 Anser erythropus
 Branta leucopsis
+
+47
+
+0.455
+
+Protezione della natura e del paesaggio
+
 Branta ruficollis
 Bucephala islandica
 Cygnus cygnus
@@ -2134,11 +2309,14 @@ Polysticta stelleri
 Somateria spectabilis
 Tadorna tadorna
 Tadorna ferruginea
+
 Falconiformes
 tutte le specie
+
 Galliformes
 Tetraonidae
 Tetrao urogallus cantabricus
+
 Gruiformes
 Turnicidae
 Turnix sylvatica
@@ -2154,14 +2332,14 @@ Porzana parva
 Otididae
 tutte le specie
 
-43
+Charadriiformes
+Charadriidae
+48
+
+Conservazione della vita selvatica e dei suoi biotopi in Europa. Conv.
 
 0.455
 
-Protezione della natura e del paesaggio
-
-Charadriiformes
-Charadriidae
 Arenaria interpres
 Charadrius alexandrinus
 Charadrius dubius
@@ -2196,6 +2374,12 @@ Laridae
 Chlidonias hybrida
 Chlidonias leucopterus
 Chlidonias niger
+49
+
+0.455
+
+Protezione della natura e del paesaggio
+
 Gelochelidon nilotica
 Hydroprogne caspia
 Larus audouinii
@@ -2204,37 +2388,42 @@ Larus melanocephalus
 Larus minutus
 Larus (Xenia) sabini
 Pagophila eburnea
-44
-
-Conservazione della vita selvatica e dei suoi biotopi
-
-0.455
-
 Sterna albifrons
 Sterna dougallii
 Sterna hirundo
 Sterna paradisaea (macrura)
 Sterna sandvicensis
+
 Columbiformes
 Pteroclididae
 tutte le specie
 Columbidae
 Columba bollii
 Columba junoniae
+
 Cuculiformes
 Cuculidae
 Clamator glandarius
+
 Strigiformes
 tutte le specie
+
 Caprimulgiformes
 Caprimulgidae
 tutte le specie
+
 Apodiformes
 Apodidae
 Apus caffer
 Apus melba
 Apus pallidus
 Apus unicolor
+50
+
+Conservazione della vita selvatica e dei suoi biotopi in Europa. Conv.
+
+0.455
+
 Coraciiformes
 Alcedinidae
 Alcedo atthis
@@ -2247,14 +2436,9 @@ Coracias garrulus
 Upopidae
 Upopa epops
 
-45
-
-0.455
-
-Protezione della natura e del paesaggio
-
 Piciformes
 tutte le specie
+
 Passeriformes
 Alaudidae
 Calandrella brachydactyla
@@ -2275,6 +2459,12 @@ Pycnonotus barbatus
 Laniidae
 tutte le specie
 Bombycillidae
+51
+
+0.455
+
+Protezione della natura e del paesaggio
+
 Bombycilla garrulus
 Cinclidae
 Cinclus cinclus
@@ -2294,12 +2484,6 @@ Monticola saxatilis
 Monticola solitarius
 Oenanthe finischii
 Oenanthe hispanica
-46
-
-Conservazione della vita selvatica e dei suoi biotopi
-
-0.455
-
 Oenanthe isabellina
 Oenanthe leucura
 Oenanthe oenanthe
@@ -2315,6 +2499,12 @@ Sylviinae
 tutte le specie
 Regulinae
 tutte le specie
+52
+
+Conservazione della vita selvatica e dei suoi biotopi in Europa. Conv.
+
+0.455
+
 Muscicapinae
 tutte le specie
 Timaliinae
@@ -2344,17 +2534,17 @@ Carduelis cannabina
 Carduelis carduelis
 Carduelis chloris
 Carduelis flammea
-47
-
-0.455
-
-Protezione della natura e del paesaggio
-
 Carduelis flavirostris
 Carduelis hornemanni
 Carduelis spinus
 Carpodacus erythrinus
 Coccothraustes coccothraustes
+53
+
+0.455
+
+Protezione della natura e del paesaggio
+
 Fringilla teydea
 Loxia curvirostra
 Loxia leucoptera
@@ -2389,15 +2579,14 @@ Testudo marginata
 Emydidae
 Emys orbicularis
 Mauremys caspica1*)
-Dermochelyidae
-Dermochelys coriacea
+54
 
-48
-
-Conservazione della vita selvatica e dei suoi biotopi
+Conservazione della vita selvatica e dei suoi biotopi in Europa. Conv.
 
 0.455
 
+Dermochelyidae
+Dermochelys coriacea
 Cheloniidae
 Caretta caretta
 Chelonia mydas
@@ -2406,6 +2595,7 @@ Lepidochelys kempii
 Trionychidae
 Rafetus euphraticus
 Trionyx triunguis
+
 Sauria
 Gekkonidae
 Cyrtodactylus kotschyi
@@ -2430,6 +2620,12 @@ Gallotia simonyi (Lacerta simonyi)*)
 Gallotia stehlini
 Lacerta agilis
 Lacerta clarkorum
+55
+
+0.455
+
+Protezione della natura e del paesaggio
+
 Lacerta dugesii
 Lacerta graeca
 Lacerta horvathi
@@ -2442,12 +2638,6 @@ Lacerta viridis
 Ophisops elegans
 Podarcis erhardii
 Podarcis filfolensis
-49
-
-0.455
-
-Protezione della natura e del paesaggio
-
 Podarcis lilfordi
 Podarcis melisellensis
 Podarcis milensis
@@ -2468,8 +2658,15 @@ Chalcides sexlineatus
 Chalcides simonyi (Chalcides occidentalis)*)
 Chalcides viridianus
 Ophiomorus punctatissimus
+
 Ophidia
 Colubridae
+56
+
+Conservazione della vita selvatica e dei suoi biotopi in Europa. Conv.
+
+0.455
+
 Coluber cypriensis
 Coluber gemonensis
 Coluber hippocrepis
@@ -2492,13 +2689,6 @@ Vipera latasti
 Vipera lebetina4*)
 Vipera pontica
 Vipera ursinii
-
-50
-
-Conservazione della vita selvatica e dei suoi biotopi
-
-0.455
-
 Vipera wagneri
 Vipera xanthina
 
@@ -2511,6 +2701,12 @@ Euproctus montanus
 Euproctus platycephalus
 Mertensiella luschani (Salamandra luschani)*)
 Salamandra atra5*)
+57
+
+0.455
+
+Protezione della natura e del paesaggio
+
 Salamandrina terdigitata
 Triturus carnifex
 Triturus cristatus
@@ -2526,6 +2722,7 @@ Speleomantes italicus (Hydromantes italicus)*)
 Speleomantes supramontis (Hydromantes supramontis)*)
 Proteidae
 Proteus anguinus
+
 Anura
 Discoglossidae
 Alytes cisternasii
@@ -2540,18 +2737,17 @@ Discoglossus pictus
 Discoglossus sardus
 Neurergus crocatus
 Neurergus strauchi
-
-51
-
-0.455
-
-Protezione della natura e del paesaggio
-
 Pelobatidae
 Pelobates cultripes
 Pelobates fuscus
 Pelobates syriacus
 Pelodytes caucasicus
+58
+
+Conservazione della vita selvatica e dei suoi biotopi in Europa. Conv.
+
+0.455
+
 Bufonidae
 Bufo calamita
 Bufo viridis
@@ -2571,45 +2767,51 @@ Pesci
 Chondrichthyes
 Pleurotremata
 Cetorhinidae
-Cetorhinus maximus (Méd.)
+Cetorhinus maximus (Med.)
 Lamnidae
 Carcharodon carcharias (Med.)
 Myliobatidae
-Mobula mobular (Méd.)
+Mobula mobular (Med.)
 
 Osteichthyes
 Petromyzoniformes
 Petromyzonidae
 Lethenteron zanandrai (Med.)
+
 Acipenseriformes
 Acipenseridae
 Acipenser naccarii
 Acipenser sturio
-Huso huso (Med.)
 
-52
-
-Conservazione della vita selvatica e dei suoi biotopi
+59
 
 0.455
+
+Protezione della natura e del paesaggio
+
+Huso huso (Med.)
 
 Salmoniformes
 Umbridae
 Umbra krameri
+
 Cypriniformes
 Cyprinidae
 Pomatoschistus canestrinii (Med.)
-Pomatoschistus tortonesei (Med.)
+Pomatoschistus tortonesei ((Med.)
+
 Synentognathi
 Belonidae
 Hippocampus hippocampus (Med.)
 Hippocampus ramulosus (Med.)
+
 Atheriniformes
 Cyprinodontidae
 Aphanius fasciatus (Med.)
 Aphanius iberus (Med.)
 Valencia hispanica
 Valencia leutourneuxi
+
 Perciformes
 Percidae
 Romanichthys valsanicola
@@ -2624,6 +2826,13 @@ Ephemenoptera
 Palingenia longicauda
 Odonata
 Aeshna viridis
+
+60
+
+Conservazione della vita selvatica e dei suoi biotopi in Europa. Conv.
+
+0.455
+
 Brachythemis fuscopalliata
 Calopteryx syriaca
 Coenagrion freyi
@@ -2631,12 +2840,6 @@ Coenagrion mercuriale
 Cordulegaster trinacriae
 Gomphus graslinii
 Leucorrhinia albifrons
-53
-
-0.455
-
-Protezione della natura e del paesaggio
-
 Leucorrhinia caudalis
 Leucorrhinia pectoralis
 Lindenia tetraphylla
@@ -2664,6 +2867,12 @@ Apatura metis
 Coenonympha hero
 Coenonympha oedippus
 Erebia calcaria
+61
+
+0.455
+
+Protezione della natura e del paesaggio
+
 Erebia christi
 Erebia sudetica
 Eriogaster catax
@@ -2683,18 +2892,14 @@ Parnassius apollo
 Parnassius mnemosyne
 Plebicula golgus
 Polyommatus galloi
-54
-
-Conservazione della vita selvatica e dei suoi biotopi
-
-0.455
-
 Polyommatus humedasae
 Proserpinus prosperpina
 Zerynthia polyxena
+
 Arachnida
 Araneae
 Macrothele calpeiana
+
 Crustacea
 Decapoda
 Ocypode cursor (Med.)
@@ -2703,6 +2908,13 @@ Pachyplasma giganteum (Med.)
 Molluschi
 Gastropoda
 Dyotocardia
+
+62
+
+Conservazione della vita selvatica e dei suoi biotopi in Europa. Conv.
+
+0.455
+
 Gibbula nivosa (Med.)
 Patella ferruginea (Med.)
 Patella nigra (Med.)
@@ -2731,17 +2943,18 @@ Elona quimperiana
 Geomalacus maculosus
 Geomitra moniziana
 Helix subplicata
-55
-
-0.455
-
-Protezione della natura e del paesaggio
-
 Leiostyla abbreviata
 Leiostyla cassida
 Leiostyla corneocostata
 Leiostyla gibba
 Leiostyla lamellosa
+
+63
+
+0.455
+
+Protezione della natura e del paesaggio
+
 Bivalvia
 Unionoida
 Margaritifera auricularia
@@ -2755,12 +2968,14 @@ Echinodermi
 Asteridae
 Asterina pancerii (Med.)
 Ophidiaster ophidianus (Med.)
+
 Echinidae
 Centrostephanus longispinus (Med.)
 
 Cnidari
 Hydrozoa
 Errina aspera (Med.)
+
 Anthozoa
 Astroides calycularis (Med.)
 Gerardia savaglia (Med.)
@@ -2772,9 +2987,9 @@ Asbestopluma hypogea (Med.)
 Axinelle polyploides (Med.)
 Petrobiona massiliana (Med.)
 
-56
+64
 
-Conservazione della vita selvatica e dei suoi biotopi
+Conservazione della vita selvatica e dei suoi biotopi in Europa. Conv.
 
 0.455
 
@@ -2812,7 +3027,7 @@ Salamandra lanzai (Salamandra atra lanzai)
 tassonomico essendo descritta solamente a partire da qualche specimen; ormai
 riconosciuta come appartenente a una specie differente da Discus.
 
-57
+65
 
 0.455
 
@@ -2828,13 +3043,16 @@ Erinaceidae
 Erinaceus europaeus
 Soricidae
 tutte le specie
+
 Microchiroptera
 Vespertilionidae
 Pipistrellus pipistrellus
+
 Duplicidentata
 Leporidae
 Lepus timidus
 Lepus capensis (europaeus)
+
 Rodentia
 Sciurdae
 Sciurus vulgaris
@@ -2842,23 +3060,25 @@ Marmota marmota
 Castoridai
 Castor fiber
 Gliridae
-alle Arten
+tutte le specie
 Microtidae
 Microtus ratticeps (oeconomus)
 Microtus nivalis (librunii)
 Microtus cabrerae
-Cetacea
-tutte le specie che non figurano nell’allegato II
+
 6
 
-58
+66
 
 Nuovo testo giusta l’emendamento del 5 dic. 1997, in vigore dal 6 mar. 1998
 (RU 2008 3257).
 
-Conservazione della vita selvatica e dei suoi biotopi
+Conservazione della vita selvatica e dei suoi biotopi in Europa. Conv.
 
 0.455
+
+Cetacea
+tutte le specie che non figurano nell’allegato II
 
 Carnivora
 Mustelidae
@@ -2870,7 +3090,7 @@ Martes martes
 Martes foina
 Vormela peregusna
 Viverridae
-alle Arten
+tutte le specie
 Felidae
 Lynx lynx
 Phocidae
@@ -2880,11 +3100,12 @@ Pagophilus groenlandicus (Phoca groenlandica)
 Erignathus barbatus
 Halichoerus grypus
 Cystophora cristata
+
 Artiodactyla
 Suidae
 Sus scrofa meridionalis
 Cervidae
-alle Arten
+tutte le specie
 Bovidae
 Ovis aries (musimon, ammon)
 Capra ibex
@@ -2892,19 +3113,19 @@ Capra pyrenaica
 Rupicapra rupicapra
 Bison bonasus
 
-Uccelli
-mTutte le specie che non figurano nell’allegato II, salvo:
-Larus marinus
-Larus fuscus
-Larus argentatus
-Columba palumbus
-Passer domesticus
-59
+67
 
 0.455
 
 Protezione della natura e del paesaggio
 
+Uccelli
+Tutte le specie che non figurano nell’allegato II, salvo:
+Larus marinus
+Larus fuscus
+Larus argentatus
+Columba palubus
+Passer domesticus
 Sturnus vulgaris
 Garrulus glandarius
 Pica pica
@@ -2913,23 +3134,31 @@ Corvus frugilegus
 Corvus corone (corone und cornix)
 
 Rettili
-mTutte le specie che non figurano nell’allegato II
+Tutte le specie che non figurano nell’allegato II
 
 Anfibi
-mTutte le specie che non figurano nell’allegato II
+Tutte le specie che non figurano nell’allegato II
 
 Pesci
 Pleurotremata
 Lamnidae
-Isurus oxyrinchus (Méd.)
-Lamna nasus (Méd.)
+Isurus oxyrinchus (Med.)
+Lamna nasus (Med.)
 Carcharhinidae
-Prionace glauca (Méd.)
+Prionace glauca (Med.)
 Squatinidae
-Squatina squatina (Méd.)
+Squatina squatina (Med.)
+
 Hypotremata
 Rajidae
-Raja alba (Méd.)
+Raja alba (Med.)
+
+68
+
+Conservazione della vita selvatica e dei suoi biotopi in Europa. Conv.
+
+0.455
+
 Petromyzoniformes
 Petromyzonidae
 Eudontomyzon hellenicum
@@ -2940,22 +3169,18 @@ Lampetra planeri
 Lampetra zanandreai
 Petromyzon marinus
 
-60
-
-Conservazione della vita selvatica e dei suoi biotopi
-
-0.455
-
 Acipenseriformes
 Acipenseridae
 Acipenser ruthenus
 Acipenser stellatus
 Huso huso
+
 Clupeiformes
 Clupeidae
 Alosa alosa
 Alosa fallox
 Alosa pontica
+
 Salmoniformes
 Coregonidae
 Coregonus
@@ -2964,10 +3189,22 @@ Thymallidae
 Thymallus thymallus
 Salmonidae
 Hucho hucho
-Salmo salar7)
+Salmo salar7
+
 Cypriniformes
 Cyprinidae
 Abramis ballerus
+
+7
+
+Le disposizioni per questo allegato non si applicano ai salmoni in acque marine.
+
+69
+
+0.455
+
+Protezione della natura e del paesaggio
+
 Abramis sapa
 Abramis vimba
 Alburnoides bipunctatus
@@ -2984,16 +3221,6 @@ Barbus steindachneri
 Chalcalburnus chalcoides
 Chondrostoma genei
 Chondrostoma kneri
-7
-
-Le disposizioni per questo allegato non si applicano ai salmoni in acque marine.
-
-61
-
-0.455
-
-Protezione della natura e del paesaggio
-
 Chondrostoma lemingi
 Chondrostoma lusitanicum
 Chondrostoma nasus
@@ -3012,6 +3239,12 @@ Leuciscus lucumotis
 Leuciscus microlepis
 Leuciscus polylepis
 Leuciscus pyrenaicus
+70
+
+Conservazione della vita selvatica e dei suoi biotopi in Europa. Conv.
+
+0.455
+
 Leuciscus soufia
 Leuciscus svallize
 Leuciscus turskyi
@@ -3041,22 +3274,25 @@ Cobitis paludicola
 Cobitis taenia
 Cobitis trichonica
 Misgurnis fossilis
-62
-
-Conservazione della vita selvatica e dei suoi biotopi
-
-0.455
-
 Sabanejewia aurata
 Sabanejewia calderoni
+
 Siluriformes
 Siluridae
 Siluris aristotelis
+71
+
+0.455
+
+Protezione della natura e del paesaggio
+
 Siluris glanis
+
 Atheriniformes
 Cyprinodontidae
 Aphanius fasciatus
 Aphanius iberus
+
 Gasterosteiformes
 Syngnathidae
 Syngnathus abaster
@@ -3064,16 +3300,18 @@ Syngnathus nigrolineatus
 Gasterosteidae
 Pungitius hellenicus
 Tuntitius platygaster
+
 Scorpaeniformes
 Cottidae
 Cottus poecilopus
 Myoxocephalus quadricornis
+
 Perciformes
 Serranidae
-Epinephelus marginatus (Méd.)
+Epinephelus marginatus (Med.)
 Sciaeniddae
-Sciaena umbra (Méd.)
-Umbrina cirrosa (Méd.)
+Sciaena umbra (Med.)
+Umbrina cirrosa (Med.)
 Percidae
 Gymnocephalus baloni
 Gymnocephalus schraetzer
@@ -3082,16 +3320,15 @@ Zingel zingel
 Zingel streber
 Blenniidae
 Blennius fluviatilis
-
-63
-
-0.455
-
-Protezione della natura e del paesaggio
-
 Gobiidae
 Gobius fluviatilis
 Gobius kessleri
+72
+
+Conservazione della vita selvatica e dei suoi biotopi in Europa. Conv.
+
+0.455
+
 Gobius nigricans
 Gobius ophiocephalus
 Gobius syrman
@@ -3110,28 +3347,29 @@ Coleoptera
 Lucanus cervus
 Lepidoptera
 Graellsia isabellae
+
 Crustacea
 Decapoda
 Astacus astacus
 Austropotamobius pallipes
 Austropotamobius torrentium
-Homarus gammarus (Méd.)
-Maja squinado (Méd.)
-Palinurus elephas (Méd.)
-Scyllarides latus (Méd.)
-Scyllarides pigmaeus (Méd.)
-Scyllarus arctus (Méd.)
+Homarus gammarus (Med.)
+Maja squinado (Med.)
+Palinurus elephas (Med.)
+Scyllarides latus (Med.)
+Scyllarides pigmaeus (Med.)
+Scyllarus arctus (Med.)
 
 Molluschi
 Gastropoda
 Stylommatophora
 Helix pomatia
 
-64
-
-Conservazione della vita selvatica e dei suoi biotopi
+73
 
 0.455
+
+Protezione della natura e del paesaggio
 
 Bivalvia
 Unionida
@@ -3146,27 +3384,27 @@ Hirudo medicinalis
 
 Echinodermes
 Echinoidea
-Paracentrotus lividu (Méd.)
+Paracentrotus lividu (Med.)
 
 Cnidaires
 Hexacorallia
-Antipathes sp. plur. (Méd.)
+Antipathes sp. plur. (Med.)
+
 Alcionaria
-Corallium rubrun (Méd.)
+Corallium rubrun (Med.)
 
 Eponges
 Porifera
-Hippospongia communis (Méd.)
-Spongia agaricina (Méd.)
-Spongia officinalis (Méd.)
-Spongia zimocca (Méd.)
+Hippospongia communis (Med.)
+Spongia agaricina (Med.)
+Spongia officinalis (Med.)
+Spongia zimocca (Med.)
 
-65
+74
+
+Conservazione della vita selvatica e dei suoi biotopi in Europa. Conv.
 
 0.455
-
-Protezione della natura e del paesaggio
-
 Allegato IV8
 
 Mezzi e metodi di uccisione e di cattura e altre forme di
@@ -3210,18 +3448,15 @@ Armi semiautomatiche o automatiche con caricatore per più di due cartucce
 11
 12
 
-66
-
 Aggiornato giusta la mod. del 24 mar. 1995, in vigore dal 25 giu. 1995 (RU 1996 727).
 Eccettuata la caccia alla balena.
 Se per cattura o mattanza massiccia e non selettiva.
 Se per cattura o mattanza massiccia e non selettiva.
 Eccetto Lagopus nord latitudine 58°N.
 
-Conservazione della vita selvatica e dei suoi biotopi
+75
 
 0.455
-
 Aeroplani
 Veicoli automobili in moto
 Pesci d’acqua dolce
@@ -3235,10 +3470,6 @@ Gamberi (Decapoda)
 Esplosivi
 Tossici
 
-67
-
-0.455
-
-68
+76
 
 Protezione della natura e del paesaggio
