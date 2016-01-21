@@ -4,8 +4,8 @@ sr: "0.440.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/1996/2965_2965_2965"
 title: "Convention européenne du 16 janvier 1992 pour la protection du patrimoine archéologique (révisée)"
 lang: "fr"
-version: "2013-05-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2965_2965_2965/20130524/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2965_2965_2965-20130524-fr-pdf-a.pdf"
+version: "2016-01-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2965_2965_2965/20160122/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2965_2965_2965-20160122-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,9 @@ Approuvée par l’Assemblée fédérale le 6 décembre 19951
 Instrument de ratification déposé par la Suisse le 27 mars 1996
 Entrée en vigueur pour la Suisse le 28 septembre 1996
 
-(Etat le 24 mai 2013)
+(Etat le 22
+
+janvier 2016)
 
 Préambule
 Les Etats membres du Conseil de l’Europe et les autres Etats parties à la Convention
@@ -103,7 +105,7 @@ ainsi que leur contexte, qu’ils soient situés dans le sol ou sous les eaux.
 
 [RO 1970 1223. RO 1996 2785]
 
-Protection du patrimoine archéologique
+Protection du patrimoine archéologique. Conv. européenne
 
 0.440.5
 
@@ -201,7 +203,7 @@ v)
 pas atteinte au caractère archéologique et scientifique de ces sites et de leur
 environnement.
 
-Protection du patrimoine archéologique
+Protection du patrimoine archéologique. Conv. européenne
 
 0.440.5
 
@@ -303,7 +305,7 @@ de vigilance et de coopération, le mouvement des éléments du patrimoine
 archéologique provenant de découvertes incontrôlées, de fouilles illicites ou
 de détournements de fouilles officielles.
 
-Protection du patrimoine archéologique
+Protection du patrimoine archéologique. Conv. européenne
 
 0.440.5
 
@@ -330,9 +332,8 @@ domaine de la formation permanente.
 Contrôle de l’application de la Convention (révisée)
 Art. 13
 Aux fins de la présente Convention (révisée), un comité d’experts, institué par le
-Comité des Ministres du Conseil de l’Europe en vertu de l’art. 17 du Statut du
-Conseil de l’Europe5, est chargé de suivre l’application de la Convention (révisée) et
-en particulier:
+Comité des Ministres du Conseil de l’Europe en vertu de l’art. 17 du Statut du Conseil de l’Europe5, est chargé de suivre l’application de la Convention (révisée) et en
+particulier:
 i)
 
 de soumettre périodiquement au Comité des Ministres du Conseil de
@@ -411,7 +412,7 @@ dépôt de l’instrument d’adhésion près le Secrétaire Général du Consei
 [RO 1970 1223. RO 1996 2785]
 RS 0.192.030
 
-Protection du patrimoine archéologique
+Protection du patrimoine archéologique. Conv. européenne
 
 0.440.5
 
@@ -472,9 +473,9 @@ ou à la Communauté économique européenne invités à adhérer à la présent
 
 0.440.5
 
-Protection du patrimoine archéologique
+Protection du patrimoine archéologique. Conv. européenne
 
-Champ d’application le 24 mai 20138
+Champ d’application le 22 janvier 20168
 Etats parties
 
 Ratification
@@ -484,6 +485,7 @@ Albanie
 Allemagne
 Andorre
 Arménie
+Autriche
 Azerbaïdjan
 Belgique
 Bosnie et Herzégovine
@@ -499,6 +501,7 @@ Géorgie
 Grèce
 Hongrie
 Irlande
+Italie
 Lettonie
 Liechtenstein
 Lituanie
@@ -516,14 +519,12 @@ Pologne
 Portugal
 République tchèque
 Roumanie
-Royaume-Uni
-Ile de Man
-Jersey
 
 19 février
 22 janvier
 26 juin
 17 décembre
+23 janvier
 28 mars
 8 octobre
 14 décembre
@@ -539,6 +540,7 @@ Jersey
 10 juillet
 9 février
 18 mars
+30 juin
 29 juillet
 1er juillet
 7 décembre
@@ -549,11 +551,13 @@ Jersey
 20 septembre
 11 juin
 11 juin
+11 juin
 
 2008
 2003
 1998
 2004
+2015
 2000 A
 2010
 2010
@@ -569,6 +573,7 @@ Jersey
 2006
 1993
 1997
+2015
 2003
 1996
 1999
@@ -579,11 +584,13 @@ Jersey
 1995
 2007
 2007
+2007
 
 20 août
 23 juillet
 27 décembre
 18 juin
+24 juillet
 29 septembre
 9 avril
 15 juin
@@ -599,6 +606,7 @@ Jersey
 11 janvier
 25 mai
 19 septembre
+31 décembre
 30 janvier
 2 janvier
 8 juin
@@ -609,11 +617,13 @@ Jersey
 21 mars
 12 décembre
 12 décembre
+12 décembre
 
 2008
 2003
 1998
 2005
+2015
 2000
 2011
 2011
@@ -629,6 +639,7 @@ Jersey
 2007
 1995
 1997
+2015
 2004
 1997
 2000
@@ -639,52 +650,37 @@ Jersey
 1996
 2007
 2007
+2007
 
-11 juin
 11 juin
 30 janvier
 5 août
 22 mars
 20 novembre
-19 septembre
-19 septembre
-19 septembre
 
-2007
 2007
 1996
 1998
 2000
 1997
-2000
-2000
-2000
 
-12 décembre
 12 décembre
 31 juillet
 6 février
 23 septembre
 21 mai
-20 mars
-20 mars
-20 mars
 
-2007
 2007
 1996
 1999
 2000
 1998
-2001
-2001
-2001
 
 8
 
 Entrée en vigueur
 
-RO 1996 2965, 2003 2427, 2006 789, 2010 3855, 2013 1589.
+RO 1996 2965, 2003 2427, 2006 789, 2010 3855, 2013 1589, 2016 417.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
@@ -699,6 +695,11 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Royaume-Uni
+Ile de Man
+Jersey
+Russie
+Saint-Marin
 Saint-Siège
 Serbie
 Slovaquie
@@ -708,6 +709,11 @@ Suisse
 Turquie
 Ukraine
 
+19 septembre
+19 septembre
+19 septembre
+12 octobre
+12 novembre
 7 mai
 14 septembre
 31 octobre
@@ -724,6 +730,11 @@ b
 
 Entrée en vigueur
 
+2000
+2000
+2000
+2011
+2015
 1999
 2009
 2000
@@ -733,9 +744,14 @@ Entrée en vigueur
 1999
 2004
 
-La convention ne s’applique pas aux Iles Féroé ni au Groenland.
+La Convention ne s’applique pas aux Iles Féroé ni au Groenland.
 Pour le Royaume en Europe.
 
+20 mars
+20 mars
+20 mars
+13 avril
+13 mai
 8 novembre
 15 mars
 1er mai
@@ -745,6 +761,11 @@ Pour le Royaume en Europe.
 30 mai
 27 août
 
+2001
+2001
+2001
+2012
+2016
 1999
 2010
 2001
