@@ -4,16 +4,17 @@ sr: "916.443.112.349"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/1"
 title: "Verordnung des BLV vom 5. Januar 2016 über Massnahmen zur Verhinderung der Einschleppung der Aviären Influenza aus Frankreich"
 lang: "de"
-version: "2016-01-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/1/20160107/de/pdf-a/fedlex-data-admin-ch-eli-cc-2016-1-20160107-de-pdf-a.pdf"
+version: "2016-01-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/1/20160123/de/pdf-a/fedlex-data-admin-ch-eli-cc-2016-1-20160123-de-pdf-a.pdf"
 format: "pdf"
 ---
 
 916.443.112.349
+" !!
 Verordnung des BLV
 über Massnahmen zur Verhinderung der Einschleppung
 der Aviären Influenza aus Frankreich
-vom 5. Januar 2016 (Stand am 7. Januar 2016)
+vom 5. Januar 2016 (Stand am 23. Januar 2016)
 
 Das Bundesamt für Lebensmittelsicherheit und Veterinärwesen (BLV),
 gestützt auf Artikel 24 Absatz 3 Buchstabe a des Tierseuchengesetzes vom
@@ -136,14 +137,14 @@ Siehe Fussnote zu Art. 2 Abs. 1 Bst. a.
 
 Landwirtschaftliche Produktion
 
-Anhang
+Anhang10
 (Art. 2)
 
 Weiteres Restriktionsgebiet
 Name
 (Departementsnummer)
 
-ADNS-Code10
+ADNS-Code11
 
 Gebiet
 
@@ -156,6 +157,8 @@ HAUTES-PYRÉNÉES (65)
 LANDES (40)
 LOT-ET-GARONNE (47)
 PYRÉNÉES-ATLANTIQUES (64)
+LOT (46)
+HAUTE-GARONNE (31)
 Das Restriktionsgebiet umfasst die nachstehend aufgeführten Teile der folgenden
 Departemente:
 CHARENTE (16), die Gemeinde:
@@ -164,114 +167,7 @@ CHARENTE (16), die Gemeinde:
 
 PALLUAUD
 
-LOT (46), die Gemeinden:
-
-46006
-46008
-46061
-46066
-46072
-46087
-46098
-46114
-46118
-46120
-46126
-46127
-46145
-46152
-46153
-46164
-
-ANGLARS-NOZAC
-LES ARQUES
-CASSAGNES
-CAZALS
-CONCORES
-DEGAGNAC
-FAJOLES
-FRAYSSINET-LE-GELAT
-GIGNAC
-GINDOU
-GOUJOUNAC
-GOURDON
-LACHAPELLE-AUZAC
-LAMOTHE-FENELON
-LANZAC
-LAVERCANTIERE
-
-10
-
-ADNS: Animal Disease Notification System (elektronisches Tierseuchenmeldesystem
-der EU)
-
-3
-
-916.443.112.349
-
-Massnahmen zur Verhinderung der Einschleppung der Aviären Influenza
-aus Frankreich. V des BLV
-
-Name
-(Departementsnummer)
-
 CORRÈZE (19), die Gemeinden:
-
-4
-
-ADNS-Code
-
-Gebiet
-
-46169
-46171
-46178
-46184
-46186
-46194
-46200
-46205
-46209
-46215
-46216
-46219
-46222
-46234
-46239
-46241
-46250
-46257
-46258
-46259
-46297
-46309
-46316
-46334
-
-LEOBARD
-LHERM
-LOUPIAC
-MARMINIAC
-MASCLAT
-MILHAC
-MONTCLERA
-MONTGESTY
-NADAILLAC-DE-ROUGE
-PAYRAC
-PAYRIGNAC
-PEYRILLES
-POMAREDE
-RAMPOUX
-LE ROC
-ROUFFILHAC
-SAINT-CAPRAIS
-SAINT-CIRQ-MADELON
-SAINT-CIRQ-SOUILLAGUET
-SAINT-CLAIR
-SALVIAC
-SOUILLAC
-THEDIRAC
-LE VIGAN
 
 19015
 19030
@@ -299,14 +195,27 @@ PERPEZAC-LE-BLANC
 SAINT-AULAIRE
 SAINT-CERNIN-DE-LARCHE
 SAINT-CYPRIEN
-SAINT-PANTALÉON-DE-
+SAINT-PANTALÉON-DELARCHE
+
+10
+11
+
+Fassung gemäss Ziff. I der V des BLV vom 22. Jan. 2016, in Kraft seit 23. Jan. 2016
+(AS 2016 269).
+ADNS: Animal Disease Notification System (elektronisches Tierseuchenmeldesystem
+der EU)
+
+3
 
 916.443.112.349
 
-Landwirtschaftliche Produktion
-
 Name
 (Departementsnummer)
+
+4
+
+Massnahmen zur Verhinderung der Einschleppung der Aviären Influenza
+aus Frankreich. V des BLV
 
 ADNS-Code
 
@@ -314,16 +223,30 @@ Gebiet
 
 19239
 19289
+19007
+19012
+19019
+19026
+19029
+19044
+19050
+19067
+19116
+19170
+19260
+19280
 
-LARCHE
 SAINT-ROBERT
 YSSANDON
-
-5
-
-916.443.112.349
-
-6
-
-Massnahmen zur Verhinderung der Einschleppung der Aviären Influenza
-aus Frankreich. V des BLV
+ALTILLAC
+ASTAILLAC
+BEAULIEU-SUR-DORDOGNE
+BILHAC
+BRANCEILLES
+LA-CHAPELLE-AUX-SAINTS
+CHAUFFOUR-SUR-VELL
+CUREMONTE
+LIOURDRES
+QUEYSSAC-LES-VIGNES
+SIONIAC
+VEGENNES
