@@ -4,8 +4,8 @@ sr: "916.443.112.349"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/1"
 title: "Ordonnance de l'OSAV du 5 janvier 2016 instituant des mesures destinées à prévenir l'introduction en Suisse de l'influenza aviaire en provenance de France"
 lang: "fr"
-version: "2016-01-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/1/20160107/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2016-1-20160107-fr-pdf-a.pdf"
+version: "2016-01-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/1/20160123/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2016-1-20160123-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordonnance de l’OSAV
 instituant des mesures destinées à prévenir l’introduction
 en Suisse de l’influenza aviaire en provenance de France
-du 5 janvier 2016 (Etat le 7 janvier 2016)
+du 5 janvier 2016 (Etat le 23 janvier 2016)
 
 L’Office fédéral de la sécurité alimentaire et des affaires vétérinaires (OSAV),
 vu l’art. 24, al. 3, let. a, de la loi du 1er juillet 1966 sur les épizooties1,
@@ -61,7 +61,8 @@ RS 916.40
 RS 916.443.11
 3
 La liste des zones de protection et de surveillance peut être téléchargée à l’adresse
-www.blv.admin.ch > Thèmes > Affaires internationales > Importation > Mesures de protection > Animaux et produits d’origine animale de l’UE.
+www.blv.admin.ch > Thèmes > Affaires internationales > Importation > Mesures de
+protection > Animaux et produits d’origine animale de l’UE.
 4
 Directive 2005/94/CE du Conseil du 20 décembre 2005 concernant des mesures communautaires de lutte contre l’influenza aviaire et abrogeant la directive 92/40/CEE, JO L 10
 du 14.1.2006, p. 16; modifiée en dernier lieu par la directive d’exécution 2008/73/CE,
@@ -139,14 +140,14 @@ aviaire en provenance de France. O de l’OSAV
 
 916.443.112.349
 
-Annexe
+Annexe10
 (art. 2)
 
 Autre zone réglementée
 Nom
 (Numéro du département)
 
-Code SNMA10 Zone
+Code SNMA11 Zone
 
 La zone réglementée comprend les départements suivants:
 DORDOGNE (24)
@@ -157,110 +158,12 @@ HAUTES-PYRÉNÉES (65)
 LANDES (40)
 LOT-ET-GARONNE (47)
 PYRÉNÉES-ATLANTIQUES (64)
+LOT (46)
+HAUTE-GARONNE (31)
 La zone réglementée comprend les parties de département suivantes:
 CHARENTE (16), la commune de: 16254
 
 PALLUAUD
-
-LOT (46), les communes de:
-
-ANGLARS-NOZAC
-LES ARQUES
-CASSAGNES
-CAZALS
-CONCORES
-DEGAGNAC
-FAJOLES
-FRAYSSINET-LE-GELAT
-GIGNAC
-GINDOU
-GOUJOUNAC
-GOURDON
-LACHAPELLE-AUZAC
-LAMOTHE-FENELON
-LANZAC
-LAVERCANTIERE
-
-10
-
-46006
-46008
-46061
-46066
-46072
-46087
-46098
-46114
-46118
-46120
-46126
-46127
-46145
-46152
-46153
-46164
-
-SNMA – Système électronique de notification des maladies animales de l’UE.
-
-3
-
-916.443.112.349
-
-Production agricole
-
-Code SNMA
-
-Zone
-
-46169
-46171
-46178
-46184
-46186
-46194
-46200
-46205
-46209
-46215
-46216
-46219
-46222
-46234
-46239
-46241
-46250
-46257
-46258
-46259
-46297
-46309
-46316
-46334
-
-LEOBARD
-LHERM
-LOUPIAC
-MARMINIAC
-MASCLAT
-MILHAC
-MONTCLERA
-MONTGESTY
-NADAILLAC-DE-ROUGE
-PAYRAC
-PAYRIGNAC
-PEYRILLES
-POMAREDE
-RAMPOUX
-LE ROC
-ROUFFILHAC
-SAINT-CAPRAIS
-SAINT-CIRQ-MADELON
-SAINT-CIRQ-SOUILLAGUET
-SAINT-CLAIR
-SALVIAC
-SOUILLAC
-THEDIRAC
-LE VIGAN
 
 CORRÈZE (19), les communes de: 19015
 19030
@@ -274,6 +177,7 @@ CORRÈZE (19), les communes de: 19015
 19182
 19191
 19195
+19229
 
 AYEN
 BRIGNAC-LA-PLAINE
@@ -287,37 +191,56 @@ PERPEZAC-LE-BLANC
 SAINT-AULAIRE
 SAINT-CERNIN-DE-LARCHE
 SAINT-CYPRIEN
+SAINT-PANTALÉON-DELARCHE
+
+10
+11
+
+Nouvelle teneur selon le ch. I de l’O de l’OSAV du 22 janv. 2016, en vigueur depuis le
+23 janv. 2016 (RO 2016 269).
+SNMA – Système électronique de notification des maladies animales de l’UE.
+
+3
+
+916.443.112.349
 
 Nom
 (Numéro du département)
 
 4
 
-Mesures destinées à prévenir l’introduction en Suisse de l’influenza
-aviaire en provenance de France. O de l’OSAV
-
-Nom
-(Numéro du département)
-
-916.443.112.349
+Production agricole
 
 Code SNMA
 
 Zone
 
-19229
-
-SAINT-PANTALÉON-DELARCHE
-SAINT-ROBERT
-YSSANDON
-
 19239
 19289
+19007
+19012
+19019
+19026
+19029
+19044
+19050
+19067
+19116
+19170
+19260
+19280
 
-5
-
-916.443.112.349
-
-6
-
-Production agricole
+SAINT-ROBERT
+YSSANDON
+ALTILLAC
+ASTAILLAC
+BEAULIEU-SUR-DORDOGNE
+BILHAC
+BRANCEILLES
+LA-CHAPELLE-AUX-SAINTS
+CHAUFFOUR-SUR-VELL
+CUREMONTE
+LIOURDRES
+QUEYSSAC-LES-VIGNES
+SIONIAC
+VEGENNES

@@ -4,8 +4,8 @@ sr: "916.443.112.349"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/1"
 title: "Ordinanza dell'USAV del 5 gennaio 2016 che istituisce provvedimenti per evitare l'introduzione dell'influenza aviaria dalla Francia"
 lang: "it"
-version: "2016-01-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/1/20160107/it/pdf-a/fedlex-data-admin-ch-eli-cc-2016-1-20160107-it-pdf-a.pdf"
+version: "2016-01-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/1/20160123/it/pdf-a/fedlex-data-admin-ch-eli-cc-2016-1-20160123-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordinanza dell’USAV
 che istituisce provvedimenti per evitare l’introduzione
 dell’influenza aviaria dalla Francia
-del 5 gennaio 2016 (Stato 7 gennaio 2016)
+del 5 gennaio 2016 (Stato 23 gennaio 2016)
 
 L’Ufficio federale della sicurezza alimentare e di veterinaria (USAV),
 visto l’articolo 24 capoverso 3 lettera a della legge del 1° luglio 19661
@@ -141,17 +141,14 @@ Cfr. nota a piè di pagina relativa all’art. 2 cpv. 1 lett. a.
 Istituzione di provvedimenti per evitare l’introduzione
 dell’influenza aviaria dalla Francia. O dell’USAV
 
-Allegato
+Allegato10
 (art. 2)
 
 Ulteriore zona soggetta a restrizioni
 Nome
 (numero dipartimento)
 
-Codice
-ADNS10
-
-Zona
+Codice ADNS11 Zona
 
 La zona soggetta a restrizioni comprende i seguenti dipartimenti:
 DORDOGNE (24)
@@ -162,6 +159,8 @@ HAUTES-PYRÉNÉES (65)
 LANDES (40)
 LOT-ET-GARONNE (47)
 PYRÉNÉES-ATLANTIQUES (64)
+LOT (46)
+HAUTE-GARONNE (31)
 La zona soggetta a restrizioni comprende le parti sotto indicate dei seguenti
 dipartimenti:
 CHARENTE (16), il Comune:
@@ -170,114 +169,7 @@ CHARENTE (16), il Comune:
 
 PALLUAUD
 
-LOT (46), i Comuni:
-
-46006
-46008
-46061
-46066
-46072
-46087
-46098
-46114
-46118
-46120
-46126
-46127
-46145
-46152
-46153
-46164
-
-ANGLARS-NOZAC
-LES ARQUES
-CASSAGNES
-CAZALS
-CONCORES
-DEGAGNAC
-FAJOLES
-FRAYSSINET-LE-GELAT
-GIGNAC
-GINDOU
-GOUJOUNAC
-GOURDON
-LACHAPELLE-AUZAC
-LAMOTHE-FENELON
-LANZAC
-LAVERCANTIERE
-
-10
-
-ADNS – Animal Disease Notification System: Sistema elettronico di notifica delle
-malattie animali dell’Unione europea.
-
-3
-
-916.443.112.349
-
-Nome
-(numero dipartimento)
-
 CORREZE (19), i Comuni:
-
-4
-
-Produzione agricola
-
-Codice
-ADNS
-
-Zona
-
-46169
-46171
-46178
-46184
-46186
-46194
-46200
-46205
-46209
-46215
-46216
-46219
-46222
-46234
-46239
-46241
-46250
-46257
-46258
-46259
-46297
-46309
-46316
-46334
-
-LEOBARD
-LHERM
-LOUPIAC
-MARMINIAC
-MASCLAT
-MILHAC
-MONTCLERA
-MONTGESTY
-NADAILLAC-DE-ROUGE
-PAYRAC
-PAYRIGNAC
-PEYRILLES
-POMAREDE
-RAMPOUX
-LE ROC
-ROUFFILHAC
-SAINT-CAPRAIS
-SAINT-CIRQ-MADELON
-SAINT-CIRQ-SOUILLAGUET
-SAINT-CLAIR
-SALVIAC
-SOUILLAC
-THEDIRAC
-LE VIGAN
 
 19015
 19030
@@ -305,16 +197,24 @@ SAINT-AULAIRE
 SAINT-CERNIN-DE-LARCHE
 SAINT-CYPRIEN
 
-916.443.112.349
+10
+11
 
-Istituzione di provvedimenti per evitare l’introduzione
-dell’influenza aviaria dalla Francia. O dell’USAV
+Nuovo testo giusta il n. I dell’O dell’USAV del 22 gen. 2016, in vigore dal 23 gen. 2016
+(RU 2016 269).
+ADNS – Animal Disease Notification System: Sistema elettronico di notifica delle
+malattie animali dell’Unione europea.
+
+3
+
+916.443.112.349
 
 Nome
 (numero dipartimento)
 
-Codice
-ADNS
+Produzione agricola
+
+Codice ADNS
 
 Zona
 
@@ -323,14 +223,32 @@ Zona
 SAINT-PANTALÉON-DELARCHE
 SAINT-ROBERT
 YSSANDON
+ALTILLAC
+ASTAILLAC
+BEAULIEU-SUR-DORDOGNE
+BILHAC
+BRANCEILLES
+LA-CHAPELLE-AUX-SAINTS
+CHAUFFOUR-SUR-VELL
+CUREMONTE
+LIOURDRES
+QUEYSSAC-LES-VIGNES
+SIONIAC
+VEGENNES
 
 19239
 19289
+19007
+19012
+19019
+19026
+19029
+19044
+19050
+19067
+19116
+19170
+19260
+19280
 
-5
-
-916.443.112.349
-
-6
-
-Produzione agricola
+4
