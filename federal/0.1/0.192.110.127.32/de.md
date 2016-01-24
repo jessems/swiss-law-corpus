@@ -4,8 +4,8 @@ sr: "0.192.110.127.32"
 eli: "https://fedlex.data.admin.ch/eli/cc/1970/116_118_118"
 title: "Vereinbarung vom 1. Juli 1959 über die Privilegien und Immunitäten der Internationalen Atomenergie-Agentur"
 lang: "de"
-version: "2011-10-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1970/116_118_118/20111005/de/pdf-a/fedlex-data-admin-ch-eli-cc-1970-116_118_118-20111005-de-pdf-a.pdf"
+version: "2016-01-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1970/116_118_118/20160125/de/pdf-a/fedlex-data-admin-ch-eli-cc-1970-116_118_118-20160125-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 18. Juni 19692
 Schweizerische Annahmeurkunde hinterlegt am 16. September 1969
 In Kraft getreten für die Schweiz am 16. September 1969
 
-(Stand am 5. Oktober 2011)
+(Stand am 25. Januar 2016)
 
 In der Erwägung, dass Artikel XV.C. des Statuts der Internationalen Atomenergie-Agentur3 bestimmt, dass die Rechtsfähigkeit und die Privilegien und Immunitäten, die in dem genannten Artikel erwähnt sind, gesondert in einer oder mehreren
 Vereinbarungen zwischen der Agentur, die zu diesem Zwecke von dem nach den
@@ -115,8 +115,8 @@ von jeder Untersuchungs-, Requisitions-, Beschlagnahme-, Enteignungs- oder ir-
 
 2
 
-Privilegien und Immunitäten der
-Internationalen Atomenergie-Agentur
+Privilegien und Immunitäten
+der Internationalen Atomenergie-Agentur. Vereinb.
 
 0.192.110.127.32
 
@@ -224,18 +224,17 @@ Korrespondenz durch den Kurier oder durch versiegelte Sendungen;
 
 d)
 
-Befreiung für sich selbst und ihre Ehegatten von allen einschränkenden
-Massnahmen mit Bezug auf die Einwanderung, alle Meldevorschriften für
-Ausländer und alle Verpflichtungen zu nationalen Dienstleistungen in den
-von ihnen in Ausübung ihrer offiziellen Tätigkeit besuchten oder durchreisten Ländern;
+Befreiung für sich selbst und ihre Ehegatten von allen einschränkenden Massnahmen mit Bezug auf die Einwanderung, alle Meldevorschriften für Ausländer und alle Verpflichtungen zu nationalen Dienstleistungen in den von
+ihnen in Ausübung ihrer offiziellen Tätigkeit besuchten oder durchreisten
+Ländern;
 
 e)
 
 gleiche Erleichterungen mit Bezug auf monetäre Einschränkungen und den
 Geldwechsel, wie sie den Vertretern ausländischer Regierungen in vorübergehender offizieller Mission zustehen;
 
-Privilegien und Immunitäten der
-Internationalen Atomenergie-Agentur
+Privilegien und Immunitäten
+der Internationalen Atomenergie-Agentur. Vereinb.
 
 f)
 
@@ -325,8 +324,8 @@ Rang stehenden Beamten der Agentur zuteil.
 
 6
 
-Privilegien und Immunitäten der
-Internationalen Atomenergie-Agentur
+Privilegien und Immunitäten
+der Internationalen Atomenergie-Agentur. Vereinb.
 
 0.192.110.127.32
 
@@ -423,8 +422,8 @@ a)
 
 Vertreter von Mitgliedern, welche die in Abschnitt 20 vorgesehenen Immunitäten geniessen, dürfen zum Verlassen des Landes nur in Übereinstimmung mit dem auf die in diesem Land akkreditierten Diplomaten anwendbaren diplomatischen Verfahren gezwungen werden.
 
-Privilegien und Immunitäten der
-Internationalen Atomenergie-Agentur
+Privilegien und Immunitäten
+der Internationalen Atomenergie-Agentur. Vereinb.
 
 b)
 
@@ -517,8 +516,8 @@ darin gewährten Privilegien und Immunitäten entgegen.
 SR 0.120. Heute: Charta der Vereinten Nationen.
 SR 0.193.501
 
-Privilegien und Immunitäten der
-Internationalen Atomenergie-Agentur
+Privilegien und Immunitäten
+der Internationalen Atomenergie-Agentur. Vereinb.
 
 0.192.110.127.32
 
@@ -560,7 +559,7 @@ Abschnitt 38 vorgesehenen Verfahren angenommen worden sind.
 
 Internationale Organisationen
 
-Geltungsbereich am 5. Oktober 20116
+Geltungsbereich am 25. Januar 20166
 Vertragsstaaten
 
 Ratifikation
@@ -579,7 +578,7 @@ Benin
 Bolivien
 Bosnien und Herzegowina*
 Brasilien
-Bulgarien*
+Bulgarien
 Chile*
 China*
 Dänemark*
@@ -606,74 +605,7 @@ Kasachstan
 Kolumbien
 Kongo (Kinshasa)
 Korea (Süd-)*
-
-12. Februar
-1963
-10. April
-2003
-15. Oktober
-1963
-9. Mai
-1986
-2. Dezember 1966
-26. Oktober
-1965
-30. Januar
-0203
-10. April
-1968
-11. Juni
-2009
-13. Juni
-1966
-17. Juni
-1968
-8. Dezember 1987
-16. Juli
-1984
-14. März
-1962
-4. August
-1960
-16. April
-1969
-12. Februar
-1992
-29. Juli
-1960
-16. Dezember 1963
-2. November 1970
-21. Januar
-1986
-10. März
-1961
-4. Juni
-1971
-23. November 1960
-21. Mai
-1974
-29. Februar
-1972
-19. März
-2007
-20. Juni
-1985
-5. September 1967
-18. April
-1963
-27. Oktober
-1982
-22. September 1988
-15. Juni
-1966
-9. April
-1998
-1. Juli
-1983
-9. April
-2003
-17. Januar
-1962
+Kroatien
 
 12. Februar
 1963
@@ -742,20 +674,92 @@ Korea (Süd-)*
 2003
 17. Januar
 1962
+12. Februar
+1993
+
+12. Februar
+1963
+10. April
+2003
+15. Oktober
+1963
+9. Mai
+1986
+2. Dezember 1966
+26. Oktober
+1965
+30. Januar
+2003
+10. April
+1968
+11. Juni
+2009
+13. Juni
+1966
+17. Juni
+1968
+8. Dezember 1987
+16. Juli
+1984
+14. März
+1962
+4. August
+1960
+16. April
+1969
+12. Februar
+1992
+29. Juli
+1960
+16. Dezember 1963
+2. November 1970
+21. Januar
+1986
+10. März
+1961
+4. Juni
+1971
+23. November 1960
+21. Mai
+1974
+29. Februar
+1972
+19. März
+2007
+20. Juni
+1985
+5. September 1967
+18. April
+1963
+27. Oktober
+1982
+22. September 1988
+15. Juni
+1966
+9. April
+1998
+1. Juli
+1983
+9. April
+2003
+17. Januar
+1962
+12. Februar
+1993
 
 6
 
 12
 
-AS 1970 128, 1974 263, 1982 1287 2089, 1984 198, 1985 500, 1986 177, 1987 469,
-1988 1748, 1990 560 1601, 2004 2979, 2007 4391 und 2011 4883.
+AS 1970 116, 1974 263, 1982 1287 2089, 1984 198, 1985 500, 1986 177, 1987 469,
+1988 1748, 1990 560 1601, 2004 2979, 2007 4391, 2011 4883 und 2016 495.
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
 EDA (www.eda.admin.ch/vertraege).
 
-0.192.110.127.32
+Privilegien und Immunitäten
+der Internationalen Atomenergie-Agentur. Vereinb.
 
-Privilegien und Immunitäten der
-Internationalen Atomenergie-Agentur
+0.192.110.127.32
 
 Vertragsstaaten
 
@@ -765,7 +769,6 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
-Kroatien
 Kuba*
 Kuwait
 Lettland
@@ -789,11 +792,12 @@ Sint Maarten
 Niger
 Nigeria
 Norwegen
-Oman
+Oman*
 Pakistan*
+Palau
 Philippinen
-Polen*
-Portugal
+Polen
+Portugal*
 Rumänien*
 Russland*
 Schweden
@@ -804,13 +808,11 @@ Singapur*
 Slowakei
 Slowenien
 Spanien
-Südafrika
+Südafrika*
 Syrien
 Tadschikistan
 Thailand*
 
-12. Februar
-1993
 24. August
 1982
 15. September 1998
@@ -844,8 +846,6 @@ Thailand*
 29. August
 1963
 
-12. Februar
-1993
 24. August
 1982
 15. September 1998
@@ -890,9 +890,10 @@ Thailand*
 10. Oktober
 1961
 3. August
-2010 B
+2010
 16. April
 1963
+5. September 2013
 17. Dezember 1962
 24. Juli
 1970
@@ -935,6 +936,7 @@ Thailand*
 2010
 16. April
 1963
+5. September 2013
 17. Dezember 1962
 24. Juli
 1970
@@ -1012,14 +1014,12 @@ Zypern
 27. Juli
 1983
 
-*
-
-Vorbehalte und Erklärungen.
+* Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme
-jener der Schweiz. Die englischen Texte können auf der Internetseite der International
-Atomic Energy Agency (IAEA) http://ola.iaea.org/OLA/treaties/multi.asp eingesehen
-oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen
-werden.
+jener der Schweiz. Die englischen Texte können auf der Internetseite der Internationalen
+Atomenergie-Organisation (IAEA) unter
+www.iaea.org/Publications/Documents/Conventions/ eingesehen oder bei der Direktion für
+Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
 
 Vorbehalte und Erklärungen
 Schweiz7
