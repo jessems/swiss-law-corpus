@@ -4,8 +4,8 @@ sr: "0.192.110.127.32"
 eli: "https://fedlex.data.admin.ch/eli/cc/1970/116_118_118"
 title: "Accordo del 1<sup>o</sup> luglio 1959 su i privilegi e le immunità dell'Agenzia internazionale dell'energia nucleare"
 lang: "it"
-version: "2011-10-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1970/116_118_118/20111005/it/pdf-a/fedlex-data-admin-ch-eli-cc-1970-116_118_118-20111005-it-pdf-a.pdf"
+version: "2016-01-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1970/116_118_118/20160125/it/pdf-a/fedlex-data-admin-ch-eli-cc-1970-116_118_118-20160125-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvato dall’Assemblea federale il 18 giugno 19692
 Accettato dalla Svizzera con strumento depositato il 16 settembre 1969
 Entrato in vigore per la Svizzera il 16 settembre 1969
 
-(Stato 5 ottobre 2011)
+(Stato 25 gennaio 2016)
 
 Considerato che il paragrafo C dell’Articolo XV dello Statuto dell’Agenzia internazionale dell’energia nucleare3 (dappresso «Agenzia») dispone che la capacità
 giuridica, i privilegi e le immunità ivi menzionati vanno definiti in uno o più accordi
@@ -54,10 +54,9 @@ ii)
 la locuzione «beni ed averi», giusta l’Art. III, s’applica parimente ai fondi
 custoditi o amministrati dall’Agenzia nel quadro delle sue mansioni statutarie;
 
-RU 1970 117
+RU 1970 118; FF 1969 I 121
 1
-Il testo originale è pubblicato sotto lo stesso numero nell’ediz. franc. della presente
-Raccolta.
+Dal testo originale francese.
 2
 RU 1970 117
 3
@@ -124,7 +123,7 @@ un paese in altro, o entro il territorio di qualsiasi paese, nonché convertire 
 qualsiasi altra moneta ogni divisa in suo possesso.
 
 Privilegi e immunità dell’Agenzia
-internazionale dell’energia nucleare
+internazionale dell’energia nucleare. Acc.
 
 0.192.110.127.32
 
@@ -228,7 +227,7 @@ dovere, di levare l’immunità al suo rappresentante, nei casi in cui ritenga c
 4
 
 Privilegi e immunità dell’Agenzia
-internazionale dell’energia nucleare
+internazionale dell’energia nucleare. Acc.
 
 0.192.110.127.32
 
@@ -338,7 +337,7 @@ diritto di usare codici e di ricevere documenti o corrispondenza per corriere
 o valigie sigillate, nelle loro comunicazioni con l’Agenzia;
 
 Privilegi e immunità dell’Agenzia
-internazionale dell’energia nucleare
+internazionale dell’energia nucleare. Acc.
 
 0.192.110.127.32
 
@@ -447,7 +446,7 @@ per la sua situazione ufficiale, gode dell’immunità, qualora quest’ultima n
 sia stata levata giusta i disposti delle sezioni 21 e 25.
 
 Privilegi e immunità dell’Agenzia
-internazionale dell’energia nucleare
+internazionale dell’energia nucleare. Acc.
 
 0.192.110.127.32
 
@@ -526,9 +525,9 @@ nella sezione 38.
 0.192.110.127.32
 
 Privilegi e immunità dell’Agenzia
-internazionale dell’energia nucleare
+internazionale dell’energia nucleare. Acc.
 
-Campo d'applicazione il il 5 ottobre 20116
+Campo d’applicazione il 25 gennaio 20166
 Stati partecipanti
 
 Ratifica
@@ -545,7 +544,7 @@ Benin
 Bolivia
 Bosnia ed Erzegovina*
 Brasile
-Bulgaria*
+Bulgaria
 Camerun
 Canada*
 Ceca, Repubblica
@@ -572,6 +571,7 @@ Grecia
 India
 Indonesia*
 Iran
+Iraq
 
 10 aprile
 15 ottobre
@@ -609,6 +609,7 @@ Iran
 10 marzo
 4 giugno
 21 maggio
+23 novembre
 
 6
 
@@ -650,6 +651,7 @@ Entrata in vigore
 1961
 1971
 1974
+1960
 
 10 aprile
 15 ottobre
@@ -687,6 +689,7 @@ Entrata in vigore
 10 marzo
 4 giugno
 21 maggio
+23 novembre
 
 2003
 1963
@@ -724,11 +727,12 @@ Entrata in vigore
 1961
 1971
 1974
+1960
 
-RU 1970 129, 1974 263, 1982 1287 2089, 1984 198, 1985 500, 1986 177, 1987 469,
-1988 1748, 1990 560 1601, 2004 2979, 2007 4391 e 2011 4883. Una versione aggiornata
-del campo d’applicazione è pubblicata sul sito Internet del DFAE
-(www.dfae.admin.ch/trattati).
+RU 1970 118, 1974 263, 1982 1287 2089, 1984 198, 1985 500, 1986 177, 1987 469, 1988
+1748, 1990 560 1601, 2004 2979, 2007 4391, 2011 4883 e 2016 495.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (www.dfae.admin.ch/trattati).
 
 11
 
@@ -743,7 +747,6 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
-Iraq
 Irlanda
 Islanda
 Italia*
@@ -764,7 +767,7 @@ Niger
 Nigeria
 Norvegia
 Nuova Zelanda
-Oman
+Oman*
 Paesi Bassi*
 Aruba
 Curaçao
@@ -772,8 +775,9 @@ Parte caraibica (Bonaire,
 Sant’Eustachio e Saba)
 Sint Maarten
 Pakistan*
-Polonia*
-Portogallo
+Palau
+Polonia
+Portogallo*
 Regno Unito
 Romania*
 Russia*
@@ -785,10 +789,9 @@ Siria
 Slovacchia
 Slovenia
 Spagna
-Sudafrica
+Sudafrica*
 Svezia
 
-23 novembre
 29 febbraio
 19 marzo
 20 giugno
@@ -814,7 +817,6 @@ Svezia
 29 agosto
 29 agosto
 
-1960
 1972
 2007
 1985
@@ -835,12 +837,11 @@ Svezia
 2007
 1961
 1961
-2010 A
+2010
 1963
 1963
 1963
 
-23 novembre
 29 febbraio
 19 marzo
 20 giugno
@@ -866,7 +867,6 @@ Svezia
 29 agosto
 29 agosto
 
-1960
 1972
 2007
 1985
@@ -895,6 +895,7 @@ Svezia
 29 agosto
 29 agosto
 16 aprile
+5 settembre
 24 luglio
 27 novembre
 19 settembre
@@ -914,6 +915,7 @@ Svezia
 1963
 1963
 1963
+2013
 1970
 2006
 1961
@@ -927,12 +929,13 @@ Svezia
 1993 S
 1992 S
 1984
-2002
+2009
 1961
 
 29 agosto
 29 agosto
 16 aprile
+5 settembre
 24 luglio
 27 novembre
 19 settembre
@@ -952,6 +955,7 @@ Svezia
 1963
 1963
 1963
+2013
 1970
 2006
 1961
@@ -975,7 +979,7 @@ Entrata in vigore
 0.192.110.127.32
 
 Privilegi e immunità dell’Agenzia
-internazionale dell’energia nucleare
+internazionale dell’energia nucleare. Acc.
 
 Stati partecipanti
 
@@ -1002,8 +1006,6 @@ Vietnam
 14 luglio
 31 luglio
 
-*
-
 Entrata in vigore
 
 1969
@@ -1033,12 +1035,12 @@ Entrata in vigore
 1967
 1969
 
-Riserve e dichiarazioni.
-Le riserve e le dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera. Il
-testo, in inglese, può essere consultato sul sito Internet dell’International Atomic Energy
-Agency (IAEA) http://ola.iaea.org/OLA/treaties/multi.asp oppure ottenuto presso la
-Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003
-Berna.
+* Riserve e dichiarazioni.
+Le riserve e le dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera.
+Il testo, in inglese, può essere consultato sul sito Internet dell’Agence internationale de
+l’énergie atomique (AIEA) www.iaea.org/Publications/Documents/Conventions/ oppure
+ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati
+internazionali, 3003 Berna.
 
 Riserve e dichiarazioni
 Svizzera7
