@@ -4,8 +4,8 @@ sr: "0.192.110.127.32"
 eli: "https://fedlex.data.admin.ch/eli/cc/1970/116_118_118"
 title: "Accord du 1<sup>er</sup> juillet 1959 sur les privilèges et immunités de l'Agence internationale de l'énergie atomique"
 lang: "fr"
-version: "2011-10-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1970/116_118_118/20111005/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1970-116_118_118-20111005-fr-pdf-a.pdf"
+version: "2016-01-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1970/116_118_118/20160125/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1970-116_118_118-20160125-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,16 +21,16 @@ Approuvé par l’Assemblée fédérale le 18 juin 19691
 Instrument d’acceptation déposé par la Suisse le 16 septembre 1969
 Entré en vigueur pour la Suisse le 16 septembre 1969
 
-(Etat le 5
+(Etat le 25
 
-octobre 2011)
+janvier 2016)
 
 Attendu que le par. C de l’Art. XV du Statut de l’Agence internationale de l’énergie
 atomique2 dispose que la capacité juridique et les privilèges et immunités mentionnés dans ledit Article doivent être définis dans un accord ou des accords distincts qui
 seront conclus entre l’Agence, représentée à cette fin par le Directeur général agissant conformément aux instructions du Conseil des gouverneurs, et ses Membres;
-Attendu qu’un Accord régissant les relations entre l’Agence et l’Organisation des
+attendu qu’un Accord régissant les relations entre l’Agence et l’Organisation des
 Nations Unies a été adopté conformément à l’Art. XVI du Statut;
-Attendu que l’Assemblée générale de l’Organisation des Nations Unies, souhaitant
+attendu que l’Assemblée générale de l’Organisation des Nations Unies, souhaitant
 l’unification, dans la mesure du possible, des privilèges et immunités dont jouissent
 l’Organisation des Nations Unies et les diverses institutions ayant conclu un accord
 avec ladite Organisation, a adopté la Convention sur les privilèges et immunités des
@@ -556,15 +556,15 @@ conformément à la procédure prévue à la section 38.
 
 Organisations internationales
 
-Champ d’application le 5 octobre 20115
+Champ d’application le 25 janvier 20165
 Etats parties
 
 Ratification
 Adhésion (A)
-Déclaration de
-succession (S)
+Déclaration
+de succession (S)
 
-Afrique du Sud
+Afrique du Sud*
 Albanie
 Allemagne*
 Argentine
@@ -575,7 +575,7 @@ Bénin
 Bolivie
 Bosnie et Herzégovine*
 Brésil
-Bulgarie*
+Bulgarie
 Cameroun
 Canada*
 Chili*
@@ -646,7 +646,7 @@ Islande
 
 Entrée en vigueur
 
-2002
+2009
 2003
 1960
 1963
@@ -760,8 +760,8 @@ Entrée en vigueur
 1972
 2007
 
-RO 1970 129, 1974 263, 1982 1287 2089, 1984 198, 1985 500, 1986 177, 1987 469, 1988
-1748, 1990 560 1601, 2004 2979, 2007 4391 et 2011 4883.
+RO 1970 118, 1974 263, 1982 1287 2089, 1984 198, 1985 500, 1986 177, 1987 469,
+1988 1748, 1990 560 1601, 2004 2979, 2007 4391, 2011 4883, 2016 495.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
@@ -774,8 +774,8 @@ Etats parties
 
 Ratification
 Adhésion (A)
-Déclaration de
-succession (S)
+Déclaration
+de succession (S)
 
 Entrée en vigueur
 
@@ -800,8 +800,9 @@ Niger
 Nigéria
 Norvège
 Nouvelle-Zélande
-Oman
+Oman*
 Pakistan*
+Palaos
 Pays-Bas*
 Aruba
 Curaçao
@@ -809,8 +810,8 @@ Partie caraïbe (Bonaire,
 Sint Eustatius et Saba)
 Sint Maarten
 Philippines
-Pologne*
-Portugal
+Pologne
+Portugal*
 République tchèque
 Roumanie*
 Royaume-Uni
@@ -821,7 +822,6 @@ Serbie
 Singapour*
 Slovaquie
 Slovénie
-Suède
 
 20 juin
 5 septembre
@@ -846,6 +846,7 @@ Suède
 22 juin
 3 août
 16 avril
+5 septembre
 29 août
 29 août
 29 août
@@ -873,6 +874,7 @@ Suède
 1961
 2010 A
 1963
+2013
 1963
 1963
 1963
@@ -900,6 +902,7 @@ Suède
 22 juin
 3 août
 16 avril
+5 septembre
 29 août
 29 août
 29 août
@@ -927,6 +930,7 @@ Suède
 1961
 2010
 1963
+2013
 1963
 1963
 1963
@@ -946,7 +950,6 @@ Suède
 19 juillet
 10 février
 7 juillet
-8 septembre
 
 1963
 1963
@@ -963,7 +966,6 @@ Suède
 1973
 1993 S
 1992 S
-1961
 
 29 août
 29 août
@@ -980,7 +982,6 @@ Suède
 19 juillet
 27 septembre
 21 septembre
-8 septembre
 
 1963
 1963
@@ -997,7 +998,6 @@ Suède
 1973
 1993
 1992
-1961
 13
 
 0.192.110.127.32
@@ -1008,9 +1008,10 @@ Etats parties
 
 Ratification
 Adhésion (A)
-Déclaration de
-succession (S)
+Déclaration
+de succession (S)
 
+Suède
 Suisse*
 Syrie
 Tadjikistan
@@ -1020,6 +1021,7 @@ Turquie*
 Ukraine*
 Vietnam
 
+8 septembre
 16 septembre
 18 décembre
 11 mai
@@ -1031,6 +1033,7 @@ Vietnam
 
 Entrée en vigueur
 
+1961
 1969
 1989
 2009
@@ -1040,6 +1043,7 @@ Entrée en vigueur
 1966
 1969
 
+8 septembre
 16 septembre
 18 décembre
 11 mai
@@ -1049,6 +1053,7 @@ Entrée en vigueur
 5 octobre
 31 juillet
 
+1961
 1969
 1989
 2009
@@ -1058,11 +1063,10 @@ Entrée en vigueur
 1966
 1969
 
-* Réserves et déclarations.
-Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au
-RO. Les textes en anglais peuvent être consultés à l’adresse du site Internet de l’Agence
-internationale de l’énergie atomique (AIEA): www.aiea.org ou obtenus à la Direction du
-droit international public (DDIP), Section des traités internationaux, 3003 Berne.
+* Réserves et déclarations;
+Les réserves et déclarations ne sont pas publiées au RO, à l’exception de celles de la Suisse.
+Les textes en anglais peuvent être consultés à l’adresse du site Internet de l’Agence internationale de l’énergie atomique (AIEA) www.iaea.org/Publications/Documents/Conventions
+ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne..
 
 Réserves et déclarations
 Suisse6
