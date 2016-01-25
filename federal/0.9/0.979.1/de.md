@@ -4,8 +4,8 @@ sr: "0.979.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1992/2571_2571_2571"
 title: "Übereinkommen vom 22. Juli 1944 über den Internationalen Währungsfonds (mit Anhängen)"
 lang: "de"
-version: "2014-06-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/2571_2571_2571/20140620/de/pdf-a/fedlex-data-admin-ch-eli-cc-1992-2571_2571_2571-20140620-de-pdf-a.pdf"
+version: "2016-01-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/2571_2571_2571/20160126/de/pdf-a/fedlex-data-admin-ch-eli-cc-1992-2571_2571_2571-20160126-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,10 +21,11 @@ Von der Bundesversammlung genehmigt am 4. Oktober 19912
 Durch die Schweiz unterzeichnet und angenommen am 29. Mai 1992
 In Kraft getreten für die Schweiz am 29. Mai 1992
 
-(Stand am 20. Juni 2014)
+(Stand am 26. Januar 2016)
 
 Die Regierungen, in deren Namen dieses Übereinkommen unterzeichnet wird,
 kommen wie folgt überein:
+
 Einführungsartikel
 i)
 
@@ -52,8 +53,7 @@ und Zusammenarbeit bei internationalen Währungsproblemen zur Verfügung steht;
 
 ii)
 
-die Ausweitung und ein ausgewogenes Wachstum des Welthandels zu erleichtern und dadurch zur Förderung und Aufrechterhaltung eines hohen Beschäftigungsgrads und Realeinkommens sowie zur Entwicklung des Produktionspotentials aller Mitglieder als oberste Ziele der Wirtschaftspolitik
-beizutragen;
+die Ausweitung und ein ausgewogenes Wachstum des Welthandels zu erleichtern und dadurch zur Förderung und Aufrechterhaltung eines hohen Beschäftigungsgrads und Realeinkommens sowie zur Entwicklung des Pro-
 
 AS 1992 2571; BBl 1991 II 1153
 1
@@ -67,6 +67,8 @@ AS 1992 2570
 
 Institutionen von Bretton Woods
 
+duktionspotentials aller Mitglieder als oberste Ziele der Wirtschaftspolitik
+beizutragen;
 iii) die Stabilität der Währungen zu fördern, geordnete Währungsbeziehungen
 unter den Mitgliedern aufrechtzuerhalten und Währungsabwertungen aus
 Wettbewerbsgründen zu vermeiden;
@@ -164,14 +166,17 @@ c)
 Stimmt ein Mitglied einer Herabsetzung seiner Quote zu, so hat der Fonds
 innerhalb von sechzig Tagen an das Mitglied einen der Herabsetzung entsprechenden Betrag zu zahlen. Die Zahlung erfolgt in der Währung des Mitglieds und insoweit in Sonderziehungsrechten oder den vom Fonds bestimmten Währungen anderer Mitglieder mit deren Zustimmung, wie es nötig ist,
 um das Absinken der Bestände des Fonds an dieser Währung unter die neue
-Quote zu verhindern; in Ausnahmefällen kann der Fonds jedoch seine Bestände an dieser Währung durch Zahlung an das Mitglied in dessen Währung
-auf einen unter der neuen Quote liegenden Stand senken.
+Quote zu verhindern; in Ausnahmefällen kann der Fonds jedoch seine Be-
+
 3
 
 0.979.1
-d)
 
 Institutionen von Bretton Woods
+
+stände an dieser Währung durch Zahlung an das Mitglied in dessen Währung
+auf einen unter der neuen Quote liegenden Stand senken.
+d)
 
 Für alle Beschlüsse nach Buchstabe a ist eine Mehrheit von siebzig Prozent
 aller Stimmen erforderlich; hiervon ausgenommen ist die Festlegung einer
@@ -252,8 +257,7 @@ b)
 Um seine Aufgaben nach Buchstabe a zu erfüllen, unterstellt der Fonds die
 Wechselkurspolitik der Mitglieder einer strikten Überwachung und stellt besondere Grundsätze auf, von denen sich alle Mitglieder bei ihrer Wechselkurspolitik leiten lassen. Jedes Mitglied liefert dem Fonds die für eine solche
 Überwachung notwendigen Informationen und konsultiert den Fonds auf
-dessen Ersuchen über seine Wechselkurspolitik. Die vom Fonds aufgestellten Grundsätze müssen mit den Gemeinschaftsregelungen, nach denen Mitglieder den Wert ihrer Währungen im Verhältnis zum Wert der Währung
-oder Währungen anderer Mitglieder aufrechterhalten, und mit anderen
+dessen Ersuchen über seine Wechselkurspolitik. Die vom Fonds aufgestellten Grundsätze müssen mit den Gemeinschaftsregelungen, nach denen Mitglieder den Wert ihrer Währungen im Verhältnis zum Wert der Währung oder Währungen anderer Mitglieder aufrechterhalten, und mit anderen
 Wechselkursregelungen in Einklang stehen, für die sich ein Mitglied entschieden hat und die mit den Zielen des Fonds und Abschnitt 1 vereinbar
 sind. Diese Grundsätze müssen die innerstaatliche sozial- und allgemeinpolitische Ausrichtung der Mitglieder beachten; bei der Anwendung dieser
 Grundsätze hat der Fonds die Situation der Mitglieder gebührend zu berücksichtigen.
@@ -432,10 +436,10 @@ wären.
 c)
 
 Die vom Fonds nach diesem Abschnitt abgegebenen oder angenommenen
-Währungen werden nach Geschäftsgrundsätzen ausgewählt, die den
-Grundsätzen des Abschnitts 3 Buchstabe d oder 7 Buchstabe i Rechnung
-tragen. Transaktionen nach diesem Abschnitt darf der Fonds nur dann vornehmen, wenn das Mitglied, dessen Währung abgegeben oder angenommen
-wird, dem zustimmt.
+Währungen werden nach Geschäftsgrundsätzen ausgewählt, die den Grundsätzen des Abschnitts 3 Buchstabe d oder 7 Buchstabe i Rechnung tragen.
+Transaktionen nach diesem Abschnitt darf der Fonds nur dann vornehmen,
+wenn das Mitglied, dessen Währung abgegeben oder angenommen wird,
+dem zustimmt.
 
 Abschnitt 7: Rückkauf eigener Währung aus Beständen des Fonds
 durch ein Mitglied
@@ -494,9 +498,9 @@ erwirbt.
 g)
 
 Auf Antrag eines Mitglieds kann der Fonds den Zeitpunkt für die Erfüllung
-einer Rückkaufsverpflichtung hinausschieben, jedoch nicht über die Höchstlaufzeit hinaus, die sich nach Buchstabe c oder d oder nach Geschäftsgrundsätzen ergibt, die der Fonds nach Buchstabe e beschliesst; der Fonds
-kann jedoch mit einer Mehrheit von siebzig Prozent aller Stimmen beschliessen, dass eine längere, mit dem Grundsatz der vorübergehenden Inanspruchnahme der allgemeinen Fondsmittel zu vereinbarende Rückkaufsfrist
-gerechtfertigt ist, weil die fristgemässe Erfüllung für das Mitglied eine aussergewöhnliche Härte bedeuten würde.
+einer Rückkaufsverpflichtung hinausschieben, jedoch nicht über die Höchstlaufzeit hinaus, die sich nach Buchstabe c oder d oder nach Geschäftsgrundsätzen ergibt, die der Fonds nach Buchstabe e beschliesst; der Fonds kann
+jedoch mit einer Mehrheit von siebzig Prozent aller Stimmen beschliessen,
+dass eine längere, mit dem Grundsatz der vorübergehenden Inanspruchnahme der allgemeinen Fondsmittel zu vereinbarende Rückkaufsfrist gerechtfertigt ist, weil die fristgemässe Erfüllung für das Mitglied eine aussergewöhnliche Härte bedeuten würde.
 
 h)
 
@@ -613,17 +617,13 @@ i) Für jedes Mitglied, das vor Inkrafttreten der zweiten Änderung dieses
 Übereinkommens Mitglied wurde, ein Prozentsatz der Quote, der fünfundsiebzig Prozent seiner Quote bei Inkrafttreten dieser Änderung entspricht, und für jedes Mitglied, das nach Inkrafttreten dieser Änderung
 Mitglied wurde, ein Prozentsatz der Quote, der sich errechnet als Summe derjenigen Beträge, die den Quotenprozentsätzen für die anderen
 Mitglieder am Tag des Beginns der Mitgliedschaft des Mitglieds entsprechen, geteilt durch die Summe der am gleichen Tag geltenden Quoten der anderen Mitglieder, zuzüglich
-ii) der Beträge, die das Mitglied seit dem Zeitpunkt, der nach Ziffer i
-zugrunde zu legen ist, in Währung oder Sonderziehungsrechten nach
-Artikel III Abschnitt 3 Buchstabe a an den Fonds gezahlt hat, und abzüglich
+ii) der Beträge, die das Mitglied seit dem Zeitpunkt, der nach Ziffer i zugrunde zu legen ist, in Währung oder Sonderziehungsrechten nach Artikel III Abschnitt 3 Buchstabe a an den Fonds gezahlt hat, und abzüglich
 
 Internationaler Währungsfonds. Übereink.
 
 0.979.1
 
-iii) der Beträge, die das Mitglied seit dem Zeitpunkt, der nach Ziffer i
-zugrunde zu legen ist, in Währung oder Sonderziehungsrechten nach
-Artikel III Abschnitt 3 Buchstabe c vom Fonds erhalten hat.
+iii) der Beträge, die das Mitglied seit dem Zeitpunkt, der nach Ziffer i zugrunde zu legen ist, in Währung oder Sonderziehungsrechten nach Artikel III Abschnitt 3 Buchstabe c vom Fonds erhalten hat.
 c)
 
 Der Fonds kann mit einer Mehrheit von siebzig Prozent aller Stimmen den
@@ -665,8 +665,7 @@ b)
 
 Eine Anpassung der Bestände des Fonds an der Währung eines Mitglieds
 nach diesem Abschnitt erfolgt anlässlich der Verwendung dieser Währung
-bei einer Operation oder Transaktion zwischen dem Fonds und einem anderen Mitglied und zu jedem anderen Zeitpunkt, den der Fonds bestimmen
-oder das Mitglied verlangen kann. Zahlungen des Fonds oder an den Fonds
+bei einer Operation oder Transaktion zwischen dem Fonds und einem anderen Mitglied und zu jedem anderen Zeitpunkt, den der Fonds bestimmen oder das Mitglied verlangen kann. Zahlungen des Fonds oder an den Fonds
 im Zusammenhang mit einer Anpassung sind innerhalb einer vom Fonds bestimmten angemessenen Frist nach dem Zeitpunkt der Anpassung und zu jedem anderen vom Mitglied verlangten Zeitpunkt zu leisten.
 
 Abschnitt 12: Sonstige Operationen und Transaktionen
@@ -1164,8 +1163,8 @@ Fonds zuwiderlaufen würden, und
 
 Institutionen von Bretton Woods
 
-iii) mit dem Fonds in der Absicht zusammenzuarbeiten, in seinen Hoheitsgebieten geeignete Massnahmen zu treffen, um Transaktionen mit Nichtmitgliedern oder mit Personen in deren Hoheitsgebieten zu verhindern, die den Bestimmungen dieses Übereinkommens oder den Zielen des Fonds
-zuwiderlaufen würden.
+iii) mit dem Fonds in der Absicht zusammenzuarbeiten, in seinen Hoheitsgebieten geeignete Massnahmen zu treffen, um Transaktionen mit Nichtmitgliedern oder mit Personen in deren Hoheitsgebieten zu verhindern, die den
+Bestimmungen dieses Übereinkommens oder den Zielen des Fonds zuwiderlaufen würden.
 Abschnitt 2: Beschränkung von Transaktionen mit Nichtmitgliedländern
 Das Recht eines Mitglieds, Devisengeschäfte mit Nichtmitgliedern oder mit Personen in deren Hoheitsgebieten Beschränkungen zu unterwerfen, wird durch dieses
 Übereinkommen nicht berührt, sofern nicht solche Beschränkungen nach Ansicht
@@ -1248,40 +1247,39 @@ a)
 Das Exekutivdirektorium ist für die Geschäftsführung des Fonds verantwortlich und übt zu diesem Zweck alle ihm vom Gouverneursrat übertragenen
 Befugnisse aus.
 
-b)
+b)5 Vorbehaltlich Buchstabe c setzt sich das Exekutivdirektorium aus zwanzig
+von den Mitgliedern gewählten Exekutivdirektoren und dem Geschäftsführenden Direktor als Vorsitzenden zusammen.
+c)6 Bei jeder ordentlichen Wahl von Exekutivdirektoren kann der Gouverneursrat mit einer Mehrheit von fünfundachtzig Prozent aller Stimmen die unter
+Buchstabe b genannte Anzahl der Exekutivdirektoren herauf- oder herabsetzen.
+d)7 Wahlen der Exekutivdirektoren werden in Zeitabständen von zwei Jahren
+vorgenommen, und zwar nach den vom Gouverneursrat beschlossenen Bestimmungen. Zu diesen Bestimmungen gehört eine Beschränkung der Gesamtzahl der Stimmen, die von mehr als einem Mitglied für denselben Kandidaten abgeben werden können.
+e)8 Jeder Exekutivdirektor ernennt einen Stellvertreter, der in seiner Abwesenheit uneingeschränkt für ihn handeln kann, wobei jedoch der Gouverneursrat
+5
 
-Das Exekutivdirektorium setzt sich aus den Exekutivdirektoren und dem Geschäftsführenden Direktor als Vorsitzendem zusammen. Von den Exekutivdirektoren werden
-i) fünf von den fünf Mitgliedern mit den grössten Quoten ernannt und
-ii) fünfzehn von den anderen Mitgliedern gewählt.
-Bei jeder ordentlichen Wahl von Exekutivdirektoren kann der Gouverneursrat mit einer Mehrheit von fünfundachtzig Prozent aller Stimmen die unter
-Ziffer ii genannte Anzahl der Exekutivdirektoren herauf- oder herabsetzen.
-Die unter Ziffer ii genannte Anzahl der Exekutivdirektoren ist je nach Lage
-des Falles um eins oder zwei zu vermindern, wenn Exekutivdirektoren nach
-Buchstabe c ernannt werden, sofern nicht der Gouverneursrat mit einer
-Mehrheit von fünfundachtzig Prozent aller Stimmen feststellt, dass diese
-Verminderung die wirksame Erfüllung der Aufgaben des Exekutivdirektoriums oder von Exekutivdirektoren behindern oder die erwünschte Ausgewogenheit im Exekutivdirektorium gefährden würde.
+6
 
-c)
+7
 
-Gehören bei der zweiten ordentlichen Wahl von Exekutivdirektoren und danach zu den nach Buchstabe b Ziffer i zur Ernennung von Exekutivdirektoren berechtigten Mitgliedern nicht die beiden Mitglieder, deren Währungen
-in den Fondsbeständen des Allgemeinen Kontos im Durchschnitt der beiden
-vorangegangenen Jahre um die grössten absoluten Beträge – ausgedrückt in
-Sonderziehungsrechten – unter ihren Quoten lagen, so kann je nach Lage des
-Falles jedes oder eines der beiden Mitglieder einen Exekutivdirektor ernennen.
+8
+
+Fassung gemäss Ziff. 1 des Anhangs II der Resolution 66-2 vom 15. Dez. 2010, von der
+BVers genehmigt am 14. Juni 2012, in Kraft für die Schweiz seit 26. Jan. 2016
+(AS 2016 2069 2067; BBl 2011 9121).
+Fassung gemäss Ziff. 2 des Anhangs II der Resolution 66-2 vom 15. Dez. 2010, von der
+BVers genehmigt am 14. Juni 2012, in Kraft für die Schweiz seit 26. Jan. 2016
+(AS 2016 2069 2067; BBl 2011 9121).
+Fassung gemäss Ziff. 3 des Anhangs II der Resolution 66-2 vom 15. Dez. 2010, von der
+BVers genehmigt am 14. Juni 2012, in Kraft für die Schweiz seit 26. Jan. 2016
+(AS 2016 2069 2067; BBl 2011 9121).
+Fassung gemäss Ziff. 1 des Beschlusses des Gouverneursrats 28. April 2008, in Kraft
+getreten für die Schweiz am 3. März 2011 (AS 2012 3619).
 
 25
 
 0.979.1
-d)
 
 Institutionen von Bretton Woods
 
-Wahlen der zu wählenden Exekutivdirektoren werden in Zeitabständen von
-zwei Jahren vorgenommen, und zwar nach den Bestimmungen des Anhangs
-E, die gegebenenfalls durch weitere vom Fonds für angebracht gehaltene
-Regelungen ergänzt werden. Für jede ordentliche Wahl von Exekutivdirektoren kann der Gouverneursrat Änderungen der für die Wahl von Exekutivdirektoren nach Anhang E erforderlichen Stimmenanteile vornehmen.
-
-e)5 Jeder Exekutivdirektor ernennt einen Stellvertreter, der in seiner Abwesenheit uneingeschränkt für ihn handeln kann, wobei jedoch der Gouverneursrat
 Bestimmungen beschliessen kann, denen zufolge ein Exekutivdirektor, der
 von mehr als einer bestimmten Anzahl von Mitgliedern gewählt wurde, zwei
 Stellvertreter ernennen kann. Solche Bestimmungen, wenn sie beschlossen
@@ -1290,15 +1288,10 @@ Stellvertreter ernennt, zur Bestimmung:
 i) des Stellvertreters, der bei Abwesenheit des Exekutivdirektors und Anwesenheit beider Stellvertreter für ihn handelt; und
 ii) des Stellvertreters, der die Befugnisse des Exekutivdirektors nach
 Buchstabe f ausübt. Sind die Exekutivdirektoren, die sie ernennen, anwesend, so können die Stellvertreter an Sitzungen teilnehmen; sie dürfen jedoch nicht abstimmen.
-f)
-
-Die Exekutivdirektoren bleiben so lange im Amt, bis ihre Nachfolger ernannt oder gewählt sind. Wird das Amt eines gewählten Exekutivdirektors
-früher als neunzig Tage vor dem Ende seiner Amtszeit frei, so wird für die
-restliche Amtszeit von den Mitgliedern, die den früheren Exekutivdirektor
-gewählt haben, ein anderer Exekutivdirektor gewählt. Für die Wahl ist die
-Mehrheit der abgegebenen Stimmen erforderlich. Solange das Amt unbesetzt
-bleibt, übt der Stellvertreter des früheren Exekutivdirektors dessen Befugnisse aus, mit Ausnahme der Befugnis, einen Stellvertreter zu ernennen.
-
+f)9 Die Exekutivdirektoren bleiben so lange im Amt, bis ihre Nachfolger gewählt sind. Wird das Amt eines Exekutivdirektors früher als neunzig Tage
+vor dem Ende seiner Amtszeit frei, so wird für die restliche Amtszeit von
+den Mitgliedern, die den früheren Exekutivdirektor gewählt haben, ein anderer Exekutivdirektor gewählt. Für die Wahl ist die Mehrheit der abgegebenen Stimmen erforderlich. Solange das Amt unbesetzt bleibt, übt der Stellvertreter des früheren Exekutivdirektors dessen Befugnisse aus, mit
+Ausnahme der Befugnis, einen Stellvertreter zu ernennen.
 g)
 
 Das Exekutivdirektorium amtiert ständig am Hauptsitz des Fonds und tritt so
@@ -1309,56 +1302,42 @@ h)
 Bei Sitzungen ist das Exekutivdirektorium beschlussfähig, wenn eine Mehrheit der Exekutivdirektoren anwesend ist, die mindestens die Hälfte aller
 Stimmen umfasst.
 
-i)
+i)10 i)
 
-i)
-ii)
+Jeder Exekutivdirektor ist zur Abgabe derjenigen Anzahl von Stimmen
+berechtigt, mit der er gewählt wurde.
+ii) Ist Abschnitt 5 Buchstabe b anzuwenden, so werden die Stimmen, zu
+deren Abgabe ein Exekutivdirektor sonst berechtigt wäre, entsprechend
+vermehrt bzw. vermindert. Alle Stimmen, zu deren Abgabe ein Exekutivdirektor berechtigt ist, müssen als Einheit abgegeben werden.
+iii) Wenn die Aussetzung der Stimmrechte eines Mitglieds nach Artikel
+XXVI Abschnitt 2 Buchstabe b aufgehoben wird, kann das Mitglied mit
+allen Mitgliedern, die einen Exekutivdirektor gewählt haben, vereinbaren, dass die dem Mitglied zugeteilten Stimmen von diesem Exekutivdirektor abgegeben werden, mit der Massgabe, dass, wenn keine ordentliche Wahl von Exekutivdirektoren während der Aussetzung
+stattgefunden hat, derjenige Exekutivdirektor, an dessen Wahl sich das
+Mitglied vor der Aussetzung beteiligt hatte, oder sein nach Abschnitt 3
 
-5
+9
+
+10
 
 26
 
-Jeder ernannte Exekutivdirektor ist berechtigt, so viele Stimmen abzugeben, wie dem Mitglied, das ihn ernannt hat, nach Abschnitt 5 zugeteilt sind.
-Wurden die Stimmen, die einem Mitglied zugeteilt sind, das nach
-Buchstabe c einen Exekutivdirektor ernennt, als Folge der letzten ordentlichen Wahl von Exekutivdirektoren von einem Exekutivdirektor
-zusammen mit den anderen Mitgliedern zugeteilten Stimmen abgegeben, so kann das Mitglied mit jedem anderen dieser Mitglieder vereinbaren, dass die diesem zugeteilte Anzahl von Stimmen von dem er-
-
-Fassung gemäss Ziff. 1 des Beschlusses des Gouverneursrats 28. April 2008, in Kraft
-getreten für die Schweiz am 3. März 2011 (AS 2012 3619).
+Fassung gemäss Ziff. 4 des Anhangs II der Resolution 66-2 vom 15. Dez. 2010, von der
+BVers genehmigt am 14. Juni 2012, in Kraft für die Schweiz seit 26. Jan. 2016
+(AS 2016 2069 2067; BBl 2011 9121).
+Fassung gemäss Ziff. des Anhangs II der Resolution 66-2 vom 15. Dez. 2010, von der
+BVers genehmigt am 14. Juni 2012, in Kraft für die Schweiz seit 26. Jan. 2016
+(AS 2016 2069 2067; BBl 2011 9121).
 
 Internationaler Währungsfonds. Übereink.
 
 0.979.1
 
-nannten Exekutivdirektor abgegeben wird. Ein Mitglied, das eine solche Vereinbarung trifft, nimmt an der Wahl der Exekutivdirektoren
-nicht teil.
-iii) Jeder gewählte Exekutivdirektor ist zur Abgabe derjenigen Anzahl von
-Stimmen berechtigt, mit der er gewählt wurde.
-iv) Ist Abschnitt 5 Buchstabe b anzuwenden, so werden die Stimmen, zu
-deren Abgabe ein Exekutivdirektor sonst berechtigt wäre, entsprechend
-vermehrt bzw. vermindert. Alle Stimmen, zu deren Abgabe ein Exekutivdirektor berechtigt ist, müssen als Einheit abgegeben werden.
-v)6 Wenn die Aussetzung der Stimmrechte eines Mitglieds nach Artikel
-XXVI Abschnitt 2 Buchstabe b aufgehoben wird und das Mitglied nicht
-berechtigt ist, einen Exekutivdirektor zu ernennen, kann das Mitglied
-mit allen Mitgliedern, die einen Exekutivdirektor gewählt haben, vereinbaren, dass die dem Mitglied zugeteilten Stimmen von diesem Exekutivdirektor abgegeben werden, mit der Massgabe, dass, wenn keine
-ordentliche Wahl von Exekutivdirektoren während der Aussetzung
-stattgefunden hat, derjenige Exekutivdirektor, an dessen Wahl sich das
-Mitglied vor der Aussetzung beteiligt hatte, oder sein nach Abschnitt 3
 Buchstabe c Ziffer i von Anhang L oder nach vorstehendem Buchstaben f gewählter Nachfolger berechtigt ist, die dem Mitglied zugeteilten
 Stimmen abzugeben. Das Mitglied wird hierbei so gestellt, als ob es
 sich an der Wahl desjenigen Exekutivdirektors beteiligt hätte, der berechtigt ist, die dem Mitglied zugeteilten Stimmen abzugeben.
-j)
-
-Der Gouverneursrat beschliesst Regelungen, wonach ein Mitglied, das nicht
-nach Buchstabe b berechtigt ist, einen Exekutivdirektor zu ernennen, einen
-Vertreter zu den Sitzungen des Exekutivdirektoriums entsenden kann, wenn
-ein von dem Mitglied gestellter Antrag oder eine dieses Mitglied besonders
-berührende Angelegenheit behandelt wird.
-
+j)11 Der Gouverneursrat beschliesst Regelungen, wonach ein Mitglied einen Vertreter zu den Sitzungen des Exekutivdirektoriums entsenden kann, wenn ein
+von dem Mitglied gestellter Antrag oder eine dieses Mitglied besonders berührende Angelegenheit behandelt wird.
 Abschnitt 4: Geschäftsführender Direktor und Personal
-
-6
-
 a)
 
 Das Exekutivdirektorium wählt einen Geschäftsführenden Direktor, der weder Gouverneur noch Exekutivdirektor sein darf. Der Geschäftsführende Direktor ist Vorsitzender des Exekutivdirektoriums, hat aber kein Stimmrecht
@@ -1374,15 +1353,6 @@ Fonds und führt nach Weisung des Exekutivdirektoriums die gewöhnlichen
 Geschäfte des Fonds. Unter der allgemeinen Kontrolle des Exekutivdirektoriums ist er für den Einsatz, die Einstellung und die Entlassung des Personals
 verantwortlich.
 
-Eingefügt durch Ziff. 3 des Beschlusses des Gouverneursrats vom 28. Juni 1990, in Kraft
-getreten für die Schweiz am 11. Nov. 1992 (AS 1993 2351).
-
-27
-
-0.979.1
-
-Institutionen von Bretton Woods
-
 c)
 
 Der Geschäftsführende Direktor und das Personal des Fonds sind bei der
@@ -1395,14 +1365,35 @@ d)
 Bei der Einstellung des Personals hat der Geschäftsführende Direktor gebührend darauf zu achten, dass die Auswahl auf möglichst breiter geographischer Grundlage erfolgt, wobei jedoch einem Höchstmass an Leistungsfähigkeit und Sachkunde vorrangige Bedeutung zukommt.
 
 Abschnitt 5: Abstimmung
-a)7 Die Gesamtstimmen jedes Mitglieds entsprechen der Summe seiner Grundstimmen und seiner quotenbasierten Stimmen.
-i) Die Grundstimmen jedes Mitglieds entsprechen der Anzahl der Stimmen, die sich aus der gleichberechtigten Verteilung unter allen Mitgliedern von 5,502 Prozent der Gesamtsumme aller Stimmen sämtlicher
+a)12 Die Gesamtstimmen jedes Mitglieds entsprechen der Summe seiner Grundstimmen und seiner quotenbasierten Stimmen.
+i) Die Grundstimmen jedes Mitglieds entsprechen der Anzahl der Stimmen, die sich aus der gleichberechtigten Verteilung unter allen Mitglie-
+
+11
+
+12
+
+Fassung gemäss Ziff. 6 des Anhangs II der Resolution 66-2 vom 15. Dez. 2010, von der
+BVers genehmigt am 14. Juni 2012, in Kraft für die Schweiz seit 26. Jan. 2016
+(AS 2016 2069 2067; BBl 2011 9121).
+Fassung gemäss Ziff. 2 des Beschlusses des Gouverneursrats 28. April 2008, in Kraft
+getreten für die Schweiz am 3. März 2011 (AS 2012 3619).
+
+27
+
+0.979.1
+
+Institutionen von Bretton Woods
+
+ii)
+
+b)
+
+dern von 5,502 Prozent der Gesamtsumme aller Stimmen sämtlicher
 Mitglieder ergibt; es gibt keine Teilstimmen.
-ii) Die quotenbasierten Stimmen jedes Mitglieds entsprechen der Anzahl
+Die quotenbasierten Stimmen jedes Mitglieds entsprechen der Anzahl
 der Stimmen, die sich aus der Zuteilung von einer Stimme für jeden
 Teil seiner Quote ergibt, der einhunderttausend Sonderziehungsrechten
 entspricht.
-b)
 
 In Fällen, in denen nach Artikel V Abschnitt 4 oder 5 eine Abstimmung erforderlich ist, wird die Anzahl der Stimmen, auf die jedes Mitglied nach
 Buchstabe a Anspruch hat, so geändert, dass sie
@@ -1416,23 +1407,9 @@ wobei jedoch die per saldo getätigten Käufe und Verkäufe immer nur insoweit b
 
 c)
 
-7
-
-28
-
 Sofern nicht ausdrücklich etwas anderes bestimmt ist, werden alle Beschlüsse des Fonds mit der Mehrheit der abgegebenen Stimmen gefasst.
 
-Fassung gemäss Ziff. 2 des Beschlusses des Gouverneursrats 28. April 2008, in Kraft
-getreten für die Schweiz am 3. März 2011 (AS 2012 3619).
-
-Internationaler Währungsfonds. Übereink.
-
-0.979.1
-
 Abschnitt 6: Rücklagen, Verteilung des Nettoeinkommens und Anlagen
-
-8
-
 a)
 
 Der Fonds bestimmt jährlich, welcher Teil seines Nettoeinkommens der allgemeinen Rücklage oder der Sonderrücklage zugeführt und welcher Teil gegebenenfalls verteilt wird.
@@ -1462,33 +1439,31 @@ dass die Zahlung an das Mitglied in dessen Währung geleistet wird.
 f)
 
 i)
+ii)
+
+28
 
 Für die Zwecke dieses Buchstabens kann der Fonds ein Anlagekonto
 einrichten. Die Vermögenswerte des Anlagekontos werden von den übrigen Konten der Allgemeinen Abteilung getrennt gehalten.
-ii) Der Fonds kann beschliessen, einen Teil der Erlöse aus dem Verkauf
+Der Fonds kann beschliessen, einen Teil der Erlöse aus dem Verkauf
 von Gold nach Artikel V Abschnitt 12 Buchstabe g an das Anlagekonto
+
+Internationaler Währungsfonds. Übereink.
+
+0.979.1
+
 zu übertragen; mit einer Mehrheit von siebzig Prozent aller Stimmen
 kann er beschliessen, Währungsbeträge im Allgemeinen Konto an das
 Anlagekonto zwecks sofortiger Anlage zu übertragen. Die Summe dieser Übertragungen darf den Gesamtbetrag der allgemeinen Rücklage
 und der Sonderrücklage zum Zeitpunkt des Beschlusses nicht übersteigen.
-iii)8 Der Fonds kann die im Anlagekonto gehaltenen Beträge in der Währung eines Mitglieds in einer von ihm bestimmten Weise und in Übereinstimmung mit den mit einer Mehrheit von siebzig Prozent aller
+iii)13 Der Fonds kann die im Anlagekonto gehaltenen Beträge in der Währung eines Mitglieds in einer von ihm bestimmten Weise und in Übereinstimmung mit den mit einer Mehrheit von siebzig Prozent aller
 Stimmen vom Fonds beschlossenen Geschäftsbestimmungen für Anlagen verwenden. Die nach dieser Bestimmung beschlossenen Geschäftsbestimmungen müssen mit den Ziffern vii, viii und ix in Einklang stehen.
 iv) Der Ertrag aus Anlagen kann im Einklang mit diesem Buchstaben angelegt werden. Nicht angelegte Erträge werden im Anlagekonto gehalten
 oder können zur Bestreitung der Kosten verwendet werden, die bei den
 Geschäften des Fonds entstehen.
 v) Der Fonds kann die im Anlagekonto gehaltenen Beträge in der Währung eines Mitglieds dazu verwenden, diejenigen Währungen zu beschaffen, die gebraucht werden, um die bei den Geschäften des Fonds
 entstehenden Kosten zu bestreiten.
-
-Fassung gemäss Ziff. 1 des Beschlusses des Gouverneursrats vom 5. Mai 2008, in Kraft
-getreten für die Schweiz am 18. Febr. 2011 (AS 2012 3619).
-
-29
-
-0.979.1
-
-Institutionen von Bretton Woods
-
-vi)9 Das Anlagekonto wird im Fall der Liquidation des Fonds geschlossen;
+vi)14 Das Anlagekonto wird im Fall der Liquidation des Fonds geschlossen;
 mit einer Mehrheit von siebzig Prozent aller Stimmen kann das Konto
 bereits vor der Liquidation des Fonds geschlossen oder der Umfang der
 Anlagen vermindert werden.
@@ -1503,6 +1478,20 @@ Vermögenswerte an dem Gesamtbetrag der an dieses Konto übertragenen Vermögens
 die verbleibenden Vermögenswerte des Anlagekontos werden an das
 Allgemeine Konto zur sofortigen Verwendung bei Operationen und
 Transaktionen übertragen.
+13
+14
+
+Fassung gemäss Ziff. 1 des Beschlusses des Gouverneursrats vom 5. Mai 2008, in Kraft
+getreten für die Schweiz am 18. Febr. 2011 (AS 2012 3619).
+Fassung gemäss Ziff. 2 des Beschlusses des Gouverneursrats vom 5. Mai 2008, in Kraft
+getreten für die Schweiz am 18. Febr. 2011 (AS 2012 3619).
+
+29
+
+0.979.1
+
+Institutionen von Bretton Woods
+
 ix) Vermindert der Fonds den angelegten Betrag, so wird derjenige Teil der
 Verminderung, der dem Anteil der nach Artikel V Abschnitt 12 Buchstabe g an das Anlagekonto übertragenen Vermögenswerte an dem Gesamtbetrag der an dieses Konto übertragenen Vermögenswerte entspricht, an das Konto für Sonderverwendungen übertragen, falls dieses
 nicht bereits geschlossen wurde; der Rest der Verminderung wird an
@@ -1523,22 +1512,11 @@ Der Fonds hat jederzeit das Recht, seine Ansichten über jede mit diesem Überei
 Mitglied ein Bericht zugeleitet worden, in dem diejenigen Aspekte seiner monetären
 oder wirtschaftlichen Lage und Entwicklung behandelt werden, die unmittelbar ein
 ernsthaftes Ungleichgewicht der internationalen Zahlungsbilanz von Mitgliedern
-9
-
-30
-
-Fassung gemäss Ziff. 2 des Beschlusses des Gouverneursrats vom 5. Mai 2008, in Kraft
-getreten für die Schweiz am 18. Febr. 2011 (AS 2012 3619).
-
-Internationaler Währungsfonds. Übereink.
-
-0.979.1
-
 herbeizuführen drohen, so kann der Fonds mit einer Mehrheit von siebzig Prozent
-aller Stimmen die Veröffentlichung dieses Berichts beschliessen. Hat das Mitglied
-kein Recht auf Ernennung eines Exekutivdirektors, so hat es Anspruch auf Vertretung nach Abschnitt 3 Buchstabe j. Der Fonds darf keinen Bericht veröffentlichen,
-der sich auf Strukturveränderungen grundlegender Art im Wirtschaftsgefüge von
-Mitgliedern erstreckt.
+aller Stimmen die Veröffentlichung dieses Berichts beschliessen. Das entsprechende
+Mitglied hat Anspruch auf Vertretung nach Abschnitt 3 Buchstabe j. Der Fonds darf
+keinen Bericht veröffentlichen, der sich auf Strukturveränderungen grundlegender
+Art im Wirtschaftsgefüge von Mitgliedern erstreckt.15
 Art. XIII
 
 Geschäfts- und Hinterlegungsstellen
@@ -1547,6 +1525,11 @@ Abschnitt 1: Sitz der Geschäftsstellen
 Der Fonds hat seine Zentrale im Hoheitsgebiet des Mitglieds mit der grössten Quote;
 in den Hoheitsgebieten anderer Mitglieder können Vertretungen oder Geschäftsstellen errichtet werden.
 Abschnitt 2: Hinterlegungsstellen
+
+15
+
+30
+
 a)
 
 Jedes Mitglied bestimmt seine Zentralbank oder, wenn es keine Zentralbank
@@ -1557,6 +1540,15 @@ b)
 
 Der Fonds kann andere Vermögenswerte einschliesslich Gold bei den von
 den fünf Mitgliedern mit den grössten Quoten bestimmten Hinterlegungsstellen und bei anderen ihm genannten Hinterlegungsstellen halten, die er
+
+Fassung gemäss Ziff. 7 des Anhangs II der Resolution 66-2 vom 15. Dez. 2010, von der
+BVers genehmigt am 14. Juni 2012, in Kraft für die Schweiz seit 26. Jan. 2016
+(AS 2016 2069 2067; BBl 2011 9121).
+
+Internationaler Währungsfonds. Übereink.
+
+0.979.1
+
 auswählt. Anfänglich ist mindestens die Hälfte der Bestände des Fonds bei
 derjenigen Hinterlegungsstelle zu halten, die von dem Mitglied bestimmt
 wird, in dessen Hoheitsgebiet der Fonds seine Zentrale hat; mindestens vierzig Prozent sind bei den Hinterlegungsstellen zu halten, die von den übrigen
@@ -1565,7 +1557,6 @@ auf den voraussichtlichen Bedarf des Fonds zu achten. In einem Notfall kann
 das Exekutivdirektorium die Goldbestände des Fonds ganz oder teilweise an
 irgendeinen anderen Ort schaffen lassen, an dem sie ausreichend geschützt
 sind.
-
 Abschnitt 3: Haftung für die Vermögenswerte des Fonds
 Jedes Mitglied haftet hinsichtlich aller Vermögenswerte des Fonds für Verluste, die
 dadurch entstehen, dass die von ihm bestimmte Hinterlegungsstelle ihre Zahlungen
@@ -1577,12 +1568,6 @@ Art. XIV
 Abschnitt 1: Unterrichtung des Fonds
 Jedes Mitglied unterrichtet den Fonds darüber, ob es beabsichtigt, von den Übergangsregelungen des Abschnitts 2 Gebrauch zu machen, oder ob es bereit ist, die
 Verpflichtungen aus Artikel VIII Abschnitte 2, 3 und 4 zu übernehmen. Ein Mitglied, das von den Übergangsregelungen Gebrauch macht, hat den Fonds zu unterrichten, sobald es später bereit ist, die oben erwähnten Verpflichtungen zu übernehmen.
-31
-
-0.979.1
-
-Institutionen von Bretton Woods
-
 Abschnitt 2: Devisenbeschränkungen
 Ungeachtet anderer Artikel dieses Übereinkommens darf ein Mitglied, das den
 Fonds von seiner Absicht unterrichtet hat, von den Übergangsregelungen nach dieser
@@ -1598,6 +1583,12 @@ müssen.
 Abschnitt 3: Massnahmen des Fonds in Bezug auf Beschränkungen
 Der Fonds erstattet Jahresberichte über die nach Abschnitt 2 geltenden Beschränkungen. Ein Mitglied, das noch Beschränkungen beibehält, die mit Artikel VIII
 Abschnitt 2, 3 oder 4 unvereinbar sind, konsultiert alljährlich den Fonds über deren
+31
+
+0.979.1
+
+Institutionen von Bretton Woods
+
 weitere Beibehaltung. Wenn es der Fonds unter aussergewöhnlichen Umständen für
 notwendig hält, kann er einem Mitglied gegenüber Vorstellungen erheben, dass die
 Umstände dafür günstig sind, bestimmte oder alle Beschränkungen aufzuheben, die
@@ -1610,12 +1601,7 @@ Art. XV
 
 Sonderziehungsrechte
 
-Abschnitt 1:10 Befugnis zur Zuteilung von Sonderziehungsrechten
-
-10
-
-32
-
+Abschnitt 1:16 Befugnis zur Zuteilung von Sonderziehungsrechten
 a)
 
 Der Fonds ist befugt, den Mitgliedern, die Teilnehmer der Sonderziehungsrechts-Abteilung sind, Sonderziehungsrechte gemäss den Bestimmungen des
@@ -1624,13 +1610,6 @@ Artikels XVIII zuzuteilen, um im Bedarfsfall die bestehenden Währungsreserven e
 b)
 
 Zusätzlich teilt der Fonds den Mitgliedern, die Teilnehmer der Sonderziehungsrechts-Abteilung sind, Sonderziehungsrechte gemäss den Bestimmungen des Anhangs M zu.
-
-Fassung gemäss Ziff. 1 des Beschlusses des Gouverneursrats vom 23. Sept. 1997, in Kraft
-getreten für die Schweiz am 10. Aug. 2009 (AS 2012 3619).
-
-Internationaler Währungsfonds. Übereink.
-
-0.979.1
 
 Abschnitt 2: Bewertung des Sonderziehungsrechts
 Die Methode der Bewertung des Sonderziehungsrechts wird vom Fonds mit einer
@@ -1653,6 +1632,17 @@ Alle Vermögenswerte des Fonds mit Ausnahme der nach Artikel V Abschnitt 2
 Buchstabe b verwalteten Mittel werden in der Allgemeinen Abteilung geführt;
 Vermögenswerte, die nach Artikel XX Abschnitt 2 sowie nach den Artikeln XXIV
 und XXV und nach den Anhängen H und I erworben werden, sind jedoch in der
+16
+
+32
+
+Fassung gemäss Ziff. 1 des Beschlusses des Gouverneursrats vom 23. Sept. 1997, in Kraft
+getreten für die Schweiz am 10. Aug. 2009 (AS 2012 3619).
+
+Internationaler Währungsfonds. Übereink.
+
+0.979.1
+
 Sonderziehungsrechts-Abteilung zu führen. Die in einer der beiden Abteilungen
 geführten Vermögenswerte stehen nicht zur Verfügung, um Verbindlichkeiten zu
 erfüllen oder Verluste zu decken, die dem Fonds bei Operationen und Transaktionen
@@ -1673,12 +1663,6 @@ Teilnehmer und sonstige Inhaber von Sonderziehungsrechten
 Abschnitt 1: Teilnehmer
 Jedes Mitglied des Fonds, das beim Fonds eine Urkunde des Inhalts hinterlegt, dass
 es nach seinem Recht alle Pflichten eines Teilnehmers der Sonderziehungsrechts-Abteilung übernimmt und dass es alle erforderlichen Schritte unternommen
-33
-
-0.979.1
-
-Institutionen von Bretton Woods
-
 hat, um alle diese Pflichten erfüllen zu können, wird zum Zeitpunkt der Hinterlegung der Urkunde Teilnehmer der Sonderziehungsrechts-Abteilung; ein Mitglied
 wird jedoch erst dann Teilnehmer, wenn die Bestimmungen dieses Übereinkommens, die sich ausschliesslich auf die Sonderziehungsrechts-Abteilung beziehen, in
 Kraft getreten sind und wenn Mitglieder mit mindestens fünfundsiebzig Prozent der
@@ -1700,6 +1684,12 @@ ii)
 zu welchen Bedingungen es den zugelassenen Inhabern gestattet werden
 kann, Sonderziehungsrechte zu halten und sie in Operationen und Transaktionen mit Teilnehmern und anderen zugelassenen Inhabern entgegenzunehmen und zu verwenden, und
 
+33
+
+0.979.1
+
+Institutionen von Bretton Woods
+
 iii) zu welchen Bedingungen Teilnehmer und der Fonds über das Allgemeine
 Konto mit zugelassenen Inhabern Operationen und Transaktionen in Sonderziehungsrechten durchführen können.
 Für die Zulassung nach Ziffer i ist eine Mehrheit von fünfundachtzig Prozent aller
@@ -1709,9 +1699,6 @@ Art. XVIII
 Zuteilung und Einziehung von Sonderziehungsrechten
 
 Abschnitt 1: Grundsätze und Erwägungen für die Zuteilung und Einziehung
-
-34
-
 a)
 
 Bei allen Beschlüssen über die Zuteilung und Einziehung von Sonderziehungsrechten sucht der Fonds dem in Zukunft etwa entstehenden langfristigen weltweiten Bedarf nach Ergänzung der vorhandenen Währungsreserven
@@ -1726,11 +1713,10 @@ Beurteilung ein weltweiter Bedarf nach Ergänzung der Währungsreserven
 besteht, dass ein besseres Gleichgewicht der Zahlungsbilanzen erreicht ist
 und dass ein besseres Funktionieren des Anpassungsprozesses in der Zukunft wahrscheinlich ist.
 
-Internationaler Währungsfonds. Übereink.
-
-0.979.1
-
 Abschnitt 2: Zuteilung und Einziehung
+
+34
+
 a)
 
 Beschlüsse des Fonds, Sonderziehungsrechte zuzuteilen oder einzuziehen,
@@ -1754,6 +1740,10 @@ i) dass die Basisperiode eine andere Dauer als fünf Jahre hat;
 ii) dass die Zuteilungen oder Einziehungen in anderen als jährlichen Abständen erfolgen oder
 iii) dass den Zuteilungen oder Einziehungen die Quoten oder kumulativen
 Nettozuteilungen zu anderen Zeitpunkten als denjenigen der Zuteilungs- oder Einziehungsbeschlüsse zugrunde gelegt werden.
+
+Internationaler Währungsfonds. Übereink.
+
+0.979.1
 
 d)
 
@@ -1779,15 +1769,10 @@ von Sonderziehungsrechten aufzuheben, die nach dem Aufhebungsbeschluss erfolgen.
 f)
 
 Ist zum Zeitpunkt der Fälligkeit einer Einziehung der Bestand eines Teilnehmers an Sonderziehungsrechten kleiner als sein Anteil an den einzuziehenden Sonderziehungsrechten, so beseitigt der Teilnehmer seinen Fehlbetrag, so schnell es seine Brutto-Reservesituation erlaubt, und bleibt zu
-35
-
-0.979.1
-
-Institutionen von Bretton Woods
-
 diesem Zweck in Konsultation mit dem Fonds. Sonderziehungsrechte, die
 der Teilnehmer nach dem Zeitpunkt der Fälligkeit einer Einziehung erwirbt,
 werden auf seinen Fehlbetrag angerechnet und eingezogen.
+
 Abschnitt 3: Unerwartete wichtige Entwicklungen
 Der Fonds kann jederzeit die Sätze oder die Abstände der Zuteilungen oder Einziehungen für den Rest einer Basisperiode oder die Dauer einer Basisperiode ändern
 oder eine neue Basisperiode beginnen, wenn er es wegen unerwarteter wichtiger
@@ -1805,13 +1790,19 @@ und führt sodann die erforderlichen Konsultationen, um sich zu vergewissern, da
 die erste Zuteilung unterbreitet, überzeugt er sich ausserdem, dass Abschnitt
 1 Buchstabe b entsprochen worden ist und dass eine grosse Mehrheit der
 Teilnehmer den Beginn von Zuteilungen unterstützt; er unterbreitet einen
-Vorschlag für die erste Zuteilung, sobald er nach der Errichtung der Sonderziehungsrechts-Abteilung diese Überzeugung gewonnen hat.
+35
 
+0.979.1
+
+Institutionen von Bretton Woods
+
+Vorschlag für die erste Zuteilung, sobald er nach der Errichtung der Sonderziehungsrechts-Abteilung diese Überzeugung gewonnen hat.
 c)
 
 Der Geschäftsführende Direktor unterbreitet Vorschläge
 i) spätestens sechs Monate vor Ablauf einer jeden Basisperiode;
-ii) sofern für eine Basisperiode kein Zuteilungs- oder Einziehungsbeschluss gefasst worden ist, wann immer er überzeugt ist, dass die Bestimmungen des Buchstabens b erfüllt sind;
+ii) sofern für eine Basisperiode kein Zuteilungs- oder Einziehungsbeschluss gefasst worden ist, wann immer er überzeugt ist, dass die
+Bestimmungen des Buchstabens b erfüllt sind;
 iii) wenn er es nach Abschnitt 3 für erwünscht hält, die Sätze oder Abstände von Zuteilungen oder Einziehungen oder die Dauer einer Basisperiode zu ändern oder eine neue Basisperiode zu beginnen, oder
 iv) innerhalb von sechs Monaten nach einer Aufforderung durch den Gouverneursrat oder das Exekutivdirektorium;
 stellt jedoch der Geschäftsführende Direktor in den Fällen der Ziffern i, iii
@@ -1821,17 +1812,11 @@ findet, so berichtet er dem Gouverneursrat und dem Exekutivdirektorium.
 
 d)
 
-36
-
 Für Beschlüsse nach Abschnitt 2 Buchstaben a, b und c oder Abschnitt 3 ist
 eine Mehrheit von fünfundachtzig Prozent aller Stimmen erforderlich, dies
 gilt nicht für Beschlüsse nach Abschnitt 3 über eine Herabsetzung der Zuteilungssätze.
 
-Internationaler Währungsfonds. Übereink.
-
 Art. XIX
-
-0.979.1
 
 Operationen und Transaktionen in Sonderziehungsrechten
 
@@ -1839,6 +1824,9 @@ Abschnitt 1: Verwendung von Sonderziehungsrechten
 Sonderziehungsrechte können bei Operationen und Transaktionen verwendet werden, die in diesem Übereinkommen oder auf Grund dieses Übereinkommens für
 zulässig erklärt sind.
 Abschnitt 2: Operationen und Transaktionen zwischen Teilnehmern
+
+36
+
 a)
 
 Ein Teilnehmer ist berechtigt, seine Sonderziehungsrechte zum Erwerb eines
@@ -1859,11 +1847,15 @@ d)
 
 Der Fonds kann einem Teilnehmer gegenüber Vorstellungen erheben, der
 Operationen oder Transaktionen nach Buchstabe b oder c tätigt, wenn diese
+
+Internationaler Währungsfonds. Übereink.
+
+0.979.1
+
 nach Ansicht des Fonds das Designierungsverfahren nach den Grundsätzen
 des Abschnitts 5 beeinträchtigen könnten oder auf sonstige Weise mit Artikel XXII unvereinbar sind. Beharrt ein Teilnehmer auf solchen Operationen
 oder Transaktionen, so findet Artikel XXIII Abschnitt 2 Buchstabe b auf ihn
 Anwendung.
-
 Abschnitt 3: Erfordernis des Bedarfs
 a)
 
@@ -1885,17 +1877,11 @@ c)
 Der Fonds kann darauf verzichten, dass ein Teilnehmer der unter Buchstabe
 a ausgesprochenen Erwartung nachkommt, wenn es sich um Transaktionen
 handelt, bei denen der Teilnehmer Sonderziehungsrechte zum Erwerb eines
-
-37
-
-0.979.1
-
-Institutionen von Bretton Woods
-
 entsprechenden Währungsbetrags von einem nach Abschnitt 5 designierten
 Teilnehmer verwendet und dadurch eine Rekonstitution nach Abschnitt 6
 Buchstabe a durch den anderen Teilnehmer fördert, einen Fehlbetrag bei
 dem anderen Teilnehmer verhindert oder ihn vermindert oder die Folgen einer Nichterfüllung der Erwartung nach Buchstabe a durch den anderen Teilnehmer aufhebt.
+
 Abschnitt 4: Verpflichtung, Währungsbeträge zur Verfügung zu stellen
 a)
 
@@ -1912,12 +1898,15 @@ Ein Teilnehmer darf über diese obligatorische Annahmegrenze oder über eine etw
 stellen.
 
 Abschnitt 5: Designierung von Teilnehmern zur Abgabe von Währungsbeträgen
-
-38
-
 a)
 
 Der Fonds stellt sicher, dass ein Teilnehmer zur Verwendung seiner Sonderziehungsrechte in der Lage ist, indem er Teilnehmer designiert, die Währungsbeträge gegen bestimmte Beträge an Sonderziehungsrechten für die in
+37
+
+0.979.1
+
+Institutionen von Bretton Woods
+
 Abschnitt 2 Buchstabe a und Abschnitt 4 genannten Zwecke zur Verfügung
 zu stellen haben. Die Designierungen richten sich nach folgenden allgemeinen Grundsätzen, die je nach Bedarf vom Fonds durch weitere Grundsätze
 ergänzt werden können:
@@ -1930,7 +1919,6 @@ Abschnitt 6 Buchstabe a zu fördern, um Fehlbeträge an Sonderziehungsrechten zu
 der Erwartung nach Abschnitt 3 Buchstabe a aufzuheben.
 iii) Der Fonds designiert normalerweise solche Teilnehmer vorrangig, die
 für die unter Ziffer ii genannten Zwecke der Designierung Sonderziehungsrechte erwerben müssen.
-
 b)
 
 Zur Förderung einer im Zeitverlauf ausgewogenen Verteilung der Bestände
@@ -1938,11 +1926,7 @@ an Sonderziehungsrechten nach Buchstabe a Ziffer i wendet der Fonds die in
 Anhang F niedergelegten Designierungsregeln oder sonstige Regeln an, die
 nach Buchstabe c beschlossen werden können.
 
-Internationaler Währungsfonds. Übereink.
-
 c)
-
-0.979.1
 
 Die Designierungsregeln können jederzeit überprüft werden; erforderlichenfalls werden neue Regeln beschlossen. Werden keine neuen Regeln beschlossen, so gelten die zur Zeit der Überprüfung geltenden Regeln fort.
 
@@ -1963,11 +1947,17 @@ eine Mehrheit von siebzig Prozent aller Stimmen erforderlich.
 Abschnitt 7: Wechselkurse
 a)
 
+38
+
 Soweit unter Buchstabe b nichts anderes bestimmt ist, sind bei Transaktionen zwischen Teilnehmern nach Abschnitt 2 Buchstaben a und b solche
 Wechselkurse anzuwenden, die den Teilnehmern bei der Verwendung von
 Sonderziehungsrechten stets den gleichen Gegenwert sichern, unabhängig
 davon, welche Währungen zur Verfügung gestellt werden und welche Teilnehmer diese Währungen zur Verfügung stellen; der Fonds legt die hierfür
 erforderlichen Regelungen fest.
+
+Internationaler Währungsfonds. Übereink.
+
+0.979.1
 
 b)
 
@@ -1995,13 +1985,6 @@ Der Fonds zahlt jedem Inhaber von Sonderziehungsrechten auf dessen Bestände an
 Sonderziehungsrechten Zinsen zu einem für alle Inhaber gleichen Satz. Der Fonds
 zahlt den jedem Inhaber zustehenden Betrag, gleichviel, ob die Gebühreneingänge
 für die Zahlung von Zinsen ausreichen oder nicht.
-
-39
-
-0.979.1
-
-Institutionen von Bretton Woods
-
 Abschnitt 2: Gebühren
 Jeder Teilnehmer zahlt zu einem für alle Teilnehmer gleichen Satz an den Fonds
 Gebühren für den Betrag seiner kumulativen Nettozuteilung an Sonderziehungsrechten sowie für einen etwaigen Fehlbetrag des Teilnehmers oder für rückständige
@@ -2021,34 +2004,36 @@ mit dem Allgemeinen Konto gegen eine für den Fonds annehmbare Währung zu
 erwerben. Können auf diese Weise nicht genügend Sonderziehungsrechte beschafft
 werden, so ist der Teilnehmer verpflichtet und berechtigt, sie gegen eine frei verwendbare Währung bei einem vom Fonds zu bestimmenden Teilnehmer zu erwerben. Sonderziehungsrechte, die ein Teilnehmer nach Fälligkeit der Zahlung erwirbt,
 werden auf seine unbezahlten Gebühren angerechnet und eingezogen.
+
+39
+
+0.979.1
+
+Institutionen von Bretton Woods
+
 Art. XXI
-a)
+
+17
 
 40
 
 Verwaltung der Allgemeinen Abteilung
 und der Sonderziehungsrechts-Abteilung
 
+a)
+
 Die Allgemeine Abteilung und die Sonderziehungsrechts-Abteilung sind
 nach Artikel XII vorbehaltlich folgender Bestimmungen zu verwalten:
-i) Soweit Versammlungen oder Beschlüsse des Gouverneursrats ausschliesslich Angelegenheiten der Sonderziehungsrechts-Abteilung
-betreffen, werden zum Zweck der Einberufung von Versammlungen
-und der Feststellung der Beschlussfähigkeit oder der für einen Beschluss erforderlichen Mehrheit nur Anträge oder die Anwesenheit und
-die Stimmen derjenigen Gouverneure berücksichtigt, die von Mitgliedern ernannt sind, welche Teilnehmer sind.
-ii) Soweit Beschlüsse des Exekutivdirektoriums ausschliesslich Angelegenheiten der Sonderziehungsrechts-Abteilung betreffen, sind nur diejenigen Exekutivdirektoren stimmberechtigt, die von mindestens einem
-Mitglied ernannt oder gewählt worden sind, das Teilnehmer ist. Jeder
-dieser Exekutivdirektoren hat so viele Stimmen wie das Mitglied, das
-Teilnehmer ist und ihn ernannt hat, oder wie die Mitglieder, die Teilnehmer sind und mit deren Stimmen er gewählt wurde. Bei der Feststellung der Beschlussfähigkeit oder der für einen Beschluss erforderlichen
-Mehrheit wird nur die Anwesenheit derjenigen Exekutivdirektoren be-
-
-Internationaler Währungsfonds. Übereink.
-
-0.979.1
-
-rücksichtigt, die von Mitgliedern ernannt oder gewählt wurden, welche
-Teilnehmer sind; es werden auch nur die Stimmen derjenigen Mitglieder gezählt, die Teilnehmer sind. Für die Zwecke dieser Bestimmung
-gibt die von einem Mitglied, das Teilnehmer ist, getroffene Vereinbarung nach Artikel XII Abschnitt 3 Buchstabe i Ziffer ii einem ernannten
-Exekutivdirektor das Recht, bei Abstimmungen die dem Mitglied zugeteilten Stimmen abzugeben.
+i) Soweit Versammlungen oder Beschlüsse des Gouverneursrats ausschliesslich Angelegenheiten der Sonderziehungsrechts-Abteilung betreffen, werden zum Zweck der Einberufung von Versammlungen und
+der Feststellung der Beschlussfähigkeit oder der für einen Beschluss erforderlichen Mehrheit nur Anträge oder die Anwesenheit und die
+Stimmen derjenigen Gouverneure berücksichtigt, die von Mitgliedern
+ernannt sind, welche Teilnehmer sind.
+ii)17 Soweit Beschlüsse des Exekutivdirektoriums ausschliesslich Angelegenheiten der Sonderziehungsrechts-Abteilung betreffen, sind nur diejenigen Exekutivdirektoren stimmberechtigt, die von mindestens einem
+Mitglied gewählt worden sind, das Teilnehmer ist. Jeder dieser Exekutivdirektoren hat so viele Stimmen wie die Mitglieder, die Teilnehmer
+sind und mit deren Stimmen er gewählt wurde. Bei der Feststellung der
+Beschlussfähigkeit oder der für einen Beschluss erforderlichen Mehrheit wird nur die Anwesenheit derjenigen Exekutivdirektoren berücksichtigt, die von Mitgliedern gewählt wurden, welche Teilnehmer sind;
+es werden auch nur die Stimmen derjenigen Mitglieder gezählt, die
+Teilnehmer sind.
 iii) Fragen der allgemeinen Verwaltung des Fonds einschliesslich Erstattungen nach Artikel XVI Abschnitt 2 und jede Frage darüber, ob eine
 Angelegenheit beide Abteilungen oder ausschliesslich die Sonderziehungsrechts-Abteilung betrifft, werden so entschieden, als ob sich diese
 Fragen ausschliesslich auf die Allgemeine Abteilung bezögen. Beschlüsse zur Bewertungsmethode des Sonderziehungsrechts, über die
@@ -2057,10 +2042,19 @@ dieser Sonderziehungsrechte sowie sonstige Beschlüsse, die Operationen und Tran
 Konto der Allgemeinen Abteilung als auch über die Sonderziehungsrechts-Abteilung abgewickelt werden, sind mit denjenigen Mehrheiten
 zu fassen, die jeweils für die Angelegenheiten der einen oder anderen
 der beiden Abteilungen erforderlich sind. Ein Beschluss in einer Angelegenheit der Sonderziehungsrechts-Abteilung ist als solcher zu bezeichnen.
+
 b)
 
 Zusätzlich zu den nach Artikel IX gewährten Vorrechten und Immunitäten
 sind Sonderziehungsrechte sowie Operationen und Transaktionen in Sonderziehungsrechten von Steuern jeder Art befreit.
+
+Fassung gemäss Ziff. 8 des Anhangs II der Resolution 66-2 vom 15. Dez. 2010, von der
+BVers genehmigt am 14. Juni 2012, in Kraft für die Schweiz seit 26. Jan. 2016
+(AS 2016 2069 2067; BBl 2011 9121).
+
+Internationaler Währungsfonds. Übereink.
+
+0.979.1
 
 c)
 
@@ -2076,12 +2070,6 @@ Entsteht zwischen dem Fonds und einem Teilnehmer, der die Teilnahme an
 der Sonderziehungsrechts-Abteilung beendet hat, oder zwischen dem Fonds
 und einem Teilnehmer während der Liquidation der Sonderziehungsrechts-Abteilung eine Meinungsverschiedenheit, die sich ausschliesslich aus
 der Teilnahme an der Sonderziehungsrechts-Abteilung ergibt, so wird sie einem Schiedsverfahren nach Artikel XXIX Buchstabe c unterworfen.
-
-41
-
-0.979.1
-
-Institutionen von Bretton Woods
 
 Art. XXII
 
@@ -2105,15 +2093,18 @@ und Transaktionen in Sonderziehungsrechten beziehende Bestimmung ausser Kraft
 setzen; in diesem Fall findet Artikel XXVII Abschnitt 1 Buchstaben b, c und d
 Anwendung.
 Abschnitt 2: Nichterfüllung von Verpflichtungen
-
-42
-
 a)
 
 Stellt der Fonds fest, dass ein Teilnehmer seine Verpflichtungen aus Artikel
 XIX Abschnitt 4 nicht erfüllt hat, so wird das Recht des Teilnehmers auf
 Verwendung seiner Sonderziehungsrechte ausgesetzt, sofern der Fonds
 nichts anderes beschliesst.
+
+41
+
+0.979.1
+
+Institutionen von Bretton Woods
 
 b)
 
@@ -2139,12 +2130,8 @@ Der Fonds kann jederzeit eine Aussetzung nach Buchstabe a oder b beenden;
 jedoch darf eine Aussetzung, die gegen einen Teilnehmer nach Buchstabe b
 wegen Nichterfüllung der Verpflichtungen nach Artikel XIX Abschnitt 6
 Buchstabe a verfügt worden ist, frühestens hundertachtzig Tage nach dem
-
-Internationaler Währungsfonds. Übereink.
-
-0.979.1
-
 Ende des ersten Kalendervierteljahres beendet werden, in dem der Teilnehmer den Rekonstitutionsregeln wieder nachkommt.
+
 f)
 
 Das Recht eines Teilnehmers, seine Sonderziehungsrechte zu verwenden,
@@ -2169,12 +2156,18 @@ Der Austritt eines Teilnehmers aus dem Fonds gilt als gleichzeitige Beendigung s
 Abschnitt 2: Ausgleich bei der Beendigung
 a)
 
+42
+
 Beendet ein Teilnehmer seine Teilnahme an der SonderziehungsrechtsAbteilung, so werden alle Operationen und Transaktionen dieses Teilnehmers mit Sonderziehungsrechten eingestellt, soweit sie nicht durch eine Vereinbarung nach Buchstabe c gestattet werden, um den Ausgleich zu
 erleichtern, oder soweit nicht in den Abschnitt 3, 5 und 6 oder in Anhang H
 etwas anders bestimmt ist. Zinsen und Gebühren, die bis zum Zeitpunkt der
+
+Internationaler Währungsfonds. Übereink.
+
+0.979.1
+
 Beendigung aufgelaufen sind, sowie Umlagen, die vor diesem Zeitpunkt erhoben, aber noch nicht bezahlt wurden, sind in Sonderziehungsrechten zu
 zahlen.
-
 b)
 
 Der Fonds ist verpflichtet, alle vom ausscheidenden Teilnehmer gehaltenen
@@ -2191,12 +2184,6 @@ c)
 Durch Vereinbarung zwischen dem ausscheidenden Teilnehmer und dem
 Fonds wird so schnell wie möglich der Ausgleich hinsichtlich der Verpflichtung dieses Teilnehmers oder des Fonds hergestellt, die nach der unter Buchstabe b genannten Aufrechnung verbleibt. Kommt eine Vereinbarung über
 den Ausgleich nicht alsbald zustande, so findet Anhang H Anwendung.
-
-43
-
-0.979.1
-
-Institutionen von Bretton Woods
 
 Abschnitt 3: Zinsen und Gebühren
 Nach Beendigung der Teilnahme zahlt der Fonds auf einen vom ausscheidenden
@@ -2222,6 +2209,12 @@ Hat der Fonds Sonderziehungsrechte zurückzuerwerben, die ein ausscheidender
 Teilnehmer hält, so geschieht dies mit Währungsbeträgen, die durch vom Fonds
 bestimmte Teilnehmer zur Verfügung gestellt werden. Diese Teilnehmer werden
 nach den Grundsätzen des Artikels XIX Abschnitt 5 bestimmt. Jeder so bestimmte
+43
+
+0.979.1
+
+Institutionen von Bretton Woods
+
 Teilnehmer stellt dem Fonds nach seiner Wahl Beträge in der Währung des ausscheidenden Teilnehmers oder in einer frei verwendbaren Währung zur Verfügung
 und erhält den Gegenwert in Sonderziehungsrechten. Ein ausscheidender Teilnehmer kann jedoch seine Sonderziehungsrechte auch dazu verwenden, Beträge in
 seiner eigenen Währung, einer frei verwendbaren Währung oder jeden anderen
@@ -2232,17 +2225,11 @@ Um den Ausgleich mit einem ausscheidenden Teilnehmer zu erleichtern, kann der
 Fonds beschliessen, dass ein ausscheidender Teilnehmer
 i)
 
-44
-
 Sonderziehungsrechte, die er nach der Aufrechnung nach Abschnitt 2 Buchstabe b hält und die zurückzuerwerben sind, dazu verwendet, im Wege einer
 Transaktion mit dem Allgemeinen Konto beim Fonds nach dessen Wahl Beträge in seiner eigenen Währung oder einer frei verwendbaren Währung zu
 erwerben, oder
 
-Internationaler Währungsfonds. Übereink.
-
 ii)
-
-0.979.1
 
 Sonderziehungsrechte im Wege einer Transaktion mit dem Allgemeinen
 Konto beim Fonds gegen eine für diesen annehmbare Währung erwirbt, um
@@ -2250,6 +2237,8 @@ Gebühren oder Tilgungsraten zu zahlen, die auf Grund einer Vereinbarung
 oder nach Anhang H fällig sind.
 
 Art. XXV
+
+44
 
 Liquidation der Sonderziehungsrechts-Abteilung
 
@@ -2276,12 +2265,16 @@ c)
 
 Bei der Liquidation der Sonderziehungsrechts-Abteilung werden Zinsen und
 Gebühren, die bis zum Zeitpunkt der Liquidation aufgelaufen sind, sowie
+
+Internationaler Währungsfonds. Übereink.
+
+0.979.1
+
 Umlagen, die vor diesem Zeitpunkt erhoben, aber noch nicht bezahlt waren,
 in Sonderziehungsrechten bezahlt. Der Fonds ist verpflichtet, alle von Inhabern gehaltenen Sonderziehungsrechte zurückzuerwerben; jeder Teilnehmer
 ist verpflichtet, an den Fonds den Gegenwert seiner kumulativen Nettozuteilung an Sonderziehungsrechten zuzüglich derjenigen Beträge zu zahlen, die
 auf Grund seiner Teilnahme an der Sonderziehungsrechts-Abteilung zur
 Zahlung fällig sind.
-
 d)
 
 Die Liquidation der Sonderziehungsrechts-Abteilung wird nach Anhang I
@@ -2293,13 +2286,10 @@ Austritt
 
 Abschnitt 1: Austrittsrecht der Mitglieder
 Ein Mitglied kann jederzeit durch eine an die Zentrale des Fonds gerichtete schriftliche Mitteilung seinen Austritt aus dem Fonds erklären. Der Austritt wird bei Eingang der Mitteilung wirksam.
-45
+Abschnitt 2 :18 Zwangsweises Ausscheiden
 
-0.979.1
+18
 
-Institutionen von Bretton Woods
-
-Abschnitt 2 :11 Zwangsweises Ausscheiden
 a)
 
 Erfüllt ein Mitglied eine seiner Verpflichtungen nach diesem Übereinkommen nicht, so kann der Fonds dem Mitglied die Berechtigung zur Inanspruchnahme der allgemeinen Fondsmittel entziehen. Artikel V Abschnitt 5
@@ -2327,6 +2317,15 @@ und dass ihm ausreichend Gelegenheit gegeben wird, seinen Fall mündlich
 und schriftlich vorzutragen, bevor gegen das Mitglied nach Buchstabe a, b
 oder c vorgegangen wird.
 
+Fassung gemäss Ziff. 1 des Beschlusses des Gouverneursrats vom 28. Juni 1990, in Kraft
+getreten für die Schweiz am 11. Nov. 1992 (AS 1993 2351).
+
+45
+
+0.979.1
+
+Institutionen von Bretton Woods
+
 Abschnitt 3: Abrechnung mit ausscheidenden Mitgliedern
 Mit dem Ausscheiden eines Mitglieds aus dem Fonds enden die normalen Operationen und Transaktionen des Fonds in dessen Währung, und die Abrechnung aller
 zwischen ihm und dem Fonds bestehenden Konten wird im Einvernehmen zwischen
@@ -2338,25 +2337,14 @@ Bestimmungen für den Notstand
 Abschnitt 1: Zeitweilige Ausserkraftsetzung
 a)
 
-11
-
-46
-
 Im Falle eines Notstands oder der Entwicklung unvorhergesehener Umstände, welche die Tätigkeit des Fonds gefährden, kann das Exekutivdirektorium
 mit einer Mehrheit von fünfundachtzig Prozent aller Stimmen für einen Zeitraum von höchstens einem Jahr jede der folgenden Bestimmungen ausser
 Kraft setzen:
 i) Artikel V Abschnitte 2, 3, 7, 8 Buchstabe a Ziffer i und Buchstabe e;
 ii) Artikel VI Abschnitt 2;
-
-Fassung gemäss Ziff. 1 des Beschlusses des Gouverneursrats vom 28. Juni 1990, in Kraft
-getreten für die Schweiz am 11. Nov. 1992 (AS 1993 2351).
-
-Internationaler Währungsfonds. Übereink.
-
-0.979.1
-
 iii) Artikel XI Abschnitt 1;
 iv) Anhang C Absatz 5.
+
 b)
 
 Die Ausserkraftsetzung einer Bestimmung nach Buchstabe a kann über den
@@ -2375,6 +2363,9 @@ Für die Zeit der Ausserkraftsetzung einer Bestimmung kann der Fonds zu
 ihrem Inhalt Regeln beschliessen.
 
 Abschnitt 2: Liquidation des Fonds
+
+46
+
 a)
 
 Der Fonds kann nur auf Beschluss des Gouverneursrats liquidiert werden.
@@ -2393,7 +2384,11 @@ Mitglieder aus diesem Übereinkommen erlöschen mit Ausnahme derjenigen,
 die in diesem Artikel, in Artikel XXIX Buchstabe c, in Anhang J Absatz 7
 und in Anhang K genannt sind.
 
+Internationaler Währungsfonds. Übereink.
+
 c)
+
+0.979.1
 
 Die Liquidation wird nach Anhang K vorgenommen.
 
@@ -2412,14 +2407,9 @@ b)
 Ungeachtet des Buchstabens a ist die Zustimmung aller Mitglieder erforderlich zur Änderung
 i) des Rechts zum Austritt aus dem Fonds (Artikel XXVI Abschnitt 1);
 ii) der Bestimmung, wonach die Quote eines Mitglieds ohne seine Zustimmung nicht geändert werden darf (Artikel III Abschnitt 2 Buchstabe d) sowie
-47
-
-0.979.1
-
-Institutionen von Bretton Woods
-
 iii) der Bestimmung, wonach die Parität der Währung eines Mitglieds nur
 auf Vorschlag dieses Mitglieds geändert werden darf (Anhang C Absatz 6).
+
 c)
 
 Änderungen treten für alle Mitglieder drei Monate nach dem Zeitpunkt der
@@ -2429,13 +2419,12 @@ Art. XXIX
 
 Auslegung
 
-a)
-
-Alle Fragen der Auslegung dieses Übereinkommens, die sich zwischen einem Mitglied und dem Fonds oder zwischen Mitgliedern des Fonds ergeben,
+a)19 Alle Fragen der Auslegung dieses Übereinkommens, die sich zwischen einem Mitglied und dem Fonds oder zwischen Mitgliedern des Fonds ergeben,
 werden dem Exekutivdirektorium zur Entscheidung unterbreitet. Betrifft die
-Frage besonders ein Mitglied, das nicht zur Ernennung eines Exekutivdirektors berechtigt ist, so hat dieses Mitglied nach Artikel XII Abschnitt 3 Buchstabe j das Recht, vertreten zu sein.
-
+Frage besonders ein Mitglied, so hat dieses Mitglied nach Artikel XII Abschnitt 3 Buchstabe j das Recht, vertreten zu sein.
 b)
+
+19
 
 Hat das Exekutivdirektorium nach Buchstabe a eine Entscheidung getroffen,
 so kann jedes Mitglied innerhalb von drei Monaten nach dem Zeitpunkt der
@@ -2444,9 +2433,19 @@ seine Entscheidung ist endgültig. Jede dem Gouverneursrat vorgelegte Frage
 wird von einem Auslegungsausschuss des Gouverneursrats geprüft. Jedes
 Ausschussmitglied hat eine Stimme. Der Gouverneursrat bestimmt die Mitgliedschaft, die Verfahrensregeln und die Abstimmungsmehrheiten des Ausschusses. Eine Entscheidung des Ausschusses gilt als Entscheidung des
 Gouverneursrats, sofern nicht der Gouverneursrat mit einer Mehrheit von
+
+Fassung gemäss Ziff. 9 des Anhangs II der Resolution 66-2 vom 15. Dez. 2010, von der
+BVers genehmigt am 14. Juni 2012, in Kraft für die Schweiz seit 26. Jan. 2016
+(AS 2016 2069 2067; BBl 2011 9121).
+
+47
+
+0.979.1
+
+Institutionen von Bretton Woods
+
 fünfundachtzig Prozent aller Stimmen anders entscheidet. Bis zur Entscheidung durch den Gouverneursrat kann der Fonds, soweit er es für nötig hält,
 auf der Grundlage der Entscheidung des Exekutivdirektoriums handeln.
-
 c)
 
 Entsteht zwischen dem Fonds und einem ausgeschiedenen Mitglied oder
@@ -2459,16 +2458,13 @@ Der Obmann hat unbegrenzte Befugnis, alle Verfahrensfragen zu regeln,
 
 Artikel XXX Erläuterung von Begriffen
 Bei der Auslegung dieses Übereinkommens lassen sich der Fonds und seine Mitglieder von folgenden Bestimmungen leiten:
-a)
 
 48
 
+a)
+
 Die Bestände des Fonds an der Währung eines Mitglieds im Allgemeinen
 Konto schliessen Schuldurkunden ein, die der Fonds nach Artikel III Abschnitt 4 entgegengenommen hat.
-
-Internationaler Währungsfonds. Übereink.
-
-0.979.1
 
 b)
 
@@ -2492,18 +2488,27 @@ d)
 
 Unter Zahlungen für laufende Transaktionen sind Zahlungen zu verstehen,
 die nicht der Übertragung von Kapital dienen; sie schliessen ohne Einschränkung folgendes ein:
-1. alle Zahlungen, die im Zusammenhang mit dem Aussenhandel, anderen
+
+Internationaler Währungsfonds. Übereink.
+
+1.
+2.
+3.
+4.
+
+0.979.1
+
+alle Zahlungen, die im Zusammenhang mit dem Aussenhandel, anderen
 laufenden Geschäften einschliesslich Dienstleistungen sowie normalen
 kurzfristigen Bank- und Kreditgeschäften geschuldet werden;
-2. Zahlungen von Beträgen, die als Kreditzinsen sowie als Nettoerträge
+Zahlungen von Beträgen, die als Kreditzinsen sowie als Nettoerträge
 aus anderen Anlagen geschuldet werden;
-3. Zahlungen in mässiger Höhe für die Tilgung von Krediten oder für die
+Zahlungen in mässiger Höhe für die Tilgung von Krediten oder für die
 Abschreibung von Direktinvestitionen und
-4. Überweisungen in mässiger Höhe zur Bestreitung des Familienunterhalts.
-Nach Konsultationen mit den betreffenden Mitgliedern kann der Fonds
-bestimmen, ob gewisse besondere Transaktionen als laufende Transaktionen
-oder als Kapitaltransaktionen anzusehen sind.
+Überweisungen in mässiger Höhe zur Bestreitung des Familienunterhalts.
 
+Nach Konsultationen mit den betreffenden Mitgliedern kann der Fonds bestimmen, ob gewisse besondere Transaktionen als laufende Transaktionen
+oder als Kapitaltransaktionen anzusehen sind.
 e)
 
 Unter kumulativer Nettozuteilung von Sonderziehungsrechten ist der Gesamtbetrag der einem Teilnehmer zugeteilten Sonderziehungsrechte abzüglich seines Anteils an den nach Artikel XVIII Abschnitt 2 Buchstabe a eingezogenen Sonderziehungsrechten zu verstehen.
@@ -2512,12 +2517,6 @@ f)
 
 Unter frei verwendbarer Währung ist die Währung eines Mitglieds zu verstehen, die nach Feststellung des Fonds i) bei Zahlungen für internationale
 Geschäfte verbreitet Verwendung findet und ii) auf den wichtigsten Devisenmärkten stark gehandelt wird.
-
-49
-
-0.979.1
-
-Institutionen von Bretton Woods
 
 g)
 
@@ -2543,6 +2542,13 @@ Abschnitt 1: Inkrafttreten
 Dieses Übereinkommen tritt in Kraft, sobald es im Namen von Regierungen unterzeichnet worden ist, die über fünfundsechzig Prozent der Summe der in Anhang A
 aufgeführten Quoten verfügen, und sobald in deren Namen die in Abschnitt 2 Buchstabe a bezeichneten Urkunden hinterlegt worden sind; das Übereinkommen tritt
 jedoch nicht vor dem 1. Mai 1945 in Kraft.
+
+49
+
+0.979.1
+
+Institutionen von Bretton Woods
+
 Abschnitt 2: Unterzeichnung
 
 50
@@ -2570,13 +2576,9 @@ d)
 Jede Regierung überweist in dem Zeitpunkt, zu dem dieses Übereinkommen
 in ihrem Namen unterzeichnet wird, zur Deckung der Verwaltungsausgaben
 des Fonds der Regierung der Vereinigten Staaten von Amerika ein hundertstel Prozent seiner Gesamtsubskription in Gold oder US-Dollar. Die Regierung der Vereinigten Staaten von Amerika hält diese Mittel auf einen besonderen Depositenkonto und überweist sie dem Gouverneursrat des Fonds,
-
-Internationaler Währungsfonds. Übereink.
-
-0.979.1
-
 sobald die Eröffnungssitzung einberufen worden ist. Ist dieses Übereinkommen bis zum 31. Dezember 1945 nicht in Kraft getreten, so erstattet die
 Regierung der Vereinigten Staaten von Amerika diese Mittel den Regierungen zurück, die sie ihr überwiesen haben.
+
 e)
 
 Dieses Übereinkommen liegt für die Regierungen der in Anhang A aufgeführten Länder bis zum 31. Dezember 1945 in Washington zur Unterzeichnung auf.
@@ -2598,6 +2600,10 @@ Unterzeichnung in Kraft.
 (Die im Folgenden wiedergegebene Unterzeichnungs- und Hinterlegungsklausel entspricht dem Wortlaut des Artikels XX der ursprünglichen Artikel
 des Übereinkommens.)
 
+Internationaler Währungsfonds. Übereink.
+
+0.979.1
+
 Geschehen zu Washington in einer Urschrift, die im Archiv der Regierung der
 Vereinigten Staaten von Amerika hinterlegt wird; diese übermittelt allen in Anhang
 A aufgeführten Regierungen sowie allen Regierungen, deren Mitgliedschaft nach
@@ -2610,118 +2616,444 @@ Artikel II Abschnitt 2 genehmigt wird, beglaubigte Abschriften.
 
 Institutionen von Bretton Woods
 
-Anhang A
+Anhang A20
 
 Quoten
-(in Millionen US-Dollar)
+(in Mio. SZR)
+Quote
 
+Afghanistan
 Ägypten
+Albanien
+Algerien
+Angola
+Antigua und Barbuda
+Äquatorialguinea
+Argentinien
+Armenien
+Aserbaidschan
 Äthiopien
 Australien
+Bahamas
+Bahrain
+Bangladesch
+Barbados
+Belarus
+Belize
 Belgien
+Benin
+Bhutan
 Bolivien
+Bosnien und Herzegowina
+Botsuana
 Brasilien
+Brunei Darussalam
+Bulgarien
+Burkina Faso
+Burundi
 Chile
-China
-Costa Rica
-Dänemark*
-Dominikanische Republik
-Ekuador
-El Salvador
-Frankreich
-Griechenland
-Guatemala
-Haiti
-Honduras
-Indien
-Irak
-Iran
-Island
-Jugoslawien
-*
+20
 
 52
 
-45
-6
-200
-225
-10
-150
-50
-550
-5
-–
-5
-5
-2,5
-450
-40
-5
-5
-2,5
-400
-8
-25
-1
-60
+323.8
+2 037.1
+139.3
+1 959.3
+740.1
+20.0
+157.5
+3 187.3
+128.8
+391.7
+300.7
+6 572.4
+182.4
+395.0
+1 066.6
+94.5
+681.5
+26.7
+6 410.7
+123.8
+20.4
+240.1
+265.2
+197.2
+11 042.0
+301.3
+896.3
+120.4
+154.0
+1 744.3
 
-(in Millionen US-Dollar)
+Fassung gemäss Anhang I der Resolution 66-2 vom 15. Dez. 2010, von der BVers genehmigt am 14. Juni 2012, in Kraft für die Schweiz seit 26. Jan. 2016
+(AS 2016 2069 2067; BBl 2011 9121).
 
+0.979.1
+
+Internationaler Währungsfonds. Übereink.
+
+Quote
+
+China
+Costa Rica
+Dänemark
+Deutschland
+Dominica
+Dominikanische Republik
+Dschibuti
+Ecuador
+Elfenbeinküste
+El Salvador
+Eritrea
+Estland
+Fidschi
+Finnland
+Frankreich
+Gabun
+Gambia
+Georgien
+Ghana
+Grenada
+Griechenland
+Guatemala
+Guinea
+Guinea-Bissau
+Guyana
+Haiti
+Honduras
+Indien
+Indonesien
+Irak
+Iran
+Irland
+Island
+Israel
+Italien
+Jamaika
+Japan
+Jemen
+
+30 482.9
+369.4
+3 439.4
+26 634.4
+11.5
+477.4
+31.8
+697.7
+650.4
+287.2
+36.6
+243.6
+98.4
+2 410.6
+20 155.1
+216.0
+62.2
+210.4
+738.0
+16.4
+2 428.9
+428.6
+214.2
+28.4
+181.8
+163.8
+249.8
+13 114.4
+4 648.4
+1 663.8
+3 567.1
+3 449.9
+321.8
+1 920.9
+15 070.0
+382.9
+30 820.5
+487.0
+53
+
+0.979.1
+
+Institutionen von Bretton Woods
+
+Quote
+
+Jordanien
+Kambodscha
+Kamerun
 Kanada
+Kap Verde
+Kasachstan
+Katar
+Kenia
+Kirgisistan
+Kiribati
 Kolumbien
-Kuba
+Komoren
+Kongo, Demokratische Republik
+Kongo, Republik
+Korea, Republik
+Kosovo
+Kroatien
+Kuwait
+Laos
+Lesotho
+Lettland
+Libanon
 Liberia
+Libyen
+Litauen
 Luxemburg
+Madagaskar
+Malawi
+Malaysia
+Malediven
+Mali
+Malta
+Marokko
+Marshallinseln
+Mauretanien
+Mauritius
+Mazedonien
 Mexiko
+54
+
+343.1
+175.0
+276.0
+11 023.9
+23.7
+1 158.4
+735.1
+542.8
+177.6
+11.2
+2 044.5
+17.8
+1 066.0
+162.0
+8 582.7
+82.6
+717.4
+1 933.5
+105.8
+69.8
+332.3
+633.5
+258.4
+1 573.2
+441.6
+1 321.8
+244.4
+138.8
+3 633.8
+21.2
+186.6
+168.3
+894.4
+4.9
+128.8
+142.2
+140.3
+8 912.7
+
+0.979.1
+
+Internationaler Währungsfonds. Übereink.
+
+Quote
+
+Mikronesien
+Moldova
+Mongolei
+Montenegro
+Mosambik
+Myanmar
+Namibia
+Nepal
 Neuseeland
 Nicaragua
 Niederlande
+Niger
+Nigeria
 Norwegen
+Oman
+Österreich
+Pakistan
+Palau
 Panama
+Papua-Neuguinea
 Paraguay
 Peru
 Philippinen
 Polen
-Südafrikanische Union
-Tschechoslowakei
-Union der Sozialistischen
-Sowjetrepubliken
+Portugal
+Ruanda
+Rumänien
+Russland
+Salomoninseln
+Sambia
+Samoa
+San Marino
+São Tomé und Príncipe
+Saudi-Arabien
+Schweden
+Schweiz
+Senegal
+Serbien
+
+7.2
+172.5
+72.3
+60.5
+227.2
+516.8
+191.1
+156.9
+1 252.1
+260.0
+8 736.5
+131.6
+2 454.5
+3 754.7
+544.4
+3 932.0
+2 031.0
+4.9
+376.8
+263.2
+201.4
+1 334.5
+2 042.9
+4 095.4
+2 060.1
+160.2
+1 811.4
+12 903.7
+20.8
+978.2
+16.2
+49.2
+14.8
+9 992.6
+4 430.0
+5 771.1
+323.6
+654.8
+55
+
+0.979.1
+
+Institutionen von Bretton Woods
+
+Quote
+
+Seychellen
+Sierra Leone
+Simbabwe
+Singapur
+Slowakei
+Slowenien
+Somalia
+Spanien
+Sri Lanka
+St. Kitts und Nevis
+St. Lucia
+St. Vincent und die Grenadinen
+Südafrika
+Sudan
+Suriname
+Swasiland
+Syrien
+Tadschikistan
+Tansania
+Thailand
+Timor-Leste
+Togo
+Tonga
+Trinidad und Tobago
+Tschad
+Tschechische Republik
+Tunesien
+Türkei
+Turkmenistan
+Tuvalu
+Uganda
+Ukraine
+Ungarn
 Uruguay
+Usbekistan
+Vanuatu
 Venezuela
-Vereinigte Staaten
-Vereinigtes Königreich
+Vereinigte Arabische Emirate
+56
 
-300
-50
-50
-0,5
-10
-90
-50
-2
-275
-50
-0,5
-2
-25
-15
-125
-100
-125
-1200
-15
-15
-2750
-1300
+22.9
+207.4
+706.8
+3 891.9
+1 001.0
+586.5
+163.4
+9 535.5
+578.8
+12.5
+21.4
+11.7
+3 051.2
+630.2
+128.9
+78.5
+1 109.8
+174.0
+397.8
+3 211.9
+25.6
+146.8
+13.8
+469.8
+140.2
+2 180.2
+545.2
+4 658.6
+238.6
+2.5
+361.0
+2 011.8
+1 940.0
+429.1
+551.2
+23.8
+3 722.7
+2 311.2
 
-Die Quote Dänemarks wird vom Fonds festgesetzt, sobald die dänische Regierung ihre
-Bereitschaft erklärt hat, dieses Übereinkommen zu unterzeichnen, jedoch vor Vollzug der
-Unterzeichnung.
+0.979.1
 
 Internationaler Währungsfonds. Übereink.
 
+Quote
+
+Vereinigtes Königreich
+Vereinigte Staaten von Amerika
+Vietnam
+Zentralafrikanische Republik
+Zypern
+
+20 155.1
+82 994.2
+1 153.1
+111.4
+303.8
+
+57
+
 0.979.1
+
+Institutionen von Bretton Woods
+
 Anhang B
 
 Übergangsbestimmungen für Rückkäufe, die Zahlung
@@ -2761,11 +3093,11 @@ V Abschnitt 7 Buchstabe i in Einklang stehen.
 in Einklang mit diesem Übereinkommen geändert werden.
 7. Soweit Massnahmen, die in ihrer Wirkung den Buchstaben a und b gleichkommen, nicht vor dem Zeitpunkt der zweiten Änderung dieses Übereinkommens abgeschlossen sind, hat der Fonds
 
-53
+58
+
+Internationaler Währungsfonds. Übereink.
 
 0.979.1
-
-Institutionen von Bretton Woods
 
 a)
 
@@ -2792,11 +3124,12 @@ Konto zugeführt; andere Vermögenswerte, die der Fonds auf Grund von Massnahmen
 halten. Vermögenswerte, über die der Fonds nach Beendigung der Massnahmen
 nach Buchstabe b noch verfügt, werden dem Konto für Sonderverwendungen zugeführt.
 
-54
-
-Internationaler Währungsfonds. Übereink.
+59
 
 0.979.1
+
+Institutionen von Bretton Woods
+
 Anhang C
 
 Paritäten
@@ -2830,11 +3163,11 @@ allgemeinpolitischen Ausrichtung des Mitglieds erheben, das die Änderung vorsch
 Übereinkommens nicht wirksam, wenn der Fonds Einspruch erhebt. Ändert ein
 Mitglied die Parität seiner Währung gegen den Einspruch des Fonds, so unterliegt es
 
-55
+60
+
+Internationaler Währungsfonds. Übereink.
 
 0.979.1
-
-Institutionen von Bretton Woods
 
 den Bestimmungen des Artikels XXVI Abschnitt 2. Die Aufrechterhaltung einer
 unrealistischen Parität durch ein Mitglied soll der Fonds zu verhindern suchen.
@@ -2860,24 +3193,24 @@ der Währung eines Mitglieds darf jedoch auf Grund dieser Bestimmung nicht geän
 Fonds diesen davon unterrichtet, dass es eine Änderung der Parität seiner Währung
 durch diesen Beschluss nicht wünscht.
 
-56
+61
 
 0.979.1
 
-Internationaler Währungsfonds. Übereink.
+Institutionen von Bretton Woods
 
-Anhang D12
+Anhang D21
 
 Rat auf Ministerebene
 1. a)
 
-Jedes Mitglied, das einen Exekutivdirektor ernennt, und jede Gruppe von
-Mitgliedern, welche die ihnen zustehenden Stimmen von einem gewählten
-Exekutivdirektor abgeben lassen, ernennt für den Rat auf Ministerebene ein
-Ratsmitglied, das Gouverneur, Minister der Regierung eines Mitglieds oder
-eine Person vergleichbaren Ranges sein muss, und kann bis zu sieben Beigeordnete ernennen. Mit einer Mehrheit von fünfundachtzig Prozent aller
-Stimmen kann der Gouverneursrat die zulässige Anzahl der Beigeordneten
-ändern. Ein Ratsmitglied oder ein Beigeordneter übt sein Amt bis zur Ernennung eines Nachfolgers oder bis zur nächsten ordentlichen Wahl von Exekutivdirektoren aus, je nachdem, welcher Zeitpunkt früher liegt.
+Jedes Mitglied und jede Gruppe von Mitgliedern, welches oder welche die
+ihm oder ihr zustehenden Stimmen von einem Exekutivdirektor abgeben
+lässt, ernennt für den Rat auf Ministerebene ein Ratsmitglied, das Gouverneur, Minister der Regierung eines Mitglieds oder eine Person vergleichbaren Ranges sein muss, und kann bis zu sieben Beigeordnete ernennen. Mit
+einer Mehrheit von fünfundachtzig Prozent aller Stimmen kann der Gouverneursrat die zulässige Anzahl der Beigeordneten ändern. Ein Ratsmitglied
+oder ein Beigeordneter übt sein Amt bis zur Ernennung eines Nachfolgers
+oder bis zur nächsten ordentlichen Wahl von Exekutivdirektoren aus, je
+nachdem, welcher Zeitpunkt früher liegt.
 
 b)
 
@@ -2908,20 +3241,23 @@ nach Artikel XII Abschnitt 5 dem Mitglied oder der Gruppe von Mitgliedern
 zustehen, die das Ratsmitglied ernannten. Ein Ratsmitglied, das von einer
 Gruppe von Mitgliedern ernannt wurde, kann die den einzelnen Mitgliedern
 der Gruppe zustehenden Stimmen getrennt abgeben. Können die einem Mitglied zustehenden Stimmen von einem Exekutivdirektor nicht abgegeben
-werden, so kann das Mitglied mit einem Ratsmitglied Vereinbarungen über
-die Abgabe der diesem Mitglied zustehenden Stimmen treffen.
 
-12
+21
 
-Bereinigt gemäss Ziff. 4 des Beschlusses des Gouverneursrats vom 28. Juni 1990,
-in Kraft getreten für die Schweiz am 11. Nov. 1992 (AS 1993 2351).
+62
 
-57
+Bereinigt gemäss Ziff. 4 des Beschlusses des Gouverneursrats vom 28. Juni 1990
+(AS 1993 2351) und Ziff. 10–12 des Anhangs II der Resolution 66-2 vom 15. Dez. 2010,
+von der BVers genehmigt am 14. Juni 2012, in Kraft für die Schweiz seit 26. Jan. 2016
+(AS 2016 2069 2067; BBl 2011 9121).
+
+Internationaler Währungsfonds. Übereink.
 
 0.979.1
-c)
 
-Institutionen von Bretton Woods
+werden, so kann das Mitglied mit einem Ratsmitglied Vereinbarungen über
+die Abgabe der diesem Mitglied zustehenden Stimmen treffen.
+c)
 
 Der Rat auf Ministerebene unternimmt im Rahmen der ihm vom Gouverneursrat übertragenen Befugnisse nichts, was mit Massnahmen des Gouverneursrats unvereinbar ist, das Exekutivdirektorium unternimmt im Rahmen
 der ihm vom Gouverneursrat übertragenen Befugnisse nichts, was mit Massnahmen entweder des Gouverneursrats oder des Rates auf Ministerebene unvereinbar ist.
@@ -2958,41 +3294,43 @@ einer Sitzung des Rates auf Ministerebene berechtigt ist.
 
 e)
 
-Für die Zwecke des Buchstabens b und des Absatzes 3 Buchstabe b gibt eine
-von einem Mitglied oder von einem Mitglied, das Teilnehmer ist, getroffene
-Vereinbarung nach Artikel XII Abschnitt 3 Buchstabe i Ziffer ii einem
-Ratsmitglied die Befugnis zur Teilnahme an Abstimmungen und zur Abgabe
-der dem Mitglied zustehenden Stimmen.
+Wenn ein Exekutivdirektor nach Artikel XII Abschnitt 3 Buchstabe i Ziffer iii berechtigt ist, die einem Mitglied zustehenden Stimmen abzugeben, ist
+das Ratsmitglied, das von der Gruppe ernannt worden ist, dessen Mitglieder
+diesen Exekutivdirektor gewählt haben, berechtigt, an Abstimmungen teilzunehmen und die diesem Mitglied zustehenden Stimmen abzugeben. Das
+Mitglied wird hierbei so gestellt, als ob es sich an der Ernennung des Rats-
 
-f)
-
-Wenn ein Exekutivdirektor nach Artikel XII Abschnitt 3 Buchstabe i Ziffer
-v berechtigt ist, die einem Mitglied zustehenden Stimmen abzugeben, ist das
-Ratsmitglied, das von der Gruppe ernannt worden ist, dessen Mitglieder diesen Exekutivdirektor gewählt haben, berechtigt, an Abstimmungen teil-
-
-58
-
-Internationaler Währungsfonds. Übereink.
-
-0.979.1
-
-zunehmen und die diesem Mitglied zustehenden Stimmen abzugeben. Das
-Mitglied wird hierbei so gestellt, als ob es sich an der Ernennung des Ratsmitglieds beteiligt hätte, das berechtigt ist, an Abstimmungen teilzunehmen
-und die dem Mitglied zustehenden Stimmen abzugeben.
-6. Es wird davon ausgegangen, dass sich Artikel XII Abschnitt 2 Buchstabe a Satz 1
-auch auf den Rat auf Ministerebene bezieht.
-
-59
+63
 
 0.979.1
 
 Institutionen von Bretton Woods
 
+mitglieds beteiligt hätte, das berechtigt ist, an Abstimmungen teilzunehmen
+und die dem Mitglied zustehenden Stimmen abzugeben
+6. Es wird davon ausgegangen, dass sich Artikel XII Abschnitt 2 Buchstabe a Satz 1
+auch auf den Rat auf Ministerebene bezieht.
+
+64
+
+Internationaler Währungsfonds. Übereink.
+
+0.979.1
 Anhang E
 
-Wahl von Exekutivdirektoren
-1. Die Wahl der zu wählenden Exekutivdirektoren erfolgt mittels Stimmzettel durch
-die stimmberechtigten Gouverneure.
+Übergangsbestimmungen betreffend die Exekutivdirektoren
+1.22 Nach Inkrafttreten dieses Anhangs gilt Folgendes:
+a)
+
+Jeder Exekutivdirektor, der nach dem früheren Artikel XII Abschnitt 3
+Buchstabe b Ziffer i oder Abschnitt 3 Buchstabe c ernannt wurde und unmittelbar vor dem Inkrafttreten dieses Anhangs im Amt war, gilt als von demjenigen Mitglied gewählt, das ihn ernannt hat; und
+
+b)
+
+jeder Exekutivdirektor, der nach dem früheren Artikel XII Abschnitt 3
+Buchstabe i Ziffer ii unmittelbar vor dem Inkrafttreten dieses Anhangs die
+Anzahl Stimmen eines Mitglieds abgegeben hat, gilt als von diesem Mitglied
+gewählt.
+
 2. Bei der Wahl der zu wählenden Exekutivdirektoren gibt jeder stimmberechtigte
 Gouverneur alle Stimmen, zu deren Abgabe er nach Artikel XII Abschnitt 5 Buchstabe a berechtigt ist, für eine Person ab. Die fünfzehn Personen, welche die grösste
 Stimmenzahl erhalten, werden Exekutivdirektoren; jedoch kann niemand mit weniger als vier Prozent aller Stimmen, die abgegeben werden können (wahlberechtigte
@@ -3015,11 +3353,23 @@ Summe der auf eine Person entfallenden Stimmen auf über vier Prozent steigt, wi
 so behandelt, als hätte er alle seine Stimmen für diese Person abgegeben, selbst
 wenn die Summe der Stimmen für diese Person dadurch neun Prozent übersteigt.
 6. Sind nach dem zweiten Wahlgang noch nicht fünfzehn Personen gewählt, so
-finden nach den gleichen Grundsätzen weitere Wahlgänge statt, bis fünfzehn Personen gewählt sind, jedoch kann nach der Wahl von vierzehn Personen die fünfzehnte
+finden nach den gleichen Grundsätzen weitere Wahlgänge statt, bis fünfzehn Perso22
+
+Fassung gemäss Ziff. 13 des Anhangs II der Resolution 66-2 vom 15. Dez. 2010, von der
+BVers genehmigt am 14. Juni 2012, in Kraft für die Schweiz seit 26. Jan. 2016
+(AS 2016 2069 2067; BBl 2011 9121).).
+
+65
+
+0.979.1
+
+Institutionen von Bretton Woods
+
+nen gewählt sind, jedoch kann nach der Wahl von vierzehn Personen die fünfzehnte
 mit einfacher Mehrheit der Reststimmen gewählt werden und gilt als mit allen
 Stimmen gewählt.
 
-60
+66
 
 Internationaler Währungsfonds. Übereink.
 
@@ -3043,7 +3393,7 @@ i) bei Gleichheit der unter Buchstabe a genannten Verhältnissätze proportional
 werden;
 ii) im Übrigen in der Weise designiert werden, dass die Unterschiede zwischen den niedrigen und den hohen unter Buchstabe a genannten Verhältnissätzen allmählich verringert werden.
 
-61
+67
 
 0.979.1
 
@@ -3089,7 +3439,7 @@ an Sonderziehungsrechten und ihren anderen Reserven anzustreben.
 ob die Umstände eine Aussetzung nach Artikel XXIII Abschnitt 2 Buchstabe b
 rechtfertigen.
 
-62
+68
 
 Internationaler Währungsfonds. Übereink.
 
@@ -3124,7 +3474,7 @@ Rate aufgerechnet werden.
 tritt, ist der Ausgleich zwischen dessen Regierung und dem Fonds nach Artikel
 XXV und Anhang I durchzuführen.
 
-63
+69
 
 0.979.1
 
@@ -3151,7 +3501,7 @@ Restes der Fondsbestände an jeder Währung nach Absatz 2 Buchstabe d des Anhang
 von Sonderziehungsrechten ab.
 3. Mit den nach Absatz 1 erhaltenen Beträgen erwirbt der Fonds die Sonderziehungsrechte der Inhaber auf folgende Weise und in folgender Reihenfolge zurück:
 
-64
+70
 
 a)
 
@@ -3209,7 +3559,7 @@ der sich aus dem Unterschied zwischen dem Wert, zu dem der Fonds seine Währung
 gemäss diesem Anhang verteilt hat, und dem Wert ergibt, den diese Teilnehmer bei
 der Verwendung seiner Währung erzielen.
 
-65
+71
 
 0.979.1
 
@@ -3247,7 +3597,7 @@ festgesetzten Frist zum Abschluss zu bringen, braucht jedoch in keiner Halbjahre
 befindlichen Überschussbestände seiner Währung zuzüglich weiterer während der
 betreffenden Halbjahresperiode erworbener Beträge der Währung zurückzuerwerben. Kommt das ausscheidende Mitglied dieser Verpflichtung nicht nach, so kann
 
-66
+72
 
 Internationaler Währungsfonds. Übereink.
 
@@ -3279,7 +3629,7 @@ von sechs Monaten nach dem Ausscheiden des Mitglieds erfolgt die Abrechnung
 zwischen dem Fonds und dieser Regierung nach Artikel XXVII Abschnitt 2 und
 Anhang K.
 
-67
+73
 
 0.979.1
 
@@ -3312,7 +3662,7 @@ i)
 
 ii)
 
-68
+74
 
 Der Fonds berechnet den Wert des am 31. August 1975 gehaltenen
 Goldes, das er zum Zeitpunkt des Liquidationsbeschlusses noch hält.
@@ -3391,7 +3741,7 @@ Währung erzielen.
 9. Für die Zwecke dieses Anhangs bestimmt der Fonds den Wert von Gold auf der
 Basis der Marktpreise.
 
-69
+75
 
 0.979.1
 
@@ -3401,12 +3751,12 @@ Institutionen von Bretton Woods
 vollen Umfang auf das Ausmass erhöht worden sind, auf das sie nach Artikel III
 Abschnitt 2 Buchstabe b hätten erhöht werden können.
 
-70
+76
 
 Internationaler Währungsfonds. Übereink.
 
 0.979.1
-Anhang L13
+Anhang L23
 
 Aussetzung von Stimmrechten
 Im Falle einer Aussetzung der Stimmrechte eines Mitglieds nach Artikel XXVI
@@ -3423,7 +3773,7 @@ b)
 
 darf keinen Gouverneur oder Stellvertretenden Gouverneur bestellen, kein
 Ratsmitglied und kein Stellvertretendes Ratsmitglied ernennen und sich
-nicht an einer solchen Ernennung beteiligen und weder einen Exekutivdirektor ernennen oder wählen noch sich an einer solchen Wahl beteiligen.
+nicht an einer solchen Ernennung beteiligen und weder einen Exekutivdirektor wählen noch sich an einer solchen Wahl beteiligen.
 
 2. Die dem Mitglied zustehenden Stimmen können in keinem der Organe des Fonds
 abgegeben werden. Sie werden bei der Berechnung aller Stimmen nur dann mitgezählt, wenn es um Folgendes geht:
@@ -3450,24 +3800,25 @@ Aussetzung.
 
 c)
 
-Der Exekutivdirektor, der von dem Mitglied ernannt oder gewählt worden ist
-oder an dessen Wahl sich das Mitglied beteiligt hat, scheidet aus dem Amt
-aus, es sei denn, er war berechtigt, die anderen Mitgliedern zustehenden
+Der Exekutivdirektor, der von dem Mitglied gewählt worden ist oder an dessen Wahl sich das Mitglied beteiligt hat, scheidet aus dem Amt aus, es sei
+denn, er war berechtigt, die anderen Mitgliedern zustehenden Stimmen ab-
 
-13
+23
 
 Eingefügt durch Ziff. 2 des Beschlusses des Gouverneursrats vom 28. Juni 1990
 (AS 1993 2351). Bereinigt gemäss Ziff. 3 des Beschlusses des Gouverneursrats
-28. April 2008, in Kraft getreten für die Schweiz am 3. März 2011 (AS 2012 3619).
+28. April 2008 (AS 2012 3619) und Ziff. 14 und 15 des Anhangs II der Resolution 66-2
+vom 15. Dez. 2010, von der BVers genehmigt am 14. Juni 2012, in Kraft für die Schweiz
+seit 26. Jan. 2016 (AS 2016 2069 2067; BBl 2011 9121).
 
-71
+77
 
 0.979.1
 
 Institutionen von Bretton Woods
 
-Stimmen abzugeben, deren Stimmrechte nicht ausgesetzt worden sind. Im
-letzteren Fall gilt folgendes:
+zugeben, deren Stimmrechte nicht ausgesetzt worden sind. Im letzteren Fall
+gilt Folgendes:
 i) Verbleiben mehr als neunzig Tage bis zur nächsten ordentlichen Wahl
 von Exekutivdirektoren, so wählen diese anderen Mitglieder mit Mehrheit der abgegebenen Stimmen einen anderen Exekutivdirektor für die
 restliche Amtszeit; bis zu dieser Wahl bleibt der Exekutivdirektor im
@@ -3480,12 +3831,12 @@ einer Sitzung ihrer Ausschüsse – zu entsenden, wenn ein von dem Mitglied gest
 Antrag oder eine dieses Mitglied besonders berührende Angelegenheit behandelt
 wird.
 
-72
+78
 
 Internationaler Währungsfonds. Übereink.
 
 0.979.1
-Anhang M14
+Anhang M24
 
 Aussetzung von Stimmrechten
 Einmalige Sonderzuteilung von Sonderziehungsrechten
@@ -3519,19 +3870,19 @@ mit dem Verhältnis des Gesamtbetrags aus der Summe der kumulativen
 Nettozuteilungen von Sonderziehungsrechten gemäss Artikel XVIII, die
 die unter Buchstabe c beschriebenen Teilnehmer bis zu dem Zeitpunkt
 erhalten haben, zu dem das Mitglied Teilnehmer der Sonderziehungsrechts-Abteilung wurde, und der Summe der Zuteilungen, die diese
+Teilnehmer gemäss Absatz 1 erhalten haben, zu dem Gesamtbetrag der
 
-14
+24
 
 Eingefügt durch Ziff. 2 des Beschlusses des Gouverneursrats vom 23. Sept. 1997, in Kraft
 getreten für die Schweiz am 10. Aug. 2009 (AS 2012 3619).
 
-73
+79
 
 0.979.1
 
 Institutionen von Bretton Woods
 
-Teilnehmer gemäss Absatz 1 erhalten haben, zu dem Gesamtbetrag der
 Summe der kumulativen Nettozuteilungen von Sonderziehungsrechten
 dieser Teilnehmer gemäss Artikel XVIII, die diese Teilnehmer bis zum
 19. September 1997 erhalten haben, und der Summe der Zuteilungen,
@@ -3569,7 +3920,7 @@ Anhang zu, die den Fonds vor dem Zeitpunkt der Zuteilung schriftlich von ihrem
 Wunsch in Kenntnis gesetzt haben, keine Zuteilung zu erhalten.
 5. a)
 
-74
+80
 
 Hat zum Zeitpunkt der Zuteilung an einen Teilnehmer gemäss Absatz 1, 2
 oder 3 der Teilnehmer Zahlungsrückstände gegenüber dem Fonds, so sind
@@ -3602,16 +3953,175 @@ d)
 Mit Ausnahme der Bestimmungen dieses Absatzes bleiben der Grundsatz
 der Trennung zwischen der Allgemeinen Abteilung und der Sonderziehungsrechts-Abteilung und die Eigenschaft der Sonderziehungsrechte als unkonditionierte Währungsreserven unangetastet.
 
-75
+81
 
 0.979.1
 
 Institutionen von Bretton Woods
 
-Geltungsbereich am 20. Juni 201415
+Resolution 66-2 vom 15. Dezember 2010 über
+die 14. Allgemeine Quotenüberprüfung und die Reform
+des Exekutivdirektoriums
+Von der Bundesversammlung genehmigt am 14. Juni 201225
+In Kraft getreten für die Schweiz am 26. Januar 2016
+
+Übersetzung26
+In der Erwägung, dass das Exekutivdirektorium dem Gouverneursrat einen Bericht
+mit dem Titel «Fourteenth General Review of Quotas and Reform of the Executive
+Board: Report of the Executive Board to the Board of Governors», nachfolgend
+«Bericht» genannt, vorgelegt hat; und
+in der Erwägung, dass der Internationale Währungs- und Finanzausschuss in seinem
+im April 2009 veröffentlichten Massnahmenplan das Exekutivdirektorium aufgefordert hat, die Frist für den Abschluss der 14. Allgemeinen Quotenüberprüfung um
+2 Jahre auf Januar 2011 vorzuziehen; und
+in der Erwägung, dass das Exekutivdirektorium eine Erhöhung der Quoten der IWFMitglieder im Rahmen der 14. Allgemeinen Quotenüberprüfung empfohlen hat; und
+in der Erwägung, dass das Exekutivdirektorium eine Änderung des Übereinkommens empfohlen hat, gemäss welcher das Exekutivdirektorium ausschliesslich aus
+gewählten Exekutivdirektoren bestehen soll; und
+in der Erwägung der Empfehlung des Exekutivdirektoriums, dass einem Exekutivdirektor ab der ersten ordentlichen Wahl nach Inkrafttreten der vom Gouverneursrat
+durch die Resolution 63-2 genehmigten Änderung des Übereinkommens das Anrecht eingeräumt wird, einen zweiten stellvertretenden Exekutivdirektor zu ernennen, falls er von sieben oder mehr Mitgliedern gewählt wird; und
+in der Erwägung, dass der Vorsitzende des Gouverneursrats den Sekretär des IWF
+ersucht hat, den Vorschlag des Exekutivdirektoriums vor den Gouverneursrat zu
+bringen; und
+in der Erwägung, dass der Sekretär des IWF den Bericht des Exekutivdirektoriums,
+in dem dieser seinen Vorschlag darlegt, dem Gouverneursrat unterbreitet hat; und
+in der Erwägung, dass das Exekutivdirektorium den Gouverneursrat ersucht hat,
+gemäss Abschnitt 13 der Satzung des Fonds ohne Einberufung einer Sitzung über
+die nachfolgende Resolution abzustimmen;
+beschliesst der Gouverneursrat gestützt auf die Empfehlungen und den erwähnten
+Bericht des Exekutivdirektoriums hiermit Folgendes:
+
+25
+26
+
+82
+
+AS 2016 2067
+Übersetzung des englischen Originaltextes. Fassung gemäss Beschluss des
+IWF-Exekutivdirektoriums.
+
+Internationaler Währungsfonds. Übereink.
+
+0.979.1
+
+Quotenerhöhung für die Mitglieder des Fonds
+1. Der Internationale Währungsfonds schlägt vor, die Quoten der Fonds-Mitglieder
+unter Vorbehalt der Bestimmungen dieser Resolution auf die Beträge zu erhöhen,
+die in Anhang I dieser Resolution den einzelnen Mitgliedern zugeordnet sind.
+2. Die durch diese Resolution vorgeschlagene Quotenerhöhung für ein Mitglied
+wird nur wirksam, wenn das Mitglied dem Fonds seine Zustimmung zu dieser Erhöhung spätestens bis zu dem in Absatz 4 vorgegebenen Zeitpunkt schriftlich mitteilt
+und die Quotenerhöhung vollständig innerhalb der in Absatz 5 vorgegebenen Frist
+zahlt, unter dem Vorbehalt, dass kein Mitglied mit überfälligen Rückkäufen, Gebühren oder Umlagen zum Allgemeinen Konto einer Erhöhung seiner Quote zustimmen
+oder diese höhere Quote zahlen kann, solange es diese Verbindlichkeiten nicht
+begleicht.
+3. Die in dieser Resolution vorgeschlagenen Quotenerhöhungen treten erst in Kraft,
+wenn:
+(i)
+
+der Exekutivdirektorium festgestellt hat, dass Mitglieder, die mindestens
+70 Prozent des Gesamtquotenbetrags vom 5. November 2010 ausmachen,
+der Erhöhung ihrer Quoten schriftlich zugestimmt haben;
+
+(ii) die vorgeschlagene Änderung des Übereinkommens gemäss Anhang II dieser Resolution in Kraft getreten ist; und
+(iii) die vorgeschlagene Änderung des Übereinkommens, die durch die Resolution 63-2 des Gouverneursrats genehmigt wurde, in Kraft getreten ist.
+Jedes Mitglied verpflichtet sich, die zur Erfüllung der Voraussetzungen erforderlichen Schritte möglichst bis zur IWF-Ministertagung 2012 abzuschliessen. Das
+Exekutivdirektorium ist aufgefordert, die Fortschritte bei der Umsetzung dieser
+Schritte vierteljährlich zu überprüfen.
+4. Mitteilungen nach Absatz 2 haben durch einen ordnungsgemäss befugten offiziellen Vertreter des Mitgliedslandes zu erfolgen und müssen bis zum 31. Dezember
+2011, 18.00 Ortszeit Washington, beim Währungsfonds eingegangen sein, vorbehaltlich einer vom Exekutivdirektorium festzulegenden Fristverlängerung.
+5. Jedes Mitglied zahlt dem Fonds die Erhöhung seiner Quote innerhalb von
+30 Tagen nach dem späteren der folgenden Zeitpunkte: a) dem Tag, an dem es dem
+Fonds seine Zustimmung mitteilt, oder b) dem Tag, an dem die Voraussetzung für
+das Inkrafttreten der Quotenerhöhung nach Absatz 3 erfüllt wird, vorbehaltlich einer
+vom Exekutivdirektorium festzulegenden Fristverlängerung.
+6. Bei seiner Entscheidung über eine Verlängerung der Zustimmungs- oder Zahlungsfrist für die Quotenerhöhung berücksichtigt das Exekutivdirektorium insbesondere die Lage der Mitglieder, die eine Zustimmung oder Zahlung der Quotenerhöhung möglicherweise noch beabsichtigen, einschliesslich von Mitgliedern mit
+langwierigen Rückständen beim Allgemeinen Konto in Form von überfälligen
+Rückkäufen, Gebühren oder Umlagen beim Allgemeinen Konto, die gemäss Einschätzung des Fonds mit dem Fonds an der Begleichung dieser Verbindlichkeiten
+zusammenarbeiten.
+
+83
+
+0.979.1
+
+Institutionen von Bretton Woods
+
+7. Für Mitglieder, die einer Erhöhung ihrer Quoten unter der 11. Allgemeinen
+Quotenüberprüfung und unter der Resolution 63-2 des Gouverneursrats noch nicht
+zugestimmt haben, ist die Zustimmungsfrist zu dieser Quotenerhöhung das in Absatz
+4 vorgegebene Datum.
+8. Jedes Mitglied zahlt 25 Prozent seiner Erhöhung entweder in Form von Sonderziehungsrechten oder in den Währungen anderer Mitglieder, die vom Fonds mit
+deren Einverständnis bestimmt werden, oder in einer beliebigen Kombination aus
+Sonderziehungsrechten und den genannten Währungen. Den Restbetrag der Erhöhung zahlt das Mitglied in seiner Landeswährung.
+Quotenformel und 15. Allgemeine Quotenüberprüfung
+9. Das Exekutivdirektorium ist aufgefordert, bis Januar 2013 eine umfassende
+Überarbeitung der Formel abzuschliessen.
+10. Das Exekutivdirektorium ist aufgefordert, bis Januar 2014 einen Zeitplan für
+den Abschluss der 15. Allgemeinen Quotenüberprüfung vorzulegen. Es ist davon
+auszugehen, dass allfällige Anpassungen eine Erhöhung der Quotenanteile der
+dynamischen Länder in Übereinstimmung mit ihrer relativen Position in der Weltwirtschaft nach sich ziehen und deshalb wahrscheinlich zu einer Erhöhung des
+Anteils der Entwicklungs- und Schwellenländer insgesamt führen. Es werden Massnahmen getroffen, um den Stimmenanteil und die Vertretung der ärmsten Länder zu
+schützen.
+Überprüfung der Neuen Kreditvereinbarungen (NKV)
+11. Angesichts der im Rahmen der 14. Allgemeinen Quotenüberprüfung vorgeschlagenen Quotenerhöhungen sind das Exekutivdirektorium und die Teilnehmer der
+Neuen Kreditvereinbarungen (NKV) aufgefordert, bis November 2011 eine Überprüfung der Neuen Kreditvereinbarungen einschliesslich einer entsprechenden
+Reduktion der NKV-Mittel unter Beibehaltung der relativen Anteile der teilnehmenden Länder vorzunehmen, die in Kraft treten soll, wenn die unter Abschnitt 3 dieser
+Resolution aufgeführten Bedingungen erfüllt sind und die Quotenzahlungen im
+Zusammenhang mit der Mindestbeteiligung gemäss Abschnitt 3(i) dieser Resolution
+erfolgt sind.
+Änderung des Übereinkommens über den Internationalen Währungsfonds
+hinsichtlich der Reform des Exekutivdirektoriums
+(Gouvernanzreform)
+12. Die vorgeschlagene Änderung des Übereinkommens über den Internationalen
+Währungsfonds gemäss Anhang II dieser Resolution («Proposed Amendment on the
+Reform of the Executive Board») wird gutgeheissen.
+13. Der Sekretär fragt alle Mitglieder des Fonds durch ein Rundschreiben oder ein
+Telegramm oder andere schnelle Kommunikationsformen direkt an, ob sie in Übereinstimmung mit den Bestimmungen von Artikel XXVIII des Übereinkommens der
+vorgeschlagenen Änderung zur Reform des Exekutivdirektoriums zustimmen.
+14. In der Mitteilung, die gemäss Abschnitt 13 dieser Resolution an alle Mitgliedsländer geht, wird festgelegt, dass die vorgeschlagene Gouvernanzreform für alle
+84
+
+Internationaler Währungsfonds. Übereink.
+
+0.979.1
+
+Mitglieder zu dem Zeitpunkt in Kraft tritt, an dem der Fonds mittels einer offiziellen
+Mitteilung an alle Mitglieder bestätigt, dass drei Fünftel der Mitgliedsländer, die
+gemeinsam über mindestens 85 Prozent aller Stimmen verfügen, der vorgeschlagenen Reform des Exekutivdirektoriums zugestimmt haben.
+Zweiter stellvertretender Exekutivdirektor
+15. Ab der ersten ordentlichen Wahl nach Inkrafttreten der Änderung des Übereinkommens, die vom Gouverneursrat durch die Resolution 63-2 genehmigt wurde,
+wird einem Exekutivdirektor, der von sieben oder mehr Mitgliedern gewählt wird,
+das Anrecht eingeräumt, einen zweiten stellvertretenden Exekutivdirektor zu ernennen.
+16. Wenn zwei stellvertretende Exekutivdirektoren ernannt werden, ist der Exekutivdirektor verpflichtet, den Sekretär des Fonds mittels einer Mitteilung darüber in
+Kenntnis zu setzen, (i) welcher Stellvertreter bei Abwesenheit des Exekutivdirektors
+und Anwesenheit beider Stellvertreter für ihn handelt; und (ii) welcher Stellvertreter
+die Befugnisse des Exekutivdirektors gemäss Artikel XII Abschnitt 3 Buchstabe f
+ausübt. Diese Bestimmungen können vom Exekutivdirektor durch Mitteilung an den
+Sekretär des Fonds jederzeit geändert werden.
+Grösse und Zusammensetzung des Exekutivdirektoriums
+17. Der Gouverneursrat nimmt Kenntnis: (i) von der Verpflichtung, die Anzahl der
+Exekutivdirektoren, die fortschrittliche europäische Länder repräsentieren, bis
+spätestens zur ersten ordentlichen Wahl der Exekutivdirektoren nach Erfüllung der
+in Abschnitt 3 dieser Resolution festgelegten Bedingungen zu vermindern, um
+dadurch eine verbesserte Vertretung der Schwellen- und Entwicklungsländer zu
+erreichen; und (ii) von der Verpflichtung der Mitglieder des Fonds, ein Exekutivdirektorium mit 24 Exekutivdirektoren beizubehalten und die Zusammensetzung
+des Exekutivdirektoriums ab dem Zeitpunkt, an dem die Bedingungen gemäss
+Abschnitt 3 dieser Resolution erfüllt sind, alle acht Jahre zu überprüfen.
+
+Anhang I und II
+…27
+
+27
+
+Die Änderungen können unter AS 2016 2069 konsultiert werden.
+
+85
+
+0.979.1
+
+Institutionen von Bretton Woods
+
+Geltungsbereich am 20. Juni 201428
 Vertragsstaaten
 
-Annahme16
+Annahme29
 Nachfolgeerklärung (N)
 
 Inkrafttreten
@@ -3772,11 +4282,11 @@ Dominica
 1952
 12. Dezember 1978
 
-15
+28
 
-16
+29
 
-76
+86
 
 AS 1992 2571, 2005 2109, 2011 1737 und 2014 2459.
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
@@ -3968,7 +4478,7 @@ Komoren
 1986
 27. Dezember 1945
 21. September 1976
-77
+87
 
 0.979.1
 
@@ -4166,7 +4676,7 @@ Palau
 1950
 16. Dezember 1997
 
-78
+88
 
 0.979.1
 
@@ -4358,7 +4868,7 @@ Tonga
 1. August
 1962
 13. September 1985
-79
+89
 
 0.979.1
 
@@ -4451,4 +4961,4 @@ Zypern
 1963
 21. Dezember 1961
 
-80
+90

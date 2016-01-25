@@ -4,8 +4,8 @@ sr: "0.979.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1992/2571_2571_2571"
 title: "Statuts du Fonds monétaire international, du 22 juillet 1944 (avec annexes)"
 lang: "fr"
-version: "2014-06-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/2571_2571_2571/20140620/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1992-2571_2571_2571-20140620-fr-pdf-a.pdf"
+version: "2016-01-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/2571_2571_2571/20160126/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1992-2571_2571_2571-20160126-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,10 +21,11 @@ Approuvés par l’Assemblée fédérale le 4 octobre 19912
 Signés et acceptés par la Suisse le 29 mai 1992
 Entrés en vigueur pour la Suisse le 29 mai 1992
 
-(Etat le 20 juin 2014)
+(Etat le 26 janvier 2016)
 
-Les gouvernements au nom desquels est signé le présent Accord conviennent de ce
-qui suit:
+Les gouvernements au nom desquels est signé le présent Accord,
+conviennent de ce qui suit:
+
 Article préliminaire
 i)
 
@@ -61,7 +62,7 @@ de tous les Etats membres, objectifs premiers de la politique économique.
 
 RO 1992 2571; FF 1991 II 1121
 1
-Traduction du texte original anglais.
+Texte original anglais.
 2
 RO 1992 2570
 
@@ -120,13 +121,14 @@ Fonds monétaire international. Statuts
 
 0.979.1
 
-tout autre moment, à la demande d’un Etat membre, l’ajustement de sa quote-part.
+tout autre moment, à la demande d’un Etat membre, l’ajustement de sa
+quote-part.
 b)
 
 Le Fonds peut à tout moment proposer une augmentation des quotes-parts
-des. Etats qui étaient membres au 31 août 1975 en proportion de leurs quotes-parts à cette date pour un montant cumulatif n’excédant pas les montants
-transférés au titre de la section 12, par. f) i) et j), de l’art. V du Compte de
-versements spécial au Compte des ressources générales.
+des. Etats qui étaient membres au 31 août 1975 en proportion de leurs
+quotes-parts à cette date pour un montant cumulatif n’excédant pas les montants transférés au titre de la section 12, par. f) i) et j), de l’art. V du Compte
+de versements spécial au Compte des ressources générales.
 
 c)
 
@@ -159,12 +161,14 @@ Fonds un montant de souscription égal à cette augmentation.
 
 c)
 
-Si un Etat membre accepte une réduction de sa quote-part, le Fonds lui verse, dans les soixante jours dès l’acceptation, un montant égal à la réduction.
-Ce versement est effectué dans la monnaie de l’Etat membre et en droits de
-tirage spéciaux ou en monnaies d’autres Etats membres, spécifiées par le
-Fonds avec leur assentiment, dans la mesure nécessaire pour éviter que les
-avoirs du Fonds en la monnaie de l’Etat membre ne soient ramenés à un niveau inférieur à la nouvelle quote-part, étant entendu que, dans des circonstances exceptionnelles, le Fonds peut, en versant à l’Etat membre sa propre
-monnaie, ramener ses avoirs en cette monnaie à un niveau inférieur à la nouvelle quote-part.
+Si un Etat membre accepte une réduction de sa quote-part, le Fonds lui
+verse, dans les soixante jours dès l’acceptation, un montant égal à la réduction. Ce versement est effectué dans la monnaie de l’Etat membre et en
+droits de tirage spéciaux ou en monnaies d’autres Etats membres, spécifiées
+par le Fonds avec leur assentiment, dans la mesure nécessaire pour éviter que
+les avoirs du Fonds en la monnaie de l’Etat membre ne soient ramenés à un
+niveau inférieur à la nouvelle quote-part, étant entendu que, dans des circonstances exceptionnelles, le Fonds peut, en versant à l’Etat membre sa
+propre monnaie, ramener ses avoirs en cette monnaie à un niveau inférieur à
+la nouvelle quote-part.
 
 3
 
@@ -221,15 +225,15 @@ a)
 
 4
 
-Chaque Etat membre notifie au Fonds dans les trente jours qui suivent la date du deuxième amendement aux présents Statuts le régime de change qu’il
-entend appliquer pour remplir ses obligations au titre de la section 1 du pré-
+Chaque Etat membre notifie au Fonds dans les trente jours qui suivent la
+date du deuxième amendement aux présents Statuts le régime de change
+qu’il entend appliquer pour remplir ses obligations au titre de la section 1 du
 
 Fonds monétaire international. Statuts
 
 0.979.1
 
-sent article et notifie sans délai au Fonds toute modification de son régime
-de change.
+présent article et notifie sans délai au Fonds toute modification de son régime de change.
 b)
 
 Dans le cadre d’un système monétaire international de la nature de celui qui
@@ -247,8 +251,9 @@ iii) d’autres dispositions de change que choisirait un Etat membre.
 c)
 
 Afin de tenir compte de l’évolution du système monétaire international, le
-Fonds, à la majorité de 85 % du nombre total des voix attribuées, peut définir des dispositions générales de change sans limiter le droit des Etats membres d’avoir des régimes de change de leur choix qui soient conformes aux
-but; du Fonds et aux obligations découlant de la section 1 du présent article.
+Fonds, à la majorité de 85 % du nombre total des voix attribuées, peut définir des dispositions générales de change sans limiter le droit des Etats
+membres d’avoir des régimes de change de leur choix qui soient conformes
+aux but; du Fonds et aux obligations découlant de la section 1 du présent article.
 
 Section 3: Surveillance des politiques de change
 a)
@@ -262,8 +267,7 @@ b)
 En vue de remplir les fonctions visées au par. a) ci-dessus, le Fonds exerce
 une ferme surveillance sur les politiques de change des Etats membres et
 adopte des principes spécifiques pour guider les Etats membres en ce qui
-concerne ces politiques. Chaque Etat membre fournit au Fonds les informations nécessaires à cette surveillance et, à la demande du Fonds, a des
-consultations avec ce dernier sur ces politiques. Les principes adoptés par le
+concerne ces politiques. Chaque Etat membre fournit au Fonds les informations nécessaires à cette surveillance et, à la demande du Fonds, a des consultations avec ce dernier sur ces politiques. Les principes adoptés par le
 Fonds sont compatibles avec les mécanismes de coopération en vertu desquels des Etats membres maintiennent la valeur de leurs monnaies par rapport à la valeur de la monnaie ou des monnaies d’autres Etats membres, ainsi
 qu’avec les autres dispositions de change choisies par un Etat membre et qui
 sont conformes aux buts du Fonds et aux dispositions de la section 1 du présent article. Les principes respectent les orientations sociales et politiques intérieures des Etats membres, et le Fonds prend dûment en considération,
@@ -274,7 +278,6 @@ Le Fonds peut décider, à la majorité de 85 % du nombre total des voix attribu
 que les conditions économiques internationales permettent la mise en place d’un
 système généralisé de régimes de change reposant sur des parités stables mais ajustables. Le Fonds prend une telle décision sur la base de la stabilité sous-jacente de
 l’économie mondiale et, à cette fin, il tient compte de l’évolution des prix et des taux
-de croissance économique des Etats membres. La décision est également prise à la
 
 5
 
@@ -282,6 +285,7 @@ de croissance économique des Etats membres. La décision est également prise �
 
 Institutions de Bretton Woods
 
+de croissance économique des Etats membres. La décision est également prise à la
 lumière de l’évolution du système monétaire international, eu égard en particulier
 aux sources de liquidités et, afin d’assurer le fonctionnement effectif d’un système
 de parités, aux dispositions en vertu desquelles tant les Etats membres dont la balance des paiements est excédentaire que les Etats membres ayant une balance des
@@ -425,11 +429,10 @@ membres.
 Section 4: Dispense
 Le Fonds peut, à sa discrétion, et suivant des modalités propres à sauvegarder ses
 intérêts, déroger à l’application d’une ou plusieurs des conditions énoncées à la
-section 3, par. b) iii) et iv), du présent article, notamment à l’égard des Etats membres qui, dans le passé, se sont abstenus d’utiliser largement ou de façon continue les
-ressources générales du Fonds. Pour accorder une telle dispense, il tient compte du
-caractère périodique ou exceptionnel des besoins de l’Etat membre requérant. Le
-Fonds prend également en considération toute offre faite par l’Etat membre de
-donner en gage, à titre de garantie, des avoirs acceptables jugés par le Fonds de
+section 3, par. b) iii) et iv), du présent article, notamment à l’égard des Etats
+membres qui, dans le passé, se sont abstenus d’utiliser largement ou de façon continue les ressources générales du Fonds. Pour accorder une telle dispense, il tient
+compte du caractère périodique ou exceptionnel des besoins de l’Etat membre requérant. Le Fonds prend également en considération toute offre faite par l’Etat membre
+de donner en gage, à titre de garantie, des avoirs acceptables jugés par le Fonds de
 valeur suffisante pour la sauvegarde de ses intérêts, et il peut subordonner l’octroi de
 la dispense à la constitution d’un tel gage.
 Section 5: Irrecevabilité à utiliser les ressources générales du Fonds
@@ -517,14 +520,15 @@ sujettis à des commissions en vertu de la section 8, par. b) ii), du présent a
 f)
 
 Une décision prescrivant que, dans le cadre d’une politique relative à l’utilisation des ressources générales du Fonds, la période de rachat au titre des
-par. c) ou d) ci-dessus est plus courte que celle en vigueur aux termes de cette politique, ne s’applique qu’aux avoirs acquis par le Fonds postérieurement
-à la date d’effet de cette décision.
+par. c) ou d) ci-dessus est plus courte que celle en vigueur aux termes de
+cette politique, ne s’applique qu’aux avoirs acquis par le Fonds postérieurement à la date d’effet de cette décision.
 
 g)
 
 Le Fonds peut, à la demande d’un Etat membre, reculer la date d’exécution
-d’une obligation de rachat, mais non au-delà de la période maximale prescrite à cet effet aux par. c) ou d) ci-dessus, ou par des politiques adoptées par le
-Fonds en vertu du par. e) ci-dessus, à moins que le Fonds ne décide, à la majorité de 70 % du nombre total des voix attribuées, qu’un délai plus long,
+d’une obligation de rachat, mais non au-delà de la période maximale prescrite à cet effet aux par. c) ou d) ci-dessus, ou par des politiques adoptées par
+le Fonds en vertu du par. e) ci-dessus, à moins que le Fonds ne décide, à la
+majorité de 70 % du nombre total des voix attribuées, qu’un délai plus long,
 compatible avec l’emploi temporaire des ressources générales du Fonds, se
 justifie parce que l’exécution de l’obligation de rachat dans le délai imparti
 entraînerait pour l’Etat membre des difficultés exceptionnelles.
@@ -543,8 +547,10 @@ Tout rachat au titre de la présente section s’effectuera en droits de tirage 
 Le Fonds arrête des politiques et des procédures de sélection des monnaies
 utilisables par les Etats membres pour un rachat, tenant compte des principes
 énoncés à la section 3, par. d), du présent article. Les rachats ne doivent pas
-avoir pour effet de porter les avoirs du Fonds en la monnaie d’un Etat membre qui est utilisée dans le rachat au-delà du niveau à partir duquel ces avoirs
-sont assujettis à des commissions en vertu de la section 8, par. b) ii), du présent article.
+avoir pour effet de porter les avoirs du Fonds en la monnaie d’un Etat
+membre qui est utilisée dans le rachat au-delà du niveau à partir duquel ces
+avoirs sont assujettis à des commissions en vertu de la section 8, par. b) ii),
+du présent article.
 
 j)
 
@@ -555,8 +561,9 @@ ii)
 10
 
 Si la monnaie d’un Etat membre spécifiée par le Fonds conformément au
-par. i) ci-dessus n’est pas une monnaie librement utilisable, cet Etat membre garantit que l’Etat membre qui procède au rachat peut l’obtenir, au
-moment du rachat, contre une monnaie librement utilisable choisie par
+par. i) ci-dessus n’est pas une monnaie librement utilisable, cet Etat
+membre garantit que l’Etat membre qui procède au rachat peut l’obtenir,
+au moment du rachat, contre une monnaie librement utilisable choisie par
 l’Etat membre dont la monnaie a été spécifiée. L’échange de monnaies en
 vertu de la présente disposition s’effectue à un taux de change entre les
 deux monnaies équivalant au taux de change applicable entre elles sur la
@@ -575,10 +582,10 @@ avec l’Etat membre dont la monnaie est spécifiée à moins que celui-ci
 et l’Etat membre qui procède au rachat ne conviennent d’une autre procédure.
 iv) Si un Etat membre qui procède à un rachat désire obtenir, au moment
 du rachat, la monnaie librement utilisable d’un autre Etat membre spécifiée par le Fonds conformément au par. i) ci-dessus, il doit, si l’autre
-Etat membre lui en fait la demande, obtenir de l’autre Etat membre cette monnaie en échange d’une monnaie librement utilisable, au taux de
-change visé à l’al. i) ci-dessus du présent par. j). Le Fonds peut adopter
-des règlements en ce qui concerne la monnaie librement utilisable à
-fournir dans un échange.
+Etat membre lui en fait la demande, obtenir de l’autre Etat membre
+cette monnaie en échange d’une monnaie librement utilisable, au taux
+de change visé à l’al. i) ci-dessus du présent par. j). Le Fonds peut
+adopter des règlements en ce qui concerne la monnaie librement utilisable à fournir dans un échange.
 Section 8: Commissions
 a)
 
@@ -610,9 +617,9 @@ donnés durant la période pendant laquelle ces soldes sont détenus.
 c)
 
 Si un Etat membre ne procède pas à un rachat qu’il est tenu de faire au titre
-de la section 7 du présent article, le Fonds, après avoir consulté l’Etat membre au sujet de la réduction des avoirs du Fonds en sa monnaie, peut imposer
-toute commission lui semblant appropriée sur ses avoirs en la monnaie de
-l’Etat membre qui auraient dû être rachetés.
+de la section 7 du présent article, le Fonds, après avoir consulté l’Etat
+membre au sujet de la réduction des avoirs du Fonds en sa monnaie, peut
+imposer toute commission lui semblant appropriée sur ses avoirs en la monnaie de l’Etat membre qui auraient dû être rachetés.
 
 d)
 
@@ -644,20 +651,21 @@ a)
 Le Fonds paie une rémunération sur le montant correspondant à l’excédent
 du pourcentage de la quote-part, fixé en vertu du par. b) ou du par. c)
 ci-dessous, sur la moyenne des soldes quotidiens des avoirs du Fonds en la
-monnaie d’un Etat membre détenus au Compte des ressources générales, autres que les avoirs dont l’acquisition résulte d’achats effectués dans le cadre
-d’une politique qui a fait l’objet d’une exclusion conformément au par. c) de
-l’art. XXX. Le taux de rémunération, qui est fixé par le Fonds à la majorité
-de 70 % du nombre total des voix attribuées, est le même pour tous les Etats
-membres et ne doit pas être supérieur au taux d’intérêt visé à la section 3 de
-l’art. XX ni inférieur aux quatre cinquièmes de ce taux. Lorsqu’il établit le
-taux de rémunération, le Fonds tient compte des taux des commissions prélevées conformément à la section 8, par. b), de l’art. V.
+monnaie d’un Etat membre détenus au Compte des ressources générales,
+autres que les avoirs dont l’acquisition résulte d’achats effectués dans le
+cadre d’une politique qui a fait l’objet d’une exclusion conformément au
+par. c) de l’art. XXX. Le taux de rémunération, qui est fixé par le Fonds à la
+majorité de 70 % du nombre total des voix attribuées, est le même pour tous
+les Etats membres et ne doit pas être supérieur au taux d’intérêt visé à la section 3 de l’art. XX ni inférieur aux quatre cinquièmes de ce taux. Lorsqu’il
+établit le taux de rémunération, le Fonds tient compte des taux des commissions prélevées conformément à la section 8, par. b), de l’art. V.
 
 b)
 
 Le pourcentage de la quote-part applicable aux fins du par. a) ci-dessus est:
 i) pour chaque Etat membre qui était membre avant le deuxième amendement aux présents Statuts, un pourcentage de la quote-part correspondant à 75 % de sa quote-part à la date du deuxième amendement aux
 présents Statuts et, pour chaque Etat membre qui est devenu membre
-après la date du deuxième amendement aux présents Statuts, un pourcentage de la quote-part calculé en divisant le total des montants correspondant aux pourcentages de quote-part qui s’appliquaient aux autres Etats membres à la date à laquelle l’Etat membre est devenu
+après la date du deuxième amendement aux présents Statuts, un pourcentage de la quote-part calculé en divisant le total des montants correspondant aux pourcentages de quote-part qui s’appliquaient aux
+autres Etats membres à la date à laquelle l’Etat membre est devenu
 membre, par le total des quotes-parts des autres Etats membres à la
 même date; plus
 ii) les montants qu’il a versés au Fonds, depuis la date applicable au titre
@@ -670,7 +678,8 @@ c)
 A la majorité de 70 % du nombre total des voix attribuées, le Fonds peut relever le pourcentage de la quote-part qui était applicable en dernier lieu à
 chaque Etat membre, aux fins du par. a) ci-dessus, en le portant à:
 i) un pourcentage n’excédant pas 100 % qui est déterminé pour chaque
-Etat membre sur la base des mêmes critères pour tous les Etats membres, ou
+Etat membre sur la base des mêmes critères pour tous les Etats
+membres, ou
 
 Fonds monétaire international. Statuts
 
@@ -682,7 +691,8 @@ d)
 100 % pour tous les Etats membres.
 
 La rémunération est payée en droits de tirage spéciaux, sous réserve que le
-Fonds ou l’Etat membre pourra décider que le paiement s’effectue en la propre monnaie de l’Etat membre.
+Fonds ou l’Etat membre pourra décider que le paiement s’effectue en la
+propre monnaie de l’Etat membre.
 
 Section 10: Calculs
 a)
@@ -705,15 +715,16 @@ par rapport à la quote-part.
 Section 11: Maintien de la valeur
 a)
 
-La valeur des monnaies des Etats membres détenues au Compte des ressources générales est maintenue constante en termes de droit de tirage spécial
-suivant les taux de change visés à la section 7, par. a), de l’art. XIX.
+La valeur des monnaies des Etats membres détenues au Compte des ressources générales est maintenue constante en termes de droit de tirage spécial suivant les taux de change visés à la section 7, par. a), de l’art. XIX.
 
 b)
 
 Il est procédé à un ajustement des avoirs du Fonds en la monnaie d’un Etat
-membre conformément à la présente section lorsque cette monnaie est utilisée dans une opération ou transaction entre le Fonds et un autre Etat membre, et chaque fois que le Fonds en décide ou que l’Etat membre le demande.
-Les paiements afférents à un ajustement, reçus ou effectués par le Fonds, interviennent dans un délai raisonnable, déterminé par le Fonds, après la date
-de l’ajustement, ou à un autre moment si l’Etat membre en fait la demande.
+membre conformément à la présente section lorsque cette monnaie est utilisée dans une opération ou transaction entre le Fonds et un autre Etat
+membre, et chaque fois que le Fonds en décide ou que l’Etat membre le demande. Les paiements afférents à un ajustement, reçus ou effectués par le
+Fonds, interviennent dans un délai raisonnable, déterminé par le Fonds,
+après la date de l’ajustement, ou à un autre moment si l’Etat membre en fait
+la demande.
 
 Section 12: Autres opérations et transactions
 a)
@@ -735,13 +746,13 @@ avoir consulté l’Etat membre en échange de la monnaie duquel l’or doit êt
 vendu, étant entendu que la vente ne doit pas avoir pour effet de porter, sans
 le consentement de cet Etat membre, les avoirs du Fonds en la monnaie de
 l’Etat membre détenus au Compte des ressources générales au-delà du niveau à partir duquel ils sont assujettis à des commissions en vertu de la section 8, par. b) ii), du présent article, et, étant entendu que, à la demande de
-l’Etat membre, le Fonds échange au moment de la vente la monnaie reçue
 13
 
 0.979.1
 
 Institutions de Bretton Woods
 
+l’Etat membre, le Fonds échange au moment de la vente la monnaie reçue
 contre la monnaie d’un autre Etat membre, dans la mesure nécessaire pour
 éviter un tel dépassement. L’échange d’une monnaie contre la monnaie d’un
 autre Etat membre s’effectue après consultation dudit Etat membre et ne doit
@@ -790,12 +801,12 @@ dispositions des présents Statuts autres que celles de la présente section;
 ou
 ii) pour des opérations et transactions qui ne sont pas autorisées par
 d’autres dispositions des présents Statuts mais sont compatibles avec les
-buts du Fonds. Une aide au titre de la balance des paiements peut être
 
 Fonds monétaire international. Statuts
 
 0.979.1
 
+buts du Fonds. Une aide au titre de la balance des paiements peut être
 accordée à des conditions spéciales en vertu du présent al. ii) aux Etats
 membres en développement qui se trouvent dans une situation difficile,
 et à cette fin le Fonds tient compte du niveau du revenu par habitant;
@@ -804,9 +815,12 @@ membres au 31 août 1975, proportionnellement à leurs quotes-parts à
 cette date de toute partie des actifs que le Fonds décide d’employer aux
 fins de l’al. ii) ci-dessus qui correspond au pourcentage représenté, à la
 date de la distribution, par la quote-part de chacun des Etats membres
-en développement dans le total des quotes-parts de tous les Etats membres à la même date, étant entendu que la distribution en vertu de la présente disposition à un Etat membre qui a été déclaré irrecevable à utiliser les ressources générales du Fonds conformément à la section 5 du
-présent article lui est faite lorsque l’irrecevabilité a pris fin, à moins que
-le Fonds ne décide de procéder plus tôt à la distribution.
+en développement dans le total des quotes-parts de tous les Etats
+membres à la même date, étant entendu que la distribution en vertu de
+la présente disposition à un Etat membre qui a été déclaré irrecevable à
+utiliser les ressources générales du Fonds conformément à la section 5
+du présent article lui est faite lorsque l’irrecevabilité a pris fin, à moins
+que le Fonds ne décide de procéder plus tôt à la distribution.
 Les décisions relatives à l’emploi des actifs au titre de l’al. i) ci-dessus sont
 prises à la majorité de 70 % du nombre total des voix attribuées et les décisions au titre des al. ii) et iii) ci-dessus sont prises à la majorité de 85 % du
 nombre total des voix attribuées.
@@ -825,9 +839,8 @@ revenu des investissements et les intérêts reçus au titre de l’al. ii) du p
 
 i)
 
-Le Compte des ressources générales est remboursé par intervalles des dépenses d’administration du Compte de versements spécial qu’il a effectuées, par
-des transferts du Compte de versements spécial, sur la base d’une estimation
-raisonnable de ces dépenses.
+Le Compte des ressources générales est remboursé par intervalles des dépenses d’administration du Compte de versements spécial qu’il a effectuées,
+par des transferts du Compte de versements spécial, sur la base d’une estimation raisonnable de ces dépenses.
 
 j)
 
@@ -837,7 +850,6 @@ de 70 % du nombre total des voix attribuées. Lorsque la clôture du compte
 résulte de la liquidation du Fonds, les actifs détenus à ce compte sont distribués conformément aux dispositions de l’annexe K. En cas de clôture antérieure à la liquidation du Fonds, les actifs de ce compte sont transférés au
 Compte des ressources générales pour emploi immédiat dans des opérations
 et transactions. A la majorité de 70 % du nombre total des voix attribuées, le
-
 Nouvelle teneur selon le ch. 3 de la D du Conseil des gouverneurs du 5 mai 2008, en
 vigueur pour la Suisse depuis le 18 février 2011 (RO 2012 3619).
 
@@ -870,8 +882,8 @@ transféré au Compte d’investissement avant la date d’entrée en vigueur de
 présente disposition.
 Transferts de capitaux
 
-Section 1: Utilisation des ressources générales du Fonds pour les transferts
-de capitaux
+Section 1: Utilisation des ressources générales du Fonds pour les transferts de
+capitaux
 
 4
 
@@ -975,8 +987,9 @@ officiellement que la monnaie en cause a cessé d’être rare.
 
 Section 4: Application des restrictions
 Tout Etat membre qui, conformément aux dispositions de la section 3, par. b), du
-présent article, impose des restrictions à l’égard de la monnaie d’un autre Etat membre, doit accorder une attention bienveillante aux représentations que peut lui faire
-cet Etat membre au sujet de l’application de ces restrictions de change.
+présent article, impose des restrictions à l’égard de la monnaie d’un autre Etat
+membre, doit accorder une attention bienveillante aux représentations que peut lui
+faire cet Etat membre au sujet de l’application de ces restrictions de change.
 Section 5: Effets d’autres accords internationaux sur les restrictions de change
 Les Etats membres conviennent de ne pas invoquer les obligations découlant d’engagements contractés envers d’autres Etats membres antérieurement aux présents
 Statuts d’une manière qui fasse obstacle à l’exécution des dispositions du présent
@@ -1056,7 +1069,8 @@ Le Fonds peut demander aux Etats membres de lui communiquer tels renseignements 
 les données nationales sur les points suivants, qui sont considérées comme
 un minimum nécessaire à l’accomplissement de sa mission:
 i) Avoirs officiels, intérieurs et extérieurs: 1) en or; 2) en devises.
-ii) Avoirs intérieurs et extérieurs d’organismes bancaires et financiers autres que les organismes officiels: 1) en or; 2) en devises.
+ii) Avoirs intérieurs et extérieurs d’organismes bancaires et financiers
+autres que les organismes officiels: 1) en or; 2) en devises.
 
 19
 
@@ -1288,8 +1302,9 @@ Le Conseil des gouverneurs peut donner au Conseil d’administration délégatio
 
 c)
 
-Le Conseil des gouverneurs tient les réunions décidées par lui ou convoquées par le Conseil d’administration. Une réunion du Conseil des gouverneurs est convoquée lorsque la demande en est faite par quinze Etats membres ou par des Etats membres réunissant le quart du nombre total des voix
-attribuées.
+Le Conseil des gouverneurs tient les réunions décidées par lui ou convoquées par le Conseil d’administration. Une réunion du Conseil des gouverneurs est convoquée lorsque la demande en est faite par quinze Etats
+membres ou par des Etats membres réunissant le quart du nombre total des
+voix attribuées.
 
 d)
 
@@ -1309,9 +1324,8 @@ sans convoquer une réunion du Conseil des gouverneurs.
 
 g)
 
-Le Conseil des gouverneurs, et, dans la mesure où il y est autorisé, le
-Conseil d’administration, peut adopter les règles et règlements nécessaires
-ou appropriés pour la conduite des affaires du Fonds.
+Le Conseil des gouverneurs, et, dans la mesure où il y est autorisé, le Conseil d’administration, peut adopter les règles et règlements nécessaires ou
+appropriés pour la conduite des affaires du Fonds.
 
 h)
 
@@ -1330,29 +1344,20 @@ Le Conseil des gouverneurs et le Conseil d’administration peuvent établir
 tels comités qu’ils jugent utiles. La composition de ces comités n’est pas nécessairement limitée aux gouverneurs, aux administrateurs ou à leurs suppléants.
 
 Section 3: Conseil d’administration
+a)
 
 24
-
-a)
 
 Le Conseil d’administration est responsable de la conduite générale du
 Fonds et, à cette fin, il exerce tous les pouvoirs que le Conseil des gouverneurs lui a délégués.
 
-b)
-
-Le conseil d’administration est composé d’administrateurs et présidé par le
-Directeur général. Les administrateurs sont choisis comme il suit:
-
 Fonds monétaire international. Statuts
-
-i)
-ii)
 
 0.979.1
 
-cinq sont nommés par les cinq Etats membres disposant des quotesparts les plus élevées;
-quinze sont élus par les autres Etats membres.
-
+b)5 Sous réserve des dispositions du par. c) ci-dessous, le Conseil
+d’administration est composé de vingt directeurs exécutifs élus par les Etats
+membres et présidé par le Directeur général.
 Aux fins de chaque élection ordinaire d’administrateurs, le Conseil des gouverneurs peut, à la majorité de 85 % du nombre total des voix attribuées,
 augmenter ou réduire le nombre des administrateurs visés à l’al. ii)
 ci-dessus. Le nombre des administrateurs visés à l’al. ii) ci-dessus est réduit
@@ -1361,38 +1366,39 @@ du par. c) ci-dessous, à moins que le Conseil des gouverneurs ne décide, à la
 majorité de 85 % du nombre total des voix attribuées, qu’une telle réduction
 gêne le Conseil d’administration ou les administrateurs dans l’exercice normal de leurs fonctions, ou risque de bouleverser l’équilibre souhaitable au
 sein du Conseil d’administration.
-c)
-
-Lors de la deuxième élection ordinaire d’administrateurs et par la suite, si,
-parmi les Etats membres habilités à nommer un administrateur en vertu de
-l’al. i) du par. b) ci-dessus, ne figurent pas les deux Etats membres en la
-monnaie desquels les avoirs du Fonds au Compte des ressources générales
-ont enregistré, en moyenne, au cours des deux années précédentes, la plus
-forte réduction en valeur absolue, exprimée en droits de tirage spéciaux, en
-deçà de leur quote-part, l’un de ces Etats, ou les deux, selon le cas, peuvent
-nommer un administrateur.
-
-d)
-
-Les élections des administrateurs électifs ont lieu tous les deux ans, conformément aux dispositions de l’annexe E, auxquelles peuvent venir s’ajouter
-des règlements que le Fonds jugé appropriés. Pour chaque élection ordinaire
-d’administrateurs, le Conseil des gouverneurs peut prendre un règlement
-modifiant les pourcentages de voix requis pour l’élection des administrateurs
-d’après l’annexe E.
-
-e)5 Chaque administrateur nomme un suppléant ayant pleins pouvoirs pour agir
-en ses lieu et place en son absence, étant entendu que le Conseil des gouverneurs peut adopter des règles permettant à un administrateur élu par un nombre d’Etats membres dépassant un chiffre donné de nommer deux suppléants. Ces règles, si elles sont adoptées, ne peuvent être modifiées qu’à
+c)6 Aux fins de chaque élection ordinaire des directeurs exécutifs, le Conseil des
+gouverneurs peut, à la majorité de quatre-vingt-cinq pour cent du nombre
+total de voix attribuées, augmenter ou réduire le nombre des directeurs exécutifs visés au par. b) ci-dessus.
+d)7 Les élections des directeurs exécutifs ont lieu tous les deux ans,
+conformément aux règles adoptées par le Conseil des gouverneurs. Ces
+règles prévoient une limite au nombre total de voix pouvant être exprimées
+en faveur du même candidat par plus d’un Etat membre.
+e)8 Chaque administrateur nomme un suppléant ayant pleins pouvoirs pour agir
+en ses lieu et place en son absence, étant entendu que le Conseil des gouverneurs peut adopter des règles permettant à un administrateur élu par un
+nombre d’Etats membres dépassant un chiffre donné de nommer deux suppléants. Ces règles, si elles sont adoptées, ne peuvent être modifiées qu’à
 l’occasion de l’élection ordinaire des administrateurs et imposent à l’administrateur qui nomme deux suppléants de désigner:
 i) celui des suppléants qui est habilité à agir en ses lieu et place en son absence et lorsque les deux suppléants sont présents; et
-ii) celui des deux suppléants qui exerce ses pouvoirs en vertu du paragraphe f) ci-dessous. Lorsque les administrateurs qui les ont nommés sont
-présents, les suppléants peuvent prendre part aux réunions, mais sans
-droit de vote.
-f)
+ii) celui des deux suppléants qui exerce ses pouvoirs en vertu du paragraphe f) ci-dessous. Lorsque les administrateurs qui les ont nommés
+sont présents, les suppléants peuvent prendre part aux réunions, mais
+sans droit de vote.
 
 5
 
-Les administrateurs restent en fonctions jusqu’à la nomination ou l’élection
-de leurs successeurs. Si le poste d’un administrateur élu devient vacant plus
+6
+
+7
+
+8
+
+Nouvelle teneur selon le ch. 1 de l’annexe II à la Résolution 66-2 du 15 déc. 2010,
+approuvée par l’Ass. féd. le 14 juin 2012, en vigueur pour la Suisse depuis le
+26 janv. 2016 (RO 2016 2069 2067).
+Nouvelle teneur selon le ch. 2 de l’annexe II à la Résolution 66-2 du 15 déc. 2010,
+approuvée par l’Ass. féd. le 14 juin 2012, en vigueur pour la Suisse depuis le
+26 janv. 2016 (RO 2016 2069 2067).
+Nouvelle teneur selon le ch. 3 de l’annexe II à la Résolution 66-2 du 15 déc. 2010,
+approuvée par l’Ass. féd. le 14 juin 2012, en vigueur pour la Suisse depuis le
+26 janv. 2016 (RO 2016 2069 2067).
 Nouvelle teneur selon le ch. 1 de la D du Conseil des gouverneurs du 28 avril 2008, en
 vigueur pour la Suisse depuis le 3 mars 2011 (RO 2012 3619).
 
@@ -1402,14 +1408,14 @@ vigueur pour la Suisse depuis le 3 mars 2011 (RO 2012 3619).
 
 Institutions de Bretton Woods
 
-de quatre-vingt-dix jours avant l’expiration de son mandat, un autre administrateur est élu pour la période restant à courir, par les Etats membres qui
-avaient élu l’administrateur précédent. L’élection a lieu à la majorité des
-voix exprimées. Tant que le poste reste vacant, le suppléant de l’administrateur précédent exerce les pouvoirs de celui-ci, sauf celui de nommer un suppléant.
-
-6
-
-26
-
+f)9 Les directeurs exécutifs restent en fonctions jusqu’à l’élection de leurs
+successeurs. Si le poste d’un directeur exécutif devient vacant plus de
+quatre-vingt-dix jours avant l’expiration de son mandat, un autre directeur
+exécutif est élu pour la période restant à courir, par les Etats membres qui
+avaient élu le directeur exécutif précédent. L’élection a lieu à la majorité des
+voix exprimées. Tant que le poste reste vacant, le suppléant du directeur
+exécutif précédent exerce les pouvoirs de celui-ci, sauf celui de nommer un
+suppléant.
 g)
 
 Le Conseil d’administration siège en permanence au siège du Fonds et se
@@ -1421,51 +1427,52 @@ Pour toute réunion du Conseil d’administration, le quorum est constitué par
 une majorité des administrateurs disposant de la moitié au moins du nombre
 total des voix attribuées.
 
-i)
+i)10 i)
 
-i)
-
-Chaque administrateur nommé a le droit d’exprimer un nombre de
-suffrages égal à celui des voix attribuées, aux termes de la section 5 du
-présent article, à l’Etat membre qui l’a nommé.
-ii) Si, par suite de la dernière élection ordinaire des administrateurs, les
-voix attribuées à un Etat membre qui nomme un administrateur en vertu
-du par. c) ci-dessus ont été exprimées par un administrateur qui exprime
-en même temps les voix attribuées à d’autres Etats membres, l’Etat
-membre peut convenir avec chacun des autres Etats membres que les
-voix qui lui sont attribuées seront exprimées par l’administrateur nommé. L’Etat membre qui passe un tel accord ne participe pas à l’élection
-des administrateurs.
-iii) Chaque administrateur élu dispose du nombre de voix qui a compté
-pour son élection.
-iv) Quand les dispositions de la section 5, par. b), du présent article sont
-applicables, le nombre de voix dont aurait disposé un administrateur
-doit être augmenté ou diminué en conséquence. Tout administrateur
+Chaque directeur exécutif dispose du nombre de voix qui a compté pour
+son élection.
+ii) Quand les dispositions de la section 5, par. b), du présent article sont
+applicables, le nombre de voix dont aurait disposé un directeur exécutif
+doit être augmenté ou diminué en conséquence. Tout directeur exécutif
 doit exprimer en bloc les voix dont il dispose.
-v)6 Lorsque la suspension des droits de vote d’un Etat membre est révoquée
-en vertu de la section 2b de l’art. XXVI et que ledit Etat membre n’est
-pas autorisé à nommer un administrateur, cet Etat membre peut convenir avec tous les Etats membres qui ont élu un administrateur que les
-voix qui lui sont attribuées soient exprimées par cet administrateur, sous
-réserve que, si aucune élection ordinaire d’administrateurs n’a eu lieu
-pendant la période de suspension, l’administrateur à l’élection duquel
-l’Etat membre avait participé avant la suspension de ses droits de vote,
-ou son successeur élu en vertu des dispositions du par. 3 c) i) de
-l’annexe L ou de l’al. f) ci-dessus, sera habilité à exprimer les voix attribuées audit Etat membre. L’Etat membre sera réputé avoir participé à
-l’élection de l’administrateur habilité à exprimer les voix attribuées à
-cet Etat membre.
+iii) Lorsque la suspension des droits de vote d’un Etat membre est révoquée
+en vertu de la section 2, par. b), de l’art. XXVI, cet Etat membre peut
+convenir avec tous les Etats membres qui ont élu un directeur exécutif
+que les voix qui lui sont attribuées soient exprimées par ce directeur
+exécutif, sous réserve que, si aucune élection ordinaire des directeurs
+exécutifs n’a eu lieu pendant la période de suspension, le directeur exécutif à l’élection duquel l’Etat membre avait participé avant la
+suspension de ses droits de vote, ou son successeur élu en vertu des
+dispositions du par. 3 c) i) de l’annexe L ou du par. f) ci-dessus, sera
+habilité à exprimer les voix attribuées audit Etat membre. L’Etat
+membre sera réputé avoir participé à l’élection du directeur exécutif
+habilité à exprimer les voix attribuées à cet Etat membre.
 
-Introduit par l’amendement du 28 juin 1990, en vigueur pour la Suisse depuis le
-11 nov. 1992 (RO 1993 2351).
+j)11 Le Conseil des gouverneurs adopte des règles permettant à un Etat membre
+d’envoyer un représentant à toute réunion du Conseil d’administration où est
+examinée une demande présentée par cet Etat membre ou une question le
+concernant particulièrement.
+
+9
+
+10
+
+11
+
+26
+
+Nouvelle teneur selon le ch. 4 de l’annexe II à la Résolution 66-2 du 15 déc. 2010,
+approuvée par l’Ass. féd. le 14 juin 2012, en vigueur pour la Suisse depuis le
+26 janv. 2016 (RO 2016 2069 2067).
+Nouvelle teneur selon le ch. 5 de l’annexe II à la Résolution 66-2 du 15 déc. 2010,
+approuvée par l’Ass. féd. le 14 juin 2012, en vigueur pour la Suisse depuis le
+26 janv. 2016 (RO 2016 2069 2067).
+Nouvelle teneur selon le ch. 6 de l’annexe II à la Résolution 66-2 du 15 déc. 2010,
+approuvée par l’Ass. féd. le 14 juin 2012, en vigueur pour la Suisse depuis le
+26 janv. 2016 (RO 2016 2069 2067).
 
 Fonds monétaire international. Statuts
 
-j)
-
 0.979.1
-
-Le Conseil des gouverneurs adopte des règles permettant à un Etat membre
-qui n’est pas habilité à nommer un administrateur aux termes du par. b)
-ci-dessus d’envoyer un représentant à toute réunion du Conseil d’administration où est examinée une demande présentée par cet Etat membre ou une
-question le concernant particulièrement.
 
 Section 4: Directeur général et personnel
 a)
@@ -1498,19 +1505,24 @@ plus compétents sur le plan technique, doit tenir dûment compte de l’importa
 possible.
 
 Section 5: Vote
-a)7 Le nombre total de voix attribuées à chaque Etat membre est la somme de
+a)12 Le nombre total de voix attribuées à chaque Etat membre est la somme de
 ses voix de base et de ses voix fondées sur la quote-part.
 i) Les voix de base de chaque Etat membre sont le nombre de voix qui résulte de la répartition égale entre tous les Etats membres de 5,502 pour
-cent du nombre total des voix attribuées à l’ensemble des Etats membres, étant entendu qu’il n’y a pas de voix de base fractionnaire.
-ii) Les voix fondées sur la quote-part de chaque Etat membre sont le nombre de voix qui résulte de l’attribution d’une voix pour chaque tranche
-de sa quote-part équivalant à cent mille droits de tirage spéciaux.
+cent du nombre total des voix attribuées à l’ensemble des Etats
+membres, étant entendu qu’il n’y a pas de voix de base fractionnaire.
+ii) Les voix fondées sur la quote-part de chaque Etat membre sont le
+nombre de voix qui résulte de l’attribution d’une voix pour chaque
+tranche de sa quote-part équivalant à cent mille droits de tirage spéciaux.
 b)
 
-7
+12
 
 Lorsqu’un vote est requis aux termes des sections 4 ou 5 de l’art. V, chaque
 Etat membre dispose du nombre de voix auquel il a droit aux termes du par.
 a) ci-dessus, modifié
+i) par l’addition d’une voix par tranche équivalant à quatre cent mille
+droits de tirage spéciaux du montant net des ventes de sa monnaie détenue au Compte des ressources générales effectuées jusqu’à la date du
+vote; ou
 
 Nouvelle teneur selon le ch. 2 de la D du Conseil des gouverneurs du 28 avril 2008, en
 vigueur pour la Suisse depuis le 3 mars 2011 (RO 2012 3619).
@@ -1521,13 +1533,8 @@ vigueur pour la Suisse depuis le 3 mars 2011 (RO 2012 3619).
 
 Institutions de Bretton Woods
 
-i)
-
 ii)
 
-par l’addition d’une voix par tranche équivalant à quatre cent mille
-droits de tirage spéciaux du montant net des ventes de sa monnaie détenue au Compte des ressources générales effectuées jusqu’à la date du
-vote; ou
 par la soustraction d’une voix par tranche équivalant à quatre cent mille
 droits de tirage spéciaux du montant net des achats effectués par lui en
 vertu de la section 3, par. b) et f), de l’art. V, jusqu’à la date du vote;
@@ -1542,7 +1549,7 @@ prises à la majorité des voix exprimées.
 
 Section 6: Réserves, répartition du revenu net et investissement
 
-8
+13
 
 28
 
@@ -1584,8 +1591,11 @@ il peut décider de transférer au Compte d’investissement, aux fins
 d’investissement immédiat, les monnaies détenues au Compte des ressources générales. Le montant de ces transferts ne doit pas excéder le
 montant total de la réserve générale et de la réserve spéciale au moment
 de la décision.
-iii)8 Le Fonds peut utiliser la monnaie d’un Etat membre détenue au Compte
+iii)13 Le Fonds peut utiliser la monnaie d’un Etat membre détenue au Compte
 d’investissement pour effectuer les investissements qu’il décide,
+conformément aux règles et règlements adoptés par le Fonds à la
+majorité de soixante-dix pour cent du nombre total de voix attribuées.
+Les règles et règlements adoptés en vertu de la présente disposition
 
 Nouvelle teneur selon le ch. 1 de la D du Conseil des gouverneurs du 5 mai 2008, en
 vigueur pour la Suisse depuis le 18 février 2011 (RO 2012 3619).
@@ -1594,16 +1604,13 @@ Fonds monétaire international. Statuts
 
 0.979.1
 
-conformément aux règles et règlements adoptés par le Fonds à la
-majorité de soixante-dix pour cent du nombre total de voix attribuées.
-Les règles et règlements adoptés en vertu de la présente disposition
 doivent être conformes aux dispositions des al. vii), viii) et ix)
 ci-dessous.
 iv) Le revenu des investissements peut être investi conformément aux dispositions du présent par. f). Le revenu non investi est détenu au Compte
 d’investissement ou peut être utilisé pour couvrir les dépenses afférentes à la conduite des affaires du Fonds.
 v) Le Fonds peut utiliser la monnaie d’un Etat membre détenue au Compte
 d’investissement pour se procurer les monnaies nécessaires pour couvrir les dépenses afférentes à la conduite des affaires du Fonds.
-vi)9 Le Compte d’investissement est clos en cas de liquidation du Fonds et il
+vi)14 Le Compte d’investissement est clos en cas de liquidation du Fonds et il
 peut l’être, ou le montant de l’investissement peut être réduit, antérieurement à la liquidation par une décision prise à la majorité de soixantedix pour cent du nombre total des voix attribuées.
 vii) Lorsque la clôture du Compte d’investissement résulte de la liquidation
 du Fonds, les actifs détenus à ce compte sont distribués conformément
@@ -1625,10 +1632,12 @@ de versements spécial si celui-ci n’a pas été clos, et le solde de la rédu
 Section 7: Publication de rapports
 a)
 
-9
+14
 
 Le Fonds publie un rapport annuel contenant un état vérifié de ses comptes
 et il publie, à intervalles de trois mois au plus, un état récapitulatif de ses
+opérations et transactions et de ses avoirs en droits de tirage spéciaux, en or
+et en monnaies des Etats membres.
 
 Nouvelle teneur selon le ch. 2 de la D du Conseil des gouverneurs du 5 mai 2008, en
 vigueur pour la Suisse depuis le 18 février 2011 (RO 2012 3619).
@@ -1636,12 +1645,9 @@ vigueur pour la Suisse depuis le 18 février 2011 (RO 2012 3619).
 29
 
 0.979.1
+b)
 
 Institutions de Bretton Woods
-
-opérations et transactions et de ses avoirs en droits de tirage spéciaux, en or
-et en monnaies des Etats membres.
-b)
 
 Le Fonds peut publier tous autres rapports qu’il juge utiles pour atteindre ses
 objectifs.
@@ -1649,12 +1655,14 @@ objectifs.
 Section 8: Communication des vues du Fonds aux Etats membres
 Le Fonds peut, à tout moment, faire connaître officieusement à un Etat membre ses
 vues sur toute question qui se pose à l’occasion de l’application des présents Statuts.
-Le Fonds peut, à la majorité de 70 % du nombre total des voix attribuées, décider de
-publier un rapport adressé à un Etat membre sur sa situation monétaire ou sa situation économique et leur évolution, si elles tendent directement à provoquer un grave
-déséquilibre dans la balance internationale des paiements des Etats membres. Si
-l’Etat membre n’est pas habilité à nommer un administrateur, il a le droit de se faire
-représenter conformément à la section 3, par. j), du présent article. Le Fonds ne
-publie pas de rapport qui impliquerait des changements dans la structure fondamentale de l’organisation économique des Etats membres.
+Le Fonds peut, à la majorité de soixante-dix pour cent du nombre total des voix
+attribuées, décider de publier un rapport adressé à un Etat membre sur sa situation
+monétaire ou sa situation économique et leur évolution, si elles tendent directement
+à provoquer un grave déséquilibre dans la balance internationale des paiements des
+Etats membres. L’Etat membre concerné a le droit de se faire représenter
+conformément à la section 3, par. j), du présent article. Le Fonds ne publie pas de
+rapport qui impliquerait des changements dans la structure fondamentale de
+l’organisation économique des Etats membres.15
 Art. XIII
 
 Siège et dépositaires
@@ -1675,9 +1683,10 @@ Le Fonds peut conserver ses autres avoirs, y compris l’or, auprès des déposi
 élevées et de tels autres dépositaires désignés que le Fonds peut choisir. Au
 début, la moitié au moins des avoirs du Fonds est détenue par le dépositaire
 désigné par l’Etat membre sur les territoires duquel le Fonds a son siège, et
-40 % au moins sont détenus par les dépositaires désignés par les quatre autres Etats membres visés ci-dessus. Cependant, pour tous les transferts d’or
-qu’il effectue, le Fonds tient dûment compte des frais de transport et de ses
-besoins probables. Dans des circonstances graves, le Conseil
+40 % au moins sont détenus par les dépositaires désignés par les quatre
+autres Etats membres visés ci-dessus. Cependant, pour tous les transferts
+d’or qu’il effectue, le Fonds tient dûment compte des frais de transport et de
+ses besoins probables. Dans des circonstances graves, le Conseil
 d’administration peut transférer tout ou partie des avoirs du Fonds en tout
 lieu offrant une sécurité suffisante.
 
@@ -1685,7 +1694,13 @@ Section 3: Garantie des actifs du Fonds
 Chaque Etat membre garantit tous les actifs du Fonds contre les pertes dues à la
 faillite ou à la carence du dépositaire désigné par cet Etat membre.
 
+15
+
 30
+
+Nouvelle teneur selon le ch. 7 de l’annexe II à la Résolution 66-2 du 15 déc. 2010,
+approuvée par l’Ass. féd. le 14 juin 2012, en vigueur pour la Suisse depuis le
+26 janv. 2016 (RO 2016 2069 2067).
 
 Fonds monétaire international. Statuts
 
@@ -1701,15 +1716,19 @@ transitoires prévues à la section 2 du présent article ou s’il est prêt à
 obligations visées aux sections 2, 3 et 4 de l’art. VIII. Dès qu’un Etat membre se
 prévalant des dispositions transitoires est prêt à assumer les obligations susmentionnées, il en notifie le Fonds.
 Section 2: Restrictions de change
-Nonobstant les dispositions de tout autre article des présents Statuts, les Etats membres qui ont notifié au Fonds qu’ils entendent se prévaloir des dispositions transitoires visées au présent article peuvent maintenir et adapter aux changements de circonstances les restrictions aux paiements et transferts afférents à des transactions
-internationales courantes qui étaient en vigueur à la date à laquelle ils sont devenus
-membres. Les Etats membres doivent cependant, dans leur politique de changes,
-avoir constamment égard aux buts du Fonds; dès que les conditions le permettent, ils
-doivent prendre toutes les mesures possibles pour convenir avec les autres Etats
-membres des dispositions commerciales et financières propres à faciliter les paiements internationaux et la promotion d’un système stable de taux de change. En
-particulier, les Etats membres suppriment les restrictions maintenues en vigueur en
-application de la présente section dès qu’ils s’estiment en mesure d’équilibrer, sans
-ces restrictions, leur balance des paiements, d’une manière qui n’entrave pas indûment leur accès aux ressources générales du Fonds.
+Nonobstant les dispositions de tout autre article des présents Statuts, les Etats
+membres qui ont notifié au Fonds qu’ils entendent se prévaloir des dispositions
+transitoires visées au présent article peuvent maintenir et adapter aux changements
+de circonstances les restrictions aux paiements et transferts afférents à des transactions internationales courantes qui étaient en vigueur à la date à laquelle ils sont
+devenus membres. Les Etats membres doivent cependant, dans leur politique de
+changes, avoir constamment égard aux buts du Fonds; dès que les conditions le
+permettent, ils doivent prendre toutes les mesures possibles pour convenir avec les
+autres Etats membres des dispositions commerciales et financières propres à faciliter
+les paiements internationaux et la promotion d’un système stable de taux de change.
+En particulier, les Etats membres suppriment les restrictions maintenues en vigueur
+en application de la présente section dès qu’ils s’estiment en mesure d’équilibrer,
+sans ces restrictions, leur balance des paiements, d’une manière qui n’entrave pas
+indûment leur accès aux ressources générales du Fonds.
 Section 3: Action du Fonds en matière de restrictions
 Le Fonds établit chaque année un rapport sur les restrictions de change en vigueur en
 vertu de la section 2 du présent article. Tout Etat membre qui maintient des restrictions incompatibles avec les sections 2, 3 ou 4 de l’art. VIII consulte chaque année le
@@ -1725,10 +1744,10 @@ Art. XV
 
 Droits de tirage spéciaux
 
-Section 1:10 Autorisation d’allouer des droits de tirage spéciaux
+Section 1:16 Autorisation d’allouer des droits de tirage spéciaux
 a)
 
-10
+16
 
 Afin d’ajouter, lorsque et dans la mesure où le besoin s’en fait sentir, aux
 instruments de réserve existants, le Fonds est autorisé à allouer des droits de
@@ -1794,8 +1813,9 @@ Art. XVII
 Participants et autres détenteurs de droits de tirage spéciaux
 
 Section 1: Participants
-A la qualité de participant au Département des droits de tirage spéciaux, tout membre du Fonds qui effectue auprès du Fonds le dépôt d’un instrument précisant qu’il
-souscrit, conformément à sa législation, à toutes les obligations qu’implique sa
+A la qualité de participant au Département des droits de tirage spéciaux, tout
+membre du Fonds qui effectue auprès du Fonds le dépôt d’un instrument précisant
+qu’il souscrit, conformément à sa législation, à toutes les obligations qu’implique sa
 participation au Département des droits de tirage spéciaux, et qu’il a pris toutes les
 dispositions nécessaires afin d’être en mesure d’y satisfaire, la qualité de participant
 étant acquise à la date du dépôt de l’instrument. Cependant, aucun membre
@@ -1815,7 +1835,8 @@ Le Fonds peut:
 i)
 
 agréer comme détenteurs des Etats non membres, des Etats membres qui ne
-sont pas participants, des institutions qui remplissent des fonctions de banque centrale pour plus d’un Etat membre et d’autres organismes officiels;
+sont pas participants, des institutions qui remplissent des fonctions de
+banque centrale pour plus d’un Etat membre et d’autres organismes officiels;
 
 ii)
 
@@ -1887,8 +1908,8 @@ allocations cumulatives nettes à des dates autres que celles des décisions d�
 d)
 
 Un Etat membre qui acquiert la qualité de participant dans le courant d’une
-période de base reçoit des allocations à partir du début de la prochaine période de base au cours de laquelle des allocations sont effectuées après qu’il a
-acquis la qualité de participant à moins que le Fonds ne décide que le nouveau participant commence à recevoir des allocations à partir de la première
+période de base reçoit des allocations à partir du début de la prochaine période de base au cours de laquelle des allocations sont effectuées après qu’il
+a acquis la qualité de participant à moins que le Fonds ne décide que le nouveau participant commence à recevoir des allocations à partir de la première
 allocation qui suit la date à laquelle il a acquis la qualité de participant. Si le
 Fonds décide qu’un Etat membre qui acquiert la qualité de participant au
 cours d’une période de base reçoit des allocations pour le reste de cette période, et si ce participant n’était pas membre aux dates prescrites aux par. b)
@@ -2060,15 +2081,14 @@ monnaie contre des montants spécifiés de droits de tirage spéciaux, aux fins
 des sections 2, par. a), et 4 du présent article. Pour cette désignation, il observe les principes généraux énoncés ci-après, et tels autres principes qu’il
 peut adopter de temps à autre:
 i) Un participant peut être désigné si la position de sa balance des paiements et de ses réserves brutes est suffisamment forte, ce qui n’exclut
-pas la possibilité de désigner un participant qui a une position de réser37
+pas la possibilité de désigner un participant qui a une position de ré37
 
 0.979.1
 
 Institutions de Bretton Woods
 
-ve forte, même si sa balance des paiements est modérément déficitaire.
-Ces participants sont désignés de manière à obtenir progressivement
-une répartition équilibrée entre eux des avoirs en droits de tirage spéciaux.
+serve forte, même si sa balance des paiements est modérément déficitaire. Ces participants sont désignés de manière à obtenir progressivement une répartition équilibrée entre eux des avoirs en droits de tirage
+spéciaux.
 ii) Des participants pourront être désignés en vue de favoriser la reconstitution au titre de la section 6, par. a), du présent article, de réduire les
 soldes négatifs d’avoirs en droits de tirage spéciaux ou de compenser
 l’effet d’un manquement à la règle énoncée à la section 3, par. a), du
@@ -2173,6 +2193,8 @@ Institutions de Bretton Woods
 
 Art. XXI
 
+17
+
 40
 
 Administration du Département général et du Département des droits
@@ -2188,18 +2210,16 @@ questions concernant exclusivement le Département des droits de tirage
 spéciaux, il n’est tenu compte – pour convoquer une réunion et déterminer si le quorum est atteint ou si une décision est prise à la majorité
 requise – que des demandes exprimées par des gouverneurs nommés
 par les Etats membres ayant la qualité de participants, ou de leur présence et des votes qu’ils expriment.
-ii) Pour les décisions du Conseil d’administration sur des questions
+ii)17 Pour les décisions du Conseil d’administration sur des questions
 concernant exclusivement le Département des droits de tirage spéciaux,
-seuls les administrateurs nommés ou élus par au moins un Etat membre
-ayant la qualité de participant ont le droit de voter. Chacun de ces administrateurs peut exprimer le nombre de voix attribué à l’Etat membre
-participant qui l’a nommé, ou aux Etats membres participants dont les
-votes ont contribué à son élection. Pour déterminer si le quorum est atteint ou si une décision est prise à la majorité requise, il n’est tenu
-compte que de la présence des administrateurs nommés ou élus par les
-Etats membres ayant la qualité de participants et des voix attribuées aux
-Etats membres ayant cette qualité. Aux fins de la présente disposition,
-un accord passé, en vertu de la section 3, par. i) ii) de l’art. XII par un
-Etat membre ayant la qualité de participant, habilite un administrateur
-nommé à voter et à exprimer le nombre de voix attribué à l’Etat membre.
+seuls les directeurs exécutifs élus par au moins un Etat membre ayant la
+qualité de participant ont le droit de voter. Chacun de ces directeurs
+exécutifs peut exprimer le nombre de voix attribué aux Etats membres
+participants dont les votes ont contribué à son élection. Pour déterminer
+si le quorum est atteint ou si une décision est prise à la majorité requise,
+il n’est tenu compte que de la présence des directeurs exécutifs élus par
+les Etats membres ayant la qualité de participants et des voix attribuées
+aux Etats membres ayant cette qualité.
 iii) Pour toutes questions concernant l’administration générale du Fonds, y
 compris les remboursements au titre de la section 2 de l’art. XVI, et
 pour déterminer si une question concerne les deux départements ou le
@@ -2218,22 +2238,27 @@ b)
 En dehors des privilèges et immunités accordés en vertu de l’art. IX des présents Statuts, il n’est perçu de taxe d’aucune sorte sur les droits de tirage
 spéciaux ni sur les opérations et transactions en droits de tirage spéciaux.
 
+c)
+
+Une question d’interprétation des dispositions des présents Statuts sur des
+questions concernant exclusivement le Département des droits de tirage spé-
+
+Nouvelle teneur selon le ch. 8 de l’annexe II à la Résolution 66-2 du 15 déc. 2010,
+approuvée par l’Ass. féd. le 14 juin 2012, en vigueur pour la Suisse depuis le
+26 janv. 2016 (RO 2016 2069 2067).
+
 Fonds monétaire international. Statuts
 
 0.979.1
 
-c)
-
-Une question d’interprétation des dispositions des présents Statuts sur des
-questions concernant exclusivement le Département des droits de tirage spéciaux n’est soumise au Conseil d’administration, conformément au par. a) de
-l’art. XXIX, qu’à la demande d’un participant. Dans tous les cas où le
-Conseil d’administration a rendu une décision sur une question d’interprétation concernant exclusivement le Département des droits de tirage spéciaux, seul un participant peut demander que la question soit soumise au
-Conseil des gouverneurs en vertu du par. b) de l’art. XXIX. Le Conseil des
-gouverneurs décide si un gouverneur nommé par un Etat membre n’ayant
-pas la qualité de participant a le droit de voter au Comité d’interprétation sur
-des questions concernant exclusivement le Département des droits de tirage
-spéciaux.
-
+ciaux n’est soumise au Conseil d’administration, conformément au par. a) de
+l’art. XXIX, qu’à la demande d’un participant. Dans tous les cas où le Conseil d’administration a rendu une décision sur une question d’interprétation
+concernant exclusivement le Département des droits de tirage spéciaux, seul
+un participant peut demander que la question soit soumise au Conseil des
+gouverneurs en vertu du par. b) de l’art. XXIX. Le Conseil des gouverneurs
+décide si un gouverneur nommé par un Etat membre n’ayant pas la qualité
+de participant a le droit de voter au Comité d’interprétation sur des questions
+concernant exclusivement le Département des droits de tirage spéciaux.
 d)
 
 Si un désaccord survient entre le Fonds et un participant qui a cessé sa participation au Département des droits de tirage spéciaux, ou entre le Fonds et
@@ -2255,8 +2280,7 @@ présents Statuts et avec l’objectif qui consiste à faire du droit de tirage 
 principal instrument de réserve du système monétaire international.
 Art. XXIII
 
-Suspension des opérations et transactions en droits
-de tirage spéciaux
+Suspension des opérations et transactions en droits de tirage spéciaux
 
 Section 1: Dispositions d’exception
 En cas de circonstances graves ou imprévues, de nature à compromettre les activités
@@ -2271,12 +2295,6 @@ Si le Fonds constate qu’un participant a manqué aux obligations découlant
 de la section 4 de l’art. XIX, le droit qu’a ce participant d’utiliser ses droits
 de tirage spéciaux est suspendu, à moins que le Fonds n’en décide autrement.
 
-41
-
-0.979.1
-
-Institutions de Bretton Woods
-
 b)
 
 S’il constate qu’un participant a manqué à l’une quelconque de ses autres
@@ -2284,13 +2302,20 @@ obligations relatives aux droits de tirage spéciaux, le Fonds peut suspendre le
 droit qu’a ce participant d’utiliser les droits de tirage spéciaux qu’il acquiert
 après cette suspension.
 
+41
+
+0.979.1
+
+Institutions de Bretton Woods
+
 c)
 
 Des règlements doivent être adoptés qui assureront qu’avant de prendre à
 l’encontre d’un participant l’une des mesures visées aux par. a) ou b) cidessus, le Fonds informe immédiatement celui-ci des griefs formulés contre
 lui et lui donne la possibilité d’exposer son point de vue oralement et par
 écrit. Lorsqu’il est informé des griefs formulés contre lui au titre du par a)
-ci-dessus, le participant s’abstient d’utiliser des droits de tirage spéciaux jusqu’à ce que le différend soit réglé.
+ci-dessus, le participant s’abstient d’utiliser des droits de tirage spéciaux
+jusqu’à ce que le différend soit réglé.
 
 d)
 
@@ -2329,28 +2354,28 @@ Tout participant qui se retire du Fonds est réputé mettre en même temps fin �
 sa participation au Département des droits de tirage spéciaux.
 
 Section 2: Règlement des comptes en cas de cessation de participation
-a)
 
 42
 
+a)
+
 Lorsqu’un participant met fin à sa participation au Département des droits de
 tirage spéciaux, toutes ses opérations et transactions en droits de tirage spéciaux prennent fin, à moins qu’elles ne soient autorisées en vertu d’une entente conclue, conformément au par. c) ci-après, afin de faciliter le règlement, ou que les sections 3, 5 et 6 du présent article ou l’annexe H n’en
-disposent autrement. L’intérêt et les commissions échus à la date de la cessa-
+disposent autrement. L’intérêt et les commissions échus à la date de la cessation de participation et les prélèvements fixés avant cette date, mais non encore payés, sont réglés en droits de tirage spéciaux.
+
+b)
+
+Le Fonds a l’obligation de racheter tous les droits de tirage spéciaux détenus
+par le participant qui se retire et ce participant a l’obligation de verser au
 
 Fonds monétaire international. Statuts
 
 0.979.1
 
-tion de participation et les prélèvements fixés avant cette date, mais non encore payés, sont réglés en droits de tirage spéciaux.
-b)
-
-Le Fonds a l’obligation de racheter tous les droits de tirage spéciaux détenus
-par le participant qui se retire et ce participant a l’obligation de verser au
 Fonds une somme égale à son allocation cumulative nette augmentée de tous
 autres montants échus dont il est redevable du fait de sa participation au Département des droits de tirage spéciaux. Une compensation est opérée entre
 ces obligations et le montant de droits de tirage spéciaux détenu par le participant qui se retire et que celui-ci utilise, aux fins de ladite compensation,
 pour éteindre ses obligations envers le Fonds, est annulé.
-
 c)
 
 Le règlement des comptes entre le participant qui se retire et le Fonds, portant sur toutes les obligations du participant ou du Fonds qui subsistent après
@@ -2380,6 +2405,7 @@ participant qui se retire, le rachat est effectué avec la monnaie fournie par d
 l’art. XIX. Chacun des participants désignés fournit au Fonds, à son choix, la monnaie du participant qui se retire ou une monnaie librement utilisable, et reçoit un
 montant équivalent de droits de tirage spéciaux. Cependant, avec l’autorisation du
 Fonds, un participant qui se retire peut utiliser ses droits de tirage spéciaux pour
+acquérir auprès d’un détenteur quelconque, sa propre monnaie, des monnaies librement utilisables ou tout autre avoir.
 
 43
 
@@ -2387,7 +2413,6 @@ Fonds, un participant qui se retire peut utiliser ses droits de tirage spéciaux
 
 Institutions de Bretton Woods
 
-acquérir auprès d’un détenteur quelconque, sa propre monnaie, des monnaies librement utilisables ou tout autre avoir.
 Section 6: Transactions du Compte des ressources générales
 En vue de faciliter le règlement avec le participant qui se retire, le Fonds peut décider que ce participant doit:
 i)
@@ -2440,14 +2465,13 @@ c)
 Lors de la liquidation du Département des droits de tirage spéciaux, l’intérêt
 et les commissions échus à la date de la liquidation et les prélèvements fixés
 avant cette date, mais non encore payés, sont réglés en droits de tirage spéciaux. Le Fonds est tenu de racheter tous droits de tirage spéciaux détenus
-par des détenteurs et chaque participant est tenu de verser au Fonds un montant égal à son allocation cumulative nette de droits de tirage spéciaux aug-
+par des détenteurs et chaque participant est tenu de verser au Fonds un montant égal à son allocation cumulative nette de droits de tirage spéciaux augmentée de tous autres montants dont il est redevable en raison de sa participation au Département des droits de tirage spéciaux.
 
 Fonds monétaire international. Statuts
 
-0.979.1
-
-mentée de tous autres montants dont il est redevable en raison de sa participation au Département des droits de tirage spéciaux.
 d)
+
+0.979.1
 
 La liquidation du Département des droits de tirage spéciaux est effectuée selon les modalités prévues à l’annexe I.
 
@@ -2459,15 +2483,11 @@ Section 1: Droit de retrait des Etats membres
 Tout Etat membre peut se retirer du Fonds à tout moment en lui notifiant par écrit sa
 décision, adressée au siège du Fonds. Le retrait prend effet à la date de la réception
 de la notification.
-Section 211: Retrait obligatoire
-
-11
-
+Section 218: Retrait obligatoire
 a)
 
 Si un Etat membre manque à l’une de ses obligations au titre des présents
-statuts, le Fonds peut le déclarer irrecevable à utiliser les ressources générales du Fonds. Aucune disposition de la présente section n’est réputée limiter
-la portée des dispositions de la section 5 de l’art. V, ou la section 1 de
+statuts, le Fonds peut le déclarer irrecevable à utiliser les ressources générales du Fonds. Aucune disposition de la présente section n’est réputée limiter la portée des dispositions de la section 5 de l’art. V, ou la section 1 de
 l’art. VI.
 
 b)
@@ -2493,7 +2513,21 @@ l’encontre d’un Etat membre l’une des mesures visées aux par. a, b ou c
 ci-dessus, le Fonds informera celui-ci, en temps raisonnable, des griefs formulés contre lui et lui donnera la possibilité d’exprimer son point de vue tant
 oralement que par écrit.
 
-Nouvelle teneur selon l’amendement du 28 juin 1990, en vigueur pour la Suisse depuis le
+Art. XXVII
+
+Dispositions d’exception
+
+Section 1: Suspension temporaire
+a)
+
+18
+
+Dans des circonstances graves ou imprévues, de nature à compromettre les
+activités du Fonds, le Conseil d’administration peut, à la majorité de 85 %
+du nombre total des voix attribuées, suspendre, pour un an au plus,
+l’application de toute disposition figurant dans l’énumération ci-après:
+
+Nouvelle teneur selon l’Am. du 28 juin 1990, en vigueur pour la Suisse depuis le
 11 nov. 1992 (RO 1993 2351).
 
 45
@@ -2502,21 +2536,15 @@ Nouvelle teneur selon l’amendement du 28 juin 1990, en vigueur pour la Suisse 
 
 Institutions de Bretton Woods
 
-Art. XXVII
+i)
+ii)
+iii)
+iv)
 
-Dispositions d’exception
-
-Section 1: Suspension temporaire
-a)
-
-Dans des circonstances graves ou imprévues, de nature à compromettre les
-activités du Fonds, le Conseil d’administration peut, à la majorité de 85 %
-du nombre total des voix attribuées, suspendre, pour un an au plus,
-l’application de toute disposition figurant dans l’énumération ci-après:
-i) Sections 2, 3, 7 et 8, par. a), i) et e), de l’art. V;
-ii) Section 2 de l’art. VI;
-iii) Section 1 de l’art. XI;
-iv) Par. 5 de l’annexe C.
+Sections 2, 3, 7 et 8, par. a), i) et e), de l’art. V;
+Section 2 de l’art. VI;
+Section 1 de l’art. XI;
+Par. 5 de l’annexe C.
 
 b)
 
@@ -2555,33 +2583,35 @@ c)
 La liquidation doit être effectuée selon la procédure prévue à l’annexe K.
 
 Art. XXVIII Amendements
-a)
 
 46
+
+a)
 
 Toute proposition tendant à apporter des modifications aux présents Statuts,
 qu’elle émane d’un Etat membre, d’un gouverneur ou du Conseil d’administration, est communiquée au Président du Conseil des gouverneurs qui la
 soumet au Conseil des gouverneurs. Si ledit Conseil approuve l’amendement
 proposé, le Fonds, par lettre circulaire ou télégramme, demande à tous les
-Etats membres s’ils acceptent l’amendement proposé. Quand les trois cinquièmes des Etats membres disposant de 85 % du nombre total des voix at-
-
-Fonds monétaire international. Statuts
-
-0.979.1
-
-tribuées ont accepté l’amendement proposé, le Fonds en donne acte par
+Etats membres s’ils acceptent l’amendement proposé. Quand les trois cinquièmes des Etats membres disposant de 85 % du nombre total des voix attribuées ont accepté l’amendement proposé, le Fonds en donne acte par
 communication officielle adressée à tous les Etats membres.
+
 b)
 
 Nonobstant les dispositions du par. a) ci-dessus, le consentement de tous les
 Etats membres est requis pour tout amendement modifiant:
 i) le droit de se retirer du Fonds (section 1 de l’art. XXVI);
-ii) la disposition selon laquelle la quote-part d’un Etat membre ne peut être
+
+Fonds monétaire international. Statuts
+
+0.979.1
+
+ii)
+
+la disposition selon laquelle la quote-part d’un Etat membre ne peut être
 modifiée sans son consentement (section 2, Par. d), de l’art. III); et
 iii) la disposition selon laquelle la parité de la monnaie d’un Etat membre
 ne peut être modifiée que sur la proposition de cet Etat membre (par. 6
 de l’annexe C).
-
 c)
 
 Les amendements entreront en vigueur, pour tous les Etats membres, trois
@@ -2591,19 +2621,15 @@ Art. XXIX
 
 Interprétation
 
-a)
-
-Toute question d’interprétation des dispositions des présents Statuts qui se
+a)19 Toute question d’interprétation des dispositions des présents Statuts qui se
 poserait entre un Etat membre et le Fonds ou entre des Etats membres est
 soumise au Conseil d’administration pour décision. Si la question affecte
-particulièrement un Etat membre non habilité à nommer un administrateur,
-cet Etat membre a la faculté de se faire représenter conformément à la section 3, par. j), de l’art. XII.
-
+particulièrement un Etat membre, cet Etat membre a la faculté de se faire
+représenter conformément à la section 3, par. j), de l’art. XII.
 b)
 
-Dans tous les cas où le Conseil d’administration a rendu une décision
-conformément au par. a) ci-dessus, tout Etat membre peut demander, dans
-les trois mois qui suivent la date de cette décision, que la question soit portée
+Dans tous les cas où le Conseil d’administration a rendu une décision conformément au par. a) ci-dessus, tout Etat membre peut demander, dans les
+trois mois qui suivent la date de cette décision, que la question soit portée
 devant le Conseil des gouverneurs, dont la décision est sans appel. Toute
 question portée devant le Conseil des gouverneurs est examinée par un Comité d’interprétation du Conseil des gouverneurs. Chacun des membres de
 ce Comité dispose d’une voix. Le Conseil des gouverneurs détermine la
@@ -2623,18 +2649,24 @@ Président de la Cour internationale de justice ou par telle autre autorité que
 peut prévoir un règlement adopté par le Fonds. Le surarbitre a pleins pouvoirs pour régler toutes les questions de procédure sur lesquelles les parties
 ne sont pas d’accord.
 
-47
-
-0.979.1
-
-Institutions de Bretton Woods
-
 Art. XXX
 
 Explication des termes employés
 
 Pour l’interprétation des dispositions des présents Statuts, le Fonds et ses Etats
 membres doivent se fonder sur ce qui suit:
+19
+
+Nouvelle teneur selon le ch. 9 de l’annexe II à la Résolution 66-2 du 15 déc. 2010,
+approuvée par l’Ass. féd. le 14 juin 2012, en vigueur pour la Suisse depuis le
+26 janv. 2016 (RO 2016 2069 2067).
+
+47
+
+0.979.1
+
+Institutions de Bretton Woods
+
 a)
 
 Les avoirs du Fonds en la monnaie d’un Etat membre détenus au Compte
@@ -2652,8 +2684,9 @@ Par achat dans la tranche de réserve, il faut entendre l’achat par un Etat
 membre de droits de tirage spéciaux ou de monnaie d’un autre Etat membre,
 en échange de sa propre monnaie, qui n’a pas pour effet de porter les avoirs
 du Fonds en la monnaie de cet Etat membre qui sont détenus au Compte des
-ressources générales à un montant supérieur à la quote-part de l’Etat membre. Toutefois, aux fins de cette définition, le Fonds peut exclure les achats
-et les avoirs au titre:
+ressources générales à un montant supérieur à la quote-part de l’Etat
+membre. Toutefois, aux fins de cette définition, le Fonds peut exclure les
+achats et les avoirs au titre:
 i) de politiques relatives à l’utilisation de ses ressources générales pour le
 financement compensatoire des fluctuations des exportations;
 ii) de politiques relatives à l’utilisation de ses ressources générales pour le
@@ -2677,18 +2710,14 @@ Le Fonds peut, après consultation avec les Etats membres intéressés, décider
 si certaines transactions spécifiques doivent être considérées comme des
 transactions courantes ou des transactions en capital.
 
-e)
-
 48
+
+e)
 
 Par allocation cumulative nette de droits de tirage spéciaux, il faut entendre
 l’ensemble des droits de tirage spéciaux qui ont été alloués à un participant,
 déduction faite de ceux qui ont été annulés au titre de la section 2, par. a), de
 l’art. XVIII.
-
-Fonds monétaire international. Statuts
-
-0.979.1
 
 f)
 
@@ -2696,6 +2725,10 @@ Par monnaie librement utilisable, il faut entendre la monnaie d’un Etat
 membre dont le Fonds décide qu’elle est i), en fait, largement utilisée pour
 régler des transactions internationales, et ii) couramment échangée sur les
 principaux marchés des changes.
+
+Fonds monétaire international. Statuts
+
+0.979.1
 
 g)
 
@@ -2754,14 +2787,14 @@ Au moment où le présent Accord est signé en son nom, chaque gouvernement reme
 1 % de la totalité de sa souscription en or ou en dollars des Etats-Unis afin
 de couvrir les dépenses administratives du Fonds. Le Gouvernement des
 Etats-Unis d’Amérique détient ces fonds, en dépôt, à un compte spécial et
+les transfère au Conseil des gouverneurs du Fonds lorsque la première réunion est convoquée. Si le présent Accord n’est pas entré en vigueur au
+31 décembre 1945, le Gouvernement des Etats-Unis d’Amérique doit retourner ces fonds aux gouvernements qui les ont versés.
 49
 
 0.979.1
 
 Institutions de Bretton Woods
 
-les transfère au Conseil des gouverneurs du Fonds lorsque la première réunion est convoquée. Si le présent Accord n’est pas entré en vigueur au
-31 décembre 1945, le Gouvernement des Etats-Unis d’Amérique doit retourner ces fonds aux gouvernements qui les ont versés.
 e)
 
 Le présent Accord peut être signé à Washington, au nom des gouvernements
@@ -2799,111 +2832,78 @@ section 2.
 
 Fonds monétaire international. Statuts
 
-Annexe A
+Annexe A20
 
 Quotes-parts
-(En mio. $ Etats-Unis)
+(en millions de DTS)
+Quotes-part
 
+Afghanistan
+Afrique du Sud
+Albanie
+Algérie
+Allemagne
+Angola
+Antigua-et-Barbuda
+Arabie saoudite
+Argentine
+Arménie
 Australie
+Autriche
+Azerbaïdjan
+Bahamas
+Bahreïn
+Bangladesh
+Barbade
 Belgique
+Belize
+Bénin
+Bhoutan
+Bélarus
 Bolivie
+Bosnie et Herzégovine
+Botswana
 Brésil
-Canada
-Chili
-Chine
-Colombie
-Costa Rica
-Cuba
-Danemark*
-Egypte
-El Salvador
-Equateur
-Etats-Unis
-Ethiopie
-France
-Grèce
-Guatemala
-Haïti
-Honduras
-Inde
-Irak
-*
+Brunei
+Bulgarie
+Burkina Faso
+Burundi
+20
 
-200
-225
-10
-150
-300
-50
-550
-50
-5
-50
-–
-45
-2,5
-5
-2750
-6
-450
-40
-5
-5
-2,5
-400
-8
+323.8
+3 051.2
+139.3
+1 959.3
+26 634.4
+740.1
+20.0
+9 992.6
+3 187.3
+128.8
+6 572.4
+3 932.0
+391.7
+182.4
+395.0
+1 066.6
+94.5
+6 410.7
+26.7
+123.8
+20.4
+681.5
+240.1
+265.2
+197.2
+11 042.0
+301.3
+896.3
+120.4
+154.0
 
-(En mio. $ Etats-Unis)
-
-Iran
-Islande
-Libéria
-Luxembourg
-Mexique
-Nicaragua
-Nouvelle-Zélande
-Norvège
-Panama
-Paraguay
-Pays-Bas
-Pérou
-Philippines
-Pologne
-République Dominicaine
-Royaume-Uni
-Tchécoslovaquie
-Union Sud-Africaine
-Union des républiques
-socialistes soviétiques
-Uruguay
-Venezuela
-Yougoslavie
-
-25
-1
-0,5
-10
-90
-2
-50
-50
-0,5
-2
-275
-25
-15
-125
-5
-1300
-125
-100
-1200
-15
-15
-60
-
-La quote-part du Danemark sera fixée par le Fonds après que le Gouvernement danois
-se sera déclaré prêt à signer le présent Accord, mais sans attendre sa signature.
+Nouvelle teneur selon l’annexe I à la Résolution 66-2 du 15 déc. 2010, approuvée par
+l’Ass. féd. le 14 juin 2012, en vigueur pour la Suisse depuis le 26 janv. 2016
+(RO 2016 2069 2067)
 
 51
 
@@ -2911,11 +2911,371 @@ se sera déclaré prêt à signer le présent Accord, mais sans attendre sa sign
 
 Institutions de Bretton Woods
 
+Quotes-part
+
+Cambodge
+Cameroun
+Canada
+Cap-Vert
+Chili
+Chine
+Chypre
+Colombie
+Comores
+Congo (Brazzaville)
+Congo (Kinshasa)
+Corée (Sud)
+Costa Rica
+Côte d’Ivoire
+Croatie
+Danemark
+Djibouti
+Dominique
+Egypte
+El Salvador
+Emirats arabes unis
+Equateur
+Erythrée
+Espagne
+Estonie
+Etats-Unis
+Ethiopie
+Fidji
+Finlande
+France
+Gabon
+Gambie
+Géorgie
+Ghana
+Grèce
+Grenade
+Guatemala
+Guinée
+52
+
+175.0
+276.0
+11 023.9
+23.7
+1 744.3
+30 482.9
+303.8
+2 044.5
+17.8
+1 066.0
+162.0
+8 582.7
+369.4
+650.4
+717.4
+3 439.4
+31.8
+11.5
+2 037.1
+287.2
+2 311.2
+697.7
+36.6
+9 535.5
+243.6
+82 994.2
+300.7
+98.4
+2 410.6
+20 155.1
+216.0
+62.2
+210.4
+738.0
+2 428.9
+16.4
+428.6
+214.2
+
+0.979.1
+
+Fonds monétaire international. Statuts
+
+Quotes-part
+
+Guinée-Bissau
+Guinée équatoriale
+Guyana
+Haïti
+Honduras
+Hongrie
+Inde
+Indonésie
+Irak
+Iran
+Irlande
+Islande
+Israël
+Italie
+Jamaïque
+Japon
+Jordanie
+Kazakhstan
+Kenya
+Kirghizistan
+Kiribati
+Kosovo
+Koweït
+Laos
+Lesotho
+Lettonie
+Liban
+Liberia
+Libye
+Lituanie
+Luxembourg
+Macédoine
+Madagascar
+Malaisie
+Malawi
+Maldives
+Mali
+Malte
+
+28.4
+157.5
+181.8
+163.8
+249.8
+1 940.0
+13 114.4
+4 648.4
+1 663.8
+3 567.1
+3 449.9
+321.8
+1 920.9
+15 070.0
+382.9
+30 820.5
+343.1
+1 158.4
+542.8
+177.6
+11.2
+82.6
+1 933.5
+105.8
+69.8
+332.3
+633.5
+258.4
+1 573.2
+441.6
+1 321.8
+140.3
+244.4
+3 633.8
+138.8
+21.2
+186.6
+168.3
+53
+
+0.979.1
+
+Institutions de Bretton Woods
+
+Quotes-part
+
+Maroc
+Marshall, Iles
+Maurice
+Mauritanie
+Mexique
+Micronésie
+Moldova
+Mongolie
+Monténégro
+Mozambique
+Myanmar
+Namibie
+Népal
+Nicaragua
+Niger
+Nigéria
+Norvège
+Nouvelle-Zélande
+Oman
+Ouganda
+Ouzbékistan
+Pakistan
+Palaos
+Panama
+Papouaisie-Nouvelle Guinée
+Paraguay
+Pays-Bas
+Pérou
+Philippines
+Pologne
+Portugal
+Qatar
+République centrafricaine
+République dominicaine
+République tchèque
+Roumanie
+Royaume-Uni
+Russie
+54
+
+894.4
+4.9
+142.2
+128.8
+8 912.7
+7.2
+172.5
+72.3
+60.5
+227.2
+516.8
+191.1
+156.9
+260.0
+131.6
+2 454.5
+3 754.7
+1 252.1
+544.4
+361.0
+551.2
+2 031.0
+4.9
+376.8
+263.2
+201.4
+8 736.5
+1 334.5
+2 042.9
+4 095.4
+2 060.1
+735.1
+111.4
+477.4
+2 180.2
+1 811.4
+20 155.1
+12 903.7
+
+0.979.1
+
+Fonds monétaire international. Statuts
+
+Quotes-part
+
+Rwanda
+Sainte-Lucie
+Saint-Kitts-et-Nevis
+Saint-Marin
+Saint-Vincent-et-les-Grenadines
+Salomon, Iles
+Samoa
+São Tomé-et-Príncipe
+Sénégal
+Serbie
+Seychelles
+Sierra Leone
+Singapour
+Slovaquie
+Slovénie
+Somalie
+Soudan
+Sri Lanka
+Suède
+Suisse
+Surinam
+Swaziland
+Syrie (République arabe de)
+Tadjikistan
+Tanzanie
+Tchad
+Thaïlande
+Timor Leste
+Togo
+Tonga
+Trinité-et-Tobago
+Tunisie
+Turkménistan
+Turquie
+Tuvalu
+Ukraine
+Uruguay
+Vanuatu
+
+160.2
+21.4
+12.5
+49.2
+11.7
+20.8
+16.2
+14.8
+323.6
+654.8
+22.9
+207.4
+3 891.9
+1 001.0
+586.5
+163.4
+630.2
+578.8
+4 430.0
+5 771.1
+128.9
+78.5
+1 109.8
+174.0
+397.8
+140.2
+3 211.9
+25.6
+146.8
+13.8
+469.8
+545.2
+238.6
+4 658.6
+2.5
+2 011.8
+429.1
+23.8
+55
+
+0.979.1
+
+Institutions de Bretton Woods
+
+Quotes-part
+
+Venezuela
+Vietnam
+Yémen
+Zambie
+Zimbabwe
+
+56
+
+3 722.7
+1 153.1
+487.0
+978.2
+706.8
+
+0.979.1
+
+Fonds monétaire international. Statuts
+
 Annexe B
 
 Dispositions transitoires concernant le rachat,
-le paiement de souscriptions additionnelles, l’or
-et certaines questions opérationnelles
+le paiement de souscriptions additionnelles, l’or et certaines
+questions opérationnelles
 1. Les Etats membres qui ont contracté des obligations de rachat découlant de la
 section 7, par. b), de l’art. V, antérieurement à la date du deuxième amendement aux
 présents Statuts et qui ne s’en sont pas acquittés à cette date, doivent le faire au plus
@@ -2930,8 +3290,7 @@ monnaies d’autres Etats membres spécifiées par le Fonds d’une obligation q
 équivalente à un droit de tirage spécial; le montant de monnaie qui doit être versé au
 titre du par. 2 sera déterminé sur cette base et sur la base de la valeur de la monnaie
 exprimée en droits de tirage spéciaux à la date du règlement.
-4. Les avoirs en monnaie d’un Etat membre détenus par le Fonds à la date du
-deuxième amendement aux présents Statuts en sus de 75 % de la quote-part de l’Etat
+4. Les avoirs en monnaie d’un Etat membre détenus par le Fonds à la date du deuxième amendement aux présents Statuts en sus de 75 % de la quote-part de l’Etat
 membre et qui ne sont pas soumis à l’obligation de rachat en vertu du par. 1
 ci-dessus sont rachetés conformément aux règles suivantes:
 i)
@@ -2941,8 +3300,7 @@ relative à l’utilisation des ressources générales du Fonds dans le cadre de
 
 ii)
 
-Les autres avoirs sont rachetés au plus tard quatre ans après la date du
-deuxième amendement des présents Statuts.
+Les autres avoirs sont rachetés au plus tard quatre ans après la date du deuxième amendement des présents Statuts.
 
 5. Les rachats au titre du par. 1 ci-dessus auxquels ne s’applique pas le par. 2, les
 rachats visés au par. 4 et la spécification des monnaies prévue au par. 2 ci-dessus se
@@ -2955,19 +3313,18 @@ par. a) et b) ci-après ne sont pas appliquées avant la date du deuxième amend
 aux présents Statuts, le Fonds doit
 a)
 
-52
-
 vendre, jusqu’à concurrence de 25 millions d’onces d’or fin, l’or détenu par
 lui au 31 août 1975 à ceux des Etats membres qui étaient membres à cette
-date et qui acceptent d’en acheter, en quantités proportionnelles à leurs quo-
-
-Fonds monétaire international. Statuts
+date et qui acceptent d’en acheter, en quantités proportionnelles à leurs
+57
 
 0.979.1
 
-tes-parts à la date précitée. Toute vente à un Etat membre en vertu du présent
-al. a) doit être réglée en sa monnaie à un prix équivalent, au moment de la
-vente, à un droit de tirage spécial pour 0,888 671 gramme d’or fin; et
+Institutions de Bretton Woods
+
+quotes-parts à la date précitée. Toute vente à un Etat membre en vertu du
+présent al. a) doit être réglée en sa monnaie à un prix équivalent, au moment
+de la vente, à un droit de tirage spécial pour 0,888 671 gramme d’or fin; et
 b)
 
 vendre, jusqu’à concurrence de 25 millions d’onces d’or fin, l’or détenu par
@@ -2991,12 +3348,11 @@ d’arrangements intervenus conformément à l’al. b) ci-dessus ne sont pas co
 un droit de disposition au terme des arrangements intervenus conformément à l’al. b)
 ci-dessus sont transférés au Compte de versements spécial.
 
-53
+58
+
+Fonds monétaire international. Statuts
 
 0.979.1
-
-Institutions de Bretton Woods
-
 Annexe C
 
 Parités
@@ -3017,12 +3373,10 @@ ne prend pas effet aux fins des présents Statuts si le Fonds y fait objection, 
 membre doit se conformer aux dispositions du par. 3 ci-dessus. Le Fonds ne peut pas
 soulever d’objections fondées sur les orientations sociales ou politiques de l’Etat
 membre qui propose la parité.
-5. Tout Etat membre qui établit une parité pour sa monnaie s’engage, par des mesures appropriées conformes aux présents Statuts, à veiller à ce que les taux minimum
-et maximum auxquels sa monnaie s’échange sur ses territoires, dans les transactions
-de change au comptant, contre les monnaies d’autres Etats membres qui ont établi
-une parité pour leur monnaie, ne diffèrent pas de la parité de plus de 4½ % ou de
-telle autre marge, ou telles autres marges, que le Fonds peut adopter à la majorité de
-85 % du nombre total des voix attribuées.
+5. Tout Etat membre qui établit une parité pour sa monnaie s’engage, par des mesures appropriées conformes aux présents Statuts, à veiller à ce que les taux minimum et maximum auxquels sa monnaie s’échange sur ses territoires, dans les transactions de change au comptant, contre les monnaies d’autres Etats membres qui ont
+établi une parité pour leur monnaie, ne diffèrent pas de la parité de plus de 4½ % ou
+de telle autre marge, ou telles autres marges, que le Fonds peut adopter à la majorité
+de 85 % du nombre total des voix attribuées.
 6. Un Etat membre ne doit proposer de modifier la parité de sa monnaie que pour
 corriger un déséquilibre fondamental ou en prévenir l’apparition. Une modification
 ne peut être faite que sur la proposition de l’Etat membre intéressé et après consultation avec le Fonds.
@@ -3036,11 +3390,11 @@ prend pas effet aux fins des présents Statuts si le Fonds y fait objection. Les
 la parité de sa monnaie en dépit des objections du Fonds. Le Fonds doit dissuader les
 Etats membres de maintenir une parité irréaliste.
 
-54
-
-Fonds monétaire international. Statuts
+59
 
 0.979.1
+
+Institutions de Bretton Woods
 
 8. La parité de la monnaie d’un Etat membre établie conformément aux dispositions
 des présents Statuts cesse d’exister aux fins des présents Statuts si l’Etat membre
@@ -3067,25 +3421,25 @@ la monnaie d’un Etat membre n’est pas modifiée en application de la présen
 au Fonds qu’il ne souhaite pas que la parité de sa monnaie soit modifiée par cette
 décision.
 
-55
+60
+
+Fonds monétaire international. Statuts
 
 0.979.1
-
-Institutions de Bretton Woods
-
-Annexe D
+Annexe D21
 
 Le Collège
 1. a)
 
-Chaque Etat membre qui nomme un administrateur et chaque groupe d’Etats
-membres qui charge un administrateur élu d’exprimer le nombre de voix qui
-lui est attribué nomme au Collège un conseiller, qui doit être un gouverneur,
-un ministre du gouvernement d’un Etat membre ou une personne de rang
-comparable, et peut nommer au plus sept associés. A la majorité de 85 % du
-nombre total des voix attribuées, le Conseil des gouverneurs peut changer le
-nombre des associés pouvant être nommés. Le conseiller ou associé siège
-jusqu’à la nomination de son successeur ou jusqu’à la prochaine élection ordinaire des administrateurs si celle-ci a lieu avant la nomination.
+Chaque Etat membre ou groupe d’Etats membres qui charge un directeur
+exécutif d’exprimer le nombre de voix qui lui est attribué nomme au Collège
+un conseiller, qui doit être un gouverneur, un ministre du gouvernement d’un
+Etat membre ou une personne de rang comparable, et peut nommer au plus
+sept associés. A la majorité de quatre-vingt-cinq pour cent du nombre total
+des voix attribuées, le Conseil des gouverneurs peut changer le nombre des
+associés pouvant être nommés. Le conseiller ou associé siège jusqu’à la
+nomination de son successeur ou jusqu’à la prochaine élection ordinaire des
+directeurs exécutifs si celle-ci a lieu avant la nomination.
 
 b)
 
@@ -3107,9 +3461,8 @@ conformément au par. a) de l’art. XXVIII.
 
 3. a)
 
-Le Conseil des gouverneurs peut déléguer au Collège les pouvoirs du
-Conseil des gouverneurs, à l’exception de ceux que les présents Statuts
-confèrent directement au Conseil des gouverneurs.
+Le Conseil des gouverneurs peut déléguer au Collège les pouvoirs du Conseil des gouverneurs, à l’exception de ceux que les présents Statuts confèrent
+directement au Conseil des gouverneurs.
 
 b)
 
@@ -3129,11 +3482,17 @@ décision prise par ce dernier; le Conseil d’administration ne peut prendre,
 gouverneurs, de décision incompatible avec une décision prise par celui-ci
 ou par le Collège.
 
-56
+21
 
-Fonds monétaire international. Statuts
+Mise à jour par l’Am. du 28 juin 1990 (RO 1993 2351) et les ch. 10 à 12 de l’annexe II à
+la Résolution 66-2 du 15 déc. 2010, approuvée par l’Ass. féd. le 14 juin 2012, en vigueur
+pour la Suisse depuis le 26 janv. 2016 (RO 2016 2069 2067).
+
+61
 
 0.979.1
+
+Institutions de Bretton Woods
 
 4. Le Collège doit choisir son président parmi les conseillers, adopter les règlements
 qu’il juge nécessaires ou appropriés pour remplir ses fonctions et déterminer tous
@@ -3169,38 +3528,45 @@ du Collège.
 
 e)
 
-Aux fins du par. b) qui précède et du par. b) de la section 3 ci-dessus, un accord passé en vertu de la section 3, par. i) ii) de l’art. XII, par un Etat membre, ou par un Etat membre ayant la qualité de participant, habilite un
-conseiller à voter et à exprimer le nombre de voix attribué à l’Etat membre.
+Lorsqu’un directeur exécutif est habilité à exprimer les voix attribuées à un
+Etat membre en vertu de la section 3 i) iii) de l’art. XII, le conseiller nommé
+par le groupe dont les membres ont élu le directeur exécutif sera habilité à
+voter et à exprimer les voix attribuées à cet Etat membre. L’Etat membre
+sera réputé avoir participé à la nomination du conseiller habilité à voter et à
+exprimer les voix attribuées à cet Etat membre.
 
-f)12 Lorsqu’un administrateur est habilité à exprimer les voix attribuées à un Etat
-membre en vertu de la section 3 i) v) de l’art. XII, le conseiller nommé par le
-groupe dont les membres ont élu l’administrateur sera habilité à voter et à
-exprimer les voix attribuées à cet Etat membre. L’Etat membre sera réputé
-avoir participé à la nomination du conseiller habilité à voter et à exprimer les
-voix attribuées à cet Etat membre.
 6. La première phrase de la section 2, par. a), de l’art. XII est réputée contenir une
 référence au Collège.
 
-12
-
-Introduite par l’amendement du 28 juin 1990, en vigueur pour la Suisse depuis le
-11 nov. 1992 (RO 1993 2351).
-
-57
+62
 
 0.979.1
 
-Institutions de Bretton Woods
+Fonds monétaire international. Statuts
 
-Annexe E
+Annexe E22
 
-Election des administrateurs
-1. Les administrateurs électifs sont élus par les suffrages des gouverneurs admis à
-voter.
+Dispositions provisoires relatives aux directeurs exécutifs
+1. Dès l’entrée en vigueur de la présente annexe:
+a)
+
+Tout directeur exécutif nommé conformément aux anciennes dispositions de
+la section 3, par. b) i), ou de la section 3, par. c), de l’art. XII et exerçant ses
+fonctions immédiatement avant l’entrée en vigueur de la présente annexe, est
+réputé avoir été élu par l’Etat membre l’ayant nommé; et
+
+b)
+
+Tout directeur exécutif qui exprime le nombre de voix d’un Etat membre
+conformément aux anciennes dispositions de la section 3, par. i) ii), de
+l’art. XII immédiatement avant l’entrée en vigueur de la présente annexe, est
+réputé avoir été élu par cet Etat membre.
+
 2. Lors de l’élection des administrateurs électifs, chacun des gouverneurs admis à
-voter donne à une seule personne toutes les voix dont il dispose en vertu de la section 5, par. a), de l’art. XII. Les quinze candidats qui recueillent le plus grand nombre de voix sont élus administrateurs, sous réserve que nul ne peut être réputé élu s’il
-n’a pas obtenu au moins 4 % des voix susceptibles d’être exprimées (voix comptant
-pour l’élection).
+voter donne à une seule personne toutes les voix dont il dispose en vertu de la section 5, par. a), de l’art. XII. Les quinze candidats qui recueillent le plus grand
+nombre de voix sont élus administrateurs, sous réserve que nul ne peut être réputé
+élu s’il n’a pas obtenu au moins 4 % des voix susceptibles d’être exprimées (voix
+comptant pour l’élection).
 3. S’il n’y a pas quinze élus au premier tour de scrutin, il sera procédé à un second
 tour, dans lequel seuls prendront part au vote a) les gouverneurs qui ont voté au
 premier tour pour une personne qui n’a pas été élue et b) les gouverneurs dont les
@@ -3220,10 +3586,21 @@ voix même si le total des voix exprimées en faveur de cet élu se trouve, de c
 dépasser 9 %.
 6. Si, après le second tour, quinze candidats ne sont pas élus, il est procédé, dans les
 mêmes conditions, à des scrutins supplémentaires jusqu’à ce que quinze candidats
-soient élus, sous réserve qu’après l’élection de quatorze administrateurs, le quinzième peut être valablement élu à la majorité simple des voix restantes et sera considéré
-comme élu à la totalité desdites voix.
+soient élus, sous réserve qu’après l’élection de quatorze administrateurs, le quin22
 
-58
+Mise à jour par le ch. 13 de l’annexe II à la Résolution 66-2 du 15 déc. 2010, approuvée
+par l’Ass. féd. le 14 juin 2012, en vigueur pour la Suisse depuis le 26 janv. 2016
+(RO 2016 2069 2067).
+
+63
+
+0.979.1
+
+Institutions de Bretton Woods
+
+zième peut être valablement élu à la majorité simple des voix restantes et sera considéré comme élu à la totalité desdites voix.
+
+64
 
 Fonds monétaire international. Statuts
 
@@ -3246,7 +3623,7 @@ i) pour des montants proportionnels à leurs avoirs officiels en or et en
 devises lorsque les rapports visés au par. a) ci-dessus sont égaux; et
 ii) de manière à réduire progressivement la différence entre les rapports visés au par. a) ci-dessus qui sont faibles et ceux qui sont élevés.
 
-59
+65
 
 0.979.1
 
@@ -3296,7 +3673,7 @@ qu’ils parviennent peu à peu à un équilibre entre leurs avoirs en droits de
 Fonds de déterminer s’il y a lieu d’appliquer la suspension prévue à la section 2,
 par. b), de l’art. XXIII.
 
-60
+66
 
 Fonds monétaire international. Statuts
 
@@ -3334,7 +3711,7 @@ l’art. XXV dans les six mois qui suivent la date à laquelle un participant a 
 sa participation, le règlement des comptes entre le Fonds et le gouvernement du
 participant est effectué conformément aux dispositions de l’art. XXV et de l’annexe I.
 
-61
+67
 
 0.979.1
 
@@ -3363,7 +3740,7 @@ l’annexe K, le Fonds déduit les droits de tirage spéciaux distribués en app
 leurs détenteurs les droits de tirage spéciaux suivant les modalités et dans l’ordre
 ci-après:
 
-62
+68
 
 a)
 
@@ -3376,18 +3753,19 @@ Les droits de tirage spéciaux dont les détenteurs n’ont pas la qualité de p
 
 c)
 
-Le Fonds détermine le rapport des droits de tirage spéciaux que détient chaque participant à son allocation cumulative nette. Le Fonds rachète d’abord
-les droits de tirage spéciaux des participants pour lesquels le rapport est le
-plus élevé, jusqu’à ce que ce rapport soit ramené au niveau de celui qui vient
-au second rang; le Fonds rachète alors les droits de tirage spéciaux détenus
-par ces participants, proportionnellement à leur allocation cumulative nette,
-jusqu’à ce que ce rapport soit ramené au niveau de celui qui vient au troi-
+Le Fonds détermine le rapport des droits de tirage spéciaux que détient
+chaque participant à son allocation cumulative nette. Le Fonds rachète
+d’abord les droits de tirage spéciaux des participants pour lesquels le rapport
+est le plus élevé, jusqu’à ce que ce rapport soit ramené au niveau de celui qui
+vient au second rang; le Fonds rachète alors les droits de tirage spéciaux détenus par ces participants, proportionnellement à leur allocation cumulative
+nette, jusqu’à ce que ce rapport soit ramené au niveau de celui qui vient au
 
 Fonds monétaire international. Statuts
 
 0.979.1
 
-sième rang, ce processus se poursuivant jusqu’à épuisement du montant disponible pour des rachats.
+troisième rang, ce processus se poursuivant jusqu’à épuisement du montant
+disponible pour des rachats.
 4. Tout montant qu’un participant est fondé à recevoir au titre d’un rachat en vertu
 du par. 3 ci-dessus vient en déduction de tout montant dont il est redevable au titre
 du par. 1 ci-dessus.
@@ -3422,7 +3800,7 @@ entre la valeur attribuée à cette monnaie par le Fonds au moment où il l’a 
 au titre de la présente annexe et la valeur qu’en obtiennent ces participants lorsqu’ils
 l’utilisent.
 
-63
+69
 
 0.979.1
 
@@ -3465,7 +3843,7 @@ d’une manière ordonnée, le montant de monnaie qui aurait dû être racheté.
 de l’organisation doit l’acheter au Fonds, pour autant que l’acheteur soit habilité à
 user des ressources générales du Fonds et que cette monnaie soit disponible aux
 termes du par. 4 ci-dessus.
-64
+70
 
 Fonds monétaire international. Statuts
 
@@ -3498,7 +3876,7 @@ dans les six mois qui suivent la date du retrait de l’Etat membre, les comptes
 Fonds et cet Etat membre sont réglés conformément aux dispositions de la section 2
 de l’art. XXVII et de l’annexe K.
 
-65
+71
 
 0.979.1
 
@@ -3532,7 +3910,7 @@ i)
 
 ii)
 
-66
+72
 
 Le Fonds calcule la valeur de l’or qu’il détenait au 31 août 1975 et
 détient encore à la date de la décision de liquidation, conformément au
@@ -3594,8 +3972,9 @@ racheté l’est en échange de la monnaie de l’Etat membre auquel il avait é
 7. Chacun des Etats membres dont la monnaie a été distribuée à d’autres Etats
 membres en vertu du par. 6 ci-dessus devra la racheter dans la monnaie de l’Etat
 membre qui demande le rachat, ou de toute autre manière dont ils seront convenus.
-A moins que les Etats membres intéressés n’en conviennent autrement, l’Etat membre qui a l’obligation de racheter sa monnaie doit le faire dans les cinq années qui
-suivent la répartition, mais il n’est pas tenu de racheter en un semestre plus d’un
+A moins que les Etats membres intéressés n’en conviennent autrement, l’Etat
+membre qui a l’obligation de racheter sa monnaie doit le faire dans les cinq années
+qui suivent la répartition, mais il n’est pas tenu de racheter en un semestre plus d’un
 dixième du montant attribué à chacun des autres Etats membres. Si l’Etat membre
 manque à cette obligation, le montant qui aurait dû être racheté peut être liquidé
 d’une manière ordonnée sur tout marché.
@@ -3612,13 +3991,13 @@ des prix du marché.
 10. Aux fins de la présente annexe, les quotes-parts sont réputées avoir été augmentées dans toute la mesure où elles pouvaient l’être conformément aux dispositions de
 la section 2, par. b), de l’art. III des présents Statuts.
 
-67
+73
 
 0.979.1
 
 Institutions de Bretton Woods
 
-Annexe L13
+Annexe L23
 
 Suspension des droits de vote
 En cas de suspension des droits de vote d’un Etat membre en vertu de la section 2b
@@ -3635,8 +4014,8 @@ tirage spéciaux;
 b)
 
 Nommer un gouverneur ou un gouverneur suppléant, nommer un conseiller
-ou un conseiller suppléant, ou bien participer à leur nomination, nommer un
-administrateur, en élire un ou participer à son élection.
+ou un conseiller suppléant, ou participer à leur nomination, élire un directeur
+exécutif, ou participer à son élection..
 
 2. Les voix attribuées à l’Etat membre ne peuvent être exprimées dans aucun organe
 du Fonds. Elles ne sont pas prises en compte dans le calcul du nombre total des voix
@@ -3660,23 +4039,27 @@ b)
 Le conseiller et le conseiller suppléant nommés par l’Etat membre, ou à la
 nomination desquels l’Etat a participé, cessent d’exercer leurs fonctions,
 sous réserve que, si ce conseiller était habilité à exprimer le nombre des voix
-attribuées à d’autres Etats membres dont les droits de vote n’ont pas été suspendus, un autre conseiller et un autre suppléant seront nommés par ces autres Etats membres conformément à l’annexe D, et, en attendant cette nomination, le conseiller et son suppléant resteront en fonction, mais seulement
+attribuées à d’autres Etats membres dont les droits de vote n’ont pas été suspendus, un autre conseiller et un autre suppléant seront nommés par ces
+autres Etats membres conformément à l’annexe D, et, en attendant cette nomination, le conseiller et son suppléant resteront en fonction, mais seulement
 pendant une période de trente jours au maximum à compter de la date de la
 suspension.
 
 c)
 
-L’administrateur nommé ou élu par l’Etat membre, ou à l’élection duquel
-l’Etat membre a participé, cesse d’exercer ses fonctions, sauf si cet administrateur était habilité à exprimer le nombre de voix attribuées à d’autres Etats
-membres dont les droits de vote n’ont pas été suspendus. Dans ce dernier cas:
+Le Directeur exécutif élu par l’Etat membre, ou à la nomination duquel
+l’Etat a participé, cesse d’exercer ses fonctions, sous réserve que le Directeur
+exécutif ait été habilité à exprimer le nombre de voix attribués à d’autres
+Etats membres dont les droit de vote n’ont pas été suspendus. Dans ce
+dernier cas s’ensuit les dispositions suivantes:
 
-13
+23
 
-68
+74
 
-Introduite par l’amendement du 28 juin 1990 (RO 1993 2351). Mise à jour selon le ch. 3
-de la D du Conseil des gouverneurs du 28 avril 2008, en vigueur pour la Suisse depuis le
-3 mars 2011 (RO 2012 3619).
+Introduite par l’Am. du 28 juin 1990 (RO 1993 2351). Mise à jour selon le ch. 3 de la D
+du Conseil des gouverneurs du 28 avril 2008 (RO 2012 3619) et le ch. 14 et 15 de
+l’annexe II à la Résolution 66-2 du 15 déc. 2010, approuvée par l’Ass. féd. le
+14 juin 2012, en vigueur pour la Suisse depuis le 26 janv. 2016 (RO 2016 2069 2067).
 
 Fonds monétaire international. Statuts
 
@@ -3686,12 +4069,11 @@ ii)
 
 0.979.1
 
-S’il reste plus de quatre-vingt-dix jours avant la prochaine élection ordinaire d’administrateurs, un autre administrateur sera élu, à la majorité
+s’il reste plus de quatre-vingt-dix jours avant la prochaine élection ordinaire d’administrateurs, un autre administrateur sera élu, à la majorité
 des voix exprimées, par ces autres Etats membres pour la période restant à courir; en attendant cette élection, l’administrateur nommé ou élu
 restera en fonctions, mais seulement pendant une période de trente jours
 au maximum à compter de la date de la suspension;
-S’il reste moins de quatre-vingt-dix jours avant la prochaine élection
-ordinaire d’administrateurs, l’administrateur nommé ou élu continuera à
+s’il reste moins de quatre-vingt-dix jours avant la prochaine élection ordinaire d’administrateurs, l’administrateur nommé ou élu continuera à
 exercer ses fonctions pendant la période restant à courir.
 
 4. L’Etat membre est habilité à déléguer un représentant pour assister à toute
@@ -3700,16 +4082,16 @@ lorsque ces réunions sont consacrées à l’examen d’une demande faite par l
 membre ou d’une question qui le concerne particulièrement, mais non aux réunions
 des comités de ces organes, lorsque ces questions y sont examinées.
 
-69
+75
 
 0.979.1
 
 Institutions de Bretton Woods
 
-Annexe M14
+Annexe M24
 
-Allocation spéciale de droits de tirage spéciaux
-à caractère exceptionnel
+Allocation spéciale de droits de tirage spéciaux à
+caractère exceptionnel
 1. Sous réserve du paragraphe 4 ci-dessous, tout Etat membre qui, au 19 septembre
 1997, participe au Département des droits de tirage spéciaux, recevra, le trentième
 jour suivant la date d’entrée en vigueur du quatrième amendement aux présents
@@ -3742,14 +4124,15 @@ ci-dessus des participants visés à l’al. c) ci-dessous et, d’autre part, l
 total des quotes-parts de ces participants à la date à laquelle l’Etat
 membre devient participant au Département des droits de tirage spéciaux;
 ii) deuxièmement, en multipliant le produit obtenu au sous-al. i) ci-dessus
-par le ratio entre, d’une part, la somme des allocations cumulatives nettes de droits de tirage spéciaux qu’ont reçues, en vertu de l’art. XVIII,
-les participants visés à l’al. c) ci-dessous à la date à laquelle l’Etat
-membre devient participant au Département des droits de tirage spéciaux, et les allocations qu’ont reçues ces participants en vertu du par.
-1, ci-dessus, et, d’autre part, la somme des allocations cumulatives net-
+par le ratio entre, d’une part, la somme des allocations cumulatives
+nettes de droits de tirage spéciaux qu’ont reçues, en vertu de
+l’art. XVIII, les participants visés à l’al. c) ci-dessous à la date à laquelle l’Etat membre devient participant au Département des droits de
+tirage spéciaux, et les allocations qu’ont reçues ces participants en vertu
+du par. 1, ci-dessus, et, d’autre part, la somme des allocations cumula-
 
-14
+24
 
-70
+76
 
 Introduite par le ch. 2 de la D du Conseil des gouverneurs du 23 sept. 1997, en vigueur
 pour la Suisse depuis le 10 août 2009 (RO 2012 3619).
@@ -3758,9 +4141,9 @@ Fonds monétaire international. Statuts
 
 0.979.1
 
-tes de droits de tirage spéciaux qu’ont reçues, en vertu de l’art. XVIII,
-ces participants au 19 septembre 1997, et les allocations qu’ont reçues
-ces participants en vertu du par. 1.
+tives nettes de droits de tirage spéciaux qu’ont reçues, en vertu de
+l’art. XVIII, ces participants au 19 septembre 1997, et les allocations
+qu’ont reçues ces participants en vertu du par. 1.
 c)
 
 Aux fins des ajustements à effectuer en application de l’al. b) ci-dessus, les
@@ -3774,8 +4157,7 @@ ii) qui ont reçu toutes les allocations faites par le Fonds après le 19 septem
 
 Sous réserve du paragraphe 4 ci-dessous, si la République fédérale de Yougoslavie (Serbie/Monténégro) succède en qualité de membre du Fonds et de
 participant au Département des droits de tirage spéciaux à l’ancienne République fédérative socialiste de Yougoslavie conformément aux modalités et
-conditions énoncées dans la décision no 10237-(92/150), adoptée par le
-Conseil d’administration le 14 décembre 1992, elle recevra une allocation de
+conditions énoncées dans la décision no 10237-(92/150), adoptée par le Conseil d’administration le 14 décembre 1992, elle recevra une allocation de
 droits de tirage spéciaux, dont le montant sera calculé conformément à
 l’al. b) ci-dessous le trentième jour suivant la plus tardive des deux dates
 suivantes:
@@ -3806,11 +4188,11 @@ un compte bloqué au Département des droits de tirage spéciaux et ils sont
 mis à la disposition du participant une fois réglée l’intégralité de ses impayés
 au titre d’obligations envers le Fonds.
 
-71
+77
 
 0.979.1
 
-72
+78
 
 Institutions de Bretton Woods
 
@@ -3827,24 +4209,196 @@ spéciaux ou lorsqu’il est décidé de liquider le Département des droits de 
 c)
 
 Aux fins de ce paragraphe, les impayés au titre d’obligations envers le Fonds
-sont les impayés au titre de rachats et commissions au Compte des ressources générales, au titre du principal et des intérêts sur les prêts du Compte de
-versements spécial, au titre de commissions et prélèvements au Département
-des droits de tirage spéciaux et au titre d’engagements envers le Fonds en sa
-qualité de fiduciaire.
+sont les impayés au titre de rachats et commissions au Compte des ressources générales, au titre du principal et des intérêts sur les prêts du Compte
+de versements spécial, au titre de commissions et prélèvements au Département des droits de tirage spéciaux et au titre d’engagements envers le Fonds
+en sa qualité de fiduciaire.
 
 d)
 
 Sous réserve des dispositions du présent paragraphe, le principe de la séparation du Département général et du Département des droits de tirage spéciaux
 sera maintenu, de même que sera préservé le caractère d’actif de réserve inconditionnel des droits de tirage spéciaux.
 
+Fonds monétaire international. Statuts
+
 0.979.1
+
+Résolution 66-2 du 15 décembre 2010
+sur les quotes-parts et la réforme du Conseil d’administration25
+
+Considérant que le Conseil d’administration a transmis au Conseil des gouverneurs
+un rapport intitulé «Fourteenth General Review of Quotas and Reform of the
+Executive Board: Report of the Executive Board to the Board of Governors», cidessous appelé «le rapport», et
+considérant que le Comité monétaire et financier international a invité le Conseil
+d’administration, dans son plan de mesures publié en avril 2009, à avancer de deux
+ans, à janvier 2011, le délai pour la conclusion de la 14e révision générale des
+quotes-parts, et
+considérant que le Conseil d’administration a recommandé une augmentation des
+quotes-parts des Etats membres du FMI, dans le cadre de la 14e révision générale
+des quotes-parts, et
+considérant que le Conseil d’administration a recommandé un amendement des
+Statuts visant à ce que le Conseil d’administration soit composé uniquement des
+directeurs exécutifs élus, et
+considérant la recommandation du Conseil d’administration de conférer aux directeurs exécutifs élus par sept Etats membres ou plus, au terme de la première élection
+ordinaire suivant l’entrée en vigueur de l’amendement des Statuts tel qu’adopté par
+le Conseil des Gouverneurs sous la résolution 63-2, le droit de désigner un second
+directeur exécutif suppléant, et
+considérant que le Président du Conseil des gouverneurs a demandé au Secrétaire du
+FMI de présenter la proposition du Conseil d’administration au Conseil des
+gouverneurs, et
+considérant que le Secrétaire du FMI a transmis au Conseil des gouverneurs le
+rapport du Conseil d’administration contenant la proposition, et
+considérant que le Conseil d’administration a demandé au Conseil des gouverneurs
+de voter sur la résolution visée ci-dessous sans réunion, conformément à la section
+13 de la réglementation générale du Fonds,
+ayant pris connaissance des recommandations et du rapport susmentionné du
+Conseil d’administration, le Conseil des gouverneurs décide en conséquence que:
+
+25
+
+RO 2016 2069
+
+79
+
+0.979.1
+
+Institutions de Bretton Woods
+
+Augmentation des quotes-parts des Etats membres
+1. Le Fonds monétaire international propose que conformément aux dispositions de
+la présente résolution, les quotes-parts des Etats membres soient portées aux
+montants figurant à côté de leur nom à l’annexe I de cette résolution.
+2. Une augmentation de la quote-part d’un Etat membre telle qu’elle est proposée
+par cette résolution ne pourra prendre effet qu’au moment où il aura notifié son
+consentement au Fonds, au plus tard à la date prévue au par. 4, et où il aura payé la
+totalité de l’accroissement de sa quote-part, dans le délai prévu au par. 5, étant
+entendu qu’aucun Etat membre ne devant des arriérés au titre de rachats, de frais ou
+d’engagement dans le Compte des ressources générales ne peut consentir à une
+augmentation de sa quote-part, ou payer cet accroissement, que lorsqu’il se sera
+acquitté de toutes ces obligations.
+3. Aucune augmentation de quote-part prévue dans la présente résolution ne prendra
+effet avant la date à laquelle:
+(i)
+
+le Conseil d’administration aura constaté que les membres dont les quotesparts représentent au moins 70 pour cent du total des quotes-parts au
+5 novembre 2010 ont consenti à l’augmentation de leur quote-part;
+
+(ii) l’amendement des Statuts visé à l’annexe II de la présente résolution est
+entré en vigueur, et
+(iii) l’amendement des statuts, tel qu’adopté par le Conseil des Gouverneurs sous
+la résolution 63-2, est entré en vigueur.
+Chaque Etat membre fera de son mieux pour achever ce processus d’ici l’Assemblée
+annuelle de 2012. Le Conseil d’administration est chargé de vérifier, à intervalles de
+trois mois, les progrès accomplis dans ce sens.
+4. Les notifications visées au par. 2 ci-dessus seront effectuées par un représentant
+dûment autorisé de l’Etat membre et devront parvenir au Fonds au plus tard le
+31 décembre 2011 à 18 heures, heure de Washington, étant entendu que le Conseil
+d’administration peut prolonger ce délai s’il l’estime nécessaire.
+5. Chaque Etat membre paiera au Fonds l’augmentation de sa quote-part dans les
+30 jours à compter de la plus éloignée des dates ci-après: a) la date à laquelle il aura
+notifié au Fonds son consentement, ou b) la date prévue au par. 3 ci-dessus, étant
+entendu le Conseil d’administration peut prolonger ce délai s’il l’estime nécessaire.
+6. Dans sa décision de prolongation du délai de consentement à une augmentation
+de quote-part ou de paiement de cet accroissement, le Conseil d’administration
+tiendra particulièrement compte de la situation des membres qui pourraient encore
+souhaiter consentir à une augmentation de leur quote-part ou payer cet accroissement, y compris les membres présentant des arriérés persistants au Compte des
+ressources générales, qu’il s’agisse d’impayés au titre de rachats, de frais ou
+d’engagements au Compte des ressources générales, et qui, selon lui, collaborent
+avec le Fonds en vue du règlement de ces obligations.
+7. Le délai de consentement pour les membres n’ayant pas encore consenti à
+l’augmentation de leur quote-part prévue par la 11e révision générale des quotes-
+
+80
 
 Fonds monétaire international. Statuts
 
-Champ d’application le 20 juin 201415
+0.979.1
+
+parts et par la résolution 63-2 du Conseil des gouverneurs s’étendra jusqu’à la date
+prévue pour de telles augmentations au par. 4 ci-dessus.
+8. Chaque Etat membre devra payer 25 pour cent de l’augmentation en droits de
+tirage spéciaux, en monnaies d’autre Etats membres spécifiés avec leur assentiment
+par le Fonds ou en toute combinaison de droits de tirage spéciaux et de ces
+monnaies. L’Etat membre devra payer le solde de l’augmentation dans sa propre
+monnaie.
+Formule de calcul des quotes-parts et 15e révision générale des quotes-parts
+9. Le Conseil d’administration est prié d’achever d’ici janvier 2013 un examen
+détaillé de la formule actuelle de calcul des quotes-parts.
+10. Le Conseil d’administration est prié de présenter un calendrier pour l’achèvement d’ici janvier 2014 de la 15e révision générale des quotes-parts. Il est entendu
+que tout réalignement aura pour résultat une augmentation des quotes-parts relatives
+des pays dynamiques correspondant à leur position relative dans l’économie
+mondiale et donc, probablement, de celles des pays émergents et en développement
+en tant que groupe. Des mesures seront prises aussi pour préserver la participation et
+la représentation des Etats membres les plus pauvres.
+Amendement des Nouveaux accords d’emprunt (NAE)
+11. A la lumière des augmentations de quotes-parts proposées au titre de la
+14e révision générale des quotes-parts, le Conseil d’administration et les participants
+aux Nouveaux accords d’emprunt (NAE) sont invités à procéder jusqu’à novembre
+2011 à une révision des Nouveaux accords d’emprunt avec une réduction
+correspondante du volume des moyens des NAE, les parts relatives étant préservées;
+cette révision entrera en vigueur lorsque les conditions exposées au par. 3 de cette
+résolution seront remplies et que les paiements de quotes-parts auront été effectués à
+concurrence de la participation minimale visée au par. 3(i) de cette résolution.
+Amendement des Statuts du Fonds monétaire international sur la réforme du
+Conseil d’administration (réforme de la gouvernance)
+12. La modification proposée des statuts du Fonds monétaire international, jointe à
+l’annexe 2 de la présente résolution (Proposition d’amendement sur la réforme du
+Conseil d’administration) est approuvée.
+13. Le Secrétaire est invité à demander à tous les Etats membres du Fonds, par le
+biais d’un courrier ou d’un télégramme ou de tout moyen de communication rapide,
+si, conformément aux dispositions de l’art. XXVIII des Statuts, ils acceptent le
+projet d’amendement sur la réforme du Conseil d’administration.
+14. Le message qui sera envoyé à tous les Etats membres, conformément au par. 13
+de la présente résolution, précisera que le projet de réforme de la gouvernance
+s’appliquera à tous les Etats membres à la date à laquelle le Fonds déclarera, par le
+biais d’une communication officielle à tous les Etats membres, que trois cinquièmes
+des Etats membres possédant quatre-vingt cinq pour cent du droit de vote total, ont
+accepté le projet de réforme du Conseil d’administration.
+
+81
+
+0.979.1
+
+Institutions de Bretton Woods
+
+Deuxième directeur exécutif suppléant
+15. Au terme de la première élection ordinaire suivant l’entrée en vigueur de
+l’amendement des Statuts tel qu’adopté par le Conseil des gouverneurs sous la
+résolution 63-2, un directeur exécutif élu par sept Etats membres au moins sera
+habilité à nommer un deuxième directeur exécutif suppléant.
+16. Afin de pouvoir nommer deux directeurs exécutifs suppléants, un directeur
+exécutif doit, dans une communication adressée au Secrétaire du Fonds: (i) désigner
+le suppléant qui remplacera le directeur exécutif en son absence, les deux suppléants
+étant présents, et (ii) désigner le suppléant qui exercera les compétences du directeur
+exécutif conformément à l’art. XII, section 3 f). Un directeur exécutif peut toujours
+modifier ces désignations via une communication adressée au Secrétaire du Fonds.
+Taille et composition du Conseil d’administration
+17. Le Conseil des gouverneurs prend note: (i) de l’engagement à réduire de deux
+sièges la représentation des pays européens avancés au Conseil d’administration au
+plus tard au moment de la première élection ordinaire après le respect des conditions
+fixées au par. 3 de la présente résolution, afin de parvenir à une meilleure représentation des pays émergents et des pays en développement; et (ii) de l’engagement des
+membres du Fonds à maintenir le nombre des directeurs exécutifs à 24 et à examiner
+la composition du Conseil d’administration tous les huit ans, à partir du moment où
+les conditions fixées au par. 3 de la présente résolution seront respectées.
+
+82
+
+Fonds monétaire international. Statuts
+
+0.979.1
+Annexes I et II26
+
+26 Les mod. peuvent être consultées au RO 2016 2069.
+
+83
+
+0.979.1
+
+Institutions de Bretton Woods
+
+Champ d’application le 20 juin 201427
 Etats parties
 
-Acceptation16
+Acceptation28
 Déclaration de
 succession (S)
 
@@ -3928,8 +4482,10 @@ Colombie
 21 décembre
 27 décembre
 
-15
-16
+27
+28
+
+84
 
 Entrée en vigueur
 
@@ -4057,15 +4613,13 @@ RO 1992 2641, 2005 2109, 2011 1737, 2014 2459. Une version du champ d’applicat
 mise à jour est publiée sur le site web du DFAE (www.dfae.admin.ch/traites).
 La date de l’acceptation est aussi la date de la signature.
 
-73
-
 0.979.1
 
-Institutions de Bretton Woods
+Fonds monétaire international. Statuts
 
 Etats parties
 
-Acceptation16
+Acceptation28
 Déclaration de
 succession (S)
 
@@ -4159,8 +4713,6 @@ Israël
 27 décembre
 12 juillet
 
-74
-
 Entrée en vigueur
 
 1976
@@ -4297,14 +4849,15 @@ Entrée en vigueur
 1957
 1945
 1954
+85
 
 0.979.1
 
-Fonds monétaire international. Statuts
+Institutions de Bretton Woods
 
 Etats parties
 
-Acceptation16
+Acceptation28
 Déclaration de
 succession (S)
 
@@ -4398,6 +4951,8 @@ Ouganda
 23 décembre
 27 septembre
 
+86
+
 Entrée en vigueur
 
 1947
@@ -4534,15 +5089,14 @@ Entrée en vigueur
 1961
 1971
 1963
-75
 
 0.979.1
 
-Institutions de Bretton Woods
+Fonds monétaire international. Statuts
 
 Etats parties
 
-Acceptation16
+Acceptation28
 Déclaration de
 succession (S)
 
@@ -4635,8 +5189,6 @@ Tanzanie
 10 avril
 27 avril
 10 septembre
-
-76
 
 Entrée en vigueur
 
@@ -4774,14 +5326,15 @@ Entrée en vigueur
 1947
 1993
 1962
+87
 
 0.979.1
 
-Fonds monétaire international. Statuts
+Institutions de Bretton Woods
 
 Etats parties
 
-Acceptation16
+Acceptation28
 Déclaration de
 succession (S)
 
@@ -4822,6 +5375,8 @@ Zimbabwe
 29 septembre
 23 septembre
 29 septembre
+
+88
 
 Entrée en vigueur
 
@@ -4881,11 +5436,3 @@ Entrée en vigueur
 1969
 1965
 1980
-
-77
-
-0.979.1
-
-78
-
-Institutions de Bretton Woods
