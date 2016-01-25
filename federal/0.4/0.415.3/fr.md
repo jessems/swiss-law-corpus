@@ -4,8 +4,8 @@ sr: "0.415.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/1990/1749_1749_1749"
 title: "Convention européenne du 19 août 1985 sur la violence et les débordements de spectateurs lors de manifestations sportives et notamment de matches de football"
 lang: "fr"
-version: "2012-01-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/1749_1749_1749/20120125/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1990-1749_1749_1749-20120125-fr-pdf-a.pdf"
+version: "2016-01-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/1749_1749_1749/20160126/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1990-1749_1749_1749-20160126-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,10 +22,10 @@ Approuvée par l’Assemblée fédérale le 21 juin 19901
 Instrument de ratification déposé par la Suisse le 24 septembre 1990
 Entrée en vigueur pour la Suisse le 1er novembre 1990
 
-(Etat le 25 janvier 2012)
+(Etat le 26 janvier 2016)
 
-Les Etats membres du Conseil de l’Europe et les autres Etats parties à la Convention
-culturelle européenne2, signataires de la présente Convention;
+Les Etats membres du Conseil de l’Europe et les autres Etats parties à la
+Convention culturelle européenne2, signataires de la présente Convention,
 considérant que le but du Conseil de l’Europe est de réaliser une union plus étroite
 entre ses membres;
 préoccupés par la violence et les débordements de spectateurs lors de manifestations
@@ -47,7 +47,8 @@ résolus à coopérer et à entreprendre des actions communes afin de prévenir 
 maîtriser la violence et les débordements de spectateurs lors de manifestations
 sportives,
 sont convenus de ce qui suit:
-RO 1990 1749: FF 1990 I 1
+
+RO 1990 1749; FF 1990 I 1
 1
 RO 1990 1748
 2
@@ -114,7 +115,8 @@ que les organisations sportives et les clubs ainsi que, le cas échéant, les pr
 de stades et les autorités publiques, sur la base des compétences définies par la
 2
 
-Débordements de spectateurs lors de manifestations sportives
+Violence et débordements de spectateurs lors de manifestations sportives
+et notamment de matches de football. Conv. européenne
 
 0.415.3
 
@@ -128,7 +130,8 @@ et permettent l’intervention des services de secours et des forces de l’ordr
 
 b.
 
-séparer efficacement les groupes de supporters rivaux en réservant aux groupes de supporters visiteurs, lorsqu’ils sont admis, des tribunes distinctes;
+séparer efficacement les groupes de supporters rivaux en réservant aux
+groupes de supporters visiteurs, lorsqu’ils sont admis, des tribunes distinctes;
 
 c.
 
@@ -239,7 +242,8 @@ nature à engendrer des explosions de violence de la part de sportifs ou de spec
 
 4
 
-Débordements de spectateurs lors de manifestations sportives
+Violence et débordements de spectateurs lors de manifestations sportives
+et notamment de matches de football. Conv. européenne
 
 Art. 7
 
@@ -248,9 +252,8 @@ Art. 7
 Communication d’informations
 
 Chaque Partie transmet au Secrétaire Général du Conseil de l’Europe, dans l’une des
-langues officielles du Conseil de l’Europe, toutes les informations pertinentes relatives à la législation et aux autres mesures qu’elle aura prises dans le but de se
-conformer aux dispositions de la présente Convention, que ces mesures concernent
-le football ou d’autres sports.
+langues officielles du Conseil de l’Europe, toutes les informations pertinentes relatives à la législation et aux autres mesures qu’elle aura prises dans le but de se conformer aux dispositions de la présente Convention, que ces mesures concernent le
+football ou d’autres sports.
 Art. 8
 
 Comité permanent
@@ -261,9 +264,8 @@ plusieurs délégués. Chaque Partie a droit à une voix.
 3. Tout Etat membre du Conseil de l’Europe ou partie à la Convention culturelle
 européenne, qui n’est pas partie à la présente Convention, peut se faire représenter
 au Comité par un observateur.
-4. Le Comité permanent peut, à l’unanimité, inviter tout Etat non membre du
-Conseil de l’Europe qui n’est pas partie à la Convention et toute organisation sportive intéressée à se faire représenter par un observateur à une ou plusieurs de ses
-réunions.
+4. Le Comité permanent peut, à l’unanimité, inviter tout Etat non membre du Conseil de l’Europe qui n’est pas partie à la Convention et toute organisation sportive
+intéressée à se faire représenter par un observateur à une ou plusieurs de ses réunions.
 5. Le Comité permanent est convoqué par le Secrétaire Général du Conseil de
 l’Europe. Il tient sa première réunion dans le délai d’un an à compter de la date
 d’entrée en vigueur de la Convention. Il se réunit par la suite au moins une fois par
@@ -294,25 +296,26 @@ d.
 recommander les mesures appropriées pour assurer l’information du public
 sur les travaux entrepris dans le cadre de la présente Convention;
 
+5
+
+0.415.3
+
+Gymnastique et sport
+
 e.
 
 adresser au Comité des Ministres des recommandations relatives à l’invitation d’Etats non membres du Conseil de l’Europe à adhérer à la présente
 Convention;
-5
 
-0.415.3
 f.
 
-Gymnastique et sport
-
-formuler toute proposition visant à améliorer l’efficacité de la présente
-Convention.
+formuler toute proposition visant à améliorer l’efficacité de la présente Convention.
 
 2. Pour l’accomplissement de sa mission, le Comité permanent peut, de sa propre
 initiative, prévoir des réunions de groupes d’experts.
 Art. 10
-Après chacune de ses réunions, le Comité permanent transmet au Comité des Ministres du Conseil de l’Europe un rapport sur ses travaux et sur le fonctionnement de la
-Convention.
+Après chacune de ses réunions, le Comité permanent transmet au Comité des Ministres du Conseil de l’Europe un rapport sur ses travaux et sur le fonctionnement de
+la Convention.
 Art. 11
 
 Amendements
@@ -340,8 +343,12 @@ Art. 12
 1. La présente Convention est ouverte à la signature des Etats membres du Conseil
 de l’Europe et des autres Etats parties à la Convention culturelle européenne, qui
 peuvent exprimer leur consentement à être liés par:
-
 6
+
+Violence et débordements de spectateurs lors de manifestations sportives
+et notamment de matches de football. Conv. européenne
+
+0.415.3
 
 a.
 
@@ -351,10 +358,6 @@ b.
 
 la signature sous réserve de ratification, d’acceptation ou d’approbation,
 suivie de ratification, d’acceptation ou d’approbation.
-
-Débordements de spectateurs lors de manifestations sportives
-
-0.415.3
 
 2. Les instruments de ratification, d’acceptation ou d’approbation seront déposés
 près le Secrétaire Général du Conseil de l’Europe.
@@ -384,7 +387,6 @@ délai de un mois après la date de réception de ladite déclaration par le Sec
 Général.
 3. Toute déclaration formulée en vertu des deux paragraphes précédents pourra être
 retirée, en ce qui concerne tout territoire désigné dans cette déclaration, par notification adressée au Secrétaire Général. Le retrait prendra effet le premier jour du mois
-suivant l’expiration d’un délai de six mois après la date de réception de la notification par le Secrétaire Général.
 
 3
 
@@ -396,6 +398,7 @@ RS 0.192.030
 
 Gymnastique et sport
 
+suivant l’expiration d’un délai de six mois après la date de réception de la notification par le Secrétaire Général.
 Art. 16
 1. Toute Partie peut, à tout moment, dénoncer la présente Convention en adressant
 une notification au Secrétaire Général du Conseil de l’Europe.
@@ -453,17 +456,18 @@ présente Convention.
 
 8
 
+Violence et débordements de spectateurs lors de manifestations sportives
+et notamment de matches de football. Conv. européenne
+
 0.415.3
 
-Débordements de spectateurs lors de manifestations sportives
-
-Champ d’application de la convention le 25 janvier 20124
+Champ d’application de la convention le 26 janvier 20164
 Etats parties
 
 Ratification
 Adhésion (A)
-Déclaration de
-succession (S)
+Déclaration
+de succession (S)
 Signature sans
 réserve de ratification
 (Si)
@@ -494,6 +498,7 @@ Liechtenstein
 Lituanie*
 Luxembourg*
 Macédoine
+Maroc
 Monaco
 Monténégro
 Norvège
@@ -504,8 +509,6 @@ République tchèque
 Roumanie
 Royaume-Uni
 Russie
-Serbie
-Slovaquie
 
 28 septembre
 30 mars
@@ -531,6 +534,7 @@ Slovaquie
 4 juillet
 10 février
 30 mars
+17 janvier
 28 novembre
 6 juin
 14 avril
@@ -541,8 +545,6 @@ Slovaquie
 19 mai
 19 août
 12 février
-28 février
-6 mai
 
 1er novembre
 1er mai
@@ -568,6 +570,7 @@ Slovaquie
 1er septembre
 1er avril
 1er mai
+1er mars
 1er janvier
 6 juin
 1er juin
@@ -578,8 +581,6 @@ Slovaquie
 1er juillet
 1er novembre
 1er avril
-1er avril
-1er juillet
 
 4
 
@@ -607,6 +608,7 @@ Slovaquie
 2000
 1988
 1994 S
+2013 A
 2003
 2006 S
 1987 Si
@@ -617,8 +619,6 @@ Slovaquie
 1998
 1985 Si
 1991 A
-2001 A
-1993 Si
 
 1999
 2005
@@ -644,6 +644,7 @@ Slovaquie
 2000
 1988
 1994
+2013
 2004
 2006
 1987
@@ -654,10 +655,8 @@ Slovaquie
 1998
 1985
 1991
-2001
-1993
 
-RO 1990 1757, 1991 946, 2005 1153, 2012 625.
+RO 1990 1749, 1991 946, 2005 1153, 2012 625, 2016 497.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
@@ -671,50 +670,58 @@ Etats parties
 
 Ratification
 Adhésion (A)
-Déclaration de
-succession (S)
+Déclaration
+de succession (S)
 Signature sans
 réserve de ratification
 (Si)
 
+Serbie
+Slovaquie
 Slovénie
 Suède
 Suisse
 Turquie
 Ukraine
 
+28 février
+6 mai
 2 juillet
 13 septembre
 24 septembre
 30 novembre
 13 mars
 
-*
-
-10
-
 Entrée en vigueur
 
+2001 A
+1993 Si
 1992 S
 1985 Si
 1990
 1990
 2002
 
+1er avril
+1er juillet
 1er septembre
 1er novembre
 1er novembre
 1er janvier
 1er mai
 
+2001
+1993
 1992
 1985
 1990
 1991
 2002
 
-Réserves et déclarations.
-Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en
-anglais pourront être consultés à l’adresse du site Internet du Conseil de l’Europe:
+* Réserves et déclarations.
+Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais
+peuvent être consultés à l’adresse du site Internet du Conseil de l’Europe:
 http://conventions.coe.int ou obtenus à la Direction du droit international public (DDIP),
 Section des traités internationaux, 3003 Berne.
+
+10
