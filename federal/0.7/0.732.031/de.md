@@ -4,8 +4,8 @@ sr: "0.732.031"
 eli: "https://fedlex.data.admin.ch/eli/cc/1987/505_505_505"
 title: "Übereinkommen vom 26. Oktober 1979 über den physischen Schutz von Kernmaterial und Kernanlagen (mit Anhängen)"
 lang: "de"
-version: "2015-12-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/505_505_505/20151208/de/pdf-a/fedlex-data-admin-ch-eli-cc-1987-505_505_505-20151208-de-pdf-a.pdf"
+version: "2016-01-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/505_505_505/20160126/de/pdf-a/fedlex-data-admin-ch-eli-cc-1987-505_505_505-20160126-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 30. September 19862
 Schweizerische Ratifikationsurkunde hinterlegt am 9. Januar 1987
 In Kraft getreten für die Schweiz am 8. Februar 1987
 
-(Stand am 8. Dezember 2015)
+(Stand am 26. Januar 2016)
 
 Die Vertragsstaaten dieses Übereinkommens,
 in Anerkennung des Rechts aller Staaten auf Entwicklung und Anwendung der
@@ -615,7 +615,7 @@ als 100 rad/h beträgt.
 
 Physischer Schutz von Kernmaterial. Übereink.
 
-Geltungsbereich am 8. Dezember 20153
+Geltungsbereich am 26. Januar 20163
 Vertragsstaaten
 
 Ratifikation
@@ -627,15 +627,15 @@ Inkrafttreten
 Afghanistan
 Albanien
 Algerien*
-Andorra
+Andorra*
 Antigua und Barbuda
 Äquatorialguinea
 Argentinien*
 Armenien
 Aserbaidschan*
 Australien
-Bahamas
-Bahrain
+Bahamas*
+Bahrain*
 Bangladesch
 Belarus*
 Belgien**
@@ -649,13 +649,13 @@ Chile
 China*
 Costa Rica
 Côte d’Ivoire
-Dänemark*
+Dänemark
 Deutschland**
 Dominica
 Dominikanische Republik
 Dschibuti
 Ecuador
-El Salvador
+El Salvador*
 Estland
 Europäische Atomgemeinschaft
 (EURATOM)* **
@@ -800,8 +800,9 @@ Frankreich* **
 1989
 1991
 
-AS 2005 1225, 2007 3933 5429, 2008 4493, 2009 3709, 2011 4903, 2014 123 und
-2015 5985. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
+AS 2005 1225, 2007 3933 5429, 2008 4493, 2009 3709, 2011 4903, 2014 123,
+2015 5985 und 2016 503. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf
+der Internetseite des EDA www.eda.admin.ch/vertraege).
 
 13
 
@@ -853,7 +854,7 @@ Korea (Süd-)*
 Kroatien
 Kuba*
 Kuwait*
-Laos
+Laos*
 Lesotho
 Lettland
 Libanon
@@ -1056,19 +1057,19 @@ Panama
 Paraguay
 Peru*
 Philippinen
-Polen*
+Polen
 Portugal**
+Ruanda
 Rumänien*
-Russland*
+Russland
 San Marino
-Saudi-Arabien
+Saudi-Arabien*
 Schweden**
 Schweiz**
 Senegal
 Serbien
 Seychellen
-Singapur
-Slowakei
+Singapur*
 
 28. Oktober
 2003 B
@@ -1127,6 +1128,8 @@ Slowakei
 5. Oktober
 1983
 6. September 1991
+28. Juni
+2002 B
 23. November 1993
 25. Mai
 1983
@@ -1144,8 +1147,6 @@ Slowakei
 13. August
 2003 B
 22. September 2014 B
-10. Februar
-1993 N
 
 27. November 2003
 16. Januar
@@ -1205,6 +1206,8 @@ Slowakei
 1987
 6. Oktober
 1991
+28. Juli
+2002
 23. Dezember 1993
 8. Februar
 1987
@@ -1222,8 +1225,6 @@ Slowakei
 12. September 2003
 22. Oktober
 2014
-1. Januar
-1993
 15
 
 0.732.031
@@ -1238,6 +1239,7 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Slowakei
 Slowenien
 Spanien* **
 St. Lucia
@@ -1265,10 +1267,12 @@ Vereinigtes Königreich* **
 Guernsey
 Insel Man
 Jersey
-Vietnam
+Vietnam*
 Zentralafrikanische Republik
 Zypern*
 
+10. Februar
+1993 N
 7. Juli
 1992 N
 6. September 1991
@@ -1321,6 +1325,8 @@ Zypern*
 23. Juli
 1998 B
 
+1. Januar
+1993
 25. Juni
 1991
 6. Oktober
@@ -1381,7 +1387,7 @@ Zypern*
 ** Einwendungen.
 Die Vorbehalte, Erklärungen und Einwendungen, mit Ausnahme jene der Schweiz werden
 in der AS nicht veröffentlicht. Die englischen Texte können auf der Internetseite der International Atomic Energy Agency (IAEA)
-https://www.iaea.org/publications/documents/treaties/ eingesehen oder bei der Direktion für
+www.iaea.org/publications/documents/conventions/ eingesehen oder bei der Direktion für
 Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
 
 16
