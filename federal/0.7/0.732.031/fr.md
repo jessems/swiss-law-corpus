@@ -4,8 +4,8 @@ sr: "0.732.031"
 eli: "https://fedlex.data.admin.ch/eli/cc/1987/505_505_505"
 title: "Convention du 26 octobre 1979 sur la protection physique des matières nucléaires et des installations nucléaires (avec annexes)"
 lang: "fr"
-version: "2015-12-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/505_505_505/20151208/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1987-505_505_505-20151208-fr-pdf-a.pdf"
+version: "2016-01-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/505_505_505/20160126/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1987-505_505_505-20160126-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approuvée par l’Assemblée fédérale le 30 septembre 19861
 Instrument de ratification déposé par la Suisse le 9 janvier 1987
 Entrée en vigueur pour la Suisse le 8 février 1987
 
-(Etat le 8 décembre 2015)
+(Etat le 26 janvier 2016)
 
 Les Etats parties à la présente Convention,
 reconnaissant le droit de tous les Etats à développer les applications de l’énergie
@@ -637,7 +637,7 @@ rads/h à 1 mètre de distance sans écran.
 
 Protection physique des matières nucléaires. Conv.
 
-Champ d’application le 8 décembre 20152
+Champ d’application le 26 janvier 20162
 Etats parties
 
 Ratification
@@ -650,7 +650,7 @@ Afrique du Sud*
 Albanie
 Algérie*
 Allemagne**
-Andorre
+Andorre*
 Antigua-et-Barbuda
 Arabie Saoudite
 Argentine*
@@ -658,8 +658,8 @@ Arménie
 Australie
 Autriche**
 Azerbaïdjan*
-Bahamas
-Bahreïn
+Bahamas*
+Bahreïn*
 Bangladesh
 Bélarus*
 Belgique**
@@ -833,7 +833,7 @@ Entrée en vigueur
 2004
 
 RO 2005 1225, 2007 3933 5429, 2008 4493, 2009 3709, 2011 4903, 2014 123,
-2015 5985.
+2015 5985, 2016 503.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
@@ -855,10 +855,10 @@ Costa Rica
 Côte d’Ivoire
 Croatie
 Cuba*
-Danemark*
+Danemark
 Djibouti
 Dominique
-El Salvador
+El Salvador*
 Emirats arabes unis
 Equateur
 Espagne* **
@@ -1090,7 +1090,7 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
-Laos
+Laos*
 Lesotho
 Lettonie
 Liban
@@ -1129,7 +1129,7 @@ Paraguay
 Pays-Bas* **
 Pérou*
 Philippines
-Pologne*
+Pologne
 Portugal**
 Qatar*
 République centrafricaine
@@ -1227,82 +1227,94 @@ Entrée en vigueur
 2008 A
 2009
 
-29 septembre 2010
+29 septembre
 29 octobre
-2010
-6 décembre 2002
+6 décembre
 15 janvier
-1998
-17 novembre 2000
+17 novembre
 8 février
-1987
 6 janvier
-1994
 6 octobre
-1991
-17 novembre 1991
-27 novembre 2003
+17 novembre
+27 novembre
 16 janvier
-2014
 6 juin
-2002
-15 novembre 2003
-22 septembre 2002
+15 novembre
+22 septembre
 28 février
-2008
 4 mai
-1988
 6 juin
-1998
-8 septembre 1996
+8 septembre
 8 février
-1987
 3 juin
-2006
 2 mars
-2003
-1er novembre 2002
-11 septembre 2005
+1er novembre
+11 septembre
 9 janvier
-2005
-18 septembre 2004
+18 septembre
 4 mai
-2007
 19 juillet
-2009
 8 février
-1987
 18 janvier
-2004
 11 juillet
-2003
 10 janvier
-2004
 11 mars
-1998
 12 octobre
-2000
 24 mai
-2007
 1er mai
-1999
 8 février
-1987
 6 octobre
-1991
 10 février
-1995
 8 février
-1987
 8 février
-1987
 6 octobre
-1991
 8 avril
-2004
 21 mars
-2008
 30 mai
+
+2010
+2010
+2002
+1998
+2000
+1987
+1994
+1991
+1991
+2003
+2014
+2002
+2003
+2002
+2008
+1988
+1998
+1996
+1987
+2006
+2003
+2002
+2005
+2005
+2004
+2007
+2009
+1987
+2004
+2003
+2004
+1998
+2000
+2007
+1999
+1987
+1991
+1995
+1987
+1987
+1991
+2004
+2008
 2009
 15
 
@@ -1323,14 +1335,15 @@ Royaume-Uni* **
 Guernesey
 Ile de Man
 Jersey
-Russie*
+Russie
+Rwanda
 Saint-Kitts-et-Nevis
 Sainte-Lucie
 Saint-Marin
 Sénégal
 Serbie
 Seychelles
-Singapour
+Singapour*
 Slovaquie
 Slovénie
 Soudan
@@ -1347,7 +1360,7 @@ Turkménistan
 Turquie*
 Ukraine
 Uruguay
-Vietnam
+Vietnam*
 Yémen
 
 24 mars
@@ -1357,6 +1370,7 @@ Yémen
 11 décembre
 11 décembre
 25 mai
+28 juin
 29 août
 14 septembre
 19 janvier
@@ -1383,11 +1397,6 @@ Yémen
 4 octobre
 31 mai
 
-*
-**
-
-16
-
 Entrée en vigueur
 
 1993 S
@@ -1397,6 +1406,7 @@ Entrée en vigueur
 1991
 1991
 1983
+2002 A
 2008 A
 2012 A
 2015 A
@@ -1430,6 +1440,7 @@ Entrée en vigueur
 6 octobre
 6 octobre
 8 février
+28 juillet
 28 septembre
 14 octobre
 18 février
@@ -1463,6 +1474,7 @@ Entrée en vigueur
 1991
 1991
 1987
+2002
 2008
 2012
 2015
@@ -1489,12 +1501,14 @@ Entrée en vigueur
 2012
 2007
 
-Réserves et déclarations.
-Objections.
-Les réserves, déclarations et objections, à l’exception de celle de la Suisse, ne sont pas
-publiées au RO. Les textes en anglais peuvent être consultés à l’adresse du site Internet de
+* Réserves et déclarations.
+Les réserves, déclarations et objections ne sont pas publiées au RO, à l’exception de celles
+de la Suisse. Les textes en anglais peuvent être consultés à l’adresse du site Internet de
 l’Agence internationale de l’énergie atomique (AIEA)
-https://www.iaea.org/publications/documents/treaties ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.
+www.iaea.org/Publications/Documents/Conventions/ ou obtenus à la Direction du droit
+international public (DDIP), Section des traités internationaux, 3003 Berne.
+
+16
 
 Protection physique des matières nucléaires. Conv.
 
