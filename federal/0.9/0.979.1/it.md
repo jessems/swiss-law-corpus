@@ -4,8 +4,8 @@ sr: "0.979.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1992/2571_2571_2571"
 title: "Statuto del Fondo monetario internazionale, del 22 luglio 1944 (con All.)"
 lang: "it"
-version: "2014-06-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/2571_2571_2571/20140620/it/pdf-a/fedlex-data-admin-ch-eli-cc-1992-2571_2571_2571-20140620-it-pdf-a.pdf"
+version: "2016-01-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/2571_2571_2571/20160126/it/pdf-a/fedlex-data-admin-ch-eli-cc-1992-2571_2571_2571-20160126-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,10 +21,11 @@ Approvato dall’Assemblea federale il 4 ottobre 19912
 Firmato e accettato dalla Svizzera il 29 maggio 1992
 Entrato in vigore per la Svizzera il 29 maggio 1992
 
-(Stato 20 giugno 2014)
+(Stato 26 gennaio 2016)
 
-I governi in nome dei quali viene firmato il presente accordo convengono quanto
-segue:
+I governi in nome dei quali viene firmato il presente accordo,
+convengono quanto segue:
+
 Articolo introduttivo
 i)
 
@@ -52,8 +53,6 @@ ii)
 
 facilitare l’espansione e la crescita equilibrata del commercio internazionale
 e contribuire così ad istaurare e mantenere elevati livelli di occupazione e di
-reddito reale e a sviluppare le risorse produttive di tutti gli Stati membri,
-obiettivi principali della politica economica;
 
 RU 1992 2571; FF 1991 II 949
 1
@@ -67,6 +66,8 @@ RU 1992 2570
 
 Istituzioni di Bretton Woods
 
+reddito reale e a sviluppare le risorse produttive di tutti gli Stati membri,
+obiettivi principali della politica economica;
 iii) promuovere la stabilità dei cambi, mantenere tra gli Stati membri dei regimi
 di cambio ordinati ed evitare svalutazioni competitive dei tassi di cambio;
 iv) aiutare a stabilire un sistema multilaterale di pagamenti relativi alle transazioni correnti tra gli Stati membri e ad eliminare le restrizioni valutarie che
@@ -103,10 +104,9 @@ delle Nazioni Uniti ed hanno aderito entro il 31 dicembre 1945 figurano nell’a
 A. Le quote degli altri Stati membri sono determinate dal Consiglio dei governatori.
 La sottoscrizione di ogni Stato membro è uguale alla sua quota e è versata integralmente al Fondo presso il depositario appropriato.
 Sezione 2: Revisione delle quote
+a)
 
 2
-
-a)
 
 Ad intervalli massimi di cinque anni, il Consiglio dei governatori effettua
 una revisione generale delle quote degli Stati membri e, qualora lo ritenga
@@ -114,18 +114,18 @@ opportuno, ne propone la modifica. Esso può anche, sempre che lo ritenga
 opportuno, prendere in considerazione, in qualunque altro momento, su
 richiesta dello Stato interessato, la modifica della sua quota.
 
-b)
-
-Il Fondo può proporre in qualsiasi momento un aumento delle quote degli
-Stati che erano già membri il 31 agosto 1975, in proporzione alle loro quote
-
 Fondo monetario internazionale. Statuto
 
 0.979.1
 
+b)
+
+Il Fondo può proporre in qualsiasi momento un aumento delle quote degli
+Stati che erano già membri il 31 agosto 1975, in proporzione alle loro quote
 a questa data, per un ammontare cumulato non superiore a quanto trasferito,
 secondo il disposto dell’articolo V, sezione 12, commi f) i) e j) dal Conto
 speciale dei versamenti al Conto delle risorse generali.
+
 c)
 
 Per qualsiasi modifica delle quota è necessaria la maggioranza dell’ottantacinque per cento dei voti complessivi.
@@ -174,8 +174,6 @@ d)
 
 È necessaria la maggioranza del settanta per cento dei voti complessivi per
 qualsiasi decisione presa in applicazione del comma a) di cui sopra, fatta
-eccezione per la determinazione della scadenza e la specificazione delle
-monete in virtù di questa disposizione.
 
 3
 
@@ -183,6 +181,8 @@ monete in virtù di questa disposizione.
 
 Istituzioni di Bretton Woods
 
+eccezione per la determinazione della scadenza e la specificazione delle
+monete in virtù di questa disposizione.
 Sezione 4: Sostituzione della valuta con titoli
 Il Fondo accetta da ogni membro, in sostituzione di quell’importo della valuta dello
 Stato membro depositato sul Conto delle risorse generali che non ritiene necessario
@@ -459,8 +459,8 @@ Fondo monetario internazionale. Statuto
 
 che lo Stato membro la cui valuta è fornita o accettata acconsenta a questo
 impegno della sua valuta.
-Sezione 7: Riacquisto da parte di uno Stato membro delle disponibilità
-nella propria moneta detenute dal Fondo
+Sezione 7: Riacquisto da parte di uno Stato membro delle disponibilità nella propria
+moneta detenute dal Fondo
 a)
 
 Ogni Stato membro è autorizzato a riacquistare in ogni momento le disponibilità del Fondo nella propria moneta che sono soggette a provvigione ai
@@ -1102,8 +1102,8 @@ tal modo la realizzazione di studi intesi ad assistere gli Stati membri nella
 elaborazione delle politiche atte a promuovere il conseguimento degli scopi
 del Fondo.
 
-Sezione 6: Consultazioni tra gli Stati membri riguardo agli accordi
-internazionali vigenti
+Sezione 6: Consultazioni tra gli Stati membri riguardo agli accordi internazionali
+vigenti
 Nel caso che, ai termini del presente statuto e nelle circostanze speciali o temporanee
 ivi precisate, uno Stato membro sia autorizzato a tenere in vigore o a introdurre
 restrizioni delle operazioni di cambio e che, d’altro canto, tra gli Stati membri
@@ -1322,69 +1322,59 @@ Il Consiglio dei direttori esecutivi è responsabile della gestione generale del
 Fondo; a tale scopo, esercita tutti i poteri delegatigli dal Consiglio dei
 governatori.
 
-b)
-
-Il Consiglio dei direttori esecutivi si compone di direttori esecutivi ed è presieduto dal Direttore generale. I direttori esecutivi vengono scelti secondo la
-seguente procedura:
-i) cinque sono nominati dai cinque Stati membri che detengono le quote
-più elevate;
-ii) quindici sono eletti dagli altri Stati membri.
-Ai fini di ogni elezione ordinaria di direttori esecutivi, il Consiglio dei
-governatori, a maggioranza dell’ottantacinque per cento dei voti complessivi, può aumentare o ridurre il numero di direttori esecutivi indicato al precedente numero ii). Il numero dei direttori esecutivi viene ridotto di uno o due
-unità, a seconda dei casi, se si nominino direttori esecutivi a norma del
-seguente comma c), a meno che il Consiglio dei governatori, a maggioranza
-dell’ottantacinque per cento dei voti complessivi, non ritenga una simile
-riduzione inopportuna per il Consiglio dei direttori esecutivi o per i direttori
-esecutivi stessi nel normale esercizio delle loro funzioni o tale da turbare
-l’equilibrio auspicato all’interno del Consiglio dei direttori esecutivi.
-
-24
-
-c)
-
-Nella seconda elezione ordinaria di direttori esecutivi e successivamente, se
-tra gli Stati membri abilitati, ai termini del precedente comma b), numero i),
-a nominare un direttore esecutivo non figurino i due Stati membri nella cui
-valuta le disponibilità del Fondo, nel Conto delle risorse generali, hanno
-registrato in media, nei due anni precedenti, la massima riduzione in valore
-assoluto, espressa in diritti speciali di prelievo, in rapporto alla rispettiva
-quota, uno di tali Stati o entrambi, a seconda dei casi, possono nominare un
-direttore esecutivo.
-
-d)
-
-Le elezioni dei direttori esecutivi elettivi hanno luogo ogni due anni a norma
-delle disposizioni dell’allegato E, alle quali possono aggiungersi regolamenti
-che il Fondo ritenga opportuni. Per ogni elezione ordinaria di direttori esecutivi, il Consiglio dei governatori può adottare un regolamento che modifichi
-le percentuali di voti necessarie, a norma dell’allegato E, per l’elezione dei
-direttori esecutivi.
-
-Fondo monetario internazionale. Statuto
-
-0.979.1
-
-e)5 Ciascun direttore esecutivo nomina un supplente avente pieni poteri di agire
+b)5 Fatto salvo quanto disposto dal comma c), il Consiglio dei direttori esecutivi
+si compone di venti direttori esecutivi eletti dagli Stati membri ed è presieduto dal Direttore generale.
+c)6 Ai fini di ogni elezione ordinaria di direttori esecutivi, il Consiglio dei
+governatori, a maggioranza dell’ottantacinque per cento dei voti
+complessivi, può aumentare o ridurre il numero di direttori esecutivi di cui
+alla sezione 3, comma b).
+d)7 Le elezioni dei direttori esecutivi hanno luogo ogni due anni a norma delle
+disposizioni adottate dal Consiglio dei governatori. Tali disposizioni includono un limite del numero di voti complessivi che più di un membro può
+esprimere per lo stesso candidato.
+e)8 Ciascun direttore esecutivo nomina un supplente avente pieni poteri di agire
 al suo posto in sua assenza, fermo restando che il Consiglio dei governatori
 può adottare disposizioni che permettono a un direttore esecutivo di nominare due supplenti in quanto eletto da un numero Stati membri maggiore di
 quello specifico. Se queste disposizioni sono adottate, possono essere modificate solo in occasione dell’elezione ordinaria dei direttori esecutivi e
 obbligano un direttore esecutivo che nomina i due supplenti a designare:
 i) quale dei due supplenti ha pieni poteri di agire al suo posto e in sua
 assenza se entrambi i supplenti sono presenti; e
-ii) quale dei due supplenti esercita i suoi poteri ai sensi del comma f).
-Quando sono presenti alle riunioni i direttori esecutivi che li hanno nominati, i supplenti possono partecipare alle riunioni ma non hanno diritto di voto.
-
 5
 
-f)
+6
 
-I direttori esecutivi restano in funzione sino alla nomina o all’elezione dei
-loro successori. Se il posto di un direttore esecutivo eletto diviene vacante
-più di novanta giorni prima dello scadere del suo mandato, per il periodo
-rimanente eleggono un altro direttore esecutivo gli Stati membri che avevano
-eletto quello precedente. L’elezione avviene a maggioranza dei voti espressi.
-Sinché resta vacante il posto, il supplente del precedente direttore esecutivo
-ne esercita i poteri, eccettuato quello di nominare un supplente.
+7
 
+8
+
+24
+
+Nuovo testo giusta il n. 1 dell’all. II della Ris. 66-2 del 15 dic. 2010, approvata dall’AF
+il 14 giu. 2012, entrata in vigore per la Svizzera il 26 gen. 2016 (RU 2016 2069 2067;
+FF 2011 8067).
+Nuovo testo giusta il n. 2 dell’all. II della Ris. 66-2 del 15 dic. 2010, approvata dall’AF
+il 14 giu. 2012, entrata in vigore per la Svizzera il 26 gen. 2016 (RU 2016 2069 2067;
+FF 2011 8067).
+Nuovo testo giusta il n. 3 dell’all. II della Ris. 66-2 del 15 dic. 2010, approvata dall’AF
+il 14 giu. 2012, entrata in vigore per la Svizzera il 26 gen. 2016 (RU 2016 2069 2067;
+FF 2011 8067).
+Nuovo testo giusta il n. 1 della Dec. approvata del Consiglio dei governatori il
+28 apr. 2008, in vigore per la Svizzera dal 3 mar. 2011 (RU 2012 3619).
+
+Fondo monetario internazionale. Statuto
+
+ii)
+
+0.979.1
+
+quale dei due supplenti esercita i suoi poteri ai sensi del comma f).
+Quando sono presenti alle riunioni i direttori esecutivi che li hanno nominati, i supplenti possono partecipare alle riunioni ma non hanno diritto di voto.
+
+f)9 I direttori esecutivi restano in funzione sino all’elezione dei loro successori.
+Se il posto di un direttore esecutivo diviene vacante più di novanta giorni
+prima dello scadere del suo mandato, per il periodo rimanente eleggono un
+altro direttore esecutivo gli Stati membri che avevano eletto quello precedente. L’elezione avviene a maggioranza dei voti espressi. Sinché resta vacante
+il posto, il supplente del precedente direttore esecutivo ne esercita i poteri,
+eccettuato quello di nominare un supplente.
 g)
 
 Il Consiglio dei direttori esecutivi siede in permanenza presso la sede del
@@ -1396,25 +1386,39 @@ Per ogni riunione del Consiglio dei direttori esecutivi, il quorum è costituito
 da una maggioranza di direttori esecutivi che disponga di almeno la metà dei
 voti complessivi.
 
-i)
+i)10 i)
 
-i)
-
-Ciascun direttore esecutivo nominato ha il diritto di esprimere un
-numero di voti pari a quello attribuito, a norma del presente articolo,
-sezione 5, allo Stato membro che l’ha nominato.
-ii) Se, in seguito all’ultima elezione ordinaria dei direttori esecutivi, i voti
-attribuiti ad uno Stato membro che nomina un direttore esecutivo a
-norma del precedente comma c) siano stati espressi da un direttore esecutivo che esprime al tempo stesso i voti attribuiti ad altri Stati membri,
-lo Stato membro interessato può accordarsi con ciascuno degli altri Stati membri perché i voti attribuitigli siano espressi dal suddetto direttore
-esecutivo. Lo Stato membro che conclude un simile accordo non partecipa all’elezione dei direttori esecutivi.
-iii) Ciascun direttore esecutivo dispone del numero di voti che ha contato
-per la sua elezione.
-iv) Quando si applichino le disposizioni del presente articolo, sezione 5,
+Ciascun direttore esecutivo dispone del numero di voti con i quali è
+stato eletto.
+ii) Quando si applichino le disposizioni del presente articolo, sezione 5,
 comma b), va aumentato o diminuito di conseguenza il numero di voti
 di cui avrebbe disposto un direttore esecutivo. Ciascun direttore esecutivo deve esprimere in blocco i voti di cui dispone.
-Nuovo testo giusta il n. 1 della Dec. approvata del Consiglio dei governatori il
-28 apr. 2008, in vigore per la Svizzera dal 3 mar. 2011 (RU 2012 3619).
+iii) Qualora, ai sensi dell’articolo XXVI, sezione 2, comma b) venga revocata la sospensione dei diritti di voto di uno Stato membro, il suddetto
+Stato può convenire con tutti gli altri Stati membri che abbiano eletto
+un direttore esecutivo che tutti i voti attribuitigli siano espressi da tale
+direttore esecutivo, con la riserva che, qualora durante il periodo di
+sospensione non si sia tenuta nessuna elezione ordinaria di direttori esecutivi, il direttore esecutivo alla cui elezione lo Stato membro aveva
+partecipato prima di essere sospeso dai diritti di voto, o il suo successore eletto secondo quanto disposto al paragrafo 3, comma c) numero i)
+dell’allegato L o del comma f precedente, sarà abilitato ad esprimere i
+voti attribuiti allo Stato membro suddetto. Si assume che lo Stato membro abbia partecipato all’elezione del direttore esecutivo abilitato ad
+esprimere i voti attribuiti allo Stato membro suddetto.
+
+j)11 Il Consiglio dei governatori adotta norme che consentano a uno Stato membro d’inviare un rappresentante a ogni riunione del Consiglio dei direttori
+9
+
+10
+
+11
+
+Nuovo testo giusta il n. 4 dell’all. II della Ris. 66-2 del 15 dic. 2010, approvata dall’AF
+il 14 giu. 2012, entrata in vigore per la Svizzera il 26 gen. 2016 (RU 2016 2069 2067;
+FF 2011 8067).
+Nuovo testo giusta il n. 5 dell’all. II della Ris. 66-2 del 15 dic. 2010, approvata dall’AF
+il 14 giu. 2012, entrata in vigore per la Svizzera il 26 gen. 2016 (RU 2016 2069 2067;
+FF 2011 8067).
+Nuovo testo giusta il n. 6 dell’all. II della Ris. 66-2 del 15 dic. 2010, approvata dall’AF
+il 14 giu. 2012, entrata in vigore per la Svizzera il 26 gen. 2016 (RU 2016 2069 2067;
+FF 2011 8067).
 
 25
 
@@ -1422,30 +1426,9 @@ Nuovo testo giusta il n. 1 della Dec. approvata del Consiglio dei governatori il
 
 Istituzioni di Bretton Woods
 
-v)6 Qualora, ai sensi della sezione 2 b dell’articolo XXVI, venga revocata
-la sospensione dei diritti di voto di uno Stato membro e quest’ultimo
-non sia autorizzato a nominare un direttore esecutivo, il suddetto Stato
-può convenire con tutti gli altri Stati membri che abbiano eletto un
-direttore esecutivo che tutti i voti attribuitigli siano espressi da tale
-direttore esecutivo, con la riserva che, qualora durante il periodo di
-sospensione non si sia tenuta nessuna elezione ordinaria di direttori esecutivi, il direttore esecutivo alla cui elezione lo Stato membro aveva
-partecipato prima di essere sospeso dai diritti di voto, o il suo successore eletto secondo quanto disposto al paragrafo 3 (c, i) dell’allegato L o
-del comma f precedente, sarà abilitato ad esprimere i voti attribuiti allo
-Stato membro suddetto. Si assume che lo Stato membro abbia partecipato all’elezione del direttore esecutivo abilitato ad esprimere i voti
-attribuiti allo Stato membro suddetto.
-j)
-
-Il Consiglio dei governatori adotta norme che consentano ad uno Stato
-membro non abilitato, ai termini del precedente comma b), a nominare un
-direttore esecutivo, d’inviare un rappresentante ad ogni riunione del Consiglio dei direttori esecutivi in cui si esamini una domanda presentata da
-questo stesso Stato membro o una questione che lo riguardi in particolare.
-
+esecutivi in cui si esamini una domanda presentata da questo stesso Stato
+membro o una questione che lo riguardi in particolare.
 Sezione 4: Il Direttore generale e il personale
-
-6
-
-26
-
 a)
 
 Il Consiglio dei direttori esecutivi sceglie un Direttore generale, che non è né
@@ -1472,15 +1455,8 @@ d)
 Nel nominare il personale, fatto salvo l’interesse primario di assicurare al
 Fondo i contributi più efficaci e competenti sotto il profilo tecnico, il Direttore generale deve tenere nella debita considerazione l’importanza di procedere alle assunzioni su una base geografica quanto più ampia possibile.
 
-Introdotto dal n. 3 del D approvato dal Consiglio dei governatori il 28 giu. 1990, in vigore
-per la Svizzera dal’11 nov. 1992 (RU 1993 2351).
-
-Fondo monetario internazionale. Statuto
-
-0.979.1
-
 Sezione 5: I voti
-a)7 Il numero totale dei voti attribuiti a ogni Stato membro corrisponde alla
+a)12 Il numero totale dei voti attribuiti a ogni Stato membro corrisponde alla
 somma dei suoi voti di base e dei suoi voti per ogni parte di capitale detenuta.
 i) Il numero di voti di base assegnato a ogni Stato membro corrisponde al
 risultato di un’equa ripartizione tra tutti gli Stati membri del 5,502 per
@@ -1492,19 +1468,33 @@ voto per ogni frazione della sua quota equivalente a centomila diritti
 speciali di prelievo.
 b)
 
+12
+
+26
+
 Quando si deve procedere a votazione a norma dell’articolo V, sezioni 4 o 5,
 ciascuno Stato membro dispone del numero di voti al quale ha diritto ai sensi
 del precedente comma a), numero che viene modificato:
 i) aggiungendo un voto per ogni frazione equivalente a quattrocentomila
 diritti speciali di prelievo dell’importo netto delle vendite della sua
+
+Nuovo testo giusta il n. 2 della Dec. approvata del Consiglio dei governatori il
+28 apr. 2008, in vigore per la Svizzera dal 3 mar. 2011 (RU 2012 3619).
+
+Fondo monetario internazionale. Statuto
+
+ii)
+
+0.979.1
+
 moneta, depositata sul Conto delle risorse generali, effettuate sino alla
 data della votazione;
-ii) oppure sottraendo un voto per ogni frazione equivalente a quattrocentomila diritti speciali di prelievo dell’importo netto degli acquisti da esso
+oppure sottraendo un voto per ogni frazione equivalente a quattrocentomila diritti speciali di prelievo dell’importo netto degli acquisti da esso
 effettuati, sino alla data della votazione, in virtù dell’articolo V,
 sezione 3, commi b) e f);
+
 fermo restando che né gli acquisti netti né le vendite nette possono superare
 in qualsiasi momento un importo pari alla quota dello Stato membro interessato.
-
 c)
 
 Tranne nei casi esplicitamente previsti, tutte le decisioni del Fondo sono
@@ -1512,7 +1502,7 @@ adottate a maggioranza dei voti espressi.
 
 Sezione 6: Riserve, distribuzione del reddito netto e investimenti
 
-7
+13
 
 a)
 
@@ -1535,20 +1525,6 @@ decidere in qualsiasi momento di distribuire una qualsiasi parte della riserva
 generale. Ogni distribuzione di questo tipo viene effettuata tra tutti gli Stati
 membri in proporzione delle rispettive quote.
 
-Nuovo testo giusta il n. 2 della Dec. approvata del Consiglio dei governatori il
-28 apr. 2008, in vigore per la Svizzera dal 3 mar. 2011 (RU 2012 3619).
-
-27
-
-0.979.1
-
-8
-9
-
-28
-
-Istituzioni di Bretton Woods
-
 e)
 
 I versamenti di cui ai precedenti commi c) e d) vengono effettuati in diritti
@@ -1568,12 +1544,23 @@ vendita d’oro; inoltre, a maggioranza del settanta per cento dei voti
 complessivi, può decidere di trasferire sul Conto degli investimenti, ai
 fini di investimenti immediati, le valute depositate sul Conte delle
 risorse generali. L’ammontare di tali trasferimenti non può essere superiore all’importo totale, al momento della decisione, della riserva generale e della riserva speciale.
-iii)8 Il Fondo può utilizzare la valuta di uno Stato membro depositata sul
-Conto degli investimenti per effettuare gli investimenti che decide conformemente alle norme e regolamenti adottati dal Fondo a maggioranza
+iii)13 Il Fondo può utilizzare la valuta di uno Stato membro depositata sul
+Conto degli investimenti per effettuare gli investimenti che decide con-
+
+Nuovo testo giusta il n. 1 della Dec. approvata del Consiglio dei governatori il
+5 mag. 2008, in vigore per la Svizzera dal 18 feb. 2011 (RU 2012 3619).
+
+27
+
+0.979.1
+
+Istituzioni di Bretton Woods
+
+formemente alle norme e regolamenti adottati dal Fondo a maggioranza
 del settanta per cento dei voti complessivi. Le norme e i regolamenti
 adottati in virtù della presente disposizione devono essere conformi alle
 disposizioni dei numeri vii), viii) e ix).
-iv)9 Il Conto degli investimenti viene chiuso in caso di liquidazione del
+iv)14 Il Conto degli investimenti viene chiuso in caso di liquidazione del
 Fondo. Lo si può chiudere, o si può ridurre l’ammontare degli investimenti, prima della liquidazione per decisione adottata a maggioranza
 del settanta per cento dei voti complessivi.
 v) Il Fondo può utilizzare la valuta di uno Stato membro depositata sul
@@ -1588,16 +1575,6 @@ vii) Nel caso che si chiuda il Conto degli investimenti a seguito della liquidaz
 tali attivi corrispondente alla percentuale degli attivi trasferiti sul Conto
 ai termini dell’articolo V, sezione 12, comma g), sul totale degli attivi
 trasferiti sul medesimo, viene considerata a titolo di attivi depositati sul
-
-Nuovo testo giusta il n. 1 della Dec. approvata del Consiglio dei governatori il
-5 mag. 2008, in vigore per la Svizzera dal 18 feb. 2011 (RU 2012 3619).
-Nuovo testo giusta il n. 2 della Dec. approvata del Consiglio dei governatori il
-5 mag. 2008, in vigore per la Svizzera dal 18 feb. 2011 (RU 2012 3619).
-
-Fondo monetario internazionale. Statuto
-
-0.979.1
-
 Conto speciale dei versamenti e viene distribuita in conformità delle
 disposizioni dell’allegato K, comma 2 a) ii).
 viii) Nel caso che si chiuda il Conto degli investimenti prima della liquidazione del Fondo, la parte degli attivi ivi depositati corrispondente alla
@@ -1611,6 +1588,18 @@ Conto degli investimenti ai termini dell’articolo V, sezione 12, comma g), sul
 Conto speciale dei versamenti, se non lo si sia chiuso, mentre il saldo
 della riduzione viene trasferito sul Conto delle risorse generali, per
 impiego immediato in operazioni e transazioni.
+
+14
+
+28
+
+Nuovo testo giusta il n. 2 della Dec. approvata del Consiglio dei governatori il
+5 mag. 2008, in vigore per la Svizzera dal 18 feb. 2011 (RU 2012 3619).
+
+Fondo monetario internazionale. Statuto
+
+0.979.1
+
 Sezione 7: Pubblicazione di relazioni
 a)
 
@@ -1626,10 +1615,10 @@ In qualsiasi momento, il Fondo può render nota ufficiosamente a uno Stato membr
 la propria posizione su ogni problema che sorga nell’applicazione del presente
 statuto. A maggioranza del settanta per cento dei voti complessivi, il Fondo può
 decidere di pubblicare una relazione, indirizzata a uno Stato membro, sulla situazione monetaria o economica di questo e sui relativi sviluppi, se essi tendano direttamente a provocare un grave squilibrio nella bilancia internazionale dei pagamenti
-degli Stati membri. Se lo Stato membro destinatario non è abilitato a nominare un
-amministratore, ha il diritto di farsi rappresentare in conformità del presente articolo,
-sezione 3, comma j). Il Fondo non pubblica relazioni che implichino modifiche della
-struttura essenziale dell’organizzazione economica degli Stati membri.
+degli Stati membri. Lo Stato membro destinatario ha il diritto di farsi rappresentare
+in conformità del presente articolo, sezione 3, comma j). Il Fondo non pubblica
+relazioni che implichino modifiche della struttura essenziale dell’organizzazione
+economica degli Stati membri.15
 Art. XIII
 
 Sede e depositari
@@ -1637,14 +1626,10 @@ Sede e depositari
 Sezione 1: Sede
 Il Fondo ha sede sul territorio dello Stato membro che detiene la quota più elevata;
 può avere agenzie o uffici sul territorio di altri Stati membri.
-
-29
-
-0.979.1
-
-Istituzioni di Bretton Woods
-
 Sezione 2: Depositari
+
+15
+
 a)
 
 Ciascuno Stato membro designa come depositario di tutte le disponibilità del
@@ -1663,6 +1648,16 @@ che effettui, il Fondo tiene debito conto delle spese di trasporto e delle sue
 probabili necessità. In circostanze gravi, il Consiglio dei direttori esecutivi
 può trasferire integralmente o parzialmente le disponibilità del Fondo in
 qualsiasi luogo che offra sicurezza sufficiente.
+
+Nuovo testo giusta il n. 7 dell’all. II della Ris. 66-2 del 15 dic. 2010, approvata dall’AF
+il 14 giu. 2012, entrata in vigore per la Svizzera il 26 gen. 2016 (RU 2016 2069 2067;
+FF 2011 8067).
+
+29
+
+0.979.1
+
+Istituzioni di Bretton Woods
 
 Sezione 3: Garanzia degli attivi del Fondo
 Ciascuno Stato membro garantisce tutti gli attivi del Fondo contro le perdite derivanti da fallimento o insolvenza del depositario da esso designato.
@@ -1687,13 +1682,6 @@ abrogano le restrizioni ancora vigenti in applicazione della presente sezione no
 appena si ritengano in grado di conseguire, senza simili restrizioni, l’equilibrio della
 propria bilancia dei pagamenti, secondo modalità che non ostacolino indebitamente
 il loro accesso alle risorse generali del Fondo.
-
-30
-
-Fondo monetario internazionale. Statuto
-
-0.979.1
-
 Sezione 3: Azione del Fondo in materia di restrizioni
 Il Fondo redige ogni anno una relazione sulle restrizioni di cambio vigenti in virtù
 del presente articolo, sezione 2. Ogni Stato membro che mantenga restrizioni
@@ -1704,11 +1692,18 @@ dell’insieme delle restrizioni contrarie alle disposizioni di ogni altro artic
 statuto. Allo Stato membro interessato viene accordato, per la risposta, un sufficiente
 lasso di tempo. Se il Fondo constati che lo Stato membro persiste a mantenere restrizioni incompatibili con gli scopi del Fondo medesimo, tale Stato membro diventa
 passibile di applicazione delle disposizioni dell’articolo XXVI, sezione 2, comma a).
+
+30
+
+Fondo monetario internazionale. Statuto
+
 Art. XV
+
+0.979.1
 
 Diritti speciali di prelievo
 
-Sezione 1:10 Autorizzazione di assegnare diritti speciali di prelievo
+Sezione 1:16 Autorizzazione di assegnare diritti speciali di prelievo
 a)
 
 Al fine di integrare, se e nella misura in cui si renderà necessario, gli strumenti di riserva esistenti, il Fondo è autorizzato ad assegnare diritti speciali
@@ -1734,18 +1729,6 @@ Tutte le operazioni e le transazioni relative ai diritti speciali di prelievo so
 del Fondo autorizzate dal presente statuto o in virtù di questo, sono effettuate attraverso il Conto generale. Le operazioni e le transazioni autorizzate dalla sezione 2
 dell’articolo XVII si effettuano attraverso sia il Conto generale sia il Conto speciale
 di prelievo.
-
-10
-
-Nuovo testo giusta il n. 1 della Dec. approvata dal Consiglio dei governatori il
-23 set. 1997, in vigore per la Svizzera dal 10 ago. 2009 (RU 2012 3619).
-
-31
-
-0.979.1
-
-Istituzioni di Bretton Woods
-
 Sezione 2: Separazione delle attività e dei beni
 Tutte le attività ed i beni che appartengono al Fondo sono iscritti nel Conto generale,
 ad eccezione delle risorse generali gestite secondo il disposto della sezione 2, comma b) dell’articolo V; resta inteso che le disponibilità e i beni acquistati ai sensi della
@@ -1758,6 +1741,18 @@ spese determinate dallo svolgimento delle operazioni del Conto speciale di preli
 sono pagate dal Fondo sul Conto generale, che è rimborsato periodicamente in diritti
 speciali di prelievo, mediante la ripartizione di tali spese tra i partecipanti, ai sensi
 dell’articolo XX, sezione 4, dopo una ragionevole valutazione delle stesse spese.
+
+16
+
+Nuovo testo giusta il n. 1 della Dec. approvata dal Consiglio dei governatori il
+23 set. 1997, in vigore per la Svizzera dal 10 ago. 2009 (RU 2012 3619).
+
+31
+
+0.979.1
+
+Istituzioni di Bretton Woods
+
 Sezione 3: Registrazioni e informazioni
 Le variazioni nelle disponibilità in diritti speciali di prelievo hanno effetto soltanto a
 partire dalla data della loro registrazione da parte del Fondo nelle scritture del Conto
@@ -1784,13 +1779,6 @@ Conto delle risorse generali con i partecipanti, conformemente alle disposizioni
 presente statuto, o con dei possessori abilitati, nel rispetto dei termini e delle condizioni prescritti dalla sezione 3 del presente articolo.
 Sezione 3: Altri possessori
 Il Fondo può:
-
-32
-
-Fondo monetario internazionale. Statuto
-
-0.979.1
-
 i)
 
 attribuire la qualità di possessore a Paesi non membri, a Paesi membri che
@@ -1808,7 +1796,14 @@ Si richiede la maggioranza dell’ottantacinque per cento dei voti complessivi p
 decisioni cui si riferisce il precedente numero i). I termini e le condizioni stabiliti dal
 Fondo sono conformi alle disposizioni del presente statuto e compatibili con il
 funzionamento corretto del Conto speciale di prelievo.
+
+32
+
+Fondo monetario internazionale. Statuto
+
 Art. XVIII
+
+0.979.1
 
 Assegnazione e annullamento dei diritti speciali di prelievo
 
@@ -1846,20 +1841,12 @@ c)
 
 Nella decisione relativa ad un periodo di base qualsiasi, il Fondo può stabilire, nonostante le disposizioni di cui ai commi a) e b) di cui sopra, che:
 i) la durata del periodo di base sia diversa da cinque anni; oppure che
-
-33
-
-0.979.1
-
-Istituzioni di Bretton Woods
-
-ii)
-
-le assegnazioni o gli annullamenti avvengano ad intervalli diversi da un
+ii) le assegnazioni o gli annullamenti avvengano ad intervalli diversi da un
 anno; oppure che
 iii) la base delle assegnazioni o degli annullamenti sia costituita dalle quote
 o dalle assegnazioni cumulative nette dei partecipanti in date diverse da
 quelle delle decisioni di assegnazione o di annullamento.
+
 d)
 
 Uno Stato membro che ottenga la qualità di partecipante dopo che un
@@ -1870,9 +1857,14 @@ partire dalla prima assegnazione successiva alla data in cui esso ha acquisito
 la qualità di partecipante. Qualora il Fondo decida che un membro che
 acquisisca la qualità di partecipante nel corso di un periodo di base debba
 ricevere le assegnazioni nel corso del restante periodo e qualora tale partecipante non fosse membro alle date stabilite ai commi b) e c) di cui sopra, il
+33
+
+0.979.1
+
+Istituzioni di Bretton Woods
+
 Fondo fissa la base sulla quale tali assegnazioni sono attribuite al suddetto
 partecipante.
-
 e)
 
 Ogni partecipante riceve le assegnazioni di diritti speciali di prelievo che gli
@@ -1901,17 +1893,13 @@ degli annullamenti nel restante periodo di durata di un periodo di base, modific
 durata di un periodo di base o iniziare un nuovo periodo di base qualora, in un
 momento qualsiasi, lo ritenga opportuno a causa di circostanze importanti ed impreviste.
 Sezione 4: Decisioni relative ad assegnazioni ed annullamenti
-a)
 
 34
 
-Le decisioni di cui alla sezione 2, commi a), b) e c) e alla sezione 3 del presente articolo sono prese dal Consiglio dei governatori sulla base delle pro-
+a)
 
-Fondo monetario internazionale. Statuto
+Le decisioni di cui alla sezione 2, commi a), b) e c) e alla sezione 3 del presente articolo sono prese dal Consiglio dei governatori sulla base delle proposte avanzate dal Direttore generale, sentito il Consiglio dei direttori esecutivi.
 
-0.979.1
-
-poste avanzate dal Direttore generale, sentito il Consiglio dei direttori esecutivi.
 b)
 
 Prima di formulare una qualsiasi proposta, il Direttore generale, dopo aver
@@ -1926,7 +1914,14 @@ c)
 
 Il Direttore generale avanza proposte:
 i) almeno entro sei mesi prima della fine di ogni periodo di base;
-ii) nel caso in cui non sia stata presa alcuna decisione in merito all’assegnazione o all’annullamento per un periodo di base, quando egli abbia
+
+Fondo monetario internazionale. Statuto
+
+0.979.1
+
+ii)
+
+nel caso in cui non sia stata presa alcuna decisione in merito all’assegnazione o all’annullamento per un periodo di base, quando egli abbia
 accertato che siano state osservate le disposizioni di cui al suindicato
 comma b);
 iii) allorché, ai sensi della sezione 3 del presente articolo, ritenga auspicabile che vengano variate le percentuali o la frequenza delle assegnazioni o
@@ -1938,7 +1933,6 @@ generale abbia accertato che nessuna delle proposte che egli ritiene compatibili
 di un’ampia adesione tra i partecipanti in conformità del comma b) di cui
 sopra, ne riferisce al Consiglio dei governatori e al Consiglio dei direttori
 esecutivi.
-
 d)
 
 È richiesta la maggioranza dell’ottantacinque per cento dei voti complessivi
@@ -1958,11 +1952,6 @@ a)
 
 Ogni partecipante è abilitato ad utilizzare i propri diritti speciali di prelievo
 per ottenere una somma equivalente di valuta da un altro partecipante designato ai sensi della sezione 5 di questo articolo.
-35
-
-0.979.1
-
-Istituzioni di Bretton Woods
 
 b)
 
@@ -1982,9 +1971,15 @@ Il Fondo può muovere rilievi al partecipante che effettui un’operazione o una
 transazione di cui ai precedenti commi b) e c) che il Fondo ritiene possa
 nuocere al processo di designazione conforme ai principi della sezione 5 del
 presente articolo o che, per altri versi, è incompatibile con le disposizioni
+
+35
+
+0.979.1
+
+Istituzioni di Bretton Woods
+
 dell’articolo XXII. Il partecipante che persistesse in tale linea di condotta è
 passibile delle sanzioni previste dall’articolo XXIII, sezione 2, comma b).
-
 Sezione 3: Condizioni di esistenza del bisogno
 a)
 
@@ -2014,20 +2009,13 @@ partecipante del principio enunciato al comma a) di cui sopra.
 Sezione 4: Obbligo di fornire valuta
 a)
 
-36
-
 Il partecipante designato dal Fondo secondo il disposto della sezione 5 del
 presente articolo, fornisce, a richiesta, ad un partecipante che utilizzi diritti
 speciali di prelievo ai sensi della sezione 2, comma a) del presente articolo,
 valuta convertibile di fatto. L’obbligo imposto ad un partecipante di fornire
-valuta non può superare il limite in corrispondenza del quale le sue disponibilità di diritti speciali di prelievo in eccesso alla sua assegnazione cumulativa abbiano raggiunto un ammontare pari a due volte l’assegnazione cumu-
-
-Fondo monetario internazionale. Statuto
-
-0.979.1
-
-lativa netta ricevuta o a quel limite più elevato convenuto tra il partecipante
+valuta non può superare il limite in corrispondenza del quale le sue disponibilità di diritti speciali di prelievo in eccesso alla sua assegnazione cumulativa abbiano raggiunto un ammontare pari a due volte l’assegnazione cumulativa netta ricevuta o a quel limite più elevato convenuto tra il partecipante
 ed il Fondo.
+
 b)
 
 Ogni partecipante può fornire valuta in misura superiore al limite obbligatorio o ad ogni limite più elevato convenuto.
@@ -2035,12 +2023,21 @@ Ogni partecipante può fornire valuta in misura superiore al limite obbligatorio
 Sezione 5: Designazione dei partecipanti chiamati a fornire valuta
 a)
 
+36
+
 Il Fondo fa sì che un partecipante sia in grado di utilizzare i propri diritti
 speciali di prelievo, designando i partecipanti che devono fornire valuta contro importi determinati di diritti speciali di prelievo ai fini delle sezioni 2,
 comma a) e 4 del presente articolo. Tale designazione avviene in conformità
 dei seguenti principi generali, integrati da quegli altri criteri che di volta in
 volta il Fondo ritiene opportuno adottare:
-i) un partecipante può essere designato se la posizione della sua bilancia
+
+Fondo monetario internazionale. Statuto
+
+0.979.1
+
+i)
+
+un partecipante può essere designato se la posizione della sua bilancia
 dei pagamenti e delle sue riserve lorde è sufficientemente forte; il che
 non esclude, tuttavia, la possibilità di designare partecipanti con forti
 posizioni di riserva, ma con bilance dei pagamenti che presentino
@@ -2054,7 +2051,6 @@ comma a) del presente articolo;
 iii) nella designazione dei partecipanti il Fondo accorda di norma la priorità
 a quelli che abbiano necessità di acquistare diritti speciali di prelievo,
 per poter raggiungere gli obiettivi di cui al numero ii) di cui sopra.
-
 b)
 
 Allo scopo di ottenere nel corso del tempo una ripartizione equilibrata delle
@@ -2079,15 +2075,10 @@ b)
 
 Le norme di ricostituzione possono essere oggetto di riesame in ogni
 momento e, se del caso, possono venire adottate nuove norme. A meno che
-non ne vengano adottate nuove norme o non venga decisa l’abrogazione del37
-
-0.979.1
-
-Istituzioni di Bretton Woods
-
-le norme concernenti la ricostituzione, continuano ad applicarsi le norme in
+non ne vengano adottate nuove norme o non venga decisa l’abrogazione delle norme concernenti la ricostituzione, continuano ad applicarsi le norme in
 vigore al momento del riesame. Per l’adozione, l’emendamento o l’abrogazione delle norme concernenti la ricostituzione è richiesta la maggioranza
 dell’ottantacinque per cento del totale dei voti complessivi.
+
 Sezione 7: Tassi di cambio
 a)
 
@@ -2097,6 +2088,12 @@ articolo, sono tali che un partecipante che utilizzi diritti speciali di preliev
 riceve lo stesso valore, qualunque siano le valute fornite e i partecipanti che
 le forniscano. Il Fondo adotta le norme necessarie a rendere operante questo
 principio.
+
+37
+
+0.979.1
+
+Istituzioni di Bretton Woods
 
 b)
 
@@ -2134,13 +2131,6 @@ Sezione 4: Ripartizione delle spese
 Quando sia stabilito di procedere al rimborso previsto dall’articolo XVI, sezione 2, il
 Fondo effettua a questo scopo prelevamenti sulle assegnazioni cumulative nette, allo
 stesso tasso per tutti i partecipanti.
-
-38
-
-Fondo monetario internazionale. Statuto
-
-0.979.1
-
 Sezione 5: Pagamento di interessi, provvigioni e quote di spesa
 L’interesse, le provvigioni e le quote di spesa sono pagati in diritti speciali di prelievo. Il partecipante che abbia bisogno di utilizzare diritti speciali di prelievo per
 pagare una provvigione o una quota di spesa, deve ed ha diritto di ottenerli contro
@@ -2150,10 +2140,20 @@ questa via un ammontare sufficiente di diritti speciali di prelievo, il partecip
 deve e può ottenerli da un partecipante a ciò designato dal Fondo contro valuta
 convertibile di fatto. I diritti speciali di prelievo acquistati dal partecipante dopo la
 scadenza del pagamento vengono dedotti dalle sue provvigioni non pagate, ed annullati.
+
+38
+
+Fondo monetario internazionale. Statuto
+
 Art. XXI
-a)
+
+17
+
+0.979.1
 
 Amministrazione del Conto generale e del Conto speciale di prelievo
+
+a)
 
 Il Conto generale e il Conto speciale di prelievo vengono amministrati in
 conformità delle disposizioni dell’articolo XII, fatto salvo quanto segue:
@@ -2161,34 +2161,27 @@ i) Per le riunioni del Consiglio dei governatori o per le decisoni da esso
 adottate in merito a questioni concernenti esclusivamente il Conto speciale di prelievo, si tiene conto, ai fini delle convocazioni o per determinare se esista il quorum necessario o se una decisione sia stata presa
 con la maggioranza dei voti prescritta, delle richieste o della presenza e
 dei voti dei governatori nominati dagli Stati che hanno la qualità di partecipanti.
-ii) Per le decisioni del Consiglio dei direttori esecutivi su questioni concernenti esclusivamente il Conto speciale di prelievo, hanno diritto di
-votare soltanto i direttori esecutivi nominati o eletti da almeno uno
-Stato membro che ha la qualità di partecipante. Ciascuno di questi direttori esecutivi ha diritto al numero di voti attribuiti allo Stato membro
-partecipante che lo ha nominato o agli Stati membri partecipanti con i
-cui voti è stato eletto. Per stabilire se sia stato raggiunto il quorum
-necessario o se una decisione sia stata presa con la maggioranza di voti
-prescritta, si tiene conto soltanto della presenza dei direttori esecutivi
-nominati od eletti dagli Stati membri che hanno la qualità di
-partecipanti e dei voti attribuiti a questi ultimi. Ai fini della presente
-disposizione, un accordo concluso secondo il disposto dell’articolo XII,
-sezione 3, numeri i) ii) abilita un direttore esecutivo a votare e ad
-esprimere il numero di voti attribuiti allo Stato membro.
+ii)17 Per le decisioni del Consiglio dei direttori esecutivi su questioni
+concernenti esclusivamente il Conto speciale di prelievo, hanno diritto
+di votare soltanto i direttori esecutivi eletti da almeno uno Stato
+membro che ha la qualità di partecipante. Ciascuno di questi direttori
+esecutivi ha diritto al numero di voti attribuiti agli Stati membri
+partecipanti con i cui voti è stato eletto. Per stabilire se sia stato
+raggiunto il quorum necessario o se una decisione sia stata presa con la
+maggioranza di voti prescritta, si tiene conto soltanto della presenza dei
+direttori esecutivi eletti dagli Stati membri che hanno la qualità di
+partecipanti e dei voti attribuiti a questi ultimi.
 iii) Per tutto quanto riguarda l’amministrazione generale del Fondo, ivi
 compresi i rimborsi ai sensi dell’articolo XVI, sezione 2 e per stabilire
 se una questione interessi contemporaneamente ai due conti o soltanto
 al Conto speciale di prelievo, le decisioni vengono prese come se si trattasse esclusivamente del Conto generale. Le decisioni relative al metodo di computo del diritto speciale di prelievo, all’accettazione e al possesso di diritti speciali di prelievo nel Conto delle risorse generali del
 Conto generale e alla loro utilizzazione, come ogni altra decisione relativa alle operazioni e alle transazioni effettuate attraverso il Conto delle
 risorse generali del Conto generale e il Conto speciale di prelievo sono
-39
-
-0.979.1
-
-Istituzioni di Bretton Woods
-
 prese alle maggioranze prescritte per le decisioni relative alle questioni
 che concernono esclusivamente ciascuno dei due conti. Ciò deve essere
 indicato in ogni decisione riguardante questioni concernenti il Conto
 speciale di prelievo.
+
 b)
 
 Oltre ai privilegi e alle immunità accordate ai sensi dell’articolo IX del presente statuto, i diritti speciali di prelievo e le operazioni e le transazioni di
@@ -2200,14 +2193,25 @@ Qualsiasi questione di interpretazione delle disposizioni del presente statuto
 su problemi concernenti esclusivamente il Conto speciale di prelievo è
 sottoposta al Consiglio dei direttori esecutivi, in conformità dell’articolo
 XXIX, comma a), soltanto a richiesta di un partecipante. In tutti i casi in cui
-il Consiglio dei direttori esecutivi ha deciso su una questione di interpretazione concernente esclusivamente il Conto speciale di prelievo, solo un
+il Consiglio dei direttori esecutivi ha deciso su una questione di inter-
+
+Nuovo testo giusta il n. 8 dell’all. II della Ris. 66-2 del 15 dic. 2010, approvata dall’AF
+il 14 giu. 2012, entrata in vigore per la Svizzera il 26 gen. 2016 (RU 2016 2069 2067;
+FF 2011 8067).
+
+39
+
+0.979.1
+
+Istituzioni di Bretton Woods
+
+pretazione concernente esclusivamente il Conto speciale di prelievo, solo un
 partecipante può chiedere che la questione venga deferita al Consiglio dei
 governatori, secondo quanto disposto dall’articolo XXIX, comma b). Il
 Consiglio dei governatori decide se un governatore nominato da uno Stato
 membro che non abbia la qualità di partecipante ha diritto di votare al
 Comitato di interpretazione su questioni che riguardino esclusivamente il
 Conto speciale di prelievo.
-
 d)
 
 Nel caso dovesse sorgere una divergenza tra il Fondo ed un partecipante che
@@ -2226,23 +2230,19 @@ speciale di prelievo e l’adeguato impiego dei diritti speciali di prelievo, co
 speciali di prelievo lo strumento principale di riserva del sistema monetario internazionale.
 Art. XXIII
 
-Sospensione delle operazioni e transazioni in diritti speciali
-di prelievo
+Sospensione delle operazioni e transazioni in diritti speciali di
+prelievo
 
 Sezione 1: Disposizioni di emergenza
 Nel caso di emergenza o di circostanze impreviste, tali da minacciare lo svolgimento
 delle operazioni del Fondo per quanto attiene al Conto speciale di prelievo, il Consiglio dei direttori esecutivi può, a maggioranza dell’ottantacinque per cento dei voti
 complessivi, decidere di sospendere, per un periodo non superiore all’anno, l’applicazione di qualsiasi disposizione relativa ai diritti speciali di prelievo. In tal caso
-
-40
-
-Fondo monetario internazionale. Statuto
-
-0.979.1
-
 diventano esecutive le disposizioni di cui all’articolo XXVII, sezione 1, commi b),
 c) e d).
 Sezione 2: Mancato adempimento degli obblighi
+
+40
+
 a)
 
 Qualora il Fondo accerti il mancato adempimento, da parte di un partecipante, degli obblighi di cui all’articolo XIX, sezione 4, il Fondo può sospendere
@@ -2252,6 +2252,10 @@ b)
 
 Qualora il Fondo accerti il mancato adempimento, da parte di un partecipante, di uno qualsiasi degli altri suoi obblighi relativi ai diritti speciali di prelievo, il Fondo può sospendere il diritto del partecipante ad utilizzare i diritti
 speciali di prelievo acquistati dopo la sospensione.
+
+Fondo monetario internazionale. Statuto
+
+0.979.1
 
 c)
 
@@ -2300,12 +2304,7 @@ prelievo, in qualsiasi momento, inviando una comunicazione scritta al Fondo
 presso la sede centrale. La cessazione della partecipazione diventa operante
 dalla data di ricevimento di tale comunicazione.
 
-41
-
-0.979.1
 b)
-
-Istituzioni di Bretton Woods
 
 Qualora un partecipante receda dal Fondo si presume che abbia simultaneamente cessato di partecipare al Conto speciale di prelievo.
 
@@ -2318,6 +2317,12 @@ speciali di prelievo, salvo autorizzazione altrimenti concordata ai sensi del
 seguente comma c), al fine di facilitare un regolamento o ai sensi delle
 sezioni 3, 5 e 6 del presente articolo o dell’allegato H. L’interesse e le commissioni maturate alla data della cessazione della partecipazione e le spese
 ripartite prima di tale data, ma non ancora pagate, sono regolati in diritti speciali di prelievo.
+
+41
+
+0.979.1
+
+Istituzioni di Bretton Woods
 
 b)
 
@@ -2357,12 +2362,6 @@ I diritti speciali di prelievo in tal modo riacquistati ed i diritti speciali di
 acquistati dal partecipante uscente, ai sensi delle disposizioni del presente statuto,
 per effettuare un versamento dovuto sulla base di un accordo di regolamento o ai
 sensi dell’allegato H e che vengono dedotti da tale versamento, sono annullati.
-42
-
-Fondo monetario internazionale. Statuto
-
-0.979.1
-
 Sezione 5: Regolamento degli obblighi verso un partecipante uscente
 Quando il Fondo deve riacquistare diritti speciali di prelievo detenuti da un partecipante uscente, tale acquisto è effettuato con valuta fornita dai partecipanti designati
 dal Fondo; questi partecipanti sono designati in conformità dei principi enunciati
@@ -2372,6 +2371,13 @@ cambio un ammontare equivalente di diritti speciali di prelievo. Su autorizzazio
 del Fondo, tuttavia, un partecipante uscente può utilizzare i propri diritti speciali di
 prelievo per acquistare propria moneta o valuta convertibile di fatto o qualunque
 altro attivo da un qualsiasi altro possessore.
+
+42
+
+Fondo monetario internazionale. Statuto
+
+0.979.1
+
 Sezione 6: Transazioni sul Conto delle risorse generali
 Allo scopo di facilitare il regolamento con un partecipante uscente, il Fondo può
 decidere che questi:
@@ -2417,14 +2423,8 @@ Fondo e dai partecipanti ai sensi del presente statuto, ad eccezione di quelli
 previsti dal presente articolo, dall’articolo XX, dall’articolo XXI, comma d),
 dall’articolo XXIV, dall’articolo XXIX, comma c) e dall’allegato H, così
 come quelli che risultino da ogni accordo raggiunto ai sensi dell’articolo
-
-43
-
-0.979.1
-
-Istituzioni di Bretton Woods
-
 XXIV, fatto salvo quanto disposto dall’allegato H, comma 4 e dall’allegato I.
+
 c)
 
 In caso di liquidazione del Conto speciale di prelievo, l’interesse e le provvigioni maturati fino alla data di tale liquidazione e le spese ripartite prima
@@ -2434,7 +2434,12 @@ ammontare uguale alla assegnazione cumulativa netta di diritti speciali di
 prelievo ed ogni altro ammontare dovuto per effetto della partecipazione al
 Conto speciale di prelievo.
 
+43
+
+0.979.1
 d)
+
+Istituzioni di Bretton Woods
 
 La liquidazione del Conto speciale di prelievo è effettuata secondo le modalità previste dall’allegato I.
 
@@ -2446,12 +2451,7 @@ Sezione 1: Diritto di ritiro degli Stati membri
 Ogni partecipante può recedere dal Fondo, in qualsiasi momento, inviando una
 comunicazione scritta al Fondo presso la sede centrale. Il ritiro diventa operante
 dalla data di ricevimento di tale comunicazione.
-Sezione 2 11: Ritiro obbligatorio
-
-11
-
-44
-
+Sezione 2 18: Ritiro obbligatorio
 a)
 
 Qualora uno Stato membro non adempia ad uno degli obblighi contenuti nel
@@ -2478,23 +2478,28 @@ d)
 
 Saranno adottate norme esecutive allo scopo di assicurare che, prima che si
 proceda nei confronti di uno Stato membro con misure di cui ai precedenti
-
-Nuovo testo giusta il n. 2 del D approvato dal Consiglio dei governatori il 28 giu. 1990,
-in vigore per la Svizzera dall’11 nov. 1992 (RU 1993 2351).
-
-Fondo monetario internazionale. Statuto
-
-0.979.1
-
 commi a), b) o e), il Fondo lo informi tempestivamente degli addebiti ad
 esso mossi e gli sia data la possibilità di esporre le sue ragioni, sia
 verbalmente sia per iscritto.
+
 Sezione 3: Regolamento dei conti degli Stati membri in caso di ritiro
 Qualora uno Stato membro receda dal Fondo, cessano le operazioni e le transazioni
 normali del Fondo nella sua valuta e viene concordato con ragionevole sollecitudine
 il regolamento di tutte le pendenze tra il Fondo e lo Stato membro. Qualora non si
 pervenisse sollecitamente ad un accordo, vengono applicate le norme di cui all’allegato J.
+
+18
+
+44
+
+Nuovo testo giusta il n. 2 del Dec. approvata dal Consiglio dei governatori il 28 giu. 1990,
+in vigore per la Svizzera dall’11 nov. 1992 (RU 1993 2351).
+
+Fondo monetario internazionale. Statuto
+
 Art. XXVII
+
+0.979.1
 
 Disposizioni di eccezione
 
@@ -2542,14 +2547,9 @@ b)
 La decisione del Consiglio dei governatori di liquidare il Fondo implica la
 cessazione di tutte le operazioni e transazioni che abbiano un oggetto diverso
 dal recupero e dalla liquidazione graduale delle sue attività nonché dal regolamento delle sua passività; vengono pure a cessare tutti gli impegni assunti
-dagli Stati membri ai sensi del presente statuto, ad eccezione di quelli previ45
-
-0.979.1
-
-Istituzioni di Bretton Woods
-
-sti dal presente articolo, dall’articolo XXIX, comma c), dal comma 7
+dagli Stati membri ai sensi del presente statuto, ad eccezione di quelli previsti dal presente articolo, dall’articolo XXIX, comma c), dal comma 7
 dell’allegato J e dall’allegato K.
+
 c)
 
 La liquidazione è effettuata secondo le modalità previste dall’allegato K.
@@ -2560,10 +2560,15 @@ a)
 Ogni proposta, da parte di uno Stato membro, di un governatore o del Consiglio dei direttori esecutivi, intesa ad apportare modifiche al presente statuto
 viene inoltrata al presidente del Consiglio dei governatori, il quale la trasmette a quest’ultimo. Se il Consiglio approva l’emendamento proposto, il
 Fondo chiede a tutti gli Stati membri, con lettera circolare o telegramma, se
+45
+
+0.979.1
+
+Istituzioni di Bretton Woods
+
 lo accettino. Quando l’emendamento proposto sia stato accettato dai tre
 quinti degli Stati membri, che dispongano dell’ottantacinque per cento dei
 voti complessivi, il Fondo ne informa tutti gli Stati membri mediante comunicazione ufficiale.
-
 b)
 
 Fatte salve le disposizioni del precedente comma a), è necessario il consenso
@@ -2581,16 +2586,18 @@ data della comunicazione ufficiale, a meno che nella lettera circolare o telegra
 
 Art. XXIX
 
-46
-
 Interpretazione
 
-a)
-
-Ogni questione di interpretazione delle questioni del presente statuto che
+a)19 Ogni questione di interpretazione delle questioni del presente statuto che
 sorgano tra uno Stato membro e il Fondo oppure tra Stati membri, viene
 sottoposta, per decisione, al Consiglio dei direttori esecutivi. Se la questione
-riguarda in particolare uno Stato membro non abilitato a nominare il direttore esecutivo, lo Stato membro interessato ha la facoltà di farsi rappresentare, in conformità dell’articolo XII, sezione 3, comma j).
+riguarda in particolare uno Stato membro, lo Stato membro interessato ha la
+facoltà di farsi rappresentare, in conformità dell’articolo XII, sezione 3,
+comma j).
+
+19
+
+46
 
 b)
 
@@ -2602,13 +2609,9 @@ di un voto. Il Consiglio dei governatori determina la composizione del comitato,
 diverse votazioni. Ogni decisione adottata da tale comitato è una decisione
 del Consiglio dei governatori, a meno che questo non decida altrimenti, a
 maggioranza dell’ottantacinque per cento dei voti complessivi. In attesa che
-
-Fondo monetario internazionale. Statuto
-
-0.979.1
-
 il Consiglio dei governatori si pronunci, se lo ritiene necessario, il Fondo
 può agire in conformità della decisione del Consiglio dei direttori esecutivi.
+
 c)
 
 Per ogni eventuale disaccordo tra il Fondo e uno Stato membro uscente
@@ -2617,10 +2620,18 @@ membro, si adisce un tribunale composto di tre arbitri: uno designato dal
 Fondo, il secondo dallo Stato membro o dall’ex Stato membro mentre il
 terzo è un superarbitro nominato, a meno che le Parti non decidano
 altrimenti, dal presidente della Corte internazionale di giustizia o da un’altra
+
+Nuovo testo giusta il n. 9 dell’all. II della Ris. 66-2 del 15 dic. 2010, approvata dall’AF
+il 14 giu. 2012, entrata in vigore per la Svizzera il 26 gen. 2016 (RU 2016 2069 2067;
+FF 2011 8067).
+
+Fondo monetario internazionale. Statuto
+
+0.979.1
+
 autorità eventualmente prevista in un regolamento adottato dal Fondo. Il
 superarbitro ha pieni poteri di dirimere tutte le questioni procedurali sulle
 quali manchi l’accordo delle Parti.
-
 Art. XXX
 
 Spiegazione dei termini
@@ -2661,26 +2672,20 @@ Per pagamenti per transazioni correnti, si intendono i pagamenti il cui oggetto 
 1) tutti i pagamenti dovuti nell’ambito del commercio estero e delle altre
 operazioni correnti, compresi i servizi, oltre alle normali agevolazioni
 bancarie e creditizie a breve termine;
-
+2) i pagamenti dovuti per interessi su prestiti o per redditi netti da altri
+investimenti;
+3) i pagamenti di importo modesto per l’ammortamento di prestiti o di
+investimenti diretti;
+4) l’invio di fondi di importo modesto per oneri di famiglia.
+Il Fondo può, previa consultazione degli Stati membri interessati, decidere se
+alcune transazioni specifiche debbano essere considerate come transazioni
+correnti o come transazioni in capitale.
 47
 
 0.979.1
 
 Istituzioni di Bretton Woods
 
-2)
-3)
-4)
-
-i pagamenti dovuti per interessi su prestiti o per redditi netti da altri
-investimenti;
-i pagamenti di importo modesto per l’ammortamento di prestiti o di
-investimenti diretti;
-l’invio di fondi di importo modesto per oneri di famiglia.
-
-Il Fondo può, previa consultazione degli Stati membri interessati, decidere se
-alcune transazioni specifiche debbano essere considerate come transazioni
-correnti o come transazioni in capitale.
 e)
 
 Per assegnazione cumulativa netta di diritti speciali di prelievo, si intende
@@ -2736,19 +2741,19 @@ b)
 
 Ciascuno Stato diviene membro del Fondo alla data del deposito a suo nome
 dello strumento di cui al precedente comma a), restando inteso che nessuno
-
-Fondo monetario internazionale. Statuto
-
-0.979.1
-
 Stato può divenire membro prima dell’entrata in vigore del presente statuto
 ai sensi del presente articolo, sezione 1.
+
 c)
 
 Il governo degli Stati Uniti d’America informa il governo di tutti gli Stati
 elencati all’allegato A e il governo di tutti gli Stati la cui adesione sia approvata in conformità dell’articolo II, sezione 2, riguardo alle firme apposte al
 presente accordo e degli strumenti di cui al precedente comma a) che siano
 stati depositati.
+
+Fondo monetario internazionale. Statuto
+
+0.979.1
 
 d)
 
@@ -2797,128 +2802,444 @@ membri a norma delle disposizioni dell’articolo II, sezione 2.
 Istituzioni di Bretton Woods
 
 Allegato A
-Quote
 
-(in mio
-di dollari
-USA)
+Quote proposte20
+(In mio. DSP)
+Quota
 
-Quote
-
-(in mio
-di dollari
-USA)
-
+Afghanistan
+Albania
+Algeria
+Angola
+Antigua e Barbuda
+Arabia Saudita
+Argentina
+Armenia
 Australia
+Austria
+Azerbaigian
+Bahama
+Bahrein
+Bangladesh
+Barbados
 Belgio
+Belize
+Benin
+Bhutan
+Bielorussia
 Bolivia
+Bosnia e Erzegovina
+Botswana
 Brasile
-Canada
-Cecoslovacchia
-Cile
-Cina
-Colombia
-Costa Rica
-Cuba
-Danimarca*
-Repubblica Dominicana
-Ecuador
-Egitto
-El Salvador
-Etiopia
-Filippine
-Francia
-Grecia
-Guatemala
-Haiti
-Honduras
-
-200
-225
-10
-150
-300
-125
-50
-550
-50
-5
-50
-–
-5
-5
-45
-2,5
-6
-15
-450
-40
-5
-5
-2,5
-
-India
-Iran
-Iraq
-Islanda
-Jugoslavia
-Liberia
-Lussemburgo
-Messico
-Nicaragua
-Norvegia
-Nuova Zelanda
-Paesi Bassi
-Panama
-Paraguay
-Perù
-Polonia
-Regno Unito
-Stati Uniti d’America
-Repubblica Sudafricana
-Unione delle Repubbliche
-Socialiste Sovietiche
-Uruguay
-Venezuela
-
-400
-25
-8
-1
-60
-0,5
-10
-90
-2
-50
-50
-275
-0,5
-2
-25
-125
-300
-2750
-100
-
-*
+Brunei Darussalam
+Bulgaria
+Burkina Faso
+Burundi
+Cambogia
+20
 
 50
 
-1200
-15
-15
+323,8
+139,3
+1 959,3
+740,1
+20,0
+9 992,6
+3 187,3
+128,8
+6 572,4
+3 932,0
+391,7
+182,4
+395,0
+1 066,6
+94,5
+6 410,7
+26,7
+123,8
+20,4
+681,5
+240,1
+265,2
+197,2
+11 042,0
+301,3
+896,3
+120,4
+154,0
+175,0
 
-La quota della Danimarca sarà determinata dal Fondo dopo che il Governo danese si sarà
-dichiarato disposto a firmare il presente Accordo, ma senza attenderne la firma.
+Nuovo testo giusta l’all. I della Ris. 66-2 del 15 dic. 2010, approvata dall’AF il 14 giu.
+2012, entrata in vigore per la Svizzera il 26 gen. 2016 (RU 2016 2069 2067; FF 2011
+8067).
+
+0.979.1
 
 Fondo monetario internazionale. Statuto
 
+Quota
+
+Camerun
+Canada
+Capo Verde
+Ceca, Repubblica
+Centrafricana, Repubblica
+Ciad
+Cile
+Cina
+Cipro
+Colombia
+Comore
+Congo, Repubblica del
+Congo, Repubblica Democratica del
+Corea del Sud
+Costa d’Avorio
+Costa Rica
+Croazia
+Danimarca
+Dominica
+Dominicana, Repubblica
+Ecuador
+Egitto
+El Salvador
+Emirati Arabi Uniti
+Eritrea
+Estonia
+Etiopia
+Figi
+Filippine
+Finlandia
+Francia
+Gabon
+Gambia
+Georgia
+Germania
+Ghana
+Giamaica
+Giappone
+
+276,0
+11 023,9
+23,7
+2 180,2
+111,4
+140,2
+1 744,3
+30 482,9
+303,8
+2 044,5
+17,8
+162,0
+1 066,0
+8 582,7
+650,4
+369,4
+717,4
+3 439,4
+11,5
+477,4
+697,7
+2 037,1
+287,2
+2 311,2
+36,6
+243,6
+300,7
+98,4
+2 042,9
+2 410,6
+20 155,1
+216,0
+62,2
+210,4
+26 634,4
+738,0
+382,9
+30 820,5
+51
+
 0.979.1
+
+Istituzioni di Bretton Woods
+
+Quota
+
+Gibuti
+Giordania
+Grecia
+Grenada
+Guatemala
+Guinea
+Guinea Equatoriale
+Guinea-Bissau
+Guyana
+Haiti
+Honduras
+India
+Indonesia
+Iran
+Iraq
+Irlanda
+Islanda
+Israele
+Italia
+Kazakistan
+Kenya
+Kirghizistan
+Kiribati
+Kosovo
+Kuwait
+Laos
+Lesotho
+Lettonia
+Libano
+Liberia
+Libia
+Lituania
+Lussemburgo
+Macedonia
+Madagascar
+Malawi
+Malaysia
+Maldive
+52
+
+31,8
+343,1
+2 428,9
+16,4
+428,6
+214,2
+157,5
+28,4
+181,8
+163,8
+249,8
+13 114,4
+4 648,4
+3 567,1
+1 663,8
+3 449,9
+321,8
+1 920,9
+15 070,0
+1 158,4
+542,8
+177,6
+11,2
+82,6
+1 933,5
+105,8
+69,8
+332,3
+633,5
+258,4
+1 573,2
+441,6
+1 321,8
+140,3
+244,4
+138,8
+3 633,8
+21,2
+
+0.979.1
+
+Fondo monetario internazionale. Statuto
+
+Quota
+
+Mali
+Malta
+Marocco
+Marshall, Isole
+Mauritania
+Maurizio
+Messico
+Micronesia
+Moldova
+Mongolia
+Montenegro
+Mozambico
+Myanmar
+Namibia
+Nepal
+Nicaragua
+Niger
+Nigeria
+Norvegia
+Nuova Zelanda
+Oman
+Paesi Bassi
+Pakistan
+Palau
+Panama
+Papua Nuova Guinea
+Paraguay
+Perù
+Polonia
+Portogallo
+Qatar
+Regno Unito
+Romania
+Ruanda
+Russia
+Saint Kitts e Nevis
+Saint Vincent e Grenadine
+Salomone, Isole
+
+186,6
+168,3
+894,4
+4,9
+128,8
+142,2
+8 912,7
+7,2
+172,5
+72,3
+60,5
+227,2
+516,8
+191,1
+156,9
+260,0
+131,6
+2 454,5
+3 754,7
+1 252,1
+544,4
+8 736,5
+2 031,0
+4,9
+376,8
+263,2
+201,4
+1 334,5
+4 095,4
+2 060,1
+735,1
+20 155,1
+1 811,4
+160,2
+12 903,7
+12,5
+11,7
+20,8
+53
+
+0.979.1
+
+Istituzioni di Bretton Woods
+
+Quota
+
+Samoa
+San Marino
+Santa Lucia
+São Tomé e Príncipe
+Seicelle
+Senegal
+Serbia
+Sierra Leone
+Singapore
+Siria
+Slovacchia
+Slovenia
+Somalia
+Spagna
+Sri Lanka
+Stati Uniti d’America
+Sudafrica
+Sudan
+Suriname
+Svezia
+Svizzera
+Swaziland
+Tagikistan
+Tanzania
+Thailandia
+Timor Est
+Togo
+Tonga
+Trinidad e Tobago
+Turkmenistan
+Tuvalu
+Ucraina
+Uganda
+Ungheria
+Uruguay
+Uzbekistan
+Vanuatu
+Venezuela
+54
+
+16,2
+49,2
+21,4
+14,8
+22,9
+323,6
+654,8
+207,4
+3 891,9
+1 109,8
+1 001,0
+586,5
+163,4
+9 535,5
+578,8
+82 994,2
+3 051,2
+630,2
+128,9
+4 430,0
+5 771,1
+78,5
+174,0
+397,8
+3 211,9
+25,6
+146,8
+13,8
+469,8
+238,6
+2,5
+2 011,8
+361,0
+1 940,0
+429,1
+551,2
+23,8
+3 722,7
+
+0.979.1
+
+Fondo monetario internazionale. Statuto
+
+Quota
+
+Vietnam
+Yemen
+Zambia
+Zimbabwe
+
+1 153,1
+487,0
+978,2
+706,8
+
+55
+
+0.979.1
+
+Istituzioni di Bretton Woods
+
 Allegato B
 
-Disposizioni transitorie riguardanti il riacquisto, il pagamento
-di sottoscrizioni aggiuntive, l’oro e alcune questioni operative
+Disposizioni transitorie riguardanti il riacquisto, il pagamento di
+sottoscrizioni aggiuntive, l’oro e alcune questioni operative
 1. Gli Stati membri che hanno contratto obblighi di riacquisto, a norma dell’articolo
 V, sezione 7, comma b), prima della data del secondo emendamento del presente
 statuto e che non vi hanno adempiuto a tale data devono farlo non oltre la o le date
@@ -2959,14 +3280,15 @@ statuto, disposizioni aventi effetto equivalente ai provvedimenti previsti ai se
 commi a) e b), il Fondo deve:
 a)
 
+56
+
 vendere l’oro detenuto al 31 agosto 1975, sino a concorrenza di 25 milioni di
 once d’oro fino, agli Stati membri che erano tali a quella data e che accettino
 di acquistarne, in quantitativi proporzionali alle rispettive quote alla data
-51
+
+Fondo monetario internazionale. Statuto
 
 0.979.1
-
-Istituzioni di Bretton Woods
 
 suddetta. Per ogni vendita a uno Stato membro ai sensi del presente comma
 a) il pagamento avviene nella rispettiva moneta a un prezzo pari, al momento
@@ -2993,11 +3315,12 @@ del Fondo gli altri attivi detenuti da questo in seguito ad accordi conclusi in 
 accordi conclusi in conformità del comma b), conserva il diritto di disporne vengono
 trasferiti sul Conto speciale dei versamenti.
 
-52
-
-Fondo monetario internazionale. Statuto
+57
 
 0.979.1
+
+Istituzioni di Bretton Woods
+
 Allegato C
 
 Parità
@@ -3036,11 +3359,11 @@ effetto ai fini del presente statuto. Ad ogni Stato membro che modifichi la pari
 della sua moneta nonostante le obiezioni del Fondo si applicano le disposizioni
 dell’articolo XXVI, sezione 2. Il Fondo deve dissuadere gli Stati membri dal mantenere una parità irrealistica.
 
-53
+58
+
+Fondo monetario internazionale. Statuto
 
 0.979.1
-
-Istituzioni di Bretton Woods
 
 8. La parità della moneta di uno Stato membro fissata in conformità delle disposizioni del presente statuto non è più in vigore ai fini del presente statuto se lo Stato
 membro interessato informa il Fondo della propria intenzione di porvi fine. Il Fondo
@@ -3066,23 +3389,23 @@ comune e se la modifica non incide sul valore del diritto speciale di prelievo. 
 Fondo, lo Stato membro interessato gli notifichi di non desiderare una modifica della
 parità della sua moneta in base alla suddetta decisione.
 
-54
-
-Fondo monetario internazionale. Statuto
+59
 
 0.979.1
-Allegato D13
+
+Istituzioni di Bretton Woods
+
+Allegato D21
 
 Il Collegio
 1 a)
 
-Ogni Stato membro che nomina un direttore esecutivo ed ogni gruppo di
-Stati membri che incarica un direttore esecutivo eletto di esprimere il numero di voti attribuitogli nominano come membro del Collegio un consigliere,
-il quale deve essere un governatore o un ministro del governo di uno Stato
-membro o una persona di rango comparabile, e possono nominare un massimo di sette associati. A maggioranza dell’ottantacinque per cento dei voti
-complessivi, il Consiglio dei governatori può modificare il numero di associati che si possono nominare. Il consigliere o associato resta in funzione
-sino alla nomina del suo successore o sino alla successiva elezione ordinaria
-dei direttori esecutivi, se questa abbia luogo prima della nomina.
+Ogni Stato membro e ogni gruppo di Stati membri che incaricano un direttore esecutivo di esprimere il numero di voti attribuitogli nominano come
+membro del Collegio un consigliere, il quale deve essere un governatore o
+un ministro del governo di uno Stato membro o una persona di rango comparabile, e possono nominare un massimo di sette associati. A maggioranza
+dell’ottantacinque per cento dei voti complessivi, il Consiglio dei governatori può modificare il numero di associati che si possono nominare. Il consigliere o associato resta in funzione sino alla nomina del suo successore o
+sino alla successiva elezione ordinaria dei direttori esecutivi, se questa abbia
+luogo prima della nomina.
 
 b)
 
@@ -3119,17 +3442,20 @@ membri può esprimere separatamente i voti attribuiti a ciascuno Stato membro de
 essere espresso da un direttore esecutivo, lo Stato membro interessato può
 accordarsi con un consigliere perché questi esprima il numero di voti attribuitogli.
 
-13
+21
 
-Emendato mediante il n. 4 del D approvato dal Consiglio dei governatori il
-28 giu. 1990, in vigore per la Svizzera dall’11 nov. 1992 (RU 1993 2351).
+60
 
-55
+Emendato mediante il n. 4 del Dec. approvata dal Consiglio dei governatori il 28 giu.
+1990 (RU 1993 2351) ed i n. 10 a 12 dell’all. II della della Ris. 66-2 del 15 dic. 2010,
+approvata dall’AF il 14 giu. 2012, entrata in vigore per la Svizzera il 26 gen. 2016
+(RU 2016 2069 2067; FF 2011 8067).
 
-0.979.1
+Fondo monetario internazionale. Statuto
+
 c)
 
-Istituzioni di Bretton Woods
+0.979.1
 
 Nell’esercizio dei poteri delegatigli dal Consiglio dei governatori, il Collegio
 non può prendere decisioni incompatibili con una decisione presa dal suddetto Consiglio; nell’esercizio dei poteri delegatigli dal Consiglio dei governatori, il Consiglio dei direttori esecutivi non può prendere decisioni incompatibili con una decisione presa dal suddetto Consiglio o dal Collegio.
@@ -3168,30 +3494,36 @@ e ad ogni altra persona abilitata ad assistere a una riunione del Collegio.
 
 e)
 
-Ai fini del precedente comma b) e del comma b) del precedente paragrafo 3,
-un accordo concluso, ai termini dell’articolo XII, sezione 3, comma i) numero ii), da uno Stato membro o da uno Stato membro avente la qualità di partecipante abilita un consigliere a votare e ad esprimere il numero di voti
-attribuito allo Stato membro interessato.
-
-f)
-
-Quando un direttore esecutivo è abilitato ad esprimere i voti attribuiti ad uno
-Stato membro in virtù della sezione 3 (i, v) dell’articolo XII, il consigliere
-nominato dal gruppo di Stati i cui membri hanno eletto il direttore esecutivo
-è abilitato a votare e a esprimere i voti attribuiti a questo Stato membro. Si
-assume che quest’ultimo abbia partecipato alla nomina del consigliere abilitato a votare e ad esprimere i voti attribuitigli.
+Quando un direttore esecutivo è abilitato a esprimere i voti attribuiti a uno
+Stato membro in virtù dell’articolo XII, sezione 3, comma i) numero iii), il
+consigliere nominato dal gruppo di Stati i cui membri hanno eletto il direttore esecutivo è abilitato a votare e a esprimere i voti attribuiti a questo Stato
+membro. Si assume che quest’ultimo abbia partecipato alla nomina del consigliere abilitato a votare e ad esprimere i voti attribuitigli.
 
 6. È inteso che l’articolo XII, sezione 2, comma a), prima frase contiene un riferimento al Collegio.
 
-56
-
-Fondo monetario internazionale. Statuto
+61
 
 0.979.1
-Allegato E
 
-Elezione dei direttori esecutivi
-1. I direttori esecutivi elettivi sono eletti col suffragio dei governatori aventi diritto
-al voto.
+Istituzioni di Bretton Woods
+
+Allegato E22
+
+Disposizioni transitorie relative ai direttori esecutivi
+1. In seguito all’entrata in vigore del presente allegato:
+a)
+
+Ogni direttore esecutivo nominato ai sensi dell’ex articolo XII, sezione 3,
+comma b) numero i) o comma c), e in carica immediatamente prima
+dell’entrata in vigore del presente allegato, si considera essere stato eletto
+dallo Stato membro che lo ha nominato; e
+
+b)
+
+ogni direttore esecutivo che immediatamente prima dell’entrata in vigore del
+presente allegato ha espresso, ai sensi dell’ex articolo XII, sezione 3, comma
+i) numero ii), il numero di voti di uno Stato membro, si considera essere stato eletto da tale Stato membro.
+
 2. Per l’elezione dei direttori esecutivi, ogni governatore avente diritto al voto, dà
 tutti i voti di cui dispone ai sensi dell’articolo XII, sezione 5, comma a) ad una sola
 persona. 1 quindici candidati che ottengono il maggior numero di voti sono eletti
@@ -3214,10 +3546,24 @@ hanno portato il numero di suffragi in favore di un eletto a più del quattro pe
 si considera che il governatore gli ha dato tutti i suoi voti, anche se, in questo modo,
 il totale dei voti espressi supera il nove per cento.
 6. Se, dopo il secondo scrutinio, non risultino eletti quindici candidati, si procede
-con le stesse modalità a scrutini supplementari fino all’elezione di quindici candidati, a meno che, dopo l’elezione del quattordicesimo direttore esecutivo, il quindicesimo non possa essere validamente eletto a maggioranza semplice dei restanti voti:
+con le stesse modalità a scrutini supplementari fino all’elezione di quindici candidati, a meno che, dopo l’elezione del quattordicesimo direttore esecutivo, il quindice-
+
+22
+
+62
+
+Aggiornato dal n. 13 dell’all. II della della Ris. 66-2 del 15 dic. 2010, approvata dall’AF
+il 14 giu. 2012, entrata in vigore per la Svizzera il 26 gen. 2016 (RU 2016 2069 2067;
+FF 2011 8067).
+
+Fondo monetario internazionale. Statuto
+
+0.979.1
+
+simo non possa essere validamente eletto a maggioranza semplice dei restanti voti:
 egli è considerato eletto con la totalità dei suddetti voti.
 
-57
+63
 
 0.979.1
 
@@ -3229,7 +3575,7 @@ Designazione
 Durante il primo periodo di base, le regole in materia di designazione sono le
 seguenti:
 
-58
+64
 
 a)
 
@@ -3291,7 +3637,7 @@ in diritti speciali di prelievo e le loro altre riserve.
 se le circostanze giustifichino la sospensione prevista all’articolo XXIII, sezione 2,
 comma b).
 
-59
+65
 
 0.979.1
 
@@ -3331,7 +3677,7 @@ fine alla propria partecipazione, il regolamento dei conti tra il Fondo e il gov
 partecipante si effettua conformemente alle disposizioni contenute nell’articolo
 XXV e nell’allegato I.
 
-60
+66
 
 Fondo monetario internazionale. Statuto
 
@@ -3380,7 +3726,7 @@ Fondo riacquista dapprima i diritti speciali di prelievo dai partecipanti la cui
 proporzione è maggiore, fino a che questa proporzione sia ricondotta al livello di quella immediatamente inferiore; il Fondo riacquista allora i diritti speciali di prelievo detenuti da questi partecipanti secondo la loro assegnazione
 cumulativa netta fino a che la loro proporzione sia condotta al livello di
 quella immediatamente inferiore; e questo processo continua fino ad esaurimento dei fondi disponibili per i riacquisti.
-61
+67
 
 0.979.1
 
@@ -3422,7 +3768,7 @@ ai residenti nel suo territorio. Ogni partecipante soggetto a questo obbligo acc
 indennizzare gli altri partecipanti per le perdite derivanti dalla differenza fra il valore
 in base al quale il Fondo ha distribuito la suddetta valuta ai sensi del presente allegato e il valore realizzato da tali partecipanti al momento della sua utilizzazione.
 
-62
+68
 
 0.979.1
 
@@ -3467,7 +3813,7 @@ recede dall’organizzazione, deve acquistarla presso il Fondo, a condizione che
 l’acquirente sia abilitato ad usare le risorse generali del Fondo e che questa valuta sia
 disponibile ai sensi del precedente paragrafo 4.
 
-63
+69
 
 0.979.1
 
@@ -3499,7 +3845,7 @@ sezione 2 nei sei mesi successivi alla data del ritiro di uno Stato membro, si r
 le pendenze tra il Fondo e lo Stato membro in conformità delle disposizioni
 dell’articolo XXVII, sezione 2 e dell’allegato K.
 
-64
+70
 
 Fondo monetario internazionale. Statuto
 
@@ -3564,7 +3910,7 @@ per determinare gli importi dovuti, e
 ii) ogni disponibilità eccedentaria di oro e valuta tra tutti gli Stati membri,
 in proporzione alle loro quote.
 
-65
+71
 
 0.979.1
 
@@ -3607,12 +3953,12 @@ prezzi di mercato.
 misura dei possibile in conformità delle disposizioni dell’articolo III, sezione 2,
 comma b) del presente statuto.
 
-66
+72
 
 Fondo monetario internazionale. Statuto
 
 0.979.1
-Allegato L14
+Allegato L23
 
 Sospensione dei diritti di voto
 In caso di sospensione di uno Stato membro dai diritti di voto ai sensi della sezione 2
@@ -3627,8 +3973,8 @@ membri in virtù dell’articolo XXVIII, comma b o che portano esclusivamente su
 b)
 
 Nominare o partecipare alla nomina di un governatore o di un governatore
-supplente, di un consigliere o di un consigliere supplente, nonché nominare,
-eleggere o partecipare all’elezione di un direttore esecutivo.
+supplente, di un consigliere o di un consigliere supplente, nonché eleggere o
+partecipare all’elezione di un direttore esecutivo.
 
 2. Lo Stato non può esprimere i voti attribuitigli in nessun organo del Fondo. Essi
 non sono conteggiati nel numero complessivo di voti fatta eccezione per:
@@ -3659,20 +4005,22 @@ al massimo a decorrere dalla data della sospensione.
 
 c)
 
-Il direttore esecutivo nominato o eletto da uno Stato membro o alla cui elezione lo Stato abbia partecipato, è sollevato dal proprio incarico, fatto salvo
-il caso in cui il direttore esecutivo in questione sia abilitato ad esprimere il
-numero di voti di altri Stati che non abbiano perso i propri diritti di voto, nel
-qual caso:
+Il direttore esecutivo eletto da uno Stato membro o alla cui elezione lo Stato
+abbia partecipato, è sollevato dal proprio incarico, fatto salvo il caso in cui il
+direttore esecutivo in questione sia abilitato ad esprimere il numero di voti di
+altri Stati che non abbiano perso i propri diritti di voto, nel qual caso:
 i) se mancano più di ottanta giorni alla successiva elezione ordinaria di
 direttori esecutivi, gli Stati membri summenzionati eleggono, a maggioranza dei voti espressi, un nuovo direttore esecutivo che resterà in fun-
 
-14
+23
 
-Introdotto dal n. 2 del D approvato dal Consiglio dei governatori il 28 giu. 1990
+Introdotto dal n. 2 del Dec. approvata dal Consiglio dei governatori il 28 giu. 1990
 (RU 1993 2351). Aggiornato dal n. 3 della Dec. approvata del Consiglio dei governatori il
-28 apr. 2008, in vigore per la Svizzera dal 3 mar. 2011 (RU 2012 3619).
+28 apr. 2008 (RU 2012 3619) e dai n. 14 e 15 dell’all. II della della Ris. 66-2 del 15 dic.
+2010, approvata dall’AF il 14 giu. 2012, entrata in vigore per la Svizzera il 26 gen. 2016
+(RU 2016 2069 2067; FF 2011 8067).
 
-67
+73
 
 0.979.1
 
@@ -3693,15 +4041,16 @@ vicino quando queste sono discusse in sede di Consiglio dei governatori, collegi
 consiglio dei direttori esecutivi, ma non quando sono esaminate dai comitati di tali
 organi.
 
-68
+74
+
+0.979.1
 
 Fondo monetario internazionale. Statuto
 
-0.979.1
-Allegato M15
+Allegato M24
 
-Assegnazione speciale di diritti speciali di prelievo
-a titolo eccezionale
+Assegnazione speciale di diritti speciali di prelievo a titolo
+eccezionale
 1. Fatto salvo il paragrafo 4, qualsiasi Stato membro che, il 19 settembre 1997,
 partecipa al Conto speciale di prelievo percepisce, il trentesimo giorno successivo
 alla data di entrata in vigore del quarto emendamento del presente Statuto,
@@ -3735,12 +4084,12 @@ dei diritti speciali di prelievo che i partecipanti di cui al comma c) hanno per
 1 e, dall’altro lato, le assegnazioni cumulative nette dei diritti speciali di
 prelievo che questi partecipanti hanno percepito in virtù dell’articolo
 
-15
+24
 
 Introdotto dal n. 2 della Dec. approvata dal Consiglio dei governatori il 23 set. 1997,
 in vigore per la Svizzera dal 10 ago. 2009 (RU 2012 3619).
 
-69
+75
 
 0.979.1
 
@@ -3797,7 +4146,7 @@ diritti speciali di prelievo ai fini dello Statuto, tranne che per i calcoli ai 
 del presente allegato. I diritti speciali di prelievo di un partecipante detenuti
 su un conto bloccato al momento in cui pone termine alla sua partecipazione
 
-70
+76
 
 Fondo monetario internazionale. Statuto
 
@@ -3819,16 +4168,170 @@ Fatte salve le disposizioni del presente paragrafo, è mantenuto il principio
 della separazione del Conto generale e del Conto speciale di prelievo, come
 pure il carattere di attivo di riserva incondizionato dei diritti speciali di prelievo.
 
-71
+77
 
 0.979.1
 
 Istituzioni di Bretton Woods
 
-Campo d’applicazione il 20 giugno 201416
+Risoluzione 66-2 del 15 dicembre 2010
+sulla Quattordicesima revisione generale delle quote e sulla
+riforma del Consiglio dei direttori esecutivi25
+Considerato che il Consiglio dei direttori esecutivi ha presentato al Consiglio dei
+governatori un rapporto intitolato «Quattordicesima revisione generale delle quote e
+riforma del Consiglio dei direttori esecutivi», di seguito indicato come «Rapporto»;
+e
+considerato che il Comitato monetario e finanziario internazionale nel suo piano di
+misure di aprile 2009 ha invitato il Consiglio dei direttori esecutivi ad anticipare di
+due anni, a gennaio 2011, il termine per completare la Quattordicesima revisione
+generale delle quote; e
+considerato che il Consiglio dei direttori esecutivi ha raccomandato l’aumento delle
+quote degli Stati membri del Fondo come risultato della Quattordicesima revisione
+generale delle quote; e
+considerato che il Consiglio dei direttori esecutivi ha raccomandato un emendamento allo Statuto per costituire un Consiglio dei direttori esecutivi composto solo da
+direttori esecutivi eletti; e
+considerato che il Consiglio dei direttori esecutivi ha raccomandato che, successivamente alla prima elezione regolare dei direttori esecutivi dopo l’entrata in vigore
+dell’emendamento allo Statuto approvato dal Consiglio dei governatori con la Risoluzione 63-2, un direttore esecutivo eletto da sette o più membri avrà la facoltà di
+nominare due supplenti; e
+considerato che il presidente del Consiglio dei governatori ha chiesto al segretario
+del Fondo di sottoporre la proposta del Consiglio dei direttori esecutivi al Consiglio
+dei governatori; e
+considerato che il Rapporto del Consiglio dei direttori esecutivi, in cui questi formula la sua proposta, è stato sottoposto dal segretario del Fondo al Consiglio dei governatori; e
+considerato che il Consiglio dei direttori esecutivi ha chiesto al Consiglio dei governatori di votare sulla seguente Risoluzione, senza riunione, in conformità con la
+sezione 13 del Regolamento del Fondo,
+di conseguenza il Consiglio dei governatori, viste le raccomandazioni e il citato
+Rapporto del Consiglio dei direttori esecutivi, decide quanto segue:
+
+Aumento delle quote degli Stati membri
+1. Il Fondo monetario internazionale propone che, conformemente alle disposizioni
+della presente Risoluzione, le quote degli Stati membri del Fondo siano aumentate
+fino all’ammontare indicato a fianco ai nomi dei rispettivi Stati elencati nell’Allegato I.
+
+25
+
+78
+
+RU 2016 2069 2067; FF 2011 8067
+
+Fondo monetario internazionale. Statuto
+
+0.979.1
+
+2. L’aumento della quota di uno Stato membro come proposto dalla presente Risoluzione diverrà effettivo soltanto se lo Stato in questione avrà acconsentito per
+scritto all’aumento entro il termine previsto dal paragrafo 4 seguente e ne abbia
+pagato al Fondo il pieno ammontare entro i termini previsti dal paragrafo 5 seguente,
+considerato che nessuno Stato membro con arretrati consistenti in riacquisti, oneri o
+imposte scadute nei confronti del Conto delle risorse generali può acconsentire
+all’aumento della sua quota né pagare tale aumento fino a quando non abbia soddisfatto le precedenti obbligazioni.
+3. Nessun aumento delle quote proposto dalla presente Risoluzione diventerà effettivo prima che:
+(i)
+
+il Consiglio dei direttori esecutivi abbia determinato che gli Stati membri
+detentori di almeno il settanta per cento del totale delle quote al 5 novembre
+2010 hanno acconsentito per scritto all’aumento della loro quota;
+
+(ii) la proposta di emendamento allo Statuto secondo l’Allegato II della presente
+Risoluzione sia entrata in vigore; e
+(iii) la proposta di emendamento allo Statuto approvata dalla Risoluzione del
+Consiglio dei governatori 63-2 sia entrata in vigore.
+Ciascuno Stato membro si impegna a concordare le misure necessarie per adempiere
+i requisiti possibilmente entro la riunione ministeriale del 2012. Si chiede al Consiglio dei direttori esecutivi di monitorare, ogni quattro mesi, i progressi fatti nell’attuazione di tali misure.
+4. Le notifiche in conformità con il paragrafo 2 di cui sopra dovranno essere inoltrate da un funzionario dello Stato membro debitamente autorizzato ed essere recapitate
+al Fondo entro le 18.00, ora di Washington, del 31 dicembre 2011, premesso che il
+Consiglio dei direttori esecutivi può estendere il termine a propria discrezione.
+5. Ciascuno Stato membro pagherà al Fondo l’aumento della propria quota entro e
+non oltre 30 giorni a contare (a) dalla data in cui avrà notificato il proprio consenso
+al Fondo oppure, se successiva a tale data, (b) dalla data in cui siano stati adempiuti i
+requisiti di cui al precedente paragrafo 3, premesso che il Consiglio dei direttori
+esecutivi può estendere il termine a propria discrezione.
+6. Nel decidere in merito a una proroga per il consenso o per il pagamento di un
+aumento delle quote, il Consiglio dei direttori esecutivi presterà particolare attenzione alla situazione degli Stati membri i quali potrebbero ancora voler dare il proprio
+consenso all’aumento della quota o pagare tale aumento, compresi gli Stati membri
+con arretrati ancora pendenti consistenti in riacquisti, oneri o imposte scadute nei
+confronti del Conto delle risorse generali, qualora il Fondo ritenga che tali Stati
+stiano collaborando con esso per adempiere dette obbligazioni.
+7. Per gli Stati membri che non hanno ancora espresso il loro consenso per un
+aumento delle quote in base all’Undicesima revisione generale e alla Risoluzione del
+Consiglio dei governatori 63-2, il termine per il pagamento di tale aumento sarà la
+data determinata ai sensi del paragrafo 4.
+8. Ciascuno Stato membro pagherà il 25 per cento dell’aumento spettantegli o in
+diritti speciali di prelievo o in valute di altri Stati membri, così come specificato dal
+
+79
+
+0.979.1
+
+Istituzioni di Bretton Woods
+
+Fondo e con il loro consenso, o tramite qualsiasi altra combinazione di diritti speciali
+di prelievo e tali valute. Il saldo dell’aumento sarà pagato da ciascuno Stato membro
+nella sua valuta.
+Formula di calcolo delle quote e Quindicesima revisione generale delle quote
+9. Si chiede al Consiglio dei direttori esecutivi di completare la revisione della
+formula di calcolo delle quote entro gennaio 2013.
+10. Si chiede al Consiglio dei direttori esecutivi di presentare uno scadenzario per
+completare la Quindicesima revisione generale delle quote entro gennaio 2014. Ci si
+attende che ogni possibile riallineamento produca un aumento delle quote relative
+delle economie dinamiche in linea con le loro posizioni relative all’economia mondiale, e quindi con ogni probabilità un aumento della quota complessiva dei Paesi
+emergenti e in sviluppo. Saranno adottate iniziative per proteggere la partecipazione
+e la rappresentanza degli Stati membri più poveri.
+Riesame dei Nuovi accordi di credito (NAC)
+11. Alla luce del proposto aumento delle quote relativo alla Quattordicesima revisione generale delle quote, si chiede al Consiglio dei direttori esecutivi e ai partecipanti ai Nuovi accordi di credito (NAC) di rivedere tali accordi entro novembre
+2011, con una corrispondente riduzione delle risorse provenienti dai NAC e mantenendo le partecipazioni relative dei Paesi partecipanti. Tale revisione dovrebbe
+diventare effettiva non appena i requisiti di cui al paragrafo 3 della presente Risoluzione saranno adempiuti e i pagamenti delle quote relative alla partecipazione minima di cui al paragrafo 3 comma (i) della presente Risoluzione saranno stati effettuati.
+Proposta di emendamento allo Statuto del Fondo monetario internazionale
+relativa alla Riforma del Consiglio dei direttori esecutivi (riforma della governance)
+12. La proposta di emendamento allo Statuto del Fondo monetario internazionale
+riportata nell’Allegato II alla presente Risoluzione (Proposta di emendamento relativa alla Riforma del Consiglio dei direttori esecutivi) è approvata.
+13. Il segretario è invitato a chiedere a tutti gli Stati membri del Fondo, con lettera
+circolare, telegramma o con un altro mezzo di comunicazione rapido, se essi accettano, ai sensi di quanto previsto dall’Articolo XXVIII dello Statuto, la proposta di
+emendamento relativa alla Riforma del Consiglio dei direttori esecutivi.
+14. La comunicazione da inviare a tutti gli Stati membri conformemente al paragrafo 13 della presente Risoluzione specificherà che la proposta di emendamento relativa alla Riforma del Consiglio dei direttori esecutivi entrerà in vigore per tutti gli
+Stati membri a partire dalla data in cui il Fondo certificherà, con formale comunicazione indirizzata a tutti gli Stati membri, che i tre quinti degli Stati membri aventi
+l’ottantacinque per cento del potere di voto totale hanno accettato la riforma proposta.
+
+80
+
+Fondo monetario internazionale. Statuto
+
+0.979.1
+
+Secondo direttore esecutivo supplente
+15. Successivamente alla prima elezione regolare dei direttori esecutivi dopo
+l’entrata in vigore dell’emendamento allo Statuto approvato dal Consiglio dei
+governatori con la Risoluzione 63-2, ogni direttore esecutivo eletto da sette o più
+Stati membri avrà la facoltà di nominare due supplenti.
+16. Nel caso vengano nominati due direttori esecutivi supplenti, il direttore esecutivo dovrà designare con notifica al segretario del Fondo: (i) il supplente che agirà in
+nome e per conto del direttore esecutivo qualora quest’ultimo non sia presente ed
+entrambi i supplenti siano presenti, e (ii) il supplente che eserciterà i poteri del
+direttore esecutivo ai sensi dell’articolo XII sezione 3 comma (f). Con notifica al
+segretario del Fondo, il direttore esecutivo ha facoltà di cambiare queste designazioni in qualsiasi momento.
+Numero e composizione del Consiglio dei direttori esecutivi
+17. Il Consiglio dei governatori prende nota di quanto segue: (i) l’impegno a ridurre,
+al fine di dare maggiore rappresentatività ai mercati emergenti e ai Paesi in sviluppo,
+il numero dei direttori esecutivi rappresentanti Paesi europei avanzati non più tardi
+della prima elezione ordinaria dei direttori esecutivi successiva alla data in cui i
+requisiti di cui al paragrafo 3 della presente Risoluzione saranno adempiuti, e (ii)
+l’impegno degli Stati membri del Fondo a mantenere un Consiglio dei direttori
+esecutivi formato da 24 membri, e a rivedere la composizione del Consiglio in
+questione ogni otto anni a partire dalla data in cui i requisiti di cui al paragrafo 3
+della presente Risoluzione saranno adempiuti.
+Allegati I e II26
+
+26
+
+Le mod.possono essere consultate sotto RU 2016 2069.
+
+81
+
+0.979.1
+
+Istituzioni di Bretton Woods
+
+Campo d’applicazione il 20 giugno 201427
 Stati partecipanti
 
-Accettazione17
+Accettazione28
 Dichiarazione di
 successione (S)
 
@@ -3910,11 +4413,11 @@ Cipro
 18 giugno
 21 dicembre
 
-16
+27
 
-17
+28
 
-72
+82
 
 Entrata in vigore
 
@@ -4046,7 +4549,7 @@ Fondo monetario internazionale. Statuto
 
 Stati partecipanti
 
-Accettazione17
+Accettazione28
 Dichiarazione di
 successione (S)
 
@@ -4276,7 +4779,7 @@ Entrata in vigore
 1967
 1945
 1945
-73
+83
 
 0.979.1
 
@@ -4284,7 +4787,7 @@ Istituzioni di Bretton Woods
 
 Stati partecipanti
 
-Accettazione17
+Accettazione28
 Dichiarazione di
 successione (S)
 
@@ -4378,7 +4881,7 @@ Oman
 31 agosto
 23 dicembre
 
-74
+84
 
 Entrata in vigore
 
@@ -4523,7 +5026,7 @@ Fondo monetario internazionale. Statuto
 
 Stati partecipanti
 
-Accettazione17
+Accettazione28
 Dichiarazione di
 successione (S)
 
@@ -4753,7 +5256,7 @@ Entrata in vigore
 1993
 1962
 1949
-75
+85
 
 0.979.1
 
@@ -4761,7 +5264,7 @@ Istituzioni di Bretton Woods
 
 Stati partecipanti
 
-Accettazione17
+Accettazione28
 Dichiarazione di
 successione (S)
 
@@ -4805,7 +5308,7 @@ Zimbabwe
 23 settembre
 29 settembre
 
-76
+86
 
 Entrata in vigore
 
