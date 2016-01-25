@@ -4,8 +4,8 @@ sr: "0.415.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/1990/1749_1749_1749"
 title: "Europäisches Übereinkommen vom 19. August 1985 über Gewalttätigkeiten und Ausschreitungen von Zuschauern bei Sportanlässen, insbesondere bei Fussballspielen"
 lang: "de"
-version: "2012-01-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/1749_1749_1749/20120125/de/pdf-a/fedlex-data-admin-ch-eli-cc-1990-1749_1749_1749-20120125-de-pdf-a.pdf"
+version: "2016-01-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/1749_1749_1749/20160126/de/pdf-a/fedlex-data-admin-ch-eli-cc-1990-1749_1749_1749-20160126-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Von der Bundesversammlung genehmigt am 21. Juni 19902
 Schweizerische Ratifikationsurkunde hinterlegt am 24. September 1990
 In Kraft getreten für die Schweiz am 1. November 1990
 
-(Stand am 25. Januar 2012)
+(Stand am 26. Januar 2016)
 
 Die Mitgliedstaaten des Europarates sowie die übrigen Mitgliedstaaten des
 Europäischen Kulturabkommens3, welche dieses Übereinkommen unterzeichnen,
@@ -63,6 +63,7 @@ SR 0.440.1
 Turnen und Sport
 
 sind wie folgt übereingekommen:
+
 Art. 1
 
 Ziel des Übereinkommens
@@ -96,8 +97,7 @@ die enge Zusammenarbeit und den Austausch zweckdienlicher Informationen zwischen
 
 c)
 
-Gesetze anzuwenden oder nötigenfalls zu schaffen, die vorsehen, dass Personen, die sich im Zusammenhang mit Gewalttätigkeiten und Ausschreitungen von Zuschauern einer Straftat schuldig machen, angemessen bestraft
-oder mit angemessenen Verwaltungsmassnahmen belegt werden.
+Gesetze anzuwenden oder nötigenfalls zu schaffen, die vorsehen, dass Personen, die sich im Zusammenhang mit Gewalttätigkeiten und Ausschreitungen von Zuschauern einer Straftat schuldig machen, angemessen bestraft oder mit angemessenen Verwaltungsmassnahmen belegt werden.
 
 2. Die Parteien verpflichten sich, die verantwortungsbewusste Organisation und das
 ordnungsgemässe Verhalten der Supportervereine sowie die Bezeichnung von Vertrauensleuten aus dem Kreis ihrer Mitglieder zu fördern, welche die Kontrolle und
@@ -106,11 +106,10 @@ Auswärtsspiele zu begleiten haben.
 3. Die Parteien fördern im Rahmen der gesetzlichen Möglichkeiten die Koordinierung der Organisation der Reisen ab dem Herkunftsort in Zusammenarbeit mit den
 Vereinen, organisierten Supportern und den Reisebüros, um zu verhindern, dass
 mögliche Unruhestifter zu den Spielen reisen.
-
 2
 
-Ausschreitungen von Zuschauern bei Sportanlässen.
-Europäisches Übereinkommen
+Gewalttätigkeiten und Ausschreitungen von Zuschauern bei Sportanlässen,
+insbesondere bei Fussballspielen. Europäisches Übereink.
 
 0.415.3
 
@@ -223,8 +222,8 @@ Stadien – soweit es nötig und zweckmässig ist – Kriterien festgelegt werde
 der Sicherheit der Zuschauer und der Verhinderung von Gewalttätigkeiten unter
 4
 
-Ausschreitungen von Zuschauern bei Sportanlässen.
-Europäisches Übereinkommen
+Gewalttätigkeiten und Ausschreitungen von Zuschauern bei Sportanlässen,
+insbesondere bei Fussballspielen. Europäisches Übereink.
 
 0.415.3
 
@@ -316,8 +315,8 @@ Genehmigung beim Generalsekretär, die Frist eines Monats abgelaufen ist.
 
 6
 
-Ausschreitungen von Zuschauern bei Sportanlässen.
-Europäisches Übereinkommen
+Gewalttätigkeiten und Ausschreitungen von Zuschauern bei Sportanlässen,
+insbesondere bei Fussballspielen. Europäisches Übereink.
 
 0.415.3
 
@@ -418,8 +417,8 @@ h)
 
 jede Notifikation nach Artikel 16 sowie den Zeitpunkt, an dem die Kündigung wirksam wird.
 
-Ausschreitungen von Zuschauern bei Sportanlässen.
-Europäisches Übereinkommen
+Gewalttätigkeiten und Ausschreitungen von Zuschauern bei Sportanlässen,
+insbesondere bei Fussballspielen. Europäisches Übereink.
 
 0.415.3
 
@@ -437,7 +436,7 @@ Staat, der zum Beitritt zu diesem Übereinkommen eingeladen worden ist, beglaubi
 
 Turnen und Sport
 
-Geltungsbereich am 25. Januar 20125
+Geltungsbereich am 26. Januar 20165
 Vertragsstaaten
 
 Ratifikation
@@ -445,6 +444,8 @@ Beitritt (B)
 Nachfolgeerklärung (N)
 Unterzeichnet ohne
 Ratifikationsvorbehalt (U)
+
+Inkrafttreten
 
 Albanien
 Armenien
@@ -465,6 +466,7 @@ Lettland
 Liechtenstein
 Litauen*
 Luxemburg
+Marokko
 Mazedonien
 Monaco
 Montenegro
@@ -481,87 +483,71 @@ Serbien
 Slowakei
 Slowenien
 Spanien
-Tschechische Republik
 
-28. September
+28. September 1999
 23. März
-28. März
-24. August
-29. Dezember
-16. Oktober
-19. August
-30. März
-18. Februar
-16. Januar
-17. März
-26. Oktober
-23. Januar
-8. November
-27. Januar
-9. Dezember
-24. Januar
-4. Juli
-10. Februar
-30. März
-28. November
-6. Juni
-30. Dezember
-14. April
-4. Februar
-21. April
-26. Juni
-19. Mai
-12. Februar
-13. September
-24. September
-28. Februar
-6. Mai
-2. Juli
-16. Juli
-28. April
-
-5
-
-10
-
-Inkrafttreten
-
-1999
 2004
+28. März
 2000 U
+24. August
 1990
-1994 N
+29. Dezember 1994 N
+16. Oktober
 1996
+19. August
 1985 U
+30. März
 2005
+18. Februar
 2003
+16. Januar
 1987
+17. März
 1987
+26. Oktober
 1988
+23. Januar
 1986
-1985
+8. November 1985
+27. Januar
 1993 N
+9. Dezember 2003
+24. Januar
 2003
-2003
+4. Juli
 2000
+10. Februar
 1988
+17. Januar
+2013 B
+30. März
 1994 N
-2003
+28. November 2003
+6. Juni
 2006 N
-1988
+30. Dezember 1988
+14. April
 1987 U
+4. Februar
 1988
+21. April
 1995
+26. Juni
 1987
+19. Mai
 1998
+12. Februar
 1991 B
-1985 U
-1990
+13. September 1985 U
+24. September 1990
+28. Februar
 2001 B
+6. Mai
 1993 U
+2. Juli
 1992 N
+16. Juli
 1987
-1995 U
 
 1. November 1999
 1. Mai
@@ -596,6 +582,8 @@ Inkrafttreten
 1. September 2000
 1. April
 1988
+1. März
+2013
 1. Mai
 1994
 1. Januar
@@ -624,17 +612,17 @@ Inkrafttreten
 1993
 1. September 1992
 1. September 1987
-1. Juni
-1995
 
-AS 1990 1758, 1991 946, 2005 1153 und 2012 625.
+5
+
+10
+
+AS 1990 1749, 1991 946, 2005 1153, 2012 625 und 2016 497.
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
 EDA (www.eda.admin.ch/vertraege).
 
-0.415.3
-
-Ausschreitungen von Zuschauern bei Sportanlässen.
-Europäisches Übereinkommen
+Gewalttätigkeiten und Ausschreitungen von Zuschauern bei Sportanlässen,
+insbesondere bei Fussballspielen. Europäisches Übereink.
 
 Vertragsstaaten
 
@@ -644,28 +632,33 @@ Nachfolgeerklärung (N)
 Unterzeichnet ohne
 Ratifikationsvorbehalt (U)
 
+Tschechische Republik
 Türkei
 Ukraine
 Ungarn
 Vereinigtes Königreich
 Zypern
 
+28. April
 30. November
 13. März
 18. April
 19. August
 22. Juni
 
-*
+0.415.3
 
 Inkrafttreten
 
+1995 U
 1990
 2002
 1990 U
 1985 U
 1987
 
+1. Juni
+1995
 1. Januar
 1991
 1. Mai
@@ -676,7 +669,7 @@ Inkrafttreten
 1. August
 1987
 
-Vorbehalte und Erklärungen.
+* Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
 und englischen Texte können auf der Internetseite des Europarates:
 http://conventions.coe.int/ eingesehen oder bei der Direktion für Völkerrecht,

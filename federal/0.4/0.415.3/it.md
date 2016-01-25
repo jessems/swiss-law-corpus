@@ -4,8 +4,8 @@ sr: "0.415.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/1990/1749_1749_1749"
 title: "Convenzione europea del 19 agosto 1985 sulla violenza e i disordini degli spettatori durante le manifestazioni sportive, segnatamente nelle partite di calcio"
 lang: "it"
-version: "2012-01-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/1749_1749_1749/20120125/it/pdf-a/fedlex-data-admin-ch-eli-cc-1990-1749_1749_1749-20120125-it-pdf-a.pdf"
+version: "2016-01-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/1749_1749_1749/20160126/it/pdf-a/fedlex-data-admin-ch-eli-cc-1990-1749_1749_1749-20160126-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approvata dall’Assemblea federale il 21 giugno 19902
 Istrumenti di ratificazione depositati dalla Svizzera il 24 settembre 1990
 Entrata in vigore per la Svizzera il 1° novembre 1990
 
-(Stato 25 gennaio 2012)
+(Stato 26 gennaio 2016)
 
 Gli Stati membri del Consiglio d’Europa e gli altri Stati parte nella Convenzione
 culturale europea3, firmatari della presente Convenzione,
@@ -49,13 +49,13 @@ Risoluti a cooperare e a intraprendere azioni comuni allo scopo di prevenire e c
 hanno convenuto quanto segue:
 
 RU 1990 1749; FF 1990 I 1
-1
-Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc.
-della presente Raccolta.
-2
+Dal testo originale francese.
 RU 1990 1748
-3
 RS 0.440.1
+
+1
+2
+3
 
 1
 
@@ -113,7 +113,8 @@ Prevenire e controllare tale violenza o tali disordini, e segnatamente:
 
 2
 
-Disordini degli spettatori durante le manifestazioni sportive
+Violenza e disordini degli spettatori durante le manifestazioni sportive,
+segnatamente nelle partite di calcio. Conv. europea
 
 0.415.3
 
@@ -181,13 +182,13 @@ autorità sportive nazionali competenti.
 2. Prima delle partite o dei tornei internazionali tra club e squadre rappresentative, le
 Parti interessate invitano le loro autorità competenti, segnatamente le organizzazioni
 sportive, ad individuare le partite durante le quali siano da temere atti di violenza o
-disordini degli spettatori. Qualora venga segnalata una partita di questo tipo, le
 3
 
 0.415.3
 
 Ginnastica e sport
 
+disordini degli spettatori. Qualora venga segnalata una partita di questo tipo, le
 autorità competenti del Paese ospite prendono i provvedimenti per una concertazione
 tra le autorità interessate. Tale concertazione deve tenersi appena possibile; essa
 dovrebbe aver luogo al più tardi due settimane prima della data prevista per la partita e
@@ -243,15 +244,17 @@ Comunicazione delle informazioni
 
 Ogni Parte trasmette al Segretario Generale del Consiglio d’Europa, in una delle
 lingue ufficiali del Consiglio d’Europa, tutte le informazioni pertinenti relative alla
-legislazione e alle altre misure, concernenti il calcio o altri sport, che la stessa ha preso
-al fine di conformarsi alle disposizioni della presente Convenzione.
+
 4
 
-Disordini degli spettatori durante le manifestazioni sportive
-
-Art. 8
+Violenza e disordini degli spettatori durante le manifestazioni sportive,
+segnatamente nelle partite di calcio. Conv. europea
 
 0.415.3
+
+legislazione e alle altre misure, concernenti il calcio o altri sport, che la stessa ha preso
+al fine di conformarsi alle disposizioni della presente Convenzione.
+Art. 8
 
 Comitato permanente
 
@@ -353,7 +356,8 @@ il Segretario Generale del Consiglio d’Europa.
 
 6
 
-Disordini degli spettatori durante le manifestazioni sportive
+Violenza e disordini degli spettatori durante le manifestazioni sportive,
+segnatamente nelle partite di calcio. Conv. europea
 
 0.415.3
 
@@ -456,12 +460,13 @@ alla presente Convenzione.
 
 0.415.3
 
-Disordini degli spettatori durante le manifestazioni sportive
+Violenza e disordini degli spettatori durante le manifestazioni sportive,
+segnatamente nelle partite di calcio. Conv. europea
 
-Campo d’applicazione il 25 gennaio 20125
+Campo d’applicazione il 26 gennaio 20165
 Stati partecipanti
 
-Ratifica
+Ratificazione
 Adesione (A)
 Dichiarazione di
 successione (S)
@@ -491,6 +496,7 @@ Liechtenstein
 Lituania*
 Lussemburgo*
 Macedonia
+Marocco
 Monaco
 Montenegro
 Norvegia
@@ -503,8 +509,6 @@ Russia
 Serbia
 Slovacchia
 Slovenia
-Spagna
-Svezia
 
 28 settembre
 23 marzo
@@ -529,6 +533,7 @@ Svezia
 4 luglio
 10 febbraio
 30 marzo
+17 gennaio
 28 novembre
 6 giugno
 14 aprile
@@ -541,8 +546,6 @@ Svezia
 28 febbraio
 6 maggio
 2 luglio
-16 luglio
-13 settembre
 
 5
 
@@ -571,6 +574,7 @@ Entrata in vigore
 2000
 1988
 1994 S
+2013 A
 2003
 2006 S
 1987 F
@@ -583,8 +587,6 @@ Entrata in vigore
 2001 A
 1993 F
 1992 S
-1987
-1985 F
 
 1° novembre 1999
 1° maggio
@@ -624,6 +626,8 @@ Entrata in vigore
 1988
 1° maggio
 1994
+1° marzo
+2013
 1° gennaio 2004
 6 giugno
 2006
@@ -644,10 +648,8 @@ Entrata in vigore
 1° luglio
 1993
 1° settembre 1992
-1° settembre 1987
-1° novembre 1985
 
-RU 1990 1757, 1991 946, 2005 1153 e 2012 625.
+RU 1990 1749, 1991 946, 2005 1153, 2012 625 e 2016 497.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del DFAE
 (www.dfae.admin.ch/trattati).
 
@@ -659,34 +661,38 @@ Ginnastica e sport
 
 Stati partecipanti
 
-Ratifica
+Ratificazione
 Adesione (A)
 Dichiarazione di
 successione (S)
 Firmato senza riserva
 di ratificazione (F)
 
+Spagna
+Svezia
 Svizzera
 Turchia
 Ucraina
 Ungheria
 
+16 luglio
+13 settembre
 24 settembre
 30 novembre
 13 marzo
 18 aprile
 
-*
-
-10
-
 Entrata in vigore
 
+1987
+1985 F
 1990
 1990
 2002
 1990 F
 
+1° settembre 1987
+1° novembre 1985
 1° novembre 1990
 1° gennaio 1991
 1° maggio
@@ -694,7 +700,10 @@ Entrata in vigore
 1° giugno
 1990
 
-Riserve e dichiarazioni.
+* Riserve e dichiarazioni.
 Le riserve e dichiarazioni non sono pubblicate nella RU. I testi francesi e inglesi si possono
 consultare sul sito Internet del Consiglio d’Europa: http://conventions.coe.int/ od ottenere
-presso la Direzione del diritto internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna.
+presso la Direzione del diritto internazionale pubblico (DDIP), Sezione trattati internazionali,
+3003 Berna.
+
+10
