@@ -4,8 +4,8 @@ sr: "0.732.031"
 eli: "https://fedlex.data.admin.ch/eli/cc/1987/505_505_505"
 title: "Convenzione del 26 ottobre 1979 sulla protezione fisica delle materie nucleari e degli impianti nucleari (con All.)"
 lang: "it"
-version: "2015-12-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/505_505_505/20151208/it/pdf-a/fedlex-data-admin-ch-eli-cc-1987-505_505_505-20151208-it-pdf-a.pdf"
+version: "2016-01-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/505_505_505/20160126/it/pdf-a/fedlex-data-admin-ch-eli-cc-1987-505_505_505-20160126-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,22 +20,22 @@ Approvata dall’Assemblea federale il 30 settembre 19862
 Istrumento di ratificazione depositato dalla Svizzera il 9 gennaio 1987
 Entrata in vigore per la Svizzera l’8 febbraio 1987
 
-(Stato 8 dicembre 2015)
+(Stato 26 gennaio 2016)
 
 Gli Stati partecipanti alla presente Convenzione,
-riconoscendo il diritto d’ogni Stato a sviluppare le applicazioni pacifiche dell’energia nucleare, nonché il loro legittimo interesse per i relativi vantaggi,
-convinti che occorre agevolare la cooperazione internazionale ai fini delle applicazioni pacifiche dell’energia nucleare,
+riconoscendo il diritto d’ogni Stato a sviluppare le applicazioni pacifiche dell’energia nucleare, nonché il loro legittimo interesse per i relativi vantaggi;
+convinti che occorre agevolare la cooperazione internazionale ai fini delle applicazioni pacifiche dell’energia nucleare;
 desiderosi di prevenire i possibili rischi d’ottenimento ed uso illeciti di materie
-nucleari,
+nucleari;
 convinti che gli illeciti penali concernenti materie nucleari son motivo di grave
 preoccupazione, onde è urgente prendere appropriati ed efficaci provvedimenti volti
-ad assicurarne la prevenzione, la scoperta e la repressione,
+ad assicurarne la prevenzione, la scoperta e la repressione;
 consapevoli della necessità della cooperazione internazionale per definire, giusta la
 legislazione nazionale di ciascun Partecipante, misure efficaci intese ad assicurare la
-protezione fisica delle materie nucleari,
-certi che la presente Convenzione varrà a facilitare il trasferimento, in piena sicurezza, delle materie nucleari,
+protezione fisica delle materie nucleari;
+certi che la presente Convenzione varrà a facilitare il trasferimento, in piena sicurezza, delle materie nucleari;
 sottolineando parimente l’importanza della protezione fisica delle materie nucleari in
-fase di utilizzazione, immagazzinamento e trasporto sul territorio nazionale,
+fase di utilizzazione, immagazzinamento e trasporto sul territorio nazionale;
 riconoscendo l’importanza d’assicurare una protezione fisica efficace delle materie
 nucleari impiegate per fini militari, e nella certezza che tali materie sono, e continueranno ad essere, oggetto di una protezione fisica rigorosa,
 hanno convenuto quanto segue:
@@ -69,8 +69,9 @@ rapporto tra l’isotopo 235 e l’isotopo 238 nell’uranio naturale;
 
 c)
 
-con «trasporto nucleare internazionale» si intende il trasporto di materie
-nucleari, condizionate per un invio con qualunque modo di trasporto, allorchè esso deve valicare le frontiere dello Stato dal cui territorio parte, a contare dal punto in cui esce dall’impianto speditore in detto Stato sino al punto in
+con «trasporto nucleare internazionale» si intende il trasporto di materie nucleari, condizionate per un invio con qualunque modo di trasporto, allorchè
+esso deve valicare le frontiere dello Stato dal cui territorio parte, a contare
+dal punto in cui esce dall’impianto speditore in detto Stato sino al punto in
 cui entra nell’impianto destinatario sul territorio dello Stato di destinazione
 finale.
 
@@ -186,8 +187,7 @@ forma d’intimidazione;
 e)
 
 minaccia:
-i) d’impiegare materie nucleari per uccidere o ferire gravemente altre
-persone o cagionare danni considerevoli ai beni;
+i) d’impiegare materie nucleari per uccidere o ferire gravemente altre persone o cagionare danni considerevoli ai beni;
 ii) di commettere un reato di cui al comma b) per costringere una persona
 fisica o giuridica, un ente internazionale o uno Stato a fare o non fare un
 atto;
@@ -313,8 +313,8 @@ ambedue le procedure di composizione descritte nel paragrafo 2. Gli altri Partec
 momento revocarla mediante notificazione al depositario.
 Art. 18
 1. La presente Convenzione è aperta alla firma di tutti gli Stati presso la sede
-dell’AIEA, in Vienna, e presso la sede dell’ONU, in Nuova York, a contare dal
-3 marzo 1980 sino alla sua entrata in vigore.
+dell’AIEA, in Vienna, e presso la sede dell’ONU, in Nuova York, a contare dal 3
+marzo 1980 sino alla sua entrata in vigore.
 2. La presente Convenzione è sottoposta a ratifica, accettazione o approvazione dei
 Firmatari.
 3. La presente Convenzione, dopo l’entrata in vigore, resterà aperta all’adesione di
@@ -483,13 +483,16 @@ Materia
 
 Categoria
 
-1. Plutonio a)
+Plutonio a)
 
 Non irradiato b)
 
 2. Uranio 235
 
 Non irradiato b)
+
+3. Uranio 233
+
 – uranio arricchito
 al 20% o più
 in 235 U
@@ -500,19 +503,12 @@ in 235 U
 – uranio arricchito
 a meno del 10%
 in 235 U
+Non irradiato b)
 
-3. Uranio 233
+1.
 
 4. Combustibile
 irradiato
-
-a)
-b)
-c)
-d)
-e)
-
-Non irradiato b)
 
 I
 
@@ -524,12 +520,11 @@ IIIc)
 o più
 
 Meno di 2 kg
-ma più
-di 500 g
+ma più di 500 g
 
 500 g o
-meno ma
-più di 15 g
+meno ma più di
+15 g
 
 5 kg
 o più
@@ -557,13 +552,11 @@ più di 1 kg
 o più
 
 Meno di 2 kg
-ma più di
-500 g
-
 500 g o
+ma più di
 meno ma
+500 g
 più di 15 g
-
 Uranio impoverito
 o naturale, torio
 o combustibile
@@ -571,17 +564,19 @@ debolmente arricchito (meno
 del 10% in materie
 fissili) d) e)
 
+a)
+
 Tutto il plutonio tranne se in concentrazione isotopica superante 80 per cento di plutonio
 238.
 Materie non irradiate in un reattore o materie irradiate in un reattore con livello
 d’irraggiamento uguale o inferiore a 100 rads/h a 1 metro di distanza e senza schermo.
-Le quantità non rientranti sotto cat. III e l’uranio naturale dovrebbero venir protetti conformemente ad una prudente pratica gestionale.
-Si raccomanda questo livello di protezione, nondimeno gli Stati sono liberi d’assegnare una
+c) Le quantità non rientranti sotto cat. III e l’uranio naturale dovrebbero venir protetti conformemente ad una prudente pratica gestionale.
+d) Si raccomanda questo livello di protezione, nondimeno gli Stati sono liberi d’assegnare una
 categoria diversa dopo aver valutato circostanze particolari.
-Gli altri combustibili che, dato il loro tenore originario in materie fissili, sono classificati in
-categoria I o II prima dell’irradiazione possono passare nella categoria immediatamente
-inferiore qualora il livello d’irraggiamento del combustibile non superi 100 rads/h a 1 metro
+e) Gli altri combustibili che, dato il loro tenore originario in materie fissili, sono classificati in
+categoria I o II prima dell’irradiazione possono passare nella categoria immediatamente inferiore qualora il livello d’irraggiamento del combustibile non superi 100 rads/h a 1 metro
 di distanza e senza schermo.
+b)
 
 11
 
@@ -589,7 +584,7 @@ di distanza e senza schermo.
 
 Energia nucleare
 
-Campo d’applicazione l’8 dicembre 20153
+Campo d’applicazione il 26 gennaio 20163
 Stati partecipanti
 
 Ratifica
@@ -600,16 +595,16 @@ successione (S)
 Afghanistan
 Albania
 Algeria*
-Andorra
+Andorra*
 Antigua e Barbuda
-Arabia Saudita
+Arabia Saudita*
 Argentina*
 Armenia
 Australia
 Austria**
 Azerbaigian*
-Bahamas
-Bahrein
+Bahama*
+Bahrein*
 Bangladesh
 Belarus*
 Belgio**
@@ -794,8 +789,8 @@ Costa d’Avorio
 
 Entrata in vigore
 
-RU 2005 1225, 2007 3933 5429, 2008 4493, 2009 3709, 2011 4903, 2014 123 e 2015
-5985.
+RU 2005 1225, 2007 3933 5429, 2008 4493, 2009 3709, 2011 4903, 2014 123, 2015 5985
+e 2016 503.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
 DFAE (www.dfae.admin.ch/trattati).
 
@@ -813,11 +808,11 @@ successione (S)
 Costa Rica
 Croazia
 Cuba*
-Danimarca*
+Danimarca
 Dominica
 Dominicana, Repubblica
 Ecuador
-El Salvador
+El Salvador*
 Emirati Arabi Uniti
 Estonia
 Figi
@@ -852,7 +847,7 @@ Kazakistan
 Kenya
 Kirghizistan
 Kuwait*
-Laos
+Laos*
 Lesotho
 
 2 maggio
@@ -1083,7 +1078,7 @@ Palau
 Panama
 Paraguay
 Perù*
-Polonia*
+Polonia
 Portogallo**
 Qatar*
 Regno Unito* **
@@ -1092,7 +1087,7 @@ Isola di Man
 Jersey
 Repubblica Centrafricana
 Romania*
-Russia*
+Ruanda
 
 6 novembre
 16 dicembre
@@ -1137,7 +1132,7 @@ Russia*
 11 dicembre
 20 febbraio
 23 novembre
-25 maggio
+28 giugno
 
 14
 
@@ -1186,7 +1181,7 @@ Entrata in vigore
 1991
 2008 A
 1993
-1983
+2002 A
 
 6 dicembre
 15 gennaio
@@ -1231,7 +1226,7 @@ Entrata in vigore
 6 ottobre
 21 marzo
 23 dicembre
-8 febbraio
+28 luglio
 
 2002
 1998
@@ -1276,7 +1271,7 @@ Entrata in vigore
 1991
 2008
 1993
-1987
+2002
 
 0.732.031
 
@@ -1289,13 +1284,14 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Russia
 Saint Kitts e Nevis
 San Marino
 Santa Lucia
 Senegal
 Serbia
 Seychelles
-Singapore
+Singapore*
 Slovacchia
 Slovenia
 Spagna* **
@@ -1318,9 +1314,10 @@ Uganda
 Ungheria
 Uruguay
 Uzbekistan
-Vietnam
+Vietnam*
 Yemen
 
+25 maggio
 29 agosto
 19 gennaio
 14 settembre
@@ -1355,6 +1352,7 @@ Yemen
 
 Entrata in vigore
 
+1983
 2008 A
 2015 A
 2012 A
@@ -1387,6 +1385,7 @@ Entrata in vigore
 2012 A
 2007 A
 
+8 febbraio
 28 settembre
 18 febbraio
 14 ottobre
@@ -1419,6 +1418,7 @@ Entrata in vigore
 3 novembre
 30 giugno
 
+1987
 2008
 2015
 2012
@@ -1453,11 +1453,10 @@ Entrata in vigore
 
 * Riserve e dichiarazioni.
 ** Obiezioni.
-Le riserve, dichiarazioni ed obiezioni, ad eccezione di quella della Svizzera, non
-sono pubblicate nella RU. Il testo, in inglese, può essere consultato sul sito Internet
-dell’International Atomic Energy Agency (IAEA)
-https://www.iaea.org/publications/documents/treaties oppure ottenuto presso la Direzione
-del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
+Le riserve, dichiarazioni e obiezioni non sono pubblicate nella RU, eccetto quelle della
+Svizzera. Il testo, in inglese, può essere consultato sul sito Internet dell’Agenzia internazionale per l’energia atomica (AIEA) www.iaea.org/Publications/Documents/Conventions/
+oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione
+Trattati internazionali, 3003 Berna.
 
 15
 
@@ -1465,16 +1464,16 @@ del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 300
 
 Energia nucleare
 
-Obiezione della Svizzera
+Obiezione
+Svizzera
 Il Governo della Confederazione Svizzera ha esaminato accuratamente la dichiarazione fatta dal Governo della Repubblica islamica del Pakistan al momento della
 sua adesione alla Convenzione sulla protezione fisica delle materie nucleari relativamente all’articolo 2 comma 2 di tale Convenzione.
 La denominazione assegnata a una dichiarazione, secondo la quale l’effetto legale di
 alcune disposizioni di un trattato è escluso o modificato, non ne determina la qualifica di riserva. Il Governo della Svizzera considera la dichiarazione del Governo della
 Repubblica islamica del Pakistan come una riserva di fatto.
-Secondo il diritto internazionale non sono ammesse riserve incompatibili con
-l’oggetto e lo scopo di un trattato. Il Governo della Svizzera ritiene che la suddetta
-riserva dia adito a dubbi circa l’impegno della Repubblica islamica del Pakistan
-rispetto all’oggetto e allo scopo della Convenzione. Di conseguenza, la Svizzera formula un’obiezione a tale riserva.
+Secondo il diritto internazionale non sono ammesse riserve incompatibili con l’oggetto e lo scopo di un trattato. Il Governo della Svizzera ritiene che la suddetta riserva dia adito a dubbi circa l’impegno della Repubblica islamica del Pakistan rispetto
+all’oggetto e allo scopo della Convenzione. Di conseguenza, la Svizzera formula
+un’obiezione a tale riserva.
 Questa obiezione non esclude l’entrata in vigore della Convenzione tra la Svizzera e
 la Repubblica islamica del Pakistan. La Convenzione entra in vigore integralmente
 tra i due Stati, senza che la Repubblica islamica del Pakistan profitti della riserva.
