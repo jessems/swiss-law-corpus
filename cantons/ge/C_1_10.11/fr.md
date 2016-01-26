@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 10.11"
 title: "Règlement relatif à la construction, à la rénovation et à la transformation des locaux scolaires de l’enseignement primaire"
 lang: "fr"
-version: "2012-09-03"
-source: "https://www.lexfind.ch/tolv/173878/fr"
+version: "2016-01-27"
+source: "https://www.lexfind.ch/tolv/173879/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31281"
 format: "pdf"
 ---
@@ -21,7 +21,7 @@ du 28 juin 1989
 (Entrée en vigueur : 6 juillet 1989)
 
 Le CONSEIL D’ÉTAT de la République et canton de Genève,
-vu les articles 2, 34, 36 à 39 et 41 de la loi sur l’instruction publique, du 6 novembre 1940 (ci-après : la loi),
+vu les articles 6 et 8 de la loi sur l’instruction publique, du 17 septembre 2015 (ci-après : la loi), (5)
 arrête :
 
 Chapitre I Dispositions générales
@@ -479,14 +479,17 @@ Entrée en vigueur
 28.02.2006
 18.05.2010
 03.09.2012
+20.01.2016
 
 01.01.1994
 28.02.2006
 18.05.2010
 03.09.2012
+27.01.2016
 
 Modifications :
 1. n.t. : dénomination du département (3/1)
 2. n.t. : rectification selon 7C/1, B 2 05 (3/1)
 3. n.t. : rectification selon 7C/1, B 2 05 (1/3, 2/5, 3/1, 3/2, 3/3, 8/4, 12/1, 13, 25/2, 26/2a)
 4. n.t. : rectification selon 7C/1, B 2 05 (3/1)
+5. n.t. : cons.
