@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 12.01"
 title: "Règlement sur l'intégration des enfants et des jeunes à besoins éducatifs particuliers ou handicapés"
 lang: "fr"
-version: "2015-12-19"
-source: "https://www.lexfind.ch/tolv/180028/fr"
+version: "2016-01-27"
+source: "https://www.lexfind.ch/tolv/180029/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31895"
 format: "pdf"
 ---
@@ -21,15 +21,13 @@ du 21 septembre 2011
 (Entrée en vigueur : 29 septembre 2011)
 
 Le CONSEIL D’ÉTAT de la République et canton de Genève,
-vu la loi sur l'intégration des enfants et des jeunes à besoins éducatifs particuliers ou handicapés, du 14 novembre 2008, notamment l'article 12, alinéa 2;
 vu la loi autorisant le Conseil d'Etat à adhérer à l'accord intercantonal sur la collaboration dans le domaine de la pédagogie spécialisée, du 18 décembre 2008;
-vu la loi sur l'instruction publique, du 6 novembre 1940, notamment l'article 2,
+vu la loi sur l'instruction publique, du 17 septembre 2015, (8)
 arrête :
 
 Chapitre I Autorités compétentes
-Art. 1 Département
-Le département de l'instruction publique, de la culture et du sport (ci-après : département) est chargé de l'application de la loi sur l'intégration des enfants et des jeunes à besoins
-éducatifs particuliers ou handicapés, du 14 novembre 2008, et du présent règlement.
+Art. 1 (8) Département
+Le département de l'instruction publique, de la culture et du sport (ci-après : département) est chargé de l'application du présent règlement.
 Art. 2 Autorité scolaire de l'enseignement ordinaire
 L'autorité scolaire de l'enseignement ordinaire est responsable du suivi de la scolarité des élèves totalement intégrés dans l'enseignement public ordinaire.
 Art. 3 Office médico-pédagogique
@@ -38,9 +36,9 @@ Art. 3 Office médico-pédagogique
 Il statue sur préavis de la direction générale du degré d'enseignement concerné et en concertation avec les responsables légaux de l'élève.
 3 L'office médico-pédagogique est responsable du suivi de la scolarité des élèves à besoins éducatifs particuliers ou handicapés mis au bénéfice d'une mesure individuelle renforcée en
 enseignement spécialisé public ou subventionné et qui ne sont pas ou pas totalement intégrés en enseignement ordinaire.
-4 Il est l'autorité compétente pour décider des mesures de scolarisation transitoires nécessaires, au sens de l'article 8 de la loi sur l'intégration des enfants et des jeunes à besoins
-particuliers ou handicapés, du 14 novembre 2008, en cas de signalement par l'autorité scolaire ordinaire d'un élève ou d'un jeune à besoins éducatifs particuliers ou handicapé, dans
-l'attente d'une décision du secrétariat à la pédagogie spécialisée.
+4 Il est l'autorité compétente pour décider des mesures de scolarisation transitoires nécessaires, au sens de l'article 34 de la loi sur l’instruction publique, du 17 septembre 2015, en cas
+de signalement par l'autorité scolaire ordinaire d'un élève ou d'un jeune à besoins éducatifs particuliers ou handicapé, dans l'attente d'une décision du secrétariat à la pédagogie
+spécialisée.(8)
 Cas particuliers
 
 5 L'office médico-pédagogique est compétent pour compléter, en cas de nécessité, l'enseignement de tout élève scolarisé dans l'enseignement ordinaire, empêché de fréquenter l'école
@@ -59,8 +57,8 @@ individuels des enfants et des jeunes et pour l'évaluation périodique des inst
 spécialisée et une ou un pédopsychiatre référent en exercice.
 3 Le secrétariat à la pédagogie spécialisée est rattaché à l'office de l’enfance et de la jeunesse (2).
 Art. 6 Structures d'évaluation des besoins individuels
-1 Les structures d'évaluation des besoins individuels de pédagogie spécialisée reconnues au sens de l'article 5, alinéa 3, de la loi sur l'intégration des enfants et des jeunes à besoins
-particuliers ou handicapés, du 14 novembre 2008, sont les suivantes :
+1 Les structures d'évaluation des besoins individuels de pédagogie spécialisée reconnues au sens de l'article 31, alinéa 3, de la loi sur l’instruction publique, du 17 septembre 2015,
+sont les suivantes :(8)
 a) les Hôpitaux universitaires de Genève;
 b) l'office médico-pédagogique;
 c) pour l'éducation précoce spécialisée, le service éducatif itinérant dépendant de l'Astural est également reconnu;
@@ -98,8 +96,8 @@ handicapés.
 
 Chapitre III Pédagogie spécialisée
 Art. 10 Offre
-
 1 L'offre en matière de pédagogie spécialisée couvre les prestations énoncées ci-après.
+
 Conseil et soutien
 
 2 Cette prestation comprend l'intervention sporadique ou l'assistance ponctuelle auprès des enfants ou des jeunes ainsi qu'auprès de leur entourage par des intervenants pourvus d'une
@@ -196,8 +194,8 @@ moyen des formules officielles mises à disposition.
 direction de l’institution le signale aux responsables légaux et les oriente vers le secrétariat à la pédagogie spécialisée.
 3 Lorsque l’école pressent chez un élève ou un jeune un besoin susceptible de faire l’objet d’une mesure individuelle renforcée en pédagogie spécialisée, elle le signale aux
 représentants légaux et leur propose sa collaboration pour le dépôt de la demande.
-
 4 Le secrétariat à la pédagogie spécialisée transmet à l'office médico-pédagogique une copie des demandes relatives à une mesure d'enseignement spécialisé déposées par les
+
 représentants légaux, afin de permettre à cet office d'anticiper les besoins dans ce domaine.
 5 A défaut de dépôt de demande relative à une mesure d'enseignement spécialisé par les représentants légaux, la direction de l'établissement scolaire signale la situation à l'office
 médico-pédagogique et en informe par écrit les représentants légaux. Sur la base de l'évaluation scolaire de l'élève et si nécessaire, l'office médico-pédagogique signale la situation au
@@ -278,8 +276,8 @@ La direction générale de l'office de l’enfance et de la jeunesse (2) peut su
 sa délivrance ne sont plus réalisées.
 
 Section 3 Logopédistes et thérapeutes en psychomotricité exerçant à titre indépendant
-
 Art. 31 Conditions et procédure
+
 1 Pour être accrédités, les logopédistes et les thérapeutes en psychomotricité exerçant à titre indépendant doivent répondre aux conditions cumulatives suivantes :
 a) être en possession d'un diplôme reconnu par la Conférence suisse des directeurs cantonaux de l’instruction publique;
 b) être au bénéfice d'une autorisation de pratique délivrée par le département chargé de la santé;
@@ -517,10 +515,10 @@ Le présent règlement entre en vigueur le lendemain de sa publication dans la F
 ANNEXE I
 
 Liste des maladies génétiques et code CIM-10 correspondant, lorsque celui-ci est disponible
-
 – 5-méthyltétrahydrofolate-homocystéine S-méthyltransférase
 – Acrodermatite entéropatique avec déficit en zinc (E 83.2)
 – Acidurie 4-hydroxybutyrique
+
 – Agénésie du corps calleux
 – CCFDN (Q 87.0)
 – Chorée de Huntington (G 10)
@@ -627,10 +625,10 @@ Liste des maladies génétiques et code CIM-10 correspondant, lorsque celui-ci e
 – Syndrome de Cornelia de Lange (Q 87.1)
 – Syndrome de Costeff (E 71.1)
 – Syndrome de Costello (Q 87.8)
-
 – Syndrome de Da Silva
 – Syndrome de David
 – Syndrome de De Barsy
+
 – Syndrome de Die Smulders-Vles-Fryns
 – Syndrome de Debakan-Arima (Q 87.8)
 – Syndrome de Der Kaloustian-McIntosh-Silver
@@ -737,10 +735,10 @@ Liste des maladies génétiques et code CIM-10 correspondant, lorsque celui-ci e
 – Syndrome de Nelson
 – Syndrome de Neuhauser-Eichner-Opitz
 – Syndrome de Nicolaides-Baraitser
-
 – Syndrome de Pallister-Killian (Q 99.8)
 – Syndrome de Pallister W
 – Syndrome de Partington
+
 – Syndrome de Pashayan
 – Syndrome de Passwell-Goodman-Siprkowski
 – Syndrome de Patau ou trisomie 13 (Q 91.4)
@@ -846,6 +844,7 @@ Liste des maladies génétiques et code CIM-10 correspondant, lorsque celui-ci e
 ANNEXE II
 
 Liste des diagnostics CIM-10 donnant droit aux prestations d'école et d'éducation précoce spécialisée
+
 F 06 à F 09 :
 
 Troubles mentaux organiques
@@ -975,15 +974,11 @@ R 48.1 : Agnosie auditive, verbale
 R 49.0 : Dysphonie
 R 49.1 : Aphonie
 J 38 :
-
-Maladies des cordes vocales et du larynx, non classées ailleurs
-
 f)
-
-Troubles de l’audition en cas de graves déficiences de l’ouïe
-
 H 90 :
 
+Maladies des cordes vocales et du larynx, non classées ailleurs
+Troubles de l’audition en cas de graves déficiences de l’ouïe
 Surdité de transmission et neurosensorielle (surdité congénitale)
 
 H 91 (0 à 8) : Autres pertes de l’audition
@@ -1114,11 +1109,14 @@ F 84
 OIC
 401 : Psychose primaire et autisme infantile
 
-G 10 / G 11 / G 12 →
-/ G 13 / G 90.1 /
-OIC
+G 10 / G 11 / G 12 / G 13 /
+G 90.1 /
 F 84.2
+
+→
+OIC
 383 : Affections hérédo-dégénératives du SNC
+
 G 80 à G 83
 
 →
@@ -1128,18 +1126,14 @@ OIC
 OIC
 397 : Paralysies et parésies congénitales
 
-G 93.0 / Q 01 /
-Q 05 / Q 06
+G 93.0 / Q 01 / Q 05 / Q 06 →
 (2/4/9)
-
-→
 OIC
 381 :
 Malformation du système nerveux et de ses enveloppes
 →
 OIC
 386 : Hydrocéphalie congénitale
-
 Commentaire :
 Afin de faciliter la transition de la codification OIC à la codification obligatoire CIM, les codes OIC peuvent être utilisés conjointement aux codes CIM jusqu'au 30.12.2013.
 
@@ -1167,6 +1161,7 @@ et de la jeunesse » : 4, 5/3, 7/3, 28/3, 28/4, 29/2, 30, 31/2, 32, 41
 5. n.t. : 31/1c
 6. n.t. : 10/2, 10/4, 37
 7. a. : chap. VIII, 40
+8. n.t. : 3°cons., 1, 3/4, 6/1 phr. 1; a. : 1°cons.
 
 09.11.2011 17.11.2011
 24.04.2013 01.05.2013
@@ -1178,9 +1173,11 @@ Modifications :
 19.11.2014
 25.03.2015
 16.12.2015
+20.01.2016
 
 15.05.2014
 30.07.2014
 26.11.2014
 01.04.2015
 19.12.2015
+27.01.2016
