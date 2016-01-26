@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 2 05.01"
 title: "Règlement d'application de la loi sur la formation professionnelle"
 lang: "fr"
-version: "2015-12-19"
-source: "https://www.lexfind.ch/tolv/173020/fr"
+version: "2016-01-27"
+source: "https://www.lexfind.ch/tolv/173021/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31196"
 format: "pdf"
 ---
@@ -253,8 +253,7 @@ formation ou à une autre procédure de qualification équivalente.
 l’attribution de la note 1,0.
 Art. 28 Dispositions particulières pour les personnes handicapées
 1 L'office prend les mesures propres à faciliter l'examen de fin de formation et la procédure de qualification des personnes handicapées ou des jeunes à besoins éducatifs particuliers,
-au sens de la loi sur l'intégration des enfants et des jeunes à besoins éducatifs particuliers ou handicapés, du 14 novembre 2008. Les personnes en formation sont informées de ces
-possibilités en début de formation.(6)
+au sens du chapitre V de la loi sur l'instruction publique, du 17 septembre 2015. Les personnes en formation sont informées de ces possibilités en début de formation.(11)
 2 L’office permet aux personnes handicapées de disposer des moyens auxiliaires spécifiques dont elles ont besoin. Il peut leur accorder un délai supplémentaire pour la restitution des
 travaux d’examens.
 Art. 29 Fraude à l'examen
@@ -266,8 +265,8 @@ b) attribution de la note de 1,0 à la branche dont fait partie l’épreuve con
 c) invalidation de l’ensemble des examens de la session concernée.
 Art. 30 Cours pour experts et expertes aux examens
 Les experts et les expertes participant aux procédures de qualification doivent suivre les cours pour experts et expertes spécifiques aux formations évaluées, prévus à l’article 47 de la
-
 loi.
+
 Art. 31(6) Recours
 1 La décision relative au résultat de la procédure de qualification, au sens des articles 39, alinéa 1 (examens partiels), 48 ou 82, alinéa 6, de la loi, suite à une évaluation ou à une
 appréciation selon un système de notes ou par toute autre méthode, peut faire l'objet d'un recours auprès de l'office uniquement pour motif d'illégalité ou d'arbitraire.
@@ -437,8 +436,8 @@ Titre IX Financement et fondation(1) en faveur de la formation professionnelle e
 Chapitre I Financement
 Art. 52 Modalités de financement
 1 Le département décide de l’octroi des indemnités et des aides financières (ci-après : contributions financières).
-
 2 Les contributions financières sont calculées sur la base soit :
+
 a) d’une unité de prestations;
 b) d’une unité horaire;
 c) d’une indemnité journalière déterminée en fonction du nombre de personnes en formation.
@@ -601,8 +600,8 @@ Art. 80 Séances et décisions
 peuvent en demander la convocation.
 2 Les décisions sont prises à la majorité des membres présents; en cas d'égalité, la voix du président ou de la présidente est prépondérante.
 3 Les décisions ne lient pas les départements concernés.
-
 Art. 81 Bureau
+
 Sur convocation de son président ou de sa présidente, le bureau se réunit aussi souvent qu’il est nécessaire, mais au moins une fois par trimestre.
 Art. 82(2) Indemnités
 Les participants et participantes aux séances des groupes de travail convoqués par le secrétariat sont rémunérés selon les modalités prévues par le règlement sur les commissions
@@ -686,8 +685,8 @@ Art. 88 Composition de la commission
 2 Elle comprend en nombre égal des personnes représentant les associations professionnelles d’employeurs et d’employeuses, de travailleurs et de travailleuses des métiers
 regroupés au sein du pôle de formation concerné, ainsi que des personnes représentant le département et les établissements de droit public concernés.
 3 Dans la composition de la commission, il est tenu compte de la structure et de l’organisation du pôle de formation.
-
 Art. 89 Organisation de la commission
+
 1 Une commission se réunit aussi souvent qu'il est nécessaire mais au moins une fois par an; le tiers de ses membres peut en demander la convocation.
 2 Le président ou la présidente de la commission peut convoquer une séance extraordinaire.
 3 L'office établit l'ordre du jour de la première séance de la législature et convoque les membres de la commission. Jusqu'à désignation du bureau conformément à l'article 90 du
@@ -769,3 +768,5 @@ n.t. : 16, 17/2, 18, 25/3, 28/1, 31, 39, 52/3, chap. II du titre X, 93
 28.05.2014 01.06.2014
 10. n.t. : 17/2, 33/3, 63/1b, 63/1c, 79, 85/1, 86/3, 86C/1, 86D/3
 16.12.2015 19.12.2015
+11. n.t. : 28/1
+20.01.2016 27.01.2016
