@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 10.44"
 title: "Règlement de l’école d’ingénieurs de Genève"
 lang: "fr"
-version: "2015-06-03"
-source: "https://www.lexfind.ch/tolv/170435/fr"
+version: "2016-01-27"
+source: "https://www.lexfind.ch/tolv/170437/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30943"
 format: "pdf"
 ---
@@ -18,13 +18,13 @@ Tableau historique
 du 22 octobre 1997
 (Entrée en vigueur : 20 octobre 1997)
 
-Le CONSEIL D’ETAT de la République et canton de Genève,
+Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu la loi fédérale sur les Hautes écoles spécialisées, du 6 octobre 1995;
-vu la loi fédérale sur la formation professionnelle, du 13 décembre 2002 (ci‑après : loi fédérale); (3)
+vu la loi fédérale sur la formation professionnelle, du 13 décembre 2002 (ci‑après : la loi fédérale); (3)
 vu l’ordonnance fédérale relative à la création et la gestion des Hautes écoles spécialisées, du 11 septembre 1996;
-vu l’ordonnance concernant l’organisation, les conditions d’admission, la promotion et l’examen final de l’école professionnelle supérieure, du 8 février 1983;
-vu la loi sur l’instruction publique, du 6 novembre 1940, en particulier ses articles 45 et 161;
-vu la loi sur la formation professionnelle, du 15 juin 2007 (ci-après : loi sur la formation professionnelle) et son règlement d'application, du 17 mars 2008; (3)
+vu l’ordonnance fédérale concernant l’organisation, les conditions d’admission, la promotion et l’examen final de l’école professionnelle supérieure, du 8 février 1983;
+vu la loi sur l’instruction publique, du 17 septembre 2015; (6)
+vu la loi sur la formation professionnelle, du 15 juin 2007 (ci-après : la loi sur la formation professionnelle) et son règlement d'application, du 17 mars 2008; (3)
 vu le règlement de l’enseignement secondaire, du 14 octobre 1998 (ci-après : règlement de l’enseignement secondaire); (5)
 vu le règlement relatif à la maturité professionnelle, du 11 janvier 1995,
 arrête :
@@ -46,7 +46,7 @@ Chapitre II(2)
 
 Chapitre III Ecole d’enseignement technique
 Art. 9 Formation préparant à la maturité technique
-1 L’école d’enseignement technique dispense, en trois ans à plein temps, l’enseignement scientifique, technique et de culture générale. Cet enseignement comprend le programme de
+1 L’école d’enseignement technique dispense, en 3 ans à plein temps, l’enseignement scientifique, technique et de culture générale. Cet enseignement comprend le programme de
 préparation de la maturité professionnelle d’orientation technique et l’équivalent d’une année de pratique professionnelle. Il prépare à l’obtention du certificat de maturité technique.
 2 L’école d’enseignement technique offre les filières de formation suivantes :
 a) mécanique-électricité;
@@ -57,9 +57,9 @@ règlement de la maturité technique, du 22 octobre 1997.
 
 Chapitre IV Organisation et direction
 Art. 10 Organisation
-L’école comprend deux divisions dont chacune dispose de son budget propre :
+L’école comprend 2 divisions dont chacune dispose de son budget propre :
 1° l’école d’ingénieurs HES comportant les filières de formation à plein temps, les filières de formation en emploi ainsi que les centres de compétences;
-2° l’école d’enseignement technique avec ses trois filières de formation.
+2° l’école d’enseignement technique avec ses 3 filières de formation.
 Art. 11 Direction
 1 L’école d’ingénieurs de Genève est dirigée par un directeur.
 2 Le directeur propose au département les autres membres de la direction avec lesquels il forme le conseil de direction.
@@ -103,10 +103,10 @@ Chapitre VII Participation du corps enseignant
 Art. 22 Corps enseignant – Associations professionnelles
 1 La direction de l’école d’ingénieurs garantit la liaison avec le corps enseignant :
 a) par la conférence générale de l’ensemble des maîtres de l’école d’ingénieurs, école d’ingénieurs HES et école d’enseignement technique, dont le rôle est précisé par l’article 9,
-alinéa 1 du règlement de l’enseignement secondaire;
+alinéa 1, du règlement de l’enseignement secondaire;
 b) par la commission mixte à l’école d’ingénieurs HES;
-c) par le conseil paritaire à l’école d’enseignement technique, selon l’article 9, alinéa 3 du règlement de l’enseignement secondaire.
-2 La direction de l’école d’ingénieurs entretient des liens avec les comités des associations professionnelles qui représentent les maîtres des deux écoles, selon l’article 9, alinéa 4 du
+c) par le conseil paritaire à l’école d’enseignement technique, selon l’article 9, alinéa 3, du règlement de l’enseignement secondaire.
+2 La direction de l’école d’ingénieurs entretient des liens avec les comités des associations professionnelles qui représentent les maîtres des 2 écoles, selon l’article 9, alinéa 4, du
 règlement de l’enseignement secondaire.
 
 Chapitre VIII Assurances, gratuité, dépôts de garantie et travaux d’étudiants et d’élèves
@@ -122,9 +122,9 @@ Art. 25 Dépôt de garantie
 1 A son entrée à l’école, l’élève doit effectuer un dépôt de garantie fixé par le règlement interne de l’école.
 2 Au début de chaque année, l’élève doit compléter la caution déposée si des prélèvements ont été faits pour la réparation de dégâts commis aux bâtiments, au mobilier ou au matériel
 de l’école.
-Art. 26 Frais
-Un émolument pour les fournitures et matériel scolaire mis à disposition des étudiants et élèves de l’école d’ingénieurs peut être perçu selon l’article 51 de la loi sur l’instruction
-publique.
+Art. 26(6) Frais
+Un émolument pour les fournitures et matériel scolaire mis à disposition des étudiants et élèves de l’école d’ingénieurs peut être perçu selon l’article 53, alinéa 2, de la loi sur
+l’instruction publique, du 17 septembre 2015.
 Art. 27 Travaux des étudiants et élèves
 1 Les travaux, les œuvres littéraires et artistiques, les inventions et les dessins et modèles industriels réalisés par les étudiants ou élèves dans le cadre de l’enseignement ou d’un
 mandat de recherche confié à leur école, restent propriété du canton; sont réservés les droits des tiers en cas de participation de l’école à des programmes communs de recherche et de
@@ -176,12 +176,14 @@ Entrée en vigueur
 17.03.2008
 30.06.2010
 27.05.2015
+20.01.2016
 
 25.05.2000
 15.10.2005
 01.04.2008
 30.08.2010
 03.06.2015
+27.01.2016
 
 Modifications :
 1. n.t. : 28; a. : 29
@@ -189,3 +191,4 @@ Modifications :
 3. n.t. : 2°cons., 6°cons.
 4. n.t. : 30; a. :31
 5. n.t. : 7°cons., 24
+6. n.t. : 5°cons., 26
