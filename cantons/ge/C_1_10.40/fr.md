@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 10.40"
 title: "Règlement concernant les prestations fournies à des tiers, les ventes et l'octroi de dons par les écoles professionnelles"
 lang: "fr"
-version: "2014-08-27"
-source: "https://www.lexfind.ch/tolv/174026/fr"
+version: "2016-01-27"
+source: "https://www.lexfind.ch/tolv/174027/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31295"
 format: "pdf"
 ---
@@ -23,7 +23,7 @@ du 27 juillet 2005
 Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu la loi fédérale sur la formation professionnelle, du 13 décembre 2002;
 vu l’ordonnance sur la formation professionnelle, du 19 novembre 2003;
-vu la loi sur l’instruction publique, du 6 novembre 1940;
+vu la loi sur l’instruction publique, du 17 septembre 2015; (4)
 vu la loi sur la formation professionnelle, du 15 juin 2007; (1)
 vu la loi sur la gestion administrative et financière de l’Etat, du 4 octobre 2013, (3)
 arrête :
@@ -47,8 +47,8 @@ a) en cas de bénéfice, un tiers est versé dans les recettes de l’Etat, le s
 b) s’il n’y a pas de fonds de course, ce solde est entièrement versé au fonds de rééquipement;
 c) en cas de déficit, celui-ci est totalement couvert par le fonds de rééquipement de l’école.
 5 Aucune prime ni aucune rétribution n’est versée aux élèves du fait des prestations effectuées ou des ventes. Il en va de même pour le personnel d’encadrement. Demeurent
-réservées les dispositions des articles 71 et 73C de la loi sur l’instruction publique, du 6 novembre 1940, qui s’appliquent aux écoles professionnelles, au sens de l'article 1 du présent
-règlement.
+réservées les dispositions de l’article 96 de la loi sur l’instruction publique, du 17 septembre 2015, qui s’appliquent aux écoles professionnelles, au sens de l'article 1 du présent
+règlement.(4)
 Art. 4 Fonds de rééquipement
 1 Le fonds de rééquipement d’une école est destiné à l’acquisition ou au remplacement de matériel pédagogique, afin de maintenir son niveau d’équipement en la matière.
 2 Le fonds de rééquipement figure au bilan de l’Etat. Sa création ainsi que son règlement font l’objet d’un arrêté du Conseil d’Etat.
@@ -96,12 +96,15 @@ Entrée en vigueur
 17.03.2008
 18.05.2010
 20.08.2014
+20.01.2016
 
 01.04.2008
 18.05.2010
 27.08.2014
+27.01.2016
 
 Modifications :
 1. n.t. : 4°cons.
 2. n.t. : rectification selon 7C/1, B 2 05 (1/1, 4/3, 5/3, 6/2)
 3. n.t. : 5°cons.
+4. n.t. : 3°cons., 3/5
