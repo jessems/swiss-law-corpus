@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 10.21"
 title: "Règlement de l’enseignement primaire"
 lang: "fr"
-version: "2015-01-21"
-source: "https://www.lexfind.ch/tolv/174878/fr"
+version: "2016-01-27"
+source: "https://www.lexfind.ch/tolv/174880/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31366"
 format: "pdf"
 ---
@@ -18,13 +18,14 @@ Tableau historique
 du 7 juillet 1993
 (Entrée en vigueur : 15 juillet 1993)
 
-Le CONSEIL D’ÉTAT de la République et canton de Genève
-vu la loi sur l’instruction publique, du 6 novembre 1940, (27)
+Le CONSEIL D’ÉTAT de la République et canton de Genève,
+vu la loi sur l’instruction publique, du 17 septembre 2015, (31)
 arrête :
 
 Chapitre I Objectifs de l’enseignement primaire
 Art. 1 (21) Buts de l’école
-1 L’école primaire applique les principes de la loi sur l’instruction publique, du 6 novembre 1940, précisés dans les articles 4, 4A, 5, 6 et 26.
+1 L’école primaire applique les principes de la loi sur l’instruction publique, du 17 septembre 2015, précisés en particulier dans les articles 10, 11, 13 et 15 et dans les chapitres IV et
+V.(31)
 2 L'école primaire conduit l'enfant à l’acquisition et au développement des connaissances et des compétences traduites dans le plan d’études romand.
 3 L’école primaire met en particulier l’accent sur la maîtrise de la langue orale et écrite et de la culture mathématique et scientifique. Elle apprend à l'enfant à organiser son travail. Elle
 développe ses qualités d'intelligence et d'imagination, sa capacité de jugement, ses facultés créatrices, ses aptitudes physiques. Elle le sensibilise à la tolérance et au respect d'autrui.
@@ -92,9 +93,9 @@ pédagogiques. Ils contribuent au développement et à la régulation des pratiq
 d’enseignant dans le cadre de l’harmonisation scolaire, de l’école inclusive et des changements institutionnels.
 Art. 8A (3)
 Art. 8B Activités parascolaires
-1 Selon l’article 29 de la loi sur l’instruction publique, du 6 novembre 1940, le groupement pour l’animation parascolaire, corporation de droit public, constitué du canton et des
+1 Selon l’article 109 de la loi sur l’instruction publique, du 17 septembre 2015, le groupement pour l’animation parascolaire, corporation de droit public, constitué du canton et des
 communes concernées, prend en charge les élèves de l’enseignement primaire scolarisés dans les communes membres du groupement durant les jours scolaires, à midi, l’après-midi,
-et selon les besoins le matin.(3)
+et selon les besoins le matin.(31)
 2 Les activités parascolaires de l’après-midi sont destinées aux élèves des 5 premières années de l’école primaire au moins, dont les parents désirent qu’ils soient encadrés après les
 heures de classe. Elles sont ouvertes chaque après-midi d’école jusqu’à 17 h 30, avec prolongement à 18 h en cas de nécessité, dans tous les bâtiments dans lesquels le nombre des
 demandes d’inscription le justifie.(21)
@@ -109,8 +110,8 @@ Dans certaines écoles, des organismes privés ou municipaux peuvent ouvrir, ave
 enfants inscrits ont la possibilité de prendre le repas de midi. Une participation financière est demandée aux parents.
 
 Chapitre III Rôle des différentes structures de l’enseignement primaire
-Art. 9 Attributions du directeur général de l’enseignement obligatoire (30)
 
+Art. 9 Attributions du directeur général de l’enseignement obligatoire (30)
 1 Le directeur général assume la direction pédagogique et administrative de ce degré d’enseignement. Il veille à l’observation des dispositions légales sur l’instruction obligatoire. Il est
 responsable du recrutement et du perfectionnement du corps enseignant. Il encourage la réflexion, transmet l’information, organise la consultation. Il prend les décisions nécessaires et
 en assure la mise en application.(21)
@@ -182,17 +183,17 @@ d) aider à l’application du plan d’études romand et à l’utilisation des
 
 Chapitre IIIA(26) Formation professionnelle initiale
 Art. 12A(26) Formation professionnelle initiale – Enseignement général
-1 Sous la responsabilité de l’Université de Genève, les étudiants sont formés par des études théoriques et pratiques selon les articles 134 et 134A de la loi sur l’instruction publique, du
-6 novembre 1940.
+1 Sous la responsabilité de l’Université de Genève, les étudiants sont formés par des études théoriques et pratiques selon les articles 129, alinéa 3, et 132 de la loi sur l’instruction
+publique, du 17 septembre 2015.(31)
 2 La Conférence suisse des directeurs cantonaux de l’instruction publique est l’autorité habilitée à reconnaître l’équivalence d’une autre formation professionnelle.
 Art. 12B(26) Critères d’admission à la formation initiale – Niveau d’exigence en langues
 Pour être admis à la formation professionnelle initiale, le candidat à la fonction de maître généraliste du degré primaire doit, cumulativement :
 a) avoir réussi le test de français organisé par l’Université de Genève;
 b) avoir le niveau B2 en allemand et en anglais, selon l’échelle du cadre européen commun de référence.
 Art. 12C(26) Etudiants-stagiaires
-1 Les étudiants qui effectuent des stages ou qui participent à des temps de formation prévus dans le cursus universitaire, selon l’article 134A de la loi sur l’instruction publique, du 6
-novembre 1940, sont tenus de respecter le règlement des études de la section des sciences de l’éducation de la faculté de psychologie et des sciences de l’éducation de l’Université de
-Genève, en particulier son article 30. Ils sont tenus aux devoirs professionnels des enseignants, en particulier au secret de fonction.
+1 Les étudiants qui effectuent des stages ou qui participent à des temps de formation prévus dans le cursus universitaire, selon l’article 132 de la loi sur l’instruction publique, du 17
+septembre 2015, sont tenus de respecter le règlement des études de la section des sciences de l’éducation de la faculté de psychologie et des sciences de l’éducation de l’Université
+de Genève, en particulier son article 30. Ils sont tenus aux devoirs professionnels des enseignants, en particulier au secret de fonction.(31)
 2 L’autorisation d’effectuer des stages ou de participer à des temps de formation dans les écoles primaires peut être retirée aux étudiants qui contreviennent à ces devoirs et principes
 ou qui ont un comportement incompatible avec la profession d’enseignant. Cette décision est prise conjointement par la direction générale de l'enseignement obligatoire(30), le doyen
 de la faculté de psychologie et des sciences de l’éducation et le directeur de l’Institut universitaire de formation des enseignants.
@@ -202,6 +203,7 @@ a) arts visuels;
 b) musique et rythmique;
 c) éducation physique,
 dont la candidature a été retenue, sont astreintes à une formation pédagogique dispensée par l’Institut universitaire de formation des enseignants.
+
 2 Pour dispenser un enseignement dans l’une de ces branches, les candidats doivent être titulaires d’un baccalauréat délivré par une haute école ou un titre jugé équivalent.
 3 L’Université de Genève ou la HES-SO Genève est l’autorité habilitée à reconnaître l’équivalence d’une autre formation professionnelle.
 
@@ -281,9 +283,9 @@ dans le canton. (24)
 fréquentation d'une école située dans un autre canton que celui de domicile.
 
 Section 3(21) Affectation des élèves
+
 Art. 24 Désignation de l’école à fréquenter
 1 En principe, les enfants doivent fréquenter l’école de leur commune ou de leur quartier.
-
 2 Pour des motifs reconnus valables, les directions d'établissement peuvent autoriser des enfants à fréquenter l’école d’une autre commune voisine ou d’un autre quartier pour autant
 qu’une organisation rationnelle des classes le permette.(21)
 3 Lorsque les élèves d’une commune ou d’un quartier sont en nombre insuffisant ou lorsqu’ils sont trop nombreux pour l’organisation rationnelle de l’enseignement, les directions
@@ -364,7 +366,6 @@ Relations parents / école
 
 2 Les parents d'élèves et l'école doivent entretenir des relations suivies. Ce contact est assuré par :
 a) des réunions de parents par classe et au besoin par école ou établissement scolaire, par regroupement spécialisé ou institution, au moins une fois par année; (12)
-
 b) des rencontres individuelles;
 c) une information écrite.(10)
 3 Lorsqu'un élève se trouve en difficulté, l'enseignante ou l'enseignant titulaire a l'obligation de prendre contact avec les parents, notamment lorsque sont envisagées des mesures
@@ -428,7 +429,7 @@ b) dresser des bilans des connaissances et des compétences acquises.
 a) « certificatif » pour attester du niveau d'acquisition des connaissances et des compétences requis en vue des décisions de promotion, d'orientation ou de certification;
 b) « informatif » pour renseigner les parents sur les apprentissages de leur enfant;
 c) « formatif » pour aider l'élève à apprendre et à se former.
-4 L'évaluation est trimestrielle. Le bilan certificatif est établi à la fin de l'année scolaire. L'évaluation est communiquée aux parents trois fois par année au moyen du bulletin scolaire.
+4 L'évaluation est trimestrielle. Le bilan certificatif est établi à la fin de l'année scolaire. L'évaluation est communiquée aux parents 3 fois par année au moyen du bulletin scolaire.
 Art. 40(10) Différenciation pédagogique, mesures d’accompagnement et d’appui
 Pour permettre aux élèves d’acquérir les connaissances et les compétences requises, l’enseignement primaire s’appuie sur des mesures de différenciation pédagogique,
 d’accompagnement et d’appui aux élèves.
@@ -447,11 +448,11 @@ Disciplines évaluées
 
 4 Dès la 3 e année primaire, les disciplines suivantes font l'objet d'une évaluation de la progression de l'élève selon les appréciations figurant à l'alinéa 3 : français, mathématiques,
 auxquelles s'ajoutent, dès le 3e trimestre : écriture-graphisme, sciences de la nature, sciences humaines et sociales, activités créatrices et manuelles et arts visuels, musique, ainsi que
+
 l’éducation physique.(24)
 Bilan certificatif
 
 5 Au terme de la dernière année du cycle élémentaire, l'enseignante ou l'enseignant, en accord avec ses collègues intervenant auprès de l'élève, établit un bilan certificatif indiquant si
-
 l'élève :
 a) a atteint avec aisance les connaissances et compétences requises;
 b) a atteint les connaissances et compétences requises;
@@ -538,14 +539,14 @@ apprentissages dans la vie scolaire.(24)
 non-promotion avec admission par dérogation, la non-promotion avec redoublement. Les promotions par tolérance et les admissions par dérogation sont obligatoirement assorties de
 mesures d'accompagnement.
 Art. 48(10) Cycle moyen
+
 1 De la 5 e à la 8 e année primaire, l'enseignante ou l'enseignant titulaire de classe inscrit chaque trimestre dans le bulletin scolaire les notes des évaluations trimestrielles de l'élève
 ainsi que sa progression dans les apprentissages dans la vie scolaire. Le bulletin scolaire atteste en outre les relations entretenues avec les parents selon l'article 37, alinéa 2. (21)
-
 2 Au terme de chaque année, l'enseignante ou l'enseignant y inscrit le bilan certificatif annuel.
 3 Elle ou il mentionne la promotion, la promotion par tolérance, la non-promotion avec admission par dérogation, la non-promotion avec redoublement. Les promotions par tolérance et
 les admissions par dérogation sont obligatoirement assorties de mesures d'accompagnement.(21)
 Art. 49(21) Remise du bulletin scolaire et signature de la répondante légale ou du répondant légal
-1 Le bulletinscolaire est remis, dans la mesure du possible, en main propre à la répondante légale ou au répondant légal de l'élève à la fin de chaque trimestre; il doit être rendu sans
+1 Le bulletin scolaire est remis, dans la mesure du possible, en main propre à la répondante légale ou au répondant légal de l'élève à la fin de chaque trimestre; il doit être rendu sans
 retard à l'enseignante ou à l'enseignant, visé par la répondante légale ou le répondant légal.
 2 Il est interdit à la répondante légale ou au répondant légal d’inscrire des observations dans ce bulletin et d’apporter une quelconque modification aux indications qui y figurent.
 
@@ -566,12 +567,12 @@ Art. 51(21) D’une année scolaire à l'autre, de la 5 e à la 8 e année prima
 1 A la fin de la 5 e , de la 6 e et de la 7 e année primaire, les élèves ayant obtenu au moins 4,0 de moyenne annuelle dans les disciplines évaluées certificativement sont promus à
 l’année suivante.
 2 Lorsque l'élève n'a pas obtenu 4,0, mais au moins 3,0 de moyenne annuelle dans une ou plusieurs des disciplines évaluées certificativement, il est promu par tolérance à l’année
-suivante. Sa promotion estobligatoirement assortie de mesures d'accompagnement. Ces mesures sont prises par la directrice ou le directeur d'établissement scolaire, en accord avec
+suivante. Sa promotion est obligatoirement assortie de mesures d'accompagnement. Ces mesures sont prises par la directrice ou le directeur d'établissement scolaire, en accord avec
 les enseignantes et les enseignants intervenant auprès de l'élève et après consultation des parents. Mention est faite dans le bulletin scolaire de la promotion par tolérance avec
 mesures d'accompagnement.
 3 Lorsque l'élève n'a pas obtenu 3,0 de moyenne annuelle dans l'une des disciplines évaluées certificativement, la directrice ou le directeur d'établissement scolaire décide, après
 consultation des enseignantes et des enseignants intervenant auprès de l'élève et des parents, de son redoublement selon l’article 52 ou de son admission par dérogation à l’année
-suivante. Cette admission estobligatoirement assortie de mesures d'accompagnement, prises selon les modalités précisées à l'alinéa 2. Mention est faite dans le bulletin scolaire de la
+suivante. Cette admission est obligatoirement assortie de mesures d'accompagnement, prises selon les modalités précisées à l'alinéa 2. Mention est faite dans le bulletin scolaire de la
 décision de redoublement ou de la décision d’admission par dérogation avec mesures d'accompagnement.
 Art. 52(10) Redoublement
 1 Un redoublement d'une année durant l'école primaire peut être décidé à titre exceptionnel. En règle générale, il ne peut cependant intervenir qu'une seule fois pendant la scolarité
@@ -620,7 +621,6 @@ En prévision d’un sinistre, les élèves doivent être habitués à évacuer 
 le premier exercice d’évacuation doit avoir lieu dans le courant du mois de septembre.
 
 Chapitre VII(18) Voies de recours
-
 Art. 59A(18) Recours hiérarchique
 1 Toute décision d'une directrice ou d'un directeur d'établissement scolaire peut faire l'objet d'un recours auprès de la direction générale de l'enseignement obligatoire (30).
 2 Le délai de recours contre les décisions prises en application des articles 20A, 38B et 38C est de 10 jours dès la communication de la décision. La direction générale statue dans un
@@ -695,6 +695,7 @@ Soins
 
 Chapitre IX(18) Rôle et charges des communes
 Art. 72(10) Rôle et charges
+
 Dans le cadre de l’enseignement primaire, les autorités communales ont les compétences et charges suivantes :
 Application des lois et règlements
 
@@ -730,8 +731,8 @@ h) elles peuvent exploiter, sous leur responsabilité, des restaurants scolaires
 Fête des promotions
 
 i) elles organisent la fête des promotions en collaboration avec les directrices et directeurs d'établissement scolaire, les membres du corps enseignant et les parents,
-conformément à l'article 27A, alinéas 1 et 2, de la loi sur l'instruction publique, du 6 novembre 1940, et aux dispositions établies par la direction générale de l'enseignement
-obligatoire(30).
+conformément à l'article 66, alinéas 1 et 2, de la loi sur l'instruction publique, du 17 septembre 2015, et aux dispositions établies par la direction générale de l'enseignement
+obligatoire.(31)
 La Ville de Genève organise la fête des promotions des classes du cycle élémentaire le mercredi qui précède les vacances scolaires. (21)
 
 Chapitre X(18) Dispositions finales et transitoires
@@ -841,8 +842,11 @@ n.t. : Remplacement de « direction générale de l’enseignement primaire » p
 30/2b, 37/5, 37/7, 59A/1, 72/g, 72/i, 73/1;
 n.t. : 8, 9 (note), 9/3, 11/3, 11/4, 11/5, 18/2, 27/2, 42/6e;
 a. : 74
+31. n.t. : cons., 1/1, 8B/1, 12A/1, 12C/1, 72/i phr. 1
 
 11.09.2013 18.09.2013
 11.11.2013 11.11.2013
 06.11.2013 13.11.2013
 14.01.2015 21.01.2015
+
+20.01.2016 27.01.2016
