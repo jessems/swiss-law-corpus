@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 10.78"
 title: "Règlement des formations professionnelles commerciales à l'école de commerce de Genève"
 lang: "fr"
-version: "2013-03-04"
-source: "https://www.lexfind.ch/tolv/173318/fr"
+version: "2016-01-27"
+source: "https://www.lexfind.ch/tolv/173319/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31229"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ Tableau historique
 du 11 décembre 2002
 (Entrée en vigueur : 19 décembre 2002)
 
-Le CONSEIL D’ETAT de la République et canton de Genève,
+Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu la loi fédérale sur la formation professionnelle, du 13 décembre 2002 (ci‑après : la loi fédérale); (3)
 vu l'ordonnance sur la formation professionnelle, du 19 novembre 2003; (3)
 vu l’ordonnance fédérale sur la maturité professionnelle, du 30 novembre 1998;
@@ -30,7 +30,7 @@ vu le programme-cadre des apprenties vendeuses et apprentis vendeurs, du 18 déc
 vu le programme-cadre des apprenties et apprentis gestionnaires de vente, du 18 décembre 1991;
 vu le programme-cadre des apprenties pharmassistantes et apprentis pharmassistants, du 22 juin 1990;
 vu le programme-cadre des apprenties et apprentis de bureau, du 5 novembre 1973;
-vu la loi sur l’instruction publique, du 6 novembre 1940;
+vu la loi sur l’instruction publique, du 17 septembre 2015; (6)
 vu la loi sur la formation professionnelle, du 15 juin 2007 (ci-après : la loi cantonale sur la formation professionnelle) et son règlement d'application, du 17 mars 2008; (3)
 vu le règlement de l’enseignement secondaire, du 14 octobre 1998;
 vu le règlement relatif à la maturité professionnelle, du 11 janvier 1995;
@@ -96,8 +96,8 @@ non francophones. (1)
 Art. 8 Admission dans les classes des 11 e et 12 e degrés de l’école de commerce
 Pour être admis dans les classes des 11 e et 12e degrés d'un établissement de l’école de commerce, l’élève qui n'y a pas accompli l'année précédente doit réussir des examens
 d'admission dans les disciplines définies par le règlement interne, sauf s'il provient d'une école de même type reconnue par le Secrétariat d’Etat à la formation, à la recherche et à
-l’innovation(5), et s’il est promu au degré supérieur.
 
+l’innovation(5), et s’il est promu au degré supérieur.
 Art. 9 Admission d’élèves suisses de retour de l’étranger
 Les directions peuvent accorder des dispenses pour les examens d’admission aux élèves suisses rentrés de l'étranger s'ils possèdent les connaissances suffisantes pour suivre
 l'enseignement.
@@ -182,8 +182,8 @@ Art. 20 Notes d’examens
 3 La note d’examen est la moyenne arithmétique, établie au dixième, des notes des examens écrits et oraux.
 Art. 21 Notes de diplôme
 1 Le diplôme est délivré sur la base des notes obtenues au cours du 12 e degré.
-2 Pour les disciplines à examens, la note de diplôme est la moyenne arithmétique entre la note annuelle et la note d’examen. Cette dernière est elle-même une moyenne de 2 notes
 
+2 Pour les disciplines à examens, la note de diplôme est la moyenne arithmétique entre la note annuelle et la note d’examen. Cette dernière est elle-même une moyenne de 2 notes
 lorsqu’il y a 2 examens.
 3 Pour les disciplines sans examen, la note de diplôme est la note annuelle.
 Art. 22 Critères de réussite pour l’obtention du diplôme de commerce
@@ -220,7 +220,7 @@ d) assistante ou assistant en pharmacie.
 
 Chapitre II Conditions d'admission
 Art. 27 Admission
-1 Est admisetoute personne en possession d’un contrat d’apprentissage dans le domaine commercial.
+1 Est admise toute personne en possession d’un contrat d’apprentissage dans le domaine commercial.
 2 L’admission à l’école professionnelle commerciale présuppose l’accomplissement des 9 degrés de scolarité obligatoire au minimum.
 3 Le début de l'apprentissage coïncide avec le début de l'année scolaire.
 
@@ -228,8 +228,8 @@ Chapitre III Conditions de promotion et d’obtention du certificat annuel
 Art. 28 Conditions de promotion
 1 Les conditions cantonales de promotion dans la classe supérieure sont précisées pour chaque filière dans le règlement interne de l’école. Elles s’inspirent des normes fédérales.
 2 Demeurent réservées les dispositions concernant la promotion par dérogation, définies dans le règlement de l’enseignement secondaire.
-Art. 29 Obtention du certificat annuel
-Le certificat visé à l’article 48 de la loi sur l’instruction publique, du 6 novembre 1940, est décerné par l’école conformément à son règlement interne.
+Art. 29(6) Obtention du certificat annuel
+Le certificat annuel est décerné par l’école conformément à son règlement interne.
 Art. 30(2) Bulletins scolaires
 Au terme de chaque semestre, la direction transmet les résultats scolaires à la maîtresse ou au maître d’apprentissage et en informe la représentante ou le représentant légal, la ou le
 commissaire, à défaut la commission d’apprentissage, ainsi que l’office pour l’orientation, la formation professionnelle et continue.
@@ -279,11 +279,13 @@ Entrée en vigueur
 17.03.2008
 18.05.2010
 04.03.2013
+20.01.2016
 
 02.04.2005
 01.04.2008
 18.05.2010
 04.03.2013
+27.01.2016
 
 Modifications :
 1. n. : 11/2;
@@ -293,3 +295,4 @@ a. : 4/3, titre VII, 36-41
 3. n.t. : 1°cons., 2°cons., 12°cons.
 4. n.t. : rectification selon 7C/1, B 2 05 (6)
 5. n.t. : rectification selon 7C/1, B 2 05 (8)
+6. n.t. : 11°cons., 29
