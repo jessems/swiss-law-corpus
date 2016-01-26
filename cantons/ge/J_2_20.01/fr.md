@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 2 20.01"
 title: "Règlement d'exécution de la loi en matière de chômage"
 lang: "fr"
-version: "2014-05-15"
-source: "https://www.lexfind.ch/tolv/172146/fr"
+version: "2016-01-27"
+source: "https://www.lexfind.ch/tolv/172147/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31112"
 format: "pdf"
 ---
@@ -219,13 +219,13 @@ Durant le stage de requalification cantonal, le chômeur doit poursuivre ses rec
 Art. 38 Suspension des prestations
 Le contrat de travail rappelle expressément le contenu de l'article 48A de la loi cantonale, qui vaut à titre de peine conventionnelle.
 
-Chapitre IV Programme d'emplois de solidarité sur le marché complémentaire de l'emploi
+Chapitre IV(9) Emplois de solidarité sur le marché complémentaire de l'emploi
 Art. 39(7) Conditions d'octroi
 1 Pour pouvoir bénéficier d'un emploi de solidarité, le chômeur doit remplir les conditions énumérées à l'article 45E, alinéa 4, de la loi cantonale et formuler une demande écrite.
-2 Il doit également présenter un risque de perte du lien social, notamment pour des raisons d'âge, de formation professionnelle insuffisante, de parcours professionnel peu qualifiant ou
-de situation familiale ou financière difficile.
-3 L'office analyse les demandes formulées en tenant compte du nombre de places en emploi de solidarité disponibles et de l'intensité du risque de perte du lien social. Il soumet les
-candidatures retenues aux institutions partenaires qui ne sont toutefois pas tenues d'engager un chômeur déterminé.
+2 Il doit également, compte tenu d'une formation professionnelle insuffisante ou de son éloignement du marché ordinaire de l'emploi, rencontrer des difficultés pour répondre aux
+exigences de ce marché.(9)
+3 L'office analyse les demandes formulées en tenant compte du nombre de places en emploi de solidarité disponibles et de l'aptitude des candidats à répondre aux exigences de ces
+emplois. Il soumet les candidatures retenues aux institutions partenaires qui en font la demande, lesquelles ne sont toutefois pas tenues d'engager un chômeur déterminé.(9)
 4 Le chômeur doit se prononcer immédiatement sur l'emploi proposé. Il ne peut revendiquer un emploi de solidarité spécifique.
 5 Le chômeur qui, sans motifs sérieux et justifiés, refuse un emploi de solidarité en vertu de l'article 45D de la loi cantonale ne peut exiger qu'une autre proposition d'emploi lui soit faite.
 6 Les jours de suspension du droit à l'indemnité visés à l'article 45E, alinéa 4, lettre c, de la loi cantonale sont comptés de manière cumulative.
@@ -249,31 +249,23 @@ Art. 42 Convention
 signée par les deux parties avant le début de la collaboration.
 2 Cette convention règle notamment le but et la durée de la collaboration, les bases légales, le montant de la contribution au paiement du salaire, les droits et les devoirs des parties,
 les modalités de résiliation ou de modification de la collaboration et la procédure à suivre en cas de litige.
-Art. 42A(7) Transfert de domicile
 
+Art. 42A(7) Transfert de domicile
 En cas de transfert par le bénéficiaire d'un emploi de solidarité de son domicile hors du canton de Genève, l'Etat cesse le versement de sa participation au salaire à l'échéance du délai
 de congé convenu dans le contrat de travail, mais au plus tard au terme du troisième mois suivant l'annonce du changement de domicile à l'employeur.
-Art. 43 Salaires
-1 Le salaire mensuel brut de l'emploi de solidarité est de :
-a) 3 225 F pour une fonction ne requérant aucune formation spécifique;
-b) 3 725 F pour une fonction conforme à la lettre a, mais occupée par un titulaire du certificat fédéral de capacité ou d'un diplôme professionnel équivalent;
-c) 4 225 F pour une fonction spécialisée ou à responsabilités, dont l'exercice requiert impérativement un certificat fédéral de capacité ou un diplôme professionnel équivalent. (4)
-2 Ces montants correspondent à un taux d'activité à plein temps sur la base de 40 heures hebdomadaires et 12 versements par an.
-3 L'office détermine le salaire adéquat après examen de l'emploi de solidarité concerné, ainsi que du dossier de son bénéficiaire potentiel.
-Art. 44 Allocation complémentaire
-1 Si le salaire perçu par le bénéficiaire d'un emploi de solidarité est inférieur aux prestations qu'il percevrait en vertu de la loi sur l'insertion et l'aide sociale individuelle, du 22 mars
-2007, une allocation complémentaire pour combler le différentiel constaté lui est versée. En lieu et place d'un calcul des prestations circonstancielles, un montant forfaitaire peut être
-alloué.(7)
-2 Cette allocation complémentaire n'est pas assimilée à un salaire et ne donne pas lieu au prélèvement des cotisations sociales.
-3 Le bénéficiaire est tenu de fournir à l'office tous les documents utiles à l'examen de sa situation financière.
-4 L'allocation complémentaire est versée pour une durée de trois mois renouvelable.
-5 Le bénéficiaire est tenu d'informer en tout temps l'office de tout changement dans sa situation familiale et financière.
-Art. 44A(3) Encouragement à la réinsertion
-1 Lorsque le bénéficiaire d'un emploi de solidarité reprend une activité salariée sur le marché ordinaire, l'autorité compétente accorde à l'institution partenaire une prime unique. Cette
-prime doit être utilisée, principalement, pour encourager la formation et la validation des acquis du personnel de l'institution engagé en emploi de solidarité.
-2 La prime est équivalente à deux mois de contribution au salaire de l'emploi de solidarité telle que prévue dans la convention de collaboration et est versée à la fin du troisième mois qui
-suit la reprise d’une activité salariée sur le marché ordinaire.
-3 Le bénéficiaire d'un emploi de solidarité peut solliciter une allocation de retour en emploi en tout temps. (7)
+Art. 43(9) Marché complémentaire de l'emploi
+1 Le marché complémentaire de l'emploi, au sens de l'article 45D, alinéa 1, de la loi cantonale, rassemble les activités de production de biens ou de services ayant une utilité pour la
+collectivité ou répondant à un besoin social, mais qui sont délaissées par les entreprises privées à but lucratif en raison d'un manque de rentabilité lié notamment au besoin
+d'encadrement accru des employés concernés ou de la nature de l'activité déployée, et que l'Etat souhaite soutenir.
+2 Le salaire conforme aux pratiques du marché complémentaire de l'emploi, au sens de l'article 45H, alinéa 1, de la loi, tient compte notamment de la productivité du travailleur et de
+ses besoins de formation et d'encadrement.
+Art. 44(9)
+Art. 44A(9) Compensation financière
+1 L'autorité compétente évalue régulièrement la mise en place de la formation accordée aux bénéficiaires des emplois de solidarité.
+2 Lorsque le bénéficiaire d'un emploi de solidarité reprend une autre activité salariée sur le marché ordinaire, et pour autant que l'encadrement et la formation accordée aient été
+adéquats, l'autorité compétente accorde à l'institution partenaire une compensation financière équivalente à 2 mois de contribution au salaire qui doit être utilisée pour la formation d'un
+nouveau collaborateur en emploi de solidarité recruté suite au départ du précédent. La compensation financière est versée au plus tôt à la fin du troisième mois qui suit la reprise d'une
+activité salariée.
 
 Titre IV Dispositions diverses
 Art. 45 Non-bénéficiaires
@@ -299,6 +291,73 @@ Art. 50 Approbation du Conseil fédéral
 Les dispositions d'application de la loi fédérale contenues dans le présent règlement sont soumises à l'approbation du Conseil fédéral.
 Art. 51 Entrée en vigueur
 Le présent règlement entre en vigueur le 1 er février 2008.
+
+RSG Intitulé
+J 2 20.01 R d’exécution de la loi en matière de chômage
+
+Date d'adoption Entrée en vigueur
+23.01.2008
+
+01.02.2008
+
+1. n.t. : 48/2, 48/3
+
+19.11.2008
+
+01.01.2009
+
+2. n.t. : 11/2
+
+08.12.2008
+
+01.01.2009
+
+3. n. : 44A
+
+04.02.2009
+
+12.02.2009
+
+4. n.t. : 43/1
+
+24.11.2010
+
+01.01.2011
+
+5. n.t. : 6; a. : 1/b (d. : 1/c >> 1/b), 7
+
+27.07.2011
+
+01.01.2012
+
+6. n. : (d. : 3/2 >> 3/3) 3/2
+
+25.01.2012
+
+01.02.2012
+
+7. n. : 24A, 34A, 34B, 39A, 42A, 44A/3;
+n.t. : 8 (note), 23, chap. III du titre III, 32, 34/1, 36, 37, 39, 41/1, 44/1;
+a. : 9, 24/3, 26
+
+25.07.2012
+
+01.08.2012
+
+8. n.t. : rectification selon 7C/1, B 2 05 (2, 45/b)
+
+15.05.2014
+
+15.05.2014
+
+9. n.t. : chap. IV du titre III, 39/2, 39/3, 43, 44A;
+a. : 44
+
+20.01.2016
+
+27.01.2016
+
+Modifications :
 
 RSG
 
@@ -333,8 +392,10 @@ Entrée en vigueur
 01.08.2012
 
 15.05.2014
+20.01.2016
 
 15.05.2014
+27.01.2016
 
 Modifications :
 1. n.t. : 48/2, 48/3
@@ -347,3 +408,5 @@ Modifications :
 n.t. : 8 (note), 23, chap. III du titre III, 32, 34/1, 36, 37, 39, 41/1, 44/1;
 a. : 9, 24/3, 26
 8. n.t. : rectification selon 7C/1, B 2 05 (2, 45/b)
+9. n.t. : chap. IV du titre III, 39/2, 39/3, 43, 44A;
+a. : 44
