@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 10.83"
 title: "Règlement relatif à l’enseignement privé"
 lang: "fr"
-version: "2015-12-19"
-source: "https://www.lexfind.ch/tolv/175481/fr"
+version: "2016-01-27"
+source: "https://www.lexfind.ch/tolv/175482/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31429"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ du 27 août 2008
 
 Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu les articles 11, 19, 20 et 62 de la Constitution fédérale, du 18 avril 1999;
-vu les articles 9 à 15A de la loi sur l’instruction publique, du 6 novembre 1940,
+vu les articles 37 à 45 de la loi sur l’instruction publique, du 17 septembre 2015, (7)
 arrête :
 
 Titre I Enseignement en école privée
@@ -101,8 +101,8 @@ f) la liste des professeurs prévus avec un curriculum vitae pour chacun d’eux
 g) la formule d’inscription des élèves;
 h) les dispositions relatives à l’écolage qui doivent indiquer : la dénomination, la nature et l’objet du cours, les services et obligations auxquels s’engage l’école, les droits et
 obligations des élèves, dont les conditions de résiliation en cas de force majeure;
-i) un exemplaire des certificats, diplômes et attestations délivrés par l’école.
 
+i) un exemplaire des certificats, diplômes et attestations délivrés par l’école.
 2 Avant de prendre sa décision, le service soumet la demande, pour préavis, à la commission de l’enseignement privé.
 Art. 8 Portée de l’autorisation et retrait
 1 L’autorisation ne constitue pas une reconnaissance du département quant à la valeur de l’enseignement. Elle peut toutefois être mentionnée sur le papier à lettres, sous la forme
@@ -113,8 +113,8 @@ complémentaire.
 principe au terme de trois ans d’activité de l’école.
 4 L’autorisation d’exploiter est confirmée si la mise en œuvre des activités de l’école répond à toutes les conditions légales et réglementaires. Dans l’enseignement obligatoire, général
 et professionnel aux mineurs, cette confirmation n’intervient qu’après inspection par le département.
-5 Dans tous les cas, l’autorisation peut être retirée si les dispositions légales et réglementaires ne sont pas ou plus respectées, sans préjudice de la sanction pénale prévue à l’article
-15A de la loi sur l’instruction publique, du 6 novembre 1940.
+5 Dans tous les cas, l’autorisation peut être retirée si les dispositions légales et réglementaires ne sont pas ou plus respectées, sans préjudice de la sanction pénale prévue à l’article 45
+de la loi sur l’instruction publique, du 17 septembre 2015.(7)
 6 L’autorisation d’exploiter est personnelle et non transmissible, quelle que soit la forme juridique de l’établissement. Elle est délivrée à la directrice ou au directeur de l’école ou, lorsque
 plusieurs personnes en assument la direction, au membre de la direction désigné par l’école.
 7 En cas de départ du titulaire de l’autorisation, l’école est tenue de le signaler sans délai au service et de proposer une candidate ou un candidat en vue de l’obtention d’une nouvelle
@@ -222,8 +222,10 @@ R relatif à l’enseignement privé
 01.05.2013
 
 16.12.2015
+20.01.2016
 
 19.12.2015
+27.01.2016
 
 Modifications :
 1. n. : 13/3
@@ -233,3 +235,4 @@ Modifications :
 5. n.t. : Remplacement de « office de la jeunesse » et « service de santé de la jeunesse » par « office de l’enfance et de la jeunesse » et « service de santé de
 l'enfance et de la jeunesse » : 1/5, 6
 6. a. : 13
+7. n.t. : 2°cons., 8/5
