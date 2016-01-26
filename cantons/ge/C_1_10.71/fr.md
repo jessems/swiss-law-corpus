@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 10.71"
 title: "Règlement relatif à la formation gymnasiale au collège de Genève"
 lang: "fr"
-version: "2014-08-25"
-source: "https://www.lexfind.ch/tolv/175828/fr"
+version: "2016-01-27"
+source: "https://www.lexfind.ch/tolv/175831/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31457"
 format: "pdf"
 ---
@@ -21,10 +21,10 @@ du 14 octobre 1998
 
 Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu l’ordonnance du Conseil fédéral/règlement de la conférence suisse des directeurs cantonaux de l’instruction publique sur la reconnaissance des certificats de maturité gymnasiale,
-des 16 janvier/15 février 1995 (ci-après : ordonnance/règlement sur la maturité gymnasiale);
+des 16 janvier/15 février 1995 (ci-après : l'ordonnance/règlement sur la maturité gymnasiale);
 vu le concordat intercantonal sur la coordination scolaire, du 14 décembre 1970;
 vu l’accord intercantonal sur la reconnaissance des diplômes de fin d’études, adopté par la conférence suisse des directeurs cantonaux de l’instruction publique le 18 février 1993;
-vu la loi sur l’instruction publique, du 6 novembre 1940;
+vu la loi sur l’instruction publique, du 17 septembre 2015 (ci-après : la loi sur l’instruction publique); (8)
 vu le règlement de l’enseignement secondaire, du 14 octobre 1998,
 arrête :
 
@@ -111,7 +111,7 @@ c) la somme des écarts à 4,0 des notes insuffisantes (au maximum 3 notes) ne d
 d) un total minimal de 16 est obtenu pour les disciplines suivantes : français, moyenne entre langue 2 et langue 3, mathématiques et option spécifique.
 3 Restent réservées les dispositions concernant la promotion par dérogation définies dans le règlement de l’enseignement secondaire, du 14 octobre 1998.
 Art. 13 Obtention du certificat annuel
-Un certificat est décerné à l’élève de 1 ère, 2 e ou 3 e année, promu sans tolérance ni dérogation, qui obtient une moyenne générale annuelle égale ou supérieure à 5,0.
+Un certificat est décerné à l’élève de 1 re, 2 e ou 3 e année, promu sans tolérance ni dérogation, qui obtient une moyenne générale annuelle égale ou supérieure à 5,0.
 
 Chapitre IV Examens et obtention du certificat de maturité gymnasiale
 Art. 14 Notes de maturité (4)
@@ -133,9 +133,9 @@ n) le travail de maturité. (4)
 2 Dans les choix de l’option spécifique et de l’option complémentaire, certaines combinaisons sont exclues par l’article 9 de l’ordonnance/règlement sur la maturité gymnasiale.
 Art. 15 Session
 La session d’examens de maturité a lieu chaque année au cours du mois de juin. En cas de nécessité, elle peut débuter à la fin du mois de mai.
-Art. 16 Portée des examens
-En référence aux dispositions fédérales et intercantonales sur la reconnaissance des certificats de maturité gymnasiale et à la loi cantonale sur l’instruction publique, les examens de
-maturité tiennent compte de l’étendue des connaissances des candidats, tout en intégrant la maturité d’esprit et la liberté de jugement de ces derniers.
+Art. 16(8) Portée des examens
+En référence aux dispositions fédérales et intercantonales sur la reconnaissance des certificats de maturité gymnasiale et à la loi sur l’instruction publique, les examens de maturité
+tiennent compte de l’étendue des connaissances des candidats, tout en intégrant la maturité d’esprit et la liberté de jugement de ces derniers.
 Art. 17(3) Admissibilité
 Seuls les élèves qui ont suivi régulièrement les cours de la dernière année sont admis aux examens de maturité.
 Art. 18 Programme des examens
@@ -160,7 +160,7 @@ Art. 22 Travail de maturité
 1 Dans le courant des deux années terminales, chaque élève doit effectuer, seul ou en équipe, un travail autonome d’une certaine importance. Ce travail fait l’objet d’un texte ou d’un
 commentaire rédigé et d’une présentation orale.
 2 Dans le cas d'un travail d'équipe, la note de chaque élève rend compte de son apport personnel. (4)
-3 Le titre et la notedu travail figurent sur le certificat de maturité. (4)
+3 Le titre et la note du travail figurent sur le certificat de maturité. (4)
 Art. 22A(7) Travail de maturité non exécuté
 1 En cas de travail non exécuté, la direction exige un nouveau travail de maturité, qui doit être effectué selon le calendrier de la volée suivante. Le sujet peut être imposé.
 2 Après avoir rendu et soutenu le nouveau travail et en cas de réussite de la session de maturité en juin, l'élève obtient le certificat au plus tôt au mois de janvier qui suit cette session.
@@ -254,6 +254,10 @@ Entrée en vigueur
 30.08.2010
 25.08.2014
 
+20.01.2016
+
+27.01.2016
+
 Modifications :
 1. n.t. : 2/3
 2. n.t. : 6, 7/3, 26
@@ -266,3 +270,4 @@ a. : 22A (d. : 22B >> 22A)
 7. n. : 6A, 12A, ( d. : 22A >> 22B) 22A;
 n.t. : 1/3, 4, 5, 6, 7 (note), 7/1, 8, 10, 12 (note), 22B, 24/2b, 24/3, 25/2c, 27, 28/i;
 a. : 24/2c, 24/2d
+8. n.t. : 4°cons., 16
