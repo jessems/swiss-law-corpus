@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 5 15.10"
 title: "Règlement relatif au traitement des chargées et chargés d'enseignement, maîtresses et maîtres en formation de l'enseignement secondaire, maîtresses et maîtres stagiaires en responsabilité, suppléantes et suppléants dans l'enseignement primaire, ainsi que suppléantes et suppléants dans l'enseignement secondaire"
 lang: "fr"
-version: "2014-08-25"
-source: "https://www.lexfind.ch/tolv/171989/fr"
+version: "2016-01-27"
+source: "https://www.lexfind.ch/tolv/171990/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31095"
 format: "pdf"
 ---
@@ -29,7 +29,7 @@ vu l'accord du 21 juin 1999, entre la Communauté européenne et ses Etats membr
 particulier la directive 89/48/CEE, du 21 décembre 1988;
 vu la loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l'Etat, du pouvoir judiciaire et des établissements hospitaliers (7), du 21 décembre
 1973 (ci-après : la loi), en particulier son article 25, et son règlement d’application, du 17 octobre 1979;
-vu la loi sur l'instruction publique, du 6 novembre 1940, en particulier ses articles 134, 135, 135A, 153, 154 et 156,
+vu la loi sur l'instruction publique, du 17 septembre 2015, en particulier ses articles 122, 129, 131, 132 et 133, (10)
 arrête :
 
 Chapitre I Dispositions communes aux maîtresses et maîtres de l’enseignement primaire, secondaire et
@@ -102,8 +102,8 @@ Art. 7 Analyse des prestations durant la période probatoire
 1 Durant la période probatoire, la maîtresse ou le maître fait l’objet d’une évaluation qui débouche sur un rapport annuel élaboré sous la responsabilité générale de la direction à
 laquelle l’enseignant est rattaché au plan administratif.
 2 Demeure réservé l’avis de non-renouvellement selon les dispositions du statut des membres du corps enseignant.
-Art. 7A (9) Prolongation de la période probatoire
 
+Art. 7A (9) Prolongation de la période probatoire
 La période probatoire peut être prolongée :
 a) d'un an au maximum en cas d'absence, quels qu'en soient les motifs, dépassant 180 jours civils durant les 2 années scolaires précédentes. La nomination ne sera possible, en
 principe, que si les absences, quels qu'en soient les motifs, ne dépassent pas 60 jours civils en dehors des vacances scolaires pendant la prolongation de la période probatoire.
@@ -197,9 +197,9 @@ classe 15
 d) suppléantes et suppléants dans l'enseignement secondaire :
 1° maîtresses et maîtres d'enseignement général ou professionnel :
 classe 18
+
 2° maîtresses et maîtres de métiers, maîtresses et maîtres de culture pratique :
 classe 17
-
 3° maîtresses et maîtres d'enseignement spécial :
 – éducation physique :
 
@@ -263,6 +263,7 @@ Modifications :
 7. n.t. : rectification selon 7C/1, B 2 05 (2°cons., 5/2)
 8. n.t. : 9, 10/a 2°, 10/b 2°
 9. n. : 7A; n.t. : 8/1
+10. n.t. : 3°cons.
 
 22.10.2003 30.10.2003
 29.11.2004 01.09.2003
@@ -273,3 +274,4 @@ Modifications :
 31.08.2010 31.08.2010
 26.06.2013 03.07.2013
 11.06.2014 25.08.2014
+20.01.2016 27.01.2016
