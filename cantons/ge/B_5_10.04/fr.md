@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 5 10.04"
 title: "Règlement fixant le statut des membres du corps enseignant primaire, secondaire et tertiaire ne relevant pas des hautes écoles"
 lang: "fr"
-version: "2015-12-19"
-source: "https://www.lexfind.ch/tolv/173809/fr"
+version: "2016-01-27"
+source: "https://www.lexfind.ch/tolv/173810/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31276"
 format: "pdf"
 ---
@@ -24,7 +24,7 @@ Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu la loi fédérale sur la formation professionnelle, du 13 décembre 2002, et son ordonnance d'application, du 19 novembre 2003; (8)
 vu l’accord intercantonal sur la reconnaissance des diplômes de fin d’étude, du 18 février 1993;
 vu le règlement concernant la reconnaissance des diplômes d’enseignement pour les écoles de maturité, du 4 juin 1998;
-vu la loi sur l'instruction publique, du 6 novembre 1940 (ci-après : la loi sur l’instruction publique), en particulier ses articles 120 à 131, 134 à 138, et 153 à 155; (7)
+vu la loi sur l'instruction publique, du 17 septembre 2015 (ci-après : la loi sur l’instruction publique), en particulier ses articles 122 à 147; (42)
 vu la loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l'Etat, du pouvoir judiciaire et des établissements hospitaliers (21), du 21 décembre
 1973 (ci-après : la loi sur le traitement);
 vu le règlement concernant la formation professionnelle initiale en emploi des maîtresses et maîtres de l’enseignement secondaire, du 30 août 2000,
@@ -239,8 +239,8 @@ faire part de son point de vue.
 3 Toutefois, la consultation d’une pièce peut être refusée si l’intérêt public ou des intérêts privés prépondérants l’exigent. Dans ce cas, elle ne peut être utilisée au désavantage du
 membre du personnel enseignant que si le contenu essentiel se rapportant à l’affaire lui a été communiqué par écrit et qu’un délai suffisant lui a été fixé pour faire part de son point de
 vue.
-4 Après un délai de 10 ans, ces documents ne peuvent plus être invoqués. Demeurent réservés les délais de prescription plus courts en matière disciplinaire selon l'article 130A, alinéa
-7, de la loi sur l'instruction publique.(7)
+4 Après un délai de 10 ans, ces documents ne peuvent plus être invoqués. Demeurent réservés les délais de prescription plus courts en matière disciplinaire selon l'article 143, alinéa 7,
+de la loi sur l'instruction publique. (42)
 Art. 18 Information syndicale
 1 Les affiches, tracts, ainsi que les convocations à des assemblées syndicales doivent être signés par les responsables. Les textes expriment clairement l’information à transmettre et
 touchent à la condition de la travailleuse ou du travailleur de la fonction publique.
@@ -503,8 +503,8 @@ de la détention du membre du personnel, de sa disparition, de son absence pour 
 Art. 40A(7) Résiliation en temps inopportun
 1 Les articles 336c et 336d du code des obligations sont applicables par analogie, sous réserve de l'alinéa 2.
 2 Après l'accouchement, le délai de protection de la mère est de 20 semaines.
-3 Les cas de révocation, selon l'article 130, alinéa 1, lettre c, chiffre 5, de la loi sur l'instruction publique, et de résiliation pour motif fondé (période probatoire), avec effet immédiat,
-demeurent réservés. (7)
+3 Les cas de révocation, selon l'article 142, alinéa 1, lettre c, chiffre 2, de la loi sur l'instruction publique, et de résiliation pour motif fondé (période probatoire), avec effet immédiat,
+demeurent réservés. (42)
 Art. 40B(7) Proposition de réintégration faite par l'autorité de recours
 1 Lorsque l'autorité de recours retient que la résiliation des rapports de service, le non-renouvellement ou la révocation est contraire au droit, elle peut proposer à l'autorité compétente
 la réintégration.
@@ -553,7 +553,7 @@ Art. 49 Affectation
 1 La lettre de nomination, le cas échéant de stabilisation, ne limite pas le droit du département de confier à l'intéressée ou l’intéressé une fonction ou un enseignement dans une autre
 école ou, le cas échéant, dans un autre niveau d'enseignement (primaire ou secondaire, y inclus le tertiaire non HES) que celui pour lequel il a été nommé ou, le cas échéant, stabilisé.
 En principe, un changement d'affectation ne peut entraîner de diminution de salaire. Sont réservés les cas individuels de changements d'affectation intervenant comme alternative à la
-résiliation des rapports de service pour motif fondé au sens de l'article129A, alinéa 3, de la loi sur l'instruction publique. (11)
+résiliation des rapports de service pour motif fondé au sens de l'article 141, alinéa 3, de la loi sur l'instruction publique. (42)
 2 Tout fonctionnaire peut demander son changement d’affectation.
 
 Chapitre II Mise au concours des fonctions permanentes
@@ -635,7 +635,7 @@ Sanctions de la compétence du département
 Sanctions de la compétence du Conseil d'Etat – Enquête administrative
 
 3 Le Conseil d'Etat peut en tout temps ordonner l'ouverture d'une enquête administrative qu'il confie à une personne qui a les compétences requises. Il doit le faire dans les hypothèses
-visées à l'article 130, alinéa 1, lettre c, de la loi sur l’instruction publique. L'intéressé est informé de l'enquête dès son ouverture et il peut se faire assister d'un conseil de son choix.
+visées à l'article 142, alinéa 1, lettre c, de la loi sur l’instruction publique. L'intéressé est informé de l'enquête dès son ouverture et il peut se faire assister d'un conseil de son choix.(42)
 4 L'enquête doit être menée à terme dans un délai de 30 jours dès la première audition. En règle générale, il n'est procédé qu'à une seule audience au cours de laquelle les parties, ainsi
 que d'éventuels témoins, sont entendus. Les parties doivent communiquer d'emblée à l'enquêteur tous les moyens de preuve dont elles requièrent l'administration.
 5 Une fois l'enquête achevée, l'intéressé peut s'exprimer par écrit dans les 30 jours qui suivent la communication du rapport. (30)
@@ -692,9 +692,9 @@ c) la disparition durable d'un motif d'engagement.
 4 Lorsque l'intérêt des élèves l'exige, la conseillère ou le conseiller d'Etat chargé du département agissant d'entente avec l'office du personnel de l'Etat peut prendre des mesures
 provisoires et en particulier éloigner le membre du corps enseignant de son lieu de travail. Ces mesures ne peuvent entraîner une diminution de traitement de l'intéressé.
 Art. 64A(7) Reclassement
-1 Lorsque les éléments constitutifs d'un motif fondé de résiliation sont dûment établis lors d'entretiens de service, un reclassement selon l'article 129A, alinéa 2, de la loi sur l'instruction
-publique, est proposé pour autant qu’un poste soit disponible au sein de l’administration et que l’intéressé au bénéfice d'une nomination dispose des capacités nécessaires pour
-l’occuper.
+1 Lorsque les éléments constitutifs d'un motif fondé de résiliation sont dûment établis lors d'entretiens de service, un reclassement selon l'article 141, alinéa 2, de la loi sur l'instruction
+publique est proposé pour autant qu’un poste soit disponible au sein de l’administration et que l’intéressé au bénéfice d'une nomination dispose des capacités nécessaires pour
+l’occuper.(42)
 2 Des mesures de développement et de réinsertion professionnels propres à favoriser le reclassement sont proposées.
 3 L’intéressé est tenu de collaborer. Il peut faire des suggestions.
 4 L’intéressé bénéficie d’un délai de 10 jours ouvrables pour accepter ou refuser la proposition de reclassement.
@@ -704,9 +704,9 @@ l’occuper.
 
 Chapitre VII Voies de recours
 Art. 65(16) Recours
-1 Dans les cas prévus par les articles 128, 129, 129A, 130, alinéa 1, lettres b et c, et 130B, alinéa 1, de la loi sur l'instruction publique (respectivement les articles 63, 62, 64, 56, alinéa
-1, lettres b et c, et 58, alinéa 1, du présent règlement), ainsi que par l'article 35 du présent règlement, le fonctionnaire intéressé a le droit de recourir dans les 30 jours auprès de la
-chambre administrative de la Cour de justice. (37)
+1 Dans les cas prévus par les articles 139, 140, 141, 142, alinéa 1, lettres b et c, et 144, alinéa 1, de la loi sur l'instruction publique (respectivement les articles 63, 62, 64, 56, alinéa 1,
+lettres b et c, et 58, alinéa 1, du présent règlement), ainsi que par l'article 35 du présent règlement, le fonctionnaire intéressé a le droit de recourir dans les 30 jours auprès de la
+chambre administrative de la Cour de justice. (42)
 2 Le recours est déposé au greffe de la chambre administrative de la Cour de justice (23).
 3 La procédure de recours est régie par la loi sur la procédure administrative, du 12 septembre 1985.
 4 Le membre du personnel enseignant qui fait l'objet d'un blâme peut porter l'affaire, dans un délai de 10 jours, devant la conseillère ou le conseiller d'Etat chargé du département. La
@@ -822,8 +822,8 @@ le ou les médecins traitants de l’intéressé.
 
 Chapitre V Voies de recours
 Art. 80(16) Recours
-1 Dans les cas prévus à l'article 130B de la loi sur l'instruction publique et aux articles 35, 75, lettre b, 78 et 79 du présent règlement, l'intéressé a le droit de recourir dans les 30 jours
-auprès de la chambre administrative de la Cour de justice.(37)
+1 Dans les cas prévus à l'article 144 de la loi sur l'instruction publique et aux articles 35, 75, lettre b, 78 et 79 du présent règlement, l'intéressé a le droit de recourir dans les 30 jours
+auprès de la chambre administrative de la Cour de justice.(42)
 2 Le recours est déposé au greffe de la chambre administrative de la Cour de justice (23).
 3 La procédure de recours est régie par la loi sur la procédure administrative, du 12 septembre 1985.
 4 Le membre du personnel enseignant qui fait l'objet d'un blâme peut porter l'affaire, dans un délai de 10 jours, devant la conseillère ou le conseiller d'Etat chargé du département. La
@@ -860,10 +860,10 @@ professionnelles concernées pour les écoles professionnelles.(37)
 
 Titre V(20) Dispositions relatives aux maîtresses et maîtres en formation dans l'enseignement professionnel
 Chapitre I Définition, engagement
-Art. 84(20) Maîtresse ou maître en formation dans l'enseignement professionnel
+Art. 84(42) Maîtresse ou maître en formation dans l'enseignement professionnel
 Est une maîtresse ou un maître en formation dans l'enseignement professionnel la maîtresse ou le maître de l'enseignement secondaire et tertiaire ne relevant pas des hautes écoles
 chargé d'un enseignement professionnel ou la maîtresse ou le maître de formation professionnelle, de métier ou de cultures pratiques, qui est au bénéfice du titre professionnel reconnu
-selon l'article 153, alinéa 3, de la loi sur l'instruction publique, et d'une expérience professionnelle, et qui prépare en emploi un diplôme ou un certificat pédagogique conforme à la
+selon l'article 129, alinéa 8, de la loi sur l'instruction publique, et d'une expérience professionnelle, et qui prépare en emploi un diplôme ou un certificat pédagogique conforme à la
 législation fédérale sur la formation professionnelle.
 Art. 85(20) Autorité d'engagement
 1 L'engagement d'une maîtresse ou d'un maître en formation dans l'enseignement professionnel est du ressort de la direction d'établissement scolaire, selon les directives du
@@ -960,8 +960,8 @@ les médecins traitants de l'intéressé.
 
 Chapitre V Voies de recours
 Art. 97(16) Recours
-1 Dans les cas prévus à l'article 130B de la loi sur l'instruction publique et aux articles 35, 92, lettre b, 95 et 96 du présent règlement, l'intéressé a le droit de recourir dans les 30 jours
-auprès de la chambre administrative de la Cour de justice.(37)
+1 Dans les cas prévus à l'article 144 de la loi sur l'instruction publique et aux articles 35, 92, lettre b, 95 et 96 du présent règlement, l'intéressé a le droit de recourir dans les 30 jours
+auprès de la chambre administrative de la Cour de justice.(42)
 2 Le recours est déposé au greffe de la chambre administrative de la Cour de justice (23).
 
 3 La procédure de recours est régie par la loi sur la procédure administrative, du 12 septembre 1985.
@@ -1057,8 +1057,8 @@ Art. 111 (20) Résiliation des rapports de service
 
 Chapitre V(20) Voies de recours
 Art. 112 (20) Recours
-1 Dans les cas prévus à l'article 130B de la loi sur l'instruction publique et aux articles 35, 109, lettre b, et 111 du présent règlement, l'intéressé a le droit de recourir dans les 30 jours
-auprès de la chambre administrative de la Cour de justice.(37)
+1 Dans les cas prévus à l'article 144 de la loi sur l'instruction publique et aux articles 35, 109, lettre b, et 111 du présent règlement, l'intéressé a le droit de recourir dans les 30 jours
+auprès de la chambre administrative de la Cour de justice.(42)
 2 Le recours est déposé au greffe de la chambre administrative de la Cour de justice (23).
 3 La procédure de recours est régie par la loi sur la procédure administrative, du 12 septembre 1985.
 4 Le membre du personnel enseignant qui fait l'objet d'un blâme peut porter l'affaire, dans un délai de 10 jours, devant la conseillère ou le conseiller d'Etat chargé du département. La
@@ -1258,8 +1258,8 @@ médecins traitants de l'intéressé.
 
 Chapitre V(20) Voies de recours
 Art. 141 (20) Recours
-1 Dans les cas prévus à l'article 130B de la loi sur l'instruction publique et aux articles 35, 136, lettre b, 138, alinéa 1, lettre a, et 140 du présent règlement, l'intéressé a le droit de
-recourir dans les 30 jours auprès de la chambre administrative de la Cour de justice.(37)
+1 Dans les cas prévus à l'article 144 de la loi sur l'instruction publique et aux articles 35, 136, lettre b, 138, alinéa 1, lettre a, et 140 du présent règlement, l'intéressé a le droit de recourir
+dans les 30 jours auprès de la chambre administrative de la Cour de justice. (42)
 2 Le recours est déposé au greffe de la chambre administrative de la Cour de justice (23).
 3 La procédure de recours est régie par la loi sur la procédure administrative, du 12 septembre 1985.
 4 Le membre du personnel enseignant qui fait l'objet d'un blâme peut porter l'affaire, dans un délai de 10 jours, devant la conseillère ou le conseiller d'Etat chargé du département. La
@@ -1337,7 +1337,7 @@ rétribution mensuelle ont droit à une indemnité se substituant au salaire.
 Chapitre III(20) Fin des rapports de service
 Art. 157 (20) Fin des rapports de service
 1 Les rapports de service cessent dès le moment où le contrat arrive à échéance.
-2 Le contrat est révocable en tout temps par les 2 parties avec effet immédiat conformément à l'article 126A, alinéa 3, de la loi sur l'instruction publique. (7)
+2 Le contrat est révocable en tout temps par les 2 parties avec effet immédiat conformément à l'article 136, alinéa 1, de la loi sur l'instruction publique. (42)
 
 Chapitre IV(20) Voie judiciaire
 Art. 158 (20) Juridiction compétente
@@ -1407,8 +1407,8 @@ a) la durée de leur contrat d'engagement s'étend du 1 er septembre 2010 au 31 
 b) le paiement du salaire annuel (13e salaire inclus) est effectué sur 12 mois;
 c) une fiche d'engagement annuel leur est remise.
 En dérogation à l’article 112, alinéa 1, s'agissant des voies de recours, l’intéressé a le droit de recourir dans un délai de 30 jours auprès de la chambre administrative de la Cour de
-justice dans les cas prévus à l’article 130B de la loi sur l'instruction publique et aux articles 35, 95, 96 et 109, lettre b, du présent règlement. Au surplus, l'article 112, alinéas 2 à 6, est
-applicable.
+justice dans les cas prévus à l’article 130B de la loi sur l'instruction publique, du 6 novembre 1940, et aux articles 35, 95, 96 et 109, lettre b, du présent règlement. Au surplus,
+l'article 112, alinéas 2 à 6, est applicable. (42)
 Ces conditions sont étendues à l'année scolaire 2011-2012 aux ayants droit qui n'ont pas pu achever leur formation pour une cause de maternité, d'accident, de maladie ou, cas
 échéant, dans le respect des engagements pris par l'autorité scolaire en matière de durée des études avant le 1er septembre 2010. Les cas d'abus sont réservés. (37)
 
@@ -1534,3 +1534,5 @@ a. : 51/1 (d. : 51/2-3 >> 51/1-2), 57/7, 62/8, 63/4, 64/5, 69, 79/4, 87, 96/4, 9
 13.05.2015 20.05.2015
 41. n.t. : 164/1
 16.12.2015 19.12.2015
+42. n.t. : 4°cons., 17/4, 40A/3, 49/1, 57/3, 64A/1, 65/1, 80/1, 84, 97/1, 112/1, 141/1, 157/2, 167/2
+20.01.2016 27.01.2016
