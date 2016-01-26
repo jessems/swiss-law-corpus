@@ -4,8 +4,8 @@ sr: "0.732.321.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/1371_1371_1371"
 title: "Übereinkommen vom 26. September 1986 über Hilfeleistung bei nuklearen Unfällen oder strahlungsbedingten Notfällen"
 lang: "de"
-version: "2013-06-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1371_1371_1371/20130619/de/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1371_1371_1371-20130619-de-pdf-a.pdf"
+version: "2016-01-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1371_1371_1371/20160127/de/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1371_1371_1371-20160127-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 3. März 19882
 Schweizerische Ratifikationsurkunde hinterlegt am 31. Mai 1988
 In Kraft getreten für die Schweiz am 1. Juli 1988
 
-(Stand am 19. Juni 2013)
+(Stand am 27. Januar 2016)
 
 Die Vertragsstaaten dieses Übereinkommens,
 in dem Bewusstsein, dass in einer Reihe von Staaten nukleare Tätigkeiten durchgeführt werden,
@@ -39,6 +39,7 @@ im Hinblick auf das Wirken der Internationalen Atomenergie-Organisation bei der
 Ausarbeitung von Richtlinien über Vereinbarungen für dringliche gegenseitige
 Hilfeleistung bei nuklearen Unfällen oder strahlungsbedingten Notfällen,
 haben folgendes vereinbart:
+
 Art. 1
 
 Allgemeine Bestimmungen
@@ -48,7 +49,6 @@ mit diesem Übereinkommen zusammen, um eine umgehende Hilfeleistung bei
 einem nuklearen Unfall oder strahlungsbedingten Notfall zu erleichtern, damit seine
 Folgen auf ein Mindestmass beschränkt und Leben, Sachwerte und Umwelt vor den
 Auswirkungen radioaktiver Freisetzungen geschützt werden.
-
 AS 1988 1371, BBl 1987 III 105
 Der französische Originaltext findet sich unter der gleichen Nummer in der
 entsprechenden Ausgabe dieser Sammlung.
@@ -60,7 +60,7 @@ AS 1988 1370
 
 0.732.321.2
 
-Energie
+Kernenergie
 
 (2) Zur Erleichterung dieser Zusammenarbeit können die Vertragsstaaten zweiseitige oder mehrseitige oder gegebenenfalls kombinierte Vereinbarungen treffen, um
 Personen- und Sachschäden, die bei einem nuklearen Unfall oder strahlungsbedingten Notfall entstehen können, zu verhindern oder auf ein Mindestmass zu beschränken.
@@ -98,7 +98,8 @@ a)
 
 geeignete, für diesen Zweck bestimmte Mittel zur Verfügung stellt;
 
-Hilfeleistung bei nuklearen Unfällen oder strahlungsbedingten Notfällen
+Hilfeleistung bei nuklearen Unfällen oder strahlungsbedingten Notfällen.
+Übereink.
 
 0.732.321.2
 
@@ -163,7 +164,7 @@ Absätzen 1 und 2 bezeichneten Informationen.
 0.732.321.2
 Art. 5
 
-Energie
+Kernenergie
 
 Aufgaben der Organisation
 
@@ -219,7 +220,8 @@ Solche Informationen werden ausschliesslich für den Zweck der vereinbarten Hilf
 
 4
 
-Hilfeleistung bei nuklearen Unfällen oder strahlungsbedingten Notfällen
+Hilfeleistung bei nuklearen Unfällen oder strahlungsbedingten Notfällen.
+Übereink.
 
 0.732.321.2
 
@@ -281,7 +283,7 @@ und
 0.732.321.2
 b)
 
-Energie
+Kernenergie
 
 Befreiung von Steuern, Zöllen oder sonstigen Abgaben mit Ausnahme derjenigen, die normalerweise im Preis von Waren enthalten sind oder für
 Dienstleistungen gezahlt werden, in bezug auf die Durchführung seiner Hilfeleistungsaufgaben.
@@ -325,7 +327,8 @@ sein Hoheitsgebiet zu und von dem ersuchenden Staat zu erleichtern.
 
 6
 
-Hilfeleistung bei nuklearen Unfällen oder strahlungsbedingten Notfällen
+Hilfeleistung bei nuklearen Unfällen oder strahlungsbedingten Notfällen.
+Übereink.
 
 Art. 10
 
@@ -347,8 +350,8 @@ für sie tätigen natürlichen Personen oder anderen Rechtsträger einleiten;
 b)
 
 die Verantwortung im Zusammenhang mit gerichtlichen Verfahren und mit
-Ansprüchen übernehmen, die von Dritten gegen die hilfeleistende Partei
-oder gegen die für sie tätigen natürlichen Personen oder anderen Rechtsträger geltend gemacht werden;
+Ansprüchen übernehmen, die von Dritten gegen die hilfeleistende Partei oder gegen die für sie tätigen natürlichen Personen oder anderen Rechtsträger
+geltend gemacht werden;
 
 c)
 
@@ -383,13 +386,12 @@ dass er Absatz 2 ganz oder teilweise in Fällen grober Fahrlässigkeit der Perso
 
 (6) Ein Vertragsstaat, der eine Erklärung nach Absatz 5 abgegeben hat, kann diese
 jederzeit durch eine an den Depositar gerichtete Notifikation zurücknehmen.
-
 7
 
 0.732.321.2
 Art. 11
 
-Energie
+Kernenergie
 
 Beendigung der Hilfeleistung
 
@@ -429,7 +431,8 @@ jederzeit durch eine an den Depositar gerichtete Notifikation zurücknehmen.
 
 8
 
-Hilfeleistung bei nuklearen Unfällen oder strahlungsbedingten Notfällen
+Hilfeleistung bei nuklearen Unfällen oder strahlungsbedingten Notfällen.
+Übereink.
 
 Art. 14
 
@@ -481,7 +484,7 @@ vorläufig anwenden wird.
 0.732.321.2
 Art. 16
 
-Energie
+Kernenergie
 
 Änderungen
 
@@ -541,7 +544,8 @@ f)
 
 jede Kündigung nach Artikel 17.
 
-Hilfeleistung bei nuklearen Unfällen oder strahlungsbedingten Notfällen
+Hilfeleistung bei nuklearen Unfällen oder strahlungsbedingten Notfällen.
+Übereink.
 
 Art. 19
 
@@ -561,9 +565,9 @@ Angenommen von der Generalkonferenz der Internationalen Atomenergie-Organisation
 
 0.732.321.2
 
-Energie
+Kernenergie
 
-Geltungsbereich am 19. Juni 20133
+Geltungsbereich am 27. Januar 20163
 Vertragsstaaten
 
 Ratifikation
@@ -600,6 +604,8 @@ Brasilien
 4. Dezember
 Bulgarien
 24. Februar
+Burkina Faso
+7. August
 Chile
 22. September
 China*
@@ -639,7 +645,6 @@ Iran*
 9. Oktober
 Irland*
 13. September
-
 3
 
 12
@@ -660,6 +665,7 @@ Inkrafttreten
 2011 B
 1990
 1988
+2014
 2004
 1987
 1991
@@ -692,6 +698,7 @@ Inkrafttreten
 1991
 26. März
 1988
+6. September 2014
 23. Oktober
 2004
 11. Oktober
@@ -741,10 +748,12 @@ Inkrafttreten
 14. Oktober
 1991
 
-AS 1988 1371, 1989 400, 1990 1625, 1991 2220, 2005 2231, 2007 3597, 2010 1631 und
-2013 2311. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
+AS 1988 1371, 1989 400, 1990 1625, 1991 2220, 2005 2231, 2007 3597, 2010 1631,
+2013 2311 und 2016 507. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf
+der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
-Hilfeleistung bei nuklearen Unfällen oder strahlungsbedingten Notfällen
+Hilfeleistung bei nuklearen Unfällen oder strahlungsbedingten Notfällen.
+Übereink.
 
 Vertragsstaaten
 
@@ -784,6 +793,8 @@ Kuwait
 13. Mai
 Laos
 10. Mai
+Lesotho
+17. September
 Lettland
 28. Dezember
 Libanon
@@ -855,6 +866,7 @@ Inkrafttreten
 1991
 2003 B
 2013 B
+2013
 1992 B
 1997
 1990 B
@@ -906,6 +918,8 @@ Inkrafttreten
 2003
 9. Juni
 2013
+17. Oktober
+2013
 28. Januar
 1993
 18. Mai
@@ -956,12 +970,11 @@ Inkrafttreten
 
 2010
 2010
-
 13
 
 0.732.321.2
 
-Energie
+Kernenergie
 
 Vertragsstaaten
 
@@ -1171,16 +1184,14 @@ Weltgesundheitsorganisation
 
 Inkrafttreten
 
-Hilfeleistung bei nuklearen Unfällen oder strahlungsbedingten Notfällen
+Hilfeleistung bei nuklearen Unfällen oder strahlungsbedingten Notfällen.
+Übereink.
 
 Vertragsstaaten
 
 Weltorganisation für
 Meteorologie (WMO)*
 Zypern
-*
-
-a
 
 Ratifikation
 Beitritt (B)
@@ -1204,12 +1215,12 @@ Inkrafttreten
 1990
 1989
 
-Vorbehalte und Erklärungen.
+* Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die englischen
 Texte können auf der Internetseite der Internationalen Atomenergie-Organisation (IAEA)
-www.iaea.org/Publications/Documents/Conventions/ eingesehen oder bei der Direktion
-für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
-Das Übereinkommen gilt nicht für die Färöer und Grönland.
+www.iaea.org/Publications/Documents/Conventions/ eingesehen oder bei der Direktion für
+Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+a Das Übereinkommen gilt nicht für die Färöer und Grönland.
 
 15
 
@@ -1217,4 +1228,4 @@ Das Übereinkommen gilt nicht für die Färöer und Grönland.
 
 16
 
-Energie
+Kernenergie
