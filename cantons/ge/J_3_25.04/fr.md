@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 3 25.04"
 title: "Règlement concernant les prestations aux élèves et étudiants victimes d’accidents"
 lang: "fr"
-version: "2010-05-18"
-source: "https://www.lexfind.ch/tolv/174411/fr"
+version: "2016-01-27"
+source: "https://www.lexfind.ch/tolv/174412/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31329"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ du 28 janvier 1969
 (Entrée en vigueur : 1 er septembre 1968)
 
 Le CONSEIL D’ÉTAT de la République et canton de Genève,
-vu l’article 8A de la loi sur l’instruction publique, du 6 novembre 1940,
+vu l’article 117 de la loi sur l’instruction publique, du 17 septembre 2015, (13)
 arrête :
 Art. 1 Principe
 1 Tous les élèves qui suivent l’enseignement public sont obligatoirement assurés contre les accidents survenant pendant les activités scolaires et universitaires ainsi que sur le trajet
@@ -111,10 +111,12 @@ Entrée en vigueur
 30.05.2001
 18.05.2005
 18.05.2010
+20.01.2016
 
 01.08.2001
 26.05.2005
 18.05.2010
+27.01.2016
 
 Modifications :
 1. n.t. : 10/1
@@ -130,3 +132,4 @@ a. : 3/2
 10. n.t. : 10
 11. n.t. : 10/2
 12. n.t. : rectification selon 7C/1, B 2 05 (3/1a)
+13. n.t. : cons.
