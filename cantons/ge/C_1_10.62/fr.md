@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 10.62"
 title: "Règlement de l’école des arts décoratifs"
 lang: "fr"
-version: "2015-06-03"
-source: "https://www.lexfind.ch/tolv/170767/fr"
+version: "2016-01-27"
+source: "https://www.lexfind.ch/tolv/170768/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30981"
 format: "pdf"
 ---
@@ -18,12 +18,12 @@ Tableau historique
 du 22 octobre 1997
 (Entrée en vigueur : 20 octobre 1997)
 
-Le CONSEIL D’ETAT de la République et canton de Genève,
+Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu la loi fédérale sur les Hautes écoles spécialisées, du 6 octobre 1995;
 vu la loi fédérale sur la formation professionnelle, du 13 décembre 2002 (ci‑après : la loi fédérale); (5)
 vu l’ordonnance fédérale relative à la création et la gestion des Hautes écoles spécialisées, du 11 septembre 1996;
 vu l’ordonnance concernant l’organisation, les conditions d’admission, la promotion et l’examen final de l’école professionnelle supérieure, du 8 février 1983;
-vu la loi sur l’instruction publique, du 6 novembre 1940, en particulier ses articles 45 et 161;
+vu la loi sur l’instruction publique, du 17 septembre 2015; (9)
 vu la loi sur la formation professionnelle, du 15 juin 2007 (ci-après : la loi sur la formation professionnelle) et son règlement d'application, du 17 mars 2008; (5)
 vu le règlement de l’enseignement secondaire, du 14 octobre 1998; (2)
 vu le règlement relatif à la maturité professionnelle, du 11 janvier 1995,
@@ -113,9 +113,9 @@ b) la commission mixte de la haute école d’arts appliqués;
 c) le conseil paritaire de l’école d’arts appliqués, selon l’article 9, alinéa 3, du règlement de l’enseignement secondaire, du 14 octobre 1998.
 2 La direction de l’école des arts décoratifs entretient des liens avec les comités des associations professionnelles qui représentent les maîtres, selon l’article 9, alinéa 4, du règlement
 de l’enseignement secondaire, du 14 octobre 1998.
-Art. 21 Pratique professionnelle
+Art. 21(9) Pratique professionnelle
 Une pratique professionnelle est exigée de l’enseignant chargé des disciplines de formation artistique et professionnelle en plus des titres professionnels requis par la loi fédérale sur les
-hautes écoles spécialisées, du 6 octobre 1995, ou par la loi sur l’instruction publique, du 6 novembre 1940.
+hautes écoles spécialisées, du 6 octobre 1995, ou par la loi sur l’instruction publique, du 17 septembre 2015.
 
 Chapitre VIII Ecole d’arts appliqués – Contrat d’apprentissage, conditions d’admission, stagiaires
 Art. 22 Ateliers – Contrat d’apprentissage
@@ -181,8 +181,8 @@ b) pour les cours théoriques : qu’une seule branche dont la moyenne est infé
 3 L’élève dont les absences sont de plus de 100 heures au cours d’une année scolaire peut ne pas être promu.
 4 Le conseil de direction de l’école, sur proposition de la conférence des maîtres de la classe, peut néanmoins accorder la promotion à des élèves qui, sans satisfaire toutes les
 conditions requises, méritent cette mesure, notamment par les progrès qu’ils ont accomplis au cours de l’année. Un élève ne peut pas bénéficier de cette mesure deux fois de suite.
-Art. 33 Apprentis en entreprise – Contrôle des résultats scolaires
 
+Art. 33 Apprentis en entreprise – Contrôle des résultats scolaires
 1 Le maître d’apprentissage et le représentant légal peuvent en tout temps prendre connaissance des résultats obtenus par l’élève en consultant « l’avis permanent des résultats
 scolaires ».
 2 Lorsque à la fin du semestre ou de l’année scolaire l’élève obtient des résultats insuffisants, la direction du secteur informe les signataires du contrat ainsi que l’office qui prend, le cas
@@ -216,9 +216,9 @@ Chapitre XI Ecole des arts décoratifs – Gratuité – Taxes, fournitures et m
 Art. 37(8) Taxes
 1 Les étudiants et élèves paient une taxe semestrielle de 500 F.
 2 Les conditions d'exonération et les modalités de paiement sont fixées par le règlement de l'enseignement secondaire, du 14 octobre 1998.
-Art. 38 Fourniture et matériel scolaire
-Un émolument pour les fournitures et matériel scolaire mis à disposition des étudiants de la haute école d’arts appliqués peut être perçu selon l’article 51 de la loi sur l’instruction
-publique, du 6 novembre 1940.
+Art. 38(9) Fourniture et matériel scolaire
+Un émolument pour les fournitures et matériel scolaire mis à disposition des étudiants de la haute école d’arts appliqués peut être perçu selon l’article 53, alinéa 2, de la loi sur
+l’instruction publique, du 17 septembre 2015.
 Art. 39 Travaux des étudiants et élèves
 1 Les travaux, les œuvres littéraires et artistiques, les inventions et les dessins et modèles industriels réalisés par les étudiants ou élèves dans le cadre de l’enseignement ou d’un
 mandat de recherche confié à leur école, restent propriété du canton; sont réservés les droits des tiers en cas de participation de l’école à des programmes communs de recherche et de
@@ -271,6 +271,7 @@ Entrée en vigueur
 18.05.2010
 30.06.2010
 27.05.2015
+20.01.2016
 
 25.05.2000
 26.06.2003
@@ -280,13 +281,15 @@ Entrée en vigueur
 18.05.2010
 30.08.2010
 03.06.2015
+27.01.2016
 
 Modifications :
 1. n.t. : 40; a. : 41
-2. n.t. : 7° cons., 1/b 1°, 5, 9/a 2°, 17/b-d, 23
+2. n.t. : 7°cons., 1/b 1°, 5, 9/a 2°, 17/b-d, 23
 3. n.t. : 22/1
 4. a. : chap. II, 3-8, 12/2, 14-17, 39/3, 40
 5. n.t. : 2°cons., 6°cons.
 6. n.t. : rectification selon 7C/1, B 2 05 (11/2)
 7. n.t. : 13, 42; a. : 43
 8. n.t. : 37; a. : 38/2
+9. n.t. : 5°cons., 21, 38
