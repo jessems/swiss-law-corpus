@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 10.18"
 title: "Règlement relatif aux dispenses d’âge"
 lang: "fr"
-version: "2014-08-25"
-source: "https://www.lexfind.ch/tolv/172198/fr"
+version: "2016-01-27"
+source: "https://www.lexfind.ch/tolv/172199/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31120"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ du 21 décembre 2011
 (Entrée en vigueur : 29 décembre 2011)
 
 Le CONSEIL D’ÉTAT de la République et canton de Genève,
-vu l’article 11 de la loi sur l’instruction publique, du 6 novembre 1940,
+vu l’article 55 de la loi sur l’instruction publique, du 17 septembre 2015, (3)
 arrête :
 Art. 1 Définition
 On entend par dispense d'âge l'autorisation accordée à un élève par l'autorité scolaire compétente d'être, au cours de sa scolarité obligatoire, admis dans l'année de scolarité
@@ -90,10 +90,13 @@ Entrée en vigueur
 
 24.04.2013
 25.06.2014
+20.01.2016
 
 01.05.2013
 25.08.2014
+27.01.2016
 
 Modifications :
 1. n.t. : Remplacement de « service de santé de la jeunesse » par « service de santé de l'enfance et de la jeunesse » : 5/2a, 5/2d, 5/2h
 2. n.t. : 5/2c, 5/2e, 5/2f, 5/2i
+3. n.t. : cons.
