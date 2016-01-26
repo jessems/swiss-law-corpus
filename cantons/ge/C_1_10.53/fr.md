@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 10.53"
 title: "Règlement du centre d’enseignement professionnel technique et artisanal"
 lang: "fr"
-version: "2010-08-30"
-source: "https://www.lexfind.ch/tolv/172233/fr"
+version: "2016-01-27"
+source: "https://www.lexfind.ch/tolv/172234/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31124"
 format: "pdf"
 ---
@@ -19,12 +19,12 @@ Tableau historique
 du 18 août 1997
 (Entrée en vigueur : 25 août 1997)
 
-Le CONSEIL D’ETAT de la République et canton de Genève,
+Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu la loi fédérale sur la formation professionnelle, du 13 décembre 2002 (ci‑après : la loi fédérale); (4)
 vu l'ordonnance sur la formation professionnelle, du 19 novembre 2003; (4)
 vu l’ordonnance concernant l’organisation, les conditions d’admission, la promotion et l’examen final de l’école professionnelle supérieure, du 8 février 1983;
 vu l’ordonnance concernant les conditions minimales de reconnaissance des écoles techniques, du 25 novembre 1982;
-vu la loi sur l’instruction publique, du 6 novembre 1940, en particulier ses articles 44 à 49 et 74 à 74C;
+vu la loi sur l’instruction publique, du 17 septembre 2015 (ci-après : la loi sur l’instruction publique), en particulier ses articles 16, 84, 85 et 93 à 98; (8)
 vu la loi sur la formation professionnelle, du 15 juin 2007 (ci-après : la loi sur la formation professionnelle), et son règlement d'application, du 17 mars 2008; (4)
 vu le règlement de l’enseignement secondaire, du 14 octobre 1998; (1)
 vu le règlement relatif à la maturité professionnelle, du 11 janvier 1995,
@@ -32,8 +32,8 @@ arrête :
 
 Chapitre I Définition et but
 Art. 1 Définition
-1 Le centre d’enseignement professionnel technique et artisanal (CEPTA – ci‑après : centre) est un établissement de l’enseignement secondaire postobligatoire au sens de l’article 44A
-de la loi sur l’instruction publique, du 6 novembre 1940.(1)
+1 Le centre d’enseignement professionnel technique et artisanal (CEPTA – ci‑après : centre) est un établissement de l’enseignement secondaire postobligatoire au sens de l’article 84,
+alinéa 1, lettre c, de la loi sur l’instruction publique.(8)
 2 Il comprend :
 a) une école professionnelle au sens de l’article 27 de la loi fédérale qui dispense aux apprentis en entreprise, dans le cadre de l’enseignement obligatoire, des connaissances
 théoriques de base indispensables à l’exercice de leur profession;
@@ -346,6 +346,7 @@ Entrée en vigueur
 11.11.2008
 18.05.2010
 30.06.2010
+20.01.2016
 
 26.06.2003
 26.05.2005
@@ -354,6 +355,7 @@ Entrée en vigueur
 11.11.2008
 18.05.2010
 30.08.2010
+27.01.2016
 
 Modifications :
 1. n.t. : 7°cons., 1/1, 3/4, 13/2-4
@@ -363,3 +365,4 @@ Modifications :
 5. n.t. : rectification selon 7C/1, B 2 05 (3/3)
 6. n.t. : rectification selon 7C/1, B 2 05 (13/2, 43/1, 43/2)
 7. n.t. : 34, 35, 36; a. : 37, 38, 39
+8. n.t. : 5°cons., 1/1
