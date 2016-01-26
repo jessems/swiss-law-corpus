@@ -4,8 +4,8 @@ sr: "0.632.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/1987/2686_2686_2686"
 title: "Internationales Übereinkommen vom 14. Juni 1983 über das Harmonisierte System zur Bezeichnung und Codierung der Waren (mit Anhang)"
 lang: "de"
-version: "2013-12-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/2686_2686_2686/20131212/de/pdf-a/fedlex-data-admin-ch-eli-cc-1987-2686_2686_2686-20131212-de-pdf-a.pdf"
+version: "2016-01-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/2686_2686_2686/20160127/de/pdf-a/fedlex-data-admin-ch-eli-cc-1987-2686_2686_2686-20160127-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 10. Juni 19862
 Schweizerische Ratifikationsurkunde hinterlegt am 22. September 1987
 In Kraft getreten für die Schweiz am 1. Januar 1988
 
-(Stand am 12. Dezember 2013)
+(Stand am 27. Januar 2016)
 
 Präambel
 Die Vertragsparteien dieses unter den Auspizien des Rates für die Zusammenarbeit
@@ -147,7 +147,8 @@ Verpflichtungen der Vertragsparteien
 
 a)
 
-Jede Vertragspartei verpflichtet sich, ausgenommen bei Anwendung der Bestimmungen des Buchstabens c) dieses Absatzes, ihre Tarif- und Statistiknomenklaturen zum Zeitpunkt, an dem dieses Übereinkommen für sie in
+Jede Vertragspartei verpflichtet sich, ausgenommen bei Anwendung der
+Bestimmungen des Buchstabens c) dieses Absatzes, ihre Tarif- und Statistiknomenklaturen zum Zeitpunkt, an dem dieses Übereinkommen für sie in
 Kraft tritt, mit dem Harmonisierten System in Übereinstimmung zu bringen.
 Sie verpflichtet sich somit, beim Erstellen ihrer Tarif- und Statistiknomenklatur:
 1) alle Nummern und Unternummern des Harmonisierten Systems sowie
@@ -181,9 +182,9 @@ nachkommt.
 2. Bei Erfüllung der in Absatz 1 Buchstabe a) dieses Artikels genannten Verpflichtungen kann jede Vertragspartei die Textanpassungen vornehmen, die unerlässlich
 sind, um dem Harmonisierten System im Hinblick auf die nationale Gesetzgebung
 Rechtskraft zu geben.
-3. Keine Bestimmung dieses Artikels verbietet den Vertragsparteien, in ihren Tarifoder Statistiknomenklaturen über die Gliederung des Harmonisierten Systems hinausgehende Unterteilungen zum Einreihen von Waren vorzunehmen unter der
-Bedingung, dass diese Unterteilungen im Anschluss an die sechsstellige Codenummer, die im Anhang zu diesem Übereinkommen aufgeführt ist, hinzugefügt und
-codiert werden.
+3. Keine Bestimmung dieses Artikels verbietet den Vertragsparteien, in ihren Tarifoder Statistiknomenklaturen über die Gliederung des Harmonisierten Systems hinausgehende Unterteilungen zum Einreihen von Waren vorzunehmen unter der Bedingung, dass diese Unterteilungen im Anschluss an die sechsstellige Codenummer,
+die im Anhang zu diesem Übereinkommen aufgeführt ist, hinzugefügt und codiert
+werden.
 Art. 4
 
 Teilweise Anwendung durch die Entwicklungsländer
@@ -493,11 +494,13 @@ Rechte der Vertragsparteien in Bezug auf das Harmonisierte System
 In Angelegenheiten betreffend das Harmonisierte System verleihen Artikel 6 Absatz 4, Artikel 8 und Artikel 16 Absatz 2 jeder Vertragspartei Rechte:
 a)
 
-in Bezug auf alle Teile des Harmonisierten Systems, die sie gemäss den Bestimmungen dieses Übereinkommens anwendet; oder
+in Bezug auf alle Teile des Harmonisierten Systems, die sie gemäss den
+Bestimmungen dieses Übereinkommens anwendet; oder
 
 b)
 
-in Bezug auf alle Teile des Harmonisierten Systems, die sie gemäss den Bestimmungen dieses Übereinkommens bis zum Datum anwenden muss, an
+in Bezug auf alle Teile des Harmonisierten Systems, die sie gemäss den
+Bestimmungen dieses Übereinkommens bis zum Datum anwenden muss, an
 dem dieses Übereinkommen für sie gemäss den Bestimmungen des Artikels
 13 in Kraft tritt; oder
 
@@ -575,8 +578,9 @@ Internationales Übereink.
 Zu Urkund dessen haben die dazu ordnungsgemäss bevollmächtigten Unterzeichner
 dieses Übereinkommen unterzeichnet.
 Geschehen zu Brüssel am 14. Juni 1983 in englischer und französischer Sprache,
-wobei beide Texte gleichermassen rechtsverbindlich sind, in einem einzigen Exemplar, das beim Generalsekretär des Rates hinterlegt wird, der allen in Artikel 11
-genannten Staaten und Zoll- oder Wirtschaftsunionen beglaubigte Abschriften
+wobei beide Texte gleichermassen rechtsverbindlich sind, in einem einzigen
+Exemplar, das beim Generalsekretär des Rates hinterlegt wird, der allen in Artikel
+11 genannten Staaten und Zoll- oder Wirtschaftsunionen beglaubigte Abschriften
 übermittelt.
 (Es folgen die Unterschriften)
 
@@ -604,7 +608,7 @@ Eidgenössischen Zollverwaltung, 3003 Bern, bezogen werden.
 Harmonisiertes System zur Bezeichnung und Codierung der Waren.
 Internationales Übereink.
 
-Geltungsbereich am 12. Dezember 20138
+Geltungsbereich am 27. Januar 20168
 Vertragsstaaten
 
 Ratifikation
@@ -615,6 +619,7 @@ Ratifikationsvorbehalt (U)
 Inkrafttreten
 
 Ägypten
+Albanien
 Algerien
 Andorra
 Angola
@@ -634,6 +639,7 @@ Bolivien
 Bosnien und Herzegowina
 Botsuana
 Brasilien
+Brunei
 Bulgarien
 Burkina Faso
 Chile
@@ -643,15 +649,16 @@ Côte d’Ivoire
 Dänemark
 Deutschland
 Dominikanische Republik
+Dschibuti
 Ecuador
 Eritrea
 Estland
 Europäische Union
-Fidschi
-Finnland
 
 27. Mai
 1999 B
+16. Mai
+2012 B
 24. Oktober
 1991
 11. Juli
@@ -684,6 +691,8 @@ Finnland
 13. Februar
 1987
 8. November 1988
+28. Juni
+2014 B
 30. Oktober
 1990 B
 25. September 1990
@@ -698,6 +707,8 @@ Finnland
 22. September 1987
 22. September 1987
 7. September 2006 B
+12. Juni
+2015 B
 22. Oktober
 2008 B
 17. Januar
@@ -705,86 +716,83 @@ Finnland
 26. Mai
 1993 B
 22. September 1987
-23. Dezember 1997 B
-22. September 1987
 
 1. Januar
+2000
 1. Januar
+2014
+1. Januar
+1992
 1. August
+2006
 1. Januar
+2013
 11. Januar
+1994
 1. Januar
+2011
 7. Juli
+2000
 1. März
+1995
 1. Januar
+1988
 3. Oktober
+2011
 1. Januar
+2002
 1. Juli
+1988
 1. Januar
+2000
 1. Januar
+1988
 1. Januar
+2008
 1. Januar
+2007
 1. Januar
+2006
 1. Januar
+2014
 1. Januar
+1988
 1. Januar
+1989
+28. Juni
+2014
 1. Januar
+1992
 1. Januar
+1992
 1. Januar
+2007
 1. Januar
+1993
 1. Januar
+2014
 1. Januar
+1991
 1. Januar
+1988
 1. Januar
+1988
 1. Januar
+2008
+1. September 2015
 1. Januar
+2010
 17. Januar
+2003
 1. Januar
+1995
 1. Januar
-1. Januar
-1. Januar
+1988
 
 8
 
-2000
-1992
-2006
-2013
-1994
-2011
-2000
-1995
-1988
-2011
-2002
-1988
-2000
-1988
-2008
-2007
-2006
-2014
-1988
-1989
-1992
-1992
-2007
-1993
-2014
-1991
-1988
-1988
-2008
-2010
-2003
-1995
-1988
-1998
-1988
-
-AS 1987 2686, 1989 387, 1990 1606, 2002 4080, 2005 767, 2009 67, 2012 379 und
-2014 95. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite
-des EDA (www.eda.admin.ch/vertraege).
+AS 1987 2686, 1989 387, 1990 1606, 2002 4080, 2005 767, 2009 67, 2012 379, 2014 95
+und 2016 499. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 13
 
@@ -801,6 +809,8 @@ Ratifikationsvorbehalt (U)
 
 Inkrafttreten
 
+Fidschi
+Finnland
 Frankreich
 Französisch Polynesien
 Neukaledonien
@@ -810,6 +820,7 @@ Gabun
 Georgien
 Ghana
 Griechenland
+Guatemala
 Guinea
 Guinea-Bissau
 Haiti
@@ -841,9 +852,9 @@ Kuba
 Kuwait
 Lesotho
 Lettland
-Libanon
-Liberia
 
+23. Dezember 1997 B
+22. September 1987
 22. September 1987
 20. April
 1988
@@ -861,6 +872,7 @@ Liberia
 2007
 15. Juli
 1988
+18. September 2014 B
 23. September 1997
 23. Mai
 2013 B
@@ -912,11 +924,11 @@ Liberia
 12. Dezember 1985 U
 4. Januar
 1996 B
-3. Mai
-1996 B
-26. Juni
-2010
 
+1. Januar
+1998
+1. Januar
+1988
 1. Januar
 1988
 1. Januar
@@ -935,6 +947,7 @@ Liberia
 2009
 1. Januar
 1990
+18. September 2014
 1. Januar
 1998
 1. Januar
@@ -996,10 +1009,6 @@ Liberia
 1988
 1. Januar
 1998
-3. Mai
-1996
-1. Januar
-2012
 
 14
 
@@ -1017,6 +1026,8 @@ Ratifikationsvorbehalt (U)
 
 Inkrafttreten
 
+Libanon
+Liberia
 Libyen
 Litauen
 Luxemburg
@@ -1046,6 +1057,7 @@ Norwegen
 Österreich
 Pakistan
 Panama
+Papua-Neuguinea
 Paraguay
 Peru
 Philippinen
@@ -1056,10 +1068,11 @@ Rumänien
 Russland
 Sambia
 São Tomé und Príncipe
-Saudi-Arabien
-Schweden
-Schweiz
 
+3. Mai
+1996 B
+26. Juni
+2010
 17. Mai
 1993 B
 20. Juni
@@ -1108,6 +1121,7 @@ Schweiz
 22. September 1987
 24. August
 1998 B
+18. Dezember 2013 B
 12. Januar
 2007 B
 9. Juli
@@ -1124,11 +1138,9 @@ Schweiz
 22. Dezember 1986 U
 2. Juli
 2013 B
-10. März
-1988
-22. September 1987
-22. September 1987
 
+3. Mai
+1. Januar
 1. Januar
 1. Januar
 11. Juli
@@ -1160,6 +1172,7 @@ Schweiz
 1. Januar
 1. Januar
 1. Januar
+1. Januar
 28. Juni
 1. Januar
 1. Januar
@@ -1168,10 +1181,9 @@ Schweiz
 1. Januar
 1. Januar
 1. Januar
-1. Januar
-1. Januar
-1. Januar
 
+1996
+2012
 1995
 1995
 1988
@@ -1201,6 +1213,7 @@ Schweiz
 1988
 1988
 2000
+2014
 2009
 2000
 2001
@@ -1211,9 +1224,6 @@ Schweiz
 1997
 1988
 2015
-1990
-1988
-1988
 15
 
 0.632.11
@@ -1229,8 +1239,12 @@ Ratifikationsvorbehalt (U)
 
 Inkrafttreten
 
+Saudi-Arabien
+Schweden
+Schweiz
 Senegal
 Serbien
+Sierra Leone
 Simbabwe
 Singapur
 Slowakei
@@ -1252,6 +1266,7 @@ Türkei
 Uganda
 Ukraine
 Ungarn
+Uruguay
 Usbekistan
 Venezuela
 Vereinigte Arabische Emirate
@@ -1264,9 +1279,15 @@ Vietnam
 Zentralafrikanische Republik
 Zypern
 
+10. März
+1988
+22. September 1987
+22. September 1987
 21. September 1989 B
 9. Januar
 2002 B
+12. Juni
+2015 B
 5. November 1986 U
 30. November 2005 B
 7. Juni
@@ -1297,6 +1318,8 @@ Zypern
 2002 B
 27. August
 1990
+17. Oktober
+2011 B
 17. November 1998 B
 23. Oktober
 1998 B
@@ -1316,9 +1339,17 @@ Zypern
 1994 B
 
 1. Januar
+1990
+1. Januar
+1988
+1. Januar
+1988
+1. Januar
 1991
 1. Juli
 2002
+1. Januar
+2017
 1. Januar
 1988
 1. Januar
@@ -1358,6 +1389,8 @@ Zypern
 2004
 1. Januar
 1991
+1. Januar
+2012
 1. Januar
 2000
 2. November 1998
