@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 2 08.01"
 title: "Règlement d'application de la loi sur l'information du public, l'accès aux documents et la protection des données personnelles"
 lang: "fr"
-version: "2015-03-11"
-source: "https://www.lexfind.ch/tolv/179984/fr"
+version: "2016-01-27"
+source: "https://www.lexfind.ch/tolv/179985/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31889"
 format: "pdf"
 ---
@@ -27,7 +27,7 @@ alinéa 4, 59, lettre d, 65 et 69, alinéa 8, de la loi sur l’information du p
 vu les articles 1 et suivants, notamment 2, 5, 6, 9, 11, 12, 16 et 21, de la loi sur les archives publiques, du 1 er décembre 2000;
 vu l’article 9 de la loi sur l’exercice des compétences du Conseil d’Etat et l’organisation de l’administration, du 16 septembre 1993; (8)
 vu l’article 2B de la loi générale relative au personnel de l’administration cantonale, du pouvoir judiciaire et des établissements publics médicaux, du 4 décembre 1997;
-vu l’article 120B de la loi sur l’instruction publique, du 6 novembre 1940;
+vu l’article 125 de la loi sur l’instruction publique, du 17 septembre 2015; (12)
 vu les articles 6 et 19 de la loi sur la Haute école spécialisée de Suisse occidentale – Genève, du 29 août 2013 (6);
 vu les articles 7 et 12 de la loi sur l’université, du 13 juin 2008;
 vu l’article 26C de la loi sur la police, du 26 octobre 1957;
@@ -478,6 +478,7 @@ données personnelles
 01.09.2014
 08.10.2014
 04.03.2015
+20.01.2016
 
 03.09.2012
 20.03.2013
@@ -490,6 +491,7 @@ données personnelles
 01.09.2014
 15.10.2014
 11.03.2015
+27.01.2016
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (3/3, 16/1, 16/2)
@@ -503,3 +505,4 @@ Modifications :
 9. n.t. : rectification selon 7C/1, B 2 05 (3/2a, 9/2, 14/1b)
 10. n.t. : 1°cons., 13/1b, 22A/1, 22A/9, 22A/11
 11. n.t. : 10/12
+12. n.t. : 6°cons.
