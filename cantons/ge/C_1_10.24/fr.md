@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 10.24"
 title: "Règlement de l’enseignement secondaire"
 lang: "fr"
-version: "2015-06-03"
-source: "https://www.lexfind.ch/tolv/172725/fr"
+version: "2016-01-27"
+source: "https://www.lexfind.ch/tolv/172726/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31169"
 format: "pdf"
 ---
@@ -21,7 +21,7 @@ du 14 octobre 1998
 Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu l’article 2 du concordat intercantonal sur la coordination scolaire, du 29 octobre 1970;
 vu les articles 2 et 8 de l’accord intercantonal sur la reconnaissance des diplômes de fin d’études du 18 février 1993;
-vu la loi sur l’instruction publique, du 6 novembre 1940 (ci-après : la loi sur l’instruction publique), (19)
+vu la loi sur l’instruction publique, du 17 septembre 2015 (ci-après : la loi sur l’instruction publique), (22)
 arrête :
 
 Titre I But, direction, corps enseignant, élèves et parents
@@ -422,9 +422,9 @@ part des revenus du répondant ou du couple qui provient d’une activité rému
 Art. 35C(21) Elèves de l’enseignement secondaire II – Formation professionnelle initiale
 Sont exonérés du paiement de la taxe de formation les élèves admis aux filières professionnelles initiales au sens de la loi fédérale sur la formation professionnelle, du 13 décembre
 2002.
-Art. 35D(21) Elèves de l’enseignement tertiaire ne relevant pas des hautes écoles
-Sont exonérés du paiement des frais de formation les élèves admis dans une filière de formation ne relevant pas des hautes écoles, au sens de l’article 44B de la loi sur l’instruction
-publique, du 6 novembre 1940, et qui remplissent les conditions posées par l’article 35B du présent règlement.
+Art. 35D(22) Elèves de l’enseignement tertiaire ne relevant pas des hautes écoles
+Sont exonérés du paiement des frais de formation les élèves admis dans une filière de formation ne relevant pas des hautes écoles, au sens des articles 17 et 103 de la loi sur
+l’instruction publique, et qui remplissent les conditions posées par l’article 35B du présent règlement.
 Art. 36 Changement d’école
 1 Les élèves qui quittent l’école publique dans le courant du premier mois de l’année scolaire ou du semestre sont dispensés de la taxe.
 2 Les élèves qui, au cours d’un semestre, passent d’une école secondaire dans une autre, paient la taxe semestrielle de l’école où ils sont entrés en dernier lieu.
@@ -586,6 +586,10 @@ R de l’enseignement secondaire
 11.02.2015
 03.06.2015
 
+20.01.2016
+
+27.01.2016
+
 Modifications :
 1. n.t. : 29-30, 33/6-7
 2. n.t. : 48
@@ -614,3 +618,4 @@ n.t. : 3°cons., chap. II du titre II, 13, 15/1 phr. 1, 15/3, 15/4, 16 (note), 1
 20. n.t. : 34C/1
 21. n. : 35A, 35B, 35C, 35D, 54;
 n.t. : 15/1 phr. 1, 15/1d, 15/3, 29/1, titre IV, 35
+22. n.t. : 3°cons., 35D
