@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 10.03"
 title: "Règlement d’application de certaines dispositions de la loi sur l’instruction publique"
 lang: "fr"
-version: "2015-12-19"
-source: "https://www.lexfind.ch/tolv/171217/fr"
+version: "2016-01-27"
+source: "https://www.lexfind.ch/tolv/171218/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31018"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ du 12 janvier 2011
 (Entrée en vigueur : 20 janvier 2011)
 
 Le CONSEIL D’ÉTAT de la République et canton de Genève,
-vu les articles 2 et 7B de la loi sur l'instruction publique, du 6 novembre 1940;
+vu les articles 20, 21, 22, 39, 45, 107 et 116 de la loi sur l'instruction publique, du 17 septembre 2015; (7)
 vu l'article 1 de la loi pénale genevoise, du 17 novembre 2006,
 arrête :
 
@@ -95,16 +95,17 @@ Tous les services concernés sont alors tenus au devoir découlant de l’aliné
 
 Chapitre II(6) Mises à l'amende
 Art. 6 (6) Violation de la loi sur l'instruction publique et/ou de l'un de ses règlements d'application
-1 Les services compétents pour prononcer les amendes prévues aux articles 13 et 15A de la loi sur l'instruction publique, du 6 novembre 1940, à l'encontre des contrevenants de plus
+1 Les services compétents pour prononcer les amendes prévues aux articles 39 et 45 de la loi sur l'instruction publique, du 17 septembre 2015, à l'encontre des contrevenants de plus
 de 18 ans révolus exclusivement sont les suivants :
 a) la direction générale de l'enseignement obligatoire;
 b) la direction générale de l'enseignement secondaire II;
 
-c) le service de l'enseignement privé. (3)
+c) le service de l'enseignement privé. (7)
 2 Demeurent réservées les dispositions relatives à la discipline scolaire des élèves et le régime disciplinaire des membres du personnel.
 Art. 7 (6) Abus de certificats et de diplômes et obtention indue de prestations financières de formation
-1 La direction générale de l'enseignement secondaire II est compétente pour prononcer les amendes en cas d'abus de certificats de formation générale au sens de l'article 49, alinéa 1,
-de la loi sur l'instruction publique, du 6 novembre 1940, et de l'article 11 de l'accord intercantonal sur la reconnaissance des diplômes de fin d'études, du 18 février 1993.(3)
+1 La direction générale de l'enseignement secondaire II est compétente pour prononcer les amendes en cas d'abus de certificats de formation générale délivrés par les
+établissementsau sens de l'article 84, alinéa 1, lettrea, de la loi sur l'instruction publique, du 17 septembre 2015, et de l'article 11 de l'accord intercantonal sur la reconnaissance des
+diplômes de fin d'études, du 18 février 1993.(7)
 2 La direction générale de la HES-GE est compétente pour prononcer les amendes conformément à l'article 39A de la loi cantonale sur les Hautes écoles spécialisées, du 19 mars
 1998.
 3 La direction générale de l'office pour l'orientation, la formation professionnelle et continue est compétente pour prononcer les amendes conformément à l'article 29 de la loi sur les
@@ -136,6 +137,7 @@ R d’application de certaines dispositions de la loi sur l’instruction publiq
 14.01.2015
 27.05.2015
 16.12.2015
+20.01.2016
 
 29.12.2011
 15.05.2014
@@ -143,6 +145,7 @@ R d’application de certaines dispositions de la loi sur l’instruction publiq
 21.01.2015
 03.06.2015
 19.12.2015
+27.01.2016
 
 Modifications :
 1. n. : (d. : chap. III-IV >> chap. IV-V) chap. III, section 1 du chap. III, ( d. : 15-18 >> 20-23) 15, 16, section 2 du chap. III, 17, 18, section 3 du chap. III, 19
@@ -151,3 +154,4 @@ Modifications :
 4. n.t. : 12/1 2°
 5. n.t. : 21/3
 6. a. : chap. I, chap. II ( d. : chap. III-V >> chap. I-III), 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14 ( d. : 15-23 >> 1-9)
+7. n.t. : 1°cons., 6/1, 7/1
