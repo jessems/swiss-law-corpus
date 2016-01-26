@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 10.70"
 title: "Règlement relatif à la formation « école du degré diplôme » à l’école de culture générale"
 lang: "fr"
-version: "2010-05-18"
-source: "https://www.lexfind.ch/tolv/175252/fr"
+version: "2016-01-27"
+source: "https://www.lexfind.ch/tolv/175254/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31404"
 format: "pdf"
 ---
@@ -19,13 +19,13 @@ Tableau historique
 du 8 mai 2002
 (Entrée en vigueur : 16 mai 2002)
 
-Le CONSEIL D’ETAT de la République et canton de Genève,
+Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu le concordat intercantonal sur la coordination scolaire, du 14 décembre 1970;
 vu l’accord intercantonal sur la reconnaissance des diplômes de fin d’études, adopté par la conférence suisse des directrices et directeurs cantonaux de l’instruction publique le 18
 février 1993;
 vu les directives pour la reconnaissance des diplômes d’écoles du degré diplôme, approuvées par la conférence suisse des directrices et directeurs cantonaux de l’instruction publique
 le 11 juin 1987;
-vu la loi sur l’instruction publique, du 6 novembre 1940;
+vu la loi sur l’instruction publique, du 17 septembre 2015; (4)
 vu les plans d’études-cadre des écoles du degré diplôme, approuvés par le comité de la conférence suisse des directrices et directeurs cantonaux de l’instruction publique le 2
 septembre 1988;
 vu le règlement de l’enseignement secondaire, du 14 octobre 1998,
@@ -36,7 +36,7 @@ Art. 1 Principe et but
 1 Le règlement de la formation « école du degré diplôme » dispensée à l’école de culture générale fixe les dispositions régissant l’admission et la promotion des élèves, les conditions
 d’examens et d’obtention des titres.
 2 Cette formation donne accès à des écoles professionnelles de niveau tertiaire non universitaire, notamment dans les domaines de la santé, du social et de l’éducation.
-3 Elle fait suite au 9 e degré de la scolarité obligatoire et comprend trois degrés numérotés de 1 à 3 (du 10 e au 12 e degré de scolarité).
+3 Elle fait suite au 9 e degré de la scolarité obligatoire et comprend 3 degrés numérotés de 1 à 3 (du 10 e au 12 e degré de scolarité).
 4 Durant la formation, l’orientation scolaire et professionnelle est assurée de façon continue, en particulier par :
 a) l’observation des progrès et de l’attitude de l’élève;
 b) des informations données sur les études, les professions et leurs exigences;
@@ -237,9 +237,12 @@ n.t. : 4, 5/2-3
 02.04.2005
 
 3. n.t. : rectification selon 7C/1, B 2 05 (4, 29/1)
+4. n.t. : 4°cons.
 
 18.05.2010
+20.01.2016
 
 18.05.2010
+27.01.2016
 
 Modifications :
