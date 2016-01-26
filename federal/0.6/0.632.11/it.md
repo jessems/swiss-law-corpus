@@ -4,8 +4,8 @@ sr: "0.632.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/1987/2686_2686_2686"
 title: "Convenzione internazionale del 14 giugno 1983 sul Sistema armonizzato di designazione e di codificazione delle merci (con all.)"
 lang: "it"
-version: "2013-12-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/2686_2686_2686/20131212/it/pdf-a/fedlex-data-admin-ch-eli-cc-1987-2686_2686_2686-20131212-it-pdf-a.pdf"
+version: "2016-01-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/2686_2686_2686/20160127/it/pdf-a/fedlex-data-admin-ch-eli-cc-1987-2686_2686_2686-20160127-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,59 +21,59 @@ Approvata dall’Assemblea federale il 10 giugno 19862
 Strumenti di ratificazione depositati dalla Svizzera il 22 settembre 1987
 Entrata in vigore per la Svizzera il 1° gennaio 1988
 
-(Stato 12 dicembre 2013)
+(Stato 27 gennaio 2016)
 
 Preambolo
 Le Parti contraenti della presente Convenzione, elaborata sotto gli auspici
 del Consiglio di cooperazione doganale,
-desiderose di facilitare il commercio internazionale,
-desiderose di agevolare la raccolta, il raffronto e l’analisi delle statistiche, in particolare quelle relative al commercio internazionale,
+desiderose di facilitare il commercio internazionale;
+desiderose di agevolare la raccolta, il raffronto e l’analisi delle statistiche, in particolare quelle relative al commercio internazionale;
 desiderose di ridurre le spese derivanti dalla necessità di attribuire alle merci una
 nuova designazione, una nuova classificazione e un nuovo codice, quando, nel corso
 degli scambi internazionali, passano da un sistema di classificazione a un altro e di
-facilitare l’azione dei documenti commerciali e la trasmissione dei dati,
+facilitare l’azione dei documenti commerciali e la trasmissione dei dati;
 considerando che l’evoluzione delle tecniche e delle strutture del commercio internazionale implica la necessità di apportare modifiche rilevanti alla Convenzione sulla
 nomenclatura per la classificazione delle merci nelle tariffe doganali fatta a Bruxelles
-il 15 dicembre 19503,
+il 15 dicembre 19503;
 considerando altresì che il grado di precisione richiesto dai Governi e dagli ambienti
 commerciali per fini tariffari e statistici supera attualmente di molto quello che offre la
-nomenclatura allegata alla suddetta convenzione,
+nomenclatura allegata alla suddetta convenzione;
 considerando che occorre disporre di dati esatti e comparabili, in sede di negoziati
-commerciali internazionali,
-considerando che il sistema armonizzato è destinato ad essere utilizzato per la tarificazione e le statistiche relative ai diversi modi di trasporto delle merci,
+commerciali internazionali;
+considerando che il sistema armonizzato è destinato ad essere utilizzato per la tarificazione e le statistiche relative ai diversi modi di trasporto delle merci;
 considerando che il sistema armonizzato è destinato a essere incorporato, nella misura
-possibile, nei sistemi commerciali di designazione e di codificazione delle merci,
-
+possibile, nei sistemi commerciali di designazione e di codificazione delle merci;
+considerando che il sistema armonizzato è destinato a favorire nei limiti del possibile
+la più stretta correlazione tra le statistiche del commercio d’importazione e
+d’esportazione, da un lato, e le statistiche di produzione, dall’altro;
 RU 1987 2686; FF 1985 III 327
-1
-Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
-presente Raccolta.
-2
+Dal testo originale francese.
 RU 1987 2685
-3
 RU 1960 307. La Svizzera ha denunciato questa Conv. con effetto dal 31 dic. 1988
 (RU 1988 1299).
+
+1
+2
+3
 
 1
 
 0.632.11
 
-Tariffa doganale
+Tariffe doganali
 
-considerando che il sistema armonizzato è destinato a favorire nei limiti del possibile
-la più stretta correlazione tra le statistiche del commercio d’importazione e
-d’esportazione, da un lato, e le statistiche di produzione, dall’altro,
 considerando che si deve mantenere una stretta correlazione tra il sistema armonizzato
-e la classificazione tipo per il commercio internazionale (CTC1) delle Nazioni Unite,
-considerando che è opportuno rispondere alle esigenze suddette mediante una nomenclatura tariffaria e statistica combinata che possa essere utilizzata dai vari operatori del commercio internazionale,
+e la classificazione tipo per il commercio internazionale (CTC1) delle Nazioni Unite;
+considerando che è opportuno rispondere alle esigenze suddette mediante una nomenclatura tariffaria e statistica combinata che possa essere utilizzata dai vari operatori del commercio internazionale;
 considerando che è importante garantire l’aggiornamento del sistema armonizzato in
-funzione dell’evoluzione delle tecniche e delle strutture del commercio internazionale,
+funzione dell’evoluzione delle tecniche e delle strutture del commercio internazionale;
 considerando i lavori già svolti in questo campo dal comitato del sistema armonizzato
-istituito dal consiglio di cooperazione doganale,
+istituito dal consiglio di cooperazione doganale;
 considerando che, se suddetta convenzione sulla nomenclatura si è rivelata uno
 strumento efficace per conseguire alcuni di questi obiettivi, il miglior mezzo per
 giungere ai risultati auspicati consiste nel concludere una nuova convenzione internazionale,
 hanno convenuto quanto segue:
+
 Art. 1
 
 Definizioni
@@ -112,14 +112,7 @@ e)
 per convenzione che istituisce il consiglio: la convenzione che istituisce un
 consiglio di cooperazione doganale, fatta a Bruxelles il 15 dicembre 19504;
 
-RS 0.631.121.2
-
-Sistema armonizzato di designazione e di codificazione delle merci
-Conv. internazionale
-
 f)
-
-0.632.11
 
 per Consiglio: il consiglio di cooperazione doganale citato al paragrafo e) che
 precede;
@@ -128,12 +121,17 @@ g)
 
 per segretario generale: il segretario generale del consiglio;
 
+RS 0.631.121.2
+
+Sistema armonizzato di designazione e di codificazione delle merci
+Conv. internazionale
+
 h)
-
-per ratifica: la ratifica propriamente detta, l’accettazione o l’approvazione.
-
 Art. 2
 
+0.632.11
+
+per ratifica: la ratifica propriamente detta, l’accettazione o l’approvazione.
 Allegato
 
 L’allegato alla presente convenzione fa parte integrante della medesima e ogni riferimento a tale convenzione si applica anche a questo allegato.
@@ -174,16 +172,15 @@ entrare in vigore il sistema armonizzato nella propria legislazione nazionale.
 creare, all’interno della loro nomenclatura tariffaria o quelle statistiche, suddivisioni
 per la classificazione delle merci a un livello che vada oltre a quello del sistema
 armonizzato, purché tali suddivisioni vengano aggiunte e codificate a un livello al di
+là di quello del codice numerico a sei cifre che figura nell’allegato alla presente
+convenzione.
 
 3
 
 0.632.11
-
-Tariffa doganale
-
-là di quello del codice numerico a sei cifre che figura nell’allegato alla presente
-convenzione.
 Art. 4
+
+Tariffe doganali
 
 Applicazione parziale da parte dei Paesi in via di sviluppo
 
@@ -221,17 +218,17 @@ ne fanno domanda un’assistenza tecnica secondo le modalità convenute di comun
 accordo, in particolare per la formazione del personale, per la trasposizione delle loro
 nomenclature attuali nel sistema armonizzato e per consigli sulle misure da prendere
 per tenere aggiornati i loro sistemi che hanno formato oggetto di una trasposizione,
+tenuto conto degli emendamenti apportati al sistema armonizzato, come pure
+sull’applicazione della presente convenzione.
 
 4
 
 Sistema armonizzato di designazione e di codificazione delle merci
 Conv. internazionale
 
-0.632.11
-
-tenuto conto degli emendamenti apportati al sistema armonizzato, come pure
-sull’applicazione della presente convenzione.
 Art. 6
+
+0.632.11
 
 Comitato del sistema armonizzato
 
@@ -278,18 +275,18 @@ formula raccomandazioni al fine di garantire un’interpretazione e un’applica
 d)
 
 riunisce e diffonde qualsiasi informazione relativa all’applicazione del sistema armonizzato;
-5
-
-0.632.11
-
-Tariffa doganale
 
 e)
 
 fornisce, d’ufficio o su domanda, informazioni o consigli su tutte le questioni
 relative alla classificazione delle merci nel sistema armonizzato alle Parti
-contraenti, agli Stati membri del consiglio, nonché alle organizzazioni intergovernative e ad altre organizzazioni intergovernative e ad altre organizzazioni internazionali che il comitato può ritenere idonee;
+contraenti, agli Stati membri del consiglio, nonché alle organizzazioni inter5
 
+0.632.11
+
+Tariffe doganali
+
+governative e ad altre organizzazioni intergovernative e ad altre organizzazioni internazionali che il comitato può ritenere idonee;
 f)
 
 presenta, a ogni sessione del consiglio, rapporti sulle sue attività, comprese le
@@ -334,6 +331,8 @@ Risoluzione delle controversie
 1. Ogni controversia tra le Parti contraenti per quanto riguarda l’interpretazione o
 l’applicazione della presente convenzione viene risolta per quanto possibile tramite
 negoziati diretti tra le parti in causa.
+2. Ogni controversia che non è risolta in questo modo viene sottoposta dalle parti in
+causa al comitato del sistema armonizzato che l’esamina e formula delle raccomandazioni ai fini di una composizione della medesima.
 
 6
 
@@ -342,8 +341,6 @@ Conv. internazionale
 
 0.632.11
 
-2. Ogni controversia che non è risolta in questo modo viene sottoposta dalle parti in
-causa al comitato del sistema armonizzato che l’esamina e formula delle raccomandazioni ai fini di una composizione della medesima.
 3. Se il comitato del sistema armonizzato non può risolvere la controversia, la sottopone al consiglio il quale formula delle raccomandazioni conformemente all’articolo
 III lettera e), della convenzione che istituisce il consiglio.
 4. Le parti in causa possono convenire in anticipo di accettare le raccomandazioni del
@@ -399,7 +396,9 @@ Entrata in vigore
 economiche, di cui al precedente articolo 11, l’hanno firmata senza riserva di ratifica,
 o hanno depositato i loro strumenti di ratifica o di adesione, ma non prima del
 1° gennaio 1988.
-
+2. Per ogni Stato o unione doganale o economica che firmi la presente convenzione
+senza riserva di ratifica, che la ratifichi o che vi aderisca, dopo che sia stato raggiunto
+il numero minimo richiesto al paragrafo 1 del presente articolo, la presente convenzione entra in vigore il 1° gennaio successivo al termine di dodici mesi, come minimo,
 5
 
 Nuovo testo giusta l’art. 1 del Prot. d’emendamento del 24 giu. 1986, entrato in vigore per
@@ -409,11 +408,8 @@ la Svizzera dal 1° gen. 1988 (RU 1987 2699).
 
 0.632.11
 
-Tariffa doganale
+Tariffe doganali
 
-2. Per ogni Stato o unione doganale o economica che firmi la presente convenzione
-senza riserva di ratifica, che la ratifichi o che vi aderisca, dopo che sia stato raggiunto
-il numero minimo richiesto al paragrafo 1 del presente articolo, la presente convenzione entra in vigore il 1° gennaio successivo al termine di dodici mesi, come minimo,
 e di ventiquattro mesi, come massimo, rispetto alla data in cui, senza precisare una
 data più ravvicinata, tale Stato o unione doganale o economica ha firmato la convenzione senza riserva di ratifica o ha depositato il suo strumento di ratifica o di adesione.
 Tuttavia, la data d’entrata in vigore risultante dalle disposizioni del presente paragrafo
@@ -457,11 +453,6 @@ date qui di seguito indicate:
 
 8
 
-Sistema armonizzato di designazione e di codificazione delle merci
-Conv. internazionale
-
-0.632.11
-
 a)
 
 qualora l’emendamento raccomandato venga notificato anteriormente
@@ -470,6 +461,11 @@ al’1° aprile, il 1° gennaio del secondo anno successivo alla data di tale no
 b)
 
 qualora l’emendamento raccomandato venga notificato il 1° aprile o successivamente, il 1° gennaio del terzo anno successivo alla data di tale notifica.
+
+Sistema armonizzato di designazione e di codificazione delle merci
+Conv. internazionale
+
+0.632.11
 
 5. Alla data prevista al paragrafo 4 del presente articolo, le nomenclature statistiche
 di ogni Parte contraente, nonché la sua nomenclatura tariffaria o, nel caso previsto al
@@ -525,11 +521,6 @@ c)
 
 la data in cui la presente convenzione entra in vigore conformemente
 all’articolo 13;
-9
-
-0.632.11
-
-Tariffa doganale
 
 d)
 
@@ -543,6 +534,11 @@ f)
 
 gli emendamenti alla presente convenzione raccomandati conformemente
 all’articolo 16;
+9
+
+0.632.11
+
+Tariffe doganali
 
 g)
 
@@ -591,9 +587,9 @@ a parte possono essere ottenute presso l’Amministrazione federale delle Dogane
 
 0.632.11
 
-Tariffa doganale
+Tariffe doganali
 
-Campo d’applicazione il 12 dicembre 20138
+Campo d’applicazione il 27 gennaio 20168
 Stati partecipanti
 
 Ratifica
@@ -601,6 +597,7 @@ Adesione (A)
 Firmato senza riserva
 di ratificazione (F)
 
+Albania
 Algeria
 Andorra
 Angola
@@ -621,6 +618,7 @@ Bolivia
 Bosnia ed Erzegovina
 Botswana
 Brasile
+Brunei
 Bulgaria
 Burkina Faso
 Cambogia
@@ -636,10 +634,8 @@ Colombia
 Comore
 Congo (Brazzaville)
 Congo (Kinshasa)
-Corea (Sud)
-Costa Rica
-Côte d’Ivoire
 
+16 maggio
 24 ottobre
 11 luglio
 4 aprile
@@ -660,6 +656,7 @@ Côte d’Ivoire
 14 agosto
 13 febbraio
 8 novembre
+28 giugno
 30 ottobre
 25 settembre
 27 giugno
@@ -675,9 +672,6 @@ Côte d’Ivoire
 7 gennaio
 27 marzo
 10 novembre
-27 novembre
-3 luglio
-25 gennaio
 
 8
 
@@ -685,6 +679,7 @@ Côte d’Ivoire
 
 Entrata in vigore
 
+2012 A
 1991
 2006 A
 2011 A
@@ -705,6 +700,7 @@ Entrata in vigore
 2012 A
 1987
 1988
+2014 A
 1990 A
 1990
 2002 A
@@ -720,10 +716,8 @@ Entrata in vigore
 2013 A
 2007 A
 1987
-1987
-2012 A
-1990 A
 
+1° gennaio
 1° gennaio
 1° agosto
 1° gennaio
@@ -744,6 +738,7 @@ Entrata in vigore
 1° gennaio
 1° gennaio
 1° gennaio
+28 giugno
 1° gennaio
 1° gennaio
 1° gennaio
@@ -759,10 +754,8 @@ Entrata in vigore
 1° gennaio
 1° gennaio
 1° gennaio
-1° gennaio
-1° gennaio
-1° gennaio
 
+2014
 1992
 2006
 2013
@@ -783,6 +776,7 @@ Entrata in vigore
 2014
 1988
 1989
+2014
 1992
 1992
 2003
@@ -798,11 +792,9 @@ Entrata in vigore
 2015
 2009
 1988
-1988
-2014
-1991
 
-RU 1987 2686, 1989 387, 1990 1606, 2002 4080, 2005 767, 2009 67, 2012 379 e 2014 95.
+RU 1987 2686, 1989 387, 1990 1606, 2002 4080, 2005 767, 2009 67, 2012 379, 2014 95 e
+2016 499.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del DFAE
 (www.dfae.admin.ch/trattati).
 
@@ -818,6 +810,9 @@ Adesione (A)
 Firmato senza riserva
 di ratificazione (F)
 
+Corea (Sud)
+Costa Rica
+Côte d’Ivoire
 Croazia
 Cuba
 Danimarca
@@ -841,8 +836,10 @@ Georgia
 Germania
 Ghana
 Giappone
+Gibuti
 Giordania
 Grecia
+Guatemala
 Guinea
 Guinea-Bissau
 Haiti
@@ -856,12 +853,10 @@ Italia
 Kazakstan
 Kenya
 Kirghizistan
-Kuwait
-Lesotho
-Lettonia
-Libano
-Liberia
 
+27 novembre
+3 luglio
+25 gennaio
 29 settembre
 3 novembre
 22 settembre
@@ -885,8 +880,10 @@ Liberia
 22 settembre
 29 giugno
 22 giugno
+12 giugno
 10 giugno
 15 luglio
+18 settembre
 23 settembre
 23 maggio
 17 gennaio
@@ -900,14 +897,12 @@ Liberia
 26 marzo
 29 luglio
 4 gennaio
-27 novembre
-12 dicembre
-4 gennaio
-3 maggio
-26 giugno
 
 Entrata in vigore
 
+1987
+2012 A
+1990 A
 1994 A
 1995 A
 1987
@@ -931,8 +926,10 @@ Entrata in vigore
 1987
 2007
 1987 A
+2015 A
 1985 F
 1988
+2014 A
 1997
 2013 A
 2000 A
@@ -946,12 +943,10 @@ Entrata in vigore
 2004 A
 1988 A
 2007 A
-2003 A
-1985 F
-1996 A
-1996 A
-2010 A
 
+1° gennaio
+1° gennaio
+1° gennaio
 29 settembre
 1° gennaio
 1° gennaio
@@ -975,8 +970,10 @@ Entrata in vigore
 1° gennaio
 1° gennaio
 1° gennaio
+1° settembre
 1° gennaio
 1° gennaio
+18 settembre
 1° gennaio
 1° gennaio
 17 gennaio
@@ -990,12 +987,10 @@ Entrata in vigore
 1° gennaio
 1° luglio
 1° gennaio
-1° gennaio
-1° gennaio
-1° gennaio
-3 maggio
-1° gennaio
 
+1988
+2014
+1991
 1994
 1997
 1988
@@ -1019,8 +1014,10 @@ Entrata in vigore
 1988
 2009
 1988
+2015
 1988
 1990
+2014
 1998
 2015
 2000
@@ -1034,16 +1031,11 @@ Entrata in vigore
 2006
 1989
 2009
-2005
-1988
-1998
-1996
-2012
 13
 
 0.632.11
 
-Tariffa doganale
+Tariffe doganali
 
 Stati partecipanti
 
@@ -1052,6 +1044,11 @@ Adesione (A)
 Firmato senza riserva
 di ratificazione (F)
 
+Kuwait
+Lesotho
+Lettonia
+Libano
+Liberia
 Libia
 Lituania
 Lussemburgo
@@ -1080,6 +1077,7 @@ Nuova Zelanda
 Paesi Bassi
 Pakistan
 Panama
+Papua Nuova Guinea
 Paraguay
 Perù
 Polonia
@@ -1090,13 +1088,12 @@ Guernesey
 Isola di Man
 Jersey
 Rep. Centrafricana
-Romania
-Ruanda
-Russia
-São Tomé e Príncipe
-Senegal
-Serbia
 
+27 novembre
+12 dicembre
+4 gennaio
+3 maggio
+26 giugno
 17 maggio
 20 giugno
 11 luglio
@@ -1125,6 +1122,7 @@ Serbia
 22 settembre
 22 settembre
 24 agosto
+18 dicembre
 12 gennaio
 9 luglio
 12 settembre
@@ -1135,17 +1133,16 @@ Serbia
 22 settembre
 22 settembre
 11 giugno
-5 dicembre
-27 luglio
-18 giugno
-2 luglio
-21 settembre
-9 gennaio
 
 14
 
 Entrata in vigore
 
+2003 A
+1985 F
+1996 A
+1996 A
+2010 A
 1993 A
 1994 A
 1988
@@ -1174,6 +1171,7 @@ Entrata in vigore
 1987
 1987
 1998 A
+2013 A
 2007 A
 1998 A
 1995 A
@@ -1184,13 +1182,12 @@ Entrata in vigore
 1987
 1987
 1998 A
-1996 A
-1992 A
-1996
-2013 A
-1989 A
-2002 A
 
+1° gennaio
+1° gennaio
+1° gennaio
+3 maggio
+1° gennaio
 1° gennaio
 1° gennaio
 11 luglio
@@ -1228,14 +1225,14 @@ Entrata in vigore
 1° gennaio
 1° gennaio
 1° gennaio
+1° gennaio
 18 maggio
-1° gennaio
-1° gennaio
-1° gennaio
-1° gennaio
-1° gennaio
-1° luglio
 
+2005
+1988
+1998
+1996
+2012
 1995
 1995
 1988
@@ -1264,6 +1261,7 @@ Entrata in vigore
 1988
 1988
 2000
+2014
 2009
 2000
 1996
@@ -1274,12 +1272,6 @@ Entrata in vigore
 1988
 1988
 1998
-1997
-1993
-1997
-2015
-1991
-2002
 
 0.632.11
 
@@ -1293,6 +1285,13 @@ Adesione (A)
 Firmato senza riserva
 di ratificazione (F)
 
+Romania
+Ruanda
+Russia
+São Tomé e Príncipe
+Senegal
+Serbia
+Sierra Leone
 Singapore
 Siria
 Slovacchia
@@ -1315,6 +1314,7 @@ Ucraina
 Uganda
 Ungheria
 Unione europea
+Uruguay
 Uzbekistan
 Venezuela
 Vietnam
@@ -1322,6 +1322,13 @@ Yemen
 Zambia
 Zimbabwe
 
+5 dicembre
+27 luglio
+18 giugno
+2 luglio
+21 settembre
+9 gennaio
+12 giugno
 30 novembre
 12 novembre
 7 giugno
@@ -1344,6 +1351,7 @@ Zimbabwe
 11 luglio
 27 agosto
 22 settembre
+17 ottobre
 17 novembre
 23 ottobre
 26 marzo
@@ -1353,6 +1361,13 @@ Zimbabwe
 
 Entrata in vigore
 
+1996 A
+1992 A
+1996
+2013 A
+1989 A
+2002 A
+2015 A
 2005 A
 2007 A
 1993 A
@@ -1375,6 +1390,7 @@ Entrata in vigore
 1989 A
 1990
 1987
+2011 A
 1998 A
 1998 A
 1998 A
@@ -1382,6 +1398,13 @@ Entrata in vigore
 1986 F
 1986 F
 
+1° gennaio
+1° gennaio
+1° gennaio
+1° gennaio
+1° gennaio
+1° luglio
+1° gennaio
 1° gennaio
 1° gennaio
 7 giugno
@@ -1405,12 +1428,20 @@ Entrata in vigore
 1° gennaio
 1° gennaio
 1° gennaio
+1° gennaio
 2 novembre
 1° gennaio
 1° gennaio
 1° gennaio
 1° gennaio
 
+1997
+1993
+1997
+2015
+1991
+2002
+2017
 2006
 2009
 1993
@@ -1433,6 +1464,7 @@ Entrata in vigore
 1991
 1991
 1988
+2012
 2000
 1998
 2000
@@ -1446,4 +1478,4 @@ Entrata in vigore
 
 16
 
-Tariffa doganale
+Tariffe doganali

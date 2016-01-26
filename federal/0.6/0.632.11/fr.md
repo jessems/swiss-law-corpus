@@ -4,13 +4,14 @@ sr: "0.632.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/1987/2686_2686_2686"
 title: "Convention internationale du 14 juin 1983 sur le Système harmonisé de désignation et de codification des marchandises (avec annexe)"
 lang: "fr"
-version: "2013-12-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/2686_2686_2686/20131212/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1987-2686_2686_2686-20131212-fr-pdf-a.pdf"
+version: "2016-01-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/2686_2686_2686/20160127/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1987-2686_2686_2686-20160127-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
-0.632.11
 Texte original
+
+0.632.11
 
 Convention internationale
 sur le Système harmonisé de désignation
@@ -20,7 +21,7 @@ Approuvée par l’Assemblée fédérale le 10 juin 19861
 Instrument de ratification déposé par la Suisse le 22 septembre 1987
 Entrée en vigueur pour la Suisse le 1er janvier 1988
 
-(Etat le 12 décembre 2013)
+(Etat le 27 janvier 2016)
 
 Préambule
 Les Parties contractantes à la présente Convention, élaborée sous les auspices
@@ -43,12 +44,15 @@ considérant qu’il importe de disposer, aux fins des négociations commerciale
 internationales, de données exactes et comparables,
 considérant que le Système harmonisé est destiné à être utilisé pour la tarification et
 les statistiques afférentes aux différents modes de transport des marchandises,
+considérant que le Système harmonisé est destiné à être incorporé, dans toute la
+mesure possible, dans les systèmes commerciaux de désignation et de codification
+des marchandises,
 
 RO 1987 2686; FF 1985 III 341
 1
 RO 1987 2685
 2
-RO 1960 311. Cette conv. a été dénoncée par la Suisse avec effet au 31 déc. 1988
+RO 1960 311. Cette Conv. a été dénoncée par la Suisse avec effet au 31 déc. 1988
 (RO 1988 1299).
 
 1
@@ -57,9 +61,6 @@ RO 1960 311. Cette conv. a été dénoncée par la Suisse avec effet au 31 déc.
 
 Tarifs douaniers
 
-considérant que le Système harmonisé est destiné à être incorporé, dans toute la
-mesure possible, dans les systèmes commerciaux de désignation et de codification
-des marchandises,
 considérant que le Système harmonisé est destiné à favoriser l’établissement d’une
 corrélation aussi étroite que possible entre les statistiques du commerce d’importation et d’exportation, d’une part, et les statistiques de production, d’autre part,
 considérant qu’une corrélation étroite doit être maintenue entre le Système harmonisé et la Classification Type pour le Commerce International (CTCI) des Nations
@@ -73,6 +74,7 @@ harmonisé établi par le Conseil de coopération douanière,
 considérant que, si la Convention sur la Nomenclature précitée s’est révélée un instrument efficace pour atteindre un certain nombre de ces objectifs, le meilleur
 moyen de parvenir aux résultats souhaités consiste à conclure une nouvelle convention internationale,
 sont convenues de ce qui suit:
+
 Art. 1
 
 Définitions
@@ -191,8 +193,8 @@ qui pourrait être nécessaire compte tenu de la structure de son commerce inter
 partielle du Système harmonisé conformément aux dispositions du présent article
 s’engage à tout mettre en œuvre pour appliquer le Système harmonisé complet à six
 chiffres dans les cinq ans qui suivent la date à laquelle la présente Convention entre
-en vigueur à son égard ou dans tout autre délai qu’il pourrait juger nécessaire compte
-tenu des dispositions du par. 1 du présent article.
+en vigueur à son égard ou dans tout autre délai qu’il pourrait juger nécessaire
+compte tenu des dispositions du par. 1 du présent article.
 3. Tout pays en développement Partie contractante qui opte pour une application
 partielle du Système harmonisé conformément aux dispositions du présent article
 applique soit toutes les sous-positions à deux tirets d’une sous-position à un tiret ou
@@ -357,8 +359,7 @@ les Etats membres du Conseil;
 
 b)
 
-les Unions douanières ou économiques auxquelles la compétence a été transférée pour conclure des traités à l’égard de certaines ou de toutes les matières
-régies par la présente Convention; et
+les Unions douanières ou économiques auxquelles la compétence a été transférée pour conclure des traités à l’égard de certaines ou de toutes les matières régies par la présente Convention; et
 
 c)
 
@@ -593,16 +594,17 @@ Des tirés à part peuvent être obtenus auprès de l’Administration fédéral
 
 Tarifs douaniers
 
-Champ d’application le 12 décembre 20137
+Champ d’application le 27 janvier 20167
 Etats parties
 
 Ratification
 Adhésion (A)
-Signature sans
-réserve de ratification
-(Si)
+Signature
+sans réserve
+de ratification (Si)
 
 Afrique du Sud
+Albanie
 Algérie
 Allemagne
 Andorre
@@ -624,6 +626,7 @@ Bolivie
 Bosnie et Herzégovine
 Botswana
 Brésil
+Brunéi
 Bulgarie
 Burkina Faso
 Cambodge
@@ -637,10 +640,9 @@ Colombie
 Comores
 Congo (Brazzaville)
 Congo (Kinshasa)
-Corée (Sud)
-Costa Rica
 
 25 novembre
+16 mai
 24 octobre
 22 septembre
 11 juillet
@@ -662,6 +664,7 @@ Costa Rica
 14 août
 13 février
 8 novembre
+28 juin
 30 octobre
 25 septembre
 27 juin
@@ -675,8 +678,6 @@ Costa Rica
 7 janvier
 27 mars
 10 novembre
-27 novembre
-3 juillet
 
 7
 
@@ -685,6 +686,7 @@ Costa Rica
 Entrée en vigueur
 
 1987
+2012 A
 1991
 1987
 2006 A
@@ -706,6 +708,7 @@ Entrée en vigueur
 2012 A
 1987
 1988
+2014 A
 1990 A
 1990
 2002 A
@@ -719,9 +722,8 @@ Entrée en vigueur
 2013 A
 2007 A
 1987
-1987
-2012 A
 
+1er janvier
 1er janvier
 1er janvier
 1er janvier
@@ -744,6 +746,7 @@ Entrée en vigueur
 1er janvier
 1er janvier
 1er janvier
+28 juin
 1er janvier
 1er janvier
 1er janvier
@@ -757,10 +760,9 @@ Entrée en vigueur
 1er janvier
 1er janvier
 1er janvier
-1er janvier
-1er janvier
 
 1988
+2014
 1992
 1988
 2006
@@ -782,6 +784,7 @@ Entrée en vigueur
 2014
 1988
 1989
+2014
 1992
 1992
 2003
@@ -795,33 +798,30 @@ Entrée en vigueur
 2015
 2009
 1988
-1988
-2014
 
-RO 1987 2697, 1989 387, 1990 1606, 2002 4080, 2005 767, 2009 67, 2012 379 et
-2014 95.
+RO 1987 2686, 1989 387, 1990 1606, 2002 4080, 2005 767, 2009 67, 2012 379, 2014 95,
+2016 499.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
 Système harmonisé de désignation et de codification des marchandises.
 Conv. internationale
 
-0.632.11
-
 Etats parties
 
 Ratification
 Adhésion (A)
-Signature sans
-réserve de ratification
-(Si)
+Signature
+sans réserve
+de ratification (Si)
 
-Entrée en vigueur
-
-Côte d'Ivoire
+Corée (Sud)
+Costa Rica
+Côte d’Ivoire
 Croatie
 Cuba
 Danemark
+Djibouti
 Egypte
 Emirats arabes unis
 Equateur
@@ -841,6 +841,7 @@ Gabon
 Géorgie
 Ghana
 Grèce
+Guatemala
 Guinée
 Guinée-Bissau
 Haïti
@@ -856,15 +857,14 @@ Japon
 Jordanie
 Kazakhstan
 Kenya
-Kirghizistan
-Koweït
-Lesotho
-Lettonie
 
+27 novembre
+3 juillet
 25 janvier
 29 septembre
 3 novembre
 22 septembre
+12 juin
 27 mai
 27 juin
 22 octobre
@@ -884,6 +884,7 @@ Lettonie
 27 mars
 29 juin
 15 juillet
+18 septembre
 23 septembre
 23 mai
 17 janvier
@@ -899,58 +900,18 @@ Lettonie
 10 juin
 26 mars
 29 juillet
-4 janvier
-27 novembre
-12 décembre
-4 janvier
 
-1er janvier
-29 septembre
-1er janvier
-1er janvier
-1er janvier
-1er juillet
-1er janvier
-17 janvier
-1er janvier
-1er janvier
-1er janvier
-1er mars
-1er janvier
-1er janvier
-1er janvier
-1er avril
-1er janvier
-1er janvier
-1er janvier
-1er janvier
-1er janvier
-1er janvier
-1er janvier
-1er janvier
-1er janvier
-17 janvier
-1er janvier
-1er janvier
-1er janvier
-1er janvier
-1er janvier
-1er janvier
-1er janvier
-1er janvier
-1er janvier
-1er janvier
-1er janvier
-1er juillet
-1er janvier
-1er janvier
-1er janvier
-1er janvier
+0.632.11
 
+Entrée en vigueur
+
+1987
+2012 A
 1990 A
 1994 A
 1995 A
 1987
+2015 A
 1999 A
 2002 A
 2008 A
@@ -970,6 +931,7 @@ Lettonie
 2009 A
 2007
 1988
+2014 A
 1997
 2013 A
 2000 A
@@ -985,53 +947,88 @@ Lettonie
 1985 Si
 2004 A
 1988 A
-2007 A
-2003 A
-1985 Si
-1996 A
 
-1991
-1994
-1997
+1er janvier
 1988
+1er janvier
+2014
+1er janvier
+1991
+29 septembre 1994
+1er janvier
+1997
+1er janvier
+1988
+1er septembre 2015
+1er janvier
 2000
+1er juillet
 2002
+1er janvier
 2010
+17 janvier
 2003
+1er janvier
 1988
+1er janvier
 1995
+1er janvier
 1989
+1er mars
 1995
+1er janvier
 1998
+1er janvier
 1988
+1er janvier
 1988
+1er avril
 1989
+1er janvier
 1988
+1er janvier
 1989
+1er janvier
 1988
+1er janvier
 2002
+1er janvier
 2011
+1er janvier
 2009
+1er janvier
 1990
+18 septembre 2014
+1er janvier
 1998
+1er janvier
 2015
+17 janvier
 2000
+1er janvier
 1991
+1er janvier
 1988
+1er janvier
 1995
+1er janvier
 1997
+1er janvier
 1988
+1er janvier
 1988
+1er janvier
 1988
+1er janvier
 1991
+1er janvier
 1988
+1er janvier
 1988
+1er janvier
 2006
+1er juillet
 1989
-2009
-2005
-1988
-1998
 13
 
 0.632.11
@@ -1042,10 +1039,14 @@ Etats parties
 
 Ratification
 Adhésion (A)
-Signature sans
-réserve de ratification
-(Si)
+Signature
+sans réserve
+de ratification (Si)
 
+Kirghizistan
+Koweït
+Lesotho
+Lettonie
 Liban
 Libéria
 Libye
@@ -1077,6 +1078,7 @@ Ouganda
 Ouzbékistan
 Pakistan
 Panama
+Papouasie-Nouvelle-Guinée
 Paraguay
 Pays-Bas
 Pérou
@@ -1084,12 +1086,11 @@ Philippines
 Pologne
 Portugal
 Qatar
-République centrafricaine
-République dominicaine
-République tchèque
-Roumanie
-Royaume-Uni
 
+4 janvier
+27 novembre
+12 décembre
+4 janvier
 3 mai
 26 juin
 17 mai
@@ -1121,6 +1122,7 @@ Royaume-Uni
 17 novembre
 22 septembre
 24 août
+18 décembre
 12 janvier
 22 septembre
 9 juillet
@@ -1128,16 +1130,15 @@ Royaume-Uni
 12 septembre
 4 novembre
 28 septembre
-11 juin
-7 septembre
-16 novembre
-5 décembre
-22 septembre
 
 14
 
 Entrée en vigueur
 
+2007 A
+2003 A
+1985 Si
+1996 A
 1996 A
 2010
 1993 A
@@ -1169,6 +1170,7 @@ Entrée en vigueur
 1998 A
 1987
 1998 A
+2013 A
 2007 A
 1987
 1998 A
@@ -1176,12 +1178,11 @@ Entrée en vigueur
 1995 A
 1987
 2004 A
-1998 A
-2006 A
-1993 A
-1996 A
-1987
 
+1er janvier
+1er janvier
+1er janvier
+1er janvier
 3 mai
 1er janvier
 1er janvier
@@ -1216,16 +1217,16 @@ Entrée en vigueur
 1er janvier
 1er janvier
 1er janvier
+1er janvier
 28 juin
 1er janvier
 1er janvier
 1er janvier
-18 mai
-1er janvier
-16 novembre
-1er janvier
-1er janvier
 
+2009
+2005
+1988
+1998
 1996
 2012
 1995
@@ -1257,6 +1258,7 @@ Entrée en vigueur
 2000
 1988
 2000
+2014
 2009
 1988
 2000
@@ -1264,11 +1266,6 @@ Entrée en vigueur
 1996
 1988
 2006
-1998
-2008
-1993
-1997
-1988
 
 Système harmonisé de désignation et de codification des marchandises.
 Conv. internationale
@@ -1277,10 +1274,15 @@ Etats parties
 
 Ratification
 Adhésion (A)
-Signature sans
-réserve de ratification
-(Si)
+Signature
+sans réserve
+de ratification (Si)
 
+République centrafricaine
+République dominicaine
+République tchèque
+Roumanie
+Royaume-Uni
 Guernesey
 Ile de Man
 Jersey
@@ -1289,6 +1291,7 @@ Rwanda
 Sao Tomé-et-Principe
 Sénégal
 Serbie
+Sierra Leone
 Singapour
 Slovaquie
 Slovénie
@@ -1306,13 +1309,19 @@ Togo
 Tunisie
 Turquie
 Ukraine
-Union européenne (CE/UE/CEE)
+Union européenne
+Uruguay
 Venezuela
 Vietnam
 Yémen
 Zambie
 Zimbabwe
 
+11 juin
+7 septembre
+16 novembre
+5 décembre
+22 septembre
 22 septembre
 22 septembre
 22 septembre
@@ -1321,6 +1330,7 @@ Zimbabwe
 2 juillet
 21 septembre
 9 janvier
+12 juin
 30 novembre
 7 juin
 23 novembre
@@ -1339,6 +1349,7 @@ Zimbabwe
 15 décembre
 26 août
 22 septembre
+17 octobre
 23 octobre
 26 mars
 30 septembre
@@ -1349,6 +1360,11 @@ Zimbabwe
 
 Entrée en vigueur
 
+1998 A
+2006 A
+1993 A
+1996 A
+1987
 1987
 1987
 1987
@@ -1357,6 +1373,7 @@ Entrée en vigueur
 2013 A
 1989 A
 2002 A
+2015 A
 2005 A
 1993 A
 1992 A
@@ -1375,12 +1392,18 @@ Entrée en vigueur
 1988 A
 2002 A
 1987
+2011 A
 1998 A
 1998 A
 2002 A
 1986 Si
 1986 Si
 
+18 mai
+1er janvier
+16 novembre
+1er janvier
+1er janvier
 1er janvier
 1er janvier
 1er janvier
@@ -1390,9 +1413,11 @@ Entrée en vigueur
 1er janvier
 1er juillet
 1er janvier
+1er janvier
 7 juin
 23 novembre
 10 décembre
+1er janvier
 1er janvier
 1er janvier
 1er janvier
@@ -1413,6 +1438,11 @@ Entrée en vigueur
 1er janvier
 1er janvier
 
+1998
+2008
+1993
+1997
+1988
 1988
 1988
 1988
@@ -1421,6 +1451,7 @@ Entrée en vigueur
 2015
 1991
 2002
+2017
 2006
 1993
 1992
@@ -1439,6 +1470,7 @@ Entrée en vigueur
 1989
 2004
 1988
+2012
 1998
 2000
 2003
