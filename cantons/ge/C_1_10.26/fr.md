@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 10.26"
 title: "Règlement du cycle d'orientation"
 lang: "fr"
-version: "2015-02-11"
-source: "https://www.lexfind.ch/tolv/179814/fr"
+version: "2016-01-27"
+source: "https://www.lexfind.ch/tolv/179816/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31862"
 format: "pdf"
 ---
@@ -21,7 +21,7 @@ du 9 juin 2010
 Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu le concordat intercantonal sur la coordination scolaire, du 29 octobre 1970;
 vu l'accord intercantonal sur l'harmonisation de la scolarité obligatoire, du 14 juin 2007;
-vu la loi sur l'instruction publique, du 6 novembre 1940 (ci-après : la loi sur l'instruction publique);
+vu la loi sur l'instruction publique, du 17 septembre 2015 (ci-après : la loi sur l'instruction publique); (7)
 vu le règlement de l'enseignement secondaire, du 14 octobre 1998,
 arrête :
 
@@ -65,9 +65,9 @@ notamment dans les domaines de l'enseignement, des programmes, des manuels, des 
 
 Chapitre III Corps enseignant
 Art. 6 Statut et missions de la maîtresse ou du maître
-1 Le statut des maîtresses et des maîtres du cycle d'orientation est défini au chapitre III du titre V de la loi sur l'instruction publique, et au titre IV de la loi concernant le traitement et les
+1 Le statut des maîtresses et des maîtres du cycle d'orientation est défini aux articles 129 et 133 de la loi sur l'instruction publique, et au titre IV de la loi concernant le traitement et les
 diverses prestations alloués aux membres du personnel de l'Etat, du pouvoir judiciaire et des établissements hospitaliers, du 21 décembre 1973, ainsi qu'au règlement fixant le statut
-des membres du corps enseignant primaire, secondaire et tertiaire ne relevant pas des hautes écoles, du 12 juin 2002.
+des membres du corps enseignant primaire, secondaire et tertiaire ne relevant pas des hautes écoles, du 12 juin 2002.(7)
 2 La maîtresse ou le maître est responsable de l'enseignement qui lui est confié. Elle ou il doit participer à l'éducation des élèves. Elle ou il applique les prescriptions légales et
 réglementaires. A cette fin, elle ou il reçoit des autorités scolaires les moyens nécessaires pour approfondir ses connaissances, notamment dans le cadre de la formation continue.
 3 Dans le cadre des dispositions fédérales et intercantonales, elle ou il participe à l'établissement des plans d'études avec les collègues de sa discipline.
@@ -96,8 +96,8 @@ Art. 10 Groupes d'études
 1 Pour tout le cycle d'orientation, les maîtresses et les maîtres d'une même discipline ou d'un même ensemble de disciplines forment un groupe dont la présidence est élue par
 l'ensemble des maîtresses ou maîtres concernés. La direction générale fixe les critères d'éligibilité.
 2 Dans chaque établissement du cycle d'orientation, les enseignantes et les enseignants d'une même discipline ou d'un groupe de disciplines élisent une représentante ou un
-représentant de discipline du collège. Elle ou il participe aux réunions convoquées par la présidence du groupe et relaie les intentions du groupe auprès de ses collègues. En lien étroit
 
+représentant de discipline du collège. Elle ou il participe aux réunions convoquées par la présidence du groupe et relaie les intentions du groupe auprès de ses collègues. En lien étroit
 avec la direction du collège, elle ou il développe les actions nécessaires à l'évolution de sa discipline. La directrice ou le directeur peut réunir une assemblée des représentantes et des
 représentants de discipline du collège.
 3 La présidence de groupe réunit les représentantes et les représentants de discipline du collège ou des commissions désignées dans ce groupe, ou l'ensemble des maîtresses et
@@ -130,21 +130,21 @@ directions, les conseillères et les conseillers sociaux, les infirmières et le
 c) des réunions de parents;
 d) des entretiens avec les associations de parents.
 2 Il incombe à l'école de communiquer régulièrement et rapidement aux parents les informations concernant les résultats du travail, les mesures d'orientation, le comportement et la
-fréquentation des cours en vue de favoriser la recherche de solutions. Il incombe aux parents ou représentants légaux de s'assurer qu'ilsreçoivent régulièrement les informations.
+fréquentation des cours en vue de favoriser la recherche de solutions. Il incombe aux parents ou représentants légaux de s'assurer qu'ils reçoivent régulièrement les informations.
 3 Les associations de parents sont informées et consultées par les directions des établissements au sujet des problèmes concernant l'enseignement et la vie de l'école. De leur côté,
 elles peuvent exprimer leur avis et demander des informations générales.
 
 Chapitre V Obligations scolaires
-Art. 16 Principe général
-L'instruction est obligatoire et gratuite aux termes des articles 9 à 13 de la loi sur l'instruction publique.
+Art. 16(7) Principe général
+L'instruction est obligatoire et gratuite aux termes des articles 37 à 39, 55 et 56 de la loi sur l'instruction publique.
 Art. 17 Livrets scolaires
 1 Le suivi de la scolarité obligatoire est consigné dans le livret de scolarité obligatoire.
 2 L'état civil de l'enfant, ses changements de domicile, ses transferts au cours de la scolarité et les résultats de l'évaluation de son travail sont consignés dans ce livret.
 3 Le livret contient en outre une attestation de fin de scolarité obligatoire.
 4 Le bulletin scolaire annuel détaille les résultats par période et fait également état de l'évaluation du comportement de l'élève.
 Art. 18 Scolarisation des enfants
-1 Les enfants en âge de scolarité obligatoire doivent suivre une instruction au sens de l'article 9 de la loi sur l'instruction publique dès le premier jour de l'année scolaire ou dans la
-semaine qui suit leur arrivée à Genève.
+1 Les enfants en âge de scolarité obligatoire doivent suivre une instruction au sens de l'article 37 de la loi sur l'instruction publique dès le premier jour de l'année scolaire ou dans la
+semaine qui suit leur arrivée à Genève. (7)
 2 Les enfants qui se présentent pour la première fois à l'école sont placés en principe dans le degré et le type de classe qui correspondent à leur âge et à leur niveau de formation
 antérieur. Des épreuves pédagogiques, des tests de raisonnement et/ou un temps d'essai peuvent leur être imposés.
 Art. 19(3) Dispense d'âge
@@ -182,8 +182,8 @@ organismes officiels reconnus par l'Etat de Genève et qui ont besoin d'un amén
 ceux des classes ordinaires.(6)
 3 Les classes-atelier reçoivent les élèves en grande difficulté scolaire qui accomplissent la dernière année de leur scolarité obligatoire et ont besoin d’un programme spécifique et d’un
 encadrement approprié pour compléter leur bagage scolaire en lien avec un projet professionnel.
-Art. 23 Elèves à besoins éducatifs particuliers ou handicapés
 
+Art. 23 Elèves à besoins éducatifs particuliers ou handicapés
 1 En présence de besoins particuliers, des élèves en situation de handicap bénéficient de soutiens spécifiques et d’aménagements temporaires ou durables leur permettant de viser les
 mêmes objectifs scolaires que leurs camarades. Ces aménagements peuvent selon les cas toucher l’organisation de la semaine scolaire, la mise à disposition de moyens auxiliaires ou
 les modalités de passation de certains examens.
@@ -267,9 +267,9 @@ Art. 33 Ecoles privées
 1 Les élèves provenant des écoles privées passent en principe des épreuves pédagogiques et des tests de raisonnement.
 2 Pour les admissions en 9 e année, les directions des écoles privées genevoises peuvent formuler des préavis d'orientation détaillés en complément des bulletins scolaires.
 3 Pour les admissions en 10 e et 11e années, les écoles genevoises de provenance peuvent présenter des demandes de dispenses d'épreuves en les motivant.
+
 Art. 34 Rattrapages
 1 Les élèves qui n'auraient pas étudié au préalable l'une des disciplines requises pour accéder à un regroupement ou une section peuvent être tenus à un rattrapage, notamment en
-
 langues.
 2 Le cycle d'orientation fournit à ses élèves le matériel, le programme à effectuer, les délais et des possibilités de soutien dans le cadre du soutien pédagogique. Le travail effectif relève
 de l'élève.
@@ -356,7 +356,6 @@ Le conseil de classe
 
 1 Les maîtresses et les maîtres qui enseignent dans une même classe forment le conseil de classe qui est réuni au moins à la fin de chaque période par un membre de la direction. Il
 examine la situation de chaque élève de la classe et formule, le cas échéant, un préavis concernant les mesures d'orientation. Le conseil de classe débat également de questions
-
 touchant l'atmosphère générale de la classe.
 Le conseil d'école
 
@@ -374,7 +373,7 @@ en cours d’année déjà.
 3 La direction générale précise par directive les conditions dans lesquelles une dérogation peut être examinée.
 4 Dans certains cas exceptionnels, d’autres mesures peuvent être prises par la directrice ou le directeur si elle ou il l’estime nécessaire.
 Art. 46 Soutien pédagogique
-1 Les directionsmettent un soutien pédagogique à disposition des élèves qui rencontrent des difficultés spécifiques dans une discipline, ou sur un plan particulier affectant
+1 Les directions mettent un soutien pédagogique à disposition des élèves qui rencontrent des difficultés spécifiques dans une discipline, ou sur un plan particulier affectant
 éventuellement plusieurs disciplines. Ce soutien peut prendre la forme de divers dispositifs tels que, par exemple, dépannage, appui, rattrapage, cercle d'étude, méthodes de travail,
 tutorat scolaire et études surveillées.
 2 L'organisation du soutien pédagogique est adaptée au contexte de chaque établissement et évaluée régulièrement par les directions de collège et la direction générale.
@@ -444,9 +443,9 @@ sont soumises, qu'elles soient d'ordre social, scolaire, personnel ou familial.
 5 La ou le psychologue détaché par l'office médico-pédagogique assure notamment les fonctions d'assistance psychologique et psychothérapeutique et d'aide à l'orientation auprès des
 élèves ou de groupes d'élèves, de leurs parents et des autres partenaires de l'école. Ses prestations sont définies par un accord entre le cycle d'orientation et l'office.
 6 L'infirmière ou l'infirmier du service de santé de l’enfance et de la jeunesse (4) répond à toutes les questions concernant la santé, organise des visites de santé et assure le suivi des
+
 élèves, en relation avec les parents, la direction de l'école et la ou le médecin traitant.
 7 Le rôle des conseillères et conseillers d'orientation scolaire et professionnelle détachés dans les établissements par l'office pour l'orientation, la formation professionnelle et continue
-
 est décrit à l'article 42, alinéa 4.
 8 La répartition des professionnels qualifiés peut varier d'un établissement à l'autre. Elle est assurée par la direction générale ou effectuée avec son accord lorsque les professionnels
 sont détachés dans les établissements par d'autres services ou offices.
@@ -533,8 +532,8 @@ responsabilités.
 8 Les règles de comportement sont définies dans le règlement interne de l'établissement.
 9 En matière disciplinaire, l'autorité des adultes de l'école s'exerce sur tous les élèves de l'établissement.
 Art. 62(1) Eloignement momentané
-1 La direction du collège peut éloigner un élève du collège, momentanément et avec effet immédiat, pour une durée qui ne peut dépasser 10 jours scolaires d’affilée.
 
+1 La direction du collège peut éloigner un élève du collège, momentanément et avec effet immédiat, pour une durée qui ne peut dépasser 10 jours scolaires d’affilée.
 2 L’éloignement momentané est une mesure de protection urgente de l'élève ou d'autres élèves, ou de la communauté scolaire, indépendante de toute infraction à la discipline.
 3 Il est assorti en principe :
 a) d'un travail scolaire à effectuer à domicile, sous la responsabilité des parents ou des représentants légaux, ou, le cas échéant, au sein du collège;
@@ -557,7 +556,7 @@ représentants légaux, indiquant le motif précis et la durée de l'absence. En
 informer la direction du collège.
 6 Une absence non motivée ou dont le motif n’est pas reconnu valable, peut faire l'objet d'interventions pédagogiques et/ou d'une sanction.
 7 Selon les cas, un rapport d'infraction aux dispositions légales sur l'instruction obligatoire peut être adressé par la direction du collège à la direction générale, compétente pour
-prononcer les amendes selon l'article 13 de la loi sur l'instruction publique. (5)
+prononcer les amendes selon l'article 39 de la loi sur l'instruction publique. (7)
 Art. 66(1) Participation à des manifestations ou séjours pendant les heures et les périodes scolaires
 1 Les élèves peuvent exceptionnellement participer à des célébrations, à des manifestations ou à des séjours organisés pendant le temps réservé à l'enseignement s'ils y sont
 expressément autorisés par la direction du collège, la direction générale, ou la conseillère ou le conseiller d’Etat chargé du département de l’instruction publique, de la culture et du
@@ -612,8 +611,8 @@ générale, au plus tard 10 jours scolaires après la commission des faits ou la
 3 Le conseil de discipline statue dans les 30 jours dès sa saisine.
 4 Les conditions de la rémunération de l'activité déployée par les membres du conseil de discipline au sein du conseil et de remboursement de leurs frais sont fixées par un arrêté du
 Conseil d'Etat.
-Art. 75(1) Suspension provisoire
 
+Art. 75(1) Suspension provisoire
 1 L'élève auquel une faute disciplinaire est reprochée peut être provisoirement suspendu des cours par la direction du collège, à compter du jour où elle apprend les faits, dans l'attente
 du prononcé d'une sanction disciplinaire.
 2 La suspension provisoire ne peut excéder 10 jours scolaires d’affilée.
@@ -682,9 +681,11 @@ R du cycle d’orientation
 
 25.06.2014
 04.02.2015
+20.01.2016
 
 25.08.2014
 11.02.2015
+27.01.2016
 
 Modifications :
 1. n. : (d. : 62-66 >> 63-67) 62, (d. : 70-74 >> 76-80) 70, 71, 72, 73, 74, 75;
@@ -696,3 +697,4 @@ a. : 67
 et de la jeunesse » : 50/2b, 52/6, 62/4, 71/3, 75/4
 5. n.t. : 2/2a, 3/1, 41/2, 43/3, 57/1a, chap. XI, 59/3a, 65/7, 66/2b, 70/3, 73 (note), 73/1, 74/2, 76/1, 77/1
 6. n. : 25A; n.t. : 22/2, 24/3e, 74/2
+7. n.t. : 3°cons., 6/1, 16, 18/1, 65/7
