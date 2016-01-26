@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 10.72"
 title: "Règlement relatif à la formation gymnasiale au collège pour adultes Alice-Rivaz"
 lang: "fr"
-version: "2010-08-30"
-source: "https://www.lexfind.ch/tolv/178077/fr"
+version: "2016-01-27"
+source: "https://www.lexfind.ch/tolv/178079/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31671"
 format: "pdf"
 ---
@@ -19,12 +19,12 @@ Tableau historique
 du 8 mai 2002
 (Entrée en vigueur : 16 mai 2002)
 
-Le CONSEIL D’ETAT de la République et canton de Genève,
+Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu le concordat intercantonal sur la coordination scolaire, du 14 décembre 1970;
 vu l’accord intercantonal sur la reconnaissance des diplômes de fin d’études, adopté par la conférence suisse des directeurs cantonaux de l’instruction publique le 18 février 1993;
 vu l’ordonnance du Conseil fédéral/règlement de la conférence suisse des directeurs cantonaux de l’instruction publique sur la reconnaissance des certificats de maturité gymnasiale,
 des 16 janvier/15 février 1995 (ci-après : l’ordonnance/règlement sur la maturité gymnasiale);
-vu la loi sur l’instruction publique, du 6 novembre 1940, en particulier ses articles 60 à 62 et 88 à 91;
+vu la loi sur l’instruction publique, du 17 septembre 2015, en particulier ses articles 84, 89, 90, 104 et 105; (5)
 vu la loi sur la formation continue des adultes, du 18 mai 2000, en particulier ses articles 1 à 5;
 vu le règlement de l’enseignement secondaire, du 14 octobre 1998;
 vu le règlement relatif à la formation gymnasiale au collège de Genève, du 22 octobre 1998,
@@ -95,8 +95,8 @@ Art. 7 Conditions de promotion
 2 Est promu par tolérance l’élève dont les résultats satisfont aux conditions suivantes :
 a) la moyenne générale est égale ou supérieure à 4,0;
 b) en option spécifique, la note est égale ou supérieure à 4,0;
-c) la somme des écarts à 4,0 des notes insuffisantes (au maximum 3 notes) ne dépasse pas 1,0.
 
+c) la somme des écarts à 4,0 des notes insuffisantes (au maximum 3 notes) ne dépasse pas 1,0.
 3 Restent réservées les dispositions concernant la promotion par dérogation définies dans le règlement de l’enseignement secondaire, du 14 octobre 1998.
 
 Chapitre IV Examens et obtention du certificat de maturité gymnasiale
@@ -179,8 +179,8 @@ c) un total minimal de 16 est obtenu pour les disciplines suivantes : français,
 4 L’élève auquel le certificat a été refusé en application du présent règlement a le droit de se présenter une seconde fois à condition qu’il refasse l’année terminale avec toutes ses
 exigences.
 Art. 20 Attribution du certificat de maturité gymnasiale
-1 La directrice ou le directeur, sur proposition de la conférence de maturité siégeant à huis clos, décide de l’attribution des certificats.
 
+1 La directrice ou le directeur, sur proposition de la conférence de maturité siégeant à huis clos, décide de l’attribution des certificats.
 2 Font partie de droit de la conférence de maturité tous les maîtres et maîtresses qui ont attribué au moins une note prise en compte pour l’obtention du certificat.
 3 En cas de vote, toutes les disciplines d’enseignement ont le même poids.
 Art. 21 Absence et fraude lors des examens
@@ -236,8 +236,10 @@ Entrée en vigueur
 14.05.2009
 
 30.06.2010
+20.01.2016
 
 30.08.2010
+27.01.2016
 
 Modifications :
 1. n.t. : 4/2
@@ -246,3 +248,4 @@ Modifications :
 n.t. : 3, 8/1, 13/1c, 16/2, 18/2b, 18/2c, 18/3, 19/2, 22/g, 22/h;
 a. : 16A (d. : 16B >> 16A), 18/2d
 4. n.t. : 16A
+5. n.t. : 4°cons.
