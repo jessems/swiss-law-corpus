@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 5 10.16"
 title: "Règlement fixant le statut du corps enseignant HES"
 lang: "fr"
-version: "2015-12-19"
-source: "https://www.lexfind.ch/tolv/172514/fr"
+version: "2016-01-27"
+source: "https://www.lexfind.ch/tolv/172515/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31149"
 format: "pdf"
 ---
@@ -30,7 +30,7 @@ vu le règlement de la conférence suisse des directeurs cantonaux de l'instruct
 vu le profil des hautes écoles d'arts visuels et d'arts appliqués, approuvé par la conférence suisse des directeurs cantonaux de l'instruction publique, du 10 juin 1999;
 vu le profil des hautes écoles de musique, approuvé par la conférence suisse des directeurs cantonaux de l'instruction publique, du 10 juin 1999;
 vu les conditions-cadres édictées par la Haute école spécialisée de Suisse occidentale;
-vu la loi sur l'instruction publique, du 6 novembre 1940;
+vu la loi sur l'instruction publique, du 17 septembre 2015; (33)
 vu la loi cantonale sur les hautes écoles spécialisées, du 19 mars 1998, (13)
 arrête :
 
@@ -101,8 +101,8 @@ domaines artistiques;(1)
 d) des missions particulières;
 e) des activités de perfectionnement professionnel ou artistique individuel.
 3 L’organisation des activités doit être conçue de telle sorte qu’elle assure des conditions de travail satisfaisantes aux membres du corps enseignant et leur permettent de faire valoir
-leur personnalité, leurs aptitudes professionnelles et leur faculté d’initiative.
 
+leur personnalité, leurs aptitudes professionnelles et leur faculté d’initiative.
 Art. 5 Activités d’enseignement dans les études principales, cours et études postgrades
 1 Les activités d’enseignement comprennent les cours et les travaux pratiques figurant au programme et aux grilles horaires des études principales et des cours et études postgrades.
 Le cas échéant, l'enseignement clinique figurant au programme fait partie intégrante des activités d'enseignement. (2)
@@ -190,7 +190,6 @@ Obligation d’annoncer
 Autre activité lucrative exceptionnelle
 
 4 La conseillère ou le conseiller d’Etat chargé du département peut autoriser exceptionnellement le membre du corps enseignant à charge complète à exercer une autre activité
-
 lucrative.(13)
 Art. 16 Membres du corps enseignant à charge partielle
 Activités extérieures et incompatibilités
@@ -274,8 +273,8 @@ charge pour autant que, cumulativement :
 a) le membre du personnel concerné ait obtenu au préalable l'accord du chef de département, quant à la procédure à intenter;
 b) le membre du personnel n'ait pas commis de faute grave et intentionnelle;
 c) la procédure ne soit pas dirigée contre l'Etat.
-3 La prise en charge des frais de procédure et honoraires d'avocat intervient en principe sous forme d'avances en cours de procédure, sur la base d'une décision du chef du
 
+3 La prise en charge des frais de procédure et honoraires d'avocat intervient en principe sous forme d'avances en cours de procédure, sur la base d'une décision du chef du
 département.
 4 La prise en charge s'élève au maximum aux montants à la charge du membre du personnel, sur la base de justificatifs détaillés. Le département revoit en particulier l'exactitude, la
 pertinence et la quotité des demandes de provisions et des factures produites. Il peut demander au membre du personnel concerné de les faire taxer.
@@ -387,8 +386,8 @@ Art. 33 Congés extraordinaires
 n’excédant pas 2 semaines.
 2 Elle ou il peut, si la bonne marche du service le permet et sur préavis du département, accorder un congé d'une année sans traitement à tout membre du corps professoral nommé
 depuis 1 an au moins, renouvelable deux fois au cours d'une carrière. (12)
-3 Les demandes de congé annuel et les demandes de renouvellement doivent parvenir par la voie de service à la direction générale de la Haute école de Genève avant le 15 mai. (5)
 
+3 Les demandes de congé annuel et les demandes de renouvellement doivent parvenir par la voie de service à la direction générale de la Haute école de Genève avant le 15 mai. (5)
 4 Pendant la durée du congé, l’augmentation ordinaire du traitement par le jeu des annuités de même que la progression du droit aux vacances sont interrompues. Elles reprennent dès
 le retour en fonction.(14)
 5 Les bénéficiaires de ce congé sans traitement ne peuvent exercer d'activité rémunérée de nature concurrente sans l'accord de la conseillère ou du conseiller d'Etat chargé du
@@ -510,8 +509,8 @@ c) chargée ou chargé d'enseignement HES, avec qualifications didactiques certi
 d) professeure ou professeur invité HES : classe 25.(1)
 Art. 42 Traitements applicables au corps intermédiaire
 Les traitements applicables au corps intermédiaire sont basés sur l’échelle des traitements selon les classifications suivantes :
-a) adjointe ou adjoint scientifique : classe 19;
 
+a) adjointe ou adjoint scientifique : classe 19;
 b) accompagnatrice ou accompagnateur HEM : classe 17; (13)
 c) assistante ou assistant HES :
 Durée des études
@@ -634,8 +633,8 @@ visées à l'article 48, alinéa 1, lettre c. L'intéressé est informé de l'en
 4 L'enquête doit être menée à terme dans un délai de 30 jours dès la première audition. En règle générale, il n'est procédé qu'à une seule audience au cours de laquelle les parties, ainsi
 que d'éventuels témoins, sont entendus. Les parties doivent communiquer d'emblée à l'enquêteur tous les moyens de preuve dont elles requièrent l'administration.
 5 Une fois l'enquête achevée, l'intéressé peut s'exprimer par écrit dans les 30 jours qui suivent la communication du rapport. (30)
-6 Le Conseil d'Etat statue à bref délai par lettre motivée.
 
+6 Le Conseil d'Etat statue à bref délai par lettre motivée.
 7 Les statuts de la caisse de prévoyance sont réservés.
 Art. 50 Suspension provisoire(9)
 1 Dans l’attente du résultat d’une enquête administrative ou d’une information pénale, le Conseil d’Etat peut, de son propre chef ou à la demande de l’intéressée ou de l’intéressé,
@@ -667,9 +666,9 @@ c) la disparition durable d'un motif d'engagement.
 4 Le délai de résiliation est de 3 mois pour la fin d'un mois, sous réserve de l'alinéa 2 du présent article.
 5 Les statuts de la caisse de prévoyance sont réservés.
 Art. 52A(9) Reclassement
-1 Lorsque les éléments constitutifs d'un motif fondé de résiliation sont dûment établis lors d'entretiens de service, un reclassement selon l'article 129A, alinéa 2, de la loi sur l'instruction
-publique, du 6 novembre 1940, est proposé pour autant qu’un poste soit disponible au sein de l’administration et que l’intéressé au bénéfice d'une nomination dispose des capacités
-nécessaires pour l’occuper.
+1 Lorsque les éléments constitutifs d'un motif fondé de résiliation sont dûment établis lors d'entretiens de service, un reclassement selon l'article 141, alinéa 2, de la loi sur l'instruction
+publique, du 17 septembre 2015, est proposé pour autant qu’un poste soit disponible au sein de l’administration et que l’intéressé au bénéfice d'une nomination dispose des capacités
+nécessaires pour l’occuper. (33)
 2 Des mesures de développement et de réinsertion professionnels propres à favoriser le reclassement sont proposées.
 3 L’intéressé est tenu de collaborer. Il peut faire des suggestions.
 4 L’intéressé bénéficie d’un délai de 10 jours ouvrables pour accepter ou refuser la proposition de reclassement.
@@ -714,16 +713,16 @@ Art. 60 Exercice d’un mandat électif
 1 L’exercice d’un mandat électif est garanti. Ses conditions font l’objet d’un accord entre l’enseignante ou l’enseignant, sa direction et la conseillère ou le conseiller d’Etat chargé du
 département.
 2 Cet accord fixe notamment le temps de congé nécessaire et une éventuelle réduction de traitement.
-Art. 61 Dossier administratif
 
+Art. 61 Dossier administratif
 1 Tout membre du corps enseignant peut prendre connaissance de l’ensemble des rapports administratifs le concernant, notamment lorsqu’il demande à être nommé ou fait acte de
 candidature à un autre poste de l’administration.
 2 Aucun document ne peut être utilisé contre un membre du corps enseignant sans que celui-ci n’en ait eu connaissance intégralement et qu’un délai suffisant n’ait été fixé pour qu’il
 puisse faire part de son point de vue.
 3 Toutefois, la consultation d’une pièce peut être refusée si l’intérêt public ou des intérêts privés prépondérants l’exigent. Dans ce cas, elle ne peut être utilisée au désavantage du
 membre du corps enseignant que si le contenu essentiel se rapportant à l’affaire lui a été communiqué par écrit et qu’un délai suffisant lui a été fixé pour faire part de son point de vue.
-4 Après un délai de 10 ans, ces documents ne peuvent plus être invoqués. Demeurent réservés les délais de prescription plus courts en matière disciplinaire selon l'article 130A, alinéa
-7, de la loi sur l'instruction publique, du 6 novembre 1940.(12)
+4 Après un délai de 10 ans, ces documents ne peuvent plus être invoqués. Demeurent réservés les délais de prescription plus courts en matière disciplinaire selon l'article 143, alinéa 7,
+de la loi sur l'instruction publique, du 17 septembre 2015.(33)
 Art. 62 Informations syndicales
 1 Les affiches, tracts, ainsi que les convocations à des assemblées syndicales, doivent être signés par les responsables. Les textes expriment clairement l’information à transmettre et
 touchent à la condition de l’employé de la fonction publique.
@@ -750,8 +749,8 @@ Art. 64 Résiliation en temps inopportun
 1 Les articles 336c et 336d du code des obligations sont applicables par analogie, sous réserve de l’alinéa 2.
 2 Après l’accouchement, le délai de protection de la mère est de 20 semaines. Le fait d’être enceinte au moment de l’échéance d’un contrat n’empêche pas le renouvellement de ce
 dernier s’il a été expressément prévu.
-3 Les cas de révocation, selon l'article 130, alinéa 1, lettre c, chiffre 5, de la loi sur l'instruction publique, du 6 novembre 1940, et de résiliation pour motif fondé, selon l'article 52, alinéa
-2, du présent règlement, avec effet immédiat, demeurent réservés.(9)
+3 Les cas de révocation, selon l'article 142, alinéa 1, lettre c, chiffre 2, de la loi sur l'instruction publique, du 17 septembre 2015, et de résiliation pour motif fondé, selon l'article 52,
+alinéa 2, du présent règlement, avec effet immédiat, demeurent réservés.(33)
 Art. 65 Non-licenciement pour fait syndical
 Nul ne peut être licencié pour fait syndical.
 Art. 66 Certificat
@@ -793,9 +792,9 @@ Art. 70 Etat de santé
 après son engagement, être soumis à un examen semblable.
 2 Le médecin-conseil remet à l'intéressé, à la direction générale de la Haute Ecole de Genève, à la directrice ou au directeur d'école, ainsi qu'à la caisse de prévoyance, une attestation
 d'aptitude, d'aptitude sous condition ou d'inaptitude à occuper la fonction. Il précise les contre-indications qui justifient son attestation.(2)
+
 Art. 71(2) Engagement
 Le membre du corps enseignant professoral HES est engagé par la directrice ou le directeur d'école, d'entente avec la direction générale de la Haute Ecole de Genève, conformément
-
 aux conditions-cadres intercantonales.
 Art. 72 Affectation
 1 Le membre du corps professoral HES peut être appelé à exercer son activité dans d’autres écoles ou établissements de formation HES en Suisse romande. (2)
@@ -879,9 +878,9 @@ supprimé, le Conseil d'Etat peut résilier les rapports de service.
 4 Le membre du corps professoral est entendu.
 5 En cas de résiliation, le membre du corps professoral reçoit une indemnité égale à 6 fois son dernier traitement mensuel de base, plus 0,2 fois son dernier traitement mensuel de base
 par année passée au service de l'Etat ou de l'établissement, une année entamée comptant comme une année entière. Le nombre de mois d'indemnités versées ne peut excéder le
+
 nombre de mois restant à courir jusqu'à l'âge légal de retraite du fonctionnaire.
 6 Le délai de résiliation est de 4 mois pour la fin d'un mois.
-
 7 Aucune indemnité n'est due en cas de transfert du fonctionnaire dans une corporation publique genevoise, un établissement public genevois, une fondation de droit public genevoise
 ou toute autre entité qui se réfère, pour son personnel, à la présente loi ou à la loi générale relative au personnel de l’administration cantonale, du pouvoir judiciaire et des
 établissements publics médicaux (23), du 4 décembre 1997.
@@ -963,9 +962,9 @@ aux étudiantes et étudiants et du suivi de leur formation dans l’optique de 
 Art. 89B(1) Autres caractéristiques liées à la fonction
 1 Pour son enseignement HES, la ou le chargé d'enseignement HES est rattaché administrativement à une école genevoise HES.
 2 La ou le chargé d'enseignement HES n’est en principe pas remplacé, sauf exception en cas d’absence de longue durée.
+
 Art. 89C(1) Inscription publique avant engagement
 1 Lorsqu'une fonction permanente de chargée ou de chargé d'enseignement HES est à pourvoir, la direction générale de la Haute école de Genève ouvre une inscription publique qui
-
 doit permettre aux candidates et candidats de prendre connaissance du cahier des charges, du classement dans l'échelle des traitements et de toutes conditions d'accès à la
 fonction. (13)
 2 Lors de toute inscription, l’autorité d’engagement peut cependant pressentir la candidature d’une personne qu’elle estime avoir la qualification requise pour occuper le poste. A
@@ -1044,6 +1043,7 @@ financière du projet. (5)
 Art. 99 Autres caractéristiques liées à la fonction
 1 L'engagement de l'assistante ou de l’assistant de recherche HES est lié à un ou plusieurs projets de recherche appliquée ou de recherche artistique, financés par un tiers. (13)
 2 Il consacre tout son temps au projet en question sous la direction du responsable de projet ou son représentant.
+
 3 La durée de son engagement, de trois ans au maximum, ainsi que le taux d’activité sont déterminés par la nature et l’étendue du projet.
 4 Un congé maternité ou le congé parental d’une année au maximum peut, le cas échéant, être déduit de la durée maximale du mandat.
 
@@ -1105,7 +1105,7 @@ rétribution mensuelle a droit à une indemnité se substituant au salaire.
 Chapitre III(8) Fin de l'engagement
 Art. 101G(8) Fin de l'engagement
 1 L'engagement cesse dès le moment où le contrat arrive à échéance.
-2 Le contrat est révocable en tout temps par les deux parties avec effet immédiat, conformément à l'article 126A, alinéa 2, de la loi sur l'instruction publique, du 6 novembre 1940.
+2 Le contrat est révocable en tout temps par les 2 parties avec effet immédiat, conformément à l'article 136, alinéa 1, de la loi sur l'instruction publique, du 17 septembre 2015. (33)
 
 Chapitre IV(8) Voie judiciaire
 Art. 101H(8) Juridiction compétente
@@ -1118,10 +1118,10 @@ Art. 103 Compétences
 1 La commission paritaire a pour but de garantir l’application objective du statut du corps enseignant HES; elle favorise l’application de la jurisprudence des tribunaux ou des organes
 de recours, ainsi que de toute mesure que l’expérience ou les circonstances rendent opportune.
 2 Elle a notamment pour mission de :
+
 a) veiller à la diffusion de toute information concernant les écoles HES, d’une part, et les associations professionnelles, d’autre part;
 b) favoriser l'échange de l’information entre les directions d’enseignement, d'école, ainsi qu’entre celles-ci et les administrations fédérales, régionales et cantonales; (1)
 c) examiner les problèmes généraux relatifs à la formation et au perfectionnement professionnels;
-
 d) faire toute remarque, critique ou suggestion propres à atteindre les buts assignés à l’organisation des écoles ou des sites HES; (1)
 e) s’assurer que les conditions et les procédures d’engagement, de nomination, d’affectation et de mise au concours présentent toute garantie d’objectivité;
 f) veiller au respect des autres dispositions relatives au statut des membres du corps enseignant HES;
@@ -1211,9 +1211,9 @@ Modifications :
 n.t. : 4/2c, 5/2, 7/1 phr. 1, 7/1c, 8/c-d, 17/3, 18, 21/4, 34/1, 36/3, 38, 39/2, 40, 41/c-d, 56/2, 69, 70/2, 73/2b, 73/2e, 74,75/1, 75/2a, 75/2d-e, 77, 78/1, 90, 92/1, 93, 94/2,
 95/1, 95/2b, 99/1, 100/1, 101/1, 103/2b, 103/2d, 103/2i;
 a. : 39/5, 78/6
-2. n. : (d.: 3°-8° cons. >> 4°, 6°-10° cons.) 3° et 5° cons.;
+2. n. : (d.: 3°-8°cons. >> 4°, 6°-10°cons.) 3°et 5°cons.;
 n.t. : 8° cons., 3/1, 5/1, 8d, 9/2, 11/2, 12/3, 13/2, 13/4, 33/3, 36/2b, 52/2, 70/2, 71, 72/1, 78/1 phr. 1, 78/5, 86/1, 89/1 phr. 1, 104/1, 104/ 3-4, 105/1, 105/3, 106;
-a. : 9° cons.
+a. : 9°cons.
 3. n.t. : 31/2a
 4. a. : 54
 5. n. : (d.: 98/2 >> 98/3) 98/2;
@@ -1250,6 +1250,7 @@ n.t. : cons., 3/1 phr. 1, 6 phr. 1, 7/e, 8/d, 13 (note), 13/1, 15/4, 46/7, 86/1,
 30. n.t. : 49/2, 49/5
 31. n.t. : 31/6
 32. n.t. : 105/1
+33. n.t. : 10°cons., 52A/1, 61/4, 64/3, 101G/2
 
 22.10.2003 30.10.2003
 
@@ -1286,6 +1287,7 @@ n.t. : cons., 3/1 phr. 1, 6 phr. 1, 7/e, 8/d, 13 (note), 13/1, 15/4, 46/7, 86/1,
 18.01.2012
 26.03.2014
 16.12.2015
+20.01.2016
 
 01.01.2009
 09.04.2009
@@ -1306,3 +1308,4 @@ n.t. : cons., 3/1 phr. 1, 6 phr. 1, 7/e, 8/d, 13 (note), 13/1, 15/4, 46/7, 86/1,
 25.01.2012
 02.04.2014
 19.12.2015
+27.01.2016
