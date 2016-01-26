@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 10.19"
 title: "Règlement sur les conseils d'établissement"
 lang: "fr"
-version: "2013-02-27"
-source: "https://www.lexfind.ch/tolv/179144/fr"
+version: "2016-01-27"
+source: "https://www.lexfind.ch/tolv/179145/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31771"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ du 17 décembre 2007
 (Entrée en vigueur : 29 décembre 2007)
 
 Le CONSEIL D’ÉTAT de la République et canton de Genève,
-vu les articles 2, 3, alinéa 2, 4, 5, 10 et 20J de la loi sur l’instruction publique, du 6 novembre 1940, (2)
+vu les articles 6, 8, alinéa 9, 10, 13 et 38 de la loi sur l’instruction publique, du 17 septembre 2015, (4)
 arrête :
 
 Chapitre I Rôle et composition
@@ -119,11 +119,14 @@ Entrée en vigueur
 15.02.2012
 
 20.02.2013
+20.01.2016
 
 27.02.2013
+27.01.2016
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (3/3, 4/1, 6/1)
 2. n. : 1/3, 3/1g, ( d. : 5/1-6 >> 5/2-7) 5/1;
 n.t. : cons., 2, 3/1d, 3/1e, 3/1f, 3/2, 3/3, 3/4, 4
 3. n.t. : 4/2 phr. 1
+4. n.t. : cons.
