@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 30.15"
 title: "Règlement sur la collaboration hospitalo-universitaire et le statut du corps professoral"
 lang: "fr"
-version: "2011-01-27"
-source: "https://www.lexfind.ch/tolv/179434/fr"
+version: "2016-01-27"
+source: "https://www.lexfind.ch/tolv/179436/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31814"
 format: "pdf"
 ---
@@ -47,7 +47,7 @@ Art. 3 Corps professoral hospitalo-universitaire
 visés à l’article 5.
 2 Les rapports de service des membres du corps professoral hospitalo-universitaire sont soumis au présent règlement ainsi que :
 a) pour ce qui a trait à leurs fonctions à l’Université :
-1° à la loi sur l’instruction publique du 6 novembre 1940,
+1° à la loi sur l’instruction publique, du 17 septembre 2015, (1)
 2° à la loi sur l’université, du 13 juin 2008,
 3° à la loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l’Etat, du pouvoir judiciaire et des établissements hospitaliers, du 21
 décembre 1973, et aux règlements qui en découlent,
@@ -96,8 +96,8 @@ Les Hôpitaux et l’Université veillent à :
 a) créer les conditions qui permettent aux membres du corps professoral hospitalo-universitaire de travailler dans un climat de respect et de tolérance, exempt de toute
 discrimination directe ou indirecte fondée sur une caractéristique personnelle, notamment l’origine, le sexe, l’orientation sexuelle, le handicap ou les particularités physiques, les
 convictions religieuses ou politiques;
-b) réaliser l’égalité entre femmes et hommes dans les faits;
 
+b) réaliser l’égalité entre femmes et hommes dans les faits;
 c) garantir la liberté académique au sens de l’article 5 de la loi sur l’université, du 13 juin 2008;
 d) utiliser et développer le potentiel des membres du corps professoral hospitalo-universitaire en fonction de leurs aptitudes et de leurs qualifications;
 e) prendre en considération, dans la mesure du possible et en tenant compte des impératifs des missions confiées aux structures, les obligations familiales des membres du corps
@@ -116,9 +116,10 @@ conjointement une décision sur opposition.
 Art. 9 Limite d’âge
 1 La limite d’âge des membres du corps professoral hospitalo-universitaire est fixée à 65 ans. Les membres du corps professoral hospitalo-universitaire qui ont atteint la limite d’âge
 peuvent solliciter auprès du président du comité de direction une prolongation de leur mandat hospitalier jusqu’à la fin de l’année universitaire durant laquelle ils atteignent cette limite.
-2 Afin de conserver la collaboration d’un membre du corps professoral hospitalo-universitaire difficilement remplaçable à brève échéance, sur proposition du décanat de l’unité principale
-et du comité de direction et avec l’accord de l’intéressé, le conseil d’administration et le rectorat, ce dernier avec l’autorisation du Conseil d’Etat, peuvent autoriser, à titre exceptionnel,
-dans l’intérêt des deux institutions, le dépassement de l’âge de la retraite fixée à l’alinéa 1, mais pas au-delà de 67 ans. L’intéressé reçoit le traitement fixé pour la fonction qu’il occupe.
+2 Afin de conserver la collaboration d’un membre du corps professoral hospitalo-universitaire difficilement remplaçable à brève échéance, sur proposition du décanat de l’unité
+principale et du comité de direction et avec l’accord de l’intéressé, le conseil d’administration et le rectorat, ce dernier avec l’autorisation du Conseil d’Etat, peuvent autoriser, à titre
+exceptionnel, dans l’intérêt des deux institutions, le dépassement de l’âge de la retraite fixée à l’alinéa 1, mais pas au-delà de 67 ans. L’intéressé reçoit le traitement fixé pour la
+fonction qu’il occupe.
 3 Au-delà de 67 ans, le règlement sur le personnel de l’Université fixe les conditions du dépassement de l’âge de la retraite dans le cadre de l’exercice de la seule fonction
 professorale.
 Art. 10 Etat de santé
@@ -179,8 +180,8 @@ Le comité de direction et le rectorat peuvent exiger des membres du corps profe
 commande, notamment quand l’éloignement de leur domicile porte préjudice à l’accomplissement de leurs devoirs de service.
 Art. 22 Absences
 Pour tous les membres du corps professoral hospitalo-universitaire les obligations en cas d’absence sont régies par les dispositions y relatives du statut du personnel des Hôpitaux et
-du règlement sur le personnel de l’Université.
 
+du règlement sur le personnel de l’Université.
 Art. 23 Interdiction d’accepter des dons
 Il est interdit aux membres du corps professoral hospitalo-universitaire de solliciter ou d’accepter pour eux-mêmes, ou pour autrui, des dons ou autres avantages qui pourraient
 compromettre l’indépendance nécessaire à l’accomplissement de leurs tâches.
@@ -254,7 +255,7 @@ a) pour la tranche de bénéfices reçus par les institutions hospitalo-universi
 – 25% pour les structures hospitalo-universitaires (groupe(s) de recherche, éventuellement département et/ou section) auxquelles est (sont) rattaché(s) le(s) inventeur(s),
 répartis à parts égales,
 – 25% pour l’Université et pour les Hôpitaux répartis à parts égales;
-pour la tranche de bénéfices reçus par les institutions hospitalo-universitaires au-delà de 50 000 F :
+b) pour la tranche de bénéfices reçus par les institutions hospitalo-universitaires au-delà de 50 000 F :
 – 1/3 pour le(s) inventeur(s),
 – 1/3 pour les structures hospitalo-universitaires (groupe(s) de recherche, éventuellement département et/ou section) auxquelles est (sont) rattaché(s) le(s) inventeur(s),
 répartis à parts égales,
@@ -266,9 +267,9 @@ Art. 33 Définition
 1 Sont définies comme activités accessoires les activités rémunérées, exercées par le membre du corps professoral hospitalo-universitaire à charge complète, pour le compte d’un tiers
 et en dehors de son cahier des charges, et effectuées à l’extérieur des Hôpitaux et de l’Université. Elles sont en rapport avec son domaine clinique, d’enseignement et de recherche.
 2 Les activités accessoires de nature non médicale en rapport avec la fonction hospitalo-universitaire, exercées à l’extérieur des Hôpitaux et de l’Université, doivent répondre aux
+
 conditions de l’article 34. Il peut notamment s’agir d’un mandat d’enseignement, de conseil, d’expertise, d’arbitrage ou d’administrateur.
 3 Les activités accessoires de nature médicale en rapport avec la fonction hospitalo-universitaire, exercées à l’extérieur des Hôpitaux et de l’Université, sont régies par l’article 89,
-
 alinéa 5, du règlement des services médicaux.
 Art. 34 Conditions d’exercice des activités accessoires non médicales
 1 Les activités accessoires que peut exercer un membre du corps professoral hospitalo-universitaire doivent être compatibles avec sa fonction hospitalo-universitaire et l’exercice de
@@ -349,9 +350,9 @@ Le contentieux est régi par les règles de procédure de l’établissement qui
 
 Chapitre XII Statut des membres du corps professoral hospitalo-universitaire
 Art. 48 Professeur ordinaire, médecin-chef de service
+
 1 Le professeur ordinaire, médecin-chef de service, est responsable dans les domaines qui lui sont attribués, au sein d’une subdivision de l’unité principale et des Hôpitaux, de la
 clinique, de l’enseignement, de la recherche et des tâches de gestion et d’organisation qui y sont liées. Ses activités médicales sont soumises au règlement des services médicaux.
-
 2 Il est nommé pour une première période de 4 ans au maximum; la nomination est renouvelable pour des périodes successives de 7 ans au maximum.
 3 Pendant la première année du premier mandat, chacune des parties peut mettre fin aux rapports de service moyennant un préavis de 6 mois.
 4 Dans la règle, il exerce sa fonction hospitalo-universitaire à temps plein.
@@ -380,7 +381,7 @@ services médicaux.
 Art. 52 Professeur ordinaire ou associé, médecin hospitalo-universitaire
 1 Le professeur ordinaire ou associé, médecin hospitalo-universitaire, est responsable dans les domaines qui lui sont attribués ou dans un domaine spécifique, au sein d’une
 subdivision de l’unité principale et des Hôpitaux, de l’enseignement, de la recherche et dans une moindre mesure des activités cliniques et/ou d’autres missions qui lui seraient confiées
-par le comité de direction des Hôpitaux. Ces dernièressont exercées au sein des Hôpitaux en conformité avec le règlement des services médicaux.
+par le comité de direction des Hôpitaux. Ces dernières sont exercées au sein des Hôpitaux en conformité avec le règlement des services médicaux.
 2 Il est nommé pour une première période de 4 ans au maximum; la nomination est renouvelable pour des périodes successives de 5 ans au maximum pour les professeurs associés
 et de 7 ans au maximum pour les professeurs ordinaires.
 3 Dans la règle, il exerce sa fonction hospitalo-universitaire à temps plein.
@@ -436,9 +437,9 @@ g) le président de l’Association des médecins de Genève ou son délégué.
 président du comité de direction et le doyen de l’unité principale.
 9 La commission se réunit en séance ordinaire au moins une fois par trimestre. La présidence peut la convoquer en séance extraordinaire. Un bureau de la commission est chargé du
 travail préparatoire des séances ordinaires.
+
 Art. 57 Mise au concours
 Un poste professoral hospitalo-universitaire peut être mis au concours :
-
 a) s’il est proposé par le décanat et le comité de direction sur proposition du collège des professeurs ordinaires, à condition qu’il soit prévu par le rapport de la commission
 paritaire de prospective et de planification hospitalo-universitaire. Cette mise au concours doit être approuvée par le rectorat et par le président du conseil d’administration;
 b) s’il est proposé de concert par le rectorat et le président du conseil d’administration en accord avec le doyen de l’unité principale et le président du comité de direction.
@@ -516,7 +517,7 @@ f) du directeur médical des Hôpitaux.
 6 La commission s’organise librement. Elle se détermine par un vote sur la candidature à proposer. Le recteur et le conseil d'administration entérinent cette proposition par la
 nomination du candidat.
 Art. 64 Appel
-1 Avec l’approbation du conseil d’administration et du rectorat, la procédure de nomination pour un professeur ordinaire ou un professeur associé peut exceptionnellementavoir lieu par
+1 Avec l’approbation du conseil d’administration et du rectorat, la procédure de nomination pour un professeur ordinaire ou un professeur associé peut exceptionnellement avoir lieu par
 voie d’appel. L’une des 3 conditions suivantes doit être réalisée :
 a) les Hôpitaux et l’Université entendent s’assurer la collaboration en tant que professeur ordinaire ou associé hospitalo-universitaire d’une personnalité qui s’est particulièrement
 distinguée dans son domaine de compétence clinique;
@@ -528,6 +529,7 @@ avec un quorum des deux tiers de ses membres.
 condition que la proposition ait été préalablement débattue au collège des professeurs ordinaires. Dans ce cas, les règles d’un quorum de deux tiers des membres du collège, et d’une
 majorité des deux tiers des votants restent applicables.
 4 Les articles 59, 60 et 61 sont applicables par analogie.
+
 5 Le recteur et le conseil d’administration procèdent à la nomination. L’article 63, alinéa 3, est applicable par analogie.
 
 Section 2 Procédure de nomination des professeurs titulaires
@@ -614,6 +616,7 @@ délais, le recteur et le conseil d’administration, sur proposition du doyen d
 conditionnel pour une période inférieure à la durée du mandat.
 2 Dans ce cas, la commission procède à un nouvel examen après 1 an et propose de confirmer le professeur pour le terme ordinaire de son mandat hospitalo-universitaire ou de
 renoncer définitivement au renouvellement en tenant compte des délais fixés par l’article 71. L’avis de la commission est par la suite soumis au recteur et au conseil d’administration
+
 pour décision.
 
 Chapitre XVII Traitement des membres du corps professoral hospitalo-universitaire
@@ -695,10 +698,17 @@ C 1 30.15
 
 R sur la collaboration hospitalo-universitaire et le statut du corps professoral
 
-Modification : néant
-
 Date d'adoption
-19.01.2011
 
 Entrée en vigueur
+
+19.01.2011
+
 27.01.2011
+
+20.01.2016
+
+27.01.2016
+
+Modification :
+1. n.t. : 3/2a 1°
