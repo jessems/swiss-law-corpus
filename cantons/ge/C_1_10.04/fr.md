@@ -1,17 +1,17 @@
 ---
 jurisdiction: "GE"
 number: "C 1 10.04"
-title: "Règlement d’application de l’article 16 de la loi sur l’instruction publique"
+title: "Règlement d’application de l’article 106 de la loi sur l’instruction publique"
 lang: "fr"
-version: "2015-12-19"
-source: "https://www.lexfind.ch/tolv/174376/fr"
+version: "2016-01-27"
+source: "https://www.lexfind.ch/tolv/174377/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31325"
 format: "pdf"
 ---
 
-Règlement d’application de l’article 16 de la loi
-sur l’instruction publique
-(RIP-16)
+Règlement d’application de l’article 106 de la loi
+sur l’instruction publique(6)
+(RIP-106)
 
 C 1 10.04
 
@@ -138,7 +138,7 @@ Intitulé
 
 C 1 10.04
 
-R d’application de l’article 16 de la loi sur l’instruction publique
+R d’application de l’article 106 de la loi sur l’instruction publique
 
 Date d'adoption
 
@@ -153,12 +153,14 @@ Entrée en vigueur
 03.10.2012
 04.11.2015
 16.12.2015
+20.01.2016
 
 23.09.2010
 01.01.2011
 10.10.2012
 11.11.2015
 19.12.2015
+27.01.2016
 
 Modifications :
 1. n.t. : 11/2, 11/3d
@@ -166,3 +168,4 @@ Modifications :
 3. n.t. : 11/2, 11/3g
 4. n. : 19
 5. a. : 11, 12 (d. : 13-19 >> 11-17)
+6. n.t. : intitulé du règlement
