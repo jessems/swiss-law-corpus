@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 10.50"
 title: "Règlement du centre de formation professionnelle santé-social"
 lang: "fr"
-version: "2015-06-03"
-source: "https://www.lexfind.ch/tolv/171463/fr"
+version: "2016-01-27"
+source: "https://www.lexfind.ch/tolv/171465/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31039"
 format: "pdf"
 ---
@@ -20,15 +20,15 @@ du 9 août 1989
 (Entrée en vigueur : 28 août 1989)
 
 Le CONSEIL D’ÉTAT de la République et canton de Genève,
-vu la loi fédérale sur la formation professionnelle, du 13 décembre 2002 (ci‑après : loi fédérale) et son ordonnance du 19 novembre 2003; (16)
+vu la loi fédérale sur la formation professionnelle, du 13 décembre 2002 (ci‑après : la loi fédérale) et son ordonnance du 19 novembre 2003; (16)
 vu l’accord intercantonal sur la reconnaissance des diplômes de fin d’études, du 18 février 1993; (12)
 vu l’accord intercantonal sur les écoles supérieures spécialisées (AESS), du 27 août 1998; (16)
 vu l’ordonnance de la Croix-Rouge suisse concernant la reconnaissance des diplômes cantonaux sanctionnant des formations de la santé publique en Suisse, du 20 mai 1999; (12)
 vu le règlement de la Croix-Rouge suisse concernant la reconnaissance des titres cantonaux, du 9 décembre 1998; (12)
 vu les prescriptions de la Croix-Rouge suisse pour les formations de hygiénistes dentaires, laborantines et laborantins médicaux, ambulancières et ambulanciers, aides-soignantes et
 aides-soignants; (16)
-vu la loi sur l’instruction publique, du 6 novembre 1940; (12)
-vu la loi sur la formation professionnelle, du 15 juin 2007 (ci-après : loi cantonale sur la formation professionnelle); (18)
+vu la loi sur l’instruction publique, du 17 septembre 2015; (24)
+vu la loi sur la formation professionnelle, du 15 juin 2007 (ci-après : la loi cantonale sur la formation professionnelle); (18)
 vu la loi sur la santé, du 7 avril 2006; (17)
 vu la loi sur la formation continue des adultes, du 18 mai 2000; (16)
 vu l’ordonnance du 6 juin 2002 de la Conférence suisse des directrices et directeurs cantonaux des affaires sanitaires (CDS) sur les assistantes et assistants en soins et santé
@@ -40,9 +40,9 @@ Chapitre I Tâches et structure du centre
 Art. 1 (12) Tâches
 Formations professionnelles supérieures – niveau tertiaire
 
-1 Le centre de formation professionnelle santé-social (ci-après : le centre) dispense en école supérieure au sens de la loi fédérale, la formation scientifique, clinique, technique et
-pratique nécessaire à l’exercice de certaines professions de la santé, ainsi que la formation scientifique psychopédagogique et pratique requise pour l’exercice de la profession
-d’éducatrice ou d’éducateur du jeune enfant. Ces formations comprennent des stages extérieurs à l'école. Elles peuvent, le cas échéant, être accomplies en cours d'emploi. (16)
+1 Le centre de formation professionnelle santé-social (ci-après : centre) dispense en école supérieure au sens de la loi fédérale, la formation scientifique, clinique, technique et pratique
+nécessaire à l’exercice de certaines professions de la santé, ainsi que la formation scientifique psychopédagogique et pratique requise pour l’exercice de la profession d’éducatrice ou
+d’éducateur du jeune enfant. Ces formations comprennent des stages extérieurs à l'école. Elles peuvent, le cas échéant, être accomplies en cours d'emploi.(16)
 Formations professionnelles initiales – niveau secondaire II
 
 2 En outre, le centre dispense dans le domaine santé-social :
@@ -521,8 +521,8 @@ formation professionnelle et continue et en informe le maître d’apprentissage
 des travaux pratiques ou lui proposer des cours d’appui.
 3 Si malgré ces mesures les résultats de l’apprenti restent insuffisants, l’école en informe l’office pour l’orientation, la formation professionnelle et continue.
 Art. 62(1) Certificat de fin d’études professionnelles théoriques
-1 Un certificat de fin d’études professionnelles théoriques au sens de l’article 49, alinéa 1, lettre i, de la loi sur l’instruction publique, du 6 novembre 1940, est décerné aux apprentis qui
-obtiennent une moyenne suffisante de toutes les notes annuelles figurant dans le bulletin scolaire de l’école professionnelle. Ce certificat est signé par le directeur de l’école. (10)
+1 Un certificat de fin d’études professionnelles théoriques au sens de l’article 84, alinéa 2, de la loi sur l’instruction publique, du 17 septembre 2015, est décerné aux apprentis qui
+obtiennent une moyenne suffisante de toutes les notes annuelles figurant dans le bulletin scolaire de l’école professionnelle. Ce certificat est signé par le directeur de l’école. (24)
 2 Cette moyenne est de 4.
 [Art. 63, 64, 65, 66, 67, 68, 69, 70, 71] (12)
 Art. 72(7)
@@ -610,11 +610,13 @@ R du centre de formation professionnelle santé-social
 30.06.2010
 02.11.2011
 27.05.2015
+20.01.2016
 
 11.11.2008
 30.08.2010
 10.11.2011
 03.06.2015
+27.01.2016
 
 Modifications :
 1. n.t. : 26/5e, chap. II du titre II, 30/1, 40/1 (note), 62
@@ -642,7 +644,7 @@ a. : 11/1 (sous-note), 14, 52/d
 16. n. : 10°-11°cons.;
 n.t. : intitulé du règlement, 1°, 3°, 6°, 8°, 9°cons., 1/1-3, 2, 3, 5/2, 7/1, 11/1, titre II, 25/1, 26/3, 26/5e, 27/1, 35/1, 37/1-2, 49/1, titre III, chap. I, 51-56, chap. II, 57-59;
 a. : 18/2 (d. : 18/3-5 >> 18/2-4), 20/3, 26/5g, 49/3
-17. n.t. : 9° cons., 62/3
+17. n.t. : 9°cons., 62/3
 18. n.t. : 8°cons.
 19. n. : 17A;
 n.t. : 15;
@@ -651,3 +653,4 @@ a. : 7/2, 17 (sous-notes), 17/3, 17/4, 17/5
 21. n.t. : 22, 23; a. : 24
 22. a. : 62/3
 23. n.t. : 49, 51/1d
+24. n.t. : 7°cons., 62/1
