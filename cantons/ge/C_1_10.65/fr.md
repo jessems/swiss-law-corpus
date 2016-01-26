@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 10.65"
 title: "Règlement du centre de Lullier"
 lang: "fr"
-version: "2015-12-19"
-source: "https://www.lexfind.ch/tolv/176038/fr"
+version: "2016-01-27"
+source: "https://www.lexfind.ch/tolv/176039/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31472"
 format: "pdf"
 ---
@@ -24,7 +24,7 @@ vu l’ordonnance fédérale relative à la création et la gestion des Hautes �
 vu l’ordonnance fédérale sur la formation professionnelle agricole, du 13 décembre 1993;
 vu la loi sur l’enseignement professionnel supérieur, du 19 mars 1998;
 vu la loi la formation professionnelle, du 15 juin 2007 (ci-après : la loi sur la formation professionnelle) et son règlement d'application, du 17 mars 2008; (5)
-vu les articles 76 et 77 de la loi sur l’instruction publique, du 6 novembre 1940;
+vu la loi sur l’instruction publique, du 17 septembre 2015; (10)
 vu le règlement de l’enseignement secondaire, du 14 octobre 1998 (ci-après : règlement de l’enseignement secondaire), (8)
 arrête :
 
@@ -55,7 +55,7 @@ d’office de la commission.(9)
 Art. 4 Attributions
 1 La commission consultative se réunit aussi souvent que l’exige la marche du centre, mais au moins une fois par année. Elle donne son préavis sur toutes les questions qui lui sont
 soumises par le département, notamment sur l’organisation du centre et l’enseignement.
-2 Elle préavise les nominations des chefs de culture et des maîtres de pratique au sens de l’article 155 de la loi sur l’instruction publique, du 6 novembre 1940.
+2 Elle préavise les nominations des chefs de culture et des maîtres de pratique au sens de l’article 129 de la loi sur l’instruction publique, du 17 septembre 2015. (10)
 3 Cette compétence s’exerce également sur la nomination des chefs de section de l’école d’ingénieurs agronomes HES.
 4 Pour l’école d’ingénieurs agronomes HES, la compétence de préavis du conseil des écoles genevoises de la HES-SO est en outre réservée.
 5 La commission consultative assure la coordination externe des écoles d’horticulture et pour fleuriste de Lullier.
@@ -169,8 +169,8 @@ seront sanctionnées par une note de garde.
 
 Chapitre II Diplôme d’horticulteur complet
 Art. 27 Titre délivré
-1 L’école délivre à l’élève qui a subi avec succès les examens, un diplôme de l’école d’horticulture de Lullier.
 
+1 L’école délivre à l’élève qui a subi avec succès les examens, un diplôme de l’école d’horticulture de Lullier.
 2 L’élève diplômé porte le titre « horticulteur complet qualifié » reconnu par les autorités fédérales comme équivalant à un certificat fédéral de capacité.
 3 Les autorités compétentes délivrent un certificat de maturité professionnelle technico-agricole à l’élève qui a subi avec succès les examens réglementaires.
 Art. 28 Organisation
@@ -248,8 +248,8 @@ Le classement des candidats au diplôme est déterminé par le total général d
 Art. 40 Possibilité de refaire un examen ou l’année
 1 L’élève qui obtient une note inférieure à 4 dans une des disciplines professionnelles a la possibilité de se représenter à cet examen à la session suivante, à la condition que sa
 moyenne générale des 4 années d’études (théorie et pratique combinées) ne soit pas inférieure à la note 4.
-2 L’élève qui obtient une note inférieure à 4 dans plusieurs disciplines professionnelles et à la condition que sa moyenne générale des 4 années d’études (théorie et pratique combinées)
 
+2 L’élève qui obtient une note inférieure à 4 dans plusieurs disciplines professionnelles et à la condition que sa moyenne générale des 4 années d’études (théorie et pratique combinées)
 ne soit pas inférieure à la note 4, a la possibilité :
 a) de recommencer la 4 e année et de se représenter à tous les examens finals prévus pour le diplôme;
 b) de se représenter en candidat libre aux examens finals. Dans ce cas, les examens pour lesquels il a obtenu une note supérieure ou égale à 5 à la session précédente, sont
@@ -300,6 +300,7 @@ Entrée en vigueur
 04.03.2013
 27.05.2015
 16.12.2015
+20.01.2016
 
 15.10.2005
 01.04.2008
@@ -307,6 +308,7 @@ Entrée en vigueur
 04.03.2013
 03.06.2015
 19.12.2015
+27.01.2016
 
 Modifications :
 1. n. : 10°cons., 1/2, 5/2, 28A, 37A;
@@ -322,3 +324,4 @@ n.t. : 13/1
 7. n.t. : rectification selon 7C/1, B 2 05 (24/2, 25, 33/2, 34)
 8. n.t. : 7°cons., 20
 9. n.t. : 3/1
+10. n.t. : 6°cons., 4/2
