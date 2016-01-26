@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 10.74"
 title: "Règlement relatif à la maturité professionnelle"
 lang: "fr"
-version: "2013-03-04"
-source: "https://www.lexfind.ch/tolv/176903/fr"
+version: "2016-01-27"
+source: "https://www.lexfind.ch/tolv/176904/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31551"
 format: "pdf"
 ---
@@ -21,7 +21,7 @@ du 11 janvier 1995
 Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu la loi fédérale sur la formation professionnelle, du 13 décembre 2002, et son ordonnance, du 19 novembre 2003; (6)
 vu l’aide-mémoire VII de la commission fédérale de maturité professionnelle; (6)
-vu la loi sur l’instruction publique, du 6 novembre 1940; (3)
+vu la loi sur l’instruction publique, du 17 septembre 2015; (11)
 vu le règlement de l’enseignement secondaire, du 14 octobre 1998, (3)
 arrête :
 
@@ -338,6 +338,7 @@ n.t. : 1/1, 1/2c, 1/2d, 7/1, 7/3, 8/1, 10A/c, 10A/e, 10A/f, 11, 12/3, 26, 35, 36
 8. n.t. : rectification selon 7C/1, B 2 05 (1/1, 7/1)
 9. n.t. : chap. V, 32; a. :33
 10. n.t. : rectification selon 7C/1, B 2 05 (25/2)
+11. n.t. : 3°cons.
 
 25.10.1995 02.11.1995
 
@@ -351,3 +352,4 @@ n.t. : 1/1, 1/2c, 1/2d, 7/1, 7/3, 8/1, 10A/c, 10A/e, 10A/f, 11, 12/3, 26, 35, 36
 18.05.2010 18.05.2010
 30.06.2010 30.08.2010
 04.03.2013 04.03.2013
+20.01.2016 27.01.2016
