@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 10.76"
 title: "Règlement de la maturité technique"
 lang: "fr"
-version: "2010-05-18"
-source: "https://www.lexfind.ch/tolv/170422/fr"
+version: "2016-01-27"
+source: "https://www.lexfind.ch/tolv/170424/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30941"
 format: "pdf"
 ---
@@ -21,10 +21,9 @@ du 15 novembre 2000
 Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu l’article 5 de la loi fédérale sur les Hautes écoles spécialisées, du 6 octobre 1995;
 vu la loi fédérale sur la formation professionnelle, du 13 décembre 2002; (2)
-vu l’ordonnance sur la maturité professionnelle, du 30 novembre 1998;
-vu l’article 3 de l’ordonnance concernant l’admission aux études des hautes écoles spécialisées et la reconnaissance des diplômes étrangers, du 11 septembre 1996 (ci-après :
-ordonnance);
-vu la loi sur l’instruction publique, du 6 novembre 1940;
+vu l’ordonnance fédérale sur la maturité professionnelle, du 30 novembre 1998;
+vu l’article 3 de l’ordonnance fédérale concernant l’admission aux études des hautes écoles spécialisées et la reconnaissance des diplômes étrangers, du 11 septembre 1996 (ciaprès : l'ordonnance fédérale);
+vu la loi sur l’instruction publique, du 17 septembre 2015; (4)
 vu le règlement de l’enseignement secondaire, du 14 octobre 1998;
 vu le règlement de l’école d’ingénieurs de Genève, du 22 octobre 1997;
 vu le règlement relatif à la maturité professionnelle, du 11 janvier 1995,
@@ -34,21 +33,21 @@ Chapitre I Dispositions générales
 Art. 1 Principe
 Le département de l’instruction publique, de la culture et du sport (3) (ci‑après : département) délivre un certificat de maturité technique aux candidates et aux candidats qui ont suivi
 l’enseignement théorique et pratique dans le cadre de l’école d’enseignement technique de l’école d’ingénieurs de Genève et qui ont réussi les examens conformément aux articles 5 de
-la loi fédérale sur les Hautes écoles spécialisées, du 6 octobre 1995, et 3 de l’ordonnance.
+la loi fédérale sur les Hautes écoles spécialisées, du 6 octobre 1995, et 3 de l’ordonnance fédérale.
 Art. 2 But
 La maturité technique atteste les connaissances et l’aptitude générale du titulaire à accéder à une haute école spécialisée du domaine des sciences de l’ingénieur et de l’architecture au
-sens de l’article premier de l’ordonnance relative à la création et à la gestion des hautes écoles spécialisées, du 11 septembre 1996.
+sens de l’article premier de l’ordonnance fédérale relative à la création et à la gestion des hautes écoles spécialisées, du 11 septembre 1996.
 Art. 3 Titre
 La maturité technique est un titre décerné par le département. Elle est reconnue par la Confédération comme étant équivalente à la maturité professionnelle d’orientation technique.
 Art. 4 Contenu
 1 Le contenu de la maturité technique est comparable à une maturité professionnelle d’orientation technique. Elle inclut le plan d’études fédéral de cette dernière et l’équivalent d’une
-année de pratique professionnelle, conformément à l’article 3, alinéa 2, de l’ordonnance.
+année de pratique professionnelle, conformément à l’article 3, alinéa 2, de l’ordonnance fédérale.
 2 L’école d’enseignement technique dispense un enseignement dans les disciplines suivantes :
 a) de culture générale : français, allemand, anglais, économie-droit, histoire-civisme;
 b) scientifiques : mathématique, physique, chimie;
-c) techniques : définies dans le plan d’étude cadre de l’école d’enseignement technique pour chacune des trois filières d’enseignement : mécanique-électricité, architecture et
-génie civil;
-d) pratiques : définies dans le plan d’étude cadre fédéral pour chacune des trois filières.
+c) techniques : définies dans le plan d’étude cadre de l’école d’enseignement technique pour chacune des 3 filières d’enseignement : mécanique-électricité, architecture et génie
+civil;
+d) pratiques : définies dans le plan d’étude cadre fédéral pour chacune des 3 filières.
 3 D’autres disciplines peuvent être enseignées suivant la filière concernée.
 Art. 5 Stage en entreprise
 1 La pratique professionnelle en entreprise a pour objectif général :
@@ -217,13 +216,16 @@ Entrée en vigueur
 1. n.t. : 6, 7/1-2
 2. n.t. : 2°cons.
 3. n.t. : rectification selon 7C/1, B 2 05 (1, 6/1, 31/i)
+4. n.t. : 5°cons.
 
 18.06.2003
 17.03.2008
 18.05.2010
+20.01.2016
 
 26.06.2003
 01.04.2008
 18.05.2010
+27.01.2016
 
 Modifications :
