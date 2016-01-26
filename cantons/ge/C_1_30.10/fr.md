@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 30.10"
 title: "Règlement sur le rectorat de l'Université de Genève"
 lang: "fr"
-version: "2012-12-05"
-source: "https://www.lexfind.ch/tolv/179442/fr"
+version: "2016-01-27"
+source: "https://www.lexfind.ch/tolv/179443/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31815"
 format: "pdf"
 ---
@@ -30,9 +30,9 @@ Art. 2 Fonction
 2 Les fonctions des vices-rectrices et vices-recteurs sont définies et décrites par un cahier des charges adopté par la rectrice ou le recteur.
 Art. 3 Droit applicable
 1 La nomination fait naître un rapport d’emploi de droit public avec l’université.
-2 Les droits et devoirs des membres du rectorat sont définis par la loi sur l’université et par le présent règlement. En outre, les dispositions des articles 120, 121 et 128 de la loi sur
-l’instruction publique, du 6 novembre 1940, ainsi que les droits et devoirs contenus aux chapitres II à V du titre II de la 2e partie du règlement sur le personnel de l’université sont
-applicables par analogie au rapport d’emploi des membres du rectorat.
+2 Les droits et devoirs des membres du rectorat sont définis par la loi sur l’université et par le présent règlement. En outre, les dispositions des articles 126 et 139 de la loi sur
+l’instruction publique, du 17 septembre 2015, ainsi que les droits et devoirs contenus aux chapitres II à V du titre II de la 2 e partie du règlement sur le personnel de l’université sont
+applicables par analogie au rapport d’emploi des membres du rectorat.(4)
 Art. 4 Procédure
 La procédure de nomination de la rectrice ou du recteur s’ouvre par une inscription publique, sous réserve de l’exception prévue à l’article 32, alinéa 2, lettre b, de la loi sur l’université
 en matière de renouvellement du mandat de la rectrice ou du recteur.
@@ -122,12 +122,15 @@ Entrée en vigueur
 22.07.2009
 01.01.2011
 28.11.2012
+20.01.2016
 
 30.07.2009
 01.01.2011
 05.12.2012
+27.01.2016
 
 Modifications :
 1. n.t. : 17
 2. n.t. : rectification selon 7C/1, B 2 05 (14/1)
 3. n.t. : 7
+4. n.t. : 3/2
