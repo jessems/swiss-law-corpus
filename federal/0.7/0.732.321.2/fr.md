@@ -4,8 +4,8 @@ sr: "0.732.321.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/1371_1371_1371"
 title: "Convention du 26 septembre 1986 sur l'assistance en cas d'accident nucléaire ou de situation d'urgence radiologique"
 lang: "fr"
-version: "2013-06-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1371_1371_1371/20130619/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1371_1371_1371-20130619-fr-pdf-a.pdf"
+version: "2016-01-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1371_1371_1371/20160127/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1371_1371_1371-20160127-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,9 +21,9 @@ Approuvée par l’Assemblée fédérale le 3 mars 19881
 Instrument de ratification déposé par la Suisse le 31 mai 1988
 Entrée en vigueur pour la Suisse le 1er juillet 1988
 
-(Etat le 19
+(Etat le 27
 
-juin 2013)
+janvier 2016)
 
 Les Etats Parties à la présente Convention,
 sachant que des activités nucléaires sont menées dans un certain nombre d’Etats,
@@ -39,6 +39,7 @@ dans ce domaine,
 prenant note des activités de l’Agence internationale de l’énergie atomique concernant l’élaboration de directives sur les arrangements relatifs à l’assistance mutuelle
 d’urgence en cas d’accident nucléaire ou de situation d’urgence radiologique,
 sont convenus de ce qui suit:
+
 Art. 1
 
 Dispositions générales
@@ -58,7 +59,7 @@ RO 1988 1370
 
 0.732.321.2
 
-Energie
+Energie nucléaire
 
 2. Pour faciliter cette coopération, les Etats Parties peuvent conclure des arrangements bilatéraux ou multilatéraux ou, le cas échant, une combinaison des deux, en
 vue de prévenir ou de limiter le plus possible les préjudices corporels et les dommages qui peuvent être causés par un accident nucléaire ou une situation d’urgence radiologique.
@@ -96,8 +97,8 @@ d’urgence radiologique:
 
 2
 
-Assistance en cas d’accident nucléaire
-ou de situation d’urgence radiologique. Conv.
+Assistance en cas d’accident nucléaire ou de situation
+d’urgence radiologique. Conv.
 
 0.732.321.2
 
@@ -165,7 +166,7 @@ Etats Membres et aux organisations internationales pertinentes les informations 
 0.732.321.2
 Art. 5
 
-Energie
+Energie nucléaire
 
 Fonctions de l’Agence
 
@@ -174,7 +175,7 @@ a)
 
 recueillir et diffuser aux Etats Parties et aux Etats Membres des informations
 concernant:
-i) les experts, le matériel et les matériaux qui pourraient être mis à disposition dans les cas d’accidents nucléaires ou de situations d’urgence radiologique;
+i) les experts, le matériel et les matériaux qui pourraient être mis à disposition dans les cas d’accidents nucléaires ou de situations d’urgence radiologique,
 ii) les méthodes, les techniques et les résultats disponibles de travaux de
 recherche relatifs aux interventions lors d’accidents nucléaires ou de situations d’urgence radiologique;
 
@@ -183,14 +184,14 @@ b)
 prêter son concours à un Etat Partie ou à un Etat Membre, sur demande, pour
 l’une quelconque des questions ci-après ou d’autres questions appropriées:
 i) élaboration de plans d’urgence pour les cas d’accidents nucléaires et de
-situations d’urgence radiologique ainsi que de la législation appropriée;
+situations d’urgence radiologique ainsi que de la législation appropriée,
 ii) mise au point de programmes de formation appropriés pour le personnel
 appelé à intervenir dans les cas d’accidents nucléaires et de situations
-d’urgence radiologique;
+d’urgence radiologique,
 iii) transmission des demandes cl assistance et d’informations pertinentes
-en cas d’accident nucléaire ou de situation d’urgence radiologique;
+en cas d’accident nucléaire ou de situation d’urgence radiologique,
 iv) mise au point de programmes, de procédures et de normes appropriés
-de surveillance de la radioactivité;
+de surveillance de la radioactivité,
 v) exécution d’études pour déterminer la possibilité de mettre en place des
 systèmes appropriés de surveillance de la radioactivité;
 
@@ -222,8 +223,8 @@ convenue.
 
 4
 
-Assistance en cas d’accident nucléaire
-ou de situation d’urgence radiologique. Conv.
+Assistance en cas d’accident nucléaire ou de situation
+d’urgence radiologique. Conv.
 
 0.732.321.2
 
@@ -288,7 +289,7 @@ les actes ou omissions dans l’exercice de ses fonctions;
 0.732.321.2
 b)
 
-Energie
+Energie nucléaire
 
 l’exemption d’impôts, de droits ou d’autres taxes, à l’exception de ceux qui
 sont normalement compris dans le prix des marchandises ou acquittés pour
@@ -336,8 +337,8 @@ l’objet d’une notification, ainsi que du matériel et des biens utilisés po
 
 6
 
-Assistance en cas d’accident nucléaire
-ou de situation d’urgence radiologique. Conv.
+Assistance en cas d’accident nucléaire ou de situation
+d’urgence radiologique. Conv.
 
 Art. 10
 
@@ -400,7 +401,7 @@ tout moment par une notification adressée au dépositaire.
 0.732.321.2
 Art. 11
 
-Energie
+Energie nucléaire
 
 Cessation de l’assistance
 
@@ -449,8 +450,8 @@ douze mois, si celle-ci est plus longue.
 
 8
 
-Assistance en cas d’accident nucléaire
-ou de situation d’urgence radiologique. Conv.
+Assistance en cas d’accident nucléaire ou de situation
+d’urgence radiologique. Conv.
 
 0.732.321.2
 
@@ -483,8 +484,7 @@ Art. 15
 
 Application provisoire
 
-Un Etat peut, lors de la signature ou à une date ultérieure précédant l’entrée en vigueur de la présente Convention pour lui, déclarer qu’il appliquera la présente
-Convention à titre provisoire.
+Un Etat peut, lors de la signature ou à une date ultérieure précédant l’entrée en vigueur de la présente Convention pour lui, déclarer qu’il appliquera la présente Convention à titre provisoire.
 Art. 16
 
 Amendements
@@ -501,7 +501,7 @@ New York à la signature de tous les Etats Parties.
 
 0.732.321.2
 
-Energie
+Energie nucléaire
 
 3. Le protocole entre en vigueur trente jours après que trois Etats ont exprimé leur
 consentement à être liés. Pour chaque Etat exprimant son consentement à être lié par
@@ -559,8 +559,8 @@ certifiées aux Etats Parties et à tous les autres Etats.
 
 10
 
-Assistance en cas d’accident nucléaire
-ou de situation d’urgence radiologique. Conv.
+Assistance en cas d’accident nucléaire ou de situation
+d’urgence radiologique. Conv.
 
 0.732.321.2
 
@@ -573,18 +573,18 @@ quatre-vingt-six.
 
 0.732.321.2
 
-Energie
+Energie nucléaire
 
-Champ d’application le 19 juin 20132
+Champ d’application le 27 janvier 20162
 Etats parties
 
 Ratification
 Adhésion (A)
 Déclaration de
 succession (S)
-Signature sans
-réserve de ratification
-(Si)
+Signature
+sans réserve de
+ratification (Si)
 
 Afrique du Sud*
 Albanie
@@ -603,14 +603,15 @@ Bosnie et Herzégovine
 Botswana
 Brésil
 Bulgarie
+Burkina Faso
 Cameroun
 Canada*
 Chili
 Chine*
 Chypre
 Colombie*
-Communauté européenne de
-l’énergie atomique
+Communauté européenne
+de l’énergie atomique
 (CEEA/EURATOM)*
 Corée (Sud)*
 Costa Rica
@@ -620,7 +621,6 @@ Danemark* a
 Egypte*
 El Salvador*
 Emirats arabes unis*
-Espagne*
 
 10 août
 30 avril
@@ -639,6 +639,7 @@ Espagne*
 11 novembre
 4 décembre
 24 février
+7 août
 17 janvier
 12 août
 22 septembre
@@ -663,6 +664,7 @@ Espagne*
 2011 A
 1990
 1988
+2014
 2006
 2002
 2004
@@ -687,6 +689,7 @@ Espagne*
 11 décembre
 4 janvier
 26 mars
+6 septembre
 16 février
 12 septembre
 23 octobre
@@ -711,6 +714,7 @@ Espagne*
 2011
 1991
 1988
+2014
 2006
 2002
 2004
@@ -727,7 +731,6 @@ Espagne*
 17 octobre
 28 juillet
 2 octobre
-13 septembre
 
 2006 A
 1990 A
@@ -738,7 +741,6 @@ Espagne*
 1988
 2005 A
 1987 A
-1989
 
 14 décembre
 9 juillet
@@ -749,7 +751,6 @@ Espagne*
 17 novembre
 27 août
 2 novembre
-14 octobre
 
 2006
 1990
@@ -760,7 +761,6 @@ Espagne*
 1988
 2005
 1987
-1989
 
 2
 
@@ -769,12 +769,12 @@ Espagne*
 Entrée en vigueur
 
 RO 1988 1371, 1989 400, 1990 1625, 1991 2220, 2005 2231, 2007 3597, 2010 1631,
-2013 2311.
+2013 2311, 2016 507.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
-Assistance en cas d’accident nucléaire
-ou de situation d’urgence radiologique. Conv.
+Assistance en cas d’accident nucléaire ou de situation
+d’urgence radiologique. Conv.
 
 0.732.321.2
 
@@ -784,12 +784,13 @@ Ratification
 Adhésion (A)
 Déclaration de
 succession (S)
-Signature sans
-réserve de ratification
-(Si)
+Signature
+sans réserve de
+ratification (Si)
 
 Entrée en vigueur
 
+Espagne*
 Estonie
 Etats-Unis*
 Finlande*
@@ -811,6 +812,7 @@ Jordanie
 Kazakhstan
 Koweït
 Laos
+Lesotho
 Lettonie
 Liban
 Libye
@@ -829,9 +831,8 @@ Monaco*
 Mongolie
 Monténégro
 Mozambique
-Nicaragua*
-Nigéria
 
+13 septembre 1989
 9 mai
 1994 A
 19 septembre 1988
@@ -869,6 +870,7 @@ Nigéria
 2003 A
 10 mai
 2013 A
+17 septembre 2013
 28 décembre 1992 A
 17 avril
 1997
@@ -899,10 +901,8 @@ Nigéria
 2007 S
 30 octobre
 2009 A
-11 novembre 1993 A
-10 août
-1990
 
+14 octobre
 9 juin
 20 octobre
 28 décembre
@@ -924,6 +924,7 @@ Nigéria
 9 avril
 13 juin
 9 juin
+17 octobre
 28 janvier
 18 mai
 28 juillet
@@ -942,9 +943,8 @@ Nigéria
 12 juillet
 3 juin
 29 novembre
-12 décembre
-10 septembre
 
+1989
 1994
 1988
 1990
@@ -966,6 +966,7 @@ Nigéria
 2010
 2003
 2013
+2013
 1993
 1997
 1990
@@ -984,13 +985,11 @@ Nigéria
 1987
 2006
 2009
-1993
-1990
 13
 
 0.732.321.2
 
-Energie
+Energie nucléaire
 
 Etats parties
 
@@ -998,10 +997,12 @@ Ratification
 Adhésion (A)
 Déclaration de
 succession (S)
-Signature sans
-réserve de ratification
-(Si)
+Signature
+sans réserve de
+ratification (Si)
 
+Nicaragua*
+Nigéria
 Norvège*
 Nouvelle-Zélande*
 Oman*
@@ -1042,21 +1043,27 @@ Suisse
 Tadjikistan
 Tanzanie
 Thaïlande*
-Tunisie
-Turquie*
 
+11 novembre
+10 août
 26 septembre
 11 mars
 9 juillet
 
+1993 A
+1990
 1986 Si
 1987 A
 2009 A
 
+12 décembre
+10 septembre
 26 février
 11 avril
 8 août
 
+1993
+1990
 1987
 1987
 2009
@@ -1132,8 +1139,6 @@ Turquie*
 23 septembre
 27 janvier
 21 mars
-24 février
-3 janvier
 
 2010
 2010
@@ -1158,8 +1163,6 @@ Turquie*
 2011 A
 2005 A
 1989
-1989
-1991
 
 10 octobre
 10 octobre
@@ -1184,8 +1187,6 @@ Turquie*
 23 octobre
 26 février
 21 avril
-27 mars
-3 février
 
 2010
 2010
@@ -1210,8 +1211,6 @@ Turquie*
 2011
 2005
 1989
-1989
-1991
 
 14
 
@@ -1219,8 +1218,8 @@ Entrée en vigueur
 
 0.732.321.2
 
-Assistance en cas d’accident nucléaire
-ou de situation d’urgence radiologique. Conv.
+Assistance en cas d’accident nucléaire ou de situation
+d’urgence radiologique. Conv.
 
 Etats parties
 
@@ -1228,42 +1227,48 @@ Ratification
 Adhésion (A)
 Déclaration de
 succession (S)
-Signature sans
-réserve de ratification
-(Si)
+Signature
+sans réserve de
+ratification (Si)
 
+Tunisie
+Turquie*
 Ukraine*
 Uruguay
 Vietnam*
 
+24 février
+3 janvier
 26 janvier
 21 décembre
 29 septembre
 
-*
-
-a
-
 Entrée en vigueur
 
+1989
+1991
 1987
 1989 A
 1987 A
 
+27 mars
+3 février
 26 février
 21 janvier
 30 octobre
 
+1989
+1991
 1987
 1990
 1987
 
-Réserves et déclarations.
+* Réserves et déclarations.
 Les réserves et déclarations ne sont pas publiées au RO. Les textes en anglais peuvent être
 consultés à l’adresse du site Internet de l’Agence internationale de l’énergie atomique
-(AIEA) www.iaea.org/Publications/Documents/Conventions/ ou obtenus à la Direction du
+(AIEA) www.iaea.org/Publications/Documents/Conventions ou obtenus à la Direction du
 droit international public (DDIP), Section des traités internationaux, 3003 Berne.
-La Convention ne s’applique pas aux îles Féroé et au Groenland
+a La Convention ne s’applique pas aux îles Féroé et au Groenland
 
 15
 
@@ -1271,4 +1276,4 @@ La Convention ne s’applique pas aux îles Féroé et au Groenland
 
 16
 
-Energie
+Energie nucléaire
