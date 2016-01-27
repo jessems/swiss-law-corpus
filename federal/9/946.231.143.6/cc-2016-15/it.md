@@ -4,8 +4,8 @@ sr: "946.231.143.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/15"
 title: "Ordinanza dell' 11 novembre 2015 che istituisce provvedimenti nei confronti della Repubblica Islamica dell'Iran"
 lang: "it"
-version: "2016-01-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/15/20160117/it/pdf-a/fedlex-data-admin-ch-eli-cc-2016-15-20160117-it-pdf-a.pdf"
+version: "2016-01-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/15/20160128/it/pdf-a/fedlex-data-admin-ch-eli-cc-2016-15-20160128-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordinanza
 che istituisce provvedimenti nei confronti della
 Repubblica Islamica dell’Iran
-dell’11 novembre 2015 (Stato 17 gennaio 2016)
+dell’11 novembre 2015 (Stato 28 gennaio 2016)
 
 Il Consiglio federale svizzero,
 visto l’articolo 2 della legge del 22 marzo 20021 sugli embarghi (LEmb),
@@ -597,8 +597,8 @@ puro o quarzo;
 b) lampade a catodo cavo all’uranio.
 II.A0.002 Isolatori di Faraday nell’intervallo di lunghezze d’onda
 500 nm–650 nm.
-II.A0.003 Reticoli ottici nell’intervallo di lunghezze d’onda
-500 nm–650 nm.
+II.A0.003 Reticoli ottici nell’intervallo di lunghezze d’onda 500 nm–
+650 nm.
 II.A0.004 Fibre ottiche nell’intervallo di lunghezze d’onda 500 nm–
 650 nm rivestite con strati antiriflesso, nell’intervallo di
 lunghezze d’onda 500 nm–650 nm e con un diametro
@@ -705,9 +705,8 @@ OBDI
 
 II.A0.014 Camere di detonazione aventi la capacità di assorbire
 esplosioni di potenza superiore a 2,5 kg equivalente TNT.
-II.A0.015 «Camere a guanti» (glove boxes) appositamente
-0B006
-progettate per isotopi radioattivi, fonti radioattive o radionuclidi.
+II.A0.015 «Camere a guanti» (glove boxes) appositamente progettate 0B006
+per isotopi radioattivi, fonti radioattive o radionuclidi.
 Nota tecnica: sono definite «camere a guanti» le apparecchiature che proteggono gli utilizzatori da vapori, particelle o radiazioni pericolose provenienti da materiali
 all’interno dell’apparecchiatura manipolati o trattati da una
 persona all’esterno dell’apparecchiatura per mezzo di
@@ -715,24 +714,21 @@ manipolatori o guanti integrati nell’apparecchiatura.
 II.A0.016 Sistemi di monitoraggio di gas tossico progettati per un
 funzionamento continuo e il rilevamento del solfuro di
 idrogeno e relativi rilevatori appositamente progettati.
-
-0A001
-
 II.A0.017 Rilevatori di fughe di elio.
 
 0A001
-
+0B001c
+0A001
 0B001c
 
-0B001c
 A1. Materiali, prodotti chimici, «microrganismi» e «tossine»
 II.A1.001 Solvente di acido fosforico di bis(2-etilesile) (HDEHP o
 D2HPA) (classificato nel repertorio dei prodotti chimici
 come 298-07-7) in qualsiasi quantità, con una purezza
 superiore al 90 %.
 II.A1.002 Fluoro gassoso (classificato nel repertorio dei prodotti
-chimici come 7782- 41-4), con una purezza almeno
-del 95 %.
+chimici come 7782- 41-4), con una purezza almeno del
+95 %.
 II.A1.003 Dispositivi di tenuta e guarnizioni di forma anulare aventi
 un diametro interno uguale o inferiore a 400 mm, costituiti
 da uno dei seguenti materiali:
@@ -770,11 +766,8 @@ personali.
 
 Nota: questa voce non comprende i sistemi di rilevazione
 nucleare definiti in 1A004c.
-II.A1.005 Celle elettrolitiche per la produzione di fluoro, con resa
-in uscita superiore a 100 g/h di fluoro.
-
-1B225
-
+II.A1.005 Celle elettrolitiche per la produzione di fluoro, con resa in 1B225
+uscita superiore a 100 g/h di fluoro.
 Nota: questa voce non comprende le celle elettrolitiche
 definite in 1B225.
 II.A1.006 Catalizzatori, diversi da quelli vietati da 1A225,
@@ -830,9 +823,8 @@ OBDI
 SI VEDA ANCHE VOCE II.A1.1019.a
 
 1C210a
-a) «materiali fibrosi o filamentosi» al carbonio o
-1C210b
-aramidici aventi una delle caratteristiche seguenti:
+a) «materiali fibrosi o filamentosi» al carbonio o aramidi- 1C210b
+ci aventi una delle caratteristiche seguenti:
 1. «modulo specifico» superiore a 10 × 106 m, o
 2. «carico di rottura specifico» superiore a 17 × 104 m;
 b) «materiali fibrosi o filamentosi» di vetro aventi una
@@ -887,14 +879,13 @@ OBDI
 
 Designazione
 
-II.A1.011 Materiali ceramici compositi rinforzati al carburo di
-1C107
-silicio utilizzabili per punte di ogive, veicoli di rientro,
-alette di ogive, utilizzabili nei «missili», diversi da quelli
+II.A1.011 Materiali ceramici compositi rinforzati al carburo di silicio 1C107
+utilizzabili per punte di ogive, veicoli di rientro, alette di
+ogive, utilizzabili nei «missili», diversi da quelli
 specificati in 1C107.
 II.A1.012 Acciai Maraging, diversi da quelli specificati in 1C116 e 1C216
-1C216, aventi carico di rottura uguale o superiore a
-2050 MPa, a 293 K (20 °C).
+1C216, aventi carico di rottura uguale o superiore a 2050
+MPa, a 293 K (20 °C).
 Nota tecnica: l’acciaio sopra richiamato comprende
 l’acciaio Maraging prima o dopo il trattamento termico.
 II.A1.013 Tungsteno, tantalio, carburo di tungsteno, carburo di
@@ -960,10 +951,9 @@ chimica:
 a) contenuto di ferro tra 30 % e 60 %; e
 b) contenuto di cobalto tra 40 % e 60 %.
 II.A1.019 «Materiali fibrosi o filamentosi» o materiali
-preimpregnati, non vietati dall’allegato 1 o
-dall’allegato 2 (n. II.A1.009 o II.A1.010) del presente
-regolamento o non specificati nell’allegato 2 dell’OBDI,
-come segue:
+preimpregnati, non vietati dall’allegato 1 o dall’allegato 2
+(n. II.A1.009 o II.A1.010) del presente regolamento o non
+specificati nell’allegato 2 dell’OBDI, come segue:
 a) «materiali fibrosi o filamentosi» al carbonio;
 Nota: II.A1.019a non comprende i tessuti.
 b) «filati», «fasci di fibre» o «nastri» continui impregnati
@@ -1088,9 +1078,9 @@ di collaudo a vibrazione specificati in a;
 d) strutture di supporto del pezzo da collaudare e unità
 elettroniche progettate per combinare più unità di
 vibrazione in un sistema completo in grado di fornire
-una forza effettiva combinata uguale o superiore a
-50 kN, misurata a ‹tavola vuota›, e utilizzabili nei
-sistemi di collaudo a vibrazione specificati in a.
+una forza effettiva combinata uguale o superiore a 50
+kN, misurata a ‹tavola vuota›, e utilizzabili nei sistemi
+di collaudo a vibrazione specificati in a.
 Nota tecnica: per ‹tavola vuota› si intende una tavola o
 superficie piatta priva di accessori o di attrezzi di
 fissaggio.
@@ -1271,10 +1261,9 @@ riferimento
 nell’allegato 2
 OBDI
 
-2B350d
-II.A2.010 Pompe dotate di tenuta multipla e senza tenuta, diverse
-da quelle specificate in 2B350i, adatte per fluidi corrosivi
-e aventi una portata massima specificata dal costruttore
+II.A2.010 Pompe dotate di tenuta multipla e senza tenuta, diverse da 2B350d
+quelle specificate in 2B350i, adatte per fluidi corrosivi e
+aventi una portata massima specificata dal costruttore
 superiore a 0,6 m3 o pompe a vuoto aventi portata
 massima specificata dal costruttore superiore a 5 m3 (alla
 temperatura standard di 273 K (0 °C) e pressioni di 101
@@ -1432,10 +1421,9 @@ OBDI
 
 Designazione
 
-2B350i
-II.A2.016 Pompe dotate di tenuta multipla e senza tenuta, diverse
-da quelle specificate in 2B350i, adatte per fluidi corrosivi
-e aventi una portata massima specificata dal costruttore
+II.A2.016 Pompe dotate di tenuta multipla e senza tenuta, diverse da 2B350i
+quelle specificate in 2B350i, adatte per fluidi corrosivi e
+aventi una portata massima specificata dal costruttore
 superiore a 0,6 m3 /ora o pompe a vuoto aventi portata
 massima specificata dal costruttore superiore a 5 m3 /ora
 (alla temperatura standard di 273 K (0 °C) e pressioni di
@@ -1484,9 +1472,9 @@ riferimento
 nell’allegato 2
 OBDI
 
-II.A2.017 Macchine a scarica elettrica (EDM) per l’asportazione o 2B001d
-il taglio di metalli, ceramiche o materiali «compositi»,
-come segue, e i relativi elettrodi appositamente progettati.
+II.A2.017 Macchine a scarica elettrica (EDM) per l’asportazione o il 2B001d
+taglio di metalli, ceramiche o materiali «compositi», come
+segue, e i relativi elettrodi appositamente progettati.
 a) Macchine a scarica elettrica con elettrodo in grafite, o a
 tuffo;
 b) Macchine a scarica elettrica con elettrodo a filo.
@@ -1577,8 +1565,8 @@ Nota: questa voce non comprende gli alimentatori definiti
 alle voci 0B001j5 e 3A227.
 3A233
 II.A3.002 Spettrometri di massa, diversi da quelli specificati alle
-voci 3A233 o 0B002g, in grado di misurare ioni di unità
-di massa atomica uguale o superiore a 200 e aventi una
+voci 3A233 o 0B002g, in grado di misurare ioni di unità di
+massa atomica uguale o superiore a 200 e aventi una
 risoluzione migliore di 2 parti su 200, come segue, e loro
 sorgenti di ioni:
 a) spettrometri di massa a plasma ad accoppiamento
@@ -1697,8 +1685,8 @@ comunemente diodi «laser».
 2. Questa voce con comprende i «laser» definiti alle voci
 0B001g5, 0B001h6 e 6A005b.
 3. Questa voce non comprende i diodi «laser» con
-lunghezza d’onda compresa nella gamma
-1200 nm–2000 nm.
+lunghezza d’onda compresa nella gamma 1200 nm–
+2000 nm.
 II.A6.006 «Laser» a semiconduttore accordabili e cortine di «laser» 6A005b
 a semiconduttore accordabili, con lunghezza di onda tra
 9 μm e 17 μm, e pile di allineamenti di «laser» a
@@ -1737,13 +1725,10 @@ b) laser in alessandrite.
 Nota: questa voce non comprende i laser in titanio-zaffiro
 e in alessandrite definiti alle voci 0B001g5, 0B001h6 e
 6A005c1.
-II.A6.008 «Laser» (diversi da quelli a vetro) drogati al neodimio,
-con lunghezza di onda di uscita superiore a 1000 nm ma
-non superiore a 1100 nm ed energia di uscita superiore a
-10 J per impulso.
-
-6A005c2
-
+II.A6.008 «Laser» (diversi da quelli a vetro) drogati al neodimio, con6A005c2
+lunghezza di onda di uscita superiore a 1000 nm ma non
+superiore a 1100 nm ed energia di uscita superiore a 10 J
+per impulso.
 Nota: questa voce non comprende i ‹laser› (diversi da
 quelli a vetro) drogati al neodimio definiti alla voce
 6A005c2b.
@@ -1756,12 +1741,11 @@ stato solido con una frequenza di ricorrenza pari o
 superiore a 1 kHz;
 b) componenti a frequenza di ripetizione;
 c) celle di Pockels.
-II.A6.010 Apparecchi da ripresa resistenti alle radiazioni o loro
-6A203c
-lenti, diversi da quelli di cui alla voce 6A203c,
-appositamente progettati o previsti per resistere ad una
-dose di radiazioni totale superiore a 50 × 103 Gy (silicio)
-[5 × 106 rad (silicio)] senza degradazione funzionale.
+II.A6.010 Apparecchi da ripresa resistenti alle radiazioni o loro lenti, 6A203c
+diversi da quelli di cui alla voce 6A203c, appositamente
+progettati o previsti per resistere ad una dose di radiazioni
+totale superiore a 50 × 103 Gy (silicio) [5 × 106 rad
+(silicio)] senza degradazione funzionale.
 Nota tecnica: il termine Gy (Silicio) si riferisce all’energia
 in Joule per kg assorbita da un campione non schermato di
 silicio esposto a radiazioni ionizzanti.
@@ -1846,8 +1830,8 @@ taglio e la saldatura, poiché questi tipi di laser sono a onda
 continua o pulsati con una larghezza di impulso superiore
 a 200 ns.
 II.A6.015 ‹Sensori di vuoto e pressione›, azionati a energia elettrica 0B001b
-e con un’accuratezza di misurazione del 5 % o meno
-(più accurati).
+e con un’accuratezza di misurazione del 5 % o meno (più
+accurati).
 ‹Sensori di vuoto e pressione› includono i vacuometri
 Pirani, Penning e i manometri capacitivi.
 II.A6.016 Microscopi e relativi apparecchiature e rilevatori, come
@@ -2129,8 +2113,8 @@ menzionati al punto ML 14 dell’allegato 3 OBDI, e relativi programmi informati
 
 6
 
-Apparecchiature per la visione notturna e la registrazione di immagini termiche e amplificatori d’immagine diversi da quelli menzionati dagli allegati 3
-e 5 OBDI.
+Apparecchiature per la visione notturna e la registrazione di immagini termiche e amplificatori d’immagine diversi da quelli menzionati dagli allegati 3 e
+5 OBDI.
 
 7
 
@@ -2193,8 +2177,8 @@ una sostanza chimica, che l’utente porta con sé per autodifesa;
 13.3 oleoresine di Capsicum (OC) (CAS 8023-77-6).
 14
 
-Dispositivi specificamente progettati per la produzione degli articoli di cui
-al presente elenco.
+Dispositivi specificamente progettati per la produzione degli articoli di cui al
+presente elenco.
 
 15
 
@@ -2350,17 +2334,18 @@ Commercio con l’estero
 Allegato 521
 (art. 7 cpv. 1, 10 cpv. 1 e 2, 11 lett. b)
 
-Persone fisiche interessate dalle sanzioni finanziarie e
-dal divieto di ingresso e di transito nonché imprese e
-organizzazioni interessate dalle sanzioni finanziarie
+Persone fisiche interessate dalle sanzioni finanziarie e dal divieto
+di ingresso e di transito nonché imprese e organizzazioni
+interessate dalle sanzioni finanziarie
 
 21
 
 42
 
-Non pubblicato nella RU. È possibile ordinare il contenuto dell’all. presso il settore
-Sanzioni della SECO, Holzikofenweg 36, 3003 Berna oppure consultarlo al seguente
-indirizzo Internet: www.seco.admin.ch > Temi > Politica economica esterna > Sanzioni/Embarghi
+Non pubblicato nella RU (RU 2016 59 383). È possibile ordinare il contenuto dell’all.
+presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna oppure consultarlo
+al seguente indirizzo Internet: www.seco.admin.ch > Temi > Politica economica esterna >
+Sanzioni/Embarghi.
 
 Provvedimenti nei confronti della Repubblica Islamica dell’Iran. O
 
@@ -2369,15 +2354,16 @@ Provvedimenti nei confronti della Repubblica Islamica dell’Iran. O
 Allegato 622
 (art. 7 cpv. 1, 10 cpv. 1 e 3, 11 lett. b)
 
-Persone fisiche interessate dalle sanzioni finanziarie e
-dal divieto di ingresso e di transito nonché imprese e
-organizzazioni interessate dalle sanzioni finanziarie
+Persone fisiche interessate dalle sanzioni finanziarie e dal divieto
+di ingresso e di transito nonché imprese e organizzazioni
+interessate dalle sanzioni finanziarie
 
 22
 
-Non pubblicato nella RU. È possibile ordinare il contenuto dell’all. presso il settore
-Sanzioni della SECO, Holzikofenweg 36, 3003 Berna oppure consultarlo al seguente
-indirizzo Internet: www.seco.admin.ch > Temi > Politica economica esterna > Sanzioni/Embarghi
+Non pubblicato nella RU (RU 2016 59 383). È possibile ordinare il contenuto dell’all.
+presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna oppure consultarlo
+al seguente indirizzo Internet: www.seco.admin.ch > Temi > Politica economica esterna >
+Sanzioni/Embarghi.
 
 43
 
@@ -2396,4 +2382,4 @@ Persone fisiche interessate dalle sanzioni finanziarie
 
 Non pubblicato nella RU. È possibile ordinare il contenuto dell’all. presso il settore
 Sanzioni della SECO, 3003 Berna oppure consultarlo al seguente indirizzo Internet:
-www.seco.admin.ch > Temi > Politica economica esterna > Sanzioni/Embarghi
+www.seco.admin.ch > Temi > Politica economica esterna > Sanzioni/Embarghi.
