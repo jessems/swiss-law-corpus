@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "923.11"
 title: "Loi sur la pêche"
 lang: "fr"
-version: "2010-02-01"
-source: "https://www.lexfind.ch/tolv/47485/fr"
+version: "2016-02-01"
+source: "https://www.lexfind.ch/tolv/47487/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8917"
 format: "pdf"
 ---
@@ -43,7 +43,7 @@ Champ
 d'application
 
 Art. 3 1 La présente loi s'applique aux eaux publiques et privées au sens de
-la loi sur l'utilisation des eaux4).
+la loi du 28 octobre 2015 sur la gestion des eaux4).13)
 2
 
 Les installations de pisciculture et les eaux privées aménagées
@@ -60,7 +60,6 @@ dispositions de la législation fédérale relatives aux espèces, races ou vari
 
 Les installations de pisciculture sont en outre soumises aux dispositions
 relatives aux interventions techniques sur les eaux.
-
 Droit de rang
 supérieur
 
@@ -75,12 +74,10 @@ Définitions
 Art. 5 1 Par pêche, on entend toute activité ayant pour objet la capture, dans
 les cours d'eau et les plans d'eau du Canton, de poissons ou d'écrevisses,
 ainsi que d'organismes leur servant de nourriture.
-2
+2 Par faune aquatique, on entend l'ensemble des espèces animales vivant à
 
-Par faune aquatique, on entend l'ensemble des espèces animales vivant à
 l'état sauvage dans les cours d'eau et les plans d'eau du Canton, y compris
 les eaux frontières.
-
 Autorités
 compétentes
 
@@ -91,13 +88,11 @@ l’exercice de la pêche.
 
 Le Département de l'Environnement et de l'Equipement (ci-après : "le
 Département") exerce la surveillance dans ce domaine.
-
 3
 
 Sous réserve de dispositions particulières de la présente loi, l'Office de
 l'environnement est chargé de l'application du droit fédéral et cantonal
 régissant la pêche et la protection de la faune aquatique.
-
 Délégation de
 tâches
 
@@ -106,11 +101,9 @@ voie de convention, tout ou partie des tâches suivantes :
 a) la surveillance de la pêche;
 b) la gestion piscicole;
 c) la formation des gardes auxiliaires et des pêcheurs.
-2
+2 Pour l'accomplissement de ces tâches, l'Etat peut verser des indemnités aux
 
-Pour l'accomplissement de ces tâches, l'Etat peut verser des indemnités aux
 organisations concernées.
-
 Commission
 de la pêche
 
@@ -125,22 +118,16 @@ et présidée par le chef du Département.
 Ses membres, nommés par le Gouvernement pour la durée d'une
 législature, sont choisis au sein tant des milieux de la pêche que de la
 protection de la nature et du tourisme.
-3
+3 Le Gouvernement définit l'organisation de la commission de la pêche.
+4 La commission de la pêche est notamment consultée par le Gouvernement
 
-Le Gouvernement définit l'organisation de la commission de la pêche.
-
-4
-
-La commission de la pêche est notamment consultée par le Gouvernement
 et le Département :
 a) sur les mesures à prendre pour assurer la conservation durable de la
 faune aquatique et de ses biotopes;
 b) sur les questions liées à l'exercice de la pêche et à la gestion halieutique;
 c) sur les projets législatifs liés à la protection et à la gestion de la faune
 aquatique.
-5
-
-Elle propose en outre les mesures qui lui paraissent nécessaires.
+5 Elle propose en outre les mesures qui lui paraissent nécessaires.
 
 SECTION 2 : Protection de la faune aquatique
 Mesures de
@@ -148,23 +135,19 @@ protection
 
 Art. 9 1 Le Gouvernement peut interdire la pêche de poissons et d'écrevisses
 appartenant à des espèces menacées.
-2
+2 Il en établit la liste.
 
 Périodes de
 protection
 
-Il en établit la liste.
-
 Art. 10 1 Le Gouvernement fixe le début et la fin de chacune des périodes de
 protection prévues par le droit fédéral, de manière à ce qu'elles correspondent
 à la période de reproduction de l'espèce concernée.
-2
+2 Il peut étendre la durée de ces périodes de protection et prescrire de telles
 
-Il peut étendre la durée de ces périodes de protection et prescrire de telles
 périodes pour d'autres espèces.
-3
+3 Il est tenu de le faire lorsque le maintien de l'exploitation à long terme des
 
-Il est tenu de le faire lorsque le maintien de l'exploitation à long terme des
 populations de poissons et d'écrevisses l'exige.
 Zones de
 protection
@@ -190,15 +173,12 @@ des biotopes
 Art. 13 1 L'Etat veille à la préservation des cours d'eau et plans d'eau, des
 rives naturelles et de la végétation servant de frayères aux poissons ou
 d'habitat à leur progéniture.
-2
+2 Il favorise les mesures permettant d'améliorer les conditions de vie de la
 
-Il favorise les mesures permettant d'améliorer les conditions de vie de la
 faune aquatique et de reconstituer localement les biotopes détruits.
-3
+3 Il soutient les efforts des collectivités publiques et des associations allant
 
-Il soutient les efforts des collectivités publiques et des associations allant
 dans ce sens.
-
 Interventions
 techniques
 
@@ -210,12 +190,10 @@ l'environnement.
 L'Office de l'environnement peut exiger que les travaux se déroulent en
 dehors des périodes sensibles du point de vue de la protection de la faune
 aquatique.
-3
+3 Celui qui sollicite une telle autorisation peut être tenu de fournir les données
 
-Celui qui sollicite une telle autorisation peut être tenu de fournir les données
 ou études permettant de déterminer l'impact du projet sur la faune aquatique
 et la pêche.
-
 Activités
 sportives et
 de loisirs
@@ -224,25 +202,20 @@ Art. 15 1 Dans la mesure où la protection et la préservation du milieu naturel
 l'exigent, le Gouvernement peut réglementer la navigation, ainsi que d'autres
 activités nautiques, notamment la baignade et la plongée, dans les cours
 d'eau et plans d'eau.
-2
+2 Il peut notamment soumettre certaines activités à autorisation, les interdire
 
-Il peut notamment soumettre certaines activités à autorisation, les interdire
 ou les restreindre.
-3
+3 En cas d'urgence, notamment lors de pollution ou de sécheresse, l'Office de
 
-En cas d'urgence, notamment lors de pollution ou de sécheresse, l'Office de
 l'environnement peut, dans l'intérêt de la protection du milieu naturel,
 restreindre ou interdire l'accès aux eaux publiques dans des zones
 déterminées.
-
 Circulation
 
 Art. 16 1 Sauf autorisation spéciale délivrée par l'Office de l'environnement, il
 est interdit d'entrer dans un cours d'eau au moyen d'un véhicule automobile
 ou d'un autre engin pouvant perturber le milieu aquatique.
-2
-
-Demeure réservée l'utilisation des passages à gué dûment autorisés.
+2 Demeure réservée l'utilisation des passages à gué dûment autorisés.
 
 4
 
@@ -255,14 +228,13 @@ conforme à la loi
 Art. 17 1 Quiconque porte atteinte de manière illicite à un cours d'eau lors de
 l'exercice d'activités mentionnées aux articles 14 à 16 est tenu de procéder au
 rétablissement de l’état conforme à la loi.
-2
-
 Lorsque le rétablissement conforme est impossible, l’autorité compétente
 ordonne une compensation équitable en nature ou perçoit une contribution
 correspondant à la valeur de remplacement.
-3
+2
 
-L’autorité compétente fait exécuter par substitution et aux frais de l’auteur
+3 L’autorité compétente fait exécuter par substitution et aux frais de l’auteur
+
 les mesures ordonnées qui n’auraient pas été prises dans le délai fixé ou qui
 n’auraient pas été exécutées conformément aux prescriptions.
 SECTION 3 : Gestion piscicole
@@ -292,9 +264,8 @@ Art. 20 1 Chaque année, l'Office de l'environnement examine la nécessité de
 procéder à des empoissonnements. Au besoin, il établit un plan de gestion
 halieutique définissant les mesures à prendre. Ce plan est établi en
 collaboration avec les organisations de pêcheurs.
-2
+2 Les mesures d'empoissonnement sont destinées à renforcer ou à recréer
 
-Les mesures d'empoissonnement sont destinées à renforcer ou à recréer
 des populations de poissons ou d'écrevisses, en particulier celles qui sont
 menacées ou ont disparu. Elles peuvent également contribuer à soutenir
 l'exercice de la pêche.
@@ -313,12 +284,9 @@ l'élevage du poisson.
 
 Les installations doivent produire des poissons d'espèce, d'origine, de
 qualité et d'état de santé conformes aux directives officielles.
+3 L'Office de l'environnement peut procéder à tous les contrôles utiles; il peut
 
-3
-
-L'Office de l'environnement peut procéder à tous les contrôles utiles; il peut
 vérifier également la conformité des installations.
-
 Captures
 particulières
 
@@ -346,24 +314,17 @@ la gestion
 
 Art. 24 1 L'Office de l'environnement conduit des études visant à améliorer la
 gestion de la faune aquatique dans le Canton.
-2
+2 Il coordonne les études entreprises par des organismes publics ou privés.
+3 Dans le cadre des études, il peut faire procéder au marquage des espèces
 
-Il coordonne les études entreprises par des organismes publics ou privés.
-
-3
-
-Dans le cadre des études, il peut faire procéder au marquage des espèces
 immergées.
-
 Association
 des milieux
 intéressés
 
 Art. 25 1 L'Office de l'environnement associe les organisations de pêcheurs à
 la gestion piscicole.
-2
-
-Il peut y associer d'autres milieux intéressés.
+2 Il peut y associer d'autres milieux intéressés.
 
 6
 
@@ -373,33 +334,27 @@ SECTION 4 : Droit de pêche
 1. Principes
 
 Art. 26 1 Le droit de pêche appartient à l'Etat.
-2
+2 L'Etat exerce ce droit par l'octroi de permis et par affermage, dans la mesure
 
-L'Etat exerce ce droit par l'octroi de permis et par affermage, dans la mesure
 où il n'en fait pas usage lui-même. Seuls les étangs peuvent être affermés, à
 l'exclusion des cours d'eau.
-3
+3 Le Gouvernement détermine les eaux ouvertes à la pêche à permis et celles
 
-Le Gouvernement détermine les eaux ouvertes à la pêche à permis et celles
 qui peuvent être affermées.
-4
+4 Les droits de pêche privés sont réservés.
 
 2. Permis de
 pêche
 a) Principes
 
-Les droits de pêche privés sont réservés.
-
 Art. 27 1 L'Office de l'environnement délivre les permis de pêche. Au besoin,
 cette tâche peut être déléguée à d'autres services administratifs ou à des
 tiers.
-2
+2 Le permis de pêche est nominatif et intransmissible; il ne peut être délivré à
 
-Le permis de pêche est nominatif et intransmissible; il ne peut être délivré à
 des personnes âgées de moins de dix ans.
-3
+3 Des permis de pêche collectifs, dont la validité est limitée dans l'espace et
 
-Des permis de pêche collectifs, dont la validité est limitée dans l'espace et
 dans le temps, peuvent être délivrés notamment à des fins éducatives.
 b) Catégories de
 permis
@@ -407,9 +362,8 @@ permis
 Art. 28 1 Le permis de pêche peut être délivré sous la forme :
 a) d'un permis annuel;
 b) d'un permis temporaire.
-2
+2 Le Gouvernement détermine les types de permis temporaires ainsi que les
 
-Le Gouvernement détermine les types de permis temporaires ainsi que les
 conditions de leur octroi. Il fixe les périodes de pêche pour lesquelles de tels
 permis ne peuvent être délivrés.
 c) Emoluments
@@ -418,13 +372,9 @@ Art. 29 1 Dans les limites de la législation sur les émoluments, le
 Gouvernement fixe le tarif des émoluments, notamment ceux dus pour les
 permis de pêche et les étangs affermés. Les émoluments doivent couvrir,
 dans une mesure équitable, les coûts directement liés à gestion de la pêche.
-2
+2 Il peut majorer l'émolument pour les personnes domiciliées hors du Canton.
+3 L'empêchement d'exercer la pêche ne donne pas droit à la restitution de
 
-Il peut majorer l'émolument pour les personnes domiciliées hors du Canton.
-
-3
-
-L'empêchement d'exercer la pêche ne donne pas droit à la restitution de
 l'émolument.
 7
 
@@ -451,14 +401,12 @@ pêche;
 b) a accompli un travail dans le domaine du patrimoine naturel ou s'est
 acquittée d'une contribution de remplacement d'un montant maximal de
 100 francs.
-2
+2 Le Gouvernement règle les modalités d'organisation de la formation et des
 
-Le Gouvernement règle les modalités d'organisation de la formation et des
 travaux en faveur du patrimoine naturel. Il fixe le montant de la contribution de
 remplacement dans les limites de l'alinéa 1, lettre b, et en précise les
 conditions de perception. Il peut dispenser les personnes mineures ainsi que
 les titulaires d'un permis temporaire de l'exigence fixée à l'alinéa 1, lettre b.
-
 f) Refus du
 permis
 
@@ -473,12 +421,10 @@ l'intégrité corporelle d'un agent chargé de la surveillance de la pêche.
 La personne qui n'a pas son domicile dans le Canton peut être tenue
 d'établir, au moyen d'attestations et d'autres documents, qu'elle ne tombe pas
 sous le coup des dispositions mentionnées à l'alinéa 1.
-3
+3 Lorsque le requérant fait l'objet d'une poursuite pénale pour une infraction à
 
-Lorsque le requérant fait l'objet d'une poursuite pénale pour une infraction à
 la législation sur la pêche, la décision relative à l'octroi du permis est différée
 jusqu'au prononcé définitif de l'autorité judiciaire compétente.
-
 g) Retrait du
 permis
 
@@ -496,13 +442,11 @@ Le permis est retiré provisoirement lorsque son titulaire fait l'objet d'une
 poursuite pénale pour une infraction à la législation sur la pêche; si la
 poursuite pénale aboutit à une condamnation, le retrait devient définitif;
 l'alinéa 3 demeure réservé.
-3
+3 Dans les cas de peu de gravité, le retrait du permis peut être remplacé par
 
-Dans les cas de peu de gravité, le retrait du permis peut être remplacé par
 un avertissement.
-4
+4 Les gardes et les gardes auxiliaires peuvent saisir immédiatement le permis
 
-Les gardes et les gardes auxiliaires peuvent saisir immédiatement le permis
 lors de flagrants délits. L'Office de l'environnement statue dans les dix jours
 sur un éventuel retrait provisoire du permis.
 5
@@ -523,9 +467,8 @@ accessoire demeure réservée.
 
 Art. 35 1 L'Office de l'environnement est compétent pour attribuer les contrats
 d'affermage.
-2
+2 Le contrat d'affermage est en général conclu avec la personne offrant la
 
-Le contrat d'affermage est en général conclu avec la personne offrant la
 meilleure garantie d'une pêche exercée avec compétence et dans les règles,
 ainsi que d'une exploitation et d'un entretien appropriés des eaux.
 3
@@ -536,10 +479,7 @@ d'affermage.
 
 Les eaux sont affermées directement ou à la suite d'un appel d'offres.
 L'attribution du contrat d'affermage fait l'objet d'une décision.
-5
-
-Le produit des affermages est affecté à la gestion de la pêche.
-
+5 Le produit des affermages est affecté à la gestion de la pêche.
 6
 
 Le Gouvernement précise par voie d'ordonnance les modalités de
@@ -566,10 +506,8 @@ En cas de vente d'un droit de pêche ou d'opérations équivalant
 économiquement à une vente, ainsi qu'en cas de réalisation forcée, l'Etat
 dispose d'un droit de préemption légal. Le Gouvernement est compétent pour
 décider d'exercer ce droit.
+3 Le Gouvernement précise la procédure d'expropriation et d'exercice du droit
 
-3
-
-Le Gouvernement précise la procédure d'expropriation et d'exercice du droit
 de préemption.
 b) Participation
 aux coûts
@@ -586,18 +524,14 @@ Port du permis
 
 Art. 38 1 Tout pêcheur est tenu de porter sur lui son permis et de le présenter
 sur réquisition des organes chargés de la surveillance de la pêche.
-2
+2 Les détenteurs d'un permis doivent être en mesure de prouver leur identité.
 
 Carnet de
 contrôle
 
-Les détenteurs d'un permis doivent être en mesure de prouver leur identité.
-
 Art. 39 1 Nul ne peut pêcher sans être porteur de son carnet de contrôle
 délivré par l'Office de l'environnement.
-2
-
-Chaque pêcheur est tenu :
+2 Chaque pêcheur est tenu :
 
 a) de remplir son carnet de contrôle conformément aux dispositions de la
 présente loi et de ses dispositions d'exécution;
@@ -636,9 +570,9 @@ contient les prescriptions fondées sur les articles 9 à 12, 39 et 40 ci-dessus
 Restrictions
 quant au lieu
 
-Art. 43 L'Office de l'environnement peut interdire la pêche en des endroits
-déterminés lorsque les circonstances le justifient, notamment lors de pollution
-ou de sécheresse.
+Art. 4313) L'Office de l'environnement peut interdire ou restreindre la pêche
+en des endroits déterminés lorsque les circonstances le justifient, notamment
+lors de pollution ou de sécheresse ou pour des raisons sanitaires.
 
 Droit de
 circulation,
@@ -651,18 +585,14 @@ fonds privés le long des cours d'eau pour y pêcher.
 Ce droit doit s'exercer sans dommage pour les fonds traversés. Il ne
 comporte pas celui de s'introduire dans les constructions ainsi que dans leurs
 dépendances.
-3
-
-Le pêcheur est responsable des dégâts qu'il cause.
-
+3 Le pêcheur est responsable des dégâts qu'il cause.
 4
 
 Les plantations, clôtures et installations de nature à rendre le passage
 impossible ou dangereux doivent être enlevées ou modifiées par le
 propriétaire dans le délai imparti par le Département.
-5
+5 Si le propriétaire ne se conforme pas à la décision prise à son endroit par le
 
-Si le propriétaire ne se conforme pas à la décision prise à son endroit par le
 Département, ce dernier peut en ordonner l'exécution par substitution aux
 frais de l'obligé.
 Commerce du
@@ -699,14 +629,11 @@ b) les espèces et races menacées;
 c) la longueur minimale de capture;
 d) les engins et les modes de pêche;
 e) l'introduction d'espèces dans les eaux.
-2
+2 L'Office de l'environnement peut en tout temps demander la présentation du
 
-L'Office de l'environnement peut en tout temps demander la présentation du
 plan de protection appliqué par le titulaire d'un droit de pêche privé.
+3 Lorsqu'un pêcheur exerce un droit de pêche privé qui lui a été conféré par le
 
-3
-
-Lorsqu'un pêcheur exerce un droit de pêche privé qui lui a été conféré par le
 titulaire, il doit présenter, sur requête, une attestation établie par le titulaire qui
 l'y autorise.
 SECTION 6 : Recherche et encouragement de la pêche
@@ -714,9 +641,7 @@ Fonds de la
 pêche
 
 Art. 49 1 Il est constitué un fonds de la pêche (ci-après : "le fonds").
-2
-
-Le fonds est alimenté par :
+2 Le fonds est alimenté par :
 
 a) le produit des émoluments dus pour le permis de pêche, l'affermage
 d'étangs et les autorisations en matière de pêche;
@@ -727,16 +652,13 @@ d) le produit des amendes;
 e) les subventions fédérales versées pour des projets liés à la pêche et à la
 protection du milieu aquatique;
 f) en cas de nécessité, une allocation de l'Etat fixée dans le cadre du budget.
-3
+3 Le fonds est géré par l'Office de l'environnement.
 
 Utilisation du
 fonds
 
-Le fonds est géré par l'Office de l'environnement.
-
-1
+1 Le fonds est utilisé pour des projets de recherche et
 Art. 50
-Le fonds est utilisé pour des projets de recherche et
 d'encouragement de la pêche, en particulier :
 
 a) les études portant sur la faune aquatique et ses biotopes;
@@ -751,13 +673,8 @@ populations de poissons et d'écrevisses indigènes;
 f) l'allocation d'indemnités à des organisations qui exécutent des mesures
 d'empoissonnement ou des travaux d'entretien agréés par l'Office de
 l'environnement.
-2
-
-Les coûts liés à la gestion de la pêche sont également imputés sur le fonds.
-
-3
-
-Le Département statue sur l'octroi des montants prélevés sur le fonds.
+2 Les coûts liés à la gestion de la pêche sont également imputés sur le fonds.
+3 Le Département statue sur l'octroi des montants prélevés sur le fonds.
 
 SECTION 7 : Surveillance de la pêche
 Organes de
@@ -768,9 +685,8 @@ a) les gardes cantonaux rattachés à l'Office de l'environnement;
 b) les gardes auxiliaires de la pêche;
 c) le personnel administratif de l'Office de l'environnement responsable de la
 gestion de la pêche.
-2
+2 Les agents de la gendarmerie cantonale sont tenus de prêter leur concours
 
-Les agents de la gendarmerie cantonale sont tenus de prêter leur concours
 et de signaler toute infraction. La participation des gardes-frontières à la
 surveillance est régie par la législation fédérale.
 Devoirs et
@@ -779,22 +695,16 @@ compétences
 Art. 52 1 Les personnes désignées à l'article 51, alinéa 1, lettres a et c, cidessus ont qualité d'agents de police judiciaire au sens des dispositions de
 procédure pénale lorsqu'elles agissent dans le cadre de la législation sur la
 pêche.
-2
+2 Les organes chargés de la surveillance de la pêche dénoncent au Ministère
 
-Les organes chargés de la surveillance de la pêche dénoncent au Ministère
 public toutes les infractions à la législation sur la pêche qui parviennent à leur
 connaissance.
-3
+3 Ils prennent les mesures utiles pour établir les faits et prévenir de nouvelles
 
-Ils prennent les mesures utiles pour établir les faits et prévenir de nouvelles
 infractions.
-4
+4 Ils inspectent au besoin les récipients et les véhicules.
+5 Ils saisissent les engins qui ont servi à commettre un acte de pêche illicite.
 
-Ils inspectent au besoin les récipients et les véhicules.
-
-5
-
-Ils saisissent les engins qui ont servi à commettre un acte de pêche illicite.
 Ces derniers ne sont restitués qu'une fois close la procédure pénale ou
 administrative et pour autant que leur confiscation n'ait pas été ordonnée.
 Droit de suite
@@ -807,20 +717,17 @@ limites du droit fédéral ou international.
 
 923.11
 
-2
+2 Ils sont tenus d'aviser le plus rapidement possible les autorités responsables
 
-Ils sont tenus d'aviser le plus rapidement possible les autorités responsables
 du territoire sur lequel ils ont agi.
-
 Gardes
 auxiliaires
 
 Art. 54 1 Des personnes expérimentées en matière de pêche et que
 recommandent à cet effet les organisations de pêcheurs peuvent être
 nommés gardes auxiliaires de la pêche par le Département.
-2
+2 Les gardes auxiliaires de la pêche font la promesse solennelle devant le
 
-Les gardes auxiliaires de la pêche font la promesse solennelle devant le
 chef de Département.
 3
 
@@ -850,16 +757,12 @@ fédérale sur la pêche, les infractions à la présente loi et à ses disposit
 d'exécution sont passibles d'une amende minimale de 100 francs. L'exécution
 d'un travail d'intérêt général à la place de l'amende, conformément aux
 dispositions du Code pénal suisse8), est réservée.
-2
-
-La poursuite des contraventions incombe aux autorités de la justice pénale.
-
+2 La poursuite des contraventions incombe aux autorités de la justice pénale.
 3
 
 Les autorités judiciaires communiquent tout jugement ou ordonnance
 prononcés en matière de pêche à l'Office de l'environnement dans les dix
 jours qui suivent leur entrée en force.
-
 Sanctions
 administratives
 
@@ -890,9 +793,9 @@ Article 52, alinéa 1
 …10)
 Article 58
 …10)
-2
+2 Le
 
-Le décret du 4 décembre 1986 fixant les émoluments de l'administration
+décret du 4 décembre 1986 fixant les émoluments de l'administration
 cantonale11) est modifié comme il suit :
 Article 24, chiffres 7 et 8
 Abrogés.
@@ -922,26 +825,18 @@ communication le 8 avril 2010
 
 RS 923.0
 RS 923.01
-3)
-RSJU 101
-4)
-RSJU 752.41
-5)
-RS 0.923.22
-6)
-RSJU 711
-7)
-RSJU 175.1
-8)
-RS 311
-9)
-RSJU 922.11
-10)
-Texte inséré dans ladite loi
-11)
-RSJU 176.21
-12) er
-1 février 2010
+3) RSJU 101
+4) RSJU 814.20
+5) RS 0.923.22
+6) RSJU 711
+7) RSJU 175.1
+8) RS 311
+9) RSJU 922.11
+10) Texte inséré dans ladite loi
+11) RSJU 176.21
+12) 1er février 2010
+13) Nouvelle teneur selon l'article 114, alinéa 4, de la loi du 28 octobre 2015 sur la gestion des
+eaux (LGEaux), en vigueur depuis le 1er février 2016 (RSJU 814.20)
 2)
 
 16
