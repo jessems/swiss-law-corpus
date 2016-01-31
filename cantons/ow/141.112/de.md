@@ -3,351 +3,205 @@ jurisdiction: "OW"
 number: "141.112"
 title: "Ausführungsbestimmungen über die Anstellungsbefugnisse und das Personaldossier"
 lang: "de"
-version: "2015-05-01"
-source: "https://www.lexfind.ch/tolv/69398/de"
+version: "2016-02-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/141.112/versions/1043/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13575"
-format: "pdf"
+format: "lexwork"
 ---
 
 141.112
-Ausführungsbestimmungen
-über die Anstellungsbefugnisse
-vom 22. Juni 1999 (Stand 1. Mai 2015)
+
+Ausführungsbestimmungen<br>über die Anstellungsbefugnisse und das Personaldossier \*
+
+vom 22.06.1999 (Stand 01.02.2016)
+
 Der Regierungsrat des Kantons Obwalden,
-in Ausführung von Artikel 46 Buchstabe b der Personalverordnung vom
-29. Januar 19981),
+
+in Ausführung von Artikel 46 Buchstabe b der Personalverordnung vom 29. Januar 1998[^1],
+
 beschliesst:
-1. Anstellungsbefugnisse
-Art. 1
 
-Regierungsrat
+# 1. Anstellungsbefugnisse
 
-1
+###### Art. 1 Regierungsrat
 
-Der Regierungsrat stellt an: *
-a.
-die Leiterinnen und Leiter der Ämter;
-b.
-die Departementssekretäre und Departementssekretärinnen (oberes
-Kader);
-c.
-den Landweibel oder die Landweibelin.
-2
+<sup>1</sup> Der Regierungsrat stellt an: \*
 
-Er bestimmt die nebenamtlichen Behördemitglieder, soweit die Gesetzgebung nicht eine andere Instanz als zuständig erklärt. Er begründet ferner die Dienst- oder Auftragsverhältnisse mit Kommissionsmitgliedern
-gemäss Art. 57 Abs. 2 des Staatsverwaltungsgesetzes 2).
-Art. 2 *
+- a. die Leiterinnen und Leiter der Ämter;
+- b. die Departementssekretäre und Departementssekretärinnen (oberes Kader);
+- c. den Landweibel oder die Landweibelin.
 
-Departement
+<sup>2</sup> Er bestimmt die nebenamtlichen Behördemitglieder, soweit die Gesetzgebung nicht eine andere Instanz als zuständig erklärt. Er begründet ferner die Dienst- oder Auftragsverhältnisse mit Kommissionsmitgliedern gemäss Art. 57 Abs. 2 des Staatsverwaltungsgesetzes[^2].
 
-1
+###### Art. 2 \* Departement
 
-Der Departementsvorsteher oder die Departementsvorsteherin stellt an:
-a.
-die Leiterinnen und Leiter von Abteilungen (mittleres Kader);
-b.
-die Leiter und Leiterinnen von Dienststellen bei Fehlen von Abteilungsleitungen;
-c.
-die Angestellten ab Funktionsstufe 6, sofern sie einer Amtsleitung
-oder dem Departementssekretär oder der Departementssekretärin
-direkt unterstellt sind.
-1)
-2)
+<sup>1</sup> Der Departementsvorsteher oder die Departementsvorsteherin stellt an:
 
-GDB 141.11
-GDB 130.1
+- a. die Leiterinnen und Leiter von Abteilungen (mittleres Kader);
+- b. die Leiter und Leiterinnen von Dienststellen bei Fehlen von Abteilungsleitungen;
+- c. die Angestellten ab Funktionsstufe 6, sofern sie einer Amtsleitung oder dem Departementssekretär oder der Departementssekretärin direkt unterstellt sind.
 
-OGS 1999, 86
+###### Art. 3 \* Amt
 
-141.112
-Art. 3 *
+<sup>1</sup> Der Amtsleiter oder die Amtsleiterin und der Departementssekretär oder die Departementssekretärin stellen die übrigen Angestellten in ihrem Unterstellungsbereich an.
 
-Amt
+###### Art. 4 Personalamt
 
-1
+<sup>1</sup> Das Personalamt stellt die Lernenden der kantonalen Verwaltung an. \*
 
-Der Amtsleiter oder die Amtsleiterin und der Departementssekretär oder
-die Departementssekretärin stellen die übrigen Angestellten in ihrem Unterstellungsbereich an.
-Art. 4
-1
+###### Art. 5 Inhalt der Anstellungsbefugnis
 
-Personalamt
+<sup>1</sup> Die Anstellungsbefugnis umfasst im Rahmen des Stellenplans und der im Voranschlag bewilligten Mittel auch die Befugnis zur Umgestaltung und Aufhebung von Stellen gemäss Art. 7 der Personalverordnung[^3].
 
-Das Personalamt stellt die Lernenden der kantonalen Verwaltung an. *
+<sup>2</sup> Die Anstellungsbefugnis umfasst ferner alle personalrechtlichen Entscheide, insbesondere:
 
-Art. 5
+- a. die Entlöhnung;
+- b. die Aufgabenzuweisung (Pflichtenheft);
+- c. die Bewilligung von Nebenbeschäftigungen;
+- d. die Befreiung von der Wohnsitzpflicht;
+- e. die Umgestaltung oder Beendigung des Dienstverhältnisses.
 
-Inhalt der Anstellungsbefugnis
+<sup>3</sup> Soll eine Anstellung durch die für die Anstellung zuständige Stelle gekündigt werden, so ist das Personalamt von Beginn weg beizuziehen. Es begleitet sämtliche Verfahrensschritte.
 
-1
+# 2. Anstellungsverfahren \*
 
-Die Anstellungsbefugnis umfasst im Rahmen des Stellenplans und der
-im Voranschlag bewilligten Mittel auch die Befugnis zur Umgestaltung und
-Aufhebung von Stellen gemäss Art. 7 der Personalverordnung 3).
-2
+###### Art. 5a \* Prüfung der Stellenbesetzung
 
-Die Anstellungsbefugnis umfasst ferner alle personalrechtlichen Entscheide, insbesondere:
-a.
-die Entlöhnung;
-b.
-die Aufgabenzuweisung (Pflichtenheft);
-c.
-die Bewilligung von Nebenbeschäftigungen;
-d.
-die Befreiung von der Wohnsitzpflicht;
-e.
-die Umgestaltung oder Beendigung des Dienstverhältnisses.
-3
+<sup>1</sup> Vor der Wiederbesetzung einer Stelle überprüft die für die Anstellung zuständige Stelle die Notwendigkeit der Wiederbesetzung, teilt das Überprüfungsergebnis dem Personalamt mit und ersucht dieses um Einleitung der Stellenausschreibung bzw. des Wiederbesetzungsverfahrens. Ist das Personalamt die anstellende Behörde, leitet es sein Überprüfungsergebnis, ausser bei der Anstellung der Lernenden, der Departementsvorsteherin oder dem Departementsvorsteher bzw. der Landschreiberin oder dem Landschreiber weiter.
 
-Soll eine Anstellung durch die für die Anstellung zuständige Stelle
-gekündigt werden, so ist das Personalamt von Beginn weg beizuziehen.
-Es begleitet sämtliche Verfahrensschritte.
-2. Verfahren
-Art. 5a *
+<sup>2</sup> Besteht über die Notwendigkeit einer Wiederbesetzung zwischen dem Amt als anstellender Behörde und dem Personalamt keine Einigkeit, entscheidet die Departementsvorsteherin oder der Departementsvorsteher des anstellenden Amts bzw. die Landschreiberin oder der Landschreiber; in den andern Fällen entscheidet der Regierungsrat.
 
-Prüfung der Stellenbesetzung
+###### Art. 6 Stellenausschreibung
 
-1
+<sup>1</sup> Eine Stelle muss nicht ausgeschrieben werden, wenn intern eine überzeugende Bewerbung vorliegt. Eine interne Bewerbung gilt als überzeugend, wenn das für die neue Stelle notwendige Wissen, das allgemeine Verwaltungsfachwissen sowie die persönlichen Voraussetzungen gegeben sind.
 
-Vor der Wiederbesetzung einer Stelle überprüft die für die Anstellung
-zuständige Stelle die Notwendigkeit der Wiederbesetzung, teilt das Überprüfungsergebnis dem Personalamt mit und ersucht dieses um Einleitung
-der Stellenausschreibung bzw. des Wiederbesetzungsverfahrens. Ist das
-Personalamt die anstellende Behörde, leitet es sein Überprüfungsergebnis, ausser bei der Anstellung der Lernenden, der Departementsvorsteherin oder dem Departementsvorsteher bzw. der Landschreiberin oder dem
-Landschreiber weiter.
-3)
+<sup>2</sup> Über den Verzicht auf eine Ausschreibung entscheidet nach Rücksprache mit dem Personalamt die für die Anstellung zuständige Stelle.
 
-2
+###### Art. 7 Stellenbesetzung
 
-GDB 141.11
+<sup>1</sup> Das Personalamt verarbeitet die eingehenden Bewerbungen, stellt die notwendigen Unterlagen zuhanden der zuständigen Vorgesetzten zusammen und informiert die Bewerberinnen und Bewerber über den Stand der Abklärungen. Es veranlasst notwendige Abklärungen.
 
-141.112
-2
+<sup>2</sup> Die Arbeitsverträge werden ausschliesslich durch das Personalamt erstellt und es besorgt dazu die Eintrittsadministration. \*
 
-Besteht über die Notwendigkeit einer Wiederbesetzung zwischen dem
-Amt als anstellender Behörde und dem Personalamt keine Einigkeit, entscheidet die Departementsvorsteherin oder der Departementsvorsteher
-des anstellenden Amts bzw. die Landschreiberin oder der Landschreiber;
-in den andern Fällen entscheidet der Regierungsrat.
-Art. 6
+<sup>3</sup> Die Arbeitsverträge werden von der für die Anstellung zuständigen Stelle und der betroffenen Person unterzeichnet. \*
 
-Stellenausschreibung
+<sup>4</sup> Die anstellende Stelle informiert in Absprache mit dem Personalamt verwaltungsintern und in Absprache mit der Staatskanzlei die Öffentlichkeit. \*
 
-1
+<sup>5</sup> Die Einführung und Begleitung neuer Angestellter am Arbeitsplatz erfolgt durch die Vorgesetzten. Das Personalamt sorgt für die allgemeine Information über Rechte und Pflichten der Angestellten und die Leistungen des Arbeitgebers. \*
 
-Eine Stelle muss nicht ausgeschrieben werden, wenn intern eine überzeugende Bewerbung vorliegt. Eine interne Bewerbung gilt als überzeugend, wenn das für die neue Stelle notwendige Wissen, das allgemeine
-Verwaltungsfachwissen sowie die persönlichen Voraussetzungen gegeben sind.
-2
+# 2a. Personaldossier \*
 
-Über den Verzicht auf eine Ausschreibung entscheidet nach Rücksprache mit dem Personalamt die für die Anstellung zuständige Stelle.
-Art. 7
+###### Art. 7a \* Führung des Personaldossiers
 
-Stellenbesetzung
+<sup>1</sup> Als Personalakten oder Personaldaten gelten alle Dokumente zu einem bestimmten Arbeitsverhältnis, die vom Arbeitgeber im Personaldossier in elektronischer Form oder in Papierform aufbewahrt werden.
 
-1
+<sup>2</sup> Die Personaldossiers der Mitarbeitenden können in Haupt- und Nebendossier unterteilt werden.
 
-Das Personalamt verarbeitet die eingehenden Bewerbungen, stellt die
-notwendigen Unterlagen zuhanden der zuständigen Vorgesetzten zusammen und informiert die Bewerberinnen und Bewerber über den Stand der
-Abklärungen. Es veranlasst notwendige Abklärungen.
-2
+<sup>3</sup> Das Personalamt führt während der Dauer des Arbeitsverhältnisses für alle Mitarbeitenden ein einheitlich strukturiertes Personaldossier (Hauptdossier), welches laufend nachzuführen ist. Die Führung hat nach allgemein anerkannten Regeln zu erfolgen.
 
-Die Arbeitsverträge werden ausschliesslich durch das Personalamt erstellt und es besorgt dazu die Eintrittsadministration. *
-3
+<sup>4</sup> Die Lohnadministration kann ein Nebendossier mit den Daten betreffend Lohnerfassung und -auszahlung führen.
 
-Die Arbeitsverträge werden von der für die Anstellung zuständigen Stelle
-und der betroffenen Person unterzeichnet. *
-4
+<sup>5</sup> Die direkten Vorgesetzten können pro Mitarbeitenden ein Nebendossier mit folgendem Inhalt führen:
 
-Die anstellende Stelle informiert in Absprache mit dem Personalamt verwaltungsintern und in Absprache mit der Staatskanzlei die Öffentlichkeit. *
-5
+- a. Kopien der Mitarbeiterbeurteilungen;
+- b. Kopie des Anstellungsvertrags und der Stellenbeschreibung;
+- c. Tabellen zur Arbeitszeit- und Abwesenheitskontrolle;
+- d. Akten über Aus- und Weiterbildungen.
 
-Die Einführung und Begleitung neuer Angestellter am Arbeitsplatz erfolgt
-durch die Vorgesetzten. Das Personalamt sorgt für die allgemeine Information über Rechte und Pflichten der Angestellten und die Leistungen
-des Arbeitgebers. *
-3. Übergangs- und Schlussbestimmungen
-Art. 8
+###### Art. 7b \* Inhalt des Personaldossiers
 
-Übergangsrecht
+<sup>1</sup> Das Personaldossier darf nur Daten enthalten, die für die Durchführung des Arbeitsverhältnisses erforderlich sind. Haupt- und Nebendossier sind periodisch – in der Regel jedes zweite Jahr – dahingehend zu überprüfen.
 
-1
+<sup>2</sup> Das Führen von Personalakten ausserhalb von Haupt- und Nebendossier ist untersagt. Ausgenommen davon sind Notizen, die ausschliesslich zum eigenen Gebrauch, als persönliche Arbeitshilfe oder Gedächtnisstütze bestimmt sind.
 
-Diese Ausführungsbestimmungen finden mit ihrem Inkrafttreten
-grundsätzlich auf alle laufenden personalrechtlichen Verfahren Anwendung, ausgenommen auf hängige Beschwerdeverfahren.
-3
+###### Art. 7c \* Auskunfts- und Einsichtsrecht
 
-141.112
-Art. 9
-1
+<sup>1</sup> Mitarbeitende haben das Recht auf Auskunft über den Inhalt ihres Personaldossiers. Wird ein Auskunftsgesuch gestellt, so darf die Auskunft nur ausnahmsweise beschränkt, verweigert oder aufgeschoben werden, wenn überwiegend private oder öffentliche Interessen entgegenstehen.
 
-Änderungen bisherigen Rechts
+<sup>2</sup> Vorgesetzte erhalten auf Anfrage Einsicht in die Personaldossiers (Hauptdossier) ihrer Mitarbeitenden.
 
-... 4)
+###### Art. 7d \* Aufbewahrung des Personaldossiers
 
-Art. 10
+<sup>1</sup> Personalakten sind vor dem Zugriff, der Einsichtnahme und vor Veränderung durch unbefugte Personen zu schützen.
 
-Aufhebung bisherigen Rechts
+<sup>2</sup> Bei Beendigung des Arbeitsverhältnisses werden die Haupt- und Nebendossiers während zehn Jahren durch das Personalamt aufbewahrt. Nach Ablauf der Aufbewahrungsfrist werden die Personaldossiers dem Staatsarchiv angeboten. Der Datenschutz und die Datensicherheit sind zu gewährleisten.
 
-1
+# 3. Übergangs- und Schlussbestimmungen
 
-Mit dem Inkrafttreten dieser Ausführungsbestimmungen werden die Ausführungsbestimmungen über das Personalwesen vom 28. Januar 1992 5)
-aufgehoben.
-Art. 11
-1
+###### Art. 8 Übergangsrecht
 
-Inkrafttreten
+<sup>1</sup> Diese Ausführungsbestimmungen finden mit ihrem Inkrafttreten grundsätzlich auf alle laufenden personalrechtlichen Verfahren Anwendung, ausgenommen auf hängige Beschwerdeverfahren.
 
-Diese Ausführungsbestimmungen treten auf den 1. Juli 1999 in Kraft.
+###### Art. 9 Änderungen bisherigen Rechts
 
-Informationen zum Erlass
+<sup>1</sup> ... [^4]
+
+###### Art. 10 Aufhebung bisherigen Rechts
+
+<sup>1</sup> Mit dem Inkrafttreten dieser Ausführungsbestimmungen werden die Ausführungsbestimmungen über das Personalwesen vom 28. Januar 1992[^5] aufgehoben.
+
+###### Art. 11 Inkrafttreten
+
+<sup>1</sup> Diese Ausführungsbestimmungen treten auf den 1. Juli 1999 in Kraft.
+
+**Informationen zum Erlass**
+
 Ursprüngliche Fundstelle: OGS 1999, 86
+
 geändert durch
-- Nachtrag vom 4. Dezember 2012, in Kraft seit 1. Januar 2013 (OGS
-2012, 74),
-- Nachtrag vom 17. März 2015, in Kraft seit 1. Mai 2015 (OGS 2015, 16)
 
-4)
-
-5)
-
-4
-
-Die Änderungen bisherigen Rechts sind in den entsprechenden Erlassen nachgeführt und können unter OGS 1999, 86 konsultiert werden
-OGS 1993, 1
-
-141.112
-
-Änderungstabelle - Nach Beschluss
-Beschluss
-
-Inkrafttreten
-
-Element
-
-Änderung
-
-Fundstelle
-
-22.06.1999
-04.12.2012
-04.12.2012
-04.12.2012
-04.12.2012
-04.12.2012
-04.12.2012
-04.12.2012
-17.03.2015
-17.03.2015
-
-01.07.1999
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.05.2015
-01.05.2015
-
-Erlass
-Art. 1 Abs. 1
-Art. 2
-Art. 3
-Art. 7 Abs. 2
-Art. 7 Abs. 3
-Art. 7 Abs. 4
-Art. 7 Abs. 5
-Art. 4 Abs. 1
-Art. 5a
-
-Erstfassung
-geändert
-totalrevidiert
-totalrevidiert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-eingefügt
+- Nachtrag vom 4. Dezember 2012, in Kraft seit 1. Januar 2013 (OGS 2012, 74),
+- Nachtrag vom 17. März 2015, in Kraft seit 1. Mai 2015 (OGS 2015, 16),
+- Nachtrag vom 19. Januar 2016, in Kraft seit 1. Februar 2016 (OGS 2016, 3)
 
 OGS 1999, 86
-OGS 2012, 74
-OGS 2012, 74
-OGS 2012, 74
-OGS 2012, 74
-OGS 2012, 74
-OGS 2012, 74
-OGS 2012, 74
-OGS 2015, 16
-OGS 2015, 16
 
-5
+# Änderungstabelle - Nach Beschluss
 
-141.112
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 22.06.1999 | 01.07.1999 | Erlass | Erstfassung | OGS 1999, 86 |
+| 04.12.2012 | 01.01.2013 | Art. 1 Abs. 1 | geändert | OGS 2012, 74 |
+| 04.12.2012 | 01.01.2013 | Art. 2 | totalrevidiert | OGS 2012, 74 |
+| 04.12.2012 | 01.01.2013 | Art. 3 | totalrevidiert | OGS 2012, 74 |
+| 04.12.2012 | 01.01.2013 | Art. 7 Abs. 2 | geändert | OGS 2012, 74 |
+| 04.12.2012 | 01.01.2013 | Art. 7 Abs. 3 | geändert | OGS 2012, 74 |
+| 04.12.2012 | 01.01.2013 | Art. 7 Abs. 4 | geändert | OGS 2012, 74 |
+| 04.12.2012 | 01.01.2013 | Art. 7 Abs. 5 | eingefügt | OGS 2012, 74 |
+| 17.03.2015 | 01.05.2015 | Art. 4 Abs. 1 | geändert | OGS 2015, 16 |
+| 17.03.2015 | 01.05.2015 | Art. 5a | eingefügt | OGS 2015, 16 |
+| 19.01.2016 | 01.02.2016 | Erlasstitel | geändert | OGS 2016. 3 |
+| 19.01.2016 | 01.02.2016 | Titel 2. | geändert | OGS 2016. 3 |
+| 19.01.2016 | 01.02.2016 | Titel 2a. | eingefügt | OGS 2016. 3 |
+| 19.01.2016 | 01.02.2016 | Art. 7a | eingefügt | OGS 2016. 3 |
+| 19.01.2016 | 01.02.2016 | Art. 7b | eingefügt | OGS 2016. 3 |
+| 19.01.2016 | 01.02.2016 | Art. 7c | eingefügt | OGS 2016. 3 |
+| 19.01.2016 | 01.02.2016 | Art. 7d | eingefügt | OGS 2016. 3 |
 
-Änderungstabelle - Nach Artikel
-Element
+# Änderungstabelle - Nach Artikel
 
-Beschluss
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 22.06.1999 | 01.07.1999 | Erstfassung | OGS 1999, 86 |
+| Erlasstitel | 19.01.2016 | 01.02.2016 | geändert | OGS 2016. 3 |
+| Art. 1 Abs. 1 | 04.12.2012 | 01.01.2013 | geändert | OGS 2012, 74 |
+| Art. 2 | 04.12.2012 | 01.01.2013 | totalrevidiert | OGS 2012, 74 |
+| Art. 3 | 04.12.2012 | 01.01.2013 | totalrevidiert | OGS 2012, 74 |
+| Art. 4 Abs. 1 | 17.03.2015 | 01.05.2015 | geändert | OGS 2015, 16 |
+| Titel 2. | 19.01.2016 | 01.02.2016 | geändert | OGS 2016. 3 |
+| Art. 5a | 17.03.2015 | 01.05.2015 | eingefügt | OGS 2015, 16 |
+| Art. 7 Abs. 2 | 04.12.2012 | 01.01.2013 | geändert | OGS 2012, 74 |
+| Art. 7 Abs. 3 | 04.12.2012 | 01.01.2013 | geändert | OGS 2012, 74 |
+| Art. 7 Abs. 4 | 04.12.2012 | 01.01.2013 | geändert | OGS 2012, 74 |
+| Art. 7 Abs. 5 | 04.12.2012 | 01.01.2013 | eingefügt | OGS 2012, 74 |
+| Titel 2a. | 19.01.2016 | 01.02.2016 | eingefügt | OGS 2016. 3 |
+| Art. 7a | 19.01.2016 | 01.02.2016 | eingefügt | OGS 2016. 3 |
+| Art. 7b | 19.01.2016 | 01.02.2016 | eingefügt | OGS 2016. 3 |
+| Art. 7c | 19.01.2016 | 01.02.2016 | eingefügt | OGS 2016. 3 |
+| Art. 7d | 19.01.2016 | 01.02.2016 | eingefügt | OGS 2016. 3 |
 
-Inkrafttreten
-
-Änderung
-
-Fundstelle
-
-Erlass
-Art. 1 Abs. 1
-Art. 2
-Art. 3
-Art. 4 Abs. 1
-Art. 5a
-Art. 7 Abs. 2
-Art. 7 Abs. 3
-Art. 7 Abs. 4
-Art. 7 Abs. 5
-
-22.06.1999
-04.12.2012
-04.12.2012
-04.12.2012
-17.03.2015
-17.03.2015
-04.12.2012
-04.12.2012
-04.12.2012
-04.12.2012
-
-01.07.1999
-01.01.2013
-01.01.2013
-01.01.2013
-01.05.2015
-01.05.2015
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-
-Erstfassung
-geändert
-totalrevidiert
-totalrevidiert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-eingefügt
-
-OGS 1999, 86
-OGS 2012, 74
-OGS 2012, 74
-OGS 2012, 74
-OGS 2015, 16
-OGS 2015, 16
-OGS 2012, 74
-OGS 2012, 74
-OGS 2012, 74
-OGS 2012, 74
-
-6
+[^1]: GDB 141.11
+[^2]: GDB 130.1
+[^3]: GDB 141.11
+[^4]: Die Änderungen bisherigen Rechts sind in den entsprechenden Erlassen nachgeführt und können unter OGS 1999, 86 konsultiert werden
+[^5]: OGS 1993, 1
