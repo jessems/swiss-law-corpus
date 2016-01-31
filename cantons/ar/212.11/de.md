@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "212.11"
 title: "Verordnung über das Zivilstandswesen"
 lang: "de"
-version: "2013-01-01"
-source: "https://ar.clex.ch/api/de/texts_of_law/212.11/versions/798/show_as_json"
+version: "2016-02-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/212.11/versions/978/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2280"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über das Zivilstandswesen
 
-vom 20.05.2003 (Stand 01.01.2013)
+vom 20.05.2003 (Stand 01.02.2016)
 
 Der Regierungsrat des Kantons Appenzell A.Rh.,
 
@@ -25,21 +25,17 @@ verordnet:
 
 ###### Art. 1 Aufsichtsbehörde
 
-<sup>1</sup> Das Departement Inneres und Kultur ist Aufsichtsbehörde im Zivilstandswesen[^5].
+<sup>1</sup> Das Departement Inneres und Sicherheit ist Aufsichtsbehörde im Zivilstandswesen[^5].
 
 <sup>2</sup> Es ist zuständig für Aufsichts- und Disziplinarmassnahmen gemäss den bundesrechtlichen Bestimmungen sowie für den Erlass von Bussenverfügungen wegen Missachtung der Meldepflichten. \*
 
 ###### Art. 2 \* Fachstelle Bürgerrecht und Zivilstand
 
-<sup>1</sup> Die Fachstelle Bürgerrecht und Zivilstand untersteht dem Departement Inneres und Kultur.
+<sup>1</sup> Die Fachstelle Bürgerrecht und Zivilstand untersteht dem Departement Inneres und Sicherheit.
 
 <sup>2</sup> Die Fachstelle nimmt alle Befugnisse wahr, die nicht durch Bundesrecht, kantonales Recht oder durch Vereinbarungen mit anderen Kantonen einer anderen Behörde übertragen sind.
 
-###### Art. 2a \* Sonderzivilstandsamt
-
-<sup>1</sup> Der Kanton führt für die Beurkundung der Einbürgerung, der Entlassung aus dem Bürgerrecht sowie der Änderung im Bürgerrecht aufgrund einer Bürgerrechtsfeststellung ein Sonderzivilstandsamt. Dieses ist der Fachstelle Bürgerrecht und Zivilstand angegliedert. \*
-
-<sup>2–3</sup> … \*
+###### Art. 2a \* …
 
 ###### Art. 3 Zivilstandsämter
 
@@ -92,13 +88,13 @@ verordnet:
 
 ###### Art. 8a \* Beurkundungen betreffend den Personenstand
 
-<sup>1</sup> Ausländische Entscheidungen und Urkunden werden vom zuständigen Zivilstandsamt des Heimatortes der betroffenen Person beurkundet[^9].
+<sup>1</sup> Ausländische Entscheidungen und Urkunden sowie Einbürgerungen, Bürgerrechtsentlassungen und -feststellungen werden vom zuständigen Zivilstandsamt beurkundet[^9] \*
 
 <sup>2</sup> Urteile der kantonalen Gerichte werden vom zuständigen Zivilstandsamt am Sitz des Gerichtes beurkundet[^10].
 
 <sup>3</sup> Namensänderungen, Adoptionen, die Anordung einer Vormundschaft und ihre Aufhebung sowie die testamentarische Anerkennung eines Kindes[^11] werden vom zuständigen Zivilstandsamt des Wohnsitzes der betroffenen Person beurkundet. \*
 
-<sup>4</sup> Die Gerichte und Verwaltungsbehörden richten ihre Mitteilungen über die Entscheide an das für die Beurkundung zuständige Zivilstandsamt gemäss den Absätzen 1 bis 3. Vorbehalten bleiben Änderungen hinsichtlich der Mitteilungsempfänger, wenn für die Zuständigkeit der Beurkundung das Sonderzivilstandsamt bestimmt wird.
+<sup>4</sup> Die Gerichte und Verwaltungsbehörden richten ihre Mitteilungen über die Entscheide an das für die Beurkundung zuständige Zivilstandsamt gemäss den Absätzen 1 bis 3. \*
 
 ###### Art. 9 \* …
 
@@ -114,21 +110,21 @@ verordnet:
 
 <sup>2</sup> Mit der Erstattung der Anzeige sind die ärztliche Todesbescheinigung sowie die für die Beurkundung des Todes erforderlichen Dokumente zu übergeben.
 
-<sup>3</sup> Die Dienststelle der Wohnsitzgemeinde, welche die Anzeige entgegennimmt, hat den Todesfall unverzüglich dem zuständigen Zivilstandsamtschriftlich mitzuteilen[^13]. Die Dokumente gemäss Abs. 2 sind beizulegen.
+<sup>3</sup> Die Dienststelle der Wohnsitzgemeinde, welche die Anzeige entgegennimmt, hat den Todesfall unverzüglich dem zuständigen Zivilstandsamt schriftlich mitzuteilen[^13]. Die Dokumente gemäss Abs. 2 sind beizulegen.
 
 ###### Art. 11 Bestattungswesen
 
 <sup>1</sup> Die Zivilstandsämter haben jede Anzeige eines Todesfalls oder Leichenfundes zuhanden der für die Bestattung oder die Ausstellung eines Leichenpasses zuständigen Behörde zu bescheinigen.
 
-<sup>2</sup> Das Departement Gesundheit erteilt die Bewilligung zur Bestattung oder zur Ausstellung eines Leichenpasses, wenn die Anzeige des Todes oder des Leichenfundes an das Zivilstandsamt noch nicht erfolgt ist[^14].
+<sup>2</sup> Das Departement Gesundheit und Soziales erteilt die Bewilligung zur Bestattung oder zur Ausstellung eines Leichenpasses, wenn die Anzeige des Todes oder des Leichenfundes an das Zivilstandsamt noch nicht erfolgt ist[^14].
 
 <sup>3</sup> Die Zuständigkeit zur Ausstellung von Leichenpässen richtet sich nach der Verordnung zur Bundesgesetzgebung über die Ausstellung von Ausweisen für Schweizer Staatsangehörige[^15].
 
 ###### Art. 12 Findelkind
 
-<sup>1</sup> Wer ein Kind unbekannter Abstammung findet, hat sofort das Gemeindepräsidium des Auffindungsortes zu benachrichtigen[^16]. Es veranlasst umgehend die polizeilichen Ermittlungen und orientiert das Departement Inneres und Kultur.
+<sup>1</sup> Wer ein Kind unbekannter Abstammung findet, hat sofort das Gemeindepräsidium des Auffindungsortes zu benachrichtigen[^16]. Es veranlasst umgehend die polizeilichen Ermittlungen und orientiert das Departement Inneres und Sicherheit.
 
-<sup>2</sup> Fehlen Anhaltspunkte über die Abstammung des Kindes, so überweist das Departement Inneres und Kultur die Akten an die Kindes- und Erwachsenenschutzbehörde, welche dem Kind einen Familien- und Vornamen gibt, eine Vormundschaft anordnet und dem Zivilstandsamt schriftliche Anzeige erstattet. \*
+<sup>2</sup> Fehlen Anhaltspunkte über die Abstammung des Kindes, so überweist das Departement Inneres und Sicherheit die Akten an die Kindes- und Erwachsenenschutzbehörde, welche dem Kind einen Familien- und Vornamen gibt, eine Vormundschaft anordnet und dem Zivilstandsamt schriftliche Anzeige erstattet. \*
 
 # (3.) III. Schluss- und Übergangsbestimmungen
 
@@ -138,9 +134,9 @@ verordnet:
 
 ###### Art. 14 Rechtsmittel
 
-<sup>1</sup> Gegen Verfügungen der Zivilstandsämter sowie der Fachstelle kann innert 20 Tagen beim Departement Inneres und Kultur Rekurs erhoben werden. \*
+<sup>1</sup> Gegen Verfügungen der Zivilstandsämter sowie der Fachstelle kann innert 20 Tagen beim Departement Inneres und Sicherheit Rekurs erhoben werden. \*
 
-<sup>2</sup> Verfügungen und Rekursentscheide des Departements Inneres und Kultur können innert 30 Tagen beim Verwaltungsgericht angefochten werden.
+<sup>2</sup> Verfügungen und Rekursentscheide des Departements Inneres und Sicherheit können innert 30 Tagen beim Obergericht angefochten werden.
 
 ###### Art. 14a \* …
 
@@ -195,6 +191,9 @@ Lf. Nr. / Abl. 836
 | 18.09.2012 | 01.01.2013 | Art. 7b | eingefügt | 1229 / 2012, S. 1093 |
 | 11.12.2012 | 01.01.2013 | Art. 8a Abs. 3 | geändert | 1241 / 2012, S. 1504 |
 | 11.12.2012 | 01.01.2013 | Art. 12 Abs. 2 | geändert | 1241 / 2012, S. 1504 |
+| 26.01.2016 | 01.02.2016 | Art. 2a | aufgehoben | 1301 / 2016, S. 132 |
+| 26.01.2016 | 01.02.2016 | Art. 8a Abs. 1 | geändert | 1301 / 2016, S. 132 |
+| 26.01.2016 | 01.02.2016 | Art. 8a Abs. 4 | geändert | 1301 / 2016, S. 132 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -206,6 +205,7 @@ Lf. Nr. / Abl. 836
 | Art. 1 Abs. 2 | 14.12.2010 | 01.01.2011 | geändert | 1183 / 2010, S. 1550 |
 | Art. 2 | 14.12.2010 | 01.01.2011 | totalrevidiert | 1183 / 2010, S. 1550 |
 | Art. 2a | 30.11.2004 | 01.01.2005 | eingefügt | 892 / 2004, S. 1064 |
+| Art. 2a | 26.01.2016 | 01.02.2016 | aufgehoben | 1301 / 2016, S. 132 |
 | Art. 2a Abs. 1 | 14.12.2010 | 01.01.2011 | geändert | 1183 / 2010, S. 1550 |
 | Art. 2a Abs. 2 | 14.12.2010 | 01.01.2011 | aufgehoben | 1183 / 2010, S. 1550 |
 | Art. 2a Abs. 3 | 14.12.2010 | 01.01.2011 | aufgehoben | 1183 / 2010, S. 1550 |
@@ -226,7 +226,9 @@ Lf. Nr. / Abl. 836
 | Art. 8 | 30.05.2012 | 01.06.2012 | aufgehoben | 1221 / 2012, S. 652 |
 | Art. 8 Abs. 1 | 21.11.2006 | 01.01.2007 | geändert | 968 / 2006, S. 1044 |
 | Art. 8a | 30.11.2004 | 01.01.2005 | eingefügt | 892 / 2004, S. 1064 |
+| Art. 8a Abs. 1 | 26.01.2016 | 01.02.2016 | geändert | 1301 / 2016, S. 132 |
 | Art. 8a Abs. 3 | 11.12.2012 | 01.01.2013 | geändert | 1241 / 2012, S. 1504 |
+| Art. 8a Abs. 4 | 26.01.2016 | 01.02.2016 | geändert | 1301 / 2016, S. 132 |
 | Art. 9 | 30.11.2004 | 01.01.2005 | aufgehoben | 892 / 2004, S. 1064 |
 | Art. 9a | 30.11.2004 | 01.01.2005 | eingefügt | 892 / 2004, S. 1064 |
 | Art. 10 Abs. 1 | 30.11.2004 | 01.01.2005 | geändert | 892 / 2004, S. 1064 |
@@ -244,7 +246,7 @@ Lf. Nr. / Abl. 836
 [^6]: Art. 45a ZGB und Art. 77 ZStV
 [^7]: Art. 15a Abs. 2 und Art. 16 Abs. 6 ZStV
 [^8]: Vgl. Art. 57 Abs. 2 ZStV
-[^9]: Art. 23 Abs. 3 ZStV
+[^9]: Art. 22 Abs. 4 und Art. 23 Abs. 4 ZStV
 [^10]: Art. 22 Abs. 4 ZStV
 [^11]: Art. 260 Abs. 3 ZGB
 [^12]: Art. 34 ZStV
