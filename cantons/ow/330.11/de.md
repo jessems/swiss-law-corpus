@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "330.11"
 title: "Verordnung über den Straf- und Massnahmenvollzug sowie die Bewährungshilfe"
 lang: "de"
-version: "2015-03-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/330.11/versions/948/show_as_json"
+version: "2016-02-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/330.11/versions/1611/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12890"
 format: "lexwork"
 ---
@@ -13,9 +13,9 @@ format: "lexwork"
 
 Verordnung<br>über den Straf- und Massnahmenvollzug sowie die Bewährungshilfe \*
 
-(Strafvollzugsverordnung)
+(Strafvollzugsverordnung, StVO)
 
-vom 19.10.1989 (Stand 01.03.2015)
+vom 19.10.1989 (Stand 01.02.2016)
 
 Der Kantonsrat des Kantons Obwalden erlässt,
 
@@ -29,33 +29,33 @@ als Verordnung:
 
 <sup>1</sup> Diese Verordnung regelt den Vollzug von Strafen und Massnahmen sowie die Bewährungshilfe, soweit der Kanton Obwalden Vollzugskanton ist oder ihm der Vollzug übertragen wurde.
 
-###### Art. 1a \* Amt für Justiz
+###### Art. 1a \* Amt Kantonspolizei[^3]
 
-<sup>1</sup> Dem Amt für Justiz obliegt die Aufsicht über die Abteilung Straf- und Massnahmenvollzug.
+<sup>1</sup> Dem Amt Kantonspolizei obliegt die Aufsicht über die Dienststelle Straf- und Massnahmenvollzug.
 
-<sup>2</sup> Die Amtsleitung kann im Einzelfall oder in genereller Weise gegenüber der Abteilung Straf- und Massnahmenvollzug Weisungen erteilen. Insbesondere kann sie anordnen, dass bestimmte Vollzugshandlungen der Amtsleitung vorbehalten sind oder deren Genehmigung bedürfen.
+<sup>2</sup> Die Amtsleitung kann im Einzelfall oder in genereller Weise gegenüber der Dienststelle[^4] Straf- und Massnahmenvollzug Weisungen erteilen. Insbesondere kann sie anordnen, dass bestimmte Vollzugshandlungen der Amtsleitung vorbehalten sind oder deren Genehmigung bedürfen.
 
-###### Art. 2 \* Abteilung[^3] Straf- und Massnahmenvollzug
+###### Art. 2 \* Dienststelle [^5] Straf- und Massnahmenvollzug
 
-<sup>1</sup> Der Abteilung Straf- und Massnahmenvollzug obliegt, vorbehältlich abweichender Bestimmungen, der Vollzug von Strafen und der in Anwendung des Schweizerischen Strafgesetzbuchs angeordneten Massnahmen.
+<sup>1</sup> Der Dienststelle Straf- und Massnahmenvollzug obliegt, vorbehältlich abweichender Bestimmungen, der Vollzug von Strafen und der in Anwendung des Schweizerischen Strafgesetzbuchs angeordneten Massnahmen.
 
 <sup>2</sup> Sie ist für alle selbstständigen nachträglichen Entscheide zuständig, welche nicht dem Gericht oder der Staatsanwaltschaft zustehen. \*
 
-<sup>3</sup> Die Strafbehörden ordnen den vorzeitigen Massnahmenvollzug nur nach Rücksprache mit der Abteilung Straf- und Massnahmenvollzug an. \*
+<sup>3</sup> Die Strafbehörden ordnen den vorzeitigen Massnahmenvollzug nur nach Rücksprache mit der Dienststelle Straf- und Massnahmenvollzug an. \*
 
-<sup>4</sup> Die Abteilung Straf- und Massnahmenvollzug sorgt ferner für die Durchführung der Bewährungshilfe. \*
+<sup>4</sup> Die Dienststelle Straf- und Massnahmenvollzug sorgt ferner für die Durchführung der Bewährungshilfe. \*
 
 ###### Art. 2a \* Zustellung der Strafurteile und Akten
 
-<sup>1</sup> Die Strafbehörden stellen der Abteilung Straf- und Massnahmenvollzug ihre Entscheide (Strafbefehle, Urteile, Vollzugsentscheide etc.) und die für den Vollzug erforderlichen Akten zu. Die Zustellung erfolgt nach Eintritt der Rechtskraft, in dringenden Fällen unverzüglich.
+<sup>1</sup> Die Strafbehörden stellen der Dienststelle Straf- und Massnahmenvollzug ihre Entscheide (Strafbefehle, Urteile, Vollzugsentscheide etc.) und die für den Vollzug erforderlichen Akten zu. Die Zustellung erfolgt nach Eintritt der Rechtskraft, in dringenden Fällen unverzüglich.
 
-<sup>2</sup> Die Abteilung Straf- und Massnahmenvollzug ist berechtigt, alle über eine Person angelegten Untersuchungs-, Gerichts- und Vollzugsakten einzusehen, sofern dies für ihre konkrete Aufgabenerfüllung geeignet und erforderlich ist.
+<sup>2</sup> Die Dienststelle Straf- und Massnahmenvollzug ist berechtigt, alle über eine Person angelegten Untersuchungs-, Gerichts- und Vollzugsakten einzusehen, sofern dies für ihre konkrete Aufgabenerfüllung geeignet und erforderlich ist.
 
 ###### Art. 3 Staatsanwaltschaft \*
 
 <sup>1</sup> Der Staatsanwaltschaft obliegt die Vernichtung oder die Verwertung eingezogener oder dem Staat verfallener Gegenstände. \*
 
-<sup>2</sup> Die Verwertung soll zum Verkehrswert oder durch öffentliche Versteigerung[^4] erfolgen.
+<sup>2</sup> Die Verwertung soll zum Verkehrswert oder durch öffentliche Versteigerung[^6] erfolgen.
 
 <sup>3</sup> Der nach Deckung der Verfahrenskosten verbleibende Verwertungserlös ist an den Berechtigten herauszugeben. Ist dies nicht möglich, so wird er bei der Staatskasse hinterlegt. Nach Ablauf von fünf Jahren verfällt er dem Kanton.
 
@@ -85,13 +85,13 @@ als Verordnung:
 
 ###### Art. 8 Konkordat
 
-<sup>1</sup> Die vom Konkordat über den Vollzug von Strafen und Massnahmen nach dem Schweizerischen Strafgesetzbuch und dem Recht der Kantone der Nordwest- und Innerschweiz [^5] erlassenen Richtlinien und Weisungen über den Straf- und Massnahmenvollzug sind verbindlich.
+<sup>1</sup> Die vom Konkordat über den Vollzug von Strafen und Massnahmen nach dem Schweizerischen Strafgesetzbuch und dem Recht der Kantone der Nordwest- und Innerschweiz [^7] erlassenen Richtlinien und Weisungen über den Straf- und Massnahmenvollzug sind verbindlich.
 
 <sup>2</sup> Der Regierungsrat kann Ausnahmen festlegen.
 
 ###### Art. 9 Rechtsmittel
 
-<sup>1</sup> Gegen Verfügungen des Amts für Justiz bzw. der Abteilung Straf- und Massnahmenvollzug und der Jugendanwaltschaft im Strafvollzug, vorbehalten bleibt Art. 43 JStPO[^6], kann innert 20 Tagen schriftlich und mit Begründung beim Sicherheits- und Justizdepartement Beschwerde erhoben werden. Bei Verfügungen der Abteilung Straf- und Massnahmenvollzug gilt das Amt für Justiz als Vorinstanz. \*
+<sup>1</sup> Gegen Verfügungen des Amts Kantonspolizei bzw. der Dienststelle Straf- und Massnahmenvollzug und der Jugendanwaltschaft im Strafvollzug, vorbehalten bleibt Art. 43 JStPO[^8], kann innert 20 Tagen schriftlich und mit Begründung beim Sicherheits- und Sozialdepartement[^9] Beschwerde erhoben werden. Bei Verfügungen der Dienststelle Straf- und Massnahmenvollzug gilt das Amt Kantonspolizei als Vorinstanz. \*
 
 <sup>2</sup> Gegen die Verfügung der Inkassostelle kann innert 20 Tagen schriftlich und mit Begründung beim Finanzdepartement Beschwerde erhoben werden. \*
 
@@ -135,7 +135,7 @@ als Verordnung:
 - b. die Gewährung von Urlaub;
 - c. die Gewährung von Vollzugsöffnungen;
 - d. die Verschärfung der Vollzugsbedingungen;
-- e. die Ausübung des Rechts der Eltern oder Dritter auf persönlichen Verkehr nach den Art. 273 ff. ZGB[^7], sofern sich diese mit der Institution nicht einigen können;
+- e. die Ausübung des Rechts der Eltern oder Dritter auf persönlichen Verkehr nach den Art. 273 ff. ZGB[^10], sofern sich diese mit der Institution nicht einigen können;
 - f. die Entlassung aus der Vollzugseinrichtung.
 
 <sup>2</sup> Die Jugendanwaltschaft berücksichtigt bei der Ausübung ihrer Kompetenzen gemäss Absatz 1 Bst. b, c und d dieses Artikels die Hausordnung und Regeln der betreffenden Institution.
@@ -144,7 +144,7 @@ als Verordnung:
 
 ###### Art. 14 \* Sicherheitshaft \*
 
-<sup>1</sup> Entziehen sich Jugendliche dem Vollzug der Schutzmassnahme oder Strafe durch Flucht oder widersetzen sie sich ihm beharrlich, kann sie die Jugendanwaltschaft vorübergehend in Haft setzen. Art. 27 JStPO[^8] und Art. 440 StPO[^9] gelten sinngemäss. \*
+<sup>1</sup> Entziehen sich Jugendliche dem Vollzug der Schutzmassnahme oder Strafe durch Flucht oder widersetzen sie sich ihm beharrlich, kann sie die Jugendanwaltschaft vorübergehend in Haft setzen. Art. 27 JStPO[^11] und Art. 440 StPO[^12] gelten sinngemäss. \*
 
 <sup>2–3</sup> … \*
 
@@ -157,13 +157,13 @@ als Verordnung:
 - a. \* gegen Hausordnungen, Reglemente oder andere Vollzugsvorschriften verstossen;
 - b. \* im Rahmen der Vollzugsplanung auferlegte Verpflichtungen oder Anordnungen der Jugendanwaltschaft, der Institutionsleitung, der Gefängnisverwaltung oder des Betreuungs- und Aufsichtspersonals missachten.
 
-<sup>2</sup> Jugendliche, die wiederholt erheblich und schuldhaft gegen die in Absatz 1 dieses Artikels genannten Vorschriften oder Verpflichtungen verstossen, können von der Jugendanwaltschaft mit Arrest bis zu 14 Tagen sanktioniert werden. Die Ausführungsbestimmungen über das Disziplinarrecht im Freiheitsentzug[^10] gelten sinngemäss. \*
+<sup>2</sup> Jugendliche, die wiederholt erheblich und schuldhaft gegen die in Absatz 1 dieses Artikels genannten Vorschriften oder Verpflichtungen verstossen, können von der Jugendanwaltschaft mit Arrest bis zu 14 Tagen sanktioniert werden. Die Ausführungsbestimmungen über das Disziplinarrecht im Freiheitsentzug[^13] gelten sinngemäss. \*
 
 ###### Art. 17 \* Kosten
 
 <sup>1</sup> Die Kosten der Schutzmassnahmen und der Beobachtung sind nach zivilrechtlichen Grundsätzen zu tragen. Sind sie nicht oder nur teilweise erhältlich, werden sie von den nach kantonalem oder Konkordatsrecht unterstützungspflichtigen Gemeinwesen getragen. \*
 
-<sup>2</sup> Für die stationären Massnahmen der Unterbringung und der Beobachtung ist sinngemäss die Verordnung über Leistungsangebote in den Bereichen Sozialpädagogik, Sonderschulung und Förderung von Menschen mit einer Behinderung vom 28. Oktober 2010[^11] anwendbar. Zu den Kosten der Unterbringung zählen insbesondere das Kostgeld, das Schulgeld und der Anteil am Betriebsdefizit oder die Tagespauschale sowie die Nebenauslagen (z.B. Arztkosten). \*
+<sup>2</sup> Für die stationären Massnahmen der Unterbringung und der Beobachtung ist sinngemäss die Verordnung über Leistungsangebote in den Bereichen Sozialpädagogik, Sonderschulung und Förderung von Menschen mit einer Behinderung vom 28. Oktober 2010[^14] anwendbar. Zu den Kosten der Unterbringung zählen insbesondere das Kostgeld, das Schulgeld und der Anteil am Betriebsdefizit oder die Tagespauschale sowie die Nebenauslagen (z.B. Arztkosten). \*
 
 <sup>3</sup> Die Kostenbeteiligung an ambulanten Schutzmassnahmen kann der Regierungsrat in Ausführungsbestimmungen regeln. \*
 
@@ -177,7 +177,7 @@ als Verordnung:
 
 ###### Art. 18 \* Verfahren a. Allgemeines \*
 
-<sup>1</sup> Nach Eingang des Urteils trifft die Abteilung Straf- und Massnahmenvollzug die für die Durchführung des Vollzugs erforderlichen Abklärungen.
+<sup>1</sup> Nach Eingang des Urteils trifft die Dienststelle Straf- und Massnahmenvollzug die für die Durchführung des Vollzugs erforderlichen Abklärungen.
 
 <sup>2</sup> Sie erlässt die für den Vollzug notwendigen Verfügungen und kann nötigenfalls die Hilfe der Kantonspolizei beanspruchen. \*
 
@@ -191,7 +191,7 @@ als Verordnung:
 
 ###### Art. 20 c. Zwangsmassnahmen
 
-<sup>1</sup> Die Abteilung Straf- und Massnahmenvollzug trifft die nötigen Massnahmen zur Sicherstellung des Vollzugs. \*
+<sup>1</sup> Die Dienststelle Straf- und Massnahmenvollzug trifft die nötigen Massnahmen zur Sicherstellung des Vollzugs. \*
 
 <sup>2</sup> Sofern es die öffentliche Sicherheit erfordert, kann ein Verurteilter bis zum Eintritt der Rechtskraft des Strafurteils auf Beschluss des Gerichtes in Gewahrsam behalten werden.
 
@@ -199,7 +199,7 @@ als Verordnung:
 
 ###### Art. 20a \* d. Vollzugsrechtliche Sicherheitshaft
 
-<sup>1</sup> Die Abteilung Straf- und Massnahmenvollzug kann eine Person vor oder gleichzeitig mit der Einleitung eines Verfahrens auf Erlass eines nachträglichen richterlichen Entscheides gemäss Art. 363 ff. StPO[^12] in Sicherheitshaft setzen, wenn eine hinreichende Wahrscheinlichkeit besteht, dass es zur Rückversetzung in den Straf- und Massnahmenvollzug oder zur Anordnung einer Freiheitsstrafe oder einer freiheitsentziehenden Massnahme kommt und zudem mindestens eine der folgenden Voraussetzungen erfüllt ist:
+<sup>1</sup> Die Dienststelle Straf- und Massnahmenvollzug kann eine Person vor oder gleichzeitig mit der Einleitung eines Verfahrens auf Erlass eines nachträglichen richterlichen Entscheides gemäss Art. 363 ff. StPO[^15] in Sicherheitshaft setzen, wenn eine hinreichende Wahrscheinlichkeit besteht, dass es zur Rückversetzung in den Straf- und Massnahmenvollzug oder zur Anordnung einer Freiheitsstrafe oder einer freiheitsentziehenden Massnahme kommt und zudem mindestens eine der folgenden Voraussetzungen erfüllt ist:
 
 - a. die Öffentlichkeit ist erheblich gefährdet;
 - b. die Erfüllung des Massnahmenzweckes kann nicht anders gewährleistet werden;
@@ -213,11 +213,33 @@ als Verordnung:
 
 ###### Art. 20b \* e. Vorübergehende Versetzung
 
-<sup>1</sup> Die Abteilung Straf- und Massnahmenvollzug kann eine Person in eine Anstalt des Strafvollzugs versetzen, wenn die freiheitsentziehende Massnahme vorübergehend undurchführbar ist und eine sofortige Freilassungzu einer erheblichen Gefährdung der Öffentlichkeit oder des Massnahmenzweckes führen würde.
+<sup>1</sup> Die Dienststelle Straf- und Massnahmenvollzug kann eine Person in eine Anstalt des Strafvollzugs versetzen, wenn die freiheitsentziehende Massnahme vorübergehend undurchführbar ist und eine sofortige Freilassungzu einer erheblichen Gefährdung der Öffentlichkeit oder des Massnahmenzweckes führen würde.
+
+###### Art. 20c \* d. Anwendung von unmittelbarem Zwang
+
+<sup>1</sup> Physischer oder anderer unmittelbar wirksamer Zwang darf im Sanktionenvollzug angewendet werden:
+
+- a. um Personen vor einer erheblichen Gefahr zu schützen;
+- b. um die Flucht von eingewiesenen Personen zu verhindern oder um flüchtige Personen zu ergreifen oder
+- c. um die betriebliche Sicherheit und Ordnung aufrecht zu erhalten oder herzustellen.
+
+###### Art. 20d \* g. Zwangsernährung
+
+<sup>1</sup> Im Falle eines Hungerstreiks ist die inhaftierte Person durch einen Arzt oder eine Ärztin wiederholt über die möglichen Risiken einer längeren Nahrungsverweigerung aufzuklären.
+
+<sup>2</sup> Hat die inhaftierte Person in einer Patientenverfügung eine künstliche Ernährung ausdrücklich abgelehnt, ist dieser Wille zu respektieren.
+
+<sup>3</sup> Hat die inhaftierte Person keine ausdrücklichen Anordnungen in einer Patientenverfügung hinterlegt und verliert die inhaftierte Person das Bewusstsein oder ist sie urteilsunfähig, ordnet die zuständige Behörde nach Rücksprache mit dem behandelnden Arzt oder der behandelnden Ärztin eine künstliche Ernährung an.
+
+###### Art. 20e \* h. Massnahmenindizierte Zwangsmedikation
+
+<sup>1</sup> Die zuständige Behörde kann gegenüber Personen, an denen eine richterlich angeordnete stationäre therapeutische Massnahme gemäss Art. 59 StGB[^16] beziehungsweise eine richterlich angeordnete ambulante Massnahme gemäss Art. 63 StGB zu vollziehen ist, eine dem Zweck der Massnahme entsprechende Zwangsmedikation verfügen, soweit dies zur erfolgversprechenden Durchführung dieser Massnahme unter forensisch-psychiatrischen Gesichtspunkten unumgänglich ist.
+
+<sup>2</sup> Die massnahmeindizierte Zwangsmedikation ist nur zulässig, wenn sie durch einen forensisch-psychiatrischen Arzt oder eine forensisch-psychiatrische Ärztin empfohlen wird.
 
 ###### Art. 21 Vollzugsort bei Freiheitsstrafen
 
-<sup>1</sup> Die Abteilung Straf- und Massnahmenvollzug bestimmt die Vollzugsinstitution für den Vollzug von Freiheitsstrafen und freiheitsentziehenden Massnahmen. \*
+<sup>1</sup> Die Dienststelle Straf- und Massnahmenvollzug bestimmt die Vollzugsinstitution für den Vollzug von Freiheitsstrafen und freiheitsentziehenden Massnahmen. \*
 
 <sup>2</sup> Kurze Freiheitsstrafen und Halbgefangenschaften werden in der Regel im Gefängnis in Sarnen vollzogen. \*
 
@@ -225,11 +247,11 @@ als Verordnung:
 
 ###### Art. 22 \* Besondere Vollzugsformen a. Allgemeines
 
-<sup>1</sup> Freiheitsstrafen können in Form des tageweisen Vollzugs, der Halbgefangenschaft und der gemeinnützigen Arbeit erstanden werden. Die Abteilung Straf- und Massnahmenvollzug prüft, ob die Voraussetzungen für den tageweisen Vollzug oder die Halbgefangenschaft gegeben sind. \*
+<sup>1</sup> Freiheitsstrafen können in Form des tageweisen Vollzugs, der Halbgefangenschaft und der gemeinnützigen Arbeit erstanden werden. Die Dienststelle Straf- und Massnahmenvollzug prüft, ob die Voraussetzungen für den tageweisen Vollzug oder die Halbgefangenschaft gegeben sind. \*
 
-<sup>2</sup> Vorbehältlich der nachfolgenden Bestimmungen erfolgt die Durchführung des tageweisen Vollzugs, der Halbgefangenschaft und der gemeinnützigen Arbeit nach den Konkordatsrichtlinien[^13].
+<sup>2</sup> Vorbehältlich der nachfolgenden Bestimmungen erfolgt die Durchführung des tageweisen Vollzugs, der Halbgefangenschaft und der gemeinnützigen Arbeit nach den Konkordatsrichtlinien[^17].
 
-<sup>3</sup> Bei Missbrauch der besonderen Vollzugsformen (mit Ausnahme der gemeinnützigen Arbeit) oder bei Wegfall der Voraussetzungen werden die Vergünstigungen der Halbgefangenschaft oder des tageweisen Vollzugs von der Abteilung Straf- und Massnahmenvollzug widerrufen. \*
+<sup>3</sup> Bei Missbrauch der besonderen Vollzugsformen (mit Ausnahme der gemeinnützigen Arbeit) oder bei Wegfall der Voraussetzungen werden die Vergünstigungen der Halbgefangenschaft oder des tageweisen Vollzugs von der Dienststelle Straf- und Massnahmenvollzug widerrufen. \*
 
 ###### Art. 22a \* b. tageweiser Vollzug
 
@@ -243,35 +265,35 @@ als Verordnung:
 
 ###### Art. 22c \* d. Gemeinnützige Arbeit 1. Allgemeines
 
-<sup>1</sup> Die Abteilung Straf- und Massnahmenvollzug ist für die Durchführung der gemeinnützigen Arbeit zuständig und regelt die Art und Form der vom Gericht angeordneten gemeinnützigen Arbeit.
+<sup>1</sup> Die Dienststelle Straf- und Massnahmenvollzug ist für die Durchführung der gemeinnützigen Arbeit zuständig und regelt die Art und Form der vom Gericht angeordneten gemeinnützigen Arbeit.
 
 ###### Art. 22d \* …
 
 ###### Art. 22e \* 3. Frist, Umwandlung
 
-<sup>1</sup> Die Abteilung Straf- und Massnahmenvollzug bestimmt die Frist, innert welcher die gemeinnützige Arbeit zu leisten ist. Diese Frist dauert höchstens zwei Jahre.
+<sup>1</sup> Die Dienststelle Straf- und Massnahmenvollzug bestimmt die Frist, innert welcher die gemeinnützige Arbeit zu leisten ist. Diese Frist dauert höchstens zwei Jahre.
 
-<sup>2</sup> Leistet die verurteilte Person die gemeinnützige Arbeit trotz Mahnung nicht entsprechend dem Urteil oder den von der zuständigen Behörde festgelegten Bedingungen und Auflagen, so beantragt die Abteilung Straf- und Massnahmenvollzug dem zuständigen Gericht die Umwandlung der gemeinnützigen Arbeit in eine Geld- oder Freiheitsstrafe.
+<sup>2</sup> Leistet die verurteilte Person die gemeinnützige Arbeit trotz Mahnung nicht entsprechend dem Urteil oder den von der zuständigen Behörde festgelegten Bedingungen und Auflagen, so beantragt die Dienststelle Straf- und Massnahmenvollzug dem zuständigen Gericht die Umwandlung der gemeinnützigen Arbeit in eine Geld- oder Freiheitsstrafe.
 
 ###### Art. 22f \* 4. Durchführung des Vollzugs
 
-<sup>1</sup> Die Abteilung Straf- und Massnahmenvollzug regelt die Einzelheiten mit dem Einsatzbetrieb in einem Vertrag.
+<sup>1</sup> Die Dienststelle Straf- und Massnahmenvollzug regelt die Einzelheiten mit dem Einsatzbetrieb in einem Vertrag.
 
-<sup>2</sup> Der Einsatzbetrieb überwacht und kontrolliert die Ausführung der gemeinnützigen Arbeit und erstattet nach Beendigung der gemeinnützigen Arbeit der Abteilung Straf- und Massnahmenvollzug Bericht. Unregelmässigkeiten sind unverzüglich der Abteilung Straf- und Massnahmenvollzug zu melden.
+<sup>2</sup> Der Einsatzbetrieb überwacht und kontrolliert die Ausführung der gemeinnützigen Arbeit und erstattet nach Beendigung der gemeinnützigen Arbeit der Dienststelle Straf- und Massnahmenvollzug Bericht. Unregelmässigkeiten sind unverzüglich der Dienststelle Straf- und Massnahmenvollzug zu melden.
 
-<sup>3</sup> Die Abteilung Straf- und Massnahmenvollzug kann der betroffenen Person Weisungen erteilen. Sie kann am Arbeitsplatz Kontrollen durchführen.
+<sup>3</sup> Die Dienststelle Straf- und Massnahmenvollzug kann der betroffenen Person Weisungen erteilen. Sie kann am Arbeitsplatz Kontrollen durchführen.
 
 <sup>4</sup> Die betroffene Person leistet die Arbeit unentgeltlich. Sie trägt allfällige Kosten für Arbeitsweg oder Mahlzeiten selbst.
 
 ###### Art. 22g \* 5. Haftpflicht, Unfallversicherung
 
-<sup>1</sup> Der Kanton haftet für Schäden, die eine Person während der Dauer der gemeinnützigen Arbeitsleistung verursacht im Rahmen des Haftungsgesetzes[^14], soweit keine anderweitige Versicherungsdeckung besteht. Bei vorsätzlich oder grobfahrlässig verschuldetem Schaden kann der Kanton auf die betroffene Person Rückgriff nehmen.
+<sup>1</sup> Der Kanton haftet für Schäden, die eine Person während der Dauer der gemeinnützigen Arbeitsleistung verursacht im Rahmen des Haftungsgesetzes[^18], soweit keine anderweitige Versicherungsdeckung besteht. Bei vorsätzlich oder grobfahrlässig verschuldetem Schaden kann der Kanton auf die betroffene Person Rückgriff nehmen.
 
 <sup>2</sup> Die verurteilte Person ist während der Verrichtung der gemeinnützigen Arbeit einschliesslich des Arbeitsweges durch die Vollzugsbehörde gegen Unfall versichert, soweit keine anderweitige Versicherungsdeckung besteht.
 
 ###### Art. 22h \* Halbfreiheit
 
-<sup>1</sup> Die Gewährung und Durchführung der Halbfreiheit richtet sich nach den bundesrechtlichen Vorschriften, nach den Konkordatsrichtlinien sowie allfälligen Weisungen des Sicherheits- und Justizdepartements.
+<sup>1</sup> Die Gewährung und Durchführung der Halbfreiheit richtet sich nach den bundesrechtlichen Vorschriften, nach den Konkordatsrichtlinien sowie allfälligen Weisungen des Sicherheits- und Sozialdepartements.
 
 <sup>2</sup> Über die Gewährung der Halbfreiheit entscheidet die Abteilung Straf- und Massnahmenvollzug auf Antrag der Anstaltsleitung.
 
@@ -279,9 +301,9 @@ als Verordnung:
 
 <sup>1</sup> Ist eine freiheitsentziehende Massnahme zu vollziehen, so ist der Verurteilte in eine Konkordatsanstalt oder in eine andere geeignete Anstalt einzuweisen.
 
-<sup>2</sup> Bei nicht freiheitsentziehenden Massnahmen überwacht das Strafvollzugsamt den Vollzug.
+<sup>2</sup> Bei nicht freiheitsentziehenden Massnahmen überwacht die Dienststelle Straf- und Massnahmenvollzug den Vollzug.
 
-<sup>3</sup> Die Abteilung Straf- und Massnahmenvollzug beantragt dem jeweils zuständigen Gericht gemäss Art. 59 Abs. 4, Art. 60 Abs. 4, Art. 62 Abs. 4, Art. 62a Abs. 3, Art. 62c Abs. 4, Art. 63 Abs. 4, Art. 64a Abs. 2 und 3 sowie Art. 87 Abs. 3 des Schweizerischen Strafgesetzbuchs[^15] die zu treffenden Anordnungen. \*
+<sup>3</sup> Die Dienststelle Straf- und Massnahmenvollzug beantragt dem jeweils zuständigen Gericht gemäss Art. 59 Abs. 4, Art. 60 Abs. 4, Art. 62 Abs. 4, Art. 62a Abs. 3, Art. 62c Abs. 4, Art. 63 Abs. 4, Art. 64a Abs. 2 und 3 sowie Art. 87 Abs. 3 des Schweizerischen Strafgesetzbuchs[^19] die zu treffenden Anordnungen. \*
 
 ###### Art. 24 Kosten des Strafvollzugs
 
@@ -322,11 +344,11 @@ als Verordnung:
 - a. gemäss den Bestimmungen des Schweizerischen Strafgesetzbuchs,
 - b. auf Anordnung der Begnadigungsinstanz im Falle bedingter Begnadigung,
 
-wird durch die Abteilung Straf- und Massnahmenvollzug ausgeübt.
+wird durch die Dienststelle Straf- und Massnahmenvollzug ausgeübt.
 
 <sup>2</sup> Der Regierungsrat kann durch Vereinbarung die Aufgaben dem Bewährungsdienst eines anderen Kantons übertragen.
 
-<sup>3</sup> Die Bewährungshilfe kann von der Abteilung Straf- und Massnahmenvollzug geeigneten Personen übertragen werden. Von diesen können Berichte einverlangt werden.
+<sup>3</sup> Die Bewährungshilfe kann von der Dienststelle Straf- und Massnahmenvollzug geeigneten Personen übertragen werden. Von diesen können Berichte einverlangt werden.
 
 <sup>4</sup> Der Regierungsrat regelt in Ausführungsbestimmungen die Organisation und die Ausübung der Bewährungshilfe.
 
@@ -340,11 +362,11 @@ wird durch die Abteilung Straf- und Massnahmenvollzug ausgeübt.
 
 ###### Art. 28 Aufhebung bisherigen Rechts
 
-<sup>1</sup> ...[^16]
+<sup>1</sup> ...[^20]
 
 ###### Art. 29 Änderung bisherigen Rechts
 
-<sup>1</sup> ...[^17]
+<sup>1</sup> ...[^21]
 
 ###### Art. 29a \* Übergangsrecht
 
@@ -352,11 +374,11 @@ wird durch die Abteilung Straf- und Massnahmenvollzug ausgeübt.
 
 ###### Art. 30 Genehmigungsvorbehalt
 
-<sup>1</sup> Diese Verordnung bedarf der Genehmigung durch das Eidgenössische Justiz- und Polizeidepartement.[^18]
+<sup>1</sup> Diese Verordnung bedarf der Genehmigung durch das Eidgenössische Justiz- und Polizeidepartement.[^22]
 
 ###### Art. 31 Inkrafttreten
 
-<sup>1</sup> Der Regierungsrat bestimmt, wann diese Verordnung in Kraft tritt.[^19]
+<sup>1</sup> Der Regierungsrat bestimmt, wann diese Verordnung in Kraft tritt.[^23]
 
 **Informationen zum Erlass**
 
@@ -373,7 +395,8 @@ geändert durch
 - das Gesetz über die Justizreform vom 21. Mai 2010, in Kraft seit 1. Januar 2011 (OGS 2010, 33 Ziff. III. 13., OGS 2010, 41),
 - den Anhang zum Nachtrag zum Gesetz betreffend die Einführung des Schweizerischen Zivilgesetzbuches vom 3. Mai 2012, in Kraft seit 1. Januar 2013 (OGS 2012, 29 und 43),
 - das Gesetz über die Anpassungen aufgrund der Evaluation der Justizreform vom 4. Dezember 2014, Botschaft und Vorlage des Regierungsrats und des Obergerichts vom 17. Juni 2014, Kantonsratssitzungen vom 23. Oktober und 4. Dezember 2014 (22.14.03), in Kraft seit 1. März 2015 (OGS 2014, 52 und 2015, 3),
-- das Gesetz über die Anpassungen im Anschluss an die Evaluation der Justizreform (Bereinigungen), Botschaft und Vorlage des Regierungsrats und des Obergerichts vom 17. Juni 2014, Kantonsratssitzungen vom 23. Oktober und 4. Dezember 2014 (22.14.03), in Kraft seit 1. März 2015 (OGS 2014, 55 und 2015, 5)
+- das Gesetz über die Anpassungen im Anschluss an die Evaluation der Justizreform (Bereinigungen), Botschaft und Vorlage des Regierungsrats und des Obergerichts vom 17. Juni 2014, Kantonsratssitzungen vom 23. Oktober und 4. Dezember 2014 (22.14.03), in Kraft seit 1. März 2015 (OGS 2014, 55 und 2015, 5),
+- Gesundheitsgesetz vom 3. Dezember 2015 (OGS 2015, 64), in Kraft seit 1. Februar 2016 (OGS 2016, 1); Botschaft und Antrag des Regierungsrats vom 16. Juni 2015, Sitzungen des Kantonsrats vom 22. Oktober und 3. Dezember 2015 (22.15.03)
 
 OGS 1991, 34
 
@@ -496,6 +519,9 @@ OGS 1991, 34
 | 04.12.2014 | 01.03.2015 | Art. 21 Abs. 1 | geändert | OGS 2014, 55 |
 | 04.12.2014 | 01.03.2015 | Art. 21 Abs. 2 | geändert | OGS 2014, 55 |
 | 04.12.2014 | 01.03.2015 | Art. 21 Abs. 3 | eingefügt | OGS 2014, 55 |
+| 03.12.2015 | 01.02.2016 | Art. 20c | eingefügt | OGS 2015, 64 |
+| 03.12.2015 | 01.02.2016 | Art. 20d | eingefügt | OGS 2015, 64 |
+| 03.12.2015 | 01.02.2016 | Art. 20e | eingefügt | OGS 2015, 64 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -578,6 +604,9 @@ OGS 1991, 34
 | Art. 20 Abs. 1 | 14.10.2005 | 01.01.2007 | geändert | OGS 2005, 61 |
 | Art. 20a | 04.12.2014 | 01.03.2015 | eingefügt | OGS 2014, 52 |
 | Art. 20b | 04.12.2014 | 01.03.2015 | eingefügt | OGS 2014, 55 |
+| Art. 20c | 03.12.2015 | 01.02.2016 | eingefügt | OGS 2015, 64 |
+| Art. 20d | 03.12.2015 | 01.02.2016 | eingefügt | OGS 2015, 64 |
+| Art. 20e | 03.12.2015 | 01.02.2016 | eingefügt | OGS 2015, 64 |
 | Art. 21 Abs. 1 | 04.12.2014 | 01.03.2015 | geändert | OGS 2014, 55 |
 | Art. 21 Abs. 2 | 04.12.2014 | 01.03.2015 | geändert | OGS 2014, 55 |
 | Art. 21 Abs. 3 | 04.12.2014 | 01.03.2015 | eingefügt | OGS 2014, 55 |
@@ -619,20 +648,24 @@ OGS 1991, 34
 
 [^1]: GDB 101.0
 [^2]: GDB 134.1
-[^3]: Die Amtsstellenbezeichnung wurde in Anwendung von Art. 11c Abs. 3 des Publikationsgesetzes (GDB 131.1) auf 1. April 2010 angepasst. Die Anpassung wurde im ganzen Erlass vorgenommen
-[^4]: Versteigerungsverordnung vom 4. September 1987, GDB 220.21
-[^5]: GDB 330.3
-[^6]: SR 312.1
-[^7]: SR 210
+[^3]: Die Amtsstellenbezeichnung wurde in Anwendung von Art. 11c Abs. 3 des Publikationsgesetzes (GDB 131.1) am 1. November 2016 angepasst. Die Anpassung wurde im ganzen Erlass vorgenommen
+[^4]: Die Amtsstellenbezeichnung wurde in Anwendung von Art. 11c Abs. 3 des Publikationsgesetzes (GDB 131.1) am 1. November 2016 angepasst. Die Anpassung wurde im ganzen Erlass vorgenommen
+[^5]: Die Amtsstellenbezeichnung wurde in Anwendung von Art. 11c Abs. 3 des Publikationsgesetzes (GDB 131.1) auf 1. April 2010 angepasst. Die Anpassung wurde im ganzen Erlass vorgenommen
+[^6]: Versteigerungsverordnung vom 4. September 1987, GDB 220.21
+[^7]: GDB 330.3
 [^8]: SR 312.1
-[^9]: SR 312.0
-[^10]: GDB 330.212
-[^11]: GDB 410.13
+[^9]: Die Departementsbezeichnung wurde in Anwendung von Art. 11c Abs. 3 des Publikationsgesetzes (GDB 131.1) auf den 1. Juli 2022 (OGS 2022, 20) angepasst. Die Anpassung wurde im ganzen Erlass vorgenommen.
+[^10]: SR 210
+[^11]: SR 312.1
 [^12]: SR 312.0
-[^13]: GDB 330.3
-[^14]: GDB 130.3
-[^15]: SR 311.0
-[^16]: Die Änderung bisherigen Rechts ist im entsprechenden Erlass nachgeführt und kann unter OGS 1991, 34 konsultiert werden
-[^17]: Die Änderungen bisherigen Rechts sind in den entsprechenden Erlassen nachgeführt und können unter OGS 1991, 34 und OGS 2000, 33 konsultiert werden
-[^18]: Gemäss der am 1. Mai 1990 in Kraft getretenen Änderung von Art. 6 der VStGB 3 (SR 311.03) ist eine Genehmigung nicht mehr erforderlich
-[^19]: Vom Regierungsrat auf 1. Mai 1991 in Kraft gesetzt
+[^13]: GDB 330.212
+[^14]: GDB 410.13
+[^15]: SR 312.0
+[^16]: SR 311.0
+[^17]: GDB 330.3
+[^18]: GDB 130.3
+[^19]: SR 311.0
+[^20]: Die Änderung bisherigen Rechts ist im entsprechenden Erlass nachgeführt und kann unter OGS 1991, 34 konsultiert werden
+[^21]: Die Änderungen bisherigen Rechts sind in den entsprechenden Erlassen nachgeführt und können unter OGS 1991, 34 und OGS 2000, 33 konsultiert werden
+[^22]: Gemäss der am 1. Mai 1990 in Kraft getretenen Änderung von Art. 6 der VStGB 3 (SR 311.03) ist eine Genehmigung nicht mehr erforderlich
+[^23]: Vom Regierungsrat auf 1. Mai 1991 in Kraft gesetzt
