@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "778"
 title: "Verordnung über den Gebührenbezug des Strassenverkehrsamtes"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/59310/de"
+version: "2016-02-01"
+source: "https://www.lexfind.ch/tolv/59311/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11221"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 778
 Verordnung
 über den Gebührenbezug des
 Strassenverkehrsamtes
-vom 30. Oktober 2001 (Stand 1. Januar 2015)
+vom 30. Oktober 2001 (Stand 1. Februar 2016)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf § 8 des Gesetzes über die Verkehrsabgaben und den Vollzug des eidgenössischen Strassenverkehrsrechtes vom 15. März 19941, Artikel 62 des Bundesgesetzes über
@@ -140,20 +140,16 @@ Wohnsitz, Zahlungsrückstände, Minderjährigkeit) Barzahlung verlangen.
 § 8
 
 Grundsatz
-Die Gebühren für die Prüfung von Personen sowie von Fahrzeugen und Schiffen werden nach dem zeitlichen Aufwand festgesetzt. Der Stundenansatz beträgt pro Experte
-oder Expertin für *
-a.
-Fahrzeugprüfungen
-Fr. 160.–
-b.
-Schiffsprüfungen
-Fr. 140.–
-c.
-technische Expertisen
-Fr. 160.–
-d.
-praktische Führerprüfungen, Kontrollfahrten
-Fr. 120.–
+Die Gebühren für die Prüfung von Personen sowie von Fahrzeugen und Schiffen werden nach zeitlichem Aufwand festgesetzt. Der Stundenansatz beträgt pro Experte oder
+Expertin für *
+a. * Fahrzeugprüfungen
+Fr. 170.–
+b. * Schiffsprüfungen
+Fr. 150.–
+c. * technische Expertisen
+Fr. 170.–
+d. * praktische Führerprüfungen, Kontrollfahrten
+Fr. 130.–
 2
 Im Minimum wird eine Viertelstunde in Rechnung gestellt.
 1
@@ -354,11 +350,9 @@ Nr. 778
 Kontrollschilder und Kontrollmarken
 Die Gebühren für die leihweise Abgabe der Kontrollschilder sowie für Kontrollmarken
 betragen:
-a.
-Kontrollschilderpaar Motorfahrzeuge
-Fr. 20.–
-b.
-Einzelkontrollschild, vorderes oder hinteres Schild, Schiffskontrollschild Fr. 10.–
+a. * Kontrollschilderpaar Motorfahrzeuge
+Fr. 40.–
+b. * Einzelkontrollschild, vorderes oder hinteres Schild, Schiffskontrollschild Fr. 20.–
 c.
 Kontrollschild, Kontrollmarke für Motorfahrrad
 Fr. 5.–
@@ -588,9 +582,10 @@ Binnenschifffahrtsverordnung vom 8. November 1978 (SR 747.201.1)
 SRL Nr. 787
 
 Nr. 778
-j. *
 
 9
+
+j. *
 
 die Erteilung oder Änderung der Bewilligung zum Einbau von Fahrt- und Restwegschreibern sowie von Geschwindigkeitsbegrenzungseinrichtungen
 Fr. 20.– bis Fr. 400.–
@@ -621,6 +616,14 @@ Die Gebühr für den Auftrag zum polizeilichen Einzug von Ausweisen oder Kontrol
 
 Die Gebühr für die Gewährung von Zahlungsaufschüben und Ratenzahlungen beträgt
 10 bis 50 Franken. *
+6
+
+Die Gebühr für den Rückzug eines Betreibungsbegehrens beträgt 30 Franken. *
+
+7
+
+Für weitere Massnahmen und Dienstleistungen kann je nach Aufwand eine Gebühr von
+20 bis 300 Franken erhoben werden. *
 
 6 Schlussbestimmungen
 § 28
@@ -629,6 +632,10 @@ Die Gebühr für die Gewährung von Zahlungsaufschüben und Ratenzahlungen betr�
 Diese Verordnung ist auf alle Verfahren, die im Zeitpunkt des Inkrafttretens erstinstanzlich noch nicht abgeschlossen sind, anwendbar.
 1
 
+10
+
+Nr. 778
+
 § 29
 
 Aufhebung von Erlassen
@@ -636,27 +643,20 @@ Folgende Erlasse werden aufgehoben:
 a.
 Verordnung über die Gebühren im Strassenverkehrsrecht vom 21. November
 198912,
-1
-
-12
-
-G 1989 358 (SRL Nr. 778)
-
-10
-
-Nr. 778
-Verordnung über die Gebühren im Schifffahrtsrecht vom 21. November 1989 13.
-
 b.
+Verordnung über die Gebühren im Schifffahrtsrecht vom 21. November 1989 13.
+1
 
 § 30
 1
 
+12
 13
 
 Inkrafttreten
 Die Verordnung tritt am 1. Januar 2002 in Kraft. Sie ist zu veröffentlichen.
 
+G 1989 358 (SRL Nr. 778)
 G 1989 367 (SRL Nr. 791)
 
 Nr. 778
@@ -670,6 +670,11 @@ Erlass
 §6
 §7
 § 8 Abs. 1
+§ 8 Abs. 1
+§ 8 Abs. 1, a.
+§ 8 Abs. 1, b.
+§ 8 Abs. 1, c.
+§ 8 Abs. 1, d.
 § 9 Abs. 1, a.
 § 9 Abs. 1, f.
 § 10 Abs. 1
@@ -689,6 +694,8 @@ Erlass
 § 18 Abs. 1, a.
 § 18 Abs. 1, d.
 § 18 Abs. 2
+§ 19 Abs. 1, a.
+§ 19 Abs. 1, b.
 § 19 Abs. 1, d.
 § 19 Abs. 2, b.
 § 19 Abs. 2, c.
@@ -718,9 +725,6 @@ Erlass
 § 26 Abs. 1, l.
 § 26 Abs. 1, m.
 § 27
-§ 27 Abs. 3
-§ 27 Abs. 4
-§ 27 Abs. 5
 
 Beschlussdatum
 30.10.2001
@@ -728,6 +732,11 @@ Beschlussdatum
 16.12.2003
 15.12.2009
 11.12.2007
+09.12.2015
+09.12.2015
+09.12.2015
+09.12.2015
+09.12.2015
 21.02.2003
 02.12.2005
 07.12.2004
@@ -747,6 +756,8 @@ Beschlussdatum
 06.12.2011
 06.12.2011
 07.12.2004
+09.12.2015
+09.12.2015
 18.11.2014
 18.11.2014
 18.11.2014
@@ -776,9 +787,6 @@ Beschlussdatum
 15.12.2009
 04.04.2006
 07.12.2004
-06.12.2011
-06.12.2011
-06.12.2011
 
 Inkrafttreten
 01.01.2002
@@ -786,6 +794,11 @@ Inkrafttreten
 01.01.2004
 01.01.2010
 01.01.2008
+01.02.2016
+01.02.2016
+01.02.2016
+01.02.2016
+01.02.2016
 01.04.2003
 01.01.2006
 01.01.2005
@@ -805,6 +818,8 @@ Inkrafttreten
 01.01.2012
 01.01.2012
 01.01.2005
+01.02.2016
+01.02.2016
 01.01.2015
 01.01.2015
 01.01.2015
@@ -834,9 +849,6 @@ Inkrafttreten
 01.01.2010
 01.05.2006
 01.01.2005
-01.01.2012
-01.01.2012
-01.01.2012
 
 Änderung
 Erstfassung
@@ -845,13 +857,20 @@ geändert
 aufgehoben
 geändert
 geändert
-eingefügt
 geändert
 geändert
 geändert
 geändert
 geändert
 eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -892,9 +911,6 @@ eingefügt
 aufgehoben
 eingefügt
 geändert
-geändert
-geändert
-eingefügt
 
 Fundstelle G
 G 2001 369
@@ -902,6 +918,11 @@ G 2013 618
 G 2003 444
 G 2009 464
 G 2007 542
+G 2015 365
+G 2015 365
+G 2015 365
+G 2015 365
+G 2015 365
 G 2003 27
 G 2005 481
 G 2004 583
@@ -921,6 +942,8 @@ G 2009 464
 G 2011 393
 G 2011 393
 G 2004 583
+G 2015 365
+G 2015 365
 G 2014 389
 G 2014 389
 G 2014 389
@@ -950,13 +973,47 @@ G 2004 583
 G 2009 464
 G 2006 56
 G 2004 583
-G 2011 393
-G 2011 393
-G 2011 393
 
 12
+Element
+§ 27 Abs. 3
+§ 27 Abs. 4
+§ 27 Abs. 5
+§ 27 Abs. 6
+§ 27 Abs. 7
 
 Nr. 778
+Beschlussdatum
+06.12.2011
+06.12.2011
+06.12.2011
+09.12.2015
+09.12.2015
+
+Inkrafttreten
+01.01.2012
+01.01.2012
+01.01.2012
+01.02.2016
+01.02.2016
+
+Änderung
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+
+Fundstelle G
+G 2011 393
+G 2011 393
+G 2011 393
+G 2015 365
+G 2015 365
+
+Nr. 778
+
+13
 
 Änderungstabelle - nach Beschlussdatum
 Beschlussdatum
@@ -1016,6 +1073,10 @@ Beschlussdatum
 18.11.2014
 18.11.2014
 18.11.2014
+09.12.2015
+09.12.2015
+09.12.2015
+09.12.2015
 
 Inkrafttreten
 01.01.2002
@@ -1074,6 +1135,10 @@ Inkrafttreten
 01.01.2015
 01.01.2015
 01.01.2015
+01.02.2016
+01.02.2016
+01.02.2016
+01.02.2016
 
 Element
 Erlass
@@ -1132,6 +1197,10 @@ Erlass
 § 19 Abs. 2, e.
 § 19 Abs. 2, f.
 § 19 Abs. 3
+§ 8 Abs. 1
+§ 8 Abs. 1, a.
+§ 8 Abs. 1, b.
+§ 8 Abs. 1, c.
 
 Änderung
 Erstfassung
@@ -1184,6 +1253,10 @@ geändert
 geändert
 geändert
 aufgehoben
+geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -1248,3 +1321,44 @@ G 2014 389
 G 2014 389
 G 2014 389
 G 2014 389
+G 2015 365
+G 2015 365
+G 2015 365
+G 2015 365
+
+14
+Beschlussdatum
+09.12.2015
+09.12.2015
+09.12.2015
+09.12.2015
+09.12.2015
+
+Nr. 778
+Inkrafttreten
+01.02.2016
+01.02.2016
+01.02.2016
+01.02.2016
+01.02.2016
+
+Element
+§ 8 Abs. 1, d.
+§ 19 Abs. 1, a.
+§ 19 Abs. 1, b.
+§ 27 Abs. 6
+§ 27 Abs. 7
+
+Änderung
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+
+Fundstelle G
+G 2015 365
+G 2015 365
+G 2015 365
+G 2015 365
+G 2015 365
