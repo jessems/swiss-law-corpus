@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1983/1205_1205_1205"
 title: "Ordonnance du 31 août 1983 sur l'assurance-chômage obligatoire et l'indemnité en cas d'insolvabilité (Ordonnance sur l'assurance-chômage, OACI)"
 short: "OACI"
 lang: "fr"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1205_1205_1205/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1205_1205_1205-20130101-fr-pdf-a.pdf"
+version: "2016-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1205_1205_1205/20160201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1205_1205_1205-20160201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ et l’indemnité en cas d’insolvabilité
 837.02
 
 (Ordonnance sur l’assurance-chômage, OACI)
-du 31 août 1983 (Etat le 1er janvier 2013)
+du 31 août 1983 (Etat le 1er février 2016)
 
 Le Conseil fédéral suisse,
 vu l’art. 81 de la loi fédérale du 6 octobre 2000 sur la partie générale du droit
@@ -58,7 +58,7 @@ RS 837.0
 3
 RS 0.142.112.681
 4
-Nouvelle teneur selon le ch. I de l’O du 2 mars 2012, en vigueur depuis le 1er avril 2012
+Nouvelle teneur selon le ch. I de l’O du 2 mars 2012, en vigueur depuis le 1er avr. 2012
 (RO 2012 1203).
 5
 Introduit par le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003
@@ -137,9 +137,9 @@ RS 220
 Introduit par le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003
 (RO 2003 1828).
 
-837.02
+O sur l’assurance-chômage
 
-OACI
+837.02
 
 3 Le délai-cadre prolongé selon l’art. 9a, al. 1, LACI est remplacé par un nouveau
 délai-cadre d’indemnisation dès que l’assuré qui a épuisé son droit à l’indemnité
@@ -190,7 +190,7 @@ durant lequel l’assuré est au chômage complet est réputé jour entier de tr
 Introduit par le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003
 (RO 2003 1828).
 RS 210
-Nouvelle teneur selon le ch. I de l’O du 11 mars 2011, en vigueur depuis le 1er avril 2011
+Nouvelle teneur selon le ch. I de l’O du 11 mars 2011, en vigueur depuis le 1er avr. 2011
 (RO 2011 1179).
 
 3
@@ -201,8 +201,8 @@ Assurance-chômage
 
 Art. 5
 
-Perte de travail à prendre en considération lorsqu’un assuré
-est partiellement sans emploi
+Perte de travail à prendre en considération lorsqu’un assuré est
+partiellement sans emploi
 (art. 11, al. 1, LACI)
 
 La perte de travail des assurés partiellement sans emploi (art. 10, al. 2, let. b, LACI)
@@ -260,21 +260,21 @@ motifs d’ordre économique; ou
 
 Nouvelle teneur selon le ch. I de l’O du 11 déc. 1995, en vigueur depuis le 1er janv. 1996
 (RO 1996 295).
-Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le
-1er juil. 2003 (RO 2003 1828).
-Nouvelle teneur selon le ch. I de l’O du 11 mars 2011, en vigueur depuis le 1er avril 2011
+Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003
+(RO 2003 1828).
+Nouvelle teneur selon le ch. I de l’O du 11 mars 2011, en vigueur depuis le 1er avr. 2011
 (RO 2011 1179).
 Introduit par le ch. I de l’O du 28 mai 2003 (RO 2003 1828). Nouvelle teneur selon le
-ch. I de l’O du 11 mars 2011, en vigueur depuis le 1er avril 2011 (RO 2011 1179).
+ch. I de l’O du 11 mars 2011, en vigueur depuis le 1er avr. 2011 (RO 2011 1179).
 Introduit par le ch. I de l’O du 28 mai 2003 (RO 2003 1828). Nouvelle teneur selon le
-ch. I de l’O du 11 mars 2011, en vigueur depuis le 1er avril 2011 (RO 2011 1179).
-Abrogé par le ch. I de l’O du 11 mars 2011, avec effet au 1er avril 2011 (RO 2011 1179).
+ch. I de l’O du 11 mars 2011, en vigueur depuis le 1er avr. 2011 (RO 2011 1179).
+Abrogé par le ch. I de l’O du 11 mars 2011, avec effet au 1er avr. 2011 (RO 2011 1179).
 
-OACI
-
-837.02
+O sur l’assurance-chômage
 
 d.
+
+837.02
 
 lorsque l’assuré ne justifie pas de plus de cinq jours de travail par période de
 contrôle.
@@ -318,8 +318,8 @@ durée.
 
 Art. 8
 
-Professions avec changements de place fréquents ou engagements
-de durée limitée
+Professions avec changements de place fréquents ou engagements de
+durée limitée
 (art. 18, al. 3, LACI)21
 
 1 Sont notamment réputées professions dans lesquelles les changements de place ou
@@ -346,12 +346,12 @@ d.
 
 collaborateur artistique de la radio, de la télévision ou de cinéma;
 
-Introduit par le ch. I de l’O du 11 déc. 1995 (RO 1996 295). Nouvelle teneur selon le
-ch. I de l’O du 11 mars 2011, en vigueur depuis le 1er avril 2011 (RO 2011 1179).
-Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le
-1er juil. 2003 (RO 2003 1828).
-Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le
-1er juil. 2003 (RO 2003 1828).
+Introduit par le ch. I de l’O du 11 déc. 1995 (RO 1996 295). Nouvelle teneur selon le ch. I
+de l’O du 11 mars 2011, en vigueur depuis le 1er avr. 2011 (RO 2011 1179).
+Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003
+(RO 2003 1828).
+Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003
+(RO 2003 1828).
 
 5
 
@@ -419,11 +419,11 @@ Abrogé par le ch. I de l’O du 6 nov. 1996, avec effet au 1er janv. 1997 (RO 1
 Nouvelle teneur selon le ch. I de l’O du 28 août 1991, en vigueur depuis le 1er janv. 1992
 (RO 1991 2132).
 
-837.02
-
-OACI
+O sur l’assurance-chômage
 
 Art. 10a24
+
+837.02
 
 Prestations volontaires de l’employeur en cas de résiliation des
 rapports de travail
@@ -480,7 +480,7 @@ nombre de mois qui précèdent l’âge ordinaire de l’AVS.
 Introduit par le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003
 (RO 2003 1828).
 Introduit par le ch. I de l’O du 28 mai 2003 (RO 2003 1828). Nouvelle teneur selon le
-ch. I de l’O du 11 mars 2011, en vigueur depuis le 1er avril 2011 (RO 2011 1179).
+ch. I de l’O du 11 mars 2011, en vigueur depuis le 1er avr. 2011 (RO 2011 1179).
 RS 831.40
 Introduit par le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003
 (RO 2003 1828).
@@ -559,9 +559,9 @@ Introduit par le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2
 Introduit par le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003
 (RO 2003 1828).
 
-837.02
+O sur l’assurance-chômage
 
-OACI
+837.02
 
 2 Les périodes de cotisation qui n’atteignent pas un mois civil entier sont addition-
 
@@ -569,7 +569,6 @@ nées. 30 jours sont réputés constituer un mois de cotisation.
 3 Les périodes assimilées à des périodes de cotisation (art. 13, al. 2, LACI) et celles
 
 pour lesquelles l’assuré a touché une indemnité de vacances comptent de même.
-
 4 La
 
 période de cotisation des personnes occupées à temps partiel est calculée
@@ -601,15 +600,18 @@ laquelle il a droit en vertu de l’art. 22 LACI.36
 voyance professionnelle obligatoire et surobligatoire, ainsi que les prestations de
 vieillesse d’une assurance-vieillesse étrangère, obligatoire ou facultative, quelles
 soient versées au titre d’une rente de vieillesse ordinaire ou d’une prestation de préretraite.37
-
+Art. 12a38
+Dans les professions où les changements fréquents d’employeur ou les contrats de
+durée limitée sont usuels (art. 8), la période de cotisation déterminée selon l’art. 13,
 33
 34
 35
 36
 37
+38
 
 Introduit par le ch. I de l’O du 15 nov. 2000 (RO 2002 1094). Abrogé par le ch. I de l’O
-du 2 mars 2012, avec effet au 1er avril 2012 (RO 2012 1203).
+du 2 mars 2012, avec effet au 1er avr. 2012 (RO 2012 1203).
 Introduits par le ch. I de l’O du 11 déc. 1995 (RO 1996 295). Abrogés par le ch. I de l’O
 du 28 mai 2003, avec effet au 1er juil. 2003 (RO 2003 1828).
 Nouvelle teneur selon le ch. I de l’O du 11 déc. 1995, en vigueur depuis le 1er janv. 1996
@@ -618,6 +620,8 @@ Nouvelle teneur selon le ch. I de l’O du 28 août 1991, en vigueur depuis le 1
 (RO 1991 2132).
 Nouvelle teneur selon le ch. I de l’O du 15 nov. 2000, en vigueur depuis le 1er juin 2002
 (RO 2002 1094).
+Introduit par le ch. I de l’O du 28 mai 2003 (RO 2003 1828). Nouvelle teneur selon le
+ch. I de l’O du 11 mars 2011, en vigueur depuis le 1er avr. 2011 (RO 2011 1179).
 
 9
 
@@ -625,9 +629,6 @@ Nouvelle teneur selon le ch. I de l’O du 15 nov. 2000, en vigueur depuis le 1e
 
 Assurance-chômage
 
-Art. 12a38
-Dans les professions où les changements fréquents d’employeur ou les contrats de
-durée limitée sont usuels (art. 8), la période de cotisation déterminée selon l’art. 13,
 al. 1, LACI est multipliée par deux pour les 60 premiers jours du contrat de durée
 déterminée.
 Art. 13
@@ -671,8 +672,11 @@ temporaires43
 
 chômage ne sont réputés aptes au placement que s’ils sont disposés à accepter également du travail hors de leur domicile, à moins qu’ils ne prouvent ne pas être en
 mesure de le faire en raison de leur situation personnelle.
+3 Les assurés qui étaient occupés temporairement avant de tomber au chômage ne
 
-38
+sont réputés aptes au placement que s’ils sont disposés à accepter un emploi durable
+et en mesure de le faire.
+
 39
 40
 41
@@ -682,10 +686,8 @@ mesure de le faire en raison de leur situation personnelle.
 
 10
 
-Introduit par le ch. I de l’O du 28 mai 2003 (RO 2003 1828). Nouvelle teneur selon le
-ch. I de l’O du 11 mars 2011, en vigueur depuis le 1er avril 2011 (RO 2011 1179).
-Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le
-1er juil. 2003 (RO 2003 1828).
+Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003
+(RO 2003 1828).
 Nouvelle teneur selon le ch. I de l’O du 28 août 1991, en vigueur depuis le 1er janv. 1992
 (RO 1991 2132).
 Introduit par le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003
@@ -696,15 +698,11 @@ Nouvelle teneur selon le ch. I de l’O du 28 août 1991, en vigueur depuis le 1
 (RO 1991 2132).
 Abrogé par le ch. 1 de l’O du 28 août 1991, avec effet au 1er janv. 1992 (RO 1991 2132).
 
-837.02
+O sur l’assurance-chômage
 
-OACI
-
-3 Les assurés qui étaient occupés temporairement avant de tomber au chômage ne
-
-sont réputés aptes au placement que s’ils sont disposés à accepter un emploi durable
-et en mesure de le faire.
 Art. 15
+
+837.02
 
 Examen de l’aptitude au placement des handicapés45
 (art. 32, al. 2 LPGA, art. 15, al. 2, et 96b LACI)46
@@ -752,16 +750,17 @@ c.
 
 qui était hautement rémunérée, s’il y a lieu d’admettre que l’assuré ne pourra
 plus exercer d’activité comparable avec un revenu équivalent.
+
 Nouvelle teneur selon le ch. I de l’O du 22 nov. 2000, en vigueur depuis le 1er janv. 2001
 (RO 2000 2921).
 Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003
 (RO 2002 3945).
 La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de
-l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a
+l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a
 été tenu compte de cette mod. dans tout le texte.
 Nouvelle teneur selon le ch. I de l’O du 22 nov. 2000, en vigueur depuis le 1er janv. 2001
 (RO 2000 2921).
-Abrogé par le ch. I de l’O du 11 mars 2011, avec effet au 1er avril 2011 (RO 2011 1179).
+Abrogé par le ch. I de l’O du 11 mars 2011, avec effet au 1er avr. 2011 (RO 2011 1179).
 Nouvelle teneur selon le ch. I de l’O du 11 déc. 1995, en vigueur depuis le 1er janv. 1996
 (RO 1996 295).
 
@@ -831,11 +830,11 @@ RS 210
 Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003
 (RO 2003 1828).
 
-837.02
-
-OACI
+O sur l’assurance-chômage
 
 Art. 19a55
+
+837.02
 
 Renseignements sur les droits et obligations
 (art. 27 LPGA)
@@ -888,8 +887,8 @@ Introduit par le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv.
 (RO 2002 3945).
 Nouvelle teneur selon le ch. I de l’O du 6 nov. 1996, en vigueur depuis le 1er janv. 1997
 (RO 1996 3071).
-Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le
-1er juil. 2003 (RO 2003 1828).
+Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003
+(RO 2003 1828).
 Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003
 (RO 2003 1828).
 Nouvelle teneur selon le ch. I de l’O du 24 nov. 1999, en vigueur depuis le 1er janv. 2000
@@ -907,8 +906,8 @@ Art. 20a63
 
 Assurance-chômage
 
-Personnes qui séjournent temporairement en Suisse
-pour y chercher du travail
+Personnes qui séjournent temporairement en Suisse pour y chercher
+du travail
 
 La personne qui séjourne temporairement en Suisse pour y chercher du travail en
 vertu de l’art. 64 du règlement (CE) no 883/200464 doit s’annoncer auprès de l’office
@@ -961,25 +960,24 @@ dans le délai d’un jour.
 
 14
 
-Introduit par le ch. I de l’O du 15 nov. 2000 (RO 2002 1094). Nouvelle teneur selon
-le ch. I de l’O du 2 mars 2012, en vigueur depuis le 1er avril 2012 (RO 2012 1203).
-Règlement (CE) no 883/2004 du Parlement et du Conseil du 29 avril 2004
-sur la coordination des systèmes de sécurité sociale dans la version publiée au JO L 116
-du 30.4.2004, p. 1.
+Introduit par le ch. I de l’O du 15 nov. 2000 (RO 2002 1094). Nouvelle teneur selon le
+ch. I de l’O du 2 mars 2012, en vigueur depuis le 1er avr. 2012 (RO 2012 1203).
+Règlement (CE) no 883/2004 du Parlement et du Conseil du 29 av. 2004 sur la coordination des systèmes de sécurité sociale dans la version publiée au JO L 116 du 30.4.2004,
+p. 1.
 Nouvelle teneur selon le ch. I de l’O du 24 nov. 1999, en vigueur depuis le 1er janv. 2000
 (RO 2000 174).
 Nouvelle teneur selon le ch. I de l’O du 24 nov. 1999, en vigueur depuis le 1er janv. 2000
 (RO 2000 174).
 Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003
 (RO 2003 1828).
-Nouvelle teneur selon le ch. I de l’O du 11 mars 2011, en vigueur depuis le 1er avril 2011
+Nouvelle teneur selon le ch. I de l’O du 11 mars 2011, en vigueur depuis le 1er avr. 2011
 (RO 2011 1179).
 
-837.02
-
-OACI
+O sur l’assurance-chômage
 
 Art. 2369
+
+837.02
 
 Données de contrôle et exercice du droit à l’indemnité
 (art. 17, al. 2, LACI)
@@ -1029,14 +1027,14 @@ que partiellement, il en informe la caisse.
 
 Nouvelle teneur selon le ch. I de l’O du 24 nov. 1999, en vigueur depuis le 1er janv. 2000
 (RO 2000 174).
-Nouvelle teneur selon le ch. I de l’O du 11 mars 2011, en vigueur depuis le 1er avril 2011
+Nouvelle teneur selon le ch. I de l’O du 11 mars 2011, en vigueur depuis le 1er avr. 2011
 (RO 2011 1179).
-Nouvelle teneur selon le ch. I de l’O du 11 mars 2011, en vigueur depuis le 1er avril 2011
+Nouvelle teneur selon le ch. I de l’O du 11 mars 2011, en vigueur depuis le 1er avr. 2011
 (RO 2011 1179).
-Nouvelle teneur selon le ch. I de l’O du 11 mars 2011, en vigueur depuis le 1er avril 2011
+Nouvelle teneur selon le ch. I de l’O du 11 mars 2011, en vigueur depuis le 1er avr. 2011
 (RO 2011 1179).
 Introduit par le ch. I de l’O du 15 nov. 2000 (RO 2002 1094). Abrogé par le ch. I de l’O
-du 2 mars 2012, avec effet au 1er avril 2012 (RO 2012 1203).
+du 2 mars 2012, avec effet au 1er avr. 2012 (RO 2012 1203).
 Nouvelle teneur selon le ch. I de l’O du 6 nov. 1996, en vigueur depuis le 1er janv. 1997
 (RO 1996 3071).
 Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003
@@ -1050,8 +1048,8 @@ Assurance-chômage
 
 Art. 2576
 
-Allégement de l’obligation de se présenter à l’entretien de conseil
-et de contrôle et libération temporaire de la condition d’aptitude au
+Allégement de l’obligation de se présenter à l’entretien de conseil et
+de contrôle et libération temporaire de la condition d’aptitude au
 placement
 (art. 15, al. 1, et 17, al. 2, LACI)
 
@@ -1109,20 +1107,20 @@ de postulation ordinaires.
 Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003
 (RO 2003 1828).
 Introduit par le ch. I de l’O du 15 nov. 2000 (RO 2002 1094). Abrogé par le ch. I de l’O
-du 2 mars 2012, avec effet au 1er avril 2012 (RO 2012 1203).
+du 2 mars 2012, avec effet au 1er avr. 2012 (RO 2012 1203).
 Nouvelle teneur selon le ch. I de l’O du 6 nov. 1996, en vigueur depuis le 1er janv. 1997
 (RO 1996 3071).
-Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le
-1er juil. 2003 (RO 2003 1828).
+Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003
+(RO 2003 1828).
+
+O sur l’assurance-chômage
 
 837.02
 
-OACI
+2 Il doit remettre la preuve de ses recherches d’emploi pour chaque période de con-
 
-2 Il doit remettre la preuve de ses recherches d’emploi pour chaque période de
-
-contrôle au plus tard le cinq du mois suivant ou le premier jour ouvrable qui suit
-cette date. A l’expiration de ce délai, et en l’absence d’excuse valable, les recherches
+trôle au plus tard le cinq du mois suivant ou le premier jour ouvrable qui suit cette
+date. A l’expiration de ce délai, et en l’absence d’excuse valable, les recherches
 d’emploi ne sont plus prises en considération.80
 3 L’office compétent contrôle chaque mois les recherches d’emploi de l’assuré.81
 
@@ -1167,17 +1165,17 @@ valoir des jours sans contrôle.84
 
 84
 
-Nouvelle teneur selon le ch. I de l’O du 11 mars 2011, en vigueur depuis le 1er avril 2011
+Nouvelle teneur selon le ch. I de l’O du 11 mars 2011, en vigueur depuis le 1er avr. 2011
 (RO 2011 1179).
 Introduit par le ch. I de l’O du 24 nov. 1999, en vigueur depuis le 1er janv. 2000
 (RO 2000 174).
 Nouvelle teneur selon le ch. I de l’O du 24 nov. 1999, en vigueur depuis le 1er janv. 2000
 (RO 2000 174).
-Règlement (CE) no 883/2004 du Parlement et du Conseil du 29 avril 2004
+Règlement (CE) no 883/2004 du Parlement et du Conseil du 29 avr. 2004
 sur la coordination des systèmes de sécurité sociale dans la version publiée au JO L 116
 du 30.4.2004, p. 1.
-Introduit par le ch. I de l’O du 28 mai 2003 (RO 2003 1828). Nouvelle teneur selon le ch.
-I de l’O du 2 mars 2012, en vigueur depuis le 1er avril 2012 (RO 2012 1203).
+Introduit par le ch. I de l’O du 28 mai 2003 (RO 2003 1828). Nouvelle teneur selon le
+ch. I de l’O du 2 mars 2012, en vigueur depuis le 1er avr. 2012 (RO 2012 1203).
 
 17
 
@@ -1239,26 +1237,24 @@ a.
 sa demande d’indemnité dûment remplie;
 Introduit par le ch. I de l’O du 11 déc. 1995, en vigueur depuis le 1er janv. 1996 (RO 1996
 295).
-Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le
-1er juil. 2003 (RO 2003 1828).
+Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003
+(RO 2003 1828).
 Introduit par le ch. I de l’O du 11 déc. 1995 (RO 1996 295). Abrogé par le ch. I de l’O du
 24 nov. 1999, avec effet au 1er janvier 2000 (RO 2000 174).
 Nouvelle teneur selon le ch. I de l’O du 6 nov. 1996, en vigueur depuis le 1er janv. 1997
 (RO 1996 3071).
-Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le
-1er juil. 2003 (RO 2003 1828).
-Nouvelle teneur selon le ch. I de l’O du 2 mars 2012, en vigueur depuis le 1er avril 2012
+Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003
+(RO 2003 1828).
+Nouvelle teneur selon le ch. I de l’O du 2 mars 2012, en vigueur depuis le 1er avr. 2012
 (RO 2012 1203).
-Nouvelle teneur selon le ch. I de l’O du 11 mars 2011, en vigueur depuis le 1er avril 2011
+Nouvelle teneur selon le ch. I de l’O du 11 mars 2011, en vigueur depuis le 1er avr. 2011
 (RO 2011 1179).
 Introduit par le ch. I de l’O du 28 mai 2003 (RO 2003 1828). Abrogé par le ch. I de l’O du
-2 mars 2012, avec effet au 1er avril 2012 (RO 2012 1203).
-Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le
-1er juil. 2003 (RO 2003 1828).
+2 mars 2012, avec effet au 1er avr. 2012 (RO 2012 1203).
+Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003
+(RO 2003 1828).
 
-837.02
-
-OACI
+O sur l’assurance-chômage
 
 b.
 
@@ -1271,6 +1267,8 @@ les attestations de travail concernant les deux dernières années;
 d.94
 
 la formule «Indications de la personne assurée»;
+
+837.02
 
 e.95 les autres documents que la caisse exige pour établir le droit à l’indemnité.96
 2 Afin de faire valoir son droit à l’indemnité pour les périodes de contrôle suivantes,
@@ -1285,10 +1283,7 @@ c.98
 
 les autres documents que la caisse exige pour établir le droit à l’indemnité.
 
-d.
-
-…99.100
-
+d.99 …100
 3 Au besoin, la caisse impartit à l’assuré un délai convenable pour compléter les
 
 documents et le rend attentif aux conséquences d’une négligence.101
@@ -1321,15 +1316,15 @@ faisant état des prestations reçues.105
 103
 104
 
-Nouvelle teneur selon le ch. I de l’O du 11 mars 2011, en vigueur depuis le 1er avril 2011
+Nouvelle teneur selon le ch. I de l’O du 11 mars 2011, en vigueur depuis le 1er avr. 2011
 (RO 2011 1179).
-Nouvelle teneur selon le ch. I de l’O du 11 mars 2011, en vigueur depuis le 1er avril 2011
+Nouvelle teneur selon le ch. I de l’O du 11 mars 2011, en vigueur depuis le 1er avr. 2011
 (RO 2011 1179).
 Nouvelle teneur selon le ch. I de l’O du 11 déc. 1995, en vigueur depuis le 1er janv. 1996
 (RO 1996 295).
-Nouvelle teneur selon le ch. I de l’O du 11 mars 2011, en vigueur depuis le 1er avril 2011
+Nouvelle teneur selon le ch. I de l’O du 11 mars 2011, en vigueur depuis le 1er avr. 2011
 (RO 2011 1179).
-Nouvelle teneur selon le ch. I de l’O du 11 mars 2011, en vigueur depuis le 1er avril 2011
+Nouvelle teneur selon le ch. I de l’O du 11 mars 2011, en vigueur depuis le 1er avr. 2011
 (RO 2011 1179).
 Abrogée par le ch. I de l’O du 24 nov. 1999, avec effet au 1er janv. 2000 (RO 2000 174).
 Anciennement al. 3. Nouvelle teneur selon le ch. I de l’O du 28 août 1991, en vigueur
@@ -1337,10 +1332,10 @@ depuis le 1er janv. 1992 (RO 1991 2132).
 Anciennement al. 2.
 Nouvelle teneur selon le ch. I de l’O du 22 nov. 2000, en vigueur depuis le 1er janv. 2001
 (RO 2000 2921).
-Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le
-1er juil. 2003 (RO 2003 1828).
+Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003
+(RO 2003 1828).
 Introduit par le ch. I de l’O du 22 nov. 2000 (RO 2000 2921). Abrogé par le ch. I de l’O
-du 2 mars 2012, avec effet au 1er avril 2012 (RO 2012 1203).
+du 2 mars 2012, avec effet au 1er avr. 2012 (RO 2012 1203).
 
 19
 
@@ -1412,26 +1407,26 @@ Introduit par le ch. I de l’O du 19 nov. 2003, en vigueur depuis le 1er janv. 
 (RO 2003 4861).
 Nouvelle teneur selon le ch. I de l’O du 11 nov. 1992, en vigueur depuis le 1er janv. 1993
 (RO 1992 2409).
-Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le
-1er juil. 2003 (RO 2003 1828).
+Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003
+(RO 2003 1828).
 Nouvelle teneur selon le ch. I 6 de l’O du 11 août 1999 sur le programme de stabilisation
 1998 (RO 1999 2387).
-Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le
-1er juil. 2003 (RO 2003 1828).
+Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003
+(RO 2003 1828).
 Nouvelle teneur selon le ch. I de l’O du 11 déc. 1995, en vigueur depuis le 1er janv. 1996
 (RO 1996 295).
-Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le
-1er juil. 2003 (RO 2003 1828).
+Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003
+(RO 2003 1828).
 RS 210
-Nouvelle teneur selon le ch. I de l’O du 2 mars 2012, en vigueur depuis le 1er avril 2012
+Nouvelle teneur selon le ch. I de l’O du 2 mars 2012, en vigueur depuis le 1er avr. 2012
 (RO 2012 1203).
 RS 831.10
-Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le
-1er juil. 2003 (RO 2003 1828).
+Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003
+(RO 2003 1828).
+
+O sur l’assurance-chômage
 
 837.02
-
-OACI
 
 e.
 
@@ -1444,8 +1439,8 @@ Islande ou Liechtenstein).116
 
 Art. 34
 
-Supplément correspondant aux allocations légales pour enfants
-et formation professionnelle
+Supplément correspondant aux allocations légales pour enfants et
+formation professionnelle
 (art. 22, al. 1, LACI)
 
 1 Le supplément correspondant aux allocations légales pour enfants et formation
@@ -1483,15 +1478,15 @@ l’organe de compensation de l’assurance-chômage fournit à la Centrale de c
 119
 120
 
-Nouvelle teneur selon le ch. I de l’O du 11 mars 2011, en vigueur depuis le 1er avril 2011
+Nouvelle teneur selon le ch. I de l’O du 11 mars 2011, en vigueur depuis le 1er avr. 2011
 (RO 2011 1179).
-Nouvelle teneur selon le ch. I de l’O du 2 mars 2012, en vigueur depuis le 1er avril 2012
+Nouvelle teneur selon le ch. I de l’O du 2 mars 2012, en vigueur depuis le 1er avr. 2012
 (RO 2012 1203).
 Nouvelle dénomination selon l’art. 22 al. 1 ch. 16 de l’O du 17 nov. 1999, en vigueur
 depuis le 1er juil. 1999 (RO 2000 187). Il a été tenu compte de cette mod. dans tout le présent texte.
-Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le
-1er juil. 2003 (RO 2003 1828).
-Nouvelle teneur selon le ch. I de l’O du 11 mars 2011, en vigueur depuis le 1er avril 2011
+Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003
+(RO 2003 1828).
+Nouvelle teneur selon le ch. I de l’O du 11 mars 2011, en vigueur depuis le 1er avr. 2011
 (RO 2011 1179).
 
 21
@@ -1554,29 +1549,29 @@ l’assuré a exercé pendant au moins six mois consécutifs, avant de retomber
 au chômage, une activité soumise à cotisation pour laquelle il a reçu un salaire supérieur au gain assuré;
 Nouvelle teneur selon le ch. I de l’O du 11 déc. 1995, en vigueur depuis le 1er janv. 1996
 (RO 1996 295).
-Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le
-1er juil. 2003 (RO 2003 1828).
+Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003
+(RO 2003 1828).
 RS 837.171
 Introduit par le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003
 (RO 2003 1828).
-Nouvelle teneur selon le ch. I de l’O du 11 mars 2011, en vigueur depuis le 1er avril 2011
+Nouvelle teneur selon le ch. I de l’O du 11 mars 2011, en vigueur depuis le 1er avr. 2011
 (RO 2011 1179).
-Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le
-1er juil. 2003 (RO 2003 1828).
-Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le
-1er juil. 2003 (RO 2003 1828).
-Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le
-1er juil. 2003 (RO 2003 1828).
-Introduit par le ch. I de l’O du 28 août 1991(RO 1991 2132). Nouvelle teneur selon le ch.
-I de l’O du 11 mars 2011, en vigueur depuis le 1er avril 2011 (RO 2011 1179).
+Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003
+(RO 2003 1828).
+Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003
+(RO 2003 1828).
+Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003
+(RO 2003 1828).
+Introduit par le ch. I de l’O du 28 août 1991(RO 1991 2132). Nouvelle teneur selon le
+ch. I de l’O du 11 mars 2011, en vigueur depuis le 1er avr. 2011 (RO 2011 1179).
 Introduit par le ch. I de l’O du 11 déc. 1995 (RO 1996 295). Abrogé par le ch. I de l’O du
-11 mars 2011, avec effet au 1er avril 2011 (RO 2011 1179).
+11 mars 2011, avec effet au 1er avr. 2011 (RO 2011 1179).
 
-837.02
-
-OACI
+O sur l’assurance-chômage
 
 b.
+
+837.02
 
 l’aptitude au placement de l’assuré a subi un changement.131
 
@@ -1588,6 +1583,7 @@ Mesures financées par les pouvoirs publics
 (art. 23, al. 3bis, LACI)
 
 1 Sont réputées mesures relatives au marché du travail au sens de l’art. 23, al. 3bis, 1re
+
 phrase, LACI, les mesures d’intégration financées en tout ou partie par les pouvoirs
 publics.
 2 S’agissant des mesures visées à l’al. 1, les cantons veillent à ce qu’aucun gain
@@ -1623,13 +1619,13 @@ Le gain journalier se détermine en divisant le gain mensuel par 21,7.
 Nouvelle teneur selon le ch. I de l’O du 11 déc. 1995, en vigueur depuis le 1er janv. 1996
 (RO 1996 295).
 Introduit par le ch. I de l’O du 15 nov. 2000 (RO 2002 1094). Abrogé par le ch. I de l’O
-du 2 mars 2012, avec effet au 1er avril 2012 (RO 2012 1203).
-Nouvelle teneur selon le ch. I de l’O du 11 mars 2011, en vigueur depuis le 1er avril 2011
+du 2 mars 2012, avec effet au 1er avr. 2012 (RO 2012 1203).
+Nouvelle teneur selon le ch. I de l’O du 11 mars 2011, en vigueur depuis le 1er avr. 2011
 (RO 2011 1179).
-Nouvelle teneur selon le ch. I de l’O du 11 mars 2011, en vigueur depuis le 1er avril 2011
+Nouvelle teneur selon le ch. I de l’O du 11 mars 2011, en vigueur depuis le 1er avr. 2011
 (RO 2011 1179).
 Anciennement art. 40b.
-Introduit par le ch. I de l’O du 25 avril 1985, en vigueur depuis le 1er juil. 1985
+Introduit par le ch. I de l’O du 25 avr. 1985, en vigueur depuis le 1er juil. 1985
 (RO 1985 648).
 
 23
@@ -1689,24 +1685,24 @@ c.
 24
 
 Anciennement art. 40c.
-Introduit par le ch. I de l’O du 25 avril 1985, en vigueur depuis le 1er juil. 1985
+Introduit par le ch. I de l’O du 25 avr. 1985, en vigueur depuis le 1er juil. 1985
 (RO 1985 648).
 Introduit par le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003
 (RO 2003 1828).
 Nouvelle teneur selon le ch. I de l’O du 11 déc. 1995, en vigueur depuis le 1er janv. 1996
 (RO 1996 295).
-Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le
-1er juil. 2003 (RO 2003 1828).
-Nouvelle teneur selon le ch. I de l’O du 11 mars 2011, en vigueur depuis le 1er avril 2011
+Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003
+(RO 2003 1828).
+Nouvelle teneur selon le ch. I de l’O du 11 mars 2011, en vigueur depuis le 1er avr. 2011
 (RO 2011 1179).
-Nouvelle teneur selon le ch. I de l’O du 11 mars 2011, en vigueur depuis le 1er avril 2011
+Nouvelle teneur selon le ch. I de l’O du 11 mars 2011, en vigueur depuis le 1er avr. 2011
 (RO 2011 1179).
-Nouvelle teneur selon le ch. I de l’O du 11 mars 2011, en vigueur depuis le 1er avril 2011
+Nouvelle teneur selon le ch. I de l’O du 11 mars 2011, en vigueur depuis le 1er avr. 2011
 (RO 2011 1179).
+
+O sur l’assurance-chômage
 
 837.02
-
-OACI
 
 a.145 est libéré des conditions relatives à la période de cotisation pour l’un des
 motifs exposés à l’art. 14, al. 1, let. a, LACI, associé, le cas échéant, à l’un
@@ -1770,14 +1766,14 @@ Nouvelle teneur selon le ch. I de l’O du 6 nov. 1996, en vigueur depuis le 1er
 (RO 1996 3071).
 Introduit par le ch. I de l’O du 11 déc. 1995, en vigueur depuis le 1er janv. 1996 (RO 1996
 295).
-Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le
-1er juil. 2003 (RO 2003 1828).
+Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003
+(RO 2003 1828).
 Nouvelle teneur selon le ch. I de l’O du 6 nov. 1996, en vigueur depuis le 1er janv. 1997
 (RO 1996 3071).
 Nouvelle teneur selon le ch. I de l’O du 12 nov. 1997, en vigueur depuis le 1er déc. 1997
 (RO 1997 2446).
-Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le
-1er juil. 2003 (RO 2003 1828).
+Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003
+(RO 2003 1828).
 
 25
 
@@ -1809,13 +1805,14 @@ droit maximum aux indemnités si les conditions sont remplies.
 Art. 41c153
 Art. 42154
 
-Droit à l’indemnité journalière en cas d’incapacité
-de travail passagère
+Droit à l’indemnité journalière en cas d’incapacité de
+travail passagère
 (art. 28 LACI)
 
 1 Les assurés qui entendent faire valoir leur droit à l’indemnité journalière en cas
 
-d’incapacité passagère totale ou partielle de travail sont tenus d’annoncer leur incapacité de travail à l’ORP, dans un délai d’une semaine à compter du début de celle-ci.
+d’incapacité passagère totale ou partielle de travail sont tenus d’annoncer leur incapacité de travail à l’ORP, dans un délai d’une semaine à compter du début de
+celle-ci.
 2 Si l’assuré annonce son incapacité de travail après ce délai sans excuse valable et
 
 qu’il ne l’a pas non plus indiquée sur la formule «Indications de la personne assurée», il perd son droit à l’indemnité journalière pour les jours d’incapacité précédant
@@ -1833,24 +1830,26 @@ Art. 43155
 Introduit par le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003
 (RO 2003 1828).
 Introduit par le ch. I de l’O du 11 déc. 1995 (RO 1996 295). Nouvelle teneur selon le ch. I
-de l’O du 11 mars 2011, en vigueur depuis le 1er avril 2011 (RO 2011 1179).
+de l’O du 11 mars 2011, en vigueur depuis le 1er avr. 2011 (RO 2011 1179).
 Introduit par le ch. I de l’O du 28 mai 2003 (RO 2003 1828). Abrogé par le ch. I de l’O du
-11 mars 2011, avec effet au 1er avril 2011 (RO 2011 1179).
-Nouvelle teneur selon le ch. I de l’O du 11 mars 2011, en vigueur depuis le 1er avril 2011
+11 mars 2011, avec effet au 1er avr. 2011 (RO 2011 1179).
+Nouvelle teneur selon le ch. I de l’O du 11 mars 2011, en vigueur depuis le 1er avr. 2011
 (RO 2011 1179).
 Abrogé par le ch. I de l’O du 28 août 1991, avec effet au 1er janv. 1992 (RO 1991 2132).
 
-837.02
-
-OACI
+O sur l’assurance-chômage
 
 Section 4
-Art. 44156
 
 Suspension du droit à l’indemnité
-Chômage imputable à une faute de l’assuré157
-(art. 30, al. 1, let. a, LACI)158
 
+Art. 44156
+
+Chômage imputable à une faute de l’assuré157
+
+837.02
+
+(art. 30, al. 1, let. a, LACI)158
 1 Est notamment réputé sans travail par sa propre faute l’assuré qui:
 
 a.
@@ -1918,12 +1917,12 @@ c.
 de 31 à 60 jours en cas de faute grave.
 Nouvelle teneur selon le ch. I de l’O du 6 nov. 1996, en vigueur depuis le 1er janv. 1997
 (RO 1996 3071).
-Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le
-1er juil. 2003 (RO 2003 1828).
-Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le
-1er juil. 2003 (RO 2003 1828).
+Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003
+(RO 2003 1828).
+Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003
+(RO 2003 1828).
 Abrogé par le ch. I de l’O du 28 mai 2003, avec effet au 1er juil. 2003 (RO 2003 1828).
-Nouvelle teneur selon le ch. I de l’O du 11 mars 2011, en vigueur depuis le 1er avril 2011
+Nouvelle teneur selon le ch. I de l’O du 11 mars 2011, en vigueur depuis le 1er avr. 2011
 (RO 2011 1179).
 
 27
@@ -1991,9 +1990,9 @@ les douze derniers mois au plus, sont déduites de leur perte de travail.
 Nouvelle teneur selon le ch. I de l’O du 24 nov. 1999, en vigueur depuis le 1er janv. 2000
 (RO 2000 174).
 
-837.02
+O sur l’assurance-chômage
 
-OACI
+837.02
 
 Art. 46a162
 Art. 46b163
@@ -2053,7 +2052,7 @@ de 20 pour cent ou plus au salaire moyen que ledit travailleur a obtenu avant la
 
 162
 
-Introduit par le ch. I de l’O du 25 avril 1985 (RO 1985 648). Abrogé par le ch. I de l’O du
+Introduit par le ch. I de l’O du 25 avr. 1985 (RO 1985 648). Abrogé par le ch. I de l’O du
 24 nov. 1999, avec effet au 1er janvier 2000 (RO 2000 174).
 163 Introduit par le ch. I de l’O du 6 nov. 1996, en vigueur depuis le 1er janv. 1997
 (RO 1996 3071).
@@ -2112,18 +2111,18 @@ donné lieu à une indemnisation pour cause de réduction de l’horaire de trav
 
 164
 
-Introduit par le ch. I de l’O du 25 avril 1985, en vigueur depuis le 1er juil. 1985
+Introduit par le ch. I de l’O du 25 avr. 1985, en vigueur depuis le 1er juil. 1985
 (RO 1985 648).
 165 Introduit par le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003
 (RO 2003 1828).
-166 Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le
-1er juil. 2003 (RO 2003 1828).
+166 Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003
+(RO 2003 1828).
 
 30
 
-837.02
+O sur l’assurance-chômage
 
-OACI
+837.02
 
 2 Pour chacune des ces périodes de décompte, on déduit de la perte de travail à pren-
 
@@ -2138,7 +2137,8 @@ trois jours d’attente dès la 7e période de décompte.
 
 3 Lorsque le Conseil fédéral prolonge la durée maximale de l’indemnisation (art. 35,
 
-al. 2, LACI, et 57b OACI), on déduit de la perte de travail à prendre en considération, un jour d’attente pour chaque période de décompte.167
+al. 2, LACI, et 57b de la présente ordonnance), un jour d’attente est déduit de la
+perte de travail à prendre en considération pour chaque période de décompte.167
 Art. 51
 
 Pertes de travail consécutives à des mesures prises par les autorités
@@ -2183,8 +2183,8 @@ de travail individuel.
 
 167
 
-Introduit par le ch. I de l’O du 19 sept. 2003 (RO 2003 3491). Nouvelle teneur selon le ch.
-I de l’O du 19 oct. 2011, en vigueur du 1er janv. 2012 au 31 déc. 2013 (RO 2011 4771).
+Introduit par le ch. I de l’O du 19 sept. 2003 (RO 2003 3491). Nouvelle teneur selon le
+ch. I de l’O du 13 janv. 2016, en vigueur du 1er fév. 2016 au 31 juil. 2017 (RO 2016 351).
 
 31
 
@@ -2194,8 +2194,8 @@ Assurance-chômage
 
 Art. 51a168
 
-Perte de travail due à une baisse de la clientèle imputable
-aux conditions météorologiques
+Perte de travail due à une baisse de la clientèle imputable aux
+conditions météorologiques
 (art. 32, al. 3, LACI)
 
 1 Une perte de travail est prise en considération lorsqu’elle est imputable à des con-
@@ -2250,15 +2250,15 @@ son entreprise.
 32
 
 Introduit par le ch. I de l’O du 28 août 1991, en vigueur depuis le 1er janv. 1992
-(RO 1991 2132). Selon le ch. II de ladite modification, le délai d’attente de deux semaines
-selon l’al. 4 peut commencer à courir avant l’entrée en vigueur de la présente
-modification, dans la mesure où la réduction de l’horaire a été annoncée
+(RO 1991 2132). Selon le ch. II de ladite mod., le délai d’attente de deux semaines selon
+l’al. 4 peut commencer à courir avant l’entrée en vigueur de la présente mod., dans la
+mesure où la réduction de l’horaire a été annoncée
 
-837.02
-
-OACI
+O sur l’assurance-chômage
 
 Art. 53
+
+837.02
 
 Période de décompte
 (art. 32, al. 5, LACI)
@@ -2374,20 +2374,20 @@ travail doit être instaurée en raison de circonstances subites et imprévisibl
 
 171
 
-Nouvelle teneur selon le ch. I de l’O du 11 mars 2011, en vigueur depuis le 1er avril 2011
+Nouvelle teneur selon le ch. I de l’O du 11 mars 2011, en vigueur depuis le 1er avr. 2011
 (RO 2011 1179).
-172 Introduit par le ch. I de l’O du 11 déc. 1995, en vigueur depuis le 1er janv. 1996 (RO 1996
-295).
+172 Introduit par le ch. I de l’O du 11 déc. 1995, en vigueur depuis le 1er janv. 1996
+(RO 1996 295).
 173 Introduit pa le ch. I de l’O du 11 fév. 2009 (RO 2009 1027). Nouvelle teneur selon le ch. I
-de l’O du 19 oct. 2011, en vigueur du 1er janv. 2012 au 31 déc. 2013 (RO 2011 4771).
-174 Nouvelle teneur selon le ch. I de l’O du 11 mars 2011, en vigueur depuis le 1er avril 2011
+de l’O du 13 janv. 2016, en vigueur du 1er fév. 2016 au 31 juil. 2017 (RO 2016 351).
+174 Nouvelle teneur selon le ch. I de l’O du 11 mars 2011, en vigueur depuis le 1er avr. 2011
 (RO 2011 1179).
 
 34
 
-837.02
+O sur l’assurance-chômage
 
-OACI
+837.02
 
 2 Lorsque, au sein d’une entreprise, les possibilités de travail dépendent de l’entrée
 
@@ -2526,9 +2526,9 @@ Introduit par le ch. I de l’O du 28 août 1991, en vigueur depuis le 1er janv.
 
 36
 
-837.02
+O sur l’assurance-chômage
 
-OACI
+837.02
 
 3 Sur mandat de la caisse, l’employeur compense autant que possible les diminutions
 
@@ -2537,9 +2537,11 @@ pas encore été versées. La caisse est tenue d’exiger de l’assuré le remb
 diminutions qui ne peuvent être compensées.
 
 Chapitre 3
-Art. 65
 
 L’indemnité en cas d’intempéries
+
+Art. 65
+
 Branches d’activité avec droit à l’indemnité en cas d’intempéries
 (art. 42, al. 1 et 2, LACI)
 
@@ -2572,7 +2574,8 @@ pêche professionnelle;
 
 h.178 transports dans la mesure où les véhicules sont occupés exclusivement au
 transport de matériaux d’excavation et de construction vers ou à partir des
-chantiers ou au transport de matériaux provenant de lieux d’extraction de sable et de gravier;
+chantiers ou au transport de matériaux provenant de lieux d’extraction de
+sable et de gravier;
 i.179 scierie.
 2 …180
 3 De surcroît, l’indemnité en cas d’intempéries peut être versée aux seules exploita-
@@ -2588,13 +2591,13 @@ inhabituelle ou de pluies intempestives.181
 
 Nouvelle teneur selon le ch. I de l’O du 11 déc. 1995, en vigueur depuis le 1er janv. 1996
 (RO 1996 295).
-Introduite par le ch. I de l’O du 25 avril 1985, en vigueur depuis le 1er juil. 1985
+Introduite par le ch. I de l’O du 25 avr. 1985, en vigueur depuis le 1er juil. 1985
 (RO 1985 648).
-Introduite par le ch. I de l’O du 25 avril 1985, en vigueur depuis le 1er juil. 1985
+Introduite par le ch. I de l’O du 25 avr. 1985, en vigueur depuis le 1er juil. 1985
 (RO 1985 648).
 Abrogé par le ch. I de l’O du 28 août 1991, avec effet au 1er janv. 1992 (RO 1991 2132).
-Nouvelle teneur selon le ch. I de l’O du 25 avril 1985, en vigueur depuis le
-1er juil. 1985 (RO 1985 648).
+Nouvelle teneur selon le ch. I de l’O du 25 avr. 1985, en vigueur depuis le 1er juil. 1985
+(RO 1985 648).
 
 37
 
@@ -2651,19 +2654,19 @@ Est réputé jour entier de travail le cinquième de la durée normale du travai
 
 182
 
-Nouvelle teneur selon le ch. I de l’O du 25 avril 1985, en vigueur depuis le
-1er juil. 1985 (RO 1985 648).
+Nouvelle teneur selon le ch. I de l’O du 25 avr. 1985, en vigueur depuis le 1er juil. 1985
+(RO 1985 648).
 183 Abrogé par le ch. I de l’O du 24 nov. 1999, avec effet au 1er janv. 2000 (RO 2000 174).
 184 Introduit par le ch. I de l’O du 24 nov. 1999, en vigueur depuis le 1er janv. 2000
 (RO 2000 174).
 
 38
 
-837.02
-
-OACI
+O sur l’assurance-chômage
 
 Art. 67a185
+
+837.02
 
 Délai d’attente
 (art. 43, al. 3, LACI)
@@ -2789,11 +2792,11 @@ Introduit par le ch. I de l’O du 28 août 1991, en vigueur depuis le 1er janv.
 
 40
 
-837.02
-
-OACI
+O sur l’assurance-chômage
 
 Art. 75a191
+
+837.02
 
 Même rapport de travail
 (art. 52, al. 1, LACI)
@@ -2813,8 +2816,9 @@ Art. 76
 Cotisations aux assurances sociales
 (art. 52, al. 2, LACI)
 
-1 La caisse prélève sur l’indemnité en cas d’insolvabilité les cotisations (parts du travailleur et de l’employeur) à:
+1 La caisse prélève sur l’indemnité en cas d’insolvabilité les cotisations (parts du tra-
 
+vailleur et de l’employeur) à:
 a.
 
 l’AVS/AI/APG et l’assurance-chômage à l’intention de la caisse de compensation AVS de l’employeur;
@@ -2869,7 +2873,7 @@ part.
 191
 
 Introduit par le ch. I de l’O du 28 mai 2003 (RO 2003 1828). Nouvelle teneur selon le ch.
-I de l’O du 11 mars 2011, en vigueur depuis le 1er avril 2011 (RO 2011 1179).
+I de l’O du 11 mars 2011, en vigueur depuis le 1er avr. 2011 (RO 2011 1179).
 
 41
 
@@ -2927,21 +2931,23 @@ renoncer à faire valoir la créance.
 
 RS 281.1
 Introduit par le ch. I de l’O du 28 août 1991 (RO 1991 2132). Nouvelle teneur selon le ch.
-I de l’O du 11 mars 2011, en vigueur depuis le 1er avril 2011 (RO 2011 1179).
+I de l’O du 11 mars 2011, en vigueur depuis le 1er avr. 2011 (RO 2011 1179).
 
-837.02
-
-OACI
+O sur l’assurance-chômage
 
 Chapitre 5
 Section 1
-Art. 81
 
 Mesures relatives au marché du travail194
 Reconversion, perfectionnement, intégration
-Participation à une mesure de formation ou d’emploi195
-(art. 60 et 64a LACI)196
 
+Art. 81
+
+Participation à une mesure de formation ou d’emploi195
+
+837.02
+
+(art. 60 et 64a LACI)196
 1 L’autorité cantonale ne peut enjoindre à l’assuré de participer à une mesure de
 
 formation ou d’emploi ou approuver sa participation à une telle mesure qu’à la condition que celle-ci soit organisée par des personnes qualifiées et selon un programme
@@ -2979,17 +2985,17 @@ réinsertion sur le marché du travail est difficile.200
 
 Nouvelle teneur selon le ch. I de l’O du 19 nov. 2003, en vigueur depuis le 1er janv. 2004
 (RO 2003 4861).
-Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le
-1er juil. 2003 (RO 2003 1828).
 Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003
 (RO 2003 1828).
 Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003
 (RO 2003 1828).
 Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003
 (RO 2003 1828).
-Introduit par le ch. I de l’O du 11 déc. 1995, en vigueur depuis le 1er janv. 1996 (RO 1996
-295).
-Introduit par le ch. I de l’O du 11 mars 2011, en vigueur depuis le 1er avril 2011
+Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003
+(RO 2003 1828).
+Introduit par le ch. I de l’O du 11 déc. 1995, en vigueur depuis le 1er janv. 1996
+(RO 1996 295).
+Introduit par le ch. I de l’O du 11 mars 2011, en vigueur depuis le 1er avr. 2011
 (RO 2011 1179).
 
 43
@@ -3047,17 +3053,17 @@ cantonale au moins quatre semaines avant le début de la mesure concernée. L’
 Introduit par le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003
 (RO 2003 1828).
 202 Introduit par le ch. I de l’O du 28 mai 2003 (RO 2003 1828). Abrogé par le ch. I de l’O du
-11 mars 2011, avec effet au 1er avril 2011 (RO 2011 1179).
+11 mars 2011, avec effet au 1er avr. 2011 (RO 2011 1179).
 203 Introduit par le ch. I de l’O du 28 mai 2003 (RO 2003 1828). Nouvelle teneur selon le ch.
-I de l’O du 11 mars 2011, en vigueur depuis le 1er avril 2011 (RO 2011 1179).
+I de l’O du 11 mars 2011, en vigueur depuis le 1er avr. 2011 (RO 2011 1179).
 204 Introduit par le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003
 (RO 2003 1828).
 
 44
 
-837.02
+O sur l’assurance-chômage
 
-OACI
+837.02
 
 rité cantonale transmet ces demandes, accompagnées de son préavis, à l’organe de
 compensation, sauf lorsqu’elle possède la compétence décisionnelle visée à l’al. 4.
@@ -3101,10 +3107,10 @@ visées dans la LACI.
 
 205
 
-Nouvelle teneur selon le ch. I de l’O du 11 mars 2011, en vigueur depuis le 1er avril 2011
+Nouvelle teneur selon le ch. I de l’O du 11 mars 2011, en vigueur depuis le 1er avr. 2011
 (RO 2011 1179).
-206 Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le
-1er juil. 2003 (RO 2003 1828).
+206 Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003
+(RO 2003 1828).
 207 Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003
 (RO 2003 1828).
 208 Nouvelle teneur selon le ch. I de l’O du 19 nov. 2003, en vigueur depuis le 1er janv. 2004
@@ -3172,20 +3178,20 @@ que les achats importants de matériel de cours peuvent être remises à la cais
 les réglera directement.
 209
 
-Nouvelle teneur selon le ch. I de l’O du 11 mars 2011, en vigueur depuis le 1er avril 2011
+Nouvelle teneur selon le ch. I de l’O du 11 mars 2011, en vigueur depuis le 1er avr. 2011
 (RO 2011 1179).
 210 Introduit par le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003
 (RO 2003 1828).
-211 Nouvelle teneur selon le ch. I de l’O du 11 mars 2011, en vigueur depuis le 1er avril 2011
+211 Nouvelle teneur selon le ch. I de l’O du 11 mars 2011, en vigueur depuis le 1er avr. 2011
 (RO 2011 1179).
-212 Nouvelle teneur selon le ch. I de l’O du 11 mars 2011, en vigueur depuis le 1er avril 2011
+212 Nouvelle teneur selon le ch. I de l’O du 11 mars 2011, en vigueur depuis le 1er avr. 2011
 (RO 2011 1179).
 
 46
 
-837.02
+O sur l’assurance-chômage
 
-OACI
+837.02
 
 2 Le remboursement n’a pas lieu lorsque l’assuré ne l’a pas fait valoir au plus tard
 
@@ -3206,7 +3212,6 @@ Art. 88214
 
 Frais à prendre en compte pour l’organisation d’une mesure
 de formation
-
 (art. 59cbis, al. 2, LACI)215
 
 1 Sont réputés frais à prendre en compte pour l’organisation d’une mesure de forma-
@@ -3241,15 +3246,17 @@ les frais nécessaires de projet, de capital investi et de locaux.
 2 L’organisation responsable de la mesure de formation dresse un inventaire du
 
 matériel didactique et autre acheté à l’aide des contributions de l’assurancechômage. Ce matériel ne peut être aliéné qu’avec l’accord de l’organe de compensation. Le produit de la vente correspondant à la part de la subvention versée est restitué au fonds de compensation.
+Art. 89216
 
 213
 
-Nouvelle teneur selon le ch. I de l’O du 11 mars 2011, en vigueur depuis le 1er avril 2011
+Nouvelle teneur selon le ch. I de l’O du 11 mars 2011, en vigueur depuis le 1er avr. 2011
 (RO 2011 1179).
 214 Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003
 (RO 2003 1828).
-215 Nouvelle teneur selon le ch. I de l’O du 11 mars 2011, en vigueur depuis le 1er avril 2011
+215 Nouvelle teneur selon le ch. I de l’O du 11 mars 2011, en vigueur depuis le 1er avr. 2011
 (RO 2011 1179).
+216 Abrogé par le ch. I de l’O du 28 mai 2003, avec effet au 1er juil. 2003 (RO 2003 1828).
 
 47
 
@@ -3257,7 +3264,6 @@ Nouvelle teneur selon le ch. I de l’O du 11 mars 2011, en vigueur depuis le 1e
 
 Assurance-chômage
 
-Art. 89216
 Art. 90
 
 Allocations d’initiation au travail
@@ -3294,35 +3300,6 @@ verse à son tour à l’assuré avec le salaire convenu.
 5 L’organe de compensation peut donner des directives pour le calcul des alloca-
 
 tions.
-
-216
-217
-218
-219
-220
-221
-222
-
-48
-
-Abrogé par le ch. I de l’O du 28 mai 2003, avec effet au 1er juil. 2003 (RO 2003 1828).
-Nouvelle teneur selon le ch. I de l’O du 19 nov. 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 4861).
-Nouvelle teneur selon le ch. I de l’O du 11 mars 2011, en vigueur depuis le 1er avril 2011
-(RO 2011 1179).
-Introduite par le ch. I de l’O du 11 mars 2011, en vigueur depuis le 1er avril 2011
-(RO 2011 1179).
-Nouvelle teneur selon le ch. I de l’O du 11 déc. 1995, en vigueur depuis le 1er janv. 1996
-(RO 1996 295).
-Introduit par le ch. I de l’O du 28 août 1991, en vigueur depuis le 1er janv. 1992
-(RO 1991 2132).
-Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003
-(RO 2003 1828).
-
-837.02
-
-OACI
-
 Art. 90a223
 
 Allocations de formation
@@ -3331,6 +3308,38 @@ Allocations de formation
 1 Sont réputées hautes écoles spécialisées les ETS, les ESCEA, les écoles supérieu-
 
 res d’arts appliqués, les écoles supérieures d’enseignement ménager, les autres établissements de formation, suisses ou étrangers, reconnus comme hautes écoles
+217
+218
+219
+220
+221
+222
+223
+224
+
+48
+
+Nouvelle teneur selon le ch. I de l’O du 19 nov. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 4861).
+Nouvelle teneur selon le ch. I de l’O du 11 mars 2011, en vigueur depuis le 1er avr. 2011
+(RO 2011 1179).
+Introduite par le ch. I de l’O du 11 mars 2011, en vigueur depuis le 1er avr. 2011
+(RO 2011 1179).
+Nouvelle teneur selon le ch. I de l’O du 11 déc. 1995, en vigueur depuis le 1er janv. 1996
+(RO 1996 295).
+Introduit par le ch. I de l’O du 28 août 1991, en vigueur depuis le 1er janv. 1992
+(RO 1991 2132).
+Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003
+(RO 2003 1828).
+Introduit par le ch. I de l’O du 11 déc. 1995, en vigueur depuis le 1er janv. 1996 (RO 1996
+295).
+Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003
+(RO 2003 1828).
+
+O sur l’assurance-chômage
+
+837.02
+
 spécialisées, ainsi que les écoles ayant une durée de formation comparable et qui
 relèvent de la compétence des cantons.
 2 Lorsque la formation envisagée est sanctionnée par un certificat fédéral de capacité
@@ -3358,9 +3367,10 @@ suivant s’il remplit les conditions fixées à l’art. 8 LACI.228
 7 Les demandes d’allocations de formation doivent être présentées par l’assuré à
 
 l’autorité cantonale huit semaines avant le début de la formation.
+8 En règle générale, l’autorité cantonale communique sa décision à l’assuré dans les
 
-223
-224
+quatre semaines après l’expédition de la demande.
+
 225
 
 226
@@ -3368,19 +3378,15 @@ l’autorité cantonale huit semaines avant le début de la formation.
 228
 229
 
-Introduit par le ch. I de l’O du 11 déc. 1995, en vigueur depuis le 1er janv. 1996 (RO 1996
-295).
-Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le
-1er juil. 2003 (RO 2003 1828).
 [RO 1979 1687, 1985 660 ch. I 21, 1987 600 art. 17 ch. 3, 1991 857 annexe ch. 4,
 1992 288 annexe ch. 17 2521 art. 55 ch. 1, 1996 2588 art. 25 al. 2 et annexe ch. 1,
 1998 1822 art. 2, 1999 2374 ch. I 2, 2003 187 annexe ch. II 2. RO 2003 4557
 annexe ch. I 1]. Actuellement «LF du 13 déc. 2002» (RS 412.10).
 Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003
 (RO 2003 1828).
-Nouvelle teneur selon le ch. I de l’O du 11 mars 2011, en vigueur depuis le 1er avril 2011
+Nouvelle teneur selon le ch. I de l’O du 11 mars 2011, en vigueur depuis le 1er avr. 2011
 (RO 2011 1179).
-Nouvelle teneur selon le ch. I de l’O du 11 mars 2011, en vigueur depuis le 1er avril 2011
+Nouvelle teneur selon le ch. I de l’O du 11 mars 2011, en vigueur depuis le 1er avr. 2011
 (RO 2011 1179).
 Abrogé par le ch. I de l’O du 28 mai 2003, avec effet au 1er juil. 2003 (RO 2003 1828).
 
@@ -3389,10 +3395,6 @@ Abrogé par le ch. I de l’O du 28 mai 2003, avec effet au 1er juil. 2003 (RO 2
 837.02
 
 Assurance-chômage
-
-8 En règle générale, l’autorité cantonale communique sa décision à l’assuré dans les
-
-quatre semaines après l’expédition de la demande.
 
 Section 2
 
@@ -3442,29 +3444,30 @@ Désavantage financier par rapport à l’activité précédente
 (art. 68, al. 3, LACI)
 
 L’assuré subit un désavantage financier lorsque, dans sa nouvelle activité:
-a.
 
 230
 
+a.
+
 son gain n’atteint pas, après déduction des dépenses nécessaires (frais de déplacement, de logement et de subsistance), le gain assuré obtenu avant le
 chômage (art. 23, al. 1, LACI), déduction faite des dépenses correspondantes; et que
-
-Nouvelle teneur selon le ch. I de l’O du 11 mars 2011, en vigueur depuis le 1er avril 2011
-(RO 2011 1179).
-231 Nouvelle teneur selon le ch. I de l’O du 11 mars 2011, en vigueur depuis le 1er avril 2011
-(RO 2011 1179).
-
-50
-
-OACI
-
-837.02
 
 b.
 
 les dépenses nécessaires (frais de déplacement, de logement et de subsistance) sont plus élevées que les dépenses correspondantes avant le chômage.
 
+Nouvelle teneur selon le ch. I de l’O du 11 mars 2011, en vigueur depuis le 1er avr. 2011
+(RO 2011 1179).
+231 Nouvelle teneur selon le ch. I de l’O du 11 mars 2011, en vigueur depuis le 1er avr. 2011
+(RO 2011 1179).
+
+50
+
+O sur l’assurance-chômage
+
 Art. 95
+
+837.02
 
 Versement des prestations et avances
 (art. 19 LPGA, et 59c, al. 1, et 68, LACI)232
@@ -3503,7 +3506,6 @@ Demande d’indemnités journalières236
 
 1 La demande doit contenir au moins:
 
-a.
 232
 233
 234
@@ -3511,25 +3513,9 @@ a.
 236
 237
 
+a.
+
 des informations sur les connaissances professionnelles de l’assuré;
-Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le
-1er juil. 2003 (RO 2003 1828).
-Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003
-(RO 2003 1828).
-Introduit par le ch. I de l’O du 11 déc. 1995 (RO 1996 295). Nouvelle teneur selon le
-ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003 (RO 2003 1828).
-Introduit par le ch. I de l’O du 11 déc. 1995, en vigueur depuis le 1er janv. 1996 (RO 1996
-295).
-Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le
-1er juil. 2003 (RO 2003 1828).
-Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003
-(RO 2003 1828).
-
-51
-
-837.02
-
-Assurance-chômage
 
 b.
 
@@ -3537,7 +3523,25 @@ une pièce justificative attestant qu’il possède des connaissances en gestion
 d’entreprise ou une attestation certifiant qu’il a acquis ces connaissances
 dans un cours, et
 
+Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003
+(RO 2003 1828).
+Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003
+(RO 2003 1828).
+Introduit par le ch. I de l’O du 11 déc. 1995 (RO 1996 295). Nouvelle teneur selon le ch. I
+de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003 (RO 2003 1828).
+Introduit par le ch. I de l’O du 11 déc. 1995, en vigueur depuis le 1er janv. 1996 (RO 1996
+295).
+Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003
+(RO 2003 1828).
+Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003
+(RO 2003 1828).
+
+51
+
+837.02
 c.
+
+Assurance-chômage
 
 un descriptif du projet dans ses grandes lignes qui renseigne notamment
 1. sur la conception présidant à la future activité indépendante, sur le produit ou le service que l’assuré se propose d’offrir, sur ses débouchés et
@@ -3560,11 +3564,10 @@ Demande de prise en charge des risques de perte sans
 indemnités journalières
 (art. 71b, al. 2, LACI)
 
-1 La demande doit être présentée à l’autorité cantonale dans les 35 premières semai-
+1 La demande doit être présentée à l’autorité cantonale dans les 35 premières se-
 
-nes de chômage contrôlé. Elle doit contenir un projet mis au point et des documents
-détaillés relatifs au besoin en capital ainsi qu’au financement pendant la première
-année d’activité.
+maines de chômage contrôlé. Elle doit contenir un projet mis au point et des documents détaillés relatifs au besoin en capital ainsi qu’au financement pendant la
+première année d’activité.
 2 L’autorité cantonale examine si les conditions visées à l’art. 71b, al. 1, let. a à c,
 
 LACI et à l’art. 95b, al. 1, let. a et b, sont remplies et soumet les documents reçus à
@@ -3581,6 +3584,8 @@ cantonale.
 financières aux organisations de cautionnement en faveur des petites et moyennes
 entreprises241, le fonds de compensation prend à sa charge la couverture de 20 %
 supplémentaires des risques de perte au profit de l’organisation de cautionnement.
+L’autorité cantonale rend une décision sur le montant garanti par le fonds de compensation.
+
 238
 
 Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003
@@ -3588,17 +3593,16 @@ Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er
 239 Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003
 (RO 2003 1828).
 240 Introduit par le ch. I de l’O du 11 déc. 1995 (RO 1996 295). Nouvelle teneur selon le ch. I
-de l’O du 11 mars 2011, en vigueur depuis le 1er avril 2011 (RO 2011 1179).
+de l’O du 11 mars 2011, en vigueur depuis le 1er avr. 2011 (RO 2011 1179).
 241 RS 951.25
 
 52
 
-837.02
+O sur l’assurance-chômage
 
-OACI
-
-L’autorité cantonale rend une décision sur le montant garanti par le fonds de compensation.
 Art. 95d242
+
+837.02
 
 Demande de prise en charge des risques de perte avec indemnités
 journalières
@@ -3633,6 +3637,11 @@ cantonale.
 délai-cadre d’indemnisation dès que l’assuré qui a épuisé son droit à l’indemnité
 remplit les conditions d’ouverture de ce délai-cadre.248
 
+Section 3
+
+Autres mesures
+
+Art. 96249
 242
 243
 244
@@ -3640,20 +3649,22 @@ remplit les conditions d’ouverture de ce délai-cadre.248
 246
 247
 248
+249
 
-Introduit par le ch. I de l’O du 11 déc. 1995 (RO 1996 295). Nouvelle teneur selon le
-ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003 (RO 2003 1828).
-Nouvelle teneur selon le ch. I de l’O du 11 mars 2011, en vigueur depuis le 1er avril 2011
+Introduit par le ch. I de l’O du 11 déc. 1995 (RO 1996 295). Nouvelle teneur selon le ch. I
+de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003 (RO 2003 1828).
+Nouvelle teneur selon le ch. I de l’O du 11 mars 2011, en vigueur depuis le 1er avr. 2011
 (RO 2011 1179).
-Nouvelle teneur selon le ch. I de l’O du 11 mars 2011, en vigueur depuis le 1er avril 2011
+Nouvelle teneur selon le ch. I de l’O du 11 mars 2011, en vigueur depuis le 1er avr. 2011
 (RO 2011 1179).
-Introduit par le ch. I de l’O du 11 déc. 1995, en vigueur depuis le 1er janv. 1996 (RO 1996
-295).
-Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le
-1er juil. 2003 (RO 2003 1828).
-Abrogé par le ch. I de l’O du 11 mars 2011, avec effet au 1er avril 2011 (RO 2011 1179).
+Introduit par le ch. I de l’O du 11 déc. 1995, en vigueur depuis le 1er janv. 1996
+(RO 1996 295).
+Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003
+(RO 2003 1828).
+Abrogé par le ch. I de l’O du 11 mars 2011, avec effet au 1er avr. 2011 (RO 2011 1179).
 Introduit par le ch. I de l’O du 28 mai 2003 (RO 2003 1828). Nouvelle teneur selon le ch.
-I de l’O du 11 mars 2011, en vigueur depuis le 1er avril 2011 (RO 2011 1179).
+I de l’O du 11 mars 2011, en vigueur depuis le 1er avr. 2011 (RO 2011 1179).
+Abrogé par le ch. I de l’O du 11 mars 2011, avec effet au 1er avr. 2011 (RO 2011 1179).
 
 53
 
@@ -3661,11 +3672,6 @@ I de l’O du 11 mars 2011, en vigueur depuis le 1er avril 2011 (RO 2011 1179).
 
 Assurance-chômage
 
-Section 3
-
-Autres mesures
-
-Art. 96249
 Art. 96a250
 Art. 97251
 
@@ -3716,25 +3722,6 @@ est restitué au fonds de compensation.
 5 L’allocation de subventions pour les mesures d’emploi peut être assortie de char-
 
 ges.
-
-249
-250
-
-Abrogé par le ch. I de l’O du 11 mars 2011, avec effet au 1er avril 2011 (RO 2011 1179).
-Introduit par le ch. I 6 de l’O du 11 août 1999 sur le programme de stabilisation 1998
-(RO 1999 2387). Abrogé par le ch. I de l’O du 11 mars 2011, avec effet au 1er avril 2011
-(RO 2011 1179).
-251 Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003
-(RO 2003 1828).
-252 Nouvelle teneur selon le ch. I de l’O du 11 mars 2011, en vigueur depuis le 1er avril 2011
-(RO 2011 1179).
-
-54
-
-837.02
-
-OACI
-
 Art. 97a253
 
 Participation financière de l’employeur aux stages professionnels
@@ -3744,6 +3731,24 @@ L’employeur prend à sa charge 25 % mais au moins 500 francs de l’indemnité
 journalière de stage brute ou de la contribution mensuelle visée à l’art. 98 versée à
 l’assuré. Le montant minimal est réduit proportionnellement en cas de travail à
 temps partiel. L’autorité cantonale peut fixer un pourcentage plus élevé. La caisse de
+250
+
+Introduit par le ch. I 6 de l’O du 11 août 1999 sur le programme de stabilisation 1998
+(RO 1999 2387). Abrogé par le ch. I de l’O du 11 mars 2011, avec effet au 1er avr. 2011
+(RO 2011 1179).
+251 Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003
+(RO 2003 1828).
+252 Nouvelle teneur selon le ch. I de l’O du 11 mars 2011, en vigueur depuis le 1er avr. 2011
+(RO 2011 1179).
+253 Introduit par le ch. I de l’O du 11 déc. 1995 (RO 1996 295). Nouvelle teneur selon le ch. I
+de l’O du 11 mars 2011, en vigueur depuis le 1er avr. 2011 (RO 2011 1179).
+
+54
+
+O sur l’assurance-chômage
+
+837.02
+
 chômage de l’assuré établit un décompte à l’intention de l’employeur à la fin de la
 mesure.
 Art. 97b254
@@ -3773,17 +3778,30 @@ pour toutes les personnes menacées de chômage au sein de l’entreprise. L’a
 cantonale transmet la demande avec son préavis, dans un délai de deux semaines, à
 l’organe de compensation, qui statue dans un délai d’une semaine. L’art. 59c, al. 4,
 LACI est réservé.
+Art. 98b257
+Art. 99258
+Art. 99a259
 
-253
+254
+255
+256
+257
+
+258
+259
 
 Introduit par le ch. I de l’O du 11 déc. 1995 (RO 1996 295). Nouvelle teneur selon le ch. I
-de l’O du 11 mars 2011, en vigueur depuis le 1er avril 2011 (RO 2011 1179).
-254 Introduit par le ch. I de l’O du 11 déc. 1995 (RO 1996 295). Nouvelle teneur selon le ch. I
-de l’O du 11 mars 2011, en vigueur depuis le 1er avril 2011 (RO 2011 1179).
-255 Nouvelle teneur selon le ch. I de l’O du 11 mars 2011, en vigueur depuis le 1er avril 2011
+de l’O du 11 mars 2011, en vigueur depuis le 1er avr. 2011 (RO 2011 1179).
+Nouvelle teneur selon le ch. I de l’O du 11 mars 2011, en vigueur depuis le 1er avr. 2011
 (RO 2011 1179).
-256 Introduit par le ch. I de l’O du 28 août 1991 (RO 1991 2132). Nouvelle teneur selon le
+Introduit par le ch. I de l’O du 28 août 1991 (RO 1991 2132). Nouvelle teneur selon le
 ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003 (RO 2003 1828).
+Introduit par le ch. I de l’O du 6 nov. 1996 (RO 1996 3071). Abrogé par l’art. 13 de l’O
+du 19 nov. 2003 sur le financement de l’assurance-chômage, avec effet au 1er juil. 2003
+(RO 2003 4863).
+Abrogé par le ch. I de l’O du 15 nov. 2000, avec effet au 1er janv. 2001 (RO 2000 3097).
+Introduit par le ch. I de l’O du 6 nov. 1996 (RO 1996 3071). Abrogé par le ch. I de l’O du
+15 nov. 2000, avec effet au 1er janv. 2001 (RO 2000 3097).
 
 55
 
@@ -3791,13 +3809,10 @@ ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003 (RO 2003 1828
 
 Assurance-chômage
 
-Art. 98b257
-Art. 99258
-Art. 99a259
 Art. 100
 
-Subventions destinées à promouvoir la recherche en matière
-de marché de l’emploi
+Subventions destinées à promouvoir la recherche en matière de
+marché de l’emploi
 (art. 73 LACI)260
 
 1 En règle générale sont pris en compte:
@@ -3825,50 +3840,49 @@ compensation au moins trois mois avant le début de la réalisation du projet.26
 5 Le bénéficiaire des subventions rend compte des résultats de la recherche à l’orga-
 
 ne de compensation, à l’intention de la commission de surveillance.262
-
-257
-
-258
-259
-260
-261
-262
-
-56
-
-Introduit par le ch. I de l’O du 6 nov. 1996 (RO 1996 3071). Abrogé par l’art. 13 de l’O
-du 19 nov. 2003 sur le financement de l’assurance-chômage, avec effet au 1er juil. 2003
-(RO 2003 4863).
-Abrogé par le ch. I de l’O du 15 nov. 2000, avec effet au 1er janv. 2001 (RO 2000 3097).
-Introduit par le ch. I de l’O du 6 nov. 1996 (RO 1996 3071). Abrogé par le ch. I de l’O du
-15 nov. 2000, avec effet au 1er janv. 2001 (RO 2000 3097).
-Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le
-1er juil. 2003 (RO 2003 1828).
-Introduit par le ch. I de l’O du 25 avril 1985, en vigueur depuis le 1er juil. 1985
-(RO 1985 648).
-Introduit par le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003
-(RO 2003 1828).
-
-837.02
-
-OACI
-
 Art. 101 et 102263
 Art. 102a et 102b264
 Art. 102c265
 
 Titre 3
 Chapitre 1
-Art. 103
 
 Organisation et financement
 Caisses de chômage
+
+Art. 103
+
 Communication obligatoire des caisses
 (art. 79, al. 1, LACI)
 
 Les caisses communiquent au SECO les noms des responsables de leur gestion ainsi
 que tout changement parmi ces personnes.
+260
+261
+262
+263
+264
+265
+
+56
+
+Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003
+(RO 2003 1828).
+Introduit par le ch. I de l’O du 25 avr. 1985, en vigueur depuis le 1er juil. 1985
+(RO 1985 648).
+Introduit par le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003
+(RO 2003 1828).
+Abrogés par le ch. I de l’O du 28 mai 2003, avec effet au 1er juil. 2003 (RO 2003 1828).
+Introduits par le ch. I de l’O du 11 déc. 1995 (RO 1996 295). Abrogés par le ch. I de l’O
+du 28 mai 2003, avec effet au 1er juil. 2003 (RO 2003 1828).
+Introduit par le ch. I de l’O du 29 juin 2005 (RO 2005 3591). Abrogé par le ch. I de l’O
+du 11 mars 2011, avec effet au 1er avr. 2011 (RO 2011 1179).
+
+O sur l’assurance-chômage
+
 Art. 104
+
+837.02
 
 Forme des versements
 (art. 79, al. 3, LACI)
@@ -3894,30 +3908,6 @@ Compte d’exploitation mensuel
 
 A la fin de chaque mois, les caisses établissent, conformément aux instructions de
 l’organe de compensation, un compte d’exploitation incluant les données statistiques
-
-263
-264
-265
-266
-267
-268
-
-Abrogés par le ch. I de l’O du 28 mai 2003, avec effet au 1er juil. 2003 (RO 2003 1828).
-Introduits par le ch. I de l’O du 11 déc. 1995 (RO 1996 295). Abrogés par le ch. I de l’O
-du 28 mai 2003, avec effet au 1er juil. 2003 (RO 2003 1828).
-Introduit par le ch. I de l’O du 29 juin 2005 (RO 2005 3591). Abrogé par le ch. I de l’O
-du 11 mars 2011, avec effet au 1er avril 2011 (RO 2011 1179).
-Abrogé par le ch. I de l’O du 11 mars 2011, avec effet au 1er avril 2011 (RO 2011 1179).
-Abrogé par le ch. I de l’O du 22 nov. 2000, avec effet au 1er janv. 2001 (RO 2000 2921).
-Nouvelle teneur selon le ch. I de l’O du 11 déc. 1995, en vigueur depuis le 1er janv. 1996
-(RO 1996 295).
-
-57
-
-837.02
-
-Assurance-chômage
-
 nécessaires. Elles le remettent à l’organe de compensation au plus tard le 10 du mois
 suivant.
 Art. 108269
@@ -3933,6 +3923,25 @@ l’organe de compensation.
 d’exploitation et le bilan de l’année comptable à l’organe de compensation à la fin
 du mois de janvier au plus tard.270
 
+266
+267
+268
+
+Abrogé par le ch. I de l’O du 11 mars 2011, avec effet au 1er avr. 2011 (RO 2011 1179).
+Abrogé par le ch. I de l’O du 22 nov. 2000, avec effet au 1er janv. 2001 (RO 2000 2921).
+Nouvelle teneur selon le ch. I de l’O du 11 déc. 1995, en vigueur depuis le 1er janv. 1996
+(RO 1996 295).
+269 Nouvelle teneur selon le ch. I de l’O du 28 août 1991, en vigueur depuis le 1er janv. 1992
+(RO 1991 2132).
+270 Nouvelle teneur selon le ch. I de l’O du 15 nov. 2000, en vigueur depuis le 1er janv. 2001
+(RO 2000 3097).
+
+57
+
+837.02
+
+Assurance-chômage
+
 Chapitre 2
 Section 1
 
@@ -3941,8 +3950,8 @@ Organe de compensation
 
 Art. 109271
 
-Contrôle de la gestion des organes d’exécution
-de l’assurance-chômage
+Contrôle de la gestion des organes d’exécution de
+l’assurance-chômage
 (art. 83 et 92, LACI)
 
 1 Les révisions de la gestion des organes d’exécution de l’assurance-chômage englo-
@@ -3972,32 +3981,6 @@ Contrôle des comptes et de l’inventaire
 1 L’organe de compensation et les bureaux fiduciaires qu’il a mandatés examinent
 
 chaque année les comptes des caisses. Ils procèdent à un contrôle périodique par
-
-269
-270
-271
-272
-273
-274
-
-58
-
-Nouvelle teneur selon le ch. I de l’O du 28 août 1991, en vigueur depuis le 1er janv. 1992
-(RO 1991 2132).
-Nouvelle teneur selon le ch. I de l’O du 15 nov. 2000, en vigueur depuis le 1er janv. 2001
-(RO 2000 3097).
-Nouvelle teneur selon le ch. I de l’O du 11 déc. 1995, en vigueur depuis le 1er janv. 1996
-(RO 1996 295).
-Introduite par le ch. I de l’O du 15 nov. 2000, en vigueur depuis le 1er janv. 2001
-(RO 2000 3097).
-Abrogé par le ch. I de l’O du 15 nov. 2000, avec effet au 1er janv. 2001 (RO 2000 3097).
-Introduit par le ch. I de l’O du 11 déc. 1995, en vigueur depuis le 1er janv. 1996 (RO 1996
-295).
-
-837.02
-
-OACI
-
 sondages de l’inventaire des placements financés par le fonds de compensation de
 l’assurance-chômage.
 2 Lorsque le fondateur d’une caisse a déjà mandaté un bureau fiduciaire de la révi-
@@ -4014,6 +3997,28 @@ Contrôle des applications informatiques
 
 L’organe de compensation et les bureaux fiduciaires qu’il a mandatés examinent
 périodiquement par sondages les applications informatiques ainsi que les aspects
+271
+272
+273
+274
+275
+
+58
+
+Nouvelle teneur selon le ch. I de l’O du 11 déc. 1995, en vigueur depuis le 1er janv. 1996
+(RO 1996 295).
+Introduite par le ch. I de l’O du 15 nov. 2000, en vigueur depuis le 1er janv. 2001
+(RO 2000 3097).
+Abrogé par le ch. I de l’O du 15 nov. 2000, avec effet au 1er janv. 2001 (RO 2000 3097).
+Introduit par le ch. I de l’O du 11 déc. 1995, en vigueur depuis le 1er janv. 1996 (RO 1996
+295).
+Introduit par le ch. I de l’O du 11 déc. 1995, en vigueur depuis le 1er janv. 1996 (RO 1996
+295).
+
+O sur l’assurance-chômage
+
+837.02
+
 techniques et les mesures de sécurité. Le contrôle porte spécialement sur le système
 de paiement des caisses de chômage et sur les applications concernant la comptabilité et les finances.
 Art. 110
@@ -4021,7 +4026,9 @@ Art. 110
 Révision des paiements et contrôles auprès de employeurs276
 (art. 28 et 46 LPGA, et 83, al. 1, let. d, et 83a, al. 3, LACI)277
 
-1 L’organe de compensation contrôle à intervalles réguliers, soit de manière approfondie soit par sondages, si les versements des caisses ont été effectués à bon
+1 L’organe de compensation contrôle à intervalles réguliers, soit de manière appro-
+
+fondie soit par sondages, si les versements des caisses ont été effectués à bon
 droit.278
 2 Les caisses conservent, dans leur intégralité et en bon ordre, les dossiers relatifs
 
@@ -4035,32 +4042,7 @@ l’obtention d’un versement.279
 
 quement par sondages auprès des employeurs les indemnités versées en cas de
 réduction de l’horaire de travail ou en cas d’intempéries.280
-275
-276
-277
-278
-279
-280
-
-Introduit par le ch. I de l’O du 11 déc. 1995, en vigueur depuis le 1er janv. 1996 (RO 1996
-295).
-Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le
-1er juil. 2003 (RO 2003 1828).
-Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le
-1er juil. 2003 (RO 2003 1828).
-Nouvelle teneur selon le ch. I de l’O du 28 août 1991, en vigueur depuis le 1er janv. 1992
-(RO 1991 2132).
-Nouvelle teneur selon le ch. I de l’O du 11 déc. 1995, en vigueur depuis le 1er janv. 1996
-(RO 1996 295).
-Introduit par le ch. I de l’O du 11 déc. 1995, en vigueur depuis le 1er janv. 1996 (RO 1996
-295).
-
-59
-
-837.02
 Art. 111
-
-Assurance-chômage
 
 Rapport et décision de révision281
 (art. 83, al. 1, let. d, 83a, al. 3, et 95, al. 2 et 3, LACI)282
@@ -4073,7 +4055,39 @@ délai de 60 jours, en règle générale.
 
 auprès de ce dernier. La caisse se charge de l’encaissement des éventuels montants à
 rembourser en se fondant sur la décision de l’organe de compensation.283
+
+276
+277
+278
+279
+280
+281
+282
+283
+
+Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003
+(RO 2003 1828).
+Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003
+(RO 2003 1828).
+Nouvelle teneur selon le ch. I de l’O du 28 août 1991, en vigueur depuis le 1er janv. 1992
+(RO 1991 2132).
+Nouvelle teneur selon le ch. I de l’O du 11 déc. 1995, en vigueur depuis le 1er janv. 1996
+(RO 1996 295).
+Introduit par le ch. I de l’O du 11 déc. 1995, en vigueur depuis le 1er janv. 1996
+(RO 1996 295).
+Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003
+(RO 2003 1828).
+Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003
+(RO 2003 1828).
+Introduit par le ch. I de l’O du 11 déc. 1995 (RO 1996 295). Nouvelle teneur selon le ch. I
+de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003 (RO 2003 1828).
+
+59
+
+837.02
 Art. 111a284
+
+Assurance-chômage
 
 Frais supplémentaires pour le contrôle de l’employeur en cas de
 perception abusive de prestations
@@ -4109,30 +4123,6 @@ ou compléter les pièces justificatives manquantes ou incomplètes.
 2 L’organe de compensation peut prolonger ce délai si la caisse présente par écrit,
 
 avant son expiration, une demande motivée.
-
-281
-282
-283
-284
-285
-
-60
-
-Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le
-1er juil. 2003 (RO 2003 1828).
-Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le
-1er juil. 2003 (RO 2003 1828).
-Introduit par le ch. I de l’O du 11 déc. 1995 (RO 1996 295). Nouvelle teneur selon le
-ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003 (RO 2003 1828).
-Introduit par le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003
-(RO 2003 1828).
-Introduit par le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003
-(RO 2003 1828).
-
-837.02
-
-OACI
-
 3 L’organe de compensation peut refuser les documents complétés tardivement lors-
 
 que la caisse a présenté à plusieurs reprises des dossiers incomplets ou mal tenus.
@@ -4150,7 +4140,21 @@ ficiaire et met du même coup les montants correspondants à la charge de la cai
 3 Pour les versements contestés dont on ne peut exiger le remboursement, l’organe
 
 de compensation fait valoir envers le fondateur ses prétentions éventuelles en dommages-intérêts.
+
+284
+
+Introduit par le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003
+(RO 2003 1828).
+285 Introduit par le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003
+(RO 2003 1828).
+
+60
+
+O sur l’assurance-chômage
+
 Art. 114286
+
+837.02
 
 Obligation du fondateur de la caisse et du canton de réparer
 le dommage
@@ -4177,20 +4181,7 @@ des caisses et aux cantons
 Le DEFR fixe la base de calcul appliquée par l’organe de compensation pour la
 bonification pour risque de responsabilité octroyée aux fondateurs des caisses et aux
 cantons, ainsi que le montant de la bonification et les modalités de son versement.
-
-286
-
-Nouvelle teneur selon le ch. I de l’O du 24 nov. 2010, en vigueur depuis le 1er janv. 2011,
-à l'exception de l'al. 2 qui entre en vigueur le 1er avril 2011 (RO 2010 5529).
-287 Introduit par le ch. I de l’O du 15 nov. 2000 (RO 2000 3097). Nouvelle teneur selon le
-ch. I de l’O du 24 nov. 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 5529).
-
-61
-
-837.02
 Art. 115288
-
-Assurance-chômage
 
 Libération de l’obligation de réparer289
 (art. 82, 83, al. 1, let. f, et 85g, LACI)290
@@ -4206,9 +4197,39 @@ caisse a eu connaissance de l’inexigibilité du remboursement.
 
 tructions de l’organe de compensation, la caisse n’a pas exigé du destinataire qu’il
 rembourse les prestations indues.292
-4 L’art. 114 ainsi que les al. 1 et 2 s’appliquent par analogie lorsque la caisse récla-
 
-me d’elle-même le remboursement d’un versement erroné.
+286
+287
+288
+289
+290
+291
+292
+
+Nouvelle teneur selon le ch. I de l’O du 24 nov. 2010, en vigueur depuis le 1er janv. 2011,
+à l'exception de l'al. 2 qui entre en vigueur le 1er avr. 2011 (RO 2010 5529).
+Introduit par le ch. I de l’O du 15 nov. 2000 (RO 2000 3097). Nouvelle teneur selon le
+ch. I de l’O du 24 nov. 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 5529).
+Nouvelle teneur selon le ch. I de l’O du 15 nov. 2000, en vigueur depuis le 1er janv. 2001
+(RO 2000 3097).
+Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003
+(RO 2003 1828).
+Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003
+(RO 2003 1828).
+Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003
+(RO 2003 1828).
+Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003
+(RO 2003 1828).
+
+61
+
+837.02
+
+Assurance-chômage
+
+4 L’art. 114 ainsi que les al. 1 et 2 s’appliquent par analogie lorsque la caisse ré-
+
+clame d’elle-même le remboursement d’un versement erroné.
 Art. 115a293
 Les art. 109 à 115 s’appliquent par analogie aux cantons s’agissant de leurs autorités
 compétentes.
@@ -4232,33 +4253,6 @@ Attribution des ressources aux caisses
 
 En attribuant les ressources aux caisses, l’organe de compensation tient compte de
 l’état du fonds de roulement et des besoins probables.
-
-288
-289
-290
-291
-292
-293
-
-62
-
-Nouvelle teneur selon le ch. I de l’O du 15 nov. 2000, en vigueur depuis le 1er janv. 2001
-(RO 2000 3097).
-Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le
-1er juil. 2003 (RO 2003 1828).
-Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le
-1er juil. 2003 (RO 2003 1828).
-Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le
-1er juil. 2003 (RO 2003 1828).
-Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le
-1er juil. 2003 (RO 2003 1828).
-Introduit par le ch. I de l’O du 15 nov. 2000, en vigueur depuis le 1er janv. 2001
-(RO 2000 3097).
-
-837.02
-
-OACI
-
 Art. 117a294
 
 Engagement de personnel à charge du fonds de compensation
@@ -4268,9 +4262,11 @@ L’organe de compensation décide définitivement de l’engagement du personne
 charge du fonds de compensation de l’assurance.
 
 Section 2
-Art. 118
 
 Fonds de compensation
+
+Art. 118
+
 Révision
 (art. 84 LACI)
 
@@ -4281,13 +4277,28 @@ tion.
 
 résultats de son contrôle au Conseil fédéral. Il n’est pas habilité à vérifier les décisions de la commission de surveillance.
 
+293
+
+Introduit par le ch. I de l’O du 15 nov. 2000, en vigueur depuis le 1er janv. 2001
+(RO 2000 3097).
+294 Introduit par le ch. I de l’O du 15 nov. 2000, en vigueur depuis le 1er janv. 2001
+(RO 2000 3097).
+
+62
+
+O sur l’assurance-chômage
+
 Section 3
-Art. 119
 
 Autorités cantonales
-Compétence à raison du lieu
-(art. 85 LACI)
 
+Art. 119
+
+Compétence à raison du lieu
+
+837.02
+
+(art. 85 LACI)
 1 La compétence de l’autorité cantonale à raison du lieu se détermine:
 
 a.
@@ -4303,22 +4314,6 @@ c.295 d’après le lieu de travail, pour l’indemnité en cas d’intempéries
 d’après le lieu de l’entreprise si le lieu de travail se trouve à l’étranger;
 d.296 d’après le lieu de l’office des poursuites et des faillites compétent, pour l’indemnité en cas d’insolvabilité de l’employeur. Si l’employeur n’est pas soumis à l’exécution forcée en Suisse, le for de la poursuite est l’ancien lieu de
 travail de l’assuré;
-
-294
-
-Introduit par le ch. I de l’O du 15 nov. 2000, en vigueur depuis le 1er janv. 2001
-(RO 2000 3097).
-295 Nouvelle teneur selon le ch. I de l’O du 11 mars 2011, en vigueur depuis le 1er avril 2011
-(RO 2011 1179).
-296 Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003
-(RO 2002 3945).
-
-63
-
-837.02
-
-Assurance-chômage
-
 e.297 d’après le siège de l’institution requérante, pour les subventions en faveur
 d’institutions de reconversion et de perfectionnement professionnels ou de
 programmes d’emploi temporaire;
@@ -4332,7 +4327,35 @@ les prestations l’autorité cantonale du canton dans lequel l’assuré était
 lorsque la décision de restitution lui a été notifiée.300
 4 Lorsqu’une autorité doute de sa compétence, elle en discute avec l’autorité qui
 
-pourrait également être compétente. Si les deux autorités ne parviennent pas à tomber d’accord, elles s’adressent à l’organe de compensation; celui-ci désigne l’autorité compétente.301
+pourrait également être compétente. Si les deux autorités ne parviennent pas à tom-
+
+295
+296
+297
+298
+299
+300
+
+Nouvelle teneur selon le ch. I de l’O du 11 mars 2011, en vigueur depuis le 1er avr. 2011
+(RO 2011 1179).
+Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003
+(RO 2002 3945).
+Nouvelle teneur selon le ch. I de l’O du 24 nov. 1999, en vigueur depuis le 1er janv. 2000
+(RO 2000 174).
+Nouvelle teneur selon le ch. I de l’O du 2 mars 2012, en vigueur depuis le 1er avr. 2012
+(RO 2012 1203).
+Introduite par le ch. I de l’O du 15 nov. 2000, en vigueur depuis le 1er juin 2002
+(RO 2002 1094).
+Nouvelle teneur selon le ch. I de l’O du 24 nov. 1999, en vigueur depuis le 1er janv. 2000
+(RO 2000 174).
+
+63
+
+837.02
+
+Assurance-chômage
+
+ber d’accord, elles s’adressent à l’organe de compensation; celui-ci désigne l’autorité compétente.301
 Art. 119a302
 
 Institution et exploitation des ORP et des services de logistique des
@@ -4352,18 +4375,6 @@ coordination des ORP. Elle surveille l’exploitation des ORP.
 
 des ORP et des services LMMT ou fixer des zones d’activité supracantonales. Cet
 accord définit notamment:
-
-297
-298
-299
-300
-301
-302
-303
-304
-
-64
-
 a.
 
 le siège de l’ORP ou du service LMMT;
@@ -4375,26 +4386,6 @@ son organisation interne;
 c.
 
 le statut juridique de son directeur et de ses collaborateurs;
-Nouvelle teneur selon le ch. I de l’O du 24 nov. 1999, en vigueur depuis le 1er janv. 2000
-(RO 2000 174).
-Nouvelle teneur selon le ch. I de l’O du 2 mars 2012, en vigueur depuis le 1er avril 2012
-(RO 2012 1203).
-Introduite par le ch. I de l’O du 15 nov. 2000, en vigueur depuis le 1er juin 2002
-(RO 2002 1094).
-Nouvelle teneur selon le ch. I de l’O du 24 nov. 1999, en vigueur depuis le 1er janv. 2000
-(RO 2000 174).
-Introduit par le ch. I de l’O du 24 nov. 1999, en vigueur depuis le 1er janv. 2000
-(RO 2000 174).
-Introduit par le ch. I de l’O du 11 déc. 1995, en vigueur depuis le 1er janv. 1996 (RO 1996
-295).
-Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le
-1er juil. 2003 (RO 2003 1828).
-Nouvelle teneur selon le ch. I de l’O du 19 nov. 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 4861).
-
-OACI
-
-837.02
 
 d.
 
@@ -4407,14 +4398,44 @@ PLASTA et traitent les données nécessaires à l’exécution de leurs tâches 
 l’établissement de statistiques conformément à l’art. 83, al. 1, let. i, LACI.306
 Art. 119b307
 
-Exigences professionnelles imposées aux personnes chargées
-du service public de l’emploi
+Exigences professionnelles imposées aux personnes chargées du
+service public de l’emploi
 (art. 85b, al. 4, LACI)
 
 1 Les personnes chargées du service public de l’emploi doivent, dans les cinq ans qui
 
 suivent leur entrée en fonctions, être titulaires d’un brevet fédéral de conseiller en
 personnel ou justifier d’une formation ou d’une expérience professionnelles reconnues équivalentes par l’Association des offices suisses du travail (AOST).
+
+301
+302
+303
+304
+305
+306
+307
+
+64
+
+Introduit par le ch. I de l’O du 24 nov. 1999, en vigueur depuis le 1er janv. 2000
+(RO 2000 174).
+Introduit par le ch. I de l’O du 11 déc. 1995, en vigueur depuis le 1er janv. 1996 (RO 1996
+295).
+Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003
+(RO 2003 1828).
+Nouvelle teneur selon le ch. I de l’O du 19 nov. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 4861).
+Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003
+(RO 2003 1828).
+Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003
+(RO 2003 1828).
+Introduit par le ch. I de l’O du 11 déc. 1995 (RO 1996 295). Nouvelle teneur selon le ch. I
+de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003 (RO 2003 1828).
+
+O sur l’assurance-chômage
+
+837.02
+
 2 Les cantons veillent à ce que les personnes chargées du service public de l’emploi
 
 possèdent les qualifications requises. Ils veillent également à ce qu’elles disposent
@@ -4436,29 +4457,6 @@ compensation.
 
 sence et des indemnités de déplacement. L’organe de compensation fixe le montant
 de ces indemnités. Celles-ci sont remboursées aux cantons dans le cadre du financement des ORP.
-
-305
-306
-307
-308
-309
-
-Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003
-(RO 2003 1828).
-Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003
-(RO 2003 1828).
-Introduit par le ch. I de l’O du 11 déc. 1995 (RO 1996 295). Nouvelle teneur selon le
-ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003 (RO 2003 1828).
-Introduit par le ch. I de l’O du 11 déc. 1995 (RO 1996 295). Nouvelle teneur selon le
-ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003 (RO 2003 1828).
-Abrogé par le ch. I de l’O du 11 mars 2011, avec effet au 1er avril 2011 (RO 2011 1179).
-
-65
-
-837.02
-
-Assurance-chômage
-
 Art. 119cbis 310 Collaboration avec des placeurs privés
 (art. 85, al. 1, let. a, et 85b, al. 2, LACI)
 1 Les ORP ne peuvent pas déléguer aux placeurs privés auxquels ils font appel pour
@@ -4487,6 +4485,21 @@ les prestations donnant droit à une indemnité et le montant de l’indemnité.
 
 mises à des placeurs privés ou à des tiers qu’avec l’assentiment des assurés ou des
 employeurs concernés.
+
+308
+
+Introduit par le ch. I de l’O du 11 déc. 1995 (RO 1996 295). Nouvelle teneur selon le ch. I
+de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003 (RO 2003 1828).
+309 Abrogé par le ch. I de l’O du 11 mars 2011, avec effet au 1er avr. 2011 (RO 2011 1179).
+310 Introduit par le ch. I de l’O du 19 nov. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 4861).
+
+65
+
+837.02
+
+Assurance-chômage
+
 Art. 119d311
 
 Collaboration interinstitutionnelle
@@ -4509,23 +4522,12 @@ que ces mesures destinées aux personnes augmentent les chances des participants
 
 rapport sur les activités et les décisions relatives à la collaboration interinstitutionnelle.
 
-310
-
-Introduit par le ch. I de l’O du 19 nov. 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 4861).
-311 Introduit par le ch. I de l’O du 6 nov. 1996 (RO 1996 3071). Nouvelle teneur selon le
-ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003 (RO 2003 1828).
-
-66
-
-837.02
-
-OACI
-
 Section 4
-Art. 120
 
 Centrale de compensation de l’AVS
+
+Art. 120
+
 Décompte des cotisations
 (art. 87 LACI)
 
@@ -4548,7 +4550,22 @@ Sous-commission de la commission de surveillance
 
 La commission de surveillance peut déléguer à une sous-commission des tâches
 relevant de l’art. 89 LACI.
+
+311
+
+Introduit par le ch. I de l’O du 6 nov. 1996 (RO 1996 3071). Nouvelle teneur selon le ch. I
+de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003 (RO 2003 1828).
+312 Abrogé par le ch. I de l’O du 15 nov. 2000, avec effet au 1er janv. 2001 (RO 2000 3097).
+313 Introduit par le ch. I de l’O du 28 août 1991 (RO 1991 2132). Nouvelle teneur selon le
+ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003 (RO 2003 1828).
+
+66
+
+O sur l’assurance-chômage
+
 Art. 121b314
+
+837.02
 
 Placement de la fortune du fonds de compensation
 (art. 89, al. 1, LACI)
@@ -4561,9 +4578,11 @@ aux directives en matière de placement. Elle informe régulièrement la Commiss
 de surveillance des placements effectués.
 
 Chapitre 3
-Art. 122
 
 Financement
+
+Art. 122
+
 Frais d’administration des caisses de compensation de l’AVS
 (art. 92, al. 1, LACI)
 
@@ -4573,21 +4592,6 @@ de compensation de l’AVS sous forme d’une indemnité forfaitaire.
 2 L’indemnité se calcule d’après le nombre des employeurs affiliés à une caisse de
 
 compensation de l’AVS et d’après la somme moyenne des cotisations AVS/AI/APG
-312
-313
-
-Abrogé par le ch. I de l’O du 15 nov. 2000, avec effet au 1er janv. 2001 (RO 2000 3097).
-Introduit par le ch. I de l’O du 28 août 1991 (RO 1991 2132). Nouvelle teneur selon le
-ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003 (RO 2003 1828).
-314 Introduit par ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003
-(RO 2003 1828).
-
-67
-
-837.02
-
-Assurance-chômage
-
 versées par employeur. L’Office fédéral des assurances sociales fixe les taux d’indemnisation après entente avec le SECO.
 3 L’Office fédéral des assurances sociales fixe les années de référence, fournit les
 
@@ -4612,6 +4616,20 @@ cas des frais pris en compte.
 
 ORP, du service LMMT et de l’autorité cantonale. Il fixe le coût de ce service minimal compte tenu de la nécessité de préserver le niveau de qualification du personnel et de garantir un agrandissement rapide des structures en cas d’augmentation du
 nombre de demandeurs d’emploi.
+
+314
+
+Introduit par ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003
+(RO 2003 1828).
+315 Introduit par le ch. I de l’O du 11 déc. 1995 (RO 1996 295). Nouvelle teneur selon le ch. I
+de l’O du 15 nov. 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 3097).
+
+67
+
+837.02
+
+Assurance-chômage
+
 4 Le canton présente à l’organe de compensation un budget général des dépenses
 
 prévues pour les ORP, le service LMMT et l’autorité cantonale. L’organe de compensation fixe dans quel délai et sous quelle forme le budget doit être présenté.
@@ -4633,25 +4651,11 @@ décompte détaillé des frais effectifs de l’année précédente.
 de l’assurance-chômage. De tels objets ne peuvent être aliénés ou affectés à un autre
 usage qu’avec l’approbation de l’organe de compensation. Leur valeur résiduelle
 sera portée en déduction dans le décompte final.
-315
-
-Introduit par le ch. I de l’O du 11 déc. 1995 (RO 1996 295). Nouvelle teneur selon le
-ch. I de l’O du 15 nov. 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 3097).
-316 RS 837.023.3
-317 Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003
-(RO 2003 1828).
-
-68
-
-837.02
-
-OACI
-
 Art. 122b318
 
 Accord de prestations avec les fondateurs des caisses de chômage
-(art. 92, al. 6, LACI)
 
+(art. 92, al. 6, LACI)
 1 L’accord de prestations selon l’art. 92, al. 6, LACI régit la coopération entre la
 
 Confédération et les fondateurs dans l’exécution de l’art. 81 LACI. Il encourage les
@@ -4693,6 +4697,21 @@ caisses sont représentées.
 
 compte sont remboursés sur la base des prestations fournies. Les indicateurs de
 prestations sont mesurés conformément à l’accord de prestations visé à l’art. 92,
+316
+317
+
+RS 837.023.3
+Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003
+(RO 2003 1828).
+318 Introduit par le ch. I de l’O du 6 nov. 1996 (RO 1996 3071). Nouvelle teneur selon le ch. I
+de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003 (RO 2003 1828).
+
+68
+
+O sur l’assurance-chômage
+
+837.02
+
 al. 6, LACI que le DEFR a conclu avec les autres fondateurs de caisses. Si les indicateurs de prestations d’une caisse se situent dans la zone neutre ou dans la zone de
 bonus, les frais pris en compte selon l’ordonnance du 12 février 1986 sur l’indemnisation des frais d’administration des caisses de chômage319 sont entièrement remboursés au fondateur. Si cet indice se trouve dans la zone de malus, le système de
 malus de l’accord de prestations conclu avec les autres fondateurs est appliqué.
@@ -4710,21 +4729,6 @@ de l’autorité cantonale
 1 L’accord de prestations selon l’art. 92, al. 7, LACI, régit la coopération entre la
 
 Confédération et les cantons dans l’exécution des art. 85, al. 1, et 85b LACI. Il
-
-318
-
-Introduit par le ch. I de l’O du 6 nov. 1996 (RO 1996 3071). Nouvelle teneur selon le
-ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003 (RO 2003 1828).
-319 RS 837.12
-320 Introduit par le ch. I de l’O du 15 nov. 2000 (RO 2000 3097). Nouvelle teneur selon le
-ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003 (RO 2003 1828).
-
-69
-
-837.02
-
-Assurance-chômage
-
 encourage les cantons, par des incitations, à conduire l’exécution de manière efficace et économe. Il définit en particulier:
 a.
 
@@ -4765,6 +4769,20 @@ fonction des résultats obtenus.
 quelle mesure l’accord doit être appliqué.
 Art. 123321
 
+319
+320
+
+RS 837.12
+Introduit par le ch. I de l’O du 15 nov. 2000 (RO 2000 3097). Nouvelle teneur selon le
+ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003 (RO 2003 1828).
+321 Abrogé par le ch. I de l’O du 11 déc. 1995, avec effet au 1er janv. 1996 (RO 1996 295).
+
+69
+
+837.02
+
+Assurance-chômage
+
 Titre 4
 
 Dispositions diverses
@@ -4779,11 +4797,6 @@ Recouvrement des avances versées par des tiers
 chômage compétente au moment du versement de l’avance.
 2 Sont réputées avances:
 
-321
-322
-
-70
-
 a.
 
 les prestations volontaires pour autant que l’assuré soit tenu de les rembourser et qu’il ait donné son consentement écrit au paiement des prestations versées ultérieurement à l’institution qui en a fait l’avance;
@@ -4793,14 +4806,6 @@ b.
 les prestations allouées en vertu de la loi ou d’un contrat, dans la mesure où
 le droit à leur restitution en cas de recouvrement ressort clairement de la loi
 ou du contrat.
-
-Abrogé par le ch. I de l’O du 11 déc. 1995, avec effet au 1er janv. 1996 (RO 1996 295).
-Nouvelle teneur selon le ch. I de l’O du 11 mars 2011, en vigueur depuis le 1er avril 2011
-(RO 2011 1179).
-
-837.02
-
-OACI
 
 Art. 124a323
 Art. 125324
@@ -4828,6 +4833,23 @@ des documents.
 5 Après dix ans au plus tard, les dossiers et les enregistrements sur des supports
 
 d’images ou de données qui contiennent des indications relatives à des personnes
+322
+
+Nouvelle teneur selon le ch. I de l’O du 11 mars 2011, en vigueur depuis le 1er avr. 2011
+(RO 2011 1179).
+323 Introduit par le ch. I de l’O du 25 avr. 1985 (RO 1985 648). Abrogé par le ch. I de l’O du
+11 sept. 2002, avec effet au 1er janv. 2003 (RO 2002 3945).
+324 Nouvelle teneur selon le ch. I de l’O du 22 nov. 2000, en vigueur depuis le 1er janv. 2001
+(RO 2000 2921).
+325 Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003
+(RO 2003 1828).
+
+70
+
+O sur l’assurance-chômage
+
+837.02
+
 doivent être détruits. Est réservée l’obligation de dépôt des dossiers aux archives
 publiques.
 6 Les caisses sont responsables de l’enregistrement des dossiers à conserver sur des
@@ -4846,24 +4868,6 @@ Droits des personnes concernées à la protection des données
 1 Au moment où les personnes concernées s’annoncent ou font valoir leurs droits,
 
 elles seront renseignées sur:
-
-323
-
-Introduit par le ch. I de l’O du 25 avril 1985 (RO 1985 648). Abrogé par le ch. I de l’O du
-11 sept. 2002, avec effet au 1er janv. 2003 (RO 2002 3945).
-324 Nouvelle teneur selon le ch. I de l’O du 22 nov. 2000, en vigueur depuis le 1er janv. 2001
-(RO 2000 2921).
-325 Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le
-1er juil. 2003 (RO 2003 1828).
-326 Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003
-(RO 2002 3945).
-
-71
-
-837.02
-
-Assurance-chômage
-
 a.327 le but des systèmes d’information;
 b.
 
@@ -4896,6 +4900,22 @@ ment ou une destruction de données soit également communiqué aux services aux
 plusieurs organes d’exécution participent à un système d’information
 commun, l’un d’eux est désigné comme responsable de l’ensemble.329
 
+326
+
+Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003
+(RO 2002 3945).
+327 Nouvelle teneur selon le ch. I de l’O du 22 nov. 2000, en vigueur depuis le 1er janv. 2001
+(RO 2000 2921).
+328 Abrogé par le ch. I de l’O du 22 nov. 2000, avec effet au 1er janv. 2001 (RO 2000 2921).
+329 Nouvelle teneur selon le ch. I de l’O du 22 nov. 2000, en vigueur depuis le 1er janv. 2001
+(RO 2000 2921).
+
+71
+
+837.02
+
+Assurance-chômage
+
 Art. 126a330
 
 Frais de communication et de publication de données
@@ -4915,28 +4935,6 @@ l’art. 97a, al. 3, LACI.
 3 L’émolument peut être réduit ou remis si la personne assujettie est dans la gêne ou
 
 pour d’autres justes motifs.
-
-327
-328
-329
-330
-331
-
-72
-
-Nouvelle teneur selon le ch. I de l’O du 22 nov. 2000, en vigueur depuis le 1er janv. 2001
-(RO 2000 2921).
-Abrogé par le ch. I de l’O du 22 nov. 2000, avec effet au 1er janv. 2001 (RO 2000 2921).
-Nouvelle teneur selon le ch. I de l’O du 22 nov. 2000, en vigueur depuis le 1er janv. 2001
-(RO 2000 2921).
-Introduit par le ch. I de l’O du 22 nov. 2000, en vigueur depuis le 1er janv. 2001
-(RO 2000 2921).
-RS 172.041.0
-
-837.02
-
-OACI
-
 Art. 127332
 Art. 128333
 
@@ -4959,6 +4957,15 @@ Autre procédure
 aux parties, à l’autorité inférieure, à l’autorité cantonale et au SECO.
 2 Sont en outre notifiées au SECO:
 
+330
+331
+332
+333
+334
+335
+
+72
+
 a.
 
 les décisions de suspension en vertu de l’art. 30, al. 1, let. c et d, LACI, dans
@@ -4973,11 +4980,22 @@ mesure où l’obligation de renseigner l’autorité cantonale ou l’office du
 c.
 
 les décisions de suspension en vertu de l’art. 30, al. 4, LACI;
+Introduit par le ch. I de l’O du 22 nov. 2000, en vigueur depuis le 1er janv. 2001
+(RO 2000 2921).
+RS 172.041.0
+Abrogé par le ch. I de l’O du 11 mars 2011, avec effet au 1er avr. 2011 (RO 2011 1179).
+Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003
+(RO 2002 3945).
+Introduit par le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003
+(RO 2002 3945).
+Introduit par le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003
+(RO 2003 1828).
 
-d.
+O sur l’assurance-chômage
 
-…336
+837.02
 
+d.336 …
 e.
 
 les décisions en vertu de l’art. 36, al. 4, et de l’art. 45, al. 4, LACI;
@@ -5002,24 +5020,6 @@ les décisions sur opposition concernant les décisions devant être notifiées 
 SECO conformément aux let. a à h, ainsi que les décisions sur opposition
 rendues par une autorité autre que celle qui a pris la décision (art. 100, al. 2,
 LACI).
-
-332
-333
-
-Abrogé par le ch. I de l’O du 11 mars 2011, avec effet au 1er avril 2011 (RO 2011 1179).
-Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003
-(RO 2002 3945).
-334 Introduit par le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003
-(RO 2002 3945).
-335 Introduit par le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003
-(RO 2003 1828).
-336 Abrogée par le ch. I de l’O du 28 mai 2003, avec effet au 1er juil. 2003 (RO 2003 1828).
-
-73
-
-837.02
-
-Assurance-chômage
 
 Art. 129337
 Art. 129a338
@@ -5047,6 +5047,35 @@ Art. 131341
 Modification du droit en vigueur
 
 …342
+
+336
+337
+
+338
+339
+340
+341
+342
+
+Abrogée par le ch. I de l’O du 28 mai 2003, avec effet au 1er juil. 2003 (RO 2003 1828).
+Abrogé par le ch. II 100 de l’O du 8 nov. 2006 portant adaptation d’ordonnances du
+Conseil fédéral à la révision totale de la procédure fédérale, avec effet au 1er janv. 2007
+(RO 2006 4705).
+Introduit par le ch. I de l’O du 24 mars 2004 (RO 2004 1715). Nouvelle teneur selon le
+ch. I de l’O du 2 mars 2012, en vigueur depuis le 1er avr. 2012 (RO 2012 1203).
+Nouvelle teneur selon le ch. I de l’O du 15 nov. 2000, en vigueur depuis le 1er janv. 2001
+(RO 2000 3097).
+[RO 1986 507]
+Nouvelle teneur selon le ch. I de l’O du 11 mars 2011, en vigueur depuis le 1er avr. 2011
+(RO 2011 1179).
+La mod. peut être consultée au RO 2011 1179.
+
+73
+
+837.02
+
+Assurance-chômage
+
 Art. 131a343
 Art. 132344
 
@@ -5057,37 +5086,6 @@ Entrée en vigueur
 l’art. 76, al. 1, let. c, et al. 2.
 2 L’art. 76, al. 1, let. c, et al. 2, entre en vigueur le 1er janvier 1985.
 
-337
-
-338
-339
-340
-341
-342
-343
-344
-
-74
-
-Abrogé par le ch. II 100 de l’O du 8 nov. 2006 portant adaptation d’ordonnances du
-Conseil fédéral à la révision totale de la procédure fédérale, avec effet au 1er janv. 2007
-(RO 2006 4705).
-Introduit par le ch. I de l’O du 24 mars 2004 (RO 2004 1715). Nouvelle teneur selon le
-ch. I de l’O du 2 mars 2012, en vigueur depuis le 1er avril 2012 (RO 2012 1203).
-Nouvelle teneur selon le ch. I de l’O du 15 nov. 2000, en vigueur depuis le 1er janv. 2001
-(RO 2000 3097).
-[RO 1986 507]
-Nouvelle teneur selon le ch. I de l’O du 11 mars 2011, en vigueur depuis le 1er avril 2011
-(RO 2011 1179).
-La mod. peut être consultée au RO 2011 1179.
-Introduit par le ch. I de l’O du 29 juin 2005 (RO 2005 3591). Abrogé par le ch. I de l’O
-du 11 mars 2011, avec effet au 1er avril 2011 (RO 2011 1179).
-RO 2011 1241
-
-OACI
-
-837.02
-
 Disposition finale de la modification du 25 avril 1985345
 Dispositions finales de la modification du 6 novembre 1996346
 Disposition transitoire de la modification du 2 mars 2012347
@@ -5095,12 +5093,19 @@ L’ancien droit reste applicable à l’Islande, au Liechtenstein et à la Norv
 l’entrée en vigueur de la modification du …348 de l’annexe K de la Convention du
 4 janvier 1960 instituant l’Association Européenne de Libre-Echange349.
 
+343
+344
 345
 346
 347
 348
 349
 
+74
+
+Introduit par le ch. I de l’O du 29 juin 2005 (RO 2005 3591). Abrogé par le ch. I de l’O
+du 11 mars 2011, avec effet au 1er avr. 2011 (RO 2011 1179).
+RO 2011 1241
 RO 1985 648. Abrogée par le ch. IV 55 de l’O du 22 août 2007 relative à la mise à jour
 formelle du droit fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
 RO 1996 3071. Abrogées par le ch. IV 55 de l’O du 22 août 2007 relative à la mise à jour
@@ -5109,11 +5114,9 @@ RO 2012 1203
 RO 2012 …
 RS 0.632.31
 
-75
-
 837.02
 
-Assurance-chômage
+O sur l’assurance-chômage
 
 Annexe350
 (art. 41c, al. 9)
@@ -5135,7 +5138,7 @@ Région MS Lugano
 
 120
 
-1er décembre 2010–
+1er décembre 2010 –
 31 mars 2011
 
 Canton de Vaud
@@ -5144,7 +5147,7 @@ Canton de Vaud
 
 120
 
-1er décembre 2010–
+1er décembre 2010 –
 31 mars 2011
 
 Canton de Neuchâtel
@@ -5153,7 +5156,7 @@ Canton de Neuchâtel
 
 120
 
-1er janvier 2011–
+1er janvier 2011 –
 31 mars 2011
 
 Canton de Genève
@@ -5162,7 +5165,7 @@ Canton de Genève
 
 120
 
-1er novembre 2010–
+1er novembre 2010 –
 31 mars 2011
 
 Canton du Jura
@@ -5171,14 +5174,19 @@ Canton du Jura
 
 120
 
-1er novembre 2010–
+1er novembre 2010 –
 31 mars 2011
 
 350
 
+Introduite par le ch. I de l’O du 6 nov. 1996 (RO 1996 3071). Mise à jour selon le ch. I
+des O du 18 août 2010 (RO 2010 3563), du 17 sept. 2010 (RO 2010 4129), du
+20 oct. 2010 (RO 2010 4799), du 17 nov. 2010 (RO 2010 5245) et du 10 déc. 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 6165).
+
+75
+
+837.02
+
 76
 
-Introduite par le ch. I de l’O du 6 nov. 1996 (RO 1996 3071). Mise à jour selon
-le ch. I des O du 18 août 2010 (RO 2010 3563), du 17 sept. 2010 (RO 2010 4129),
-du 20 oct. 2010 (RO 2010 4799), du 17 nov. 2010 (RO 2010 5245) et du 10 déc. 2010,
-en vigueur depuis le 1er janv. 2011 (RO 2010 6165).
+Assurance-chômage
