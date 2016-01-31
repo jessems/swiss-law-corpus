@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.253.615"
 title: "Studienordnung für den Masterstudiengang in Sozialer Arbeit an der Zürcher Hochschule für Angewandte Wissenschaften"
 lang: "de"
-version: "2014-10-01"
-source: "https://www.lexfind.ch/tolv/132397/de"
+version: "2016-02-01"
+source: "https://www.lexfind.ch/tolv/132400/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23585"
 format: "pdf"
 ---
@@ -33,9 +33,9 @@ und Versam an.
 tiefungen
 2 Der Masterstudiengang Soziale Arbeit kann in den folgenden
 Vertiefungen durchgeführt werden:
-a. Soziale Probleme, soziale Konflikte und Lebensführung,
+a.5 Soziale Probleme und Lebensführung: Theorien – Analysen – Interventionen,
 b. Professions- und Methodenentwicklung,
-c. Sozialpolitik und Sozialökonomie,
+c.5 Soziale Arbeit im Kontext Sozialpolitik, Recht und Ökonomie,
 d. Gesellschaftlicher Wandel und die Organisation Sozialer Arbeit.
 § 4. 1 Das Masterstudium kann als Vollzeit- und als Teilzeitstu- Vollzeit- und
 Teilzeitstudium
@@ -43,7 +43,7 @@ dium angeboten werden.
 2 Die Regelstudiendauer beträgt drei Semester im Vollzeitstudium
 und vier bis acht Semester im Teilzeitstudium.
 
-1. 10. 14 - 86
+1. 1. 16 - 91
 
 1
 
@@ -53,8 +53,8 @@ Masterstudiengang in Sozialer Arbeit an der ZHAW
 
 Studienstruktur
 
-§ 5. 1 Das Studium gliedert sich in das Basisstudium, das Vertiefungsstudium sowie die Abschlussphase. Die Details sind im Anhang
-geregelt.
+§ 5. 1 Das Studium gliedert sich in das Basisstudium, das Vertiefungsstudium sowie das Abschlussstudium. Die Details sind im Anhang
+geregelt.5
 2 Die Studiengangleitung veröffentlicht einen Studienführer.
 
 Anrechnung
@@ -107,8 +107,8 @@ mehrerer Leistungsnachweise in anderer Form.
 liche Modulschlussprüfungen zusammen mit einer Expertin oder einem und Experten
 Experten.
 2 Die Studiengangleitung ernennt die Expertinnen und Experten.
-§ 11. Die Masterarbeit kann begonnen werden, wenn das Basis- Masterarbeit
-studium sowie die Projektarbeit bestanden sind.
+§ 11.5 Die Masterarbeit kann begonnen werden, wenn alle Module Masterarbeit
+des Basisstudiums besucht worden sind.
 
 D. Studienabschluss und Masterdiplom
 § 12. Das Masterstudium wird mit dem Titel «Master of Science Titel
@@ -117,14 +117,18 @@ ZFH in Sozialer Arbeit mit Vertiefung in [gewählte Vertiefungsrichtung]» abges
 Studiums
 den ist und insgesamt 90 Credits erreicht sind, und zwar:
 a. 30 Credits im Basisstudium,
-b. 30 Credits im Vertiefungsstudium,
-c. 30 Credits in der Abschlussphase (einschliesslich Masterarbeit).
+b.5 42 Credits im Vertiefungsstudium,
+c.5 18 Credits im Abschlussstudium.
 § 14. Die Abschlussnote errechnet sich aus dem Durchschnitt Abschlussnote
 sämtlicher Modulnoten. Die Modulnoten werden einfach gewichtet.
 Eine Ausnahme bildet die Note des Moduls «Master-Thesis-Modul 2»,
 die für das Master-Gesamtprädikat dreifach gewichtet wird.
 
-1. 10. 14 - 86
+E. Schlussbestimmung
+§ 15. Diese Studienordnung ersetzt die Studienordnung für den Aufhebung bisMasterstudiengang in Sozialer Arbeit an der Zürcher Hochschule für herigen Rechts
+Angewandte Wissenschaften vom 8. August 2008.
+
+1. 1. 16 - 91
 
 3
 
@@ -132,18 +136,23 @@ die für das Master-Gesamtprädikat dreifach gewichtet wird.
 
 Masterstudiengang in Sozialer Arbeit an der ZHAW
 
-E. Schlussbestimmung
-Aufhebung bisherigen Rechts
-
-§ 15. Diese Studienordnung ersetzt die Studienordnung für den
-Masterstudiengang in Sozialer Arbeit an der Zürcher Hochschule für
-Angewandte Wissenschaften vom 8. August 2008.
+F. Übergangsbestimmung zur Änderung vom 22. Juni 20154
+§ 16.4 Studierende, welche ihr Studium vor dem Frühlingssemester 2016 begonnen haben, schliessen ihr Studium nach der Änderung
+vom 22. Juni 2015 ab. Davon ausgenommen sind die folgenden Studierenden:
+a. Studierende, welche auf Ende Herbstsemester 2015/2016 das ProjektModul bestanden haben, schliessen ihr Studium gemäss der vor der
+Änderung vom 22. Juni 2015 geltenden Regelung ab.
+b. Studierende, welche auf Ende Herbstsemester 2015/2016 das Vertiefungsstudium abgeschlossen haben, schliessen ihr Studium mit
+dem Titel gemäss der vor der Änderung vom 22. Juni 2015 geltenden Regelung ab.
 
 1
 
 OS 69, 347; Begründung siehe ABl 2014-06-13. Vom Fachhochschulrat genehmigt am 3. Juni 2014.
 2 Inkrafttreten: 1. Oktober 2014.
 3 LS 414.252.3.
+4 Eingefügt durch B vom 22. Juni 2015 (OS 70, 301; ABl 2015-07-24). In Kraft
+seit 1. Februar 2016.
+5 Fassung gemäss B vom 22. Juni 2015 (OS 70, 301; ABl 2015-07-24). In Kraft
+seit 1. Februar 2016.
 
 4
 
@@ -163,6 +172,6 @@ Postfach
 8400 Winterthur
 bezogen oder unter www.zhaw.ch eingesehen werden.
 
-1. 10. 14 - 86
+1. 1. 16 - 91
 
 5
