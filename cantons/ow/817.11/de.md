@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "817.11"
 title: "Verordnung über Friedhöfe und Bestattungen"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/68932/de"
+version: "2016-02-01"
+source: "https://www.lexfind.ch/tolv/68933/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13467"
 format: "pdf"
 ---
@@ -12,9 +12,9 @@ format: "pdf"
 817.11
 Verordnung
 über Friedhöfe und Bestattungen
-vom 24. Oktober 1991 (Stand 1. Januar 2011)
+vom 24. Oktober 1991 (Stand 1. Februar 2016)
 Der Kantonsrat des Kantons Obwalden erlässt,
-gestützt auf Artikel 48 des Gesundheitsgesetzes vom 20. Oktober 1991 1),
+gestützt auf Artikel 63 Absatz 3 des Gesundheitsgesetzes vom 3. Dezember 20151), *
 als Verordnung:
 1. Allgemeine Bestimmungen
 Art. 1
@@ -56,8 +56,6 @@ Die Einwohnergemeinde führt über die Bestattungen ein Verzeichnis,
 das folgende Angaben enthalten muss:
 a.
 die Nummer des Grabes;
-b.
-die Personalien des Verstorbenen;
 1)
 
 GDB 810.1
@@ -65,8 +63,10 @@ GDB 810.1
 OGS 1991, 83
 
 817.11
+b.
 c.
 
+die Personalien des Verstorbenen;
 das Datum des Todes und der Bestattung.
 
 Art. 4
@@ -121,7 +121,6 @@ Die Eröffnung neuer sowie der Umbau oder die Erweiterung bestehender Friedhöfe
 
 Das zuständige Departement kann Fachstellen für die Begutachtung
 beiziehen. Die daraus entstehenden Kosten gehen zu Lasten des Gesuchstellers.
-
 2
 
 817.11
@@ -131,8 +130,7 @@ Aufhebung
 
 1
 
-Vor Ablauf der Grabesruhe dürfen keine Gräber und keine Friedhöfe
-aufgehoben werden.
+Vor Ablauf der Grabesruhe dürfen keine Gräber und keine Friedhöfe aufgehoben werden.
 2
 
 Aus wichtigen Gründen kann das zuständige Departement Ausnahmen
@@ -156,8 +154,8 @@ Ausserordentliche Todesfälle
 
 1
 
-Ist der Tod gewaltsam durch Verbrechen, Selbsttötung, Unglücksfall
-oder ohne sichtbare Ursache eingetreten, so meldet der Arzt den Fall der
+Ist der Tod gewaltsam durch Verbrechen, Selbsttötung, Unglücksfall oder
+ohne sichtbare Ursache eingetreten, so meldet der Arzt den Fall der
 Staatsanwaltschaft oder der Polizei.
 2
 
@@ -190,6 +188,10 @@ SR 211.112.1
 2
 
 Besteht kein ausdrücklicher Wille oder ist es aus gesundheitspolizeilichen Gründen notwendig, so wird der Leichnam eingeäschert.
+3
+
+Die Einäscherung hat in einem Krematorium zu erfolgen, welches über
+die notwendigen Bewilligungen verfügt. *
 Art. 15
 
 Gräber
@@ -209,14 +211,10 @@ Fällen.
 
 Die Einwohnergemeinde kann die Bestattung in Familiengräbern und die
 Beisetzung von Urnen in bestehenden Urnen- oder Erdgräbern erlauben.
-Art. 16
+Art. 16 *
 
-Private Beisetzung von Urnen
+…
 
-1
-
-Die private Beisetzung der Urnen sowie das Verstreuen der Asche ist
-gestattet, sofern dies auf pietätvolle Art erfolgt.
 Art. 17
 
 Beschaffenheit der verwendeten Materialien
@@ -327,7 +325,9 @@ Der Regierungsrat bestimmt, wann diese Verordnung in Kraft tritt. 5)
 Informationen zum Erlass
 Ursprüngliche Fundstelle: OGS 1991, 83
 geändert durch
-- das Gesetz über die Justizreform vom 21. Mai 2010, in Kraft seit 1. Januar 2011 (OGS 2010, 33)
+- das Gesetz über die Justizreform vom 21. Mai 2010, in Kraft seit 1. Januar 2011 (OGS 2010, 33),
+- Gesundheitsgesetz vom 3. Dezember 2015 (OGS 2015, 64), in Kraft
+seit 1. Februar 2016 (OGS 2016, 1); Botschaft und Antrag des Regierungsrats vom 16. Juni 2015, Sitzungen des Kantonsrats vom 22. Oktober und 3. Dezember 2015 (22.15.03)
 
 5)
 
@@ -351,22 +351,37 @@ Fundstelle
 24.10.1991
 21.05.2010
 21.05.2010
+03.12.2015
+03.12.2015
+03.12.2015
 
 01.01.1992
 01.01.2011
 01.01.2011
+01.02.2016
+01.02.2016
+01.02.2016
 
 Erlass
 Art. 12
 Art. 13 Abs. 2
+Ingress
+Art. 14 Abs. 3
+Art. 16
 
 Erstfassung
 totalrevidiert
 geändert
+geändert
+eingefügt
+aufgehoben
 
 OGS 1991, 83
 OGS 2010, 33
 OGS 2010, 33
+OGS 2015, 64
+OGS 2015, 64
+OGS 2015, 64
 
 7
 
@@ -384,23 +399,38 @@ Inkrafttreten
 Fundstelle
 
 Erlass
+Ingress
 Art. 12
 Art. 13 Abs. 2
+Art. 14 Abs. 3
+Art. 16
 
 24.10.1991
+03.12.2015
 21.05.2010
 21.05.2010
+03.12.2015
+03.12.2015
 
 01.01.1992
+01.02.2016
 01.01.2011
 01.01.2011
+01.02.2016
+01.02.2016
 
 Erstfassung
+geändert
 totalrevidiert
 geändert
+eingefügt
+aufgehoben
 
 OGS 1991, 83
+OGS 2015, 64
 OGS 2010, 33
 OGS 2010, 33
+OGS 2015, 64
+OGS 2015, 64
 
 8
