@@ -3,605 +3,413 @@ jurisdiction: "AI"
 number: "412.010"
 title: "Gymnasialverordnung"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/3583/de"
+version: "2016-02-01"
+source: "https://ai.clex.ch/api/de/texts_of_law/412.010/versions/1526/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1071"
-format: "pdf"
+format: "lexwork"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2011
-1
-
 412.010
 
-Gymnasialverordnung (GymV)
-vom 30. November 19981
+Gymnasialverordnung \*
+
+(GymV)
+
+vom 30.11.1998 (Stand 01.02.2016)
 
 Der Grosse Rat des Kantons Appenzell I. Rh.,
-gestützt auf Art. 78 Abs. 1 des Schulgesetzes vom 25. April 2004 (SchG),2
+
+gestützt auf Art. 78 Abs. 1 des Schulgesetzes vom 25. April 2004 (SchG), \*
+
 beschliesst:
 
-I. Allgemeine Bestimmungen
+# I. Allgemeine Bestimmungen
 
-Art. 1
-Diese Verordnung enthält Bestimmungen über die Führung, die Organisation, die
-schulisch-fachlichen, personellen und finanziellen Belange des "Gymnasiums
-St. Antonius Appenzell" (nachstehend Gymnasium genannt).
+###### Art. 1 Geltungsbereich
 
-Geltungsbereich
+<sup>1</sup> Diese Verordnung enthält Bestimmungen über die Führung, die Organisation, die schulisch-fachlichen, personellen und finanziellen Belange des "Gymnasiums St. Antonius Appenzell" (nachstehend Gymnasium genannt).
 
-Art. 2
-Träger des Gymnasiums ist der Kanton.
+###### Art. 2 Träger
 
-Träger
+<sup>1</sup> Träger des Gymnasiums ist der Kanton.
 
-II. Behörden und ihre Zuständigkeit
+# II. Behörden und ihre Zuständigkeit
 
-Art. 3
-Die Standeskommission wählt den Rektor* sowie den Prorektor auf eine Dauer von
-zwei Jahren.
+###### Art. 3 \* Standeskommission
 
-1
+<sup>1</sup> Die Standeskommission wählt die Mitglieder der Schulleitung.
 
-Die Standeskommission
+<sup>2</sup> Sie entscheidet über den Stellenplan.
 
-2
+<sup>3</sup> Sie nimmt die ihr in dieser Verordnung übertragenen Aufgaben wahr.
 
-Sie stellt den Verwalter an.
+<sup>4</sup> Sie erlässt die für die Organisation der Schule erforderlichen Regelungen und legt die Rechte und Pflichten der Kommissionen und Konferenzen fest.
 
-3
+###### Art. 4 Landesschulkommission
 
-Sie beschliesst die Stellenpläne auf Antrag der Schulleitung.
+<sup>1</sup> Die Landesschulkommission ist die Aufsichtsbehörde des Gymnasiums in schulischen Belangen.
 
-4
+<sup>2</sup> Sie stellt der Standeskommission für die Wahl der Schulleitung Antrag; für die Lehrpersonen ist sie Anstellungsbehörde. \*
 
-Sie nimmt die ihr in dieser Verordnung übertragenen Aufgaben wahr.
-Art. 4
+<sup>3</sup> Sie erlässt die erforderlichen Regelungen, soweit sie hierzu gemäss dieser Verordnung ermächtigt ist. \*
 
-1
+<sup>4</sup> In Fragen des Gymnasiums nimmt der Rektor mit beratender Stimme an den Sitzungen der Landesschulkommission teil. \*
 
-Die Landesschulkommission ist die Aufsichtsbehörde des Gymnasiums in schulischen Belangen.
-2
+###### Art. 5 Erziehungsdepartement
 
-Sie schlägt der Standeskommission die Wahl des Rektors und des Prorektors vor;
-für den übrigen Lehrkörper ist sie Anstellungsbehörde.
+<sup>1</sup> Das Gymnasium ist als Verwaltungseinheit dem Erziehungsdepartement (nachstehend Departement genannt) administrativ unterstellt.
 
-1 Mit Revisionen vom 21. Juni 2004, 23. Oktober 2006 und 14. Juni 2010.
-2 Titel und Ingress abgeändert durch GrRB vom 21. Juni 2004 und 23. Oktober 2006.
-* Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
+<sup>2</sup> Es stellt das Verwaltungspersonal des Gymnasiums an, soweit es diese Befugnis nicht der Schulleitung delegiert hat.
 
-Die Landesschulkommission
+<sup>3</sup> Reglemente der Schulleitung bedürfen der Genehmigung des Erziehungsdepartements. \*
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2011
+# III. Schulleitung
 
-412.010
+###### Art. 6 \* Schulleitung
 
-2
+<sup>1</sup> Die Schulleitung ist für die Leitung der Schule verantwortlich und nimmt die weiteren ihr zugewiesenen Aufgaben wahr.
 
-3
+<sup>2</sup> Sie ist zuständig für die Personalführung und -entwicklung sowie für die Qualität und die Weiterentwicklung von Schule und Unterricht.
 
-Sie erlässt die erforderlichen Reglemente, sofern nicht eine andere Instanz zuständig ist.
-4
+<sup>3</sup> Ihr obliegen insbesondere:
 
-Sofern der Rektor nicht Mitglied der Landesschulkommission ist, wird er in Fragen
-des Gymnasiums mit beratender Stimme an die Sitzungen der Landesschulkommission beigezogen.
-Art. 5
-Das Erziehungsdepartement
+- a) Erstellung der Mehrjahresplanung und der Semesterprogramme;
+- b) Zuweisung der Lektionen an die Lehrpersonen;
+- c) Anstellung von Aushilfen und Stellvertretungen;
+- d) Erlass schulinterner Reglemente (Schulordnung etc.);
+- e) Disziplinarwesen gegenüber Schülern;
+- f) Zuweisung von Aufgaben an Kommissionen und Konferenzen.
 
-1
+###### Art. 7 \* Rektor
 
-Das Gymnasium ist als Verwaltungseinheit dem Erziehungsdepartement (nachstehend Departement genannt) administrativ unterstellt.
-2
+<sup>1</sup> Der Rektor steht der Schulleitung vor und führt diese. Bei Stimmengleichheit kommt ihm der Stichentscheid zu.
 
-Es stellt das Verwaltungspersonal des Gymnasiums an, soweit es diese Befugnis
-nicht der Schulleitung delegiert hat.
-III. Schulleitung
+<sup>2</sup> Er trägt die Gesamtverantwortung für die Aufgabenbereiche der Schulleitung.
 
-Art. 61
-Die Schulleitung
+<sup>3</sup> Er vertritt die Schule nach aussen und gegenüber den Behörden.
 
-1
+###### Art. 8 \* …
 
-Der Schulleitung gehören der Rektor als Vorsitzender, der Prorektor sowie der
-Verwalter an.
-2
+# IV. Lehrpersonen
 
-Sie ist für die Leitung der Schule verantwortlich, sie vertritt die Schule nach aussen
-und gegenüber den Behörden; gegenüber der Lehrerschaft vertritt sie den Arbeitgeber.
-3
+###### Art. 9 Fachliche Anforderungen
 
-Sie hat folgende Befugnisse:
-a) Erstellung des Jahres- und des Semesterprogrammes;
-b) Zuweisung der Stunden an die Lehrer;
-c) Erstellung von Budget und Rechnung zuhanden des Departements;
-d) Zeitlich begrenzte Anstellung von Aushilfslehrpersonal im Rahmen des Stellenplanes;
-e) Anstellung von Verwaltungspersonal gemäss Art. 5 Abs. 2 dieser Verordnung;
-f) Erlass schulinterner Reglemente;
-g) Disziplinarwesen gegenüber Schülern.
-Art. 72
-Der Rektor
+<sup>1</sup> Lehrpersonen in den Fächern neue Sprachen, alte Sprachen, Geschichte, Mathematik, Physik, Chemie, Biologie, Geografie, Wirtschaft, Informatik, Philosophie und Religion können angestellt werden, wenn sie über einen akademischen Grad im entsprechenden Fachbereich verfügen. \*
 
-1
+<sup>2</sup> Lehrpersonen in musischen oder turnerischen Fächern können angestellt werden, wenn sie eine Universitäts- oder Fachhochschulausbildung im entsprechenden Fach abgeschlossen haben.
 
-Dem Rektor obliegt die Leitung der Schule, soweit sie nicht der Schulleitung ausdrücklich übertragen ist.
-2
+<sup>3</sup> Für die Anstellung im Sinne von Abs. 1 und 2 dieses Artikels ist eine Zusatzausbildung als Mittelschullehrperson erforderlich. \*
 
-Er kann die Ausübung eigener Kompetenzen dem Prorektor oder dem Verwalter
-übertragen.
+<sup>4</sup> Für den Unterricht am Untergymnasium wird das Diplom für Lehrpersonen der Sekundarstufe I anerkannt. \*
 
-1 Abgeändert (Abs. 3) durch GrRB vom 23. Oktober 2006.
-2 Abgeändert (Abs. 2) durch GrRB vom 23. Oktober 2006.
+<sup>5</sup> In Einzelfällen kann von den obgenannten Anforderungen abgewichen werden.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2011
-3
+###### Art. 10 \* …
 
-412.010
+###### Art. 11 Aufgaben der Lehrpersonen
 
-Art. 81
-1
+<sup>1</sup> Die Lehrpersonen fördern die Schüler in schulischer und persönlicher Hinsicht.
 
-Die Schulleitung bildet zusammen mit vier weiteren von der Lehrerschaft gewählten
-Lehrern die Rektoratskommission.
+<sup>2</sup> Sie arbeiten mit den übrigen Mitgliedern des Lehrkörpers und den Inhabern der elterlichen Sorge zusammen und tragen zu einem guten Schulklima bei. \*
 
-Die Rektoratskommission
+<sup>3</sup> Sie erteilen die aufgrund des Anstellungsvertrages von der Schulleitung zugewiesenen Stunden nach den Vorschriften dieser Verordnung, des Lehrplanes und den einschlägigen Weisungen.
 
-2
+###### Art. 12 \* Lehrpensum
 
-Sie berät den Rektor und die Schulleitung in allen Belangen des Gymnasiums.
+<sup>1</sup> Die Standeskommission legt die Lektionenzahl für ein Vollpensum der Lehrpersonen fest.
 
-3
+<sup>2</sup> Sie regelt die Lektionenentlastung.
 
-Sie tritt unter dem Vorsitz des Rektors monatlich sowie auf Verlangen eines Mitglieds der Rektoratskommission zusammen.
-IV. Lehrer
+###### Art. 13 \* Klassenlehrperson
 
-Art. 92
-1
+<sup>1</sup> Für jede Klasse wird durch die Schulleitung eine Klassenlehrperson bestimmt.
 
-Lehrer in den Fächern: neue Sprachen, alte Sprachen, Geschichte, Mathematik,
-Physik, Chemie, Biologie, Geografie, Wirtschaft, Informatik, Philosophie, Religion,
-können angestellt werden, wenn sie einen akademischen Grad im entsprechenden
-Fachbereich erworben haben.
+<sup>2</sup> Die persönliche Betreuung der Schüler obliegt in erster Linie der Klassenlehrperson.
 
-Fachliche Anforderungen
+<sup>3</sup> Diese stellt in geeigneter Form den Kontakt zu den Inhabern der elterlichen Sorge sicher, welchen das Recht auf Schulbesuch zusteht.
 
-2
+###### Art. 14 Nebenaufgaben
 
-Lehrer in musischen oder turnerischen Fächern können angestellt werden, wenn
-sie eine Universitäts- oder Fachhochschulausbildung im entsprechenden Fach abgeschlossen haben.
-3
+<sup>1</sup> Das Departement erlässt allgemeine Weisungen über die vom Lehrpersonal im Interesse des Schulbetriebes zu übernehmenden Nebenaufgaben und regelt die Entschädigungen.
 
-Für die Anstellung im Sinne von Art. 1 und 2 dieses Artikels ist eine Zusatzausbildung als Mittelschullehrer erforderlich.
-4
+<sup>2</sup> Nebenaufgaben werden durch die Schulleitung zugeteilt. \*
 
-Für den Unterricht am Untergymnasium wird das Sekundarlehrerdiplom der entsprechenden Fachrichtung anerkannt.
-5
+###### Art. 15 Ferien
 
-In Einzelfällen kann von den obgenannten Anforderungen abgewichen werden.
-Art. 10
+<sup>1</sup> Der Ferienanspruch der Lehrpersonen wird von der Standeskommission festgelegt.
 
-Stellvertreter werden im Rahmen des bewilligten Stellenplanes von der Schulleitung
-angestellt.
+<sup>2</sup> … \*
 
-Stellvertretungen
+###### Art. 16 Fortbildung
 
-Art. 113
-1
+<sup>1</sup> Die Lehrpersonen haben das Recht und die Pflicht sich fortzubilden.
 
-Die Lehrer fördern die Schüler in schulischer und persönlicher Hinsicht.
+<sup>2</sup> Die Landesschulkommission erlässt entsprechende Weisungen.
 
-2
+###### Art. 17 \* …
 
-Sie arbeiten mit den übrigen Mitgliedern des Lehrkörpers und den Inhabern der
-elterlichen Sorge zusammen und tragen zu einem guten Schulklima bei.
-3
+# V. Schüler
 
-Sie erteilen die aufgrund des Anstellungsvertrages von der Schulleitung zugewiesenen Stunden nach den Vorschriften dieser Verordnung, des Lehrplanes und den
-einschlägigen Weisungen.
+###### Art. 18 Aufnahme
 
-1 Abgeändert (Abs. 3) durch GrRB vom 23. Oktober 2006.
-2 Abgeändert (Abs. 3) durch GrRB vom 23. Oktober 2006.
-3 Abgeändert (Abs. 2) durch GrRB vom 23. Oktober 2006.
+<sup>1</sup> Die Landesschulkommission erlässt Bestimmungen über die Aufnahme der Schüler.
 
-Aufgaben der
-Lehrer
+###### Art. 19 Schulbesuch
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2011
+<sup>1</sup> Die Schüler sind zum Besuch der obligatorischen und der von ihnen gewählten Fächer sowie der durch die Schulleitung als obligatorisch erklärten Schulanlässe verpflichtet. \*
 
-412.010
+<sup>2</sup> Die Landesschulkommission erlässt Bestimmungen betreffend Absenzen, Dispensationen und Urlaub.
 
-4
+<sup>3</sup> Der vorzeitige Austritt aus dem Gymnasium ist nach Absolvierung der Schulpflicht (Art. 19 Abs. 1 SchG) möglich und bedarf der schriftlichen Erklärung des Inhabers der elterlichen Sorge oder des mündigen Schülers; in diesem Falle wird eine Bestätigung über den Schulbesuch ausgestellt. \*
 
-Art. 12
-Lehrpensum
+###### Art. 20 Rechte und Pflichten des Schülers im Allgemeinen
 
-1
+<sup>1</sup> Die Schüler setzen sich für ihren schulischen Erfolg und ihre persönliche Entwicklung nach Kräften ein.
 
-Die Standeskommission legt die Stundenzahlen für ein Vollpensum der Lehrer fest.
+<sup>2</sup> Sie haben die Schulordnung zu beachten und sich in Schule und Öffentlichkeit rücksichtsvoll zu verhalten. \*
 
-2
+<sup>3</sup> Sie haben das Recht zur Anfrage, Anregung oder Beschwerde in Schulsachen.
 
-Sie regelt die Stundenentlastung.
-Art. 131
+<sup>4</sup> Die Schulleitung kann die Mitwirkung von Schülerorganisationen im Klassen- oder Schulverband vorsehen. \*
 
-Klassenlehrer
+###### Art. 21 Disziplinarordnung
 
-1
+<sup>1</sup> Disziplinarfehler sind:
 
-Für jede Klasse wird durch den Rektor ein Klassenlehrer bestimmt.
+- a) Vernachlässigung von Schülerpflichten;
+- b) Verletzung der Schulordnung und der Reglemente;
+- c) Verhalten in Schule und Öffentlichkeit, das mit der Zugehörigkeit zum Gymnasium nicht vereinbar ist.
 
-2
+<sup>2</sup> Disziplinarstrafen sind:
 
-Die Aufgaben des Klassenlehrers werden durch ein Reglement der Schulleitung
-festgelegt.
-3
+- a) der Verweis;
+- b) die Busse bis zu einem Betrag von Fr. 500.--;
+- c) der Arbeitseinsatz;
+- d) die befristete Androhung der Wegweisung von der Schule;
+- e) die Wegweisung von der Schule.
 
-Die persönliche Betreuung der Schüler obliegt in erster Linie dem Klassenlehrer.
+<sup>3</sup> Disziplinarstrafen werden von der Schulleitung ausgesprochen.
 
-4
+# VI. Schule
 
-Dieser stellt in geeigneter Form den Kontakt zu den Inhabern der elterlichen Sorge
-sicher, welchen das Recht auf Schulbesuch zusteht.
-Art. 14
-Nebenaufgaben
+###### Art. 22 Aufgabe des Gymnasiums
 
-1
+<sup>1</sup> Das Gymnasium bereitet auf die Maturitätsprüfung vor und ermöglicht damit den Zugang zum Hochschulstudium.
 
-Das Departement erlässt allgemeine Weisungen über die vom Lehrpersonal im
-Interesse des Schulbetriebes zu übernehmenden Nebenaufgaben und regelt die
-Entschädigungen.
-2
+###### Art. 23 Dauer der Ausbildung
 
-Die Nebenaufgaben werden vom Rektor zugeteilt.
-Art. 15
+<sup>1</sup> Die gymnasiale Ausbildung dauert sechs Jahre und führt zur Maturitätsprüfung.
 
-Ferien
+<sup>2</sup> Sie besteht aus dem Untergymnasium, welches das 7. und 8. Schuljahr umfasst, und dem Gymnasium, welches an das Untergymnasium oder die 2. Sekundarklasse anschliesst und vier Jahre dauert.
 
-1
+###### Art. 24 Schulzeit
 
-Der Ferienanspruch der Lehrer wird von der Standeskommission festgelegt.
+<sup>1</sup> Das Schuljahr umfasst zwei Semester mit zusammen 39-40 Schulwochen.
 
-2
+<sup>2</sup> Schuljahresbeginn, Ferien und Anzahl der wöchentlichen Schultage werden von der Landesschulkommission festgelegt.
 
-Der Bezug der Ferien richtet sich nach den Weisungen des Rektors.
-Art. 16
+<sup>3</sup> Die Festsetzung einzelner schulfreier Tage ist Sache der Schulleitung. \*
 
-Fortbildung
+###### Art. 25 Lehrpläne
 
-1
+<sup>1</sup> Die Lehrpläne bestimmen Unterrichtsfächer, Lehrziele, Lehrinhalte und Lektionenzahl der Fächer.
 
-Die Lehrer haben das Recht und die Pflicht sich fortzubilden.
+<sup>2</sup> Sie werden auf Antrag der Schulleitung von der Landesschulkommission erlassen. \*
 
-2
+<sup>3</sup> Sie sind so zu fassen, dass für die Schüler der Zugang zur Maturitätsprüfung im Rahmen der Verordnung über die Anerkennung von gymnasialen Maturitätsausweisen vom 15. Februar 1995 (Maturitäts-Anerkennungsverordnung, MAV) gewährleistet ist. \*
 
-Die Landesschulkommission erlässt entsprechende Weisungen.
-Art. 172
+<sup>4</sup> Lehrziele und Lehrinhalte des Religionsunterrichtes werden von den zuständigen kirchlichen Instanzen festgesetzt.
 
-Lehrerkonferenz
+###### Art. 26 Schulversuche
 
-1
+<sup>1</sup> Abweichungen vom Lehrplan können von der Landesschulkommission im Sinne von zeitlich befristeten Schulversuchen bewilligt werden, wenn sie das Erreichen der Lehrziele nicht gefährden.
 
-Lehrkräfte, die über längere Zeit, aber mindestens seit drei Jahren, ein Pensum von
-über sechs Lektionen oder in einem Jahr ein Pensum von über 15 Lektionen versehen, bilden die Lehrerkonferenz, welche mindestens einmal pro Semester vom Rektor einberufen und von ihm geleitet wird. Die übrigen Lehrer sind ohne Stimmrecht
-teilnahmeberechtigt. Die Einberufung kann auch von fünf stimmberechtigten Lehrern verlangt werden.
-2
+###### Art. 27 \* Stundenpläne
 
-Die Lehrerkonferenz nimmt Stellung zu Schulangelegenheiten, zu Lehrplänen, zu
-Reglementen und zur Schulordnung und wählt vier Vertreter in die Rektoratskommission.
+<sup>1</sup> Die Stundenpläne werden durch die Schulleitung erlassen.
 
-1 Abgeändert (Abs. 2 und 4) durch GrRB vom 23. Oktober 2006.
-2 Abgeändert durch GrRB vom 23. Oktober 2006.
+<sup>2</sup> Abweichungen von den Stundenplänen sind nur in begründeten Einzelfällen und mit Bewilligung der Schulleitung erlaubt.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2011
-5
+###### Art. 28 Lehrmittel und Schulmaterial
 
-412.010
+<sup>1</sup> Die Landesschulkommission erlässt Bestimmungen über die Lehrmittel und das Schulmaterial.
 
-3
+<sup>2</sup> Während der Dauer der Schulpflicht im Sinne von Art. 19 Abs. 1 SchG gehen Lehrmittel und Schulmaterial zulasten des Staates, nachher zulasten der Schüler. \*
 
-Lehrkräfte, die in der Lehrerkonferenz ohne Stimmrecht sind, wählen zwei stimmberechtigte Vertreter in die Lehrerkonferenz; das gleiche Recht steht der Schülerschaft
-zu.
-V. Schüler
+###### Art. 29 Notengebung, Promotion und Maturität
 
-Art. 18
-Die Landesschulkommission erlässt Bestimmungen über die Aufnahme der Schüler.
+<sup>1</sup> Die Landesschulkommission regelt die Notengebung in den Zeugnissen sowie die Promotion.
 
-Aufnahme
+<sup>2</sup> Sie regelt ausserdem die Maturitätsprüfungen im Rahmen der Maturitäts-Anerkennungsverordnung. \*
 
-Art. 191
-1
+###### Art. 30 Schulordnung
 
-Der Schüler ist zum Besuch der obligatorischen und der von ihm gewählten Fächer
-sowie der vom Rektor als obligatorisch erklärten Schulanlässe verpflichtet.
+<sup>1</sup> Die Schulleitung erlässt in einer Schulordnung ergänzende Vorschriften über den Schulbetrieb sowie über Rechte und Pflichten der am Schulbetrieb Beteiligten.
 
-Schulbesuch
+# VII. Schuldienste
 
-2
+###### Art. 31 Schularzt
 
-Die Landesschulkommission erlässt Bestimmungen betreffend Absenzen, Dispensationen und Urlaub.
-3
+<sup>1</sup> Der schulärztliche Dienst wird durch die Gesundheitsgesetzgebung geregelt.
 
-Der vorzeitige Austritt aus dem Gymnasium ist nach Absolvierung der Schulpflicht
-(Art. 19 Abs. 1 SchG) möglich und bedarf der schriftlichen Erklärung des Inhabers
-der elterlichen Sorge oder des mündigen Schülers; in diesem Falle wird eine Bestätigung über den Schulbesuch ausgestellt.
-Art. 20
-1
+###### Art. 32 Akademische Berufsberatung
 
-Die Schüler setzen sich für ihren schulischen Erfolg und ihre persönliche Entwicklung nach Kräften ein.
-2
+<sup>1</sup> Der Kanton ermöglicht den Schülern die Inanspruchnahme der akademischen Berufsberatung.
 
-Sie haben die Vorschriften der Schulordnung zu beachten und sich rücksichtsvoll in
-Schule und Öffentlichkeit zu verhalten.
+<sup>2</sup> Die Landesschulkommission regelt das Nähere.
 
-Rechte und
-Pflichten des
-Schülers im Allgemeinen
+# VIII. Nutzungen der Räumlichkeiten
 
-3
+###### Art. 33 Grundsatz
 
-Sie haben das Recht zur Anfrage, Anregung oder Beschwerde in Schulsachen.
+<sup>1</sup> Die Räumlichkeiten des Gymnasiums sind der Nutzung durch die Schule, durch das Departement und gegebenenfalls durch ein Internat oder Tagesinternat vorbehalten.
 
-4
+<sup>2</sup> Das Departement legt die Raumnutzung gemäss Abs. 1 dieses Artikels fest. \*
 
-Der Rektor kann die Mitwirkung von Schülerorganisationen im Klassen- oder im
-Schulverband vorsehen.
-Art. 21
-1
+<sup>3</sup> Innerhalb dieser Schranken regelt die Schulleitung die Raumzuteilung für die Bedürfnisse der Schule. \*
 
-Disziplinarfehler sind:
-a) Vernachlässigung von Schülerpflichten;
-b) Verletzung der Schulordnung und der Reglemente;
-c) Verhalten in Schule und Öffentlichkeit, das mit der Zugehörigkeit zum Gymnasium nicht vereinbar ist.
-2
+<sup>4</sup> Andere, längerdauernde und schulfremde Nutzungen der Räumlichkeiten des Gymnasiums bedürfen der Bewilligung durch die Standeskommission.
 
-Disziplinarstrafen sind:
-a) der Verweis;
-b) die Busse bis zu einem Betrag von Fr. 500.—;
-c) der Arbeitseinsatz;
-1 Abgeändert (Abs. 3) durch GrRB vom 21. Juni 2004 und 23. Oktober 2006.
+###### Art. 34 Internat
 
-Disziplinarordnung
+<sup>1</sup> Der Kanton kann ein Internat führen oder Räumlichkeiten einer privaten Trägerschaft vermieten, damit diese auf ihre eigene Rechnung ein Internat führt.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2011
+###### Art. 35 Tagesinternat
 
-412.010
+<sup>1</sup> Für die externen Schüler kann der Kanton in den Räumlichkeiten des Gymnasiums ein Tagesinternat führen oder dessen Führung einer privaten Trägerschaft vertraglich übertragen.
 
-d)
-e)
+<sup>2</sup> Das Tagesinternat untersteht – soweit nicht eine private Trägerschaft die Führung übernommen hat – dem Departement. In diesem Falle bestimmt das Departement, welche Kosten des Tagesinternates von den Schülern zu übernehmen sind.
 
-6
+# IX. Finanzierung
 
-die befristete Androhung der Wegweisung von der Schule;
-die Wegweisung von der Schule.
+###### Art. 36 Kostentragung
 
-3
+<sup>1</sup> Der Kanton trägt die finanziellen Lasten des Gymnasiums.
 
-Disziplinarstrafen werden von der Schulleitung ausgesprochen.
-VI. Schule
+<sup>2</sup> Die Schulgemeinden zahlen ein Schulgeld für die in ihrem Gebiete wohnhaften Schüler der ersten drei Gymnasialklassen.
 
-Art. 22
-Aufgabe des
-Gymnasiums
+<sup>3</sup> … \*
 
-Das Gymnasium bereitet auf die Maturitätsprüfung vor und ermöglicht damit den
-Zugang zum Hochschulstudium.
-Art. 23
+###### Art. 37 Schulgeld
 
-Dauer der
-Ausbildung
+<sup>1</sup> Das Departement legt das Schulgeld fest.
 
-1
+<sup>2</sup> Das Schulgeld für ausserkantonale Schüler ist grundsätzlich kostendeckend anzusetzen.
 
-Die gymnasiale Ausbildung dauert sechs Jahre und führt zur Maturitätsprüfung.
+<sup>3</sup> Vorbehalten bleiben vertragliche Vereinbarungen mit anderen Kantonen.
 
-2
+<sup>4</sup> Das Departement legt fest, welche weiteren Leistungen im schulischen und ausserschulischen Bereich von den Schülern zu tragen sind und bestimmt die Ansätze.
 
-Sie besteht aus dem Untergymnasium, welches das 7. und 8. Schuljahr umfasst,
-und dem Gymnasium, welches an das Untergymnasium oder die 2. Sekundarklasse
-anschliesst und vier Jahre dauert.
-Art. 24
+# X. Rechtsschutz
 
-Schulzeit
+###### Art. 38 \* …
 
-1
+# XI. Schlussbestimmung
 
-Das Schuljahr umfasst zwei Semester mit zusammen 39-40 Schulwochen.
+###### Art. 39 \* …
 
-2
+###### Art. 40 Inkrafttreten
 
-Schuljahresbeginn, Ferien und Anzahl der wöchentlichen Schultage werden von
-der Landesschulkommission festgelegt.
-3
+<sup>1</sup> Diese Verordnung tritt am 1. August 1999 in Kraft.
 
-Die Festsetzung einzelner schulfreier Tage ist Sache des Rektors.
-Art. 251
+cGS -
 
-Lehrpläne
+# Änderungstabelle – Nach Beschluss
 
-1
+| Beschluss | Inkrafttreten | Element | Änderung | cGS Publikation |
+|---|---|---|---|---|
+| 30.11.1998 | 01.08.1999 | Erlass | Erstfassung | - |
+| 21.06.2004 | 21.06.2004 | Erlasstitel | geändert | - |
+| 21.06.2004 | 21.06.2004 | Ingress | geändert | - |
+| 21.06.2004 | 21.06.2004 | Art. 19 Abs. 3 | geändert | - |
+| 21.06.2004 | 21.06.2004 | Art. 28 Abs. 2 | geändert | - |
+| 21.06.2004 | 21.06.2004 | Art. 39 | aufgehoben | - |
+| 23.10.2006 | 23.10.2006 | Erlasstitel | geändert | - |
+| 23.10.2006 | 23.10.2006 | Ingress | geändert | - |
+| 23.10.2006 | 23.10.2006 | Art. 6 | geändert | - |
+| 23.10.2006 | 23.10.2006 | Art. 7 | geändert | - |
+| 23.10.2006 | 23.10.2006 | Art. 8 Abs. 3 | geändert | - |
+| 23.10.2006 | 23.10.2006 | Art. 9 Abs. 3 | geändert | - |
+| 23.10.2006 | 23.10.2006 | Art. 11 Abs. 2 | geändert | - |
+| 23.10.2006 | 23.10.2006 | Art. 13 | geändert | - |
+| 23.10.2006 | 23.10.2006 | Art. 17 | geändert | - |
+| 23.10.2006 | 23.10.2006 | Art. 19 Abs. 3 | geändert | - |
+| 23.10.2006 | 23.10.2006 | Art. 25 Abs. 3 | geändert | - |
+| 23.10.2006 | 23.10.2006 | Art. 28 Abs. 2 | geändert | - |
+| 23.10.2006 | 23.10.2006 | Art. 29 Abs. 2 | geändert | - |
+| 23.10.2006 | 23.10.2006 | Art. 33 Abs. 2 | geändert | - |
+| 23.10.2006 | 23.10.2006 | Art. 38 | aufgehoben | - |
+| 14.06.2010 | 01.01.2011 | Art. 36 Abs. 3 | aufgehoben | - |
+| 01.02.2016 | 01.02.2016 | Art. 3 | geändert | - |
+| 01.02.2016 | 01.02.2016 | Art. 4 Abs. 2 | geändert | - |
+| 01.02.2016 | 01.02.2016 | Art. 4 Abs. 3 | geändert | - |
+| 01.02.2016 | 01.02.2016 | Art. 4 Abs. 4 | geändert | - |
+| 01.02.2016 | 01.02.2016 | Art. 5 Abs. 3 | eingefügt | - |
+| 01.02.2016 | 01.02.2016 | Art. 6 | geändert | - |
+| 01.02.2016 | 01.02.2016 | Art. 7 | geändert | - |
+| 01.02.2016 | 01.02.2016 | Art. 8 | aufgehoben | - |
+| 01.02.2016 | 01.02.2016 | Art. 9 Abs. 1 | geändert | - |
+| 01.02.2016 | 01.02.2016 | Art. 9 Abs. 4 | geändert | - |
+| 01.02.2016 | 01.02.2016 | Art. 10 | aufgehoben | - |
+| 01.02.2016 | 01.02.2016 | Art. 12 | geändert | - |
+| 01.02.2016 | 01.02.2016 | Art. 13 | geändert | - |
+| 01.02.2016 | 01.02.2016 | Art. 14 Abs. 2 | geändert | - |
+| 01.02.2016 | 01.02.2016 | Art. 15 Abs. 2 | aufgehoben | - |
+| 01.02.2016 | 01.02.2016 | Art. 17 | aufgehoben | - |
+| 01.02.2016 | 01.02.2016 | Art. 19 Abs. 1 | geändert | - |
+| 01.02.2016 | 01.02.2016 | Art. 20 Abs. 2 | geändert | - |
+| 01.02.2016 | 01.02.2016 | Art. 20 Abs. 4 | geändert | - |
+| 01.02.2016 | 01.02.2016 | Art. 24 Abs. 3 | geändert | - |
+| 01.02.2016 | 01.02.2016 | Art. 25 Abs. 2 | geändert | - |
+| 01.02.2016 | 01.02.2016 | Art. 27 | geändert | - |
+| 01.02.2016 | 01.02.2016 | Art. 33 Abs. 3 | geändert | - |
 
-Die Lehrpläne bestimmen Unterrichtsfächer, Lehrziele, Lehrinhalte und Lektionenzahl der Fächer.
-2
+# Änderungstabelle – Nach Artikel
 
-Sie werden auf Antrag des Rektors von der Landesschulkommission erlassen.
-
-3
-
-Sie sind so zu fassen, dass für die Schüler der Zugang zur Maturitätsprüfung im
-Rahmen der Verordnung über die Anerkennung von gymnasialen Maturitätsausweisen vom 15. Februar 1995 (Maturitäts-Anerkennungsverordnung, MAV) gewährleistet ist.
-4
-
-Lehrziele und Lehrinhalte des Religionsunterrichtes werden von den zuständigen
-kirchlichen Instanzen festgesetzt.
-Art. 26
-Schulversuche
-
-Abweichungen vom Lehrplan können von der Landesschulkommission im Sinne von
-zeitlich befristeten Schulversuchen bewilligt werden, wenn sie das Erreichen der
-Lehrziele nicht gefährden.
-
-1 Abgeändert (Abs. 3) durch GrRB vom 23. Oktober 2006.
-
-Gesetzessammlung Appenzell I. Rh. – Januar 2011
-7
-
-412.010
-
-Art. 27
-1
-
-Die Stundenpläne werden vor Beginn des Schuljahres durch den Rektor erstellt.
-
-Stundenpläne
-
-2
-
-Von den Stundenplänen abweichende Lektionengestaltungen sind nur in begründeten Einzelfällen und mit Bewilligung des Rektors erlaubt.
-Art. 281
-1
-
-Die Landesschulkommission erlässt Bestimmungen über die Lehrmittel und das
-Schulmaterial.
-
-Lehrmittel und
-Schulmaterial
-
-2
-
-Während der Dauer der Schulpflicht im Sinne von Art. 19 Abs. 1 SchG gehen
-Lehrmittel und Schulmaterial zulasten des Staates, nachher zulasten der Schüler.
-Art. 292
-1
-
-Die Landesschulkommission regelt die Notengebung in den Zeugnissen sowie die
-Promotion.
-2
-
-Sie regelt ausserdem die Maturitätsprüfungen im Rahmen der MaturitätsAnerkennungsverordnung.
-
-Notengebung,
-Promotion und
-Maturität
-
-Art. 30
-Die Schulleitung erlässt in einer Schulordnung ergänzende Vorschriften über den
-Schulbetrieb sowie über Rechte und Pflichten der am Schulbetrieb Beteiligten.
-
-Schulordnung
-
-VII. Schuldienste
-
-Art. 31
-Der schulärztliche Dienst wird durch die Gesundheitsgesetzgebung geregelt.
-
-Schularzt
-
-Art. 32
-1
-
-Der Kanton ermöglicht den Schülern die Inanspruchnahme der akademischen Berufsberatung.
-2
-
-Die Landesschulkommission regelt das Nähere.
-
-1 Abgeändert (Abs. 2) durch GrRB vom 21. Juni 2004 und 23. Oktober 2006.
-2 Abgeändert (Abs. 2) durch GrRB vom 23. Oktober 2006.
-
-Akademische
-Berufsberatung
-
-Gesetzessammlung Appenzell I. Rh. – Januar 2011
-
-412.010
-
-8
-
-VIII. Nutzungen der Räumlichkeiten
-
-Art. 331
-Grundsatz
-
-1
-
-Die Räumlichkeiten des Gymnasiums sind der Nutzung durch die Schule, durch
-das Departement und gegebenenfalls durch ein Internat oder Tagesinternat vorbehalten.
-2
-
-Das Departement legt die Raumnutzung gemäss Abs. 1 dieses Artikels fest.
-
-3
-
-Innerhalb dieser Schranken regelt der Rektor die Raumzuteilung für die Bedürfnisse der Schule.
-4
-
-Andere, längerdauernde und schulfremde Nutzungen der Räumlichkeiten des
-Gymnasiums bedürfen der Bewilligung durch die Standeskommission.
-Art. 34
-Internat
-
-Der Kanton kann ein Internat führen oder Räumlichkeiten einer privaten Trägerschaft vermieten, damit diese auf ihre eigene Rechnung ein Internat führt.
-Art. 35
-
-Tagesinternat
-
-1
-
-Für die externen Schüler kann der Kanton in den Räumlichkeiten des Gymnasiums
-ein Tagesinternat führen oder dessen Führung einer privaten Trägerschaft vertraglich übertragen.
-2
-
-Das Tagesinternat untersteht - soweit nicht eine private Trägerschaft die Führung
-übernommen hat - dem Departement. In diesem Falle bestimmt das Departement,
-welche Kosten des Tagesinternates von den Schülern zu übernehmen sind.
-IX. Finanzierung
-
-Art. 362
-Kostentragung
-
-1
-
-Der Kanton trägt die finanziellen Lasten des Gymnasiums.
-
-2
-
-Die Schulgemeinden zahlen ein Schulgeld für die in ihrem Gebiete wohnhaften
-Schüler der ersten drei Gymnasialklassen.
-Art. 37
-Schulgeld
-
-1
-
-Das Departement legt das Schulgeld fest.
-
-2
-
-Das Schulgeld für ausserkantonale Schüler ist grundsätzlich kostendeckend anzusetzen.
-
-1 Abgeändert (Abs. 2) durch GrRB vom 23. Oktober 2006.
-2 Abs. 3 aufgehoben durch GrRB vom 14. Juni 2010 (Inkrafttreten: 1. Januar 2011).
-
-Gesetzessammlung Appenzell I. Rh. – Januar 2011
-9
-
-412.010
-
-3
-
-Vorbehalten bleiben vertragliche Vereinbarungen mit anderen Kantonen.
-
-4
-
-Das Departement legt fest, welche weiteren Leistungen im schulischen und ausserschulischen Bereich von den Schülern zu tragen sind und bestimmt die Ansätze.
-X. Rechtsschutz
-
-Art. 381
-
-XI. Schlussbestimmung
-
-Art. 392
-Art. 40
-Diese Verordnung tritt am 1. August 1999 in Kraft.
-
-1 Aufgehoben durch GrRB vom 23. Oktober 2006.
-2 Aufgehoben durch GrRB vom 21. Juni 2004.
-
-Inkrafttreten
+| Element | Beschluss | Inkrafttreten | Änderung | cGS Publikation |
+|---|---|---|---|---|
+| Erlass | 30.11.1998 | 01.08.1999 | Erstfassung | - |
+| Erlasstitel | 21.06.2004 | 21.06.2004 | geändert | - |
+| Erlasstitel | 23.10.2006 | 23.10.2006 | geändert | - |
+| Ingress | 21.06.2004 | 21.06.2004 | geändert | - |
+| Ingress | 23.10.2006 | 23.10.2006 | geändert | - |
+| Art. 3 | 01.02.2016 | 01.02.2016 | geändert | - |
+| Art. 4 Abs. 2 | 01.02.2016 | 01.02.2016 | geändert | - |
+| Art. 4 Abs. 3 | 01.02.2016 | 01.02.2016 | geändert | - |
+| Art. 4 Abs. 4 | 01.02.2016 | 01.02.2016 | geändert | - |
+| Art. 5 Abs. 3 | 01.02.2016 | 01.02.2016 | eingefügt | - |
+| Art. 6 | 23.10.2006 | 23.10.2006 | geändert | - |
+| Art. 6 | 01.02.2016 | 01.02.2016 | geändert | - |
+| Art. 7 | 23.10.2006 | 23.10.2006 | geändert | - |
+| Art. 7 | 01.02.2016 | 01.02.2016 | geändert | - |
+| Art. 8 | 01.02.2016 | 01.02.2016 | aufgehoben | - |
+| Art. 8 Abs. 3 | 23.10.2006 | 23.10.2006 | geändert | - |
+| Art. 9 Abs. 1 | 01.02.2016 | 01.02.2016 | geändert | - |
+| Art. 9 Abs. 3 | 23.10.2006 | 23.10.2006 | geändert | - |
+| Art. 9 Abs. 4 | 01.02.2016 | 01.02.2016 | geändert | - |
+| Art. 10 | 01.02.2016 | 01.02.2016 | aufgehoben | - |
+| Art. 11 Abs. 2 | 23.10.2006 | 23.10.2006 | geändert | - |
+| Art. 12 | 01.02.2016 | 01.02.2016 | geändert | - |
+| Art. 13 | 23.10.2006 | 23.10.2006 | geändert | - |
+| Art. 13 | 01.02.2016 | 01.02.2016 | geändert | - |
+| Art. 14 Abs. 2 | 01.02.2016 | 01.02.2016 | geändert | - |
+| Art. 15 Abs. 2 | 01.02.2016 | 01.02.2016 | aufgehoben | - |
+| Art. 17 | 23.10.2006 | 23.10.2006 | geändert | - |
+| Art. 17 | 01.02.2016 | 01.02.2016 | aufgehoben | - |
+| Art. 19 Abs. 1 | 01.02.2016 | 01.02.2016 | geändert | - |
+| Art. 19 Abs. 3 | 21.06.2004 | 21.06.2004 | geändert | - |
+| Art. 19 Abs. 3 | 23.10.2006 | 23.10.2006 | geändert | - |
+| Art. 20 Abs. 2 | 01.02.2016 | 01.02.2016 | geändert | - |
+| Art. 20 Abs. 4 | 01.02.2016 | 01.02.2016 | geändert | - |
+| Art. 24 Abs. 3 | 01.02.2016 | 01.02.2016 | geändert | - |
+| Art. 25 Abs. 2 | 01.02.2016 | 01.02.2016 | geändert | - |
+| Art. 25 Abs. 3 | 23.10.2006 | 23.10.2006 | geändert | - |
+| Art. 27 | 01.02.2016 | 01.02.2016 | geändert | - |
+| Art. 28 Abs. 2 | 21.06.2004 | 21.06.2004 | geändert | - |
+| Art. 28 Abs. 2 | 23.10.2006 | 23.10.2006 | geändert | - |
+| Art. 29 Abs. 2 | 23.10.2006 | 23.10.2006 | geändert | - |
+| Art. 33 Abs. 2 | 23.10.2006 | 23.10.2006 | geändert | - |
+| Art. 33 Abs. 3 | 01.02.2016 | 01.02.2016 | geändert | - |
+| Art. 36 Abs. 3 | 14.06.2010 | 01.01.2011 | aufgehoben | - |
+| Art. 38 | 23.10.2006 | 23.10.2006 | aufgehoben | - |
+| Art. 39 | 21.06.2004 | 21.06.2004 | aufgehoben | - |
