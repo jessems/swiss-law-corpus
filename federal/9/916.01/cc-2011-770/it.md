@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/770"
 title: "Ordinanza del 26 ottobre 2011 concernente l'importazione di prodotti agricoli (Ordinanza sulle importazioni agricole, OIAgr)"
 short: "OIAgr"
 lang: "it"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20160101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20160101-it-pdf-a.pdf"
+version: "2016-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20160201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20160201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernente l’importazione di prodotti agricoli
 916.01
 
 (Ordinanza sulle importazioni agricole, OIAgr)
-del 26 ottobre 2011 (Stato 1° gennaio 2016)
+del 26 ottobre 2011 (Stato 1° febbraio 2016)
 
 Il Consiglio federale svizzero,
 visti gli articoli 20 capoversi 1–3, 21 capoversi 2 e 4, 24 capoverso 1, 177 e 185
@@ -580,8 +580,8 @@ RS 916.401
 RS 531
 RS 631.0
 La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16
-cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal
-1° gen. 2013. Di detta mod. è tenuto conto in tutto il presente testo.
+cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto
+dal 1° gen. 2013. Di detta mod. è tenuto conto in tutto il presente testo.
 
 9
 
@@ -8235,139 +8235,45 @@ lordi
 (CHF)
 [1]
 
-Aliquota di Voce di
-dazio per tariffa
-100 kg
-lordi
-(CHF)
-[1]
-
-Aliquota di Voce di
-dazio per tariffa
-100 kg
-lordi
-(CHF)
-[1]
-
 4.70
 3.70
-7.00 *
-0.70 *
-6.00 *
-6.00 *
-0.60 *
-6.00 *
-6.00 *
-0.60 *
-7.00 *
+7.00
+0.70
+6.00
+6.00
+0.60
+6.00
+6.00
+0.60
+7.00
 0.00
 0.00
 0.70
 0.70
 3.70
 0.00
-1.10 *
-1.10 *
-1.10 *
-3.00 *
+1.10
+1.10
+1.10
+3.00
 42.00
-0.00 *
-10.00 *
-15.00 *
-15.00 *
+0.00
+10.00
+15.00
+15.00
 0.20
-15.00 *
+15.00
 3.00
-0.35 *
+0.35
 57.00
-15.00 *
-13.00 *
-16.00 *
-16.00 *
-17.00 *
-18.00 *
-14.70 *
-24.30 *
-
-4.70
-6.00 *
-0.70 *
-7.00 *
-6.00 *
-0.60 *
-6.00 *
-6.00 *
-0.60 *
-6.00 *
-7.00 *
-0.00
-0.00
-0.00
-0.00
-3.70
-11.90
-40.00
-55.00
-51.50
-15.00 *
-0.00 *
-43.00
-1.00 *
-0.00
-0.00
-15.00 *
-0.00
-0.10
-15.00 *
-15.00 *
-11.00 *
-23.55 *
-14.00 *
-16.00 *
-11.70 *
-16.00 *
-20.00 *
-22.00 *
-
-0.00
-10.00 *
-7.00 *
-6.00 *
-0.60 *
-6.00 *
-6.00 *
-0.60 *
-6.00 *
-7.00 *
-0.70 *
-0.00
-0.00
-0.00
-0.00
-0.00
-15.00 *
-15.00 *
-15.00 *
-6.50 *
-13.00 *
-15.00 *
-2.50 *
-15.00 *
-15.00 *
-15.00 *
-3.00
-0.00
-15.00 *
-11.00 *
-15.00 *
-0.35 *
-12.00 *
-1.70
-15.00 *
-20.00 *
-17.00 *
-16.00 *
-20.00 *
+15.00
+13.00
+16.00
+16.00
+17.00
+18.00
+14.70
+24.30
 
 0508.0091
 0708.9010
@@ -8409,6 +8315,53 @@ lordi
 1104.1290
 1104.1993
 
+Aliquota di Voce di
+dazio per tariffa
+100 kg
+lordi
+(CHF)
+[1]
+
+4.70
+6.00
+0.70
+7.00
+6.00
+0.60
+6.00
+6.00
+0.60
+6.00
+7.00
+0.00
+0.00
+0.00
+0.00
+3.70
+11.90
+40.00
+55.00
+51.50
+15.00
+0.00
+43.00
+1.00
+0.00
+0.00
+15.00
+0.00
+0.10
+15.00
+15.00
+11.00
+23.55
+14.00
+16.00
+11.70
+16.00
+20.00
+22.00
+
 0511.9110
 0709.9991
 0713.1091
@@ -8448,6 +8401,53 @@ lordi
 1103.2022
 1104.1912
 1104.2220
+
+Aliquota di Voce di
+dazio per tariffa
+100 kg
+lordi
+(CHF)
+[1]
+
+0.00
+10.00
+7.00
+6.00
+0.60
+6.00
+6.00
+0.60
+6.00
+7.00
+0.70
+0.00
+0.00
+0.00
+0.00
+0.00
+15.00
+15.00
+15.00
+6.50
+13.00
+15.00
+2.50
+15.00
+15.00
+15.00
+3.00
+0.00
+15.00
+11.00
+15.00
+0.35
+12.00
+1.70
+15.00
+20.00
+17.00
+16.00
+20.00
 
 0511.9911
 0712.9070
@@ -8497,47 +8497,47 @@ lordi
 [1]
 
 3.70
-10.00 *
-7.00 *
-0.60 *
-6.00 *
-6.00 *
-0.60 *
-6.00 *
-6.00 *
-0.70 *
-7.00 *
+10.00
+7.00
+0.60
+6.00
+6.00
+0.60
+6.00
+6.00
+0.70
+7.00
 0.00
 0.00
 0.00
 0.00
 3.70
-11.00 *
-11.00 *
-11.00 *
+11.00
+11.00
+11.00
 0.40
-1.95 *
-0.00 *
-15.00 *
+1.95
+0.00
+15.00
 0.00
 0.00
 7.00
 0.10
-15.00 *
-11.00 *
-0.35 *
-1.50 *
-16.00 *
-18.00 *
-16.00 *
-25.00 *
+15.00
+11.00
+0.35
+1.50
+16.00
+18.00
+16.00
+25.00
 0.00
-18.00 *
-21.00 *
-14.70 *
+18.00
+21.00
+14.70
 
-Nuovo testo giusta il n. I dell’O dell’UFAG del 21 dic. 2015, in vigore dal 1° gen. 2016
-(RU 2015 5931).
+Nuovo testo giusta il n. I dell’O dell’UFAG del 18 gen. 2016, in vigore dal 1° feb. 2016
+(RU 2016 355).
 
 916.01
 
@@ -8607,24 +8607,10 @@ lordi
 (CHF)
 [1]
 
-Aliquota di Voce di
-dazio per tariffa
-100 kg
-lordi
-(CHF)
-[1]
-
-Aliquota di Voce di
-dazio per tariffa
-100 kg
-lordi
-(CHF)
-[1]
-
 7.00
-24.30 *
+24.30
 2.70
-9.70 *
+9.70
 2.70
 0.00
 3.70
@@ -8664,114 +8650,6 @@ lordi
 14.70
 0.00
 0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-
-26.95 *
-21.00 *
-0.00
-0.00
-3.70
-0.00
-4.70
-18.65
-5.70
-0.10
-61.80
-6.70
-0.10
-50.05
-0.00
-0.10
-60.00
-0.00
-0.10
-60.00
-0.00
-0.10
-65.60
-1.70
-0.10
-28.65
-8.70
-0.10
-71.40
-0.00
-0.10
-35.75
-10.70
-0.10
-57.15
-4.70
-0.10
-71.85
-0.00
-0.65
-2.70
-9.70
-3.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-
-15.00 *
-21.00 *
-8.70
-9.70
-4.70
-1.70
-0.00
-0.10
-0.10
-0.10
-56.80
-0.10
-0.10
-42.90
-0.10
-0.10
-52.90
-0.10
-0.10
-52.90
-0.10
-0.10
-58.30
-0.10
-0.10
-21.50
-0.10
-0.10
-64.30
-0.10
-0.10
-28.65
-0.10
-0.10
-50.05
-0.10
-0.10
-64.65
-0.00
-13.70
-5.70
-0.00
-4.00
 0.00
 0.00
 0.00
@@ -8837,6 +8715,67 @@ lordi
 1512.1110
 1512.2910
 
+Aliquota di Voce di
+dazio per tariffa
+100 kg
+lordi
+(CHF)
+[1]
+
+26.95
+21.00
+0.00
+0.00
+3.70
+0.00
+4.70
+18.65
+5.70
+0.10
+61.80
+6.70
+0.10
+50.05
+0.00
+0.10
+60.00
+0.00
+0.10
+60.00
+0.00
+0.10
+65.60
+1.70
+0.10
+28.65
+8.70
+0.10
+71.40
+0.00
+0.10
+35.75
+10.70
+0.10
+57.15
+4.70
+0.10
+71.85
+0.00
+0.65
+2.70
+9.70
+3.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+
 1104.2912
 1104.2993
 1105.1021
@@ -8890,6 +8829,67 @@ lordi
 1511.1010
 1512.1911
 1513.1110
+
+Aliquota di Voce di
+dazio per tariffa
+100 kg
+lordi
+(CHF)
+[1]
+
+15.00
+21.00
+8.70
+9.70
+4.70
+1.70
+0.00
+0.10
+0.10
+0.10
+56.80
+0.10
+0.10
+42.90
+0.10
+0.10
+52.90
+0.10
+0.10
+52.90
+0.10
+0.10
+58.30
+0.10
+0.10
+21.50
+0.10
+0.10
+64.30
+0.10
+0.10
+28.65
+0.10
+0.10
+50.05
+0.10
+0.10
+64.65
+0.00
+13.70
+5.70
+0.00
+4.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
 
 1104.2923
 1104.3070
@@ -9109,7 +9109,7 @@ lordi
 0.00
 0.00
 7.00
-161.15 *
+161.15
 11.70
 0.00
 
@@ -9157,7 +9157,7 @@ lordi
 0.00
 2.70
 3.00
-7.05 *
+7.15 *
 17.70
 
 1513.2991
@@ -9203,8 +9203,8 @@ lordi
 0.00
 4.00
 0.00
-7.05 *
-7.05 *
+7.15 *
+7.15 *
 0.00
 
 [1] Le aliquote di dazio possono divergere dalla tariffa generale. Le nuove aliquote di dazio
@@ -9292,8 +9292,8 @@ Volume del contingente doganale (capi)
 41
 
 Aggiornato dai n. I delle O del 23 mag. 2012 (RU 2012 3437), del 20 mag. 2015
-(RU 2015 1759) e dal n. I dell’O dell’UFAG del 7 dic. 2015, in vigore dal 1° gen. 2016
-(RU 2015 5199).
+(RU 2015 1759), dai n. I delle O dell’UFAG del 7 dic. 2015 (RU 2015 5199) e del
+15 gen. 2016, in vigore dal 1° feb. 2016 (RU 2016 353)
 con effetto dal 1° lug. 2012
 
 63
@@ -9446,7 +9446,7 @@ provenienti dalle zone franche
 8498
 [2]
 
-[1]In grassetto le indicazioni che divergono dalla tariffa generale. Le importazioni dalle
+[1] In grassetto le indicazioni che divergono dalla tariffa generale. Le importazioni dalle
 zone franche secondo il regolamento del 22 dic. 1933 concernente le importazioni in
 Svizzera dei prodotti delle zone franche (RS 0.631.256.934.953) non vengono
 computate sul contingente da ripartire.
@@ -9634,11 +9634,14 @@ Aumento temporaneo del contingente doganale [2]
 per le patate destinate alla valorizzazione
 Aumento temporaneo del contingente doganale [3]
 per le patate da tavola
+Aumento temporaneo del contingente doganale per le
+patate da semina [4]
 Prodotti a base di patate
 
 14.1
 14.1.1
 14.1.2
+14.1.3
 14.2
 
 Volume del
@@ -9650,6 +9653,7 @@ contingente doganale
 18 250
 20 000
 15 000
+3 500
 4 000
 
 [1] In grassetto le indicazioni che divergono dalla tariffa generale. Le importazioni
@@ -9658,6 +9662,13 @@ le importazioni in Svizzera dei prodotti delle zone franche (RS 0.631.256.934.95
 non vengono computate sul contingente da ripartire.
 [2] applicabile dal 1° gennaio 2016 al 30 giugno 2016
 [3] applicabile dal 1° febbraio 2016 al 15 giugno 2016
+[4] 15 giugno 2016 valido dal 1° febbraio 2016
+
+67
+
+916.01
+
+Produzione agricola
 
 8. Disciplinamento del mercato: ortaggi o legumi freschi
 Contingente
@@ -9675,21 +9686,6 @@ Volume del contingente doganale
 
 166 076
 [2]
-
-67
-
-916.01
-
-Contingente
-doganale n.
-
-Produzione agricola
-
-Prodotto
-
-Volume del contingente doganale
-(tonnellate)
-[1]
 
 [1] In grassetto le indicazioni che divergono dalla tariffa generale. Le importazioni dalle
 zone franche secondo il regolamento del 22 dic. 1933 concernente le importazioni in
