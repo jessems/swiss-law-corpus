@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "710.111"
 title: "Ausführungsbestimmungen über die Verfahrenskoordination im Baurecht"
 lang: "de"
-version: "2009-01-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/710.111/versions/585/show_as_json"
+version: "2016-02-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/710.111/versions/1766/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13573"
 format: "lexwork"
 ---
@@ -13,7 +13,9 @@ format: "lexwork"
 
 Ausführungsbestimmungen<br>über die Verfahrenskoordination im Baurecht
 
-vom 17.10.2006 (Stand 01.01.2009)
+(AB VK)
+
+vom 17.10.2006 (Stand 01.02.2016)
 
 Der Regierungsrat des Kantons Obwalden,
 
@@ -23,7 +25,7 @@ beschliesst:
 
 ###### Art. 1 Kantonale Koordinationsstelle
 
-<sup>1</sup> Als kantonale Koordinationsstelle wird die Baukoordination im Amt für Raumentwicklung und Verkehr[^4] des Bau- und Raumentwicklungsdepartements bezeichnet.
+<sup>1</sup> Als kantonale Koordinationsstelle wird die Baukoordination im Hochbauamt[^4] des Bau- und Raumentwicklungsdepartements bezeichnet.
 
 ###### Art. 2 Baubewilligungsverfahren a. Koordinationspflichtige Vorhaben
 
@@ -50,7 +52,9 @@ beschliesst:
 - t. schutzraumpflichtige Bauten und Anlagen (Art. 46 BZG[^30], Art. 3 Abs. 2 Bst. f Ausführungsbestimmungen über den Zivilschutz[^31]);
 - u. Errichtung und Umgestaltung eines industriellen Betriebes oder eines nichtindustriellen Betriebes mit erheblichen Betriebsgefahren (Art. 7 und 8 Arbeitsgesetz[^32]);
 - v. Bauten und Anlagen, welche einer wirtschaftsbaupolizeilichen Bewilligung im Sinne von Art. 10 Gastgewerbegesetz[^33] bzw. Art. 4 ff. Gastgewerbeverordnung[^34] bedürfen;
-- w. Aufstellung oder Betrieb von Druckbehältern (Art. 16 Abs. 1 Verordnung betreffend Aufstellung und Betrieb von Druckbehältern[^35]).
+- w. \* Aufstellung oder Betrieb von Druckbehältern (Art. 16 Abs. 1 Verordnung betreffend Aufstellung und Betrieb von Druckbehältern[^35]);
+- x. \* Einrichtungen im Heilmittelbereich (Art. 8 Abs. 3 Ausführungsbestimmungen über die Arzneimittel und die Medizinprodukte[^36];
+- y. \* sowie Neu- und Umbauten von Bädern (Art. 14 Abs. 1 AB über die Berufe und die Einrichtungen des Gesundheitswesens sowie die öffentlichen Bäder[^37].
 
 ###### Art. 3 b. Koordination der einzelnen Bewilligungen
 
@@ -80,7 +84,7 @@ beschliesst:
 
 ###### Art. 6 Strassenplanverfahren
 
-<sup>1</sup> Die Grundsätze der Koordination im Baubewilligungsverfahren finden sinngemäss auch Anwendung im Strassenplanverfahren nach der Strassenverordnung[^36].
+<sup>1</sup> Die Grundsätze der Koordination im Baubewilligungsverfahren finden sinngemäss auch Anwendung im Strassenplanverfahren nach der Strassenverordnung[^38].
 
 <sup>2</sup> Im Rahmen der Genehmigung des Strassenplans entscheidet der Regierungsrat über die Einsprachen und erteilt die das Vorhaben betreffenden Bewilligungen.
 
@@ -90,7 +94,7 @@ beschliesst:
 
 ###### Art. 8 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Die Ausführungsbestimmungen über die Verfahrenskoordination im Baubewilligungsverfahren vom 3. Januar 1995[^37] werden aufgehoben.
+<sup>1</sup> Die Ausführungsbestimmungen über die Verfahrenskoordination im Baubewilligungsverfahren vom 3. Januar 1995[^39] werden aufgehoben.
 
 ###### Art. 9 Inkrafttreten
 
@@ -102,7 +106,10 @@ Ursprüngliche Fundstelle: OGS 2006, 68
 
 geändert durch
 
-- die Ausführungsbestimmungen zum Feuerwehrgesetz vom 2. Dezember 2008, in Kraft seit 1. Januar 2009 (OGS 2008, 103)
+- die Ausführungsbestimmungen zum Feuerwehrgesetz vom 2. Dezember 2008, in Kraft seit 1. Januar 2009 (OGS 2008, 103),
+- Gesundheitsgesetz vom 3. Dezember 2015 (OGS 2015, 64), in Kraft seit 1. Februar 2016 (OGS 2016, 1); Botschaft und Antrag des Regierungsrats vom 16. Juni 2015, Sitzungen des Kantonsrats vom 22. Oktober und 3. Dezember 2015 (22.15.03),
+- AB über die Arzneimittel und die Medizinprodukte vom 19. Januar 2016, in Kraft seit 1. Februar 2016 (OGS 2016, 5),
+- AB über die Berufe und Einrichtungen des Gesundheitswesens sowie die öffentlichen Bäder vom 19. Januar 2016, in Kraft seit 1. Februar 2016 (OGS 2016, 6)
 
 OGS 2006, 68
 
@@ -112,6 +119,10 @@ OGS 2006, 68
 |---|---|---|---|---|
 | 17.10.2006 | 01.11.2006 | Erlass | Erstfassung | OGS 2006, 68 |
 | 02.12.2008 | 01.01.2009 | Art. 2 Abs. 1, s. | geändert | OGS 2008, 103 |
+| 03.12.2015 | 01.02.2016 | Art. 2 Abs. 1, w. | geändert | OGS 2015, 64 |
+| 03.12.2015 | 01.02.2016 | Art. 2 Abs. 1, x. | eingefügt | OGS 2015, 64 |
+| 19.01.2016 | 01.02.2016 | Art. 2 Abs. 1, x. | geändert | OGS 2016, 5 |
+| 19.01.2016 | 01.02.2016 | Art. 2 Abs. 1, y. | eingefügt | OGS 2016, 6 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -119,11 +130,15 @@ OGS 2006, 68
 |---|---|---|---|---|
 | Erlass | 17.10.2006 | 01.11.2006 | Erstfassung | OGS 2006, 68 |
 | Art. 2 Abs. 1, s. | 02.12.2008 | 01.01.2009 | geändert | OGS 2008, 103 |
+| Art. 2 Abs. 1, w. | 03.12.2015 | 01.02.2016 | geändert | OGS 2015, 64 |
+| Art. 2 Abs. 1, x. | 03.12.2015 | 01.02.2016 | eingefügt | OGS 2015, 64 |
+| Art. 2 Abs. 1, x. | 19.01.2016 | 01.02.2016 | geändert | OGS 2016, 5 |
+| Art. 2 Abs. 1, y. | 19.01.2016 | 01.02.2016 | eingefügt | OGS 2016, 6 |
 
 [^1]: GDB 101.0
 [^2]: GDB 710.11
 [^3]: GDB 133.11
-[^4]: Die Bezeichnung der Amtsstelle wurde in Anwendung von Art. 11c Abs. 3 des Publikationsgesetzes (GDB 131.1) gestützt auf den Nachtrag vom 20. Oktober 2009 (Art. 6 Bst. a und Bst. d Ziff. 6) zu den Ausführungsbestimmungen über die Aufgaben und Gliederung der Departemente (GDB 133.111) auf 1. Dezember 2009 angepasst
+[^4]: Gestützt auf Art. 11c Abs. 3 des Publikationsgesetzes (GDB 131.1) formlos auf den 1. Dezember 2009 (OGS 2009, 48) und den 1. Januar 2023 angepasst (OGS 2022, 25) angepasst
 [^5]: SR 700
 [^6]: SR 700.1
 [^7]: GDB 710.11
@@ -155,5 +170,7 @@ OGS 2006, 68
 [^33]: GDB 971.1
 [^34]: GDB 971.11
 [^35]: SR 832.312.12
-[^36]: GDB 720.11
-[^37]: OGS 1995, 56
+[^36]: GDB 814.211
+[^37]: GDB 810.111
+[^38]: GDB 720.11
+[^39]: OGS 1995, 56
