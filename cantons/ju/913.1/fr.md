@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "913.1"
 title: "Loi sur les améliorations structurelles"
 lang: "fr"
-version: "2012-09-01"
-source: "https://www.lexfind.ch/tolv/45872/fr"
+version: "2016-02-01"
+source: "https://www.lexfind.ch/tolv/45874/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8567"
 format: "pdf"
 ---
@@ -50,9 +50,8 @@ l'aménagement du territoire.
 
 913.1
 
-2
+2 Les améliorations structurelles comprennent les améliorations foncières,
 
-Les améliorations structurelles comprennent les améliorations foncières,
 les constructions rurales ainsi que d'autres projets visant le but de
 l'alinéa 1.21)
 3
@@ -75,7 +74,7 @@ compétentes
 Art. 3 1 Les améliorations foncières, les constructions rurales et les autres
 améliorations structurelles réalisées avec l'aide des pouvoirs publics, de
 même que leur entretien, sont placés sous la surveillance du
-Gouvernement qui l'exerce par le Département de l'Economie.21)
+Gouvernement qui l'exerce par le Département de l'Economie. 21)
 2
 
 Le Service de l'économie rurale est le service officiel compétent en
@@ -96,24 +95,21 @@ entre services
 Art. 4 1 Le Service de l'économie rurale collabore avec les services
 intéressés de l'Etat et de la Confédération, quand les mesures à prendre
 sont en corrélation avec d'autres activités cantonales ou fédérales.
-2
+2 Les départements concernés sont consultés sur les questions relatives
 
-Les départements concernés sont consultés sur les questions relatives
 au plan d'aménagement local, au plan directeur cantonal, à la protection
 de la nature, des eaux et du patrimoine bâti ainsi qu'aux mensurations
 cadastrales.
-3
+3 La collaboration des autorités administratives est gratuite dans le cadre
 
-La collaboration des autorités administratives est gratuite dans le cadre
 de leur activité de surveillance et de coordination.
 
 2
 
 913.1
 
-4
+4 Les conflits d'intérêts et de compétence sont tranchés conformément au
 
-Les conflits d'intérêts et de compétence sont tranchés conformément au
 Code de procédure administrative7).
 Protection de la
 nature, du
@@ -123,9 +119,9 @@ d'autres intérêts
 Art. 5 1 Les améliorations foncières au sens de la présente loi tiennent
 compte des exigences de la protection de la nature, du paysage et d'autres
 intérêts.
-2
+2 Les
 
-Les intérêts de la pêche, de la chasse et de l'apiculture, ainsi que la
+intérêts de la pêche, de la chasse et de l'apiculture, ainsi que la
 protection de la faune et de la flore, sont pris en considération.
 Enquête
 publique et
@@ -142,10 +138,9 @@ Principes
 Art. 7 1 L'Etat favorise les améliorations foncières, la construction et
 l'amélioration de bâtiments agricoles, ainsi que les autres améliorations
 structurelles, selon les dispositions de la loi fédérale sur l'agriculture2) et
-des ordonnances du Conseil fédéral qui s'y rapportent.21)
-2
+des ordonnances du Conseil fédéral qui s'y rapportent. 21)
+2 Il peut allouer des subventions dans les cas où la Confédération n'en
 
-Il peut allouer des subventions dans les cas où la Confédération n'en
 accorde pas.
 Fixation du taux
 
@@ -155,10 +150,7 @@ a) réalisation de l'entreprise en plaine, dans la zone des collines ou dans
 les régions de montagne;
 b) charge qu'impose l'entreprise au maître de l'ouvrage, compte tenu de
 sa situation financière.
-2
-
-Le cas échéant, il peut être renoncé à l'octroi d'une subvention.
-
+2 Le cas échéant, il peut être renoncé à l'octroi d'une subvention.
 3
 
 Les zones délimitées en application de l'ordonnance fédérale du
@@ -279,19 +271,13 @@ montagne ll-lll
 
 22
 
-2
+2 Des subventions pour l'alimentation en eau et en électricité ne peuvent
 
-Des subventions pour l'alimentation en eau et en électricité ne peuvent
 être octroyées en plaine qu'en faveur d'exploitations de cultures spéciales
 et de fermes de colonisation sises hors de la zone à bâtir.21)
-3
+3 …23)
+4 Les taux appliqués pour les bâtiments ruraux, y compris les fermes de
 
-S'il s'agit d'alimentation en eau, l'ensemble des subventions cantonales
-versées en vertu de la présente loi et de la loi sur l'utilisation des eaux9) ne
-dépasse pas 50 % du coût pris en considération.
-4
-
-Les taux appliqués pour les bâtiments ruraux, y compris les fermes de
 colonisation, peuvent être majorés de 5 % au plus lorsque des mesures
 particulières sont prises en vue de sauvegarder ou d'enrichir le patrimoine
 bâti. Cette disposition est notamment appliquée dans la perspective de
@@ -302,18 +288,16 @@ Demande
 
 Art. 10 1 La demande de subvention est adressée par écrit au Service de
 l'économie rurale.
-
-4
-
-913.1
-
 2
 
 Le requérant présente, selon les directives du Service de l'économie
 rurale, un projet accompagné des indications nécessaires.
-3
 
-Le Service de l'économie rurale s'assure que le projet est rationnel et qu'il
+4
+
+913.1
+3 Le Service de l'économie rurale s'assure que le projet est rationnel et qu'il
+
 satisfait aux exigences légales, notamment celles qui concernent la
 protection de la nature et du paysage.
 Refus
@@ -321,9 +305,8 @@ Refus
 Art. 11 1 Le Département de l'Economie refuse d'entrée de cause de
 subventionner les projets qui sont incompatibles avec les buts visés par la
 législation fédérale et cantonale en matière d'améliorations structurelles.
-2
+2 Tout ouvrage commencé sans l'autorisation écrite de mise en chantier,
 
-Tout ouvrage commencé sans l'autorisation écrite de mise en chantier,
 délivrée par le Service de l'économie rurale, est exclu du droit à la
 subvention.
 Priorités
@@ -362,15 +345,15 @@ conditions
 Art. 15 Les subventions sont liées à des charges et à des conditions
 imposées par le Département de l'Economie ou par le Gouvernement.
 
-5
-
-913.1
-
 Notification des
 décisions
 
 Art. 16 Le Service de l'économie rurale notifie par écrit aux bénéficiaires
 les décisions de la Confédération et du Canton.
+
+5
+
+913.1
 
 Révocation ou
 modification de
@@ -403,9 +386,8 @@ subventions promises;
 d) les conditions de fait ou de droit ont profondément changé avant le
 versement final et une adaptation de la subvention est justifiée.
 
-2
+2 Il est notamment tenu d'exécuter et d'entretenir l'ouvrage conformément
 
-Il est notamment tenu d'exécuter et d'entretenir l'ouvrage conformément
 au projet approuvé et aux prescriptions.
 b) Modification
 du projet
@@ -428,10 +410,6 @@ Art. 22 Les travaux sont adjugés conformément à la loi concernant les
 marchés publics10) et à l'ordonnance concernant l'adjudication des
 marchés publics11).
 
-6
-
-913.1
-
 Versement des
 subventions
 a) Acomptes
@@ -439,6 +417,10 @@ a) Acomptes
 Art. 23 Des acomptes peuvent être versés au prorata des travaux déjà
 exécutés et selon les crédits disponibles, sur présentation d'une estimation
 des dépenses établie par l'ingénieur ou l'architecte.
+
+6
+
+913.1
 
 b) Décompte
 final
@@ -452,9 +434,7 @@ c) Contrôle
 Art. 25 1 Les subventions ou le solde de celles-ci ne sont versés qu'après
 contrôle du décompte final et réception des travaux en présence du maître
 de l'ouvrage et de l'ingénieur ou de l'architecte.
-2
-
-Le Service de l'économie rurale participe à la réception des travaux.
+2 Le Service de l'économie rurale participe à la réception des travaux.
 
 Dépenses
 donnant droit à
@@ -477,9 +457,7 @@ foncières
 Art. 28 1 Un fonds d'améliorations foncières est institué en vue de
 l'exécution de projets dont le financement est difficile ou de mesures qui ne
 sont pas subventionnées par la Confédération.
-2
-
-Ce fonds est alimenté par :
+2 Ce fonds est alimenté par :
 
 a) la restitution des subventions au sens des articles 119 à 122;
 b) en cas de nécessité, par des crédits budgétaires.
@@ -493,14 +471,15 @@ du Code civil suisse est seule en mesure d'exécuter une amélioration
 foncière, elle doit s'organiser en une collectivité de droit public cantonal et
 former un syndicat d'améliorations foncières.
 
-7
-
-913.1
-
 Périmètre
 
 Art. 30 1 L'ensemble des terrains englobés dans l'entreprise constitue le
 périmètre.
+
+7
+
+913.1
+
 2
 
 Le périmètre s'étend à une région pourvue de limites naturelles ou
@@ -509,18 +488,15 @@ tirent avantage de l'amélioration.
 3
 
 Il peut s'étendre à plusieurs communes ou être subdivisé en souspérimètres.
-4
+4 Pour des
 
-Pour des motifs importants, touchant notamment à l'aménagement du
+motifs importants, touchant notamment à l'aménagement du
 territoire, des zones à bâtir peuvent être englobées dans le périmètre.
 Initiative
 
 Art. 31 1 L'initiative de créer un syndicat peut être prise par le conseil
 communal ainsi que par un ou plusieurs propriétaires.
-2
-
-La demande est adressée par écrit au Service de l'économie rurale.
-
+2 La demande est adressée par écrit au Service de l'économie rurale.
 3
 
 Si l'examen préalable de l'entreprise proposée atteste que celle-ci
@@ -531,13 +507,11 @@ Avant-projet
 
 Art. 32 1 Après avoir reçu la promesse de collaboration des pouvoirs
 publics, les initiateurs font établir un avant-projet.
-2
+2 Si un syndicat est constitué, les frais d'avant-projet sont portés au compte
 
-Si un syndicat est constitué, les frais d'avant-projet sont portés au compte
 de l'entreprise.
-3
+3 Si le syndicat n'est pas constitué, le Canton prend en charge la moitié
 
-Si le syndicat n'est pas constitué, le Canton prend en charge la moitié
 des frais d'avant-projet.
 Dépôt public de
 l'avant-projet
@@ -550,29 +524,22 @@ b) le projet de statuts;
 c) l'avant-projet;
 d) le devis provisoire.
 
-8
-
-913.1
-
 Opposition
 
 Art. 34 1 Il peut être formé opposition au périmètre pour cause de violation
 d'intérêts privés ou publics.
+
+8
+
+913.1
 2
 
 L'opposition, écrite et motivée, est remise au secrétariat communal
 jusqu'à l'expiration du délai de dépôt.
-3
+3 Le Service de l'économie rurale statue sur les oppositions.
+4 Sa décision est susceptible de recours auprès du juge administratif.
+5 Un recours contre le périmètre ne fait pas obstacle à la constitution du
 
-Le Service de l'économie rurale statue sur les oppositions.
-
-4
-
-Sa décision est susceptible de recours auprès du juge administratif.
-
-5
-
-Un recours contre le périmètre ne fait pas obstacle à la constitution du
 syndicat.
 Assemblée
 d'information
@@ -581,30 +548,25 @@ Art. 35 1 Dans les 10 jours à compter du dépôt, le conseil communal
 convoque une assemblée des propriétaires fonciers concernés pour les
 renseigner, notamment sur le périmètre, le coût approximatif et le genre de
 travaux à exécuter.
-2
+2 Si le périmètre s'étend à plusieurs communes, l'initiative en incombe au
 
-Si le périmètre s'étend à plusieurs communes, l'initiative en incombe au
 conseil communal de la commune ayant la plus grande surface dans le
 périmètre.
-3
+3 Le conseil communal désigne le président et le secrétaire de l'assemblée
 
-Le conseil communal désigne le président et le secrétaire de l'assemblée
 d'information.
-4
+4 Il n'y a pas de vote à l'occasion de cette assemblée.
 
 Assemblée
 constitutive
 a) Convocation
 
-Il n'y a pas de vote à l'occasion de cette assemblée.
-
 Art. 36 1 Les travaux préparatoires achevés, le conseil communal,
 d'entente avec le Service de l'économie rurale, convoque à une assemblée
 constitutive, au moins 20 jours à l'avance, les propriétaires fonciers
 concernés.
-2
+2 La convocation se fait par lettre recommandée et par publication dans le
 
-La convocation se fait par lettre recommandée et par publication dans le
 Journal officiel, celle-ci étant déterminante.
 b) Direction
 
@@ -614,34 +576,31 @@ l'assemblée constitutive.
 Vote
 
 Art. 38 1 L'assemblée décide de la création du syndicat par un vote.
+2
+
+Cette décision engage les propriétaires quant à l'élaboration et au
+principe de la réalisation du projet.
 
 9
 
 913.1
 
-2
-
-Cette décision engage les propriétaires quant à l'élaboration et au
-principe de la réalisation du projet.
 Ayants droit
 au vote
 
 Art. 39 1 Les propriétaires des biens-fonds compris dans le périmètre ont
 le droit de participer au scrutin.
-2
+2 La qualité de propriétaire est attestée par le registre foncier ou par un
 
-La qualité de propriétaire est attestée par le registre foncier ou par un
 certificat d'hérédité.
 Procuration
 
 Art. 40 1 Un ayant droit peut se faire représenter en donnant procuration
 écrite à un autre propriétaire du périmètre, au fermier, ou à un parent
 jusqu'au troisième degré, au bénéfice de l'exercice des droits civils.
-2
+2 Il n'est admis qu'une seule procuration par personne.
 
 Valeur des votes
-
-Il n'est admis qu'une seule procuration par personne.
 
 Art. 41 1 Sont prises en compte les voix des propriétaires, à raison d'une
 voix par propriétaire, et les surfaces qu'ils possèdent.
@@ -650,9 +609,8 @@ voix par propriétaire, et les surfaces qu'ils possèdent.
 Les propriétaires communs désignent à l'unanimité et par écrit leur
 représentant; celui-ci dispose d'une voix et de la surface de la propriété
 commune. Faute d'accord entre eux, ils sont réputés absents.
-3
+3 Les copropriétaires désignent leur représentant à la majorité d'entre eux,
 
-Les copropriétaires désignent leur représentant à la majorité d'entre eux,
 cette majorité devant posséder en outre plus de la moitié de l'immeuble. Le
 représentant dispose d'une voix et de la surface de la copropriété. A
 défaut, les copropriétaires sont réputés absents.
@@ -674,14 +632,14 @@ intéressés possédant plus de la moitié du terrain.
 Statuts, organes
 
 Art. 43 1 Constitué, le syndicat acquiert la personnalité juridique.
+2 L'assemblée adopte les statuts et élit les organes statutaires ainsi que le
+
+directeur technique et un notaire consultant.
 
 10
 
 913.1
-2
 
-L'assemblée adopte les statuts et élit les organes statutaires ainsi que le
-directeur technique et un notaire consultant.
 Approbation
 
 Art. 44 Le Gouvernement approuve le périmètre et les statuts. Il publie la
@@ -710,9 +668,8 @@ c) d'autres motifs d'intérêt public.
 
 Le syndicat se constitue lui-même conformément aux articles 36 et
 suivants.
-3
+3 Si les propriétaires refusent de constituer le syndicat, ou tardent à le faire,
 
-Si les propriétaires refusent de constituer le syndicat, ou tardent à le faire,
 ou si les organes n'assurent pas la bonne marche de celui-ci, le
 Gouvernement ordonne les mesures nécessaires à la réalisation de
 l'entreprise.
@@ -768,22 +725,17 @@ d) exécution de l'entreprise;
 e) entretien des ouvrages;
 f) couverture des frais de construction et d'entretien;
 g) comptabilité et finances.
-2
+2 Le Département de l'Economie établit des statuts-types en collaboration
 
-Le Département de l'Economie établit des statuts-types en collaboration
 avec les autres départements concernés.
 Sanction
 
 Art. 50 1 Le syndicat est habilité à prévoir dans ses statuts des amendes
 jusqu'à concurrence d'un montant de 500 francs pour réprimer les
 infractions commises par ses membres.
-2
+2 L'amende est prononcée par le comité.
+3 Pour le surplus, sont applicables les dispositions du décret concernant le
 
-L'amende est prononcée par le comité.
-
-3
-
-Pour le surplus, sont applicables les dispositions du décret concernant le
 pouvoir répressif des communes13).
 
 12
@@ -806,9 +758,8 @@ a) Assemblée
 
 Art. 52 1 L'assemblée est constituée par les propriétaires des immeubles
 du périmètre.
-2
+2 Chaque membre a droit à une voix, quelle que soit la surface de son
 
-Chaque membre a droit à une voix, quelle que soit la surface de son
 bien-fonds.
 2. Représentation
 
@@ -827,22 +778,18 @@ l'article 41.
 
 Art. 55 1 L'assemblée du syndicat décide et vote à la majorité simple des
 membres présents et représentés. Aucun quorum n'est exigé.
-2
+2 Les attributions de l'assemblée sont définies dans les statuts.
 
 b) Comité
 1. Composition
 
-Les attributions de l'assemblée sont définies dans les statuts.
-
 Art. 56 1 Selon l'importance de l'entreprise, le comité est formé de trois à
 neuf membres dont la majorité doivent être membres du syndicat.
-2
+2 Le président ne doit pas nécessairement être membre du syndicat. Il a le
 
-Le président ne doit pas nécessairement être membre du syndicat. Il a le
 droit de vote dans tous les cas.
-3
+3 Le comité est assisté par un secrétaire et un caissier. Ceux-ci ne sont
 
-Le comité est assisté par un secrétaire et un caissier. Ceux-ci ne sont
 pas membres du comité et ne doivent pas nécessairement être membres
 du syndicat.
 2. Attributions
@@ -864,9 +811,8 @@ propriétaires, les travaux que ceux-ci ont négligé de faire.
 Art. 58 1 Les dispositions de l'article 12 de la loi sur les communes14) sont
 applicables au comité, à la commission d'estimation et à la commission de
 vérification des comptes.
-2
+2 Le Service de l'économie rurale peut autoriser des exceptions pour de
 
-Le Service de l'économie rurale peut autoriser des exceptions pour de
 justes motifs.
 c) Commission
 d'estimation
@@ -874,11 +820,9 @@ d'estimation
 
 Art. 59 1 La commission d'estimation est formée d'au moins trois
 personnes qualifiées non intéressées à l'entreprise.
-2
+2 Elle se constitue elle-même.
 
 2. Attributions
-
-Elle se constitue elle-même.
 
 Art. 60 1 Elle a notamment pour tâches de :
 a) procéder à toutes les estimations qui se rapportent à l'entreprise;
@@ -895,12 +839,10 @@ spéciaux.
 
 Art. 61 1 Avant de rendre toute décision, la commission d'estimation
 entend les propriétaires fonciers et les tiers intéressés.
-2
+2 Elle agit de même lorsqu'elle traite les oppositions.
 
 d) Directeur
 technique
-
-Elle agit de même lorsqu'elle traite les oppositions.
 
 Art. 62 1 Tout syndicat est assisté d'un directeur technique, dont les
 tâches sont définies dans un cahier des charges.
@@ -908,9 +850,8 @@ tâches sont définies dans un cahier des charges.
 
 Le directeur technique participe aux travaux de la commission
 d'estimation.
-3
+3 Le directeur technique d'un remaniement parcellaire doit être porteur du
 
-Le directeur technique d'un remaniement parcellaire doit être porteur du
 brevet fédéral d'ingénieur-géomètre.
 
 14
@@ -954,9 +895,8 @@ Art. 67 1 Le Département de l'Economie peut, aux frais de l'entreprise,
 ordonner les mesures nécessaires ou nommer un mandataire lorsqu'un
 organe du syndicat néglige les devoirs de sa charge ou refuse de les
 accomplir.
-2
+2 Le mandataire a, dans les limites des instructions qui lui sont données,
 
-Le mandataire a, dans les limites des instructions qui lui sont données,
 les compétences de l'organe ou de la personne qu'il remplace.
 CHAPITRE III : Exécution de l'entreprise collective
 SECTION 1 : Dispositions générales
@@ -966,10 +906,7 @@ frais
 Art. 68 1 Les propriétaires membres du syndicat supportent les frais,
 déduction faite des subventions, proportionnellement aux avantages qu'ils
 retirent de l'entreprise.
-2
-
-Ils sont solidairement responsables des obligations du syndicat.
-
+2 Ils sont solidairement responsables des obligations du syndicat.
 3
 
 Les directives et le tableau de répartition des frais sont déposés
@@ -1012,18 +949,16 @@ temporaire de
 terrains
 
 Art. 73 1 Les propriétaires fonciers sont tenus de tolérer sur leurs biensfonds l'exécution de tous les travaux nécessaires à l'entreprise.
-2
+2 L'utilisation temporaire d'un terrain du périmètre, afin d'y effectuer des
 
-L'utilisation temporaire d'un terrain du périmètre, afin d'y effectuer des
 travaux, ne donne droit, en règle générale, à aucune indemnité.
 Travaux hors
 périmètre
 
 Art. 74 1 Le syndicat peut être autorisé à construire des ouvrages sur des
 immeubles hors périmètre.
-2
+2 Si les droits réels nécessaires à ces ouvrages ne peuvent être acquis de
 
-Si les droits réels nécessaires à ces ouvrages ne peuvent être acquis de
 gré à gré, le Gouvernement peut ordonner l'expropriation.
 Modifications du
 périmètre
@@ -1043,9 +978,8 @@ individuelle aux intéressés remplace le dépôt public.
 16
 
 913.1
-4
+4 Toute modification du périmètre est soumise à l'approbation du Service
 
-Toute modification du périmètre est soumise à l'approbation du Service
 de l'économie rurale. Celui-ci statue sur les oppositions.
 Entretien
 a) En général
@@ -1062,9 +996,8 @@ d'entretien
 
 Art. 77 1 Un fonds d'entretien est constitué après la réalisation de
 l'entreprise.
-2
+2 Le montant minimum de ce fonds est fixé par le Service de l'économie
 
-Le montant minimum de ce fonds est fixé par le Service de l'économie
 rurale.
 Surveillance
 
@@ -1082,9 +1015,8 @@ municipales ou mixtes qui les entretiennent.
 Les propriétaires de terrains dans lesquels des ouvrages collectifs
 souterrains ont été réalisés sont tenus de tolérer l'accès et les travaux que
 nécessite leur entretien.
-3
+3 Un règlement communal peut prévoir le remboursement de tout ou partie
 
-Un règlement communal peut prévoir le remboursement de tout ou partie
 des frais d'entretien par les propriétaires intéressés.
 Dissolution du
 syndicat
@@ -1092,12 +1024,10 @@ syndicat
 Art. 80 1 Dès qu'il a atteint son but, et pour autant que l'entretien des
 ouvrages soit assuré, le syndicat d'améliorations foncières peut être
 dissout par décision d'une assemblée convoquée à cet effet.
-2
+2 La décision est soumise à la ratification du Gouvernement.
 
 Dissolution
 d'office
-
-La décision est soumise à la ratification du Gouvernement.
 
 Art. 81 Le Gouvernement peut prononcer la dissolution d'un syndicat
 d'améliorations foncières lorsque ce dernier :
@@ -1118,10 +1048,7 @@ en annexer d'autres.
 
 Les modifications du périmètre qui résultent de telles opérations sont
 déposées publiquement.
-3
-
-Ces décisions sont soumises à l'approbation du Gouvernement.
-
+3 Ces décisions sont soumises à l'approbation du Gouvernement.
 4
 
 Le Département de l'Economie fixe la procédure et contrôle les
@@ -1157,9 +1084,8 @@ terrains du périmètre.
 
 L'estimation de l'ancien état se fait sur la base des mensurations
 cadastrales existantes et des inscriptions au registre foncier.
-3
+3 Elle tient compte notamment du rendement, de la situation et de la nature
 
-Elle tient compte notamment du rendement, de la situation et de la nature
 du sol, de son affectation et d'autres contraintes.
 
 18
@@ -1185,9 +1111,8 @@ ouvrages
 
 Art. 88 1 Le terrain nécessaire à l'emprise des ouvrages collectifs est cédé
 gratuitement par l'ensemble des propriétaires.
-2
+2 A cet effet, le syndicat opère une réduction générale de la valeur des
 
-A cet effet, le syndicat opère une réduction générale de la valeur des
 biens-fonds de l'ancien état et attribue des plus-values créées par les
 mesures d'améliorations du sol, tel le drainage.
 3
@@ -1204,17 +1129,15 @@ nationales ou pour d'autres ouvrages ou mesures d'utilité publique décidés
 par l'Etat ne peuvent être acquis de gré à gré, le Gouvernement peut
 ordonner une réduction complémentaire de la valeur des biens-fonds de
 l'ancien état.
-2
+2 Cette réduction est bonifiée à l'entreprise à la valeur vénale et le syndicat
 
-Cette réduction est bonifiée à l'entreprise à la valeur vénale et le syndicat
 indemnise les propriétaires fonciers.
 Projet général
 
 Art. 90 1 Le comité du syndicat, en collaboration avec la commission
 d'estimation et le directeur technique, arrête le projet général.
-2
+2 Celui-ci prévoit le réseau des chemins et des collecteurs principaux de
 
-Celui-ci prévoit le réseau des chemins et des collecteurs principaux de
 drainage ainsi que l'emplacement des autres ouvrages collectifs
 permettant une exploitation rationnelle du nouvel état et les mesures en
 faveur de la protection de la nature et du paysage.
@@ -1237,21 +1160,18 @@ terres
 
 Art. 92 1 La commission d'estimation prépare la nouvelle répartition des
 terres en se conformant aux principes énoncés aux alinéas suivants.
-2
+2 Dans la mesure du possible, chaque propriétaire reçoit des terrains de
 
-Dans la mesure du possible, chaque propriétaire reçoit des terrains de
 même nature et de même valeur que ceux qu'il doit abandonner.
 3
 
 Les terres sont regroupées au mieux, compte tenu des conditions
 locales.
-4
+4 Dans la mesure du possible, les nouveaux biens-fonds sont de forme
 
-Dans la mesure du possible, les nouveaux biens-fonds sont de forme
 régulière et disposent d'un accès.
-5
+5 Les propriétaires ont l'occasion d'exprimer à la commission leurs voeux
 
-Les propriétaires ont l'occasion d'exprimer à la commission leurs voeux
 quant à l'emplacement de leurs nouvelles parcelles.
 6
 
@@ -1261,9 +1181,8 @@ collectivités de droit public.
 
 Les intérêts des petits propriétaires fonciers sont sauvegardés par la
 localisation des petites parcelles en un endroit approprié.
-8
+8 Avec l'assentiment écrit des propriétaires, une propriété commune peut
 
-Avec l'assentiment écrit des propriétaires, une propriété commune peut
 être partagée si c'est dans l'intérêt de l'entreprise.
 9
 
@@ -1288,7 +1207,7 @@ foncier, ainsi qu'aux notaires, deux mois à l'avance.
 Les mutations intervenant après cette date ne peuvent contraindre la
 commission d'estimation à revoir la conception générale du projet de
 répartition.
-4
+4 Le projet de nouvelle répartition est déposé publiquement.
 
 Adaptation des
 servitudes
@@ -1297,23 +1216,18 @@ Art. 94 1 D'entente avec la commission d'estimation, le directeur technique
 procède à la suppression, au maintien, à la modification ou à la création
 des servitudes, charges foncières, annotations ou mentions nécessités par
 le nouvel état.
-2
+2 Ces modifications font l'objet d'un dépôt public.
 
 Entrée en
 possession du
 nouvel état
 
-Le projet de nouvelle répartition est déposé publiquement.
-
-Ces modifications font l'objet d'un dépôt public.
-
 Art. 95 1 En règle générale, l'entrée en possession a lieu après liquidation
 de toutes les oppositions et après piquetage des biens-fonds. Elle est
 ordonnée par le Département de l'Economie, sur proposition du comité et
 de la commission d'estimation, compte tenu des conditions existantes.
-2
+2 Le Département de l'Economie peut ordonner une entrée en possession
 
-Le Département de l'Economie peut ordonner une entrée en possession
 anticipée pour certains biens-fonds, sous réserve de recours à la Cour
 administrative.
 3
@@ -1326,17 +1240,14 @@ propriété
 Art. 96 1 La nouvelle répartition des terres et le nouvel état des servitudes,
 charges foncières, annotations et mentions sont approuvés par le
 Gouvernement.
-2
+2 Cette approbation est constitutive des nouveaux droits de propriété, des
 
-Cette approbation est constitutive des nouveaux droits de propriété, des
 servitudes, charges foncières, annotations et mentions en vigueur dans le
 nouvel état.
-3
+3 Le comité notifie la date du transfert de propriété aux ayants droit.
 
 Inscription au
 registre foncier
-
-Le comité notifie la date du transfert de propriété aux ayants droit.
 
 Art. 97 1 Après approbation du Gouvernement, le Service de l'économie
 rurale requiert l'inscription du nouvel état au registre foncier.
@@ -1354,16 +1265,13 @@ immobiliers
 
 Art. 98 1 Les gages immobiliers sont reportés conformément à l'article 802
 du Code civil suisse.
-2
+2 Le débiteur ne peut être contraint de rembourser les dettes garanties par
 
-Le débiteur ne peut être contraint de rembourser les dettes garanties par
 cette mutation.
-3
+3 L'ordonnance réglemente les droits de gage et fixe la procédure.
 
 Compensation
 pécuniaire
-
-L'ordonnance réglemente les droits de gage et fixe la procédure.
 
 Art. 99 1 Si le remaniement ne permet pas d'attribuer à un propriétaire
 l'équivalent des parcelles qu'il abandonne, la différence est compensée par
@@ -1372,21 +1280,16 @@ une soulte.
 
 Les parties intégrantes et accessoires font l'objet d'une estimation
 spéciale et sont compensées en argent.
-3
+3 Le directeur technique reporte sur un tableau comparatif les soultes ainsi
 
-Le directeur technique reporte sur un tableau comparatif les soultes ainsi
 que les indemnités dues par le syndicat ou par les propriétaires.
-4
-
-Ce tableau comparatif est déposé publiquement.
-
+4 Ce tableau comparatif est déposé publiquement.
 5
 
 Les soultes et les indemnités sont exigibles le jour du transfert de
 propriété.
-6
+6 Le tableau des soultes et des indemnités vaut titre de mainlevée au sens
 
-Le tableau des soultes et des indemnités vaut titre de mainlevée au sens
 de l'article 80, alinéa 2, de la loi fédérale sur la poursuite pour dettes et la
 faillite15).
 Nouvelle
@@ -1394,20 +1297,16 @@ mesure
 
 Art. 100 1 Une nouvelle mensuration doit être effectuée après le
 remaniement parcellaire.
-2
+2 Elle remplace d'office les surfaces et les limites qui figurent au registre
 
-Elle remplace d'office les surfaces et les limites qui figurent au registre
 foncier.
-3
+3 Elle ne modifie pas le montant des soultes.
 
 Gratuité
 
-Elle ne modifie pas le montant des soultes.
-
 Art. 101 1 Les inscriptions au registre foncier sont gratuites.
-2
+2 Les opérations prescrites par la présente loi, ainsi que l'acquisition de
 
-Les opérations prescrites par la présente loi, ainsi que l'acquisition de
 terrains par le syndicat en vue de faciliter la nouvelle répartition, ne sont
 soumises ni à droits de mutation ni à impôts sur les gains immobiliers.
 
@@ -1423,51 +1322,38 @@ répartition des frais et les décisions de portée générale qui octroient des
 droits ou imposent des obligations aux propriétaires fonciers ou qui les
 touchent dans leurs intérêts, sont publiés officiellement et déposés
 publiquement au secrétariat communal.
-2
+2 La durée de tout dépôt public est de 20 jours.
+3 Le Service de l'économie rurale peut ordonner d'autres dépôts publics.
+4 La publication et le dépôt public sont soumis à l'autorisation du Service
 
-La durée de tout dépôt public est de 20 jours.
-
-3
-
-Le Service de l'économie rurale peut ordonner d'autres dépôts publics.
-
-4
-
-La publication et le dépôt public sont soumis à l'autorisation du Service
 de l'économie rurale.
 Communication
 individuelle
 
 Art. 103 1 Les intéressés sont informés du dépôt public par une
 communication écrite qui mentionne les voies de droit.
-2
+2 La validité du dépôt public ne dépend pas de cette communication.
 
 Décisions
 individuelles
 
-La validité du dépôt public ne dépend pas de cette communication.
-
 Art. 104 1 Sont réputées décisions individuelles les dispositions prises par
 la commission d'estimation et qui ne font pas l'objet d'un dépôt public.
-2
+2 Ces décisions sont notifiées aux intéressés par une lettre recommandée
 
-Ces décisions sont notifiées aux intéressés par une lettre recommandée
 qui mentionne les voies de droit.
 Opposition
 
 Art. 105 1 Toutes les opérations qui font l'objet d'un dépôt public ainsi que
 les décisions individuelles sont sujettes à opposition.
-2
+2 Les oppositions sont adressées au secrétariat communal qui enregistre la
 
-Les oppositions sont adressées au secrétariat communal qui enregistre la
 date du dépôt.
-3
+3 A l'expiration du délai d'opposition, le secrétariat communal établit la liste
 
-A l'expiration du délai d'opposition, le secrétariat communal établit la liste
 des opposants et transmet les dossiers au Service de l'économie rurale.
-4
+4 Les dépôts publics et les décisions individuelles non frappés d'opposition
 
-Les dépôts publics et les décisions individuelles non frappés d'opposition
 sont exécutoires.
 
 23
@@ -1492,38 +1378,27 @@ a) Conciliation
 Art. 108 1 La commission d'estimation, d'entente avec le directeur
 technique, convoque l'opposant et les tiers intéressés à une séance de
 conciliation.
-2
+2 Au besoin, elle procède à une visite des lieux.
+3 Le Service de l'économie rurale est invité à participer aux séances de
 
-Au besoin, elle procède à une visite des lieux.
-
-3
-
-Le Service de l'économie rurale est invité à participer aux séances de
 conciliation.
 b) Décision
 
-4
+4 Si la conciliation échoue, la commission d'estimation statue.
 
 Recours
 
 Art. 109 1 La décision sur opposition peut faire l'objet d'un recours de droit
 administratif auprès du juge administratif.
-2
+2 Le recours n'a d'effet suspensif que sur décision du juge administratif.
+3 Le juge administratif peut s'adjoindre à titre consultatif deux experts en
 
-Si la conciliation échoue, la commission d'estimation statue.
-
-Le recours n'a d'effet suspensif que sur décision du juge administratif.
-
-3
-
-Le juge administratif peut s'adjoindre à titre consultatif deux experts en
 agriculture, en sylviculture ou en génie rural. Ceux-ci sont indemnisés
 selon l'ordonnance concernant les indemnités journalières et de
-déplacement des membres de commissions cantonales17), qui s'applique
+déplacement des membres de commissions cantonales 17), qui s'applique
 par analogie.
-4
+4 Pour le surplus sont applicables les dispositions du Code de procédure
 
-Pour le surplus sont applicables les dispositions du Code de procédure
 administrative7).
 Procédure
 devant le juge
@@ -1532,9 +1407,8 @@ administratif
 Art. 110 1 Le juge administratif statue, sous réserve de l'article 111, sur
 les recours qui lui sont soumis, après l'audition orale ou écrite des parties,
 et après avoir entendu le Service de l'économie rurale.
-2
+2 Les décisions sont communiquées par écrit aux parties et au Service de
 
-Les décisions sont communiquées par écrit aux parties et au Service de
 l'économie rurale.
 
 24
@@ -1555,13 +1429,11 @@ Frais de
 procédure
 
 Art. 112 1 La procédure devant la commission d'estimation est gratuite.
-2
+2 En cas de recours, les frais de procédure sont à la charge de la partie qui
 
-En cas de recours, les frais de procédure sont à la charge de la partie qui
 succombe.
-3
+3 Pour le surplus sont applicables les dispositions du Code de procédure
 
-Pour le surplus sont applicables les dispositions du Code de procédure
 administrative7).
 Autres voies de
 droit
@@ -1570,17 +1442,10 @@ Art. 113 1 Les élections, l'adoption de règlements et les décisions ne
 nécessitant pas de dépôt public préalable ou de notification personnelle au
 sens de l'article 104 sont, dans un délai de 10 jours, sujettes à recours
 auprès du juge administratif.
-2
+2 La procédure d'opposition n'est pas ouverte.
+3 Le recours n'a d'effet suspensif que sur décision du juge administratif.
+4 Pour le surplus sont applicables les dispositions du Code de procédure
 
-La procédure d'opposition n'est pas ouverte.
-
-3
-
-Le recours n'a d'effet suspensif que sur décision du juge administratif.
-
-4
-
-Pour le surplus sont applicables les dispositions du Code de procédure
 administrative7).
 TITRE QUATRIEME : Obligations et interdictions
 CHAPITRE PREMIER : Obligation d'exploiter et d'entretenir
@@ -1589,11 +1454,9 @@ Principe
 Art. 114 1 Les terres améliorées avec l'aide de contributions publiques
 doivent être convenablement exploitées; les bâtiments et les ouvrages
 construits sont entretenus dans les règles de l'art.
-2
+2 La surveillance est confiée au Service de l'économie rurale.
 
 Négligence
-
-La surveillance est confiée au Service de l'économie rurale.
 
 Art. 115 1 Si l'assujetti néglige l'exploitation ou l'entretien, le Département
 de l'Economie lui impartit un délai pour remplir ses obligations.
@@ -1602,9 +1465,8 @@ de l'Economie lui impartit un délai pour remplir ses obligations.
 
 913.1
 
-2
+2 Si la sommation n'est pas suivie d'effets, le Département de l'Economie
 
-Si la sommation n'est pas suivie d'effets, le Département de l'Economie
 ordonne l'exécution par substitution aux frais du responsable.
 CHAPITRE II : Interdiction de désaffecter et de morceler
 Principe
@@ -1615,25 +1477,23 @@ construits ou assainis avec l'aide de subventions publiques, y compris les
 terrains agricoles qui en dépendent, ne peuvent être détournés de leur
 affectation pendant les vingt ans qui suivent le versement du solde des
 subventions.
-2
+2 Les terrains ayant fait l'objet d'un remaniement parcellaire ne doivent pas
 
-Les terrains ayant fait l'objet d'un remaniement parcellaire ne doivent pas
 être morcelés.
 Exceptions
 
 Art. 117 1 Le Service de l'économie rurale peut, pour de justes motifs,
 autoriser des dérogations à l'interdiction de désaffecter et de morceler.
-2
+2 La désaffectation et le morcellement sont admissibles lorsque les biens-
 
-La désaffectation et le morcellement sont admissibles lorsque les biensfonds sont juridiquement affectés à une zone de construction.
+fonds sont juridiquement affectés à une zone de construction.
 3
 
 L'autorisation de désaffecter ou de morceler fait l'objet d'une requête
 écrite au Service de l'économie rurale, accompagnée des plans et des
 moyens de preuves idoines.
-4
+4 Lorsque la décision du Service de l'économie rurale est rendue dans le
 
-Lorsque la décision du Service de l'économie rurale est rendue dans le
 cadre d'une procédure d'octroi du permis de construire, elle peut faire
 l'objet d'une opposition et d'un recours conformément aux articles 22 et 23
 de la loi sur les constructions et l'aménagement du territoire18).
@@ -1641,7 +1501,7 @@ Mentions au
 registre foncier
 
 Art. 118 Le Service de l'économie rurale est compétent pour appliquer
-l'article 104, alinéas 1 et 2, de la loi fédérale sur l'agriculture2) et l'article 42
+l'article 104, alinéas 1 et 2, de la loi fédérale sur l'agriculture 2) et l'article 42
 de l'ordonnance fédérale sur les améliorations structurelles7), ainsi que
 pour procéder à l'inscription de mentions au registre foncier, quand il n'est
 alloué que des subsides cantonaux.
@@ -1650,9 +1510,8 @@ Radiation
 
 Art. 119 1 Lorsqu'un subside est remboursé, le Service de l'économie
 rurale requiert la radiation de la mention.
-2
+2 Le Service de l'économie rurale requiert d'office cette radiation au terme
 
-Le Service de l'économie rurale requiert d'office cette radiation au terme
 fixé pour la restitution des subventions.
 26
 
@@ -1662,18 +1521,15 @@ Remboursement
 des subventions
 a) Principe
 
-1
+1 Le remboursement total ou partiel des subventions
 Art. 120
-Le remboursement total ou partiel des subventions
 communales, cantonales et fédérales octroyées au titre d'améliorations
 structurelles peut être exigé lorsque les conditions légales ne sont pas
 respectées ou ne le sont plus.
 
 b) Conditions
 
-2
-
-C'est le cas notamment lorsque :
+2 C'est le cas notamment lorsque :
 
 a) la désaffectation ou le morcellement est autorisé;
 b) la désaffectation a eu lieu sans le consentement de l'autorité;
@@ -1708,9 +1564,8 @@ Art. 122 1 Si, au cours des vingt années suivant le dernier versement des
 subsides de la Confédération et du Canton, des bâtiments sont détruits par
 le feu ou par d'autres phénomènes naturels, ils sont reconstruits, ou les
 subsides sont restitués en totalité ou en partie.
-2
+2 Les plans de reconstruction sont soumis à l'approbation du Service de
 
-Les plans de reconstruction sont soumis à l'approbation du Service de
 l'économie rurale; le cas échéant, celui-ci fixe le montant de la restitution.
 Aliénation, avec
 gain, d'un bâtiment agricole
@@ -1724,18 +1579,14 @@ sont restitués en totalité ou en partie.
 27
 
 913.1
-2
-
-Le Service de l'économie rurale fixe le montant de la restitution.
+2 Le Service de l'économie rurale fixe le montant de la restitution.
 
 TITRE CINQUIEME : Dispositions transitoires et finales
 Droit réservé
 
 Art. 124 1 La législation fédérale en matière d'améliorations structurelles
 est réservée.
-2
-
-En cas de lacune, elle s'applique à titre de droit supplétif.
+2 En cas de lacune, elle s'applique à titre de droit supplétif.
 
 Autorité
 d'exécution
@@ -1765,9 +1616,7 @@ Art. 129 1 Le Gouvernement exécute la présente loi.
 Entrée en
 vigueur
 
-2
-
-Il en fixe l'entrée en vigueur19).
+2 Il en fixe l'entrée en vigueur19).
 
 Delémont, le 20 juin 2001
 
@@ -1784,49 +1633,31 @@ Le vice-chancelier : Jean-Claude Montavon
 
 RS 210
 RS 910.1
-3)
-RS 725.11
-4)
-RS 921.0
-5)
-RS 913.1
-6)
-RSJU 910.1
-7)
-RSJU 175.1
-8)
-RS 912.1
-9)
-RSJU 752.41
-10)
-RSJU 174.1
-11)
-RSJU 174.11
-12)
-RS 211.412.11
-13)
-RSJU 325.1
-14)
-RSJU 190.11
-15)
-RS 281.1
-16)
-RSJU 211.1
-17)
-RSJU 172.356
-18)
-RSJU 701.1
-19) er
-1 septembre 2001
-20)
-Nouvelle teneur selon le ch. XV de la loi du 29 février 2012 portant adaptation du droit
+3) RS 725.11
+4) RS 921.0
+5) RS 913.1
+6) RSJU 910.1
+7) RSJU 175.1
+8) RS 912.1
+9) RSJU 752.41
+10) RSJU 174.1
+11) RSJU 174.11
+12) RS 211.412.11
+13) RSJU 325.1
+14) RSJU 190.11
+15) RS 281.1
+16) RSJU 211.1
+17) RSJU 172.356
+18) RSJU 701.1
+19) 1er septembre 2001
+20) Nouvelle teneur selon le ch. XV de la loi du 29 février 2012 portant adaptation du droit
 cantonal à la modification du Code civil suisse du 11 décembre 2009, en vigueur
 depuis le 1er juin 2012
-21)
-Nouvelle teneur selon le ch. I de la loi du 20 juin 2012, en vigueur depuis le
+21) Nouvelle teneur selon le ch. I de la loi du 20 juin 2012, en vigueur depuis le
 1er septembre 2012
-22)
-Introduite par le ch. I de la loi du 20 juin 2012, en vigueur depuis le 1er septembre 2012
+22) Introduite par le ch. I de la loi du 20 juin 2012, en vigueur depuis le 1 er septembre 2012
+23) Abrogé par l'article 114, alinéa 3, de la loi du 28 octobre 2015 sur la gestion des eaux
+(LGEaux), en vigueur depuis le 1er février 2016 (RSJU 814.20)
 2)
 
 29
