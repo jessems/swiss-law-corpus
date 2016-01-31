@@ -5,925 +5,656 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1994/1011_1011_1011"
 title: "Verordnung vom 14. März 1994 über Bau und Betrieb von Schiffen und Anlagen für den gewerbsmässigen Personentransport (Schiffbauverordnung, SBV)"
 short: "SBV"
 lang: "de"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1011_1011_1011/20100101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1994-1011_1011_1011-20100101-de-pdf-a.pdf"
-format: "pdf"
+version: "2016-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1011_1011_1011/20160201/de/xml/fedlex-data-admin-ch-eli-cc-1994-1011_1011_1011-20160201-de-xml-1.xml"
+format: "akn"
 ---
 
-Verordnung
-über Bau und Betrieb von Schiffen und Anlagen
-öffentlicher Schifffahrtsunternehmen
-
 747.201.7
+
+Verordnung <br>über Bau und Betrieb von Schiffen und Anlagen <br>öffentlicher Schifffahrtsunternehmen
 
 (Schiffbauverordnung, SBV)
-vom 14. März 1994 (Stand am 1. Januar 2010)
+
+vom 14. März 1994 (Stand am 1. Februar 2016)
 
 Der Schweizerische Bundesrat,
-gestützt auf Artikel 56 des Bundesgesetzes vom 3. Oktober 19751
-über die Binnenschifffahrt
-sowie Artikel 95 Absatz 1 des Eisenbahngesetzes vom 20. Dezember 19572,
+
+gestützt auf Artikel 56 des Bundesgesetzes vom 3. Oktober 1975[^1] <br>über die Binnenschifffahrt <br>sowie Artikel 95 Absatz 1 des Eisenbahngesetzes vom 20. Dezember 1957[^2],
+
 verordnet:
 
-1. Kapitel: Allgemeine Bestimmungen
-Art. 1
+# 1. Kapitel: Allgemeine Bestimmungen
 
-Gegenstand
+###### Art. 1[^3] Gegenstand
 
-1 Diese Verordnung regelt Bau und Betrieb von Schiffen und Anlagen öffentlicher
+<sup>1</sup> Diese Verordnung regelt den Bau und Betrieb von Schiffen und Infrastrukturanlagen öffentlicher Schifffahrtsunternehmen.
 
-Schifffahrtsunternehmen.
-2 Für den Bau, die Ausrüstung und den Betrieb von Fahrgastschiffen von Schiff-
+<sup>2</sup> Für den Bau, die Ausrüstung und den Betrieb von Fahrgastschiffen von Schifffahrtsunternehmen ohne eidgenössische Konzession gelten nur die Artikel 5–14, 17–19, 21–40, 43, 44 Absätze 1–3, 45 Absätze 1 und 2, 45*a*, 46, 47, 48 Absatz 1, 49–51, 57 und 57*a*und die dazugehörigen Ausführungsbestimmungen des Eidgenössischen Departements für Umwelt, Verkehr, Energie und Kommunikation (UVEK).
 
-fahrtsunternehmen ohne eidgenössische Konzession gelten die Artikel 5–12, 17–19,
-21–40, 43, 44 Absätze 1–3, 45 Absätze 1 und 2, 46–49 und 57.3
-3 Vorbehalten
+<sup>3</sup> Für den Bau, die Ausrüstung und den Betrieb von Schiffen für den gewerbsmässigen Transport von höchstens zwölf Fahrgästen gelten nur die Artikel 22, 27 Absätze 1 und 2, 28–36, 38 und 39 und die dazugehörigen Ausführungsbestimmungen des Departements sowie die Artikel 107–114, 124 und 131–140*a* der Binnenschifffahrtsverordnung vom 8. November 1978[^4].
 
-bleiben internationale Vereinbarungen und die darauf beruhenden
+<sup>4</sup> Vorbehalten bleiben internationale Vereinbarungen und die darauf beruhenden Vorschriften.
 
-Vorschriften.
-Art. 2
+###### Art. 2[^5] Begriffe
 
-Begriffe
+In dieser Verordnung bedeuten:
 
-1 Als «öffentliche Schifffahrtsunternehmen» gelten die eidgenössisch konzessionier-
+- a. *öffentliche Schifffahrtsunternehmen:* eidgenössisch konzessionierte und eidgenössisch bewilligte Schifffahrtsunternehmen;
+- b. *Infrastrukturanlagen:* Bauten und Einrichtungen, die für den Betrieb von Schiffen notwendig sind, namentlich Landungsanlagen, Werften und Betankungsanlagen;
+- c. *besondere Energieträger:* Brenn- oder Treibstoffe, die nicht zu Benzin, Dieselbrennstoff, Dampfenergie oder elektrischer Energie zählen; in Zweifelsfällen entscheidet das Bundesamt für Verkehr (BAV) über die Zuordnung eines Energieträgers;
+- d.
+  *Risikoanalyse:* systematisches Verfahren zur vorgängigen Analyse der Risiken nach der Inbetriebnahme (Betriebsphase):
+  - 1. einer Infrastrukturanlage; zu berücksichtigen sind der Verwendungszweck und die Umgebung, in der die Infrastrukturanlage gebaut wird,
+  - 2. eines Schiffes; zu berücksichtigen sind der Schiffstyp, der Verwendungszweck und die Umgebung, in der das Schiff verkehren wird;
+- e. *Sicherheitsbericht:* Bericht (Baubeschreibung), mit dem nachgewiesen wird, dass das Schiff oder die Infrastrukturanlage sicher und gemäss den Vorschriften dieser Verordnung und den Ausführungsbestimmungen gebaut und betrieben werden kann, und in dem Massnahmen festlegt werden, mit denen Risiken begegnet wird;
+- f. *Sachverständigenprüfbericht:* Bericht eines oder einer Sachverständigen, in dem ausgewiesen wird, ob das von ihm oder ihr geprüfte Objekt die jeweils anwendbaren Vorschriften erfüllt.
 
-ten und eidgenössisch bewilligten Schifffahrtsunternehmen.4
-2 Als «Anlagen» gelten Bauten und Einrichtungen, die für den Schiffsbetrieb not-
+###### Art. 3 Aufsicht
 
-wendig sind, wie beispielsweise Landungsanlagen.
+<sup>1</sup> Aufsichtsbehörde für die eidgenössisch konzessionierten Schifffahrtsunternehmen ist das BAV.[^6]
 
-AS 1994 1011
-1
-SR 747.201
-2
-SR 742.101
-3
-Fassung gemäss Ziff. I 8 der V vom 4. Nov. 2009 (erste Phase der Bahnreform 2),
-in Kraft seit 1. Jan. 2010 (AS 2009 5959).
-4
-Fassung gemäss Art. 52 Abs. 3 der V vom 25. Nov. 1998 über die Personenbeförderungskonzession, in Kraft seit 1. Jan. 1999 [AS 1999 721].
+<sup>2</sup> Aufsichtsbehörde für Schifffahrtsunternehmen ohne eidgenössische Konzession sind die zuständigen kantonalen Behörden.
 
-1
+###### Art. 4 Gebühren
 
-747.201.7
-Art. 3
+Das BAV[^7] erhebt Gebühren nach der Verordnung vom 1. Juli 1987[^8] über die Gebühren im Aufgabenbereich des Bundesamtes für Verkehr.
 
-Binnenschifffahrt
+###### Art. 5[^9] Sorgfaltsregeln
 
-Aufsicht
+<sup>1</sup> Planung, Berechnung, Bau und Instandhaltung der Schiffe und Infrastrukturanlagen müssen den Bestimmungen dieser Verordnung und den Ausführungsbestimmungen entsprechen sowie nach den anerkannten Regeln der Technik und unter der Leitung von Fachleuten ausgeführt werden.
 
-1 Aufsichtsbehörde für die öffentlichen Schifffahrtsunternehmen ist das Bundesamt
+<sup>2</sup> Als anerkannte Regeln der Technik gelten insbesondere die jeweils gültigen Vorschriften anerkannter Klassifikationsgesellschaften über den Schiffbau sowie die den Schiffbau betreffenden nationalen und internationalen Vorschriften und Normen. In Zweifelsfällen entscheidet das BAV.
 
-für Verkehr (Bundesamt).
-2 Aufsichtsbehörde
+<sup>3</sup> Die Schiffs- und Anlagenteile, insbesondere die Überwachungs- und Bedienungseinrichtungen, müssen so konstruiert und eingebaut sein, dass sie einen sicheren Betrieb ermöglichen. Sie müssen zudem wartungs- und kontrollgerecht sowie bedienerfreundlich konstruiert sein.
 
-für Schifffahrtsunternehmen ohne eidgenössische Konzession
-sind die zuständigen kantonalen Behörden.
-Art. 4
+<sup>4</sup> Bei den für die Sicherheit wesentlichen Teilen muss nachgewiesen werden können, dass die verwendeten Werkstoffe funktionsgerechte Eigenschaften besitzen.
 
-Gebühren
+###### Art. 5a[^10] Sachverständige
 
-Das Bundesamt erhebt Gebühren nach der Verordnung vom 1. Juli 19875 über die
-Gebühren im Aufgabenbereich des Bundesamtes für Verkehr.
-Art. 5
+<sup>1</sup>
 
-Sorgfaltsregeln
+Als Sachverständige dürfen nur Personen beigezogen werden, die:
 
-1 Planung, Berechnung, Bau und Unterhalt der Schiffe und Anlagen müssen nach
+- a. im zu prüfenden Bereich eine Aus- oder Weiterbildung abgeschlossen haben, die der Komplexität und der Sicherheitsrelevanz des Projekts angemessen ist;
+- b. Anlagen oder Teilsysteme auf Schiffen, die mit den zu prüfenden Anlagen und Teilsystemen vergleichbar sind, bereits selbst entwickelt, gebaut oder eingebaut oder solche Anlagen oder Teilsysteme bereits selbst geprüft und begutachtet haben; und
+- c. unabhängig sind.
 
-den anerkannten Regeln der Technik und unter der Leitung von Fachleuten ausgeführt werden.6
-2 Als anerkannte Regeln der Technik gelten insbesondere die Vorschriften aner-
+<sup>2</sup>
 
-kannter Klassifikationsgesellschaften über den Binnenschiffbau sowie die den Binnenschiffbau betreffenden internationalen Normen. Bei Unklarheiten und in Zweifelsfällen entscheidet das Bundesamt.
-3 Die Schiffs- und Anlagenteile müssen für den sicheren Betrieb tauglich sowie
+Unabhängig ist eine Person, wenn:
 
-wartungs- und kontrollgerecht konstruiert sein.
-4 Bei den für die Sicherheit wesentlichen Teilen muss nachgewiesen werden können,
+- a. sie in der betreffenden Sache nicht in anderer Funktion vorbefasst ist;
+- b. sie keinen Weisungen unterliegt; und
+- c. deren Vergütung nicht vom Ergebnis der Prüfung abhängt.
 
-dass die verwendeten Werkstoffe funktionsgerechte Eigenschaften besitzen.
-Art. 6
+<sup>3</sup> Als Sachverständige dürfen auch juristische Personen beigezogen werden, wenn diese Sachverständige nach Absatz 1 beschäftigen.
 
-Berücksichtigung anderer Interessen
+###### Art. 6[^11] Berücksichtigung anderer Interessen
 
-1 Den Belangen der Raumplanung, des Umweltschutzes sowie des Natur- und Hei-
+<sup>1</sup> Den Belangen der Raumplanung, des Umweltschutzes sowie des Natur- und Heimatschutzes ist bei Planung, Bau, Betrieb und Instandhaltung von Infrastrukturanlagen Rechnung zu tragen.
 
-matschutzes ist bei Planung, Bau und Unterhalt von Anlagen Rechnung zu tragen.
-2 Die Bedürfnisse der Behinderten sind bei Planung und Bau von Schiffen und
+<sup>2</sup> Die Bedürfnisse von Menschen mit Behinderungen sind bei Planung, Bau und Betrieb von Schiffen und Infrastrukturanlagen angemessen zu berücksichtigen.
 
-Anlagen angemessen zu berücksichtigen.
-Art. 7
+###### Art. 7[^12] Ergänzende Vorschriften
 
-Ergänzende Vorschriften
+Soweit diese Verordnung und ihre Ausführungsbestimmungen keine abweichenden Vorschriften enthalten, gilt:
 
-Soweit diese Verordnung und ihre Ausführungsbestimmungen keine abweichenden
-Vorschriften enthalten, gilt:
+- a. für Bau, Betrieb und Instandhaltung der elektrischen Teile der Schiffe und Infrastrukturanlagen: die Elektrizitätsgesetzgebung des Bundes, insbesondere die Niederspannungs-Installationsverordnung vom 7. November 2001[^13];
+- b. für die Verwendung von Druckluft- und Dampfkesselanlagen: die Druckgeräteverwendungsverordnung vom 15. Juni 2007[^14];
+- c. für Antriebsanlagen: die Verordnung vom 13. Dezember 1993[^15] über die Abgasemissionen von Schiffsmotoren auf schweizerischen Gewässern;
+- d. für die Ausrüstung der Schiffe mit Lichtern und Schallgeräten: die Binnenschifffahrtsverordnung vom 8. November 1978[^16].
 
-5
+###### Art. 8[^17] Abweichungen von den Vorschriften
 
-6
+<sup>1</sup> Die zuständige Behörde kann in Ausnahmefällen Massnahmen anordnen, die von den Vorschriften dieser Verordnung abweichen, um Gefahren für Menschen oder Sachen abzuwenden.
 
-2
+<sup>2</sup>
 
-[AS 1987 1052, 1992 573 Art. 25 Abs. 3, 1993 1375 Art. 7 2599, 1996 146 Ziff. I 3 470
-Art. 55 Abs. 3. AS 1999 754 Anhang Ziff. 1]. Siehe heute die Gebührenverordnung BAV
-vom 25. Nov. 1998 (SR 742.102).
-Fassung gemäss Ziff. I 8 der V vom 4. Nov. 2009 (erste Phase der Bahnreform 2),
-in Kraft seit 1. Jan. 2010 (AS 2009 5959).
+Sie kann bei einfachen Betriebsverhältnissen oder bei neuen Erkenntnissen in Ausnahmefällen Massnahmen bewilligen, die von den Vorschriften dieser Verordnung abweichen, wenn der Gesuchsteller oder die Gesuchstellerin anhand einer Risikoanalyse nachweist, dass der Schutz der Umwelt sichergestellt ist und durch die bewilligte Massnahme:
 
-Schiffbauverordnung
+- a. der gleiche Grad an Sicherheit gewährleistet ist; oder
+- b. kein inakzeptables Risiko entsteht und alle verhältnismässigen risikoreduzierenden Massnahmen ergriffen werden.
 
-747.201.7
+<sup>3</sup> Sie kann in Ausnahmefällen den Einsatz von Schiffen, die den Vorschriften dieser Verordnung nicht entsprechen, für Sonderzwecke im Rahmen von zeitlich begrenzten Veranstaltungen bewilligen, wenn dadurch ein unverhältnismässig hoher Aufwand vermieden wird. Die Sicherheit der Fahrgäste und der Besatzung an Bord sowie der Schutz der Umwelt müssen gewährleistet sein.
 
-a.
+###### Art. 9 Anerkennung anderer Atteste
 
-für Bau, Betrieb und Instandhaltung der elektrischen Teile der Schiffe und
-Anlagen die Elektrizitätsgesetzgebung des Bundes, insbesondere die Verordnung vom 6. September 19897 über elektrische Niederspannungsinstallationen (Niederspannungs-Installationsverordnung, NIV);
+Die zuständige Behörde kann ganz oder teilweise von der Prüfung einzelner Bauteile oder der verwendeten Werkstoffe absehen, wenn eine gültige Bescheinigung einer in- oder ausländischen Behörde oder anerkannten Prüf- oder Zertifizierungsstelle vorliegt.
 
-b.
+###### Art. 10[^18] Aufgaben und Befugnisse der Aufsichtsbehörde
 
-für Dampfkesselanlagen sinngemäss die Verordnung vom 9. April 19258
-betreffend Aufstellung und Betrieb von Dampfkesseln und Dampfgefässen;
+<sup>1</sup> Die zuständige Behörde überwacht Bau, Betrieb und Instandhaltung der Schiffe und Infrastrukturanlagen risikoorientiert.
 
-c.
+<sup>2</sup> Sie kann Sicherheitsberichte, Risikoanalysen sowie andere Nachweise verlangen. Sie kann stichprobenweise selbst Prüfungen vornehmen.
 
-für Druckluftanlagen sinngemäss die Verordnung vom 19. März 19389
-betreffend Aufstellung und Betrieb von Druckbehältern;
+<sup>3</sup> Stellt die zuständige Behörde fest, dass ein Schiff oder eine Infrastrukturanlage die Sicherheit von Personen, die Sicherheit von Gütern oder den Schutz der Umwelt gefährden kann, oder liegen hierfür konkrete Anhaltspunkte vor, so ordnet sie an, dass das Schifffahrtsunternehmen die Massnahmen trifft, die erforderlich sind, damit die Sicherheit und der Schutz der Umwelt gewährleistet werden können.
 
-d.
+<sup>4</sup>
 
-für Antriebsanlagen die Verordnung vom 13. Dezember 199310 über die
-Abgasemissionen von Schiffsmotoren auf schweizerischen Gewässern;
+Genügen die vom Schifffahrtsunternehmen getroffenen Massnahmen nicht, um die Sicherheit und den Schutz der Umwelt zu gewährleisten, so kann die zuständige Behörde:
 
-e.
+- a. anordnen, dass das Schifffahrtsunternehmen weitergehende Massnahmen trifft; oder
+- b. Dritte beauftragen, die geeigneten Massnahmen zu treffen.
 
-für Anlagen die Baunormen-Verordnung vom 21. August 196211;
+<sup>5</sup> Sie kann den Betrieb mit sofortiger Wirkung einschränken oder untersagen, den Schiffsausweis entziehen oder eine Infrastrukturanlage sperren, sofern die Sicherheit oder der Schutz der Umwelt dies gebietet.
 
-f.
+###### Art. 11[^19] Mitwirkung
 
-für die Ausrüstung der Schiffe mit Lichtern und Schallgeräten die Verordnung vom 8. November 197812 über die Schifffahrt auf schweizerischen
-Gewässern.
+<sup>1</sup> Die Schifffahrtsunternehmen haben den Vertretern und Vertreterinnen der zuständigen Behörde jederzeit Auskunft zu erteilen und sämtliche relevanten Dokumente herauszugeben sowie freie Fahrt und Zutritt zu den Schiffen und Infrastrukturanlagen zu gewähren.
 
-Art. 8
+<sup>2</sup> Sie haben die Vertreter und Vertreterinnen der zuständigen Behörde sowie die von ihr beauftragten Sachverständigen bei ihrer Prüf- und Kontrolltätigkeit unentgeltlich zu unterstützen.
 
-Abweichungen von den Vorschriften
+###### Art. 12[^20] Verantwortlichkeit der Schifffahrtsunternehmen
 
-1 Die zuständige Behörde kann in Ausnahmefällen Massnahmen anordnen, die von
+Die Schifffahrtsunternehmen sorgen für den vorschriftsgemässen Bau der Schiffe und Infrastrukturanlagen sowie für deren sicheren Betrieb und deren Instandhaltung.
 
-den Vorschriften dieser Verordnung abweichen, um Gefahren für Menschen oder
-Sachen abzuwenden.
-2 Sie kann in Ausnahmefällen Abweichungen bewilligen, wenn einfache Betriebs-
+###### Art. 13[^21] Betriebsorganisation
 
-verhältnisse oder neue Erkenntnisse vorliegen und der gleiche Sicherheitsstandard
-gewährleistet ist.
-3 Sie kann in Einzelfällen den Einsatz von Schiffen, die den Vorschriften dieser
+Die Betriebsorganisation muss den Eigenheiten der Schifffahrtsunternehmen sowie dem technischen Stand der Schiffe, der Antriebsanlagen, der Hilfsaggregate, der verwendeten Energieträger und der Infrastrukturanlagen entsprechen und die Instandhaltung gewährleisten.
 
-Verordnung nicht entsprechen, für Sonderzwecke bewilligen, wenn dadurch ein
-unverhältnismässig hoher Aufwand vermieden wird. Die Sicherheit der Fahrgäste
-und der Besatzung an Bord muss gewährleistet sein.
-Art. 9
+###### Art. 14[^22] Betriebsvorschriften
 
-Anerkennung anderer Atteste
+Die Schifffahrtsunternehmen erlassen die notwendigen Betriebsvorschriften.
 
-Die zuständige Behörde kann ganz oder teilweise von der Prüfung einzelner Bauteile
-oder der verwendeten Werkstoffe absehen, wenn eine gültige Bescheinigung einer
-in- oder ausländischen Behörde oder anerkannten Prüf- oder Zertifizierungsstelle
-vorliegt.
+###### Art. 15[^23] Meldepflicht der öffentlichen Schifffahrtsunternehmen
 
-7
+<sup>1</sup> Die öffentlichen Schifffahrtsunternehmen erstatten dem BAV regelmässig Bericht über den Zustand ihrer Schiffe und Infrastrukturanlagen. Das UVEK erlässt Vorschriften über Art, Umfang und Zeitpunkt der zu erstattenden Meldungen.
 
-8
-9
-10
-11
-12
+<sup>2</sup> Im Übrigen gilt die Verordnung vom 17. Dezember 2014[^24] über die Sicherheitsuntersuchung von Zwischenfällen im Verkehrswesen.
 
-[AS 1989 1834, 1992 2499 Art. 15 Ziff. 1, 1997 1008 Anhang Ziff. 3, 1998 54 Anhang
-Ziff. 4, 1999 704 Ziff. II 20, 2000 762 Ziff. I 4. AS 2002 128 Art. 43]. Siehe heute: die V
-vom 7. Nov. 2001 (SR 734.27).
-[BS 8 381, 1974 1381, 1999 704, 2006 2437 Art. 8 Ziff. 1. AS 2007 2943 Art. 17 Abs. 1
-Ziff. 1]. Siehe heute: die V vom 15. Juni 2007 (SR 832.312.12).
-[BS 8 398, 2006 2437 Art. 8 Ziff. 2. AS 2007 2943 Art. 17 Abs. 1 Ziff. 2]. Siehe heute:
-die V vom 15. Juni 2007 (SR 832.312.12).
-SR 747.201.3
-[AS 1962 900, 1997 2779 Ziff. II 40. AS 2001 267 Art. 32 Bst. i]
-SR 747.201.1
+# 2. Kapitel:[^25] Plangenehmigung
 
-3
+## 1. Abschnitt: Infrastrukturanlagen
 
-747.201.7
-Art. 10
+###### Art. 16 Grundsatz
 
-Binnenschifffahrt
+Das Plangenehmigungsverfahren für Infrastrukturanlagen, die ausschliesslich oder überwiegend dem Betrieb eines öffentlichen Schifffahrtsunternehmens dienen, sowie jenes für Infrastrukturanlagen Dritter (Nebenanlagen) richten sich nach den Artikeln 18 und 18*m* des Eisenbahngesetzes vom 20. Dezember 1957[^26] und nach der Verordnung vom 2. Februar 2000[^27] über das Plangenehmigungsverfahren für Eisenbahnanlagen.
 
-Überwachung
+###### Art. 16a Infrastrukturanlagen für das Tanken und Lagern besonderer Energieträger
 
-Die zuständige Behörde überwacht Bau, Betrieb und Instandhaltung der Schiffe und
-Anlagen.
-Art. 11
+<sup>1</sup> Dient eine Infrastrukturanlage der Betankung von Schiffen mit besonderen Energieträgern oder der Lagerung besonderer Energieträger, so muss der Gesuchsteller oder die Gesuchstellerin anhand eines Sicherheitsberichtes nachweisen, dass die Infrastrukturanlage sicher und gemäss den Vorschriften dieser Verordnung und der Ausführungsbestimmungen gebaut und betrieben werden kann.
 
-Mitwirkung
+<sup>2</sup> Der Sicherheitsbericht muss auf einer Risikoanalyse basieren und von einem oder einer Sachverständigen geprüft werden. Der oder die Sachverständige muss das Resultat der Prüfung in einem Sachverständigenprüfbericht festhalten.
 
-Die Schifffahrtsunternehmen haben den Vertreterinnen und Vertretern der zuständigen Behörde jederzeit Auskunft, freie Fahrt und Zutritt zu den Schiffen und Anlagen
-zu gewähren und sie bei ihren Prüfungen kostenlos zu unterstützen.
-Art. 12
+<sup>3</sup> Der Gesuchsteller oder die Gesuchstellerin kann beantragen, dass auf die Prüfung durch einen Sachverständigen oder eine Sachverständige verzichtet wird. Die zuständige Behörde berücksichtigt beim Entscheid die möglichen Gefahren des betreffenden Energieträgers. Sie gibt dem Antrag statt, wenn zu erwarten ist, dass die Prüfung nicht dazu beitragen kann, Fehler mit Auswirkungen auf die Sicherheit zu vermeiden.
 
-Verantwortlichkeit der Schifffahrtsunternehmen
+## 2. Abschnitt: Schiffe
 
-Die Schifffahrtsunternehmen sorgen für den vorschriftsgemässen Bau der Schiffe
-und Anlagen sowie deren Betrieb und Instandhaltung.
-Art. 13
+###### Art. 17 Grundsatz
 
-Betriebsorganisation
+<sup>1</sup> Schiffe dürfen erst gebaut, umgebaut oder erneuert werden, wenn die zuständige Behörde die Pläne und Berechnungen genehmigt hat.
 
-Die Betriebsorganisation muss den Eigenheiten der öffentlichen Schifffahrtsunternehmen sowie dem technischen Stand der Schiffe und Anlagen entsprechen und die
-Instandhaltung gewährleisten.
-Art. 14
+<sup>2</sup> Sollen bestehende Schiffe angeschafft werden, so sind deren Pläne und Berechnungen von der zuständigen Behörde zu genehmigen.
 
-Betriebsvorschriften
+<sup>3</sup>
 
-Die öffentlichen Schifffahrtsunternehmen erlassen die notwendigen Betriebsvorschriften.
-Art. 15
+Für jedes Schiff muss anhand eines Sicherheitsberichtes nachgewiesen werden, dass:
 
-Meldepflicht der öffentlichen Schifffahrtsunternehmen
+- a. das Schiff sicher und gemäss den Vorschriften dieser Verordnung und der Ausführungsbestimmungen gebaut und betrieben werden kann; und
+- b.
+  die Schiffs- und Anlageteile, insbesondere die Überwachungs- und Bedienungseinrichtungen:
+  - 1. so konstruiert sind, dass sie einen sicheren Betrieb ermöglichen, und
+  - 2. wartungs- und kontrollgerecht sowie bedienerfreundlich konstruiert sind.
 
-1 Die öffentlichen Schifffahrtsunternehmen erstatten dem Bundesamt regelmässig
+<sup>4</sup> Das UVEK bestimmt, welche weiteren Unterlagen zusammen mit dem Plangenehmigungsgesuch eingereicht werden müssen.
 
-Bericht über den Zustand ihrer Schiffe und Anlagen. Das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation13 (Departement) erlässt
-Vorschriften über Art, Umfang und Zeitpunkt der zu erstattenden Meldungen.
-2 Im Übrigen gilt die Unfalluntersuchungsverordnung vom 28. Juni 200014.15
+<sup>5</sup> Die zuständige Behörde kann verlangen, dass der Gesuchsteller oder die Gesuchstellerin Unterlagen von einem oder einer Sachverständigen prüfen lässt.
 
-2. Kapitel: Plangenehmigung
-Art. 1616
+<sup>6</sup> Sie kann die Pläne und Berechnungen selbst prüfen oder von einem oder einer Sachverständigen prüfen lassen. Im zweiten Fall muss der oder die Sachverständige das Resultat der Prüfung in einem Sachverständigenprüfbericht festhalten.
 
-Anlagen für die Schifffahrt
+<sup>7</sup> Sie kann das Plangenehmigungsverfahren für Schiffe, Bauteile und Ausrüstungsgegenstände, die mehrfach in gleicher Weise und in gleicher Funktion Anwendung finden, vereinfachen.
 
-Das Plangenehmigungsverfahren für Bauten und Anlagen, die ganz oder überwiegend dem Betrieb eines öffentlichen Schifffahrtsunternehmen dienen, sowie jenes
-für Bauten und Anlagen Dritter (Nebenanlagen) richten sich sinngemäss nach den
-13
-14
-15
-16
+###### Art. 17a Schiffe mit besonderen Energieträgern
 
-4
+<sup>1</sup> Der Sicherheitsbericht nach Artikel 17 Absatz 3 muss auf einer Risikoanalyse basieren und von einem oder einer Sachverständigen geprüft werden. Der oder die Sachverständige muss das Resultat der Prüfung in einem Sachverständigenprüfbericht festhalten.
 
-Bezeichnung gemäss nicht veröffentlichtem BRB vom 19. Dez. 1997.
-SR 742.161
-Fassung gemäss Anhang Ziff. II 4 der Unfalluntersuchungsverordnung vom
-28. Juni 2000, in Kraft seit dem 1. Okt. 2000 (SR 742.161).
-Fassung gemäss Ziff. II 5 der V vom 2. Febr. 2000 zum Bundesgesetz über die
-Koordination und Vereinfachung von Entscheidverfahren (AS 2000 703).
+<sup>2</sup> Der Gesuchsteller oder die Gesuchstellerin kann beantragen, dass auf die Prüfung durch den Sachverständigen oder die Sachverständige verzichtet wird. Die zuständige Behörde berücksichtigt beim Entscheid die möglichen Gefahren des betreffenden Energieträgers. Sie gibt dem Antrag statt, wenn zu erwarten ist, dass die Prüfung nicht dazu beitragen kann, Fehler mit Auswirkungen auf die Sicherheit zu vermeiden.
 
-Schiffbauverordnung
+###### Art. 17b Dampfkessel- und Druckluftanlagen
 
-747.201.7
+Das Schifffahrtsunternehmen hat der zuständigen Behörde vorzulegen:
 
-Bestimmungen des Eisenbahngesetzes vom 20. Dezember 1957 und der Verordnung
-vom 2. Februar 200017 über das Plangenehmigungsverfahren für Eisenbahnanlagen.
-Art. 17
+- a. für Dampfkesselanlagen, die für den Antrieb von Schiffen oder von Hilfsaggregaten an Bord vorgesehen sind: eine Risikoanalyse sowie eine Erklärung des Herstellers, aus der hervorgeht, dass die Anlage den grundlegenden Sicherheitsanforderungen von Anhang I der Richtlinie 97/23/EG[^28] oder einer Vorschrift mit vergleichbaren Anforderungen entspricht; der Teil der Anlage, für welche die Konformität festgestellt wurde, muss in der Risikoanalyse nicht berücksichtigt werden;
+- b. für Druckluftanlagen, die in den Geltungsbereich der Richtlinie 97/23/EG fallen: eine Risikoanalyse sowie eine Erklärung des Herstellers, aus der hervorgeht, dass die Druckluftanlage den Bestimmungen dieser Richtlinie entspricht.
 
-Schiffe
+# 3. Kapitel: Betriebsbewilligung
 
-1 Schiffe dürfen erst gebaut, umgebaut oder erneuert werden, wenn die zuständige
+###### Art. 18[^29] Grundsatz
 
-Behörde die Pläne und Berechnungen genehmigt hat.
-2 Sollen bestehende Schiffe angeschafft werden, sind deren Pläne und Berechnungen
+Schiffe dürfen nur mit einer Bewilligung der zuständigen Behörde in Betrieb genommen und betrieben werden. Für Bauten und Infrastrukturanlagen öffentlicher Schifffahrtsunternehmen bestimmt das BAV mit der Plangenehmigung, ob eine Betriebsbewilligung nach Artikel 20 erforderlich ist.
 
-von der zuständigen Behörde zu genehmigen.
-3 Die zuständige Behörde kann zusätzliche Unterlagen verlangen.
-4 Die zuständige Behörde kann das Plangenehmigungsverfahren vereinfachen für
+###### Art. 18a[^30] Prüfung für die Erteilung des Schiffsausweises
 
-Schiffe, Bauteile und Ausrüstungsgegenstände, die in genau gleicher Weise und in
-gleicher Funktion mehrfach Anwendung finden.
+Im Rahmen der Erteilung des Schiffsausweises nach Artikel 96 der Binnenschifffahrtsverordnung vom 8. November 1978[^31] prüft die zuständige Behörde, ob das Schiff den Anforderungen der vorliegenden Verordnung, der dazugehörigen Ausführungsbestimmungen sowie den anwendbaren Bestimmungen der Binnenschifffahrtsverordnung genügt.
 
-3. Kapitel: Betriebsbewilligung
-Art. 1818
+###### Art. 19 Schiffe
 
-Grundsatz
+<sup>1</sup> Bei Schiffen gilt der Schiffsausweis als Betriebsbewilligung.
 
-Schiffe dürfen nur mit Bewilligung der zuständigen Behörde in Betrieb genommen
-werden. Für Bauten und Anlagen öffentlicher Schifffahrtsunternehmen bestimmt das
-Bundesamt mit der Plangenehmigung, ob eine Betriebsbewilligung nach Artikel 20
-erforderlich ist.
-Art. 19
+<sup>2</sup> Mit Schiffen ohne Schiffsausweis dürfen nur Probefahrten durchgeführt werden. Probefahrten müssen von der zuständigen Behörde bewilligt werden. Es dürfen sich nur Personen an Bord befinden, die am Bau oder der Erprobung unmittelbar beteiligt sind. Die zuständige Behörde kann die Bewilligung von Probefahrten mit weiteren Auflagen verbinden.
 
-Schiffe
+<sup>3</sup> …[^32]
 
-1 Bei Schiffen gilt der Schiffsausweis als Betriebsbewilligung.
-2 Mit Schiffen ohne Schiffsausweis dürfen nur Probefahrten durchgeführt werden.
+###### Art. 20[^33] Infrastrukturanlagen
 
-Probefahrten müssen von der zuständigen Behörde bewilligt werden. Es dürfen sich
-nur Personen an Bord befinden, die am Bau oder der Erprobung unmittelbar beteiligt
-sind. Die zuständige Behörde kann die Bewilligung von Probefahrten mit weiteren
-Auflagen verbinden.
-3 Die für die Erteilung des Schiffsausweises nach Artikel 96 der Verordnung vom
+Infrastrukturanlagen dürfen nur mit einer Betriebsbewilligung des BAV in Betrieb genommen und betrieben werden. Das Verfahren richtet sich nach Artikel 18*w* des Eisenbahngesetzes vom 20. Dezember 1957[^34]. Das BAV kann die Betriebsbewilligung mit Auflagen versehen.
 
-8. November 197819 über die Schifffahrt auf schweizerischen Gewässern erforderliche Abnahmeprüfung muss ergeben, dass das Schiff den Anforderungen dieser
-Verordnung und der Ausführungsbestimmungen genügt.
-Art. 20
+###### Art. 21 Umbauten
 
-Anlagen für die Schifffahrt
+<sup>1</sup> Nach Umbauten, die sich wesentlich auf die Sicherheit auswirken, kann für Schiffe und Infrastrukturanlagen eine erneute praktische Erprobung angeordnet werden.[^35]
 
-Das Bundesamt stellt aufgrund der Abnahmeprüfung für Anlagen die Betriebsbewilligung aus. Sie kann mit Auflagen verbunden sein. Die Abnahmeprüfung kann
-eine praktische Erprobung beinhalten.
-17
-18
-19
+<sup>2</sup> Der Schiffsausweis ist gegebenenfalls anzupassen.
 
-SR 742.142.1
-Fassung gemäss Ziff. II 5 der V vom 2. Febr. 2000 zum Bundesgesetz über die
-Koordination und Vereinfachung von Entscheidverfahren (AS 2000 703).
-SR 747.201.1
+# 4. Kapitel: Bau und Ausrüstung von Schiffen
 
-5
+## 1. Abschnitt: Schiffbauliche Anforderungen
 
-747.201.7
-Art. 21
+###### Art. 22 Grundsatz
 
-Binnenschifffahrt
+<sup>1</sup> Schiffe müssen nach den Regeln der Technik so gebaut sein, dass die Sicherheit der Fahrgäste und der Besatzung unter allen zu erwartenden Betriebsbedingungen gewährleistet ist und die Bestimmungen des Umwelt- und Gewässerschutzes eingehalten werden.
 
-Umbauten
+<sup>2</sup> Sie sind in ihrer Art und Grösse auf die örtlichen und betrieblichen Verhältnisse abzustimmen. Das UVEK[^36] teilt die Gewässer in Zonen ein.
 
-1 Nach Umbauten, die sich wesentlich auf die Sicherheit auswirken, kann für Schiffe
+<sup>3</sup> Die zuständige Behörde kann den Nachweis ausreichender Betriebssicherheit und Funktionstüchtigkeit von Bauteilen und Ausrüstungsgegenständen verlangen. Sie kann sich Eigenschaft und Qualität von Werkstoffen belegen lassen.
 
-und Anlagen eine erneute praktische Erprobung angeordnet werden.
-2 Der Schiffsausweis ist gegebenenfalls anzupassen.
+###### Art. 23 Ladung
 
-4. Kapitel: Bau und Ausrüstung von Schiffen
-1. Abschnitt: Schiffbauliche Anforderungen
-Art. 22
+<sup>1</sup> Die zuständige Behörde bestimmt die höchstzulässige Zahl der Fahrgäste und die höchstzulässige Ladung in Tonnen unter Berücksichtigung der Schiffsart, der Stabilität, des Freibords, des Sicherheitsabstandes und der Schwimmfähigkeit im Leckfall.
 
-Grundsatz
+<sup>2</sup> Auf einzelnen Schiffen können mit Bewilligung der zuständigen Behörde für zwei Erwachsene drei Kinder unter zwölf Jahren gerechnet werden. Die zuständige Behörde legt die Überschreitung der höchstzulässigen Zahl der Fahrgäste fest und berücksichtigt dabei die Schwimmfähigkeit im Leckfall, die Stabilität, den Freibord und den Sicherheitsabstand sowie den Allgemeinzustand des Schiffes. Die Überschreitung darf in keinem Fall mehr als 20 Prozent betragen.
 
-1 Schiffe müssen nach den Regeln der Technik so gebaut sein, dass die Sicherheit
+###### Art. 24 Stabilität
 
-der Fahrgäste und der Besatzung unter allen zu erwartenden Betriebsbedingungen
-gewährleistet ist und die Bestimmungen des Umwelt- und Gewässerschutzes eingehalten werden.
-2 Sie sind in ihrer Art und Grösse auf die örtlichen und betrieblichen Verhältnisse
+<sup>1</sup>
 
-abzustimmen. Das Departement teilt die Gewässer in Zonen ein.
-3 Die zuständige Behörde kann den Nachweis ausreichender Betriebssicherheit und
+Die ausreichende Stabilität des intakten Schiffes (Intaktstabilität) ist nachzuweisen unter Ansatz:
 
-Funktionstüchtigkeit von Bauteilen und Ausrüstungsgegenständen verlangen. Sie
-kann sich Eigenschaft und Qualität von Werkstoffen belegen lassen.
-Art. 23
+- a. des krängenden Momentes aus seitlicher Personenverschiebung;
+- b. des krängenden Momentes aus seitlichem Winddruck;
+- c. des krängenden Momentes aus der Zentrifugalkraft beim Ruderlegen.
 
-Ladung
+<sup>2</sup> Die ausreichende Stabilität im Leckfall des Schiffes (Leckstabilität) ist für alle Phasen der Überflutung mit Einschluss des Endzustandes nachzuweisen.
 
-1 Die zuständige Behörde bestimmt die höchstzulässige Zahl der Fahrgäste und die
+###### Art. 25 Freibord und Sicherheitsabstand
 
-höchstzulässige Ladung in Tonnen unter Berücksichtigung der Schiffsart, der Stabilität, des Freibords, des Sicherheitsabstandes und der Schwimmfähigkeit im Leckfall.
-2 Auf einzelnen Schiffen können mit Bewilligung der zuständigen Behörde für zwei
+<sup>1</sup> Freibord und Sicherheitsabstand setzen sich zusammen aus dem Restfreibord beziehungsweise dem Restsicherheitsabstand und der seitlichen Eintauchung durch Krängung.
 
-Erwachsene drei Kinder unter zwölf Jahren gerechnet werden. Die zuständige
-Behörde legt die Überschreitung der höchstzulässigen Zahl der Fahrgäste fest und
-berücksichtigt dabei die Schwimmfähigkeit im Leckfall, die Stabilität, den Freibord
-und den Sicherheitsabstand sowie den Allgemeinzustand des Schiffes. Die Überschreitung darf in keinem Fall mehr als 20 Prozent betragen.
-Art. 24
+<sup>2</sup> Der Restfreibord des beladenen und gekrängten Schiffes muss grösser als 0,20 m sein; der Restsicherheitsabstand des beladenen und gekrängten Schiffes muss bei Schiffen mit vollkommen geschlossenem Deck grösser als 0,20 m und bei Schiffen mit vollständig oder teilweise fehlendem Deck grösser als 0,30 m sein.
 
-Stabilität
+<sup>3</sup> Mindestfreibord und Mindestsicherheitsabstand eines Schiffes richten sich nach dem Fahrgebiet (Zone), in dem das Schiff verkehrt.
 
-1 Die ausreichende Stabilität des intakten Schiffes (Intaktstabilität) ist nachzuweisen
+###### Art. 26 Schwimmfähigkeit im Leckfall
 
-unter Ansatz:
-a.
+<sup>1</sup> Die Schwimmfähigkeit im Leckfall ist für jedes Schiff nachzuweisen. Der Nachweis ist erbracht, wenn die Vorschriften über die Leckstabilität eingehalten werden und die Tauchgrenze in keiner Phase der Überflutung mit Einschluss des Endzustandes überschritten wird.
 
-des krängenden Momentes aus seitlicher Personenverschiebung;
+<sup>2</sup> Als Tauchgrenze wird eine durchgehende Linie auf der Aussenhautbeplattung des Schiffes angenommen, die mindestens 100 mm unterhalb des Schnittpunktes der Beplattung mit der Oberfläche des Schottendecks und mindestens 100 mm unterhalb des tiefsten Punktes, an dem die Aussenhaut nicht mehr wasserdicht ist, vom Bug zum Heck verläuft.
 
-b.
+<sup>3</sup> Als Leckfall wird eine teilweise Überflutung des Schiffskörpers angenommen, deren Ausdehnung von der Schiffsklasse abhängig ist.
 
-des krängenden Momentes aus seitlichem Winddruck;
+###### Art. 27 Schotte
 
-c.
+<sup>1</sup> Jedes Schiff ist mit einem wasserdichten Kollisionsschott zu versehen.
 
-des krängenden Momentes aus der Zentrifugalkraft beim Ruderlegen.
+<sup>2</sup> Schiffe mit einer Länge von mehr als 20 m in der Konstruktionswasserlinie sind mit einem wasserdichten Heckschott in angemessenem Abstand vom hinteren Lot auszurüsten.
 
-2 Die ausreichende Stabilität im Leckfall des Schiffes (Leckstabilität) ist für alle
+<sup>3</sup> Zusätzlich sind wasserdichte Schotte einzubauen, deren Anzahl und Position im Schiff sich aus den Anforderungen an die Schwimmfähigkeit im Leckfall ergeben.
 
-Phasen der Überflutung mit Einschluss des Endzustandes nachzuweisen.
+###### Art. 28 Steuerstand
 
-6
+<sup>1</sup> Steuerstände müssen so angeordnet und eingerichtet sein, dass sie ein sicheres Führen des Schiffes gewährleisten. Das Fahrwasser und die zum An- und Ablegen nötigen Einrichtungen müssen vom Steuerstand ausreichend überblickt werden können.
 
-Schiffbauverordnung
+<sup>2</sup> Der Eigengeräuschpegel der Schiffe darf am Steuerstand in Kopfhöhe des Schiffsführers oder der Schiffsführerin bei normalen Betriebsbedingungen 70 dB (A) nicht übersteigen.
 
-Art. 25
+<sup>3</sup> Die Beleuchtung des Schiffes darf den Schiffsführer oder die Schiffsführerin nicht behindern.
 
-747.201.7
+## 2. Abschnitt: Maschinenbauliche Anforderungen
 
-Freibord und Sicherheitsabstand
+###### Art. 29[^37] Maschinenanlagen und Brennstoffanlagen
 
-1 Freibord
+<sup>1</sup> Die Maschinenanlagen und Hilfsaggregate sowie die dazugehörenden Einrichtungen müssen sicherheitstechnisch einwandfrei ausgeführt und eingebaut sein.
 
-und Sicherheitsabstand setzen sich zusammen aus dem Restfreibord
-beziehungsweise dem Restsicherheitsabstand und der seitlichen Eintauchung durch
-Krängung.
+<sup>2</sup> Für Schiffe, deren Länge in der Konstruktionswasserlinie 20 m nicht überschreitet, kann die Verwendung benzinbetriebener Aussenbordmotoren beantragt werden. Die zuständige Behörde bewilligt die Verwendung solcher Motoren, wenn die Sicherheit dadurch nicht beeinträchtigt wird. Sie kann vom Gesuchsteller oder von der Gesuchstellerin Sicherheitsnachweise verlangen sowie Auflagen zum Bau und Betrieb solcher Schiffe machen.
 
-2 Der Restfreibord des beladenen und gekrängten Schiffes muss grösser als 0,20 m
+<sup>3</sup> Der Schiffsantrieb, insbesondere die für den Vortrieb verantwortlichen Einrichtungen an Bord, muss zuverlässig in Gang gesetzt, gestoppt und umgesteuert werden können.
 
-sein; der Restsicherheitsabstand des beladenen und gekrängten Schiffes muss bei
-Schiffen mit vollkommen geschlossenem Deck grösser als 0,20 m und bei Schiffen
-mit vollständig oder teilweise fehlendem Deck grösser als 0,30 m sein.
-3 Mindestfreibord und Mindestsicherheitsabstand eines Schiffes richten sich nach
+<sup>4</sup> Brennstoffbehälter sind an geeigneter und sicherer Stelle im Schiff fest einzubauen. Der Abstand der Behälterwand zum Schiffsrumpf muss möglichst gross sein. Für Behälter zur Lagerung besonderer Energieträger sowie für Einrichtungen und Rohrleitungssysteme, die während des Schiffsbetriebs mit besonderen Energieträgern gefüllt sind, kann die zuständige Behörde die Einhaltung besonderer Sicherheitsabstände zum Schiffsrumpf anordnen.
 
-dem Fahrgebiet (Zone), in dem das Schiff verkehrt.
-Art. 26
+<sup>5</sup> Die Behälter und Leitungen müssen aus Materialien bestehen, die zur dauernden Lagerung von Brennstoffen oder besonderen Energieträgern geeignet sind und den zu erwartenden Belastungen standhalten.
 
-Schwimmfähigkeit im Leckfall
+###### Art. 29a[^38] Einrichtungen für besondere Energieträger
 
-1 Die Schwimmfähigkeit im Leckfall ist für jedes Schiff nachzuweisen. Der Nach-
+Das UVEK erlässt Bestimmungen über die Einrichtungen zur Verwendung und Lagerung besonderer Energieträger für den Schiffsantrieb und für den Betrieb von Hilfsaggregaten an Bord von Fahrgastschiffen. Die Bestimmungen orientieren sich an den anerkannten Regeln der Technik.
 
-weis ist erbracht, wenn die Vorschriften über die Leckstabilität eingehalten werden
-und die Tauchgrenze in keiner Phase der Überflutung mit Einschluss des Endzustandes überschritten wird.
-2 Als Tauchgrenze wird eine durchgehende Linie auf der Aussenhautbeplattung des
+###### Art. 30[^39] Ruder- und Steueranlagen
 
-Schiffes angenommen, die mindestens 100 mm unterhalb des Schnittpunktes der
-Beplattung mit der Oberfläche des Schottendecks und mindestens 100 mm unterhalb
-des tiefsten Punktes, an dem die Aussenhaut nicht mehr wasserdicht ist, vom Bug
-zum Heck verläuft.
-3 Als Leckfall wird eine teilweise Überflutung des Schiffskörpers angenommen,
+<sup>1</sup> Schiffe müssen entsprechend ihrer Verwendung, ihrer Hauptabmessungen und ihrer Einsatzbedingungen mit zuverlässigen Ruder- oder Steueranlagen ausgerüstet sein, die gute Manövriereigenschaften sicherstellen.
 
-deren Ausdehnung von der Schiffsklasse abhängig ist.
-Art. 27
+<sup>2</sup> Sofern nicht zwei voneinander unabhängige Ruder- oder Steueranlagen bestehen, muss eine von der Hauptsteuerung unabhängige Ruder- oder Notsteueranlage vorhanden sein.
 
-Schotte
+<sup>3</sup> Die Lage der Ruder- oder Steueranlage muss im Steuerstand und auf den Nockfahrständen eindeutig erkennbar sein.
 
-1 Jedes Schiff ist mit einem wasserdichten Kollisionsschott zu versehen.
-2 Schiffe mit einer Länge von mehr als 20 m in der Konstruktionswasserlinie sind
+###### Art. 31[^40] Lenzanlagen
 
-mit einem wasserdichten Heckschott in angemessenem Abstand vom hinteren Lot
-auszurüsten.
-3 Zusätzlich sind wasserdichte Schotte einzubauen, deren Anzahl und Position im
+<sup>1</sup> Schiffe müssen mit Lenzanlagen ausgerüstet sein, mit denen die durch Schotte abgegrenzten Abteilungen gelenzt werden können.
 
-Schiff sich aus den Anforderungen an die Schwimmfähigkeit im Leckfall ergeben.
-Art. 28
+<sup>2</sup> Lenzpumpen müssen selbstansaugend sein. Sie sind in ständiger Betriebsbereitschaft zu halten und müssen leicht und zuverlässig eingesetzt werden können. Anzahl, Aufstellung und Antrieb der Lenzpumpen sowie die Dimensionierung der Lenzleitungen richten sich nach der Schiffsgrösse.
 
-Steuerstand
+<sup>3</sup> Lenzanlagen müssen so eingebaut sein, dass sie bei einer Kollision oder im Leckfall einsatzfähig bleiben.
 
-1 Steuerstände müssen so angeordnet und eingerichtet sein, dass sie ein sicheres
+###### Art. 32[^41] Andere Anlagen für den Schiffsbetrieb
 
-Führen des Schiffes gewährleisten. Das Fahrwasser und die zum An- und Ablegen
-nötigen Einrichtungen müssen vom Steuerstand ausreichend überblickt werden
-können.
+Das UVEK erlässt Bestimmungen über den Einbau, die Verwendung und die Sicherheit von weiteren Anlagen für den Schiffsbetrieb, wie Dampfkesselanlagen, Druckluftanlagen, elektrische Anlagen oder Flüssiggasanlagen für Haushaltszwecke.
 
-7
+## 3. Abschnitt: Besondere Baubestimmungen
 
-747.201.7
+###### Art. 33 Schiffskörper
 
-Binnenschifffahrt
+Der Schiffskörper muss eine ausreichende Festigkeit besitzen, um den im Betrieb zu erwartenden Beanspruchungen standzuhalten.
 
-2 Der Eigengeräuschpegel der Schiffe darf am Steuerstand in Kopfhöhe des Schiffs-
+###### Art. 34 Notausstiege und Fluchtwege
 
-führers oder der Schiffsführerin bei normalen Betriebsbedingungen 70 dB (A) nicht
-übersteigen.
-3 Die Beleuchtung des Schiffes darf den Schiffsführer oder die Schiffsführerin nicht
+<sup>1</sup> Jedes Schiff muss über Notausstiege aus Räumen unter Deck und über Fluchtwege verfügen, damit es rasch und sicher evakuiert werden kann.
 
-behindern.
+<sup>2</sup> Notausstiege und Fluchtwege müssen jederzeit ungehindert benützt werden können.
 
-2. Abschnitt: Maschinenbauliche Anforderungen
-Art. 29
+<sup>3</sup> Sie müssen deutlich markiert sein.
 
-Maschinenanlagen, Brennstoffanlagen
+###### Art. 35 Verkehrswege
 
-1 Die Maschinen und Hilfsaggregate sowie die dazugehörenden Einrichtungen müs-
+<sup>1</sup> Treppen, Gänge und Fussböden müssen gleitsicher sein.
 
-sen sicherheitstechnisch einwandfrei ausgeführt und eingebaut sein.
-2 Haupt- und Hilfsmotoren, die mit flüssigen Brennstoffen betrieben werden, deren
+<sup>2</sup> Treppen müssen innerhalb der Schiffsaufbauten liegen und beidseitig mit durchlaufenden Handläufen versehen sein.
 
-Flammpunkt unter 55 °C liegt, sind grundsätzlich verboten. Die zuständige Behörde
-kann für kleine Schiffe mit Aussenbordmotoren im Einzelfall Ausnahmen bewilligen, wenn die Sicherheit dadurch nicht beeinträchtigt wird.
-3 Der
+<sup>3</sup> Die für Fahrgäste bestimmten freien Decks müssen mit einem festen Schanzkleid oder einer Reling von mindestens 1 m Höhe umgeben sein, die so beschaffen sind, dass Kleinkinder nicht über Bord fallen können.
 
-Schiffsantrieb (Propeller, Räder usw.) muss zuverlässig in Gang gesetzt,
-gestoppt und umgesteuert werden können.
+###### Art. 36[^42] Brandschutz
 
-4 Brennstoffbehälter sind an geeigneter und sicherer Stelle im Schiff fest einzu-
+<sup>1</sup> Die für den Innenausbau verwendeten Materialien wie Verkleidungs- und Isolierstoffe und Bodenbeläge sowie das Mobiliar in den Innenräumen müssen schwerbrennbar sein.
 
-bauen. Der Abstand der Behälterwand zur Schiffsschale muss möglichst gross sein.
-Die Behälter müssen aus Materialien bestehen, die zur dauernden Lagerung von
-Brennstoffen geeignet sind und den zu erwartenden Belastungen standhalten.
-Art. 30
+<sup>2</sup> Farben und Lacke, die auf Bauteilen des Innenausbaus appliziert werden, dürfen nicht leichtbrennbar sein. Im Brandfall dürfen kein Rauch in gefährlichem Ausmass und keine giftigen Gase entstehen.
 
-Ruder- und Steueranlagen
+<sup>3</sup> Schiffe sind mit einer Brandmeldeanlage auszurüsten, die Räume mit besonderer Brandgefährdung wirksam überwacht. Die Anlage muss für den Einsatz an Bord von Schiffen geeignet sein.
 
-1 Schiffe müssen, entsprechend ihrer Verwendung, ihrer Hauptabmessungen und
+<sup>4</sup> Die Verwendung und Lagerung von flüssigen Brennstoffen mit einem Flammpunkt unter 55 °C zu Heiz-, Beleuchtungs- oder Kochzwecken ist verboten. Von diesem Verbot sind Flüssiggasanlagen für Haushaltszwecke ausgenommen.
 
-ihrer Einsatzbedingungen, mit geeigneten und zuverlässigen Ruderanlagen ausgerüstet sein, die gute Manövriereigenschaften gewährleisten.
-2 Sofern nicht zwei voneinander unabhängige Steuereinrichtungen bestehen, muss
+## 4. Abschnitt: Ausrüstung
 
-eine von der Hauptsteuerung vollkommen unabhängige Notsteuereinrichtung vorhanden sein.
-3 Die Lage des Ruders muss im Steuerstand und auf den Nockfahrständen eindeutig
+###### Art. 37 Grundsatz
 
-erkennbar sein.
-Art. 31
+<sup>1</sup> Schiffe müssen ihrer Grösse und ihrem Verwendungszweck entsprechend eingerichtet und ausgerüstet sein.[^43]
 
-Lenzeinrichtungen
+<sup>2</sup> Die vorgeschriebene Ausrüstung muss stets in gebrauchsfähigem Zustand an geeigneter Stelle an Bord untergebracht sein.
 
-1 Schiffe müssen mit Lenzeinrichtungen ausgerüstet sein, mit denen die durch Schot-
+###### Art. 38 Ankereinrichtung
 
-te abgegrenzten Abteilungen gelenzt werden können.
-2 Lenzpumpen müssen selbstansaugend sein. Sie sind in ständiger Betriebsbereit-
+<sup>1</sup> Schiffe müssen mit einem Buganker ausgerüstet sein.
 
-schaft zu halten und müssen leicht und zuverlässig eingesetzt werden können.
-Anzahl, Aufstellung und Antrieb der Lenzpumpen richtet sich nach der Schiffsgrösse.
-3 Lenzeinrichtungen müssen so eingebaut sein, dass sie bei einer Kollision oder im
+<sup>2</sup> Schiffe, die Flüsse befahren, sind zusätzlich mit einem Heckanker auszurüsten. Auf den Heckanker kann verzichtet werden, wenn das Schiff bei Ausfall eines Hauptantriebes mit Maschinenkraft aufgedreht werden kann.
 
-Leckfall einsatzfähig bleiben.
-8
+###### Art. 39[^44] Anlagen zur Brandbekämpfung
 
-Schiffbauverordnung
+<sup>1</sup> Schiffe müssen über ständig betriebsbereite Feuerlöschanlagen verfügen, mit denen jede Art von Brand wirksam bekämpft werden kann.
 
-Art. 32
+<sup>2</sup> Die Mindestausrüstung zur Brandbekämpfung besteht aus Handfeuerlöschgeräten sowie aus Feuerlöschpumpen, -schläuchen und -leitungen.
 
-747.201.7
+<sup>3</sup> Maschinen- und Elektroräume sind mit fest installierten Feuerlöschanlagen auszurüsten.
 
-Andere Anlagen
+<sup>4</sup> Bei Schiffen, welche mit besonderen Energieträgern betrieben werden, entscheidet die zuständige Behörde über den Einbau fest installierter Feuerlöschanlagen. Sie berücksichtigt dabei die Brand- oder Explosionsgefahr des betreffenden Energieträgers und die Einrichtungen in den betreffenden Räumen.
 
-Das Departement erlässt Bestimmungen über den Einbau, die Verwendung und die
-Sicherheit von weiteren, für den Schiffsbetrieb notwendigen Anlagen, wie Dampfkessel, Druckluftanlagen, elektrische Anlagen und dergleichen.
+<sup>5</sup> Die Feuerlöschanlagen müssen leicht zugänglich aufgestellt und durch Hinweisschilder deutlich markiert sein.
 
-3. Abschnitt: Besondere Baubestimmungen
-Art. 33
+###### Art. 40 Rettungsmaterial
 
-Schiffskörper
+<sup>1</sup> Jedes Fahrgastschiff ist mit einer ausreichenden Anzahl von Rettungsmitteln für die Besatzung und die Fahrgäste auszurüsten.
 
-Der Schiffskörper muss eine ausreichende Festigkeit besitzen, um den im Betrieb zu
-erwartenden Beanspruchungen standzuhalten.
-Art. 34
+<sup>2</sup> Rettungsgeräte müssen an Bord so verwahrt werden, dass sie bei Bedarf leicht und sicher erreicht werden können und ihre Verteilung ohne Verzögerung möglich ist. Rettungsgeräte und allfällige Hilfsmittel müssen regelmässig gewartet werden.
 
-Notausstiege und Fluchtwege
+<sup>3</sup> Der Minimalbestand an Einzelrettungsmitteln auf Schiffen beträgt 100 Prozent der im Schiffsausweis eingetragenen höchstzulässigen Fahrgastzahl.[^45]
 
-1 Jedes Schiff muss über Notausstiege aus Räumen unter Deck und über Fluchtwege
+<sup>4</sup> Das UVEK erlässt Vorschriften über die Art der zugelassenen Rettungsmittel sowie die Zusammensetzung des Gesamtbestandes.[^46]
 
-verfügen, damit es rasch und sicher evakuiert werden kann.
-2 Notausstiege und Fluchtwege müssen jederzeit ungehindert benützt werden kön-
+# 5. Kapitel: Bau und Ausrüstung von Infrastrukturanlagen[^47]
 
-nen.
-3 Sie müssen deutlich markiert sein.
+###### Art. 41[^48] Grundsatz
 
-Art. 35
+Die Infrastrukturanlagen müssen so beschaffen sein, dass bei ihrer bestimmungsgemässen Verwendung und bei Beachtung der gebotenen Sorgfalt Leben und Gesundheit von Personen nicht gefährdet werden.
 
-Verkehrswege
+###### Art. 42 Landungsanlagen
 
-1 Treppen, Gänge und Fussböden müssen gleitsicher sein.
-2 Treppen müssen innerhalb der Schiffsaufbauten liegen und beidseitig mit durch-
+<sup>1</sup> Landungsanlagen sind so zu erstellen, dass Personen nicht unbeabsichtigt ins Wasser fallen können.
 
-laufenden Handläufen versehen sein.
-3 Die für Fahrgäste bestimmten freien Decks müssen mit einem festen Schanzkleid
+<sup>2</sup> Die Landungsanlagen sind mit Rettungsmaterial und in der Regel mit einer Beleuchtung auszurüsten.
 
-oder einer Reling von mindestens 1 m Höhe umgeben sein, die so beschaffen sind,
-dass Kleinkinder nicht über Bord fallen können.
-Art. 36
+<sup>3</sup> An grösseren Stationen sollen die Fahrgäste nach Möglichkeit über einen geschützten Warteraum verfügen.
 
-Brandschutz
+# 6. Kapitel: Betrieb
 
-1 Die für den Innenausbau verwendeten Materialien wie Verkleidungs- und Isolier-
+###### Art. 43[^49] Personal
 
-stoffe oder Bodenbeläge müssen schwerbrennbar sein. Farben und Lacke dürfen
-nicht leicht brennbar sein. Im Brandfall dürfen keine giftigen Gase oder Rauch in
-gefährlichem Ausmass entstehen.
-2 Die Verwendung und Lagerung von flüssigen Brennstoffen mit einem Flammpunkt
+<sup>1</sup> Der Betrieb eines Schiffes, einschliesslich der Vorbereitung der Einrichtungen und Anlagen für dessen Betrieb und einschliesslich der erforderlichen Arbeiten an diesen Einrichtungen und Anlagen nach Abschluss der Fahrten, darf nur ausgebildetem und geprüftem Personal übertragen werden.
 
-unter 55° C zu Heiz-, Beleuchtungs- oder Kochzwecken ist verboten.
+<sup>2</sup> Das UVEK regelt die Ausbildung, die Prüfung und die Voraussetzungen für den Einsatz des Schiffspersonals in Schifffahrtsunternehmen.
 
-4. Abschnitt: Ausrüstung
-Art. 37
+<sup>3</sup>
 
-Grundsatz
+Es legt Anforderungen an das Personal fest, das:
 
-1 Schiffe müssen ihrer Grösse und ihrem Verwendungszweck entsprechend ausge-
+- a. Einrichtungen und Anlagen auf mit besonderen Energieträgern betriebenen Schiffen bedient; oder
+- b. Infrastrukturanlagen zur Lagerung besonderer Energieträger und zur Betankung von Schiffen mit solchen Energieträgern bedient.
 
-rüstet sein.
-9
+<sup>4</sup> Das Schiffspersonal muss mit der Einrichtung und Ausrüstung an Bord der Schiffe vertraut sein und diese bedienen können. Die Schifffahrtsunternehmen sorgen für die Aus- und Weiterbildung sowie für die Einhaltung der in den Ausführungsbestimmungen vorgeschriebenen periodischen Prüfungen des Schiffspersonals und führen darüber geeignete Aufzeichnungen.
 
-747.201.7
+###### Art. 44 Besatzung
 
-Binnenschifffahrt
+<sup>1</sup> Die Besatzung auf Schiffen in Fahrt muss so zusammengesetzt und ausgebildet sein, dass die Sicherheit der an Bord befindlichen Personen gewährleistet ist.
 
-2 Die
+<sup>2</sup> Auf stillliegenden Schiffen, auf denen sich Fahrgäste aufhalten, kann die Besatzung angemessen reduziert werden.
 
-vorgeschriebene Ausrüstung muss stets in gebrauchsfähigem Zustand an
-geeigneter Stelle an Bord untergebracht sein.
-Art. 38
+<sup>3</sup> Das UVEK bestimmt den Minimalbestand der Besatzung auf Schiffen.
 
-Ankereinrichtung
+<sup>4</sup> Für die Besatzung der eidgenössisch konzessionierten Schifffahrtsunternehmen gelten Artikel 15, die Kapitel 4, 5 und 7 und Artikel 41 Absatz 1 Buchstabe a der Verordnung vom 4. November 2009[^50] über die sicherheitsrelevanten Tätigkeiten im Eisenbahnbereich sinngemäss.[^51]
 
-1 Schiffe müssen mit einem Buganker ausgerüstet sein.
-2 Schiffe, die Flüsse befahren, sind zusätzlich mit einem Heckanker auszurüsten.
+<sup>5</sup> Die von den eidgenössisch konzessionierten Schifffahrtsunternehmen bezeichneten Personen für die Kontrolle der Dienstfähigkeit müssen eine leitende Stellung im Schifffahrtsbereich mit entsprechender Fachqualifikation haben.[^52]
 
-Auf den Heckanker kann verzichtet werden, wenn das Schiff bei Ausfall eines
-Hauptantriebes mit Maschinenkraft aufgedreht werden kann.
-Art. 39
+###### Art. 45 Schiffsführer oder Schiffsführerin
 
-Einrichtungen zur Brandbekämpfung
+<sup>1</sup> Der Schiffsführer oder die Schiffsführerin übt die Befehlsgewalt an Bord aus und sorgt für Ruhe und Ordnung.
 
-1 Schiffe müssen über ständig betriebsbereite Feuerlöscheinrichtungen verfügen, mit
+<sup>2</sup> Die zuständige Behörde stellt aufgrund einer theoretischen und praktischen Prüfung den Führerausweis aus. Dieser kann mit Auflagen verbunden sein.
 
-denen jede Art von Brand wirksam bekämpft werden kann.
-2 Die Mindestausrüstung zur Brandbekämpfung besteht aus Handfeuerlöschgeräten
+<sup>3</sup> Die eidgenössisch konzessionierten Schifffahrtsunternehmen erstatten dem BAV unverzüglich Meldung bei Mutationen des Schiffsführerbestandes.[^53]
 
-sowie aus Feuerlöschpumpen und -leitungen.
-3 Die Feuerlöscheinrichtungen müssen leicht zugänglich aufgestellt und durch Hin-
+###### Art. 45a[^54] Technische Leitung für Schiffe mit besonderen Energieträgern
 
-weisschilder deutlich markiert sein.
-Art. 40
+<sup>1</sup> Schifffahrtsunternehmen, die für den Antrieb von Schiffen oder den Betrieb von Hilfsaggregaten besondere Energieträger verwenden, ernennen einen technischen Leiter oder eine technische Leiterin sowie mindestens einen Stellvertreter oder eine Stellvertreterin.
 
-Rettungsmaterial
+<sup>2</sup> Der technische Leiter oder die technische Leiterin und der Stellvertreter oder die Stellvertreterin müssen nicht im Schifffahrtsunternehmen angestellt sein.
 
-1 Jedes Fahrgastschiff ist mit einer ausreichenden Anzahl von Rettungsmitteln für
+<sup>3</sup> Schifffahrtsunternehmen übertragen dem technischen Leiter oder der technischen Leiterin die Verantwortung für die sicherheitsrelevanten Aspekte des Betriebs und der Instandhaltung der Schiffe und räumen ihm oder ihr sowie dem Stellvertreter oder der Stellvertreterin die entsprechenden Kompetenzen ausdrücklich ein.
 
-die Besatzung und die Fahrgäste auszurüsten.
-2 Rettungsgeräte müssen an Bord so verwahrt werden, dass sie bei Bedarf leicht und
+<sup>4</sup> Bei Störungen und Unfällen trifft der technische Leiter oder die technische Leiterin oder der Stellvertreter oder die Stellvertreterin die nötigen Anordnungen.
 
-sicher erreicht werden können und ihre Verteilung ohne Verzögerung möglich ist.
-Rettungsgeräte und allfällige Hilfsmittel müssen regelmässig gewartet werden.
-3 Der Minimalbestand an Einzelrettungsmitteln auf Schiffen beträgt 100 Prozent der
+<sup>5</sup> Die technischen Leiter und Leiterinnen sowie ihre Stellvertreter und Stellvertreterinnen müssen über eine geeignete Ausbildung verfügen und die zur Bedienung und zur Instandhaltung der Bauten, Anlagen und Schiffe nötigen Kenntnisse und Erfahrung haben.
 
-im Schiffsausweis eingetragenen höchstzulässigen Fahrgastzahl.20
-4 Das Departement erlässt Vorschriften über die Art der zugelassenen Rettungsmittel
+<sup>6</sup> Das UVEK kann Vorschriften über die erforderliche Ausbildung der technischen Leiter und Leiterinnen sowie der Stellvertreter und Stellvertreterinnen erlassen.
 
-sowie die Zusammensetzung des Gesamtbestandes.21
+###### Art. 46[^55] Notfallkonzept und Rettungs- und Sicherheitsdienst
 
-5. Kapitel: Bau und Ausrüstung von Anlagen für die Schifffahrt
-Art. 41
+<sup>1</sup> Das Schifffahrtsunternehmen muss über ein Notfallkonzept verfügen, das sicherstellt, dass die Personen an Bord bei einem Ereignis auf einem Schiff rechtzeitig in Sicherheit gebracht werden können. Sind zur Umsetzung des Notfallkonzeptes Ereignisdienste erforderlich, so muss das Notfallkonzept mit diesen vereinbart werden.
 
-Grundsatz
+<sup>2</sup> Soweit es mit der Sicherheit des eigenen Schiffes vereinbar ist, hat der Schiffsführer oder die Schiffsführerin unverzüglich Hilfe zu leisten, wenn er oder sie Notsignale oder die Notlage eines anderen Schiffes oder einer Person wahrnimmt.
 
-Die Anlagen müssen so beschaffen sein, dass bei ihrer bestimmungsgemässen Verwendung und bei Beachtung der gebotenen Sorgfalt Leben und Gesundheit von Personen nicht gefährdet werden.
+<sup>3</sup> Das Schifffahrtsunternehmen muss das Schiffspersonal im Rettungs- und Sicherheitsdienst ausbilden, regelmässig Übungen durchführen und über den Zeitpunkt, die beteiligten Personen sowie die Art und Dauer der Übung Aufzeichnungen führen.
 
-20
-21
+<sup>4</sup> Das UVEK regelt den Rettungs- und Sicherheitsdienst.
 
-10
+###### Art. 47 Signal‑, Fernmelde- und Navigationsanlagen
 
-Fassung gemäss Ziff. I der V vom 9. März 2007 (AS 2007 911).
-Fassung gemäss Ziff. I der V vom 9. März 2007 (AS 2007 911).
+<sup>1</sup> Wenn es die Verkehrssicherheit oder die Sicherheit an Bord erfordert, sind für die Verbindung zwischen Schiff und Land oder zwischen Schiffen Signal‑, Fernmelde- oder Navigationsanlagen einzurichten.
 
-Schiffbauverordnung
+<sup>2</sup> Die Anlagen unterliegen der Plangenehmigung (Art. 16).
 
-Art. 42
+###### Art. 48 Schwierige nautische Verhältnisse
 
-747.201.7
+<sup>1</sup> Bei schwierigen nautischen Verhältnissen ist der Verkehr einzuschränken oder einzustellen.
 
-Landungsanlagen
+<sup>2</sup> Die öffentlichen Schifffahrtsunternehmen stellen für die Begegnung ihrer Kursschiffe bei unsichtigem Wetter Regeln auf. Bei Meinungsverschiedenheiten entscheidet das BAV endgültig.
 
-1 Landungsanlagen sind so zu erstellen, dass Personen nicht unbeabsichtigt ins Was-
+# 7. Kapitel: Instandhaltung
 
-ser fallen können.
-2 Die
+###### Art. 49[^56] Grundsatz
 
-Landungsanlagen sind mit Rettungsmaterial und in der Regel mit einer
-Beleuchtung auszurüsten.
+Die Schifffahrtsunternehmen müssen ihre Schiffe, deren Einrichtungen und Ausrüstung sowie ihre Infrastrukturanlagen so instand halten und erneuern, dass die Sicherheit jederzeit gewährleistet ist.
 
-3 An grösseren Stationen sollen die Fahrgäste nach Möglichkeit über einen geschütz-
+###### Art. 49a[^57] Beizug Dritter
 
-ten Warteraum verfügen.
+<sup>1</sup> Verfügt das Schifffahrtsunternehmen nicht über das erforderliche Fachwissen oder die notwendigen Einrichtungen und Geräte, um bestimmte Instandhaltungsarbeiten durchzuführen, so hat es für die Instandhaltung ihrer Schiffe und Infrastrukturanlagen ausgewiesen fachkundige Dritte beizuziehen.
 
-6. Kapitel: Betrieb
-Art. 43
+<sup>2</sup> Verantwortlich für die Instandhaltung ist das Schifffahrtsunternehmen. Insbesondere muss es über den Stand der Instandhaltungsarbeiten informiert sein.
 
-Personal
+<sup>3</sup> Genügt die betriebseigene Planung, Durchführung oder Überwachung der Instandhaltung nicht, so kann die zuständige Behörde den Beizug Dritter anordnen.
 
-1 Der Betrieb von Schiffen darf nur ausgebildetem und geprüftem Personal übertra-
+###### Art. 50[^58] Kontrollen, Prüfungen, Instandhaltung und Schiffsbuch
 
-gen werden.
-2 Das Departement regelt die Ausbildung, die Prüfung und die Voraussetzungen für
+<sup>1</sup> Die Schifffahrtsunternehmen sorgen für die termin- und fachgerechte Durchführung der vorgeschriebenen Kontrollen und Prüfungen.
 
-den Einsatz des Schiffspersonals in öffentlichen Schifffahrtsunternehmen.
-Art. 44
+<sup>2</sup>
 
-Besatzung
+Für jedes Schiff eines Schifffahrtsunternehmens ist ein Schiffsbuch zu führen, in dem Folgendes festzuhalten ist:
 
-1 Die Besatzung auf Schiffen in Fahrt muss so zusammengesetzt und ausgebildet
+- a. die Ergebnisse der vorgeschriebenen Kontrollen und Prüfungen;
+- b. die Instandhaltungs- und Erneuerungsarbeiten;
+- c. die technischen Betriebsstörungen und die im Anschluss daran getroffenen Massnahmen.
 
-sein, dass die Sicherheit der an Bord befindlichen Personen gewährleistet ist.
-2 Auf stillliegenden Schiffen, auf denen sich Fahrgäste aufhalten, kann die Besat-
+<sup>3</sup> Das UVEK legt die Mindestanforderungen an die Fristen, die Art und den Umfang der periodischen Kontrollen und Prüfungen der Schiffe, von deren Einrichtungen und Ausrüstung sowie der Infrastrukturanlagen fest.
 
-zung angemessen reduziert werden.
-3 Das Departement bestimmt den Minimalbestand der Besatzung auf Schiffen.
-4 Für
+###### Art. 51[^59] Massnahmen bei ungenügender Sicherheit
 
-die Besatzung der eidgenössisch konzessionierten Schifffahrtsunternehmen
-gelten die Artikel 14 und 15, die Kapitel 4, 5 und 7 und Artikel 41 Absatz 1 Buchstabe a der Verordnung vom 4. November 200922 über die sicherheitsrelevanten
-Tätigkeiten im Eisenbahnbereich sinngemäss.23
+<sup>1</sup> Die Schifffahrtunternehmen müssen Schiffe, die den Sicherheitsanforderungen nicht mehr genügen, aus dem Verkehr ziehen.
 
-5 Die von den Schifffahrtsunternehmen bezeichneten Personen für die Kontrolle der
+<sup>2</sup> Sie dürfen Landungsanlagen, die den Sicherheitsanforderungen nicht mehr genügen, nicht weiter bedienen.
 
-Dienstfähigkeit müssen eine leitende Stellung im Schifffahrtsbereich mit entsprechenden Fachqualifikationen haben.24
-Art. 45
+# 8. Kapitel:[^60] Ergänzendes Recht und Strafbestimmungen
 
-Schiffsführer oder Schiffsführerin
+###### Art. 52 Transportvertrag
 
-1 Der Schiffsführer oder die Schiffsführerin übt die Befehlsgewalt an Bord aus und
+Für den Transportvertrag gelten die Vorschriften des Transportgesetzes vom 4. Oktober 1985[^61] sowie der Transportverordnung vom 5. November 1986[^62].
 
-sorgt für Ruhe und Ordnung.
-2 Die zuständige Behörde stellt aufgrund einer theoretischen und praktischen Prü-
+###### Art. 53[^63]
 
-fung den Führerausweis aus. Dieser kann mit Auflagen verbunden sein.
-22
-23
-24
+###### Art. 54 Strafbestimmungen
 
-SR 742.141.2
-Eingefügt durch Ziff. I 8 der V vom 4. Nov. 2009 (erste Phase der Bahnreform 2),
-in Kraft seit 1. Jan. 2010 (AS 2009 5959).
-Eingefügt durch Ziff. I 8 der V vom 4. Nov. 2009 (erste Phase der Bahnreform 2),
-in Kraft seit 1. Jan. 2010 (AS 2009 5959).
+Widerhandlungen gegen die Vorschriften dieser Verordnung und die gestützt darauf erlassenen Ausführungsbestimmungen und Verfügungen werden nach Artikel 48 des Bundesgesetzes vom 3. Oktober 1975 über die Binnenschifffahrt bestraft.
 
-11
+# 9. Kapitel: Schlussbestimmungen
 
-747.201.7
+###### Art. 55 Ausführungsbestimmungen
 
-Binnenschifffahrt
+Das UVEK erlässt die Ausführungsbestimmungen.
 
-3 Die eidgenössisch konzessionierten Schifffahrtsunternehmen erstatten dem Bun-
+###### Art. 56 Änderung bisherigen Rechts
 
-desamt unverzüglich Meldung bei Mutationen des Schiffsführerbestandes.25
-Art. 46
+…[^64]
 
-Rettungs- und Sicherheitsdienst
+###### Art. 57 Übergangsbestimmungen
 
-1 Soweit es mit der Sicherheit des eigenen Schiffes vereinbar ist, haben Schiffsführer
+<sup>1</sup> Schiffs- und Führerausweise, die vor dem Inkrafttreten dieser Verordnung ausgestellt wurden, behalten ihre Gültigkeit.
 
-und Schiffsführerinnen unverzüglich Hilfe zu leisten, wenn sie Notsignale oder die
-Notlage eines anderen Schiffes oder einer Person wahrnehmen.
-2 Die Schifffahrtsunternehmen müssen ihr Schiffspersonal im Rettungs- und Sicher-
+<sup>2</sup> Die Vorschriften über Bau und Ausrüstung von Schiffen finden auf Schiffe, die beim Inkrafttreten dieser Verordnung bereits in Betrieb sind, grundsätzlich keine Anwendung. Das UVEK legt in den Ausführungsbestimmungen die Ausnahmen fest; die Übergangsfrist für die Anpassung an die neuen Vorschriften beträgt vier Jahre.
 
-heitsdienst ausbilden, regelmässige Übungen durchführen und darüber Aufzeichnungen führen.
-3 Das Departement regelt den Rettungs- und Sicherheitsdienst.
+<sup>3</sup> Für Schiffe, die beim Inkrafttreten dieser Verordnung auf Kiel gelegt sind, gilt das bisherige Recht.
 
-Art. 47
+<sup>4</sup> Bei Umbauten von Schiffen müssen ausschliesslich die vom Umbau direkt betroffenen Bereiche den neuen Vorschriften angepasst werden. Wird ein Schiff umgebaut, damit es künftig mit besonderen Energieträgern betrieben werden kann, so entscheidet die zuständige Behörde unter Berücksichtigung der möglichen Gefahren des betreffenden Energieträgers über die Bereiche, welche den Vorschriften anzupassen sind.[^65]
 
-Signal-, Fernmelde- und Navigationsanlagen
+<sup>5</sup> Soll die Kapazität eines Schiffes erhöht werden, so legt die zuständige Behörde fest, welchen Anforderungen es genügen muss. Für die zur Bewilligung der Kapazitätserhöhung erforderlichen Prüfungen und Nachweise gelten die neuen Vorschriften.
 
-1 Wenn es die Verkehrssicherheit oder die Sicherheit an Bord erfordert, sind für die
+<sup>6</sup> Die Vorschriften über Bau und Ausrüstung von Anlagen finden auf Infrastrukturanlagen, die beim Inkrafttreten dieser Verordnung bereits in Betrieb sind, grundsätzlich keine Anwendung. Die Anpassung an die neuen Vorschriften ist bei Erweiterungen, Umbauten oder bedeutenden Reparaturen vorzunehmen.[^66]
 
-Verbindung zwischen Schiff und Land oder zwischen Schiffen Signal-, Fernmeldeoder Navigationsanlagen einzurichten.
-2 Die Anlagen unterliegen der Plangenehmigung (Art. 16).
+###### Art. 57a[^67] Übergangsbestimmungen zur Änderung vom 11. Dezember 2015
 
-Art. 48
+<sup>1</sup> Dampfkessel- und Druckluftanlagen, die nach bisherigem Recht auf Fahrgastschiffen zugelassen waren, nach Inkrafttreten der Änderung vom 11. Dezember 2015 die Anforderungen nach Artikel 17*b* jedoch noch nicht erfüllen, dürfen so lange weiter betrieben werden, wie die vorgeschriebenen periodischen Kontrollen keine Beanstandungen ergeben und die Betriebssicherheit gewährleistet ist.
 
-Schwierige nautische Verhältnisse
+<sup>2</sup> Schifffahrtsunternehmen ohne eidgenössische Konzession oder Bewilligung haben die Betriebsvorschriften nach Artikel 14 bis zum 1. Februar 2019 zu erlassen.
 
-1 Bei schwierigen nautischen Verhältnissen ist der Verkehr einzuschränken oder
+<sup>3</sup> Für Schiffe, welche zum Zeitpunkt des Inkrafttretens der Änderungen vom 11. Dezember 2015 bereits in Betrieb sind, muss kein Sicherheitsbericht nach Artikel 17 eingereicht werden. Bei Umbauten solcher Schiffe entscheidet die zuständige Behörde über die Notwendigkeit der Vorlage eines Sicherheitsberichtes sowie über dessen Umfang.
 
-einzustellen.
-2 Die öffentlichen Schifffahrtsunternehmen stellen für die Begegnung ihrer Kurs-
+<sup>4</sup> Für Mobiliar in Innenräumen von Schiffen, das zum Zeitpunkt des Inkrafttretens der Änderungen vom 11. Dezember 2015 verwendet wird, müssen die Anforderungen nach Artikel 36 Absatz 1 bis zum 1. Februar 2036 erfüllt sein. Das UVEK kann in den Ausführungsbestimmungen Erleichterungen für bestimmte Schiffsklassen vorsehen.
 
-schiffe bei unsichtigem Wetter Regeln auf. Bei Meinungsverschiedenheiten entscheidet das Bundesamt endgültig.
+<sup>5</sup> Bei Umbauten von Maschinen- und Elektroräumen auf Schiffen, die mit herkömmlichen Energieträgern betrieben werden, prüft und entscheidet die zuständige Behörde im Einzelfall, ob der Einbau fest installierter Feuerlöschanlagen nach Artikel 39 Absatz 3 technisch möglich und wirtschaftlich vertretbar ist.
 
-7. Kapitel: Instandhaltung
-Art. 49
+<sup>6</sup> Das Notfallkonzept nach Artikel 46 Absatz 1 muss bis zum 1. Februar 2019 vorliegen.
 
-Grundsatz
+<sup>7</sup> Schifffahrtsunternehmen ohne eidgenössische Konzession oder Bewilligung haben das Schiffsbuch nach Artikel 50 Absatz 2 bis zum 1. Februar 2019 zu erstellen.
 
-Die Schifffahrtsunternehmen müssen ihre Schiffe und Anlagen so instand halten und
-erneuern, dass die Betriebssicherheit jederzeit gewährleistet ist.
-Art. 50
-
-Kontrollen, Prüfungen und Schiffsbuch
-
-1 Die öffentlichen Schifffahrtsunternehmen sorgen für die termin- und fachgerechte
-
-Durchführung der vorgeschriebenen Kontrollen und Prüfungen.
-
-25
-
-12
-
-Eingefügt durch Ziff. I 8 der V vom 4. Nov. 2009 (erste Phase der Bahnreform 2),
-in Kraft seit 1. Jan. 2010 (AS 2009 5959).
-
-Schiffbauverordnung
-
-747.201.7
-
-2 Für jedes Schiff eines öffentlichen Schifffahrtsunternehmens ist ein Schiffsbuch zu
-
-führen, in dem die Ergebnisse der vorgeschriebenen Kontrollen und Prüfungen
-sowie die Instandhaltungsarbeiten und Renovationen einzutragen sind. Einzutragen
-sind ebenfalls technische Betriebsstörungen und die im Anschluss daran getroffenen
-Massnahmen.
-Art. 51
-
-Massnahmen bei Mängeln
-
-1 Die öffentlichen Schifffahrtunternehmen müssen Schiffe, die den Sicherheitsanfor-
-
-derungen nicht mehr genügen, aus dem Verkehr ziehen. Das Bundesamt kann den
-Betrieb solcher Schiffe beschränken oder verbieten und den Schiffsausweis einziehen.
-2 Die öffentlichen Schifffahrtsunternehmen dürfen Landungsanlagen, die keine aus-
-
-reichende Sicherheit mehr bieten, nicht weiter bedienen. Das Bundesamt kann solche Anlagen sperren.
-
-8. Kapitel:26 Ergänzendes Recht und Strafbestimmungen
-Art. 52
-
-Transportvertrag
-
-Für den Transportvertrag gelten die Vorschriften des Transportgesetzes vom
-4. Oktober 198527 sowie der Transportverordnung vom 5. November 198628.
-Art. 5329
-Art. 54
-
-Strafbestimmungen
-
-Widerhandlungen gegen die Vorschriften dieser Verordnung und die gestützt darauf
-erlassenen Ausführungsbestimmungen und Verfügungen werden nach Artikel 48 des
-Bundesgesetzes vom 3. Oktober 1975 über die Binnenschifffahrt bestraft.
-
-26
-
-27
-
-28
-29
-
-Fassung gemäss Ziff. II 73 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, in Kraft seit 1. Jan. 2007
-(AS 2006 4705).
-[AS 1986 1974, 1994 2290 Ziff. V, 1995 3517 Ziff. I 10 4093 Anhang Ziff. 13,
-1998 2856. AS 2009 5597 Ziff. III]. Siehe heute: das Personenbeförderungsgesetz vom
-20. März 2009 (SR 745.1).
-[AS 1986 1991, 1994 1848, 1996 3035, 1999 719, 2004 2697. AS 2009 6025 Art. 6].
-Siehe heute: die V vom 4. Nov. 2009 über die Personenbeförderung (SR 745.11).
-Aufgehoben durch Ziff. II 73 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, mit Wirkung seit
-1. Jan. 2007 (AS 2006 4705).
-
-13
-
-747.201.7
-
-Binnenschifffahrt
-
-9. Kapitel: Schlussbestimmungen
-Art. 55
-
-Ausführungsbestimmungen
-
-Das Departement erlässt die Ausführungsbestimmungen.
-Art. 56
-
-Änderung bisherigen Rechts
-
-1. Die Verordnung vom 9. August 197230 über die konzessions- und
-bewilligungspflichtige Schifffahrt wird wie folgt geändert:
-Art. 1 Abs. 1
-…
-Art. 29–47 und 56 Abs. 2
-Aufgehoben
-2. Die Verordnung vom 8. November 197831 über die Schifffahrt
-auf schweizerischen Gewässern wird wie folgt geändert:
-Art. 42a
-…
-Anhang 7, Muster 3 erhält die Fassung gemäss Beilage
-…
-Art. 57
-
-Übergangsbestimmungen
-
-1 Schiffs- und Führerausweise, die vor dem Inkrafttreten dieser Verordnung ausge-
-
-stellt wurden, behalten ihre Gültigkeit.
-2 Die Vorschriften über Bau und Ausrüstung von Schiffen finden auf Schiffe, die
-
-beim Inkrafttreten dieser Verordnung bereits in Betrieb sind, grundsätzlich keine
-Anwendung. Das Departement legt in den Ausführungsbestimmungen die Ausnahmen fest; die Übergangsfrist für die Anpassung an die neuen Vorschriften beträgt
-vier Jahre.
-3 Für Schiffe, die beim Inkrafttreten dieser Verordnung auf Kiel gelegt sind, gilt das
-bisherige Recht.
-4 Bei Umbauten von Schiffen müssen ausschliesslich die vom Umbau direkt betrof-
-
-fenen Bereiche den neuen Vorschriften angepasst werden.
-5 Soll die Kapazität eines Schiffes erhöht werden, so legt die zuständige Behörde
-
-fest, welchen Anforderungen es genügen muss. Für die zur Bewilligung der Kapazitätserhöhung erforderlichen Prüfungen und Nachweise gelten die neuen Vorschriften.
-30
-31
-
-14
-
-[AS 1972 1691, 1974 1976, 1987 1052 Art. 52 Bst. d, 1988 1223 Art. 42 Abs. 2,
-1996 146 Ziff. I 8. AS 1999 721 Art. 52 Abs. 1 Bst. b]
-SR 747.201.1. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
-
-Schiffbauverordnung
-
-747.201.7
-
-6 Die Vorschriften über Bau und Ausrüstung von Anlagen für die Schifffahrt finden
-
-auf Anlagen, die beim Inkrafttreten dieser Verordnung bereits in Betrieb sind,
-grundsätzlich keine Anwendung. Die Anpassung an die neuen Vorschriften ist bei
-Erweiterungen, Umbauten oder bedeutenden Reparaturen vorzunehmen.
-Art. 58
-
-Inkrafttreten
+###### Art. 58 Inkrafttreten
 
 Diese Verordnung tritt am 1. Mai 1994 in Kraft.
 
-15
-
-747.201.7
-
-16
-
-Binnenschifffahrt
+[^1]: SR 747.201
+[^2]: SR 742.101
+[^3]: Fassung gemäss Ziff. I der V vom 11. Dez. 2015, in Kraft seit 1. Febr. 2016 (AS 2016 159).
+[^4]: SR 747.201.1
+[^5]: Fassung gemäss Ziff. I der V vom 11. Dez. 2015, in Kraft seit 1. Febr. 2016 (AS 2016 159).
+[^6]: Fassung gemäss Ziff. I der V vom 11. Dez. 2015, in Kraft seit 1. Febr. 2016 (AS 2016 159).
+[^7]: Ausdruck gemäss Ziff. I der V vom 11. Dez. 2015, in Kraft seit 1. Febr. 2016 (AS 2016 159). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+[^8]: [AS 1987 1052, 1992 573 Art. 25 Abs. 3, 1993 1375 Art. 7 2599, 1996 146 Ziff. I 3 470 Art. 55 Abs. 3. AS 1999 754 Anhang Ziff. 1]. Siehe heute die Gebührenverordnung BAV vom 25. Nov. 1998 (SR 742.102).
+[^9]: Fassung gemäss Ziff. I der V vom 11. Dez. 2015, in Kraft seit 1. Febr. 2016 (AS 2016 159).
+[^10]: Eingefügt durch Ziff. I der V vom 11. Dez. 2015, in Kraft seit 1. Febr. 2016 (AS 2016 159).
+[^11]: Fassung gemäss Ziff. I der V vom 11. Dez. 2015, in Kraft seit 1. Febr. 2016 (AS 2016 159).
+[^12]: Fassung gemäss Ziff. I der V vom 11. Dez. 2015, in Kraft seit 1. Febr. 2016 (AS 2016 159).
+[^13]: SR 734.27
+[^14]: SR 832.312.12
+[^15]: [AS 1993 3333, 1997 558, 1999 754 Anhang Ziff. 7, 2006 4705 Ziff. II 71, 2007 2313, 2008 301. AS 2015 4401 Art. 20]. Siehe heute: die V vom 14. Okt. 2015 über die Anforderungen an Schiffsmotoren auf schweizerischen Gewässern (SR 747.201.3).
+[^16]: SR 747.201.1
+[^17]: Fassung gemäss Ziff. I der V vom 11. Dez. 2015, in Kraft seit 1. Febr. 2016 (AS 2016 159).
+[^18]: Fassung gemäss Ziff. I der V vom 11. Dez. 2015, in Kraft seit 1. Febr. 2016 (AS 2016 159).
+[^19]: Fassung gemäss Ziff. I der V vom 11. Dez. 2015, in Kraft seit 1. Febr. 2016 (AS 2016 159).
+[^20]: Fassung gemäss Ziff. I der V vom 11. Dez. 2015, in Kraft seit 1. Febr. 2016 (AS 2016 159).
+[^21]: Fassung gemäss Ziff. I der V vom 11. Dez. 2015, in Kraft seit 1. Febr. 2016 (AS 2016 159).
+[^22]: Fassung gemäss Ziff. I der V vom 11. Dez. 2015, in Kraft seit 1. Febr. 2016 (AS 2016 159).
+[^23]: Fassung gemäss Ziff. I der V vom 11. Dez. 2015, in Kraft seit 1. Febr. 2016 (AS 2016 159).
+[^24]: SR 742.161
+[^25]: Fassung gemäss Ziff. I der V vom 11. Dez. 2015, in Kraft seit 1. Febr. 2016 (AS 2016 159).
+[^26]: SR 742.101
+[^27]: SR 742.142.1
+[^28]: Richtlinie 97/23/EG des Europäischen Parlamentes und des Rates vom 29. Mai 1997 zur Angleichung der Rechtsvorschriften der Mitgliedstaaten über Druckgeräte, ABl. L 181 vom 9.7.1997, S. 1; zuletzt geändert durch Verordnung (EG) Nr. 1882/2003, ABl. L 284 vom 31.10.2003, S. 1.
+[^29]: Fassung gemäss Ziff. I der V vom 11. Dez. 2015, in Kraft seit 1. Febr. 2016 (AS 2016 159).
+[^30]: Eingefügt durch Ziff. I der V vom 11. Dez. 2015, in Kraft seit 1. Febr. 2016 (AS 2016 159).
+[^31]: SR 747.201.1
+[^32]: Aufgehoben durch Ziff. I der V vom 11. Dez. 2015, mit Wirkung seit 1. Febr. 2016 (AS 2016 159).
+[^33]: Fassung gemäss Ziff. I der V vom 11. Dez. 2015, in Kraft seit 1. Febr. 2016 (AS 2016 159).
+[^34]: SR 742.101
+[^35]: Fassung gemäss Ziff. I der V vom 11. Dez. 2015, in Kraft seit 1. Febr. 2016 (AS 2016 159).
+[^36]: Ausdruck gemäss Ziff. I der V vom 11. Dez. 2015, in Kraft seit 1. Febr. 2016 (AS 2016 159). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+[^37]: Fassung gemäss Ziff. I der V vom 11. Dez. 2015, in Kraft seit 1. Febr. 2016 (AS 2016 159).
+[^38]: Eingefügt durch Ziff. I der V vom 11. Dez. 2015, in Kraft seit 1. Febr. 2016 (AS 2016 159).
+[^39]: Fassung gemäss Ziff. I der V vom 11. Dez. 2015, in Kraft seit 1. Febr. 2016 (AS 2016 159).
+[^40]: Fassung gemäss Ziff. I der V vom 11. Dez. 2015, in Kraft seit 1. Febr. 2016 (AS 2016 159).
+[^41]: Fassung gemäss Ziff. I der V vom 11. Dez. 2015, in Kraft seit 1. Febr. 2016 (AS 2016 159).
+[^42]: Fassung gemäss Ziff. I der V vom 11. Dez. 2015, in Kraft seit 1. Febr. 2016 (AS 2016 159).
+[^43]: Fassung gemäss Ziff. I der V vom 11. Dez. 2015, in Kraft seit 1. Febr. 2016 (AS 2016 159).
+[^44]: Fassung gemäss Ziff. I der V vom 11. Dez. 2015, in Kraft seit 1. Febr. 2016 (AS 2016 159).
+[^45]: Fassung gemäss Ziff. I der V vom 9. März 2007, in Kraft seit 1. April 2007 (AS 2007 911).
+[^46]: Fassung gemäss Ziff. I der V vom 9. März 2007, in Kraft seit 1. April 2007 (AS 2007 911).
+[^47]: Fassung gemäss Ziff. I der V vom 11. Dez. 2015, in Kraft seit 1. Febr. 2016 (AS 2016 159).
+[^48]: Fassung gemäss Ziff. I der V vom 11. Dez. 2015, in Kraft seit 1. Febr. 2016 (AS 2016 159).
+[^49]: Fassung gemäss Ziff. I der V vom 11. Dez. 2015, in Kraft seit 1. Febr. 2016 (AS 2016 159).
+[^50]: SR 742.141.2
+[^51]: Eingefügt durch Ziff. I 8 der V vom 4. Nov. 2009 (erste Phase der Bahnreform 2) (AS 2009 5959). Fassung gemäss Ziff. I der V vom 11. Dez. 2015, in Kraft seit 1. Febr. 2016 (AS 2016 159).
+[^52]: Eingefügt durch Ziff. I 8 der V vom 4. Nov. 2009 (erste Phase der Bahnreform 2) (AS 2009 5959). Fassung gemäss Ziff. I der V vom 11. Dez. 2015, in Kraft seit 1. Febr. 2016 (AS 2016 159).
+[^53]: Eingefügt durch Ziff. I 8 der V vom 4. Nov. 2009 (erste Phase der Bahnreform 2), in Kraft seit 1. Jan. 2010 (AS 2009 5959).
+[^54]: Eingefügt durch Ziff. I der V vom 11. Dez. 2015, in Kraft seit 1. Febr. 2016 (AS 2016 159).
+[^55]: Fassung gemäss Ziff. I der V vom 11. Dez. 2015, in Kraft seit 1. Febr. 2016 (AS 2016 159).
+[^56]: Fassung gemäss Ziff. I der V vom 11. Dez. 2015, in Kraft seit 1. Febr. 2016 (AS 2016 159).
+[^57]: Eingefügt durch Ziff. I der V vom 11. Dez. 2015, in Kraft seit 1. Febr. 2016 (AS 2016 159).
+[^58]: Fassung gemäss Ziff. I der V vom 11. Dez. 2015, in Kraft seit 1. Febr. 2016 (AS 2016 159).
+[^59]: Fassung gemäss Ziff. I der V vom 11. Dez. 2015, in Kraft seit 1. Febr. 2016 (AS 2016 159).
+[^60]: Fassung gemäss Ziff. II 73 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, in Kraft seit 1. Jan. 2007 (AS 2006 4705).
+[^61]: [AS 1986 1974, 1994 2290 Ziff. V, 1995 3517 Ziff. I 10 4093 Anhang Ziff. 13, 1998 2856. AS 2009 5597 Ziff. III]. Siehe heute: das Personenbeförderungsgesetz vom 20. März 2009 (SR 745.1).
+[^62]: [AS 1986 1991, 1994 1848, 1996 3035, 1999 719, 2004 2697. AS 2009 6025 Art. 6]. Siehe heute: die V vom 4. Nov. 2009 über die Personenbeförderung (SR 745.11).
+[^63]: Aufgehoben durch Ziff. II 73 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, mit Wirkung seit 1. Jan. 2007 (AS 2006 4705).
+[^64]: Die Änderungen können unter AS 1994 1011 konsultiert werden.
+[^65]: Fassung gemäss Ziff. I der V vom 11. Dez. 2015, in Kraft seit 1. Febr. 2016 (AS 2016 159).
+[^66]: Fassung gemäss Ziff. I der V vom 11. Dez. 2015, in Kraft seit 1. Febr. 2016 (AS 2016 159).
+[^67]: Eingefügt durch Ziff. I der V vom 11. Dez. 2015, in Kraft seit 1. Febr. 2016 (AS 2016 159).
