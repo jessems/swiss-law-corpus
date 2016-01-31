@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1983/1205_1205_1205"
 title: "Ordinanza del 31 agosto 1983 sull'assicurazione obbligatoria contro la disoccupazione e l'indennità per insolvenza (Ordinanza sull'assicurazione contro la disoccupazione, OADI)"
 short: "OADI"
 lang: "it"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1205_1205_1205/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1205_1205_1205-20130101-it-pdf-a.pdf"
+version: "2016-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1205_1205_1205/20160201/it/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1205_1205_1205-20160201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ la disoccupazione e l’indennità per insolvenza
 837.02
 
 (Ordinanza sull’assicurazione contro la disoccupazione, OADI1)
-del 31 agosto 1983 (Stato 1° gennaio 2013)
+del 31 agosto 1983 (Stato 1° febbraio 2016)
 
 Il Consiglio federale svizzero,
 visto l’articolo 81 della legge federale del 6 ottobre 20002 sulla parte generale
@@ -29,8 +29,8 @@ la Confederazione svizzera, da una parte, e la Comunità europea
 ed i suoi Stati membri, dall’altra, sulla libera circolazione delle persone,5
 ordina:
 
-Titolo 1:6 Applicabilità della LPGA ai provvedimenti collettivi
-inerenti al mercato del lavoro
+Titolo 1:6 Applicabilità della LPGA ai provvedimenti collettivi inerenti
+al mercato del lavoro
 (art. 1 cpv. 3 LADI)
 
 Art. 1
@@ -335,6 +335,14 @@ b.
 
 attore;
 
+c.
+
+artista;
+
+d.
+
+collaboratore artistico della radio, della televisione o del cinema;
+
 Introdotto dal n. I dell’O dell’11 dic. 1995 (RU 1996 295). Nuovo testo giusta il n. I
 dell’O dell’11 mar. 2011, in vigore dal 1° apr. 2011 (RU 2011 1179).
 Nuovo testo giusta il n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003
@@ -347,14 +355,6 @@ Nuovo testo giusta il n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 200
 837.02
 
 Assicurazione contro la disoccupazione
-
-c.
-
-artista;
-
-d.
-
-collaboratore artistico della radio, della televisione o del cinema;
 
 e.
 
@@ -408,21 +408,7 @@ diritti presso il datore di lavoro.
 
 mento, in particolare la violazione di obblighi incombentigli in virtù del suo contratto di lavoro, ha fornito al datore di lavoro il motivo per lo scioglimento del rapporto di lavoro, la cassa lo sospende nell’esercizio del suo diritto ed esige da lui la
 restituzione delle indennità giornaliere pagate in più.
-
-23
-24
-
-6
-
-Abrogato dal n. I dell’O del 6 nov. 1996, con effetto dal 1° gen. 1997 (RU 1996 3071).
-Nuovo testo giusta il n. I dell’O del 28 ago. 1991, in vigore dal 1° gen. 1992
-(RU 1991 2132).
-
-O sull’assicurazione contro la disoccupazione
-
 Art. 10a25
-
-837.02
 
 Prestazioni volontarie del datore di lavoro in caso di scioglimento
 del rapporto di lavoro
@@ -430,6 +416,21 @@ del rapporto di lavoro
 
 Sono considerate prestazioni volontarie del datore di lavoro le prestazioni accordate
 in caso di scioglimento di un rapporto di lavoro di diritto privato o di diritto pubblico
+23
+24
+25
+
+6
+
+Abrogato dal n. I dell’O del 6 nov. 1996, con effetto dal 1° gen. 1997 (RU 1996 3071).
+Nuovo testo giusta il n. I dell’O del 28 ago. 1991, in vigore dal 1° gen. 1992
+(RU 1991 2132).
+Introdotto dal n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
+
+O sull’assicurazione contro la disoccupazione
+
+837.02
+
 che non costituiscono pretese di salario o di risarcimento secondo l’articolo 11
 capoverso 3 LADI.
 Art. 10b26
@@ -469,33 +470,32 @@ di mesi convenuto. L’importo risultante è dedotto dall’indennità di disocc
 
 sulla base del numero di mesi che precedono il raggiungimento dell’età ordinaria che
 dà diritto alla rendita AVS.
-
-25
-26
-27
-28
-29
-
-Introdotto dal n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
-Introdotto dal n. I dell’O del 28 mag. 2003 (RU 2003 1828). Nuovo testo giusta il n. I
-dell’O dell’11 mar. 2011, in vigore dal 1° apr. 2011 (RU 2011 1179).
-RS 831.40
-Introdotto dal n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
-Introdotto dal n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
-
-7
-
-837.02
 Art. 10e30
-
-Assicurazione contro la disoccupazione
 
 Termine quadro per la riscossione della prestazione
 (art. 11 cpv. 1 LADI)
 
 Il termine quadro per la riscossione della prestazione di un assicurato che ha percepito prestazioni volontarie dal datore di lavoro decorre dal primo giorno in cui la
 perdita di lavoro è computabile e tutti i presupposti del diritto all’indennità di disoccupazione sono adempiuti (art. 9 cpv. 2 LADI).
+26
+27
+28
+29
+30
+
+Introdotto dal n. I dell’O del 28 mag. 2003 (RU 2003 1828). Nuovo testo giusta il n. I
+dell’O dell’11 mar. 2011, in vigore dal 1° apr. 2011 (RU 2011 1179).
+RS 831.40
+Introdotto dal n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
+Introdotto dal n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
+Introdotto dal n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
+
+7
+
+837.02
 Art. 10f31
+
+Assicurazione contro la disoccupazione
 
 Periodi parificati a periodi di contribuzione
 (art. 11a cpv. 2 e 13 LADI)
@@ -511,8 +511,7 @@ Le prestazioni volontarie considerate sono incluse nel calcolo del guadagno assi
 basa sul salario percepito nella misura in cui si rivela favorevole per l’assicurato.
 Art. 10h33
 
-Perdita di lavoro computabile in caso di scioglimento anticipato
-consensuale del rapporto di lavoro
+Perdita di lavoro computabile in caso di scioglimento anticipato consensuale del rapporto di lavoro
 (art. 11 cpv. 3 e 11a LADI)
 
 1 Se il rapporto di lavoro è sciolto anticipatamente di comune intesa, la perdita di
@@ -537,7 +536,14 @@ sicurato è soggetto a contribuzione.
 periodi di contribuzione inferiori ad un mese civile intero sono addizionati.
 30 giorni civili sono reputati un mese di contribuzione.
 
-30
+3 I periodi parificati ai periodi di contribuzione (art. 13 cpv. 2 LADI) e quelli durante
+
+i quali l’assicurato riscuote un’indennità di vacanze sono calcolati allo stesso modo.
+4 Il periodo di contribuzione delle persone occupate a tempo parziale è calcolato
+
+secondo le norme applicabili ai lavoratori occupati a tempo pieno. Se l’assicurato
+esercita simultaneamente parecchie attività a tempo parziale, il periodo di contribuzione conta un’unica volta.
+
 31
 32
 33
@@ -547,19 +553,11 @@ periodi di contribuzione inferiori ad un mese civile intero sono addizionati.
 Introdotto dal n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
 Introdotto dal n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
 Introdotto dal n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
-Introdotto dal n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
 
 O sull’assicurazione contro la disoccupazione
 
 837.02
 
-3 I periodi parificati ai periodi di contribuzione (art. 13 cpv. 2 LADI) e quelli durante
-
-i quali l’assicurato riscuote un’indennità di vacanze sono calcolati allo stesso modo.
-4 Il periodo di contribuzione delle persone occupate a tempo parziale è calcolato
-
-secondo le norme applicabili ai lavoratori occupati a tempo pieno. Se l’assicurato
-esercita simultaneamente parecchie attività a tempo parziale, il periodo di contribuzione conta un’unica volta.
 5 …34
 
 Art. 11a e 11b35
@@ -586,12 +584,15 @@ di prepensionamento.38
 Art. 12a39
 
 Periodo di contribuzione nelle professioni in cui sono usuali
-frequenti cambiamenti di datore di lavoro o rapporti d’impiego
-di durata limitata
+frequenti cambiamenti di datore di lavoro o rapporti d’impiego di
+durata limitata
 (art. 13 cpv. 4 e 5 LADI)
 
 Nelle professioni in cui sono usuali frequenti cambiamenti di datore di lavoro o
 rapporti d’impiego di durata limitata (art. 8), il periodo di contribuzione calcolato in
+base all’articolo 13 capoverso 1 LADI è moltiplicato per due per i primi 60 giorni
+civili di un contratto di durata determinata.
+
 34
 35
 36
@@ -615,12 +616,9 @@ dell’O dell’11 mar. 2011, in vigore dal 1° apr. 2011 (RU 2011 1179).
 9
 
 837.02
+Art. 13
 
 Assicurazione contro la disoccupazione
-
-base all’articolo 13 capoverso 1 LADI è moltiplicato per due per i primi 60 giorni
-civili di un contratto di durata determinata.
-Art. 13
 
 Esenzione dall’adempimento del periodo di contribuzione
 (art. 14 cpv. 2 LADI)40
@@ -629,9 +627,9 @@ Esenzione dall’adempimento del periodo di contribuzione
 
 durata della gravidanza e le 16 settimane successive al parto.41
 1bis Vi è motivo analogo ai sensi dell’articolo 14 capoverso 2 LADI segnatamente se
-
 le persone sono costrette ad assumere o a estendere un’attività dipendente in quanto
 non devono più farsi carico di compiti assistenziali nei confronti di persone bisognose di cure a condizione che:
+
 a.
 
 le persone bisognose di cure necessitavano di un aiuto permanente;
@@ -743,7 +741,7 @@ Nuovo testo giusta il n. I dell’O del 22 nov. 2000, in vigore dal 1° gen. 200
 Nuovo testo giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003
 (RU 2002 3945).
 La designazione dell’unità amministrativa è stata adattata in applicazione
-dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1),
+dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937),
 con effetto dal 1° gen. 2013. Di detta mod. è tenuto conto in tutto il presente testo.
 Nuovo testo giusta il n. I dell’O del 22 nov. 2000, in vigore dal 1° gen. 2001
 (RU 2000 2921).
@@ -1024,9 +1022,9 @@ Assicurazione contro la disoccupazione
 
 Art. 2577
 
-Attenuazione dell’obbligo di presentarsi ai colloqui di consulenza
-e di controllo e temporanea esenzione dall’obbligo dell’idoneità
-al collocamento
+Attenuazione dell’obbligo di presentarsi ai colloqui di consulenza e
+di controllo e temporanea esenzione dall’obbligo dell’idoneità al
+collocamento
 (art. 15 cpv. 1 e 17 cpv. 2 LADI)
 
 Su richiesta dell’assicurato, il servizio competente decide di:
@@ -1243,10 +1241,7 @@ c.98
 
 gli altri documenti chiesti dalla cassa per valutare il diritto all’indennità.
 
-d.
-
-…99 .100
-
+d.99 …100
 3 Se necessario, la cassa fissa all’assicurato un congruo termine per completare i
 
 documenti e lo avverte riguardo alle conseguenze dell’omissione.101
@@ -1406,8 +1401,7 @@ Islanda o Liechtenstein).116
 
 Art. 34
 
-Supplemento corrispondente agli assegni legali per i figli
-e la formazione
+Supplemento corrispondente agli assegni legali per i figli e la formazione
 (art. 22 cpv. 1 LADI)
 
 1 Il supplemento corrispondente agli assegni legali per figli e la formazione è calco-
@@ -1558,8 +1552,8 @@ completamente o parzialmente finanziati dall’ente pubblico.
 attestato all’attenzione delle casse di disoccupazione alcun guadagno assicurato.
 Art. 39
 
-Salario determinante in caso di computo di periodi assimilati
-a periodi di contribuzione
+Salario determinante in caso di computo di periodi assimilati a
+periodi di contribuzione
 (art. 23 cpv. 1 LADI)
 
 Per periodi che, secondo l’articolo 13 capoverso 2 lettere b-d LADI, sono computati
@@ -1568,6 +1562,7 @@ normalmente ottenuto.
 Art. 40134
 
 Limite minimo del guadagno assicurato
+
 (art. 23 cpv. 1 LADI)
 
 Il guadagno non è assicurato qualora, durante il periodo di calcolo, non raggiunga
@@ -1613,8 +1608,8 @@ Assicurazione contro la disoccupazione
 
 Art. 40c137
 
-Concomitanza dell’adempimento del periodo di contribuzione
-e di un motivo di esenzione dai relativi obblighi
+Concomitanza dell’adempimento del periodo di contribuzione e di
+un motivo di esenzione dai relativi obblighi
 (art. 14 cpv. 1 e 23 cpv. 2bis LADI)
 
 Se l’assicurato comprova un periodo di contribuzione sufficiente e nel contempo
@@ -2066,7 +2061,8 @@ tre giorni di attesa dal settimo periodo di conteggio.
 3 Se
 
 il Consiglio federale prolunga la durata massima dell’indennità per lavoro
-ridotto (art. 35 cpv. 2 LADI e 57b OADI), per ogni periodo di conteggio dalla perdita di lavoro computabile è dedotto un giorno di attesa.165
+ridotto (art. 35 cpv. 2 LADI e 57b della presente ordinanza), per ogni periodo di
+conteggio dalla perdita di lavoro computabile è dedotto un giorno di attesa.165
 
 163
 164
@@ -2075,7 +2071,7 @@ Introdotto dal n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2
 Nuovo testo giusta il n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003
 (RU 2003 1828).
 165 Introdotto dal n. I dell’O del 19 set. 2003 (RU 2003 3491). Nuovo testo giusta il n. I
-dell’O del 19 ott. 2011, in vigore dal 1° gen. 2012 al 31 dic. 2013 (RU 2011 4771).
+dell’O del 13 gen. 2016, in vigore dal 1° feb. 2016 al 31 lug. 2017 (RU 2016 351).
 
 30
 
@@ -2085,8 +2081,8 @@ Art. 51
 
 837.02
 
-Perdite di lavoro dovute a provvedimenti delle autorità o
-ad altre circostanze non imputabili al datore di lavoro
+Perdite di lavoro dovute a provvedimenti delle autorità o ad altre
+circostanze non imputabili al datore di lavoro
 (art. 32 cpv. 3 LADI)
 
 1 Le perdite di lavoro dovute a provvedimenti delle autorità o ad altre circostanze
@@ -2128,8 +2124,8 @@ una tale perdita, ancorché l’assicurazione sia possibile, la perdita di lavor
 lavoro individuale.
 Art. 51a166
 
-Perdite di lavoro in seguito a perdite di clientela dovute
-a condizioni meteorologiche
+Perdite di lavoro in seguito a perdite di clientela dovute a condizioni
+meteorologiche
 (art. 32 cpv. 3 LADI)
 
 1 Una perdita di lavoro è computabile quando è riconducibile a condizioni meteoro-
@@ -2202,13 +2198,11 @@ periodo di conteggio è di un mese.
 applicabile il periodo di conteggio corrispondente a un mese o a quattro settimane.
 Art. 54
 
-Perdita di lavoro computabile in caso di lavoro ridotto prima
-o dopo giorni festivi o vacanze aziendali
+Perdita di lavoro computabile in caso di lavoro ridotto prima o dopo
+giorni festivi o vacanze aziendali
 (art. 33 cpv. 1 lett. c LADI)
 
 1 La perdita di lavoro non è computabile:
-
-32
 
 a.
 
@@ -2219,13 +2213,17 @@ b.
 
 durante cinque giorni di lavoro immediatamente precedenti e seguenti le vacanze aziendali.
 
+2 Nei casi di cui al capoverso 1 lettera b, la SECO può, su domanda del datore di
+
+lavoro, accordare deroghe, se circostanze particolari consentono di escludere qual-
+
+32
+
 O sull’assicurazione contro la disoccupazione
 
 837.02
 
-2 Nei casi di cui al capoverso 1 lettera b, la SECO può, su domanda del datore di
-
-lavoro, accordare deroghe, se circostanze particolari consentono di escludere qualsiasi abuso. Il datore di lavoro deve presentare la domanda al servizio cantonale, che
+siasi abuso. Il datore di lavoro deve presentare la domanda al servizio cantonale, che
 la trasmette alla SECO con il suo preavviso.167
 Art. 54a168
 
@@ -2237,16 +2235,15 @@ lavoro non supera la perdita di lavoro media verificatasi durante lo stesso peri
 nei due anni precedenti.
 Art. 55
 
-Calcolo dell’indennità in caso di lavoro ridotto per lavoratori
-a domicilio
+Calcolo dell’indennità in caso di lavoro ridotto per lavoratori a domicilio
 (art. 34 cpv. 2 LADI)
 
 L’indennità in caso di lavoro ridotto per lavoratori a domicilio è calcolata secondo il
 salario medio del periodo di riferimento (art. 48 cpv. 2).
 Art. 56
 
-Calcolo dell’indennità per lavoro ridotto ai beneficiari di assegni
-per il periodo di introduzione
+Calcolo dell’indennità per lavoro ridotto ai beneficiari di assegni per
+il periodo di introduzione
 (art. 34 cpv. 2 LADI)
 
 1 L’indennità per lavoro ridotto a gli assicurati beneficiari di assegni per il periodo
@@ -2273,6 +2270,8 @@ Perdita di lavoro massima
 1 Se, durante il termine quadro, la perdita di lavoro supera l’85 per cento dell’orario
 
 normale di lavoro dell’azienda per più di quattro periodi di conteggio consecutivi o
+singoli, il diritto all’indennità per lavoro ridotto è dato soltanto per i primi quattro
+periodi di conteggio.
 167
 
 Nuovo testo giusta il n. I dell’O del 6 nov. 1996, in vigore dal 1° gen. 1997
@@ -2288,13 +2287,11 @@ Nuovo testo giusta il n. I dell’O del 6 nov. 1996, in vigore dal 1° gen. 1997
 
 Assicurazione contro la disoccupazione
 
-singoli, il diritto all’indennità per lavoro ridotto è dato soltanto per i primi quattro
-periodi di conteggio.
 2 L’orario normale di lavoro dell’azienda è definito nell’articolo 46.
 
 Art. 57b171
 
-Durata massima dell’indennità
+Durata massima dell’indennità per lavoro ridotto
 (art. 35 cpv. 2 LADI)
 
 La durata massima dell’indennità per lavoro ridotto è prolungata di sei periodi di
@@ -2328,8 +2325,6 @@ Documenti da presentare
 
 1 Con il preannuncio di lavoro ridotto, il datore di lavoro deve, in più delle indicazioni prescritte nell’articolo 36 capoverso 2 LADI, presentare:
 
-171
-
 a.
 
 una descrizione delle circostanze che hanno reso necessaria l’introduzione
@@ -2344,8 +2339,12 @@ c.
 
 tutti gli altri documenti chiesti dal servizio cantonale.
 
+2 Il datore di lavoro deve annunciare il lavoro ridotto sul modulo della SECO.
+
+171
+
 Introdotto dal n. I dell’O dell’11 feb. 2009 (RU 2009 1027). Nuovo testo giusta il n. I
-dell’O del 19 ott. 2011, in vigore dal 1° gen. 2012 al 31 dic. 2013 (RU 2011 4771).
+dell’O del 13 gen. 2016, in vigore dal 1° feb. 2016 al 31 lug. 2017 (RU 2016 351).
 172 Nuovo testo giusta il n. I dell’O dell’11 mar. 2011, in vigore dal 1° apr. 2011
 (RU 2011 1179).
 
@@ -2355,7 +2354,6 @@ O sull’assicurazione contro la disoccupazione
 
 837.02
 
-2 Il datore di lavoro deve annunciare il lavoro ridotto sul modulo della SECO.
 3 La SECO può prevedere una procedura semplificata nel caso in cui, in circostanze
 
 immutate, un’azienda annuncia reiteratamente lavoro ridotto in un periodo di due
@@ -2403,20 +2401,19 @@ Rifusione dei contributi padronali
 
 I contributi padronali all’AVS/AI/IPG/AD per i periodi di perdita di lavoro sono
 versati al datore di lavoro unitamente all’indennità per lavoro ridotto.
-Art. 62174
 
 173
-174
 
 Introdotto dal n. I dell’O del 28 ago. 1991, in vigore dal 1° gen. 1992 (RU 1991 2132).
-Abrogato dal n. I dell’O dell’11 dic. 1995, con effetto dal 1° gen. 1996 (RU 1996 295).
 
 35
 
 837.02
-Art. 63
 
 Assicurazione contro la disoccupazione
+
+Art. 62174
+Art. 63
 
 Computo del reddito conseguito con un’occupazione provvisoria
 (art. 41 cpv. 4 LADI)
@@ -2477,6 +2474,12 @@ sistemazioni esterne (giardini);
 
 e.175 selvicoltura, vivai ed estrazione della torba, nella misura in cui tali attività
 non siano esercitate a titolo accessorio da un’azienda agricola;
+
+174
+175
+
+36
+
 f.
 
 estrazione d’argilla e industria laterizia;
@@ -2485,21 +2488,16 @@ g.
 
 pesca professionale;
 
-h.176 trasporti, nella misura in cui i veicoli siano esclusivamente utilizzati per il
-trasporto di materiale di scavo e di costruzione verso e da i cantieri o il trasporto di sabbia e ghiaia dai luoghi di estrazione;
-
-175
-
+Abrogato dal n. I dell’O dell’11 dic. 1995, con effetto dal 1° gen. 1996 (RU 1996 295).
 Nuovo testo giusta il n. I dell’O dell’11 dic. 1995, in vigore dal 1° gen. 1996
 (RU 1996 295).
-176 Introdotta dal n. I dell’O del 25 apr. 1985, in vigore dal 1° lug. 1985 (RU 1985 648).
-
-36
 
 O sull’assicurazione contro la disoccupazione
 
 837.02
 
+h.176 trasporti, nella misura in cui i veicoli siano esclusivamente utilizzati per il
+trasporto di materiale di scavo e di costruzione verso e da i cantieri o il trasporto di sabbia e ghiaia dai luoghi di estrazione;
 i.177 segherie.
 2 …178
 3 Inoltre, l’indennità per intemperie può essere pagata ad aziende che si dedicano
@@ -2539,15 +2537,13 @@ lavoro ridotto o per intemperie decorre un termine quadro di due anni per la ris
 4 Se al momento in cui si verifica una perdita di lavoro computabile dovuta ad in-
 
 temperie per l’azienda o per il settore d’esercizio non decorre alcun termine quadro
-per la riscossione della prestazione, le ore in esubero effettuate dai singoli lavoratori
-nei sei mesi precedenti sono dedotte dalla loro perdita di lavoro.
-5 Durante il termine quadro per la riscossione della prestazione, le ore in esubero
-effettuate dai singoli lavoratori sino a una nuova perdita di lavoro, ma al massimo
-negli ultimi 12 mesi, sono dedotte dalla loro perdita di lavoro.
+
+176
 177
 178
 179
 
+Introdotta dal n. I dell’O del 25 apr. 1985, in vigore dal 1° lug. 1985 (RU 1985 648).
 Introdotta dal n. I dell’O del 25 apr. 1985, in vigore dal 1° lug. 1985 (RU 1985 648).
 Abrogato dal n. I dell’O del 28 ago. 1991, con effetto dal 1° gen. 1992 (RU 1991 2132).
 Nuovo testo giusta il n. I dell’O del 25 apr. 1985, in vigore dal 1° lug. 1985
@@ -2562,6 +2558,12 @@ Nuovo testo giusta il n. I dell’O del 25 apr. 1985, in vigore dal 1° lug. 198
 837.02
 
 Assicurazione contro la disoccupazione
+
+per la riscossione della prestazione, le ore in esubero effettuate dai singoli lavoratori
+nei sei mesi precedenti sono dedotte dalla loro perdita di lavoro.
+5 Durante il termine quadro per la riscossione della prestazione, le ore in esubero
+effettuate dai singoli lavoratori sino a una nuova perdita di lavoro, ma al massimo
+negli ultimi 12 mesi, sono dedotte dalla loro perdita di lavoro.
 
 Art. 67
 
@@ -2612,16 +2614,7 @@ mese civile successivo.
 2 Se il datore di lavoro ha annunciato tardivamente, senza motivo scusabile, la per-
 
 dita di lavoro dovuta ad intemperie, l’inizio del diritto all’indennità subisce un differimento ari alla durata del ritardo.
-3 Il servizio cantonale determina, mediante decisione, i giorni per i quali può essere
 
-concessa l’indennità per intemperie.
-Art. 70
-
-Esercizio del diritto all’indennità
-(art. 47 cpv. 1 LADI)
-
-Il termine per esercitare il diritto all’indennità decorre dal primo giorno dopo la fine
-del periodo di conteggio.
 183
 184
 
@@ -2633,9 +2626,19 @@ Nuovo testo giusta il n. I dell’O del 28 ago. 1991, in vigore dal 1° gen. 199
 
 O sull’assicurazione contro la disoccupazione
 
-Art. 71
-
 837.02
+
+3 Il servizio cantonale determina, mediante decisione, i giorni per i quali può essere
+
+concessa l’indennità per intemperie.
+Art. 70
+
+Esercizio del diritto all’indennità
+(art. 47 cpv. 1 LADI)
+
+Il termine per esercitare il diritto all’indennità decorre dal primo giorno dopo la fine
+del periodo di conteggio.
+Art. 71
 
 Mutamento di cassa
 (art. 47 cpv. 2 LADI)
@@ -2671,7 +2674,6 @@ Prova della verosimiglianza del credito salariale
 (art. 51 LADI)
 
 La cassa può pagare l’indennità per insolvenza soltanto se il lavoratore rende verosimile il credito salariale verso il datore di lavoro.
-Art. 75188
 
 185
 186
@@ -2681,7 +2683,6 @@ Nuovo testo giusta il n. I dell’O dell’11 dic. 1995, in vigore dal 1° gen. 
 (RU 1996 295).
 187 Nuovo testo giusta il n. I dell’O del 28 ago. 1991, in vigore dal 1° gen. 1992
 (RU 1991 2132).
-188 Abrogato dal n. I dell’O del 28 ago. 1991, con effetto dal 1° gen. 1992 (RU 1991 2132).
 
 39
 
@@ -2689,6 +2690,7 @@ Nuovo testo giusta il n. I dell’O dell’11 dic. 1995, in vigore dal 1° gen. 
 
 Assicurazione contro la disoccupazione
 
+Art. 75188
 Art. 75a189
 
 Stesso rapporto di lavoro
@@ -2741,6 +2743,7 @@ Esercizio del diritto all’indennità
 
 competente:
 
+188
 189
 
 a.
@@ -2756,10 +2759,7 @@ c.
 il permesso di domicilio o di dimora oppure un’attestazione di domicilio del
 Comune ovvero, se è straniero, il permesso pertinente;
 
-d.
-
-tutti gli altri documenti chiesti dalla cassa per valutare il diritto all’indennità.
-
+Abrogato dal n. I dell’O del 28 ago. 1991, con effetto dal 1° gen. 1992 (RU 1991 2132).
 Introdotto dal n. I dell’O del 28 mag. 2003 (RU 2003 1828). Nuovo testo giusta il n. I
 dell’O dell’11 mar. 2011, in vigore dal 1° apr. 2011 (RU 2011 1179).
 190 Nuovo testo giusta il n. IV 55 dell’O del 22 ago. 2007 concernente l’aggiornamento
@@ -2769,7 +2769,11 @@ formale del diritto federale, in vigore dal 1° gen. 2008 (RU 2007 4477).
 
 O sull’assicurazione contro la disoccupazione
 
+d.
+
 837.02
+
+tutti gli altri documenti chiesti dalla cassa per valutare il diritto all’indennità.
 
 2 Se necessario, la cassa fissa all’assicurato un congruo termine per completare i
 
@@ -2990,8 +2994,8 @@ L’ufficio di compensazione può controllare i provvedimenti inerenti al mercat
 lavoro previsti dalla LADI.
 Art. 85208
 
-Rimborso delle spese di partecipazione a provvedimenti
-di formazione e di occupazione
+Rimborso delle spese di partecipazione a provvedimenti di
+formazione e di occupazione
 (art. 59cbis cpv. 3 LADI)
 
 1 Il partecipante a un provvedimento di formazione o di occupazione deve conse-
@@ -3095,8 +3099,8 @@ Assicurazione contro la disoccupazione
 quali l’assicurato ha effettivamente partecipato al provvedimento nonché le eventuali assenze.
 Art. 88213
 
-Spese computabili per l’organizzazione di provvedimenti
-di formazione
+Spese computabili per l’organizzazione di provvedimenti di
+formazione
 (art. 59cbis cpv. 2 LADI)214
 
 1 Sono considerate spese computabili per l’organizzazione di provvedimenti di for-
@@ -3315,8 +3319,8 @@ lett. b).
 Art. 93
 
 Sussidio per le spese di soggiornante settimanale
-(art. 70 LADI)
 
+(art. 70 LADI)
 1 L’indennità globale per l’alloggio e il vitto esterni del soggiornante settimanale è
 
 calcolata secondo le tariffe stabilite dal DEFR per i partecipanti ai corsi (art. 85 cpv.
@@ -3348,6 +3352,7 @@ Versamento delle prestazioni e anticipazioni
 (art. 19 LPGA, 59c cpv. 1 e 68 LADI)233
 
 1 L’articolo 81e capoverso 1 si applica per analogia al termine di presentazione della
+
 domanda di sussidio per le spese di pendolare o di sussidio per le spese di soggiornante settimanale.234
 2 L’assicurato deve indicare al servizio cantonale, con la domanda di un sussidio per
 
@@ -3868,6 +3873,7 @@ Revisione dei pagamenti e controlli presso i datori di lavoro276
 (art. 28, 46 LPGA, 83 cpv. 1 lett. d e 83a cpv. 3 LADI)277
 
 1 L’ufficio di compensazione verifica ad intervalli regolari, sia in modo approfondito
+
 che per sondaggio, la legittimità dei pagamenti eseguiti dalle casse.278
 2 Le casse conservano, integralmente e in buon ordine, gli atti sui casi assicurativi.
 
@@ -3915,8 +3921,8 @@ controllo effettuato presso quest’ultimo. La cassa si occupa della riscossione
 eventuali importi da rimborsare basandosi sulla decisione dell’ufficio di compensazione.283
 Art. 111a284
 
-Spese supplementari nell’ambito del controllo dei datori di lavoro
-in caso di riscossione indebita di prestazioni
+Spese supplementari nell’ambito del controllo dei datori di lavoro in
+caso di riscossione indebita di prestazioni
 (art. 88 cpv. 2bis LADI)
 
 1 Sono considerate spese supplementari nell’ambito del controllo dei datori di lavoro
@@ -3989,8 +3995,8 @@ zione, e addebita simultaneamente alla cassa gli importi corrispondenti.
 compensazione fa valere verso il titolare le sue eventuali pretese di risarcimento.
 Art. 114286
 
-Obbligo di risarcimento dei danni da parte del titolare della cassa
-o del Cantone
+Obbligo di risarcimento dei danni da parte del titolare della cassa o
+del Cantone
 (art. 82, 83 cpv. 1 lett. f e 85g LADI)
 
 1 Se non è possibile ottenere il rimborso di un versamento indebito, il titolare della
@@ -4007,8 +4013,8 @@ di prestazioni, è stato stabilito con decisione passata in giudicato che il ver
 era legale o non era indubitabilmente errato.
 Art. 114a287
 
-Indennità per il rischio di responsabilità ai titolari delle casse
-e ai Cantoni
+Indennità per il rischio di responsabilità ai titolari delle casse e ai
+Cantoni
 (art. 82 cpv. 5, 83 e 85g cpv. 5 LADI)
 
 Il DEFR determina la base di calcolo dell’indennità per il rischio di responsabilità ai
@@ -4168,9 +4174,9 @@ decisione di restituzione.297
 che potrebbe essere parimenti competente. Se non giungono a un accordo, tali servizi si rivolgono all’ufficio di compensazione; questi designa il servizio competente.298
 Art. 119a299
 
-Istituzione e gestione degli uffici regionali di collocamento (URC)
-e dei servizi logistici per l’approntamento di provvedimenti
-inerenti al mercato del lavoro (LPML)300
+Istituzione e gestione degli uffici regionali di collocamento (URC) e
+dei servizi logistici per l’approntamento di provvedimenti inerenti al
+mercato del lavoro (LPML)300
 (art. 85b, 85c e 85e LADI)301
 
 1 L’ufficio di compensazione emana istruzioni concernenti l’istituzione e l’esercizio
@@ -4255,6 +4261,7 @@ Commissioni tripartite
 (art. 85d e 113 cpv. 2 lett. d LADI)
 
 1 Il Cantone elabora per le sue commissioni tripartite un regolamento concernente i
+
 compiti, le competenze e l’organizzazione delle stesse. Detto regolamento dev’essere trasmesso all’ufficio di compensazione per informazione.
 2 ...306
 3 I rappresentanti dei datori di lavoro e dei lavoratori ricevono gettoni di presenza e
@@ -4518,8 +4525,8 @@ personale e di garantire un rapido ingrandimento delle strutture nel caso di un 
 aumento del numero dei disoccupati.
 Art. 122c317
 
-Convenzione sulle prestazioni con gli URC, con il servizio LPML
-e con il servizio cantonale
+Convenzione sulle prestazioni con gli URC, con il servizio LPML e
+con il servizio cantonale
 (art. 92 cpv. 7 LADI)
 
 1 La convenzione sulle prestazioni secondo l’articolo 92 capoverso 7 LADI discipli-
@@ -4777,10 +4784,7 @@ c.
 
 le decisioni di sospensione secondo l’articolo 30 capoverso 4 LADI;
 
-d.
-
-…333
-
+d.333 …
 e.
 
 le decisioni secondo gli articoli 36 capoverso 4 e 45 capoverso 4 LADI;
@@ -4861,10 +4865,9 @@ Entrata in vigore
 Disposizione finale della modifica del 25 aprile 1985342
 Disposizione finale della modifica del 6 novembre 1996343
 Disposizione transitoria della modifica del 2 marzo 2012344
-Per quanto riguarda l’Islanda, il Lichtenstein e la Norvegia, fino all’entrata
-in vigore della modifica del …345 dell’Allegato K della Convenzione del 4
-gennaio 1960346 istitutiva dell’Associazione europea di libero scambio
-rimane valido il diritto vigente.
+Per quanto riguarda l’Islanda, il Lichtenstein e la Norvegia, fino all’entrata in vigore
+della modifica del …345 dell’Allegato K della Convenzione del 4 gennaio 1960346
+istitutiva dell’Associazione europea di libero scambio rimane valido il diritto vigente.
 
 338
 339
