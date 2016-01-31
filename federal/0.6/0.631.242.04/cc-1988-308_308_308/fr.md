@@ -4,8 +4,8 @@ sr: "0.631.242.04"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/308_308_308"
 title: "Convention du 20 mai 1987 relative à un régime de transit commun (avec appendices et prot. add.)"
 lang: "fr"
-version: "2015-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/308_308_308/20150701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1988-308_308_308-20150701-fr-pdf-a.pdf"
+version: "2016-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/308_308_308/20160201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1988-308_308_308-20160201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approuvée par l’Assemblée fédérale le 8 octobre 19872
 Instrument de ratification déposé par la Suisse le 28 octobre 1987
 Entrée en vigueur le 1er janvier 1988
 
-(Etat le 1er juillet 2015)
+(Etat le 1er février 2016)
 
 La République d’Autriche, la République de Finlande, la République d’Islande,
 le Royaume de Norvège, le Royaume de Suède, la Confédération suisse (ci-après
@@ -39,20 +39,24 @@ considérant que la façon la mieux appropriée de parvenir à cet objectif est 
 aux pays de l’AELE qui ne l’appliquent pas le régime de transit qui s’applique
 actuellement aux transports de marchandises à l’intérieur de la Communauté, entre
 la Communauté et la Suisse ou l’Autriche, et entre la Suisse et l’Autriche;
-
 RO 1988 308; FF 1987 II 1459
-1
-La Conv. du 20 mai 1987 relative à un régime de transit commun comprenait primitivement les parties contractantes suivantes: la CEE, la République d’Autriche, la République de Finlande, la République d’Islande, la Royaume de Norvège, le Royaume de
-Suède et la Confédération suisse. La République d’Autriche, la République de Finlande et
-le Royaume de Suède ont adhéré aux Communautés européennes le 1er janvier 1995 et,
-depuis cette date, ne sont plus des parties contractantes autonomes à la Conv. La Pologne,
-la Slovaquie, la Tchéquie et la Hongrie ont adhéré à la Conv. le 1er juil. 1996
-(voir RO 1996 2508). Suite à leur adhésion à l’UE, ces 4 pays ne sont plus des parties
-contractantes autonomes à la Conv. depuis le 1er mai 2004. Sont également parties contractantes la République de Croatie depuis le 1er juil. 2012 (voir RO 2013 81) et la République de Turquie depuis le 1er déc. 2012 (voir RO 2013 827).
+Cette Conv. comprenait primitivement les parties contractantes suivantes: la CEE, la
+République d’Autriche, la République de Finlande, la République d’Islande, le Royaume
+de Norvège, le Royaume de Suède et la Confédération suisse. La République d’Autriche,
+la République de Finlande et le Royaume de Suède ont adhéré aux Communautés
+européennes le 1er janv. 1995 et, depuis cette date, ne sont plus des parties contractantes
+autonomes à la Conv. La Pologne, la Slovaquie, la Tchéquie et la Hongrie ont adhéré à la
+Conv. le 1er juil. 1996 (RO 1996 2508). Suite à leur adhésion à l’UE, ces 4 pays ne sont
+plus des parties contractantes autonomes à la Conv. depuis le 1er mai 2004. Sont
+également parties contractantes la République de Croatie depuis le 1er juil. 2012
+(RO 2013 81), la République de Turquie depuis le 1er déc. 2012 (RO 2013 827), la
+Macédoine depuis le 1er juil 2015 (RO 2015 5967) et la Serbie depuis le 1er fév. 2016
+(RO 2016 535).
 2
 Art. 1 al. 1 let. b de l’AF du 8 oct. 1987 (RO 1988 300).
 3
 RS 0.631.242.03
+1
 
 1
 
@@ -3443,68 +3447,49 @@ sensibles52
 Taux minimal
 de garantie
 
-0207.12
-0207.14
-
-Viandes et abats comestibles
+0207.12 Viandes et abats comestibles
 3 000 kg
-congelés de volailles du no 0105,
+0207.14 congelés de volailles du no 0105,
 de coqs et de poules des espèces
 domestiques
 
 –
 
-1701.12
-1701.13
-1701.14
+1701.12 Sucres de canne ou de betterave et 7 000 kg
+1701.13 saccharose chimiquement pur, à
+1701.14 l’état solide
 1701.91
 1701.99
 
-Sucres de canne ou de betterave et 7 000 kg
-saccharose chimiquement pur, à
-l’état solide
-
 –
 –
 –
 –
 
-2208.20
-2208.30
+2208.20 Eaux-de-vie, liqueurs et autres
+2208.30 boissons spiritueuses
 2208.40
 2208.50
 2208.60
 2208.70
+ex 2208.90
+2402.20 Cigarettes contenant du tabac
+2403.11 Tabac à fumer, même contenant
+2403.19 des succédanés de tabac en toute
+proportion
 
-Eaux-de-vie, liqueurs et autres
-boissons spiritueuses
+51
+52
 
 5 hl
 2500 €/hl
 d’alcool pur
 1
-
-ex 2208.90
-
-51
-52
-
-2402.20
-
-Cigarettes contenant du tabac
-
 35 000
 pièces
 
 120 €/
 1000 pièces
-
-2403.11
-2403.19
-
-Tabac à fumer, même contenant
-des succédanés de tabac en toute
-proportion
 
 35 kg
 
@@ -4950,10 +4935,12 @@ Elle est établie et utilisée conformément aux notes explicatives de l’annex
 Nouvelle teneur selon l’art. 1 ch. 6 et 7 de la D no 1/2008 de la Commission mixte CEEAELE du 16 juin 2008 (RO 2009 1325). Mise à jour selon les art. 1 des D no 3/2012 de la
 Commission mixte UE-AELE du 26 juin 2012 (RO 2013 81), no 4/2012 du 26 juin 2012
 (RO 2013 827) et no 1/2013 du 1er juil. 2013 (RO 2014 293), no 2/2013 du 7 nov. 2015,
-(RO 2014 3495) et no 2/2015 du 17 juin 2015, en vigueur pour la Suisse depuis le
-1er juil. 2015 (RO 2015 5967). Selon l’art. 2 de cette D, des formulaires basés sur le modèles de formulaires visés aux annexes C1, C2, C3, C4, C5 et C6 de l’app. III dans sa version en vigueur au 1er déc. 2012 peut se poursuivre jusqu’au 1er mai 2016, sous réserve
-des adaptations géographiques nécessaires et des adaptations d’élection de domicile ou
-d’adresse du mandataire.
+(RO 2014 3495), no 2/2015 du 17 juin 2015 (RO 2015 5967) et no 4/2015 du 26 nov.
+2015, en vigueur pour la Suisse depuis le 1er fév. 2016 (RO 2016 535). Selon l’art. 2 ch. 2
+de cette D, l’utilisation des formulaires basés sur le modèles de formulaires visés aux
+annexes C1, C2, C3, C4, C5 et C6 de l’app. III peut se poursuivre jusqu’au 1er mai 2016,
+sous réserve des adaptations géographiques nécessaires et des adaptations d’élection de
+domicile ou d’adresse du mandataire.
 
 89
 
@@ -7890,16 +7877,16 @@ En cas de dispense de garantie
 
 6
 
-En cas de dispense de garantie sur
-la base d’un agrément (art. 10(2)(a)
-de la Convention)
+En cas de dispense de garantie sur la
+base d’un agrément (art. 10(2)(a) de la
+Convention)
 
 A.
 
-En cas de dispense de garantie pour
-le parcours entre le bureau de départ
-et le bureau de passage (art. 10(2)(b)
-de la Convention)
+En cas de dispense de garantie pour le
+parcours entre le bureau de départ et le
+bureau de passage (art. 10(2)(b) de la
+Convention)
 
 7
 
@@ -7927,8 +7914,8 @@ Exemple
 
 1
 
-Identifiant du pays auquel le bureau
-de douane appartient (voir CNT)
+Identifiant du pays auquel le bureau de
+douane appartient (voir CNT)
 
 Alphabétique 2
 
@@ -8118,8 +8105,8 @@ Régime de transit commun. Conv.
 
 Annexe A4
 
-Notes explicatives et éléments d’informations (données)
-du document d’accompagnement transit
+Notes explicatives et éléments d’informations (données) du
+document d’accompagnement transit
 Le papier à utiliser pour le document d’accompagnement transit peut être de couleur
 verte.
 Le document d’accompagnement transit est imprimé sur la base des données fournies par la déclaration de transit, éventuellement rectifiée par le principal obligé ou
@@ -8493,6 +8480,7 @@ NO
 PL
 PT
 RO
+RS
 SE
 SI
 SK
@@ -8515,6 +8503,7 @@ Norvège
 Pologne
 Portugal
 Roumanie
+Serbie
 Suède
 Slovénie
 Slovaquie
@@ -9221,6 +9210,7 @@ NL
 PL
 PT
 RO
+RS
 SL
 SK
 FI
@@ -9249,6 +9239,7 @@ Beperkte geldigheid
 Ograniczona ważność
 Validade limitada
 Validitate limitată
+Ограничена важност
 Omejena veljavnost
 Obmedzená platnosť
 Voimassa rajoitetusti
@@ -9275,7 +9266,6 @@ LT
 HU
 MK
 MT
-NL
 
 Освободено
 Osvobození
@@ -9292,7 +9282,6 @@ Leista neplombuoti
 Mentesség
 Изземање
 Tneħħija
-Vrijstelling
 
 Dispense – 99201
 
@@ -9304,9 +9293,11 @@ Régime de transit commun. Conv.
 
 Mentions linguistiques
 
+NL
 PL
 PT
 RO
+RS
 SL
 SK
 FI
@@ -9316,9 +9307,11 @@ IS
 NO
 TR
 
+Vrijstelling
 Zwolnienie
 Dispensa
 Dispensă
+Ослобођење
 Opustitev
 Oslobodenie
 Vapautettu
@@ -9347,6 +9340,7 @@ NL
 PL
 PT
 RO
+RS
 SL
 SK
 FI
@@ -9375,6 +9369,7 @@ Alternatief bewijs
 Alternatywny dowód
 Prova alternativa
 Probă alternativă
+Алтернативни доказ
 Alternativno dokazilo
 Alternatívny dôkaz
 Vaihtoehtoinen todiste
@@ -9384,70 +9379,92 @@ Alternative proof
 Alternativt bevis
 Alternatif Kanıt
 
+BG Различия: митническо учреждение,
+където стоките са представени
+(наименование и страна)
+
 Codes
 
 Preuve alternative – 99202
 
-BG Различия: митническо учреждение, Différences: marchandises présentées
-където стоките са представени
+Différences: marchandises présentées
 au bureau …….(nom et pays) –
-(наименование и страна)
 99203
-CS Nesrovnalosti: úřad, kterému bylo zboží
-předloženo ……… (název a země)
-
 155
 
 0.631.242.04
 
 Mentions linguistiques
 
-DA Forskelle: det sted, hvor varerne blev
+CS
+DA
+DE
+EE
+EL
+ES
+FR
+HR
+IT
+LV
+LT
+HU
+MK
+MT
+NL
+PL
+PT
+RO
+RS
+SL
+SK
+
+156
+
+Nesrovnalosti: úřad, kterému bylo zboží
+předloženo ……… (název a země)
+Forskelle: det sted, hvor varerne blev
 frembudt ……… (navn og land)
-DE Unstimmigkeiten: Stelle, bei der die
+Unstimmigkeiten: Stelle, bei der die
 Gestellung erfolgte ……… (Name und
 Land)
-EE Erinevused: asutus, kuhu kaup esitati
+Erinevused: asutus, kuhu kaup esitati
 ……… (nimi ja riik)
-EL Διαφορές: εμπορεύματα
+Διαφορές: εμπορεύματα
 προσκομισθέντα στο τελωνείο ………
 (΄Ονομα και χώρα)
-ES Diferencias: mercancías presentadas en
+Diferencias: mercancías presentadas en
 la oficina ……… (nombre y país)
-FR Différences: marchandises présentées au
+Différences: marchandises présentées au
 bureau ……… (nom et pays)
-HR Razlike: Carinarnica kojoj je roba
+Razlike: Carinarnica kojoj je roba
 podnesena … (naziv i zemlja)
-IT Differenze: ufficio al quale sono state
+Differenze: ufficio al quale sono state
 presentate le merci ……… (nome e
 paese)
-LV Atšķirības: muitas iestāde, kurā preces
+Atšķirības: muitas iestāde, kurā preces
 tika uzrādītas (nosaukums un valsts)
-LT Skirtumai: įstaiga, kuriai pateiktos
+Skirtumai: įstaiga, kuriai pateiktos
 prekės (pavadinimas ir valstybė)
-HU Eltérések: hivatal, ahol az áruk bemutatása megtörtént ……… (név és ország)
-MK Разлики: Испостава каде стоките се
+Eltérések: hivatal, ahol az áruk bemutatása megtörtént ……… (név és ország)
+Разлики: Испостава каде стоките се
 ставени на увид …… (назив и земја)
-MT Differenzi: uffiċċju fejn l-oġġetti kienu
+Differenzi: uffiċċju fejn l-oġġetti kienu
 ppreżentati (isem u pajjiż)
-NL Verschillen: kantoor waar de goederen
+Verschillen: kantoor waar de goederen
 zijn aangebracht ……… (naam en land)
-PL Niezgodności: urząd w którym
+Niezgodności: urząd w którym
 przedstawiono towar ……… (nazwa i
 kraj)
-PT Diferenças: mercadorias apresentadas na
+Diferenças: mercadorias apresentadas na
 estãncia ……… (nome e país)
-RO Diferenţe: mărfuri prezentate la biroul
+Diferenţe: mărfuri prezentate la biroul
 vamal ……… (nume şi ţara) ò
-SL Razlike: urad, pri katerem je bilo blago
+Разлике: царински орган којем је
+предата роба …… (назив и земља)
+Razlike: urad, pri katerem je bilo blago
 predloženo ……… (naziv in država)
-SK Nezrovnalosti: úrad, ktorému bol tovar
+Nezrovnalosti: úrad, ktorému bol tovar
 dodaný ……… (názov a krajina)
-FI Muutos: toimipaikka, jossa tavarat
-esitetty ……… (nimi ja maa)
-SV Avvikelse: tullkontor där varorna
-anmäldes ……… (namn och land)
-156
 
 Régime général des douanes
 
@@ -9461,9 +9478,13 @@ Mentions linguistiques
 
 Codes
 
-EN
+FI
 
-Differences: office where goods were
+Muutos: toimipaikka, jossa tavarat
+esitetty ……… (nimi ja maa)
+SV Avvikelse: tullkontor där varorna
+anmäldes ……… (namn och land)
+EN Differences: office where goods were
 presented ……… (name and country)
 IS Breying: tollstjóraskrifstofa þar sem
 vörum var framvísað ……… (nafn og
@@ -9486,16 +9507,14 @@ EL Η έξοδος από ……… υποβάλλεται σε
 περιοριορισμούς ή σε επιβαρύνσεις από
 τον Κανονισμό/την Οδηγία/την
 Απόφαση αριθ. …
-ES Salida de ……… sometida a restricciones o imposiciones en virtud del (de
-la) Reglamento/Directiva/Decisión no …
+ES Salida de ……… sometida a
+restricciones o imposiciones en virtud
+del (de la)
+Reglamento/Directiva/Decisión no …
 FR Sortie de ……… soumise à des restrictions ou à des impositions par le règlement ou la directive/décision n° …
 HR Izlaz iz … podliježe ograničenjima ili
 pristojbama temeljem
 Uredbe/Direktive/Odluke br. …
-IT Uscita dalla ……… soggetta a restrizioni o ad imposizioni a norma del(la)
-regolamento/direttiva/decisione n. …
-LV Izvešana no ………, piemērojot ierobežojumus vai maksājumus saskaņā ar
-Regulu/Direktīvu/Lēmumu No …,
 
 157
 
@@ -9503,6 +9522,8 @@ Regulu/Direktīvu/Lēmumu No …,
 
 Mentions linguistiques
 
+IT
+LV
 LT
 HU
 
@@ -9513,15 +9534,18 @@ PL
 
 PT
 RO
+RS
+
 SL
 SK
 FI
-SV
-EN
-IS
 
 158
 
+Uscita dalla ……… soggetta a restrizioni o ad imposizioni a norma del(la)
+regolamento/direttiva/decisione n. …
+Izvešana no ………, piemērojot ierobežojumus vai maksājumus saskaņā ar
+Regulu/Direktīvu/Lēmumu No …,
 Išvežimui iš ……… taikomi apribojimai
 arba mokesčiai, nustatytiReglamentu/Direktyva/Sprendimu Nr. …,
 A kilépés ……… területéről a …
@@ -9543,6 +9567,10 @@ ou a imposições pelo(a) Regulamento/
 Directiva/Decisão n.° …
 Ieşire din ……… supusă restricţiilor sau
 impunerilor în temeiul Regulamentului/Directivei/Deciziei nr …
+Излаз из …………… подлеже
+ограничењима или дажбинама на
+основу Уредбе/Директиве/Одлуке
+бр...
 Iznos iz ……… zavezan omejitvam ali
 obveznim dajatvam na podlagi
 uredbe/direktive/odločbe št …
@@ -9551,13 +9579,6 @@ alebo platbám podľa nariadenia/smernice/rozhodnutia č …."
 ……… vientiin sovelletaan asetuksen/
 direktiivin ./päätöksen N:o … mukaisia
 rajoituksia tai maksuja
-Utförsel från ……… underkastad restriktioner eller avgifter i enlighet med
-förordning/direktiv/beslut nr …
-Exit from ……… subject to restrictions
-or charges under Regulation/Directive/
-Decision No …
-Útflutningur frá ……… háð takmörkunum eða gjöldum samkvæmt reglugerð/
-fyrirmælum/ákvörðun nr. …
 
 Régime général des douanes
 
@@ -9571,6 +9592,15 @@ Mentions linguistiques
 
 Codes
 
+SV
+
+Utförsel från ……… underkastad restriktioner eller avgifter i enlighet med
+förordning/direktiv/beslut nr …
+EN Exit from ……… subject to restrictions
+or charges under Regulation/Directive/
+Decision No …
+IS Útflutningur frá ……… háð takmörkunum eða gjöldum samkvæmt reglugerð/
+fyrirmælum/ákvörðun nr. …
 NO Utførsel fra ……… underlagt restriksjoner eller avgifter i henhold til forordning/direktiv/vedtak nr. …
 TR Eşyanın ………’dan çıkışı .…. No.lu
 Tüzük/Direktif/Karar kapsamında
@@ -9601,35 +9631,33 @@ NL Geen verplichte route
 PL Zwolniony z wiążącej trasy przewozu
 PT Dispensa de itinerário vinculativo
 RO Dispensă de la itinerarul obligatoriu
+RS Ослобођено од прописаног плана пута
 SL Opustitev predpisane poti
 SK Oslobodenie od predpísanej trasy
 FI Vapautettu sitovan kuljetusreitin
 noudattamisesta
 SV Befrielse från bindande färdväg
-EN Prescribed itinerary waived
-IS Undanþága frá bindandi flutningsleið
-NO Fritak for bindende reiserute
-TR Zorunlu Güzergahtan Vazgeçme
-BG
-CS
-DA
-DE
-EE
-
-Одобрен изпращач
-Schválený odesílatel
-Godkendt afsender
-Zugelassener Versender
-Volitatud kaubasaatja
-
-Expéditeur agréé – 99206
-
 159
 
 0.631.242.04
 
 Mentions linguistiques
 
+EN
+IS
+NO
+TR
+
+Prescribed itinerary waived
+Undanþága frá bindandi flutningsleið
+Fritak for bindende reiserute
+Zorunlu Güzergahtan Vazgeçme
+
+BG
+CS
+DA
+DE
+EE
 EL
 ES
 FR
@@ -9644,6 +9672,7 @@ NL
 PL
 PT
 RO
+RS
 SL
 SK
 FI
@@ -9653,6 +9682,11 @@ IS
 NO
 TR
 
+Одобрен изпращач
+Schválený odesílatel
+Godkendt afsender
+Zugelassener Versender
+Volitatud kaubasaatja
 Εγκεκριμένος αποστολέας
 Expedidor autorizado
 Expéditeur agréé
@@ -9667,6 +9701,7 @@ Toegelaten afzender
 Upoważniony nadawca
 Expedidor autorizado
 Expeditor agreat
+Овлашћени пошиљалац
 Pooblaščeni pošiljatelj
 Schválený odosielateľ
 Valtuutettu lähettäjä
@@ -9685,48 +9720,21 @@ DE
 Podpis se nevyžaduje
 Fritaget for underskrift
 Freistellung von der Unterschriftsleistung
-Allkirjanõudest loobutud
-Δεν απαιτείται υπογραφή
-Dispensa de firma
-Dispense de signature
-Oslobođeno potpisa
-Dispensa dalla firma
-Derīgs bez paraksta
-Leista nepasirašyti
-Aláírás alól mentesítve
-Изземање од потпис
-Firma mhux meħtieġa
-Van ondertekening vrijgesteld
-Zwolniony ze składania podpisu
-Dispensada a assinatura
-Dispensă de semnătură
-Opustitev podpisa
-Oslobodenie od podpisu
-Vapautettu allekirjoituksesta
+EE Allkirjanõudest loobutud
+EL Δεν απαιτείται υπογραφή
+ES Dispensa de firma
+FR Dispense de signature
+HR Oslobođeno potpisa
+IT Dispensa dalla firma
+LV Derīgs bez paraksta
 
-EE
-EL
-ES
-FR
-HR
-IT
-LV
-LT
-HU
-MK
-MT
-NL
-PL
-PT
-RO
-SL
-SK
-FI
 160
 
 Régime général des douanes
 
 Codes
+
+Expéditeur agréé – 99206
 
 Dispense de signature – 99207
 
@@ -9736,6 +9744,18 @@ Régime de transit commun. Conv.
 
 Mentions linguistiques
 
+LT
+HU
+MK
+MT
+NL
+PL
+PT
+RO
+RS
+SL
+SK
+FI
 SV
 EN
 HR
@@ -9745,6 +9765,18 @@ TR
 
 Codes
 
+Leista nepasirašyti
+Aláírás alól mentesítve
+Изземање од потпис
+Firma mhux meħtieġa
+Van ondertekening vrijgesteld
+Zwolniony ze składania podpisu
+Dispensada a assinatura
+Dispensă de semnătură
+Ослобођено од потписа
+Opustitev podpisa
+Oslobodenie od podpisu
+Vapautettu allekirjoituksesta
 Befrielse från underskrift
 Signature waived
 Oslobođeno potpisa
@@ -9780,19 +9812,7 @@ MT MHUX PERMESSA GARANZIJA
 KOMPRENSIVA
 NL DOORLOPENDE ZEKERHEID
 VERBODEN
-PL ZAKAZ KORZYSTANIA Z
-GWARANCJI GENERALNEJ
-PT GARANTIA GLOBAL PROIBIDA
-RO GARANŢIA GLOBALĂ INTERZISĂ
-SL PREPOVEDANO SKUPNO
-ZAVAROVANJE
-SK ZÁKAZ CELKOVEJ ZÁRUKY
-FI YLEISVAKUUDEN KÄYTTÖ
-KIELLETTY
-SV SAMLAD SÄKERHET FÖRBJUDEN
-EN COMPREHENSIVE GUARANTEE
-PROHIBITED
-IS ALLSHERJARTRYGGING BÖNNUÐ
+
 161
 
 0.631.242.04
@@ -9803,6 +9823,23 @@ Régime général des douanes
 
 Codes
 
+PL
+
+ZAKAZ KORZYSTANIA Z
+GWARANCJI GENERALNEJ
+PT GARANTIA GLOBAL PROIBIDA
+RO GARANŢIA GLOBALĂ INTERZISĂ
+RS ЗАБРАЊЕНО ЗАЈЕДНИЧКО
+ОБЕЗБЕЂЕЊЕ
+SL PREPOVEDANO SKUPNO
+ZAVAROVANJE
+SK ZÁKAZ CELKOVEJ ZÁRUKY
+FI YLEISVAKUUDEN KÄYTTÖ
+KIELLETTY
+SV SAMLAD SÄKERHET FÖRBJUDEN
+EN COMPREHENSIVE GUARANTEE
+PROHIBITED
+IS ALLSHERJARTRYGGING BÖNNUÐ
 NO FORBUD MOT BRUK AV
 UNIVERSALGARANTI
 TR KAPSAMLI TEMINAT
@@ -9830,14 +9867,31 @@ NL GEBRUIK ONBEPERKT
 PL NIEOGRANICZONE KORZYSTANIE
 PT UTILIZAÇÃO ILIMITADA
 RO UTILIZARE NELIMITATĂ
+RS НЕОГРАНИЧЕНА УПОТРЕБА
 SL NEOMEJENA UPORABA
 SK NEOBMEDZENÉ POUŽITIE
 FI KÄYTTÖÄ EI RAJOITETTU
 SV OBEGRÄNSAD ANVÄNDNING
-EN UNRESTRICTED USE
-IS ÓTAKMÖRKUÐ NOTKUN
-NO UBEGRENSET BRUK
-TR KISITLANMAMIS KULLANIM
+162
+
+0.631.242.04
+
+Régime de transit commun. Conv.
+
+Mentions linguistiques
+
+Codes
+
+EN
+IS
+NO
+TR
+
+UNRESTRICTED USE
+ÓTAKMÖRKUÐ NOTKUN
+UBEGRENSET BRUK
+KISITLANMAMIS KULLANIM
+
 BG
 CS
 DA
@@ -9849,7 +9903,23 @@ FR
 HR
 IT
 LV
-162
+LT
+HU
+MK
+MT
+NL
+PL
+PT
+RO
+RS
+SL
+SK
+FI
+SV
+EN
+IS
+NO
+TR
 
 Издаден впоследствие
 Vystaveno dodatečně
@@ -9862,32 +9932,6 @@ Délivré a posteriori
 Izdano naknadno
 Rilasciato a posteriori
 Izsniegts retrospektīvi
-
-Délivré a posteriori – 99210
-
-0.631.242.04
-
-Régime de transit commun. Conv.
-
-Mentions linguistiques
-
-LT
-HU
-MK
-MT
-NL
-PL
-PT
-RO
-SL
-SK
-FI
-SV
-EN
-IS
-NO
-TR
-
 Retrospektyvusis išdavimas
 Kiadva visszamenőleges hatállyal
 Дополнително издадено
@@ -9896,6 +9940,7 @@ Achteraf afgegeven
 Wystawione retrospektywnie
 Emitido a posteriori
 Eliberat ulterior
+Накнадно издато
 Izdano naknadno
 Vyhotovené dodatočne
 Annettu jälkikäteen
@@ -9904,6 +9949,8 @@ Issued retroactively
 Útgefið eftir á
 Utstedt i etterhånd
 Sonradan Düzenlenmiştir
+
+Délivré a posteriori – 99210
 
 BG
 CS
@@ -9917,21 +9964,6 @@ HR
 IT
 LV
 LT
-HU
-MK
-MT
-NL
-PL
-PT
-RO
-SL
-SK
-FI
-SV
-EN
-IS
-NO
-TR
 
 Разни
 Různí
@@ -9945,6 +9977,32 @@ Razni
 Vari
 Dažādi
 Įvairūs
+
+Divers – 99211
+
+163
+
+0.631.242.04
+
+Mentions linguistiques
+
+HU
+MK
+MT
+NL
+PL
+PT
+RO
+RS
+SL
+SK
+FI
+SV
+EN
+IS
+NO
+TR
+
 Többféle
 Различни
 Diversi
@@ -9952,6 +10010,7 @@ Diverse
 Różne
 Diversos
 Diverse
+Разно
 Razno
 Rôzni
 Useita
@@ -9961,19 +10020,7 @@ Various
 Diverse
 Çeşitli
 
-BG Насипно
-
-Codes
-
-Divers – 99211
-
-Vrac – 99212
-163
-
-0.631.242.04
-
-Mentions linguistiques
-
+BG
 CS
 DA
 DE
@@ -9992,6 +10039,7 @@ NL
 PL
 PT
 RO
+RS
 SL
 SK
 FI
@@ -10001,6 +10049,7 @@ IS
 NO
 TR
 
+Насипно
 Volnĕ loženo
 Bulk
 Lose
@@ -10019,6 +10068,7 @@ Los gestort
 Luzem
 A granel
 Vrac
+Расуто
 Razsuto
 Voľne
 Irtotavaraa
@@ -10027,6 +10077,18 @@ Bulk
 Vara í lausu
 Bulk
 Dökme
+
+164
+
+Régime général des douanes
+
+Codes
+
+Vrac – 99212
+
+0.631.242.04
+
+Régime de transit commun. Conv.
 
 BG
 CS
@@ -10047,6 +10109,19 @@ NL
 PL
 PT
 RO
+RS
+SL
+SK
+FI
+SV
+EN
+IS
+NO
+TR
+
+Mentions linguistiques
+
+Codes
 
 Изпращач
 Odesílatel
@@ -10067,32 +10142,7 @@ Afzender
 Nadawca
 Expedidor
 Expeditor
-
-164
-
-Régime général des douanes
-
-Codes
-
-Expéditeur – 99213
-
-0.631.242.04
-
-Régime de transit commun. Conv.
-
-Mentions linguistiques
-
-SL
-SK
-FI
-SV
-EN
-IS
-NO
-TR
-
-Codes
-
+Пошиљалац
 Pošiljatelj
 Odosielateľ
 Lähettäjä
@@ -10101,6 +10151,8 @@ Consignor
 Sendandi
 Avsender
 Gönderici
+
+Expéditeur – 99213
 
 Titre IV
 
@@ -10118,9 +10170,14 @@ marchandises en cause;
 –
 
 les cases 2 et 8 du formulaire complémentaire visé à l’appendice 3 de
-l’annexe I de la convention DAU est à usage facultatif pour les parties contractantes et ne doit comporter que le nom et le numéro d’identification
-éventuel de la personne concernée.
+l’annexe I de la convention DAU est à usage facultatif pour les parties con165
 
+0.631.242.04
+
+Régime général des douanes
+
+tractantes et ne doit comporter que le nom et le numéro d’identification
+éventuel de la personne concernée.
 C. En cas d’utilisation de formulaires complémentaires:
 –
 
@@ -10136,12 +10193,11 @@ utilisé sont bâtonnées et la case 31 «Colis et désignation des marchandises
 ne peut pas être remplie en ce qui concerne l’indication des marques, numéros, nombre et nature des colis et désignation des marchandises. Une référence au numéro d’ordre et au sigle des différents formulaires complémentaires est apposée dans la case no 31 «Colis et désignation des marchandises»
 du formulaire de déclaration de transit utilisé.
 
-165
+166
+
+Régime de transit commun. Conv.
 
 0.631.242.04
-
-Régime général des douanes
-
 Annexe B7
 
 Modèle de cachet pour la procédure de secours
@@ -10154,11 +10210,11 @@ ENGAGEE LE
 
 (dimensions: 26 × 59 mm, encre rouge)
 
-166
+167
 
 0.631.242.04
 
-Régime de transit commun. Conv.
+Régime général des douanes
 
 Annexe B8
 
@@ -10184,28 +10240,14 @@ Cachet
 du
 bureau
 
-167
+168
+
+Régime de transit commun. Conv.
 
 0.631.242.04
-
-Régime général des douanes
-
 Annexe B9
 
 Cachet spécial expéditeur agréé
-55 mm
-
-2
-
-1
-3
-
-25 mm
-
-4
-5
-
-6
 
 1. Les armoiries ou tous autres signes ou lettres caractérisant le pays
 2. Bureau de départ
@@ -10214,11 +10256,12 @@ Cachet spécial expéditeur agréé
 5. Expéditeur agrée
 6. Autorisation
 
-168
-
-Régime de transit commun. Conv.
+169
 
 0.631.242.04
+
+Régime général des douanes
+
 Annexe B10
 
 TC 11 - RECEPISSE
@@ -10233,18 +10276,16 @@ A ……………………………….., le …………………
 Cachet
 du
 bureau
+(1) Biffer les mentions inutiles
+
+170
 
 ………………………………………………………….
 (signature)
 
-(1) Biffer les mentions inutiles
-
-169
+Régime de transit commun. Conv.
 
 0.631.242.04
-
-Régime général des douanes
-
 Annexe B11
 
 Etiquette
@@ -10252,18 +10293,19 @@ Etiquette
 
 Couleurs: noir sur vert.
 
-170
-
-Régime de transit commun. Conv.
+171
 
 0.631.242.04
+
+Régime général des douanes
+
 Annexe C1
 
 Régime de transit commun/transit communautaire
 Acte de cautionnement
 Garantie isolée
 I. Engagement de la caution
-1. Le (la) soussigné(e)56 ...............................................................................................
+1. Le (la) soussigné(e)56 ..............................................................................................
 domicilié(e) à57 .............................................................................................................
 se rend caution solidaire au bureau de garantie de .......................................................
 à concurrence d’un montant maximal de ......................................................................
@@ -10274,49 +10316,54 @@ hellénique, du Royaume d’Espagne, de la République française, de la Républ
 Croatie, de la République italienne, de la République de Chypre, de la République
 de Lettonie, de la République de Lituanie, du Grand-Duché de Luxembourg, de la
 Hongrie, de la République de Malte, du Royaume des Pays-Bas, de la République
-d’Autriche, de la République de Pologne, de la République portugaise, de la Roumanie, de la République de Slovénie, de la République slovaque, de la République
-de Finlande, du Royaume de Suède, du Royaume-Uni de Grande-Bretagne et
-d’Irlande du Nord) et la République d’Islande, l’ancienne République yougoslave de
-Macédoine, le Royaume de Norvège, la Confédération suisse, la République de
-Turquie, la Principauté d’Andorre et la République de Saint-Marin58, pour tout ce
+d’Autriche, de la République de Pologne, de la République portugaise, de la
+Roumanie, de la République de Slovénie, de la République slovaque, de la
+République de Finlande, du Royaume de Suède, du Royaume-Uni de GrandeBretagne et d’Irlande du Nord) et la République d’Islande, l’ancienne République
+yougoslave de Macédoine, le Royaume de Norvège, la République de Serbie, la
+Confédération suisse, la République de Turquie, la Principauté d’Andorre et la
+République de Saint-Marin58, pour tout ce
 dont59 ............................................................................................................................
 est ou deviendrait débiteur envers les pays précités tant en principal et additionnel
-que pour frais et accessoires, à l’exclusion des pénalités, au titre de la dette constituée des droits et des autres impositions applicables aux marchandises décrites
+que pour frais et accessoires, à l’exclusion des pénalités, au titre de la dette
+constituée des droits et des autres impositions applicables aux marchandises décrites
 ci-dessous, placées sous le régime de transit communautaire ou commun auprès du
 bureau de départ de .......................................................................................................
 .......................................................................................................................................
 à destination du bureau de ............................................................................................
-Description des marchandises: .....................................................................................
-2. Le (la) soussigné(e) s’oblige à effectuer, à la première demande écrite des autorités compétentes des pays visés au point 1, le paiement des sommes demandées, sans
-pouvoir le différer au-delà d’un délai de trente jours à compter de la date de la
+Description des marchandises: ......................................................................................
+
 56
 57
 58
 
 59
 
+172
+
 Nom et prénom ou raison sociale.
 Adresse complète.
-Biffer le nom de la ou des parties contractantes ou des États (Andorre et Saint-Marin)
+Biffer le nom de la ou des parties contractantes ou des Etats (Andorre et Saint-Marin)
 dont le territoire ne sera pas emprunté. Les références à la Principauté d’Andorre et à la
 République de Saint-Marin ne valent qu’à l’égard des opérations de transit communautaire.
 Nom et prénom ou raison sociale et adresse complète du principal obligé.
 
-171
-
 0.631.242.04
 
-Régime général des douanes
+Régime de transit commun. Conv.
 
-demande, à moins qu’il (elle) ou toute autre personne intéressée n’établisse, avant
-l’expiration de ce délai, à la satisfaction des autorités compétentes, que le régime a
-pris fin.
+2. Le (la) soussigné(e) s’oblige à effectuer, à la première demande écrite des
+autorités compétentes des pays visés au point 1, le paiement des sommes
+demandées, sans pouvoir le différer au-delà d’un délai de trente jours à compter de
+la date de la demande, à moins qu’il (elle) ou toute autre personne intéressée
+n’établisse, avant l’expiration de ce délai, à la satisfaction des autorités compétentes,
+que le régime a pris fin.
 Les autorités compétentes peuvent, à la demande du (de la) soussigné(e) et pour
-toutes raisons reconnues valables, proroger au-delà du délai de trente jours, à compter de la date de la demande de paiement, le délai dans lequel le (la) soussigné(e) est
-tenu(e) d’effectuer le paiement des sommes demandées. Les frais résultant de
-l’octroi de ce délai supplémentaire, notamment les intérêts, doivent être calculés de
-telle façon que leur montant soit équivalent à celui qui serait exigé à cet effet sur le
-marché monétaire et financier national.
+toutes raisons reconnues valables, proroger au-delà du délai de trente jours, à
+compter de la date de la demande de paiement, le délai dans lequel le (la)
+soussigné(e) est tenu(e) d’effectuer le paiement des sommes demandées. Les frais
+résultant de l’octroi de ce délai supplémentaire, notamment les intérêts, doivent être
+calculés de telle façon que leur montant soit équivalent à celui qui serait exigé à cet
+effet sur le marché monétaire et financier national.
 3. Le présent engagement est valable à compter du jour de son acceptation par le
 bureau de garantie. Le (la) soussigné(e) reste responsable du paiement de toute dette
 née à l’occasion de l’opération de transit communautaire ou commun couverte par le
@@ -10324,7 +10371,130 @@ présent engagement et ayant débuté avant la date de prise d’effet d’une r
 ou d’une résiliation de l’acte de cautionnement, même si le paiement en est exigé
 ultérieurement.
 4. Aux fins du présent engagement, le (la) soussigné(e) fait élection de domicile60
-dans chacun des pays visés au par. 1, à:
+dans chacun des pays visés au paragraphe 1, à:
+Pays
+
+Nom et prénom ou raison sociale et adresse complète
+
+...............................................
+
+..................................................................................
+
+Le (la) soussigné(e) reconnaît que toutes correspondances, significations et plus
+généralement toutes formalités ou procédures relatives au présent engagement
+adressées ou accomplies par écrit à l’un des domiciles élus seront acceptées et
+dûment remises à lui-même (elle-même).
+Le (la) soussigné(e) reconnaît la compétence des juridictions respectives des lieux
+où il (elle) a fait élection de domicile.
+
+60
+
+Lorsque la possibilité d’élection de domicile n’est pas prévue dans la législation d’un de
+ces pays, la caution désigne, dans ce pays, un mandataire autorisé à recevoir toutes communications qui lui sont destinées et les engagements prévus au paragraphe 4, deuxième
+et quatrième alinéas, doivent être stipulés mutatis mutandis. Les juridictions du lieu de
+domicile de la caution ou de ses mandataires sont compétentes pour connaître des litiges
+concernant le présent cautionnement.
+
+173
+
+0.631.242.04
+
+Régime général des douanes
+
+Le (la) soussigné(e) s’engage à maintenir les élections de domicile ou, s’il (si elle)
+est conduit(e) à modifier l’un ou plusieurs des domiciles élus, à en informer au
+préalable le bureau de garantie.
+Fait à ...................................................... ,
+
+le ............................................................
+
+(signature)61 ..................................................................................................................
+II. Acceptation du bureau de garantie
+Bureau de garantie ........................................................................................................
+Engagement de la caution accepté le .................................... pour couvrir l’opération
+de transit communautaire/commun ayant donné lieu à la déclaration de transit
+no ................................................... du .................................................. 62
+.......................................................................................................................................
+(Cachet et signature)
+
+61
+
+62
+
+174
+
+Le signataire doit faire précéder sa signature de la mention manuscrite suivante: «Bon à
+titre de caution pour le montant de ………………..», en indiquant le montant en toutes
+lettres.
+A compléter par le bureau de départ.
+
+Régime de transit commun. Conv.
+
+0.631.242.04
+Annexe C2
+
+Régime de transit commun/transit communautaire
+Acte de cautionnement
+Garantie isolée par titres
+I. Engagement de la caution
+1. Le (la) soussigné(e)63 ...............................................................................................
+domicilié(e) à64 .............................................................................................................
+se rend caution solidaire au bureau de garantie de .......................................................
+envers l’Union européenne (constituée du Royaume de Belgique, de la République
+de Bulgarie, de la République tchèque, du Royaume de Danemark, de la République
+fédérale d’Allemagne, de la République d’Estonie, de l’Irlande, de la République
+hellénique, du Royaume d’Espagne, de la République française, de la République de
+Croatie, de la République italienne, de la République de Chypre, de la République
+de Lettonie, de la République de Lituanie, du Grand-Duché de Luxembourg, de la
+Hongrie, de la République de Malte, du Royaume des Pays-Bas, de la République
+d’Autriche, de la République de Pologne, de la République portugaise, de la
+Roumanie, de la République de Slovénie, de la République slovaque, de la
+République de Finlande, du Royaume de Suède, du Royaume-Uni de GrandeBretagne et d’Irlande du Nord) et la République d’Islande, l’ancienne République
+yougoslave de Macédoine, le Royaume de Norvège, la République de Serbie, la
+Confédération suisse, la République de Turquie, la Principauté d’Andorre et la
+République de Saint-Marin65, pour tout ce dont un principal obligé est ou
+deviendrait débiteur envers les pays précités, tant en principal et additionnel que
+pour frais et accessoires, à l’exclusion des pénalités, au titre de la dette constituée
+des droits et des autres impositions applicables aux marchandises placées sous le
+régime de transit communautaire ou commun, à l’égard de laquelle le (la)
+soussigné(e) a consenti à engager sa responsabilité par la délivrance de titres de
+garantie isolée, et ce à concurrence d’un montant maximal de 7 000 EUR par titre.
+2. Le (la) soussigné(e) s’oblige à effectuer, à la première demande écrite des
+autorités compétentes des pays visés au paragraphe 1, le paiement des sommes
+demandées, jusqu’à concurrence de 7 000 EUR par titre de garantie isolée et sans
+pouvoir le différer au-delà d’un délai de trente jours à compter de la date de la
+demande, à moins qu’il (elle) ou toute autre personne intéressée n’établisse avant
+l’expiration de ce délai, à la satisfaction des autorités compétentes, que pour
+l’opération de transit considérée le régime a pris fin.
+Les autorités compétentes peuvent, à la demande du (de la) soussigné(e) et pour
+toutes raisons reconnues valables, proroger au-delà du délai de trente jours, à
+compter de la date de la demande de paiement, le délai dans lequel le (la)
+63
+64
+65
+
+Nom et prénom ou raison sociale.
+Adresse complète.
+Uniquement pour les opérations de transit communautaire.
+
+175
+
+0.631.242.04
+
+Régime général des douanes
+
+soussigné(e) est tenu(e) d’effectuer le paiement des sommes demandées. Les frais
+résultant de l’octroi de ce délai supplémentaire, notamment les intérêts, doivent être
+calculés de telle façon que leur montant soit équivalent à celui qui serait exigé à cet
+effet sur le marché monétaire et financier national.
+3. Le présent engagement est valable à compter du jour de son acceptation par le
+bureau de garantie. Le (la) soussigné(e) reste responsable du paiement de toute dette
+née à l’occasion des opérations de transit communautaire ou commun couvertes par
+le présent engagement et ayant débuté avant la date de prise d’effet d’une révocation
+ou d’une résiliation de l’acte de cautionnement, même si le paiement en est exigé
+ultérieurement.
+4. Aux fins du présent engagement, le (la) soussigné(e) fait élection de domicile66
+dans chacun des pays visés au paragraphe 1, à:
 Pays
 
 Nom et prénom ou raison sociale et adresse complète
@@ -10346,157 +10516,40 @@ Fait à ...................................................... ,
 
 le ............................................................
 
-(signature)61 ..................................................................................................................
-
-60
-
-61
-
-172
-
-Lorsque la possibilité d’élection de domicile n’est pas prévue dans la législation d’un de
-ces pays, la caution désigne, dans ce pays, un mandataire autorisé à recevoir toutes communications qui lui sont destinées et les engagements prévus au par. 4, deuxième et quatrième alinéas, doivent être stipulés mutatis mutandis. Les juridictions du lieu de domicile
-de la caution ou de ses mandataires sont compétentes pour connaître des litiges concernant le présent cautionnement.
-Le signataire doit faire précéder sa signature de la mention manuscrite suivante: «Bon à
-titre de caution pour le montant de ………………..», en indiquant le montant en toutes
-lettres.
-
-Régime de transit commun. Conv.
-
-0.631.242.04
-
-II. Acceptation du bureau de garantie
-Bureau de garantie ........................................................................................................
-Engagement de la caution accepté le .................................... pour couvrir l’opération
-de transit communautaire/commun ayant donné lieu à la déclaration de transit
-no .................................................... du .................................................. 62
-.......................................................................................................................................
-(Cachet et signature)
-
-62
-
-À compléter par le bureau de départ.
-
-173
-
-0.631.242.04
-
-Régime général des douanes
-
-Annexe C2
-
-Régime de transit commun/transit communautaire
-Acte de cautionnement
-Garantie isolée par titres
-I. Engagement de la caution
-1. Le (la) soussigné(e)63 ...............................................................................................
-domicilié(e) à64 .............................................................................................................
-se rend caution solidaire au bureau de garantie de .......................................................
-envers l’Union européenne (constituée du Royaume de Belgique, de la République
-de Bulgarie, de la République tchèque, du Royaume de Danemark, de la République
-fédérale d’Allemagne, de la République d’Estonie, de l’Irlande, de la République
-hellénique, du Royaume d’Espagne, de la République française, de la République de
-Croatie, de la République italienne, de la République de Chypre, de la République
-de Lettonie, de la République de Lituanie, du Grand-Duché de Luxembourg, de la
-Hongrie, de la République de Malte, du Royaume des Pays-Bas, de la République
-d’Autriche, de la République de Pologne, de la République portugaise, de la Roumanie, de la République de Slovénie, de la République slovaque, de la République
-de Finlande, du Royaume de Suède, du Royaume-Uni de Grande-Bretagne et
-d’Irlande du Nord) et la République d’Islande, l’ancienne République yougoslave de
-Macédoine, le Royaume de Norvège, la Confédération suisse, la République de
-Turquie, la Principauté d’Andorre et la République de Saint-Marin65, pour tout ce
-dont un principal obligé est ou deviendrait débiteur envers les pays précités, tant en
-principal et additionnel que pour frais et accessoires, à l’exclusion des pénalités, au
-titre de la dette constituée des droits et des autres impositions applicables aux marchandises placées sous le régime de transit communautaire ou commun, à l’égard de
-laquelle le (la) soussigné(e) a consenti à engager sa responsabilité par la délivrance
-de titres de garantie isolée, et ce à concurrence d’un montant maximal de 7000 EUR
-par titre.
-2. Le (la) soussigné(e) s’oblige à effectuer, à la première demande écrite des autorités compétentes des pays visés au paragraphe 1, le paiement des sommes demandées, jusqu’à concurrence de 7000 EUR par titre de garantie isolée et sans pouvoir le
-différer au-delà d’un délai de trente jours à compter de la date de la demande, à
-moins qu’il (elle) ou toute autre personne intéressée n’établisse avant l’expiration de
-ce délai, à la satisfaction des autorités compétentes, que pour l’opération de transit
-considérée le régime a pris fin.
-Les autorités compétentes peuvent, à la demande du (de la) soussigné(e) et pour
-toutes raisons reconnues valables, proroger au-delà du délai de trente jours, à compter de la date de la demande de paiement, le délai dans lequel le (la) soussigné(e) est
-63
-64
-65
-
-174
-
-Nom et prénom ou raison sociale.
-Adresse complète.
-Uniquement pour les opérations de transit communautaire.
-
-0.631.242.04
-
-Régime de transit commun. Conv.
-
-tenu(e) d’effectuer le paiement des sommes demandées. Les frais résultant de
-l’octroi de ce délai supplémentaire, notamment les intérêts, doivent être calculés de
-telle façon que leur montant soit équivalent à celui qui serait exigé à cet effet sur le
-marché monétaire et financier national.
-3. Le présent engagement est valable à compter du jour de son acceptation par le
-bureau de garantie. Le (la) soussigné(e) reste responsable du paiement de toute dette
-née à l’occasion des opérations de transit communautaire ou commun couvertes par
-le présent engagement et ayant débuté avant la date de prise d’effet d’une révocation
-ou d’une résiliation de l’acte de cautionnement, même si le paiement en est exigé
-ultérieurement.
-4. Aux fins du présent engagement, le (la) soussigné(e) fait élection de domicile66
-dans chacun des pays visés au par. 1, à:
-Pays
-
-Nom et prénom ou raison sociale et adresse complète
-
-...............................................
-
-..................................................................................
-
-Le (la) soussigné(e) reconnaît que toutes correspondances, significations et plus
-généralement toutes formalités ou procédures relatives au présent engagement
-adressées ou accomplies par écrit à l’un des domiciles élus seront acceptées et
-dûment remises à lui-même (elle-même).
-Le (la) soussigné(e) reconnaît la compétence des juridictions respectives des lieux
-où il (elle) a fait élection de domicile.
-Le (la) soussigné(e) s’engage à maintenir les élections de domicile ou, s’il (si elle)
-est conduit(e) à modifier l’un ou plusieurs des domiciles élus, à en informer au
-préalable le bureau de garantie.
-Fait à ...................................................... ,
-
-le .............................................................
-
 (signature)67 ..................................................................................................................
 
 66
 
 67
 
+176
+
 Lorsque la possibilité d’élection de domicile n’est pas prévue dans la législation d’un de
 ces pays, la caution désigne, dans ce pays, un mandataire autorisé à recevoir toutes communications qui lui sont destinées et les engagements prévus au paragraphe 4, deuxième
 et quatrième alinéas, doivent être stipulés mutatis mutandis. Les juridictions du lieu de
 domicile de la caution ou de ses mandataires sont compétentes pour connaître des litiges
 concernant le présent cautionnement.
-Le signataire doit faire précéder sa signature de la mention manuscrite suivante: «Garantie».
+Le signataire doit faire précéder sa signature de la mention manuscrite suivante: «Bon à
+titre de caution».
 
-175
+Régime de transit commun. Conv.
 
 0.631.242.04
-
-Régime général des douanes
 
 II. Acceptation du bureau de garantie
 Bureau de garantie ........................................................................................................
 Engagement de la caution accepté le ............................................................................
 .......................................................................................................................................
-(Cachet et signature)»
+(Cachet et signature)
 
-176
-
-Régime de transit commun. Conv.
+177
 
 0.631.242.04
+
+Régime général des douanes
+
 Annexe C3
 (recto)
-
 TC 32 - TITRE DE GARANTIE ISOLÉE
 
 A 000 000
@@ -10524,12 +10577,11 @@ agit en tant que principal obligé ………………………………………
 
 (verso)
 
-177
+178
+
+Régime de transit commun. Conv.
 
 0.631.242.04
-
-Régime général des douanes
-
 Annexe C4
 
 Régime de transit commun/transit communautaire
@@ -10541,23 +10593,30 @@ domicilié(e) à69 .............................................................
 se rend caution solidaire au bureau de garantie de .......................................................
 à concurrence d’un montant maximal de ......................................................................
 représentant 100/50/30 %70 du montant de référence envers l’Union européenne
-(constituée du Royaume de Belgique, de la République de Bulgarie, de la République tchèque, du Royaume de Danemark, de la République fédérale d’Allemagne,
-de la République d’Estonie, de l’Irlande, de la République hellénique, du Royaume
-d’Espagne, de la République française, de la République de Croatie, de la République italienne, de la République de Chypre, de la République de Lettonie, de la
-République de Lituanie, du Grand-Duché de Luxembourg, de la Hongrie, de la
+(constituée du Royaume de Belgique, de la République de Bulgarie, de la
+République tchèque, du Royaume de Danemark, de la République fédérale
+d’Allemagne, de la République d’Estonie, de l’Irlande, de la République hellénique,
+du Royaume d’Espagne, de la République française, de la République de Croatie, de
+la République italienne, de la République de Chypre, de la République de Lettonie,
+de la République de Lituanie, du Grand-Duché de Luxembourg, de la Hongrie, de la
 République de Malte, du Royaume des Pays-Bas, de la République d’Autriche, de la
-République de Pologne, de la République portugaise, de la Roumanie, de la République de Slovénie, de la République slovaque, de la République de Finlande, du
-Royaume de Suède, du Royaume-Uni de Grande-Bretagne et d’Irlande du Nord) et
-la République d’Islande, l’ancienne République yougoslave de Macédoine, le
-Royaume de Norvège, la Confédération suisse, la République de Turquie, la Principauté d’Andorre et la République de Saint-Marin71, pour tout ce
+République de Pologne, de la République portugaise, de la Roumanie, de la
+République de Slovénie, de la République slovaque, de la République de Finlande,
+du Royaume de Suède, du Royaume-Uni de Grande-Bretagne et d’Irlande du Nord)
+et la République d’Islande, l’ancienne République yougoslave de Macédoine, le
+Royaume de Norvège, la République de Serbie, la Confédération suisse, la
+République de Turquie, la Principauté d’Andorre et la République de Saint-Marin71,
+pour tout ce
 dont72 ............................................................................................................................
 est ou deviendrait débiteur envers les pays précités tant en principal et additionnel
-que pour frais et accessoires, à l’exclusion des pénalités, au titre de la dette constituée des droits et des autres impositions applicables aux marchandises décrites cidessous, placées sous le régime de transit communautaire ou commun.
-2. Le (la) soussigné(e) s’oblige à effectuer, à la première demande écrite des autorités compétentes des pays visés au point 1, le paiement des sommes demandées,
-jusqu’à concurrence du montant maximal précité et sans pouvoir le différer au-delà
-d’un délai de trente jours à compter de la date de la demande, à moins qu’il (elle) ou
-toute autre personne intéressée n’établisse, avant l’expiration de ce délai, à la satis-
-
+que pour frais et accessoires, à l’exclusion des pénalités, au titre de la dette
+constituée des droits et des autres impositions applicables aux marchandises décrites
+ci-dessous, placées sous le régime de transit communautaire ou commun.
+2. Le (la) soussigné(e) s’oblige à effectuer, à la première demande écrite des
+autorités compétentes des pays visés au point 1, le paiement des sommes
+demandées, jusqu’à concurrence du montant maximal précité et sans pouvoir le
+différer au-delà d’un délai de trente jours à compter de la date de la demande, à
+moins qu’il (elle) ou toute autre personne intéressée n’établisse, avant l’expiration
 68
 69
 70
@@ -10565,30 +10624,33 @@ toute autre personne intéressée n’établisse, avant l’expiration de ce dé
 
 72
 
-178
-
 Nom et prénom ou raison sociale.
 Adresse complète.
 Biffer les mentions inutiles.
-Biffer le nom des parties contractantes ou des États (Andorre et Saint-Marin) dont le
+Biffer le nom des parties contractantes ou des Etats (Andorre et Saint-Marin) dont le
 territoire ne sera pas emprunté. Les références à la Principauté d’Andorre et à la République de Saint-Marin ne valent qu’à l’égard des opérations de transit communautaire.
 Nom et prénom ou raison sociale et adresse complète du principal obligé.
 
+179
+
 0.631.242.04
 
-Régime de transit commun. Conv.
+Régime général des douanes
 
-faction des autorités compétentes, que pour l’opération de transit considérée le
-régime a pris fin.
+de ce délai, à la satisfaction des autorités compétentes, que pour l’opération de
+transit considérée le régime a pris fin.
 Les autorités compétentes peuvent, à la demande du (de la) soussigné(e) et pour
-toutes raisons reconnues valables, proroger au-delà du délai de trente jours, à compter de la date de la demande de paiement, le délai dans lequel le (la) soussigné(e) est
-tenu(e) d’effectuer le paiement des sommes demandées. Les frais résultant de
-l’octroi de ce délai supplémentaire, notamment les intérêts, doivent être calculés de
-telle façon que leur montant soit équivalent à celui qui serait exigé à cet effet sur le
-marché monétaire et financier national.
-Ce montant ne peut être diminué des sommes déjà payées en vertu du présent engagement que lorsque le (la) soussigné(e) est invité(e) à payer une dette née à l’occasion d’une opération de transit communautaire ou commun ayant débuté avant la
-réception de la demande de paiement précédente ou dans les trente jours qui suivent
-celle-ci.
+toutes raisons reconnues valables, proroger au-delà du délai de trente jours, à
+compter de la date de la demande de paiement, le délai dans lequel le (la)
+soussigné(e) est tenu(e) d’effectuer le paiement des sommes demandées. Les frais
+résultant de l’octroi de ce délai supplémentaire, notamment les intérêts, doivent être
+calculés de telle façon que leur montant soit équivalent à celui qui serait exigé à cet
+effet sur le marché monétaire et financier national.
+Ce montant ne peut être diminué des sommes déjà payées en vertu du présent
+engagement que lorsque le (la) soussigné(e) est invité(e) à payer une dette née à
+l’occasion d’une opération de transit communautaire ou commun ayant débuté avant
+la réception de la demande de paiement précédente ou dans les trente jours qui
+suivent celle-ci.
 3. Le présent engagement est valable à compter du jour de son acceptation par le
 bureau de garantie. Le (la) soussigné(e) reste responsable du paiement de toute dette
 née à l’occasion des opérations de transit communautaire ou commun couvertes par
@@ -10596,7 +10658,7 @@ le présent engagement et ayant débuté avant la date de prise d’effet d’un
 ou d’une résiliation de l’acte de cautionnement, même si le paiement en est exigé
 ultérieurement.
 4. Aux fins du présent engagement, le (la) soussigné(e) fait élection de domicile73
-dans chacun des pays visés au par. 1, à:
+dans chacun des pays visés au paragraphe 1, à:
 Pays
 
 Nom et prénom ou raison sociale et adresse complète
@@ -10607,11 +10669,14 @@ Nom et prénom ou raison sociale et adresse complète
 
 Le (la) soussigné(e) reconnaît que toutes correspondances, significations et plus
 généralement toutes formalités ou procédures relatives au présent engagement
-adressées ou accomplies par écrit à l’un des domiciles élus seront acceptées et dûment remises à lui-même (elle-même).
+adressées ou accomplies par écrit à l’un des domiciles élus seront acceptées et
+dûment remises à lui-même (elle-même).
 Le (la) soussigné(e) reconnaît la compétence des juridictions respectives des lieux
 où il (elle) a fait élection de domicile.
 
 73
+
+180
 
 Lorsque la possibilité d’élection de domicile n’est pas prévue dans la législation d’un de
 ces pays, la caution désigne, dans ce pays, un mandataire autorisé à recevoir toutes communications qui lui sont destinées et les engagements prévus au paragraphe 4, deuxième
@@ -10619,36 +10684,34 @@ et quatrième alinéas, doivent être stipulés mutatis mutandis. Les juridictio
 domicile de la caution ou de ses mandataires sont compétentes pour connaître des litiges
 concernant le présent cautionnement.
 
-179
+Régime de transit commun. Conv.
 
 0.631.242.04
-
-Régime général des douanes
 
 Le (la) soussigné(e) s’engage à maintenir les élections de domicile ou, s’il (si elle)
 est conduit(e) à modifier l’un ou plusieurs des domiciles élus, à en informer au
 préalable le bureau de garantie.
 Fait à ...................................................... ,
 
-le ............................................................
+le .............................................................
 
 (signature)74 ................................................................................................................
 II. Acceptation du bureau de garantie
 Bureau de garantie ........................................................................................................
 Engagement de la caution accepté le ............................................................................
 .......................................................................................................................................
-(Cachet et signature)»
+(Cachet et signature)
 
 74
-
-180
 
 Le signataire doit faire précéder sa signature de la mention manuscrite suivante: «Bon à
 titre de caution pour le montant de …», en indiquant le montant en toutes lettres.
 
+181
+
 0.631.242.04
 
-Régime de transit commun. Conv.
+Régime général des douanes
 
 Annexe C5
 
@@ -10680,8 +10743,8 @@ en lettres:
 
 7. Le bureau de garantie certifie que le principal obligé désigné ci-dessus a constitué une garantie globale valable pour les
 opérations de transit communautaire/commun empruntant les territoires douaniers indiqués ci-après dont le nom n’est pas
-biffé : COMMUNAUTE EUROPEENNE, ISLANDE, ANCIENNE RÉPUBLIQUE YOUGOSLAVE DE MACÉDOINE, NORVEGE, SUISSE,
-TURQUIE, ANDORRE (*), SAINT -MARIN(*),
+biffé : COMMUNAUTE EUROPEENNE, ISLANDE, ANCIENNE RÉPUBLIQUE YOUGOSLAVE DE MACÉDOINE, NORVEGE, SERBIE,
+SUISSE, TURQUIE, ANDORRE (*), SAINT -MARIN(*),
 
 8. Mentions particulières
 
@@ -10706,11 +10769,11 @@ A………………………., le………………………
 
 10. Personnes habilitées à signer les déclarations de transit communautaire/commun pour le principal obligé
 
-181
+182
 
 0.631.242.04
 
-Régime général des douanes
+Régime de transit commun. Conv.
 
 (verso)
 
@@ -10729,16 +10792,16 @@ habilitée
 12. Signature du principal
 obligé (1)
 
+)
+
 (1) Lorsque le principal obligé est une personne morale, le signataire dans la case 12 doit faire suivre sa signature de l'indication
 de ses nom, prénom et qualité
 
-182
-
-)
+183
 
 0.631.242.04
 
-Régime de transit commun. Conv.
+Régime général des douanes
 
 Annexe C6
 
@@ -10770,7 +10833,7 @@ Code monnaie :
 ses opérations de transit communautaire/commun empruntant les territoires douaniers indiqués ci-après dont le nom n’est pas
 biffé :
 COMMUNAUTE EUROPEENNE, ISLANDE, ANCIENNE RÉPUBLIQUE YOUGOSLAVE DE MACÉDOINE,
-NORVEGE, SUISSE, TURQUIE, ANDORRE (*), SAINT MARIN (*)
+NORVEGE, SERBIE, SUISSE, TURQUIE, ANDORRE (*), SAINT MARIN (*)
 7. Mentions particulières
 
 8. Délai de validité prolongé jusqu'au
@@ -10792,11 +10855,11 @@ A ………………………………, le ……………………
 9. Personnes habilitées à signer les déclarations de transit communautaire/commun
 pour le principal obligé
 
-183
+184
 
 0.631.242.04
 
-Régime général des douanes
+Régime de transit commun. Conv.
 
 (verso)
 
@@ -10815,16 +10878,17 @@ habilitée
 11. Signature du principal
 obligé (1)
 
+)
+
 (1) Lorsque le principal obligé est une personne morale, le signataire dans la case 11 doit faire suivre sa signature de l'indication
 de ses nom, prénom et qualité
 
-184
-
-)
-
-Régime de transit commun. Conv.
+185
 
 0.631.242.04
+
+Régime général des douanes
+
 Annexe C7
 
 Notice relative aux certificats de garantie globale et
@@ -10889,24 +10953,25 @@ personne habilitée, portée au verso du certificat.
 
 Toute personne inscrite au verso d’un certificat présenté à un bureau de
 départ est le représentant habilité du principal obligé.
-185
 
-0.631.242.04
+186
+
+Régime de transit commun. Conv.
 
 3.
 
-Régime général des douanes
+0.631.242.04
 
 Utilisation du certificat en cas de dérogation à l’interdiction de
 garantie globale
 
 Les modalités et mentions figurent au point 4 de l’annexe IV de l’appendice I.
 
-186
+187
 
 0.631.242.04
 
-Régime de transit commun. Conv.
+Régime général des douanes
 
 Appendice IV75
 
@@ -10949,15 +11014,15 @@ Art. 4
 
 75
 
+188
+
 Introduit par l’Ac. du 22 nov. 1996, approuvé par l’Ass. féd. le 7 déc. 1995, en vigueur
 depuis le 1er juil. 1996 (RO 1997 1055 1054; FF 1995 III 325). Mis à jour selon l’art. 6 de
 la D no 1/2000 de la Commission mixte CEE-AELE du 20 déc. 2000 (RO 2001 542).
 
-187
+Régime de transit commun. Conv.
 
 0.631.242.04
-
-Régime général des douanes
 
 Pour se procurer ces renseignements, l’autorité requise exerce les pouvoirs prévus
 par les dispositions législatives, réglementaires ou administratives applicables pour
@@ -11006,11 +11071,11 @@ l’acte a été transmis au destinataire.
 4. La demande de notification est établie selon le modèle figurant en annexe III du
 présent appendice.
 
-188
-
-Régime de transit commun. Conv.
+189
 
 0.631.242.04
+
+Régime général des douanes
 
 Exécution des demandes de recouvrement
 Art. 6
@@ -11053,11 +11118,11 @@ Art. 8
 Le titre permettant l’exécution du recouvrement de la créance est, le cas échéant et
 selon les dispositions en vigueur dans le pays où l’autorité requise a son siège,
 
-189
+190
+
+Régime de transit commun. Conv.
 
 0.631.242.04
-
-Régime général des douanes
 
 homologué, reconnu, complété ou remplacé par un titre permettant son exécution sur
 son territoire.
@@ -11091,11 +11156,11 @@ de droit en vigueur dans ce dernier. Cette action doit être notifiée par l’a
 requérante à l’autorité requise. Elle peut en outre être notifiée par l’intéressé à
 l’autorité requise.
 
-190
-
-Régime de transit commun. Conv.
+191
 
 0.631.242.04
+
+Régime général des douanes
 
 2. Dès que l’autorité requise a reçu la notification visée au par. 1, soit de la part de
 l’autorité requérante, soit de la part de l’intéressé, elle suspend la procédure
@@ -11136,12 +11201,13 @@ d’accepter le recouvrement d’une créance si elle estime qu’il peut porter
 atteinte à l’ordre public ou léser les intérêts essentiels du pays dans lequel
 elle a son siège;
 
-191
+192
 
-0.631.242.04
+Régime de transit commun. Conv.
+
 c)
 
-Régime général des douanes
+0.631.242.04
 
 de procéder au recouvrement de la créance lorsque l’autorité requérante n’a
 pas épuisé, sur le territoire du pays où elle a son siège, les voies d’exécution
@@ -11183,11 +11249,11 @@ Frais en matière d’assistance
 Art. 18
 Les pays renoncent de part et d’autre à toute restitution des frais résultant de l’assistance mutuelle qu’ils se prêtent en application du présent appendice.
 
-192
-
-Régime de transit commun. Conv.
+193
 
 0.631.242.04
+
+Régime général des douanes
 
 Toutefois, le pays où l’autorité requérante a son siège demeure responsable, à
 l’égard du pays où l’autorité requise a son siège, des conséquences pécuniaires
@@ -11209,24 +11275,20 @@ actes judiciaires ou extrajudiciaires.
 Art. 24 à 26
 (Le présent appendice ne contient pas d’art. 24 à 26)
 
-193
+194
+
+Régime de transit commun. Conv.
 
 0.631.242.04
-
-Régime général des douanes
-
 Annexe I
 
 Dispositions d’application
-Titre I:
-
-Champ d’application
-
+Titre I Champ d’application
 Art. 1
 1. La présente annexe détermine les modalités pratiques d’application de l’appendice IV.
 2. La présente annexe fixe également les modalités pratiques relatives à la conversion et au transfert des sommes recouvrées.
 
-Titre II:
+Titre II
 
 Demande de renseignements
 
@@ -11256,11 +11318,11 @@ L’autorité requise accuse réception par écrit (par exemple par télex ou pa
 de la demande de renseignements dans les plus brefs délais et en tout état de cause,
 dans les sept jours suivant celui de cette réception.
 
-194
-
-Régime de transit commun. Conv.
+195
 
 0.631.242.04
+
+Régime général des douanes
 
 Art. 5
 1. L’autorité requise transmet à l’autorité requérante les renseignements demandés
@@ -11289,7 +11351,7 @@ L’autorité requérante peut à tout moment retirer la demande de renseignemen
 qu’elle a transmise à l’autorité requise. La décision de retrait est communiquée par
 écrit (par exemple par télex ou par télécopie) à l’autorité requise.
 
-Titre III:
+Titre III
 
 Demande de notification
 
@@ -11300,11 +11362,11 @@ autorisé à formuler une telle demande.
 A la demande visée au premier alinéa doit être joint en double exemplaire l’acte (ou
 la décision) dont la notification est demandée.
 
-195
+196
+
+Régime de transit commun. Conv.
 
 0.631.242.04
-
-Régime général des douanes
 
 Art. 9
 La demande de notification peut viser toute personne physique ou morale qui, conformément aux dispositions en vigueur dans le pays où l’autorité requérante a son
@@ -11317,7 +11379,7 @@ vigueur dans le pays où elle a son siège.
 que celle-ci a été effectuée. Cette information s’effectue par le renvoi à l’autorité
 requérante de l’un des exemplaires de sa demande dûment complété par l’établissement de l’attestation figurant au verso.
 
-Titre IV:
+Titre IV
 Demande de recouvrement et/ou de prise de mesures conservatoires
 Art. 11
 1. La demande de recouvrement et/ou de prise de mesures conservatoires visée aux
@@ -11343,11 +11405,11 @@ dispositions en vigueur dans le pays où l’autorité requérante a son siège.
 
 2. Le cas échéant, l’autorité requérante indique à l’autorité requise les biens des personnes visées au par. 1 qui, à sa connaissance, sont détenus par une tierce personne.
 
-196
-
-Régime de transit commun. Conv.
+197
 
 0.631.242.04
+
+Régime général des douanes
 
 Art. 13
 1. L’autorité requérante indique les montants de la créance à recouvrer à la fois dans
@@ -11381,11 +11443,11 @@ recouvrement qui est intentée dans le pays où l’autorité requérante a son 
 notifiée par écrit (par exemple par télex ou par télécopie) par l’autorité requérante à
 l’autorité requise immédiatement après qu’elle a été informée de cette action.
 
-197
+198
+
+Régime de transit commun. Conv.
 
 0.631.242.04
-
-Régime général des douanes
 
 Art. 17
 1. Si la demande de recouvrement et/ou de prise de mesures conservatoires devient
@@ -11423,13 +11485,13 @@ des intérêts visés à l’art. 9, par. 2, de l’appendice IV, la créance es
 du pays où l’autorité requise a son siège sur la base du taux de change visé à
 l’art. 13, par. 2.
 
-198
-
-Régime de transit commun. Conv.
-
-Titre V:
+199
 
 0.631.242.04
+
+Titre V
+
+Régime général des douanes
 
 Dispositions générales et finales
 
@@ -11444,11 +11506,11 @@ Art. 21
 Les renseignements et autres éléments communiqués par l’autorité requise à
 l’autorité requérante sont établis dans la langue officielle ou l’une des langues officielles du pays où l’autorité requise a son siège.
 
-199
+200
 
 0.631.242.04
 
-Régime général des douanes
+Régime de transit commun. Conv.
 
 Annexe II de l’Appendice IV
 (art. 4 de l’appendice IV)
@@ -11512,14 +11574,14 @@ Autres autorités requises
 1
 2
 
-200
-
 Personne physique ou morale
 Biffer la mention inutile
 
+201
+
 0.631.242.04
 
-Régime de transit commun. Conv.
+Régime général des douanes
 
 Annexe III de l’Appendice IV
 (art. 5 de l’appendice IV)
@@ -11591,14 +11653,14 @@ créances
 1
 2
 
+202
+
 Biffer la mention inutile
 Personne physique ou morale
 
-201
-
 0.631.242.04
 
-Régime général des douanes
+Régime de transit commun. Conv.
 
 (Verso)
 Attestation
@@ -11618,16 +11680,16 @@ destinataire visé dans ladite demande pour les motifs suivants:
 77
 78
 
-202
-
 Biffer la mention inutile
 Indiquer avec précision si la notification a été faite au destinataire en personne ou selon
 une autre procédure.
 Biffer la mention inutile
 
+203
+
 0.631.242.04
 
-Régime de transit commun. Conv.
+Régime général des douanes
 
 Annexe IV de l’Appendice IV
 (art. 6 à 13 de l’appendice IV)
@@ -11682,11 +11744,6 @@ la monnaie
 du pays où l’autorité
 requise a son siège
 
-Autres
-renseignements
-
-Montant du principal3
-
 Date à partir de
 laquelle
 l’exécution est
@@ -11716,14 +11773,22 @@ Total
 
 (Signature)1
 
-a)
-
 Nome et
 adresse
 
 b)
 
 Détail des documents joints
+
+204
+
+Autres
+renseignements
+
+Montant du principal3
+
+a)
+
 1
 2
 3
@@ -11732,16 +11797,80 @@ Taux
 de change
 utilisé
 
-(Cachet officiel)
-
 Biffer la mention inutile
 Personne physique ou morale
 En cas de titre exécutoire global, indiquer le montant des créances de nature différente.
 
-203
+(Cachet officiel)
 
 0.631.242.04
 
-204
+Régime de transit commun. Conv.
+
+Champ d’application le 1er février 2016, complément79
+Etats parties
+
+Ratification
+Adhésion (A)
+
+Islande a
+Macédoine
+Norvège a
+Serbie
+Suisse a
+Turquie
+Union européenne b
+
+28 octobre
+28 mai
+31 juillet
+9 décembre
+28 octobre
+1er décembre
+15 juin
+
+Entrée en vigueur
+
+1987
+2015 A
+1987
+2015 A
+1987
+2012 A
+1987
+
+1er janvier
+1988
+1er juillet
+2015
+1er janvier
+1988
+1er février
+2016
+1er janvier
+1988
+1er décembre 2012
+1er janvier
+1988
+
+a
+b
+
+Membre de l’AELE.
+Membres de l’Union européenne: Allemagne, Autriche, Belgique, Bulgarie, Chypre,
+Croatie, Danemark, Espagne, Estonie, Finlande, France, Grèce, Hongrie, Irlande, Italie,
+Lettonie, Lituanie, Luxembourg, Malte, Pays-Bas, Pologne, Portugal, République tchèque,
+Roumanie, Royaume-Uni, Slovaque, Slovénie, Suède.
+
+79
+
+RO 2016 549. Une version du champ d’application mise à jour est publiée sur le site web
+du DFAE (www.dfae.admin.ch/traites).
+
+205
+
+0.631.242.04
+
+206
 
 Régime général des douanes

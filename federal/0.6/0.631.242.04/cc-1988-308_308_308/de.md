@@ -4,8 +4,8 @@ sr: "0.631.242.04"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/308_308_308"
 title: "Übereinkommen vom 20. Mai 1987 über ein gemeinsames Versandverfahren (mit Anlagen und Zusatzprotokoll)"
 lang: "de"
-version: "2015-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/308_308_308/20150701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1988-308_308_308-20150701-de-pdf-a.pdf"
+version: "2016-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/308_308_308/20160201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1988-308_308_308-20160201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 8. Oktober 19872
 Schweizerische Ratifikationsurkunde hinterlegt am 28. Oktober 1987
 In Kraft getreten am 1. Januar 1988
 
-(Stand am 1. Juli 2015)
+(Stand am 1. Februar 2016)
 
 Die Republik Österreich, die Republik Finnland, die Republik Island,
 das Königreich Norwegen, das Königreich Schweden und die Schweizerische
@@ -39,21 +39,22 @@ gemeinsamen Versandverfahrens für die Beförderung von Waren zwischen der
 Gemeinschaft und den EFTA-Ländern sowie auch zwischen den einzelnen EFTALändern angewandt wird, eine Vereinfachung bewirken würde,
 in der Erwägung, dass dieses Ziel am besten dadurch erreicht werden kann, dass das
 Versandverfahren, das gegenwärtig für die Beförderung von Waren innerhalb der
-Gemeinschaft, zwischen der Gemeinschaft und Österreich und der Schweiz sowie
-
-AS 1988 308.
-1 Das Übereink. umfasste ursprünglich folgende Vertragsparteien: Europäische
+AS 1988 308
+1
+Das Übereink. umfasste ursprünglich folgende Vertragsparteien: Europäische
 Wirtschaftsgemeinschaft, Republik Österreich, Republik Finnland, Republik Island,
 Königreich Norwegen, Königreich Schweden und Schweizerische Eidgenossenschaft.
 Die Republik Österreich, die Republik Finnland und das Königreich Schweden sind am
 1. Jan. 1995 den Europäischen Gemeinschaften beigetreten und sind seither nicht mehr
 selbständige Vertragsparteien des Übereink.
 Die Republik Polen, die Slowakische Republik, die Tschechische Republik und die
-Republik Ungarn sind dem Übereink. am 1. Juli 1996 beigetreten (siehe AS 1996 2508).
-Mit dem Beitritt zur Europäischen Union, sind diese vier Länder seit dem 1. Mai 2004
-nicht mehr selbständige Vertragsparteien des Übereinkommens.
-Die Republik Kroatien ist dem Übereink. am 1. Juli 2012 beigetreten (siehe AS 2013 81),
-die Republik Türkei am 1. Dez. 2012 (siehe AS 2013 827).
+Republik Ungarn sind dem Übereink. am 1. Juli 1996 beigetreten (AS 1996 2508). Mit
+dem Beitritt zur Europäischen Union, sind diese vier Länder seit dem 1. Mai 2004 nicht
+mehr selbständige Vertragsparteien des Übereinkommens.
+Die Republik Kroatien ist dem Übereink. am 1. Juli 2012 beigetreten (AS 2013 81), die
+Republik Türkei am 1. Dez. 2012 (AS 2013 827), die ehemalige jugoslawische Republik
+Mazdonien am 1. Juli 2015 (AS 2015 5967) und die Republik Serbien am 1. Febr. 2016
+(AS 2016 535).
 2
 Art. 1 Abs. 1 Bst. b des BB vom 8. Okt. 1987 (AS 1988 300).
 3
@@ -65,6 +66,7 @@ SR 0.631.242.03
 
 Zollordnung im Allgemeinen
 
+Gemeinschaft, zwischen der Gemeinschaft und Österreich und der Schweiz sowie
 zwischen Österreich und der Schweiz angewandt wird, auf diejenigen EFTA-Länder
 ausgedehnt wird, die dieses Verfahren noch nicht anwenden,
 in der Erwägung, dass zwischen Finnland, Norwegen und Schweden auch die Nordische Transitregelung Anwendung findet,
@@ -99,7 +101,7 @@ hergestellt worden sind, ohne dass ihnen Waren mit Herkunft aus Drittländern od
 
 2
 
-Fassung gemäss Anhang zur Empfehlung 1/ 91 des Gemischten Ausschusses
+Fassung gemäss Anhang zur Empfehlung 1/91 des Gemischten Ausschusses
 vom 19. Sept. 1991, in Kraft seit 1. Jan. 1993 (AS 1992 2241).
 
 Gemeinsames Versandverfahren. Übereink.
@@ -3413,6 +3415,7 @@ Rauchtabak, auch mit einem
 beliebigen Anteil an Tabakersatzstoffen
 
 53
+
 54
 
 64
@@ -3428,8 +3431,9 @@ Stück
 1000 Stück
 –
 
-Bereinigt gemäss Anhang Ziff. 1 des Beschlusses des Gemischten Ausschusses EU-EFTA
-vom 7. Nov. 2013, in Kraft getreten für die Schweiz seit 1. Jan. 2012 (AS 2014 3495).
+Bereinigt gemäss Anhang Ziff. 1 des Beschlusses des Gemischten Ausschusses EU–
+EFTA vom 7. Nov. 2013, in Kraft getreten für die Schweiz seit 1. Jan. 2012
+(AS 2014 3495).
 Werden die Versandangaben elektronisch übermittelt, wird der Code der empfindlichen
 Ware in Spalte 4 zusätzlich zu dem in Spalte 1 angegebenen HS-Code verwendet, sofern
 mit letzterem die Waren der Spalte 2 nicht zweifelsfrei beschrieben werden können.
@@ -4785,11 +4789,12 @@ ist gemäss den Erläuterungen in Anhang A6 zu erstellen und zu verwenden.
 Fassung gemäss Art. 1 Ziff. 6 und 7 des Beschlusses Nr. 1/2008 des Gemischten Ausschusses vom 16. Juni 2008 (AS 2009 1325). Bereinigt gemäss Art. 1 der Beschlüsse
 des Gemischten Ausschusses Nr. 3/2012 vom 26. Juni 2012 (AS 2013 81), Nr. 4/2012
 vom 26. Juni 2012 (AS 2013 827 977), Nr. 1/2013 vom 1. Juli 2013, in Kraft seit
-1. Juli 2013 (AS 2014 293), Nr. 2/2013 vom 7. Nov. 2013 (AS 2014 3495) und Nr.
-2/2015 vom 17. Juni 2015, in Kraft für die Schweiz seit 1. Juli 2015 (AS 2015 5967).
-Gemäss Art. 2 dieses Beschlusses dürfen die in den Anhängen C1, C2, C3, C4, C5 und
-C6 der Anlage III in der am 1. Dez. 2012 geltenden Fassung wiedergegebenen Vordrucke
-höchstens bis zum 1. Mai 2016 weiter verwendet werden, sofern die notwendigen geografischen Änderungen und die Änderungen hinsichtlich eines Wahldomizils oder eines Zustellungsbevollmächtigten entsprechend vorgenommen werden.
+1. Juli 2013 (AS 2014 293), Nr. 2/2013 vom 7. Nov. 2013 (AS 2014 3495), Nr. 2/2015
+vom 17. Juni 2015 (AS 2015 5967) und Nr. 4/2015 vom 26. Nov. 2015, in Kraft für die
+Schweiz seit 1. Febr. 2016 (AS 2016 535).
+Gemäss Art. 2 Ziff. 2 dieses Beschlusses dürfen die in den Anhängen C1, C2, C3, C4, C5
+und C6 der Anlage III wiedergegebenen Vordrucke höchstens bis zum 1. Mai 2016 weiter
+verwendet werden, sofern die notwendigen geografischen Änderungen und die Änderungen hinsichtlich eines Wahldomizils oder eines Zustellungsbevollmächtigten entsprechend vorgenommen werden.
 
 91
 
@@ -8221,37 +8226,37 @@ Angabe der Länder
 Der Ländercode ist der ISO-alpha-2 Code (ISO 3166-1).
 Folgende Codes sind zu verwenden:
 AT
-BE
-BG
-CH
-CY
-CZ
-DE
-DK
-EE
-ES
-FI
-FR
-GB
-GR
-HR
-138
-
 Österreich
+BE
 Belgien
+BG
 Bulgarien
+CH
 Schweiz
+CY
 Zypern
+CZ
 Tschechische Republik
+DE
 Deutschland
+DK
 Dänemark
+EE
 Estland
+ES
 Spanien
+FI
 Finnland
+FR
 Frankreich
+GB
 Vereinigtes Königreich
+GR
 Griechenland
+HR
 Kroatien
+
+138
 
 Gemeinsames Versandverfahren. Übereink.
 
@@ -8262,13 +8267,14 @@ IT
 LT
 LU
 LV
-MK57
+MK
 MT
 NL
 NO
 PL
 PT
 RO
+RS
 SE
 SI
 SK
@@ -8290,6 +8296,7 @@ Norwegen
 Polen
 Portugal
 Rumänien
+Serbien
 Schweden
 Slowenien
 Slowakei
@@ -8299,12 +8306,6 @@ Feld 53: Bestimmungsstelle (und Land)
 Es sind die für Feld 51 vorgesehenen Codes zu verwenden.
 B – Sprachencode
 Siehe Anhang B6 Titel III
-
-57
-
-Vorläufiger Code, der nicht die endgültige Bezeichnung des Landes vorwegnimmt,
-die nach Abschluss der derzeitigen Verhandlungen bei den Vereinten Nationen zugeteilt
-wird.
 
 139
 
@@ -8919,10 +8920,8 @@ erforderlich.
 
 Titel III:
 Tabelle der Sprachenvermerke und der entsprechenden Codes
-Sprachenvermerke
-
-Codes
-
+Sprachenvermerke Codes
+Beschränkte Geltung – 99200
 BG
 CS
 DA
@@ -8942,6 +8941,7 @@ NL
 PL
 PT
 RO
+RS
 SL
 SK
 FI
@@ -8970,6 +8970,7 @@ Beperkte geldigheid
 Ograniczona ważność
 Validez limitada
 Validità limitata
+Ограничена важност
 Omejena veljavnost
 Obmedzená platnosť
 Voimassa rajoitetusti
@@ -8979,40 +8980,29 @@ Takmarkað gildissvið
 Begrenset gyldighet
 Sınırlı Geçerli
 
-Beschränkte Geltung – 99200
-
 BG
 CS
 DA
 DE
 EE
-EL
-ES
-FR
-HR
-IT
 
 Освободено
 Osvobození
 Fritaget
 Befreiung
 Loobumine
-Απαλλαγή
-Dispensa
-Dispense
-Oslobođeno
-Dispensa
 
 Befreiung – 99201
 
 156
 
-0.631.242.04
-
 Gemeinsames Versandverfahren. Übereink.
 
-Sprachenvermerke
-
+EL
+ES
+FR
+HR
+IT
 LV
 LT
 HU
@@ -9022,6 +9012,7 @@ NL
 PL
 PT
 RO
+RS
 SL
 SK
 FI
@@ -9031,6 +9022,11 @@ IS
 NO
 TR
 
+Απαλλαγή
+Dispensa
+Dispense
+Oslobođeno
+Dispensa
 Derīgs bez paraksta
 Leista neplombuoti
 Mentesség
@@ -9040,6 +9036,7 @@ Vrijstelling
 Zwolnienie
 Dispensa
 Dispensă
+Ослобођење
 Opustitev
 Oslobodenie
 Vapautettu
@@ -9068,14 +9065,8 @@ NL
 PL
 PT
 RO
+RS
 SL
-SK
-FI
-SV
-EN
-IS
-NO
-TR
 
 Алтернативно доказателство
 Alternativní důkaz
@@ -9096,7 +9087,26 @@ Alternatief bewijs
 Alternatywny dowód
 Prova alternativa
 Probă alternativă
+Алтернативни доказ
 Alternativno dokazilo
+
+0.631.242.04
+
+Alternativnachweis – 99202
+
+157
+
+0.631.242.04
+SK
+FI
+SV
+EN
+IS
+NO
+TR
+
+Zollordnung im Allgemeinen
+
 Alternatívny dôkaz
 Vaihtoehtoinen todiste
 Alternativt bevis
@@ -9105,16 +9115,10 @@ Alternative proof
 Alternativt bevis
 Alternatif Kanıt
 
-Codes
-
-Alternativnachweis – 99202
-
-157
-
-0.631.242.04
-
-Sprachenvermerke
-
+Unstimmigkeiten: Stelle,
+bei der die Gestellung
+erfolgte (Name und Land)
+– 99203
 BG
 CS
 DA
@@ -9134,239 +9138,191 @@ NL
 PL
 PT
 RO
+RS
 SL
 SK
+FI
+SV
 
 158
 
-Zollordnung im Allgemeinen
-
-Codes
-
 Различни митническо учреждение,
-Unstimmigkeiten: Stelle, bei
-където стоките са представени
-der die Gestellung erfolgte
-(наименование и страна)
-(Name und Land) – 99203
+където стоките са представени (наименование и страна)
 Nesrovnalosti: úřad, kterému bylo
 zboží předloženo ……… (název a země)
-Forskelle: det sted, hvor varerne blev
-frembudt ……… (navn og land)
-Unstimmigkeiten: Stelle, bei der die
-Gestellung erfolgte ……… (Name und
-Land)
-Erinevused: asutus, kuhu kaup esitati
-……… (nimi ja riik)
-Διαφορές: εμπορεύματα προσκομισθέντα
-στο τελωνείο …… (΄Ονομα και χώρα)
-Diferencias: mercancías presentadas en la
-oficina ……… (nombre y país)
-Différences: marchandises présentées au
-bureau …… (nom et pays)
-Razlike: Carinarnica kojoj je roba
-podnesena … (naziv i zemlja)
-Differenze: ufficio al quale sono state
-presentate le merci ……… (nome e
-paese)
-Atšķirības: muitas iestāde, kurā preces
-tika uzrādītas (nosaukums un valsts)
-Skirtumai: įstaiga, kuriai pateiktos
-prekės (pavadinimas ir valstybė)
-Eltérések: hivatal, ahol az áruk
-bemutatása megtörtént ………
+Forskelle: det sted, hvor varerne blev frembudt ……… (navn og land)
+Unstimmigkeiten: Stelle, bei der die Gestellung erfolgte ………
+(Name und Land)
+Erinevused: asutus, kuhu kaup esitati ……… (nimi ja riik)
+Διαφορές: εμπορεύματα προσκομισθέντα στο τελωνείο ……
+(΄Ονομα και χώρα)
+Diferencias: mercancías presentadas en la oficina ……… (nombre y país)
+Différences: marchandises présentées au bureau …… (nom et pays)
+Razlike: Carinarnica kojoj je roba podnesena … (naziv i zemlja)
+Differenze: ufficio al quale sono state presentate le merci ………
+(nome e paese)
+Atšķirības: muitas iestāde, kurā preces tika uzrādītas (nosaukums un valsts)
+Skirtumai: įstaiga, kuriai pateiktos prekės (pavadinimas ir valstybė)
+Eltérések: hivatal, ahol az áruk bemutatása megtörtént ………
 (név és ország)
-Разлики: Испостава каде стоките се
-ставени на увид …… (назив и земја)
-Differenzi: uffiċċju fejn l-oġġetti kienu
-ppreżentati (isem u pajjiż)
-Verschillen: kantoor waar de goederen
-zijn aangebracht ……… (naam en land)
+Разлики: Испостава каде стоките се ставени на увид ……
+(назив и земја)
+Differenzi: uffiċċju fejn l-oġġetti kienu ppreżentati (isem u pajjiż)
+Verschillen: kantoor waar de goederen zijn aangebracht ………
+(naam en land)
 Niezgodności: urząd w którym przedstawiono towar ……… (nazwa i kraj)
-Diferenças: mercadorias apresentadas na
-estãncia ……… (nome e país)
-Diferenţe: mărfuri prezentate la biroul
-vamal ……… (nume şi ţara)
-Razlike: urad, pri katerem je bilo blago
-predloženo ……… (naziv in država)
-Nezrovnalosti: úrad, ktorému bol tovar
-dodaný ……… (názov a krajina)
-
-0.631.242.04
+Diferenças: mercadorias apresentadas na estãncia ……… (nome e país)
+Diferenţe: mărfuri prezentate la biroul vamal ……… (nume şi ţara)
+Разлике: царински орган којем је предата роба …… (назив и земља)
+Razlike: urad, pri katerem je bilo blago predloženo ………
+(naziv in država)
+Nezrovnalosti: úrad, ktorému bol tovar dodaný ……… (názov a krajina)
+Muutos: toimipaikka, jossa tavarat esitetty ……… (nimi ja maa)
+Avvikelse: tullkontor där varorna anmäldes ……… (namn och land)
 
 Gemeinsames Versandverfahren. Übereink.
 
-Sprachenvermerke
-
-FI
-SV
 EN
 IS
 NO
 TR
+
 BG
 CS
 DA
 DE
 EE
 EL
-
 ES
 FR
 HR
 IT
 LV
-
-Codes
-
-Muutos: toimipaikka, jossa tavarat esitetty
-……… (nimi ja maa)
-Avvikelse: tullkontor där varorna anmäldes ……… (namn och land)
-Unterschied: office where goods were
-presented ……… (name and country)
-Breying: tollstjóraskrifstofa þar sem
-vörum var framvísað ……… (nafn og
-land)
-Forskjell: det sted, hvor varerne blev
-frembudt ……… (navn og land)
-Değişiklikler: Eşyanın sunulduğu idare
-….... (adı ve ülkesi)
-Vermerk: Ausgang aus …… –
-Излизането от ……… подлежи на
-gemäss Verordnung/Richtlinie/
-ограничения или такси съгласно
-Регламент/Директива/Решение № …, Beschluss Nr. … Beschränkungen oder Abgaben unterVýstup ze ……… podléhá omezením
-worfen – 99204
-nebo dávkám podle nařízení/směrnice/
-rozhodnutí č …
-Udpassage fra ……… undergivet restriktioner eller afgifter i henhold til forordning/direktiv/afgørelse nr. …
-Ausgang aus ……… – gemäss Verordnung/Richtlinie/Beschluss Nr. … Beschränkungen oder Abgaben unterworfen
-Väljumine ……… on aluseks piirangutele
-ja/või maksudele vastavalt määrusele/
-direktiivile/otsusele nr. …
-Η έξοδος από …… υποβάλλεται σε
-περιοριορισμούς ή σε επιβαρύνσεις από
-τον Κανονισμό/την Οδηγία/την Απόφαση
-αριθ. …
-Salida de ……… sometida a restricciones
-o imposiciones en virtud del (de la)
-Reglamento/Directiva/Decisión no …
-Sortie de ……… soumise à des restrictions ou à des impositions par le règlement ou la directive/décision n° …
-Izlaz iz … podliježe ograničenjima
-ili pristojbama temeljem
-Uredbe/Direktive/Odluke br…
-Uscita dalla ……… soggetta a restrizioni
-o ad imposizioni a norma del(la) regolamento/direttiva/decisione n. …
-Izvešana no ………, piemērojot
-159
-
-0.631.242.04
-
-Sprachenvermerke
-
 LT
 HU
-
 MK
 MT
 NL
 PL
 
+0.631.242.04
+
+Unterschied: office where goods were presented ………
+(name and country)
+Breying: tollstjóraskrifstofa þar sem vörum var framvísað ………
+(nafn og land)
+Forskjell: det sted, hvor varerne blev frembudt ……… (navn og land)
+Değişiklikler: Eşyanın sunulduğu idare ….... (adı ve ülkesi)
+Vermerk: Ausgang aus …… –
+gemäss Verordnung/Richtlinie/
+Beschluss Nr. … Beschränkungen
+oder Abgaben unterworfen – 99204
+Излизането от ……… подлежи на ограничения или такси съгласно
+Регламент/Директива/Решение № …,
+Výstup ze ……… podléhá omezením nebo dávkám podle
+nařízení/směrnice/rozhodnutí č …
+Udpassage fra ……… undergivet restriktioner eller afgifter i henhold til
+forordning/direktiv/afgørelse nr. …
+Ausgang aus ……… – gemäss Verordnung/Richtlinie/Beschluss Nr. …
+Beschränkungen oder Abgaben unterworfen
+Väljumine ……… on aluseks piirangutele ja/või maksudele vastavalt
+määrusele/direktiivile/otsusele nr. …
+Η έξοδος από …… υποβάλλεται σε περιοριορισμούς ή σε επιβαρύνσεις
+από τον Κανονισμό/την Οδηγία/την Απόφαση αριθ. …
+Salida de ……… sometida a restricciones o imposiciones en virtud del
+(de la) Reglamento/Directiva/Decisión no …
+Sortie de ……… soumise à des restrictions ou à des impositions par le
+règlement ou la directive/décision n° …
+Izlaz iz … podliježe ograničenjima ili pristojbama temeljem
+Uredbe/Direktive/Odluke br…
+Uscita dalla ……… soggetta a restrizioni o ad imposizioni a norma del(la)
+regolamento/direttiva/decisione n. …
+Izvešana no ………, piemērojot ierobežojumus vai maksājumus saskaņā ar
+Regulu/ Direktīvu/Lēmumu No …,
+Išvežimui iš ……… taikomi apribojimai arba mokesčiai,
+nustatytiReglamentu/ Direktyva/Sprendimu Nr. …,
+A kilépés ……… területéről a … rendelet /irányelv/határozat szerinti
+korlátozás vagy teher megfizetésének kötelezettsége alá esik
+Излез од …………предмет на ограничувања или давачки согласно
+Уредба/Директива/Решение № …….
+Ħruġ mill-……… suġġett għall-restrizzjonijiet jew ħlasijiet taħt Regola/
+Direttiva/Deċiżjoni Nru …
+Bij uitgang uit de ……… zijn de beperkingen of heffingen van
+Verordening/Richtlijn/Besluit nr. … van toepassing.
+Wyprowadzenie z……… podlega ograniczeniom lub opłatom zgodnie z
+rozporządzeniem/dyrektywą/decyzją nr …
+
+159
+
+0.631.242.04
 PT
 RO
+RS
 SL
 SK
 FI
 SV
 EN
 IS
-
-160
-
-ierobežojumus vai maksājumus saskaņā ar
-Regulu/ Direktīvu/Lēmumu No …,
-Išvežimui iš ……… taikomi apribojimai
-arba mokesčiai, nustatytiReglamentu/
-Direktyva/Sprendimu Nr. …,
-A kilépés ……… területéről a … rendelet
-/irányelv/határozat szerinti korlátozás
-vagy teher megfizetésének kötelezettsége
-alá esik
-Излез од …………предмет на
-ограничувања или давачки согласно
-Уредба/Директива/Решение № …….
-Ħruġ mill-……… suġġett għallrestrizzjonijiet jew ħlasijiet taħt Regola/
-Direttiva/Deċiżjoni Nru …
-Bij uitgang uit de ……… zijn de beperkingen of heffingen van Verordening/
-Richtlijn/Besluit nr. … van toepassing.
-Wyprowadzenie z……… podlega ograniczeniom lub opłatom zgodnie z rozporządzeniem/dyrektywą/decyzją
-nr …
-Saída da ……… sujeita a restrições ou a
-imposições pelo(a) Regulamento/
-Directiva/Decisão n.º …
-Ieşire din……… supusă restricţiilor sau
-impunerilor în temeiul Regulamentului/
-Directivei/Deciziei nr …
-Iznos iz ……… zavezan omejitvam ali
-obveznim dajatvam na podlagi uredbe/direktive/odločbe št …
-Výstup z……… podlieha obmedzeniam
-alebo platbám podľa nariadenia/
-smernice/rozhodnutia č …"
-……… vientiin sovelletaan asetuksen/
-direktiivin ./päätöksen N:o … mukaisia
-rajoituksia tai maksuja
-Udpassage fra ……… undergivet
-restriktioner eller afgifter i henhold til
-forordning/direktiv/afgørelse nr. …
-Exit from ……… subject to restrictions
-or charges under Regulation/Directive/
-Decision No …
-Útflutningur frá ……… háð
-takmörkunum eða gjöldum samkvæmt
-reglugerð/
-
-Zollordnung im Allgemeinen
-
-Codes
-
-0.631.242.04
-
-Gemeinsames Versandverfahren. Übereink.
-
-Sprachenvermerke
-
 NO
 TR
 
 BG
+CS
+DA
+DE
+EE
+EL
+ES
+FR
+HR
+IT
+LV
+LT
+HU
+MK
+MT
+NL
+PL
+PT
+RO
+RS
 
-Codes
+160
 
-fyrirmælum/ákvörðun nr. …
-Udpassage fra ……… undergivet
-restriktioner eller afgifter i henhold til
+Zollordnung im Allgemeinen
+
+Saída da ……… sujeita a restrições ou a imposições pelo(a) Regulamento/
+Directiva/Decisão n.º …
+Ieşire din……… supusă restricţiilor sau impunerilor în temeiul
+Regulamentului/Directivei/Deciziei nr …
+Излаз из …………… подлеже ограничењима или дажбинама на
+основу Уредбе/Директиве/Одлуке бр…
+Iznos iz ……… zavezan omejitvam ali obveznim dajatvam na podlagi
+uredbe/direktive/odločbe št …
+Výstup z……… podlieha obmedzeniam alebo platbám podľa nariadenia/
+smernice/rozhodnutia č …"
+……… vientiin sovelletaan asetuksen/direktiivin ./päätöksen
+N:o … mukaisia rajoituksia tai maksuja
+Udpassage fra ……… undergivet restriktioner eller afgifter i henhold til
 forordning/direktiv/afgørelse nr. …
-Eşyanın ………’dan çıkışı .…. No.lu
-Tüzük/Direktif/Karar kapsamında kısıtlamalara veya mali yükümlülüklere
-tabidir
-
-SV
-EN
-IS
-NO
-TR
-
-Освободено от задължителен
-Befreiung von der verbindмаршрут
-lichen Beförderungsroute –
+Exit from ……… subject to restrictions or charges under
+Regulation/Directive/Decision No …
+Útflutningur frá ……… háð takmörkunum eða gjöldum samkvæmt
+reglugerð/fyrirmælum/ákvörðun nr. …
+Udpassage fra ……… undergivet restriktioner eller afgifter i henhold til
+forordning/direktiv/afgørelse nr. …
+Eşyanın ………’dan çıkışı .…. No.lu Tüzük/Direktif/Karar kapsamında
+kısıtlamalara veya mali yükümlülüklere tabidir
+Befreiung von der
+verbindlichen
+Beförderungsroute – 99205
+Освободено от задължителен маршрут
 Osvobození od stanovené trasy
-99205
 fritaget for bindende transportrute
-Befreiung von der verbindlichen
-Beförderungsroute
+Befreiung von der verbindlichen Beförderungsroute
 Ettenähtud marsruudist loobutud
-Απαλλαγή από την υποχρέωση τήρησης
-συγκεκριμένης διαδρομής
+Απαλλαγή από την υποχρέωση τήρησης συγκεκριμένης διαδρομής
 Dispensa de itinerario obligatorio
 Dispense d’itinéraire contraignant
 Oslobođeno od propisanog plana puta
@@ -9374,83 +9330,18 @@ Dispensa dall’itinerario vincolante
 Atļauts novirzīties no noteiktā maršruta
 Leista nenustatyti maršruto
 Előírt útvonal alól mentesítve
-Изземање од пропишан правец на
-движење
+Изземање од пропишан правец на движење
 Tneħħija ta` l-itinerarju preskitt
 Geen verplichte route
 Zwolniony z wiążącej trasy przewozu
 Dispensa de itinerario obligatorio
 Dispensă de la itinerarul obligatoriu
-Opustitev predpisane poti
-Oslobodenie od predpísanej trasy
-Vapautettu sitovan kuljetusreitin
-noudattamisesta
-Befrielse från bindande färdväg
-Prescribed itinerary waived
-Undanþága frá bindandi flutningsleið
-Fritak for bindende reiserute
-Zorunlu Güzergahtan Vazgeçme
-
-BG
-CS
-DA
-DE
-
-Одобрен изпращач
-Schválený odesílatel
-Godkendt afsender
-Zugelassener Versender
-
-CS
-DA
-DE
-EE
-EL
-ES
-FR
-HR
-IT
-LV
-LT
-HU
-MK
-MT
-NL
-PL
-PT
-RO
-SL
-SK
-FI
-
-Zugelassener Versender –
-99206
-
-161
+Ослобођено од прописаног плана пута
 
 0.631.242.04
 
-Sprachenvermerke
+Gemeinsames Versandverfahren. Übereink.
 
-Zollordnung im Allgemeinen
-
-Codes
-
-EE
-EL
-ES
-FR
-HR
-IT
-LV
-LT
-HU
-MK
-MT
-NL
-PL
-PT
-RO
 SL
 SK
 FI
@@ -9460,6 +9351,50 @@ IS
 NO
 TR
 
+Opustitev predpisane poti
+Oslobodenie od predpísanej trasy
+Vapautettu sitovan kuljetusreitin noudattamisesta
+Befrielse från bindande färdväg
+Prescribed itinerary waived
+Undanþága frá bindandi flutningsleið
+Fritak for bindende reiserute
+Zorunlu Güzergahtan Vazgeçme
+Zugelassener
+Versender – 99206
+
+BG
+CS
+DA
+DE
+EE
+EL
+ES
+FR
+HR
+IT
+LV
+LT
+HU
+MK
+MT
+NL
+PL
+PT
+RO
+RS
+SL
+SK
+FI
+SV
+EN
+IS
+NO
+TR
+
+Одобрен изпращач
+Schválený odesílatel
+Godkendt afsender
+Zugelassener Versender
 Volitatud kaubasaatja
 Εγκεκριμένος αποστολέας
 Expedidor autorizado
@@ -9475,6 +9410,7 @@ Toegelaten afzender
 Upoważniony nadawca
 Expedidor autorizado
 Expeditor agreat
+Овлашћени пошиљалац
 Pooblaščeni pošiljatelj
 Schválený odesílatel
 Valtuutettu lähettäjä
@@ -9483,10 +9419,23 @@ Authorised consignor
 Viðurkenndur sendandi
 Autorisert avsender
 İzinli Gönderici
+Freistellung von der
+Unterschriftsleistung – 99207
 
 BG
 CS
 DA
+
+Освободен от подпис
+Podpis se nevyžaduje
+Fritaget for underskrift
+
+161
+
+0.631.242.04
+
+Zollordnung im Allgemeinen
+
 DE
 EE
 EL
@@ -9503,14 +9452,16 @@ NL
 PL
 PT
 RO
+RS
 SL
 SK
 FI
+SV
+EN
+IS
+NO
+TR
 
-Освободен от подпис
-Freistellung von der UnterPodpis se nevyžaduje
-schriftsleistung – 99207
-Fritaget for underskrift
 Freistellung von der Unterschriftsleistung
 Allkirjanõudest loobutud
 Δεν απαιτείται υπογραφή
@@ -9527,26 +9478,10 @@ Van ondertekening vrijgesteld
 Zwolniony ze składania podpisu
 Dispensada a assinatura
 Dispensă de semnătură
+Ослобођено од потписа
 Opustitev podpisa
 Oslobodenie od podpisu
 Vapautettu allekirjoituksesta
-
-162
-
-0.631.242.04
-
-Gemeinsames Versandverfahren. Übereink.
-
-Sprachenvermerke
-
-Codes
-
-SV
-EN
-IS
-NO
-TR
-
 Befrielse från underskrift
 Signature waived
 Undanþegið undirskrift
@@ -9554,96 +9489,53 @@ Fritaget for underskrift
 İmzadan Vazgeçme
 
 BG
+CS
+DA
+DE
+EE
+EL
+ES
+FR
+HR
+IT
+LV
+LT
+HU
+MK
+MT
+NL
+PL
+PT
 
-ЗАБРАНЕНО ОБЩО
 GESAMTBÜRGSCHAFT
-ОБЕЗПЕЧЕНИЕ
 UNTERSAGT – 99208
+ЗАБРАНЕНО ОБЩО ОБЕЗПЕЧЕНИЕ
 ZÁKAZ GLOBÁLNÍ ZÁRUKY
 FORBUD MOD SAMLET KAUTION
 GESAMTBÜRGSCHAFT UNTERSAGT
-ÜLDTAGATISE KASUTAMINE
-KEELATUD
-ΑΠΑΓΟΡΕΥΕΤΑΙ Η ΣΥΝΟΛΙΚΗ
-ΕΓΓΥΗΣΗ
+ÜLDTAGATISE KASUTAMINE KEELATUD
+ΑΠΑΓΟΡΕΥΕΤΑΙ Η ΣΥΝΟΛΙΚΗ ΕΓΓΥΗΣΗ
 GARANTÍA GLOBAL PROHIBIDA
 GARANTIE GLOBALE INTERDITE
-ZABRANJENO ZAJEDNIČKO
-JAMSTVO
+ZABRANJENO ZAJEDNIČKO JAMSTVO
 GARANZIA GLOBALE VIETATA
 VISPĀRĒJS GALVOJUMS AIZLIEGTS
-NAUDOTI BENDRĄJĄ GARANTIJĄ
-UŽDRAUSTA
+NAUDOTI BENDRĄJĄ GARANTIJĄ UŽDRAUSTA
 ÖSSZKEZESSÉG TILALMA
-ЗАБРАНА ЗА УПОТРЕБА НА
-ОПШТА ГАРАНЦИЈА
-MHUX PERMESSA GARANZIJA
-KOMPRENSIVA
-DOORLOPENDE ZEKERHEID
-VERBODEN
-ZAKAZ KORZYSTANIA Z
-GWARANCJI GENERALNEJ
+ЗАБРАНА ЗА УПОТРЕБА НА ОПШТА ГАРАНЦИЈА
+MHUX PERMESSA GARANZIJA KOMPRENSIVA
+DOORLOPENDE ZEKERHEID VERBODEN
+ZAKAZ KORZYSTANIA Z GWARANCJI GENERALNEJ
 GARANTÍA GLOBAL PROHIBIDA
-GARANŢIA GLOBALĂ INTERZISĂ
-PREPOVEDANO SKUPNO
-ZAVAROVANJE
-ZÁKAZ GLOBÁLNÍ ZÁRUKY
-YLEISVAKUUDEN KÄYTTÖ
-KIELLETTY
-SAMLAD SÄKERHET FÖRBJUDEN
-COMPREHENSIVE GUARANTEE
-PROHIBITED
-ALLSHERJARTRYGGING BÖNNUÐ
-FORBUD MOT BRUK AV
-UNIVERSALGARANTI
-KAPSAMLI TEMINAT
 
-CS
-DA
-DE
-EE
-EL
-ES
-FR
-HR
-IT
-LV
-LT
-HU
-MK
-MT
-NL
-PL
-PT
-RO
-SL
-SK
-FI
-SV
-EN
-IS
-NO
-TR
-
-163
+162
 
 0.631.242.04
 
-Sprachenvermerke
+Gemeinsames Versandverfahren. Übereink.
 
-Zollordnung im Allgemeinen
-
-Codes
-
-YASAKLANMIŞTIR
-BG
-
-MK
-MT
-NL
-PL
-PT
 RO
+RS
 SL
 SK
 FI
@@ -9653,68 +9545,18 @@ IS
 NO
 TR
 
-ИЗПОЛЗВАНЕ БЕЗ
-UNBESCHRÄNKTE
-ОГРАНИЧЕНИЯ
-VERWENDUNG – 99209
-NEOMEZENÉ POUŽITÍ
-UBEGRÆNSET ANVENDELSE
-UNBESCHRÄNKTE VERWENDUNG
-PIIRAMATU KASUTAMINE
-ΑΠΕΡΙΟΡΙΣΤΗ ΧΡΗΣΗ
-UTILIZACIÓN NO LIMITADA
-UTILISATION NON LIMITEE
-NEOGRANIČENA UPORABA
-UTILIZZAZIONE NON LIMITATA
-NEIEROBEŽOTS IZMANTOJUMS
-NEAPRIBOTAS NAUDOJIMAS
-KORLÁTOZÁS ALÁ NEM ESŐ
-HASZNÁLAT
-УПОТРЕБА БЕЗ ОГРАНИЧУВАЊЕ
-UŻU MHUX RISTRETT
-GEBRUIK ONBEPERKT
-NIEOGRANICZONE KORZYSTANIE
-UTILIZAÇÃO ILIMITADA
-UTILIZARE NELIMITATĂ
-NEOMEJENA UPORABA
-NEOBMEDZENÉ POUŽITIE
-KÄYTTÖÄ EI RAJOITETTU
-OBEGRÄNSAD ANVÄNDNING
-UNRESTRICTED USE
-ÓTAKMÖRKUÐ NOTKUN
-UBEGRENSET BRUK
-KISITLANMAMIŞ KULLANIM
+GARANŢIA GLOBALĂ INTERZISĂ
+ЗАБРАЊЕНО ЗАЈЕДНИЧКО ОБЕЗБЕЂЕЊЕ
+PREPOVEDANO SKUPNO ZAVAROVANJE
+ZÁKAZ GLOBÁLNÍ ZÁRUKY
+YLEISVAKUUDEN KÄYTTÖ KIELLETTY
+SAMLAD SÄKERHET FÖRBJUDEN
+COMPREHENSIVE GUARANTEE PROHIBITED
+ALLSHERJARTRYGGING BÖNNUÐ
+FORBUD MOT BRUK AV UNIVERSALGARANTI
+KAPSAMLI TEMINAT YASAKLANMIŞTIR
 
 BG
-CS
-DA
-DE
-EE
-EL
-ES
-FR
-HR
-IT
-LV
-LT
-HU
-MK
-
-Издаден впоследствие
-Vystaveno dodatečně
-Udstedt efterfoelgende
-Nachträglich ausgestellt
-Välja antud tagasiulatuvalt
-Εκδοθέν εκ των υστέρων
-Expedido a posteriori
-Délivré a posteriori
-Izdano naknadno
-Rilasciato a posteriori
-Izsniegts retrospektīvi
-Retrospektyvusis išdavimas
-Kiadva visszamenőleges hatállyal
-Дополнително издадено
-
 CS
 DA
 DE
@@ -9727,25 +9569,13 @@ IT
 LV
 LT
 HU
-
-164
-
-Nachträglich ausgestellt –
-99210
-
-0.631.242.04
-
-Gemeinsames Versandverfahren. Übereink.
-
-Sprachenvermerke
-
-Codes
-
+MK
 MT
 NL
 PL
 PT
 RO
+RS
 SL
 SK
 FI
@@ -9755,11 +9585,93 @@ IS
 NO
 TR
 
+UNBESCHRÄNKTE
+VERWENDUNG – 99209
+ИЗПОЛЗВАНЕ БЕЗ ОГРАНИЧЕНИЯ
+NEOMEZENÉ POUŽITÍ
+UBEGRÆNSET ANVENDELSE
+UNBESCHRÄNKTE VERWENDUNG
+PIIRAMATU KASUTAMINE
+ΑΠΕΡΙΟΡΙΣΤΗ ΧΡΗΣΗ
+UTILIZACIÓN NO LIMITADA
+UTILISATION NON LIMITEE
+NEOGRANIČENA UPORABA
+UTILIZZAZIONE NON LIMITATA
+NEIEROBEŽOTS IZMANTOJUMS
+NEAPRIBOTAS NAUDOJIMAS
+KORLÁTOZÁS ALÁ NEM ESŐ HASZNÁLAT
+УПОТРЕБА БЕЗ ОГРАНИЧУВАЊЕ
+UŻU MHUX RISTRETT
+GEBRUIK ONBEPERKT
+NIEOGRANICZONE KORZYSTANIE
+UTILIZAÇÃO ILIMITADA
+UTILIZARE NELIMITATĂ
+НЕОГРАНИЧЕНА УПОТРЕБА
+NEOMEJENA UPORABA
+NEOBMEDZENÉ POUŽITIE
+KÄYTTÖÄ EI RAJOITETTU
+OBEGRÄNSAD ANVÄNDNING
+UNRESTRICTED USE
+ÓTAKMÖRKUÐ NOTKUN
+UBEGRENSET BRUK
+KISITLANMAMIŞ KULLANIM
+
+BG
+CS
+
+Издаден впоследствие
+Vystaveno dodatečně
+
+Nachträglich ausgestellt – 99210
+
+163
+
+0.631.242.04
+DA
+DE
+EE
+EL
+ES
+FR
+HR
+IT
+LV
+LT
+HU
+MK
+MT
+NL
+PL
+PT
+RO
+RS
+SL
+SK
+FI
+SV
+EN
+IS
+NO
+TR
+
+Udstedt efterfoelgende
+Nachträglich ausgestellt
+Välja antud tagasiulatuvalt
+Εκδοθέν εκ των υστέρων
+Expedido a posteriori
+Délivré a posteriori
+Izdano naknadno
+Rilasciato a posteriori
+Izsniegts retrospektīvi
+Retrospektyvusis išdavimas
+Kiadva visszamenőleges hatállyal
+Дополнително издадено
 Maħruġ b’mod retrospettiv
 Achteraf afgegeven
 Wystawione retrospektywnie
 Emitido a posteriori
 Eliberat ulterior
+Накнадно издато
 Izdano naknadno
 Vyhotovené dodatočne
 Annettu jälkikäteen
@@ -9787,15 +9699,6 @@ MT
 NL
 PL
 PT
-RO
-SL
-SK
-FI
-SV
-EN
-IS
-NO
-TR
 
 Разни
 Různí
@@ -9815,7 +9718,30 @@ Diversi
 Diverse
 Różne
 Diversos
+
+Zollordnung im Allgemeinen
+
+Verschiedene – 99211
+
+164
+
+0.631.242.04
+
+Gemeinsames Versandverfahren. Übereink.
+
+RO
+RS
+SL
+SK
+FI
+SV
+EN
+IS
+NO
+TR
+
 Diverse
+Разно
 Razno
 Rôzni
 Useita
@@ -9825,26 +9751,10 @@ Various
 Diverse
 Çeşitli
 
-Verschiedene – 99211
-
 BG
 CS
 DA
 DE
-
-Насипно
-Volnĕ loženo
-Bulk
-Unverpackte Waren
-
-Unverpackte Waren – 99212
-
-165
-
-0.631.242.04
-
-Sprachenvermerke
-
 EE
 EL
 ES
@@ -9860,6 +9770,7 @@ NL
 PL
 PT
 RO
+RS
 SL
 SK
 FI
@@ -9869,6 +9780,10 @@ IS
 NO
 TR
 
+Насипно
+Volnĕ loženo
+Bulk
+Unverpackte Waren
 Pakendamata
 χύμα
 A granel
@@ -9884,6 +9799,7 @@ Los gestort
 Luzem
 A granel
 Vrac
+Расуто
 Razsuto
 Voľne
 Irtotavaraa
@@ -9896,6 +9812,18 @@ Dökme
 BG
 CS
 DA
+
+Изпращач
+Odesílatel
+Afsender
+
+Unverpackte Waren – 99212
+
+Versender – 99213
+
+165
+
+0.631.242.04
 DE
 EE
 EL
@@ -9912,13 +9840,18 @@ NL
 PL
 PT
 RO
+RS
 SL
 SK
 FI
+SV
+EN
+IS
+NO
+TR
 
-Изпращач
-Odesílatel
-Afsender
+Zollordnung im Allgemeinen
+
 Versender
 Saatja
 αποστολέας
@@ -9935,32 +9868,10 @@ Afzender
 Nadawca
 Expedidor
 Expeditor
+Пошиљалац
 Pošiljatelj
 Odosielateľ
 Lähettäjä
-
-166
-
-Zollordnung im Allgemeinen
-
-Codes
-
-Versender – 99213
-
-0.631.242.04
-
-Gemeinsames Versandverfahren. Übereink.
-
-Sprachenvermerke
-
-SV
-EN
-IS
-NO
-TR
-
-Codes
-
 Avsändare
 Consignor
 Sendandi
@@ -9985,10 +9896,16 @@ Anlage 3 von Anhang I des Einheitspapier-Übereinkommens den Vertragsparteien fr
 C. Bei Verwendung von Ergänzungsvordrucken
 –
 
+166
+
 sind die nicht verwendeten Felder «Packstücke und Warenbezeichnung» so
 durchzustreichen, dass jede spätere Benutzung ausgeschlossen ist;
 
+Gemeinsames Versandverfahren. Übereink.
+
 –
+
+0.631.242.04
 
 sind die Felder 32 «Positionsnummer», 33 «Warennummer», 35 «Rohmasse
 (kg)», 38 «Eigenmasse (kg)» und 44 «Besondere Vermerke/Vorgelegte Unterlagen/Bescheinigungen und Genehmigungen» auf dem verwendeten Vordruck für die Versandanmeldung durchzustreichen; das Feld 31 «Packstücke
@@ -10121,8 +10038,8 @@ Gemeinsames/Gemeinschaftliches Versandverfahren
 Bürgschaftsurkunde
 Einzelsicherheit
 I. Bürgschaftserklärung
-1. Der/Die Unterzeichnete58 ........................................................................................
-mit Wohnsitz in59 ..........................................................................................................
+1. Der/Die Unterzeichnete57 ........................................................................................
+mit Wohnsitz in58 ..........................................................................................................
 leistet hiermit bei der Zollstelle der Bürgschaftsleistung .............................................
 bis zum Höchstbetrag von ............................................................................................
 selbstschuldnerische Bürgschaft gegenüber der Europäischen Union (bestehend aus
@@ -10134,7 +10051,8 @@ der Republik Lettland, der Republik Litauen, dem Grossherzogtum Luxemburg,
 Ungarn, der Republik Malta, dem Königreich der Niederlande, der Republik Österreich, der Republik Polen, der Portugiesischen Republik, Rumänien, der Republik
 Slowenien, der Slowakischen Republik, der Republik Finnland, dem Königreich
 Schweden, dem Vereinigten Königreich Grossbritannien und Nordirland) sowie
-gegenüber der Republik Island, der ehemaligen jugoslawischen Republik Mazedonien, dem Königreich Norwegen, der Schweizerischen Eidgenossenschaft, der Republik Türkei, dem Fürstentum Andorra und der Republik San Marino60, für die Beträge, die der Hauptverpflichtete61 ....................................................................................
+gegenüber der Republik Island, der ehemaligen jugoslawischen Republik Mazedonien, dem Königreich Norwegen, der Republik Serbien, der Schweizerischen Eidgenossenschaft, der Republik Türkei, dem Fürstentum Andorra und der Republik San
+Marino59, für die Beträge, die der Hauptverpflichtete60 ...............................................
 den genannten Ländern an Zöllen und anderen Abgaben sowohl bezüglich der
 Haupt- und Nebenverbindlichkeiten als auch der Kosten und der Zuschläge für die
 nachstehend bezeichneten Waren, die in das gemeinschaftliche/gemeinsame Versandverfahren bei der Abgangsstelle .............................................................................
@@ -10142,13 +10060,13 @@ nachstehend bezeichneten Waren, die in das gemeinschaftliche/gemeinsame Versandv
 zu der Bestimmungsstelle ..............................................................................................
 überführt werden, mit Ausnahme von Geldstrafen oder Bussgeldern schuldet oder
 schulden wird.
-Warenbezeichnung: ......................................................................................................
+Warenbezeichnung .......................................................................................................
 
+57
 58
 59
-60
 
-61
+60
 
 Name und Vorname oder Firma.
 Vollständige Anschrift.
@@ -10174,7 +10092,7 @@ wird.
 3. Diese Bürgschaftserklärung ist vom Tag ihrer Annahme durch die Stelle der
 Bürgschaftsleistung an verbindlich. Der/die Unterzeichnete haftet weiter für die
 Erfüllung der Schuld, die im Verlauf des gemeinschaftlichen/gemeinsamen Versandverfahrens im Rahmen dieser Verpflichtung entstanden ist, wenn dieses Verfahren vor dem Zeitpunkt des Wirksamwerdens einer Kündigung der Bürgschaftsurkunde begonnen hat; dies gilt auch dann, wenn die Zahlung später gefordert wird.
-4. Für diese Bürgschaftserklärung begründet der/die Unterzeichnete ein Wahldomizil62 in allen in Absatz 1 genannten Ländern:
+4. Für diese Bürgschaftserklärung begründet der/die Unterzeichnete ein Wahldomizil61 in allen in Absatz 1 genannten Ländern:
 Land
 
 Name und Vorname bzw. Firma und vollständige Anschrift
@@ -10185,10 +10103,12 @@ Name und Vorname bzw. Firma und vollständige Anschrift
 
 Der (die) Unterzeichnete erkennt an, dass alle Förmlichkeiten oder Verfahrensmassnahmen, die diese Bürgschaftserklärung betreffen und an einem der Wahldomizile
 schriftlich vorgenommen werden, insbesondere Postsendungen und Zustellungen,
-für ihn (sie) verbindlich sind.
+für ihn (sie) verbindlich sind. Der/die Unterzeichnete erkennt an, dass alle Förmlichkeiten oder Verfahrensmassnahmen, die diese Bürgschaftserklärung betreffen
+und an einem der Wahldomizile schriftlich vorgenommen werden, insbesondere
+Postsendungen und Zustellungen, für ihn/sie verbindlich sind.
 Der/die Unterzeichnete erkennt als Gerichtsstand den Ort der Gerichte der Wahldomizile an.
 
-62
+61
 
 174
 
@@ -10208,18 +10128,18 @@ der Bürgschaftsleistung zu ändern.
 
 den ..........................................................
 
-(Unterschrift)63 .............................................................................................................
+(Unterschrift)62 .............................................................................................................
 II. Annahme durch die Stelle der Bürgschaftsleistung
 Zollstelle der Bürgschaftsleistung. ...............................................................................
 Bürgschaftserklärung angenommen am ............................ für das gemeinschaftliche/
 gemeinsame Versandverfahren mit der Versandanmeldung Nr. ..................................
-vom ............................................64.
+vom ............................................63.
 .......................................................................................................................................
 (Stempel und Unterschrift)
 
-63
+62
 
-64
+63
 
 Vor seiner Unterschrift muss der Unterzeichner handschriftlich vermerken: «Für die
 Übernahme der Bürgschaft in Höhe von ……………………», wobei er den Betrag in
@@ -10238,10 +10158,10 @@ Gemeinsames/Gemeinschaftliches Versandverfahren
 Bürgschaftsurkunde
 Einzelsicherheit mit Sicherheitstiteln
 I. Bürgschaftserklärung
-1. Der/Die Unterzeichnete65 ........................................................................................
-mit Wohnsitz (Sitz) in66 ................................................................................................
+1. Der/Die Unterzeichnete64 ........................................................................................
+mit Wohnsitz (Sitz) in65 ................................................................................................
 leistet hiermit bei der Zollstelle der Bürgschaftsleistung .............................................
-selbstschuldnerische Bürgschaft gegenüber der Europäischen Union (bestehend aus
+selbstschuldnerische Bürgschaft gegenüber der Europäischen Union, bestehend aus
 dem Königreich Belgien, der Republik Bulgarien, der Tschechischen Republik, dem
 Königreich Dänemark, der Bundesrepublik Deutschland, der Republik Estland,
 Irland, der Hellenischen Republik, dem Königreich Spanien, der Französischen
@@ -10250,13 +10170,12 @@ der Republik Lettland, der Republik Litauen, dem Grossherzogtum Luxemburg,
 Ungarn, der Republik Malta, dem Königreich der Niederlande, der Republik Österreich, der Republik Polen, der Portugiesischen Republik, Rumänien, der Republik
 Slowenien, der Slowakischen Republik, der Republik Finnland, dem Königreich
 Schweden, dem Vereinigten Königreich Grossbritannien und Nordirland) sowie
-gegenüber der Republik Island, der ehemaligen jugoslawischen Republik Mazedonien, dem Königreich Norwegen, der Schweizerischen Eidgenossenschaft, der Republik Türkei, dem Fürstentum Andorra und der Republik San Marino67 für die Beträge,
-die der Hauptverpflichtete den genannten Ländern an Zöllen und anderen Abgaben
-für die in das gemeinschaftliche/gemeinsame Versandverfahren überführten Waren
-sowohl bezüglich der Haupt- und Nebenverbindlichkeiten als auch der Kosten und
-der Zuschläge – mit Ausnahme von Geldstrafen oder Bussgeldern – schuldet oder
-schulden wird, für die der/die Unterzeichnete durch Ausstellung von Sicherheitstiteln eine Bürgschaft bis zu einem Höchstbetrag von 7000 EUR je Sicherheitstitel
-übernommen hat.
+gegenüber der Republik Island, der ehemaligen jugoslawischen Republik Mazedonien, dem Königreich Norwegen, der Republik Serbien, der Schweizerischen Eidgenossenschaft, der Republik Türkei, dem Fürstentum Andorra und der Republik San
+Marino66 für die Beträge, die der Hauptverpflichtete den genannten Ländern an
+Zöllen und anderen Abgaben für die in das gemeinschaftliche/gemeinsame Versandverfahren überführten Waren sowohl bezüglich der Haupt- und Nebenverbindlichkeiten als auch der Kosten und der Zuschläge — mit Ausnahme von Geldstrafen
+oder Bussgeldern — schuldet oder schulden wird, für die der/die Unterzeichnete
+durch Ausstellung von Sicherheitstiteln eine Bürgschaft bis zu einem Höchstbetrag
+von 7000 EUR je Sicherheitstitel übernommen hat.
 2. Der/die Unterzeichnete verpflichtet sich, binnen einer Frist von dreissig Tagen
 nach der ersten schriftlichen Aufforderung durch die zuständigen Behörden der in
 Absatz 1 genannten Staaten die geforderten Beträge bis zu dem angeführten Höchstbetrag von 7000 EUR je Sicherheitstitel ohne Aufschub zu zahlen, sofern er/sie oder
@@ -10264,9 +10183,9 @@ ein anderer Beteiligter vor Ablauf dieser Frist nicht zur Zufriedenheit der zust
 Die zuständigen Behörden können aus für stichhaltig erachteten Gründen auf Antrag
 des/der Unterzeichneten die Frist von dreissig Tagen nach der schriftlichen Aufforderung, innerhalb welcher der/die Unterzeichnete die geforderten Beträge zu zahlen
 hat, verlängern. Die sich aus der Gewährung dieser zusätzlichen Frist ergebenden
+64
 65
 66
-67
 
 176
 
@@ -10283,7 +10202,7 @@ wird.
 3. Diese Bürgschaftserklärung ist vom Tag ihrer Annahme durch die Stelle der
 Bürgschaftsleistung an verbindlich. Der/die Unterzeichnete haftet weiter für die
 Erfüllung der Schuld, die im Verlauf eines gemeinschaftlichen/gemeinsamen Versandverfahrens im Rahmen dieser Verpflichtung entstanden ist, wenn dieses Verfahren vor dem Zeitpunkt des Wirksamwerdens einer Kündigung der Bürgschaftsurkunde begonnen hat; dies gilt auch dann, wenn die Zahlung später gefordert wird.
-4. Für diese Bürgschaftserklärung begründet der/die Unterzeichnete ein Wahldomizil68 in allen in Absatz 1 genannten Ländern:
+4. Für diese Bürgschaftserklärung begründet der/die Unterzeichnete ein Wahldomizil67 in allen in Absatz 1 genannten Ländern:
 Land
 
 Name und Vorname bzw. Firma und vollständige Anschrift
@@ -10303,17 +10222,18 @@ der Bürgschaftsleistung zu ändern.
 
 den ..........................................................
 
-(Unterschrift)69 .............................................................................................................
+(Unterschrift)68 .............................................................................................................
+
+67
 
 68
-
-69
 
 Sehen die Rechtsvorschriften eines dieser Länder ein Wahldomizil nicht vor, so hat der
 Bürge in diesem Land einen Zustellungsbevollmächtigten zu benennen; die in Absatz 4
 Unterabsätze 2 und 4 vorgesehenen Verpflichtungen sind entsprechend zu vereinbaren.
 Für Rechtsstreitigkeiten aus dieser Bürgschaft sind die Gerichte zuständig, in deren Bezirk sich das Wahldomizil oder der Wohnsitz (Sitz) des Bürgen bzw. der Zustellungsbevollmächtigten befindet.
-Vor seiner Unterschrift muss der Unterzeichner handschriftlich vermerken: «Sicherheit».
+Vor seiner Unterschrift muss der Unterzeichner handschriftlich vermerken: «Für die
+Übernahme der Bürgschaft».
 
 177
 
@@ -10392,33 +10312,35 @@ Gemeinsames/Gemeinschaftliches Versandverfahren
 Bürgschaftsurkunde
 Gesamtbürgschaft
 I. Bürgschaftserklärung
-1. Der/Die Unterzeichnete70 ........................................................................................
-mit Wohnsitz (Sitz) in71 ................................................................................................
+1. Der/Die Unterzeichnete69 ........................................................................................
+mit Wohnsitz (Sitz) in70 ................................................................................................
 leistet hiermit bei der Zollstelle der Bürgschaftsleistung .............................................
 bis zum Höchstbetrag von ............................................................................................
-der 100 %/50 %/30 %72 des Referenzbetrags entspricht, selbstschuldnerische Bürgschaft gegenüber der Europäischen Union (bestehend aus dem Königreich Belgien,
-der Republik Bulgarien, der Tschechischen Republik, dem Königreich Dänemark,
-der Bundesrepublik Deutschland, der Republik Estland, Irland, der Hellenischen
-Republik, dem Königreich Spanien, der Französischen Republik, der Republik
-Kroatien, der Italienischen Republik, der Republik Zypern, der Republik Lettland,
-der Republik Litauen, dem Grossherzogtum Luxemburg, Ungarn, der Republik
-Malta, dem Königreich der Niederlande, der Republik Österreich, der Republik
-Polen, der Portugiesischen Republik, Rumänien, der Republik Slowenien, der Slowakischen Republik, der Republik Finnland, dem Königreich Schweden, dem Vereinigten Königreich Grossbritannien und Nordirland) sowie gegenüber der Republik
-Island, der ehemaligen jugoslawischen Republik Mazedonien, dem Königreich
-Norwegen, der Schweizerischen Eidgenossenschaft, der Republik Türkei, dem
-Fürstentum Andorra und der Republik San Marino73 für alle Beträge, die der Hauptverpflichtete74 ................................................................................................................
-den genannten Ländern an Zöllen und anderen Abgaben für die in das gemeinschaftliche/gemeinsame Versandverfahren überführten Waren – mit Ausnahme von Geldstrafen oder Bussgeldern – schuldet oder schulden wird, und zwar sowohl bezüglich
-der Haupt- und Nebenverbindlichkeiten als auch der Kosten und der Zuschläge.
+der 100 /50 /30 %71 des Referenzbetrags entspricht, selbstschuldnerische Bürgschaft
+gegenüber der Europäischen Union (bestehend aus dem Königreich Belgien, der
+Republik Bulgarien, der Tschechischen Republik, dem Königreich Dänemark, der
+Bundesrepublik Deutschland, der Republik Estland, Irland, der Hellenischen Republik, dem Königreich Spanien, der Französischen Republik, der Republik Kroatien,
+der Italienischen Republik, der Republik Zypern, der Republik Lettland, der Republik Litauen, dem Grossherzogtum Luxemburg, Ungarn, der Republik Malta, dem
+Königreich der Niederlande, der Republik Österreich, der Republik Polen, der
+Portugiesischen Republik, Rumänien, der Republik Slowenien, der Slowakischen
+Republik, der Republik Finnland, dem Königreich Schweden, dem Vereinigten
+Königreich Grossbritannien und Nordirland) sowie gegenüber der Republik Island,
+der ehemaligen jugoslawischen Republik Mazedonien, dem Königreich Norwegen,
+der Republik Serbien, der Schweizerischen Eidgenossenschaft, der Republik Türkei,
+dem Fürstentum Andorra und der Republik San Marino72 für alle Beträge, die der
+Hauptverpflichtete73 ......................................................................................................
+den genannten Ländern an Zöllen und anderen Abgaben für die in das gemeinschaftliche/gemeinsame Versandverfahren überführten Waren — mit Ausnahme von
+Geldstrafen oder Bussgeldern — schuldet oder schulden wird, und zwar sowohl
+bezüglich der Haupt- und Nebenverbindlichkeiten als auch der Kosten und der
+Zuschläge.
 2. Der/die Unterzeichnete verpflichtet sich, binnen einer Frist von dreissig Tagen
 nach der ersten schriftlichen Aufforderung durch die zuständigen Behörden der in
-Absatz 1 genannten Länder die geforderten Beträge bis zu dem angeführten Höchstbetrag ohne Aufschub zu zahlen, sofern er/sie oder ein anderer Beteiligter vor Ab-
-
+Absatz 1 genannten Länder die geforderten Beträge bis zu dem angeführten Höchstbetrag ohne Aufschub zu zahlen, sofern er/sie oder ein anderer Beteiligter vor Ab69
 70
 71
 72
-73
 
-74
+73
 
 Name und Vorname oder Firmenbezeichnung.
 Vollständige Anschrift.
@@ -10447,7 +10369,7 @@ der vorhergehenden Zahlungsaufforderung oder innerhalb von dreissig Tagen danach
 3. Diese Bürgschaftserklärung ist vom Tag ihrer Annahme durch die Stelle der
 Bürgschaftsleistung an verbindlich. Der/die Unterzeichnete haftet weiter für die
 Erfüllung der Schuld, die im Verlauf eines gemeinschaftlichen/gemeinsamen Versandverfahrens im Rahmen dieser Verpflichtung entstanden ist, wenn dieses Verfahren vor dem Zeitpunkt des Wirksamwerdens einer Kündigung der Bürgschaftsurkunde begonnen hat; dies gilt auch dann, wenn die Zahlung später gefordert wird.
-4. Für diese Bürgschaftserklärung begründet der/die Unterzeichnete ein Wahldomizil75 in allen in Absatz 1 genannten Ländern:
+4. Für diese Bürgschaftserklärung begründet der/die Unterzeichnete ein Wahldomizil74 in allen in Absatz 1 genannten Ländern:
 Land
 
 Name und Vorname bzw. Firma und vollständige Anschrift
@@ -10461,7 +10383,7 @@ schriftlich vorgenommen werden, insbesondere Postsendungen und Zustellungen,
 für ihn/sie verbindlich sind.
 Der/die Unterzeichnete erkennt als Gerichtsstand den Ort der Gerichte der Wahldomizile an.
 
-75
+74
 
 182
 
@@ -10481,14 +10403,14 @@ der Bürgschaftsleistung zu ändern.
 
 den ..........................................................
 
-(Unterschrift)76 .............................................................................................................
+(Unterschrift)75 .............................................................................................................
 II. Annahme durch die Stelle der Bürgschaftsleistung
 Zollstelle der Bürgschaftsleistung ................................................................................
 Bürgschaftserklärung angenommen am .......................................................................
 .......................................................................................................................................
 (Stempel und Unterschrift)
 
-76
+75
 
 Vor seiner Unterschrift muss der Unterzeichner handschriftlich vermerken: «Für die
 Übernahme der Bürgschaft in Höhe von ……………», wobei er den Betrag in Worten
@@ -10533,7 +10455,7 @@ in Buchstaben
 hat, die für gemeinschaftliche/gemeinsame Versandverfahren in den nachstehenden Zollgebieten gültig ist, deren Namen
 nicht gestrichen sind:
 EUROPÄISCHE GEMEINSCHAFT, ISLAND, EHEMALIGE JUGOSLAWISCHE REPUBLIK MAZEDONIEN,
-NORWEGEN, SCHWEIZ, TÜRKEI, ANDORRA(*), SAN-MARINO(*)
+NORWEGEN, SERBIEN, SCHWEIZ, TÜRKEI, ANDORRA(*), SAN-MARINO(*)
 8. Besondere Vermerke
 
 9. Gültigkeit verlängert bis einschließlich
@@ -10612,7 +10534,7 @@ Währungscode:
 für die von ihm durchgeführten gemeinschaftlichen/gemeinsamen Versandverfahren in den nachstehenden
 Zollgebieten, deren Namen nicht gestrichen sind, eine Befreiung von der Sicherheitsleistung bewilligt wurde:
 EUROPÄISCHE GEMEINSCHAFT, ISLAND, EHEMALIGE JUGOSLAWISCHE REPUBLIK MAZEDONIEN,
-NORWEGEN, SCHWEIZ, TÜRKEI, ANDORRA(*), SAN-MARINO(*)
+NORWEGEN, SERBIEN, SCHWEIZ, TÜRKEI, ANDORRA(*), SAN-MARINO(*)
 7. Besondere Vermerke
 
 8. Gültigkeit verlängert bis einschließlich
@@ -10739,7 +10661,7 @@ Die entsprechenden Anweisungen und Vermerke sind in Anhang IV Nummer 4 der Anlag
 
 Zollordnung im Allgemeinen
 
-Anlage IV77
+Anlage IV76
 
 Amtshilfe bei der Vollstreckung von Forderungen
 
@@ -10772,7 +10694,7 @@ b)
 
 Zinsen und Kosten im Zusammenhang mit der Vollstreckung der vorgenannten Forderungen.
 
-77
+76
 
 190
 
@@ -11402,20 +11324,20 @@ Anhang III zu Anlage IV
 (Rückseite)
 Zustellungsbescheinigung
 Der unterzeichnete Beamte bescheinigt hiermit,
-– dass die dem umseitig bezeichneten Ersuchen beigefügte Verfügung/Entscheidung78
+– dass die dem umseitig bezeichneten Ersuchen beigefügte Verfügung/Entscheidung77
 am
 an den in diesem Ersuchen genannten Empfänger zugestellt
-worden ist. Die Zustellung ist wie folgt vorgenommen worden79:
-– dass die dem umseitig bezeichneten Ersuchen beigefügte Verfügung/Entscheidung80
+worden ist. Die Zustellung ist wie folgt vorgenommen worden78:
+– dass die dem umseitig bezeichneten Ersuchen beigefügte Verfügung/Entscheidung79
 aus folgenden Gründen nicht an den in diesem Ersuchen genannten Empfänger zugestellt werden konnte.
 (Datum)
 (Unterschrift)
 
 (Dienststempel)
 
+77
 78
 79
-80
 
 Nichtzutreffendes streichen
 Genaue Angabe, ob an den Empfänger persönlich oder gemäss einem anderen Verfahren
@@ -11533,3 +11455,72 @@ Nichtzutreffendes streichen
 Natürliche oder juristische Person
 Sofern es sich um einen globalen Vollstreckungstitel handelt, sind die Forderungsbeträge getrennt nach Forderungen
 aufzuführen.
+
+Gemeinsames Versandverfahren. Übereink.
+
+0.631.242.04
+
+Geltungsbereich am 1. Februar 201680
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+
+Inkrafttreten
+
+Europäische Union a
+Island b
+Mazedonien
+Norwegen b
+Schweiz b
+Serbien
+Türkei
+
+15. Juni
+1987
+28. Oktober
+1987
+28. Mai
+2015 B
+31. Juli
+1987
+28. Oktober
+1987
+9. Dezember 2015 B
+1. Dezember 2012 B
+
+1. Januar
+1988
+1. Januar
+1988
+1. Juli
+2015
+1. Januar
+1988
+1. Januar
+1988
+1. Februar
+2016
+1. Dezember 2012
+
+a
+
+b
+
+80
+
+Mitglieder der Europäischen Union: Belgien, Bulgarien, Dänemark, Deutschland, Estland,
+Finnland, Frankreich, Griechenland, Irland, Kroatien, Italien, Lettland, Litauen, Luxemburg, Malta, Niederlande, Österreich, Polen, Portugal, Rumänien, Schweden, Slowakei,
+Slowenien Spanien, Tschechische Republik, Ungarn, Vereinigtes Königreich, Zypern.
+Mitglied der EFTA.
+
+AS 2016 549. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der
+Internetseite des EDA www.eda.admin.ch/vertraege).
+
+207
+
+0.631.242.04
+
+208
+
+Zollordnung im Allgemeinen
