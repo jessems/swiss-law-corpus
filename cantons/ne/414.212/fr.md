@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "414.212"
 title: "Règlement concernant les formations ES offertes par l'ESNE dans les domaines technique, économie d'entreprise et informatique de gestion"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/57682/fr"
+version: "2016-02-01"
+source: "https://www.lexfind.ch/tolv/57683/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10917"
 format: "pdf"
 ---
@@ -21,7 +21,7 @@ informatique de gestion
 
 Etat au
 er
-1 août 2013
+1 février 2016
 
 Le Département de l'éducation, de la culture et des sports de la République et
 Canton de Neuchâtel,
@@ -470,8 +470,7 @@ Recours
 
 Art. 365) 1Les décisions prises en application du présent règlement peuvent
 faire l'objet d'un recours dans les trente jours, en deux exemplaires, auprès du
-Département de l'éducation et de la famille, puis auprès du Tribunal
-administratif.
+Département de l'éducation et de la famille.
 2
 
 Le recours doit être signé, indiquer la décision attaquée, les motifs, les
@@ -487,17 +486,16 @@ Art. 37 Le présent règlement abroge les dispositions suivantes:
 supérieures, du 11 juillet 20027);
 – les directives d'application du règlement concernant les filières de formation
 dispensées par les écoles supérieures, du 16 juin 2003;
-5)
 
+5)
 6)
 7)
 
 6
 
-La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
-attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
 er
-(FO 2013 N° 31), avec effet au 1 août 2013.
+
+Teneur selon A du 25 janvier 2016 (FO 2016 N° 5) avec effet au 1 février 2016
 RSN 152.130
 FO 2002 N° 52
 
