@@ -3,13 +3,14 @@ jurisdiction: "VD"
 number: "614.05.1"
 title: "RÈGLEMENT de la Cour des comptes"
 lang: "fr"
-version: "2009-10-14"
-source: "https://www.lexfind.ch/tolv/135591/fr"
+version: "2016-02-01"
+source: "https://www.lexfind.ch/tolv/222786/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24229"
 format: "pdf"
 ---
 
-Adopté le 14.10.2009, entrée en vigueur le 14.10.2009 - Etat au 14.10.2009 (en vigueur)
+Entrée en vigueur dès le 01.02.2016 jusqu'au 31.12.2022 (Actuelle)
+Document généré le : 22.11.2022
 
 RÈGLEMENT
 de la Cour des comptes
@@ -17,259 +18,340 @@ de la Cour des comptes
 
 614.05.1
 
-du 14 octobre 2009
-
+du 20 janvier 2016
 LA COUR DES COMPTES DU CANTON DE VAUD
-
-vu l’article 18 de la loi du 21 novembre 2006 sur la Cour des comptes (LCComptes) A
+vu l'article 7 de la loi du 12 mars 2013 sur la Cour des comptes (LCComptes)[A]
 arrête
+[A] Loi du 12.03.2013 sur la Cour des comptes (BLV 614.05)
 
 Chapitre I
+Art. 1
 
 Dispositions générales
-
-Art. 1
 Objet
-1
-Le présent règlement définit l’organisation et le fonctionnement de la Cour des comptes, les attributions de ses membres
-et de ses collaborateur-trice-s, le cadre de ses activités ainsi que les procédures applicables.
+
+1 Le présent règlement définit l'organisation et le fonctionnement de la Cour des comptes, les
+
+attributions de ses magistrats et de ses collaborateurs, le cadre de ses activités ainsi que les
+procédures applicables.
 
 Chapitre II
-
-Organisation
-
 Art. 2
-Collégialité
-1
-La Cour des comptes fonctionne de manière collégiale en toute indépendance et objectivité.
-Art. 3
-Présidence et vice-présidence
-1
-La Cour des comptes se réunit en séance plénière pour élire son-sa président-e et son-sa vice-président-e.
-2
-Les charges de président-e
-et de vice-président-e sont limitées à une année et, pour chaque magistrat-e, à deux occurrences non consécutives durant la
-période de 6 ans pour laquelle il-elle est élu-e.
-Art. 4
-Droits et obligations des magistrat-e-s de la Cour des comptes
-1
-Chaque magistrat-e de la Cour des comptes :
-– doit respecter le devoir de diligence dans l’exercice de sa charge ;
-– a le devoir de communiquer sans délai toutes les informations de nature à influencer les activités de la Cour des
-comptes.
-Art. 5
+
 Organisation
+
+Collégialité
+
+1 La Cour des comptes fonctionne de manière collégiale en toute indépendance et objectivité.
+
+Art. 3
+
+Droits et obligations des magistrats de la Cour des comptes
+
+1 Chaque magistrat-e de la Cour des comptes :
+
+-
+
+doit respecter le devoir de diligence dans l'exercice de sa charge ;
+
+-
+
+a le devoir de communiquer sans délai toutes les informations de nature à influencer les activités de
+la Cour des comptes.
+
+Art. 4
+
+Présidence et vice-présidence
+
+1 La Cour des comptes, au complet, se réunit en séance plénière pour désigner son-sa président-e et
+
+ses deux vice-présidents.
+
+Art. 5
+
+Délégations administratives
+
+1 Les tâches administratives sont réparties entre plusieurs délégations composées d'un-e magistrat-e
+
+responsable et d'un-e magistrat-e suppléant-e.
+
 1
-La Cour des comptes comprend deux secteurs :
-– les activités de contrôle qui concernent ses missions et ses attributions (art. 2 et 24ss LCComptes A) ;
-– les activités administratives et de conduite traitées par cinq délégations de deux magistrat-e-s.
-2
-Une directive de la Cour des comptes fixe le cahier des charges des délégations.
-3
-Le-la président-e, respectivement le-la vice-président-e veille à l’avancement des travaux et au respect des délais.
+
+2 Une directive fixe le cahier des charges des délégations et de la présidence.
+
 Art. 6
+
 Ethique
-1
-La Cour des comptes met en œuvre une charte éthique visant à favoriser l’émergence d’une culture commune autour de
-valeurs intégrant en particulier le refus de toute forme de discrimination.
+
+1 La Cour des comptes met en œuvre une charte éthique visant à favoriser l'émergence d'une culture
+
+commune autour de valeurs intégrant en particulier le refus de toute forme de discrimination.
+
 Art. 7
+
 Formation
-1
-La Cour des comptes veille aux besoins de formation des magistrat-e-s et des collaborateur-trice-s.
+
+1 La Cour des comptes établit un concept et un programme annuel de formation pour les magistrats et
+
+les collaborateurs.
+
 Art. 8
+
 Experts externes
-1
-Les expert-e-s externes auxquel-le-s la Cour des comptes a recours sont soumise-s au secret de fonction au sens de
-l’article 320 du Code pénal A.
+
+1 Les experts externes auxquels la Cour des comptes a recours sont soumis au secret de fonction au
+
+sens de l'article 320 du Code pénal[B] .
+
+[B] Code pénal suisse du 21.12.1937, RS 311.0
+
 Art. 9
-Activités diverses des magistrat-e-s de la Cour
-1
-La Cour des comptes se prononce sur les activités diverses au sens de l’article 7 LCComptes Aque lui annonce sans délai
-ses membres.
-2
-En outre, la Cour des comptes n’est pas liée par les opinions personnelles et les initiatives personnelles de ses membres.
 
-614.05.1
+Activités incompatibles des magistrats
+
+1 Les magistrats annoncent sans délai à la Cour toute activité qui pourrait nuire à l'exercice de leur
+
+charge, compromettre leur situation officielle ou gêner leur indépendance.
+
+2 Au début de chaque législature, chaque magistrat-e remplit un document comportant la liste
+
+exhaustive des activités accessoires qu'il-elle exerce. Toute nouvelle activité ou modification d'activité
+accessoire en cours de législature requiert une nouvelle déclaration du-de la magistrat-e concernée-e à
+la Cour.
+3 La Cour des comptes se prononce sans délai sur la compatibilité de telles activités avec la fonction
+
+de magistrat-e au sens de l'article 11 LCComptes[A] .
+
+[A] Loi du 12.03.2013 sur la Cour des comptes (BLV 614.05)
+
 Chapitre III
-
-R. Cours des comptes
+Art. 10
 
 Fonctionnement de la Cour des comptes
 
-Art. 10
 Séances plénières
-1
-La Cour des comptes délibère et prend ses décisions en séance plénière. Le quorum est fixé à 3 membres. En cas d’égalité
-des voix, celle du-de la président-e, en son absence du-de la vice-président-e, est prépondérante.
-2
-Les séances de la Cour des comptes se tiennent à huis clos et les délibérations sont couvertes par le secret.
+
+1 La Cour des comptes prend ses décisions en séances plénières qui se tiennent à huis clos. Ses
+
+délibérations et ses procès-verbaux sont couverts par le secret.
+
+2 Le quorum est fixé à deux membres. En cas d'égalité des voix, celle du-de la président-e est
+
+prépondérant-e.
+
 Art. 11
-Règles de signatures
-1
-Les actes qui engagent la Cour des comptes sont signés par le-la président-e et le-la vice-président-e ou par un-e autre
-magistrat-e en l’absence de l’une ou l’autre des personnes précitées.
+
+Règles de signatures et d'adoption des rapports
+
+1 Les actes qui engagent la Cour des comptes sont signés par le-la président-e et l'un-e des deux vice-
+
+présidents ou par les deux vice-présidents en cas d'absence du-de la président-e.
+
+2 Les rapports d'audit sont adoptés par au moins deux des magistrats présents, les récusations et les
+
+avis minoritaires sont nommément mentionnés.
+
 2
-Les rapports de contrôle de la Cour des comptes sont paraphés comme il suit :
-"La Cour délibérant en séance plénière a adopté le présent rapport public en présence de Mme/M. ……, président-e,
-Mme/M. ……, vice-président-e et Mmes et MM. ……, magistrat-e-s. Mme/M. …… s’est/se sont récusés conformément à
-la loi et au règlement."
+
 Art. 12
-Rapport d’activité annuel
-1
-Le rapport d’activité annuel de la Cour des comptes (art. 22 LCComptes A) comprend un compte-rendu des activités de
-contrôle et administratives de la Cour ainsi qu’un bilan de la réalisation du plan de travail.
+
+Rapport d'activité annuel
+
+1 Le rapport d'activité annuel de la Cour des comptes (art. 27 LCComptes[A] ) comprend un compte-
+
+rendu des activités d'audit et administratives de la Cour ainsi qu'un bilan de la réalisation de son
+programme de travail. Le rapport est public.
+[A] Loi du 12.03.2013 sur la Cour des comptes (BLV 614.05)
 
 Chapitre IV
-
-Activité de contrôle
-
 Art. 13
+
+Activités d'audit
+
 Généralités
-1
-Par activités de contrôle, on entend la mise en application de la mission et des attributions générales de la Cour des
-comptes conformément à la LCComptes A.
-2
-Les activités de contrôle définies ci-après sont susceptibles d’être adaptées selon les circonstances, le type de mission ou
-les caractéristiques propres des missions relevant des articles 25 à 27 ainsi que 29 LCComptes.
-3
-Chaque audit est présidé, en principe par un-e magistrat-e.
+
+1 Par activités d'audit, on entend la mise en application de la mission et des attributions de la Cour des
+
+comptes conformément aux articles 2 et 4 de la LCComptes[A] , ainsi que le suivi des recommandations
+prévu à l'article 33 LCComptes.
+2 Chaque audit est, en principe, conduit sous la responsabilité d'un-e magistrat-e.
+3 Le-la président-e veille à l'avancement du traitement des dossiers et au respect des délais.
+
+[A] Loi du 12.03.2013 sur la Cour des comptes (BLV 614.05)
+
 Art. 14
+
 Choix des audits
-1
-La Cour des comptes fonde le choix de ses contrôles principalement sur les critères suivants :
-– l’importance des enjeux financiers ;
-– l’exemplarité dans la mesure où les résultats d’une mission de contrôle peuvent s’appliquer au-delà du champ de
-l’analyse en cause ;
-– l’impact sur la population ;
-– l’analyse des risques.
+
+1 La Cour des comptes fonde le choix de ses audits principalement sur les critères suivants :
+
+-
+
+l'importance des politiques publiques (en fonction notamment des programmes de législature du
+canton et des communes) ;
+
+-
+
+l'impact de celles-ci sur la population ;
+
+-
+
+l'importance des enjeux financiers ;
+
+-
+
+l'exemplarité dans la mesure où les résultats d'un audit peuvent s'appliquer au-delà du champ de
+l'analyse en cause ;
+
+-
+
+les risques identifiés en matière de bonne gestion des fonds publics (atteinte aux principes
+d'économie, d'efficience, d'efficacité et de durabilité).
+
 Art. 15
-Méthodologie
-1
-La Cour des comptes établit sa propre méthodologie, fondée sur le respect des normes de contrôle et lignes directrices de
-l’Organisation Internationale des Institutions Supérieures de Contrôle des Finances Publiques (INTOSAI).
-2
-La méthodologie est publiée sur son site Internet.
+
+Typologie d'audit
+
+1 La Cour des comptes conduit les deux types d'audit suivants :
+
+-
+
+l'audit de la performance, qui comprend le contrôle des subventions, en s'assurant principalement du
+respect des principes d'économie, d'efficacité, d'efficience et de durabilité, et subsidiairement du
+respect des principes de légalité et de régularité ;
+
+-
+
+l'audit de la vérification de l'évaluation de la gestion des risques.
+
+2 Chaque type d'audit est défini dans la méthodologie.
+
+3
+
 Art. 16
-Typologie des missions d’audit
-1
-La Cour des comptes organise ses missions d’audit selon la typologie suivante :
-– audit financier ;
-– audit de conformité (ou de compliance) ;
-– audit de la vérification des résultats ;
-– audit de gestion (principe d’économie) ;
-– audit de rentabilité (principe d’efficience) ;
-– audit d’évaluation (principe d’efficacité) ;
-– audit de vérification de l’évaluation de la gestion des risques ;
-– audit d’investissement.
-2
-Chaque type d’audit est défini dans la méthodologie.
+
+Méthodologie
+
+1 La méthodologie de la Cour des comptes est fondée notamment sur les principes fondamentaux de
+
+l'audit de la performance des normes de l'Organisation Internationale des Institutions Supérieures de
+Contrôle des Finances Publiques (INTOSAI).
+2 La méthodologie est publiée sur le site Internet de la Cour.
+
 Art. 17
-Déroulement des missions d’audit
-1
-Le déroulement des missions de contrôle est généralement structuré de la manière suivante :
-1. Dans le cadre des analyses précédant le choix de ses missions de contrôle, la Cour des comptes peut prendre des
-contacts préalables, notamment avec la direction des entités soumises à son champ de contrôle.
-2. La Cour des comptes informe par écrit la direction de l’entité concernée de sa décision de procéder à des travaux de
-contrôle en indiquant le cadre général de ceux-ci.
-3. Le contrôle proprement dit débute par une séance avec la direction de l’entité ou les personnes qu’elle désigne à cet
 
-Contrôle cantonal des finances
+Déroulement des audits
 
-614.05.1
+1 Le déroulement des audits est généralement structuré de la manière suivante :
 
-effet, afin de présenter les objectifs de l’audit.
-4. A l’issue des contrôles, le projet de rapport est adopté par la Cour des comptes.
-5. La Cour des comptes organise, en principe, une séance avec la direction de l’entité contrôlée pour lui présenter les
-conclusions de ses travaux. Le projet de rapport de la Cour des comptes comprend des constatations et des
-recommandations. Il est adressé à la direction de l’entité contrôlée qui peut lui faire part de façon concise de ses
-observations éventuelles dans un délai de 21 jours.
-6. La Cour des comptes peut prendre position sur les observations faites par l’entité contrôlée. En cas de divergences
-importantes, le-la magistrat-e qui préside l’audit peut inviter l’entité contrôlée à une séance destinée à les analyser.
-7. Le rapport final comprend :
-– les observations de l’entité auditée ;
-– les éventuelles prises de position subséquentes de la Cour des comptes ;
-– le cas échéant, les avis minoritaires des membres de la Cour des comptes.
+1.
+
+Dans le cadre des analyses précédant le choix de ses audits, la Cour des comptes peut prendre des
+contacts préalables notamment avec la direction des entités soumises à son champ de contrôle.
+
+2.
+
+La Cour des comptes informe par écrit la direction de l'entité concernée de sa décision de procéder à
+des travaux d'audit en indiquant le cadre général de ceux-ci.
+
+3.
+
+L'audit proprement dit débute par une séance avec la direction de l'entité auditée ou les personnes
+qu'elle désigne à cet effet afin de leur présenter les objectifs de l'audit.
+
+4.
+
+Au terme de ses travaux, après avoir obtenu l'autorisation de la Cour des comptes, l'équipe d'audit
+organise une séance de restitution avec la direction de l'entité auditée pour lui présenter les
+constatations et les recommandations.
+
+5.
+
+L'équipe d'audit informe la Cour des comptes du résultat de la restitution à la direction de l'entité
+auditée. Le projet de rapport, dans lequel sont formulées des constatations et des recommandations
+numérotées, est adopté par la Cour des comptes.
+
+6.
+
+Le projet de rapport est adressé à la direction de l'entité auditée qui peut lui faire part de ses
+remarques écrites dans un délai de 21 jours. Celles-ci doivent être concises et se rapporter
+uniquement et séparément à chacune des constatations et recommandations formulées par la Cour.
+Si aucune remarque n'est formulée à l'égard d'une constatation et d'une recommandation dans le
+délai imparti, la Cour considérera qu'elles sont acceptées telles quelles. Les remarques formulées
+hors délai ne sont pas prises en compte.
+
+7.
+
+La Cour des comptes peut prendre position sur les remarques de l'entité auditée. En cas de
+divergences, le-la magistrat-e responsable de l'audit peut inviter l'entité auditée à une séance
+destinée à les analyser.
+
+8.
+
+Sont inclus dans le rapport final :
+-
+
+les éventuelles prises de position subséquentes de la Cour des comptes,
+
+-
+
+les remarques de l'entité auditée telles que prévues au chiffre 6 ci-dessus,
+
+-
+
+le cas échéant, les avis minoritaires des magistrats de la Cour des comptes.
+
 Art. 18
+
 Publicité des rapports
-1
-La Cour est seule habilitée à publier ses rapports.
+
+1 La Cour est seule habilitée à publier ses rapports.
+
+4
+
+Art. 19
+
+Suivi des recommandations
+
+1 La Cour effectue le suivi de ses recommandations conformément à l'article 33 LCComptes[A] ,
+
+comme il suit :
+-
+
+La Cour sollicite, une fois par année, l'entité auditée afin qu'elle lui communique par écrit les suites
+qu'elle a données à ses recommandations.
+
+-
+
+La Cour établit deux fois par année un inventaire des recommandations non traitées tel que requis
+par l'article 33, alinéa 3 LCComptes. Le premier inventaire semestriel se base sur les informations
+fournies par l'entité auditée à la demande de la Cour. Le deuxième inventaire semestriel se fonde sur
+le premier inventaire ainsi que sur les mises à jour communiquées à la Cour par l'entité auditée.
+
+-
+
+La Cour des comptes peut décider d'entreprendre ses propres contrôles sur les informations
+fournies.
+
+-
+
+Dans le cadre de son rapport annuel, la Cour publie les suites qui ont été données à ses
+recommandations.
+[A] Loi du 12.03.2013 sur la Cour des comptes (BLV 614.05)
 
 Chapitre V
+Art. 20
+
+Dispositions finales
+
+Abrogation
+
+1 Le règlement du 14 octobre 2009 de la Cour des comptes est abrogé.
+
+Art. 21
 
 Entrée en vigueur
 
-Art. 19
-1
+1 Le présent règlement entre en vigueur le 1er février 2016.
 
-Le présent règlement entre en vigueur le 14 octobre 2009.
-
-614.05.1
-
-Tableau des modifications ( RCComptes )
-
-en vigueur
-Etat au 14.10.2009
-
-Règlement de la Cour des comptes (RCComptes)
-du 14.10.2009
-
-(RA/FAO 15.12.2009)
-
-ev le 14.10.2009
-
-(RA/FAO 15.12.2009)
-
-Tableau des commentaires (RCComptes)
-
-614.05.1
-lien vers acte en vigueur
-
-Règlement de la Cour des comptes (RCComptes)
-du 14.10.2009
-
-Préambule
-Comm. A :
-
-Art. 5
-
-lien vers article
-
-Comm. A :
-
-Art. 8
-
-Loi du 12.03.2013 sur la Cour des comptes (RSV 614.05)
-
-lien vers article
-
-Comm. A :
-
-Art. 13
-
-Code pénal suisse du 21.12.1937 (RS 311.0)
-
-lien vers article
-
-Comm. A :
-
-Art. 12
-
-Loi du 12.03.2013 sur la Cour des comptes (RSV 614.05)
-
-lien vers article
-
-Comm. A :
-
-Art. 9
-
-Loi du 12.03.2013 sur la Cour des comptes (RSV 614.05)
-
-Loi du 12.03.2013 sur la Cour des comptes (RSV 614.05)
-
-lien vers article
-
-Comm. A :
-
-Loi du 12.03.2013 sur la Cour des comptes (RSV 614.05)
-
-en vigueur
+5
