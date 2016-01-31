@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/770"
 title: "Verordnung vom 26. Oktober 2011 über die Einfuhr von landwirtschaftlichen Erzeugnissen (Agrareinfuhrverordnung, AEV)"
 short: "AEV"
 lang: "de"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20160101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20160101-de-pdf-a.pdf"
+version: "2016-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20160201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20160201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über die Einfuhr von landwirtschaftlichen Erzeugnissen
 (Agrareinfuhrverordnung, AEV)
-vom 26. Oktober 2011 (Stand am 1. Januar 2016)
+vom 26. Oktober 2011 (Stand am 1. Februar 2016)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 20 Absätze 1–3, 21 Absätze 2 und 4, 24 Absatz 1, 177
@@ -573,7 +573,7 @@ SR 916.401
 SR 531
 SR 631.0
 Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
-Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
+Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2013 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
 
 9
 
@@ -7916,6 +7916,18 @@ brutto
 (CHF)
 [1]
 
+Tarifnummer Zollansatz
+je 100 kg
+brutto
+(CHF)
+[1]
+
+Tarifnummer Zollansatz
+je 100 kg
+brutto
+(CHF)
+[1]
+
 0505.9011
 0511.9919
 0713.1011
@@ -7998,142 +8010,46 @@ brutto
 1104.1993
 1104.2390
 
-39
-
-4.70
-3.70
-7.00 *
-0.70 *
-6.00 *
-6.00 *
-0.60 *
-6.00 *
-6.00 *
-0.60 *
-7.00 *
-0.00
-0.00
-0.70
-0.70
-3.70
-0.00
-1.10 *
-1.10 *
-1.10 *
-3.00 *
-42.00
-0.00 *
-10.00 *
-15.00 *
-15.00 *
-0.20
-15.00 *
-3.00
-0.35 *
-57.00
-15.00 *
-13.00 *
-16.00 *
-16.00 *
-17.00 *
-18.00 *
-14.70 *
-24.30 *
-7.00
-
-Tarifnummer Zollansatz
-je 100 kg
-brutto
-(CHF)
-[1]
-
-4.70 0511.9110
-6.00 * 0709.9991
-0.70 * 0713.1091
-7.00 * 0713.3111
-6.00 * 0713.3212
-0.60 * 0713.3391
-6.00 * 0713.3511
-6.00 * 0713.3912
-0.60 * 0713.4091
-6.00 * 0713.6011
-7.00 * 0713.9022
-0.00 0714.3010
-0.00 0802.2110
-0.00 0802.3110
-0.00 0813.4081
-3.70 0813.5081
-11.90 1001.1931
-40.00 1001.9931
-55.00 1002.9031
-51.50 1003.9020
-15.00 * 1003.9059
-0.00 * 1004.9031
-43.00 1005.9021
-1.00 * 1006.1021
-0.00 1006.3021
-0.00 1007.9031
-15.00 * 1008.1039
-0.00 1008.2940
-0.10 1008.4031
-15.00 * 1008.5039
-15.00 * 1008.6049
-11.00 * 1008.9040
-23.55 * 1102.2020
-14.00 * 1102.9052
-16.00 * 1103.1320
-11.70 * 1103.1929
-16.00 * 1103.2022
-20.00 * 1104.1912
-22.00 * 1104.2220
-26.95 * 1104.2912
-
-0.00
-10.00 *
-7.00 *
-6.00 *
-0.60 *
-6.00 *
-6.00 *
-0.60 *
-6.00 *
-7.00 *
-0.70 *
-0.00
-0.00
-0.00
-0.00
-0.00
-15.00 *
-15.00 *
-15.00 *
-6.50 *
-13.00 *
-15.00 *
-2.50 *
-15.00 *
-15.00 *
-15.00 *
-3.00
-0.00
-15.00 *
-11.00 *
-15.00 *
-0.35 *
-12.00 *
-1.70
-15.00 *
-20.00 *
-17.00 *
-16.00 *
-20.00 *
-15.00 *
-
-Tarifnummer Zollansatz
-je 100 kg
-brutto
-(CHF)
-[1]
+0511.9110
+0709.9991
+0713.1091
+0713.3111
+0713.3212
+0713.3391
+0713.3511
+0713.3912
+0713.4091
+0713.6011
+0713.9022
+0714.3010
+0802.2110
+0802.3110
+0813.4081
+0813.5081
+1001.1931
+1001.9931
+1002.9031
+1003.9020
+1003.9059
+1004.9031
+1005.9021
+1006.1021
+1006.3021
+1007.9031
+1008.1039
+1008.2940
+1008.4031
+1008.5039
+1008.6049
+1008.9040
+1102.2020
+1102.9052
+1103.1320
+1103.1929
+1103.2022
+1104.1912
+1104.2220
+1104.2912
 
 0511.9911
 0712.9070
@@ -8176,49 +8092,174 @@ brutto
 1104.2230
 1104.2923
 
+39
+
+4.70
 3.70
-10.00 *
-7.00 *
-0.60 *
-6.00 *
-6.00 *
-0.60 *
-6.00 *
-6.00 *
-0.70 *
-7.00 *
+7.00
+0.70
+6.00
+6.00
+0.60
+6.00
+6.00
+0.60
+7.00
+0.00
+0.00
+0.70
+0.70
+3.70
+0.00
+1.10
+1.10
+1.10
+3.00
+42.00
+0.00
+10.00
+15.00
+15.00
+0.20
+15.00
+3.00
+0.35
+57.00
+15.00
+13.00
+16.00
+16.00
+17.00
+18.00
+14.70
+24.30
+7.00
+
+4.70
+6.00
+0.70
+7.00
+6.00
+0.60
+6.00
+6.00
+0.60
+6.00
+7.00
 0.00
 0.00
 0.00
 0.00
 3.70
-11.00 *
-11.00 *
-11.00 *
+11.90
+40.00
+55.00
+51.50
+15.00
+0.00
+43.00
+1.00
+0.00
+0.00
+15.00
+0.00
+0.10
+15.00
+15.00
+11.00
+23.55
+14.00
+16.00
+11.70
+16.00
+20.00
+22.00
+26.95
+
+0.00
+10.00
+7.00
+6.00
+0.60
+6.00
+6.00
+0.60
+6.00
+7.00
+0.70
+0.00
+0.00
+0.00
+0.00
+0.00
+15.00
+15.00
+15.00
+6.50
+13.00
+15.00
+2.50
+15.00
+15.00
+15.00
+3.00
+0.00
+15.00
+11.00
+15.00
+0.35
+12.00
+1.70
+15.00
+20.00
+17.00
+16.00
+20.00
+15.00
+
+3.70
+10.00
+7.00
+0.60
+6.00
+6.00
+0.60
+6.00
+6.00
+0.70
+7.00
+0.00
+0.00
+0.00
+0.00
+3.70
+11.00
+11.00
+11.00
 0.40
-1.95 *
-0.00 *
-15.00 *
+1.95
+0.00
+15.00
 0.00
 0.00
 7.00
 0.10
-15.00 *
-11.00 *
-0.35 *
-1.50 *
-16.00 *
-18.00 *
-16.00 *
-25.00 *
+15.00
+11.00
+0.35
+1.50
+16.00
+18.00
+16.00
+25.00
 0.00
-18.00 *
-21.00 *
-14.70 *
+18.00
+21.00
+14.70
 0.70
 
-Fassung gemäss Ziff. I der V des BLW vom 21. Dez. 2015, in Kraft seit 1. Jan. 2016
-(AS 2015 5931).
+Fassung gemäss Ziff. I der V des BLW vom 18. Jan. 2016, in Kraft seit 1. Febr. 2016
+(AS 2016 355).
 
 57
 
@@ -8472,9 +8513,9 @@ brutto
 
 58
 
-24.30 *
+24.30
 2.70
-9.70 *
+9.70
 2.70
 0.00
 3.70
@@ -8527,7 +8568,7 @@ brutto
 0.00
 0.00
 
-21.00 *
+21.00
 0.00
 0.00
 3.70
@@ -8582,7 +8623,7 @@ brutto
 0.00
 0.00
 
-21.00 *
+21.00
 8.70
 9.70
 4.70
@@ -8828,7 +8869,7 @@ brutto
 0.00
 0.00
 7.00
-161.15 *
+161.15
 11.70
 0.00
 
@@ -8847,7 +8888,7 @@ brutto
 0.00
 2.70
 3.00
-7.05 *
+7.15 *
 17.70
 
 0.00
@@ -8864,8 +8905,8 @@ brutto
 0.00
 4.00
 0.00
-7.05 *
-7.05 *
+7.15 *
+7.15 *
 0.00
 
 [1] Die Zollansätze können vom Generaltarif abweichen. Neu festgelegte Zollansätze sind
@@ -8974,9 +9015,9 @@ Umfang des Zollkontingents (Tonnen)
 
 22 500
 
-Bereinigt gemäss Ziff. I der V vom 23. Mai 2012 (AS 2012 3437) und vom 20. Mai 2015
-(AS 2015 1759) und der V des BLW vom 7. Dez. 2015, in Kraft seit 1. Jan. 2016
-(AS 2015 5199).
+Bereinigt gemäss Ziff. I der V vom 23. Mai 2012 (AS 2012 3437), vom 20. Mai 2015
+(AS 2015 1759) und der V des BLW vom 7. Dez. 2015 (AS 2015 5199) und vom
+15. Jan. 2016, in Kraft seit 1. Febr. 2016 (AS 2016 353).
 gültig ab 1. Juli 2012
 
 Agrareinfuhrverordnung
@@ -9303,21 +9344,26 @@ Zollkontingents
 Erzeugnis
 [1]
 
-14.2
+14.1.3
 
+Vorübergehende Erhöhung des Zollkontingents
+für Saatkartoffeln [4]
 Kartoffelprodukte
+
+14.2
 
 Umfang des Zollkontingents (Tonnen)
 [1]
 
+3 500
 4 000
 
-[1] Vom Generaltarif abweichende Angaben sind fett gedruckt. Einfuhren aus
-Freizonen nach dem Reglement vom 22. Dez. 1933 über die Einfuhr der Erzeugnisse
-der Freizonen in die Schweiz (SR 0.631.256.934.953) werden nicht an die zu
-verteilende Kontingentsmenge angerechnet.
+[1] Vom Generaltarif abweichende Angaben sind fett gedruckt. Einfuhren aus Freizonen nach dem Reglement vom 22. Dez. 1933 über die Einfuhr der Erzeugnisse der
+Freizonen in die Schweiz (SR 0.631.256.934.953) werden nicht an die zu verteilende
+Kontingentsmenge angerechnet.
 [2] gilt vom 1. Januar 2016 bis zum 30. Juni 2016
 [3] gilt vom 1. Februar 2016 bis zum 15. Juni 2016
+[4] gültig ab 1. Februar 2016
 
 8. Marktordnung Frisches Gemüse
 Nummer des
