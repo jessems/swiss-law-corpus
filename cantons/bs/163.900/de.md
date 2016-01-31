@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "163.900"
 title: "Reglement betreffend Parkieren von Motorfahrzeugen der Mitarbeiterinnen und Mitarbeiter auf Staatsarealen"
 lang: "de"
-version: "2007-07-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/163.900/versions/3222/show_as_json"
+version: "2016-02-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/163.900/versions/3709/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2816"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Reglement betreffend Parkieren von Motorfahrzeugen der Mitarbeiterinnen und Mita
 
 (Parkplatz-Reglement)
 
-Vom 9. Mai 1995 (Stand 1. Juli 2007)
+Vom 9. Mai 1995 (Stand 1. Februar 2016)
 
 Der Regierungsrat des Kantons Basel-Stadt
 
@@ -34,7 +34,7 @@ erlässt folgendes Reglement:
 - a) bei Vorliegen eines entsprechenden ärztlichen Zeugnisses;
 - b) bei regelmässiger, mindestens aber viermal wöchentlicher Benützung des Privatfahrzeuges für dienstliche Zwecke, oder bei Mitarbeiterinnen und Mitarbeitern, die ihr privates Motorfahrzeug für dienstliche Piketteinsätze benützen müssen;
 - c) bei Verwendung von Solarfahrzeugen;
-- d) bei Schichtmitarbeiterinnen und -arbeitern, die regelmässig ausserhalb der im Gleitzeitreglement[^2] definierten Normalarbeitszeit (d. h. zwischen 18.30 und 07.00 Uhr[^3]) aufgrund einer Diensteinteilung oder auf Anordnung eines Vorgesetzten Dienst leisten müssen und mindestens einen Arbeitsweg (Hin- oder Rückweg) nachweislich nur mit einem privaten Motorfahrzeug auf zumutbare Weise zurücklegen können;
+- d) \* bei Schichtmitarbeiterinnen und -arbeitern, die regelmässig ausserhalb der im Gleitzeitreglement[^2] definierten Normalarbeitszeit (d. h. zwischen 18.30 und 07.00 Uhr[^3]) aufgrund einer Diensteinteilung oder auf Anordnung eines Vorgesetzten Dienst leisten müssen und mindestens einen Arbeitsweg (Hin- oder Rückweg) nachweislich nur mit einem privaten Motorfahrzeug auf zumutbare Weise zurücklegen können;
 - e) bei Mitarbeiterinnen und Mitarbeitern, die sich mit andern zu einem Car-Pool von mindestens zwei Mitgliedern zusammengeschlossen haben. Mindestens eine Person des Car-Pools muss in einem Dienstverhältnis zum Kanton Basel-Stadt stehen;
 - f) bei Mitarbeiterinnen und Mitarbeitern, deren Wohnung sich auf dem fraglichen Areal befindet.
 
@@ -44,21 +44,16 @@ erlässt folgendes Reglement:
 
 <sup>1</sup> Die Parkbewilligungen werden unbefristet erteilt, sofern kein besonderer Grund für eine Befristung spricht. Die Parkbenützerinnen und -benützer sind jedoch verpflichtet, sämtliche Änderungen, welche Einfluss auf die Parkbewilligungen haben können, der zuständigen Personalchefin bzw. dem zuständigen Personalchef sofort zu melden.
 
-###### § 4 \*
+###### § 4
 
-<sup>1</sup> Für die Benützung von Parkplätzen gemäss § 2 lit. c, d, e und f werden monatlich die nachfolgend aufgeführten Entgelte erhoben. Über Ausnahmen von der Entgelterhebungspflicht bei Bewilligungen gemäss § 2 lit. d entscheidet die Departementsvorsteherin bzw. der Departementsvorsteher.
+<sup>1</sup> Für die Benützung von Parkplätzen gemäss § 2 lit. c, d, e und f werden monatlich die nachfolgend aufgeführten Entgelte erhoben. Über Ausnahmen von der Entgelterhebungspflicht bei Bewilligungen gemäss § 2 lit. d entscheidet die Departementsvorsteherin bzw. der Departementsvorsteher. \*
 
-Garagen und Einstellhallen:
-
-– persönlich zugeteilte CHF 136
-
-– nicht persönlich zugeteilte CHF 116
-
-Offene Parkplätze:
-
-– persönlich zugeteilte CHF 74
-
-– nicht persönlich zugeteilte CHF 52
+- a) \* Garagen und Einstellhallen:
+  -  Innenstadt Fr. 265.-
+  -  ausserhalb Innenstadt Fr. 150.-
+- b) \* Offene Parkplätze:
+  -  Innenstadt Fr. 145.-
+  -  ausserhalb Innenstadt Fr. 90.-
 
 ###### § 5
 
@@ -83,15 +78,21 @@ KB 23.08.1995
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 09.05.1995 | 01.07.1995 | Erlass | Erstfassung | KB 23.08.1995 |
-| 19.12.2000 | 01.01.2001 | § 4 | totalrevidiert | - |
 | 05.12.2006 | 01.07.2007 | § 6 | totalrevidiert | - |
+| 22.12.2015 | 01.02.2016 | § 2 Abs. 1, lit. d) | geändert | KB 30.12.2015, Rektifikat KB 23.01.2016 |
+| 22.12.2015 | 01.02.2016 | § 4 Abs. 1 | geändert | KB 30.12.2015, Rektifikat KB 23.01.2016 |
+| 22.12.2015 | 01.02.2016 | § 4 Abs. 1, lit. a) | eingefügt | KB 30.12.2015, Rektifikat KB 23.01.2016 |
+| 22.12.2015 | 01.02.2016 | § 4 Abs. 1, lit. b) | eingefügt | KB 30.12.2015, Rektifikat KB 23.01.2016 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 09.05.1995 | 01.07.1995 | Erstfassung | KB 23.08.1995 |
-| § 4 | 19.12.2000 | 01.01.2001 | totalrevidiert | - |
+| § 2 Abs. 1, lit. d) | 22.12.2015 | 01.02.2016 | geändert | KB 30.12.2015, Rektifikat KB 23.01.2016 |
+| § 4 Abs. 1 | 22.12.2015 | 01.02.2016 | geändert | KB 30.12.2015, Rektifikat KB 23.01.2016 |
+| § 4 Abs. 1, lit. a) | 22.12.2015 | 01.02.2016 | eingefügt | KB 30.12.2015, Rektifikat KB 23.01.2016 |
+| § 4 Abs. 1, lit. b) | 22.12.2015 | 01.02.2016 | eingefügt | KB 30.12.2015, Rektifikat KB 23.01.2016 |
 | § 6 | 05.12.2006 | 01.07.2007 | totalrevidiert | - |
 
 [^1]: Erlassdatum redaktionell berichtigt.
