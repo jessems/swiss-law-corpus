@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.253.615"
 title: "Studienordnung für den Masterstudiengang in Sozialer Arbeit an der Zürcher Hochschule für Angewandte Wissenschaften"
 lang: "de"
-version: "2014-10-01"
-source: "https://zh.odat.ch/cc/414.253.615-086.html"
+version: "2016-02-01"
+source: "https://zh.odat.ch/cc/414.253.615-091.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23585"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -12,11 +12,11 @@ license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 
 Studienordnung für den Masterstudiengang in Sozialer Arbeit an der Zürcher Hochschule für Angewandte Wissenschaften
 
-(vom 15. Mai 2014)<sup>1,</sup>[^1]
+(vom 15. Mai 2014)[^1][^2]
 
 Die Hochschulleitung,
 
-gestützt auf § 2 der Rahmenprüfungsordnung für Bachelor- und Masterstudiengänge an der Zürcher Hochschule für Angewandte Wissenschaften (ZHAW) vom 29. Januar 2008[^2],
+gestützt auf § 2 der Rahmenprüfungsordnung für Bachelor- und Masterstudiengänge an der Zürcher Hochschule für Angewandte Wissenschaften (ZHAW) vom 29. Januar 2008[^3],
 
 beschliesst:
 
@@ -24,7 +24,7 @@ beschliesst:
 
 ###### § 1 Gegenstand
 
-Diese Studienordnung mit Anhang regelt in Ergänzung zur Rahmenprüfungsordnung für Bachelor- und Masterstudiengänge an der ZHAW vom 29. Januar 2008 (RPO)[^2] den Masterstudiengang in Sozialer Arbeit.
+Diese Studienordnung mit Anhang regelt in Ergänzung zur Rahmenprüfungsordnung für Bachelor- und Masterstudiengänge an der ZHAW vom 29. Januar 2008 (RPO)[^3] den Masterstudiengang in Sozialer Arbeit.
 
 ###### § 2 Anhang
 
@@ -36,9 +36,9 @@ Einzelheiten zum Studiengang, insbesondere zum Zulassungsverfahren und zu den zu
 
 <sup>2</sup> Der Masterstudiengang Soziale Arbeit kann in den folgenden Vertiefungen durchgeführt werden:
 
-- a. Soziale Probleme, soziale Konflikte und Lebensführung,
+- a. [^4] Soziale Probleme und Lebensführung: Theorien – Analysen – Interventionen,
 - b. Professions- und Methodenentwicklung,
-- c. Sozialpolitik und Sozialökonomie,
+- c. [^4] Soziale Arbeit im Kontext Sozialpolitik, Recht und Ökonomie,
 - d. Gesellschaftlicher Wandel und die Organisation Sozialer Arbeit.
 
 ###### § 4 Vollzeit- und Teilzeitstudium
@@ -49,7 +49,7 @@ Einzelheiten zum Studiengang, insbesondere zum Zulassungsverfahren und zu den zu
 
 ###### § 5 Studienstruktur
 
-<sup>1</sup> Das Studium gliedert sich in das Basisstudium, das Vertiefungsstudium sowie die Abschlussphase. Die Details sind im Anhang geregelt.
+<sup>1</sup> Das Studium gliedert sich in das Basisstudium, das Vertiefungsstudium sowie das Abschlussstudium. Die Details sind im Anhang geregelt.[^4]
 
 <sup>2</sup> Die Studiengangleitung veröffentlicht einen Studienführer.
 
@@ -96,9 +96,9 @@ Die Modulbewertung erfolgt anhand eines Leistungsnachweises in Form einer Moduls
 
 <sup>2</sup> Die Studiengangleitung ernennt die Expertinnen und Experten.
 
-###### § 11 Masterarbeit
+###### § 11[^4] Masterarbeit
 
-Die Masterarbeit kann begonnen werden, wenn das Basisstudium sowie die Projektarbeit bestanden sind.
+Die Masterarbeit kann begonnen werden, wenn alle Module des Basisstudiums besucht worden sind.
 
 # D. Studienabschluss und Masterdiplom
 
@@ -111,8 +111,8 @@ Das Masterstudium wird mit dem Titel «Master of Science ZFH in Sozialer Arbeit 
 Der Mastertitel wird vergeben, wenn die Masterarbeit bestanden ist und insgesamt 90 Credits erreicht sind, und zwar:
 
 - a. 30 Credits im Basisstudium,
-- b. 30 Credits im Vertiefungsstudium,
-- c. 30 Credits in der Abschlussphase (einschliesslich Masterarbeit).
+- b. [^4] 42 Credits im Vertiefungsstudium,
+- c. [^4] 18 Credits im Abschlussstudium.
 
 ###### § 14 Abschlussnote
 
@@ -123,6 +123,15 @@ Die Abschlussnote errechnet sich aus dem Durchschnitt sämtlicher Modulnoten. Di
 ###### § 15 Aufhebung bisherigen Rechts
 
 Diese Studienordnung ersetzt die Studienordnung für den Masterstudiengang in Sozialer Arbeit an der Zürcher Hochschule für Angewandte Wissenschaften vom 8. August 2008.
+
+# F. Übergangsbestimmung zur Änderung vom 22. Juni 2015[^5]
+
+###### § 16[^5]
+
+Studierende, welche ihr Studium vor dem Frühlingssemester 2016 begonnen haben, schliessen ihr Studium nach der Änderung vom 22. Juni 2015 ab. Davon ausgenommen sind die folgenden Studierenden:
+
+- a. Studierende, welche auf Ende Herbstsemester 2015/2016 das Projekt-Modul bestanden haben, schliessen ihr Studium gemäss der vor der Änderung vom 22. Juni 2015 geltenden Regelung ab.
+- b. Studierende, welche auf Ende Herbstsemester 2015/2016 das Vertiefungsstudium abgeschlossen haben, schliessen ihr Studium mit dem Titel gemäss der vor der Änderung vom 22. Juni 2015 geltenden Regelung ab.
 
 # Anhang zur Studienordnung für den Masterstudiengang in Sozialer Arbeit an der Zürcher Hochschule für Angewandte Wissenschaften
 
@@ -140,6 +149,8 @@ Postfach
 
 bezogen oder unter www.zhaw.ch eingesehen werden.
 
-[^1]: Inkrafttreten: 1. Oktober 2014.
-[^2]: LS 414.252.3.
-[^3]: OS 69, 347; Begründung siehe ABl 2014-06-13. Vom Fachhochschulrat genehmigt am 3. Juni 2014.
+[^1]: OS 69, 347; Begründung siehe ABl 2014-06-13. Vom Fachhochschulrat genehmigt am 3. Juni 2014.
+[^2]: Inkrafttreten: 1. Oktober 2014.
+[^3]: LS 414.252.3.
+[^4]: Fassung gemäss B vom 22. Juni 2015 (OS 70, 301; ABl 2015-07-24). In Kraft seit 1. Februar 2016.
+[^5]: Eingefügt durch B vom 22. Juni 2015 (OS 70, 301; ABl 2015-07-24). In Kraft seit 1. Februar 2016.
