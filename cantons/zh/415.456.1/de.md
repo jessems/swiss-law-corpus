@@ -1,82 +1,214 @@
 ---
 jurisdiction: "ZH"
 number: "415.456.1"
-title: "Verordnung über den Studiengang «Lehrdiplom für Maturitätsschulen» an der Philosophischen Fakultät der Universität Zürich"
+title: "Rahmenverordnung über das «Lehrdiplom für Maturitätsschulen» an der Philosophischen Fakultät der Universität Zürich"
 lang: "de"
-version: "2010-02-01"
-source: "https://zh.odat.ch/cc/415.456.1-068.html"
+version: "2016-02-01"
+source: "https://zh.odat.ch/cc/415.456.1-091.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23733"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 ---
 
-Verordnung über den Studiengang «Lehrdiplom für Maturitätsschulen» an der Philosophischen Fakultät der Universität Zürich
+Rahmenverordnung über das «Lehrdiplom für Maturitätsschulen» an der Philosophischen Fakultät der Universität Zürich
 
-(vom 14. Dezember 2009)[^1]
+(vom 7. April 2015)[^1][^2]
 
 Der Universitätsrat beschliesst:
 
-# I. Allgemeine Bestimmungen
+# 1. Abschnitt: Allgemeines
 
-###### § 1 Anwendungsbereich
+## A. Einleitung
 
-Diese Verordnung regelt die allgemeinen Bedingungen des Studiengangs «Lehrdiplom für Maturitätsschulen» an der Philosophischen Fakultät der Universität Zürich.
+###### § 1 Geltungsbereich
+
+Diese Rahmenverordnung regelt die allgemeinen Bedingungen des Studiengangs «Lehrdiplom für Maturitätsschulen» an der Philosophischen Fakultät der Universität Zürich (UZH).
 
 ###### § 2 Trägerschaft
 
-Die Universität Zürich ist Trägerin des Studiengangs. Innerhalb der Universität ist die Philosophische Fakultät federführend.
+Die UZH ist Trägerin des Studiengangs. Innerhalb der Universität ist die Philosophische Fakultät federführend.
 
-###### § 3 Lehrdiplom
+###### § 3 Ausführende Bestimmungen
 
-Der erfolgreiche Abschluss des Studiengangs wird durch Verleihung des «Lehrdiploms für Maturitätsschulen» bescheinigt.
+Die Philosophische Fakultät erlässt eine Studienordnung, welche die Einzelheiten des Studiengangs regelt.
 
-###### § 4 Ausrichtung des Studiengangs
+## B. Organisation
+
+###### § 4 Durchführung
+
+Am Institut für Erziehungswissenschaft (IfE) der UZH wird der Studiengang durch die Abteilung Lehrerinnen- und Lehrerbildung Maturitätsschulen (Abteilung LLBM) durchgeführt.
+
+###### § 5 Kooperationen
+
+<sup>1</sup> Die UZH kann in der Ausbildung von Lehrpersonen für Maturitätsschulen mit anderen Hochschulen Kooperationen eingehen.
+
+<sup>2</sup> Das IfE arbeitet in den Bereichen berufspraktische Ausbildung und fachdidaktische Ausbildung sowie für die entsprechenden Prüfungen mit der Schulleiterkonferenz der Zürcher kantonalen Mittelschulen (SLK) und der Konferenz der Rektorinnen und Rektoren der Berufsfachschulen im Kanton Zürich (KRB) zusammen. Die Zusammenarbeit wird in je einer Kooperationsvereinbarung geregelt.
+
+###### § 6 Beirat für Fragen der Aus- und Weiterbildung
+
+<sup>1</sup> Die Universitätsleitung setzt den Beirat für Fragen der Aus- und Weiterbildung von Lehrpersonen für Maturitätsschulen ein.
+
+<sup>2</sup> Der Beirat berät die Universitätsleitung, die Philosophische Fakultät und das IfE in wichtigen Fragen der Lehrerinnen- und Lehrerbildung Maturitätsschulen.
+
+<sup>3</sup> In den Beirat können insbesondere Vertretungen von mit Aufgaben in der Lehrerinnen- und Lehrerbildung Maturitätsschulen befassten Stellen der UZH sowie kantonalen Ämtern und Konferenzen eingeladen werden.
+
+<sup>4</sup> Die Universitätsleitung regelt die Einzelheiten in einer Geschäftsordnung.
+
+###### § 7 Koordinationskonferenz
+
+<sup>1</sup> Zur inneruniversitären Koordination der an der Ausbildung von Lehrpersonen für Maturitätsschulen beteiligten Fakultäten setzt die Universitätsleitung unter dem Vorsitz des für die Lehrerinnen- und Lehrerbildung Maturitätsschulen zuständigen Universitätsleitungsmitglieds eine Koordinationskonferenz ein.
+
+<sup>2</sup> Die Universitätsleitung regelt die Einzelheiten in einer Geschäftsordnung.
+
+###### § 8 Konferenz der Gymnasialfächer
+
+<sup>1</sup> Die Philosophische Fakultät führt die Konferenz der Gymnasialfächer zur Koordination der Anliegen der für die fachwissenschaftliche Ausbildung der Studierenden in Bezug auf die Unterrichtsfächer zuständigen Institute bzw. Seminare.
+
+<sup>2</sup> Die Philosophische Fakultät regelt die Einzelheiten in einer Geschäftsordnung.
+
+# 2. Abschnitt: Studium
+
+## A. Allgemeines
+
+###### § 9 Ausrichtung des Studiengangs
 
 Der Studiengang vermittelt eine pädagogisch-didaktische Ausbildung für eine Lehrtätigkeit an Maturitätsschulen als Zusatz zu einem universitären fachwissenschaftlichen Masterabschluss oder einem äquivalenten Abschluss.
 
-###### § 5 Ergänzende Bestimmungen
+###### § 10 Varianten
 
-Die Fakultät erlässt eine Studienordnung, welche die Einzelheiten des Studiengangs regelt.
+<sup>1</sup> Der Lehrdiplom-Studiengang kann in folgenden Varianten absolviert werden:
 
-# II. Organisation
+- a. ein Unterrichtsfach,
+- b. zwei Unterrichtsfächer (erstes und zweites Unterrichtsfach) oder
+- c. ein zusätzliches Unterrichtsfach.
 
-###### § 6 ZHSF
+<sup>2</sup> Der Lehrdiplom-Studiengang kann sowohl gleichzeitig mit dem fachwissenschaftlichen Studium auf Masterstufe als auch nach dessen Abschluss absolviert werden.
 
-Das Zürcher Hochschulinstitut für Schulpädagogik und Fachdidaktik (ZHSF), getragen von der Pädagogischen Hochschule Zürich (PHZH), der Universität Zürich (UZH) und der Eidgenössischen Technischen Hochschule Zürich (ETH), ist für die Kooperation und Koordination in der Aus- und Weiterbildung von Lehrerinnen und Lehrern für die Sekundarstufe II zuständig.
+###### § 11 Immatrikulationsobligatorium
 
-###### § 7 IGB
+<sup>1</sup> Solange das fachwissenschaftliche Studium auf Masterstufe noch nicht abgeschlossen ist, ist parallel zum Lehrdiplom-Studiengang eine Immatrikulation in das dem jeweiligen Unterrichtsfach entsprechende fachwissenschaftliche Studium auf Masterstufe an der UZH oder der ETH Zürich erforderlich.
 
-Das Institut für Gymnasial- und Berufspädagogik (IGB) der Universität Zürich führt den Studiengang in Zusammenarbeit mit den für die Unterrichtsfächer zuständigen Fakultäten und Instituten durch.
+<sup>2</sup> Erfolgt im fachwissenschaftlichen Studium auf Masterstufe vor dessen erfolgreichen Abschluss eine Exmatrikulation, so muss auch eine Exmatrikulation aus dem Lehrdiplom-Studiengang im entsprechenden Unterrichtsfach vorgenommen werden.
 
-# III. Zulassung zum Studiengang
+<sup>3</sup> Wer im fachwissenschaftlichen Studium auf Masterstufe endgültig abgewiesen wird, wird vom Lehrdiplom-Studiengang im entsprechenden Unterrichtsfach ausgeschlossen (Unterrichtsfachsperre).
 
-###### § 8 Zulassungsvoraussetzungen
+###### § 12 Unterrichtsfächer
 
-<sup>1</sup> Die Zulassungsvoraussetzungen sind für alle Bewerberinnen und Bewerber identisch.
+<sup>1</sup> Das Lehrdiplom für Maturitätsschulen bzw. die Bescheinigung gemäss § 13 Abs. 2 kann nur für Unterrichtsfächer erworben werden, die im Maturitätsanerkennungsreglement[^3] aufgeführt sind.
 
-<sup>2</sup> Die Zulassung setzt einen universitären Abschluss in der fachwissenschaftlichen Ausbildung mindestens auf Bachelorstufe voraus. Die fachwissenschaftliche Ausbildung muss entweder in einem Hauptfach oder in einem Haupt- und einem Nebenfach absolviert werden.
+<sup>2</sup> Die Fächer, für die an der UZH ein Lehrdiplom bzw. die Bescheinigung gemäss § 13 Abs. 2 erworben werden kann, sind in der Studienordnung aufgeführt.
 
-<sup>3</sup> Einzelheiten zu den fachwissenschaftlichen Anforderungen regelt die Studienordnung.
+###### § 13 Lehrdiplom
 
-###### § 9 Zulassung mit Bedingungen und Auflagen
+<sup>1</sup> Absolventinnen und Absolventen des Studiengangs für ein Unterrichtsfach oder zwei Unterrichtsfächer wird das Lehrdiplom für Maturitätsschulen erteilt.
 
-<sup>1</sup> Von Inhaberinnen und Inhabern auswärtiger universitärer Fachabschlüsse kann vor der Zulassung der Erwerb zusätzlicher fachwissenschaftlicher Kenntnisse verlangt werden (Zulassung mit Bedingungen).
+<sup>2</sup> Absolventinnen und Absolventen eines zusätzlichen Unterrichtsfachs erhalten eine Bescheinigung, die das bereits erworbene Lehrdiplom für Maturitätsschulen ergänzt.
 
-<sup>2</sup> In allen Fällen kann der Abschluss des Studiengangs vom Nachweis weiterer Kenntnisse und Fähigkeiten, insbesondere fachwissenschaftlicher Art, abhängig gemacht werden, die in der zu absolvierenden Vorbildung (Fachwissenschaftliches Studium) nicht erworben wurden (Zulassung mit Auflagen).
+###### § 14 Studium und Behinderung
 
-###### § 10 Zulassungshindernisse
+<sup>1</sup> Bei Vorliegen einer ärztlich bescheinigten Behinderung oder chronischen Krankheit mit Auswirkung auf studienrelevante Aktivitäten kann bei der Beratungsstelle «Studium und Behinderung» ein Gesuch um Anerkennung der Behinderung oder der chronischen Krankheit eingereicht werden.
 
-Personen, die an der Universität Zürich oder an einer anderen Hochschule in einem gleichartigen Studiengang endgültig abgewiesen wurden, können nicht zugelassen werden.
+<sup>2</sup> Bei Anerkennung einer Behinderung oder einer chronischen Krankheit durch die Beratungsstelle «Studium und Behinderung» gewährt die Leiterin oder der Leiter der Abteilung LLBM des IfE auf Antrag semesterweise ausgleichende Massnahmen. Die Einzelheiten regelt die Studienordnung.
 
-# IV. Inhalt und Struktur des Studiengangs
+###### § 15 Sprache der Lehrveranstaltungen
 
-###### § 11 Umfang des Studiengangs
+<sup>1</sup> Die Sprache der Lehrveranstaltungen ist grundsätzlich Deutsch. Die eine Fremdsprache betreffenden fachdidaktischen und berufspraktischen Ausbildungsteile finden teilweise oder vollumfänglich in der jeweiligen Sprache statt.
 
-Die Ausbildung zum Erwerb des «Lehrdiploms für Maturitätsschulen» umfasst 60 ECTS-Kreditpunkte (KP). Bei einem Vollzeitstudium entspricht dies einer Dauer von zwei Semestern.
+<sup>2</sup> Die Diplomprüfungen finden grundsätzlich auf Deutsch statt, die Prüfungslektionen in den Klassen in der jeweiligen Unterrichtssprache.
 
-###### § 12 Ziel der Ausbildung
+###### § 16 Informationspflichten
 
-<sup>1</sup> Die Ausbildung befähigt die Diplomierten:
+<sup>1</sup> Alle studienrelevanten Informationen (insbesondere die zu erwerbende Anzahl ECTS Credits sowie Zeitpunkt, Form und Umfang der Leistungsnachweise für die Module, Vorbedingungen, Abschlussqualifikationen) werden in geeigneter Weise publiziert.
+
+<sup>2</sup> Die Studierenden sind verpflichtet, sich über die für sie geltenden Erlasse, die studienrelevanten Informationen und Fristen selbstständig zu informieren. Publizierte Informationen gelten als bekannt gegeben.
+
+## B. Zulassung zum Studium
+
+###### § 17 Zulassung
+
+<sup>1</sup> Die Zulassung kann erfolgen für:
+
+- a. ein Unterrichtsfach,
+- b. zwei Unterrichtsfächer (erstes und zweites Unterrichtsfach) oder
+- c. ein zusätzliches Unterrichtsfach.
+
+<sup>2</sup> Mit der Zulassung wird das Unterrichtsfach oder werden die Unterrichtsfächer festgelegt.
+
+<sup>3</sup> Das Unterrichtsfach «Wirtschaft und Recht» kann nur als ein Unterrichtsfach oder als zusätzliches Unterrichtsfach studiert werden.
+
+###### § 18 Allgemeine Zulassungsvoraussetzungen
+
+<sup>1</sup> Die Zulassung zum Studiengang setzt mindestens einen universitären Bachelorabschluss voraus.
+
+<sup>2</sup> Sofern das fachwissenschaftliche Studium auf Masterstufe noch nicht abgeschlossen ist, setzt die Zulassung zum Studiengang eine gleichzeitige Immatrikulation in das dem jeweiligen Unterrichtsfach entsprechende fachwissenschaftliche Studium auf Masterstufe an der UZH oder der ETH Zürich voraus.
+
+<sup>3</sup> Studierende, die an ihrer Heimuniversität nicht nach dem Bachelor-Master-Modell studiert und dort noch keinen akademischen Abschluss erworben haben, können mangels Bachelorabschluss nicht zum Studiengang zugelassen werden.
+
+<sup>4</sup> Die Zulassung zu einem zusätzlichen Unterrichtsfach setzt grundsätzlich ein Lehrdiplom für Maturitätsschulen oder einen dem Lehrdiplom für Maturitätsschulen äquivalenten Abschluss voraus. Auf begründetes Gesuch hin kann die Zulassung für das zusätzliche Unterrichtsfach bereits vor dem Abschluss des Lehrdiplom-Studiengangs an der UZH erteilt werden. Dies entspricht einem Mehrfachstudium gemäss § 30 der Verordnung über die Zulassung zum Studium an der Universität Zürich (VZS) vom 18. April 2011[^4].
+
+<sup>5</sup> Zusätzlich müssen die fachwissenschaftlichen Voraussetzungen gemäss § 19 erfüllt sein.
+
+###### § 19 Fachwissenschaftliche Voraussetzungen
+
+<sup>1</sup> Das dem jeweiligen Unterrichtsfach bzw. den jeweiligen Unterrichtsfächern entsprechende fachwissenschaftliche Studium muss in genügendem Umfang abgeschlossen sein.
+
+<sup>2</sup> Die den einzelnen Unterrichtsfächern entsprechenden fachwissenschaftlichen Voraussetzungen zur Zulassung zum Studiengang werden im Anhang zu dieser Rahmenverordnung geregelt.
+
+###### § 20 Zulassung mit Bedingungen und Auflagen
+
+<sup>1</sup> Die Zulassung kann je nach fachwissenschaftlicher Vorbildung an den Erwerb zusätzlicher fachwissenschaftlicher Kenntnisse, die vor Beginn des Lehrdiplom-Studiengangs erbracht werden müssen, geknüpft werden (Zulassung mit Bedingungen).
+
+<sup>2</sup> In allen Fällen kann der Abschluss des Studiengangs vom Nachweis weiterer Kenntnisse und Fähigkeiten, insbesondere fachwissenschaftlicher Art, abhängig gemacht werden (Zulassung mit Auflagen).
+
+<sup>3</sup> Bedingungen und Auflagen werden mit der Zulassung verfügt.
+
+###### § 21 Lehrdiplomvorbereitungsphase
+
+<sup>1</sup> Studierende, denen für die Zulassung zum Lehrdiplom-Studiengang Bedingungen gemäss § 20 auferlegt wurden, werden in eine Lehrdiplomvorbereitungsphase immatrikuliert.
+
+<sup>2</sup> Sie sind nicht berechtigt, akademische Abschlüsse zu erwerben.
+
+<sup>3</sup> Eine entsprechende Immatrikulation ist auf vier Semester beschränkt.
+
+###### § 22 Zulassungshindernisse
+
+<sup>1</sup> Personen, die an der UZH oder an einer anderen Hochschule in einem gleichartigen Studiengang endgültig abgewiesen wurden, können nicht zugelassen werden.
+
+<sup>2</sup> Wer in einem Unterrichtsfach gesperrt oder in der entsprechenden Fachwissenschaft endgültig abgewiesen wurde, wird nicht zum Lehrdiplom-Studiengang für dieses Unterrichtsfach zugelassen.
+
+###### § 23 Unredliches Verhalten
+
+<sup>1</sup> Bei Betrugshandlungen oder Unredlichkeiten, insbesondere wenn jemand die Zulassung gestützt auf unrichtige oder unvollständige Angaben erwirkt hat, wird die Zulassung als ungültig erklärt. Bereits absolvierte Module gelten als nicht erbracht.
+
+<sup>2</sup> Disziplinarverfahren können bei der Studiendekanin bzw. dem Studiendekan der Philosophischen Fakultät beantragt werden.
+
+<sup>3</sup> Wurde bereits ein Lehrdiplom für Maturitätsschulen verliehen, so wird dieses durch die Philosophische Fakultät aberkannt. Allfällig bereits ausgestellte Abschlussdokumente werden eingezogen.
+
+## C. Inhalt und Struktur des Studiengangs
+
+###### § 24 Inhalt
+
+<sup>1</sup> Die Ausbildung besteht aus den Bereichen Erziehungswissenschaft, Fachdidaktik und Berufspraxis.
+
+<sup>2</sup> Die Fachdidaktik erstreckt sich auf alle gewählten Unterrichtsfächer.
+
+<sup>3</sup> Im Rahmen der berufspraktischen Ausbildung ist für jedes Unterrichtsfach ein zeitlich zusammenhängendes Unterrichtspraktikum zu absolvieren, beim Lehrdiplom für ein Unterrichtsfach zusätzlich ein vertiefendes Unterrichtspraktikum.
+
+<sup>4</sup> Im Rahmen der Ausbildung kann eine Zusatzqualifikation für den Unterricht an Berufsmaturitätsschulen erlangt werden.
+
+###### § 25 Umfang und Struktur
+
+<sup>1</sup> Die Ausbildung zum Erwerb des Lehrdiploms für Maturitätsschulen für ein Unterrichtsfach oder zwei Unterrichtsfächer umfasst 60 ECTS Credits. Davon sind vier ECTS Credits im Rahmen einer Diplomprüfung am Ende des Studiengangs zu erbringen.
+
+<sup>2</sup> Die Ausbildung in einem zusätzlichen Unterrichtsfach umfasst 17 ECTS Credits. Davon ist ein ECTS Credit im Rahmen eines Prüfungsmoduls am Ende des Studiengangs zu erbringen.
+
+<sup>3</sup> Für «Wirtschaft und Recht» als zusätzliches Unterrichtsfach sind 37 ECTS Credits zu erbringen, davon zwei ECTS Credits im Rahmen von Prüfungsmodulen am Ende des Studiengangs.
+
+<sup>4</sup> Studierende, die sich in ihren Fächern auch für den Unterricht an Berufsmaturitätsschulen qualifizieren wollen, haben im Wahlpflichtbereich berufspädagogische Module im Umfang von insgesamt 10 ECTS Credits zu absolvieren. Bei der Ausbildung zum Erwerb des Lehrdiploms für Maturitätsschulen für zwei Unterrichtsfächer führt dies zu einer Ausdehnung des Ausbildungsumfangs auf insgesamt 64 ECTS Credits, bei der Ausbildung in einem zusätzlichen Unterrichtsfach gemäss Abs. 2 auf insgesamt 27 ECTS Credits.
+
+###### § 26 Ziel der Ausbildung
+
+<sup>1</sup> Die Ausbildung befähigt die Diplomierten insbesondere:
 
 - 1. den Unterricht im Rahmen der geltenden Lehrpläne zu planen und unter Berücksichtigung interdisziplinärer Gesichtspunkte zu gestalten,
 - 2. den Schülerinnen und Schülern grundlegende Kenntnisse im Hinblick auf ein Hochschulstudium zu vermitteln,
@@ -89,217 +221,334 @@ Die Ausbildung zum Erwerb des «Lehrdiploms für Maturitätsschulen» umfasst 60
 
 <sup>2</sup> Die Ausbildung verbindet Theorie und Praxis sowie Lehre und Forschung.
 
-###### § 13 Unterrichtsfächer
+## D. ECTS Credits und Module
 
-<sup>1</sup> Das «Lehrdiplom für Maturitätsschulen» wird für ein oder zwei Unterrichtsfächer erworben; später kann es um weitere Unterrichtsfächer ergänzt werden.
+###### § 27 ECTS Credits
 
-<sup>2</sup> Das «Lehrdiplom für Maturitätsschulen» kann nur für Unterrichtsfächer erworben werden, die im Maturitätsanerkennungsreglement[^2] aufgeführt sind.
+<sup>1</sup> Der Umfang der Studienleistungen wird mit dem European Credit Transfer and Accumulation System (ECTS) bemessen.
 
-###### § 14 Inhalt
+<sup>2</sup> Ein ECTS Credit entspricht einem durchschnittlichen studentischen Arbeitsaufwand von 30 Stunden.
 
-<sup>1</sup> Die Ausbildung besteht aus den Bereichen Erziehungswissenschaft, Fachdidaktik, Berufspraxis und – im Falle von Ein-Fach-Abschlüssen – zusätzlich dem Bereich «fachwissenschaftliche Vertiefung mit pädagogischem Fokus». Die Fachdidaktik erstreckt sich auf alle gewählten Unterrichtsfächer. Für Studierende, die sich in ihren Fächern auch für den Unterricht an Berufsmaturitätsschulen qualifizieren wollen, muss ein genügender Anteil an berufspädagogischen Modulen enthalten sein.
+<sup>3</sup> Für Module der gemäss § 5 Abs. 1 kooperierenden Hochschulen erfolgt die Vergabe der ECTS Credits nach den Bestimmungen der betreffenden Hochschule.
 
-<sup>2</sup> Im Rahmen der Berufspraxis ist für jedes Unterrichtsfach ein zeitlich zusammenhängendes Unterrichtspraktikum zu absolvieren.
-
-# V. Module und Kreditpunkte
-
-###### § 15 Module allgemein
+###### § 28 Module
 
 <sup>1</sup> Die Lerninhalte werden in inhaltlich und zeitlich kohärente Lerneinheiten, die sogenannten Module, gegliedert.
 
-<sup>2</sup> Für jedes bestandene Modul wird eine Anzahl von ECTS-Kreditpunkten vergeben, die dem für das Bestehen des Moduls erforderlichen mittleren Aufwand entspricht.
+<sup>2</sup> Für jedes bestandene Modul wird eine Anzahl von ECTS Credits (in ganzen Zahlen) vergeben, die dem für das Bestehen des Moduls erforderlichen mittleren Aufwand entspricht.
 
-<sup>3</sup> Für das Bestehen eines Moduls muss ein expliziter Leistungsnachweis erbracht werden. Die Vergabe von Kreditpunkten auf der Basis blosser Anwesenheit ist ausgeschlossen.
+<sup>3</sup> Für das Bestehen eines Moduls muss ein definierter Leistungsnachweis erbracht werden. Die Vergabe von ECTS Credits auf der Basis blosser Anwesenheit ist ausgeschlossen.
 
-<sup>4</sup> Die ECTS-Kreditpunkte für ein Modul werden ausschliesslich vollständig vergeben, eine anteilige Vergabe ist nicht möglich.
+<sup>4</sup> Die ECTS Credits für ein Modul werden ausschliesslich vollständig vergeben, eine anteilige Vergabe ist nicht möglich.
 
-###### § 16 Modultypen
+<sup>5</sup> Der Besuch eines Moduls kann von der Erfüllung von Voraussetzungen abhängig gemacht werden.
 
-Es wird unterschieden zwischen:
+<sup>6</sup> Die Module sind Studierenden des Studiengangs vorbehalten.
 
-- Pflichtmodulen, die für alle Studierenden obligatorisch sind, und
-- Wahlpflichtmodulen, die aus einer vorgegebenen Liste auszuwählen sind.
+###### § 29 Modultypen
 
-###### § 17 Kreditpunkte
+Es werden unterschieden:
 
-<sup>1</sup> Der Umfang der Studienleistungen wird mit dem europäischen Kreditpunktesystem (ECTS) bemessen.
+- 1. Pflichtmodule (unterrichtsfachspezifische und unterrichtsfachübergreifende), die für alle Studierenden des Studiengangs obligatorisch sind,
+- 2. Wahlpflichtmodule, die aus einem vorgegebenen Bereich in einem vorgegebenen Umfang auszuwählen sind.
 
-<sup>2</sup> Kreditpunkte werden für bestandene Module vergeben.
+###### § 30 Modulverantwortliche und Prüfungsdelegierte
 
-<sup>3</sup> Ein ECTS-Kreditpunkt entspricht einer durchschnittlichen Arbeitsleistung von 30 Stunden.
+<sup>1</sup> Die Direktorin oder der Direktor der Abteilung LLBM des IfE bestimmt für sämtliche Module Modulverantwortliche, die für den Inhalt und den Leistungsnachweis der Module verantwortlich sind.
 
-<sup>4</sup> Für Module der PHZH und der ETH erfolgt die Vergabe der Kreditpunkte in der Regel nach den Bestimmungen der betreffenden Hochschule.
+<sup>2</sup> Die Leiterin oder der Leiter der Abteilung LLBM des IfE ist Prüfungsdelegierte bzw. Prüfungsdelegierter. Die bzw. der Prüfungsdelegierte ist zuständig für die Fragen der Erbringung von Leistungsnachweisen.
 
-###### § 18 Module des Studiengangs
+###### § 31 Modulbuchung
 
-<sup>1</sup> Für jedes Modul ist eine Buchung erforderlich. Diese enthält auch die Anmeldung für den Leistungsnachweis.
+<sup>1</sup> Für jedes Modul ist eine Buchung erforderlich. Diese schliesst auch die Anmeldung für den Leistungsnachweis ein.
 
-<sup>2</sup> Die Fristen zur Modulbuchung entsprechen jenen der Philosophischen Fakultät der Universität Zürich.
+<sup>2</sup> Innert der in der Studienordnung festgelegten Frist können Modulbuchungen und -stornierungen vorgenommen werden.
 
-<sup>3</sup> Im Wahlpflichtbereich werden Module der Universität Zürich, der PHZH und der ETH festgelegt und publiziert.
+<sup>3</sup> Nicht fristgerechte An- und Abmeldungen werden nicht berücksichtigt. Eine Abmeldung gemäss § 38 bleibt vorbehalten.
 
-###### § 19 Wiederholung von Modulen
+###### § 32 Wiederholung von Modulen
 
 <sup>1</sup> Nicht bestandene Module können einmal wiederholt werden. Ist ein Wahlpflichtmodul nach der Wiederholung nicht bestanden, kann es einmal durch ein anderes Modul substituiert werden.
 
-<sup>2</sup> Wurde ein Modul erfolgreich absolviert, so werden für das gleiche oder ein inhaltlich ähnliches Modul keine weiteren Kreditpunkte angerechnet. In Zweifelsfällen entscheidet das IGB über die Ähnlichkeit von Modulen.
+<sup>2</sup> Wurde ein Modul erfolgreich absolviert, so werden für das gleiche oder ein inhaltlich ähnliches Modul keine weiteren ECTS Credits angerechnet. In Zweifelsfällen entscheidet die Studiendekanin oder der Studiendekan der Philosophischen Fakultät über die Ähnlichkeit von Modulen.
 
-###### § 20 Endgültige Abweisung
+<sup>3</sup> Ein bestandenes Modul kann nicht wiederholt werden.
 
-Ist ein Modul, das für den Abschluss anrechenbar ist, definitiv nicht bestanden bzw. konnte es im Wahlpflichtbereich nicht erfolgreich substituiert werden, so hat die bzw. der betreffende Studierende die geforderte Studienleistung endgültig nicht erbracht und wird vom Studiengang ausgeschlossen.
+###### § 33 Anerkennung und Anrechnung
 
-###### § 21 Leistungsbewertung
+<sup>1</sup> Im Rahmen des Bachelor- und Masterstudiums erbrachte Leistungen sowie früher, auswärtig oder im Hinblick auf den Unterricht auf einer anderen Schulstufe erbrachte Leistungen können anerkannt und, sofern diese Leistungen äquivalent sind, die entsprechenden ECTS Credits für den Abschluss angerechnet werden. Über die Anerkennung und Anrechnung entscheidet die Studiendekanin oder der Studiendekan nach Konsultation des IfE und allenfalls der fachwissenschaftlichen Institute.
 
-<sup>1</sup> Die beim Absolvieren von Modulen zu erbringenden Leistungen werden bewertet, es wird zwischen benoteten und unbenoteten Modulen unterschieden.
+<sup>2</sup> Studierende sind verpflichtet, alle bisher erbrachten bestandenen und nicht bestandenen Studienleistungen zu deklarieren.
 
-<sup>2</sup> Für benotete Module werden Noten von 1 bis 6 vergeben, wobei 6 die beste Leistung bezeichnet.
+<sup>3</sup> Nicht bestandene Studienleistungen, die inhaltlich dem Bereich des Lehrdiploms für Maturitätsschulen zuzuordnen sind, werden als Fehlversuche berücksichtigt.
 
-<sup>3</sup> Ein benotetes Modul gilt als bestanden, wenn im zugehörigen Leistungsnachweis mindestens die Note 4 erreicht wird.
+###### § 34 Unterrichtsfachsperre und endgültige Abweisung
 
-<sup>4</sup> Bei unbenoteten Modulen wird im Leistungsnachweis zwischen «bestanden» und «nicht bestanden» unterschieden.
+<sup>1</sup> Ist ein unterrichtsfachspezifisches Modul definitiv nicht bestanden, so hat die bzw. der betreffende Studierende die geforderte Studienleistung endgültig nicht erbracht und wird vom Unterrichtsfach ausgeschlossen (Unterrichtsfachsperre).
 
-# VI. Leistungsnachweise
+<sup>2</sup> Ist ein unterrichtsfachübergreifendes Modul definitiv nicht bestanden bzw. konnte es im Wahlpflichtbereich nicht erfolgreich substituiert werden, so hat die bzw. der betreffende Studierende die geforderte Studienleistung endgültig nicht erbracht und wird vom Studiengang ausgeschlossen (endgültige Abweisung).
 
-###### § 22 Leistungsnachweise über die einzelnen Module
+<sup>3</sup> Unterrichtsfachsperren und endgültige Abweisungen erfolgen durch Verfügung der Studiendekanin oder des Studiendekans der Philosophischen Fakultät.
 
-Leistungsnachweise bestehen insbesondere aus schriftlichen oder mündlichen Prüfungen, Referaten, Übungen oder schriftlichen Arbeiten.
+## E. Leistungsnachweise
 
-###### § 23 Betrugshandlungen
+###### § 35 Leistungsnachweise über die einzelnen Module
 
-<sup>1</sup> Bei Betrugshandlungen oder Unredlichkeiten, insbesondere wenn jemand unerlaubte Hilfsmittel verwendet, während der Durchführung eines Leistungsnachweises unerlaubterweise mit Dritten kommuniziert, ein Plagiat einreicht oder die schriftlichen Arbeiten nicht selbstständig verfasst hat, erklärt der oder die Modulverantwortliche den Leistungsnachweis als nicht bestanden.
+Leistungsnachweise bestehen insbesondere aus schriftlichen, mündlichen oder praktischen Prüfungen, Referaten, Übungen, aktiver Teilnahme oder schriftlichen, mündlichen oder praktischen Arbeiten. Die Art der einzelnen Leistungsnachweise wird im Vorlesungsverzeichnis festgelegt.
 
-<sup>2</sup> Wurde aufgrund eines nachträglich für ungültig erklärten Leistungsnachweises ein Lehrdiplom bereits erteilt, so wird dieses durch Beschluss der Fakultät für ungültig erklärt. Allfällig bereits ausgestellte Urkunden werden eingezogen.
+###### § 36 Leistungsbewertung
 
-###### § 24 Mitteilung der Studienergebnisse – – Transcript of Records
+<sup>1</sup> Alle Leistungsnachweise werden mit «bestanden» oder «nicht bestanden» bewertet. Darüber hinaus werden die einzelnen Prüfungsmodule der Diplomprüfung benotet.
 
-<sup>1</sup> Die Studierenden erhalten nach jeweils einem Semester eine Aufstellung über die bisher sowie über die neu erworbenen ECTS-Punkte (Transcript of Records).
+<sup>2</sup> Die Benotung der Prüfungsmodule erfolgt auf einer Skala von 6 bis 1, wobei 6 die beste, 1 die geringste Leistung bezeichnet. Halbe Noten sind zulässig. Note 4 oder höher ist genügend.
 
-<sup>2</sup> Gegen die neu ausgewiesenen Leistungen in dieser Aufstellung kann innert einer Frist von 30 Tagen Einsprache beim IGB erhoben werden. Gegen den Entscheid des IGB ist ein Rekurs an die Rekurskommission der Zürcher Hochschulen innert 30 Tagen möglich.
+###### § 37 Mitteilung der Studienresultate
 
-###### § 25 Verhinderung, Abbruch, unentschuldigtes Fernbleiben
+Nach Abschluss eines Semesters erhalten die Studierenden einen Leistungsausweis (Transcript of Records) über die bisher erbrachten Studienleistungen. Dieser enthält eine Aufstellung über alle bisher absolvierten Module mit den dafür vergebenen ECTS Credits und gegebenenfalls Noten. Er weist die bestandenen und nicht bestandenen Module aus. Bei Leistungen, die nicht an der UZH erbracht worden sind, wird zusätzlich angegeben, an welcher Institution die Leistungsüberprüfung stattgefunden hat.
 
-<sup>1</sup> Tritt vor Beginn eines Leistungsnachweises ein zwingender, unvorhersehbarer und unabwendbarer Verhinderungsgrund ein, ist dem Dekanat der Philosophischen Fakultät unverzüglich ein schriftlich begründetes Abmeldungsgesuch einzureichen.
+###### § 38 Verhinderung, Abbruch, unentschuldigtes Fernbleiben
 
-<sup>2</sup> Tritt ein solcher Verhinderungsgrund unmittelbar vor oder während eines Leistungsnachweises ein, so ist dies der Prüferin oder dem Prüfer schriftlich mitzuteilen. Das Abmeldungsgesuch bzw. die Mitteilung ist innerhalb von zwei Arbeitstagen zusammen mit den entsprechenden Bestätigungen dem Dekanat einzureichen. Werden medizinische Gründe geltend gemacht, ist ein ärztliches Zeugnis vorzulegen. In Zweifelsfällen kann von der Fakultät eine Ärztin oder ein Arzt des Vertrauens beigezogen werden.
+<sup>1</sup> Tritt vor Beginn der Durchführung eines Leistungsnachweises ein zwingender, unvorhersehbarer und unabwendbarer Verhinderungsgrund ein, ist die oder der Modulverantwortliche unverzüglich zu informieren.
 
-<sup>3</sup> Die verspätete Geltendmachung von Abmeldungsgründen, die sich auf einen bereits abgelegten Leistungsnachweis beziehen, ist ausgeschlossen.
+<sup>2</sup> Tritt ein solcher Verhinderungsgrund unmittelbar vor oder während der Durchführung eines Leistungsnachweises ein, so ist dies der bzw. dem Prüfenden oder der Prüfungsaufsicht mitzuteilen.
 
-<sup>4</sup> Über die Genehmigung einer Abmeldung oder eines Abbruchs des Leistungsnachweises entscheidet die Dekanin oder der Dekan. Wird das Abmeldungsgesuch nicht bewilligt, gilt der Leistungsnachweis als nicht bestanden.
+<sup>3</sup> In jedem Fall ist ein schriftlich begründetes Abmeldungsgesuch spätestens fünf Arbeitstage nach dem Termin des Leistungsnachweises zusammen mit den entsprechenden Bestätigungen (z. B. Arztzeugnis) der bzw. dem Prüfungsdelegierten der Abteilung LLBM des IfE einzureichen. In Zweifelsfällen kann die Studiendekanin oder der Studiendekan eine Ärztin oder einen Arzt ihres bzw. seines Vertrauens beiziehen.
 
-<sup>5</sup> Bleibt eine Kandidatin oder ein Kandidat einem Leistungsnachweis unabgemeldet fern, gilt dieser als nicht bestanden.
+<sup>4</sup> Über die Genehmigung eines Abmeldungsgesuchs entscheidet die bzw. der Prüfungsdelegierte der Abteilung LLBM des IfE. Wird das Gesuch um Abmeldung nicht bewilligt, gilt der Leistungsnachweis als nicht bestanden.
 
-# VII. Modulübergreifende Prüfung
+<sup>5</sup> Die verspätete Geltendmachung von Abmeldungsgründen, die sich auf einen bereits abgelegten Leistungsnachweis beziehen, ist ausgeschlossen.
 
-###### § 26 Modulübergreifende Prüfung
+<sup>6</sup> Bleibt eine Kandidatin oder ein Kandidat einem Leistungsnachweis unabgemeldet fern, gilt dieser als nicht bestanden.
 
-<sup>1</sup> Die modulübergreifende Prüfung gilt als ein Modul. Der entsprechende Leistungsnachweis ist erbracht, wenn sämtliche Teilprüfungen mit einer genügenden Leistung bestanden sind.
+###### § 39 Unredliches Verhalten
 
-<sup>2</sup> Die Anmeldung zur modulübergreifenden Prüfung ist entweder für ein oder für zwei Unterrichtsfächer vorzunehmen, ein Wechsel nach der Anmeldung zur Prüfung ist ausgeschlossen.
+<sup>1</sup> Bei Betrugshandlungen oder Unredlichkeiten, insbesondere wenn jemand unerlaubte Hilfsmittel mitbringt oder verwendet, während der Durchführung eines Leistungsnachweises unerlaubterweise mit Dritten kommuniziert, ein Plagiat einreicht oder die schriftlichen Arbeiten nicht selbstständig verfasst hat, erklärt die Direktorin oder der Direktor der Abteilung LLBM des IfE das Modul als nicht bestanden.
 
-<sup>3</sup> Einzelheiten zur modulübergreifenden Prüfung, insbesondere zu den einzureichenden Prüfungsunterlagen und den Prüfungsmodalitäten, regelt die Studienordnung.
+<sup>2</sup> Disziplinarverfahren können bei der Studiendekanin bzw. dem Studiendekan der Philosophischen Fakultät beantragt werden.
 
-###### § 27 Zulassungsvoraussetzungen
+<sup>3</sup> Wurde bereits ein Lehrdiplom unter Anrechnung eines später als nicht bestanden erklärten Moduls verliehen, so wird dieses durch die Philosophische Fakultät aberkannt. Allfällig bereits ausgestellte Abschlussdokumente werden eingezogen.
 
-Die Anmeldung zur modulübergreifenden Prüfung kann erfolgen, wenn im Unterrichtsfach bzw. in den Unterrichtsfächern gemäss § 26 Abs. 2 ein universitärer fachwissenschaftlicher Masterabschluss oder ein äquivalenter Abschluss erlangt wurde und die weiteren Voraussetzungen gemäss Studienordnung erfüllt sind.
+## F. Diplomprüfung
 
-###### § 28 Wiederholung
+###### § 40 Anmeldung
 
-Die Teilprüfungen der modulübergreifenden Prüfung können je einmal wiederholt werden. Substitutionen sind nicht möglich.
+<sup>1</sup> Die Anmeldung zur Diplomprüfung ist am IfE, Abteilung LLBM, einzureichen. Diese entscheidet über die Zulassung zur Diplomprüfung.
 
-###### § 29 Validierung
+<sup>2</sup> Die Anmeldung zur Diplomprüfung ist entweder für ein Unterrichtsfach oder für zwei Unterrichtsfächer vorzunehmen. Ein Wechsel nach der Anmeldung zur Prüfung ist ausgeschlossen. Für das gewählte Unterrichtsfach bzw. die gewählten Unterrichtsfächer muss die entsprechende Immatrikulation vorliegen.
 
-Die Philosophische Fakultät validiert die Ergebnisse der modulübergreifenden Prüfung auf Antrag des IGB.
+<sup>3</sup> Bezüglich Ergänzung eines bestehenden Lehrdiploms für Maturitätsschulen um ein zusätzliches Unterrichtsfach gelten Abs. 1 und 2 analog.
 
-###### § 30 Endgültige Abweisung
+###### § 41 Diplomprüfung
 
-Wer die Wiederholung einer Teilprüfung der modulübergreifenden Prüfung nicht besteht, wird vom Studiengang endgültig ausgeschlossen.
+<sup>1</sup> Die Diplomprüfung besteht aus vier Prüfungsmodulen. Die Prüfungsmodule sind Pflichtmodule.
 
-# VIII. Studienabschluss
+<sup>2</sup> Um ein bestehendes Lehrdiplom für Maturitätsschulen um ein zusätzliches Unterrichtsfach zu ergänzen, ist das entsprechende berufspraktische Prüfungsmodul zu absolvieren. «Wirtschaft und Recht» als zusätzliches Unterrichtsfach erfordert zwei berufspraktische Prüfungsmodule.
 
-###### § 31 Abschluss
+<sup>3</sup> Die Buchung der Prüfungsmodule erfolgt nach der Zulassung zur Diplomprüfung durch die Administration der Abteilung LLBM.
 
-Der Studiengang ist erfolgreich abgeschlossen, wenn 60 ECTS-Kreditpunkte einschliesslich der modulübergreifenden Prüfung erlangt worden sind.
+###### § 42 Allgemeine Zulassungsvoraussetzungen
 
-###### § 32 Anerkennung und Anrechnung
+<sup>1</sup> Die Zulassung zur Diplomprüfung setzt einen universitären Masterabschluss voraus.
 
-<sup>1</sup> Im Rahmen des Master-, Lizenziats- oder Diplomstudiums erbrachte Leistungen sowie auswärtige oder im Hinblick auf den Unterricht auf einer anderen Schulstufe erbrachte Leistungen können anerkannt und die entsprechenden Kreditpunkte angerechnet werden, sofern sie äquivalent sind. Über die Anerkennung und Anrechnung entscheidet die Philosophische Fakultät nach Konsultation der fachwissenschaftlichen Institute bzw. des IGB.
+<sup>2</sup> Die Zulassung zum Prüfungsmodul bzw. zu den Prüfungsmodulen in einem zusätzlichen Unterrichtsfach setzt zudem ein Lehrdiplom für Maturitätsschulen oder einen dem Lehrdiplom für Maturitätsschulen äquivalenten Abschluss voraus.
 
-<sup>2</sup> Es können nur ECTS-Kreditpunkte angerechnet werden, deren Erwerb nicht mehr als sechs Jahre zurückliegt. Stichtage sind einerseits der Tag der Anmeldung zur modulübergreifenden Prüfung und anderseits der letzte Tag des Semesters, in dem ein ECTS-Kreditpunkt erworben wurde. In begründeten Fällen kann die Fakultät die Anrechnung von ECTS-Kreditpunkten, die zu einem früheren Zeitpunkt erworben wurden, bewilligen.
+<sup>3</sup> Die Studienleistungen gemäss Studienordnung müssen erfolgreich absolviert sein.
 
-<sup>3</sup> Anerkannte ECTS-Kreditpunkte erscheinen sowohl auf dem Leistungsausweis (Transcript of Records) als auch auf dem Academic Record als zusätzlich erbrachte Studienleistungen, sie werden jedoch nicht an den Abschluss angerechnet.
+<sup>4</sup> Zusätzlich müssen die fachwissenschaftlichen Voraussetzungen und die weiteren Voraussetzungen erfüllt sowie die mit der Zulassung erteilten Auflagen erbracht worden sein.
 
-# IX. Abschlussdokumente
+###### § 43 Fachwissenschaftliche Voraussetzungen
 
-###### § 33 Dokumente
+<sup>1</sup> Das dem jeweiligen Unterrichtsfach bzw. den jeweiligen Unterrichtsfächern entsprechende fachwissenschaftliche Studium muss in genügendem Umfang abgeschlossen sein.
 
-Die Absolventinnen und Absolventen des Studiengangs erhalten folgende Dokumente: das Lehrdiplom und das Diploma Supplement sowie den Academic Record (Zeugnis).
+<sup>2</sup> Die den einzelnen Unterrichtsfächern entsprechenden fachwissenschaftlichen Voraussetzungen zur Zulassung zur Diplomprüfung werden in der Studienordnung geregelt.
 
-###### § 34 Lehrdiplom
+###### § 44 Weitere Voraussetzungen
 
-<sup>1</sup> Das Lehrdiplom für Maturitätsschulen wird von der Universität Zürich verliehen und bescheinigt den erfolgreichen Abschluss einer pädagogisch-didaktischen Grundausbildung für die Lehrtätigkeit in den ausgewiesenen Unterrichtsfächern an Maturitätsschulen.
+<sup>1</sup> Die Zulassung zur Diplomprüfung setzt eine ausserschulische Tätigkeit von ausreichender Dauer voraus.
+
+<sup>2</sup> Für die Zulassung zur Diplomprüfung zu den Unterrichtsfächern der modernen Fremdsprachen sind zudem Fremdsprachenaufenthalte nachzuweisen.
+
+###### § 45 Unredliches Verhalten
+
+Bei Betrugshandlungen oder Unredlichkeiten im Zusammenhang mit der Zulassung zur Diplomprüfung gilt § 23 analog.
+
+###### § 46 Wiederholung
+
+<sup>1</sup> Nicht bestandene Prüfungsmodule können je einmal wiederholt werden.
+
+<sup>2</sup> Ist ein Prüfungsmodul oder sind mehrere Prüfungsmodule nicht bestanden, hat die Anmeldung zur Wiederholung der betreffenden Prüfungsmodule innerhalb der folgenden drei Semester zu erfolgen.
+
+<sup>3</sup> Das Nichteinhalten der Frist gemäss Abs. 2 führt zur endgültigen Abweisung vom Studiengang.
+
+# 3. Abschnitt: Studienabschluss
+
+###### § 47 Abschluss
+
+<sup>1</sup> Der Studiengang für ein Unterrichtsfach oder zwei Unterrichtsfächer ist erfolgreich abgeschlossen, wenn 60 ECTS Credits einschliesslich der Diplomprüfung erlangt worden sind.
+
+<sup>2</sup> Für das Lehrdiplom müssen mindestens 40 ECTS Credits einschliesslich der gesamten Diplomprüfung an der UZH erworben worden sein.
+
+<sup>3</sup> Die Ausbildung in einem zusätzlichen Unterrichtsfach ist erfolgreich absolviert, wenn 17 ECTS Credits einschliesslich des Prüfungsmoduls erlangt worden sind. Für «Wirtschaft und Recht» als zusätzliches Unterrichtsfach sind 37 ECTS Credits einschliesslich der Prüfungsmodule zu erlangen.
+
+<sup>4</sup> Für das zusätzliche Unterrichtsfach müssen mindestens 11 ECTS Credits einschliesslich des Prüfungsmoduls an der UZH erworben worden sein, für «Wirtschaft und Recht» als zusätzliches Unterrichtsfach mindestens 22 ECTS Credits einschliesslich der Prüfungsmodule.
+
+###### § 48 Anrechnung von Modulen an den Studienabschluss
+
+<sup>1</sup> Für die Anrechnung werden die absolvierten Module grundsätzlich in chronologisch aufsteigender Reihenfolge sowie in Bezug auf ihre fachliche Zuordnung berücksichtigt.
+
+<sup>2</sup> Wenn nicht alle Module berücksichtigt werden können, werden bei Modulen, die im gleichen Semester absolviert wurden, die von den Studierenden bezeichneten Module an den Abschluss angerechnet.
+
+<sup>3</sup> Überzählige Module sind Module, die gemäss der Studienordnung für die Erreichung der für den jeweiligen Studienabschluss notwendigen ECTS Credits nicht erforderlich sind.
+
+<sup>4</sup> Überzählige Module werden im Academic Record als «nicht an den Abschluss angerechnete Leistungen» ausgewiesen.
+
+# 4. Abschnitt: Abschlussdokumente
+
+###### § 49 Dokumente
+
+<sup>1</sup> Die Absolventinnen und Absolventen des Studiengangs für ein Unterrichtsfach oder zwei Unterrichtsfächer erhalten folgende Abschlussdokumente: die Diplomurkunde, das Diploma Supplement und den Academic Record (Abschlusszeugnis).
+
+<sup>2</sup> Die Absolventinnen und Absolventen der Ausbildung in einem zusätzlichen Unterrichtsfach erhalten eine Bescheinigung und den Academic Record (Abschlusszeugnis). Die Bescheinigung bezieht sich auf das bereits erworbene Lehrdiplom für Maturitätsschulen und kann nur zusammen mit diesem verwendet werden.
+
+###### § 50 Lehrdiplom
+
+<sup>1</sup> Das Lehrdiplom für Maturitätsschulen wird durch die Philosophische Fakultät verliehen und bescheinigt den erfolgreichen Abschluss einer pädagogisch-didaktischen Grundausbildung für die Lehrtätigkeit an Maturitätsschulen.
 
 <sup>2</sup> Es enthält:
 
-- die Unterschriften des Rektors und des Dekans der Philosophischen Fakultät und
-- den Vermerk: «Das Diplom ist schweizerisch anerkannt (Beschluss der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren vom …)»[^3].
+- 1. die Unterrichtsfächer, für die es ausgestellt ist,
+- 2. die Unterschriften der Rektorin oder des Rektors und der Dekanin oder des Dekans der Philosophischen Fakultät und
+- 3. den Vermerk: «Das Diplom ist schweizerisch anerkannt (Beschluss der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren vom 11. April 2011[^5])».
 
 <sup>3</sup> Die Diplomurkunde wird in deutscher Sprache ausgefertigt. Mit der Urkunde wird eine englische Übersetzung ausgehändigt.
 
-###### § 35 Diploma Supplement (Diplomzusatz)
+###### § 51 Diploma Supplement
 
-Das Diploma Supplement ist eine standardisierte Erläuterung des Studienabschlusses. Das Diploma Supplement wird in deutscher Sprache mit englischer Übersetzung ausgestellt.
+Das Diploma Supplement ist eine standardisierte Erläuterung des Studienabschlusses. Es wird in deutscher und englischer Sprache ausgestellt.
 
-###### § 36 Academic Record (Zeugnis)
+###### § 52 Academic Record
 
-<sup>1</sup> Im Academic Record (Zeugnis) werden alle an den Abschluss angerechneten sowie alle bestandenen, aber nicht angerechneten Module mit der jeweiligen Bewertung ausgewiesen.
+<sup>1</sup> Im Academic Record (Abschlusszeugnis) werden alle an den Abschluss angerechneten sowie die anerkannten, aber nicht an den Abschluss angerechneten Leistungen mit der jeweiligen Bewertung ausgewiesen. Anerkannte Studienleistungen werden im Academic Record als «nicht an den Abschluss angerechnete Leistungen» ausgewiesen. Bei Leistungen, die nicht an der UZH erbracht worden sind, wird zusätzlich angegeben, an welcher Institution die Leistungsüberprüfung stattgefunden hat.
 
 <sup>2</sup> Der Academic Record wird in deutscher Sprache ausgestellt.
 
-# X. Rechtsschutz
+###### § 53 Berufspädagogische Zusatzqualifikation
 
-###### § 37 Akteneinsichtsrecht
+Für die im Rahmen des Studiengangs erworbene berufspädagogische Zusatzqualifikation wird eine Bescheinigung ausgestellt. Diese bezieht sich auf das entsprechende Lehrdiplom und kann nur zusammen mit diesem verwendet werden.
 
-Es besteht Akteneinsichtsrecht.
+# 5. Abschnitt: Rechtsschutz und Akteneinsicht
 
-###### § 38 Rechtsschutz
+###### § 54 Rechtsschutz
 
-<sup>1</sup> Verfügungen gemäss dieser Verordnung sind der Betroffenen bzw. dem Betroffenen von der zuständigen Stelle schriftlich und mit einer Rechtsmittelbelehrung versehen mitzuteilen.
+<sup>1</sup> Leistungsausweise gemäss § 37 unterliegen bezüglich der neu ausgewiesenen Leistungen der Einsprache an die Studiendekanin oder den Studiendekan der Philosophischen Fakultät. Die Einsprache ist der Studiendekanin oder dem Studiendekan innerhalb von 30 Tagen nach Empfang des Leistungsausweises schriftlich einzureichen. Der Einspracheentscheid unterliegt dem Rekurs.
 
-<sup>2</sup> Für den Rekurs zuständig ist die Rekurskommission der Zürcher Hochschulen.
+<sup>2</sup> Die übrigen Verfügungen gemäss dieser Rahmenverordnung unterliegen direkt dem Rekurs.
 
-# XI. Schluss- und Übergangsbestimmungen
+<sup>3</sup> Für den Rekurs zuständig ist die Rekurskommission der Zürcher Hochschulen.
 
-###### § 39 Inkrafttreten
+###### § 55 Akteneinsicht
 
-<sup>1</sup> Diese Verordnung tritt am 1. Februar 2010 in Kraft.
+Zur Sicherstellung der Geheimhaltung der Prüfungsfragen kann die Herausgabe der Prüfungsunterlagen eingeschränkt oder verweigert, die Herstellung von Kopien oder Abschriften verboten und die Dauer der Einsichtnahme beschränkt werden.
 
-<sup>2</sup> Sie ersetzt das Reglement über den Studiengang Master of Advanced Studies in Secondary and Higher Education in einem Schritt vom 24. Oktober 2005 und das Reglement über den Studiengang Master of Advanced Studies in Secondary and Higher Education in zwei Schritten vom 24. Oktober 2005.
+# 6. Abschnitt: Übergangsbestimmungen
 
-###### § 40 Übergang vom Studiengang Master of Advanced Studies in Secondary and Higher Education
+###### § 56 Übergangsbestimmungen
 
-<sup>1</sup> Studierende, die sich im Studiengang Master of Advanced Studies in Secondary and Higher Education gemäss den entsprechenden Reglementen der Universität Zürich befinden, treten auf den Zeitpunkt des Inkrafttretens dieser Verordnung in den Studiengang gemäss dieser Verordnung über.
+Für Studierende, die den Studiengang «Lehrdiplom für Maturitätsschulen» an der UZH vor Inkrafttreten dieser Rahmenverordnung begonnen haben und nicht endgültig abgewiesen wurden, gelten folgende Übergangsbestimmungen:
 
-<sup>2</sup> Kreditpunkte für Leistungen, die (vor Inkrafttreten dieser Verordnung) im Rahmen des Studiengangs Master of Advanced Studies in Secondary and Higher Education gemäss den entsprechenden Reglementen der Universität Zürich erbracht wurden, werden, unter Vorbehalt von § 32 Abs. 2, vollständig angerechnet.
+- a. Die Studierenden werden dieser Rahmenverordnung unterstellt. Vorbehalten bleibt eine endgültige Abweisung aufgrund bis zur Inkraftsetzung dieser Rahmenverordnung nicht bestandener Module.
+- b. Alle bereits absolvierten und anrechenbaren Leistungen werden unter Vorbehalt von § 33 angerechnet. Die noch zu erbringenden Leistungen werden für die Studierenden in allgemeiner Form bekannt gegeben oder in besonderen Fällen mit den Studierenden vereinbart.
+- c. Es besteht kein Anspruch auf Module, die mit den Modulen des alten Curriculums identisch sind.
+- d. Für Unterrichtsfächer der Fremdsprachen ist die erfolgreiche Absolvierung der Sprachkompetenzprüfung spätestens mit der Anmeldung zur Diplomprüfung nachzuweisen.
+- e. Betreffend die zweiten oder zusätzlichen Unterrichtsfächer der Mathematisch-naturwissenschaftlichen Fakultät gelten bis und mit Frühjahrssemester 2018 (Semester der Anmeldung zur Diplomprüfung) die bisherigen fachwissenschaftlichen Voraussetzungen für die Zulassung zur Diplomprüfung.
+- f. Studierende, die das Lehrdiplom für Maturitätsschulen für ein Unterrichtsfach erwerben wollen und mindestens ein Pflichtmodul der Fachwissenschaftlichen Vertiefung mit pädagogischem Fokus vor Inkrafttreten dieser Rahmenverordnung erfolgreich absolviert haben, können Module des Bereichs «Fachwissenschaftliche Vertiefung mit pädagogischem Fokus» im Umfang von 12 ECTS Credits als Pflichtmodule absolvieren und bis und mit Frühjahrssemester 2017 (Semester der Anmeldung zur Diplomprüfung) ohne vertiefendes Unterrichtspraktikum gemäss § 24 Abs. 3 zur Diplomprüfung zugelassen werden.
+- g. Studierende, die im Zeitpunkt des Inkrafttretens dieser Rahmenverordnung bereits zur modulübergreifenden Prüfung zugelassen sind, absolvieren diese als Diplomprüfung. Vor Inkrafttreten dieser Rahmenverordnung bestandene Teilprüfungen der modulübergreifenden Prüfung gelten als bestandene Prüfungsmodule.
+- h. Studierende, die vor Inkrafttreten dieser Rahmenverordnung eine Teilprüfung oder mehrere Teilprüfungen der modulübergreifenden Prüfung erstmalig nicht bestanden haben, können sich bis und mit Herbstsemester 2017 (Semester der Anmeldung zur Wiederholungsprüfung) zur Wiederholung von Prüfungsmodulen gemäss § 46 anmelden.
 
-<sup>3</sup> Studierende gemäss Abs. 1, die ihre fachwissenschaftliche Ausbildung (Lizenziat, Diplom oder Master) an der Universität Zürich noch vor dem Wintersemester 2006/07 aufgenommen haben, können noch bis zum 31. Dezember 2011 auf der Basis der fachwissenschaftlichen Voraussetzungen gemäss dem entsprechenden Reglement über die Diplomprüfung für das Höhere Lehramt an der Universität Zürich[^4] zur modulübergreifenden Prüfung zugelassen werden.
+# Anhang
 
-<sup>4</sup> Vom 1. Januar 2012 an werden auch Studierende, die ihre fachwissenschaftliche Ausbildung (Lizenziat, Diplom oder Master) an der Universität Zürich vor dem Wintersemester 2006/07 aufgenommen haben, nur noch nach Erfüllung der fachwissenschaftlichen Voraussetzungen gemäss dieser Verordnung zur Prüfung zugelassen.
+# Fachwissenschaftliche Voraussetzungen zur Zulassung zum Studiengang
 
-###### § 41 Wechsel vom Studiengang Höheres Lehramt
+## I. Allgemeines
 
-<sup>1</sup> Studierenden, die ihre pädagogisch-didaktische Ausbildung für eine Lehrtätigkeit an Maturitätsschulen noch vor dem Wintersemester 2006/07 aufgenommen haben und sich zum Zeitpunkt des Inkrafttretens dieser Verordnung im Studiengang Höheres Lehramt gemäss den entsprechenden Reglementen der Universität Zürich[^4] befinden, kann auf Gesuch der Wechsel in den Studiengang gemäss dieser Verordnung bewilligt werden.
+  - 1.
 
-<sup>2</sup> Bei einem Wechsel können Leistungen, die vor Inkrafttreten dieser Verordnung erbracht wurden, anerkannt und die entsprechenden Kreditpunkte angerechnet werden, sofern sie äquivalent sind. Über die Anerkennung und Anrechnung entscheidet die Philosophische Fakultät nach Konsultation des IGB.
+<sup>1</sup> Dieser Anhang legt die fachwissenschaftlichen Mindestvoraussetzungen zur Zulassung zum Studiengang gemäss § 19 der Rahmenverordnung fest.
 
-<sup>3</sup> § 32 Abs. 2 bleibt vorbehalten.
+<sup>2</sup> Die Studienordnung bestimmt insbesondere:
 
-###### § 42 Diplom für das Höhere Lehramt
+- a. die den einzelnen Unterrichtsfächern entsprechenden Programme des fachwissenschaftlichen Studiums nach Massgabe dieses Anhangs,
+- b. bezüglich der einzelnen Unterrichtsfächer die spezifisch nachzuweisenden Leistungen aus dem fachwissenschaftlichen Studium in Form von Mustercurricula.
 
-<sup>1</sup> Studierende, die ihre pädagogisch-didaktische Ausbildung für eine Lehrtätigkeit an Maturitätsschulen noch vor dem Wintersemester 2006/07 aufgenommen haben, können die Prüfungen noch bis zum 31. Dezember 2010 gemäss den entsprechenden Reglementen der Universität Zürich[^4] ablegen und das Diplom für das Höhere Lehramt erwerben. Dabei besteht kein Anspruch auf Durchführung der Lehrveranstaltungen nach alter Ordnung, sondern müssen gegebenenfalls äquivalente Lehrveranstaltungen nach neuer Ordnung belegt werden. Über die Äquivalenz entscheidet das IGB.
+## II. Ein Unterrichtsfach
 
-<sup>2</sup> Die gemäss den Reglementen über die Diplomprüfung für das Höhere Lehramt an der Universität Zürich[^4] den Diplomkommissionen auferlegten Aufgaben und Kompetenzen werden von den in dieser Verordnung bestimmten Gremien wahrgenommen.
+### A. Grundsatz
 
-[^1]: OS 65, 53.
-[^2]: LS 410.5.
-[^3]: Vorbehältlich der Anerkennung durch die Schweizerische Konferenz der kantonalen Erziehungsdirektoren (EDK) gemäss Reglement über die Anerkennung der Lehrdiplome für Maturitätsschulen vom 4. Juni 1998 (LS 410.411).
-[^4]: Reglement über die Diplomprüfung für das höhere Lehramt in den mathematisch-naturwissenschaftlichen Fächern an der Universität Zürich vom 27. Februar 1996. Reglement über die Diplomprüfung für das höhere Lehramt in den philologisch-historischen Fächern an der Universität Zürich vom 27. Februar 1996. Reglement über die Diplomprüfung für das höhere Lehramt in neusprachlichen Fächern der Berufsschulen an der Universität vom 12. März 1997. Reglement über die Diplomprüfung für das höhere Lehramt in den Handelsfächern an der Universität Zürich vom 30. Juni 1992.
+  - 2. <sup>1</sup> Das dem Unterrichtsfach entsprechende fachwissenschaftliche Studium muss mindestens in einem Programm im Umfang von 60 ECTS Credits auf Bachelorstufe abgeschlossen worden sein.
+
+<sup>2</sup> Sofern in einer dem Unterrichtsfach entsprechenden Fachwissenschaft noch kein Masterabschluss erlangt worden ist, setzt die Zulassung zum Studiengang zudem eine gleichzeitige Immatrikulation in ein dem Unterrichtsfach entsprechendes fachwissenschaftliches Programm im Umfang von mindestens 30 ECTS Credits auf Masterstufe voraus.
+
+### B. Ausnahmen
+
+Unterrichtsfach «Wirtschaft und Recht»
+
+- 3. <sup>1</sup> Das fachwissenschaftliche Studium muss entweder in Wirtschaftswissenschaften in einem Programm im Umfang von mindestens 60 ECTS Credits auf Bachelorstufe oder in Rechtswissenschaft mit einem Bachelor of Law abgeschlossen worden sein.
+
+<sup>2</sup> Sofern noch kein Master of Arts in Wirtschaftswissenschaften oder Master of Law erlangt worden ist, setzt die Zulassung zum Studiengang zudem eine gleichzeitige Immatrikulation in einen der entsprechenden Masterstudiengänge voraus.
+
+Unterrichtsfach «Pädagogik/Psychologie»
+
+- 4. <sup>1</sup> Im fachwissenschaftlichen Studium muss auf Bachelorstufe erbracht worden sein:
+- a. in Erziehungswissenschaft ein abgeschlossenes Programm im Umfang von mindestens 60 ECTS Credits und in Psychologie mindestens 30 ECTS Credits oder
+- b. in Psychologie ein abgeschlossenes Hauptfachprogramm und in Erziehungswissenschaft mindestens 30 ECTS Credits.
+
+<sup>2</sup> Sofern noch kein Masterabschluss in Erziehungswissenschaft oder in Psychologie erlangt worden ist, setzt die Zulassung zum Studiengang zudem eine gleichzeitige Immatrikulation in Erziehungswissenschaft und/oder in Psychologie in ein fachwissenschaftliches Programm im Umfang von mindestens 30 ECTS Credits auf Masterstufe voraus.
+
+Unterrichtsfächer der Mathematisch-naturwissenschaftlichen Fakultät
+
+- 5. <sup>1</sup> Das dem Unterrichtsfach entsprechende fachwissenschaftliche Studium muss in einem Hauptfachprogramm im Umfang von mindestens 120 ECTS Credits auf Bachelorstufe abgeschlossen worden sein.
+
+<sup>2</sup> Sofern in der dem Unterrichtsfach entsprechenden Fachwissenschaft noch kein Masterabschluss erlangt worden ist, setzt die Zulassung zum Studiengang zudem eine gleichzeitige Immatrikulation in ein dem Unterrichtsfach entsprechendes fachwissenschaftliches Hauptfachprogramm auf Masterstufe voraus.
+
+## III. Zwei Unterrichtsfächer
+
+### A. Erstes Unterrichtsfach A.1 Grundsatz
+
+- 6. <sup>1</sup> Die fachwissenschaftlichen Voraussetzungen für die Zulassung zum Studiengang in zwei Unterrichtsfächern richten sich bezüglich des ersten Unterrichtsfachs nach Ziff. 2 ff. dieses Anhangs.
+
+### A.2 Ausnahme
+
+- 7. Das Unterrichtsfach «Wirtschaft und Recht» kann nicht in der Variante «zwei Unterrichtsfächer» studiert werden.
+
+### B. Zweites Unterrichtsfach B.1 Grundsatz
+
+- 8. <sup>1</sup> Das dem zweiten Unterrichtsfach entsprechende fachwissenschaftliche Studium muss mindestens in einem Programm im Umfang von 30 ECTS Credits auf Bachelorstufe abgeschlossen worden sein.
+
+<sup>2</sup> Sofern in einer dem zweiten Unterrichtsfach entsprechenden Fachwissenschaft noch kein Masterabschluss erlangt worden ist, setzt die Zulassung zum Studiengang in zwei Unterrichtsfächern zudem eine gleichzeitige Immatrikulation auch in ein dem zweiten Unterrichtsfach entsprechendes fachwissenschaftliches Programm im Umfang von mindestens 15 ECTS Credits auf Masterstufe voraus.
+
+### B.2 Ausnahmen
+
+Unterrichtsfach «Wirtschaft und Recht»
+
+- 9. Bezüglich des Unterrichtsfachs «Wirtschaft und Recht» gilt Ziff. 7. Unterrichtsfach «Pädagogik/Psychologie»
+- 10. <sup>1</sup> Im fachwissenschaftlichen Studium muss auf Bachelorstufe erbracht worden sein:
+- a. in Erziehungswissenschaft ein abgeschlossenes Programm im Umfang von mindestens 30 ECTS Credits und in Psychologie 30 ECTS Credits oder
+- b. in Psychologie ein abgeschlossenes Programm im Umfang von mindestens 30 ECTS Credits und in Erziehungswissenschaft 30 ECTS Credits.
+
+<sup>2</sup> Sofern weder in Erziehungswissenschaft noch in Psychologie ein Masterabschluss vorliegt, setzt die Zulassung zum Studiengang eine gleichzeitige Immatrikulation auch in Erziehungswissenschaft und/oder in Psychologie in ein entsprechendes fachwissenschaftliches Programm im Umfang von mindestens 15 ECTS Credits auf Masterstufe voraus.
+
+Unterrichtsfächer der Mathematisch-naturwissenschaftlichen Fakultät
+
+- 11. Im fachwissenschaftlichen Studium müssen mindestens 30 ECTS Credits auf Bachelorstufe absolviert worden sein.
+
+## IV. Zusätzliches Unterrichtsfach
+
+- 12. <sup>1</sup> Die fachwissenschaftlichen Voraussetzungen für die Zulassung zur Ausbildung in einem zusätzlichen Unterrichtsfach entsprechen den fachwissenschaftlichen Voraussetzungen für die Zulassung zum Studiengang bezüglich des zweiten Unterrichtsfachs gemäss Ziff. 8 ff.
+
+<sup>2</sup> Für die Zulassung zur Ausbildung in «Wirtschaft und Recht» als zusätzliches Unterrichtsfach gelten die fachwissenschaftlichen Voraussetzungen für die Zulassung zum Studiengang bezüglich «Wirtschaft und Recht» gemäss Ziff. 3.
+
+[^1]: OS 70, 197; Begründung siehe ABl 2015-04-24.
+[^2]: Inkrafttreten: 1. Februar 2016.
+[^3]: LS 410.5.
+[^4]: LS 415.31.
+[^5]: LS 410.411.
