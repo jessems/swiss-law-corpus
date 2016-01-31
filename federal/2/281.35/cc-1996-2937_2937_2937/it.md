@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/2937_2937_2937"
 title: "Ordinanza del 23 settembre 1996 sulle tasse riscosse in applicazione della legge federale sulla esecuzione e sul fallimento (OTLEF)"
 short: "OTLEF"
 lang: "it"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2937_2937_2937/20160101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2937_2937_2937-20160101-it-pdf-a.pdf"
+version: "2016-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2937_2937_2937/20160201/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2937_2937_2937-20160201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ della legge federale sulla esecuzione e sul fallimento
 281.35
 
 (OTLEF)
-del 23 settembre 1996 (Stato 1° gennaio 2016)
+del 23 settembre 1996 (Stato 1° febbraio 2016)
 
 Il Consiglio federale svizzero
 visto l’articolo 16 della legge federale dell’11 aprile 1889 sulla esecuzione e sul
@@ -172,8 +172,8 @@ chi, indipendentemente dal numero di pagine.
 comprensiva di recapito è di 18 franchi. Se il richiedente desidera un invio raccomandato, la tassa comprensiva di recapito è di 22 franchi.
 3 Per l’estratto scritto del registro delle esecuzioni non è riscossa nessuna tassa se il
 
-diritto federale prevede l’informazione gratuita nei confronti di autorità giudiziarie e
-amministrative.
+diritto federale prevede che le autorità giudiziarie e amministrative devono essere
+informate.4
 Art. 13
 
 Spese in generale
@@ -187,6 +187,9 @@ polizia e le spese bancarie, devono essere rimborsate. Le spese supplementari oc
 postali così risparmiate.
 3 Non devono essere rimborsate:
 
+3
+4
+
 a.
 
 le spese per il materiale e la poligrafia di documenti sottoposti a tassa;
@@ -195,34 +198,31 @@ b.
 
 le spese generali di telecomunicazione;
 
-c.4 fatto salvo l’articolo 19 capoverso 3, le tasse del conto postale;
-
-3
-4
-
 Introdotto dal n. II 5 dell’O del 18 giu. 2010 che adegua ordinanze al Codice di procedura
 civile, in vigore dal 1° gen. 2011 (RU 2010 3053).
-Nuovo testo giusta il n. II 20 dell’O del 1° dic. 1997, in vigore dal 1° gen. 1998
-(RU 1997 2779).
+Nuovo testo giusta il n. I dell’O del 20 gen. 2016, in vigore dal 1° feb. 2016
+(RU 2016 275).
 
 3
 
 281.35
-d.
 
 Procedura ordinaria nell’esecuzione e fallimento
+
+c.5 fatto salvo l’articolo 19 capoverso 3, le tasse del conto postale;
+d.
 
 le tasse per l’invio raccomandato in caso di notificazione da parte
 dell’ufficio di un precetto esecutivo, di un avviso di pignoramento o di una
 comminatoria di fallimento;
 
-e.5 le tasse per l’utilizzo del pool e-LEF secondo l’articolo 15a.
+e.6 le tasse per l’utilizzo del gruppo e-LEF secondo l’articolo 15a.
 4 Se la notificazione di un precetto esecutivo, di un avviso di pignoramento o di una
-
 comminatoria di fallimento è affidata a un servizio di recapito speciale della Posta
 Svizzera, le spese che superano il prezzo di un invio per raccomandata possono
 essere addebitate alla parte che le ha causate, purché in precedenza sia stato fatto
-almeno un tentativo infruttuoso di notificare l’atto.6
+almeno un tentativo infruttuoso di notificare l’atto.7
+
 Art. 14
 
 Indennità di trasferta, rimborso delle spese
@@ -232,8 +232,8 @@ Indennità di trasferta, rimborso delle spese
 tro percorso all’andata e al ritorno.
 2 L’indennità per il vitto, il pernottamento e le spese accessorie è stabilita in base
 
-all’ordinanza del DFF del 6 dicembre 20017 concernente l’ordinanza sul personale
-federale (O-OPers).8
+all’ordinanza del DFF del 6 dicembre 20018 concernente l’ordinanza sul personale
+federale (O-OPers).9
 3 In casi speciali, se l’ubicazione discosta di una località provoca una perdita di
 
 tempo o spese che rendono manifestamente insufficiente l’indennità prevista ai
@@ -249,39 +249,84 @@ diverse operazioni.
 2 Se le operazioni sono compiute in luoghi diversi, l’indennità è ripartita fra le diver-
 
 se operazioni proporzionalmente alla distanza.
-Art. 15a9
 
-Domande d’esecuzione conformi allo standard e-LEF
-
-1 Se la domanda d’esecuzione è presentata passando per il pool e-LEF, l’Ufficio
-
-federale di giustizia (UFG) riscuote una tassa di un franco per caso dall’ufficio di
-esecuzione interessato.
-2 Per l’adesione al pool e-LEF è riscossa una tassa unica di registrazione di 500
-franchi.
-3 La riscossione di tali tasse compete all’UFG o a un servizio da esso incaricato.
 5
 6
+
 7
 8
 9
 
 4
 
+Nuovo testo giusta il n. II 20 dell’O del 1° dic. 1997, in vigore dal 1° gen. 1998
+(RU 1997 2779).
 Introdotta dal n. II 5 dell’O del 18 giu. 2010 che adegua ordinanze al Codice di procedura
-civile, in vigore dal 1° gen. 2011 (RU 2010 3053).
+civile1 (RU 2010 3053). Nuovo testo giusta il n. I dell’O del 20 gen. 2016, in vigore dal
+1° feb. 2016 (RU 2016 275).
 Introdotto dal n. II 5 dell’O del 18 giu. 2010 che adegua ordinanze al Codice di procedura
 civile, in vigore dal 1° gen. 2011 (RU 2010 3053).
 RS 172.220.111.31
 Nuovo testo giusta il n. II 5 dell’O del 18 giu. 2010 che adegua ordinanze al Codice di
 procedura civile, in vigore dal 1° gen. 2011 (RU 2010 3053).
-Introdotto dal n. II 5 dell’O del 18 giu. 2010 che adegua ordinanze al Codice di procedura
-civile, in vigore dal 1° gen. 2011 (RU 2010 3053).
+
+281.35
 
 Tasse riscosse in applicazione della della legge federale
 sulla esecuzione e sul fallimento. O
 
-281.35
+Art. 15a10
+
+Domande conformi allo standard e-LEF
+
+1 Se la domanda d’esecuzione o la domanda di estratto del registro delle esecuzioni è
+
+presentata secondo lo standard e-LEF, l’Ufficio federale di giustizia (UFG) riscuote
+dall’ufficio di esecuzione interessato le seguenti tasse:
+Numero di domande
+
+Tassa per domanda in franchi
+
+fino a
+
+1 000
+
+1.—
+
+più di
+
+1 000
+
+fino a
+
+5 000
+
+–.90
+
+più di
+
+5 000
+
+fino a 10 000
+
+–.80
+
+più di 10 000
+
+–.70
+
+2 Se un Cantone utilizza un’applicazione centrale per tutti gli uffici di esecuzione e
+
+le tasse secondo il capoverso 1 possono essere addebitate mediante un’unica fattura,
+queste sono calcolate tenendo conto della somma di tutte le domande presentate a
+tutti gli uffici di esecuzione.
+3 Per l’adesione al gruppo e-LEF è riscossa una tassa unica di registrazione di
+
+500 franchi.
+4 A partire dal secondo anno civile, ogni partecipante al gruppo e-LEF è tenuto al
+
+pagamento di una tassa di 200 franchi all’anno per il rinnovo dell’accesso al gruppo.
+5 La riscossione di tali tasse compete all’UFG o a un servizio da esso incaricato.
 
 Capitolo 2: Tasse riscosse dall’ufficio d’esecuzione
 Art. 16
@@ -317,6 +362,8 @@ oltre 1 000 000
 190.–
 400.–
 
+10
+
 fino a
 500
 fino a
@@ -325,6 +372,16 @@ fino a
 10 000
 fino a 100 000
 fino a 1 000 000
+
+Introdotto dal n. II 5 dell’O del 18 giu. 2010 che adegua ordinanze al Codice di procedura
+civile (RU 2010 3053). Nuovo testo giusta il n. I dell’O del 20 gen. 2016, in vigore dal
+1° feb. 2016 (RU 2016 275).
+
+5
+
+281.35
+
+Procedura ordinaria nell’esecuzione e fallimento
 
 2 La tassa per la stesura di un doppio esemplare supplementare è pari alla metà di
 
@@ -367,12 +424,7 @@ ficio sono esenti da tassa (art. 9 LEF).
 3 Le spese per il versamento al creditore di somme incassate per lui sono a suo
 
 carico.
-5
-
-281.35
 Art. 20
-
-Procedura ordinaria nell’esecuzione e fallimento
 
 Esecuzione del pignoramento
 
@@ -380,8 +432,6 @@ Esecuzione del pignoramento
 
 ramento, calcolata secondo l’ammontare del credito, è la seguente:
 Credito/franchi
-
-Tassa/franchi
 
 fino a
 100
@@ -396,6 +446,10 @@ oltre
 oltre
 100 000
 oltre 1 000 000
+
+6
+
+Tassa/franchi
 
 fino a
 500
@@ -413,6 +467,11 @@ fino a 1 000 000
 90.–
 190.–
 400.–
+
+Tasse riscosse in applicazione della della legge federale
+sulla esecuzione e sul fallimento. O
+
+281.35
 
 2 La tassa per un pignoramento infruttuoso è pari alla metà di quella prevista nel
 
@@ -454,14 +513,6 @@ Pignoramento per diversi crediti
 
 siderato pignoramento unico. La tassa è calcolata sull’ammontare complessivo dei
 crediti.
-
-6
-
-Tasse riscosse in applicazione della della legge federale
-sulla esecuzione e sul fallimento. O
-
-281.35
-
 2 Le tasse e le spese sono ripartite fra le singole esecuzioni in proporzione all’am-
 
 montare dei crediti.
@@ -474,7 +525,13 @@ Copie dell’atto di pignoramento
 
 La tassa per la copia di un atto di pignoramento (art. 112 LEF) o di un’annotazione
 aggiuntiva (art. 113 LEF) è stabilita secondo l’articolo 9 capoverso 1.
+
+7
+
+281.35
 Art. 25
+
+Procedura ordinaria nell’esecuzione e fallimento
 
 Documenti comprovanti il diritto di terzi
 
@@ -522,12 +579,6 @@ Stima di pegni
 Le tasse e le spese per la stima di pegni manuali e di fondi nell’esecuzione in via di
 realizzazione del pegno, compresa la stesura del verbale, sono stabilite secondo
 l’articolo 20.
-7
-
-281.35
-
-Procedura ordinaria nell’esecuzione e fallimento
-
 Art. 29
 
 Elenco degli oneri e condizioni d’incanto
@@ -538,6 +589,14 @@ fondo.
 3 La tassa per la determinazione di condizioni d’incanto speciali per beni mobili è di
 
 100 franchi.
+
+8
+
+Tasse riscosse in applicazione della della legge federale
+sulla esecuzione e sul fallimento. O
+
+281.35
+
 4 La tassa per l’epurazione dell’elenco degli oneri e la determinazione delle condi-
 
 zioni d’incanto per gli incanti successivi è pari alla metà di quelle previste nei capoversi 1 e 2.
@@ -611,20 +670,19 @@ Se oggetti provenienti da diverse esecuzioni sono realizzati contemporaneamente,
 tassa di realizzazione è calcolata sul ricavo totale. L’importo è ripartito fra le singole
 esecuzioni in proporzione al prezzo di vendita dei rispettivi oggetti o, in mancanza di
 un acquirente, in proporzione al valore di stima.
-8
-
-Tasse riscosse in applicazione della della legge federale
-sulla esecuzione e sul fallimento. O
-
 Art. 32
-
-281.35
 
 Notificazioni al registro fondiario
 
 La tassa per la notificazione in duplo di un cambiamento di proprietà all’ufficiale del
 registro fondiario e per la domanda concernente le cancellazioni e mutazioni necessarie (art. 150 cpv. 3 LEF) è di 100 franchi.
+
+9
+
+281.35
 Art. 33
+
+Procedura ordinaria nell’esecuzione e fallimento
 
 Incasso e consegna del ricavo
 
@@ -676,19 +734,8 @@ Riserva della proprietà
 
 1 La parte che domanda all’ufficio d’esecuzione un’operazione relativa all’iscrizione
 
-di un patto di riserva della proprietà giusta il regolamento del 19 dicembre 191010
+di un patto di riserva della proprietà giusta il regolamento del 19 dicembre 191011
 concernente l’iscrizione dei patti di riserva della proprietà deve pagare la tassa seguente:
-
-10
-
-RS 211.413.1
-
-9
-
-281.35
-
-Procedura ordinaria nell’esecuzione e fallimento
-
 Debito scoperto/franchi
 
 a.
@@ -703,6 +750,15 @@ oltre
 fino a 10 000
 oltre 10 000
 
+b.
+11
+
+10
+
+per l’iscrizione di una cessione
+
+RS 211.413.1
+
 Tassa/Franchi
 
 25.––
@@ -710,12 +766,16 @@ Tassa/Franchi
 60.––
 6 per mille
 ma al massimo 150.––
-
-b.
-
-per l’iscrizione di una cessione
-
 10.––
+
+281.35
+
+Tasse riscosse in applicazione della della legge federale
+sulla esecuzione e sul fallimento. O
+
+Debito scoperto/franchi
+
+Tassa/Franchi
 
 c.
 
@@ -770,19 +830,19 @@ Altre iscrizioni
 La tassa per un’iscrizione non espressamente prevista negli articoli 16 a 41 è di 5
 franchi.
 
-10
-
-Tasse riscosse in applicazione della della legge federale
-sulla esecuzione e sul fallimento. O
-
-281.35
-
 Capitolo 3: Tasse nella procedura di fallimento
 Art. 43
 
 Campo d’applicazione
 
 Le tasse previste negli articoli 44 a 46 si applicano tanto all’amministrazione ordinaria quanto all’amministrazione speciale del fallimento.
+
+11
+
+281.35
+
+Procedura ordinaria nell’esecuzione e fallimento
+
 Art. 44
 
 Determinazione dell’attivo
@@ -864,16 +924,14 @@ l’articolo 19 per la riscossione di crediti e il pagamento di debiti della mas
 c.
 
 gli articoli 29, 30, 32 e 36 per la realizzazione dei beni della massa;
-11
 
-281.35
 d.
-
-Procedura ordinaria nell’esecuzione e fallimento
 
 l’articolo 33 per la ripartizione del ricavo.
 
 3 L’indennità per ogni mezz’ora di seduta è di:
+
+12
 
 a.
 
@@ -883,6 +941,11 @@ b.
 
 50 franchi per gli altri membri della delegazione dei creditori e per
 l’amministratore del fallimento, se non funge da segretario.
+
+Tasse riscosse in applicazione della della legge federale
+sulla esecuzione e sul fallimento. O
+
+281.35
 
 4 Per operazioni fuori seduta, l’indennità al presidente e agli altri membri della dele-
 
@@ -907,8 +970,8 @@ Tassa di giustizia
 
 Se la presente ordinanza non dispone altrimenti, la tassa per le decisioni giudiziarie
 emanate nell’ambito di una procedura sommaria di esecuzione (art. 251 del Codice
-di procedura civile del 19 dic. 200811, CPC), calcolata in base al valore litigioso, è la
-seguente:12
+di procedura civile del 19 dic. 200812, CPC), calcolata in base al valore litigioso, è la
+seguente:13
 Valore litigioso/franchi
 
 oltre
@@ -936,13 +999,11 @@ fino a 1 000 000
 70–1000
 120–2000
 
-Art. 49 e 5013
+Art. 49 e 5014
 
-11
 12
 13
-
-12
+14
 
 RS 272
 Nuovo testo giusta il n. II 5 dell’O del 18 giu. 2010 che adegua ordinanze al Codice di
@@ -950,10 +1011,11 @@ procedura civile, in vigore dal 1° gen. 2011 (RU 2010 3053).
 Abrogati dal n. II 5 dell’O del 18 giu. 2010 che adegua ordinanze al Codice di procedura
 civile, con effetto dal 1° gen. 2011 (RU 2010 3053).
 
-Tasse riscosse in applicazione della della legge federale
-sulla esecuzione e sul fallimento. O
+13
 
 281.35
+
+Procedura ordinaria nell’esecuzione e fallimento
 
 Sezione 2: Cause in materia di esecuzione e fallimento
 Art. 51
@@ -1025,13 +1087,14 @@ stabilisce globalmente l’onorario dell’amministrazione del fallimento.
 difficoltà e della rilevanza del caso, del volume del lavoro, del tempo impiegato e
 delle spese.
 
-13
+14
 
-281.35
-
-Procedura ordinaria nell’esecuzione e fallimento
+Tasse riscosse in applicazione della della legge federale
+sulla esecuzione e sul fallimento. O
 
 Art. 56
+
+281.35
 
 Appuramento dei debiti mediante trattative private
 
@@ -1048,7 +1111,7 @@ Le tasse e gli onorari per la procedura di moratoria straordinaria sono stabilit
 analogia secondo gli articoli 40, 54 e 55.
 
 Sezione 4: ...
-Art. 58 a 6014
+Art. 58 a 6015
 
 Sezione 5: Ricorso e procedura di reclamo; indennità alle parti
 Art. 61
@@ -1057,8 +1120,8 @@ Tasse
 
 1 L’autorità giudiziaria superiore cui sono deferite le decisioni adottate nell’ambito
 
-di una procedura sommaria in materia di esecuzione (art. 251 CPC15) può riscuotere
-una tassa che ammonta, al massimo, a una volta e mezzo l’importo della tassa prevista per l’autorità di prima istanza.16
+di una procedura sommaria in materia di esecuzione (art. 251 CPC16) può riscuotere
+una tassa che ammonta, al massimo, a una volta e mezzo l’importo della tassa prevista per l’autorità di prima istanza.17
 2 Sono esenti da tassa:
 
 a.
@@ -1066,23 +1129,19 @@ a.
 la procedura di reclamo e il ricorso contro una decisione sul reclamo
 (art. 17–19 LEF);
 
-b.17 la procedura di reclamo davanti al giudice della moratoria, a quello del fallimento e all’autorità dei concordati nella procedura di moratoria, di fallimento o di concordato concernente una banca.
+b.18 la procedura di reclamo davanti al giudice della moratoria, a quello del fallimento e all’autorità dei concordati nella procedura di moratoria, di fallimento o di concordato concernente una banca.
 Art. 62
 
 Indennità alle parti
 
-1 ...18
-2 Nella procedura di reclamo giusta gli articoli 17 a 19 LEF non è riconosciuta
+1 ...19
 
-nessuna indennità alle parti.
-14
 15
 16
 17
-
 18
 
-14
+19
 
 Abrogati dal n. 3 dell’all. 1 all’O del 25 nov. 2015 sull’infrastruttura finanziaria, con
 effetto dal 1° gen. 2016 (RU 2015 5413).
@@ -1095,27 +1154,26 @@ L’art. 60 cpv. 2 lett. b è ora privo d’oggetto. Dal 1° lug. 2004, rispetti
 Abrogato dal n. II 5 dell’O del 18 giu. 2010 che adegua ordinanze al Codice di procedura
 civile, con effetto dal 1° gen. 2011 (RU 2010 3053).
 
-Tasse riscosse in applicazione della della legge federale
-sulla esecuzione e sul fallimento. O
+15
 
 281.35
 
+Procedura ordinaria nell’esecuzione e fallimento
+
+2 Nella procedura di reclamo giusta gli articoli 17 a 19 LEF non è riconosciuta
+
+nessuna indennità alle parti.
+
 Capitolo 5: Disposizioni finali
 Art. 63
-1 L’ordinanza del 7 luglio 197119 sulle tasse previste dalla legge federale sulla ese-
+1 L’ordinanza del 7 luglio 197120 sulle tasse previste dalla legge federale sulla ese-
 
 cuzione e sul fallimento è abrogata. Essa si applica tuttavia alle operazioni effettuate
 fino al 31 dicembre 1996 e per le quali il conteggio è stabilito più tardi.
 2 La presente ordinanza entra in vigore il 1° gennaio 1997.
 
-19
-
-[RU 1971 1081, 1977 2164, 1983 784, 1987 757, 1989 2409, 1991 1312, 1994 202]
-
-15
-
-281.35
+20
 
 16
 
-Procedura ordinaria nell’esecuzione e fallimento
+[RU 1971 1081, 1977 2164, 1983 784, 1987 757, 1989 2409, 1991 1312, 1994 202]

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/2937_2937_2937"
 title: "Ordonnance du 23 septembre 1996 sur les émoluments perçus en application de la loi fédérale sur la poursuite pour dettes et la faillite (OELP)"
 short: "OELP"
 lang: "fr"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2937_2937_2937/20160101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2937_2937_2937-20160101-fr-pdf-a.pdf"
+version: "2016-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2937_2937_2937/20160201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2937_2937_2937-20160201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,14 +15,17 @@ Ordonnance
 sur les émoluments perçus en application
 de la loi fédérale sur la poursuite pour dettes et la faillite
 (OELP)
-du 23 septembre 1996 (Etat le 1er janvier 2016)
+du 23 septembre 1996 (Etat le 1er février 2016)
 
 Le Conseil fédéral suisse,
 vu l’art. 16 de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes
 et la faillite (LP)1,
 arrête:
 
-Chapitre 1 Dispositions générales
+Chapitre 1
+
+Dispositions générales
+
 Art. 1
 
 Champ d’application
@@ -128,8 +131,8 @@ réquisition qu’il remplit lui-même.
 
 2
 
-Emoluments perçus en application
-de la LF sur la poursuite pour dettes et la faillite. O
+Emoluments perçus en application de la LF sur la poursuite
+pour dettes et la faillite. O
 
 Art. 102
 
@@ -178,7 +181,7 @@ un envoi par courrier recommandé, l’émolument est de 22 francs, envoi compri
 3 Aucun émolument n’est prélevé auprès des autorités judiciaires et administratives
 
 pour l’établissement d’un extrait du registre de l’office des poursuites lorsque le
-droit fédéral prévoit que ces autorités sont informées gratuitement.
+droit fédéral prévoit que ces autorités doivent être informées.4
 Art. 13
 
 Débours en général
@@ -186,14 +189,16 @@ Débours en général
 1 Sous réserve des al. 2 et 3, tous les débours, tels les frais administratifs, les taxes de
 
 télécommunications, les taxes postales, les honoraires des experts, les frais
-d’intervention de la police et les frais bancaires, doivent être remboursés. Les frais
 2
 3
+4
 
 Nouvelle teneur selon le ch. II 5 de l’O du 18 juin 2010 portant adaptation d’O au CPC,
 en vigueur depuis le 1er janv. 2011 (RO 2010 3053).
 Introduit par le ch. II 5 de l’O du 18 juin 2010 portant adaptation d’O au CPC, en vigueur
 depuis le 1er janv. 2011 (RO 2010 3053).
+Nouvelle teneur selon le ch. I de l’O du 20 janv. 2016, en vigueur depuis le 1er fév. 2016
+(RO 2016 275).
 
 3
 
@@ -201,6 +206,7 @@ depuis le 1er janv. 2011 (RO 2010 3053).
 
 Procédure ordinaire en matière de poursuite pour dettes et de faillite
 
+d’intervention de la police et les frais bancaires, doivent être remboursés. Les frais
 supplémentaires d’un envoi contre remboursement sont supportés par la partie qui
 les a occasionnés.
 2 Lorsque la notification est faite par l’office, il n’est dû que le montant des taxes
@@ -216,17 +222,17 @@ b.
 
 les frais généraux de télécommunications;
 
-c.4 les taxes des comptes postaux, sous réserve de l’art. 19, al. 3;
+c.5 les taxes des comptes postaux, sous réserve de l’art. 19, al. 3;
 d.
 
 les frais de l’envoi recommandé en cas de notification par l’office d’un commandement de payer, d’un avis de saisie ou d’une commination de faillite;
 
-e.5 l’émolument pour l’utilisation du réseau e-LP prévu à l’art. 15a.
+e.6 l’émolument pour l’utilisation du réseau e-LP prévu à l’art. 15a.
 4 Lorsque l’office utilise un service spécial de la Poste suisse pour expédier un
 
 commandement de payer, un avis de saisie ou une commination de faillite, il peut
 facturer les coûts excédant les frais de l’envoi recommandé à la partie qui les a
-occasionnés, après au moins un échec de la remise. 6
+occasionnés, après au moins un échec de la remise. 7
 Art. 14
 
 Indemnité de déplacement, remboursement des frais
@@ -237,25 +243,18 @@ kilomètre parcouru à l’aller et au retour.
 2 Les indemnités pour les repas, les nuitées et les dépenses accessoires sont fixées
 
 selon l’ordonnance du DFF du 6 décembre 2001 concernant l’ordonnance sur le
-personnel de la Confédération (O-OPers)7. 8
+personnel de la Confédération (O-OPers)8. 9
 3 L’autorité de surveillance peut, dans des cas particuliers, augmenter de manière
 
 adéquate l’indemnité, lorsque le caractère isolé d’un endroit entraîne une perte de
 temps ou des frais pour lesquels l’indemnité calculée selon les al. 1 et 2 apparaît
 manifestement insuffisante.
-Art. 15
 
-Pluralité d’opérations
-
-1 Lorsque plusieurs opérations sont nécessaires, elles doivent si possible être combi-
-
-nées; l’indemnité de déplacement est répartie à parts égales entre les différentes
-opérations.
-4
 5
 6
 7
 8
+9
 
 4
 
@@ -271,26 +270,82 @@ en vigueur depuis le 1er janv. 2011 (RO 2010 3053).
 
 281.35
 
-Emoluments perçus en application
-de la LF sur la poursuite pour dettes et la faillite. O
+Emoluments perçus en application de la LF sur la poursuite
+pour dettes et la faillite. O
 
+Art. 15
+
+Pluralité d’opérations
+
+1 Lorsque plusieurs opérations sont nécessaires, elles doivent si possible être combi-
+
+nées; l’indemnité de déplacement est répartie à parts égales entre les différentes
+opérations.
 2 Lorsqu’il est procédé à des opérations dans plusieurs endroits, l’indemnité est
 
 répartie entre les différentes opérations en fonction de l’éloignement.
-Art. 15a9
+Art. 15a10
 
-Réquisition de poursuite par e-LP
+Demandes par e-LP
 
-1 Si la réquisition de poursuite est adressée à l’office des poursuites par le réseau
+1 Si la réquisition de poursuite ou la demande d’extrait du registre de l’office des
 
-e-LP, celui-ci doit à l’Office fédéral de la justice (OFJ) un émolument de 1 franc par
-cas de poursuite.
-2 Les participants au réseau e-LP doivent un émolument unique de 500 francs pour
+poursuites est établie selon la norme e-LP, l’Office fédéral de la justice (OFJ) perçoit
+de l’office des poursuites les émoluments suivants:
+Nombre de demandes
+
+Emolument par demande en francs
+
+jusqu’à
+
+1 000
+
+supérieur à
+
+1 000 et ne dépassant pas
+
+5 000
+
+–.90
+
+supérieur à
+
+5 000 et ne dépassant pas 10 000
+
+–.80
+
+supérieur à 10 000
+
+1.—
+
+–.70
+
+2 Si un canton exploite une application centrale pour tous les offices des poursuites
+
+et que les émoluments visés à l’al. 1 puissent être facturés en une fois, l’OFJ tient
+compte, pour le calcul des émoluments, de toutes les demandes, tous offices confondus.
+3 Les participants au réseau e-LP doivent un émolument unique de 500 francs pour
 
 le raccordement au réseau.
-3 La perception des émoluments incombe à l’OFJ ou à un service désigné par ce
+4 A partir de la deuxième année civile, un émolument de 200 francs par année est
+
+perçu de chaque participant au réseau e-LP pour renouvellement de l’accès au
+réseau.
+5 La perception des émoluments incombe à l’OFJ ou à un service désigné par ce
 
 dernier.
+
+10
+
+Introduit par le ch. II 5 de l’O du 18 juin 2010 portant adaptation d’O au CPC
+(RO 2010 3053). Nouvelle teneur selon le ch. I de l’O du 20 janv. 2016, en vigueur depuis
+le 1er fév. 2016 (RO 2016 275).
+
+5
+
+281.35
+
+Procédure ordinaire en matière de poursuite pour dettes et de faillite
 
 Chapitre 2
 
@@ -306,6 +361,8 @@ en double exemplaire, son enregistrement et sa notification est fonction du mont
 de la créance:
 Créance en francs
 
+Emolument en francs
+
 jusqu’à
 100
 supérieure à
@@ -316,11 +373,8 @@ supérieure à
 1 000
 supérieure à
 10 000
-supérieure à
-100 000
+supérieure à 100 000
 supérieure à 1 000 000
-
-Emolument en francs
 
 et ne dépassant pas
 500
@@ -346,18 +400,7 @@ moitié de l’émolument fixé à l’al. 1.
 
 l’établissement du commandement de payer est de 5 francs, quel que soit le montant
 de la créance.
-
-9
-
-Introduit par le ch. II 5 de l’O du 18 juin 2010 portant adaptation d’O au CPC, en vigueur
-depuis le 1er janv. 2011 (RO 2010 3053).
-
-5
-
-281.35
 Art. 17
-
-Procédure ordinaire en matière de poursuite pour dettes et de faillite
 
 Constatation des baux à loyer et à ferme
 
@@ -395,6 +438,13 @@ gratuits (art. 9 LP).
 3 Les frais de l’envoi au créancier des montants encaissés sont à la charge de ce
 
 dernier.
+6
+
+281.35
+
+Emoluments perçus en application de la LF sur la poursuite
+pour dettes et la faillite. O
+
 Art. 20
 
 Exécution de la saisie
@@ -403,6 +453,8 @@ Exécution de la saisie
 
 de saisie, est fonction du montant de la créance:
 Créance en francs
+
+Emolument en francs
 
 jusqu’à
 100
@@ -414,11 +466,8 @@ supérieure à
 1 000
 supérieure à
 10 000
-supérieure à
-100 000
+supérieure à 100 000
 supérieure à 1 000 000
-
-Emolument en francs
 
 et ne dépassant pas
 500
@@ -449,14 +498,7 @@ de 40 francs pour chaque demi-heure supplémentaire.
 de 5 francs si, par suite de paiement ou de retrait de la réquisition de continuer la
 poursuite ou par suite de suspension ou d’annulation de la poursuite, il n’est pas
 procédé à une saisie.
-6
-
-Emoluments perçus en application
-de la LF sur la poursuite pour dettes et la faillite. O
-
 Art. 21
-
-281.35
 
 Exécution du séquestre et inventaire des objets soumis à rétention
 
@@ -484,6 +526,13 @@ Saisie en vertu de plusieurs créances
 1 La saisie opérée simultanément en vertu de plusieurs créances contre le même
 
 débiteur est considérée comme une seule saisie. L’émolument est fonction du montant total des créances.
+
+7
+
+281.35
+
+Procédure ordinaire en matière de poursuite pour dettes et de faillite
+
 2 Les émoluments et les débours sont répartis entre les poursuites au prorata du
 
 montant des créances.
@@ -514,12 +563,6 @@ tout, par dépôt.
 2 L’émolument mensuel pour la garde de titres de gage réclamés au créancier dans la
 
 poursuite en réalisation de gage immobilier est de 0,1 pour mille de la valeur nominale, mais de 500 francs au plus, en tout, par dépôt.
-7
-
-281.35
-
-Procédure ordinaire en matière de poursuite pour dettes et de faillite
-
 3 L’émolument mensuel pour la garde de tout autre objet de valeur est de 5 francs.
 4 Pour la garde d’objets d’usage courant ou de consommation, l’office fixe un émo-
 
@@ -549,6 +592,13 @@ Estimation des gages
 
 Les émoluments et débours pour l’estimation des gages mobiliers et des immeubles
 dans la poursuite en réalisation de gage, y compris l’établissement d’un procès-verbal d’estimation, sont fixés selon l’art. 20.
+8
+
+281.35
+
+Emoluments perçus en application de la LF sur la poursuite
+pour dettes et la faillite. O
+
 Art. 29
 
 Etat des charges et conditions d’enchères
@@ -572,9 +622,6 @@ Enchères, ventes de gré à gré et liquidations
 1 L’émolument pour la préparation et la direction d’enchères, de ventes de gré à gré
 
 ou de liquidations, y compris la rédaction du procès-verbal, est fonction:
-
-8
-
 a.
 
 en cas d’enchères, du prix total d’adjudication;
@@ -587,33 +634,24 @@ c.
 
 en cas de liquidation, du produit total de la vente.
 
-281.35
-
-Emoluments perçus en application
-de la LF sur la poursuite pour dettes et la faillite. O
-
 2 Il est le suivant:
 Prix d’adjudication, prix ou produit de la vente en francs
 
 Emolument en francs
 
 jusqu’à
+500
 supérieur à
-supérieur à
-supérieur à
-supérieur à
+500
+supérieur à 1 000
+supérieur à 10 000
+supérieur à 100 000
 
 10.–
 50.–
 100.–
 200.–
 2 pour mille
-
-500
-500
-1 000
-10 000
-100 000
 
 et ne dépassant pas 1 000
 et ne dépassant pas 10 000
@@ -639,6 +677,13 @@ Réalisation émanant de plusieurs poursuites
 
 Si des objets provenant de plusieurs poursuites sont réalisés en même temps, les frais
 de réalisation sont calculés d’après le produit total de la réalisation. Ce montant est
+
+9
+
+281.35
+
+Procédure ordinaire en matière de poursuite pour dettes et de faillite
+
 réparti entre les différentes poursuites au prorata du prix des divers objets ou, à
 défaut d’acquéreur, au prorata de leur valeur d’estimation.
 Art. 32
@@ -666,11 +711,6 @@ distribution est de:
 a.
 
 25 francs pour la première page, lorsqu’il s’agit de meubles et de créances;
-9
-
-281.35
-
-Procédure ordinaire en matière de poursuite pour dettes et de faillite
 
 b.
 
@@ -699,13 +739,21 @@ Mode de paiement substitué au versement en espèces
 
 L’émolument pour constater qu’une créance qui devait être réglée en espèces l’est
 d’une autre manière est de 20 francs.
+
+10
+
+281.35
+
+Emoluments perçus en application de la LF sur la poursuite
+pour dettes et la faillite. O
+
 Art. 37
 
 Réserve de propriété
 
 1 L’émolument pour les opérations relatives à l’inscription de pactes de réserve de
 
-propriété au sens de l’ordonnance du 19 décembre 191010 concernant l’inscription
+propriété au sens de l’ordonnance du 19 décembre 191011 concernant l’inscription
 des pactes de réserve de propriété est à la charge du requérant; il est le suivant:
 Solde du prix de vente en francs
 
@@ -746,17 +794,6 @@ par page
 2 La radiation d’une inscription et l’attestation d’opérations au sens de l’al. 1, let. a
 
 et b, sur le contrat, sont gratuites.
-10
-
-10
-
-RS 211.413.1
-
-Emoluments perçus en application
-de la LF sur la poursuite pour dettes et la faillite. O
-
-281.35
-
 3 En cas de vente de la même chose à plusieurs acquéreurs domiciliés dans le même
 
 arrondissement, il n’est dû qu’un seul émolument.
@@ -782,6 +819,16 @@ Inventaire des biens
 
 L’émolument pour l’établissement d’un inventaire des biens (art. 162 et 163 LP) est
 de 40 francs par demi-heure.
+11
+
+RS 211.413.1
+
+11
+
+281.35
+
+Procédure ordinaire en matière de poursuite pour dettes et de faillite
+
 Art. 41
 
 Radiation d’un acte de défaut de biens
@@ -828,12 +875,6 @@ e.
 
 l’établissement d’une liste provisoire des créanciers.
 
-11
-
-281.35
-
-Procédure ordinaire en matière de poursuite pour dettes et de faillite
-
 Art. 45
 
 Assemblée des créanciers
@@ -845,8 +886,10 @@ Actifs en francs
 Emolument en francs
 
 jusqu’à
+supérieurs à
+
 500 000
-supérieurs à 500 000
+500 000
 
 400.–
 1000.–
@@ -856,6 +899,8 @@ Art. 46
 Autres opérations
 
 1 L’émolument est de:
+
+12
 
 a.
 
@@ -871,8 +916,13 @@ c.
 200 francs pour chacune des opérations suivantes: l’établissement du compte
 final, l’établissement du tableau de distribution et l’établissement du rapport
 final destiné au juge de la faillite; lorsque l’opération dure plus d’une heure,
-l’émolument est augmenté de 50 francs pour chaque demi-heure supplémentaire;
 
+Emoluments perçus en application de la LF sur la poursuite
+pour dettes et la faillite. O
+
+281.35
+
+l’émolument est augmenté de 50 francs pour chaque demi-heure supplémentaire;
 d.
 
 20 francs pour la cession d’une prétention à la requête d’un créancier.
@@ -921,17 +971,16 @@ d’établir les faits ou le droit, l’autorité de surveillance fixe la rémun
 l’administration ordinaire ou spéciale; ce faisant, elle tient notamment compte de la
 difficulté et de l’importance de l’affaire, du volume de travail fourni et du temps
 consacré.
-12
-
-Emoluments perçus en application
-de la LF sur la poursuite pour dettes et la faillite. O
-
-281.35
-
 2 En outre, s’agissant de telles procédures, l’autorité de surveillance peut relever le
 
 tarif des indemnités des membres de la commission de surveillance (art. 46, al. 3 et
 4), que l’administration soit ordinaire ou spéciale.
+
+13
+
+281.35
+
+Procédure ordinaire en matière de poursuite pour dettes et de faillite
 
 Chapitre 4
 Section 1
@@ -945,26 +994,17 @@ Emoluments pour les décisions judiciaires
 
 Sous réserve d’autres dispositions de la présente ordonnance, l’émolument pour les
 décisions judiciaires rendues dans une procédure sommaire en matière de poursuite
-(art. 251 du code de procédure civile du 19 déc. 2008, CPC11) est fonction de la
-valeur litigieuse: 12
+(art. 251 du code de procédure civile du 19 déc. 2008, CPC12) est fonction de la
+valeur litigieuse: 13
 Valeur litigieuse en francs
-
-jusqu’à
-1 000
-supérieure à
-1 000
-supérieure à
-10 000
-supérieure à
-100 000
-supérieure à 1 000 000
 
 Emolument en francs
 
-et ne dépassant pas
-10 000
-et ne dépassant pas 100 000
-et ne dépassant pas 1 000 000
+jusqu’à
+supérieure à
+supérieure à
+supérieure à
+supérieure à
 
 40 à 150.–
 50 à 300.–
@@ -972,7 +1012,14 @@ et ne dépassant pas 1 000 000
 70 à 1000.–
 120 à 2000.–
 
-Art. 49 et 5013
+1 000
+1 000 et ne dépassant pas
+10 000
+10 000 et ne dépassant pas 100 000
+100 000 et ne dépassant pas 1 000 000
+1 000 000
+
+Art. 49 et 5014
 
 Section 2
 
@@ -989,11 +1036,6 @@ Art. 52
 Ouverture de la faillite
 
 L’émolument pour la décision d’ouverture de la faillite est de:
-
-11
-12
-13
-
 a.
 
 40 à 200 francs pour les cas non litigieux;
@@ -1002,25 +1044,29 @@ b.
 
 50 à 500 francs pour les cas litigieux.
 
-RS 272
-Nouvelle teneur selon le ch. II 5 de l’O du 18 juin 2010 portant adaptation d’O au CPC,
-en vigueur depuis le 1er janv. 2011 (RO 2010 3053).
-Abrogés par le ch. II 5 de l’O du 18 juin 2010 portant adaptation d’O au CPC, avec effet
-au 1er janv. 2011 (RO 2010 3053).
-
-13
-
-281.35
 Art. 53
-
-Procédure ordinaire en matière de poursuite pour dettes et de faillite
 
 Autres ordonnances du juge de la faillite
 
 L’émolument est de 40 à 200 francs pour:
 a.
 
+12
+13
+14
+
+14
+
 les mesures conservatoires;
+
+RS 272
+Nouvelle teneur selon le ch. II 5 de l’O du 18 juin 2010 portant adaptation d’O au CPC,
+en vigueur depuis le 1er janv. 2011 (RO 2010 3053).
+Abrogés par le ch. II 5 de l’O du 18 juin 2010 portant adaptation d’O au CPC, avec effet
+au 1er janv. 2011 (RO 2010 3053).
+
+Emoluments perçus en application de la LF sur la poursuite
+pour dettes et la faillite. O
 
 b.
 
@@ -1037,6 +1083,8 @@ la révocation de la faillite;
 e.
 
 la clôture de la faillite.
+
+281.35
 
 Section 3
 Procédure concordataire, règlement amiable des dettes et
@@ -1079,15 +1127,14 @@ Sursis extraordinaire
 Les émoluments et honoraires dans la procédure de sursis extraordinaire sont fixés,
 par analogie, selon les art. 40, 54 et 55.
 
-14
-
-Emoluments perçus en application
-de la LF sur la poursuite pour dettes et la faillite. O
+15
 
 281.35
 
+Procédure ordinaire en matière de poursuite pour dettes et de faillite
+
 Section 4 …
-Art. 58 à 6014
+Art. 58 à 6015
 
 Section 5
 
@@ -1099,8 +1146,8 @@ Emoluments
 
 1 La juridiction supérieure à laquelle sont déférées les décisions rendues dans une
 
-procédure sommaire en matière de poursuite (art. 251 CPC15) peut prélever un
-émolument n’excédant pas une fois et demie l’émolument que peut prélever l’autorité de première instance. 16
+procédure sommaire en matière de poursuite (art. 251 CPC16) peut prélever un
+émolument n’excédant pas une fois et demie l’émolument que peut prélever l’autorité de première instance. 17
 2 Sont gratuites:
 
 a.
@@ -1108,23 +1155,25 @@ a.
 la procédure de plainte devant l’autorité de surveillance et le recours contre
 une décision sur la plainte (art. 17 à 19 LP);
 
-b. 17 dans les procédures de sursis, de faillite et de concordat concernant les banques, la procédure de recours devant le juge du sursis, le juge de la faillite et
+b. 18 dans les procédures de sursis, de faillite et de concordat concernant les banques, la procédure de recours devant le juge du sursis, le juge de la faillite et
 le juge du concordat.
 Art. 62
 
 Dépens
 
-1 …18
+1 …19
 2 Dans la procédure de plainte au sens des art. 17 à 19 LP, il ne peut être alloué
 
 aucun dépens.
 
-14
 15
 16
 17
-
 18
+
+19
+
+16
 
 Abrogés par le ch. 3 de l’annexe 1 à l’O du 25 nov. 2015 sur l’infrastructure des marchés
 financiers, avec effet au 1er janv. 2016 (RO 2015 5413).
@@ -1137,25 +1186,29 @@ de la loi sur les banques (RS 952.0).
 Abrogé par le ch. II 5 de l’O du 18 juin 2010 portant adaptation d’O au CPC, avec effet au
 1er janv. 2011 (RO 2010 3053).
 
-15
-
-281.35
+Emoluments perçus en application de la LF sur la poursuite
+pour dettes et la faillite. O
 
 Chapitre 5
 
-Procédure ordinaire en matière de poursuite pour dettes et de faillite
+281.35
 
 Dispositions finales
 
 Art. 63
-1 L’ordonnance du 7 juillet 197119 sur les frais applicable à la loi fédérale sur la
-
+1 L’ordonnance du 7 juillet 197120 sur les frais applicable à la loi fédérale sur la
 poursuite pour dettes et la faillite est abrogée. Elle s’applique cependant aux opérations effectuées jusqu’au 31 décembre 1996 et pour lesquelles le décompte sera
 établi plus tard.
 2 La présente ordonnance entre en vigueur le 1er janvier 1997.
 
-19
-
-16
+20
 
 [RO 1971 1080, 1977 2164, 1983 784, 1987 757, 1989 2409, 1991 1312, 1994 202]
+
+17
+
+281.35
+
+18
+
+Procédure ordinaire en matière de poursuite pour dettes et de faillite
