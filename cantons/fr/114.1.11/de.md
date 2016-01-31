@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "114.1.11"
 title: "Reglement über das freiburgische Bürgerrecht"
 lang: "de"
-version: "2015-04-01"
-source: "https://www.lexfind.ch/tolv/20503/de"
+version: "2016-02-01"
+source: "https://www.lexfind.ch/tolv/20506/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4698"
 format: "pdf"
 ---
@@ -124,43 +124,14 @@ Art. 3
 
 Ausnahmen vom Grundsatz der Ausweitung der
 Einbürgerungsbedingungen aus wichtigen Gründen
-Eine
-Ausnahme
-vom
-Grundsatz
-der
-Ausweitung
-der
-Einbürgerungsbedingungen auf die Ehegattin bzw. den Ehegatten, auf die
-eingetragene Partnerin bzw. den eingetragenen Partner und auf die Kinder
-kann namentlich in folgenden Fällen gemacht werden:
-a) Die Ehegattin bzw. der Ehegatte oder die eingetragene Partnerin bzw.
-der eingetragene Partner brauchen die Anforderungen an den Wohnsitz
-des eidgenössischen oder des kantonalen Rechts nicht zu erfüllen, wenn
-nach einem mindestens einjährigen Aufenthalt festgestellt werden kann,
-dass besondere Bemühungen für die Integration im Sinne von Artikel
-6a BRG unternommen worden sind.
-b) Von verheirateten oder in eingetragener Partnerschaft lebenden
-Personen, die aufgrund ehelicher oder partnerschaftlicher Probleme
-getrennt leben, wird nicht verlangt, dass sie die Anforderungen des
-eidgenössischen oder kantonalen Rechts an den Wohnsitz, die
-Integrationsbedingungen und die Bedingung des Respekts gegenüber
-der Rechtsordnung erfüllen.
-c) Kinder unter 14 Jahren, die in das Einbürgerungsgesuch ihrer Eltern mit
-einbezogenen sind, müssen die Integrationsbedingungen und die
-Bedingung des Respekts gegenüber der Rechtsordnung nicht erfüllen.
+
+…
 Art. 4
 
 Gegenseitigkeitsvereinbarung über die kantonalen Bedingungen
 für die Einbürgerung junger Ausländerinnen und Ausländer
 In Anwendung der Gegenseitigkeitsvereinbarung vom 16. Dezember 1994
 über die kantonalen Bedingungen für die Einbürgerung junger Ausländer
-3
-
-Freiburgisches Bürgerrecht – R
-
-114.1.11
-
 werden die in den folgenden Kantonen verbrachten Jahre im Kanton
 Freiburg anerkannt:
 1. Bern
@@ -179,6 +150,13 @@ oder schweizerischer Staatsangehörigkeit erteilt, wird grundsätzlich auf
 Ersuchen des Amts gewährt.
 2 Eine Kopie des Entscheids über die Erteilung des Gemeindebürgerrechts
 an eine bereits in einer Freiburger Gemeinde heimatberechtigte Person wird
+
+3
+
+Freiburgisches Bürgerrecht – R
+
+114.1.11
+
 dem Amt mitgeteilt, das im Informatisierten Standesregister die nötigen
 Nachführungen vornimmt.
 Art. 6
@@ -192,8 +170,11 @@ Wohnsitz oder der Beruf geändert haben und ob während des Verfahrens
 ein Kind geboren wurde. Die gesuchstellende Person wird zur Mitwirkung
 aufgefordert.
 Art. 7
+
 Verwaltungsgebühren
+
 1 Die Verwaltungsgebühren für das Einbürgerungsverfahren werden auf der
+
 Grundlage eines Tarifs, der vom Staatsrat in einem separaten Erlass
 beschlossen wird, festgelegt.
 2 Beim Einreichen des Einbürgerungsgesuchs wird ein Kostenvorschuss
@@ -205,19 +186,9 @@ und -bewerbern auf die Erhebung einer Verwaltungsgebühr verzichten oder
 diese herabsetzen.
 4 Die Gemeinden können Gebühren nach einem Tarif erheben, der in einem
 allgemein verbindlichen Reglement festgelegt wird.
-4
-
-Freiburgisches Bürgerrecht – R
-
 Art. 8
-
-114.1.11
-
 Offizieller Empfang
-
-1
-
-Die offiziellen Empfänge werden mindestens zweimal im Jahr
+1 Die offiziellen Empfänge werden mindestens zweimal im Jahr
 durchgeführt.
 2 Vor jedem offiziellen Empfang bezeichnet der Staatsrat auf Antrag der
 Direktion der Institutionen und der Land- und Forstwirtschaft (die
@@ -227,9 +198,20 @@ insbesondere ihren Ablauf, fest. Sie sorgt auch dafür, dass sie regelmässig
 an verschiedenen Orten des Kantons stattfinden.
 4 Neue Bürgerinnen und Bürger sind verpflichtet, am Empfang
 teilzunehmen.
+
+4
+
+Freiburgisches Bürgerrecht – R
+
 Art. 9
+
+114.1.11
+
 Einbürgerungsblatt und Dekretsentwurf
-1 Zur Übermittlung des Dossiers der gesuchstellenden Person an den
+
+1
+
+Zur Übermittlung des Dossiers der gesuchstellenden Person an den
 Staatsrat erstellt das Amt ein Einbürgerungsblatt und einen Dekretsentwurf,
 der dem Grossen Rat unterbreitet wird.
 2 Das Einbürgerungsblatt der gesuchstellenden Person enthält folgende
@@ -252,30 +234,26 @@ Angaben:
 a) die Personalien;
 b) die Staatsangehörigkeit;
 c) den Wohnsitz;
-5
-
-Freiburgisches Bürgerrecht – R
-
-d)
-e)
-f)
-g)
-h)
-
-114.1.11
-
-das Geburtsdatum und den Geburtsort;
-den Zivilstand;
-den Beruf;
-das Gemeindebürgerrecht;
-die in das Einbürgerungsgesuch einbezogenen Personen.
-
+d) das Geburtsdatum und den Geburtsort;
+e) den Zivilstand;
+f) den Beruf;
+g) das Gemeindebürgerrecht;
+h) die in das Einbürgerungsgesuch einbezogenen Personen.
 Art. 10
 Einbürgerungsdokument und Diplom
 1 Das Einbürgerungsdokument wird vom Amt erstellt und für die
 Unterzeichnung, den Druck und die Aushändigung an die Staatskanzlei
 weitergeleitet.
-2 Es enthält die auf dem Einbürgerungsblatt aufgeführten persönlichen
+
+5
+
+Freiburgisches Bürgerrecht – R
+
+114.1.11
+
+2
+
+Es enthält die auf dem Einbürgerungsblatt aufgeführten persönlichen
 Angaben.
 3 Es wird jeder Person, die das schweizerische und freiburgische
 Bürgerrecht erworben hat, beim offiziellen Empfang von der Vertreterin
@@ -306,13 +284,6 @@ Standesregister die nötigen Nachführungen vornimmt.
 3 Erhält das Amt einen von der Bundesbehörde erlassenen Entscheid über
 eine erleichterte Einbürgerung, eine Wiedereinbürgerung, eine Aufhebung
 oder einen Entzug des Bürgerrechts, so nimmt es davon Kenntnis und
-
-6
-
-Freiburgisches Bürgerrecht – R
-
-114.1.11
-
 informiert die in Absatz 1 genannten Behörden über den Inhalt des
 Entscheids.
 Art. 12
@@ -326,6 +297,12 @@ beizulegen sind:
 a) eine Zivilstandsurkunde, die das frühere freiburgische Bürgerrecht und
 das heutige Schweizer Bürgerrecht belegt (Geburtsschein, Eheschein,
 Personenstandsausweis oder Familienausweis);
+6
+
+Freiburgisches Bürgerrecht – R
+
+114.1.11
+
 b) eine Fotokopie des Passes oder der Identitätskarte;
 c) ein Brief, in dem die Beweggründe für die Wiedereinbürgerung
 dargelegt werden.
