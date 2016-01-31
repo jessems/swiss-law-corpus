@@ -4,8 +4,8 @@ sr: "0.631.242.04"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/308_308_308"
 title: "Convenzione del 20 maggio 1987 relativa ad un regime comune di transito (con appendici e Protocollo addizionale)"
 lang: "it"
-version: "2015-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/308_308_308/20150701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1988-308_308_308-20150701-it-pdf-a.pdf"
+version: "2016-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/308_308_308/20160201/it/pdf-a/fedlex-data-admin-ch-eli-cc-1988-308_308_308-20160201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvata dall’Assemblea federale l’8 ottobre 19872
 Strumento di ratificazione depositato dalla Svizzera il 28 ottobre 1987
 Entrata in vigore il 1° gennaio 1988
 
-(Stato 1° luglio 2015)
+(Stato 1° febbraio 2016)
 
 La Repubblica d’Austria, la Repubblica di Finlandia, la Repubblica d’Islanda,
 il Regno di Norvegia, il Regno di Svezia, la Confederazione Svizzera (in seguito
@@ -40,7 +40,6 @@ nonché tra i Paesi AELS, semplificherà in tal modo gli scambi;
 considerando che il modo più adeguato per raggiungere questo obiettivo è di estendere ai Paesi AELS che non lo applicano il regime di transito attualmente in vigore
 per il trasporto di merci all’interno della Comunità, tra la Comunità, l’Austria e la
 Svizzera, nonché tra l’Austria e la Svizzera;
-considerando inoltre il regime di transito nordico vigente tra la Finlandia, la Norvegia e la Svezia,
 
 RU 1988 308; FF 1987 II 1218
 1
@@ -50,10 +49,11 @@ Norvegia, Regno di Svezia e Confederazione Svizzera.
 Il 1° gen. 1995, la Repubblica d’Austria, la Repubblica di Finlandia e il Regno di Svezia
 hanno aderito alle Comunità europee e da tale data non sono più Parti contraenti autonome della Conv.
 Il 1° lug. 1996, la Repubblica di Polonia, la Repubblica slovacca, la Repubblica ceca e la
-Repubblica di Ungheria hanno aderito alla Conv. (vedi RU 1996 2508). Con l’adesione
+Repubblica di Ungheria hanno aderito alla Conv. (RU 1996 2508). Con l’adesione
 all’Unione Europea, dal 1° mag. 2004 questi paesi non sono più Parti contraenti autonome
 della Conv.
-La Repubblica di Croazia ha aderito alla Conv. il 1° lug. 2012 (vedi RU 2013 81), la Repubblica della Turchia il 1° dic. 2012 (vedi RU 2013 827).
+La Repubblica di Croazia ha aderito alla Conv. il 1° lug. 2012 (RU 2013 81), la Repubblica della Turchia il 1° dic. 2012 (RU 2013 827), l’ex Repubblica Jugoslava di Macedonia il 1° lug. 2015 (RU 2015 5967) e la Repubblica di Serbia il 1° feb. 2016 (RU 2016
+535).
 2
 Art. 1 cpv. 1 lett. b del DF dell’8 ott. 1987 (RU 1988 300).
 3
@@ -65,6 +65,7 @@ RS 0.631.242.03
 
 Ordinamento generale delle dogane
 
+considerando inoltre il regime di transito nordico vigente tra la Finlandia, la Norvegia e la Svezia,
 hanno deciso di stipulare la seguente convenzione:
 
 Disposizioni generali
@@ -91,8 +92,6 @@ aggiunta di merci provenienti da Paesi terzi o da territori che fanno parte del 
 – provenienti da Paese o territori che non fanno parte del territorio doganale della Comunità e che sono in libera pratica in uno Stato membro,
 – ottenuto nel territorio doganale della Comunità esclusivamente da merci
 di cui al secondo trattino o da merci di cui al primo ed al secondo trattino;
-tuttavia fatti salve la presente Convenzione e altri accordi conclusi della
-Comunità non sono considerate comunitarie le merci che pur soddisfano alle
 
 4
 
@@ -105,6 +104,8 @@ Regime comune di transito. Conv.
 
 0.631.242.04
 
+tuttavia fatti salve la presente Convenzione e altri accordi conclusi della
+Comunità non sono considerate comunitarie le merci che pur soddisfano alle
 condizioni previste dall’uno dei tre trattini di cui sopra sono reintrodotte nel
 territorio doganale della Comunità dopo essere state da questo esportate;
 b)
@@ -142,9 +143,8 @@ fini della Convenzione stessa.
 medesimi diritti e sono soggetti ai medesimi obblighi.
 Art. 46
 1. La presente Convenzione non pregiudica l’applicazione di eventuali altri accordi
-internazionali relativi ad un regime di transito, fatte salve le restrizioni a tale applicazione per quanto riguarda il trasporto di merci tra due luoghi situati nella Comunità, nonché le restrizioni al rilascio del documento che serve ad attestare il carattere
-comunitario delle merci.
-2. La presente Convenzione non pregiudica inoltre:
+internazionali relativi ad un regime di transito, fatte salve le restrizioni a tale applicazione per quanto riguarda il trasporto di merci tra due luoghi situati nella Comuni-
+
 5
 6
 
@@ -159,6 +159,9 @@ Nuovo testo giusta l’all. della raccomandazione n. 1/91 della Commissione mist
 
 Ordinamento generale delle dogane
 
+tà, nonché le restrizioni al rilascio del documento che serve ad attestare il carattere
+comunitario delle merci.
+2. La presente Convenzione non pregiudica inoltre:
 a)
 
 la circolazione delle merci in regime di ammissione temporanea, né
@@ -188,14 +191,11 @@ accettare dichiarazioni T1 o T210 per il transito fino ad un ufficio di destinaz
 situato in un Paese AELS. Fatte salve le disposizioni della presente Convenzione,
 tali uffici sono ugualmente autorizzati a rilasciare, per merci spedite a destinazione
 di un paese AELS, documenti attestanti il carattere comunitario delle merci in causa.
-3. Quando parecchie spedizioni di merci vengono raggruppate e caricate su un
-mezzo di trasporto unico11, e vengono spedite come collettame da un medesimo
-obbligato principale, nell’ambito di un’unica operazione T1 o T2, da un ufficio di
+
 7
 8
 9
 10
-11
 
 4
 
@@ -207,13 +207,14 @@ Nuovo testo giusta l’all. della raccomandazione n. 1/91 della Commissione mist
 19 set. 1991, in vigore dal 1° gen. 1993 (RU 1992 2241).
 Nuove parole giusta l’art. 1 n. 2 della Dec. n. 1 /2000 della Commissione mista del
 20 dic. 2000, in vigore dal 20 dic. 2000 (RU 2001 542).
-Nuove parole giusta l’art. 1 n. 3 della Dec. n. 1 /2000 della Commissione mista del
-20 dic. 2000, in vigore dal 20 dic. 2000 (RU 2001 542).
 
 Regime comune di transito. Conv.
 
 0.631.242.04
 
+3. Quando parecchie spedizioni di merci vengono raggruppate e caricate su un
+mezzo di trasporto unico11, e vengono spedite come collettame da un medesimo
+obbligato principale, nell’ambito di un’unica operazione T1 o T2, da un ufficio di
 partenza ad un ufficio di destinazione, per un medesimo destinatario, una parte
 contraente può richiedere che tali spedizioni siano, salvo in casi eccezionali, debitamente giustificati, annotate su un’unica dichiarazione T1 o T2 ed essere scortate
 dalle relative distinte di carico.
@@ -236,14 +237,13 @@ in detto Paese AELS, ad un regime doganale diverso da quello del transito o del 
 Tuttavia, la presente disposizione non si applica alle merci che sono state temporaneamente importate per esposizioni, fiere o manifestazioni pubbliche analoghe e che
 non sono state oggetto di manipolazioni diverse da quelle necessarie alla loro conservazione nello stato originario o da quelle consistenti nel frazionamento delle spedizioni.
 3. Per le merci che sono rispedite da un Paese AELS previo regime di magazzinaggio può essere applicato il regime T2 soltanto alle condizioni seguenti:
-–
 
+11
 12
 13
 
-la durata del deposito non deve aver superato cinque anni: tuttavia, per quanto riguarda le merci comprese nei capitoli da 1 a 24 della nomenclatura per
-la classificazione delle merci nelle tariffe doganali (Convenzione inter-
-
+Nuove parole giusta l’art. 1 n. 3 della Dec. n. 1 /2000 della Commissione mista del
+20 dic. 2000, in vigore dal 20 dic. 2000 (RU 2001 542).
 Nuove parole giusta l’art. 1 n. 4 della Dec. n. 1 /2000 della Commissione mista del
 20 dic. 2000, in vigore dal 20 dic. 2000 (RU 2001 542).
 Nuovo testo giusta l’all. della raccomandazione n. 1/91 della Commissione mista del
@@ -255,7 +255,11 @@ Nuovo testo giusta l’all. della raccomandazione n. 1/91 della Commissione mist
 
 Ordinamento generale delle dogane
 
-nazionale sulla designazione armonizzata dei prodotti e sul sistema di codificazione, del 14 giugno 198314), tale durata è limitata a sei mesi;
+–
+
+la durata del deposito non deve aver superato cinque anni: tuttavia, per quanto riguarda le merci comprese nei capitoli da 1 a 24 della nomenclatura per
+la classificazione delle merci nelle tariffe doganali (Convenzione internazionale sulla designazione armonizzata dei prodotti e sul sistema di codificazione, del 14 giugno 198314), tale durata è limitata a sei mesi;
+
 –
 
 le merci devono essere state depositate in aree speciali e non aver subìto
@@ -298,16 +302,6 @@ L’identificazione delle merci è effettuata, di regola, mediante suggellamento
 
 6
 
-a)
-
-per volume, quando il mezzo di trasporto è stato approvato in applicazione
-di altre disposizioni doganali o riconosciuto dall’ufficio di partenza come
-idoneo al suggellamento;
-
-b)
-
-per collo, negli altri casi.
-
 RS 0.632.11
 Nuove parole giusta l’art. 1 n. 5 della Dec. n. 1 /2000 della Commissione mista del
 20 dic. 2000, in vigore dal 20 dic. 2000 (RU 2001 542).
@@ -323,6 +317,16 @@ del 19 set. 1991, in vigore dal 1° gen. 1993 (RU 1992 2241).
 Regime comune di transito. Conv.
 
 0.631.242.04
+
+a)
+
+per volume, quando il mezzo di trasporto è stato approvato in applicazione
+di altre disposizioni doganali o riconosciuto dall’ufficio di partenza come
+idoneo al suggellamento;
+
+b)
+
+per collo, negli altri casi.
 
 3. Sono suscettibili di essere considerati idonei al suggellamento i mezzi di trasporto
 che:
@@ -362,15 +366,12 @@ di un’operazione T1 o T2 che ha inizio in un Paese AELS.
 2. La copia supplementare summenzionata non è, tuttavia, richiesta se le merci sono
 trasportate alle condizioni previste al titolo III, capitolo VIII dell’appendice I23.24
 3. A richiesta dei servizi nazionali competenti per le statistiche del commercio estero, l’obbligato principale, o il suo rappresentante autorizzato, forniscono qualsiasi
-informazione riferentesi alla dichiarazione T1 o T225 e necessaria all’elaborazione di
-dette statistiche.
 
 20
 21
 22
 23
 24
-25
 
 Nuovo testo giusta l’art. 1 cpv. 1 della Dec. 1/2008 del Comitato congiunto del
 16 giu. 2008, in vigore per la Svizzera dal 1° lug. 2009 (RU 2009 1325).
@@ -382,14 +383,15 @@ Nuovo riferimento giusta l’art. 1 n. 8 della Dec. n. 1 /2000 della Commissione
 del 20 dic. 2000, in vigore dal 20 dic. 2000 (RU 2001 542).
 Nuovo testo giusta l’art. 1 n. 1 della Dec. n. 3/97 del Comitato misto del 23 lug. 1997,
 in vigore dal 1° ott. 1997 (RU 1998 258).
-Nuove parole giusta l’art. 1 n. 9 della Dec. n. 1 /2000 della Commissione mista del
-20 dic. 2000, in vigore dal 20 dic. 2000 (RU 2001 542).
 
 7
 
 0.631.242.04
 
 Ordinamento generale delle dogane
+
+informazione riferentesi alla dichiarazione T1 o T225 e necessaria all’elaborazione di
+dette statistiche.
 
 Assistenza amministrativa
 Art. 1326
@@ -423,11 +425,7 @@ carattere comunitario.
 
 4. Le richieste formulate ai sensi dei paragrafi 1 o 3 devono indicare il(i) caso(i) cui
 si riferiscono.
-5. Se le autorità competenti di un Paese chiedono un tipo di assistenza che a loro
-volta non potrebbero fornire, esse devono porre in rilievo tale impossibilità nella
-loro richiesta. Le autorità competenti interpellate possono accogliere o respingere la
-richiesta.
-
+25
 26
 27
 28
@@ -435,6 +433,8 @@ richiesta.
 
 8
 
+Nuove parole giusta l’art. 1 n. 9 della Dec. n. 1 /2000 della Commissione mista del
+20 dic. 2000, in vigore dal 20 dic. 2000 (RU 2001 542).
 Nuovo testo giusta l’all. della raccomandazione n. 1/91 della Commissione mista
 del 19 set. 1991, in vigore dal 1° gen. 1993 (RU 1992 2241).
 Nuove parole giusta l’art. 1 n. 10 della Dec. n. 1 /2000 della Commissione mista del
@@ -448,6 +448,10 @@ Regime comune di transito. Conv.
 
 0.631.242.04
 
+5. Se le autorità competenti di un Paese chiedono un tipo di assistenza che a loro
+volta non potrebbero fornire, esse devono porre in rilievo tale impossibilità nella
+loro richiesta. Le autorità competenti interpellate possono accogliere o respingere la
+richiesta.
 6. Le informazioni ottenute in conformità dei paragrafi 1, 2 e 3 sono impiegate unicamente per gli scopi della presente Convenzione e ad esse viene riconosciuta dal
 Paese ricevente la stessa protezione di cui beneficiano le informazioni dello stesso
 genere a norma delle leggi di detto Paese. Tali informazioni possono essere impiegate per altri scopi soltanto con il consenso scritto dell’autorità competente che le
@@ -474,10 +478,6 @@ lavoro che possa assisterlo nell’esercizio delle sue funzioni.
 Art. 15
 1. Il comitato congiunto ha la responsabilità di gestire la presente convenzione e di
 garantirne la corretta applicazione. A tal fine, esso deve regolarmente essere informato delle Parti contraenti in merito alle esperienze acquisite nell’applicazione della
-presente convenzione e formulare raccomandazioni, nonché prendere decisioni nei
-casi di cui al paragrafo 3.
-2. In particolare, esso raccomanda:
-
 30
 31
 
@@ -492,6 +492,9 @@ Introdotto dall’Acc. del 22 nov. 1996, approvato dall’AF il 7 dic. 1995 e in
 
 Ordinamento generale delle dogane
 
+presente convenzione e formulare raccomandazioni, nonché prendere decisioni nei
+casi di cui al paragrafo 3.
+2. In particolare, esso raccomanda:
 a)
 
 le modifiche della presente convenzione, diverse da quelle di cui al paragrafo 3;
@@ -523,9 +526,6 @@ entra in vigore, se essa non precisa una data, il primo giorno del secondo mese 
 5. La decisione del Comitato misto di cui al paragrafo 3, lettera e) che invita un
 Paese terzo ad aderire alla presente convenzione, è trasmessa al Segretariato generale del Consiglio delle Comunità europee che la comunica al Paese terzo interessato
 unitamente al testo della convenzione in vigore a quella data.39
-6. A decorrere dalla data di cui al paragrafo 5, il Paese terzo in questione può essere
-rappresentato da osservatori nel Comitato congiunto, nei sottocomitati o nei gruppi
-di lavoro.40
 
 32
 33
@@ -535,8 +535,6 @@ di lavoro.40
 37
 38
 39
-
-40
 
 10
 
@@ -554,12 +552,14 @@ dal 1° lug. 1994 (RU 1996 1059 2112 1048; FF 1995 II 1).
 Introdotto dall’Acc. del 25 set. 1995, approvato dall’AF il 22 mar. 1995 (RU 1996 1059
 1048; FF 1995 II 1). Nuovo testo giusta l’art. 1 n. 4 della Dec. n. 3/97 del Comitato misto
 del 23 lug. 1997, in vigore dal 1° ott. 1997 (RU 1998 258).
-Introdotto dall’Acc. del 25 set. 1995, approvato dall’AF il 22 mar. 1995 e in vigore dal
-1° lug. 1994 (RU 1996 1059 2112 1048; FF 1995 II 1).
 
 Regime comune di transito. Conv.
 
 0.631.242.04
+
+6. A decorrere dalla data di cui al paragrafo 5, il Paese terzo in questione può essere
+rappresentato da osservatori nel Comitato congiunto, nei sottocomitati o nei gruppi
+di lavoro.40
 
 Adesione dei Paesi terzi41
 Art. 15bis 42
@@ -585,13 +585,12 @@ Ciascuna Parte contraente prende le misure atte a garantire che le disposizioni 
 presente convenzione vengano effettivamente e armoniosamente applicate, tenendo
 presente la necessità di ridurre, per quanto possibile, le formalità imposte agli scambi e l’esigenza di trovare soluzioni reciprocamente soddisfacenti alle difficoltà che
 insorgono nell’applicazione delle suddette disposizioni.
-Art. 17
-Le Parti contraenti si tengono reciprocamente informate in merito alle disposizioni
-che esse adottano per l’applicazione della presente convenzione.
-
+40
 41
 42
 
+Introdotto dall’Acc. del 25 set. 1995, approvato dall’AF il 22 mar. 1995 e in vigore dal
+1° lug. 1994 (RU 1996 1059 2112 1048; FF 1995 II 1).
 Introdotto dall’Acc. del 25 set. 1995, approvato dall’AF il 22 mar. 1995 e in vigore dal
 1° lug. 1994 (RU 1996 1059 2112 1048; FF 1995 II 1).
 Introdotto dall’Acc. del 25 set. 1995, approvato dall’AF il 22 mar. 1995 e in vigore dal
@@ -603,6 +602,9 @@ Introdotto dall’Acc. del 25 set. 1995, approvato dall’AF il 22 mar. 1995 e i
 
 Ordinamento generale delle dogane
 
+Art. 17
+Le Parti contraenti si tengono reciprocamente informate in merito alle disposizioni
+che esse adottano per l’applicazione della presente convenzione.
 Art. 18
 Le disposizioni della presente convenzione lasciano impregiudicati i divieti o restrizioni all’importazione, all’esportazione o al transito di merci, stabiliti dalle Parti
 contraenti o degli Stati membri della Comunità, giustificati da motivi di moralità
@@ -627,8 +629,6 @@ quale agisce in qualità di depositario.
 2. Se la presente convenzione non entra in vigore il 1° gennaio 1988, essa entra in
 vigore il primo giorno del secondo mese successivo al deposito dell’ultimo atto di
 accettazione.
-3. Il depositario notifica la data del deposito dell’atto di accettazione di ciascuna
-Parte contraente e la data di entrata in vigore della presente convenzione.
 
 43
 44
@@ -643,6 +643,8 @@ Regime comune di transito. Conv.
 
 0.631.242.04
 
+3. Il depositario notifica la data del deposito dell’atto di accettazione di ciascuna
+Parte contraente e la data di entrata in vigore della presente convenzione.
 Art. 23
 1. Con l’entrata in vigore della presente convenzione cessano di essere applicabili
 gli accordi del 30 novembre 1972 e 23 novembre 197245 sull’applicazione della
@@ -1078,8 +1080,8 @@ la medesima forza giuridica delle constatazioni effettuate dalle autorità compe
 di ciascuno di tali Paesi.
 Art. 13
 
-Elenco degli uffici doganali competenti per le operazioni
-di transito comune
+Elenco degli uffici doganali competenti per le operazioni di transito
+comune
 
 Ciascun Paese inserisce nel sistema informatico l’elenco degli uffici doganali competenti per le operazioni di transito comune, indicandone il numero di identificazione, le funzioni e i giorni e orari di apertura. Qualsiasi modifica deve essere
 anch’essa inserita nel sistema informatico.
@@ -1243,7 +1245,6 @@ destinazione doganale, l’ufficio di partenza può chiedere la presentazione de
 6. Le merci sono presentate insieme al documento di trasporto. L’ufficio di partenza
 può esonerare dalla presentazione di tale documento all’atto dell’espletamento delle
 formalità doganali, purché esso sia tenuto a sua disposizione.
-
 23
 
 0.631.242.04
@@ -1295,8 +1296,8 @@ Nel caso di spedizioni comprendenti merci che devono circolare sotto la procedur
 T1 e merci che devono circolare sotto la procedura T2, la dicitura T sulla dichiarazione di transito è completata per ciascun articolo dalla sigla «T1», «T2» o «T2F».
 Art. 24
 
-Firma della dichiarazione di transito e impegno
-dell’obbligato principale
+Firma della dichiarazione di transito e impegno dell’obbligato
+principale
 
 1. La dichiarazione di transito comune deve recare una firma elettronica o un altro
 mezzo di identificazione.
@@ -2022,8 +2023,8 @@ L’obbligato principale può attribuire uno o più codici di accesso a tale gar
 se stesso o per i suoi rappresentanti.
 Art. 54
 
-Disposizioni particolari relative alle merci che presentano
-ingenti rischi
+Disposizioni particolari relative alle merci che presentano ingenti
+rischi
 
 1. Per quanto riguarda le merci che figurano nell’elenco dell’allegato I, l’obbligato
 principale, per essere autorizzato a fornire una garanzia globale, deve dimostrare,
@@ -2543,10 +2544,8 @@ n. 4:
 esemplare per la direzione generale dell’impresa di trasporto;
 
 n. 5:
-
 esemplare per il rappresentante nazionale dell’impresa di trasporto nella
 stazione di partenza;
-
 n. 6:
 
 esemplare per lo speditore.
@@ -3490,30 +3489,24 @@ Note
 sufficiente
 
 Un’esperienza sufficiente è attestata dall’utilizzo corretto e
-regolare del regime di transito comune, in qualità di
-obbligato principale, nel corso di uno dei periodi indicati di
-seguito che precedano la domanda:
+regolare del regime di transito comune, in qualità di obbligato principale, nel corso di uno dei periodi indicati di seguito
+che precedano la domanda:
 – sei mesi per l’applicazione dell’articolo 53, paragrafo 3,
 lettera a), e dell’articolo 54, paragrafo 1,
 – un anno per l’applicazione dell’articolo 53, paragrafo 3,
 lettera b), e dell’articolo 54, paragrafo 2, lettera a),
-– due anni per l’applicazione dell’articolo 53, paragrafo 4,
-e dell’articolo 54, paragrafo 2, lettera b).
+– due anni per l’applicazione dell’articolo 53, paragrafo 4, e
+dell’articolo 54, paragrafo 2, lettera b).
 
-2) Elevato livello
-di collaborazione
-con le autorità
-competenti
-
-L’obbligato principale raggiunge un livello elevato di
-collaborazione con le autorità competenti quando introduce
-nella gestione delle sue operazioni misure particolari che
-offrono a tali autorità maggiori possibilità di controllo e di
-protezione degli interessi in gioco.
-Tali misure possono in particolare, con soddisfazione
-delle autorità competenti, riguardare:
-– le condizioni di compilazione della dichiarazione
-di transito,
+2) Elevato livello di L’obbligato principale raggiunge un livello elevato di collacollaborazione con le borazione con le autorità competenti quando introduce nella
+autorità competenti
+gestione delle sue operazioni misure particolari che offrono a
+tali autorità maggiori possibilità di controllo e di protezione
+degli interessi in gioco.
+Tali misure possono in particolare, con soddisfazione delle
+autorità competenti, riguardare:
+– le condizioni di compilazione della dichiarazione di
+transito,
 – o il contenuto della dichiarazione di transito, quando
 l’obbligato principale fa figurare su tale dichiarazione dati
 supplementari anche in casi in cui tali dati non sono
@@ -3521,9 +3514,8 @@ obbligatori,
 – o le modalità di espletamento delle formalità di vincolo al
 regime (in particolare la presentazione della dichiarazione
 presso un unico ufficio doganale).
-
-3) Controllo
-del trasporto
+3) Controllo del
+trasporto
 
 L’obbligato principale dimostra di avere il controllo del
 trasporto in particolare:
@@ -3542,24 +3534,18 @@ norme di sicurezza.
 
 0.631.242.04
 
-Ordinamento generale delle dogane
-
 Criteri
+
+Ordinamento generale delle dogane
 
 Note
 
 4) Buona capacità
-finanziaria,
-sufficiente per far
-fronte agli impegni
-assunti
-
-L’obbligato principale dimostra una buona capacità
-finanziaria, sufficiente per far fronte agli impegni assunti,
-presentando alle autorità competenti gli elementi attestanti
-che dispone dei mezzi necessari per pagare l’importo
-dell’obbligazione che potrebbe sorgere riguardo alle merci in
-causa.
+L’obbligato principale dimostra una buona capacità finanziafinanziaria, sufficiente ria, sufficiente per far fronte agli impegni assunti, presentanper far fronte agli
+do alle autorità competenti gli elementi attestanti che dispone
+impegni assunti
+dei mezzi necessari per pagare l’importo dell’obbligazione
+che potrebbe sorgere riguardo alle merci in causa.
 
 64
 
@@ -3569,8 +3555,8 @@ Regime comune di transito. Conv.
 Allegato IV
 
 Modalità di applicazione dell’articolo 54, paragrafo 7
-Divieto temporaneo di ricorrere alla garanzia globale
-di importo ridotto o alla garanzia globale
+Divieto temporaneo di ricorrere alla garanzia globale di importo
+ridotto o alla garanzia globale
 1.
 1.1
 
@@ -3827,7 +3813,6 @@ sussistano ancora le pertinenti condizioni.
 69
 
 0.631.242.04
-
 7.
 
 Ordinamento generale delle dogane
@@ -4843,12 +4828,13 @@ Nuovo testo giusta l’art. 1 cpv. 6 e 7 della Dec. 1/2008 del Comitato congiunt
 16 giu. 2008 (RU 2009 1325). Aggiornata dagli art. 1 delle Dec. n. 3/2012 del Comitato
 congiunto del 26 giu. 2012 (RU 2013 81), n. 4/2012 del Comitato congiunto del 26 giu.
 2012 (RU 2013 827), n. 1/2013 del Comitato congiunto del 1° lug. 2013 (RU 2014 293),
-n. 2/2013 del Comitato misto del 7 nov. 2013 (RU 2014 3495) e n. 2/2015 del Comitato
-congiunto del 17 giu. 2015, in vigore per la Svizzera dal 1° lug. 2015 (RU 2015 5967).
+n. 2/2013 del Comitato misto del 7 nov. 2013 (RU 2014 3495), n. 2/2015 del Comitato
+congiunto del 17 giu. 2015 (RU 2015 5967) e dal n. 4/2015 del Comitato congiunto del
+26 nov. 2015, in vigore dal 1° feb. 2016 (RU 2016 535).
 I formulari basati sui modelli di cui agli allegati C1, C2, C3, C4, C5 e C6 dell’appendice
-III in vigore il 1° dicembre 2012 possono continuare a essere utilizzati, con i necessari
-adattamenti geografici e di elezione di domicilio o di indirizzo del mandatario, fino al
-1° maggio 2016 (vedi art. 2 della Dec. del 17 giu. 2015, RU 2015 5967).
+III possono continuare ad essere utilizzati, con i necessari adattamenti geografici e di
+elezione di domicilio o di indirizzo del mandatario, fino al 1° mag. 2016. (art. 2 n. 2 di
+detta Dec.).
 
 Regime comune di transito. Conv.
 
@@ -5064,8 +5050,8 @@ totale dell’attributo e la cifra che segue la virgola indica il numero massimo
 decimali.
 
 Titolo II:
-Indicazioni da fornire nelle dichiarazioni di transito e struttura
-della dichiarazione di transito EDI
+Indicazioni da fornire nelle dichiarazioni di transito e struttura della
+dichiarazione di transito EDI
 Capitolo I: Indicazioni richieste
 Il presente allegato contiene tutti i dati, sulla base di quelli inseriti nella Convenzione «DAU», che possono essere richiesti nei diversi Paesi.
 
@@ -6447,34 +6433,25 @@ Campo
 
 Contenuto
 
-Tipo di campo
-
-Esempio
-
 1
 
-Ultime due cifre dell’anno di
-accettazione della garanzia (AA)
-
-Numerico 2
+Ultime due cifre dell’anno diaccettazione Numerico 2
+della garanzia (AA)
 
 97
 
 2
 
-Identificatore del Paese in cui
-la garanzia è presentata (codice Paese
-ISO alfa 2)
-
-Alfabetico 2
+Identificatore del Paese in cui la garanzia Alfabetico 2
+è presentata (codice Paese ISO alfa 2)
 
 IT
 
 3
 
-Identificatore unico, per anno
-e per Paese, dell’accettazione
-attribuito dall’ufficio di garanzia
+Identificatore unico, per anno e per
+Paese, dell’accettazione attribuito
+dall’ufficio di garanzia
 
 Alfanumerico 12
 
@@ -6490,6 +6467,10 @@ Alfanumerico 1
 
 110
 
+Tipo di campo
+
+Esempio
+
 0.631.242.04
 
 Regime comune di transito. Conv.
@@ -6500,15 +6481,13 @@ Contenuto
 
 Tipo di campo
 
-Esempio
-
 5
 
-Identificatore del certificato
-di garanzia isolata (1 lettera + 6 cifre)
-o NUL per gli altri tipi di garanzia
+Identificatore del certificato di garanzia Alfanumerico 7
+isolata (1 lettera + 6 cifre) o NUL per gli
+altri tipi di garanzia
 
-Alfanumerico 7
+Esempio
 
 A001017
 
@@ -6622,8 +6601,8 @@ Numerico 6
 
 010290
 
-Codice del sistema armonizzato
-a sei cifre (SA6)
+Codice del sistema armonizzato a sei cifre
+(SA6)
 
 Per le prime sei cifre si utilizzano le prime sei cifre del sistema armonizzato (SA6).
 Il codice dei prodotti può essere ampliato a otto cifre ad uso nazionale.
@@ -6641,8 +6620,8 @@ Numerico ..2
 
 2
 
-Identificatore supplementare
-per le merci sensibili
+Identificatore supplementare per le merci
+sensibili
 
 Questo codice è utilizzato come estensione del codice SA6, come indicato
 nell’allegato I dell’appendice I, qualora una merce sensibile non possa essere identificata sufficientemente con il solo codice SA6.
@@ -6869,172 +6848,169 @@ DS
 Ordinamento generale delle dogane
 
 Cassetta («tray») di polistirolo, monostrato, senza coperchio
-Cassetta («tray») rigida con coperchio, impilabile (CEN TS 14482:2002)
-Cassetta allungabile («nest»)
-Cassetta del latte
-Cassetta Eurobox CHEP (Commonwealth Handling Equipment Pool)
-Cassetta, rastrelliera per bottiglie
-Cassone («liftvan»)
-Cassone con coperchio
-Cassone o vagoncino («tub»)
-Cestello con coperchio a cerniera («clamshell»)
-Cestello o cassetta («tray»)
-Cestello tondo
-Cesto («bin»)
-Cesto di cartone con manico
-Cesto di legno con manico
-Cesto di plastica con manico
-Cilindro
-Cintura
-Cofano
-Condotti («pipe») in pacchi/mazzi/fasci
-Condotto («pipe»)
-Cono
-Contenitore («case») di acciaio
-Contenitore («case») di legno
-Contenitore automobile
-Contenitore di grandi dimensioni flessibile per rinfuse («big bag»)
-Contenitore di grandi dimensioni per liquidi alla rinfusa, con recipiente
-interno di plastica rigida
-Contenitore di grandi dimensioni per liquidi alla rinfusa, di acciaio
-Contenitore di grandi dimensioni per liquidi alla rinfusa, di alluminio
-Contenitore di grandi dimensioni per liquidi alla rinfusa, di materiale
-composito, con recipiente interno di plastica morbida
-Contenitore di grandi dimensioni per liquidi alla rinfusa, di metallo
-Contenitore di grandi dimensioni per liquidi alla rinfusa, di plastica rigida,
-autoportante
-Contenitore di grandi dimensioni per liquidi alla rinfusa, di plastica rigida,
-con struttura
-Contenitore di grandi dimensioni per merce solida alla rinfusa, di plastica
-rigida, autoportante
-Contenitore di grandi dimensioni per merce solida alla rinfusa, di plastica
-rigida, con struttura
-Contenitore di grandi dimensioni per merce solida alla rinfusa, in materiale
-composito, con recipiente interno di plastica morbida
-Contenitore di grandi dimensioni per merce solida alla rinfusa, in materiale
-composito, con recipiente interno di plastica rigida
-Contenitore di grandi dimensioni per rinfuse
-Contenitore di grandi dimensioni per rinfuse, di acciaio
-
-116
-
 DU
+Cassetta («tray») rigida con coperchio, impilabile (CEN TS 14482:2002)
 IL
 NS
+Cassetta allungabile («nest»)
+Cassetta del latte
 MC
+Cassetta Eurobox CHEP (Commonwealth Handling Equipment Pool)
 DH
+Cassetta, rastrelliera per bottiglie
 BC
+Cassone («liftvan»)
 LV
+Cassone con coperchio
 TL
+Cassone o vagoncino («tub»)
 TB
+Cestello con coperchio a cerniera («clamshell»)
 AI
+Cestello o cassetta («tray»)
 PU
+Cestello tondo
 PJ
+Cesto («bin»)
 BI
+Cesto di cartone con manico
 HC
+Cesto di legno con manico
 HB
+Cesto di plastica con manico
 HA
+Cilindro
 CY
+Cintura
 B4
+Cofano
 CH
+Condotti («pipe») in pacchi/mazzi/fasci
 PV
+Condotto («pipe»)
 PI
+Cono
 AJ
+Contenitore («case») di acciaio
 SS
+Contenitore («case») di legno
 7B
+Contenitore automobile
 7A
+Contenitore di grandi dimensioni flessibile per rinfuse («big bag»)
 43
+Contenitore di grandi dimensioni per liquidi alla rinfusa, con recipiente
+interno di plastica rigida
 ZQ
+Contenitore di grandi dimensioni per liquidi alla rinfusa, di acciaio
 WK
+Contenitore di grandi dimensioni per liquidi alla rinfusa, di alluminio
 WL
+Contenitore di grandi dimensioni per liquidi alla rinfusa, di materiale composito, con recipiente interno di plastica morbida
 ZR
+Contenitore di grandi dimensioni per liquidi alla rinfusa, di metallo
 WM
+Contenitore di grandi dimensioni per liquidi alla rinfusa, di plastica rigida,
+autoportante
 ZK
+Contenitore di grandi dimensioni per liquidi alla rinfusa, di plastica rigida,
+con struttura
 ZJ
+Contenitore di grandi dimensioni per merce solida alla rinfusa, di plastica
+rigida, autoportante
 ZF
+Contenitore di grandi dimensioni per merce solida alla rinfusa, di plastica
+rigida, con struttura
 ZD
+Contenitore di grandi dimensioni per merce solida alla rinfusa, in materiale
+composito, con recipiente interno di plastica morbida
 ZM
+Contenitore di grandi dimensioni per merce solida alla rinfusa, in materiale
+composito, con recipiente interno di plastica rigida
 ZL
+Contenitore di grandi dimensioni per rinfuse
 WA
+Contenitore di grandi dimensioni per rinfuse, di acciaio
 WC
+
+116
 
 Regime comune di transito. Conv.
 
 0.631.242.04
 
-Contenitore di grandi dimensioni per rinfuse, di acciaio, con riempimento
-e svuotamento a pressione superiore a 10 kpa (0,1 bar)
+Contenitore di grandi dimensioni per rinfuse, di acciaio, con riempimento e
+svuotamento a pressione superiore a 10 kpa (0,1 bar)
+WG
 Contenitore di grandi dimensioni per rinfuse, di alluminio
-Contenitore di grandi dimensioni per rinfuse, di alluminio, con riempimento e svuotamento a pressione superiore a 10 kpa (0,1 bar)
+WD
+Contenitore di grandi dimensioni per rinfuse, di alluminio, con riempimento e
+svuotamento a pressione superiore a 10 kpa (0,1 bar)
+WH
 Contenitore di grandi dimensioni per rinfuse, di carta multifoglio
-Contenitore di grandi dimensioni per rinfuse, di carta multifoglio,
-resistente all’acqua
+ZA
+Contenitore di grandi dimensioni per rinfuse, di carta multifoglio, resistente
+all’acqua
+ZC
 Contenitore di grandi dimensioni per rinfuse, di legno compensato
-Contenitore di grandi dimensioni per rinfuse, di legno compensato,
-con rinforzo
+ZX
+Contenitore di grandi dimensioni per rinfuse, di legno compensato, con
+rinforzo
+WY
 Contenitore di grandi dimensioni per rinfuse, di legno naturale
-Contenitore di grandi dimensioni per rinfuse, di legno naturale,
-con rinforzo
+ZW
+Contenitore di grandi dimensioni per rinfuse, di legno naturale, con rinforzo WU
 Contenitore di grandi dimensioni per rinfuse, di legno ricostituito
-Contenitore di grandi dimensioni per rinfuse, di legno ricostituito,
-con rinforzo
-Contenitore di grandi dimensioni per rinfuse, di materia tessile, senza
-fodera o rivestimento
-Contenitore di grandi dimensioni per rinfuse, di materia tessile,
-con rivestimento interno
-Contenitore di grandi dimensioni per rinfuse, di materia tessile, con fodera
-e rivestimento interno
-Contenitore di grandi dimensioni per rinfuse, di materia tessile, con fodera
-Contenitore di grandi dimensioni per rinfuse, di materiale composito,
-con recipiente interno di plastica morbida, per riempimento e svuotamento
-a pressione
-Contenitore di grandi dimensioni per rinfuse, di materiale composito,
-con recipiente interno di plastica rigida, per riempimento e svuotamento
-a pressione
+ZY
+Contenitore di grandi dimensioni per rinfuse, di legno ricostituito, con
+rinforzo
+WZ
+Contenitore di grandi dimensioni per rinfuse, di materia tessile, senza fodera
+o rivestimento
+WT
+Contenitore di grandi dimensioni per rinfuse, di materia tessile, con
+rivestimento interno
+WV
+Contenitore di grandi dimensioni per rinfuse, di materia tessile, con fodera e
+rivestimento interno
+WX
+Contenitore di grandi dimensioni per rinfuse, di materia tessile, con fodera WW
+Contenitore di grandi dimensioni per rinfuse, di materiale composito, con
+recipiente interno di plastica morbida, per riempimento e svuotamento a
+pressione
+ZP
+Contenitore di grandi dimensioni per rinfuse, di materiale composito, con
+recipiente interno di plastica rigida, per riempimento e svuotamento a
+pressione
+ZN
 Contenitore di grandi dimensioni per rinfuse, di materiale morbido
+ZU
 Contenitore di grandi dimensioni per rinfuse, di materiali compositi
+ZS
 Contenitore di grandi dimensioni per rinfuse, di metallo
-Contenitore di grandi dimensioni per rinfuse, di metallo diverso
-dall’acciaio
-Contenitore di grandi dimensioni per rinfuse, di metallo, per riempimento
-o svuotamento a pressione superiore a 10 kpa (0,1 bar)
+WF
+Contenitore di grandi dimensioni per rinfuse, di metallo diverso dall’acciaio ZV
+Contenitore di grandi dimensioni per rinfuse, di metallo, per riempimento o
+svuotamento a pressione superiore a 10 kpa (0,1 bar)
+WJ
 Contenitore di grandi dimensioni per rinfuse, di plastica rigida
-Contenitore di grandi dimensioni per rinfuse, di plastica rigida,
-autoportante, per riempimento o svuotamento a pressione
-Contenitore di grandi dimensioni per rinfuse, di plastica rigida,
-con struttura, per riempimento e svuotamento a pressione
+AA
+Contenitore di grandi dimensioni per rinfuse, di plastica rigida, autoportante,
+per riempimento o svuotamento a pressione
+ZH
+Contenitore di grandi dimensioni per rinfuse, di plastica rigida, con struttura,
+per riempimento e svuotamento a pressione
+ZG
 Contenitore di grandi dimensioni per rinfuse, di plastica, con rivestimento
 interno e rinforzo
+WR
 Contenitore di grandi dimensioni per rinfuse, di plastica, senza rivestimento
 interno o rinforzo
-
-WG
-WD
-WH
-ZA
-ZC
-ZX
-WY
-ZW
-WU
-ZY
-WZ
-WT
-WV
-WX
-WW
-ZP
-ZN
-ZU
-ZS
-WF
-ZV
-WJ
-AA
-ZH
-ZG
-WR
 WN
+Contenitore di grandi dimensioni per rinfuse, di tessuto plastico, con
+rivestimento interno
+WP
+Contenitore di grandi dimensioni per rinfuse, di tessuto plastico, con rinforzo WQ
 
 117
 
@@ -7042,10 +7018,6 @@ WN
 
 Ordinamento generale delle dogane
 
-Contenitore di grandi dimensioni per rinfuse, di tessuto plastico,
-con rivestimento interno
-Contenitore di grandi dimensioni per rinfuse, di tessuto plastico,
-con rinforzo
 Contenitore di grandi dimensioni per rinfuse, in film di plastica
 Contenitore di grandi dimensioni per rinfuse, in pannelli di fibra
 Contenitore esterno
@@ -7089,11 +7061,13 @@ Gas alla rinfusa (a 1 031 mbar e a 15 °C)
 Gas liquefatto, alla rinfusa (a temperatura/pressione anormale)
 Generatore aerosol
 Giara
+Imballaggio composito, recipiente di plastica
+Imballaggio composito, recipiente di plastica con cassa esterna di alluminio
+Imballaggio composito, recipiente di plastica con cassa esterna di cartone
+Imballaggio composito, recipiente di plastica con cassa esterna di legno
 
 118
 
-WP
-WQ
 WS
 ZT
 OU
@@ -7137,15 +7111,15 @@ VG
 VQ
 DN
 JR
+6H
+YD
+YK
+YH
 
 Regime comune di transito. Conv.
 
 0.631.242.04
 
-Imballaggio composito, recipiente di plastica
-Imballaggio composito, recipiente di plastica con cassa esterna di alluminio
-Imballaggio composito, recipiente di plastica con cassa esterna di cartone
-Imballaggio composito, recipiente di plastica con cassa esterna di legno
 compensato
 Imballaggio composito, recipiente di plastica con cassa esterna di plastica
 rigida
@@ -7189,11 +7163,11 @@ Kit
 Lamiera
 Lastra («plate»)
 Lastra («slab»)
+Lastre («plate») in pacchi/mazzi/fasci
+Libero (animale)
+Lingotti in pacchi/mazzi/fasci
+Lingotto
 
-6H
-YD
-YK
-YH
 YM
 YB
 YF
@@ -7231,14 +7205,14 @@ KI
 SM
 PG
 SB
+PY
+UC
+IZ
+IN
 
 119
 
 0.631.242.04
-Lastre («plate») in pacchi/mazzi/fasci
-Libero (animale)
-Lingotti in pacchi/mazzi/fasci
-Lingotto
 Liquidi alla rinfusa
 Lotto
 Manicotto
@@ -7282,15 +7256,15 @@ Piattaforma di peso o dimensioni non specificate
 Pneumatico
 Rastrelliera, attaccapanni
 Recipiente con rivestimento di plastica
+Recipiente di carta
+Recipiente di cartone
+Recipiente di legno
+Recipiente di metallo
 
 120
 
 Ordinamento generale delle dogane
 
-PY
-UC
-IZ
-IN
 VL
 LT
 SY
@@ -7334,13 +7308,13 @@ OF
 TE
 RJ
 MW
+AC
+AB
+AD
+MR
 
 Regime comune di transito. Conv.
 
-Recipiente di carta
-Recipiente di cartone
-Recipiente di legno
-Recipiente di metallo
 Recipiente di plastica
 Recipiente di vetro
 Rete («NET»)
@@ -7384,12 +7358,12 @@ Secchio («pail»)
 Senza oggetto
 Serbatoio cilindrico
 Serbatoio flessibile («flexitank»)
+Serbatoio rettangolare
+Skid
+Tanica cilindrica
+Tanica di acciaio
 
 0.631.242.04
-AC
-AB
-AD
-MR
 PR
 GR
 NT
@@ -7433,6 +7407,10 @@ PL
 NA
 TY
 FE
+TK
+SI
+JY
+3A
 
 121
 
@@ -7440,10 +7418,6 @@ FE
 
 Ordinamento generale delle dogane
 
-Serbatoio rettangolare
-Skid
-Tanica cilindrica
-Tanica di acciaio
 Tanica di acciaio con coperchio amovibile
 Tanica di acciaio con coperchio non amovibile
 Tanica di plastica
@@ -7474,10 +7448,6 @@ Veicolo
 Vergella
 Vergelle in pacchi/mazzi/fasci
 
-TK
-SI
-JY
-3A
 QL
 QK
 3H
@@ -7533,12 +7503,6 @@ T2CIM
 Carattere comunitario delle merci trasportate sotto scorta di una
 lettera di vettura CIM o di un bollettino di consegna TR.
 
-122
-
-Regime comune di transito. Conv.
-
-0.631.242.04
-
 T2TIR
 
 =
@@ -7553,21 +7517,25 @@ T2ATA
 Carattere comunitario delle merci trasportate sotto scorta di un
 carnet ATA.
 
+122
+
+Regime comune di transito. Conv.
+
+0.631.242.04
+
 T2L
 
 =
 
-Documento amministrativo unico comprovante il carattere
-comunitario delle merci.
+Documento amministrativo unico comprovante il carattere comunitario delle merci.
 
 T2LF
 
 =
 
-Documento amministrativo unico comprovante il carattere
-comunitario delle merci negli scambi fra parti del territorio doganale
-della Comunità che applicano le norme IVA comunitarie e parti di
-tale territorio che non le applicano.
+Documento amministrativo unico comprovante il carattere comunitario delle merci negli scambi fra parti del territorio doganale della
+Comunità che applicano le norme IVA comunitarie e parti di tale
+territorio che non le applicano.
 
 T1
 
@@ -7610,6 +7578,11 @@ Documento di spedizione modello T
 Documento di spedizione modello T1
 Documento di spedizione modello T2
 Esemplare di controllo T5
+Documento di spedizione modello T2
+Dichiarazione delle merci per l’esportazione
+Certificato fitosanitario
+Certificato sanitario
+Certificato veterinario
 
 2
 3
@@ -7635,17 +7608,17 @@ Esemplare di controllo T5
 821
 822
 823
+825
+830
+851
+852
+853
 123
 
 0.631.242.04
 
 Ordinamento generale delle dogane
 
-Documento di spedizione modello T2
-Dichiarazione delle merci per l’esportazione
-Certificato fitosanitario
-Certificato sanitario
-Certificato veterinario
 Certificato d’origine (termine generico)
 Dichiarazione d’origine
 Certificato di origine preferenziale
@@ -7658,6 +7631,19 @@ Carnet TIR
 Certificato di origine EUR 1
 Carnet ATA
 Altri
+
+861
+862
+864
+865
+911
+933
+941
+951
+952
+954
+955
+ZZZ
 
 8. Codici dei modi di trasporto, posta ed altre spedizioni
 A. Codice di una cifra (obbligatorio)
@@ -7710,47 +7696,27 @@ Propulsione propria
 Sono utilizzati i seguenti codici:
 DG0
 
-124
-
 =
 
-Esportazione da un «Paese AELS» soggetta a restrizioni o
-esportazione dalla CE soggetta a restrizioni
-
-825
-830
-851
-852
-853
-861
-862
-864
-865
-911
-933
-941
-951
-952
-954
-955
-ZZZ
-
-0.631.242.04
-
-Regime comune di transito. Conv.
+Esportazione da un «Paese AELS» soggetta a restrizioni o esportazione dalla CE soggetta a restrizioni
 
 DG1
 
 =
 
-Esportazione da un «Paese AELS» soggetta a dazi doganali o
-esportazione dalla »CE» soggetta a dazi doganali
+Esportazione da un «Paese AELS» soggetta a dazi doganali o esportazione dalla »CE» soggetta a dazi doganali
 
 DG2
 
 =
 
 Esportazione
+
+124
+
+0.631.242.04
+
+Regime comune di transito. Conv.
 
 Possono inoltre essere definiti codici menzioni speciali supplementari a livello
 nazionale.
@@ -7773,8 +7739,7 @@ In caso di garanzia globale
 
 1
 
-– numero del certificato
-di garanzia globale
+– numero del certificato di garanzia globale
 – ufficio di garanzia
 
 In caso di garanzia isolata mediante
@@ -7790,8 +7755,8 @@ In caso di garanzia isolata in contanti
 
 3
 
-In caso di garanzia isolata a mezzo
-di certificati
+In caso di garanzia isolata a mezzo di
+certificati
 
 4
 
@@ -7805,11 +7770,11 @@ base di un accordo (articolo 10, paragrafo 2, lettera a) della Convenzione)
 
 A.
 
-In caso di esonero dalla garanzia per
-il percorso compreso fra l’ufficio di
+In caso di esonero dalla garanzia per il
+percorso compreso fra l’ufficio di
 partenza e l’ufficio di passaggio
-(articolo 10, paragrafo 2, lettera b)
-della Convenzione)
+(articolo 10, paragrafo 2, lettera b) della
+Convenzione)
 
 7
 
@@ -8046,30 +8011,24 @@ Esempio
 
 1
 
-Ultime due cifre dell’anno
-di accettazione formale del
-movimento di transito (AA)
-
-Numerico 2
+Ultime due cifre dell’anno di accetta- Numerico 2
+zione formale del movimento di
+transito (AA)
 
 97
 
 2
 
-Identificatore del Paese
-di partenza del movimento
-(codice Paese ISO alfa 2)
-
-Alfabetico 2
+Identificatore del Paese di partenza Alfabetico 2
+del movimento (codice Paese ISO alfa
+2)
 
 IT
 
 3
 
-Identificatore unico del movimento
-di transito per anno e per Paese
-
-Alfanumerico 13
+Identificatore unico del movimento di Alfanumerico 13
+transito per anno e per Paese
 
 9876AB8890123
 
@@ -8077,9 +8036,9 @@ Alfanumerico 13
 
 Carattere di controllo
 
-Alfanumerico 1
-
 5
+
+Alfanumerico 1
 
 I campi 1 e 2 sono compilati come indicato sopra.
 Nel campo 3 deve figurare un identificatore dell’operazione di transito. Le modalità
@@ -8284,7 +8243,8 @@ Dichiarazione sommaria/Documento
 precedente
 (40)
 Menzioni speciali/
-Documenti presentati/Certificati e
+Documenti
+presentati/Certificati e
 autorizzazioni
 (44)
 Destinatario
@@ -8341,8 +8301,8 @@ Regime comune di transito. Conv.
 0.631.242.04
 Allegato B1
 
-Codici da utilizzare nei formulari per la compilazione
-delle dichiarazioni di transito
+Codici da utilizzare nei formulari per la compilazione delle
+dichiarazioni di transito
 A – Indicazioni relative alle diverse caselle
 Casella 19: Contenitore
 I codici da utilizzare sono i seguenti:
@@ -8412,6 +8372,7 @@ NO
 PL
 PT
 RO
+RS
 SE
 SI
 SK
@@ -8433,6 +8394,7 @@ Norvegia
 Polonia
 Portogallo
 Romania
+Serbia
 Svezia
 Slovenia
 Slovacchia
@@ -8518,8 +8480,7 @@ Speditore – 99213.
 
 Per quanto riguarda il numero di identificazione, potranno indicarlo i Paesi interessati (numero di identificazione attribuito all’interessato dalle autorità competenti per
 fini fiscali, statistici o altri).
-Casella 31: Colli e designazione delle merci – Marchi e numeri –
-Numero del contenitore
+Casella 31: Colli e designazione delle merci – Marchi e numeri –Numero del contenitore
 Indicare i marchi, i numeri, la quantità e la natura dei colli oppure, nel caso di merci
 non imballate, il numero di tali merci oggetto del documento o, secondo il caso, la
 dicitura seguente:
@@ -8580,8 +8541,8 @@ Ordinamento generale delle dogane
 
 Allegato B3
 
-Codici da utilizzare nei formulari per la compilazione
-del documento comprovante il carattere comunitario delle merci
+Codici da utilizzare nei formulari per la compilazione del
+documento comprovante il carattere comunitario delle merci
 A. Indicazioni relative alle diverse caselle
 Casella 33: Codice delle merci
 Prima sottocasella
@@ -8610,16 +8571,14 @@ Distinta di carico
 Numero
 d’ordine
 
-Marchi, numeri, quantità e natura
-dei colli; designazione delle merci
+Marchi, numeri, quantità e natura dei
+colli; designazione delle merci
 
 Paese di spedizione/
 esportazione
 
-Massa
-lorda (kg)
-
-Riservato
+Massa lorda Riservato
+(kg)
 all’amministrazione
 
 (firma)
@@ -8633,7 +8592,8 @@ Ordinamento generale delle dogane
 Allegato B5
 
 Istruzioni relative alla distinta di carico
-Titolo I: Osservazioni di carattere generale
+Titolo I:
+Osservazioni di carattere generale
 1.
 Definizione
 La distinta di carico di cui all’articolo 7 dell’appendice III è un documento
@@ -8670,7 +8630,8 @@ Immediatamente al di sotto dell’ultima iscrizione deve essere tracciata una
 riga orizzontale e gli spazi non utilizzati devono essere barrati in modo da
 rendere impossibile qualsiasi aggiunta.
 
-Titolo II: Informazioni da inserire nelle diverse rubriche
+Titolo II:
+Informazioni da inserire nelle diverse rubriche
 1.
 Riquadro
 1.1
@@ -8723,11 +8684,13 @@ Massa lorda (kg)
 Indicare le menzioni riportate nella casella 35 del DAU (v. allegati B2 e B6
 dell’appendice III).
 
-Titolo III: Utilizzazione delle distinte di carico
+Titolo III:
+
+Utilizzazione delle distinte di carico
+
 1. A una stessa dichiarazione di transito non possono essere allegati una o più
 distinte di carico e uno o più formulari complementari.
-2. In caso di utilizzo delle distinte di carico, le caselle 15 «Paese di spedizione/
-esportazione», 32 «Numero dell’articolo», 33 «Codice delle merci», 35 «Massa
+2. In caso di utilizzo delle distinte di carico, le caselle 15 «Paese di spedizione/esportazione», 32 «Numero dell’articolo», 33 «Codice delle merci», 35 «Massa
 lorda (kg)», 38 «Massa netta (kg)» e, eventualmente, 44 «Menzioni speciali, documenti presentati, certificati e autorizzazioni» del formulario della dichiarazione di
 transito vanno sbarrate e la casella 31 «Colli e designazione delle merci» non può
 essere compilata per indicare i marchi, i numeri, la quantità e la natura dei colli,
@@ -8741,6 +8704,7 @@ numero deve essere apposto o a mezzo di un timbro che rechi il nome dell’uffic
 partenza o a mano. In quest’ultimo caso è necessario anche il timbro ufficiale di
 detto ufficio.
 La firma di un funzionario dell’ufficio di partenza è facoltativa.
+
 141
 
 0.631.242.04
@@ -8763,7 +8727,10 @@ Allegato B6
 
 Istruzioni sull’impiego dei formulari per la compilazione delle
 dichiarazioni di transito
-Titolo I: Osservazioni di carattere generale
+Titolo I:
+
+Osservazioni di carattere generale
+
 Nell’ambito dell’applicazione dell’articolo 22 dell’appendice I, il formulario figurante nell’allegato I, appendice 1, della Convenzione DAU deve essere utilizzato per
 vincolare le merci al regime di transito comune conformemente all’allegato II,
 appendice 3, titolo I, della Convenzione DAU.
@@ -8778,7 +8745,8 @@ normativa, essi sono identificati come «copie» e accettati dalle autorità com
 allo stesso titolo dei documenti originali, purché la loro qualità e leggibilità siano
 ritenute soddisfacenti da tali autorità.
 
-Titolo II: Informazioni da inserire nelle diverse caselle
+Titolo II:
+Informazioni da inserire nelle diverse caselle
 I. Formalità da espletare nel Paese di partenza
 Casella 1: Dichiarazione
 Devono figurare nella terza sottocasella le seguenti indicazioni:
@@ -8878,8 +8846,8 @@ Indicare, conformemente ai codici previsti a tale scopo, i dati necessari relati
 situazione presunta al passaggio della frontiera della parte contraente in cui è situato
 l’ufficio di partenza quale risulta al momento del vincolo delle merci al regime di
 transito comune.
-Casella 21: Identità e nazionalità del mezzo attivo di trasporto che attraversa
-la frontiera
+Casella 21: Identità e nazionalità del mezzo attivo di trasporto che attraversa la
+frontiera
 Per quanto riguarda l’identità, la compilazione di questa casella è facoltativa per le
 parti contraenti.
 È invece obbligatoria per quanto concerne la nazionalità.
@@ -9078,12 +9046,12 @@ NL
 PL
 PT
 RO
+RS
 SL
 SK
 FI
 SV
 EN
-IS
 
 Versioni linguistiche delle diciture
 
@@ -9108,12 +9076,12 @@ Beperkte geldigheid
 Ograniczona ważność
 Validade limitada
 Validitate limitată
+Ограничена важност
 Omejena veljavnost
 Obmedzená platnosť
 Voimassa rajoitetusti
 Begränsad giltighet
 Limited validity
-Takmarkað gildissvið
 
 Validità limitata – 99200
 
@@ -9127,9 +9095,11 @@ Ordinamento generale delle dogane
 
 Codici
 
+IS
 NO
 TR
 
+Takmarkað gildissvið
 Begrenset gyldighet
 Sınırlı Geçerli
 
@@ -9152,6 +9122,7 @@ NL
 PL
 PT
 RO
+RS
 SL
 SK
 FI
@@ -9180,6 +9151,7 @@ Vrijstelling
 Zwolnienie
 Dispensa
 Dispensă
+Ослобођење
 Opustitev
 Oslobodenie
 Vapautettu
@@ -9204,8 +9176,6 @@ IT
 LV
 LT
 HU
-MK
-MT
 
 Алтернативно доказателство
 Alternativní důkaz
@@ -9220,8 +9190,6 @@ Prova alternativa
 Alternatīvs pierādījums
 Alternatyvusis įrodymas
 Alternatív igazolás
-Алтернативен доказ
-Prova alternattiva
 
 Prova alternativa – 99202
 
@@ -9235,10 +9203,13 @@ Versioni linguistiche delle diciture
 
 Codici
 
+MK
+MT
 NL
 PL
 PT
 RO
+RS
 SL
 SK
 FI
@@ -9248,10 +9219,13 @@ IS
 NO
 TR
 
+Алтернативен доказ
+Prova alternattiva
 Alternatief bewijs
 Alternatywny dowód
 Prova alternativa
 Probă alternativă
+Алтернативни доказ
 Alternativno dokazilo
 Alternatívny dôkaz
 Vaihtoehtoinen todiste
@@ -9284,8 +9258,7 @@ Diferencias: mercancías presentadas en la
 oficina ……… (nombre y país)
 Différences: marchandises présentées au
 bureau ……… (nom et pays)
-Razlike: Carinarnica kojoj je roba
-podnesena … (naziv i zemlja)
+Razlike: Carinarnica kojoj je roba podnesena … (naziv i zemlja)
 Differenze: ufficio al quale sono state
 presentate le merci ……… (nome e
 Paese)
@@ -9295,9 +9268,6 @@ Skirtumai: įstaiga, kuriai pateiktos prekės
 (pavadinimas ir valstybė)
 Eltérések: hivatal, ahol az áruk bemutatása megtörtént ……… (név és
 ország)
-Разлики: Испостава каде стоките се
-ставени на увид …… (назив и земја)
-Differenzi: uffiċċju fejn l-oġġetti kienu
 
 CS
 DA
@@ -9311,8 +9281,6 @@ IT
 LV
 LT
 HU
-MK
-MT
 
 151
 
@@ -9320,10 +9288,13 @@ MT
 
 Versioni linguistiche delle diciture
 
+MK
+MT
 NL
 PL
 PT
 RO
+RS
 SL
 SK
 FI
@@ -9337,8 +9308,6 @@ BG
 CS
 DA
 DE
-EE
-EL
 
 152
 
@@ -9346,6 +9315,9 @@ Ordinamento generale delle dogane
 
 Codici
 
+Разлики: Испостава каде стоките се
+ставени на увид …… (назив и земја)
+Differenzi: uffiċċju fejn l-oġġetti kienu
 ppreżentati (isem u pajjiż)
 Verschillen: kantoor waar de goederen
 zijn aangebracht ……… (naam en land)
@@ -9354,6 +9326,8 @@ Diferenças: mercadorias apresentadas na
 estãncia ……… (nome e país)
 Diferenţe: mărfuri prezentate la biroul
 vamal ……… (nume şi ţara)
+Разлике: царински орган којем је
+предата роба …… (назив и земља)
 Razlike: urad, pri katerem je bilo blago
 predloženo ……… (naziv in država)
 Nezrovnalosti: úrad, ktorému bol tovar
@@ -9381,17 +9355,15 @@ nebo dávkám podle nařízení/směrnice/
 rozhodnutí č …
 Udpassage fra ……… undergivet restriktioner eller afgifter i henhold til forordning/direktiv/afgørelse nr. …
 Ausgang aus ……… – gemäss Verordnung/Richtlinie/Beschluss Nr. … Beschränkungen oder Abgaben unterworfen.
-Väljumine ……… on aluseks piirangutele
-ja/või maksudele vastavalt määrusele/
-direktiivile/otsusele nr. …
-Η έξοδος από ……… υποβάλλεται σε
-περιοριορισμούς ή σε επιβαρύνσεις από
 
 0.631.242.04
 
 Regime comune di transito. Conv.
 
 Versioni linguistiche delle diciture
+
+EE
+EL
 
 ES
 FR
@@ -9408,18 +9380,22 @@ NL
 PL
 PT
 RO
-SL
 
 Codici
 
+Väljumine ……… on aluseks piirangutele
+ja/või maksudele vastavalt määrusele/
+direktiivile/otsusele nr. …
+Η έξοδος από ……… υποβάλλεται σε
+περιοριορισμούς ή σε επιβαρύνσεις από
 τον Κανονισμό/την Οδηγία/την Απόφαση
 αριθ. …
 Salida de ……… sometida a restricciones
 o imposiciones en virtud del (de la)
 Reglamento/Directiva/Decisión no …
 Sortie de ……… soumise à des restrictions ou à des impositions par le règlement ou la directive/décision n° …
-Izlaz iz … podliježe ograničenjima
-ili pristojbama temeljem
+Izlaz iz … podliježe ograničenjima ili
+pristojbama temeljem
 Uredbe/Direktive/Odluke br…
 Uscita da ……… soggetta a restrizioni o
 ad imposizioni a norma del(la) regolamento/direttiva/decisione n. …
@@ -9441,15 +9417,14 @@ Wyprowadzenie z……… podlega ograniczeniom lub opłatom zgodnie z rozporząd
 Saída da ……… sujeita a restrições ou a
 imposições pelo(a) Regulamento/Directiva/Decisão n.º …
 Ieşire din……… supusă restricţiilor sau
-impuunerilor în temeiul Regulamentului/Directivei/Deciziei nr …
-Iznos iz ……… zavezan omejitvam ali
-obveznim dajatvam na podlagi uredbe/direktive/odločbe št …
 153
 
 0.631.242.04
 
 Versioni linguistiche delle diciture
 
+RS
+SL
 SK
 FI
 SV
@@ -9470,19 +9445,18 @@ FR
 HR
 IT
 LV
-LT
-HU
-MK
-MT
-NL
-PL
-PT
 154
 
 Ordinamento generale delle dogane
 
 Codici
 
+impuunerilor în temeiul Regulamentului/Directivei/Deciziei nr …
+Излаз из …………… подлеже
+ограничењима или дажбинама на
+основу Уредбе/Директиве/Одлуке бр...
+Iznos iz ……… zavezan omejitvam ali
+obveznim dajatvam na podlagi uredbe/direktive/odločbe št …
 Výstup z……… podlieha obmedzeniam
 alebo platbám podľa nariadenia/smernice/rozhodnutia č …"
 ……… vientiin sovelletaan asetuksen/
@@ -9503,9 +9477,7 @@ Eşyanın ………'dan çıkışı .…. No.lu
 Tüzük/Direktif/Karar kapsamında
 kısıtlamalara veya mali yükümlülüklere
 tabidir
-Освободено от задължителен
-Dispensa dall’itinerario
-маршрут
+Освободено от задължителен маршрут Dispensa dall’itinerario
 vincolante – 99205
 Osvobození od stanovené trasy
 fritaget for bindende transportrute
@@ -9519,6 +9491,23 @@ Dispense d’itinéraire contraignant
 Oslobođeno od propisanog plana puta
 Dispensa dall’itinerario vincolante
 Atļauts novirzīties no noteiktā maršruta
+
+0.631.242.04
+
+Regime comune di transito. Conv.
+
+Versioni linguistiche delle diciture
+
+LT
+HU
+MK
+
+SV
+EN
+IS
+NO
+TR
+
 Leista nenustatyti maršruto
 Előírt útvonal alól mentesítve
 Изземање од пропишан правец на
@@ -9527,27 +9516,8 @@ Tneħħija ta` l-itinerarju preskitt
 Geen verplichte route
 Zwolniony z wiążącej trasy przewozu
 Dispensa de itinerário vinculativo
-
-0.631.242.04
-
-Regime comune di transito. Conv.
-
-Versioni linguistiche delle diciture
-
-RO
-SL
-SK
-FI
-
-Codici
-
-SV
-EN
-IS
-NO
-TR
-
 Dispensă de la itinerarul obligatoriu
+Ослобођено од прописаног плана пута
 Opustitev predpisane poti
 Oslobodenie od predpísanej trasy
 Vapautettu sitovan kuljetusreitin
@@ -9577,14 +9547,13 @@ NL
 PL
 PT
 RO
+RS
 SL
 SK
 FI
 SV
 EN
 IS
-NO
-TR
 
 Одобрен изпращач
 Schválený odesílatel
@@ -9605,31 +9574,25 @@ Toegelaten afzender
 Upoważniony nadawca
 Expedidor autorizado
 Expeditor agreat
+Овлашћени пошиљалац
 Pooblaščeni pošiljatelj
 Schválený odosielateľ
 Valtuutettu lähettäjä
 Godkänd avsändare
 Authorised consignor
 Viðurkenndur sendandi
-Autorisert avsender
-İzinli Gönderici
 
-BG
-CS
-DA
-DE
-EE
-EL
-ES
+MT
+NL
+PL
+PT
+RO
+RS
+SL
+SK
+FI
 
-Освободен от подпис
-Dispensa dalla firma – 99207
-Podpis se nevyžaduje
-Fritaget for underskrift
-Freistellung von der Unterschriftsleistung
-Allkirjanõudest loobutud
-Δεν απαιτείται υπογραφή
-Dispensa de firma
+Codici
 
 Speditore autorizzato – 99206
 
@@ -9643,6 +9606,19 @@ Ordinamento generale delle dogane
 
 Codici
 
+NO
+TR
+
+Autorisert avsender
+İzinli Gönderici
+
+BG
+CS
+DA
+DE
+EE
+EL
+ES
 FR
 HR
 IT
@@ -9655,6 +9631,7 @@ NL
 PL
 PT
 RO
+RS
 SL
 SK
 FI
@@ -9664,6 +9641,14 @@ IS
 NO
 TR
 
+Освободен от подпис
+Dispensa dalla firma – 99207
+Podpis se nevyžaduje
+Fritaget for underskrift
+Freistellung von der Unterschriftsleistung
+Allkirjanõudest loobutud
+Δεν απαιτείται υπογραφή
+Dispensa de firma
 Dispense de signature
 Oslobođeno potpisa
 Dispensa dalla firma
@@ -9676,6 +9661,7 @@ Van ondertekening vrijgesteld
 Zwolniony ze składania podpisu
 Dispensada a assinatura
 Dispensă de semnătură
+Ослобођено од потписа
 Opustitev podpisa
 Oslobodenie od podpisu
 Vapautettu allekirjoituksesta
@@ -9703,17 +9689,6 @@ GARANTIE GLOBALE INTERDITE
 ZABRANJENO ZAJEDNIČKO
 JAMSTVO
 GARANZIA GLOBALE VIETATA
-VISPĀRĒJS GALVOJUMS AIZLIEGTS
-NAUDOTI BENDRĄJĄ GARANTIJĄ
-UŽDRAUSTA
-ÖSSZKEZESSÉG TILALMA
-ЗАБРАНА ЗА УПОТРЕБА НА
-ОПШТА ГАРАНЦИЈА
-MHUX PERMESSA GARANZIJA
-KOMPRENSIVA
-DOORLOPENDE ZEKERHEID
-VERBODEN
-ZAKAZ KORZYSTANIA Z
 
 CS
 DA
@@ -9724,13 +9699,6 @@ ES
 FR
 HR
 IT
-LV
-LT
-HU
-MK
-MT
-NL
-PL
 156
 
 0.631.242.04
@@ -9739,8 +9707,16 @@ Regime comune di transito. Conv.
 
 Versioni linguistiche delle diciture
 
+LV
+LT
+HU
+MK
+MT
+NL
+PL
 PT
 RO
+RS
 SL
 SK
 FI
@@ -9763,25 +9739,25 @@ LV
 LT
 HU
 MK
-MT
-NL
-PL
-PT
-RO
-SL
-SK
-FI
-SV
-EN
-IS
-NO
-TR
 
 Codici
 
+VISPĀRĒJS GALVOJUMS AIZLIEGTS
+NAUDOTI BENDRĄJĄ GARANTIJĄ
+UŽDRAUSTA
+ÖSSZKEZESSÉG TILALMA
+ЗАБРАНА ЗА УПОТРЕБА НА
+ОПШТА ГАРАНЦИЈА
+MHUX PERMESSA GARANZIJA
+KOMPRENSIVA
+DOORLOPENDE ZEKERHEID
+VERBODEN
+ZAKAZ KORZYSTANIA Z
 GWARANCJI GENERALNEJ
 GARANTIA GLOBAL PROIBIDA
 GARANŢIA GLOBALĂ INTERZISĂ
+ЗАБРАЊЕНО ЗАЈЕДНИЧКО
+ОБЕЗБЕЂЕЊЕ
 PREPOVEDANO SKUPNO
 ZAVAROVANJE
 ZÁKAZ CELKOVEJ ZÁRUKY
@@ -9813,11 +9789,37 @@ NEAPRIBOTAS NAUDOJIMAS
 KORLÁTOZÁS ALÁ NEM ESŐ
 HASZNÁLAT
 УПОТРЕБА БЕЗ ОГРАНИЧУВАЊЕ
+157
+
+0.631.242.04
+
+Versioni linguistiche delle diciture
+
+Ordinamento generale delle dogane
+
+Codici
+
+MT
+NL
+PL
+PT
+RO
+RS
+SL
+SK
+FI
+SV
+EN
+IS
+NO
+TR
+
 UŻU MHUX RISTRETT
 GEBRUIK ONBEPERKT
 NIEOGRANICZONE KORZYSTANIE
 UTILIZAÇÃO ILIMITADA
 UTILIZARE NELIMITATA
+НЕОГРАНИЧЕНА УПОТРЕБА
 NEOMEJENA UPORABA
 NEOBMEDZENÉ POUŽITIE
 KÄYTTÖÄ EI RAJOITETTU
@@ -9826,15 +9828,6 @@ UNRESTRICTED USE
 ÓTAKMÖRKUÐ NOTKUN
 UBEGRENSET BRUK
 KISITLANMAMIŞ KULLANIM
-157
-
-0.631.242.04
-
-Ordinamento generale delle dogane
-
-Versioni linguistiche delle diciture
-
-Codici
 
 BG
 CS
@@ -9855,6 +9848,7 @@ NL
 PL
 PT
 RO
+RS
 SL
 SK
 FI
@@ -9883,6 +9877,7 @@ Achteraf afgegeven
 Wystawione retrospektywnie
 Emitido a posteriori
 Eliberat ulterior
+Накнадно издато
 Izdano naknadno
 Vyhotovené dodatočne
 Annettu jälkikäteen
@@ -9896,6 +9891,20 @@ Rilasciato a posteriori – 99210
 
 BG
 CS
+
+Разни
+Různí
+
+Vari – 99211
+
+158
+
+0.631.242.04
+
+Regime comune di transito. Conv.
+
+Versioni linguistiche delle diciture
+
 DA
 DE
 EE
@@ -9911,9 +9920,18 @@ MK
 MT
 NL
 PL
+PT
+RO
+RS
+SL
+SK
+FI
+SV
+EN
+IS
+NO
+TR
 
-Разни
-Různí
 Diverse
 Verschiedene
 Erinevad
@@ -9929,32 +9947,9 @@ Többféle
 Diversi
 Diverse
 Różne
-
-Vari – 99211
-
-158
-
-0.631.242.04
-
-Regime comune di transito. Conv.
-
-Versioni linguistiche delle diciture
-
-Codici
-
-PT
-RO
-SL
-SK
-FI
-SV
-EN
-IS
-NO
-TR
-
 Diversos
 Diverse
+Разно
 Razno
 Rôzni
 Useita
@@ -9983,14 +9978,6 @@ NL
 PL
 PT
 RO
-SL
-SK
-FI
-SV
-EN
-IS
-NO
-TR
 
 Насипно
 Volnĕ loženo
@@ -10011,6 +9998,30 @@ Los gestort
 Luzem
 A granel
 Vrac
+
+Codici
+
+Alla rinfusa – 99212
+
+159
+
+0.631.242.04
+
+Ordinamento generale delle dogane
+
+Versioni linguistiche delle diciture
+
+RS
+SL
+SK
+FI
+SV
+EN
+IS
+NO
+TR
+
+Расуто
 Razsuto
 Voľne
 Irtotavaraa
@@ -10020,8 +10031,6 @@ Vara í lausu
 Bulk
 Dökme
 
-Alla rinfusa – 99212
-
 BG
 CS
 DA
@@ -10029,23 +10038,6 @@ DE
 EE
 EL
 ES
-
-Изпращач
-Odesílatel
-Afsender
-Versender
-Saatja
-αποστολέας
-Expedidor
-
-Speditore – 99213
-
-159
-
-0.631.242.04
-
-Versioni linguistiche delle diciture
-
 FR
 HR
 IT
@@ -10058,6 +10050,7 @@ NL
 PL
 PT
 RO
+RS
 SL
 SK
 FI
@@ -10067,10 +10060,13 @@ IS
 NO
 TR
 
-Ordinamento generale delle dogane
-
-Codici
-
+Изпращач
+Odesílatel
+Afsender
+Versender
+Saatja
+αποστολέας
+Expedidor
 Expéditeur
 Pošiljatelj
 Speditore
@@ -10083,6 +10079,7 @@ Afzender
 Nadawca
 Expedidor
 Expeditor
+Пошиљалац
 Pošiljatelj
 Odosielateľ
 Lähettäjä
@@ -10092,8 +10089,21 @@ Sendandi
 Avsender
 Gönderici
 
-Titolo IV: Osservazioni relative ai formulari complementari
+Titolo IV:
+
+Codici
+
+Speditore – 99213
+
+Osservazioni relative ai formulari complementari
+
 A. I formulari complementari devono essere utilizzati unicamente quando la dichiarazione riguarda più di un articolo (v. casella 5). Essi devono essere presentati congiuntamente a un formulario contenuto nell’allegato I, appendice 1, della Convenzione DAU.
+160
+
+Regime comune di transito. Conv.
+
+0.631.242.04
+
 B. Le osservazioni di cui ai titoli I e II si applicano anche ai formulari complementari.
 Tuttavia:
 –
@@ -10111,17 +10121,11 @@ identificazione della persona interessata.
 C. Se vengono utilizzati formulari complementari:
 –
 
-160
-
 le caselle «Colli e designazione delle merci» non utilizzate del formulario
 complementare devono essere sbarrate, in modo da impedirne la successiva
 utilizzazione;
 
-Regime comune di transito. Conv.
-
 –
-
-0.631.242.04
 
 le caselle 32 «Numero dell’articolo», 33 «Codice delle merci», 35 «Massa
 lorda (kg)», 38 «Massa netta (kg)» e 44 «Menzioni speciali, documenti presentati, certificati e autorizzazioni» del formulario della dichiarazione di
@@ -10253,44 +10257,46 @@ Colori: nero su verde
 Regime comune di transito. Conv.
 
 0.631.242.04
-Allegato C156
+Allegato C1
 
 Regime di transito comune/transito comunitario
 Atto costitutivo della garanzia
 Garanzia isolata
 I. Impegno del garante
-1. Il(la) sottoscritto(a)57 ...............................................................................................
-residente a58 ..................................................................................................................
+1. Il(la) sottoscritto(a)56 ...............................................................................................
+residente a57 ..................................................................................................................
 si costituisce garante in solido, presso l’ufficio di garanzia di .....................................
 a concorrenza di un importo massimo di ......................................................................
 nei confronti dell’Unione europea (costituita dal Regno del Belgio, dalla Repubblica
-di Bulgaria, dalla Repubblica ceca, dal Regno di Danimarca, dalla Repubblica federale di Germania, dalla Repubblica di Estonia, dall’Irlanda, dalla Repubblica ellenica, dal Regno di Spagna, dalla Repubblica francese, dalla Repubblica di Croazia,
-dalla Repubblica italiana, dalla Repubblica di Cipro, dalla Repubblica di Lettonia,
-dalla Repubblica di Lituania, dal Granducato di Lussemburgo, dall’Ungheria, dalla
-Repubblica di Malta, dal Regno dei Paesi Bassi, dalla Repubblica d’Austria, dalla
-Repubblica di Polonia, dalla Repubblica portoghese, dalla Romania, dalla Repubblica di Slovenia, dalla Repubblica slovacca, dalla Repubblica di Finlandia, dal Regno
-di Svezia, dal Regno Unito di Gran Bretagna e Irlanda del Nord), nonché nei confronti della Repubblica d’Islanda, dell’ex Repubblica iugoslava di Macedonia, del
-Regno di Norvegia, della Confederazione elvetica, della Repubblica di Turchia, del
-Principato di Andorra e della Repubblica di San Marino59, per tutte le somme di cui
-l’obbligato principale60
+di Bulgaria, dalla Repubblica ceca, dal Regno di Danimarca, dalla Repubblica
+federale di Germania, dalla Repubblica di Estonia, dall’Irlanda, dalla Repubblica
+ellenica, dal Regno di Spagna, dalla Repubblica francese, dalla Repubblica di
+Croazia, dalla Repubblica italiana, dalla Repubblica di Cipro, dalla Repubblica di
+Lettonia, dalla Repubblica di Lituania, dal Granducato di Lussemburgo,
+dall’Ungheria, dalla Repubblica di Malta, dal Regno dei Paesi Bassi, dalla
+Repubblica d’Austria, dalla Repubblica di Polonia, dalla Repubblica portoghese,
+dalla Romania, dalla Repubblica di Slovenia, dalla Repubblica slovacca, dalla
+Repubblica di Finlandia, dal Regno di Svezia, dal Regno Unito di Gran Bretagna e
+Irlanda del Nord), nonché nei confronti della Repubblica d’Islanda, dell’ex
+Repubblica iugoslava di Macedonia, del Regno di Norvegia, della Repubblica di
+Serbia, della Confederazione elvetica, della Repubblica di Turchia, del Principato di
+Andorra e della Repubblica di San Marino58, per tutte le somme di cui l’obbligato
+principale59
 .......................................................................................................................................
-è o diventi debitore nei confronti di detti Paesi, sia per il debito principale e addizionale, sia per spese e accessori, a esclusione delle pene pecuniarie, a titolo di dazi e
-altri diritti e tributi applicabili alle merci descritte di seguito vincolate al regime di
-transito comune/comunitario presso l’ufficio di partenza di ........................................
+è o diventi debitore nei confronti di detti paesi, sia per il debito principale e
+addizionale che per spese e accessori, a esclusione delle pene pecuniarie, a titolo di
+dazi e altri diritti e tributi applicabili alle merci descritte di seguito vincolate al
+regime di transito comune/comunitario presso l’ufficio di partenza di ........................
 .......................................................................................................................................
 a destinazione dell’ufficio di ........................................................................................
-.......................................................................................................................................
-56
+Designazione delle merci: ............................................................................................
 
+56
 57
 58
+
 59
 
-60
-
-Il formularo basato sul modello di cui all’all. ed in vigore il 1° dic. 2012 può continuare
-ad essere utilizzato, con i necessari adattamenti geografici e di elezione di domicilio o di
-indirizzo del mandatario, fino al 1° mag. 2016.
 Cognome e nome o ragione sociale.
 Indirizzo completo.
 Cancellare l’indicazione della(e) parte(i) contraente(i) o dello(degli) Stato(i) (Andorra e
@@ -10304,27 +10310,27 @@ Cognome e nome o ragione sociale e indirizzo completo dell’obbligato principal
 
 Ordinamento generale delle dogane
 
-Designazione delle merci: .............................................................................................
 2. Il(la) sottoscritto(a) si impegna a effettuare, alla prima richiesta scritta delle
-autorità competenti dei Paesi di cui al paragrafo 1, il pagamento delle somme richieste e senza poterlo differire oltre il termine di trenta giorni dalla data della richiesta,
-a meno che il(la) sottoscritto(a) od ogni altra persona interessata non provi, prima
-della scadenza di tale termine, con soddisfazione delle autorità competenti, che
-l’operazione si è conclusa.
+autorità competenti dei paesi di cui al paragrafo 1, il pagamento delle somme
+richieste e senza poterlo differire oltre il termine di trenta giorni dalla data della
+richiesta, a meno che il(la) sottoscritto(a) o ogni altra persona interessata non provi,
+prima della scadenza di tale termine, con soddisfazione delle autorità competenti,
+che l’operazione si è conclusa.
 Le autorità competenti possono, a richiesta del(della) sottoscritto(a) e per ogni
 ragione ritenuta valida, prorogare oltre il termine di trenta giorni dalla data della
-richiesta di pagamento il termine entro il quale il(la) sottoscritto(a) è tenuto(a) a
+richiesta di pagamento il termine entro il quale il(la) sottoscritto(a) è tenuto(a) ad
 effettuare il pagamento delle somme richieste. Le spese risultanti dalla concessione
-di tale termine supplementare, e in particolare gli interessi, devono essere calcolati in
-modo che il loro importo sia equivalente a quello che sarebbe richiesto a tal fine sul
-mercato monetario e finanziario nazionale.
+di tale termine supplementare, ed in particolare gli interessi, devono essere calcolati
+in modo che il loro importo sia equivalente a quello che sarebbe richiesto a tal fine
+sul mercato monetario e finanziario nazionale.
 3. Il presente impegno è valido a decorrere dal giorno in cui esso è accettato
 dall’ufficio di garanzia. Il(la) sottoscritto(a) è responsabile del pagamento del debito
 sorto in occasione dell’operazione di transito comune/comunitario, coperta dal
 presente impegno, che abbia avuto inizio anteriormente alla data di efficacia della
 revoca o risoluzione dell’atto costitutivo della garanzia, anche in caso di richiesta di
 pagamento successiva.
-4. Ai fini del presente impegno il(la) sottoscritto(a) elegge il proprio domicilio61 in
-ciascuno degli altri Paesi di cui al paragrafo 1, presso:
+4. Ai fini del presente impegno il(la) sottoscritto(a) elegge il proprio domicilio60 in
+ciascuno degli altri paesi di cui al paragrafo 1, presso:
 Paese
 
 Cognome e nome, o ragione sociale, e indirizzo completo
@@ -10333,47 +10339,47 @@ Cognome e nome, o ragione sociale, e indirizzo completo
 
 ..................................................................................
 
-Il(la) sottoscritto(a) riconosce che qualsiasi comunicazione o notifica e, più generalmente, qualsiasi formalità o procedura relative al presente impegno, indirizzate o
-compiute per iscritto presso uno dei domicili eletti, saranno accettate e a lui(lei)
-debitamente comunicate.
+Il(la) sottoscritto(a) riconosce che qualsiasi comunicazione o notifica e, più
+generalmente, qualsiasi formalità o procedura relative al presente impegno,
+indirizzate o compiute per iscritto presso uno dei domicili eletti, saranno accettate e
+a lui(lei) debitamente comunicate.
 Il(la) sottoscritto(a) riconosce la competenza del giudice dei luoghi in cui ha eletto
 domicilio.
-Il(la) sottoscritto(a) s’impegna a mantenere le elezioni di domicilio o, se indotto(a) a
-modificare uno o più domicili eletti, a informare preventivamente l’ufficio di garanzia.
 
-61
+60
 
 168
 
 Ove la possibilità di eleggere domicilio non sia prevista dalla legislazione di uno di tali
-Paesi, il garante designa, in questo Paese, un mandatario autorizzato a ricevere ogni
-comunicazione a lui(lei) destinata e gli impegni previsti al paragrafo 4, secondo e quarto
-comma, devono essere stipulati di conseguenza. I giudici dei luoghi di domicilio del
-garante e dei mandatari hanno competenza per le liti riguardanti la presente garanzia.
+paesi, il garante designa, in questo paese, un mandatario autorizzato a ricevere ogni comunicazione a lui(lei) destinata e gli impegni previsti al paragrafo 4, secondo e quarto
+comma, devono essere stipulati di conseguenza. I giudici dei luoghi di domicilio del garante e dei mandatari hanno competenza riguardo alle liti riguardanti la presente garanzia.
 
 Regime comune di transito. Conv.
 
-Fatto a .................................................... ,
-
 0.631.242.04
+
+Il(la) sottoscritto(a) s’impegna a mantenere le elezioni di domicilio o, se indotto(a) a
+modificare uno o più domicili eletti, ad informare preventivamente l’ufficio di
+garanzia.
+Fatto a .................................................... ,
 
 addì .........................................................
 
-(firma)62 ........................................................................................................................
+(firma)61 ........................................................................................................................
 II. Accettazione dell’ufficio di garanzia
 Ufficio di garanzia di ....................................................................................................
 Impegno del garante accettato il ..................................... a copertura dell’operazione
-di transito comune/comunitario che ha dato luogo alla dichiarazione di transito n.
-rilasciata .........................................63
+di transito comune/comunitario che ha dato luogo alla dichiarazione di transito
+n ..................................................... rilasciata il .................................... 62
 .......................................................................................................................................
 (Timbro e firma)
 
+61
+
 62
 
-63
-
-Il firmatario deve fare precedere la propria firma dalla seguente menzione manoscritta:
-«Buono a titolo di garanzia per l’importo di ...................................», indicando l’importo
+Il firmatario deve far precedere la propria firma dalla seguente menzione manoscritta:
+«Buono a titolo di garanzia per l’importo di ……………………», indicando l’importo
 in lettere.
 Da completare a cura dell’ufficio di partenza»
 
@@ -10383,47 +10389,50 @@ Da completare a cura dell’ufficio di partenza»
 
 Ordinamento generale delle dogane
 
-Allegato C264
+Allegato C2
 
 Regime di transito comune/transito comunitario
 Atto costitutivo della garanzia
 Garanzia isolata a mezzo di certificati
 I. Impegno del garante
-1. Il(la) sottoscritto(a)65 ...............................................................................................
-residente a66 ...................................................................................................................
+1. Il(la) sottoscritto(a)63 ...............................................................................................
+residente a64 ...................................................................................................................
 si costituisce garante in solido, presso l’ufficio di garanzia di .....................................
 nei confronti dell’Unione europea (costituita dal Regno del Belgio, dalla Repubblica
-di Bulgaria, dalla Repubblica ceca, dal Regno di Danimarca, dalla Repubblica federale di Germania, dalla Repubblica di Estonia, dall’Irlanda, dalla Repubblica ellenica, dal Regno di Spagna, dalla Repubblica francese, dalla Repubblica di Croazia,
-dalla Repubblica italiana, dalla Repubblica di Cipro, dalla Repubblica di Lettonia,
-dalla Repubblica di Lituania, dal Granducato di Lussemburgo, dall’Ungheria, dalla
-Repubblica di Malta, dal Regno dei Paesi Bassi, dalla Repubblica d’Austria, dalla
-Repubblica di Polonia, dalla Repubblica portoghese, dalla Romania, dalla Repubblica di Slovenia, dalla Repubblica slovacca, dalla Repubblica di Finlandia, dal Regno
-di Svezia, dal Regno Unito di Gran Bretagna e Irlanda del Nord), nonché nei confronti della Repubblica d’Islanda, dell’ex Repubblica iugoslava di Macedonia, del
-Regno di Norvegia, della Confederazione elvetica, della Repubblica di Turchia, del
-Principato di Andorra e della Repubblica di San Marino67, per tutte le somme di cui
-un obbligato principale è o diventi debitore nei confronti di detti Paesi, sia per il
-debito principale e addizionale, sia per spese e accessori, a esclusione delle pene
-pecuniarie, a titolo di dazi e altri diritti e tributi applicabili alle merci vincolate al
-regime di transito comune/comunitario, per i quali il(la) sottoscritto(a) ha accettato
-di impegnare la propria responsabilità mediante il rilascio di certificati di garanzia
-isolata a concorrenza di un importo massimo di 7000 EUR per certificato.
-2. Il(la) sottoscritto(a) si impegna a effettuare, alla prima richiesta scritta delle
-autorità competenti dei Paesi di cui al paragrafo 1, il pagamento delle somme richieste, fino a concorrenza di 7000 EUR per certificato di garanzia isolata e senza poterlo differire oltre il termine di trenta giorni dalla data della richiesta, a meno che il(la)
-sottoscritto(a) od ogni altra persona interessata non provi, prima della scadenza di
-tale termine, con soddisfazione delle autorità competenti, che l’operazione si è
+di Bulgaria, dalla Repubblica ceca, dal Regno di Danimarca, dalla Repubblica
+federale di Germania, dalla Repubblica di Estonia, dall’Irlanda, dalla Repubblica
+ellenica, dal Regno di Spagna, dalla Repubblica francese, dalla Repubblica di
+Croazia, dalla Repubblica italiana, dalla Repubblica di Cipro, dalla Repubblica di
+Lettonia, dalla Repubblica di Lituania, dal Granducato di Lussemburgo,
+dall’Ungheria, dalla Repubblica di Malta, dal Regno dei Paesi Bassi, dalla
+Repubblica d’Austria, dalla Repubblica di Polonia, dalla Repubblica portoghese,
+dalla Romania, dalla Repubblica di Slovenia, dalla Repubblica slovacca, dalla
+Repubblica di Finlandia, dal Regno di Svezia, dal Regno Unito di Gran Bretagna e
+Irlanda del Nord), nonché nei confronti della Repubblica d’Islanda, dell’ex
+Repubblica iugoslava di Macedonia, del Regno di Norvegia, della Repubblica di
+Serbia, della Confederazione elvetica, della Repubblica di Turchia, del Principato di
+Andorra e della Repubblica di San Marino65, per tutte le somme di cui un obbligato
+principale è o diventi debitore nei confronti di detti paesi, sia per il debito principale
+e addizionale che per spese e accessori, a esclusione delle pene pecuniarie, a titolo di
+dazi e altri diritti e tributi applicabili alle merci vincolate al regime di transito
+comune/comunitario, per i quali il(la) sottoscritto(a) ha accettato di impegnare la
+propria responsabilità mediante il rilascio di certificati di garanzia isolata a
+concorrenza di un importo massimo di 7 000 EUR per certificato.
+2. Il(la) sottoscritto(a) si impegna ad effettuare, alla prima richiesta scritta delle
+autorità competenti dei paesi di cui al paragrafo 1, il pagamento delle somme
+richieste, fino a concorrenza di 7 000 EUR per certificato di garanzia isolata e senza
+poterlo differire oltre il termine di trenta giorni dalla data della richiesta, a meno che
+il(la) sottoscritto(a) o ogni altra persona interessata non provi, prima della scadenza
+di tale termine, con soddisfazione delle autorità competenti, che l’operazione si è
 conclusa.
-
+Le autorità competenti possono, a richiesta del(della) sottoscritto(a) e per ogni
+ragione ritenuta valida, prorogare oltre il termine di trenta giorni dalla data della
+63
 64
-
 65
-66
-67
 
 170
 
-Il formularo basato sul modello di cui all’all. ed in vigore il 1° dic. 2012 può continuare
-ad essere utilizzato, con i necessari adattamenti geografici e di elezione di domicilio o di
-indirizzo del mandatario, fino al 1° mag. 2016.
 Cognome e nome o ragione sociale.
 Indirizzo completo.
 Unicamente per le operazioni di transito comunitario.
@@ -10432,20 +10441,19 @@ Unicamente per le operazioni di transito comunitario.
 
 Regime comune di transito. Conv.
 
-Le autorità competenti possono, a richiesta del(della) sottoscritto(a) e per ogni
-ragione ritenuta valida, prorogare oltre il termine di trenta giorni dalla data della
-richiesta di pagamento il termine entro il quale il(la) sottoscritto(a) è tenuto(a) a
+richiesta di pagamento il termine entro il quale il(la) sottoscritto(a) è tenuto(a) ad
 effettuare il pagamento delle somme richieste. Le spese risultanti dalla concessione
-di tale termine supplementare, e in particolare gli interessi, devono essere calcolati in
-modo che il loro importo sia equivalente a quello che sarebbe richiesto a tal fine sul
-mercato monetario e finanziario nazionale.
+di tale termine supplementare, ed in particolare gli interessi, devono essere calcolati
+in modo che il loro importo sia equivalente a quello che sarebbe richiesto a tal fine
+sul mercato monetario e finanziario nazionale.
 3. Il presente impegno è valido a decorrere dal giorno in cui esso è accettato
 dall’ufficio di garanzia. Il(la) sottoscritto(a) è responsabile del pagamento del debito
 sorto in occasione di operazioni di transito comune/comunitario, coperta dal presente
 impegno, che abbia avuto inizio anteriormente alla data di efficacia della revoca o
-risoluzione dell’atto costitutivo della garanzia, anche in caso di richiesta di pagamento successiva.
-4. Ai fini del presente impegno il(la) sottoscritto(a) elegge il proprio domicilio68 in
-ciascuno degli altri Paesi di cui al paragrafo 1, presso:
+risoluzione dell’atto costitutivo della garanzia, anche in caso di richiesta di
+pagamento successiva.
+4. Ai fini del presente impegno il(la) sottoscritto(a) elegge il proprio domicilio66 in
+ciascuno degli altri paesi di cui al paragrafo 1, presso:
 Paese
 
 Cognome e nome, o ragione sociale, e indirizzo completo
@@ -10454,29 +10462,31 @@ Cognome e nome, o ragione sociale, e indirizzo completo
 
 ..................................................................................
 
-Il(la) sottoscritto(a) riconosce che qualsiasi comunicazione o notifica e, più generalmente, qualsiasi formalità o procedura relative al presente impegno, indirizzate o
-compiute per iscritto presso uno dei domicili eletti, saranno accettate e a lui(lei)
-debitamente comunicate.
+Il(la) sottoscritto(a) riconosce che qualsiasi comunicazione o notifica e, più
+generalmente, qualsiasi formalità o procedura relative al presente impegno,
+indirizzate o compiute per iscritto presso uno dei domicili eletti, saranno accettate e
+a lui(lei) debitamente comunicate.
 Il(la) sottoscritto(a) riconosce la competenza del giudice dei luoghi in cui ha eletto
 domicilio.
 Il(la) sottoscritto(a) s’impegna a mantenere le elezioni di domicilio o, se indotto(a) a
-modificare uno o più domicili eletti, a informare preventivamente l’ufficio di garanzia.
+modificare uno o più domicili eletti, ad informare preventivamente l’ufficio di
+garanzia.
 Fatto a .................................................... ,
 
 il .............................................................
 
-(firma)69 .........................................................................................................................
+(firma)67 .........................................................................................................................
 
-68
+66
 
-69
+67
 
 Ove la possibilità di eleggere domicilio non sia prevista dalla legislazione di uno di tali
-Paesi, il garante designa, in questo Paese, un mandatario autorizzato a ricevere ogni
+paesi, il garante designa, in questo paese, un mandatario autorizzato a ricevere ogni
 comunicazione a lui(lei) destinata e gli impegni previsti al paragrafo 4, secondo e quarto
 comma, devono essere stipulati di conseguenza. I giudici dei luoghi di domicilio del
 garante e dei mandatari hanno competenza per le liti riguardanti la presente garanzia.
-Il firmatario deve fare precedere la propria firma dalla seguente menzione manoscritta:
+Il firmatario deve far precedere la propria firma dalla seguente menzione manoscritta:
 «Buono a titolo di garanzia».
 
 171
@@ -10498,7 +10508,7 @@ Impegno del garante accettato il ...............................................
 
 Regime comune di transito. Conv.
 
-Allegato C370
+Allegato C3
 (recto)
 TC 32 - CERTIFICATO DI GARANZIA ISOLATA
 
@@ -10526,11 +10536,7 @@ e nei confronti della quale l'obbligato principale è ……………………�
 
 (1) Firma facoltativa
 
-70
-
-Il formularo basato sul modello di cui all’all. ed in vigore il 1° dic. 2012 può continuare
-ad essere utilizzato, con i necessari adattamenti geografici e di elezione di domicilio o di
-indirizzo del mandatario, fino al 1° mag. 2016.
+(verso)
 
 173
 
@@ -10538,7 +10544,6 @@ indirizzo del mandatario, fino al 1° mag. 2016.
 
 Ordinamento generale delle dogane
 
-(verso)
 Spazio riservato all'ufficio di partenza
 Operazione di transito scortata dalla dichiarazione T1, T2, T2F (1)
 registrata il …………………………… con il numero ……………………….
@@ -10557,46 +10562,47 @@ Firma
 Regime comune di transito. Conv.
 
 0.631.242.04
-Allegato C 471
+Allegato C 4
 
 Regime di transito comune/transito comunitario
 Atto costitutivo della garanzia
 Garanzia globale
 I. Impegno del garante
-1. Il(la) sottoscritto(a)72 ...............................................................................................
-residente a73 ..................................................................................................................
+1. Il(la) sottoscritto(a)68 ...............................................................................................
+residente a69 ..................................................................................................................
 si costituisce garante in solido, presso l’ufficio di garanzia di .....................................
 a concorrenza di un importo massimo di ......................................................................
-che rappresenta il 100 %/50 %/30 %74 dell’importo di riferimento nei confronti
+che rappresenta il 100/50/30%70 dell’importo di riferimento nei confronti
 dell’Unione europea (costituita dal Regno del Belgio, dalla Repubblica di Bulgaria,
-dalla Repubblica ceca, dal Regno di Danimarca, dalla Repubblica federale di Germania, dalla Repubblica di Estonia, dall’Irlanda, dalla Repubblica ellenica, dal
+dalla Repubblica ceca, dal Regno di Danimarca, dalla Repubblica federale di
+Germania, dalla Repubblica di Estonia, dall’Irlanda, dalla Repubblica ellenica, dal
 Regno di Spagna, dalla Repubblica francese, dalla Repubblica di Croazia, dalla
 Repubblica italiana, dalla Repubblica di Cipro, dalla Repubblica di Lettonia, dalla
 Repubblica di Lituania, dal Granducato di Lussemburgo, dall’Ungheria, dalla
 Repubblica di Malta, dal Regno dei Paesi Bassi, dalla Repubblica d’Austria, dalla
-Repubblica di Polonia, dalla Repubblica portoghese, dalla Romania, dalla Repubblica di Slovenia, dalla Repubblica slovacca, dalla Repubblica di Finlandia, dal
-Regno di Svezia, dal Regno Unito di Gran Bretagna e Irlanda del Nord), nonché nei
-confronti della Repubblica d’Islanda, dell’ex Repubblica iugoslava di Macedonia,
-del Regno di Norvegia, della Confederazione elvetica, della Repubblica di Turchia,
-del Principato di Andorra e della Repubblica di San Marino75, per tutte le somme di
-cui l’obbligato principale76 ............................................................................................
-è o diventi debitore nei confronti di detti Paesi sia per il debito principale e addizionale, sia per spese e accessori, a esclusione delle pene pecuniarie, a titolo di dazi e
-altri diritti e tributi applicabili alle merci vincolate al regime di transito comune/comunitario.
-2. Il(la) sottoscritto(a) si impegna a effettuare, alla prima richiesta scritta delle
-autorità competenti dei Paesi di cui al paragrafo 1, il pagamento delle somme richieste, fino a concorrenza dell’importo massimo citato e senza poterlo differire oltre il
-termine di trenta giorni dalla data della richiesta, a meno che il(la) sottoscritto(a) od
+Repubblica di Polonia, dalla Repubblica portoghese, dalla Romania, dalla
+Repubblica di Slovenia, dalla Repubblica slovacca, dalla Repubblica di Finlandia,
+dal Regno di Svezia, dal Regno Unito di Gran Bretagna e Irlanda del Nord), nonché
+nei confronti della Repubblica d’Islanda, dell’ex Repubblica iugoslava di
+Macedonia, del Regno di Norvegia, della Repubblica di Serbia, della
+Confederazione elvetica, della Repubblica di Turchia, del Principato di Andorra e
+della Repubblica di San Marino71, per tutte le somme di cui l’obbligato principale72
+.......................................................................................................................................
+è o diventi debitore nei confronti di detti paesi sia per il debito principale e
+addizionale che per spese ed accessori, ad esclusione delle pene pecuniarie, a titolo
+di dazi e altri diritti e tributi applicabili alle merci vincolate al regime di transito
+comune/comunitario.
+2. Il(la) sottoscritto(a) si impegna ad effettuare, alla prima richiesta scritta delle
+autorità competenti dei paesi di cui al paragrafo 1, il pagamento delle somme
+richieste, fino a concorrenza dell’importo massimo citato e senza poterlo differire
+oltre il termine di trenta giorni dalla data della richiesta, a meno che il(la)
+68
+69
+70
 71
 
 72
-73
-74
-75
 
-76
-
-Il formularo basato sul modello di cui all’all. ed in vigore il 1° dic. 2012 può continuare
-ad essere utilizzato, con i necessari adattamenti geografici e di elezione di domicilio o di
-indirizzo del mandatario, fino al 1° mag. 2016.
 Cognome e nome o ragione sociale.
 Indirizzo completo.
 Cancellare le menzioni inutili.
@@ -10611,15 +10617,15 @@ Cognome e nome o ragione sociale e indirizzo completo dell’obbligato principal
 
 Ordinamento generale delle dogane
 
-ogni altra persona interessata non provi, prima della scadenza di tale termine, con
-soddisfazione delle autorità competenti, che l’operazione si è conclusa.
+sottoscritto(a) o ogni altra persona interessata non provi, prima della scadenza di tale
+termine, con soddisfazione delle autorità competenti, che l’operazione si è conclusa.
 Le autorità competenti possono, a richiesta del(della) sottoscritto(a) e per ogni
 ragione ritenuta valida, prorogare oltre il termine di trenta giorni dalla data della
-richiesta di pagamento il termine entro il quale il(la) sottoscritto(a) è tenuto(a) a
+richiesta di pagamento il termine entro il quale il(la) sottoscritto(a) è tenuto(a) ad
 effettuare il pagamento delle somme richieste. Le spese risultanti dalla concessione
-di tale termine supplementare, e in particolare gli interessi, devono essere calcolati in
-modo che il loro importo sia equivalente a quello che sarebbe richiesto a tal fine sul
-mercato monetario e finanziario nazionale.
+di tale termine supplementare, ed in particolare gli interessi, devono essere calcolati
+in modo che il loro importo sia equivalente a quello che sarebbe richiesto a tal fine
+sul mercato monetario e finanziario nazionale.
 Tale importo può essere diminuito delle somme già pagate in virtù del presente
 impegno soltanto quando il(la) sottoscritto(a) è invitato(a) a pagare un debito sorto
 in occasione di un’operazione di transito comune/comunitario che ha avuto inizio
@@ -10629,9 +10635,10 @@ oppure nei trenta giorni successivi a tale data.
 dall’ufficio di garanzia. Il(la) sottoscritto(a) è responsabile del pagamento del debito
 sorto in occasione di operazioni di transito comune/comunitario, coperta dal presente
 impegno, che abbia avuto inizio anteriormente alla data di efficacia della revoca o
-risoluzione dell’atto costitutivo della garanzia, anche in caso di richiesta di pagamento successiva.
-4. Ai fini del presente impegno il(la) sottoscritto(a) elegge il proprio domicilio77 in
-ciascuno degli altri Paesi di cui al paragrafo 1, presso:
+risoluzione dell’atto costitutivo della garanzia, anche in caso di richiesta di
+pagamento successiva.
+4. Ai fini del presente impegno il(la) sottoscritto(a) elegge il proprio domicilio73 in
+ciascuno degli altri paesi di cui al paragrafo 1, presso:
 Paese
 
 Cognome e nome, o ragione sociale, e indirizzo completo
@@ -10640,42 +10647,42 @@ Cognome e nome, o ragione sociale, e indirizzo completo
 
 ..................................................................................
 
-Il(la) sottoscritto(a) riconosce che qualsiasi comunicazione o notifica e, più generalmente, qualsiasi formalità o procedura relative al presente impegno, indirizzate o
-compiute per iscritto presso uno dei domicili eletti, saranno accettate e a lui(lei)
-debitamente comunicate.
+Il(la) sottoscritto(a) riconosce che qualsiasi comunicazione o notifica e, più
+generalmente, qualsiasi formalità o procedura relative al presente impegno,
+indirizzate o compiute per iscritto presso uno dei domicili eletti, saranno accettate e
+a lui(lei) debitamente comunicate.
 Il(la) sottoscritto(a) riconosce la competenza del giudice dei luoghi in cui ha eletto
 domicilio.
 
-77
+73
 
 176
 
 Ove la possibilità di eleggere domicilio non sia prevista dalla legislazione di uno di tali
-Paesi, il garante designa, in questo Paese, un mandatario autorizzato a ricevere ogni
-comunicazione a lui(lei) destinata e gli impegni previsti al paragrafo 4, secondo e quarto
-comma, devono essere stipulati di conseguenza. I giudici dei luoghi di domicilio del
-garante e dei mandatari hanno competenza per le liti riguardanti la presente garanzia.
+paesi, il garante designa, in questo paese, un mandatario autorizzato a ricevere ogni comunicazione a lui(lei) destinata e gli impegni previsti al paragrafo 4, secondo e quarto
+comma, devono essere stipulati di conseguenza. I giudici dei luoghi di domicilio del garante e dei mandatari hanno competenza per le liti riguardanti la presente garanzia.
 
 Regime comune di transito. Conv.
 
 0.631.242.04
 
 Il(la) sottoscritto(a) s’impegna a mantenere le elezioni di domicilio o, se indotto(a) a
-modificare uno o più domicili eletti, a informare preventivamente l’ufficio di garanzia.
+modificare uno o più domicili eletti, ad informare preventivamente l’ufficio di
+garanzia.
 Fatto a .................................................... ,
 
 il .............................................................
 
-(firma)78 .........................................................................................................................
+(firma)74 .........................................................................................................................
 II. Accettazione dell’ufficio di garanzia
 Ufficio di garanzia di .....................................................................................................
 Impegno del garante accettato il ...................................................................................
 .......................................................................................................................................
 (Timbro e firma)
 
-78
+74
 
-Il firmatario deve fare precedere la propria firma dalla seguente menzione manoscritta:
+Il firmatario deve far precedere la propria firma dalla seguente menzione manoscritta:
 «Buono a titolo di garanzia per l’importo di …», indicando l’importo in lettere.
 
 177
@@ -10684,7 +10691,7 @@ Il firmatario deve fare precedere la propria firma dalla seguente menzione manos
 
 Ordinamento generale delle dogane
 
-Allegato C579
+Allegato C5
 
 TC31 – Certificato di garanzia globale
 (recto)
@@ -10717,23 +10724,23 @@ in lettere:
 operazioni di transito comunitario/comune che comportano l'attraversamento dei territori doganali in appresso elencati
 il cui nome non è barrato:
 COMUNITÀ
-EUROPEA,
 ISLANDA,
 REPUBBLICA
 IUGOSLAVA
 DI MACEDONIA,
-NORVEGIA,(*),
+NORVEGIA,
 SVIZZERA,
-TURCHIA,
-COMUNITÀ
+COMUNITÀEUROPEA,
 EUROPEA,
-CROAZIAEX, ISLANDA,
+CROAZIAEX
+, ISLANDA,
 NORVEGIA,
 SVIZZERA,
 TURCHIA, ANDORRA
+(*),SERBIA,
 SAN MARINO
 (*)
-ANDORRA (*), SAN MARINO (*)
+TURCHIA, ANDORRA (*), SAN MARINO (*)
 
 8. Menzioni particolari
 8. Mentions particulières
@@ -10759,18 +10766,13 @@ A ………………………., il ………………………
 10. Persone abilitate a firmare le dichiarazioni di transito comunitario/comune per
 l’obbligato principale
 
-79
-
 178
-
-Il formularo basato sul modello di cui all’all. ed in vigore il 1° dic. 2012 può continuare
-ad essere utilizzato, con i necessari adattamenti geografici e di elezione di domicilio o di
-indirizzo del mandatario, fino al 1° mag. 2016.
 
 0.631.242.04
 
 Regime comune di transito. Conv.
 
+(verso)
 11. Cognome, nome e facsimile
 della firma della persona
 abilitata
@@ -10785,7 +10787,6 @@ p
 della firma della persona
 abilitata
 
-(verso)
 (
 
 )
@@ -10802,7 +10803,7 @@ nome e qualifica di chi firma.
 
 Ordinamento generale delle dogane
 
-Allegato C680
+Allegato C6
 
 TC33 – Certificato di esonero dalla garanzia
 (recto)
@@ -10832,11 +10833,11 @@ Codice valuta:
 di transito comunitario/comune da lui effettuate che comportano l'attraversamento dei territori doganali in appresso elencati il
 cui nome non è barrato:
 COMUNITÀ
-ISLANDA, EX REPUBBLICA IUGOSLAVA DI MACEDONIA, NORVEGIA, SVIZZERA, TURCHIA,
+ISLANDA, EX REPUBBLICA IUGOSLAVA DI MACEDONIA, NORVEGIA, SERBIA, SVIZZERA,
 COMUNITÀ EUROPEA,
 EUROPEA, CROAZIA,
 ISLANDA, NORVEGIA, SVIZZERA, TURCHIA, ANDORRA (*), SAN MARINO (*)
-ANDORRA (*), SAN MARINO (*)
+TURCHIA, ANDORRA (*), SAN MARINO (*)
 
 7. Menzioni particolari
 
@@ -10861,13 +10862,7 @@ A ……………………….., il …………………….
 9. Persone abilitate a firmare le dichiarazioni di transito comunitario/comune per
 l’obbligato principale
 
-80
-
 180
-
-Il formularo basato sul modello di cui all’all. ed in vigore il 1° dic. 2012 può continuare
-ad essere utilizzato, con i necessari adattamenti geografici e di elezione di domicilio o di
-indirizzo del mandatario, fino al 1° mag. 2016.
 
 0.631.242.04
 
@@ -10959,18 +10954,18 @@ caselle che non intende utilizzare.
 L’obbligato principale può annullare in qualsiasi momento l’iscrizione del
 nome di una persona autorizzata, fatta sul verso del certificato.
 
-182
-
-Regime comune di transito. Conv.
-
-0.631.242.04
-
 2.3
 
 La persona che figura sul verso di un certificato presentato a un ufficio di
 partenza è il rappresentante autorizzato dell’obbligato principale.
 
+182
+
+Regime comune di transito. Conv.
+
 3.
+
+0.631.242.04
 
 Utilizzo del certificato in caso di deroga al divieto di ricorso
 alla garanzia globale
@@ -10982,7 +10977,7 @@ Le modalità e diciture figurano nell’allegato IV, punto 4, dell’appendice I
 
 Ordinamento generale delle dogane
 
-Appendice IV81
+Appendice IV75
 
 Assistenza mutuale per la riscossione dei crediti
 Scopo
@@ -11020,7 +11015,7 @@ Comunicazioni e uso delle informazioni
 Art. 4
 (1) L’autorità adita fornisce all’autorità richiedente, su sua richiesta, tutte le informazioni utili per il recupero di un credito.
 
-81
+75
 
 184
 
@@ -11496,7 +11491,7 @@ sede l’autorità adita.
 Regime comune di transito. Conv.
 
 Allegato II dell’appendice IV
-(Articolo 4 dell’appendice IV)
+(art. 4 dell’appendice IV)
 Convenzione del 20 maggio 1987
 relativa a un regime comune di transito
 (Designazione dell’autorità richiedente,
@@ -11510,8 +11505,7 @@ A
 (Riservato all’autorità cui è indirizzata la
 domanda)
 
-(Designazione dell’autorità cui è indirizzata la
-domanda, n. postale, luogo, ecc.)
+(Designazione dell’autorità cui è indirizzata la domanda, n. postale, luogo, ecc.)
 
 Domanda di informazioni
 , in qualità di agente debitamente autorizzato dall’autorità
@@ -11564,7 +11558,7 @@ Cancellare la menzione inutile
 Ordinamento generale delle dogane
 
 Allegato III dell’appendice IV
-(Articolo 5 dell’appendice IV)
+(art. 5 dell’appendice IV)
 Convenzione del 20 maggio 1987
 relativa a un regime comune di transito
 (recto)
@@ -11580,8 +11574,7 @@ A
 (Riservato all’autorità cui è indirizzata la
 domanda)
 
-(Designazione dell’autorità cui è indirizzata la
-domanda, n. postale, luogo, ecc.)
+(Designazione dell’autorità cui è indirizzata la domanda, n. postale, luogo, ecc.)
 
 Domanda di notifica
 , in qualità di agente debitamente autorizzato dall’autorità
@@ -11623,7 +11616,8 @@ Altre informazioni
 – Importo del
 credito o dei
 crediti (ivi
-compresi eventuali interessi e spese)
+compresi eventuali interessi e
+spese)
 – Natura esatta
 del credito o dei
 crediti
@@ -11646,22 +11640,22 @@ Regime comune di transito. Conv.
 Allegato III dell’Appendice IV
 (verso)
 Attestato di notifica
-Il sottoscritto funzionario attesta che l’atto/la decisione82 allegato(a) alla domanda che figura a
+Il sottoscritto funzionario attesta che l’atto/la decisione76 allegato(a) alla domanda che figura a
 tergo
 – è stato(a) notificato(a) al destinatario previsto nella domanda in data
 .
-La notifica è stata effettuata secondo le seguenti modalità83:
+La notifica è stata effettuata secondo le seguenti modalità77:
 – non è stato(a) notificato(a) al destinatario di cui alla detta domanda per i seguenti
-motivi84:
+motivi78:
 
 (Data)
 (Firma)
 
 (Timbro ufficiale)
 
-82
-83
-84
+76
+77
+78
 
 Cancellare la menzione inutile.
 Indicare con precisione se la notifica è stata fatta personalmente al destinatario o secondo
@@ -11675,7 +11669,7 @@ Cancellare la menzione inutile.
 Ordinamento generale delle dogane
 
 Allegato IV dell’appendice IV
-(Articolo dal 6 al 13 dell’appendice IV)
+(art. 6 –13 dell’appendice IV)
 Convenzione del 20 maggio 1987
 relativa a un regime comune di transito
 (Designazione dell’autorità richiedente,
@@ -11689,8 +11683,7 @@ A
 (Riservato all’autorità cui è indirizzata la
 domanda)
 
-(Designazione dell’autorità cui è indirizzata la
-domanda, n. postale, luogo, ecc.)
+(Designazione dell’autorità cui è indirizzata la domanda, n. postale, luogo, ecc.)
 
 Domanda di ricupero/adozione di prevvedimenti cautelari1
 , in qualità di agente debitamente autorizzato dall’autorità
@@ -11736,8 +11729,8 @@ Altre informazioni utili
 Importo degli interessi maturati fino al
 giorno della firma della presente3
 
-Termine
-di prescrizione
+Termine di
+prescrizione
 
 – debitore principale
 – co-debitore
@@ -11783,3 +11776,76 @@ In caso di titolo esecutivo globale, indicare l’importo dei crediti di natura 
 
 (Timbro
 ufficiale)
+
+0.631.242.04
+
+Regime comune di transito. Conv.
+
+Campo d’applicazione il 1° febbraio 201679
+Stati partecipanti
+
+Ratifica
+Adesione (A)
+
+Islanda a
+Macedonia
+Norvegia a
+Serbia
+Svizzera a,
+Turchia
+Unione europea b
+
+28 ottobre
+28 maggio
+31 luglio
+9 dicembre
+28 ottobre
+1° dicembre
+15 giugno
+
+Entrata in vigore
+
+1987
+2015 A
+1987
+2015 A
+1987
+2012 A
+1987
+
+1° gennaio
+1° luglio
+1° gennaio
+1° febbraio
+1° gennaio
+1° dicembre
+1° gennaio
+
+1988
+2015
+1988
+2016
+1988
+2012
+1988
+
+a
+b
+
+Stato partecipante dell’AELS.
+Membri dell’Unione europea: Austria, Belgio, Bulgaria, Cipro, Croazia, Danimarca,
+Estonia, Finlandia, Francia, Germania, Grecia, Irlanda, Italia, Lettonia, Lituania, Lussemburgo, Malta, Paesi Bassi, Polonia, Portogallo, Regno Unito, Repubblica ceca, Romania,
+Slovacchia, Slovenia, Spagna, Svezia, Ungheria.
+
+79
+
+RU 2016 549. Una versione aggiornata del campo d’applicazione è pubblicata sul sito
+Internet del DFAE (www.dfae.admin.ch/trattati).
+
+201
+
+0.631.242.04
+
+202
+
+Ordinamento generale delle dogane
