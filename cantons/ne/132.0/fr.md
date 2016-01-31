@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "132.0"
 title: "Loi concernant l'harmonisation des registres officiels de personnes et le contrôle des habitants"
 lang: "fr"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/53993/fr"
+version: "2016-02-01"
+source: "https://www.lexfind.ch/tolv/191205/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10153"
 format: "pdf"
 ---
@@ -19,8 +19,7 @@ concernant l'harmonisation des registres officiels de
 personnes et le contrôle des habitants (LHRCH)
 
 Etat au
-er
-1 janvier 2013
+1er février 2016
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu les articles 11, alinéa 3, 15, 33 et 55 de la Constitution de la République et
@@ -45,9 +44,9 @@ b) de fixer les règles nécessaires à la tenue du registre des habitants, c’
 commune du canton, conformément à la législation fédérale, et de fournir
 aux administrations publiques les renseignements dont elles ont besoin sur
 ces personnes.
-1
-
 La loi s’applique aux ressortissants suisses et étrangers.
+
+1
 
 Champ
 d’application
@@ -60,28 +59,20 @@ Art. 3 1Une personne a son domicile dans la commune où elle réside de
 façon reconnaissable pour les tiers, avec l’intention d’y vivre durablement et
 d’y avoir le centre de ses intérêts personnels.
 
-2
-
 Les dispositions spéciales concernant le séjour et l’établissement des
 ressortissants étrangers demeurent réservées.
-
 2
 
 Une personne ne peut avoir qu’un domicile, par conséquent qu’une commune
 d’établissement.
-o
+2
 
-FO 2009 N 45
-1)
-RSN 101
-2)
-RS 431.02
-3)
-RS 431.021
-4)
-RS 831.10
-5)
-RS 831.101
+FO 2009 No 45
+1) RSN 101
+2) RS 431.02
+3) RS 431.021
+4) RS 831.10
+5) RS 831.101
 
 1
 
@@ -211,9 +202,7 @@ prévue à cet effet;
 6)
 7)
 
-er
-
-Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
+Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 er janvier 2011
 RSN 152.130
 
 3
@@ -391,11 +380,11 @@ a) de l’Etat
 Art. 27 1Les données contenues dans les registres communaux sont mises
 systématiquement à disposition de l’administration cantonale, aux fins de
 gestion administrative et dans un but statistique.
-2
-
 Le Conseil d’Etat fixe, par règlement, la procédure de consultation, la
 transmission et l’utilisation réciproques des données entre l’Etat et les
 communes.
+2
+
 b) des registres
 des habitants
 
@@ -408,11 +397,11 @@ c) de tiers
 
 Art. 29 1La communication à des tiers de données relatives à une personne
 déterminée est régie par la législation cantonale sur la protection des données.
-2
-
 Les renseignements sont fournis d’après les registres, sans garantie, et leur
 inexactitude éventuelle n’entraîne aucune responsabilité de la part de l’Etat ou
 des communes.
+2
+
 d) à des fins
 Art. 30 1Les communications de données à titre gratuit et à des fins
 statistiques,
@@ -591,9 +580,7 @@ Art. 41
 
 La déclaration est faite au service communal.
 
-er
-
-Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
+Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 er janvier 2011
 
 132.0
 2
@@ -608,9 +595,9 @@ Art. 429) 1Aussi longtemps que celles-ci font ménage commun avec lui, la
 déclaration du conjoint ou du partenaire enregistré vaut pour l’autre conjoint ou
 partenaire, celle du titulaire de l’autorité parentale ou du droit de garde pour les
 enfants mineurs, ou pour toutes autres personnes aussi longtemps que cellesci font ménage commun avec lui.
-2
-
 La déclaration d’arrivée incombe:
+
+2
 
 a) au représentant légal, pour les mineurs vivant hors du ménage de leurs
 parents et les personnes sous curatelle de portée générale ou, s’ils
@@ -645,12 +632,12 @@ Le ressortissant étranger doit produire un document d'état civil à jour et un
 pièce de légitimation reconnue selon le droit fédéral; s’il est déjà titulaire d’une
 autorisation temporaire, de séjour, d’établissement ou autre, il la présentera
 également.
-4
-
 Au besoin, la présentation du certificat de famille, d’un acte de famille ou
 d’une attestation d’inscription au registre des partenariats peut être requise,
 notamment lorsque la déclaration est faite par un représentant, conformément
 à l’article 42, alinéa 1.
+4
+
 5
 
 Le service communal conserve les documents qui y sont déposés et qu'il doit
@@ -661,9 +648,7 @@ Art. 45 Sur la base des données fournies par la personne à enregistrer et, si
 son précédent domicile était en Suisse, après avoir vérifié que celles-ci
 9)
 
-er
-
-Teneur selon L du 6 novembre 2012 (RSN 213.32; FO 2012 N°46) avec effet au 1 janvier
+Teneur selon L du 6 novembre 2012 (RSN 213.32; FO 2012 N°46) avec effet au 1er janvier
 2013
 
 9
@@ -709,14 +694,14 @@ potable pour les prestations qu'ils fournissent ont l’obligation de lui
 communiquer, gratuitement et immédiatement, tous les renseignements
 nécessaires relatifs aux personnes tenues de s’annoncer (art. 41 et 52), si ces
 dernières ne s’acquittent pas de leurs obligations.
-2
-
 La même obligation incombe aux établissements publics au bénéfice d’une
 autorisation permettant de loger des hôtes; le contrôle de ces derniers,
 conformément à la législation en la matière, est réservé.
-3
+2
 
 La Poste a la même obligation concernant l’adresse postale.
+
+3
 
 Changement de
 données
@@ -726,10 +711,10 @@ service communal, conformément à l’article 41 appliqué par analogie, dans l
 quatorze jours dès l’événement, tout changement de données les concernant
 et contenues dans le registre (art. 43 et 53), tel que changement d’identité,
 d’état civil, d’adresse, de logement dans le même immeuble, etc.
-2
-
 Un nouvel acte d’origine doit être produit en cas de changement d’identité ou
 d’état civil.
+2
+
 3
 
 Les personnes qui deviennent majeures sont informées par le service
@@ -795,6 +780,81 @@ informations la concernant, susceptibles de figurer dans le registre.
 La mise à jour du registre peut également se faire sur la base de données
 provenant d’autres registres administratifs ou d’autres enquêtes officielles.
 
+CHAPITRE 3A
+Base de données des personnes (BDP) cantonale10)
+Principe
+
+Art. 55a11) 1Une base de données des personnes physiques est instaurée
+afin de mettre à disposition les données utilisées par l'administration cantonale,
+les communes et d'autres entités, désignées par le Conseil d'Etat, exerçant
+des tâches d'intérêt public (ci-après: les entités).
+2
+
+Elle est composée des données contenues dans les registres communaux
+des habitants ainsi que de données de personnes non domiciliées dans le
+canton mais qui entretiennent un lien administratif avec lui.
+
+10)
+11)
+
+Introduit par L du 3 novembre 2015 (FO 2015 N° 46) avec effet au 1 er février 2016
+Introduit par L du 3 novembre 2015 (FO 2015 N° 46) avec effet au 1 er février 2016
+
+11
+
+132.0
+Maître de fichier
+
+Art. 55b12) Le service chargé du contrôle des habitants a qualité de maître du
+fichier au sens de la législation sur la protection des données et la
+transparence.
+
+Tenue de la base
+de données
+
+Art. 55c13) 1Le service désigné par le Conseil d'Etat est chargé d'exploiter la
+base de données.
+2
+
+Il est compétent pour modifier et tenir à jour les données de la base.
+
+3
+
+Il doit également s'assurer que les données sont protégées contre un emploi
+abusif en prenant des mesures organisationnelles et techniques appropriées.
+4
+
+Il veille à l'intégrité, à la disponibilité et à la confidentialité des données.
+
+5
+
+Le Conseil d'Etat définit la durée et les modalités de conservation des
+données.
+Numéro AVS
+
+Art. 55d14) Les services de l'administration cantonale, les communes et les
+entités qui ont un accès à la BDP peuvent avoir connaissance du numéro AVS
+et l'utiliser systématiquement pour l'accomplissement de leurs tâches légales,
+pour autant qu'une base légale les y autorise.
+
+Accès défini par le
+Conseil d'Etat
+
+Art. 55e15) 1Le Conseil d'Etat fixe la mesure dans laquelle les services de
+l'administration cantonale, les communes et les entités disposent d'un accès
+électronique à certaines données des personnes physiques.
+2
+
+Un tel accès ne peut être prévu qu'aux conditions cumulatives suivantes:
+
+a) le service de l'administration cantonale, la commune, l'entité, ou la personne
+a régulièrement besoin, dans le cadre de l'accomplissement de ses tâches,
+d'avoir connaissance d'une donnée;
+b) la personne et les collaborateurs du service, de la commune ou de l'entité
+sont soumis au secret professionnel ou de fonction;
+c) l'accès à la donnée en cause est proportionné par rapport au but recherché
+et repose sur un intérêt public ou privé suffisant.
+
 CHAPITRE 4
 Pénalités
 Principe
@@ -805,11 +865,9 @@ punies d’une amende d’un montant maximal de 10.000 francs.
 
 La tentative et la complicité sont punissables.
 
-3
-
 L’application des dispositions pénales particulières de la législation fédérale et
 cantonale demeure réservée.
-1
+3
 
 Lorsqu’une infraction est commise dans la gestion d’une personne
 d’une société commerciale ou d’une entreprise individuelle, les
@@ -821,19 +879,28 @@ dans la gestion
 morale,
 d’une entreprise
 
-2
+12)
 
-La personne morale, la société ou le propriétaire de l’entreprise est
-solidairement responsable de l’amende et des frais, à moins qu’il ne prouve
+1
 
-11
+Introduit par L du 3 novembre 2015 (FO 2015 N° 46) avec effet au 1 er février 2016
+Introduit par L du 3 novembre 2015 (FO 2015 N° 46) avec effet au 1 er février 2016
+14) Introduit par L du 3 novembre 2015 (FO 2015 N° 46) avec effet au 1 er février 2016
+15) Introduit par L du 3 novembre 2015 (FO 2015 N° 46) avec effet au 1 er février 2016
+13)
+
+12
 
 132.0
+La personne morale, la société ou le propriétaire de l’entreprise est
+solidairement responsable de l’amende et des frais, à moins qu’il ne prouve
 avoir pris toute mesure utile pour assurer une gestion conforme aux
 prescriptions légales et réglementaires en vigueur.
-3
+2
 
 Le jugement pénal fixe l’étendue de cette responsabilité.
+
+3
 
 Communication
 des décisions
@@ -858,7 +925,7 @@ contrôle des habitants, du 3 février 1998, est réputé avoir satisfait aux
 obligations de la présente loi jusqu’à ce que se produise un fait qui, aux termes
 de cette dernière, l’oblige à une nouvelle annonce.
 
-Abrogation du droit Art. 60 La loi sur le contrôle des habitants (LCdH), du 3 février 199810), est
+Abrogation du droit Art. 60 La loi sur le contrôle des habitants (LCdH), du 3 février 199816), est
 antérieur
 abrogée.
 Promulgation
@@ -869,18 +936,17 @@ Art. 61
 
 La présente loi est soumise au référendum facultatif.
 
-2
-
 Le Conseil d’Etat pourvoit, s’il y a lieu, à sa promulgation et à son exécution.
 
+2
 3
 
 Il fixe la date de son entrée en vigueur.
 
 Loi promulguée par le Conseil d'Etat le 9 décembre 2009.
 
-10)
-
-12
+16)
 
 FO 1998 N° 12
+
+13
