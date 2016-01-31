@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "211.61"
 title: "Verordnung betreffend die Einführung des Kindes- und Erwachsenenschutzrechts"
 lang: "de"
-version: "2015-01-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/211.61/versions/901/show_as_json"
+version: "2016-02-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/211.61/versions/1024/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13883"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>betreffend die Einführung des Kindes- und Erwachsenenschutzrechts
 
-vom 03.05.2012 (Stand 01.01.2015)
+vom 03.05.2012 (Stand 01.02.2016)
 
 Der Kantonsrat des Kantons Obwalden,
 
@@ -192,7 +192,7 @@ beschliesst:
 
 ###### Art. 22 Melde- und Mitteilungspflichten
 
-<sup>1</sup> Neben Personen in amtlicher Tätigkeit sind die Mitarbeitenden von privaten Institutionen in den Bereichen Bildung, Betreuung und Pflege sowie die Ärztinnen, Ärzte und Geistlichen, die in Ausübung ihres Berufes von der Hilfsbedürftigkeit Kenntnis erhalten, zur Meldung verpflichtet.
+<sup>1</sup> … \*
 
 <sup>2</sup> Die Einrichtung, welche die fürsorgerische Unterbringung durchführt, teilt der Kindes- und Erwachsenenschutzbehörde alle getroffenen Verfügungen sowie massgebenden Informationen mit.
 
@@ -274,7 +274,8 @@ Sitzung des Kantonsrats vom 15. März 2012 und 3. Mai 2012 (22.12.01)
 
 geändert durch:
 
-- Nachtrag vom 4. Dezember 2014, in Kraft seit 1. Januar 2015 (OGS 2014, 57; Botschaft und Vorlage des Regierungsrats vom 14. Oktober 2014, Sitzung des Kantonsrats vom 4. Dezember 2014 [23.14.03])
+- Nachtrag vom 4. Dezember 2014, in Kraft seit 1. Januar 2015 (OGS 2014, 57; Botschaft und Vorlage des Regierungsrats vom 14. Oktober 2014, Sitzung des Kantonsrats vom 4. Dezember 2014 [23.14.03]),
+- Gesundheitsgesetz vom 3. Dezember 2015 (OGS 2015, 64), in Kraft seit 1. Februar 2016 (OGS 2016, 1); Botschaft und Antrag des Regierungsrats vom 16. Juni 2015, Sitzungen des Kantonsrats vom 22. Oktober und 3. Dezember 2015 (22.15.03)
 
 OGS 2012, 30
 
@@ -287,6 +288,7 @@ OGS 2012, 30
 | 04.12.2014 | 01.01.2015 | Art. 23 Abs. 1 | geändert | OGS 2014, 57 |
 | 04.12.2014 | 01.01.2015 | Art. 23 Abs. 2 | geändert | OGS 2014, 57 |
 | 04.12.2014 | 01.01.2015 | Art. 23 Abs. 3 | geändert | OGS 2014, 57 |
+| 03.12.2015 | 01.02.2016 | Art. 22 Abs. 1 | aufgehoben | OGS 2015, 64 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -294,6 +296,7 @@ OGS 2012, 30
 |---|---|---|---|---|
 | Erlass | 03.05.2012 | 01.01.2013 | Erstfassung | OGS 2012, 30 |
 | Art. 2 Abs. 1 | 04.12.2014 | 01.01.2015 | geändert | OGS 2014, 57 |
+| Art. 22 Abs. 1 | 03.12.2015 | 01.02.2016 | aufgehoben | OGS 2015, 64 |
 | Art. 23 Abs. 1 | 04.12.2014 | 01.01.2015 | geändert | OGS 2014, 57 |
 | Art. 23 Abs. 2 | 04.12.2014 | 01.01.2015 | geändert | OGS 2014, 57 |
 | Art. 23 Abs. 3 | 04.12.2014 | 01.01.2015 | geändert | OGS 2014, 57 |
