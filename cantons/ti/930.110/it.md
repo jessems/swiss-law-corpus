@@ -1,0 +1,409 @@
+---
+jurisdiction: "TI"
+number: "930.110"
+title: "Regolamento della legge sulle imprese artigianali"
+lang: "it"
+version: "2016-02-01"
+source: "https://www.lexfind.ch/tolv/131601/it"
+lexfind: "https://www.lexfind.ch/fe/de/tol/23421"
+format: "pdf"
+---
+
+7.1.5.4.1
+Regolamento
+della legge sulle imprese artigianali (RLIA)
+(del 20 gennaio 2016)
+IL CONSIGLIO DI STATO
+DELLA REPUBBLICA E CANTONE TICINO
+vista la legge sulle imprese artigianali del 24 marzo 2015;
+decreta:
+Capitolo primo
+Disposizioni generali
+Imprese assoggettate
+Art. 1
+Le imprese che svolgono lavori artigianali nei settori professionali indicati nell’allegato
+(in seguito: imprese) sono assoggettate alla legge sulle imprese artigianali (LIA) del 24 marzo
+2015 e al presente regolamento.
+Capitolo secondo
+Organizzazioni
+Commissione di vigilanza
+1La Commissione di vigilanza (in seguito: commissione) è composta di nove membri
+Art. 2
+designati dal Consiglio di Stato su proposta dell’Unione Associazioni dell’Edilizia (UAE).
+2Le decisioni della commissione sono prese a maggioranza dei presenti. In caso di parità è
+determinante il voto del presidente.
+3Le decisioni sono firmate dal presidente o, in sua assenza, da un membro nonché dal direttore o
+da un suo sostituto.
+4I provvedimenti cautelari e le questioni che non riguardano temi di rilevante importanza possono
+essere decisi dal solo presidente oppure, su delega, da un membro, dal direttore o da un suo
+sostituto.
+5La commissione può istituire, per ogni categoria professionale, delle sottocommissioni incaricate
+di esprimere preavvisi tecnici al suo indirizzo. I membri delle sottocommissioni sono proposti dalle
+associazioni professionali di riferimento.
+Direzione
+1La commissione si avvale di una direzione permanente dell’albo (in seguito:
+Art. 3
+direzione).
+2In particolare la direzione:
+a) assiste i lavori della commissione;
+b) istruisce le pratiche;
+c) esegue le verifiche;
+d) tiene a giorno l’albo, provvedendo, di regola ogni sei mesi, alla pubblicazione delle nuove
+iscrizioni e delle modifiche;
+e) assicura i contatti con gli altri organi di controllo;
+f) svolge i compiti ad essa attribuiti dalla commissione.
+3La direzione è nominata dalla commissione su proposta dell’Unione Associazioni dell’Edilizia (in
+seguito: UAE) ed è subordinata amministrativamente a quest’ultima.
+Capitolo terzo
+Procedura
+Richiesta
+1La richiesta di iscrizione è presentata alla direzione tramite l’apposito modulo.
+Art. 4
+2Essa indica la categoria professionale per la quale è chiesta l’iscrizione ed è corredata della
+seguente documentazione:
+a) estratto dell’iscrizione della ditta al registro di commercio, fatta eccezione per le imprese che
+fanno parte di enti pubblici;
+
+b)
+
+estratto del casellario giudiziale delle persone fisiche iscritte nel registro di commercio in
+qualità di titolari o membri dell’organo esecutivo;
+c) fatta eccezione per le nuove imprese, il certificato di solvibilità della ditta e i certificati
+comprovanti l’avvenuto pagamento dei tributi elencati all’art. 9 cpv. 2 lett. a) relativi all’anno
+precedente nonché l’attestazione prevista dall’art. 9 cpv. 2 lett. b);
+d) dichiarazione sulla copertura assicurativa di cui all’art. 9 cpv. 2 lett. c);
+e) atti comprovanti il rispetto dei requisiti professionali e personali da parte del titolare o membro
+dirigente effettivo, e meglio:
+–
+diplomi e titoli di studio richiesti nell’allegato;
+–
+attestati e referenze concernenti l’attività pratica;
+–
+certificato di solvibilità personale.
+3Qualora il titolare o il membro dirigente effettivo sia in possesso di diplomi esteri, alla richiesta va
+inoltre allegato il riconoscimento dei diplomi o dei certificati esteri da parte della Segreteria di Stato
+per la formazione, la ricerca e l’innovazione (SEFRI) o di altre autorità competenti.
+4Le imprese e gli operatori esteri che intendono fornire una prestazione di servizio per un periodo
+massimo di novanta giorni per anno civile, devono dapprima effettuare la dichiarazione prevista
+dall’art. 2 della legge federale sull’obbligo di dichiarazione e sulla verifica delle qualifiche
+professionali dei prestatori di servizi in professioni regolamentate (LDPS) tramite l’apposito
+sistema online della SEFRI. Con l’apposito modulo previsto dal capoverso 1 essi devono inoltre
+produrre:
+a) la prova autenticata dell’iscrizione nel registro professionale dello Stato di residenza (visura
+camerale o titoli equivalenti);
+b) la prova documentale autenticata dell’adempimento di tutti gli obblighi contributivi relativi
+all’anno precedente nei confronti delle istituzioni sociali e di quelle previste dai contratti
+collettivi di lavoro dello Stato di residenza;
+c) gli atti comprovanti il rispetto dei requisiti professionali e personali da parte del titolare o
+membro dirigente effettivo di cui al capoverso 2 lettera e).
+Requisiti professionali
+1I requisiti professionali (titoli di studio e pratica professionale) richiesti per l’iscrizione
+Art. 5
+all’albo ai sensi dell’art. 6 della legge nonché i titoli di studio minimi per la partecipazione alle
+procedure libere o selettive previste dalla legge sulle commesse pubbliche (LCPubb) del 20
+febbraio 2001 sono stabiliti nell’allegato.
+2Ai fini dell’iscrizione può essere considerato titolare o membro dirigente effettivo soltanto colui
+che partecipa effettivamente alla gestione della società mediante una presenza di almeno il 50%
+della normale durata del lavoro, la rappresenta e ne garantisce l’adempimento degli obblighi di cui
+all’art. 9 della legge.
+3Per la pratica professionale sono computati gli anni di lavoro effettivamente svolti nella categoria
+professionale interessata a far tempo dal conseguimento del titolo di studio richiesto. In casi
+particolari possono essere ammesse delle deroghe, segnatamente quando un detentore del titolo di
+studio richiesto dimostri adeguate conoscenze imprenditoriali e del contesto economico cantonale.
+Procedura
+1La commissione decide sulle richieste di iscrizione all’albo, sulle deroghe e le
+Art. 6
+eccezioni ai sensi dell’art. 6 cpv. 2 della legge nonché su eventuali deroghe concernenti il periodo
+di pratica professionale (art. 5 cpv. 3).
+2In caso di dubbi essa o la sottocommissione di riferimento ai sensi dell’art. 2 cpv. 5 può
+convocare il richiedente per una verifica tecnica delle conoscenze professionali nel settore
+specifico.
+Effetti della decisione di iscrizione
+1Le imprese assoggettate sono abilitate ad eseguire esclusivamente i lavori artigianali
+Art. 7
+compresi nella categoria professionale nella quale sono iscritte.
+2Le imprese che eseguono lavori in più categorie professionali e le imprese generali che
+eseguono direttamente lavori artigianali sono tenute ad ottemperare ai requisiti stabiliti per
+ciascuna categoria e a ottenere l’iscrizione in ognuna di esse.
+Modifiche
+Art. 8
+Tutte le modifiche riguardanti i requisiti professionali o personali nonché lo statuto
+giuridico dell’impresa devono essere notificati alla direzione entro un mese.
+
+Verifica dei requisiti
+1La commissione verifica annualmente l’ossequio dei requisiti fissati dalla legge da
+Art. 9
+parte delle imprese iscritte.
+2A tal fine, nel corso del primo trimestre di ogni anno, ogni iscritto all’albo è tenuto a presentare
+alla direzione l’apposito modulo, firmato e accompagnato da:
+a) documenti comprovanti l’avvenuto pagamento, nell’anno precedente, dei contributi
+AVS/AI/IPG/AD, LAINF (Suva o altra assicurazione infortuni), cassa malati, cassa pensioni
+(LPP), contributi professionali (CPC), imposte alla fonte, contributo fondazione
+pensionamento anticipato nei settori professionali ove lo stesso è obbligatorio, cauzioni, se
+previste dai contratti collettivi di lavoro di obbligatorietà generale;
+b) per le imprese iscritte nelle categorie professionali ove vige un contratto collettivo di lavoro,
+attestazione sul rispetto del medesimo rilasciata dalla competente commissione paritetica;
+c) dichiarazione aggiornata di una compagnia di assicurazione attestante l’esistenza di una
+copertura assicurativa per le conseguenze della responsabilità civile professionale
+dell’impresa secondo la natura e l’entità dei rischi connessi con la sua attività; la copertura
+assicurativa deve ammontare almeno a 1 milione di franchi all’anno; in luogo
+dell’assicurazione di responsabilità civile possono essere fornite garanzie equivalenti.
+3Sono ammesse unicamente le dichiarazioni rilasciate dagli istituti o dagli enti preposti.
+4Le dichiarazioni inerenti cassa malati e cassa pensioni devono indicare anche il numero dei
+dipendenti assicurati.
+5La mancata presentazione della conferma annuale con i relativi allegati costituisce un motivo di
+radiazione dall’albo ai sensi dell’art. 20 della legge.
+6La commissione può delegare determinati compiti di verifica dei requisiti ad altri enti o
+associazioni.
+Decisione sull’assoggettamento
+1La commissione può accertare, d’ufficio o su istanza di parte, l’assoggettamento di
+Art. 10
+un’impresa alla legge.
+2Se un’impresa tenuta all’assoggettamento non risulta iscritta all’albo nella specifica categoria
+professionale, la commissione le impartisce un termine per regolarizzare la situazione e può ordinare
+le necessarie misure provvisionali (blocco dei lavori, richiesta di garanzie, ecc.).
+3In caso di mancato rispetto del termine impartito per regolarizzare la situazione, la commissione dà
+avvio al procedimento penale e/o disciplinare. Qualora le circostanze lo giustifichino, essa può
+prescindere dalla fissazione di termini e avviare immediatamente questi procedimenti.
+Capitolo quarto
+Disposizioni varie e finali
+Tasse e emolumenti
+1Le tasse previste dall’art. 19 della legge sono stabilite come segue:
+Art. 11
+a) iscrizione all’albo, fr. 2’000.–, rispettivamente fr. 1’500.– per le imprese facenti parte di
+associazioni affiliate all’UAE;
+b) verifiche tecniche delle conoscenze e competenze professionali, da un minimo di fr. 300.– a
+un massimo di fr. 2’000.–;
+c) tenuta a giorno, fr. 300.– all’anno per categoria professionale.
+2Per le imprese che chiedono di essere iscritte all’albo in più categorie, la tassa di iscrizione
+corrisponde all’importo previsto dalla lettera a) del precedente capoverso più fr. 300.– per
+categoria.
+3Gli emolumenti per le procedure disciplinari e le altre decisioni della commissione sono
+determinati tenendo conto dell’effettivo onere amministrativo.
+4Le tasse e gli emolumenti come pure i proventi delle sanzioni ai sensi degli art. 20 e 22 della
+legge sono incassati dalla commissione tramite la direzione.
+Finanziamento
+1Le indennità ai membri della commissione sono corrisposte secondo il regolamento
+Art. 12
+concernente le commissioni, i gruppi di lavoro e le rappresentanze presso enti di nomina del
+Consiglio di Stato del 6 maggio 2008. Quelle per i membri delle sottocommissioni ai sensi dell’art.
+2 cpv. 5 sono se del caso versate dalle rispettive associazioni professionali.
+2Le rimanenti spese sono assunte dalla commissione.
+3La direzione tiene la contabilità delle entrate e delle uscite e dello stato patrimoniale della
+commissione secondo i principi della gestione finanziaria e in particolare quelli dell’equilibrio
+
+finanziario, della parsimonia e dell’economicità. L’ufficio del controlling e dei servizi centrali
+(UCOSC) del Dipartimento del territorio ne verifica annualmente la correttezza e segnala al
+Consiglio di Stato eventuali situazioni di non conformità.
+4Gli avanzi di esercizio sono accantonati dalla commissione e destinati alla copertura di eventuali
+futuri risultati di esercizio negativi. Gli eventuali disavanzi devono essere preventivamente discussi
+con il Dipartimento del territorio e l’UAE e, dopo liberazione degli accantonamenti, sono a carico
+dell’UAE sino a concorrenza di fr. 50’000.– e del Cantone per la parte rimanente.
+Norma transitoria
+Art. 13
+L’iscrizione ai sensi dell’art. 24 cpv. 1 della legge è ammessa per le imprese attive al 1.
+febbraio 2016, il cui titolare o membro dirigente effettivo dispone dei requisiti personali stabiliti
+dall’art. 7 della legge e dimostra di lavorare in Svizzera da almeno cinque anni nella categoria
+professionale oggetto della richiesta.
+Entrata in vigore
+Art. 14
+Il presente regolamento è pubblicato sul Bollettino ufficiale delle leggi ed entra in vigore
+il 1° febbraio 2016.
+
+Pubblicato nel BU 2016, 11.
+
+Allegato: Settori professionali assoggettati e requisiti (art. 1 e 5)
+*riservate possibili deroghe ai sensi dell’art. 5 cpv. 3 per casi particolari
+
+1.
+
+2.
+
+3.
+4.
+5.
+
+6.
+
+7.
+8.
+
+Categoria
+
+Titoli di studio
+minimi
+
+Pratica
+professionale
+minima
+
+costruzioni in
+legno/carpentiere
+copritetto
+opere da falegname
+
+AFC carpentiere
+
+3 anni*
+
+AFC falegname
+(indirizzo
+professionale
+mobili e
+arredamenti /
+costruzioni e
+finestre)
+opere da pittore
+AFC pittore
+opere da piastrellista AFC piastrellista
+opere da gessatore,
+AFC gessatore intonacatore,
+costruttore a
+plafonatore
+secco
+opere da posatore di AFC posatore di
+pavimenti
+pavimenti parquet
+opere da vetraio
+AFC vetraio
+costruzioni metalliche / AFC
+carpenteria metallica metalcostruttore
+(indirizzo
+professionale
+costr. metalliche /
+costruzioni in
+acciaio /
+fucinatura)
+AFC disegnatore
+metalcostruttore
+
+3 anni*
+
+3 anni*
+3 anni*
+3 anni*
+
+3 anni*
+3 anni*
+
+opere da giardiniere
+
+10.
+
+opere da impresario
+forestale
+opere da
+AFC
+3 anni*
+spazzacamino
+spazzacamino
+– opere da lattoniere AFC lattoniere
+3 anni*
+– impermeabilizzazioni AFC
+di tetti, sintetiche e
+policostruttore
+bituminose
+(indirizzo
+– impianti sanitari
+professionale
+– impianti di
+impermeabilizzazi
+riscaldamento
+oni)
+– impianti di
+AFC installatore di
+ventilazione,
+impianti sanitari
+condizionamento e
+AFC progettista
+raffreddamento
+nella tecnica della
+costruzione
+(impianti sanitari,
+riscaldamento o
+ventilazione)
+AFC installatore di
+riscaldamenti
+AFC costruttore di
+impianti di
+ventilazione
+posa di ponteggi
+AFC
+3 anni*
+policostruttore con
+indirizzo
+costruzione di
+
+12.
+
+13.
+
+– preparatore del lavoro
+ASFMS
+– tecnico del legno SSS
+– progettista in falegnameria
+APF o responsabile della
+produzione in falegnameria
+APF
+– capo progetto pittura APF
+
+3 anni*
+
+9.
+
+11.
+
+Titoli di studio minimi per la
+partecipazione a procedure
+libere o selettive ai sensi
+della Legge sulle commesse
+pubbliche (art. 34
+RLCPubb/CIAP)
+– capo carpentiere APF
+– tecnico del legno SSS
+
+AFC giardiniere
+3 anni*
+(indirizzo
+professionale
+paesaggismo/vivai
+smo/ piante
+erbacee
+perenni/fioricoltura
+)
+AFC selvicoltore
+3 anni*
+
+per elementi strutturali
+secondo norma EN 1090:
+EXC2
+– maestria federale nelle
+metalcostruzioni
+EXC3+EXC4
+– ingegnere per elementi di
+facciata e costruzione
+metallica di elevate esigenze
+tecniche e qualitative:
+– maestria federale nelle
+metalcostruzioni
+per la costruzione:
+assistente paesaggista Jardin
+Suisse
+per la manutenzione:
+– capo giardiniere APF
+
+per gli impianti speciali ai sensi
+dell’art. 34 RLCPubb/CIAP,
+indipendentemente dal tipo di
+procedura:
+– ingegnere
+
+ponteggi oppure
+Certificato SISP
+per i moduli
+«Tecnica di
+montaggio
+ponteggi 1» e
+«Statica nella
+costruzione di
+ponteggi»
