@@ -4,905 +4,419 @@ sr: "916.151"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/51"
 title: "Verordnung vom 7. Dezember 1998 über die Produktion und das Inverkehrbringen von pflanzlichem Vermehrungsmaterial (Vermehrungsmaterial-Verordnung)"
 lang: "de"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/51/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-51-20130101-de-pdf-a.pdf"
-format: "pdf"
+version: "2016-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/51/20160201/de/xml/fedlex-data-admin-ch-eli-cc-1999-51-20160201-de-xml-9.xml"
+format: "akn"
 ---
 
-Verordnung
-über die Produktion und das Inverkehrbringen
-von pflanzlichem Vermehrungsmaterial
-
 916.151
 
-(Vermehrungsmaterial-Verordnung)1
-vom 7. Dezember 1998 (Stand am 1. Januar 2013)
+Verordnung <br>über die Produktion und das Inverkehrbringen von pflanzlichem Vermehrungsmaterial
+
+(Vermehrungsmaterial-Verordnung)[^1]
+
+vom 7. Dezember 1998 (Stand am 1. Februar 2016)
 
 Der Schweizerische Bundesrat,
-gestützt auf die Artikel 148a Absatz 3, 159a, 160 Absätze 1–5, 161, 162, 164 und
-177 des Landwirtschaftsgesetzes vom 29. April 19982 (LwG)
-und auf Artikel 17 des Gentechnikgesetzes vom 21. März 20033 (GTG),4
+
+gestützt auf die Artikel 148*a* Absatz 3, 159*a*, 160 Absätze 1–5, 161, 162, 164 und 177 des Landwirtschaftsgesetzes vom 29. April 1998[^2] (LwG) <br>und auf Artikel 17 des Gentechnikgesetzes vom 21. März 2003[^3] (GTG),[^4]
+
 verordnet:
 
-1. Abschnitt: Allgemeine Bestimmungen
-Art. 1
+# 1. Abschnitt: Allgemeine Bestimmungen
 
-Geltungsbereich
+###### Art. 1 Geltungsbereich
 
-1 Vorbehaltlich anders lautender Bestimmungen regelt diese Verordnung die ge-
+<sup>1</sup>
 
-werbsmässige Produktion und das Inverkehrbringen von pflanzlichem Vermehrungsmaterial (Material) zum Zweck der gewerbsmässigen Nutzung:
-a.
+Vorbehaltlich anders lautender Bestimmungen regelt diese Verordnung die gewerbsmässige Produktion und das Inverkehrbringen von pflanzlichem Vermehrungsmaterial (Material) zum Zweck der gewerbsmässigen Nutzung:
 
-in der Landwirtschaft;
+- a. in der Landwirtschaft;
+- b. von Futterpflanzen, die nicht für den landwirtschaftlichen Gebrauch bestimmt sind;
+- c. von Zierpflanzen.[^5]
 
-b.
+<sup>2</sup> Die Verordnung gilt nicht für Material, das ausschliesslich zur Ausfuhr in Staaten bestimmt ist, mit denen die Schweiz keine gegenseitige Anerkennung der Bestimmungen für die Produktion und das Inverkehrbringen vereinbart hat.
 
-von Futterpflanzen, die nicht für den landwirtschaftlichen Gebrauch bestimmt sind;
-
-c.
-
-von Zierpflanzen.5
-
-2 Die Verordnung gilt nicht für Material, das ausschliesslich zur Ausfuhr in Staaten
-
-bestimmt ist, mit denen die Schweiz keine gegenseitige Anerkennung der Bestimmungen für die Produktion und das Inverkehrbringen vereinbart hat.
-Art. 2
-
-Definitionen
-a. Pflanzliches Vermehrungsmaterial, Inverkehrbringen, Produktion
-
-Im Sinne dieser Verordnung gelten als:
-a.
-
-pflanzliches Vermehrungsmaterial: Saatgut, Pflanzgut, Edelreiser, Unterlagen und alle anderen Pflanzenteile, einschliesslich des in vitro hergestell-
-
-AS 1999 420
-1
-Fassung gemäss Ziff. I der V vom 12. Mai 2010, in Kraft seit 1. Juli 2010
-(AS 2010 2327).
-2
-SR 910.1
-3
-SR 814.91
-4
-Fassung gemäss Ziff. I 5 der V vom 19. Nov. 2003 über die Änderung von Verordnungen
-im Zusammenhang mit dem Gentechnikgesetz, in Kraft seit 1. Jan. 2004 (AS 2003 4793).
-5
-Fassung gemäss Ziff. I der V vom 12. Mai 2010, in Kraft seit 1. Juli 2010
-(AS 2010 2327).
-
-1
-
-916.151
-
-Landwirtschaft
-
-ten Materials, die zur Vermehrung, Saat, Pflanzung oder Wiederpflanzung
-vorgesehen sind;
-b.6 Inverkehrbringen: der Verkauf, der Besitz im Hinblick auf den Verkauf, das
-Anbieten zum Verkauf und jede Überlassung, Lieferung oder Übertragung
-von Material an Dritte, entgeltlich oder unentgeltlich;
-c.7 Produktion: jedes Herstellen, einschliesslich der Aufbereitung, mit Ausnahme der Aufbereitung der eigenen, zum Eigengebrauch bestimmten Produktion in einem Landwirtschaftsbetrieb;
-d.
-
-Posten: eine homogene Materialmenge, die im Hinblick auf die Produktion,
-das Inverkehrbringen oder gegebenenfalls die Anerkennung, eine Einheit
-bildet;
-
-e.
-
-Mischungen: Mischungen von Material verschiedener Arten oder Sorten.
-
-Art. 3
-
-b. Sorten
+###### Art. 2 Definitionen <br>a. Pflanzliches Vermehrungsmaterial, Inverkehrbringen, Produktion
 
 Im Sinne dieser Verordnung gelten als:
 
-6
-7
+- a. *pflanzliches Vermehrungsmaterial:* Saatgut, Pflanzgut, Edelreiser, Unterlagen und alle anderen Pflanzenteile, einschliesslich des in vitro hergestellten Materials, die zur Vermehrung, Saat, Pflanzung oder Wiederpflanzung vorgesehen sind;
+- b.[^6] *Inverkehrbringen:* der Verkauf, der Besitz im Hinblick auf den Verkauf, das Anbieten zum Verkauf und jede Überlassung, Lieferung oder Übertragung von Material an Dritte, entgeltlich oder unentgeltlich;
+- c.[^7] *Produktion:* jedes Herstellen, einschliesslich der Aufbereitung, mit Ausnahme der Aufbereitung der eigenen, zum Eigengebrauch bestimmten Produktion in einem Landwirtschaftsbetrieb;
+- d. *Posten:* eine homogene Materialmenge, die im Hinblick auf die Produktion, das Inverkehrbringen oder gegebenenfalls die Anerkennung, eine Einheit bildet;
+- e. *Mischungen:* Mischungen von Material verschiedener Arten oder Sorten.
 
-2
+###### Art. 3 b. Sorten
 
-a.
+Im Sinne dieser Verordnung gelten als:
 
-Sorte: eine pflanzliche Gesamtheit innerhalb eines einzigen botanischen
-Taxons der untersten bekannten Rangstufe, die, unabhängig davon, ob sie
-den Voraussetzungen für die Erteilung des Züchterrechts vollkommen entspricht:
-1. durch die Ausprägung der Merkmale definiert werden kann, die sich
-aus einem bestimmten Genotyp oder einer bestimmten Kombination
-von Genotypen ergeben,
-2. zumindest durch die Ausprägung eines der erwähnten Merkmale von
-jeder anderen pflanzlichen Gesamtheit unterschieden werden kann,
-3. in Anbetracht ihrer Eignung, unverändert vermehrt zu werden, als Einheit angesehen werden kann;
+- a.
+  *Sorte:* eine pflanzliche Gesamtheit innerhalb eines einzigen botanischen Taxons der untersten bekannten Rangstufe, die, unabhängig davon, ob sie den Voraussetzungen für die Erteilung des Züchterrechts vollkommen entspricht:
+  - 1. durch die Ausprägung der Merkmale definiert werden kann, die sich aus einem bestimmten Genotyp oder einer bestimmten Kombination von Genotypen ergeben,
+  - 2. zumindest durch die Ausprägung eines der erwähnten Merkmale von jeder anderen pflanzlichen Gesamtheit unterschieden werden kann,
+  - 3. in Anbetracht ihrer Eignung, unverändert vermehrt zu werden, als Einheit angesehen werden kann;
+- b. *Kandidatensorte:* eine Sorte, die für die Aufnahme in den Sortenkatalog angemeldet ist;
+- c.
+  *unterscheidbare Sorte:* eine Sorte:
+  - 1. die sich deutlich durch eines oder mehrere wichtige Merkmale von allen andern bekannten Sorten unterscheidet, ohne Rücksicht darauf, ob das Ausgangsmaterial, aus dem sie entstanden ist, künstlichen oder natürlichen Ursprungs ist, und
+  - 2. deren Merkmale erkennbar und präzise beschreibbar sind;
+- d. *hinreichend homogene Sorte:* eine Sorte, deren Pflanzen, von wenigen Abweichungen abgesehen und unter Berücksichtigung der Besonderheiten ihrer Vermehrung in Bezug auf alle zu diesem Zweck festgelegten Merkmale, ähnlich oder in genetischer Hinsicht identisch sind;
+- e. *beständige Sorte:* eine Sorte, die nach ihren aufeinander folgenden Vermehrungen oder, wenn der Züchter einen besonderen Vermehrungszyklus festgelegt hat, am Ende eines jeden Zyklus in ihren wesentlichen Merkmalen ihrem Sortenbild entspricht;
+- f.
+  *bekannte Sorte:* eine Sorte, die:
+  - 1. in den Sortenkatalog aufgenommen worden ist oder für die ein Aufnahmegesuch vorliegt,
+  - 2. in einen ausländischen oder internationalen Sortenkatalog aufgenommen worden ist oder für die ein Aufnahmegesuch vorliegt, sofern mit dem entsprechenden Land oder der entsprechenden internationalen Organisation ein Abkommen über die gegenseitige Anerkennung der Bestimmungen bezüglich der Aufnahme von Sorten im Hinblick auf ihr Inverkehrbringen, oder der Sortenschutzbestimmungen besteht,
+  - 3. früher im Sortenkatalog oder in einem ausländischen oder internationalen Katalog nach Ziffer 2 aufgeführt war.
 
-b.
+###### Art. 3a[^8] Vorschriften des Bundesamtes für Landwirtschaft, wenn rasches Handeln erforderlich ist
 
-Kandidatensorte: eine Sorte, die für die Aufnahme in den Sortenkatalog angemeldet ist;
+<sup>1</sup> Das Bundesamt für Landwirtschaft (Bundesamt) kann in Situationen, die rasches Handeln erfordern, im Einvernehmen mit den interessierten Stellen die Einfuhr, das Inverkehrbringen und die Verwendung von Vermehrungsmaterial, das die Gesundheit von Mensch und Tier oder die Umwelt gefährdet, verbieten.
 
-c.
+<sup>2</sup> Es kann für dieses Vermehrungsmaterial Höchstwerte bestimmen, die nicht überschritten werden dürfen. Die Höchstwerte haben sich nach internationalen Standards oder nach den im Ausfuhrland bestehenden Grenzwerten zu richten oder müssen wissenschaftlich begründet sein.
 
-unterscheidbare Sorte: eine Sorte:
-1. die sich deutlich durch eines oder mehrere wichtige Merkmale von
-allen andern bekannten Sorten unterscheidet, ohne Rücksicht darauf, ob
-das Ausgangsmaterial, aus dem sie entstanden ist, künstlichen oder
-natürlichen Ursprungs ist, und
-2. deren Merkmale erkennbar und präzise beschreibbar sind;
+<sup>3</sup> Es kann festlegen, welches Vermehrungsmaterial nur mit einer Erklärung der zuständigen Behörde des Ausfuhrlandes oder einer akkreditierten Stelle eingeführt oder in Verkehr gebracht werden darf.
 
-d.
+<sup>4</sup> Es legt fest, welche Angaben die Erklärung beinhalten muss und ob der Erklärung Dokumente beizulegen sind.
 
-hinreichend homogene Sorte: eine Sorte, deren Pflanzen, von wenigen Abweichungen abgesehen und unter Berücksichtigung der Besonderheiten ihrer
-Vermehrung in Bezug auf alle zu diesem Zweck festgelegten Merkmale,
-ähnlich oder in genetischer Hinsicht identisch sind;
+<sup>5</sup> Sendungen, für die die Dokumente nach Absatz 4 bei der Einfuhr nicht vorgelegt werden können, werden zurückgewiesen oder, wenn eine Gefährdung besteht, vernichtet.
 
-Fassung gemäss Ziff. I der V vom 12. Mai 2010, in Kraft seit 1. Juli 2010
-(AS 2010 2327).
-Fassung gemäss Ziff. I der V vom 12. Mai 2010, in Kraft seit 1. Juli 2010
-(AS 2010 2327).
+# 2. Abschnitt: Sortenkatalog und Sortenliste
 
-Saatgut-Verordnung
+###### Art. 4 Sortenkatalog
 
-916.151
+<sup>1</sup> Das Eidgenössische Departement für Wirtschaft, Bildung und Forschung (WBF)[^9] bestimmt die Arten, für die ein Sortenkatalog geführt wird.
 
-e.
+<sup>2</sup> Es regelt das Verfahren für die Prüfung und die Aufnahme in den Sortenkatalog sowie die Zugriffsberechtigung zu den entsprechenden Unterlagen.
 
-beständige Sorte: eine Sorte, die nach ihren aufeinander folgenden Vermehrungen oder, wenn der Züchter einen besonderen Vermehrungszyklus festgelegt hat, am Ende eines jeden Zyklus in ihren wesentlichen Merkmalen
-ihrem Sortenbild entspricht;
+<sup>3</sup> Das Bundesamt ist ermächtigt, die Sortenkataloge auf dem Verordnungsweg zu erlassen.[^10]
 
-f.
+###### Art. 5 Aufnahmebedingungen
 
-bekannte Sorte: eine Sorte, die:
-1. in den Sortenkatalog aufgenommen worden ist oder für die ein Aufnahmegesuch vorliegt,
-2. in einen ausländischen oder internationalen Sortenkatalog aufgenommen worden ist oder für die ein Aufnahmegesuch vorliegt, sofern mit
-dem entsprechenden Land oder der entsprechenden internationalen
-Organisation ein Abkommen über die gegenseitige Anerkennung der
-Bestimmungen bezüglich der Aufnahme von Sorten im Hinblick auf ihr
-Inverkehrbringen, oder der Sortenschutzbestimmungen besteht,
-3. früher im Sortenkatalog oder in einem ausländischen oder internationalen Katalog nach Ziffer 2 aufgeführt war.
+<sup>1</sup>
 
-Art. 3a8
+Eine Sorte wird in den Sortenkatalog aufgenommen, wenn:
 
-Vorschriften des Bundesamtes für Landwirtschaft,
-wenn rasches Handeln erforderlich ist
+- a. sie unterscheidbar, beständig und hinreichend homogen ist;
+- b. sie im Vergleich zu den anderen Sorten eine Verbesserung der Anbau- oder Verwendungseignung mit sich bringt;
+- c. die Erhaltungszüchtung der Sorte durch eine vom Bundesamt anerkannte Methode sichergestellt ist, unter der Verantwortung der Züchterin oder des Züchters oder ihrer Vertretung erfolgt und jederzeit durch das Bundesamt kontrolliert werden kann; und
+- d. die Bezeichnung der Sorte den in Artikel 6 des Sortenschutzgesetzes vom 20. März 1975[^11] festgelegten Anforderungen entspricht.
 
-1 Das Bundesamt für Landwirtschaft (Bundesamt) kann in Situationen, die rasches
+<sup>2</sup>
 
-Handeln erfordern, im Einvernehmen mit den interessierten Stellen die Einfuhr, das
-Inverkehrbringen und die Verwendung von Vermehrungsmaterial, das die Gesundheit von Mensch und Tier oder die Umwelt gefährdet, verbieten.
-2 Es kann für dieses Vermehrungsmaterial Höchstwerte bestimmen, die nicht übers-
+Das WBF kann Ausnahmen von den Aufnahmebedingungen vorsehen, insbesondere für:
 
-chritten werden dürfen. Die Höchstwerte haben sich nach internationalen Standards
-oder nach den im Ausfuhrland bestehenden Grenzwerten zu richten oder müssen
-wissenschaftlich begründet sein.
-3 Es
+- a. Sorten, die ausschliesslich für den Export bestimmt sind, wobei entsprechende Bestimmungen in internationalen Vereinbarungen vorbehalten bleiben;
+- b. Arten und Sorten von geringer Bedeutung;
+- c. Gemüse;
+- d. Sortenkomponenten und Linienmischungen;
+- e.[^12] Sorten von Futtergräsern, die ausschliesslich für den nichtlandwirtschaftlichen Gebrauch bestimmt sind.
 
-kann festlegen, welches Vermehrungsmaterial nur mit einer Erklärung der
-zuständigen Behörde des Ausfuhrlandes oder einer akkreditierten Stelle eingeführt
-oder in Verkehr gebracht werden darf.
+<sup>3</sup> Es kann spezifische Anforderungen in Bezug auf die Anbau- und Verwendungseignung festlegen; für bestimmte Arten kann es zusätzlich zu den unter Absatz 1 erwähnten weitere Bedingungen vorschreiben.
 
-4 Es legt fest, welche Angaben die Erklärung beinhalten muss und ob der Erklärung
+<sup>4</sup> Ausnahmsweise kann das Bundesamt eine Sorte, welche die spezifischen Anforderungen nach Absatz 3 nicht erfüllt, dennoch in den Sortenkatalog aufnehmen, wenn diese Sorte positive Eigenschaften aufweist, die gewisse Mängel weitgehend kompensieren.
 
-Dokumente beizulegen sind.
-5 Sendungen, für die die Dokumente nach Absatz 4 bei der Einfuhr nicht vorgelegt
+###### Art. 6 Erhaltungszüchtung
 
-werden können, werden zurückgewiesen oder, wenn eine Gefährdung besteht, vernichtet.
+<sup>1</sup> Die Beschreibungen der Methoden der Erhaltungszüchtung nach Artikel 5 Absatz 1 Buchstabe c sind von der Züchterin oder dem Züchter oder ihrer Vertretung beim Bundesamt einzureichen. Dieses anerkennt eine Methode, wenn sie gewährleistet, dass die Konformität der Sorte mit ihrer bei der Aufnahme eingereichten Beschreibung erhalten bleibt.
 
-8
+<sup>2</sup> Die Erhaltungszüchtung darf im Ausland durchgeführt werden, wenn die dortige Kontrolle als gleichwertig anerkannt ist.
 
-Eingefügt durch Ziff. I der V vom 25. Mai 2011, in Kraft seit 1. Juli 2011
-(AS 2011 2399).
+###### Art. 7 Dauer der Aufnahme in den Sortenkatalog[^13]
 
-3
+<sup>1</sup> Eine Sorte wird für zehn Jahre in den Sortenkatalog aufgenommen.[^14]
 
-916.151
+<sup>2</sup> Die Aufnahme einer Sorte kann für weitere Perioden von jeweils zehn Jahren erneuert werden, wenn die Bedingungen in Bezug auf die Unterscheidbarkeit, Beständigkeit und Homogenität nach wie vor erfüllt sind.
 
-Landwirtschaft
+<sup>3</sup> Verlängerungsgesuche sind zwei Jahre vor Ablauf der Aufnahme beim Bundesamt einzureichen.
 
-2. Abschnitt: Sortenkatalog und Sortenliste
-Art. 4
-
-Sortenkatalog
-
-1 Das Eidgenössische Departement für Wirtschaft, Bildung und Forschung (WBF)9
-
-bestimmt die Arten, für die ein Sortenkatalog geführt wird.
-2 Es regelt das Verfahren für die Prüfung und die Aufnahme in den Sortenkatalog
-
-sowie die Zugriffsberechtigung zu den entsprechenden Unterlagen.
-3 Das Bundesamt ist ermächtigt, die Sortenkataloge auf dem Verordnungsweg zu
-
-erlassen.10
-Art. 5
-
-Aufnahmebedingungen
-
-1 Eine Sorte wird in den Sortenkatalog aufgenommen, wenn:
-
-a.
-
-sie unterscheidbar, beständig und hinreichend homogen ist;
-
-b.
-
-sie im Vergleich zu den anderen Sorten eine Verbesserung der Anbau- oder
-Verwendungseignung mit sich bringt;
-
-c.
-
-die Erhaltungszüchtung der Sorte durch eine vom Bundesamt anerkannte
-Methode sichergestellt ist, unter der Verantwortung der Züchterin oder des
-Züchters oder ihrer Vertretung erfolgt und jederzeit durch das Bundesamt
-kontrolliert werden kann; und
-
-d.
-
-die Bezeichnung der Sorte den in Artikel 6 des Sortenschutzgesetzes vom
-20. März 197511 festgelegten Anforderungen entspricht.
-
-2 Das
-
-WBF kann Ausnahmen von den Aufnahmebedingungen vorsehen, insbesondere für:
-a.
-
-Sorten, die ausschliesslich für den Export bestimmt sind, wobei entsprechende Bestimmungen in internationalen Vereinbarungen vorbehalten bleiben;
-
-b.
-
-Arten und Sorten von geringer Bedeutung;
-
-c.
-
-Gemüse;
-
-d.
-
-Sortenkomponenten und Linienmischungen;
-
-e.12 Sorten von Futtergräsern, die ausschliesslich für den nichtlandwirtschaftlichen Gebrauch bestimmt sind.
-
-9
-
-10
-11
-12
-
-4
-
-Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
-Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
-Fassung gemäss Ziff. I der V vom 25. Mai 2011, in Kraft seit 1. Juli 2011
-(AS 2011 2399).
-SR 232.16
-Eingefügt durch Ziff. I der V vom 8. März 2002, in Kraft seit 1. Juni 2002
-(AS 2002 943).
-
-Saatgut-Verordnung
-
-916.151
-
-3 Es kann spezifische Anforderungen in Bezug auf die Anbau- und Verwendungs-
-
-eignung festlegen; für bestimmte Arten kann es zusätzlich zu den unter Absatz 1
-erwähnten weitere Bedingungen vorschreiben.
-4 Ausnahmsweise kann das Bundesamt eine Sorte, welche die spezifischen Anforde-
-
-rungen nach Absatz 3 nicht erfüllt, dennoch in den Sortenkatalog aufnehmen, wenn
-diese Sorte positive Eigenschaften aufweist, die gewisse Mängel weitgehend kompensieren.
-Art. 6
-
-Erhaltungszüchtung
-
-1 Die Beschreibungen der Methoden der Erhaltungszüchtung nach Artikel 5 Absatz
-
-1 Buchstabe c sind von der Züchterin oder dem Züchter oder ihrer Vertretung beim
-Bundesamt einzureichen. Dieses anerkennt eine Methode, wenn sie gewährleistet,
-dass die Konformität der Sorte mit ihrer bei der Aufnahme eingereichten Beschreibung erhalten bleibt.
-2 Die Erhaltungszüchtung darf im Ausland durchgeführt werden, wenn die dortige
-
-Kontrolle als gleichwertig anerkannt ist.
-Art. 7
-
-Dauer der Aufnahme in den Sortenkatalog13
-
-1 Eine Sorte wird für zehn Jahre in den Sortenkatalog aufgenommen.14
-2 Die Aufnahme einer Sorte kann für weitere Perioden von jeweils zehn Jahren
-
-erneuert werden, wenn die Bedingungen in Bezug auf die Unterscheidbarkeit, Beständigkeit und Homogenität nach wie vor erfüllt sind.
-3 Verlängerungsgesuche sind zwei Jahre vor Ablauf der Aufnahme beim Bundesamt
-
-einzureichen.
-Art. 8
-
-Streichung aus dem Sortenkatalog
+###### Art. 8 Streichung aus dem Sortenkatalog
 
 Eine Sorte kann aus dem Katalog gestrichen werden:
-a.
 
-wenn Bestimmungen dieser Verordnung oder gestützt darauf erlassene Vorschriften nicht eingehalten werden;
+- a. wenn Bestimmungen dieser Verordnung oder gestützt darauf erlassene Vorschriften nicht eingehalten werden;
+- b. wenn beim Aufnahmegesuch oder während des Aufnahmeverfahrens falsche oder irreführende Angaben gemacht worden sind;
+- c. auf Gesuch des Züchters oder seines Vertreters, ausser wenn eine Erhaltungszüchtung weiterhin gewährleistet bleibt;
+- d.[^15] wenn die Sorte unannehmbare Nebenwirkungen auf Mensch, Tier oder Umwelt hat;
+- e.[^16] wenn die Voraussetzungen für die Anwendung der Vorsorgemassnahmen nach Artikel 148*a* Absatz 1 LwG erfüllt sind.
 
-b.
+###### Art. 9 Sortenliste
 
-wenn beim Aufnahmegesuch oder während des Aufnahmeverfahrens falsche
-oder irreführende Angaben gemacht worden sind;
+<sup>1</sup> Das WBF bestimmt die Arten, für die eine Sortenliste geführt wird, und legt Aufnahmebedingungen und Streichungsgründe fest.
 
-c.
+<sup>2</sup> Es regelt das Verfahren für die Sortenprüfung und die Aufnahme der Sorten in die Sortenliste sowie die Zugriffsberechtigung zu den entsprechenden Unterlagen.
 
-auf Gesuch des Züchters oder seines Vertreters, ausser wenn eine Erhaltungszüchtung weiterhin gewährleistet bleibt;
+<sup>3</sup> Das Bundesamt ist für den Erlass der Sortenlisten zuständig.
 
-d.15 wenn die Sorte unannehmbare Nebenwirkungen auf Mensch, Tier oder Umwelt hat;
+###### Art. 9a[^17] Gentechnisch veränderte Sorten
 
-13
-14
-15
+<sup>1</sup> Material einer gentechnisch veränderten Sorte darf nur in Verkehr gebracht werden, wenn die Sorte bewilligt ist.[^18]
 
-Fassung gemäss Ziff. I der V vom 12. Mai 2010, in Kraft seit 1. Juli 2010
-(AS 2010 2327).
-Fassung gemäss Ziff. I der V vom 12. Mai 2010, in Kraft seit 1. Juli 2010
-(AS 2010 2327).
-Eingefügt durch Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4921).
+<sup>2</sup> Wird eine gentechnisch veränderte Sorte zur Züchtung verwendet, so gelten die davon abstammenden Sorten ebenfalls als gentechnisch verändert, ausser wenn nachgewiesen ist, dass sie die gentechnische Veränderung nicht mehr enthalten.
 
-5
+<sup>3</sup> Für eine Sorte, die schon im Sortenkatalog aufgeführt ist, aber nachträglich gentechnisch verändert wird, ist eine neue Bewilligung erforderlich.
 
-916.151
+<sup>4</sup> Material von gentechnisch veränderten Pflanzen, das nicht als Sorte in Verkehr gebracht werden soll, bedarf ebenfalls einer Bewilligung.[^19]
 
-Landwirtschaft
+###### Art. 9b[^20] Bewilligungsverfahren für gentechnisch veränderte Sorten
 
-e.16 wenn die Voraussetzungen für die Anwendung der Vorsorgemassnahmen
-nach Artikel 148a Absatz 1 LwG erfüllt sind.
-Art. 9
+<sup>1</sup> Bewilligungsgesuche für gentechnisch veränderte Sorten sind dem Bundesamt ein-zureichen.
 
-Sortenliste
+<sup>2</sup> Die Gesuchsunterlagen müssen zusätzlich zu den Anforderungen dieser Verordnung auch diejenigen nach Artikel 28 der Freisetzungsverordnung vom 10. September 2008[^21] erfüllen.[^22]
 
-1 Das WBF bestimmt die Arten, für die eine Sortenliste geführt wird, und legt Auf-
+<sup>2bis</sup> Für das Inverkehrbringen vom Material gentechnisch veränderter Sorten, dessen Entwicklung auf genutzten genetischen Ressourcen oder auf sich darauf beziehendem traditionellem Wissen basiert, bleiben die Bestimmungen der Nagoya-Verordnung vom 11. Dezember 2015[^23] vorbehalten.[^24]
 
-nahmebedingungen und Streichungsgründe fest.
-2 Es regelt das Verfahren für die Sortenprüfung und die Aufnahme der Sorten in die
+<sup>3</sup> Das Bundesamt leitet und koordiniert das Bewilligungsverfahren unter Berücksichtigung der Freisetzungsverordnung. Es führt die für die Erteilung der Bewilligung allenfalls erforderlichen Freilandprüfungen nur durch, wenn dabei die Anforderungen der Freisetzungsverordnung erfüllt sind.[^25]
 
-Sortenliste sowie die Zugriffsberechtigung zu den entsprechenden Unterlagen.
-3 Das Bundesamt ist für den Erlass der Sortenlisten zuständig.
+<sup>4</sup>
 
-Art. 9a17
+Das Bundesamt erteilt die Bewilligung für das Inverkehrbringen nur, wenn:
 
-Gentechnisch veränderte Sorten
+- a. die Anforderungen dieser Verordnung und der Freisetzungsverordnung erfüllt sind;
+- b. diese Sorte gegebenenfalls von den zuständigen Behörden auch für das Inverkehrbringen als Lebensmittel oder Futtermittel bewilligt worden ist.
 
-1 Material einer gentechnisch veränderten Sorte darf nur in Verkehr gebracht wer-
+<sup>5</sup> Soweit die Voraussetzungen nach Artikel 148*a* Absatz 1 des LwG erfüllt sind, kann das Bundesamt die Bewilligung verweigern, mit Auflagen oder Bedingungen versehen oder für eine sich bereits im Handel befindende gentechnisch veränderte Sorte zurückziehen.[^26]
 
-den, wenn die Sorte bewilligt ist.18
-2 Wird eine gentechnisch veränderte Sorte zur Züchtung verwendet, so gelten die
+# 3. Abschnitt: Anerkennung, Produktion, Inverkehrbringen und Verwendungsverbot[^27]
 
-davon abstammenden Sorten ebenfalls als gentechnisch verändert, ausser wenn
-nachgewiesen ist, dass sie die gentechnische Veränderung nicht mehr enthalten.
-3 Für eine Sorte, die schon im Sortenkatalog aufgeführt ist, aber nachträglich gen-
+###### Art. 10 Materialkategorien
 
-technisch verändert wird, ist eine neue Bewilligung erforderlich.
-4 Material von gentechnisch veränderten Pflanzen, das nicht als Sorte in Verkehr
+<sup>1</sup>
 
-gebracht werden soll, bedarf ebenfalls einer Bewilligung.19
-Art. 9b20
+Material wird produziert und in Verkehr gebracht als:
 
-Bewilligungsverfahren für gentechnisch veränderte Sorten
+- a. Prebasismaterial;
+- b. Basismaterial;
+- c. zertifiziertes Material;
+- d. Handelsmaterial;
+- e. Standardmaterial;
+- f. CAC (Conformitas Agragria Communitatis)-Material.
 
-1 Bewilligungsgesuche für gentechnisch veränderte Sorten sind dem Bundesamt ein-
+<sup>2</sup> Anerkanntes Material umfasst Prebasis‑, Basis- und zertifiziertes Material.
 
-zureichen.
-2 Die Gesuchsunterlagen müssen zusätzlich zu den Anforderungen dieser Verord-
+<sup>3</sup> Das WBF kann die Produktion und das Inverkehrbringen bei bestimmten Arten auf gewisse Kategorien beschränken.
 
-nung auch diejenigen nach Artikel 28 der Freisetzungsverordnung vom 10. September 200821 erfüllen.22
-3 Das Bundesamt leitet und koordiniert das Bewilligungsverfahren unter Berücksichtigung der Freisetzungsverordnung. Es führt die für die Erteilung der Bewilligung
-allenfalls erforderlichen Freilandprüfungen nur durch, wenn dabei die Anforderungen der Freisetzungsverordnung erfüllt sind.23
-16
-17
-18
-19
-20
-21
-22
-23
+<sup>4</sup> Für Prebasismaterial von bestimmten Arten kann es die Verwendung von Synonymen gestatten.
 
-6
+<sup>5</sup> Es legt spezifische Anforderungen an die verschiedenen Kategorien fest.
 
-Eingefügt durch Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4921).
-Eingefügt durch Anhang 5 Ziff. 3 der Freisetzungsverordnung vom 25. Aug. 1999,
-in Kraft seit 1. Nov. 1999 (AS 1999 2748).
-Fassung gemäss Ziff. I der V vom 5. Juni 2000, in Kraft seit 1. Juli 2000 (AS 2000 1646).
-Fassung gemäss Ziff. I der V vom 5. Juni 2000, in Kraft seit 1. Juli 2000 (AS 2000 1646).
-Eingefügt durch Anhang 5 Ziff. 3 der Freisetzungsverordnung vom 25. Aug. 1999,
-in Kraft seit 1. Nov. 1999 (AS 1999 2748).
-SR 814.911
-Fassung gemäss Anhang 5 Ziff. 10 der Freisetzungsverordnung vom 10. Sept. 2008,
-in Kraft seit 1. Okt. 2008 (AS 2008 4377).
-Fassung gemäss Anhang 5 Ziff. 10 der Freisetzungsverordnung vom 10. Sept. 2008,
-in Kraft seit 1. Okt. 2008 (AS 2008 4377).
+###### Art. 11 Anerkennung von Material
 
-Saatgut-Verordnung
+<sup>1</sup>
 
-916.151
+Zur Anerkennung kann nur gelangen:
 
-4 Das Bundesamt erteilt die Bewilligung für das Inverkehrbringen nur, wenn:
+- a. Prebasis‑, Basis- und zertifiziertes Material;
+- b. Material einer Sorte, die in einem Sortenkatalog oder einer Sortenliste eingetragen ist, oder Material einer Kandidatensorte;
+- c. Material, das direkt von Material einer höheren Kategorie nach den artenspezifischen Abstammungsregeln abstammt;
+- d.[^28] Material, das von Vermehrungsbeständen stammt, welche die Anforderungen in Bezug auf die Produktion erfüllen;
+- e.[^29] Material, das den Beschaffenheitsanforderungen seiner Kategorie entspricht.
 
-a.
+<sup>1bis</sup> Das WBF kann vorsehen, dass Material von Sorten, die in einem ausländischen oder internationalen Katalog oder einer ausländischen oder internationalen Liste aufgenommen oder zur Aufnahme angemeldet sind, anerkannt werden kann, wenn die Bestimmungen für die Aufnahme der Sorten in einen solchen Katalog oder eine solche Liste mit den Bestimmungen dieser Verordnung und den gestützt darauf erlassenen Rechtsvorschriften gleichwertig sind.[^30]
 
-die Anforderungen dieser Verordnung und der Freisetzungsverordnung erfüllt sind;
+<sup>2</sup> Es legt spezifische Abstammungsregeln sowie Anforderungen an Pflanzenbestände und Materialposten fest.[^31]
 
-b.
+<sup>3</sup> Es regelt das Verfahren für die Anerkennung von Materialposten.
 
-diese Sorte gegebenenfalls von den zuständigen Behörden auch für das Inverkehrbringen als Lebensmittel oder Futtermittel bewilligt worden ist.
+###### Art. 12 Produktion von anerkanntem Material
 
-5 Soweit die Voraussetzungen nach Artikel 148a Absatz 1 des LwG erfüllt sind,
+<sup>1</sup> Wer anerkanntes Material produzieren will, muss um eine Zulassung im Sinne von Artikel 160 Absatz 2 des LwG ersuchen.
 
-kann das Bundesamt die Bewilligung verweigern, mit Auflagen oder Bedingungen
-versehen oder für eine sich bereits im Handel befindende gentechnisch veränderte
-Sorte zurückziehen.24
+<sup>2</sup> Zur Produktion von anerkanntem Material wird zugelassen, wer über Personal und Ausrüstungen verfügt, die eine zufrieden stellende Arbeitsqualität auf allen Produktionsstufen sicherstellen.
 
-3. Abschnitt:
-Anerkennung, Produktion, Inverkehrbringen und
-Verwendungsverbot25
-Art. 10
+<sup>3</sup> Das WBF legt die entsprechenden Anforderungen an die produzierenden Betriebe fest und regelt das Zulassungsverfahren.
 
-Materialkategorien
+<sup>4</sup> Es legt Bedingungen für die Produktion von Mischungen fest.
 
-1 Material wird produziert und in Verkehr gebracht als:
+###### Art. 13 Produktion von nicht anerkanntem Material
 
-a.
+<sup>1</sup> Das WBF kann spezifische Anforderungen für die Produktion von Handelsmaterial, Standardmaterial, CAC-Material oder für Mischungen und Materialposten dieser Kategorien festlegen.
 
-Prebasismaterial;
+<sup>2</sup> Es kann Betriebe, die bestimmte Arten produzieren, der Zulassungspflicht unterstellen und Anforderungen an die Produktionsparzellen festlegen. Es regelt das entsprechende Verfahren.
 
-b.
+###### Art. 14 Voraussetzungen für das Inverkehrbringen
 
-Basismaterial;
+<sup>1</sup>
 
-c.
+Material darf in Verkehr gebracht werden, wenn:
 
-zertifiziertes Material;
+- a.[^32] es die für die jeweilige Art und Kategorie festgelegten Anforderungen erfüllt;
+- b. es den in der Pflanzenschutzgesetzgebung genannten Anforderungen genügt; und
+- c.[^33] die betreffende Sorte in einem Sortenkatalog aufgeführt ist, sofern für die betreffende Art ein solcher besteht, oder, bei Arten, für die eine Sortenliste geführt wird, wenn die Sorte darin aufgeführt ist.
 
-d.
+<sup>1bis</sup> Das WBF kann vorsehen, dass Material von Sorten, die in einem ausländischen oder internationalen Katalog oder einer ausländischen oder internationalen Liste aufgenommen oder zur Aufnahme angemeldet sind, in den Verkehr gebracht werden darf, wenn die Bestimmungen für die Aufnahme der Sorten in einen solchen Katalog oder eine solche Liste mit den Bestimmungen dieser Verordnung und den gestützt darauf erlassenen Rechtsvorschriften gleichwertig sind.[^34]
 
-Handelsmaterial;
+<sup>2</sup> Das WBF kann für die Erhaltung und Nutzung phytogenetischer Ressourcen für Ernährung und Landwirtschaft, sowie für Kandidatensorten, die Forschung und bestimmte Verwendungszwecke zweitrangiger Bedeutung Ausnahmen vorsehen.
 
-e.
+<sup>3</sup> Bei vorübergehenden generellen Versorgungsschwierigkeiten kann das Bundesamt gestatten, dass Aushilfsmaterial in Verkehr gebracht wird, das den jeweiligen Anforderungen nicht voll entspricht.
 
-Standardmaterial;
+<sup>4</sup> Material darf nur in Verkehr gebracht werden, wenn es gemäss den Bestimmungen nach Artikel 17 verpackt und etikettiert ist.
 
-f.
+<sup>5</sup> Das WBF legt Regeln für den Zeitraum fest, während dem Material einer Sorte nach Ablauf ihrer Aufnahme in den Sortenkatalog noch in Verkehr gebracht werden darf.
 
-CAC (Conformitas Agragria Communitatis)-Material.
+<sup>6</sup> Für das Inverkehrbringen von pflanzlichem Vermehrungsmaterial, dessen Entwicklung auf genutzten genetischen Ressourcen oder auf sich darauf beziehendem traditionellem Wissen basiert, bleiben die Bestimmungen der Nagoya-Verordnung vom 11. Dezember 2015[^35] vorbehalten.[^36]
 
-2 Anerkanntes Material umfasst Prebasis-, Basis- und zertifiziertes Material.
-3 Das WBF kann die Produktion und das Inverkehrbringen bei bestimmten Arten auf
+###### Art. 14a[^37] Verunreinigungen mit gentechnisch veränderten Organismen
 
-gewisse Kategorien beschränken.
-4 Für Prebasismaterial von bestimmten Arten kann es die Verwendung von Synony-
+<sup>1</sup> Wer nicht gentechnisch verändertes Material in Verkehr bringt, hat alle zumutbaren Vorkehrungen zu treffen, um eine Verunreinigung mit gentechnisch veränderten Organismen zu verhindern. Wer solches Material einführt und an Dritte abgibt, muss zu diesem Zweck namentlich über ein geeignetes Qualitätssicherungssystem verfügen. Dem Bundesamt ist auf Verlangen Einsicht in sämtliche Massnahmen der Qualitätssicherung zu gewähren.
 
-men gestatten.
-5 Es legt spezifische Anforderungen an die verschiedenen Kategorien fest.
+<sup>2</sup> Wer bewilligtes gentechnisch verändertes Material in Verkehr bringen will, hat alle Massnahmen nach Absatz 1 zu treffen, um eine Verunreinigung mit nicht bewilligten gentechnisch veränderten Organismen zu verhindern.
 
-Art. 11
+<sup>3</sup>
 
-Anerkennung von Material
+Ein Posten Material, der weniger als 0,5 Prozent Material einer nicht bewilligten gentechnisch veränderten Sorte enthält und dessen Umweltverträglichkeit nach der Freisetzungsverordnung vom 10. September 2008[^38] oder in einem gleichwertigen ausländischen Verfahren unter vergleichbaren Bedingungen festgestellt worden ist, darf ohne Bewilligung nach Artikel 9*a*in Verkehr gebracht werden, falls:[^39]
 
-1 Zur Anerkennung kann nur gelangen:
+- a.[^40] die gentechnisch veränderten Organismen nach Artikel 22 der Lebensmittel- und Gebrauchsgegenständeverordnung vom 23. November 2005[^41] bewilligt sind, sofern die entsprechende Sorte zur Herstellung von Lebensmitteln, Zusatzstoffen oder Verarbeitungshilfsstoffen nach der Lebensmittel- und Gebrauchsgegenständeverordnung oder von Produkten, die dazu verarbeitet werden, bestimmt ist; oder
+- b. die gentechnisch veränderten Organismen in der GVO-Futtermittelliste nach Artikel 6 Absatz 1 der Futtermittel-Verordnung vom 26. Mai 1999[^42] enthalten sind, wenn die entsprechende Sorte zur Herstellung von Ausgangsprodukten oder Einzelfuttermittel nach der Futtermittel-Verordnung bestimmt ist; oder
+- c. die entsprechende Sorte nur zur Herstellung von nachwachsendem Rohstoff bestimmt ist oder nur im produzierenden Gartenbau verwendet wird.
 
-24
-25
+<sup>4</sup> Das Bundesamt veröffentlicht nach Zustimmung des Bundesamt für Umwelt (BAFU)[^43] und des Bundesamtes für Gesundheit ein Verzeichnis derjenigen gentechnisch veränderten Organismen, die die Anforderungen nach Absatz 3 erfüllen.[^44]
 
-a.
+<sup>5</sup> Gilt für eine Art eine höhere minimale Sortenreinheit als 99,5 Prozent, verringert sich die Toleranz entsprechend.
 
-Prebasis-, Basis- und zertifiziertes Material;
+<sup>6</sup> Das Bundesamt kann die Analysemethoden zur Kontrolle des Anteils an gentechnisch verändertem Material bestimmen.
 
-b.
+<sup>7</sup> Besteht Grund zur Annahme, dass ein gentechnisch veränderter Organismus nach Absatz 3 die Umwelt oder mittelbar den Menschen gefährdet, so hebt das Bundesamt mit Zustimmung des BAFU für den entsprechenden gentechnisch veränderten Organismus die Toleranz auf.
 
-Material einer Sorte, die in einem Sortenkatalog oder einer Sortenliste eingetragen ist, oder Material einer Kandidatensorte;
+###### Art. 15 Einfuhr von im Ausland produziertem Material[^45]
 
-Eingefügt durch Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4921).
-Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4921).
+<sup>1</sup>
 
-7
+Im Ausland produziertes Material darf eingeführt werden, wenn:[^46]
 
-916.151
-c.
+- a. die Anforderungen des Herkunftslandes in Bezug auf die Produktion und das Inverkehrbringen als mit den Anforderungen dieser Verordnung und den hierauf erlassenen Vorschriften gleichwertig anerkannt sind;
+- b.[^47] die Sorte in den Sortenkatalog oder die Sortenliste aufgenommen worden ist;
+- c.[^48] es sich um eine Ausnahme nach Artikel 14 Absatz 2 handelt.
 
-Landwirtschaft
+<sup>2</sup> Das Bundesamt führt eine Liste der Länder, deren Anforderungen nach Absatz 1 Buchstabe a als gleichwertig anerkannt werden.
 
-Material, das direkt von Material einer höheren Kategorie nach den artenspezifischen Abstammungsregeln abstammt;
+<sup>3</sup> Das WBF kann vorsehen, dass Material von Sorten, die in einem ausländischen oder internationalen Katalog oder einer ausländischen oder internationalen Liste aufgenommen oder zur Aufnahme angemeldet sind, eingeführt werden kann, wenn die Bestimmungen für die Aufnahme der Sorten in einen solchen Katalog oder eine solche Liste mit den Bestimmungen dieser Verordnung und den gestützt darauf erlassenen Rechtsvorschriften gleichwertig sind.[^49]
 
-d.26 Material, das von Vermehrungsbeständen stammt, welche die Anforderungen in Bezug auf die Produktion erfüllen;
-e.27 Material, das den Beschaffenheitsanforderungen seiner Kategorie entspricht.
-1bis Das WBF kann vorsehen, dass Material von Sorten, die in einem ausländischen
-oder internationalen Katalog oder einer ausländischen oder internationalen Liste
-aufgenommen oder zur Aufnahme angemeldet sind, anerkannt werden kann, wenn
-die Bestimmungen für die Aufnahme der Sorten in einen solchen Katalog oder eine
-solche Liste mit den Bestimmungen dieser Verordnung und den gestützt darauf
-erlassenen Rechtsvorschriften gleichwertig sind.28
-2 Es legt spezifische Abstammungsregeln sowie Anforderungen an Pflanzenbestände
+<sup>4</sup> Wenn die Anforderungen des Herkunftslandes den Bedingungen nach Absatz 1 Buchstabe a nicht entsprechen, kann das WBF die Einfuhr von Material bestimmter Kategorien einer Bewilligungspflicht unterstellen. Das Bundesamt bewilligt die Einfuhr von Material, das den Anforderungen dieser Verordnung und den hierauf erlassenen Vorschriften entspricht.
 
-und Materialposten fest.29
-3 Es regelt das Verfahren für die Anerkennung von Materialposten.
+###### Art. 16[^50] Zulassungspflicht
 
-Art. 12
+Das WBF kann Händler, die Material von besonders wichtigen Arten in Verkehr bringen, der Zulassungspflicht unterstellen.
 
-Produktion von anerkanntem Material
+###### Art. 17 Kennzeichnung und Verpackung
 
-1 Wer anerkanntes Material produzieren will, muss um eine Zulassung im Sinne von
+<sup>1</sup> Anerkanntes Material darf nur mit einer offiziellen Etikette versehen in Verkehr gebracht werden. Die Angaben auf dieser Etikette müssen unverwischbar und in einer der Amtssprachen verfasst sein.
 
-Artikel 160 Absatz 2 des LwG ersuchen.
-2 Zur Produktion von anerkanntem Material wird zugelassen, wer über Personal und
+<sup>2</sup> Das WBF kann verlangen, dass nicht anerkanntes Material nur mit einer offiziellen Etikette versehen oder von einem Lieferantendokument begleitet in Verkehr gebracht wird.
 
-Ausrüstungen verfügt, die eine zufrieden stellende Arbeitsqualität auf allen Produktionsstufen sicherstellen.
-3 Das WBF legt die entsprechenden Anforderungen an die produzierenden Betriebe
+<sup>3</sup> Jede chemische Beizung oder andere Behandlung von Material muss entweder auf der offiziellen Etikette oder auf einer Etikette des Lieferanten oder auf der Verpackung nach den Bestimmungen der Pflanzenschutzmittel-Verordnung vom 23. Juni 1999[^51] erwähnt werden.[^52]
 
-fest und regelt das Zulassungsverfahren.
-4 Es legt Bedingungen für die Produktion von Mischungen fest.
+<sup>4</sup> Die Etiketten von Packungen mit Aushilfsmaterial müssen den Hinweis enthalten, dass es sich um Material handelt, das geringeren Anforderungen entspricht.
 
-Art. 13
+<sup>4bis</sup> Etiketten von Packungen mit gentechnisch verändertem Material müssen den Hinweis «X gentechnisch verändert» oder «X genetisch verändert» enthalten. Auf den Hinweis kann verzichtet werden bei Packungen von Material, die unbeabsichtigte Spuren von bewilligten oder nach Artikel 14*a* Absatz 3 zugelassenen gentechnisch veränderten Organismen enthalten und deren Anteil nicht 0,5 Prozent überschreitet.[^53]
 
-Produktion von nicht anerkanntem Material
+<sup>5</sup> Die Verpackungen von anerkanntem Material müssen derart verschlossen werden, dass der Verschluss oder die Etikette beim Öffnen der Verpackung beschädigt wird.
 
-1 Das
+<sup>6</sup> Das WBF kann weitere Anforderungen in Bezug auf Kennzeichnung, Verpackung und Verschluss festlegen. Es kann bei bestimmten Arten Ausnahmen für Verpackung und Verschluss vorsehen.
 
-WBF kann spezifische Anforderungen für die Produktion von Handelsmaterial, Standardmaterial, CAC-Material oder für Mischungen und Materialposten dieser Kategorien festlegen.
+###### Art. 17a[^54] Verwendungsverbot
 
-2 Es kann Betriebe, die bestimmte Arten produzieren, der Zulassungspflicht unter-
+Wird eine Sorte gemäss Artikel 8 Buchstabe d oder e aus dem Sortenkatalog gestrichen oder wird die Bewilligung für eine gentechnisch veränderte Sorte verweigert oder zurückgezogen, so kann das Bundesamt ein unverzügliches Verwendungsverbot für die betreffende Sorte erlassen, wenn Nebenwirkungen mit schwerwiegenden Folgen zu erwarten sind.
 
-stellen und Anforderungen an die Produktionsparzellen festlegen. Es regelt das entsprechende Verfahren.
+# 4. Abschnitt: …
 
-26
-27
-28
-29
+###### Art. 18[^55]
 
-8
+###### Art. 18a[^56]
 
-Fassung gemäss Ziff. I der V vom 12. Mai 2010, in Kraft seit 1. Juli 2010
-(AS 2010 2327).
-Fassung gemäss Ziff. I der V vom 12. Mai 2010, in Kraft seit 1. Juli 2010
-(AS 2010 2327).
-Eingefügt durch Ziff. I der V vom 12. Mai 2010, in Kraft seit 1. Juli 2010
-(AS 2010 2327).
-Fassung gemäss Ziff. I der V vom 12. Mai 2010, in Kraft seit 1. Juli 2010
-(AS 2010 2327).
+# 5. Abschnitt: Statistik und Einspracheverfahren
 
-Saatgut-Verordnung
+###### Art. 19 Umsatzstatistik
 
-Art. 14
+Auf Verlangen des Bundesamtes sind die Produzenten und Produzentinnen sowie Betriebe, welche Material produzieren, aufbereiten oder in Verkehr bringen, verpflichtet, Angaben über die in Verkehr gebrachten Mengen zu machen, insbesondere wenn es sich um genetisch veränderte Sorten handelt.
 
-916.151
+###### Art. 20 Einspracheverfahren
 
-Voraussetzungen für das Inverkehrbringen
+Das WBF kann ein Einspracheverfahren gegen erstinstanzliche Verfügungen für Kontrollen im Zusammenhang mit dem Vollzug dieser Verordnung und den gestützt darauf erlassenen Vorschriften festlegen.
 
-1 Material darf in Verkehr gebracht werden, wenn:
+# 6. Abschnitt: Schlussbestimmungen
 
-a.30 es die für die jeweilige Art und Kategorie festgelegten Anforderungen erfüllt;
-b.
+###### Art. 21 Kompetenzen des WBF
 
-es den in der Pflanzenschutzgesetzgebung genannten Anforderungen genügt;
-und
+<sup>1</sup> Das WBF erlässt die Vollzugsvorschriften für diese Verordnung. Es berücksichtigt die entsprechenden Vorschriften und Normen der internationalen Organisationen.
 
-c.31 die betreffende Sorte in einem Sortenkatalog aufgeführt ist, sofern für die
-betreffende Art ein solcher besteht, oder, bei Arten, für die eine Sortenliste
-geführt wird, wenn die Sorte darin aufgeführt ist.
-1bis Das WBF kann vorsehen, dass Material von Sorten, die in einem ausländischen
-oder internationalen Katalog oder einer ausländischen oder internationalen Liste
-aufgenommen oder zur Aufnahme angemeldet sind, in den Verkehr gebracht werden
-darf, wenn die Bestimmungen für die Aufnahme der Sorten in einen solchen Katalog
-oder eine solche Liste mit den Bestimmungen dieser Verordnung und den gestützt
-darauf erlassenen Rechtsvorschriften gleichwertig sind.32
-2 Das WBF kann für die Erhaltung und Nutzung phytogenetischer Ressourcen für
+<sup>2</sup> Es kann die kantonalen Polizeibehörden mit der Durchführung bestimmter Kontrollen beauftragen.
 
-Ernährung und Landwirtschaft, sowie für Kandidatensorten, die Forschung und
-bestimmte Verwendungszwecke zweitrangiger Bedeutung Ausnahmen vorsehen.
-3 Bei vorübergehenden generellen Versorgungsschwierigkeiten kann das Bundesamt
+###### Art. 22 Kompetenzen des Bundesamtes
 
-gestatten, dass Aushilfsmaterial in Verkehr gebracht wird, das den jeweiligen Anforderungen nicht voll entspricht.
-4 Material darf nur in Verkehr gebracht werden, wenn es gemäss den Bestimmungen
+<sup>1</sup> Das Bundesamt vollzieht diese Verordnung und die gestützt darauf erlassenen Vorschriften.
 
-nach Artikel 17 verpackt und etikettiert ist.
-5 Das WBF legt Regeln für den Zeitraum fest, während dem Material einer Sorte
+<sup>2</sup> Es kann die Zollorgane und kantonalen Vollzugsbehörden zur Mithilfe bei der Kontrolltätigkeit beiziehen.
 
-nach Ablauf ihrer Aufnahme in den Sortenkatalog noch in Verkehr gebracht werden
-darf.
-Art. 14a33
+<sup>3</sup> Es kann technische Komitees von Vertreterinnen oder Vertretern der interessierten Kreise ernennen, die es beim Vollzug dieser Verordnung und der gestützt darauf erlassenen Vorschriften beraten.
 
-Verunreinigungen mit gentechnisch veränderten Organismen
+<sup>4</sup> Es kann auf Kosten der Betriebe, die Material anerkennen lassen, produzieren oder in Verkehr bringen, Proben nehmen, nehmen lassen oder einfordern und sie untersuchen oder untersuchen lassen.
 
-1 Wer nicht gentechnisch verändertes Material in Verkehr bringt, hat alle zumut-
+<sup>5</sup> Es kann gewisse Aufgaben an unabhängige Kontrollorgane delegieren. Die Kontrollorgane dürfen zur Deckung ihrer Kosten angemessene Gebühren erheben.
 
-baren Vorkehrungen zu treffen, um eine Verunreinigung mit gentechnisch veränderten Organismen zu verhindern. Wer solches Material einführt und an Dritte
-abgibt, muss zu diesem Zweck namentlich über ein geeignetes Qualitätssicherungssystem verfügen. Dem Bundesamt ist auf Verlangen Einsicht in sämtliche Massnahmen der Qualitätssicherung zu gewähren.
+###### Art. 23[^57]
 
-30
-31
-32
-33
+###### Art. 23a[^58]
 
-Fassung gemäss Ziff. I der V vom 12. Mai 2010, in Kraft seit 1. Juli 2010
-(AS 2010 2327).
-Fassung gemäss Ziff. I der V vom 12. Mai 2010, in Kraft seit 1. Juli 2010
-(AS 2010 2327).
-Eingefügt durch Ziff. I der V vom 12. Mai 2010, in Kraft seit 1. Juli 2010
-(AS 2010 2327).
-Eingefügt durch Ziff. I der V vom 5. Juni 2000, in Kraft seit 1. Juli 2000 (AS 2000 1646).
-
-9
-
-916.151
-
-Landwirtschaft
-
-2 Wer bewilligtes gentechnisch verändertes Material in Verkehr bringen will, hat alle
-
-Massnahmen nach Absatz 1 zu treffen, um eine Verunreinigung mit nicht bewilligten gentechnisch veränderten Organismen zu verhindern.
-3 Ein Posten Material, der weniger als 0,5 Prozent Material einer nicht bewilligten
-
-gentechnisch veränderten Sorte enthält und dessen Umweltverträglichkeit nach der
-Freisetzungsverordnung vom 10. September 200834 oder in einem gleichwertigen
-ausländischen Verfahren unter vergleichbaren Bedingungen festgestellt worden ist,
-darf ohne Bewilligung nach Artikel 9a in Verkehr gebracht werden, falls:35
-a.36 die gentechnisch veränderten Organismen nach Artikel 22 der Lebensmittelund Gebrauchsgegenständeverordnung vom 23. November 200537 bewilligt
-sind, sofern die entsprechende Sorte zur Herstellung von Lebensmitteln, Zusatzstoffen oder Verarbeitungshilfsstoffen nach der Lebensmittel- und Gebrauchsgegenständeverordnung oder von Produkten, die dazu verarbeitet
-werden, bestimmt ist; oder
-b.
-
-die gentechnisch veränderten Organismen in der GVO-Futtermittelliste nach
-Artikel 6 Absatz 1 der Futtermittel-Verordnung vom 26. Mai 199938 enthalten sind, wenn die entsprechende Sorte zur Herstellung von Ausgangsprodukten oder Einzelfuttermittel nach der Futtermittel-Verordnung bestimmt ist; oder
-
-c.
-
-die entsprechende Sorte nur zur Herstellung von nachwachsendem Rohstoff
-bestimmt ist oder nur im produzierenden Gartenbau verwendet wird.
-
-4 Das
-
-Bundesamt veröffentlicht nach Zustimmung des Bundesamt für Umwelt
-(BAFU)39 und des Bundesamtes für Gesundheit ein Verzeichnis derjenigen gentechnisch veränderten Organismen, die die Anforderungen nach Absatz 3 erfüllen.40
-5 Gilt für eine Art eine höhere minimale Sortenreinheit als 99,5 Prozent, verringert
-
-sich die Toleranz entsprechend.
-6 Das Bundesamt kann die Analysemethoden zur Kontrolle des Anteils an gentech-
-
-nisch verändertem Material bestimmen.
-7 Besteht Grund zur Annahme, dass ein gentechnisch veränderter Organismus nach
-
-Absatz 3 die Umwelt oder mittelbar den Menschen gefährdet, so hebt das Bundesamt mit Zustimmung des BAFU für den entsprechenden gentechnisch veränderten
-Organismus die Toleranz auf.
-34
-35
-36
-37
-38
-
-39
-40
-
-10
-
-SR 814.911
-Fassung gemäss Anhang 5 Ziff. 10 der Freisetzungsverordnung vom 10. Sept. 2008,
-in Kraft seit 1. Okt. 2008 (AS 2008 4377).
-Fassung gemäss Anhang 5 Ziff. 10 der Freisetzungsverordnung vom 10. Sept. 2008,
-in Kraft seit 1. Okt. 2008 (AS 2008 4377).
-SR 817.02
-[AS 1999 1780 2748 Anhang 5 Ziff. 6, 2001 3294 Ziff. II 14, 2002 4065, 2003 4927,
-2005 973 2695 Ziff. II 19 5555, 2007 4477 Ziff. IV 70, 2008 3655 4377 Anhang 5 Ziff.
-14, 2009 2599, 2011 2405. AS 2011 5409 Art. 77]. Siehe heute: die V vom 26. Okt. 2011
-(SR 916.307).
-Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
-Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
-Fassung gemäss Ziff. I 5 der V vom 19. Nov. 2003 über die Änderung von Verordnungen
-im Zusammenhang mit dem Gentechnikgesetz, in Kraft seit 1. Jan. 2004 (AS 2003 4793).
-
-Saatgut-Verordnung
-
-Art. 15
-
-916.151
-
-Einfuhr von im Ausland produziertem Material41
-
-1 Im Ausland produziertes Material darf eingeführt werden, wenn:42
-
-a.
-
-die Anforderungen des Herkunftslandes in Bezug auf die Produktion und das
-Inverkehrbringen als mit den Anforderungen dieser Verordnung und den
-hierauf erlassenen Vorschriften gleichwertig anerkannt sind;
-
-b.43 die Sorte in den Sortenkatalog oder die Sortenliste aufgenommen worden ist;
-c.44 es sich um eine Ausnahme nach Artikel 14 Absatz 2 handelt.
-2 Das Bundesamt führt eine Liste der Länder, deren Anforderungen nach Absatz 1
-
-Buchstabe a als gleichwertig anerkannt werden.
-3 Das WBF kann vorsehen, dass Material von Sorten, die in einem ausländischen
-
-oder internationalen Katalog oder einer ausländischen oder internationalen Liste
-aufgenommen oder zur Aufnahme angemeldet sind, eingeführt werden kann, wenn
-die Bestimmungen für die Aufnahme der Sorten in einen solchen Katalog oder eine
-solche Liste mit den Bestimmungen dieser Verordnung und den gestützt darauf
-erlassenen Rechtsvorschriften gleichwertig sind.45
-4 Wenn die Anforderungen des Herkunftslandes den Bedingungen nach Absatz 1
-
-Buchstabe a nicht entsprechen, kann das WBF die Einfuhr von Material bestimmter
-Kategorien einer Bewilligungspflicht unterstellen. Das Bundesamt bewilligt die
-Einfuhr von Material, das den Anforderungen dieser Verordnung und den hierauf
-erlassenen Vorschriften entspricht.
-Art. 1646
-
-Zulassungspflicht
-
-Das WBF kann Händler, die Material von besonders wichtigen Arten in Verkehr
-bringen, der Zulassungspflicht unterstellen.
-Art. 17
-
-Kennzeichnung und Verpackung
-
-1 Anerkanntes Material darf nur mit einer offiziellen Etikette versehen in Verkehr
-
-gebracht werden. Die Angaben auf dieser Etikette müssen unverwischbar und in
-einer der Amtssprachen verfasst sein.
-2 Das WBF kann verlangen, dass nicht anerkanntes Material nur mit einer offiziellen
-
-Etikette versehen oder von einem Lieferantendokument begleitet in Verkehr gebracht wird.
-41
-42
-43
-44
-45
-46
-
-Fassung gemäss Ziff. I der V vom 12. Mai 2010, in Kraft seit 1. Juli 2010
-(AS 2010 2327).
-Fassung gemäss Ziff. I der V vom 12. Mai 2010, in Kraft seit 1. Juli 2010
-(AS 2010 2327).
-Fassung gemäss Ziff. I der V vom 12. Mai 2010, in Kraft seit 1. Juli 2010
-(AS 2010 2327).
-Eingefügt durch Ziff. I der V vom 12. Mai 2010, in Kraft seit 1. Juli 2010
-(AS 2010 2327).
-Fassung gemäss Ziff. I der V vom 12. Mai 2010, in Kraft seit 1. Juli 2010
-(AS 2010 2327).
-Fassung gemäss Ziff. I der V vom 12. Mai 2010, in Kraft seit 1. Juli 2010
-(AS 2010 2327).
-
-11
-
-916.151
-
-Landwirtschaft
-
-3 Jede chemische Beizung oder andere Behandlung von Material muss entweder auf
-
-der offiziellen Etikette oder auf einer Etikette des Lieferanten oder auf der Verpackung nach den Bestimmungen der Pflanzenschutzmittel-Verordnung vom
-23. Juni 199947 erwähnt werden.48
-4 Die Etiketten von Packungen mit Aushilfsmaterial müssen den Hinweis enthalten,
-
-dass es sich um Material handelt, das geringeren Anforderungen entspricht.
-4bis Etiketten von Packungen mit gentechnisch verändertem Material müssen den
-
-Hinweis «X gentechnisch verändert» oder «X genetisch verändert» enthalten. Auf
-den Hinweis kann verzichtet werden bei Packungen von Material, die unbeabsichtigte Spuren von bewilligten oder nach Artikel 14a Absatz 3 zugelassenen gentechnisch veränderten Organismen enthalten und deren Anteil nicht 0,5 Prozent überschreitet.49
-5 Die Verpackungen von anerkanntem Material müssen derart verschlossen werden,
-
-dass der Verschluss oder die Etikette beim Öffnen der Verpackung beschädigt wird.
-6 Das WBF kann weitere Anforderungen in Bezug auf Kennzeichnung, Verpackung
-
-und Verschluss festlegen. Es kann bei bestimmten Arten Ausnahmen für Verpackung und Verschluss vorsehen.
-Art. 17a50
-
-Verwendungsverbot
-
-Wird eine Sorte gemäss Artikel 8 Buchstabe d oder e aus dem Sortenkatalog gestrichen oder wird die Bewilligung für eine gentechnisch veränderte Sorte verweigert
-oder zurückgezogen, so kann das Bundesamt ein unverzügliches Verwendungsverbot für die betreffende Sorte erlassen, wenn Nebenwirkungen mit schwerwiegenden
-Folgen zu erwarten sind.
-
-47
-
-48
-49
-
-50
-
-12
-
-[AS 1999 2045 2748 Anhang 5 Ziff. 4, 2003 4793 Ziff. I 6 5421 Ziff. I, III,
-2004 627 4089, 2005 81. AS 2005 3035 Art. 68]. Siehe heute: die V vom 11. Mai 2010
-(SR 916.161).
-Fassung gemäss Anhang 2 Ziff. 7 der Pflanzenschutzmittel-V vom 23. Juni 1999,
-in Kraft seit 1. Aug. 1999 (AS 1999 2045).
-Eingefügt durch Anhang 5 Ziff. 3 der Freisetzungsverordnung vom 25. Aug. 1999
-(AS 1999 2748). Fassung gemäss Ziff. I 5 der V vom 19. Nov. 2003 über die Änderung
-von Verordnungen im Zusammenhang mit dem Gentechnikgesetz, in Kraft seit 1. Jan.
-2004 (AS 2003 4793).
-Eingefügt durch Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4921).
-
-Saatgut-Verordnung
-
-916.151
-
-4. Abschnitt: …
-Art. 1851
-Art. 18a52
-
-5. Abschnitt: Statistik und Einspracheverfahren
-Art. 19
-
-Umsatzstatistik
-
-Auf Verlangen des Bundesamtes sind die Produzenten und Produzentinnen sowie
-Betriebe, welche Material produzieren, aufbereiten oder in Verkehr bringen, verpflichtet, Angaben über die in Verkehr gebrachten Mengen zu machen, insbesondere
-wenn es sich um genetisch veränderte Sorten handelt.
-Art. 20
-
-Einspracheverfahren
-
-Das WBF kann ein Einspracheverfahren gegen erstinstanzliche Verfügungen für
-Kontrollen im Zusammenhang mit dem Vollzug dieser Verordnung und den gestützt
-darauf erlassenen Vorschriften festlegen.
-
-6. Abschnitt: Schlussbestimmungen
-Art. 21
-
-Kompetenzen des WBF
-
-1 Das WBF erlässt die Vollzugsvorschriften für diese Verordnung. Es berücksichtigt
-
-die entsprechenden Vorschriften und Normen der internationalen Organisationen.
-2 Es kann die kantonalen Polizeibehörden mit der Durchführung bestimmter Kon-
-
-trollen beauftragen.
-Art. 22
-
-Kompetenzen des Bundesamtes
-
-1 Das Bundesamt vollzieht diese Verordnung und die gestützt darauf erlassenen
-
-Vorschriften.
-2 Es kann die Zollorgane und kantonalen Vollzugsbehörden zur Mithilfe bei der
-
-Kontrolltätigkeit beiziehen.
-3 Es kann technische Komitees von Vertreterinnen oder Vertretern der interessierten
-
-Kreise ernennen, die es beim Vollzug dieser Verordnung und der gestützt darauf
-erlassenen Vorschriften beraten.
-51
-52
-
-Aufgehoben durch Ziff. II der V vom 25. Juni 2008, mit Wirkung seit 1. Jan. 2009
-(AS 2008 3809).
-Eingefügt durch Ziff. I der V vom 26. Nov. 2003 (AS 2003 4921). Aufgehoben durch
-Ziff. II der V vom 25. Juni 2008, mit Wirkung seit 1. Jan. 2009 (AS 2008 3809).
-
-13
-
-916.151
-
-Landwirtschaft
-
-4 Es kann auf Kosten der Betriebe, die Material anerkennen lassen, produzieren oder
-
-in Verkehr bringen, Proben nehmen, nehmen lassen oder einfordern und sie untersuchen oder untersuchen lassen.
-5 Es kann gewisse Aufgaben an unabhängige Kontrollorgane delegieren. Die Kon-
-
-trollorgane dürfen zur Deckung ihrer Kosten angemessene Gebühren erheben.
-Art. 2353
-Art. 23a54
-Art. 24
-
-Inkrafttreten
+###### Art. 24 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 1999 in Kraft.
 
-53
-54
-
-14
-
-Aufgehoben durch Ziff. IV 68 der V vom 22. Aug. 2007 zur formellen Bereinigung des
-Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
-Eingefügt durch Ziff. I 5 der V vom 19. Nov. 2003 über die Änderung von Verordnungen
-im Zusammenhang mit dem Gentechnikgesetz (AS 2003 4793). Aufgehoben durch
-Ziff. IV 68 der V vom 22. Aug. 2007 zur formellen Bereinigung des Bundesrechts,
-mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
+[^1]: Fassung gemäss Ziff. I der V vom 12. Mai 2010, in Kraft seit 1. Juli 2010 (AS 2010 2327).
+[^2]: SR 910.1
+[^3]: SR 814.91
+[^4]: Fassung gemäss Ziff. I 5 der V vom 19. Nov. 2003 über die Änderung von Verordnungen im Zusammenhang mit dem Gentechnikgesetz, in Kraft seit 1. Jan. 2004 (AS 2003 4793).
+[^5]: Fassung gemäss Ziff. I der V vom 12. Mai 2010, in Kraft seit 1. Juli 2010 (AS 2010 2327).
+[^6]: Fassung gemäss Ziff. I der V vom 12. Mai 2010, in Kraft seit 1. Juli 2010 (AS 2010 2327).
+[^7]: Fassung gemäss Ziff. I der V vom 12. Mai 2010, in Kraft seit 1. Juli 2010 (AS 2010 2327).
+[^8]: Eingefügt durch Ziff. I der V vom 25. Mai 2011, in Kraft seit 1. Juli 2011 (AS 2011 2399).
+[^9]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2013 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
+[^10]: Fassung gemäss Ziff. I der V vom 25. Mai 2011, in Kraft seit 1. Juli 2011 (AS 2011 2399).
+[^11]: SR 232.16
+[^12]: Eingefügt durch Ziff. I der V vom 8. März 2002, in Kraft seit 1. Juni 2002 (AS 2002 943).
+[^13]: Fassung gemäss Ziff. I der V vom 12. Mai 2010, in Kraft seit 1. Juli 2010 (AS 2010 2327).
+[^14]: Fassung gemäss Ziff. I der V vom 12. Mai 2010, in Kraft seit 1. Juli 2010 (AS 2010 2327).
+[^15]: Eingefügt durch Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4921).
+[^16]: Eingefügt durch Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4921).
+[^17]: Eingefügt durch Anhang 5 Ziff. 3 der Freisetzungsverordnung vom 25. Aug. 1999, in Kraft seit 1. Nov. 1999 (AS 1999 2748).
+[^18]: Fassung gemäss Ziff. I der V vom 5. Juni 2000, in Kraft seit 1. Juli 2000 (AS 2000 1646).
+[^19]: Fassung gemäss Ziff. I der V vom 5. Juni 2000, in Kraft seit 1. Juli 2000 (AS 2000 1646).
+[^20]: Eingefügt durch Anhang 5 Ziff. 3 der Freisetzungsverordnung vom 25. Aug. 1999, in Kraft seit 1. Nov. 1999 (AS 1999 2748).
+[^21]: SR 814.911
+[^22]: Fassung gemäss Anhang 5 Ziff. 10 der Freisetzungsverordnung vom 10. Sept. 2008, in Kraft seit 1. Okt. 2008 (AS 2008 4377).
+[^23]: SR 451.61
+[^24]: Eingefügt durch Anhang Ziff. 6 der Nagoya-Verordnung vom 11. Dez. 2015, in Kraft seit 1. Febr. 2016 (AS 2016 277).
+[^25]: Fassung gemäss Anhang 5 Ziff. 10 der Freisetzungsverordnung vom 10. Sept. 2008, in Kraft seit 1. Okt. 2008 (AS 2008 4377).
+[^26]: Eingefügt durch Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4921).
+[^27]: Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4921).
+[^28]: Fassung gemäss Ziff. I der V vom 12. Mai 2010, in Kraft seit 1. Juli 2010 (AS 2010 2327).
+[^29]: Fassung gemäss Ziff. I der V vom 12. Mai 2010, in Kraft seit 1. Juli 2010 (AS 2010 2327).
+[^30]: Eingefügt durch Ziff. I der V vom 12. Mai 2010, in Kraft seit 1. Juli 2010 (AS 2010 2327).
+[^31]: Fassung gemäss Ziff. I der V vom 12. Mai 2010, in Kraft seit 1. Juli 2010 (AS 2010 2327).
+[^32]: Fassung gemäss Ziff. I der V vom 12. Mai 2010, in Kraft seit 1. Juli 2010 (AS 2010 2327).
+[^33]: Fassung gemäss Ziff. I der V vom 12. Mai 2010, in Kraft seit 1. Juli 2010 (AS 2010 2327).
+[^34]: Eingefügt durch Ziff. I der V vom 12. Mai 2010, in Kraft seit 1. Juli 2010 (AS 2010 2327).
+[^35]: SR 451.61
+[^36]: Eingefügt durch Anhang Ziff. 6 der Nagoya-Verordnung vom 11. Dez. 2015, in Kraft seit 1. Febr. 2016 (AS 2016 277).
+[^37]: Eingefügt durch Ziff. I der V vom 5. Juni 2000, in Kraft seit 1. Juli 2000 (AS 2000 1646).
+[^38]: SR 814.911
+[^39]: Fassung gemäss Anhang 5 Ziff. 10 der Freisetzungsverordnung vom 10. Sept. 2008, in Kraft seit 1. Okt. 2008 (AS 2008 4377).
+[^40]: Fassung gemäss Anhang 5 Ziff. 10 der Freisetzungsverordnung vom 10. Sept. 2008, in Kraft seit 1. Okt. 2008 (AS 2008 4377).
+[^41]: SR 817.02
+[^42]: [AS 1999 1780 2748 Anhang 5 Ziff. 6, 2001 3294 Ziff. II 14, 2002 4065, 2003 4927, 2005 973 2695 Ziff. II 19 5555, 2007 4477 Ziff. IV 70, 2008 3655 4377 Anhang 5 Ziff. 14, 2009 2599, 2011 2405. AS 2011 5409 Art. 77]. Siehe heute: die V vom 26. Okt. 2011 (SR 916.307).
+[^43]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) angepasst.
+[^44]: Fassung gemäss Ziff. I 5 der V vom 19. Nov. 2003 über die Änderung von Verordnungen im Zusammenhang mit dem Gentechnikgesetz, in Kraft seit 1. Jan. 2004 (AS 2003 4793).
+[^45]: Fassung gemäss Ziff. I der V vom 12. Mai 2010, in Kraft seit 1. Juli 2010 (AS 2010 2327).
+[^46]: Fassung gemäss Ziff. I der V vom 12. Mai 2010, in Kraft seit 1. Juli 2010 (AS 2010 2327).
+[^47]: Fassung gemäss Ziff. I der V vom 12. Mai 2010, in Kraft seit 1. Juli 2010 (AS 2010 2327).
+[^48]: Eingefügt durch Ziff. I der V vom 12. Mai 2010, in Kraft seit 1. Juli 2010 (AS 2010 2327).
+[^49]: Fassung gemäss Ziff. I der V vom 12. Mai 2010, in Kraft seit 1. Juli 2010 (AS 2010 2327).
+[^50]: Fassung gemäss Ziff. I der V vom 12. Mai 2010, in Kraft seit 1. Juli 2010 (AS 2010 2327).
+[^51]: [AS 1999 2045 2748 Anhang 5 Ziff. 4, 2003 4793 Ziff. I 6 5421 Ziff. I, III, 2004 627 4089, 2005 81. AS 2005 3035 Art. 68]. Siehe heute: die V vom 11. Mai 2010 (SR 916.161).
+[^52]: Fassung gemäss Anhang 2 Ziff. 7 der Pflanzenschutzmittel-V vom 23. Juni 1999, in Kraft seit 1. Aug. 1999 (AS 1999 2045).
+[^53]: Eingefügt durch Anhang 5 Ziff. 3 der Freisetzungsverordnung vom 25. Aug. 1999 (AS 1999 2748). Fassung gemäss Ziff. I 5 der V vom 19. Nov. 2003 über die Änderung von Verordnungen im Zusammenhang mit dem Gentechnikgesetz, in Kraft seit 1. Jan. 2004 (AS 2003 4793).
+[^54]: Eingefügt durch Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4921).
+[^55]: Aufgehoben durch Ziff. II der V vom 25. Juni 2008, mit Wirkung seit 1. Jan. 2009 (AS 2008 3809).
+[^56]: Eingefügt durch Ziff. I der V vom 26. Nov. 2003 (AS 2003 4921). Aufgehoben durch Ziff. II der V vom 25. Juni 2008, mit Wirkung seit 1. Jan. 2009 (AS 2008 3809).
+[^57]: Aufgehoben durch Ziff. IV 68 der V vom 22. Aug. 2007 zur formellen Bereinigung des Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
+[^58]: Eingefügt durch Ziff. I 5 der V vom 19. Nov. 2003 über die Änderung von Verordnungen im Zusammenhang mit dem Gentechnikgesetz (AS 2003 4793). Aufgehoben durch Ziff. IV 68 der V vom 22. Aug. 2007 zur formellen Bereinigung des Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
