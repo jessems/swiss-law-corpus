@@ -3,17 +3,17 @@ jurisdiction: "OW"
 number: "141.112"
 title: "Ausführungsbestimmungen über die Anstellungsbefugnisse und das Personaldossier"
 lang: "de"
-version: "2015-05-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/141.112/versions/959/show_as_json"
+version: "2016-02-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/141.112/versions/1043/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13575"
 format: "lexwork"
 ---
 
 141.112
 
-Ausführungsbestimmungen<br>über die Anstellungsbefugnisse
+Ausführungsbestimmungen<br>über die Anstellungsbefugnisse und das Personaldossier \*
 
-vom 22.06.1999 (Stand 01.05.2015)
+vom 22.06.1999 (Stand 01.02.2016)
 
 Der Regierungsrat des Kantons Obwalden,
 
@@ -63,7 +63,7 @@ beschliesst:
 
 <sup>3</sup> Soll eine Anstellung durch die für die Anstellung zuständige Stelle gekündigt werden, so ist das Personalamt von Beginn weg beizuziehen. Es begleitet sämtliche Verfahrensschritte.
 
-# 2. Verfahren
+# 2. Anstellungsverfahren \*
 
 ###### Art. 5a \* Prüfung der Stellenbesetzung
 
@@ -88,6 +88,43 @@ beschliesst:
 <sup>4</sup> Die anstellende Stelle informiert in Absprache mit dem Personalamt verwaltungsintern und in Absprache mit der Staatskanzlei die Öffentlichkeit. \*
 
 <sup>5</sup> Die Einführung und Begleitung neuer Angestellter am Arbeitsplatz erfolgt durch die Vorgesetzten. Das Personalamt sorgt für die allgemeine Information über Rechte und Pflichten der Angestellten und die Leistungen des Arbeitgebers. \*
+
+# 2a. Personaldossier \*
+
+###### Art. 7a \* Führung des Personaldossiers
+
+<sup>1</sup> Als Personalakten oder Personaldaten gelten alle Dokumente zu einem bestimmten Arbeitsverhältnis, die vom Arbeitgeber im Personaldossier in elektronischer Form oder in Papierform aufbewahrt werden.
+
+<sup>2</sup> Die Personaldossiers der Mitarbeitenden können in Haupt- und Nebendossier unterteilt werden.
+
+<sup>3</sup> Das Personalamt führt während der Dauer des Arbeitsverhältnisses für alle Mitarbeitenden ein einheitlich strukturiertes Personaldossier (Hauptdossier), welches laufend nachzuführen ist. Die Führung hat nach allgemein anerkannten Regeln zu erfolgen.
+
+<sup>4</sup> Die Lohnadministration kann ein Nebendossier mit den Daten betreffend Lohnerfassung und -auszahlung führen.
+
+<sup>5</sup> Die direkten Vorgesetzten können pro Mitarbeitenden ein Nebendossier mit folgendem Inhalt führen:
+
+- a. Kopien der Mitarbeiterbeurteilungen;
+- b. Kopie des Anstellungsvertrags und der Stellenbeschreibung;
+- c. Tabellen zur Arbeitszeit- und Abwesenheitskontrolle;
+- d. Akten über Aus- und Weiterbildungen.
+
+###### Art. 7b \* Inhalt des Personaldossiers
+
+<sup>1</sup> Das Personaldossier darf nur Daten enthalten, die für die Durchführung des Arbeitsverhältnisses erforderlich sind. Haupt- und Nebendossier sind periodisch – in der Regel jedes zweite Jahr – dahingehend zu überprüfen.
+
+<sup>2</sup> Das Führen von Personalakten ausserhalb von Haupt- und Nebendossier ist untersagt. Ausgenommen davon sind Notizen, die ausschliesslich zum eigenen Gebrauch, als persönliche Arbeitshilfe oder Gedächtnisstütze bestimmt sind.
+
+###### Art. 7c \* Auskunfts- und Einsichtsrecht
+
+<sup>1</sup> Mitarbeitende haben das Recht auf Auskunft über den Inhalt ihres Personaldossiers. Wird ein Auskunftsgesuch gestellt, so darf die Auskunft nur ausnahmsweise beschränkt, verweigert oder aufgeschoben werden, wenn überwiegend private oder öffentliche Interessen entgegenstehen.
+
+<sup>2</sup> Vorgesetzte erhalten auf Anfrage Einsicht in die Personaldossiers (Hauptdossier) ihrer Mitarbeitenden.
+
+###### Art. 7d \* Aufbewahrung des Personaldossiers
+
+<sup>1</sup> Personalakten sind vor dem Zugriff, der Einsichtnahme und vor Veränderung durch unbefugte Personen zu schützen.
+
+<sup>2</sup> Bei Beendigung des Arbeitsverhältnisses werden die Haupt- und Nebendossiers während zehn Jahren durch das Personalamt aufbewahrt. Nach Ablauf der Aufbewahrungsfrist werden die Personaldossiers dem Staatsarchiv angeboten. Der Datenschutz und die Datensicherheit sind zu gewährleisten.
 
 # 3. Übergangs- und Schlussbestimmungen
 
@@ -114,7 +151,8 @@ Ursprüngliche Fundstelle: OGS 1999, 86
 geändert durch
 
 - Nachtrag vom 4. Dezember 2012, in Kraft seit 1. Januar 2013 (OGS 2012, 74),
-- Nachtrag vom 17. März 2015, in Kraft seit 1. Mai 2015 (OGS 2015, 16)
+- Nachtrag vom 17. März 2015, in Kraft seit 1. Mai 2015 (OGS 2015, 16),
+- Nachtrag vom 19. Januar 2016, in Kraft seit 1. Februar 2016 (OGS 2016, 3)
 
 OGS 1999, 86
 
@@ -132,21 +170,35 @@ OGS 1999, 86
 | 04.12.2012 | 01.01.2013 | Art. 7 Abs. 5 | eingefügt | OGS 2012, 74 |
 | 17.03.2015 | 01.05.2015 | Art. 4 Abs. 1 | geändert | OGS 2015, 16 |
 | 17.03.2015 | 01.05.2015 | Art. 5a | eingefügt | OGS 2015, 16 |
+| 19.01.2016 | 01.02.2016 | Erlasstitel | geändert | OGS 2016. 3 |
+| 19.01.2016 | 01.02.2016 | Titel 2. | geändert | OGS 2016. 3 |
+| 19.01.2016 | 01.02.2016 | Titel 2a. | eingefügt | OGS 2016. 3 |
+| 19.01.2016 | 01.02.2016 | Art. 7a | eingefügt | OGS 2016. 3 |
+| 19.01.2016 | 01.02.2016 | Art. 7b | eingefügt | OGS 2016. 3 |
+| 19.01.2016 | 01.02.2016 | Art. 7c | eingefügt | OGS 2016. 3 |
+| 19.01.2016 | 01.02.2016 | Art. 7d | eingefügt | OGS 2016. 3 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 22.06.1999 | 01.07.1999 | Erstfassung | OGS 1999, 86 |
+| Erlasstitel | 19.01.2016 | 01.02.2016 | geändert | OGS 2016. 3 |
 | Art. 1 Abs. 1 | 04.12.2012 | 01.01.2013 | geändert | OGS 2012, 74 |
 | Art. 2 | 04.12.2012 | 01.01.2013 | totalrevidiert | OGS 2012, 74 |
 | Art. 3 | 04.12.2012 | 01.01.2013 | totalrevidiert | OGS 2012, 74 |
 | Art. 4 Abs. 1 | 17.03.2015 | 01.05.2015 | geändert | OGS 2015, 16 |
+| Titel 2. | 19.01.2016 | 01.02.2016 | geändert | OGS 2016. 3 |
 | Art. 5a | 17.03.2015 | 01.05.2015 | eingefügt | OGS 2015, 16 |
 | Art. 7 Abs. 2 | 04.12.2012 | 01.01.2013 | geändert | OGS 2012, 74 |
 | Art. 7 Abs. 3 | 04.12.2012 | 01.01.2013 | geändert | OGS 2012, 74 |
 | Art. 7 Abs. 4 | 04.12.2012 | 01.01.2013 | geändert | OGS 2012, 74 |
 | Art. 7 Abs. 5 | 04.12.2012 | 01.01.2013 | eingefügt | OGS 2012, 74 |
+| Titel 2a. | 19.01.2016 | 01.02.2016 | eingefügt | OGS 2016. 3 |
+| Art. 7a | 19.01.2016 | 01.02.2016 | eingefügt | OGS 2016. 3 |
+| Art. 7b | 19.01.2016 | 01.02.2016 | eingefügt | OGS 2016. 3 |
+| Art. 7c | 19.01.2016 | 01.02.2016 | eingefügt | OGS 2016. 3 |
+| Art. 7d | 19.01.2016 | 01.02.2016 | eingefügt | OGS 2016. 3 |
 
 [^1]: GDB 141.11
 [^2]: GDB 130.1
