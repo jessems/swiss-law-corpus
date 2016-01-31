@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/105"
 title: "Ordinanza del 10 gennaio 2001 sulla messa in commercio di concimi (Ordinanza sui concimi, OCon)"
 short: "OCon"
 lang: "it"
-version: "2015-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/105/20150701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-105-20150701-it-pdf-a.pdf"
+version: "2016-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/105/20160201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-105-20160201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla messa in commercio di concimi
 916.171
 
 (Ordinanza sui concimi, OCon)
-del 10 gennaio 2001 (Stato 1° luglio 2015)
+del 10 gennaio 2001 (Stato 1° febbraio 2016)
 
 Il Consiglio federale svizzero,
 visti gli articoli 148a capoverso 3, 158 capoverso 2, 159a, 160 capoversi 1–5, 161,
@@ -84,8 +84,7 @@ RS 813.11
 
 Produzione agricola
 
-18 maggio 200511 sulla riduzione dei rischi inerenti ai prodotti chimici
-(ORRPChim).12
+18 maggio 200511 sulla riduzione dei rischi inerenti ai prodotti chimici (ORRPChim).12
 Art. 2
 
 Obbligo di omologazione
@@ -108,7 +107,8 @@ Art. 3
 
 Condizioni per l’omologazione
 
-Un concime può essere omologato unicamente se:
+1 Un concime può essere omologato unicamente se:
+
 a.
 
 si presta all’utilizzazione prevista;
@@ -128,15 +128,10 @@ alimentari;
 
 d.14 contiene esclusivamente sostanze rientranti nel campo d’applicazione
 dell’OPChim15, classificate, valutate e notificate conformemente alla stessa.
-Art. 4
+2 Per l’immissione in commercio di concimi il cui sviluppo si basa sull’utilizzazione
 
-Divieto dell’utilizzazione
-
-1 Il Dipartimento federale dell’economia, della formazione e della ricerca (DEFR)16
-
-può determinare i prodotti che, non disponendo di un’omologazione per la messa in
-commercio, non possono essere utilizzati come concimi.
-2 Se un concime è stralciato dalla lista di cui all’articolo 7 o l’autorizzazione secondo l’articolo 11 è ritirata, l’Ufficio federale dell’agricoltura (UFAG) può emanare un
+di risorse genetiche o sulle conoscenze tradizionali a esse associate, sono fatte salve
+le disposizioni dell’ordinanza di Nagoya dell’11 dicembre 201516.17
 
 11
 12
@@ -144,6 +139,7 @@ commercio, non possono essere utilizzati come concimi.
 14
 15
 16
+17
 
 2
 
@@ -155,17 +151,27 @@ Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 201
 Introdotta dal n. II 18 dell’O del 18 mag. 2005, in vigore dal 1° ago. 2005
 (RU 2005 2695).
 RS 813.11
-La designazione dell’unità amministrativa è stata adattata in applicazione
-dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1),
-con effetto dal 1° gen. 2013. Di detta mod. è tenuto conto in tutto il presente testo.
+RS 451.61
+Introdotto dal n. 8 dell’all. all’O di Nagoya dell’11 dic. 2015, in vigore dal 1° feb. 2016
+(RU 2016 277).
 
 916.171
 
 O sui concimi
 
+Art. 4
+
+Divieto dell’utilizzazione
+
+1 Il Dipartimento federale dell’economia, della formazione e della ricerca (DEFR)18
+
+può determinare i prodotti che, non disponendo di un’omologazione per la messa in
+commercio, non possono essere utilizzati come concimi.
+2 Se un concime è stralciato dalla lista di cui all’articolo 7 o l’autorizzazione secondo l’articolo 11 è ritirata, l’Ufficio federale dell’agricoltura (UFAG) può emanare un
 divieto immediato di utilizzazione per il prodotto interessato, se gli effetti collaterali
-possono avere gravi conseguenze.17
-Art. 4a18
+possono avere gravi conseguenze.19
+
+Art. 4a20
 
 Misure precauzionali
 
@@ -184,7 +190,7 @@ c.
 revocare l’autorizzazione di un concime omologato secondo l’articolo 10 o
 vincolarla a oneri o a condizioni.
 
-Art. 4b19
+Art. 4b21
 
 Prescrizioni dell’UFAG, in caso di celere intervento
 
@@ -209,50 +215,49 @@ razione deve essere corredata di altri documenti.
 
 documenti di cui al capoverso 4 vengono respinte o, se sussiste un pericolo,
 distrutte.
-Art. 5
 
-Definizioni
-
-1 I concimi sono sostanze che servono al nutrimento delle piante.20
-2 Sono considerati concimi ai sensi della presente ordinanza:
-
-a.21 concimi aziendali: liquame, letame, percolato del letame, prodotti della
-separazione del liquame, succo d’insilato e deiezioni comparabili, trattati o
-no, provenienti dall’allevamento di animali da reddito a scopo agricolo o
-professionale oppure dalla produzione vegetale della propria azienda agri17
 18
+
 19
 20
 21
 
+La designazione dell’unità amministrativa è stata adattata in applicazione
+dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937),
+con effetto dal 1° gen. 2013. Di detta mod. è tenuto conto in tutto il presente testo.
 Introdotto dal n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004 (RU 2003 4923).
 Introdotto dal n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004 (RU 2003 4923).
 Introdotto dal n. I dell’O del 25 mag. 2011, in vigore dal 1° lug. 2011 (RU 2011 2403).
-Nuovo testo giusta il n. 3 dell’all. all’O del 9 giu. 1986, in vigore dal 1° mag. 2003
-(RU 2003 940).
-Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
-(RU 2013 3971).
 
 3
 
 916.171
+Art. 5
 
 Produzione agricola
 
-cola o di altre aziende agricole, nonché il 20 per cento al massimo di materiale di origine non agricola;
-b.22 concimi ottenuti dal riciclaggio: concimi di origine vegetale, animale,
+Definizioni
+
+1 I concimi sono sostanze che servono al nutrimento delle piante.22
+2 Sono considerati concimi ai sensi della presente ordinanza:
+
+a.23 concimi aziendali: liquame, letame, percolato del letame, prodotti della
+separazione del liquame, succo d’insilato e deiezioni comparabili, trattati o
+no, provenienti dall’allevamento di animali da reddito a scopo agricolo o
+professionale oppure dalla produzione vegetale della propria azienda agricola o di altre aziende agricole, nonché il 20 per cento al massimo di materiale di origine non agricola;
+b.24 concimi ottenuti dal riciclaggio: concimi di origine vegetale, animale,
 microbica o minerale oppure ottenuti dalla depurazione delle acque di
 scarico, come:
-1. compost23: materiale di origine vegetale, animale o microbica ottenuto
+1. compost25: materiale di origine vegetale, animale o microbica ottenuto
 mediante uno specifico procedimento di decomposizione aerobica;
-2.24 digestato solido e liquido: materiale di origine vegetale, animale o
+2.26 digestato solido e liquido: materiale di origine vegetale, animale o
 microbica ottenuto mediante uno specifico procedimento di fermentazione anaerobica; il digestato è liquido se il tenore di sostanza secca
 non è superiore al 20 per cento;
 3. materiale vegetale non decomposto, come sottoprodotti di aziende di
 trasformazione delle verdure, distillerie e stabilimenti di ammostatura o
 farina di estrazione, incorporato nel terreno;
 4. fanghi di depurazione: fanghi, trattati o no, ottenuti mediante la depurazione delle acque di scarico comunali;
-c.25 concimi minerali: prodotti i cui elementi nutritivi sono stati ottenuti mediante estrazione o processi fisici e/o chimici industriali o sono presenti sotto
+c.27 concimi minerali: prodotti i cui elementi nutritivi sono stati ottenuti mediante estrazione o processi fisici e/o chimici industriali o sono presenti sotto
 forma di minerali, nonché calciocianamide, cianamide, urea e i suoi prodotti
 di condensazione e associazione, come:
 1. concimi minerali semplici: concimi che:
@@ -261,23 +266,19 @@ nutritivo, o
 – contengono almeno il 3 per cento di un unico macroelemento
 nutritivo combinato con il potassio, il magnesio o lo zolfo in
 qualità di ione d’accompagnamento;
-2. concimi minerali composti (concimi NPK, NP, NK, PK): concimi che:
-– contengono complessivamente almeno il 3 per cento di due o tre
-elementi nutritivi principali, o
-– contengono un elemento nutritivo principale e il calcio, il magnesio, lo zolfo o il sodio non è presente soltanto in qualità di ione
-d’accompagnamento (complessivamente almeno il 3 per cento di
-questi elementi);
-d.26 concimi organici: prodotti composti principalmente da materiale di origine
-vegetale, animale o microbica contenente carbonio che contengono almeno
-il 10 per cento di sostanza organica e:
 22
 23
 24
 25
 26
+27
 
 4
 
+Nuovo testo giusta il n. 3 dell’all. all’O del 9 giu. 1986, in vigore dal 1° mag. 2003
+(RU 2003 940).
+Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
+(RU 2013 3971).
 Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
 (RU 2007 6295).
 Nuova espr. giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
@@ -286,25 +287,31 @@ Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 201
 (RU 2013 3971).
 Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
 (RU 2007 6295).
-Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
-(RU 2007 6295).
 
 916.171
 
 O sui concimi
 
-–
-–
+2.
 
-complessivamente almeno il 3 per cento di macroelementi, o
-complessivamente almeno lo 0,005 per cento di due o più microelementi o almeno lo 0,01 per cento di uno di questi microelementi;
+concimi minerali composti (concimi NPK, NP, NK, PK): concimi che:
+– contengono complessivamente almeno il 3 per cento di due o tre
+elementi nutritivi principali, o
+– contengono un elemento nutritivo principale e il calcio, il magnesio, lo zolfo o il sodio non è presente soltanto in qualità di ione
+d’accompagnamento (complessivamente almeno il 3 per cento di
+questi elementi);
 
-dbis. 27 concimi organo-minerali: miscele di concimi organici e concimi minerali
+d.28 concimi organici: prodotti composti principalmente da materiale di origine
+vegetale, animale o microbica contenente carbonio che contengono almeno
+il 10 per cento di sostanza organica e:
+– complessivamente almeno il 3 per cento di macroelementi, o
+– complessivamente almeno lo 0,005 per cento di due o più microelementi o almeno lo 0,01 per cento di uno di questi microelementi;
+dbis. 29 concimi organo-minerali: miscele di concimi organici e concimi minerali
 e/o ammendanti minerali del suolo che contengono almeno il 10 per cento di
 sostanza organica e:
 – complessivamente almeno il 3 per cento di macroelementi, o
 – complessivamente almeno lo 0,005 per cento di due o più microelementi o almeno lo 0,01 per cento di uno di questi microelementi;
-e.28 concimi con microelementi: concimi che contengono almeno lo 0,01 per
+e.30 concimi con microelementi: concimi che contengono almeno lo 0,01 per
 cento di un microelemento o complessivamente almeno lo 0,005 per cento di
 più microelementi o almeno il 3 per cento di un elemento nutritivo utile
 (sodio o silicio);
@@ -328,14 +335,32 @@ colture di microrganismi per il trattamento dei terreni, delle sementi o delle
 piante: prodotti che favoriscono lo sviluppo di piante agricole utili fornendo
 elementi nutritivi supplementari o svolgendo funzioni simbiotiche;
 
-j.29 altri prodotti di origine vegetale, animale, microbica o minerale, utilizzati
+j.31 altri prodotti di origine vegetale, animale, microbica o minerale, utilizzati
 per il nutrimento delle piante e che non rientrano in una delle definizioni
 della presente ordinanza, quali i prodotti a base di alghe;
 k.
 
+28
+29
+30
+31
+
 miscele dei prodotti di cui alle lettere a–j;
 
+Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
+(RU 2007 6295).
+Introdotta dal n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6295).
+Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
+(RU 2007 6295).
+Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
+(RU 2007 6295).
+
+5
+
+916.171
 l.
+
+Produzione agricola
 
 prodotti che influiscono sui processi biologici del terreno: prodotti che,
 mediante microrganismi presenti nel terreno, modificano i processi di sintesi
@@ -344,10 +369,6 @@ degli elementi nutritivi o la loro liberazione.
 3 Nella presente ordinanza si intende per:
 
 a.
-
-27
-28
-29
 
 messa in commercio: il trasferimento o la cessione a titolo oneroso o gratuito
 di un concime;
@@ -365,18 +386,6 @@ d.
 macroelementi: gli elementi azoto, fosforo, potassio, calcio, magnesio, sodio
 e zolfo;
 
-Introdotta dal n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6295).
-Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
-(RU 2007 6295).
-Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
-(RU 2007 6295).
-
-5
-
-916.171
-
-Produzione agricola
-
 e.
 
 microelementi (oligoelementi): gli elementi boro, cobalto, rame, ferro, manganese, molibdeno e zinco essenziali, in quantità esigue, per la crescita delle
@@ -393,7 +402,7 @@ per contenere, proteggere, maneggiare e commercializzare concimi;
 
 h.
 
-fornitura sfusa: fornitura di concimi senza imballaggio.30
+fornitura sfusa: fornitura di concimi senza imballaggio.32
 
 Art. 6
 
@@ -416,6 +425,11 @@ Lista dei concimi
 1 I concimi delle seguenti categorie possono essere messi in commercio se corri-
 
 spondono a un tipo di concime della lista dei concimi:
+
+32
+
+6
+
 a.
 
 concimi minerali semplici;
@@ -432,42 +446,31 @@ d.
 
 concimi con oligoelementi;
 
+Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
+(RU 2007 6295).
+
+916.171
+
+O sui concimi
+
 e.
 
 ammendanti minerali e organici;
 
-f.31
-
-concimi aziendali e concimi ottenuti dal riciclaggio;
-
+f.33 concimi aziendali e concimi ottenuti dal riciclaggio;
 g.
 
 additivi per concimi aziendali;
 
-h.32 agenti compostanti.
+h.34 agenti compostanti.
 2 Nella lista dei concimi sono stabilite le designazioni dei tipi di concime e le esi-
 
 genze che i singoli tipi devono soddisfare.
 3 Il DEFR pubblica la lista dei concimi. Di regola, iscrive nella lista nuovi tipi di
 
 concime su domanda di persone o ditte con domicilio o sede sociale in Svizzera.
-30
-31
-32
-
-6
-
-Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
-(RU 2007 6295).
-Nuovo testo giusta il n. 3 dell’all. all’O del 9 giu. 1986, in vigore dal 1° mag. 2003
-(RU 2003 940).
-Introdotta dal n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6295).
-
-916.171
-
-O sui concimi
-
 4 L’UFAG può omologare provvisoriamente, per due anni al massimo, un tipo di
+
 concime che soddisfa le condizioni di cui all’articolo 8.
 5 L’UFAG può temporaneamente stabilire esigenze supplementari per un concime
 
@@ -491,14 +494,31 @@ b.
 
 contiene sostanze attive di cui è nota l’efficacia e la sicurezza;
 
-c.33 non è fabbricato a partire da sottoprodotti di origine animale, eccettuati:
+c.35 non è fabbricato a partire da sottoprodotti di origine animale, eccettuati:
 1. i resti alimentari non provenienti dal traffico transfrontaliero,
 2. gli scarti verdi con resti alimentari,
 3. le uova, il latte, i latticini e il colostro,
 4. i prodotti apicoli,
 5. la lana non trattata,
 6. i metaboliti, quali urina, contenuto del rumine, dello stomaco e dell’intestino; e
-d.34 non è fabbricato a partire da fanghi presenti nelle acque di scarico dei
+
+33
+34
+35
+
+Nuovo testo giusta il n. 3 dell’all. all’O del 9 giu. 1986, in vigore dal 1° mag. 2003
+(RU 2003 940).
+Introdotta dal n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6295).
+Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
+(RU 2013 3971).
+
+7
+
+916.171
+
+Produzione agricola
+
+d.36 non è fabbricato a partire da fanghi presenti nelle acque di scarico dei
 macelli, delle aziende di sezionamento o delle aziende addette alla lavorazione della carne.
 2 Sono inoltre iscritti nella lista dei concimi i tipi di concime autorizzati in Svizzera
 
@@ -510,22 +530,7 @@ protezione del primo richiedente che ne fa domanda in Svizzera; si applica per a
 4 Le disposizioni del presente articolo non pregiudicano l’applicazione delle norme
 
 del diritto della concorrenza e del diritto della proprietà immateriale.
-
-33
-34
-
-Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
-(RU 2013 3971).
-Introdotta dal n. II 3 dell’all. 8 all’O del 25 mag. 2011 concernente l’eliminazione dei
-sottoprodotti di origine animale (RU 2011 2699). Nuovo testo giusta il n. I dell’O del
-23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3971).
-
-7
-
-916.171
 Art. 9
-
-Produzione agricola
 
 Modifica della lista dei concimi
 
@@ -552,6 +557,13 @@ Obbligo di autorizzazione
 
 seguenti concimi necessitano, per l’omologazione, di un’autorizzazione
 dell’UFAG:
+
+36
+
+37
+
+8
+
 a.
 
 concimi che non corrispondono a un tipo di concime iscritto nella lista dei
@@ -561,11 +573,25 @@ b.
 
 concimi delle seguenti categorie di concimi:
 1. additivi per concimi, ad eccezione degli additivi per concimi aziendali,
-2. ...35
-3. colture di microrganismi per il trattamento dei terreni, delle sementi o
+2. ...37
+
+Introdotta dal n. II 3 dell’all. 8 all’O del 25 mag. 2011 concernente l’eliminazione dei
+sottoprodotti di origine animale (RU 2011 2699). Nuovo testo giusta il n. I dell’O del
+23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3971).
+Abrogato dal n. I dell’O del 14 nov. 2007, con efetto dal 1° gen. 2008 (RU 2007 6295).
+
+916.171
+
+O sui concimi
+
+3.
+4.
+5.
+
+colture di microrganismi per il trattamento dei terreni, delle sementi o
 delle piante,
-4. prodotti che influiscono sui processi biologici del terreno,
-5. miscele di concimi delle categorie di cui ai numeri 1–4 nonché miscele
+prodotti che influiscono sui processi biologici del terreno,
+miscele di concimi delle categorie di cui ai numeri 1–4 nonché miscele
 di tali concimi con concimi delle categorie di cui all’articolo 7.
 
 2 Un’autorizzazione per la messa in commercio è in ogni caso necessaria per i
@@ -581,25 +607,12 @@ Autorizzazione
 1 L’autorizzazione è personale e non può essere ceduta.
 2 L’UFAG può vincolare l’autorizzazione a oneri e condizioni nonché prescrivere
 
-indicazioni particolari per l’etichettatura. Determina la designazione del concime36
-35
-36
-
-8
-
-Abrogato dal n. I dell’O del 14 nov. 2007, con efetto dal 1° gen. 2008 (RU 2007 6295).
-Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
-(RU 2007 6295).
-
-916.171
-
-O sui concimi
-
+indicazioni particolari per l’etichettatura. Determina la designazione del concime38
 3 Concimi composti da organismi geneticamente modificati o patogeni o che con-
 
 tengono questo tipo di organismi sono autorizzati unicamente se soddisfano le
-condizioni di cui all’articolo 44 dell’ordinanza del 10 settembre 200837
-sull’emissione deliberata nell’ambiente.38
+condizioni di cui all’articolo 44 dell’ordinanza del 10 settembre 200839
+sull’emissione deliberata nell’ambiente.40
 4 Un concime che è stato messo in commercio con un’autorizzazione non necessita
 
 di autorizzazioni ulteriori nelle fasi successive del commercio.
@@ -608,7 +621,7 @@ di autorizzazioni ulteriori nelle fasi successive del commercio.
 cime corrisponde alle caratteristiche stabilite al momento dell’autorizzazione. Su
 domanda essa è prorogata di dieci anni. L’UFAG può autorizzare, senza procedere a
 un nuovo esame, le modifiche di caratteristiche che non influiscono sulle condizioni
-per l’ottenimento dell’autorizzazione.39
+per l’ottenimento dell’autorizzazione.41
 6 L’autorizzazione per un concime decade se il tipo di concime cui esso corrisponde
 
 viene iscritto nella lista dei concimi.
@@ -620,7 +633,26 @@ larmente e spontaneamente nuove scoperte concernenti il concime.
 restrittivi oppure ritirarla se:
 a.
 
+38
+39
+40
+41
+
 l’autorizzazione è stata rilasciata in base a dati falsi o ingannevoli;
+
+Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
+(RU 2007 6295).
+RS 814.911
+Nuovo testo giusta il n. 12 dell’all. 5 all’O del 10 set. 2008 sull’emissione deliberata
+nell’ambiente, in vigore dal 1° ott. 2008 (RU 2008 4377).
+Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
+(RU 2007 6295).
+
+9
+
+916.171
+
+Produzione agricola
 
 b.
 
@@ -641,7 +673,7 @@ effetti secondari inaccettabili o costituisce un pericolo per l’ambiente o, in
 
 9 Se le condizioni di cui al capoverso 1 non sono più adempiute, l’UFAG può revo-
 
-care un’autorizzazione con il consenso del titolare della stessa.40
+care un’autorizzazione con il consenso del titolare della stessa.42
 Art. 12
 
 Autorizzazione provvisoria
@@ -650,24 +682,6 @@ Autorizzazione provvisoria
 
 cinque anni al massimo a decorrere dall’inoltro della domanda, un’autorizzazione
 provvisoria per un concime che appare idoneo all’utilizzazione prevista e non costituisce un pericolo per l’ambiente né, indirettamente, per l’uomo, se:
-37
-38
-39
-40
-
-RS 814.911
-Nuovo testo giusta il n. 12 dell’all. 5 all’O del 10 set. 2008 sull’emissione deliberata
-nell’ambiente, in vigore dal 1° ott. 2008 (RU 2008 4377).
-Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
-(RU 2007 6295).
-Introdotto dal n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6295).
-
-9
-
-916.171
-
-Produzione agricola
-
 a.
 
 per motivi non imputabili al richiedente la procedura di autorizzazione
@@ -681,8 +695,8 @@ esperienze della pratica agricola.
 2 I concimi composti da organismi geneticamente modificati o patogeni o che con-
 
 tengono questo tipo di organismi sono autorizzati in via provvisoria unicamente se
-soddisfano le condizioni di cui all’articolo 44 dell’ordinanza del 10 settembre 200841
-sull’emissione deliberata nell’ambiente.42
+soddisfano le condizioni di cui all’articolo 44 dell’ordinanza del 10 settembre 200843
+sull’emissione deliberata nell’ambiente.44
 Art. 13
 
 Seconda autorizzazione
@@ -694,6 +708,13 @@ cui all’articolo 16.
 2 L’UFAG può rinunciare alle indicazioni e alle prove del secondo richiedente e
 
 fondarsi su quelle fornite dal titolare della prima autorizzazione se il secondo richiedente prova che:
+
+42
+43
+44
+
+10
+
 a.
 
 è stato autorizzato dal titolare della prima autorizzazione a utilizzare i suoi
@@ -703,6 +724,15 @@ b.
 
 sono trascorsi dieci anni dalla prima autorizzazione e si tratta indubbiamente
 del medesimo prodotto.
+
+Introdotto dal n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6295).
+RS 814.911
+Nuovo testo giusta il n. 12 dell’all. 5 all’O del 10 set. 2008 sull’emissione deliberata
+nell’ambiente, in vigore dal 1° ott. 2008 (RU 2008 4377).
+
+916.171
+
+O sui concimi
 
 3 Se l’UFAG, fondandosi su nuove scoperte, ha in un secondo tempo chiesto al
 
@@ -722,20 +752,6 @@ ne il loro campo di attività.
 3 Il DEFR può disciplinare altri dettagli della procedura di omologazione, in partico-
 
 lare le esigenze concernenti la documentazione relativa alla domanda.
-
-41
-42
-
-10
-
-RS 814.911
-Nuovo testo giusta il n. 12 dell’all. 5 all’O del 10 set. 2008 sull’emissione deliberata
-nell’ambiente, in vigore dal 1° ott. 2008 (RU 2008 4377).
-
-916.171
-
-O sui concimi
-
 Art. 15
 
 Documentazione per la domanda di iscrizione nella lista dei concimi
@@ -762,8 +778,8 @@ la prova che il tipo di concime, se utilizzato nel modo previsto, non produce
 effetti secondari inaccettabili e non costituisce un pericolo per l’ambiente né,
 indirettamente, per l’uomo;
 
-e.43 la classificazione e l’etichettatura del concime secondo gli articoli 6, 7 e
-10–15 OPChim44.
+e.45 la classificazione e l’etichettatura del concime secondo gli articoli 6, 7 e 10–
+15 OPChim46.
 Art. 16
 
 Documentazione per la domanda di autorizzazione
@@ -771,6 +787,11 @@ Documentazione per la domanda di autorizzazione
 1 Sempreché non sia richiesto altrimenti, la documentazione relativa alla domanda di
 
 autorizzazione contiene almeno le seguenti indicazioni:
+
+45
+
+46
+
 a.
 
 il domicilio o la sede sociale del richiedente in Svizzera;
@@ -778,6 +799,17 @@ il domicilio o la sede sociale del richiedente in Svizzera;
 b.
 
 la designazione con la quale è previsto mettere in commercio il concime;
+
+Introdotta dal n. II 18 dell’O del 18 mag. 2005 (RU 2005 2695). Nuovo testo giusta il n. 7
+dell’all. 6 all’O del 5 giu. 2015 sui prodotti chimici, in vigore dal 1° lug. 2015 (RU 2015
+1903).
+RS 813.11
+
+11
+
+916.171
+
+Produzione agricola
 
 c.
 
@@ -805,42 +837,19 @@ la prova che il tipo di concime, se utilizzato nel modo previsto, non produce
 effetti secondari inaccettabili e non costituisce un pericolo per l’ambiente né,
 indirettamente, per l’uomo;
 
-h.45 la classificazione e l’etichettatura del concime secondo gli articoli 6,7 e
-10–15 OPChim46.
-
-43
-
-44
-45
-
-46
-
-Introdotta dal n. II 18 dell’O del 18 mag. 2005 (RU 2005 2695). Nuovo testo giusta il n. 7
-dell’all. 6 all’O del 5 giu. 2015 sui prodotti chimici, in vigore dal 1° lug. 2015 (RU 2015
-1903).
-RS 813.11
-Introdotta dal n. II 18 dell’O del 18 mag. 2005 (RU 2005 2695). Nuovo testo giusta il n. 7
-dell’all. 6 all’O del 5 giu. 2015 sui prodotti chimici, in vigore dal 1° lug. 2015 (RU 2015
-1903).
-RS 813.11
-
-11
-
-916.171
-
-Produzione agricola
-
+h.47 la classificazione e l’etichettatura del concime secondo gli articoli 6,7 e 10–
+15 OPChim48.
 2 Trattandosi di additivi per concimi, agenti compostanti, ammendanti del suolo
 
 nonché altri prodotti di origine vegetale, animale, microbica o minerale, non è
 necessario fornire una documentazione che provi l’idoneità del prodotto
 all’utilizzazione prevista. L’autorità incaricata dell’omologazione è autorizzata a
 informare l’opinione pubblica del fatto che tale idoneità non è stata esaminata
-nell’ambito della procedura di autorizzazione.47
+nell’ambito della procedura di autorizzazione.49
 3 Trattandosi di concimi composti da organismi geneticamente modificati o patogeni
 
 o che contengono questo tipo di organismi, la documentazione relativa alla domanda
-deve soddisfare inoltre i requisiti di cui agli articoli 28, 29 e 34 capoverso 2 dell’ordinanza del 10 settembre 200848 sull’emissione deliberata nell’ambiente.49
+deve soddisfare inoltre i requisiti di cui agli articoli 28, 29 e 34 capoverso 2 dell’ordinanza del 10 settembre 200850 sull’emissione deliberata nell’ambiente.51
 4 Nella domanda il richiedente deve menzionare o allegare prove, in particolare
 
 rapporti su ricerche scientifiche concernenti l’idoneità e la sicurezza del concime,
@@ -854,23 +863,20 @@ condizioni climatiche – sono comparabili a quelle in Svizzera.
 
 in quantità ridotte e localmente, l’UFAG può rinunciare in parte o interamente alle
 indicazioni di cui al capoverso 1 lettere b, e e f.
-7 Se la domanda non soddisfa le esigenze, l’UFAG assegna al richiedente un termine
-
-per completarla. Se le informazioni richieste non sono fornite entro tale termine, non
-si entra nel merito della domanda.
-Art. 17
-
-Documentazione estera per la domanda
-
-Se un concime è omologato in un paese con prescrizioni comparabili si tiene conto
-dei risultati degli esami svolti in vista di tale omologazione se, assieme alla documentazione secondo gli articoli 15 e 16, sono inoltrati pure il certificato di omologazione del paese in questione e una copia della documentazione di omologazione.
 
 47
+
 48
 49
+50
+51
 
 12
 
+Introdotta dal n. II 18 dell’O del 18 mag. 2005 (RU 2005 2695). Nuovo testo giusta il n. 7
+dell’all. 6 all’O del 5 giu. 2015 sui prodotti chimici, in vigore dal 1° lug. 2015 (RU 2015
+1903).
+RS 813.11
 Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
 (RU 2007 6295).
 RS 814.911
@@ -881,6 +887,16 @@ nell’ambiente, in vigore dal 1° ott. 2008 (RU 2008 4377).
 
 O sui concimi
 
+7 Se la domanda non soddisfa le esigenze, l’UFAG assegna al richiedente un termine
+
+per completarla. Se le informazioni richieste non sono fornite entro tale termine, non
+si entra nel merito della domanda.
+Art. 17
+
+Documentazione estera per la domanda
+
+Se un concime è omologato in un paese con prescrizioni comparabili si tiene conto
+dei risultati degli esami svolti in vista di tale omologazione se, assieme alla documentazione secondo gli articoli 15 e 16, sono inoltrati pure il certificato di omologazione del paese in questione e una copia della documentazione di omologazione.
 Art. 18
 
 Esame della domanda
@@ -889,7 +905,7 @@ Esame della domanda
 
 domanda; di regola si limita a esaminare la documentazione. A tale scopo può
 eseguire o fare eseguire esperimenti e altre rilevazioni. La verifica della classificazione e dell’etichettatura del concime giusta l’articolo 16 capoverso 1 lettera h non
-avviene nell’ambito della procedura di autorizzazione, bensì nel quadro della verifica del controllo autonomo secondo le disposizioni dell’articolo 81 OPChim50.51
+avviene nell’ambito della procedura di autorizzazione, bensì nel quadro della verifica del controllo autonomo secondo le disposizioni dell’articolo 81 OPChim52.53
 2 L’UFAG non esegue tali esperimenti e rilevazioni e si pronuncia in merito alla
 domanda in base alla documentazione esistente se il richiedente:
 
@@ -909,26 +925,9 @@ all’UFAG o a terzi.
 
 o che contengono questo tipo di organismi, l’UFAG effettua gli esperimenti in pieno
 campo eventualmente necessari per la concessione dell’autorizzazione unicamente
-se sono soddisfatti i requisiti dell’ordinanza del 10 settembre 200852 sull’emissione
-deliberata nell’ambiente.53
+se sono soddisfatti i requisiti dell’ordinanza del 10 settembre 200854 sull’emissione
+deliberata nell’ambiente.55
 
-Capitolo 3: Notifica
-Art. 19
-
-Obbligo di notifica
-
-1 Chiunque intende mettere in commercio un concime che corrisponde a un tipo di
-
-concime iscritto nella lista dei concimi deve notificarlo all’UFAG. La notifica deve
-essere confermata ogni dieci anni dal dichiarante.54
-2 Il DEFR può prevedere eccezioni all’obbligo di notifica.
-3 Un concime che è stato messo in commercio con una notifica non necessita di
-
-notifiche ulteriori nelle fasi successive del commercio.
-4 ...55
-
-50
-51
 52
 53
 54
@@ -940,17 +939,29 @@ dal 1° lug. 2015 (RU 2015 1903).
 RS 814.911
 Nuovo testo giusta il n. 12 dell’all. 5 all’O del 10 set. 2008 sull’emissione deliberata
 nell’ambiente, in vigore dal 1° ott. 2008 (RU 2008 4377).
-Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
-(RU 2007 6295).
-Abrogato dal n. II 18 dell’O del 18 mag. 2005, con effetto dal 1° ago. 2005
-(RU 2005 2695).
 
 13
 
 916.171
-Art. 20
 
 Produzione agricola
+
+Capitolo 3: Notifica
+Art. 19
+
+Obbligo di notifica
+
+1 Chiunque intende mettere in commercio un concime che corrisponde a un tipo di
+
+concime iscritto nella lista dei concimi deve notificarlo all’UFAG. La notifica deve
+essere confermata ogni dieci anni dal dichiarante.56
+2 Il DEFR può prevedere eccezioni all’obbligo di notifica.
+3 Un concime che è stato messo in commercio con una notifica non necessita di
+
+notifiche ulteriori nelle fasi successive del commercio.
+4 ...57
+
+Art. 20
 
 Documentazione per la notifica
 
@@ -959,8 +970,11 @@ a.
 
 il nome e l’indirizzo del dichiarante;
 
-b.56 il nome commerciale;
-c.57 la designazione del tipo di concime secondo la lista dei concimi;
+b.58
+
+il nome commerciale;
+
+c.59 la designazione del tipo di concime secondo la lista dei concimi;
 d.
 
 le materie prime e la composizione;
@@ -973,47 +987,34 @@ f.
 
 l’utilizzazione prevista;
 
-g.58 la classificazione e l’etichettatura del concime secondo gli articoli 6, 7 e
-10–15 OPChim59.
+g.60 la classificazione e l’etichettatura del concime secondo gli articoli 6, 7 e 10–
+15 OPChim61.
 Art. 21
 
 Modifiche, estinzione
 
 1 La notifica vale fintanto che il prodotto corrisponde alle indicazioni fornite all’atto
 
-della notifica. Le modifiche vanno comunicate spontaneamente all’UFAG.60
+della notifica. Le modifiche vanno comunicate spontaneamente all’UFAG.62
 2 La notifica di un concime si estingue se non è confermata secondo l’articolo 19
 
 capoverso 1.
 
-Capitolo 3a:61 Esigenze relative alla fabbricazione e alla messa in
-commercio di concimi
-Art. 21a62
-
-Restrizioni relative alla composizione
-
-1 Un concime può essere messo in commercio unicamente se adempie le esigenze
-
-dell’allegato 2.6 ORRPChim63 relative ai valori limite per gli inquinanti e i corpi
-estranei inerti.
-2È
-
-vietato aggiungere ai concimi prodotti fitosanitari, fanghi di depurazione,
-sostanze contenenti medicamenti, componenti di Ricinus communis o prodotti che
-influiscono sui processi biologici del suolo.
-
 56
 57
 58
-
 59
 60
+
 61
 62
-63
 
 14
 
+Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
+(RU 2007 6295).
+Abrogato dal n. II 18 dell’O del 18 mag. 2005, con effetto dal 1° ago. 2005
+(RU 2005 2695).
 Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
 (RU 2007 6295).
 Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
@@ -1024,15 +1025,26 @@ dell’all. 6 all’O del 5 giu. 2015 sui prodotti chimici, in vigore dal 1° lu
 RS 813.11
 Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
 (RU 2007 6295).
-Introdotto dal n. II 18 dell’O del 18 mag. 2005 (RU 2005 2695). Nuovo testo giusta il n. I
-dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6295).
-Nuovo testo gisuta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
-(RU 2013 3971).
-RS 814.81
 
 916.171
 
 O sui concimi
+
+Capitolo 3a:63 Esigenze relative alla fabbricazione e alla messa in
+commercio di concimi
+Art. 21a64
+
+Restrizioni relative alla composizione
+
+1 Un concime può essere messo in commercio unicamente se adempie le esigenze
+
+dell’allegato 2.6 ORRPChim65 relative ai valori limite per gli inquinanti e i corpi
+estranei inerti.
+2È
+
+vietato aggiungere ai concimi prodotti fitosanitari, fanghi di depurazione,
+sostanze contenenti medicamenti, componenti di Ricinus communis o prodotti che
+influiscono sui processi biologici del suolo.
 
 3 Su domanda l’UFAG può autorizzare l’aggiunta di inibitori della nitrificazione,
 
@@ -1046,7 +1058,7 @@ sono rispettati.
 5 Nella fabbricazione o nell’impiego di un concime non devono essere diffusi orga-
 
 nismi indesiderati, quali organismi patogeni o semi di neofite.
-Art. 21b64
+Art. 21b66
 
 Autorizzazione d’esercizio
 
@@ -1061,10 +1073,31 @@ dell’UFAG.
 3 Oltre ad adempiere ai requisiti posti dalla presente ordinanza, le aziende auto-
 
 rizzate devono ottemperare alle disposizioni pertinenti dell’ordinanza del 25 maggio
-201165 concernente l’eliminazione dei sottoprodotti di origine animale.
+201167 concernente l’eliminazione dei sottoprodotti di origine animale.
+
+63
+64
+65
+66
+67
+
+Introdotto dal n. II 18 dell’O del 18 mag. 2005 (RU 2005 2695). Nuovo testo giusta il n. I
+dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6295).
+Nuovo testo gisuta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
+(RU 2013 3971).
+RS 814.81
+Introdotto dal n. II 3 dell’all. 8 all’O del 25 mag. 2011 concernente l’eliminazione dei
+sottoprodotti di origine animale, in vigore dal 1° lug. 2011 (RU 2011 2699).
+RS 916.441.22
+
+15
+
+916.171
+
+Produzione agricola
 
 Capitolo 4: Importazione
-Art. 2266
+Art. 2268
 1 Un concime può essere importato unicamente se è omologato secondo l’articolo 2
 
 e soddisfa le rispettive esigenze in materia di composizione, etichettatura e inquinanti.
@@ -1076,29 +1109,13 @@ titolare dell’autorizzazione.
 3 Un concime può essere importato unicamente nell’imballaggio originale in cui è
 
 stato messo sul mercato dal fabbricante o dal responsabile della commercializzazione, oppure sfuso, corredato dei rispettivi documenti di accompagnamento.
-4 Se sono messi in commercio, ai concimi importati sono applicabili gli articoli
+4 Se sono messi in commercio, ai concimi importati sono applicabili gli articoli 19–
 
-19–21.
-
-64
-65
-66
-
-Introdotto dal n. II 3 dell’all. 8 all’O del 25 mag. 2011 concernente l’eliminazione dei
-sottoprodotti di origine animale, in vigore dal 1° lug. 2011 (RU 2011 2699).
-RS 916.441.22
-Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
-(RU 2007 6295).
-
-15
-
-916.171
-
-Produzione agricola
+21.
 
 Capitolo 5:
-Designazione, etichettatura, registrazione nel sistema d’informazione67
-Art. 2368
+Designazione, etichettatura, registrazione nel sistema d’informazione69
+Art. 2370
 
 Prescrizioni generali in materia di etichettatura
 
@@ -1110,6 +1127,13 @@ concime all’utilizzazione.
 2 Su tutti gli imballaggi o sulle etichette ad essi applicate o, in caso di fornitura
 
 sfusa, sui documenti di accompagnamento, figurano almeno le indicazioni seguenti:
+
+68
+69
+70
+
+16
+
 a.
 
 la designazione del tipo di concime conformemente alla lista dei concimi o,
@@ -1138,12 +1162,22 @@ f.
 
 le istruzioni per l’uso.
 
-2bis Il
+Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
+(RU 2007 6295).
+Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
+(RU 2013 3971).
+Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
+(RU 2007 6295).
 
-nome e l’indirizzo della ditta responsabile per la messa in commercio o
+916.171
+
+O sui concimi
+
+2bis Il nome e l’indirizzo della ditta responsabile per la messa in commercio o
 l’importazione possono essere sostituiti dal nome e dall’indirizzo della persona
 responsabile dell’immissione sul mercato nello SEE se si tratta di concimi minerali,
-concimi con microelementi o ammendanti minerali del suolo che:69
+concimi con microelementi o ammendanti minerali del suolo che:71
+
 a.
 
 corrispondono a un tipo di concime della lista dei concimi;
@@ -1156,38 +1190,12 @@ c.
 
 sono destinati a utilizzatori a titolo professionale; e
 
-d.70 sono stati annunciati secondo gli articoli 48–54 OPChim71.72
+d.72 sono stati annunciati secondo gli articoli 48–54 OPChim73.74
 3 Qualora siano disponibili raccomandazioni svizzere in materia di concimazione,
 
 per i rispettivi prodotti o tipi di concime forniti a utilizzatori a titolo professionale
-
-67
-68
-69
-70
-71
-72
-
-16
-
-Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
-(RU 2013 3971).
-Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
-(RU 2007 6295).
-Nuovo testo giusta il n. 7 dell’all. 6 all’O del 5 giu. 2015 sui prodotti chimici, in vigore
-dal 1° lug. 2015 (RU 2015 1903).
-Nuovo testo giusta il n. 7 dell’all. 6 all’O del 5 giu. 2015 sui prodotti chimici, in vigore
-dal 1° lug. 2015 (RU 2015 1903).
-RS 813.11
-Introdotto n. 3 dell’all. all’O del 19 mag. 2010 sull’immissione in commercio di prodotti
-conformi a prescrizioni tecniche estere, in vigore dal 1° lug. 2010 (RU 2010 2631).
-
-916.171
-
-O sui concimi
-
 nelle istruzioni per l’uso non sono necessarie prescrizioni per il dosaggio ai sensi
-dell’articolo 24a capoverso 1 lettera a.73
+dell’articolo 24a capoverso 1 lettera a.75
 4 Le indicazioni sono ben leggibili, indelebili e redatte in almeno una lingua ufficiale
 
 della regione di vendita.
@@ -1198,7 +1206,7 @@ della messa in commercio.
 6 Il DEFR disciplina le indicazioni supplementari specifiche per i singoli tipi di
 
 concime.
-Art. 2474
+Art. 2476
 
 Etichettatura di prodotti della fermentazione e del compostaggio
 
@@ -1207,6 +1215,14 @@ Etichettatura di prodotti della fermentazione e del compostaggio
 e di fermentazione che lavorano annualmente più di 100 t di materiale compostabile
 o fermentabile e forniscono compost, digestato o concimi aziendali devono rilasciare, al momento della fornitura, un bollettino di consegna contenente le indicazioni
 seguenti:
+
+71
+72
+73
+74
+75
+76
+
 a.
 
 la quantità fornita;
@@ -1222,6 +1238,24 @@ il tenore di azoto totale;
 d.
 
 il tenore di fosforo, potassio, calcio e magnesio, nonché la conducibilità elettrica (espressa in millisiemens per centimetro).
+
+Nuovo testo giusta il n. 7 dell’all. 6 all’O del 5 giu. 2015 sui prodotti chimici, in vigore
+dal 1° lug. 2015 (RU 2015 1903).
+Nuovo testo giusta il n. 7 dell’all. 6 all’O del 5 giu. 2015 sui prodotti chimici, in vigore
+dal 1° lug. 2015 (RU 2015 1903).
+RS 813.11
+Introdotto n. 3 dell’all. all’O del 19 mag. 2010 sull’immissione in commercio di prodotti
+conformi a prescrizioni tecniche estere, in vigore dal 1° lug. 2010 (RU 2010 2631).
+Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
+(RU 2013 3971).
+Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
+(RU 2007 6295).
+
+17
+
+916.171
+
+Produzione agricola
 
 2 Se il compost o il digestato viene fornito in sacchi, su questi ultimi devono figurare
 
@@ -1254,24 +1288,9 @@ il tenore di azoto totale, fosforo e potassio.
 
 da un’azienda con allevamento di animali da reddito e registrati secondo il sistema
 d’informazione ai sensi dell’articolo 165f LAgr, sono esclusi dalle prescrizioni di
-
-73
-74
-
-Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
-(RU 2013 3971).
-Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
-(RU 2007 6295).
-
-17
-
-916.171
-
-Produzione agricola
-
 etichettatura di cui all’articolo 23 capoverso 2 lettere a–e. Per istruzioni per l’uso si
-intendono i dati di base per la concimazione75 di Agroscope76
-Art. 24a77
+intendono i dati di base per la concimazione77 di Agroscope78
+Art. 24a79
 
 Istruzioni per l’uso
 
@@ -1296,7 +1315,7 @@ pregiudica lo stato delle acque e dell’aria o nuoce alla qualità delle piante
 b.
 
 sono in contraddizione con le limitazioni e i divieti d’utilizzazione secondo
-l’allegato 2.6 ORRPChim78.
+l’allegato 2.6 ORRPChim80.
 
 3 Nel caso di forniture di compost o digestato, le istruzioni per l’uso devono ri-
 
@@ -1306,12 +1325,31 @@ all’ORRPChim.
 
 conto delle raccomandazioni in materia di concimazione applicabili per il rispettivo
 acquirente.
-5 ...79
+5 ...81
 
-Art. 24b80
+77
+78
+79
+80
+81
 
-Registrazione delle forniture di concimi aziendali e concimi
-ottenuti dal riciclaggio
+18
+
+I dati di base per la concimazione sono disponibili sotto www.agroscope.ch
+Introdotto dal n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3971).
+Introdotto dal n. II 18 dell’O del 18 mag. 2005 (RU 2005 2695). Nuovo testo giusta il n. I
+dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6295).
+RS 814.81
+Abrogato dal n. I dell’O del 23 ott. 2013, con effetto dal 1° gen. 2014 (RU 2013 3971).
+
+916.171
+
+O sui concimi
+
+Art. 24b82
+
+Registrazione delle forniture di concimi aziendali e concimi ottenuti
+dal riciclaggio
 
 1 Chi
 
@@ -1329,33 +1367,11 @@ azoto o a 15 chilogrammi di fosforo.
 aziendali o concimi ottenuti dal riciclaggio ai sensi dei capoversi 1 e 2, devono
 registrare nel sistema d’informazione anche i materiali apportati compostabili o
 fermentabili. Per i materiali apportati di origine agricola va registrato ogni ritiro; per
-75
-76
-77
-78
-79
-80
-
-18
-
-I dati di base per la concimazione sono disponibili sotto www.agroscope.ch
-Introdotto dal n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3971).
-Introdotto dal n. II 18 dell’O del 18 mag. 2005 (RU 2005 2695). Nuovo testo giusta il n. I
-dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6295).
-RS 814.81
-Abrogato dal n. I dell’O del 23 ott. 2013, con effetto dal 1° gen. 2014 (RU 2013 3971).
-Introdotto dal n. I dell’O del 14 nov. 2007 (RU 2007 6295). Nuovo testo giusta il n. I
-dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3971).
-
-916.171
-
-O sui concimi
-
 i materiali apportati di origine non agricola va registrato una volta all’anno il quantitativo totale.
 4 I dati da registrare si basano sull’articolo 14 dell’ordinanza del 23 novembre
-201381 sui sistemi d’informazione nel campo dell’agricoltura.
+201383 sui sistemi d’informazione nel campo dell’agricoltura.
 
-Art. 24c82
+Art. 24c84
 
 Oneri complementari per lo stoccaggio e la fornitura di concimi
 aziendali e concimi ottenuti dal riciclaggio
@@ -1373,7 +1389,7 @@ acque.
 dell’UFAG, onde garantire che le esigenze di cui all’articolo 21a capoverso 1 siano
 adempiute. Mettono immediatamente a disposizione dell’UFAG e delle autorità
 cantonali i risultati delle analisi.
-Art. 2583
+Art. 2585
 
 Caratterizzazione dei concimi geneticamente modificati
 
@@ -1381,11 +1397,31 @@ Caratterizzazione dei concimi geneticamente modificati
 
 smi devono essere caratterizzati con l’indicazione «ottenuto da X geneticamente
 modificato».
+
+82
+83
+84
+85
+
+Introdotto dal n. I dell’O del 14 nov. 2007 (RU 2007 6295). Nuovo testo giusta il n. I
+dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3971).
+RS 919.117.71
+Introdotto dal n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3971).
+Nuovo testo giusta il n. I 7 dell’O del 19 nov. 2003 concernente la modifica di
+ordinanze in relazione con la legge sull’ingegneria genetica, in vigore dal 1° gen. 2004
+(RU 2003 4793).
+
+19
+
+916.171
+
+Produzione agricola
+
 2 Per i concimi che contengono, in quantità inferiore allo 0,1 per cento della massa,
 
 tracce involontarie di organismi geneticamente modificati autorizzati, l’UFAG,
 d’intesa con gli altri uffici coinvolti nella procedura di omologazione, può stabilire
-in casi particolari deroghe all’obbligo di etichettatura.84
+in casi particolari deroghe all’obbligo di etichettatura.86
 Art. 26
 
 Pubblicità
@@ -1395,39 +1431,16 @@ Pubblicità
 se omologato. La pubblicità non deve contenere indicazioni fuorvianti.
 2 Ogni pubblicità (prospetti, annunci, ecc.) indica chiaramente:
 
-81
-82
-83
-
-84
-85
-
 a.
 
 il nome commerciale o il nome della linea di prodotti;
 
 b.
 
-che si tratta di concimi.85
-
-RS 919.117.71
-Introdotto dal n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3971).
-Nuovo testo giusta il n. I 7 dell’O del 19 nov. 2003 concernente la modifica di
-ordinanze in relazione con la legge sull’ingegneria genetica, in vigore dal 1° gen. 2004
-(RU 2003 4793).
-Nuovo testo giusta il n. 12 dell’all. 5 all’O del 10 set. 2008 sull’emissione deliberata
-nell’ambiente, in vigore dal 1° ott. 2008 (RU 2008 4377).
-Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
-(RU 2007 6295).
-
-19
-
-916.171
-
-Produzione agricola
+che si tratta di concimi.87
 
 Capitolo 6: Informazione e statistiche di vendita
-Art. 2786
+Art. 2788
 
 Informazione dell’opinione pubblica
 
@@ -1439,7 +1452,7 @@ Statistiche di vendita
 
 Ditte e persone che producono e/o mettono in commercio concimi sono tenute a fornire all’UFAG, su richiesta, dati concernenti i prodotti da loro messi in commercio e
 le relative quantità. Le statistiche di vendita sottostanno alle disposizioni
-dell’ordinanza del 30 giugno 199387 sull’esecuzione di rilevazioni statistiche federali.
+dell’ordinanza del 30 giugno 199389 sull’esecuzione di rilevazioni statistiche federali.
 
 Capitolo 7: Esecuzione e controllo
 Art. 29
@@ -1453,7 +1466,26 @@ dei concimi e il controllo del rispetto dell’obbligo di notifica.
 2 I Cantoni controllano se i concimi messi in commercio sono conformi alle prescri-
 
 zioni della presente ordinanza e se i divieti di utilizzazione fondati su quest’ultima
-sono rispettati. L’UFAG assume tale compito a titolo sussidiario e coordina i compiti di esecuzione dei Cantoni.88
+86
+87
+88
+89
+
+20
+
+Nuovo testo giusta il n. 12 dell’all. 5 all’O del 10 set. 2008 sull’emissione deliberata
+nell’ambiente, in vigore dal 1° ott. 2008 (RU 2008 4377).
+Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
+(RU 2007 6295).
+Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
+(RU 2007 6295).
+RS 431.012.1
+
+916.171
+
+O sui concimi
+
+sono rispettati. L’UFAG assume tale compito a titolo sussidiario e coordina i compiti di esecuzione dei Cantoni.90
 3 Gli organi di esecuzione possono prelevare, far prelevare o esigere campioni non-
 
 ché analizzarli o farli analizzare.
@@ -1466,43 +1498,27 @@ un campione o, se il comportamento della ditta o della persona lo giustifica, pi
 campioni per prodotto a spese della ditta o della persona che produce, fabbrica,
 importa, fornisce in nuovo imballaggio, trasforma o mette in commercio i concimi.
 
-86
-87
-88
-
-20
-
-Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
-(RU 2007 6295).
-RS 431.012.1
-Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004
-(RU 2003 4923).
-
-916.171
-
-O sui concimi
-
 Art. 30
 
 Collaborazione tra le autorità
 
 1 Prima di omologare un concime, l’UFAG consulta i servizi federali interessati. La
 
-loro partecipazione è retta dagli articoli 62a e 62b della legge del 21 marzo 199789
-sull’organizzazione del Governo e dell’Amministrazione.90
+loro partecipazione è retta dagli articoli 62a e 62b della legge del 21 marzo 199791
+sull’organizzazione del Governo e dell’Amministrazione.92
 2 Trattandosi dell’omologazione di concimi composti da organismi geneticamente
 
 modificati o patogeni o che contengono questo tipo di organismi, l’UFAG dirige e
-coordina la procedura tenendo conto dell’ordinanza del 10 settembre 200891
-sull’emissione deliberata nell’ambiente.92
-3 L’UFAG, l’organo di notifica e i servizi di valutazione ai sensi dell’OPChim93
+coordina la procedura tenendo conto dell’ordinanza del 10 settembre 200893
+sull’emissione deliberata nell’ambiente.94
+3 L’UFAG, l’organo di notifica e i servizi di valutazione ai sensi dell’OPChim95
 
 mettono a reciproca disposizione i dati rilevati nel quadro della presente ordinanza,
 dell’OPChim o di altri atti normativi che disciplinano la protezione dell’uomo o
 dell’ambiente da sostanze, preparati e oggetti, nella misura necessaria
 all’adempimento dei loro compiti. A tal fine possono istituire procedure di richiamo
-automatizzate.94
-Art. 30a95
+automatizzate.96
+Art. 30a97
 
 Competenze dell’UFAG
 
@@ -1510,7 +1526,36 @@ Competenze dell’UFAG
 
 a.
 
+90
+91
+92
+93
+94
+95
+96
+97
+
 decidere la classificazione e la definizione dei concimi;
+
+Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004
+(RU 2003 4923).
+RS 172.010
+Nuovo testo giusta il n. II 18 dell’O del 18 mag. 2005, in vigore dal 1° ago. 2005
+(RU 2005 2695).
+RS 814.911
+Nuovo testo giusta il n. 12 dell’all. 5 all’O del 10 set. 2008 sull’emissione deliberata
+nell’ambiente, in vigore dal 1° ott. 2008 (RU 2008 4377).
+RS 813.11
+Introdotto dal n. II 18 dell’O del 18 mag. 2005, in vigore dal 1° ago. 2005
+(RU 2005 2695).
+Introdotto dal n. II 18 dell’O del 18 mag. 2005, in vigore dal 1° ago. 2005
+(RU 2005 2695).
+
+21
+
+916.171
+
+Produzione agricola
 
 b.
 
@@ -1524,48 +1569,18 @@ consulenza;
 
 d.
 
-mettere a disposizione degli uffici di consulenza tecnica secondo l’articolo 21 dell’ORRPChim96 la documentazione sull’impiego di concimi.
+mettere a disposizione degli uffici di consulenza tecnica secondo l’articolo 21 dell’ORRPChim98 la documentazione sull’impiego di concimi.
 
 2 Per un periodo limitato, l’UFAG può autorizzare la fornitura di compost o digesta-
 
 to che non supera di oltre il 50 per cento i valori limite di cui all’allegato 2.6 numero
-2.2.1 capoverso 1 ORRPChim se:97
+2.2.1 capoverso 1 ORRPChim se:99
 a.
-
-89
-90
-91
-92
-93
-94
-95
-96
-97
 
 i valori limite vengono superati in via del tutto eccezionale o per un periodo
 massimo di sei mesi; oppure
 
-RS 172.010
-Nuovo testo giusta il n. II 18 dell’O del 18 mag. 2005, in vigore dal 1° ago. 2005
-(RU 2005 2695).
-RS 814.911
-Nuovo testo giusta il n. 12 dell’all. 5 all’O del 10 set. 2008 sull’emissione deliberata
-nell’ambiente, in vigore dal 1° ott. 2008 (RU 2008 4377).
-RS 813.11
-Introdotto dal n. II 18 dell’O del 18 mag. 2005, in vigore dal 1° ago. 2005
-(RU 2005 2695).
-Introdotto dal n. II 18 dell’O del 18 mag. 2005, in vigore dal 1° ago. 2005
-(RU 2005 2695).
-RS 814.81
-Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
-(RU 2007 6295).
-
-21
-
-916.171
 b.
-
-Produzione agricola
 
 l’autorità cantonale ne fa domanda e provvede alle necessarie misure di risanamento nel comprensorio dell’impianto in questione.
 
@@ -1573,7 +1588,7 @@ l’autorità cantonale ne fa domanda e provvede alle necessarie misure di risan
 
 fornita in modo tale che il carico di inquinanti per ettaro del compost o del digestato
 non sia superiore al carico che si avrebbe rispettando i valori limite di cui
-all’allegato 2.6 numero 2.2.1 capoverso 1 ORRPChim.98
+all’allegato 2.6 numero 2.2.1 capoverso 1 ORRPChim.100
 4 L’UFAG e i laboratori di analisi riconosciuti ai sensi del capoverso 1 lettera c
 
 possono in ogni momento prelevare campioni presso i produttori di concimi, segnatamente negli impianti di compostggio e di fermentazione, nonché sul luogo del loro
@@ -1597,27 +1612,15 @@ Art. 32
 Prelievo di campioni, analisi, tolleranze e limitazione
 
 1 Il DEFR può emanare prescrizioni relative al prelievo di campioni e alle analisi.
-2 Il DEFR fissa gli scarti ammessi fra il valore misurato e il tenore dichiarato di
-
-sostanze che determinano o diminuiscono il valore del concime (limiti di tolleranza).
-Sono eccettuati i valori limite di cui all’allegato 2.6 numero 2.2 nonché 5.1 capoverso 1 lettera a ORRPChim99.100
-
-Capitolo 8: Disposizioni finali
-Art. 33
-
-Diritto previgente: abrogazione
-
-L’ordinanza del 26 gennaio 1994101 sui concimi è abrogata.
 
 98
+99
 
+RS 814.81
 Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
 (RU 2007 6295).
-99
-RS 814.81
-100 Nuovo testo giusta il n. II 18 dell’O del 18 mag. 2005, in vigore dal 1° ago. 2005
-(RU 2005 2695).
-101 [RU 1994 700, 1999 303 n. I 14 2748 all. 5 n. 5]
+100 Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
+(RU 2007 6295).
 
 22
 
@@ -1625,12 +1628,23 @@ RS 814.81
 
 O sui concimi
 
+2 Il DEFR fissa gli scarti ammessi fra il valore misurato e il tenore dichiarato di
+
+sostanze che determinano o diminuiscono il valore del concime (limiti di tolleranza).
+Sono eccettuati i valori limite di cui all’allegato 2.6 numero 2.2 nonché 5.1 capoverso 1 lettera a ORRPChim101.102
+
+Capitolo 8: Disposizioni finali
+Art. 33
+
+Diritto previgente: abrogazione
+
+L’ordinanza del 26 gennaio 1994103 sui concimi è abrogata.
 Art. 34
 
 Modifica del diritto vigente
 
 La modifica del diritto vigente è disciplinata nell’allegato.
-Art. 35102
+Art. 35104
 
 Disposizioni transitorie relative alla modifica del 14 novembre 2007
 
@@ -1646,9 +1660,14 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° marzo 2001.
 
+101
 102
 
-Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
+RS 814.81
+Nuovo testo giusta il n. II 18 dell’O del 18 mag. 2005, in vigore dal 1° ago. 2005
+(RU 2005 2695).
+103 [RU 1994 700, 1999 303 n. I 14 2748 all. 5 n. 5]
+104 Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
 (RU 2007 6295).
 
 23
@@ -1662,9 +1681,9 @@ Allegato
 
 Diritto vigente: modifica
 I seguenti atti normativi sono modificati come segue:
-…103
+…105
 
-103
+105
 
 24
 
