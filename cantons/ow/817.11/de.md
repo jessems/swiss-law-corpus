@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "817.11"
 title: "Verordnung über Friedhöfe und Bestattungen"
 lang: "de"
-version: "2011-01-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/817.11/versions/703/show_as_json"
+version: "2016-02-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/817.11/versions/1037/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13467"
 format: "lexwork"
 ---
@@ -13,11 +13,11 @@ format: "lexwork"
 
 Verordnung<br>über Friedhöfe und Bestattungen
 
-vom 24.10.1991 (Stand 01.01.2011)
+vom 24.10.1991 (Stand 01.02.2016)
 
 Der Kantonsrat des Kantons Obwalden erlässt,
 
-gestützt auf Artikel 48 des Gesundheitsgesetzes vom 20. Oktober 1991[^1],
+gestützt auf Artikel 63 Absatz 3 des Gesundheitsgesetzes vom 3. Dezember 2015[^1], \*
 
 als Verordnung:
 
@@ -105,6 +105,8 @@ als Verordnung:
 
 <sup>2</sup> Besteht kein ausdrücklicher Wille oder ist es aus gesundheitspolizeilichen Gründen notwendig, so wird der Leichnam eingeäschert.
 
+<sup>3</sup> Die Einäscherung hat in einem Krematorium zu erfolgen, welches über die notwendigen Bewilligungen verfügt. \*
+
 ###### Art. 15 Gräber
 
 <sup>1</sup> Für jeden Sarg und jede Urne ist in der Regel ein eigenes Grab herzurichten.
@@ -115,9 +117,7 @@ als Verordnung:
 
 <sup>4</sup> Die Einwohnergemeinde kann die Bestattung in Familiengräbern und die Beisetzung von Urnen in bestehenden Urnen- oder Erdgräbern erlauben.
 
-###### Art. 16 Private Beisetzung von Urnen
-
-<sup>1</sup> Die private Beisetzung der Urnen sowie das Verstreuen der Asche ist gestattet, sofern dies auf pietätvolle Art erfolgt.
+###### Art. 16 \* …
 
 ###### Art. 17 Beschaffenheit der verwendeten Materialien
 
@@ -177,7 +177,8 @@ Ursprüngliche Fundstelle: OGS 1991, 83
 
 geändert durch
 
-- das Gesetz über die Justizreform vom 21. Mai 2010, in Kraft seit 1. Januar 2011 (OGS 2010, 33)
+- das Gesetz über die Justizreform vom 21. Mai 2010, in Kraft seit 1. Januar 2011 (OGS 2010, 33),
+- Gesundheitsgesetz vom 3. Dezember 2015 (OGS 2015, 64), in Kraft seit 1. Februar 2016 (OGS 2016, 1); Botschaft und Antrag des Regierungsrats vom 16. Juni 2015, Sitzungen des Kantonsrats vom 22. Oktober und 3. Dezember 2015 (22.15.03)
 
 OGS 1991, 83
 
@@ -188,14 +189,20 @@ OGS 1991, 83
 | 24.10.1991 | 01.01.1992 | Erlass | Erstfassung | OGS 1991, 83 |
 | 21.05.2010 | 01.01.2011 | Art. 12 | totalrevidiert | OGS 2010, 33 |
 | 21.05.2010 | 01.01.2011 | Art. 13 Abs. 2 | geändert | OGS 2010, 33 |
+| 03.12.2015 | 01.02.2016 | Ingress | geändert | OGS 2015, 64 |
+| 03.12.2015 | 01.02.2016 | Art. 14 Abs. 3 | eingefügt | OGS 2015, 64 |
+| 03.12.2015 | 01.02.2016 | Art. 16 | aufgehoben | OGS 2015, 64 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 24.10.1991 | 01.01.1992 | Erstfassung | OGS 1991, 83 |
+| Ingress | 03.12.2015 | 01.02.2016 | geändert | OGS 2015, 64 |
 | Art. 12 | 21.05.2010 | 01.01.2011 | totalrevidiert | OGS 2010, 33 |
 | Art. 13 Abs. 2 | 21.05.2010 | 01.01.2011 | geändert | OGS 2010, 33 |
+| Art. 14 Abs. 3 | 03.12.2015 | 01.02.2016 | eingefügt | OGS 2015, 64 |
+| Art. 16 | 03.12.2015 | 01.02.2016 | aufgehoben | OGS 2015, 64 |
 
 [^1]: GDB 810.1
 [^2]: SR 211.112.1
