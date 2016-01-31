@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "370.100"
 title: "Gesetz über die Verwaltungsrechtspflege"
 lang: "it"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/51066/it"
+version: "2016-02-01"
+source: "https://www.lexfind.ch/tolv/51073/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9657"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 370.100
 
 Legge sulla giustizia amministrativa (LGA)
-del 31 agosto 2006 (stato 1 gennaio 2016)
+del 31 agosto 2006 (stato 1 febbraio 2016)
 
 Il Gran Consiglio del Cantone dei Grigioni 1),
 visto l'art. 31 della Costituzione cantonale2);
@@ -1158,22 +1158,31 @@ Il testo completo si trova in AGS 2006, FUC 2006_3400 seg.
 Il termine di prescrizione dei casi di assistenza giudiziaria gratuita concessa prima
 dell'entrata in vigore della revisione parziale della legge sugli avvocati del 21 ottobre
 2008 inizia a decorrere con l'entrata in vigore della presente legge. *
+Art. 85b *
+Ricorso in materia civile o appello dinanzi al Tribunale cantonale
+1
+Le decisioni finali di prima istanza del Tribunale amministrativo che conforme mente all'articolo 72 capoverso 2 lettera b LTF1) si trovano in rapporto diretto con il
+diritto civile possono essere impugnate con ricorso in materia civile o appello dinanzi al Tribunale cantonale.
+2
+Questa disposizione fa stato anche per i casi pendenti dinanzi al Tribunale amministrativo al momento della sua entrata in vigore.
 Art. 86
 Referendum ed entrata in vigore
 1
-La presente legge è soggetta a referendum facoltativo 4).
+La presente legge è soggetta a referendum facoltativo 2).
 2
-Il Governo stabilisce l'entrata in vigore 5).
+Il Governo stabilisce l'entrata in vigore 3).
 3
 L'articolo 75 capoverso 4 entra in vigore soltanto quando sarà stata approvata la revisione parziale della Costituzione cantonale del 31 agosto 2006. Se viene rifiutata,
 il testo della disposizione sarà modificato come segue: Per procedure dinanzi al Tribunale amministrativo, il Governo disciplina tramite ordinanza l'ammontare delle
 tasse per compilazioni e comunicazioni, nonché il rimborso degli esborsi in contanti.
 
-4)
-5)
+1)
+2)
+3)
 
 24
 
+RS173.110
 Il termine di referendum è scaduto inutilizzato il 13 dic. 2006
 Posta in vigore il 1° gen. 2007 con DG del 12 dic. 2006
 
@@ -1209,6 +1218,7 @@ Decisione
 13.01.2015
 13.01.2015
 13.01.2015
+02.02.2016
 
 Entrata in vigore
 01.01.2007
@@ -1239,6 +1249,7 @@ Entrata in vigore
 01.01.2016
 01.01.2016
 01.01.2016
+01.02.2016
 
 Elemento
 atto normativo
@@ -1269,6 +1280,7 @@ Art. 43 cpv. 3
 Art. 2
 Art. 2 cpv. 1
 Art. 59 cpv. 1, b)
+Art. 85b
 
 Cambiamento
 prima versione
@@ -1299,6 +1311,7 @@ modifica
 modifica titolo
 modifica
 modifica
+introduzione
 
 Rimando AGS
 2010, 2551
@@ -1316,6 +1329,7 @@ Rimando AGS
 2015-005
 2015-005
 2015-005
+2016-001
 
 25
 
@@ -1351,6 +1365,7 @@ Art. 77 cpv. 2
 Art. 77 cpv. 3
 Art. 78 cpv. 1
 Art. 85 cpv. 4
+Art. 85b
 
 26
 
@@ -1383,6 +1398,7 @@ Decisione
 21.10.2008
 21.10.2008
 21.10.2008
+02.02.2016
 
 Entrata in vigore
 01.01.2007
@@ -1413,6 +1429,7 @@ Entrata in vigore
 01.04.2009
 01.04.2009
 01.04.2009
+01.02.2016
 
 Cambiamento
 prima versione
@@ -1443,6 +1460,7 @@ modifica
 introduzione
 modifica
 introduzione
+introduzione
 
 Rimando AGS
 2015-005
@@ -1460,4 +1478,4 @@ Rimando AGS
 2010, 2551
 2010, 2551
 2015-005
--
+2016-001
