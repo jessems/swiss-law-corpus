@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "810.12"
 title: "Verordnung über eine Fachstelle für Gesellschaftsfragen"
 lang: "de"
-version: "2013-02-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/810.12/versions/556/show_as_json"
+version: "2016-02-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/810.12/versions/1032/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12914"
 format: "lexwork"
 ---
@@ -13,11 +13,11 @@ format: "lexwork"
 
 Verordnung<br>über eine Fachstelle für Gesellschaftsfragen
 
-vom 11.03.2010 (Stand 01.02.2013)
+vom 11.03.2010 (Stand 01.02.2016)
 
 Der Kantonsrat des Kantons Obwalden,
 
-in Ausführung des Bundesgesetzes über die Ausländerinnen und Ausländer (AuG) vom 16. Dezember 2005[^1], von Artikel 4 Absatz 1 Buchstabe a des Gesundheitsgesetzes vom 20. Oktober 1991[^2] und von Artikel 9 des Kinder- und Jugendförderungsgesetzes vom 6. Dezember 2012[^3],
+in Ausführung des Bundesgesetzes über die Ausländerinnen und Ausländer (AuG) vom 16. Dezember 2005[^1], von Artikel 4 Absatz 1 Buchstabe a, Artikel 65 Absatz 3 des Gesundheitsgesetzes vom 3. Dezember 2015[^2] und von Artikel 9 des Kinder- und Jugendförderungsgesetzes vom 6. Dezember 2012[^3],
 
 gestützt auf Artikel 72 Ziffer 1 und 2 der Kantonsverfassung vom 19. Mai 1968[^4], \*
 
@@ -77,7 +77,8 @@ Ursprüngliche Fundstelle: OGS 2010, 17
 
 geändert durch
 
-- das Kinder- und Jugendförderungsgesetz vom 6. Dezember 2012, in Kraft seit 1. Februar 2013 (OGS 2012, 69, OGS 2013, 2)
+- das Kinder- und Jugendförderungsgesetz vom 6. Dezember 2012, in Kraft seit 1. Februar 2013 (OGS 2012, 69, OGS 2013, 2),
+- Gesundheitsgesetz vom 3. Dezember 2015 (OGS 2015, 64), in Kraft seit 1. Februar 2016 (OGS 2016, 1); Botschaft und Antrag des Regierungsrats vom 16. Juni 2015, Sitzungen des Kantonsrats vom 22. Oktober und 3. Dezember 2015 (22.15.03)
 
 OGS 2010, 17
 
@@ -88,6 +89,7 @@ OGS 2010, 17
 | 11.03.2010 | 01.01.2011 | Erlass | Erstfassung | OGS 2010, 17 |
 | 06.12.2012 | 01.02.2013 | Ingress | geändert | OGS 2012, 69 |
 | 06.12.2012 | 01.02.2013 | Art. 2 Abs. 1, b. | geändert | OGS 2012, 69 |
+| 03.12.2015 | 01.02.2016 | Ingress | geändert | OGS 2015, 64 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -95,6 +97,7 @@ OGS 2010, 17
 |---|---|---|---|---|
 | Erlass | 11.03.2010 | 01.01.2011 | Erstfassung | OGS 2010, 17 |
 | Ingress | 06.12.2012 | 01.02.2013 | geändert | OGS 2012, 69 |
+| Ingress | 03.12.2015 | 01.02.2016 | geändert | OGS 2015, 64 |
 | Art. 2 Abs. 1, b. | 06.12.2012 | 01.02.2013 | geändert | OGS 2012, 69 |
 
 [^1]: SR 142.20
