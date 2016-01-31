@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "412.11"
 title: "Schulgesetz"
 lang: "de"
-version: "2013-10-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/412.11/versions/1334/show_as_json"
+version: "2016-02-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/412.11/versions/1530/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20621"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Schulgesetz
 
-Vom 27. September 1990 (Stand 1. Oktober 2013)
+Vom 27. September 1990 (Stand 1. Februar 2016)
 
 Der Kantonsrat des Kantons Zug,
 
@@ -497,11 +497,20 @@ Die Eröffnung neuer und die Aufhebung bestehender Abteilungen sind der Direktio
 
 <sup>1</sup> Einer Lehrperson kann bei Vorliegen wichtiger Gründe auf Antrag der Gemeinde die Lehrberechtigung für den Unterricht im Kanton Zug entzogen werden.
 
-###### § 46 Anstellung
+###### § 46 Anstellung und Beschäftigungsbedingung \*
 
 <sup>1</sup> Der Unterricht wird von Hauptlehrern, Lehrbeauftragten und Stellvertretern erteilt.
 
-<sup>2</sup> Im Übrigen gelten die Bestimmungen über die Anstellung in den entsprechenden Spezialerlassen des Kantons, insbesondere des Lehrpersonalgesetzes[^11]. \*
+<sup>1a</sup> Lehrpersonen haben der Anstellungsbehörde vor ihrer Anstellung, sofern eine solche tatsächlich in Frage kommt, und auf Verlangen während ihrer Beschäftigung einen aktuellen Sonderprivatauszug gemäss Art. 371a StGB[^11]) oder, bei ausländischen Lehrpersonen, ein gleichwertiges Dokument vorzulegen. \*
+
+<sup>1b</sup> Während einer Übergangsfrist bis am 31. Dezember 2024 müssen diese Lehrpersonen zusätzlich einen aktuellen Privatauszug vorlegen. \*
+
+<sup>1c</sup> Eine Lehrperson darf nicht beschäftigt werden, wenn \*
+
+- a) gegen sie ein Verbot einer beruflichen oder organisierten ausserberuflichen Tätigkeit, die einen regelmässigen Kontakt mit Minderjährigen oder volljährigen besonders schutzbedürftigen Personen umfasst, besteht (Art. 67 StGB);
+- b) in ihrem Privatauszug ein Eintrag wegen eines Sexualdelikts gegen Kinder oder wegen Kinderpornografie besteht.
+
+<sup>2</sup> Im Übrigen gelten die Bestimmungen über die Anstellung in den entsprechenden Spezialerlassen des Kantons, insbesondere des Lehrpersonalgesetzes[^12]. \*
 
 ###### § 47 Auftrag
 
@@ -520,7 +529,7 @@ Die Eröffnung neuer und die Aufhebung bestehender Abteilungen sind der Direktio
 
 <sup>4</sup> Er erfüllt seinen Auftrag nach bestem Wissen und Gewissen unter Beachtung der gesetzlichen Vorgaben und der Weisungen der Schulbehörden. In diesem Rahmen ist die Methodenfreiheit gewährleistet.
 
-<sup>5</sup> Er erteilt Hausaufgaben gemäss den besonderen Bestimmungen[^12]. \*
+<sup>5</sup> Er erteilt Hausaufgaben gemäss den besonderen Bestimmungen[^13]. \*
 
 ###### § 48 Lehrerberatung
 
@@ -546,7 +555,7 @@ Die Eröffnung neuer und die Aufhebung bestehender Abteilungen sind der Direktio
 
 <sup>1</sup> Die Lehrer tragen Mitverantwortung für das Schulwesen, indem sie sich insbesondere in Konferenzen organisieren, in Kommissionen mitarbeiten und einen Vertreter in die Schulkommission vorschlagen.
 
-<sup>2</sup> Für Konferenzen, denen die Lehrpersonen obligatorisch angehören, gelten besondere Bestimmungen[^13]. \*
+<sup>2</sup> Für Konferenzen, denen die Lehrpersonen obligatorisch angehören, gelten besondere Bestimmungen[^14]. \*
 
 <sup>3</sup> Die Konferenzen können mit Ausnahmebewilligung Anlässe während der Unterrichtszeit durchführen. \*
 
@@ -675,7 +684,7 @@ Die Eröffnung neuer und die Aufhebung bestehender Abteilungen sind der Direktio
 - c) beschliesst Rahmenbedingungen zum Qualitätsentwicklungskonzept der gemeindlichen Schulen und überprüft die Einhaltung;
 - d) legt die Schwerpunkte für die externe Evaluation fest;
 - e) \* …
-- e1) erlässt für die gemeindlichen Schulen die Lehrpläne mit Stundentafeln und genehmigt die Lehrpläne mit Stundentafeln der ersten zwei Jahreskurse des 6-jährigen Gymnasiums[^14];
+- e1) erlässt für die gemeindlichen Schulen die Lehrpläne mit Stundentafeln und genehmigt die Lehrpläne mit Stundentafeln der ersten zwei Jahreskurse des 6-jährigen Gymnasiums[^15];
 - f) \* legt den entsprechenden Weiterbildungsbedarf für die Lehrpersonen fest und ordnet notwendige Nachqualifikationen der amtierenden Lehrpersonen für bestimmte Lehrtätigkeiten an;
 - g) \* legt die Anzahl Wochenlektionen für den Religionsunterricht fest;
 - h) \* legt für die öffentlich-rechtlichen Schulen die Schulferien fest;
@@ -757,7 +766,7 @@ Die Eröffnung neuer und die Aufhebung bestehender Abteilungen sind der Direktio
 
 <sup>1</sup> Der Kanton schafft die Voraussetzungen für den Zugang von Zuger Studenten zu den Hochschulen.
 
-<sup>2</sup> Zu diesem Zweck beteiligt er sich an der Interkantonalen Vereinbarung über Hochschulbeiträge[^15].
+<sup>2</sup> Zu diesem Zweck beteiligt er sich an der Interkantonalen Vereinbarung über Hochschulbeiträge[^16].
 
 # 4. Privatschulen und Privatschulung \*
 
@@ -771,7 +780,7 @@ Die Eröffnung neuer und die Aufhebung bestehender Abteilungen sind der Direktio
 
 ###### § 75 \* Kindergarten, Primarstufe und Sekundarstufe I
 
-<sup>1</sup> Privatschulen und Privatschulung im Bereich des obligatorischen Kindergartens, der Primar- und der Sekundarstufe I werden anerkannt bzw. bewilligt, wenn sie einen Unterricht gewährleisten, der den Anforderungen der öffentlich-rechtlichen Schulen gerecht wird. Für die Bewilligung der Privatschulung müssen besondere Gründe vorliegen. Es gelten besondere Bestimmungen[^16]. \*
+<sup>1</sup> Privatschulen und Privatschulung im Bereich des obligatorischen Kindergartens, der Primar- und der Sekundarstufe I werden anerkannt bzw. bewilligt, wenn sie einen Unterricht gewährleisten, der den Anforderungen der öffentlich-rechtlichen Schulen gerecht wird. Für die Bewilligung der Privatschulung müssen besondere Gründe vorliegen. Es gelten besondere Bestimmungen[^17]. \*
 
 <sup>2</sup> Die Privatschulen prüfen und beurteilen periodisch in eigener Verantwortung auf der Basis von Standards ihre Qualität und legen Rechenschaft über ihre Zielerreichung ab (interne Evaluation).
 
@@ -806,13 +815,13 @@ Die Eröffnung neuer und die Aufhebung bestehender Abteilungen sind der Direktio
 
 <sup>1</sup> Wenn eine Gemeinde Kinder zur Erfüllung der Schulpflicht einer Privatschule zuweist, gewährt der Kanton der Gemeinde die Normpauschale. \*
 
-<sup>2</sup> Anerkannten Privatschulen, die im Kanton Zug den Unterricht der obligatorischen Schulzeit anbieten, können Beiträge gewährt werden, um die Schulgeldbeiträge der Zuger Schüler zu reduzieren. Der Kantonsbeitrag pro Schüler entspricht der Hälfte der Normpauschale pro Schulkind gemäss § 3 Abs. 1 des Gesetzes über das Dienstverhältnis und die Besoldung von Lehrpersonen an den gemeindlichen Schulen (Lehrpersonalgesetz)[^17]. \*
+<sup>2</sup> Anerkannten Privatschulen, die im Kanton Zug den Unterricht der obligatorischen Schulzeit anbieten, können Beiträge gewährt werden, um die Schulgeldbeiträge der Zuger Schüler zu reduzieren. Der Kantonsbeitrag pro Schüler entspricht der Hälfte der Normpauschale pro Schulkind gemäss § 3 Abs. 1 des Gesetzes über das Dienstverhältnis und die Besoldung von Lehrpersonen an den gemeindlichen Schulen (Lehrpersonalgesetz)[^18]. \*
 
 <sup>3</sup> Diese Schulen können die obligatorischen kantonalen Lehrmittel für die Zuger Schüler zu den gleichen Bedingungen beziehen wie die gemeindlichen Schulen. \*
 
 ###### § 79 Auslandschweizerschulen
 
-<sup>1</sup> Der Kanton kann im Sinne des Bundesgesetzes über die Förderung der Auslandschweizerschulen[^18] das Patronat über eine Auslandschweizerschule übernehmen.
+<sup>1</sup> Der Kanton kann im Sinne des Bundesgesetzes über die Förderung der Auslandschweizerschulen[^19] das Patronat über eine Auslandschweizerschule übernehmen.
 
 <sup>2</sup> Die Qualität der Schule wird periodisch durch eine fachliche Aussensicht geprüft, und es werden Massnahmen zur Qualitätsentwicklung vorgeschlagen (externe Evaluation). \*
 
@@ -842,7 +851,7 @@ Die Eröffnung neuer und die Aufhebung bestehender Abteilungen sind der Direktio
 
 ###### § 83 Grundsatz
 
-<sup>1</sup> Die Rechtspflege richtet sich nach den Bestimmungen des Gesetzes über den Rechtsschutz in Verwaltungssachen (Verwaltungsrechtspflegegesetz)[^19], soweit dieses Gesetz nicht ausdrücklich eine Ausnahme vorsieht.
+<sup>1</sup> Die Rechtspflege richtet sich nach den Bestimmungen des Gesetzes über den Rechtsschutz in Verwaltungssachen (Verwaltungsrechtspflegegesetz)[^20], soweit dieses Gesetz nicht ausdrücklich eine Ausnahme vorsieht.
 
 ###### § 84 \* Einsprache
 
@@ -878,7 +887,7 @@ Die Eröffnung neuer und die Aufhebung bestehender Abteilungen sind der Direktio
 
 ###### § 87 Strafbestimmungen
 
-<sup>1</sup> Soweit nicht Strafbestimmungen des Bundesrechts Anwendung finden, wird gemäss Übertretungsstrafgesetz[^20] bestraft: \*
+<sup>1</sup> Soweit nicht Strafbestimmungen des Bundesrechts Anwendung finden, wird gemäss Übertretungsstrafgesetz[^21] bestraft: \*
 
 - a) wer ein Kind an der Erfüllung der Schulpflicht hindert;
 - b) wer als gesetzlicher Vertreter ein Kind vorsätzlich oder fahrlässig nicht zum Schulbesuch oder zur Befolgung von Anordnungen der Schulbehörden anhält;
@@ -890,13 +899,13 @@ Die Eröffnung neuer und die Aufhebung bestehender Abteilungen sind der Direktio
 
 <sup>1</sup> Auf den Zeitpunkt des Inkrafttretens dieses Gesetzes werden folgende Erlasse aufgehoben:
 
-- a) das Schulgesetz für den Kanton Zug vom 31. Oktober 1968[^21];
-- b) das Gesetz betreffend Förderung freiwilliger Hauswirtschaftskurse vom 17. Dezember 1981[^22];
-- c) der Kantonsratsbeschluss über die Genehmigung der mit den zugerischen Seminaren und dem Evangelischen Lehrerseminar Zürich abgeschlossenen Verträge vom 17. September 1970[^23];
-- d) der Kantonsratsbeschluss über die Ausbildung von Zuger Lehramtskandidaten am Lehrerseminar St. Michael, Zug, vom 5. Juli 1973[^24];
-- e) der Kantonsratsbeschluss über die Ausbildung von Zuger Lehramtskandidaten an den Lehrerseminaren Bernarda Menzingen und Heiligkreuz Cham vom 28. November 1985[^25];
-- f) der Kantonsratsbeschluss über die Erhöhung der Studienbeiträge an die Lehramtskandidaten der Lehrerinnenseminare Bernarda Menzingen und Heiligkreuz Cham sowie des Evangelischen Lehrerseminars Zürich vom 5. Juli 1973[^26];
-- g) der Kantonsratsbeschluss betreffend Beiträge an ausserkantonale höhere Schulen vom 23. Februar 1978[^27].
+- a) das Schulgesetz für den Kanton Zug vom 31. Oktober 1968[^22];
+- b) das Gesetz betreffend Förderung freiwilliger Hauswirtschaftskurse vom 17. Dezember 1981[^23];
+- c) der Kantonsratsbeschluss über die Genehmigung der mit den zugerischen Seminaren und dem Evangelischen Lehrerseminar Zürich abgeschlossenen Verträge vom 17. September 1970[^24];
+- d) der Kantonsratsbeschluss über die Ausbildung von Zuger Lehramtskandidaten am Lehrerseminar St. Michael, Zug, vom 5. Juli 1973[^25];
+- e) der Kantonsratsbeschluss über die Ausbildung von Zuger Lehramtskandidaten an den Lehrerseminaren Bernarda Menzingen und Heiligkreuz Cham vom 28. November 1985[^26];
+- f) der Kantonsratsbeschluss über die Erhöhung der Studienbeiträge an die Lehramtskandidaten der Lehrerinnenseminare Bernarda Menzingen und Heiligkreuz Cham sowie des Evangelischen Lehrerseminars Zürich vom 5. Juli 1973[^27];
+- g) der Kantonsratsbeschluss betreffend Beiträge an ausserkantonale höhere Schulen vom 23. Februar 1978[^28].
 
 ###### § 89 \* Übergangsbestimmungen
 
@@ -917,7 +926,7 @@ Die Eröffnung neuer und die Aufhebung bestehender Abteilungen sind der Direktio
 
 In diesen Fällen gelten die Bestimmungen über das Genehmigungsverfahren und die Höhe der Beiträge des bisherigen Rechts (GS 22, 693) weiter.
 
-<sup>2</sup> ...[^28]
+<sup>2</sup> ...[^29]
 
 ###### § 90 Inkrafttreten
 
@@ -1187,6 +1196,10 @@ GS 23, 693
 | 23.05.2013 | 01.08.2013 | § 85 Abs. 1, a), 7. | eingefügt | GS 2013/046 |
 | 23.05.2013 | 01.08.2013 | § 85 Abs. 1, a), 8. | eingefügt | GS 2013/046 |
 | 23.05.2013 | 01.10.2013 | § 87 Abs. 1 | geändert | GS 2013/052 |
+| 29.10.2015 | 01.02.2016 | § 46 | Titel geändert | GS 2016/004 |
+| 29.10.2015 | 01.02.2016 | § 46 Abs. 1a | eingefügt | GS 2016/004 |
+| 29.10.2015 | 01.02.2016 | § 46 Abs. 1b | eingefügt | GS 2016/004 |
+| 29.10.2015 | 01.02.2016 | § 46 Abs. 1c | eingefügt | GS 2016/004 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -1324,6 +1337,10 @@ GS 23, 693
 | § 45 Abs. 1, c) | 23.05.2013 | 01.08.2013 | geändert | GS 2013/046 |
 | § 45 Abs. 2 | 23.05.2013 | 01.08.2013 | geändert | GS 2013/046 |
 | § 45a | 23.05.2013 | 01.08.2013 | eingefügt | GS 2013/046 |
+| § 46 | 29.10.2015 | 01.02.2016 | Titel geändert | GS 2016/004 |
+| § 46 Abs. 1a | 29.10.2015 | 01.02.2016 | eingefügt | GS 2016/004 |
+| § 46 Abs. 1b | 29.10.2015 | 01.02.2016 | eingefügt | GS 2016/004 |
+| § 46 Abs. 1c | 29.10.2015 | 01.02.2016 | eingefügt | GS 2016/004 |
 | § 46 Abs. 2 | 30.08.2007 | 01.01.2008 | geändert | GS 29, 370 |
 | § 47 Abs. 2, c) | 03.05.2007 | 01.08.2007 | geändert | GS 29, 255 |
 | § 47 Abs. 2, d) | 03.05.2007 | 01.08.2007 | geändert | GS 29, 255 |
@@ -1461,21 +1478,22 @@ GS 23, 693
 [^8]: BGS 413.113
 [^9]: BGS 412.112
 [^10]: BGS 412.31
-[^11]: BGS 412.31
-[^12]: BGS 412.112
+[^11]: SR 311
+[^12]: BGS 412.31
 [^13]: BGS 412.112
-[^14]: § 65 Abs. 3 Bst. e1) wurde bei der Bereinigung der Vorlage Nr. 2198, Laufnummer 14285 aus Versehen entfernt. Von der Staatskanzlei formlos berichtigt am 19. Mai 2014.
-[^15]: SR 414.23
-[^16]: BGS 412.112
-[^17]: BGS 412.31
-[^18]: SR 418.0
-[^19]: BGS 162.1
-[^20]: BGS 312.1
-[^21]: GS 19, 481
-[^22]: GS 22, 197
-[^23]: GS 19, 775
-[^24]: GS 20, 319
-[^25]: GS 22, 719
-[^26]: GS 20, 321
-[^27]: GS 21, 115
-[^28]: Hinfällige Übergangsbestimmung
+[^14]: BGS 412.112
+[^15]: § 65 Abs. 3 Bst. e1) wurde bei der Bereinigung der Vorlage Nr. 2198, Laufnummer 14285 aus Versehen entfernt. Von der Staatskanzlei formlos berichtigt am 19. Mai 2014.
+[^16]: SR 414.23
+[^17]: BGS 412.112
+[^18]: BGS 412.31
+[^19]: SR 418.0
+[^20]: BGS 162.1
+[^21]: BGS 312.1
+[^22]: GS 19, 481
+[^23]: GS 22, 197
+[^24]: GS 19, 775
+[^25]: GS 20, 319
+[^26]: GS 22, 719
+[^27]: GS 20, 321
+[^28]: GS 21, 115
+[^29]: Hinfällige Übergangsbestimmung
