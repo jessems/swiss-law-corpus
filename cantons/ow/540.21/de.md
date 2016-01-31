@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "540.21"
 title: "Verordnung über den Koordinierten Sanitätsdienst"
 lang: "de"
-version: "2006-01-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/540.21/versions/699/show_as_json"
+version: "2016-02-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/540.21/versions/1719/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13169"
 format: "lexwork"
 ---
@@ -13,13 +13,15 @@ format: "lexwork"
 
 Verordnung<br>über den Koordinierten Sanitätsdienst
 
-vom 27.01.2006 (Stand 01.01.2006)
+(VKSD)
+
+vom 27.01.2006 (Stand 01.02.2016)
 
 Der Kantonsrat des Kantons Obwalden,
 
-in Ausführung von Artikel 4 Absatz 1 Buchstabe d, Artikel 5 Absatz 1, Buchstabe h sowie Artikel 44 Absatz 2 des Gesundheitsgesetzes vom 20. Oktober 1991[^1], des Bevölkerungsschutzgesetzes vom 22. Oktober 2004[^2] sowie des Zivilschutzgesetzes vom 22. Oktober 2004[^3],
+in Ausführung von Artikel 4 Absatz 1 Buchstabe c, Artikel 5 Absatz 1 Buchstabe k sowie Artikel 8 Absatz 2 des Gesundheitsgesetzes vom 3. Dezember 2015[^1], des Bevölkerungsschutzgesetzes vom 22. Oktober 2004[^2] sowie des Zivilschutzgesetzes vom 22. Oktober 2004[^3],
 
-gestützt auf Artikel 44 sowie 72 Ziffer 2 der Kantonsverfassung vom 19. Mai 1968[^4],
+gestützt auf Artikel 44 sowie Artikel 72 Ziffer 2 der Kantonsverfassung vom 19. Mai 1968[^4], \*
 
 beschliesst:
 
@@ -128,6 +130,16 @@ beschliesst:
 
 <sup>1</sup> Der Regierungsrat bestimmt, wann diese Verordnung in Kraft tritt.[^10]
 
+**Informationen zum Erlass**
+
+Ursprüngliche Fundstelle: OGS 2006, 8
+
+Ursprüngliches Inkrafttreten: 1. Januar 2006
+
+geändert durch:
+
+- Gesundheitsgesetz vom 3. Dezember 2015 (OGS 2015, 64), in Kraft seit 1. Februar 2016 (OGS 2016, 1); Botschaft und Antrag des Regierungsrats vom 16. Juni 2015, Sitzungen des Kantonsrats vom 22. Oktober und 3. Dezember 2015 (22.15.03)
+
 OGS 2006, 8
 
 # Änderungstabelle - Nach Beschluss
@@ -135,12 +147,14 @@ OGS 2006, 8
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 27.01.2006 | 01.01.2006 | Erlass | Erstfassung | OGS 2006, 8 |
+| 03.12.2015 | 01.02.2016 | Ingress | geändert | OGS 2015, 64 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 27.01.2006 | 01.01.2006 | Erstfassung | OGS 2006, 8 |
+| Ingress | 03.12.2015 | 01.02.2016 | geändert | OGS 2015, 64 |
 
 [^1]: GDB 810.1
 [^2]: GDB 540.1
