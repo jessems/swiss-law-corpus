@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/770"
 title: "Ordonnance du 26 octobre 2011 sur l'importation de produits agricoles (Ordonnance sur les importations agricoles, OIAgr)"
 short: "OIAgr"
 lang: "fr"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20160101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20160101-fr-pdf-a.pdf"
+version: "2016-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20160201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20160201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’importation de produits agricoles
 916.01
 
 (Ordonnance sur les importations agricoles, OIAgr)
-du 26 octobre 2011 (Etat le 1er janvier 2016)
+du 26 octobre 2011 (Etat le 1er février 2016)
 
 Le Conseil fédéral suisse,
 vu les art. 20, al. 1 à 3, 21, al. 2 et 4, 24, al. 1, 177 et 185, al. 3, de la loi
@@ -7914,42 +7914,42 @@ douane par tarifaire
 
 4.70
 3.70
-7.00 *
-0.70 *
-6.00 *
-6.00 *
-0.60 *
-6.00 *
-6.00 *
-0.60 *
-7.00 *
+7.00
+0.70
+6.00
+6.00
+0.60
+6.00
+6.00
+0.60
+7.00
 0.00
 0.00
 0.70
 0.70
 3.70
 0.00
-1.10 *
-1.10 *
-1.10 *
-3.00 *
-42.00
-0.00 *
-10.00 *
-15.00 *
-15.00 *
-0.20
-15.00 *
+1.10
+1.10
+1.10
 3.00
-0.35 *
+42.00
+0.00
+10.00
+15.00
+15.00
+0.20
+15.00
+3.00
+0.35
 57.00
-15.00 *
-13.00 *
-16.00 *
-16.00 *
-17.00 *
-18.00 *
-14.70 *
+15.00
+13.00
+16.00
+16.00
+17.00
+18.00
+14.70
 
 0508.0091
 0708.9010
@@ -7997,16 +7997,16 @@ douane par tarifaire
 [1]
 
 4.70
-6.00 *
-0.70 *
-7.00 *
-6.00 *
-0.60 *
-6.00 *
-6.00 *
-0.60 *
-6.00 *
-7.00 *
+6.00
+0.70
+7.00
+6.00
+0.60
+6.00
+6.00
+0.60
+6.00
+7.00
 0.00
 0.00
 0.00
@@ -8016,24 +8016,24 @@ douane par tarifaire
 40.00
 55.00
 51.50
-15.00 *
-0.00 *
+15.00
+0.00
 43.00
-1.00 *
+1.00
 0.00
 0.00
-15.00 *
+15.00
 0.00
 0.10
-15.00 *
-15.00 *
-11.00 *
-23.55 *
-14.00 *
-16.00 *
-11.70 *
-16.00 *
-20.00 *
+15.00
+15.00
+11.00
+23.55
+14.00
+16.00
+11.70
+16.00
+20.00
 
 0511.9110
 0709.9991
@@ -8081,43 +8081,43 @@ douane par tarifaire
 [1]
 
 0.00
-10.00 *
-7.00 *
-6.00 *
-0.60 *
-6.00 *
-6.00 *
-0.60 *
-6.00 *
-7.00 *
-0.70 *
+10.00
+7.00
+6.00
+0.60
+6.00
+6.00
+0.60
+6.00
+7.00
+0.70
 0.00
 0.00
 0.00
 0.00
 0.00
-15.00 *
-15.00 *
-15.00 *
-6.50 *
-13.00 *
-15.00 *
-2.50 *
-15.00 *
-15.00 *
-15.00 *
+15.00
+15.00
+15.00
+6.50
+13.00
+15.00
+2.50
+15.00
+15.00
+15.00
 3.00
 0.00
-15.00 *
-11.00 *
-15.00 *
-0.35 *
-12.00 *
+15.00
+11.00
+15.00
+0.35
+12.00
 1.70
-15.00 *
-20.00 *
-17.00 *
-16.00 *
+15.00
+20.00
+17.00
+16.00
 
 0511.9911
 0712.9070
@@ -8165,46 +8165,46 @@ douane par
 [1]
 
 3.70
-10.00 *
-7.00 *
-0.60 *
-6.00 *
-6.00 *
-0.60 *
-6.00 *
-6.00 *
-0.70 *
-7.00 *
+10.00
+7.00
+0.60
+6.00
+6.00
+0.60
+6.00
+6.00
+0.70
+7.00
 0.00
 0.00
 0.00
 0.00
 3.70
-11.00 *
-11.00 *
-11.00 *
+11.00
+11.00
+11.00
 0.40
-1.95 *
-0.00 *
-15.00 *
+1.95
+0.00
+15.00
 0.00
 0.00
 7.00
 0.10
-15.00 *
-11.00 *
-0.35 *
-1.50 *
-16.00 *
-18.00 *
-16.00 *
-25.00 *
+15.00
+11.00
+0.35
+1.50
+16.00
+18.00
+16.00
+25.00
 0.00
-18.00 *
-21.00 *
+18.00
+21.00
 
-Nouvelle teneur selon le ch. I de l’O de l’OFAG du 21 déc. 2015, en vigueur depuis le
-1er janv. 2016 (RO 2015 5931).
+Nouvelle teneur selon le ch. I de l’O de l’OFAG du 18 janv. 2016, en vigueur depuis le
+1er fév. 2016 (RO 2016 355).
 
 59
 
@@ -8278,11 +8278,11 @@ douane par tarifaire
 (CHF)
 [1]
 
-24.30 *
+24.30
 7.00
-24.30 *
+24.30
 2.70
-9.70 *
+9.70
 2.70
 0.00
 3.70
@@ -8394,9 +8394,9 @@ douane par tarifaire
 (CHF)
 [1]
 
-22.00 *
-26.95 *
-21.00 *
+22.00
+26.95
+21.00
 0.00
 0.00
 3.70
@@ -8510,9 +8510,9 @@ douane par tarifaire
 (CHF)
 [1]
 
-20.00 *
-15.00 *
-21.00 *
+20.00
+15.00
+21.00
 8.70
 9.70
 4.70
@@ -8626,7 +8626,7 @@ douane par
 (CHF)
 [1]
 
-14.70 *
+14.70
 0.70
 2.70
 10.70
@@ -8780,7 +8780,7 @@ douane par tarifaire
 0.00
 0.00
 7.00
-161.15 *
+161.15
 11.70
 0.00
 
@@ -8827,7 +8827,7 @@ douane par tarifaire
 0.00
 2.70
 3.00
-7.05 *
+7.15 *
 17.70
 
 1513.2991
@@ -8872,8 +8872,8 @@ douane par
 0.00
 4.00
 0.00
-7.05 *
-7.05 *
+7.15 *
+7.15 *
 0.00
 
 [1] Les droits de douane peuvent s’écarter du tarif général. Les droits de douane modifiés
@@ -8966,7 +8966,8 @@ Contingent tarifaire
 62
 
 Mise à jour selon le ch. I de l’O du 23 mai 2012 (RO 2012 3437), le ch. I de l’O du
-20 mai 2015 (RO 2015 1759) et le ch. I de l’O de l’OFAG du 7 déc. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 5199).
+20 mai 2015 (RO 2015 1759), le ch. I des O de l’OFAG du 7 déc. 2015 (RO 2015 5199)
+et du 15 janv. 2016, en vigueur depuis le 1er fév. 2016 (RO 2016 353).
 Applicable à partir du 1er juil. 2012.
 
 O sur les importations agricoles
@@ -9290,30 +9291,35 @@ Applicable du 1er fév. au 15 juin 2016.
 
 916.01
 
-Production agricole
-
 Numéro du contingent tarifaire
 [1]
+
+14.1.3
+14.2
+
+Production agricole
 
 Désignation de la marchandise
 [1]
 
-14.2
-
+Augmentation temporaire du contingent tarifaire pour
+les pommes de terre de semence [4]
 Produits à base de pommes de terre
 
 Contingent tarifaire
 (en tonnes)
 [1]
 
+3 500
 4 000
 
 [1] Les indications qui dérogent au tarif général sont imprimées en caractères gras.
-L’importation à partir de zones franches conformément au règlement du
-22 déc. 1933 concernant les importations en Suisse des produits des zones franches
+L’importation à partir de zones franches conformément au règlement du 22 déc. 1933
+concernant les importations en Suisse des produits des zones franches
 (RS 0.631.256.934.953) n’est pas imputée au contingent tarifaire à attribuer.
 [2] valable du 1er janvier 2016 au 30 juin 2016
 [3] valable du 1er février 2016 au 15 juin 2016
+[4] valable à partir du 1er février 2016
 
 8. Marché des légumes frais
 Numéro du
@@ -9365,24 +9371,16 @@ Pommes, poires et coings, frais
 Abricots, cerises, prunes et prunelles (y compris quetsches),
 frais
 
-19
-
-Autres fruits, frais
+66
 
 Contingent tarifaire
 (en tonnes)
 [1]
 
-[1] Les indications qui dérogent au tarif général sont imprimées en caractères gras.
-
-66
-
 15 800
 [2]
 16 340
 [2]
-13 360
-[2] [3]
 
 O sur les importations agricoles
 
@@ -9390,12 +9388,20 @@ Numéro du contingent tarifaire
 
 Désignation de la marchandise
 
+19
+
+Autres fruits, frais
+
 916.01
 
 Contingent tarifaire
 (en tonnes)
 [1]
 
+13 360
+[2] [3]
+
+[1] Les indications qui dérogent au tarif général sont imprimées en caractères gras.
 L’importation à partir de zones franches conformément au règlement du
 22 décembre 1933 concernant les importations en Suisse des produits des zones
 franches (RS 0.631.256.934.953) n’est pas imputée au contingent tarifaire à attribuer.
@@ -9424,7 +9430,8 @@ Produits à base de fruits à pépins
 31
 
 Produits à base de fruits à pépins
-(en équivalents de fruits à pépins) contingent tarifaire autonome
+(en équivalents de fruits à pépins)
+contingent tarifaire autonome
 
 3100
 
