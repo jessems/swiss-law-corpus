@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "370.100"
 title: "Gesetz über die Verwaltungsrechtspflege"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/51066/de"
+version: "2016-02-01"
+source: "https://www.lexfind.ch/tolv/51073/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9657"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 370.100
 
 Gesetz über die Verwaltungsrechtspflege (VRG)
-Vom 31. August 2006 (Stand 1. Januar 2016)
+Vom 31. August 2006 (Stand 1. Februar 2016)
 
 Der Grosse Rat des Kantons Graubünden1),
 gestützt auf Art. 31 der Kantonsverfassung2),
@@ -227,8 +227,7 @@ Augenscheine;
 f)
 Sachverständigengutachten.
 2
-Reichen diese Beweismittel zur Abklärung des Sachverhalts nicht aus, können
-Behörden von Amtes wegen oder auf Antrag hin Zeugen einvernehmen. Diese Vorschrift gilt nicht für Gemeindebehörden.
+Reichen diese Beweismittel zur Abklärung des Sachverhalts nicht aus, können Behörden von Amtes wegen oder auf Antrag hin Zeugen einvernehmen. Diese Vorschrift gilt nicht für Gemeindebehörden.
 3
 Die Vorschriften der Zivilprozessordnung über den Zeugenbeweis und das Verweigerungsrecht finden sinngemäss Anwendung.
 Art. 13
@@ -618,8 +617,7 @@ Vorfragen und Teilurteil
 1
 Das Verwaltungsgericht ist auch zu der für die Beurteilung der Hauptsache uner lässlichen Beantwortung von Vorfragen zuständig.
 2
-Es kann das Verfahren aussetzen, bis die Vorfrage durch die ordentlicherweise
-zuständige Instanz entschieden ist.
+Es kann das Verfahren aussetzen, bis die Vorfrage durch die ordentlicherweise zuständige Instanz entschieden ist.
 3
 Ist ein Teil des Streitgegenstandes zur Entscheidung reif, kann das Gericht ein Teilurteil erlassen.
 Art. 48
@@ -669,8 +667,7 @@ Entscheide anderer Behörden, soweit dies gesetzlich vorgesehen ist.
 2
 Es beurteilt als kantonales Versicherungsgericht Beschwerden gegen:
 a)
-Einspracheentscheide und Verfügungen in Sozialversicherungssachen, die
-gemäss Bundesrecht der Beschwerde unterliegen;
+Einspracheentscheide und Verfügungen in Sozialversicherungssachen, die gemäss Bundesrecht der Beschwerde unterliegen;
 b)
 Einspracheentscheide und Verfügungen im Bereich Krankenversicherung und
 Prämienverbilligung, die gemäss kantonalem Recht der Beschwerde unterliegen;
@@ -909,8 +906,7 @@ b)
 durch ein Verbrechen oder Vergehen auf den Entscheid eingewirkt worden
 war;
 c)
-eine von der Behörde beurteilte zivil- oder strafrechtliche Vorfrage vom
-zuständigen Zivil- oder Strafgericht anders entschieden worden ist;
+eine von der Behörde beurteilte zivil- oder strafrechtliche Vorfrage vom zuständigen Zivil- oder Strafgericht anders entschieden worden ist;
 d)
 die Behörde aktenkundige erhebliche Tatsachen aus Versehen nicht gewürdigt
 hat;
@@ -936,8 +932,7 @@ von Verwaltungsbehörden sowie Körperschaften und Anstalten des kantonalen öff
 2
 
 Die Beschwerde ist nur zulässig, wenn die behauptete Rechtsverletzung nicht
-durch Rechtsmittel oder Klage beim Verwaltungsgericht oder bei der Regierung
-gerügt werden kann.
+durch Rechtsmittel oder Klage beim Verwaltungsgericht oder bei der Regierung gerügt werden kann.
 Art. 69
 Legitimation
 1
@@ -1044,9 +1039,8 @@ Rückerstattung verjährt in zehn Jahren nach Rechtskraft des Entscheides. *
 Über die Verpflichtung zur Rückerstattung entscheidet das von der Regierung bezeichnete Amt. Dessen Entscheid kann mit Beschwerde beim Verwaltungsgericht
 angefochten werden. *
 3
-Die Steuerverwaltung macht dem für die Geltendmachung der Erstattungsansprüche zuständigen Amt die notwendigen Daten mittels Abrufverfahren zugänglich.
-In den Gemeinden ist die für die Rückerstattung zuständige Stelle berechtigt, die
-notwendigen Daten über das Steueramt einzusehen. *
+Die Steuerverwaltung macht dem für die Geltendmachung der Erstattungsansprüche zuständigen Amt die notwendigen Daten mittels Abrufverfahren zugänglich. In
+den Gemeinden ist die für die Rückerstattung zuständige Stelle berechtigt, die notwendigen Daten über das Steueramt einzusehen. *
 
 6.2. PARTEIENTSCHÄDIGUNG
 Art. 78
@@ -1173,33 +1167,48 @@ dieses Gesetzes.
 4
 Die Verjährung der vor Inkrafttreten der Teilrevision des Anwaltsgesetzes vom
 21. Oktober 2008 gewährten unentgeltlichen Prozessführungen beginnt mit dem Inkrafttreten dieses Gesetzes zu laufen. *
+Art. 85b *
+Zivilrechtliche Beschwerde oder Berufung an das Kantonsgericht
+1
+Erstinstanzliche Endentscheide des Verwaltungsgerichts, die gemäss Artikel 72 Absatz 2 Litera b BGG4) in unmittelbarem Zusammenhang mit Zivilrecht stehen, können mit zivilrechtlicher Beschwerde oder Berufung an das Kantonsgericht weitergezogen werden.
+2
+Diese Bestimmung gilt auch für Fälle, die bei ihrem Inkrafttreten am Verwaltungsgericht hängig sind.
 Art. 86
 Referendum und In-Kraft-Treten
 1
-Dieses Gesetz untersteht dem fakultativen Referendum 4).
-2
-Die Regierung bestimmt den Zeitpunkt des In-Kraft-Tretens 5).
-3
-Artikel 75 Absatz 4 tritt nur in Kraft, wenn die Teilrevision der Kantonsverfassung
-vom 31. August 2006 angenommen worden ist. Wird sie abgelehnt, erhält die Bestimmung folgenden Wortlaut: Für Verfahren vor Verwaltungsgericht regelt die Regierung die Höhe der Gebühren für Ausfertigungen und Mitteilungen sowie den
-Ersatz der Barauslagen durch Verordnung6).
+Dieses Gesetz untersteht dem fakultativen Referendum 5).
 
 1)
 2)
 3)
 4)
 5)
-6)
 
 24
 
 BR 110.100
 Der vollständige Wortlaut findet sich in AGS 2006, KA 2006_3306 ff.
 Der vollständige Wortlaut findet sich in AGS 2006, KA 2006_3306 ff.
+SR 173.110
 Die Referendumsfrist ist am 13. Dezember 2006 unbenutzt abgelaufen.
+
+370.100
+2
+
+Die Regierung bestimmt den Zeitpunkt des In-Kraft-Tretens 6).
+3
+Artikel 75 Absatz 4 tritt nur in Kraft, wenn die Teilrevision der Kantonsverfassung
+vom 31. August 2006 angenommen worden ist. Wird sie abgelehnt, erhält die Bestimmung folgenden Wortlaut: Für Verfahren vor Verwaltungsgericht regelt die Regierung die Höhe der Gebühren für Ausfertigungen und Mitteilungen sowie den
+Ersatz der Barauslagen durch Verordnung2).
+
+6)
+2)
+
 Mit RB vom 12. Dezember 2006 auf den 1. Januar 2007 in Kraft gesetzt.
 Die Teilrevision der Kantonsverfassung vom 31. August 2006 ist am 26. November 2006
 vom Volke angenommen worden.
+
+25
 
 370.100
 
@@ -1233,6 +1242,9 @@ Beschluss
 13.01.2015
 13.01.2015
 13.01.2015
+02.02.2016
+
+26
 
 Inkrafttreten
 01.01.2007
@@ -1263,6 +1275,7 @@ Inkrafttreten
 01.01.2016
 01.01.2016
 01.01.2016
+01.02.2016
 
 Element
 Erlass
@@ -1293,6 +1306,7 @@ Art. 43 Abs. 3
 Art. 2
 Art. 2 Abs. 1
 Art. 59 Abs. 1, b)
+Art. 85b
 
 Änderung
 Erstfassung
@@ -1323,6 +1337,7 @@ geändert
 Titel geändert
 geändert
 geändert
+eingefügt
 
 AGS Fundstelle
 2010, 2551
@@ -1340,8 +1355,7 @@ AGS Fundstelle
 2015-005
 2015-005
 2015-005
-
-25
+2016-001
 
 370.100
 
@@ -1375,8 +1389,7 @@ Art. 77 Abs. 2
 Art. 77 Abs. 3
 Art. 78 Abs. 1
 Art. 85 Abs. 4
-
-26
+Art. 85b
 
 Beschluss
 31.08.2006
@@ -1407,6 +1420,7 @@ Beschluss
 21.10.2008
 21.10.2008
 21.10.2008
+02.02.2016
 
 Inkrafttreten
 01.01.2007
@@ -1437,6 +1451,7 @@ Inkrafttreten
 01.04.2009
 01.04.2009
 01.04.2009
+01.02.2016
 
 Änderung
 Erstfassung
@@ -1467,6 +1482,7 @@ geändert
 eingefügt
 geändert
 eingefügt
+eingefügt
 
 AGS Fundstelle
 2015-005
@@ -1484,4 +1500,6 @@ AGS Fundstelle
 2010, 2551
 2010, 2551
 2015-005
--
+2016-001
+
+27

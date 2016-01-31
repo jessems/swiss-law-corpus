@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "370.100"
 title: "Gesetz über die Verwaltungsrechtspflege"
 lang: "rm"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/51066/rm"
+version: "2016-02-01"
+source: "https://www.lexfind.ch/tolv/51073/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9657"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 370.100
 
 Lescha davart la giurisdicziun administrativa (LGA)
-dals 31-08-2006 (versiun dals 01-01-2016)
+dals 31-08-2006 (versiun dals 01-02-2016)
 
 Il cussegl grond dal chantun Grischun1),
 sa basond sin l'art. 31 da la constituziun chantunala2),
@@ -1328,26 +1328,30 @@ lescha.
 La surannaziun dals process gratuits ch'èn vegnids concedids avant che la revisiun
 parziala da la lescha davart las advocatas ed ils advocats 4) dals 21 d'october 2008 è
 entrada en vigur, cumenza cur che questa lescha entra en vigur. *
+Art. 85b *
+Recurs u appellaziun da dretg civil tar la dretgira chantunala
+1
+Cunter decisiuns finalas d'emprima instanza da la dretgira administrativa che
+stattan en in connex direct cun il dretg civil tenor l'artitgel 72 alinea 2 litera b da la
+lescha davart il tribunal federal 5), po vegnir fatg recurs u appellaziun da dretg civil
+tar la dretgira chantunala.
+2
+Questa disposiziun vala er per cas ch'èn pendents davant la dretgira administrativa,
+cur ch'ella entra en vigur.
 Art. 86
 Referendum ed entrada en vigur
 1
-Questa lescha è suttamessa al referendum facultativ 5).
+Questa lescha è suttamessa al referendum facultativ 6).
 2
-La regenza fixescha il termin da l'entrada en vigur 6).
-3
-L'artitgel 75 alinea 4 entra en vigur mo, sche la revisiun parziala da la constituziun
-chantunala dals 31 d'avust 2006 è vegnida acceptada. Sch'ella vegn refusada,
-survegn la disposiziun la suandanta formulaziun: Per proceduras davant la dretgira
-administrativa regla la regenza tras in'ordinaziun l'autezza da las taxas per emetter e
-per communitgar la decisiun sco er l'indemnisaziun da las expensas en daner blut. 7)
+La regenza fixescha il termin da l'entrada en vigur 7).
 
 1)
 2)
 3)
 4)
 5)
-
 6)
+
 7)
 
 24
@@ -1356,11 +1360,26 @@ CUL 1982, 1021 e CUL 2006, FUC 2006 689; DG 370.500
 Il text cumplet po vegnir consultà en la CUL 2006, FUC 2006 3306 ss.
 Il text cumplet po vegnir consultà en la CUL 2006, FUC 2006 3306 ss.
 DG 310.100
+CS 173.110
 Il termin da referendum è scadì ils 13 da december 2006. Entaifer quest termin n'èn vegnids
 inoltrads nagins referendums.
 messa en vigur cun CR dals 12 da december 2006 per il 1. da schaner 2007
+
+370.100
+3
+
+L'artitgel 75 alinea 4 entra en vigur mo, sche la revisiun parziala da la constituziun
+chantunala dals 31 d'avust 2006 è vegnida acceptada. Sch'ella vegn refusada,
+survegn la disposiziun la suandanta formulaziun: Per proceduras davant la dretgira
+administrativa regla la regenza tras in'ordinaziun l'autezza da las taxas per emetter e
+per communitgar la decisiun sco er l'indemnisaziun da las expensas en daner blut. 8)
+
+8)
+
 La revisiun parziala da la constituziun chantunala dals 31 d'avust 2006 è vegnida acceptada
 dal pievel ils 26 da november 2006.
+
+25
 
 370.100
 
@@ -1394,6 +1413,9 @@ Conclus
 13-01-2015
 13-01-2015
 13-01-2015
+02-02-2016
+
+26
 
 Entrada en vigur
 01-01-2007
@@ -1424,6 +1446,7 @@ Entrada en vigur
 01-01-2016
 01-01-2016
 01-01-2016
+01-02-2016
 
 Element
 relasch
@@ -1454,6 +1477,7 @@ Art. 43 al. 3
 Art. 2
 Art. 2 al. 1
 Art. 59 al. 1, b)
+Art. 85b
 
 Modificaziun
 emprima versiun
@@ -1484,6 +1508,7 @@ midada
 midada dal titel
 midada
 midada
+integraziun
 
 Publicaziun en la CUL
 2010, 2551
@@ -1501,8 +1526,7 @@ Publicaziun en la CUL
 2015-005
 2015-005
 2015-005
-
-25
+2016-001
 
 370.100
 
@@ -1536,8 +1560,7 @@ Art. 77 al. 2
 Art. 77 al. 3
 Art. 78 al. 1
 Art. 85 al. 4
-
-26
+Art. 85b
 
 Conclus
 31-08-2006
@@ -1568,6 +1591,7 @@ Conclus
 21-10-2008
 21-10-2008
 21-10-2008
+02-02-2016
 
 Entrada en vigur
 01-01-2007
@@ -1598,6 +1622,7 @@ Entrada en vigur
 01-04-2009
 01-04-2009
 01-04-2009
+01-02-2016
 
 Modificaziun
 emprima versiun
@@ -1628,6 +1653,7 @@ midada
 integraziun
 midada
 integraziun
+integraziun
 
 Publicaziun en la CUL
 2015-005
@@ -1645,4 +1671,6 @@ Publicaziun en la CUL
 2010, 2551
 2010, 2551
 2015-005
--
+2016-001
+
+27
