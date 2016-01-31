@@ -4,8 +4,8 @@ sr: "632.111.723.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/58"
 title: "Verordnung des EFD vom 9. Januar 2012 über die Ausfuhrbeitragsansätze für landwirtschaftliche Grundstoffe"
 lang: "de"
-version: "2015-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/58/20151201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-58-20151201-de-pdf-a.pdf"
+version: "2016-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/58/20160201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-58-20160201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ für landwirtschaftliche Grundstoffe
 
 632.111.723.1
 
-vom 9. Januar 2012 (Stand am 1. Dezember 2015)
+vom 9. Januar 2012 (Stand am 1. Februar 2016)
 
 Das Eidgenössische Finanzdepartement (EFD),
 gestützt auf die Artikel 6 Absätze 2–4 und 7 Absatz 1 der
@@ -56,7 +56,7 @@ AS 2012 451
 SR 632.111.723
 2
 Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
-Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013
+Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2013
 angepasst.
 3
 [AS 2005 1045, 2009 3465, 2011 4457 4791]
@@ -131,8 +131,11 @@ Preisunterschied
 Schweiz – EU
 Fr./100 kg
 
-Kürzungs- Preisunterschied
-faktor in % nach Kürzung
+Kürzungsfaktor
+in %
+
+Preisunterschied
+nach Kürzung
 
 Maximaler PreisMassgebender Preisunterunterschied gemäss schied Schweiz – EU
 6
@@ -143,27 +146,27 @@ MMP
 VMP
 BUT
 
-219.85
-357.00
-723.15
+229.10
+364.20
+728.60
 
-20
-20
-20
+25
+25
+25
+
+171.85
+273.15
+546.45
 
 79.30
 255.55
 665.70
 
-175.90
-285.60
-578.50
-
  
 
 79.30
 255.55
-578.50
+546.45
 
 2.2 Ausfuhren in andere Länder
 Kurzbezeichnung
@@ -187,13 +190,13 @@ Fr./100 kg
 Kürzungs- Preisunterschied
 faktor in % nach Kürzung
 
-220.95
-369.60
-741.10
+224.30
+377.15
+742.70
 
-20
-20
-20
+25
+25
+25
 
 Massgebender Preisunterschied Schweiz –
 andere Länder
@@ -202,16 +205,16 @@ andere Länder
 
 Fr./100 kg cWelt
 
-176.75
-295.70
-592.90
+168.25
+282.85
+557.05
 
-176.75
-295.70
-592.90
+168.25
+282.85
+557.05
 
-Fassung gemäss Ziff. I der V des EFD vom 2. Juni 2014 (AS 2014 1395). Bereinigt gemäss Ziff. I der V des EFD vom 14. Dez. 2015, in Kraft seit 1. Dez. 2015
-(AS 2016 37).
+Fassung gemäss Ziff. I der V des EFD vom 2. Juni 2014 (AS 2014 1395). Bereinigt gemäss Ziff. I der V des EFD vom 25. Febr. 2016, in Kraft seit 1. Febr. 2016
+(AS 2016 719).
 SR 632.10 Anhang
 Prot. Nr. 2 über bestimmte landwirtschaftliche Verarbeitungserzeugnisse
 vom 22. Juli 1972 (SR 0.632.401.2).
@@ -282,11 +285,11 @@ b VMP  a MMP  b MMP  a VMP
 
 =
 
-646.70
+621.00
 
 =
 
-510.20
+485.60
 
 4. Für Grundstoffe, deren Verhältnis von Milchfett zu Milchprotein 1,04 oder
 grösser ist, gelten folgende Ansätze:
@@ -317,11 +320,11 @@ b BUT  a VMP  b VMP  a BUT
 
 =
 
-701.90
+662.30
 
 =
 
-292.20
+333.40
 
 3
 
@@ -354,14 +357,14 @@ b BUT  a VMP  b VMP  a BUT
 
 =
 
-717.70
+674.10
 
 =
 
-436.40
+430.40
 
 5. Abweichend von den Ziffern 3 und 4 gelten für die nachstehend genannten
-Milchgrundstoffe folgende Ansatzkürzungen, sofern das verarbeitete Landwirtschaftsprodukt einen Wassergehalt von mehr als 60 Gewichtsprozente aufweist:
+Milchgrundstoffe folgende Ansatz-Kürzungen, sofern das verarbeitete Landwirtschaftsprodukt einen Wassergehalt von mehr als 60 Gewichtsprozent aufweist:
 Zolltarifnummer7
 
 ex 0401.2010/2090
@@ -378,17 +381,17 @@ Grundstoffbezeichnung
 Frischmilch
 Frischrahm
 
-Die Ansätze gemäss den Ziffern 3 und 4 werden wie folgt gekürzt:
+Die Ansätze gemäss den Ziffern 3 und 4 werden wie folgt reduziert:
 Für Ausfuhren
 in EU-Mitgliedstaaten
 
 Für Ausfuhren
 in andere Länder
 
-36 %
+35 %
 15 %
 
-41 %
+40 %
 15 %
 
 Ausfuhrbeitragsansätze für landwirtschaftliche Grundstoffe. V des EFD
@@ -428,33 +431,33 @@ in EU-Mitgliedstaaten
 Für Ausfuhren
 in andere Länder
 
-47.05a
-47.05a
-47.05a
-47.05a
-47.05a
-47.05a
-47.05a
-47.05a
-24.50c
+41.00a
+41.00a
+41.00a
+41.00a
+41.00a
+41.00a
+41.00a
+41.00a
+21.60c
 
-44.80b
-44.80b
-44.80b
-44.80b
-44.80b
-44.80b
-44.80b
-44.80b
-24.50c
+38.90b
+38.90b
+38.90b
+38.90b
+38.90b
+38.90b
+38.90b
+38.90b
+21.60c
 
 Der Ausfuhrbeitragsansatz berechnet sich aufgrund der Preisdifferenz
 Schweiz – EU für Weichweizenmehl gemäss Prot. Nr. 2 vom
-22. Juli 1972 über bestimmte landwirtschaftliche Verarbeitungserzeugnisse (SR 0.632.401.2). Er ist um 15 % gekürzt.
+22. Juli 1972 über bestimmte landwirtschaftliche Verarbeitungserzeugnisse (SR 0.632.401.2). Er ist um 25 % gekürzt.
 Der Ausfuhrbeitragsansatz berechnet sich aufgrund der Preisdifferenz
-Schweiz – Weltmarkt für Weichweizenmehl. Er ist um 15 % gekürzt.
+Schweiz – Weltmarkt für Weichweizenmehl. Er ist um 25 % gekürzt.
 Der Ausfuhrbeitragsansatz entspricht dem Zollansatz für Weizenkeime zur Teilentfettung für die menschliche Ernährung. Er ist um
-15 % gekürzt.
+25 % gekürzt.
 
 SR 632.10 Anhang
 
