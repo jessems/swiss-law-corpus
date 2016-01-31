@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "411.211"
 title: "Verordnung über die Anstellung und Löhne der Lehrpersonen"
 lang: "de"
-version: "2015-08-01"
-source: "https://www.lexfind.ch/tolv/4604/de"
+version: "2016-02-01"
+source: "https://www.lexfind.ch/tolv/4607/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1283"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung
 über die Anstellung und Löhne der Lehrpersonen (VALL)
-Vom 13. Oktober 2004 (Stand 1. August 2015)
+Vom 13. Oktober 2004 (Stand 1. Februar 2016)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die §§ 3 Abs. 3, 4 Abs. 1, 6, 17 Abs. 2, 24 Abs. 2, 26 Abs. 3, 28 Abs. 2,
@@ -37,14 +37,10 @@ Sie ist auch auf Schulleiterinnen und Schulleiter, externe Fachpersonen sowie As
 …*
 1
 
-§ 2*
-
 1)
 2)
 3)
 4)
-
-…
 
 SAR 411.200
 SAR 411.210
@@ -55,6 +51,63 @@ SAR 411.200
 AGS 2004 S. 242
 
 1
+
+411.211
+§ 1a * Datenschutz
+Der Kanton führt eine elektronische Datenbank
+a)
+zur Administration der Anstellung und der Löhne der Personen im Geltungsbereich dieser Verordnung;
+b)
+zur Erfassung von Abwesenheiten und Stellvertretungen;
+c)
+zur Bewirtschaftung und zum Controlling der personellen Ressourcen der
+Schulen.
+2
+Das Departement Bildung, Kultur und Sport macht den Schulleitungen und Schulsekretariaten der öffentlichen Schulen die dafür erforderlichen Personendaten und
+Ressourcendaten in einem Abrufverfahren zugänglich.
+3
+Das Abrufverfahren ermöglicht den berechtigten Stellen und Personen Zugang zu
+folgenden Personendaten:
+1.
+Personalnummer;
+2.
+Name und Vorname;
+3.
+Geschlecht;
+4.
+Geburtsdatum;
+5.
+Telefonnummern und Mailadresse;
+6.
+Steuerrechtlicher Wohnsitz;
+7.
+Sozialversicherungsnummer;
+8.
+Nationalität;
+9.
+Ausländerstatus;
+10. Konfession;
+11. Zivilstand und Datum der Änderung;
+12. Vorname, Name, Geburtsdatum, Nationalität und Berufstätigkeit des Ehepartners beziehungsweise des eingetragenen Partners;
+13. Vornamen, Namen, Geschlecht und Nationalität der Kinder;
+14. Funktion, Schulstufe und Schultyp;
+15. Beschäftigungsgrad und Unterrichtspensum;
+16. Lohn, Lohnzuschläge und Lohnabzüge;
+17. Postkonto oder Bankverbindung;
+18. Rentenbezüge Pensionskasse und/oder Invalidenversicherung;
+19. Abwesenheiten, Abwesenheitsgrund (Krankheit, Unfall oder Urlaub) und
+Stellvertretung;
+20. Belege zur Abwesenheit (Dauer und Grad einer allfälligen Arbeitsunfähigkeit);
+21. Anstellungsbehörde und Arbeitsort;
+22. Lehrdiplome;
+23. übrige berufliche Tätigkeit, die vom Kanton Aargau besoldet wurde.
+1
+
+§ 2*
+
+2
+
+…
 
 411.211
 § 3
@@ -112,9 +165,9 @@ der kantonalen Schulen an.
 Die Schulleitungen stellen die Lehrpersonen der kantonalen Schulen an.
 § 7*
 
-2
-
 …
+
+3
 
 411.211
 § 8
@@ -162,7 +215,7 @@ Befristung des Vertrags
 1
 Das Anstellungsverhältnis ist in der Regel unbefristet.
 
-3
+4
 
 411.211
 2
@@ -215,7 +268,7 @@ Die Auflösung im gegenseitigen Einvernehmen ist schriftlich zu vereinbaren.
 Die Anstellungsbehörde hat die Kündigung und die fristlose Auflösung gegenüber
 der betroffenen Lehrperson schriftlich begründet zu eröffnen und mit einer Rechtsmittelbelehrung zu versehen.
 
-4
+5
 
 411.211
 § 16
@@ -269,9 +322,9 @@ muss, prüft der Arbeitgeber beziehungsweise die Arbeitgeberin auf Gesuch hin di
 
 1)
 
-SR 831.20
+6
 
-5
+SR 831.20
 
 411.211
 2
@@ -319,9 +372,9 @@ wenn berechtigte Zweifel an der Arbeitsfähigkeit oder der Arbeitsunfähigkeit d
 Lehrperson bestehen.
 § 26 *
 
-6
-
 …
+
+7
 
 411.211
 § 27
@@ -371,7 +424,7 @@ Lehrpersonen. Abänderungen, Ergänzungen oder spezielle Gewichtungen beim konkr
 3
 Ein reduzierter Beschäftigungsgrad verändert den Berufsauftrag grundsätzlich
 nicht. *
-7
+8
 
 411.211
 § 31 *
@@ -417,7 +470,7 @@ Bestandteil der jeweiligen Anstellungsverträge. *
 Die Lehrpersonen für schulische Heilpädagogik unterstützen in Regel- und Kleinklassen diejenigen Kinder und Jugendlichen, die infolge von Lernschwierigkeiten
 oder einer Behinderung eine heilpädagogische Unterstützung benötigen.
 
-8
+9
 
 411.211
 2
@@ -461,10 +514,10 @@ Lehrperson im Berufsfeld "Unterricht und Klasse" sowie deren Einsatz in den übr
 1)
 2)
 
+10
+
 SAR 161.115
 SAR 165.111
-
-9
 
 411.211
 
@@ -517,7 +570,7 @@ Jahresarbeitszeit.
 1
 Der zusätzlichen Aufgabe der Klassenlehrperson an der Volksschule und am Kindergarten im Berufsfeld "Schülerinnen und Schüler" ist mit einer entsprechenden
 zeitlichen Entlastung von 60 Stunden pro Schuljahr in einem oder verteilt auf mehrere der übrigen Berufsfelder Rechnung zu tragen.
-10
+11
 
 411.211
 § 38c * Zeitplanung
@@ -555,7 +608,7 @@ Feiertage sind den Sonntagen gleichgestellt. Als Feiertage gelten der Bundesfeie
 Die Anstellungsbehörde kann Lehrpersonen an den übrigen lokalen Feiertagen, an
 denen der reguläre Schulunterricht ausfällt, zur Teilnahme an speziellen Schulveranstaltungen verpflichten.
 
-11
+12
 
 411.211
 
@@ -615,7 +668,7 @@ Das Departement Bildung, Kultur und Sport kann bezahlten Urlaub gewähren für
 die berufliche Weiterbildung und Arbeitseinsätze, die im öffentlichen Interesse geboten sind. Die Lehrperson hat sich allfällige durch entsprechende Arbeitseinsätze
 entstandene weitergehende Lohnansprüche auf ihren Lohn anrechnen zu lassen.
 
-12
+13
 
 411.211
 § 43
@@ -668,10 +721,10 @@ dieser Verordnung.
 1)
 2)
 
+14
+
 SR 834.1
 SAR 411.210
-
-13
 
 411.211
 § 46
@@ -719,7 +772,7 @@ sind.
 Der Regierungsrat entscheidet über die ausnahmsweise Ausrichtung einer Arbeitsmarktzulage für bestimmte Funktionen oder für einzelne Lehrpersonen sowie
 über die Höhe und Zeitdauer dieser Arbeitsmarktzulage.
 
-14
+15
 
 411.211
 § 50
@@ -769,13 +822,13 @@ Text im betreffenden Erlass eingefügt.
 
 4)
 
+16
+
 AGS Bd. 7 S. 769; Bd. 11 S. 63; Bd. 12 S. 171; Bd. 13 S. 43, 169
 AGS Bd. 12 S. 257; Bd. 13 S. 571; Bd. 14 S. 43; 1997 S. 142, 241
 AGS 2000 S. 282; 2001 S. 39, 242; 2002 S. 185; 2003 S. 33, 127, 311; 2004 S. 42
 (SAR 165.131)
 AGS Bd. 9 S. 627; aufgehoben (AGS 2006 S. 215)
-
-15
 
 411.211
 3
@@ -824,8 +877,6 @@ Text im betreffenden Erlass eingefügt.
 8)
 9)
 
-16
-
 AGS Bd. 12 S. 587; Bd. 13 S. 53, 281; Bd. 14 S. 125, 657 1995 S. 51; 1997 S. 387; 2003
 S. 247, 325 (SAR 405.111)
 AGS Bd. 9 S. 105; aufgehoben (AGS 2006 S. 268)
@@ -838,6 +889,8 @@ AGS 1995 S. 77; 1996 S. 46; 1999 S. 132; 2000 S. 98; 2001 S. 26; 2002 S. 99, 151
 2003 S. 25, 77; 253; 2004 S. 73, 91 (SAR 423.111)
 AGS Bd. 12 S. 605; aufgehoben (AGS 2006 S. 231)
 AGS Bd. 11 S. 609; aufgehoben (AGS 2006 S. 216)
+
+17
 
 411.211
 12
@@ -879,16 +932,16 @@ Text im betreffenden Erlass eingefügt.
 
 § 62
 Publikation von Änderungen
+1
 Änderungen dieser Verordnung, welche eine Verschlechterung der Stellung der
 Lehrpersonen mit sich bringen, sind vier Monate vor ihrem Inkrafttreten zu publizieren.
-1
 
 1)
 
+18
+
 AGS Bd. 13 S. 600; Bd. 14 S. 696; 1996 S. 385; 1998 S. 47; 2001 S. 109; 2003 S. 78
 (SAR 453.111)
-
-17
 
 411.211
 
@@ -906,7 +959,7 @@ BROGLI
 Staatsschreiber
 DR. GRÜNENFELDER
 
-18
+19
 
 411.211
 
@@ -975,6 +1028,8 @@ Beschluss
 11.05.2011
 11.05.2011
 
+20
+
 Inkrafttreten
 01.01.2006
 01.09.2006
@@ -1231,8 +1286,6 @@ AGS 2011/3-30
 AGS 2011/3-30
 AGS 2011/3-30
 
-19
-
 411.211
 Beschluss
 11.05.2011
@@ -1294,6 +1347,7 @@ Anhang I
 06.05.2015
 06.05.2015
 06.05.2015
+02.12.2015
 
 01.08.2013
 01.08.2013
@@ -1316,6 +1370,7 @@ Anhang I
 01.08.2015
 01.08.2015
 01.08.2015
+01.02.2016
 
 § 1 Abs. 2
 § 23 Abs. 1
@@ -1338,8 +1393,7 @@ Anhang I
 § 33a Abs. 2
 § 33a Abs. 3
 § 33b
-
-20
+§ 1a
 
 Änderung
 eingefügt
@@ -1372,6 +1426,7 @@ geändert
 geändert
 Inhalt geändert
 geändert
+eingefügt
 eingefügt
 eingefügt
 eingefügt
@@ -1409,6 +1464,9 @@ AGS 2015/3-13
 AGS 2015/3-13
 AGS 2015/3-13
 AGS 2015/3-13
+AGS 2015/6-30
+
+21
 
 411.211
 
@@ -1417,6 +1475,7 @@ Element
 § 1 Abs. 2
 § 1 Abs. 2
 § 1 Abs. 3
+§ 1a
 §2
 §7
 § 9 Abs. 3
@@ -1475,12 +1534,14 @@ Element
 § 37 Abs. 2
 § 38
 § 38 Abs. 1
-§ 38 Abs. 1, lit. a)
+
+22
 
 Beschluss
 11.05.2011
 27.06.2012
 16.11.2005
+02.12.2015
 11.05.2011
 11.05.2011
 05.07.2006
@@ -1539,12 +1600,12 @@ Beschluss
 11.05.2011
 11.05.2011
 11.05.2011
-11.05.2011
 
 Inkrafttreten
 01.08.2011
 01.08.2013
 01.01.2006
+01.02.2016
 01.08.2011
 01.08.2011
 01.09.2006
@@ -1603,12 +1664,12 @@ Inkrafttreten
 01.08.2011
 01.08.2011
 01.08.2011
-01.08.2011
 
 Änderung
 geändert
 geändert
 aufgehoben
+eingefügt
 aufgehoben
 aufgehoben
 geändert
@@ -1625,39 +1686,32 @@ aufgehoben
 geändert
 aufgehoben
 Titel geändert
-geändert
-geändert
-geändert
-Titel geändert
-geändert
-eingefügt
-geändert
-eingefügt
-eingefügt
-eingefügt
-geändert
 geändert
 geändert
 geändert
 Titel geändert
 geändert
 eingefügt
-eingefügt
-eingefügt
-eingefügt
+geändert
 eingefügt
 eingefügt
 eingefügt
 geändert
-aufgehoben
-eingefügt
-aufgehoben
+geändert
+geändert
+geändert
 Titel geändert
 geändert
 eingefügt
 eingefügt
 eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
 aufgehoben
+eingefügt
 aufgehoben
 Titel geändert
 geändert
@@ -1665,14 +1719,21 @@ eingefügt
 eingefügt
 eingefügt
 aufgehoben
+aufgehoben
 Titel geändert
 geändert
 eingefügt
+eingefügt
+eingefügt
+aufgehoben
+Titel geändert
+geändert
 
 AGS Fundstelle
 AGS 2011/3-30
 AGS 2012/7-11
 AGS 2005 S. 699
+AGS 2015/6-30
 AGS 2011/3-30
 AGS 2011/3-30
 AGS 2006 S. 50
@@ -1731,12 +1792,10 @@ AGS 2011/3-30
 AGS 2011/3-30
 AGS 2011/3-30
 AGS 2011/3-30
-AGS 2011/3-30
-
-21
 
 411.211
 Element
+§ 38 Abs. 1, lit. a)
 § 38 Abs. 1, lit. b)
 § 38 Abs. 1, lit. c)
 § 38 Abs. 1, lit. d)
@@ -1780,6 +1839,7 @@ Beschluss
 11.05.2011
 11.05.2011
 11.05.2011
+11.05.2011
 16.08.2006
 16.08.2006
 16.08.2006
@@ -1801,6 +1861,7 @@ Beschluss
 11.05.2011
 
 Inkrafttreten
+01.08.2011
 01.08.2011
 01.08.2011
 01.08.2011
@@ -1841,9 +1902,8 @@ Anhang I
 01.08.2013
 01.08.2015
 
-22
-
 Änderung
+eingefügt
 eingefügt
 eingefügt
 eingefügt
@@ -1890,6 +1950,7 @@ AGS 2011/3-30
 AGS 2011/3-30
 AGS 2011/3-30
 AGS 2011/3-30
+AGS 2011/3-30
 AGS 2006 S. 168
 AGS 2006 S. 168
 AGS 2006 S. 168
@@ -1911,6 +1972,8 @@ AGS 2011/3-30
 AGS 2011/3-30
 AGS 2012/7-11
 AGS 2014/6-22
+
+23
 
 411.211
 
