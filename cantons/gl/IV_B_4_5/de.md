@@ -3,19 +3,19 @@ jurisdiction: "GL"
 number: "IV B/4/5"
 title: "Reglement für die Maturitätsprüfungen an der Kantonsschule Glarus"
 lang: "de"
-version: "2009-08-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/IV%20B/4/5/versions/809/show_as_json"
+version: "2016-02-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/IV%20B/4/5/versions/1856/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6776"
 format: "lexwork"
 ---
 
 IV B/4/5
 
-Reglement für die Maturitätsprüfungen an der Kantonsschule Glarus
+Reglement für die Maturitätsprüfungen an der Kantonsschule Glarus \*
 
-(Maturitätsreglement)
+(Maturitätsprüfungsreglement)
 
-Vom 24.01.1996 (Stand 01.08.2009)
+Vom 24.01.1996 (Stand 01.02.2016)
 
 Der Kantonsschulrat,
 
@@ -43,21 +43,19 @@ erlässt folgendes Reglement:
 
 <sup>1</sup> Als Maturitätsfächer gelten die Grundlagenfächer, das Schwerpunkt- und das Ergänzungsfach sowie die Maturaarbeit.
 
-<sup>2</sup> Maturitätsfächer sind:
+<sup>2</sup> Grundlagenfächer sind: \*
 
-- 1. Deutsch (Grundlagenfach)
-- 2. Französisch (Grundlagenfach)
-- 3. Englisch oder Griechisch (Grundlagenfach)
-- 4. Mathematik (Grundlagenfach)
-- 5. Biologie (Grundlagenfach)
-- 6. Chemie (Grundlagenfach)
-- 7. Physik (Grundlagenfach)
-- 8. Geschichte (Grundlagenfach)
-- 9. Geographie (Grundlagenfach)
-- 10. Bildnerisches Gestalten + Musik (Grundlagenfach)
-- 11. Schwerpunktfach
-- 12. Ergänzungsfach
-- 13. Maturaarbeit
+- 1. \* Deutsch,
+- 2. \* Französisch,
+- 3. \* Englisch oder Latein,
+- 4. \* Mathematik,
+- 5. \* Biologie,
+- 6. \* Chemie,
+- 7. \* Physik,
+- 8. \* Geschichte,
+- 9. \* Geographie,
+- 10. \* Bildnerisches Gestalten und Musik,
+- 11.–13. \* …
 
 <sup>3</sup> Die angebotenen Schwerpunkt- und Ergänzungsfächer sind im Erlass Lehrplan/Stundentafel aufgeführt.
 
@@ -81,7 +79,7 @@ erlässt folgendes Reglement:
 - b. Französisch,
 - c. Mathematik,
 - d. Schwerpunktfach,
-- e. Englisch/Griechisch oder Ergänzungsfach nach Wahl der Kandidierenden.
+- e. \* Englisch/Latein oder Ergänzungsfach nach Wahl der Kandidierenden.
 
 ###### Art. 7 Prüfungsart
 
@@ -93,21 +91,27 @@ erlässt folgendes Reglement:
 
 <sup>1</sup> Es soll mehr Gewicht auf das Verständnis der Zusammenhänge als auf den Umfang der erworbenen Kenntnisse gelegt werden. Die sprachliche Formulierung ist angemessen zu berücksichtigen.
 
-<sup>2</sup> Die Prüfungen beschränken sich im allgemeinen auf den Stoff der beiden letzten Unterrichtsjahre.
+<sup>2</sup> Die Prüfungen beschränken sich im Allgemeinen auf den Stoff der beiden letzten Unterrichtsjahre. \*
 
 <sup>3</sup> Im Schwerpunktfach wird der gesamte Stoff geprüft.
 
 ###### Art. 9 Abnahme der Maturitätsprüfungen
 
-<sup>1</sup> Die Maturitätsprüfungen werden durch Fachlehrkräfte der betreffenden Klassen unter Beizug von Expertinnen und Experten abgenommen. Als Experten und Expertinnen wirken in erster Linie die Mitglieder der Maturitätsprüfungskommission.
+<sup>1</sup> Die Maturitätsprüfungen werden durch Fachlehrkräfte der betreffenden Klassen unter Beizug von Expertinnen und Experten abgenommen. \*
+
+<sup>2</sup> Als Expertinnen und Experten wirken in erster Linie die Mitglieder der Maturitätsprüfungskommission. \*
+
+<sup>3</sup> Die Schulleitung kann weitere Expertinnen und Experten bestimmen. \*
 
 ###### Art. 10 Schriftliche Prüfungen
 
-<sup>1</sup> Die Aufgaben werden von den Fachlehrkräften in Zusammenarbeit mit den Experten und Expertinnen ausgearbeitet.
+<sup>1</sup> Die Fachlehrkräfte erarbeiten die Prüfungsaufgaben gemeinsam und unterbreiten sie der zuständigen Expertin oder dem zuständigen Experten zur Genehmigung. \*
 
-<sup>2</sup> Eine schriftliche Prüfung dauert höchstens vier Stunden. Am gleichen Tag darf nur eine schriftliche Prüfung durchgeführt werden.
+<sup>2</sup> Eine schriftliche Prüfung dauert höchstens vier Stunden. \*
 
 <sup>3</sup> Hilfsmittel und notwendige Erklärungen, die vor Beginn der Arbeiten abzugeben sind, werden von den Fachlehrkräften in Absprache mit den Expertinnen und Experten festgelegt.
+
+<sup>4</sup> Die Fachlehrkräfte korrigieren und bewerten die Prüfungsarbeiten. Sie sind verantwortlich für eine einheitliche Korrektur und Bewertung innerhalb der Fachschaft. \*
 
 ###### Art. 11 Mündliche Prüfungen
 
@@ -121,27 +125,29 @@ erlässt folgendes Reglement:
 
 <sup>2</sup> Im Schwerpunktfach Bildnerisches Gestalten dauert die mündlich/praktische Prüfung drei bis vier Stunden. Sie schliesst eine bildnerisch/gestalterische Arbeit ein.
 
-###### Art. 13 Noten
+###### Art. 13 Erfahrungsnote \*
 
-<sup>1</sup> Die Maturitätsnoten werden in ganzen und halben Zahlen ausgedrückt.
+<sup>1</sup> In allen Maturitätsfächern wird eine Erfahrungsnote gesetzt. Sie entspricht der Zeugnisnote im letzten Jahr, in dem das Fach besucht wurde. \*
 
-<sup>2</sup> 6 ist die beste, 1 die geringste Note. 6, 5-6, 5, 4-5 und 4 sind die Noten für genügende Leistungen; 3-4, 3, 2-3, 2, 1-2 und 1 sind die Noten für ungenügende Leistungen.
+<sup>2</sup> Die Erfahrungsnote im Maturitätsfach «Bildnerisches Gestalten und Musik» ist das Mittel aus den Erfahrungsnoten der beiden Grundlagenfächer «Bildnerisches Gestalten» und «Musik». \*
 
-###### Art. 14 \* Ermittlung der Erfahrungsnote
+<sup>3</sup> Ist die Ermittlung einer Erfahrungsnote nach diesem Verfahren nicht möglich, entscheidet die Schulleitung. \*
 
-<sup>1</sup> In allen Maturitätsfächern wird eine Erfahrungsnote gesetzt. Sie entspricht den Leistungen im letzten Jahr, in dem das Fach besucht wurde.
+###### Art. 14 \* Prüfungsnote \*
 
-<sup>2</sup> Die Erfahrungsnote im Maturitätsfach «Bildnerisches Gestalten und Musik» ist das Mittel aus den Erfahrungsnoten der beiden Grundlagenfächer «Bildnerisches Gestalten» und «Musik».
+<sup>1</sup> Für die schriftlichen und mündlichen Prüfungen werden ganze und halbe Noten erteilt. \*
 
-<sup>3</sup> Ist die Ermittlung einer Erfahrungsnote nach diesem Verfahren nicht möglich, entscheidet die Schulleitung.
+<sup>2</sup> Als Prüfungsnote wird das ungerundete Mittel aus den beiden Noten bezeichnet; in Fächern mit nur einer Prüfung gilt die erteilte Note als Prüfungsnote. \*
 
-###### Art. 15 Ermittlung der Maturitätsnoten
+<sup>3</sup> … \*
 
-<sup>1</sup> Pro Maturitätsfach wird eine Note erteilt.
+###### Art. 15 Maturitätsnote \*
 
-<sup>2</sup> Das Mittel aus Erfahrungs- und Prüfungsnote wird nach der nächsten ganzen oder halben Zahl gerundet. Liegt es genau in der Mitte zwischen einer ganzen und einer halben Zahl, so wird aufgerundet. Die so ermittelte Note ist die Maturitätsnote im entsprechenden Fach.
+<sup>1</sup> Das Mittel aus Erfahrungs- und Prüfungsnote wird nach der nächsten ganzen oder halben Zahl gerundet. Liegt es genau in der Mitte zwischen einer ganzen und einer halben Zahl, so wird aufgerundet. Die so ermittelte Note ist die Maturitätsnote im entsprechenden Fach. \*
 
-<sup>3</sup> In den Fächern, in welchen keine Prüfung stattfindet, wird die Rundung auf die Maturitätsnote in gleicher Weise direkt von der Erfahrungsnote aus vorgenommen.
+<sup>2</sup> In den Fächern, in welchen keine Prüfung stattfindet, wird die Rundung auf die Maturitätsnote in gleicher Weise direkt von der Erfahrungsnote aus vorgenommen. \*
+
+<sup>3</sup> … \*
 
 ###### Art. 16 \* Bestehensnorm
 
@@ -149,7 +155,11 @@ erlässt folgendes Reglement:
 
 ###### Art. 17 Entscheid
 
-<sup>1</sup> Der Entscheid über die Erteilung des Maturitätszeugnisses wird auf Antrag der Konferenz der Expertinnen und Experten sowie der Prüfenden durch die Maturitätsprüfungskommission gefällt.
+<sup>1</sup> Die Maturitätsprüfungskommission entscheidet über die Erteilung des Maturitätszeugnisses. \*
+
+<sup>2</sup> Die Maturitätsprüfungskommission kann nach Berücksichtigung besonderer Umstände höchstens eine Prüfungsnote um nicht mehr als einen halben Notenpunkt verbessern. \*
+
+<sup>3</sup> Der Konferenz der Expertinnen und Experten sowie der Prüfenden steht ein Antragsrecht zu. \*
 
 ###### Art. 18 Wiederholung der Prüfung
 
@@ -163,7 +173,7 @@ erlässt folgendes Reglement:
 
 <sup>2</sup> Kandidierende, die aus solchen Gründen abgewiesen werden, können erst zur nächsten ordentlichen Maturitätsprüfung wieder zugelassen werden. In schweren Fällen kann auf Antrag der Maturitätsprüfungskommission der Kantonsschulrat eine Wiederholung der Prüfung verweigern.
 
-<sup>3</sup> Jede Unredlichkeit beim Erstellen der Maturaarbeit wird mit einem Disziplinarverfahren geahndet. In schwerwiegenden Fällen wird die Maturaarbeit auf Antrag der betreuenden Lehrperson vom Klassenkonvent als ungültig erklärt. Dies zieht eine direkte Nichtpromotion nach sich. \*
+<sup>3</sup> Jede Unredlichkeit beim Erstellen der Maturaarbeit hat die Einleitung eines Disziplinarverfahrens zur Folge. In schwerwiegenden Fällen wird die Maturaarbeit auf Antrag der betreuenden Lehrperson oder der Schulleitung vom Klassenkonvent als ungültig erklärt. Dies zieht eine direkte Nichtpromotion nach sich. \*
 
 ###### Art. 20 Maturitätszeugnis / Schweizerische Maturität
 
@@ -176,9 +186,9 @@ erlässt folgendes Reglement:
 - e. die Angaben der Zeit, während der die Inhaberin oder der Inhaber die Schule regelmässig besucht hat;
 - f. die Maturitätsnoten der einzelnen Fächer;
 - g. das Thema und die Bewertung der Maturaarbeit;
-- h. \* die Unterschrift des kantonalen Bildungsdirektors oder der Bildungsdirektorin und des Rektors oder der Rektorin der Schule.
+- h. \* die Unterschrift der Vorsteherin oder des Vorstehers des Departements Bildung und Kultur und des Rektors oder der Rektorin der Schule.
 
-<sup>2</sup> Die Note des kantonal vorgeschriebenen weiteren Wahlfachs wird ausdrücklich als solche bezeichnet, graphisch deutlich abgetrennt und im Maturitätszeugnis aufgeführt. Dasselbe kann für andere belegte Fächer gelten.
+<sup>2</sup> Die Note des kantonal vorgeschriebenen Integrationsfachs wird ausdrücklich als solche bezeichnet und graphisch deutlich abgetrennt im Maturitätszeugnis aufgeführt. Dasselbe kann für andere belegte Fächer gelten. \*
 
 ###### Art. 21 \* Ausführungsvorschriften
 
@@ -192,14 +202,7 @@ erlässt folgendes Reglement:
 
 <sup>1</sup> Dieses Reglement tritt am 1. August 1996 in Kraft und ersetzt alle bisher gültigen Vorschriften, insbesondere das Reglement vom 21. September 1987 für die eidgenössischen und kantonalen Maturitätsprüfungen (A, B, C und Lehramtsschule) an der Kantonsschule Glarus.
 
-###### Art. 24 Übergangsbestimmungen
-
-<sup>1</sup> Die neuen Reglementsbestimmungen gelten für Klassen, die nach dem 1. August 1996 gemäss der neuen Maturitätsanerkennungsverordnung vom 15. Februar 1995 beziehungsweise nach diesem Reglement geführt werden. Für alle andern Klassen gilt das bisherige Recht.
-
-<sup>2</sup> Für Lernende, die gegenwärtig die zweiten Klassen der Kantonsschule besuchen, gilt 1996: Der Promotionsstand wird übernommen:
-
-- a. Wer jetzt provisorisch ist, muss sich bis zum Sommer gemäss (alter) Promotionsordnung entweder aus dem Provisorium herausarbeiten oder aber repetieren.
-- b. Wer im Sommer 1996 provisorisch wird, kommt provisorisch in die dritte Klasse. Das Provisorium dauert ein Semester. (Für die Promotion gilt dann selbstverständlich die nach neuem MAR.)
+###### Art. 24 \* …
 
 SBE VI/5 367
 
@@ -220,24 +223,108 @@ SBE VI/5 367
 | 18.02.2009 | 01.08.2009 | Art. 20 Abs. 1, b. | geändert | SBE XI/5 297 |
 | 18.02.2009 | 01.08.2009 | Art. 20 Abs. 1, h. | geändert | SBE XI/5 297 |
 | 18.02.2009 | 01.08.2009 | Art. 21 | totalrevidiert | SBE XI/5 297 |
+| 29.01.2016 | 01.02.2016 | Erlasstitel | geändert | SBE 2016 02 |
+| 29.01.2016 | 01.02.2016 | Art. 4 Abs. 2 | geändert | SBE 2016 02 |
+| 29.01.2016 | 01.02.2016 | Art. 4 Abs. 2, 1. | geändert | SBE 2016 02 |
+| 29.01.2016 | 01.02.2016 | Art. 4 Abs. 2, 2. | geändert | SBE 2016 02 |
+| 29.01.2016 | 01.02.2016 | Art. 4 Abs. 2, 3. | geändert | SBE 2016 02 |
+| 29.01.2016 | 01.02.2016 | Art. 4 Abs. 2, 4. | geändert | SBE 2016 02 |
+| 29.01.2016 | 01.02.2016 | Art. 4 Abs. 2, 5. | geändert | SBE 2016 02 |
+| 29.01.2016 | 01.02.2016 | Art. 4 Abs. 2, 6. | geändert | SBE 2016 02 |
+| 29.01.2016 | 01.02.2016 | Art. 4 Abs. 2, 7. | geändert | SBE 2016 02 |
+| 29.01.2016 | 01.02.2016 | Art. 4 Abs. 2, 8. | geändert | SBE 2016 02 |
+| 29.01.2016 | 01.02.2016 | Art. 4 Abs. 2, 9. | geändert | SBE 2016 02 |
+| 29.01.2016 | 01.02.2016 | Art. 4 Abs. 2, 10. | geändert | SBE 2016 02 |
+| 29.01.2016 | 01.02.2016 | Art. 4 Abs. 2, 11. | aufgehoben | SBE 2016 02 |
+| 29.01.2016 | 01.02.2016 | Art. 4 Abs. 2, 12. | aufgehoben | SBE 2016 02 |
+| 29.01.2016 | 01.02.2016 | Art. 4 Abs. 2, 13. | aufgehoben | SBE 2016 02 |
+| 29.01.2016 | 01.02.2016 | Art. 6 Abs. 1, e. | geändert | SBE 2016 02 |
+| 29.01.2016 | 01.02.2016 | Art. 8 Abs. 2 | geändert | SBE 2016 02 |
+| 29.01.2016 | 01.02.2016 | Art. 9 Abs. 1 | geändert | SBE 2016 02 |
+| 29.01.2016 | 01.02.2016 | Art. 9 Abs. 2 | eingefügt | SBE 2016 02 |
+| 29.01.2016 | 01.02.2016 | Art. 9 Abs. 3 | eingefügt | SBE 2016 02 |
+| 29.01.2016 | 01.02.2016 | Art. 10 Abs. 1 | geändert | SBE 2016 02 |
+| 29.01.2016 | 01.02.2016 | Art. 10 Abs. 2 | geändert | SBE 2016 02 |
+| 29.01.2016 | 01.02.2016 | Art. 10 Abs. 4 | eingefügt | SBE 2016 02 |
+| 29.01.2016 | 01.02.2016 | Art. 13 | Sachüberschrift geänd. | SBE 2016 02 |
+| 29.01.2016 | 01.02.2016 | Art. 13 Abs. 1 | geändert | SBE 2016 02 |
+| 29.01.2016 | 01.02.2016 | Art. 13 Abs. 2 | geändert | SBE 2016 02 |
+| 29.01.2016 | 01.02.2016 | Art. 13 Abs. 3 | eingefügt | SBE 2016 02 |
+| 29.01.2016 | 01.02.2016 | Art. 14 | Sachüberschrift geänd. | SBE 2016 02 |
+| 29.01.2016 | 01.02.2016 | Art. 14 Abs. 1 | geändert | SBE 2016 02 |
+| 29.01.2016 | 01.02.2016 | Art. 14 Abs. 2 | geändert | SBE 2016 02 |
+| 29.01.2016 | 01.02.2016 | Art. 14 Abs. 3 | aufgehoben | SBE 2016 02 |
+| 29.01.2016 | 01.02.2016 | Art. 15 | Sachüberschrift geänd. | SBE 2016 02 |
+| 29.01.2016 | 01.02.2016 | Art. 15 Abs. 1 | geändert | SBE 2016 02 |
+| 29.01.2016 | 01.02.2016 | Art. 15 Abs. 2 | geändert | SBE 2016 02 |
+| 29.01.2016 | 01.02.2016 | Art. 15 Abs. 3 | aufgehoben | SBE 2016 02 |
+| 29.01.2016 | 01.02.2016 | Art. 17 Abs. 1 | geändert | SBE 2016 02 |
+| 29.01.2016 | 01.02.2016 | Art. 17 Abs. 2 | eingefügt | SBE 2016 02 |
+| 29.01.2016 | 01.02.2016 | Art. 17 Abs. 3 | eingefügt | SBE 2016 02 |
+| 29.01.2016 | 01.02.2016 | Art. 19 Abs. 3 | geändert | SBE 2016 02 |
+| 29.01.2016 | 01.02.2016 | Art. 20 Abs. 1, h. | geändert | SBE 2016 02 |
+| 29.01.2016 | 01.02.2016 | Art. 20 Abs. 2 | geändert | SBE 2016 02 |
+| 29.01.2016 | 01.02.2016 | Art. 24 | aufgehoben | SBE 2016 02 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | Erlass | 24.01.1996 | 01.08.1996 | Erstfassung | SBE VI/5 367 |
+| Erlasstitel | 29.01.2016 | 01.02.2016 | geändert | SBE 2016 02 |
 | Art. 2 | 18.02.2009 | 01.08.2009 | totalrevidiert | SBE XI/5 297 |
 | Art. 3 Abs. 1 | 18.02.2009 | 01.08.2009 | geändert | SBE XI/5 297 |
 | Art. 3 Abs. 3 | 18.02.2009 | 01.08.2009 | geändert | SBE XI/5 297 |
 | Art. 4 | 18.02.2009 | 01.08.2009 | totalrevidiert | SBE XI/5 297 |
+| Art. 4 Abs. 2 | 29.01.2016 | 01.02.2016 | geändert | SBE 2016 02 |
+| Art. 4 Abs. 2, 1. | 29.01.2016 | 01.02.2016 | geändert | SBE 2016 02 |
+| Art. 4 Abs. 2, 2. | 29.01.2016 | 01.02.2016 | geändert | SBE 2016 02 |
+| Art. 4 Abs. 2, 3. | 29.01.2016 | 01.02.2016 | geändert | SBE 2016 02 |
+| Art. 4 Abs. 2, 4. | 29.01.2016 | 01.02.2016 | geändert | SBE 2016 02 |
+| Art. 4 Abs. 2, 5. | 29.01.2016 | 01.02.2016 | geändert | SBE 2016 02 |
+| Art. 4 Abs. 2, 6. | 29.01.2016 | 01.02.2016 | geändert | SBE 2016 02 |
+| Art. 4 Abs. 2, 7. | 29.01.2016 | 01.02.2016 | geändert | SBE 2016 02 |
+| Art. 4 Abs. 2, 8. | 29.01.2016 | 01.02.2016 | geändert | SBE 2016 02 |
+| Art. 4 Abs. 2, 9. | 29.01.2016 | 01.02.2016 | geändert | SBE 2016 02 |
+| Art. 4 Abs. 2, 10. | 29.01.2016 | 01.02.2016 | geändert | SBE 2016 02 |
+| Art. 4 Abs. 2, 11. | 29.01.2016 | 01.02.2016 | aufgehoben | SBE 2016 02 |
+| Art. 4 Abs. 2, 12. | 29.01.2016 | 01.02.2016 | aufgehoben | SBE 2016 02 |
+| Art. 4 Abs. 2, 13. | 29.01.2016 | 01.02.2016 | aufgehoben | SBE 2016 02 |
 | Art. 5 | 18.02.2009 | 01.08.2009 | totalrevidiert | SBE XI/5 297 |
+| Art. 6 Abs. 1, e. | 29.01.2016 | 01.02.2016 | geändert | SBE 2016 02 |
+| Art. 8 Abs. 2 | 29.01.2016 | 01.02.2016 | geändert | SBE 2016 02 |
+| Art. 9 Abs. 1 | 29.01.2016 | 01.02.2016 | geändert | SBE 2016 02 |
+| Art. 9 Abs. 2 | 29.01.2016 | 01.02.2016 | eingefügt | SBE 2016 02 |
+| Art. 9 Abs. 3 | 29.01.2016 | 01.02.2016 | eingefügt | SBE 2016 02 |
+| Art. 10 Abs. 1 | 29.01.2016 | 01.02.2016 | geändert | SBE 2016 02 |
+| Art. 10 Abs. 2 | 29.01.2016 | 01.02.2016 | geändert | SBE 2016 02 |
+| Art. 10 Abs. 4 | 29.01.2016 | 01.02.2016 | eingefügt | SBE 2016 02 |
+| Art. 13 | 29.01.2016 | 01.02.2016 | Sachüberschrift geänd. | SBE 2016 02 |
+| Art. 13 Abs. 1 | 29.01.2016 | 01.02.2016 | geändert | SBE 2016 02 |
+| Art. 13 Abs. 2 | 29.01.2016 | 01.02.2016 | geändert | SBE 2016 02 |
+| Art. 13 Abs. 3 | 29.01.2016 | 01.02.2016 | eingefügt | SBE 2016 02 |
 | Art. 14 | 18.02.2009 | 01.08.2009 | totalrevidiert | SBE XI/5 297 |
+| Art. 14 | 29.01.2016 | 01.02.2016 | Sachüberschrift geänd. | SBE 2016 02 |
+| Art. 14 Abs. 1 | 29.01.2016 | 01.02.2016 | geändert | SBE 2016 02 |
+| Art. 14 Abs. 2 | 29.01.2016 | 01.02.2016 | geändert | SBE 2016 02 |
+| Art. 14 Abs. 3 | 29.01.2016 | 01.02.2016 | aufgehoben | SBE 2016 02 |
+| Art. 15 | 29.01.2016 | 01.02.2016 | Sachüberschrift geänd. | SBE 2016 02 |
+| Art. 15 Abs. 1 | 29.01.2016 | 01.02.2016 | geändert | SBE 2016 02 |
+| Art. 15 Abs. 2 | 29.01.2016 | 01.02.2016 | geändert | SBE 2016 02 |
+| Art. 15 Abs. 3 | 29.01.2016 | 01.02.2016 | aufgehoben | SBE 2016 02 |
 | Art. 16 | 18.02.2009 | 01.08.2009 | totalrevidiert | SBE XI/5 297 |
+| Art. 17 Abs. 1 | 29.01.2016 | 01.02.2016 | geändert | SBE 2016 02 |
+| Art. 17 Abs. 2 | 29.01.2016 | 01.02.2016 | eingefügt | SBE 2016 02 |
+| Art. 17 Abs. 3 | 29.01.2016 | 01.02.2016 | eingefügt | SBE 2016 02 |
 | Art. 19 Abs. 1 | 18.02.2009 | 01.08.2009 | geändert | SBE XI/5 297 |
 | Art. 19 Abs. 3 | 18.02.2009 | 01.08.2009 | geändert | SBE XI/5 297 |
+| Art. 19 Abs. 3 | 29.01.2016 | 01.02.2016 | geändert | SBE 2016 02 |
 | Art. 20 Abs. 1, b. | 18.02.2009 | 01.08.2009 | geändert | SBE XI/5 297 |
 | Art. 20 Abs. 1, h. | 18.02.2009 | 01.08.2009 | geändert | SBE XI/5 297 |
+| Art. 20 Abs. 1, h. | 29.01.2016 | 01.02.2016 | geändert | SBE 2016 02 |
+| Art. 20 Abs. 2 | 29.01.2016 | 01.02.2016 | geändert | SBE 2016 02 |
 | Art. 21 | 18.02.2009 | 01.08.2009 | totalrevidiert | SBE XI/5 297 |
+| Art. 24 | 29.01.2016 | 01.02.2016 | aufgehoben | SBE 2016 02 |
 
 [^1]: GS IV B/4/5/1
 [^2]: GS IV B/4/2
