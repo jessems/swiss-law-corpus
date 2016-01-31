@@ -5,318 +5,173 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/345"
 title: "Verordnung vom 27. April 2005 über den Koordinierten Sanitätsdienst (VKSD)"
 short: "VKSD"
 lang: "de"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/345/20110101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-345-20110101-de-pdf-a.pdf"
-format: "pdf"
+version: "2016-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/345/20160201/de/xml/fedlex-data-admin-ch-eli-cc-2005-345-20160201-de-xml-1.xml"
+format: "akn"
 ---
 
-Verordnung
-über den Koordinierten Sanitätsdienst
-
 501.31
+
+Verordnung <br>über den Koordinierten Sanitätsdienst
 
 (VKSD)
-vom 27. April 2005 (Stand am 1. Januar 2011)
+
+vom 27. April 2005 (Stand am 1. Februar 2016)
 
 Der Schweizerische Bundesrat,
-gestützt auf Artikel 150 Absatz 1 des Militärgesetzes vom 3. Februar 19951
-und Artikel 75 Absatz 1 des Bevölkerungs- und Zivilschutzgesetzes
-vom 4. Oktober 20022,3
+
+gestützt auf Artikel 150 Absatz 1 des Militärgesetzes vom 3. Februar 1995[^1] <br>und Artikel 75 Absatz 1 des Bevölkerungs- und Zivilschutzgesetzes <br>vom 4. Oktober 2002[^2],[^3]
+
 verordnet:
 
-1. Abschnitt: Aufgaben des Koordinierten Sanitätsdienstes
-Art. 1
+# 1. Abschnitt: Aufgaben des Koordinierten Sanitätsdienstes
 
-Koordinierter Sanitätsdienst
+###### Art. 1 Koordinierter Sanitätsdienst
 
-1 Aufgabe des Koordinierten Sanitätsdienstes (KSD) ist die stufengerechte Koordi-
+<sup>1</sup> Aufgabe des Koordinierten Sanitätsdienstes (KSD) ist die stufengerechte Koordination des Einsatzes und der Nutzung der personellen, materiellen und einrichtungsmässigen Mittel der zivilen und militärischen Stellen, die mit der Planung, Vorbereitung und Durchführung von sanitätsdienstlichen Massnahmen beauftragt sind (KSD-Partner).
 
-nation des Einsatzes und der Nutzung der personellen, materiellen und einrichtungsmässigen Mittel der zivilen und militärischen Stellen, die mit der Planung,
-Vorbereitung und Durchführung von sanitätsdienstlichen Massnahmen beauftragt
-sind (KSD-Partner).
-2 Die Zuständigkeiten der einzelnen KSD-Partner bleiben vorbehalten.
-3 Ziel der Koordination ist die Gewährleistung einer bestmöglichen sanitätsdienst-
+<sup>2</sup> Die Zuständigkeiten der einzelnen KSD-Partner bleiben vorbehalten.
 
-lichen Versorgung aller Patienten in allen Lagen.
-Art. 2
+<sup>3</sup> Ziel der Koordination ist die Gewährleistung einer bestmöglichen sanitätsdienstlichen Versorgung aller Patienten in allen Lagen.
 
-Planung des Mitteleinsatzes
+###### Art. 2 Planung des Mitteleinsatzes
 
-Die KSD-Partner planen und bereiten den Einsatz der verfügbaren Mittel für alle
-Lagen vor.
+Die KSD-Partner planen und bereiten den Einsatz der verfügbaren Mittel für alle Lagen vor.
 
-2. Abschnitt: Organisation des Koordinierten Sanitätsdienstes
-Art. 3
+# 2. Abschnitt: Organisation des Koordinierten Sanitätsdienstes
 
-Beauftragter des Bundesrates für den KSD
+###### Art. 3 Beauftragter des Bundesrates für den KSD
 
-1 Die Leitung des KSD obliegt dem Beauftragten des Bundesrates für den KSD
+<sup>1</sup> Die Leitung des KSD obliegt dem Beauftragten des Bundesrates für den KSD (Beauftragter KSD).
 
-(Beauftragter KSD).
+<sup>2</sup> Der Bundesrat wählt den Beauftragten KSD. Der Beauftragte KSD ist in dieser Funktion direkt dem Bundesrat unterstellt.
 
-AS 2005 2119
-1
-SR 510.10
-2
-SR 520.1
-3
-Fassung gemäss Ziff. I 3 der V vom 3. Dez. 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 5971).
+<sup>3</sup> Der Beauftragte KSD ist organisatorisch dem Eidgenössischen Departement für Verteidigung, Bevölkerungsschutz und Sport angegliedert.
 
-1
-
-501.31
-
-Allgemeine Bestimmungen
-
-2 Der Bundesrat wählt den Beauftragten KSD. Der Beauftragte KSD ist in dieser
-
-Funktion direkt dem Bundesrat unterstellt.
-3 Der Beauftragte KSD ist organisatorisch dem Eidgenössischen Departement für
-
-Verteidigung, Bevölkerungsschutz und Sport angegliedert.
-Art. 4
-
-Aufgaben des Beauftragten KSD
+###### Art. 4 Aufgaben des Beauftragten KSD
 
 Der Beauftragte KSD hat folgende Aufgaben:
-a.
 
-Er erstellt eine konsolidierte Risikoanalyse, informiert die zuständigen Behörden und empfiehlt geeignete Massnahmen zur Prävention, Bewältigung
-und Begrenzung der Risiken.
+- a. Er erstellt eine konsolidierte Risikoanalyse, informiert die zuständigen Behörden und empfiehlt geeignete Massnahmen zur Prävention, Bewältigung und Begrenzung der Risiken.
+- b. Er leitet die Leitungskonferenz KSD und das sanitätsdienstliche Koordinationsgremium (SANKO).
+- c. Er erarbeitet das Konzept über den Koordinierten Sanitätsdienst sowie weitere Konzepte für spezielle sanitätsdienstliche Fachbereiche und passt sie bei Bedarf an.
+- d. Er kann eine aktualisierte Gesamtübersicht über verfügbare Ressourcen im Gesundheitswesen Schweiz erstellen und stellt sie den KSD-Partnern für die Vorbereitung und den Einsatz zur Verfügung.
+- e.[^4] Er fördert und koordiniert die Aus-, Weiter- und Fortbildung der Kader und Spezialisten der KSD-Partner in den sanitätsdienstlichen Bereichen sowie im Bereich der Tierseuchenbekämpfung.
+- f. Er schlägt den Behörden des Bundes und der Kantone rechtliche und organisatorische Massnahmen in bestimmten sanitätsdienstlichen Bereichen vor.
+- g. Er informiert den Bundesrat periodisch über den Stand der Vorbereitung des Koordinierten Sanitätsdienstes.
+- h. Er sorgt für einen ökonomischen Einsatz der Ressourcen des KSD.
+- i.[^5] Er koordiniert die Massnahmen von militärischen Stellen zur Prävention und Bekämpfung der Ausbreitung von Tierseuchen mit den Massnahmen der zivilen Stellen.
 
-b.
+###### Art. 5 Kontakt mit Bund und Kantonen
 
-Er leitet die Leitungskonferenz KSD und das sanitätsdienstliche Koordinationsgremium (SANKO).
+Der Beauftragte KSD ist ermächtigt, mit den zivilen und militärischen Stellen des Bundes und der Kantone direkt zu verkehren.
 
-c.
+###### Art. 6[^6] Bearbeitung von Daten
 
-Er erarbeitet das Konzept über den Koordinierten Sanitätsdienst sowie weitere Konzepte für spezielle sanitätsdienstliche Fachbereiche und passt sie bei
-Bedarf an.
+Der Beauftragte KSD bearbeitet Personendaten für den KSD nach Artikel 35 der Verordnung vom 16. Dezember 2009[^7] über die militärischen Informationssysteme.
 
-d.
-
-Er kann eine aktualisierte Gesamtübersicht über verfügbare Ressourcen im
-Gesundheitswesen Schweiz erstellen und stellt sie den KSD-Partnern für die
-Vorbereitung und den Einsatz zur Verfügung.
-
-e.
-
-Er fördert und koordiniert die Aus-, Weiter- und Fortbildung der Kader und
-Spezialisten der KSD-Partner.
-
-f.
-
-Er schlägt den Behörden des Bundes und der Kantone rechtliche und organisatorische Massnahmen in bestimmten sanitätsdienstlichen Bereichen vor.
-
-g.
-
-Er informiert den Bundesrat periodisch über den Stand der Vorbereitung des
-Koordinierten Sanitätsdienstes.
-
-h.
-
-Er sorgt für einen ökonomischen Einsatz der Ressourcen des KSD.
-
-Art. 5
-
-Kontakt mit Bund und Kantonen
-
-Der Beauftragte KSD ist ermächtigt, mit den zivilen und militärischen Stellen des
-Bundes und der Kantone direkt zu verkehren.
-Art. 64
-
-Bearbeitung von Daten
-
-Der Beauftragte KSD bearbeitet Personendaten für den KSD nach Artikel 35 der
-Verordnung vom 16. Dezember 20095 über die militärischen Informationssysteme.
-Art. 7
-
-Beteiligte Institutionen
+###### Art. 7 Beteiligte Institutionen
 
 Der Beauftragte KSD wird auf Stufe Bund durch folgende Institutionen unterstützt:
 
-4
-5
+- a. Leitungskonferenz KSD;
+- b. SANKO;
+- c. Fachgruppen.
 
-2
+###### Art. 8 Leitungskonferenz KSD
 
-Fassung gemäss Ziff. I 3 der V vom 3. Dez. 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 5971).
-SR 510.911
+<sup>1</sup> Die Leitungskonferenz KSD berät den Beauftragten KSD in allen sanitätsdienstlichen Koordinationsbelangen und unterstützt ihn bei der Umsetzung der Koordination.
 
-Koordinierter Sanitätsdienst
+<sup>2</sup> Der Beauftragte KSD ernennt die Mitglieder der Leitungskonferenz KSD auf Vorschlag aller KSD-Partner. Die Mitglieder werden aus den Reihen aller wichtigen KSD-Partner ausgewählt.
 
-a.
+###### Art. 9 SANKO
 
-Leitungskonferenz KSD;
+<sup>1</sup> Das SANKO unterstützt den Beauftragten KSD in allen sanitätsdienstlichen Fragen und Belangen und berät ihn bei Aufgaben von strategischer Bedeutung.
 
-b.
+<sup>2</sup>
 
-SANKO;
+Mitglieder des SANKO sind von Amtes wegen:
 
-c.
+- a. der Zentralsekretär der Schweizerischen Konferenz der kantonalen Gesundheitsdirektorinnen und -direktoren;
+- b. je ein Vertreter aus den vier regionalen Gesundheitsdirektorenkonferenzen oder die Vertreter der darin vertretenen Kantone;
+- c. ein Vertreter des Bundesamtes für Gesundheit;
+- d. ein Vertreter des Bundesamtes für Bevölkerungsschutz;
+- e. ein Vertreter des Bundesamtes für Lebensmittelsicherheit und Veterinärwesen;
+- f. ein Vertreter des Führungsstabes der Armee;
+- g. der Chef Geschäftsstelle.[^8]
 
-Fachgruppen.
+<sup>2bis</sup> Die übrigen Mitglieder des SANKO werden vom Beauftragten KSD auf Vorschlag und im Einvernehmen mit der Leitungskonferenz KSD aus den Vertretern der KSD-Partner ernannt.[^9]
 
-Art. 8
+<sup>3</sup> Das SANKO übernimmt auf Anordnung des Bundesrates auf Stufe Bund die Koordination bei besonderen und ausserordentlichen Lagen sowie im Fall eines bewaffneten Konflikts. Es verfügt zu diesem Zweck über einen ständigen Kernstab.
 
-501.31
+<sup>4</sup> Der Beauftragte KSD kann bei Bedarf Expertinnen und Experten zur Mitarbeit im SANKO beiziehen.
 
-Leitungskonferenz KSD
+###### Art. 10 Fachgruppen
 
-1 Die Leitungskonferenz KSD berät den Beauftragten KSD in allen sanitätsdienst-
+Der Beauftragte KSD kann bei Bedarf ständige oder nicht ständige Fachgruppen zur Bearbeitung von bestimmten Fragen aus verschiedenen Fachbereichen schaffen, die ihn in seinen Tätigkeiten unterstützen.
 
-lichen Koordinationsbelangen und unterstützt ihn bei der Umsetzung der Koordination.
-2 Der
+###### Art. 11 Geschäftsstelle KSD
 
-Beauftragte KSD ernennt die Mitglieder der Leitungskonferenz KSD auf
-Vorschlag aller KSD-Partner. Die Mitglieder werden aus den Reihen aller wichtigen
-KSD-Partner ausgewählt.
-Art. 9
+<sup>1</sup> Der Beauftragte KSD verfügt über eine Geschäftsstelle KSD.
 
-SANKO
+<sup>2</sup> Die Geschäftsstelle KSD ist ihm direkt unterstellt.
 
-1 Das SANKO unterstützt den Beauftragten KSD in allen sanitätsdienstlichen Fragen
+<sup>3</sup> Sie führt das Sekretariat des Beauftragten KSD, der Leitungskonferenz KSD, des SANKO und der Fachgruppen.
 
-und Belangen und berät ihn bei Aufgaben von strategischer Bedeutung.
-2 Mitglieder des SANKO sind von Amtes wegen: der Zentralsekretär der Gesund-
+<sup>4</sup> Der Beauftragte KSD verfügt in der Geschäftsstelle KSD über die ihm von der organisatorisch vorgesetzten Verwaltungseinheit zugeteilten personellen und finanziellen Ressourcen.
 
-heitsdirektorenkonferenz, je ein Vertreter aus den vier regionalen Gesundheitsdirektorenkonferenzen, ein Vertreter des Bundesamtes für Gesundheit, ein Vertreter des
-Bundesamtes für Bevölkerungsschutz, ein Vertreter des Führungsstabes der Armee
-und der Chef Geschäftsstelle KSD. Die übrigen Mitglieder des SANKO werden vom
-Beauftragten KSD auf Vorschlag und im Einvernehmen mit der Leitungskonferenz
-KSD aus den Vertretern der KSD-Partner ernannt.
-3 Das
+# 3. Abschnitt: Kompetenzzentrum für Militär- und Katastrophenmedizin[^10]
 
-SANKO übernimmt auf Anordnung des Bundesrates auf Stufe Bund die
-Koordination bei besonderen und ausserordentlichen Lagen sowie im Fall eines
-bewaffneten Konflikts. Es verfügt zu diesem Zweck über einen ständigen Kernstab.
+###### Art. 12 Militär- und katastrophenmedizinische Ausbildungszusammenarbeit
 
-4 Der Beauftragte KSD kann bei Bedarf Expertinnen und Experten zur Mitarbeit im
+<sup>1</sup> Der Beauftragte KSD fördert und koordiniert die militär- und katastrophenmedizinische Ausbildungszusammenarbeit.
 
-SANKO beiziehen.
-Art. 10
+<sup>2</sup>
 
-Fachgruppen
+Das Kompetenzzentrum für Militär- und Katastrophenmedizin wird unterstützt:[^11]
 
-Der Beauftragte KSD kann bei Bedarf ständige oder nicht ständige Fachgruppen zur
-Bearbeitung von bestimmten Fragen aus verschiedenen Fachbereichen schaffen, die
-ihn in seinen Tätigkeiten unterstützen.
-Art. 11
+- a. für die Weiter- und Fortbildung von Angehörigen universitärer Medizinalberufe sowie weiteren Angehörigen von Gesundheitsberufen, welche im Sanitätsdienst der Armee, in einer anderen Partnerorganisation des KSD oder im Schweizerischen Korps für humanitäre Hilfe in einer Kaderfunktion tätig sind;
+- b. für die Förderung der militär- und katastrophenmedizinischen Forschung.
 
-Geschäftsstelle KSD
+<sup>3</sup> Für die Zusammenarbeit mit Stellen ausserhalb der Bundesverwaltung kann der Beauftragte KSD Leistungsverträge abschliessen.
 
-1 Der Beauftragte KSD verfügt über eine Geschäftsstelle KSD.
-2 Die Geschäftsstelle KSD ist ihm direkt unterstellt.
-3 Sie führt das Sekretariat des Beauftragten KSD, der Leitungskonferenz KSD, des
+###### Art. 13[^12] Geschäftsstelle
 
-SANKO und der Fachgruppen.
-4 Der Beauftragte KSD verfügt in der Geschäftsstelle KSD über die ihm von der
+<sup>1</sup> Dem Beauftragten KSD wird für die Leitung des Kompetenzzentrums für Militär‑ und Katastrophenmedizin eine Geschäftsstelle zur Verfügung gestellt. Die Geschäftsstelle ist ihm direkt unterstellt.
 
-organisatorisch vorgesetzten Verwaltungseinheit zugeteilten personellen und finanziellen Ressourcen.
-3
+<sup>2</sup> Die Geschäftsstelle erledigt Aufgaben und Arbeiten des Beauftragten KSD und weiterer Stellen des Kompetenzzentrums. Zu diesem Zweck verkehrt sie direkt mit zivilen und militärischen Behörden und Stellen sowie privaten Organisationen und Institutionen.
 
-501.31
+<sup>3</sup> Der Beauftragte KSD verfügt in der Geschäftsstelle über die ihm von der organisatorisch vorgesetzten Verwaltungseinheit zugeteilten personellen und finanziellen Ressourcen.
 
-Allgemeine Bestimmungen
+# 4. Abschnitt: Schlussbestimmungen
 
-3. Abschnitt:
-Kompetenzzentrum für Militär- und Katastrophenmedizin6
-Art. 12
-
-Militär- und katastrophenmedizinische Ausbildungszusammenarbeit
-
-1 Der Beauftragte KSD fördert und koordiniert die militär- und katastrophenmedi-
-
-zinische Ausbildungszusammenarbeit.
-2 Das Kompetenzzentrum für Militär- und Katastrophenmedizin wird unterstützt:7
-
-a.
-
-für die Weiter- und Fortbildung von Angehörigen universitärer Medizinalberufe sowie weiteren Angehörigen von Gesundheitsberufen, welche im Sanitätsdienst der Armee, in einer anderen Partnerorganisation des KSD oder
-im Schweizerischen Korps für humanitäre Hilfe in einer Kaderfunktion tätig
-sind;
-
-b.
-
-für die Förderung der militär- und katastrophenmedizinischen Forschung.
-
-3 Für die Zusammenarbeit mit Stellen ausserhalb der Bundesverwaltung kann der
-
-Beauftragte KSD Leistungsverträge abschliessen.
-Art. 138
-
-Geschäftsstelle
-
-1 Dem Beauftragten KSD wird für die Leitung des Kompetenzzentrums für Mili-
-
-tär- und Katastrophenmedizin eine Geschäftsstelle zur Verfügung gestellt. Die
-Geschäftsstelle ist ihm direkt unterstellt.
-2 Die Geschäftsstelle erledigt Aufgaben und Arbeiten des Beauftragten KSD und
-
-weiterer Stellen des Kompetenzzentrums. Zu diesem Zweck verkehrt sie direkt mit
-zivilen und militärischen Behörden und Stellen sowie privaten Organisationen und
-Institutionen.
-3 Der Beauftragte KSD verfügt in der Geschäftsstelle über die ihm von der organisa-
-
-torisch vorgesetzten Verwaltungseinheit zugeteilten personellen und finanziellen
-Ressourcen.
-
-6
-7
-8
-
-4
-
-Fassung gemäss Ziff. I 3 der V vom 3. Dez. 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 5971).
-Fassung gemäss Ziff. I 3 der V vom 3. Dez. 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 5971).
-Fassung gemäss Ziff. I 3 der V vom 3. Dez. 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 5971).
-
-Koordinierter Sanitätsdienst
-
-501.31
-
-4. Abschnitt: Schlussbestimmungen
-Art. 14
-
-Aufhebung bisherigen Rechts
+###### Art. 14 Aufhebung bisherigen Rechts
 
 Es werden aufgehoben:
-1.
 
-Verordnung vom 1. September 19769 über die Vorbereitung des Koordinierten Sanitätsdienstes;
+- 1. Verordnung vom 1. September 1976[^13] über die Vorbereitung des Koordinierten Sanitätsdienstes;
+- 2. Verordnung vom 18. Juni 1984[^14] über das Eidgenössische Sanitätsdienstliche Koordinationsorgan.
 
-2.
+###### Art. 15 Änderung bisherigen Rechts
 
-Verordnung vom 18. Juni 198410 über das Eidgenössische Sanitätsdienstliche Koordinationsorgan.
+…[^15]
 
-Art. 15
-
-Änderung bisherigen Rechts
-
-…11
-Art. 16
-
-Inkrafttreten
+###### Art. 16 Inkrafttreten
 
 Diese Verordnung tritt am 1. Juni 2005 in Kraft.
 
-9
-10
-11
-
-[AS 1976 1837, 1994 135]
-[AS 1984 689]
-Die Änderung kann unter AS 2005 2119 konsultiert werden.
-
-5
-
-501.31
-
-6
-
-Allgemeine Bestimmungen
+[^1]: SR 510.10
+[^2]: SR 520.1
+[^3]: Fassung gemäss Ziff. I 3 der V vom 3. Dez. 2010, in Kraft seit 1. Jan. 2011 (AS 2010 5971).
+[^4]: Fassung gemäss Ziff. I der V vom 18. Dez. 2015, in Kraft seit 1. Febr. 2016 (AS 2016 103).
+[^5]: Eingefügt durch Ziff. I der V vom 18. Dez. 2015, in Kraft seit 1. Febr. 2016 (AS 2016 103).
+[^6]: Fassung gemäss Ziff. I 3 der V vom 3. Dez. 2010, in Kraft seit 1. Jan. 2011 (AS 2010 5971).
+[^7]: SR 510.911
+[^8]: Fassung gemäss Ziff. I der V vom 18. Dez. 2015, in Kraft seit 1. Febr. 2016 (AS 2016 103).
+[^9]: Eingefügt durch Ziff. I der V vom 18. Dez. 2015, in Kraft seit 1. Febr. 2016 (AS 2016 103).
+[^10]: Fassung gemäss Ziff. I 3 der V vom 3. Dez. 2010, in Kraft seit 1. Jan. 2011 (AS 2010 5971).
+[^11]: Fassung gemäss Ziff. I 3 der V vom 3. Dez. 2010, in Kraft seit 1. Jan. 2011 (AS 2010 5971).
+[^12]: Fassung gemäss Ziff. I 3 der V vom 3. Dez. 2010, in Kraft seit 1. Jan. 2011 (AS 2010 5971).
+[^13]: [AS 1976 1837, 1994 135]
+[^14]: [AS 1984 689]
+[^15]: Die Änderung kann unter AS 2005 2119 konsultiert werden.
