@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "150.100"
 title: "Gesetz über die politischen Rechte im Kanton Graubünden"
 lang: "rm"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/50440/rm"
+version: "2016-02-01"
+source: "https://www.lexfind.ch/tolv/207362/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9525"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Lescha davart ils dretgs politics en il chantun Grischun
 (LDPC)
-dals 17-06-2005 (versiun dals 01-01-2016)
+dals 17-06-2005 (versiun dals 01-02-2016)
 
 Il cussegl grond dal chantun Grischun1),
 sa basond sin ils art. 9 al. 3, 21 al. 2 e 3 sco er 31 al. 1 da la constituziun
@@ -27,8 +27,7 @@ Art. 1
 Champ d'applicaziun
 1
 La lescha regla:
-a) * las elecziuns e las votaziuns en chaussas chantunalas e regiunalas sco er las
-elecziuns da las dretgiras districtualas;
+a) * las elecziuns e las votaziuns en chaussas chantunalas e regiunalas;
 b)
 il diever dal dretg da referendum e d'iniziativa en chaussas chantunalas;
 c) * il diever dal dretg d'iniziativa en chaussas regiunalas e communalas.
@@ -57,13 +56,11 @@ pagina 3
 Art. 2
 Noziuns
 1
-Elecziuns chantunalas èn las elecziuns da la regenza e dal cussegl dals chantuns;
-elecziuns regiunalas èn las elecziuns da las commembras respectivamain dals
-commembers dal cussegl grond en ils circuls electorals tenor la lescha davart il
-cussegl grond1). *
+Elecziuns chantunalas èn las elecziuns da la regenza e dal cussegl dals chantuns. *
 2
-Elecziuns districtualas èn las elecziuns da las commembras respectivamain dals
-commembers da las dretgiras districtualas.
+Elecziuns regiunalas èn las elecziuns da las commembras e dals commembers dal
+cussegl grond en ils circuls electorals tenor la lescha davart il cussegl grond 1) sco er
+las elecziuns da las commembras e dals commembers da las dretgiras regiunalas. *
 3
 …*
 
@@ -79,7 +76,7 @@ restan las prescripziuns davart ils dretgs politics da las Svizras e dals Svizze
 l'exteriur tenor l'alinea 3.
 3
 La persuna ch'è autorisada – tenor la lescha federala davart ils dretgs politics da las
-Svizras e dals Svizzers a l'exteriur 3) – dad exercitar ils dretgs politics en chaussas
+Svizras e dals Svizzers a l'exteriur3) – dad exercitar ils dretgs politics en chaussas
 federalas en il chantun Grischun, po far quai er en chaussas chantunalas. Las
 premissas e la procedura sa drizzan tenor la lescha federala davart ils dretgs politics
 da las Svizras e dals Svizzers a l'exteriur e tenor questa lescha.
@@ -102,13 +99,14 @@ Register electoral
 Las persunas cun dretg da votar ston vegnir inscrittas al domicil politic en il
 register electoral che la vischnanca ha da manar. Inscripziuns ed eliminaziuns ston
 vegnir fatgas d'uffizi.
+
 1)
 2)
 3)
 
 2
 
-DG 170.100
+CS 170.100
 DG 110.100
 CS 161.5
 
@@ -141,8 +139,10 @@ naziunal u dal cussegl dals chantuns.
 Art. 8
 Lieu, di e moda da votaziun
 1
-Las elecziuns e las votaziuns federalas e chantunalas sco er las elecziuns da las
-dretgiras districtualas han lieu en las vischnancas, e quai il medem di ed a l'urna. *
+Las elecziuns e las votaziuns federalas e chantunalas sco er las elecziuns dal
+cussegl grond e da las dretgiras regiunalas han lieu en las vischnancas, e quai il
+medem di ed a l'urna. Per las elecziuns dal cussegl grond pon las regiuns er prevesair
+la votaziun al cumin u a la mastralia. *
 2
 Las elecziuns e las votaziuns en chaussas regiunalas han lieu il medem di en las
 vischnancas. *
@@ -208,13 +208,14 @@ Ordinaziun, communicaziun
 1
 Las elecziuns e las votaziuns vegnan ordinadas:
 a) * da la regenza: per las elecziuns da la regenza e dal cussegl dals chantuns
-inclusiv las elecziuns substitutivas, per las elecziuns da la dretgira districtuala
-e per las elecziuns dal cussegl grond sco er per las votaziuns en chaussas
+inclusiv las elecziuns substitutivas, per las elecziuns da la dretgira regiunala e
+per las elecziuns dal cussegl grond sco er per las votaziuns en chaussas
 chantunalas;
 4
 
 150.100
-b) * da la cumissiun administrativa: per las elecziuns substitutivas en il district;
+b) * da la cumissiun administrativa: per las elecziuns substitutivas en la dretgira
+regiunala;
 c) * da la cumissiun regiunala: per las votaziuns en chaussas regiunalas.
 d) * …
 2
@@ -230,8 +231,7 @@ a) * las elecziuns da la regenza e dal cussegl grond il medem mument per regla i
 matg u il zercladur, e quai per la perioda d'uffizi da la regenza che cumenza il
 1. da schaner da l'onn vegnint e dal cussegl grond che cumenza l'emprim di da
 la sessiun d'avust;
-b)
-las elecziuns da la dretgira districtuala per regla ils mais da mars, d'avrigl, da
+b) * las elecziuns da las dretgiras regiunalas per regla ils mais da mars, d'avrigl, da
 matg u da zercladur per la perioda d'uffizi che cumenza il 1. da schaner da
 l'onn vegnint;
 c) * las elecziuns dal cussegl dals chantuns il medem mument cun las elecziuns dal
@@ -247,7 +247,7 @@ cumpetenta entaifer dus mais in'elecziun substitutiva per il rest da la perioda 
 In'elecziun substitutiva per il rest da la perioda d'uffizi n'ha betg lieu, sch'ella è
 necessaria pir dus mais avant l'elecziun da renovaziun u pli tard.
 3
-D'elecziuns substitutivas en il district po vegnir desistì.
+D'elecziuns substitutivas per la dretgira regiunala po vegnir desistì. *
 4
 Pliras elecziuns substitutivas pon vegnir fatgas sco elecziuns cumplessivas,
 sch'ellas èn necessarias entaifer dus mais.
@@ -266,22 +266,21 @@ termins d'elecziun qua survart.
 
 150.100
 2.2.A ELECZIUN TACITURNA DA LAS COMMEMBRAS E
-DALS COMMEMBERS DA LAS DRETGIRAS
-DISTRICTUALAS *
+DALS COMMEMBERS DA LAS DRETGIRAS REGIUNALAS *
 Art. 19a *
 Dimensiun
 1
 En cas d'elecziuns da renovaziun ed en cas d'elecziuns substitutivas da las
-commembras e dals commembers da las dretgiras districtualas è pussaivla
-in'elecziun taciturna en l'emprim ed en il segund scrutini.
+commembras e dals commembers da las dretgiras regiunalas è pussaivla in'elecziun
+taciturna en l'emprim ed en il segund scrutini. *
 Art. 19b *
 
 Elecziuns da renovaziun
 1. invit
 1
 Fin il pli tard il 14avel glindesdi avant il di d'elecziun publitgescha la cumissiun
-administrativa da la dretgira districtuala cumpetenta – en la moda ch'è usitada al lieu
-– l'invit d'inoltrar propostas electoralas.
+administrativa da la dretgira regiunala cumpetenta – en la moda ch'è usitada al lieu –
+l'invit d'inoltrar propostas electoralas. *
 2
 Quest invit cuntegna en spezial:
 a)
@@ -293,7 +292,7 @@ il lieu ed il termin per inoltrar propostas electoralas per in segund scrutini.
 Art. 19c *
 
 2. procedura d'annunzia
-a. propostas electoralas
+a) propostas electoralas
 1
 La proposta electorala dastga cuntegnair maximalmain tants nums da persunas
 elegiblas sco quai ch'i stattan a disposiziun mandats, e nagins nums dapli ch'ina
@@ -306,7 +305,7 @@ Mintga persuna proponida sto confermar cun sia suttascripziun sin la proposta
 electorala ch'ella acceptia la candidatura. Sche la conferma manca, vegn stritgà il
 num.
 Art. 19d *
-b. suttascripziun
+b) suttascripziun
 1
 Mintga proposta electorala sto vegnir suttascritta a maun, e quai da tschintg
 persunas cun dretg da votar che abitan en il circul electoral.
@@ -324,20 +323,20 @@ sco represchentant, la segunda sutsegnadra u il segund sutsegnader sco substituz
 
 150.100
 Art. 19e *
-c. inoltraziun
+c) inoltraziun
 1
-Las propostas electoralas ston arrivar tar l'uffizi districtual cumpetent fin il pli tard
-l'otgavel glindesdi avant il di d'elecziun.
+Las propostas electoralas ston arrivar tar la dretgira regiunala cumpetenta fin il pli
+tard l'otgavel glindesdi avant il di d'elecziun. *
 2
 Propostas electoralas che vegnan inoltradas suenter quest termin na vegnan betg en
 consideraziun.
 Art. 19f *
-d. rectificaziun
+d) rectificaziun
 1
-La cumissiun administrativa da la dretgira districtuala cumpetenta controllescha
+La cumissiun administrativa da la dretgira regiunala cumpetenta controllescha
 cuntinuadamain che las propostas electoralas inoltradas adempleschian las
 pretensiuns formalas, che las candidatas ed ils candidats sajan elegibels e che las
-suttascripziuns sajan valaivlas.
+suttascripziuns sajan valaivlas. *
 2
 En cas da mancanzas vegn fixà immediatamain in curt termin per la
 represchentanza da la proposta electorala, per ch'ella possia eliminar las mancanzas.
@@ -348,10 +347,10 @@ sulettamain ses num.
 4
 Suenter la scadenza dal termin d'annunzia èsi exclus d'eliminar mancanzas.
 Art. 19g *
-e. publicaziun
+e) publicaziun
 1
-La cumissiun administrativa da la dretgira districtuala cumpetenta publitgescha ils
-nums da las candidatas e dals candidats en la moda ch'è usitada al lieu.
+La cumissiun administrativa da la dretgira regiunala cumpetenta publitgescha ils
+nums da las candidatas e dals candidats en la moda ch'è usitada al lieu. *
 Art. 19h *
 3. realisaziun
 1
@@ -359,22 +358,22 @@ In'elecziun taciturna ha lieu, sch'il dumber da persunas proponidas valaivlamain
 correspunda al dumber da mandats che stattan a disposiziun. Cas cuntrari ha lieu in
 scrutini public liber.
 2
-La cumissiun administrativa da la dretgira districtuala cumpetenta decida
+La cumissiun administrativa da la dretgira regiunala cumpetenta decida
 immediatamain, sche l'elecziun taciturna ha lieu, e publitgescha questa decisiun en il
-fegl uffizial dal chantun sco er en la moda ch'è usitada al lieu.
+fegl uffizial dal chantun sco er en la moda ch'è usitada al lieu. *
 Art. 19i *
 4. segund scrutini
 1
-Propostas electoralas pon vegnir inoltradas a l'uffizi districtual entaifer 3 dis
-suenter l'emprim scrutini. Il segund scrutini è liber.
+Propostas electoralas pon vegnir inoltradas a la dretgira regiunala entaifer 3 dis
+suenter l'emprim scrutini. Il segund scrutini è liber. *
 2
 Per l'ulteriura procedura valan ils artitgels 19c fin 19h.
 Art. 19j *
 Elecziuns substitutivas
 1
 En cas d'ina elecziun substitutiva fixescha la cumissiun administrativa da la
-dretgira districtuala cumpetenta il termin per inoltrar propostas electoralas,
-observond l'artitgel 17 alinea 1.
+dretgira regiunala cumpetenta il termin per inoltrar propostas electoralas, observond
+l'artitgel 17 alinea 1. *
 2
 Per l'ulteriura procedura valan ils artitgels 19b fin 19i.
 7
@@ -388,7 +387,7 @@ Ils documents d'elecziun e da votaziun vegnan preparads e tramess ad ura a las
 vischnancas:
 a)
 da la chanzlia chantunala tar elecziuns e tar votaziuns federalas e chantunalas;
-b) * da l'uffizi districtual tar elecziuns da la dretgira districtuala;
+b) * da la dretgira regiunala tar elecziuns da las dretgiras regiunalas;
 c) * da la cumissiun regiunala tar las elecziuns da las commembras e dals
 commembers dal cussegl grond sco er tar votaziuns en chaussas regiunalas.
 d) * …
@@ -405,11 +404,10 @@ b)
 ils cedels electorals tar elecziuns chantunalas, ils cedels da votar, ils projects
 da votaziun e las explicaziuns dal cussegl grond tar votaziuns chantunalas sur
 d'ina chaussa;
-c) * ils cedels electorals tar las elecziuns da la dretgira districtuala e tar las
-elecziuns da las commembras e dals commembers dal cussegl grond, ils
-cedels da votar, ils projects da votaziun e las explicaziuns da la cumissiun
-administrativa respectivamain da la cumissiun regiunala tar votaziuns en
-chaussas regiunalas.
+c) * ils cedels electorals tar las elecziuns da la dretgira regiunala e tar las elecziuns
+da las commembras e dals commembers dal cussegl grond, ils cedels da votar,
+ils projects da votaziun e las explicaziuns da la cumissiun regiunala tar
+votaziuns en chaussas regiunalas.
 d) * …
 Art. 22
 Cuntegn
@@ -448,7 +446,7 @@ votaziun.
 Art. 25
 
 Furmas
-1. en chaussas federalas, chantunalas e districtualas *
+1. en chaussas federalas e chantunalas *
 1
 Cun consegnar l'attest dal dretg da votar pon las persunas cun dretg da votar votar
 ubain persunalmain a l'urna ubain anticipadamain ad in post inditgà da la vischnanca
@@ -598,17 +596,17 @@ f)
 la votaziun per correspundenza en cas da substituziun da persunas impedidas
 (persunas invalidas) n'è betg vegnida fatga da la persuna da confidenza
 autorisada.
+
+11
+
+150.100
 Art. 35
 5. vuschs nunvalaivlas tar elecziuns
 1
 Ina vusch è nunvalaivla, sch'ella:
 a)
 vegn dada ad ina persuna che na po betg vegnir elegida;
-11
-
-150.100
 b)
-
 vegn dada ad ina persuna ch'è gia menziunada sin il medem cedel electoral
 (cumulaziun);
 c)
@@ -623,7 +621,7 @@ Communicaziun dals resultats
 Il biro electoral communitgescha immediatamain ils resultats da la vischnanca: *
 a)
 tar elecziuns e tar votaziuns federalas e chantunalas a la chanzlia chantunala;
-b) * tar las elecziuns da la dretgira districtuala a l'uffizi districtual;
+b) * tar elecziuns da las dretgiras regiunalas a la dretgira regiunala;
 c) * tar las elecziuns da las commembras e dals commembers dal cussegl grond e
 tar votaziuns en chaussas regiunalas a la cumissiun regiunala.
 d) * …
@@ -636,8 +634,8 @@ Las cumissiuns regiunalas communitgeschan immediatamain per telefon ils
 resultats da las elecziuns da las commembras e dals commembers dal cussegl grond
 a la chanzlia chantunala il di d'elecziun ed il di suenter er anc en scrit. *
 4
-Ils uffizis districtuals communitgeschan ils resultats da las elecziuns da la dretgira
-districtuala en scrit a la chanzlia chantunala il di suenter las elecziuns. *
+Las dretgiras regiunalas communitgeschan ils resultats da las elecziuns da las
+dretgiras regiunalas en scrit a la chanzlia chantunala il di suenter l'elecziun. *
 Art. 37
 Resumaziun dals resultats communals
 1
@@ -645,9 +643,9 @@ Tar elecziuns e tar votaziuns federalas sco er chantunalas eruescha la chanzlia
 chantunala il resultat chantunal cun summar ils resultats da las vischnancas, e fa da
 quai in protocol.
 2
-Tar elecziuns en il district è quai chaussa da l'uffizi districtual, tar las elecziuns da
-las commembras e dals commembers dal cussegl grond e tar votaziuns en chaussas
-regiunalas da la cumissiun regiunala. *
+Tar elecziuns da la dretgira regiunala è quai chaussa da la dretgira regiunala, tar las
+elecziuns da las commembras e dals commembers dal cussegl grond e tar votaziuns
+en chaussas regiunalas ha la cumissiun regiunala questa incumbensa. *
 Art. 38
 
 Evaluaziun dals resultats
@@ -656,18 +654,19 @@ Evaluaziun dals resultats
 In project da votaziun è acceptà, sch'il dumber da las vuschs affirmativas è pli
 grond ch'il dumber da las vuschs negativas. Vuschs vidas e nunvalaivlas na vegnan
 betg resguardadas.
-2
-Sche la constituziun permetta d'acceptar dus projects da votaziun alternativs e sche
-domadus survegnan dapli vuschs affirmativas che vuschs negativas, decida ina
-dumonda decisiva.
 
 12
 
 150.100
+2
+
+Sche la constituziun permetta d'acceptar dus projects da votaziun alternativs e sche
+domadus survegnan dapli vuschs affirmativas che vuschs negativas, decida ina
+dumonda decisiva.
 Art. 39
 
 2. elecziuns
-a. maioritad necessaria
+a) maioritad necessaria
 1
 Elegì cun l'emprim scrutini è quella persuna che cuntanscha la maioritad absoluta.
 Il dumber total da tut las vuschs valaivlas per las persunas che candideschan vegn
@@ -678,21 +677,20 @@ Sch'i dat dapli persunas che han cuntanschì la maioritad absoluta che posts che
 vegnir occupads, valan quellas persunas cun ils dumbers da vuschs ils pli auts sco
 elegidas.
 Art. 40
-b. segund scrutini
+b) segund scrutini
 1
 Sch'ina elecziun na reussescha betg tar elecziuns singulas u sche pli paucas
 persunas èn elegidas tar elecziuns cumplessivas che quai che ston vegnir occupads
 posts, ha lieu in segund scrutini liber. Elegidas èn quellas persunas che survegnan las
 pli bleras vuschs (maioritad relativa).
 Art. 41
-c. decisiun tras la sort
+c) decisiun tras la sort
 1
 Sche pliras persunas han survegnì il medem dumber da vuschs, decida la sort
 davart l'elecziun u davart la successiun d'occupar in post. La sort vegn tratga:
 a)
 da la regenza tar elecziuns chantunalas;
-b)
-da la cumissiun administrativa tar elecziuns da la dretgira districtuala;
+b) * da la cumissiun administrativa tar elecziuns da la dretgira regiunala;
 c) * da la cumissiun regiunala tar las elecziuns da las commembras e dals
 commembers dal cussegl grond.
 d) * …
@@ -708,9 +706,9 @@ Publicaziun
 1
 Ils resultats totals provisorics da las votaziuns e da las elecziuns chantunalas
 vegnan publitgads immediatamain tras la chanzlia chantunala, quels da las elecziuns
-sin plaun districtual tras l'uffizi districtual e quels da l'elecziun da las commembras e
-dals commembers dal cussegl grond sco er da votaziuns en chaussas regiunalas tras
-la cumissiun regiunala. *
+da las dretgiras regiunalas tras las dretgiras regiunalas e quels da las elecziuns da las
+commembras e dals commembers dal cussegl grond sco er da votaziuns en chaussas
+regiunalas tras las cumissiuns regiunalas. *
 
 13
 
@@ -725,15 +723,15 @@ pertschient da las vuschs valaivlas consegnadas, sto succeder d'uffizi ina verif
 dal scrutini.
 2
 Dal rest ordinescha tar elecziuns e tar votaziuns chantunalas la regenza, tar
-elecziuns sin plaun districtual la cumissiun administrativa sco er tar las elecziuns da
-las commembras e dals commembers dal cussegl grond e tar votaziuns en chaussas
-regiunalas la cumissiun regiunala ina verificaziun dal scrutini, sch'igl existan indizis
-concrets per irregularitads. *
+elecziuns da la dretgira regiunala la cumissiun administrativa sco er tar las elecziuns
+da las commembras e dals commembers dal cussegl grond e tar votaziuns en
+chaussas regiunalas la cumissiun regiunala ina verificaziun dal scrutini, sch'i existan
+indizis concrets per irregularitads. *
 3
 La verificaziun dal scrutini po succeder en in lieu central, tar elecziuns e tar
-votaziuns chantunalas tras la chanzlia chantunala, tar elecziuns e tar votaziuns sin
-plaun districtual tras l'uffizi districtual e tar elecziuns e votaziuns regiunalas tras la
-cumissiun regiunala u – sin dumonda da quests posts – en las vischnancas. *
+votaziuns chantunalas tras la chanzlia chantunala, tar elecziuns e tar votaziuns
+regiunalas tras la dretgira regiunala respectivamain tras la cumissiun regiunala u –
+sin dumonda da quests posts – en las vischnancas. *
 Art. 44
 3. resultat consolidà
 1
@@ -742,9 +740,9 @@ scrutini vegnan ils resultats totals consolidads da las elecziuns e da las votaz
 chantunalas publitgads da la chanzlia chantunala en il fegl uffizial dal chantun cun in
 renviament al dretg da recurs.
 2
-Tar elecziuns sin plaun districtual respectivamain tar elecziuns e tar votaziuns sin
-plaun regiunal succeda la publicaziun tras l'uffizi districtual respectivamain tras la
-cumissiun regiunala, e quai mintgamai en l'organ da publicaziun respectiv. *
+Tar elecziuns e tar votaziuns sin plaun regiunal succeda la publicaziun tras la
+dretgira regiunala respectivamain tras la cumissiun regiunala en l'organ da
+publicaziun respectiv. *
 Art. 45
 Verificaziun
 1
@@ -1511,8 +1509,8 @@ Art. 102
 Recurs tar la dretgira administrativa
 1
 Cunter decisiuns da la regenza, dal cussegl grond e da la cumissiun cumpetenta dal
-cussegl grond sco er da las autoritads dals districts, da las regiuns e da las
-vischnancas po vegnir recurrì tar la dretgira administrativa pervia da violaziun da
+cussegl grond sco er da las autoritads da las dretgiras regiunalas, da las regiuns e da
+las vischnancas po vegnir recurrì tar la dretgira administrativa pervia da violaziun da
 dretgs politics. *
 2
 La procedura sa drizza tenor la lescha davart la giurisdicziun administrativa 2). *
@@ -1575,26 +1573,50 @@ Disposiziuns transitoricas
 1
 Questa lescha vala er per proceduras pendentas. Sche l'autoritad u il post da
 l'administraziun s'occupa gia d'in cas, resta sia cumpetenza.
+Art. 109a * Elecziuns da las dretgiras regiunalas l'onn 2016
+1
+En scrutinis separads elegian las votantas ed ils votants da las regiuns respectivas:
+a)
+la presidenta u il president;
+b)
+la vicepresidenta u il vicepresident en uffizi cumplain u principal;
+c)
+las derschadras ed ils derschaders en uffizi principal;
+d)
+las ulteriuras derschadras ed ils ulteriurs derschaders.
+2
+La cumissiun administrativa da la dretgira districtuala cumpetenta sco er l'uffizi
+districtual cumpetent èn responsabels che las elecziuns da las dretgiras regiunalas
+per la perioda d'uffizi 2017-2020 hajan lieu confurm a l'urden.
+1)
+
+CUL 1962, 185 e midadas tenor ils registers da la CUL
+
+29
+
+150.100
+3
+
+Las disposiziuns da questa lescha èn applitgablas confurm al senn.
+
 Art. 110
 Referendum ed entrada en vigur
 1
 Questa lescha è suttamessa al referendum facultativ.
 2
-Ella vegn messa en vigur da la regenza 2) suenter l'approvaziun tras la
-confederaziun3).
+Ella vegn messa en vigur da la regenza 1) suenter l'approvaziun tras la
+confederaziun2).
 
 1)
+
 2)
 
-3)
+30
 
-CUL 1962, 185 e midadas tenor ils registers da la CUL
 Il termin da referendum è scadì ils 21 da settember 2005. Entaifer quest termin n'èn vegnids
 inoltrads nagins referendums. Messa en vigur cun CR dals 25 d'october 2005 per il 1. da
 schaner 2006.
 approvada da la chanzlia federala ils 5 d'october 2005
-
-29
 
 150.100
 
@@ -1662,8 +1684,6 @@ Conclus
 13-01-2015
 13-01-2015
 
-30
-
 Entrada en vigur
 01-01-2006
 01-01-2007
@@ -1903,6 +1923,8 @@ Publicaziun en la CUL
 2015-005
 2015-005
 
+31
+
 150.100
 Conclus
 13-01-2015
@@ -1914,6 +1936,38 @@ Conclus
 18-08-2015
 18-08-2015
 18-08-2015
+02-02-2016
+02-02-2016
+02-02-2016
+02-02-2016
+02-02-2016
+02-02-2016
+02-02-2016
+02-02-2016
+02-02-2016
+02-02-2016
+02-02-2016
+02-02-2016
+02-02-2016
+02-02-2016
+02-02-2016
+02-02-2016
+02-02-2016
+02-02-2016
+02-02-2016
+02-02-2016
+02-02-2016
+02-02-2016
+02-02-2016
+02-02-2016
+02-02-2016
+02-02-2016
+02-02-2016
+02-02-2016
+02-02-2016
+02-02-2016
+
+32
 
 Entrada en vigur
 01-01-2016
@@ -1925,6 +1979,36 @@ Entrada en vigur
 01-01-2016
 01-01-2016
 01-01-2016
+01-02-2016
+01-02-2016
+01-02-2016
+01-02-2016
+01-02-2016
+01-02-2016
+01-02-2016
+01-02-2016
+01-02-2016
+01-02-2016
+01-02-2016
+01-02-2016
+01-02-2016
+01-02-2016
+01-02-2016
+01-02-2016
+01-02-2016
+01-02-2016
+01-02-2016
+01-02-2016
+01-02-2016
+01-02-2016
+01-02-2016
+01-02-2016
+01-02-2016
+01-02-2016
+01-02-2016
+01-02-2016
+01-02-2016
+01-02-2016
 
 Element
 Art. 105
@@ -1936,6 +2020,36 @@ Art. 95 al. 4
 Art. 97 al. 1
 Art. 97 al. 1, a)
 Art. 97 al. 1, b)
+Art. 1 al. 1, a)
+Art. 2 al. 1
+Art. 2 al. 2
+Art. 8 al. 1
+Art. 15 al. 1, a)
+Art. 15 al. 1, b)
+Art. 16 al. 1, b)
+Art. 17 al. 3
+Titel 2.2.a
+Art. 19a al. 1
+Art. 19b al. 1
+Art. 19e al. 1
+Art. 19f al. 1
+Art. 19g al. 1
+Art. 19h al. 2
+Art. 19i al. 1
+Art. 19j al. 1
+Art. 20 al. 1, b)
+Art. 21 al. 1, c)
+Art. 25
+Art. 36 al. 1, b)
+Art. 36 al. 4
+Art. 37 al. 2
+Art. 41 al. 1, b)
+Art. 42 al. 1
+Art. 43 al. 2
+Art. 43 al. 3
+Art. 44 al. 2
+Art. 102 al. 1
+Art. 109a
 
 Modificaziun
 midada dal titel
@@ -1946,6 +2060,36 @@ aboliziun
 integraziun
 midada
 integraziun
+integraziun
+midada
+midada
+midada
+midada
+midada
+midada
+midada
+midada
+midada
+midada
+midada
+midada
+midada
+midada
+midada
+midada
+midada
+midada
+midada
+midada dal titel
+midada
+midada
+midada
+midada
+midada
+midada
+midada
+midada
+midada
 integraziun
 
 Publicaziun en la CUL
@@ -1958,8 +2102,36 @@ Publicaziun en la CUL
 2015-033
 2015-033
 2015-033
-
-31
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
 
 150.100
 
@@ -1967,54 +2139,326 @@ Tabella da las modificaziuns - tenor element
 Element
 relasch
 Art. 1 al. 1, a)
+Art. 1 al. 1, a)
 Art. 1 al. 1, c)
 Art. 2 al. 1
+Art. 2 al. 1
+Art. 2 al. 2
 Art. 2 al. 3
+Art. 8 al. 1
 Art. 8 al. 1
 Art. 8 al. 2
 Art. 9 al. 1
 Art. 10 al. 2
 Art. 11 al. 2
 Art. 15 al. 1, a)
+Art. 15 al. 1, a)
+Art. 15 al. 1, b)
 Art. 15 al. 1, b)
 Art. 15 al. 1, c)
 Art. 15 al. 1, d)
 Art. 16 al. 1, a)
 Art. 16 al. 1, a)
+Art. 16 al. 1, b)
 Art. 16 al. 1, c)
 Art. 16 al. 1, d)
+Art. 17 al. 3
+Titel 2.2.a
 Titel 2.2.a
 Art. 19a
+Art. 19a al. 1
 Art. 19b
+Art. 19b al. 1
 Art. 19c
 Art. 19d
 Art. 19e
+Art. 19e al. 1
 Art. 19f
+Art. 19f al. 1
 Art. 19g
+Art. 19g al. 1
 Art. 19h
+Art. 19h al. 2
 Art. 19i
+Art. 19i al. 1
 Art. 19j
+Art. 19j al. 1
+Art. 20 al. 1, b)
 Art. 20 al. 1, b)
 Art. 20 al. 1, c)
 Art. 20 al. 1, d)
 Art. 21 al. 1, c)
+Art. 21 al. 1, c)
 Art. 21 al. 1, d)
+Art. 25
 Art. 25
 Art. 26
 Art. 26 al. 1
 Art. 26 al. 2
 Art. 36 al. 1
 Art. 36 al. 1, b)
+Art. 36 al. 1, b)
+
+Conclus
+17-06-2005
+13-01-2015
+02-02-2016
+13-01-2015
+13-01-2015
+02-02-2016
+02-02-2016
+13-01-2015
+13-01-2015
+02-02-2016
+13-01-2015
+13-01-2015
+13-01-2015
+06-12-2006
+13-01-2015
+02-02-2016
+13-01-2015
+02-02-2016
+13-01-2015
+13-01-2015
+18-04-2012
+13-01-2015
+02-02-2016
+13-01-2015
+13-01-2015
+02-02-2016
+27-08-2010
+02-02-2016
+27-08-2010
+02-02-2016
+27-08-2010
+02-02-2016
+27-08-2010
+27-08-2010
+27-08-2010
+02-02-2016
+27-08-2010
+02-02-2016
+27-08-2010
+02-02-2016
+27-08-2010
+02-02-2016
+27-08-2010
+02-02-2016
+27-08-2010
+02-02-2016
+13-01-2015
+02-02-2016
+13-01-2015
+13-01-2015
+13-01-2015
+02-02-2016
+13-01-2015
+13-01-2015
+02-02-2016
+13-01-2015
+13-01-2015
+13-01-2015
+13-01-2015
+13-01-2015
+02-02-2016
+
+Entrada en vigur
+01-01-2006
+01-01-2016
+01-02-2016
+01-01-2016
+01-01-2016
+01-02-2016
+01-02-2016
+01-01-2016
+01-01-2016
+01-02-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-04-2007
+01-01-2016
+01-02-2016
+01-01-2016
+01-02-2016
+01-01-2016
+01-01-2016
+01-08-2012
+01-01-2016
+01-02-2016
+01-01-2016
+01-01-2016
+01-02-2016
+01-01-2011
+01-02-2016
+01-01-2011
+01-02-2016
+01-01-2011
+01-02-2016
+01-01-2011
+01-01-2011
+01-01-2011
+01-02-2016
+01-01-2011
+01-02-2016
+01-01-2011
+01-02-2016
+01-01-2011
+01-02-2016
+01-01-2011
+01-02-2016
+01-01-2011
+01-02-2016
+01-01-2016
+01-02-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-02-2016
+01-01-2016
+01-01-2016
+01-02-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-02-2016
+
+Modificaziun
+emprima versiun
+midada
+midada
+midada
+midada
+midada
+midada
+aboliziun
+midada
+midada
+midada
+midada
+midada
+midada
+midada
+midada
+midada
+midada
+midada
+aboliziun
+midada
+midada
+midada
+midada
+aboliziun
+midada
+integraziun
+midada
+integraziun
+midada
+integraziun
+midada
+integraziun
+integraziun
+integraziun
+midada
+integraziun
+midada
+integraziun
+midada
+integraziun
+midada
+integraziun
+midada
+integraziun
+midada
+midada
+midada
+midada
+aboliziun
+midada
+midada
+aboliziun
+midada dal titel
+midada dal titel
+midada dal titel
+midada
+midada
+midada
+midada
+midada
+
+Publicaziun en la CUL
+2015-005
+2016-001
+2015-005
+2015-005
+2016-001
+2016-001
+2015-005
+2015-005
+2016-001
+2015-005
+2015-005
+2015-005
+2006, 4883
+2015-005
+2016-001
+2015-005
+2016-001
+2015-005
+2015-005
+2015-005
+2016-001
+2015-005
+2015-005
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2015-005
+2016-001
+2015-005
+2015-005
+2015-005
+2016-001
+2015-005
+2015-005
+2016-001
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2016-001
+
+33
+
+150.100
+Element
 Art. 36 al. 1, c)
 Art. 36 al. 1, d)
 Art. 36 al. 3
 Art. 36 al. 4
+Art. 36 al. 4
 Art. 37 al. 2
+Art. 37 al. 2
+Art. 41 al. 1, b)
 Art. 41 al. 1, c)
 Art. 41 al. 1, d)
 Art. 42 al. 1
+Art. 42 al. 1
+Art. 43 al. 2
 Art. 43 al. 2
 Art. 43 al. 3
+Art. 43 al. 3
+Art. 44 al. 2
 Art. 44 al. 2
 Art. 46 al. 1
 Art. 50 al. 2
@@ -2026,61 +2470,39 @@ Art. 74 al. 1
 Art. 95 al. 4
 Art. 97 al. 1
 Art. 97 al. 1, a)
+Art. 97 al. 1, b)
+Art. 101 al. 2
+Art. 102 al. 1
+Art. 102 al. 1
+Art. 102 al. 2
+Art. 105
+Art. 105 al. 1
+Art. 105 al. 2
+Art. 106 al. 1
+Art. 107
+Art. 109a
 
-32
+34
 
 Conclus
-17-06-2005
 13-01-2015
 13-01-2015
 13-01-2015
 13-01-2015
+02-02-2016
+13-01-2015
+02-02-2016
+02-02-2016
 13-01-2015
 13-01-2015
 13-01-2015
+02-02-2016
 13-01-2015
-06-12-2006
+02-02-2016
 13-01-2015
+02-02-2016
 13-01-2015
-13-01-2015
-13-01-2015
-18-04-2012
-13-01-2015
-13-01-2015
-13-01-2015
-27-08-2010
-27-08-2010
-27-08-2010
-27-08-2010
-27-08-2010
-27-08-2010
-27-08-2010
-27-08-2010
-27-08-2010
-27-08-2010
-27-08-2010
-13-01-2015
-13-01-2015
-13-01-2015
-13-01-2015
-13-01-2015
-13-01-2015
-13-01-2015
-13-01-2015
-13-01-2015
-13-01-2015
-13-01-2015
-13-01-2015
-13-01-2015
-13-01-2015
-13-01-2015
-13-01-2015
-13-01-2015
-13-01-2015
-13-01-2015
-13-01-2015
-13-01-2015
-13-01-2015
+02-02-2016
 13-01-2015
 31-08-2006
 31-08-2006
@@ -2091,59 +2513,37 @@ Conclus
 18-08-2015
 18-08-2015
 18-08-2015
+18-08-2015
+31-08-2006
+13-01-2015
+02-02-2016
+31-08-2006
+13-01-2015
+13-01-2015
+13-01-2015
+13-01-2015
+13-01-2015
+02-02-2016
 
 Entrada en vigur
-01-01-2006
 01-01-2016
 01-01-2016
 01-01-2016
 01-01-2016
+01-02-2016
+01-01-2016
+01-02-2016
+01-02-2016
 01-01-2016
 01-01-2016
 01-01-2016
+01-02-2016
 01-01-2016
-01-04-2007
+01-02-2016
 01-01-2016
+01-02-2016
 01-01-2016
-01-01-2016
-01-01-2016
-01-08-2012
-01-01-2016
-01-01-2016
-01-01-2016
-01-01-2011
-01-01-2011
-01-01-2011
-01-01-2011
-01-01-2011
-01-01-2011
-01-01-2011
-01-01-2011
-01-01-2011
-01-01-2011
-01-01-2011
-01-01-2016
-01-01-2016
-01-01-2016
-01-01-2016
-01-01-2016
-01-01-2016
-01-01-2016
-01-01-2016
-01-01-2016
-01-01-2016
-01-01-2016
-01-01-2016
-01-01-2016
-01-01-2016
-01-01-2016
-01-01-2016
-01-01-2016
-01-01-2016
-01-01-2016
-01-01-2016
-01-01-2016
-01-01-2016
+01-02-2016
 01-01-2016
 01-01-2007
 01-01-2007
@@ -2154,44 +2554,23 @@ Entrada en vigur
 01-01-2016
 01-01-2016
 01-01-2016
+01-01-2016
+01-01-2007
+01-01-2016
+01-02-2016
+01-01-2007
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-02-2016
 
 Modificaziun
-emprima versiun
-midada
-midada
 midada
 aboliziun
 midada
 midada
-midada
-midada
-midada
-midada
-midada
-midada
-aboliziun
-midada
-midada
-midada
-aboliziun
-integraziun
-integraziun
-integraziun
-integraziun
-integraziun
-integraziun
-integraziun
-integraziun
-integraziun
-integraziun
-integraziun
-midada
-midada
-aboliziun
-midada
-aboliziun
-midada dal titel
-midada dal titel
 midada
 midada
 midada
@@ -2202,7 +2581,6 @@ midada
 midada
 midada
 midada
-aboliziun
 midada
 midada
 midada
@@ -2217,93 +2595,8 @@ midada
 integraziun
 midada
 integraziun
-
-Publicaziun en la CUL
-2015-005
-2015-005
-2015-005
-2015-005
-2015-005
-2015-005
-2015-005
-2015-005
-2006, 4883
-2015-005
-2015-005
-2015-005
-2015-005
-2015-005
-2015-005
-2015-005
-2015-005
-2015-005
-2015-005
-2015-005
-2015-005
-2015-005
-2015-005
-2015-005
-2015-005
-2015-005
-2015-005
-2015-005
-2015-005
-2015-005
-2015-005
-2015-005
-2015-005
-2015-005
-2015-005
-2015-005
-2015-005
-2015-005
-2015-005
-2006, 3308
-2006, 3308
-2015-005
-2015-005
-2015-005
-2015-005
-2015-033
-2015-033
-2015-033
-
-150.100
-Element
-Art. 97 al. 1, b)
-Art. 101 al. 2
-Art. 102 al. 1
-Art. 102 al. 2
-Art. 105
-Art. 105 al. 1
-Art. 105 al. 2
-Art. 106 al. 1
-Art. 107
-
-Conclus
-18-08-2015
-31-08-2006
-13-01-2015
-31-08-2006
-13-01-2015
-13-01-2015
-13-01-2015
-13-01-2015
-13-01-2015
-
-Entrada en vigur
-01-01-2016
-01-01-2007
-01-01-2016
-01-01-2007
-01-01-2016
-01-01-2016
-01-01-2016
-01-01-2016
-01-01-2016
-
-Modificaziun
 integraziun
+midada
 midada
 midada
 midada
@@ -2312,16 +2605,45 @@ midada
 aboliziun
 midada
 aboliziun
+integraziun
 
 Publicaziun en la CUL
+2015-005
+2015-005
+2015-005
+2015-005
+2016-001
+2015-005
+2016-001
+2016-001
+2015-005
+2015-005
+2015-005
+2016-001
+2015-005
+2016-001
+2015-005
+2016-001
+2015-005
+2016-001
+2015-005
+2006, 3308
+2006, 3308
+2015-005
+2015-005
+2015-005
+2015-005
+2015-033
+2015-033
+2015-033
 2015-033
 2006, 3308
 2015-005
+2016-001
 2006, 3308
 2015-005
 2015-005
 2015-005
 2015-005
 2015-005
-
-33
+2016-001

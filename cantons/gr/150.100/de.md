@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "150.100"
 title: "Gesetz über die politischen Rechte im Kanton Graubünden"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/50440/de"
+version: "2016-02-01"
+source: "https://www.lexfind.ch/tolv/207362/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9525"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Gesetz über die politischen Rechte im Kanton Graubünden
 (GPR)
-Vom 17. Juni 2005 (Stand 1. Januar 2016)
+Vom 17. Juni 2005 (Stand 1. Februar 2016)
 
 Der Grosse Rat des Kantons Graubünden1),
 gestützt auf Art. 9 Abs. 3, Art. 21 Abs. 2 und 3 sowie Art. 31 Abs. 1 der Kantonsverfassung2),
@@ -26,8 +26,7 @@ Art. 1
 Geltungsbereich
 1
 Das Gesetz regelt:
-a) * die Wahlen und Abstimmungen in kantonalen und regionalen Angelegenheiten
-sowie die Wahlen der Bezirksgerichte;
+a) * die Wahlen und Abstimmungen in kantonalen und regionalen Angelegenheiten;
 b)
 die Ausübung des Referendums- und Initiativrechts in kantonalen Angelegenheiten;
 c) * die Ausübung des Initiativrechts in Regions- und Gemeindeangelegenheiten.
@@ -54,10 +53,10 @@ Seite 3
 Art. 2
 Begriffe
 1
-Kantonale Wahlen sind die Regierungs- und Ständeratswahlen; regionale Wahlen
-sind die Wahlen der Mitglieder des Grossen Rates in den Wahlkreisen gemäss Ge setz über den Grossen Rat. *
+Kantonale Wahlen sind die Regierungs- und Ständeratswahlen. *
 2
-Bezirkswahlen sind die Wahlen der Mitglieder der Bezirksgerichte.
+Regionale Wahlen sind die Wahlen der Mitglieder des Grossen Rates in den Wahlkreisen gemäss Gesetz über den Grossen Rat sowie die Wahlen der Mitglieder der
+Regionalgerichte. *
 3
 …*
 
@@ -89,7 +88,8 @@ Art. 5
 Stimmregister
 1
 Die Stimmberechtigten sind am politischen Wohnsitz in das von der Gemeinde zu
-führende Stimmregister einzutragen. Eintragungen und Streichungen sind von Amtes wegen vorzunehmen.
+führende Stimmregister einzutragen. Eintragungen und Streichungen sind von Amtes
+wegen vorzunehmen.
 
 1)
 2)
@@ -125,7 +125,8 @@ Grossrats-, Regierungsrats-, Nationalrats- oder Ständeratswahlen teilnehmen.
 Art. 8
 Abstimmungsort, -tag und -art
 1
-Die eidgenössischen und kantonalen Wahlen und Abstimmungen sowie die Bezirksgerichtswahlen werden gemeindeweise am gleichen Tag an der Urne durchgeführt. *
+Die eidgenössischen und kantonalen Wahlen und Abstimmungen sowie die Grossrats- und Regionalgerichtswahlen werden gemeindeweise am gleichen Tag an der
+Urne durchgeführt. Die Regionen können für die Grossratswahlen auch die Stimmabgabe an der Landsgemeinde vorsehen. *
 2
 Die Wahlen und Abstimmungen in regionalen Angelegenheiten werden gemeindeweise am gleichen Tag durchgeführt. *
 Art. 9
@@ -180,12 +181,12 @@ Art. 15
 Anordnung, Bekanntgabe
 1
 Die Wahlen und Abstimmungen werden angeordnet:
-a) * durch die Regierung: die Regierungs- und Ständeratswahlen inklusive Ersatzwahlen, die Bezirksgerichts- und Grossratswahlen sowie die Abstimmungen
+a) * durch die Regierung: die Regierungs- und Ständeratswahlen inklusive Ersatzwahlen, die Regionalgerichts- und Grossratswahlen sowie die Abstimmungen
 in kantonalen Angelegenheiten;
 4
 
 150.100
-b) * durch die Verwaltungskommission: die Ersatzwahlen im Bezirk;
+b) * durch die Verwaltungskommission: die Ersatzwahlen im Regionalgericht;
 c) * durch den Regionalausschuss: die Abstimmungen in regionalen Angelegenheiten.
 d) * …
 2
@@ -198,24 +199,22 @@ Wahltermine
 1
 Die Erneuerungswahlen finden an folgenden Terminen statt:
 a) * die Regierungs- und Grossratswahlen gleichzeitig in der Regel im Mai oder
-Juni für die für die Regierung am 1. Januar des folgenden Jahres, für den
-Grossen Rat am ersten Tag der Augustsession beginnende Amtsdauer;
-b)
-die Bezirksgerichtswahlen in der Regel in den Monaten März, April, Mai oder
-Juni für die am 1. Januar des folgenden Jahres beginnende Amtsdauer;
+Juni für die Regierung am 1. Januar des folgenden Jahres, für den Grossen Rat
+am ersten Tag der Augustsession beginnende Amtsdauer;
+b) * die Regionalgerichtswahlen in der Regel in den Monaten März, April, Mai
+oder Juni für die am 1. Januar des folgenden Jahres beginnende Amtsdauer;
 c) * die Ständeratswahlen gleichzeitig mit den Nationalratswahlen und für dieselbe
 Amtsdauer in der Regel am zweitletzten Sonntag im Oktober.
 d) * …
 Art. 17
 2. Ersatzwahlen
 1
-Kommt es vor Ablauf der Amtsdauer zu einer Vakanz, ordnet die zuständige
-Behörde innert zwei Monaten für den Rest der Amtsdauer eine Ersatzwahl an.
+Kommt es vor Ablauf der Amtsdauer zu einer Vakanz, ordnet die zuständige Be hörde innert zwei Monaten für den Rest der Amtsdauer eine Ersatzwahl an.
 2
 Eine Ersatzwahl für den Rest der laufenden Amtsdauer unterbleibt, wenn sie erst
 zwei Monate vor der Erneuerungswahl oder später fällig wird.
 3
-Auf Ersatzwahlen im Bezirk kann verzichtet werden.
+Auf Ersatzwahlen für das Regionalgericht kann verzichtet werden. *
 4
 Mehrere Ersatzwahlen können als Gesamtwahlen durchgeführt werden, wenn sie
 innert zwei Monaten fällig werden.
@@ -233,18 +232,18 @@ von den vorstehenden Wahlterminen beschliessen.
 
 150.100
 2.2.A STILLE WAHL DER MITGLIEDER DER
-BEZIRKSGERICHTE *
+REGIONALGERICHTE *
 Art. 19a *
 Umfang
 1
-Bei Erneuerungs- und Ersatzwahlen für die Mitglieder der Bezirksgerichte ist im
-ersten und in einem zweiten Wahlgang eine stille Wahl möglich.
+Bei Erneuerungs- und Ersatzwahlen für die Mitglieder der Regionalgerichte ist im
+ersten und in einem zweiten Wahlgang eine stille Wahl möglich. *
 Art. 19b *
 
 Erneuerungswahlen
 1. Aufforderung
 1
-Die Verwaltungskommission des zuständigen Bezirksgerichts publiziert bis spätestens am vierzehnten Montag vor dem Wahltag in ortsüblicher Weise die Aufforderung zur Einreichung von Wahlvorschlägen.
+Die Verwaltungskommission des zuständigen Regionalgerichts publiziert bis spätestens am vierzehnten Montag vor dem Wahltag in ortsüblicher Weise die Aufforderung zur Einreichung von Wahlvorschlägen. *
 2
 Diese beinhaltet namentlich:
 a)
@@ -274,24 +273,22 @@ Eine stimmberechtigte Person darf nicht mehr als einen Wahlvorschlag unterzeichn
 3
 Die Unterzeichnenden haben eine Person als Vertretung des Wahlvorschlages und
 eine als deren Stellvertretung zu bezeichnen. Verzichten sie darauf, gilt die erstunterzeichnende Person als Vertretung, die zweitunterzeichnende als Stellvertretung.
+
+6
+
+150.100
 Art. 19e *
 c) Einreichung
 1
 Wahlvorschläge müssen bis spätestens am achtletzten Montag vor dem Wahltag
-beim zuständigen Bezirksamt eintreffen.
-6
-
-150.100
+beim zuständigen Regionalgericht eintreffen. *
 2
-
 Nach diesem Zeitpunkt eingereichte Wahlvorschläge fallen ausser Betracht.
-
 Art. 19f *
 d) Bereinigung
 1
-Die Verwaltungskommission des zuständigen Bezirksgerichts prüft fortlaufend die
-eingegangenen Wahlvorschläge in Bezug auf die Formerfordernisse, die Wählbarkeit
-der Kandidierenden und die Gültigkeit der Unterschriften.
+Die Verwaltungskommission des zuständigen Regionalgerichts prüft fortlaufend
+die eingegangenen Wahlvorschläge in Bezug auf die Formerfordernisse, die Wählbarkeit der Kandidierenden und die Gültigkeit der Unterschriften. *
 2
 Bei Mängeln wird der Vertretung des Wahlvorschlags unverzüglich eine kurze Frist
 zur Behebung angesetzt.
@@ -304,27 +301,27 @@ Nach Ablauf der Anmeldefrist ist eine Behebung von Mängeln ausgeschlossen.
 Art. 19g *
 e) Bekanntgabe
 1
-Die Verwaltungskommission des zuständigen Bezirksgerichts veröffentlicht die
-Namen der kandidierenden Personen in ortsüblicher Weise.
+Die Verwaltungskommission des zuständigen Regionalgerichts veröffentlicht die
+Namen der kandidierenden Personen in ortsüblicher Weise. *
 Art. 19h *
 3. Zustandekommen
 1
 Eine stille Wahl kommt zustande, wenn die Zahl der gültig vorgeschlagenen Personen der Zahl der zu vergebenden Sitze entspricht. Andernfalls findet ein freier öffentlicher Wahlgang statt.
 2
-Die Verwaltungskommission des zuständigen Bezirksgerichts entscheidet unverzüglich über das Zustandekommen der stillen Wahl und veröffentlicht den Entscheid
-im Kantonsamtsblatt und in ortsüblicher Weise.
+Die Verwaltungskommission des zuständigen Regionalgerichts entscheidet unverzüglich über das Zustandekommen der stillen Wahl und veröffentlicht den Entscheid
+im Kantonsamtsblatt und in ortsüblicher Weise. *
 Art. 19i *
 4. Zweiter Wahlgang
 1
-Wahlvorschläge können innert drei Tagen nach dem ersten Wahlgang beim Bezirksamt eingereicht werden. Der zweite Wahlgang ist frei.
+Wahlvorschläge können innert drei Tagen nach dem ersten Wahlgang beim Regionalgericht eingereicht werden. Der zweite Wahlgang ist frei. *
 2
 Für das weitere Verfahren gelten die Artikeln 19c-19h.
 Art. 19j *
 Ersatzwahlen
 1
 Im Falle einer Ersatzwahl, bestimmt die Verwaltungskommission des zuständigen
-Bezirksgerichts in Beachtung von Artikel 17 Absatz 1 die Frist für die Einreichung
-von Wahlvorschlägen.
+Regionalgerichts in Beachtung von Artikel 17 Absatz 1 die Frist für die Einreichung
+von Wahlvorschlägen. *
 2
 Für das weitere Verfahren gelten die Artikel 19b-19i.
 
@@ -339,7 +336,7 @@ Die Wahl- und Abstimmungsunterlagen werden vorbereitet und den Gemeinden
 rechtzeitig zugestellt:
 a)
 von der Standeskanzlei bei eidgenössischen und kantonalen Wahlen und Abstimmungen;
-b) * vom Bezirksamt bei Bezirksgerichtswahlen;
+b) * vom Regionalgericht bei Regionalgerichtswahlen;
 c) * vom Regionalausschuss bei den Wahlen der Mitglieder des Grossen Rates sowie bei Abstimmungen in regionalen Angelegenheiten.
 d) * …
 Art. 21
@@ -353,7 +350,7 @@ b)
 bei kantonalen Wahlen die Wahlzettel, bei kantonalen Sachabstimmungen die
 Stimmzettel, die Abstimmungsvorlagen und die Erläuterungen des Grossen
 Rates;
-c) * bei den Bezirksgerichtswahlen und den Wahlen der Mitglieder des Grossen
+c) * bei den Regionalgerichtswahlen und den Wahlen der Mitglieder des Grossen
 Rates die Wahlzettel, bei den Abstimmungen in regionalen Angelegenheiten
 die Stimmzettel, die Abstimmungsvorlagen und die Erläuterungen des Regionalausschusses.
 d) * …
@@ -362,11 +359,11 @@ Inhalt
 1
 Die Abstimmungserläuterungen des Grossen Rates enthalten einen begründeten
 Antrag. In der Begründung sind die Erwägungen einer erheblichen Minderheit des
-Rates angemessen aufzuführen. Bei Initiativen und Referenden sind die wesentli chen Auffassungen der Urheberschaft zu berücksichtigen.
+Rates angemessen aufzuführen. Bei Initiativen und Referenden sind die wesentlichen Auffassungen der Urheberschaft zu berücksichtigen.
 Art. 23
 Sprache
 1
-Die kantonalen Abstimmungsunterlagen werden in deutscher, romanischer und italienischer Sprache aufgelegt und den Gemeinden je nach ihrer sprachlichen Zugehö rigkeit zugestellt. Die Stimmberechtigten können gegenüber dem Gemeindevorstand
+Die kantonalen Abstimmungsunterlagen werden in deutscher, romanischer und italienischer Sprache aufgelegt und den Gemeinden je nach ihrer sprachlichen Zugehörigkeit zugestellt. Die Stimmberechtigten können gegenüber dem Gemeindevorstand
 erklären, in welcher Sprache sie die Abstimmungsunterlagen erhalten wollen.
 
 8
@@ -385,7 +382,7 @@ und spätestens zehn Tage vor dem Abstimmungstag zuzustellen.
 Art. 25
 
 Formen
-1. In Eidgenössischen, kantonalen und Bezirksangelegenheiten *
+1. In Eidgenössischen und kantonalen Angelegenheiten *
 1
 Die Stimmberechtigten können unter Abgabe des Stimmrechtsausweises persönlich
 an der Urne, vorzeitig bei einer von der Gemeinde bezeichneten Stelle oder brieflich
@@ -417,7 +414,6 @@ Urnenabstimmung
 1. Urnenöffnungszeiten, vorzeitige Stimmabgabe
 1
 Am Abstimmungs- oder Wahltag sind die Urnen mindestens eine halbe Stunde offen zu halten und spätestens um 12.00 Uhr zu schliessen.
-
 9
 
 150.100
@@ -539,7 +535,7 @@ Meldung der Ergebnisse
 Das Stimmbüro meldet unverzüglich die Gemeindeergebnisse: *
 a)
 bei eidgenössischen und kantonalen Wahlen und Abstimmungen der Standeskanzlei;
-b) * bei Bezirksgerichtswahlen dem Bezirksamt;
+b) * bei Regionalgerichtswahlen dem Regionalgericht;
 c) * bei den Wahlen der Mitglieder des Grossen Rates und den Abstimmungen in
 regionalen Angelegenheiten dem Regionalausschuss.
 d) * …
@@ -550,16 +546,17 @@ gemäss Artikel 32 und übermittelt diese sowie die Wahl- oder Stimmzettel unver
 Die Regionalausschüsse melden der Standeskanzlei am Wahltag unverzüglich telefonisch und am nächsten Tag auch noch schriftlich die Ergebnisse der Wahlen der
 Mitglieder des Grossen Rates. *
 4
-Die Bezirksämter melden der Standeskanzlei am Tag nach der Wahl schriftlich die
-Ergebnisse der Bezirksgerichtswahlen. *
+Die Regionalgerichte melden der Standeskanzlei am Tag nach der Wahl schriftlich
+die Ergebnisse der Regionalgerichtswahlen. *
 Art. 37
 Zusammenfassung der Gemeindeergebnisse
 1
 Die Standeskanzlei ermittelt durch Zusammenzählen der Gemeindeergebnisse das
 kantonale Ergebnis bei eidgenössischen sowie kantonalen Wahlen und Abstimmungen und fertigt darüber ein Protokoll aus.
 2
-Bei Wahlen im Bezirk kommt die Aufgabe dem Bezirksamt, bei den Wahlen der
-Mitglieder des Grossen Ratens und bei Abstimmungen in regionalen Angelegenheiten dem Regionalausschuss zu. *
+Bei Wahlen des Regionalgerichts kommt die Aufgabe dem Regionalgericht, bei den
+Wahlen der Mitglieder des Grossen Ratens und bei Abstimmungen in regionalen
+Angelegenheiten dem Regionalausschuss zu. *
 Art. 38
 
 Auswertung der Ergebnisse
@@ -599,8 +596,7 @@ Haben mehrere Personen gleich viele Stimmen erhalten, entscheidet über die Wahl
 oder die Reihenfolge der Einsitznahme das Los. Die Losziehung nimmt vor:
 a)
 bei kantonalen Wahlen die Regierung;
-b)
-bei Bezirksgerichtswahlen die Verwaltungskommission;
+b) * bei Regionalgerichtswahlen die Verwaltungskommission;
 c) * bei den Wahlen der Mitglieder des Grossen Rates der Regionalausschuss.
 d) * …
 2
@@ -612,23 +608,22 @@ Art. 42
 Veröffentlichung
 1. Vorläufiges Ergebnis
 1
-Die vorläufigen Gesamtergebnisse der kantonalen Wahlen und Abstimmungen werden von der Standeskanzlei, jene der Wahlen auf Bezirksebene vom Bezirksamt und
-jene der Wahl der Mitglieder des Grossen Rates sowie der Abstimmungen in regionalen Angelegenheiten vom Regionalausschuss unverzüglich öffentlich bekanntgegeben. *
+Die vorläufigen Gesamtergebnisse der kantonalen Wahlen und Abstimmungen werden von der Standeskanzlei, jene der Wahlen der Regionalgerichte vom Regionalgericht und jene der Wahl der Mitglieder des Grossen Rates sowie der Abstimmungen
+in regionalen Angelegenheiten vom Regionalausschuss unverzüglich öffentlich bekanntgegeben. *
 Art. 43
 2. Nachzählung
 1
 Beträgt beim ermittelten vorläufigen Gesamtergebnis einer Wahl oder Abstimmung
 die Differenz der Stimmen zwischen der letzten gewählten und der ersten nicht
 gewählten Person beziehungsweise zwischen den Ja- und Nein-Stimmen weniger als
-0,3 Prozent der abgegebenen gültigen Stimmzettel, hat von Amtes wegen eine Nach zählung zu erfolgen.
+0,3 Prozent der abgegebenen gültigen Stimmzettel, hat von Amtes wegen eine Nachzählung zu erfolgen.
 2
 Im Übrigen ordnet bei kantonalen Wahlen und Abstimmungen die Regierung, bei
-Wahlen auf Bezirksebene die Verwaltungskommission sowie bei Wahlen der Mitglieder des Grossen Rates und bei Abstimmungen in regionalen Angelegenheiten der
+Regionalgerichtswahlen die Verwaltungskommission sowie bei Wahlen der Mitglieder des Grossen Rates und bei Abstimmungen in regionalen Angelegenheiten der
 Regionalausschuss eine Nachzählung an, wenn konkrete Anhaltspunkte für Unregelmässigkeiten bestehen. *
 3
 Die Nachzählung kann zentral, bei kantonalen Wahlen und Abstimmungen durch
-die Standeskanzlei, bei Wahlen auf Bezirksebene durch das Bezirksamt und bei regionalen Wahlen und Abstimmungen durch den Regionalausschuss vorgenommen
-werden oder, auf Anordnung dieser Stellen, in den Gemeinden erfolgen. *
+die Standeskanzlei, bei regionalen Wahlen und Abstimmungen durch das Regionalgericht beziehungsweise den Regionalausschuss vorgenommen werden oder, auf Anordnung dieser Stellen, in den Gemeinden erfolgen. *
 13
 
 150.100
@@ -638,8 +633,8 @@ Art. 44
 Gestützt auf die Protokolle der Gemeinden oder einer allfälligen Nachzählung werden die konsolidierten Gesamtergebnisse der kantonalen Wahlen und Abstimmungen
 unter Hinweis auf das Beschwerderecht durch die Standeskanzlei im Kantonsamtsblatt veröffentlicht.
 2
-Bei Wahlen auf Bezirksebene beziehungsweise bei Wahlen und Abstimmungen auf
-regionaler Ebene erfolgt die Veröffentlichung durch das Bezirksamt beziehungsweise durch den Regionalausschuss im jeweiligen Publikationsorgan. *
+Bei Wahlen und Abstimmungen auf regionaler Ebene erfolgt die Veröffentlichung
+durch das Regionalgericht beziehungsweise durch den Regionalausschuss im jeweiligen Publikationsorgan. *
 Art. 45
 Erwahrung
 1
@@ -656,7 +651,7 @@ bisherige, mit dem neuen nicht vereinbaren Amt.
 3
 Wenn mehrere Personen gleichzeitig in eine Behörde gewählt werden, der sie nicht
 zur gleichen Zeit angehören dürfen, ist die Wahl für diejenige gültig, die bisher im
-Amt war oder bei gleichzeitiger Neuwahl mehr Stimmen auf sich vereinigt. Bei einer Ersatzwahl hat die bereits im Amte stehende Person gegenüber der neu gewähl ten den Vorrang.
+Amt war oder bei gleichzeitiger Neuwahl mehr Stimmen auf sich vereinigt. Bei einer Ersatzwahl hat die bereits im Amte stehende Person gegenüber der neu gewählten den Vorrang.
 Art. 47
 Nachwahl
 1
@@ -684,7 +679,7 @@ Art. 49
 Verfahren
 1. Einleitung, Instruktion
 1
-Der Grosse Rat leitet von Amtes wegen oder auf Anzeige hin ein Amtsenthebungs verfahren ein, wenn er von einem Amtsenthebungsgrund Kenntnis erhält.
+Der Grosse Rat leitet von Amtes wegen oder auf Anzeige hin ein Amtsenthebungsverfahren ein, wenn er von einem Amtsenthebungsgrund Kenntnis erhält.
 2
 Die Instruktion des Einleitungsbeschlusses, die Durchführung der Untersuchung
 und die Instruktion des Endentscheides obliegen der Kommission für Justiz und Sicherheit.
@@ -693,7 +688,7 @@ Art. 50
 1
 Der Sachverhalt ist von Amtes wegen zu ermitteln.
 2
-Die Bestimmungen über die Untersuchungsmittel, die Mitwirkungspflicht der Beteiligten, das rechtliche Gehör und die Akteneinsicht im Verwaltungsrechtspflegege setz finden sinngemäss Anwendung. *
+Die Bestimmungen über die Untersuchungsmittel, die Mitwirkungspflicht der Beteiligten, das rechtliche Gehör und die Akteneinsicht im Verwaltungsrechtspflegegesetz finden sinngemäss Anwendung. *
 Art. 51
 3. Amtseinstellung
 1
@@ -707,7 +702,7 @@ Rechtsmittelbelehrung versehen zu eröffnen.
 Art. 53 *
 5. Rechtsmittel
 1
-Entscheide des Grossen Rates betreffend Amtseinstellung und Amtsenthebung können innert 30 Tagen seit der Mitteilung beim Verwaltungsgericht angefochten wer den.
+Entscheide des Grossen Rates betreffend Amtseinstellung und Amtsenthebung können innert 30 Tagen seit der Mitteilung beim Verwaltungsgericht angefochten werden.
 
 15
 
@@ -769,8 +764,7 @@ Art. 57
 Unterschrift
 1
 Die stimmberechtigte Person muss ihren Namen handschriftlich und leserlich auf
-die Unterschriftenliste schreiben und zusätzlich ihre eigenhändige Unterschrift
-beifügen.
+die Unterschriftenliste schreiben und zusätzlich ihre eigenhändige Unterschrift beifügen.
 2
 Schreibunfähige stimmberechtigte Personen können die Eintragung ihres Namenszuges durch eine stimmberechtigte Person ihrer Wahl vornehmen lassen. Diese setzt
 ihre eigene Unterschrift zum Namenszug der schreibunfähigen Person und bewahrt
@@ -786,21 +780,19 @@ Die Unterschriftenlisten sind rechtzeitig vor Ablauf der Sammelfrist der oder de
 Stimmregisterführenden der Gemeinde einzureichen, in der die unterzeichnenden
 Personen stimmberechtigt sind.
 2
-Die oder der Stimmregisterführende bescheinigt, dass die unterzeichnenden Personen in der auf der Unterschriftenliste genannten Gemeinde in kantonalen Angelegenheiten stimmberechtigt sind, und gibt die Listen unverzüglich den Absendern
-zurück. Namen von Initiantinnen oder Initianten, die nicht in der Gemeinde stimm berechtigt sind, werden von der oder dem Stimmregisterführenden vorher gestrichen.
+Die oder der Stimmregisterführende bescheinigt, dass die unterzeichnenden Personen in der auf der Unterschriftenliste genannten Gemeinde in kantonalen Angelegenheiten stimmberechtigt sind, und gibt die Listen unverzüglich den Absendern zurück. Namen von Initiantinnen oder Initianten, die nicht in der Gemeinde stimmbe rechtigt sind, werden von der oder dem Stimmregisterführenden vorher gestrichen.
 3
 Die Bescheinigung muss in Worten oder Ziffern die Zahl der bescheinigten Unterschriften angeben, datiert sein, die eigenhändige Unterschrift der oder des Stimmregisterführenden aufweisen und mit dem Amtsstempel gekennzeichnet sein.
 4
 Die Stimmrechtsbescheinigung wird erteilt, wenn die unterzeichnende Person am
-Tage, an dem die Unterschriftenliste zur Bescheinigung eingereicht wird, im Stimm register eingetragen ist. Die Bescheinigung kann für mehrere Listen gesamthaft vorgenommen werden.
+Tage, an dem die Unterschriftenliste zur Bescheinigung eingereicht wird, im Stimmregister eingetragen ist. Die Bescheinigung kann für mehrere Listen gesamthaft vorgenommen werden.
 5
 Bescheinigungen, die vor der Veröffentlichung der Initiative im Kantonsamtsblatt
 ausgestellt werden, sind ungültig.
 Art. 59
 Verweigerung der Stimmrechtsbescheinigung
 1
-Die Stimmrechtsbescheinigung wird verweigert, wenn die in Artikel 57 und
-58 Absätze 1 und 4 genannten Voraussetzungen nicht erfüllt sind.
+Die Stimmrechtsbescheinigung wird verweigert, wenn die in Artikel 57 und 58 Absätze 1 und 4 genannten Voraussetzungen nicht erfüllt sind.
 
 17
 
@@ -904,7 +896,7 @@ Rückzug der Initiative
 Jede Gemeindeinitiative kann zurückgezogen werden.
 2
 Der Rückzug einer Gemeindeinitiative gilt als beschlossen, wenn der entsprechende Beschluss von so vielen Gemeinden zurückgezogen wird, dass das erforderliche
-Quorum von Artikel 12 Absatz 1 beziehungsweise 2 der Kantonsverfassung 1) nicht
+Quorum von Artikel 12 Absatz 1 beziehungsweise 2 der Kantonsverfassung1) nicht
 mehr erfüllt ist.
 1)
 
@@ -980,7 +972,7 @@ Wollt Ihr den Gegenvorschlag des Grossen Rates annehmen?
 Falls sowohl die Initiative/der Entwurf als auch der Gegenvorschlag angenommen werden: Soll die Initiative/der Entwurf oder der Gegenvorschlag in
 Kraft treten?
 2
-Das absolute Mehr wird für jede Frage getrennt ermittelt. Dabei fallen unbeantwor tete Fragen ausser Betracht.
+Das absolute Mehr wird für jede Frage getrennt ermittelt. Dabei fallen unbeantwortete Fragen ausser Betracht.
 3
 Werden sowohl die Initiative/der Entwurf als auch der Gegenvorschlag angenommen, entscheidet das Ergebnis der dritten Frage. In Kraft tritt diejenige Vorlage, die
 bei dieser Frage mehr Stimmen erreicht.
@@ -1021,9 +1013,8 @@ b)
 
 von der Gemeindeversammlung auf Antrag eines Stimmberechtigten als Motion erheblich erklärt werden.
 2
-Der Gemeindevorstand hat der nächsten ordentlichen Gemeindeversammlung,
-spätestens innert Jahresfrist, einen ausgearbeiteten Vorschlag, ein Gutachten und allenfalls einen Gegenvorschlag über ein in ihre Zuständigkeit fallendes Sachgeschäft
-zu unterbreiten.
+Der Gemeindevorstand hat der nächsten ordentlichen Gemeindeversammlung, spätestens innert Jahresfrist, einen ausgearbeiteten Vorschlag, ein Gutachten und allenfalls einen Gegenvorschlag über ein in ihre Zuständigkeit fallendes Sachgeschäft zu
+unterbreiten.
 Art. 76
 Initiative in Gemeinden ohne Gemeindeversammlung
 1
@@ -1066,7 +1057,7 @@ Unterschriftenliste
 1
 Die Zustimmung zum Referendum erfolgt durch Einzelunterschrift auf Unterschriftenlisten.
 2
-Die Unterschriftenlisten dürfen nur ein Gesetz oder einen Beschluss zum Gegen stand haben.
+Die Unterschriftenlisten dürfen nur ein Gesetz oder einen Beschluss zum Gegenstand haben.
 3
 Jede Unterschriftenliste hat folgende Angaben zu enthalten:
 a)
@@ -1127,7 +1118,7 @@ Ist das Referendum zustande gekommen, ordnet die Regierung die Volksabstimmung a
 Art. 84
 Nichtzustandekommen
 1
-Wird kein oder kein gültiges Referendum ergriffen, erklärt die Regierung das Ge setz oder den Beschluss als in Rechtskraft erwachsen. Dieser Entscheid ist im
+Wird kein oder kein gültiges Referendum ergriffen, erklärt die Regierung das Gesetz oder den Beschluss als in Rechtskraft erwachsen. Dieser Entscheid ist im
 Kantonsamtsblatt zu veröffentlichen.
 
 5.2. GEMEINDEREFERENDUM
@@ -1195,7 +1186,6 @@ Wird das dringliche Gesetz vom Volke abgelehnt, tritt es sofort ausser Kraft.
 3
 Ein dringlich erklärtes Gesetz, das in der Volksabstimmung nicht angenommen
 wird, kann nicht erneuert werden.
-
 25
 
 150.100
@@ -1211,7 +1201,7 @@ Petition
 1
 Petitionen gemäss Artikel 33 der Bundesverfassung1) sind schriftlich einzureichen.
 2
-Ist die Eingabe nach Form und Inhalt nicht ordnungswidrig, so fasst die angegan gene Behörde einen Beschluss darüber, ob und gegebenenfalls wie sie ihr Folge leisten will. Andernfalls nimmt sie lediglich von ihrem Eingang Kenntnis.
+Ist die Eingabe nach Form und Inhalt nicht ordnungswidrig, so fasst die angegangene Behörde einen Beschluss darüber, ob und gegebenenfalls wie sie ihr Folge leisten will. Andernfalls nimmt sie lediglich von ihrem Eingang Kenntnis.
 3
 Die Personen, welche eine Petition eingereicht haben, sind über die Behandlung
 der Eingabe in geeigneter Form zu orientieren.
@@ -1273,9 +1263,7 @@ Stellt die Beschwerdeinstanz auf Beschwerde oder von Amtes wegen Unregelmässigk
 Liegen Unregelmässigkeiten vor, die nach Art oder Umfang geeignet waren, das
 Resultat wesentlich zu beeinflussen, so berichtigt die Beschwerdeinstanz das Ergebnis oder hebt die Wahl oder Abstimmung auf.
 3
-Die Beschwerdeinstanz weist Beschwerden ohne nähere Prüfung ab, wenn die
-gerügten Unregelmässigkeiten weder nach ihrer Art noch nach ihrem Umfang dazu
-geeignet waren, das Resultat der Wahl oder Abstimmung wesentlich zu beeinflussen.
+Die Beschwerdeinstanz weist Beschwerden ohne nähere Prüfung ab, wenn die gerügten Unregelmässigkeiten weder nach ihrer Art noch nach ihrem Umfang dazu ge eignet waren, das Resultat der Wahl oder Abstimmung wesentlich zu beeinflussen.
 Art. 101
 Weitere Verfahrensvorschriften
 1
@@ -1289,8 +1277,8 @@ Art. 102
 Weiterzug ans Verwaltungsgericht
 1
 Entscheide der Regierung, des Grossen Rates und der zuständigen grossrätlichen
-Kommission sowie der Behörden der Bezirke, Regionen und Gemeinden unterliegen
-der Beschwerde wegen Verletzung von politischen Rechten an das Verwaltungsge richt. *
+Kommission sowie der Behörden der Regionalgerichte, Regionen und Gemeinden
+unterliegen der Beschwerde wegen Verletzung von politischen Rechten an das Verwaltungsgericht. *
 
 27
 
@@ -1351,12 +1339,28 @@ Art. 109
 Übergangsbestimmungen
 1
 Dieses Gesetz gilt auch für hängige Verfahren. Soweit die Behörde oder Verwaltungsstelle mit einer Angelegenheit bereits befasst ist, bleibt ihre Zuständigkeit bestehen.
+Art. 109a * Regionalgerichtswahlen im Jahr 2016
+1
+Die Stimmberechtigten der jeweiligen Region wählen in getrennten Wahlgängen:
+a)
+die Präsidentin oder den Präsidenten;
+b)
+die Vizepräsidentin oder den Vizepräsidenten im Voll- oder Hauptamt;
+c)
+die hauptamtlichen Richterinnen und Richter;
+d)
+die übrigen Richterinnen und Richter.
+2
+Die Verwaltungskommission des zuständigen Bezirksgerichts sowie das zuständige
+Bezirksamt sind für die ordnungsgemässe Durchführung der Regionalgerichtswahlen für die Amtsperiode 2017-2020 verantwortlich.
+3
+Die Bestimmungen dieses Gesetzes sind sinngemäss anwendbar.
 Art. 110
 Referendum und In-Kraft-Treten
 1
 Dieses Gesetz untersteht dem fakultativen Referendum.
 2
-Es wird nach der Genehmigung durch den Bund 1) von der Regierung in Kraft 2) gesetzt.
+Es wird nach der Genehmigung durch den Bund 1) von der Regierung in Kraft2) gesetzt.
 
 1)
 2)
@@ -1684,6 +1688,36 @@ Beschluss
 18.08.2015
 18.08.2015
 18.08.2015
+02.02.2016
+02.02.2016
+02.02.2016
+02.02.2016
+02.02.2016
+02.02.2016
+02.02.2016
+02.02.2016
+02.02.2016
+02.02.2016
+02.02.2016
+02.02.2016
+02.02.2016
+02.02.2016
+02.02.2016
+02.02.2016
+02.02.2016
+02.02.2016
+02.02.2016
+02.02.2016
+02.02.2016
+02.02.2016
+02.02.2016
+02.02.2016
+02.02.2016
+02.02.2016
+02.02.2016
+02.02.2016
+02.02.2016
+02.02.2016
 
 Inkrafttreten
 01.01.2016
@@ -1695,6 +1729,36 @@ Inkrafttreten
 01.01.2016
 01.01.2016
 01.01.2016
+01.02.2016
+01.02.2016
+01.02.2016
+01.02.2016
+01.02.2016
+01.02.2016
+01.02.2016
+01.02.2016
+01.02.2016
+01.02.2016
+01.02.2016
+01.02.2016
+01.02.2016
+01.02.2016
+01.02.2016
+01.02.2016
+01.02.2016
+01.02.2016
+01.02.2016
+01.02.2016
+01.02.2016
+01.02.2016
+01.02.2016
+01.02.2016
+01.02.2016
+01.02.2016
+01.02.2016
+01.02.2016
+01.02.2016
+01.02.2016
 
 Element
 Art. 105
@@ -1706,6 +1770,36 @@ Art. 95 Abs. 4
 Art. 97 Abs. 1
 Art. 97 Abs. 1, a)
 Art. 97 Abs. 1, b)
+Art. 1 Abs. 1, a)
+Art. 2 Abs. 1
+Art. 2 Abs. 2
+Art. 8 Abs. 1
+Art. 15 Abs. 1, a)
+Art. 15 Abs. 1, b)
+Art. 16 Abs. 1, b)
+Art. 17 Abs. 3
+Titel 2.2.a
+Art. 19a Abs. 1
+Art. 19b Abs. 1
+Art. 19e Abs. 1
+Art. 19f Abs. 1
+Art. 19g Abs. 1
+Art. 19h Abs. 2
+Art. 19i Abs. 1
+Art. 19j Abs. 1
+Art. 20 Abs. 1, b)
+Art. 21 Abs. 1, c)
+Art. 25
+Art. 36 Abs. 1, b)
+Art. 36 Abs. 4
+Art. 37 Abs. 2
+Art. 41 Abs. 1, b)
+Art. 42 Abs. 1
+Art. 43 Abs. 2
+Art. 43 Abs. 3
+Art. 44 Abs. 2
+Art. 102 Abs. 1
+Art. 109a
 
 Änderung
 Titel geändert
@@ -1716,6 +1810,36 @@ aufgehoben
 eingefügt
 geändert
 eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 eingefügt
 
 AGS Fundstelle
@@ -1728,6 +1852,36 @@ AGS Fundstelle
 2015-033
 2015-033
 2015-033
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
 
 31
 
@@ -1737,54 +1891,326 @@ AGS Fundstelle
 Element
 Erlass
 Art. 1 Abs. 1, a)
+Art. 1 Abs. 1, a)
 Art. 1 Abs. 1, c)
 Art. 2 Abs. 1
+Art. 2 Abs. 1
+Art. 2 Abs. 2
 Art. 2 Abs. 3
+Art. 8 Abs. 1
 Art. 8 Abs. 1
 Art. 8 Abs. 2
 Art. 9 Abs. 1
 Art. 10 Abs. 2
 Art. 11 Abs. 2
 Art. 15 Abs. 1, a)
+Art. 15 Abs. 1, a)
+Art. 15 Abs. 1, b)
 Art. 15 Abs. 1, b)
 Art. 15 Abs. 1, c)
 Art. 15 Abs. 1, d)
 Art. 16 Abs. 1, a)
 Art. 16 Abs. 1, a)
+Art. 16 Abs. 1, b)
 Art. 16 Abs. 1, c)
 Art. 16 Abs. 1, d)
+Art. 17 Abs. 3
+Titel 2.2.a
 Titel 2.2.a
 Art. 19a
+Art. 19a Abs. 1
 Art. 19b
+Art. 19b Abs. 1
 Art. 19c
 Art. 19d
 Art. 19e
+Art. 19e Abs. 1
 Art. 19f
+Art. 19f Abs. 1
 Art. 19g
+Art. 19g Abs. 1
 Art. 19h
+Art. 19h Abs. 2
 Art. 19i
+Art. 19i Abs. 1
 Art. 19j
+Art. 19j Abs. 1
+Art. 20 Abs. 1, b)
 Art. 20 Abs. 1, b)
 Art. 20 Abs. 1, c)
 Art. 20 Abs. 1, d)
 Art. 21 Abs. 1, c)
+Art. 21 Abs. 1, c)
 Art. 21 Abs. 1, d)
+Art. 25
 Art. 25
 Art. 26
 Art. 26 Abs. 1
 Art. 26 Abs. 2
 Art. 36 Abs. 1
 Art. 36 Abs. 1, b)
+Art. 36 Abs. 1, b)
+
+32
+
+Beschluss
+17.06.2005
+13.01.2015
+02.02.2016
+13.01.2015
+13.01.2015
+02.02.2016
+02.02.2016
+13.01.2015
+13.01.2015
+02.02.2016
+13.01.2015
+13.01.2015
+13.01.2015
+06.12.2006
+13.01.2015
+02.02.2016
+13.01.2015
+02.02.2016
+13.01.2015
+13.01.2015
+18.04.2012
+13.01.2015
+02.02.2016
+13.01.2015
+13.01.2015
+02.02.2016
+27.08.2010
+02.02.2016
+27.08.2010
+02.02.2016
+27.08.2010
+02.02.2016
+27.08.2010
+27.08.2010
+27.08.2010
+02.02.2016
+27.08.2010
+02.02.2016
+27.08.2010
+02.02.2016
+27.08.2010
+02.02.2016
+27.08.2010
+02.02.2016
+27.08.2010
+02.02.2016
+13.01.2015
+02.02.2016
+13.01.2015
+13.01.2015
+13.01.2015
+02.02.2016
+13.01.2015
+13.01.2015
+02.02.2016
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+02.02.2016
+
+Inkrafttreten
+01.01.2006
+01.01.2016
+01.02.2016
+01.01.2016
+01.01.2016
+01.02.2016
+01.02.2016
+01.01.2016
+01.01.2016
+01.02.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.04.2007
+01.01.2016
+01.02.2016
+01.01.2016
+01.02.2016
+01.01.2016
+01.01.2016
+01.08.2012
+01.01.2016
+01.02.2016
+01.01.2016
+01.01.2016
+01.02.2016
+01.01.2011
+01.02.2016
+01.01.2011
+01.02.2016
+01.01.2011
+01.02.2016
+01.01.2011
+01.01.2011
+01.01.2011
+01.02.2016
+01.01.2011
+01.02.2016
+01.01.2011
+01.02.2016
+01.01.2011
+01.02.2016
+01.01.2011
+01.02.2016
+01.01.2011
+01.02.2016
+01.01.2016
+01.02.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.02.2016
+01.01.2016
+01.01.2016
+01.02.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.02.2016
+
+Änderung
+Erstfassung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+aufgehoben
+Titel geändert
+Titel geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+
+AGS Fundstelle
+2015-005
+2016-001
+2015-005
+2015-005
+2016-001
+2016-001
+2015-005
+2015-005
+2016-001
+2015-005
+2015-005
+2015-005
+2006, 4883
+2015-005
+2016-001
+2015-005
+2016-001
+2015-005
+2015-005
+2015-005
+2016-001
+2015-005
+2015-005
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2015-005
+2016-001
+2015-005
+2015-005
+2015-005
+2016-001
+2015-005
+2015-005
+2016-001
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2016-001
+
+150.100
+Element
 Art. 36 Abs. 1, c)
 Art. 36 Abs. 1, d)
 Art. 36 Abs. 3
 Art. 36 Abs. 4
+Art. 36 Abs. 4
 Art. 37 Abs. 2
+Art. 37 Abs. 2
+Art. 41 Abs. 1, b)
 Art. 41 Abs. 1, c)
 Art. 41 Abs. 1, d)
 Art. 42 Abs. 1
+Art. 42 Abs. 1
+Art. 43 Abs. 2
 Art. 43 Abs. 2
 Art. 43 Abs. 3
+Art. 43 Abs. 3
+Art. 44 Abs. 2
 Art. 44 Abs. 2
 Art. 46 Abs. 1
 Art. 50 Abs. 2
@@ -1796,61 +2222,37 @@ Art. 74 Abs. 1
 Art. 95 Abs. 4
 Art. 97 Abs. 1
 Art. 97 Abs. 1, a)
-
-32
+Art. 97 Abs. 1, b)
+Art. 101 Abs. 2
+Art. 102 Abs. 1
+Art. 102 Abs. 1
+Art. 102 Abs. 2
+Art. 105
+Art. 105 Abs. 1
+Art. 105 Abs. 2
+Art. 106 Abs. 1
+Art. 107
+Art. 109a
 
 Beschluss
-17.06.2005
 13.01.2015
 13.01.2015
 13.01.2015
 13.01.2015
+02.02.2016
+13.01.2015
+02.02.2016
+02.02.2016
 13.01.2015
 13.01.2015
 13.01.2015
+02.02.2016
 13.01.2015
-06.12.2006
+02.02.2016
 13.01.2015
+02.02.2016
 13.01.2015
-13.01.2015
-13.01.2015
-18.04.2012
-13.01.2015
-13.01.2015
-13.01.2015
-27.08.2010
-27.08.2010
-27.08.2010
-27.08.2010
-27.08.2010
-27.08.2010
-27.08.2010
-27.08.2010
-27.08.2010
-27.08.2010
-27.08.2010
-13.01.2015
-13.01.2015
-13.01.2015
-13.01.2015
-13.01.2015
-13.01.2015
-13.01.2015
-13.01.2015
-13.01.2015
-13.01.2015
-13.01.2015
-13.01.2015
-13.01.2015
-13.01.2015
-13.01.2015
-13.01.2015
-13.01.2015
-13.01.2015
-13.01.2015
-13.01.2015
-13.01.2015
-13.01.2015
+02.02.2016
 13.01.2015
 31.08.2006
 31.08.2006
@@ -1861,59 +2263,37 @@ Beschluss
 18.08.2015
 18.08.2015
 18.08.2015
+18.08.2015
+31.08.2006
+13.01.2015
+02.02.2016
+31.08.2006
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+02.02.2016
 
 Inkrafttreten
-01.01.2006
 01.01.2016
 01.01.2016
 01.01.2016
 01.01.2016
+01.02.2016
+01.01.2016
+01.02.2016
+01.02.2016
 01.01.2016
 01.01.2016
 01.01.2016
+01.02.2016
 01.01.2016
-01.04.2007
+01.02.2016
 01.01.2016
+01.02.2016
 01.01.2016
-01.01.2016
-01.01.2016
-01.08.2012
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
+01.02.2016
 01.01.2016
 01.01.2007
 01.01.2007
@@ -1924,44 +2304,23 @@ Inkrafttreten
 01.01.2016
 01.01.2016
 01.01.2016
+01.01.2016
+01.01.2007
+01.01.2016
+01.02.2016
+01.01.2007
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.02.2016
 
 Änderung
-Erstfassung
-geändert
-geändert
 geändert
 aufgehoben
 geändert
 geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-aufgehoben
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-aufgehoben
-geändert
-aufgehoben
-Titel geändert
-Titel geändert
 geändert
 geändert
 geändert
@@ -1972,7 +2331,6 @@ geändert
 geändert
 geändert
 geändert
-aufgehoben
 geändert
 geändert
 geändert
@@ -1987,93 +2345,8 @@ geändert
 eingefügt
 geändert
 eingefügt
-
-AGS Fundstelle
-2015-005
-2015-005
-2015-005
-2015-005
-2015-005
-2015-005
-2015-005
-2015-005
-2006, 4883
-2015-005
-2015-005
-2015-005
-2015-005
-2015-005
-2015-005
-2015-005
-2015-005
-2015-005
-2015-005
-2015-005
-2015-005
-2015-005
-2015-005
-2015-005
-2015-005
-2015-005
-2015-005
-2015-005
-2015-005
-2015-005
-2015-005
-2015-005
-2015-005
-2015-005
-2015-005
-2015-005
-2015-005
-2015-005
-2015-005
-2006, 3308
-2006, 3308
-2015-005
-2015-005
-2015-005
-2015-005
-2015-033
-2015-033
-2015-033
-
-150.100
-Element
-Art. 97 Abs. 1, b)
-Art. 101 Abs. 2
-Art. 102 Abs. 1
-Art. 102 Abs. 2
-Art. 105
-Art. 105 Abs. 1
-Art. 105 Abs. 2
-Art. 106 Abs. 1
-Art. 107
-
-Beschluss
-18.08.2015
-31.08.2006
-13.01.2015
-31.08.2006
-13.01.2015
-13.01.2015
-13.01.2015
-13.01.2015
-13.01.2015
-
-Inkrafttreten
-01.01.2016
-01.01.2007
-01.01.2016
-01.01.2007
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-
-Änderung
 eingefügt
+geändert
 geändert
 geändert
 geändert
@@ -2082,16 +2355,47 @@ geändert
 aufgehoben
 geändert
 aufgehoben
+eingefügt
 
 AGS Fundstelle
+2015-005
+2015-005
+2015-005
+2015-005
+2016-001
+2015-005
+2016-001
+2016-001
+2015-005
+2015-005
+2015-005
+2016-001
+2015-005
+2016-001
+2015-005
+2016-001
+2015-005
+2016-001
+2015-005
+2006, 3308
+2006, 3308
+2015-005
+2015-005
+2015-005
+2015-005
+2015-033
+2015-033
+2015-033
 2015-033
 2006, 3308
 2015-005
+2016-001
 2006, 3308
 2015-005
 2015-005
 2015-005
 2015-005
 2015-005
+2016-001
 
 33
