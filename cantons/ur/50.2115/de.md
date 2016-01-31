@@ -1,205 +1,199 @@
 ---
 jurisdiction: "UR"
 number: "50.2115"
-title: "REGLEMENT über die Beschränkung der Schifffahrt und des Surfersports"
+title: "Reglement über die Beschränkung der Schifffahrt und des Surfersports"
 lang: "de"
-version: "2014-07-01"
-source: "https://www.lexfind.ch/tolv/86492/de"
+version: "2016-02-01"
+source: "https://rechtsbuch.ur.ch/api/de/texts_of_law/50.2115/versions/693/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17589"
-format: "pdf"
+format: "lexwork"
 ---
 
 50.2115
-REGLEMENT
-über die Beschränkung der Schifffahrt und des Surfersports
-(vom 14. Oktober 2003 1 ; Stand am 1. Juli 2014)
+
+Reglement<br>über die Beschränkung der Schifffahrt und des Surfersports
+
+Vom 14.10.2003 (Stand 01.02.2016)
 
 Der Regierungsrat des Kantons Uri,
-gestützt auf Artikel 3 Absatz 2 Ziffer 4 und Artikel 10 Ziffer 3 der kantonalen
-Vollziehungsverordnung vom 11. November 1981 zum Bundesgesetz über
-die Binnenschiffahrt 2 ,
+
+gestützt auf Artikel 3 Absatz 2 Ziffer 3 und 4 sowie Artikel 10 Ziffer 3 der kantonalen Vollziehungsverordnung vom 11. November 1981 zum Bundesgesetz über die Binnenschifffahrt (RB 50.2111), \*
+
 beschliesst:
-1. Abschnitt:
 
-Verbotszonen
+# 1 Verbotszonen
 
-Artikel 1 3
+###### Artikel 1 \* Gegenstand und Zweck
 
-Gegenstand und Zweck
+<sup>1</sup> Zur Beschränkung der Schifffahrt und des Surfersports sowie zum Schutz vor Steinschlag begründet und regelt dieses Reglement folgende Verbotszonen:
 
-Zur Beschränkung der Schifffahrt und des Surfersports sowie zum Schutz
-vor Steinschlag begründet und regelt dieses Reglement folgende Verbotszonen:
-a) Isleten, Isenthal/Bauen;
-b) Strandbad Flüelen;
-c) Felssturzgebiet Harderband, Bauen;
-d) Gruonbachstrand Flüelen.
-Artikel 2
+- a) Isleten, Isenthal / Bauen
+- b) Strandbad Flüelen
+- c) Felssturzgebiet Harderband, Bauen
+- d) Gruonbachstrand Flüelen
+- e) \* südlich der Linie Schiltegg zum Gruonbach
+- f) \* ördlich der Linie im Bereich Rütli zur gegenüberliegenden Uferseite auf dem urnerischen Gebiet
 
-Gebietsbezeichnung
+###### Artikel 2 Gebietsbezeichnung
 
-1 Als Verbotszone in der Isleten gilt die Liegewiese im Gebiet der Korporati-
+<sup>1</sup> Als Verbotszone in der Isleten gilt die Liegewiese im Gebiet der Korporation Uri. Die Verbotszone erfasst auch den zwanzig Meter breiten Seestreifen, der ihr vorgelagert ist.
 
-on Uri. Die Verbotszone erfasst auch den zwanzig Meter breiten Seestreifen, der ihr vorgelagert ist.
-2 Als Verbotszone Strandbad Flüelen gilt das Gebiet des Strandbades an
-der Seestrasse in Flüelen. Die Verbotszone erfasst auch den zwanzig Meter
-breiten Seestreifen, der dem Strandbad vorgelagert ist.
+<sup>2</sup> Als Verbotszone Strandbad Flüelen gilt das Gebiet des Strandbades an der Seestrasse in Flüelen. Die Verbotszone erfasst auch den zwanzig Meter breiten Seestreifen, der dem Strandbad vorgelagert ist.
 
-___________
-1
+<sup>3</sup> Als Verbotszone Harderband gilt das Gebiet im Felssturzbereich Harderband.
 
-AB vom 31. Oktober 2003.
-RB 50.2111
-3
-Fassung gemäss RRB vom 27. Mai 2014, in Kraft gesetzt auf den 1. Juli 2014 (AB vom
-6. Juni 2014).
-2
+<sup>3a</sup> Als Verbotszone Gruonbachstrand Flüelen gilt die Linie zwischen den Koordinaten 690210/196844 zu 690190/196991. \*
 
-1
+<sup>3b</sup> Verbotszonen südlich der Linie Schiltegg (Koordination 688025/196700) zum Gruonbach (Koordinaten 690150/196750) und nördllich der Linie im Bereich Rütli (Koordinaten 687875/202000) zur gegenüberliegenden Uferseite auf dem urnerischen Gebiet (Koordinaten 689460/202000) gelten ausschliesslich für Drachensegler (Kitesurfer). \*
 
-50.2115
-3 Als Verbotszone Harderband gilt das Gebiet im Felssturzbereich Harder-
+<sup>4</sup> Die in Absatz 1 bis 3b erwähnten Verbotszonen sind im Anhang planlich dargestellt. Die Pläne sind Bestandteil des Reglements. \*
 
-band.
-3a Als
+# 2 Verhaltensvorschriften
 
-Verbotszone Gruonbachstrand Flüelen gilt die Linie zwischen den
-Koordinaten 690210/196844 zu 690190/196991. 4
-4 Die in Absatz 1 bis 3a erwähnten Verbotszonen sind im Anhang planlich
-dargestellt. Diese Pläne sind Bestandteil des Reglements. 5
-2. Abschnitt:
+###### Artikel 3 Allgemeine Verhaltensregeln
 
-Verhaltensvorschriften
+<sup>1</sup> Die Schifffahrt, der Surfersport und das Drachensegeln (Kitesurfen) sind, namentlich im Bereich der Verbotszonen, schonungs- und rücksichtsvoll gegenüber anderen Erholungssuchenden und gegenüber der Natur auszuüben. \*
 
-Artikel 3
+<sup>1a</sup> Der einzige Start- / Landeplatz für Drachensegler (Kitesurfer) am Ufer des Urnersees befindet sich auf dem Delta nördlich des Isenthalerbachs in Isleten. \*
 
-Allgemeine Verhaltensregeln
+<sup>1b</sup> Drachenseglern (Kitesurfern) ist es untersagt, zwischen dem 15. Juni und dem 31. August den Start- / Landeplatz im Delta des Isenthalerbachs in Isleten zum Starten und Landen zu benutzen. \*
 
-1 Die Schifffahrt und der Surfersport sind, namentlich im Bereich der Ver-
+<sup>2</sup> Weitergehende Schutzvorschriften im Interesse des Natur- und Heimatschutzes bleiben vorbehalten.
 
-botszonen, schonungs- und rücksichtsvoll gegenüber anderen Erholungssuchenden und gegenüber der Natur auszuüben.
-2 Weitergehende Schutzvorschriften im Interesse des Natur- und Heimatschutzes bleiben vorbehalten.
-Artikel 4
+###### Artikel 4 Verbotszone Isleten
 
-Verbotszone Isleten
+<sup>1</sup> Es ist untersagt, in der Zeit vom 1. Juni bis 30. September in der Verbotszone Isleten Schiffe, Surfbretter und Drachensegelbretter zu lagern, zu wassern und an Land zu nehmen oder sich dort mit solchen aufzuhalten.
 
-Es ist untersagt, in der Zeit vom 1. Juni bis 30. September in der Verbotszone Isleten Schiffe, Surfbretter und Drachensegelbretter zu lagern, zu wassern und an Land zu nehmen oder sich dort mit solchen aufzuhalten.
-Artikel 5
+###### Artikel 5 Verbotszone Strandbad Flüelen
 
-Verbotszone Strandbad Flüelen
+<sup>1</sup> Es ist untersagt, in der Zeit vom 1. Juni bis 30. September in der Verbotszone Strandbad Flüelen Schiffe, Surfbretter und Drachensegelbretter zu lagern, zu wassern und an Land zu nehmen oder sich dort mit solchen aufzuhalten.
 
-Es ist untersagt, in der Zeit vom 1. Juni bis 30. September in der Verbotszone Strandbad Flüelen Schiffe, Surfbretter und Drachensegelbretter zu lagern, zu wassern und an Land zu nehmen oder sich dort mit solchen aufzuhalten.
-Artikel 6
+###### Artikel 6 Verbotszone Harderband
 
-Verbotszone Harderband
+<sup>1</sup> Es ist untersagt, in der Verbotszone Harderband zu schwimmen, zu tauchen oder sich dort mit Schiffen, Surfbrettern oder Drachensegelbrettern und dergleichen aufzuhalten.
 
-Es ist untersagt, in der Verbotszone Harderband zu schwimmen, zu tauchen
-oder sich dort mit Schiffen, Surfbrettern oder Drachensegelbrettern und dergleichen aufzuhalten.
+###### Artikel 6a \* Verbotszone Gruonbachstrand
 
-___________
-4
+<sup>1</sup> Es ist untersagt, in der Verbotszone Gruonbachstrand Schiffe, Surfbretter und Drachensegelbretter zu lagern, zu wassern und an Land zu nehmen oder sich dort mit solchen aufzuhalten.
 
-Eingefügt durch RRB vom 27. Mai 2014, in Kraft gesetzt auf den 1. Juli 2014 (AB vom
-6. Juni 2014).
-5
-Fassung gemäss RRB vom 27. Mai 2014, in Kraft gesetzt auf den 1. Juli 2014 (AB vom
-6. Juni 2014).
+<sup>2</sup> Von diesem Verbot ausgenommen sind diejenigen Schiffe, welche auf den in der Verbotszone liegenden, bewilligten Standplätzen stationiert sind. Diese haben die bewilligten Standplätze auf direktem Weg anzusteuern oder zu verlassen.
 
-2
+# 3 Vollzugs- und Schlussbestimmungen
 
-50.2115
-Artikel 6a 6
+###### Artikel 7 Kennzeichnung
 
-Verbotszone Gruonbachstrand
+<sup>1</sup> Das Amt für Strassen- und Schiffsverkehr hat die Verbotszonen mit dem Hinweis auf die Verhaltensvorschriften im Gelände durch bauliche Massnahmen oder auf eine andere Weise zu kennzeichnen.
 
-1 Es ist untersagt, in der Verbotszone Gruonbachstrand Schiffe, Surfbretter
+<sup>2</sup> Liegt die Verbotszone im überwiegenden Interesse eines oder einer Dritten, hat dieser oder diese die Kosten zu tragen.
 
-und Drachensegelbretter zu lagern, zu wassern und an Land zu nehmen
-oder sich dort mit solchen aufzuhalten.
-2 Von diesem Verbot ausgenommen sind diejenigen Schiffe, welche auf den
-in der Verbotszone liegenden, bewilligten Standplätzen stationiert sind. Diese haben die bewilligten Standplätze auf direktem Weg anzusteuern oder zu
-verlassen.
-3. Abschnitt:
+###### Artikel 8 Strafbestimmung
 
-Vollzugs- und Schlussbestimmungen
+<sup>1</sup> Wer diesem Reglement zuwiderhandelt, wird gestützt auf Artikel 48 des Bundesgesetzes über die Binnenschifffahrt (SR 747.201) bestraft.
 
-Artikel 7
+<sup>2</sup> Das Verfahren richtet sich nach den Bestimmungen der Strafrechtspflege. \*
 
-Kennzeichnung
+###### Artikel 9 Vollzug
 
-1 Das Amt für Strassen- und Schiffsverkehr hat die Verbotszonen mit dem
+<sup>1</sup> Die Sicherheitsdirektion vollzieht dieses Reglement.
 
-Hinweis auf die Verhaltensvorschriften im Gelände durch bauliche Massnahmen oder auf eine andere Weise zu kennzeichnen.
-2 Liegt die Verbotszone im überwiegenden Interesse eines oder einer Dritten, hat dieser oder diese die Kosten zu tragen.
-Artikel 8
+###### Artikel 10 Aufhebung bisherigen Rechts
 
-Strafbestimmung
+<sup>1</sup> Das Reglement vom 14. Mai 1984 über die Beschränkung der Schifffahrt und des Surfersports wird aufgehoben.
 
-1 Wer diesem Reglement zuwiderhandelt, wird gestützt auf Artikel 48 des
+###### Artikel 11 Inkrafttreten
 
-Bundesgesetzes über die Binnenschifffahrt 7 bestraft.
-2 Das Verfahren richtet sich nach den Bestimmungen der Strafrechtspflege. 8
-Artikel 9
+<sup>1</sup> Dieses Reglement tritt am 1. November 2003 in Kraft.
 
-Vollzug
+# A1 Anhang 1: Plan Verbotszone Isleten
 
-Die Sicherheitsdirektion vollzieht dieses Reglement.
-Artikel 10
+###### Artikel A1-1 \*
 
-Aufhebung bisherigen Rechts
+<sup>1</sup> Plan Verbotszone Isleten:
 
-Das Reglement vom 14. Mai 1984 über die Beschränkung der Schifffahrt
-und des Surfersports 9 wird aufgehoben.
+[Bild]
 
-___________
-6
+# A2 Anhang 2: Plan Verbotszone Strandbad Flüelen
 
-Eingefügt durch RRB vom 27. Mai 2014, in Kraft gesetzt auf den 1. Juli 2014 (AB vom
-6. Juni 2014).
-7
-SR 747.201
-8
-Fassung gemäss RRB vom 27. Mai 2014, in Kraft gesetzt auf den 1. Juli 2014 (AB vom
-6. Juni 2014).
-9
-RB 50.2115
+###### Artikel A2-1 \*
 
-3
+<sup>1</sup> Plan Verbotszone Strandbad Flüelen:
 
-50.2115
-Artikel 11
+[Bild]
 
-Inkrafttreten
+# A3 Anhang 3: Plan Verbotszone Harderband
 
-Dieses Reglement tritt am 1. November 2003 in Kraft.
+###### Artikel A3-1 \*
 
-Im Namen des Regierungsrates
-Frau Landammann: Dr. Gabi Huber
-Der Kanzleidirektor: Dr. Peter Huber
+<sup>1</sup> Plan Verbotszone Harderband:
 
-Anhänge
-– Plan Verbotszone Isleten (Anhang 1)
-– Plan Verbotszone Strandbad Flüelen (Anhang 2)
-– Plan Verbotszone Harderband (Anhang 3)
-– Plan Verbotszone Gruonbachstrand (Anhang 4)
+[Bild]
 
-4
+# A4 Anhang 4: Plan Verbotszone Gruonbachstrand \*
 
-50.2115
-Plan Verbotszone Isleten (Anhang 1)
+###### Artikel A4-1 \*
 
-5
+<sup>1</sup> Plan Verbotszone Gruonbachstrand:
 
-50.2115
-Plan Verbotszone Strandbad Flüelen (Anhang 2)
+[Bild]
 
-6
+# A5 Anhang 5: Planung Verbotszone Drachensegeln (Kitesurfen) \*
 
-50.2115
-Plan Verbotszone Harderband (Anhang 3)
+###### Artikel A5-1 \*
 
-7
+<sup>1</sup> Planung Verbotszone Drachensegeln (Kitesurfen):
 
-50.2115
-Plan Verbotszone Gruonbachstrand (Anhang 4)
+[Bild]
 
-8
+AB 31.10.2003
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | CRS Fundstelle |
+|---|---|---|---|---|
+| 14.10.2003 | 01.11.2003 | Erlass | Erstfassung | AB 31.10.2003 |
+| 27.05.2014 | 01.07.2014 | Artikel 1 | totalrevidiert | AB 06.06.2014 |
+| 27.05.2014 | 01.07.2014 | Artikel 2 Abs. 3a | eingefügt | AB 06.06.2014 |
+| 27.05.2014 | 01.07.2014 | Artikel 6a | eingefügt | AB 06.06.2014 |
+| 27.05.2014 | 01.07.2014 | Artikel 8 Abs. 2 | geändert | AB 06.06.2014 |
+| 27.05.2014 | 01.07.2014 | Titel A4 | eingefügt | AB 06.06.2014 |
+| 27.05.2014 | 01.07.2014 | Artikel A4-1 | eingefügt | AB 06.06.2014 |
+| 19.01.2016 | 01.02.2016 | Artikel 1 Abs. 1, e) | eingefügt | AB 06.06.2014 |
+| 19.01.2016 | 01.02.2016 | Artikel 1 Abs. 1, f) | eingefügt | AB 06.06.2014 |
+| 19.01.2016 | 01.02.2016 | Artikel 2 Abs. 3b | eingefügt | AB 06.06.2014 |
+| 19.01.2016 | 01.02.2016 | Artikel 2 Abs. 4 | eingefügt | AB 06.06.2014 |
+| 19.01.2016 | 01.02.2016 | Ingress | geändert | AB 29.01.2016 |
+| 19.01.2016 | 01.02.2016 | Artikel 3 Abs. 1 | geändert | AB 29.01.2016 |
+| 19.01.2016 | 01.02.2016 | Artikel 3 Abs. 1a | eingefügt | AB 29.01.2016 |
+| 19.01.2016 | 01.02.2016 | Artikel 3 Abs. 1b | eingefügt | AB 29.01.2016 |
+| 19.01.2016 | 01.02.2016 | Artikel A1-1 | totalrevidiert | AB 29.01.2016 |
+| 19.01.2016 | 01.02.2016 | Artikel A2-1 | totalrevidiert | AB 29.01.2016 |
+| 19.01.2016 | 01.02.2016 | Artikel A3-1 | totalrevidiert | AB 29.01.2016 |
+| 19.01.2016 | 01.02.2016 | Artikel A4-1 | totalrevidiert | AB 29.01.2016 |
+| 19.01.2016 | 01.02.2016 | Titel A5 | eingefügt | AB 29.01.2016 |
+| 19.01.2016 | 01.02.2016 | Artikel A5-1 | eingefügt | AB 29.01.2016 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | CRS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 14.10.2003 | 01.11.2003 | Erstfassung | AB 31.10.2003 |
+| Ingress | 19.01.2016 | 01.02.2016 | geändert | AB 29.01.2016 |
+| Artikel 1 | 27.05.2014 | 01.07.2014 | totalrevidiert | AB 06.06.2014 |
+| Artikel 1 Abs. 1, e) | 19.01.2016 | 01.02.2016 | eingefügt | AB 06.06.2014 |
+| Artikel 1 Abs. 1, f) | 19.01.2016 | 01.02.2016 | eingefügt | AB 06.06.2014 |
+| Artikel 2 Abs. 3a | 27.05.2014 | 01.07.2014 | eingefügt | AB 06.06.2014 |
+| Artikel 2 Abs. 3b | 19.01.2016 | 01.02.2016 | eingefügt | AB 06.06.2014 |
+| Artikel 2 Abs. 4 | 19.01.2016 | 01.02.2016 | eingefügt | AB 06.06.2014 |
+| Artikel 3 Abs. 1 | 19.01.2016 | 01.02.2016 | geändert | AB 29.01.2016 |
+| Artikel 3 Abs. 1a | 19.01.2016 | 01.02.2016 | eingefügt | AB 29.01.2016 |
+| Artikel 3 Abs. 1b | 19.01.2016 | 01.02.2016 | eingefügt | AB 29.01.2016 |
+| Artikel 6a | 27.05.2014 | 01.07.2014 | eingefügt | AB 06.06.2014 |
+| Artikel 8 Abs. 2 | 27.05.2014 | 01.07.2014 | geändert | AB 06.06.2014 |
+| Artikel A1-1 | 19.01.2016 | 01.02.2016 | totalrevidiert | AB 29.01.2016 |
+| Artikel A2-1 | 19.01.2016 | 01.02.2016 | totalrevidiert | AB 29.01.2016 |
+| Artikel A3-1 | 19.01.2016 | 01.02.2016 | totalrevidiert | AB 29.01.2016 |
+| Titel A4 | 27.05.2014 | 01.07.2014 | eingefügt | AB 06.06.2014 |
+| Artikel A4-1 | 27.05.2014 | 01.07.2014 | eingefügt | AB 06.06.2014 |
+| Artikel A4-1 | 19.01.2016 | 01.02.2016 | totalrevidiert | AB 29.01.2016 |
+| Titel A5 | 19.01.2016 | 01.02.2016 | eingefügt | AB 29.01.2016 |
+| Artikel A5-1 | 19.01.2016 | 01.02.2016 | eingefügt | AB 29.01.2016 |
