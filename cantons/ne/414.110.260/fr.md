@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "414.110.260"
 title: "Règlement de l'Ecole technique du CPLN, filière de formation initiale en école à plein temps"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/63940/fr"
+version: "2016-02-01"
+source: "https://www.lexfind.ch/tolv/63942/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12220"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ en école à plein temps
 
 Etat au
 er
-1 août 2013
+1 février 2016
 
 Le conseiller d’Etat, chef du Département de l'éducation, de la culture et des
 sports;
@@ -269,15 +269,8 @@ c) aucune moyenne annuelle de domaine inférieure à 3.0;
 d) une moyenne de pratique de 4.0 au moins.
 3
 
-En dérogation à l'alinéa 1, les résultats des informaticiens en formation
-modulaire sont suffisants lorsque la personne en formation satisfait aux
-conditions cumulatives suivantes:
-a) une moyenne générale actualisée de 4.0 au moins.
-b) une moyenne actualisée de 4.0 au moins pour chacun des groupes
-suivants:
-– formation de base;
-– formation relative à l'orientation.
-c) formation pratique: moyenne annuelle de 4.0 (non actualisée).
+En dérogation à l'alinéa 1, les conditions de promotion des informaticiens en
+formation modulaire sont définies par une directive interne du service.
 Promotion
 conditionnelle
 
@@ -311,24 +304,6 @@ Notation
 
 Art. 2014) 1Tous les domaines et/ou branches qui figurent au plan d'études
 font l'objet d'une évaluation continue au moyen de notes.
-11)
-
-er
-
-Teneur selon A du 1 octobre 2009 (FO 2009 N° 40)
-er
-Teneur selon A du 1 octobre 2009 (FO 2009 N° 40)
-13)
-er
-Teneur selon A du 1 octobre 2009 (FO 2009 N° 40)
-14)
-er
-Teneur selon A du 1 octobre 2009 (FO 2009 N° 40)
-12)
-
-4
-
-414.110.260
 2
 
 Lorsque des notes sont attribuées dans les branches facultatives ou les
@@ -339,6 +314,26 @@ Echelle des notes
 Art. 21 1Tous les domaines et/ou branches au programme d'enseignement
 font l'objet d'appréciations (interrogations orales, épreuves écrites, travaux
 pratiques).
+11)
+
+er
+
+Teneur selon A du 1 octobre 2009 (FO 2009 N° 40) et A du 15 janvier 2016 (FO 2016 N° 3)
+er
+avec effet au 1 février 2016
+12)
+er
+Teneur selon A du 1 octobre 2009 (FO 2009 N° 40)
+13)
+er
+Teneur selon A du 1 octobre 2009 (FO 2009 N° 40)
+14)
+er
+Teneur selon A du 1 octobre 2009 (FO 2009 N° 40)
+
+4
+
+414.110.260
 2
 
 L'échelle fédérale des notes est la suivante:
@@ -414,21 +409,6 @@ disciplinaire
 Art. 2517) Le contrat de formation peut être rompu en cas d'infraction grave
 aux règlements en vigueur au CPLN.
 
-15)
-
-er
-
-Teneur selon A du 1 octobre 2009 (FO 2009 N° 40)
-er
-Teneur selon A du 1 octobre 2009 (FO 2009 N° 40)
-17)
-er
-Teneur selon A du 1 octobre 2009 (FO 2009 N° 40)
-16)
-
-5
-
-414.110.260
 TITRE V
 Cours préparatoires à la maturité professionnelle
 Admission aux
@@ -440,6 +420,24 @@ maturité professionnelle post-CFC doivent atteindre, au terme de la 1ère anné
 d'apprentissage les résultats cumulatifs suivants:
 – moyenne annuelle globale des domaines ou branches égale ou supérieure
 à 4.5;
+15)
+
+er
+
+Teneur selon A du 1 octobre 2009 (FO 2009 N° 40)
+er
+Teneur selon A du 1 octobre 2009 (FO 2009 N° 40)
+17)
+er
+Teneur selon A du 1 octobre 2009 (FO 2009 N° 40)
+18)
+er
+Teneur selon A du 1 octobre 2009 (FO 2009 N° 40)
+16)
+
+5
+
+414.110.260
 – aucune moyenne de domaine ou branches inférieure à 4.0.
 2
 
@@ -493,18 +491,6 @@ Art. 30 Les candidats qui ont réussi l'examen de fin d'apprentissage et
 achevé leur formation conformément au contrat reçoivent le certificat fédéral
 de capacité.
 
-18)
-19)
-
-6
-
-er
-
-Teneur selon A du 1 octobre 2009 (FO 2009 N° 40)
-er
-Teneur selon A du 1 octobre 2009 (FO 2009 N° 40)
-
-414.110.260
 Mention
 
 Art. 31 1Les candidats qui ont réussi leur examen de fin d'apprentissage et
@@ -517,6 +503,15 @@ qui obtiennent dans leur dernière année d'apprentissage:
 
 Les mentions sont délivrées par la direction du CPLN-ET.
 
+19)
+
+6
+
+er
+
+Teneur selon A du 1 octobre 2009 (FO 2009 N° 40)
+
+414.110.260
 TITRE VII
 Dispositions finales
 Voies de recours
