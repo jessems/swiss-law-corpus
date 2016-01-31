@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/772"
 title: "Ordinanza del 26 ottobre 2011 concernente la produzione e l'immissione sul mercato degli alimenti per animali (Ordinanza sugli alimenti per animali, OsAlA)"
 short: "OsAlA"
 lang: "it"
-version: "2015-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/772/20150701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-772-20150701-it-pdf-a.pdf"
+version: "2016-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/772/20160201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-772-20160201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza
 concernente la produzione e l’immissione sul mercato
 degli alimenti per animali
 (Ordinanza sugli alimenti per animali, OsAlA)
-del 26 ottobre 2011 (Stato 1° luglio 2015)
+del 26 ottobre 2011 (Stato 1° febbraio 2016)
 
 Il Consiglio federale svizzero,
 visti gli articoli 27a capoverso 2, 148a capoverso 3, 158 capoverso 2, 159a, 160
@@ -508,8 +508,8 @@ nente l’eliminazione dei sottoprodotti di origine animale.11
 Sezione 2: Esigenze generali
 Art. 7
 
-Requisiti relativi all’importazione, all’immissione sul mercato
-e all’uso
+Requisiti relativi all’importazione, all’immissione sul mercato e
+all’uso
 
 1 Le materie prime, gli alimenti composti e gli alimenti dietetici per animali possono
 
@@ -536,36 +536,46 @@ e.
 sono sani, genuini, di qualità leale, adatti all’impiego previsto e di natura
 commerciabile.
 
-2 Il Dipartimento federale dell’economia, della formazione e della ricerca (DEFR)12
+1bis Per l’immissione sul mercato di materie prime, alimenti composti e alimenti
+
+dietetici per animali il cui sviluppo si basa sull’utilizzazione di risorse genetiche o
+sulle conoscenze tradizionali a esse associate, sono fatte salve le disposizioni
+dell’ordinanza di Nagoya dell’11 dicembre 201512.13
+2 Il Dipartimento federale dell’economia, della formazione e della ricerca (DEFR)14
 
 emana disposizioni tecniche relative alle impurità e ad altre proprietà chimiche che
 le materie prime, gli alimenti composti o gli alimenti dietetici per animali devono
 adempiere.
-Art. 8
-
-Restrizioni e divieti
-
-1 Il DEFR emana un elenco delle sostanze la cui importazione, immissione sul mer-
-
-cato o il cui uso ai fini dell’alimentazione animale sono vietati o soggetti a restrizioni. Tali divieti e restrizioni si applicano anche alla produzione primaria.
 
 10
 11
 12
+13
+14
 
 8
 
 RS 916.441.22
 Nuovo testo giusta il n. I dell’O del 31 ott. 2012, in vigore dal 1° gen. 2013
 (RU 2012 6399).
+RS 451.61
+Introdotto dal n. 9 dell’all. all’O di Nagoya dell’11 dic. 2015, in vigore dal 1° feb. 2016
+(RU 2016 277).
 La designazione dell’unità amministrativa è stata adattata in applicazione
-dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1),
+dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937),
 con effetto dal 1° gen. 2013. Di detta mod. è tenuto conto in tutto il presente testo.
 
 O sugli alimenti per animali
 
+Art. 8
+
 916.307
 
+Restrizioni e divieti
+
+1 Il DEFR emana un elenco delle sostanze la cui importazione, immissione sul mer-
+
+cato o il cui uso ai fini dell’alimentazione animale sono vietati o soggetti a restrizioni. Tali divieti e restrizioni si applicano anche alla produzione primaria.
 2 L’UFAG può adeguare l’elenco di cui al capoverso 1 sulla base di nuove cono-
 
 scenze scientifiche, sviluppi tecnici, informazioni di mercato internazionali comprovate o risultati dei controlli ufficiali.
@@ -581,7 +591,7 @@ Catalogo delle materie prime e obbligo di notifica
 contenuta in un alimento composto o in un alimento dietetico per animali, che non
 sia esentato dall’obbligo di notifica di cui al capoverso 2 né figuri nell’elenco di cui
 al capoverso 3, deve notificare all’UFAG entro tre mesi dalla prima importazione o
-immissione sul mercato le seguenti indicazioni:13
+immissione sul mercato le seguenti indicazioni:15
 a.
 
 nome e indirizzo della persona o della ditta che importa o immette sul mercato la materia prima;
@@ -600,7 +610,7 @@ principale sostanza nutritiva contenuta nella materia prima.
 
 2 Il DEFR stabilisce quali materie prime non devono essere notificate. A tal fine si
 
-basa sul diritto dell’Unione europea.14
+basa sul diritto dell’Unione europea.16
 3 L’UFAG pubblica un elenco delle notifiche pervenute.
 4 Per una materia prima o una materia prima contenuta in un alimento composto o in
 
@@ -610,17 +620,9 @@ nel catalogo può essere utilizzata soltanto se corrisponde esattamente alle ind
 
 derata un medicamento secondo la legislazione svizzera sui medicamenti, non può
 essere importata o utilizzata come materia prima. L’UFAG può prevedere deroghe.
-Art. 10
 
-Responsabilità e obblighi delle imprese del settore
-dell’alimentazione animale
-
-Lo stabilimento responsabile dell’etichettatura degli alimenti per animali fornisce, su
-richiesta, all’UFAG tutte le informazioni concernenti la composizione o le proprietà
-dichiarate di un alimento per animali che immette sul mercato.
-
-13
-14
+15
+16
 
 Nuovo testo giusta il n. I dell’O del 15 mag. 2013, in vigore dal 1° lug. 2013
 (RU 2013 1737).
@@ -630,8 +632,16 @@ Nuovo testo giusta il n. I dell’O del 15 mag. 2013, in vigore dal 1° lug. 201
 9
 
 916.307
+Art. 10
 
 Produzione agricola
+
+Responsabilità e obblighi delle imprese del settore
+dell’alimentazione animale
+
+Lo stabilimento responsabile dell’etichettatura degli alimenti per animali fornisce, su
+richiesta, all’UFAG tutte le informazioni concernenti la composizione o le proprietà
+dichiarate di un alimento per animali che immette sul mercato.
 
 Sezione 3: Alimenti dietetici per animali
 Art. 11
@@ -677,14 +687,18 @@ Principi per l’etichettatura e la presentazione
 1 L’etichettatura e la presentazione di materie prime, alimenti composti e alimenti
 
 dietetici per animali non devono indurre l’utilizzatore in errore. Ciò vale in particolare per quanto riguarda:
+a.
 
 10
 
-a.
-
 il fine o le caratteristiche dell’alimento per animali, in particolare la sua
-natura, il metodo di fabbricazione o di produzione, le proprietà, la composizione, la quantità, la durata, le specie o le categorie di animali cui è destinato;
+natura, il metodo di fabbricazione o di produzione, le proprietà, la compo-
 
+O sugli alimenti per animali
+
+916.307
+
+sizione, la quantità, la durata, le specie o le categorie di animali cui è destinato;
 b.
 
 l’indicazione di effetti o proprietà che l’alimento per animali non possiede
@@ -694,10 +708,6 @@ animali comparabili posseggano le stesse caratteristiche;
 c.
 
 l’etichettatura secondo il catalogo delle materie prime secondo l’articolo 9.
-
-O sugli alimenti per animali
-
-916.307
 
 2 Le materie prime, gli alimenti composti e gli alimenti dietetici per animali com-
 
@@ -746,6 +756,12 @@ Presentazione delle indicazioni di etichettatura
 
 gralmente in un punto ben visibile dell’imballaggio, del recipiente, dell’etichetta
 applicata o del documento di accompagnamento secondo l’articolo 12 capoverso 2
+11
+
+916.307
+
+Produzione agricola
+
 in modo evidente, chiaramente leggibile e indelebile, almeno in una delle lingue
 ufficiali.
 2 Le indicazioni di etichettatura devono essere facilmente identificabili e non devono
@@ -753,12 +769,7 @@ ufficiali.
 essere oscurate da altre informazioni. Sono in colori, in caratteri e di dimensioni tali
 da non oscurare o non sottolineare alcuna parte delle informazioni a meno che
 vengano segnalate avvertenze.
-11
-
-916.307
 Art. 15
-
-Produzione agricola
 
 Requisiti generali relativi all’etichettatura
 
@@ -817,7 +828,13 @@ Deroghe e indicazioni facoltative
 2 Disciplina quali etichettature complementari e indicazioni possono figurare su
 materie prime, alimenti composti e alimenti dietetici per animali.
 
+12
+
+O sugli alimenti per animali
+
 Art. 17
+
+916.307
 
 Imballaggio
 
@@ -829,12 +846,6 @@ aperti, il sigillo risulti deteriorato e non possa quindi essere riutilizzato.
 2 Possono essere immessi sul mercato sfusi o in imballaggi o recipienti non sigillati
 
 le materie prime, gli alimenti composti e gli alimenti dietetici per animali seguenti:
-12
-
-O sugli alimenti per animali
-
-916.307
-
 a.
 
 le materie prime senza fini nutrizionali particolari;
@@ -887,6 +898,16 @@ Principio dell’autorizzazione
 1 Gli additivi per alimenti per animali possono essere importati, immessi sul mer-
 
 cato, utilizzati e trasformati solo se autorizzati.
+1bis Per l’immissione sul mercato di additivi per alimenti per animali e premiscele il
+
+cui sviluppo si basa sull’utilizzazione di risorse genetiche o sulle conoscenze tradi13
+
+916.307
+
+Produzione agricola
+
+zionali a esse associate, sono fatte salve le disposizioni dell’ordinanza di Nagoya
+dell’11 dicembre 201517.18
 2 Le miscele di additivi per alimenti per animali possono essere vendute all’utilizza-
 
 tore finale se sono rispettate le condizioni d’uso stabilite nell’autorizzazione per ogni
@@ -894,13 +915,7 @@ singolo additivo per alimenti per animali.
 3 Il DEFR stabilisce le condizioni generali per l’uso di additivi per alimenti per ani-
 
 mali e premiscele.
-
-13
-
-916.307
 Art. 20
-
-Produzione agricola
 
 Elenco degli additivi autorizzati per alimenti per animali
 
@@ -934,11 +949,11 @@ vincolare a oneri l’uso di un additivo per alimenti per animali.
 periodo massimo di un anno, l’immissione sul mercato e l’uso degli additivi di cui
 all’articolo 25 capoverso 1 lettere a–c che non figurano nell’elenco degli additivi
 stilato dal DEFR conformemente al capoverso 1, purché siano autorizzati all’interno
-dell’UE e siano adempiute le esigenze di cui all’articolo 28.15
+dell’UE e siano adempiute le esigenze di cui all’articolo 28.19
 Art. 21
 
-Autorizzazione di additivi per alimenti per animali
-per esperimenti scientifici
+Autorizzazione di additivi per alimenti per animali per esperimenti
+scientifici
 
 1 L’UFAG
 
@@ -952,6 +967,22 @@ ne.
 3 Gli animali cui è stato somministrato l’additivo autorizzato per alimenti per ani-
 
 mali secondo il capoverso 1 possono essere utilizzati per la produzione di derrate
+
+17
+18
+19
+
+14
+
+RS 451.61
+Introdotto dal n. 9 dell’all. all’O di Nagoya dell’11 dic. 2015, in vigore dal 1° feb. 2016
+(RU 2016 277).
+Introdotto dal n. I dell’O del 20 mag. 2015, in vigore dal 1° lug. 2015 (RU 2015 1791).
+
+O sugli alimenti per animali
+
+916.307
+
 alimentari solo se l’UFAG ha confermato che l’additivo per alimenti per animali non
 ha effetti nocivi sulla salute dell’uomo.
 Art. 22
@@ -965,17 +996,6 @@ e sono autorizzati su richiesta.
 
 tare la durata dell’autorizzazione. A tal fine tiene conto della durata dell’autorizzazione nell’UE.
 3 L’autorizzazione è personale e non trasferibile.
-
-15
-
-14
-
-Introdotto dal n. I dell’O del 20 mag. 2015, in vigore dal 1° lug. 2015 (RU 2015 1791).
-
-O sugli alimenti per animali
-
-916.307
-
 4 Gli
 
 additivi per alimenti per animali importati o immessi sul mercato con
@@ -988,7 +1008,7 @@ monitoraggio successivo all’immissione sul mercato.
 6 Può negare, revocare o vincolare a oneri e condizioni l’autorizzazione per un
 
 additivo per alimenti per animali se sono adempiute le condizioni secondo l’articolo 148a LAgr.
-7 Pubblica l’elenco degli additivi autorizzati per alimenti per animali16.17
+7 Pubblica l’elenco degli additivi autorizzati per alimenti per animali20.21
 
 Art. 23
 
@@ -1004,7 +1024,7 @@ l’UFAG si basa su fatti e dati generalmente noti.
 
 l’uso di quantità limitate di alimenti composti per animali da compagnia contenenti
 additivi di cui all’articolo 25 capoverso 1 lettere a–e non omologati in Svizzera, ma
-autorizzati all’interno dell’UE.18
+autorizzati all’interno dell’UE.22
 Art. 24
 
 Condizioni di autorizzazione
@@ -1013,9 +1033,28 @@ Condizioni di autorizzazione
 
 cui all’articolo 27, può essere dimostrato che il suo utilizzo soddisfa i requisiti di cui
 al capoverso 2 e che possiede almeno una delle caratteristiche di cui al capoverso 3.
+20
+
+21
+22
+
+Elenco degli additivi autorizzati per alimenti per animali consultabile sotto
+www.agroscope.admin.ch > Pratica > Nutrizione animale > Controllo degli alimenti per
+animali > Basi legali > Allegato 2.4a, Allegato 2.4b e Allegato 2.4d (per la categoria 4) e
+Allegato 2.5 (per la categoria 5).
+Nuovo testo giusta il n. I dell’O del 20 mag. 2015, in vigore dal 1° lug. 2015
+(RU 2015 1791).
+Introdotto dal n. I dell’O del 20 mag. 2015, in vigore dal 1° lug. 2015 (RU 2015 1791).
+
+15
+
+916.307
+
+Produzione agricola
+
 2 L’additivo per alimenti per animali non deve:
 
-a.19 avere effetti nocivi sulla salute dell’uomo o degli animali o sull’ambiente;
+a.23 avere effetti nocivi sulla salute dell’uomo o degli animali o sull’ambiente;
 b.
 
 essere offerto in modo da poter indurre in errore l’utilizzatore;
@@ -1027,12 +1066,6 @@ prodotti di origine animale e trarlo in inganno riguardo a tali caratteristiche.
 
 3 L’additivo per alimenti per animali deve:
 
-16
-
-17
-18
-19
-
 a.
 
 influenzare positivamente le caratteristiche dell’alimento per animali;
@@ -1040,22 +1073,6 @@ influenzare positivamente le caratteristiche dell’alimento per animali;
 b.
 
 influenzare positivamente le caratteristiche dei prodotti di origine animale;
-
-Elenco degli additivi autorizzati per alimenti per animali consultabile sotto
-www.agroscope.admin.ch > Pratica > Nutrizione animale > Controllo degli alimenti per
-animali > Basi legali > Allegato 2.4a, Allegato 2.4b e Allegato 2.4d (per la categoria 4) e
-Allegato 2.5 (per la categoria 5).
-Nuovo testo giusta il n. I dell’O del 20 mag. 2015, in vigore dal 1° lug. 2015
-(RU 2015 1791).
-Introdotto dal n. I dell’O del 20 mag. 2015, in vigore dal 1° lug. 2015 (RU 2015 1791).
-Nuovo testo giusta il n. I dell’O del 31 ott. 2012, in vigore dal 1° gen. 2013
-(RU 2012 6399).
-
-15
-
-916.307
-
-Produzione agricola
 
 c.
 
@@ -1120,7 +1137,18 @@ nomenclatura stabilita dal DEFR.
 
 DEFR può stabilire ulteriori categorie e gruppi funzionali di additivi per alimenti per
 animali.
+23
+
+16
+
+Nuovo testo giusta il n. I dell’O del 31 ott. 2012, in vigore dal 1° gen. 2013
+(RU 2012 6399).
+
+O sugli alimenti per animali
+
 Art. 26
+
+916.307
 
 Richieste e domande
 
@@ -1133,13 +1161,6 @@ sociale o filiale in Svizzera.
 
 persone o ditte con domicilio, sede sociale o filiale in Svizzera, a meno che sia stato
 convenuto, tramite accordo, di non applicare questo requisito.
-
-16
-
-O sugli alimenti per animali
-
-916.307
-
 4 Se la richiesta o la domanda non soddisfa i requisiti, l’UFAG impartisce un ter-
 
 mine per completarla. Se le indicazioni richieste non sono fornite entro detto termine, non si entra nel merito della richiesta o della domanda.
@@ -1199,7 +1220,12 @@ nel quadro della procedura di autorizzazione dell’UE.
 
 2 Il DEFR stabilisce ulteriori requisiti relativi ai dati e ai documenti.
 
+17
+
+916.307
 Art. 28
+
+Produzione agricola
 
 Esame delle richieste e delle domande
 
@@ -1212,12 +1238,7 @@ secondo l’articolo 27, siano presentati il certificato di autorizzazione di qu
 e una copia dei documenti di autorizzazione.
 3 L’UFAG effettua gli esami in base ai principi dell’analisi del rischio.
 
-17
-
-916.307
 Art. 29
-
-Produzione agricola
 
 Responsabilità propria
 
@@ -1255,7 +1276,18 @@ colo 24 non sono più adempiuti, o se non sono state prodotte le informazioni
 richieste di cui al capoverso 2, l’UFAG revoca l’autorizzazione, stralcia l’additivo
 dall’elenco degli additivi autorizzati per alimenti per animali o adegua l’elenco sulla
 base delle nuove informazioni a disposizione. Esso tiene conto, a tal fine, delle
-rispettive decisioni dell’UE.20
+rispettive decisioni dell’UE.24
+24
+
+18
+
+Nuovo testo giusta il n. I dell’O del 31 ott. 2012, in vigore dal 1° gen. 2013
+(RU 2012 6399).
+
+O sugli alimenti per animali
+
+916.307
+
 4 Se il titolare dell’autorizzazione propone di modificare le condizioni d’autorizza-
 
 zione e presenta una domanda all’UFAG, corredata delle rispettive informazioni,
@@ -1265,22 +1297,9 @@ l’autorizzazione in vigore.
 
 dano un effetto potenzialmente pericoloso ritenuto inammissibile, può essere concesso un termine per lo smaltimento, lo stoccaggio o l’immissione sul mercato delle
 scorte.
-6 ...21
-
-20
-21
-
-18
-
-Nuovo testo giusta il n. I dell’O del 31 ott. 2012, in vigore dal 1° gen. 2013
-(RU 2012 6399).
-Abrogato dal n. I dell’O del 31 ott. 2012, con effetto dal 1° gen. 2013 (RU 2012 6399).
-
-O sugli alimenti per animali
+6 ...25
 
 Art. 31
-
-916.307
 
 Proroga delle autorizzazioni
 
@@ -1328,15 +1347,9 @@ informazioni su tale proroga dell’autorizzazione sono rese note al pubblico.
 riguardano un effetto potenzialmente pericoloso ritenuto inammissibile, può concedere un termine per lo smaltimento, lo stoccaggio o l’immissione sul mercato delle
 scorte.
 
-Sezione 3:
-Etichettatura e imballaggio di additivi per alimenti per animali
-e premiscele
-Art. 32
-1 Gli additivi per alimenti per animali e le premiscele di additivi per alimenti per
+25
 
-animali possono essere immessi sul mercato soltanto se l’imballaggio o il contenitore è etichettato. Il produttore, l’imballatore, l’importatore, il venditore e il distributore sono responsabili che l’etichetta rechi, in maniera visibile, chiaramente leggibile
-e indelebile, redatte almeno in una lingua ufficiale, le seguenti indicazioni relative a
-ciascun additivo per alimenti per animali contenuto nel prodotto:
+Abrogato dal n. I dell’O del 31 ott. 2012, con effetto dal 1° gen. 2013 (RU 2012 6399).
 
 19
 
@@ -1344,6 +1357,15 @@ ciascun additivo per alimenti per animali contenuto nel prodotto:
 
 Produzione agricola
 
+Sezione 3:
+Etichettatura e imballaggio di additivi per alimenti per animali e
+premiscele
+Art. 32
+1 Gli additivi per alimenti per animali e le premiscele di additivi per alimenti per
+
+animali possono essere immessi sul mercato soltanto se l’imballaggio o il contenitore è etichettato. Il produttore, l’imballatore, l’importatore, il venditore e il distributore sono responsabili che l’etichetta rechi, in maniera visibile, chiaramente leggibile
+e indelebile, redatte almeno in una lingua ufficiale, le seguenti indicazioni relative a
+ciascun additivo per alimenti per animali contenuto nel prodotto:
 a.
 
 il nome specifico dato all’additivo per alimenti per animali all’atto dell’autorizzazione, preceduto dal nome del gruppo funzionale indicato nell’autorizzazione stessa;
@@ -1375,9 +1397,10 @@ g.
 il numero di riferimento della partita e la data di produzione.
 
 1bis Se la concentrazione di determinate sostanze incorporate in un additivo per
+
 alimenti per animali o in una premiscela di additivi per alimenti per animali presenta
-un pericolo per l’utilizzatore ai sensi dell’ordinanza del 5 giugno 201522 sui prodotti
-chimici, le raccomandazioni concernenti la sicurezza d’uso previste da tale ordinanza devono essere messe a disposizione dell’acquirente.23
+un pericolo per l’utilizzatore ai sensi dell’ordinanza del 5 giugno 201526 sui prodotti
+chimici, le raccomandazioni concernenti la sicurezza d’uso previste da tale ordinanza devono essere messe a disposizione dell’acquirente.27
 2 Nel caso delle premiscele, le lettere b, d, e, g non si applicano agli additivi per
 
 alimenti per animali incorporati.
@@ -1385,6 +1408,19 @@ alimenti per animali incorporati.
 
 animali può essere sostituito dall’espressione «miscela di sostanze aromatiche». La
 presente disposizione non si applica alle sostanze aromatiche per cui vige una restrizione quantitativa per l’uso negli alimenti per animali e nell’acqua potabile.
+
+26
+27
+
+20
+
+RS 813.11
+Introdotto dal n. I dell’O del 20 mag. 2015, in vigore dal 1° lug. 2015 (RU 2015 1791).
+
+O sugli alimenti per animali
+
+916.307
+
 4 Nel caso delle premiscele, sull’etichetta deve comparire la parola «premiscela». La
 
 sostanza utilizzata come supporto deve essere dichiarata, nel caso delle materie
@@ -1398,18 +1434,6 @@ più riutilizzabile.
 6 Il DEFR disciplina le prescrizioni particolari in materia di etichettatura per le
 
 premiscele e per determinati additivi per alimenti per animali.
-
-22
-23
-
-20
-
-RS 813.11
-Introdotto dal n. I dell’O del 20 mag. 2015, in vigore dal 1° lug. 2015 (RU 2015 1791).
-
-O sugli alimenti per animali
-
-916.307
 
 Sezione 4: Riservatezza del segreto industriale
 Art. 33
@@ -1461,7 +1485,12 @@ dell’uomo o degli animali oppure l’ambiente.
 
 delle informazioni commerciali e industriali, comprese le informazioni in materia di
 ricerca e sviluppo.
+21
+
+916.307
 Art. 34
+
+Produzione agricola
 
 Protezione dei documenti
 
@@ -1476,13 +1505,6 @@ la possibilità di usare tali dati e informazioni.
 informazioni, in modo da evitare la ripetizione di esperimenti tossicologici su vertebrati. Qualora non giungano a un accordo sull’uso condiviso delle informazioni,
 l’UFAG può decidere in merito all’uso delle informazioni; occorre garantire un
 adeguato equilibrio tra gli interessi delle parti in questione.
-
-21
-
-916.307
-
-Produzione agricola
-
 3 Alla scadenza del periodo di validità dell’autorizzazione, l’UFAG può utilizzare i
 
 risultati integrali o parziali della valutazione effettuata sulla base dei dati scientifici e
@@ -1508,7 +1530,7 @@ Per tali sostanze fissa la concentrazione massima consentita e le soglie d’int
 oltre le quali si devono prendere misure specifiche.
 1bis Tiene conto delle richieste di cui all’articolo 11a capoverso 1 dell’ordinanza del
 
-18 maggio 200524 sui biocidi.25
+18 maggio 200528 sui biocidi.29
 2 Nel procedere all’adeguamento dell’elenco di cui al capoverso 1, il DEFR tiene
 
 conto dell’elenco delle concentrazioni massime e delle soglie d’intervento vigenti
@@ -1517,7 +1539,21 @@ nell’UE.
 
 zione massima di cui al capoverso 1 non possono essere utilizzati o immessi sul
 mercato come alimenti per animali.
+
+28
+29
+
+22
+
+RS 813.12
+Introdotto dall’all. 11 n. 4 dell’O del 20 giu. 2014, in vigore dal 15 lug. 2014
+(RU 2014 2073).
+
+O sugli alimenti per animali
+
 Art. 37
+
+916.307
 
 Divieto di diluizione e detossificazione
 
@@ -1537,19 +1573,6 @@ Sostanze indesiderabili negli alimenti complementari per animali
 
 Gli alimenti complementari non possono contenere concentrazioni di sostanze
 indesiderabili superiori a quelle fissate per gli alimenti completi, salvo che l’elenco
-24
-25
-
-22
-
-RS 813.12
-Introdotto dall’all. 11 n. 4 dell’O del 20 giu. 2014, in vigore dal 15 lug. 2014
-(RU 2014 2073).
-
-O sugli alimenti per animali
-
-916.307
-
 di cui all’articolo 36 capoverso 1 preveda altrimenti e tenuto conto della proporzione
 prescritta nella razione giornaliera.
 Art. 39
@@ -1584,6 +1607,13 @@ Obblighi generali
 
 Le imprese del settore dell’alimentazione animale assicurano che tutte le fasi della
 produzione, della trasformazione e della distribuzione che sottostanno al loro controllo siano condotte secondo le prescrizioni in vigore e i criteri di buona pratica.
+
+23
+
+916.307
+
+Produzione agricola
+
 Esse assicurano in particolare che siano soddisfatti i rispettivi requisiti relativi
 all’igiene.
 Art. 42
@@ -1600,13 +1630,6 @@ dere, nel quadro della propria attività, misure adeguate affinché gli alimenti
 animali adempiano le esigenze poste dalla legge, siano di qualità ineccepibile e non
 siano alterati da condizioni igieniche o imballaggi inadeguati. I controlli ufficiali
 non esonerano dall’obbligo del controllo autonomo.
-
-23
-
-916.307
-
-Produzione agricola
-
 3 Le imprese del settore dell’alimentazione animale possono usare i manuali di cui
 
 alla sezione 4 quale ausilio per ottemperare agli obblighi derivanti dal presente
@@ -1638,22 +1661,23 @@ deve tenere un registro dove sono riportate le indicazioni pertinenti per la rin
 
 anni e, su richiesta, presentate all’UFAG.
 Art. 44
+1 Le
 
 Sistema di analisi dei rischi e controllo dei punti critici (HACCP)
-
-1 Le
 
 imprese del settore dell’alimentazione animale che producono, importano,
 trasportano, stoccano o immettono sul mercato alimenti per animali applicano e
 mantengono una procedura scritta permanente secondo i principi HACCP. Questo
-principio si applica anche agli stabilimenti nella produzione primaria registrati o
-omologati conformemente all’articolo 47 capoverso 2.26
-
-2 Le procedure secondo il capoverso 1 si basano sui principi seguenti:
-
-26
 
 24
+
+O sugli alimenti per animali
+
+916.307
+
+principio si applica anche agli stabilimenti nella produzione primaria registrati o
+omologati conformemente all’articolo 47 capoverso 2.30
+2 Le procedure secondo il capoverso 1 si basano sui principi seguenti:
 
 a.
 
@@ -1671,13 +1695,6 @@ c.
 stabilire, nei punti critici di controllo, i limiti sulla base dei quali distinguere
 tra valori accettabili e inaccettabili ai fini della prevenzione, eliminazione o
 riduzione dei pericoli identificati;
-
-Nuovo testo giusta il n. I dell’O del 20 mag. 2015, in vigore dal 1° lug. 2015
-(RU 2015 1791).
-
-O sugli alimenti per animali
-
-916.307
 
 d.
 
@@ -1715,6 +1732,8 @@ Documenti concernenti il sistema HACCP
 
 1 Le imprese del settore dell’alimentazione animale devono:
 
+30
+
 a.
 
 fornire all’UFAG, nella forma richiesta, la prova dell’adempimento dell’articolo 44;
@@ -1723,6 +1742,15 @@ b.
 
 assicurare che tutti i documenti in cui si descrivono le procedure sviluppate
 ai sensi dell’articolo 44 siano sempre aggiornati.
+
+Nuovo testo giusta il n. I dell’O del 20 mag. 2015, in vigore dal 1° lug. 2015
+(RU 2015 1791).
+
+25
+
+916.307
+
+Produzione agricola
 
 2 All’atto di stabilire i requisiti relativi alla forma della prova di cui il capoverso 1
 
@@ -1749,14 +1777,7 @@ essere omologate secondo l’articolo 48, se è necessaria l’omologazione.
 2 Per le persone attive nella produzione primaria di alimenti per animali l’obbligo di
 
 registrazione e la procedura di notifica sono disciplinati dalle disposizioni
-
-25
-
-916.307
-
-Produzione agricola
-
-dell’articolo 3 dell’ordinanza del 23 novembre 200527 concernente la produzione
+dell’articolo 3 dell’ordinanza del 23 novembre 200531 concernente la produzione
 primaria.
 Art. 47
 
@@ -1787,14 +1808,26 @@ Omologazione degli stabilimenti
 sul mercato uno dei seguenti alimenti per animali:
 a.
 
+31
+
+26
+
 additivi per alimenti per animali destinati all’alimentazione animale:
 1. additivi nutrizionali,
 2. additivi zootecnici,
-3. additivi tecnologici appartenenti al gruppo degli antiossidanti per i quali
+
+RS 916.020
+
+O sugli alimenti per animali
+
+916.307
+
+3.
+
+additivi tecnologici appartenenti al gruppo degli antiossidanti per i quali
 è stabilita una concentrazione massima o un’altra restrizione all’uso,
 4. carotenoidi e xantofille,
-5.28 coccidiostatici e istomonostatici;
-
+5.32 coccidiostatici e istomonostatici;
 b.
 
 premiscele contenenti i seguenti additivi per alimenti per animali:
@@ -1807,11 +1840,6 @@ premiscele contenenti i seguenti additivi per alimenti per animali:
 dell’immissione sul mercato o ad uso esclusivo della propria azienda agricola alimenti composti o alimenti dietetici per animali utilizzando additivi per alimenti per
 animali o premiscele contenenti i seguenti additivi per alimenti per animali:
 
-27
-28
-
-26
-
 a.
 
 coccidiostatici e istomonostatici;
@@ -1820,16 +1848,9 @@ b.
 
 altri additivi zootecnici.
 
-RS 916.020
-Introdotto dal n. I dell’O del 31 ott. 2012, in vigore dal 1° gen. 2013 (RU 2012 6399).
-
-O sugli alimenti per animali
-
-916.307
-
 2bis Chiunque svolge una delle seguenti attività utilizzando oli e grassi destinati agli
-alimenti per animali è soggetto all’autorizzazione dell’UFAG per:
 
+alimenti per animali è soggetto all’autorizzazione dell’UFAG per:
 a.
 
 la trasformazione di oli vegetali greggi se tale trasformazione non avviene in
@@ -1846,7 +1867,7 @@ la produzione di biodiesel;
 
 d.
 
-la produzione di oli e grassi miscelati.29
+la produzione di oli e grassi miscelati.33
 
 3 L’UFAG rilascia l’omologazione agli stabilimenti che, a seguito di un’ispezione in
 
@@ -1868,7 +1889,18 @@ stabilimento per una, più o tutte le sue attività, se lo stabilimento non sodd
 condizioni necessarie. La sospensione dura fino al momento in cui lo stabilimento
 adempie nuovamente le prescrizioni. Se entro un anno non si realizza la conformità
 a dette prescrizioni si applica l’articolo 51.
+32
+33
+
+Introdotto dal n. I dell’O del 31 ott. 2012, in vigore dal 1° gen. 2013 (RU 2012 6399).
+Introdotto dal n. I dell’O del 15 mag. 2013, in vigore dal 1° lug. 2013 (RU 2013 1737).
+
+27
+
+916.307
 Art. 51
+
+Produzione agricola
 
 Revoca della registrazione o dell’omologazione
 
@@ -1897,16 +1929,7 @@ di uno stabilimento
 Su richiesta, l’UFAG modifica la registrazione o l’omologazione di uno stabilimento
 nel caso in cui sia dimostrato che lo stabilimento è in grado di svolgere le attività
 supplementari auspicate.
-29
-
-Introdotto dal n. I dell’O del 15 mag. 2013, in vigore dal 1° lug. 2013 (RU 2013 1737).
-
-27
-
-916.307
 Art. 53
-
-Produzione agricola
 
 Esenzione dalle ispezioni in loco
 
@@ -1925,12 +1948,25 @@ Elenco degli stabilimenti registrati e omologati
 
 secondo gli articoli 47 o 48 rispettivamente. Agli stabilimenti viene attribuito un
 numero di riconoscimento individuale come prescritto dall’allegato V capitoli I e II
-del regolamento (CE) n. 183/200530.
+del regolamento (CE) n. 183/200534.
 2 Tiene aggiornate le iscrizioni nell’elenco di cui al capoverso 1 secondo le decisioni
 
 concernenti la sospensione, la revoca o la modifica della registrazione o
 dell’omologazione di cui agli articoli 50‒52.
 3 Pubblica l’elenco degli stabilimenti di cui al capoverso 1.
+
+34
+
+28
+
+Regolamento (CE) n. 183/2005 del Parlamento europeo e del Consiglio, del 12 gen. 2005,
+che stabilisce requisiti per l’igiene dei mangimi, GU L 35 dell’8.2.2005, pag. 1;
+modificato da ultimo dal regolamento (CE) n. 219/2009, GU L 87 del 31.3.2009, pag.
+109.
+
+O sugli alimenti per animali
+
+916.307
 
 Sezione 4: Manuali di buona pratica
 Art. 55
@@ -1960,10 +1996,6 @@ tenendo conto dei pertinenti codici di buona pratica del Codex Alimentarius.
 
 2 L’UFAG esamina i manuali nazionali e garantisce che:
 
-30
-
-28
-
 a.
 
 sono stati elaborati secondo il capoverso 1;
@@ -1972,16 +2004,7 @@ b.
 
 sono applicabili nei settori in questione; e
 
-Regolamento (CE) n. 183/2005 del Parlamento europeo e del Consiglio, del 12 gen. 2005,
-che stabilisce requisiti per l’igiene dei mangimi, GU L 35 dell’8.2.2005, pag. 1;
-modificato da ultimo dal regolamento (CE) n. 219/2009, GU L 87 del 31.3.2009, pag.
-109.
-
-O sugli alimenti per animali
-
 c.
-
-916.307
 
 assicurano, in qualità di linee guida, l’applicazione regolare degli articoli 41,
 42 e 44 nei settori e/o per gli alimenti per animali in questione.
@@ -2015,6 +2038,12 @@ trolli più intensi e frequenti.
 2 Può stabilire che tali alimenti per animali possono essere importati solo presso
 
 determinati uffici doganali e che devono essere annunciati preventivamente.
+29
+
+916.307
+
+Produzione agricola
+
 3 L’UFAG può modificare l’elenco del DEFR di cui al capoverso 1 qualora sia
 
 modificato l’elenco corrispondente dell’UE.
@@ -2032,12 +2061,6 @@ Qualora gli alimenti per animali, compresi quelli destinati ad animali da compag
 presentano gravi rischi per la salute dell’uomo o degli animali o per l’ambiente,
 l’UFAG può comunicare tali informazioni alle autorità degli Stati membri dell’UE
 se un accordo prevede lo scambio di tali informazioni.
-
-29
-
-916.307
-
-Produzione agricola
 
 Capitolo 6: Alimenti geneticamente modificati per animali
 Art. 60
@@ -2089,9 +2112,19 @@ gli animali.
 
 mercato, utilizzati o trasformati soltanto se autorizzati secondo l’articolo 62.
 3 Gli additivi ottenuti da sostanze geneticamente modificate, figuranti nell’elenco
-
 degli alimenti OGM per animali di cui all’articolo 62 capoverso 1, possono essere
 immessi sul mercato, utilizzati o trasformati se autorizzati secondo gli articoli 20–22.
+
+30
+
+O sugli alimenti per animali
+
+916.307
+
+4 Per l’immissione sul mercato di alimenti geneticamente modificati per animali il
+
+cui sviluppo si basa sull’utilizzazione di risorse genetiche o sulle conoscenze tradizionali a esse associate, sono fatte salve le disposizioni dell’ordinanza di Nagoya
+dell’11 dicembre 201535.36
 Art. 62
 
 Autorizzazione di materie prime e additivi geneticamente modificati
@@ -2104,25 +2137,14 @@ previa iscrizione nell’elenco degli alimenti geneticamente modificati per anim
 2 L’UFAG inserisce un alimento geneticamente modificato per animali nell’elenco
 
 degli alimenti OGM per animali se:
-
-31
-
-30
-
 a.
 
 soddisfa i requisiti di cui all’articolo 61 capoverso 1;
 
 b.
 
-soddisfa i requisiti dell’ordinanza del 10 settembre 200831 sull’emissione
+soddisfa i requisiti dell’ordinanza del 10 settembre 200837 sull’emissione
 deliberata nell’ambiente.
-
-RS 814.911
-
-O sugli alimenti per animali
-
-916.307
 
 3 Le materie prime e gli additivi per alimenti geneticamente modificati per animali
 
@@ -2135,14 +2157,14 @@ depositata un anno prima della scadenza; e
 b.
 
 che riporti le più recenti conoscenze scientifiche in base alle quali non risulta
-necessario un ulteriore esame dell’autorizzazione.32
+necessario un ulteriore esame dell’autorizzazione.38
 
 4 L’UFAG
 
 può ammettere nell’elenco degli alimenti OGM per animali materie
 prime già omologate all’estero, costituite o contenenti organismi geneticamente
 modificati incapaci di riprodursi, se la procedura di autorizzazione applicata
-all’estero è equivalente a quella svizzera.33
+all’estero è equivalente a quella svizzera.39
 
 5 L’UFAG può, in seguito all’autorizzazione, richiedere dati supplementari e limita-
 
@@ -2157,12 +2179,33 @@ Richieste
 richieste d’iscrizione di un alimento geneticamente modificato per animali
 nell’elenco devono essere inoltrate all’UFAG.
 
+35
+36
+37
+38
+39
+
+RS 451.61
+Introdotto dal n. 9 dell’all. all’O di Nagoya dell’11 dic. 2015, in vigore dal 1° feb. 2016
+(RU 2016 277).
+RS 814.911
+Nuovo testo giusta il n. I dell’O del 31 ott. 2012, in vigore dal 1° gen. 2013
+(RU 2012 6399).
+Nuovo testo giusta il n. I dell’O del 15 mag. 2013, in vigore dal 1° lug. 2013
+(RU 2013 1737).
+
+31
+
+916.307
+
+Produzione agricola
+
 2 Esse devono contenere le indicazioni di cui all’allegato 1 dell’ordinanza del DFI
 
-del 23 novembre 200534 concernente le derrate alimentari geneticamente modificate.
+del 23 novembre 200540 concernente le derrate alimentari geneticamente modificate.
 3 Esse devono, inoltre, fornire in maniera idonea ed esaustiva, la prova che i requisiti
 
-di cui all’articolo 61 e nell’ordinanza del 10 settembre 200835 sull’emissione deliberata nell’ambiente sono adempiuti.
+di cui all’articolo 61 e nell’ordinanza del 10 settembre 200841 sull’emissione deliberata nell’ambiente sono adempiuti.
 4 Per gli additivi devono essere presentati anche i documenti di cui all’articolo 27.
 
 Art. 64
@@ -2179,26 +2222,9 @@ con organismi non modificati geneticamente.
 che garantisca in particolare:
 a.
 
-32
-33
-34
-35
-
 l’identificazione di punti, durante il flusso delle merci, in cui gli organismi
 geneticamente modificati possono mescolarsi in modo indesiderato con altri
 organismi non geneticamente modificati;
-Nuovo testo giusta il n. I dell’O del 31 ott. 2012, in vigore dal 1° gen. 2013
-(RU 2012 6399).
-Nuovo testo giusta il n. I dell’O del 15 mag. 2013, in vigore dal 1° lug. 2013
-(RU 2013 1737).
-RS 817.022.51
-RS 814.911
-
-31
-
-916.307
-
-Produzione agricola
 
 b.
 
@@ -2237,10 +2263,22 @@ l’articolo 47 o in qualità di persona assoggettata all’obbligo di omologazi
 secondo l’articolo 48, importa o immette sul mercato alimenti geneticamente modificati per animali, all’atto dell’immissione sul mercato è tenuto a:
 a.
 
+40
+41
+
+32
+
 comunicare per scritto all’acquirente che il prodotto contiene, è costituito o è
 stato ottenuto da OGM;
 
+RS 817.022.51
+RS 814.911
+
+O sugli alimenti per animali
+
 b.
+
+916.307
 
 indicare all’acquirente per scritto i codici di identificazione specifici internazionalmente riconosciuti o, laddove non ve ne fossero, l’identità degli organismi indicandone le principali proprietà e caratteristiche.
 
@@ -2263,18 +2301,12 @@ Requisiti di etichettatura
 geneticamente modificati si applicano i seguenti requisiti specifici di etichettatura:
 a.
 
-32
-
 per gli alimenti per animali di cui all’articolo 60 lettere a e b, la menzione
 «[nome dell’organismo] geneticamente modificato» appare tra parentesi
 immediatamente dopo il nome specifico dell’alimento per animali; in alternativa tale denominazione può essere inserita in una nota in calce all’elenco
 degli alimenti per animali. Le dimensioni dei caratteri di stampa di tale
 denominazione devono essere almeno le stesse di quelli dell’elenco degli
 alimenti per animali;
-
-O sugli alimenti per animali
-
-916.307
 
 b.
 
@@ -2300,7 +2332,13 @@ Contaminazioni accidentali o tecnicamente inevitabili
 
 Le imprese del settore dell’alimentazione animale dimostrano all’UFAG di aver
 preso tutte le misure appropriate per evitare contaminazioni.
+
+33
+
+916.307
 Art. 68
+
+Produzione agricola
 
 Alimenti per animali con tracce di OGM
 
@@ -2320,8 +2358,8 @@ il produttore può comprovare che sono state prese misure adeguate per evitare c
 c.
 
 gli OGM possono essere immessi sul mercato secondo gli articoli 19‒23 del
-regolamento (CE) n. 1829/200336, se tracce di questi organismi geneticamente modificati sono tollerate nell’UE o se gli organismi sono tollerati in
-virtù dell’articolo 23 dell’ordinanza del 23 novembre 200537 sulle derrate
+regolamento (CE) n. 1829/200342, se tracce di questi organismi geneticamente modificati sono tollerate nell’UE o se gli organismi sono tollerati in
+virtù dell’articolo 23 dell’ordinanza del 23 novembre 200543 sulle derrate
 alimentari e gli oggetti d’uso.
 
 2 Se una partita di materia prima importata contiene tracce accidentali di OGM non
@@ -2331,23 +2369,7 @@ via eccezionale e su richiesta, l’immissione sul mercato di alimenti per anima
 contenenti tali tracce purché:
 a.
 
-36
-
-37
-
 il grado di contaminazione non superi lo 0,5 per cento;
-
-Regolamento (CE) n. 1829/2003 del Parlamento europeo e del Consiglio del 22 set. 2003
-relativo agli alimenti e ai mangimi geneticamente modificati, GU L 268 del 18.10.2003,
-pag. 1; modificato da ultimo dal regolamento (CE) n. 298/2008 dell’11.3.2008, GU L 97
-del 09.4.2008, pag. 64.
-RS 817.02
-
-33
-
-916.307
-
-Produzione agricola
 
 b.
 
@@ -2380,13 +2402,30 @@ Competenze del DEFR
 
 di nutrienti dichiarato.
 2 Può emanare prescrizioni sul prelievo di campioni e sulle analisi.
+
+42
+
+43
+
+34
+
+Regolamento (CE) n. 1829/2003 del Parlamento europeo e del Consiglio del 22 set. 2003
+relativo agli alimenti e ai mangimi geneticamente modificati, GU L 268 del 18.10.2003,
+pag. 1; modificato da ultimo dal regolamento (CE) n. 298/2008 dell’11.3.2008, GU L 97
+del 09.4.2008, pag. 64.
+RS 817.02
+
+O sugli alimenti per animali
+
+916.307
+
 3 Fissa il metodo di calcolo del valore nutrizionale degli alimenti composti per
 
 animali.
 4 Può stabilire i requisiti relativi al trasporto di alimenti per animali.
 5 Se la sicurezza delle derrate alimentari o degli alimenti per animali lo richiede, può
 
-decidere quali analisi le aziende devono effettuare.38
+decidere quali analisi le aziende devono effettuare.44
 Art. 70
 
 Competenze dell’UFAG
@@ -2411,21 +2450,11 @@ nuovo imballaggio, trasforma o confeziona gli alimenti per animali.
 5 L’indennità per i campioni che non sono forniti gratuitamente è pagata al prezzo
 
 corrente. Non hanno diritto all’indennità le imprese o le persone che producono,
-38
-
-34
-
-Introdotto dal n. I dell’O del 15 mag. 2013, in vigore dal 1° lug. 2013 (RU 2013 1737).
-
-O sugli alimenti per animali
-
-916.307
-
 fabbricano, importano, forniscono in un nuovo imballaggio, trasformano o confezionano gli alimenti per animali controllati.
-6 L’UFAG può adeguare gli allegati dell’ordinanza del 26 ottobre 201139 sul libro
+6 L’UFAG può adeguare gli allegati dell’ordinanza del 26 ottobre 201145 sul libro
 
 dei prodotti destinati all’alimentazione degli animali alle modifiche del diritto europeo, se queste sono di portata limitata.
-7 ...40
+7 ...46
 8 Per qualsiasi emergenza relativa alla salute dell’uomo o degli animali o alla prote-
 
 zione dell’ambiente e fatte salve le disposizioni concernenti la proprietà intellettuale,
@@ -2433,13 +2462,27 @@ l’UFAG può fornire all’acquirente le informazioni di cui dispone in virtù 
 degli acquirenti, giunga alla conclusione che la trasmissione di tali informazioni è
 giustificata. Se del caso, l’UFAG fornisce tali informazioni previa sottoscrizione di
 una clausola di riservatezza da parte dell’acquirente.
+
+44
+45
+46
+
+Introdotto dal n. I dell’O del 15 mag. 2013, in vigore dal 1° lug. 2013 (RU 2013 1737).
+RS 916.307.1
+Abrogato dal n. I dell’O del 31 ott. 2012, con effetto dal 1° gen. 2013 (RU 2012 6399).
+
+35
+
+916.307
 Art. 71
+
+Produzione agricola
 
 Requisiti relativi al controllo degli alimenti per animali
 
 1 Fatte salve altre disposizioni, i controlli vengono effettuati conformemente alle
 
-disposizioni tecniche dei capitoli I‒V del regolamento (CE) n. 882/200441.
+disposizioni tecniche dei capitoli I‒V del regolamento (CE) n. 882/200447.
 2 L’UFAG provvede in particolare affinché:
 
 a.
@@ -2479,24 +2522,6 @@ per animali in modo efficace ed efficiente.
 3 L’UFAG esegue audit interni o fa eseguire audit esterni e prende le misure ade-
 
 guate alla luce dei rispettivi risultati per garantire il raggiungimento degli obiettivi
-39
-40
-41
-
-RS 916.307.1
-Abrogato dal n. I dell’O del 31 ott. 2012, con effetto dal 1° gen. 2013 (RU 2012 6399).
-Regolamento (CE) n. 882/2004 del Parlamento europeo e del Consiglio del 29 apr. 2004
-relativo ai controlli ufficiali intesi a verificare la conformità alla normativa in materia di
-mangimi e di alimenti e alle norme sulla salute e sul benessere degli animali, GU L 165
-del 30.4.2004, pag. 1; modificato da ultimo dal regolamento (UE) n. 208/2011, GU L 58
-del 3.3.2011, pag. 29.
-
-35
-
-916.307
-
-Produzione agricola
-
 fissati dalla presente ordinanza. Tali audit sono oggetto di un esame indipendente e
 sono svolti in maniera trasparente.
 Art. 72
@@ -2517,16 +2542,30 @@ doganali.
 2 Qualora l’importazione di un alimento per animali è vincolata a oneri in virtù
 
 dell’articolo 5 o 58, gli organi doganali possono prendere misure secondo le istruzioni del controllo ufficiale degli alimenti per animali.
+47
+
+36
+
+Regolamento (CE) n. 882/2004 del Parlamento europeo e del Consiglio del 29 apr. 2004
+relativo ai controlli ufficiali intesi a verificare la conformità alla normativa in materia di
+mangimi e di alimenti e alle norme sulla salute e sul benessere degli animali, GU L 165
+del 30.4.2004, pag. 1; modificato da ultimo dal regolamento (UE) n. 208/2011, GU L 58
+del 3.3.2011, pag. 29.
+
+O sugli alimenti per animali
+
+916.307
+
 3 Nell’esecuzione
 
 di disposizioni concernenti alimenti per animali contenenti o
 costituiti da organismi geneticamente modificati, l’UFAG conduce e coordina la
-procedura in collaborazione con l’Ufficio federale dell’ambiente (UFAM) e l’ Ufficio federale della sicurezza alimentare e di veterinaria (USAV)42. L’UFAG decide
+procedura in collaborazione con l’Ufficio federale dell’ambiente (UFAM) e l’ Ufficio federale della sicurezza alimentare e di veterinaria (USAV)48. L’UFAG decide
 con il consenso dell’UFAM e dell’USAV.
 4 Nell’esecuzione di disposizioni concernenti alimenti per animali diversi da quelli
 
 definiti al capoverso 3, la partecipazione dell’UFAM è retta dagli articoli 62a e 62b
-della legge del 21 marzo 199743 sull’organizzazione del Governo e dell’Amministrazione.
+della legge del 21 marzo 199749 sull’organizzazione del Governo e dell’Amministrazione.
 Art. 74
 
 Consultazione dell’Istituto svizzero per gli agenti terapeutici
@@ -2542,26 +2581,8 @@ Cooperazione con gli organismi di controllo
 
 controllo accreditati conformemente alla norma europea ISO/IEC 17020 «Criteri
 generali per il funzionamento dei vari tipi di organismi che effettuano attività di
-ispezione»44 o ad altra norma più pertinente ai fini dei compiti delegati.
+ispezione»50 o ad altra norma più pertinente ai fini dei compiti delegati.
 2 L’UFAG provvede affinché tali organismi:
-
-42
-
-43
-44
-
-36
-
-La designazione dell’unità amministrativa è stata adattata in applicazione
-dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1),
-con effetto dal 1° gen. 2014. Di detta mod. è tenuto conto in tutto il presente testo.
-RS 172.010
-Il testo di tali norme può essere consultato o ottenuto presso l’Associazione svizzera di
-normalizzazione (snv); Bürglistrasse 29, 8400 Winterthur; www.snv.ch
-
-O sugli alimenti per animali
-
-916.307
 
 a.
 
@@ -2586,13 +2607,30 @@ Statistica della cifra d’affari
 Su domanda dell’UFAG, tutte le imprese del settore dell’alimentazione animale che
 producono, immettono sul mercato o importano alimenti per animali sono tenute a
 fornire informazioni sui quantitativi da loro immessi sul mercato.
+48
+
+49
+50
+
+La designazione dell’unità amministrativa è stata adattata in applicazione
+dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937),
+con effetto dal 1° gen. 2014. Di detta mod. è tenuto conto in tutto il presente testo.
+RS 172.010
+Il testo di tali norme può essere consultato o ottenuto presso l’Associazione svizzera di
+normalizzazione (snv); Bürglistrasse 29, 8400 Winterthur; www.snv.ch
+
+37
+
+916.307
+
+Produzione agricola
 
 Capitolo 8: Disposizioni finali
 Art. 77
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 26 maggio 199945 sugli alimenti per animali è abrogata.
+L’ordinanza del 26 maggio 199951 sugli alimenti per animali è abrogata.
 Art. 78
 
 Disposizioni transitorie
@@ -2613,15 +2651,9 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2012.
 
-45
-
-[RU 1999 1780 2748 all. 5 n. 6, 2001 3294 II 14, 2002 4065, 2003 4927, 2005 973 2695
-II 19 5555, 2007 4477 IV 70, 2008 3655 4377 all. 5 n. 14, 2009 2599, 2011 2405]
-
-37
-
-916.307
+51
 
 38
 
-Produzione agricola
+[RU 1999 1780 2748 all. 5 n. 6, 2001 3294 II 14, 2002 4065, 2003 4927, 2005 973 2695
+II 19 5555, 2007 4477 IV 70, 2008 3655 4377 all. 5 n. 14, 2009 2599, 2011 2405]
