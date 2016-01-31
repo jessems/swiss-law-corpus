@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/595_595_595"
 title: "Ordinanza del 18 dicembre 1995 concernente il servizio della sicurezza aerea (OSA)"
 short: "OSA"
 lang: "it"
-version: "2015-06-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/595_595_595/20150623/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-595_595_595-20150623-it-pdf-a.pdf"
+version: "2016-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/595_595_595/20160201/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-595_595_595-20160201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernente il servizio della sicurezza aerea
 748.132.1
 
 (OSA)
-del 18 dicembre 1995 (Stato 23 giugno 2015)
+del 18 dicembre 1995 (Stato 1° febbraio 2016)
 
 Il Consiglio federale svizzero,
 visti gli articoli 40–40g, 49, 101b, 107a capoverso 4 e 108a capoverso 3 della legge
@@ -25,13 +25,13 @@ visti gli articoli 37a–37f della legge federale del 22 marzo 19852 concernente
 l’utilizzazione dell’imposta sugli oli minerali a destinazione vincolata e della tassa
 per l’utilizzazione delle strade nazionali (LUMin);
 in esecuzione della Convenzione del 7 dicembre 19443 relativa all’aviazione civile
-internazionale (Convenzione di Chicago),
-dell’accordo multilaterale del 12 febbraio 19814 sulle tasse di rotta e dell’accordo
-del 21 giugno 19995 tra la Confederazione Svizzera e la Comunità europea sul
-trasporto aereo,
-in particolare del regolamento (CE) n. 549/20046, del regolamento (CE)
-n. 550/20047 e del regolamento (CE) n. 1794/20068 nella versione vincolante per la
-Svizzera conformemente al numero 5 dell’allegato all’Accordo,9
+internazionale (Convenzione di Chicago);
+in esecuzione dell’Accordo multilaterale del 12 febbraio 19814 sulle tasse di rotta e
+dell’accordo del 21 giugno 19995 tra la Confederazione Svizzera e la Comunità
+europea sul trasporto aereo;
+in particolare del regolamento (CE) n. 549/20046, del regolamento (CE) n.
+550/20047 e del regolamento di esecuzione (UE) n. 391/20138 nella versione
+vincolante per la Svizzera secondo il numero 5 dell’allegato all’Accordo,9
 ordina:
 
 Capitolo 1:10 Disposizioni generali
@@ -56,14 +56,15 @@ RS 0.748.127.192.68
 Regolamento (CE) n. 549/2004 del Parlamento europeo e del Consiglio, del 10 marzo
 2004, che stabilisce i principi generali per l’istituzione del cielo unico europeo («Regolamento quadro»).
 7
-Regolamento (CE) n. 550/2004 del Parlamento europeo e del Consiglio, del 10 marzo
-2004, sulla fornitura di servizi di navigazione aerea nel cielo unico europeo («Regolamento sulla fornitura dei servizi»).
+Regolamento (CE) n. 550/2004 del Parlamento europeo e del Consiglio, del
+10 marzo 2004, sulla fornitura di servizi di navigazione aerea nel cielo unico europeo
+(«Regolamento sulla fornitura dei servizi»).
 8
-Regolamento (CE) n. 1794/2006 della Commissione, del 6 dicembre 2006, che istituisce
-un sistema di tariffazione comune per i servizi di navigazione aerea.
+Regolamento di esecuzione (UE) n. 391/2013 della Commissione, del 3 maggio 2013, che
+istituisce un sistema di tariffazione comune per i servizi di navigazione aerea.
 9
-Nuovo testo giusta il n. I dell’O del 14 giu. 2013, in vigore dal 1° lug. 2013
-(RU 2013 1919).
+Nuovo testo giusta il n. I dell’O del 13 gen. 2016, in vigore dal 1° feb. 2016
+(RU 2016 313).
 10
 L’unità di partizione «Sezione» è stata sostituita da «Capitolo» in tutto il presente testo
 giusta il n. I dell’O del 29 giu. 2011, in vigore dal 1° ago. 2011 (RU 2011 3503).
@@ -336,7 +337,8 @@ degli indennizzi previsti dalle convenzioni internazionali;
 
 c.
 
-dei contributi della Confederazione per la copertura delle perdite di proventi all’estero (art. 12):
+dei contributi della Confederazione per la copertura delle perdite di proventi
+all’estero (art. 12):
 Nuovo testo giusta il n. I dell’O del 24 gen. 2001, in vigore dal 1° gen. 2001
 (RU 2001 514).
 Nuovo testo giusta il n. I dell’O del 24 gen. 2001, in vigore dal 1° gen. 2001
@@ -375,14 +377,14 @@ degli introiti provenienti da altre prestazioni.
 
 Capitolo 3:38 Finanziamento del servizio della sicurezza aerea
 Sezione 1: Disposizioni generali
-Art. 10
+Art. 1039
 
-Limitazione del campo d’applicazione del regolamento (CE)
-n. 1794/2006
+Limitazione del campo d’applicazione del regolamento di esecuzione
+(UE) n. 391/2013
 
-In applicazione dell’articolo 1 capoverso 5 del regolamento (CE) n. 1794/2006 il
-regolamento (CE) n. 1794/2006 non vale per gli aerodromi della categoria II
-secondo l’articolo 25.
+In applicazione dell’articolo 1 paragrafo 5 del regolamento di esecuzione (UE) n.
+391/2013, il regolamento di esecuzione (UE) n. 391/2013 non vale per gli aerodromi
+della categoria II secondo l’articolo 25.
 Art. 11
 
 Limitazione delle sovvenzioni incrociate
@@ -413,17 +415,19 @@ all’estero. Per l’allestimento del preventivo Skyguide comunica all’UFAC u
 delle perdite di proventi presumibili.
 2 Un’impresa di revisione sotto sorveglianza statale secondo l’articolo 7 della legge
 
-federale del 16 dicembre 200539 sull’abilitazione e la sorveglianza dei revisori e
+federale del 16 dicembre 200540 sull’abilitazione e la sorveglianza dei revisori e
 l’UFAC esaminano l’ammontare effettivo delle perdite di proventi al termine
 dell’esercizio. I costi dell’esame sono a carico di Skyguide.
-
 38
 39
+40
 
 6
 
 Nuovo testo giusta il n. I dell’O del 29 giu. 2011, in vigore dal 1° ago. 2011
 (RU 2011 3503).
+Nuovo testo giusta il n. I dell’O del 13 gen. 2016, in vigore dal 1° feb. 2016
+(RU 2016 313).
 RS 221.302
 
 Servizio della sicurezza aerea. O
@@ -439,10 +443,8 @@ Skyguide nell’anno successivo.
 4 Skyguide comunica all’UFAC su richiesta tutte le informazioni necessarie per
 
 determinare l’importo da versare.
-5 L’UFAC conclude con Skyguide ogni anno un accordo d’indennizzo. Tale accordo
+5 L’UFAC conclude con Skyguide ogni anno un accordo d’indennizzo
 
-disciplina in particolare i contributi che la Confederazione è tenuta a versare
-nell’anno considerato e le modalità per il versamento.
 Art. 13
 
 Disposizioni generali sulle zone di tariffazione
@@ -476,7 +478,8 @@ eccedenze del periodo di tariffazione precedente sono presi in considerazione.
 
 zione dei piani di prestazione e la ripartizione del rischio del costo e del traffico
 nell’ambito dei servizi della sicurezza aerea. Determinanti sono in particolare le
-disposizioni degli articoli 6a e 11 del regolamento (CE) n. 1794/2006.
+disposizioni degli articoli 7, 13 e 14 del regolamento di esecuzione (UE)
+n. 391/2013.41
 Art. 15
 
 Ponderazione delle tariffe delle tasse
@@ -497,6 +500,10 @@ Debitori di tasse di sicurezza aerea
 
 1 Le tasse di sicurezza aerea sono dovute dal detentore dell’aeromobile.
 2 Se il detentore è ignoto, le tasse sono dovute dal proprietario dell’aeromobile.
+41
+
+Nuovo testo giusta il n. I dell’O del 13 gen. 2016, in vigore dal 1° feb. 2016
+(RU 2016 313).
 
 7
 
@@ -529,7 +536,7 @@ Pubblicazione delle tasse
 
 Il tariffario della sicurezza aerea è pubblicato dall’UFAC nella Pubblicazione
 d’informazioni aeronautiche della Svizzera (Aeronautical Information Publication,
-AIP)40.
+AIP)42.
 
 Sezione 2: Finanziamento dei servizi della sicurezza aerea di rotta
 Art. 19
@@ -555,9 +562,8 @@ una tassa di rotta per ogni volo.
 3 Ai fini del calcolo della base di costo per le tasse della sicurezza aerea delle rotte,
 
 Skyguide compila e trasmette all’UFAC le tabelle di rapportazione consolidate di
-cui agli allegati II e III dei Princìpi per fissare la base di costo per le tasse dei servizi
-di rotta e per il calcolo delle quote unitarie di Eurocontrol (Principes d’établissement
-40
+
+42
 
 8
 
@@ -568,8 +574,8 @@ Servizio della sicurezza aerea. O
 
 748.132.1
 
-de l’assiette des coûts pour les redevances des services de route et principes de
-calcul des taux unitaires41).
+cui all’allegato III dei Princìpi per fissare la base di costo per le tasse dei servizi di
+rotta e per il calcolo delle quote unitarie di Eurocontrol43.44
 4I
 
 fornitori dei singoli servizi della sicurezza aerea nella zona di tariffazione
@@ -578,8 +584,8 @@ sotto forma di tabelle di rapportazione secondo il capoverso 3. Essi si attengon
 scadenze fissate da Skyguide.
 
 Sezione 3:
-Finanziamento dei servizi per la sicurezza di avvicinamento e
-di decollo nella categoria di aerodromi I (aeroporti nazionali)
+Finanziamento dei servizi per la sicurezza di avvicinamento e di decollo
+nella categoria di aerodromi I (aeroporti nazionali)
 Art. 22
 
 Zona di tariffazione nella categoria di aerodromi I
@@ -604,8 +610,8 @@ avvicinamento.
 2 Ai fini del calcolo della base di costo per le tasse per la sicurezza di avvicinamento
 
 e di decollo, il fornitore dei servizi di navigazione aerea compila e trasmette
-all’UFAC le tabelle di rapportazione consolidate di cui agli allegati II e VI del
-regolamento (CE) n. 1794/2006.
+all’UFAC le tabelle di rapportazione consolidate di cui agli allegati II, V, VI e VII
+del regolamento di esecuzione (UE) n. 391/2013.45
 3 I fornitori di singoli servizi della sicurezza aerea negli aerodromi della categoria I
 
 trasmettono al fornitore dei servizi di navigazione aerea almeno le informazioni
@@ -616,11 +622,16 @@ attengono alle scadenze fissate da Skyguide.
 fornitore dei servizi di navigazione aerea. Questi può delegare l’incasso all’esercente
 dell’aerodromo.
 
-41
+43
+44
+45
 
-I Princìpi possono essere richiesti gratuitamente presso Eurocontrol (www.eurocontrol.int
-oppure Rue de la Fusée 96, 1130 Bruxelles, Belgio) oppure possono essere consultati
-presso l’UFAC.
+I Princìpi possono essere richiesti a Eurocontrol (Rue de la Fusée 96, 1130 Bruxelles,
+Belgio, www.eurocontrol.com) oppure essere consultati gratuitamente presso l’UFAC.
+Nuovo testo giusta il n. I dell’O del 13 gen. 2016, in vigore dal 1° feb. 2016
+(RU 2016 313).
+Nuovo testo giusta il n. I dell’O del 13 gen. 2016, in vigore dal 1° feb. 2016
+(RU 2016 313).
 
 9
 
@@ -629,8 +640,8 @@ presso l’UFAC.
 Aviazione
 
 Sezione 4:
-Finanziamento dei servizi per la sicurezza di avvicinamento e
-di decollo nella categoria di aerodromi II
+Finanziamento dei servizi per la sicurezza di avvicinamento e di decollo
+nella categoria di aerodromi II
 Art. 25
 
 Zone di tariffazione nella categoria di aerodromi II
@@ -650,7 +661,7 @@ comune è pure necessario presentare una richiesta all’UFAC.
 consultare preventivamente le cerchie interessate e allegare alla richiesta l’esito della
 consultazione.
 
-Art. 2742
+Art. 2746
 
 Finanziamento
 
@@ -667,7 +678,7 @@ della categoria II.
 2 Per il calcolo delle tasse si applicano le disposizioni contenute nel capitolo III
 capoversi 44, 45 numero iii, 46, 47 numeri iii-iv e vi-viii nonché 48 del documento
 9082 «ICAO’s Policies on Charges for Airports and Air Navigations Services»
-(8a edizione, 2009)43.
+(8a edizione, 2009)47.
 3 È possibile prevedere tasse per la sicurezza di avvicinamento e di decollo ridotte
 
 per i voli d’istruzione e i voli che si servono in misura minore di servizi della sicurezza aerea.
@@ -675,8 +686,8 @@ per i voli d’istruzione e i voli che si servono in misura minore di servizi de
 
 formemente all’articolo 27. Esso può delegare l’incasso a terzi.
 
-42
-43
+46
+47
 
 10
 
@@ -702,14 +713,14 @@ deve superare i crediti provenienti dall’imposta sugli oli minerali concessi p
 considerato per i servizi per la sicurezza di avvicinamento e di decollo.
 3 Le richieste di aiuti finanziari devono essere presentate all’UFAC al più tardi entro
 
-la fine di marzo per l’anno corrente. La richiesta deve essere corredata di una previsione dei costi e dei ricavi, compresi i contributi secondo gli articoli 31 e 34.
+il 30 novembre per l’anno successivo. La richiesta deve essere corredata di una
+previsione dei costi e dei ricavi, compresi i contributi secondo gli articoli 31 e 34.48
 4 L’ammontare delle tasse per la sicurezza di avvicinamento e di decollo riscosse
 
 negli aerodromi che beneficiano di aiuti finanziari secondo il presente articolo deve
 essere almeno pari a quello dell’anno precedente l’ottenimento di tali aiuti finanziari.
-Questo importo minimo è adeguato almeno ogni cinque anni all’indice nazionale dei
-prezzi al consumo. Sono fatte salve riduzioni delle tasse in caso di comprovata
-riduzione effettiva dei costi.
+Sono tuttavia ammesse riduzioni delle tasse in caso di comprovata riduzione dei
+costi. Questo importo minimo è adeguato almeno ogni cinque anni all’indice nazionale dei prezzi al consumo.49
 5 L’UFAC fissa l’aiuto finanziario per ogni zona di tariffazione mediante decisione.
 
 Gli importi effettivi per ogni zona di tariffazione sono calcolati con la formula
@@ -723,7 +734,7 @@ fisso ammonta al massimo al 30 per cento dei costi non coperti con tasse o contr
 secondo gli articoli 31 e 34 delle relative zone di tariffazione.
 7 Un’impresa di revisione sotto sorveglianza statale secondo l’articolo 7 della legge
 
-del 16 dicembre 200544 sui revisori esamina su mandato del fornitore dei servizi di
+del 16 dicembre 200550 sui revisori esamina su mandato del fornitore dei servizi di
 cui all’articolo 27 il conto della sicurezza aerea delle relative zone di tariffazione.
 8 Se il conto secondo il capoverso 7 evidenzia che in un determinato anno l’aiuto
 finanziario è stato superiore ai costi non coperti da tasse e contributi secondo gli articoli 31 e 34, l’eccedenza deve essere restituita alla Confederazione.
@@ -738,8 +749,14 @@ di avvicinamento e di decollo: destinatario dell’aiuto finanziario
 
 necessarie per fissare l’ammontare dell’aiuto finanziario.
 
-44
+48
+49
+50
 
+Nuovo testo giusta il n. I dell’O del 13 gen. 2016, in vigore dal 1° feb. 2016
+(RU 2016 313).
+Nuovo testo giusta il n. I dell’O del 13 gen. 2016, in vigore dal 1° feb. 2016
+(RU 2016 313).
 RS 221.302
 
 11
@@ -749,8 +766,8 @@ Art. 31
 
 Aviazione
 
-Partecipazione di altri enti pubblici e di privati ai costi per
-la sicurezza di avvicinamento e di decollo
+Partecipazione di altri enti pubblici e di privati ai costi per la
+sicurezza di avvicinamento e di decollo
 
 1 L’esercente
 
@@ -766,13 +783,9 @@ Esenzione dalle tasse di rotta
 
 1 Sono esonerati dalle tasse di rotta:
 
-a.
-
-i voli secondo l’articolo 9 paragrafo 1 del regolamento (CE) n. 1794/200645;
-per i voli di ricerca o soccorso l’esenzione è limitata ai voli secondo
-l’ordinanza del 7 novembre 200146 concernente il servizio di ricerche e di
-salvataggio dell’aviazione civile (ORSA);
-
+a.51 i voli secondo l’articolo 10 paragrafo 1 del regolamento di esecuzione (UE)
+n. 391/2013; per i voli di ricerca o soccorso l’esenzione è limitata ai voli secondo l’ordinanza del 7 novembre 200152 concernente il servizio di ricerche
+e di salvataggio dell’aviazione civile (ORSA);
 b.
 
 i voli svolti esclusivamente per verificare e collaudare equipaggiamenti
@@ -795,9 +808,9 @@ Esenzione dalle tasse di avvicinamento e di decollo
 
 Sono esonerati dalle tasse di avvicinamento e di decollo:
 
-45
-46
-47
+51
+52
+53
 
 12
 
@@ -810,23 +823,22 @@ di stato nel piano di volo:
 
 b.
 
-i voli di ricerca e soccorso secondo l’ORSA47;
+i voli di ricerca e soccorso secondo l’ORSA53;
 
-Secondo il n. 5 dell’all. 5 dell’Acc. del 21 giu. 1999 tra la Confederazione Svizzera e la
-Comunità europea sul trasporto aereo.
+c.
+
+i voli svolti esclusivamente per verificare e collaudare equipaggiamenti
+utilizzati o da essere utilizzati come ausili terrestri alla navigazione aerea;
+Nuovo testo giusta il n. I dell’O del 13 gen. 2016, in vigore dal 1° feb. 2016
+(RU 2016 313).
 RS 748.126.1
 RS 748.126.1
 
 Servizio della sicurezza aerea. O
 
-c.
-
 748.132.1
 
-i voli svolti esclusivamente per verificare e collaudare equipaggiamenti
-utilizzati o da essere utilizzati come ausili terrestri alla navigazione aerea;
 non sono tuttavia esonerati i voli del relativo aeromobile verso un determinato luogo d’impiego.
-
 Art. 34
 
 Assunzione dei costi da parte della Confederazione
@@ -843,16 +855,22 @@ secondo l’articolo 32 capoverso 1 lettera c sono indennizzati sulla base dei c
 marginali.
 
 Sezione 6: Fissazione e approvazione delle tariffe delle tasse
+Art. 34a54
+
+Aerodromi della categoria I
+
+La fissazione e l’approvazione delle tariffe delle tasse per gli aerodromi della categoria I sono disciplinate dal regolamento di esecuzione (UE) n. 391/2013.
 Art. 35
 
-Consultazione sulle tasse di avvicinamento e di decollo
+Aerodromi della categoria II: consultazione sulle tasse di
+avvicinamento e di decollo55
 
-1 L’organo incaricato di fissare la tassa consulta gli utenti dell’aerodromo diretta-
+1 L’organo incaricato di fissare la tassa per gli aerodromi della categoria II consulta
 
-mente interessati o le loro associazioni oralmente o per scritto a proposito delle
-tariffe delle tasse di avvicinamento e di decollo.
+gli utenti dell’aerodromo direttamente interessati o le loro associazioni oralmente o
+per scritto a proposito delle tariffe delle tasse di avvicinamento e di decollo.56
 2 Esso informa gli utenti dell’aerodromo nella circolare d’informazioni aeronautiche
-(Aeronautical Information Circular, AIC)48 al più tardi quattro mesi prima della
+(Aeronautical Information Circular, AIC)57 al più tardi quattro mesi prima della
 prevista entrata in vigore della tassa sull’ammontare, sulle modalità della consultazione e su dove ottenere la documentazione relativa alla consultazione.
 3 La documentazione relativa alla consultazione contiene almeno le indicazioni sulle
 
@@ -861,28 +879,33 @@ aereo.
 4 In caso di consultazione scritta è concesso un periodo per la presentazione dei
 pareri di almeno un mese dalla data di pubblicazione nell’AIC. In caso di consultazione orale la documentazione relativa alla consultazione deve essere messa a disposizione al più tardi due settimane prima della seduta di consultazione. Ai partecipanti
 alla consultazione è messo a disposizione un verbale.
+54
+55
+56
+57
 
-Art. 36
-
-Approvazione delle tasse di avvicinamento e di decollo
-
-1 Il DATEC approva le tariffe delle tasse applicando per analogia l’articolo 15 della
-
-legge del 20 dicembre 198549 sulla sorveglianza dei prezzi.
-
-48
-49
-
+Introdotto dal n. I dell’O del 13 gen. 2016, in vigore dal 1° feb. 2016 (RU 2016 313).
+Nuovo testo giusta il n. I dell’O del 13 gen. 2016, in vigore dal 1° feb. 2016
+(RU 2016 313).
+Nuovo testo giusta il n. I dell’O del 13 gen. 2016, in vigore dal 1° feb. 2016
+(RU 2016 313).
 L’AIC può essere richiesta presso Skyguide (www.skyguide.ch oppure Casella postale 23,
 8602 Wangen bei Dübendorf).
-RS 942.20
 
 13
 
 748.132.1
+Art. 36
 
 Aviazione
 
+Aerodromi della categoria II: approvazione delle tasse di
+avvicinamento e di decollo58
+
+1 Il DATEC approva le tariffe delle tasse praticate negli aerodromi della categoria II
+
+applicando per analogia l’articolo 15 della legge federale del 20 dicembre 198559
+sulla sorveglianza dei prezzi.60
 2 L’organo incaricato di fissare la tassa presenta una richiesta motivata all’UFAC
 
 all’indirizzo del DATEC al più tardi due mesi e mezzo prima dell’entrata in vigore
@@ -930,26 +953,32 @@ Fornitore del servizio di meteorologia aeronautica e UFAC
 1 Il fornitore del servizio civile di meteorologia aeronautica fattura le sue prestazioni
 
 al fornitore dei servizi della circolazione aerea.
-2 L’UFAC fattura al fornitore dei servizi della circolazione aerea le sue spese nel
-
-settore della vigilanza e nel settore dell’organizzazione del servizio della sicurezza
-aerea compresa la definizione della struttura dello spazio aereo, sempreché tali spese
-siano coperte da emolumenti riscossi secondo l’ordinanza del 28 settembre 200750
-sugli emolumenti dell’Ufficio federale dell’aviazione civile.
-3 Il fornitore del servizio civile di meteorologia aeronautica e l’UFAC comunicano i
-
-costi presumibili delle loro prestazioni al fornitore dei servizi della navigazione
-aerea entro il termine impartito da quest’ultimo.
-50
+58
+59
+60
 
 14
 
-RS 748.112.11
+Nuovo testo giusta il n. I dell’O del 13 gen. 2016, in vigore dal 1° feb. 2016
+(RU 2016 313).
+RS 942.20
+Nuovo testo giusta il n. I dell’O del 13 gen. 2016, in vigore dal 1° feb. 2016
+(RU 2016 313).
 
 Servizio della sicurezza aerea. O
 
 748.132.1
 
+2 L’UFAC fattura al fornitore dei servizi della circolazione aerea le sue spese nel
+
+settore della vigilanza e nel settore dell’organizzazione del servizio della sicurezza
+aerea compresa la definizione della struttura dello spazio aereo, sempreché tali spese
+siano coperte da emolumenti riscossi secondo l’ordinanza del 28 settembre 200761
+sugli emolumenti dell’Ufficio federale dell’aviazione civile.
+3 Il fornitore del servizio civile di meteorologia aeronautica e l’UFAC comunicano i
+
+costi presumibili delle loro prestazioni al fornitore dei servizi della navigazione
+aerea entro il termine impartito da quest’ultimo.
 4 Essi rendono conto dei loro costi nell’ambito della procedura di consultazione
 
 prescritta per la fissazione delle tasse.
@@ -973,7 +1002,7 @@ presenta una panoramica su costi e proventi totali dei servizi della sicurezza a
 forniti nello spazio aereo svizzero. Gli organi responsabili del finanziamento dei
 servizi della sicurezza aerea comunicano all’UFAC le informazioni necessarie.
 
-Capitolo 4:51
+Capitolo 4:62
 Registrazione di conversazioni di fondo nel servizio della sicurezza
 aerea
 Art. 40a
@@ -985,7 +1014,20 @@ Responsabilità e settore d’utilizzo
 re, mediante un sistema idoneo (Ambient Voice Recording Equipment, AVRE),
 conversazioni e rumori di fondo negli ambienti adibiti al traffico aereo ai fini delle
 inchieste sugli infortuni aeronautici e gli incidenti gravi ai sensi dell’articolo 1
-dell’ordinanza del 23 novembre 199452 concernente le inchieste sugli infortuni
+
+61
+62
+
+RS 748.112.11
+Introdotto dal n. I dell’O del 14 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1919).
+
+15
+
+748.132.1
+
+Aviazione
+
+dell’ordinanza del 23 novembre 199463 concernente le inchieste sugli infortuni
 aeronautici e incidenti gravi.
 2 Esso gestisce la collezione di dati allestita con l’AVRE ed è il servizio responsabile
 
@@ -996,19 +1038,7 @@ scono i servizi di controllo del traffico aereo (controllori del traffico aereo 
 4 Esso assicura che per i controllori del traffico aereo interessati, oltre a detti posti di
 
 lavoro, siano disponibili uffici e locali di riposo non sorvegliati.
-
-51
-52
-
-Introdotto dal n. I dell’O del 14 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1919).
-RS 748.126.3
-
-15
-
-748.132.1
 Art. 40b
-
-Aviazione
 
 Obbligo di informare
 
@@ -1052,7 +1082,18 @@ se ciò è indispensabile ai fini della manutenzione.
 
 parte delle Forze aeree il fornitore dei servizi di navigazione aerea rende accessibili i
 dati al SUSI, per quanto ciò sia possibile per ragioni di tutela del segreto militare.
+
+63
+
+16
+
+RS 748.126.3
+
+Servizio della sicurezza aerea. O
+
 Art. 40e
+
+748.132.1
 
 Servizio di mediazione
 
@@ -1075,12 +1116,6 @@ Valutazione
 
 le registrazioni unicamente per i bisogni dell’inchiesta su un infortunio aeronautico o
 su un incidente grave.
-16
-
-Servizio della sicurezza aerea. O
-
-748.132.1
-
 2 Il fornitore dei servizi di navigazione aerea, i controllori del traffico aereo interes-
 
 sati e il servizio di mediazione hanno diritto di prendere parte alla procedura di
@@ -1115,6 +1150,13 @@ contro la perdita, l’accesso di terzi non autorizzati e le manipolazioni.
 
 prima di metterlo in servizio. A tale scopo consulta preliminarmente le associazioni
 del personale dei controllori del traffico aereo interessati.
+
+17
+
+748.132.1
+
+Aviazione
+
 4 Il regolamento disciplina in particolare:
 
 a.
@@ -1150,13 +1192,7 @@ il coordinamento con il SUSI nella procedura di valutazione.
 5 Le autorizzazioni di cui al capoverso 4 lettere b, c ed e possono essere rilasciate
 
 unicamente a impiegati del fornitore dei servizi di navigazione aerea.
-
-17
-
-748.132.1
 Art. 40h
-
-Aviazione
 
 Confidenzialità
 
@@ -1180,6 +1216,9 @@ Art. 40k
 Disposizioni penali
 
 Ai sensi dell’articolo 91 capoverso 1 lettera i LNA, è punito chiunque:
+
+18
+
 a.
 
 manipola registrazioni;
@@ -1193,62 +1232,82 @@ c.
 accede a registrazioni senza esserne autorizzato, utilizza o trasmette registrazioni, informazioni o dati marginali, oppure viola l’obbligo di trattare questi
 ultimi in modo confidenziale;
 
+Servizio della sicurezza aerea. O
+
 d.
+
+748.132.1
 
 non rispetta le prescrizioni sui provvedimenti di protezione tecnici e organizzativi.
 
-Capitolo 5:53 Disposizioni transitorie
+Capitolo 5:64 Disposizioni transitorie
 Art. 41
 1 Tutti gli aerodromi della categoria II ai quali Skyguide, o una società che opera
 
 sotto la sua responsabilità, garantisce i servizi per la sicurezza di avvicinamento e di
-decollo costituiscono fino al 31 dicembre 2015 una zona di tariffazione unitaria. In
+decollo costituiscono fino al 31 dicembre 2016 una zona di tariffazione unitaria. In
 deroga all’articolo 27 Skyguide è responsabile del finanziamento dei servizi per la
 sicurezza di avvicinamento e di decollo in questa zona di tariffazione. In deroga
-all’articolo 30 gli aiuti finanziari concessi a questa zona di tariffazione conformemente all’articolo 29 sono versati fino al 31 dicembre 2015 a titolo d’indennizzo a
-Skyguide. L’UFAC conclude a questo scopo un accordo d’indennizzo con Skyguide.
-53
-
-18
-
-Originario Cap. 4. Nuovo testo giusta il n. I dell’O del 29 giu. 2011, in vigore dal
-1° ago. 2011 (RU 2011 3503).
-
-Servizio della sicurezza aerea. O
-
-748.132.1
-
+all’articolo 30 gli aiuti finanziari concessi a questa zona di tariffazione conformemente all’articolo 29 sono versati fino al 31 dicembre 2016 a titolo d’indennizzo a
+Skyguide. L’UFAC conclude a questo scopo un accordo d’indennizzo con Skyguide.65
 2 In deroga all’articolo 11 l’UFAC può autorizzare su richiesta di Skyguide fino al
 
 31 dicembre 2015 sovvenzioni incrociate tra la categoria di aerodromi I e la zona di
 tariffazione comune secondo il capoverso 1. Gli utenti degli aeroporti nazionali o i
 loro rappresentanti devono essere consultati prima della presentazione della
 domanda.
-3 Fino al 31 dicembre 2015 Skyguide può fissare, in deroga all’allegato V del rego-
+3 Fino al 31 dicembre 2025 Skyguide può fissare, in deroga all’allegato V del rego-
 
-lamento (CE) n. 1794/2006, le tasse per la sicurezza di avvicinamento e di decollo
-della categoria I per gli aeromobili fino a un peso massimo al decollo di 30 tonnellate.
+lamento di esecuzione (UE) n. 391/213, le tasse per la sicurezza di avvicinamento e
+di decollo della categoria I per gli aeromobili fino a un peso massimo al decollo di
+30 tonnellate.66
 4 L’UFAC
 
 allestisce per la prima volta il conto della sicurezza aerea svizzera
-(art. 40) per l’esercizio 2016.
+(art. 40) per l’esercizio 2017.67
+
 Art. 42
 
 Diritto previgente: abrogazione
 
 Sono abrogate:
+
+64
+65
+66
+67
+68
+69
+
 a.
 
-l’ordinanza del 18 maggio 198854 concernente il servizio della sicurezza
+l’ordinanza del 18 maggio 198868 concernente il servizio della sicurezza
 aerea;
 
 b.
 
-l’ordinanza del 10 settembre 198655 istitutiva della tassa federale di sicurezza aerea;
+l’ordinanza del 10 settembre 198669 istitutiva della tassa federale di sicurezza aerea;
+
+Originario Cap. 4. Nuovo testo giusta il n. I dell’O del 29 giu. 2011, in vigore dal
+1° ago. 2011 (RU 2011 3503).
+Nuovo testo giusta il n. I dell’O del 13 gen. 2016, in vigore dal 1° feb. 2016
+(RU 2016 313).
+Nuovo testo giusta il n. I dell’O del 13 gen. 2016, in vigore dal 1° feb. 2016
+(RU 2016 313).
+Nuovo testo giusta il n. I dell’O del 13 gen. 2016, in vigore dal 1° feb. 2016
+(RU 2016 313).
+[RU 1988 940, 1992 2399]
+[RU 1986 1683]
+
+19
+
+748.132.1
+
+Aviazione
+
+l’ordinanza del 23 agosto 198970 concernente la creazione di zone regolamentate intorno ad aerodromi militari.
 
 c.
-
-l’ordinanza del 23 agosto 198956 concernente la creazione di zone regolamentate intorno ad aerodromi militari.
 
 Art. 43
 
@@ -1257,21 +1316,17 @@ Entrata in vigore
 1 La presente ordinanza entra in vigore il 1° gennaio 1996.
 2 L’articolo 12 è valido fino al 31 marzo 2020.
 
-54
-55
-56
+70
 
-[RU 1988 940, 1992 2399]
-[RU 1986 1683]
+20
+
 [RU 1989 1761]
-
-19
 
 748.132.1
 
-Aviazione
+Servizio della sicurezza aerea. O
 
-Allegato 157
+Allegato 171
 (art. 2 cpv. 2)
 
 Compiti di sicurezza aerea affidati a Skyguide
@@ -1302,8 +1357,8 @@ per gli aerodromi di Berna-Belp, Ginevra,
 Lugano e Zurigo nonché per altri aerodromi designati dall’UFAC aperti ai voli
 strumentali.
 
-1.4 Disciplinamento del flusso
-del traffico aereo
+1.4 Disciplinamento del flusso del
+traffico aereo
 
 nello spazio aereo svizzero e, nella misura
 in cui lo prevedano accordi bilaterali,
@@ -1322,9 +1377,7 @@ Servizio d’allarme
 delle unità AIS aerodromo nello
 svolgimento di questo compito
 
-57
-
-20
+71
 
 4
 
@@ -1358,12 +1411,16 @@ Servizi speciali per la salvaguardia della sovranità sullo spazio aereo
 Originario: all. Introdotto dal n. II dell’O del 24 gen. 2001, in vigore dal 1° gen. 2001
 (RU 2001 514).
 
-Servizio della sicurezza aerea. O
+21
+
+748.132.1
 
 10 Servizio di valutazione delle
 procedure di volo
 
-748.132.1
+22
+
+Aviazione
 
 valutazione sistematica delle procedure
 di rotta, di avvicinamento e di decollo
@@ -1376,13 +1433,10 @@ vengano effettuati da Skyguide o su
 incarico di quest’ultima. Nel dubbio, la
 decisione spetta all’UFAC.
 
-21
+Servizio della sicurezza aerea. O
 
 748.132.1
-
-Aviazione
-
-Allegato 258
+Allegato 272
 (art. 22 e 25)
 
 Categorie di aerodromo
@@ -1399,9 +1453,7 @@ aeroporto nazionale di Zurigo.
 Categoria II
 I seguenti aerodromi rientrano nella categoria II conformemente all’articolo 25:
 
-58
-
-22
+72
 
 a.
 
@@ -1437,16 +1489,17 @@ aerodromo regionale di San Gallo-Altenrhein.
 
 Introdotto dal n. II dell’O del 29 giu. 2011, in vigore dal 1° ago. 2011 (RU 2011 3503).
 
+23
+
 748.132.1
 
-Servizio della sicurezza aerea. O
+Aviazione
 
-Allegato 359
+Allegato 373
 (art. 29 cpv. 5)
 
-Formula per la ripartizione degli aiuti finanziari
-della Confederazione per la sicurezza di avvicinamento e
-di decollo
+Formula per la ripartizione degli aiuti finanziari della
+Confederazione per la sicurezza di avvicinamento e di decollo
 La ripartizione degli aiuti finanziari della Confederazione per la sicurezza di avvicinamento e di decollo secondo l’articolo 29 è calcolata mediante la formula enunciata
 qui di seguito.
 a)
@@ -1472,24 +1525,18 @@ IFR) in un determinato aerodromo e la somma dei voli IFR di tutti gli aerodromi 
 G = rapporto tra il totale dei movimenti di volo in un determinato aerodromo
 e la somma dei movimenti di voli di tutti gli aerodromi che hanno chiesto un
 aiuto finanziario.
-
-59
-
-Introdotto dal n. II dell’O del 29 giu. 2011, in vigore dal 1° ago. 2011 (RU 2011 3503).
-
-23
-
-748.132.1
 b)
 
-Aviazione
-
 Passo 2:
+Nel caso in cui, in base al calcolo secondo il passo 1, risulta che a un aerodromo spetterebbe un importo più elevato dell’insufficienza di copertura
+presumibile (i costi meno i proventi delle tasse e meno i contributi secondo
+gli articoli 31 e 34) nel settore dei servizi della sicurezza aerea, l’eccedenza
+sarà ripartita in proporzione, in base alla formula esposta al passo 1, tra gli
+altri aerodromi che hanno chiesto un aiuto finanziario e che dopo la prima
+ripartizione non hanno ancora una copertura sufficiente.
 
-Nel caso in cui, in base al calcolo secondo il passo 1, risulta che a un
-aerodromo spetterebbe un importo più elevato dell’insufficienza di copertura presumibile (i costi meno i proventi delle tasse e meno i contributi secondo gli articoli 31
-e 34) nel settore dei servizi della sicurezza aerea, l’eccedenza sarà ripartita in proporzione, in base alla formula esposta al passo 1, tra gli altri aerodromi che hanno
-chiesto un aiuto finanziario e che dopo la prima ripartizione non hanno ancora una
-copertura sufficiente.
+73
 
 24
+
+Introdotto dal n. II dell’O del 29 giu. 2011, in vigore dal 1° ago. 2011 (RU 2011 3503).
