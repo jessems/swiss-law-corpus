@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "810.1"
 title: "Gesundheitsgesetz"
 lang: "de"
-version: "2011-01-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/810.1/versions/94/show_as_json"
+version: "2016-02-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/810.1/versions/1030/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13491"
 format: "lexwork"
 ---
@@ -13,447 +13,717 @@ format: "lexwork"
 
 Gesundheitsgesetz
 
-vom 20.10.1991 (Stand 01.01.2011)
+vom 03.12.2015 (Stand 01.02.2016)
 
-Das Volk des Kantons Obwalden erlässt,
+Der Kantonsrat des Kantons Obwalden,
 
-in Ausführung von Artikel 51 Absatz 1 des Bundesgesetzes über die Krankenversicherung vom 18. März 1994[^1],
+gestützt auf Artikel 34 und 60 der Kantonsverfassung vom 19. Mai 1968[^1],
 
-gestützt auf Artikel 34 der Kantonsverfassung vom 19. Mai 1968[^2], \*
-
-als Gesetz:
+beschliesst:
 
 # 1. Allgemeine Bestimmungen
 
-###### Art. 1 Zweck und Geltungsbereich
+###### Art. 1 Geltungsbereich
 
-<sup>1</sup> Dieses Gesetz regelt die öffentliche Gesundheitspflege.
+<sup>1</sup> Dieses Gesetz regelt das öffentliche Gesundheitswesen im Kanton Obwalden.
 
-<sup>2</sup> Es bezweckt die Erhaltung, die Förderung und den Schutz der Gesundheit.
+<sup>2</sup> Vorbehalten bleiben die Vorschriften eidgenössischer Erlasse oder interkantonaler Vereinbarungen und ergänzende kantonale Vorschriften.
 
-<sup>3</sup> Vorbehalten bleiben die Vorschriften eidgenössischer Erlasse oder interkantonaler Vereinbarungen und ergänzende kantonale Vorschriften.
+###### Art. 2 Zweck
 
-<sup>4</sup> Funktionen und Berufsbezeichnungen in diesem Gesetz und den darauf abgestützten Erlassen gelten für Personen beiden Geschlechts.
+<sup>1</sup> Dieses Gesetz bezweckt die Erhaltung, die Förderung, den Schutz und die Wiederherstellung der Gesundheit.
 
-###### Art. 2 \* Persönliche Verantwortung
+<sup>2</sup> Durch Massnahmen der Gesundheitsförderung und der Prävention sollen Beeinträchtigungen der Gesundheit soweit als möglich entgegengewirkt sowie die Förderung und die Erhaltung gesunder Lebensstile unterstützt werden.
 
-<sup>1</sup> Die öffentliche Gesundheitspflege geht von der Verantwortung der einzelnen Person für ihre Gesundheit und der Erziehungsberechtigten für die Gesundheit ihrer Kinder aus.
+<sup>3</sup> Die Bevölkerung trägt durch die Wahrnehmung ihrer Eigenverantwortung hinsichtlich ihrer Gesundheit angemessen zur Erreichung des Gesetzeszwecks bei.
 
 ###### Art. 3 Zusammenarbeit
 
-<sup>1</sup> Kanton und Einwohnergemeinden arbeiten in der öffentlichen Gesundheitspflege zusammen. Die Aufgabenteilung zwischen Kanton und Einwohnergemeinden erfolgt nach Massgabe dieses Gesetzes.
+<sup>1</sup> Der Kanton und die Einwohnergemeinden arbeiten auf dem Gebiet des öffentlichen Gesundheitswesens zusammen. Die Aufgabenteilung zwischen dem Kanton und den Einwohnergemeinden erfolgt nach Massgabe dieses Gesetzes.
 
-<sup>2</sup> Kanton und Einwohnergemeinden arbeiten beim Vollzug des Gesetzes mit Personen sowie privaten und öffentlichen Institutionen, die auf dem Gebiete der Gesundheitspflege tätig sind, nach Möglichkeit zusammen.
+<sup>2</sup> Der Kanton und die Einwohnergemeinden arbeiten beim Vollzug des Gesetzes mit öffentlichen oder privaten Institutionen und Organisationen sowie weiteren Personen nach Möglichkeit zusammen.
 
-# 2. Öffentliche Gesundheitspflege
+# 2. Öffentliches Gesundheitswesen
 
-## 2.1. Grundsätze der Aufgabenteilung zwischen Kanton und Gemeinden
+## 2.1. Grundsätze der Aufgabenteilung zwischen Kanton und Einwohnergemeinden
 
 ###### Art. 4 Gemeinsame Aufgaben
 
 <sup>1</sup> Gemeinsame Aufgaben von Kanton und Einwohnergemeinden sind:
 
-- a. \* die Gesundheitsförderung und Vorsorgemassnahmen, wie namentlich die Drogenbekämpfung, die weitere Suchtmittelbekämpfung und die Impfungen;
+- a. die Gesundheitsförderung und Prävention, wie namentlich die Drogenbekämpfung, die weitere Suchtmittelbekämpfung und die Impfungen;
 - b. die Bekämpfung übertragbarer Krankheiten;
-- c. \* …
-- d. der koordinierte Sanitätsdienst.
+- c. der koordinierte Sanitätsdienst.
 
 <sup>2</sup> Soweit die Gesetzgebung oder die vom Kantonsrat erlassenen Verordnungen nichts anderes bestimmen, tragen der Kanton und die Einwohnergemeinden die Kosten der gemeinsamen Aufgaben je zur Hälfte.
 
-<sup>3</sup> … \*
+<sup>3</sup> Die Beteiligung der Einwohnergemeinden erfolgt soweit als möglich anteilmässig nach Beanspruchung, in den übrigen Fällen nach der Einwohnerzahl gemäss Einwohnerkontrolle am 31. Dezember des Vorjahrs.
 
-<sup>4</sup> Die Beteiligung der Gemeinden erfolgt soweit als möglich anteilmässig nach Beanspruchung, in den übrigen Fällen nach der Einwohnerzahl gemäss Einwohnerkontrolle am 31. Dezember des Vorjahres.
+<sup>4</sup> Der Kanton kann die Erfüllung der Aufgaben nach Absatz 1 durch Vereinbarung mit anderen Kantonen, öffentlichen oder privaten Institutionen und Organisationen sowie weiteren Personen sicherstellen. Zum Abschluss von Vereinbarungen ist der Kantonsrat nach Anhörung der Einwohnergemeinden abschliessend zuständig.
 
-<sup>5</sup> Der Kanton kann die Erfüllung der Aufgaben nach Absatz 1 durch Vereinbarung mit andern Kantonen und öffentlichen oder privaten Institutionen sicherstellen. Zum Abschluss von Vereinbarungen ist der Kantonsrat nach Anhörung der Einwohnergemeinden abschliessend zuständig.
+###### Art. 5 Aufgaben des Kantons
 
-###### Art. 5 Hauptverantwortung des Kantons
+<sup>1</sup> Dem Kanton obliegen in Hauptverantwortung folgende Aufgaben:
 
-<sup>1</sup> Dem Kanton obliegen in Hauptverantwortung folgende Aufgaben der öffentlichen Gesundheitspflege:
-
-- a. die Sorge für eine ausreichende medizinische Versorgung der Bevölkerung;
-- b. die stationäre spitalmässige Grundversorgung;
-- c. die Koordination der ambulanten Versorgung;
-- d. soweit als Ergänzung zur Grundversorgung notwendig, die Sicherstellung der Behandlung von Kranken und Verunfallten in Spitälern und Kliniken;
+- a. die Sicherstellung einer ausreichenden medizinischen Versorgung;
+- b. die Gewährleistung der ambulanten und stationären Versorgung einschliesslich der Rettungsdienste, soweit nicht dieses Gesetz oder eine andere Gesetzgebung die Einwohnergemeinden zuständig erklärt;
+- c. die Förderung der Zusammenarbeit zwischen öffentlichen und privaten Einrichtungen im Kanton und in der Region sowie die Koordination der Tätigkeiten auf dem Gebiet des Gesundheitswesens;
+- d. die Aufsicht über Einrichtungen und Berufstätigkeiten des Gesundheitswesens einschliesslich des Schutzes der Patientenrechte;
 - e. die Sicherstellung der notwendigen chemischen, physikalischen und bakteriologischen Untersuchungen und Kontrollen in einem kantonalen Laboratorium;
-- f. \* die Ausbildung in den Berufen der Gesundheitspflege;
-- g. \* die Durchführung von Gesundheitskontrollen und Gesundheitsberatungen in den öffentlichen und privaten Schulen im Interesse der Gesundheitsvorsorge. Der Kanton führt dazu einen Schulgesundheitsdienst. Er kann Reihenuntersuche anordnen und Empfehlungen abgeben;
-- h. \* das sanitätsdienstliche Rettungswesen.
+- f. die Überwachung des Heil- und Betäubungsmittelwesens;
+- g. die Wahrnehmung der gesundheitspolizeilichen Aufgaben;
+- h. die Sicherstellung der amtsärztlichen Tätigkeit zugunsten der Strafverfolgungs-, Gerichts- und Verwaltungsbehörden;
+- i. die Durchführung von Gesundheitskontrollen und Gesundheitsberatungen in den Schulen sowie die Führung eines Schulgesundheitsdiensts;
+- k. die Regelung des koordinierten Sanitätsdiensts.
 
-<sup>2</sup> Der Kanton kann die Erfüllung der Aufgaben nach Absatz 1 Buchstaben d, e und f durch Vereinbarung mit andern Kantonen und öffentlichen oder privaten Institutionen sicherstellen. Zum Abschluss von Vereinbarungen ist der Kantonsrat abschliessend zuständig. \*
+<sup>2</sup> Der Kanton kann zur Erfüllung der Aufgabe nach Absatz 1 Buchstabe b finanzielle Mittel einsetzen für Massnahmen im Bereich Aus-, Weiter- und Fortbildung von im Gesundheitswesen tätigen Personen, für integrierte Versorgungsstrukturen sowie für die Organisation des ambulanten Notfalldiensts.
 
-###### Art. 6 Hauptverantwortung der Gemeinden
+<sup>3</sup> Er kann die Erfüllung der Aufgaben nach Absatz 1 Buchstaben b, c, e, f, g, h, i und k durch Vereinbarung mit anderen Kantonen, öffentlichen oder privaten Institutionen und Organisationen sowie weiteren Personen sicherstellen. Zum Abschluss von Vereinbarungen ist der Regierungsrat im Rahmen des Budgets zuständig, sofern die damit verbundenen Ausgaben insgesamt nicht mehr als Fr. 500 000.– oder jährlich Fr. 100 000.– betragen. In allen anderen Fällen ist der Kantonsrat abschliessend zuständig.
 
-<sup>1</sup> Den Einwohnergemeinden obliegen nach Massgabe dieses Gesetzes in Hauptverantwortung folgende Aufgaben der öffentlichen Gesundheitspflege:
+###### Art. 6 Aufgaben der Einwohnergemeinden
 
-- a. der Vollzug der gesundheitspolizeilichen Vorschriften, wie namentlich die Desinfektion gemäss Bundesgesetz über die Bekämpfung übertragbarer Krankheiten des Menschen[^3];
-- b. \* die Sicherstellung einer bedarfsgerechten, qualitätsorientierten und effizienten Versorgung mit Dienstleistungen der Hilfe und Pflege zu Hause; anzubieten sind die ambulante Grundversorgung gemäss Krankenpflege-Leistungsverordnung[^4], hauswirtschaftliche Dienstleistungen und ein Mahlzeitendienst;
-- c. die Sicherstellung der Familienhilfe, der Mütterberatung sowie des Hebammendienstes;
-- d. die Betagtenbetreuung sowie die Förderung von Betagtenheimen und anderer Betagten-Wohnformen;
-- e. \* die Sicherstellung der Betreuung von pflegebedürftigen Betagten in vom Kanton anerkannten Betagtenheimen;
-- f. \* die Durchführung von zahnprophylaktischen Massnahmen in den öffentlichen Schulen.
+<sup>1</sup> Den Einwohnergemeinden obliegen in Hauptverantwortung folgende Aufgaben:
 
-<sup>2</sup> Die Einwohnergemeinden können die Erfüllung der Aufgaben nach Absatz 1 durch Vereinbarung öffentlichen oder privaten Institutionen übertragen.
+- a. die Überwachung der allgemeinen Hygiene;
+- b. die Sicherstellung einer bedarfsgerechten, qualitätsorientierten und effizienten Versorgung mit Dienstleistungen der Hilfe und Pflege zu Hause; anzubieten sind die ambulante Grundversorgung gemäss Krankenpflege-Leistungsverordnung[^2], hauswirtschaftliche Dienstleistungen und ein Mahlzeitendienst;
+- c. die Betagtenbetreuung sowie die Förderung von Betagtenheimen und anderer Betagten-Wohnformen;
+- d. die Sicherstellung der Betreuung von pflegebedürftigen Personen in Pflegeheimen und weiteren Einrichtungen mit stationärer Langzeitpflege gemäss Pflegeheimliste;
+- e. die Sicherstellung der Familienhilfe, der Mütterberatung sowie des Hebammendiensts;
+- f. die Sicherstellung der Bestattungen;
+- g. der Vollzug der Vorschriften gemäss dem Bundesgesetz zum Schutz vor Passivrauchen[^3].
 
-<sup>3</sup> Die Einwohnergemeinden schliessen für die Sicherstellung der ambulanten Grundversorgung gemäss Krankenpflege-Leistungsverordnung und der hauswirtschaftlichen Dienstleistungen gemäss Absatz 1 Buchstabe b gemeinsam eine Leistungsvereinbarung mit der kantonalen Spitexträgerorganisation ab. Sie verpflichten die kantonale Spitexträgerorganisation, die für die schweizerische Spitex-Statistik relevanten Daten zur Verfügung zu stellen. \*
+<sup>2</sup> Die Einwohnergemeinden können die Erfüllung der Aufgaben nach Absatz 1 durch Vereinbarung öffentlichen oder privaten Institutionen und Organisationen sowie weiteren Personen übertragen. Sie können bestimmte Aufgaben gemeinsam wahrnehmen oder diese zusammen an öffentliche oder private Institutionen und Organisationen sowie weitere Personen übertragen.
+
+<sup>3</sup> Die Einwohnergemeinden schliessen für die Sicherstellung der spitalexternen Gesundheitspflege gemäss Krankenpflege-Leistungsverordnung[^4] und der Hilfe zu Hause gemäss Absatz 1 Buchstabe b gemeinsam eine Leistungsvereinbarung mit der kantonal anerkannten Spitexträgerorganisation ab.
 
 ## 2.2. Organisation und Zuständigkeit
 
-###### Art. 7 \* Kantonale Organe a. Kantonsrat
+###### Art. 7 Kantonale Organe a. Kantonsrat
 
-<sup>1</sup> Der Kantonsrat ist insbesondere zuständig für:
+<sup>1</sup> Der Kantonsrat übt die Oberaufsicht über das Kantonsspital aus und ist insbesondere zuständig für:
 
-- a. \* die Erteilung des Leistungsauftrags an das Kantonsspital;
-- b. \* die Genehmigung des jährlichen leistungsbezogenen Globalkredits des Kantonsspitals sowie allfälliger Zusatzkredite für Erweiterungen des Leistungsauftrags;
-- c. \* die Genehmigung des Pauschalbetrags für Investitionen des Kantonsspitals, ausgenommen für Bauinvestitionen;
-- d. \* die Beschlussfassung über Ausgaben für Landerwerb und Bauinvestitionen des Kantonsspitals, unter Vorbehalt des fakultativen Referendums;
-- e. \* die Genehmigung des Rechenschaftsberichts und der Jahresrechnung des Kantonsspitals;
-- f. \* die Wahl der Aufsichtskommission des Kantonsspitals und deren Präsident oder Präsidentin auf Antrag des Regierungsrates.
+- a. die Erteilung des Leistungsauftrags an das Kantonsspital;
+- b. die Genehmigung des jährlichen leistungsbezogenen Kredits des Kantonsspitals sowie allfälliger Zusatzkredite für Erweiterungen des Leistungsauftrags;
+- c. die Beschlussfassung über Ausgaben für Landerwerb und Bauinvestitionen des Kantonsspitals, die nicht in die Zuständigkeit des Regierungsrats oder des Spitalrats fallen, unter Vorbehalt des Finanzreferendums;
+- d. die Genehmigung des Rechenschaftsberichts und der Jahresrechnung des Kantonsspitals.
 
-<sup>2</sup> Der Kantonsrat regelt durch Verordnung die Gesundheitskontrollen, Gesundheitsberatungen und die zahnprophylaktischen Massnahmen. \*
+###### Art. 8 b. Regierungsrat
 
-###### Art. 8 \* b. Regierungsrat
-
-<sup>1</sup> Dem Regierungsrat obliegt die Aufsicht über den Vollzug des Gesundheitsgesetzes, insbesondere:
+<sup>1</sup> Der Regierungsrat übt die Aufsicht über den Vollzug des Gesundheitsgesetzes aus und ist insbesondere zuständig für:
 
 - a. die Antragstellung über den Leistungsauftrag an das Kantonsspital;
-- b. die Antragstellung über den Globalkredit zur Erfüllung des Leistungsauftrags des Kantonsspitals und allfälliger Zusatzkredite bei dessen Erweiterung;
-- c. die Antragstellung für den Pauschalbetrag für Investitionen des Kantonsspitals, ausgenommen für Bauinvestitionen;
-- d. die Antragstellung für Landerwerb und Bauinvestitionen des Kantonsspitals;
-- e. der Abschluss der Leistungsvereinbarung mit dem Kantonsspital;
+- b. die Antragstellung über den jährlichen leistungsbezogenen Kredit zur Erfüllung des Leistungsauftrags des Kantonsspitals und allfälliger Zusatzkredite bei dessen Erweiterung;
+- c. die Antragstellung für Landerwerb und Bauinvestitionen des Kantonsspitals, sofern nicht der Regierungsrat selber den entsprechenden Entscheid zu treffen hat, sowie Entscheide über Um- und Neubauvorhaben bei Spitalliegenschaften mit Gesamtkosten von über einer Million Franken, welche das Kantonsspital im Rahmen seiner verfügbaren Mittel selber finanziert;
+- d. den Abschluss von Rechtsgeschäften mit dinglichem Charakter im Zusammenhang mit dem Kantonsspital;
+- e. den Abschluss der Leistungsvereinbarung mit dem Kantonsspital;
 - f. die Antragstellung zur Genehmigung des Rechenschaftsberichts und der Jahresrechnung des Kantonsspitals;
-- g. \* die Genehmigung der Taxen des Kantonsspitals;
-- h. \* die Wahl der Revisionsstelle;
-- i. \* die Anstellung des Kantonsarztes bzw. der Kantonsärztin, des kantonalen Schulzahnarztes bzw. der kantonalen Schulzahnärztin und des Kantonsapothekers bzw. der Kantonsapothekerin;
-- k. \* der Erlass des Pflichtenhefts für den Kantonsarzt bzw. die Kantonsärztin, den kantonalen Schulzahnarzt bzw. die kantonale Schulzahnärztin und den Kantonsapotheker bzw. die Kantonsapothekerin;
-- l. die Regelung des Wartegelds für Hebammen;
-- m. der Abschluss von Zusammenarbeitsverträgen mit andern Spitälern;
-- n. der Erlass von Vorschriften über die Führung des Kantonsspitals als Regiebetrieb nach den Grundsätzen der neuen Verwaltungsführung (New Public Management).
+- g. die Regelung der Modalitäten der Wahl und der Abberufung des Spitalrats, die Wahl der Mitglieder und des Präsidiums des Spitalrats und die Genehmigung von deren Entschädigung;
+- h. die Wahl der Revisionsstelle des Kantonsspitals;
+- i. die Anstellung des Kantonsarztes bzw. der Kantonsärztin, des Kantonszahnarztes bzw. der Kantonszahnärztin und des Kantonsapothekers bzw. der Kantonsapothekerin;
+- k. die Regelung des Wartegelds für Hebammen;
+- l. die Regelung der Gesundheitskontrollen, der Gesundheitsberatungen und der zahnprophylaktischen Massnahmen während der obligatorischen Schulzeit. Er kann in diesem Rahmen bestimmte Untersuchungen und Massnahmen als obligatorisch erklären, die Kostenverteilung regeln und, nach Anhörung der betreffenden Berufsorganisationen, die Tarife und Taxen für die entsprechenden Dienstleistungen festlegen;
+- m. den Erlass der kantonalen, nach Leistungsaufträgen in Kategorien gegliederten Spitalliste und der kantonalen Pflegeheimliste. Er kann mit den Listenspitälern Leistungsvereinbarungen abschliessen, in welchen insbesondere die Einzelheiten der Leistungsaufträge, die Qualitätssicherung, die Bereitstellung von Daten und Teilzahlungen und die Ausrichtung von Beiträgen für gemeinwirtschaftliche Leistungen im Rahmen des Budgets geregelt werden.
 
-###### Art. 9 \* c. Zuständiges Departement
+<sup>2</sup> Bei Katastrophen und anderen besonderen Vorkommnissen trifft der Regierungsrat, unter sinngemässer Anwendung des Bevölkerungsschutzgesetzes[^5], des Zivilschutzgesetzes[^6] und des Bundesgesetzes über die Bekämpfung übertragbarer Krankheiten[^7], alle Massnahmen, die zur Sicherstellung der medizinischen Versorgung der Bevölkerung erforderlich sind. Er kann insbesondere:
 
-<sup>1</sup> Das zuständige Departement vollzieht dieses Gesetz sowie die weiteren gesetzlichen Bestimmungen der Gesundheitspflege, soweit diese Aufgaben nicht ausdrücklich andern Instanzen übertragen sind. Ihm obliegt insbesondere:
+- a. die Angehörigen aller Berufe und aller Einrichtungen des Gesundheitswesens zum Einsatz verpflichten;
+- b. die freie Wahl der im Bereich des Gesundheitswesens tätigen Personen und Einrichtungen einschränken oder aufheben;
+- c. Impfungen obligatorisch erklären.
 
-- a. die Leitung und die Koordination der staatlichen Tätigkeiten in der Gesundheitspflege;
-- b. die Sicherstellung der Zusammenarbeit mit Institutionen der Gesundheitspflege auf kantonaler und interkantonaler Ebene;
-- c. der Abschluss von Tarifvereinbarungen mit den Krankenkassen über die ambulanten Dienste;
-- d. die Organisation des zivilen Notfalldienstes;
-- e. die Abwehr von Gesundheitsgefährdungen;
-- f. die Aufsicht über die Einrichtungen für Kranke, Verunfallte und andere Pflegebedürftige, Laboratorien, Ausbildungsstätten für Berufe der Gesundheitspflege und in diesen Berufen tätige Personen;
-- g. die Erteilung und der Entzug gesundheitspolizeilicher Bewilligungen;
-- h. \* die Erarbeitung des Leistungsauftrags an das Kantonsspital, des Globalkredits und der Investitionspauschale in Zusammenarbeit mit der Aufsichtskommission des Kantonsspitals;
-- i. \* die Organisation einer geeigneten Verwaltungssteuerung, um die Qualität, die Wirksamkeit und die Wirtschaftlichkeit des Kantonsspitals laufend zu überprüfen (strategisches Controlling);
-- k. \* die Organisation und Durchführung der Gesundheitskontrollen und Gesundheitsberatungen gemäss Art. 5 Bst. g dieses Gesetzes.
+###### Art. 9 c. Finanzdepartement
 
-<sup>2</sup> Das zuständige Departement kann einzelne Befugnisse auf den Kantonsarzt bzw. die Kantonsärztin, den Kantonstierarzt bzw. die Kantonstierärztin, den kantonalen Schulzahnarzt bzw. die kantonale Schulzahnärztin, den Kantonsapotheker bzw. die Kantonsapothekerin, die Gemeindeärzte und -ärztinnen oder das kantonale Laboratorium der Urkantone übertragen. \*
+<sup>1</sup> Das Finanzdepartement vollzieht dieses Gesetz sowie die weiteren gesetzlichen Bestimmungen auf dem Gebiet des Gesundheitswesens und übt die Aufsicht über das öffentliche Gesundheitswesen aus, soweit diese Aufgaben nicht ausdrücklich anderen Instanzen übertragen sind. Es vollzieht internationale und interkantonale Vereinbarungen.
 
-###### Art. 10 \* d. Aufsichtskommission
+<sup>2</sup> Ihm obliegt insbesondere:
 
-<sup>1</sup> Der aus fünf bis sieben Mitgliedern bestehenden Aufsichtskommission des Kantonsspitals obliegt insbesondere:
+- a. die Leitung und die Koordination der Massnahmen im Gesundheitswesen;
+- b. die Sicherstellung der Zusammenarbeit mit Einrichtungen, öffentlichen und privaten Institutionen und Organisationen sowie weiteren Personen des Gesundheitswesens auf kantonaler und interkantonaler Ebene;
+- c. die Koordination und die Überwachung des ambulanten Notfalldiensts (Art. 42 f. dieses Gesetzes);
+- d. die Abwehr von Gesundheitsgefährdungen;
+- e. die Aufsicht über Personen, welche eine Tätigkeit im Bereich des Gesundheitswesens ausüben, über Einrichtungen des Gesundheitswesens und über Ausbildungsstätten für Berufe des Gesundheitswesens (Art. 31 ff. und Art. 74 ff. dieses Gesetzes);
+- f. die Erteilung und der Entzug von Bewilligungen im Bereich des Gesundheitswesens (Art. 31 ff., Art. 44 ff. und Art. 72 dieses Gesetzes);
+- g. die Erarbeitung des Leistungsauftrags an das Kantonsspital und des jährlichen leistungsbezogenen Kredits in Zusammenarbeit mit dem Spitalrat des Kantonsspitals;
+- h. die Organisation einer geeigneten Verwaltungssteuerung, um die Qualität, die Wirksamkeit und die Wirtschaftlichkeit des Kantonsspitals laufend zu überprüfen;
+- i. die Organisation und die Durchführung der Gesundheitskontrollen und Gesundheitsberatungen (Art. 5 Abs. 1 Bst. i dieses Gesetzes).
+
+<sup>3</sup> Das Finanzdepartement kann Befugnisse im Bereich der Medizinalgesetzgebung auf den Kantonsarzt bzw. die Kantonsärztin, den Kantonstierarzt bzw. die Kantonstierärztin und den Kantonszahnarzt bzw. die Kantonszahnärztin, Befugnisse im Bereich der Heilmittelgesetzgebung auf den Kantonsapotheker bzw. die Kantonsapothekerin und Befugnisse im Bereich der Chemikalien- und Lebensmittelgesetzgebung auf das Laboratorium der Urkantone übertragen.
+
+###### Art. 10 d. Sicherheits- und Justizdepartement
+
+<sup>1</sup> Das Sicherheits- und Justizdepartement initiiert, unterstützt und koordiniert Massnahmen und Projekte zur Gesundheitsförderung und Prävention (Art. 65 ff. dieses Gesetzes).
+
+###### Art. 11 e. Volkswirtschaftsdepartement
+
+<sup>1</sup> Das Volkswirtschaftsdepartement sorgt mittels Richtlinien für einen einheitlichen Vollzug des Nichtraucherschutzes (Art. 67 dieses Gesetzes).
+
+###### Art. 12 f. Spitalrat
+
+<sup>1</sup> Der aus fünf bis sieben Mitgliedern bestehende Spitalrat ist das oberste Organ des Kantonsspitals. Ihm obliegt insbesondere:
 
 - a. die Aufsicht über die Geschäftsführung des Kantonsspitals;
 - b. das Festlegen der strategischen Ausrichtung und des Leistungsangebots des Kantonsspitals im Rahmen des Leistungsauftrags;
-- c. \* die Organisation der Spitalleitung;
-- d. \* die Genehmigung des Finanzplans, des Detailvoranschlags sowie die Antragstellung an den Regierungsrat in Bezug auf den jährlichen Globalkredit, die Jahresrechnung und den Rechenschaftsbericht;
-- e. \* die Anstellung des Spitaldirektors oder der Spitaldirektorin, der Chefärzte und Chefärztinnen sowie der Leitenden Ärzte und Ärztinnen, der Beleg- und Konsiliarärzte und -ärztinnen und des Leiters oder der Leiterin des Pflegedienstes;
-- f. \* auf Antrag der Spitalleitung die Bewilligung und Regelung der privatärztlichen Tätigkeit am Kantonsspital sowie die Regelung der Entschädigung an das Kantonsspital für die Inanspruchnahme von Personal, Räumlichkeiten, Einrichtungen, Verbandsmaterial und dergleichen;
-- g. \* der Abschluss der Leistungsvereinbarung mit dem Kanton;
-- h. \* die Festlegung der Taxen des Kantonsspitals;
-- i. \* die Antragstellung zur Wahl der Revisionsstelle des Kantonsspitals;
-- k. \* der Erlass eines Geschäftsreglementes.
+- c. die Genehmigung des Finanzplans (einschliesslich der Investitionsplanung für Spitalbauten und Betriebseinrichtungen über zehn Jahre), des Detailbudgets sowie die Antragstellung an den Regierungsrat in Bezug auf den jährlichen leistungsbezogenen Kredit, die Jahresrechnung und den Rechenschaftsbericht;
+- d. die Beschlussfassung über die Verwendung spitaleigener Fonds, sofern die Reglemente nicht andere Organe dafür vorsehen, und die Verwendung von Zuwendungen;
+- e. die Antragstellung über Um- und Neubauvorhaben bei Spitalliegenschaften sowie, im Einvernehmen mit dem Regierungsrat, Entscheide über Um- und Neubauvorhaben bei Spitalliegenschaften mit Gesamtkosten von bis zu einer Million Franken, welche das Kantonsspital im Rahmen seiner verfügbaren Mittel selber finanziert;
+- f. die Festlegung des Stellenplans im Rahmen des Detailbudgets;
+- g. die Anstellung des Spitaldirektors bzw. der Spitaldirektorin sowie der Chefärzte und Chefärztinnen;
+- h. die Bezeichnung des Vizepräsidenten bzw. der Vizepräsidentin und des Sekretärs bzw. der Sekretärin des Spitalrats des Kantonsspitals;
+- i. die Festlegung der generellen Anstellungsbedingungen;
+- k. der Abschluss der Leistungsvereinbarung mit dem Kanton;
+- l. die Festlegung und Veröffentlichung der Taxen des Kantonsspitals sowie der Abschluss von Verträgen mit Sozial- und Privatversicherern;
+- m. der Erlass und die Veröffentlichung eines Organisations- und Geschäftsreglements, welches insbesondere auch die Aufgaben und die Zusammensetzung der Spitalleitung als beratendes Organ der Spitaldirektion regelt;
+- n. der Abschluss von Zusammenarbeitsverträgen mit anderen Spitälern und öffentlichen oder privaten Institutionen und Organisationen sowie weiteren Personen;
+- o. die Festlegung der Grundsätze des Rechnungswesens;
+- p. die Antragstellung zur Wahl der Revisionsstelle des Kantonsspitals.
 
-<sup>2</sup> In die Aufsichtskommission können Mitglieder berufen werden, welche die Stimmrechtsvoraussetzung nicht erfüllen. Der Regierungsrat legt die Entschädigung des Präsidiums und der Mitglieder der Aufsichtskommission fest.
+<sup>2</sup> In den Spitalrat können auch Mitglieder gewählt werden, welche die Stimmrechtsvoraussetzung nicht erfüllen.
 
-###### Art. 10a \* e. Spitaldirektion
+###### Art. 13 g. Spitaldirektion
 
-<sup>1</sup> Der Direktor oder die Direktorin ist das operative Führungsorgan des Kantonsspitals und vertritt dieses nach aussen.
+<sup>1</sup> Die Spitaldirektion ist das operative Führungsorgan und ist insbesondere verantwortlich für:
 
-<sup>2</sup> Die Spitaldirektion ist für alle Geschäfte zuständig, die nicht einem andern Organ zugewiesen sind.
+- a. das Finanz- und Rechnungswesen nach anerkannten betriebswirtschaftlichen Grundsätzen;
+- b. den Einkauf;
+- c. das Personalwesen;
+- d. die Versicherungen;
+- e. die wirtschaftlichen und technischen Versorgungs- und Dienstbetriebe;
+- f. den Unterhalt der Gebäude und Einrichtungen;
+- g. die Vorbereitung der Sitzungen und den Vollzug der Beschlüsse des Spitalrats.
 
-<sup>3</sup> Sie bereitet die Geschäfte zuhanden der Aufsichtskommission vor.
+<sup>2</sup> Sie bereitet die Geschäfte zuhanden des Spitalrats vor.
 
-###### Art. 11 f. Kantonsarzt \*
+<sup>3</sup> Der Direktor oder die Direktorin des Kantonsspitals vertritt dieses nach aussen.
 
-<sup>1</sup> Dem Kantonsarzt obliegen:
+###### Art. 14 h. Revisionsstelle des Kantonsspitals
+
+<sup>1</sup> Die Revisionsstelle muss sinngemäss die Anforderungen an die Befähigung nach Art. 727a ff. des Schweizerischen Obligationenrechts[^8] erfüllen. Sie prüft jährlich die Rechnung nach den gesetzlichen Vorschriften und den anerkannten schweizerischen Revisionsgrundsätzen.
+
+<sup>2</sup> Sie erstattet dem Spitalrat Bericht und Antrag zuhanden des Regierungsrats.
+
+<sup>3</sup> Die internen und externen Berichte der Revisionsstelle sind der Finanzkontrolle zuzustellen.
+
+###### Art. 15 i. Kantonsarzt bzw. Kantonsärztin
+
+<sup>1</sup> Dem Kantonsarzt bzw. der Kantonsärztin obliegen insbesondere:
 
 - a. die Beratung der Behörden in allen humanmedizinischen Fragen;
 - b. der Vollzug der durch die eidgenössische und die kantonale Gesetzgebung erforderlichen Massnahmen;
-- c. die Überwachung der Berufsausübung in der Gesundheitspflege;
-- d. die Aufsicht über die Gemeindeärzte;
-- e. weitere, ihm im Rahmen des Pflichtenheftes übertragene Aufgaben.
+- c. die Überwachung der Berufsausübung im Bereich des Gesundheitswesens;
+- d. die Aufsicht über die Gemeindeärzte und -ärztinnen;
+- e. die Ergreifung und Anordnung von Massnahmen gegen übertragbare Krankheiten;
+- f. die Erfüllung von amtsärztlichen Aufgaben zugunsten der Strafverfolgungs-, Gerichts- und Verwaltungsbehörden;
+- g. die Gesundheitsförderung und die Prävention.
 
-###### Art. 12 \* g. Kantonstierarzt \*
+###### Art. 16 k. Kantonstierarzt bzw. Kantonstierärztin
 
-<sup>1</sup> Dem Kantonstierarzt obliegen:
+<sup>1</sup> Dem Kantonstierarzt bzw. der Kantonstierärztin obliegen insbesondere:
 
 - a. die Beratung der Behörden in veterinärmedizinischen Fragen;
 - b. der Vollzug der durch die eidgenössische und die kantonale Gesetzgebung erforderlichen Massnahmen;
-- c. die Aufsicht über die Tierärzte und die unterstellten Fachpersonen.
+- c. die Aufsicht über die Tierärzte und -ärztinnen;
+- d. die Aufsicht über sämtliche Personen und Einrichtungen, welche einen mit Tieren im Zusammenhang stehenden Gesundheitsberuf ausüben;
+- e. die Erteilung sowie der Entzug der betreffenden Berufsausübungs- und Betriebsbewilligungen.
 
-<sup>2</sup> Die Aufgaben des Kantonstierarztes werden durch das Laboratorium der Urkantone wahrgenommen.
+<sup>2</sup> Die Aufgaben des Kantonstierarztes bzw. der Kantonstierärztin werden durch das Laboratorium der Urkantone wahrgenommen.
 
-###### Art. 13 h. Kantonsapotheker \*
+###### Art. 17 l. Kantonsapotheker bzw. Kantonsapothekerin
 
-<sup>1</sup> Dem Kantonsapotheker obliegen:
+<sup>1</sup> Dem Kantonsapotheker bzw. der Kantonsapothekerin obliegen insbesondere:
 
-- a. die Beratung der Behörden und der zuständigen Departemente in Heilmittelfragen;
-- b. die Überwachung des Verkehrs mit Heilmitteln;
+- a. die Beratung der Behörden in Heilmittelfragen;
+- b. die Überwachung von Verkehr, Abgabe und Lagerung von Heilmitteln;
 - c. die Kontrolle von Betrieben für die Herstellung, den Verkehr und die Abgabe von Heilmitteln;
 - d. die Prüfung von Gesuchen um eine Berufsausübung im Zusammenhang mit Heilmitteln;
 - e. die Betäubungsmittelkontrolle;
-- f. weitere, ihm im Rahmen des Pflichtenheftes übertragene Aufgaben.
+- f. weitere, ihm bzw. ihr aufgrund der eidgenössischen und der kantonalen Gesetzgebung übertragene, unmittelbar mit dem Vollzug des Heilmittelrechts in Zusammenhang stehende Aufgaben.
 
-<sup>2</sup> Soweit erforderlich, arbeitet der Kantonsapotheker mit dem kantonalen Laboratorium zusammen.
+<sup>2</sup> Soweit erforderlich arbeitet der Kantonsapotheker bzw. die Kantonsapothekerin mit dem Laboratorium der Urkantone zusammen.
 
-###### Art. 13a \* i. kantonaler Schulzahnarzt bzw. kantonale Schulzahnärztin
+###### Art. 18 m. Kantonszahnarzt bzw. Kantonszahnärztin
 
-<sup>1</sup> Dem kantonalen Schulzahnarzt bzw. der kantonalen Schulzahnärztin obliegen:
+<sup>1</sup> Dem Kantonszahnarzt bzw. der Kantonszahnärztin obliegen insbesondere:
 
-- a. die Beratung des zuständigen Departementes in zahnmedizinischen Fragen;
-- b. die für den Vollzug der kantonalen Gesetzgebung erforderlichen Massnahmen;
-- c. weitere, im Rahmen des Pflichtenheftes übertragene Aufgaben.
+- a. die Beratung der Behörden in zahnmedizinischen Fragen;
+- b. der Vollzug der durch die kantonale Gesetzgebung erforderlichen Massnahmen.
 
-###### Art. 14 Gemeindeorgane a. Einwohnergemeinderat
+###### Art. 19 n. Rettungsdienste
+
+<sup>1</sup> Der Kanton gewährleistet die Rettung von verunfallten, kranken oder sich in Gefahr befindenden Personen, koordiniert die Leistungsangebote und beaufsichtigt die Leistungserbringung.
+
+<sup>2</sup> Der Regierungsrat erteilt dem Kantonsspital oder anderen geeigneten, öffentlichen oder privaten Institutionen und Organisationen des Gesundheitswesens oder weiteren Personen den Leistungsauftrag.
+
+###### Art. 20 Gemeindeorgane a. Einwohnergemeinderat
 
 <sup>1</sup> Der Einwohnergemeinderat ist zuständig für:
 
 - a. den Vollzug der Gesundheitsgesetzgebung auf Gemeindeebene;
-- b. die Wahl des Gemeindearztes.
+- b. die Wahl des Gemeindearztes bzw. der Gemeindeärztin.
 
-###### Art. 15 \* b. Gemeindearzt bzw. Gemeindeärztin
+###### Art. 21 b. Gemeindearzt bzw. Gemeindeärztin
 
-<sup>1</sup> Der Gemeindearzt bzw. die Gemeindeärztin berät die Gemeindebehörden in humanmedizinischen Fragen, hilft beim Vollzug gesundheitspolizeilicher Massnahmen mit, vollzieht die Massnahmen gegen ansteckende Krankheiten und fördert die Gesundheitsvorsorge auf dem Gemeindegebiet.
+<sup>1</sup> Dem Gemeindearzt bzw. der Gemeindeärztin obliegen:
 
-<sup>2</sup> Der Gemeindearzt oder die Gemeindeärztin kann auch bei schulgesundheitlichen Fragen als Berater oder Beraterin beigezogen werden. Er oder sie arbeiten eng mit den Einwohnergemeinden und den kommunalen Bildungsbehörden zusammen.
+- a. die Beratung der Gemeindebehörden in humanmedizinischen Fragen;
+- b. die Mithilfe beim Vollzug gesundheitspolizeilicher Massnahmen;
+- c. der Vollzug der Massnahmen gegen ansteckende Krankheiten;
+- d. die Gesundheitsförderung und die Prävention auf dem Gemeindegebiet in Zusammenarbeit mit dem Kantonsarzt bzw. der Kantonsärztin.
 
-<sup>3</sup> Der Gemeindearzt oder die Gemeindeärztin ist verantwortlich für die Durchführung der Haltungskontrollen in der Primarschule und der Gesundheitsberatungen gemäss Schulgesundheitsverordnung.
+<sup>2</sup> Der Gemeindearzt bzw. die Gemeindeärztin kann auch bei schulgesundheitlichen Fragen als Berater bzw. Beraterin beigezogen werden. Er bzw. sie arbeitet eng mit den Einwohnergemeinden und den kommunalen Bildungsbehörden zusammen.
 
-# 3. Kantonsspital, Heime, Kliniken und Organisationen der Hilfe und Pflege zu Hause \*
+<sup>3</sup> Er bzw. sie ist verantwortlich für die übertragenen Aufgaben betreffend Durchführung der Gesundheitskontrollen und Gesundheitsberatungen gemäss den Vorschriften über die Schulgesundheit.
+
+# 3. Kantonsspital, Heime, Kliniken und Organisationen der Hilfe und Pflege zu Hause; Organisation und Zuständigkeit
 
 ## 3.1. Kantonsspital
 
-###### Art. 16 \* Grundversorgung
+###### Art. 22 Grundversorgung
 
-<sup>1</sup> Zur Erbringung von stationären und ambulanten Spitalleistungen, insbesondere der Grundversorgung, wird in Sarnen ein Kantonsspital mit folgenden Abteilungen geführt: Innere Medizin, Chirurgie, Gynäkologie/Geburtshilfe, Anästhesie und Psychiatrie. Das Spital Sarnen arbeitet zur Standortsicherung eng mit den Kantonsspitälern Nidwalden und Luzern sowie anderen Spitälern zusammen.
+<sup>1</sup> Zur Erbringung von stationären und ambulanten Spitalleistungen, insbesondere der Grundversorgung, wird in Sarnen ein Kantonsspital mit mindestens folgenden Abteilungen geführt: Innere Medizin, Chirurgie, Gynäkologie/Geburtshilfe und Anästhesie. Das Kantonsspital arbeitet zur Standortsicherung eng mit anderen Spitälern, öffentlichen oder privaten Institutionen und Organisationen sowie mit weiteren Personen zusammen.
 
-###### Art. 17 \* Organisation
+<sup>2</sup> Der Kanton stellt eine psychiatrische Grundversorgung sicher. Das entsprechende Angebot kann als Abteilung des Kantonsspitals geführt oder durch eine Vereinbarung gemäss Art. 5 Abs. 3 dieses Gesetzes mit öffentlichen oder privaten Institutionen und Organisationen sowie anderen Personen sichergestellt werden.
 
-<sup>1</sup> Der Kantonsrat erlässt die für die Organisation des Kantonsspitals notwendigen Vorschriften durch Verordnung.
+###### Art. 23 Rechtsform und Aufgabenerfüllung
 
-###### Art. 18 \* …
+<sup>1</sup> Das Kantonsspital ist eine öffentlich-rechtliche Anstalt ohne eigene Rechtspersönlichkeit.
 
-## 3.2. Spitalversorgung Engelberg
+<sup>2</sup> Es wird nach den Grundsätzen der neuen Verwaltungsführung (New Public Management) geführt.
 
-###### Art. 19 \* …
+<sup>3</sup> Der Regierungsrat erlässt Vorschriften über die Führung des Kantonsspitals als Regiebetrieb nach den Grundsätzen der neuen Verwaltungsführung.
 
-###### Art. 20 Engelberger Patienten im Kantonsspital Stans
+###### Art. 24 Unternehmerische Tätigkeit
 
-<sup>1</sup> Der Kanton leistet an Patienten mit zivilrechtlichem Wohnsitz in Engelberg, die im Kantonsspital Stans in der allgemeinen Abteilung ohne genügenden Versicherungsschutz untergebracht sind, einen Beitrag, der den Unterschied zwischen den Taxen für Ausserkantonale im Kantonsspital Stans und der Taxe für Kantonseinwohner im Kantonsspital Sarnen ausgleicht.
+<sup>1</sup> Das Kantonsspital ist in seiner unternehmerischen Tätigkeit frei, sofern dies mit den Aufgaben und dem Leistungsauftrag nach diesem Gesetz vereinbar ist.
 
-## 3.3. Pflege- und Betagtenheime
+<sup>2</sup> Es kann:
 
-###### Art. 21 \* Förderung der Betagtenbetreuung durch den Kanton
+- a. seine Dienstleistungen öffentlichen oder privaten Institutionen und Organisationen sowie weiteren Personen anbieten;
+- b. mit öffentlichen oder privaten Institutionen und Organisationen sowie weiteren Personen zusammenarbeiten;
+- c. sich mit öffentlichen oder privaten Institutionen und Organisationen sowie weiteren Personen zu Organisationseinheiten zusammenschliessen und gemeinsame Dienstleistungsbetriebe führen.
 
-<sup>1</sup> Der Kanton leistet an die Kosten für den Neubau oder für wesentliche Erweiterungen von Betagtenheimen einen Beitrag je Betagtenbett. Die Beitragshöhe wird vom Kantonsrat festgelegt.
+<sup>3</sup> Weitergehende Kooperationen und Allianzen oder die Führung von Betriebszweigen des Kantonsspitals durch öffentliche oder private Institutionen und Organisationen sowie weitere Personen bedürfen der Genehmigung durch den Regierungsrat.
 
-<sup>2</sup> Der Beitrag nach Absatz 1 wird ausgerichtet, sofern die bauliche Massnahme einem ausgewiesenen Bedarf zur genügenden Versorgung mit Betagtenbetten für Kantonseinwohner entspricht. Beiträge nach Absatz 1 werden längstens bis 31. Dezember 2012 ausgerichtet.
+<sup>4</sup> Gewinne sind vom Kantonsspital, vorbehältlich der zuerst vorzunehmenden Abtragung von allfälligen Defiziten aus den Vorjahren, primär für strategierelevante Projekte einzusetzen, sofern dafür ein Bedarf ausgewiesen ist.
 
-<sup>3</sup> Der Kanton fördert die Betagtenbetreuung durch Beiträge. Der Kantonsrat regelt die Einzelheiten, insbesondere die Voraussetzungen und die Beitragshöhe, durch Verordnung.
+###### Art. 25 Dienstverhältnis
 
-###### Art. 22 \* Pflegebedingte Mehraufwendungen der Betagtenheime
+<sup>1</sup> Das Dienstverhältnis mit dem Spitaldirektor bzw. der Spitaldirektorin sowie den Chefärzten und Chefärztinnen wird im Rahmen der gesetzlichen Vorschriften durch einen öffentlich-rechtlichen Vertrag begründet. Von den allgemeinen Vorschriften über den Staatsdienst kann abgewichen werden, wenn es die besonderen Verhältnisse des Spitalbetriebs erfordern.
 
-<sup>1</sup> Die Einwohnergemeinden beteiligen sich an den durch die erhobenen Taxen nicht gedeckten pflegebedingten Mehraufwendungen für leicht-, mittelschwer- und schwerpflegebedürftige Kantonseinwohner in anerkannten Betagtenheimen im Kanton. Die bereitzustellende notwendige Anzahl von Pflegeplätzen im Kanton bedarf der Genehmigung des Kantonsrates.
+<sup>2</sup> Das übrige Personal wird mit einem zivilrechtlichen Arbeitsvertrag angestellt. Soweit die generellen Anstellungsbedingungen des Spitals oder die Normalarbeitsverträge keine abweichende Regelung enthalten, gelten die Bestimmungen des Schweizerischen Obligationenrechts[^9].
 
-## 3.4. Organisationen der Hilfe und Pflege zu Hause \*
+###### Art. 26 Rechtsverhältnis und Haftung
 
-###### Art. 22a \* Beiträge des Kantons
+<sup>1</sup> Das Rechtsverhältnis zwischen dem Kantonsspital und den Patienten und Patientinnen richtet sich nach dem öffentlichen Recht.
+
+<sup>2</sup> Für Verbindlichkeiten sowie Dritten zugefügten Schaden haftet der Kanton gemäss Haftungsgesetz[^10].
+
+###### Art. 27 Ergänzende Vorschriften
+
+<sup>1</sup> Der Spitalrat legt die näheren Vorschriften über die Organisation und den Betrieb des Kantonsspitals in einem Organisations- und Geschäftsreglement fest.
+
+## 3.2. Pflege- und Betagtenheime
+
+###### Art. 28 Pflegeleistungen
+
+<sup>1</sup> Den Einwohnergemeinden obliegt die Restfinanzierung gemäss Art. 25a des Bundesgesetzes über die Krankenversicherung[^11] für die Krankenpflege in den auf den kantonalen Pflegeheimlisten aufgeführten Pflegeheimen und für Aufenthalte im Akutspital bei fehlender Akutspitalbedürftigkeit.
+
+<sup>2</sup> Die Einwohnergemeinden regeln die Grundsätze der Bestimmung des Restfinanzierungsbeitrags in einem identischen Reglement.
+
+## 3.3. Organisationen der Krankenpflege und Hilfe zu Hause
+
+###### Art. 29 Beiträge des Kantons
 
 <sup>1</sup> Der Kanton gewährt leistungsorientierte Beiträge an Organisationen der Hilfe und Pflege zu Hause, mit welchen die Einwohnergemeinden gemeinsam eine Leistungsvereinbarung abgeschlossen haben. Beiträge werden namentlich geleistet für:
 
-- a. die ambulante Grundversorgung gemäss Krankenpflege-Leistungsverordnung[^5] ;
+- a. die ambulante Grundversorgung gemäss Krankenpflege-Leistungsverordnung[^12];
 - b. die hauswirtschaftlichen Dienstleistungen.
 
 <sup>2</sup> Der Kanton gewährt der kantonalen Spitexträgerorganisation einen Pauschalbeitrag an die leistungsunabhängigen Grundleistungen.
 
 <sup>3</sup> Der Kanton gewährt Beiträge an Organisationen, die Mahlzeitendienste anbieten, wenn die Dienstleistungen im Rahmen einer Leistungsvereinbarung mit den Einwohnergemeinden erbracht werden.
 
-<sup>4</sup> Der Regierungsrat legt die Höhe der Beiträge nach Anhören der Einwohnergemeinden in Ausführungsbestimmungen fest und regelt die Abrechnungsmodalitäten.
+<sup>4</sup> Der Regierungsrat legt die Höhe der Beiträge nach Anhörung der Einwohnergemeinden in Ausführungsbestimmungen fest und regelt die Abrechnungsmodalitäten.
 
-###### Art. 22b \* Beiträge der Einwohnergemeinden
+###### Art. 30 Beiträge der Einwohnergemeinden
 
-<sup>1</sup> Die Einwohnergemeinden übernehmen im Rahmen von Leistungsvereinbarungen die Kosten der Hilfe und Pflege zu Hause, soweit sie nicht durch Erträge der Organisation, gesetzliche Verpflichtung Dritter und die Beiträge des Kantons gedeckt sind.
+<sup>1</sup> Die Einwohnergemeinden übernehmen die Kosten der Krankenpflege und Hilfe zu Hause gemäss Art. 25a des Bundesgesetzes über die Krankenversicherung[^13].
 
-# 4. Berufe der Gesundheitspflege
+# 4. Berufe des Gesundheitswesens
 
 ## 4.1. Allgemeine Bestimmungen
 
-###### Art. 23 Begriffe
+###### Art. 31 Bewilligungspflicht
 
-<sup>1</sup> Einen Beruf der Gesundheitspflege übt aus, wer in der Gesundheitsvorsorge, in der Gesundheitsfürsorge oder der Gesundheitsbetreuung tätig ist.
+<sup>1</sup> Eine Berufsausübungsbewilligung des Finanzdepartements benötigt, wer privatwirtschaftlich und in eigener fachlicher Verantwortung einen Beruf im Bereich des Gesundheitswesens ausübt, der:
 
-<sup>2</sup> Selbständig übt den Beruf aus, wer die Verantwortung für die Führung einer Praxis oder Apotheke, eines Labors oder einer ähnlichen Einrichtung trägt.
+- a. unter das Bundesgesetz über die universitären Medizinalberufe[^14] fällt;
+- b. unter das Bundesgesetz über die Psychologieberufe[^15] fällt;
+- c. in der Krankenversicherungsgesetzgebung zur Gruppe der Leistungserbringer zählt;
+- d. gestützt auf die Interkantonale Vereinbarung über die Anerkennung von Ausbildungsabschlüssen[^16] im Nationalen Register der nicht-universitären Gesundheitsberufe (NAREG) erwähnt ist oder
+- e. gemäss übergeordnetem Recht als bewilligungspflichtig bezeichnet wird oder in einem entsprechenden Register aufgeführt ist.
 
-<sup>3</sup> Unselbständig übt den Beruf aus, wer unter Aufsicht und Verantwortung einer Person gemäss Absatz 2 arbeitet.
+<sup>2</sup> Der Regierungsrat regelt die Anforderungen an die Gesuchsunterlagen, die Tätigkeit, welche unter der fachlichen Verantwortung und direkten Aufsicht einer Fachperson mit der entsprechenden Bewilligung ausgeübt wird, die Stellvertretung und die erforderlichen Fachkenntnisse in Ausführungbestimmungen.
 
-###### Art. 24 Voraussetzung zur Berufsausübung
+<sup>3</sup> Er kann, sofern dies mit dem übergeordneten Recht in Einklang steht, weitere Tätigkeiten, welche geeignet sind, Leib und Leben zu gefährden, einer Bewilligungspflicht unterstellen oder gewisse Berufe im Bereich des Gesundheitswesens von der Bewilligungspflicht befreien.
 
-<sup>1</sup> Einen Beruf der Gesundheitspflege darf nur ausüben, wer über genügend Fachkenntnisse verfügt, einen guten Leumund geniesst und nicht unter schwerwiegenden gesundheitlichen Störungen leidet, welche eine einwandfreie Berufsausübung verunmöglichen.
+###### Art. 32 Ausnahmen von der Bewilligungspflicht
 
-<sup>2</sup> Der Kantonsrat regelt durch Verordnung im einzelnen den Umfang der Tätigkeit, die Voraussetzungen zur Berufsausübung, die Stellvertretung und besondere Berufsbestimmungen, wie Einrichtungen und Tätigkeitsabgrenzungen.
+<sup>1</sup> Personen, welche eine bewilligungspflichtige Tätigkeit im Bereich des Gesundheitswesens ausüben und über eine Berufsausübungsbewilligung eines anderen Kantons verfügen, dürfen ihren Beruf während längstens 90 Tagen pro Kalenderjahr im Kanton Obwalden ausüben, ohne eine Berufsausübungsbewilligung einzuholen. Einschränkungen und Auflagen ihrer Bewilligung gelten auch für diese Tätigkeit. Diese Personen müssen sich vorgängig beim Finanzdepartement melden.
 
-###### Art. 25 Bewilligungspflicht
+<sup>2</sup> Personen, die ihre Tätigkeit in eigener fachlicher Verantwortung im öffentlichen Dienst von Kanton und Gemeinden oder in stationären Einrichtungen ausüben, sind ohne Bewilligung zur Berufsausübung berechtigt. Personen, welche als gesamtverantwortliche Leitungsperson einer Einrichtung des Gesundheitswesens tätig sind, benötigen, ausser in Pflegeheimen und weiteren Einrichtungen mit stationärer Langzeitpflege sowie in Einrichtungen der spitalexternen Gesundheits- und Krankenpflege (Spitex), stets eine Berufsausübungsbewilligung.
 
-<sup>1</sup> Ärzte, Zahnärzte, Tierärzte, Apotheker und Chiropraktoren bedürfen für die Berufsausübung einer Bewilligung. Ausgenommen von der Bewilligungspflicht sind Spitalärzte, die keine eigene Praxis führen.
+<sup>3</sup> Keiner Berufsausübungsbewilligung bedürfen fachlich ausgebildete Personen sowie Praktikanten, die unter der fachlichen Verantwortung und direkten Aufsicht einer Fachperson mit der entsprechenden Bewilligung stehen. Vorbehalten bleibt die Bewilligungspflicht für die betreffenden Personen, welche universitäre Medizinal- oder Psychologieberufe ausüben.
 
-<sup>2</sup> Die selbständige Tätigkeit in andern Berufen der Gesundheitspflege, wie Akupunktur, Augenoptik, Führung einer Drogerie, Ergotherapie, Fusspflege, Geburtshilfe, Hörgeräteakustik, Krankenpflege, Leitung eines medizinischen Labors, medizinische Massage, Naturheilpraxis, Physiotherapie, Psychotherapie, Reflexzonenmassage und Zahntechnik, bedarf einer Bewilligung.
+###### Art. 33 Auskunfts- und Meldepflicht bei bewilligungsfreien Tätigkeiten
 
-<sup>3</sup> Die unselbständige Tätigkeit in Akupunktur und Psychotherapie bedarf ebenfalls einer Bewilligung.
+<sup>1</sup> Tätigkeiten, die nicht unter die Bewilligungspflicht gemäss Art. 31 dieses Gesetzes fallen, unterstehen der Aufsicht des Finanzdepartements, sofern sie:
 
-<sup>4</sup> Gewerbsmässige Behandlungen mit geistigen Kräften vom Kanton Obwalden aus sind melde- und aufzeichnungspflichtig.
+- a. gewerbsmässig ausgeübt werden;
+- b. der Beseitigung von gesundheitlichen Störungen oder der Verbesserung des Gesundheitszustands von Menschen und Tieren dienen.
 
-<sup>5</sup> Wer selbständig einen Beruf der Gesundheitspflege ausüben will, muss über geeignete Räume und Einrichtungen verfügen und während der Öffnungszeit des Betriebes in der Regel anwesend sein.
+<sup>2</sup> Personen, die eine bewilligungsfreie Tätigkeit gemäss Absatz 1 ausüben, sind gegenüber dem Finanzdepartement und den übrigen für den Bereich des Gesundheitswesens zuständigen kantonalen Behörden auskunfts- und meldepflichtig. Der Regierungsrat regelt die weiteren Modalitäten der Auskunfts- und Meldepflicht bei bewilligungsfreien Tätigkeiten in Ausführungsbestimmungen.
 
-<sup>6</sup> Gewerbsmässige Tätigkeiten der Körperpflege, wie Haarpflege, Kosmetik, kosmetische Hand- und Fusspflege und ähnliche, können durch das zuständige Departement besonderen Vorschriften hinsichtlich hygienischer Anforderungen und anzuwendender Mittel unterstellt werden.
+<sup>3</sup> Entsteht im Bereich bewilligungsfreier Tätigkeiten eine Gesundheitsgefährdung, kann das Finanzdepartement den Verursachenden verbieten, diese Tätigkeiten und Handlungen auszuüben oder weiterhin im Bereich des Gesundheitswesens tätig zu sein. Es kann sich auch damit begnügen, die betreffende Tätigkeit einzuschränken oder deren Weiterführung an bestimmte Voraussetzungen zu knüpfen.
 
-<sup>7</sup> Der Kantonsrat kann weitere Tätigkeiten der Gesundheitspflege zur selbständigen Berufsausübung zulassen oder von der Bewilligungspflicht ausnehmen.
+<sup>4</sup> Die Verwaltungs- und Strafverfolgungsbehörden sowie die Gerichte teilen dem Finanzdepartement Wahrnehmungen mit, die für ein Verbot erheblich sein können.
 
-###### Art. 26 Entzug der Bewilligung zur Berufsausübung
+###### Art. 34 Bewilligungsvoraussetzungen
 
-<sup>1</sup> Die Bewilligung zur Berufsausübung kann auf bestimmte oder unbestimmte Zeit entzogen werden:
+<sup>1</sup> Die Bewilligungsvoraussetzungen für Personen, welche dem Bundesgesetz über die universitären Medizinalberufe[^17] oder dem Bundesgesetz über die Psychologieberufe[^18] unterstehen, richten sich nach Bundesrecht.
 
-- a. sofern eine Voraussetzung für die Erteilung der Bewilligung nicht mehr besteht;
-- b. falls Berufspflichten schwer verletzt worden sind;
-- c. wenn ein schwerer Verstoss gegen die Bestimmungen der Gesundheitsgesetzgebung vorliegt;
-- d. bei unlauterer Praxisführung.
+<sup>2</sup> Die Bewilligung für die übrigen bewilligungspflichtigen Berufe im Gesundheitswesen wird, sofern das übergeordnete Recht keine abweichenden Vorschriften vorsieht, erteilt, wenn die gesuchstellende Person:
 
-###### Art. 27 Beistandspflicht
+- a. über entsprechende fachliche Qualifikationen verfügt;
+- b. handlungsfähig und beruflich vertrauenswürdig ist;
+- c. physisch und psychisch Gewähr für eine einwandfreie Berufsausübung bietet;
+- d. eine Berufshaftpflichtversicherung entsprechend der Art und des Umfangs der Risiken abgeschlossen hat.
 
-<sup>1</sup> Wer in der Gesundheitspflege tätig ist, ist verpflichtet, in dringenden Fällen Beistand zu leisten.
+<sup>3</sup> Die Bewilligung kann mit Einschränkungen fachlicher und zeitlicher Art verknüpft sowie mit weiteren Auflagen und Bedingungen verbunden werden.
 
-###### Art. 28 Verschwiegenheit
+<sup>4</sup> Der Bewilligungsinhaber bzw. die Bewilligungsinhaberin hat Tatsachen sowie Änderungen, die den Bewilligungsinhalt betreffen, namentlich die Verlegung, die Wiedereröffnung, die Schliessung der Praxis oder des Betriebs sowie den Wegfall von Räumlichkeiten für die Berufsausübung, unverzüglich dem Finanzdepartement zu melden.
 
-<sup>1</sup> Wer in der Gesundheitspflege tätig ist, hat über Tatsachen Verschwiegenheit zu wahren, die ihm aufgrund seines Berufes anvertraut oder die von ihm in dessen Ausübung wahrgenommen worden sind.
+<sup>5</sup> Zur Abklärung der Voraussetzungen kann das Finanzdepartement auch Auskünfte von anderen Bewilligungsbehörden und weiteren Stellen einholen und auf Kosten der gesuchstellenden Person Begutachtungen anordnen.
 
-<sup>2</sup> Von der Pflicht zur Verschwiegenheit kann der Patient entbinden; zur Wahrung schutzwürdiger Interessen kann dies auch das zuständige Departement.
+###### Art. 35 Entzug der Bewilligung
 
-###### Art. 29 Meldepflicht
+<sup>1</sup> Die Bewilligung zur Berufsausübung wird entzogen:
 
-<sup>1</sup> Wer einen Beruf der Gesundheitspflege ausübt, hat Feststellungen, die auf eine erhebliche Gefährdung der Bevölkerung hinweisen, dem Kantonsarzt mitzuteilen.
+- a. wenn die Voraussetzungen für deren Erteilung weggefallen sind;
+- b. falls nachträglich Tatsachen bekannt werden, aufgrund deren die Bewilligung hätte verweigert werden müssen;
+- c. wenn wiederholt oder schwerwiegend Berufspflichten verletzt wurden oder die berufliche Stellung missbraucht wurde;
+- d. falls wiederholt oder schwerwiegend gegen dieses Gesetz oder darauf gestützte Erlasse verstossen wurde;
+- e. wenn wiederholt oder schwerwiegend Patienten bzw. Patientinnen oder deren Kostenträger finanziell übervorteilt wurden oder dazu Beihilfe geleistet wurde.
 
-###### Art. 30 Tarife
+<sup>2</sup> Der Entzug kann für die ganze oder für einen Teil der Berufstätigkeit und auf bestimmte oder unbestimmte Zeit verfügt werden.
 
-<sup>1</sup> Zur Wahrung öffentlicher Interessen kann der Regierungsrat Höchsttarife für Leistungen in der Gesundheitspflege erlassen. Vorbehalten bleiben die Bestimmungen der Bundesgesetze über die Kranken- und Unfallversicherung.[^6]
+<sup>3</sup> Die Kosten von Abklärungen und Expertisen in einem Verfahren gemäss dieser Bestimmung können der betroffenen Person auferlegt werden, sofern sich ergibt, dass ein Entzugsgrund gemäss Absatz 1 vorliegt. Erfolgte die Einleitung des Verfahrens aufgrund einer Anzeige von Drittpersonen oder Organisationen, so können diese zur Bezahlung eines angemessenen Teils der entsprechenden Kosten verhalten werden, sofern die Anzeige offensichtlich unbegründet war.
 
-## 4.2. Besondere Bestimmungen für Ärzte, Zahnärzte, Tierärzte, Apotheker und Chiropraktoren
+<sup>4</sup> Die Verwaltungs- und Strafverfolgungsbehörden sowie die Gerichte teilen dem Finanzdepartement ihre Wahrnehmungen mit, die für einen Bewilligungsentzug erheblich sein können.
 
-###### Art. 31 Eidgenössisches Diplom
+###### Art. 36 Erlöschen der Bewilligung
 
-<sup>1</sup> Die Bewilligung für die Berufsausübung als Arzt, Zahnarzt, Tierarzt oder Apotheker setzt das eidgenössische Diplom voraus.
+<sup>1</sup> Die Bewilligung erlischt:
 
-<sup>2</sup> Lässt sich die ausreichende medizinische Versorgung nicht anders gewährleisten, so kann ausnahmsweise dem Inhaber eines Fachausweises, der dem eidgenössischen Diplom gleichwertig ist, die selbständige Berufsausübung bewilligt werden. Die Bewilligung kann mit Auflagen oder Bedingungen verbunden werden.
+- a. mit dem Tod;
+- b. mit dem dauerhaften und vollständigen Entzug;
+- c. mit der schriftlichen Verzichtserklärung gegenüber dem Finanzdepartement;
+- d. mit dem Erreichen der Altersgrenze von 70 Jahren. In diesem Fall kann die Bewilligung auf Gesuch hin jeweils um zwei Jahre verlängert werden, wenn die Voraussetzungen erfüllt sind;
+- e. wenn in einem durchgeführten Strafverfahren ein Berufsverbot ausgesprochen wird;
+- f. wenn die Berufstätigkeit aufgegeben wird. Wird die Berufstätigkeit nur vorübergehend eingestellt, erlischt die Bewilligung ohne Weiteres nach fünf Jahren seit der Berufsaufgabe.
 
-###### Art. 32 Unselbständige Berufsausübung
+###### Art. 37 Tarife
 
-<sup>1</sup> Inhaber eines Fachausweises, der dem eidgenössischen Diplom gleichwertig ist, oder Studierende an Universitäten und Hochschulen können eine befristete Bewilligung zur unselbständigen Berufsausübung erhalten, sofern sie unter Aufsicht und Verantwortung eines zur selbständigen Berufsausübung zugelassenen Arztes, Zahnarztes, Tierarztes oder Apothekers arbeiten.
+<sup>1</sup> Zur Wahrung öffentlicher Interessen kann der Regierungsrat Höchsttarife für Leistungen im Bereich des Gesundheitswesens erlassen. Vorbehalten bleiben die Bestimmungen des Bundesgesetzes über die Krankenversicherung[^19], des Bundesgesetzes über die Unfallversicherung[^20], des Bundesgesetzes über die Invalidenversicherung[^21] und des Bundesgesetzes über die Militärversicherung[^22].
 
-<sup>2</sup> Ausnahmsweise können die in Absatz 1 Genannten auch zur Stellvertretung zugelassen werden, wenn eine fachgerechte Behandlung und Aufsicht gewährleistet ist.
+## 4.2. Rechte und Pflichten bei der Berufsausübung
 
-###### Art. 33 Kantonsübergreifende Berufsausübung
+###### Art. 38 Grundsatz
 
-<sup>1</sup> Die in anderen Kantonen zur selbständigen Berufsausübung berechtigten Ärzte, Zahnärzte oder Tierärzte, die in besonderen Einzelfällen vom behandelnden Arzt, Zahnarzt oder Tierarzt zugezogen werden, bedürfen keiner besonderen Bewilligung.
+<sup>1</sup> Die Berufsausübung muss sorgfältig und gewissenhaft erfolgen.
 
-<sup>2</sup> Ferner können Ärzte und Tierärzte, deren Praxis sich in der Nähe der Kantonsgrenze befindet, ohne besondere Bewilligung eine berufliche Besuchstätigkeit im Kanton Obwalden ausüben.
+<sup>2</sup> Personen, welche eine Tätigkeit im Bereich des Gesundheitswesens ausüben, praktizieren ihren Beruf im Rahmen der erworbenen Aus- und Weiterbildung und der erhaltenen Bewilligung. Übergriffe in andere, nach diesem Gesetz bewilligungspflichtige Berufsbereiche sind unzulässig.
 
-<sup>3</sup> Die Ausübung einer regelmässigen Besuchstätigkeit ist dem zuständigen Departement zu melden.
+###### Art. 39 Einzelne Berufspflichten
 
-###### Art. 34 Notfalldienst
+<sup>1</sup> Die Berufspflichten der universitären Medizinalpersonen richten sich nach dem Bundesgesetz über die universitären Medizinalberufe[^23], jene der in einem Psychologieberuf tätigen Personen richten sich nach dem Bundesgesetz über die Psychologieberufe[^24].
 
-<sup>1</sup> Ärzte, Zahnärzte, Tierärzte und Apotheker, die den Beruf selbständig ausüben, haben sich an einem Notfalldienst zu beteiligen und diesen einwandfrei zu gewährleisten.
+<sup>2</sup> Die Berufspflichten der übrigen Personen, welche eine Tätigkeit im Bereich des Gesundheitswesens ausüben, sind, unter Vorbehalt des übergeordneten Rechts, die Folgenden:
 
-###### Art. 35 Einrichtungen von Apotheken
+- a. Die betreffende Tätigkeit ist grundsätzlich persönlich auszuüben. Das Delegieren von einzelnen Pflichten an andere Personen ist nur unter der Aufsicht und der Verantwortung der delegierenden Fachperson zulässig;
+- b. Für die betreffende Tätigkeit müssen die geeigneten Räumlichkeiten, Einrichtungen und Arbeitsinstrumente vorhanden sein;
+- c. Bei der Berufsausübung sind die Rechte der Patienten und Patientinnen zu wahren;
+- d. In Notfällen ist im Rahmen der vorhandenen Fähigkeiten und Kenntnisse Beistand zu leisten. Darüber hinaus besteht keine Verpflichtung zur Annahme von Patienten und Patientinnen;
+- e. Sämtliche Personen, welche im Gesundheitswesen tätig sind, haben sich entsprechend den Anforderungen ihrer Tätigkeit fortzubilden. Soweit nötig, kann das Finanzdepartement einen entsprechenden Nachweis verlangen;
+- f. Sämtliche Personen und Einrichtungen, welche im Gesundheitswesen tätig sind, halten sich bei der Bekanntmachung der Berufstätigkeit, einschliesslich Werbung, an die Grundsätze der Objektivität. Sie muss dem öffentlichen Bedürfnis entsprechen und darf weder aufdringlich noch irreführend sein.
 
-<sup>1</sup> Pläne für den Neubau und Umbau einer Apotheke bedürfen im Rahmen des Baubewilligungsverfahrens der Genehmigung des zuständigen Departementes.
+###### Art. 40 Meldepflichten und -rechte
 
-###### Art. 36 Privatapotheke
+<sup>1</sup> Sämtliche Personen, welche eine Tätigkeit im Bereich des Gesundheitswesens ausüben, sind verpflichtet, aussergewöhnliche Todesfälle der Staatsanwaltschaft oder der Polizei sowie Wahrnehmungen und Angaben, die auf eine erhebliche Gefährdung der Bevölkerung, insbesondere auf Verbrechen oder Vergehen gegen die öffentliche Gesundheit hinweisen, unverzüglich dem Kantonsarzt bzw. der Kantonsärztin oder dem Kantonsapotheker bzw. der Kantonsapothekerin zu melden.
 
-<sup>1</sup> Ärzte, Zahnärzte und Tierärzte, die ihren Beruf selbständig ausüben, sind befugt, eine Privatapotheke zu führen, sofern sie Gewähr für fachgerechte Lagerung, Überwachung und Abgabe der Heilmittel bieten.
+<sup>2</sup> Die Pflicht bzw. die Berechtigung der auf dem Gebiet des Gesundheitswesens tätigen Personen, der Kindes- und Erwachsenenschutzbehörde über Gefährdungen des Kindeswohls, strafbare Handlungen gegenüber Minderjährigen sowie über die Hilflosigkeit von Erwachsenen Meldung zu erstatten, richtet sich nach den Vorschriften des Zivilgesetzbuches[^25], des Schweizerischen Strafgesetzbuches[^26] sowie nach den weiteren einschlägigen Vorschriften des eidgenössischen und des kantonalen Rechts.
 
-<sup>2</sup> Ebenso dürfen Spitäler und Kliniken für ihre Patienten eine Privatapotheke führen, sofern die Voraussetzungen nach Absatz 1 erfüllt sind.
+<sup>3</sup> Sämtliche Personen, welche eine Tätigkeit im Bereich des Gesundheitswesens ausüben, sind überdies berechtigt, die folgenden Wahrnehmungen und personenbezogenen Angaben zur Erreichung der folgenden Zwecke der Kindes- und Erwachsenenschutzbehörde oder allenfalls dem Kantonsarzt bzw. der Kantonsärztin zu melden:
 
-<sup>3</sup> Die Führung einer Privatapotheke bedarf einer Bewilligung. Diese berechtigt zur Abgabe von pharmazeutischen Spezialitäten durch Ärzte an die eigenen Patienten. Tierärzte dürfen Heilmittel für den eigenen Praxisbedarf abgeben. Ausserdem dürfen sie nicht buchführungspflichtige Tierarzneimittel im Handverkauf abgeben. \*
+- a. Verbrechen oder Vergehen gegen Leib und Leben oder die sexuelle Integrität von Personen über 18 Jahren oder
+- b. wenn ein gegenüber dem Geheimhaltungsinteresse des Patienten bzw. der Patientin offenkundig höherwertiges privates oder öffentliches Offenbarungsinteresse besteht wie namentlich bei Heilmittel- oder Betäubungsmittelmissbräuchen.
 
-###### Art. 37 Chiropraktoren
+<sup>4</sup> Des Weiteren sind sie berechtigt, Angaben, welche der Durchsetzung von Forderungen aus dem Behandlungsverhältnis dienen, gegenüber einer zur Eintreibung der Forderungen beauftragten Stelle und gegenüber den gesetzlich vorgesehenen Instanzen zu machen.
 
-<sup>1</sup> Die Bewilligung zur Berufsausübung wird Chiropraktoren erteilt, welche die interkantonale Prüfung bestanden haben oder über einen andern anerkannten Fähigkeitsausweis verfügen, der gemäss bundesrechtlicher Bestimmungen[^7] berechtigt, für die Krankenversicherung tätig zu sein.
+<sup>5</sup> Für Meldungen und Auskünfte gemäss den Absätzen 1 bis 4 ist keine vorgängige Entbindung vom Berufs- oder Amtsgeheimnis erforderlich. In den übrigen Fällen können Personen mit einer Tätigkeit im Bereich des Gesundheitswesens durch die Patienten und Patientinnen und, sofern schutzwürdige Interessen im Spiel sind, durch das Finanzdepartement vom Berufs- oder Amtsgeheimnis entbunden werden.
 
-<sup>2</sup> Der Chiropraktor ist im Rahmen seiner Ausbildung und Berufsausübungsbewilligung zur diagnostischen Untersuchung und chiropraktischen Behandlung von Patienten befugt.
+<sup>6</sup> Es sind die erforderlichen sicherheitstechnischen Massnahmen zu treffen, damit einzig die berechtigten Personen Zugriff auf die gemeldeten Daten erlangen können.
 
-# 5. Heilmittel
+###### Art. 41 Amtliche Verrichtungen
 
-###### Art. 38 Bewilligungspflicht
+<sup>1</sup> Ärzte bzw. Ärztinnen, Zahnärzte bzw. -ärztinnen, Tierärzte bzw. -ärztinnen und Apotheker bzw. Apothekerinnen, welche über eine Berufsausübungsbewilligung verfügen, können in Ausnahmesituationen verpflichtet werden, mit Ausnahme von Legalinspektionen, amtsärztliche und andere amtlich angeordnete gesundheitspolizeiliche Verrichtungen vorzunehmen.
 
-<sup>1</sup> Die Herstellung von und der Verkehr mit Heilmitteln sind bewilligungspflichtig.
+<sup>2</sup> Der Regierungsrat legt die Tarife für solche Verrichtungen in Ausführungsbestimmungen kostendeckend fest. Er orientiert sich dabei soweit möglich an den Sozialversicherungstarifen.
 
-<sup>2</sup> Die Bewilligung wird erteilt, sofern fachgerechte Herstellung, Lagerung, Abgabe und Entsorgung gewährleistet sind. Sie kann befristet oder mit Bedingungen und Auflagen verbunden werden. Der Kantonsrat regelt durch Verordnung die Voraussetzungen für die Herstellung und den Vertrieb.
+###### Art. 42 Ambulanter Notfalldienst
 
-<sup>3</sup> Der Kantonsrat kann im Rahmen interkantonaler Vereinbarungen den Verkehr mit bestimmten Heilmitteln oder einzelnen Betriebsarten aus gesundheitspolizeilichen Gründen einschränken oder Ausnahmen gestatten.
+<sup>1</sup> Ärzte bzw. Ärztinnen, Zahnärzte bzw. -ärztinnen, Tierärzte bzw. -ärztinnen, die über eine Berufsausübungsbewilligung verfügen sowie ihre Stellvertreter bzw. Stellvertreterinnen haben sich an einem ambulanten Notfalldienst zu beteiligen und diesen einwandfrei zu gewährleisten.
 
-###### Art. 39 Vertriebsverbot
+<sup>2</sup> Ärzte bzw. Ärztinnen, Zahnärzte bzw. -ärztinnen, Tierärzte bzw. -ärztinnen, welche unter der Verantwortung sowie der fachlichen Aufsicht einer Medizinalperson mit einer Berufsausübungsbewilligung tätig sind, werden in den ambulanten Notfalldienst in angemessener Weise miteinbezogen.
 
-<sup>1</sup> Es ist verboten, Heilmittel, welche zu Täuschungen Anlass geben, in Verkehr zu bringen.
+<sup>3</sup> Von der Notfalldienstpflicht befreit sind der Kantonsarzt bzw. die Kantonsärztin, der Kantonstierarzt bzw. die Kantonstierärztin und der Kantonszahnarzt bzw. die Kantonszahnärztin.
 
-<sup>2</sup> Der Hausierhandel mit Heilmitteln und Giften, die Abgabe an Märkten und in Automaten, der Versandhandel sowie die Aufnahme von Bestellungen bei Privaten sind verboten, mit Ausnahme bei Personen, die zur Abgabe berechtigt sind.
+<sup>4</sup> Die betreffenden Berufsorganisationen stellen mittels eines Reglements eine zweckmässige Organisation des ambulanten Notfalldiensts sicher. Diese sind berechtigt:
 
-###### Art. 40 Interkantonale Vereinbarungen über die Kontrolle der Heilmittel
+- a. die Art, den Umfang sowie den Ort bzw. die Lokalität der Einsätze der notfalldienstpflichtigen Personen zu bestimmen;
+- b. bei Vorliegen wichtiger Gründe Personen vom ambulanten Notfalldienst zu befreien, sofern die ambulante Notfalldienstversorgung weiterhin sichergestellt ist;
+- c. bei geltend gemachten gesundheitlichen Gründen eines Notfallarztes bzw. einer Notfallärztin bei Unstimmigkeit eine medizinische Gutachterstelle zu beauftragen, welche auf Kosten des Gesuchstellers bzw. der Gesuchstellerin ein medizinisches Gutachten hinsichtlich der Dienstfähigkeit erstellt. Vom Gesuchsteller bzw. der Gesuchstellerin eigenständig organisierte medizinische Gutachten sind nicht bindend;
+- d. von den vom ambulanten Notfalldienst befreiten Personen eine zweckgebundene Entschädigung zu erheben.
 
-<sup>1</sup> Der Regierungsrat kann mit andern Kantonen Vereinbarungen über die Kontrolle der Heilmittel abschliessen. Diese bedürfen der Genehmigung des Kantonsrates.
+<sup>5</sup> Die Höhe der Ersatzabgabe beträgt bis zu Fr. 6 000.– pro Jahr und hat sich an der Anzahl nicht geleisteter Dienste zu orientieren. Bei Personen, welche aus triftigen Gründen vom ambulanten Notfalldienst befreit worden sind oder deren Beteiligungspflicht am ambulanten Notfalldienst reduziert wurde, kann die Höhe der Ersatzabgabe angemessen herabgesetzt werden.
 
-# 6. Bewilligungspflichtige Einrichtungen
+<sup>6</sup> Bei Streitigkeiten zwischen den Berufsverbänden und notfalldienstpflichtigen Personen entscheidet das Finanzdepartement.
 
-###### Art. 41 Einrichtungen für Kranke, Verunfallte und andere Pflegebedürftige
+<sup>7</sup> Der Regierungsrat kann Ausführungsbestimmungen erlassen. Er kann zudem die betreffenden Berufsorganisationen mittels Beiträgen finanziell unterstützen.
 
-<sup>1</sup> Die Errichtung und der Betrieb von Einrichtungen der Gesundheitspflege, namentlich von Krankenanstalten, Pflegeheimen oder medizinischen Instituten bedürfen einer Bewilligung des zuständigen Departementes.
+###### Art. 43 Sicherstellung und Koordination des ambulanten Notfalldiensts
 
-<sup>2</sup> Die Bewilligung wird erteilt, sofern:
+<sup>1</sup> Das Finanzdepartement kann verbindliche Weisungen erlassen und trifft, soweit erforderlich, die zur Sicherstellung eines zweckmässigen ambulanten Notfalldiensts und zur Koordination zwischen ambulanter und stationärer Notfallversorgung erforderlichen Massnahmen.
 
-- a. eine ausreichende ärztliche und pflegerische Betreuung der Patienten sichergestellt ist;
-- b. die Räumlichkeiten und Einrichtungen zweckmässig sind;
-- c. eine einwandfreie Betriebsführung gewährleistet ist.
+<sup>2</sup> Es kann Projekte fördern und unterstützen, die der Sicherstellung des Notfalldiensts oder der Koordination zwischen dem ambulanten Notfalldienst und jenem des Spitals dienen.
 
-###### Art. 42 Weitere Einrichtungen
+# 5. Bewilligungspflichtige Einrichtungen
 
-<sup>1</sup> Der Kantonsrat regelt durch Verordnung die Voraussetzungen zum Betrieb von weitern Einrichtungen, wie Heilbäder, Badeanstalten, öffentliche Saunabetriebe und ähnliche.
+###### Art. 44 Betriebsbewilligungspflicht
 
-###### Art. 43 Entzug der Bewilligung
+<sup>1</sup> Die Errichtung und der Betrieb von Einrichtungen des Gesundheitswesens bedürfen einer Bewilligung des Finanzdepartements.
 
-<sup>1</sup> Für den Entzug der Bewilligung gilt Art. 26 dieses Gesetzes sinngemäss.
+<sup>2</sup> Es sind insbesondere folgende Betriebsformen zugelassen:
 
-# 7. Rechte und Pflichten der Patienten
+- a. Spitäler und Kliniken;
+- b. Pflegeheime und weitere Einrichtungen mit stationärer Langzeitpflege;
+- c. Einrichtungen der spitalexternen Gesundheits- und Krankenpflege (Spitex);
+- d. Einrichtungen, die der ambulanten Krankenpflege durch Ärzte bzw. Ärztinnen dienen;
+- e. Krankentransport- und Rettungsunternehmen;
+- f. weitere Einrichtungen, die nach dem Bundesgesetz über die Krankenversicherung[^27] eine kantonale Zulassung benötigen;
+- g. Einrichtungen, die nach dem Bundesgesetz über Arzneimittel und Medizinprodukte[^28] eine kantonale Bewilligung benötigen; die Bewilligung von Privat- und Spitalapotheken richtet sich nach Art. 72 dieses Gesetzes.
 
-###### Art. 44 \* Patientenrechte
+<sup>3</sup> Der Regierungsrat kann in Ausführungsbestimmungen weitere Einrichtungen der Betriebsbewilligungspflicht unterstellen oder für diese spezielle Voraussetzungen zum Betrieb erlassen, sofern dies erforderlich und zweckmässig erscheint.
 
-<sup>1</sup> Der Kantonsrat regelt durch Verordnung die Rechtsstellung der Patienten, insbesondere in Bezug auf die Information über die Behandlung und ihre Durchführung sowie in Bezug auf die Heilmittel und wissenschaftliche Versuche.
+###### Art. 45 Bewilligungsvoraussetzungen
 
-<sup>2</sup> Der Regierungsrat kann bei Katastrophen und in Notlagen die freie Arzt- und Spitalwahl einschränken oder aufheben.
+<sup>1</sup> Die Betriebsbewilligung wird erteilt, wenn:
 
-###### Art. 45 Richtlinien der Schweizerischen Akademie der medizinischen Wissenschaften
+- a. eine gesamtverantwortliche Leitungsperson, die für die Einhaltung der gesundheitspolizeilichen Vorschriften verantwortlich ist, bezeichnet worden ist;
+- b. die gesamtverantwortliche Leitungsperson, ausser in Pflegeheimen und weiteren Einrichtungen mit stationärer Langzeitpflege sowie in Institutionen der spitalexternen Gesundheits- und Krankenpflege (Spitex), über eine Berufsausübungsbewilligung verfügt, die das Leistungsangebot des Betriebs fachlich abdeckt, und sie bei der Entscheidung von Fachfragen unabhängig ist. Das Finanzdepartement kann in begründeten Fällen weitere Ausnahmen vorsehen, sofern dies mit dem übergeordneten Recht im Einklang steht;
+- c. bei Abwesenheit der gesamtverantwortlichen Leitungsperson die Stellvertretung durch fachlich qualifizierte Personen sichergestellt ist;
+- d. die Einrichtung über die zweckentsprechende medizinische und betriebliche Infrastruktur und ein geeignetes Qualitätssicherungssystem verfügt;
+- e. auf den Zeitpunkt der Betriebsaufnahme eine Betriebshaftpflichtversicherung entsprechend der Art und des Umfangs der Risiken abgeschlossen worden ist;
+- f. die für die betreffende Einrichtung allfällig zusätzlich geltenden Voraussetzungen aufgrund des übergeordneten Rechts erfüllt sind.
 
-<sup>1</sup> Für Forschungsuntersuchungen, Sterbehilfe, Feststellung des Todes, Invitro-Fertilisation sowie Embryotransfer gelten die medizinisch-ethischen Richtlinien der Schweizerischen Akademie der medizinischen Wissenschaften.
+###### Art. 46 Ergänzende Bestimmungen
 
-<sup>2</sup> Der Kantonsrat kann abweichende Vorschriften erlassen.
+<sup>1</sup> Der Regierungsrat bezeichnet die zuständigen Bewilligungsinstanzen, die Anforderungen an die Gesuchsunterlagen sowie die weiteren Pflichten in Ausführungsbestimmungen.
 
-###### Art. 46 Obduktion
+<sup>2</sup> Soweit erforderlich erlässt das Finanzdepartement für einzelne Betriebsformen Richtlinien.
 
-<sup>1</sup> Eine Obduktion darf vorgenommen werden, sofern die Zustimmung des Verstorbenen vorliegt oder an seiner Stelle die nächsten Angehörigen zustimmen.
+<sup>3</sup> Für die Beschäftigung von fachlich unselbstständigen Personen sowie für die Stellvertretung gelten die Vorschriften für die bewilligungspflichtigen Berufe im Bereich des Gesundheitswesens sinngemäss. Spitäler und Kliniken benötigen diesbezüglich keine Bewilligung.
 
-###### Art. 47 Organentnahme
+<sup>4</sup> Im Übrigen sind Art. 34 Abs. 3, 4 und 5, Art. 35 f. und Art. 38 f. dieses Gesetzes sinngemäss anwendbar.
 
-<sup>1</sup> Um Kranke oder Verunfallte zu retten oder zu behandeln, dürfen einem Verstorbenen Gewebestücke oder Organe entnommen werden, sofern die Zustimmung des Verstorbenen vorliegt oder an seiner Stelle die nächsten Angehörigen zustimmen.
+# 6. Rechte und Pflichten der Patienten und Patientinnen
 
-<sup>2</sup> Ärzte, die den Organspender betreuen oder dessen Tod festgestellt haben, dürfen bei der Entnahme oder Übertragung eines Organs nicht mitwirken.
+## 6.1. Allgemeines
 
-# 8. Bestattung
+###### Art. 47 Grundsätze
 
-###### Art. 48 Zuständigkeit
+<sup>1</sup> Patienten und Patientinnen, die sich bei Berufsausübenden oder in bewilligungspflichtigen Einrichtungen in Behandlung befinden, verfügen über die in diesem Abschnitt aufgeführten Rechte und Pflichten.
+
+<sup>2</sup> Medizinische oder pflegerische Massnahmen an Patienten und Patientinnen sind unter Einhaltung von anerkannten Berufsgrundsätzen und nach den Prinzipien der Verhältnismässigkeit sowie der Wirtschaftlichkeit vorzunehmen.
+
+<sup>3</sup> Patienten und Patientinnen verfügen, ungeachtet ihres Alters, ihres Geschlechts und ihrer Religion, über einen Anspruch auf Untersuchung, Behandlung und Pflege unter Beachtung und Wahrung ihrer persönlichen Freiheit, ihrer Privatsphäre und ihrer Persönlichkeitsrechte. Sie haben ein Recht auf Information und Selbstbestimmung.
+
+<sup>4</sup> Unheilbar kranke oder sterbende Menschen haben Anspruch auf eine angepasste Betreuung, Pflege und Begleitung sowie auf eine grösstmögliche Linderung ihrer Leiden und Schmerzen im Sinne der Palliativmedizin und -pflege.
+
+<sup>5</sup> Im Rahmen der stationären Untersuchung, Behandlung und Pflege verfügen sowohl die Angehörigen der öffentlich-rechtlich anerkannten Kirchen als auch die Angehörigen anderer Glaubensgemeinschaften über das Recht, den Besuch des eigenen Seelsorgers bzw. der eigenen Seelsorgerin oder, falls vorhanden, des Seelsorgers bzw. der Seelsorgerin der betreffenden stationären Einrichtung zu verlangen.
+
+###### Art. 48 Aufklärung
+
+<sup>1</sup> Die behandelnden Personen sind verpflichtet, die Patienten und Patientinnen, unaufgefordert und unter Anwendung der gebotenen Sorgfalt, in verständlicher und geeigneter Form aufzuklären über:
+
+- a. die Untersuchungen und die Diagnosen;
+- b. die vorgeschlagene Behandlung, deren Zweck und Modalitäten sowie über mögliche Alternativen;
+- c. die Risiken und die Nebenwirkungen von medizinischen Eingriffen und Arzneimitteln;
+- d. die voraussichtliche Entwicklung des Gesundheitszustands mit oder ohne vorgeschlagene Behandlung;
+- e. die Kostenfolgen.
+
+<sup>2</sup> Eine Einschränkung der Aufklärung darf vorgenommen werden, wenn Gründe zur Annahme vorliegen, dass diese dem Patienten bzw. der Patientin zum Nachteil gereichen würde. Sie hat jedoch trotzdem zu erfolgen, wenn sie ausdrücklich gewünscht wird.
+
+<sup>3</sup> In Notfallsituationen, in welchen eine vorgängige Aufklärung nicht mehr möglich ist, hat diese nachträglich zu erfolgen.
+
+###### Art. 49 Mitwirkungspflicht
+
+<sup>1</sup> Die Patienten und Patientinnen sind zur zumutbaren Mitwirkung im Rahmen der erforderlichen Behandlung verpflichtet.
+
+<sup>2</sup> Sie sind gehalten, Auskunft über ihren Gesundheitszustand, ihre Person und ihr Umfeld zu erteilen, sofern dies für eine erfolgreiche Behandlung oder die Datenerfassung notwendig ist.
+
+###### Art. 50 Patientendokumentation
+
+<sup>1</sup> Berufsausübende und bewilligungspflichtige Einrichtungen haben über jeden Patienten bzw. jede Patientin eine Patientendokumentation anzulegen, die laufend nachzuführen ist.
+
+<sup>2</sup> Sie gibt Aufschluss über die Aufklärung, die Untersuchung, die Diagnose, die Behandlung, die Pflege und allfällige Zwangsmassnahmen. Die Urheberschaft und die Datierung der Einträge müssen aus der Patientendokumentation zweifelsfrei hervorgehen. Persönliche Notizen der behandelnden Fachperson und des Pflegepersonals sowie Angaben über Drittpersonen bilden nicht Bestandteil der Patientendokumentation.
+
+<sup>3</sup> Sie kann entweder auf Papier oder in elektronischer Form erfolgen, wobei deren Führung und Aufbewahrung nach allgemein anerkannten Regeln zu erfolgen haben. Die Änderung bestehender Einträge ist zu dokumentieren, damit die Rückverfolgung von Handlungen und Ereignissen gewährleistet ist.
+
+<sup>4</sup> Sie ist vor Verlust, sowie unerlaubter Einsichtnahme und Veränderung zu schützen.
+
+<sup>5</sup> Sie ist während mindestens zehn Jahren nach Abschluss der letzten Behandlung aufzubewahren. Vorbehalten bleiben längere Aufbewahrungsfristen gemäss Bundesrecht. Einrichtungen mit öffentlichen Aufgaben bieten Patientendokumentationen nach Ablauf der Aufbewahrungsfrist dem Staatsarchiv zur Übernahme an.
+
+<sup>6</sup> Berufsausübende und Einrichtungen, welche die Tätigkeit vorübergehend oder endgültig einstellen, teilen dies den Patienten und Patientinnen auf geeignete Weise mit. Wenn ein Patient bzw. eine Patientin dies verlangt, ist die Patientendokumentation im Original kostenlos herauszugeben. Wird die Herausgabe der Akten nicht verlangt, stirbt die aufzeichnungspflichtige Person oder löst sich die betreffende Einrichtung auf, sind sie dem Nachfolger bzw. der Nachfolgerin oder dem Finanzdepartement zu übergeben, welches über das weitere Vorgehen entscheidet. Der Datenschutz und die Datensicherheit sind zu gewährleisten.
+
+###### Art. 51 E-Health-Dienste
+
+<sup>1</sup> Der Kanton kann zwecks Erprobung von elektronischen Gesundheitsdiensten (E-Health-Dienste) Modellversuche durchführen oder durch Dritte mit entsprechender Bewilligung durchführen lassen. Diese können eine erweiterte Nutzung der Versichertenkarte in der obligatorischen Krankenpflegeversicherung beinhalten, welche über den Zweck und die Nutzungsmöglichkeiten von Art. 42a Abs. 2 und 4 des Bundesgesetzes über die Krankenversicherung[^29] hinausgeht.
+
+<sup>2</sup> Für Modellversuche darf die AHV-Versichertennummer systematisch verwendet werden.
+
+<sup>3</sup> Der Regierungsrat regelt das Nähere in Ausführungsbestimmungen. Er erlässt insbesondere Vorschriften über:
+
+- a. den Rahmen, den Zweck und die zeitliche Befristung des Modellversuchs;
+- b. die für die Durchführung des Modellversuchs zuständige Behörde bzw. Stelle;
+- c. die Gewährleistung der freiwilligen Teilnahme der Versuchsteilnehmer bzw. Versuchsteilnehmerinnen;
+- d. die im Rahmen des Modellversuchs bearbeiteten Daten;
+- e. die Zugriffsrechte auf Personendaten;
+- f. die Sicherstellung der Evaluation des Modellversuchs.
+
+###### Art. 52 Einsichtsrecht in die Patientendokumentation
+
+<sup>1</sup> Patienten und Patientinnen bzw. ihre gesetzliche oder vertragliche Vertretung können Einsicht in die sie betreffende Patientendokumentation verlangen. Als medizinische Unterlagen gelten insbesondere:
+
+- a. Ergebnisse apparativer Untersuchungen, wie Röntgenbilder, Laborbefunde, EKG- und EEG-Befunde und dergleichen;
+- b. Aufzeichnungen über diagnostische und therapeutische Massnahmen;
+- c. klinischer Status;
+- d. krankheits- und diagnosespezifische Angaben (ohne subjektive Wertung);
+- e. Ergebnisse von Untersuchungen;
+- f. Operationsberichte.
+
+<sup>2</sup> Den mit der Führung des jeweils zuständigen Krebsregisters betrauten Behörden steht überdies für die zur ordnungsgemässen Führung des betreffenden Registers erforderlichen, medizinischen Unterlagen ein Einsichtsrecht zu. Die entsprechenden Akten können den zuständigen Stellen auch als kopierte Dokumente abgegeben werden. Der Regierungsrat kann Vorschriften über den Datenaustausch im Abrufverfahren erlassen. Der Datenzugriff ist in diesem Fall durch ein Rollen- und Berechtigungskonzept genau zu regeln. Vorbehalten bleiben die Bestimmungen des übergeordneten Rechts.
+
+<sup>3</sup> Die für die Kontrolle der Rechnungen der ausserkantonalen Spitäler zuständigen Behörden sind berechtigt, im Zusammenhang mit der Spitalfinanzierung stichprobenartig zu kontrollieren, ob Personen, die in einem ausserkantonalem Spital behandelt wurden, im Kanton Wohnsitz haben.
+
+<sup>4</sup> Die Einsicht ist unentgeltlich. Für die Ausfertigung von Kopien kann eine kostendeckende Entschädigung verlangt werden.
+
+###### Art. 53 Berufsgeheimnis und Auskunft an Dritte
+
+<sup>1</sup> Dritten darf Auskunft über die behandelte Person grundsätzlich nur mit deren vorgängigem Einverständnis erteilt werden. Bei Minderjährigen mit fehlender Urteilsfähigkeit oder bei urteilsunfähigen Personen ist das Einverständnis der gesetzlichen Vertretung erforderlich.
+
+<sup>2</sup> Sofern die Umstände nicht auf einen Geheimhaltungswillen schliessen lassen, wird die Zustimmung für behandlungsrelevante Auskünfte an die vor- und nachbehandelnden Personen sowie an die nächsten Angehörigen vermutet.
+
+<sup>3</sup> Das Recht auf Auskunft steht überdies auch der gesetzlichen oder allenfalls der vertraglichen Vertretung zu.
+
+<sup>4</sup> Auskünfte an Dritte sind zudem unter den Voraussetzungen von Art. 40 dieses Gesetzes zulässig.
+
+###### Art. 54 Behandlungsauftrag
+
+<sup>1</sup> Der Behandlungsauftrag umfasst alle Massnahmen, die nach den Erkenntnissen der Fachkunde zur Besserung des Gesundheitszustands nötig sind.
+
+<sup>2</sup> Die Vornahme einzelner medizinischer Massnahmen sowie die Medikamenteneinnahme können jederzeit vom Patienten bzw. von der Patientin abgelehnt oder der Behandlungsauftrag kann gänzlich widerrufen werden.
+
+<sup>3</sup> Besteht der Patient bzw. die Patientin entgegen dem Rat der behandelnden Person auf Abbruch der Behandlung oder auf Entlassung, so ist dies auf Verlangen unterschriftlich zu bestätigen.
+
+<sup>4</sup> Behandelnde Personen sind nicht verpflichtet, von Patienten und Patientinnen verlangte Behandlungen und Massnahmen durchzuführen, die sie aus medizinischen, pflegerischen oder ethischen Gründen nicht verantworten können.
+
+###### Art. 55 Patientenverfügung
+
+<sup>1</sup> Eine urteilsfähige Person kann, für den Fall, dass sie urteilsunfähig wird, im Voraus ihren Willen in einer schriftlichen Patientenverfügung gemäss Art. 370 ff. des Schweizerischen Zivilgesetzbuchs[^30] erklären. Bei Zweifeln über die Gültigkeit der Patientenverfügung ist die Kindes- und Erwachsenenschutzbehörde zu konsultieren.
+
+###### Art. 56 Durchführung von medizinischen oder pflegerischen Massnahmen
+
+<sup>1</sup> Medizinische oder pflegerische Massnahmen dürfen nur mit Zustimmung der aufgeklärten und urteilsfähigen Patienten und Patientinnen durchgeführt werden.
+
+<sup>2</sup> Bei Minderjährigen, welche hinsichtlich des Entscheids über die Durchführung der Massnahme noch nicht urteilsfähig sind, oder bei urteilsunfähigen Personen, welche keine oder keine gültige Willenserklärung in der Form einer Patientenverfügung abgegeben haben, ist die Zustimmung der jeweiligen gesetzlichen Vertretung erforderlich. In Notfällen darf die Zustimmung vermutet werden.
+
+<sup>3</sup> Für Massnahmen ohne Eingriffscharakter und einfache Eingriffe genügt eine stillschweigende Einwilligung. Vor grösseren oder mit erheblichen Risiken verbundenen Eingriffen ist zwingend eine schriftliche Zustimmungserklärung einzuholen, auf welcher der wesentliche Inhalt der Aufklärung zu vermerken ist.
+
+<sup>4</sup> Lehnt der Patient bzw. die Patientin oder, bei Minderjährigen mit fehlender Urteilsfähigkeit sowie bei urteilsunfähigen Patienten und Patientinnen, die gesetzliche Vertretung eine Massnahme ab, so ist dies auf Verlangen unterschriftlich zu bestätigen.
+
+###### Art. 57 Ausdehnung des Eingriffs
+
+<sup>1</sup> Die Ausdehnung eines Eingriffs über das Mass hinaus, dem der urteilsfähige Patient bzw. die urteilsfähige Patientin zugestimmt hat, ist zulässig, wenn sie dringlich und unaufschiebbar ist sowie im Interesse und mit mutmasslicher Zustimmung der betreffenden Person erfolgt.
+
+<sup>2</sup> Bei Minderjährigen, welche hinsichtlich des Entscheids über die Durchführung der Massnahme noch nicht urteilsfähig sind, ist eine Operationserweiterung zulässig, wenn die Ausdehnung des Eingriffs dringlich und unaufschiebbar ist, in deren Interesse ist und mit der mutmasslichen Zustimmung der gesetzlichen Vertretung erfolgt.
+
+<sup>3</sup> Bei urteilsunfähigen Patienten und Patientinnen ist eine Ausdehnung eines Eingriffs zulässig, wenn diese von einer gültigen Willenserklärung in der Form einer Patientenverfügung gedeckt ist und falls eine solche Willenserklärung fehlt, wenn die Ausdehnung des Eingriffs dringlich und unaufschiebbar ist, in deren Interesse ist und mit der mutmasslichen Zustimmung der gesetzlichen Vertretung erfolgt.
+
+<sup>4</sup> Sofern es die zeitlichen Verhältnisse erlauben ist wenn immer möglich die ausdrückliche Zustimmung der gesetzlichen Vertretung einzuholen.
+
+## 6.2. Zwangsmassnahmen
+
+###### Art. 58 Zwangsweise Behandlung und Einschränkung der Freiheit
+
+<sup>1</sup> In Spitälern, Psychiatrien und in Alters- und Pflegeeinrichtungen sind die zwangsweise Behandlung und Einschränkungen der Freiheit gegen den erklärten Willen des urteilsfähigen Patienten bzw. der urteilsfähigen Patientin oder der gesetzlichen Vertretung einer urteilsunfähigen Person nur zulässig, wenn eine unmittelbare Lebensgefahr nicht anders abgewendet werden kann.
+
+<sup>2</sup> Vorbehalten bleiben die Bestimmungen für fürsorgerisch untergebrachte Personen und für urteilsunfähige Personen, welche sich in Pflegeeinrichtungen befinden.[^31]
+
+<sup>3</sup> Nur Ärzte bzw. Ärztinnen dürfen Zwangsmassnahmen anordnen. Ausnahmsweise dürfen qualifizierte Personen im Pflegedienst eine Fixation oder eine Isolation anordnen. In diesem Fall haben sie den zuständigen Arzt bzw. die zuständige Ärztin unverzüglich zu informieren.
+
+<sup>4</sup> Es ist jeweils die mildeste, geeignete Zwangsmassnahme anzuordnen. Zwangsmassnahmen dürfen überdies nur so lange aufrechterhalten werden, als die Notsituation andauert oder deren Wiedereintritt mit hoher Wahrscheinlichkeit zu erwarten ist.
+
+###### Art. 59 Dokumentationspflicht und Rechtsschutz
+
+<sup>1</sup> Der Arzt bzw. die Ärztin oder die qualifizierte Pflegeperson ist verpflichtet, die Zulässigkeit und die Gründe für die Anordnung der Zwangsmassnahme, die Art und Weise ihrer Durchführung und ihre voraussichtliche Dauer schriftlich festzuhalten. Veränderungen sind laufend nachzutragen.
+
+<sup>2</sup> Im Anordnungsdokument muss der Hinweis enthalten sein, dass der Patient bzw. die Patientin oder eine von ihm bzw. ihr bezeichnete Vertrauensperson, bei minderjährigen Personen mit fehlender Urteilsfähigkeit und bei urteilsunfähigen Personen die gesetzliche Vertretung, das Gericht anrufen kann.
+
+<sup>3</sup> Je ein Exemplar dieses Dokuments ist dem Patienten bzw. der Patientin, seiner Vertrauensperson sowie der allfälligen gesetzlichen Vertretung unverzüglich zuzustellen.
+
+<sup>4</sup> Die Durchführung von Zwangsmassnahmen kann innert zehn Tagen seit Mitteilung des Entscheids bei der für die gerichtliche Beurteilung von fürsorgerischen Unterbringungen zuständigen Instanz angefochten werden. Bei Massnahmen zur Einschränkung der Bewegungsfreiheit kann das Gericht jederzeit angerufen werden.
+
+## 6.3. Forschung, Fortpflanzungsmedizin, Transplantation, Obduktion
+
+###### Art. 60 Forschung und Fortpflanzungsmedizin
+
+<sup>1</sup> Forschungsuntersuchungen am Menschen richten sich nach dem Bundesgesetz über die Forschung am Menschen[^32].
+
+<sup>2</sup> Forschungsuntersuchungen an Embryonen richten sich nach dem Bundesgesetz über die Forschung an embryonalen Stammzellen[^33].
+
+<sup>3</sup> Die Zulässigkeit und das Verfahren der medizinisch unterstützten Fortpflanzung (Fortpflanzungsverfahren), wie namentlich die In-vitro-Fertilisation und der Embryotransfer, richten sich nach dem Bundesgesetz über die medizinisch unterstützte Fortpflanzung[^34].
+
+###### Art. 61 Transplantation
+
+<sup>1</sup> Die Zulässigkeit und das Verfahren von Transplantationen von Organen, Geweben oder Zellen menschlichen oder tierischen Ursprungs sowie daraus hergestellten Produkten (Transplantationsprodukte), die zur Transplantation auf den Menschen bestimmt sind, richten sich nach dem Bundesgesetz über die Transplantation von Organen, Geweben und Zellen[^35].
+
+<sup>2</sup> Die unabhängige Instanz nach Art. 13 Abs. 2 Bst. i des Bundesgesetzes über die Transplantation von Organen, Geweben und Zellen[^36] ist die Ethikkommission gemäss Art. 73 dieses Gesetzes.
+
+<sup>3</sup> Der Regierungsrat kann in Ausführungsbestimmungen die Zuständigkeiten sowie die Organisation und Koordination im Zusammenhang mit Transplantationen regeln.
+
+###### Art. 62 Obduktion
+
+<sup>1</sup> Eine Obduktion darf vorgenommen werden, sofern die schriftliche Zustimmung der verstorbenen Person vorliegt. Bei fehlender Zustimmung, namentlich im Rahmen einer Patientenverfügung, ist deren gesetzliche Vertretung berechtigt, der Obduktion ihre Zustimmung zu erteilen oder zu verweigern.
+
+<sup>2</sup> Eine Obduktion kann gegen den Willen der verstorbenen Person oder der zustimmungsberechtigten Person bzw. Personen vorgenommen werden, wenn sie:
+
+- a. zur näheren Abklärung der Todesursache zwingend notwendig ist oder
+- b. im Interesse der öffentlichen Gesundheit angeordnet wird.
+
+<sup>3</sup> Jedes Mitglied der nächsten Angehörigen und die gesetzliche Vertretung können Einsicht in den Obduktionsbefund verlangen, sofern sich die verstorbene Person nicht dagegen verwahrt hat oder anderweitige gesetzliche Gründe entgegenstehen.
+
+# 7. Bestattung
+
+###### Art. 63 Zuständigkeit
 
 <sup>1</sup> Bestattungen sind Aufgabe der Einwohnergemeinden.
 
@@ -461,286 +731,268 @@ als Gesetz:
 
 <sup>3</sup> Der Kantonsrat regelt durch Verordnung insbesondere die Mindestanforderungen an Friedhöfe und Gräber, die Voraussetzungen zur Bestattung und die Grabesruhe.
 
-###### Art. 49 Ort
+###### Art. 64 Ort
 
 <sup>1</sup> Der Verstorbene wird auf einem Friedhof seiner Wohnsitzgemeinde bestattet.
 
-<sup>2</sup> Auf Wunsch des Verstorbenen oder seiner nächsten Angehörigen kann die Bestattung auch in einer andern Gemeinde erfolgen, sofern diese zustimmt.
+<sup>2</sup> Auf Wunsch des Verstorbenen oder seiner nächsten Angehörigen kann die Bestattung auch in einer anderen Gemeinde erfolgen, sofern diese zustimmt.
 
-<sup>3</sup> Hatte der Verstorbene keinen festen Wohnsitz oder kommt niemand für die Kosten des Rücktransportes in seine Wohnsitzgemeinde auf, so wird er in jener Gemeinde bestattet, in welcher der Tod eingetreten ist oder der Leichnam gefunden wurde.
+<sup>3</sup> Die Verstreuung der Asche sowie die Beisetzung einer Urne ausserhalb eines Friedhofs, insbesondere in Wäldern, Gewässern oder auf Privatgrundstücken, ist zulässig, sofern dies auf pietätvolle Weise erfolgt, die betroffenen Eigentümer und Eigentümerinnen zugestimmt haben und dadurch weder die Umwelt noch die öffentliche Gesundheit gefährdet wird. Vorbehalten sind abweichende bundesrechtliche und kantonale Vorschriften.
 
-# 9. Schluss- und Übergangsbestimmungen
+<sup>4</sup> Bei fehlendem festen Wohnsitz oder fehlender Kostenübernahme des Rücktransports in die Wohnsitzgemeinde wird die verstorbene Person in jener Gemeinde bestattet, in welcher der Tod eingetreten ist oder der Leichnam gefunden wurde.
 
-###### Art. 50 Auskunftspflicht
+# 8. Gesundheitsförderung und Prävention
 
-<sup>1</sup> Wer selbständig einen bewilligungspflichtigen Beruf ausübt oder eine bewilligungspflichtige Einrichtung betreibt, hat dem zuständigen Departement alle Auskünfte zu erteilen, die für die Überprüfung der Tätigkeit und für die Erstellung von Statistiken notwendig sind.
+###### Art. 65 Grundsatz
 
-<sup>2</sup> Der Datenschutz ist zu gewährleisten.
+<sup>1</sup> Der Kanton und die Einwohnergemeinden:
 
-###### Art. 51 Rechtsmittel
+- a. setzen sich für gesundheitsfördernde Lebensbedingungen ein;
+- b. fördern die Gesundheitskompetenz des Einzelnen;
+- c. schaffen Anreize zur Verbesserung des Gesundheitsverhaltens in allen Personengruppen.
 
-<sup>1</sup> Gegen Verfügungen und Entscheide der Gemeindeärzte, des Kantonsarztes, des Kantonstierarztes und des Kantonsapothekers kann innerhalb von 20 Tagen schriftlich und begründet Beschwerde beim zuständigen Departement erhoben werden.
+<sup>2</sup> Sie betreiben zudem eine angemessen Prävention, um die Gesundheitsgefährdung frühzeitig zu erkennen, das Eintreten von Krankheiten und Unfällen möglichst zu vermeiden und die Auswirkungen von deren Folgen zu verringern.
 
-<sup>2</sup> Gegen Verfügungen und Entscheide des Departementes und der Aufsichtskommission kann innert 20 Tagen schriftlich und begründet Beschwerde beim Regierungsrat erhoben werden. \*
+<sup>3</sup> Das Finanzdepartement und das Sicherheits- und Justizdepartement initiieren, unterstützen und koordinieren Massnahmen und Projekte zur Gesundheitsförderung und Prävention, wobei sie sich jeweils an den nationalen Zielen des Bundes orientieren und den Bedürfnissen des Kantons, der Einwohnergemeinden sowie den involvierten Partnern Rechnung tragen. Sie können eigene Massnahmen treffen oder Beiträge an die Kosten der Massnahmen Dritter leisten.
 
-###### Art. 52 \* …
+###### Art. 66 Informations- und Beratungsangebote
 
-###### Art. 53 Strafbares Verhalten, Mitteilungspflicht
+<sup>1</sup> Der Kanton stellt selbst oder durch Leistungsaufträge an Dritte bedarfsgerechte Informations- und Beratungsangebote insbesondere in folgenden Bereichen bereit:
 
-<sup>1</sup> Wer vorsätzlich oder fahrlässig gegen Vorschriften dieses Gesetzes oder gegen Vollzugsbestimmungen verstösst, wird gemäss dem Gesetz über das kantonale Strafrecht[^8] mit Busse bestraft. \*
+- a. Suchtberatung (Alkohol, Drogen, Tabak, Verhaltenssucht usw.);
+- b. Jugendberatung;
+- c. Eltern-, Familien- und Schwangerschaftsberatung.
 
-<sup>2</sup> Die Strafbestimmungen interkantonaler Vereinbarungen sind anwendbar, wenn der Kanton der Vereinbarung durch die Genehmigung des Kantonsrates beigetreten ist.
+###### Art. 67 Nichtraucherschutz
 
-<sup>3</sup> Die Strafurteile, die aufgrund der eidgenössischen und der kantonalen Gesundheitsgesetzgebung ergehen, sind dem zuständigen Departement zuzustellen.
+<sup>1</sup> Die Einwohnergemeinden vollziehen die Aufgaben im Zusammenhang mit dem Bundesgesetz zum Schutz vor Passivrauchen[^37] gemäss den kantonalen Richtlinien.
 
-###### Art. 54 Einziehung
+<sup>2</sup> Der Einwohnergemeinderat bewilligt auf Gesuch hin Restaurationsbetriebe als Raucherlokale, wenn der Betrieb die Voraussetzungen gemäss Art. 3 des Bundesgesetzes zum Schutz vor Passivrauchen[^38] erfüllt. Er entzieht die Bewilligung, wenn die Voraussetzungen nicht mehr erfüllt sind.
 
-<sup>1</sup> Verstossen Heilmittel, die zur Abgabe an Dritte bestimmt sind, oder Werbeunterlagen für Heilmittel gegen eidgenössische oder kantonale Vorschriften, so können sie durch das zuständige Departement entschädigungslos eingezogen werden.
+<sup>3</sup> Die Technischen Inspektorate beraten die Einwohnergemeinden in Bezug auf die technischen Anforderungen an Raucherlokale und Raucherräume.
 
-<sup>2</sup> Das zuständige Departement ist befugt, die erforderlichen Kontrollen durchzuführen.
+###### Art. 68 Tabak- und Alkoholprävention
 
-###### Art. 54a \* Änderung bisherigen Rechts
+<sup>1</sup> Der Verkauf von alkoholischen Getränken an Kinder und Jugendliche unter 16 Jahren sowie der Verkauf von Tabakprodukten und Spirituosen an Kinder und Jugendliche unter 18 Jahren sind verboten.
 
-<sup>1</sup> ...[^9]
+<sup>2</sup> Der Verkauf von Tabakprodukten durch Automaten ist zulässig, wenn deren Betreiber bzw. Betreiberin durch geeignete Massnahmen den Verkauf an Kinder und Jugendliche unter 18 Jahren verunmöglicht.
 
-###### Art. 55 Aufhebung bisherigen Rechts
+<sup>3</sup> Die Abgabe von alkoholischen Getränken an Kinder und Jugendliche unter 16 Jahren sowie die Abgabe von Tabakprodukten und Spirituosen an Kinder und Jugendliche unter 18 Jahren sind verboten.
 
-<sup>1</sup> Mit dem Inkraftreten dieses Gesetzes werden die ihm widersprechenden Bestimmungen aufgehoben, insbesondere:
+###### Art. 69 Durchführung von Testkäufen
 
-- a. das Gesetz betreffend das öffentliche Gesundheitswesen (Medizinalgesetz) vom 15. Mai 1955[^10];
-- b. das Gesetz über das Kantonsspital, die Kranken- und Pflegeheime (Spitalgesetz) vom 5. März 1972[^11];
-- c. \* die Verordnung über den Schulgesundheitsdienst und die Schulzahnpflege (Schulgesundheitsverordnung) vom 25. Mai 1988[^12].
+<sup>1</sup> Zur Kontrolle der Einhaltung der Verkaufsvorschriften von Art. 68 dieses Gesetzes können die Einwohnergemeinden Testkäufe durch Minderjährige durchführen lassen. Sie können den Vollzug mittels Leistungsvereinbarung an Dritte übertragen.
 
-###### Art. 56 Übergangsbestimmungen
+<sup>2</sup> Für die Durchführung von Testkäufen gelten folgende Grundsätze:
 
-<sup>1</sup> Bewilligungen, die aufgrund der früheren Gesetzgebung erteilt wurden, bleiben in Kraft. Ihr Inhalt richtet sich nach dem neuen Recht.
+- a. Für Testkäufe sind immer zwei Jugendliche einzusetzen, welche mindestens von einer erwachsenen Person begleitet und beim Testkauf in geeigneter Weise beobachtet werden.
+- b. Das Alter der Testpersonen hat mindestens drei Monate unter dem Schutzalter zu liegen. Das Erscheinungsbild der Testpersonen muss altersgemäss sein.
+- c. Die Testpersonen dürfen gegenüber der zu überprüfenden Person lediglich ein Kaufinteresse äussern und deren Willensbildung nicht auf andere Weise beeinflussen. Sobald die zu überprüfende Person von den Testpersonen die Vorlage eines Ausweises verlangt beziehungsweise die Abgabe der Tabakprodukte oder alkoholischen Getränke verweigert, ist der Testkauf abzubrechen.
+- d. Unmittelbar nach Beendigung des Testkaufs hat die Begleitperson die überprüfte Person über die Durchführung des Tests und über allfällig festgestellte Widerhandlungen gemäss Art. 68 dieses Gesetzes zu informieren.
+- e. Wahrnehmungen im Zusammenhang mit Testkäufen sind von allen an den Testkäufen beteiligten Personen geheim zu halten.
 
-<sup>2</sup> Für neu der Bewilligungspflicht unterstellte Tätigkeiten und Einrichtungen ist das Gesuch innerhalb von sechs Monaten zu stellen, sonst ist die weitere Ausübung der Tätigkeit oder das Führen der Einrichtung untersagt.
+###### Art. 70 Plakatwerbeverbot für Tabakprodukte und alkoholische Getränke
 
-<sup>3</sup> Das zuständige Departement kann Personen, die vor Inkrafttreten, dieses Gesetzes einen neu der Bewilligungspflicht unterstellten Beruf selbständig ausgeübt oder eine Einrichtung betrieben haben, bei genügender Qualifikation die Bewilligung zur selbständigen Berufsausübung oder zur Betreibung einer Einrichtung erteilen, auch wenn die vom Gesetz geforderten Voraussetzungen nicht erfüllt sind.
+<sup>1</sup> Die Plakatwerbung für Tabakprodukte und Alkohol ist auf öffentlichem Grund verboten.
 
-<sup>4</sup> Baubeiträge an Betagtenheime nach Art. 21 dieses Gesetzes können ausgerichtet werden für Bauten, die keine Beiträge aufgrund des Bundesgesetzes über die Alters- und Hinterlassenenversicherung[^13] erhalten haben und nach dem 1. Januar 1990 begonnen wurden.
+# 9. Heilmittel
 
-###### Art. 56a \* Vorbehalt der Aufgabenteilung
+###### Art. 71 Ausführungsrecht
 
-<sup>1</sup> Bis zu einer Entlastung im Rahmen der Aufgabenteilung zwischen Kanton und Gemeinden tragen die Gemeinden weiterhin die hälftigen Kosten:
+<sup>1</sup> Der Umgang mit Heilmitteln (Arzneimittel und Medizinprodukte), namentlich die Herstellung und das Inverkehrbringen, richtet sich nach dem Bundesgesetz über die Arzneimittel und Medizinprodukte[^39].
 
-- a. des Schulgesundheitsdienstes;
-- b. der zahnprophylaktischen Massnahmen (samt Material);
-- c. der Gesundheitskontrollen;
-- d. der Kosten für Drucksachen und die Durchführung von Präventionsaktionen, die durch das zuständige Departement veranlasst werden.
+<sup>2</sup> Der Regierungsrat regelt das Nähere in Ausführungsbestimmungen. Er kann insbesondere Vorschriften erlassen über:
 
-###### Art. 57 Inkrafttreten
+- a. die Herstellung, die Verschreibung, die Anwendung und die Abgabe von Arzneimitteln;
+- b. die Einrichtungen im Heilmittelbereich.
 
-<sup>1</sup> Der Regierungsrat bestimmt, wann dieses Gesetz in Kraft tritt.[^14]
+###### Art. 72 Privat- und Spitalapotheken
 
-**Informationen zum Erlass**
+<sup>1</sup> Die Befugnis zur Führung einer Privatapotheke steht Ärzten bzw. Ärztinnen, Zahnärzten bzw. -ärztinnen sowie Tierärzten bzw. -ärztinnen zu, sofern sie Gewähr für fachgerechte Lagerung, Überwachung und Abgabe der Heilmittel bieten.
 
-Ursprüngliche Fundstelle: OGS 1991, 77
+<sup>2</sup> Spitäler und Kliniken, welche nicht über einen eigenen Apotheker bzw. eine eigene Apothekerin verfügen, dürfen eine Spitalapotheke führen, sofern deren angemessene Kontrolle sowie deren pharmazeutische Beratung durch einen Apotheker bzw. eine Apothekerin mit Berufsausübungsbewilligung vertraglich sichergestellt sind.
 
-geändert durch
+<sup>3</sup> Die Führung von Privat- und Spitalapotheken bedarf einer Bewilligung durch das Finanzdepartement. Der Kantonsapotheker bzw. die Kantonsapothekerin nimmt zum betreffenden Gesuch vorgängig Stellung.
 
-- Staatsverwaltungsgesetz vom 8. Juni 1997, in Kraft seit 1. Juli 1997 (OGS 1997, 83),
-- Nachtrag vom 27. Mai 1999, in Kraft seit 1. Januar 2000 bzw. Art. 7 Bst. a und b, Art. 8 Bst. a und g sowie Art. 9 Abs. 1 Bst. h und i ab 1. August 1999 (OGS 1999, 80),
-- Nachtrag vom 26. Januar 2001, in Kraft seit 1. März 2001 bzw. Art. 8 Bst. h und Art. 10 Abs. 1 Bst. i seit 1. Februar 2001 (OGS 2001, 8 und 18),
-- Nachtrag vom 29. Juni 2001, in Kraft seit 1. September 2001 bzw. Art. 6 Abs. 1 Bst. f ab 1. September 2002 (OGS 2001, 48 und 57),
-- das Gesetz über die Aufgabenteilung zwischen Kanton und Gemeinden (Finanzpaket) vom 20. September 2001, in Kraft seit 1. Januar 2002 (OGS 2001, 83 S. 52),
-- den Anhang zum Kantonsratsbeschluss über einen Nachtrag zum Konkordat betreffend das Laboratorium der Urkantone (Veterinärdienst) vom 27. November 2003, in Kraft seit 1. Januar 2004 (OGS 2003, 50 und OGS 2004, 3),
-- Nachtrag vom 18. Dezember 2003, in Kraft seit 1. Januar 2005 (OGS 2003, 63 und OGS 2004, 17),
-- Nachtrag vom 25. Juni 2004, in Kraft seit 1. Januar 2005 (OGS 2004, 45 und 49),
-- das Bevölkerungsschutzgesetz vom 22. Oktober 2004, in Kraft seit 1. Januar 2005 (OGS 2004, 66 und 80),
-- das Allgemeine Gebührengesetz vom 21. April 2005, in Kraft seit 1. Juli 2005 (OGS 2005, 29 und 35),
-- Nachtrag vom 22. September 2005, in Kraft seit 15. November 2005 (OGS 2005, 60 und 72),
-- Nachtrag vom 27. Januar 2006, in Kraft rückwirkend seit 1. Januar 2006 (OGS 2006, 7 und 17),
-- das Einführungsgesetz zur Änderung des Strafgesetzbuches und des Jugendstrafrechts (Einführungsgesetz zum AT StGB) vom 14. Oktober 2005, in Kraft seit 1. Januar 2007 (OGS 2005, 61 und 76),
-- das Gesetz über die Bereinigung der amtlichen Gesetzessammlung (Bereinigungsgesetz II) vom 15. März 2007, in Kraft seit 1. August 2007 (OGS 2007, 13 und 25),
-- das Gesetz über die Umsetzung der Neuverteilung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA) vom 29. Juni 2007, in Kraft seit 1. Januar 2008 (OGS 2007, 38 und 50),
-- Nachtrag vom 27. Juni 2008, in Kraft seit 1. Juli 2008 (OGS 2008, 51 und 60),
-- das Veterinärgesetz vom 2. Dezember 2010, in Kraft seit 1. Januar 2011 (OGS 2010, 75 und OGS 2011, 3)
+###### Art. 73 Ethikkommission
 
-OGS 1991, 77
+<sup>1</sup> Der Regierungsrat bezeichnet eine kantonale Ethikkommission für klinische Versuche. Er kann diese Aufgabe der zuständigen Behörde eines anderen Kantons übertragen oder mit anderen Kantonen eine Verwaltungsvereinbarung über eine gemeinsame Ethikkommission abschliessen.
+
+<sup>2</sup> Der Regierungsrat kann der kantonalen Ethikkommission weitere Aufgaben zuweisen.
+
+# 10. Aufsicht, Befugnisse der Aufsichtsbehörden und Verwaltungs- und Disziplinarmassnahmen
+
+###### Art. 74 Aufsichtsbefugnisse
+
+<sup>1</sup> Das Finanzdepartement und die Stellen gemäss Art. 9 Abs. 3 dieses Gesetzes gewährleisten eine zweckmässige Aufsicht über sämtliche Berufe und Einrichtungen des Gesundheitswesens und können Betriebskontrollen durchführen.
+
+<sup>2</sup> Insbesondere können sie:
+
+- a. Auskünfte sowie die Herausgabe von Unterlagen verlangen, wobei der Datenschutz zu gewährleisten ist;
+- b. Räumlichkeiten betreten;
+- c. Proben erheben und Gegenstände zu Abklärungszwecken beschlagnahmen.
+
+###### Art. 75 Verwaltungsmassnahmen
+
+<sup>1</sup> Das Finanzdepartement und die Stellen gemäss Art. 9 Abs. 3 dieses Gesetzes treffen die zur Erfüllung der ihnen gesetzlich übertragenen Aufgaben erforderlichen Massnahmen.
+
+<sup>2</sup> Insbesondere können sie:
+
+- a. Gegenstände, die einer verbotenen Tätigkeit dienen oder gedient haben, sowie Gegenstände, welche die Gesundheit gefährden, beschlagnahmen, amtlich verwahren oder vernichten;
+- b. die Benützung von Räumen und Einrichtungen untersagen sowie Betriebe schliessen;
+- c. unzulässige Bekanntmachungen verbieten und beseitigen sowie hierzu verwendete Mittel beschlagnahmen.
+
+###### Art. 76 Disziplinarmassnahmen
+
+<sup>1</sup> Verletzen Personen, welche einen Beruf im Bereich des Gesundheitswesens ausüben, oder Einrichtungen des Gesundheitswesens Bestimmungen dieses Gesetzes oder darauf gestützter Erlasse, kann das Finanzdepartement von sich aus oder auf Antrag anderer Stellen gemäss Art. 9 Abs. 3 dieses Gesetzes Disziplinarmassnahmen anordnen.
+
+<sup>2</sup> Es können eine Verwarnung, ein Verweis oder eine Busse bis Fr. 20 000.– angeordnet werden.
+
+# 11. Strafbestimmungen und Rechtsschutz
+
+###### Art. 77 Strafen
+
+<sup>1</sup> Mit Busse bis Fr. 50 000.–, im Wiederholungsfall bis Fr. 100 000.–, wird bestraft, wer in Verletzung dieses Gesetzes oder darauf gestützter Erlasse vorsätzlich:
+
+- a. eine bewilligungspflichtige Tätigkeit ohne Bewilligung ausübt oder eine bewilligungspflichtige Einrichtung ohne Bewilligung betreibt. Handelt es sich um eine juristische Person, machen sich diejenigen natürlichen Personen strafbar, in deren Verantwortung die Pflicht zum Einholen der Bewilligung fällt;
+- b. als Inhaber bzw. Inhaberin einer Bewilligung seine bzw. ihre Befugnisse erheblich überschreitet oder schwerwiegend gegen die beruflichen Pflichten verstösst;
+- c. seine Melde- und Auskunftspflicht schwerwiegend oder wiederholt verletzt;
+- d. eine bewilligungsfreie Tätigkeit im Bereich des Gesundheitswesens ausübt und dies unsachlich oder in einer Weise bekannt macht, die zu Täuschungen Anlass gibt;
+- e. Personen, die unter seiner fachlichen Verantwortung und direkten Aufsicht stehen, Verrichtungen überträgt, die deren berufliche Qualifikation erheblich übersteigen.
+
+<sup>2</sup> Wer fahrlässig handelt wird mit Busse bis Fr. 5 000.– bestraft.
+
+<sup>3</sup> Versuch, Anstiftung und Gehilfenschaft sind strafbar.
+
+<sup>4</sup> In besonders leichten Fällen kann auf Bestrafung verzichtet werden.
+
+<sup>5</sup> Die Strafurteile, die in Anwendung der eidgenössischen und kantonalen Gesundheitsgesetzgebung ergehen, sind dem Finanzdepartement zuzustellen.
+
+###### Art. 78 Rechtsmittel im Allgemeinen
+
+<sup>1</sup> Gegen Verfügungen und Entscheide der im Bereich des Gesundheitswesens zuständigen Behörden, wie namentlich der Gemeindeärzte bzw. -ärztinnen, des Kantonsarztes bzw. der Kantonsärztin, des Kantonstierarztes bzw. der Kantonstierärztin, des Kantonsapothekers bzw. der Kantonsapothekerin, kann innerhalb von 30 Tagen schriftlich und begründet Beschwerde beim Finanzdepartement erhoben werden.
+
+<sup>2</sup> Im Übrigen richtet sich der Rechtsschutz nach den Bestimmungen der Kantonsverfassung[^40] und des Staatsverwaltungsgesetzes[^41].
+
+###### Art. 79 Rechtsmittel im Bereich des Kantonsspitals
+
+<sup>1</sup> Beschwerden von Patienten und Patientinnen sind an den zuständigen Chefarzt bzw. die zuständige Chefärztin, den Leiter bzw. die Leiterin Pflegedienst oder den Direktor bzw. die Direktorin zu richten.
+
+<sup>2</sup> Beschwerden der Mitarbeiter bzw. Mitarbeiterinnen sind an den direkten Vorgesetzten bzw. an die direkte Vorgesetzte zu richten.
+
+<sup>3</sup> Wird keine Einigung erreicht, so können Patienten und Patientinnen sowie Mitarbeiter bzw. Mitarbeiterinnen bei der Spitalleitung Beschwerde führen.
+
+<sup>4</sup> Gegen Verfügungen und Entscheide der Spitalleitung kann innerhalb von 30 Tagen schriftlich und begründet Beschwerde beim Spitalrat geführt werden.
+
+<sup>5</sup> Verfügungen und Entscheide des Spitalrats können innert 30 Tagen mit Beschwerde an den Regierungsrat weitergezogen werden.
+
+# 12. Schluss- und Übergangsbestimmungen
+
+###### Art. 80 Vollzug
+
+<sup>1</sup> Der Regierungsrat erlässt die zum Vollzug erforderlichen Ausführungsbestimmungen.
+
+###### Art. 81 Übergangsbestimmungen
+
+<sup>1</sup> Ist eine Tätigkeit im Bereich des Gesundheitswesens nach diesem Gesetz nicht mehr bewilligungspflichtig, erlischt die erteilte Bewilligung mit dem Inkrafttreten dieses Gesetzes.
+
+<sup>2</sup> Bereits erteilte Berufsausübungsbewilligungen für die Ausübung von komplementärmedizinischen Tätigkeiten in den Bereichen Ayurveda-Medizin, Homöopathie, traditionelle chinesische Medizin und traditionelle europäische Naturheilkunde bleiben während einer Übergangsfrist von sieben Jahren nach dem Inkrafttreten dieses Gesetzes gültig.
+
+<sup>3</sup> Übrige Bewilligungen, die aufgrund der früheren Gesetzgebung erteilt wurden, bleiben in Kraft. Ihr Inhalt richtet sich nach dem neuen Recht. Fallen die Bewilligungsvoraussetzungen im Vergleich zum alten Recht strenger aus, so muss der Bewilligungsinhaber bzw. die Bewilligungsinhaberin diese nach Ablauf einer Frist von zwei Jahren seit Inkrafttreten dieses Gesetzes erfüllen.
+
+<sup>4</sup> Für neu der Bewilligungspflicht unterstellte Tätigkeiten und Einrichtungen ist innerhalb von sechs Monaten seit Inkrafttreten dieses Gesetzes ein Bewilligungsgesuch einzureichen; ansonsten ist die weitere Ausübung dieser Tätigkeit bzw. der Betrieb dieser Einrichtung untersagt.
+
+<sup>5</sup> Das Finanzdepartement kann Personen, die vor Inkrafttreten dieses Gesetzes während mindestens drei Jahren einen neu der Bewilligungspflicht unterstellten Beruf privatrechtlich und in eigener Verantwortung ausgeübt oder eine entsprechende Einrichtung betrieben haben, bei genügender Qualifikation die Berufsausübungsbewilligung für höchstens fünf Jahre erteilen, auch wenn die gesetzlich geforderten Voraussetzungen nicht erfüllt sind.
+
+<sup>6</sup> Personen, die beim Inkrafttreten dieses Gesetzes eine bewilligungspflichtige Tätigkeit ausüben und über 70 Jahre alt sind, müssen innert dreier Monate nach Inkrafttreten dieses Gesetzes ein Gesuch um Verlängerung der Bewilligung einreichen.
+
+<sup>7</sup> Personen oder Organisationen und Einrichtungen, die beim Inkrafttreten dieses Gesetzes über eine Berufsausübungsbewilligung beziehungsweise Betriebsbewilligung verfügen, müssen innert dreier Monate nach Inkrafttreten dieses Gesetzes eine Berufshaftpflichtversicherung abschliessen.
+
+<sup>8</sup> Für die Umsetzung der Bestimmungen über den Jugendschutz wird eine Übergangsfrist von einem Jahr nach Inkrafttreten dieses Gesetzes gewährt.
+
+<sup>9</sup> Die Hebamme hat, bis zur Integration des Wartegelds in den Hebammentarif, Anspruch auf eine Entschädigung, wenn die Gebärende oder Wöchnerin zivilrechtlichen Wohnsitz im Kanton Obwalden hat und sie die Gebärende zu Hause während der Geburt betreut oder die Wöchnerin im Wochenbett zu Hause pflegt.
+
+<sup>10</sup> Falls die amtsärztlichen Aufgaben inskünftig einmal nicht mehr vom Kantonsarzt bzw. von der Kantonsärztin in Personalunion wahrgenommen werden sollten, entfällt die Dispensation des Kantonsarztes bzw. der Kantonsärztin vom ambulanten Notfalldienst.
+
+<sup>11</sup> Bis zum Abschluss bzw. Inkrafttreten einer Vereinbarung über die Sicherstellung der psychiatrischen Grundversorgung im Sinne von Art. 22 Abs. 2 dieses Gesetzes führt das Kantonsspital weiterhin eine psychiatrische Abteilung. Der Regierungsrat regelt die für die Übertragung auf einen neuen Betreiber notwendigen Einzelheiten.
+
+<sup>12</sup> Die Genehmigung des jährlichen leistungsbezogenen Kredits zur Erfüllung des Leistungsauftrags des Kantonsspitals gemäss Art. 7 Abs. 1 Bst. b dieses Gesetzes erfolgt für das ganze Jahr 2016.
+
+**Informationen zum Erlass:**
+
+Botschaft und Antrag des Regierungsrats vom 16. Juni 2015, Sitzungen des Kantonsrats vom 22. Oktober und 3. Dezember 2015 (22.15.03)
+
+Ursprüngliche Fundstelle: OGS 2015, 64
+
+Ursprüngliches Inkrafttreten: 1. Februar 2016 (OGS 2016, 1)
+
+Dem Schweizerischen Heilmittelinstitur zur Kenntnis gebracht (Art. 83 Abs. 2 Heilmittelgesetz).
+
+Aufgehobene Erlasse:
+
+- Schulgesundheitsverordnung vom 29. Juni 2001; GDB 410.51 (OGS 2001, 49),
+- Ausführungsbestimmungen über die Tarife und Taxen gemäss Schulgesundheitsverordnung vom 9. Oktober 2001; GDB 410.511 (OGS 2001, 063, OGS 2004, 87, OGS 2007, 22, OGS 2012, 37),
+- Gesundheitsgesetz vom 20. Oktober 1991; GDB 810.1 (OGS 1991, 77, OGS 1997, 83, OGS 1999, 80, OGS 2001, 8, OGS 2001, 48, OGS 2001, 83, OGS 2003 50, OGS 2003, 63, OGS 2004, 45, OGS 2004, 66, OGS 2005, 29, OGS 2005, 60, OGS 2005, 61, OGS 2006, 7, OGS 2007, 13, OGS 2007, 38, OGS 2008, 51, OGS 2010, 75),
+- Verordnung über öffentliche Badeanstalten und weitere Einrichtungen vom 24. Oktober 1991; GDB 810.11 (OGS 1991, 84),
+- Verordnung über Berufe der Gesundheitspflege vom 24. Oktober 1991; GDB 811.11 (OGS 1991, 79, OGS 1993, 96, OGS 2005, 29),
+- Ausführungsbestimmungen zum Bundesgesetz über das Passivrauchen vom 9. Februar 2010; GDB 812.111 (OGS 2010, 6),
+- Heilmittelverordnung vom 24. Oktober 1991; GDB 814.21 (OGS 1991, 80, OGS 1993, 97, OGS 2005, 29),
+- Spitalverordnung vom 24. Oktober 1991; GDB 830.11 (OGS 1991, 78, OGS 1993, 145, OGS 1999, 81, OGS 2001, 9, OGS 2003, 64, OGS 2007, 13, OGS 2012, 29),
+- Verordnung über Patientenrechte vom 24. Oktober 1991; GDB 830.31 (OGS 1991, 82, OGS 2012, 29),
+- Verordnung über die Förderung der Betagtenbetreuung vom 27. Juni 2008; GDB 830.42 (OGS 1008, 52)
+
+OGS 2015, 64
 
 # Änderungstabelle - Nach Beschluss
 
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
-| 20.10.1991 | 01.01.1992 | Erlass | Erstfassung | OGS 1991, 77 |
-| 08.06.1997 | 01.07.1997 | Art. 7 | totalrevidiert | OGS 1997, 83 |
-| 08.06.1997 | 01.07.1997 | Art. 8 | totalrevidiert | OGS 1997, 83 |
-| 27.05.1999 | 01.01.2000 | Art. 7 | totalrevidiert | OGS 1999, 80 |
-| 27.05.1999 | 01.08.1999 | Art. 7 Abs. 1, a. | geändert | OGS 1999, 80 |
-| 27.05.1999 | 01.08.1999 | Art. 7 Abs. 1, b. | geändert | OGS 1999, 80 |
-| 27.05.1999 | 01.08.1999 | Art. 8 | totalrevidiert | OGS 1999, 80 |
-| 27.05.1999 | 01.01.2000 | Art. 9 | totalrevidiert | OGS 1999, 80 |
-| 27.05.1999 | 01.08.1999 | Art. 9 Abs. 1, h. | geändert | OGS 1999, 80 |
-| 27.05.1999 | 01.08.1999 | Art. 9 Abs. 1, i. | geändert | OGS 1999, 80 |
-| 27.05.1999 | 01.01.2000 | Art. 10 | totalrevidiert | OGS 1999, 80 |
-| 27.05.1999 | 01.01.2000 | Art. 16 | totalrevidiert | OGS 1999, 80 |
-| 27.05.1999 | 01.01.2000 | Art. 17 | totalrevidiert | OGS 1999, 80 |
-| 26.01.2001 | 01.03.2001 | Ingress | geändert | OGS 2001, 8 |
-| 26.01.2001 | 01.03.2001 | Art. 7 Abs. 1, b. | geändert | OGS 2001, 8 |
-| 26.01.2001 | 01.03.2001 | Art. 7 Abs. 1, c. | geändert | OGS 2001, 8 |
-| 26.01.2001 | 01.03.2001 | Art. 7 Abs. 1, d. | geändert | OGS 2001, 8 |
-| 26.01.2001 | 01.03.2001 | Art. 7 Abs. 1, e. | eingefügt | OGS 2001, 8 |
-| 26.01.2001 | 01.03.2001 | Art. 7 Abs. 1, f. | eingefügt | OGS 2001, 8 |
-| 26.01.2001 | 01.03.2001 | Art. 8 | totalrevidiert | OGS 2001, 8 |
-| 26.01.2001 | 01.02.2001 | Art. 8 Abs. 1, h. | geändert | OGS 2001, 8 |
-| 26.01.2001 | 01.03.2001 | Art. 9 Abs. 1, h. | geändert | OGS 2001, 8 |
-| 26.01.2001 | 01.03.2001 | Art. 9 Abs. 1, i. | geändert | OGS 2001, 8 |
-| 26.01.2001 | 01.03.2001 | Art. 10 Abs. 1, c. | geändert | OGS 2001, 8 |
-| 26.01.2001 | 01.03.2001 | Art. 10 Abs. 1, d. | geändert | OGS 2001, 8 |
-| 26.01.2001 | 01.03.2001 | Art. 10 Abs. 1, e. | geändert | OGS 2001, 8 |
-| 26.01.2001 | 01.03.2001 | Art. 10 Abs. 1, f. | geändert | OGS 2001, 8 |
-| 26.01.2001 | 01.03.2001 | Art. 10 Abs. 1, g. | eingefügt | OGS 2001, 8 |
-| 26.01.2001 | 01.03.2001 | Art. 10 Abs. 1, h. | eingefügt | OGS 2001, 8 |
-| 26.01.2001 | 01.02.2001 | Art. 10 Abs. 1, i. | eingefügt | OGS 2001, 8 |
-| 26.01.2001 | 01.03.2001 | Art. 10 Abs. 1, k. | eingefügt | OGS 2001, 8 |
-| 26.01.2001 | 01.03.2001 | Art. 10a | eingefügt | OGS 2001, 8 |
-| 26.01.2001 | 01.03.2001 | Art. 11 | Titel geändert | OGS 2001, 8 |
-| 26.01.2001 | 01.03.2001 | Art. 12 | Titel geändert | OGS 2001, 8 |
-| 26.01.2001 | 01.03.2001 | Art. 13 | Titel geändert | OGS 2001, 8 |
-| 26.01.2001 | 01.03.2001 | Art. 16 | totalrevidiert | OGS 2001, 8 |
-| 26.01.2001 | 01.03.2001 | Art. 17 | totalrevidiert | OGS 2001, 8 |
-| 26.01.2001 | 01.03.2001 | Art. 51 Abs. 2 | geändert | OGS 2001, 8 |
-| 29.06.2001 | 01.09.2001 | Art. 2 | totalrevidiert | OGS 2001, 48 |
-| 29.06.2001 | 01.09.2001 | Art. 4 Abs. 1, a. | geändert | OGS 2001, 48 |
-| 29.06.2001 | 01.09.2001 | Art. 4 Abs. 3 | aufgehoben | OGS 2001, 48 |
-| 29.06.2001 | 01.09.2001 | Art. 5 Abs. 1, g. | eingefügt | OGS 2001, 48 |
-| 29.06.2001 | 01.09.2002 | Art. 6 Abs. 1, f. | eingefügt | OGS 2001, 48 |
-| 29.06.2001 | 01.09.2001 | Art. 7 Abs. 2 | eingefügt | OGS 2001, 48 |
-| 29.06.2001 | 01.09.2001 | Art. 8 Abs. 1, i. | geändert | OGS 2001, 48 |
-| 29.06.2001 | 01.09.2001 | Art. 8 Abs. 1, k. | geändert | OGS 2001, 48 |
-| 29.06.2001 | 01.09.2001 | Art. 9 Abs. 1, k. | eingefügt | OGS 2001, 48 |
-| 29.06.2001 | 01.09.2001 | Art. 9 Abs. 2 | geändert | OGS 2001, 48 |
-| 29.06.2001 | 01.09.2001 | Art. 13a | eingefügt | OGS 2001, 48 |
-| 29.06.2001 | 01.09.2001 | Art. 15 | totalrevidiert | OGS 2001, 48 |
-| 29.06.2001 | 01.09.2001 | Art. 54a | eingefügt | OGS 2001, 48 |
-| 29.06.2001 | 01.09.2001 | Art. 55 Abs. 1, c. | eingefügt | OGS 2001, 48 |
-| 29.06.2001 | 01.09.2001 | Art. 56a | eingefügt | OGS 2001, 48 |
-| 20.09.2001 | 01.01.2002 | Art. 4 Abs. 1, c. | aufgehoben | OGS 2001, 83 |
-| 20.09.2001 | 01.01.2002 | Art. 5 Abs. 1, f. | geändert | OGS 2001, 83 |
-| 20.09.2001 | 01.01.2002 | Art. 5 Abs. 2 | geändert | OGS 2001, 83 |
-| 20.09.2001 | 01.01.2002 | Art. 6 Abs. 1, e. | geändert | OGS 2001, 83 |
-| 20.09.2001 | 01.01.2002 | Art. 18 Abs. 1 | geändert | OGS 2001, 83 |
-| 20.09.2001 | 01.01.2002 | Art. 22 | totalrevidiert | OGS 2001, 83 |
-| 27.11.2003 | 01.01.2004 | Art. 8 Abs. 1, i. | geändert | OGS 2003, 50 |
-| 27.11.2003 | 01.01.2004 | Art. 8 Abs. 1, k. | geändert | OGS 2003, 50 |
-| 27.11.2003 | 01.01.2004 | Art. 12 | totalrevidiert | OGS 2003, 50 |
-| 18.12.2003 | 01.01.2005 | Art. 16 | totalrevidiert | OGS 2003, 63 |
-| 18.12.2003 | 01.01.2005 | Art. 18 | aufgehoben | OGS 2003, 63 |
-| 25.06.2004 | 01.01.2005 | Art. 8 Abs. 1, g. | geändert | OGS 2004, 45 |
-| 25.06.2004 | 01.01.2005 | Art. 19 | aufgehoben | OGS 2004, 45 |
-| 22.10.2004 | 01.01.2005 | Art. 5 Abs. 1, h. | eingefügt | OGS 2004, 66 |
-| 21.04.2005 | 01.07.2005 | Art. 52 | aufgehoben | OGS 2005, 29 |
-| 22.09.2005 | 15.11.2005 | Art. 16 | totalrevidiert | OGS 2005, 60 |
-| 14.10.2005 | 01.01.2007 | Art. 53 Abs. 1 | geändert | OGS 2005, 61 |
-| 27.01.2006 | 01.01.2006 | Art. 44 | totalrevidiert | OGS 2006, 7 |
-| 15.03.2007 | 01.08.2007 | Art. 5 Abs. 1, h. | geändert | OGS 2007, 13 |
-| 29.06.2007 | 01.01.2008 | Art. 6 Abs. 1, b. | geändert | OGS 2007, 38 |
-| 29.06.2007 | 01.01.2008 | Art. 6 Abs. 3 | eingefügt | OGS 2007, 38 |
-| 29.06.2007 | 01.01.2008 | Titel 3. | geändert | OGS 2007, 38 |
-| 29.06.2007 | 01.01.2008 | Titel 3.4. | eingefügt | OGS 2007, 38 |
-| 29.06.2007 | 01.01.2008 | Art. 22a | eingefügt | OGS 2007, 38 |
-| 29.06.2007 | 01.01.2008 | Art. 22b | eingefügt | OGS 2007, 38 |
-| 27.06.2008 | 01.07.2008 | Art. 21 | totalrevidiert | OGS 2008, 51 |
-| 02.12.2010 | 01.01.2011 | Art. 36 Abs. 3 | geändert | OGS 2010, 75 |
+| 03.12.2015 | 01.02.2016 | Erlass | Erstfassung | OGS 2015, 64 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
-| Erlass | 20.10.1991 | 01.01.1992 | Erstfassung | OGS 1991, 77 |
-| Ingress | 26.01.2001 | 01.03.2001 | geändert | OGS 2001, 8 |
-| Art. 2 | 29.06.2001 | 01.09.2001 | totalrevidiert | OGS 2001, 48 |
-| Art. 4 Abs. 1, a. | 29.06.2001 | 01.09.2001 | geändert | OGS 2001, 48 |
-| Art. 4 Abs. 1, c. | 20.09.2001 | 01.01.2002 | aufgehoben | OGS 2001, 83 |
-| Art. 4 Abs. 3 | 29.06.2001 | 01.09.2001 | aufgehoben | OGS 2001, 48 |
-| Art. 5 Abs. 1, f. | 20.09.2001 | 01.01.2002 | geändert | OGS 2001, 83 |
-| Art. 5 Abs. 1, g. | 29.06.2001 | 01.09.2001 | eingefügt | OGS 2001, 48 |
-| Art. 5 Abs. 1, h. | 22.10.2004 | 01.01.2005 | eingefügt | OGS 2004, 66 |
-| Art. 5 Abs. 1, h. | 15.03.2007 | 01.08.2007 | geändert | OGS 2007, 13 |
-| Art. 5 Abs. 2 | 20.09.2001 | 01.01.2002 | geändert | OGS 2001, 83 |
-| Art. 6 Abs. 1, b. | 29.06.2007 | 01.01.2008 | geändert | OGS 2007, 38 |
-| Art. 6 Abs. 1, e. | 20.09.2001 | 01.01.2002 | geändert | OGS 2001, 83 |
-| Art. 6 Abs. 1, f. | 29.06.2001 | 01.09.2002 | eingefügt | OGS 2001, 48 |
-| Art. 6 Abs. 3 | 29.06.2007 | 01.01.2008 | eingefügt | OGS 2007, 38 |
-| Art. 7 | 08.06.1997 | 01.07.1997 | totalrevidiert | OGS 1997, 83 |
-| Art. 7 | 27.05.1999 | 01.01.2000 | totalrevidiert | OGS 1999, 80 |
-| Art. 7 Abs. 1, a. | 27.05.1999 | 01.08.1999 | geändert | OGS 1999, 80 |
-| Art. 7 Abs. 1, b. | 27.05.1999 | 01.08.1999 | geändert | OGS 1999, 80 |
-| Art. 7 Abs. 1, b. | 26.01.2001 | 01.03.2001 | geändert | OGS 2001, 8 |
-| Art. 7 Abs. 1, c. | 26.01.2001 | 01.03.2001 | geändert | OGS 2001, 8 |
-| Art. 7 Abs. 1, d. | 26.01.2001 | 01.03.2001 | geändert | OGS 2001, 8 |
-| Art. 7 Abs. 1, e. | 26.01.2001 | 01.03.2001 | eingefügt | OGS 2001, 8 |
-| Art. 7 Abs. 1, f. | 26.01.2001 | 01.03.2001 | eingefügt | OGS 2001, 8 |
-| Art. 7 Abs. 2 | 29.06.2001 | 01.09.2001 | eingefügt | OGS 2001, 48 |
-| Art. 8 | 08.06.1997 | 01.07.1997 | totalrevidiert | OGS 1997, 83 |
-| Art. 8 | 27.05.1999 | 01.08.1999 | totalrevidiert | OGS 1999, 80 |
-| Art. 8 | 26.01.2001 | 01.03.2001 | totalrevidiert | OGS 2001, 8 |
-| Art. 8 Abs. 1, g. | 25.06.2004 | 01.01.2005 | geändert | OGS 2004, 45 |
-| Art. 8 Abs. 1, h. | 26.01.2001 | 01.02.2001 | geändert | OGS 2001, 8 |
-| Art. 8 Abs. 1, i. | 29.06.2001 | 01.09.2001 | geändert | OGS 2001, 48 |
-| Art. 8 Abs. 1, i. | 27.11.2003 | 01.01.2004 | geändert | OGS 2003, 50 |
-| Art. 8 Abs. 1, k. | 29.06.2001 | 01.09.2001 | geändert | OGS 2001, 48 |
-| Art. 8 Abs. 1, k. | 27.11.2003 | 01.01.2004 | geändert | OGS 2003, 50 |
-| Art. 9 | 27.05.1999 | 01.01.2000 | totalrevidiert | OGS 1999, 80 |
-| Art. 9 Abs. 1, h. | 27.05.1999 | 01.08.1999 | geändert | OGS 1999, 80 |
-| Art. 9 Abs. 1, h. | 26.01.2001 | 01.03.2001 | geändert | OGS 2001, 8 |
-| Art. 9 Abs. 1, i. | 27.05.1999 | 01.08.1999 | geändert | OGS 1999, 80 |
-| Art. 9 Abs. 1, i. | 26.01.2001 | 01.03.2001 | geändert | OGS 2001, 8 |
-| Art. 9 Abs. 1, k. | 29.06.2001 | 01.09.2001 | eingefügt | OGS 2001, 48 |
-| Art. 9 Abs. 2 | 29.06.2001 | 01.09.2001 | geändert | OGS 2001, 48 |
-| Art. 10 | 27.05.1999 | 01.01.2000 | totalrevidiert | OGS 1999, 80 |
-| Art. 10 Abs. 1, c. | 26.01.2001 | 01.03.2001 | geändert | OGS 2001, 8 |
-| Art. 10 Abs. 1, d. | 26.01.2001 | 01.03.2001 | geändert | OGS 2001, 8 |
-| Art. 10 Abs. 1, e. | 26.01.2001 | 01.03.2001 | geändert | OGS 2001, 8 |
-| Art. 10 Abs. 1, f. | 26.01.2001 | 01.03.2001 | geändert | OGS 2001, 8 |
-| Art. 10 Abs. 1, g. | 26.01.2001 | 01.03.2001 | eingefügt | OGS 2001, 8 |
-| Art. 10 Abs. 1, h. | 26.01.2001 | 01.03.2001 | eingefügt | OGS 2001, 8 |
-| Art. 10 Abs. 1, i. | 26.01.2001 | 01.02.2001 | eingefügt | OGS 2001, 8 |
-| Art. 10 Abs. 1, k. | 26.01.2001 | 01.03.2001 | eingefügt | OGS 2001, 8 |
-| Art. 10a | 26.01.2001 | 01.03.2001 | eingefügt | OGS 2001, 8 |
-| Art. 11 | 26.01.2001 | 01.03.2001 | Titel geändert | OGS 2001, 8 |
-| Art. 12 | 26.01.2001 | 01.03.2001 | Titel geändert | OGS 2001, 8 |
-| Art. 12 | 27.11.2003 | 01.01.2004 | totalrevidiert | OGS 2003, 50 |
-| Art. 13 | 26.01.2001 | 01.03.2001 | Titel geändert | OGS 2001, 8 |
-| Art. 13a | 29.06.2001 | 01.09.2001 | eingefügt | OGS 2001, 48 |
-| Art. 15 | 29.06.2001 | 01.09.2001 | totalrevidiert | OGS 2001, 48 |
-| Titel 3. | 29.06.2007 | 01.01.2008 | geändert | OGS 2007, 38 |
-| Art. 16 | 27.05.1999 | 01.01.2000 | totalrevidiert | OGS 1999, 80 |
-| Art. 16 | 26.01.2001 | 01.03.2001 | totalrevidiert | OGS 2001, 8 |
-| Art. 16 | 18.12.2003 | 01.01.2005 | totalrevidiert | OGS 2003, 63 |
-| Art. 16 | 22.09.2005 | 15.11.2005 | totalrevidiert | OGS 2005, 60 |
-| Art. 17 | 27.05.1999 | 01.01.2000 | totalrevidiert | OGS 1999, 80 |
-| Art. 17 | 26.01.2001 | 01.03.2001 | totalrevidiert | OGS 2001, 8 |
-| Art. 18 | 18.12.2003 | 01.01.2005 | aufgehoben | OGS 2003, 63 |
-| Art. 18 Abs. 1 | 20.09.2001 | 01.01.2002 | geändert | OGS 2001, 83 |
-| Art. 19 | 25.06.2004 | 01.01.2005 | aufgehoben | OGS 2004, 45 |
-| Art. 21 | 27.06.2008 | 01.07.2008 | totalrevidiert | OGS 2008, 51 |
-| Art. 22 | 20.09.2001 | 01.01.2002 | totalrevidiert | OGS 2001, 83 |
-| Titel 3.4. | 29.06.2007 | 01.01.2008 | eingefügt | OGS 2007, 38 |
-| Art. 22a | 29.06.2007 | 01.01.2008 | eingefügt | OGS 2007, 38 |
-| Art. 22b | 29.06.2007 | 01.01.2008 | eingefügt | OGS 2007, 38 |
-| Art. 36 Abs. 3 | 02.12.2010 | 01.01.2011 | geändert | OGS 2010, 75 |
-| Art. 44 | 27.01.2006 | 01.01.2006 | totalrevidiert | OGS 2006, 7 |
-| Art. 51 Abs. 2 | 26.01.2001 | 01.03.2001 | geändert | OGS 2001, 8 |
-| Art. 52 | 21.04.2005 | 01.07.2005 | aufgehoben | OGS 2005, 29 |
-| Art. 53 Abs. 1 | 14.10.2005 | 01.01.2007 | geändert | OGS 2005, 61 |
-| Art. 54a | 29.06.2001 | 01.09.2001 | eingefügt | OGS 2001, 48 |
-| Art. 55 Abs. 1, c. | 29.06.2001 | 01.09.2001 | eingefügt | OGS 2001, 48 |
-| Art. 56a | 29.06.2001 | 01.09.2001 | eingefügt | OGS 2001, 48 |
+| Erlass | 03.12.2015 | 01.02.2016 | Erstfassung | OGS 2015, 64 |
 
-[^1]: SR 832.10
-[^2]: GDB 101.0
-[^3]: SR 818.101
-[^4]: Verordnung des Eidgenössischen Departements des Innern über Leistungen in der obligatorischen Krankenpflegeversicherung (Krankenpflege-Leistungsverordnung, KLV) vom 29. September 1995; SR 832.112.31
-[^5]: SR 832.112.31
-[^6]: SR 832.10 und 832.20
-[^7]: SR 832.10
-[^8]: GDB 310.1
-[^9]: Die Änderungen bisherigen Rechts sind im entsprechenden Erlass nachgeführt und können unter OGS 2001, 48 konsultiert werden
-[^10]: OGS 1958, 109, OGS 1971, 117, OGS 1974, 12
-[^11]: OGS 1974, 12
-[^12]: OGS 1989, 62, OGS 1993, 128
-[^13]: SR 831.10
-[^14]: Vom Regierungsrat auf 1. Januar 1992 in Kraft gesetzt
+[^1]: GDB 101.0
+[^2]: SR 832.112.31
+[^3]: SR 818.31
+[^4]: SR 832.112.31
+[^5]: GDB 540.1
+[^6]: GDB 543.1
+[^7]: SR 818.101
+[^8]: SR 220
+[^9]: SR 220
+[^10]: GDB 130.3
+[^11]: SR 832.10
+[^12]: SR 832.112.31
+[^13]: SR 832.10
+[^14]: SR 811.11
+[^15]: SR 935.81
+[^16]: GDB 410.4
+[^17]: SR 811.11
+[^18]: SR 935.81
+[^19]: SR 832.10
+[^20]: SR 832.20
+[^21]: SR 831.20
+[^22]: SR 833.1
+[^23]: SR 811.11
+[^24]: SR 935.81
+[^25]: SR 210
+[^26]: SR 311.0
+[^27]: SR 832.10
+[^28]: SR 812.21
+[^29]: SR 832.10
+[^30]: SR 210
+[^31]: Art. 383 ff. und Art. 426 ff. ZGB (SR 210)
+[^32]: SR 810.30
+[^33]: SR 810.31
+[^34]: SR 810.11
+[^35]: SR 810.21
+[^36]: SR 810.21
+[^37]: SR 818.31
+[^38]: SR 818.31
+[^39]: SR 812.21
+[^40]: GDB 101.0
+[^41]: GDB 130.1
