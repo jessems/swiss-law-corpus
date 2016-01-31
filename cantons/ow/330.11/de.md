@@ -3,2104 +3,669 @@ jurisdiction: "OW"
 number: "330.11"
 title: "Verordnung über den Straf- und Massnahmenvollzug sowie die Bewährungshilfe"
 lang: "de"
-version: "2015-03-01"
-source: "https://www.lexfind.ch/tolv/66394/de"
+version: "2016-02-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/330.11/versions/1611/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12890"
-format: "pdf"
+format: "lexwork"
 ---
 
 330.11
-Verordnung
-über den Straf- und Massnahmenvollzug sowie
-die Bewährungshilfe *
-(Strafvollzugsverordnung)
-vom 19. Oktober 1989 (Stand 1. März 2015)
+
+Verordnung<br>über den Straf- und Massnahmenvollzug sowie die Bewährungshilfe \*
+
+(Strafvollzugsverordnung, StVO)
+
+vom 19.10.1989 (Stand 01.02.2016)
+
 Der Kantonsrat des Kantons Obwalden erlässt,
-gestützt auf Artikel 72 der Kantonsverfassung vom 19. Mai 19681) und Artikel 83 des Gesetzes über die Gerichtsorganisation vom 22. September
-19962), *
+
+gestützt auf Artikel 72 der Kantonsverfassung vom 19. Mai 1968[^1] und Artikel 83 des Gesetzes über die Gerichtsorganisation vom 22. September 1996[^2], \*
+
 als Verordnung:
-1. Allgemeines
-Art. 1 *
 
-Geltungsbereich
+# 1. Allgemeines
 
-1
+###### Art. 1 \* Geltungsbereich
 
-Diese Verordnung regelt den Vollzug von Strafen und Massnahmen sowie die Bewährungshilfe, soweit der Kanton Obwalden Vollzugskanton ist
-oder ihm der Vollzug übertragen wurde.
-Art. 1a *
+<sup>1</sup> Diese Verordnung regelt den Vollzug von Strafen und Massnahmen sowie die Bewährungshilfe, soweit der Kanton Obwalden Vollzugskanton ist oder ihm der Vollzug übertragen wurde.
 
-Amt für Justiz
+###### Art. 1a \* Amt Kantonspolizei[^3]
 
-1
+<sup>1</sup> Dem Amt Kantonspolizei obliegt die Aufsicht über die Dienststelle Straf- und Massnahmenvollzug.
 
-Dem Amt für Justiz obliegt die Aufsicht über die Abteilung Straf- und
-Massnahmenvollzug.
-2
+<sup>2</sup> Die Amtsleitung kann im Einzelfall oder in genereller Weise gegenüber der Dienststelle[^4] Straf- und Massnahmenvollzug Weisungen erteilen. Insbesondere kann sie anordnen, dass bestimmte Vollzugshandlungen der Amtsleitung vorbehalten sind oder deren Genehmigung bedürfen.
 
-Die Amtsleitung kann im Einzelfall oder in genereller Weise gegenüber
-der Abteilung Straf- und Massnahmenvollzug Weisungen erteilen. Insbesondere kann sie anordnen, dass bestimmte Vollzugshandlungen der
-Amtsleitung vorbehalten sind oder deren Genehmigung bedürfen.
+###### Art. 2 \* Dienststelle [^5] Straf- und Massnahmenvollzug
 
-1)
-2)
+<sup>1</sup> Der Dienststelle Straf- und Massnahmenvollzug obliegt, vorbehältlich abweichender Bestimmungen, der Vollzug von Strafen und der in Anwendung des Schweizerischen Strafgesetzbuchs angeordneten Massnahmen.
 
-GDB 101.0
-GDB 134.1
+<sup>2</sup> Sie ist für alle selbstständigen nachträglichen Entscheide zuständig, welche nicht dem Gericht oder der Staatsanwaltschaft zustehen. \*
 
-OGS 1991, 34
+<sup>3</sup> Die Strafbehörden ordnen den vorzeitigen Massnahmenvollzug nur nach Rücksprache mit der Dienststelle Straf- und Massnahmenvollzug an. \*
 
-330.11
-Art. 2 *
+<sup>4</sup> Die Dienststelle Straf- und Massnahmenvollzug sorgt ferner für die Durchführung der Bewährungshilfe. \*
 
-Abteilung3) Straf- und Massnahmenvollzug
+###### Art. 2a \* Zustellung der Strafurteile und Akten
 
-1
+<sup>1</sup> Die Strafbehörden stellen der Dienststelle Straf- und Massnahmenvollzug ihre Entscheide (Strafbefehle, Urteile, Vollzugsentscheide etc.) und die für den Vollzug erforderlichen Akten zu. Die Zustellung erfolgt nach Eintritt der Rechtskraft, in dringenden Fällen unverzüglich.
 
-Der Abteilung Straf- und Massnahmenvollzug obliegt, vorbehältlich abweichender Bestimmungen, der Vollzug von Strafen und der in Anwendung des Schweizerischen Strafgesetzbuchs angeordneten Massnahmen.
-2
+<sup>2</sup> Die Dienststelle Straf- und Massnahmenvollzug ist berechtigt, alle über eine Person angelegten Untersuchungs-, Gerichts- und Vollzugsakten einzusehen, sofern dies für ihre konkrete Aufgabenerfüllung geeignet und erforderlich ist.
 
-Sie ist für alle selbstständigen nachträglichen Entscheide zuständig, welche nicht dem Gericht oder der Staatsanwaltschaft zustehen. *
-3
+###### Art. 3 Staatsanwaltschaft \*
 
-Die Strafbehörden ordnen den vorzeitigen Massnahmenvollzug nur nach
-Rücksprache mit der Abteilung Straf- und Massnahmenvollzug an. *
-4
+<sup>1</sup> Der Staatsanwaltschaft obliegt die Vernichtung oder die Verwertung eingezogener oder dem Staat verfallener Gegenstände. \*
 
-Die Abteilung Straf- und Massnahmenvollzug sorgt ferner für die Durchführung der Bewährungshilfe. *
-Art. 2a *
+<sup>2</sup> Die Verwertung soll zum Verkehrswert oder durch öffentliche Versteigerung[^6] erfolgen.
 
-Zustellung der Strafurteile und Akten
+<sup>3</sup> Der nach Deckung der Verfahrenskosten verbleibende Verwertungserlös ist an den Berechtigten herauszugeben. Ist dies nicht möglich, so wird er bei der Staatskasse hinterlegt. Nach Ablauf von fünf Jahren verfällt er dem Kanton.
 
-1
+###### Art. 3a \* Jugendanwaltschaft
 
-Die Strafbehörden stellen der Abteilung Straf- und Massnahmenvollzug
-ihre Entscheide (Strafbefehle, Urteile, Vollzugsentscheide etc.) und die für
-den Vollzug erforderlichen Akten zu. Die Zustellung erfolgt nach Eintritt
-der Rechtskraft, in dringenden Fällen unverzüglich.
-2
+<sup>1</sup> Die Jugendanwaltschaft ist zuständig für den Vollzug von Schutzmassnahmen und Strafen bei Jugendlichen. Sie übt die Bewährungshilfe aus.
 
-Die Abteilung Straf- und Massnahmenvollzug ist berechtigt, alle über
-eine Person angelegten Untersuchungs-, Gerichts- und Vollzugsakten
-einzusehen, sofern dies für ihre konkrete Aufgabenerfüllung geeignet und
-erforderlich ist.
-Art. 3
+<sup>2</sup> Der Jugendanwaltschaft obliegt die Vernichtung oder die Verwertung eingezogener oder dem Staat verfallener Gegenstände.
 
-Staatsanwaltschaft *
+<sup>3</sup> Die Sozialarbeiterinnen und Sozialarbeiter der Jugendanwaltschaft wirken insbesondere bei Sozialabklärungen, Sanktionsplanung und Sanktionsvollzug sowie bei Präventionsaufgaben mit.
 
-1
+###### Art. 4–4a \* …
 
-Der Staatsanwaltschaft obliegt die Vernichtung oder die Verwertung eingezogener oder dem Staat verfallener Gegenstände. *
-2
+###### Art. 5 Inkassostelle
 
-Die Verwertung soll zum Verkehrswert oder durch öffentliche Versteigerung4) erfolgen.
-3
+<sup>1</sup> Geldstrafen, Bussen und Kosten rechtskräftiger Entscheide werden durch die kantonale Inkassostelle eingezogen. Dies gilt auch für den Jugendstrafvollzug. \*
 
-Der nach Deckung der Verfahrenskosten verbleibende Verwertungserlös
-ist an den Berechtigten herauszugeben. Ist dies nicht möglich, so wird er
-bei der Staatskasse hinterlegt. Nach Ablauf von fünf Jahren verfällt er
-dem Kanton.
+<sup>2</sup> Die Inkassostelle erlässt die damit in Zusammenhang stehenden Verfügungen. \*
 
-3)
+###### Art. 6 \* …
 
-4)
+###### Art. 7 Versicherungsschutz
 
-2
+<sup>1</sup> Personen im Straf- oder Massnahmenvollzug sind, sofern keine solche Versicherung besteht, durch den Kanton gegen Krankheit und Unfall zu versichern.
 
-Die Amtsstellenbezeichnung wurde in Anwendung von Art. 11c Abs. 3 des Publikationsgesetzes (GDB 131.1) auf 1. April 2010 angepasst. Die Anpassung wurde im
-ganzen Erlass vorgenommen
-Versteigerungsverordnung vom 4. September 1987, GDB 220.21
+<sup>2</sup> Dies gilt auch für den Sondervollzug und für den Vollzug der Arbeitsleistung, wenn keine andere Unfallversicherung besteht.
 
-330.11
-Art. 3a *
+###### Art. 8 Konkordat
 
-Jugendanwaltschaft
+<sup>1</sup> Die vom Konkordat über den Vollzug von Strafen und Massnahmen nach dem Schweizerischen Strafgesetzbuch und dem Recht der Kantone der Nordwest- und Innerschweiz [^7] erlassenen Richtlinien und Weisungen über den Straf- und Massnahmenvollzug sind verbindlich.
 
-1
+<sup>2</sup> Der Regierungsrat kann Ausnahmen festlegen.
 
-Die Jugendanwaltschaft ist zuständig für den Vollzug von Schutzmassnahmen und Strafen bei Jugendlichen. Sie übt die Bewährungshilfe aus.
-2
+###### Art. 9 Rechtsmittel
 
-Der Jugendanwaltschaft obliegt die Vernichtung oder die Verwertung
-eingezogener oder dem Staat verfallener Gegenstände.
-3
+<sup>1</sup> Gegen Verfügungen des Amts Kantonspolizei bzw. der Dienststelle Straf- und Massnahmenvollzug und der Jugendanwaltschaft im Strafvollzug, vorbehalten bleibt Art. 43 JStPO[^8], kann innert 20 Tagen schriftlich und mit Begründung beim Sicherheits- und Sozialdepartement[^9] Beschwerde erhoben werden. Bei Verfügungen der Dienststelle Straf- und Massnahmenvollzug gilt das Amt Kantonspolizei als Vorinstanz. \*
 
-Die Sozialarbeiterinnen und Sozialarbeiter der Jugendanwaltschaft wirken insbesondere bei Sozialabklärungen, Sanktionsplanung und Sanktionsvollzug sowie bei Präventionsaufgaben mit.
-Art. 4 *
+<sup>2</sup> Gegen die Verfügung der Inkassostelle kann innert 20 Tagen schriftlich und mit Begründung beim Finanzdepartement Beschwerde erhoben werden. \*
 
-…
+<sup>3</sup> Gegen Verfügungen des Departements kann innert 20 Tagen schriftlich und mit Begründung beim Regierungsrat Beschwerde erhoben werden. \*
 
-Art. 4a *
+<sup>4</sup> Die verfügende Instanz kann der Beschwerde die aufschiebende Wirkung entziehen. \*
 
-…
+# 2. Straf- und Massnahmenvollzug bei Jugendlichen \*
 
-Art. 5
+## 2.1. Strafen
 
-Inkassostelle
+###### Art. 10 \* …
 
-1
+###### Art. 10a \* Persönliche Leistung
 
-Geldstrafen, Bussen und Kosten rechtskräftiger Entscheide werden
-durch die kantonale Inkassostelle eingezogen. Dies gilt auch für den Jugendstrafvollzug. *
-2
+<sup>1</sup> Die Jugendanwaltschaft weist den Jugendlichen eine Arbeit zu. Die zugewiesene Arbeit muss dem Alter, der Leistungsfähigkeit und der Veranlagung der Jugendlichen angepasst sein. Mit der unentgeltlichen Arbeitsleistung soll ein Beitrag zur Wiedergutmachung geleistet werden.
 
-Die Inkassostelle erlässt die damit in Zusammenhang stehenden Verfügungen. *
-Art. 6 *
+<sup>2</sup> Die tägliche Arbeitszeit beträgt höchstens acht Stunden. Schicht- und Nachtarbeit sind ausgeschlossen.
 
-…
+###### Art. 11 Bussen \*
 
-Art. 7
+<sup>1</sup> Bussen werden durch die kantonale Inkassostelle eingezogen. \*
 
-Versicherungsschutz
+<sup>2–3</sup> … \*
 
-1
+###### Art. 12 \* …
 
-Personen im Straf- oder Massnahmenvollzug sind, sofern keine solche
-Versicherung besteht, durch den Kanton gegen Krankheit und Unfall zu
-versichern.
-2
+###### Art. 12a \* Freiheitsentzug
 
-Dies gilt auch für den Sondervollzug und für den Vollzug der Arbeitsleistung, wenn keine andere Unfallversicherung besteht.
+<sup>1</sup> Der Regierungsrat regelt den Vollzug des Freiheitsentzugs in Ausführungsbestimmungen.
 
-3
+###### Art. 13 \* …
 
-330.11
-Art. 8
+## 2.1a. Schutzmassnahmen \*
 
-Konkordat
+###### Art. 13a \* Unterbringung
 
-1
+<sup>1</sup> Die Jugendanwaltschaft bestimmt über:
 
-Die vom Konkordat über den Vollzug von Strafen und Massnahmen
-nach dem Schweizerischen Strafgesetzbuch und dem Recht der Kantone
-der Nordwest- und Innerschweiz 5) erlassenen Richtlinien und Weisungen
-über den Straf- und Massnahmenvollzug sind verbindlich.
-2
+- a. die Wahl der Vollzugseinrichtung;
+- b. die Gewährung von Urlaub;
+- c. die Gewährung von Vollzugsöffnungen;
+- d. die Verschärfung der Vollzugsbedingungen;
+- e. die Ausübung des Rechts der Eltern oder Dritter auf persönlichen Verkehr nach den Art. 273 ff. ZGB[^10], sofern sich diese mit der Institution nicht einigen können;
+- f. die Entlassung aus der Vollzugseinrichtung.
 
-Der Regierungsrat kann Ausnahmen festlegen.
+<sup>2</sup> Die Jugendanwaltschaft berücksichtigt bei der Ausübung ihrer Kompetenzen gemäss Absatz 1 Bst. b, c und d dieses Artikels die Hausordnung und Regeln der betreffenden Institution.
 
-Art. 9
+## 2.2. Sicherung des Sanktionenvollzugs \*
 
-Rechtsmittel
+###### Art. 14 \* Sicherheitshaft \*
 
-1
+<sup>1</sup> Entziehen sich Jugendliche dem Vollzug der Schutzmassnahme oder Strafe durch Flucht oder widersetzen sie sich ihm beharrlich, kann sie die Jugendanwaltschaft vorübergehend in Haft setzen. Art. 27 JStPO[^11] und Art. 440 StPO[^12] gelten sinngemäss. \*
 
-Gegen Verfügungen des Amts für Justiz bzw. der Abteilung Straf- und
-Massnahmenvollzug und der Jugendanwaltschaft im Strafvollzug, vorbehalten bleibt Art. 43 JStPO 6), kann innert 20 Tagen schriftlich und mit Begründung beim Sicherheits- und Justizdepartement Beschwerde erhoben
-werden. Bei Verfügungen der Abteilung Straf- und Massnahmenvollzug
-gilt das Amt für Justiz als Vorinstanz. *
-2
+<sup>2–3</sup> … \*
 
-Gegen die Verfügung der Inkassostelle kann innert 20 Tagen schriftlich
-und mit Begründung beim Finanzdepartement Beschwerde erhoben werden. *
-3
+###### Art. 15 \* …
 
-Gegen Verfügungen des Departements kann innert 20 Tagen schriftlich
-und mit Begründung beim Regierungsrat Beschwerde erhoben werden. *
-4
+###### Art. 16 \* Disziplinarrecht \*
 
-Die verfügende Instanz kann der Beschwerde die aufschiebende Wirkung entziehen. *
-2. Straf- und Massnahmenvollzug bei Jugendlichen *
-2.1. Strafen
-Art. 10 *
+<sup>1</sup> Jugendliche, die nach dem Jugendstrafrecht in Vollzugseinrichtungen oder in öffentliche oder private Jugendheime eingewiesen sind, werden von der Jugendanwaltschaft oder der Leitung der Vollzugseinrichtung mit Disziplinarmassnahmen belegt, wenn sie: \*
 
-…
+- a. \* gegen Hausordnungen, Reglemente oder andere Vollzugsvorschriften verstossen;
+- b. \* im Rahmen der Vollzugsplanung auferlegte Verpflichtungen oder Anordnungen der Jugendanwaltschaft, der Institutionsleitung, der Gefängnisverwaltung oder des Betreuungs- und Aufsichtspersonals missachten.
 
-Art. 10a *
+<sup>2</sup> Jugendliche, die wiederholt erheblich und schuldhaft gegen die in Absatz 1 dieses Artikels genannten Vorschriften oder Verpflichtungen verstossen, können von der Jugendanwaltschaft mit Arrest bis zu 14 Tagen sanktioniert werden. Die Ausführungsbestimmungen über das Disziplinarrecht im Freiheitsentzug[^13] gelten sinngemäss. \*
 
-Persönliche Leistung
+###### Art. 17 \* Kosten
 
-1
+<sup>1</sup> Die Kosten der Schutzmassnahmen und der Beobachtung sind nach zivilrechtlichen Grundsätzen zu tragen. Sind sie nicht oder nur teilweise erhältlich, werden sie von den nach kantonalem oder Konkordatsrecht unterstützungspflichtigen Gemeinwesen getragen. \*
 
-Die Jugendanwaltschaft weist den Jugendlichen eine Arbeit zu. Die zugewiesene Arbeit muss dem Alter, der Leistungsfähigkeit und der Veranlagung der Jugendlichen angepasst sein. Mit der unentgeltlichen Arbeitsleistung soll ein Beitrag zur Wiedergutmachung geleistet werden.
+<sup>2</sup> Für die stationären Massnahmen der Unterbringung und der Beobachtung ist sinngemäss die Verordnung über Leistungsangebote in den Bereichen Sozialpädagogik, Sonderschulung und Förderung von Menschen mit einer Behinderung vom 28. Oktober 2010[^14] anwendbar. Zu den Kosten der Unterbringung zählen insbesondere das Kostgeld, das Schulgeld und der Anteil am Betriebsdefizit oder die Tagespauschale sowie die Nebenauslagen (z.B. Arztkosten). \*
 
-5)
-6)
+<sup>3</sup> Die Kostenbeteiligung an ambulanten Schutzmassnahmen kann der Regierungsrat in Ausführungsbestimmungen regeln. \*
 
-4
+## 2.3. Ergänzende Bestimmungen \*
 
-GDB 330.3
-SR 312.1
+###### Art. 17a \* Verweis
 
-330.11
-2
+<sup>1</sup> Soweit das übergeordnete Recht oder die vorstehenden Bestimmungen keine abweichende Regelung enthalten, gelten die Art. 2a, 18 - 26 dieses Gesetzes betreffend den Straf- und Massnahmenvollzug bei jungen Erwachsenen und Erwachsenen sinngemäss auch im Straf- und Massnahmenvollzug bei Jugendlichen.
 
-Die tägliche Arbeitszeit beträgt höchstens acht Stunden. Schicht- und
-Nachtarbeit sind ausgeschlossen.
-Art. 11
+# 3. Straf- und Massnahmenvollzug bei jungen Erwachsenen und Erwachsenen
 
-Bussen *
+###### Art. 18 \* Verfahren a. Allgemeines \*
 
-1
+<sup>1</sup> Nach Eingang des Urteils trifft die Dienststelle Straf- und Massnahmenvollzug die für die Durchführung des Vollzugs erforderlichen Abklärungen.
 
-Bussen werden durch die kantonale Inkassostelle eingezogen. *
+<sup>2</sup> Sie erlässt die für den Vollzug notwendigen Verfügungen und kann nötigenfalls die Hilfe der Kantonspolizei beanspruchen. \*
 
-2
+<sup>3</sup> Sie führt über die einzelnen Fälle ein Register.
 
-…*
+###### Art. 19 b. Zeit
 
-3
+<sup>1</sup> Freiheitsstrafen und freiheitsentziehende Massnahmen sollen innert angemessener Frist nach Eintritt der Vollstreckbarkeit angetreten werden.
 
-…*
+<sup>2</sup> Auf begründetes Gesuch hin kann der Antritt aufgeschoben oder der Vollzug unterbrochen werden.
 
-Art. 12 *
+###### Art. 20 c. Zwangsmassnahmen
 
-…
+<sup>1</sup> Die Dienststelle Straf- und Massnahmenvollzug trifft die nötigen Massnahmen zur Sicherstellung des Vollzugs. \*
 
-Art. 12a *
+<sup>2</sup> Sofern es die öffentliche Sicherheit erfordert, kann ein Verurteilter bis zum Eintritt der Rechtskraft des Strafurteils auf Beschluss des Gerichtes in Gewahrsam behalten werden.
 
-Freiheitsentzug
+<sup>3</sup> Nach Eintritt der Rechtskraft des Strafurteils entscheiden die Strafvollzugsbehörden über die Aufrechterhaltung des Gewahrsams.
 
-1
+###### Art. 20a \* d. Vollzugsrechtliche Sicherheitshaft
 
-Der Regierungsrat regelt den Vollzug des Freiheitsentzugs in Ausführungsbestimmungen.
-Art. 13 *
+<sup>1</sup> Die Dienststelle Straf- und Massnahmenvollzug kann eine Person vor oder gleichzeitig mit der Einleitung eines Verfahrens auf Erlass eines nachträglichen richterlichen Entscheides gemäss Art. 363 ff. StPO[^15] in Sicherheitshaft setzen, wenn eine hinreichende Wahrscheinlichkeit besteht, dass es zur Rückversetzung in den Straf- und Massnahmenvollzug oder zur Anordnung einer Freiheitsstrafe oder einer freiheitsentziehenden Massnahme kommt und zudem mindestens eine der folgenden Voraussetzungen erfüllt ist:
 
-…
+- a. die Öffentlichkeit ist erheblich gefährdet;
+- b. die Erfüllung des Massnahmenzweckes kann nicht anders gewährleistet werden;
+- c. Fluchtgefahr.
 
-2.1a. Schutzmassnahmen *
-Art. 13a *
+<sup>2</sup> Sie beantragt innert 48 Stunden nach der Festnahme beim Zwangsmassnahmengericht die Verlängerung der Sicherheitshaft. Für das Verfahren sind Art. 222 und 229 ff. StPO sinngemäss anwendbar.
 
-Unterbringung
+<sup>3</sup> Erfährt sie nach der Einleitung eines Verfahrens auf Erlass eines nachträglichen richterlichen Entscheides die Haftgründe nach Absatz 1 dieses Artikels, beantragt sie bei der Verfahrensleitung die Anordnung von Sicherheitshaft.
 
-1
+<sup>4</sup> Die Sicherheitshaft wird nach den Regeln des Vollzugs von Freiheitsstrafen durchgeführt.
 
-Die Jugendanwaltschaft bestimmt über:
-a.
-die Wahl der Vollzugseinrichtung;
-b.
-die Gewährung von Urlaub;
-c.
-die Gewährung von Vollzugsöffnungen;
-d.
-die Verschärfung der Vollzugsbedingungen;
-e.
-die Ausübung des Rechts der Eltern oder Dritter auf persönlichen
-Verkehr nach den Art. 273 ff. ZGB 7), sofern sich diese mit der Institution nicht einigen können;
-f.
-die Entlassung aus der Vollzugseinrichtung.
-2
+###### Art. 20b \* e. Vorübergehende Versetzung
 
-Die Jugendanwaltschaft berücksichtigt bei der Ausübung ihrer Kompetenzen gemäss Absatz 1 Bst. b, c und d dieses Artikels die Hausordnung
-und Regeln der betreffenden Institution.
+<sup>1</sup> Die Dienststelle Straf- und Massnahmenvollzug kann eine Person in eine Anstalt des Strafvollzugs versetzen, wenn die freiheitsentziehende Massnahme vorübergehend undurchführbar ist und eine sofortige Freilassungzu einer erheblichen Gefährdung der Öffentlichkeit oder des Massnahmenzweckes führen würde.
 
-7)
+###### Art. 20c \* d. Anwendung von unmittelbarem Zwang
 
-SR 210
-5
+<sup>1</sup> Physischer oder anderer unmittelbar wirksamer Zwang darf im Sanktionenvollzug angewendet werden:
 
-330.11
-2.2. Sicherung des Sanktionenvollzugs *
-Art. 14 *
+- a. um Personen vor einer erheblichen Gefahr zu schützen;
+- b. um die Flucht von eingewiesenen Personen zu verhindern oder um flüchtige Personen zu ergreifen oder
+- c. um die betriebliche Sicherheit und Ordnung aufrecht zu erhalten oder herzustellen.
 
-Sicherheitshaft *
+###### Art. 20d \* g. Zwangsernährung
 
-1
+<sup>1</sup> Im Falle eines Hungerstreiks ist die inhaftierte Person durch einen Arzt oder eine Ärztin wiederholt über die möglichen Risiken einer längeren Nahrungsverweigerung aufzuklären.
 
-Entziehen sich Jugendliche dem Vollzug der Schutzmassnahme oder
-Strafe durch Flucht oder widersetzen sie sich ihm beharrlich, kann sie die
-Jugendanwaltschaft vorübergehend in Haft setzen. Art. 27 JStPO 8) und
-Art. 440 StPO9) gelten sinngemäss. *
-2
+<sup>2</sup> Hat die inhaftierte Person in einer Patientenverfügung eine künstliche Ernährung ausdrücklich abgelehnt, ist dieser Wille zu respektieren.
 
-…*
+<sup>3</sup> Hat die inhaftierte Person keine ausdrücklichen Anordnungen in einer Patientenverfügung hinterlegt und verliert die inhaftierte Person das Bewusstsein oder ist sie urteilsunfähig, ordnet die zuständige Behörde nach Rücksprache mit dem behandelnden Arzt oder der behandelnden Ärztin eine künstliche Ernährung an.
 
-3
+###### Art. 20e \* h. Massnahmenindizierte Zwangsmedikation
 
-…*
+<sup>1</sup> Die zuständige Behörde kann gegenüber Personen, an denen eine richterlich angeordnete stationäre therapeutische Massnahme gemäss Art. 59 StGB[^16] beziehungsweise eine richterlich angeordnete ambulante Massnahme gemäss Art. 63 StGB zu vollziehen ist, eine dem Zweck der Massnahme entsprechende Zwangsmedikation verfügen, soweit dies zur erfolgversprechenden Durchführung dieser Massnahme unter forensisch-psychiatrischen Gesichtspunkten unumgänglich ist.
 
-Art. 15 *
+<sup>2</sup> Die massnahmeindizierte Zwangsmedikation ist nur zulässig, wenn sie durch einen forensisch-psychiatrischen Arzt oder eine forensisch-psychiatrische Ärztin empfohlen wird.
 
-…
+###### Art. 21 Vollzugsort bei Freiheitsstrafen
 
-Art. 16 *
+<sup>1</sup> Die Dienststelle Straf- und Massnahmenvollzug bestimmt die Vollzugsinstitution für den Vollzug von Freiheitsstrafen und freiheitsentziehenden Massnahmen. \*
 
-Disziplinarrecht *
+<sup>2</sup> Kurze Freiheitsstrafen und Halbgefangenschaften werden in der Regel im Gefängnis in Sarnen vollzogen. \*
 
-1
+<sup>3</sup> Längere Freiheitsstrafen sind in einer Konkordatsanstalt oder in einer anderen Anstalt zu vollziehen. \*
 
-Jugendliche, die nach dem Jugendstrafrecht in Vollzugseinrichtungen
-oder in öffentliche oder private Jugendheime eingewiesen sind, werden
-von der Jugendanwaltschaft oder der Leitung der Vollzugseinrichtung mit
-Disziplinarmassnahmen belegt, wenn sie: *
-a. * gegen Hausordnungen, Reglemente oder andere Vollzugsvorschriften verstossen;
-b. * im Rahmen der Vollzugsplanung auferlegte Verpflichtungen oder Anordnungen der Jugendanwaltschaft, der Institutionsleitung, der Gefängnisverwaltung oder des Betreuungs- und Aufsichtspersonals
-missachten.
-2
+###### Art. 22 \* Besondere Vollzugsformen a. Allgemeines
 
-Jugendliche, die wiederholt erheblich und schuldhaft gegen die in Absatz
-1 dieses Artikels genannten Vorschriften oder Verpflichtungen verstossen,
-können von der Jugendanwaltschaft mit Arrest bis zu 14 Tagen sanktioniert werden. Die Ausführungsbestimmungen über das Disziplinarrecht im
-Freiheitsentzug10) gelten sinngemäss. *
-Art. 17 *
+<sup>1</sup> Freiheitsstrafen können in Form des tageweisen Vollzugs, der Halbgefangenschaft und der gemeinnützigen Arbeit erstanden werden. Die Dienststelle Straf- und Massnahmenvollzug prüft, ob die Voraussetzungen für den tageweisen Vollzug oder die Halbgefangenschaft gegeben sind. \*
 
-Kosten
+<sup>2</sup> Vorbehältlich der nachfolgenden Bestimmungen erfolgt die Durchführung des tageweisen Vollzugs, der Halbgefangenschaft und der gemeinnützigen Arbeit nach den Konkordatsrichtlinien[^17].
 
-1
+<sup>3</sup> Bei Missbrauch der besonderen Vollzugsformen (mit Ausnahme der gemeinnützigen Arbeit) oder bei Wegfall der Voraussetzungen werden die Vergünstigungen der Halbgefangenschaft oder des tageweisen Vollzugs von der Dienststelle Straf- und Massnahmenvollzug widerrufen. \*
 
-Die Kosten der Schutzmassnahmen und der Beobachtung sind nach zivilrechtlichen Grundsätzen zu tragen. Sind sie nicht oder nur teilweise erhältlich, werden sie von den nach kantonalem oder Konkordatsrecht unterstützungspflichtigen Gemeinwesen getragen. *
-8)
-9)
-10)
+###### Art. 22a \* b. tageweiser Vollzug
 
-6
+<sup>1</sup> Der tageweise Vollzug ist auf Gesuch hin nur für Strafen von nicht mehr als vier Wochen zulässig. Die Freiheitsstrafe wird in mehrere Vollzugsabschnitte aufgeteilt, die auf Ruhe- oder Ferientage der verurteilten Person fallen.
 
-SR 312.1
-SR 312.0
-GDB 330.212
+###### Art. 22b \* c. Halbgefangenschaft
 
-330.11
-2
+<sup>1</sup> Eine Freiheitsstrafe von sechs Monaten bis zu einem Jahr wird in der Form der Halbgefangenschaft vollzogen, wenn nicht zu erwarten ist, dass die verurteilte Person flieht oder weitere Straftaten begeht. Dabei setzt die verurteilte Person ihre Arbeit oder Ausbildung ausserhalb der Vollzugseinrichtung fort und verbringt ihre Ruhe- und Freizeit in der Vollzugseinrichtung.
 
-Für die stationären Massnahmen der Unterbringung und der Beobachtung ist sinngemäss die Verordnung über Leistungsangebote in den Bereichen Sozialpädagogik, Sonderschulung und Förderung von Menschen
-mit einer Behinderung vom 28. Oktober 2010 11) anwendbar. Zu den
-Kosten der Unterbringung zählen insbesondere das Kostgeld, das Schulgeld und der Anteil am Betriebsdefizit oder die Tagespauschale sowie die
-Nebenauslagen (z.B. Arztkosten). *
-3
+<sup>2</sup> Freiheitsstrafen von weniger als sechs Monaten und nach Anrechnung der Untersuchungshaft verbleibende Reststrafen von weniger als sechs Monaten werden in der Regel in der Form der Halbgefangenschaft vollzogen.
 
-Die Kostenbeteiligung an ambulanten Schutzmassnahmen kann der Regierungsrat in Ausführungsbestimmungen regeln. *
-2.3. Ergänzende Bestimmungen *
-Art. 17a *
+###### Art. 22c \* d. Gemeinnützige Arbeit 1. Allgemeines
 
-Verweis
+<sup>1</sup> Die Dienststelle Straf- und Massnahmenvollzug ist für die Durchführung der gemeinnützigen Arbeit zuständig und regelt die Art und Form der vom Gericht angeordneten gemeinnützigen Arbeit.
 
-1
+###### Art. 22d \* …
 
-Soweit das übergeordnete Recht oder die vorstehenden Bestimmungen
-keine abweichende Regelung enthalten, gelten die Art. 2a, 18 - 26 dieses
-Gesetzes betreffend den Straf- und Massnahmenvollzug bei jungen Erwachsenen und Erwachsenen sinngemäss auch im Straf- und Massnahmenvollzug bei Jugendlichen.
-3. Straf- und Massnahmenvollzug bei jungen Erwachsenen und
-Erwachsenen
-Art. 18 *
+###### Art. 22e \* 3. Frist, Umwandlung
 
-Verfahren
-a. Allgemeines *
+<sup>1</sup> Die Dienststelle Straf- und Massnahmenvollzug bestimmt die Frist, innert welcher die gemeinnützige Arbeit zu leisten ist. Diese Frist dauert höchstens zwei Jahre.
 
-1
+<sup>2</sup> Leistet die verurteilte Person die gemeinnützige Arbeit trotz Mahnung nicht entsprechend dem Urteil oder den von der zuständigen Behörde festgelegten Bedingungen und Auflagen, so beantragt die Dienststelle Straf- und Massnahmenvollzug dem zuständigen Gericht die Umwandlung der gemeinnützigen Arbeit in eine Geld- oder Freiheitsstrafe.
 
-Nach Eingang des Urteils trifft die Abteilung Straf- und Massnahmenvollzug die für die Durchführung des Vollzugs erforderlichen Abklärungen.
-2
+###### Art. 22f \* 4. Durchführung des Vollzugs
 
-Sie erlässt die für den Vollzug notwendigen Verfügungen und kann nötigenfalls die Hilfe der Kantonspolizei beanspruchen. *
-3
+<sup>1</sup> Die Dienststelle Straf- und Massnahmenvollzug regelt die Einzelheiten mit dem Einsatzbetrieb in einem Vertrag.
 
-Sie führt über die einzelnen Fälle ein Register.
+<sup>2</sup> Der Einsatzbetrieb überwacht und kontrolliert die Ausführung der gemeinnützigen Arbeit und erstattet nach Beendigung der gemeinnützigen Arbeit der Dienststelle Straf- und Massnahmenvollzug Bericht. Unregelmässigkeiten sind unverzüglich der Dienststelle Straf- und Massnahmenvollzug zu melden.
 
-Art. 19
+<sup>3</sup> Die Dienststelle Straf- und Massnahmenvollzug kann der betroffenen Person Weisungen erteilen. Sie kann am Arbeitsplatz Kontrollen durchführen.
 
-b. Zeit
+<sup>4</sup> Die betroffene Person leistet die Arbeit unentgeltlich. Sie trägt allfällige Kosten für Arbeitsweg oder Mahlzeiten selbst.
 
-1
+###### Art. 22g \* 5. Haftpflicht, Unfallversicherung
 
-Freiheitsstrafen und freiheitsentziehende Massnahmen sollen innert angemessener Frist nach Eintritt der Vollstreckbarkeit angetreten werden.
-2
+<sup>1</sup> Der Kanton haftet für Schäden, die eine Person während der Dauer der gemeinnützigen Arbeitsleistung verursacht im Rahmen des Haftungsgesetzes[^18], soweit keine anderweitige Versicherungsdeckung besteht. Bei vorsätzlich oder grobfahrlässig verschuldetem Schaden kann der Kanton auf die betroffene Person Rückgriff nehmen.
 
-Auf begründetes Gesuch hin kann der Antritt aufgeschoben oder der
-Vollzug unterbrochen werden.
-11)
+<sup>2</sup> Die verurteilte Person ist während der Verrichtung der gemeinnützigen Arbeit einschliesslich des Arbeitsweges durch die Vollzugsbehörde gegen Unfall versichert, soweit keine anderweitige Versicherungsdeckung besteht.
 
-GDB 410.13
-7
+###### Art. 22h \* Halbfreiheit
 
-330.11
-Art. 20
+<sup>1</sup> Die Gewährung und Durchführung der Halbfreiheit richtet sich nach den bundesrechtlichen Vorschriften, nach den Konkordatsrichtlinien sowie allfälligen Weisungen des Sicherheits- und Sozialdepartements.
 
-c. Zwangsmassnahmen
+<sup>2</sup> Über die Gewährung der Halbfreiheit entscheidet die Abteilung Straf- und Massnahmenvollzug auf Antrag der Anstaltsleitung.
 
-1
+###### Art. 23 Vollzug von Massnahmen
 
-Die Abteilung Straf- und Massnahmenvollzug trifft die nötigen Massnahmen zur Sicherstellung des Vollzugs. *
-2
+<sup>1</sup> Ist eine freiheitsentziehende Massnahme zu vollziehen, so ist der Verurteilte in eine Konkordatsanstalt oder in eine andere geeignete Anstalt einzuweisen.
 
-Sofern es die öffentliche Sicherheit erfordert, kann ein Verurteilter bis
-zum Eintritt der Rechtskraft des Strafurteils auf Beschluss des Gerichtes
-in Gewahrsam behalten werden.
-3
+<sup>2</sup> Bei nicht freiheitsentziehenden Massnahmen überwacht die Dienststelle Straf- und Massnahmenvollzug den Vollzug.
 
-Nach Eintritt der Rechtskraft des Strafurteils entscheiden die Strafvollzugsbehörden über die Aufrechterhaltung des Gewahrsams.
-Art. 20a *
+<sup>3</sup> Die Dienststelle Straf- und Massnahmenvollzug beantragt dem jeweils zuständigen Gericht gemäss Art. 59 Abs. 4, Art. 60 Abs. 4, Art. 62 Abs. 4, Art. 62a Abs. 3, Art. 62c Abs. 4, Art. 63 Abs. 4, Art. 64a Abs. 2 und 3 sowie Art. 87 Abs. 3 des Schweizerischen Strafgesetzbuchs[^19] die zu treffenden Anordnungen. \*
 
-d. Vollzugsrechtliche Sicherheitshaft
+###### Art. 24 Kosten des Strafvollzugs
 
-1
+<sup>1</sup> Die Kosten des Vollzugs einer von Obwaldner Gerichten ausgesprochenen Freiheitsstrafe trägt der Staat, sofern die Einkommens- und Vermögensverhältnisse eine Überbindung auf den Verurteilten nicht rechtfertigen.
 
-Die Abteilung Straf- und Massnahmenvollzug kann eine Person vor oder
-gleichzeitig mit der Einleitung eines Verfahrens auf Erlass eines nachträglichen richterlichen Entscheides gemäss Art. 363 ff. StPO 12) in Sicherheitshaft setzen, wenn eine hinreichende Wahrscheinlichkeit besteht, dass es
-zur Rückversetzung in den Straf- und Massnahmenvollzug oder zur Anordnung einer Freiheitsstrafe oder einer freiheitsentziehenden Massnahme kommt und zudem mindestens eine der folgenden Voraussetzungen
-erfüllt ist:
-a.
-die Öffentlichkeit ist erheblich gefährdet;
-b.
-die Erfüllung des Massnahmenzweckes kann nicht anders gewährleistet werden;
-c.
-Fluchtgefahr.
-2
+<sup>2</sup> Der Regierungsrat regelt in Ausführungsbestimmungen die Kostenbeteiligung der verurteilten Person im Sinne von Art. 380 des Schweizerischen Strafgesetzbuchs. \*
 
-Sie beantragt innert 48 Stunden nach der Festnahme beim Zwangsmassnahmengericht die Verlängerung der Sicherheitshaft. Für das Verfahren sind Art. 222 und 229 ff. StPO sinngemäss anwendbar.
-3
+###### Art. 25 Kosten des Massnahmenvollzugs
 
-Erfährt sie nach der Einleitung eines Verfahrens auf Erlass eines nachträglichen richterlichen Entscheides die Haftgründe nach Absatz 1 dieses
-Artikels, beantragt sie bei der Verfahrensleitung die Anordnung von Sicherheitshaft.
-4
+<sup>1</sup> Die Kosten des Vollzugs einer von Obwaldner Gerichten ausgesprochenen strafrechtlichen Massnahme trägt der Staat, sofern die Einkommens- und Vermögensverhältnisse eine Überbindung auf den Verurteilten nicht rechtfertigen. \*
 
-Die Sicherheitshaft wird nach den Regeln des Vollzugs von Freiheitsstrafen durchgeführt.
+<sup>2</sup> … \*
 
-12)
+<sup>3</sup> Der Regierungsrat regelt in Ausführungsbestimmungen die Kostenbeteiligung der verurteilten Person im Sinne von Art. 380 des Schweizerischen Strafgesetzbuchs. \*
 
-8
+###### Art. 26 Ausserordentliche Vollzugskosten im Straf- und Massnahmenvollzug
 
-SR 312.0
+<sup>1</sup> Die ausserordentlichen Vollzugskosten gehen zu Lasten der unterstützungspflichtigen Gemeinde, soweit sie nicht in angemessener Weise aus persönlichen Mitteln des Eingewiesenen gedeckt werden können.
 
-330.11
-Art. 20b *
+<sup>2</sup> Unter die ausserordentlichen Vollzugskosten fallen namentlich die Auslagen für:
 
-e. Vorübergehende Versetzung
+- a. die ärztliche Behandlung ausserhalb der Vollzugsanstalt;
+- b. die Behandlung durch aussenstehende Spezialisten;
+- c. die zahnärztliche Behandlung;
+- d. die Anfertigung und der Unterhalt von Prothesen;
+- e. die Anschaffung von medizinischen Hilfsmitteln (Brillen, Hörgeräte);
+- f. die Anschaffung von persönlichen Effekten;
+- g. die damit zusammenhängenden Transporte.
 
-1
+<sup>3</sup> Die unterstützungspflichtige Gemeinde trägt die Kosten des Aufenthaltes und der ärztlichen Betreuung in einem Spital, soweit nicht die Kranken- oder Unfallversicherung dafür aufkommt.
 
-Die Abteilung Straf- und Massnahmenvollzug kann eine Person in eine
-Anstalt des Strafvollzugs versetzen, wenn die freiheitsentziehende Massnahme vorübergehend undurchführbar ist und eine sofortige Freilassungzu einer erheblichen Gefährdung der Öffentlichkeit oder des Massnahmenzweckes führen würde.
-Art. 21
+# 4. Bewährungshilfe \*
 
-Vollzugsort bei Freiheitsstrafen
+###### Art. 27 \* Bewährungshilfe
 
-1
+<sup>1</sup> Die Bewährungshilfe:
 
-Die Abteilung Straf- und Massnahmenvollzug bestimmt die Vollzugsinstitution für den Vollzug von Freiheitsstrafen und freiheitsentziehenden
-Massnahmen. *
-2
+- a. gemäss den Bestimmungen des Schweizerischen Strafgesetzbuchs,
+- b. auf Anordnung der Begnadigungsinstanz im Falle bedingter Begnadigung,
 
-Kurze Freiheitsstrafen und Halbgefangenschaften werden in der Regel
-im Gefängnis in Sarnen vollzogen. *
-3
+wird durch die Dienststelle Straf- und Massnahmenvollzug ausgeübt.
 
-Längere Freiheitsstrafen sind in einer Konkordatsanstalt oder in einer
-anderen Anstalt zu vollziehen. *
-Art. 22 *
+<sup>2</sup> Der Regierungsrat kann durch Vereinbarung die Aufgaben dem Bewährungsdienst eines anderen Kantons übertragen.
 
-Besondere Vollzugsformen
-a. Allgemeines
+<sup>3</sup> Die Bewährungshilfe kann von der Dienststelle Straf- und Massnahmenvollzug geeigneten Personen übertragen werden. Von diesen können Berichte einverlangt werden.
 
-1
+<sup>4</sup> Der Regierungsrat regelt in Ausführungsbestimmungen die Organisation und die Ausübung der Bewährungshilfe.
 
-Freiheitsstrafen können in Form des tageweisen Vollzugs, der Halbgefangenschaft und der gemeinnützigen Arbeit erstanden werden. Die Abteilung Straf- und Massnahmenvollzug prüft, ob die Voraussetzungen für
-den tageweisen Vollzug oder die Halbgefangenschaft gegeben sind. *
-2
+# 5. Soziale Betreuung \*
 
-Vorbehältlich der nachfolgenden Bestimmungen erfolgt die Durchführung des tageweisen Vollzugs, der Halbgefangenschaft und der gemeinnützigen Arbeit nach den Konkordatsrichtlinien13).
-3
+###### Art. 27a \* Freiwillige soziale Betreuung
 
-Bei Missbrauch der besonderen Vollzugsformen (mit Ausnahme der
-gemeinnützigen Arbeit) oder bei Wegfall der Voraussetzungen werden die
-Vergünstigungen der Halbgefangenschaft oder des tageweisen Vollzugs
-von der Abteilung Straf- und Massnahmenvollzug widerrufen. *
-Art. 22a *
+<sup>1</sup> Der Regierungsrat regelt in Ausführungsbestimmungen die Organisation und Ausübung der sozialen Betreuung im Sinne von Art. 96 des Schweizerischen Strafgesetzbuchs.
 
-b. tageweiser Vollzug
+# 6. Schlussbestimmungen \*
 
-1
+###### Art. 28 Aufhebung bisherigen Rechts
 
-Der tageweise Vollzug ist auf Gesuch hin nur für Strafen von nicht mehr
-als vier Wochen zulässig. Die Freiheitsstrafe wird in mehrere Vollzugsabschnitte aufgeteilt, die auf Ruhe- oder Ferientage der verurteilten Person
-fallen.
-13)
+<sup>1</sup> ...[^20]
 
-GDB 330.3
-9
+###### Art. 29 Änderung bisherigen Rechts
 
-330.11
-Art. 22b *
+<sup>1</sup> ...[^21]
 
-c. Halbgefangenschaft
+###### Art. 29a \* Übergangsrecht
 
-1
+<sup>1</sup> Die Bestimmungen über die gemeinnützige Arbeit finden auch Anwendung auf Strafen, die vor ihrem Inkrafttreten ausgesprochen, aber noch nicht vollzogen worden sind.
 
-Eine Freiheitsstrafe von sechs Monaten bis zu einem Jahr wird in der
-Form der Halbgefangenschaft vollzogen, wenn nicht zu erwarten ist, dass
-die verurteilte Person flieht oder weitere Straftaten begeht. Dabei setzt die
-verurteilte Person ihre Arbeit oder Ausbildung ausserhalb der Vollzugseinrichtung fort und verbringt ihre Ruhe- und Freizeit in der Vollzugseinrichtung.
-2
+###### Art. 30 Genehmigungsvorbehalt
 
-Freiheitsstrafen von weniger als sechs Monaten und nach Anrechnung
-der Untersuchungshaft verbleibende Reststrafen von weniger als sechs
-Monaten werden in der Regel in der Form der Halbgefangenschaft vollzo gen.
-Art. 22c *
+<sup>1</sup> Diese Verordnung bedarf der Genehmigung durch das Eidgenössische Justiz- und Polizeidepartement.[^22]
 
-d. Gemeinnützige Arbeit
-1. Allgemeines
+###### Art. 31 Inkrafttreten
 
-1
+<sup>1</sup> Der Regierungsrat bestimmt, wann diese Verordnung in Kraft tritt.[^23]
 
-Die Abteilung Straf- und Massnahmenvollzug ist für die Durchführung
-der gemeinnützigen Arbeit zuständig und regelt die Art und Form der vom
-Gericht angeordneten gemeinnützigen Arbeit.
-Art. 22d *
+**Informationen zum Erlass**
 
-…
-
-Art. 22e *
-
-3. Frist, Umwandlung
-
-1
-
-Die Abteilung Straf- und Massnahmenvollzug bestimmt die Frist, innert
-welcher die gemeinnützige Arbeit zu leisten ist. Diese Frist dauert höchstens zwei Jahre.
-2
-
-Leistet die verurteilte Person die gemeinnützige Arbeit trotz Mahnung
-nicht entsprechend dem Urteil oder den von der zuständigen Behörde
-festgelegten Bedingungen und Auflagen, so beantragt die Abteilung Strafund Massnahmenvollzug dem zuständigen Gericht die Umwandlung der
-gemeinnützigen Arbeit in eine Geld- oder Freiheitsstrafe.
-Art. 22f *
-1
-
-4. Durchführung des Vollzugs
-
-Die Abteilung Straf- und Massnahmenvollzug regelt die Einzelheiten mit
-dem Einsatzbetrieb in einem Vertrag.
-
-10
-
-330.11
-2
-
-Der Einsatzbetrieb überwacht und kontrolliert die Ausführung der
-gemeinnützigen Arbeit und erstattet nach Beendigung der gemeinnützigen Arbeit der Abteilung Straf- und Massnahmenvollzug Bericht. Unregelmässigkeiten sind unverzüglich der Abteilung Straf- und Massnahmenvollzug zu melden.
-3
-
-Die Abteilung Straf- und Massnahmenvollzug kann der betroffenen Person Weisungen erteilen. Sie kann am Arbeitsplatz Kontrollen durchführen.
-4
-
-Die betroffene Person leistet die Arbeit unentgeltlich. Sie trägt allfällige
-Kosten für Arbeitsweg oder Mahlzeiten selbst.
-Art. 22g *
-
-5. Haftpflicht, Unfallversicherung
-
-1
-
-Der Kanton haftet für Schäden, die eine Person während der Dauer der
-gemeinnützigen Arbeitsleistung verursacht im Rahmen des Haftungsgesetzes14), soweit keine anderweitige Versicherungsdeckung besteht. Bei
-vorsätzlich oder grobfahrlässig verschuldetem Schaden kann der Kanton
-auf die betroffene Person Rückgriff nehmen.
-2
-
-Die verurteilte Person ist während der Verrichtung der gemeinnützigen
-Arbeit einschliesslich des Arbeitsweges durch die Vollzugsbehörde gegen
-Unfall versichert, soweit keine anderweitige Versicherungsdeckung besteht.
-Art. 22h *
-
-Halbfreiheit
-
-1
-
-Die Gewährung und Durchführung der Halbfreiheit richtet sich nach den
-bundesrechtlichen Vorschriften, nach den Konkordatsrichtlinien sowie allfälligen Weisungen des Sicherheits- und Justizdepartements.
-2
-
-Über die Gewährung der Halbfreiheit entscheidet die Abteilung Strafund Massnahmenvollzug auf Antrag der Anstaltsleitung.
-Art. 23
-
-Vollzug von Massnahmen
-
-1
-
-Ist eine freiheitsentziehende Massnahme zu vollziehen, so ist der Verurteilte in eine Konkordatsanstalt oder in eine andere geeignete Anstalt einzuweisen.
-2
-
-Bei nicht freiheitsentziehenden Massnahmen überwacht das Strafvollzugsamt den Vollzug.
-
-14)
-
-GDB 130.3
-11
-
-330.11
-3
-
-Die Abteilung Straf- und Massnahmenvollzug beantragt dem jeweils zuständigen Gericht gemäss Art. 59 Abs. 4, Art. 60 Abs. 4, Art. 62 Abs. 4,
-Art. 62a Abs. 3, Art. 62c Abs. 4, Art. 63 Abs. 4, Art. 64a Abs. 2 und 3 sowie
-Art. 87 Abs. 3 des Schweizerischen Strafgesetzbuchs 15) die zu treffenden
-Anordnungen. *
-Art. 24
-
-Kosten des Strafvollzugs
-
-1
-
-Die Kosten des Vollzugs einer von Obwaldner Gerichten ausgesprochenen Freiheitsstrafe trägt der Staat, sofern die Einkommens- und Vermögensverhältnisse eine Überbindung auf den Verurteilten nicht rechtfertigen.
-2
-
-Der Regierungsrat regelt in Ausführungsbestimmungen die Kostenbeteiligung der verurteilten Person im Sinne von Art. 380 des Schweizerischen
-Strafgesetzbuchs. *
-Art. 25
-
-Kosten des Massnahmenvollzugs
-
-1
-
-Die Kosten des Vollzugs einer von Obwaldner Gerichten ausgesprochenen strafrechtlichen Massnahme trägt der Staat, sofern die Einkommensund Vermögensverhältnisse eine Überbindung auf den Verurteilten nicht
-rechtfertigen. *
-2
-
-…*
-
-3
-
-Der Regierungsrat regelt in Ausführungsbestimmungen die Kostenbeteiligung der verurteilten Person im Sinne von Art. 380 des Schweizerischen
-Strafgesetzbuchs. *
-Art. 26
-
-Ausserordentliche Vollzugskosten im Straf- und Massnahmenvollzug
-
-1
-
-Die ausserordentlichen Vollzugskosten gehen zu Lasten der unterstützungspflichtigen Gemeinde, soweit sie nicht in angemessener Weise aus
-persönlichen Mitteln des Eingewiesenen gedeckt werden können.
-2
-
-Unter die ausserordentlichen Vollzugskosten fallen namentlich die Auslagen für:
-a.
-die ärztliche Behandlung ausserhalb der Vollzugsanstalt;
-b.
-die Behandlung durch aussenstehende Spezialisten;
-c.
-die zahnärztliche Behandlung;
-d.
-die Anfertigung und der Unterhalt von Prothesen;
-15)
-
-12
-
-SR 311.0
-
-330.11
-e.
-f.
-g.
-
-die Anschaffung von medizinischen Hilfsmitteln (Brillen, Hörgeräte);
-die Anschaffung von persönlichen Effekten;
-die damit zusammenhängenden Transporte.
-
-3
-
-Die unterstützungspflichtige Gemeinde trägt die Kosten des Aufenthaltes
-und der ärztlichen Betreuung in einem Spital, soweit nicht die Krankenoder Unfallversicherung dafür aufkommt.
-4. Bewährungshilfe *
-Art. 27 *
-
-Bewährungshilfe
-
-1
-
-Die Bewährungshilfe:
-a.
-gemäss den Bestimmungen des Schweizerischen Strafgesetzbuchs,
-b.
-auf Anordnung der Begnadigungsinstanz im Falle bedingter Begnadigung,
-wird durch die Abteilung Straf- und Massnahmenvollzug ausgeübt.
-2
-
-Der Regierungsrat kann durch Vereinbarung die Aufgaben dem Bewährungsdienst eines anderen Kantons übertragen.
-3
-
-Die Bewährungshilfe kann von der Abteilung Straf- und Massnahmenvollzug geeigneten Personen übertragen werden. Von diesen können Berichte einverlangt werden.
-4
-
-Der Regierungsrat regelt in Ausführungsbestimmungen die Organisation
-und die Ausübung der Bewährungshilfe.
-5. Soziale Betreuung *
-Art. 27a *
-
-Freiwillige soziale Betreuung
-
-1
-
-Der Regierungsrat regelt in Ausführungsbestimmungen die Organisation
-und Ausübung der sozialen Betreuung im Sinne von Art. 96 des Schweizerischen Strafgesetzbuchs.
-6. Schlussbestimmungen *
-Art. 28
-1
-
-Aufhebung bisherigen Rechts
-
-...16)
-
-16)
-
-Die Änderung bisherigen Rechts ist im entsprechenden Erlass nachgeführt und
-13
-
-330.11
-Art. 29
-1
-
-Änderung bisherigen Rechts
-
-...17)
-
-Art. 29a *
-
-Übergangsrecht
-
-1
-
-Die Bestimmungen über die gemeinnützige Arbeit finden auch Anwendung auf Strafen, die vor ihrem Inkrafttreten ausgesprochen, aber noch
-nicht vollzogen worden sind.
-Art. 30
-
-Genehmigungsvorbehalt
-
-1
-
-Diese Verordnung bedarf der Genehmigung durch das Eidgenössische
-Justiz- und Polizeidepartement.18)
-Art. 31
-1
-
-Inkrafttreten
-
-Der Regierungsrat bestimmt, wann diese Verordnung in Kraft tritt. 19)
-
-17)
-
-18)
-
-19)
-
-14
-
-kann unter OGS 1991, 34 konsultiert werden
-Die Änderungen bisherigen Rechts sind in den entsprechenden Erlassen nachgeführt und können unter OGS 1991, 34 und OGS 2000, 33 konsultiert werden
-Gemäss der am 1. Mai 1990 in Kraft getretenen Änderung von Art. 6 der VStGB 3
-(SR 311.03) ist eine Genehmigung nicht mehr erforderlich
-Vom Regierungsrat auf 1. Mai 1991 in Kraft gesetzt
-
-330.11
-Informationen zum Erlass
 Ursprüngliche Fundstelle: OGS 1991, 34
+
 geändert durch
-- Nachtrag vom 19. Oktober 1990, in Kraft seit 1. Mai 1991 (ABl 1990,
-1112),
-- Nachtrag zur Verordnung über die Strafrechtspflege (Strafprozessordnung) vom 19. Dezember 1996, in Kraft seit 15. Februar 1997 (OGS
-1997, 49),
-- Nachtrag vom 26. Mai 2000, in Kraft seit 1. September 2000 (OGS
-2000, 33),
-- das Einführungsgesetz zur Änderung des Strafgesetzbuches und des
-Jugendstrafrechts (Einführungsgesetz zum AT StGB) vom 14. Oktober
-2005, in Kraft seit 1. Januar 2007 (OGS 2005, 61),
-- das Gesetz über die Bereinigung der amtlichen Gesetzessammlung
-(Bereinigungsgesetz II) vom 15. März 2007, in Kraft seit 1. August 2007
-(OGS 2007, 13),
-- das Polizeigesetz vom 11. März 2010, in Kraft seit 1. Januar 2011 (OGS
-2010, 14 und 53),
+
+- Nachtrag vom 19. Oktober 1990, in Kraft seit 1. Mai 1991 (ABl 1990, 1112),
+- Nachtrag zur Verordnung über die Strafrechtspflege (Strafprozessordnung) vom 19. Dezember 1996, in Kraft seit 15. Februar 1997 (OGS 1997, 49),
+- Nachtrag vom 26. Mai 2000, in Kraft seit 1. September 2000 (OGS 2000, 33),
+- das Einführungsgesetz zur Änderung des Strafgesetzbuches und des Jugendstrafrechts (Einführungsgesetz zum AT StGB) vom 14. Oktober 2005, in Kraft seit 1. Januar 2007 (OGS 2005, 61),
+- das Gesetz über die Bereinigung der amtlichen Gesetzessammlung (Bereinigungsgesetz II) vom 15. März 2007, in Kraft seit 1. August 2007 (OGS 2007, 13),
+- das Polizeigesetz vom 11. März 2010, in Kraft seit 1. Januar 2011 (OGS 2010, 14 und 53),
 - das Gesetz über die Justizreform vom 21. Mai 2010, in Kraft seit 1. Januar 2011 (OGS 2010, 33 Ziff. III. 13., OGS 2010, 41),
-- den Anhang zum Nachtrag zum Gesetz betreffend die Einführung des
-Schweizerischen Zivilgesetzbuches vom 3. Mai 2012, in Kraft seit 1. Januar 2013 (OGS 2012, 29 und 43),
-- das Gesetz über die Anpassungen aufgrund der Evaluation der Justizreform vom 4. Dezember 2014, Botschaft und Vorlage des Regierungsrats
-und des Obergerichts vom 17. Juni 2014, Kantonsratssitzungen vom 23.
-Oktober und 4. Dezember 2014 (22.14.03), in Kraft seit 1. März 2015
-(OGS 2014, 52 und 2015, 3),
-- das Gesetz über die Anpassungen im Anschluss an die Evaluation der
-Justizreform (Bereinigungen), Botschaft und Vorlage des Regierungsrats
-und des Obergerichts vom 17. Juni 2014, Kantonsratssitzungen vom 23.
-Oktober und 4. Dezember 2014 (22.14.03), in Kraft seit 1. März 2015
-(OGS 2014, 55 und 2015, 5)
-
-15
-
-330.11
-
-Änderungstabelle - Nach Beschluss
-Beschluss
-
-Inkrafttreten
-
-Element
-
-Änderung
-
-Fundstelle
-
-19.10.1989
-19.10.1990
-19.10.1990
-19.10.1990
-19.10.1990
-19.10.1990
-19.12.1996
-26.05.2000
-26.05.2000
-26.05.2000
-26.05.2000
-26.05.2000
-26.05.2000
-26.05.2000
-26.05.2000
-26.05.2000
-26.05.2000
-26.05.2000
-26.05.2000
-26.05.2000
-26.05.2000
-14.10.2005
-14.10.2005
-14.10.2005
-14.10.2005
-14.10.2005
-14.10.2005
-14.10.2005
-14.10.2005
-14.10.2005
-14.10.2005
-14.10.2005
-14.10.2005
-14.10.2005
-14.10.2005
-14.10.2005
-14.10.2005
-14.10.2005
-
-01.05.1991
-01.05.1991
-01.05.1991
-01.05.1991
-01.05.1991
-01.05.1991
-15.02.1997
-01.09.2000
-01.09.2000
-01.09.2000
-01.09.2000
-01.09.2000
-01.09.2000
-01.09.2000
-01.09.2000
-01.09.2000
-01.09.2000
-01.09.2000
-01.09.2000
-01.09.2000
-01.09.2000
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-
-Erlass
-Art. 22
-Art. 22a
-Art. 22b
-Art. 22c
-Art. 22d
-Art. 4a
-Ingress
-Art. 4a
-Art. 14
-Art. 15
-Art. 16
-Art. 18
-Art. 22
-Art. 22d
-Art. 22e
-Art. 22f
-Art. 22g
-Art. 22h
-Art. 29a
-Art. 22c
-Titel 0
-Ingress
-Art. 1
-Art. 2
-Art. 4
-Art. 5 Abs. 1
-Art. 6
-Art. 9 Abs. 1
-Art. 9 Abs. 2
-Titel 2.
-Art. 10
-Art. 11 Abs. 3
-Art. 12
-Art. 13
-Art. 14 Abs. 3
-Art. 16 Abs. 1
-Art. 17
-
-Erstfassung
-totalrevidiert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-aufgehoben
-totalrevidiert
-aufgehoben
-totalrevidiert
-Titel geändert
-totalrevidiert
-totalrevidiert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-totalrevidiert
-geändert
-geändert
-totalrevidiert
-totalrevidiert
-aufgehoben
-geändert
-totalrevidiert
-geändert
-geändert
-geändert
-aufgehoben
-eingefügt
-totalrevidiert
-totalrevidiert
-geändert
-geändert
-totalrevidiert
+- den Anhang zum Nachtrag zum Gesetz betreffend die Einführung des Schweizerischen Zivilgesetzbuches vom 3. Mai 2012, in Kraft seit 1. Januar 2013 (OGS 2012, 29 und 43),
+- das Gesetz über die Anpassungen aufgrund der Evaluation der Justizreform vom 4. Dezember 2014, Botschaft und Vorlage des Regierungsrats und des Obergerichts vom 17. Juni 2014, Kantonsratssitzungen vom 23. Oktober und 4. Dezember 2014 (22.14.03), in Kraft seit 1. März 2015 (OGS 2014, 52 und 2015, 3),
+- das Gesetz über die Anpassungen im Anschluss an die Evaluation der Justizreform (Bereinigungen), Botschaft und Vorlage des Regierungsrats und des Obergerichts vom 17. Juni 2014, Kantonsratssitzungen vom 23. Oktober und 4. Dezember 2014 (22.14.03), in Kraft seit 1. März 2015 (OGS 2014, 55 und 2015, 5),
+- Gesundheitsgesetz vom 3. Dezember 2015 (OGS 2015, 64), in Kraft seit 1. Februar 2016 (OGS 2016, 1); Botschaft und Antrag des Regierungsrats vom 16. Juni 2015, Sitzungen des Kantonsrats vom 22. Oktober und 3. Dezember 2015 (22.15.03)
 
 OGS 1991, 34
-ABl 1990, 1112
-ABl 1990, 1112
-ABl 1990, 1112
-ABl 1990, 1112
-ABl 1990, 1112
-OGS 1997, 49
-OGS 2000, 33
-OGS 2000, 33
-OGS 2000, 33
-OGS 2000, 33
-OGS 2000, 33
-OGS 2000, 33
-OGS 2000, 33
-OGS 2000, 33
-OGS 2000, 33
-OGS 2000, 33
-OGS 2000, 33
-OGS 2000, 33
-OGS 2000, 33
-OGs 2000, 33
-OGS 2005, 61
-OGS 2005, 61
-OGS 2005, 61
-OGS 2005, 61
-OGS 2005, 61
-OGS 2005, 61
-OGS 2005, 61
-OGS 2005, 61
-OGS 2005, 61
-OGS 2005, 61
-OGS 2005, 61
-OGS 2005, 61
-OGS 2005, 61
-OGS 2005, 61
-OGS 2005, 61
-OGS 2005, 61
-OGS 2005, 61
 
-16
-
-330.11
-
-Beschluss
-
-Inkrafttreten
-
-Element
-
-Änderung
-
-Fundstelle
-
-14.10.2005
-14.10.2005
-14.10.2005
-14.10.2005
-14.10.2005
-14.10.2005
-14.10.2005
-14.10.2005
-14.10.2005
-14.10.2005
-14.10.2005
-14.10.2005
-14.10.2005
-14.10.2005
-14.10.2005
-14.10.2005
-14.10.2005
-14.10.2005
-14.10.2005
-14.10.2005
-14.10.2005
-15.03.2007
-15.03.2007
-11.03.2010
-21.05.2010
-21.05.2010
-21.05.2010
-21.05.2010
-21.05.2010
-21.05.2010
-21.05.2010
-21.05.2010
-21.05.2010
-21.05.2010
-21.05.2010
-21.05.2010
-03.05.2012
-03.05.2012
-04.12.2014
-04.12.2014
-04.12.2014
-
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.08.2007
-01.08.2007
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2013
-01.01.2013
-01.03.2015
-01.03.2015
-01.03.2015
-
-Art. 18
-Art. 20 Abs. 1
-Art. 22 Abs. 1
-Art. 22 Abs. 3
-Art. 22a
-Art. 22b
-Art. 22c
-Art. 22d
-Art. 22e
-Art. 22f
-Art. 22h
-Art. 23 Abs. 3
-Art. 24 Abs. 2
-Art. 25 Abs. 3
-Titel 4.
-Art. 27
-Titel 5.
-Art. 27a
-Titel 6.
-Art. 11 Abs. 2
-Art. 14 Abs. 1
-Art. 24 Abs. 2
-Art. 25 Abs. 3
-Art. 18 Abs. 2
-Art. 2 Abs. 2
-Art. 2 Abs. 3
-Art. 2 Abs. 4
-Art. 3
-Art. 3 Abs. 1
-Art. 11 Abs. 2
-Art. 12
-Art. 13
-Art. 14 Abs. 1
-Art. 14 Abs. 2
-Art. 25 Abs. 1
-Art. 25 Abs. 2
-Art. 16 Abs. 2
-Art. 27
-Art. 2 Abs. 3
-Art. 2a
-Art. 3a
-
-totalrevidiert
-geändert
-geändert
-geändert
-totalrevidiert
-totalrevidiert
-totalrevidiert
-aufgehoben
-totalrevidiert
-totalrevidiert
-totalrevidiert
-eingefügt
-geändert
-eingefügt
-geändert
-totalrevidiert
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-Titel geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-totalrevidiert
-geändert
-eingefügt
-eingefügt
-
-OGS 2005, 61
-OGS 2005, 61
-OGS 2005, 61
-OGS 2005, 61
-OGS 2005, 61
-OGS 2005, 61
-OGS 2005, 61
-OGS 2005, 61
-OGS 2005, 61
-OGS 2005, 61
-OGS 2005, 61
-OGS 2005, 61
-OGS 2005, 61
-OGS 2005, 61
-OGS 2005, 61
-OGS 2005, 61
-OGS 2005, 61
-OGS 2005, 61
-OGS 2005, 61
-OGs 2005, 61
-OGs 2005, 61
-OGS 2007, 13
-OGS 2007, 13
-OGS 2010, 14
-OGS 2010, 33
-OGS 2010, 33
-OGS 2010, 33
-OGS 2010, 33
-OGS 2010, 33
-OGS 2010, 33
-OGS 2010, 33
-OGS 2010, 33
-OGS 2010, 33
-OGS 2010, 33
-OGS 2010, 33
-OGS 2010, 33
-OGS 2012, 29
-OGS 2012, 29
-OGS 2014, 52
-OGS 2014, 52
-OGS 2014, 52
-17
-
-330.11
-
-Beschluss
-
-Inkrafttreten
-
-Element
-
-Änderung
-
-Fundstelle
-
-04.12.2014
-04.12.2014
-04.12.2014
-04.12.2014
-04.12.2014
-04.12.2014
-04.12.2014
-04.12.2014
-04.12.2014
-04.12.2014
-04.12.2014
-04.12.2014
-04.12.2014
-04.12.2014
-04.12.2014
-04.12.2014
-04.12.2014
-04.12.2014
-
-01.03.2015
-01.03.2015
-01.03.2015
-01.03.2015
-01.03.2015
-01.03.2015
-01.03.2015
-01.03.2015
-01.03.2015
-01.03.2015
-01.03.2015
-01.03.2015
-01.03.2015
-01.03.2015
-01.03.2015
-01.03.2015
-01.03.2015
-01.03.2015
-
-geändert
-geändert
-eingefügt
-Titel geändert
-geändert
-aufgehoben
-aufgehoben
-eingefügt
-eingefügt
-eingefügt
-geändert
-Titel geändert
-geändert
-aufgehoben
-aufgehoben
-Titel geändert
-geändert
-eingefügt
-
-OGS 2014, 52
-OGS 2014, 52
-OGS 2014, 52
-OGS 2014, 52
-OGS 2014, 52
-OGS 2014, 52
-OGS 2014, 52
-OGS 2014, 52
-OGS 2014, 52
-OGS 2014, 52
-OGS 2014, 52
-OGS 2014, 52
-OGS 2014, 52
-OGS 2014, 52
-OGS 2014, 52
-OGS 2014, 52
-OGS 2014, 52
-OGS 2014, 52
-
-04.12.2014
-
-01.03.2015
-
-eingefügt
-
-OGS 2014, 52
-
-04.12.2014
-04.12.2014
-04.12.2014
-04.12.2014
-04.12.2014
-04.12.2014
-04.12.2014
-04.12.2014
-
-01.03.2015
-01.03.2015
-01.03.2015
-01.03.2015
-01.03.2015
-01.03.2015
-01.03.2015
-01.03.2015
-
-Art. 5 Abs. 1
-Art. 5 Abs. 2
-Art. 10a
-Art. 11
-Art. 11 Abs. 1
-Art. 11 Abs. 2
-Art. 11 Abs. 3
-Art. 12a
-Titel 2.1a.
-Art. 13a
-Titel 2.2.
-Art. 14
-Art. 14 Abs. 1
-Art. 14 Abs. 2
-Art. 14 Abs. 3
-Art. 16
-Art. 16 Abs. 1
-Art. 16 Abs. 1,
-a.
-Art. 16 Abs. 1,
-b.
-Art. 16 Abs. 2
-Art. 17 Abs. 1
-Art. 17 Abs. 2
-Art. 17 Abs. 3
-Titel 2.3.
-Art. 17a
-Art. 20a
-Art. 9 Abs. 1
-
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-
-04.12.2014
-04.12.2014
-04.12.2014
-04.12.2014
-04.12.2014
-04.12.2014
-04.12.2014
-04.12.2014
-04.12.2014
-
-01.03.2015
-01.03.2015
-01.03.2015
-01.03.2015
-01.03.2015
-01.03.2015
-01.03.2015
-01.03.2015
-01.03.2015
-
-Art. 1a
-Art. 6
-Art. 9 Abs. 2
-Art. 9 Abs. 3
-Art. 9 Abs. 4
-Art. 20b
-Art. 21 Abs. 1
-Art. 21 Abs. 2
-Art. 21 Abs. 3
-
-eingefügt
-aufgehoben
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-eingefügt
-
-OGS 2014, 52
-OGS 2014, 52
-OGS 2014, 52
-OGS 2014, 52
-OGS 2014, 52
-OGS 2014, 52
-OGS 2014, 52
-OGS 2014, 52
-und 55
-OGS 2014, 55
-OGS 2014, 55
-OGS 2014, 55
-OGS 2014, 55
-OGS 2014, 55
-OGS 2014, 55
-OGS 2014, 55
-OGS 2014, 55
-OGS 2014, 55
-
-18
-
-330.11
-
-Änderungstabelle - Nach Artikel
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-Fundstelle
-
-Erlass
-Titel 0
-Ingress
-Ingress
-Art. 1
-Art. 1a
-Art. 2
-Art. 2 Abs. 2
-Art. 2 Abs. 3
-Art. 2 Abs. 3
-Art. 2 Abs. 4
-Art. 2a
-Art. 3
-Art. 3 Abs. 1
-Art. 3a
-Art. 4
-Art. 4a
-Art. 4a
-Art. 5 Abs. 1
-Art. 5 Abs. 1
-Art. 5 Abs. 2
-Art. 6
-Art. 6
-Art. 9 Abs. 1
-Art. 9 Abs. 1
-
-19.10.1989
-14.10.2005
-26.05.2000
-14.10.2005
-14.10.2005
-04.12.2014
-14.10.2005
-21.05.2010
-21.05.2010
-04.12.2014
-21.05.2010
-04.12.2014
-21.05.2010
-21.05.2010
-04.12.2014
-14.10.2005
-19.12.1996
-26.05.2000
-14.10.2005
-04.12.2014
-04.12.2014
-14.10.2005
-04.12.2014
-14.10.2005
-04.12.2014
-
-01.05.1991
-01.01.2007
-01.09.2000
-01.01.2007
-01.01.2007
-01.03.2015
-01.01.2007
-01.01.2011
-01.01.2011
-01.03.2015
-01.01.2011
-01.03.2015
-01.01.2011
-01.01.2011
-01.03.2015
-01.01.2007
-15.02.1997
-01.09.2000
-01.01.2007
-01.03.2015
-01.03.2015
-01.01.2007
-01.03.2015
-01.01.2007
-01.03.2015
-
-Erstfassung
-geändert
-geändert
-geändert
-totalrevidiert
-eingefügt
-totalrevidiert
-geändert
-eingefügt
-geändert
-eingefügt
-eingefügt
-Titel geändert
-geändert
-eingefügt
-aufgehoben
-eingefügt
-aufgehoben
-geändert
-geändert
-geändert
-totalrevidiert
-aufgehoben
-geändert
-geändert
-
-Art. 9 Abs. 2
-Art. 9 Abs. 2
-Art. 9 Abs. 3
-Art. 9 Abs. 4
-Titel 2.
-Art. 10
-Art. 10a
-Art. 11
-Art. 11 Abs. 1
-Art. 11 Abs. 2
-Art. 11 Abs. 2
-Art. 11 Abs. 2
-
-14.10.2005
-04.12.2014
-04.12.2014
-04.12.2014
-14.10.2005
-14.10.2005
-04.12.2014
-04.12.2014
-04.12.2014
-14.10.2005
-21.05.2010
-04.12.2014
-
-01.01.2007
-01.03.2015
-01.03.2015
-01.03.2015
-01.01.2007
-01.01.2007
-01.03.2015
-01.03.2015
-01.03.2015
-01.01.2007
-01.01.2011
-01.03.2015
-
-geändert
-geändert
-geändert
-eingefügt
-geändert
-aufgehoben
-eingefügt
-Titel geändert
-geändert
-geändert
-geändert
-aufgehoben
-
-OGS 1991, 34
-OGS 2005, 61
-OGS 2000, 33
-OGS 2005, 61
-OGS 2005, 61
-OGS 2014, 55
-OGS 2005, 61
-OGS 2010, 33
-OGS 2010, 33
-OGS 2014, 52
-OGS 2010, 33
-OGS 2014, 52
-OGS 2010, 33
-OGS 2010, 33
-OGS 2014, 52
-OGS 2005, 61
-OGS 1997, 49
-OGS 2000, 33
-OGS 2005, 61
-OGS 2014, 52
-OGS 2014, 52
-OGS 2005, 61
-OGS 2014, 55
-OGS 2005, 61
-OGS 2014, 52
-und 55
-OGS 2005, 61
-OGS 2014, 55
-OGS 2014, 55
-OGS 2014, 55
-OGS 2005, 61
-OGS 2005, 61
-OGS 2014, 52
-OGS 2014, 52
-OGS 2014, 52
-OGs 2005, 61
-OGS 2010, 33
-OGS 2014, 52
-19
-
-330.11
-
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-Fundstelle
-
-Art. 11 Abs. 3
-Art. 11 Abs. 3
-Art. 12
-Art. 12
-Art. 12a
-Art. 13
-Art. 13
-Titel 2.1a.
-Art. 13a
-Titel 2.2.
-Art. 14
-Art. 14
-Art. 14 Abs. 1
-Art. 14 Abs. 1
-Art. 14 Abs. 1
-Art. 14 Abs. 2
-Art. 14 Abs. 2
-Art. 14 Abs. 3
-Art. 14 Abs. 3
-Art. 15
-Art. 16
-Art. 16
-Art. 16 Abs. 1
-Art. 16 Abs. 1
-Art. 16 Abs. 1,
-a.
-Art. 16 Abs. 1,
-b.
-Art. 16 Abs. 2
-Art. 16 Abs. 2
-Art. 17
-Art. 17 Abs. 1
-Art. 17 Abs. 2
-Art. 17 Abs. 3
-Titel 2.3.
-Art. 17a
-Art. 18
-Art. 18
-Art. 18 Abs. 2
-Art. 20 Abs. 1
-Art. 20a
-
-14.10.2005
-04.12.2014
-14.10.2005
-21.05.2010
-04.12.2014
-14.10.2005
-21.05.2010
-04.12.2014
-04.12.2014
-04.12.2014
-26.05.2000
-04.12.2014
-14.10.2005
-21.05.2010
-04.12.2014
-21.05.2010
-04.12.2014
-14.10.2005
-04.12.2014
-26.05.2000
-26.05.2000
-04.12.2014
-14.10.2005
-04.12.2014
-04.12.2014
-
-01.01.2007
-01.03.2015
-01.01.2007
-01.01.2011
-01.03.2015
-01.01.2007
-01.01.2011
-01.03.2015
-01.03.2015
-01.03.2015
-01.09.2000
-01.03.2015
-01.01.2007
-01.01.2011
-01.03.2015
-01.01.2011
-01.03.2015
-01.01.2007
-01.03.2015
-01.09.2000
-01.09.2000
-01.03.2015
-01.01.2007
-01.03.2015
-01.03.2015
-
-eingefügt
-aufgehoben
-totalrevidiert
-aufgehoben
-eingefügt
-totalrevidiert
-aufgehoben
-eingefügt
-eingefügt
-geändert
-totalrevidiert
-Titel geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-aufgehoben
-aufgehoben
-totalrevidiert
-Titel geändert
-geändert
-geändert
-eingefügt
-
-OGS 2005, 61
-OGS 2014, 52
-OGS 2005, 61
-OGS 2010, 33
-OGS 2014, 52
-OGS 2005, 61
-OGS 2010, 33
-OGS 2014, 52
-OGS 2014, 52
-OGS 2014, 52
-OGS 2000, 33
-OGS 2014, 52
-OGs 2005, 61
-OGS 2010, 33
-OGS 2014, 52
-OGS 2010, 33
-OGS 2014, 52
-OGS 2005, 61
-OGS 2014, 52
-OGS 2000, 33
-OGS 2000, 33
-OGS 2014, 52
-OGS 2005, 61
-OGS 2014, 52
-OGS 2014, 52
-
-04.12.2014
-
-01.03.2015
-
-eingefügt
-
-OGS 2014, 52
-
-03.05.2012
-04.12.2014
-14.10.2005
-04.12.2014
-04.12.2014
-04.12.2014
-04.12.2014
-04.12.2014
-26.05.2000
-14.10.2005
-11.03.2010
-14.10.2005
-04.12.2014
-
-01.01.2013
-01.03.2015
-01.01.2007
-01.03.2015
-01.03.2015
-01.03.2015
-01.03.2015
-01.03.2015
-01.09.2000
-01.01.2007
-01.01.2011
-01.01.2007
-01.03.2015
-
-geändert
-geändert
-totalrevidiert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-Titel geändert
-totalrevidiert
-geändert
-geändert
-eingefügt
-
-OGS 2012, 29
-OGS 2014, 52
-OGS 2005, 61
-OGS 2014, 52
-OGS 2014, 52
-OGS 2014, 52
-OGS 2014, 52
-OGS 2014, 52
-OGS 2000, 33
-OGS 2005, 61
-OGS 2010, 14
-OGS 2005, 61
-OGS 2014, 52
-
-20
-
-330.11
-
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-Fundstelle
-
-Art. 20b
-Art. 21 Abs. 1
-Art. 21 Abs. 2
-Art. 21 Abs. 3
-Art. 22
-Art. 22
-Art. 22 Abs. 1
-Art. 22 Abs. 3
-Art. 22a
-Art. 22a
-Art. 22b
-Art. 22b
-Art. 22c
-Art. 22c
-Art. 22c
-Art. 22d
-Art. 22d
-Art. 22d
-Art. 22e
-Art. 22e
-Art. 22f
-Art. 22f
-Art. 22g
-Art. 22h
-Art. 22h
-Art. 23 Abs. 3
-Art. 24 Abs. 2
-Art. 24 Abs. 2
-Art. 25 Abs. 1
-Art. 25 Abs. 2
-Art. 25 Abs. 3
-Art. 25 Abs. 3
-Titel 4.
-Art. 27
-Art. 27
-Titel 5.
-Art. 27a
-Titel 6.
-Art. 29a
-
-04.12.2014
-04.12.2014
-04.12.2014
-04.12.2014
-19.10.1990
-26.05.2000
-14.10.2005
-14.10.2005
-19.10.1990
-14.10.2005
-19.10.1990
-14.10.2005
-19.10.1990
-26.05.2000
-14.10.2005
-19.10.1990
-26.05.2000
-14.10.2005
-26.05.2000
-14.10.2005
-26.05.2000
-14.10.2005
-26.05.2000
-26.05.2000
-14.10.2005
-14.10.2005
-14.10.2005
-15.03.2007
-21.05.2010
-21.05.2010
-14.10.2005
-15.03.2007
-14.10.2005
-14.10.2005
-03.05.2012
-14.10.2005
-14.10.2005
-14.10.2005
-26.05.2000
-
-01.03.2015
-01.03.2015
-01.03.2015
-01.03.2015
-01.05.1991
-01.09.2000
-01.01.2007
-01.01.2007
-01.05.1991
-01.01.2007
-01.05.1991
-01.01.2007
-01.05.1991
-01.09.2000
-01.01.2007
-01.05.1991
-01.09.2000
-01.01.2007
-01.09.2000
-01.01.2007
-01.09.2000
-01.01.2007
-01.09.2000
-01.09.2000
-01.01.2007
-01.01.2007
-01.01.2007
-01.08.2007
-01.01.2011
-01.01.2011
-01.01.2007
-01.08.2007
-01.01.2007
-01.01.2007
-01.01.2013
-01.01.2007
-01.01.2007
-01.01.2007
-01.09.2000
-
-eingefügt
-geändert
-geändert
-eingefügt
-totalrevidiert
-totalrevidiert
-geändert
-geändert
-eingefügt
-totalrevidiert
-eingefügt
-totalrevidiert
-eingefügt
-totalrevidiert
-totalrevidiert
-eingefügt
-totalrevidiert
-aufgehoben
-eingefügt
-totalrevidiert
-eingefügt
-totalrevidiert
-eingefügt
-eingefügt
-totalrevidiert
-eingefügt
-geändert
-geändert
-geändert
-aufgehoben
-eingefügt
-geändert
-geändert
-totalrevidiert
-totalrevidiert
-eingefügt
-eingefügt
-geändert
-eingefügt
-
-OGS 2014, 55
-OGS 2014, 55
-OGS 2014, 55
-OGS 2014, 55
-ABl 1990, 1112
-OGS 2000, 33
-OGS 2005, 61
-OGS 2005, 61
-ABl 1990, 1112
-OGS 2005, 61
-ABl 1990, 1112
-OGS 2005, 61
-ABl 1990, 1112
-OGs 2000, 33
-OGS 2005, 61
-ABl 1990, 1112
-OGS 2000, 33
-OGS 2005, 61
-OGS 2000, 33
-OGS 2005, 61
-OGS 2000, 33
-OGS 2005, 61
-OGS 2000, 33
-OGS 2000, 33
-OGS 2005, 61
-OGS 2005, 61
-OGS 2005, 61
-OGS 2007, 13
-OGS 2010, 33
-OGS 2010, 33
-OGS 2005, 61
-OGS 2007, 13
-OGS 2005, 61
-OGS 2005, 61
-OGS 2012, 29
-OGS 2005, 61
-OGS 2005, 61
-OGS 2005, 61
-OGS 2000, 33
-
-21
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 19.10.1989 | 01.05.1991 | Erlass | Erstfassung | OGS 1991, 34 |
+| 19.10.1990 | 01.05.1991 | Art. 22 | totalrevidiert | ABl 1990, 1112 |
+| 19.10.1990 | 01.05.1991 | Art. 22a | eingefügt | ABl 1990, 1112 |
+| 19.10.1990 | 01.05.1991 | Art. 22b | eingefügt | ABl 1990, 1112 |
+| 19.10.1990 | 01.05.1991 | Art. 22c | eingefügt | ABl 1990, 1112 |
+| 19.10.1990 | 01.05.1991 | Art. 22d | eingefügt | ABl 1990, 1112 |
+| 19.12.1996 | 15.02.1997 | Art. 4a | eingefügt | OGS 1997, 49 |
+| 26.05.2000 | 01.09.2000 | Ingress | geändert | OGS 2000, 33 |
+| 26.05.2000 | 01.09.2000 | Art. 4a | aufgehoben | OGS 2000, 33 |
+| 26.05.2000 | 01.09.2000 | Art. 14 | totalrevidiert | OGS 2000, 33 |
+| 26.05.2000 | 01.09.2000 | Art. 15 | aufgehoben | OGS 2000, 33 |
+| 26.05.2000 | 01.09.2000 | Art. 16 | totalrevidiert | OGS 2000, 33 |
+| 26.05.2000 | 01.09.2000 | Art. 18 | Titel geändert | OGS 2000, 33 |
+| 26.05.2000 | 01.09.2000 | Art. 22 | totalrevidiert | OGS 2000, 33 |
+| 26.05.2000 | 01.09.2000 | Art. 22d | totalrevidiert | OGS 2000, 33 |
+| 26.05.2000 | 01.09.2000 | Art. 22e | eingefügt | OGS 2000, 33 |
+| 26.05.2000 | 01.09.2000 | Art. 22f | eingefügt | OGS 2000, 33 |
+| 26.05.2000 | 01.09.2000 | Art. 22g | eingefügt | OGS 2000, 33 |
+| 26.05.2000 | 01.09.2000 | Art. 22h | eingefügt | OGS 2000, 33 |
+| 26.05.2000 | 01.09.2000 | Art. 29a | eingefügt | OGS 2000, 33 |
+| 26.05.2000 | 01.09.2000 | Art. 22c | totalrevidiert | OGs 2000, 33 |
+| 14.10.2005 | 01.01.2007 | Erlasstitel | geändert | OGS 2005, 61 |
+| 14.10.2005 | 01.01.2007 | Ingress | geändert | OGS 2005, 61 |
+| 14.10.2005 | 01.01.2007 | Art. 1 | totalrevidiert | OGS 2005, 61 |
+| 14.10.2005 | 01.01.2007 | Art. 2 | totalrevidiert | OGS 2005, 61 |
+| 14.10.2005 | 01.01.2007 | Art. 4 | aufgehoben | OGS 2005, 61 |
+| 14.10.2005 | 01.01.2007 | Art. 5 Abs. 1 | geändert | OGS 2005, 61 |
+| 14.10.2005 | 01.01.2007 | Art. 6 | totalrevidiert | OGS 2005, 61 |
+| 14.10.2005 | 01.01.2007 | Art. 9 Abs. 1 | geändert | OGS 2005, 61 |
+| 14.10.2005 | 01.01.2007 | Art. 9 Abs. 2 | geändert | OGS 2005, 61 |
+| 14.10.2005 | 01.01.2007 | Titel 2. | geändert | OGS 2005, 61 |
+| 14.10.2005 | 01.01.2007 | Art. 10 | aufgehoben | OGS 2005, 61 |
+| 14.10.2005 | 01.01.2007 | Art. 11 Abs. 3 | eingefügt | OGS 2005, 61 |
+| 14.10.2005 | 01.01.2007 | Art. 12 | totalrevidiert | OGS 2005, 61 |
+| 14.10.2005 | 01.01.2007 | Art. 13 | totalrevidiert | OGS 2005, 61 |
+| 14.10.2005 | 01.01.2007 | Art. 14 Abs. 3 | geändert | OGS 2005, 61 |
+| 14.10.2005 | 01.01.2007 | Art. 16 Abs. 1 | geändert | OGS 2005, 61 |
+| 14.10.2005 | 01.01.2007 | Art. 17 | totalrevidiert | OGS 2005, 61 |
+| 14.10.2005 | 01.01.2007 | Art. 18 | totalrevidiert | OGS 2005, 61 |
+| 14.10.2005 | 01.01.2007 | Art. 20 Abs. 1 | geändert | OGS 2005, 61 |
+| 14.10.2005 | 01.01.2007 | Art. 22 Abs. 1 | geändert | OGS 2005, 61 |
+| 14.10.2005 | 01.01.2007 | Art. 22 Abs. 3 | geändert | OGS 2005, 61 |
+| 14.10.2005 | 01.01.2007 | Art. 22a | totalrevidiert | OGS 2005, 61 |
+| 14.10.2005 | 01.01.2007 | Art. 22b | totalrevidiert | OGS 2005, 61 |
+| 14.10.2005 | 01.01.2007 | Art. 22c | totalrevidiert | OGS 2005, 61 |
+| 14.10.2005 | 01.01.2007 | Art. 22d | aufgehoben | OGS 2005, 61 |
+| 14.10.2005 | 01.01.2007 | Art. 22e | totalrevidiert | OGS 2005, 61 |
+| 14.10.2005 | 01.01.2007 | Art. 22f | totalrevidiert | OGS 2005, 61 |
+| 14.10.2005 | 01.01.2007 | Art. 22h | totalrevidiert | OGS 2005, 61 |
+| 14.10.2005 | 01.01.2007 | Art. 23 Abs. 3 | eingefügt | OGS 2005, 61 |
+| 14.10.2005 | 01.01.2007 | Art. 24 Abs. 2 | geändert | OGS 2005, 61 |
+| 14.10.2005 | 01.01.2007 | Art. 25 Abs. 3 | eingefügt | OGS 2005, 61 |
+| 14.10.2005 | 01.01.2007 | Titel 4. | geändert | OGS 2005, 61 |
+| 14.10.2005 | 01.01.2007 | Art. 27 | totalrevidiert | OGS 2005, 61 |
+| 14.10.2005 | 01.01.2007 | Titel 5. | eingefügt | OGS 2005, 61 |
+| 14.10.2005 | 01.01.2007 | Art. 27a | eingefügt | OGS 2005, 61 |
+| 14.10.2005 | 01.01.2007 | Titel 6. | geändert | OGS 2005, 61 |
+| 14.10.2005 | 01.01.2007 | Art. 11 Abs. 2 | geändert | OGs 2005, 61 |
+| 14.10.2005 | 01.01.2007 | Art. 14 Abs. 1 | geändert | OGs 2005, 61 |
+| 15.03.2007 | 01.08.2007 | Art. 24 Abs. 2 | geändert | OGS 2007, 13 |
+| 15.03.2007 | 01.08.2007 | Art. 25 Abs. 3 | geändert | OGS 2007, 13 |
+| 11.03.2010 | 01.01.2011 | Art. 18 Abs. 2 | geändert | OGS 2010, 14 |
+| 21.05.2010 | 01.01.2011 | Art. 2 Abs. 2 | geändert | OGS 2010, 33 |
+| 21.05.2010 | 01.01.2011 | Art. 2 Abs. 3 | eingefügt | OGS 2010, 33 |
+| 21.05.2010 | 01.01.2011 | Art. 2 Abs. 4 | eingefügt | OGS 2010, 33 |
+| 21.05.2010 | 01.01.2011 | Art. 3 | Titel geändert | OGS 2010, 33 |
+| 21.05.2010 | 01.01.2011 | Art. 3 Abs. 1 | geändert | OGS 2010, 33 |
+| 21.05.2010 | 01.01.2011 | Art. 11 Abs. 2 | geändert | OGS 2010, 33 |
+| 21.05.2010 | 01.01.2011 | Art. 12 | aufgehoben | OGS 2010, 33 |
+| 21.05.2010 | 01.01.2011 | Art. 13 | aufgehoben | OGS 2010, 33 |
+| 21.05.2010 | 01.01.2011 | Art. 14 Abs. 1 | geändert | OGS 2010, 33 |
+| 21.05.2010 | 01.01.2011 | Art. 14 Abs. 2 | geändert | OGS 2010, 33 |
+| 21.05.2010 | 01.01.2011 | Art. 25 Abs. 1 | geändert | OGS 2010, 33 |
+| 21.05.2010 | 01.01.2011 | Art. 25 Abs. 2 | aufgehoben | OGS 2010, 33 |
+| 03.05.2012 | 01.01.2013 | Art. 16 Abs. 2 | geändert | OGS 2012, 29 |
+| 03.05.2012 | 01.01.2013 | Art. 27 | totalrevidiert | OGS 2012, 29 |
+| 04.12.2014 | 01.03.2015 | Art. 2 Abs. 3 | geändert | OGS 2014, 52 |
+| 04.12.2014 | 01.03.2015 | Art. 2a | eingefügt | OGS 2014, 52 |
+| 04.12.2014 | 01.03.2015 | Art. 3a | eingefügt | OGS 2014, 52 |
+| 04.12.2014 | 01.03.2015 | Art. 5 Abs. 1 | geändert | OGS 2014, 52 |
+| 04.12.2014 | 01.03.2015 | Art. 5 Abs. 2 | geändert | OGS 2014, 52 |
+| 04.12.2014 | 01.03.2015 | Art. 10a | eingefügt | OGS 2014, 52 |
+| 04.12.2014 | 01.03.2015 | Art. 11 | Titel geändert | OGS 2014, 52 |
+| 04.12.2014 | 01.03.2015 | Art. 11 Abs. 1 | geändert | OGS 2014, 52 |
+| 04.12.2014 | 01.03.2015 | Art. 11 Abs. 2 | aufgehoben | OGS 2014, 52 |
+| 04.12.2014 | 01.03.2015 | Art. 11 Abs. 3 | aufgehoben | OGS 2014, 52 |
+| 04.12.2014 | 01.03.2015 | Art. 12a | eingefügt | OGS 2014, 52 |
+| 04.12.2014 | 01.03.2015 | Titel 2.1a. | eingefügt | OGS 2014, 52 |
+| 04.12.2014 | 01.03.2015 | Art. 13a | eingefügt | OGS 2014, 52 |
+| 04.12.2014 | 01.03.2015 | Titel 2.2. | geändert | OGS 2014, 52 |
+| 04.12.2014 | 01.03.2015 | Art. 14 | Titel geändert | OGS 2014, 52 |
+| 04.12.2014 | 01.03.2015 | Art. 14 Abs. 1 | geändert | OGS 2014, 52 |
+| 04.12.2014 | 01.03.2015 | Art. 14 Abs. 2 | aufgehoben | OGS 2014, 52 |
+| 04.12.2014 | 01.03.2015 | Art. 14 Abs. 3 | aufgehoben | OGS 2014, 52 |
+| 04.12.2014 | 01.03.2015 | Art. 16 | Titel geändert | OGS 2014, 52 |
+| 04.12.2014 | 01.03.2015 | Art. 16 Abs. 1 | geändert | OGS 2014, 52 |
+| 04.12.2014 | 01.03.2015 | Art. 16 Abs. 1, a. | eingefügt | OGS 2014, 52 |
+| 04.12.2014 | 01.03.2015 | Art. 16 Abs. 1, b. | eingefügt | OGS 2014, 52 |
+| 04.12.2014 | 01.03.2015 | Art. 16 Abs. 2 | geändert | OGS 2014, 52 |
+| 04.12.2014 | 01.03.2015 | Art. 17 Abs. 1 | geändert | OGS 2014, 52 |
+| 04.12.2014 | 01.03.2015 | Art. 17 Abs. 2 | geändert | OGS 2014, 52 |
+| 04.12.2014 | 01.03.2015 | Art. 17 Abs. 3 | eingefügt | OGS 2014, 52 |
+| 04.12.2014 | 01.03.2015 | Titel 2.3. | eingefügt | OGS 2014, 52 |
+| 04.12.2014 | 01.03.2015 | Art. 17a | eingefügt | OGS 2014, 52 |
+| 04.12.2014 | 01.03.2015 | Art. 20a | eingefügt | OGS 2014, 52 |
+| 04.12.2014 | 01.03.2015 | Art. 9 Abs. 1 | geändert | OGS 2014, 52 und 55 |
+| 04.12.2014 | 01.03.2015 | Art. 1a | eingefügt | OGS 2014, 55 |
+| 04.12.2014 | 01.03.2015 | Art. 6 | aufgehoben | OGS 2014, 55 |
+| 04.12.2014 | 01.03.2015 | Art. 9 Abs. 2 | geändert | OGS 2014, 55 |
+| 04.12.2014 | 01.03.2015 | Art. 9 Abs. 3 | geändert | OGS 2014, 55 |
+| 04.12.2014 | 01.03.2015 | Art. 9 Abs. 4 | eingefügt | OGS 2014, 55 |
+| 04.12.2014 | 01.03.2015 | Art. 20b | eingefügt | OGS 2014, 55 |
+| 04.12.2014 | 01.03.2015 | Art. 21 Abs. 1 | geändert | OGS 2014, 55 |
+| 04.12.2014 | 01.03.2015 | Art. 21 Abs. 2 | geändert | OGS 2014, 55 |
+| 04.12.2014 | 01.03.2015 | Art. 21 Abs. 3 | eingefügt | OGS 2014, 55 |
+| 03.12.2015 | 01.02.2016 | Art. 20c | eingefügt | OGS 2015, 64 |
+| 03.12.2015 | 01.02.2016 | Art. 20d | eingefügt | OGS 2015, 64 |
+| 03.12.2015 | 01.02.2016 | Art. 20e | eingefügt | OGS 2015, 64 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 19.10.1989 | 01.05.1991 | Erstfassung | OGS 1991, 34 |
+| Erlasstitel | 14.10.2005 | 01.01.2007 | geändert | OGS 2005, 61 |
+| Ingress | 26.05.2000 | 01.09.2000 | geändert | OGS 2000, 33 |
+| Ingress | 14.10.2005 | 01.01.2007 | geändert | OGS 2005, 61 |
+| Art. 1 | 14.10.2005 | 01.01.2007 | totalrevidiert | OGS 2005, 61 |
+| Art. 1a | 04.12.2014 | 01.03.2015 | eingefügt | OGS 2014, 55 |
+| Art. 2 | 14.10.2005 | 01.01.2007 | totalrevidiert | OGS 2005, 61 |
+| Art. 2 Abs. 2 | 21.05.2010 | 01.01.2011 | geändert | OGS 2010, 33 |
+| Art. 2 Abs. 3 | 21.05.2010 | 01.01.2011 | eingefügt | OGS 2010, 33 |
+| Art. 2 Abs. 3 | 04.12.2014 | 01.03.2015 | geändert | OGS 2014, 52 |
+| Art. 2 Abs. 4 | 21.05.2010 | 01.01.2011 | eingefügt | OGS 2010, 33 |
+| Art. 2a | 04.12.2014 | 01.03.2015 | eingefügt | OGS 2014, 52 |
+| Art. 3 | 21.05.2010 | 01.01.2011 | Titel geändert | OGS 2010, 33 |
+| Art. 3 Abs. 1 | 21.05.2010 | 01.01.2011 | geändert | OGS 2010, 33 |
+| Art. 3a | 04.12.2014 | 01.03.2015 | eingefügt | OGS 2014, 52 |
+| Art. 4 | 14.10.2005 | 01.01.2007 | aufgehoben | OGS 2005, 61 |
+| Art. 4a | 19.12.1996 | 15.02.1997 | eingefügt | OGS 1997, 49 |
+| Art. 4a | 26.05.2000 | 01.09.2000 | aufgehoben | OGS 2000, 33 |
+| Art. 5 Abs. 1 | 14.10.2005 | 01.01.2007 | geändert | OGS 2005, 61 |
+| Art. 5 Abs. 1 | 04.12.2014 | 01.03.2015 | geändert | OGS 2014, 52 |
+| Art. 5 Abs. 2 | 04.12.2014 | 01.03.2015 | geändert | OGS 2014, 52 |
+| Art. 6 | 14.10.2005 | 01.01.2007 | totalrevidiert | OGS 2005, 61 |
+| Art. 6 | 04.12.2014 | 01.03.2015 | aufgehoben | OGS 2014, 55 |
+| Art. 9 Abs. 1 | 14.10.2005 | 01.01.2007 | geändert | OGS 2005, 61 |
+| Art. 9 Abs. 1 | 04.12.2014 | 01.03.2015 | geändert | OGS 2014, 52 und 55 |
+| Art. 9 Abs. 2 | 14.10.2005 | 01.01.2007 | geändert | OGS 2005, 61 |
+| Art. 9 Abs. 2 | 04.12.2014 | 01.03.2015 | geändert | OGS 2014, 55 |
+| Art. 9 Abs. 3 | 04.12.2014 | 01.03.2015 | geändert | OGS 2014, 55 |
+| Art. 9 Abs. 4 | 04.12.2014 | 01.03.2015 | eingefügt | OGS 2014, 55 |
+| Titel 2. | 14.10.2005 | 01.01.2007 | geändert | OGS 2005, 61 |
+| Art. 10 | 14.10.2005 | 01.01.2007 | aufgehoben | OGS 2005, 61 |
+| Art. 10a | 04.12.2014 | 01.03.2015 | eingefügt | OGS 2014, 52 |
+| Art. 11 | 04.12.2014 | 01.03.2015 | Titel geändert | OGS 2014, 52 |
+| Art. 11 Abs. 1 | 04.12.2014 | 01.03.2015 | geändert | OGS 2014, 52 |
+| Art. 11 Abs. 2 | 14.10.2005 | 01.01.2007 | geändert | OGs 2005, 61 |
+| Art. 11 Abs. 2 | 21.05.2010 | 01.01.2011 | geändert | OGS 2010, 33 |
+| Art. 11 Abs. 2 | 04.12.2014 | 01.03.2015 | aufgehoben | OGS 2014, 52 |
+| Art. 11 Abs. 3 | 14.10.2005 | 01.01.2007 | eingefügt | OGS 2005, 61 |
+| Art. 11 Abs. 3 | 04.12.2014 | 01.03.2015 | aufgehoben | OGS 2014, 52 |
+| Art. 12 | 14.10.2005 | 01.01.2007 | totalrevidiert | OGS 2005, 61 |
+| Art. 12 | 21.05.2010 | 01.01.2011 | aufgehoben | OGS 2010, 33 |
+| Art. 12a | 04.12.2014 | 01.03.2015 | eingefügt | OGS 2014, 52 |
+| Art. 13 | 14.10.2005 | 01.01.2007 | totalrevidiert | OGS 2005, 61 |
+| Art. 13 | 21.05.2010 | 01.01.2011 | aufgehoben | OGS 2010, 33 |
+| Titel 2.1a. | 04.12.2014 | 01.03.2015 | eingefügt | OGS 2014, 52 |
+| Art. 13a | 04.12.2014 | 01.03.2015 | eingefügt | OGS 2014, 52 |
+| Titel 2.2. | 04.12.2014 | 01.03.2015 | geändert | OGS 2014, 52 |
+| Art. 14 | 26.05.2000 | 01.09.2000 | totalrevidiert | OGS 2000, 33 |
+| Art. 14 | 04.12.2014 | 01.03.2015 | Titel geändert | OGS 2014, 52 |
+| Art. 14 Abs. 1 | 14.10.2005 | 01.01.2007 | geändert | OGs 2005, 61 |
+| Art. 14 Abs. 1 | 21.05.2010 | 01.01.2011 | geändert | OGS 2010, 33 |
+| Art. 14 Abs. 1 | 04.12.2014 | 01.03.2015 | geändert | OGS 2014, 52 |
+| Art. 14 Abs. 2 | 21.05.2010 | 01.01.2011 | geändert | OGS 2010, 33 |
+| Art. 14 Abs. 2 | 04.12.2014 | 01.03.2015 | aufgehoben | OGS 2014, 52 |
+| Art. 14 Abs. 3 | 14.10.2005 | 01.01.2007 | geändert | OGS 2005, 61 |
+| Art. 14 Abs. 3 | 04.12.2014 | 01.03.2015 | aufgehoben | OGS 2014, 52 |
+| Art. 15 | 26.05.2000 | 01.09.2000 | aufgehoben | OGS 2000, 33 |
+| Art. 16 | 26.05.2000 | 01.09.2000 | totalrevidiert | OGS 2000, 33 |
+| Art. 16 | 04.12.2014 | 01.03.2015 | Titel geändert | OGS 2014, 52 |
+| Art. 16 Abs. 1 | 14.10.2005 | 01.01.2007 | geändert | OGS 2005, 61 |
+| Art. 16 Abs. 1 | 04.12.2014 | 01.03.2015 | geändert | OGS 2014, 52 |
+| Art. 16 Abs. 1, a. | 04.12.2014 | 01.03.2015 | eingefügt | OGS 2014, 52 |
+| Art. 16 Abs. 1, b. | 04.12.2014 | 01.03.2015 | eingefügt | OGS 2014, 52 |
+| Art. 16 Abs. 2 | 03.05.2012 | 01.01.2013 | geändert | OGS 2012, 29 |
+| Art. 16 Abs. 2 | 04.12.2014 | 01.03.2015 | geändert | OGS 2014, 52 |
+| Art. 17 | 14.10.2005 | 01.01.2007 | totalrevidiert | OGS 2005, 61 |
+| Art. 17 Abs. 1 | 04.12.2014 | 01.03.2015 | geändert | OGS 2014, 52 |
+| Art. 17 Abs. 2 | 04.12.2014 | 01.03.2015 | geändert | OGS 2014, 52 |
+| Art. 17 Abs. 3 | 04.12.2014 | 01.03.2015 | eingefügt | OGS 2014, 52 |
+| Titel 2.3. | 04.12.2014 | 01.03.2015 | eingefügt | OGS 2014, 52 |
+| Art. 17a | 04.12.2014 | 01.03.2015 | eingefügt | OGS 2014, 52 |
+| Art. 18 | 26.05.2000 | 01.09.2000 | Titel geändert | OGS 2000, 33 |
+| Art. 18 | 14.10.2005 | 01.01.2007 | totalrevidiert | OGS 2005, 61 |
+| Art. 18 Abs. 2 | 11.03.2010 | 01.01.2011 | geändert | OGS 2010, 14 |
+| Art. 20 Abs. 1 | 14.10.2005 | 01.01.2007 | geändert | OGS 2005, 61 |
+| Art. 20a | 04.12.2014 | 01.03.2015 | eingefügt | OGS 2014, 52 |
+| Art. 20b | 04.12.2014 | 01.03.2015 | eingefügt | OGS 2014, 55 |
+| Art. 20c | 03.12.2015 | 01.02.2016 | eingefügt | OGS 2015, 64 |
+| Art. 20d | 03.12.2015 | 01.02.2016 | eingefügt | OGS 2015, 64 |
+| Art. 20e | 03.12.2015 | 01.02.2016 | eingefügt | OGS 2015, 64 |
+| Art. 21 Abs. 1 | 04.12.2014 | 01.03.2015 | geändert | OGS 2014, 55 |
+| Art. 21 Abs. 2 | 04.12.2014 | 01.03.2015 | geändert | OGS 2014, 55 |
+| Art. 21 Abs. 3 | 04.12.2014 | 01.03.2015 | eingefügt | OGS 2014, 55 |
+| Art. 22 | 19.10.1990 | 01.05.1991 | totalrevidiert | ABl 1990, 1112 |
+| Art. 22 | 26.05.2000 | 01.09.2000 | totalrevidiert | OGS 2000, 33 |
+| Art. 22 Abs. 1 | 14.10.2005 | 01.01.2007 | geändert | OGS 2005, 61 |
+| Art. 22 Abs. 3 | 14.10.2005 | 01.01.2007 | geändert | OGS 2005, 61 |
+| Art. 22a | 19.10.1990 | 01.05.1991 | eingefügt | ABl 1990, 1112 |
+| Art. 22a | 14.10.2005 | 01.01.2007 | totalrevidiert | OGS 2005, 61 |
+| Art. 22b | 19.10.1990 | 01.05.1991 | eingefügt | ABl 1990, 1112 |
+| Art. 22b | 14.10.2005 | 01.01.2007 | totalrevidiert | OGS 2005, 61 |
+| Art. 22c | 19.10.1990 | 01.05.1991 | eingefügt | ABl 1990, 1112 |
+| Art. 22c | 26.05.2000 | 01.09.2000 | totalrevidiert | OGs 2000, 33 |
+| Art. 22c | 14.10.2005 | 01.01.2007 | totalrevidiert | OGS 2005, 61 |
+| Art. 22d | 19.10.1990 | 01.05.1991 | eingefügt | ABl 1990, 1112 |
+| Art. 22d | 26.05.2000 | 01.09.2000 | totalrevidiert | OGS 2000, 33 |
+| Art. 22d | 14.10.2005 | 01.01.2007 | aufgehoben | OGS 2005, 61 |
+| Art. 22e | 26.05.2000 | 01.09.2000 | eingefügt | OGS 2000, 33 |
+| Art. 22e | 14.10.2005 | 01.01.2007 | totalrevidiert | OGS 2005, 61 |
+| Art. 22f | 26.05.2000 | 01.09.2000 | eingefügt | OGS 2000, 33 |
+| Art. 22f | 14.10.2005 | 01.01.2007 | totalrevidiert | OGS 2005, 61 |
+| Art. 22g | 26.05.2000 | 01.09.2000 | eingefügt | OGS 2000, 33 |
+| Art. 22h | 26.05.2000 | 01.09.2000 | eingefügt | OGS 2000, 33 |
+| Art. 22h | 14.10.2005 | 01.01.2007 | totalrevidiert | OGS 2005, 61 |
+| Art. 23 Abs. 3 | 14.10.2005 | 01.01.2007 | eingefügt | OGS 2005, 61 |
+| Art. 24 Abs. 2 | 14.10.2005 | 01.01.2007 | geändert | OGS 2005, 61 |
+| Art. 24 Abs. 2 | 15.03.2007 | 01.08.2007 | geändert | OGS 2007, 13 |
+| Art. 25 Abs. 1 | 21.05.2010 | 01.01.2011 | geändert | OGS 2010, 33 |
+| Art. 25 Abs. 2 | 21.05.2010 | 01.01.2011 | aufgehoben | OGS 2010, 33 |
+| Art. 25 Abs. 3 | 14.10.2005 | 01.01.2007 | eingefügt | OGS 2005, 61 |
+| Art. 25 Abs. 3 | 15.03.2007 | 01.08.2007 | geändert | OGS 2007, 13 |
+| Titel 4. | 14.10.2005 | 01.01.2007 | geändert | OGS 2005, 61 |
+| Art. 27 | 14.10.2005 | 01.01.2007 | totalrevidiert | OGS 2005, 61 |
+| Art. 27 | 03.05.2012 | 01.01.2013 | totalrevidiert | OGS 2012, 29 |
+| Titel 5. | 14.10.2005 | 01.01.2007 | eingefügt | OGS 2005, 61 |
+| Art. 27a | 14.10.2005 | 01.01.2007 | eingefügt | OGS 2005, 61 |
+| Titel 6. | 14.10.2005 | 01.01.2007 | geändert | OGS 2005, 61 |
+| Art. 29a | 26.05.2000 | 01.09.2000 | eingefügt | OGS 2000, 33 |
+
+[^1]: GDB 101.0
+[^2]: GDB 134.1
+[^3]: Die Amtsstellenbezeichnung wurde in Anwendung von Art. 11c Abs. 3 des Publikationsgesetzes (GDB 131.1) am 1. November 2016 angepasst. Die Anpassung wurde im ganzen Erlass vorgenommen
+[^4]: Die Amtsstellenbezeichnung wurde in Anwendung von Art. 11c Abs. 3 des Publikationsgesetzes (GDB 131.1) am 1. November 2016 angepasst. Die Anpassung wurde im ganzen Erlass vorgenommen
+[^5]: Die Amtsstellenbezeichnung wurde in Anwendung von Art. 11c Abs. 3 des Publikationsgesetzes (GDB 131.1) auf 1. April 2010 angepasst. Die Anpassung wurde im ganzen Erlass vorgenommen
+[^6]: Versteigerungsverordnung vom 4. September 1987, GDB 220.21
+[^7]: GDB 330.3
+[^8]: SR 312.1
+[^9]: Die Departementsbezeichnung wurde in Anwendung von Art. 11c Abs. 3 des Publikationsgesetzes (GDB 131.1) auf den 1. Juli 2022 (OGS 2022, 20) angepasst. Die Anpassung wurde im ganzen Erlass vorgenommen.
+[^10]: SR 210
+[^11]: SR 312.1
+[^12]: SR 312.0
+[^13]: GDB 330.212
+[^14]: GDB 410.13
+[^15]: SR 312.0
+[^16]: SR 311.0
+[^17]: GDB 330.3
+[^18]: GDB 130.3
+[^19]: SR 311.0
+[^20]: Die Änderung bisherigen Rechts ist im entsprechenden Erlass nachgeführt und kann unter OGS 1991, 34 konsultiert werden
+[^21]: Die Änderungen bisherigen Rechts sind in den entsprechenden Erlassen nachgeführt und können unter OGS 1991, 34 und OGS 2000, 33 konsultiert werden
+[^22]: Gemäss der am 1. Mai 1990 in Kraft getretenen Änderung von Art. 6 der VStGB 3 (SR 311.03) ist eine Genehmigung nicht mehr erforderlich
+[^23]: Vom Regierungsrat auf 1. Mai 1991 in Kraft gesetzt
