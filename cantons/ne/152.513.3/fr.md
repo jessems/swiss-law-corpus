@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.513.3"
 title: "Arrêté concernant les obligations horaires liées à la fonction de maître titulaire de laboratoire ou de bureau de construction des écoles professionnelles et des écoles de métiers"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/58357/fr"
+version: "2016-02-01"
+source: "https://www.lexfind.ch/tolv/58359/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11036"
 format: "pdf"
 ---
@@ -22,7 +22,7 @@ professionnelles et des écoles de métiers
 
 Etat au
 er
-1 août 2013
+1 février 2016
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur la formation professionnelle, du 23 juin 19811);
@@ -94,31 +94,34 @@ Les périodes consacrées à la préparation et à la correction figurent à l'h
 individuel du titulaire; les directeurs veilleront, dans toute la mesure du
 possible, à regrouper les périodes accordées dans le cadre du libre choix du
 lieu de travail.
-Art. 4 Le temps de préparation relatif à l'enseignement pratique en laboratoire
-ou en bureau de construction est calculé au coefficient 0,25, celui relatif à
+Art. 44) Le temps de préparation relatif à l'enseignement pratique en
+laboratoire ou en bureau est calculé au coefficient 0,43, celui relatif à
 l'enseignement théorique au coefficient 0,8.
 Art. 5 Lorsque l'activité du maître ne s'inscrit pas dans les limites de l'article
 premier, la direction confie à l'intéressé des tâches particulières indépendantes
 des activités inhérentes à l'enseignement. Elles seront toutefois en rapport
 avec la formation professionnelle du maître et adaptées aux exigences de
 l'exploitation des laboratoires et des bureaux de construction.
-Art. 64) Le nombre d'élèves maximum admis par laboratoire ou par bureau de
+Art. 65) Le nombre d'élèves maximum admis par laboratoire ou par bureau de
 construction ainsi que le nombre de degrés confié à un maître relèvent de la
 compétence des directions d'écoles, sous réserve de l'approbation du
 Département de l'éducation et de la famille (ci-après: le département).
 Art. 7 Les directions d'écoles prennent toute mesure utile afin que la
 présence des stagiaires n'entraîne qu'un minimum de perturbations de
 l'enseignement.
-Art. 85) 1Le maître titulaire d'un laboratoire ou d'un bureau de construction
+Art. 86) 1Le maître titulaire d'un laboratoire ou d'un bureau de construction
 chargé par le département de préparer des épreuves d'examens du certificat
 fédéral de capacité est indemnisé conformément à l'arrêté du Département de
-l’éducation, de la culture et des sports concernant les frais de présence et de
 4)
-
 5)
+
+6)
 
 2
 
+er
+
+Teneur selon A du 25 janvier 2016 (FO 2016 N° 4) avec effet au 1 février 2016
 Dans tout le texte, la désignation du département a été adaptée en application de l'article 12
 de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'Etat, du
 er
@@ -126,6 +129,7 @@ er
 Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
 
 152.513.3
+l’éducation, de la culture et des sports concernant les frais de présence et de
 déplacement des membres de commissions d'examens ou d'experts, du 15
 décembre 1989.
 2
@@ -149,7 +153,7 @@ charge d'enseignement au-delà des 40 périodes hebdomadaires.
 Art. 11 Le présent arrêté entre en vigueur le 1er août 1990. Il abroge toute
 disposition contraire, notamment l'arrêté concernant les obligations horaires
 liées à la fonction de maître de laboratoire ou de bureau de construction des
-écoles professionnelles et des écoles de métiers, du 26 octobre 19836).
+écoles professionnelles et des écoles de métiers, du 26 octobre 19837).
 Art. 12
 
 1
@@ -161,7 +165,7 @@ Le département est chargé de l'application du présent arrêté.
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-6)
+7)
 
 RLN IX 435
 
