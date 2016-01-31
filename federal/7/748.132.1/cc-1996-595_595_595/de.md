@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/595_595_595"
 title: "Verordnung vom 18. Dezember 1995 über den Flugsicherungsdienst (VFSD)"
 short: "VFSD"
 lang: "de"
-version: "2015-06-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/595_595_595/20150623/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-595_595_595-20150623-de-pdf-a.pdf"
+version: "2016-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/595_595_595/20160201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-595_595_595-20160201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,23 +16,23 @@ Verordnung
 748.132.1
 
 (VFSD)
-vom 18. Dezember 1995 (Stand am 23. Juni 2015)
+vom 18. Dezember 1995 (Stand am 1. Februar 2016)
 
 Der Schweizerische Bundesrat,
-gestützt auf die Artikel 40–40g, 49, 101b, 107a Absatz 4 und 108a Absatz 3
-des Luftfahrtgesetzes vom 21. Dezember 19481 (LFG)
+gestützt auf die Artikel 40–40g, 49, 101b, 107a Absatz 4 und 108a Absatz 3 des
+Luftfahrtgesetzes vom 21. Dezember 19481 (LFG)
 und auf die Artikel 37a–37f des Bundesgesetzes vom 22. März 19852 über die
 Verwendung der zweckgebundenen Mineralölsteuer und der Nationalstrassenabgabe
 (MinVG),
-in Ausführung des Übereinkommens vom 7. Dezember 19443 über
-die Internationale Zivilluftfahrt (Chicago-Übereinkommen),
-der Mehrseitigen Vereinbarung vom 12. Februar 19814
-über Flugsicherungs-Streckengebühren
+in Ausführung des Übereinkommens vom 7. Dezember 19443 über die Internationale
+Zivilluftfahrt (Chicago-Übereinkommen),
+der Mehrseitigen Vereinbarung vom 12. Februar 19814 über FlugsicherungsStreckengebühren
 und des Abkommens vom 21. Juni 19995 zwischen der Schweizerischen
 Eidgenossenschaft und der Europäischen Gemeinschaft über den Luftverkehr,
 insbesondere der Verordnung (EG) Nr. 549/20046, der Verordnung (EG)
-Nr. 550/20047 und der Verordnung (EG) Nr. 1794/20068 in der für die Schweiz
-gemäss Ziffer 5 des Anhangs zum Abkommen jeweils verbindlichen Fassung,9
+Nr. 550/20047 und der Durchführungsverordnung (EU) Nr. 391/20138 in der für die
+Schweiz gemäss Ziffer 5 des Anhangs zum Abkommen jeweils verbindlichen
+Fassung,9
 verordnet:
 
 AS 1996 595
@@ -51,14 +51,15 @@ Verordnung (EG) Nr. 549/2004 des Europäischen Parlaments und des Rates vom
 10. März 2004 zur Festlegung des Rahmens für die Schaffung eines einheitlichen
 europäischen Luftraums («Rahmenverordnung»).
 7
-Verordnung (EG) Nr. 550/2004 des Europäischen Parlaments und des Rates vom
-10. März 2004 über die Erbringung von Flugsicherungsdiensten im einheitlichen europäischen Luftraum («Flugsicherungsdienste-Verordnung»).
+Verordnung (EG) Nr. 50/2004 des Europäischen Parlaments und des Rates vom 10. März
+2004 über die Erbringung von Flugsicherungsdiensten im einheitlichen europäischen
+Luftraum («Flugsicherungsdienste-Verordnung»).
 8
-Verordnung (EG) Nr. 1794/2006 der Kommission vom 6. Dez. 2006 zur Einführung
-einer gemeinsamen Gebührenregelung für Flugsicherungsdienste.
+Durchführungsverordnung (EU) Nr. 391/2013 der Kommission vom 3. Mai 2013 zur
+Festlegung einer gemeinsamen Gebührenregelung für Flugsicherungsdienste.
 9
-Fassung gemäss Ziff. I der V vom 14. Juni 2013, in Kraft seit 1. Juli 2013
-(AS 2013 1919).
+Fassung gemäss Ziff. I der V vom 13. Jan. 2016, in Kraft seit 1. Febr. 2016
+(AS 2016 313).
 
 1
 
@@ -77,10 +78,7 @@ a.
 
 Flugverkehrsleitdienst;
 
-b.
-
-…12
-
+b.12 …
 c.
 
 Fluginformationsdienst;
@@ -105,11 +103,11 @@ h.
 
 Luftfahrthindernisdienst;
 
-i. 13
+i.13
 
 Luftfahrtinformationsdienst;
 
-k. 14 zivilen Flugwetterdienst.
+k.14 zivilen Flugwetterdienst.
 2 …15
 
 3 In besonderen oder ausserordentlichen Lagen werden zivile Flugsicherungsdienste
@@ -371,13 +369,13 @@ Einnahmen aus weiteren Dienstleistungen.
 
 3. Kapitel:38 Finanzierung der Flugsicherung
 1. Abschnitt: Allgemeine Vorschriften
-Art. 10
+Art. 1039
 
-Einschränkung des Geltungsbereichs der Verordnung (EG)
-Nr. 1794/2006
+Einschränkung des Geltungsbereichs der Durchführungsverordnung
+(EU) Nr. 391/2013
 
-In Ausführung von Artikel 1 Absatz 5 der Verordnung (EG) Nr. 1794/2006 gilt die
-Verordnung (EG) Nr. 1794/2006 nicht für Flugplätze der Kategorie II nach Artikel 25.
+In Ausführung von Artikel 1 Absatz 5 der Durchführungsverordnung (EU)
+Nr. 391/2013 gilt die Durchführungsverordnung (EU) Nr. 391/2013 nicht für Flugplätze der Kategorie II nach Artikel 25.
 Art. 11
 
 Einschränkung von Quersubventionierungen
@@ -406,17 +404,20 @@ durch den Bund
 Erbringung von Flugsicherungsdiensten im Ausland entstehen, im Rahmen der
 bewilligten Kredite übernehmen. Für die Erstellung des Voranschlages übermittelt
 die Skyguide dem BAZL eine Schätzung der voraussichtlichen Ertragsausfälle.
-2 Ein staatlich beaufsichtigtes Revisionsunternehmen nach Artikel 7 des Revisionsaufsichtsgesetzes vom 16. Dezember 200539 und das BAZL prüfen die effektive
+2 Ein staatlich beaufsichtigtes Revisionsunternehmen nach Artikel 7 des Revisionsaufsichtsgesetzes vom 16. Dezember 200540 und das BAZL prüfen die effektive
 Höhe der Ertragsausfälle am Ende eines Rechnungsjahres. Die Skyguide trägt die
 Kosten für die Überprüfung.
 
 38
 39
+40
 
 6
 
 Fassung gemäss Ziff. I der V vom 29. Juni 2011, in Kraft seit 1. Aug. 2011
 (AS 2011 3503).
+Fassung gemäss Ziff. I der V vom 13. Jan. 2016, in Kraft seit 1. Febr. 2016
+(AS 2016 313).
 SR 221.302
 
 Flugsicherungsdienst. V
@@ -464,13 +465,16 @@ zu bemessen. Unter- oder Überdeckungen aus der vorangehenden Gebührenperiode
 werden berücksichtigt.
 2 Vorbehalten bleiben die Bestimmungen in europäischen Rechtsvorschriften über
 
-die Erstellung von Leistungsplänen sowie über die Verkehrsrisiko- und Kostenrisikoteilung im Bereich der Flugsicherungsdienste. Massgebend sind insbesondere
-die Bestimmungen in den Artikeln 6a und 11 der Verordnung (EG) Nr. 1794/2006.
+die Erstellung von Leistungsplänen sowie über die Verkehrsrisiko- und Kostenrisikoteilung im Bereich der Flugsicherungsdienste. Maßgebend sind insbesondere die
+die Artikel 7, 13 und 14 der Durchführungsverordnung (EU) Nr. 391/2013.41
 Art. 15
 
 Abstufung der Gebührentarife
 
 Die Gebührentarife werden abgestuft:
+
+41
+
 a.
 
 für Streckenflugsicherungsgebühren: nach dem höchstzulässigen Abfluggewicht der Luftfahrzeuge und der Flugstrecke; und
@@ -479,20 +483,21 @@ b.
 
 für An- und Abflugsicherungsgebühren: nach dem höchstzulässigen Abfluggewicht der Luftfahrzeuge.
 
+Fassung gemäss Ziff. I der V vom 13. Jan. 2016, in Kraft seit 1. Febr. 2016
+(AS 2016 313).
+
+7
+
+748.132.1
 Art. 16
+
+Luftfahrt
 
 Schuldner von Flugsicherungsgebühren
 
 1 Die Halterin oder der Halter des Luftfahrzeuges schuldet die Flugsicherungsge-
 
 bühren.
-
-7
-
-748.132.1
-
-Luftfahrt
-
 2 Ist die Halterin oder der Halter nicht bekannt, so schuldet die Eigentümerin oder
 
 der Eigentümer des Luftfahrzeuges die Gebühren.
@@ -519,7 +524,7 @@ Art. 18
 Veröffentlichung der Gebühren
 
 Die Flugsicherungsgebührentarife werden vom BAZL im Luftfahrthandbuch der
-Schweiz (Aeronautical Information Publication, AIP)40 veröffentlicht.
+Schweiz (Aeronautical Information Publication, AIP)42 veröffentlicht.
 
 2. Abschnitt: Finanzierung der Streckenflugsicherungsdienste
 Art. 19
@@ -534,15 +539,8 @@ Art. 20
 Zuständigkeit für die Finanzierung
 
 Für die Finanzierung der Streckenflugsicherungsdienste ist die Skyguide verantwortlich.
-Art. 21
 
-Streckenflugsicherungsgebühren
-
-1 Für die Benützung der im Luftraum unter der Verantwortung der Schweiz für den
-
-Streckenflug zur Verfügung gestellten Dienste und Anlagen erhebt die Skyguide pro
-Flug eine Streckenflugsicherungsgebühr.
-40
+42
 
 8
 
@@ -550,14 +548,23 @@ Das AIP kann bei der Skyguide, Postfach 23, 8602 Wangen bei Dübendorf kostenpfl
 
 Flugsicherungsdienst. V
 
+Art. 21
+
 748.132.1
 
+Streckenflugsicherungsgebühren
+
+1 Für die Benützung der im Luftraum unter der Verantwortung der Schweiz für den
+
+Streckenflug zur Verfügung gestellten Dienste und Anlagen erhebt die Skyguide pro
+Flug eine Streckenflugsicherungsgebühr.
 2 Sie legt den Gebührentarif fest.
 3 Zur Berechnung der Kosten, die den Flugsicherungsgebühren für die Streckenflüge
 
-zugrunde liegen, erstellt die Skyguide die konsolidierten Berichtstabellen nach den
-Anlagen II und III der Grundsätze der Eurocontrol zur Festsetzung der Erhebungsgrundlage für Streckengebühren und zur Berechnung der Gebührensätze41 und
-übermittelt sie dem BAZL.
+zugrunde liegen, erstellt die Skyguide die konsolidierten Berichtstabellen nach
+Anlage III der Grundsätze der Eurocontrol zur Festsetzung der Erhebungsgrundlage
+für Streckengebühren und zur Berechnung der Gebührensätze43 und übermittelt sie
+dem BAZL.44
 4 Erbringer
 
 einzelner Flugsicherungsdienste innerhalb der Gebührenzone nach
@@ -591,8 +598,25 @@ Gebühr erhoben.
 2 Zur Berechnung der Kosten, die den Flugsicherungsgebühren für die An- und
 
 Abflugsicherung zugrunde liegen, erstellt der Erbringer der Flugverkehrsdienste die
-konsolidierten Berichtstabellen nach den Anhängen II und VI der Verordnung (EG)
-Nr. 1794/2006 und übermittelt sie dem BAZL.
+konsolidierten Berichtstabellen nach den Anhängen II, V, VI und VII der Durchführungsverordnung (EU) Nr. 391/2013 und übermittelt sie dem BAZL.45
+
+43
+44
+45
+
+Die Grundsätze können bei Eurocontrol (Rue de la Fusée 96, 1130 Brüssel, Belgien,
+www.eurocontrol.com) bezogen oder beim BAZL gratis eingesehen werden.
+Fassung gemäss Ziff. I der V vom 13. Jan. 2016, in Kraft seit 1. Febr. 2016
+(AS 2016 313).
+Fassung gemäss Ziff. I der V vom 13. Jan. 2016, in Kraft seit 1. Febr. 2016
+(AS 2016 313).
+
+9
+
+748.132.1
+
+Luftfahrt
+
 3 Erbringer einzelner Flugsicherungsdienste auf Flugplätzen der Kategorie I über-
 
 mitteln dem Erbringer der Flugverkehrsdienste mindestens die erforderlichen Informationen in Form der Berichtstabellen nach Absatz 2. Sie halten sich an die von ihm
@@ -601,17 +625,6 @@ festgelegten Fristen.
 
 verkehrsdienste festgelegt und erhoben. Er kann die Flugplatzhalter mit dem Inkasso
 beauftragen.
-
-41
-
-Die Grundsätze können bei Eurocontrol (Rue de la Fusée 96, 1130 Brüssel, Belgien,
-www.eurocontrol.com) bezogen oder beim BAZL gratis eingesehen werden.
-
-9
-
-748.132.1
-
-Luftfahrt
 
 4. Abschnitt:
 Finanzierung der An- und Abflugsicherungsdienste auf den
@@ -635,7 +648,7 @@ ebenfalls Antrag zu stellen.
 
 betroffenen Kreisen eine Anhörung durchführen und deren Ergebnisse dem Antrag
 beilegen.
-Art. 2742
+Art. 2746
 
 Zuständigkeit für die Finanzierung
 
@@ -653,16 +666,9 @@ Gebühr erhoben.
 
 ze 44, 45 Ziffer iii, 46, 47 Ziffern iii–iv und vi–viii und 48 von Dokument 9082
 «ICAO’s Policies on Charges for Airports and Air Navigations Services» (achte
-Auflage, 2009)43.
-3 Für Ausbildungsflüge und Flüge mit vermindertem Flugsicherungsaufwand kön-
-
-nen reduzierte Gebühren für die An- und Abflugsicherung vorgesehen werden.
-4 Die Gebühren werden von der nach Artikel 27 für die Finanzierung verantwort-
-
-lichen Stelle festgelegt und erhoben. Sie kann Dritte mit dem Inkasso beauftragen.
-
-42
-43
+Auflage, 2009)47.
+46
+47
 
 10
 
@@ -673,9 +679,15 @@ eingesehen werden.
 
 Flugsicherungsdienst. V
 
-Art. 29
-
 748.132.1
+
+3 Für Ausbildungsflüge und Flüge mit vermindertem Flugsicherungsaufwand kön-
+
+nen reduzierte Gebühren für die An- und Abflugsicherung vorgesehen werden.
+4 Die Gebühren werden von der nach Artikel 27 für die Finanzierung verantwort-
+
+lichen Stelle festgelegt und erhoben. Sie kann Dritte mit dem Inkasso beauftragen.
+Art. 29
 
 Finanzhilfen des Bundes für die An- und Abflugsicherung:
 Grundsatz und Bemessung
@@ -686,16 +698,16 @@ auf den Flugplätzen der Kategorie II.
 2 Der Gesamtbetrag der nach diesem Artikel gewährten Finanzhilfen darf die im
 
 Bereich des An- und Abflugsicherungsdienstes bewilligten Kredite aus der Mineralölbesteuerung für das betreffende Jahr nicht übersteigen.
-3 Anträge auf Finanzhilfen sind dem BAZL bis spätestens Ende März für das laufen-
+3 Anträge auf Finanzhilfen sind dem BAZL spätestens am 30. November für das
 
-de Jahr zuzustellen. Dem Antrag beizulegen sind die prognostizierten Kosten und
-Erträge, einschliesslich der Beiträge nach den Artikeln 31 und 34.
+nachfolgende Jahr einzureichen. Dem Antrag beizulegen sind die prognostizierten
+Kosten und Erträge, einschließlich der Beiträge nach den Artikeln 31 und 34.48
 4 Auf Flugplätzen, denen Finanzhilfen nach diesem Artikel gewährt werden, sind die
 
 Gebühren für die An- und Abflugsicherung mindestens auf dem Niveau des letzten
-Jahres vor deren Erhalt festzulegen. Dieser Mindestbetrag wird mindestens alle
-5 Jahre an den Landesindex der Konsumentenpreise angepasst. Vorbehalten bleiben
-Gebührensenkungen aufgrund effektiv nachweisbarer Kostenreduktionen.
+Jahres vor deren Erhalt festzulegen. Gebührensenkungen aufgrund nachweisbarer
+Kostenreduktionen sind jedoch zulässig. Der Mindestbetrag wird mindestens alle
+5 Jahre an den Landesindex der Konsumentenpreise angepasst.49
 5 Das BAZL legt die Finanzhilfen jeweils pro Gebührenzone mittels Verfügung fest.
 
 Die effektiven Beträge pro Gebührenzone werden anhand der Formel in Anhang 3
@@ -705,12 +717,28 @@ berechnet.
 sicherungsdiensten aufgrund besonders komplexer Luftraumstrukturen aus Sicherheitsgründen unentbehrlich ist, vor der Berechnung nach Absatz 5 einen fixen Betrag an Finanzhilfen zuweisen. Dieser Fixbetrag beträgt maximal 30 Prozent der
 nicht durch Gebühren oder Beiträge nach den Artikeln 31 und 34 gedeckten Kosten
 der entsprechenden Gebührenzone.
-7 Ein staatlich beaufsichtigtes Revisionsunternehmen nach Artikel 7 des Revisionsaufsichtsgesetzes vom 16. Dezember 200544 prüft im Auftrag der für die Finanzierung nach Artikel 27 verantwortlichen Stelle die Flugsicherungsrechnung der entsprechenden Gebührenzone.
+7 Ein staatlich beaufsichtigtes Revisionsunternehmen nach Artikel 7 des Revisionsaufsichtsgesetzes vom 16. Dezember 200550 prüft im Auftrag der für die Finanzierung nach Artikel 27 verantwortlichen Stelle die Flugsicherungsrechnung der entsprechenden Gebührenzone.
 8 Zeigt die Abrechnung nach Absatz 7, dass die Finanzhilfe für ein Jahr höher aus-
 
 gefallen ist als die in diesem Jahr nicht durch Gebühren oder Beiträge nach den
 Artikeln 31 und 34 gedeckten Kosten, ist der Differenzbetrag dem Bund zurückzuerstatten.
+
+48
+49
+50
+
+Fassung gemäss Ziff. I der V vom 13. Jan. 2016, in Kraft seit 1. Febr. 2016
+(AS 2016 313).
+Fassung gemäss Ziff. I der V vom 13. Jan. 2016, in Kraft seit 1. Febr. 2016
+(AS 2016 313).
+SR 221.302
+
+11
+
+748.132.1
 Art. 30
+
+Luftfahrt
 
 Finanzhilfen des Bundes für die An- und Abflugsicherung:
 Zahlungsempfänger
@@ -719,16 +747,7 @@ Zahlungsempfänger
 2 Er stellt dem BAZL auf Verlangen sämtliche für die Festlegung der Finanzhilfe
 erforderlichen Angaben zu.
 
-44
-
-SR 221.302
-
-11
-
-748.132.1
 Art. 31
-
-Luftfahrt
 
 Beteiligung anderer öffentlicher Körperschaften sowie Privater an
 den Kosten für die An- und Abflugsicherung
@@ -747,12 +766,9 @@ Befreiung von den Streckenflugsicherungsgebühren
 
 folgende Flüge müssen keine Streckenflugsicherungsgebühren entrichtet
 werden:
-a.
-
-Flüge nach Artikel 9 Absatz 1 der Verordnung (EG) Nr. 1794/200645; diese
-Gebührenbefreiung beschränkt sich für Such- und Rettungsflüge auf Flüge
-gemäss der Verordnung vom 7. November 200146 über den Such- und Rettungsdienst der zivilen Luftfahrt (VSRL);
-
+a.51 Flüge nach Artikel 10 Absatz 1 der Durchführungsverordnung (EU)
+Nr. 391/2013; diese Gebührenbefreiung beschränkt sich für Such- und Rettungsflüge auf Flüge gemäss der Verordnung vom 7. November 200152 über
+den Such- und Rettungsdienst der zivilen Luftfahrt (VSRL);
 b.
 
 Flüge, die ausschliesslich zum Zweck der Kontrolle oder Vermessung von
@@ -772,7 +788,21 @@ Schweiz Gegenrecht erhält.
 3 Das BAZL befreit Flüge für humanitäre Zwecke von den Streckenflugsicherungs-
 
 gebühren.
+
+51
+52
+
+12
+
+Fassung gemäss Ziff. I der V vom 13. Jan. 2016, in Kraft seit 1. Febr. 2016
+(AS 2016 313).
+SR 748.126.1
+
+Flugsicherungsdienst. V
+
 Art. 33
+
+748.132.1
 
 Befreiung von den An- und Abflugsicherungsgebühren
 
@@ -780,31 +810,16 @@ Für die folgenden Flüge müssen keine An- und Abflugsicherungsgebühren entric
 werden:
 a.
 
-45
-46
-
-12
-
 Flüge, die ausschliesslich zur Beförderung folgender Personen in offizieller
 Mission durchgeführt werden, wenn der entsprechende Status im Flugplan
 vermerkt ist:
 1. herrschende Monarchinnen und Monarchen und ihre unmittelbaren Familienangehörige,
-Gemäss Ziff. 5 des Anhangs des Abk. vom 21. Juni 1999 zwischen der Schweizerischen
-Eidgenossenschaft und der Europäischen Gemeinschaft über den Luftverkehr.
-SR 748.126.1
-
-Flugsicherungsdienst. V
-
-2.
-
-748.132.1
-
-Staatschefinnen und -chefs, Regierungschefinnen und -chefs und zur
+2. Staatschefinnen und -chefs, Regierungschefinnen und -chefs und zur
 Regierung gehörende Ministerinnen und Minister;
 
 b.
 
-Such- und Rettungsflüge gemäss der VSRL47;
+Such- und Rettungsflüge gemäss der VSRL53;
 
 c.
 
@@ -829,18 +844,36 @@ Buchstabe c von den Streckenflugsicherungsgebühren befreit sind, werden auf der
 Basis der anfallenden Grenzkosten abgegolten.
 
 6. Abschnitt: Festlegung und Genehmigung der Gebührentarife
+Art. 34a54
+
+Flugplätze der Kategorie I
+
+Die Festlegung und die Genehmigung der Gebührentarife für Flugplätze der Kategorie I richten sich nach der Durchführungsverordnung (EU) Nr. 391/2013.
+
+53
+54
+
+SR 748.126.1
+Eingefügt durch Ziff. I der V vom 13. Jan. 2016, in Kraft seit 1. Febr. 2016
+(AS 2016 313).
+
+13
+
+748.132.1
 Art. 35
 
-Anhörung zu den Gebühren für die An- und Abflugsicherung
+Luftfahrt
 
-1 Die für die Festlegung der Gebühr zuständige Stelle hört die direkt betroffenen
+Flugplätze der Kategorie II: Anhörung zu den Gebühren für die Anund Abflugsicherung55
 
-Flugplatznutzer oder deren Verbände mündlich oder schriftlich zu den Gebührentarifen für die An- und Abflugsicherung an.
+1 Die für die Festlegung der Gebühr für Flugplätze der Kategorie II zuständige Stelle
+hört die direkt betroffenen Flugplatznutzer oder deren Verbände mündlich oder
+schriftlich zu den Gebührentarifen für die An- und Abflugsicherung an.56
 2 Sie
 
 informiert die Flugplatznutzer spätestens vier Monate vor dem geplanten
 Inkrafttreten im Informations-Zirkular für die Luftfahrt (Aeronautical Information
-Circular, AIC)48 über die beabsichtigte Gebühr, die Modalitäten der Anhörung und
+Circular, AIC)57 über die beabsichtigte Gebühr, die Modalitäten der Anhörung und
 die Bezugsquelle des Anhörungsdossiers.
 
 3 Das Anhörungsdossier beinhaltet mindestens Angaben zu den Kostengrundlagen
@@ -852,26 +885,13 @@ von mindestens einem Monat nach AIC-Publikationsdatum zu gewähren. Bei einer
 mündlichen Anhörung ist das Anhörungsdossier spätestens zwei Wochen vor der
 Anhörungsveranstaltung zur Verfügung zu stellen. Den Teilnehmenden ist ein
 Protokoll zur Verfügung zu stellen.
-
-47
-48
-
-SR 748.126.1
-Das AIC kann bei der Skyguide bezogen werden (www.skyguide.ch oder Postfach 23,
-8602 Wangen bei Dübendorf)
-
-13
-
-748.132.1
 Art. 36
 
-Luftfahrt
+Flugplätze der Kategorie II: Genehmigung der An- und Abflugsicherungsgebührentarife58
 
-Genehmigung der An- und Abflugsicherungsgebührentarife
+1 Das UVEK wendet bei der Genehmigung der Gebührentarife für die Flugplätze der
 
-1 Das UVEK wendet bei der Genehmigung der Gebührentarife sinngemäss Arti-
-
-kel 15 des Preisüberwachungsgesetzes vom 20. Dezember 198549 an.
+Kategorie II sinngemäss Artikel 15 des Preisüberwachungsgesetzes vom 20. Dezember 198559 an.60
 2 Die für die Festlegung der Gebühr zuständige Stelle reicht den Antrag mit Begrün-
 
 dung spätestens zweieinhalb Monate vor dem geplanten Inkrafttreten beim BAZL
@@ -879,6 +899,16 @@ zuhanden des UVEK ein.
 3 Der Antrag muss sämtliche Angaben und Unterlagen enthalten, die für eine Beur-
 
 teilung der Gebührenhöhe erforderlich sind, insbesondere:
+
+55
+56
+57
+58
+59
+60
+
+14
+
 a.
 
 die Nachweise der Kosten und Erträge der Flugsicherungsdienste;
@@ -890,6 +920,22 @@ das geplante Verkehrsvolumen;
 c.
 
 die Stellungnahmen der angehörten Anspruchsgruppen.
+
+Fassung gemäss Ziff. I der V vom 13. Jan. 2016, in Kraft seit 1. Febr. 2016
+(AS 2016 313).
+Fassung gemäss Ziff. I der V vom 13. Jan. 2016, in Kraft seit 1. Febr. 2016
+(AS 2016 313).
+Das AIC kann bei der Skyguide bezogen werden (www.skyguide.ch oder Postfach 23,
+8602 Wangen bei Dübendorf)
+Fassung gemäss Ziff. I der V vom 13. Jan. 2016, in Kraft seit 1. Febr. 2016
+(AS 2016 313).
+SR 942.20
+Fassung gemäss Ziff. I der V vom 13. Jan. 2016, in Kraft seit 1. Febr. 2016
+(AS 2016 313).
+
+Flugsicherungsdienst. V
+
+748.132.1
 
 4 In Bezug auf die Stellungnahmen der von den Gebühren betroffenen Kreise ist
 
@@ -925,19 +971,9 @@ kehrsdienstes für seine Leistungen Rechnung.
 
 BAZL stellt dem Erbringer des Flugverkehrsdienstes Rechnung für seine
 Aufwendungen im Bereich der Aufsicht und im Bereich der Organisation des Flugsicherungsdienstes einschliesslich der Festlegung der Luftraumstruktur, soweit diese
-
-49
-
-14
-
-SR 942.20
-
-Flugsicherungsdienst. V
-
-748.132.1
-
 Aufwendungen nicht über Gebühren nach der Verordnung vom 28. September
-200750 über die Gebühren des Bundesamtes für Zivilluftfahrt abgedeckt sind.
+200761 über die Gebühren des Bundesamtes für Zivilluftfahrt abgedeckt sind.
+
 3 Der Erbringer des zivilen Flugwetterdienstes sowie das BAZL geben dem Erbrin-
 
 ger des Flugverkehrsdienstes innerhalb der von ihm festgelegten Frist die voraussichtlichen Kosten für ihre Leistungen bekannt.
@@ -953,6 +989,17 @@ Erbringer des Flugverkehrsdienstes
 
 lichen Stelle für seine Leistungen Rechnung. Im Streitfall erlässt er darüber eine
 Verfügung.
+
+61
+
+SR 748.112.11
+
+15
+
+748.132.1
+
+Luftfahrt
+
 2 Er gibt der für die Finanzierung verantwortlichen Stellen innerhalb der von ihr
 
 festgelegten Frist die voraussichtlichen Kosten für seine Leistungen bekannt.
@@ -965,7 +1012,7 @@ Art. 40
 Das BAZL erstellt jährlich die schweizerische Flugsicherungsrechnung. Diese bietet
 eine Übersicht über die gesamten Kosten und Erträge der im schweizerischen Luftraum angebotenen Flugsicherungsdienste. Die für die Finanzierung der Flugsicherungsdienste verantwortlichen Stellen übermitteln dem BAZL die nötigen Informationen.
 
-4. Kapitel:51
+4. Kapitel:62
 Aufzeichnung von Hintergrundgesprächen bei der Flugsicherung
 Art. 40a
 
@@ -974,25 +1021,10 @@ Verantwortung und Einsatzgebiet
 1 Der Erbringer der Flugverkehrsdienste für den zivilen Verkehr kann für die Zwe-
 
 cke der Untersuchung von Flugunfällen und schweren Vorfällen nach Artikel 1 der
-Verordnung vom 23. November 199452 über die Untersuchung von Flugunfällen und
+Verordnung vom 23. November 199463 über die Untersuchung von Flugunfällen und
 schweren Vorfällen mit einem dafür geeigneten System (Ambient Voice Recording
 Equipment, AVRE) bei den Flugverkehrsstellen Hintergrundgespräche und
 -geräusche aufzeichnen.
-50
-51
-52
-
-SR 748.112.11
-Eingefügt durch Ziff. I der V vom 14. Juni 2013, in Kraft seit 1. Juli 2013
-(AS 2013 1919).
-SR 748.126.3
-
-15
-
-748.132.1
-
-Luftfahrt
-
 2 Er führt die mit dem AVRE erstellte Datensammlung und ist das für den Daten-
 
 schutz verantwortliche Organ.
@@ -1013,7 +1045,20 @@ Stelle als betroffene Fluglotsin oder betroffener Fluglotse in Kenntnis setzen.
 2 Er informiert seine Mitarbeiterinnen und Mitarbeiter über Änderungen des An-
 
 wendungsbereichs des Aufzeichnungssystems.
+62
+63
+
+16
+
+Eingefügt durch Ziff. I der V vom 14. Juni 2013, in Kraft seit 1. Juli 2013
+(AS 2013 1919).
+SR 748.126.3
+
+Flugsicherungsdienst. V
+
 Art. 40c
+
+748.132.1
 
 Verfügbarkeit und Aufbewahrungsdauer der Aufzeichnungen
 
@@ -1058,12 +1103,6 @@ Er gibt die Stelle dem BAZL und der SUST bekannt.
 2 Die Vertrauensstelle ist eine neutrale Ansprech- und Vermittlungsstelle für Fragen
 
 zum AVRE.
-16
-
-Flugsicherungsdienst. V
-
-748.132.1
-
 3 Sie vermittelt im Falle eines Auswertungsverfahrens zwischen dem Erbringer der
 
 Flugverkehrsdienste und den betroffenen Fluglotsinnen und Fluglotsen.
@@ -1081,6 +1120,13 @@ Flugzeuge oder Stellen vom Flugunfall oder schweren Vorfall betroffen sind.
 3 Die betroffenen Fluglotsinnen und Fluglotsen können sich bei Verfahrenshandlun-
 
 gen von einem Vertreter ihres Personalverbandes begleiten lassen.
+
+17
+
+748.132.1
+
+Luftfahrt
+
 4 Der Erbringer der Flugverkehrsdienste ist verpflichtet, die Auswertungsarbeiten
 
 der SUST in technischer Hinsicht zu unterstützen. Er stellt dazu bei Bedarf und im
@@ -1123,12 +1169,6 @@ d.
 
 das Führen von Protokollen zur Nachvollziehbarkeit sämtlicher Veränderungen am System sowie an dessen Aufzeichnungen;
 
-17
-
-748.132.1
-
-Luftfahrt
-
 e.
 
 die Zugriffsberechtigungen im Falle eines Flugunfalls oder schweren Vorfalls;
@@ -1151,7 +1191,14 @@ Vertraulichkeit
 Personen, die mit der Installation, der Wartung, dem Betrieb, der Auswertung und
 der Löschung von Aufzeichnungen des AVRE befasst sind, haben alle daraus gewonnenen Informationen und Randdaten, insbesondere Aussagen und Inhalte aus
 Abhörungen, vertraulich zu behandeln.
+
+18
+
+Flugsicherungsdienst. V
+
 Art. 40i
+
+748.132.1
 
 Berichterstattung
 
@@ -1168,9 +1215,6 @@ Art. 40k
 Strafbestimmungen
 
 Nach Artikel 91 Absatz 1 Buchstabe i LFG wird bestraft, wer:
-
-18
-
 a.
 
 Aufzeichnungen manipuliert;
@@ -1188,30 +1232,40 @@ d.
 
 die Vorschriften zu den technischen oder den organisatorischen Schutzmassnahmen missachtet.
 
-Flugsicherungsdienst. V
-
-748.132.1
-
-5. Kapitel:53 Übergangsbestimmungen
+5. Kapitel:64 Übergangsbestimmungen
 Art. 41
 1 Sämtliche Flugplätze der Kategorie II, auf denen für die An- und Abflugsicherung
 
-die Skyguide oder eine unter ihrer Verantwortung operierende Gesellschaft zuständig ist, bilden bis am 31. Dezember 2015 eine gemeinsame Gebührenzone. In Abweichung von Artikel 27 ist innerhalb dieser Gebührenzone die Skyguide für die
+die Skyguide oder eine unter ihrer Verantwortung operierende Gesellschaft zuständig ist, bilden bis am 31. Dezember 2016 eine gemeinsame Gebührenzone. In Abweichung von Artikel 27 ist innerhalb dieser Gebührenzone die Skyguide für die
 Finanzierung der An- und Abflugsicherungsdienste verantwortlich. In Abweichung
-von Artikel 30 werden bis am 31. Dezember 2015 die dieser Gebührenzone zugewiesenen Beträge nach Artikel 29 als Abgeltung der Skyguide ausbezahlt. Das
-BAZL schliesst zu diesem Zweck mit der Skyguide eine Abgeltungsvereinbarung.
+von Artikel 30 werden bis am 31. Dezember 2016 die dieser Gebührenzone zugewiesenen Beträge nach Artikel 29 als Abgeltung der Skyguide ausbezahlt. Das
+BAZL schließt zu diesem Zweck mit der Skyguide eine Abgeltungsvereinbarung.65
 2 Bis am 31. Dezember 2015 kann das UVEK auf Antrag der Skyguide in Abwei-
 
 chung von Artikel 11 Quersubventionierungen von der Flugplatzkategorie I zugunsten der gemeinsamen Gebührenzone nach Absatz 1 zulassen. Vor Antragstellung
 sind die auf den Landesflughäfen betroffenen Nutzer oder deren Interessenvertretungen zu konsultieren.
-3 Die Skyguide kann bis am 31. Dezember 2015 die An- und Abflugsicherungsge-
+
+64
+65
+
+Usprünglich: 4. Kap. Fassung gemäss Ziff. I der V vom 29. Juni 2011, in Kraft seit
+1. Aug. 2011 (AS 2011 3503).
+Fassung gemäss Ziff. I der V vom 13. Jan. 2016, in Kraft seit 1. Febr. 2016
+(AS 2016 313).
+
+19
+
+748.132.1
+
+Luftfahrt
+
+3 Die Skyguide kann bis am 31. Dezember 2025 die An- und Abflugsicherungsge-
 
 bühren auf den Flugplätzen der Kategorie I für Flugzeuge bis zu einem maximalen
-Abfluggewicht von 30 Tonnen in Abweichung von Anhang V der Verordnung (EG)
-Nr. 1794/2006 festlegen.
+Abfluggewicht von 30 Tonnen in Abweichung von Anhang V der Durchführungsverordnung (EU) Nr. 391/2013 festlegen.66
 4 Das BAZL erstellt die schweizerische Flugsicherungsrechnung (Art. 40) erstmals
 
-für das Jahr 2016.
+für das Jahr 2017.67
 Art. 42
 
 Aufhebung bisherigen Rechts
@@ -1219,15 +1273,15 @@ Aufhebung bisherigen Rechts
 Es werden aufgehoben:
 a.
 
-die Verordnung vom 18. Mai 198854 über den Flugsicherungsdienst;
+die Verordnung vom 18. Mai 198868 über den Flugsicherungsdienst;
 
 b.
 
-die Verordnung vom 10. September 198655 über die Erhebung der Eidgenössischen Flugsicherungsgebühr;
+die Verordnung vom 10. September 198669 über die Erhebung der Eidgenössischen Flugsicherungsgebühr;
 
 c.
 
-die Verordnung vom 23. August 198956 über die Errichtung von Flugbeschränkungsgebieten um Militärflugplätze.
+die Verordnung vom 23. August 198970 über die Errichtung von Flugbeschränkungsgebieten um Militärflugplätze.
 
 Art. 43
 
@@ -1236,24 +1290,27 @@ Inkrafttreten
 1 Diese Verordnung tritt am 1. Januar 1996 in Kraft.
 2 Artikel 12 gilt bis zum 31. März 2020.
 
-53
-54
-55
-56
+66
+67
+68
+69
+70
 
-Usprünglich: 4. Kap. Fassung gemäss Ziff. I der V vom 29. Juni 2011, in Kraft seit
-1. Aug. 2011 (AS 2011 3503).
+20
+
+Fassung gemäss Ziff. I der V vom 13. Jan. 2016, in Kraft seit 1. Febr. 2016
+(AS 2016 313).
+Fassung gemäss Ziff. I der V vom 13. Jan. 2016, in Kraft seit 1. Febr. 2016
+(AS 2016 313).
 [AS 1988 940, 1992 2399]
 [AS 1986 1683]
 [AS 1989 1761]
 
-19
-
 748.132.1
 
-Luftfahrt
+Flugsicherungsdienst. V
 
-Anhang 157
+Anhang 171
 (Art. 2 Abs. 2)
 
 Flugsicherungsaufgaben der Skyguide
@@ -1294,9 +1351,7 @@ Alarmdienst
 3.1 Alarmdienst und Unterstützung der AIS-Aerodrome
 Units in dieser Funktion
 
-57
-
-20
+71
 
 4
 
@@ -1329,11 +1384,15 @@ von der MeteoSchweiz festgelegter Geräte.
 Ursprünglich: Anhang. Eingefügt durch Ziff. II der V vom 24. Jan. 2001, in Kraft seit
 1. Jan. 2001 (AS 2001 514).
 
-Flugsicherungsdienst. V
+21
+
+748.132.1
 
 10 Flugverfahrensberechnungsdienst
 
-748.132.1
+22
+
+Luftfahrt
 
 Regelmässige Prüfung von Strecken-,
 An- und Abflugverfahren nach Instrumentenflugregeln sowie deren Erarbeitung und
@@ -1342,13 +1401,11 @@ operationellen Bedürfnis entspricht und die
 Flugverkehrsleitdienste von Skyguide oder in
 ihrem Auftrag erbracht werden. In Zweifelsfällen entscheidet das BAZL.
 
-21
-
 748.132.1
 
-Luftfahrt
+Flugsicherungsdienst. V
 
-Anhang 258
+Anhang 272
 (Art. 22 und 25)
 
 Flugplatzkategorien
@@ -1365,9 +1422,7 @@ Landesflughafen Zürich.
 Kategorie II
 Die folgenden Flugplätze fallen unter die Kategorie II nach Artikel 25:
 
-58
-
-22
+72
 
 a.
 
@@ -1404,11 +1459,13 @@ Regionalflugplatz St. Gallen-Altenrhein.
 Eingefügt durch Ziff. II der V vom 29. Juni 2011, in Kraft seit 1. Aug. 2011
 (AS 2011 3503).
 
+23
+
 748.132.1
 
-Flugsicherungsdienst. V
+Luftfahrt
 
-Anhang 359
+Anhang 373
 (Art. 29 Abs. 5)
 
 Formel zur Verteilung der Finanzhilfen des Bundes
@@ -1447,15 +1504,9 @@ Bereich der Flugsicherungsdienste, wird der Differenzbetrag anteilsmässig,
 d.h. auf der Grundlage der oben stehenden Formel, auf die übrigen Flugplätze aufgeteilt, die Finanzhilfe beantragt haben und bei denen aufgrund der
 ersten Zuteilung dieser Hilfe noch Unterdeckungen bestehen.
 
-59
-
-Eingefügt durch Ziff. II der V vom 29. Juni 2011, in Kraft seit 1. Aug. 2011
-(AS 2011 3503).
-
-23
-
-748.132.1
+73
 
 24
 
-Luftfahrt
+Eingefügt durch Ziff. II der V vom 29. Juni 2011, in Kraft seit 1. Aug. 2011
+(AS 2011 3503).
