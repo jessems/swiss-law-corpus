@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "811.111"
 title: "Ausführungsbestimmungen über das Wartegeld für Hebammen"
 lang: "de"
-version: "2002-07-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/811.111/versions/696/show_as_json"
+version: "2016-02-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/811.111/versions/1034/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13022"
 format: "lexwork"
 ---
@@ -13,11 +13,11 @@ format: "lexwork"
 
 Ausführungsbestimmungen<br>über das Wartegeld für Hebammen
 
-vom 11.08.1992 (Stand 01.07.2002)
+vom 11.08.1992 (Stand 01.02.2016)
 
 Der Regierungsrat des Kantons Obwalden,
 
-gestützt auf Artikel 8 des Gesundheitsgesetzes vom 20. Oktober 1991[^1] sowie Artikel 28 der Verordnung über die Berufe der Gesundheitspflege vom 24. Oktober 1991[^2],
+gestützt auf Artikel 8 und Artikel ​81 Absatz 9 des Gesundheitsgesetzes vom 3. Dezember 2015[^1], \*
 
 beschliesst:
 
@@ -37,7 +37,8 @@ Ursprüngliche Fundstelle: OGS 1993, 48
 
 geändert durch
 
-- Nachtrag vom 27. Mai 2002, in Kraft seit 1. Juli 2002 (OGS 2002, 21)
+- Nachtrag vom 27. Mai 2002, in Kraft seit 1. Juli 2002 (OGS 2002, 21),
+- Gesundheitsgesetz vom 3. Dezember 2015 (OGS 2015, 64), in Kraft seit 1. Februar 2016 (OGS 2016, 1); Botschaft und Antrag des Regierungsrats vom 16. Juni 2015, Sitzungen des Kantonsrats vom 22. Oktober und 3. Dezember 2015 (22.15.03)
 
 OGS 1993, 48
 
@@ -47,13 +48,14 @@ OGS 1993, 48
 |---|---|---|---|---|
 | 11.08.1992 | 01.01.1992 | Erlass | Erstfassung | OGS 1993, 48 |
 | 27.05.2002 | 01.07.2002 | Art. 1 | totalrevidiert | OGS 2002, 21 |
+| 03.12.2015 | 01.02.2016 | Ingress | geändert | OGS 2015, 64 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 11.08.1992 | 01.01.1992 | Erstfassung | OGS 1993, 48 |
+| Ingress | 03.12.2015 | 01.02.2016 | geändert | OGS 2015, 64 |
 | Art. 1 | 27.05.2002 | 01.07.2002 | totalrevidiert | OGS 2002, 21 |
 
 [^1]: GDB 810.1
-[^2]: GDB 811.11
