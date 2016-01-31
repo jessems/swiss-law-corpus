@@ -3,13 +3,13 @@ jurisdiction: "AI"
 number: "412.012"
 title: "Landesschulkommissionsbeschluss zur Gymnasialverordnung"
 lang: "de"
-version: "2014-08-01"
-source: "https://www.lexfind.ch/tolv/5566/de"
+version: "2016-02-01"
+source: "https://www.lexfind.ch/tolv/5567/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1475"
 format: "pdf"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – August 2014
+Gesetzessammlung Appenzell I. Rh. – Januar 2016
 1
 
 412.012
@@ -24,6 +24,8 @@ Art. 29 der Gymnasialverordnung vom 30. November 1998 (GymV),
 beschliesst:
 
 I. Fortbildung der Lehrer
+
+Art. 1
 1
 
 Die Lehrpersonen des Gymnasiums St. Antonius, Appenzell sind zur fachlichen
@@ -55,10 +57,10 @@ Die Teilnahme an Fortbildungskursen unterliegt der Genehmigung durch die Schulle
 Entsprechende Gesuche sind der Schulleitung möglichst frühzeitig einzureichen.
 
 1 Mit Revisionen vom 22. August 2007, 28. November 2007, 27. August 2008, 17. Dezember 2008,
-18. März 2009, 28. Oktober 2009, 13. Januar 2010, 30. März 2010, 22. Juni 2011, 20. Juni 2012 und
-26. Februar 2014.
+18. März 2009, 28. Oktober 2009, 13. Januar 2010, 30. März 2010, 22. Juni 2011, 20. Juni 2012,
+26. Februar 2014 und 20. Januar 2016.
 
-Gesetzessammlung Appenzell I. Rh. – August 2014
+Gesetzessammlung Appenzell I. Rh. – Januar 2016
 
 412.012
 
@@ -82,69 +84,65 @@ Die Schule übernimmt auf ihre Rechnung
 a) das Kursgeld;
 b) Reiseentschädigung sowie Kost und Logis gemäss den kantonalen Ansätzen
 für Lehrpersonen.
+II. Bildungssemester der Lehrpersonen
 
-II. Bildungsurlaub der Lehrpersonen
-
-Art. 5
+Art. 51
 1
 
-Der Bildungsurlaub ist eine befristete und besoldete Freistellung von Lehrpersonen
-mit längerer Unterrichtspraxis für die intensive, auf die Bedürfnisse der Lehrpersonen und der Schule ausgerichtete Fortbildung.
+Das Bildungssemester ist eine befristete und besoldete Freistellung von Lehrpersonen mit längerer Unterrichtspraxis. Es bezweckt die intensive Förderung der persönlichen Fähigkeiten, welche im Zusammenhang mit dem Berufsauftrag stehen,
+sowie die an die Bedürfnisse der Schule ausgerichtete Fortbildung.
 2
 
-Die Lehrperson kann sich in dieser Zeit intensiv mit der eigenen Berufspraxis auseinandersetzen. Zusätzlich können erwerbt werden:
-a) Kenntnisse über neue Unterrichtsinhalte und -methoden;
-b) Wissen über sich wandelnde Auffassungen im Bereich der Erziehung und Bildung;
-c) Erfahrungen in der Wirtschafts- und Arbeitswelt.
+Die Schulleitung kann zum Ausbildungsprogramm Vorgaben machen.
+
 3
 
-Bei Vorliegen der unter Art. 6 dieses Beschlusses genannten Voraussetzungen
-kann eine Lehrperson in der Regel zweimal einen besoldeten Urlaub von höchstens
-sechs Monaten Dauer beanspruchen. Ein Bildungsurlaub ist üblicherweise zusammenhängend zu beziehen.
-Art. 61
+Das Bildungssemester dauert höchstens sechs Monate und ist in der Regel zusammenhängend zu beziehen.
+Art. 62
 1
 
-Die Gewährung eines ersten Bildungsurlaubs setzt eine Lehrtätigkeit im Umfange
-von mindestens 80 % eines Vollpensums während einer Dauer von zehn Jahren,
-davon mindestens fünf Jahren im Kanton, voraus.
+Die Gewährung des Bildungssemesters setzt eine Lehrtätigkeit im Umfange von
+mindestens 50% eines Vollpensums während einer Dauer von zehn Jahren, davon
+mindestens fünf Jahre im Kanton, voraus.
 2
 
-Der zweite Bildungsurlaub wird frühestens zehn Jahre nach dem ersten gewährt.
-Die oberste Altersgrenze für einen Bildungsurlaub ist 60 Jahre.
-
-1 Ergänzt (Abs. 5) durch LdsKB vom 26. Februar 2014 (Inkrafttreten: 1. August 2014).
-
-Gesetzessammlung Appenzell I. Rh. – August 2014
+Die oberste Altersgrenze für den Bezug eines Bildungssemesters ist das vollendete 58. Altersjahr.
 3
 
-412.012
-
-3
-
-Lehrpersonen mit einer Lehrtätigkeit zwischen 50 % und 80 % eines Vollpensums
-können frühestens nach 15 Dienstjahren einen Bildungsurlaub beziehen.
-4
-
-Ein Jahr vor Antreten eines Bildungsurlaubs ist von der Landesschulkommission
+Ein Jahr vor Antreten des Bildungssemesters ist von der Landesschulkommission
 der Grundsatzentscheid über einen beantragten Urlaub zu fällen; spätestens ein
-halbes Jahr vor Antritt des Urlaubs muss der Landesschulkommission das konkrete
-Programm vorliegen. Es hat zu enthalten:
+halbes Jahr vor Antritt des Bildungssemesters muss der Landesschulkommission
+das konkrete Programm vorliegen. Es hat zu enthalten:
+1 Abgeändert durch LdsKB vom 20. Januar 2016 (Inkrafttreten: 1. Februar 2016).
+2 Ergänzt (Abs. 5) durch LdsKB vom 26. Februar 2014 (Inkrafttreten: 1. August 2014). Abgeändert
+durch LdsKB vom 20. Januar 2016 (Inkrafttreten: 1. Februar 2016).
+
+Gesetzessammlung Appenzell I. Rh. – Januar 2016
+3
+
 a)
 b)
 c)
 
+412.012
+
 die Stellvertretungsregelung;
 das Programm;
-die Stellungnahme der Schulleitung.
+die schriftliche Stellungnahme der Schulleitung.
 
+4
+
+Am Gymnasium kann üblicherweise pro Schulhalbjahr nur eine Lehrperson ein
+Bildungssemester beziehen; bei mehreren Bewerbungen entscheidet in der Regel
+das Dienstalter über die Reihenfolge.
 5
 
-Am Gymnasium kann üblicherweise pro Semester nur eine Lehrperson einen Bildungsurlaub einziehen; bei mehreren Bewerbungen entscheidet in der Regel die
-Reihenfolge des Dienstalters.
-Art. 7
+Bereits bezogene Bildungssemester werden angerechnet.
+Art. 71
+
 1
 
-Der Lohnanspruch für die Dauer des Bildungsurlaubs errechnet sich aus dem
+Der Lohnanspruch für die Dauer des Bildungssemesters errechnet sich aus dem
 durchschnittlichen Pensum der letzten fünf Jahre.
 2
 
@@ -156,47 +154,39 @@ b) Kinderzulagen.
 Über die Ausrichtung von Entschädigungen an Kurskosten und Spesen entscheidet die Landesschulkommission.
 4
 
-Der Fortbildungsurlaub darf nicht zu zusätzlichen Nebeneinkünften führen.
-Art. 8
+Das Bildungssemester darf nicht zu zusätzlichen Nebeneinkünften führen.
+Art. 82
 
 1
 
-Wer vor Ablauf von fünf Jahren nach dem Bezug eines besoldeten Bildungsurlaubes die Stelle kündigt, hat die entsprechenden Kosten (Kursgeldbeitrag und Kosten
-für die Anstellung einer Aushilfe) anteilmässig zurückzuerstatten, nämlich:
-im 1. Jahr
-im 2. Jahr
-im 3. Jahr
-im 4. Jahr
-im 5. Jahr
-
-100 %
-80 %
-60 %
-40 %
-20 %
-
+Wer vor Ablauf von drei Jahren nach dem Bezug eines besoldeten Bildungssemesters die Stelle kündigt, hat die entstandenen Kosten anteilsmässig zurückzuerstatten, nämlich:
+im 1. Jahr 100%;
+im 2. Jahr 60%;
+im 3. Jahr 30%
+der eigenen Nettolohnkosten während der Freistellung für das Bildungssemester.
 2
 
 Bei Nichterfüllung des Programms müssen diese Kosten anteilmässig gemäss
 Entscheid der Landesschulkommission zurückerstattet werden.
-Art. 9
-Am Ende des Bildungsurlaubs ist der Schulleitung ein schriftlicher Schlussbericht
-zuhanden der Landesschulkommission einzureichen, der wenigstens folgende Angaben enthalten muss:
-a) Bestätigungen für das durchgeführte Detailprogramm;
-b) Aussage über das Erreichen der Ziele des Urlaubes;
+Art. 93
+Am Ende des Bildungssemesters ist der Schulleitung ein schriftlicher Schlussbericht
+einzureichen und der Landesschulkommission zu präsentieren. Er muss mindestens folgende Angaben enthalten:
+a) Bestätigung für das durchgeführte Detailprogramm;
+b) Aussage über das Erreichen der Ziele des Bildungssemesters;
+c) zu erwartende Auswirkungen auf die eigene Schulpraxis;
+1 Abgeändert (Abs. 1 und 4) durch LdsKB vom 20. Januar 2016 (Inkrafttreten: 1. Februar 2016).
+2 Abgeändert (Abs. 1) durch LdsKB vom 20. Januar 2016 (Inkrafttreten: 1. Februar 2016).
+3 Abgeändert durch LdsKB vom 20. Januar 2016 (Inkrafttreten: 1. Februar 2016).
 
-Gesetzessammlung Appenzell I. Rh. – August 2014
+Gesetzessammlung Appenzell I. Rh. – Januar 2016
 
 412.012
 
-c)
 d)
 
 4
 
-zu erwartende Auswirkungen auf die eigene Schulpraxis;
-allfällige Lehren und Konsequenzen für Urlaube weiterer Lehrpersonen.
-
+allfällige Lehren und Konsequenzen für Bildungssemester weiterer Lehrpersonen.
 III. Aufnahme in das Gymnasium
 
 A. Aufnahme in die erste Gymnasialklasse
@@ -236,7 +226,7 @@ Herbstferien an die Sekundarschule zu versetzen.
 1 Abgeändert (Abs. 1) durch LdsKB vom 28. November 2007 und 13. Januar 2010 (Inkrafttreten:
 1. August 2010).
 
-Gesetzessammlung Appenzell I. Rh. – August 2014
+Gesetzessammlung Appenzell I. Rh. – Januar 2016
 5
 
 412.012
@@ -292,7 +282,7 @@ Sekundarschule zu versetzen.
 2 Abgeändert durch LdsKB vom 28. November 2007. Abgeändert durch LdsKB vom 17. Dezember
 2008 (Inkrafttreten: 1. Januar 2009).
 
-Gesetzessammlung Appenzell I. Rh. – August 2014
+Gesetzessammlung Appenzell I. Rh. – Januar 2016
 
 412.012
 
@@ -337,15 +327,14 @@ Absenz muss darauf eingetragen und bei Unmündigkeit von den Inhabern der elterl
 
 Über jede Absenz muss die Schule sofort orientiert werden.
 
-3
-
-Die Absenzen werden im Zeugnis eingetragen; die Zählung erstreckt sich fortlaufend auf die jeweilige Zeugnisperiode.
-
-Gesetzessammlung Appenzell I. Rh. – August 2014
+Gesetzessammlung Appenzell I. Rh. – Januar 2016
 7
 
 412.012
 
+3
+
+Die Absenzen werden im Zeugnis eingetragen; die Zählung erstreckt sich fortlaufend auf die jeweilige Zeugnisperiode.
 Art. 23
 1
 
@@ -393,17 +382,16 @@ für das Klassenbuch trägt.
 
 Das Klassenbuch ist auf dem Lehrerpult des Klassenzimmers zu deponieren.
 
-3
-
-Der Klassenbuchführer trägt darin sämtliche Aufgaben, Prüfungen und speziellen
-Arbeitsaufträge ein.
-
-Gesetzessammlung Appenzell I. Rh. – August 2014
+Gesetzessammlung Appenzell I. Rh. – Januar 2016
 
 412.012
 
 8
 
+3
+
+Der Klassenbuchführer trägt darin sämtliche Aufgaben, Prüfungen und speziellen
+Arbeitsaufträge ein.
 Art. 28
 1
 
@@ -449,17 +437,16 @@ Art. 31
 
 Die Lektionen (37 - 38 Lektionen pro Woche) sind möglichst gleichmässig auf neun
 Schulhalbtage zu verteilen.
-2
-
-Der Mittwochnachmittag ist in der Regel schulfrei zu halten.
-
 1 Eingefügt durch LdsKB vom 22. Juni 2011.
 
-Gesetzessammlung Appenzell I. Rh. – August 2014
+Gesetzessammlung Appenzell I. Rh. – Januar 2016
 9
 
 412.012
 
+2
+
+Der Mittwochnachmittag ist in der Regel schulfrei zu halten.
 VI. Promotionsordnung
 
 Art. 32
@@ -504,21 +491,21 @@ Den Inhabern der elterlichen Sorge steht das Recht zu, jederzeit bei der Fachleh
 
 Der Schüler führt ein durch die Schule abgegebenes Notenblatt und hält dieses
 stets auf dem aktuellsten Stand. Die Einsichtnahme der Inhaber der elterlichen Sorge kann unterschriftlich bestätigt werden.
-3
-
-Die Klassenlehrkraft informiert die Inhaber der elterlichen Sorge mindestens einmal
-pro Schulsemester schriftlich über den Leistungsstand des Schülers. Die Einsichtnahme ist unterschriftlich zu bestätigen. Die Klassenlehrkraft fordert die Bestätigung
-innert Wochenfrist zurück.
 
 1Eingefügt durch LdsKB vom 28. Oktober 2009 (Inkrafttreten: 1. Februar 2010). Neue Fassung durch
 LdsKB vom 30. März 2010.
 
-Gesetzessammlung Appenzell I. Rh. – August 2014
+Gesetzessammlung Appenzell I. Rh. – Januar 2016
 
 412.012
 
 10
 
+3
+
+Die Klassenlehrkraft informiert die Inhaber der elterlichen Sorge mindestens einmal
+pro Schulsemester schriftlich über den Leistungsstand des Schülers. Die Einsichtnahme ist unterschriftlich zu bestätigen. Die Klassenlehrkraft fordert die Bestätigung
+innert Wochenfrist zurück.
 4
 
 Bei wesentlichen Änderung in der Leistung und im Verhalten orientiert die Lehrkraft
@@ -540,13 +527,10 @@ unterrichtet haben.
 Art. 35
 1
 
--
-
 Die Promotionsverfügungen sind:
 ”definitiv promoviert”,
 ”provisorisch promoviert”,
 ”nicht promoviert”.
-
 2
 
 Die Promotionsverfügungen werden im Zeugnis vermerkt.
@@ -566,20 +550,19 @@ Das Fach Sport zählt in den 1. bis 4. Klassen zur ordentlichen Promotion, jedoc
 ohne die Doppelkompensation allfälliger Negativnoten unter 4.00. In der 5. und
 6. Klasse erfährt das Grundlagenfach Sport keine promotionsrelevante Benotung;
 ausgenommen als ordentliches Ergänzungsfach.
-Art. 372
-1
-
-Eine definitive Promotion gemäss Art. 36 erfolgt, wenn die doppelte Summe aller
-Notenabweichungen von 4.0 nach unten nicht grösser ist als die Summe aller No1 Abgeändert durch LdsKB vom 27. August 2008 (Inkrafttreten: 1. August 2008). Abgeändert (Abs. 1
+1 Abgeändert durch LdsKB vom 27. August 2008 (Inkrafttreten: 1. August 2008). Abgeändert (Abs. 1
 ergänzt und Abs. 3 angefügt) durch LdsKB vom 18. März 2009 (Inkrafttreten: 1. August 2009).
-2 Abgeändert (Abs. 1) durch LdsKB vom 27. August 2008 (Inkrafttreten: 1. August 2008).
 
-Gesetzessammlung Appenzell I. Rh. – August 2014
+Gesetzessammlung Appenzell I. Rh. – Januar 2016
 11
 
 412.012
 
-tenabweichungen von 4.0 nach oben, und wenn nicht mehr als vier Noten unter 4.0
+Art. 371
+1
+
+Eine definitive Promotion gemäss Art. 36 erfolgt, wenn die doppelte Summe aller
+Notenabweichungen von 4.0 nach unten nicht grösser ist als die Summe aller Notenabweichungen von 4.0 nach oben, und wenn nicht mehr als vier Noten unter 4.0
 vorliegen.
 2
 
@@ -617,6 +600,15 @@ Repetition ermöglichen.
 
 In begründeten Ausnahmefällen kann die Promotionskonferenz auch eine erste
 Repetition verweigern.
+
+1 Abgeändert (Abs. 1) durch LdsKB vom 27. August 2008 (Inkrafttreten: 1. August 2008).
+
+Gesetzessammlung Appenzell I. Rh. – Januar 2016
+
+412.012
+
+12
+
 Art. 41
 1
 
@@ -628,13 +620,6 @@ Weitere Beanstandungen (Nicht-Beachten der Haus- und Schulordnung, etc.) können
 
 Liegen drei oder mehr Beanstandungen in einem Zeugnis vor, hat die Schulleitung
 einen Verweis im Sinne von Art. 6 i.V. Art. 21 GymV auszusprechen.
-
-Gesetzessammlung Appenzell I. Rh. – August 2014
-
-412.012
-
-12
-
 4
 
 Liegen im nächsten oder übernächsten Zeugnis erneut drei oder mehr Beanstandungen vor, so ist anstelle eines erneuten Verweises die befristete Androhung der
@@ -670,8 +655,16 @@ Mitgliedern beschlussfähig.
 6
 
 Als Aufsichts- und Rekurskommission amtet die Landesschulkommission.
-Art. 44
 
+1 Abgeändert durch LdsKB vom 27. August 2008 (Inkrafttreten: 1. August 2008).
+2 Abgeändert (Abs. 4) durch LdsKB vom 20. Juni 2012 (Inkrafttreten: 1. August 2013)
+
+Gesetzessammlung Appenzell I. Rh. – Januar 2016
+13
+
+412.012
+
+Art. 44
 1
 
 Die Maturitätskommission leitet die Prüfungen und setzt deren Ergebnisse fest.
@@ -683,15 +676,6 @@ und den Prüfungsplan.
 3
 
 Der Aktuar erstattet alljährlich Bericht über ihre Tätigkeit an die Landesschulkommission zuhanden der Standeskommission und des Grossen Rates.
-
-1 Abgeändert durch LdsKB vom 27. August 2008 (Inkrafttreten: 1. August 2008).
-2 Abgeändert (Abs. 4) durch LdsKB vom 20. Juni 2012 (Inkrafttreten: 1. August 2013)
-
-Gesetzessammlung Appenzell I. Rh. – August 2014
-13
-
-412.012
-
 Art.45
 1
 
@@ -722,27 +706,26 @@ kantonalen Erziehungsdirektoren (EDK) und an den Stoffprogrammen des Gymnasiums 
 2
 
 Bei der Prüfung ist im wesentlichen das Unterrichtsprogramm der letzten zwei Jahre zu berücksichtigen und ebensoviel Gewicht ist auf die geistige Reife und die
+
+Gesetzessammlung Appenzell I. Rh. – Januar 2016
+
+412.012
+
+14
+
 Selbständigkeit im Denken zu legen wie auf den Umfang der erworbenen Kenntnisse.
 Art. 501
 1
 
 Die Kandidaten haben im ersten Semester der 6. Klasse allein oder in einer Gruppe eine grössere, eigenständige, schriftliche oder schriftlich kommentierte Arbeit
 (Maturaarbeit) zu erstellen und mündlich zu präsentieren.
-1 Abs. 2 aufgehoben, nachfolgende Absätze nachgerückt durch LdsKB vom 27. August 2008 (Inkrafttreten: 1. August 2008).
-
-Gesetzessammlung Appenzell I. Rh. – August 2014
-
-412.012
-
-14
-
 2
 
 Bei der Bewertung der Maturaarbeit werden die erbrachten schriftlichen und mündlichen Leistungen berücksichtigt. Nach der mündlichen Präsentation setzt die betreuende Fachlehrperson die Note fest. Im Zweifelsfall ist eine zweite Fachlehrperson beizuziehen.
 3
 
 Details werden von der Schulleitung geregelt.
-Art. 511
+Art. 512
 
 1
 
@@ -760,7 +743,7 @@ auf begründetes Gesuch durch das Departement an Unbemittelte ganz oder teilweis
 4
 
 Die Prüfungsgebühr wird durch das Departement festgesetzt.
-Art. 522
+Art. 523
 
 1
 
@@ -773,30 +756,36 @@ a) Deutsch
 b) eine zweite Landessprache
 c) eine dritte Sprache (eine dritte Landessprache, Englisch oder eine alte Sprache)
 d) Mathematik
-e) Biologie
-f) Chemie
-g) Physik
-h) Geschichte
-i) Geografie
-j) Bildnerisches Gestalten oder Musik.
+1 Abs. 2 aufgehoben, nachfolgende Absätze nachgerückt durch LdsKB vom 27. August 2008 (Inkrafttreten: 1. August 2008).
+2 Abs. 5 aufgehoben durch LdsKB vom 27. August 2008 (Inkrafttreten: 1. August 2008).
+3 Abs. 2 und 3 abgeändert, Abs. 5 und 6 aufgehoben durch LdsKB vom 27. August 2008 (Inkrafttreten: 1. August 2008).
+
+Gesetzessammlung Appenzell I. Rh. – Januar 2016
+15
+
+e)
+f)
+g)
+h)
+i)
+j)
+
+412.012
+
+Biologie
+Chemie
+Physik
+Geschichte
+Geografie
+Bildnerisches Gestalten oder Musik.
+
 3
 
 Als Schwerpunktfach können gewählt werden:
 a) Latein
 b) Physik und Anwendungen der Mathematik
 c) Wirtschaft und Recht
-1 Abs. 5 aufgehoben durch LdsKB vom 27. August 2008 (Inkrafttreten: 1. August 2008).
-2 Abs. 2 und 3 abgeändert, Abs. 5 und 6 aufgehoben durch LdsKB vom 27. August 2008 (Inkrafttreten: 1. August 2008).
-
-Gesetzessammlung Appenzell I. Rh. – August 2014
-15
-
-d)
-
-412.012
-
-Philosophie/Pädagogik/Psychologie.
-
+d) Philosophie/Pädagogik/Psychologie.
 4
 
 Als Ergänzungsfächer können jene Fächer gewählt werden, welche gemäss Beschluss der Landesschulkommission an der Schule angeboten werden.
@@ -838,6 +827,17 @@ Der Examinator bewertet die schriftlichen Arbeiten und schlägt hiefür der Matu
 
 Die schriftlichen Arbeiten liegen für alle, die Zutritt zu den Prüfungen haben, zur
 Einsichtnahme auf.
+
+1 Abgeändert durch LdsKB vom 27. August 2008 (Inkrafttreten: 1. August 2008) und LdsKB vom
+26. Februar 2014 (Inkrafttreten: 1. August 2014).
+2 Abgeändert (Abs. 3) durch LdsKB vom 27. August 2008 (Inkrafttreten: 1. August 2008).
+
+Gesetzessammlung Appenzell I. Rh. – Januar 2016
+
+412.012
+
+16
+
 6
 
 Um die Gleichwertigkeit der Prüfungen bei den verschiedenen Examinatoren zu
@@ -852,16 +852,6 @@ Die Maturitätskommission kann Schüler, die sich unerlaubter Hilfsmittel bedien
 oder unredlich gehandelt haben, von der Prüfung zurückweisen, ihnen das Maturitätszeugnis verweigern und verfügen, dass sie erst nach einem Jahr wieder zur
 Prüfung zugelassen werden. In schweren Fällen kann die Maturitätskommission
 den endgültigen Ausschluss verfügen.
-1 Abgeändert durch LdsKB vom 27. August 2008 (Inkrafttreten: 1. August 2008) und LdsKB vom
-26. Februar 2014 (Inkrafttreten: 1. August 2014).
-2 Abgeändert (Abs. 3) durch LdsKB vom 27. August 2008 (Inkrafttreten: 1. August 2008).
-
-Gesetzessammlung Appenzell I. Rh. – August 2014
-
-412.012
-
-16
-
 Art. 56
 1
 
@@ -893,27 +883,25 @@ der mündlichen Präsentation.
 Art. 582
 
 Die Leistungen in den Maturitätsfächern werden in ganzen und halben Noten ausgedrückt. 6.0 ist die höchste, 1.0 die tiefste Note. Noten unter 4.0 stehen für ungenügende Leistungen, Grenzwerte (.25 / .75) werden aufgerundet.
-Art. 593
+
+1 Abgeändert (Abs. 2) durch LdsKB vom 27. August 2008 (Inkrafttreten: 1. August 2008).
+2 Abgeändert durch LdsKB vom 27. August 2008 (Inkrafttreten: 1. August 2008).
+
+Gesetzessammlung Appenzell I. Rh. – Januar 2016
+17
+
+412.012
+
+Art. 591
 Die Maturität ist bestanden, wenn in den Maturitätsfächern:
 a) die doppelte Summe aller Notenabweichungen von 4.0 nach unten nicht grösser ist als die Summe aller Notenabweichungen von 4.0 nach oben und
 b) nicht mehr als vier Noten unter 4.0 erteilt werden.
-Art. 604
+Art. 602
 1
 
 Ein Kandidat, der nach Art. 59 dieses Beschlusses die Prüfung nicht bestanden
 hat, darf zu einer zweiten Prüfung erst zugelassen werden, wenn er den Unterricht
 des vollen letzten Jahres wiederholt hat.
-
-1 Abgeändert (Abs. 2) durch LdsKB vom 27. August 2008 (Inkrafttreten: 1. August 2008).
-2 Abgeändert durch LdsKB vom 27. August 2008 (Inkrafttreten: 1. August 2008).
-3 Abgeändert durch LdsKB vom 27. August 2008 (Inkrafttreten: 1. August 2008).
-4 Abgeändert (Abs. 2) durch LdsKB vom 27. August 2008 (Inkrafttreten: 1. August 2008).
-
-Gesetzessammlung Appenzell I. Rh. – August 2014
-17
-
-412.012
-
 2
 
 Dem Kandidaten werden die Prüfungen in den Fächern erlassen, in denen er bei
@@ -922,7 +910,7 @@ die Noten der ersten Prüfung übernommen.
 3
 
 Für die Nachprüfung ist in jedem Fall die volle Prüfungsgebühr zu entrichten.
-Art. 611
+Art. 613
 
 Der Maturitätsausweis enthält:
 a) die Aufschrift «Schweizerische Eidgenossenschaft» sowie als Untertitel: «Kanton Appenzell Innerrhoden»;
@@ -937,6 +925,17 @@ f) die Maturitätsnoten der einzelnen Fächer nach Art. 52;
 g) das Thema und die Note der Maturaarbeit;
 h) die Unterschrift des kantonalen Erziehungsdirektors und des Rektors der Schule;
 i) Schulcode des Schweizerischen Hochschulinformationssystems (SHIS).
+
+1 Abgeändert durch LdsKB vom 27. August 2008 (Inkrafttreten: 1. August 2008).
+2 Abgeändert (Abs. 2) durch LdsKB vom 27. August 2008 (Inkrafttreten: 1. August 2008).
+3 Abgeändert (lit. f und g) durch LdsKB vom 27. August 2008 (Inkrafttreten: 1. August 2008).
+
+Gesetzessammlung Appenzell I. Rh. – Januar 2016
+
+412.012
+
+18
+
 VIII. Abgabe von Lehrmitteln
 
 Art. 62
@@ -954,15 +953,6 @@ An Schüler der 1. bis 3. Klassen werden die Lehrmittel in der Regel leihweise a
 
 Werden bei der Rückgabe von leihweise überlassenen Lehrmitteln Schäden festgestellt, die auf unsorgfältige Behandlung schliessen lassen, werden die Lehrmittel
 den fehlbaren Schülern in Rechnung gestellt.
-
-1 Abgeändert (lit. f und g) durch LdsKB vom 27. August 2008 (Inkrafttreten: 1. August 2008).
-
-Gesetzessammlung Appenzell I. Rh. – August 2014
-
-412.012
-
-18
-
 Art. 64
 Das Gymnasium hat die Lehrmittel, welche diesen Bestimmungen unterliegen, bei
 der kantonalen Lehrmittelverwaltung zu beziehen.
@@ -982,7 +972,6 @@ Die Neuerung gemäss Beschluss der Landesschulkommission vom 27. August
 
 Wer die Maturaprüfung im Schuljahr 2010/11 nicht besteht, kann die Wiederholungsprüfung nach altem Recht ablegen.
 Art. 652
-
 1
 
 Dieser Beschluss tritt am 1. August 2007 in Kraft.
