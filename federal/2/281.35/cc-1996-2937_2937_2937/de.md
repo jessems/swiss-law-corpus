@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/2937_2937_2937"
 title: "Gebührenverordnung vom 23. September 1996 zum Bundesgesetz über Schuldbetreibung und Konkurs (GebV SchKG)"
 short: "GebV SchKG"
 lang: "de"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2937_2937_2937/20160101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2937_2937_2937-20160101-de-pdf-a.pdf"
+version: "2016-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2937_2937_2937/20160201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2937_2937_2937-20160201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ und Konkurs
 281.35
 
 (GebV SchKG)
-vom 23. September 1996 (Stand am 1. Januar 2016)
+vom 23. September 1996 (Stand am 1. Februar 2016)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 16 des Bundesgesetzes vom 11. April 1889 über
@@ -134,7 +134,7 @@ Telefongespräche und Faxnachrichten
 Fassung gemäss Ziff. II 5 der V vom 18. Juni 2010 über die Anpassung von Verordnungen
 an die Schweizerische Zivilprozessordnung, in Kraft seit 1. Jan. 2011 (AS 2010 3053).
 
-Gebührenverordnung zum Bundesgesetz über Schuldbetreibung und Konkurs
+Gebührenverordnung zum BG über Schuldbetreibung und Konkurs
 
 281.35
 
@@ -174,8 +174,7 @@ stellt, so beträgt die Gebühr inklusive Zustellung 18 Franken. Wünscht der Em
 Zustellung 22 Franken.
 3 Sieht das Bundesrecht vor, dass gegenüber Gerichts- und Verwaltungsbehörden
 
-unentgeltlich Auskunft zu erteilen ist, so wird für den schriftlichen Auszug aus dem
-Betreibungsregister von den betreffenden Behörden keine Gebühr erhoben.
+Auskunft zu erteilen ist, so wird für den schriftlichen Auszug aus dem Betreibungsregister von den betreffenden Behörden keine Gebühr erhoben.4
 Art. 13
 
 Auslagen im allgemeinen
@@ -190,36 +189,40 @@ Partei, welche sie verursacht.
 Posttaxen.
 3 Keinen Anspruch auf Ersatz begründen:
 
-a.
-
 3
-
-Kosten des Materials und der Vervielfältigung gebührenpflichtiger Schriftstücke;
+4
 
 Eingefügt durch Ziff. II 5 der V vom 18. Juni 2010 über die Anpassung von Verordnungen
 an die Schweizerische Zivilprozessordnung, in Kraft seit 1. Jan. 2011 (AS 2010 3053).
+Fassung gemäss Ziff. I der V vom 20. Jan. 2016, in Kraft seit 1. Febr. 2016
+(AS 2016 275).
 
 3
 
 281.35
-b.
 
 Ordentliches Verfahren bei Schuldbetreibung und Konkurs
 
+a.
+
+Kosten des Materials und der Vervielfältigung gebührenpflichtiger Schriftstücke;
+
+b.
+
 die allgemeinen Telekommunikationsgebühren;
 
-c.4 Postkontotaxen, unter Vorbehalt von Artikel 19 Absatz 3;
+c.5 Postkontotaxen, unter Vorbehalt von Artikel 19 Absatz 3;
 d.
 
 Die Einschreibegebühr bei Zustellung eines Zahlungsbefehls, einer Pfändungsankündigung oder einer Konkursandrohung durch das Amt;
 
-e.5 die Gebühr für die Nutzung des eSchKG-Verbundes gemäss Artikel 15a.
+e.6 die Gebühr für die Nutzung des eSchKG-Verbundes gemäss Artikel 15a.
 4 Bedient sich das Amt bei der Zustellung eines Zahlungsbefehls, einer Pfändungs-
 
 ankündigung oder einer Konkursandrohung eines besonderen Zustelldienstes der
 Schweizerischen Post, so können die die Einschreibegebühr übersteigenden Kosten
 der sie verursachenden Partei überbunden werden, sofern vorher mindestens ein
-erfolgloser Zustellungsversuch stattgefunden hat.6
+erfolgloser Zustellungsversuch stattgefunden hat.7
 Art. 14
 
 Wegentschädigung, Spesenvergütung
@@ -231,7 +234,7 @@ jeden Kilometer des Hin- und des Rückweges.
 
 2 Die Entschädigung für Mahlzeiten, Übernachtungen und Nebenauslagen bestimmt
 
-sich nach der Verordnung des EFD vom 6. Dezember 20017 zur Bundespersonalverordnung (VBPV).8
+sich nach der Verordnung des EFD vom 6. Dezember 20018 zur Bundespersonalverordnung (VBPV).9
 3 Die Aufsichtsbehörde kann in besonderen Fällen die Entschädigung angemessen
 
 erhöhen, wenn die Entlegenheit des Ortes einen Aufwand an Zeit oder Kosten verursacht, den die in den Absätzen 1 und 2 vorgesehene Entschädigung offensichtlich
@@ -247,11 +250,11 @@ entschädigung ist auf die verschiedenen Verrichtungen zu gleichen Teilen umzule
 
 der Entfernung der Orte verhältnismässig auf die einzelnen Verrichtungen umzulegen.
 
-4
 5
 6
 7
 8
+9
 
 4
 
@@ -267,20 +270,61 @@ an die Schweizerische Zivilprozessordnung, in Kraft seit 1. Jan. 2011 (AS 2010 3
 
 281.35
 
-Gebührenverordnung zum Bundesgesetz über Schuldbetreibung und Konkurs
+Gebührenverordnung zum BG über Schuldbetreibung und Konkurs
 
-Art. 15a9
+Art. 15a10
 
-Betreibungsbegehren nach dem eSchKG-Standard
+Begehren nach dem eSchKG-Verbund
 
-1 Wird das Betreibungsbegehren über den eSchKG-Verbund eingereicht, so erhebt
+1 Wird ein Betreibungsbegehren oder ein Begehren für einen Auszug aus dem Be-
 
-das Bundesamt für Justiz (BJ) vom betroffenen Betreibungsamt eine Gebühr von
-1 Franken pro Betreibungsfall.
-2 Für den Beitritt zum eSchKG-Verbund wird von allen Beteiligten eine einmalige
+treibungsregister nach dem eSchKG-Verbund eingereicht, so erhebt das Bundesamt
+für Justiz (BJ) vom betroffenen Betreibungsamt folgende Gebühren:
+Anzahl der Begehren
 
-Aufnahmegebühr von 500 Franken erhoben.
-3 Für die Erhebung dieser Gebühren ist das BJ oder eine von ihm beauftragte Stelle
+Gebühr pro Begehren/Franken
+
+bis
+
+1 000
+
+1.—
+
+über
+
+1 000
+
+bis
+
+5 000
+
+–.90
+
+über
+
+5 000
+
+bis
+
+10 000
+
+–.80
+
+über
+
+10 000
+
+–.70
+
+2 Betreibt ein Kanton eine zentrale Applikation für alle Betreibungsämter und können die Gebühren gemäss Absatz 1 in einer Rechnung gestellt werden, so wird für
+deren Berechnung die Summe aller Begehren aller Betreibungsämter herangezogen.
+3 Für den Beitritt zum eSchKG-Verbund wird eine einmalige Aufnahmegebühr von
+
+500 Franken erhoben.
+4 Ab dem zweiten Kalenderjahr wird von jedem Beteiligten im eSchKG-Verbund
+
+eine Gebühr von 200 Franken pro Jahr für die Erneuerung des Zugangs zum Verbund erhoben.
+5 Für die Erhebung dieser Gebühren ist das BJ oder eine von ihm beauftragte Stelle
 
 zuständig.
 
@@ -301,7 +345,7 @@ Forderung/Franken
 über
 über
 
-Gebühr/Franken
+10
 
 100
 500
@@ -309,6 +353,8 @@ Gebühr/Franken
 10 000
 100 000
 1 000 000
+
+Gebühr/Franken
 
 bis
 bis
@@ -332,6 +378,16 @@ bis
 190.–
 400.–
 
+Eingefügt durch Ziff. II 5 der V vom 18. Juni 2010 über die Anpassung von Verordnungen
+an die Schweizerische Zivilprozessordnung (AS 2010 3053). Fassung gemäss Ziff. I der
+V vom 20. Jan. 2016, in Kraft seit 1. Febr. 2016 (AS 2016 275).
+
+5
+
+281.35
+
+Ordentliches Verfahren bei Schuldbetreibung und Konkurs
+
 2 Die Gebühr für jede weitere doppelte Ausfertigung beträgt die Hälfte der Gebühr
 
 nach Absatz 1.
@@ -351,18 +407,6 @@ Art. 18
 Rechtsvorschlag
 
 Die mit dem Rechtsvorschlag verbundenen Verrichtungen sind gebührenfrei.
-
-9
-
-Eingefügt durch Ziff. II 5 der V vom 18. Juni 2010 über die Anpassung von Verordnungen
-an die Schweizerische Zivilprozessordnung, in Kraft seit 1. Jan. 2011 (AS 2010 3053).
-
-5
-
-281.35
-
-Ordentliches Verfahren bei Schuldbetreibung und Konkurs
-
 Art. 19
 
 Einzahlung und Überweisung
@@ -405,14 +449,14 @@ Forderung/Franken
 über
 über
 
-Gebühr/Franken
-
 100
 500
 1 000
 10 000
 100 000
 1 000 000
+
+Gebühr/Franken
 
 bis
 bis
@@ -439,6 +483,12 @@ bis
 2 Die Gebühr für eine fruchtlose Pfändung beträgt die Hälfte der Gebühr nach Ab-
 
 satz 1, jedoch mindestens 10 Franken. Für einen erfolglosen Pfändungsversuch beträgt die Gebühr 10 Franken.
+6
+
+Gebührenverordnung zum BG über Schuldbetreibung und Konkurs
+
+281.35
+
 3 Erfordert der Vollzug mehr als eine Stunde, so erhöht sich die Gebühr um 40 Fran-
 
 ken für jede weitere halbe Stunde.
@@ -450,14 +500,7 @@ Art. 21
 Arrestvollzug und Aufnahme eines Retentionsverzeichnisses
 
 Die Gebühr für den Arrestvollzug und für die Aufnahme eines Retentionsverzeichnisses bemisst sich nach Artikel 20.
-
-6
-
-Gebührenverordnung zum Bundesgesetz über Schuldbetreibung und Konkurs
-
 Art. 22
-
-281.35
 
 Ergänzung der Pfändung und Nachpfändung, Pfändungsanschluss
 und Revision von Einkommenspfändungen
@@ -504,6 +547,12 @@ Verwahrung beweglicher Sachen
 1 Die Gebühr für die Verwahrung von gepfändeten oder arrestierten Wertschriften
 
 sowie von Wertschriften, die zur Faustpfandverwertung eingeliefert wurden, beträgt
+7
+
+281.35
+
+Ordentliches Verfahren bei Schuldbetreibung und Konkurs
+
 monatlich 0,3 Promille vom Kurswert oder, wenn dieser nicht feststellbar ist, vom
 Schätzungswert, höchstens jedoch 500 Franken insgesamt je Verwahrung.
 2 Die Gebühr für die Verwahrung von Pfandtiteln, die beim Gläubiger in der Be-
@@ -515,13 +564,6 @@ ken monatlich.
 4 Das Amt setzt für die Verwahrung von Gebrauchs- oder Verbrauchsgegenständen,
 
 unter Berücksichtigung des Schätzungswertes, eine angemessene Gebühr fest.
-
-7
-
-281.35
-
-Ordentliches Verfahren bei Schuldbetreibung und Konkurs
-
 Art. 27
 
 Verwaltung von Grundstücken
@@ -568,6 +610,11 @@ Versteigerung, Freihandverkauf und Ausverkauf
 
 Freihandverkaufs oder eines Ausverkaufs, einschliesslich Abfassung des Protokolls,
 bemisst sich:
+
+8
+
+Gebührenverordnung zum BG über Schuldbetreibung und Konkurs
+
 a.
 
 bei der Versteigerung nach dem gesamten Zuschlagspreis;
@@ -580,12 +627,9 @@ c.
 
 beim Ausverkauf nach dem gesamten Erlös.
 
+281.35
+
 2 Sie beträgt:
-
-8
-
-Gebührenverordnung zum Bundesgesetz über Schuldbetreibung und Konkurs
-
 Zuschlagspreis, Kaufpreis oder Erlös/Franken
 
 über
@@ -602,8 +646,6 @@ bis
 bis
 bis
 bis
-
-281.35
 
 Gebühr/Franken
 
@@ -652,7 +694,13 @@ Einzug und Überweisung
 
 Die Gebühr für den Einzug des Verwertungserlöses und der Zahlungen aus Einkommenspfändungen und deren Überweisung an einen Gläubiger bestimmt sich
 nach Artikel 19; überbundene Beträge gelten nicht als Verwertungserlös.
+
+9
+
+281.35
 Art. 34
+
+Ordentliches Verfahren bei Schuldbetreibung und Konkurs
 
 Erstellung des Kollokations- und Verteilungsplans
 
@@ -670,11 +718,6 @@ beweglichen Sachen oder Forderungen;
 c.
 
 8 Franken für jede weitere Seite.
-9
-
-281.35
-
-Ordentliches Verfahren bei Schuldbetreibung und Konkurs
 
 2 Die Gebühr für die Abrechnung einer Einkommenspfändung, für die kein Vertei-
 
@@ -701,7 +744,7 @@ Eigentumsvorbehalt
 
 1 Die Gebühr für die Verrichtungen bei der Eintragung von Eigentumsvorbehalten
 
-nach Verordnung vom 19. Dezember 191010 betreffend die Eintragung der Eigentumsvorbehalte geht zu Lasten des Antragstellers und beträgt:
+nach Verordnung vom 19. Dezember 191011 betreffend die Eintragung der Eigentumsvorbehalte geht zu Lasten des Antragstellers und beträgt:
 Restschuld/Franken
 
 a.
@@ -743,6 +786,16 @@ Gebühr/Franken
 2 Die Löschung einer Eintragung und die Bestätigung von Verrichtungen im Sinne
 
 von Absatz 1 Buchstaben a und b auf dem Vertrag sind gebührenfrei.
+11
+
+10
+
+SR 211.413.1
+
+Gebührenverordnung zum BG über Schuldbetreibung und Konkurs
+
+281.35
+
 3 Im Falle des Verkaufs derselben Sache an mehrere Erwerber mit Wohnsitz im
 
 gleichen Registerkreis ist nur eine Gebühr geschuldet.
@@ -753,17 +806,6 @@ Selbständige Festsetzung des Kompetenzbetrages
 1 Die Gebühr für die Festsetzung des Kompetenzbetrages ausserhalb der Zwangs-
 
 vollstreckung geht zu Lasten des Gesuchstellers und beträgt 40 Franken.
-
-10
-
-10
-
-SR 211.413.1
-
-Gebührenverordnung zum Bundesgesetz über Schuldbetreibung und Konkurs
-
-281.35
-
 2 Dauert die Verrichtung länger als eine Stunde, so beträgt die Gebühr 40 Franken
 
 für jede weitere halbe Stunde.
@@ -822,6 +864,12 @@ e.
 
 Aufstellung eines vorläufigen Gläubigerverzeichnisses.
 
+11
+
+281.35
+
+Ordentliches Verfahren bei Schuldbetreibung und Konkurs
+
 Art. 45
 
 Gläubigerversammlung
@@ -829,13 +877,6 @@ Gläubigerversammlung
 Die Gebühr für die Ausarbeitung des Berichtes an die Gläubigerversammlung, für
 deren Leitung und für die Protokollierung bemisst sich nach den durch das Inventar
 ausgewiesenen Aktiven und beträgt:
-
-11
-
-281.35
-
-Ordentliches Verfahren bei Schuldbetreibung und Konkurs
-
 Aktiven/Franken
 
 bis
@@ -914,16 +955,15 @@ Anspruchsvolle Verfahren
 1 Für Verfahren, die besondere Abklärungen des Sachverhaltes oder von Rechts-
 
 fragen erfordern, setzt die Aufsichtsbehörde das Entgelt für die amtliche und die
-ausseramtliche Konkursverwaltung fest; sie berücksichtigt dabei namentlich die
-Schwierigkeit und die Bedeutung der Sache, den Umfang der Bemühungen sowie
-den Zeitaufwand.
-
 12
 
-Gebührenverordnung zum Bundesgesetz über Schuldbetreibung und Konkurs
+Gebührenverordnung zum BG über Schuldbetreibung und Konkurs
 
 281.35
 
+ausseramtliche Konkursverwaltung fest; sie berücksichtigt dabei namentlich die
+Schwierigkeit und die Bedeutung der Sache, den Umfang der Bemühungen sowie
+den Zeitaufwand.
 2 Ferner kann in solchen Verfahren die Aufsichtsbehörde sowohl bei amtlicher wie
 
 bei ausseramtlicher Konkursverwaltung die Entschädigungsansätze für die Mitglieder des Gläubigerausschusses (Art. 46 Abs. 3 und 4) erhöhen.
@@ -936,7 +976,7 @@ Spruchgebühr
 
 Sofern diese Verordnung nichts anderes vorsieht, bestimmt sich die Spruchgebühr
 für einen gerichtlichen Entscheid in betreibungsrechtlichen Summarsachen (Art. 251
-der Zivilprozessordnung vom 19. Dez. 200811, ZPO) wie folgt nach dem Streitwert:12
+der Zivilprozessordnung vom 19. Dez. 200812, ZPO) wie folgt nach dem Streitwert:13
 Streitwert/Franken
 
 über
@@ -967,7 +1007,7 @@ bis
 70–1000
 120–2000
 
-Art. 49 und 5013
+Art. 49 und 5014
 
 2. Abschnitt: Betreibungs- und Konkurssachen
 Art. 51
@@ -982,17 +1022,9 @@ Konkurseröffnung
 
 Die Gebühr für den Entscheid über die Konkurseröffnung beträgt:
 
-11
 12
 13
-
-a.
-
-in nicht streitigen Fällen 40–200 Franken;
-
-b.
-
-in streitigen Fällen 50–500 Franken.
+14
 
 SR 272
 Fassung gemäss Ziff. II 5 der V vom 18. Juni 2010 über die Anpassung von Verordnungen
@@ -1003,9 +1035,18 @@ Aufgehoben durch Ziff. II 5 der V vom 18. Juni 2010 über die Anpassung von Vero
 13
 
 281.35
-Art. 53
 
 Ordentliches Verfahren bei Schuldbetreibung und Konkurs
+
+a.
+
+in nicht streitigen Fällen 40–200 Franken;
+
+b.
+
+in streitigen Fällen 50–500 Franken.
+
+Art. 53
 
 Andere Verfügungen des Konkursgerichts
 
@@ -1070,12 +1111,12 @@ nach den Artikeln 40, 54 und 55.
 
 14
 
-Gebührenverordnung zum Bundesgesetz über Schuldbetreibung und Konkurs
+Gebührenverordnung zum BG über Schuldbetreibung und Konkurs
 
 281.35
 
 4. Abschnitt: …
-Art. 58–6014
+Art. 58–6015
 
 5. Abschnitt:
 Weiterziehung und Beschwerdeverfahren; Parteientschädigung
@@ -1086,30 +1127,30 @@ Gebühren
 1 Das
 
 obere Gericht, an das eine betreibungsrechtliche Summarsache (Art. 251
-ZPO15) weitergezogen wird, kann für seinen Entscheid eine Gebühr erheben, die
-höchstens das Anderthalbfache der für die Vorinstanz zulässigen Gebühr beträgt.16
+ZPO16) weitergezogen wird, kann für seinen Entscheid eine Gebühr erheben, die
+höchstens das Anderthalbfache der für die Vorinstanz zulässigen Gebühr beträgt.17
 2 Unentgeltlich sind:
 
 a.
 
 das Beschwerdeverfahren und die Weiterziehung eines Beschwerdeentscheides (Art. 17–19 SchKG);
 
-b.17 im Stundungs-, Konkurs- und Nachlassverfahren der Banken das Beschwerdeverfahren vor dem Stundungsgericht, dem Konkursgericht und der Nachlassbehörde.
+b.18 im Stundungs-, Konkurs- und Nachlassverfahren der Banken das Beschwerdeverfahren vor dem Stundungsgericht, dem Konkursgericht und der Nachlassbehörde.
 Art. 62
 
 Parteientschädigung
 
-1 …18
+1 …19
 2 Im Beschwerdeverfahren nach den Artikeln 17–19 des SchKG darf keine Partei-
 
 entschädigung zugesprochen werden.
 
-14
 15
 16
 17
-
 18
+
+19
 
 Aufgehoben durch Anhang 1 Ziff. 3 der Finanzmarktinfrastrukturverordnung vom
 25. Nov. 2015, mit Wirkung seit 1. Jan. 2016 (AS 2015 5413).
@@ -1129,13 +1170,13 @@ Ordentliches Verfahren bei Schuldbetreibung und Konkurs
 
 5. Kapitel: Schlussbestimmungen
 Art. 63
-1 Die Gebührenverordnung vom 7. Juli 197119 zum Bundesgesetz über Schuldbe-
+1 Die Gebührenverordnung vom 7. Juli 197120 zum Bundesgesetz über Schuldbe-
 
 treibung und Konkurs wird aufgehoben. Sie findet jedoch Anwendung auf Verrichtungen, die bis 31. Dezember 1996 vorgenommen wurden und für welche später
 abgerechnet wird.
 2 Diese Verordnung tritt am 1. Januar 1997 in Kraft.
 
-19
+20
 
 16
 
