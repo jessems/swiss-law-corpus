@@ -1,22 +1,23 @@
 ---
 jurisdiction: "ZH"
 number: "414.253.211"
-title: "Studienordnung für die Bachelorstudiengänge Ergotherapie, Physiotherapie, Hebammen und Pflege an der Zürcher Hochschule für Angewandte Wissenschaften"
+title: "Studienordnung für die Bachelorstudiengänge Ergotherapie, Physiotherapie, Hebammen, Pflege sowie Gesundheitsförderung und Prävention an der Zürcher Hochschule für Angewandte Wissenschaften"
 lang: "de"
-version: "2012-09-01"
-source: "https://www.lexfind.ch/tolv/132440/de"
+version: "2016-02-01"
+source: "https://www.lexfind.ch/tolv/132444/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23593"
 format: "pdf"
 ---
 
-Ergo-/Physiotherapie, Hebammen und Pflege – ZHAW
+Ergo, Physio, Hebammen, Pflege, Gesundheit und Prävention
 
 414.253.211
 
 Studienordnung
 für die Bachelorstudiengänge Ergotherapie,
-Physiotherapie, Hebammen und Pflege an der
-Zürcher Hochschule für Angewandte Wissenschaften
+Physiotherapie, Hebammen, Pflege sowie
+Gesundheitsförderung und Prävention an der Zürcher
+Hochschule für Angewandte Wissenschaften5
 (vom 24. Mai 2012)1, 2
 Die Hochschulleitung,
 gestützt auf § 2 der Rahmenprüfungsordnung für Bachelor- und Masterstudiengänge an der Zürcher Hochschule für Angewandte Wissenschaften (ZHAW) vom 29. Januar 20083,
@@ -33,7 +34,7 @@ nungsabklärung, zur Belegung von Zusatzmodulen vor Studienbeginn
 (Modul C), zu den zu belegenden Modulen und den zu erreichenden
 Credits werden im Anhang geregelt.
 § 3. 1 Die Bachelorstudiengänge Ergotherapie, Physiotherapie, Studienform
-Hebammen und Pflege werden als Vollzeitstudium geführt.
+Hebammen, Pflege sowie Gesundheitsförderung und Prävention werden als Vollzeitstudium geführt.5
 2 Diplomierte Pflegende können unter Anrechnung bereits erworbenen Wissens in den Studiengang Pflege eintreten.
 § 4. 1 An der ZHAW oder andernorts erworbene Credits werden Anrechnung
 von Credits
@@ -43,16 +44,15 @@ während zehn Jahren ab dem Semester ihres Erwerbs angerechnet.
 Gesundheits-, Sozial- und Bildungswesens durchgeführt.
 a. Allgemein
 2 Die Organisation der Module obliegt der ZHAW.
-3 Die Studienleitung entscheidet über Auslandpraktika im Hauptstudium und weitere Spezialfälle.
 
-1. 10. 12 - 78
+1. 1. 16 - 91
 
 1
 
-414.253.211
-b. Wiederholung
+414.253.211 Ergo, Physio, Hebammen, Pflege, Gesundheit und Prävention
+3 Die Studienleitung entscheidet über Auslandpraktika im Hauptstudium und weitere Spezialfälle.
 
-Ergo-/Physiotherapie, Hebammen und Pflege – ZHAW
+b. Wiederholung
 
 § 6. Die Wiederholung eines Praxismoduls ist ausgeschlossen, wenn
 schwerwiegende Gründe, die in der Person des oder der Studierenden
@@ -97,7 +97,7 @@ Hochschule
 
 2
 
-Ergo-/Physiotherapie, Hebammen und Pflege – ZHAW
+Ergo, Physio, Hebammen, Pflege, Gesundheit und Prävention
 
 414.253.211
 
@@ -119,7 +119,7 @@ b. nicht bestandene Einzelmodule.
 2 Es müssen alle Leistungsnachweise des Moduls wiederholt werden.
 
 D. Hauptstudium
-§ 13. Das Hauptstudium umfasst 120 Credits und ist bestanden, Abschluss
+§ 13. 1 Das Hauptstudium umfasst 120 Credits und ist bestanden, Abschluss
 wenn
 a. alle promotionsrelevanten Modulgruppen bestanden sind,
 b. alle promotionsrelevanten Einzelmodule bestanden sind.
@@ -136,14 +136,11 @@ noten verwendet.
 2 In Wahlmodulen erworbene Credits werden nicht an die Studienleistung angerechnet und nicht im Diplomzeugnis ausgewiesen. Sie
 erscheinen in der Datenabschrift.
 
-1. 10. 12 - 78
+1. 1. 16 - 91
 
 3
 
-414.253.211
-
-Ergo-/Physiotherapie, Hebammen und Pflege – ZHAW
-
+414.253.211 Ergo, Physio, Hebammen, Pflege, Gesundheit und Prävention
 E. Leistungsnachweise
 Nachbesserung
 
@@ -185,11 +182,12 @@ Titel
 a. Bachelor of Science ZFH in Ergotherapie,
 b. Bachelor of Science ZFH in Physiotherapie,
 c. Bachelor of Science ZFH Hebamme,
-d. Bachelor of Science ZFH in Pflege.
+d. Bachelor of Science ZFH in Pflege,
+e.4 Bachelor of Science ZFH in Gesundheitsförderung und Prävention.
 
 4
 
-Ergo-/Physiotherapie, Hebammen und Pflege – ZHAW
+Ergo, Physio, Hebammen, Pflege, Gesundheit und Prävention
 
 414.253.211
 
@@ -214,6 +212,10 @@ werden für das weitere Studium den Rechtsgrundlagen des neu zugeteilten Studien
 OS 67, 283; Begründung siehe ABl 2012-07-13. Vom Fachhochschulrat genehmigt am 3. Juli 2012.
 2 Inkrafttreten: 1. September 2012.
 3 LS 414.252.3.
-1. 10. 12 - 78
+4 Eingefügt durch B vom 24. September 2015 (OS 71, 3; ABl 2015-11-20). In Kraft
+seit 1. Februar 2016.
+5 Fassung gemäss B vom 24. September 2015 (OS 71, 3; ABl 2015-11-20). In Kraft
+seit 1. Februar 2016.
+1. 1. 16 - 91
 
 5
