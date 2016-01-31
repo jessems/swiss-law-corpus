@@ -4,8 +4,8 @@ sr: "632.111.723.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/58"
 title: "Ordinanza del DFF del 9 gennaio 2012 sulle aliquote dei contributi all'esportazione dei prodotti agricoli di base"
 lang: "it"
-version: "2015-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/58/20151201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-58-20151201-it-pdf-a.pdf"
+version: "2016-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/58/20160201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-58-20160201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ dei prodotti agricoli di base
 
 632.111.723.1
 
-del 9 gennaio 2012 (Stato 1° dicembre 2015)
+del 9 gennaio 2012 (Stato 1° febbraio 2016)
 
 Il Dipartimento federale delle finanze (DFF),
 visti gli articoli 6 capoversi 2–4 e 7 capoverso 1 dell’ordinanza del
@@ -58,7 +58,7 @@ RU 2012 451
 RS 632.111.723
 2
 La designazione dell’unità amministrativa è stata adattata in applicazione
-dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1),
+dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937),
 con effetto dal 1° gen. 2013.
 3
 [RU 2005 1045, 2009 3465, 2011 4457 4791]
@@ -81,11 +81,11 @@ delle materie prime del latte
 1. Per il calcolo delle aliquote dei contributi all’esportazione per le materie prime
 del latte fanno stato le quote parte di materie grasse e di proteine del latte qui appresso.
 
-a 
+
 
-Quota parte
-di proteine
-del latte
+Quota parte di
+proteine del
+latte
 
 b 
 
@@ -122,10 +122,9 @@ ex 0402.2111/
 ex 0405.1011/
 1019
 
-Quota parte
-di materie
-grasse del
-latte
+Quota parte di a
+materie grasse
+del latte
 
 82.0%
 
@@ -147,26 +146,26 @@ Fattore di
 riduzione
 in %
 
-219.85
-357.00
-723.15
+229.10
+364.20
+728.60
 
-20
-20
-20
+25
+25
+25
 
 Differenza di
 prezzo dopo
 la riduzione
 
-175.90
-285.60
-578.50
+171.85
+273.15
+546.45
 
 Differenza
 di prezzo massima
 secondo il
-Prot. n. 26
+prot. n. 26
 
 Differenza di prezzo
 determinante tra la
@@ -178,7 +177,7 @@ Svizzera e l’UE
 
 79.30
 255.55
-578.50
+546.45
 
  
 
@@ -214,21 +213,21 @@ la riduzione
 Differenza di prezzo determinante
 tra la Svizzera e gli altri Paesi
 
-220.95
-369.60
-741.10
+224.30
+377.15
+742.70
 
-20
-20
-20
+25
+25
+25
 
-176.75
-295.70
-592.90
+168.25
+282.85
+557.05
 
-176.75
-295.70
-592.90
+168.25
+282.85
+557.05
 
 
 
@@ -237,7 +236,7 @@ tra la Svizzera e gli altri Paesi
 
 
 Nuovo testo giusta il n. I dell’O del DFF del 2 giu. 2014 (RU 2014 1395). Aggiornato
-dal n. I dell’O del DFF del 14 dic. 2015, in vigore dal 1° dic. 2015 (RU 2016 37).
+dal n. I dell’O del DFF del 25 feb. 2016, in vigore dal 1° feb. 2016 (RU 2016 719).
 RS 632.10, allegato
 Prot. n. 2 del 22 lug. 1972 riguardante taluni prodotti agricoli trasformati
 (RS 0.632.401.2).
@@ -308,11 +307,11 @@ b VMP  a MMP  b MMP  a VMP
 
 =
 
-646.70
+621.00
 
 =
 
-510.20
+485.60
 
 4. Per i prodotti di base il cui rapporto di materie grasse del latte rispetto alle proteine del latte è pari o superiore a 1,04 si applicano le aliquote qui appresso:
 4.1 Esportazioni verso gli Stati membri dell’UE
@@ -340,11 +339,11 @@ b BUT  a VMP  b VMP  a BUT
 
 =
 
-701.90
+662.30
 
 =
 
-292.20
+333.40
 
 3
 
@@ -377,15 +376,14 @@ b BUT  a VMP  b VMP  a BUT
 
 =
 
-717.70
+674.10
 
 =
 
-436.40
+430.40
 
-5. In deroga ai numeri 3 e 4 di cui sopra, per le seguenti materie prime del latte
-fanno stato le riduzioni delle aliquote qui appresso, sempreché il prodotto agricolo
-trasformato abbia un tenore, in peso, di acqua eccedente il 60 per cento:
+5. In deroga ai numeri 3–4 di cui sopra, per le seguenti materie prime del latte fanno
+stato le riduzioni delle aliquote qui appresso, sempreché il prodotto agricolo trasformato abbia un tenore, in peso, di acqua eccedente il 60 per cento:
 Voce della tariffa doganale7
 
 ex 0401.2010/2090
@@ -403,7 +401,7 @@ di base
 latte fresco
 crema fresca
 
-Le aliquote in deroga ai numeri 3 e 4 sono ridotte
+Le aliquote in deroga ai numeri 3–4 sono ridotte
 come segue:
 Per le esportazioni verso
 gli Stati membri dell’UE
@@ -411,10 +409,10 @@ gli Stati membri dell’UE
 Per le esportazioni
 verso altri Paesi
 
-36 %
+35 %
 15 %
 
-41 %
+40 %
 15 %
 
 Aliquote dei contributi all’esportazione dei prodotti agricoli di base.
@@ -458,36 +456,36 @@ gli Stati membri dell’UE
 Per le esportazioni
 verso altri Paesi
 
-47.05a
-47.05a
-47.05a
-47.05a
-47.05a
-47.05a
-47.05a
-47.05a
-24.50c
+41.00a
+41.00a
+41.00a
+41.00a
+41.00a
+41.00a
+41.00a
+41.00a
+21.60c
 
-44.80b
-44.80b
-44.80b
-44.80b
-44.80b
-44.80b
-44.80b
-44.80b
-24.50c
+38.90b
+38.90b
+38.90b
+38.90b
+38.90b
+38.90b
+38.90b
+38.90b
+21.60c
 
 L’aliquota dei contributi all’esportazione è calcolata in base alla
 differenza di prezzi Svizzera – UE per farina di grano tenero giusta il
-Prot. n. 2 del 22 lug. 1972 riguardante taluni prodotti agricoli
-trasformati (RS 0.632.401.2). Essa è ridotta del 15 %.
+prot. n. 2 del 22 lug. 1972 riguardante taluni prodotti agricoli
+trasformati (RS 0.632.401.2). Essa è ridotta del 25 %.
 L’aliquota dei contributi all’esportazione è calcolata in base alla
 differenza di prezzi Svizzera – Mercato mondiale per farina di grano
-tenero. Essa è ridotta del 15 %.
+tenero. Essa è ridotta del 25 %.
 L’aliquota dei contributi all’esportazione corrisponde al dazio per
 germi di frumento per la sgrossatura parziale per l’alimentazione
-umana. Essa è ridotta del 15 %.
+umana. Essa è ridotta del 25 %.
 
 RS 632.10, allegato
 
