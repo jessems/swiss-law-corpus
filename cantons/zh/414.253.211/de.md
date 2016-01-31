@@ -1,22 +1,22 @@
 ---
 jurisdiction: "ZH"
 number: "414.253.211"
-title: "Studienordnung für die Bachelorstudiengänge Ergotherapie, Physiotherapie, Hebammen und Pflege an der Zürcher Hochschule für Angewandte Wissenschaften"
+title: "Studienordnung für die Bachelorstudiengänge Ergotherapie, Physiotherapie, Hebammen, Pflege sowie Gesundheitsförderung und Prävention an der Zürcher Hochschule für Angewandte Wissenschaften"
 lang: "de"
-version: "2012-09-01"
-source: "https://zh.odat.ch/cc/414.253.211-078.html"
+version: "2016-02-01"
+source: "https://zh.odat.ch/cc/414.253.211-091.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23593"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 ---
 
-Studienordnung für die Bachelorstudiengänge Ergotherapie, Physiotherapie, Hebammen und Pflege an der Zürcher Hochschule für Angewandte Wissenschaften
+Studienordnung für die Bachelorstudiengänge Ergotherapie, Physiotherapie, Hebammen, Pflege sowie Gesundheitsförderung und Prävention an der Zürcher Hochschule für Angewandte Wissenschaften[^1]
 
-(vom 24. Mai 2012)[^1][^2]
+(vom 24. Mai 2012)[^2][^3]
 
 Die Hochschulleitung,
 
-gestützt auf § 2 der Rahmenprüfungsordnung für Bachelor- und Masterstudiengänge an der Zürcher Hochschule für Angewandte Wissenschaften (ZHAW) vom 29. Januar 2008[^3],
+gestützt auf § 2 der Rahmenprüfungsordnung für Bachelor- und Masterstudiengänge an der Zürcher Hochschule für Angewandte Wissenschaften (ZHAW) vom 29. Januar 2008[^4],
 
 beschliesst:
 
@@ -24,7 +24,7 @@ beschliesst:
 
 ###### § 1 Gegenstand
 
-Diese Studienordnung mit Anhang regelt in Ergänzung zur Rahmenprüfungsordnung für Bachelor- und Masterstudiengänge an der ZHAW vom 29. Januar 2008 (RPO)[^3] die Bachelorstudiengänge des Departements Gesundheit.
+Diese Studienordnung mit Anhang regelt in Ergänzung zur Rahmenprüfungsordnung für Bachelor- und Masterstudiengänge an der ZHAW vom 29. Januar 2008 (RPO)[^4] die Bachelorstudiengänge des Departements Gesundheit.
 
 ###### § 2 Anhang
 
@@ -32,7 +32,7 @@ Einzelheiten zu den Studiengängen, insbesondere zur Eignungsabklärung, zur Bel
 
 ###### § 3 Studienform
 
-<sup>1</sup> Die Bachelorstudiengänge Ergotherapie, Physiotherapie, Hebammen und Pflege werden als Vollzeitstudium geführt.
+<sup>1</sup> Die Bachelorstudiengänge Ergotherapie, Physiotherapie, Hebammen, Pflege sowie Gesundheitsförderung und Prävention werden als Vollzeitstudium geführt.[^1]
 
 <sup>2</sup> Diplomierte Pflegende können unter Anrechnung bereits erworbenen Wissens in den Studiengang Pflege eintreten.
 
@@ -111,7 +111,7 @@ Personen, die an einer andern Hochschule in einem Studiengang endgültig abgewie
 
 ###### § 13 Abschluss
 
-Das Hauptstudium umfasst 120 Credits und ist bestanden, wenn
+<sup>1</sup> Das Hauptstudium umfasst 120 Credits und ist bestanden, wenn
 
 - a. alle promotionsrelevanten Modulgruppen bestanden sind,
 - b. alle promotionsrelevanten Einzelmodule bestanden sind.
@@ -177,7 +177,8 @@ Die Bachelorstudiengänge werden mit folgenden Titeln abgeschlossen:
 - a. Bachelor of Science ZFH in Ergotherapie,
 - b. Bachelor of Science ZFH in Physiotherapie,
 - c. Bachelor of Science ZFH Hebamme,
-- d. Bachelor of Science ZFH in Pflege.
+- d. Bachelor of Science ZFH in Pflege,
+- e. [^5] Bachelor of Science ZFH in Gesundheitsförderung und Prävention.
 
 ###### § 21 Abschlussnote
 
@@ -197,6 +198,8 @@ Diese Studienordnung ersetzt die Studienordnung für die Bachelorstudiengänge E
 
 <sup>2</sup> Neueintretende in höhere Semester und Studierende, die ihr Studium vor dem Studienjahr 2012/2013 aufgenommen haben und infolge Repetition oder Urlaubs in einen anderen Studienjahrgang wechseln, werden für das weitere Studium den Rechtsgrundlagen des neu zugeteilten Studienjahrgangs unterstellt. Die Studienleitung regelt die Anrechnung bereits erbrachter Leistungen.
 
-[^1]: OS 67, 283; Begründung siehe ABl 2012-07-13. Vom Fachhochschulrat genehmigt am 3. Juli 2012.
-[^2]: Inkrafttreten: 1. September 2012.
-[^3]: LS 414.252.3.
+[^1]: Fassung gemäss B vom 24. September 2015 (OS 71, 3; ABl 2015-11-20). In Kraft seit 1. Februar 2016.
+[^2]: OS 67, 283; Begründung siehe ABl 2012-07-13. Vom Fachhochschulrat genehmigt am 3. Juli 2012.
+[^3]: Inkrafttreten: 1. September 2012.
+[^4]: LS 414.252.3.
+[^5]: Eingefügt durch B vom 24. September 2015 (OS 71, 3; ABl 2015-11-20). In Kraft seit 1. Februar 2016.
