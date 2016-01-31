@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "141.3"
 title: "Geschäftsreglement der Regierung und der Staatskanzlei"
 lang: "de"
-version: "2014-10-01"
-source: "https://www.lexfind.ch/tolv/80020/de"
+version: "2016-02-01"
+source: "https://www.lexfind.ch/tolv/80021/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16155"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Gesetzessammlung des Kantons St.Gallen
 141.3
 
 Geschäftsreglement der Regierung und der Staatskanzlei*
-vom 7. Dezember 1951 (Stand 1. Oktober 2014)
+vom 7. Dezember 1951 (Stand 1. Februar 2016)
 
 Landammann und Regierungsrat des Kantons St.Gallen
 verordnen:1
@@ -272,7 +272,7 @@ b) Baupolizei;
 c) Wasserpolizei, Flusskorrektionen und Wildbachverbauungen;
 d) Wasserrecht;
 dbis) Umweltschutz, einschliesslich Gewässerschutz;
-e) Bau und Unterhalt der kantonalen Bauten und Anlagen;
+e)* Immobilienmanagement;
 f) Eisenbahnen, Seilbahnen und Skilifte (Konzessionen, Bauvorlagen usw.);
 g) Verwaltung des Strandbodens an den Seeufern;
 h) Bau und Unterhalt von Schifffahrtsanlagen;
@@ -281,7 +281,9 @@ k) Bergbau;
 l) Arbeitsbeschaffung;
 m) Enteignungen zugunsten des Kantons, öffentliches Beschaffungswesen;
 n) Energieversorung und -nutzung;
-o) Bau und Unterhalt von Flugplätzen.
+o)* Bau und Unterhalt von Flugplätzen;
+p)* Abschluss und Vollzug der Grundbuchgeschäfte für die Regierung und die
+Departemente im Bereich des Finanz- und Verwaltungsvermögens.
 1
 
 Art. 26*
@@ -291,15 +293,15 @@ Sicherheits- und Justizdepartement
 In den Geschäftskreis des Sicherheits- und Justizdepartementes fallen:
 a) Aufsicht über den gesetzmässigen Bestand der mit der Zivil- und Strafrechtspflege betrauten Behörden und Beamten;
 abis) …
-b) kantonale Gesetzgebung und administrative Anwendung: des Zivilrechts, soweit nicht andere Departemente zuständig sind; des Strafrechts; des Zivil- und
-Strafprozessrechts; des Enteignungsrechts (mit Ausnahme der Enteignungen
-zugunsten des Staates);
-bbis) kantonale Gesetzgebung der Verwaltungsrechtspflege;
 1
 
 5
 
 141.3
+b) kantonale Gesetzgebung und administrative Anwendung: des Zivilrechts, soweit nicht andere Departemente zuständig sind; des Strafrechts; des Zivil- und
+Strafprozessrechts; des Enteignungsrechts (mit Ausnahme der Enteignungen
+zugunsten des Staates);
+bbis) kantonale Gesetzgebung der Verwaltungsrechtspflege;
 c) kantonale Gesetzgebung des Verantwortlichkeitsrechts;
 d) Polizeikorps, Ordnungs- und Sicherheitspolizei (insbesondere Aufsicht über
 die Handhabung der Polizei in den Gemeinden, Genehmigung der Polizeireglemente der Gemeinden, Vollzug des eidgenössischen Waffenrechts);
@@ -337,16 +339,16 @@ i) Vorkehren gegen Gesundheitsschädigungen;
 ibis) Veterinärwesen;
 iter) Tierschutz;
 iquater) Hundepolizei;
-k) Forschung im Dienst der Gesundheit;
-l) Heilmittel, Betäubungsmittel und Gifte;
-m) Verkehr mit Lebensmitteln und Gebrauchsgegenständen;
-n) Gerichtsmedizin;
-o) Krankenversicherung.
 1
 
 6
 
 141.3
+k) Forschung im Dienst der Gesundheit;
+l) Heilmittel, Betäubungsmittel und Gifte;
+m) Verkehr mit Lebensmitteln und Gebrauchsgegenständen;
+n) Gerichtsmedizin;
+o) Krankenversicherung.
 Art. 27*
 
 …
@@ -383,6 +385,10 @@ Art. 33*
 
 …
 
+7
+
+141.3
+
 IV. Staatskanzlei
 Art. 34*
 
@@ -409,15 +415,6 @@ a) die Redaktion der Beschlüsse, Botschaften und Vorlagen der Regierung aufgrun
 b) die Ausfertigung der Protokolle der Regierungssitzungen;
 c) die Verbreitung von amtlichen Informationen durch Medienmitteilungen und
 Medienorientierungen sowie über den Internet-Auftritt des Kantons;
-1
-
-5
-
-Insbesondere Art. 7 Abs. 1 Bst. a sowie Art. 32 und 33 StVG, sGS 140.1.
-
-7
-
-141.3
 d) die Ausfertigung und der Versand der von der Regierung oder vom Regierungspräsidenten ausgehenden Schriftstücke;
 e) die Herausgabe der Gesetzessammlung, des Amtsblattes, des Staatskalenders
 und allfälliger weiterer Veröffentlichungen;
@@ -429,6 +426,8 @@ equater) Beratung und Wissensvermittlung in Rechtsetzungsfragen;
 f) die Drucksachen- und Büromaterialverwaltung;
 g) die Beglaubigung von Unterschriften;
 h) der Einzug der Gebühren der Regierung und der Staatskanzlei.
+1
+
 Art. 36*
 
 Materialzentrale
@@ -443,12 +442,19 @@ Politische Rechte
 Die Staatskanzlei vollzieht die eidgenössische und kantonale Gesetzgebung über
 die politischen Rechte. Ihr obliegt insbesondere:
 a) die Vorbereitung und Durchführung von Wahlen und Abstimmungen;
+1
+
+5
+
+8
+
+Insbesondere Art. 7 Abs. 1 Bst. a sowie Art. 32 und 33 StVG, sGS 140.1.
+
+141.3
 b) die Führung des kantonalen Stimmregisters für Auslandschweizerinnen und
 Auslandschweizer;
 c) die Entgegennahme und Prüfung des Zustandekommens von kantonalen Referendums- und Initiativbegehren;
 d) die Beratung und Wissensvermittlung im Bereich politischer Rechte.
-1
-
 Sie erfüllt die vom Gesetz dem Kanton oder dem zuständigen Departement zugewiesenen Aufgaben. Ausgenommen sind Beschwerdeverfahren.
 2
 
@@ -468,9 +474,9 @@ Dieses Reglement gelangt ab 1. Januar 1952 zur Anwendung. Das Geschäftsreglemen
 
 6
 
-8
-
 GS 17, 367.
+
+9
 
 141.3
 
@@ -510,11 +516,13 @@ Art. 23bis
 Art. 23bis
 Art. 24
 Art. 25
+Art. 25, Abs. 1, e)
+Art. 25, Abs. 1, o)
+Art. 25, Abs. 1, p)
 Art. 26
 Art. 26bis
-Art. 27
-Art. 28
-Art. 29
+
+10
 
 Änderungstyp
 Grunderlass
@@ -553,9 +561,9 @@ geändert
 geändert
 geändert
 geändert
-aufgehoben
+eingefügt
 geändert
-aufgehoben
+geändert
 
 nGS-Fundstelle
 GS 20, 74
@@ -584,19 +592,19 @@ GS 20, 74
 42–101
 42–101
 46–8
-48–47
 48–38
+48–47
 2014-045
 42–101
 7, 57
 33–1
 42–101
 42–101
+2016-033
+2016-033
+2016-033
 46–46
 46–95
-9, 881
-42–101
-32–38
 
 Erlassdatum
 07.12.1951
@@ -633,11 +641,11 @@ Erlassdatum
 16.12.1997
 30.10.2007
 30.10.2007
+15.12.2015
+15.12.2015
+15.12.2015
 23.11.2010
 21.06.2011
-17.12.1974
-30.10.2007
-05.05.1997
 
 Vollzugsbeginn
 01.01.1952
@@ -674,16 +682,17 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
+01.02.2016
+01.02.2016
+01.02.2016
 keine Angabe
 keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-
-9
 
 141.3
 Bestimmung
+Art. 27
+Art. 28
+Art. 29
 Art. 30
 Art. 31
 Art. 32
@@ -696,6 +705,9 @@ Art. 37
 
 Änderungstyp
 aufgehoben
+geändert
+aufgehoben
+aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
@@ -706,6 +718,9 @@ eingefügt
 aufgehoben
 
 nGS-Fundstelle
+9, 881
+42–101
+32–38
 32–38
 32–38
 32–38
@@ -717,6 +732,9 @@ nGS-Fundstelle
 32-38
 
 Erlassdatum
+17.12.1974
+30.10.2007
+05.05.1997
 05.05.1997
 05.05.1997
 05.05.1997
@@ -728,6 +746,9 @@ Erlassdatum
 05.05.1997
 
 Vollzugsbeginn
+keine Angabe
+keine Angabe
+keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
@@ -765,9 +786,6 @@ aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
-aufgehoben
-aufgehoben
-geändert
 
 nGS-Fundstelle
 GS 20, 74
@@ -796,9 +814,6 @@ GS 20, 74
 32–38
 32–38
 32–38
-32–38
-32-38
-33–1
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum
@@ -828,17 +843,9 @@ Erlassdatum
 05.05.1997
 05.05.1997
 05.05.1997
-05.05.1997
-05.05.1997
-16.12.1997
-
-10
 
 Vollzugsbeginn
 01.01.1952
-keine Angabe
-keine Angabe
-keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
@@ -892,12 +899,14 @@ Art. 29
 Art. 30
 Art. 31
 Art. 32
-Art. 33
-Art. 37
-Erlasstitel
+
+11
 
 141.3
 Erlassdatum
+05.05.1997
+05.05.1997
+16.12.1997
 16.12.1997
 16.12.1997
 16.12.1997
@@ -917,6 +926,11 @@ Erlassdatum
 11.12.2012
 29.04.2014
 29.04.2014
+15.12.2015
+15.12.2015
+15.12.2015
+
+12
 
 Vollzugsbeginn
 keine Angabe
@@ -929,6 +943,9 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
 01.09.2009
 01.09.2009
 keine Angabe
@@ -938,8 +955,14 @@ keine Angabe
 01.01.2013
 01.10.2014
 01.10.2014
+01.02.2016
+01.02.2016
+01.02.2016
 
 Bestimmung
+Art. 33
+Art. 37
+Erlasstitel
 Ingress
 Gliederungstitel 2.
 Art. 23bis
@@ -959,8 +982,14 @@ Art. 22
 Art. 22
 Art. 22, Abs. 1, a)
 Art. 36bis
+Art. 25, Abs. 1, e)
+Art. 25, Abs. 1, o)
+Art. 25, Abs. 1, p)
 
 Änderungstyp
+aufgehoben
+aufgehoben
+geändert
 geändert
 geändert
 aufgehoben
@@ -980,8 +1009,14 @@ geändert
 geändert
 geändert
 eingefügt
+geändert
+geändert
+eingefügt
 
 nGS-Fundstelle
+32–38
+32-38
+33–1
 33–1
 33–1
 33–1
@@ -997,9 +1032,10 @@ nGS-Fundstelle
 46–46
 46–8
 46–95
-48–47
 48–38
+48–47
 2014-045
 2014-045
-
-11
+2016-033
+2016-033
+2016-033
