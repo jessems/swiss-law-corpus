@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "516a"
 title: "Studienreglement über die Ausbildung der Pädagogischen Hochschule Luzern"
 lang: "de"
-version: "2015-02-01"
-source: "https://www.lexfind.ch/tolv/62604/de"
+version: "2016-02-01"
+source: "https://www.lexfind.ch/tolv/62605/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11843"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Studienreglement
 über die Ausbildung der Pädagogischen Hochschule
 Luzern
 (PH-Ausbildungsreglement)
-vom 20. September 2013 (Stand 1. Februar 2015)
+vom 20. September 2013 (Stand 1. Februar 2016)
 
 Der Rektor der Pädagogischen Hochschule Luzern,
 gestützt auf § 14 Absatz 1j des Gesetzes über die Lehrerinnen- und Lehrerbildung und
@@ -121,14 +121,14 @@ Reglement über die Anerkennung der Lehrdiplome für Maturitätsschulen vom 4. J
 der Sonderpädagogik (Vertiefungsrichtung Heilpädagogische Früherziehung und Vertiefungsrichtung
 Schulische Heilpädagogik) vom 12. Juni 2008 (Ziff. 4.2.2.2. Erlasssammlung der EDK); Richtlinien für
 den Vollzug des Reglements über die Anerkennung der Diplome im Bereich der Sonderpädagogik
-(Vertiefungsrichtung Heilpädagogische Früherziehung und Vertiefungsrichtung Schulische Heilpädagogik) vom 11. September 2008 (Ziff. 4.2.2.2.1. Erlasssammlung der EDK); Reglement über die Anerkennung von Hochschuldiplomen für Lehrkräfte der Vorschulstufe und der Primarstufe vom 10. Juni
-1999 (Ziff. 4.2.2.3. Erlasssammlung der EDK); Richtlinien für die Anerkennung von Lehrbefähigungen für zusätzliche Fächer und zusätzliche Klassenstufen der Vorschul- und Primarstufe sowie für
-zusätzliche Fächer der Sekundarstufe I vom 28. Oktober 2010 (Ziff. 4.2.2.3.1. Erlasssammlung der
-EDK); Reglement über die Anerkennung von Hochschuldiplomen für Lehrkräfte der Sekundarstufe I
-vom 26. August 1999 (Ziff. 4.2.2.4. Erlasssammlung der EDK); Richtlinien für die Anerkennung einer
-Ausbildung zur Lehrperson der Sekundarstufe I auf Masterstufe für Lehrpersonen der Vorschul- und
-Primarstufe sowie der Primarstufe vom 28. Oktober 2010 (Ziff. 4.2.2.4.1. Erlasssammlung der EDK).
-Auf diese Erlasse wird im Folgenden nicht mehr hingewiesen.
+(Vertiefungsrichtung Heilpädagogische Früherziehung und Vertiefungsrichtung Schulische
+Heilpädagogik) vom 11. September 2008 (Ziff. 4.2.2.2.1. Erlasssammlung der EDK); Reglement über
+die Anerkennung von Hochschuldiplomen für Lehrkräfte der Vorschulstufe und der Primarstufe vom
+10. Juni 1999 (Ziff. 4.2.2.3. Erlasssammlung der EDK); Richtlinien für die Anerkennung von Lehrbefähigungen für zusätzliche Fächer und zusätzliche Klassenstufen der Vorschul- und Primarstufe sowie
+für zusätzliche Fächer der Sekundarstufe I vom 28. Oktober 2010 (Ziff. 4.2.2.3.1. Erlasssammlung
+der EDK); Reglement über die Anerkennung von Hochschuldiplomen für Lehrkräfte der Sekundarstufe
+I vom 26. August 1999 (Ziff. 4.2.2.4. Erlasssammlung der EDK); Richtlinien für die Anerkennung einer Ausbildung zur Lehrperson der Sekundarstufe I auf Masterstufe für Lehrpersonen der Vorschulund Primarstufe sowie der Primarstufe vom 28. Oktober 2010 (Ziff. 4.2.2.4.1. Erlasssammlung der
+EDK). Auf diese Erlasse wird im Folgenden nicht mehr hingewiesen.
 
 4
 
@@ -139,9 +139,9 @@ b.
 für an einer Universität immatrikulierte Studierende, die ein Studium in der entsprechenden Studienrichtung absolvieren, einen erfolgreichen Abschluss des
 Grundstudiums oder einen Bachelorabschluss im Hauptfach der entsprechenden
 Studienrichtung oder
-für Bewerberinnen und Bewerber, welche ein Lehrdiplom in einem Zusatzfach erlangen wollen, ein EDK-anerkanntes Lehrdiplom für Maturitätsschulen und fachwissenschaftliche Studienleistungen im Umfang von mindestens 30 ECTS-Punkten im Fach der entsprechenden Studienrichtung.
+für Bewerberinnen und Bewerber, welche ein Lehrdiplom in einem Zusatzfach erlangen wollen, ein EDK-anerkanntes Lehrdiplom für Maturitätsschulen und fachwissenschaftliche Studienleistungen im Umfang von mindestens 60 ECTS-Punkten im Fach der entsprechenden Studienrichtung.
 
-c.
+c. *
 
 Art. 7
 
@@ -156,12 +156,12 @@ nachzuweisen.
 
 Bewerberinnen und Bewerber ohne EDK-anerkanntes Lehrdiplom haben insgesamt
 mindestens zwei Jahre unterrichtspraktische Erfahrung an Regelklassen der Vorschul-,
-Primar- oder Sekundarstufe I oder praktische Erfahrung in einem verwandten Studienbereich im Umfang von jährlich mindestens 50 Prozent Beschäftigungsgrad nachzuweisen.
-Die PH Luzern kann für das Studium Auflagen erteilen.
+Primar- oder Sekundarstufe I oder praktische Erfahrung in einem verwandten Studienbereich im Umfang von jährlich mindestens 50 Prozent Beschäftigungsgrad nachzuweisen. *
 3
 
 Die Zulassung zum Teilzeitstudium im Studiengang Schulische Heilpädagogik setzt
-eine Bestätigung über ein bestehendes Anstellungsverhältnis oder eine Absichtserklärung über ein ab Studienbeginn geplantes Anstellungsverhältnis im heilpädagogischen Bereich voraus.
+eine Bestätigung über ein bestehendes Anstellungsverhältnis oder eine Absichtserklärung über ein ab Studienbeginn geplantes Anstellungsverhältnis im heilpädagogischen
+Bereich voraus.
 
 Art. 8 *
 
@@ -223,6 +223,9 @@ d.
 EDK-anerkanntes Lehrdiplom für den Kindergarten oder EDK-anerkanntes Fachlehrdiplom für die Primarstufe,
 e.
 Abschluss einer mindestens dreijährigen anerkannten Berufsausbildung mit mindestens zweijähriger Arbeits- und Berufserfahrung.
+3
+Die Bestimmung über den Sprachennachweis gilt sinngemäss für die Zulassung zum
+erweiterten Aufnahmeverfahren. *
 1
 
 Art. 12 *
@@ -233,16 +236,16 @@ Bewerberin oder des Bewerbers abgeklärt und die zu prüfenden Fächer festgeleg
 Bewerberin oder dem Bewerber werden die Möglichkeiten zur Vorbereitung auf die Aufnahmeprüfung aufgezeigt. Diese Bestimmung gilt nicht für Bewerberinnen und Bewerber ohne formalen Zulassungsausweis (Aufnahme «sur dossier»).
 1
 
+6
+
+Nr. 516a
+
 Art. 13
 
 Vorbereitungskurs
 Bewerberinnen und Bewerber können zur Vorbereitung der Aufnahmeprüfung einen
 Vorbereitungskurs besuchen. *
 1
-
-6
-
-Nr. 516a
 
 2
 
@@ -263,8 +266,7 @@ a.
 Prüfungen in den Fachbereichen Deutsch und Mathematik,
 b.
 eine Prüfung in einer Fremdsprache: Französisch oder Englisch,
-c.
-Prüfungen in zwei Fächern aus dem Fachbereich Naturwissenschaften,
+c. * Prüfungen in drei Fächern aus dem Fachbereich Naturwissenschaften,
 d.
 Prüfungen in zwei Fächern aus dem Fachbereich Geistes- und Sozialwissenschaften,
 e.
@@ -286,17 +288,6 @@ eine schriftliche Einzelarbeit und
 c.
 zwei Prüfungsgespräche.
 
-Art. 15
-
-Bestehen der Aufnahmeprüfung
-Die Aufnahmeprüfung ist bestanden, wenn
-a.
-der ungerundete Durchschnitt der Noten aller absolvierten Prüfungen mindestens
-4,0 beträgt,
-b.
-höchstens zwei Noten ungenügend sind,
-1
-
 4
 
 Richtlinien über die zusätzlichen Leistungen für die Fachmaturität im Berufsfeld Pädagogik vom 11.
@@ -308,25 +299,33 @@ Nr. 516a
 
 7
 
-c.
+Art. 15
 
-die Summe der Notenabweichungen der Prüfungsfächer von 4,0 nach unten nicht
-mehr als 1 Punkt beträgt und
-d.
-die Vertiefungsarbeiten im erweiterten Aufnahmeverfahren für die Sekundarstufe I
+Bestehen der Aufnahmeprüfung
+Für jeden Fachbereich wird je eine Note erteilt. Die Aufnahmeprüfung ist bestanden,
+wenn *
+a. * der ungerundete Durchschnitt der Noten aller Fachbereiche mindestens 4,0 beträgt,
+b. * höchstens zwei Noten der Fachbereiche unter 4,0 liegen,
+c. * die Summe der Notenabweichungen aller Fachbereiche von 4,0 nach unten nicht
+mehr als 1 Punkt beträgt,
+d. * die Fachbereiche Deutsch und Französisch oder Englisch je mit mindestens der
+Note 4,0 bewertet wurden und
+e. * die Vertiefungsarbeiten im erweiterten Aufnahmeverfahren für die Sekundarstufe I
 je mit mindestens der Note 4,0 bewertet wurden.
 1bis
 Die Aufnahmeprüfung «sur dossier» ist bestanden, wenn das Bewerbungsdossier, die
 Einzelarbeit und die Prüfungsgespräche mit «erfüllt» bewertet wurden. *
+1
+
 2
 
-Die Aufnahmeprüfung kann einmal wiederholt werden. Die Wiederholung muss
-spätestens im darauf folgenden Jahr absolviert werden. Bewerberinnen und Bewerber
-mit formalem Zulassungsausweis, die maximal drei Fächer nicht bestanden haben, können diese Prüfungen im selben Jahr vor Studienbeginn wiederholen. *
+Die Aufnahmeprüfung kann einmal wiederholt werden. Die Wiederholung muss spätestens im darauf folgenden Jahr absolviert werden. Bewerberinnen und Bewerber mit
+formalem Zulassungsausweis, die maximal drei Fachbereiche nicht bestanden haben,
+können diese Prüfungen im selben Jahr vor Studienbeginn wiederholen. *
 3
 
-Die Wiederholung der Aufnahmeprüfung für Bewerberinnen und Bewerber mit formalem Zulassungsausweis umfasst diejenigen Fächer oder Vertiefungsarbeiten, welche mit
-einer Note unter 4,0 bewertet wurden. Im Aufnahmeverfahren «sur dossier» ist die ganze Aufnahmeprüfung zu wiederholen. *
+Die Wiederholung der Aufnahmeprüfung für Bewerberinnen und Bewerber mit formalem Zulassungsausweis umfasst diejenigen Fachbereiche, Teilprüfungen oder Vertiefungsarbeiten, welche mit einer Note unter 4,0 bewertet wurden. Im Aufnahmeverfahren
+«sur dossier» ist die ganze Aufnahmeprüfung zu wiederholen. *
 4
 
 Die Bestimmung über die Aufnahme mit Karenzfrist gilt für Bewerberinnen und Bewerber mit formalem Zulassungsausweis sinngemäss. Bewerberinnen und Bewerber
@@ -348,17 +347,19 @@ Bachelor- und Masterstudium Sekundarstufe I,
 d. * Studium für Lehrdiplome der Sekundarstufe II für Maturitätsschulen,
 e.
 Masterstudium Schulische Heilpädagogik.
-2
-Die Regelstudiendauer beträgt für die Studiengänge Kindergarten und Unterstufe der
-Primarschule, Primarstufe sowie für das berufsbegleitende Studium im Studiengang
-Schulische Heilpädagogik je sechs Semester, für das Vollzeitstudium im Studiengang
-Schulische Heilpädagogik vier Semester, für den Studiengang Sekundarstufe I neun Semester sowie für den Studiengang Lehrdiplom Sekundarstufe II für Maturitätsschulen
-zwei Semester. Das Studium muss spätestens ein Jahr nach Ablauf der doppelten Regelstudiendauer beendet sein. Studierende, welche das Studium bis dahin nicht beendet haben, werden von der PH Luzern ausgeschlossen. Aus wichtigen Gründen kann eine Verlängerung des Studiums bewilligt werden. *
 1
 
 8
 
 Nr. 516a
+
+2
+
+Die Regelstudiendauer beträgt für die Studiengänge Kindergarten und Unterstufe der
+Primarschule, Primarstufe sowie für das berufsbegleitende Studium im Studiengang
+Schulische Heilpädagogik je sechs Semester, für das Vollzeitstudium im Studiengang
+Schulische Heilpädagogik vier Semester, für den Studiengang Sekundarstufe I neun Semester sowie für den Studiengang Lehrdiplom Sekundarstufe II für Maturitätsschulen
+zwei Semester. Das Studium muss spätestens ein Jahr nach Ablauf der doppelten Regelstudiendauer beendet sein. Studierende, welche das Studium bis dahin nicht beendet haben, werden von der PH Luzern ausgeschlossen. Aus wichtigen Gründen kann eine Verlängerung des Studiums bewilligt werden. *
 
 Art. 17
 
@@ -406,21 +407,16 @@ Teilmodule sind zeitlich abgeschlossene Lerneinheiten, die sich auf ein Semester
 Jedem Teilmodul wird eine bestimmte Anzahl ECTS-Punkte zugeordnet. Ein Teilmodul kann mit oder ohne Leistungsnachweis abgeschlossen werden. Die ECTS-Punkte
 werden erteilt, wenn das Hauptmodul erfolgreich abgeschlossen ist.
 
+Nr. 516a
+
+9
+
 3.2 Studienleistungen
 Art. 20
 
 Anerkennung von Vorleistungen
 Vorleistungen können anerkannt werden, wenn sie gleichwertig zu erforderlichen Studienleistungen an der PH Luzern sind. Die Anerkennung richtet sich nach den massgebenden Richtlinien der EDK5.
 1
-
-5
-
-Richtlinien für die Anrechnung bereits erbrachter formaler Bildungsleistungen im Rahmen der Anerkennung von Hochschuldiplomen für die Vorschul- und Primarstufe, für die Sekundarstufe I sowie für
-Logopädie und Psychomotoriktherapie vom 18. März 2014; Richtlinien für die Anrechnung bereits er-
-
-Nr. 516a
-
-9
 
 2
 
@@ -470,6 +466,16 @@ Jedes Teilmodul innerhalb eines Hauptmoduls muss bestanden werden. Ein Teilmodul
 ist bestanden, wenn die festgelegten Anforderungen erfüllt sind.
 1
 
+5
+
+Richtlinien für die Anrechnung bereits erbrachter formaler Bildungsleistungen im Rahmen der Anerkennung von Hochschuldiplomen für die Vorschul- und Primarstufe, für die Sekundarstufe I sowie für
+Logopädie und Psychomotoriktherapie vom 18. März 2014; Richtlinien für die Anrechnung bereits erbrachter Studienleistungen im Rahmen der Anerkennung von Lehrdiplomen für Maturitätsschulen sowie von Hochschuldiplomen im Bereich der Sonderpädagogik (Vertiefungsrichtung Heilpädagogische
+Früherziehung und Vertiefungsrichtung Schulische Heilpädagogik) vom 18. März 2014.
+
+10
+
+Nr. 516a
+
 2
 
 Die Kompensation einer ungenügenden Leistung in einem Teilmodul ist möglich, wenn
@@ -487,13 +493,7 @@ eine Präsenzpflicht besteht.
 
 Wird die Präsenzpflicht in einem Teilmodul verletzt, gilt das Teilmodul als nicht bestanden. Die Studiengangsleiterin oder der Studiengangsleiter kann Ausnahmen von der
 Präsenzpflicht bewilligen, wenn wichtige Gründe vorliegen.
-brachter Studienleistungen im Rahmen der Anerkennung von Lehrdiplomen für Maturitätsschulen sowie von Hochschuldiplomen im Bereich der Sonderpädagogik (Vertiefungsrichtung Heilpädagogische
-Früherziehung und Vertiefungsrichtung Schulische Heilpädagogik) vom 18. März 2014.
-
-10
 3
-
-Nr. 516a
 
 Näheres wird in den Ausführungsbestimmungen geregelt.
 
@@ -506,13 +506,12 @@ Teilmoduls gilt, kann zweimal wiederholt werden. Praktika sowie Teilmodule, die 
 
 2
 
-In den Studiengängen Kindergarten und Unterstufe der Primarschule, Primarstufe sowie Sekundarstufe I müssen Studierende alle Teilmodule, die zur Eignungsabklärung
-gehören, wiederholen, wenn ein Teilmodul nicht erfüllt ist.
+In den Studiengängen Kindergarten und Unterstufe der Primarschule, Primarstufe sowie Sekundarstufe I müssen Studierende alle Teilmodule, die zur Eignungsabklärung gehören, wiederholen, wenn ein Teilmodul nicht erfüllt ist.
 3
 
 Studierende, welche einen Leistungsnachweis oder ein Teilmodul auch im Rahmen der
-letzten Wiederholungsmöglichkeit nicht bestehen, können das Studium nicht weiterführen. Vorbehalten bleibt der höchstens zweimalige Wechsel in einem Wahlpflichtfach
-des Studienbereichs «Fachwissenschaften und Fachdidaktiken».
+letzten Wiederholungsmöglichkeit nicht bestehen, können das Studium nicht weiterführen. Vorbehalten bleibt der höchstens zweimalige Wechsel in einem Wahlpflichtfach des
+Studienbereichs «Fachwissenschaften und Fachdidaktiken».
 
 3.3 Abschluss des Studiums
 Art. 26
@@ -534,7 +533,13 @@ c.
 einer Prüfung im Studienbereich «Bildungs- und Sozialwissenschaften» und
 d.
 der Bachelorarbeit.
+
+Nr. 516a
+
+11
+
 3
+
 Die Bachelorprüfung im Studiengang Primarstufe besteht aus
 a.
 Prüfungen in den gewählten Fächern des Studienbereichs «Fachwissenschaften
@@ -553,11 +558,6 @@ b.
 einer Prüfung im Studienbereich «Bildungs- und Sozialwissenschaften».
 5
 …*
-
-Nr. 516a
-
-11
-
 6
 
 Die Masterprüfung im Studiengang Sekundarstufe I besteht aus
@@ -608,6 +608,10 @@ Eine nicht bestandene Prüfung oder eine nicht bestandene Bachelor- oder Mastera
 kann an einem ordentlichen Prüfungstermin einmal wiederholt werden.
 1
 
+12
+
+Nr. 516a
+
 2
 
 Studierende, welche eine Prüfung oder eine Bachelor- oder Masterarbeit auch im Rahmen der Wiederholung nicht bestehen, können das Studium in diesem Studiengang nicht
@@ -620,10 +624,6 @@ Die Abschlussprüfung ist bestanden, wenn sämtliche Prüfungen und die Bachelor
 Masterarbeit mindestens mit dem Leistungswert E gemäss der Bewertungsskala bewertet werden.
 1
 
-12
-
-Nr. 516a
-
 Art. 30
 
 Diplom
@@ -635,8 +635,8 @@ PH Luzern unterzeichnet.
 
 1bis
 
-Die Erteilung des Diploms im Studiengang Lehrdiplom Sekundarstufe II für Maturitätsschulen setzt einen Masterabschluss oder einen äquivalenten Abschluss einer Hochschule im zu unterrichtenden Fach sowie einen Umfang des absolvierten fachwissenschaftlichen Studiums von mindestens 120 ECTS-Punkten für das Erstfach und von
-mindestens 90 ECTS-Punkten für das Zweitfach voraus. *
+Die Erteilung des Diploms im Studiengang Lehrdiplom Sekundarstufe II für Maturitätsschulen setzt einen Masterabschluss oder einen äquivalenten Abschluss einer Hochschule im zu unterrichtenden Fach sowie einen Umfang des absolvierten fachwissenschaftlichen Studiums von mindestens 120 ECTS-Punkten für das Mono- oder Erstfach
+und von mindestens 90 ECTS-Punkten für das Zweit- oder Zusatzfach voraus. *
 1ter
 
 Die Erteilung des Diploms im Studiengang Schulische Heilpädagogik setzt eine nachgewiesene studienbegleitende Berufstätigkeit in einem heilpädagogischen Tätigkeitsfeld
@@ -655,6 +655,15 @@ ein Diplomzusatz, welcher den absolvierten Studiengang und die Ausbildungsziele 
 c.
 eine Bescheinigung über das Spezialisierungsstudium in den Studiengängen Kindergarten und Unterstufe der Primarschule, Primarstufe sowie Sekundarstufe I.
 
+6
+
+Reglement über die Benennung der Diplome sowie der Weiterbildungsmaster im Bereich der Lehrerinnen- und Lehrerbildung im Rahmen der Bologna-Reform (Titelreglement) vom 28. Oktober 2005
+(Erlasssammlung der EDK Ziff. 4.2.2.6.).
+
+Nr. 516a
+
+13
+
 4 Organe
 Art. 31
 
@@ -671,14 +680,6 @@ erlässt für jeden Studiengang einen Studienplan nach den Vorgaben der EDK und
 legt diesen dem Bildungs- und Kulturdepartement des Kantons Luzern zur Genehmigung vor,
 b.
 entscheidet über die Aufnahme in die Ausbildung an der PH Luzern.
-6
-
-Reglement über die Benennung der Diplome sowie der Weiterbildungsmaster im Bereich der Lehrerinnen- und Lehrerbildung im Rahmen der Bologna-Reform (Titelreglement) vom 28. Oktober 2005
-(Erlasssammlung der EDK Ziff. 4.2.2.6.).
-
-Nr. 516a
-
-13
 
 Art. 32
 
@@ -719,6 +720,10 @@ Dozentin oder Dozent
 Die zuständige Dozentin oder der zuständige Dozent entscheidet über das Bestehen eines Teilmoduls.
 1
 
+14
+
+Nr. 516a
+
 Art. 36
 
 Prüfungskommission
@@ -738,13 +743,7 @@ b.
 c.
 am Ende des Studiums über das Bestehen der Abschlussprüfung sowie über die
 Erteilung des entsprechenden Lehrdiploms.
-
-14
-
-Nr. 516a
-
 3
-
 Die Prüfungskommission eröffnet den Entscheid über das Nichtbestehen eines Teilmoduls, wenn nur noch eine Möglichkeit zum Bestehen des Teilmoduls gegeben ist.
 
 Art. 37
@@ -782,6 +781,10 @@ Art. 39
 Disziplinartatbestände
 Die Studierenden haben sich an die Hausordnung zu halten.
 
+Nr. 516a
+
+15
+
 2
 
 Studierende, die gegen Erlasse der PH Luzern oder gegen Anordnungen der zuständigen Organe oder der Dozentinnen und Dozenten verstossen oder die sich unredlich verhalten, insbesondere durch den Gebrauch unerlaubter Hilfsmittel bei Leistungsnachweisen und Abschlussprüfungen, können disziplinarisch bestraft werden.
@@ -799,16 +802,9 @@ Disziplinarmassnahmen
 Disziplinarmassnahmen sind:
 a.
 mündliche Verwarnung,
-1
-
-Nr. 516a
-
-15
-
 b.
-c.
-
 schriftlicher Verweis,
+c.
 Androhung des Ausschlusses von einzelnen Veranstaltungen oder von einzelnen
 Prüfungen,
 d.
@@ -820,6 +816,8 @@ Ausschluss aus der PH Luzern.
 2
 Der oder dem betroffenen Studierenden ist vor Anordnung einer Disziplinarmassnahme
 das rechtliche Gehör zu gewähren.
+1
+
 3
 
 Art und Dauer der Disziplinarmassnahme richtet sich nach der Bedeutung der beeinträchtigten oder gefährdeten Interessen der PH Luzern sowie nach dem Verschulden, den
@@ -845,6 +843,10 @@ oder eine andere Studienleistung aus wichtigen Gründen nicht antreten oder voll
 kann, hat das zuständige Organ umgehend zu informieren und gegebenenfalls ein Arztzeugnis beizubringen.
 1
 
+16
+
+Nr. 516a
+
 2
 
 Ist die Verhinderung unentschuldigt oder liegen keine wichtigen Gründe für die Verhinderung vor, so gilt die entsprechende Studienleistung als nicht bestanden.
@@ -861,10 +863,6 @@ Prorektorin oder der Prorektor Ausbildung eine erneute Eignungsabklärung anordn
 
 Die Rektorin oder der Rektor kann Studierende, bei denen sich während der Ausbildung herausstellt, dass die persönliche Eignung für die Berufsausübung fehlt, von der
 Ausbildung ausschliessen.
-
-16
-
-Nr. 516a
 
 Art. 44
 
@@ -901,6 +899,12 @@ Studierende, die unter dem Konkordatsrecht an die Pädagogische Hochschule Zentr
 Aufnahmeverfahren, die vor Inkrafttreten dieses Reglements begonnen haben, werden
 nach bisherigem Recht abgeschlossen.
 
+7
+
+SRL Nr. 40
+
+Nr. 516a
+
 Art. 46
 
 Inkrafttreten
@@ -910,17 +914,17 @@ durch das Bildungs- und Kulturdepartement des Kantons Luzern zu genehmigen. 8
 
 2
 
-7
 8
 
 Das Ausbildungsreglement ist zu veröffentlichen.
 
-SRL Nr. 40
 Vom Bildungs- und Kulturdepartement des Kantons Luzern genehmigt am 20. September 2013.
 
-Nr. 516a
-
 17
+
+18
+
+Nr. 516a
 
 Änderungstabelle - nach Paragraf
 Element
@@ -930,13 +934,25 @@ Art. 4
 Art. 6
 Art. 6 Abs. 1
 Art. 6 Abs. 1
+Art. 6 Abs. 1, c.
+Art. 7 Abs. 2
 Art. 8
+Art. 11 Abs. 3
 Art. 12
 Art. 13 Abs. 1
 Art. 14 Abs. 2
+Art. 14 Abs. 2, c.
 Art. 14 Abs. 4
+Art. 15 Abs. 1
+Art. 15 Abs. 1, a.
+Art. 15 Abs. 1, b.
+Art. 15 Abs. 1, c.
+Art. 15 Abs. 1, d.
+Art. 15 Abs. 1, e.
 Art. 15 Abs. 1bis
 Art. 15 Abs. 2
+Art. 15 Abs. 2
+Art. 15 Abs. 3
 Art. 15 Abs. 3
 Art. 15 Abs. 4
 Art. 16 Abs. 1, d.
@@ -945,6 +961,7 @@ Art. 20 Abs. 2
 Art. 26 Abs. 5
 Art. 26 Abs. 7
 Art. 26 Abs. 8
+Art. 30 Abs. 1bis
 Art. 30 Abs. 1bis
 Art. 30 Abs. 1ter
 Art. 36 Abs. 1
@@ -956,15 +973,27 @@ Beschlussdatum
 07.01.2015
 07.01.2015
 07.01.2015
+20.11.2015
+20.11.2015
 07.01.2015
+20.11.2015
 04.07.2014
 07.01.2015
 04.07.2014
+20.11.2015
+04.07.2014
+20.11.2015
+20.11.2015
+20.11.2015
+20.11.2015
+20.11.2015
+20.11.2015
 04.07.2014
 04.07.2014
+20.11.2015
 04.07.2014
+20.11.2015
 04.07.2014
-04.07.2014
 07.01.2015
 07.01.2015
 07.01.2015
@@ -972,6 +1001,7 @@ Beschlussdatum
 07.01.2015
 07.01.2015
 07.01.2015
+20.11.2015
 07.01.2015
 07.01.2015
 
@@ -982,15 +1012,27 @@ Inkrafttreten
 01.02.2015
 01.02.2015
 01.02.2015
+01.02.2016
+01.02.2016
 01.02.2015
+01.02.2016
 01.04.2014
 01.02.2015
 01.04.2014
+01.02.2016
+01.04.2014
+01.02.2016
+01.02.2016
+01.02.2016
+01.02.2016
+01.02.2016
+01.02.2016
 01.04.2014
 01.04.2014
+01.02.2016
 01.04.2014
+01.02.2016
 01.04.2014
-01.04.2014
 01.02.2015
 01.02.2015
 01.02.2015
@@ -998,6 +1040,7 @@ Inkrafttreten
 01.02.2015
 01.02.2015
 01.02.2015
+01.02.2016
 01.02.2015
 01.02.2015
 
@@ -1011,9 +1054,21 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
 geändert
 eingefügt
 eingefügt
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -1024,6 +1079,7 @@ aufgehoben
 geändert
 geändert
 eingefügt
+geändert
 eingefügt
 geändert
 
@@ -1034,15 +1090,27 @@ G 2014 296
 G 2015 40
 G 2015 40
 G 2015 40
+G 2015 353
+G 2015 353
 G 2015 40
+G 2015 353
 G 2014 296
 G 2015 40
 G 2014 296
+G 2015 353
+G 2014 296
+G 2015 353
+G 2015 353
+G 2015 353
+G 2015 353
+G 2015 353
+G 2015 353
 G 2014 296
 G 2014 296
+G 2015 353
 G 2014 296
+G 2015 353
 G 2014 296
-G 2014 296
 G 2015 40
 G 2015 40
 G 2015 40
@@ -1050,12 +1118,13 @@ G 2015 40
 G 2015 40
 G 2015 40
 G 2015 40
+G 2015 353
 G 2015 40
 G 2015 40
-
-18
 
 Nr. 516a
+
+19
 
 Änderungstabelle - nach Beschlussdatum
 Beschlussdatum
@@ -1083,6 +1152,19 @@ Beschlussdatum
 07.01.2015
 07.01.2015
 07.01.2015
+20.11.2015
+20.11.2015
+20.11.2015
+20.11.2015
+20.11.2015
+20.11.2015
+20.11.2015
+20.11.2015
+20.11.2015
+20.11.2015
+20.11.2015
+20.11.2015
+20.11.2015
 
 Inkrafttreten
 01.08.2013
@@ -1109,6 +1191,19 @@ Inkrafttreten
 01.02.2015
 01.02.2015
 01.02.2015
+01.02.2016
+01.02.2016
+01.02.2016
+01.02.2016
+01.02.2016
+01.02.2016
+01.02.2016
+01.02.2016
+01.02.2016
+01.02.2016
+01.02.2016
+01.02.2016
+01.02.2016
 
 Element
 Erlass
@@ -1135,6 +1230,19 @@ Art. 26 Abs. 8
 Art. 30 Abs. 1bis
 Art. 30 Abs. 1ter
 Art. 36 Abs. 1
+Art. 6 Abs. 1, c.
+Art. 7 Abs. 2
+Art. 11 Abs. 3
+Art. 14 Abs. 2, c.
+Art. 15 Abs. 1
+Art. 15 Abs. 1, a.
+Art. 15 Abs. 1, b.
+Art. 15 Abs. 1, c.
+Art. 15 Abs. 1, d.
+Art. 15 Abs. 1, e.
+Art. 15 Abs. 2
+Art. 15 Abs. 3
+Art. 30 Abs. 1bis
 
 Änderung
 Erstfassung
@@ -1160,6 +1268,19 @@ geändert
 geändert
 eingefügt
 eingefügt
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
 geändert
 
 Fundstelle G
@@ -1187,3 +1308,16 @@ G 2015 40
 G 2015 40
 G 2015 40
 G 2015 40
+G 2015 353
+G 2015 353
+G 2015 353
+G 2015 353
+G 2015 353
+G 2015 353
+G 2015 353
+G 2015 353
+G 2015 353
+G 2015 353
+G 2015 353
+G 2015 353
+G 2015 353
