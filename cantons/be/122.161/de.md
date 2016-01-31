@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "122.161"
 title: "Verordnung über Niederlassung und Aufenthalt der Schweizer"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/129489/de"
+version: "2016-02-01"
+source: "https://www.lexfind.ch/tolv/129498/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23044"
 format: "pdf"
 ---
@@ -15,18 +15,18 @@ format: "pdf"
 
 Verordnung
 über Niederlassung und Aufenthalt der Schweizer (VNA)
-vom 18.06.1986 (Stand 01.01.2014)
+vom 18.06.1986 (Stand 01.02.2016)
 
 Der Regierungsrat des Kantons Bern,
-in Ausführung von Artikel 17 des Gesetzes vom 12. September 1985 über Nie derlassung und Aufenthalt der Schweizer1),
+in Ausführung von Artikel 17 des Gesetzes vom 12. September 1985 über Niederlassung und Aufenthalt der Schweizer1),
 auf Antrag der Gemeindedirektion,
 beschliesst:
 Art. 1
 Heimatausweis
 1
 Der Heimatausweis wird von der Einwohnerkontrolle der Gemeinde, wo der
-Heimatschein hinterlegt ist, zum befristeten Aufenthalt an einem bestimmten Ort
-ausgestellt.
+Heimatschein hinterlegt ist, zum befristeten Aufenthalt an einem bestimmten
+Ort ausgestellt.
 2
 
 Er enthält die vollständigen Personalien. Mit seiner Abgabe erklärt die
@@ -45,8 +45,11 @@ c
 die Angaben gemäss Artikel 6 des Bundesgesetzes vom 23. Juni 2006
 über die Harmonisierung der Einwohnerregister und anderer amtlicher
 Personenregister (Registerharmonisierungsgesetz, RHG 2)),
-die ZPV-Nummer der Zentralen Personenverwaltung der Kantonsverwaltung, die administrative und die physische Wohnungsnummer gemäss Artikel 14a und 15 der Verordnung vom 12. März 2008 über die Harmonisierung amtlicher Register (RegV3)), die Korrespondenzsprache, das Datum
-der Anmeldung, die Art der eingelegten Ausweisschrift und des ausgestellten Ausweises;
+die administrative und die physische Wohnungsnummer gemäss Artikel
+14a und 15 der Verordnung vom 12. März 2008 über die Harmonisierung
+amtlicher Register (RegV3)), die Korrespondenzsprache, das Datum der
+Anmeldung, die Art der eingelegten Ausweisschrift und des ausgestellten
+Ausweises;
 die Personalien der minderjährigen Kinder, deren Eltern miteinander verheiratet sind, gemäss Familienausweis oder Familienbüchlein der Eltern; 4)
 
 BSG 122.11
@@ -59,20 +62,20 @@ Die Buchstaben c bis e entsprechen den bisherigen Buchstaben b bis d
 1986 d 226 | f 233
 2)
 
-2
-
 122.161
-
 d*
+
+e
+
+2
 
 von Personen, die unter umfassender Beistandschaft stehen, sowie von
 Minderjährigen, die unter Vormundschaft stehen, Daten und Gründe der
 Massnahme und ihrer allfälligen Aufhebung, die zuständige Kindes- und
 Erwachsenenschutzbehörde, Name und Adresse der Beiständin oder des
 Beistandes bzw. der Vormundin oder des Vormunds,
-beim Wegzug das Datum der Abmeldung und der Schriftenherausgabe sowie der neue Wohnort.2)
-
-e
+beim Wegzug das Datum der Abmeldung und der Schriftenherausgabe
+sowie der neue Wohnort.2)
 
 Art. 2a *
 
@@ -126,11 +129,12 @@ gemeinsamen Haushalt ihrer Eltern leben, hinterlegen einen Heimatschein.
 4
 
 Die Identität einer Person, die ihren Heimatschein vorweist, ist von Amtes wegen zu überprüfen. Die missbräuchliche Verwendung eines Heimatscheins ist
-wegen Falschbeurkundung strafbar.
+wegen Falschbeurkundung strafbar.1)
 Art. 5a *
 Änderungen im Stand, Namen und Bürgerrecht
 1
-Tritt eine Änderung im Stand, Namen oder Bürgerrecht ein, haben sowohl volljährige als auch minderjährige Personen einen neuen Heimatschein zu hinterlegen.
+Tritt eine Änderung im Stand, Namen oder Bürgerrecht ein, haben sowohl
+volljährige als auch minderjährige Personen einen neuen Heimatschein zu hinterlegen.
 2
 
 Der ungültig gewordene Heimatschein ist von der Dienststelle, bei der er hinterlegt ist, zu vernichten.
@@ -141,7 +145,7 @@ Der Heimatschein einer verstorbenen Person ist zu vernichten oder wenn nötig un
 2
 
 Bei Wegzug in eine andere Gemeinde ist der Heimatschein der betroffenen
-Person herauszugeben. *
+Person herauszugeben.2) *
 3
 
 Bei Wegzug ins Ausland ist der Heimatschein der betroffenen Person zur Aufbewahrung herauszugeben. Er kann für die Anmeldung bei einer schweizerischen konsularischen oder diplomatischen Vertretung im Ausland verwendet
@@ -149,22 +153,30 @@ werden. *
 4
 
 Verlässt eine Person die Gemeinde ohne Abmeldung mit unbekanntem Ziel,
-darf der Heimatschein zehn Jahre nach der Abreise vernichtet werden. Die Herausgabe oder Vernichtung des Heimatscheins ist im Einwohnerregister anzumerken. *
+darf der Heimatschein zehn Jahre nach der Abreise vernichtet werden. Die
+Herausgabe oder Vernichtung des Heimatscheins ist im Einwohnerregister anzumerken. *
 Art. 6
 Personen in Ausbildung
 1
 Schüler, Kursbesucher, Volontäre, Lehrlinge, Studenten, die sich ausserhalb
 des Ortes ihrer Niederlassung aufhalten, melden sich ungeachtet ihres Alters
 mit einem Heimatausweis an.
+1)
+
+2)
+
+Die Anwendung dieses Absatzes wird bezüglich der Identifikationsanforderungen gemäss Artikel
+5 eUmzug VV (BAG 18-099) für die gemäss Artikel 4 eUmzug VV an den jeweiligen Versuchsphasen beteiligten Gemeinden ausgesetzt.
+Die Anwendung dieses Absatzes wird gemäss Artikel 5 eUmzug VV (BAG 18-099) für die gemäss Artikel 4 eUmzug VV an den jeweiligen Versuchsphasen beteiligten Gemeinden ausgesetzt.
+
+122.161
+
+4
+
 Art. 7 *
 Personen unter umfassender Beistandschaft
 1
 Personen, die unter umfassender Beistandschaft stehen, deponieren am neuen Wohnort einen Heimatausweis, bis die umfassende Beistandschaft übertragen ist.
-
-4
-
-122.161
-
 Art. 8
 Insassen von Heimen und Anstalten
 1
@@ -201,9 +213,6 @@ b
 c
 d
 e
-f
-g
-h
 1)
 
 Niederlassungsausweis: CHF 20.–
@@ -211,21 +220,23 @@ Erneuerung des Niederlassungsausweises bei Zivilstands- oder Bürgerrechtsänder
 Aufenthaltsausweis: 20.–
 Verlängerung des Aufenthaltsausweises: 10.–
 Heimatausweis: 20.–
-Verlängerung des Heimatausweises oder Änderung auf eine andere
-Gemeinde: 10.–
-Einladung zur Regelung des Anwesenheitsverhältnisses, Aufforderung zur
-Abgabe oder Erneuerung der Schriften, Versand der Schriften: 10.–
-Wohnsitz- und andere Bescheinigungen: 20.–
 BSG 122.11
 
 5
 
 122.161
 
+f
+
+Verlängerung des Heimatausweises oder Änderung auf eine andere
+Gemeinde: 10.–
+g
+Einladung zur Regelung des Anwesenheitsverhältnisses, Aufforderung zur
+Abgabe oder Erneuerung der Schriften, Versand der Schriften: 10.–
+h
+Wohnsitz- und andere Bescheinigungen: 20.–
 2
-
 Porti werden besonders berechnet.
-
 3
 
 Minderbemittelten können die Gebühren ermässigt oder erlassen werden.
@@ -249,9 +260,9 @@ Im Namen des Regierungsrates
 Der Präsident: Bärtschi
 Der Staatsschreiber: Nuspliger
 
-6
-
 122.161
+
+6
 
 Änderungstabelle - nach Beschluss
 Beschluss
@@ -273,6 +284,7 @@ Beschluss
 24.10.2012
 24.10.2012
 16.10.2013
+09.12.2015
 
 Inkrafttreten
 01.07.1986
@@ -293,6 +305,7 @@ Inkrafttreten
 01.01.2013
 01.01.2013
 01.01.2014
+01.02.2016
 
 Element
 Erlass
@@ -313,6 +326,7 @@ Art. 3 Abs. 1
 Art. 2 Abs. 1, d
 Art. 7
 Art. 12 Abs. 1
+Art. 2 Abs. 1, b
 
 Änderung
 Erstfassung
@@ -324,6 +338,7 @@ geändert
 aufgehoben
 geändert
 aufgehoben
+geändert
 geändert
 geändert
 geändert
@@ -353,6 +368,7 @@ BAG-Fundstelle
 12-97
 12-97
 13-81
+16-001
 
 7
 
@@ -362,6 +378,7 @@ BAG-Fundstelle
 Element
 Erlass
 Art. 2 Abs. 1, a
+Art. 2 Abs. 1, b
 Art. 2 Abs. 1, b
 Art. 2 Abs. 1, d
 Art. 2a
@@ -383,6 +400,7 @@ Beschluss
 18.06.1986
 12.03.2008
 01.07.2009
+09.12.2015
 24.10.2012
 12.03.2008
 12.03.2008
@@ -403,6 +421,7 @@ Inkrafttreten
 01.07.1986
 01.06.2008
 01.10.2009
+01.02.2016
 01.01.2013
 01.06.2008
 01.06.2008
@@ -421,6 +440,7 @@ Inkrafttreten
 
 Änderung
 Erstfassung
+geändert
 geändert
 geändert
 geändert
@@ -443,6 +463,7 @@ BAG-Fundstelle
 1986 d 226 | f 233
 08-40
 09-81
+16-001
 12-97
 08-40
 08-40
