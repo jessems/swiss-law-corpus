@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "211.61"
 title: "Verordnung betreffend die Einführung des Kindes- und Erwachsenenschutzrechts"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/70301/de"
+version: "2016-02-01"
+source: "https://www.lexfind.ch/tolv/70303/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13883"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Verordnung
 betreffend die Einführung des Kindes- und
 Erwachsenenschutzrechts
-vom 3. Mai 2012 (Stand 1. Januar 2015)
+vom 3. Mai 2012 (Stand 1. Februar 2016)
 Der Kantonsrat des Kantons Obwalden,
 in Ausführung des Schweizerischen Zivilgesetzbuches (ZGB) vom 10. Dezember 1907 (Erwachsenenschutz, Personenrecht und Kindesrecht) 1),
 gestützt auf Artikel 62, 63 und 67 des Gesetzes betreffend die Einführung
@@ -205,7 +205,17 @@ b.
 nicht über Berufsbeiständinnen und Berufsbeistände mit der erforderlichen Eignung verfügt.
 3
 
-Die Kosten der Übertragung gehen zulasten der zuständigen Einwohnergemeinde.
+Die Kosten der Übertragung
+Einwohnergemeinde.
+
+gehen
+
+zulasten
+
+der
+
+zuständigen
+
 2. Fürsorgerische Unterbringung
 2.1. Ambulante Massnahmen
 Art. 11
@@ -318,7 +328,8 @@ Anordnung
 
 1
 
-Ist die Kindes- und Erwachsenenschutzbehörde für die Entlassung zuständig, so holt sie die Meinung der behandelnden Ärztin oder des behandelnden Arztes ein und ordnet eine geeignete Nachbetreuung an.
+Ist die Kindes- und Erwachsenenschutzbehörde für die Entlassung
+zuständig, so holt sie die Meinung der behandelnden Ärztin oder des behandelnden Arztes ein und ordnet eine geeignete Nachbetreuung an.
 2
 
 Ist die Einrichtung für die Entlassung zuständig, vereinbart sie mit der
@@ -330,8 +341,8 @@ Art. 19
 Überprüfung
 
 Für die Begleitung während der Nachbetreuung sowie die Überprüfung
-der Einhaltung der Anweisungen gilt Art. 13 dieser Verordnung sinngemäss.
-
+der Einhaltung der Anweisungen gilt Art. 13 dieser Verordnung
+sinngemäss.
 6
 
 211.61
@@ -353,14 +364,12 @@ Art. 21
 
 Die Verfahren im Kindes- und Erwachsenenschutzrecht sind nicht öffentlich.
 Art. 22
+1
 
 Melde- und Mitteilungspflichten
 
-1
+…*
 
-Neben Personen in amtlicher Tätigkeit sind die Mitarbeitenden von privaten Institutionen in den Bereichen Bildung, Betreuung und Pflege sowie
-die Ärztinnen, Ärzte und Geistlichen, die in Ausübung ihres Berufes von
-der Hilfsbedürftigkeit Kenntnis erhalten, zur Meldung verpflichtet.
 2
 
 Die Einrichtung, welche die fürsorgerische Unterbringung durchführt, teilt
@@ -384,17 +393,17 @@ beträgt für die Jahre 2015 bis 2016 0,065 und für das Jahr 2017
 Die Basis für die Berechnung der abzugeltenden Steuereinheiten ist der
 Durchschnitt der Steuererträge der Einkommens- und Vermögenssteuern
 der natürlichen Personen der drei vorausgehenden Jahre. *
+3
+
+Die Abgeltung kann mit den Steuerablieferungen des Kantons an die
+Gemeinden verrechnet werden. Der Regierungsrat kann das Nähere in
+Ausführungsbestimmungen regeln. *
 4)
 
 GDB 133.21 und 134.14
 7
 
 211.61
-3
-
-Die Abgeltung kann mit den Steuerablieferungen des Kantons an die
-Gemeinden verrechnet werden. Der Regierungsrat kann das Nähere in
-Ausführungsbestimmungen regeln. *
 Art. 24
 
 Kosten der Massnahmen
@@ -438,7 +447,10 @@ Art. 27
 
 Aufsicht über Wohn- und Pflegeeinrichtungen
 
-Wohn- und Pflegeeinrichtungen, in denen minderjährige oder urteilsunfähige Personen betreut werden, unterstehen der Aufsicht des Regierungsrats, soweit nicht durch bundesrechtliche oder kantonalrechtliche Vorschriften bereits eine genügende Aufsicht gewährleistet ist.
+Wohn- und Pflegeeinrichtungen, in denen minderjährige oder
+urteilsunfähige Personen betreut werden, unterstehen der Aufsicht des
+Regierungsrats, soweit nicht durch bundesrechtliche oder kantonalrechtliche Vorschriften bereits eine genügende Aufsicht gewährleistet ist.
+
 5)
 
 8
@@ -452,7 +464,8 @@ Internationale Abkommen
 
 1
 
-Die Kindes- und Erwachsenenschutzbehörde ist Zentrale Behörde gemäss Art. 2 Abs. 1 des Bundesgesetzes über internationale Kindesentführung und die Haager Übereinkommen zum Schutz von Kindern und Erwachsenen (BG-KKE)6) sowie Vollstreckungsbehörde gemäss Art. 12 Abs.
+Die Kindes- und Erwachsenenschutzbehörde ist Zentrale Behörde
+gemäss Art. 2 Abs. 1 des Bundesgesetzes über internationale Kindesentführung und die Haager Übereinkommen zum Schutz von Kindern und Erwachsenen (BG-KKE)6) sowie Vollstreckungsbehörde gemäss Art. 12 Abs.
 1 BG-KKE.
 2
 
@@ -522,7 +535,9 @@ Sitzung des Kantonsrats vom 15. März 2012 und 3. Mai 2012 (22.12.01)
 geändert durch:
 - Nachtrag vom 4. Dezember 2014, in Kraft seit 1. Januar 2015 (OGS
 2014, 57; Botschaft und Vorlage des Regierungsrats vom 14. Oktober
-2014, Sitzung des Kantonsrats vom 4. Dezember 2014 [23.14.03])
+2014, Sitzung des Kantonsrats vom 4. Dezember 2014 [23.14.03]),
+- Gesundheitsgesetz vom 3. Dezember 2015 (OGS 2015, 64), in Kraft
+seit 1. Februar 2016 (OGS 2016, 1); Botschaft und Antrag des Regierungsrats vom 16. Juni 2015, Sitzungen des Kantonsrats vom 22. Oktober und 3. Dezember 2015 (22.15.03)
 
 10)
 
@@ -552,30 +567,35 @@ Fundstelle
 04.12.2014
 04.12.2014
 04.12.2014
+03.12.2015
 
 01.01.2013
 01.01.2015
 01.01.2015
 01.01.2015
 01.01.2015
+01.02.2016
 
 Erlass
 Art. 2 Abs. 1
 Art. 23 Abs. 1
 Art. 23 Abs. 2
 Art. 23 Abs. 3
+Art. 22 Abs. 1
 
 Erstfassung
 geändert
 geändert
 geändert
 geändert
+aufgehoben
 
 OGS 2012, 30
 OGS 2014, 57
 OGS 2014, 57
 OGS 2014, 57
 OGS 2014, 57
+OGS 2015, 64
 
 11
 
@@ -594,30 +614,35 @@ Fundstelle
 
 Erlass
 Art. 2 Abs. 1
+Art. 22 Abs. 1
 Art. 23 Abs. 1
 Art. 23 Abs. 2
 Art. 23 Abs. 3
 
 03.05.2012
 04.12.2014
+03.12.2015
 04.12.2014
 04.12.2014
 04.12.2014
 
 01.01.2013
 01.01.2015
+01.02.2016
 01.01.2015
 01.01.2015
 01.01.2015
 
 Erstfassung
 geändert
+aufgehoben
 geändert
 geändert
 geändert
 
 OGS 2012, 30
 OGS 2014, 57
+OGS 2015, 64
 OGS 2014, 57
 OGS 2014, 57
 OGS 2014, 57
