@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/2863_2863_2863"
 title: "Gewässerschutzverordnung vom 28. Oktober 1998 (GSchV)"
 short: "GSchV"
 lang: "de"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2863_2863_2863/20160101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-2863_2863_2863-20160101-de-pdf-a.pdf"
+version: "2016-02-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2863_2863_2863/20160202/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-2863_2863_2863-20160202-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Gewässerschutzverordnung
 814.201
 
 (GSchV)
-vom 28. Oktober 1998 (Stand am 1. Januar 2016)
+vom 28. Oktober 1998 (Stand am 2. Februar 2016)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 9, 14 Absatz 7, 16, 19 Absatz 1, 27 Absatz 2, 36a Absatz 2,
@@ -2924,8 +2924,8 @@ Hochwasserspitzen oder seltene Niederwasserereignisse bleiben vorbehalten.
 Bereinigt gemäss Anhang 2 Ziff. 4 der Pflanzenschutzmittel-Verordnung vom
 23. Juni 1999 (AS 1999 2045), Ziff. II 9 der V vom 18. Mai 2005 über die Aufhebung
 und Änderung von Verordnungen im Zusammenhang mit dem Inkrafttreten des
-Chemikaliengesetzes (AS 2005 2695) und Ziff. III der V vom 4. Nov. 2015, in Kraft seit
-1. Jan. 2016 (AS 2015 4791).
+Chemikaliengesetzes (AS 2005 2695), Ziff. III der V vom 4. Nov. 2015 (AS 2015 4791)
+und der Berichtigung vom 2. Febr. 2016 (AS 2016 473).
 
 41
 
@@ -3018,10 +3018,6 @@ Hydrodynamik, die Morphologie und die Temperaturverhältnisse des Gewässers
 nicht derart verändert werden, dass dessen Selbstreinigungsvermögen vermindert
 wird oder die Wasserqualität für das Gedeihen der für das Gewässer typischen
 Lebensgemeinschaften nicht mehr genügt.
-4 Die
-
-Temperatur eines Fliessgewässers darf durch Wärmeeintrag oder -entzug
-gegenüber dem möglichst unbeeinflussten Zustand um höchstens 3 °C, in Gewässer-
 
 42
 
@@ -3029,9 +3025,13 @@ gegenüber dem möglichst unbeeinflussten Zustand um höchstens 3 °C, in Gewäs
 
 Gewässerschutzverordnung
 
-abschnitten der Forellenregion um höchstens 1,5 °C, verändert werden; dabei darf
+4 Die
+
+Temperatur eines Fliessgewässers darf durch Wärmeeintrag oder -entzug
+gegenüber dem möglichst unbeeinflussten Zustand um höchstens 3 °C, in Gewässerabschnitten der Forellenregion um höchstens 1,5 °C, verändert werden; dabei darf
 die Wassertemperatur 25 °C nicht übersteigen. Diese Anforderungen gelten nach
 weitgehender Durchmischung.
+
 5 Die nachfolgenden numerischen Anforderungen gelten bei jeder Wasserführung
 
 nach weitgehender Durchmischung des eingeleiteten Abwassers im Gewässer;
@@ -3043,6 +3043,11 @@ Parameter
 
 1
 
+Biochemischer Sauerstoffbedarf
+(BSB5)
+
+Anforderungen
+
 2 bis 4 mg/l O2
 Bei natürlicherweise wenig belasteten Gewässern
 gilt der untere Wert.
@@ -3050,66 +3055,18 @@ Gelöster organischer Kohlenstoff 1 bis 4 mg/l C
 (DOC)
 Bei natürlicherweise wenig belasteten Gewässern
 gilt der untere Wert.
-Ammonium
 Bei Temperaturen:
+Ammonium
 – über 10 °C: 0,2 mg/l N
 (Summe von
 +
 NH4 - N und NH3 - N)
 – unter 10 °C: 0,4 mg/l N
-Nitrat (NO3– - N)
-Für Fliessgewässer, die der Trinkwassernutzung
-dienen: 5,6 mg/l N (entspricht 25 mg/l Nitrat)
-Blei (Pb)
-0,01 mg/l Pb (gesamt)1
-0,001 mg/l Pb (gelöst)
-Cadmium (Cd)
-0,2 µg/l Cd (gesamt)1
-0,05 µg/l Cd (gelöst)
-Chrom (Cr)
-0,005 mg/l Cr (gesamt)1
-0,002 mg/l Cr (III und VI)
-Kupfer (Cu)
-0,005 mg/l Cu (gesamt)1
-0,002 mg/l Cu (gelöst)
-Nickel (Ni)
-0,01 mg/l Ni (gesamt)1
-0,005 mg/l Ni (gelöst)
-Quecksilber (Hg)
-0,03 µg/l Hg (gesamt)1
-0,01 µg/l Hg (gelöst)
-Zink (Zn)
-0,02 mg/l Zn (gesamt)1
-0,005 mg/l Zn (gelöst)
-Organische Pestizide
-0,1 µg/l je Einzelstoff. Vorbehalten bleiben
-(Biozidprodukte und Pflanzenandere Werte auf Grund von Einzelstoffschutzmittel )
-beurteilungen im Rahmen des Zulassungsverfahrens.
 
 2
 3
-4
-5
-6
-7
-8
-9
-10
-11
-12
-
-1
 
 13
-
-Anforderungen
-
-Biochemischer Sauerstoffbedarf
-(BSB5)
-
-Massgebend ist der Wert für die gelöste Konzentration. Wird der Wert für die gesamte
-Konzentration eingehalten, ist davon auszugehen, dass auch der Wert für die gelöste
-Konzentration eingehalten ist.
 
 Zusätzliche Anforderungen an stehende Gewässer
 
@@ -3118,12 +3075,6 @@ Zusätzliche Anforderungen an stehende Gewässer
 innerhalb des Gewässers, Uferabgrabungen und -aufschüttungen, Uferbefestigungen
 und -eindämmungen) dürfen die Morphologie und die Funktionen des Seebodens,
 die zur Erhaltung der für das Überleben der Lebensgemeinschaften von Pflanzen,
-43
-
-814.201
-
-Schutz des ökologischen Gleichgewichts
-
 Tieren und Mikroorganismen genügenden Wasserqualität notwendig sind, nicht
 dauernd nachteilig verändert werden.
 2 Der Nährstoffgehalt darf höchstens eine mittlere Produktion von Biomasse zulas-
@@ -3142,8 +3093,14 @@ Der Sauerstoffgehalt des Wassers darf zu keiner Zeit und in keiner Seetiefe
 weniger als 4 mg/l O2 betragen; er muss zudem ausreichen, damit wenig
 empfindliche Tiere wie Würmer den Seegrund ganzjährig und in einer möglichst natürlichen Dichte besiedeln können. Besondere natürliche Verhältnisse bleiben vorbehalten.
 
+43
+
+814.201
+
 2
 21
+
+Schutz des ökologischen Gleichgewichts
 
 Unterirdische Gewässer
 Allgemeine Anforderungen
@@ -3178,12 +3135,6 @@ keine Trübung und keine Verfärbung ergeben, ausgenommen bei Festgesteinsgrundw
 Versickerungsanlagen, Wasserentnahmen und andere bauliche Eingriffe
 dürfen die schützende Deckschicht möglichst nicht verletzt und die Hydrodynamik
 nicht derart verändert werden, dass sich nachteilige Auswirkungen auf die Wasserqualität ergeben.
-
-44
-
-814.201
-
-Gewässerschutzverordnung
 
 22
 
@@ -3221,16 +3172,35 @@ Ammonium
 4
 5
 6
-7
-8
-9
-10
-11
+
+44
 
 Nitrat (NO3– - N)
 Sulfat (SO42 – )
 Chlorid (Cl –)
 Aliphatische Kohlenwasserstoffe
+
+bei oxischen Verhältnissen: 0,08 mg/l N
+(entspricht 0,1 mg/l Ammonium)
+bei anoxischen Verhältnissen: 0,4 mg/l N
+(entspricht 0,5 mg/l Ammonium)
+5,6 mg/l N (entspricht 25 mg/l Nitrat)
+40 mg/l SO42 –
+40 mg/l Cl –
+0,001 mg/l je Einzelstoff
+
+814.201
+
+Gewässerschutzverordnung
+
+Nr.
+
+Parameter
+
+Anforderung
+
+7
+
 Monocyclische aromatische
 Kohlenwasserstoffe
 Polycyclische aromatische
@@ -3241,15 +3211,13 @@ Adsorbierbare organische
 Halogenverbindungen (AOX)
 Organische Pestizide (Biozidprodukte und Pflanzenschutzmittel)
 
-bei oxischen Verhältnissen: 0,08 mg/l N
-(entspricht 0,1 mg/l Ammonium)
-bei anoxischen Verhältnissen: 0,4 mg/l N
-(entspricht 0,5 mg/l Ammonium)
-5,6 mg/l N (entspricht 25 mg/l Nitrat)
-40 mg/l SO42 –
-40 mg/l Cl –
 0,001 mg/l je Einzelstoff
-0,001 mg/l je Einzelstoff
+
+8
+9
+10
+11
+
 0,1 µg/l je Einzelstoff
 0,001 mg/l je Einzelstoff
 0,01 mg/l X
