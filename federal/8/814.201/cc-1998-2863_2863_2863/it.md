@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/2863_2863_2863"
 title: "Ordinanza del 28 ottobre 1998 sulla protezione delle acque (OPAc)"
 short: "OPAc"
 lang: "it"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2863_2863_2863/20160101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-2863_2863_2863-20160101-it-pdf-a.pdf"
+version: "2016-02-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2863_2863_2863/20160202/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-2863_2863_2863-20160202-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla protezione delle acque
 814.201
 
 (OPAc)
-del 28 ottobre 1998 (Stato 1° gennaio 2016)
+del 28 ottobre 1998 (Stato 2 febbraio 2016)
 
 Il Consiglio federale svizzero,
 visti gli articoli 9, 14 capoverso 7, 16, 19 capoverso 1, 27 capoverso 2, 36a capoverso 2, 46 capoverso 2, 47 capoverso 1 e 57 capoverso 4 della legge federale del
@@ -708,7 +708,7 @@ Analisi e obblighi di annuncio
 1 I detentori di stazioni centrali di depurazione delle acque di scarico devono prov-
 
 vedere affinché la qualità dei fanghi di depurazione venga analizzata periodicamente.
-2 …15
+2 ...15
 3 ...16
 
 Art. 21
@@ -3026,8 +3026,9 @@ bassa.
 
 Aggiornato dal n. 4 dell’all. 2 all’O del 23 giu. 1999 sui prodotti fitosanitari (RU 1999
 2045), dal n. II 9 dell’O del 18 mag. 2005 sull’abrogazione e la modifica di ordinanze in
-relazione con l’entrata in vigore della legge sui prodotti chimici (RU 2005 2695) e dal n.
-III dell’O del 4 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4791).
+relazione con l’entrata in vigore della legge sui prodotti chimici (RU 2005 2695), dal n.
+III dell’O del 4 nov. 2015 (RU 2015 4791) e dalla correzione del 2 feb. 2016, in vigore
+dal 1° feb. 2016 (RU 2016 473).
 
 41
 
@@ -3151,7 +3152,6 @@ una miscelazione completa.
 
 numerici devono essere rispettate dopo che le acque di scarico immesse si sono ben
 miscelate alle acque del ricettore naturale; sono fatte salve condizioni naturali particolari come l’afflusso d’acqua da torbiere, fenomeni rari di piena o di acqua bassa.
-Tabella delle esigenze per i corsi d’acqua, espresse in valori numerici
 N.
 
 Parametro
@@ -3160,98 +3160,30 @@ Esigenze
 
 1
 
-Richiesta di ossigeno biochimica (BOD5)
+Richiesta di ossigeno biochimica
+(BOD5)
 
 2
 
-Carbonio organico disciolto (DOC)
+Carbonio organico disciolto
+(DOC)
 
 3
 
 Ammonio
 (Somma di NH4+ - N e NH3 - N)
 
-4
-
-Nitrato (NO3– – N)
-
-5
-
-Piombo (Pb)
-
-6
-
-Cadmio (Cd)
-
-7
-
-Cromo (Cr)
-
-8
-
-Rame (Cu)
-
-9
-
-Nichel (Ni)
-
-10
-
-Mercurio (Hg)
-
-11
-
-Zinco (Zn)
-
-12
-
-Pesticidi organici
-(biocidi e prodotti fitosanitari)
-
 2 a 4 mg/l O2
-Per le acque naturalmente poco inquinate
-si applica il valore inferiore.
+Per le acque naturalmente poco inquinate si applica
+il valore inferiore.
 1 a 4 mg/l C
-Per le acque naturalmente poco inquinate
-si applica il valore inferiore.
+Per le acque naturalmente poco inquinate si applica
+il valore inferiore.
 Per una temperatura:
 – superiore a 10 °C: 0,2 mg/l N
 – inferiore a 10 °C: 0,4 mg/l N
-Per i corsi d’acqua che servono per la
-preparazione dell’acqua potabile:
-5.6 mg/l N (corrisponde a 25 mg/l di
-nitrato)
-0.01 mg/l Pb (totale)
-0.001 mg/l Pb (disciolto)
-0.2 g/l Cd (totale)a
-0.05 g/l Cd (disciolto)
-0.005 mg/l Cr (totale)a
-0.002 mg/l Cr (III e VI)
-0.005 mg/l Cu (totale)a
-0.002 mg/l Cu (disciolto)
-0.01 mg/l Ni (totale)a
-0.005 mg/l Ni (disciolto)
-0.03 g/l Hg (totale)a
-0.01 g/l Hg (disciolto)
-0.02 mg/l Zn (totale)a
-0.005 mg/l Zn (disciolto)
-0,1 µg/l per ogni singola sostanza. Sono
-fatti salvi altri valori in base alla valutazione di singole sostanze nell’ambito
-della procedura d’autorizzazione.
-
-a
-
-È determinante il valore della concentrazione disciolta. Se è rispettato il valore della
-concentrazione totale, si può ammettere che lo sia anche quello della concentrazione
-disciolta.
-
-43
-
-814.201
 
 13
-
-Protezione dell’equilibrio ecologico
 
 Esigenze supplementari relative alle acque stagnanti
 
@@ -3280,8 +3212,14 @@ almeno animali poco sensibili come i vermi popolino il fondo del lago
 durante tutto l’anno e in quantità il più possibile vicine alla densità naturale;
 restano riservate condizioni naturali particolari.
 
+43
+
+814.201
+
 2
 21
+
+Protezione dell’equilibrio ecologico
 
 Acque sotterranee
 Esigenze generali
@@ -3318,11 +3256,6 @@ della falda freatica provenienti da rocce compatte.
 devono, nella misura del possibile, danneggiare gli strati protettivi di copertura né
 modificare l’idrodinamica in modo tale da provocare effetti pregiudizievoli sulla
 qualità delle acque.
-44
-
-814.201
-
-Protezione delle acque. O
 
 22
 
@@ -3353,24 +3286,6 @@ Ammonio
 
 Nitrato (NO3– - N)
 
-4
-5
-6
-7
-8
-
-Solfato (SO42–)
-Cloruro (Cl–)
-Idrocarburi alifatici
-Idrocarburi aromatici monociclici
-Idrocarburi aromatici policiclici
-(PAH)
-Idrocarburi alogenati volatili
-Composti organici alogenati adsorbibili
-(AOX)
-Pesticidi organici
-(biocidi e prodotti fitosanitari)
-
 2 mg/l C
 In condizioni ossidanti:
 0.08 mg/l N (corrisponde a 0.1 mg/l
@@ -3380,6 +3295,28 @@ In condizioni non ossidanti:
 ammonio)
 5.6 mg/l N (corrisponde a 25 mg/l di
 nitrato)
+
+44
+
+814.201
+
+Protezione delle acque. O
+
+N.
+
+Parametro
+
+Esigenze
+
+4
+5
+6
+7
+8
+
+Solfato (SO42–)
+Cloruro (Cl–)
+
 40 mg/l SO42 –
 40 mg/l Cl–
 0.001 mg/l per ogni singola sostanza
@@ -3389,6 +3326,16 @@ nitrato)
 9
 10
 11
+
+Idrocarburi alifatici
+Idrocarburi aromatici monociclici
+Idrocarburi aromatici policiclici
+(PAH)
+Idrocarburi alogenati volatili
+Composti organici alogenati adsorbibili
+(AOX)
+Pesticidi organici
+(biocidi e prodotti fitosanitari)
 
 0.001 mg/l per ogni singola sostanza
 0.01 mg/l X
