@@ -1,96 +1,95 @@
 ---
 jurisdiction: "FR"
 number: "710.2"
-title: "Dekret über die Leitideen und die Ziele der Raumplanung"
+title: "Dekret über die Grundsätze und Ziele der Raumplanung"
 lang: "de"
-version: "2000-01-01"
-source: "https://www.lexfind.ch/tolv/23190/de"
+version: "2016-02-02"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/710.2/versions/5334/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5277"
-format: "pdf"
+format: "lexwork"
 ---
 
 710.2
-Dekret
-vom 17. September 1999
 
-über die Leitideen und die Ziele der Raumplanung
+Dekret über die Grundsätze und Ziele der Raumplanung
+
+vom 02.02.2016 (Fassung in Kraft getreten am 02.02.2016)
 
 Der Grosse Rat des Kantons Freiburg
+
 gestützt auf das Bundesgesetz vom 22. Juni 1979 über die Raumplanung;
-gestützt auf das Raumplanungs- und Baugesetz vom 9. Mai 1983;
-nach Einsicht in die Botschaft vom 6. Juli 1999;
+
+gestützt auf die Raumplanungsverordnung des Bundes vom 28. Juni 2000;
+
+gestützt auf das Raumplanungs- und Baugesetz vom 2. Dezember 2008;
+
+gestützt auf das Ausführungsreglement vom 1. Dezember 2009 zum Raumplanungs- und Baugesetz;
+
+nach Einsicht in die Botschaft 2015-DAEC-159 des Staatsrats vom 12. Oktober 2015;
+
 auf Antrag dieser Behörde,
 
 beschliesst:
-Art. 1
-Die Leitideen und die Ziele der Raumplanung dienen als Programm zur
-Revision des Kantonalen Richtplanes.
-Art. 2
-Die Leitideen lauten:
-1. Sicherstellung einer nachhaltigen Entwicklung für den gesamten
-Kanton.
-2. Vernetzung der Zentren sowie Vernetzung der Zentren mit dem übrigen
-Gebiet.
-3. Optimale Nutzung der bestehenden Infrastrukturen.
-4. Aufwertung der Stärken des Kantons.
-5. Förderung der grenzüberschreitenden Raumplanung.
-Art. 3
-Die Ziele lauten:
-1. Erhaltung und Stärkung der Stellung des Kantonszentrums im Netz der
-Schweizer Städte.
-2. Erhaltung und Stärkung der Rolle der Regionalzentren als Bindeglieder
-zwischen der Region und dem Kantonszentrum.
 
-1
+###### Art. 1
 
-Raumplanung, Leitideen und Ziele – D
+<sup>1</sup> Die Grundsätze und Ziele der Raumplanung dienen als Programm zur Revision des kantonalen Richtplans.
 
-710.2
+###### Art. 2
 
-3. Konzentration der Bemühungen zur Entwicklung auf die dazu
-geeigneten Standorte.
-4. Konzentration der wirtschaftlichen Entwicklung von kantonaler
-Bedeutung auf die dazu geeigneten Standorte.
-5. Konzentration der touristischen Entwicklung von kantonaler Bedeutung
-auf die dazu geeigneten Standorte.
-6. Zusammenarbeit mit den benachbarten ausserkantonalen Zentren.
-7. Förderung der regionalen und interkommunalen Planung.
-8. Sicherstellung leistungsfähiger Verbindungen zwischen dem
-Kantonszentrum, den Regionalzentren und den benachbarten
-Agglomerationen.
-9. Förderung der Nutzung des öffentlichen Verkehrs, namentlich auf dem
-kantonalen Netz und im Kantonszentrum.
-10. Beitragen zur Sicherstellung der regionalen Verkehrserschliessung, die
-der spezifischen Situation und den Transportbedürfnissen der Regionen
-angepasst ist.
-11. Rationalisierung und Konzentration der Investitionen.
-12. Planung und Aufwertung des ländlichen Raums unter Berücksichtigung
-seiner Vielfalt und seiner unterschiedlichen Funktionen, um seinen
-Fortbestand für künftige Generationen sicherzustellen.
-13. Erhaltung und Aufwertung der Natur und der Landschaft durch eine
-entsprechende Vernetzung sowie Unterstützung der ökologischen
-Aufwertung stark beanspruchter Gegenden.
-14. Erhaltung und Aufwertung des kulturellen Erbes von nationaler,
-kantonaler und regionaler Bedeutung.
-15. Planung der Waldgebiete zur längerfristigen Sicherstellung ihrer
-unterschiedlichen Funktionen.
-16. Vorbeugung gegen Naturgefahren in erster Linie durch
-Planungsmassnahmen.
-17. Gewährleistung annehmbarer Umweltbedingungen und Erhaltung der
-Ressourcen.
-Art. 4
-Das Dekret vom 14. November 1984 über die Raumplanungsziele (SGF
-710.2) wird aufgehoben.
+<sup>1</sup> Die Grundsätze lauten:
 
-2
+- 1. Den Zusammenhalt und eine nachhaltige Entwicklung für den gesamten Kanton sicherstellen.
+- 2. Die Vernetzung der Zentren untereinander sowie die Vernetzung der Zentren mit dem übrigen Gebiet stärken.
+- 3. Die bestehenden Infrastrukturen bestmöglich nutzen, bevor sie ergänzt oder angepasst werden.
+- 4. Überlegungen für eine grenzüberschreitende Raumplanung anstellen.
+- 5. Die Präsenz des Kantons auf nationaler und internationaler Ebene stärken.
+- 6. Ein ausgeglichenes Verhältnis zwischen Beschäftigungs- und Siedlungsentwicklung sicherstellen.
 
-Raumplanung, Leitideen und Ziele – D
+###### Art. 3
 
-710.2
+<sup>1</sup> Die Ziele lauten:
 
-Art. 5
-Der Staatsrat wird mit dem Vollzug dieses Dekrets beauftragt; er setzt das
-Datum des Inkrafttretens fest. 1)
-1) Datum des Inkrafttretens: 1. Januar 2000 (StRB 6.1.2000).
+- 1. Die Vorzüge des Kantons fördern.
+- 2. Die Stellung des Kantonszentrums auf nationaler Ebene stärken.
+- 3. Die Rolle der Regionalzentren als Bindeglieder zwischen den Regionen und dem Kantonszentrum erhalten und stärken.
+- 4. Die Zusammenarbeit mit den benachbarten Kantonen und deren Zentren vertiefen.
+- 5. Eine urbane Strategie entwickeln, die für Agglomerationen angebracht ist.
+- 6. Eine angemessene Entwicklung der Randregionen sicherstellen.
+- 7. Die verschiedenen Raumtypen gestützt auf ihre Bestimmung ausweisen und aufwerten.
+- 8. Die Besiedlungsbedürfnisse auf der Grundlage des höchsten Bevölkerungsszenarios des Bundes definieren.
+- 9. Das Siedlungsgebiet gemäss Raumtypen aufteilen und einer hochwertigen Verdichtung den Vorrang geben.
+- 10. Den Anteil des öffentlichen und des Langsamverkehrs namentlich auf dem kantonalen Netz, im Kantonszentrum und in den Regionalzentren erhöhen.
+- 11. Die Strategien für Siedlung und Mobilität aufeinander abstimmen.
+- 12. Die Beschäftigung fördern und die Bedürfnisse der wirtschaftlichen Entwicklung in Abhängigkeit von den verschiedenen Wirtschaftszweigen berücksichtigen.
+- 13. Ein regionales System für die Verwaltung der Arbeitszonen einrichten.
+- 14. Die touristische Entwicklung von kantonaler und regionaler Bedeutung an dazu geeigneten Standorten fördern.
+- 15. Die Umwelt und die natürlichen Ressourcen erhalten sowie schädlichen oder lästigen Einwirkungen vorbeugen.
+- 16. Das Potenzial der einheimischen und erneuerbaren Energien nutzen.
+- 17. Den ländlichen Raum unter Berücksichtigung seiner Vielfalt und seiner unterschiedlichen Funktionen erhalten und aufwerten.
+- 18. Die natürlichen Lebensräume, die ökologische Vernetzung und die charakteristischen Landschaften erhalten, aufwerten und ergänzen.
+- 19. Das Kulturerbe von anerkannter Bedeutung erhalten und aufwerten.
+- 20. Die Waldgebiete zur Sicherstellung ihrer unterschiedlichen Funktionen planen und bewirtschaften.
+- 21. Mit Planungsinstrumenten und Risikomanagement zur Naturgefahrenvorsorge beitragen.
 
-3
+###### Art. 4
+
+<sup>1</sup> Das Dekret vom 17. September 1999 über die Leitideen und die Ziele der Raumplanung (SGF 710.2) wird aufgehoben.
+
+###### Art. 5
+
+<sup>1</sup> Dieses Dekret untersteht nicht dem Finanzreferendum.
+
+2016_012
+
+# Änderungstabelle – Nach Beschlussdatum
+
+| Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
+|---|---|---|---|---|
+| 02.02.2016 | Erlass | Grunderlass | 02.02.2016 | 2016_012 |
+
+# Änderungstabelle – Nach Artikel
+
+| Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
+|---|---|---|---|---|
+| Erlass | Grunderlass | 02.02.2016 | 02.02.2016 | 2016_012 |

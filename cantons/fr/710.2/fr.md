@@ -1,95 +1,95 @@
 ---
 jurisdiction: "FR"
 number: "710.2"
-title: "Dekret über die Leitideen und die Ziele der Raumplanung"
+title: "Dekret über die Grundsätze und Ziele der Raumplanung"
 lang: "fr"
-version: "2000-01-01"
-source: "https://www.lexfind.ch/tolv/23190/fr"
+version: "2016-02-02"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/710.2/versions/5334/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5277"
-format: "pdf"
+format: "lexwork"
 ---
 
 710.2
-Décret
-du 17 septembre 1999
 
-fixant les idées directrices et les objectifs en matière
-d’aménagement du territoire
+Décret fixant les principes généraux et les objectifs en matière d'aménagement du territoire
+
+du 02.02.2016 (version entrée en vigueur le 02.02.2016)
 
 Le Grand Conseil du canton de Fribourg
-Vu la loi fédérale du 22 juin 1979 sur l’aménagement du territoire ;
-Vu la loi du 9 mai 1983 sur l’aménagement du territoire et les
-constructions ;
-Vu le message du Conseil d’Etat du 6 juillet 1999 ;
+
+Vu la loi fédérale du 22 juin 1979 sur l'aménagement du territoire;
+
+Vu l'ordonnance fédérale du 28 juin 2000 sur l'aménagement du territoire;
+
+Vu la loi du 2 décembre 2008 sur l'aménagement du territoire et les constructions;
+
+Vu le règlement du 1er décembre 2009 d'exécution de la loi sur l'aménagement du territoire et les constructions;
+
+Vu le message 2015-DAEC-159 du Conseil d'Etat du 12 octobre 2015;
+
 Sur la proposition de cette autorité,
 
-Décrète :
-Art. 1
-Les idées directrices et les objectifs en matière d’aménagement du territoire
-servent de programme pour la révision du plan directeur cantonal.
-Art. 2
-Les idées directrices sont les suivantes :
-1. Assurer un développement durable pour l’ensemble du canton
-2. Constituer un réseau entre les centres ainsi qu’entre les centres et le
-reste du territoire
-3. Utiliser au mieux les infrastructures existantes
-4. Mettre en valeur les atouts du canton
-5. Contribuer au dépassement des limites administratives en aménagement
-du territoire.
-Art. 3
-Les objectifs sont les suivants :
-1. Maintenir et renforcer la position du centre cantonal dans le réseau des
-villes suisses
+Décrète:
 
-1
+###### Art. 1
 
-Aménagement du territoire, idées directrices et objectifs – D
+<sup>1</sup> Les principes généraux et les objectifs en matière d'aménagement du territoire servent de programme pour la révision du plan directeur cantonal.
 
-710.2
+###### Art. 2
 
-2. Maintenir et renforcer le rôle des centres régionaux, relais entre la
-région et le centre cantonal
-3. Concentrer les efforts d’urbanisation dans les endroits appropriés
-4. Concentrer le développement économique d’importance cantonale dans
-les endroits appropriés
-5. Concentrer le développement touristique d’importance cantonale dans
-les endroits appropriés
-6. Collaborer avec les centres voisins extérieurs au canton
-7. Inciter à la planification régionale et intercommunale
-8. Assurer des liaisons performantes entre le centre cantonal, les centres
-régionaux et les agglomérations voisines
-9. Augmenter la part modale des déplacements en transports collectifs,
-notamment sur le réseau cantonal et dans le centre cantonal
-10. Contribuer à assurer une desserte régionale adaptée à la situation et aux
-besoins régionaux en déplacements
-11. Rationaliser et concentrer les investissements
-12. Aménager et mettre en valeur l’espace rural en tenant compte de sa
-diversité et des différentes fonctions qu’il remplit de façon à assurer sa
-pérennité pour les générations futures
-13. Maintenir et mettre en valeur, par la mise en réseau, les sites naturels et
-paysagers et contribuer à rehausser la valeur écologique des régions très
-sollicitées
-14. Maintenir et mettre en valeur le patrimoine culturel d’importance
-nationale, cantonale et régionale
-15. Aménager l’espace forestier de manière à assurer de façon durable ses
-diverses fonctions
-16. Prévenir les dangers naturels prioritairement par des mesures de
-planification
-17. Assurer des conditions environnementales acceptables et préserver les
-ressources.
-Art. 4
-Le décret du 14 novembre 1984 fixant les objectifs d’aménagement du
-territoire (RSF 710.2) est abrogé.
+<sup>1</sup> Les principes généraux sont les suivants:
 
-2
+- 1. Assurer la cohésion et un développement durable de l'ensemble du canton.
+- 2. Renforcer le réseau entre les centres ainsi qu'entre les centres et le reste du territoire.
+- 3. Utiliser au mieux les infrastructures existantes avant de les compléter et de les adapter.
+- 4. Mener les réflexions en aménagement du territoire au-delà des limites administratives.
+- 5. Promouvoir le rayonnement du canton sur les plans national et international.
+- 6. Assurer un rapport équilibré entre le développement de l'emploi et celui de l'habitat.
 
-Aménagement du territoire, idées directrices et objectifs – D
+###### Art. 3
 
-710.2
+<sup>1</sup> Les objectifs sont les suivants:
 
-Art. 5
-Le Conseil d’Etat est chargé de l’exécution du présent décret dont il fixe la
-date d’entrée en vigueur. 1)
-1) Date d’entrée en vigueur : 1er janvier 2000 (ACE 6.1.2000).
+- 1. Promouvoir les atouts du canton.
+- 2. Renforcer la position du centre cantonal sur le plan national.
+- 3. Maintenir et renforcer le rôle des centres régionaux, relais entre les régions et le centre cantonal.
+- 4. Parfaire la collaboration avec les cantons voisins et leurs centres.
+- 5. Développer une stratégie urbaine adaptée aux agglomérations.
+- 6. Assurer un développement adéquat des régions périphériques.
+- 7. Identifier et valoriser les différents types d'espaces en fonction de leur vocation.
+- 8. Définir les besoins de l'urbanisation en se fondant sur le scénario démographique fédéral le plus élevé.
+- 9. Répartir le territoire d'urbanisation en fonction des types d'espaces et privilégier en premier lieu une densification de qualité.
+- 10. Augmenter la part modale des déplacements en transports publics et en mobilité douce, notamment sur le réseau cantonal, dans le centre cantonal et les centres régionaux.
+- 11. Coordonner la stratégie d'urbanisation et celle de la mobilité.
+- 12. Favoriser l'emploi et prendre en compte les besoins du développement économique en fonction des différents types d'activités.
+- 13. Mettre en place un système régional de gestion des zones d'activités.
+- 14. Favoriser le développement touristique d'importance cantonale et régionale dans les endroits appropriés.
+- 15. Préserver l'environnement et les ressources naturelles et prévenir les atteintes nuisibles ou incommodantes.
+- 16. Valoriser le potentiel des énergies indigènes et renouvelables.
+- 17. Maintenir et valoriser l'espace rural en tenant compte de sa diversité et de ses différentes fonctions.
+- 18. Maintenir, valoriser et compléter les milieux naturels, les réseaux écologiques et les paysages caractéristiques.
+- 19. Préserver et valoriser le patrimoine culturel reconnu.
+- 20. Aménager et gérer l'espace forestier de manière à assurer ses diverses fonctions.
+- 21. Prévenir les dangers naturels à l'aide des instruments de planification et de gestion des risques.
 
-3
+###### Art. 4
+
+<sup>1</sup> Le décret du 17 septembre 1999 fixant les idées directrices et les objectifs en matière d'aménagement du territoire (RSF 710.2) est abrogé.
+
+###### Art. 5
+
+<sup>1</sup> Le présent décret n'est pas soumis au referendum financier.
+
+2016_012
+
+# Tableau des modifications – Par date d'adoption
+
+| Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
+|---|---|---|---|---|
+| 02.02.2016 | Acte | acte de base | 02.02.2016 | 2016_012 |
+
+# Tableau des modifications – Par article
+
+| Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
+|---|---|---|---|---|
+| Acte | acte de base | 02.02.2016 | 02.02.2016 | 2016_012 |
