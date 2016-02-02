@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "172.220"
 title: "Regolamento sulle deleghe di competenze decisionali"
 lang: "it"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/123382/it"
+version: "2016-02-03"
+source: "https://www.lexfind.ch/tolv/123384/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22192"
 format: "pdf"
 ---
@@ -99,9 +99,9 @@ Cpv. modificato dal R 18.2.2014; in vigore dal 1.3.2014 - BU 2014, 115.
 Art. modificato dal R 18.2.2014; in vigore dal 1.3.2014 - BU 2014, 115.
 6
 
-revoca delega
+Revoca delega
 con risoluzione n. 85 del 20 gennaio 2016 il Consiglio di Stato ha sospeso ogni delega ai Dipartimenti e alle unità amministrative subordinate relativa al
-conferimento di mandati di gestione corrente superiori afr. 5’000.– per l’anno 2016.
+conferimento di mandati di gestione corrente superiori a fr. 5’000.– per l’anno 2016.
 Sono considerati mandati esterni di gestione corrente gli incarichi a persone per prestazioni di lavoro e professionali riferite a studi, ricerche, calcoli,
 perizie, progettazioni, pareri e consulenze. Sono invece escluse le commesse (acquisti e forniture).
 
@@ -109,7 +109,6 @@ BU 2016, 19.
 
 Allegato
 al Regolamento sulle deleghe di competenze decisionali,
-
 del 24 agosto 1994
 Le deleghe contenute nel presente allegato sono suddivise per competenze dipartimentali e per numero di legge o regolamento, secondo la Raccolta
 ufficiale delle leggi del Cantone Ticino. Ciò permette una doppia possibilità di ricerca.
@@ -1141,6 +1140,25 @@ L
 
 2.5.4.4
 
+32 cpv. 1
+
+compensazione in denaro di ore straordinarie o
+supplementari accumulate e di vacanze, congedo
+anzianità o congedi mensili non goduti a fine impiego
+
+CdS
+
+SRU, Sezione amministrativa DECS NO
+e Direzione IAS
+
+L
+
+2.5.4.4
+
+L
+
+2.5.5.1
+
 decisione di restituzione delle trattenute salariali (3%) e CdS
 rideterminazione della carriera; correzione della
 retribuzione a seguito di sentenze o errori amministrativi
@@ -1148,10 +1166,6 @@ retribuzione a seguito di sentenze o errori amministrativi
 SRU
 
 NO
-
-L
-
-2.5.5.1
 
 17
 
@@ -1162,22 +1176,21 @@ DR
 
 NO
 
+Art.
+
+Oggetto
+
 Delega a
 
 Reclamo
-
-Ufficio dell’ispettorato del lavoro
-
-NO
 
 VOLUME 6
 Atto
 
 No.
 
-Art.
-
-Oggetto
+Competenza
+originaria
 
 L
 
@@ -1189,12 +1202,21 @@ applicazione delle prescrizioni sulla prevenzione degli
 infortuni e delle malattie professionali previste dal titolo
 sesto della LAINF
 
-VOLUME 7
-
-Competenza
-originaria
 DFE
 
+Ufficio dell’ispettorato del lavoro
+
+NO
+
+Delega a
+
+Reclamo
+
+USE
+
+NO
+
+VOLUME 7
 Atto
 
 No.
@@ -1203,25 +1225,17 @@ Art.
 
 Oggetto
 
-Delega a
-
-Reclamo
-
-concessione di sussidi
-
-Competenza
-originaria
-CdS
-
 DL
 
 7.1.1.1.4
 
 2
 
-USE
+concessione di sussidi
 
-NO
+Competenza
+originaria
+CdS
 
 DL
 
@@ -1410,15 +1424,6 @@ DFE
 
 NO
 
-Oggetto
-
-Competenza
-originaria
-
-Delega a
-
-Reclamo
-
 VOLUME 8
 Atto
 
@@ -1426,15 +1431,23 @@ No.
 
 Art.
 
+Oggetto
+
+Delega a
+
+Reclamo
+
+indennità insegnanti IACM
+
+Competenza
+originaria
+CdS
+
 L
 
 8.1.1.1
 
 4e5
-
-indennità insegnanti IACM
-
-CdS
 
 IACM
 
@@ -1647,6 +1660,14 @@ da fr. 5000.– a fr. 10'000.– DR
 
 NO
 
+Delega a
+
+Reclamo
+
+DFE
+
+NO
+
 VOLUME 10
 Atto
 
@@ -1656,25 +1677,17 @@ Art.
 
 Oggetto
 
-Delega a
-
-Reclamo
-
-prolungamento degli orari di apertura dei negozi
-
-Competenza
-originaria
-CdS
-
 L
 
 10.1.1.1
 
 22
 
-DFE
+prolungamento degli orari di apertura dei negozi
 
-NO
+Competenza
+originaria
+CdS
 
 L
 
@@ -4966,6 +4979,21 @@ L
 
 2.5.1.1
 
+acquisto, manutenzione, sostituzione attrezzature
+tecniche della Sezione per la protezione dell’aria,
+dell’acqua e del suolo
+
+CdS
+
+SPAAS fino a fr. 10’000.–
+NO
+Divisione ambiente fino a fr. 30’000.–
+Dipartimento fino a fr. 50’000.–
+
+L
+
+2.5.1.1
+
 26
 
 inizio immediato dei lavori per singole opere a carattere
@@ -5290,6 +5318,16 @@ chiusura strade periodo invernale
 
 CdS
 
+Area dell’esercizio e della
+manutenzione
+DC
+Area dell’esercizio e della
+manutenzione
+
+NO
+
+NO
+
 L
 
 7.2.1.2
@@ -5300,17 +5338,7 @@ chiusura strade per lavori
 
 DT
 
-Area dell’esercizio e della
-manutenzione
 DC
-Area dell’esercizio e della
-manutenzione
-
-NO
-
-DC
-
-NO
 
 NO
 
@@ -5501,11 +5529,10 @@ Sezione forestale
 
 NO
 
-VOLUME 8
-
 multe per infrazioni alla legge sulle funi metalliche sino a CdS
 fr. 500.– (1000.– per la recidiva)
 
+VOLUME 8
 Atto
 
 No.
@@ -6356,5 +6383,6 @@ BU 2006, 259; BU 2006, 308; BU 2006, 429; BU 2006, 498; BU 2007, 3; BU 2007, 43;
 155; BU 2010, 187; BU 2010, 190; BU 2010, 196; BU 2010, 502; BU 2011, 73; BU 2011, 101; BU 2011, 127; BU 2011, 168; BU 2011, 188; BU 2011,
 285; BU 2011, 461; BU 2011, 493; BU 2011, 554; BU 2011, 649; BU 2012, 48; BU 2012, 79; BU 2012, 238-239; BU 2012, 444; BU 2012, 451; BU
 2013, 117; BU 2013, 138; BU 2013, 300; BU 2013, 427; BU 2014, 50; BU 2014, 68; BU 2014, 115; BU 2014, 126-127; BU 2014, 285-286; BU 2014, 301;
-BU 2014, 366; BU 2014, 440; BU 2014, 445; BU 2014, 456; BU 2015, 56; BU 2015, 139; BU 2015, 449; BU 2015, 472; BU 2015, 485; BU 2015, 589.
-L’allegato è aggiornato al 10 dicembre 2015.
+BU 2014, 366; BU 2014, 440; BU 2014, 445; BU 2014, 456; BU 2015, 56; BU 2015, 139; BU 2015, 449; BU 2015, 472; BU 2015, 485; BU 2015, 589; BU
+2016, 19; BU 2016, 54-55.
+L’allegato è aggiornato al 3 febbraio 2016.
