@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "213.100"
 title: "Legge sull’organizzazione e la procedura in materia di protezione del minore e dell’adulto"
 lang: "it"
-version: "2014-03-01"
-source: "https://www.lexfind.ch/tolv/119032/it"
+version: "2016-02-05"
+source: "https://www.lexfind.ch/tolv/119036/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21571"
 format: "pdf"
 ---
@@ -306,8 +306,6 @@ Discussione finale
 Art. 28
 Se nel corso del procedimento sono state assunte prove, al termine deve essere data
 facoltà alle parti di discussione verbale o scritta.
-Tasse di giustizia e spese
-a) Tasse
 
 28
 
@@ -324,8 +322,9 @@ Art. abrogato dalla L 26.9.2012; in vigore dal 1.1.2013 - BU 2013, 127.
 Art. abrogato dalla L 26.9.2012; in vigore dal 1.1.2013 - BU 2013, 127.
 29
 
+Tasse di giustizia e spese
+a) Tasse
 34
-
 1Le autorità regionali di protezione possono applicare alle proprie decisioni le seguenti
 Art. 29
 tasse:
@@ -335,7 +334,6 @@ b) Spese
 2Possono inoltre condannare la parte soccombente al pagamento delle spese o chiedere anticipi
 sulle stesse. È applicabile per analogia il Codice di diritto processuale civile svizzero del 19
 dicembre 2008 (CPC) e la legge sulla tariffa giudiziaria del 30 novembre 2010.
-
 Ripetibili
 Art. 30
 ripetibili.
@@ -350,16 +348,16 @@ previsti dal CPC.
 2In caso di contestazione di un singolo membro, decide sulla contestazione l’autorità medesima in
 assenza del membro interessato. L’autorità regionale di protezione si completa poi con il supplente
 del membro ricusato o astenuto.
-3Ove sia ricusata l’intera autorità regionale di protezione o la maggioranza decide la Camera di
-protezione del Tribunale di appello. Nel caso di ricusazione dei giudici della Camera di protezione o
-dell’intero Tribunale di appello si applicano gli art. 45 e 46 della legge sull’organizzazione giudiziaria
-del 10 maggio 2006.
-4Nel caso di impossibilità, per l’autorità regionale di protezione, di completarsi nell’ambito della
-gestione di una procedura, la Camera di protezione del Tribunale di appello decide, in via definitiva,
-a quale autorità di protezione viciniora assegnare la procedura.
+3Ove sia ricusata l’intera autorità regionale di protezione o la maggioranza di essa, decide l’autorità
+regionale di protezione viciniore; contro tale decisione è dato ricorso alla Camera di protezione del
+Tribunale di appello. Nel caso di ricusazione dei giudici della Camera di protezione o dell’intero
+Tribunale di appello si applicano gli articoli 45 e 46 della legge sull’organizzazione giudiziaria del 10
+36
+maggio 2006.
+4La prossimità fra le autorità regionali di protezione è stabilita nel regolamento.37
 Art. 32
 
-36
+38
 
 …
 
@@ -370,57 +368,62 @@ Sono legittimati a chiedere l’adozione di misure di protezione il minorenne ca
 discernimento, i più prossimi parenti, il magistrato dei minorenni, il servizio sociale, gli istituti o le
 persone che ne hanno la custodia.
 Forma
-37
+39
 Art. 34
 L’istanza, motivata, va presentata per iscritto all’autorità di protezione con allegati i
 documenti disponibili e l’indicazione delle prove eventualmente da assumere.
 Art. 35
 
-38
+40
 
 …
 
 Privazione della libertà a scopo di assistenza
-39
+41
 1In caso di privazione della libertà a scopo di assistenza (art. 314b CC) si applicano per
 Art. 36
 analogia gli art. 426 e seguenti CC.
 2Il giudice ai sensi dell’art. 439 CC è il presidente della Commissione giuridica istituita dalla legge
 sull’assistenza sociopsichiatrica del 2 febbraio 1999.
 Misure per maggiorenni
-Istanza
-40
-Art. 37
-Sono legittimati a chiedere l’adozione di misure di protezione a favore di una persona
-maggiorenne, l’interessato, il coniuge, il partner registrato, i discendenti, i genitori, gli zii, i fratelli, i
-nipoti, il municipio del Comune di dimora abituale.
+
 34
 
 Art. modificato dalla L 26.9.2012; in vigore dal 1.1.2013 - BU 2013, 127.
 Art. modificato dalla L 26.9.2012; in vigore dal 1.1.2013 - BU 2013, 127.
 36
-Art. abrogato dalla L 26.9.2012; in vigore dal 1.1.2013 - BU 2013, 127.
+Cpv. modificato dalla L 14.12.2015; in vigore dal 5.2.2016 - BU 2016, 42.
 37
-Art. modificato dalla L 26.9.2012; in vigore dal 1.1.2013 - BU 2013, 127.
+Cpv. modificato dalla L 14.12.2015; in vigore dal 5.2.2016 - BU 2016, 42.
 38
 Art. abrogato dalla L 26.9.2012; in vigore dal 1.1.2013 - BU 2013, 127.
 39
 Art. modificato dalla L 26.9.2012; in vigore dal 1.1.2013 - BU 2013, 127.
+40
+Art. abrogato dalla L 26.9.2012; in vigore dal 1.1.2013 - BU 2013, 127.
+41
+Art. modificato dalla L 26.9.2012; in vigore dal 1.1.2013 - BU 2013, 127.
 35
 
+Istanza
+42
+Art. 37
+Sono legittimati a chiedere l’adozione di misure di protezione a favore di una persona
+maggiorenne, l’interessato, il coniuge, il partner registrato, i discendenti, i genitori, gli zii, i fratelli, i
+nipoti, il municipio del Comune di dimora abituale.
 Forma
-41
+43
 Art. 38
 L’istanza, motivata, va presentata per iscritto all’autorità regionale di protezione con
 allegati i documenti disponibili e l’indicazione delle prove eventualmente da assumere.
 Intimazione
-1L’autorità regionale di protezione trasmette copia dell’istanza all’interessato.42
+1L’autorità regionale di protezione trasmette copia dell’istanza all’interessato.44
 Art. 39
 2Se lo ritiene utile può fissargli un termine di 15 giorni per presentare osservazioni scritte, riservato
 il diritto di essere sentito personalmente.
 Art. 40
 
-43
+45
 
 …
 
@@ -428,75 +431,72 @@ Privazione della libertà a scopo di assistenza
 Art. 41
 In caso di privazione della libertà a scopo di assistenza, l’interessato può adire la
 commissione giuridica giusta le norme della legge sull’assistenza sociopsichiatrica.
-44
+46
 
 Art. 42-48 …
 
 Norme diverse
-45
+47
 
 Compenso dei curatori
-46
+48
 Art. 49
 I curatori hanno diritto ad un compenso commisurato al lavoro svolto e alla situazione
 patrimoniale del pupillo. Al Consiglio di Stato è demandato il compito di concretizzare quanto
 previsto all’art. 404 CC.
-47
+49
 
 Responsabilità
-48
+50
 Art. 50
 Le disposizioni della legge sulla responsabilità civile degli enti pubblici e degli agenti
 pubblici del 24 ottobre 1988 sono applicabili al regresso di cui all’art. 454 cpv. 4 CC.
 Provvedimenti disciplinari
-49
+51
 1L’autorità di vigilanza ha la competenza disciplinare nei confronti degli organi di
 Art. 51
 protezione e dei loro membri, l’autorità di protezione nei confronti dei curatori.
 2Per le sanzioni e il procedimento si applicano per analogia le disposizioni della legge
 sull’ordinamento degli impiegati dello Stato e dei docenti del 15 marzo 1995 e della legge sulla
-50
+52
 procedura amministrativa del 24 settembre 2013.
 3Il denunciante non è parte.
 4Se vi è il sospetto di un illecito penale, gli atti sono trasmessi al Ministero pubblico.
 Norme transitorie
-Procedure pendenti
-51
-Art. 52
-Le procedure pendenti al momento dell’entrata in vigore della nuova legge vengono
-evase dall’autorità in base alle nuove disposizioni.
-Verifica periodica della legge
 
-40
+42
 
 Art. modificato dalla L 26.9.2012; in vigore dal 1.1.2013 - BU 2013, 127; precedente modifica: BU
 2007, 580.
-41
-Art. modificato dalla L 26.9.2012; in vigore dal 1.1.2013 - BU 2013, 127.
-42
-Cpv. modificato dalla L 26.9.2012; in vigore dal 1.1.2013 - BU 2013, 127.
 43
-Art. abrogato dalla L 26.9.2012; in vigore dal 1.1.2013 - BU 2013, 127.
+Art. modificato dalla L 26.9.2012; in vigore dal 1.1.2013 - BU 2013, 127.
 44
+Cpv. modificato dalla L 26.9.2012; in vigore dal 1.1.2013 - BU 2013, 127.
+45
+Art. abrogato dalla L 26.9.2012; in vigore dal 1.1.2013 - BU 2013, 127.
+46
 Art. abrogati dalla L 26.9.2012; in vigore dal 1.1.2013 - BU 2013, 127; precedente modifica: BU 2010,
 324.
-45
-Nota marginale modificata dalla L 26.9.2012; in vigore dal 1.1.2013 - BU 2013, 127.
-46
-Art. modificato dalla L 26.9.2012; in vigore dal 1.1.2013 - BU 2013, 127.
 47
 Nota marginale modificata dalla L 26.9.2012; in vigore dal 1.1.2013 - BU 2013, 127.
 48
 Art. modificato dalla L 26.9.2012; in vigore dal 1.1.2013 - BU 2013, 127.
 49
-Art. modificato dalla L 26.9.2012; in vigore dal 1.1.2013 - BU 2013, 127.
+Nota marginale modificata dalla L 26.9.2012; in vigore dal 1.1.2013 - BU 2013, 127.
 50
-Cpv. modificato dalla L 24.9.2013; in vigore dal 1.3.2014 - BU 2013, 481.
+Art. modificato dalla L 26.9.2012; in vigore dal 1.1.2013 - BU 2013, 127.
 51
 Art. modificato dalla L 26.9.2012; in vigore dal 1.1.2013 - BU 2013, 127.
-
 52
+Cpv. modificato dalla L 24.9.2013; in vigore dal 1.3.2014 - BU 2013, 481.
 
+Procedure pendenti
+53
+Art. 52
+Le procedure pendenti al momento dell’entrata in vigore della nuova legge vengono
+evase dall’autorità in base alle nuove disposizioni.
+Verifica periodica della legge
+54
 Art. 52a Il Consiglio di Stato verifica entro il 31 dicembre 2014 l’efficacia delle misure della legge
 e delle disposizioni di esecuzione ai sensi del diritto federale, indirizzando al Gran Consiglio un
 rapporto in merito e proponendo i necessari adeguamenti legislativi per la riorganizzazione delle
@@ -504,18 +504,24 @@ autorità regionali di protezione in autorità giudiziaria.
 Entrata in vigore
 Art. 53
 Trascorsi i termini per l’esercizio del referendum e ottenuta l’approvazione del Consiglio
-53
+55
 federale, la presente legge unitamente al suo allegato di modifica di leggi, è pubblicata nel
 Bollettino ufficiale delle leggi e degli atti esecutivi.
-54
+56
 Il Consiglio di Stato ne stabilisce la data di entrata in vigore.
 
 Pubblicata nel BU 2000, 361.
 
-52
-
-Art. introdotto dalla L 26.9.2012; in vigore dal 1.1.2013 - BU 2013, 127.
-Approvazione federale: 27.5.1999 - BU 2000, 367.
-54
-Entrata in vigore: 1.1.2001 - BU 2000, 367.
 53
+
+Art. modificato dalla L 26.9.2012; in vigore dal 1.1.2013 - BU 2013, 127.
+Art. introdotto dalla L 26.9.2012; in vigore dal 1.1.2013 - BU 2013, 127.
+55
+Approvazione federale: 27.5.1999 - BU 2000, 367.
+56
+Entrata in vigore: 1.1.2001 - BU 2000, 367.
+Norma transitoria: - BU 2016, 43.
+1Le presenti modifiche di leggi si applicano anche alle procedure pendenti.
+2Gli incarti pendenti sono trasmessi d’ufficio alle autorità competenti secondo le presenti modifiche di
+legge.
+54
