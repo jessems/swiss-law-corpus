@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "801.200"
 title: "Decreto legislativo concernente l’autorizzazione delle attrezzature medico-tecniche di diagnosi o di cura a tecnologia avanzata o particolarmente costosa (clausola del bisogno)"
 lang: "it"
-version: "2014-03-01"
-source: "https://www.lexfind.ch/tolv/121529/it"
+version: "2016-02-05"
+source: "https://www.lexfind.ch/tolv/121532/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21963"
 format: "pdf"
 ---
@@ -66,7 +66,7 @@ finanziamento previste, è superiore a 1 milione di Franchi svizzeri.
 cablaggi elettrici, informatici o similari, di trattamento e condizionamento d’aria o acqua, nonché
 4
 quelle per la messa in esercizio delle apparecchiature.
-Criteri per il rilascio dell’autorizzazione
+
 1
 
 Titolo modificato dal DL 26.1.2010; in vigore dal 23.3.2010 - BU 2010, 123.
@@ -78,8 +78,8 @@ Cpv. introdotto dal DL 1.6.2004; in vigore dal 27.7.2004 - BU 2004, 297.
 Cpv. introdotto dal DL 1.6.2004; in vigore dal 27.7.2004 - BU 2004, 297.
 2
 
+Criteri per il rilascio dell’autorizzazione
 5
-
 1L’autorizzazione è concessa unicamente se:
 Art. 3
 a) è dimostrata l’idoneità tecnica dell’attrezzatura;
@@ -121,7 +121,6 @@ l)
 possibilità e disponibilità a collaborazioni in rete (in senso tecnologico e istituzionale);
 m) riconoscimento tariffale (Tarmed);
 n) giustificazione della richiesta in base a letteratura e a altra documentazione.
-
 Durata dell’autorizzazione
 6
 Art. 3a
@@ -144,7 +143,6 @@ e) un medico attivo nel settore pubblico;
 f) un medico attivo nel settore privato;
 8
 g) un rappresentante degli assicuratori malattia.
-3La Commissione può far capo al parere di consulenti esterni.9
 5
 
 Art. modificato dal DL 26.1.2010; in vigore dal 23.3.2010 - BU 2010, 123; precedente modifica: BU
@@ -156,6 +154,7 @@ Nota marginale modificata dal DL 26.1.2010; in vigore dal 23.3.2010 - BU 2010, 1
 8
 Cpv. modificato dal DL 1.6.2004; in vigore dal 27.7.2004 - BU 2004, 297.
 
+3La Commissione può far capo al parere di consulenti esterni.9
 4Le deliberazioni della Commissione sono valide se sono presenti almeno quattro membri.10
 5Le votazioni avvengono per alzata di mano; in caso di parità, decide il voto del presidente, o, in
 
@@ -209,7 +208,6 @@ Domande pendenti
 17
 Art. 10a Le domande di autorizzazione già pendenti alla data dell’entrata in vigore di una
 modifica del presente Decreto legislativo verranno trattate secondo il nuovo diritto.
-Entrata in vigore
 
 9
 
@@ -233,17 +231,22 @@ Cpv. modificato dalla L 24.9.2013; in vigore dal 1.3.2014 - BU 2013, 481.
 Art. introdotto dal DL 26.1.2010; in vigore dal 23.3.2010 - BU 2010, 123.
 10
 
+Entrata in vigore
 1Trascorsi i termini per l’esercizio del diritto di referendum, il presente decreto è
 Art. 11
 pubblicato nel Bollettino ufficiale delle leggi e degli atti esecutivi del Cantone Ticino ed entra
 18
 immediatamente in vigore.
-2Esso è soggetto a verifica ogni 3 anni e rimane in vigore fino al 31 dicembre 2015.19
+2Esso rimane in vigore sino all’entrata in vigore della legge concernente l’autorizzazione delle
+attrezzature medico-tecniche di diagnosi o di cura a tecnologia avanzata o particolarmente costosa
+19
+(clausola del bisogno), e in ogni caso non oltre il 31 dicembre 2016.
 
 Pubblicato nel BU 2001, 120.
 
 18
-19
 
 Entrata in vigore: 25 maggio 2001 - BU 2001, 120.
-Cpv. modificato dal DL 26.1.2010; in vigore dal 23.3.2010 - BU 2010, 123.
+Cpv. modificato dal DL 14.12.2015; in vigore dal 5.2.2016 - BU 2016, 52; precedente modifica: BU
+2010, 123.
+19
