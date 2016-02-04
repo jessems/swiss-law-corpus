@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "341.100"
 title: "Legge sull’esecuzione delle pene e delle misure per gli adulti"
 lang: "it"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/103756/it"
+version: "2016-02-05"
+source: "https://www.lexfind.ch/tolv/103758/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19967"
 format: "pdf"
 ---
@@ -72,8 +72,6 @@ l’assistenza medica, l’assistenza spirituale, l’assistenza psichiatrica e 
 
 Art. introdotto dalla L 18.10.2010; in vigore dal 1.1.2011 - BU 2010, 517.
 
-1
-
 formazione, sono eseguite, nel limite del possibile, con personale proprio; in casi speciali si farà
 capo a specialisti esterni.
 2Persone che espiano una pena o una misura non hanno diritto alla libera scelta delle persone
@@ -136,8 +134,6 @@ non contemplati dall’articolo 363 capoverso 2 CPP (art. 39 cpv. 1 CP);
 2
 
 Art. modificato dalla L 18.10.2010; in vigore dal 1.1.2011 - BU 2010, 517.
-
-2
 
 c)
 d)
@@ -202,8 +198,7 @@ b) alla Corte dei reclami penali nei casi dell’articolo 10 lettere c)-k).
 2Le altre decisioni in materia di esecuzione delle pene e delle misure sono direttamente
 impugnabili con reclamo alla Corte dei reclami penali del Tribunale di appello entro 10 giorni; si
 applica per analogia la procedura prevista negli articoli 379 e seguenti CPP.
-C. Commissione per l’esame
-dei condannati pericolosi
+
 3
 
 Cpv. abrogato dalla L 15.3.2011; in vigore dal 1.1.2011 - BU 2011, 265.
@@ -214,8 +209,8 @@ Lett. modificata dalla L 18.10.2010; in vigore dal 1.1.2011 - BU 2010, 517.
 Lett. modificata dalla L 18.10.2010; in vigore dal 1.1.2011 - BU 2010, 517.
 4
 
-3
-
+C. Commissione per l’esame
+dei condannati pericolosi
 1. Composizione e organizzazione
 1È istituita la Commissione per l’esame dei condannati pericolosi, che è nominata dal
 Art. 13
@@ -237,6 +232,19 @@ Art. 14a Ogni sentenza della Corte criminale, della Corte correzionale, della Co
 di revisione penale e dei giudici della Pretura penale e ogni decreto di accusa vengono trasmessi,
 a cura della cancelleria, all’Ufficio del giudice dei provvedimenti coercitivi entro tre giorni dalla
 crescita in giudicato.
+E. Conservazione e consultazione degli atti
+9
+Art. 14b 1Gli atti delle procedure penali che non sfociano in una sentenza del giudice del merito
+sono conservati dal Ministero pubblico, quelli in cui è stata emanata una sentenza di merito dal
+tribunale e quelli d’esecuzione, dall’autorità d’esecuzione competente. Il Consiglio di Stato
+stabilisce i termini di conservazione.
+2Il Ministero pubblico decide sulla consultazione di atti di procedure concluse.
+3L’ispezione degli atti di un processo e l’estrazione di copie può essere permessa a chi giustifica
+un interesse giuridico legittimo che prevale sui diritti personali delle persone implicate nel
+processo, segnatamente su quelli delle parti, del denunciante, dei testimoni e dei periti.
+4Le decisioni concernenti la consultazione degli atti sono impugnabili mediante reclamo alla Corte
+dei reclami penali del Tribunale di appello entro 10 giorni; si applica per analogia la procedura
+prevista agli articoli 379 e seguenti CPP.
 Capitolo III
 Casi particolari
 A. Art. 67 e 67a CP
@@ -259,30 +267,37 @@ Art. 18
 46 CP è pronunciata:
 a) dalla Corte o dal giudice che giudica il crimine o il delitto commesso durante il periodo di
 prova;
-b) dal giudice dell’applicazione della pena negli altri casi.
-2La proposta di revoca è presentata dal procuratore pubblico nel caso di cui alla lettera a del primo
-capoverso, dal procuratore pubblico o dall’autorità amministrativa di esecuzione della pena nei
-casi di cui alla lettera b del primo capoverso; il condannato deve essere diffidato a presentare le
-9
-sue giustificazioni.
-
-Pubblicato nel BU 2010, 255.
-10
-
-Norma transitoria
-Il Consiglio di moderazione rimane competente a evadere i ricorsi pendenti al momento
-dell’entrata in vigore della presente legge.
 7
 
 Cpv. modificato dalla L 18.10.2010; in vigore dal 1.1.2011 - BU 2010, 517.
 Art. introdotto dalla L 18.10.2010; in vigore dal 1.1.2011 - BU 2010, 517.
 9
-Cpv. modificato dalla L 18.10.2010; in vigore dal 1.1.2011 - BU 2010, 517.
-10
-Norma transitoria introdotta dalla L 15.3.2011; in vigore dal 1.1.2011 - BU 2011, 265.
-Entrata in vigore: 1° gennaio 2011 - BU 2010, 255.
+Art. introdotto dalla L 14.12.2015; in vigore dal 5.2.2016 - BU 2016, 42.
 8
 
-4
+b) dal giudice dell’applicazione della pena negli altri casi.
+2La proposta di revoca è presentata dal procuratore pubblico nel caso di cui alla lettera a del primo
+capoverso, dal procuratore pubblico o dall’autorità amministrativa di esecuzione della pena nei
+casi di cui alla lettera b del primo capoverso; il condannato deve essere diffidato a presentare le
+10
+sue giustificazioni.
 
-5
+Pubblicata nel BU 2010, 255.
+
+11
+
+Norma transitoria
+Il Consiglio di moderazione rimane competente a evadere i ricorsi pendenti al momento
+dell’entrata in vigore della presente legge.
+
+Norma transitoria: - BU 2016, 43.
+1Le presenti modifiche di leggi si applicano anche alle procedure pendenti.
+2Gli incarti pendenti sono trasmessi d’ufficio alle autorità competenti secondo le presenti modifiche
+di legge.
+
+10
+
+Cpv. modificato dalla L 18.10.2010; in vigore dal 1.1.2011 - BU 2010, 517.
+Norma transitoria introdotta dalla L 15.3.2011; in vigore dal 1.1.2011 - BU 2011, 265.
+Entrata in vigore: 1° gennaio 2011 - BU 2010, 255.
+11
