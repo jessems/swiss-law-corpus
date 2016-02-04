@@ -1,431 +1,212 @@
 ---
 jurisdiction: "TI"
 number: "900.110"
-title: "Regolamento di applicazione della Legge per l’innovazione economica"
+title: "Regolamento sulla legge per l’innovazione economica"
 lang: "it"
-version: "2012-08-31"
-source: "https://www.lexfind.ch/tolv/119790/it"
+version: "2016-02-05"
+source: "https://www.lexfind.ch/tolv/119793/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21702"
 format: "pdf"
 ---
 
 11.3.3.1.1
 Regolamento
-di applicazione della Legge per l’innovazione economica
-(del 28 gennaio 1998)
+sulla legge per l’innovazione economica (RLInn)
+(del 17 febbraio 2016)
 IL CONSIGLIO DI STATO
 DELLA REPUBBLICA E CANTONE TICINO
-richiamata la Legge per l’innovazione economica del 25 giugno 1997
+vista la legge per l’innovazione economica (LInn) del 14 dicembre 2015,
 decreta:
-CAPITOLO I
-Campo di applicazione
-Iniziative economiche innovative
-(art. 2, lett. a L-inn)
-1Sono considerate iniziative economiche innovative, la realizzazione di prodotti o servizi
+TITOLO I
+Disposizioni generali
+Competenze del Consiglio di Stato
+1I seguenti compiti sono di competenza del Consiglio di Stato:
 Art. 1
-che vengono immessi per la prima volta nel mercato con successo di ritorno d’investimento o di
-ricadute economiche, i processi produttivi introdotti per la prima volta in azienda e le relative
-organizzazioni aziendali. In particolare:
-a) le innovazioni di prodotto o servizio si distinguono in quanto soddisfano nuovi bisogni o
-richieste di mercato e presentano delle modifiche sostanziali nella loro concezione, nella
-qualità, nell’utilizzo o nelle prestazioni;
-b) le innovazioni di processo contemplano l’impiego proprio da parte dell’azienda di nuove
-tecnologie o di tecnologie che presentano evidenti miglioramenti, necessarie alla realizzazione
-di nuovi prodotti o servizi o a migliorare l’efficienza della produzione, in questo contesto
-possono essere considerate anche le attività di ricerca e sviluppo, nell’applicazione, design,
-ricerca di mercato;
-c) le innovazioni nella struttura organizzativa aziendale comprendono le attività dell’azienda non
-direttamente collegate alla produzione ma che comportano investimenti in processi necessari
-alla realizzazione di un’innovazione ai sensi delle lettere a) e b);
-2Non sono considerate innovazioni le sole modifiche estetiche di prodotto, processo o
-organizzazione, nonché le varianti di prodotto, processo o organizzazione che non contengono
-delle modifiche sostanziali nel modo di utilizzo o nella concezione tecnica.
-Aziende di terziario avanzato
-(art. 3, lett. b L-inn)
-1Sono considerate aziende attive del terziario avanzato le aziende, che in particolare
+a) fissare i criteri d’accesso tramite decreto esecutivo;
+b) nominare la Commissione consultiva;
+c) costituire un ente con personalità giuridica propria al quale affidare le attività di marketing
+territoriale;
+d) elaborare, coordinandosi con le associazioni economiche e gli istituti universitari, un
+programma di promozione dell’innovazione, da sottoporre al Gran Consiglio in occasione del
+rinnovo del credito quadro.
+2Restano riservate le competenze comunali.
+Competenze della Divisione dell’economia
 Art. 2
-hanno funzioni connesse con l’innovazione nella produzione industriale, e che concepiscono un
-nuovo servizio nelle seguenti aree operative:
-a) area organizzativa;
-b) area tecnico-produttiva;
-c) area commerciale;
-d) area amministrativa;
-e) area informativa.
-2Le aziende del terziario avanzato tendono a soddisfare cumulativamente almeno le seguenti
-caratteristiche:
-a) preponderanza di manodopera specializzata o altamente qualificata;
-b) attività nell’ambito della ricerca e dello sviluppo;
-c) realizzazione in ambito nazionale o internazionale di una parte preponderante della cifra
-d’affari.
-CAPITOLO II
-Aiuti finanziari alle aziende
-Investimenti (art. 4, cpv. 3 L-inn)
-a) definizione
-1Sono considerati investimenti materiali quelli soggetti ad usura, ad esclusione di quelli
+I seguenti compiti sono delegati alla Divisione dell’economia:
+a) stipulare il contratto di prestazione con la società di fideiussione CF Sud;
+b) stipulare il contratto di prestazione con Switzerland Global Enterprise;
+c) stipulare contratti con associazioni economiche e istituti universitari per il raggiungimento degli
+obiettivi della legge nei limiti fissati dall’art. 16 cpv. 3 LInn.
+Competenze dell’Ufficio per lo sviluppo economico
 Art. 3
-immobiliari.
-
-1
-
-2Sono
-
-considerati investimenti immateriali quelli che servono ad acquisire le conoscenze
-necessarie allo sviluppo di nuovi prodotti e al miglioramento qualitativo di prodotti, di processi di
-produzione e la relativa organizzazione aziendale.
-Entrano in considerazione segnatamente:
-a) l’acquisto di brevetti e di licenze;
-b) le ricerche e lo sviluppo;
-c) gli studi di mercato e di fattibilità tecnica connessi con un progetto di innovazione;
-d) la fabbricazione del prototipo;
-e) i servizi inerenti alla vendita e al dopo vendita.
-3Sono considerati investimenti materiali ed immateriali i costi, di regola, riattivati a bilancio ed
-ammortizzati in più anni.
-b) durata massima
-1La durata massima per terminare un investimento è di 3 anni a partire dalla data della
+I seguenti compiti sono delegati all’Ufficio per lo sviluppo economico:
+a) definire tramite direttive le procedure e condizioni d’applicazione delle varie misure;
+b) valutare preliminarmente il rispetto dei criteri d’accesso definiti tramite decreto esecutivo;
+c) gestire il processo di valutazione delle richieste di aiuto e istruire il relativo incarto;
+d) autorizzare l’inizio anticipato degli investimenti, impregiudicata la decisione di accordare l’aiuto
+richiesto;
+e) stanziare tramite decisione i contributi previsti agli articoli 7, 8, 9, 10, 11 e 13 LInn;
+f) rilasciare l’autorizzazione per l’agevolazione fiscale comunale;
+g) svolgere direttamente o indirettamente attività di marketing territoriale ai sensi dell’art. 14 cpv.
+1, 2 e 4 LInn stanziandone i contributi necessari;
+h) redigere un rapporto sull’utilizzo delle misure, avvalendosi se del caso di enti esterni.
+Competenze dell’Ufficio dell’amministrazione
+e del controlling
 Art. 4
-decisione di concessione dell’aiuto. Scaduto questo termine va presentata una nuova richiesta per
-la conclusione dell’investimento.
-c) computo definitivo
-2Il computo definitivo degli aiuti non può superare l’importo stabilito nella concessione dell’aiuto.
-Contributo percentuale (art. 5, cpv 1 L-inn)
+I seguenti compiti sono delegati all’Ufficio dell’amministrazione e del controlling:
+a) erogare gli aiuti finanziari ai sensi della LInn;
+b) monitorare i progetti e il rispetto delle condizioni d’accesso;
+c) istruire le pratiche per la restituzione degli aiuti concessi;
+d) comminare le sanzioni previste per infrazioni all’art. 20 cpv. 1 LInn;
+e) gestire una banca dati dei progetti sostenuti;
+f) raccogliere tutti i dati necessari per il monitoraggio della LInn.
+Campo di applicazione (art. 4 LInn)
+1Le start-up in stadio di sviluppo iniziale possono beneficiare esclusivamente delle
 Art. 5
-Il contributo percentuale attribuito ad un progetto d’investimento materiale o immateriale
-viene determinato tramite l’analisi dei seguenti aspetti:
-a) grado di innovazione;
-b) sostenibilità economica;
-c) indotto economico;
-d) valutazione generale del promotore.
-Agevolazioni fiscali cantonali (art. 6 L-inn)
-a) nuove aziende
+misure previste all’art. 13 LInn.
+2Progetti di autoimprenditorialità non rientrano nel campo di applicazione della LInn.
+
+Aziende beneficiarie (art. 5 LInn)
+1Le aziende del terziario avanzato devono soddisfare cumulativamente almeno le
 Art. 6
-Sono considerate nuove aziende:
-a) le aziende che, nel Cantone, iniziano per la prima volta la loro attività;
-b) le aziende che insediano nel Cantone la loro sede e gli impianti;
-c) le aziende che operano un cambiamento essenziale dell’attività, in particolare se, entro un
-massimo di 3 anni, effettuano dei sostanziali cambiamenti nella struttura della cifra d’affari, dei
-costi di gestione e nelle qualifiche del personale.
-b) casi eccezionali
-1La concessione delle agevolazioni fiscali per una durata superiore a 5 anni può entrare
+seguenti caratteristiche:
+a) operano in settori ad alto valore aggiunto;
+b) impiegano in prevalenza manodopera altamente qualificata;
+c) svolgono attività nell’ambito della ricerca e dello sviluppo;
+d) realizzano una parte preponderante del fatturato al di fuori del Cantone.
+2Il capofila del consorzio di cui all’art. 5 cpv. 3 LInn deve garantire che l’implementazione del
+progetto e gli investimenti relativi siano realizzati nel Cantone.
+Criteri di ammissibilità (art. 6 LInn)
+1I progetti vengono valutati in tre fasi:
 Art. 7
-in considerazione, in particolare se l’azienda, rispettivamente l’attività, presentano:
-a) un’importante ricaduta sul mercato del lavoro;
-b) un’importante ricaduta di indotto tecnologico sull’industria cantonale, che ne permetta di
-migliorare la qualità;
-c) un’importante ricaduta di fiscalità indiretta da parte dell’azienda.
-2Le agevolazioni fiscali per una durata superiore a 5 anni, quando vengono concesse esplicano
-effetto dal momento della richiesta, ma cessano dopo il 5° anno se non si verificano le condizioni
-fissate per la loro concessione.
-c) procedura
-1Le aziende che beneficiano dell’agevolazione fiscale sono comunque soggette alla
+a) verifica preliminare del rispetto dei criteri d’accesso determinati nel decreto esecutivo del
+Consiglio di Stato;
+b) valutazione del grado innovativo e della sostenibilità economica del progetto;
+c) analisi delle ricadute a livello territoriale.
+2Le misure previste agli art. 7 cpv. 1 lett. c e 9 LInn vengono valutate con procedura agevolata che
+comprende:
+a) verifica preliminare del rispetto dei criteri d’accesso determinati nel decreto esecutivo del
+Consiglio di Stato;
+b) verifica della conformità della richiesta.
+3Le ricadute a livello territoriale sono valutate in base ai seguenti aspetti:
+a) struttura del personale;
+b) gettito fiscale;
+c) responsabilità sociale;
+d) reti di collaborazione;
+e) localizzazione geografica, con particolare attenzione alle regioni periferiche.
+4Gli aiuti concessi non devono creare distorsioni di mercato o condizioni di concorrenza sleale.
+TITOLO II
+Misure dirette
+Investimenti immateriali (art. 7 LInn)
+1Possono beneficiare degli incentivi previsti all’art. 7 LInn aziende con reparti che
 Art. 8
-procedura di tassazione secondo la Legge tributaria.
-2Durante il periodo dell’agevolazione fiscale gli ammortamenti e gli accantonamenti eseguiti a
-bilancio devono essere effettuati al minimo secondo l’uso commerciale.
-3Ammortamenti ed accantonamenti inferiori all’uso commerciale hanno per conseguenza la
-cessazione immediata dell’agevolazione fiscale.
-4L’agevolazione fiscale può essere concessa cumulativamente con il sussidio previsto dall’art. 5
-della Legge.
-5La Divisione delle contribuzioni esprime un preavviso per tutte le agevolazioni fiscali cantonali.
-Agevolazioni fiscali comunali
-(art. 6 cpv. 2 L-inn)
-
-2
-
-1
-
-1Su richiesta dell’azienda interessata, i Comuni singolarmente o a gruppi, possono
+svolgono attività di ricerca e sviluppo.
+2I costi interni di ricerca e sviluppo vanno contabilizzati in maniera separata.
+3I costi di riqualifica del personale ai sensi dell’art. 7 cpv. 1 lett. d LInn vengono considerati
+unicamente se sono correlati ad altri investimenti in ricerca e sviluppo ai sensi dell’art. 7 cpv. 1 lett.
+a, b o c LInn.
+4I contributi di cui all’art. 7 cpv. 1 lett. a e c LInn possono essere di natura forfettaria.
+5I contributi di cui all’art. 7 cpv. 1 lett. c LInn possono essere erogati alla firma di un contratto di
+ricerca e vengono giustificati a conclusione del progetto.
+Investimenti materiali (art. 8 LInn)
+1Sono investimenti materiali quelli attivati a bilancio e ammortizzati in più anni, ad
 Art. 9
-concedere esoneri totali o parziali dal pagamento delle imposte comunali sul capitale e sull’utile,
-indipendentemente da una decisione di promovimento del Cantone, a condizione che siano
-rispettate le condizioni di cui all’art. 6 del presente Regolamento.
-2La proposta del Municipio, prima della presentazione del relativo messaggio al legislativo
-comunale, deve essere sottoposta all’Ufficio per lo sviluppo economico (in seguito: USE) per
-2
-autorizzazione.
-3L’autorizzazione non è necessaria se il Cantone ha concesso un’uguale agevolazione per le
-imposte cantonali.
-4L’USE sente il parere della Sezione degli enti locali per verificare l’incidenza della misura sulle
-3
-finanze comunali e sul fondo di compensazione.
-
-CAPITOLO III
-Misure indirette
-Zone industriali
-(art. 8 e 9 L-inn)
-4
-1Le richieste di sussidio per la realizzazione di infrastrutture in zone industriali e
+esclusione di quelli immobiliari.
+2Sono computabili esclusivamente gli investimenti realizzati nel Cantone.
+3Il contributo non può essere erogato prima di aver sostenuto i costi degli investimenti.
+Internazionalizzazione (art. 9 LInn)
+1I contributi di cui all’art. 9 LInn soggiacciono alla verifica dei criteri d’accesso fissati dal
 Art. 10
-artigianali come pure i parchi tecnologici da parte di Enti pubblici o privati, devono essere
-accompagnate dalla documentazione tecnica, dal piano di realizzazione e finanziario, dalla
-decisione circa il prelievo di contributi dei privati e dalla decisione di realizzazione delle
-infrastrutture.
-2Le richieste sono da completare con eventuali ulteriori informazioni chieste dall’USE.5
-3L’USE può vincolare il sostegno al tipo di insediamenti previsti.6
-Azioni promozionali
-(art. 10 cpv. 1 L-inn)
-7
-a) definizione
-8
-1Sono considerate azioni promozionali in favore di attività economiche quelle intraprese
+Consiglio di Stato tramite decreto esecutivo.
+2I contributi di cui all’art. 9 LInn possono essere di natura forfettaria.
+3I contributi possono essere concessi anche ad associazioni di categoria o consorzi di aziende con
+almeno 5 partecipanti.
+Agevolazioni fiscali cantonali (art. 11 LInn)
+1Sono considerate nuove:
 Art. 11
-o sostenute dallo Stato al fine di interessare gli investitori al Cantone Ticino come possibile luogo di
-insediamento di attività economiche.
-2È in particolare considerata azione promozionale la partecipazione di aziende e di associazioni di
-categoria a fiere specialistiche nazionali ed internazionali.
-b) forma e importo del sussidio
-9
+a) le aziende che, al momento della richiesta d’agevolazione, sono iscritte da meno di un anno
+nel registro dei contribuenti del Cantone;
+b) le aziende che operano un cambiamento essenziale dell’attività, in particolare se, entro un
+massimo di 3 anni, effettuano dei sostanziali cambiamenti nella composizione della cifra
+d’affari, dei costi di gestione e nelle qualifiche del personale.
+
+2L’importo esentato sarà computato sulle imposte dell’azienda entro la fine del periodo agevolato,
+
+pena la decadenza della parte di agevolazione non usufruita.
+3Il limite massimo d’importo esentato non può superare un milione di franchi per tutta la durata del
+periodo esentato.
+4L’azienda è tenuta a restituire il totale dell’importo esentato qualora dovesse abbandonare il
+territorio cantonale entro 5 anni dal termine dell’agevolazione.
+5Le aziende che beneficiano dell’agevolazione fiscale sono soggette alla procedura di tassazione
+secondo la legge tributaria.
+6L’agevolazione fiscale può essere concessa solo previo preavviso favorevole della Divisione delle
+contribuzioni e della Divisione delle risorse.
+7Nella concessione dell’agevolazione fiscale sono da considerare gli effetti sulla perequazione
+finanziaria intercantonale.
+Agevolazioni fiscali comunali (art. 11 LInn)
+1La richiesta di agevolazione comunale soggiace alle procedure che regolano la
 Art. 12
-Possono essere sussidiate:
-a) la partecipazione a fiere specialistiche nazionali ed internazionali nella misura del 50% delle
-spese computabili con un contributo a fondo perso complessivo massimo di fr. 20'000.– per
-anno civile, indipendentemente dal numero di domande;
-10
-b) azioni promozionali di cui all’art. 11 cpv. 1 nella misura stabilita di volta in volta dall’USE.
-c) domanda di sussidio
-11
-Art. 12a Chi intende beneficiare del sussidio di cui all’art. 11 cpv. 2 è tenuto a presentare all’USE
-una domanda scritta di sussidio per singola partecipazione a partire dal 1. gennaio dell’anno in cui
-si svolge la fiera.
-d) costi computabili
+concessione di un’agevolazione cantonale.
+2L’Ufficio per lo sviluppo economico richiede il preavviso della Sezione degli enti locali, per
+verificare l’incidenza della misura sulle finanze comunali e sul fondo di compensazione.
+TITOLO III
+Misure indirette
+Premi (art. 13 LInn)
+Art. 13
+L’Ufficio per lo sviluppo economico può accordare, tramite partner terzi accreditati, un
+importo annuo dedicato alla concessione di premi a favore di iniziative imprenditoriali innovative.
+TITOLO IV
+Competenze finanziarie e norme procedurali
+Procedura e condizioni per le richieste di aiuto
+(art. 17 LInn)
+1Per ogni misura, le procedure sono definite tramite direttive.
+Art. 14
+2La richiesta di aiuto viene presentata prima di procedere alla realizzazione degli investimenti.
+3Possono essere considerati computabili i costi interni di ricerca e sviluppo ai sensi dell’art. 7 cpv.
+1 lett. b LInn sostenuti fino ad un massimo di 1 anno prima dell’inoltro della richiesta.
+4L’inizio anticipato degli investimenti deve essere preventivamente autorizzato, impregiudicata la
+decisione di accordare l’aiuto richiesto.
+5Ogni modifica di un progetto approvato deve essere tempestivamente comunicata all’Ufficio per lo
+sviluppo economico, il quale richiede un preavviso alla Commissione consultiva, riservati
+mutamenti di dettaglio.
+6Modifiche sostanziali del progetto comportano una nuova decisione.
+7La durata massima per terminare un investimento è di 3 anni a partire dalla data di concessione
+dell’aiuto. Di regola non sono accordate proroghe al termine fissato.
+8L’Ufficio per lo sviluppo economico, nella valutazione dell’incarto, può avvalersi del supporto di
+enti esterni.
+Commissione consultiva (art. 18 LInn)
+1La Commissione consultiva per l’innovazione economica ha i seguenti compiti:
+Art. 15
+a) valutazione del grado d’innovazione di un progetto;
+b) ponderazione dell’aiuto in base alle ricadute sul territorio;
+c) approvazione di modifiche rilevanti di progetti già approvati;
+d) approvazione di proroghe per terminare gli investimenti.
+2La Commissione consultiva esamina e preavvisa le direttive d’applicazione della LInn.
+3La Commissione consultiva è composta al massimo da 11 membri ed è presieduta dal direttore
+della Divisione dell’economia.
+Norme particolari (art. 19 LInn)
+1L’azienda è tenuta a notificare tramite autocertificazione il rispetto dei criteri di
+Art. 16
+ammissibilità definiti nel decreto esecutivo sia al momento della richiesta che annualmente per un
+periodo di 10 anni dalla decisione di aiuto.
+2L’Ufficio dell’amministrazione e del controlling procede a campione a una verifica del rispetto dei
+criteri.
+
+TITOLO V
+Disposizioni finali
+Abrogazione (art. 22 LInn)
+Art. 17
+Il regolamento di applicazione della legge per l’innovazione economica del 28 gennaio
+1998 è abrogato.
+Entrata in vigore (art. 23 LInn)
+Art. 18
+Questo regolamento è pubblicato nel Bollettino ufficiale delle leggi ed entra in vigore
+1
+immediatamente, in concomitanza all’entrata in vigore della legge per l’innovazione economica
+(LInn) del 14 dicembre 2015.
+
+Pubblicato nel BU 2016, 85.
+
 1
 
-Art. modificato dal R 17.11.2004; in vigore dal 19.11.2004 - BU 2004, 399.
-Cpv. modificato dal R 17.1.2012; in vigore dal 1.1.2012 - BU 2012, 22.
-3
-Cpv. modificato dal R 17.1.2012; in vigore dal 1.1.2012 - BU 2012, 22.
-4
-Art. modificato dal R 17.11.2004; in vigore dal 19.11.2004 - BU 2004, 399.
-5
-Cpv. modificato dal R 17.1.2012; in vigore dal 1.1.2012 - BU 2012, 22.
-6
-Cpv. modificato dal R 17.1.2012; in vigore dal 1.1.2012 - BU 2012, 22.
-7
-Nota marginale modificata dal R 7.12.2010; in vigore dal 1.1.2011 - BU 2010, 509; precedente
-modifica: BU 2002, 392.
-8
-Art. modificato dal R 7.12.2010; in vigore dal 1.1.2011 - BU 2010, 509; precedente modifica: BU 2002,
-392.
-9
-Art. reintrodotto dal R 7.12.2010; in vigore dal 1.1.2011 - BU 2010, 509; precedente modifica: BU 2002,
-392.
-10
-Lett. modificata dal R 17.1.2012; in vigore dal 1.1.2012 - BU 2012, 22.
-11
-Art. modificato dal R 17.1.2012; in vigore dal 1.1.2012 - BU 2012, 22; precedente modifica: BU 2010,
-509.
-2
-
-3
-
-12
-
-Art. 12b Per la partecipazione a fiere specialistiche nazionali ed internazionali sono considerate
-spese computabili:
-a) la tassa di partecipazione alla fiera;
-b) l’affitto dell’area espositiva;
-c) le spese per la realizzazione o l’affitto dello stand.
-e) ordine di attribuzione
-13
-Art. 12c 1Le domande di sussidio sono considerate secondo l’ordine d’entrata sino ad
-esaurimento del credito di finanziamento stanziato per l’anno corrente.
-2Quando la disponibilità di credito residuo non permette di soddisfare le richieste secondo l’ordine
-d’entrata, è data priorità alle aziende e alle associazioni di categoria che, nel termine di 2 anni
-dall’inoltro della loro ultima domanda di sussidio, hanno beneficiato cumulativamente di un sussidio
-14
-inferiore.
-f) consuntivo e versamento
-15
-Art. 12d 1Il consuntivo di spesa deve pervenire all’Ufficio dell’amministrazione e del controlling
-(in seguito UAC) entro 60 giorni dalla chiusura della fiera e di regola entro il 30 novembre dello
-stesso anno. Eventuali eccezioni sono preventivamente concordate con l’UAC.
-2Il versamento del contributo è esigibile nel momento in cui i consuntivi di spesa sono approvati
-dall’UAC. Non sono versati acconti.
-Riferimento cantonale (art. 10 cpv. 2 L-inn)
-16
-1L’USE funge da centro di riferimento e di intermediazione tra i promotori esterni e i
-Art. 13
-servizi cantonali interessati nelle procedure relative alla realizzazione di progetti innovativi.
-2L’USE coordina l’esame delle istanze relative a iniziative economiche e ne promuove un celere
-esame da parte dei servizi cantonali.
-Servizi privati alle iniziative economiche
-(art. 10, cpv. 3 L-inn)
-1Nell’ambito dell’attività di informazione, consulenza e intermediazione in materia di
-Art. 14
-innovazione e sviluppo economico, possono di regola essere sussidiati i costi per progetti
-innovativi e "non profit" tendenti a favorire la collaborazione tra aziende.
-2La percentuale massima del sussidio è fissata al 25%.
-Riqualifica professionale
-(art. 11 L-inn )
-1Nell’ambito di un progetto di innovazione economica può essere concesso un
-Art. 15
-contributo finanziario (bonus) alla riqualifica professionale dei dipendenti in azienda.
-2Il bonus deve permettere al dipendente di seguire la formazione necessaria alle esigenze del
-progetto di innovazione, garantendo nel contempo la continuità del rapporto di impiego.
-3L’importo massimo del salario normale è quello in uso nel settore economico.
-4Il sussidio si estende sulla durata effettiva della formazione, ma al massimo per 6 mesi.
-5Di regola non hanno diritto ad ottenere il bonus di riqualifica le aziende che:
-a) hanno eseguito licenziamenti collettivi per motivi economici negli ultimi 12 mesi;
-b) non hanno assolto gli obblighi di pagamento dei contributi AVS/AI/IPG e la parte di LPP
-obbligatoria, delle imposte federali, cantonali, comunali nonché alla fonte;
-c) hanno in corso una procedura di esecuzione o fallimento.
-6La richiesta dev’essere inoltrata contestualmente alla richiesta di sussidio ai sensi dell’art. 4 della
-Legge, presentando un piano di formazione dettagliato.
-7Il sussidio viene versato al termine del periodo di formazione su presentazione di un attestato del
-datore di lavoro.
-Autoimprenditorialità
-a) generalità
-(art. 12, cpv 1 e 3 L-inn)
-12
-
-Art. introdotto dal R 7.12.2010; in vigore dal 1.1.2011 - BU 2010, 509.
-Art. introdotto dal R 7.12.2010; in vigore dal 1.1.2011 - BU 2010, 509.
-14
-Cpv. introdotto dal R 17.1.2012; in vigore dal 1.1.2012 - BU 2012, 22.
-15
-Art. modificato dal R 17.1.2012; in vigore dal 1.1.2012 - BU 2012, 22; precedente modifica: BU 2010,
-509.
-16
-Art. modificato dal R 17.1.2012; in vigore dal 1.1.2012 - BU 2012, 22; precedente modifica: BU 2004,
-399.
-13
-
-4
-
-1Sono considerate iniziative di autoimprenditorialità che realizzano gli scopi della
-Art. 16
-presente Legge:
-a) i progetti di attività indipendente, di carattere innovativo, presentati da uno o più promotori con
-sede nel Cantone ed affiliati come indipendenti presso una cassa di compensazione AVS;
-b) la ripresa da parte di collaboratori del capitale sociale di un’azienda innovativa attiva nel
-Cantone.
-2Le domande di sussidio devono essere presentate dal richiedente corredate da un piano
-dell’attività.
-
-b) fideiussione
-(art. 12 cpv. 2 L-inn)
-1Per le iniziative di autoimprenditorialità di cui all’art. 16 l’USE può concedere una
-Art. 17
-17
-fideiussione semplice a garanzia di eventuali perdite.
-2La fideiussione ha una durata massima di 8 anni e riguarda l’eventuale perdita sull’investimento
-materiale e immateriale del progetto.
-c) sussidio oneri sociali
-(art. 12, cpv 4 L-inn)
-1Per le iniziative di autoimprenditorialità di cui all’art. 16 possono essere concessi aiuti
-Art. 18
-18
-finanziari a copertura degli oneri sociali obbligatori (AVS/AI/IPG).
-2Il sussidio viene versato direttamente alle differenti istituzioni a scadenze trimestrali, la prima volta
-alla fine del trimestre che segue la decisione.
-3Il reddito massimo di riferimento è quello fissato dalla Legge federale sull’assicurazione contro gli
-infortuni.
-4In caso di cessazione dell’attività, decade immediatamente il diritto al sussidio.
-CAPITOLO IV
-Competenze e norme procedurali
-Competenze
-1L’USE, rispettivamente l’UAC, sono le autorità che applicano il presente regolamento e
-Art. 19
-19
-alle quali sono demandate le competenze attribuite dalla legge al Consiglio di Stato.
-2Restano riservate le competenze Comunali.
-Organi consultivi (art. 23 L-inn)
-20
-Art. 20
-L’USE può avvalersi della collaborazione di altri organi del Cantone per l’applicazione
-della legge, nonché di consulenze specifiche esterne.
-Commissione consultiva
-(art. 24 L-inn)
-21
-1La «Commissione consultiva per l’innovazione economica», viene nominata dal
-Art. 21
-Consiglio di Stato, ed ha il compito di esprimere un preavviso sulla concessione di aiuti finanziari
-alle aziende richiedenti.
-2La Commissione è composta al massimo da 10 membri, specialisti dei vari settori economici, ed
-è presieduta dal direttore della Divisione dell’economia.
-3La commissione può avvalersi di esperti esterni. Il relativo mandato è conferito dall’USE.
-Modalità di presentazione delle domande
-(art. 25 L-inn)
-22
-Art. 22
-L’USE definisce le modalità di presentazione delle domande per l’ottenimento di aiuti
-finanziari.
-17
-
-Cpv. modificato dal R 17.1.2012; in vigore dal 1.1.2012 - BU 2012, 22; precedente modifica: BU 2004,
-399.
-18
-Cpv. modificato dal R 17.1.2012; in vigore dal 1.1.2012 - BU 2012, 22.
-19
-Cpv. modificato dal R 17.1.2012; in vigore dal 1.1.2012 - BU 2012, 22; precedente modifica: BU 2004,
-399.
-20
-Art. modificato dal R 17.1.2012; in vigore dal 1.1.2012 - BU 2012, 22; precedente modifica: BU 2004,
-399.
-21
-Art. modificato dal R 29.8.2012; in vigore dal 31.8.2012 - BU 2012, 411.
-22
-Art. modificato dal R 17.1.2012; in vigore dal 1.1.2012 - BU 2012, 22; precedente modifica: BU 2004,
-399.
-
-5
-
-Tempestività della domanda
-1La domanda di aiuto dev’essere preavvisata prima di dare avvio alla realizzazione
-Art. 23
-degli investimenti materiali ed immateriali.
-2Possono essere considerate tempestive anche le richieste di aiuto se, per loro natura,
-investimenti immateriali hanno dovuto essere eseguiti prima dell’inoltro della domanda.
-3In casi particolari l’USE può autorizzare l’inizio anticipato alla realizzazione degli investimenti
-23
-impregiudicata la decisione di concedere l’aiuto richiesto o sull’estensione del medesimo.
-Norme particolari (art. 25 L-inn)
-24
-1Ogni modifica di un progetto approvato deve essere notificata all’UAC; ogni modifica di
-Art. 24
-un progetto in via di approvazione deve essere notificata all’USE.
-2Modifiche sostanziali comportano una nuova decisione.
-Ipoteca legale (art. 28 L-inn)
-1Se il tipo di attività può implicare danni ambientali, l’UAC, stanziati i sussidi, fa iscrivere
-Art. 25
-a registro fondiario un’ipoteca legale ai sensi dell’art. 836 CC, con l’indicazione del suo ammontare
-25
-massimo.
-2L’ipoteca legale è di grado prevalente rispetto ai diritti di pegno convenzionali. Su richiesta
-motivata, il Consiglio di Stato può concedere la postergazione dell’ipoteca.
-CAPITOLO V
-Norme finali e transitorie
-Norma transitoria
-26
-Art. 26
-Le domande di sussidio per la partecipazione a fiere specialistiche di cui all’art. 11 cpv.
-2 devono essere inoltrate nel corso del 2011 per il programma fieristico del 2012.
-Abrogazione
-Art. 27
-E’abrogato il Regolamento di applicazione della Legge sul promovimento dell’industria e
-dell’artigianato industriale del 28.10.1986.
-Entrata in vigore (art. 32 L-inn )
-Art. 28
-Il presente Regolamento è pubblicato nel Bollettino Ufficiale delle leggi e degli atti
-esecutivi del Cantone Ticino ed entra in vigore il 1° gennaio 1998.
-
-Norma transitoria
-Alle domande di sussidio per la partecipazione a fiere specialistiche di cui all’art. 11 cpv. 2 inoltrate
-nel corso del 2011 per il programma fieristico del 2012 si applicano le disposizioni del presente
-regolamento, ad eccezione dell’art. 12a.
-
-Pubblicato nel BU 1998, 19
-
-23
-
-Cpv. modificato dal R 17.1.2012; in vigore dal 1.1.2012 - BU 2012, 22; precedente modifica: BU 2004,
-399.
-24
-Art. modificato dal R 17.1.2012; in vigore dal 1.1.2012 - BU 2012, 22; precedente modifica: BU 2004,
-399.
-25
-Cpv. modificato dal R 17.1.2012; in vigore dal 1.1.2012 - BU 2012, 22; precedente modifica: BU 2004,
-399.
-26
-Art. modificato dal R 7.12.2010; in vigore dal 1.1.2011 - BU 2010, 509.
-
-6
+Entrata in vigore: 5 febbraio 2016 - BU 2016, 85.
