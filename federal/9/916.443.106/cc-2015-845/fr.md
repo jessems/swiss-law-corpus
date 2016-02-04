@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/845"
 title: "Ordonnance du DFI du 18 novembre 2015 réglant les échanges d'importation, de transit et d'exportation d'animaux et de produits animaux avec les pays tiers (OITE-PT-DFI)"
 short: "OITE-PT-DFI"
 lang: "fr"
-version: "2016-01-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20160116/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20160116-fr-pdf-a.pdf"
+version: "2016-02-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20160205/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20160205-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ réglant les échanges d’importation, de transit et
 d’exportation d’animaux et de produits animaux
 avec les pays tiers
 (OITE-PT-DFI)
-du 18 novembre 2015 (Etat le 16 janvier 2016)
+du 18 novembre 2015 (Etat le 5 février 2016)
 
 Le Département fédéral de l’intérieur (DFI),
 vu les art. 5, al. 2 et 3, 8, al. 3, 13, al. 1, 15, al. 1, 20, al. 2, 21, al. 3, 30, al. 2,
@@ -271,8 +271,9 @@ modifiée en dernier lieu par la directive 2004/41/CE, JO L 195 du
 
 4
 
-Mise à jour selon le ch. I des O de l’OSAV du 21 déc. 2015 (RO 2015 5939) et du
-14 janv. 2016, en vigueur depuis le 16 janv. 2016 (RO 2016 55).
+Mise à jour selon le ch. I des O de l’OSAV du 21 déc. 2015 (RO 2015 5939), du
+14 janv. 2016 (RO 2016 55) et du 29 janv. 2016, en vigueur depuis le 5 fév. 2016
+(RO 2016 475).
 
 4
 
@@ -678,8 +679,7 @@ Décision 2007/777/CE de la Commission du 29 novembre 2007
 modèles de certificats pour l’importation de certains produits à base de
 viande et d’estomacs, vessies et boyaux traités destinés à la consommation humaine en provenance de pays tiers, et abrogeant la décision
 2005/432/CE, JO L 312 du 30.11.2007, p. 49; modifiée en dernier lieu
-par la décision d’exécution (UE) 2015/1353, JO L 208 du 5.8.2015,
-p. 36
+par la décision d’exécution (UE) 2016/41, JO L 11 du 16.1.2016, p. 8
 
 46. Décision
 2008/636/CE
@@ -699,13 +699,12 @@ JO L 235 du 2.9.2008, p. 16
 49. Règlement (CE)
 no 798/2008
 
-Règlement (UE) no 798/2008 de la Commission du 8 août 2008
+Règlement (CE) no 798/2008 de la Commission du 8 août 2008
 établissant une liste des pays tiers, territoires, zones ou compartiments
 en provenance desquels les volailles et les produits de volailles peuvent être importés dans la Communauté et transiter par celle-ci ainsi
 que les règles en matière de certification vétérinaire, JO L 226 du
-23.8.2008, p. 1;
-modifié en dernier lieu par le règlement d’exécution (UE) 2015/2258,
-JO L 321 du 5.12.2015, p. 23.
+23.8.2008, p. 1; modifié en dernier lieu par le règlement d’exécution
+(UE) 2016/57, JO L 13 du 20.1.2016, p. 49.
 
 9
 
