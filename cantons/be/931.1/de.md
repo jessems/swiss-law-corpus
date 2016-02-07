@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "931.1"
 title: "Bergregalgesetz"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/99939/de"
+version: "2016-02-08"
+source: "https://www.lexfind.ch/tolv/99950/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19522"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 931.1
 
 Bergregalgesetz (BRG)
-vom 18.06.2003 (Stand 01.01.2009)
+vom 18.06.2003 (Stand 08.02.2016)
 
 Der Grosse Rat des Kantons Bern,
 in Ausführung von Artikel 52 Absatz 1 Buchstabe c der Kantonsverfassung 1),
@@ -34,15 +34,15 @@ zur Nutzung der Erdwärme aus tiefen Erdschichten (Bergregal). Er kann dieses
 Recht selber ausüben oder Dritten übertragen.
 2
 
-Die Regelung über den Umfang des Eigentums in Artikel 667 des Schweizeri schen Zivilgesetzbuches2) bleibt vorbehalten.
+Die Regelung über den Umfang des Eigentums in Artikel 667 des Schweizerischen Zivilgesetzbuches2) bleibt vorbehalten.
 Art. 3
 Begriffe
 1
 Mineralische Rohstoffe im Sinne dieses Gesetzes sind Energierohstoffe (Erdöl, Erdgas, Kohle, Uran), Erze (metallische mineralische Rohstoffe und Edelmetalle) sowie Edelsteine.
 2
 
-Unter der Nutzung von Erdwärme aus tiefen Erdschichten wird der Entzug von
-Erdwärme aus mehr als 500 Metern Tiefe verstanden.
+Unter der Nutzung von Erdwärme aus tiefen Erdschichten wird der Entzug
+von Erdwärme aus mehr als 500 Metern Tiefe verstanden.
 Art. 4
 Bewilligung und Konzession
 1
@@ -56,9 +56,9 @@ SR 210
 04-2
 2)
 
-2
-
 931.1
+
+2
 
 2
 
@@ -66,19 +66,22 @@ Wer mineralische Rohstoffe ausbeuten oder Erdwärme aus tiefen Erdschichten nutz
 3
 
 Keine Bewilligung oder Konzession nach diesem Gesetz braucht, wer mineralische Rohstoffe abbaut oder aufsucht, ohne sie wirtschaftlich zu nutzen.
+Art. 4a *
+Fracking-Verbot
+1
+Das Gewinnen und das Fördern von Kohlenwasserstoffen, insbesondere Erdöl und Erdgas, aus nichtkonventionellen Lagerstätten sind verboten.
 Art. 5
 Allgemeine Verfahrensbestimmungen
 1
-Das Bewilligungs- und Konzessionsverfahren richtet sich nach den Bestimmungen des Koordinationsgesetzes vom 21. März 1994 (KoG) 1) und des Gesetzes über die Verwaltungsrechtspflege vom 23. Mai 1989 (VRPG) 2), soweit das
-vorliegende Gesetz keine Regelung enthält.
+Das Bewilligungs- und Konzessionsverfahren richtet sich nach den Bestimmungen des Koordinationsgesetzes vom 21. März 1994 (KoG) 1) und des Gesetzes über die Verwaltungsrechtspflege vom 23. Mai 1989 (VRPG) 2), soweit
+das vorliegende Gesetz keine Regelung enthält.
 Art. 6
 Enteignung
 1
 Die Behörde verleiht gleichzeitig mit der Konzession das Enteignungsrecht für
 die dinglichen Rechte, die für den Bau oder den Betrieb der Anlagen notwendig
 sind, sofern der freihändige Erwerb des Grundeigentums oder ausreichender
-Dienstbarkeiten (Baurecht usw.) nicht möglich und die Konzession zur Erfüllung
-von Bedürfnissen des allgemeinen Wohls notwendig ist.
+Dienstbarkeiten (Baurecht usw.) nicht möglich und die Konzession zur Erfüllung von Bedürfnissen des allgemeinen Wohls notwendig ist.
 2
 
 Im Übrigen gelten die Vorschriften des Gesetzes vom 3. Oktober 1965 über
@@ -90,14 +93,11 @@ Dinglich Berechtigte haben Eingriffe in ihr Privateigentum, die für Vorbereitun
 2
 
 Wer solche Eingriffe vornimmt, hat den Betroffenen Kultur- und Sachschaden
-zu ersetzen und sie bei erheblichen Nachteilen in der Benützung oder Bewirtschaftung ihrer Grundstücke zu entschädigen.
+zu ersetzen und sie bei erheblichen Nachteilen in der Benützung oder Bewirt schaftung ihrer Grundstücke zu entschädigen.
 3
 
 Streitigkeiten über den Bestand, den Umfang oder die Art der Ausübung des
 Rechts auf Inanspruchnahme von Privateigentum für Vorbereitungsmassnahmen entscheidet die Bau-, Verkehrs- und Energiedirektion.
-4
-
-Entschädigungsstreitigkeiten werden von der Enteignungsschätzungskommission unter Vorbehalt der Appellation an das Verwaltungsgericht beurteilt.
 
 1)
 2)
@@ -111,6 +111,9 @@ BSG 711.0
 
 931.1
 
+4
+
+Entschädigungsstreitigkeiten werden von der Enteignungsschätzungskommission unter Vorbehalt der Appellation an das Verwaltungsgericht beurteilt.
 Art. 8
 Sicherheitsleistungen
 1
@@ -131,8 +134,8 @@ die Wiederherstellung des vorherigen oder des in der Konzession angeordneten Zus
 Art. 9
 Berichterstattung
 1
-Die Bewilligungs- und Konzessionsinhaberinnen und -inhaber sind verpflichtet,
-dem Kanton periodisch über die bewilligten Tätigkeiten schriftlich Bericht zu erstatten.
+Die Bewilligungs- und Konzessionsinhaberinnen und -inhaber sind verpflichtet, dem Kanton periodisch über die bewilligten Tätigkeiten schriftlich Bericht zu
+erstatten.
 
 2 Vorbereitungsmassnahmen
 2.1 Schürfbewilligung
@@ -153,15 +156,15 @@ Das Gesuch um Erteilung einer Schürfbewilligung ist im Amtsblatt zu veröffentl
 
 Die Gesuchstellenden haben sich über die erforderlichen Kenntnisse und die
 Finanzierung auszuweisen.
+
+931.1
+
+4
+
 3
 
 Die Schürfbewilligung wird erteilt, wenn alle massgeblichen Vorschriften des
 öffentlichen Rechts eingehalten sind und wenn keine überwiegenden öffentlichen Interessen entgegenstehen.
-
-4
-
-931.1
-
 4
 
 Bei mehreren Interessierten ist in der Regel derjenigen Person der Vorzug zu
@@ -169,8 +172,7 @@ geben, die in technischer und finanzieller Hinsicht die beste Gewähr für eine
 umfassende und rasche Ausführung der Arbeiten bietet.
 5
 
-Die Schürfbewilligung ist zu befristen. Die Geltungsdauer kann in begründeten
-Fällen angemessen verlängert werden.
+Die Schürfbewilligung ist zu befristen. Die Geltungsdauer kann in begründeten Fällen angemessen verlängert werden.
 
 2.2 Erschliessungsbewilligung
 Art. 12
@@ -189,10 +191,9 @@ Die Erschliessungsbewilligung gibt das ausschliessliche Recht, innerhalb eines b
 Art. 13
 Verfahren und Voraussetzungen
 1
-Das Gesuch um Erteilung einer Erschliessungsbewilligung ist mit dem Hinweis
-auf die Einsprachemöglichkeit zu veröffentlichen. Für die Veröffentlichung und
-die Einsprachebefugnis gilt die Regelung des Baugesetzes vom 9. Juni 1985
-(BauG)1).
+Das Gesuch um Erteilung einer Erschliessungsbewilligung ist mit dem Hinweis auf die Einsprachemöglichkeit zu veröffentlichen. Für die Veröffentlichung
+und die Einsprachebefugnis gilt die Regelung des Baugesetzes vom 9. Juni
+1985 (BauG)1).
 2
 
 Die Gesuchstellenden haben sich über die erforderlichen Kenntnisse und die
@@ -205,10 +206,6 @@ Die Erschliessungsbewilligung wird erteilt, wenn alle massgeblichen Vorschriften
 
 Die Erschliessungsbewilligung wird in der Regel der Person erteilt, die bereits
 über eine Schürfbewilligung im beantragten Erschliessungsgebiet verfügt.
-5
-
-Die Erschliessungsbewilligung ist zu befristen. Die Geltungsdauer kann in begründeten Fällen angemessen verlängert werden.
-
 1)
 
 BSG 721.0
@@ -216,6 +213,10 @@ BSG 721.0
 5
 
 931.1
+
+5
+
+Die Erschliessungsbewilligung ist zu befristen. Die Geltungsdauer kann in begründeten Fällen angemessen verlängert werden.
 
 3 Konzession
 Art. 14
@@ -237,8 +238,8 @@ wenn die gesetzlichen Voraussetzungen erfüllt sind und keine überwiegenden
 öffentlichen Interessen entgegenstehen.
 2
 
-Waren für die Ausbeutung mineralischer Rohstoffe oder der Erdwärme aus tiefen Erdschichten bewilligungspflichtige Vorbereitungsmassnahmen notwendig
-und bewerben sich mehrere Personen um dieselbe Konzession, so hat den
+Waren für die Ausbeutung mineralischer Rohstoffe oder der Erdwärme aus
+tiefen Erdschichten bewilligungspflichtige Vorbereitungsmassnahmen notwendig und bewerben sich mehrere Personen um dieselbe Konzession, so hat den
 Vorrang, wer im Besitz einer Bewilligung nach den Artikeln 10 ff. ist.
 3
 
@@ -264,19 +265,19 @@ Erteilung der Konzession
 Der Grosse Rat ist zuständig für die Erteilung von Ausbeutungskonzessionen
 für jährlich
 a
-b
-c
 
 mehr als 500'000 Kubikmeter feste mineralische Rohstoffe (Rohaushub),
-mehr als 3'000'000 Barrel Erdöl,
-mehr als 2'000'000 Kubikmeter gasförmige mineralische Rohstoffe.
-
-6
 
 931.1
 
-2
+6
 
+b
+c
+
+mehr als 3'000'000 Barrel Erdöl,
+mehr als 2'000'000 Kubikmeter gasförmige mineralische Rohstoffe.
+2
 Der Regierungsrat ist zuständig für die Erteilung von Ausbeutungskonzessionen für jährlich
 a
 
@@ -364,7 +365,8 @@ die Voraussetzungen für die Erteilung nicht mehr erfüllt sind,
 c
 die Bewilligung oder die Konzession mit unwahren Angaben erwirkt worden ist oder
 d
-von der Bewilligung oder der Konzession innert festgelegter Frist nicht Gebrauch gemacht wird.
+von der Bewilligung oder der Konzession innert festgelegter Frist nicht
+Gebrauch gemacht wird.
 2
 Soll eine Bewilligung oder eine Konzession widerrufen werden, droht die zuständige Stelle der Bau-, Verkehrs- und Energiedirektion dies den Berechtigten
 vorgängig an und setzt ihnen eine Frist zum Beheben des Widerrufgrundes.
@@ -375,9 +377,9 @@ Endet die Bewilligung oder die Konzession durch Zeitablauf, Verzicht oder Widerr
 zur Stilllegung und zum Abbruch des Werks sowie zur Wiederherstellung des
 vorherigen oder des in der Bewilligung oder Konzession angeordneten Zustandes nötig sind.
 
-8
-
 931.1
+
+8
 
 2
 
@@ -454,15 +456,15 @@ für die folgenden 300'000 Barrel vier Prozent des Marktwertes der geförderten 
 d
 für die folgenden 600'000 Barrel fünf Prozent des Marktwertes der geförderten Menge,
 e
-für jede zusätzliche Tranche von 600'000 Barrel steigt die jährliche Abgabe
-um ein Prozent bis höchstens 15 Prozent.
+für jede zusätzliche Tranche von 600'000 Barrel steigt die jährliche Abgabe um ein Prozent bis höchstens 15 Prozent.
 3
 Für die Ausbeutung fester mineralischer Rohstoffe beträgt die jährliche Konzessionsabgabe 15 Prozent des Marktwertes der abgebauten Rohstoffe.
 Art. 30
 Reduktion
 1
 Die Konzessionsbehörde kann in der Konzession die Abgaben höchstens um
-die Hälfte herabsetzen, wenn der Kanton an der Ausbeutung ein besonderes Interesse hat.
+die Hälfte herabsetzen, wenn der Kanton an der Ausbeutung ein besonderes
+Interesse hat.
 
 7 Ausführungsbestimmungen
 Art. 31
@@ -472,9 +474,9 @@ Der Regierungsrat erlässt die erforderlichen Ausführungsbestimmungen.
 
 Er kann eine Fachkommission einsetzen.
 
-10
-
 931.1
+
+10
 
 8 Strafbestimmungen und Rechtspflege
 8.1 Strafbestimmungen
@@ -488,8 +490,8 @@ Handlungen gemäss den Artikeln 10 oder 12 vornimmt, ohne über die notwendigen 
 b
 ohne die erforderliche Konzession mineralische Rohstoffe ausbeutet oder
 Erdwärme nutzt,
-c
-in anderer Weise gestützt auf dieses Gesetz erlassenen Verfügungen zuwiderhandelt.
+c * in anderer Weise gesetzlichen Verboten oder gestützt auf dieses Gesetz
+erlassenen Verfügungen zuwiderhandelt.
 2
 Handelt die Täterschaft fahrlässig, beträgt die Strafe Busse bis zu 50'000
 Franken.
@@ -503,7 +505,8 @@ Die Organe einer juristischen Person oder die Vertretenen, die es vorsätzlich
 oder fahrlässig in Verletzung einer Rechtspflicht unterlassen, eine Widerhandlung gemäss Artikel 32 abzuwenden oder in ihrer Wirkung aufzuheben, unterstehen den gleichen Strafbestimmungen wie die Täterschaft.
 3
 
-Die juristischen Personen sowie Kollektiv- und Kommanditgesellschaften haften für Bussen, die in Anwendung der Absätze 1 und 2 auferlegt werden, solidarisch mit der Täterschaft. Im Strafverfahren stehen ihnen die Rechte einer Partei zu.
+Die juristischen Personen sowie Kollektiv- und Kommanditgesellschaften haften für Bussen, die in Anwendung der Absätze 1 und 2 auferlegt werden, solidarisch mit der Täterschaft. Im Strafverfahren stehen ihnen die Rechte einer
+Partei zu.
 
 8.2 Rechtspflege
 Art. 34
@@ -552,35 +555,45 @@ Der Staatsschreiber: Nuspliger
 RRB Nr. 3598 vom 17. Dezember 2003:
 Inkraftsetzung auf den 1. März 2004
 
-12
-
 931.1
+
+12
 
 Änderungstabelle - nach Beschluss
 Beschluss
 18.06.2003
 14.12.2004
 10.04.2008
+09.09.2015
+09.09.2015
 
 Inkrafttreten
 01.03.2004
 01.01.2007
 01.01.2009
+08.02.2016
+08.02.2016
 
 Element
 Erlass
 Art. 32 Abs. 1
 Art. 35
+Art. 4a
+Art. 32 Abs. 1, c
 
 Änderung
 Erstfassung
 geändert
+geändert
+eingefügt
 geändert
 
 BAG-Fundstelle
 04-2
 06-129
 08-109
+16-017
+16-017
 
 13
 
@@ -589,25 +602,35 @@ BAG-Fundstelle
 Änderungstabelle - nach Artikel
 Element
 Erlass
+Art. 4a
 Art. 32 Abs. 1
+Art. 32 Abs. 1, c
 Art. 35
 
 Beschluss
 18.06.2003
+09.09.2015
 14.12.2004
+09.09.2015
 10.04.2008
 
 Inkrafttreten
 01.03.2004
+08.02.2016
 01.01.2007
+08.02.2016
 01.01.2009
 
 Änderung
 Erstfassung
+eingefügt
+geändert
 geändert
 geändert
 
 BAG-Fundstelle
 04-2
+16-017
 06-129
+16-017
 08-109
