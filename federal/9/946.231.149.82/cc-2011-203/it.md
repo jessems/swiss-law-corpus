@@ -4,15 +4,15 @@ sr: "946.231.149.82"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/203"
 title: "Ordinanza del 30 marzo 2011 che istituisce provvedimenti nei confronti della Libia"
 lang: "it"
-version: "2015-08-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/203/20150828/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-203-20150828-it-pdf-a.pdf"
+version: "2016-02-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/203/20160208/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-203-20160208-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 946.231.149.82
 Ordinanza
 che istituisce provvedimenti nei confronti della Libia
-del 30 marzo 2011 (Stato 28 agosto 2015)
+del 30 marzo 2011 (Stato 8 febbraio 2016)
 
 Il Consiglio federale svizzero,
 visto l’articolo 2 della legge del 22 marzo 20021 sugli embarghi (LEmb),
@@ -216,8 +216,8 @@ b.
 persone fisiche, imprese e organizzazioni in Libia;
 
 La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16
-cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal
-1° gen. 2015. Di detta mod. è tenuto conto in tutto il presente testo.
+cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto
+dal 1° gen. 2015. Di detta mod. è tenuto conto in tutto il presente testo.
 Abrogato dal n. I dell’O del 26 ott. 2011, con effetto dal 27 ott. 2011 (RU 2011 4857).
 [RU 2011 869 961 1195]
 
@@ -377,7 +377,7 @@ fini di sicurezza e di lavoro:
 6
 
 RS 514.511
-RS 946.202.1. L’All. 3 OBDI può essere consultato sul seguente indirizzo Internet:
+RS 946.202.1. L’all. 3 OBDI può essere consultato sul seguente sito Internet:
 www.seco.admin.ch (>Temi > Politica economica esterna > Controlli delle esportazioni >
 Prodotti industriali > Leggi ed elenchi dei beni).
 
@@ -445,15 +445,15 @@ Provvedimenti nei confronti della Libia. O
 Allegato 214
 (art. 2 cpv. 1)
 
-Persone fisiche, imprese e organizzazioni interessate
-dalle sanzioni finanziarie
+Persone fisiche, imprese e organizzazioni interessate dalle
+sanzioni finanziarie
 
 14
 
 Non pubblicato nella RU (RU 2013 255 957 2707 3203, 2014 2475 e 2015 1533).
-È possibile ordinare il contenuto degli all. presso il settore Sanzioni della SECO,
-Holzikofenweg 36, 3003 Berna oppure consultarli al seguente indirizzo Internet:
-www.seco.admin.ch > Temi > Politica economica esterna > Sanzioni / Embarghi.
+È possibile ordinare il testo presso il settore Sanzioni della SECO, Holzikofenweg 36,
+3003 Berna oppure consultarlo al seguente indirizzo Internet: www.seco.admin.ch > Temi
+> Politica economica esterna > Sanzioni / Embarghi.
 
 9
 
@@ -464,16 +464,17 @@ Commercio con l’estero
 Allegato 315
 (art. 2 cpv. 1)
 
-Persone fisiche, imprese e organizzazioni interessate
-dalle sanzioni finanziarie
+Persone fisiche, imprese e organizzazioni interessate dalle
+sanzioni finanziarie
 
 15
 
 10
 
-Non pubblicato nella RU (RU 2013 255 957 2073, 2014 541, 2015 985 e 2971). È possibile ordinare il contenuto degli allegati presso il settore Sanzioni della SECO,
-Holzikofenweg 36, 3003 Berna oppure consultarli al seguente indirizzo Internet:
-www.seco.admin.ch > Temi > Politica economica esterna > Sanzioni / Embarghi.
+Non pubblicato nella RU (RU 2013 255 957 2073, 2014 541, 2015 985 2971 e 2016 477).
+È possibile ordinare il testo presso il settore Sanzioni della SECO, Holzikofenweg 36,
+3003 Berna oppure consultarlo al seguente indirizzo Internet: www.seco.admin.ch > Temi
+> Politica economica esterna > Sanzioni / Embarghi.
 
 Provvedimenti nei confronti della Libia. O
 
@@ -486,9 +487,9 @@ Persone fisiche interessate dal divieto di entrata e di transito
 16
 
 Non pubblicato nella RU (RU 2013 255 957 2707 3203, 2014 2475 e 2015 1533).
-È possibile ordinare il contenuto degli all. presso il settore Sanzioni della SECO,
-Holzikofenweg 36, 3003 Berna oppure consultarli al seguente indirizzo Internet:
-www.seco.admin.ch > Temi > Politica economica esterna > Sanzioni / Embarghi.
+È possibile ordinare il testo presso il settore Sanzioni della SECO, Holzikofenweg 36,
+3003 Berna oppure consultarlo al seguente indirizzo Internet: www.seco.admin.ch > Temi
+> Politica economica esterna > Sanzioni / Embarghi.
 
 11
 
@@ -505,7 +506,7 @@ Persone fisiche interessante dal divieto di entrata e di transito
 
 12
 
-Non pubblicato nella RU (RU 2013 255 2073, 2015 985 e 2971). È possibile ordinare il
-contenuto degli allegati presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003
-Berna oppure consultarli al seguente indirizzo Internet: www.seco.admin.ch > Temi >
-Politica economica esterna > Sanzioni / Embarghi.
+Non pubblicato nella RU (RU 2013 255 2073, 2015 985 2971 e 2016 477). È possibile
+ordinare il testo presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna
+oppure consultarlo al seguente indirizzo Internet: www.seco.admin.ch > Temi > Politica
+economica esterna > Sanzioni / Embarghi.
