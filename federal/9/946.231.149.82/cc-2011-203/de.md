@@ -4,8 +4,8 @@ sr: "946.231.149.82"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/203"
 title: "Verordnung vom 30. März 2011 über Massnahmen gegenüber Libyen"
 lang: "de"
-version: "2015-08-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/203/20150828/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-203-20150828-de-pdf-a.pdf"
+version: "2016-02-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/203/20160208/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-203-20160208-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 
 946.231.149.82
 
-vom 30. März 2011 (Stand am 28. August 2015)
+vom 30. März 2011 (Stand am 8. Februar 2016)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 2 des Embargogesetzes vom 22. März 20021 (EmbG),
@@ -212,8 +212,7 @@ Organisationen zu erfüllen, wenn sie auf einen Vertrag oder ein Geschäft zurü
 4
 
 Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
-Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2015 angepasst. Diese Anpassung wurde im ganzen Text vorgenommen.
-
+Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2015 angepasst. Diese Anpassung wurde im ganzen Text vorgenommen.
 Aufgehoben durch Ziff. I der V vom 26. Okt. 2011, mit Wirkung seit 27. Okt. 2011
 (AS 2011 4857).
 
@@ -284,7 +283,9 @@ beurteilt; dieses kann Beschlagnahmungen oder Einziehungen anordnen.
 
 Aufgehoben durch Ziff. I der V vom 26. Okt. 2011, mit Wirkung seit 27. Okt. 2011
 (AS 2011 4857).
-Fassung gemäss Ziff. I der V vom 26. Okt. 2011, in Kraft seit 27. Okt. 2011 (AS 2011 4857).
+
+Fassung gemäss Ziff. I der V vom 26. Okt. 2011, in Kraft seit 27. Okt. 2011
+(AS 2011 4857).
 
 Massnahmen gegenüber Libyen. V
 
@@ -529,7 +530,8 @@ gegen die sich die Finanzsanktionen richten
 10
 
 Dieser Anhang wird in der AS nicht veröffentlicht (AS 2013 255 957 2073, 2014 541,
-2015 985 2971). Der Inhalt des Anhangs kann beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern, bestellt werden oder unter www.seco.admin.ch > Themen > Aussenwirtschaft > Sanktionen/Embargos eingesehen werden.
+2015 985 2971, 2016 477). Der Inhalt des Anhangs kann beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern, bestellt werden oder unter www.seco.admin.ch >
+Themen > Aussenwirtschaft > Sanktionen/Embargos eingesehen werden.
 
 Massnahmen gegenüber Libyen. V
 
@@ -542,9 +544,10 @@ Durchreiseverbot richtet
 
 16
 
-Dieser Anhang wird in der AS nicht veröffentlicht (AS 2013 255 957 2707 3203, 2014
-2475, 2015 1533). Der Inhalt des Anhangs kann beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern bestellt werden oder unter www.seco.admin.ch > Themen >
-Aussenwirtschaft > Sanktionen/Embargos eingesehen werden.
+Dieser Anhang wird in der AS nicht veröffentlicht (AS 2013 255 957 2707 3203,
+2014 2475, 2015 1533). Der Inhalt des Anhangs kann beim SECO, Ressort Sanktionen,
+Holzikofenweg 36, 3003 Bern bestellt werden oder unter www.seco.admin.ch > Themen
+> Aussenwirtschaft > Sanktionen/Embargos eingesehen werden.
 
 11
 
@@ -562,7 +565,5 @@ Durchreiseverbot richtet
 
 12
 
-Dieser Anhang wird in der AS nicht veröffentlicht (AS 2013 255 2073, 2015 985 2971).
-Der Inhalt des Anhangs kann beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003
-Bern, bestellt werden oder unter www.seco.admin.ch > Themen > Aussenwirtschaft >
-Sanktionen/Embargos eingesehen werden.
+Dieser Anhang wird in der AS nicht veröffentlicht (AS 2013 255 2073, 2015 985 2971,
+2016 477). Der Inhalt des Anhangs kann beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern, bestellt werden oder unter www.seco.admin.ch > Themen > Aussenwirtschaft > Sanktionen/Embargos eingesehen werden.
