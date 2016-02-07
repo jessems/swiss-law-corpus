@@ -4,15 +4,15 @@ sr: "946.231.149.82"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/203"
 title: "Ordonnance du 30 mars 2011 instituant des mesures à l'encontre de la Libye"
 lang: "fr"
-version: "2015-08-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/203/20150828/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-203-20150828-fr-pdf-a.pdf"
+version: "2016-02-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/203/20160208/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-203-20160208-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 946.231.149.82
 Ordonnance
 instituant des mesures à l’encontre de la Libye
-du 30 mars 2011 (Etat le 28 août 2015)
+du 30 mars 2011 (Etat le 8 février 2016)
 
 Le Conseil fédéral suisse,
 vu l’art. 2 de la loi du 22 mars 2002 sur les embargos (LEmb)1,
@@ -210,7 +210,7 @@ mesures à l’encontre de certaines personnes originaires de la Libye5:
 5
 
 La désignation de l’unité administrative a été adaptée au 1er janv. 2015 en application de
-l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a
+l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a
 été tenu compte de cette mod. dans tout le texte.
 Abrogé par le ch. I de l’O du 26 oct. 2011, avec effet au 27 oct. 2011 (RO 2011 4857).
 [RO 2011 869 961 1195]
@@ -528,9 +528,9 @@ sanctions financières
 
 10
 
-Non publiée au RO (RO 2013 255 957 2073, 2014 541, 2015 985 2971). Le texte de
-l’annexe peut être commandé au SECO, secteur Sanctions, Holzikofenweg 36, 3003
-Berne ou consulté sur www.seco.admin.ch > Thèmes > Politique économique
+Non publiée au RO (RO 2013 255 957 2073, 2014 541, 2015 985 2971, 2016 477). Le
+texte de l’annexe peut être commandé au SECO, secteur Sanctions, Holzikofenweg 36,
+3003 Berne ou consulté sur www.seco.admin.ch > Thèmes > Politique économique
 extérieure > Sanctions/Embargos
 
 Mesures à l’encontre de la Libye. O
@@ -565,6 +565,5 @@ transit
 
 12
 
-Non publiée au RO (RO 2013 255 2073, 2015 985 2971). Le texte de l’annexe peut être
-commandé au SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne ou consulté sur
-www.seco.admin.ch > Thèmes > Politique économique extérieure > Sanctions/Embargos
+Non publiée au RO (RO 2013 255 2073, 2015 985 2971, 2016 477). Le texte de l’annexe
+peut être commandé au SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne ou consulté sur www.seco.admin.ch > Thèmes > Politique économique extérieure > Sanctions/Embargos
