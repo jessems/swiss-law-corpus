@@ -4,8 +4,8 @@ sr: "0.747.305.15"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/416"
 title: "Convention des Nations Unies du 10 décembre 1982 sur le droit de la mer (avec annexes)"
 lang: "fr"
-version: "2013-11-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/416/20131128/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-416-20131128-fr-pdf-a.pdf"
+version: "2016-02-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/416/20160209/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-416-20160209-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approuvée par l’Assemblée fédérale le 19 décembre 20081
 Instrument de ratification déposé par la Suisse le 1er mai 2009
 Entrée en vigueur pour la Suisse le 31 mai 2009
 
-(Etat le 28 novembre 2013)
+(Etat le 9 février 2016)
 
 Les Etats Parties à la Convention,
 animés du désir de régler, dans un esprit de compréhension et de coopération
@@ -69,7 +69,9 @@ affirmant que les questions qui ne sont pas réglementées par la Convention con
 sont convenus de ce qui suit:
 
 Partie I
+
 Introduction
+
 Art. 1
 
 Emploi des termes et champ d’application
@@ -99,11 +101,14 @@ b)
 
 le terme «immersion» ne vise pas:
 (i) le déversement de déchets ou autres matières produits directement ou
-indirectement lors de l’exploitation normale de navires, aéronefs, plates-formes ou autres ouvrages placés en mer, ainsi que de leur équipement, à l’exception des déchets ou autres matières transportés par ou
+indirectement lors de l’exploitation normale de navires, aéronefs,
+plates-formes ou autres ouvrages placés en mer, ainsi que de leur équipement, à l’exception des déchets ou autres matières transportés par ou
 transbordés sur des navires, aéronefs, plates-formes ou autres ouvrages
 placés en mer qui sont utilisés pour l’élimination de ces matières, ou
 provenant du traitement de tels déchets ou autres matières à bord de ces
 navires, aéronefs, plates-formes ou ouvrages,
+(ii) le dépôt de matières à des fins autres que leur simple élimination, sous
+réserve que ce dépôt n’aille pas à l’encontre des buts de la Convention.
 
 2
 
@@ -115,8 +120,6 @@ Droit de la mer. Conv. des Nations Unies
 
 0.747.305.15
 
-(ii) le dépôt de matières à des fins autres que leur simple élimination, sous
-réserve que ce dépôt n’aille pas à l’encontre des buts de la Convention.
 (2) 1. On entend par «Etats Parties» les Etats qui ont consenti à être liés par la
 Convention et à l’égard desquels la Convention est en vigueur.
 2. La Convention s’applique mutatis mutandis aux entités visées à l’art. 305, par. 1,
@@ -125,9 +128,11 @@ conditions qui concernent chacune d’entre elles, dans cette mesure, le terme �
 Parties» s’entend de ces entités.
 
 Partie II
-Mer territoriale et zone contiguë
 Section 1
+
+Mer territoriale et zone contiguë
 Dispositions générales
+
 Art. 2
 
 Régime juridique de la mer territoriale et de l’espace aérien
@@ -167,6 +172,7 @@ Sauf disposition contraire de la Convention, la ligne de base normale à partir 
 laquelle est mesurée la largeur de la mer territoriale est la laisse de basse mer le long
 de la côte, telle qu’elle est indiquée sur les cartes marines à grande échelle reconnues
 officiellement par l’Etat côtier.
+
 3
 
 0.747.305.15
@@ -292,8 +298,8 @@ L’Etat côtier peut, en fonction des différentes situations, établir les lig
 selon une ou plusieurs des méthodes prévues dans les articles précédents.
 Art. 15
 
-Délimitation de la mer territoriale entre Etats dont les côtes
-sont adjacentes ou se font face
+Délimitation de la mer territoriale entre Etats dont les côtes sont
+adjacentes ou se font face
 
 Lorsque les côtes de deux Etats sont adjacentes ou se font face, ni l’un ni l’autre de
 ces Etats n’est en droit, sauf accord contraire entre eux, d’étendre sa mer territoriale
@@ -362,9 +368,8 @@ livre à l’une quelconque des activités suivantes:
 a)
 
 menace ou emploi de la force contre la souveraineté, l’intégrité territoriale
-ou l’indépendance politique de l’Etat côtier ou de toute autre manière
-contraire aux principes du droit international énoncés dans la Charte des
-Nations Unies;
+ou l’indépendance politique de l’Etat côtier ou de toute autre manière contraire aux principes du droit international énoncés dans la Charte des Nations
+Unies;
 
 b)
 
@@ -513,8 +518,8 @@ de la densité du trafic.
 séparation du trafic sur des cartes marines auxquelles il donne la publicité voulue.
 Art. 23
 
-Navires étrangers à propulsion nucléaire et navires transportant
-des substances radioactives ou autres substances intrinsèquement
+Navires étrangers à propulsion nucléaire et navires transportant des
+substances radioactives ou autres substances intrinsèquement
 dangereuses ou nocives
 
 Les navires étrangers à propulsion nucléaire, ainsi que ceux transportant des substances radioactives ou autres substances intrinsèquement dangereuses ou nocives,
@@ -666,8 +671,8 @@ conformer, l’Etat côtier peut exiger que ce navire quitte immédiatement la m
 territoriale.
 Art. 31
 
-Responsabilité de l’Etat du pavillon du fait d’un navire de guerre
-ou d’un autre navire d’Etat
+Responsabilité de l’Etat du pavillon du fait d’un navire de guerre ou
+d’un autre navire d’Etat
 
 L’Etat du pavillon porte la responsabilité internationale de toute perte ou de tout
 dommage causé à l’Etat côtier du fait de l’inobservation par un navire de guerre ou
@@ -676,8 +681,8 @@ de l’Etat côtier relatifs au passage dans la mer territoriale ou des disposit
 Convention ou d’autres règles du droit international.
 Art. 32
 
-Immunités des navires de guerre et autres navires d’Etat utilisés
-à des fins non commerciales
+Immunités des navires de guerre et autres navires d’Etat utilisés à
+des fins non commerciales
 
 Sous réserve des exceptions prévues à la sous-section A et aux art. 30 et 31, aucune
 disposition de la Convention ne porte atteinte aux immunités dont jouissent les
@@ -713,9 +718,11 @@ Droit de la mer. Conv. des Nations Unies
 0.747.305.15
 
 Partie III
-Détroits servant à la navigation internationale
 Section 1
+
+Détroits servant à la navigation internationale
 Dispositions générales
+
 Art. 34
 
 Régime juridique des eaux des détroits servant à la navigation
@@ -757,8 +764,8 @@ Art. 36
 Routes de haute mer ou routes passant par une zone économique
 exclusive dans les détroits servant à la navigation internationale
 
-La présente partie ne s’applique pas aux détroits servant à la navigation internationale qu’il est possible de franchir par une route de haute mer ou une route passant par
-une zone économique exclusive de commodité comparable du point de vue de la
+La présente partie ne s’applique pas aux détroits servant à la navigation internationale qu’il est possible de franchir par une route de haute mer ou une route passant
+par une zone économique exclusive de commodité comparable du point de vue de la
 navigation et des caractéristiques hydrographiques; en ce qui concerne ces routes,
 sont applicables les autres parties pertinentes de la Convention, y compris les dispositions relatives à la liberté de navigation et de survol.
 
@@ -862,8 +869,8 @@ utilisés pour des recherches ou des levés sans l’autorisation préalable des
 riverains.
 Art. 41
 
-Voies de circulation et dispositifs de séparation du trafic
-dans les détroits servant à la navigation internationale
+Voies de circulation et dispositifs de séparation du trafic dans les
+détroits servant à la navigation internationale
 
 1. Conformément à la présente partie, les Etats riverains de détroits peuvent, lorsque
 la sécurité des navires dans les détroits l’exige, désigner des voies de circulation et
@@ -924,8 +931,8 @@ dans la présente section.
 3. Les Etats riverains donnent la publicité voulue à ces lois et règlements.
 4. Les navires étrangers exerçant le droit de passage en transit par le détroit doivent
 se conformer à ces lois et règlements.
-5. En cas de contravention à ces lois et règlements ou aux dispositions de la présente partie par un navire ou un aéronef jouissant de l’immunité souveraine, l’Etat du
-pavillon du navire ou l’Etat d’immatriculation de l’aéronef porte la responsabilité
+5. En cas de contravention à ces lois et règlements ou aux dispositions de la présente partie par un navire ou un aéronef jouissant de l’immunité souveraine, l’Etat
+du pavillon du navire ou l’Etat d’immatriculation de l’aéronef porte la responsabilité
 internationale de toute perte ou de tout dommage qui peut en résulter pour les Etats
 riverains.
 Art. 43
@@ -982,7 +989,9 @@ relient la mer territoriale d’un Etat à une partie de la haute mer ou à la z
 2. L’exercice du droit de passage inoffensif dans ces détroits ne peut être suspendu.
 
 Partie IV
+
 Etats archipels
+
 Art. 46
 
 Emploi des termes
@@ -1041,16 +1050,16 @@ géographiques et en dépose un exemplaire auprès du Secrétaire général de
 l’Organisation des Nations Unies.
 Art. 48
 
-Mesures de la largeur de la mer territoriale, de la zone contiguë,
-de la zone économique exclusive et du plateau continental
+Mesures de la largeur de la mer territoriale, de la zone contiguë, de
+la zone économique exclusive et du plateau continental
 
 La largeur de la mer territoriale, de la zone contiguë, de la zone économique exclusive et du plateau continental est mesurée à partir des lignes de base archipélagiques
 conformément à l’art. 47.
 Art. 49
 
-Régime juridique des eaux archipélagiques et de l’espace aérien
-surjacent ainsi que des fonds marins correspondants et de leur
-sous-sol
+Régime juridique des eaux archipélagiques et de l’espace
+aérien surjacent ainsi que des fonds marins correspondants et
+de leur sous-sol
 
 1. La souveraineté de l’Etat archipel s’étend aux eaux situées en deçà des lignes de
 base archipélagiques tracées conformément à l’art. 47, désignées sous le nom d’eaux
@@ -1127,12 +1136,11 @@ haute mer ou d’une zone économique exclusive.
 
 Navigation
 
-4. Ces voies de circulation et routes aériennes qui traversent les eaux archipélagiques et la mer territoriale adjacente ou l’espace aérien surjacent doivent comprendre
-toutes les routes servant normalement à la navigation internationale dans les eaux
-archipélagiques et l’espace aérien surjacent; les voies de circulation doivent suivre
-tous les chenaux servant normalement à la navigation, étant entendu qu’il n’est pas
-nécessaire d’établir entre un point d’entrée et un point de sortie donnés plusieurs
-voies de commodité comparables.
+4. Ces voies de circulation et routes aériennes qui traversent les eaux archipélagiques et la mer territoriale adjacente ou l’espace aérien surjacent doivent comprendre toutes les routes servant normalement à la navigation internationale dans les
+eaux archipélagiques et l’espace aérien surjacent; les voies de circulation doivent
+suivre tous les chenaux servant normalement à la navigation, étant entendu qu’il
+n’est pas nécessaire d’établir entre un point d’entrée et un point de sortie donnés
+plusieurs voies de commodité comparables.
 5. Ces voies de circulation et routes aériennes sont définies par une série de lignes
 axiales continues joignant leurs points d’entrée aux points de sortie. Durant leur
 passage, les navires et aéronefs ne peuvent s’écarter de plus de 25 milles marins de
@@ -1175,7 +1183,9 @@ Droit de la mer. Conv. des Nations Unies
 0.747.305.15
 
 Partie V
+
 Zone économique exclusive
+
 Art. 55
 
 Régime juridique particulier de la zone économique exclusive
@@ -1187,8 +1197,8 @@ et libertés des autres Etats sont gouvernés par les dispositions pertinentes d
 Convention.
 Art. 56
 
-Droits, juridiction et obligations de l’Etat côtier
-dans la zone économique exclusive
+Droits, juridiction et obligations de l’Etat côtier dans la zone
+économique exclusive
 
 1. Dans la zone économique exclusive, l’Etat côtier a:
 a)
@@ -1226,19 +1236,19 @@ La zone économique exclusive ne s’étend pas au-delà de 200 milles marins de
 lignes de base à partir desquelles est mesurée la largeur de la mer territoriale.
 Art. 58
 
-Droits et obligations des autres Etats dans la zone économique
-exclusive
+Droits et obligations des autres Etats dans la zone
+économique exclusive
 
 1. Dans la zone économique exclusive, tous les Etats, qu’ils soient côtiers ou sans
 littoral, jouissent, dans les conditions prévues par les dispositions pertinentes de la
 Convention, des libertés de navigation et de survol et de la liberté de poser des
+câbles et pipelines sous-marins visées à l’art. 87, ainsi que de la liberté d’utiliser la
 21
 
 0.747.305.15
 
 Navigation
 
-câbles et pipelines sous-marins visées à l’art. 87, ainsi que de la liberté d’utiliser la
 mer à d’autres fins internationalement licites liées à l’exercice de ces libertés et
 compatibles avec les autres dispositions de la Convention, notamment dans le cadre
 de l’exploitation des navires, d’aéronefs et de câbles et pipelines sous-marins.
@@ -1253,8 +1263,8 @@ règles du droit international.
 Art. 59
 
 Base de règlement des conflits dans le cas où la Convention
-n’attribue ni droits ni juridiction à l’intérieur de la zone économique
-exclusive
+n’attribue ni droits ni juridiction à l’intérieur de la zone
+économique exclusive
 
 Dans les cas où la Convention n’attribue de droits ou de juridiction, à l’intérieur de
 la zone économique exclusive, ni à l’Etat côtier ni à d’autres Etats et où il y a conflit
@@ -1263,8 +1273,8 @@ devrait être résolu sur la base de l’équité et eu égard à toutes les cir
 différentes parties et pour la communauté internationale dans son ensemble.
 Art. 60
 
-Iles artificielles, installations et ouvrages dans la zone économique
-exclusive
+Iles artificielles, installations et ouvrages dans la zone
+économique exclusive
 
 1. Dans la zone économique exclusive, l’Etat côtier a le droit exclusif de procéder à
 la construction et d’autoriser et réglementer la construction, l’exploitation et
@@ -1292,13 +1302,13 @@ assuré. Les installations ou ouvrages abandonnés ou désaffectés doivent êtr
 afin d’assurer la sécurité de la navigation, compte tenu des normes internationales
 généralement acceptées établies en la matière par l’organisation internationale
 compétente. Il est procédé à leur enlèvement en tenant dûment compte aussi de la
+pêche, de la protection du milieu marin et des droits et obligations des autres Etats.
 22
 
 Droit de la mer. Conv. des Nations Unies
 
 0.747.305.15
 
-pêche, de la protection du milieu marin et des droits et obligations des autres Etats.
 Une publicité adéquate est donnée à la position, aux dimensions et à la profondeur
 des éléments restant d’une installation ou d’un ouvrage qui n’a pas été complètement enlevé.
 4. L’Etat côtier peut, si nécessaire, établir autour de ces îles artificielles, installations ou ouvrages des zones de sécurité de dimension raisonnable dans lesquelles il
@@ -1507,11 +1517,10 @@ admissible des captures de poissons originaires de ses cours d’eau.
 
 Les stocks de poissons anadromes ne peuvent être pêchés que dans les eaux
 situées en deçà des limites extérieures des zones économiques exclusives,
-sauf dans le cas où l’application de cette disposition entraînerait des perturbations économiques pour un Etat autre que l’Etat d’origine. En ce qui
-concerne la pêche au-delà des limites extérieures des zones économiques
+sauf dans le cas où l’application de cette disposition entraînerait des perturbations économiques pour un Etat autre que l’Etat d’origine. En ce qui concerne la pêche au-delà des limites extérieures des zones économiques
 exclusives, les Etats concernés se consultent en vue de s’entendre sur les
-modalités et conditions de cette pêche, en tenant dûment compte des exigences de la conservation et des besoins de l’Etat d’origine pour ce qui est des
-stocks en question.
+modalités et conditions de cette pêche, en tenant dûment compte des exigences de la conservation et des besoins de l’Etat d’origine pour ce qui est
+des stocks en question.
 
 b)
 
@@ -1540,8 +1549,7 @@ d’accord entre l’Etat d’origine et les autres Etats concernés.
 
 4. Lorsque les stocks de poissons anadromes migrent vers des eaux ou traversent
 des eaux situées en deçà des limites extérieures de la zone économique exclusive
-d’un Etat autre que l’Etat d’origine, cet Etat coopère avec l’Etat d’origine à la
-conservation et à la gestion de ces stocks.
+d’un Etat autre que l’Etat d’origine, cet Etat coopère avec l’Etat d’origine à la conservation et à la gestion de ces stocks.
 5. L’Etat dont sont originaires des stocks de poissons anadromes et les autres Etats
 qui pratiquent la pêche de ces poissons concluent des arrangements en vue de
 l’application du présent article, s’il y a lieu, par l’intermédiaire d’organisations
@@ -1601,7 +1609,8 @@ des zones économiques exclusives d’autres Etats côtiers;
 c)
 
 de la mesure dans laquelle d’autres Etats sans littoral ou des Etats géographiquement désavantagés participent déjà à l’exploitation des ressources
-biologiques de la zone économique exclusive de l’Etat côtier et de la nécessité d’éviter d’imposer à tel Etat côtier ou à telle région de cet Etat une charge particulièrement lourde;
+biologiques de la zone économique exclusive de l’Etat côtier et de la nécessité d’éviter d’imposer à tel Etat côtier ou à telle région de cet Etat une
+charge particulièrement lourde;
 
 d)
 
@@ -1738,8 +1747,8 @@ Art. 74
 
 0.747.305.15
 
-Délimitation de la zone économique exclusive entre Etats
-dont les côtes sont adjacentes ou se font face
+Délimitation de la zone économique exclusive entre Etats dont les
+côtes sont adjacentes ou se font face
 
 1. La délimitation de la zone économique exclusive entre Etats dont les côtes sont
 adjacentes ou se font face est effectuée par voie d’accord conformément au droit
@@ -1765,17 +1774,21 @@ précisant le système géodésique utilisé.
 géographiques et en dépose un exemplaire auprès du Secrétaire général de l’Organisation des Nations Unies.
 
 Partie VI
+
 Plateau continental
+
 Art. 76
 
 Définition du plateau continental
 
 1. Le plateau continental d’un Etat côtier comprend les fonds marins et leur sous-sol
-au-delà de sa mer territoriale, sur toute l’étendue du prolongement naturel du territoire terrestre de cet Etat jusqu’au rebord externe de la marge continentale, ou jusqu’à 200 milles marins des lignes de base à partir desquelles est mesurée la largeur
-de la mer territoriale, lorsque le rebord externe de la marge continentale se trouve à
-une distance inférieure.
+au-delà de sa mer territoriale, sur toute l’étendue du prolongement naturel du territoire terrestre de cet Etat jusqu’au rebord externe de la marge continentale, ou
+jusqu’à 200 milles marins des lignes de base à partir desquelles est mesurée la
+largeur de la mer territoriale, lorsque le rebord externe de la marge continentale se
+trouve à une distance inférieure.
 2. Le plateau continental ne s’étend pas au-delà des limites prévues aux par. 4 à 6.
-
+3. La marge continentale est le prolongement immergé de la masse terrestre de
+l’Etat côtier; elle est constituée par les fonds marins correspondant au plateau, au
 3
 
 RS 0.193.501
@@ -1786,8 +1799,6 @@ RS 0.193.501
 
 Navigation
 
-3. La marge continentale est le prolongement immergé de la masse terrestre de
-l’Etat côtier; elle est constituée par les fonds marins correspondant au plateau, au
 talus et au glacis ainsi que leur sous-sol. Elle ne comprend ni les grands fonds des
 océans, avec leurs dorsales océaniques, ni leur sous-sol.
 4. a)
@@ -1797,8 +1808,7 @@ continentale, lorsque celle-ci s’étend au-delà de 200 milles marins des lign
 de base à partir desquelles est mesurée la largeur de la mer territoriale, par:
 i) une ligne tracée conformément au par. 7 par référence aux points fixes
 extrêmes où l’épaisseur des roches sédimentaires est égale au centième
-au moins de la distance entre le point considéré et le pied du talus
-continental; ou
+au moins de la distance entre le point considéré et le pied du talus continental; ou
 ii) une ligne tracée conformément au par. 7 par référence à des points fixes
 situés à 60 milles marins au plus du pied du talus continental.
 
@@ -1830,16 +1840,16 @@ leur plateau continental. Les limites fixées par un Etat côtier sur la base de
 recommandations sont définitives et de caractère obligatoire.
 9. L’Etat côtier remet au Secrétaire général de l’Organisation des Nations Unies les
 cartes et renseignements pertinents, y compris les données géodésiques, qui indiquent de façon permanente la limite extérieure de son plateau continental. Le Secrétaire général donne à ces documents la publicité voulue.
+10. Le présent article ne préjuge pas de la question de la délimitation du plateau
+continental entre des Etats dont les côtes sont adjacentes ou se font face.
 
 32
 
 Droit de la mer. Conv. des Nations Unies
 
-0.747.305.15
-
-10. Le présent article ne préjuge pas de la question de la délimitation du plateau
-continental entre des Etats dont les côtes sont adjacentes ou se font face.
 Art. 77
+
+0.747.305.15
 
 Droits de l’Etat côtier sur le plateau continental
 
@@ -1849,13 +1859,14 @@ son exploration et de l’exploitation de ses ressources naturelles.
 pas le plateau continental ou n’en exploite pas les ressources naturelles, nul ne peut
 entreprendre de telles activités sans son consentement exprès.
 3. Les droits de l’Etat côtier sur le plateau continental sont indépendants de l’occupation effective ou fictive, aussi bien que de toute proclamation expresse.
-4. Les ressources naturelles visées dans la présente partie comprennent les ressources minérales et autres ressources non biologiques des fonds marins et de leur soussol, ainsi que les organismes vivants qui appartiennent aux espèces sédentaires,
+4. Les ressources naturelles visées dans la présente partie comprennent les ressources minérales et autres ressources non biologiques des fonds marins et de leur
+sous-sol, ainsi que les organismes vivants qui appartiennent aux espèces sédentaires,
 c’est-à-dire les organismes qui, au stade où ils peuvent être pêchés, sont soit immobiles sur le fond ou au-dessous du fond, soit incapables de se déplacer autrement
 qu’en restant constamment en contact avec le fond ou le sous-sol.
 Art. 78
 
-Régime juridique des eaux et de l’espace aérien surjacents,
-et droits et libertés des autres Etats
+Régime juridique des eaux et de l’espace aérien surjacents, et droits
+et libertés des autres Etats
 
 1. Les droits de l’Etat côtier sur le plateau continental n’affectent pas le régime
 juridique des eaux surjacentes ou de l’espace aérien situé au-dessus de ces eaux.
@@ -1879,17 +1890,16 @@ des conditions s’appliquant aux câbles ou pipelines qui pénètrent dans son 
 ou dans sa mer territoriale, ou sa juridiction sur les câbles et pipelines installés ou
 utilisés dans le cadre de l’exploration de son plateau continental ou de l’exploitation
 de ses ressources, ou de l’exploitation d’îles artificielles, d’installations ou d’ouvrages relevant de sa juridiction.
+5. Lorsqu’ils posent des câbles ou des pipelines sous-marins, les Etats tiennent
+dûment compte des câbles et pipelines déjà en place. Ils veillent en particulier à ne
+pas compromettre la possibilité de réparer ceux-ci.
 
 33
 
 0.747.305.15
+Art. 80
 
 Navigation
-
-5. Lorsqu’ils posent des câbles ou des pipelines sous-marins, les Etats tiennent
-dûment compte des câbles et pipelines déjà en place. Ils veillent en particulier à ne
-pas compromettre la possibilité de réparer ceux-ci.
-Art. 80
 
 Iles artificielles, installations et ouvrages sur le plateau continental
 
@@ -1902,8 +1912,8 @@ Forages sur le plateau continental
 L’Etat côtier a le droit exclusif d’autoriser et de réglementer les forages sur le plateau continental, quelles qu’en soient les fins.
 Art. 82
 
-Contributions en espèces ou en nature au titre de l’exploitation
-du plateau continental au-delà de 200 milles marins
+Contributions en espèces ou en nature au titre de l’exploitation du
+plateau continental au-delà de 200 milles marins
 
 1. L’Etat côtier acquitte des contributions en espèces ou en nature au titre de
 l’exploitation des ressources non biologiques du plateau continental au-delà de
@@ -1923,15 +1933,19 @@ besoins des Etats en développement, en particulier des Etats en développement 
 moins avancés ou sans littoral.
 Art. 83
 
-Délimitation du plateau continental entre Etats dont les côtes
-sont adjacentes ou se font face
+Délimitation du plateau continental entre Etats dont les côtes sont
+adjacentes ou se font face
 
 1. La délimitation du plateau continental entre Etats dont les côtes sont adjacentes
 ou se font face est effectuée par voie d’accord conformément au droit international
 tel qu’il est visé à l’art. 38 du Statut de la Cour internationale de Justice4, afin
 d’aboutir à une solution équitable.
 2. S’ils ne parviennent pas à un accord dans un délai raisonnable, les Etats concernés ont recours aux procédures prévues à la partie XV.
-
+3. En attendant la conclusion de l’accord visé au par. 1, les Etats concernés, dans un
+esprit de compréhension et de coopération, font tout leur possible pour conclure des
+arrangements provisoires de caractère pratique et pour ne pas compromettre ou
+entraver pendant cette période de transition la conclusion de l’accord définitif. Les
+arrangements provisoires sont sans préjudice de la délimitation finale.
 4
 
 34
@@ -1942,11 +1956,6 @@ Droit de la mer. Conv. des Nations Unies
 
 0.747.305.15
 
-3. En attendant la conclusion de l’accord visé au par. 1, les Etats concernés, dans un
-esprit de compréhension et de coopération, font tout leur possible pour conclure des
-arrangements provisoires de caractère pratique et pour ne pas compromettre ou
-entraver pendant cette période de transition la conclusion de l’accord définitif. Les
-arrangements provisoires sont sans préjudice de la délimitation finale.
 4. Lorsqu’un accord est en vigueur entre les Etats concernés, les questions relatives
 à la délimitation du plateau continental sont réglées conformément à cet accord.
 Art. 84
@@ -1968,9 +1977,9 @@ Creusement de galeries
 La présente partie ne porte pas atteinte au droit qu’a l’Etat côtier d’exploiter le soussol en creusant des galeries, quelle que soit la profondeur des eaux à l’endroit considéré.
 
 Partie VII
-Haute mer
 Section 1
 
+Haute mer
 Dispositions générales
 
 Art. 86
@@ -1988,13 +1997,6 @@ Liberté de la haute mer
 liberté de la haute mer s’exerce dans les conditions prévues par les dispositions de la
 Convention et les autres règles du droit international. Elle comporte notamment pour
 les Etats, qu’ils soient côtiers ou sans littoral:
-
-35
-
-0.747.305.15
-
-Navigation
-
 a)
 
 la liberté de navigation;
@@ -2012,6 +2014,11 @@ d)
 
 la liberté de construire des îles artificielles et autres installations autorisées
 par le droit international, sous réserve de la partie VI;
+35
+
+0.747.305.15
+
+Navigation
 
 e)
 
@@ -2056,23 +2063,22 @@ Art. 92
 Condition juridique des navires
 
 1. Les navires naviguent sous le pavillon d’un seul Etat et sont soumis, sauf dans les
-cas exceptionnels expressément prévus par des traités internationaux ou par la
-Convention, à sa juridiction exclusive en haute mer. Aucun changement de pavillon
-ne peut intervenir au cours d’un voyage ou d’une escale, sauf en cas de transfert réel
-de la propriété ou de changement d’immatriculation.
+cas exceptionnels expressément prévus par des traités internationaux ou par la Convention, à sa juridiction exclusive en haute mer. Aucun changement de pavillon ne
+peut intervenir au cours d’un voyage ou d’une escale, sauf en cas de transfert réel de
+la propriété ou de changement d’immatriculation.
+2. Un navire qui navigue sous les pavillons de plusieurs Etats, dont il fait usage à sa
+convenance, ne peut se prévaloir, vis-à-vis de tout Etat tiers, d’aucune de ces nationalités et peut être assimilé à un navire sans nationalité.
 
 36
 
 Droit de la mer. Conv. des Nations Unies
 
-0.747.305.15
-
-2. Un navire qui navigue sous les pavillons de plusieurs Etats, dont il fait usage à sa
-convenance, ne peut se prévaloir, vis-à-vis de tout Etat tiers, d’aucune de ces nationalités et peut être assimilé à un navire sans nationalité.
 Art. 93
 
-Navires battant le pavillon de l’Organisation des Nations Unies,
-des institutions spécialisées des Nations Unies ou de l’Agence
+0.747.305.15
+
+Navires battant le pavillon de l’Organisation des Nations Unies, des
+institutions spécialisées des Nations Unies ou de l’Agence
 internationale de l’énergie atomique
 
 Les articles précédents ne préjugent en rien la question des navires affectés au service officiel de l’Organisation des Nations Unies, de ses institutions spécialisées ou
@@ -2127,17 +2133,17 @@ les communications et la conduite des machines, et que l’équipage possède
 les qualifications voulues et est suffisamment nombreux eu égard au type, à
 la dimension, à la machinerie et à l’équipement du navire;
 
+c)
+
+le capitaine, les officiers et, dans la mesure du nécessaire, l’équipage connaissent parfaitement et sont tenus de respecter les règles internationales applicables concernant la sauvegarde de la vie humaine en mer, la prévention
+des abordages, la prévention, la réduction et la maîtrise de la pollution et le
+maintien des services de radiocommunication.
+
 37
 
 0.747.305.15
-c)
 
 Navigation
-
-le capitaine, les officiers et, dans la mesure du nécessaire, l’équipage
-connaissent parfaitement et sont tenus de respecter les règles internationales
-applicables concernant la sauvegarde de la vie humaine en mer, la prévention des abordages, la prévention, la réduction et la maîtrise de la pollution et
-le maintien des services de radiocommunication.
 
 5. Lorsqu’il prend les mesures visées aux par. 3 et 4, chaque Etat est tenu de se
 conformer aux règles, procédures et pratiques internationales généralement acceptées et de prendre toutes les dispositions nécessaires pour en assurer le respect.
@@ -2169,8 +2175,8 @@ un service public non commercial jouissent, en haute mer, de l’immunité compl
 de juridiction vis-à-vis de tout Etat autre que l’Etat du pavillon.
 Art. 97
 
-Juridiction pénale en matière d’abordage ou en ce qui concerne
-tout autre incident de navigation maritime
+Juridiction pénale en matière d’abordage ou en ce qui concerne tout
+autre incident de navigation maritime
 
 1. En cas d’abordage ou de tout autre incident de navigation maritime en haute mer
 qui engage la responsabilité pénale ou disciplinaire du capitaine ou de tout autre
@@ -2181,16 +2187,16 @@ pavillon, soit de l’Etat dont l’intéressé a la nationalité.
 certificat de capacité ou permis est seul compétent pour prononcer, en respectant les
 voies légales, le retrait de ces titres, même si le titulaire n’a pas la nationalité de cet
 Etat.
+3. Il ne peut être ordonné de saisie ou d’immobilisation du navire, même dans
+l’exécution d’actes d’instruction, par d’autres autorités que celle de l’Etat du pavillon.
 
 38
 
 Droit de la mer. Conv. des Nations Unies
 
-0.747.305.15
-
-3. Il ne peut être ordonné de saisie ou d’immobilisation du navire, même dans
-l’exécution d’actes d’instruction, par d’autres autorités que celle de l’Etat du pavillon.
 Art. 98
+
+0.747.305.15
 
 Obligation de prêter assistance
 
@@ -2245,12 +2251,6 @@ i) contre un autre navire ou aéronef, ou contre des personnes ou des biens
 ii) contre un navire ou aéronef, des personnes ou des biens, dans un lieu ne
 relevant de la juridiction d’aucun Etat;
 
-39
-
-0.747.305.15
-
-Navigation
-
 b)
 
 tout acte de participation volontaire à l’utilisation d’un navire ou d’un aéronef, lorsque son auteur a connaissance de faits dont il découle que ce navire
@@ -2260,11 +2260,15 @@ c)
 
 tout acte ayant pour but d’inciter à commettre les actes définis aux let. a) ou
 b), ou commis dans l’intention de les faciliter.
+39
 
+0.747.305.15
 Art. 102
 
-Piraterie du fait d’un navire de guerre, d’un navire d’Etat
-ou d’un aéronef d’Etat dont l’équipage s’est mutiné
+Navigation
+
+Piraterie du fait d’un navire de guerre, d’un navire d’Etat ou d’un
+aéronef d’Etat dont l’équipage s’est mutiné
 
 Les actes de piraterie, tels qu’ils sont définis à l’art. 101, perpétrés par un navire de
 guerre, un navire d’Etat ou un aéronef d’Etat dont l’équipage mutiné s’est rendu
@@ -2303,14 +2307,7 @@ Lorsque la saisie d’un navire ou aéronef suspect de piraterie a été effectu
 motif suffisant, l’Etat qui y a procédé est responsable vis-à-vis de l’Etat dont le
 navire ou l’aéronef a la nationalité de toute perte ou de tout dommage causé de ce
 fait.
-
-40
-
-Droit de la mer. Conv. des Nations Unies
-
 Art. 107
-
-0.747.305.15
 
 Navires et aéronefs habilités à effectuer une saisie pour raison
 de piraterie
@@ -2319,7 +2316,14 @@ Seuls les navires de guerre ou aéronefs militaires, ou les autres navires ou a�
 qui portent des marques extérieures indiquant clairement qu’ils sont affectés à un
 service public et qui sont autorisés à cet effet, peuvent effectuer une saisie pour
 cause de piraterie.
+
+40
+
+Droit de la mer. Conv. des Nations Unies
+
 Art. 108
+
+0.747.305.15
 
 Trafic illicite de stupéfiants et de substances psychotropes
 
@@ -2370,13 +2374,6 @@ Droit de visite
 navire de guerre qui croise en haute mer un navire étranger, autre qu’un navire
 jouissant de l’immunité prévue aux art. 95 et 96, ne peut l’arraisonner que s’il a de
 sérieuses raisons de soupçonner que ce navire:
-
-41
-
-0.747.305.15
-
-Navigation
-
 a)
 
 se livre à la piraterie;
@@ -2398,6 +2395,12 @@ e)
 
 a en réalité la même nationalité que le navire de guerre, bien qu’il batte
 pavillon étranger ou refuse d’arborer son pavillon.
+
+41
+
+0.747.305.15
+
+Navigation
 
 2. Dans les cas visés au par. 1, le navire de guerre peut procéder à la vérification des
 titres autorisant le port du pavillon. A cette fin, il peut dépêcher une embarcation,
@@ -2429,13 +2432,6 @@ règlements de l’Etat côtier applicables, conformément à la Convention, à 
 entourant les installations situées sur le plateau continental, si ces infractions ont été
 commises dans les zones mentionnées.
 3. Le droit de poursuite cesse dès que le navire poursuivi entre dans la mer territoriale de l’Etat dont il relève ou d’un autre Etat.
-
-42
-
-Droit de la mer. Conv. des Nations Unies
-
-0.747.305.15
-
 4. La poursuite n’est considérée comme commencée que si le navire poursuivant
 s’est assuré, par tous les moyens utilisables dont il dispose, que le navire poursuivi
 ou l’une de ses embarcations ou d’autres embarcations fonctionnant en équipe et
@@ -2444,9 +2440,15 @@ limites de la mer territoriale ou, le cas échéant, dans la zone contiguë, dan
 économique exclusive ou au-dessus du plateau continental. La poursuite ne peut
 commencer qu’après l’émission d’un signal de stopper, visuel ou sonore, donné à
 une distance permettant au navire visé de le percevoir.
+
+42
+
+Droit de la mer. Conv. des Nations Unies
+
+0.747.305.15
+
 5. Le droit de poursuite ne peut être exercé que par des navires de guerre ou des
-aéronefs militaires ou d’autres navires ou aéronefs qui portent des marques extérieures indiquant clairement qu’il sont affectés à un service public et qui sont autorisés à
-cet effet.
+aéronefs militaires ou d’autres navires ou aéronefs qui portent des marques extérieures indiquant clairement qu’il sont affectés à un service public et qui sont autorisés à cet effet.
 6. Dans le cas où le navire est poursuivi par un aéronef:
 a)
 
@@ -2485,22 +2487,22 @@ Tout Etat adopte les lois et règlements nécessaires pour que constituent des i
 négligence coupable par un navire battant son pavillon ou une personne relevant de
 sa juridiction d’un câble à haute tension ou d’un pipeline sous-marin en haute mer,
 ainsi que d’un câble télégraphique ou téléphonique sous-marin dans la mesure où il
-43
-
-0.747.305.15
-
-Navigation
-
 risque de s’ensuivre des perturbations ou l’interruption des communications télégraphiques ou téléphoniques. Cette disposition vise également tout comportement
 susceptible de provoquer la rupture ou la détérioration de tels câbles ou pipelines, ou
 y tendant délibérément. Toutefois, elle ne s’applique pas lorsque la rupture ou la
 détérioration de tels câbles et pipelines est le fait de personnes qui, après avoir pris
 toutes les précautions nécessaires pour l’éviter, n’ont agi que dans le but légitime de
 sauver leur vie ou leur navire.
+
+43
+
+0.747.305.15
 Art. 114
 
-Rupture ou détérioration d’un câble ou d’un pipeline sous-marin
-par le propriétaire d’un autre câble ou pipeline
+Navigation
+
+Rupture ou détérioration d’un câble ou d’un pipeline sous-marin par
+le propriétaire d’un autre câble ou pipeline
 
 Tout Etat adopte les lois et règlements nécessaires pour qu’en cas de rupture ou de
 détérioration en haute mer d’un câble ou d’un pipeline sous-marin causée par la pose
@@ -2508,8 +2510,8 @@ d’un autre câble ou pipeline appartenant à une personne relevant de sa jurid
 cette personne supporte les frais de réparation des dommages qu’elle a causés.
 Art. 115
 
-Indemnisation des pertes encourues pour avoir évité de détériorer
-un câble ou un pipeline sous-marin
+Indemnisation des pertes encourues pour avoir évité de détériorer un
+câble ou un pipeline sous-marin
 
 Tout Etat adopte les lois et règlements nécessaires pour que le propriétaire d’un
 navire qui apporte la preuve qu’il a sacrifié une ancre, un filet ou un autre engin de
@@ -2540,19 +2542,12 @@ de la présente section.
 
 Art. 117
 
-Obligation pour les Etats de prendre à l’égard de leurs
-ressortissants des mesures de conservation des ressources
-biologiques de la haute mer
+Obligation pour les Etats de prendre à l’égard de
+leurs ressortissants des mesures de conservation des
+ressources biologiques de la haute mer
 
 Tous les Etats ont l’obligation de prendre les mesures, applicables à leurs ressortissants, qui peuvent être nécessaires pour assurer la conservation des ressources biologiques de la haute mer ou de coopérer avec d’autres Etats à la prise de telles mesures.
-
-44
-
-Droit de la mer. Conv. des Nations Unies
-
 Art. 118
-
-0.747.305.15
 
 Coopération des Etats à la conservation et à la gestion des ressources
 biologiques en haute mer
@@ -2561,6 +2556,13 @@ Les Etats coopèrent à la conservation et à la gestion des ressources biologiq
 haute mer. Les Etats dont les ressortissants exploitent des ressources biologiques
 différentes situées dans une même zone ou des ressources biologiques identiques
 négocient en vue de prendre les mesures nécessaires à la conservation des ressources
+
+44
+
+Droit de la mer. Conv. des Nations Unies
+
+0.747.305.15
+
 concernées. A cette fin, ils coopèrent, si besoin est, pour créer des organisations de
 pêche sous-régionales ou régionales.
 Art. 119
@@ -2598,14 +2600,7 @@ Mammifères marins
 L’art. 65 s’applique aussi à la conservation et à la gestion de mammifères marins en
 haute mer.
 
-45
-
-0.747.305.15
-
-Navigation
-
-Partie VIII
-Régime des îles
+Partie VIII Régime des îles
 Art. 121
 
 Régime des îles
@@ -2616,9 +2611,16 @@ marée haute.
 exclusive et le plateau continental d’une île sont délimités conformément aux dispositions de la Convention applicables aux autres territoires terrestres.
 3. Les rochers qui ne se prêtent pas à l’habitation humaine ou à une vie économique
 propre, n’ont pas de zone économique exclusive ni de plateau continental.
+45
+
+0.747.305.15
+
+Navigation
 
 Partie IX
+
 Mers fermées ou semi-fermées
+
 Art. 122
 
 Définition
@@ -2635,9 +2637,6 @@ Les Etats riverains d’une mer fermée ou semi-fermée devraient coopérer entr
 dans l’exercice des droits et l’exécution des obligations qui sont les leurs en vertu de
 la Convention. A cette fin, ils s’efforcent, directement ou par l’intermédiaire d’une
 organisation régionale appropriée, de:
-
-46
-
 a)
 
 coordonner la gestion, la conservation, l’exploration et l’exploitation des
@@ -2645,23 +2644,16 @@ ressources biologiques de la mer;
 
 b)
 
-coordonner l’exercice de leurs droits et l’exécution de leurs obligations
-concernant la protection et la préservation du milieu marin;
+coordonner l’exercice de leurs droits et l’exécution de leurs obligations concernant la protection et la préservation du milieu marin;
 
 c)
 
 coordonner leurs politiques de recherche scientifique et entreprendre, s’il y a
-lieu, des programmes communs de recherche scientifique dans la zone
-considérée;
+lieu, des programmes communs de recherche scientifique dans la zone considérée;
 
 d)
 
-inviter, le cas échéant, d’autres Etats ou organisations internationales
-concernés à coopérer avec eux à l’application du présent article.
-
-Droit de la mer. Conv. des Nations Unies
-
-0.747.305.15
+inviter, le cas échéant, d’autres Etats ou organisations internationales concernés à coopérer avec eux à l’application du présent article.
 
 Partie X
 Droits d’accès des Etats sans littoral à la mer et depuis la mer et
@@ -2671,6 +2663,9 @@ Art. 124
 Emploi des termes
 
 1. Aux fins de la Convention, on entend par:
+
+46
+
 a)
 
 «Etat sans littoral» tout Etat qui ne possède pas de côte maritime;
@@ -2689,8 +2684,16 @@ qu’une fraction d’un voyage complet qui commence ou se termine sur le territ
 d)
 
 «moyens de transport»:
-i) le matériel ferroviaire roulant, les navires servant à la navigation maritime, lacustre ou fluviale et les véhicules routiers,
-ii) lorsque les conditions locales l’exigent, les porteurs et les bêtes de
+
+Droit de la mer. Conv. des Nations Unies
+
+i)
+ii)
+
+0.747.305.15
+
+le matériel ferroviaire roulant, les navires servant à la navigation maritime, lacustre ou fluviale et les véhicules routiers,
+lorsque les conditions locales l’exigent, les porteurs et les bêtes de
 charge.
 
 2. Les Etats sans littoral et les Etats de transit peuvent convenir d’inclure dans les
@@ -2711,13 +2714,7 @@ entre les Etats sans littoral et les Etats de transit concernés par voie d’ac
 ont le droit de prendre toutes mesures nécessaires pour s’assurer que les droits et
 facilités stipulés dans la présente partie au profit des Etats sans littoral ne portent en
 aucune façon atteinte à leurs intérêts légitimes.
-
-47
-
-0.747.305.15
 Art. 126
-
-Navigation
 
 Exclusion de l’application de la clause de la nation la plus favorisée
 
@@ -2743,7 +2740,13 @@ Zones franches et autres facilités douanières
 Pour faciliter le trafic en transit, des zones franches ou d’autres facilités douanières
 peuvent être prévues aux ports d’entrée et de sortie des Etats de transit, par voie
 d’accord entre ces Etats et les Etats sans littoral.
+
+47
+
+0.747.305.15
 Art. 129
+
+Navigation
 
 Coopération dans la construction et l’amélioration des moyens
 de transport
@@ -2762,21 +2765,15 @@ les causes
 1. L’Etat de transit prend toutes les mesures appropriées pour éviter les retards ou
 les difficultés de caractère technique dans l’acheminement du trafic en transit.
 2. Les autorités compétentes de l’Etat de transit et celles de l’Etat sans littoral
-coopèrent, en cas de retard ou de difficultés, afin d’en éliminer rapidement les causes.
+coopèrent, en cas de retard ou de difficultés, afin d’en éliminer rapidement les
+causes.
 Art. 131
 
 Egalité de traitement dans les ports de mer
 
 Les navires battant pavillon d’un Etat sans littoral jouissent dans les ports de mer
 d’un traitement égal à celui qui est accordé aux autres navires étrangers.
-
-48
-
-Droit de la mer. Conv. des Nations Unies
-
 Art. 132
-
-0.747.305.15
 
 Octroi de facilités de transit plus étendues
 
@@ -2786,9 +2783,9 @@ ou accordées par un Etat Partie. De même, la Convention n’interdit aucunemen
 Etats Parties d’accorder ainsi à l’avenir des facilités plus étendues.
 
 Partie XI
-La Zone
 Section 1
 
+La Zone
 Dispositions Générales
 
 Art. 133
@@ -2812,6 +2809,12 @@ Champ d’application de la présente partie
 
 1. La présente partie s’applique à la Zone.
 2. Les activités menées dans la Zone sont régies par la présente partie.
+48
+
+Droit de la mer. Conv. des Nations Unies
+
+0.747.305.15
+
 3. Le dépôt des cartes ou listes des coordonnées géographiques indiquant l’emplacement des limites visées à l’art. 1, par. 1, sous-par. 1), ainsi que la publicité à
 donner à ces cartes ou listes, sont régis par la partie VI.
 4. Aucune disposition du présent article ne porte atteinte à la définition de la limite
@@ -2835,13 +2838,7 @@ Art. 136
 Patrimoine commun de l’humanité
 
 La Zone et ses ressources sont le patrimoine commun de l’humanité.
-
-49
-
-0.747.305.15
 Art. 137
-
-Navigation
 
 Régime juridique de la Zone et de ses ressources
 
@@ -2859,12 +2856,19 @@ Art. 138
 
 Conduite générale des Etats concernant la Zone
 
-Dans leur conduite générale concernant la Zone, les Etats se conforment à la présente partie, aux principes énoncés dans la Charte des Nations Unies et aux autres règles
-du droit international, avec le souci de maintenir la paix et la sécurité et de promouvoir la coopération internationale et la compréhension mutuelle.
+Dans leur conduite générale concernant la Zone, les Etats se conforment à la présente partie, aux principes énoncés dans la Charte des Nations Unies et aux autres
+règles du droit international, avec le souci de maintenir la paix et la sécurité et de
+promouvoir la coopération internationale et la compréhension mutuelle.
+
+49
+
+0.747.305.15
 Art. 139
 
-Obligation de veiller au respect de la Convention et responsabilité
-en cas de dommages
+Navigation
+
+Obligation de veiller au respect de la Convention et responsabilité en
+cas de dommages
 
 1. Il incombe aux Etats Parties de veiller à ce que les activités menées dans la Zone,
 que ce soit par eux-mêmes, par leurs entreprises d’Etat ou par des personnes physiques ou morales possédant leur nationalité ou effectivement contrôlées par eux ou
@@ -2883,14 +2887,7 @@ l’art. 4, par. 4, de l’annexe III.
 3. Les Etats Parties qui sont membres d’organisations internationales prennent les
 mesures appropriées pour assurer l’application du présent article en ce qui concerne
 ces organisations.
-
-50
-
-Droit de la mer. Conv. des Nations Unies
-
 Art. 140
-
-0.747.305.15
 
 Intérêt de l’humanité
 
@@ -2916,6 +2913,13 @@ Droits et intérêts légitimes des Etats côtiers
 
 1. Dans le cas de gisements de ressources de la Zone qui s’étendent au-delà des
 limites de celle-ci, les activités menées dans la Zone le sont compte dûment tenu des
+
+50
+
+Droit de la mer. Conv. des Nations Unies
+
+0.747.305.15
+
 droits et intérêts légitimes de l’Etat côtier sous la juridiction duquel s’étendent ces
 gisements.
 2. Un système de consultations avec l’Etat concerné, et notamment de notification
@@ -2939,12 +2943,6 @@ partie XIII.
 ressources et peut passer des contrats à cette fin. Elle favorise et encourage la
 recherche scientifique marine dans la Zone, et elle coordonne et diffuse les résultats
 de ces recherches et analyses, lorsqu’ils sont disponibles.
-51
-
-0.747.305.15
-
-Navigation
-
 3. Les Etats Parties peuvent effectuer des recherches scientifiques marines dans la
 Zone. Ils favorisent la coopération internationale en matière de recherches scientifiques marines dans la Zone:
 a)
@@ -2966,7 +2964,12 @@ c)
 en diffusant effectivement les résultats des recherches et analyses, lorsqu’ils
 sont disponibles, par l’intermédiaire de l’Autorité ou par d’autres mécanismes internationaux, s’il y a lieu.
 
+51
+
+0.747.305.15
 Art. 144
+
+Navigation
 
 Transfert des techniques
 
@@ -2986,9 +2989,6 @@ puissent en bénéficier.
 des techniques et des connaissances scientifiques relatives aux activités menées dans
 la Zone, de façon que l’Entreprise et tous les Etats parties puissent en bénéficier. En
 particulier, ils prennent ou encouragent l’initiative:
-
-52
-
 a)
 
 de programmes pour le transfert à l’Entreprise et aux Etats en développement de techniques relatives aux activités menées dans la Zone, prévoyant
@@ -3003,11 +3003,7 @@ techniques autochtones des Etats en développement, et particulièrement à
 permettre au personnel de l’Entreprise et de ces Etats de recevoir une formation aux sciences et techniques marines, ainsi que de participer pleinement
 aux activités menées dans la Zone.
 
-Droit de la mer. Conv. des Nations Unies
-
 Art. 145
-
-0.747.305.15
 
 Protection du milieu marin
 
@@ -3017,9 +3013,8 @@ fin des règles, règlements et procédures appropriés visant notamment à:
 a)
 
 prévenir, réduire et maîtriser la pollution du milieu marin, y compris le littoral, et faire face aux autres risques qui le menacent, ainsi qu’à toute perturbation de l’équilibre écologique du milieu marin, en accordant une attention
-particulière à la nécessité de protéger celui-ci des effets nocifs d’activités telles que forages, dragages, excavations, élimination de déchets, construction
-et exploitation ou entretien d’installations, de pipelines et d’autres engins
-utilisés pour ces activités;
+particulière à la nécessité de protéger celui-ci des effets nocifs d’activités
+telles que forages, dragages, excavations, élimination de déchets, construction et exploitation ou entretien d’installations, de pipelines et d’autres engins utilisés pour ces activités;
 
 b)
 
@@ -3034,10 +3029,16 @@ En ce qui concerne les activités menées dans la Zone, les mesures nécessaires
 L’Autorité adopte à cette fin des règles, règlements et procédures appropriés pour
 compléter le droit international existant tel qu’il est contenu dans les traités en la
 matière.
+52
+
+Droit de la mer. Conv. des Nations Unies
+
 Art. 147
 
-Compatibilité des activités menées dans la Zone
-et des autres activités s’exerçant dans le milieu marin
+0.747.305.15
+
+Compatibilité des activités menées dans la Zone et des autres
+activités s’exerçant dans le milieu marin
 
 1. Les activités menées dans la Zone le sont en tenant raisonnablement compte des
 autres activités s’exerçant dans le milieu marin.
@@ -3045,8 +3046,7 @@ autres activités s’exerçant dans le milieu marin.
 menées dans la Zone:
 a)
 
-ces installations ne doivent être montées, mises en place et enlevées que
-conformément à la présente partie et dans les conditions fixées par les règles,
+ces installations ne doivent être montées, mises en place et enlevées que conformément à la présente partie et dans les conditions fixées par les règles,
 règlements et procédures de l’Autorité. Leur montage, leur mise en place et
 leur enlèvement doivent être dûment notifiés et l’entretien de moyens permanents pour signaler leur présence doit être assuré;
 
@@ -3064,11 +3064,6 @@ de la navigation. La configuration et l’emplacement de ces zones de sécurité
 sont déterminés de telle sorte qu’elles ne forment pas un cordon empêchant
 l’accès licite des navires à certaines zones marines ou la navigation dans des
 voies servant à la navigation internationale;
-53
-
-0.747.305.15
-
-Navigation
 
 d)
 
@@ -3097,7 +3092,15 @@ Art. 149
 Objets archéologiques et historiques
 
 Tous les objets de caractère archéologique ou historique trouvés dans la Zone sont
-conservés ou cédés dans l’intérêt de l’humanité tout entière, compte tenu en particulier des droits préférentiels de l’Etat ou du pays d’origine, ou de l’Etat d’origine
+conservés ou cédés dans l’intérêt de l’humanité tout entière, compte tenu en particu-
+
+53
+
+0.747.305.15
+
+Navigation
+
+lier des droits préférentiels de l’Etat ou du pays d’origine, ou de l’Etat d’origine
 culturelle, ou encore de l’Etat d’origine historique ou archéologique.
 
 Section 3
@@ -3131,10 +3134,6 @@ c)
 
 d’accroître les possibilités de participation à ces activités, en particulier
 d’une manière compatible avec les art. 144 et 148;
-
-Droit de la mer. Conv. des Nations Unies
-
-0.747.305.15
 
 d)
 
@@ -3173,7 +3172,11 @@ i)
 de mettre en valeur le patrimoine commun dans l’intérêt de l’humanité toute
 entière;
 
+Droit de la mer. Conv. des Nations Unies
+
 j)
+
+0.747.305.15
 
 de faire en sorte que les conditions d’accès aux marchés pour l’importation
 de minéraux provenant de la Zone et pour l’importation de produits de base
@@ -3201,14 +3204,9 @@ travaux portent sur ces produits de base et à laquelle participent toutes les
 parties intéressées, y compris les producteurs et les consommateurs. Elle a le
 droit de devenir partie à tout arrangement ou accord conclu à l’issue de telles
 conférences. Elle participe, pour ce qui a trait à la production dans la Zone, à
-55
-
-0.747.305.15
-
-Navigation
-
 tout organe créé en vertu d’un tel arrangement ou accord conformément aux
 règles relatives à l’organe en question.
+
 c)
 
 L’Autorité s’acquitte des obligations qui lui incombent en vertu des arrangements ou accords visés au présent paragraphe de manière à en assurer
@@ -3240,12 +3238,19 @@ c)
 
 Aux fins de l’application des let. a) et b), l’Autorité adopte des normes
 d’efficacité conformément à l’art. 17 de l’annexe III.
+55
+
+0.747.305.15
+
+Navigation
 
 d)
 
 L’Autorité délivre une autorisation de production pour la quantité spécifiée
 dans la demande, à moins que la somme de cette quantité et des quantités
-précédemment autorisées n’excède, pour une année quelconque de production comprise dans la période intérimaire, le plafond de la production de nickel calculé conformément au par. 4 pour l’année au cours de laquelle l’autorisation est délivrée.
+précédemment autorisées n’excède, pour une année quelconque de production comprise dans la période intérimaire, le plafond de la production de
+nickel calculé conformément au par. 4 pour l’année au cours de laquelle
+l’autorisation est délivrée.
 
 e)
 
@@ -3265,15 +3270,7 @@ année postérieure à celle qui était prévue, le début de la période intér
 plafond de production initialement calculé sont ajustés en conséquence. La période
 intérimaire prend fin au bout de 25 ans ou à la fin de la Conférence de révision visée
 à l’art. 155 ou à l’entrée en vigueur des nouveaux accords ou arrangements visés au
-par. 1, la date la plus proche étant retenue. Si ces arrangements ou accords devien-
-
-56
-
-Droit de la mer. Conv. des Nations Unies
-
-0.747.305.15
-
-nent caducs ou cessent d’avoir effet pour une raison quelconque, l’Autorité recouvre
+par. 1, la date la plus proche étant retenue. Si ces arrangements ou accords deviennent caducs ou cessent d’avoir effet pour une raison quelconque, l’Autorité recouvre
 pour le reste de la période intérimaire les pouvoirs prévus au présent article.
 4. a)
 
@@ -3299,7 +3296,15 @@ sur la consommation annuelle effective de nickel correspondant à la
 période de quinze ans la plus récente pour laquelle on dispose de données, le temps étant pris comme variable indépendante. Cette courbe de
 tendance est dite courbe de tendance initiale;
 ii) si le taux annuel d’accroissement indiqué par la courbe de tendance est
-inférieur à 3 %, on substitue à cette courbe, pour déterminer les quantités visées à la let. a), une courbe de tendance construite de telle façon
+inférieur à 3 %, on substitue à cette courbe, pour déterminer les quanti-
+
+56
+
+Droit de la mer. Conv. des Nations Unies
+
+0.747.305.15
+
+tés visées à la let. a), une courbe de tendance construite de telle façon
 qu’elle coupe la courbe de tendance initiale au point représentant la
 valeur de la consommation pour la première année de la période de
 quinze ans considérée et que sa pente corresponde à une augmentation
@@ -3307,7 +3312,6 @@ annuelle de 3 %. Toutefois, le plafond de production fixé pour une
 année quelconque de la période intérimaire ne peut en aucun cas excéder la différence entre la valeur de la courbe de tendance initiale pour
 l’année considérée et la valeur de cette courbe pour l’année précédant le
 début de la période intérimaire.
-
 5. L’Autorité réserve à l’Entreprise, pour sa production initiale, une quantité de
 38 000 tonnes métriques de nickel sur la quantité fixée de production conformément
 au par. 4.
@@ -3318,20 +3322,15 @@ production annuelle de minéraux provenant de nodules polymétalliques qui
 est indiquée dans son autorisation de production ou dépasser cette production de 8 % au maximum, pourvu que l’ensemble de sa production ne dépasse pas celle indiquée dans cette autorisation. Tout dépassement compris
 entre 8 et 20 % pour une année quelconque ou tout dépassement pour toute
 année qui suit deux années consécutives au cours desquelles la production
-57
-
-0.747.305.15
-
-Navigation
-
 fixée a déjà été dépassée fait l’objet de négociations avec l’Autorité qui peut
 exiger de l’exploitant qu’il demande une autorisation de production supplémentaire.
+
 b)
 
 L’Autorité n’examine les demandes d’autorisations de production supplémentaire que lorsqu’elle a statué sur toutes les demandes d’autorisations de
-production en instance et a dûment considéré l’éventualité d’autres demandes. Le principe qui guide l’Autorité à cet égard est que, pendant une année
-quelconque de la période intérimaire, la production totale autorisée en vertu
-de la formule de limitation de la production ne doit pas être dépassée.
+production en instance et a dûment considéré l’éventualité d’autres demandes. Le principe qui guide l’Autorité à cet égard est que, pendant une
+année quelconque de la période intérimaire, la production totale autorisée en
+vertu de la formule de limitation de la production ne doit pas être dépassée.
 L’Autorité n’autorise pour aucun plan de travail la production d’une quantité
 supérieure à 46 500 tonnes métriques de nickel par an.
 
@@ -3346,7 +3345,13 @@ différends relevant de la présente disposition, les Etats Parties qui sont par
 accords commerciaux multilatéraux ont recours aux procédures de règlement des
 différends prévues par ceux-ci.
 9. L’Autorité a le pouvoir de limiter le niveau de la production de minéraux dans la
-Zone autres que les minéraux extraits de nodules polymétalliques, selon des conditions et méthodes qu’elle juge appropriées, en adoptant des règlements conformément à l’art. 161, par. 8.
+Zone autres que les minéraux extraits de nodules polymétalliques, selon des condi57
+
+0.747.305.15
+
+Navigation
+
+tions et méthodes qu’elle juge appropriées, en adoptant des règlements conformément à l’art. 161, par. 8.
 10. Sur recommandation du Conseil, fondée sur l’avis de la Commission de planification économique, l’Assemblée institue un système de compensation ou prend
 d’autres mesures d’assistance propres à faciliter l’ajustement économique, y compris
 la coopération avec les institutions spécialisées et d’autres organisations internationales, afin de venir en aide aux Etats en développement dont l’économie et les
@@ -3355,14 +3360,7 @@ du cours d’un minéral figurant parmi ceux extraits de la Zone ou d’une réd
 volume de leurs exportations de ce minéral, pour autant que cette baisse ou réduction est due à des activités menées dans la Zone. Sur demande, l’Autorité entreprend
 des études sur les problèmes des Etats qui risquent d’être le plus gravement touchés
 en vue de réduire à un minimum leurs difficultés et de les aider à opérer leur ajustement économique.
-
-58
-
-Droit de la mer. Conv. des Nations Unies
-
 Art. 152
-
-0.747.305.15
 
 Exercice des pouvoirs et fonctions
 
@@ -3398,6 +3396,13 @@ activités sont menées dans la Zone par les entités ou personnes mentionnées 
 par. 2, let. b), le plan de travail revêt la forme d’un contrat conformément à l’art. 3
 de l’annexe III. Ce contrat peut prévoir des accords de coentreprise conformément à
 l’art. 11 de l’annexe III.
+
+58
+
+Droit de la mer. Conv. des Nations Unies
+
+0.747.305.15
+
 4. L’Autorité exerce sur les activités menées dans la Zone le contrôle nécessaire
 pour assurer le respect des dispositions pertinentes de la présente partie et des
 annexes qui s’y rapportent, des règles, règlements et procédures de l’Autorité ainsi
@@ -3412,13 +3417,7 @@ des activités menées dans la Zone et qui sont situées dans celle-ci.
 6. Tout contrat passé conformément au par. 3 prévoit la garantie du titre. Il ne
 peut donc être révisé, suspendu ou résilié qu’en application des art. 18 et 19 de
 l’annexe III.
-
-59
-
-0.747.305.15
 Art. 154
-
-Navigation
 
 Examen périodique
 
@@ -3460,7 +3459,12 @@ e)
 
 si les politiques visées aux art. 150 et 151 ont été suivies; et
 
+59
+
+0.747.305.15
 f)
+
+Navigation
 
 si le système a permis de partager équitablement les avantages tirés des activités menées dans la Zone, compte tenu particulièrement des intérêts et
 besoins des Etats en développement.
@@ -3475,14 +3479,8 @@ exercice de souveraineté sur une partie quelconque de la Zone, les droits des E
 leur conduite générale ayant trait à la Zone, ainsi que leur participation aux activités
 menées dans la Zone, conformément à la Convention, la prévention de la monopolisation des activités menées dans la Zone, l’utilisation de la Zone à des fins exclusivement pacifiques, les aspects économiques des activités menées dans la Zone, la
 recherche scientifique marine, le transfert des techniques, la protection du milieu
-marin et la protection de la vie humaine, les droits des Etats côtiers, le régime juridique des eaux surjacentes à la Zone et celui de l’espace aérien situé au-dessus de ces
-60
-
-Droit de la mer. Conv. des Nations Unies
-
-0.747.305.15
-
-eaux et la compatibilité des activités menées dans la Zone et des autres activités
+marin et la protection de la vie humaine, les droits des Etats côtiers, le régime juridique des eaux surjacentes à la Zone et celui de l’espace aérien situé au-dessus de
+ces eaux et la compatibilité des activités menées dans la Zone et des autres activités
 s’exerçant dans le milieu marin.
 3. La Conférence de révision suivra la même procédure de prise de décisions que la
 troisième Conférence des Nations Unies sur le droit de la mer. Elle ne devrait ménager aucun effort pour aboutir à un accord sur tous amendements éventuels par voie
@@ -3499,7 +3497,8 @@ les trois quarts des Etats Parties.
 
 Section 4
 L’Autorité
-Sous-section A Dispositions générales
+Sous-section A
+Dispositions générales
 Art. 156
 
 Création de l’Autorité
@@ -3507,6 +3506,12 @@ Création de l’Autorité
 1. Il est créé une Autorité internationale des fonds marins dont le fonctionnement
 est régi par la présente partie.
 2. Tous les Etats Parties sont ipso facto membres de l’Autorité.
+60
+
+Droit de la mer. Conv. des Nations Unies
+
+0.747.305.15
+
 3. Les observateurs auprès de la troisième Conférence des Nations Unies sur le droit
 de la mer, qui ont signé l’Acte final et qui ne sont pas visés à l’art. 305, par. 1,
 let. c), d), e) ou f), ont le droit de participer aux travaux de l’Autorité en qualité
@@ -3516,21 +3521,14 @@ d’observateurs, conformément à ses règles, règlements et procédures.
 l’exercice de ses fonctions.
 Art. 157
 
-Nature de l’Autorité et principes fondamentaux régissant
-son fonctionnement
+Nature de l’Autorité et principes fondamentaux régissant son
+fonctionnement
 
 1. L’Autorité est l’organisation par l’intermédiaire de laquelle les Etats Parties
 organisent et contrôlent les activités menées dans la Zone, notamment aux fins de
 l’administration des ressources de celle-ci, conformément à la présente partie.
 2. L’Autorité détient les pouvoirs et fonctions qui lui sont expressément conférés
 par la Convention. Elle est investie des pouvoirs subsidiaires, compatibles avec la
-
-61
-
-0.747.305.15
-
-Navigation
-
 Convention, qu’implique nécessairement l’exercice de ces pouvoirs et fonctions
 quant aux activités menées dans la Zone.
 3. L’Autorité est fondée sur le principe de l’égalité souveraine de tous ses membres.
@@ -3553,16 +3551,20 @@ pouvoirs et fonctions, chaque organe évite d’agir d’une manière qui puisse
 atteinte ou nuire à l’exercice des pouvoirs et fonctions particuliers conférés à un
 autre organe.
 
-Sous-section B
-Art. 159
+61
 
+0.747.305.15
+
+Navigation
+
+Sous-section B
 L’Assemblée
+Art. 159
 
 Composition, procédure et vote
 
 1. L’Assemblée se compose de tous les membres de l’Autorité. Chaque membre a
-un représentant à l’Assemblée, qui peut être accompagné de suppléants et de
-conseillers.
+un représentant à l’Assemblée, qui peut être accompagné de suppléants et de conseillers.
 2. L’Assemblée se réunit en session ordinaire tous les ans, et en session extraordinaire chaque fois qu’elle le décide ou lorsqu’elle est convoquée par le Secrétaire
 général à la demande du Conseil ou de la majorité des membres de l’Autorité.
 3. Les sessions de l’Assemblée, à moins qu’elle n’en décide autrement, ont lieu au
@@ -3575,12 +3577,6 @@ ordinaire suivante.
 6. Chaque membre de l’Assemblée a une voix.
 7. Leurs décisions sur les questions de procédure, y compris la convocation d’une
 session extraordinaire de l’Assemblée, sont prises à la majorité des membres présents et votants.
-62
-
-Droit de la mer. Conv. des Nations Unies
-
-0.747.305.15
-
 8. Les décisions sur les questions de fond sont prises à la majorité des deux tiers des
 membres présents et votants, à condition que cette majorité comprenne celle des
 membres participants à la session. En cas de doute sur le point de savoir s’il s’agit
@@ -3599,7 +3595,14 @@ question quelconque, l’Assemblée demande un avis consultatif à la Chambre po
 règlement des différends relatifs aux fonds marins du Tribunal international du droit
 de la mer. Le vote est reporté jusqu’à ce que la Chambre ait rendu son avis. Si celuici ne lui est pas parvenu avant la dernière semaine de la session au cours de laquelle
 il a été demandé, l’Assemblée décide quand elle se réunira pour voter sur la proposition ajournée.
+
+62
+
+Droit de la mer. Conv. des Nations Unies
+
 Art. 160
+
+0.747.305.15
 
 Pouvoirs et fonctions
 
@@ -3627,9 +3630,6 @@ de tels organes, il est dûment tenu compte du principe de la répartition géog
 d’assurer à ces organes le concours de membres qualifiés et compétents dans
 les domaines techniques dont ils s’occupent;
 
-63
-
-0.747.305.15
 e)
 
 fixer les contributions des membres au budget d’administration de l’Autorité
@@ -3644,9 +3644,7 @@ i)
 
 ii)
 
-64
-
-Navigation
+g)
 
 examiner et approuver sur recommandation du Conseil, les règles,
 règlements et procédures relatifs au partage équitable des avantages
@@ -3662,10 +3660,13 @@ et son administration interne et, sur recommandation du Conseil
 d’administration de l’Entreprise, les virements de fonds de l’Entreprise
 à l’Autorité;
 
-g)
-
 décider du partage équitable des avantages financiers et autres avantages
 économiques tirés des activités menées dans la Zone, d’une manière compatible avec la Convention et les règles, règlements et procédures de l’Autorité;
+63
+
+0.747.305.15
+
+Navigation
 
 h)
 
@@ -3696,10 +3697,6 @@ sur recommandation du Conseil, fondée sur l’avis de la Commission de planific
 d’autres mesures d’assistance propres à faciliter l’ajustement économique
 comme le prévoit l’art. 151, par. 10;
 
-Droit de la mer. Conv. des Nations Unies
-
-0.747.305.15
-
 m) prononcer la suspension de l’exercice des droits et privilèges inhérents à la
 qualité de membre, en application de l’art. 185;
 n)
@@ -3709,14 +3706,16 @@ l’Autorité et décider, d’une manière compatible avec la répartition des 
 attribué à l’un d’eux.
 
 Sous-section C
-Art. 161
-
 Le Conseil
+Art. 161
 
 Composition, procédure et vote
 
 1. Le Conseil se compose de 36 membres de l’Autorité, élus par l’Assemblée dans
 l’ordre suivant:
+
+64
+
 a)
 
 quatre membres choisis parmi les Etats Parties dont la consommation ou les
@@ -3731,8 +3730,12 @@ b)
 
 quatre membres choisis parmi les huit Etats Parties qui ont effectué, directement ou par l’intermédiaire de leurs ressortissants, les investissements les
 plus importants pour la préparation et la réalisation d’activités menées dans
-la Zone, dont au moins un Etat de la région de l’Europe orientale (socialiste);
 
+Droit de la mer. Conv. des Nations Unies
+
+0.747.305.15
+
+la Zone, dont au moins un Etat de la région de l’Europe orientale (socialiste);
 c)
 
 quatre membres choisis parmi les Etats Parties qui, sur la base de la production provenant des zones soumises à leur juridiction, sont parmi les principaux exportateurs nets des catégories de minéraux devant être extraits de la
@@ -3752,11 +3755,6 @@ e)
 membre par région géographique est élu membre en application de la présente disposition. A cette fin, les régions géographiques sont: l’Afrique,
 l’Amérique latine, l’Asie, l’Europe orientale (socialiste), ainsi que l’Europe
 occidentale et autres Etats.
-65
-
-0.747.305.15
-
-Navigation
 
 2. Lorsqu’elle élit les membres du Conseil conformément au par. 1, l’Assemblée
 veille à ce que:
@@ -3775,7 +3773,8 @@ c)
 
 chaque groupe d’Etats Parties devant être représentés au Conseil soit représenté par les membres éventuellement désignés par ce groupe.
 
-3. Les élections ont lieu lors d’une session ordinaire de l’Assemblée. Chaque membre du Conseil est élu pour quatre ans. Toutefois, lors de la première élection, la
+3. Les élections ont lieu lors d’une session ordinaire de l’Assemblée. Chaque
+membre du Conseil est élu pour quatre ans. Toutefois, lors de la première élection, la
 durée du mandat de la moitié des membres représentant chacun des groupes visés au
 par. 1 est de deux ans.
 4. Les membres du Conseil sont rééligibles, mais il devrait être dûment tenu compte
@@ -3788,6 +3787,11 @@ que l’exigent les activités de l’Autorité, mais en tout cas trois fois par
 
 les décisions sur les questions de procédure sont prises à la majorité des
 membres présents et votants;
+65
+
+0.747.305.15
+
+Navigation
 
 b)
 
@@ -3798,13 +3802,13 @@ comprenne celle des membres du Conseil;
 
 c)
 
-les décisions sur les questions de fond qui se posent à propos des dispositions énumérées ci-après sont prises à la majorité des trois quarts des membres présents et votants, à condition que cette majorité comprenne celle des
-membres du Conseil: art. 162, par. 1; art. 162, par. 2, let. a), b), c), d), e), l),
-q), r), s), t); art. 162, par. 2, let. u), dans les cas d’inobservation par un
+les décisions sur les questions de fond qui se posent à propos des dispositions énumérées ci-après sont prises à la majorité des trois quarts des
+membres présents et votants, à condition que cette majorité comprenne celle
+des membres du Conseil: art. 162, par. 1; art. 162, par. 2, let. a), b), c), d), e),
+l), q), r), s), t); art. 162, par. 2, let. u), dans les cas d’inobservation par un
 contractant ou l’Etat qui le patronne; art. 162, par. 2, let. w), étant entendu
 que les ordres émis en vertu de cette disposition ne peuvent être obligatoires
-pendant plus de 30 jours que s’ils sont confirmés par une décision prise
-conformément à la let. d); art. 162, par. 2, let. x), y) et z); art. 163, par. 2;
+pendant plus de 30 jours que s’ils sont confirmés par une décision prise conformément à la let. d); art. 162, par. 2, let. x), y) et z); art. 163, par. 2;
 art. 174, par. 3; art. 11 de l’annexe IV;
 
 d)
@@ -3818,21 +3822,15 @@ e)
 aux fins des let. d), f) et g), on entend par «consensus» l’absence de toute
 objection formelle. Dans les quatorze jours qui suivent la soumission d’une
 proposition au Conseil, le Président examine s’il y aurait une objection à son
-
-66
-
-Droit de la mer. Conv. des Nations Unies
-
-0.747.305.15
-
 adoption. S’il constate qu’une telle objection serait formulée, le Président
 constitue et convoque, dans les trois jours, une commission de conciliation
 composée, au plus, de neuf membres du Conseil et présidée par lui-même,
-chargée d’éliminer les divergences et de formuler une proposition susceptible d’être adoptée par consensus. La commission s’acquitte promptement de
-sa tâche et fait rapport au Conseil dans les quatorze jours qui suivent sa
+chargée d’éliminer les divergences et de formuler une proposition susceptible d’être adoptée par consensus. La commission s’acquitte promptement
+de sa tâche et fait rapport au Conseil dans les quatorze jours qui suivent sa
 constitution. Si elle n’est pas en mesure de recommander une proposition
 susceptible d’être adoptée par consensus, elle expose dans son rapport les
 motifs de l’opposition à la proposition;
+
 f)
 
 les décisions sur les questions non énumérées ci-dessus que le Conseil est
@@ -3853,14 +3851,20 @@ le Conseil n’en décide autrement à cette majorité ou par consensus.
 pas représenté au sein du Conseil de se faire représenter à une séance de celui-ci
 lorsque ce membre présente une demande à cet effet ou que le Conseil examine une
 question qui le concerne particulièrement. Le représentant de ce membre peut participer aux débats sans droit de vote.
+
+66
+
+Droit de la mer. Conv. des Nations Unies
+
 Art. 162
+
+0.747.305.15
 
 Pouvoirs et fonctions
 
-1. Le Conseil est l’organe exécutif de l’Autorité. Il a le pouvoir d’arrêter, en
-conformité avec la Convention et avec la politique générale définie par l’Assemblée,
-les politiques spécifiques à suivre par l’Autorité sur toute question ou tout sujet
-relevant de sa compétence.
+1. Le Conseil est l’organe exécutif de l’Autorité. Il a le pouvoir d’arrêter, en conformité avec la Convention et avec la politique générale définie par l’Assemblée, les
+politiques spécifiques à suivre par l’Autorité sur toute question ou tout sujet relevant
+de sa compétence.
 2. En outre, le Conseil:
 a)
 
@@ -3883,14 +3887,9 @@ d)
 crée, selon qu’il convient, et compte dûment tenu des impératifs d’économie
 et d’efficacité, les organes subsidiaires qu’il juge nécessaires pour exercer
 ses fonctions conformément à la présente partie. En ce qui concerne la composition de tels organes, l’accent doit être mis sur la nécessité de leur assurer
-le concours de membres qualifiés et compétents dans les domaines techni67
-
-0.747.305.15
-
-Navigation
-
-ques dont ils s’occupent, compte dûment tenu néanmoins du principe de la
+le concours de membres qualifiés et compétents dans les domaines techniques dont ils s’occupent, compte dûment tenu néanmoins du principe de la
 répartition géographique équitable et d’intérêts particuliers;
+
 e)
 
 adopte sont règlement intérieur, dans lequel il fixe notamment le mode de
@@ -3928,9 +3927,17 @@ objection précise dans laquelle il allègue l’inobservation des conditions
 procédure de conciliation prévue à l’art. 161, par. 8, let. e), s’applique.
 Si, au terme de cette procédure, l’objection est maintenue, le plan de
 travail est réputé approuvé par le Conseil, à moins qu’il ne le rejette par
+67
+
+0.747.305.15
+
+ii)
+
+Navigation
+
 consensus à l’exclusion de l’Etat ou des Etats qui ont fait la demande
 ou patronné le demandeur,
-ii) lorsque la Commission recommande le rejet d’un plan de travail ou ne
+lorsque la Commission recommande le rejet d’un plan de travail ou ne
 formule pas de recommandation, le Conseil peut approuver celui-ci à la
 majorité des trois quarts des membres présents et votants, à condition
 que cette majorité comprenne celle des membres participant à la session;
@@ -3948,13 +3955,6 @@ l’art. 153, par. 4, et aux règles, règlements et procédures de l’Autorit�
 
 m) prend, sur recommandation de la Commission de planification économique,
 les mesures nécessaires et appropriées pour protéger les Etats en développement, conformément à l’art. 150, let. h), des effets économiques défavorables visés dans cette disposition;
-
-68
-
-Droit de la mer. Conv. des Nations Unies
-
-0.747.305.15
-
 n)
 
 fait à l’Assemblée, en ce fondant sur l’avis de la Commission de planification économique, des recommandations concernant l’institution d’un
@@ -3966,6 +3966,10 @@ o)
 i)
 
 ii)
+
+p)
+
+68
 
 recommande à l’Assemblée des règles, règlements et procédures relatifs
 au partage équitable des avantages financiers et autres avantages économiques tirés des activités menées dans la Zone, ainsi qu’aux contributions prévues à l’art. 82, en tenant particulièrement compte des intérêts et besoins des Etats en développement et des peuples qui n’ont pas
@@ -3982,10 +3986,12 @@ demande à cet effet par un de ses membres. Ils demeurent tous en
 vigueur à titre provisoire jusqu’à leur approbation par l’Assemblée ou
 jusqu’à leur modification par le Conseil, à la lumière des vues exprimées par l’Assemblée;
 
-p)
-
 veille au paiement de toutes les sommes dues par l’Autorité ou à celle-ci au
 titre des opérations effectuées conformément à la présente partie;
+
+Droit de la mer. Conv. des Nations Unies
+
+0.747.305.15
 
 q)
 
@@ -4018,12 +4024,6 @@ v)
 notifie à l’Assemblée la décision rendue par la Chambre pour le règlement
 de différends relatifs aux fonds marins, saisie conformément à la let. u), et
 lui fait les recommandations qu’il juge nécessaires sur les mesures à prendre;
-
-69
-
-0.747.305.15
-
-Navigation
 
 w) émet des ordres en cas d’urgence, y compris éventuellement l’ordre de suspendre ou de modifier les opérations, afin de prévenir tout dommage grave
 pouvant être causé au milieu marin par des activités menées dans la Zone;
@@ -4068,6 +4068,12 @@ est, décider d’élargir la composition de l’une ou de l’autre en tenant d
 des impératifs d’économie et d’efficacité.
 3. Les membres d’une commission doivent avoir les qualifications requises dans les
 domaines relevant de la compétence de celle-ci. Afin de permettre aux commissions
+69
+
+0.747.305.15
+
+Navigation
+
 d’exercer leurs fonctions efficacement, les Etats Parties désignent des candidats de
 la plus haute compétence et de la plus haute intégrité, ayant les qualifications requises dans les domaines pertinents.
 4. Lors de l’élection, il est dûment tenu compte de la nécessité d’une répartition
@@ -4079,13 +4085,6 @@ un nouveau mandat.
 7. En cas de décès, d’incapacité ou de démission d’un membre d’une commission
 avant l’expiration de son mandat, le Conseil élit, pour une durée du mandat restant à
 courir, un membre de la même région géographique ou représentant la même catégorie d’intérêts.
-
-70
-
-Droit de la mer. Conv. des Nations Unies
-
-0.747.305.15
-
 8. Les membres des commissions ne doivent posséder d’intérêts financiers dans
 aucune des activités touchant l’exploration et l’exploitation dans la Zone. Sous
 réserve de leurs obligations envers la commission dont ils font partie, ils ne doivent
@@ -4116,6 +4115,12 @@ ressources minérales, de commerce international et d’économie internationale
 Conseil s’efforce de faire en sorte que, par sa composition, la Commission dispose
 de l’éventail complet des qualifications requises. La commission doit compter parmi
 ses membres au moins deux ressortissants d’Etats en développement dont
+70
+
+Droit de la mer. Conv. des Nations Unies
+
+0.747.305.15
+
 l’économie est fortement tributaire des exportations de catégories de minéraux
 devant être extraits de la Zone.
 2. La Commission:
@@ -4130,12 +4135,6 @@ b)
 en prenant en considération les intérêts des Etats importateurs comme des
 Etats exportateurs, notamment de ceux d’entre eux qui sont des Etats en
 développement;
-
-71
-
-0.747.305.15
-
-Navigation
 
 c)
 
@@ -4162,9 +4161,6 @@ ou en ce qui concerne les questions économiques ou juridiques relatives aux act
 faire en sorte que, par sa composition, la Commission dispose de l’éventail complet
 des qualifications requises.
 2. La Commission:
-
-72
-
 a)
 
 fait au Conseil, à la demande de celui-ci, des recommandations concernant
@@ -4185,6 +4181,12 @@ surveille, à la demande du Conseil, les activités menées dans la Zone, le cas
 mène ces activités ou avec l’Etat ou les Etats concernés, et fait rapport au
 Conseil;
 
+71
+
+0.747.305.15
+
+Navigation
+
 d)
 
 évalue les incidences écologiques des activités menées ou à mener dans la
@@ -4204,10 +4206,6 @@ Zone;
 g)
 
 réexamine de temps à autre ces règles, règlements et procédures et recommande au Conseil les amendements qu’elle juge nécessaires ou souhaitables;
-
-Droit de la mer. Conv. des Nations Unies
-
-0.747.305.15
 
 h)
 
@@ -4249,19 +4247,24 @@ la Zone et de déterminer si la présente partie, les règles, règlements et pr
 l’Autorité sont observés;
 n)
 
+72
+
 calcule le plafond de production et délivre des autorisations de production au
 nom de l’Autorité en application de l’art. 151, par. 2 à 7, une fois que le
 Conseil a opéré, le cas échéant, le choix nécessaire entre les demandeurs
 conformément à l’art. 7 de l’annexe III.
+
+Droit de la mer. Conv. des Nations Unies
+
+0.747.305.15
 
 3. A la demande de tout Etat Partie ou de toute autre partie concernée, les membres
 de la Commission se font accompagner d’un représentant de cet Etat ou de cette
 partie concernée lorsqu’ils exercent leurs fonctions de surveillance et d’inspection.
 
 Sous-section D
-Art. 166
-
 Le Secrétariat
+Art. 166
 
 Le secrétariat
 
@@ -4269,12 +4272,6 @@ Le secrétariat
 nécessaire à l’Autorité.
 2. Le Secrétaire général est élu par l’Assemblée parmi les candidats proposés par le
 Conseil pour une durée de quatre ans et il est rééligible.
-73
-
-0.747.305.15
-
-Navigation
-
 3. Le Secrétaire général est le plus haut fonctionnaire de l’Autorité et agit en cette
 qualité à toutes les réunions de l’Assemblée et du Conseil et de tout organe subsidiaire; il exerce toutes autres fonctions administratives dont il est chargé par ces
 organes.
@@ -4300,10 +4297,17 @@ Caractère international du Secrétariat
 
 1. Dans l’exercice de leurs fonctions, le Secrétaire général et le personnel ne sollicitent et n’acceptent d’instructions d’aucun gouvernement ni d’aucune autre source
 extérieure à l’Autorité. Ils s’abstiennent de tout acte incompatible avec leur qualité
-de fonctionnaires internationaux et ne sont responsables qu’envers l’Autorité. Chaque Etat Partie s’engage à respecter le caractère exclusivement international des
+de fonctionnaires internationaux et ne sont responsables qu’envers l’Autorité.
+Chaque Etat Partie s’engage à respecter le caractère exclusivement international des
 fonctions du Secrétaire général et du personnel et à ne pas chercher à les influencer
 dans l’exécution de leur tâche. Tout manquement à ses obligations de la part d’un
 fonctionnaire est soumis à un tribunal administratif désigné selon les règles, règlements et procédures de l’Autorité.
+73
+
+0.747.305.15
+
+Navigation
+
 2. Le Secrétaire général et le personnel ne doivent posséder d’intérêts financiers
 dans aucune des activités touchant l’exploration et l’exploitation dans la Zone. Sous
 réserve de leurs obligations envers l’Autorité, ils ne doivent divulguer, même après
@@ -4311,25 +4315,15 @@ la cessation de leurs fonctions, aucun secret industriel, aucune donnée qui est
 l’annexe III, ni aucun autre renseignement confidentiel dont ils ont connaissance à
 raison de leurs fonctions.
 3. Les manquements de la part d’un fonctionnaire de l’Autorité aux obligations
-énoncées au par. 2 donnent lieu, à la demande d’un Etat Partie lésé par un tel manquement ou d’une personne physique ou morale patronnée par un Etat Partie
-conformément à l’art. 153, par. 2, let. b), et lésée par un tel manquement, à des
-poursuites de l’Autorité contre le fonctionnaire en cause devant un tribunal désigné
-selon les règles, règlements et procédures de l’Autorité. La partie lésée a le droit de
-
-74
-
-Droit de la mer. Conv. des Nations Unies
-
-0.747.305.15
-
-participer à la procédure. Si le tribunal le recommande, le Secrétaire général licencie
-le fonctionnaire en cause.
+énoncées au par. 2 donnent lieu, à la demande d’un Etat Partie lésé par un tel manquement ou d’une personne physique ou morale patronnée par un Etat Partie conformément à l’art. 153, par. 2, let. b), et lésée par un tel manquement, à des poursuites de l’Autorité contre le fonctionnaire en cause devant un tribunal désigné selon
+les règles, règlements et procédures de l’Autorité. La partie lésée a le droit de participer à la procédure. Si le tribunal le recommande, le Secrétaire général licencie le
+fonctionnaire en cause.
 4. Les règles, règlements et procédures de l’Autorité prévoient les modalités
 d’application du présent article.
 Art. 169
 
-Consultations et coopération avec les organisations internationales
-et les organisations non gouvernementales
+Consultations et coopération avec les organisations internationales et
+les organisations non gouvernementales
 
 1. Pour les questions qui sont du ressort de l’Autorité, le Secrétaire général conclut,
 après approbation du Conseil, des accords aux fins de consultations et de coopération avec les organisations internationales et les organisations non gouvernementales
@@ -4345,35 +4339,32 @@ qui relèvent de leur compétence particulière et se rapportent aux travaux de
 l’Autorité.
 
 Sous-section E
-Art. 170
-
 L’Entreprise
+Art. 170
 
 L’Entreprise
 
 1. L’Entreprise est l’organe de l’Autorité qui mène des activités dans la Zone directement en application de l’art. 153, par. 2, let. a), ainsi que des activités de transport,
 de traitement et de commercialisation des minéraux tirés de la Zone.
 2. Dans le cadre de l’Autorité, personne juridique internationale, l’Entreprise a la
-capacité juridique prévue à l’annexe IV. L’Entreprise agit conformément à la
-Convention et aux règles, règlements et procédures de l’Autorité, ainsi qu’à la
-politique générale arrêtée par l’Assemblée, et elle observe les directives du Conseil
-et est soumise à son contrôle.
+capacité juridique prévue à l’annexe IV. L’Entreprise agit conformément à la Con74
+
+Droit de la mer. Conv. des Nations Unies
+
+0.747.305.15
+
+vention et aux règles, règlements et procédures de l’Autorité, ainsi qu’à la politique
+générale arrêtée par l’Assemblée, et elle observe les directives du Conseil et est
+soumise à son contrôle.
 3. L’Entreprise a son établissement principal au siège de l’Autorité.
 4. L’Entreprise est dotée, conformément à l’art. 173, par. 2, et à l’art. 11 de l’annexe
 IV, des ressources financières dont elle a besoin pour exercer ses fonctions, et elle
 dispose des techniques qui lui sont transférées en application de l’art. 144 et des
 autres dispositions pertinentes de la Convention.
 
-75
-
-0.747.305.15
-
-Navigation
-
 Sous-section F
-Art. 171
-
 Organisation financière de l’Autorité
+Art. 171
 
 Ressources financières de l’Autorité
 
@@ -4428,6 +4419,12 @@ a)
 
 être partagés conformément à l’art. 140 et à l’art. 160, par. 2, let. g);
 
+75
+
+0.747.305.15
+
+Navigation
+
 b)
 
 servir à doter l’Entreprise des ressources financières visées à l’art. 170,
@@ -4445,13 +4442,6 @@ Capacité de l’Autorité de contracter des emprunts
 1. L’Autorité a la capacité de contracter des emprunts.
 2. L’Assemblée fixe les limites de cette capacité dans le règlement financier adopté
 en application de l’art. 160, par. 2, let. f).
-
-76
-
-Droit de la mer. Conv. des Nations Unies
-
-0.747.305.15
-
 3. Le Conseil exerce cette capacité.
 4. Les Etats Parties ne sont pas responsables des dettes de l’Autorité.
 Art. 175
@@ -4462,9 +4452,8 @@ Les rapports, livres et comptes de l’Autorité, y compris ses Etats financiers
 sont vérifiés chaque année par un contrôleur indépendant, nommé par l’Assemblée.
 
 Sous-section G
-Art. 176
-
 Statut juridique, privilèges et immunités
+Art. 176
 
 Statut juridique
 
@@ -4490,7 +4479,14 @@ Exemption de perquisition et de toute autre forme de contrainte
 Les biens et les avoirs de l’Autorité, où qu’ils se trouvent et quel qu’en soit le détenteur, sont exempts de perquisition, réquisition, confiscation, expropriation et de toute
 autre forme de contrainte procédant d’une mesure du pouvoir exécutif ou du pouvoir
 législatif.
+
+76
+
+Droit de la mer. Conv. des Nations Unies
+
 Art. 180
+
+0.747.305.15
 
 Exemption de tout contrôle, restriction, réglementation ou moratoire
 
@@ -4503,13 +4499,6 @@ Archives et communications officielles de l’Autorité
 2. Les données qui sont propriété industrielle, les renseignements couverts par le
 secret industriel et les informations analogues, ainsi que les dossiers du personnel,
 ne doivent pas être conservés dans des archives accessibles au public.
-
-77
-
-0.747.305.15
-
-Navigation
-
 3. Chaque Etat Partie accorde à l’Autorité, pour ses communications officielles, un
 traitement au moins aussi favorable que celui qu’il accorde aux autres organisations
 internationales.
@@ -4549,18 +4538,18 @@ Parties prennent, autant que possible, les mesures appropriées pour accorder
 l’exemption de ces impôts, taxes ou droits ou pour en assurer le remboursement. Les
 biens importés ou achetés sous le régime d’exemption prévu au présent article ne
 doivent être ni vendus ni aliénés d’une autre manière sur le territoire de l’Etat Partie
+77
+
+0.747.305.15
+
+Navigation
+
 qui a accordé l’exemption, à moins que ce ne soit à des conditions convenues avec
 cet Etat.
 3. Les Etats Parties ne perçoivent aucun impôt prenant directement ou indirectement
 pour base les traitements, émoluments et autres sommes versés par l’Autorité au
 Secrétaire général et aux membres du personnel de l’Autorité, ainsi qu’aux experts
 qui accomplissent des missions pour l’Autorité, à moins qu’ils ne soient leurs ressortissants.
-
-78
-
-Droit de la mer. Conv. des Nations Unies
-
-0.747.305.15
 
 Sous-section H
 Suspension de l’exercice des droits et privilèges des membres
@@ -4573,8 +4562,8 @@ participer aux votes si le montant de ses arriérés est égal ou supérieur aux
 néanmoins autoriser cet Etat à participer aux votes si elle constate que le manquement est dû à des circonstances indépendantes de sa volonté.
 Art. 185
 
-Suspension de l’exercice des droits et privilèges inhérents
-à la qualité de membre
+Suspension de l’exercice des droits et privilèges inhérents à la
+qualité de membre
 
 1. Un Etat Partie qui a enfreint gravement et de façon persistante la présente partie
 peut, sur recommandation du Conseil, être suspendu de l’exercice des droits et
@@ -4603,6 +4592,12 @@ aux fonds marins
 La Chambre pour le règlement des différends relatifs aux fonds marins a compétence, en vertu de la présente partie et des annexes qui s’y rapportent, pour connaître
 des catégories suivantes des différends portant sur des activités menées dans la
 Zone:
+78
+
+Droit de la mer. Conv. des Nations Unies
+
+0.747.305.15
+
 a)
 
 différends entre Etats Parties relatifs à l’interprétation ou à l’application de
@@ -4614,15 +4609,7 @@ différends entre un Etat Partie et l’Autorité relatifs à:
 i) des actes ou omissions de l’Autorité ou d’un Etat Partie dont il est allégué qu’ils contreviennent aux dispositions de la présente partie ou des
 annexes qui s’y rapportent ou à des règles, règlements ou procédures
 adoptés par l’Autorité conformément à ces dispositions, ou
-
-79
-
-0.747.305.15
-ii)
-
-Navigation
-
-des actes de l’Autorité dont il est allégué qu’ils excèdent sa compétence
+ii) des actes de l’Autorité dont il est allégué qu’ils excèdent sa compétence
 ou constituent un détournement de pouvoir;
 
 c)
@@ -4636,8 +4623,7 @@ atteinte à ses intérêts légitimes;
 
 d)
 
-différends entre l’Autorité et un demandeur qui est patronné par un Etat
-conformément à l’art. 153, par. 2, let. b), et qui a satisfait aux conditions
+différends entre l’Autorité et un demandeur qui est patronné par un Etat conformément à l’art. 153, par. 2, let. b), et qui a satisfait aux conditions
 stipulées à l’art. 4, par. 6, et à l’art. 13, par. 2, de l’annexe III, relatifs à un
 refus de contracter ou à une question juridique surgissant lors de la négociation du contrat;
 
@@ -4654,9 +4640,9 @@ tout autre différend pour lequel la compétence de la Chambre est expressément
 Art. 188
 
 Soumission des différends à une chambre spéciale du Tribunal
-international du droit de la mer ou à une chambre ad hoc
-de la Chambre pour le règlement des différends relatifs aux fonds
-marins ou à un arbitrage commercial obligatoire
+international du droit de la mer ou à une chambre ad hoc de la
+Chambre pour le règlement des différends relatifs aux fonds marins
+ou à un arbitrage commercial obligatoire
 
 1. Les différends entre Etats Parties visés à l’art. 187, let. a), peuvent être soumis:
 a)
@@ -4674,18 +4660,17 @@ Les différends relatifs à l’interprétation ou à l’application d’un con
 à l’art. 187, let. c), i), sont soumis, à la demande de toute partie au différend,
 à un arbitrage commercial obligatoire, à moins que les parties au différend
 n’en conviennent autrement. Le tribunal arbitral commercial saisi d’un tel
+79
+
+0.747.305.15
+
+Navigation
+
 différend n’a pas compétence pour se prononcer sur un point d’interprétation
 de la Convention. Si le différend comporte un point d’interprétation de la
 partie XI et des annexes qui s’y rapportent au sujet des activités menées dans
 la Zone, ce point est renvoyé pour décision à la Chambre pour le règlement
 des différends relatifs aux fonds marins.
-
-80
-
-Droit de la mer. Conv. des Nations Unies
-
-0.747.305.15
-
 b)
 
 Si, au début ou au cours d’une telle procédure d’arbitrage, le tribunal arbitral
@@ -4731,14 +4716,15 @@ visé à l’art. 187 reçoit notification du différend et a le droit de partic
 2. Lorsqu’une action est intentée contre un Etat Partie par une personne physique ou
 morale patronnée par un autre Etat Partie pour un différend visé à l’art. 187, let. c),
 l’Etat défendeur peut demander à l’Etat qui patronne cette personne de comparaître
-au nom de celle-ci. A défaut de comparaître, l’Etat défendeur peut se faire représenter par une personne morale possédant sa nationalité.
 
-81
+80
+
+Droit de la mer. Conv. des Nations Unies
 
 0.747.305.15
-Art. 191
 
-Navigation
+au nom de celle-ci. A défaut de comparaître, l’Etat défendeur peut se faire représenter par une personne morale possédant sa nationalité.
+Art. 191
 
 Avis consultatifs
 
@@ -4748,9 +4734,11 @@ juridiques qui se posent dans le cadre de leur activité. Ces avis sont donnés 
 plus brefs délais.
 
 Partie XII
-Protection et préservation du milieu marin
 Section 1
+
+Protection et préservation du milieu marin
 Dispositions générales
+
 Art. 192
 
 Obligation d’ordre général
@@ -4765,8 +4753,8 @@ politique en matière d’environnement et conformément à leur obligation de p
 et de préserver le milieu marin.
 Art. 194
 
-Mesures visant à prévenir, réduire et maîtriser la pollution
-du milieu marin
+Mesures visant à prévenir, réduire et maîtriser la pollution du
+milieu marin
 
 1. Les Etats prennent, séparément ou conjointement selon qu’il convient, toutes les
 mesures compatibles avec la Convention qui sont nécessaires pour prévenir, réduire
@@ -4783,22 +4771,21 @@ sources de pollution du milieu marin. Elles comprennent notamment les mesures
 tendant à limiter autant que possible:
 a)
 
-82
-
 l’évacuation de substances toxiques, nuisibles ou nocives, en particulier de
 substances non dégradables, à partir de sources telluriques, depuis ou à travers l’atmosphère ou par immersion;
-
-Droit de la mer. Conv. des Nations Unies
-
-0.747.305.15
 
 b)
 
 la pollution par les navires, en particulier les mesures visant à prévenir les
-accidents et à faire face aux cas d’urgence, à assurer la sécurité des opérations en mer, à prévenir les rejets, qu’ils soient intentionnels ou non, et à
+accidents et à faire face aux cas d’urgence, à assurer la sécurité des opéra81
+
+0.747.305.15
+
+Navigation
+
+tions en mer, à prévenir les rejets, qu’ils soient intentionnels ou non, et à
 réglementer la conception, la construction, l’armement et l’exploitation des
 navires;
-
 c)
 
 la pollution provenant des installations ou engins utilisés pour l’exploration
@@ -4822,8 +4809,8 @@ l’habitat des espèces et autres organismes marins en régression, menacés ou
 d’extinction.
 Art. 195
 
-Obligation de ne pas déplacer le préjudice ou les risques
-et de ne pas remplacer un type de pollution par un autre
+Obligation de ne pas déplacer le préjudice ou les risques et de ne pas
+remplacer un type de pollution par un autre
 
 Lorsqu’ils prennent des mesures pour prévenir, réduire et maîtriser la pollution du
 milieu marin, les Etats agissent de manière à ne pas déplacer, directement ou indirectement, le préjudice ou les risques d’une zone dans une autre et à ne pas remplacer un type de pollution par un autre.
@@ -4839,11 +4826,9 @@ provoquer des changements considérables et nuisibles.
 relative aux mesures visant à prévenir, réduire et maîtriser la pollution du milieu
 marin.
 
-83
+82
 
-0.747.305.15
-
-Navigation
+Droit de la mer. Conv. des Nations Unies
 
 Section 2
 
@@ -4852,6 +4837,8 @@ Coopération mondiale et régionale
 Art. 197
 
 Coopération au plan mondial ou régional
+
+0.747.305.15
 
 Les Etats coopèrent au plan mondial et, le cas échéant, au plan régional, directement
 ou par l’intermédiaire des organisations internationales compétentes, à la formulation et à l’élaboration de règles et de normes, ainsi que de pratiques et procédures
@@ -4873,12 +4860,12 @@ Plans d’urgence contre la pollution
 Dans les cas visés à l’art. 198, les Etats dans la zone affectée, selon leurs capacités,
 et les organisations internationales compétentes coopèrent, dans toute la mesure du
 possible, en vue d’éliminer les effets de la pollution et de prévenir ou réduire à un
-minimum les dommages. A cette fin, les Etats doivent élaborer et promouvoir
-conjointement des plans d’urgence pour faire face aux incidents entraînant la pollution du milieu marin.
+minimum les dommages. A cette fin, les Etats doivent élaborer et promouvoir conjointement des plans d’urgence pour faire face aux incidents entraînant la pollution
+du milieu marin.
 Art. 200
 
-Etudes, programmes de recherche et échange de renseignements
-et de données
+Etudes, programmes de recherche et échange de renseignements et
+de données
 
 Les Etats coopèrent, directement ou par l’intermédiaire des organisations internationales compétentes, en vue de promouvoir des études, entreprendre des programmes
 de recherche scientifique et encourager l’échange de renseignements et de données
@@ -4894,11 +4881,11 @@ les Etats coopèrent, directement ou par l’intermédiaire des organisations in
 formulation et l’élaboration de règles et de normes, ainsi que de pratiques et procédures recommandées visant à prévenir, réduire et maîtriser la pollution du milieu
 marin.
 
-84
-
-Droit de la mer. Conv. des Nations Unies
+83
 
 0.747.305.15
+
+Navigation
 
 Section 3
 
@@ -4906,8 +4893,8 @@ Assistance technique
 
 Art. 202
 
-Assistance aux Etats en développement dans les domaines
-de la science et de la technique
+Assistance aux Etats en développement dans les domaines de la
+science et de la technique
 
 Les Etats, agissant directement ou par l’intermédiaire des organisations internationales compétentes, doivent:
 a)
@@ -4966,11 +4953,11 @@ internationales compétentes, d’observer, mesurer, évaluer et analyser, par d
 méthodes scientifiques reconnues, les risques de pollution du milieu marin ou les
 effets de cette pollution.
 
-85
+84
+
+Droit de la mer. Conv. des Nations Unies
 
 0.747.305.15
-
-Navigation
 
 2. En particulier, ils surveillent constamment les effets de toutes les activités qu’ils
 autorisent ou auxquelles ils se livrent afin de déterminer si ces activités risquent de
@@ -5014,15 +5001,15 @@ des particularités régionales, de la capacité économique des Etats en dével
 et des exigences de leur développement économique. Ces règles et ces normes, ainsi
 que ces pratiques et procédures recommandées, sont réexaminées de temps à autre,
 selon qu’il est nécessaire.
+5. Les lois, règlements et mesures, ainsi que les règles et les normes et les pratiques
+et procédures recommandées, visés aux par. 1, 2 et 4, comprennent des mesures
 
-86
-
-Droit de la mer. Conv. des Nations Unies
+85
 
 0.747.305.15
 
-5. Les lois, règlements et mesures, ainsi que les règles et les normes et les pratiques
-et procédures recommandées, visés aux par. 1, 2 et 4, comprennent des mesures
+Navigation
+
 tendant à limiter autant que possible l’évacuation dans le milieu marin de substances
 toxiques, nuisibles ou nocives, en particulier de substances non dégradables.
 Art. 208
@@ -5058,19 +5045,20 @@ ouvrages ou autres engins, battant leur pavillon, immatriculés sur leur territo
 relevant de leur autorité, selon le cas; ces lois et règlements ne doivent pas être
 moins efficaces que les règles, règlements et procédures internationaux visés au
 par. 1.
-
-87
-
-0.747.305.15
 Art. 210
-
-Navigation
 
 Pollution par immersion
 
 1. Les Etats adoptent dès lois et règlements afin de prévenir, réduire et maîtriser la
 pollution du milieu marin par immersion.
 2. Les Etats prennent toutes autres mesures qui peuvent être nécessaires pour prévenir, réduire et maîtriser cette pollution.
+
+86
+
+Droit de la mer. Conv. des Nations Unies
+
+0.747.305.15
+
 3. Ces lois, règlements et mesures garantissent que nulle immersion ne peut se faire
 sans l’autorisation des autorités compétentes des Etats.
 4. Les Etats, agissant en particulier par l’intermédiaire des organisations internationales compétentes ou d’une conférence diplomatique, s’efforcent d’adopter au plan
@@ -5107,17 +5095,18 @@ marin, imposent aux navires étrangers des conditions particulières pour l’en
 leurs ports ou leurs eaux intérieures ou l’utilisation de leurs installations terminales
 au large, donnent la publicité voulue à ces conditions et les communiquent à l’organisation internationale compétente. Lorsque, en vue d’harmoniser la politique suivie
 en la matière, deux ou plusieurs Etats côtiers imposent de telles conditions sous une
-forme identique, il est indiqué dans la communication quels sont les Etats qui par88
-
-Droit de la mer. Conv. des Nations Unies
-
-0.747.305.15
-
-ticipent à de tels arrangements. Tout Etat exige du capitaine d’un navire battant son
+forme identique, il est indiqué dans la communication quels sont les Etats qui participent à de tels arrangements. Tout Etat exige du capitaine d’un navire battant son
 pavillon ou immatriculé par lui, lorsque ce navire se trouve dans la mer territoriale
 d’un Etat participant à ces arrangements conjoints, qu’il fournisse à la demande de
 cet Etat des renseignements indiquant s’il se dirige vers un Etat de la même région
 qui participe à ces arrangements et, dans l’affirmative, de préciser si le navire satisfait aux conditions imposées par cet Etat concernant l’entrée dans ses ports. Le
+
+87
+
+0.747.305.15
+
+Navigation
+
 présent article s’applique sans préjudice de la continuation de l’exercice par un
 navire de son droit de passage inoffensif ou de l’application de l’art. 25, par. 2.
 4. Les Etats côtiers peuvent, dans l’exercice de leur souveraineté sur leur mer territoriale, adopter des lois et règlements pour prévenir, réduire et maîtriser la pollution
@@ -5154,12 +5143,7 @@ b)
 
 L’Etat côtier publie les limites de ces Zones particulières et clairement définies.
 
-89
-
-0.747.305.15
 c)
-
-Navigation
 
 Lorsqu’il fait la communication précitée, l’Etat côtier indique parallèlement
 à l’organisation s’il a l’intention d’adopter pour la Zone qui en fait l’objet
@@ -5169,9 +5153,15 @@ porter sur les rejets ou sur les pratiques de navigation, mais n’obligent pas
 les navires étrangers à respecter d’autres normes en matière de conception,
 de construction et d’armement que les règles et les normes internationales
 généralement acceptées; ils deviennent applicables aux navires étrangers à
+
+88
+
+Droit de la mer. Conv. des Nations Unies
+
+0.747.305.15
+
 l’expiration d’un délai de quinze mois à compter de la date de la communication à l’organisation, sous réserve que celle-ci les approuve dans un délai
 de douze mois à compter de cette date.
-
 7. Les règles et normes internationales visées dans le présent article devraient
 prévoir, entre autres, l’obligation de notifier sans délai aux Etats côtiers dont le
 littoral ou les intérêts connexes risquent d’être affectés, les accidents de mer,
@@ -5203,14 +5193,7 @@ l’art. 207; ils adoptent les lois et règlements et prennent les autres mesure
 l’intermédiaire des organisations internationales compétentes ou d’une conférence
 diplomatique, afin de prévenir, réduire et maîtriser la pollution du milieu marin
 d’origine tellurique.
-
-90
-
-Droit de la mer. Conv. des Nations Unies
-
 Art. 214
-
-0.747.305.15
 
 Mise en application de la réglementation concernant la pollution
 résultant d’activités relatives aux fonds marins
@@ -5222,10 +5205,15 @@ diplomatique, afin de prévenir, réduire et maîtriser la pollution du milieu m
 résulte directement ou indirectement des activités relatives aux fonds marins et
 relevant de leur juridiction, ou qui provient d’îles artificielles, d’installations et
 d’ouvrages relevant de leur juridiction en vertu des art. 60 et 80.
+89
+
+0.747.305.15
 Art. 215
 
-Mise en application de la réglementation internationale relative
-à la pollution résultant d’activités menées dans la Zone
+Navigation
+
+Mise en application de la réglementation internationale relative à la
+pollution résultant d’activités menées dans la Zone
 
 La mise en application des règles, règlements et procédures internationaux établis
 conformément à la partie XI pour prévenir, réduire et maîtriser la pollution du milieu
@@ -5266,12 +5254,6 @@ marin par les navires et ils adoptent les lois et règlements et prennent les me
 nécessaires pour leur donner effet. L’Etat du pavillon veille à ce que ces règles,
 normes, lois et règlements soient effectivement appliqués, quel que soit le lieu de
 l’infraction.
-91
-
-0.747.305.15
-
-Navigation
-
 2. Les Etats prennent en particulier les mesures appropriées pour interdire aux
 navires battant leur pavillon ou immatriculés par eux d’appareiller tant qu’ils ne se
 sont pas conformés aux règles et normes internationales visées au par. 1, y compris
@@ -5283,14 +5265,20 @@ pavillon soient inspectés périodiquement pour vérifier que les mentions port�
 les certificats sont conformes à l’Etat effectif du navire. Les autres Etats acceptent
 ces certificats comme preuve de l’Etat du navire et leur reconnaissent la même force
 qu’à ceux qu’ils délivrent, à moins qu’il n’y ait de sérieuses raisons de penser que
+90
+
+Droit de la mer. Conv. des Nations Unies
+
+0.747.305.15
+
 l’Etat du navire ne correspond pas, dans une mesure importante, aux mentions
 portées sur les certificats.
 4. Si un navire commet une infraction aux règles et normes établies par l’intermédiaire de l’organisation internationale compétente ou d’une conférence diplomatique générale, l’Etat du pavillon, sans préjudice des art. 218, 220 et 228, fait immédiatement procéder à une enquête et, le cas échéant, intente une action pour
 l’infraction présumée, quel que soit le lieu de cette infraction ou l’endroit où la
 pollution en résultant s’est produite ou a été constatée.
 5. Lorsqu’il enquête sur l’infraction, l’Etat du pavillon peut demander l’assistance
-de tout autre Etat dont la coopération pourrait être utile pour élucider les circonstances de l’affaire, les Etats s’efforcent de répondre aux demandes appropriées de l’Etat
-du pavillon.
+de tout autre Etat dont la coopération pourrait être utile pour élucider les circonstances de l’affaire, les Etats s’efforcent de répondre aux demandes appropriées de
+l’Etat du pavillon.
 6. Les Etats, sur demande écrite d’un Etat, enquêtent sur toute infraction qui aurait
 été commise par les navires battant leur pavillon. L’Etat du pavillon engage sans
 retard, conformément à son droit interne, des poursuites du chef de l’infraction
@@ -5311,24 +5299,24 @@ intérieures, de sa mer territoriale ou de sa Zone économique exclusive par le 
 en infraction aux règles et normes internationales applicables établies par
 l’intermédiaire de l’organisation internationale compétente ou d’une conférence
 diplomatique générale.
-
-92
-
-Droit de la mer. Conv. des Nations Unies
-
-0.747.305.15
-
 2. L’Etat du port n’intente pas d’action en vertu du par. 1 pour une infraction du fait
-de rejets effectués dans les eaux intérieures, la mer territoriale ou la Zone économique exclusive d’un autre Etat, sauf si ces rejets ont entraîné ou risquent d’entraîner la
-pollution de ses eaux intérieures, de sa mer territoriale ou de sa Zone économique
-exclusive, ou si l’autre Etat, l’Etat du pavillon ou un Etat qui a subi ou risque de
-subir des dommages du fait de ces rejets, le demande.
+de rejets effectués dans les eaux intérieures, la mer territoriale ou la Zone économique exclusive d’un autre Etat, sauf si ces rejets ont entraîné ou risquent
+d’entraîner la pollution de ses eaux intérieures, de sa mer territoriale ou de sa Zone
+économique exclusive, ou si l’autre Etat, l’Etat du pavillon ou un Etat qui a subi ou
+risque de subir des dommages du fait de ces rejets, le demande.
 3. Lorsqu’un navire se trouve volontairement dans un port ou à une installation
 terminale au large, l’Etat du port s’efforce de faire droit aux demandes d’enquête de
 tout autre Etat au sujet de rejets susceptibles de constituer l’infraction visée au par. 1
 qui auraient été effectués dans les eaux intérieures, la mer territoriale ou la zone
 économique exclusive de l’Etat demandeur, et qui auraient pollué ou risqueraient de
 polluer ces zones. L’Etat du port s’efforce également de faire droit aux demandes
+
+91
+
+0.747.305.15
+
+Navigation
+
 d’enquête de l’Etat du pavillon au sujet de telles infractions, où que celles-ci puissent avoir été commises.
 4. Le dossier de l’enquête effectuée par l’Etat du port en application du présent
 article est transmis, sur leur demande, à l’Etat du pavillon ou à l’Etat côtier. Toute
@@ -5362,30 +5350,31 @@ mer territoriale ou sa zone économique exclusive.
 mer territoriale a enfreint, lors de son passage, des lois et règlements qu’il a adoptés
 en conformité de la Convention ou des règles et normes internationales applicables
 visant à prévenir, réduire et maîtriser la pollution par les navires, il peut procéder,
-93
-
-0.747.305.15
-
-Navigation
-
 sans préjudice de l’application des dispositions pertinentes de la section 3 de la
 partie II, à l’inspection matérielle du navire pour établir l’infraction et, lorsque les
 éléments de preuve le justifient, intenter une action et notamment ordonner
 l’immobilisation du navire conformément à son droit interne, sous réserve de la
 section 7.
 3. Lorsqu’un Etat a de sérieuses raisons de penser qu’un navire naviguant dans sa
-zone économique exclusive ou sa mer territoriale a commis, dans la zone économique exclusive, une infraction aux règles et normes internationales applicables visant
-à prévenir, réduire et maîtriser la pollution par les navires ou aux lois et règlements
-qu’il a adoptés conformément à ces règles et normes internationales et leur donnant
-effet, cet Etat peut demander au navire de fournir des renseignements concernant son
-identité et son port d’immatriculation, son dernier et son prochain port d’escale et
-autres renseignements pertinents requis pour établir si une infraction a été commise.
+zone économique exclusive ou sa mer territoriale a commis, dans la zone économique exclusive, une infraction aux règles et normes internationales applicables
+visant à prévenir, réduire et maîtriser la pollution par les navires ou aux lois et
+règlements qu’il a adoptés conformément à ces règles et normes internationales et
+leur donnant effet, cet Etat peut demander au navire de fournir des renseignements
+concernant son identité et son port d’immatriculation, son dernier et son prochain
+92
+
+Droit de la mer. Conv. des Nations Unies
+
+0.747.305.15
+
+port d’escale et autres renseignements pertinents requis pour établir si une infraction
+a été commise.
 4. Les Etats adoptent les lois et règlements et prennent les mesures nécessaires pour
 que les navires battant leur pavillon fassent droit aux demandes de renseignements
 visées au par. 3.
 5. Lorsqu’un Etat a de sérieuses raisons de penser qu’un navire naviguant dans sa
-zone économique exclusive ou sa mer territoriale a commis, dans la zone économique exclusive, une infraction visée au par. 3 entraînant des rejets importants dans le
-milieu marin qui ont causé ou risquent d’y causer une pollution notable, il peut
+zone économique exclusive ou sa mer territoriale a commis, dans la zone économique exclusive, une infraction visée au par. 3 entraînant des rejets importants dans
+le milieu marin qui ont causé ou risquent d’y causer une pollution notable, il peut
 procéder à l’inspection matérielle du navire pour déterminer s’il y a eu infraction, si
 le navire a refusé de donner des renseignements ou si les renseignements fournis
 sont en contradiction flagrante avec les faits, et si les circonstances de l’affaire
@@ -5400,14 +5389,7 @@ versement d’une caution ou le dépôt d’une autre garantie financière appro
 l’Etat côtier, s’il est lié par ces procédures, autorise le navire à poursuivre sa route.
 8. Les par. 3, 4, 5, 6 et 7 s’appliquent également aux lois et règlements nationaux
 adoptés en vertu de l’art. 211, par. 6.
-
-94
-
-Droit de la mer. Conv. des Nations Unies
-
 Art. 221
-
-0.747.305.15
 
 Mesures visant à empêcher la pollution à la suite d’un accident
 de mer
@@ -5422,7 +5404,13 @@ peut raisonnablement attendre des conséquences préjudiciables.
 2. Aux fins du présent article, on entend par «accident de mer» un abordage,
 échouement ou autre incident de navigation ou événement survenu à bord ou à
 l’extérieur d’un navire entraînant des dommages matériels ou une menace imminente de dommages matériels pour un navire ou sa cargaison.
+
+93
+
+0.747.305.15
 Art. 222
+
+Navigation
 
 Mise en application de la réglementation relative à la pollution
 d’origine atmosphérique ou transatmosphérique
@@ -5433,8 +5421,7 @@ Etats assurent l’application des lois et règlements qu’ils ont adoptés con
 l’art. 212, par. 1, et à d’autres dispositions de la Convention et adoptent des lois et
 règlements et prennent d’autres mesures pour donner effet aux règles et normes
 internationales applicables établies par l’intermédiaire des organisations internationales compétentes ou d’une conférence diplomatique afin de prévenir, réduire et
-maîtriser la pollution du milieu marin d’origine atmosphérique ou transatmosphérique, conformément à toutes les règles et normes internationales pertinentes relatives
-à la sécurité de la navigation aérienne.
+maîtriser la pollution du milieu marin d’origine atmosphérique ou transatmosphérique, conformément à toutes les règles et normes internationales pertinentes relatives à la sécurité de la navigation aérienne.
 
 Section 7
 
@@ -5450,13 +5437,7 @@ par les autorités d’un autre Etat ou par l’organisation internationale comp
 facilitent la participation aux débats de représentants officiels de cette organisation,
 de l’Etat du pavillon ou de tout Etat touché par la pollution résultant de toute infraction. Les représentants officiels participant à ces débats ont les droits et obligations
 prévus par le droit interne ou le droit international.
-
-95
-
-0.747.305.15
 Art. 224
-
-Navigation
 
 Exercice des pouvoirs de police
 
@@ -5475,15 +5456,21 @@ des navires étrangers, les Etats ne doivent pas mettre en danger la sécurité 
 navigation, ni faire courir aucun risque à un navire ou le conduire à un port ou lieu
 de mouillage dangereux ni non plus faire courir de risque excessif au milieu marin.
 Art. 226
+1. a)
+
+94
 
 Enquêtes dont peuvent faire l’objet les navires étrangers
-
-1. a)
 
 Les Etats ne retiennent pas un navire étranger plus longtemps qu’il n’est
 indispensable aux fins des enquêtes prévues aux art. 216, 218 et 220.
 L’inspection matérielle d’un navire étranger doit être limitée à l’examen des
 certificats, registres ou autres documents dont le navire est tenu d’être muni
+
+Droit de la mer. Conv. des Nations Unies
+
+0.747.305.15
+
 en vertu des règles et normes internationales généralement acceptées, ou de
 tous documents similaires; il ne peut être entrepris d’inspection matérielle
 plus poussée du navire qu’à la suite de cet examen et uniquement si:
@@ -5493,11 +5480,11 @@ les documents;
 ii) la teneur de ces documents ne suffit pas pour confirmer ou vérifier
 l’infraction présumée;
 iii) le navire n’est pas muni de certificats et documents valables.
-
 b)
 
 Lorsqu’il ressort de l’enquête qu’il y a eu infraction aux lois et règlements
-applicables ou aux règles et normes internationales visant à protéger et préserver le milieu marin, il est procédé sans délai à la mainlevée de l’immobilisation du navire, après l’accomplissement de formalités raisonnables, telles que le dépôt d’une caution ou d’une autre garantie financière.
+applicables ou aux règles et normes internationales visant à protéger et préserver le milieu marin, il est procédé sans délai à la mainlevée de l’immobilisation du navire, après l’accomplissement de formalités raisonnables,
+telles que le dépôt d’une caution ou d’une autre garantie financière.
 
 c)
 
@@ -5511,14 +5498,7 @@ sans retard et peut demander cette mainlevée conformément à la partie XV.
 
 2. Les Etats coopèrent à l’élaboration de procédures visant à éviter toute inspection
 matérielle superflue de navires en mer.
-
-96
-
-Droit de la mer. Conv. des Nations Unies
-
 Art. 227
-
-0.747.305.15
 
 Non-discrimination à l’encontre des navires étrangers
 
@@ -5538,6 +5518,12 @@ celle-ci ne porte sur un cas de dommage grave causé à l’Etat côtier ou que 
 pavillon en question ait à plusieurs reprises manqué à son obligation d’assurer
 l’application effective des règles et normes internationales en vigueur à la suite
 d’infractions commises par ses navires. L’Etat du pavillon qui a demandé la suspension des poursuites conformément au présent article remet en temps voulu au premier Etat un dossier complet de l’affaire et les minutes du procès. Lorsque les tribunaux de l’Etat du pavillon ont rendu leur jugement, il est mis fin aux poursuites.
+95
+
+0.747.305.15
+
+Navigation
+
 Après règlement des frais de procédure, toute caution ou autre garantie financière
 déposée à l’occasion de ces poursuites est restituée par l’Etat côtier.
 2. Il ne peut être engagé de poursuites à l’encontre des navires étrangers après
@@ -5562,13 +5548,6 @@ Peines pécuniaires et respect des droits reconnus de l’accusé
 règlements nationaux ou aux règles et normes internationales applicables visant à
 prévenir, réduire et maîtriser la pollution du milieu marin, qui ont été commises par
 des navires étrangers au-delà de la mer territoriale.
-
-97
-
-0.747.305.15
-
-Navigation
-
 2. Seules des peines pécuniaires peuvent être infligées en cas d’infraction aux lois et
 règlements nationaux ou aux règles et normes internationales applicables visant à
 prévenir, réduire et maîtriser la pollution du milieu marin, qui ont été commises par
@@ -5596,6 +5575,12 @@ Responsabilité des Etats du fait des mesures de mise en application
 Les Etats sont responsables des pertes ou dommages qui leur sont imputables à la
 suite de mesures prises en application de la section 6, lorsque ces mesures sont
 illicites ou vont au-delà de celles qui sont raisonnablement nécessaires, eu égard aux
+96
+
+Droit de la mer. Conv. des Nations Unies
+
+0.747.305.15
+
 renseignements disponibles. Les Etats prévoient des voies de recours devant leurs
 tribunaux pour les actions en réparation de ces pertes ou dommages.
 Art. 233
@@ -5622,12 +5607,6 @@ Les Etats côtiers ont le droit d’adopter et de faire appliquer des lois et r�
 non discriminatoires afin de prévenir, réduire et maîtriser la pollution du milieu
 marin par les navires dans les zones recouvertes par les glaces et comprises dans les
 limites de la zone économique exclusive, lorsque des conditions climatiques particulièrement rigoureuses et le fait que ces zones sont recouvertes par les glaces pendant
-98
-
-Droit de la mer. Conv. des Nations Unies
-
-0.747.305.15
-
 la majeure partie de l’année font obstacle à la navigation ou la rendent exceptionnellement dangereuse, et que la pollution du milieu marin risque de porter gravement
 atteinte à l’équilibre écologique ou de le perturber de façon irréversible. Ces lois et
 règlements tiennent dûment compte de la navigation, ainsi que de la protection et de
@@ -5652,6 +5631,12 @@ relevant de leur juridiction.
 le développement du droit international de la responsabilité en ce qui concerne
 l’évaluation et l’indemnisation des dommages et le règlement des différends en la
 matière, ainsi que, le cas échéant, l’élaboration de critères et de procédures pour le
+97
+
+0.747.305.15
+
+Navigation
+
 paiement d’indemnités adéquates, prévoyant, par exemple, une assurance obligatoire
 ou des fonds d’indemnisation.
 
@@ -5672,19 +5657,13 @@ n’affectant pas les opérations ou la capacité opérationnelle des navires ou
 lui appartenant ou exploités par lui de façon à ce que ceux-ci agissent, autant que
 faire se peut, d’une manière compatible avec la Convention.
 
-99
-
-0.747.305.15
-
-Navigation
-
 Section 11
-Obligations découlant d’autres conventions sur la protection
-et la préservation du milieu marin
+Obligations découlant d’autres conventions sur la protection et la
+préservation du milieu marin
 Art. 237
 
-Obligations découlant d’autres conventions sur la protection
-et la préservation du milieu marin
+Obligations découlant d’autres conventions sur la protection et la
+préservation du milieu marin
 
 1. La présente partie n’affecte pas les obligations particulières qui incombent aux
 Etats en vertu de conventions et d’accords spécifiques conclus antérieurement en
@@ -5695,8 +5674,7 @@ concerne la protection et la préservation du milieu marin en vertu de conventio
 spéciales d’une manière compatible avec les principes et objectifs généraux de la
 Convention.
 
-Partie XIII
-Recherche scientifique marine
+Partie XIII Recherche scientifique marine
 Section 1
 Dispositions générales
 Art. 238
@@ -5706,7 +5684,14 @@ Droit d’effectuer des recherches scientifiques marines
 Tous les Etats, quelle que soit leur situation géographique, ainsi que les organisations internationales compétentes ont le droit d’effectuer des recherches scientifiques
 marines, sous réserve des droits et obligations des autres Etats tels qu’ils sont définis
 dans la Convention.
+
+98
+
+Droit de la mer. Conv. des Nations Unies
+
 Art. 239
+
+0.747.305.15
 
 Obligation de favoriser la recherche scientifique marine
 
@@ -5733,13 +5718,7 @@ c)
 elle ne gêne pas de façon injustifiable les autres utilisations légitimes de la
 mer compatibles avec la Convention et elle est dûment prise en considération lors de ces utilisations;
 
-100
-
-Droit de la mer. Conv. des Nations Unies
-
 d)
-
-0.747.305.15
 
 elle est menée conformément à tous les règlements pertinents adoptés en
 application de la Convention, y compris ceux visant à protéger et à préserver
@@ -5747,8 +5726,8 @@ le milieu marin.
 
 Art. 241
 
-Non-reconnaissance de la recherche scientifique marine
-en tant que fondement juridique d’une revendication quelconque
+Non-reconnaissance de la recherche scientifique marine en tant que
+fondement juridique d’une revendication quelconque
 
 La recherche scientifique marine ne constitue le fondement juridique d’aucune
 revendication sur une partie quelconque du milieu marin ou de ses ressources.
@@ -5774,6 +5753,13 @@ Instauration de conditions favorables
 
 Les Etats et les organisations internationales compétentes coopèrent, par la conclusion d’accords bilatéraux et multilatéraux, pour créer des conditions favorables à la
 conduite de la recherche scientifique marine dans le milieu marin et unir les efforts
+
+99
+
+0.747.305.15
+
+Navigation
+
 des chercheurs qui étudient la nature des phénomènes et processus dont il est le lieu
 et leurs interactions.
 Art. 244
@@ -5790,11 +5776,6 @@ communication de données et d’informations scientifiques, et le transfert, en
 des recherches scientifiques marines, notamment au moyen de programmes visant à
 dispenser un enseignement et une formation appropriés à leur personnel technique et
 scientifique.
-101
-
-0.747.305.15
-
-Navigation
 
 Section 3
 Conduite de la recherche scientifique marine et action visant
@@ -5808,8 +5789,8 @@ territoriale. La recherche scientifique marine dans la mer territoriale n’est 
 qu’avec le consentement exprès de l’Etat côtier et dans les conditions fixées par lui.
 Art. 246
 
-Recherche scientifique marine dans la zone économique exclusive
-et sur le plateau continental
+Recherche scientifique marine dans la zone économique exclusive et
+sur le plateau continental
 
 1. Les Etats côtiers, dans l’exercice de leur juridiction, ont le droit de réglementer,
 d’autoriser et de mener des recherches scientifiques marines dans leur zone économique exclusive et sur leur plateau continental conformément aux dispositions
@@ -5823,6 +5804,12 @@ exclusive ou sur leur plateau continental conformément à la Convention, à des
 exclusivement pacifiques et en vue d’accroître les connaissances scientifiques sur le
 milieu marin dans l’intérêt de l’humanité tout entière. A cette fin, les Etats côtiers
 adoptent des règles et des procédures garantissant que leur consentement sera accordé dans des délais raisonnables et ne sera pas refusé abusivement.
+100
+
+Droit de la mer. Conv. des Nations Unies
+
+0.747.305.15
+
 4. Aux fins de l’application du par. 3, les circonstances peuvent être considérées
 comme normales même en l’absence de relations diplomatiques entre l’Etat côtier et
 l’Etat qui se propose d’effectuer des recherches.
@@ -5843,16 +5830,10 @@ c)
 
 si le projet prévoit la construction, l’exploitation ou l’utilisation des îles artificielles, installations et ouvrages visés aux art. 60 et 80;
 
-102
-
-Droit de la mer. Conv. des Nations Unies
-
 d)
 
-0.747.305.15
-
-si les renseignements communiqués quant à la nature et aux objectifs du projet en vertu de l’art. 248 sont inexacts ou si l’Etat ou l’organisation internationale compétente auteur du projet ne s’est pas acquitté d’obligations
-contractées vis-à-vis de l’Etat côtier concerné au titre d’un projet de recherche antérieur.
+si les renseignements communiqués quant à la nature et aux objectifs du projet en vertu de l’art. 248 sont inexacts ou si l’Etat ou l’organisation internationale compétente auteur du projet ne s’est pas acquitté d’obligations contractées vis-à-vis de l’Etat côtier concerné au titre d’un projet de recherche
+antérieur.
 
 6. Nonobstant le par. 5, les Etats côtiers ne peuvent pas exercer leur pouvoir discrétionnaire de refuser leur consentement en vertu de la let. a) de ce paragraphe, en ce
 qui concerne les projets de recherche scientifique marine devant être entrepris,
@@ -5867,15 +5848,21 @@ gêner de façon injustifiable les activités entreprises par les Etats côtiers
 l’exercice des droits souverains et de la juridiction que prévoit la Convention.
 Art. 247
 
-Projets de recherche réalisés par des organisations internationales
-ou sous leurs auspices
+Projets de recherche réalisés par des organisations internationales ou
+sous leurs auspices
 
 Un Etat côtier qui est membre d’une organisation internationale ou lié à une telle
 organisation par un accord bilatéral et dans la zone économique exclusive ou sur le
 plateau continental duquel cette organisation veut exécuter directement ou faire
 exécuter sous ses auspices un projet de recherche scientifique marine, est réputé
 avoir autorisé l’exécution du projet conformément aux spécifications convenues s’il
-a approuvé le projet détaillé lorsque l’organisation a pris la décision de l’entreprendre ou s’il est disposé à y participer et n’a émis aucune objection à l’expiration
+a approuvé le projet détaillé lorsque l’organisation a pris la décision de l’entre101
+
+0.747.305.15
+
+Navigation
+
+prendre ou s’il est disposé à y participer et n’a émis aucune objection à l’expiration
 d’un délai de quatre mois à compter du moment où notification du projet lui a été
 faite par l’organisation.
 Art. 248
@@ -5894,12 +5881,6 @@ b)
 
 la méthode et les moyens qui seront utilisés, en précisant le nom, le tonnage,
 le type et la catégorie des navires, et un descriptif du matériel scientifique;
-
-103
-
-0.747.305.15
-
-Navigation
 
 c)
 
@@ -5945,6 +5926,12 @@ s’engager à donner à l’Etat côtier, sur sa demande, accès à tous les é
 marine, ainsi qu’à lui fournir des données pouvant être reproduites et des
 échantillons pouvant être fractionnés sans que cela nuise à leur valeur scientifique;
 
+102
+
+Droit de la mer. Conv. des Nations Unies
+
+0.747.305.15
+
 d)
 
 fournir à l’Etat côtier, sur sa demande, une évaluation de ces données,
@@ -5964,12 +5951,6 @@ g)
 
 enlever les installations ou le matériel de recherche scientifique, une fois les
 recherches terminées, à moins qu’il n’en soit convenu autrement.
-
-104
-
-Droit de la mer. Conv. des Nations Unies
-
-0.747.305.15
 
 2. Le présent article s’applique sans préjudice des conditions fixées par les lois et
 règlements de l’Etat côtier en ce qui concerne l’exercice de son pouvoir discrétionnaire d’accorder ou de refuser son consentement en application de l’art. 246, par. 5,
@@ -6009,25 +5990,22 @@ c)
 
 qu’il a besoin d’un complément d’information à propos des renseignements
 ou des conditions visés aux art. 248 et 249; ou
+103
 
+0.747.305.15
 d)
+
+Navigation
 
 que des obligations découlant des conditions fixées à l’art. 249 pour un projet de recherche scientifique marine précédemment exécuté par cet Etat ou
 cette organisation n’ont pas été remplies.
 
 Art. 253
 
-Suspension ou cessation des travaux de recherche scientifique
-marine
+Suspension ou cessation des travaux de recherche
+scientifique marine
 
 1. L’Etat côtier a le droit d’exiger la suspension des travaux de recherche scientifique marine en cours dans sa zone économique exclusive ou sur son plateau continental:
-
-105
-
-0.747.305.15
-
-Navigation
-
 a)
 
 si ces travaux ne sont pas menés conformément aux renseignements communiqués en vertu de l’art. 248, sur lesquels l’Etat côtier s’est fondé pour
@@ -6061,6 +6039,13 @@ avisent les Etats voisins sans littoral et les Etats voisins géographiquement d
 2. Une fois que l’Etat côtier concerné a donné son consentement au projet, conformément à l’art. 246 et aux autres dispositions pertinentes de la Convention, les Etats
 et les organisations internationales compétentes qui entreprennent le projet fournissent aux Etats voisins sans littoral et aux Etats voisins géographiquement désavantagés, sur leur demande et selon qu’il convient, les renseignements spécifiés à
 l’art. 248 et à l’art. 249, par. 1, let. f).
+
+104
+
+Droit de la mer. Conv. des Nations Unies
+
+0.747.305.15
+
 3. Les Etats sans littoral et les Etats géographiquement désavantagés susvisés se
 voient accorder, sur leur demande, la possibilité de participer autant que faire se peut
 au projet de recherche scientifique marine envisagé par l’intermédiaire d’experts
@@ -6068,19 +6053,12 @@ qualifiés désignés par eux et non récusés par l’Etat côtier, selon les c
 l’Etat côtier et l’Etat ou les organisations internationales compétentes qui mènent les
 travaux de recherche scientifique marine sont convenus pour l’exécution du projet,
 en conformité de la Convention.
-
-106
-
-Droit de la mer. Conv. des Nations Unies
-
-0.747.305.15
-
 4. Les Etats et les organisations internationales compétentes visés au par. 1 fournissent, sur leur demande, aux Etats sans littoral et aux Etats géographiquement désavantagés susvisés les renseignements et l’assistance spécifiés à l’art. 249, par. 1,
 let. d), sous réserve du par. 2 du même article.
 Art. 255
 
-Mesures visant à faciliter la recherche scientifique marine
-et l’assistance aux navires de recherche
+Mesures visant à faciliter la recherche scientifique marine et
+l’assistance aux navires de recherche
 
 Les Etats s’efforcent d’adopter des règles, règlements et procédures raisonnables en
 vue d’encourager et de faciliter la recherche scientifique marine menée conformément à la Convention au-delà de leur mer territoriale et, si besoin est, de faciliter aux
@@ -6092,8 +6070,8 @@ Recherche scientifique marine dans la Zone
 Tous les Etats, quelle que soit leur situation géographique, ainsi que les organisations internationales compétentes, ont le droit d’effectuer des recherches scientifiques marines dans la Zone, conformément à la partie XI.
 Art. 257
 
-Recherche scientifique marine dans la colonne d’eau au-delà
-des limites de la zone économique exclusive
+Recherche scientifique marine dans la colonne d’eau au-delà des
+limites de la zone économique exclusive
 
 Tous les Etats, quelle que soit leur situation géographique, ainsi que les organisations internationales compétentes, ont le droit, conformément à la Convention,
 d’effectuer des recherches scientifiques marines dans la colonne d’eau au-delà des
@@ -6108,20 +6086,20 @@ Mise en place et utilisation
 La mise en place et l’utilisation d’installations ou de matériel de recherche scientifique de tout type dans une zone quelconque du milieu marin sont subordonnées aux
 mêmes conditions que celles prévues par la Convention pour la conduite de la
 recherche scientifique marine dans la zone considérée.
+
+105
+
+0.747.305.15
 Art. 259
+
+Navigation
 
 Régime juridique
 
 Les installations ou le matériel visés dans la présente section n’ont pas le statut
 d’îles. Elles n’ont pas de mer territoriale qui leur soit propre, et leur présence
 n’influe pas sur la délimitation de la mer territoriale, de la zone économique exclusive ou du plateau continental.
-
-107
-
-0.747.305.15
 Art. 260
-
-Navigation
 
 Zones de sécurité
 
@@ -6160,6 +6138,12 @@ de recherche scientifique marine menés par d’autres Etats, par des personnes 
 vertu de l’art. 235, des dommages causés par la pollution du milieu marin résultant
 de recherches scientifiques marines effectuées par eux ou pour leur compte.
 
+106
+
+Droit de la mer. Conv. des Nations Unies
+
+0.747.305.15
+
 Section 6
 
 Règlement des différends et mesures conservatoires
@@ -6171,14 +6155,7 @@ Règlement des différends
 Les différends relatifs à l’interprétation ou à l’application des dispositions de la
 Convention visant la recherche scientifique marine sont réglés conformément aux
 sections 2 et 3 de la partie XV.
-
-108
-
-Droit de la mer. Conv. des Nations Unies
-
 Art. 265
-
-0.747.305.15
 
 Mesures conservatoires
 
@@ -6187,8 +6164,7 @@ XV, l’Etat ou l’organisation internationale compétente autorisé à exécut
 de recherche scientifique marine ne permet pas d’entreprendre ou de poursuivre les
 recherches sans le consentement exprès de l’Etat côtier concerné.
 
-Partie XIV
-Développement et transfert des techniques marines
+Partie XIV Développement et transfert des techniques marines
 Section 1
 Dispositions générales
 Art. 266
@@ -6199,10 +6175,14 @@ Promotion du développement et du transfert des techniques marines
 compétentes, coopèrent, dans la mesure de leurs capacités, en vue de favoriser
 activement le développement et le transfert des sciences et techniques de la mer
 selon des modalités et à des conditions justes et raisonnables.
-2. Les Etats favorisent le développement de la capacité, dans le domaine des sciences et techniques marines, de ceux d’entre eux qui ont besoin et demandent à bénéficier d’une assistance technique dans ce domaine, notamment les Etats en développement, y compris les Etats sans littoral ou géographiquement désavantagés, en ce
-qui concerne l’exploration, l’exploitation, la conservation et la gestion des ressources de la mer, la protection et la préservation du milieu marin, la recherche scientifique marine et autres activités s’exerçant dans le milieu marin qui sont compatibles
-avec la Convention, en vue d’accélérer le progrès social et économique des Etats en
-développement.
+2. Les Etats favorisent le développement de la capacité, dans le domaine des
+sciences et techniques marines, de ceux d’entre eux qui ont besoin et demandent à
+bénéficier d’une assistance technique dans ce domaine, notamment les Etats en
+développement, y compris les Etats sans littoral ou géographiquement désavantagés,
+en ce qui concerne l’exploration, l’exploitation, la conservation et la gestion des
+ressources de la mer, la protection et la préservation du milieu marin, la recherche
+scientifique marine et autres activités s’exerçant dans le milieu marin qui sont compatibles avec la Convention, en vue d’accélérer le progrès social et économique des
+Etats en développement.
 3. Les Etats s’efforcent de favoriser l’instauration de conditions économiques et
 juridiques propices au transfert des techniques marines, sur une base équitable, au
 profit de toutes les parties concernées.
@@ -6212,7 +6192,13 @@ Protection des intérêts légitimes
 
 Les Etats, en favorisant la coopération en application de l’art. 266, tiennent dûment
 compte de tous les intérêts légitimes, ainsi que des droits et obligations des détenteurs, des fournisseurs et des acquéreurs de techniques marines.
+
+107
+
+0.747.305.15
 Art. 268
+
+Navigation
 
 Objectifs fondamentaux
 
@@ -6226,12 +6212,6 @@ pertinentes;
 b)
 
 le développement de techniques marines appropriées;
-
-109
-
-0.747.305.15
-
-Navigation
 
 c)
 
@@ -6284,6 +6264,10 @@ e)
 entreprendre des projets et promouvoir les entreprises conjointes et autres
 formes de coopération bilatérale et multilatérale.
 
+108
+
+Droit de la mer. Conv. des Nations Unies
+
 Section 2
 
 Coopération internationale
@@ -6292,20 +6276,15 @@ Art. 270
 
 Cadre de la coopération internationale
 
+0.747.305.15
+
 La coopération internationale pour le développement et le transfert des techniques
 marines s’exerce, lorsque cela est possible et approprié, aussi bien dans le cadre des
 programmes bilatéraux, régionaux et multilatéraux existants que dans le cadre de
 programmes élargis et de nouveaux programmes visant à faciliter la recherche
 scientifique marine et le transfert des techniques marines, en particulier dans de
 nouveaux domaines, et le financement international approprié de la recherche océanique et de la mise en valeur des océans.
-
-110
-
-Droit de la mer. Conv. des Nations Unies
-
 Art. 271
-
-0.747.305.15
 
 Principes directeurs, critères et normes
 
@@ -6345,21 +6324,21 @@ b)
 
 la documentation technique sur le matériel, les machines, les dispositifs et
 les procédés employés soit mise à la disposition de tous les Etats, notamment
+109
+
+0.747.305.15
+
+Navigation
+
 des Etats en développement qui ont besoin et demandent à bénéficier d’une
 assistance technique dans ce domaine;
-
 c)
 
 des dispositions appropriées soient prises en son sein pour faciliter l’acquisition par les Etats qui ont besoin et demandent à bénéficier d’une assistance
 technique dans le domaine des techniques marines, notamment les Etats en
 développement, et par leurs ressortissants, des connaissances et du savoirfaire nécessaires, y compris l’acquisition d’une formation professionnelle;
 
-111
-
-0.747.305.15
 d)
-
-Navigation
 
 les Etats qui ont besoin et demandent à bénéficier d’une assistance technique
 dans ce domaine, notamment les Etats en développement, reçoivent une
@@ -6367,8 +6346,8 @@ assistance pour l’acquisition de l’équipement, des procédés, du matériel
 du savoir-faire technique nécessaires, dans le cadre des arrangements financiers prévus dans la Convention.
 
 Section 3
-Centres nationaux et régionaux de recherche scientifique et
-technique marine
+Centres nationaux et régionaux de recherche scientifique
+et technique marine
 Art. 275
 
 Création de centres nationaux
@@ -6392,23 +6371,24 @@ marine, la création, notamment dans les Etats en développement, de centres ré
 techniques marines.
 2. Tous les Etats d’une même région coopèrent avec les centres régionaux pour
 mieux assurer la réalisation de leurs objectifs.
+
+110
+
+Droit de la mer. Conv. des Nations Unies
+
 Art. 277
+
+0.747.305.15
 
 Fonctions des centres régionaux
 
 Les centres régionaux, entre autres fonctions, sont chargés d’assurer:
 a)
 
-112
-
 des programmes de formation et d’enseignement à tous les niveaux dans
 divers domaines de la recherche scientifique et technique marine, en particulier la biologie marine, portant notamment sur la conservation et la gestion
 des ressources biologiques, l’océanographie, l’hydrographie, l’ingénierie,
 l’exploration géologique des fonds marins, l’extraction minière et les techniques de dessalement de l’eau;
-
-Droit de la mer. Conv. des Nations Unies
-
-0.747.305.15
 
 b)
 
@@ -6460,31 +6440,33 @@ partie XIII prennent toutes les mesures voulues pour s’acquitter directement o
 vertu de la présente partie.
 
 Partie XV
-Règlement des différends
 Section 1
+
+Règlement des différends
 Dispositions générales
+
 Art. 279
 
 Obligation de régler les différends par des moyens pacifiques
 
 Les Etats Parties règlent tout différend surgissant entre eux à propos de
 l’interprétation ou de l’application de la Convention par des moyens pacifiques
-conformément à l’art. 2, par. 3, de la Charte des Nations Unies et, à cette fin, doivent
-en rechercher la solution par les moyens indiqués à l’art. 33, par. 1, de la Charte.
 
-113
+111
 
 0.747.305.15
-Art. 280
 
 Navigation
+
+conformément à l’art. 2, par. 3, de la Charte des Nations Unies et, à cette fin, doivent
+en rechercher la solution par les moyens indiqués à l’art. 33, par. 1, de la Charte.
+Art. 280
 
 Règlement des différends par tout moyen pacifique choisi
 par les parties
 
-Aucune disposition de la présente partie n’affecte le droit des Etats Parties de
-convenir à tout moment de régler par tout moyen pacifique de leur choix un différend surgissant entre eux à propos de l’interprétation ou de l’application de la
-Convention.
+Aucune disposition de la présente partie n’affecte le droit des Etats Parties de convenir à tout moment de régler par tout moyen pacifique de leur choix un différend
+surgissant entre eux à propos de l’interprétation ou de l’application de la Convention.
 Art. 281
 
 Procédure à suivre lorsque les parties ne sont pas parvenues
@@ -6527,14 +6509,14 @@ Conciliation
 l’application de la Convention peut inviter l’autre ou les autres parties à soumettre le
 différend à la conciliation selon la procédure prévue à la section 1 de l’annexe V ou
 selon une autre procédure de conciliation.
-2. Lorsque l’invitation est acceptée et que les parties s’accordent sur la procédure de
-conciliation qui sera appliquée, toute partie peut soumettre le différend à la conciliation selon cette procédure.
-114
+112
 
 Droit de la mer. Conv. des Nations Unies
 
 0.747.305.15
 
+2. Lorsque l’invitation est acceptée et que les parties s’accordent sur la procédure de
+conciliation qui sera appliquée, toute partie peut soumettre le différend à la conciliation selon cette procédure.
 3. Lorsque l’invitation n’est pas acceptée ou que les parties ne s’accordent pas sur la
 procédure de conciliation, il est réputé avoir été mis fin à la conciliation.
 4. Lorsqu’un différend a été soumis à la conciliation, il ne peut être mis fin à celleci que conformément à la procédure de conciliation convenue, sauf accord contraire
@@ -6589,15 +6571,14 @@ d’accepter, dans la mesure et selon les modalités prévues à la section 5 de
 XI, la compétence de la Chambre pour le règlement des différends relatifs aux fonds
 marins du Tribunal international du droit de la mer, et n’est pas affectée par cette
 obligation.
-3. Un Etat Partie qui est partie à un différend non couvert par une déclaration en
-vigueur est réputé avoir accepté la procédure d’arbitrage prévue à l’annexe VII.
-
-115
+113
 
 0.747.305.15
 
 Navigation
 
+3. Un Etat Partie qui est partie à un différend non couvert par une déclaration en
+vigueur est réputé avoir accepté la procédure d’arbitrage prévue à l’annexe VII.
 4. Si les parties en litige ont accepté la même procédure pour le règlement du différend, celui-ci ne peut-être soumis qu’à cette procédure, à moins que les parties n’en
 conviennent autrement.
 5. Si les parties en litige n’ont pas accepté la même procédure pour le règlement du
@@ -6638,7 +6619,7 @@ préférence sur la liste appropriée établie conformément à l’art. 2 de l�
 moins deux experts scientifiques ou techniques qui siègent à la cour ou au tribunal
 sans droit de vote.
 
-116
+114
 
 Droit de la mer. Conv. des Nations Unies
 
@@ -6666,8 +6647,8 @@ la présente section, toute cour ou tout tribunal désigné d’un commun accord
 parties ou, à défaut d’accord dans un délai de deux semaines à compter de la date de
 la demande de mesures conservatoire, le Tribunal international du droit de la mer ou,
 dans le cas d’activités menées dans la Zone, la Chambre pour le règlement des
-différends relatifs aux fonds marins, peut prescrire, modifier ou rapporter des mesures conservatoires conformément au présent article s’il considère, prima facie, que le
-tribunal devant être constitué aurait compétence et s’il estime que l’urgence de la
+différends relatifs aux fonds marins, peut prescrire, modifier ou rapporter des mesures conservatoires conformément au présent article s’il considère, prima facie, que
+le tribunal devant être constitué aurait compétence et s’il estime que l’urgence de la
 situation l’exige. Une fois constitué, le tribunal saisi du différend, agissant conformément aux par. 1 à 4, peut modifier, rapporter ou confirmer ces mesures conservatoires.
 6. Les parties au différend se conforment sans retard à toutes mesures conservatoires prescrites en vertu du présent article.
 Art. 291
@@ -6688,7 +6669,7 @@ d’un autre Etat Partie et qu’il est allégué que l’Etat qui a immobilisé
 pas observé les dispositions de la Convention prévoyant la prompte mainlevée de
 l’immobilisation du navire ou la mise en liberté de son équipage dès le dépôt d’une
 caution raisonnable ou d’une autre garantie financière, la question de la mainlevée
-117
+115
 
 0.747.305.15
 
@@ -6717,8 +6698,8 @@ Art. 293
 
 Droit applicable
 
-1. Une cour ou un tribunal ayant compétence en vertu de la présente section applique les dispositions de la Convention et les autres règles du droit international qui ne
-sont pas incompatibles avec celle-ci.
+1. Une cour ou un tribunal ayant compétence en vertu de la présente section applique les dispositions de la Convention et les autres règles du droit international qui
+ne sont pas incompatibles avec celle-ci.
 2. Le par. 1 ne porte pas atteinte à la faculté qu’a la cour ou le tribunal ayant compétence en vertu de la présente section de statuer ex aequo et bono si les parties sont
 d’accord.
 Art. 294
@@ -6735,7 +6716,7 @@ demander de statuer sur les points visés au par. 1.
 3. Le présent article ne porte en rien atteinte au droit d’une partie à un différend de
 soulever des exceptions préliminaires conformément aux règles de procédure applicables.
 
-118
+116
 
 Droit de la mer. Conv. des Nations Unies
 
@@ -6772,11 +6753,10 @@ prévus dans la Convention sont soumis aux procédures de règlement prévues à
 section 2 dans les cas où:
 a)
 
-il est allégué que l’Etat côtier a contrevenu à la Convention en ce qui
-concerne la liberté et le droit de navigation ou de survol ou la liberté et le
-droit de poser des câbles et des pipelines sous-marins, ainsi qu’en ce qui
-concerne les utilisations de la mer aux autres fins internationalement licites
-visées à l’art. 58;
+il est allégué que l’Etat côtier a contrevenu à la Convention en ce qui concerne la liberté et le droit de navigation ou de survol ou la liberté et le droit
+de poser des câbles et des pipelines sous-marins, ainsi qu’en ce qui concerne
+les utilisations de la mer aux autres fins internationalement licites visées à
+l’art. 58;
 
 b)
 
@@ -6794,28 +6774,26 @@ sont applicables et qui ont été établies par la Convention, ou par l’interm
 Les différends relatifs à l’interprétation ou à l’application des dispositions de
 la Convention concernant la recherche scientifique marine sont réglés conformément à la section 2, sauf que l’Etat côtier n’est pas tenu d’accepter que
 soit soumis à un tel règlement un différend découlant:
+i) de l’exercice par cet Etat d’un droit ou d’un pouvoir discrétionnaire
+conformément à l’art. 246; ou
 
-119
+117
 
 0.747.305.15
-i)
 ii)
 
 Navigation
 
-de l’exercice par cet Etat d’un droit ou d’un pouvoir discrétionnaire
-conformément à l’art. 246; ou
 de la décision de cet Etat d’ordonner la suspension ou la cessation d’un
 projet de recherche conformément à l’art. 253.
 
 b)
 
 Les différends découlant d’une allégation de l’Etat chercheur que l’Etat
-côtier n’exerce pas, dans le cas d’un projet particulier, les droits que lui
-confèrent les art. 246 et 253 d’une manière compatible avec la Convention
-sont soumis, à la demande de l’une ou l’autre partie, à la conciliation selon
-la procédure prévue à la section 2 de l’annexe V, étant entendu que la commission de conciliation ne doit mettre en cause ni l’exercice par l’Etat côtier
-de son pouvoir discrétionnaire de désigner des zones spécifiques, tel qu’il est
+côtier n’exerce pas, dans le cas d’un projet particulier, les droits que lui confèrent les art. 246 et 253 d’une manière compatible avec la Convention sont
+soumis, à la demande de l’une ou l’autre partie, à la conciliation selon la
+procédure prévue à la section 2 de l’annexe V, étant entendu que la commission de conciliation ne doit mettre en cause ni l’exercice par l’Etat côtier de
+son pouvoir discrétionnaire de désigner des zones spécifiques, tel qu’il est
 prévu à l’art. 246, par. 6, ni l’exercice de son pouvoir discrétionnaire de
 refuser son consentement conformément au par. 5 du même article.
 
@@ -6852,19 +6830,20 @@ d)
 
 Le rapport de la commission de conciliation doit être communiqué aux organisations internationales appropriées.
 
-120
-
-Droit de la mer. Conv. des Nations Unies
-
 e)
-
-0.747.305.15
 
 Lorsqu’ils négocient les accords prévus aux art. 69 et 70, les Etats Parties, à
 moins qu’ils n’en conviennent autrement, y incluent une clause prévoyant
-les mesures qu’ils doivent prendre pour réduire à un minimum les possibilités de divergence quant à l’interprétation ou à l’application de l’accord, ainsi
-que la procédure à suivre au cas où il y aurait néanmoins divergence.
+les mesures qu’ils doivent prendre pour réduire à un minimum les possibili-
 
+118
+
+Droit de la mer. Conv. des Nations Unies
+
+0.747.305.15
+
+tés de divergence quant à l’interprétation ou à l’application de l’accord, ainsi
+que la procédure à suivre au cas où il y aurait néanmoins divergence.
 Art. 298
 
 Exceptions facultatives à l’application de la section 2
@@ -6889,8 +6868,7 @@ l’examen simultané d’un différend non réglé relatif à la souveraineté 
 ii) une fois que la commission de conciliation a présenté son rapport, qui
 doit être motivé, les parties négocient un accord sur la base de ce rapport; si les négociations n’aboutissent pas, les parties soumettent la
 question, par consentement mutuel, aux procédures prévues à la section 2, à moins qu’elles n’en conviennent autrement,
-iii) le présent alinéa ne s’applique ni aux différends relatifs à la délimitation de zones maritimes qui ont été définitivement réglés par un arrangement entre les parties, ni aux différends qui doivent être réglés
-conformément à un accord bilatéral ou multilatéral liant les parties;
+iii) le présent alinéa ne s’applique ni aux différends relatifs à la délimitation de zones maritimes qui ont été définitivement réglés par un arrangement entre les parties, ni aux différends qui doivent être réglés conformément à un accord bilatéral ou multilatéral liant les parties;
 
 b)
 
@@ -6909,14 +6887,14 @@ moyens prévus dans la Convention.
 2. Un Etat Partie qui a fait une déclaration en vertu du par. 1 peut à tout moment le
 retirer ou convenir de soumettre un différend exclu par cette déclaration à toute
 procédure de règlement prévue dans la Convention.
-121
+3. Un Etat Partie qui a fait une déclaration en vertu du par. 1 ne peut soumettre un
+différend entrant dans une catégorie de différends exclus à l’une quelconque des
+119
 
 0.747.305.15
 
 Navigation
 
-3. Un Etat Partie qui a fait une déclaration en vertu du par. 1 ne peut soumettre un
-différend entrant dans une catégorie de différends exclus à l’une quelconque des
 procédures prévues dans la Convention sans le consentement de l’Etat Partie avec
 lequel il est en litige.
 4. Si un Etat Partie a fait une déclaration en vertu du par. 1, let. a), tout autre Etat
@@ -6940,8 +6918,7 @@ l’art. 298 ne peut être soumis à ces procédures que par accord des parties 
 un différend de convenir d’une autre procédure de règlement de ce différend ou de le
 régler à l’amiable.
 
-Partie XVI
-Dispositions générales
+Partie XVI Dispositions générales
 Art. 300
 
 Bonne foi et abus de droit
@@ -6958,20 +6935,20 @@ Convention, les Etats Parties s’abstiennent de recourir à la menace ou à l�
 la force contre l’intégrité territoriale ou l’indépendance politique de tout Etat, ou de
 toute autre manière incompatible avec les principes de droit international énoncés
 dans la Charte des Nations Unies.
-
-122
-
-Droit de la mer. Conv. des Nations Unies
-
 Art. 302
-
-0.747.305.15
 
 Divulgation de renseignements
 
 Sans préjudice du droit de tout Etat Partie de recourir aux procédures de règlement
 des différends prévues dans la Convention, aucune disposition de celle-ci ne peut
 être interprétée comme obligeant un Etat Partie, dans l’exécution des obligations qui
+
+120
+
+Droit de la mer. Conv. des Nations Unies
+
+0.747.305.15
+
 lui incombent en vertu de la Convention, à fournir des renseignements dont la divulgation serait contraire à ses intérêts essentiels en matière de sécurité.
 Art. 303
 
@@ -6997,8 +6974,7 @@ Responsabilité en cas de dommages
 Les dispositions de la Convention relatives à la responsabilité encourue en cas de
 dommages sont sans préjudice de l’application des règles existantes et de l’établissement de nouvelles règles concernant la responsabilité en vertu du droit international.
 
-Partie XVII
-Dispositions finales
+Partie XVII Dispositions finales
 Art. 305
 
 Signature
@@ -7019,11 +6995,6 @@ d’autodétermination supervisé et approuvé par l’Organisation des Nations
 Unies, conformément à la résolution 1514 (XV) de l’Assemblée générale et
 qui ont compétence pour les matières dont traite la Convention, y compris la
 compétence pour conclure des traités sur ces matières;
-123
-
-0.747.305.15
-
-Navigation
 
 d)
 
@@ -7034,11 +7005,16 @@ compris la compétence pour conclure des traités sur ces matières;
 e)
 
 de tous les territoires qui jouissent d’une complète autonomie interne, reconnue comme telle par l’Organisation des Nations Unies, mais qui n’ont pas
+121
+
+0.747.305.15
+
+Navigation
+
 accédé à la pleine indépendance conformément à la résolution 1514 (XV) de
 l’Assemblée générale, et qui ont compétence pour les matières dont traite la
 Convention, y compris la compétence pour conclure des traités sur ces
 matières;
-
 f)
 
 des organisations internationales, conformément à l’annexe IX.
@@ -7077,18 +7053,18 @@ appliqué, le premier Conseil est constitué de manière compatible avec les fin
 4. Les règles, règlements et procédures élaborés par la Commission préparatoire
 s’appliquent provisoirement en attendant qu’ils soient officiellement adoptés par
 l’Autorité conformément à la partie XI.
-
-124
-
-Droit de la mer. Conv. des Nations Unies
-
-0.747.305.15
-
 5. L’Autorité et ses organes agissent conformément à la résolution II de la troisième
 Conférence des Nations Unies sur le droit de la mer, relative aux investissements
 préparatoires, et aux décisions prises par la Commission préparatoire en application
 de cette résolution.
+
+122
+
+Droit de la mer. Conv. des Nations Unies
+
 Art. 309
+
+0.747.305.15
 
 Réserves et exceptions
 
@@ -7128,22 +7104,23 @@ autorisés ou maintenus par d’autres articles de la Convention.
 6. Les Etats Parties conviennent qu’aucune modification ne peut être apportée au
 principe fondamental concernant le patrimoine commun de l’humanité énoncé à
 l’art. 136 et qu’ils ne seront parties à aucun accord dérogeant à ce principe.
-5
-
-RS 0.747.305.11/.14
-
-125
-
-0.747.305.15
 Art. 312
-
-Navigation
 
 Amendement
 
 1. A l’expiration d’une période de dix ans à compter de la date d’entrée en vigueur
 de la Convention, tout Etat Partie peut proposer, par voie de communication écrite
-adressée au Secrétaire général de l’Organisation des Nations Unies, des amendements à la Convention sur des points précis, pour autant qu’ils ne portent pas sur
+adressée au Secrétaire général de l’Organisation des Nations Unies, des amende5
+
+RS 0.747.305.11/.14
+
+123
+
+0.747.305.15
+
+Navigation
+
+ments à la Convention sur des points précis, pour autant qu’ils ne portent pas sur
 les activités menées dans la zone, et demander la convocation d’une conférence
 chargée d’examiner les amendements ainsi proposés. Le Secrétaire général transmet
 cette communication à tous les Etats Parties. Il convoque la conférence si, dans les
@@ -7160,9 +7137,8 @@ Art. 313
 Amendement par procédure simplifiée
 
 1. Tout Etat Partie peut proposer, par voie de communication écrite adressée au
-Secrétaire général de l’Organisation des Nations Unies, un amendement à la
-Convention, autre qu’un amendement portant sur les activités menées dans la Zone,
-et demander qu’il soit adopté selon la procédure simplifiée prévue au présent article,
+Secrétaire général de l’Organisation des Nations Unies, un amendement à la Convention, autre qu’un amendement portant sur les activités menées dans la Zone, et
+demander qu’il soit adopté selon la procédure simplifiée prévue au présent article,
 sans convocation d’une conférence. Le Secrétaire général transmet la communication à tous les Etats Parties.
 2. Si, dans les douze mois qui suivent la date de transmission de la communication,
 un Etat Partie fait une objection à l’amendement proposé ou à la proposition tendant
@@ -7174,8 +7150,8 @@ faire adopter selon la procédure simplifiée, l’amendement proposé est consi
 comme adopté. Le Secrétaire général en adresse notification à tous les Etats Parties.
 Art. 314
 
-Amendements aux dispositions de la Convention
-portant exclusivement sur les activités menées dans la Zone
+Amendements aux dispositions de la Convention portant
+exclusivement sur les activités menées dans la Zone
 
 1. Tout Etat Partie peut présenter, par voie de communication écrite adressée au
 Secrétaire général de l’Autorité, une proposition d’amendement aux dispositions de
@@ -7185,16 +7161,16 @@ l’amendement proposé doit être approuvé par l’Assemblée. Les représenta
 Etats Parties sont munis des pleins pouvoirs pour examiner et approuver
 l’amendement proposé. La proposition d’amendement, telle qu’elle a été approuvée
 par le Conseil et l’Assemblée, est considérée comme adoptée.
-126
-
-Droit de la mer. Conv. des Nations Unies
-
-0.747.305.15
-
 2. Avant d’approuver un amendement conformément au par. 1, le Conseil et
 l’Assemblée s’assurent qu’il ne porte pas atteinte au système d’exploration et
 d’exploitation des ressources de la Zone, en attendant la convocation de la Conférence de révision conformément à l’art. 155.
+124
+
+Droit de la mer. Conv. des Nations Unies
+
 Art. 315
+
+0.747.305.15
 
 Amendements: signature, ratification, adhésion et textes faisant foi
 
@@ -7237,13 +7213,7 @@ des Etats Parties.
 6. Tout Etat qui devient Partie à la Convention après l’entrée en vigueur
 d’amendements visés au par. 5 est considéré comme étant Partie à la Convention
 telle qu’elle est amendée.
-
-127
-
-0.747.305.15
 Art. 317
-
-Navigation
 
 Dénonciation
 
@@ -7251,6 +7221,13 @@ Dénonciation
 de la dénonciation. Le fait de ne pas indiquer de motifs n’affecte pas la validité de la
 dénonciation. Celle-ci prend effet un an après la date de réception de la notification,
 à moins qu’elle ne prévoit une date ultérieure.
+
+125
+
+0.747.305.15
+
+Navigation
+
 2. La dénonciation ne dégage pas un Etat des obligations financières et contractuelles encourues par lui alors qu’il était Partie à la Convention, et la dénonciation
 n’affecte pas non plus les droits, obligations ou situations juridiques découlant pour
 cet Etat de l’application de la Convention avant que celle-ci ne cesse d’être en
@@ -7295,14 +7272,7 @@ adoptés conformément à la Convention;
 
 e)
 
-convoque les réunions nécessaires des Etats Parties conformément à la
-Convention.
-
-128
-
-Droit de la mer. Conv. des Nations Unies
-
-0.747.305.15
+convoque les réunions nécessaires des Etats Parties conformément à la Convention.
 
 3. a)
 
@@ -7321,12 +7291,18 @@ Textes faisant foi
 
 L’original de la Convention, dont les textes anglais, arabe, chinois, espagnol, français et russe font également foi, est déposé, compte tenu de l’art. 305, par. 2, auprès
 du Secrétaire général de l’Organisation des Nations Unies.
+126
+
+Droit de la mer. Conv. des Nations Unies
+
+0.747.305.15
+
 En foi de quoi, les plénipotentiaires soussignés, dûment autorisés à cet effet, ont
 signé la Convention.
 Fait à Montego Bay, le dix décembre mil neuf cent quatre-vingt-deux.
 (Suivent les signatures)
 
-129
+127
 
 0.747.305.15
 
@@ -7384,7 +7360,7 @@ typus; Carcharhinidae; Sphyrnidae; Isurida
 17. Cétacés (baleines et marsouins): Physeteridae; Balaenopteridae; Balaenidae
 Eschrichtiidae; Monodontidae; Ziphiidae; Delphinidae
 
-130
+128
 
 Droit de la mer. Conv. des Nations Unies
 
@@ -7408,8 +7384,9 @@ trois mois. Le Secrétaire général établit dans l’ordre alphabétique une l
 les candidats ainsi désignés et soumet cette liste à tous les Etats Parties.
 3. L’élection des membres de la Commission a lieu lors d’une réunion des Etats
 Parties convoquée par le Secrétaire général au Siège de l’Organisation des Nations
-Unies. Le quorum est constitué par les deux tiers des Etats Parties. Sont élus membres de la Commission les candidats qui recueillent les suffrages des deux tiers des
-membres présents et votants. Trois membres au moins de chaque région géographique sont élus.
+Unies. Le quorum est constitué par les deux tiers des Etats Parties. Sont élus
+membres de la Commission les candidats qui recueillent les suffrages des deux tiers
+des membres présents et votants. Trois membres au moins de chaque région géographique sont élus.
 4. Les membres de la Commission sont élus pour un mandat de cinq ans. Ils sont
 rééligibles.
 5. L’Etat Partie qui a soumis la candidature d’un membre de la Commission prend à
@@ -7425,8 +7402,7 @@ examiner les données et autres renseignements présentés par les Etats côtier
 en ce qui concerne la limite extérieure du plateau continental lorsque ce plateau s’étend au-delà de 200 milles marins et soumettre des recommandations
 conformément à l’art. 76, et au Mémorandum d’accord adopté le 29 août
 1980 par la troisième Conférence des Nations Unies sur le droit de la mer;
-
-131
+129
 
 0.747.305.15
 b)
@@ -7470,7 +7446,7 @@ Art. 7
 Les Etats côtiers fixent la limite extérieure de leur plateau continental conformément
 à l’art. 76, par. 8 et aux procédures nationales appropriées.
 
-132
+130
 
 Droit de la mer. Conv. des Nations Unies
 
@@ -7483,7 +7459,7 @@ Art. 9
 Les actes de la Commission ne préjugent pas les questions relatives à l’établissement
 des limites entre Etats dont les côtes sont adjacentes ou se font face.
 
-133
+131
 
 0.747.305.15
 
@@ -7535,23 +7511,21 @@ présente annexe.
 3. L’exploration et l’exploitation ne sont menées que dans les secteurs spécifiés par
 les plans de travail visés à l’art. 153, par. 3, et approuvés par l’Autorité conformément à la Convention et aux règles, règlements et procédures pertinents de
 l’Autorité.
+4. Tout plan de travail approuvé doit:
+a)
 
-134
+132
+
+être conforme à la Convention et aux règles, règlements et procédures de
+l’Autorité;
 
 Droit de la mer. Conv. des Nations Unies
 
 0.747.305.15
 
-4. Tout plan de travail approuvé doit:
-a)
-
-être conforme à la Convention et aux règles, règlements et procédures de
-l’Autorité;
-
 b)
 
-prévoir le contrôle de l’Autorité sur les activités menées dans la zone,
-conformément à l’art. 153, par. 4;
+prévoir le contrôle de l’Autorité sur les activités menées dans la zone, conformément à l’art. 153, par. 4;
 
 c)
 
@@ -7559,8 +7533,7 @@ conférer à l’exploitant, conformément aux règles, règlements et procédur
 de l’Autorité, des droits exclusifs pour l’exploration et l’exploitation dans le
 secteur visé par le plan de travail, des catégories de ressources qui y sont
 spécifiées. Si un demandeur soumet un plan de travail ne portant que sur la
-phase d’exploration ou celle d’exploitation, des droits exclusifs lui sont
-conférés pour cette seul phase.
+phase d’exploration ou celle d’exploitation, des droits exclusifs lui sont conférés pour cette seul phase.
 
 5. Une fois approuvé par l’Autorité, tout plan de travail, à moins qu’il n’ait été
 soumis par l’Entreprise, revêt la forme d’un contrat conclu entre l’Autorité et le ou
@@ -7592,25 +7565,22 @@ au regard de son système juridique, sont raisonnablement appropriées pour assu
 respect effectif de ces obligations par les personnes relevant de sa juridiction.
 5. Les procédures pour apprécier les demandes présentées par des Etats Parties
 doivent tenir compte de leur qualité d’Etats.
-
-135
-
-0.747.305.15
-
-Navigation
-
 6. Les critères de qualification exigent que tout demandeur, sans exception,
 s’engage dans sa demande à:
 a)
 
 accepter comme exécutoires et à respecter les obligations qui lui incombent
 en vertu de la partie XI, des règles, règlements et procédures de l’Autorité,
-des décisions des organes de celle-ci et des clauses des contrats qu’il a conclus avec l’Autorité;
+133
 
+0.747.305.15
+
+Navigation
+
+des décisions des organes de celle-ci et des clauses des contrats qu’il a conclus avec l’Autorité;
 b)
 
-accepter que l’Autorité exerce sur les activités menées dans la zone le
-contrôle autorisé par la Convention;
+accepter que l’Autorité exerce sur les activités menées dans la zone le contrôle autorisé par la Convention;
 
 c)
 
@@ -7628,7 +7598,8 @@ Transfert des techniques
 1. Lorsqu’il soumet un plan de travail, tout demandeur met à la disposition de
 l’Autorité une description générale de l’équipement et des méthodes qui seront
 utilisées pour les activités menées dans la zone et autres informations pertinentes qui
-ne sont pas propriété industrielle et qui portent sur les caractéristiques des techniques envisagées, ainsi que des informations indiquant où ces techniques sont disponibles.
+ne sont pas propriété industrielle et qui portent sur les caractéristiques des techniques envisagées, ainsi que des informations indiquant où ces techniques sont
+disponibles.
 2. Tout exploitant communique à l’Autorité les changements apportés à la description, aux données et aux informations mises à la disposition de l’Autorité en vertu du
 par. 1 chaque fois qu’une modification ou une innovation technique importante est
 introduite.
@@ -7638,8 +7609,7 @@ a)
 
 mettre à la disposition de l’Entreprise, à la demande de l’Autorité et selon
 des modalités et à des conditions commerciales justes et raisonnables, les
-techniques qu’il utilise pour mener des activités dans la zone au titre du
-contrat et qu’il est en droit de transférer. Le transfert s’effectue par voie
+techniques qu’il utilise pour mener des activités dans la zone au titre du contrat et qu’il est en droit de transférer. Le transfert s’effectue par voie
 d’accords de licence ou d’autres arrangements appropriés que le contractant
 négocie avec l’Entreprise et qui sont consignés dans un accord spécial complétant le contrat. Cet engagement ne peut être évoqué que si l’Entreprise
 constate qu’elle n’est pas en mesure d’obtenir sur le marché libre, selon des
@@ -7653,18 +7623,20 @@ dans la Zone au titre du contrat, et qui n’est ni visée à la let. a), ni gé
 l’Autorité, il autorisera l’Entreprise, par voie d’accords de licence ou
 d’autres arrangements appropriés, à utiliser cette technique dans la même
 mesure que le contractant, et selon des modalités et à des conditions commerciales justes et raisonnables. En l’absence d’une telle assurance, ces
+techniques ne peuvent être utilisées par le contractant pour mener des activités dans la Zone;
 
-136
+c)
+
+acquérir, par un contrat exécutoire, à la demande de l’Entreprise et s’il peut
+le faire sans que cela entraîne pour lui des frais importants, le droit de trans-
+
+134
 
 Droit de la mer. Conv. des Nations Unies
 
 0.747.305.15
 
-techniques ne peuvent être utilisées par le contractant pour mener des activités dans la Zone;
-c)
-
-acquérir, par un contrat exécutoire, à la demande de l’Entreprise et s’il peut
-le faire sans que cela entraîne pour lui des frais importants, le droit de transférer à l’Entreprise toute technique qu’il utilise pour mener des activités dans
+férer à l’Entreprise toute technique qu’il utilise pour mener des activités dans
 la Zone au titre du contrat, qu’il n’est pas déjà en droit de transférer et qui
 n’est pas généralement disponible sur le marché libre. Si, dans le cadre
 d’une société, il existe un lien substantiel entre le contractant et le propriétaire de la technique, l’étroitesse de ce lien et le degré de contrôle ou
@@ -7674,7 +7646,6 @@ contractant exerce un contrôle effectif sur le propriétaire et n’acquiert pa
 droit auprès de lui, il en est tenu compte pour déterminer si le contractant est
 qualifié lorsqu’il soumet une nouvelle demande d’approbation d’un plan de
 travail;
-
 d)
 
 faciliter à l’Entreprise, à sa demande, l’acquisition de toute technique visée à
@@ -7694,25 +7665,24 @@ qui concernent les autres clauses des contrats, sont soumis à la procédure de 
 contrat conformément à l’art. 18 de la présente annexe. Les différends portant sur le
 point de savoir si les offres faites par le contractant comportent des modalités et
 conditions commerciales justes et raisonnables peuvent être soumis par l’une quelconque des parties à la procédure d’arbitrage commercial obligatoire prévue dans le
-Règlement d’arbitrage de la CNUDCI ou à toute autre procédure d’arbitrage prescrite dans les règles, règlements et procédures de l’Autorité. Si l’arbitrage aboutit à une
-décision négative sur ce point, le contractant dispose de 45 jours pour modifier son
-offre afin qu’elle comporte des modalités et conditions commerciales justes et raisonnables avant que l’Autorité ne prenne une décision en application de l’art. 18 de
-la présente annexe.
-
-137
+Règlement d’arbitrage de la CNUDCI ou à toute autre procédure d’arbitrage prescrite dans les règles, règlements et procédures de l’Autorité. Si l’arbitrage aboutit à
+une décision négative sur ce point, le contractant dispose de 45 jours pour modifier
+son offre afin qu’elle comporte des modalités et conditions commerciales justes et
+raisonnables avant que l’Autorité ne prenne une décision en application de l’art. 18
+de la présente annexe.
+5. Si l’Entreprise n’est pas en mesure d’obtenir, selon des modalités et à des conditions commerciales justes et raisonnables, des techniques appropriées pour entreprendre, en temps opportun, l’extraction et le traitement des minéraux de la Zone, le
+Conseil ou l’Assemblée peut convoquer un groupe d’Etats Parties composé des Etats
+qui mènent des activités dans la Zone, de ceux qui patronnent des entités ou personnes menant de telles activités et d’autres Etats Parties qui ont accès à ces tech135
 
 0.747.305.15
 
 Navigation
 
-5. Si l’Entreprise n’est pas en mesure d’obtenir, selon des modalités et à des conditions commerciales justes et raisonnables, des techniques appropriées pour entreprendre, en temps opportun, l’extraction et le traitement des minéraux de la Zone, le
-Conseil ou l’Assemblée peut convoquer un groupe d’Etats Parties composé des Etats
-qui mènent des activités dans la Zone, de ceux qui patronnent des entités ou personnes menant de telles activités et d’autres Etats Parties qui ont accès à ces techniques.
-Ce groupe prend, après consultations, des mesures efficaces pour faire en sorte que
-ces techniques soient mises à la disposition de l’Entreprise selon des modalités et à
-des conditions commerciales justes et raisonnables. Chacun de ces Etats Parties
-prend, à cette fin, toutes les mesures possibles dans la pratique au regard de son
-système juridique.
+niques. Ce groupe prend, après consultations, des mesures efficaces pour faire en
+sorte que ces techniques soient mises à la disposition de l’Entreprise selon des
+modalités et à des conditions commerciales justes et raisonnables. Chacun de ces
+Etats Parties prend, à cette fin, toutes les mesures possibles dans la pratique au
+regard de son système juridique.
 6. Dans le cas d’entreprises conjointes avec l’Entreprise, le transfert des techniques
 s’effectue conformément à l’accord régissant ces entreprises.
 7. Les engagements requis au par. 3 sont inclus dans chaque contrat portant sur des
@@ -7735,8 +7705,7 @@ a)
 
 le demandeur a suivi les procédures de présentation des demandes visées à
 l’art. 4 de la présente annexe et qu’il a pris envers l’Autorité les engagements et lui a donné les assurances que requiert cet article. Si ces procédures
-n’ont pas été suivies, ou si l’un quelconque de ces engagements et assurances fait défaut, le demandeur dispose d’un délai de 45 jours pour remédier à
-ces carences;
+n’ont pas été suivies, ou si l’un quelconque de ces engagements et assurances fait défaut, le demandeur dispose d’un délai de 45 jours pour remédier à ces carences;
 
 b)
 
@@ -7747,17 +7716,16 @@ Les plans de travail proposés doivent être conformes et sont soumis aux dispos
 pertinentes de la Convention ainsi qu’aux règles, règlements et procédures de
 l’Autorité, y compris les conditions relatives aux opérations, les contributions financières et les engagements en matière de transfert de techniques. Si les plans de
 travail proposés sont conformes à ces dispositions, l’Autorité les approuve, à condition qu’ils soient également conformes aux conditions uniformes et non discriminatoires énoncées dans les règles, règlements et procédures de l’Autorité, à moins:
+a)
 
-138
+136
+
+qu’une partie ou la totalité de la zone visée par le plan de travail proposé ne
+soit comprise dans un plan de travail déjà approuvé ou dans un plan de travail précédemment proposé sur lequel l’Autorité n’a pas encore statué définitivement;
 
 Droit de la mer. Conv. des Nations Unies
 
 0.747.305.15
-
-a)
-
-qu’une partie ou la totalité de la zone visée par le plan de travail proposé ne
-soit comprise dans un plan de travail déjà approuvé ou dans un plan de travail précédemment proposé sur lequel l’Autorité n’a pas encore statué définitivement;
 
 b)
 
@@ -7800,18 +7768,17 @@ puis tous les quatre mois, l’Autorité examine les demandes d’autorisations 
 l’Autorité contrevienne aux obligations qu’elle a assumées au titre d’un accord ou
 arrangement de produit auquel elle est devenue partie, comme le prévoit l’art. 151,
 l’Autorité délivre les autorisations demandées.
-
-139
-
-0.747.305.15
-
-Navigation
-
 2. Lorsqu’un choix doit être fait entre les demandeurs d’autorisations de production
 en raison de la limitation de production prévue à l’art. 151, par. 2 à 7, ou des obligations qui lui incombent en vertu d’un accord ou arrangement de produit auquel
 elle est devenue partie comme le prévoit l’art. 151, par. 1, l’Autorité procède à ce
 choix sur la base de critères objectifs et non discriminatoires fixés dans ses règles,
 règlements et procédures.
+137
+
+0.747.305.15
+
+Navigation
+
 3. Dans l’application du par. 2, l’Autorité donne la priorité aux demandeurs qui:
 a)
 
@@ -7856,16 +7823,17 @@ levés, les échantillons, la concentration de nodules et les métaux qu’ils c
 Dans les 45 jours suivant la réception de ces données, l’Autorité désigne la partie qui
 sera réservée exclusivement à des activités qu’elle mènera par l’intermédiaire de
 l’Entreprise ou en association avec des Etats en développement. Cette désignation
-peut être différée de 45 jours supplémentaires si l’Autorité charge un expert indé140
+peut être différée de 45 jours supplémentaires si l’Autorité charge un expert indépendant de déterminer si toutes les données requises par le présent article lui ont été
+communiquées. Le secteur désigné devient un secteur réservé dès que le plan de
+travail concernant le secteur non réservé est approuvé et le contrat signé.
+
+138
 
 Droit de la mer. Conv. des Nations Unies
 
-0.747.305.15
-
-pendant de déterminer si toutes les données requises par le présent article lui ont été
-communiquées. Le secteur désigné devient un secteur réservé dès que le plan de
-travail concernant le secteur non réservé est approuvé et le contrat signé.
 Art. 9
+
+0.747.305.15
 
 Activités menées dans les secteurs réservés
 
@@ -7905,16 +7873,16 @@ Accords de coentreprise
 l’Autorité, agissant par l’intermédiaire de l’Entreprise, sous la forme d’entreprise
 conjointes ou de partage de production, ainsi que toute autre forme d’accords de
 coentreprise, qui jouissent de la même protection en matière de révision, de suspension ou de résiliation que les contrats passés avec l’Autorité.
+2. Les contractants qui concluent avec l’Entreprise de tels accords de coentreprises
+peuvent bénéficier des incitations financières prévues à l’art. 13 de la présente
+annexe.
 
-141
+139
 
 0.747.305.15
 
 Navigation
 
-2. Les contractants qui concluent avec l’Entreprise de tels accords de coentreprises
-peuvent bénéficier des incitations financières prévues à l’art. 13 de la présente
-annexe.
 3. Les partenaires de l’Entreprise dans une entreprise conjointe sont tenus aux
 paiements prescrits à l’art. 13 de la présente annexe, au prorata de leur participation
 à l’entreprise conjointe, sous réserve des incitations financières prévues à cet article.
@@ -7973,14 +7941,15 @@ concurrence avec les exploitants de gisements terrestres.
 2. Il est perçu, au titre des dépenses administratives relatives à l’étude des demandes
 d’approbation de plans de travail revêtant la forme de contrats, un droit dont le
 montant est fixé à 500 000 dollars des Etats-Unis par demande. Le montant de ce
-142
+droit est révisé de temps à autre par le Conseil afin qu’il couvre les dépenses administratives encourues. Si les dépenses engagées par elle pour l’étude d’une demande
+sont inférieures au montant fixé, l’Autorité rembourse la différence au demandeur.
+
+140
 
 Droit de la mer. Conv. des Nations Unies
 
 0.747.305.15
 
-droit est révisé de temps à autre par le Conseil afin qu’il couvre les dépenses administratives encourues. Si les dépenses engagées par elle pour l’étude d’une demande
-sont inférieures au montant fixé, l’Autorité rembourse la différence au demandeur.
 3. Le contractant acquitte un droit annuel fixe d’un million de dollars des Etats-Unis
 à compter de la date de prise d’effet du contrat. Si la date approuvée pour le démarrage de la production commerciale est reportée par suite d’un retard dans la délivrance de l’autorisation de production, conformément à l’art. 151, le contractant est
 exonéré de la fraction du droit annuel fixe correspondant à la durée du report. Dès le
@@ -8027,19 +7996,14 @@ définie à la let. d), le rendement de l’investissement pour un exercice comp
 taux de la redevance sur la production est fixé à 2 % au lieu de 4 % pour cet
 exercice;
 
-143
-
-0.747.305.15
-
-Navigation
-
 b)
 
 la valeur marchande des métaux traités est calculée en multipliant la quantité
 de métaux traités qui proviennent des nodules polymétalliques extraits du
-secteur visé par le contrat par le prix moyen de ces métaux déterminé
-conformément aux par. 7 et 8, pendant l’exercice comptable considéré;
+secteur visé par le contrat par le prix moyen de ces métaux déterminé conformément aux par. 7 et 8, pendant l’exercice comptable considéré;
+141
 
+0.747.305.15
 c)
 
 i)
@@ -8049,6 +8013,8 @@ ii)
 d)
 
 i)
+
+Navigation
 
 la part des recettes revenant à l’Autorité est prélevée sur la part des
 recettes nettes du contractant imputables aux activités d’extraction des
@@ -8068,24 +8034,24 @@ commerciale
 (en %)
 
 Tranche représentant un rendement
-de l’investissement égal ou supérieur
-à 0 % mais inférieur à 10 %
+de l’investissement égal ou supérieur à
+0 % mais inférieur à 10 %
 
 35 %
 
 40 %
 
 Tranche représentant un rendement
-de l’investissement égal ou supérieur
-à 10 % mais inférieur à 20 %
+de l’investissement égal ou supérieur à
+10 % mais inférieur à 20 %
 
 42,5 %
 
 50 %
 
 Tranche représentant un rendement
-de l’investissement égal ou supérieur
-à 20 %
+de l’investissement égal ou supérieur à
+20 %
 
 50 %
 
@@ -8099,19 +8065,16 @@ l’intérêt afférent à la part de ces dépenses non amortie précédemment,
 sont entièrement amorties au moyen de l’excédent réel, comme indiqué
 ci-après:
 pour le premier exercice comptable donnant lieu à des dépenses de mise
-en valeur, les dépenses de mise en valeur non amorties sont les dépenses de mise en valeur diminuées du montant des excédents réels pour
-l’exercice comptable considéré. Pour chacun des exercices suivants, on
-calcule les dépenses de mise en valeur non amorties en ajoutant aux
-dépenses de mise en valeur non amorties à l’issue de l’exercice précédent, majorées d’un intérêt annuel de 10 %, les dépenses de mise en
-valeur engagées pendant l’exercice comptable en cours et en déduisant
-de ce total l’excédent réel du contractant pour cet exercice. L’exercice
-comptable pour lequel les dépenses de mise en valeur majorées de
-l’intérêt afférent à la part de ces dépenses non amortie sont entièrement
-amorties, est le premier exercice pour lequel les dépenses de mise en
-valeur sont nulles; l’excédent réel du contractant pour tout exercice
-comptable s’entend de ses recettes brutes diminuées de ses charges
+en valeur, les dépenses de mise en valeur non amorties sont les dépenses de mise en valeur diminuées du montant des excédents réels
+pour l’exercice comptable considéré. Pour chacun des exercices suivants, on calcule les dépenses de mise en valeur non amorties en ajoutant aux dépenses de mise en valeur non amorties à l’issue de l’exercice
+précédent, majorées d’un intérêt annuel de 10 %, les dépenses de mise
+en valeur engagées pendant l’exercice comptable en cours et en déduisant de ce total l’excédent réel du contractant pour cet exercice.
+L’exercice comptable pour lequel les dépenses de mise en valeur majorées de l’intérêt afférent à la part de ces dépenses non amortie sont entièrement amorties, est le premier exercice pour lequel les dépenses de
+mise en valeur sont nulles; l’excédent réel du contractant pour tout
+exercice comptable s’entend de ses recettes brutes diminuées de ses
+charges d’exploitation et des paiements faits par lui à l’Autorité conformément à la let. c),
 
-144
+142
 
 Droit de la mer. Conv. des Nations Unies
 
@@ -8119,8 +8082,6 @@ ii)
 
 0.747.305.15
 
-d’exploitation et des paiements faits par lui à l’Autorité conformément
-à la let. c),
 la deuxième période de production commerciale commence à l’exercice
 comptable entamé à l’expiration de la première période et dure jusqu’à
 la fin du contrat;
@@ -8135,8 +8096,8 @@ principal, de trois métaux traités, à savoir le cobalt, le cuivre et le nicke
 montant des recettes nettes imputables du contractant ne peut être inférieur à
 25 % de ses recettes nettes. Sous réserve des modalités visées à la let. n),
 dans tous les autres cas, y compris celui où les activités du contractant portent sur l’extraction et le transport de nodules polymétalliques et sur la production commerciale de quatre métaux traités, à savoir le cobalt, le cuivre, le
-manganèse et le nickel, l’Autorité peut, dans ses règles, règlements et procédures, prescrire des taux planchers appropriés en appliquant la même formule de proportionnalité que pour la fixation du taux plancher de 25 % dans le
-cas des trois métaux;
+manganèse et le nickel, l’Autorité peut, dans ses règles, règlements et procédures, prescrire des taux planchers appropriés en appliquant la même formule de proportionnalité que pour la fixation du taux plancher de 25 % dans
+le cas des trois métaux;
 
 f)
 
@@ -8168,7 +8129,8 @@ production du secteur visé par le contrat et aux activités connexes au
 titre des opérations prévues par le contrat dans tous les cas autres que
 ceux spécifiés à la let. n), conformément aux principes comptables
 généralement admis, y compris, entre autres, les dépenses d’équipement, les achats de matériel, de navires, d’installations de traitement,
-145
+les dépenses relatives aux travaux de construction, les achats de bâtiments, de terrains, les dépenses relatives à la construction de routes, à la
+143
 
 0.747.305.15
 
@@ -8176,9 +8138,8 @@ ii)
 
 Navigation
 
-les dépenses relatives aux travaux de construction, les achats de bâtiments, de terrains, les dépenses relatives à la construction de routes, à la
-prospection et à l’exploration du secteur visé par le contrat, à la recherche-développement, aux intérêts, aux baux éventuels, aux licences, aux
-droits, et
+prospection et à l’exploration du secteur visé par le contrat, à la recherche-développement, aux intérêts, aux baux éventuels, aux licences,
+aux droits, et
 les dépenses semblables à celles visées à la let. n), i), engagées après le
 démarrage de la production commerciale, pour pouvoir mettre à exécution le plan de travail, à l’exception de celles relevant des charges
 d’exploitation;
@@ -8224,14 +8185,14 @@ polymétalliques et la production commerciale de métaux traités et semitraité
 s’entend de la part des dépenses de mise en valeur engagées par le contractant qui est directement liée à l’extraction des ressources du secteur visé par
 le contrat, conformément aux principes comptables généralement admis et
 aux règles de gestion financière ainsi qu’aux règles, règlements et procédures financiers de l’Autorité, y compris le droit perçu pour l’étude de la
+demande de contrat, le droit annuel fixe et, le cas échéant, les dépenses
 
-146
+144
 
 Droit de la mer. Conv. des Nations Unies
 
 0.747.305.15
 
-demande de contrat, le droit annuel fixe et, le cas échéant, les dépenses
 engagées pour la prospection et l’exploration du secteur visé par le contrat et
 une fraction des dépenses de recherche-développement;
 m) par «rendement de l’investissement», on entend, pour un exercice comptable
@@ -8245,7 +8206,8 @@ i) par «recettes nettes imputables», on entend la totalité des recettes nette
 du contractant,
 ii) l’expression «recettes nettes du contractant» s’entend telle qu’elle est
 définie à la let. f),
-iii) par «recettes brutes de contractant», on entend le produit brut de la vente des nodules polymétalliques et toutes autres recettes considérées
+iii) par «recettes brutes de contractant», on entend le produit brut de la
+vente des nodules polymétalliques et toutes autres recettes considérées
 comme étant raisonnablement imputables aux opérations effectuées au
 titre du contrat conformément aux règles, règlements et procédures
 financiers de l’Autorité,
@@ -8256,8 +8218,9 @@ démarrage de la production commerciale, comme indiqué à la let. h),
 ii), qui sont directement liées à l’extraction des ressources du secteur
 visé par le contrat, calculées conformément aux principes comptables
 généralement admis,
-v) par «charges d’exploitation du contractant», on entend celles des charges d’exploitation du contractant visées à la let. k), qui sont directement
-liées à l’extraction des ressources du secteur visé par le contrat, calculées conformément aux principes comptables généralement admis,
+v) par «charges d’exploitation du contractant», on entend celles des
+charges d’exploitation du contractant visées à la let. k), qui sont directement liées à l’extraction des ressources du secteur visé par le contrat,
+calculées conformément aux principes comptables généralement admis,
 vi) par «rendement de l’investissement», on entend, pour un exercice
 comptable donné, le rapport entre les recettes nettes de cet exercice et
 les dépenses de mise en valeur engagées par le contractant. Aux fins du
@@ -8272,7 +8235,7 @@ annexe, admet que le rapport entre capital social et endettement ainsi que les
 taux d’intérêt sont raisonnables, compte tenu des pratiques commerciales en
 vigueur;
 
-147
+145
 
 0.747.305.15
 
@@ -8300,8 +8263,9 @@ b)
 
 Si l’Autorité n’est pas en mesure de déterminer d’une autre manière la quantité de métaux traités produite à partir des nodules polymétalliques extraits
 du secteur visé par le contrat mentionnée au par. 5, let. b), et au par. 6,
-let. b), cette quantité est déterminée d’après la teneur en métal de ces nodules, le coefficient de récupération après traitement et les autres facteurs pertinents, conformément aux règles, règlements et procédures de l’Autorité et
-aux principes comptables généralement admis.
+let. b), cette quantité est déterminée d’après la teneur en métal de ces nodules, le coefficient de récupération après traitement et les autres facteurs
+pertinents, conformément aux règles, règlements et procédures de l’Autorité
+et aux principes comptables généralement admis.
 
 8. Si un marché final international offre un mécanisme adéquat de fixation des prix
 des métaux traités, des nodules polymétalliques et des métaux semi-traités provenant
@@ -8331,7 +8295,7 @@ conformément à ces règles, règlements et procédures.
 
 10. Le contractant fournit aux experts comptables, conformément aux règles,
 règlements et procédures financiers de l’Autorité, les données financières nécessaires pour permettre d’établir si le présent article a été respecté.
-148
+146
 
 Droit de la mer. Conv. des Nations Unies
 
@@ -8343,9 +8307,7 @@ au présent article sont déterminés conformément aux principes comptables gé
 utilisables sur les principaux marchés des changes ou, au choix du contractant, sous
 forme de l’équivalent en métaux traités, calculé sur la base de la valeur marchande.
 La valeur marchande est déterminée conformément au par. 5, let. b). Les monnaies
-librement utilisables et les monnaies librement disponibles et effectivement utilisables sur les principaux marchés des changes sont définies dans les règles, règlements
-et procédures de l’Autorité conformément aux pratiques monétaires internationales
-dominantes.
+librement utilisables et les monnaies librement disponibles et effectivement utilisables sur les principaux marchés des changes sont définies dans les règles, règlements et procédures de l’Autorité conformément aux pratiques monétaires internationales dominantes.
 13. Toutes les obligations financières du contractant envers l’Autorité, ainsi que
 tous les droits, charges, dépenses et recettes visés au présent article, sont ajustés en
 étant exprimés en valeur constante par rapport à une année de référence.
@@ -8376,7 +8338,7 @@ de contrat et des contractants et qui sont réputés être propriété industrie
 données concernant le secteur réservé peuvent être communiquées à l’Entreprise.
 L’Entreprise s’abstient de communiquer à l’Autorité ou à quiconque est étranger à
 l’Autorité les données à ce type qui lui sont fournies de la même façon.
-149
+147
 
 0.747.305.15
 Art. 15
@@ -8387,8 +8349,7 @@ Programmes de formation
 
 Le contractant établit des programmes pratiques de formation du personnel de
 l’Autorité et des Etats en développement, prévoyant notamment la participation de
-celui-ci à toutes les activités menées dans la Zone qui font l’objet du contrat,
-conformément à l’art. 144, par. 2.
+celui-ci à toutes les activités menées dans la Zone qui font l’objet du contrat, conformément à l’art. 144, par. 2.
 Art. 16
 
 Droit exclusif d’exploration et d’exploitation
@@ -8432,7 +8393,7 @@ xii) normes et pratiques d’exploitation minière, y compris celles qui ont
 trait à la sécurité des opérations, à la conservation des ressources et à la
 protection du milieu marin;
 
-150
+148
 
 Droit de la mer. Conv. des Nations Unies
 
@@ -8458,11 +8419,10 @@ satisfaire pleinement aux critères objectifs énoncés ci-dessous:
 a)
 
 Superficie des secteurs:
-L’Autorité fixe la superficie des secteurs d’exploration, qui peut aller jusqu’au double de celle des secteurs d’exploitation, de manière à permettre
-une exploration intensive. La superficie des secteurs d’exploitation est calculée de façon à répondre aux exigences de l’art. 8 de la présente annexe
-concernant la réservation des secteurs ainsi qu’aux exigences de production
-prévues, qui devront être compatibles avec l’art. 151 et les clauses du
-contrat, compte tenu de l’état des techniques disponibles dans le domaine de
+L’Autorité fixe la superficie des secteurs d’exploration, qui peut aller
+jusqu’au double de celle des secteurs d’exploitation, de manière à permettre
+une exploration intensive. La superficie des secteurs d’exploitation est calculée de façon à répondre aux exigences de l’art. 8 de la présente annexe concernant la réservation des secteurs ainsi qu’aux exigences de production prévues, qui devront être compatibles avec l’art. 151 et les clauses du contrat,
+compte tenu de l’état des techniques disponibles dans le domaine de
 l’exploitation minière des fonds marins et des caractéristique physiques pertinentes du secteur. La superficie des secteurs ne peut être ni inférieure ni
 supérieure à ce qui est nécessaire pour répondre à cet objectif.
 
@@ -8483,7 +8443,7 @@ totale de l’exploitation devrait également être suffisamment brève pour
 que l’Autorité puisse modifier les conditions et modalités du plan de
 travail au moment où elle étudie son renouvellement, conformément
 aux règles, règlements et procédures qu’elle a adoptés après l’approbation du plan de travail.
-151
+149
 
 0.747.305.15
 c)
@@ -8535,7 +8495,7 @@ menées dans la Zone ou du traitement de minéraux extraits d’un site minier �
 bord d’un navire se trouvant juste au-dessus de celui-ci, en tenant compte de
 la mesure dans laquelle de tels effets nocifs peuvent résulter directement
 
-152
+150
 
 Droit de la mer. Conv. des Nations Unies
 
@@ -8576,8 +8536,8 @@ visés au par. 1, let. a), ou au lieu de prononcer la suspension ou la résiliat
 contrat dans les cas visés au par. 1, let. a), infliger au contractant des peines
 d’amende proportionnelles à la gravité de l’infraction.
 3. Sauf s’il s’agit des ordres émis en cas d’urgence en vertu de l’art. 162, par. 2,
-let. w), l’Autorité ne peut faire exécuter une décision relative à des peines pécuniaires ou à la suspension ou à la résiliation du contrat tant que le contractant n’a pas eu
-raisonnablement la possibilité d’épuiser les recours judiciaires dont il dispose
+let. w), l’Autorité ne peut faire exécuter une décision relative à des peines pécuniaires ou à la suspension ou à la résiliation du contrat tant que le contractant n’a pas
+eu raisonnablement la possibilité d’épuiser les recours judiciaires dont il dispose
 conformément à la section 5 de la partie XI.
 Art. 19
 
@@ -8589,18 +8549,18 @@ celui-ci ou par la partie XI, les parties engagent des négociations en vue de r
 contrat en conséquence.
 2. Un contrat conclu conformément à l’art. 153, par. 3, ne peut être révisé qu’avec
 le consentement des parties.
-
-153
-
-0.747.305.15
 Art. 20
-
-Navigation
 
 Transfert des droits et obligations
 
 Les droits et obligations découlant d’un contrat ne peuvent être transférés qu’avec le
 consentement de l’Autorité et conformément à ses règles, règlements et procédures.
+151
+
+0.747.305.15
+
+Navigation
+
 L’Autorité ne refuse pas sans motif suffisants son consentement au transfert si le
 concessionnaire éventuel est, à tous égards, un demandeur qualifié et assume toutes
 les obligations du cédant et si le transfert n’attribue pas au concessionnaire un plan
@@ -8630,7 +8590,7 @@ dommages causés par les actes illicites qu’elle commet dans l’exercice de s
 part de responsabilité imputable au contractant à raison de ses actes ou omissions.
 Dans tous les cas, la réparation doit correspondre au dommage effectif.
 
-154
+152
 
 Droit de la mer. Conv. des Nations Unies
 
@@ -8677,12 +8637,12 @@ Le Conseil d’administration
 
 1. Le Conseil d’administration se compose de quinze membres élus par l’Assemblée
 conformément à l’art. 160, par. 2, let. c). Pour l’élection des membres du Conseil
-d’administration, il est dûment tenu compte du principe de la répartition géographique équitable. En proposant des candidatures au Conseil, les membres de l’Autorité
-tiennent compte de la nécessité de désigner des candidats ayant les plus hautes
-compétences et les qualifications requises dans les domaines voulus pour assurer la
-viabilité et le succès de l’Entreprise.
+d’administration, il est dûment tenu compte du principe de la répartition géographique équitable. En proposant des candidatures au Conseil, les membres de
+l’Autorité tiennent compte de la nécessité de désigner des candidats ayant les plus
+hautes compétences et les qualifications requises dans les domaines voulus pour
+assurer la viabilité et le succès de l’Entreprise.
 
-155
+153
 
 0.747.305.15
 
@@ -8705,10 +8665,9 @@ par l’Assemblée sur recommandation du Conseil.
 l’établissement principal de l’Entreprise; il se réunit aussi souvent que l’exigent les
 affaires de celle-ci.
 7. Le quorum est constitué par les deux tiers des membres du Conseil d’administration.
-8. Chaque membre du Conseil d’administration a une voix. Les décisions du
-Conseil d’administration sur toutes les questions dont il est saisi sont prises à la
-majorité de ses membres. Si une question suscite un conflit d’intérêts pour l’un de
-ses membres, celui-ci ne participe pas au vote.
+8. Chaque membre du Conseil d’administration a une voix. Les décisions du Conseil d’administration sur toutes les questions dont il est saisi sont prises à la majorité
+de ses membres. Si une question suscite un conflit d’intérêts pour l’un de ses
+membres, celui-ci ne participe pas au vote.
 9. Tout membre de l’Autorité peut demander au Conseil d’administration des renseignements au sujet des opérations qui le concernent particulièrement. Le Conseil
 s’efforce de fournir ces renseignements.
 Art. 6
@@ -8739,7 +8698,7 @@ e)
 
 d’établir et de présenter au Conseil des demandes d’autorisations de production, conformément à l’art. 151, par. 2 à 7;
 
-156
+154
 
 Droit de la mer. Conv. des Nations Unies
 
@@ -8809,7 +8768,7 @@ Il participe aux réunions du Conseil d’administration sans droit de vote. Il 
 participer, sans droit de vote, aux réunions de l’Assemblée et du Conseil lorsque ces
 organes examinent des questions intéressant l’Entreprise.
 
-157
+155
 
 0.747.305.15
 
@@ -8854,7 +8813,7 @@ elle-même, dont la durée ne peut dépasser dix ans à compter du démarrage de
 production commerciale, l’Assemblée exempte l’Entreprise des versements visés au
 par. 1 et laisse la totalité du revenu net de l’entreprise dans les réserves de celle-ci.
 
-158
+156
 
 Droit de la mer. Conv. des Nations Unies
 
@@ -8928,7 +8887,7 @@ l’Assemblée examine à sa première session le manque à recevoir et, tenant
 compte des obligations incombant aux Etats Parties en vertu des let. a) et b),
 et des recommandations de la Commission préparatoire, adopte, par consensus, des mesures au sujet de ce manque.
 
-159
+157
 
 0.747.305.15
 d)
@@ -8943,9 +8902,8 @@ Navigation
 
 Dans les 60 jours qui suivent l’entrée en vigueur de la Convention ou
 dans les 30 jours qui suivent la date de dépôt de ses instruments de ratification ou d’adhésion, la date la plus éloignée étant retenue, chaque
-Etat Partie dépose auprès de l’Entreprise des billets à ordre irrévocables, non négociables et ne portant pas intérêt à concurrence du montant
-de sa part en ce qui concerne les prêts ne portant pas intérêt prévus à la
-let. b).
+Etat Partie dépose auprès de l’Entreprise des billets à ordre irrévocables, non négociables et ne portant pas intérêt à concurrence du montant de sa part en ce qui concerne les prêts ne portant pas intérêt prévus
+à la let. b).
 ii) Aussitôt que possible après l’entrée en vigueur de la Convention, puis
 annuellement ou à d’autres intervalles appropriés, le Conseil d’administration établit un état quantitatif des besoins de l’Entreprise assorti
 d’un échéancier pour le financement des dépenses administratives de
@@ -8955,8 +8913,7 @@ iii) L’Entreprise notifie aux Etats Parties, par l’intermédiaire de l’Aut
 le montant de leurs participations respectives à ces dépenses, déterminé
 conformément à la let. b). L’Entreprise encaisse les billets à ordre à
 concurrence des montants nécessaires pour financer les dépenses mentionnées dans l’échéancier eu égard aux prêts ne portant pas intérêt.
-iv) Dès réception de la notification, les Etats Parties mettent à la disposition de l’Entreprise leurs parts respectives des garanties de dette
-conformément à la let. b).
+iv) Dès réception de la notification, les Etats Parties mettent à la disposition de l’Entreprise leurs parts respectives des garanties de dette conformément à la let. b).
 
 ii)
 
@@ -8984,7 +8941,7 @@ règlements et procédures de l’Autorité conformément aux pratiques monétai
 n’applique ou n’impose de restrictions en ce qui concerne la possibilité pour
 l’Entreprise de détenir, d’utiliser ou d’échanger ces sommes.
 
-160
+158
 
 Droit de la mer. Conv. des Nations Unies
 
@@ -8995,8 +8952,7 @@ h)
 Par «garantie de dette», on entend la promesse faite par un Etat Partie aux
 créanciers de l’Entreprise d’honorer, dans la mesure prévue par le barème
 approprié, les obligations financières de l’Entreprise couvertes par la garantie, après notification par les créanciers du manquement de l’Entreprise à ces
-obligations. Les procédures d’exécution de ces obligations doivent être
-conformes aux règles, règlements et procédures de l’Autorité.
+obligations. Les procédures d’exécution de ces obligations doivent être conformes aux règles, règlements et procédures de l’Autorité.
 
 4. Les ressources financières, avoirs et dépenses de l’Entreprise doivent être séparés
 de ceux de l’Autorité. L’Entreprise peut néanmoins conclure avec l’Autorité des
@@ -9025,8 +8981,8 @@ fin, elle lance des appels d’offre et passe des marchés avec les soumissionna
 b)
 
 Si plusieurs offres répondent à ces conditions, le marché est adjugé conformément:
-i) au principe de l’interdiction de toute discrimination fondée sur des
-considérations politiques ou autres qui sont sans rapport avec l’exécution diligente et efficace des opérations;
+i) au principe de l’interdiction de toute discrimination fondée sur des considérations politiques ou autres qui sont sans rapport avec l’exécution
+diligente et efficace des opérations;
 ii) aux directives arrêtées par le Conseil en ce qui concerne la préférence à
 accorder aux biens et services provenant d’Etats en développement,
 particulièrement de ceux d’entre eux qui sont sans littoral ou géographiquement désavantagés.
@@ -9038,7 +8994,7 @@ l’Entreprise, à l’obligation de lancer des appels d’offres.
 
 4. L’Entreprise a la propriété de tous les minéraux et de toutes les substances traitées qu’elle produit.
 
-161
+159
 
 0.747.305.15
 
@@ -9059,8 +9015,8 @@ Art. 13
 Statut juridique, privilèges et immunités
 
 1. Pour permettre à l’Entreprise d’exercer ses fonctions, le statut juridique, les
-privilèges et les immunités définis au présent article lui sont reconnus sur le territoire des Etats Parties. Pour donner effet à ce principe, l’Entreprise et les Etats Parties
-peuvent conclure les accords spéciaux qu’ils jugent nécessaires.
+privilèges et les immunités définis au présent article lui sont reconnus sur le territoire des Etats Parties. Pour donner effet à ce principe, l’Entreprise et les Etats
+Parties peuvent conclure les accords spéciaux qu’ils jugent nécessaires.
 2. L’Entreprise a la capacité juridique qui lui est nécessaire pour exercer ses fonctions et atteindre ses buts, et notamment celle:
 a)
 
@@ -9105,7 +9061,7 @@ Les biens et avoirs de l’Entreprise, où qu’ils se trouvent et quel qu’en 
 détenteur, ne sont astreints à aucun contrôle, restriction, réglementation ou
 moratoire de caractère discriminatoire, de quelque nature que ce soit.
 
-162
+160
 
 Droit de la mer. Conv. des Nations Unies
 
@@ -9137,7 +9093,7 @@ des dispositions concrètes qu’il a prises.
 elle, à tout privilège ou à toute immunité que lui confèrent le présent article ou les
 accords spéciaux visés au par. 1.
 
-163
+161
 
 0.747.305.15
 
@@ -9147,7 +9103,9 @@ Annexe V
 
 Conciliation
 Section 1
+
 Conciliation conformément à la section 1 de la partie XV
+
 Art. 1
 
 Ouverture de la procédure
@@ -9191,16 +9149,15 @@ c)
 
 l’autre partie au différend, dans un délai de 21 jours à compter de la réception de la notification visée à l’art. 1, nomme deux conciliateurs de la manière prévue à la let. b). Si les nominations n’interviennent pas dans le délai
 prescrit, la partie qui a engagé la procédure peut, dans la semaine qui suit
-l’expiration de ce délai, soit mettre fin à la procédure par notification adres-
+l’expiration de ce délai, soit mettre fin à la procédure par notification adressée à l’autre partie, soit demander au Secrétaire général de l’Organisation
+des Nations Unies de procéder à ces nominations conformément à la let. e);
 
-164
+162
 
 Droit de la mer. Conv. des Nations Unies
 
 0.747.305.15
 
-sée à l’autre partie, soit demander au Secrétaire général de l’Organisation
-des Nations Unies de procéder à ces nominations conformément à la let. e);
 d)
 
 dans un délai de 30 jours à compter de la date de la dernière nomination, les
@@ -9260,15 +9217,15 @@ Rapport
 1. La commission fait rapport dans les douze mois qui suivent sa constitution. Son
 rapport contient tout accord intervenu et, à défaut d’accord, ses conclusions sur tous
 les points de fait ou de droit se rapportant à l’objet du différend, ainsi que les
-165
+recommandations qu’elle juge appropriées au fins d’un règlement amiable. Le
+rapport est déposé auprès du Secrétaire général de l’Organisation des Nations Unies
+et transmis aux parties au différend.
+163
 
 0.747.305.15
 
 Navigation
 
-recommandations qu’elle juge appropriées au fins d’un règlement amiable. Le
-rapport est déposé auprès du Secrétaire général de l’Organisation des Nations Unies
-et transmis aux parties au différend.
 2. Le rapport de la commission, y compris toutes conclusions ou recommandations
 y figurant, ne lie pas les parties.
 Art. 8
@@ -9288,12 +9245,11 @@ Art. 10
 
 Droit des parties de déroger à la procédure
 
-Les parties au différend, par un accord applicable à ce seul différend, peuvent
-convenir de déroger à toute disposition de la présente annexe.
+Les parties au différend, par un accord applicable à ce seul différend, peuvent convenir de déroger à toute disposition de la présente annexe.
 
 Section 2
-Soumission obligatoire à la procédure de conciliation conformément
-à la section 3 de la partie XV
+Soumission obligatoire à la procédure de conciliation conformément à
+la section 3 de la partie XV
 Art. 11
 
 Ouverture de la procédure
@@ -9312,7 +9268,7 @@ Le fait pour une ou plusieurs parties au différend de ne pas répondre à la no
 d’engagement d’une procédure de conciliation ou de ne pas se soumettre à une telle
 procédure ne constitue pas un obstacle à la procédure.
 
-166
+164
 
 Droit de la mer. Conv. des Nations Unies
 
@@ -9329,9 +9285,9 @@ Art. 14
 Application de la section 1
 
 Les art. 2 à 10 de la section 1 de la présente annexe s’appliquent sous réserve des
-dispositions de la présente section.
+dispositions de la présente section
 
-167
+165
 
 0.747.305.15
 
@@ -9385,7 +9341,7 @@ Tribunal s’il s’agit d’une élection ultérieure, invite par écrit les Et
 communiquer le nom de leurs candidats dans un délai de deux mois. Le Secrétaire
 général ou le Greffier dresse une liste alphabétique des candidats ainsi désignés, en
 
-168
+166
 
 Droit de la mer. Conv. des Nations Unies
 
@@ -9437,7 +9393,7 @@ entreprise s’occupant de l’exploration ou de l’exploitation des ressources
 ou des fonds marins ou d’une autre utilisation commerciale de la mer ou des fonds
 marins.
 
-169
+167
 
 0.747.305.15
 
@@ -9445,7 +9401,8 @@ Navigation
 
 2. Un membre du Tribunal ne peut exercer les fonctions d’agent, de conseil ou
 d’avocat dans aucune affaire.
-3. En cas de doute sur ces points, le Tribunal décide à la majorité des autres membres présents.
+3. En cas de doute sur ces points, le Tribunal décide à la majorité des autres
+membres présents.
 Art. 8
 
 Conditions relatives à la participation des membres au règlement
@@ -9458,7 +9415,8 @@ tout autre titre.
 2. Si, pour une raison spéciale, un membre du Tribunal estime devoir ne pas participer au règlement d’une affaire déterminée, il en informe le Président du Tribunal.
 3. Si le Président estime qu’un membre du Tribunal ne doit pas, pour une raison
 spéciale, siéger dans une affaire déterminée, il l’en avertit.
-4. En cas de doute sur ces points, le Tribunal décide à la majorité des autres membres présents.
+4. En cas de doute sur ces points, le Tribunal décide à la majorité des autres
+membres présents.
 Art. 9
 
 Conséquence du fait qu’un membre cesse de répondre
@@ -9487,7 +9445,7 @@ rééligibles.
 fonctionnaires qui seraient nécessaires.
 3. Le Président et le Greffier résident au siège du Tribunal.
 
-170
+168
 
 Droit de la mer. Conv. des Nations Unies
 
@@ -9542,7 +9500,7 @@ un différend conservent le droit de siéger.
 2. Si le Tribunal, lorsqu’il connaît d’un différend, comprend un membre de la
 nationalité d’une des parties, toute autre partie peut désigner une personne de son
 choix pour siéger en qualité de membre du Tribunal.
-171
+169
 
 0.747.305.15
 
@@ -9591,7 +9549,7 @@ Frais du Tribunal
 conditions et de la manière arrêtées lors de réunions des Etats Parties.
 2. Si une entité autre qu’un Etat Partie ou l’Autorité est partie à un différend dont le
 Tribunal est saisi, celui-ci fixe la contribution de cette partie aux frais du Tribunal.
-172
+170
 
 Droit de la mer. Conv. des Nations Unies
 
@@ -9650,7 +9608,7 @@ Mesures conservatoires
 1. Conformément à l’art. 290, le Tribunal et la Chambre pour le règlement des
 différends relatifs aux fonds marins ont le pouvoir de prescrire des mesures conservatoires.
 
-173
+171
 
 0.747.305.15
 
@@ -9700,10 +9658,12 @@ Jugement
 
 1. Le jugement est motivé.
 2. Il mentionne le nom des membres du Tribunal qui y ont pris part.
-3. Si le jugement n’exprime pas, en tout ou en partie, l’opinion unanime des membres du Tribunal, tout membre a le droit d’y joindre l’exposé de son opinion individuelle ou dissidente.
+3. Si le jugement n’exprime pas, en tout ou en partie, l’opinion unanime des
+membres du Tribunal, tout membre a le droit d’y joindre l’exposé de son opinion
+individuelle ou dissidente.
 4. Le jugement est signé par le Président et par le Greffier. Il est lu en séance publique, les parties ayant été dûment prévenues.
 
-174
+172
 
 Droit de la mer. Conv. des Nations Unies
 
@@ -9758,7 +9718,7 @@ Composition
 l’art. 14 de la présente annexe se compose de onze membres choisis par le Tribunal
 parmi ses membres élus, à la majorité de ceux-ci.
 
-175
+173
 
 0.747.305.15
 
@@ -9785,11 +9745,11 @@ Chambres ad hoc
 une chambre ad hoc, composée de trois de ses membres, pour connaître d’un différend déterminé dont elle est saisie conformément à l’art. 188, par. 1, let. b). La
 composition de cette chambre est arrêtée par la Chambre pour le règlement des
 différends relatifs aux fonds marins avec l’assentiment des parties.
-2. Si les parties ne s’entendent pas sur la composition d’une chambre ad hoc, chaque partie au différend nomme un membre et le troisième membre est nommé d’un
-commun accord entre elles. Si les parties ne peuvent s’entendre ou si une partie ne
-nomme pas de membre, le Président de la Chambre pour le règlement des différends
-relatifs aux fonds marins nomme sans délai le ou les membres manquants, qui sont
-choisis parmi les membres de cette Chambre, après consultation des parties.
+2. Si les parties ne s’entendent pas sur la composition d’une chambre ad hoc,
+chaque partie au différend nomme un membre et le troisième membre est nommé
+d’un commun accord entre elles. Si les parties ne peuvent s’entendre ou si une partie
+ne nomme pas de membre, le Président de la Chambre pour le règlement des différends relatifs aux fonds marins nomme sans délai le ou les membres manquants, qui
+sont choisis parmi les membres de cette Chambre, après consultation des parties.
 3. Les membres d’une chambre ad hoc ne doivent être au service d’aucune des
 parties au différend, ni être ressortissants d’aucune d’entre elles.
 Art. 37
@@ -9811,7 +9771,7 @@ b)
 
 les clauses de tout contrat relatif à des activités menées dans la Zone, à propos de toutes questions se rapportant à ce contrat.
 
-176
+174
 
 Droit de la mer. Conv. des Nations Unies
 
@@ -9848,7 +9808,7 @@ l’art. 314.
 3. Le Tribunal peut, par voie de communications écrites, soumettre à l’examen des
 Etats Parties les propositions d’amendements à la présente annexe qu’il juge nécessaire, conformément aux par. 1 et 2.
 
-177
+175
 
 0.747.305.15
 
@@ -9911,7 +9871,7 @@ moins que les parties n’en conviennent autrement. Les parties nomment le
 Président du tribunal arbitral parmi ces trois membres. Si, dans un délai de
 60 jours à compter de la réception de la notification visée à l’art. 1 de la pré-
 
-178
+176
 
 Droit de la mer. Conv. des Nations Unies
 
@@ -9932,8 +9892,7 @@ procède. Si celui-ci est empêché ou est ressortissant de l’une des parties,
 nominations sont effectuées par le membre le plus ancien du Tribunal qui est
 disponible et qui n’est ressortissant d’aucune des parties. Il est procédé à ces
 nominations en choisissant sur la liste visée à l’art. 2 de la présente annexe
-dans un délai de 30 jours à compter de la réception de la demande et en
-consultation avec les parties. Les membres ainsi nommés doivent être de
+dans un délai de 30 jours à compter de la réception de la demande et en consultation avec les parties. Les membres ainsi nommés doivent être de
 nationalités différentes et n’être au service d’aucune des parties au différend;
 ils ne doivent pas résider habituellement sur le territoire de l’une des parties,
 ni être ressortissants d’aucune d’elles;
@@ -9970,7 +9929,7 @@ Procédure
 A moins que les parties n’en conviennent autrement, le tribunal arbitral arrête luimême sa procédure en donnant à chaque partie la possibilité d’être entendue et
 d’exposer sa cause.
 
-179
+177
 
 0.747.305.15
 Art. 6
@@ -10029,7 +9988,7 @@ La sentence est définitive et sans appel, à moins que les parties au différen
 soient convenues à l’avance d’une procédure d’appel. Toutes les parties au différend
 doivent s’y conformer.
 
-180
+178
 
 Droit de la mer. Conv. des Nations Unies
 
@@ -10039,10 +9998,9 @@ Art. 12
 
 Interprétation ou exécution de la sentence
 
-1. Toute contestation pouvant surgir entre les parties au différend en ce qui concerne l’interprétation ou la manière d’exécuter la sentence peut être soumise par l’une
-ou l’autre des parties à la décision du tribunal arbitral qui a prononcé la sentence. A
-cet effet, il est pourvu aux sièges devenus vacants selon la méthode prévue pour la
-nomination initiale des membres du tribunal.
+1. Toute contestation pouvant surgir entre les parties au différend en ce qui concerne l’interprétation ou la manière d’exécuter la sentence peut être soumise par
+l’une ou l’autre des parties à la décision du tribunal arbitral qui a prononcé la sentence. A cet effet, il est pourvu aux sièges devenus vacants selon la méthode prévue
+pour la nomination initiale des membres du tribunal.
 2. Si toutes les parties au différend en conviennent, toute contestation de ce genre
 peut être soumise à une autre cour ou à un autre tribunal, conformément à l’art. 287.
 Art. 13
@@ -10052,7 +10010,7 @@ Application à des entités autres que les Etats Parties
 La présente annexe s’applique mutatis mutandis à tout différend mettant en cause
 des entités autres que les Etats Parties.
 
-181
+179
 
 0.747.305.15
 
@@ -10079,8 +10037,8 @@ Listes d’experts
 pêche, 2) la protection et la préservation du milieu marin, 3) la recherche scientifique marine ou 4) la navigation, y compris la pollution par les navires ou par immersion.
 2. En matière de pêche, la liste d’experts est dressée et tenue par l’Organisation des
 Nations Unies pour l’alimentation et l’agriculture, en matière de protection et de
-préservation du milieu marin par le Programme des Nations Unies pour l’environnement, en matière de recherche scientifique marine par la Commission océanographique intergouvernementale, en matière de navigation, y compris la pollution par les
-navires ou par immersion, par l’Organisation maritime internationale, ou, dans
+préservation du milieu marin par le Programme des Nations Unies pour l’environnement, en matière de recherche scientifique marine par la Commission océanographique intergouvernementale, en matière de navigation, y compris la pollution par
+les navires ou par immersion, par l’Organisation maritime internationale, ou, dans
 chaque cas, par l’organe subsidiaire approprié auquel l’organisation, le programme
 ou la commission en question a délégué cette fonction.
 3. Chaque Etat Partie peut désigner, dans chacun de ces domaines, deux experts qui
@@ -10095,7 +10053,7 @@ supplémentaires auxquelles il a droit.
 qui l’a désigné, étant entendu que cet expert continue de siéger au sein de tout tribunal arbitral spécial auquel il a été nommé jusqu’à ce que la procédure devant ce
 tribunal soit achevée.
 
-182
+180
 
 Droit de la mer. Conv. des Nations Unies
 
@@ -10122,8 +10080,9 @@ la présente annexe;
 c)
 
 l’autre partie au différend nomme, dans un délai de 30 jours à compter de la
-réception de la notification visée à l’art. 1 de la présente annexe, deux membres qui sont choisis de préférence sur la liste ou les listes se rapportant à
-l’objet du différend, et dont l’un peut être de ses ressortissants. Si la nomination n’intervient pas dans ce délai, la partie qui a ouvert la procédure peut,
+réception de la notification visée à l’art. 1 de la présente annexe, deux
+membres qui sont choisis de préférence sur la liste ou les listes se rapportant
+à l’objet du différend, et dont l’un peut être de ses ressortissants. Si la nomination n’intervient pas dans ce délai, la partie qui a ouvert la procédure peut,
 dans les deux semaines qui suivent l’expiration du délai, demander qu’il soit
 procédé à cette nomination conformément à la let. e);
 
@@ -10154,12 +10113,6 @@ f)
 
 il est pourvu à tout siège vacant de la manière prévue pour la nomination initiale;
 
-183
-
-0.747.305.15
-
-Navigation
-
 g)
 
 les parties qui font cause commune nomment conjointement deux membres
@@ -10167,13 +10120,17 @@ du tribunal d’un commun accord. Lorsqu’il y a en présence plusieurs parties
 qui font cause séparée, ou en cas de désaccord sur le point de savoir si elles
 font cause commune, chacune d’entre elles nomme un membre du tribunal;
 
-h)
+181
 
-les let. a) à f) s’appliquent dans toute la mesure du possible aux différends
-opposant plus de deux parties.
+0.747.305.15
+h)
 
 Art. 4
 
+Navigation
+
+les let. a) à f) s’appliquent dans toute la mesure du possible aux différends
+opposant plus de deux parties.
 Dispositions générales
 
 Les art. 4 à 13 de l’annexe VII s’appliquent mutatis mutandis à la procédure
@@ -10195,7 +10152,7 @@ formuler des recommandations qui n’ont pas valeur de décision et constituent 
 4. Sous réserve du par. 2, le tribunal arbitral spécial se conforme à la présente
 annexe, à moins que les parties n’en conviennent autrement.
 
-184
+182
 
 Droit de la mer. Conv. des Nations Unies
 
@@ -10239,16 +10196,15 @@ Convention lui ont transféré compétence, une organisation internationale exer
 droits et s’acquitte des obligations qui autrement seraient ceux de ces Etats en vertu
 de la Convention. Les Etats membres d’une organisation internationale n’exercent
 pas la compétence qu’ils lui ont transférée.
-
-185
+4. La participation d’une organisation internationale n’entraîne en aucun cas une
+représentation supérieure à celle à laquelle ses Etats membres Parties à la Convention pourraient autrement prétendre; cette disposition s’applique notamment aux
+droits en matière de prise de décisions.
+183
 
 0.747.305.15
 
 Navigation
 
-4. La participation d’une organisation internationale n’entraîne en aucun cas une
-représentation supérieure à celle à laquelle ses Etats membres Parties à la Convention pourraient autrement prétendre; cette disposition s’applique notamment aux
-droits en matière de prise de décisions.
 5. La participation d’une organisation internationale ne confère à ses Etats membres
 qui ne sont pas Parties à la Convention aucun des droits prévus par celle-ci.
 6. En cas de conflit entre les obligations qui incombent à une organisation internationale en vertu de la Convention et celles qui lui incombent en vertu de l’accord
@@ -10287,7 +10243,8 @@ Responsabilité
 1. Les Parties ayant compétence en vertu de l’art. 5 de la présente annexe sont
 responsables de tous manquements aux obligations découlant de la Convention et de
 toutes autres violations de celle-ci.
-186
+
+184
 
 Droit de la mer. Conv. des Nations Unies
 
@@ -10343,7 +10300,7 @@ iii) l’instrument de confirmation formelle ou d’adhésion d’une organisati
 internationale n’entre pas en ligne de compte pour l’application de
 l’art. 316, par. 1 et 2, dans tous les autres cas;
 
-187
+185
 
 0.747.305.15
 c)
@@ -10352,7 +10309,7 @@ i)
 
 ii)
 
-188
+186
 
 Navigation
 
@@ -10369,7 +10326,7 @@ dénonciation prend effet immédiatement.
 
 Droit de la mer. Conv. des Nations Unies
 
-Champ d’application le 28 novembre 20136
+Champ d’application le 9 février 20166
 Etats parties
 
 Ratification
@@ -10401,7 +10358,7 @@ Bosnie et Herzégovine
 Botswana
 Brésil*
 Brunéi
-Bulgarie**
+Bulgarie* **
 Burkina Faso
 Cameroun
 Canada*
@@ -10411,7 +10368,7 @@ Chine*
 Chypre
 Comores
 Congo (Brazzaville)
-Congo (Kinshasa)
+Congo (Kinshasa)*
 Corée (Sud)*
 Costa Rica*
 Côte d’Ivoire
@@ -10576,11 +10533,11 @@ Entrée en vigueur
 1994
 1994
 
-RO 2009 3397, 2011 4625 et 2014 129.
+RO 2009 3397, 2011 4625, 2014 129, 2016 621.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (/www.dfae.admin.ch/traites).
 
-189
+187
 
 0.747.305.15
 
@@ -10604,12 +10561,12 @@ Espagne*
 Estonie*
 Fidji*
 Finlande* **
-France*
+France* **
 Gabon*
 Gambie
 Géorgie
-Ghana*
-Grèce
+Ghana
+Grèce*
 Grenade
 Guatemala*
 Guinée
@@ -10681,7 +10638,7 @@ Lesotho
 5 juin
 31 mai
 
-190
+188
 
 Entrée en vigueur
 
@@ -10828,8 +10785,6 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
-Entrée en vigueur
-
 Lettonie* **
 Liban
 Libéria
@@ -10866,13 +10821,13 @@ Oman*
 Ouganda
 Pakistan*
 Palaos*
+Palestine
 Panama*
 Papouasie-Nouvelle-Guinée
 Paraguay
-Pays-Bas* ** a
+Pays-Bas* **
+Aruba
 Curaçao*
-Partie caraïbe (Bonaire,
-Sint Eustatius et Saba) *
 
 23 décembre
 5 janvier
@@ -10910,11 +10865,15 @@ Sint Eustatius et Saba) *
 9 novembre
 26 février
 30 septembre
+2 janvier
 1er juillet
 14 janvier
 26 septembre
 28 juin
+23 juillet
 13 février
+
+Entrée en vigueur
 
 2004 A
 1995
@@ -10952,10 +10911,12 @@ Sint Eustatius et Saba) *
 1990
 1997
 1996 A
+2015 A
 1996
 1997
 1986
 1996
+2014
 2009
 
 22 janvier
@@ -10994,10 +10955,12 @@ Sint Eustatius et Saba) *
 16 novembre
 28 mars
 30 octobre
+1er février
 31 juillet
 13 février
 16 novembre
 28 juillet
+23 juillet
 13 février
 
 2005
@@ -11036,21 +10999,15 @@ Sint Eustatius et Saba) *
 1994
 1997
 1996
+2015
 1996
 1997
 1994
 1996
+2014
 2009
 
-13 février
-
-2009
-
-13 février
-
-2009
-
-191
+189
 
 0.747.305.15
 
@@ -11063,6 +11020,9 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Partie caraïbe (Bonaire,
+Sint Eustatius et Saba)*
+13 février
 Sint Maarten*
 13 février
 Philippines*
@@ -11079,7 +11039,7 @@ République tchèque
 21 juin
 Roumanie*
 17 décembre
-Royaume-Uni*
+Royaume-Uni* **
 25 juillet
 Anguilla
 25 juillet
@@ -11094,8 +11054,8 @@ Ile de Man
 Iles Cayman
 25 juillet
 Iles Falkland et dépendances
-(Géorgie du Sud et îles
-Sandwich du Sud)
+(Géorgie du Sud et
+îles Sandwich du Sud)
 25 juillet
 Iles Pitcairn (Ducie, Oeno,
 Henderson et Pitcairn)
@@ -11109,12 +11069,10 @@ Jersey
 Montserrat
 25 juillet
 Sainte-Hélène et dépendances
-(Ascension et Tristan da
-Cunha)
-25 juillet
+(Ascension et Tristan da Cunha) 25 juillet
 Territoire antarctique britannique 25 juillet
-Territoire britannique de l’Océan
-Indien
+Territoire britannique de
+l’Océan Indien
 25 juillet
 Russie* **
 12 mars
@@ -11140,13 +11098,12 @@ Singapour
 17 novembre
 Slovaquie
 8 mai
-Slovénie*
-16 juin
 
-192
+190
 
 Entrée en vigueur
 
+2009
 2009
 1984
 1998
@@ -11164,6 +11121,7 @@ Entrée en vigueur
 1997
 
 13 février
+13 février
 16 novembre
 13 décembre
 3 décembre
@@ -11179,6 +11137,7 @@ Entrée en vigueur
 24 août
 24 août
 
+2009
 2009
 1994
 1998
@@ -11241,7 +11200,6 @@ Entrée en vigueur
 1994
 1994
 1996
-1995 S
 
 24 août
 11 avril
@@ -11256,7 +11214,6 @@ Entrée en vigueur
 11 janvier
 17 décembre
 7 juin
-16 novembre
 
 1997
 1997
@@ -11271,7 +11228,6 @@ Entrée en vigueur
 1995
 1994
 1996
-1994
 
 0.747.305.15
 
@@ -11284,6 +11240,7 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Slovénie*
 Somalie
 Soudan*
 Sri Lanka*
@@ -11309,6 +11266,7 @@ Yémen*
 Zambie
 Zimbabwe
 
+16 juin
 24 juillet
 23 janvier
 19 juillet
@@ -11334,13 +11292,9 @@ Zimbabwe
 7 mars
 24 février
 
-*
-**
-
-a
-
 Entrée en vigueur
 
+1995 S
 1989
 1985
 1994
@@ -11369,6 +11323,7 @@ Entrée en vigueur
 16 novembre
 16 novembre
 16 novembre
+16 novembre
 25 juillet
 31 mai
 8 août
@@ -11394,6 +11349,7 @@ Entrée en vigueur
 1994
 1994
 1994
+1994
 1996
 2009
 1998
@@ -11416,15 +11372,14 @@ Entrée en vigueur
 1994
 1994
 
-Réserves et déclarations.
-Objections.
+* Réserves et déclarations.
+** Objections.
 Les réserves, déclarations et objections, à l’exception de celles de la Suisse, ne sont pas
 publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du
-site Internet des Nations Unies : http://treaties.un.org/ ou obtenus à la Direction du droit
+site Internet des Nations Unies: http://treaties.un.org/ ou obtenus à la Direction du droit
 international public (DDIP), Section des traités internationaux, 3003 Berne.
-Pour le Royaume en Europe.
 
-193
+191
 
 0.747.305.15
 
@@ -11436,4 +11391,4 @@ Déclaration selon l’art. 287 de la Convention
 Le Tribunal international du droit de la mer est choisi comme seul organe compétent
 pour les litiges en matière de droit de la mer.
 
-194
+192

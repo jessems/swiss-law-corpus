@@ -4,8 +4,8 @@ sr: "0.747.305.15"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/416"
 title: "Convenzione delle Nazioni Unite del 10 dicembre 1982 sul diritto del mare (con allegati)"
 lang: "it"
-version: "2013-11-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/416/20131128/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-416-20131128-it-pdf-a.pdf"
+version: "2016-02-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/416/20160209/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-416-20160209-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvata dall’Assemblea federale il 19 dicembre 20082
 Strumento di ratifica depositato dalla Svizzera il 1° maggio 2009
 Entrata in vigore per la Svizzera il 31 maggio 2009
 
-(Stato 28 novembre 2013)
+(Stato 9 febbraio 2016)
 
 Gli Stati contraenti della presente Convenzione,
 animati dal desiderio di disciplinare, in uno spirito di mutua comprensione e cooperazione, tutti i problemi relativi al diritto del mare e coscienti della portata storica
@@ -46,10 +46,10 @@ mari e degli oceani ed il loro sottosuolo, oltre i limiti della giurisdizione na
 così come le loro risorse, sono patrimonio comune dell’umanità e che la loro esplorazione e sfruttamento vengono condotti a beneficio di tutta l’umanità, indipendentemente dalla collocazione geografica degli Stati,
 convinti che la codificazione e lo sviluppo progressivo del diritto del mare realizzati
 con la presente Convenzione contribuiranno al rafforzamento della pace, della
-sicurezza, della cooperazione e delle relazioni amichevoli tra tutte le nazioni conRU 2009 3209; FF 2008 3487
+sicurezza, della cooperazione e delle relazioni amichevoli tra tutte le nazioni conformemente ai principi di giustizia e di uguaglianza dei diritti e che promuoveranno
+RU 2009 3209; FF 2008 3487
 1
-Traduzione dall’originale francese e inglese. Il testo originale francese è pubblicato sotto
-lo stesso numero nell’ediz. franc. della presente Raccolta.
+Dai testi originali francese ed inglese.
 2
 Art. 1 cpv. 1 del DF del 19 dic. 2008 (RU 2009 3207).
 
@@ -57,17 +57,15 @@ Art. 1 cpv. 1 del DF del 19 dic. 2008 (RU 2009 3207).
 
 0.747.305.15
 
-Navigazione marittima
+Navigazione
 
-formemente ai principi di giustizia e di uguaglianza dei diritti e che promuoveranno
 il progresso economico e sociale di tutti i popoli del mondo, conformemente agli
 scopi ed ai princìpi delle Nazioni Unite, quali sono enunciati nella Carta3,
 affermando che le questioni non disciplinate dalla presente Convenzione continuano
 ad essere disciplinate dalle norme e dai princìpi del diritto internazionale generale,
 hanno convenuto quanto segue:
 
-Parte I
-Introduzione
+Parte I: Introduzione
 Art. 1
 
 Uso dei termini e ambito d’applicazione
@@ -99,6 +97,9 @@ strutture artificiali e relative attrezzature, purché non si tratti dei rifiuti
 di altri materiali destinati o trasportati a bordo di navi, aeromobili, piattaforme o altre strutture artificiali, la cui funzione sia lo smaltimento di
 tali materiali, oppure dei residui derivati dalla lavorazione di tali rifiuti
 o altri materiali, che avvenga a bordo di tali navi, aeromobili, piattaforme o altre strutture artificiali
+ii) il deposito di materiali per fini diversi dalla semplice eliminazione degli
+stessi, purché tale deposito non vada contro gli obiettivi della presente
+Convenzione.
 
 3
 
@@ -108,13 +109,7 @@ RS 0.120
 
 Diritto del mare. Conv. delle Nazioni Unite
 
-ii)
-
 0.747.305.15
-
-il deposito di materiali per fini diversi dalla semplice eliminazione degli
-stessi, purché tale deposito non vada contro gli obiettivi della presente
-Convenzione.
 
 (2) 1. Per «Stati contraenti» si intendono gli Stati che hanno consentito ad essere
 vincolati dalla presente Convenzione, nei confronti dei quali la presente Convenzione è in vigore.
@@ -123,8 +118,7 @@ all’articolo 305 numero 1 lettere b), c), d), e) ed f), che diventano Parti co
 presente Convenzione conformemente alle condizioni a ciascuno pertinenti, ed entro
 questi limiti la definizione «Stati contraenti» si riferisce a questi soggetti.
 
-Parte II
-Mare territoriale e zona contigua
+Parte II: Mare territoriale e zona contigua
 Sezione 1: Disposizioni generali
 Art. 2
 
@@ -152,13 +146,7 @@ Limite esterno del mare territoriale
 Il limite esterno del mare territoriale è la linea ciascun punto della quale si trova ad
 una distanza dal punto più prossimo della linea di base, uguale alla larghezza del
 mare territoriale.
-
-3
-
-0.747.305.15
 Art. 5
-
-Navigazione marittima
 
 Linea di base normale
 
@@ -166,7 +154,13 @@ Salvo diversa disposizione della presente Convenzione, la linea di base normale
 dalla quale si misura la larghezza del mare territoriale è la linea di bassa marea lungo
 la costa, come indicata sulle carte nautiche a grande scala ufficialmente riconosciute
 dallo Stato costiero.
+
+3
+
+0.747.305.15
 Art. 6
+
+Navigazione
 
 Scogliere affioranti
 
@@ -206,18 +200,18 @@ Acque interne
 1. Con l’eccezione di quanto disposto nella Parte IV, le acque situate verso terra
 rispetto alla linea di base del mare territoriale fanno parte delle acque interne dello
 Stato.
+2. Quando una linea di base diritta determinata conformemente al metodo descritto
+all’articolo 7 ha l’effetto di assoggettare al regime di acque interne aree che in
+precedenza non erano considerate tali, il diritto di passaggio inoffensivo previsto
+dalla presente Convenzione si estende a quelle acque.
 
 4
 
 Diritto del mare. Conv. delle Nazioni Unite
 
-0.747.305.15
-
-2. Quando una linea di base diritta determinata conformemente al metodo descritto
-all’articolo 7 ha l’effetto di assoggettare al regime di acque interne aree che in
-precedenza non erano considerate tali, il diritto di passaggio inoffensivo previsto
-dalla presente Convenzione si estende a quelle acque.
 Art. 9
+
+0.747.305.15
 
 Foci dei fiumi
 
@@ -256,20 +250,20 @@ Porti
 Ai fini della delimitazione del mare territoriale, le opere portuali permanenti più
 esterne che formano parte integrante del sistema portuale, sono considerate come
 facenti parte della costa. Le installazioni situate al largo della costa e le isole artificiali non sono considerate opere portuali permanenti.
-
-5
-
-0.747.305.15
 Art. 12
-
-Navigazione marittima
 
 Rade
 
 Le rade che vengono normalmente usate per carico, scarico e ancoraggio delle navi,
 e che sarebbero altrimenti situate per intero o in parte al di fuori del limite esterno
 del mare territoriale, sono considerate come facenti parte del mare territoriale.
+
+5
+
+0.747.305.15
 Art. 13
+
+Navigazione
 
 Bassifondi emergenti a bassa marea
 
@@ -289,8 +283,8 @@ Lo Stato costiero, a seconda delle diverse situazioni, può determinare le linee
 mediante uno qualsiasi dei metodi previsti agli articoli precedenti.
 Art. 15
 
-Delimitazione del mare territoriale tra Stati a coste opposte
-o adiacenti
+Delimitazione del mare territoriale tra Stati a coste opposte o
+adiacenti
 
 Quando le coste di due Stati si fronteggiano o sono adiacenti, nessuno dei due Stati
 ha il diritto, in assenza di accordi contrari, di estendere il proprio mare territoriale al
@@ -392,7 +386,7 @@ Stato costiero;
 
 0.747.305.15
 
-Navigazione marittima
+Navigazione
 
 h)
 
@@ -477,8 +471,8 @@ Art. 22
 
 0.747.305.15
 
-Corridoi di traffico e schemi di separazione del traffico
-nel mare territoriale
+Corridoi di traffico e schemi di separazione del traffico nel mare
+territoriale
 
 1. Lo Stato costiero può, quando la sicurezza della navigazione lo richieda, esigere
 dalle navi straniere che esercitano il diritto di passaggio inoffensivo nel suo mare
@@ -509,9 +503,9 @@ dell’intensità del traffico.
 4. Lo Stato costiero indica chiaramente tali corridoi di traffico e schemi di separazione del traffico su carte nautiche alle quali dà opportuna diffusione.
 Art. 23
 
-Navi straniere a propulsione nucleare e navi adibite al trasporto
-di materiali nucleari o altre sostanze intrinsecamente pericolose
-o nocive
+Navi straniere a propulsione nucleare e navi adibite al trasporto di
+materiali nucleari o altre sostanze intrinsecamente pericolose o
+nocive
 
 Le navi straniere a propulsione nucleare e le navi adibite al trasporto di materiali
 nucleari o di altre sostanze intrinsecamente pericolose o nocive, nell’esercitare il
@@ -544,7 +538,7 @@ navigazione esistente nel suo mare territoriale, del quale sia a conoscenza.
 0.747.305.15
 Art. 25
 
-Navigazione marittima
+Navigazione
 
 Diritti di protezione dello Stato costiero
 
@@ -569,9 +563,8 @@ passaggio attraverso il mare territoriale.
 territoriale, a solo titolo di pagamento per specifici servizi resi alla nave stessa. Tali
 tasse sono imposte senza discriminazione.
 
-Sottosezione B:
-Norme applicabili alle navi mercantili e alle navi di stato utilizzate
-per scopi commerciali
+Sottosezione B: Norme applicabili alle navi mercantili e alle navi di
+stato utilizzate per scopi commerciali
 Art. 27
 
 Giurisdizione penale a bordo di una nave straniera
@@ -580,9 +573,6 @@ Giurisdizione penale a bordo di una nave straniera
 di una nave straniera in transito nel mare territoriale, al fine di procedere ad arresti o
 condurre indagini connesse con reati commessi a bordo durante il passaggio, salvo
 nei seguenti casi:
-
-10
-
 a)
 
 se le conseguenze del reato si estendono allo Stato costiero;
@@ -601,13 +591,15 @@ d)
 
 se tali misure sono necessarie per la repressione del traffico illecito di stupefacenti o sostanze psicotrope.
 
+2. Le disposizioni di cui sopra non invalidano il diritto dello Stato costiero di adottare le misure previste dalle proprie leggi per procedere ad arresti o indagini di bordo
+di navi straniere che transitano nel mare territoriale dopo aver lasciato le acque
+interne.
+10
+
 Diritto del mare. Conv. delle Nazioni Unite
 
 0.747.305.15
 
-2. Le disposizioni di cui sopra non invalidano il diritto dello Stato costiero di adottare le misure previste dalle proprie leggi per procedere ad arresti o indagini di bordo
-di navi straniere che transitano nel mare territoriale dopo aver lasciato le acque
-interne.
 3. Nei casi previsti ai numeri 1 e 2, lo Stato costiero informa, se il comandante della
 nave lo richiede, un agente diplomatico o funzionario consolare dello Stato di bandiera prima di adottare qualsiasi misura, e facilita i contatti tra costoro e l’equipaggio della nave. In casi di emergenza tale notifica può essere comunicata mentre
 le misure sono in corso di esecuzione.
@@ -634,9 +626,8 @@ leggi, di procedere a misure esecutive o cautelari nell’ambito di un procedime
 civile nei confronti di una nave straniera che stazioni nel mare territoriale o che
 transiti nel mare territoriale dopo aver lasciato le acque interne.
 
-Sottosezione C:
-Norme applicabili alle navi da guerra e alle navi di stato in Servizio
-non commerciale
+Sottosezione C: Norme applicabili alle navi da guerra e alle navi di
+stato in Servizio non commerciale
 Art. 29
 
 Definizione di nave da guerra
@@ -646,19 +637,19 @@ appartenga alle Forze Armate di uno Stato, che porti i segni distintivi esterior
 navi militari della sua nazionalità e sia posta sotto il comando di un Ufficiale di
 Marina al servizio dello stato e iscritto nell’apposito ruolo degli Ufficiali o in documento equipollente, il cui equipaggio sia sottoposto alle regole della disciplina
 militare.
-
-11
-
-0.747.305.15
 Art. 30
 
-Navigazione marittima
-
-Inosservanza da parte di una nave da guerra delle leggi
-e dei regolamenti dello Stato costiero
+Inosservanza da parte di una nave da guerra delle leggi e dei
+regolamenti dello Stato costiero
 
 Se una nave da guerra non si attiene alle leggi e ai regolamenti dello Stato costiero
-relativi al passaggio attraverso il suo mare territoriale, e ignora la richiesta di adeguarvisi, lo Stato costiero può pretendere che essa abbandoni immediatamente il
+relativi al passaggio attraverso il suo mare territoriale, e ignora la richiesta di ade11
+
+0.747.305.15
+
+Navigazione
+
+guarvisi, lo Stato costiero può pretendere che essa abbandoni immediatamente il
 mare territoriale.
 Art. 31
 
@@ -672,8 +663,8 @@ Stato costiero concernenti il passaggio nel mare territoriale o delle disposizio
 presente Convenzione o di altre norme del diritto internazionale.
 Art. 32
 
-Immunità delle navi da guerra e di altre navi di Stato in servizio
-non commerciale
+Immunità delle navi da guerra e di altre navi di Stato in servizio non
+commerciale
 
 Con le eccezioni contenute nella sottosezione A e negli articoli 30 e 31, nessuna
 disposizione della presente Convenzione pregiudica le immunità delle navi da guerra
@@ -699,24 +690,24 @@ proprio territorio o mare territoriale.
 2. La zona contigua non può estendersi oltre 24 miglia marine dalla linea di base da
 cui si misura la larghezza del mare territoriale.
 
+Parte III: Stretti usati per la navigazione internazionale
+Sezione 1: Norme generali
+Art. 34
+
+Regime giuridico delle acque che formano stretti usati per la
+navigazione internazionale
+
+1. Il regime del passaggio attraverso gli stretti usati per la navigazione internazionale, quale viene stabilito nella presente Parte, non deve sotto alcun altro aspetto
+modificare né il regime giuridico delle acque di tali stretti, né l’esercizio di sovranità
+o giurisdizione su tali acque, sui relativi fondi marini, sul loro sottosuolo e sullo
+spazio aereo soprastante, da parte degli Stati rivieraschi.
+
 12
 
 Diritto del mare. Conv. delle Nazioni Unite
 
 0.747.305.15
 
-Parte III
-Stretti usati per la navigazione internazionale
-Sezione 1: Norme generali
-Art. 34
-
-Regime giuridico delle acque che formano stretti usati
-per la navigazione internazionale
-
-1. Il regime del passaggio attraverso gli stretti usati per la navigazione internazionale, quale viene stabilito nella presente Parte, non deve sotto alcun altro aspetto
-modificare né il regime giuridico delle acque di tali stretti, né l’esercizio di sovranità
-o giurisdizione su tali acque, sui relativi fondi marini, sul loro sottosuolo e sullo
-spazio aereo soprastante, da parte degli Stati rivieraschi.
 2. La sovranità o la giurisdizione degli Stati rivieraschi viene esercitata conformemente alla presente Parte e alle altre norme del diritto internazionale.
 Art. 35
 
@@ -751,12 +742,6 @@ sia di convenienza comparabile dal punto di vista della navigazione e delle sue
 caratteristiche idrografiche; a tali rotte si applicano le altre Parti pertinenti della
 presente Convenzione, ivi comprese le disposizioni relative alla libertà di navigazione e di sorvolo.
 
-13
-
-0.747.305.15
-
-Navigazione marittima
-
 Sezione 2: Passaggio in transito
 Art. 37
 
@@ -774,6 +759,13 @@ di passaggio in transito, che non deve essere impedito; fanno eccezione gli stre
 formati da un’isola appartenente a uno Stato rivierasco e dal suo territorio di terraferma, dove il passaggio in transito non è permesso se al largo dell’isola esiste una
 rotta attraverso l’alto mare o una zona economica esclusiva, che sia di convenienza
 comparabile dal punto di vista della navigazione e delle sue caratteristiche idrografiche.
+
+13
+
+0.747.305.15
+
+Navigazione
+
 2. Si intende per «passaggio in transito», conformemente alla presente Parte,
 l’esercizio della libertà di navigazione e di sorvolo, ai soli fini del passaggio continuo e rapido attraverso lo stretto, tra una parte di alto mare o zona economica esclusiva e un’altra parte di alto mare o zona economica esclusiva. Tuttavia, la condizione
 che il transito sia continuo e rapido non preclude il passaggio attraverso lo stretto al
@@ -783,8 +775,8 @@ rispetto delle condizioni che disciplinano l’ingresso in quello Stato.
 stretto resta subordinata alle altre disposizioni della presente Convenzione.
 Art. 39
 
-Obblighi delle navi e degli aeromobili durante il passaggio
-in transito
+Obblighi delle navi e degli aeromobili durante il passaggio in
+transito
 
 1. Le navi e gli aeromobili, nell’esercizio del diritto di passaggio in transito:
 a)
@@ -811,23 +803,20 @@ si uniformano alle altre disposizioni pertinenti della presente Parte.
 2. Durante il passaggio in transito le navi:
 a)
 
-14
-
 si uniformano alle norme, procedure e pratiche internazionali generalmente
 accettate, relative alla sicurezza della navigazione, ivi comprese le Norme
 Internazionali per Prevenire gli Abbordi in Mare;
 
-Diritto del mare. Conv. delle Nazioni Unite
-
 b)
-
-0.747.305.15
 
 si uniformano alle norme, procedure e pratiche internazionali generalmente
 accettate, relative alla prevenzione, riduzione e controllo dell’inquinamento
 provocato dalle navi.
 
 3. Durante il passaggio in transito gli aeromobili:
+
+14
+
 a)
 
 rispettano le Norme di Volo stabilite dall’Organizzazione Internazionale per
@@ -840,7 +829,11 @@ b)
 controllano ininterrottamente la frequenza radio loro assegnata dalla competente autorità internazionale designata al controllo del traffico aereo, o
 l’apposita frequenza radio internazionale di soccorso.
 
+Diritto del mare. Conv. delle Nazioni Unite
+
 Art. 40
+
+0.747.305.15
 
 Attività di ricerca e di rilievi
 
@@ -868,20 +861,13 @@ organizzazione internazionale.
 6. Gli Stati rivieraschi indicano chiaramente sulle carte nautiche, alle quali viene
 data la dovuta diffusione, tutti i corridoi di traffico e gli schemi di separazione del
 traffico da loro indicati o prescritti.
-
-15
-
-0.747.305.15
-
-Navigazione marittima
-
 7. Le navi nel corso del passaggio in transito rispettano i corridoi di traffico e gli
 schemi di separazione del traffico indicati o prescritti conformemente al presente
 articolo.
 Art. 42
 
-Leggi e regolamenti emanati dagli Stati rivieraschi in materia
-di passaggio in transito
+Leggi e regolamenti emanati dagli Stati rivieraschi in materia di
+passaggio in transito
 
 1. Alle condizioni delle disposizioni della presente sezione, gli Stati rivieraschi
 possono emanare leggi e regolamenti relativi al passaggio in transito negli stretti, in
@@ -895,6 +881,11 @@ b)
 
 prevenzione, riduzione e controllo dell’inquinamento, attraverso l’applicazione delle pertinenti norme internazionali relative allo scarico nello stretto
 di idrocarburi, residui di idrocarburi, e altre sostanze nocive;
+15
+
+0.747.305.15
+
+Navigazione
 
 c)
 
@@ -918,14 +909,11 @@ si assume la responsabilità internazionale di qualunque perdita o danno che sia
 derivati agli Stati rivieraschi da tale violazione.
 Art. 43
 
-Ausili alla sicurezza e alla navigazione e altre attrezzature,
-e prevenzione, riduzione e controllo dell’inquinamento
+Ausili alla sicurezza e alla navigazione e altre attrezzature, e
+prevenzione, riduzione e controllo dell’inquinamento
 
 Gli Stati che utilizzano uno stretto e gli Stati rivieraschi dovrebbero, con accordi,
 collaborare:
-
-16
-
 a)
 
 all’installazione e manutenzione, nello stretto, dei necessari ausili per la
@@ -936,11 +924,7 @@ b)
 alla prevenzione, riduzione e controllo dell’inquinamento provocato dalle
 navi.
 
-Diritto del mare. Conv. delle Nazioni Unite
-
 Art. 44
-
-0.747.305.15
 
 Obblighi degli Stati rivieraschi
 
@@ -958,18 +942,23 @@ Passaggio inoffensivo
 applicato agli stretti usati per la navigazione internazionale che:
 a)
 
+16
+
 sono esclusi dall’ambito di applicazione del regime di passaggio in transito
 previsto dall’articolo 38 numero 1; oppure
 
+Diritto del mare. Conv. delle Nazioni Unite
+
 b)
+
+0.747.305.15
 
 si trovano tra una parte di alto mare o una zona economica esclusiva, e il
 mare territoriale di un altro Stato.
 
 2. Il diritto di passaggio inoffensivo in tali stretti non può essere sospeso.
 
-Parte IV
-Stati arcipelago
+Parte IV: Stati arcipelago
 Art. 46
 
 Uso dei termini
@@ -995,13 +984,6 @@ dell’arcipelago, a condizione che tali linee di base racchiudano le isole prin
 definiscano una zona in cui il rapporto tra la superficie marina e la superficie terrestre, ivi inclusi gli atolli, sia compreso tra 1:1 e 9:1.
 2. La lunghezza di tali linee di base non deve oltrepassare 100 miglia marine; tuttavia, non oltre il 3 % del numero complessivo delle linee di base che racchiudono un
 arcipelago può superare tale lunghezza, fino a un massimo di 125 miglia marine.
-
-17
-
-0.747.305.15
-
-Navigazione marittima
-
 3. Il tracciato di tali linee di base non deve discostarsi in modo apprezzabile dalla
 configurazione generale dell’arcipelago.
 4. Tali linee di base non debbono essere tracciate nella direzione di, o a partire da,
@@ -1016,7 +998,13 @@ parti di territorio di uno Stato limitrofo, i diritti in essere e ogni altro int
 diritti derivati da accordi stipulati tra i due Stati in questione, sussistono e debbono
 essere rispettati.
 7. Al fine di calcolare il rapporto tra la superficie marina e la superficie terrestre di
-cui al numero 1, si possono considerare come parte integrante della superficie terrestre le acque situate all’interno delle scogliere affioranti intorno alle isole e agli
+cui al numero 1, si possono considerare come parte integrante della superficie terre17
+
+0.747.305.15
+
+Navigazione
+
+stre le acque situate all’interno delle scogliere affioranti intorno alle isole e agli
 atolli, ivi compresa la parte di tavolato oceanico a scarpata scoscesa, che sia interamente o quasi interamente racchiusa entro una catena di isole calcaree e di scogliere
 emergenti situate sul perimetro del tavolato.
 8. Le linee di base tracciate conformemente al presente articolo vengono indicate su
@@ -1027,9 +1015,9 @@ precisando il datum geodetico utilizzato.
 coordinate geografiche, e deve depositarne un esemplare presso il Segretario Generale dell’Organizzazione delle Nazioni Unite.
 Art. 48
 
-Misurazione della larghezza del mare territoriale,
-della zona contigua, della zona economica esclusiva
-e della piattaforma continentale
+Misurazione della larghezza del mare territoriale, della zona
+contigua, della zona economica esclusiva e della piattaforma
+continentale
 
 La larghezza del mare territoriale, della zona contigua, della zona economica esclusiva e della piattaforma continentale viene misurata a partire da linee di base arcipelagiche tracciate conformemente all’articolo 47.
 Art. 49
@@ -1041,13 +1029,6 @@ marino e del suo sottosuolo e dello spazio aereo soprastante
 delle linee di base arcipelagiche tracciate conformemente all’articolo 47, definite
 «acque arcipelagiche», indipendentemente dalla loro profondità o distanza dalla
 costa.
-
-18
-
-Diritto del mare. Conv. delle Nazioni Unite
-
-0.747.305.15
-
 2. Tale sovranità si estende allo spazio aereo soprastante le acque arcipelagiche, al
 relativo fondo marino e al suo sottosuolo, nonché alle risorse ivi contenute.
 3. Tale sovranità viene esercitata conformemente alla presente Parte.
@@ -1062,10 +1043,16 @@ Entro le proprie acque arcipelagiche, lo Stato-arcipelago può tracciare linee d
 delimitazione delle acque interne, conformemente agli articoli 9, 10 e 11.
 Art. 51
 
-Accordi in vigore, diritti di pesca tradizionali e cavi sottomarini
-in opera
+Accordi in vigore, diritti di pesca tradizionali e cavi sottomarini in
+opera
 
 1. Senza pregiudizio dell’articolo 49, gli Stati-arcipelago rispettano accordi preesistenti con altri Stati e riconoscono diritti di pesca tradizionali e altre attività legittime
+18
+
+Diritto del mare. Conv. delle Nazioni Unite
+
+0.747.305.15
+
 esercitate dagli Stati limitrofi, in certe zone che ricadono all’interno delle loro acque
 arcipelagiche. I termini e le condizioni per l’esercizio dei diritti e delle attività in
 questione, nonché la loro natura ed estensione e le zone entro le quali essi verranno
@@ -1092,12 +1079,6 @@ Diritto di passaggio nei corridoi di traffico arcipelagici
 1. Uno Stato-arcipelago può istituire corridoi di traffico e rotte aeree nello spazio
 aereo soprastante, che siano idonei al passaggio continuo e rapido di navi e aeromobili stranieri all’interno o al di sopra delle proprie acque arcipelagiche e nel mare
 territoriale ad esse adiacente.
-19
-
-0.747.305.15
-
-Navigazione marittima
-
 2. Tutte le navi e tutti gli aeromobili godono del diritto di passaggio in tali corridoi
 di traffico arcipelagici e rotte aeree.
 3. Per «passaggio nei corridoi di traffico arcipelagici» si intende l’esercizio dei
@@ -1115,6 +1096,12 @@ uscita.
 5. Tali corridoi di traffico e rotte aeree sono definiti da una serie di linee assiali
 continue che congiungono i punti di entrata delle rotte di passaggio ai punti di uscita.
 Durante il passaggio nei corridoi arcipelagici le navi e gli aeromobili non debbono
+19
+
+0.747.305.15
+
+Navigazione
+
 discostarsi di oltre 25 miglia marine da ciascun lato di tali linee assiali, mantenendosi tuttavia a una distanza dalla costa non inferiore al 10 % della distanza che
 separa i punti più vicini delle isole situate ai lati del corridoio.
 6. Uno Stato-arcipelago che indichi corridoi di traffico conformemente al presente
@@ -1137,6 +1124,26 @@ separazione del traffico da esso stesso indicati o prescritti.
 11. Le navi in passaggio nei corridoi di traffico arcipelagici rispettano tali corridoi e
 schemi di separazione del traffico indicati o prescritti conformemente al presente
 articolo.
+12. Se uno Stato-arcipelago non istituisce corridoi di traffico o rotte aeree, il diritto
+di passaggio nei corridoi di traffico arcipelagici può essere esercitato utilizzando le
+rotte normalmente seguite per la navigazione internazionale.
+Art. 54
+
+Obblighi delle navi e degli aeromobili durante il passaggio e le
+attività di ricerca e rilievi, obblighi degli Stati-arcipelago, leggi e
+regolamenti degli Stati-arcipelago relativi al passaggio nei corridoi
+di traffico arcipelagici
+
+Gli articoli 39, 40, 42 e 44 si applicano, mutatis mutandis, al passaggio nei corridoi
+di traffico arcipelagici.
+
+Parte V: Zona economica esclusiva
+Art. 55
+
+Regime giuridico specifico della zona economica esclusiva
+
+La zona economica esclusiva è la zona al di là del mare territoriale e ad esso adiacente, sottoposta allo specifico regime giuridico stabilito nella presente Parte, in
+virtù del quale i diritti e la giurisdizione dello Stato costiero, e i diritti e le libertà
 
 20
 
@@ -1144,27 +1151,6 @@ Diritto del mare. Conv. delle Nazioni Unite
 
 0.747.305.15
 
-12. Se uno Stato-arcipelago non istituisce corridoi di traffico o rotte aeree, il diritto
-di passaggio nei corridoi di traffico arcipelagici può essere esercitato utilizzando le
-rotte normalmente seguite per la navigazione internazionale.
-Art. 54
-
-Obblighi delle navi e degli aeromobili durante il passaggio
-e le attività di ricerca e rilievi, obblighi degli Stati-arcipelago,
-leggi e regolamenti degli Stati-arcipelago relativi al passaggio
-nei corridoi di traffico arcipelagici
-
-Gli articoli 39, 40, 42 e 44 si applicano, mutatis mutandis, al passaggio nei corridoi
-di traffico arcipelagici.
-
-Parte V
-Zona economica esclusiva
-Art. 55
-
-Regime giuridico specifico della zona economica esclusiva
-
-La zona economica esclusiva è la zona al di là del mare territoriale e ad esso adiacente, sottoposta allo specifico regime giuridico stabilito nella presente Parte, in
-virtù del quale i diritti e la giurisdizione dello Stato costiero, e i diritti e le libertà
 degli altri Stati, sono disciplinati dalle pertinenti disposizioni della presente Convenzione.
 Art. 56
 
@@ -1194,13 +1180,6 @@ altri diritti e doveri previsti dalla presente Convenzione.
 esclusiva conformemente alla presente Convenzione, lo Stato costiero tiene in debito
 conto i diritti e doveri degli altri Stati, e agisce in modo coerente con la presente
 Convenzione.
-
-21
-
-0.747.305.15
-
-Navigazione marittima
-
 3. I diritti enunciati nel presente articolo relativamente al fondo del mare e al suo
 sottosuolo, vengono esercitati conformemente alla Parte VI.
 Art. 57
@@ -1222,14 +1201,20 @@ convenzione.
 2. Gli articoli da 88–115 e le altre norme pertinenti di diritto internazionale si applicano alla zona economica esclusiva purché non siano incompatibili con la presente
 Parte.
 3. Nell’esercitare i propri diritti e nell’adempiere i propri obblighi nella zona economica esclusiva conformemente alla presente Convenzione, gli Stati tengono in
+21
+
+0.747.305.15
+
+Navigazione
+
 debito conto i diritti e gli obblighi dello Stato costiero, e rispettano sia le leggi e i
 regolamenti emanati dallo Stato costiero conformemente alle disposizioni della
 presente Convenzione, sia le altre norme del diritto internazionale purché non siano
 incompatibili con la presente Parte.
 Art. 59
 
-Base per la soluzione di conflitti relativi all’attribuzione di diritti
-e giurisdizione nella zona economica esclusiva
+Base per la soluzione di conflitti relativi all’attribuzione di diritti e
+giurisdizione nella zona economica esclusiva
 
 Nei casi in cui la presente Convenzione non attribuisca i diritti o giurisdizione allo
 Stato costiero o ad altri Stati nell’ambito della zona economica esclusiva, e sorga un
@@ -1244,9 +1229,6 @@ esclusiva
 
 1. Nella zona economica esclusiva lo Stato costiero gode del diritto esclusivo di
 costruire e di autorizzare e disciplinare la costruzione, la conduzione e l’utilizzo di:
-
-22
-
 a)
 
 isole artificiali;
@@ -1256,11 +1238,7 @@ b)
 installazioni e strutture realizzate per gli scopi previsti dall’articolo 56 e per
 altri fini economici;
 
-Diritto del mare. Conv. delle Nazioni Unite
-
 c)
-
-0.747.305.15
 
 installazioni e strutture che possano interferire con l’esercizio dei diritti dello
 Stato costiero nella zona.
@@ -1279,6 +1257,12 @@ isole artificiali, installazioni e strutture.
 5. La larghezza delle zone di sicurezza viene stabilita dallo Stato costiero, tenuto
 conto delle pertinenti norme internazionali. Tali zone vengono stabilite secondo
 criteri idonei a garantirne la ragionevole rispondenza alla natura e alla funzione delle
+22
+
+Diritto del mare. Conv. delle Nazioni Unite
+
+0.747.305.15
+
 isole artificiali, installazioni e strutture, e non si estendono oltre la distanza di
 500 metri intorno ad esse, misurata da ciascun punto del loro bordo esterno, salvo
 quanto autorizzato dalle norme internazionali generalmente accettate o quanto
@@ -1301,12 +1285,6 @@ Conservazione delle risorse biologiche
 consentita la cattura nella sua zona economica esclusiva.
 2. Lo Stato costiero, tenuto conto delle informazioni scientifiche più attendibili di
 cui dispone a tale scopo, assicura, attraverso misure appropriate di mantenimento e
-23
-
-0.747.305.15
-
-Navigazione marittima
-
 di utilizzo, che la conservazione delle risorse biologiche della zona economica
 esclusiva non sia messa in pericolo da uno sfruttamento eccessivo. Lo Stato costiero
 e le competenti organizzazioni internazionali, subregionali, regionali o mondiali,
@@ -1323,7 +1301,13 @@ sopra dei livelli ai quali la loro riproduzione può venire seriamente compromes
 5. L’informazione scientifica disponibile, le statistiche sul pescato e sull’attività di
 pesca e qualsiasi altro dato rilevante per la conservazione dei banchi di pesce vengono diffusi e scambiati regolarmente attraverso le competenti organizzazioni internazionali, subregionali, regionali o mondiali, laddove lo si ritenga appropriato e con la
 partecipazione di tutti gli Stati interessati, ivi compresi quelli di cui hanno la nazionalità i soggetti che sono stati autorizzati a pescare nella zona economica esclusiva.
+
+23
+
+0.747.305.15
 Art. 62
+
+Navigazione
 
 Sfruttamento delle risorse biologiche
 
@@ -1348,14 +1332,11 @@ all’identificazione dei banchi.
 4. I soggetti aventi la nazionalità di altri Stati che esercitano la pesca nella zona
 economica esclusiva si attengono alle misure di conservazione e alle altre norme e
 condizioni stabilite dalle leggi e dai regolamenti dello Stato costiero. Tali leggi e
-24
-
-Diritto del mare. Conv. delle Nazioni Unite
-
-0.747.305.15
-
 regolamenti debbono essere conformi alla presente Convenzione, e possono avere
 per oggetto, tra l’altro:
+
+24
+
 a)
 
 il rilascio di licenze ai pescatori, ai pescherecci e alle attrezzature, ivi compresi il pagamento di tariffe e altre forme di remunerazione che, nel caso di
@@ -1384,9 +1365,13 @@ dei pescherecci;
 f)
 
 la necessità, subordinata all’autorizzazione e al controllo dello Stato costiero, di condurre specifici programmi di ricerca sulla pesca e di disciplinarne
+
+Diritto del mare. Conv. delle Nazioni Unite
+
+0.747.305.15
+
 l’esecuzione, compresi il campionamento del pesce catturato, e la messa a
 disposizione dei campioni e dei rapporti sui relativi dati scientifici;
-
 g)
 
 l’invio a bordo, da parte dello Stato costiero, di osservatori o apprendisti;
@@ -1413,21 +1398,14 @@ procedure esecutive.
 conservazione e di gestione.
 Art. 63
 
-Banchi esistenti all’interno delle zone economiche esclusive
-di due o più Stati costieri oppure presenti contemporaneamente
-all’interno della zona economica esclusiva e in un’area esterna
-ad essa adiacente
+Banchi esistenti all’interno delle zone economiche esclusive di due o
+più Stati costieri oppure presenti contemporaneamente all’interno
+della zona economica esclusiva e in un’area esterna ad essa
+adiacente
 
 1. Quando lo stesso banco o più banchi di specie associate si trovano entro le zone
 economiche esclusive di due o più Stati costieri, questi ultimi cercano di concordare,
 sia direttamente sia attraverso le competenti organizzazioni subregionali o regionali,
-
-25
-
-0.747.305.15
-
-Navigazione marittima
-
 le misure necessarie per coordinare e assicurare la conservazione e lo sviluppo di tali
 banchi, senza pregiudizio delle altre disposizioni della presente Parte.
 2. Quando lo stesso banco o più banchi di specie associate si trovano contemporaneamente nella zona economica esclusiva e in un’area esterna ad essa adiacente, lo
@@ -1448,7 +1426,13 @@ costiero e gli altri Stati i cui soggetti che ne hanno la nazionalità pescano t
 nella regione, cooperano all’istituzione di una tale organizzazione e partecipano ai
 suoi lavori.
 2. Le disposizioni del numero 1 si applicano congiuntamente con le altre disposizioni della presente Parte.
+
+25
+
+0.747.305.15
 Art. 65
+
+Navigazione
 
 Mammiferi marini
 
@@ -1470,19 +1454,13 @@ dei limiti esterni della zona economica esclusiva, e la pesca conformemente al
 numero 3 lettera b), lo Stato di origine, dopo aver consultato gli Stati di cui ai numeri 3 e 4 che esercitano la pesca di tali banchi, può stabilire le quote massime consentite di pesca dei banchi anadromi che provengono dai suoi fiumi.
 3. a)
 
-26
-
 La pesca di banchi anadromi è consentita solamente nelle acque situate
 all’interno dei limiti esterni delle zone economiche esclusive, ad eccezione
 dei casi in cui tale disposizione possa comportare scompensi economici a
-
-Diritto del mare. Conv. delle Nazioni Unite
-
-0.747.305.15
-
 uno Stato diverso dallo Stato d’origine. Per quanto riguarda la pesca oltre il
 limite esterno della zona economica esclusiva, gli Stati interessati si consultano al fine di accordarsi sui termini e sulle condizioni di tale attività, tenendo in debito conto le esigenze di conservazione dei banchi e le necessità
 dello Stato d’origine in relazione ad essi.
+
 b)
 
 Lo Stato di origine coopera per contenere al minimo gli scompensi economici negli altri Stati che praticano la pesca dei banchi anadromi, tenendo conto
@@ -1505,6 +1483,13 @@ Stati interessati.
 esterni della zona economica esclusiva di uno Stato diverso dallo Stato di origine,
 tale Stato coopera con lo Stato d’origine alla conservazione e alla gestione di tali
 banchi.
+
+26
+
+Diritto del mare. Conv. delle Nazioni Unite
+
+0.747.305.15
+
 5. Lo Stato di origine dei banchi anadromi e gli altri Stati che praticano la pesca di
 tali banchi stipulano accordi per l’attuazione delle disposizioni del presente articolo,
 se opportuno, attraverso organizzazioni regionali.
@@ -1529,13 +1514,7 @@ Art. 68
 Specie sedentarie
 
 La presente Parte non si applica alle specie sedentarie quali sono definite all’articolo 77 numero 4.
-
-27
-
-0.747.305.15
 Art. 69
-
-Navigazione marittima
 
 Diritto degli Stati privi di litorale
 
@@ -1562,7 +1541,12 @@ partecipano allo sfruttamento delle risorse biologiche della zona economica
 esclusiva dello Stato costiero, e la conseguente necessità di evitare un onere
 eccessivo a carico di un tale Stato o parte di esso;
 
+27
+
+0.747.305.15
 d)
+
+Navigazione
 
 le necessità alimentari della popolazione di ciascuno di tali Stati.
 
@@ -1582,14 +1566,7 @@ abbiano abitualmente esercitato la pesca nella zona.
 5. Le disposizioni sopra citate si applicano senza pregiudizio degli accordi stipulati
 nelle subregioni o regioni i cui Stati costieri possono concedere agli Stati privi di
 litorale della stessa subregione o regione, diritti uguali o preferenziali per lo sfruttamento delle risorse biologiche nella propria zona economica esclusiva.
-
-28
-
-Diritto del mare. Conv. delle Nazioni Unite
-
 Art. 70
-
-0.747.305.15
 
 Diritti degli Stati geograficamente svantaggiati
 
@@ -1609,6 +1586,9 @@ propria zona economica esclusiva.
 3. Le condizioni e modalità di tale partecipazione vengono stabilite dagli Stati
 interessati, attraverso accordi bilaterali, subregionali e regionali tenendo conto, tra
 l’altro:
+
+28
+
 a)
 
 della necessità di evitare effetti pregiudizievoli alle comunità di pescatori e
@@ -1618,9 +1598,13 @@ b)
 
 della misura in cui lo Stato geograficamente svantaggiato, conformemente
 alle disposizioni del presente articolo, partecipa o ha il diritto di partecipare,
+
+Diritto del mare. Conv. delle Nazioni Unite
+
+0.747.305.15
+
 secondo vigenti accordi bilaterali, subregionali e regionali, allo sfruttamento
 delle risorse biologiche della zona economica esclusiva di altri Stati costieri;
-
 c)
 
 della misura in cui gli altri Stati geograficamente svantaggiati o privi di litorale partecipano allo sfruttamento delle risorse biologiche della zona economica esclusiva dello Stato costiero, e della conseguente necessità di evitare
@@ -1643,12 +1627,6 @@ presente articolo, a partecipare allo sfruttamento delle risorse biologiche solo
 zona economica esclusiva di Stati costieri sviluppati della stessa subregione o regione, valutando la misura in cui lo Stato costiero, nel concedere ad altri Stati l’accesso
 allo sfruttamento delle risorse biologiche nella propria zona economica esclusiva,
 abbia tenuto conto della necessità di ridurre al minimo gli effetti pregiudizievoli alle
-29
-
-0.747.305.15
-
-Navigazione marittima
-
 comunità di pescatori e le ripercussioni economiche negli Stati i cui soggetti che ne
 hanno la nazionalità hanno abitualmente esercitato la pesca nella zona.
 6. Le disposizioni sopra citate si applicano senza pregiudizio degli accordi stipulati
@@ -1672,6 +1650,12 @@ azioni in compartecipazione, né in nessun altro modo che abbia lo stesso effett
 della cessione, salvo accordi diversi fra gli Stati interessati.
 2. La norma di cui sopra non preclude agli Stati interessati la possibilità di ottenere
 assistenza tecnica o finanziaria da terzi Stati o da organizzazioni internazionali,
+29
+
+0.747.305.15
+
+Navigazione
+
 intesa a facilitare l’esercizio dei diritti previsti agli articoli 69 e 70, a condizione che
 ciò non abbia gli effetti previsti al numero 1.
 Art. 73
@@ -1689,17 +1673,10 @@ di restrizione della libertà personale salvo accordi diversi tra gli Stati inte
 alcuna altra forma di pena fisica.
 4. In caso di fermo o di sequestro di navi straniere, lo Stato costiero deve prontamente notificare allo Stato di bandiera, attraverso i canali appropriati, le azioni
 intraprese e ogni sanzione conseguentemente applicata.
-
-30
-
-Diritto del mare. Conv. delle Nazioni Unite
-
 Art. 74
 
-0.747.305.15
-
-Delimitazione della zona economica esclusiva tra Stati
-con coste opposte o adiacenti
+Delimitazione della zona economica esclusiva tra Stati con coste
+opposte o adiacenti
 
 1. La delimitazione della zona economica esclusiva tra Stati con coste opposte o
 adiacenti viene effettuata per accordo sulla base del diritto internazionale, come
@@ -1718,13 +1695,22 @@ Art. 75
 Carte nautiche ed elenchi di coordinate geografiche
 
 1. Subordinatamente alla presente Parte, i limiti esterni della zona economica esclusiva e le linee di delimitazione tracciate conformemente all’articolo 74 sono riportati
-su carte nautiche a scala adeguata per determinare la posizione. Quando è opportuno, i limiti esterni e le linee di delimitazione possono essere sostituiti da elenchi di
+su carte nautiche a scala adeguata per determinare la posizione. Quando è opportu4
+
+30
+
+RS 0.193.501
+
+Diritto del mare. Conv. delle Nazioni Unite
+
+0.747.305.15
+
+no, i limiti esterni e le linee di delimitazione possono essere sostituiti da elenchi di
 coordinate geografiche dei punti, specificando il datum geodetico utilizzato.
 2. Lo Stato costiero deve dare la debita diffusione a tali carte o elenchi di coordinate
 geografiche, e deve depositarne una copia presso il Segretario Generale delle Nazioni Unite.
 
-Parte VI
-Piattaforma continentale
+Parte VI: Piattaforma continentale
 Art. 76
 
 Definizione della piattaforma continentale
@@ -1735,17 +1721,6 @@ dalle quali si misura la larghezza del mare territoriale, nel caso che l’orlo 
 margine continentale si trovi a una distanza inferiore.
 2. La piattaforma continentale di uno Stato costiero non si estende al di là dei limiti
 previsti dai numeri 4, 5, 6.
-
-4
-
-RS 0.193.501
-
-31
-
-0.747.305.15
-
-Navigazione marittima
-
 3. Il margine continentale comprende il prolungamento sommerso della massa
 terrestre dello Stato costiero e consiste nel fondo marino e nel sottosuolo della
 piattaforma, della scarpata e della risalita. Non comprende gli alti fondali oceanici
@@ -1771,6 +1746,12 @@ linee di base dalle quali si misura la larghezza del mare territoriale, oppure a
 distanza non superiore a 100 miglia marine dall’isobata dei 2500 metri, che è la linea
 che collega i punti dove la profondità delle acque è pari a 2500 metri.
 6. Nonostante le disposizioni del numero 5, nelle dorsali sottomarine il limite esterno della piattaforma continentale non supera la distanza di 350 miglia marine dalle
+31
+
+0.747.305.15
+
+Navigazione
+
 linee di base dalle quali si misura la larghezza del mare territoriale. Il presente
 numero 6 non si applica alle elevazioni sottomarine che sono elementi naturali del
 margine continentale, quali tavolati, rialzi, duomi, banchi o speroni.
@@ -1787,13 +1768,6 @@ loro piattaforma continentale. I limiti della piattaforma, fissati da uno Stato 
 sulla base di tali raccomandazioni, sono definitivi e vincolanti.
 9. Lo Stato costiero deposita presso il Segretario Generale delle Nazioni Unite le
 carte nautiche e le informazioni pertinenti, inclusi i dati geodetici che descrivono in
-
-32
-
-Diritto del mare. Conv. delle Nazioni Unite
-
-0.747.305.15
-
 modo definitivo il limite esterno della sua piattaforma continentale. Il Segretario
 Generale dà adeguata pubblicità a tali documenti.
 10. Le disposizioni del presente articolo sono senza pregiudizio per la delimitazione
@@ -1814,11 +1788,18 @@ altre risorse non viventi del fondo marino e del sottosuolo come pure negli orga
 non restando in continuo contatto fisico con il fondo marino o con il suo sottosuolo.
 Art. 78
 
-Regime giuridico delle acque e dello spazio aereo sovrastanti,
-e diritti e libertà degli altri Stati
+Regime giuridico delle acque e dello spazio aereo sovrastanti, e
+diritti e libertà degli altri Stati
 
 1. I diritti dello Stato costiero sulla piattaforma continentale non pregiudicano il
 regime giuridico delle acque e dello spazio aereo sovrastanti.
+
+32
+
+Diritto del mare. Conv. delle Nazioni Unite
+
+0.747.305.15
+
 2. L’esercizio dei diritti dello Stato costiero sulla piattaforma continentale non deve
 impedire la navigazione o produrre alcuna ingiustificata interferenza nei riguardi di
 essa e di altri diritti e libertà di altri Stati, sanciti della presente Convenzione.
@@ -1836,12 +1817,6 @@ consenso dello Stato costiero.
 di stabilire condizioni per i cavi e le condotte che entrano nel suo territorio o mare
 territoriale, né pregiudica la sua giurisdizione su cavi e condotte installate o utilizzate nel quadro dell’esplorazione della sua piattaforma continentale, o lo sfruttamento delle sue risorse, o l’impiego di isole artificiali, installazioni e strutture già
 sotto la sua giurisdizione.
-33
-
-0.747.305.15
-
-Navigazione marittima
-
 5. In occasione della posa di cavi e condotte sottomarine, gli Stati debbono tenere
 dovuto conto dei cavi e delle condotte già in posizione. In particolare, non deve
 essere pregiudicata la possibilità di riparare quelli già esistenti.
@@ -1869,6 +1844,12 @@ produzione di un sito, dopo i primi cinque anni di produzione di quel sito. Per 
 sesto anno la quota di pagamento o contributo sarà pari all’1 % del valore o volume
 di produzione di quel sito. La quota aumenterà dell’1 % per ogni anno successivo
 fino al dodicesimo anno e rimarrà del 7 % da allora in poi. La produzione non comprende le risorse consumate ai fini dello sfruttamento.
+33
+
+0.747.305.15
+
+Navigazione
+
 3. Uno Stato in via di sviluppo, che sia importatore totale di una risorsa mineraria
 prodotta nella propria piattaforma continentale, è esentato da pagamenti e contributi
 relativamente alla produzione di tale risorsa mineraria.
@@ -1876,25 +1857,14 @@ relativamente alla produzione di tale risorsa mineraria.
 con particolare riguardo a quelli meno sviluppati o privi di litorale.
 Art. 83
 
-Delimitazione della piattaforma continentale tra Stati a coste
-opposte o adiacenti
+Delimitazione della piattaforma continentale tra Stati a coste opposte
+o adiacenti
 
 1. La delimitazione della piattaforma continentale tra Stati a coste opposte o adiacenti viene effettuata per accordo sulla base del diritto internazionale, come previsto
 all’articolo 38 dello Statuto della Corte Internazionale di Giustizia5, allo scopo di
 raggiungere una equa soluzione.
 2. Se non si raggiunge un accordo entro un ragionevole periodo di tempo, gli Stati
 interessati ricorrono alle procedure previste nella Parte XV.
-
-5
-
-34
-
-RS 0.193.501
-
-Diritto del mare. Conv. delle Nazioni Unite
-
-0.747.305.15
-
 3. In attesa della conclusione dell’accordo di cui al numero 1, gli Stati interessati, in
 uno spirito di comprensione e collaborazione, compiono ogni possibile sforzo per
 addivenire a intese provvisorie di natura pratica e per non compromettere o ostacolare, durante tale periodo transitorio, il raggiungimento dell’accordo finale. Tali
@@ -1920,9 +1890,17 @@ Scavo di gallerie
 
 La presente Parte non pregiudica il diritto dello Stato costiero di sfruttare il sottosuolo per mezzo di gallerie, qualunque sia la profondità delle acque sovrastanti il fondo
 marino.
+5
 
-Parte VII
-Alto mare
+34
+
+RS 0.193.501
+
+Diritto del mare. Conv. delle Nazioni Unite
+
+0.747.305.15
+
+Parte VII: Alto mare
 Sezione 1: Disposizioni generali
 Art. 86
 
@@ -1940,12 +1918,6 @@ Libertà dell’alto mare
 1. L’alto mare è aperto a tutti gli Stati, sia costieri sia privi di litorale. La libertà
 dell’alto mare viene esercitata secondo le condizioni sancite dalla presente Convenzione e da altre norme del diritto internazionale. Essa include, tra l’altro, sia per gli
 Stati costieri sia per gli Stati privi di litorale, le seguenti libertà:
-35
-
-0.747.305.15
-
-Navigazione marittima
-
 a)
 
 libertà di navigazione;
@@ -1991,7 +1963,13 @@ Diritto di navigazione
 
 Ogni Stato, sia costiero sia privo di litorale, ha il diritto di far navigare nell’alto mare
 navi battenti la sua bandiera.
+
+35
+
+0.747.305.15
 Art. 91
+
+Navigazione
 
 Nazionalità delle navi
 
@@ -2010,14 +1988,7 @@ sono sottoposte alla sua giurisdizione esclusiva. Una nave non può cambiare ban
 un effettivo trasferimento di proprietà o di immatricolazione.
 2. Una nave che navighi sotto le bandiere di due o più Stati impiegandole secondo
 convenienza, non può rivendicare nessuna delle nazionalità in questione nei confronti di altri Stati, e può essere assimilata a una nave priva di nazionalità.
-
-36
-
-Diritto del mare. Conv. delle Nazioni Unite
-
 Art. 93
-
-0.747.305.15
 
 Navi che battono bandiera delle Nazioni Unite, delle sue agenzie
 specializzate e dell’Agenzia Internazionale per l’Energia Atomica
@@ -2048,7 +2019,13 @@ sociale di pertinenza delle navi.
 3. Ogni Stato adotta, per le navi che battono la sua bandiera, tutte le misure necessarie a salvaguardare la sicurezza in mare, con particolare riferimento a:
 a)
 
+36
+
 costruzione, attrezzature e navigabilità delle navi;
+
+Diritto del mare. Conv. delle Nazioni Unite
+
+0.747.305.15
 
 b)
 
@@ -2080,11 +2057,6 @@ c)
 il comandante, gli ufficiali e, nella misura appropriata, i membri dell’equipaggio conoscano perfettamente e abbiano l’ordine di rispettare le pertinenti
 norme internazionali relative alla salvaguardia della vita umana in mare, alla
 prevenzione degli abbordi, alla prevenzione, riduzione e controllo dell’inquinamento marino, e al buon funzionamento delle radiocomunicazioni.
-37
-
-0.747.305.15
-
-Navigazione marittima
 
 5. Nell’adottare le misure di cui ai numeri 3 e 4, ogni Stato è tenuto sia ad attenersi
 alle norme, alle procedure e alle pratiche internazionali generalmente accettate, sia
@@ -2105,18 +2077,24 @@ Art. 95
 Immunità delle navi da guerra in alto mare
 
 Le navi da guerra godono, nell’alto mare, della completa immunità dalla giurisdizione di qualunque Stato che non sia lo Stato di bandiera.
+
+37
+
+0.747.305.15
 Art. 96
 
-Immunità delle navi impiegate esclusivamente
-per servizi governativi non commerciali
+Navigazione
+
+Immunità delle navi impiegate esclusivamente per servizi
+governativi non commerciali
 
 Le navi di proprietà o al servizio di uno Stato, e da questo impiegate esclusivamente
 per servizi governativi non commerciali, godono nell’alto mare della completa
 immunità dalla giurisdizione di qualunque Stato che non sia lo Stato di bandiera.
 Art. 97
 
-Giurisdizione penale in materia di abbordi o di qualunque
-altro incidente di navigazione
+Giurisdizione penale in materia di abbordi o di qualunque altro
+incidente di navigazione
 
 1. In caso di abbordo o di qualunque altro incidente di navigazione nell’alto mare,
 che implichi la responsabilità penale o disciplinare del comandante della nave o di
@@ -2129,14 +2107,7 @@ un’idoneità o licenza, è il solo competente, dopo aver celebrato un regolare
 3. Il fermo o il sequestro della nave, anche se adottati come misure cautelari nel
 corso dell’istruttoria, non possono essere disposti da nessuna Autorità che non sia lo
 Stato di bandiera.
-
-38
-
-Diritto del mare. Conv. delle Nazioni Unite
-
 Art. 98
-
-0.747.305.15
 
 Obbligo di prestare soccorso
 
@@ -2168,6 +2139,12 @@ Divieto di trasporto degli schiavi
 
 Ogni Stato adotta misure efficaci per prevenire e perseguire il trasporto degli schiavi
 a bordo di navi autorizzate a battere la sua bandiera, e per prevenire l’uso illecito
+38
+
+Diritto del mare. Conv. delle Nazioni Unite
+
+0.747.305.15
+
 della propria bandiera a tal fine. Uno schiavo che si rifugia a bordo di una nave,
 qualunque sia la sua bandiera, è libero ipso facto.
 Art. 100
@@ -2197,19 +2174,14 @@ b)
 ogni atto di partecipazione volontaria alle attività di una nave o di un aeromobile, commesso nella consapevolezza di fatti tali da rendere i suddetti
 mezzi nave o aeromobile pirata;
 
-39
-
-0.747.305.15
 c)
-
-Navigazione marittima
 
 ogni azione che sia di incitamento o di facilitazione intenzionale a commettere gli atti descritti alle lettere a) o b).
 
 Art. 102
 
-Atti di pirateria commessi da una nave da guerra o da una nave
-o da un aeromobile di Stato i cui equipaggi si siano ammutinati
+Atti di pirateria commessi da una nave da guerra o da una nave o da
+un aeromobile di Stato i cui equipaggi si siano ammutinati
 
 Gli atti di pirateria di cui all’articolo 101, commessi da una nave da guerra, oppure
 da una nave o da un aeromobile di Stato, il cui equipaggio si sia ammutinato e abbia
@@ -2226,12 +2198,17 @@ commettere uno di tali atti, fintanto che restano sotto il controllo delle perso
 essi si sono rese colpevoli.
 Art. 104
 
-Conservazione o perdita della nazionalità da parte di navi
-o aeromobili pirata
+Conservazione o perdita della nazionalità da parte di navi o
+aeromobili pirata
 
 Le navi e gli aeromobili possono conservare la propria nazionalità anche nel caso
 che abbiano commesso atti di pirateria. La conservazione o la perdita della nazionalità vengono sancite dalla legge dello Stato che ha concesso la nazionalità.
+39
+
+0.747.305.15
 Art. 105
+
+Navigazione
 
 Sequestro di navi o aeromobili pirata
 
@@ -2251,18 +2228,11 @@ di fronte allo Stato di cui la nave o aeromobile hanno la nazionalità, di qualu
 perdita o danno causato da tale sequestro.
 Art. 107
 
-Navi e aeromobili autorizzati ad effettuare sequestri
-per atti di pirateria
+Navi e aeromobili autorizzati ad effettuare sequestri per atti di
+pirateria
 
 Un sequestro per atti di pirateria può essere effettuato solo da parte di navi da guerra
 o aeromobili militari, oppure da altri tipi di navi o aeromobili che siano chiaramente
-
-40
-
-Diritto del mare. Conv. delle Nazioni Unite
-
-0.747.305.15
-
 contrassegnati e riconoscibili quali mezzi in servizio di Stato, e siano autorizzati a
 tali operazioni.
 Art. 108
@@ -2286,6 +2256,9 @@ violazione delle norme internazionali, fatta eccezione per la trasmissione di ri
 di soccorso.
 3. Chiunque sia responsabile di trasmissioni non autorizzate può essere sottoposto a
 procedimento giurisdizionale istruito dagli organi giudiziari:
+
+40
+
 a)
 
 dello Stato di bandiera della nave;
@@ -2293,6 +2266,10 @@ dello Stato di bandiera della nave;
 b)
 
 dello Stato presso cui l’installazione è registrata;
+
+Diritto del mare. Conv. delle Nazioni Unite
+
+0.747.305.15
 
 c)
 
@@ -2328,12 +2305,6 @@ b)
 
 la nave sia impegnata nella tratta degli schiavi;
 
-41
-
-0.747.305.15
-
-Navigazione marittima
-
 c)
 
 la nave sia impegnata in trasmissioni abusive e lo Stato di bandiera della nave da guerra goda dell’autorità di cui all’articolo 109;
@@ -2366,6 +2337,12 @@ Diritto di inseguimento
 dello Stato costiero abbiano fondati motivi di ritenere che essa abbia violato le leggi
 e i regolamenti dello Stato stesso. L’inseguimento deve iniziare quando la nave
 straniera o una delle sue lance si trova nelle acque interne, nelle acque arcipelagiche,
+41
+
+0.747.305.15
+
+Navigazione
+
 nel mare territoriale, oppure nella zona contigua dello Stato che mette in atto
 l’inseguimento, e può continuare oltre il mare territoriale o la zona contigua solo se
 non è stato interrotto. Non è necessario che nel momento in cui la nave straniera che
@@ -2383,12 +2360,6 @@ territoriale del proprio Stato o di un terzo Stato.
 4. L’inseguimento non si considera iniziato se non dopo che la nave che insegue
 abbia raggiunto con ogni mezzo disponibile la certezza che la nave inseguita o una
 delle sue lance o altre imbarcazioni, che lavorino congiuntamente alla nave inseguita
-42
-
-Diritto del mare. Conv. delle Nazioni Unite
-
-0.747.305.15
-
 utilizzata come nave madre, si trovino all’interno del mare territoriale, della zona
 contigua, della zona economica esclusiva o al di sopra della piattaforma continentale. L’inseguimento può cominciare solo dopo che l’ordine di arresto sia stato emesso
 con un segnale visivo o sonoro, a distanza adeguata perché venga ricevuto dalla
@@ -2415,6 +2386,13 @@ giurisdizione di uno Stato e sia stata scortata in un porto dello stesso Stato p
 sottoposta a inchiesta da parte delle competenti autorità, non può essere reclamato
 invocando il solo fatto che essa ha attraversato sotto scorta, se le circostanze lo
 hanno reso necessario, una parte della zona economica esclusiva o dell’alto mare.
+
+42
+
+Diritto del mare. Conv. delle Nazioni Unite
+
+0.747.305.15
+
 8. Una nave che abbia ricevuto l’ordine di fermarsi o sia stata sottoposta al fermo
 fuori dal mare territoriale in circostanze che non giustificano l’esercizio del diritto di
 inseguimento, verrà indennizzata di ogni eventuale perdita o danno conseguente a
@@ -2437,19 +2415,13 @@ di condotte o cavi dell’alta tensione sottomarini, come pure di cavi telegrafi
 telefonici nell’alto mare in modo che vengano interrotte o ostacolate le comunicazioni telegrafiche o telefoniche. Questa disposizione viene applicata anche nel caso
 di qualunque comportamento che appaia suscettibile di provocare tale rottura o
 danneggiamento, o che sia intenzionalmente diretto a provocarli. Non viene tuttavia
-43
-
-0.747.305.15
-
-Navigazione marittima
-
 applicata nel caso di rotture o danni provocati da persone che hanno agito al solo
 scopo legittimo di salvare se stessi o la propria nave, dopo aver adottato tutte le
 precauzioni necessarie ad evitare rotture o danneggiamento.
 Art. 114
 
-Rottura o danneggiamento di una condotta o cavo sottomarino
-da parte del proprietario di un’altra condotta o cavo sottomarino
+Rottura o danneggiamento di una condotta o cavo sottomarino da
+parte del proprietario di un’altra condotta o cavo sottomarino
 
 Ogni Stato adotta le leggi e i regolamenti atti a garantire che, qualora persone soggette alla sua giurisdizione che siano i proprietari di un cavo o di una condotta
 sottomarini situati nell’alto mare, nel posare o riparare quel cavo o quella condotta,
@@ -2457,8 +2429,8 @@ provochino rotture o danni a un altro cavo o condotta, esse sopportino il costo 
 riparazioni.
 Art. 115
 
-Indennizzo per perdite subite nell’evitare il danneggiamento
-di condotte o cavi sottomarini
+Indennizzo per perdite subite nell’evitare il danneggiamento di
+condotte o cavi sottomarini
 
 Ogni Stato adotta le leggi e i regolamenti atti a garantire che il proprietario di una
 nave, che possa dimostrare di aver subito la perdita di un’ancora, di una rete o di
@@ -2466,8 +2438,14 @@ qualunque altra attrezzatura di pesca al fine di evitare danni a una condotta o 
 sottomarino, sia indennizzato dal proprietario di essi, a condizione che il proprietario
 della nave abbia adottato ogni ragionevole misura di precauzione.
 
-Sezione 2:
-Conservazione e gestione delle risorse biologiche dell’alto mare
+43
+
+0.747.305.15
+
+Navigazione
+
+Sezione 2: Conservazione e gestione delle risorse biologiche dell’alto
+mare
 Art. 116
 
 Diritto di pesca nell’alto mare
@@ -2489,20 +2467,13 @@ alle disposizioni della presente sezione.
 
 Art. 117
 
-Obblighi degli Stati nei confronti dei soggetti che ne hanno
-la nazionalità di adottare misure di conservazione delle risorse
+Obblighi degli Stati nei confronti dei soggetti che ne hanno la
+nazionalità di adottare misure di conservazione delle risorse
 biologiche dell’alto mare
 
 Tutti gli Stati hanno l’obbligo di adottare misure nei confronti dei soggetti che ne
 hanno la nazionalità necessarie per assicurare la conservazione delle risorse biologiche dell’alto mare, o di collaborare a tal fine con altri Stati.
-
-44
-
-Diritto del mare. Conv. delle Nazioni Unite
-
 Art. 118
-
-0.747.305.15
 
 Cooperazione degli Stati alla conservazione e gestione delle risorse
 biologiche
@@ -2519,6 +2490,9 @@ Conservazione delle risorse biologiche dell’alto mare
 
 1. Nel determinare le quote consentite di pesca e nell’adottare altre misure per la
 conservazione delle risorse biologiche dell’alto mare, gli Stati:
+
+44
+
 a)
 
 adottano misure, sulla base della più attendibile documentazione scientifica
@@ -2533,6 +2507,10 @@ alle specie pescate o da esse dipendenti, al fine di conservarne o ristabilirne
 il popolamento a un livello tale che la loro riproduzione non rischi di essere
 compromessa.
 
+Diritto del mare. Conv. delle Nazioni Unite
+
+0.747.305.15
+
 2. La documentazione scientifica disponibile, le statistiche relative al pescato e
 all’attività di pesca, e gli altri dati concernenti la conservazione dei banchi di pesce
 debbono essere diffusi e scambiati con regolarità attraverso le competenti organizzazioni internazionali in ambito subregionale, regionale o mondiale, quando sia opportuno e con la partecipazione di tutti gli Stati interessati.
@@ -2546,28 +2524,20 @@ Mammiferi marini
 L’articolo 65 si applica anche alla conservazione e alla gestione dei mammiferi
 marini nell’alto mare.
 
-Parte VIII
-Regime giuridico delle isole
+Parte VIII: Regime giuridico delle isole
 Art. 121
 
 Regime giuridico delle isole
 
 1. Un’isola è una distesa naturale di terra circondata dalle acque, che rimane al di
 sopra del livello del mare ad alta marea.
-45
-
-0.747.305.15
-
-Navigazione marittima
-
 2. Fatta eccezione per il disposto del numero 3, il mare territoriale, la zona contigua,
 la zona economica esclusiva e la piattaforma continentale di un’isola vengono
 determinate conformemente alle disposizioni della presente Convenzione relative ad
 altri territori terrestri.
 3. Gli scogli che non si prestano all’insediamento umano né hanno una vita economica autonoma non possono possedere né la zona economica esclusiva né la piattaforma continentale.
 
-Parte IX
-Mari chiusi o semichiusi
+Parte IX: Mari chiusi o semichiusi
 Art. 122
 
 Definizione
@@ -2585,6 +2555,13 @@ Gli Stati costieri di un mare chiuso o semichiuso dovrebbero cooperare fra loro
 nell’esercizio dei diritti e nell’adempimento degli obblighi loro derivanti dalla
 presente Convenzione. A tal fine essi si impegnano, direttamente o per mezzo di una
 organizzazione regionale appropriata, a:
+
+45
+
+0.747.305.15
+
+Navigazione
+
 a)
 
 coordinare la gestione, la conservazione, l’esplorazione e lo sfruttamento
@@ -2604,9 +2581,8 @@ d)
 invitare, se del caso, altri Stati o organizzazioni internazionali interessati a
 cooperare con loro all’applicazione delle disposizioni del presente articolo.
 
-Parte X
-Diritto di accesso al mare e dal mare degli Stati privi di litorale
-e libertà di transito
+Parte X: Diritto di accesso al mare e dal mare degli Stati privi di
+litorale e libertà di transito
 Art. 124
 
 Uso dei termini
@@ -2614,13 +2590,7 @@ Uso dei termini
 1. Ai fini della presente Convenzione:
 a)
 
-46
-
 per «Stato privo di litorale» si intende uno Stato che non ha coste marine;
-
-Diritto del mare. Conv. delle Nazioni Unite
-
-0.747.305.15
 
 b)
 
@@ -2652,6 +2622,13 @@ Diritto di accesso al mare e dal mare e libertà di transito
 libertà dell’alto mare ed al patrimonio comune dell’umanità. A tal fine, gli Stati privi
 di litorale godono del diritto di transito attraverso il territorio degli Stati di transito
 mediante ogni mezzo di trasporto.
+
+46
+
+Diritto del mare. Conv. delle Nazioni Unite
+
+0.747.305.15
+
 2. Le condizioni e modalità per l’esercizio della libertà di transito sono concordate
 fra gli Stati privi di litorale e gli Stati di transito interessati, mediante accordi bilaterali, subregionali o regionali.
 3. Gli Stati di transito, nell’esercizio della loro piena sovranità sul loro territorio,
@@ -2671,13 +2648,6 @@ Diritti doganali, tasse ed altre spese
 
 1. Il traffico in transito non è soggetto ad alcun diritto doganale, tassa od altre spese,
 ad eccezione di quelli imposti per servizi specifici resi in relazione a tale traffico.
-
-47
-
-0.747.305.15
-
-Navigazione marittima
-
 2. I mezzi di trasporto in transito e le altre strutture messe a disposizione degli Stati
 privi di litorale e da essi utilizzate non sono soggette a tasse o spese maggiori di
 quelle imposte per l’utilizzazione dei mezzi di trasporto degli Stati di transito.
@@ -2690,8 +2660,8 @@ o delle altre strutture doganali nei porti di entrata e di uscita negli Stati di
 mediante accordi fra questi Stati e gli Stati privi di litorale.
 Art. 129
 
-Collaborazione nella costruzione e nel miglioramento dei mezzi
-di trasporto
+Collaborazione nella costruzione e nel miglioramento dei mezzi di
+trasporto
 
 Quando negli Stati di transito non vi sono mezzi di trasporto tali da dare attuazione
 alla libertà di transito, o quando i mezzi esistenti, incluse le attrezzature e le installazioni portuali, sono inadeguati sotto un qualsiasi aspetto, gli Stati di transito e gli
@@ -2705,7 +2675,13 @@ tecnico nel traffico in transito
 difficoltà di carattere tecnico per il traffico in transito.
 2. Qualora si verificassero tali ritardi o difficoltà, le autorità competenti degli Stati
 di transito e degli Stati privi di litorale interessati coopereranno per la loro tempestiva eliminazione.
+
+47
+
+0.747.305.15
 Art. 131
+
+Navigazione
 
 Uguaglianza di trattamento nei porti marittimi
 
@@ -2719,14 +2695,7 @@ La presente Convenzione non comporta in alcun caso l’eliminazione delle facili
 concordate fra gli Stati contraenti della presente Convenzione o sono state concesse
 da uno Stato contraente. La presente Convenzione non preclude inoltre la concessione di più ampie agevolazioni di transito per il futuro.
 
-48
-
-Diritto del mare. Conv. delle Nazioni Unite
-
-0.747.305.15
-
-Parte XI
-L’Area
+Parte XI: L’Area
 Sezione 1: Disposizioni generali
 Art. 133
 
@@ -2764,6 +2733,12 @@ Né la presente Parte né i diritti accordati od esercitati in virtù di essa in
 regime giuridico delle acque sovrastanti l’Area o sul regime dello spazio aereo
 situato sopra quelle acque.
 
+48
+
+Diritto del mare. Conv. delle Nazioni Unite
+
+0.747.305.15
+
 Sezione 2: Principi riguardanti l’Area
 Art. 136
 
@@ -2779,13 +2754,6 @@ una qualsiasi parte dell’Area o sulle sue risorse; nessuno Stato o persona fis
 giuridica può appropriarsi di una qualsiasi parte dell’Area o delle sue risorse. Non
 può essere riconosciuta alcuna rivendicazione od esercizio di sovranità o di diritti
 sovrani, né alcun atto di appropriazione.
-
-49
-
-0.747.305.15
-
-Navigazione marittima
-
 2. Tutti i diritti sulle risorse dell’Area sono conferiti a tutta l’umanità, per conto
 della quale agisce l’Autorità. Queste risorse sono inalienabili. I minerali estratti
 dall’Area, comunque, possono essere alienati soltanto conformemente alla presente
@@ -2818,6 +2786,13 @@ agiscono insieme sono responsabili solidalmente. Uno Stato contraente non è
 comunque responsabile dei danni derivanti da un qualsiasi inadempimento
 nell’attuazione della presente Parte ad opera di una persona da esso patrocinata ai
 sensi dell’articolo 153 numero 2 lettera b), se lo Stato contraente ha adottato tutte le
+
+49
+
+0.747.305.15
+
+Navigazione
+
 misure necessarie e appropriate per assicurare l’effettivo rispetto ai sensi
 dell’articolo 153 numero 4, e dall’articolo 4 numero 4, dell’allegato III.
 3. Gli Stati contraenti che sono membri di organizzazioni internazionali adottano
@@ -2831,13 +2806,6 @@ Beneficio dell’umanità
 condotte a beneficio di tutta l’umanità, indipendentemente dalla situazione geografica degli Stati, siano essi dotati o privi di litorale, tenuto conto particolarmente degli
 interessi e delle necessità degli Stati in via di sviluppo e dei popoli che non hanno
 conseguito la piena indipendenza od un altro regime di autogoverno riconosciuto
-
-50
-
-Diritto del mare. Conv. delle Nazioni Unite
-
-0.747.305.15
-
 dalle Nazioni Unite conformemente alla risoluzione 1514 (XV) ed alle altre pertinenti risoluzioni dell’Assemblea generale.
 2. L’Autorità assicura l’equa ripartizione dei vantaggi finanziari e degli altri vantaggi economici derivanti dalle attività nell’Area, mediante ogni meccanismo appropriato, su una base non discriminatoria, conformemente all’articolo 160 numero 2
 lettera f) punto i).
@@ -2864,7 +2832,14 @@ diritti degli Stati costieri di adottare le misure, compatibili con le disposizi
 eliminare un pericolo grave e imminente alle loro coste, o ad interessi connessi,
 imputabili ad inquinamento o a minaccia di inquinamento, o ad altri fatti rischiosi
 conseguenti o causati da attività nell’Area.
+
+50
+
+Diritto del mare. Conv. delle Nazioni Unite
+
 Art. 143
+
+0.747.305.15
 
 Ricerca scientifica marina
 
@@ -2879,12 +2854,6 @@ a)
 
 attraverso la partecipazione a programmi internazionali ed incoraggiando la
 cooperazione in materia di ricerche scientifiche marine effettuate dal personale di differenti paesi e da quello dell’Autorità;
-
-51
-
-0.747.305.15
-
-Navigazione marittima
 
 b)
 
@@ -2927,7 +2896,12 @@ l’altro, per l’Impresa e gli Stati in via di sviluppo delle agevolazioni per
 l’acquisto della tecnologia specifica, secondo modalità e a condizioni eque e
 ragionevoli;
 
+51
+
+0.747.305.15
 b)
+
+Navigazione
 
 misure dirette ad assicurare l’avanzamento della tecnologia dell’Impresa e
 della tecnologia nazionale degli Stati in via di sviluppo, in particolare fornendo al personale dell’Impresa e degli Stati in via di sviluppo l’opportunità
@@ -2942,18 +2916,12 @@ Per quanto concerne le attività condotte nell’Area, devono essere adottate, c
 appropriate tendenti, tra l’altro a:
 a)
 
-52
-
 prevenire, ridurre e controllare l’inquinamento e gli altri rischi cui è sottoposto l’ambiente marino, ivi compreso il litorale, nonché ogni interferenza
-
-Diritto del mare. Conv. delle Nazioni Unite
-
-0.747.305.15
-
 nell’equilibrio ecologico dell’ambiente marino, dedicando una particolare
 attenzione alla esigenza di proteggere tale ambiente dagli effetti nocivi derivanti da attività quali la trivellazione, il dragaggio, lo scavo, l’eliminazione
 dei rifiuti, la costruzione e l’attivazione o la manutenzione di installazioni, di
 oleodotti e di altre strutture collegate a dette attività;
+
 b)
 
 proteggere e conservare le risorse naturali dell’Area e prevenire i danni alla
@@ -2976,6 +2944,9 @@ esercitate nell’Ambiente marino
 attività esercitate nell’ambiente marino.
 2. Le seguenti condizioni si applicano alle installazioni utilizzate per svolgere
 attività nell’Area:
+
+52
+
 a)
 
 tali installazioni non devono essere montate, poste in opera e rimosse se non
@@ -2986,6 +2957,10 @@ b)
 
 tali installazioni non possono essere poste in opera là dove potrebbero intralciare vie di traffico riconosciute, essenziali per la navigazione internazionale
 o in zone in cui viene praticata una attività intensiva di pesca;
+
+Diritto del mare. Conv. delle Nazioni Unite
+
+0.747.305.15
 
 c)
 
@@ -3005,13 +2980,7 @@ territoriale proprio e la loro presenza non incide sulla delimitazione del mare
 territoriale, della zona economica esclusiva o della piattaforma continentale.
 
 3. Le altre attività esercitate nell’ambiente marino sono condotte tenendo ragionevolmente conto delle attività svolte nell’Area.
-
-53
-
-0.747.305.15
 Art. 148
-
-Navigazione marittima
 
 Partecipazione degli Stati in via di sviluppo alle attività condotte
 nell’Area
@@ -3037,9 +3006,6 @@ Le attività svolte nell’Area, così come espressamente previsto dalla present
 vanno condotte in maniera da favorire un sano sviluppo dell’economia mondiale ed
 un’espansione equilibrata del commercio internazionale, e da promuovere la cooperazione internazionale per uno sviluppo generale di tutti i paesi, specialmente degli
 Stati in via di sviluppo, ed allo scopo di assicurare:
-
-54
-
 a)
 
 la valorizzazione delle risorse dell’Area;
@@ -3047,6 +3013,11 @@ la valorizzazione delle risorse dell’Area;
 b)
 
 una gestione metodica, sicura e razionale delle risorse dell’Area, in particolare sorvegliando che le attività condotte nell’Area si svolgano in modo efficiente ed evitando ogni sperpero, in conformità a sani princìpi di conservazione;
+53
+
+0.747.305.15
+
+Navigazione
 
 c)
 
@@ -3070,10 +3041,6 @@ f)
 la promozione, per i minerali provenienti dall’Area come per i minerali provenienti da altre fonti, di prezzi giusti e stabili, remunerativi per i produttori
 ed equi per i consumatori, e la ricerca di un equilibrio a lungo termine tra
 l’offerta e la domanda;
-
-Diritto del mare. Conv. delle Nazioni Unite
-
-0.747.305.15
 
 g)
 
@@ -3121,9 +3088,16 @@ L’Autorità ha diritto di prendere parte a qualsiasi conferenza sui prodotti
 relativa a tali prodotti di base, e a cui partecipano tutte le parti interessate, ivi
 compresi i produttori e i consumatori. L’Autorità ha diritto di divenire parte
 di qualsiasi convenzione o accordo nato in conseguenza di dette conferenze.
-La partecipazione dell’Autorità ad ogni organo istituito in base a tali convenzioni o accordi, avviene con riferimento alla produzione nell’Area e in
-accordo con le norme di tale organo.
+La partecipazione dell’Autorità ad ogni organo istituito in base a tali con-
 
+54
+
+Diritto del mare. Conv. delle Nazioni Unite
+
+0.747.305.15
+
+venzioni o accordi, avviene con riferimento alla produzione nell’Area e in
+accordo con le norme di tale organo.
 c)
 
 L’Autorità si fa carico degli obblighi che incorrono su di essa in virtù delle
@@ -3138,15 +3112,10 @@ Nel periodo interinale definito al numero 3, la produzione commerciale non
 può iniziare a fronte di un piano di lavoro approvato finché l’operatore non
 abbia richiesto e ottenuto dall’Autorità l’autorizzazione di produzione. Tale
 autorizzazione alla produzione non può essere domandata o rilasciata più di
-cinque anni prima della data prevista per l’avvio della produzione commer55
-
-0.747.305.15
-
-Navigazione marittima
-
-ciale in virtù del piano di lavoro, a meno che l’Autorità non prescriva
+cinque anni prima della data prevista per l’avvio della produzione commerciale in virtù del piano di lavoro, a meno che l’Autorità non prescriva
 un altro periodo nelle sue norme, regolamenti e procedure, con specifico
 riguardo alla natura e al calendario di esecuzione dei progetti.
+
 b)
 
 Nella propria richiesta di autorizzazione, l’operatore indica la quantità
@@ -3183,11 +3152,15 @@ periodo interinale ha termine allo scadere del venticinquesimo anno ovvero alla 
 della Conferenza di revisione di cui all’articolo 155 ovvero in coincidenza con
 l’entrata in vigore di nuove convenzioni e accordi di cui al numero 1, a seconda di
 quale di tali eventi si verifica per primo. Se tali convenzioni o accordi decadono e
+55
+
+0.747.305.15
+
+Navigazione
+
 diventano inefficaci per una qualsiasi ragione, l’Autorità avoca a sé per il resto del
 periodo interinale i poteri previsti nel presente articolo.
 4. a)
-
-56
 
 Il tetto massimo di produzione fissato per ogni anno del periodo interinale è
 costituito dalla somma dei seguenti addendi:
@@ -3198,13 +3171,9 @@ conformemente a quanto esposto alla lettera b), e
 ii) il sessanta per cento della differenza fra il valore desumibile dal diagramma di andamento del consumo del nichel nell’anno per cui è stata
 richiesta l’autorizzazione di produzione e il valore così desumibile dal
 diagramma riferito all’anno precedente all’anno di avvio della prima
-
-Diritto del mare. Conv. delle Nazioni Unite
-
-0.747.305.15
-
 produzione commerciale, valori calcolati conformemente a quanto
 esposto alla lettera b).
+
 b)
 
 Ai fini della lettera a):
@@ -3233,15 +3202,21 @@ che precede l’inizio del periodo interinale.
 produzione conformemente al numero 4.
 6. a)
 
+56
+
 L’operatore, nel corso di un anno qualsiasi, può produrre meno della produzione annuale di minerali ricavata dai noduli polimetallici indicata nella sua
 autorizzazione di produzione o superare tale produzione dell’8 % al massimo, con l’avvertenza che il totale complessivo della sua produzione non
 oltrepassi quella indicata in detta autorizzazione. Ogni eccedenza annua
 compresa tra l’8 % e il 20 % oppure qualsiasi eccedenza in qualsiasi anno
+
+Diritto del mare. Conv. delle Nazioni Unite
+
+0.747.305.15
+
 che segue i due anni consecutivi nel corso dei quali la produzione fissata è
 già stata superata costituisce oggetto di negoziazione con l’Autorità, la quale
 può esigere dall’operatore che esso richieda un’autorizzazione di produzione
 supplementare.
-
 b)
 
 L’Autorità prende in esame le richieste di autorizzazione alla produzione
@@ -3251,11 +3226,6 @@ proposito è quello di non superare, durante un anno qualsiasi del periodo
 interinale, la produzione totale autorizzata ai sensi della formula di limitazione della produzione. L’Autorità non autorizza per nessun piano di lavoro
 la produzione di una quantità superiore a 46 500 tonnellate metriche di
 nichel per ogni anno.
-57
-
-0.747.305.15
-
-Navigazione marittima
 
 7. La produzione di altri metalli, come il rame, il cobalto e il manganese, di derivazione dai noduli polimetallici estratti in base ad una autorizzazione di produzione
 non dovrebbe superare il livello che avrebbe raggiunto se l’operatore avesse
@@ -3279,7 +3249,13 @@ di una riduzione del volume delle proprie esportazioni concernenti quel minerale
 nel limite in cui la diminuzione o la riduzione è dovuta ad attività condotte
 nell’Area. Su richiesta, l’Autorità intraprende studi sui problemi degli Stati che
 rischiano di essere più seriamente colpiti, al fine di ridurre al minimo le loro difficoltà e di aiutarli ad assestare la loro economia.
+
+57
+
+0.747.305.15
 Art. 152
+
+Navigazione
 
 Esercizio dei poteri e delle funzioni da parte dell’Autorità
 
@@ -3294,13 +3270,6 @@ Sistema di esplorazione e di sfruttamento
 conto di tutta l’umanità conformemente al presente articolo, nonché conformemente
 alle altre disposizioni pertinenti della presente Parte e degli allegati che vi fanno
 riferimento, così come alle norme, regolamenti e procedure dell’Autorità.
-
-58
-
-Diritto del mare. Conv. delle Nazioni Unite
-
-0.747.305.15
-
 2. Le attività nell’Area vanno condotte secondo quanto contenuto nel numero 3:
 a)
 
@@ -3330,7 +3299,14 @@ funzioni di controllo e di regolamentazione che ad essa spettano in forza della 
 su tutte le installazioni ubicate nell’Area, che sono utilizzate per attività condotte
 nell’Area.
 6. Ogni contratto conforme al numero 3 fornisce la garanzia del titolo. Di conseguenza, il contratto non può essere modificato, sospeso o rescisso se non in conformità agli articoli 18 e 19 dell’allegato III.
+
+58
+
+Diritto del mare. Conv. delle Nazioni Unite
+
 Art. 154
+
+0.747.305.15
 
 Revisione periodica
 
@@ -3346,12 +3322,6 @@ La Conferenza di revisione
 
 1. Quindici anni dopo il primo gennaio dell’anno di avvio della prima produzione
 commerciale a fronte di un piano di lavoro approvato, l’Assemblea convoca una
-59
-
-0.747.305.15
-
-Navigazione marittima
-
 conferenza per la revisione delle disposizioni della presente Parte e degli allegati che
 ad essa si riferiscono, che regolano il sistema di esplorazione e di sfruttamento delle
 risorse dell’Area. La Conferenza di revisione prende in esame nel dettaglio i seguenti punti, alla luce dell’esperienza acquisita durante il periodo trascorso:
@@ -3398,6 +3368,12 @@ monopolizzazione delle attività nell’Area, l’utilizzazione dell’Area a sc
 scientifica marina, il trasferimento di tecnologia, la protezione dell’ambiente marino,
 la protezione della vita umana, i diritti degli Stati costieri, il regime giuridico delle
 acque sovrastanti l’Area e dello spazio aereo situato al di sopra di dette acque e la
+59
+
+0.747.305.15
+
+Navigazione
+
 compatibilità delle attività condotte nell’Area e le altre attività esercitate nell’ambiente marino.
 3. La Conferenza di revisione segue, nell’adottare le sue decisioni, le stesse procedure della terza Conferenza delle Nazioni Unite sul Diritto del Mare. La Conferenza
 pone in essere ogni tentativo per conseguire l’accordo su ogni emendamento con la
@@ -3408,12 +3384,6 @@ accordo sul sistema di esplorazione e di sfruttamento delle risorse dell’Area,
 dodici mesi successivi essa può decidere, a maggioranza di tre quarti degli Stati
 contraenti, di adottare e di sottoporre agli Stati contraenti per la ratifica o l’adesione,
 gli emendamenti che apportino cambiamenti o modifiche del sistema che essa giudica necessari ed appropriati. Questi emendamenti entrano in vigore per tutti gli Stati
-60
-
-Diritto del mare. Conv. delle Nazioni Unite
-
-0.747.305.15
-
 contraenti 12 mesi dopo il deposito delle ratifiche o adesioni di almeno tre quarti
 degli Stati contraenti.
 5. Gli emendamenti adottati dalla Conferenza di revisione in applicazione del presente articolo non pregiudicano i diritti acquisiti a fronte di contratti già in vigore.
@@ -3435,12 +3405,18 @@ dell’Autorità in qualità di osservatori, conformemente alle pertinenti norme
 per l’esercizio delle proprie funzioni.
 Art. 157
 
-Natura dell’Autorità e princìpi fondamentali che regolano
-il suo funzionamento
+Natura dell’Autorità e princìpi fondamentali che regolano il suo
+funzionamento
 
 1. L’Autorità è l’organizzazione attraverso la quale gli Stati contraenti, conformemente alla presente Parte, organizzano e controllano l’attività nell’Area con il particolare scopo di gestire le risorse dell’Area.
 2. L’Autorità ha i poteri e le funzioni che ad essa sono espressamente conferiti dalla
 presente Convenzione. Essa è investita dei poteri sussidiari, compatibili con la
+60
+
+Diritto del mare. Conv. delle Nazioni Unite
+
+0.747.305.15
+
 presente Convenzione, che sono impliciti e necessari per l’esercizio dei poteri e delle
 funzioni concernenti le attività condotte nell’Area.
 3. L’Autorità si basa sul principio dell’uguaglianza sovrana di tutti i suoi membri.
@@ -3454,13 +3430,6 @@ Organi dell’Autorità
 
 1. Vengono costituiti un’Assemblea, un Consiglio e un Segretariato quali organi
 principali dell’Autorità.
-
-61
-
-0.747.305.15
-
-Navigazione marittima
-
 2. Viene costituita l’Impresa, che è l’organo per mezzo del quale l’Autorità esercita
 le funzioni di cui all’articolo 170 numero 1.
 3. Gli organi sussidiari ritenuti necessari possono essere creati conformemente alla
@@ -3489,6 +3458,12 @@ di altri funzionari nella successiva sessione ordinaria.
 7. Le decisioni su questioni di procedura, ivi compresa la convocazione di una
 sessione straordinaria dell’Assemblea, sono adottate a maggioranza dei membri
 presenti e votanti.
+61
+
+0.747.305.15
+
+Navigazione
+
 8. Le decisioni sulle questioni sostanziali sono adottate a maggioranza dei due terzi
 dei membri presenti e votanti, a condizione che tale maggioranza comprenda quella
 dei membri partecipanti alla sessione. In caso di dubbio sul problema di sapere se si
@@ -3501,12 +3476,6 @@ dell’Assemblea, rinviare la decisione di ricorrere alla votazione su detta que
 per un periodo non superiore a cinque giorni feriali. Tale norma può essere applicata
 soltanto una volta per la stessa questione, e l’applicazione di detta norma non deve
 comportare il rinvio delle questioni oltre la chiusura della sessione.
-62
-
-Diritto del mare. Conv. delle Nazioni Unite
-
-0.747.305.15
-
 10. Quando il Presidente viene invitato con richiesta scritta inoltrata da almeno un
 quarto dei membri dell’Autorità affinché l’Assemblea chieda un parere consultivo
 sulla conformità alla presente Convenzione di una proposta sottopostale in merito a
@@ -3525,6 +3494,9 @@ sono responsabili, così come è espressamente previsto nella Convenzione.
 L’Assemblea, conformemente alle specifiche disposizioni della presente Convenzione, ha il potere di stabilire le politiche generali in merito a qualsiasi problema o
 materia che rientri nella competenza dell’Autorità.
 2. Inoltre, l’Assemblea ha i seguenti poteri e funzioni:
+
+62
+
 a)
 
 eleggere i membri del Consiglio conformemente all’articolo 161;
@@ -3550,11 +3522,17 @@ e)
 fissare i contributi dei membri al bilancio amministrativo dell’Autorità
 secondo percentuali convenute, basate sul metodo utilizzato per il bilancio
 ordinario delle Nazioni Unite, fino a quando l’Autorità disponga di proventi
-sufficienti derivanti da altre fonti per far fronte alle proprie spese amministrative;
 
+Diritto del mare. Conv. delle Nazioni Unite
+
+0.747.305.15
+
+sufficienti derivanti da altre fonti per far fronte alle proprie spese amministrative;
 f)
 
 i)
+
+ii)
 
 esaminare e approvare su raccomandazione del Consiglio, le norme, i
 regolamenti e le procedure concernenti la equa suddivisione dei profitti
@@ -3564,20 +3542,10 @@ tenendo particolarmente conto degli interessi e delle necessità degli Stati in 
 approva le raccomandazioni del Consiglio, essa le inoltra nuovamente
 al Consiglio perché possa riesaminarle alla luce delle opinioni espresse
 dall’Assemblea,
-
-63
-
-0.747.305.15
-ii)
-
-Navigazione marittima
-
-esaminare e approvare le norme, i regolamenti e le procedure
-dell’Autorità, così come qualsiasi emendamento a tali testi, che il Consiglio ha adottato in via provvisoria in applicazione dell’articolo 162
-numero 2 lettera o) punto ii). Tali norme, regolamenti e procedure hanno per oggetto la prospezione, l’esplorazione e lo sfruttamento
-nell’Area, la gestione finanziaria dell’Autorità e la sua amministrazione
-interna e, su segnalazione del Consiglio di amministrazione
-dell’Impresa, il trasferimento dei fondi dall’Impresa all’Autorità;
+esaminare e approvare le norme, i regolamenti e le procedure dell’Autorità, così come qualsiasi emendamento a tali testi, che il Consiglio ha adottato in via provvisoria in applicazione dell’articolo 162 numero 2 lettera o) punto ii). Tali norme, regolamenti e procedure hanno
+per oggetto la prospezione, l’esplorazione e lo sfruttamento nell’Area,
+la gestione finanziaria dell’Autorità e la sua amministrazione interna e,
+su segnalazione del Consiglio di amministrazione dell’Impresa, il trasferimento dei fondi dall’Impresa all’Autorità;
 
 g)
 
@@ -3615,17 +3583,16 @@ come previsto dall’articolo 151 numero 10;
 
 m) decidere la sospensione dall’esercizio dei diritti e dei privilegi inerenti alla
 qualità di membro, in applicazione dell’articolo 185;
+63
+
+0.747.305.15
 n)
 
-64
+Navigazione
 
 discutere su ogni problema o su qualsiasi argomento rientrante nella competenza dell’Autorità e decidere, in maniera che sia compatibile con la ripartizione dei poteri e delle funzioni fra gli organi dell’Autorità, quale di questi
 organi tratterà un problema oppure un argomento il cui esame non sia già
 stato espressamente attribuito alla competenza di uno di essi.
-
-Diritto del mare. Conv. delle Nazioni Unite
-
-0.747.305.15
 
 Sottosezione C: Il Consiglio
 Art. 161
@@ -3673,6 +3640,13 @@ l’Asia, l’Europa Orientale (socialista), e l’Europa Occidentale ed altri S
 
 2. Quando l’Assemblea elegge i membri del Consiglio conformemente al numero 1,
 essa assicura che:
+
+64
+
+Diritto del mare. Conv. delle Nazioni Unite
+
+0.747.305.15
+
 a)
 
 gli Stati privi di litorale e gli Stati geograficamente svantaggiati siano rappresentati ad un livello che risulti ragionevolmente proporzionato alla loro
@@ -3684,12 +3658,7 @@ gli Stati costieri, specialmente quegli Stati in via di sviluppo che non siano
 considerati sotto il numero 1 lettere a), b), c) ovvero d), siano rappresentati
 ad un livello che risulti ragionevolmente proporzionato alla loro rappresentanza in Assemblea;
 
-65
-
-0.747.305.15
 c)
-
-Navigazione marittima
 
 ciascun gruppo di Stati contraenti che debba essere rappresentato al Consiglio sia rappresentato dai membri eventualmente nominati da quel gruppo.
 
@@ -3730,18 +3699,17 @@ degli emendamenti alla Parte XI sono adottate per consenso.
 e)
 
 Ai fini delle lettere d), f), e g) si intende per consenso l’assenza di qualsiasi
-obiezione formale. Nei 14 giorni che seguono la sottoposizione di una proposta al Consiglio, il Presidente esamina se vi è la possibilità di una obiezione formale alla sua adozione. Nel caso in cui constati che verrà formulata
+obiezione formale. Nei 14 giorni che seguono la sottoposizione di una proposta al Consiglio, il Presidente esamina se vi è la possibilità di una obiezio65
+
+0.747.305.15
+
+Navigazione
+
+ne formale alla sua adozione. Nel caso in cui constati che verrà formulata
 una tale obiezione, il Presidente, nell’arco di tre giorni, costituisce e convoca
 una commissione di conciliazione composta, al più, da nove membri del
 Consiglio e presieduta da lui stesso, con il compito di comporre le divergenze e di formulare una proposta suscettibile di essere adottata per consenso.
 La Commissione lavora speditamente e riferisce al Consiglio entro i 14 giorni successivi alla sua costituzione. Se la Commissione non è in grado di
-
-66
-
-Diritto del mare. Conv. delle Nazioni Unite
-
-0.747.305.15
-
 formulare una proposta suscettibile di essere adottata per consenso, essa
 espone nel proprio rapporto i motivi ostativi alla proposta.
 f)
@@ -3770,6 +3738,9 @@ Poteri e funzioni
 stabilire le politiche generali che l’Autorità dovrà seguire in merito a ogni problema
 o materia di cui essa è competente.
 2. Inoltre il Consiglio:
+
+66
+
 a)
 
 sorveglia e coordina l’applicazione delle disposizioni della presente Parte
@@ -3790,21 +3761,20 @@ d)
 
 istituisce, se del caso e con il dovuto riguardo ai principi di economia e di
 efficienza, gli organi sussidiari che giudica necessari per esercitare le sue
-funzioni conformemente alla presente Parte. Per quanto concerne la composizione di tali organi, va posto accento sulla necessità di assicurare ad essi il
+funzioni conformemente alla presente Parte. Per quanto concerne la compo-
+
+Diritto del mare. Conv. delle Nazioni Unite
+
+0.747.305.15
+
+sizione di tali organi, va posto accento sulla necessità di assicurare ad essi il
 concorso di membri qualificati e competenti nelle materie tecniche di cui si
 occupano, sempre che si tenga nella dovuta considerazione il principio di
 una equa ripartizione geografica e gli interessi particolari;
-
 e)
 
 adotta il proprio regolamento interno, in cui fissa il criterio di designazione
 del proprio Presidente;
-
-67
-
-0.747.305.15
-
-Navigazione marittima
 
 f)
 
@@ -3855,16 +3825,18 @@ esercita un controllo sulle attività condotte nell’Area, conformemente
 all’articolo 153 numero 4 ed alle norme, regolamenti e procedure
 dell’Autorità;
 
+67
+
+0.747.305.15
+
+Navigazione
+
 m) adotta, su raccomandazione della Commissione di pianificazione economica,
 le misure necessarie ed appropriate per fornire protezione, conformemente
 all’articolo 150 lettera h), dagli effetti economici sfavorevoli ivi contemplati;
 n)
 
-68
-
 basandosi sul parere della Commissione di pianificazione economica, fornisce raccomandazioni all’Assemblea sull’istituzione di un sistema di compensazione o sull’adozione di altre misure di assistenza tendenti ad agevolare l’assestamento economico come previsto dall’articolo 151 numero 10;
-
-Diritto del mare. Conv. delle Nazioni Unite
 
 o)
 
@@ -3872,7 +3844,7 @@ i)
 
 ii)
 
-0.747.305.15
+68
 
 raccomanda all’Assemblea norme, regolamenti e procedure relativi ad
 una equa ripartizione dei vantaggi finanziari e degli altri vantaggi economici ricavati dalle attività condotte nell’Area e dai pagamenti e dalle
@@ -3922,6 +3894,10 @@ effettua raccomandazioni all’Assemblea circa la sospensione dell’esercizio
 dei diritti e dei privilegi inerenti alla qualifica di membro in applicazione
 dell’articolo 185;
 
+Diritto del mare. Conv. delle Nazioni Unite
+
+0.747.305.15
+
 u)
 
 a nome dell’Autorità e per i casi di inadempienza, istituisce procedimenti
@@ -3933,12 +3909,6 @@ notifica all’Assemblea la decisione adottata dalla Camera per la soluzione
 delle controversie sui fondi marini nei procedimenti istituiti conformemente
 alla lettera u) ed effettua le raccomandazioni che giudica necessarie circa le
 misure da adottare;
-
-69
-
-0.747.305.15
-
-Navigazione marittima
 
 w) emette ordini in caso di urgenza, ivi compreso eventualmente l’ordine di
 sospendere o di modificare le operazioni, allo scopo di prevenire ogni grave
@@ -3985,19 +3955,19 @@ proprie funzioni efficacemente, gli Stati contraenti designano dei candidati del
 alto livello di competenza ed integrità aventi le qualifiche richieste nei vari settori.
 4. Nell’eleggere i membri delle commissioni, va tenuta nel dovuto conto la necessità di una equa ripartizione geografica e della rappresentanza di interessi particolari.
 5. Nessuno Stato contraente può nominare più di un candidato per la stessa commissione. Nessuno può essere eletto in più di una commissione.
+
+69
+
+0.747.305.15
+
+Navigazione
+
 6. I membri delle commissioni sono eletti per cinque anni e sono rieleggibili per un
 nuovo mandato.
 7. In caso di morte, di incapacità o di dimissioni di un membro di una Commissione
 prima del compimento del mandato, il Consiglio elegge per il periodo restante del
 mandato un membro della stessa regione geografica o che rappresenti la stessa
 categoria di interessi.
-
-70
-
-Diritto del mare. Conv. delle Nazioni Unite
-
-0.747.305.15
-
 8. I membri delle commissioni non devono avere interessi di ordine finanziario in
 nessuna attività concernente l’esplorazione e lo sfruttamento nell’Area. Sotto la
 propria responsabilità nei confronti della commissione di cui fanno parte, non devono divulgare, anche dopo la cessazione delle loro funzioni, nessun segreto industriale, nessun dato che costituisce proprietà industriale e che è stato trasferito
@@ -4031,9 +4001,15 @@ dall’Area.
 2. La Commissione:
 a)
 
+70
+
 propone, su richiesta del Consiglio, misure di applicazione delle decisioni
 adottate conformemente alla presente Convenzione per quanto concerne le
 attività condotte nell’Area;
+
+Diritto del mare. Conv. delle Nazioni Unite
+
+0.747.305.15
 
 b)
 
@@ -4041,12 +4017,6 @@ studia le tendenze dell’offerta e della domanda di minerali che possono essere
 dati, prendendo in considerazione gli interessi degli Stati importatori così
 come degli Stati esportatori, in particolare di quelli tra essi che sono in via di
 sviluppo;
-
-71
-
-0.747.305.15
-
-Navigazione marittima
 
 c)
 
@@ -4073,9 +4043,6 @@ richieste, principalmente in materia di esplorazione, di sfruttamento e di tratt
 delle risorse minerali, di oceanografia e di protezione dell’ambiente marino o concernenti le questioni economiche e giuridiche relative alle attività minerarie oceaniche o in altri settori connessi. Il Consiglio si sforza di fare in maniera che i membri
 della Commissione riuniscano tutte le qualifiche necessarie.
 2. La Commissione:
-
-72
-
 a)
 
 fornisce al Consiglio, su sua richiesta, raccomandazioni concernenti
@@ -4105,9 +4072,16 @@ marino, tenendo conto dell’opinione di esperti riconosciuti nel campo specific
 f)
 
 formula e sottopone al Consiglio le norme, i regolamenti e le procedure di
-cui all’articolo 162 numero 2 lettera o), tenuto conto di tutti i fattori pertinenti, ivi compresa la valutazione dell’incidenza ecologica delle attività
-condotte nell’Area;
+cui all’articolo 162 numero 2 lettera o), tenuto conto di tutti i fattori perti-
 
+71
+
+0.747.305.15
+
+Navigazione
+
+nenti, ivi compresa la valutazione dell’incidenza ecologica delle attività
+condotte nell’Area;
 g)
 
 riesamina tali norme, regolamenti e procedure e periodicamente raccomanda
@@ -4117,15 +4091,11 @@ h)
 
 fornisce al Consiglio raccomandazioni sull’impostazione di un programma
 di sorveglianza per osservare, misurare, valutare e analizzare regolarmente,
-
-Diritto del mare. Conv. delle Nazioni Unite
-
-0.747.305.15
-
 con metodi scientifici riconosciuti, i rischi o le conseguenze delle attività
 condotte nell’Area relativamente all’inquinamento dell’ambiente marino; si
 accerta che le normative esistenti siano appropriate e rispettate e coordina
 l’esecuzione del programma di sorveglianza una volta che sia stato approvato dal Consiglio;
+
 i)
 
 raccomanda al Consiglio di adire, in nome dell’Autorità, la Camera per la
@@ -4165,6 +4135,12 @@ dell’allegato III.
 della Commissione si fanno accompagnare da un rappresentante di tale Stato o di
 altra parte interessata quando esercitano le loro funzioni di sorveglianza e di ispezione.
 
+72
+
+Diritto del mare. Conv. delle Nazioni Unite
+
+0.747.305.15
+
 Sottosezione D: Il Segretariato
 Art. 166
 
@@ -4174,13 +4150,6 @@ Il Segretariato
 necessario all’Autorità.
 2. Il Segretario generale viene eletto dall’Assemblea, fra i candidati proposti dal
 Consiglio, per una durata di quattro anni ed è rieleggibile.
-
-73
-
-0.747.305.15
-
-Navigazione marittima
-
 3. Il Segretario generale è il più alto funzionario dell’Autorità e agisce in tale funzione in tutte le riunioni dell’Assemblea e del Consiglio e di ogni organo sussidiario;
 esercita tutte le altre funzioni amministrative di cui è incaricato da detti organi.
 4. Il Segretario generale presenta all’Assemblea un rapporto annuale sull’attività
@@ -4215,6 +4184,12 @@ riserva dei propri obblighi nei confronti dell’Autorità, essi non devono divu
 anche dopo la cessazione delle loro funzioni, alcun segreto industriale, alcun dato
 che costituisce proprietà industriale e che è stato trasferito all’Autorità in applicazione dell’articolo 14 dell’allegato III, né alcun’altra informazione confidenziale di cui
 vengono a conoscenza in ragione delle loro funzioni.
+73
+
+0.747.305.15
+
+Navigazione
+
 3. Le violazioni da parte di un funzionario dell’Autorità degli obblighi enunciati al
 numero 2, danno luogo, su richiesta di uno Stato contraente leso da tale violazione o
 di una persona fisica o giuridica patrocinata da uno Stato contraente conformemente
@@ -4223,17 +4198,11 @@ dell’Autorità contro il funzionario in questione dinanzi ad un tribunale desi
 secondo le norme, i regolamenti e le procedure dell’Autorità. La parte lesa ha il
 diritto di partecipare al procedimento. Se il tribunale lo consiglia, il Segretario
 generale licenzia il funzionario in questione.
-74
-
-Diritto del mare. Conv. delle Nazioni Unite
-
-0.747.305.15
-
 4. Le norme, i regolamenti e le procedure dell’Autorità fissano le modalità di applicazione del presente articolo.
 Art. 169
 
-Consultazioni e cooperazione con le organizzazioni internazionali
-e le organizzazioni non governative
+Consultazioni e cooperazione con le organizzazioni internazionali e
+le organizzazioni non governative
 
 1. Per le questioni di competenza dell’Autorità, il Segretario generale conclude, con
 l’approvazione del Consiglio, opportuni accordi per la consultazione e la cooperazione con le organizzazioni internazionali e le organizzazioni non governative
@@ -4263,6 +4232,11 @@ dell’Autorità, così come alle politiche generali stabilite dall’Assemblea 
 dell’allegato IV delle risorse finanziarie di cui essa ha bisogno per esercitare le
 proprie funzioni, e riceve la tecnologia come previsto dall’articolo 144 e da altre
 disposizioni specifiche della presente Convenzione.
+74
+
+Diritto del mare. Conv. delle Nazioni Unite
+
+0.747.305.15
 
 Sottosezione F: Organizzazione finanziaria dell’autorità
 Art. 171
@@ -4270,13 +4244,6 @@ Art. 171
 Risorse finanziarie dell’Autorità
 
 Le risorse finanziarie dell’Autorità comprendono:
-
-75
-
-0.747.305.15
-
-Navigazione marittima
-
 a)
 
 le contribuzioni dei membri dell’Autorità fissate conformemente all’articolo 160 numero 2 lettera e);
@@ -4338,18 +4305,18 @@ Art. 174
 Capacità dell’Autorità di contrarre prestiti
 
 1. L’Autorità ha la capacità di contrarre prestiti.
+
+75
+
+0.747.305.15
+
+Navigazione
+
 2. L’Assemblea fissa i limiti di tale capacità nel regolamento finanziario adottato in
 applicazione dell’articolo 160 numero 2 lettera f).
 3. Il Consiglio esercita tale potere dell’Autorità.
 4. Gli Stati contraenti non sono responsabili dei debiti dell’Autorità.
-
-76
-
-Diritto del mare. Conv. delle Nazioni Unite
-
 Art. 175
-
-0.747.305.15
 
 Verifica annuale della contabilità
 
@@ -4385,8 +4352,8 @@ sono esenti da perquisizione, requisizione, confisca, espropriazione e da ogni a
 forma di sequestro derivante da una misura del potere esecutivo o legislativo.
 Art. 180
 
-Esenzione da ogni restrizione, regolamentazione, controllo
-o moratoria
+Esenzione da ogni restrizione, regolamentazione, controllo o
+moratoria
 
 Le proprietà ed i beni dell’Autorità sono esenti da restrizioni, regolamentazioni,
 controlli o moratorie di qualsiasi natura.
@@ -4395,18 +4362,19 @@ Art. 181
 Archivi e comunicazioni ufficiali dell’Autorità
 
 1. Gli archivi dell’Autorità sono inviolabili, ovunque essi si trovino.
+
+76
+
+Diritto del mare. Conv. delle Nazioni Unite
+
+0.747.305.15
+
 2. I dati di proprietà industriale, le informazioni coperte da segreto industriale e
 informazioni similari così come i fascicoli del personale non devono essere conservati in archivi accessibili al pubblico.
 3. Ogni Stato contraente accorda all’Autorità, per le sue comunicazioni ufficiali, un
 trattamento non meno favorevole di quello che accorda alle altre organizzazioni
 internazionali.
-
-77
-
-0.747.305.15
 Art. 182
-
-Navigazione marittima
 
 Privilegi e immunità di alcune persone agenti nell’ambito
 dell’Autorità
@@ -4423,8 +4391,9 @@ l’Autorità, a seconda dei casi, vi rinunci espressamente in un caso particola
 
 b)
 
-delle stesse esenzioni che lo Stato, di cui non sono cittadini, accorda ai rappresentanti, funzionari e impiegati di rango comparabile di altri Stati contraenti, per quanto concerne le condizioni di immigrazione, le formalità di registrazione degli stranieri e gli obblighi di servizio militare, come anche delle
-stesse facilitazioni relative alle norme sul cambio ed agli spostamenti.
+delle stesse esenzioni che lo Stato, di cui non sono cittadini, accorda ai rappresentanti, funzionari e impiegati di rango comparabile di altri Stati contraenti, per quanto concerne le condizioni di immigrazione, le formalità di
+registrazione degli stranieri e gli obblighi di servizio militare, come anche
+delle stesse facilitazioni relative alle norme sul cambio ed agli spostamenti.
 
 Art. 183
 
@@ -4448,8 +4417,14 @@ retribuzioni o emolumenti né su altre somme, versate in pagamento dall’Autori
 Segretario generale e ai membri del personale dell’Autorità, e così anche agli esperti
 che compiono missioni per l’Autorità, a meno che essi non siano loro cittadini.
 
-Sottosezione H:
-Sospensione dell’esercizio di diritti e privilegi dei membri
+77
+
+0.747.305.15
+
+Navigazione
+
+Sottosezione H: Sospensione dell’esercizio di diritti e privilegi dei
+membri
 Art. 184
 
 Sospensione del diritto di voto
@@ -4457,18 +4432,11 @@ Sospensione del diritto di voto
 Uno Stato contraente in ritardo nel pagamento dei suoi contributi all’Autorità non
 può partecipare alle votazioni se l’ammontare degli arretrati è pari o superiore alle
 quote da esso dovute per i due anni precedenti trascorsi. L’Assemblea, comunque,
-
-78
-
-Diritto del mare. Conv. delle Nazioni Unite
-
-0.747.305.15
-
 può autorizzare tale membro a partecipare alle votazioni se constata che l’inadempienza è dovuta a cause che sfuggono al controllo del membro.
 Art. 185
 
-Sospensione dell’esercizio dei diritti e dei privilegi inerenti
-alla qualità di membro
+Sospensione dell’esercizio dei diritti e dei privilegi inerenti alla
+qualità di membro
 
 1. Uno Stato contraente che abbia violato gravemente e in maniera continuativa le
 disposizioni della presente Parte può, su raccomandazione del Consiglio, essere
@@ -4482,19 +4450,22 @@ presente Parte.
 Sezione 5: Soluzione delle controversie e pareri consultivi
 Art. 186
 
-Camera per la soluzione delle controversie sui fondi marini
-del Tribunale Internazionale per il diritto del mare
+Camera per la soluzione delle controversie sui fondi marini del
+Tribunale Internazionale per il diritto del mare
 
 La presente sezione, la Parte XV e l’allegato VI regolano la costituzione della
 Camera per la soluzione delle controversie sui fondi marini e le modalità di esercizio
 della sua competenza.
 Art. 187
 
-Competenza della Camera per la soluzione delle controversie
-sui fondi marini
+Competenza della Camera per la soluzione delle controversie sui
+fondi marini
 
 La Camera per la soluzione delle controversie sui fondi marini, in virtù della presente Parte e degli Allegati che vi si riferiscono, ha competenza nelle controversie
 relative alle attività condotte nell’Area comprese nelle seguenti categorie:
+
+78
+
 a)
 
 controversie fra Stati contraenti in merito all’interpretazione o all’applicazione della presente Parte e degli Allegati che ad essa si riferiscono;
@@ -4504,7 +4475,14 @@ b)
 controversie fra uno Stato contraente e l’Autorità in merito a:
 i) atti od omissioni dell’Autorità o di uno Stato contraente che si afferma
 contravvengono alle disposizioni della presente Parte o dei relativi allegati o di norme, regolamenti e procedure emanate dall’Autorità conformemente a tali disposizioni, o
-ii) atti dell’Autorità di cui si sostiene l’incompetenza o che costituiscono
+
+Diritto del mare. Conv. delle Nazioni Unite
+
+ii)
+
+0.747.305.15
+
+atti dell’Autorità di cui si sostiene l’incompetenza o che costituiscono
 eccesso di potere;
 
 c)
@@ -4514,14 +4492,7 @@ contraenti, dell’Autorità o dell’Impresa ovvero di imprese di Stato o di pe
 a:
 i) l’interpretazione o l’esecuzione del contratto o del piano di lavoro in
 questione, oppure
-79
-
-0.747.305.15
-ii)
-
-Navigazione marittima
-
-atti od omissioni di una parte del contratto, concernenti attività condotte
+ii) atti od omissioni di una parte del contratto, concernenti attività condotte
 nell’Area, diretti all’altra parte o che minacciano direttamente i suoi
 interessi legittimi;
 
@@ -4544,10 +4515,10 @@ prevista dalla presente Convenzione.
 
 Art. 188
 
-Sottoposizione delle controversie a una speciale Camera
-del Tribunale Internazionale per il diritto del mare ovvero a una
-Camera ad hoc della Camera per la soluzione delle controversie
-sui fondi marini ovvero a un arbitrato commerciale obbligatorio
+Sottoposizione delle controversie a una speciale Camera del
+Tribunale Internazionale per il diritto del mare ovvero a una Camera
+ad hoc della Camera per la soluzione delle controversie sui fondi
+marini ovvero a un arbitrato commerciale obbligatorio
 
 1. Le controversie fra Stati contraenti di cui all’articolo 187 lettera a) possono
 essere sottoposte:
@@ -4568,8 +4539,13 @@ Le controversie relative all’interpretazione oppure all’applicazione di un
 contratto, di cui all’articolo 187 lettera c) punto i), sono sottoposte, su richiesta di una qualsiasi delle parti della controversia, ad un arbitrato commerciale obbligatorio, a meno che le parti non convengano diversamente. Il tribunale arbitrale commerciale cui la controversia viene sottoposta non ha
 competenza di pronunciarsi su questioni di interpretazione della presente
 Convenzione. Quando la controversia comporta una questione di interpretazione della Parte XI e dei relativi allegati in relazione alle attività condotte
-nell’Area, tale questione è rinviata per essere decisa alla Camera per la soluzione delle controversie sui fondi marini.
+79
 
+0.747.305.15
+
+Navigazione
+
+nell’Area, tale questione è rinviata per essere decisa alla Camera per la soluzione delle controversie sui fondi marini.
 b)
 
 Se all’inizio o durante il corso di un procedimento di arbitrato il tribunale
@@ -4579,13 +4555,7 @@ marini, esso rinvia tale questione alla Camera per la decisione. Il tribunale
 arbitrale emette successivamente la propria sentenza tenendo presente la
 decisione della Camera.
 
-80
-
-Diritto del mare. Conv. delle Nazioni Unite
-
 c)
-
-0.747.305.15
 
 Se nel contratto mancano le disposizioni sulla procedura arbitrale applicabile
 alla controversia, l’arbitrato viene condotto, a meno che le parti non convengano in maniera diversa, in conformità alle norme di arbitrato UNCITRAL
@@ -4624,7 +4594,13 @@ persona fisica o giuridica patrocinata da un altro Stato contraente per una cont
 patrocinante la persona di costituirsi nel procedimento in nome di essa. In mancanza
 di tale comparizione, lo Stato convenuto può farsi rappresentare da una persona
 giuridica della propria nazionalità.
+80
+
+Diritto del mare. Conv. delle Nazioni Unite
+
 Art. 191
+
+0.747.305.15
 
 Pareri consultivi
 
@@ -4632,14 +4608,7 @@ La Camera per la soluzione delle controversie sui fondi marini fornisce pareri c
 presentano nel quadro delle loro attività. Tali pareri sono forniti nel più breve tempo
 possibile.
 
-81
-
-0.747.305.15
-
-Navigazione marittima
-
-Parte XII
-Protezione e preservazione dell’ambiente marino
+Parte XII: Protezione e preservazione dell’ambiente marino
 Sezione 1: Disposizioni generali
 Art. 192
 
@@ -4667,9 +4636,6 @@ loro giurisdizione e sotto il loro controllo siano condotte in modo tale da non 
 conformemente alla presente Convenzione.
 3. Le misure adottate conformemente alla presente Parte debbono prevedere tutte le
 possibili fonti di inquinamento dell’ambiente marino. In particolare debbono includere, tra l’altro, provvedimenti atti a limitare al massimo:
-
-82
-
 a)
 
 il versamento di sostanze tossiche, dannose o nocive e in particolare quelle
@@ -4681,6 +4647,11 @@ l’inquinamento da parte di navi, con particolare riferimento ai provvedimenti
 intesi a prevenire incidenti, e a fronteggiare le emergenze, garantendo la
 sicurezza delle operazioni in mare, prevenendo scarichi intenzionali o accidentali, e regolamentando la progettazione, la costruzione, l’armamento, le
 operazioni e la condotta delle navi;
+81
+
+0.747.305.15
+
+Navigazione
 
 c)
 
@@ -4688,11 +4659,7 @@ l’inquinamento prodotto da installazioni e macchinari utilizzati per l’esplo
 in mare, e regolamentando la progettazione, la costruzione, l’armamento, le
 operazioni e la conduzione di tali installazioni e macchinari;
 
-Diritto del mare. Conv. delle Nazioni Unite
-
 d)
-
-0.747.305.15
 
 l’inquinamento prodotto da altre installazioni o apparecchiature che operano
 nell’ambiente marino, con particolare riferimento ai provvedimenti intesi a
@@ -4715,8 +4682,8 @@ o indirettamente, danni o rischi da un’area ad un’altra, e da non trasformar
 di inquinamento in un altro.
 Art. 196
 
-Impiego di tecnologie oppure introduzione di specie importate
-o nuove
+Impiego di tecnologie oppure introduzione di specie importate o
+nuove
 
 1. Gli Stati adottano ogni misura atta a prevenire, ridurre o tenere sotto controllo
 l’inquinamento dell’ambiente marino che deriva dall’impiego di tecnologie poste
@@ -4724,6 +4691,12 @@ sotto la loro giurisdizione o controllo, oppure dall’introduzione intenzionale
 che possa ad esso provocare modifiche importanti o dannose.
 2. Il presente articolo non modifica l’applicazione della presente Convenzione
 relativamente alla prevenzione, riduzione e controllo dell’inquinamento dell’ambiente marino.
+
+82
+
+Diritto del mare. Conv. delle Nazioni Unite
+
+0.747.305.15
 
 Sezione 2: Cooperazione mondiale o regionale
 Art. 197
@@ -4733,13 +4706,7 @@ Cooperazione a livello mondiale o regionale
 Gli Stati cooperano a livello mondiale e regionale, come è più opportuno, direttamente o attraverso le competenti organizzazioni internazionali, per elaborare regole,
 norme, pratiche e procedure raccomandate e coerenti con la presente Convenzione,
 intese a proteggere e preservare l’ambiente marino, tenendo conto delle caratteristiche peculiari della regione.
-
-83
-
-0.747.305.15
 Art. 198
-
-Navigazione marittima
 
 Notifica di danni imminenti o in atto
 
@@ -4774,6 +4741,12 @@ Stati cooperano, direttamente o attraverso le competenti organizzazioni internaz
 norme, procedure e pratiche raccomandate per prevenire, ridurre e tenere sotto
 controllo l’inquinamento dell’ambiente marino.
 
+83
+
+0.747.305.15
+
+Navigazione
+
 Sezione 3: Assistenza tecnica
 Art. 202
 
@@ -4782,21 +4755,15 @@ Assistenza tecnica e scientifica agli Stati in via di sviluppo
 Gli Stati, agendo direttamente o attraverso le competenti organizzazioni internazionali;
 a)
 
-84
-
 promuovono programmi di assistenza scientifica, formativa, tecnica o di
 altro genere, agli Stati in via di sviluppo, intesi a proteggere e preservare
 l’ambiente marino e a prevenire, ridurre e tenere sotto controllo l’inquinamento marino. Tale assistenza, tra l’altro, consiste nel:
 i) formare il loro personale scientifico e tecnico,
 ii) favorire la loro partecipazione ai pertinenti programmi internazionali,
 iii) fornire loro la strumentazione e le attrezzature necessarie,
-
-Diritto del mare. Conv. delle Nazioni Unite
-
-0.747.305.15
-
 iv) potenziare la loro capacità di produrre autonomamente tale strumentazione,
 v) offrire servizi di consulenza e sviluppare i mezzi per la ricerca, il monitoraggio, l’istruzione e programmi di altro genere;
+
 b)
 
 forniscono, in particolare agli Stati in via di sviluppo, l’assistenza necessaria
@@ -4833,7 +4800,14 @@ Stati, direttamente o attraverso le competenti organizzazioni internazionali, a 
 rischi o gli effetti dell’inquinamento dell’ambiente marino.
 2. In particolare, gli Stati vegliano sugli effetti di qualunque attività da essi autorizzata o intrapresa, al fine di valutare se tali attività rischiano di inquinare l’ambiente
 marino.
+
+84
+
+Diritto del mare. Conv. delle Nazioni Unite
+
 Art. 205
+
+0.747.305.15
 
 Pubblicazione di rapporti
 
@@ -4851,15 +4825,9 @@ debbono valutare, per quanto possibile, gli effetti potenziali di tali attività
 sull’ambiente marino, e comunicare i rapporti dei risultati di tali accertamenti, come
 indicato all’articolo 205.
 
-85
-
-0.747.305.15
-
-Navigazione marittima
-
-Sezione 5:
-Norme internazionali e legislazione nazionale per la prevenzione,
-riduzione e controllo dell’inquinamento dell’ambiente marino
+Sezione 5: Norme internazionali e legislazione nazionale per la
+prevenzione, riduzione e controllo dell’inquinamento dell’ambiente
+marino
 Art. 207
 
 Inquinamento da fonti terrestri
@@ -4882,7 +4850,13 @@ revisione, secondo necessità.
 di cui ai numeri 1, 2 e 4, includono quelle atte a contenere al minimo, per quanto è
 possibile, l’immissione nell’ambiente marino di sostanze tossiche, dannose o nocive,
 e in particolare di quelle non degradabili.
+
+85
+
+0.747.305.15
 Art. 208
+
+Navigazione
 
 Inquinamento provocato da attività relative al fondo marino soggette
 alla giurisdizione nazionale
@@ -4899,12 +4873,6 @@ norme, procedure e pratiche raccomandate a livello internazionale.
 opportuni livelli regionali.
 5. Gli Stati, operando in particolare attraverso le competenti organizzazioni internazionali o conferenze diplomatiche, stabiliscono a livello mondiale e regionale regole,
 norme, procedure e pratiche raccomandate, al fine di prevenire, ridurre e tenere sotto
-86
-
-Diritto del mare. Conv. delle Nazioni Unite
-
-0.747.305.15
-
 controllo l’inquinamento dell’ambiente marino di cui al numero 1. Tali regole,
 norme, procedure e pratiche raccomandate sono oggetto di periodica revisione, se
 necessario.
@@ -4932,6 +4900,12 @@ sotto controllo tale inquinamento.
 senza l’autorizzazione delle competenti autorità statali.
 4. Gli Stati, operando di preferenza attraverso le competenti organizzazioni internazionali o conferenze diplomatiche, si adoperano per stabilire, a livello mondiale e
 regionale, regole, norme, procedure e pratiche raccomandate, al fine di prevenire,
+86
+
+Diritto del mare. Conv. delle Nazioni Unite
+
+0.747.305.15
+
 ridurre e tenere sotto controllo l’inquinamento da immissione. Tali regole, norme,
 procedure e pratiche raccomandate sono oggetto di revisione periodica, se necessario.
 5. Non è possibile effettuare alcuna immissione all’interno del mare territoriale e
@@ -4946,12 +4920,6 @@ Art. 211
 Inquinamento provocato da navi
 
 1. Gli Stati, agendo tramite le competenti organizzazioni internazionali o una conferenza diplomatica generale, stabiliscono regole e norme internazionali atte a prevenire, ridurre e tenere sotto controllo l’inquinamento dell’ambiente marino causato
-87
-
-0.747.305.15
-
-Navigazione marittima
-
 da navi, e favoriscono l’adozione, attraverso gli stessi canali e ogni qual volta sia
 opportuno, di sistemi di canalizzazione del traffico intesi a ridurre al minimo il
 rischio di incidenti che possano provocare l’inquinamento dell’ambiente marino,
@@ -4974,6 +4942,13 @@ eventuale destinazione verso uno Stato della stessa regione che partecipa a tali
 accordi di collaborazione e, in caso affermativo, comunichi se la nave risponde alle
 condizioni d’entrata nei porti di quello Stato. Questo articolo non pregiudica
 l’esercizio continuato del diritto di passaggio inoffensivo né l’applicazione dell’articolo 25 numero 2.
+
+87
+
+0.747.305.15
+
+Navigazione
+
 4. Gli Stati costieri, nell’esercizio della propria sovranità nel proprio mare territoriale, possono adottare leggi e regolamenti per prevenire, ridurre e tenere sotto controllo l’inquinamento marino da parte di navi straniere, incluse le navi che esercitano il
 diritto di passaggio inoffensivo. Tali leggi e regolamenti non debbono ostacolare il
 passaggio inoffensivo delle navi straniere, ai sensi della Parte II, sezione 3.
@@ -4983,17 +4958,10 @@ e diano applicazione alle regole e norme internazionali generalmente accettate,
 stabilite attraverso la competente organizzazione internazionale o conferenza diplomatica generale.
 6. a)
 
-88
-
 Quando le norme e regole internazionali di cui al numero 1 non consentono
 di far fronte in modo adeguato a circostanze particolari e uno Stato costiero
 ha fondati motivi per ritenere che in un’area particolare e chiaramente definita della propria zona economica esclusiva si richieda l’adozione di particolari misure ingiuntive al fine di prevenire l’inquinamento provocato da navi,
 rese necessarie da evidenti ragioni tecniche correlate alle caratteristiche ecologiche e oceanografiche della zona come pure alla sua utilizzazione, alla
-
-Diritto del mare. Conv. delle Nazioni Unite
-
-0.747.305.15
-
 protezione delle sue risorse e al carattere peculiare del traffico locale, lo Stato costiero può, dopo le opportune consultazioni con gli altri Stati interessati
 attraverso la competente organizzazione internazionale, inviare a quest’ultima una comunicazione relativa a quell’area fornendo documentazione illustrativa e prove scientifiche e tecniche a sostegno della necessità di strutture
 di ricezione. Entro 12 mesi dalla ricezione della comunicazione, l’organizzazione decide se le caratteristiche dell’area corrispondono alle condizioni su
@@ -5002,6 +4970,7 @@ leggi e regolamenti atti a prevenire, ridurre e tenere sotto controllo
 l’inquinamento provocato da navi, attuando le regole, pratiche di navigazione e norme internazionali rese applicabili tramite l’organizzazione per le
 aree speciali. Tali leggi e regolamenti non sono applicabili alle navi straniere
 prima di 15 mesi dalla data della comunicazione all’organizzazione.
+
 b)
 
 Lo Stato costiero pubblica i limiti di tali aree particolari e chiaramente definite.
@@ -5016,6 +4985,12 @@ comunicazione all’organizzazione, a condizione che quest’ultima le approvi
 entro 12 mesi da tale data.
 
 7. Le regole e norme internazionali previste dal presente articolo dovrebbero includere, tra l’altro, l’obbligo di notifica tempestiva agli Stati costieri la cui costa e
+88
+
+Diritto del mare. Conv. delle Nazioni Unite
+
+0.747.305.15
+
 relativi interessi possano essere compromessi da qualsiasi tipo di incidente in mare
 che provochi o possa provocare scarichi in mare.
 Art. 212
@@ -5033,12 +5008,6 @@ controllo tale tipo di inquinamento.
 3. Gli Stati, operando particolarmente attraverso le organizzazioni internazionali
 competenti o una conferenza diplomatica, si impegnano per adottare a livello mondiale e regionale regole, norme, procedure e pratiche raccomandate al fine di prevenire, ridurre e tenere sotto controllo tale tipo di inquinamento.
 
-89
-
-0.747.305.15
-
-Navigazione marittima
-
 Sezione 6: Applicazione
 Art. 213
 
@@ -5051,14 +5020,20 @@ le competenti organizzazioni internazionali o conferenze diplomatiche, per preve
 terrestre.
 Art. 214
 
-Applicazione della normativa relativa all’inquinamento derivato
-da attività connesse con il fondo del mare
+Applicazione della normativa relativa all’inquinamento derivato da
+attività connesse con il fondo del mare
 
 Gli Stati assicurano l’applicazione delle proprie leggi e regolamenti adottati conformemente all’articolo 208, ed emanano leggi, regolamenti e altre misure necessarie a
 dare attuazione alle pertinenti regole e norme internazionali stabilite tramite le
 competenti organizzazioni internazionali o conferenze diplomatiche per prevenire,
 ridurre e tenere sotto controllo l’inquinamento dell’ambiente marino derivato direttamente o indirettamente da attività con il fondo del mare posto sotto la loro giurisdizione, o da isole artificiali, installazioni e strutture poste sotto la loro giurisdizione, ai sensi degli articoli 60 e 80.
+
+89
+
+0.747.305.15
 Art. 215
+
+Navigazione
 
 Applicazione della normativa internazionale relativa
 all’inquinamento derivato da attività condotte nell’Area
@@ -5068,16 +5043,13 @@ dell’ambiente marino derivato da attività condotte nell’Area, è disciplina
 Parte.
 Art. 216
 
-Applicazione della normativa relativa all’inquinamento
-da immissione
+Applicazione della normativa relativa all’inquinamento da
+immissione
 
 1. Le leggi e regolamenti emanati conformemente alla presente Convenzione e alle
 pertinenti regole e norme internazionali stabilite tramite le competenti organizzazioni internazionali o conferenze diplomatiche per prevenire, ridurre e tenere sotto
 controllo l’inquinamento dell’ambiente marino provocato da immissione vengono
 applicati:
-
-90
-
 a)
 
 dallo Stato costiero, se l’immissione avviene all’interno del suo mare territoriale o della sua zona economica esclusiva, o sulla sua piattaforma continentale;
@@ -5087,11 +5059,7 @@ b)
 dallo Stato di bandiera, per quanto concerne navi che battono la sua bandiera
 oppure navi o aeromobili immatricolati nei suoi registri;
 
-Diritto del mare. Conv. delle Nazioni Unite
-
 c)
-
-0.747.305.15
 
 da qualunque Stato, per quanto concerne il carico di rifiuti o di altri materiali
 che avvenga entro il suo territorio o presso le installazioni per l’ormeggio
@@ -5118,6 +5086,12 @@ in materia di progettazione, costruzione e armamento delle navi.
 3. Gli Stati assicurano che le navi battenti la loro bandiera o da loro immatricolate
 abbiano a bordo i documenti richiesti e rilasciati nel rispetto delle regole e norme
 internazionali di cui al numero 1. Gli Stati assicurano che le navi battenti la loro
+90
+
+Diritto del mare. Conv. delle Nazioni Unite
+
+0.747.305.15
+
 bandiera siano ispezionate periodicamente al fine di accertare che tali documenti
 siano conformi alle condizioni effettive delle navi. Gli altri Stati accettano quei
 documenti come prova delle condizioni delle navi e li considerano probanti alla
@@ -5135,12 +5109,6 @@ parte degli Stati di bandiera.
 6. Su richiesta scritta di un qualunque Stato, gli Stati svolgono indagini in merito a
 qualsiasi violazione attribuita alle navi che battono la loro bandiera e procedono
 senza indugio, conformemente al proprio diritto nazionale, contro la presunta violazione, se sono certi di avere raggiunto prove sufficienti in tal senso.
-91
-
-0.747.305.15
-
-Navigazione marittima
-
 7. Gli Stati di bandiera informano tempestivamente lo Stato che inoltra la richiesta e
 la competente organizzazione internazionale delle azioni intraprese e dei relativi
 risultati. Tutti gli Stati hanno accesso a tali informazioni.
@@ -5162,6 +5130,12 @@ che tale violazione abbia causato o possa causare l’inquinamento delle acque i
 procedimento.
 3. Quando una nave si trova volontariamente in un porto o presso un’installazione
 per l’ormeggio al largo di uno Stato, quest’ultimo soddisfa, per quanto possibile, la
+91
+
+0.747.305.15
+
+Navigazione
+
 richiesta di un qualunque altro Stato affinché venga aperta un’inchiesta in relazione
 a scarichi effettuati in violazione delle norme di cui al numero 1, che si ritiene siano
 accaduti, abbiano causato o minacciato di causare danni nelle acque interne, nel
@@ -5175,14 +5149,7 @@ violazione si è verificata nelle sue acque interne, nel suo mare territoriale o
 zona economica esclusiva. In questo caso gli elementi di prova e gli atti del procedimento, nonché eventuali cauzioni o altre forme di garanzia finanziaria depositate
 presso le autorità dello Stato del porto, vengono trasmesse allo Stato costiero. Tale
 invio preclude la prosecuzione del procedimento nello Stato del porto.
-
-92
-
-Diritto del mare. Conv. delle Nazioni Unite
-
 Art. 219
-
-0.747.305.15
 
 Misure di controllo delle condizioni di navigabilità delle navi al fine
 di evitare inquinamento
@@ -5213,6 +5180,12 @@ delle pertinenti disposizioni della Parte II, sezione 3, effettuare un’ispezio
 nave per accertare la violazione e, se gli elementi di prova lo giustificano, può
 iniziare un procedimento, ivi compreso il sequestro della nave conformemente alle
 sue leggi, alle condizioni della sezione 7.
+92
+
+Diritto del mare. Conv. delle Nazioni Unite
+
+0.747.305.15
+
 3. Quando uno Stato ha fondati motivi per ritenere che una nave in navigazione
 nella zona economica esclusiva o nel mare territoriale abbia commesso nella zona
 economica esclusiva una violazione delle pertinenti regole e norme internazionali
@@ -5229,12 +5202,6 @@ nella sua zona economica esclusiva o nel suo mare territoriale abbia commesso,
 nella zona economica esclusiva, una violazione secondo il numero 3 da cui è derivato uno scarico considerevole che ha provocato o rischia di provocare l’inquinamento
 grave dell’ambiente marino, tale Stato può effettuare un’ispezione della nave in
 relazione a questioni connesse con la violazione se la nave ha rifiutato di fornire
-93
-
-0.747.305.15
-
-Navigazione marittima
-
 chiarimenti o se questi ultimi sono in evidente contraddizione con i fatti avvenuti, e
 se le circostanze giustificano tale ispezione.
 6. Quando esistono prove chiare e oggettive che una nave in navigazione nella zona
@@ -5260,6 +5227,13 @@ al fine di proteggere le proprie coste e gli interessi correlati, ivi compresa l
 dall’inquinamento o da una minaccia di inquinamento determinato da un incidente in
 mare o da azioni ad esso connesse, da cui è ragionevole aspettarsi conseguenze
 gravemente dannose.
+
+93
+
+0.747.305.15
+
+Navigazione
+
 2. Ai fini del presente articolo per «incidente in mare» si intende un abbordaggio,
 un incaglio o altro incidente di navigazione, o altro evento verificatosi a bordo o
 all’esterno della nave, che abbia arrecato danni materiali o comporti il pericolo
@@ -5277,12 +5251,6 @@ altre misure necessarie a dare attuazione alle pertinenti regole e norme interna
 diplomatiche, al fine di prevenire, ridurre e tenere sotto controllo l’inquinamento
 dell’ambiente marino d’origine atmosferica o transatmosferica, conformemente a
 tutte le pertinenti regole e norme internazionali relative alla sicurezza della navigazione aerea.
-
-94
-
-Diritto del mare. Conv. delle Nazioni Unite
-
-0.747.305.15
 
 Sezione 7: Garanzie
 Art. 223
@@ -5304,13 +5272,20 @@ altre navi o aeromobili chiaramente contrassegnati e identificabili come unità 
 servizio di Stato, in tal senso autorizzati.
 Art. 225
 
-Obbligo di evitare conseguenze nefaste nell’esercizio dei poteri
-di polizia
+Obbligo di evitare conseguenze nefaste nell’esercizio dei poteri di
+polizia
 
 Nell’esercizio dei propri poteri di polizia contro navi straniere in virtù della presente
 Convenzione, gli Stati non debbono compromettere la sicurezza della navigazione
 né in alcun modo determinare cause di pericolo alle navi né condurle a porti o ancoraggi insicuri, né esporre l’ambiente marino a rischi eccessivi.
+
+94
+
+Diritto del mare. Conv. delle Nazioni Unite
+
 Art. 226
+
+0.747.305.15
 
 Indagini su navi straniere
 
@@ -5332,15 +5307,9 @@ b)
 
 Se le indagini consentono di accertare una violazione delle leggi e regolamenti o delle regole e norme internazionali intese a proteggere e preservare
 l’ambiente marino, il rilascio della nave deve essere immediato dopo che
-
-95
-
-0.747.305.15
-
-Navigazione marittima
-
 siano state esperite formalità ragionevoli quali il deposito di una cauzione o
 altra adeguata garanzia finanziaria.
+
 c)
 
 Senza pregiudizio delle pertinenti regole e norme internazionali in materia di
@@ -5366,6 +5335,12 @@ straniera al di fuori del mare territoriale dello Stato in questione, viene sosp
 appena lo Stato di bandiera abbia iniziato esso stesso un procedimento contro la
 stessa violazione entro sei mesi dalla data in cui è stato aperto il primo procedimento. Tale sospensione non ha luogo nel caso che il procedimento riguardi danni gravi
 a carico dello Stato costiero oppure nel caso che lo Stato di bandiera abbia ripetutamente ignorato il proprio obbligo di dare efficacemente corso alle pertinenti regole e
+95
+
+0.747.305.15
+
+Navigazione
+
 norme internazionali violate dalle proprie navi. Lo Stato di bandiera che ha richiesto
 la sospensione del procedimento deve, conformemente al presente articolo, tempestivamente rimettere, allo Stato che ha intentato il primo procedimento, la documentazione completa e i verbali del proprio procedimento. Quando il procedimento
 iniziato dallo Stato di bandiera è giunto a compimento, viene chiuso anche il procedimento sospeso. Ad avvenuto pagamento delle pertinenti spese processuali, lo Stato
@@ -5378,14 +5353,7 @@ un altro Stato lo abbia aperto a norma delle disposizioni di cui al numero 1.
 bandiera di adottare le misure, tra cui l’apertura di procedimenti giudiziari, previste
 dalla propria legislazione nazionale, indipendentemente dai procedimenti già iniziati
 da un altro Stato.
-
-96
-
-Diritto del mare. Conv. delle Nazioni Unite
-
 Art. 229
-
-0.747.305.15
 
 Istituzione di procedimenti civili
 
@@ -5414,6 +5382,13 @@ misure adottate contro navi straniere conformemente alla sezione 6, e sottopongo
 allo Stato di bandiera tutta la documentazione ufficiale relativa a tali misure. Tuttavia, in caso di violazione commessa nel mare territoriale, lo Stato costiero deve
 rispettare tale obblighi solo in relazione a misure adottate nel corso di procedimenti.
 Gli agenti diplomatici o i funzionari consolari e, quando è possibile, le autorità
+
+96
+
+Diritto del mare. Conv. delle Nazioni Unite
+
+0.747.305.15
+
 marittime dello Stato di bandiera vengono immediatamente informate di tali misure
 adottate contro le navi straniere conformemente alla sezione 6.
 Art. 232
@@ -5432,13 +5407,6 @@ Nessuna disposizione delle sezioni 5, 6 e 7 modifica il regime giuridico degli s
 usati per la navigazione internazionale. Tuttavia, se una nave straniera diversa da
 quelle previste nella sezione 10 ha violato le leggi e regolamenti di cui all’articolo 42 numero 1 lettere a) e b), arrecando o rischiando di arrecare danni gravi
 all’ambiente marino degli stretti, gli Stati rivieraschi degli stretti possono adottare le
-
-97
-
-0.747.305.15
-
-Navigazione marittima
-
 misure di applicazione appropriate nel rispetto, mutatis mutandis, delle disposizioni
 della presente sezione.
 
@@ -5465,6 +5433,12 @@ Responsabilità
 1. Gli Stati sono responsabili dell’adempimento dei propri obblighi internazionali in
 materia di protezione e preservazione dell’ambiente marino, e ne rispondono conformemente al diritto internazionale.
 2. Gli Stati garantiscono la possibilità di ricorso in accordo con il proprio ordinamento giudiziario, che consenta di ottenere un indennizzo rapido e adeguato o altre
+97
+
+0.747.305.15
+
+Navigazione
+
 forme di reintegrazione dei danni causati da inquinamento dell’ambiente marino
 imputabile a persone fisiche o giuridiche poste sotto la loro giurisdizione.
 3. Al fine di assicurare l’indennizzo rapido e adeguato per qualunque danno derivato dall’inquinamento dell’ambiente marino, gli Stati collaborano per assicurare
@@ -5482,23 +5456,16 @@ Immunità sovrana
 Le disposizioni della presente Convenzione in materia di protezione e preservazione
 dell’ambiente marino non si applicano alle navi da guerra, alle navi ausiliarie e ad
 altre navi o aeromobili di proprietà dello Stato o da esso condotte e impiegate,
-98
-
-Diritto del mare. Conv. delle Nazioni Unite
-
-0.747.305.15
-
 all’epoca in questione, esclusivamente per fini governativi non commerciali. Tuttavia ogni Stato deve adottare misure opportune, che non compromettano le attività o
 le capacità operative di tali navi o aeromobili di Stato, per assicurare che essi agiscano in maniera compatibile, per quanto è possibile e ragionevole, con la presente
 Convenzione.
 
-Sezione 11:
-Obblighi derivati da altre convenzioni in materia di protezione
-e preservazione dell’ambiente marino
+Sezione 11: Obblighi derivati da altre convenzioni in materia di
+protezione e preservazione dell’ambiente marino
 Art. 237
 
-Obblighi derivati da altre convenzioni in materia di protezione
-e preservazione dell’ambiente marino.
+Obblighi derivati da altre convenzioni in materia di protezione e
+preservazione dell’ambiente marino.
 
 1. Le disposizioni della presente Parte si applicano senza pregiudizio degli obblighi
 specifici assunti dagli Stati in virtù di speciali Convenzioni e accordi precedenti in
@@ -5507,8 +5474,13 @@ presente Convenzione.
 2. Obblighi specifici assunti dagli Stati in virtù di speciali convenzioni in materia di
 protezione e preservazione dell’ambiente marino dovrebbero essere assolti coerentemente con i princìpi generali e con gli obiettivi della presente Convenzione.
 
-Parte XIII
-Ricerca scientifica marina
+98
+
+Diritto del mare. Conv. delle Nazioni Unite
+
+0.747.305.15
+
+Parte XIII: Ricerca scientifica marina
 Sezione 1: Principi generali
 Art. 238
 
@@ -5533,12 +5505,6 @@ Nel condurre la ricerca scientifica marina si applicano i seguenti princìpi:
 a)
 
 la ricerca scientifica marina è condotta esclusivamente a fini pacifici;
-
-99
-
-0.747.305.15
-
-Navigazione marittima
 
 b)
 
@@ -5571,6 +5537,13 @@ Impulso alla cooperazione internazionale
 
 1. Gli Stati e le competenti organizzazioni internazionali, conformemente al principio del rispetto della sovranità e della giurisdizione e sulla base della reciprocità dei
 vantaggi, promuovono la cooperazione internazionale in materia di ricerca scientifica marina a fini pacifici.
+
+99
+
+0.747.305.15
+
+Navigazione
+
 2. In questo contesto e senza pregiudizio dei diritti e obblighi degli Stati ai sensi
 delle presente Convenzione, uno Stato, agendo in applicazione della presente Parte,
 fornisce ad altri Stati, per quanto è opportuno, ragionevoli possibilità di ottenere da
@@ -5592,13 +5565,6 @@ Pubblicazione e diffusione di informazioni e conoscenze
 1. Gli Stati e le competenti organizzazioni internazionali pubblicano e diffondono,
 conformemente alla presente Convenzione, attraverso i canali appropriati, informazioni sui principali programmi previsti e sui loro obiettivi, nonché le conoscenze
 scaturite dalla ricerca scientifica marina.
-
-100
-
-Diritto del mare. Conv. delle Nazioni Unite
-
-0.747.305.15
-
 2. A questo fine gli Stati, sia a titolo individuale sia in collaborazione con altri Stati
 e con le competenti organizzazioni internazionali, promuovono attivamente la diffusione di dati e informazioni scientifiche e il trasferimento di conoscenze derivate
 dalla ricerca scientifica marina, specialmente verso i Paesi in via di sviluppo, nonché
@@ -5624,6 +5590,13 @@ piattaforma continentale
 regolamentare, autorizzare e condurre la ricerca scientifica marina nella propria zona
 economica esclusiva e sulla propria piattaforma continentale conformemente alle
 pertinenti disposizioni della presente Convenzione.
+
+100
+
+Diritto del mare. Conv. delle Nazioni Unite
+
+0.747.305.15
+
 2. La ricerca scientifica marina nella zona economica esclusiva e sulla piattaforma
 continentale viene condotta con il consenso dello Stato costiero.
 3. In circostanze normali gli Stati costieri concedono il proprio consenso ai progetti
@@ -5640,12 +5613,6 @@ della competente organizzazione internazionale nella propria zona economica escl
 a)
 
 incide direttamente sull’esplorazione e sullo sfruttamento delle risorse naturali, biologiche e non biologiche;
-
-101
-
-0.747.305.15
-
-Navigazione marittima
 
 b)
 
@@ -5676,6 +5643,12 @@ operazioni che intendono eseguire.
 sulla piattaforma continentale, definiti all’articolo 77.
 8. La ricerca scientifica marina di cui al presente articolo non deve interferire in
 modo ingiustificato con le attività intraprese dagli Stati costieri nell’esercizio dei
+101
+
+0.747.305.15
+
+Navigazione
+
 propri diritti sovrani e della propria giurisdizione, previsti dalla presente Convenzione.
 Art. 247
 
@@ -5696,13 +5669,6 @@ Obbligo di fornire informazioni allo Stato costiero
 
 Gli Stati e le competenti organizzazioni internazionali, che intendono effettuare
 ricerca scientifica marina nella zona economica esclusiva o sulla piattaforma continentale di uno Stato costiero, gli forniscono, con un preavviso di almeno sei mesi
-
-102
-
-Diritto del mare. Conv. delle Nazioni Unite
-
-0.747.305.15
-
 dalla data prevista d’inizio del progetto di ricerca, una descrizione completa dei
 punti seguenti:
 a)
@@ -5741,11 +5707,17 @@ Obbligo di assolvere certe condizioni
 ricerca scientifica marina nella zona economica esclusiva o sulla piattaforma continentale di uno Stato costiero debbono attenersi alle seguenti condizioni:
 a)
 
+102
+
 garantire allo Stato costiero, se esso lo desidera, il diritto di partecipare al
 progetto di ricerca scientifica marina o di esservi rappresentato, in particolare, quando è possibile, a bordo di navi da ricerca e di altre imbarcazioni o
 installazioni di ricerca scientifica, senza che questo comporti il pagamento di
 alcuna remunerazione ai ricercatori dello Stato costiero e senza che
 quest’ultimo sia in obbligo di contribuire ai costi del progetto;
+
+Diritto del mare. Conv. delle Nazioni Unite
+
+0.747.305.15
 
 b)
 
@@ -5780,12 +5752,6 @@ della ricerca, salvo accordi diversi.
 
 2. Questo articolo non pregiudica le condizioni sancite dalle leggi e regolamenti
 dello Stato costiero per l’esercizio del proprio potere discrezionale di accordare o
-103
-
-0.747.305.15
-
-Navigazione marittima
-
 rifiutare il proprio consenso in applicazione dell’articolo 246 numero 5, ivi compreso l’obbligo di stipulare accordi preliminari per la diffusione a livello internazionale
 dei risultati di ricerche nell’ambito di progetti che interessano direttamente l’esplorazione e lo sfruttamento delle risorse naturali.
 Art. 250
@@ -5812,6 +5778,12 @@ che:
 a)
 
 rifiuta il suo consenso, ai sensi dell’articolo 246; oppure
+
+103
+
+0.747.305.15
+
+Navigazione
 
 b)
 
@@ -5847,12 +5819,6 @@ lo Stato o la competente organizzazione internazionale che conducono la
 ricerca non ottemperano alle disposizioni dell’articolo 249 relative ai diritti
 dello Stato costiero in merito al progetto di ricerca scientifica marina.
 
-104
-
-Diritto del mare. Conv. delle Nazioni Unite
-
-0.747.305.15
-
 2. Lo Stato costiero ha il diritto di esigere la cessazione di ogni attività di ricerca
 scientifica marina in caso di qualsiasi inosservanza delle disposizioni di cui
 all’articolo 248, che equivalga a modificare sensibilmente il progetto o le attività di
@@ -5874,6 +5840,13 @@ svantaggiati
 
 1. Gli Stati e le competenti organizzazioni internazionali che hanno presentato a uno
 Stato costiero un progetto di ricerca scientifica marina secondo l’articolo 246 numero 3, comunicano tale intenzione agli Stati confinanti senza litorale o geograficamente svantaggiati e informano lo Stato costiero di avere avvertito questi ultimi.
+
+104
+
+Diritto del mare. Conv. delle Nazioni Unite
+
+0.747.305.15
+
 2. Quando lo Stato costiero interessato ha dato il proprio consenso al progetto di
 ricerca scientifica marina ad esso sottoposto, conformemente all’articolo 246 e alle
 altre disposizioni pertinenti della presente Convenzione, gli Stati e le competenti
@@ -5890,13 +5863,7 @@ intendono eseguire la ricerca scientifica marina.
 forniscono agli Stati confinanti senza litorale o geograficamente svantaggiati su
 citati, dietro loro richiesta, le informazioni e l’assistenza descritta all’articolo 249
 numero 1 lettera d) fatte salve le disposizioni dell’articolo 249 numero 2.
-
-105
-
-0.747.305.15
 Art. 255
-
-Navigazione marittima
 
 Misure intese a facilitare la ricerca scientifica marina e fornire
 assistenza alle navi da ricerca
@@ -5921,9 +5888,14 @@ Tutti gli Stati, indipendentemente dalla loro posizione geografica, e le compete
 organizzazioni internazionali hanno il diritto, conformemente alla presente Convenzione, di effettuare ricerca scientifica marina nella colonna d’acqua al di là dei limiti
 della zona economica esclusiva.
 
-Sezione 4:
-Installazioni o attrezzature per la ricerca scientifica nell’ambiente
-marino
+105
+
+0.747.305.15
+
+Navigazione
+
+Sezione 4: Installazioni o attrezzature per la ricerca scientifica
+nell’ambiente marino
 Art. 258
 
 Messa in opera e utilizzo
@@ -5946,13 +5918,7 @@ Si possono creare zone di sicurezza di larghezza ragionevole non superiore a
 500 metri intorno alle istallazioni per la ricerca scientifica, conformemente alle
 pertinenti disposizioni della presente Convenzione. Tutti gli Stati assicurano il
 rispetto di tali zone di sicurezza da parte delle proprie navi.
-106
-
-Diritto del mare. Conv. delle Nazioni Unite
-
 Art. 261
-
-0.747.305.15
 
 Obbligo di non creare ostacoli alla navigazione internazionale
 
@@ -5977,6 +5943,13 @@ Responsabilità
 1. Gli Stati e le competenti organizzazioni internazionali hanno la responsabilità di
 verificare che la ricerca scientifica marina, che sia condotta da loro direttamente o da
 altri per conto loro, venga effettuata conformemente alla presente Convenzione.
+
+106
+
+Diritto del mare. Conv. delle Nazioni Unite
+
+0.747.305.15
+
 2. Gli Stati e le competenti organizzazioni internazionali sono responsabili e rispondono delle misure adottate in violazione della presente Convenzione, relativamente
 alla ricerca scientifica marina effettuata da altri Stati, da persone fisiche o giuridiche
 che di questi abbiano la nazionalità, o dalle organizzazioni internazionali competenti, e risarciscono i danni derivati da tali misure.
@@ -5998,14 +5971,8 @@ In attesa della soluzione di una controversia conformemente alla Parte XV, sezio
 e 3, lo Stato o la competente organizzazione internazionale, autorizzati a condurre
 un progetto di ricerca scientifica marina, non permettono l’inizio o la continuazione
 delle attività di ricerca senza l’espresso consenso dello Stato costiero interessato.
-107
 
-0.747.305.15
-
-Navigazione marittima
-
-Parte XIV
-Sviluppo e trasferimento di tecnologia marina
+Parte XIV: Sviluppo e trasferimento di tecnologia marina
 Sezione 1: Disposizioni generali
 Art. 266
 
@@ -6020,6 +5987,13 @@ questo settore, in particolare degli Stati in via di sviluppo inclusi quelli pri
 litorale e geograficamente svantaggiati, in relazione all’esplorazione, allo sfruttamento, alla conservazione e alla gestione delle risorse marine, alla protezione e
 preservazione dell’ambiente marino, alla ricerca scientifica marina e alle altre attività nell’ambiente marino compatibili con la presente Convenzione, allo scopo di
 accelerare lo sviluppo sociale ed economico degli Stati in via di sviluppo.
+
+107
+
+0.747.305.15
+
+Navigazione
+
 3. Gli Stati fanno il possibile per favorire l’instaurazione di condizioni economiche
 e legali idonee al trasferimento di tecnologia marina a vantaggio di tutte le parti
 interessate, su basi eque.
@@ -6058,13 +6032,7 @@ e)
 la cooperazione internazionale a tutti i livelli, e particolarmente a livello
 regionale, subregionale e bilaterale.
 
-108
-
-Diritto del mare. Conv. delle Nazioni Unite
-
 Art. 269
-
-0.747.305.15
 
 Misure atte a raggiungere gli obiettivi fondamentali
 
@@ -6096,7 +6064,13 @@ d)
 
 promuovere lo scambio di scienziati, tecnici e altri esperti;
 
+108
+
+Diritto del mare. Conv. delle Nazioni Unite
+
 e)
+
+0.747.305.15
 
 intraprendere progetti e promuovere azioni in compartecipazione e altre
 forme di cooperazione bilaterale e multilaterale.
@@ -6126,12 +6100,6 @@ Coordinamento di programmi internazionali
 
 Nel campo del trasferimento di tecnologia marina, gli Stati si impegnano per assicurare che le competenti organizzazioni internazionali coordinino le loro attività, ivi
 compresi i programmi regionali o mondiali, tenendo conto degli interessi e delle
-109
-
-0.747.305.15
-
-Navigazione marittima
-
 necessità degli Stati in via di sviluppo e in particolare di quelli privi di litorale e
 geograficamente svantaggiati.
 Art. 273
@@ -6154,6 +6122,11 @@ sulla base del principio di un’equa ripartizione geografica, i soggetti aventi
 la nazionalità degli Stati in via di sviluppo, sia costieri, sia privi di litorale o
 geograficamente svantaggiati, vengano ingaggiati, per essere formati, come
 membri del personale direttivo, tecnico e di ricerca costituito per l’esecuzione delle attività;
+109
+
+0.747.305.15
+
+Navigazione
 
 b)
 
@@ -6173,8 +6146,7 @@ fanno richiesta, con particolare riferimento agli Stati in via di sviluppo, veng
 impianti e altre conoscenze tecniche, attraverso qualsiasi accordo finanziario
 previsto dalla presente Convenzione.
 
-Sezione 3
-Centri nazionali e regionali di ricerca marina e tecnologica
+Sezione 3: Centri nazionali e regionali di ricerca marina e tecnologica
 Art. 275
 
 Creazione di centri nazionali
@@ -6182,12 +6154,6 @@ Creazione di centri nazionali
 1. Gli Stati, operando direttamente o attraverso le competenti organizzazioni internazionali e l’Autorità, promuovono la creazione, in particolare negli Stati costieri in
 via di sviluppo, di centri nazionali di ricerca scientifica marina e tecnologica nonché
 il potenziamento di centri nazionali esistenti, al fine di stimolare e sviluppare la
-110
-
-Diritto del mare. Conv. delle Nazioni Unite
-
-0.747.305.15
-
 condotta della ricerca scientifica marina da parte di tali Stati, e di accrescere le loro
 rispettive capacità di utilizzare e preservare le loro risorse marine a proprio beneficio
 economico.
@@ -6205,7 +6171,14 @@ stimolare e sviluppare la condotta della ricerca scientifica marina da parte di 
 Stati e promuovono il trasferimento di tecnologia marina.
 2. Tutti gli Stati di una regione cooperano con i centri regionali della stessa per
 meglio assicurare una più efficace realizzazione dei loro obiettivi.
+
+110
+
+Diritto del mare. Conv. delle Nazioni Unite
+
 Art. 277
+
+0.747.305.15
 
 Funzioni dei centri regionali
 
@@ -6252,11 +6225,6 @@ di brevetti;
 i)
 
 la cooperazione tecnica con altri Stati della regione.
-111
-
-0.747.305.15
-
-Navigazione marittima
 
 Sezione 4: Cooperazione tra organizzazioni internazionali
 Art. 278
@@ -6268,8 +6236,7 @@ e nella Parte XIII adottano tutte le misure appropriate per assicurare, sia dire
 sia in stretta cooperazione reciproca, l’effettivo adempimento delle loro funzioni e
 responsabilità in virtù della presente Parte.
 
-Parte XV
-Soluzione delle controversie
+Parte XV: Soluzione delle controversie
 Sezione 1: Disposizioni generali
 Art. 279
 
@@ -6278,11 +6245,18 @@ Obbligo di soluzione delle controversie con mezzi pacifici.
 Gli Stati contraenti devono giungere alla soluzione di qualsiasi controversia sorta tra
 di loro relativa all’interpretazione od applicazione della presente Convenzione con
 mezzi pacifici conformemente all’articolo 2, numero 3, della Carta delle Nazioni
+
+111
+
+0.747.305.15
+
+Navigazione
+
 Unite e, a tale scopo, devono cercarne la soluzione con i mezzi indicati all’articolo 33, numero 1, della Carta.
 Art. 280
 
-Soluzione delle controversie con qualsiasi mezzo pacifico
-scelto dalle parti
+Soluzione delle controversie con qualsiasi mezzo pacifico scelto
+dalle parti
 
 Nessuna disposizione della presente Parte pregiudica il diritto di ciascuno degli Stati
 contraenti di concordare in qualunque momento di giungere alla soluzione, con un
@@ -6307,12 +6281,6 @@ Obblighi risultanti da accordi generali, regionali o bilaterali
 Se gli Stati contraenti che sono parti in una controversia relativa all’interpretazione
 od applicazione della presente Convenzione, hanno concordato, nell’ambito di un
 accordo generale, regionale o bilaterale od in altro modo, che tale controversia deve
-112
-
-Diritto del mare. Conv. delle Nazioni Unite
-
-0.747.305.15
-
 essere sottoposta, su istanza di una delle parti della controversia, ad una procedura
 sfociante in una decisione obbligatoria, tale procedura si applica in luogo delle
 procedure previste nella presente Parte, salvo che le parti della controversia non
@@ -6334,6 +6302,12 @@ Conciliazione
 
 1. Uno Stato contraente, che è parte in una controversia relativa all’interpretazione
 od all’applicazione della presente Convenzione, può invitare l’altra parte o parti a
+112
+
+Diritto del mare. Conv. delle Nazioni Unite
+
+0.747.305.15
+
 sottoporre la controversia a conciliazione secondo la procedura prevista dall’allegato
 V, sezione 1, o secondo altra procedura di conciliazione.
 2. Se l’invito è accettato e le parti si accordano sulla procedura di conciliazione da
@@ -6343,18 +6317,12 @@ applicare, ciascuna parte può sottoporre la controversia a quella procedura.
 conciliazione, il procedimento può essere concluso solo conformemente alla procedura di conciliazione concordata.
 Art. 285
 
-Applicazione della presente sezione alle controversie sottoposte
-ai sensi della Parte XI
+Applicazione della presente sezione alle controversie sottoposte ai
+sensi della Parte XI
 
 La presente sezione si applica a qualsiasi controversia che, ai sensi della Parte XI,
 sezione 5, deve essere risolta conformemente alle procedure previste nella presente
 Parte. Se un soggetto diverso da uno Stato contraente è parte in una tale controversia, la presente sezione si applica mutatis mutandis.
-
-113
-
-0.747.305.15
-
-Navigazione marittima
 
 Sezione 2: Procedure obbligatorie sfocianti in decisioni vincolanti
 Art. 286
@@ -6393,6 +6361,12 @@ una o più delle categorie di controversie ivi specificate.
 2. Una dichiarazione effettuata ai sensi del numero 1, non deve incidere sull’obbligo
 di uno Stato contraente di accettare, nei limiti e secondo le modalità previsti dalla
 Parte XI, sezione 5, la competenza della Camera per la soluzione delle controversie
+113
+
+0.747.305.15
+
+Navigazione
+
 sui fondi marini del Tribunale internazionale per il diritto del mare, né è invalidata
 da tale obbligo.
 3. Si deve ritenere che uno Stato contraente, che è parte di una controversia non
@@ -6408,12 +6382,6 @@ generale delle Nazioni Unite.
 dichiarazione non pregiudicano sotto alcun aspetto il procedimento in corso innanzi
 ad una corte o ad un tribunale competenti ai sensi del presente articolo, salvo diverso
 accordo tra le parti.
-114
-
-Diritto del mare. Conv. delle Nazioni Unite
-
-0.747.305.15
-
 8. Le dichiarazioni e le comunicazioni di cui al presente articolo sono depositate
 presso il Segretario generale delle Nazioni Unite, che ne trasmette copia agli Stati
 contraenti.
@@ -6442,6 +6410,12 @@ Periti
 In qualsiasi controversia che comporti questioni scientifiche o tecniche, una corte od
 un tribunale competente ai sensi della presente sezione può, su richiesta di una parte
 o d’ufficio, consultandosi con le parti, scegliere, almeno due periti scientifici o
+114
+
+Diritto del mare. Conv. delle Nazioni Unite
+
+0.747.305.15
+
 tecnici, preferibilmente dall’apposito elenco predisposto conformemente all’allegato
 VIII, articolo 2, che siedono nella corte o nel tribunale senza diritto di voto.
 Art. 290
@@ -6460,13 +6434,6 @@ parti sia stata accordata l’opportunità di essere sentite.
 4. La corte o tribunale comunica immediatamente alle parti della controversia ed
 agli altri Stati contraenti cui ritiene opportuno, l’adozione, modifica o revoca delle
 misure cautelari.
-
-115
-
-0.747.305.15
-
-Navigazione marittima
-
 5. Nelle more della costituzione di un tribunale arbitrale investito di una controversia ai sensi della presente sezione, qualunque corte o tribunale designato di comune
 accordo dalle parti od, in difetto di tale accordo, entro un termine di due settimane
 dalla richiesta delle misure cautelari, il Tribunale internazionale per il diritto del
@@ -6492,6 +6459,12 @@ Immediato rilascio della nave e dell’equipaggio
 1. Quando le autorità di uno Stato contraente hanno fermato una nave battente
 bandiera di un altro Stato contraente e si asserisce che lo Stato che ha fermato la
 nave non ha osservato le disposizioni della presente Convenzione che prevedono
+115
+
+0.747.305.15
+
+Navigazione
+
 l’immediato rilascio della nave o del suo equipaggio a seguito del deposito di una
 adeguata cauzione o di un’altra garanzia finanziaria, la questione del rilascio dal
 fermo può essere deferita a qualsiasi corte o tribunale designato di comune accordo
@@ -6508,13 +6481,7 @@ competenti di rilasciare in qualunque momento la nave od il suo equipaggio.
 4. Dal momento del deposito della cauzione o di altra garanzia finanziaria fissata
 dalla corte o dal tribunale, le autorità dello Stato che ha effettuato il fermo si conformano prontamente alla decisione della corte o del tribunale in merito al rilascio
 della nave o del suo equipaggio.
-116
-
-Diritto del mare. Conv. delle Nazioni Unite
-
 Art. 293
-
-0.747.305.15
 
 Diritto applicabile
 
@@ -6541,7 +6508,14 @@ al numero 1.
 3. Il presente articolo non pregiudica il diritto di alcuna delle parti della controversia
 di sollevare delle eccezioni preliminari conformemente alle norme di procedura
 applicabili.
+
+116
+
+Diritto del mare. Conv. delle Nazioni Unite
+
 Art. 295
+
+0.747.305.15
 
 Esaurimento dei ricorsi interni
 
@@ -6563,12 +6537,6 @@ Art. 297
 Limiti all’applicabilità della sezione 2
 
 1. Le controversie relative all’interpretazione od applicazione della presente Convenzione con riferimento all’esercizio da parte di uno Stato costiero dei suoi diritti
-117
-
-0.747.305.15
-
-Navigazione marittima
-
 sovrani o della sua giurisdizione, previsti dalla presente Convenzione, sono sottoposte alle procedure di cui alla sezione 2 nei seguenti casi:
 a)
 
@@ -6595,9 +6563,18 @@ le controversie relative alla interpretazione od alla applicazione delle disposi
 marina sono risolte conformemente alla sezione 2, fatto salvo che lo Stato
 costiero non è obbligato ad accettare la sottoposizione, a tale procedura di
 soluzione, delle controversie derivanti:
-i) dall’esercizio da parte dello Stato costiero di un diritto o di un potere
+
+117
+
+0.747.305.15
+i)
+ii)
+
+Navigazione
+
+dall’esercizio da parte dello Stato costiero di un diritto o di un potere
 discrezionale conformemente all’articolo 246; o
-ii) da una decisione dello Stato costiero di ordinare la sospensione o la
+da una decisione dello Stato costiero di ordinare la sospensione o la
 cessazione di un progetto di ricerca conformemente all’articolo 253.
 
 b)
@@ -6615,14 +6592,8 @@ l’esercizio del suo potere discrezionale di rifiutare il consenso conformement
 Le controversie relative all’interpretazione od all’applicazione delle disposizioni della presente Convenzione con riferimento alla pesca sono risolte conformemente alla sezione 2, fatto salvo che lo Stato costiero non è obbligato
 ad accettare la sottoposizione a tale procedura di soluzione, di qualsiasi controversia relativa ai suoi diritti sovrani sulle risorse biologiche nella zona
 economica esclusiva ovvero relativa al loro esercizio, inclusi i suoi poteri discrezionali di fissare il volume ammissibile delle catture, la sua capacità di
-
-118
-
-Diritto del mare. Conv. delle Nazioni Unite
-
-0.747.305.15
-
 pesca, e la ripartizione delle eccedenze tra altri Stati, e le modalità e condizioni fissate nelle sue leggi e regolamenti sulla conservazione e gestione.
+
 b)
 
 Quando non sia stata raggiunta alcuna soluzione con il ricorso alla sezione 1
@@ -6647,7 +6618,13 @@ d)
 
 Il rapporto della commissione di conciliazione è trasmesso alle organizzazioni internazionali competenti.
 
+118
+
+Diritto del mare. Conv. delle Nazioni Unite
+
 e)
+
+0.747.305.15
 
 Nel negoziare gli accordi previsti agli articoli 69 e 70, gli Stati contraenti,
 salvo essi non abbiano diversamente concordato, includono una clausola sulle misure che sono tenuti ad adottare per minimizzare la possibilità di divergenze sull’interpretazione o applicazione dell’accordo, o sulla procedura da
@@ -6673,12 +6650,6 @@ alcun accordo entro un ragionevole lasso di tempo nei negoziati tra le
 parti, su domanda di una qualsiasi delle parti della controversia, la sottoposizione della questione alla conciliazione ai sensi dell’allegato V,
 sezione 2; ed inoltre purché non sia sottoposta a tale procedura alcuna
 controversia che necessariamente comporti l’esame simultaneo di una
-119
-
-0.747.305.15
-
-Navigazione marittima
-
 qualsiasi controversia non risolta relativa alla sovranità o ad altri diritti
 sul territorio continentale od insulare;
 ii) dopo che la commissione di conciliazione ha presentato il suo rapporto,
@@ -6690,6 +6661,7 @@ diversamente;
 iii) la presente lettera non si applica ad alcuna delle controversie sulle
 delimitazioni marine, definitivamente risolte mediante un accordo tra le
 parti, né ad alcuna di quelle controversie che devono essere risolte conformemente ad un accordo bilaterale o multilaterale vincolante le parti;
+
 b)
 
 le controversie concernenti le attività militari, incluse le attività militari di
@@ -6702,6 +6674,12 @@ le controversie rispetto alle quali il Consiglio di sicurezza delle Nazioni Unit
 salvo che il Consiglio di sicurezza non decida di cancellare la questione dal
 suo ordine del giorno, ovvero inviti le parti a risolverla con i mezzi previsti
 nella presente Convenzione.
+
+119
+
+0.747.305.15
+
+Navigazione
 
 2. Uno Stato contraente, che ha effettuato una dichiarazione ai sensi del numero 1,
 può in qualunque momento ritirarla o convenire di sottoporre una controversia,
@@ -6720,14 +6698,7 @@ modo i procedimenti pendenti innanzi ad una corte o ad un tribunale conformement
 al presente articolo, salvo che le parti non si accordino diversamente.
 6. Le dichiarazioni e le comunicazioni di ritiro delle dichiarazioni ai sensi del presente articolo, sono depositate presso il Segretario generale delle Nazioni Unite, che
 ne trasmette le relative copie agli Stati contraenti.
-
-120
-
-Diritto del mare. Conv. delle Nazioni Unite
-
 Art. 299
-
-0.747.305.15
 
 Diritto delle parti di accordarsi sulla procedura
 
@@ -6738,8 +6709,7 @@ mediante accordo tra le parti della controversia.
 controversia di accordarsi su un’altra procedura di soluzione di tale controversia o di
 raggiungere una soluzione in via amichevole.
 
-Parte XVI
-Disposizioni generali
+Parte XVI: Disposizioni generali
 Art. 300
 
 Buona fede e abuso di diritto
@@ -6755,7 +6725,13 @@ Nell’esercizio dei loro diritti e nell’adempimento dei loro obblighi in forz
 presente Convenzione, gli Stati contraenti si attengono dal ricorso alla minaccia od
 all’uso della forza contro l’integrità territoriale o l’indipendenza politica di qualsiasi
 Stato, od in qualsiasi altro modo incompatibile con i princìpi del diritto internazionale enunciati dalla Carta delle Nazioni Unite.
+120
+
+Diritto del mare. Conv. delle Nazioni Unite
+
 Art. 302
+
+0.747.305.15
 
 Divulgazione delle informazioni
 
@@ -6773,13 +6749,6 @@ applicazione dell’articolo 33, presumere che la loro rimozione dal fondo del m
 nella zona prevista da quell’articolo, senza la sua autorizzazione, si risolva in una
 violazione, nell’ambito del suo territorio o del suo mare territoriale, delle leggi e
 regolamenti indicati in tale articolo.
-
-121
-
-0.747.305.15
-
-Navigazione marittima
-
 3. Il presente articolo non pregiudica i diritti dei proprietari identificabili, le disposizioni sul recupero dei relitti e le altre norme di diritto marittimo, o le leggi e la prassi
 in materia di scambi culturali.
 4. Il presente articolo non pregiudica gli altri accordi internazionali e le norme di
@@ -6792,8 +6761,7 @@ Responsabilità in caso di danni
 Le disposizioni della presente Convenzione sulla responsabilità per danni non pregiudicano l’applicazione delle norme esistenti e la formazione di ulteriori norme
 sulla responsabilità internazionale.
 
-Parte XVII
-Disposizioni finali
+Parte XVII: Disposizioni finali
 Art. 305
 
 Firma
@@ -6815,6 +6783,11 @@ Nazioni Unite, conformemente alla risoluzione 1514 (XV) dell’Assemblea
 generale e che hanno competenza sulle materie disciplinate dalla presente
 Convenzione, compresa la competenza a concludere accordi in queste
 materie;
+121
+
+0.747.305.15
+
+Navigazione
 
 d)
 
@@ -6834,14 +6807,7 @@ delle organizzazioni internazionali, conformemente all’allegato IX.
 2. La presente Convenzione è aperta alla firma, presso il Ministero degli affari esteri
 della Giamaica fino al 9 dicembre 1984 ed anche presso la sede delle Nazioni Unite
 a New York, dal 1° luglio 1983 al 9 dicembre 1984.
-
-122
-
-Diritto del mare. Conv. delle Nazioni Unite
-
 Art. 306
-
-0.747.305.15
 
 Ratifica e conferma formale
 
@@ -6874,6 +6840,13 @@ articolo non possono essere strettamente applicate.
 4. Le norme, i regolamenti e le procedure elaborati dalla Commissione preparatoria
 si applicano provvisoriamente in attesa che vengano ufficialmente adottati
 dall’Autorità conformemente alla Parte XI.
+
+122
+
+Diritto del mare. Conv. delle Nazioni Unite
+
+0.747.305.15
+
 5. L’Autorità e i suoi organi operano conformemente alla risoluzione II della Terza
 Conferenza delle Nazioni Unite sul diritto del mare, relativa agli investimenti preparatori, e alle decisioni adottate dalla Commissione preparatoria in applicazione di
 tale risoluzione.
@@ -6890,12 +6863,6 @@ Dichiarazioni
 L’articolo 309 non vieta ad uno Stato, nel momento in cui firma, ratifica od aderisce
 alla presente Convenzione, di effettuare delle dichiarazioni, quale ne sia la formulazione o la denominazione, in particolare allo scopo di armonizzare le sue leggi e i
 suoi regolamenti con le disposizioni della presente Convenzione, a condizione che
-123
-
-0.747.305.15
-
-Navigazione marittima
-
 dette dichiarazioni non siano dirette ad escludere o a modificare gli effetti giuridici
 delle disposizioni della presente Convenzione nella loro applicazione a tale Stato.
 Art. 311
@@ -6921,6 +6888,16 @@ Convenzione, la loro intenzione di concludere l’accordo e le modifiche o la so
 tale accordo comporta.
 5. Il presente articolo non influisce sugli accordi internazionali espressamente
 autorizzati o mantenuti in vigore da altri articoli della presente Convenzione.
+6
+
+RS 0.747.305.11/.14
+
+123
+
+0.747.305.15
+
+Navigazione
+
 6. Gli Stati contraenti convengono che nessuna modifica deve essere portata al
 principio fondamentale relativo al patrimonio comune dell’umanità enunciato dall’articolo 136 e che essi non diverranno contraenti di alcun accordo che deroghi a
 detto principio.
@@ -6933,19 +6910,8 @@ presente Convenzione, uno Stato contraente può proporre, con comunicazione scri
 diretta al Segretario generale delle Nazioni Unite, degli specifici emendamenti alla
 presente Convenzione, purché essi non riguardino le attività esercitate nell’Area, e
 richiedere la convocazione di una conferenza per esaminare gli emendamenti così
-proposti. Il Segretario generale trasmette detta comunicazione a tutti gli Stati contraenti. Se, nei 12 mesi successivi alla data di trasmissione della comunicazione, almeno la metà degli Stati contraenti dà risposta favorevole alla richiesta, il Segretario
-generale convoca la Conferenza.
-
-6
-
-124
-
-RS 0.747.305.11/.14
-
-Diritto del mare. Conv. delle Nazioni Unite
-
-0.747.305.15
-
+proposti. Il Segretario generale trasmette detta comunicazione a tutti gli Stati contraenti. Se, nei 12 mesi successivi alla data di trasmissione della comunicazione,
+almeno la metà degli Stati contraenti dà risposta favorevole alla richiesta, il Segretario generale convoca la Conferenza.
 2. La procedura di adozione delle decisioni applicabile nella conferenza per gli
 emendamenti, è la stessa seguita dalla terza Conferenza delle Nazioni Unite sul
 diritto del mare, salvo quanto altrimenti deciso dalla conferenza. La conferenza
@@ -6972,6 +6938,12 @@ Emendamenti alle disposizioni della presente Convenzione
 riguardanti esclusivamente le attività esercitate nell’Area
 
 1. Uno Stato contraente può proporre, con comunicazione scritta diretta al Segretario generale dell’Autorità, un emendamento alle disposizioni della presente Convenzione riguardante esclusivamente le attività esercitate nell’Area, comprese le
+124
+
+Diritto del mare. Conv. delle Nazioni Unite
+
+0.747.305.15
+
 disposizioni della sezione 4 dell’allegato VI. Il Segretario generale diffonde tale
 comunicazione a tutti gli Stati contraenti. Una volta approvato dal Consiglio,
 l’emendamento proposto, deve essere approvato dall’Assemblea. I rappresentanti
@@ -6987,13 +6959,6 @@ Firma, ratifica, adesione e testi autentici degli emendamenti
 
 1. Gli emendamenti alla presente Convenzione, una volta adottati, sono aperti alla
 firma degli Stati contraenti per 12 mesi dalla data di adozione, nella sede delle
-
-125
-
-0.747.305.15
-
-Navigazione marittima
-
 Nazioni Unite a New York, salvo che gli stessi emendamenti non dispongano diversamente.
 2. Gli articoli 306, 307 e 320 si applicano a tutti gli emendamenti della presente
 Convenzione.
@@ -7027,6 +6992,12 @@ contraente della Convenzione non emendata nei confronti degli Stati contraenti n
 emendamenti all’allegato VI entrano in vigore per tutti gli Stati contraenti un anno
 dopo il deposito degli strumenti di ratifica o di adesione da parte di tre quarti degli
 Stati contraenti.
+125
+
+0.747.305.15
+
+Navigazione
+
 6. Ogni Stato che diventa contraente della presente Convenzione dopo l’entrata in
 vigore degli emendamenti conformemente al numero 5, è considerato contraente
 della presente Convenzione così emendata.
@@ -7041,13 +7012,6 @@ denuncia. La denuncia ha effetto un anno dopo la data di ricevimento della notif
 salvo che la notifica non preveda un termine più lungo.
 2. La denuncia non libera uno Stato dagli obblighi finanziari e contrattuali assunti
 quando era contraente della presente Convenzione, così come non pregiudica i
-
-126
-
-Diritto del mare. Conv. delle Nazioni Unite
-
-0.747.305.15
-
 diritti, obblighi e situazioni giuridiche di tale Stato create dall’esecuzione della
 presente Convenzione prima che questa cessi di essere in vigore per quello Stato.
 3. La denuncia non incide in alcun modo sul dovere di ogni Stato contraente di
@@ -7089,6 +7053,12 @@ e)
 
 convoca le riunioni necessarie degli Stati contraenti conformemente alla presente Convenzione.
 
+126
+
+Diritto del mare. Conv. delle Nazioni Unite
+
+0.747.305.15
+
 3. a)
 
 Il Segretario generale trasmette inoltre agli osservatori di cui all’articolo 156:
@@ -7101,12 +7071,7 @@ b)
 Il Segretario generale invita, inoltre, quegli osservatori a partecipare in tale
 qualità alle riunioni degli Stati contraenti di cui al numero 2 lettera c).
 
-127
-
-0.747.305.15
 Art. 320
-
-Navigazione marittima
 
 Testi autentici
 
@@ -7119,11 +7084,12 @@ Fatto a Montego Bay, il dieci dicembre millenovecentottantadue.
 
 (Seguono le firme)
 
-128
-
-Diritto del mare. Conv. delle Nazioni Unite
+127
 
 0.747.305.15
+
+Navigazione
+
 Allegato I
 
 Specie altamente migratorie
@@ -7180,12 +7146,11 @@ fam.); Isuridae (Isuridi, fam.)
 Balaenidae (Balenidi, fam.); Eschrichtiidae (Escrittidi, fam.); Monodontidae
 (Monodontidi, fam.); Ziphiidae (Zifidi, fam.); Delphinidae (Delfinidi, fam.).
 
-129
+128
+
+Diritto del mare. Conv. delle Nazioni Unite
 
 0.747.305.15
-
-Navigazione marittima
-
 Allegato II
 
 Commissione sui limiti della piattaforma continentale
@@ -7219,15 +7184,14 @@ Art. 3
 1. Le funzioni della Commissione sono:
 a)
 
-130
-
 di esaminare i dati e l’altro materiale presentato dagli Stati costieri relativo
 ai limiti esterni della piattaforma continentale nelle aree in cui questi limiti
 superano le 200 miglia marine e di effettuare delle raccomandazioni ai sensi
-
-Diritto del mare. Conv. delle Nazioni Unite
+129
 
 0.747.305.15
+
+Navigazione
 
 dell’articolo 76 e della Dichiarazione d’intesa adottata il 29 agosto 1980 dalla terza Conferenza delle Nazioni Unite sul diritto del mare;
 b)
@@ -7263,11 +7227,11 @@ presenti e votanti.
 3. Le raccomandazioni della Commissione sono presentate per iscritto allo Stato
 costiero che ha effettuato la domanda e al Segretario generale delle Nazioni Unite.
 
-131
+130
+
+Diritto del mare. Conv. delle Nazioni Unite
 
 0.747.305.15
-
-Navigazione marittima
 
 Art. 7
 Gli Stati costieri fissano i limiti esterni della piattaforma continentale conformemente alle disposizioni dell’articolo 76 numro 8 conformemente alle appropriate procedure nazionali.
@@ -7277,15 +7241,16 @@ Art. 9
 Gli atti della Commissione non pregiudicano le questioni relative alla delimitazione
 dei confini tra gli Stati le cui coste sono opposte o adiacenti.
 
-132
-
-Diritto del mare. Conv. delle Nazioni Unite
+131
 
 0.747.305.15
+
+Navigazione
+
 Allegato III
 
-Disposizioni di base per la prospezione, l’esplorazione
-e lo sfruttamento
+Disposizioni di base per la prospezione, l’esplorazione e lo
+sfruttamento
 Art. 1
 
 Diritti sui minerali
@@ -7335,12 +7300,13 @@ b)
 prevedere il controllo da parte dell’Autorità sulle attività condotte nell’Area
 conformemente all’articolo 153 numero 4;
 
-133
+132
 
-0.747.305.15
+Diritto del mare. Conv. delle Nazioni Unite
+
 c)
 
-Navigazione marittima
+0.747.305.15
 
 conferire all’operatore, conformemente alle norme, regolamenti e procedure
 dell’Autorità, il diritto esclusivo per l’esplorazione e lo sfruttamento delle
@@ -7384,14 +7350,13 @@ debbono tener conto della loro natura di Stati.
 6. I criteri di idoneità prevedono che ciascun richiedente, senza eccezioni, si impegni contestualmente alla sua domanda:
 a)
 
-134
-
 ad accettare come esecutivi e a rispettare gli obblighi che gli derivano ai sensi della Parte XI, nonché le norme, regolamenti e procedure dell’Autorità, le
 decisioni degli organi di essa e i propri obblighi contrattuali verso l’Autorità;
-
-Diritto del mare. Conv. delle Nazioni Unite
+133
 
 0.747.305.15
+
+Navigazione
 
 b)
 
@@ -7444,11 +7409,12 @@ dal contraente per effettuare le attività nell’Area a norma del contratto, ch
 egli non sia già legalmente in diritto di trasferire e che non sia generalmente
 reperibile sul libero mercato. Nei casi in cui esista un legame sostanziale di
 tipo corporativo tra il contraente e il proprietario della tecnologia, le caratteristiche di tale legame e il grado di controllo o di influenza vengono valutati
-135
+
+134
+
+Diritto del mare. Conv. delle Nazioni Unite
 
 0.747.305.15
-
-Navigazione marittima
 
 quando si debba decidere se siano state prese tutte le ragionevoli misure per
 acquisire tale diritto. Nei casi in cui il contraente eserciti un controllo effettivo sul proprietario, il mancato ottenimento dal proprietario di tale diritto
@@ -7490,11 +7456,11 @@ all’Impresa secondo termini e condizioni commerciali eque e ragionevoli. Ciasc
 Stato contraente adotta tutte le misure idonee a questo fine nell’ambito del proprio
 ordinamento giuridico.
 
-136
-
-Diritto del mare. Conv. delle Nazioni Unite
+135
 
 0.747.305.15
+
+Navigazione
 
 6. Nell’eventualità di azioni in compartecipazione con l’Impresa, il trasferimento di
 tecnologia avverrà conformemente ai termini previsti dagli accordi pertinenti a tali
@@ -7551,14 +7517,15 @@ c)
 il programma di lavoro proposto sia stato presentato o patrocinato da uno
 Stato contraente che ha già ottenuto l’approvazione di:
 
-137
+136
 
-0.747.305.15
+Diritto del mare. Conv. delle Nazioni Unite
+
 i)
 
 ii)
 
-Navigazione marittima
+0.747.305.15
 
 programmi di lavoro per l’esplorazione e lo sfruttamento di giacimenti
 di noduli polimetallici in aree non riservate la cui superficie, aggiunta a
@@ -7585,8 +7552,8 @@ questi verranno approvati i programmi di lavoro. Tali procedure e criteri debbon
 garantire l’approvazione equa e non discriminatoria dei programmi di lavoro.
 Art. 7
 
-Selezione tra coloro che avanzano richiesta di autorizzazione
-a produrre
+Selezione tra coloro che avanzano richiesta di autorizzazione a
+produrre
 
 1. Sei mesi dopo l’entrata in vigore della presente Convenzione e successivamente
 ogni quattro mesi, l’Autorità prende in considerazione le richieste di autorizzazioni a
@@ -7602,11 +7569,11 @@ effettuare la selezione sulla base di criteri oggettivi e non discriminatori sta
 nelle norme, regolamenti e procedure da essa emanati.
 3. Nell’applicare il numero 2, l’Autorità dà la precedenza ai richiedenti che:
 
-138
-
-Diritto del mare. Conv. delle Nazioni Unite
+137
 
 0.747.305.15
+
+Navigazione
 
 a)
 
@@ -7659,11 +7626,11 @@ Attività nelle aree riservate
 1. All’Impresa viene concessa la possibilità di decidere se intende intraprendere
 attività in ciascun’area riservata. Tale decisione può essere presa in qualunque
 momento, a meno che l’Autorità non riceva una notifica conformemente al numero 4, nel qual caso l’Impresa deve prendere una decisione in un lasso di tempo
-139
+138
+
+Diritto del mare. Conv. delle Nazioni Unite
 
 0.747.305.15
-
-Navigazione marittima
 
 ragionevole. L’Impresa può decidere di sfruttare tale area nell’ambito di azioni in
 compartecipazione con lo Stato o con il soggetto interessato.
@@ -7705,13 +7672,12 @@ previsti all’articolo 13 del presente allegato in misura proporzionale alla lo
 nelle azioni in compartecipazione, subordinatamente agli incentivi finanziari previsti
 da quell’articolo.
 
-140
-
-Diritto del mare. Conv. delle Nazioni Unite
-
-Art. 12
+139
 
 0.747.305.15
+Art. 12
+
+Navigazione
 
 Attività condotte dall’Impresa
 
@@ -7744,9 +7710,10 @@ comparabili;
 
 d)
 
-incoraggiare, con incentivi su base uniforme e non discriminatoria, i contraenti a concludere accordi di compartecipazione con l’Impresa e con gli Stati
-in via di sviluppo o con soggetti aventi la loro nazionalità, a stimolare il trasferimento di tecnologia verso di essi e formare il personale dell’Autorità e
-degli Stati in via di sviluppo;
+incoraggiare, con incentivi su base uniforme e non discriminatoria, i contraenti a concludere accordi di compartecipazione con l’Impresa e con gli
+Stati in via di sviluppo o con soggetti aventi la loro nazionalità, a stimolare il
+trasferimento di tecnologia verso di essi e formare il personale dell’Autorità
+e degli Stati in via di sviluppo;
 
 e)
 
@@ -7769,11 +7736,11 @@ al richiedente.
 3. Il contraente deve pagare un’imposta annua fissa di un milione di dollari statunitensi, a partire dalla data di entrata in vigore del contratto. Se la data approvata di
 inizio della produzione commerciale viene posticipata a causa di un ritardo della
 necessaria autorizzazione a produrre conformemente all’articolo 151, il contraente
-141
+140
+
+Diritto del mare. Conv. delle Nazioni Unite
 
 0.747.305.15
-
-Navigazione marittima
 
 viene esonerato dal pagamento della frazione d’imposta corrispondente alla durata
 del rinvio. Dalla data di inizio della produzione commerciale il contraente deve
@@ -7826,19 +7793,50 @@ c)
 
 i)
 
-142
-
 La quota di profitti netti spettante all’Autorità viene prelevata dalla
 parte di profitti netti del contraente imputabili all’estrazione delle risorse nell’area coperta dal contratto, d’ora in avanti definiti «profitti netti
 imputabili».
 
+141
+
 0.747.305.15
-
-Diritto del mare. Conv. delle Nazioni Unite
-
 ii)
 
+La quota spettante all’Autorità dei profitti netti imputabili viene calcolata secondo lo schema progressivo seguente:
+
+Parte di profitti netti imputabili
+
 d)
+
+142
+
+Primo periodo di
+produzione
+commerciale
+
+Secondo periodo di
+produzione
+commerciale
+
+Quota corrispondente a un rendimento
+35 %
+dell’investimento superiore allo 0 % ma
+inferiore al 10 %
+
+40 %
+
+Quota corrispondente a un rendimento
+42,5 %
+dell’investimento pari o superiore al 10 %
+ma inferiore al 20 %
+
+50 %
+
+Quota superiore a un rendimento
+50 %
+dell’investimento pari o superiore al 20 %
+
+70 %
 
 i)
 
@@ -7846,40 +7844,7 @@ ii)
 
 e)
 
-La quota spettante all’Autorità dei profitti netti imputabili viene calcolata secondo lo schema progressivo seguente:
-Parte di profitti netti imputabili
-
-Primo periodo
-di produzione
-commerciale
-
-Secondo periodo
-di produzione
-commerciale
-
-Quota corrispondente a un rendimento
-dell’investimento superiore allo 0 %
-ma inferiore al 10 %
-
-35 %
-
-40 %
-
-Quota corrispondente a un rendimento
-dell’investimento pari o superiore
-al 10 % ma inferiore al 20 %
-
-42,5 %
-
-50 %
-
-Quota superiore a un rendimento
-dell’investimento pari o superiore
-al 20 %
-
-50 %
-
-70 %
+Navigazione
 
 Il primo periodo della produzione commerciale menzionato alle lettere a) e c) inizia con il primo esercizio contabile della produzione commerciale e termina con l’esercizio contabile nel quale i costi di sviluppo
 del contraente, maggiorati degli interessi applicati alla porzione di essi
@@ -7906,13 +7871,12 @@ nel trasporto di noduli polimetallici e nella produzione principalmente
 rivolta a tre metalli trattati, ovvero cobalto, rame e nickel, l’importo dei
 «profitti netti imputabili» del contraente non può essere inferiore al 25 % dei
 suoi profitti netti. Subordinatamente alla lettera n), in tutti gli altri casi, ivi
-143
+inclusi i casi in cui il contraente è impegnato nell’estrazione e nel trasporto
+
+Diritto del mare. Conv. delle Nazioni Unite
 
 0.747.305.15
 
-Navigazione marittima
-
-inclusi i casi in cui il contraente è impegnato nell’estrazione e nel trasporto
 di noduli polimetallici e nella produzione principalmente rivolta a quattro
 metalli trattati, ovvero cobalto, rame, manganese e nickel, l’Autorità può
 stabilire, nelle sue norme, regolamenti e procedure, quote opportune applicando la stessa proporzione usata per stabilire la quota del 25 % nel caso di
@@ -7961,11 +7925,11 @@ che non sono più necessari per effettuare le operazioni previste dal contratto
 ma non vengono venduti, sono detratte dai costi di sviluppo del contraente
 nel corso dell’esercizio contabile pertinente. Quando tali detrazioni eccedono i costi di sviluppo, l’eccedenza viene aggiunta ai proventi lordi.
 
-144
-
-Diritto del mare. Conv. delle Nazioni Unite
+143
 
 0.747.305.15
+
+Navigazione
 
 j)
 
@@ -8004,17 +7968,17 @@ delle attrezzature utilizzate per l’estrazione, detratto il costo iniziale del
 attrezzature sostituite.
 n)
 
+144
+
 Se il contraente si dedica esclusivamente all’estrazione:
 i) si intende per «profitti netti imputabili» la totalità dei profitti netti del
 contraente;
 ii) la definizione «profitti netti del contraente» ha il significato espresso
 alla lettera f);
 
-145
+Diritto del mare. Conv. delle Nazioni Unite
 
 0.747.305.15
-
-Navigazione marittima
 
 iii) si intende per «proventi lordi del contraente» il ricavato lordo della
 vendita dei noduli polimetallici e ogni altro provento che possa essere
@@ -8033,10 +7997,9 @@ sostituzione dell’attrezzatura, detratto il costo iniziale delle attrezzature
 sostituite.
 o)
 
-I costi di cui alle lettere h), k), l) e n), relativi agli interessi pagati dal contraente, vengono autorizzati nella misura in cui, in ogni circostanza, l’Autorità
-consideri ragionevole, conformemente all’articolo 4 numero 1 del presente
-allegato, il rapporto tra indebitamento e capitale nonché i tassi di interesse,
-tenuto conto della prassi commerciale corrente.
+I costi di cui alle lettere h), k), l) e n), relativi agli interessi pagati dal contraente, vengono autorizzati nella misura in cui, in ogni circostanza,
+l’Autorità consideri ragionevole, conformemente all’articolo 4 numero 1 del
+presente allegato, il rapporto tra indebitamento e capitale nonché i tassi di interesse, tenuto conto della prassi commerciale corrente.
 
 p)
 
@@ -8062,11 +8025,11 @@ metalli lavorati ricavati dai noduli polimetallici estratti dall’area coperta 
 contratto di cui ai numeri 5 lettera b) e 6 lettera b), tale quantità viene determinata in base al contenuto metallico dei noduli, al coefficiente di rendimento della lavorazione e agli altri fattori pertinenti, conformemente alle norme,
 regolamenti e procedure dell’Autorità e ai criteri contabili generalmente accettati.
 
-146
-
-Diritto del mare. Conv. delle Nazioni Unite
+145
 
 0.747.305.15
+
+Navigazione
 
 8. Se un mercato finale internazionale offre un meccanismo adeguato di determinazione del prezzo dei metalli lavorati, dei noduli polimetallici e dei metalli
 semilavorati ricavati dai noduli, verrà adottato il prezzo medio di quel mercato. In
@@ -8110,11 +8073,11 @@ essere calcolati ed espressi in valori costanti rapportati ad un anno di riferim
 14. Al fine di raggiungere gli obiettivi espressi al numero 1 l’Autorità, tenendo
 conto di eventuali raccomandazioni della Commissione per la Pianificazione Economica e della Commissione Legale e Tecnica, adotta norme, regolamenti e proce-
 
-147
+146
+
+Diritto del mare. Conv. delle Nazioni Unite
 
 0.747.305.15
-
-Navigazione marittima
 
 dure che prevedono incentivi su base uniforme e non discriminatoria che consentano
 ai contraenti di perseguire gli obiettivi enunciati al numero 1.
@@ -8160,13 +8123,12 @@ stessa area in relazione a una diversa categoria di risorse in modo tale da inte
 con l’attività dell’operatore. Quest’ultimo deve avere la garanzia del suo diritto
 conformemente all’articolo 153 numero 6.
 
-148
-
-Diritto del mare. Conv. delle Nazioni Unite
-
-Art. 17
+147
 
 0.747.305.15
+Art. 17
+
+Navigazione
 
 Norme, regolamenti e procedure dell’Autorità
 
@@ -8218,11 +8180,12 @@ superficie delle aree:
 l’Autorità definisce la superficie appropriata delle aree di esplorazione, che
 può estendersi fino al doppio della superficie delle aree di sfruttamento, al
 fine di consentire un’esplorazione approfondita. La superficie delle aree di
-149
+
+148
+
+Diritto del mare. Conv. delle Nazioni Unite
 
 0.747.305.15
-
-Navigazione marittima
 
 esplorazione viene calcolata in modo da soddisfare i requisiti di cui all’articolo 8 del presente allegato, in merito alla riserva delle aree come pure ai
 previsti requisiti di produzione che debbono essere coerenti con l’articolo 151 e con i termini del contratto, tenuto conto sia dello stato della tecnologia disponibile al momento nel campo dell’estrazione mineraria dei fondi marini, sia delle pertinenti caratteristiche fisiche delle aree. La superficie
@@ -8262,12 +8225,11 @@ la conclusione della fase di esplorazione e l’inizio della fase di sfruttament
 Pertanto, il lasso di tempo necessario per iniziare la produzione commerciale
 in un’area dovrebbe tener conto del tempo necessario per procedere a tale
 costruzione dopo la conclusione della fase esplorativa, e dovrebbe prevedere
-
-150
-
-Diritto del mare. Conv. delle Nazioni Unite
+149
 
 0.747.305.15
+
+Navigazione
 
 deroghe ragionevoli per far fronte ai ritardi inevitabili del programma di
 costruzione. Raggiunta la fase della produzione commerciale, l’Autorità
@@ -8319,13 +8281,14 @@ Sanzioni
 nei casi seguenti:
 a)
 
+150
+
 se, nonostante i moniti dell’Autorità, il contraente ha condotto le proprie
 attività in modo tale da determinare violazioni volontarie, gravi e reiterate
-151
+
+Diritto del mare. Conv. delle Nazioni Unite
 
 0.747.305.15
-
-Navigazione marittima
 
 delle condizioni fondamentali del contratto, della Parte XI e delle norme,
 regolamenti e procedure dell’Autorità; oppure
@@ -8372,11 +8335,11 @@ virtù della presente Convenzione, sui diritti e obblighi dell’Autorità e del
 3. Nessuno Stato contraente può imporre a un contraente condizioni incompatibili
 con la Parte XI. Tuttavia, non vengono considerati incompatibili con la Parte XI le
 leggi e i regolamenti in materia di protezione ambientale o di altro argomento,
-152
-
-Diritto del mare. Conv. delle Nazioni Unite
+151
 
 0.747.305.15
+
+Navigazione
 
 applicati da uno Stato contraente ai contraenti posti sotto il suo patrocinio o alle navi
 battenti la sua bandiera, che siano più restrittivi delle norme, regolamenti e procedure adottati dall’Autorità in applicazione dell’articolo 17 numero 2 lettera f), del
@@ -8390,12 +8353,11 @@ imputabile ad atti illeciti commessi nell’esercizio dei suoi poteri e funzioni
 incluse le violazioni previste all’articolo 168 numero 2, tenendo conto di atti accessori od commissioni commesse dal contraente. In ogni caso il risarcimento deve
 corrispondere all’effettiva portata del danno.
 
-153
+152
+
+Diritto del mare. Conv. delle Nazioni Unite
 
 0.747.305.15
-
-Navigazione marittima
-
 Allegato IV
 
 Statuto dell’impresa
@@ -8443,12 +8405,11 @@ conformemente all’articolo 160 numero 2 lettera c). Nell’elezione dei membri
 Consiglio di amministrazione, occorre tenere conto del principio della equa distribuzione geografica. Nel sottoporre le candidature per l’elezione nel Consiglio di amministrazione, i membri dell’Autorità tengono conto della necessità di nominare dei
 candidati che abbiano il più alto livello di competenza, con delle qualifiche in settori
 pertinenti in modo da assicurare l’attuabilità ed il successo dell’Impresa.
-
-154
-
-Diritto del mare. Conv. delle Nazioni Unite
+153
 
 0.747.305.15
+
+Navigazione
 
 2. I membri del Consiglio sono eletti per quattro anni e possono essere rieletti; va
 tenuto in debito conto il principio della rotazione dei seggi.
@@ -8500,11 +8461,11 @@ e)
 di preparare e sottoporre al Consiglio le domande per le autorizzazioni alla
 produzione conformemente all’articolo 151, numeri da 2–7;
 
-155
+154
+
+Diritto del mare. Conv. delle Nazioni Unite
 
 0.747.305.15
-
-Navigazione marittima
 
 f)
 
@@ -8572,11 +8533,11 @@ diritto di voto, alle riunioni del Consiglio di amministrazione e può partecipa
 senza diritto di voto, alle riunioni dell’Assemblea e del Consiglio quando questi
 organi trattano di questioni relative all’Impresa.
 
-156
-
-Diritto del mare. Conv. delle Nazioni Unite
+155
 
 0.747.305.15
+
+Navigazione
 
 3. La considerazione dominante nel reclutamento e nell’assunzione del personale e
 nella determinazione delle loro condizioni di lavoro, è la necessità di assicurare il
@@ -8617,12 +8578,13 @@ periodo che non deve superare i dieci anni a partire dall’inizio della sua pro
 commerciale, l’Assemblea esenta l’Impresa dai pagamenti di cui al numero 1 e
 destina tutto il reddito netto dell’Impresa alle riserve.
 
-157
+156
 
-0.747.305.15
+Diritto del mare. Conv. delle Nazioni Unite
+
 Art. 11
 
-Navigazione marittima
+0.747.305.15
 
 Risorse finanziarie
 
@@ -8690,14 +8652,13 @@ d)
 
 i)
 
-158
-
 Ogni Stato membro, entro 60 giorni dall’entrata in vigore della presente
 Convenzione, o entro 30 giorni dal deposito del suo strumento di ratifica o di adesione, valendo tra le due la data successiva, deposita presso
-
-Diritto del mare. Conv. delle Nazioni Unite
+157
 
 0.747.305.15
+
+Navigazione
 
 l’Impresa dei vaglia cambiari irrevocabili, non negoziabili, non produttivi di interessi fino alla concorrenza dell’ammontare della sua quota di
 prestiti senza interessi previsti dalla lettera b).
@@ -8745,11 +8706,12 @@ h)
 Per «Garanzia del debito» si intende la promessa effettuata da uno Stato contraente ai creditori dell’Impresa di onorare, nella misura prevista dalla tabella appropriata, gli obblighi finanziari dell’Impresa coperti dalla garanzia,
 dopo la notifica allo Stato contraente, da parte dei creditori, dell’inadempimento dell’Impresa. Le procedure di pagamento di tali obblighi avvengono
 conformemente alle norme, ai regolamenti ed alle procedure dell’Autorità.
-159
+
+158
+
+Diritto del mare. Conv. delle Nazioni Unite
 
 0.747.305.15
-
-Navigazione marittima
 
 4. I fondi, le entrate e le spese dell’Impresa devono essere separati da quelli
 dell’Autorità. Il presente articolo non impedisce che l’Impresa concluda con
@@ -8801,11 +8763,11 @@ base ad altre disposizioni della presente Convenzione, l’Impresa esercita i po
 necessari per la condotta dei suoi affari.
 7. L’Impresa non interferisce nelle questioni politiche degli Stati contraenti; né è
 influenzata nelle sue decisioni dall’orientamento politico dello Stato contraente
-160
-
-Diritto del mare. Conv. delle Nazioni Unite
+159
 
 0.747.305.15
+
+Navigazione
 
 coinvolto. Per le sue decisioni sono rilevanti soltanto le considerazioni di carattere
 commerciale e queste considerazioni sono valutate in modo imparziale, in modo da
@@ -8875,11 +8837,12 @@ ed immunità da loro accordati a quei soggetti che svolgono attività commercial
 all’Impresa secondo modalità non meno favorevoli di quelle accordate ai
 soggetti impegnati in simili attività commerciali. Se dei privilegi speciali
 sono concessi dagli Stati contraenti agli Stati in via di sviluppo o alle loro
-161
+
+160
+
+Diritto del mare. Conv. delle Nazioni Unite
 
 0.747.305.15
-
-Navigazione marittima
 
 imprese commerciali, l’Impresa gode di questi privilegi su una base preferenziale analoga.
 e)
@@ -8896,11 +8859,12 @@ specifica misura che ha adottato.
 ad ogni privilegio ed immunità che le conferiscono il presente articolo o gli accordi
 speciali di cui al numero 1.
 
-162
-
-Diritto del mare. Conv. delle Nazioni Unite
+161
 
 0.747.305.15
+
+Navigazione
+
 Allegato V
 
 Conciliazione
@@ -8950,15 +8914,14 @@ L’altra parte della controversia nomina due conciliatori secondo le modalità
 di cui alla lettera b) entro 21 giorni dalla ricezione della notifica di cui
 all’articolo 1 del presente allegato. Se le nomine non vengono effettuate nei
 termini, la parte che ha introdotto il procedimento può, entro una settimana
-dalla scadenza di quel termine, o mettere fine al procedimento tramite noti-
+dalla scadenza di quel termine, o mettere fine al procedimento tramite notifica indirizzata all’altra parte o richiedere al Segretario generale delle Nazioni Unite di effettuare le nomine conformemente alla lettera e).
 
-163
+162
+
+Diritto del mare. Conv. delle Nazioni Unite
 
 0.747.305.15
 
-Navigazione marittima
-
-fica indirizzata all’altra parte o richiedere al Segretario generale delle Nazioni Unite di effettuare le nomine conformemente alla lettera e).
 d)
 
 Entro 30 giorni a partire dal momento in cui tutti e quattro i conciliatori sono
@@ -9020,14 +8983,15 @@ Rapporto
 1. La commissione prepara un rapporto entro 12 mesi dalla sua costituzione. Il suo
 rapporto contiene qualsiasi accordo che sia stato raggiunto e, in assenza di accordo,
 le sue conclusioni su tutti gli aspetti di fatto e di diritto rilevanti riguardo all’oggetto
-164
+della controversia e le raccomandazioni che essa reputa appropriate al fine del
+raggiungimento di una soluzione amichevole. Il rapporto è depositato presso il
 
-Diritto del mare. Conv. delle Nazioni Unite
+163
 
 0.747.305.15
 
-della controversia e le raccomandazioni che essa reputa appropriate al fine del
-raggiungimento di una soluzione amichevole. Il rapporto è depositato presso il
+Navigazione
+
 Segretario generale delle Nazioni Unite ed è immediatamente da questi trasmesso
 alle parti della controversia.
 2. Il rapporto della commissione, incluse le sue conclusioni o raccomandazioni, non
@@ -9052,8 +9016,7 @@ Diritto delle parti a modificare la procedura
 
 Le parti della controversia, con un accordo applicabile unicamente a quella controversia, possono convenire di derogare qualsiasi disposizione del presente allegato.
 
-Sezione 2:
-Sottoposizione obbligatoria alla procedura di conciliazione
+Sezione 2: Sottoposizione obbligatoria alla procedura di conciliazione
 conformemente alla sezione 3 della Parte XV
 Art. 11
 
@@ -9072,12 +9035,13 @@ Mancanza di risposta o rifiuto di sottoporsi alla conciliazione
 Il fatto che una o più parti di una controversia non rispondano alla notifica relativa
 all’apertura di un procedimento di conciliazione, o non si sottopongano a tale procedimento, non costituisce un ostacolo per lo svolgimento del procedimento.
 
-165
+164
 
-0.747.305.15
+Diritto del mare. Conv. delle Nazioni Unite
+
 Art. 13
 
-Navigazione marittima
+0.747.305.15
 
 Competenza
 
@@ -9088,11 +9052,12 @@ Applicazione della sezione 1
 
 Gli articoli da 2–10 della sezione 1 del presente allegato si applicano conformemente alle condizioni della presente sezione.
 
-166
-
-Diritto del mare. Conv. delle Nazioni Unite
+165
 
 0.747.305.15
+
+Navigazione
+
 Allegato VI
 
 Statuto del Tribunale internazionale per il diritto del mare
@@ -9135,11 +9100,11 @@ sono eletti dall’elenco di persone così nominate.
 Nazioni Unite nel caso della prima elezione ed il Cancelliere del Tribunale nel caso
 delle successive elezioni invitano per iscritto gli Stati contraenti a presentare le loro
 nomine per i membri del Tribunale entro due mesi. Il Segretario generale o il Cancelliere prepara un elenco in ordine alfabetico di tutte le persone così nominate,
-167
+166
+
+Diritto del mare. Conv. delle Nazioni Unite
 
 0.747.305.15
-
-Navigazione marittima
 
 indicando gli Stati contraenti che le hanno nominate, e lo presenta agli Stati contraenti prima del settimo giorno dell’ultimo mese precedente la data di ciascuna elezione.
 3. La prima elezione ha luogo entro sei mesi dalla data di entrata in vigore della
@@ -9182,11 +9147,11 @@ Incompatibilità
 
 1. Nessun membro del Tribunale può esercitare alcuna funzione politica od amministrativa, né essere associato attivamente o interessato finanziariamente ad alcuna
 operazione di una qualsiasi impresa che si occupi dell’esplorazione o dello sfruttamento delle risorse del mare o dei fondi marini o di un’altra utilizzazione commerciale del mare o dei fondi marini.
-168
-
-Diritto del mare. Conv. delle Nazioni Unite
+167
 
 0.747.305.15
+
+Navigazione
 
 2. Nessun membro del Tribunale può agire come agente, consigliere, o avvocato in
 alcuna controversia.
@@ -9194,8 +9159,8 @@ alcuna controversia.
 membri presenti del Tribunale.
 Art. 8
 
-Condizioni per la partecipazione dei membri alla soluzione
-di uno specifico caso
+Condizioni per la partecipazione dei membri alla soluzione di uno
+specifico caso
 
 1. Nessun membro del Tribunale può partecipare alla soluzione di alcun caso al
 quale egli abbia in precedenza preso parte come agente, consigliere, o avvocato di
@@ -9211,8 +9176,8 @@ quest’ultimo.
 membri presenti del Tribunale.
 Art. 9
 
-Conseguenze connesse al fatto che un membro non risponda più
-alle condizioni richieste
+Conseguenze connesse al fatto che un membro non risponda più alle
+condizioni richieste
 
 Se, secondo l’avviso unanime degli altri membri del Tribunale, un membro non
 risponde più alle condizioni richieste, il Presidente del Tribunale dichiara il seggio
@@ -9237,12 +9202,13 @@ essere rieletti.
 2. Il Tribunale nomina il suo Cancelliere e può provvedere alla nomina di altri
 funzionari, se necessario.
 3. Il Presidente ed il Cancelliere risiedono nella sede del Tribunale.
-169
+168
 
-0.747.305.15
+Diritto del mare. Conv. delle Nazioni Unite
+
 Art. 13
 
-Navigazione marittima
+0.747.305.15
 
 Quorum
 
@@ -9289,11 +9255,11 @@ Art. 17
 Cittadinanza dei membri
 
 1. I membri del Tribunale che abbiano la cittadinanza di una delle parti della controversia conservano il diritto di partecipare come membri del Tribunale.
-170
-
-Diritto del mare. Conv. delle Nazioni Unite
+169
 
 0.747.305.15
+
+Navigazione
 
 2. Se il Tribunale, quando conosce di una controversia, comprende tra i giudici un
 membro avente la cittadinanza di una delle parti, qualsiasi altra parte può scegliere
@@ -9335,12 +9301,13 @@ alle quali possono essere concesse le pensioni ai membri del Tribunale ed al Can
 membri del Tribunale ed al Cancelliere.
 8. Gli stipendi, le indennità e i compensi sono esenti da imposta.
 
-171
+170
 
-0.747.305.15
+Diritto del mare. Conv. delle Nazioni Unite
+
 Art. 19
 
-Navigazione marittima
+0.747.305.15
 
 Spese del Tribunale
 
@@ -9369,8 +9336,8 @@ specificatamente previste in qualsiasi altro accordo che conferisca delle compet
 al Tribunale.
 Art. 22
 
-Sottoposizione al Tribunale delle controversie relative
-ad altri accordi
+Sottoposizione al Tribunale delle controversie relative ad altri
+accordi
 
 Se tutte le parti di un trattato o di una convenzione già in vigore e che riguardi
 questioni coperte dalla presente Convenzione lo concordano, qualsiasi controversia
@@ -9392,11 +9359,11 @@ Avvio del procedimento
 notificazione del compromesso o mediante istanza scritta indirizzata al Cancelliere.
 In entrambi i casi devono essere indicati l’oggetto della controversia e le parti.
 
-172
-
-Diritto del mare. Conv. delle Nazioni Unite
+171
 
 0.747.305.15
+
+Navigazione
 
 2. Il Cancelliere notifica immediatamente il compromesso o l’istanza a tutti gli
 interessati.
@@ -9447,12 +9414,13 @@ presenti.
 2. In caso di parità di voti, il voto del Presidente o del membro del Tribunale che
 agisce in sua vece è decisivo.
 
-173
+172
 
-0.747.305.15
+Diritto del mare. Conv. delle Nazioni Unite
+
 Art. 30
 
-Navigazione marittima
+0.747.305.15
 
 Sentenza
 
@@ -9474,8 +9442,8 @@ una istanza al Tribunale per poter intervenire.
 in cui essa riguarda i punti che hanno fatto oggetto dell’intervento dello Stato contraente intervenuto.
 Art. 32
 
-Diritto di intervenire con riferimento a questioni di interpretazione
-o di applicazione
+Diritto di intervenire con riferimento a questioni di interpretazione o
+di applicazione
 
 1. Quando sia in discussione l’interpretazione o l’applicazione della presente Convenzione, il Cancelliere ne avverte senza ritardo tutti gli Stati contraenti.
 2. Quando ai sensi dell’articolo 21 o 22 del presente allegato, sia in discussione
@@ -9499,14 +9467,14 @@ Costi
 
 Salvo quanto diversamente stabilito dal Tribunale, ciascuna parte sostiene le sue
 spese.
-174
-
-Diritto del mare. Conv. delle Nazioni Unite
+173
 
 0.747.305.15
 
-Sezione 4:
-Camera per la soluzione delle controversie relative ai fondi marini
+Navigazione
+
+Sezione 4: Camera per la soluzione delle controversie relative ai fondi
+marini
 Art. 35
 
 Composizione
@@ -9541,12 +9509,13 @@ della Camera, dopo avere consultato le parti.
 3. I membri della camera ad hoc non devono essere al servizio di nessuna delle parti
 della controversia, né essere cittadini di alcuna delle parti della controversia.
 
-175
+174
 
-0.747.305.15
+Diritto del mare. Conv. delle Nazioni Unite
+
 Art. 37
 
-Navigazione marittima
+0.747.305.15
 
 Accesso
 
@@ -9595,11 +9564,12 @@ all’articolo 314.
 3. Il Tribunale può proporre gli emendamenti al suo Statuto che ritiene necessari,
 con comunicazione scritta agli Stati contraenti per le loro considerazioni conformemente ai numeri 1 e 2.
 
-176
-
-Diritto del mare. Conv. delle Nazioni Unite
+175
 
 0.747.305.15
+
+Navigazione
+
 Allegato VII
 
 Arbitrato
@@ -9650,11 +9620,11 @@ non viene effettuata entro tale termine, la parte che ha aperto il procedimento
 può, entro due settimane dalla scadenza di tale termine, richiedere che la
 nomina avvenga conformemente alla lettera c).
 
-177
+176
+
+Diritto del mare. Conv. delle Nazioni Unite
 
 0.747.305.15
-
-Navigazione marittima
 
 d)
 
@@ -9702,13 +9672,12 @@ Un tribunale arbitrale costituito ai sensi dell’articolo 3 del presente allega
 le sue funzioni conformemente al presente allegato e alle altre disposizioni della
 presente Convenzione.
 
-178
-
-Diritto del mare. Conv. delle Nazioni Unite
-
-Art. 5
+177
 
 0.747.305.15
+Art. 5
+
+Navigazione
 
 Procedura
 
@@ -9765,12 +9734,13 @@ motivata. Essa menziona i nomi dei membri che vi hanno partecipato e la data nel
 quale è stata adottata. Ciascuno dei membri del Tribunale può allegare alla decisione
 la sua opinione individuale o dissidente.
 
-179
+178
 
-0.747.305.15
+Diritto del mare. Conv. delle Nazioni Unite
+
 Art. 11
 
-Navigazione marittima
+0.747.305.15
 
 Carattere definitivo della decisione
 
@@ -9794,11 +9764,12 @@ Applicazione a soggetti diversi dagli Stati contraenti
 
 Le disposizioni del presente allegato si applicano mutatis mutandis a qualsiasi controversia che coinvolga soggetti diversi dagli Stati contraenti.
 
-180
-
-Diritto del mare. Conv. delle Nazioni Unite
+179
 
 0.747.305.15
+
+Navigazione
+
 Allegato VIII
 
 Arbitrato speciale
@@ -9835,12 +9806,13 @@ effettuare tante altre nomine quante sono necessarie.
 5. Il nome di un esperto rimane nell’elenco fino a quando non sia ritirato dallo Stato
 contraente che ha effettuato la nomina, fatto salvo che tale esperto continua a partecipare a ciascun tribunale arbitrale speciale nel quale sia stato nominato fino a quando il procedimento innanzi a tale tribunale non sia concluso.
 
-181
+180
 
-0.747.305.15
+Diritto del mare. Conv. delle Nazioni Unite
+
 Art. 3
 
-Navigazione marittima
+0.747.305.15
 
 Costituzione del tribunale arbitrale speciale
 
@@ -9900,14 +9872,12 @@ h)
 
 Nelle controversie che coinvolgono più di due parti, si applicano, fin dove
 possibile, le disposizioni di cui alle lettere da a) ad f).
-
-182
-
-Diritto del mare. Conv. delle Nazioni Unite
-
-Art. 4
+181
 
 0.747.305.15
+Art. 4
+
+Navigazione
 
 Disposizioni generali
 
@@ -9930,12 +9900,11 @@ all’origine della controversia.
 4. Nel rispetto del numero 2, il tribunale arbitrale speciale agisce conformemente al
 presente allegato, salvo che le parti non convengano diversamente.
 
-183
+182
+
+Diritto del mare. Conv. delle Nazioni Unite
 
 0.747.305.15
-
-Navigazione marittima
-
 Allegato IX
 
 Partecipazione delle organizzazioni internazionali
@@ -9982,11 +9951,11 @@ internazionale non esercitano le competenze che hanno trasferito a quest’ultim
 4. La partecipazione di un’organizzazione internazionale non conferisce in alcun
 caso una rappresentanza superiore a quella cui avrebbero altrimenti diritto gli Stati
 
-184
-
-Diritto del mare. Conv. delle Nazioni Unite
+183
 
 0.747.305.15
+
+Navigazione
 
 membri che sono contraenti della Convenzione; questa disposizione si applica in
 particolare ai diritti in materia di adozione di decisioni.
@@ -10028,11 +9997,11 @@ Responsabilità
 sono responsabili dell’inadempimento degli obblighi e di ogni altra violazione della
 presente Convenzione.
 
-185
+184
+
+Diritto del mare. Conv. delle Nazioni Unite
 
 0.747.305.15
-
-Navigazione marittima
 
 2. Ogni Stato contraente può richiedere a un’organizzazione internazionale o ai suoi
 Stati membri che sono Stati contraenti di indicare su chi grava la responsabilità in un
@@ -10071,8 +10040,6 @@ b)
 
 i)
 
-186
-
 un’organizzazione internazionale ha la capacità esclusiva di agire
 relativamente all’applicazione degli articoli da 312–315, nei limiti in
 cui essa è competente ai sensi dell’articolo 5 del presente allegato su
@@ -10085,16 +10052,18 @@ di ratifica o adesione di ciascuno degli Stati membri che sono Stati contraenti,
 iii) lo strumento di conferma formale o di adesione di un’organizzazione
 internazionale non è preso in considerazione ai fini dell’applicazione
 dell’articolo 316 numeri 1 e 2, in tutti gli altri casi;
+185
 
-Diritto del mare. Conv. delle Nazioni Unite
-
+0.747.305.15
 c)
 
 i)
 
 ii)
 
-0.747.305.15
+186
+
+Navigazione
 
 una organizzazione internazionale non può denunciare la presente
 Convenzione conformemente all’articolo 317 se qualcuno dei suoi Stati
@@ -10104,13 +10073,11 @@ l’organizzazione internazionale cessa di rispondere alle condizioni
 previste dall’articolo 1 del presente allegato. La denuncia ha effetto
 immediatamente.
 
-187
-
 0.747.305.15
 
-Navigazione marittima
+Diritto del mare. Conv. delle Nazioni Unite
 
-Campo d’applicazione il 28 novembre 20137
+Campo d’applicazione il 9 febbraio 20167
 Stati partecipanti
 
 Ratifica
@@ -10140,7 +10107,7 @@ Bosnia ed Erzegovina
 Botswana
 Brasile*
 Brunei
-Bulgaria**
+Bulgaria* **
 Burkina Faso
 Camerun
 Canada*
@@ -10152,7 +10119,7 @@ Cina*
 Cipro
 Comore
 Congo (Brazzaville)
-Congo (Kinshasa)
+Congo (Kinshasa)*
 Corea (Sud)*
 Costa Rica*
 Côte d’Ivoire
@@ -10197,8 +10164,6 @@ Côte d’Ivoire
 26 marzo
 
 7
-
-188
 
 Entrata in vigore
 
@@ -10280,10 +10245,6 @@ Entrata in vigore
 16 novembre
 16 novembre
 
-RU 2009 3209, 2011 4625, 2014 129.
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (www.dfae.admin.ch/trattati).
-
 2003
 1996
 1994
@@ -10323,9 +10284,15 @@ DFAE (www.dfae.admin.ch/trattati).
 1994
 1994
 
+RU 2009 3209, 2011 4625, 2014 129 e 2016 621.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (www.dfae.admin.ch/trattati).
+
+187
+
 0.747.305.15
 
-Diritto del mare. Conv. delle Nazioni Unite
+Navigazione
 
 Stati partecipanti
 
@@ -10345,17 +10312,17 @@ Estonia*
 Figi*
 Filippine*
 Finlandia* **
-Francia*
+Francia* **
 Gabon*
 Gambia
 Georgia
 Germania* **
-Ghana*
+Ghana
 Giamaica
 Giappone*
 Gibuti
 Giordania
-Grecia
+Grecia*
 Grenada
 Guatemala*
 Guinea
@@ -10421,6 +10388,8 @@ Lettonia* **
 5 giugno
 31 maggio
 23 dicembre
+
+188
 
 Entrata in vigore
 
@@ -10556,11 +10525,9 @@ Entrata in vigore
 2007
 2005
 
-189
-
 0.747.305.15
 
-Navigazione marittima
+Diritto del mare. Conv. delle Nazioni Unite
 
 Stati partecipanti
 
@@ -10568,6 +10535,8 @@ Ratifica
 Adesione (A)
 Dichiarazione di
 successione (S)
+
+Entrata in vigore
 
 Libano
 Liberia
@@ -10602,16 +10571,16 @@ Niue
 Norvegia*
 Nuova Zelanda
 Oman*
-Peasi Bassi * ** a
+Peasi Bassi * **
+Aruba
 Curaçao*
 Parte caraibica (Bonaire,
 Sant’Eustachio e Saba)*
 Sint Maarten*
 Pakistan*
 Palau*
+Palestina
 Panama*
-Papua Nuova Guinea
-Paraguay
 
 5 gennaio
 25 settembre
@@ -10647,6 +10616,7 @@ Paraguay
 19 luglio
 17 agosto
 28 giugno
+23 luglio
 13 febbraio
 
 1995
@@ -10683,6 +10653,7 @@ Paraguay
 1996
 1989
 1996
+2014
 2009
 
 4 febbraio
@@ -10719,6 +10690,7 @@ Paraguay
 18 agosto
 16 novembre
 28 luglio
+23 luglio
 13 febbraio
 
 1995
@@ -10755,62 +10727,61 @@ Paraguay
 1996
 1994
 1996
+2014
 2009
 
 13 febbraio
 13 febbraio
 26 febbraio
 30 settembre
+2 gennaio
 1° luglio
-14 gennaio
-26 settembre
 
 2009
 2009
 1997
 1996 A
+2015 A
 1996
-1997
-1986
 
 13 febbraio
 13 febbraio
 28 marzo
 30 ottobre
+1° febbraio
 31 luglio
-13 febbraio
-16 novembre
 
 2009
 2009
 1997
 1996
+2015
 1996
-1997
-1994
 
-190
-
-Entrata in vigore
+189
 
 0.747.305.15
 
-Diritto del mare. Conv. delle Nazioni Unite
-
 Stati partecipanti
+
+Navigazione
 
 Ratifica
 Adesione (A)
 Dichiarazione di
 successione (S)
 
+Papua Nuova Guinea
+14 gennaio
+Paraguay
+26 settembre
 Polonia
 13 novembre
 Portogallo*
 3 novembre
 Qatar
 9 dicembre
-Regno Unito*
+Regno Unito* **
 25 luglio
 Anguilla
 25 luglio
@@ -10822,11 +10793,11 @@ Gibilterra
 25 luglio
 Guernesey
 25 luglio
+Isola di Man
+25 luglio
 Isole Falkland e dipendenze
 (Georgia del Sud e isole
 Sandwich del Sud)
-25 luglio
-Isola di Man
 25 luglio
 Jersey
 25 luglio
@@ -10879,13 +10850,13 @@ Slovenia*
 16 giugno
 Somalia
 24 luglio
-Spagna*
-15 gennaio
-Sri Lanka*
-19 luglio
+
+190
 
 Entrata in vigore
 
+1997
+1986
 1998
 1997
 2002
@@ -10895,7 +10866,10 @@ Entrata in vigore
 1997
 1997
 1997
+1997
 
+13 febbraio
+16 novembre
 13 dicembre
 3 dicembre
 8 gennaio
@@ -10905,7 +10879,10 @@ Entrata in vigore
 24 agosto
 24 agosto
 24 agosto
+24 agosto
 
+1997
+1994
 1998
 1997
 2003
@@ -10915,18 +10892,16 @@ Entrata in vigore
 1997
 1997
 1997
-
-1997
-1997
-1997
 1997
 
-24 agosto
+1997
+1997
+1997
+
 24 agosto
 24 agosto
 24 agosto
 
-1997
 1997
 1997
 1997
@@ -10965,8 +10940,6 @@ Entrata in vigore
 1996
 1995 S
 1989
-1997
-1994
 
 24 agosto
 24 agosto
@@ -10986,8 +10959,6 @@ Entrata in vigore
 17 dicembre
 7 giugno
 16 novembre
-16 novembre
-14 febbraio
 16 novembre
 
 1997
@@ -11009,14 +10980,10 @@ Entrata in vigore
 1996
 1994
 1994
-1997
-1994
-
-191
 
 0.747.305.15
 
-Navigazione marittima
+Diritto del mare. Conv. delle Nazioni Unite
 
 Stati partecipanti
 
@@ -11025,6 +10992,8 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Spagna*
+Sri Lanka*
 Sudafrica*
 Sudan*
 Suriname
@@ -11042,7 +11011,7 @@ Tuvalu
 Ucraina* **
 Uganda
 Ungheria*
-Unione europea (CE/UE/CEE)*
+Unione europea*
 Uruguay*
 Vanuatu
 Vietnam*
@@ -11050,6 +11019,8 @@ Yemen*
 Zambia
 Zimbabwe
 
+15 gennaio
+19 luglio
 23 dicembre
 23 gennaio
 9 luglio
@@ -11075,13 +11046,10 @@ Zimbabwe
 7 marzo
 24 febbraio
 
-*
-**
-
-a
-
 Entrata in vigore
 
+1997
+1994
 1997
 1985
 1998
@@ -11107,6 +11075,8 @@ Entrata in vigore
 1983
 1993
 
+14 febbraio
+16 novembre
 22 gennaio
 16 novembre
 8 agosto
@@ -11132,6 +11102,8 @@ Entrata in vigore
 16 novembre
 16 novembre
 
+1997
+1994
 1998
 1994
 1998
@@ -11157,16 +11129,21 @@ Entrata in vigore
 1994
 1994
 
-Riserve e dichiarazioni.
-Obiezioni.
+* Riserve e dichiarazioni.
+** Obiezioni.
 Le riserve, dichiarazioni e obiezioni non sono pubblicate nella RU, eccetto quelle della
-Svizzera. I testi originali si possono consultare all’indirizzo: http://treaties.un.org/ oppure
-ottenuti presso il DDIP/DFAE, Sezione Trattati internazionali, 3003 Berna.
-Per il Regno in Europa
+Svizzera. Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite: http://treaties.un.org/ oppure ottenuto presso la Direzione del
+diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
 
 Riserve e dichiarazioni
 Svizzera
 Dichiarazione secondo l’articolo 287 della Convenzione
 Il Tribunale internazionale per il diritto del mare è scelto come unico organo competente per la soluzione delle controversie in materia di diritto del mare.
 
+191
+
+0.747.305.15
+
 192
+
+Navigazione
