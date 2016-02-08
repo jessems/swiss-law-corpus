@@ -4,8 +4,8 @@ sr: "0.440.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/674"
 title: "Convenzione del 17 ottobre 2003 per la salvaguardia del patrimonio culturale immateriale"
 lang: "it"
-version: "2014-06-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/674/20140604/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-674-20140604-it-pdf-a.pdf"
+version: "2016-02-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/674/20160209/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-674-20160209-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,40 +16,40 @@ Traduzione1
 Convenzione
 per la salvaguardia del patrimonio culturale immateriale
 Conclusa a Parigi il 17 ottobre 2003
-Approvata dall'Assemblea federale il 20 marzo 20082
+Approvata dall’Assemblea federale il 20 marzo 20082
 Strumento di ratifica depositato dalla Svizzera il 16 luglio 2008
 Entrata in vigore per la Svizzera il 16 ottobre 2008
 
-(Stato 4 giugno 2014)
+(Stato 9 febbraio 2016)
 
 La Conferenza generale dell’Organizzazione delle Nazioni Unite per l’educazione,
 la scienza e la cultura,
 denominata qui di seguito «UNESCO»,
 riunitasi a Parigi dal 29 settembre al 17 ottobre 2003 nella sua trentaduesima sessione,
 con riferimento agli strumenti internazionali esistenti in materia di diritti umani, in
-particolare alla Dichiarazione universale dei diritti dell'uomo del 1948, al Patto
-internazionale sui diritti economici, sociali e culturali del 19663 e al Patto internazionale sui diritti civili e politici del 19664,
+particolare alla Dichiarazione universale dei diritti dell’uomo del 1948, al Patto
+internazionale sui diritti economici, sociali e culturali del 19663 e al Patto internazionale sui diritti civili e politici del 19664;
 considerando l’importanza del patrimonio culturale immateriale in quanto fattore
 principale della diversità culturale e garanzia di uno sviluppo sostenibile, come
-sottolineato nella Raccomandazione dell'UNESCO sulla salvaguardia della cultura
+sottolineato nella Raccomandazione dell’UNESCO sulla salvaguardia della cultura
 tradizionale e del folclore del 1989, nella Dichiarazione universale dell’UNESCO
 sulla diversità culturale del 2001 e nella Dichiarazione di Istanbul del 2002 adottata
-dalla Terza tavola rotonda dei Ministri della cultura,
+dalla Terza tavola rotonda dei Ministri della cultura;
 considerando la profonda interdipendenza fra il patrimonio culturale immateriale e il
-patrimonio culturale materiale e i beni naturali,
+patrimonio culturale materiale e i beni naturali;
 riconoscendo che i processi di globalizzazione e di trasformazione sociale, assieme
 alle condizioni che questi ultimi creano per rinnovare il dialogo fra le comunità,
-creano altresì, alla stregua del fenomeno dell’intolleranza, gravi pericoli di deterioramento, scomparsa e distruzione del patrimonio culturale immateriale, in particolare a causa della mancanza di risorse per salvaguardare tali beni culturali,
+creano altresì, alla stregua del fenomeno dell’intolleranza, gravi pericoli di deterioramento, scomparsa e distruzione del patrimonio culturale immateriale, in particolare a causa della mancanza di risorse per salvaguardare tali beni culturali;
 consapevole della volontà universale e delle preoccupazioni comuni relative alla
-salvaguardia del patrimonio culturale immateriale dell’umanità,
+salvaguardia del patrimonio culturale immateriale dell’umanità;
 riconoscendo che le comunità, in modo particolare le comunità indigene, i gruppi e
 in alcuni casi gli individui, svolgono un ruolo importante per la salvaguardia, la
 manutenzione e il ripristino del patrimonio culturale immateriale contribuendo in tal
-modo ad arricchire la diversità culturale e la creatività umana,
+modo ad arricchire la diversità culturale e la creatività umana;
+
 RU 2008 4801; FF 2007 6571
 1
-Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
-presente Raccolta.
+Dal testo originale francese.
 2
 RU 2008 4799
 3
@@ -64,21 +64,21 @@ RS 0.103.2
 Arti. Cultura
 
 notando il considerevole impatto delle attività dell’UNESCO nello stabilire strumenti legislativi per la tutela del patrimonio culturale, in particolare la Convenzione per
-la protezione del patrimonio mondiale culturale e naturale del 19725,
+la protezione del patrimonio mondiale culturale e naturale del 19725;
 notando inoltre che tuttora non esiste alcuno strumento multilaterale vincolante per
-la salvaguardia del patrimonio culturale immateriale,
+la salvaguardia del patrimonio culturale immateriale;
 considerando che gli accordi, le raccomandazioni e le risoluzioni esistenti relative ai
 beni culturali e naturali necessitano di essere effettivamente arricchiti e completati
-per mezzo di nuove disposizioni relative al patrimonio culturale immateriale,
+per mezzo di nuove disposizioni relative al patrimonio culturale immateriale;
 considerando il bisogno di creare una maggiore consapevolezza, soprattutto fra le
 generazioni più giovani, riguardo alla rilevanza del patrimonio culturale immateriale
-e alla sua salvaguardia,
+e alla sua salvaguardia;
 ritenendo che la comunità internazionale dovrebbe contribuire assieme agli Stati
 contraenti della presente Convenzione a salvaguardare tale patrimonio culturale in
-uno spirito di cooperazione e di assistenza reciproca,
+uno spirito di cooperazione e di assistenza reciproca;
 ricordando i programmi dell’UNESCO relativi al patrimonio culturale immateriale,
 in particolare la Proclamazione dei capolavori del patrimonio orale e immateriale
-dell’umanità,
+dell’umanità;
 considerando il ruolo inestimabile del patrimonio culturale immateriale in quanto
 fattore per riavvicinare gli esseri umani e assicurare gli scambi e l’intesa fra di loro,
 adotta la presente Convenzione il 17 ottobre 2003:
@@ -838,7 +838,7 @@ RS 0.120
 
 Arti. Cultura
 
-Campo d’applicazione il 4 giugno 20147
+Campo d’applicazione il 9 febbraio 20167
 Stati partecipanti
 
 Ratifica
@@ -872,6 +872,7 @@ Burkina Faso
 Burundi
 Cambogia
 Camerun
+Capo Verde
 Ceca, Repubblica
 Ciad
 Cile
@@ -879,10 +880,6 @@ Cina
 Hong Kong
 Cipro
 Colombia*
-Comore
-Congo (Brazzaville)
-Congo (Kinshasa)
-Corea (Nord)
 
 30 marzo
 4 giugno
@@ -913,6 +910,7 @@ Corea (Nord)
 25 agosto
 13 giugno
 9 ottobre
+6 gennaio
 18 febbraio
 17 giugno
 10 dicembre
@@ -920,10 +918,6 @@ Corea (Nord)
 6 gennaio
 24 febbraio
 19 marzo
-20 novembre
-16 luglio
-28 settembre
-21 novembre
 
 7
 
@@ -960,16 +954,13 @@ Entrata in vigore
 2006
 2006
 2012
+2016
 2009
 2008
 2008
 2004
 2005
 2006
-2008
-2013
-2012
-2010
 2008
 
 30 settembre
@@ -1001,6 +992,7 @@ Entrata in vigore
 25 novembre
 13 settembre
 9 gennaio
+6 aprile
 18 maggio
 17 settembre
 10 marzo
@@ -1008,12 +1000,9 @@ Entrata in vigore
 20 aprile
 24 maggio
 19 giugno
-20 febbraio
-16 ottobre
-28 dicembre
-21 febbraio
 
-RU 2008 4801, 2010 89 3527, 2012 107, 2013 2085 e 2014 1421.
+Completa quelli in RU 2008 4801, 2010 89 3527, 2012 107, 2013 2085, 2014 1421
+e 2016 533.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
 DFAE (www.dfae.admin.ch/trattati).
 
@@ -1046,6 +1035,7 @@ DFAE (www.dfae.admin.ch/trattati).
 2006
 2006
 2013
+2016
 2009
 2008
 2009
@@ -1053,10 +1043,6 @@ DFAE (www.dfae.admin.ch/trattati).
 2006
 2006
 2008
-2013
-2012
-2010
-2009
 
 0.440.6
 
@@ -1066,12 +1052,17 @@ Stati partecipanti
 
 Ratifica
 
+Comore
+Congo (Brazzaville)
+Congo (Kinshasa)
+Corea (Nord)
 Corea (Sud)
 Costa Rica
-Côte d'Ivoire
+Côte d’Ivoire
 Croazia
 Cuba
 Danimarcaa
+Faeröer, Isole
 Groenlandia
 Dominica
 Dominicana, Repubblica
@@ -1090,6 +1081,7 @@ Gabon
 Gambia
 Georgia
 Germania
+Ghana
 Giamaica
 Giappone
 Gibuti
@@ -1103,21 +1095,18 @@ Haiti
 Honduras
 India
 Indonesia*
-Iran
-Iraq
-Islanda
-Italia
-Kazakistan
-Kenya
-Kirghizistan
-Laos
 
+20 novembre
+16 luglio
+28 settembre
+21 novembre
 9 febbraio
 23 febbraio
 13 luglio
 28 luglio
 29 maggio
 30 ottobre
+17 dicembre
 17 dicembre
 5 settembre
 2 ottobre
@@ -1136,6 +1125,7 @@ Laos
 26 maggio
 18 marzo
 10 aprile
+20 gennaio
 27 settembre
 15 giugno
 30 agosto
@@ -1149,23 +1139,20 @@ Laos
 24 luglio
 9 settembre
 15 ottobre
-23 marzo
-6 gennaio
-23 novembre
-30 ottobre
-28 dicembre
-24 ottobre
-6 novembre
-26 novembre
 
 Entrata in vigore
 
+2013
+2012
+2010
+2008
 2005
 2007
 2006
 2005
 2007
 2009
+2013
 2013
 2005
 2006
@@ -1184,6 +1171,7 @@ Entrata in vigore
 2011
 2008
 2013
+2016
 2010
 2004
 2007
@@ -1197,21 +1185,18 @@ Entrata in vigore
 2006
 2005
 2007
-2006
-2010
-2005
-2007
-2011
-2007
-2006
-2009
 
+20 febbraio
+16 ottobre
+28 dicembre
+21 febbraio
 20 aprile
 23 maggio
 13 ottobre
 20 aprile
 29 agosto
 30 gennaio
+17 dicembre
 17 dicembre
 20 aprile
 2 gennaio
@@ -1230,6 +1215,7 @@ Entrata in vigore
 26 agosto
 8 giugno
 10 luglio
+20 aprile
 27 dicembre
 20 aprile
 30 novembre
@@ -1243,21 +1229,18 @@ Entrata in vigore
 24 ottobre
 20 aprile
 15 gennaio
-23 giugno
-6 aprile
-20 aprile
-30 gennaio
-28 marzo
-24 gennaio
-6 febbraio
-26 febbraio
 
+2013
+2012
+2010
+2009
 2006
 2007
 2006
 2006
 2007
 2010
+2013
 2013
 2006
 2007
@@ -1276,6 +1259,7 @@ Entrata in vigore
 2011
 2008
 2013
+2016
 2010
 2006
 2007
@@ -1289,14 +1273,7 @@ Entrata in vigore
 2006
 2006
 2008
-2006
-2010
-2006
-2008
-2012
-2008
-2007
-2010
+
 17
 
 0.440.6
@@ -1307,6 +1284,16 @@ Stati partecipanti
 
 Ratifica
 
+Iran
+Iraq
+Irlanda
+Islanda
+Italia
+Kazakistan
+Kenya
+Kirghizistan
+Kuwait
+Laos
 Lesotho
 Lettonia
 Libano
@@ -1318,6 +1305,7 @@ Malawi
 Malaysia*
 Mali
 Marocco
+Marshall, Isole
 Mauritania
 Maurizio
 Messico
@@ -1327,6 +1315,7 @@ Monaco
 Mongolia
 Montenegro
 Mozambico
+Myanmar
 Namibia
 Nauru
 Nepal
@@ -1339,20 +1328,18 @@ Paesi Bassi
 Aruba
 Parte caraibica (Bonaire,
 Sant’Eustachio e Saba)
-Pakistan
-Palau
-Palestina
-Panama
-Papua Nuova Guinea
-Paraguay
-Perù
-Polonia
-Portogallo
-Qatar
-Rep. Centrafricana
-Romania
-Ruanda
+Sint Maarten
 
+23 marzo
+6 gennaio
+22 dicembre
+23 novembre
+30 ottobre
+28 dicembre
+24 ottobre
+6 novembre
+9 aprile
+26 novembre
 29 luglio
 14 gennaio
 8 gennaio
@@ -1364,6 +1351,7 @@ Ruanda
 23 luglio
 3 giugno
 6 luglio
+14 aprile
 15 novembre
 4 giugno
 14 dicembre
@@ -1373,6 +1361,7 @@ Ruanda
 29 giugno
 14 settembre
 18 ottobre
+7 maggio
 19 settembre
 1° marzo
 15 giugno
@@ -1384,6 +1373,16 @@ Ruanda
 15 maggio
 15 maggio
 
+2006
+2010
+2015
+2005
+2007
+2011
+2007
+2006
+2015
+2009
 2008
 2005
 2007
@@ -1395,6 +1394,7 @@ Ruanda
 2013
 2005
 2006
+2015
 2006
 2004
 2005
@@ -1404,6 +1404,7 @@ Ruanda
 2005
 2009
 2007
+2014
 2007
 2013
 2010
@@ -1415,6 +1416,16 @@ Ruanda
 2012
 2012
 
+23 giugno
+6 aprile
+22 marzo
+20 aprile
+30 gennaio
+28 marzo
+24 gennaio
+6 febbraio
+9 luglio
+26 febbraio
 29 ottobre
 20 aprile
 8 aprile
@@ -1426,6 +1437,7 @@ Ruanda
 23 ottobre
 20 aprile
 6 ottobre
+14 luglio
 15 febbraio
 20 aprile
 20 aprile
@@ -1435,6 +1447,7 @@ Ruanda
 20 aprile
 14 dicembre
 18 gennaio
+7 agosto
 19 dicembre
 1° giugno
 15 settembre
@@ -1446,6 +1459,16 @@ Ruanda
 15 agosto
 15 agosto
 
+2006
+2010
+2016
+2006
+2008
+2012
+2008
+2007
+2015
+2010
 2008
 2006
 2007
@@ -1457,6 +1480,7 @@ Ruanda
 2013
 2006
 2006
+2015
 2007
 2006
 2006
@@ -1466,6 +1490,7 @@ Ruanda
 2006
 2009
 2008
+2014
 2007
 2013
 2010
@@ -1478,64 +1503,16 @@ Ruanda
 2012
 
 15 maggio
-7 ottobre
-2 novembre
-8 dicembre
-20 agosto
-12 settembre
-14 settembre
-23 settembre
-16 maggio
 21 maggio
-1° settembre
-7 dicembre
-20 gennaio
-21 gennaio
 
 2012
-2005
-2011
-2011
-2004
-2008
-2006
-2005
-2011
-2008
-2008
-2004
-2006
-2013
+2014
 
 15 agosto
-20 aprile
-2 febbraio
-8 marzo
-20 aprile
-12 dicembre
-14 dicembre
-20 aprile
-16 agosto
-21 agosto
-1° dicembre
-20 aprile
-20 aprile
-21 aprile
+21 maggio
 
 2012
-2006
-2012
-2012
-2006
-2008
-2006
-2006
-2011
-2008
-2008
-2006
-2006
-2013
+2014
 
 18
 
@@ -1549,6 +1526,19 @@ Stati partecipanti
 
 Ratifica
 
+Pakistan
+Palau
+Palestina
+Panama
+Papua Nuova Guinea
+Paraguay
+Perù
+Polonia
+Portogallo
+Qatar
+Rep. Centrafricana
+Romania
+Ruanda
 Saint Lucia
 Saint Vincent e Grenadine
 Samoa
@@ -1581,10 +1571,20 @@ Uzbekistan
 Vanuatu
 Venezuela
 Vietnam
-Yemen
-Zambia
-Zimbabwe
 
+7 ottobre
+2 novembre
+8 dicembre
+20 agosto
+12 settembre
+14 settembre
+23 settembre
+16 maggio
+21 maggio
+1° settembre
+7 dicembre
+20 gennaio
+21 gennaio
 1° febbraio
 25 settembre
 13 novembre
@@ -1617,12 +1617,22 @@ Zimbabwe
 22 settembre
 12 aprile
 20 settembre
-8 ottobre
-10 maggio
-30 maggio
 
 Entrata in vigore
 
+2005
+2011
+2011
+2004
+2008
+2006
+2005
+2011
+2008
+2008
+2004
+2006
+2013
 2007
 2009
 2013
@@ -1655,10 +1665,20 @@ Entrata in vigore
 2010
 2007
 2005
-2007
-2006
-2006
 
+20 aprile
+2 febbraio
+8 marzo
+20 aprile
+12 dicembre
+14 dicembre
+20 aprile
+16 agosto
+21 agosto
+1° dicembre
+20 aprile
+20 aprile
+21 aprile
 1° maggio
 25 dicembre
 13 febbraio
@@ -1691,10 +1711,20 @@ Entrata in vigore
 22 dicembre
 12 luglio
 20 aprile
-8 gennaio
-10 agosto
-30 agosto
 
+2006
+2012
+2012
+2006
+2008
+2006
+2006
+2011
+2008
+2008
+2006
+2006
+2013
 2007
 2009
 2014
@@ -1727,22 +1757,44 @@ Entrata in vigore
 2010
 2007
 2006
+19
+
+0.440.6
+
+Arti. Cultura
+
+Stati partecipanti
+
+Ratifica
+
+Yemen
+Zambia
+Zimbabwe
+
+8 ottobre
+10 maggio
+30 maggio
+
+Entrata in vigore
+
+2007
+2006
+2006
+
+8 gennaio
+10 agosto
+30 agosto
+
 2008
 2006
 2006
 
 * Riserve e dichiarazioni.
-Le riserve e le dichiarazioni non sono pubblicate nella RU. Il testo, in francese e inglese, può
-essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite per l’educazione,
-la scienza e la cultura (UNESCO): www.unesco.org/new/fr/unesco/resources/publications/
-oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione
-Trattati internazionali, 3003 Berna.
-a La Conv. non si applica alle Isole Faeroer.
-
-19
-
-0.440.6
+Le riserve e le dichiarazioni non sono pubblicate nella RU. Il testo, in francese e inglese,
+può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite per
+l’educazione, la scienza e la cultura (UNESCO):
+www.unesco.org/new/fr/unesco/resources/publications/ oppure ottenuto presso la Direzione
+del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
+a La Conv. non si applica alle Isole Faeröer.
 
 20
-
-Arti. Cultura
