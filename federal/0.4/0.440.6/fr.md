@@ -4,8 +4,8 @@ sr: "0.440.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/674"
 title: "Convention du 17 octobre 2003 pour la sauvegarde du patrimoine culturel immatériel"
 lang: "fr"
-version: "2014-06-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/674/20140604/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-674-20140604-fr-pdf-a.pdf"
+version: "2016-02-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/674/20160209/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-674-20160209-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,9 +20,9 @@ Approuvée par l'Assemblée fédérale le 20 mars 20081
 Instrument de ratification déposé par la Suisse le 16 juillet 2008
 Entrée en vigueur pour la Suisse le 16 octobre 2008
 
-(Etat le 4
+(Etat le 9
 
-juin 2014)
+février 2016)
 
 La Conférence générale de l’Organisation des Nations Unies pour l’éducation,
 la science et la culture,
@@ -157,9 +157,8 @@ e)
 
 les savoir-faire liés à l’artisanat traditionnel.
 
-3. On entend par «sauvegarde» les mesures visant à assurer la viabilité du patrimoine culturel immatériel, y compris l’identification, la documentation, la recherche, la
-préservation, la protection, la promotion, la mise en valeur, la transmission, essentiellement par l’éducation formelle et non formelle, ainsi que la revitalisation des
-différents aspects de ce patrimoine.
+3. On entend par «sauvegarde» les mesures visant à assurer la viabilité du patrimoine culturel immatériel, y compris l’identification, la documentation, la recherche, la préservation, la protection, la promotion, la mise en valeur, la transmission, essentiellement par l’éducation formelle et non formelle, ainsi que la
+revitalisation des différents aspects de ce patrimoine.
 4. On entend par «Etats parties» les Etats qui sont liés par la présente Convention et
 entre lesquels celle-ci est en vigueur.
 5. La présente Convention s’applique mutatis mutandis aux territoires visés à
@@ -204,10 +203,9 @@ Art. 5
 Comité intergouvernemental de sauvegarde du patrimoine
 culturel immatériel
 
-1. Il est institué auprès de l’UNESCO un Comité intergouvernemental de sauvegarde du patrimoine culturel immatériel, ci-après dénommé «le Comité». Il est composé
-de représentants de 18 Etats parties, élus par les Etats parties réunis en Assemblée
-générale dès que la présente Convention entrera en vigueur conformément à l’art.
-34.
+1. Il est institué auprès de l’UNESCO un Comité intergouvernemental de sauvegarde du patrimoine culturel immatériel, ci-après dénommé «le Comité». Il est
+composé de représentants de 18 Etats parties, élus par les Etats parties réunis en
+Assemblée générale dès que la présente Convention entrera en vigueur conformément à l’art. 34.
 2. Le nombre des Etats membres du Comité sera porté à 24 dès lors que le nombre
 d’Etats parties à la Convention atteindra 50.
 Art. 6
@@ -270,9 +268,8 @@ un résumé à l’intention de l’Assemblée générale;
 
 g)
 
-examiner les demandes présentées par les Etats parties et décider, en
-conformité avec les critères objectifs de sélection établis par lui et approuvés
-par l’Assemblée générale:
+examiner les demandes présentées par les Etats parties et décider, en conformité avec les critères objectifs de sélection établis par lui et approuvés par
+l’Assemblée générale:
 i) des inscriptions sur les listes et des propositions mentionnées aux
 art. 16, 17 et 18,
 ii) de l’octroi de l’assistance internationale conformément à l’art. 22.
@@ -302,8 +299,8 @@ Arts. Culture
 Accréditation des organisations consultatives
 
 1. Le Comité propose à l’Assemblée générale l’accréditation d’organisations non
-gouvernementales possédant des compétences avérées dans le domaine du patrimoine culturel immatériel. Ces organisations auront des fonctions consultatives auprès
-du Comité.
+gouvernementales possédant des compétences avérées dans le domaine du patrimoine culturel immatériel. Ces organisations auront des fonctions consultatives
+auprès du Comité.
 2. Le Comité propose également à l’Assemblée générale les critères et modalités de
 cette accréditation.
 Art. 10
@@ -368,8 +365,7 @@ de désigner ou d’établir un ou plusieurs organismes compétents pour la sauv
 c)
 
 d’encourager des études scientifiques, techniques et artistiques ainsi que des
-méthodologies de recherche pour une sauvegarde efficace du patrimoine
-culturel immatériel, en particulier du patrimoine culturel immatériel en danger;
+méthodologies de recherche pour une sauvegarde efficace du patrimoine culturel immatériel, en particulier du patrimoine culturel immatériel en danger;
 
 d)
 
@@ -407,8 +403,7 @@ de maintenir le public informé des menaces qui pèsent sur ce patrimoine ainsi 
 c)
 
 de promouvoir l’éducation à la protection des espaces naturels et des lieux
-de mémoire dont l’existence est nécessaire à l’expression du patrimoine
-culturel immatériel.
+de mémoire dont l’existence est nécessaire à l’expression du patrimoine culturel immatériel.
 
 Art. 15
 
@@ -481,8 +476,8 @@ particulier l’échange d’informations et d’expériences, des initiatives c
 que la mise en place d’un mécanisme d’assistance aux Etats parties dans leurs efforts
 pour sauvegarder le patrimoine culturel immatériel.
 2. Sans préjudice des dispositions de leur législation nationale et de leurs droit et
-pratiques coutumiers, les Etats parties reconnaissent que la sauvegarde du patrimoine culturel immatériel est dans l’intérêt général de l’humanité et s’engagent, à cette
-fin, à coopérer aux niveaux bilatéral, sous-régional, régional et international.
+pratiques coutumiers, les Etats parties reconnaissent que la sauvegarde du patrimoine culturel immatériel est dans l’intérêt général de l’humanité et s’engagent, à
+cette fin, à coopérer aux niveaux bilatéral, sous-régional, régional et international.
 Art. 20
 
 Objectifs de l’assistance internationale
@@ -545,7 +540,8 @@ Art. 22
 
 Conditions de l’assistance internationale
 
-1. Le Comité établit la procédure d’examen des demandes d’assistance internationale et précise les éléments de la demande tels que les mesures envisagées, les interventions nécessaires et l’évaluation de leur coût.
+1. Le Comité établit la procédure d’examen des demandes d’assistance internationale et précise les éléments de la demande tels que les mesures envisagées, les
+interventions nécessaires et l’évaluation de leur coût.
 9
 
 0.440.6
@@ -655,9 +651,8 @@ déclaration visée au par. 2 du présent article, doivent être versées sur un
 régulière, au moins tous les deux ans, et devraient se rapprocher le plus possible des
 contributions qu’ils auraient dû verser s’ils avaient été liés par les dispositions du
 par. 1 du présent article.
-5. Tout Etat partie à la présente Convention, en retard dans le paiement de sa
-contribution obligatoire ou volontaire au titre de l’année en cours et de l’année civile
-qui l’a immédiatement précédée, n’est pas éligible au Comité, cette disposition ne
+5. Tout Etat partie à la présente Convention, en retard dans le paiement de sa contribution obligatoire ou volontaire au titre de l’année en cours et de l’année civile qui
+l’a immédiatement précédée, n’est pas éligible au Comité, cette disposition ne
 s’appliquant pas lors de la première élection. Le mandat d’un tel Etat qui est déjà
 membre du Comité prendra fin au moment de toute élection prévue à l’art. 6 de la
 présente Convention.
@@ -853,7 +848,7 @@ RS 0.120
 
 Arts. Culture
 
-Champ d’application le 4 juin 20146
+Champ d’application le 9 février 20166
 Etats parties
 
 Ratification
@@ -888,6 +883,7 @@ Burkina Faso
 Burundi
 Cambodge
 Cameroun
+Cap-Vert
 Chili
 Chine
 Hong Kong
@@ -897,7 +893,6 @@ Congo (Kinshasa)
 Chypre
 Colombie*
 Corée (Nord)
-Corée (Sud)
 
 30 mars
 4 juin
@@ -929,6 +924,7 @@ Corée (Sud)
 25 août
 13 juin
 9 octobre
+6 janvier
 10 décembre
 2 décembre
 6 janvier
@@ -938,7 +934,6 @@ Corée (Sud)
 24 février
 19 mars
 21 novembre
-9 février
 
 6
 
@@ -976,6 +971,7 @@ Entrée en vigueur
 2006
 2006
 2012
+2016
 2008
 2004
 2005
@@ -985,7 +981,6 @@ Entrée en vigueur
 2006
 2008
 2008
-2005
 
 30 septembre
 4 juillet
@@ -1017,6 +1012,7 @@ Entrée en vigueur
 25 novembre
 13 septembre
 9 janvier
+6 avril
 10 mars
 20 avril
 20 avril
@@ -1026,7 +1022,6 @@ Entrée en vigueur
 24 mai
 19 juin
 21 février
-20 avril
 
 2009
 2006
@@ -1058,6 +1053,7 @@ Entrée en vigueur
 2006
 2006
 2013
+2016
 2009
 2006
 2006
@@ -1067,9 +1063,8 @@ Entrée en vigueur
 2006
 2008
 2009
-2006
 
-RO 2008 4816, 2010 89 3527, 2012 107, 2013 2085, 2014 1421.
+RO 2008 4816, 2010 89 3527, 2012 107, 2013 2085, 2014 1421, 2016 533.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
@@ -1081,12 +1076,14 @@ Etats parties
 
 Ratification
 
+Corée (Sud)
 Costa Rica
 Côte d’Ivoire
 Croatie
 Cuba
-Danemarka
+Danemark a
 Groenland
+Iles Féroé
 Djibouti
 Dominique
 Egypte
@@ -1103,6 +1100,7 @@ France
 Gabon
 Gambie
 Géorgie
+Ghana
 Grèce
 Grenade
 Guatemala
@@ -1111,10 +1109,12 @@ Guinée équatoriale
 Haïti
 Honduras
 Hongrie
+Iles Marshall
 Inde
 Indonésie*
 Iran
 Iraq
+Irlande
 Islande
 Italie
 Japon
@@ -1122,16 +1122,14 @@ Jamaïque
 Jordanie
 Kazakhstan
 Kenya
-Kirghizistan
-Laos
-Lesotho
-Lettonie
 
+9 février
 23 février
 13 juillet
 28 juillet
 29 mai
 30 octobre
+17 décembre
 17 décembre
 30 août
 5 septembre
@@ -1149,6 +1147,7 @@ Lettonie
 18 juin
 26 mai
 18 mars
+20 janvier
 3 janvier
 15 janvier
 25 octobre
@@ -1157,10 +1156,12 @@ Lettonie
 17 septembre
 24 juillet
 17 mars
+14 avril
 9 septembre
 15 octobre
 23 mars
 6 janvier
+22 décembre
 23 novembre
 30 octobre
 15 juin
@@ -1168,18 +1169,16 @@ Lettonie
 24 mars
 28 décembre
 24 octobre
-6 novembre
-26 novembre
-29 juillet
-14 janvier
 
 Entrée en vigueur
 
+2005
 2007
 2006
 2005
 2007
 2009
+2013
 2013
 2007
 2005
@@ -1197,6 +1196,7 @@ Entrée en vigueur
 2004
 2011
 2008
+2016
 2007
 2009
 2006
@@ -1205,10 +1205,12 @@ Entrée en vigueur
 2009
 2006
 2006
+2015
 2005
 2007
 2006
 2010
+2015
 2005
 2007
 2004
@@ -1216,16 +1218,14 @@ Entrée en vigueur
 2006
 2011
 2007
-2006
-2009
-2008
-2005
 
+20 avril
 23 mai
 13 octobre
 20 avril
 29 août
 30 janvier
+17 décembre
 17 décembre
 30 novembre
 20 avril
@@ -1243,6 +1243,7 @@ Entrée en vigueur
 20 avril
 26 août
 8 juin
+20 avril
 3 avril
 15 avril
 25 janvier
@@ -1251,10 +1252,12 @@ Entrée en vigueur
 17 décembre
 24 octobre
 17 juin
+14 juillet
 20 avril
 15 janvier
 23 juin
 6 avril
+22 mars
 20 avril
 30 janvier
 20 avril
@@ -1262,16 +1265,14 @@ Entrée en vigueur
 24 juin
 28 mars
 24 janvier
-6 février
-26 février
-29 octobre
-20 avril
 
+2006
 2007
 2006
 2006
 2007
 2010
+2013
 2013
 2007
 2006
@@ -1289,6 +1290,7 @@ Entrée en vigueur
 2006
 2011
 2008
+2016
 2007
 2009
 2007
@@ -1297,10 +1299,12 @@ Entrée en vigueur
 2009
 2006
 2006
+2015
 2006
 2008
 2006
 2010
+2016
 2006
 2008
 2006
@@ -1308,10 +1312,6 @@ Entrée en vigueur
 2006
 2012
 2008
-2007
-2010
-2008
-2006
 17
 
 0.440.6
@@ -1322,6 +1322,11 @@ Etats parties
 
 Ratification
 
+Kirghizistan
+Koweït
+Laos
+Lesotho
+Lettonie
 Liban
 Lituanie
 Luxembourg
@@ -1340,6 +1345,7 @@ Monaco
 Mongolie
 Monténégro
 Mozambique
+Myanmar
 Namibie
 Nauru
 Népal
@@ -1360,14 +1366,14 @@ Pays-Bas
 Aruba
 Partie caraïbe (Bonaire,
 Sint Eustatius et Saba)
+Sint Maarten
 Pérou
-Philippines
-Pologne
-Portugal
-Qatar
-République centrafricaine
-République dominicaine
 
+6 novembre
+9 avril
+26 novembre
+29 juillet
+14 janvier
 8 janvier
 21 janvier
 31 janvier
@@ -1386,6 +1392,7 @@ République dominicaine
 29 juin
 14 septembre
 18 octobre
+7 mai
 19 septembre
 1er mars
 15 juin
@@ -1405,6 +1412,11 @@ République dominicaine
 15 mai
 15 mai
 
+2006
+2015
+2009
+2008
+2005
 2007
 2005
 2006
@@ -1423,6 +1435,7 @@ République dominicaine
 2005
 2009
 2007
+2014
 2007
 2013
 2010
@@ -1442,6 +1455,11 @@ République dominicaine
 2012
 2012
 
+6 février
+9 juillet
+26 février
+29 octobre
+20 avril
 8 avril
 20 avril
 30 avril
@@ -1460,6 +1478,7 @@ République dominicaine
 20 avril
 14 décembre
 18 janvier
+7 août
 19 décembre
 1er juin
 15 septembre
@@ -1480,6 +1499,11 @@ République dominicaine
 15 août
 
 2007
+2015
+2010
+2008
+2006
+2007
 2006
 2006
 2006
@@ -1497,6 +1521,7 @@ République dominicaine
 2006
 2009
 2008
+2014
 2007
 2013
 2010
@@ -1517,40 +1542,20 @@ République dominicaine
 2012
 
 15 mai
-23 septembre
-18 août
-16 mai
 21 mai
-1er septembre
-7 décembre
-2 octobre
+23 septembre
 
 2012
+2014
 2005
-2006
-2011
-2008
-2008
-2004
-2006
 
 15 août
+21 mai
 20 avril
-18 novembre
-16 août
-21 août
-1er décembre
-20 avril
-2 janvier
 
 2012
+2014
 2006
-2006
-2011
-2008
-2008
-2006
-2007
 
 18
 
@@ -1564,6 +1569,18 @@ Etats parties
 
 Ratification
 
+Philippines
+18 août
+Pologne
+16 mai
+Portugal
+21 mai
+Qatar
+1er septembre
+République centrafricaine
+7 décembre
+République dominicaine
+2 octobre
 République tchèque
 18 février
 Roumanie
@@ -1631,14 +1648,15 @@ Yémen
 8 octobre
 Zambie
 10 mai
-Zimbabwe
-30 mai
-*
-
-a
 
 Entrée en vigueur
 
+2006
+2011
+2008
+2008
+2004
+2006
 2009
 2006
 2013
@@ -1673,8 +1691,13 @@ Entrée en vigueur
 2005
 2007
 2006
-2006
 
+18 novembre
+16 août
+21 août
+1er décembre
+20 avril
+2 janvier
 18 mai
 20 avril
 21 avril
@@ -1709,8 +1732,13 @@ Entrée en vigueur
 20 avril
 8 janvier
 10 août
-30 août
 
+2006
+2011
+2008
+2008
+2006
+2007
 2009
 2006
 2013
@@ -1745,20 +1773,35 @@ Entrée en vigueur
 2006
 2008
 2006
-2006
-
-Réserves et déclarations.
-Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en
-anglais peuvent être consultés à l’adresse du site Internet de l’Organisation des Nations
-Unies pour l’éducation, la science et la culture (UNESCO):
-www.unesco.org/new/fr/unesco/resources/publications/ ou obtenus à la Direction du droit
-international public (DDIP), Section des traités internationaux, 3003 Berne.
-La convention ne s’applique pas aux Iles Féroé.
 
 19
 
 0.440.6
 
-20
-
 Arts. Culture
+
+Etats parties
+
+Ratification
+
+Zimbabwe
+
+30 mai
+
+Entrée en vigueur
+
+2006
+
+30 août
+
+2006
+
+* Réserves et déclarations.
+Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais
+peuvent être consultés à l’adresse du site Internet de l’Organisation des Nations Unies pour
+l’éducation, la science et la culture (UNESCO):
+www.unesco.org/new/fr/unesco/resources/publications ou obtenus à la Direction du droit
+international public (DDIP), Section des traités internationaux, 3003 Berne.
+a La convention ne s’applique pas aux Iles Féroé.
+
+20

@@ -4,8 +4,8 @@ sr: "0.440.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/674"
 title: "Übereinkommen vom 17. Oktober 2003 zur Bewahrung des immateriellen Kulturerbes"
 lang: "de"
-version: "2014-06-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/674/20140604/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-674-20140604-de-pdf-a.pdf"
+version: "2016-02-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/674/20160209/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-674-20160209-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 20. März 20082
 Schweizerische Ratifikationsurkunde hinterlegt am 16. Juli 2008
 In Kraft getreten für die Schweiz am 16. Oktober 2008
 
-(Stand am 4. Juni 2014)
+(Stand am 9. Februar 2016)
 
 Die Generalkonferenz der Organisation der Vereinten Nationen für Bildung,
 Wissenschaft und Kultur,
@@ -321,8 +321,7 @@ befindlichen immateriellen Kulturerbes zu ergreifen;
 b)
 
 als Teil der in Artikel 2 Absatz 3 angeführten Massnahmen zur Bewahrung
-die verschiedenen Elemente des immateriellen Kulturerbes, die sich in seinem Hoheitsgebiet befinden, unter Beteiligung der relevanten Gemeinschaften, Gruppen und Nichtregierungsorganisationen zu identifizieren und zu
-bestimmen.
+die verschiedenen Elemente des immateriellen Kulturerbes, die sich in seinem Hoheitsgebiet befinden, unter Beteiligung der relevanten Gemeinschaften, Gruppen und Nichtregierungsorganisationen zu identifizieren und zu bestimmen.
 
 Art. 12
 
@@ -851,7 +850,7 @@ SR 0.120
 
 Bewahrung des immateriellen Kulturerbes. Übereink.
 
-Geltungsbereich am 4. Juni 20147
+Geltungsbereich am 9. Februar 20167
 Vertragsstaaten
 
 Ratifikation
@@ -892,12 +891,12 @@ Hongkong
 Costa Rica
 Côte d’Ivoire
 Dänemarka
+Färöer
 Grönland
 Deutschland
 Dominica
 Dominikanische Republik
 Dschibuti
-Ecuador
 
 30. März
 2009
@@ -964,6 +963,7 @@ Ecuador
 30. Oktober
 2009
 17. Dezember 2013
+17. Dezember 2013
 10. April
 2013
 5. September 2005
@@ -971,8 +971,6 @@ Ecuador
 2006
 30. August
 2007
-13. Februar
-2008
 
 30. September 2009
 20. April
@@ -1037,6 +1035,7 @@ Ecuador
 30. Januar
 2010
 17. Dezember 2013
+17. Dezember 2013
 10. Juli
 2013
 20. April
@@ -1044,12 +1043,10 @@ Ecuador
 2. Januar
 2007
 30. November 2007
-13. Mai
-2008
 
 7
 
-AS 2008 4801, 2010 89 3527, 2012 107, 2013 2085 und 2014 1421.
+AS 2008 4801, 2010 89 3527, 2012 107, 2013 2085, 2014 1421 und 2016 533.
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
 EDA (www.eda.admin.ch/vertraege).
 
@@ -1065,6 +1062,7 @@ Ratifikation
 
 Inkrafttreten
 
+Ecuador
 El Salvador
 Eritrea
 Estland
@@ -1074,6 +1072,7 @@ Frankreich
 Gabun
 Gambia
 Georgien
+Ghana
 Grenada
 Griechenland
 Guatemala
@@ -1084,6 +1083,7 @@ Indien
 Indonesien*
 Irak
 Iran
+Irland
 Island
 Italien
 Jamaika
@@ -1092,6 +1092,7 @@ Jemen
 Jordanien
 Kambodscha
 Kamerun
+Kap Verde
 Kasachstan
 Katar
 Kenia
@@ -1104,13 +1105,10 @@ Korea (Nord-)
 Korea (Süd-)
 Kroatien
 Kuba
-Laos
-Lesotho
-Lettland
-Libanon
-Litauen
-Luxemburg
+Kuwait
 
+13. Februar
+2008
 13. September 2012
 7. Oktober
 2010
@@ -1128,6 +1126,8 @@ Luxemburg
 2011
 18. März
 2008
+20. Januar
+2016
 15. Januar
 2009
 3. Januar
@@ -1146,6 +1146,7 @@ Luxemburg
 2010
 23. März
 2006
+22. Dezember 2015
 23. November 2005
 30. Oktober
 2007
@@ -1160,6 +1161,8 @@ Luxemburg
 2006
 9. Oktober
 2012
+6. Januar
+2016
 28. Dezember 2011
 1. September 2008
 24. Oktober
@@ -1178,18 +1181,11 @@ Luxemburg
 2005
 29. Mai
 2007
-26. November 2009
-29. Juli
-2008
-14. Januar
-2005
-8. Januar
-2007
-21. Januar
-2005
-31. Januar
-2006
+9. April
+2015
 
+13. Mai
+2008
 13. Dezember 2012
 7. Januar
 2011
@@ -1207,6 +1203,8 @@ Luxemburg
 2011
 8. Juni
 2008
+20. April
+2016
 15. April
 2009
 3. April
@@ -1226,6 +1224,8 @@ Luxemburg
 2010
 23. Juni
 2006
+22. März
+2016
 20. April
 2006
 30. Januar
@@ -1240,6 +1240,8 @@ Luxemburg
 13. September 2006
 9. Januar
 2013
+6. April
+2016
 28. März
 2012
 1. Dezember 2008
@@ -1262,18 +1264,8 @@ Luxemburg
 2006
 29. August
 2007
-26. Februar
-2010
-29. Oktober
-2008
-20. April
-2006
-8. April
-2007
-20. April
-2006
-30. April
-2006
+9. Juli
+2015
 
 18
 
@@ -1287,11 +1279,18 @@ Ratifikation
 
 Inkrafttreten
 
+Laos
+Lesotho
+Lettland
+Libanon
+Litauen
+Luxemburg
 Madagaskar
 Malawi
 Malaysia*
 Mali
 Marokko
+Marshallinseln
 Mauretanien
 Mauritius
 Mazedonien
@@ -1302,6 +1301,7 @@ Monaco
 Mongolei
 Montenegro
 Mosambik
+Myanmar
 Namibia
 Nauru
 Nepal
@@ -1310,6 +1310,7 @@ Niederlande
 Aruba
 Karibische Gebiete (Bonaire,
 Sint Eustatius und Saba)
+Sint Maarten
 Niger
 Nigeria
 Norwegen
@@ -1323,16 +1324,18 @@ Papua-Neuguinea
 Paraguay
 Peru
 Philippinen
-Polen
-Portugal
-Ruanda
-Rumänien
-Sambia
-Samoa
-São Tomé und Príncipe
-Saudi-Arabien*
-Schweden
 
+26. November 2009
+29. Juli
+2008
+14. Januar
+2005
+8. Januar
+2007
+21. Januar
+2005
+31. Januar
+2006
 31. März
 2006
 16. März
@@ -1343,6 +1346,8 @@ Schweden
 2005
 6. Juli
 2006
+14. April
+2015
 15. November 2006
 4. Juni
 2004
@@ -1360,6 +1365,8 @@ Schweden
 14. September 2009
 18. Oktober
 2007
+7. Mai
+2014
 19. September 2007
 1. März
 2013
@@ -1372,6 +1379,18 @@ Schweden
 15. Mai
 2012
 
+26. Februar
+2010
+29. Oktober
+2008
+20. April
+2006
+8. April
+2007
+20. April
+2006
+30. April
+2006
 30. Juni
 2006
 16. Juni
@@ -1382,6 +1401,8 @@ Schweden
 2006
 6. Oktober
 2006
+14. Juli
+2015
 15. Februar
 2007
 20. April
@@ -1399,6 +1420,8 @@ Schweden
 14. Dezember 2009
 18. Januar
 2008
+7. August
+2014
 19. Dezember 2007
 1. Juni
 2013
@@ -1412,6 +1435,8 @@ Schweden
 
 15. Mai
 2012
+21. Mai
+2014
 27. April
 2007
 21. Oktober
@@ -1433,26 +1458,11 @@ Schweden
 23. September 2005
 18. August
 2006
-16. Mai
-2011
-21. Mai
-2008
-21. Januar
-2013
-20. Januar
-2006
-10. Mai
-2006
-13. November 2013
-25. Juli
-2006
-10. Januar
-2008
-26. Januar
-2011
 
 15. August
 2012
+21. Mai
+2014
 27. Mai
 2007
 20. April
@@ -1476,24 +1486,6 @@ Schweden
 20. April
 2006
 18. November 2006
-16. August
-2011
-21. August
-2008
-21. April
-2013
-20. April
-2006
-10. August
-2006
-13. Februar
-2014
-25. Oktober
-2006
-10. April
-2008
-26. April
-2011
 19
 
 0.440.6
@@ -1506,6 +1498,15 @@ Ratifikation
 
 Inkrafttreten
 
+Polen
+Portugal
+Ruanda
+Rumänien
+Sambia
+Samoa
+São Tomé und Príncipe
+Saudi-Arabien*
+Schweden
 Schweiz
 Senegal
 Serbien
@@ -1539,9 +1540,24 @@ Vanuatu
 Venezuela
 Vereinigte Arabische Emirate
 Vietnam
-Zentralafrikanische Republik
-Zypern
 
+16. Mai
+2011
+21. Mai
+2008
+21. Januar
+2013
+20. Januar
+2006
+10. Mai
+2006
+13. November 2013
+25. Juli
+2006
+10. Januar
+2008
+26. Januar
+2011
 16. Juli
 2008
 5. Januar
@@ -1602,10 +1618,25 @@ Zypern
 2. Mai
 2005
 20. September 2005
-7. Dezember 2004
-24. Februar
-2006
 
+16. August
+2011
+21. August
+2008
+21. April
+2013
+20. April
+2006
+10. August
+2006
+13. Februar
+2014
+25. Oktober
+2006
+10. April
+2008
+26. April
+2011
 16. Oktober
 2008
 20. April
@@ -1665,20 +1696,44 @@ Zypern
 2006
 20. April
 2006
-20. April
-2006
-24. Mai
-2006
-
-*
-
-a
 
 20
 
-Vorbehalte und Erklärungen
-Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internet-Seite der Organisation der Vereinten
-Nationen für Bildung, Wissenschaft und Kultur (UNESCO):
+0.440.6
+
+Bewahrung des immateriellen Kulturerbes. Übereink.
+
+Vertragsstaaten
+
+Ratifikation
+
+Inkrafttreten
+
+Zentralafrikanische Republik
+Zypern
+
+7. Dezember 2004
+24. Februar
+2006
+
+20. April
+24. Mai
+
+2006
+2006
+
+* Vorbehalte und Erklärungen.
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
+und englischen Texte können auf der Internetseite der Organisation der Vereinten Nationen
+für Bildung, Wissenschaft und Kultur (UNESCO):
 www.unesco.org/new/fr/unesco/resources/publications/ eingesehen oder bei der Direktion
 für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.
-Das Übereinkommen gilt nicht für die Färöer.
+a Das Übereinkommen gilt nicht für die Färöer.
+
+21
+
+0.440.6
+
+22
+
+Kunst. Kultur
