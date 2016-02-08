@@ -4,14 +4,14 @@ sr: "0.747.305.151"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/417"
 title: "Accord du 28 juillet 1994 relatif à l'application de la partie XI de la Convention des Nations Unies sur le droit de la mer du 10 décembre 1982 (avec annexe)"
 lang: "fr"
-version: "2011-10-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/417/20111006/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-417-20111006-fr-pdf-a.pdf"
+version: "2016-02-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/417/20160209/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-417-20160209-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
-0.747.305.151
-
 Texte original
+
+0.747.305.151
 
 Accord
 relatif à l’application de la partie XI de la
@@ -22,11 +22,12 @@ Approuvé par l’Assemblée fédérale le 19 décembre 20081
 Instrument de ratification déposé par la Suisse le 1er mai 2009
 Entré en vigueur pour la Suisse le 31 mai 2009
 
-(Etat le 6 octobre 2011)
+(Etat le 9 février 2016)
 
 Les Etats Parties au présent Accord,
 reconnaissant que la Convention des Nations Unies sur le droit de la mer du
-10 décembre 19822 (ci-après dénommée «la Convention») constitue une contribution importante au maintien de la paix, à la justice et au progrès pour tous les peuples du monde,
+10 décembre 19822 (ci-après dénommée «la Convention») constitue une contribution importante au maintien de la paix, à la justice et au progrès pour tous les
+peuples du monde,
 réaffirmant que les fonds marins et leur sous-sol au-delà des limites de la juridiction
 nationale (ci-après dénommés «la Zone»), et les ressources de la Zone, sont le
 patrimoine commun de l’humanité,
@@ -41,12 +42,7 @@ désireux de faciliter une participation universelle à la Convention,
 considérant que le meilleur moyen d’atteindre cet objectif est de conclure un accord
 relatif à l’application de la partie XI,
 sont convenus de ce qui suit:
-Art. 1
 
-Application de la partie XI
-
-1. Les Etats Parties au présent Accord s’engagent à appliquer la partie XI conformément au présent Accord.
-2. L’Annexe fait partie intégrante du présent Accord.
 RO 2009 3411; FF 2008 3653
 1
 Art. 1 al. 1 de l’AF du 19 déc. 2008 (RO 2009 3207)
@@ -56,9 +52,15 @@ RS 0.747.305.15
 1
 
 0.747.305.151
-Art. 2
+Art. 1
 
 Navigation
+
+Application de la partie XI
+
+1. Les Etats Parties au présent Accord s’engagent à appliquer la partie XI conformément au présent Accord.
+2. L’Annexe fait partie intégrante du présent Accord.
+Art. 2
 
 Relation entre le présent Accord et la partie XI
 
@@ -106,7 +108,15 @@ adhésion.
 Convention sera faite conformément à l’annexe IX de la Convention.
 5. Les instruments de ratification, de confirmation formelle ou d’adhésion sont
 déposés auprès du Secrétaire général de l’Organisation des Nations Unies.
+
+2
+
+Application de la partie XI de la Conv. des Nations Unies
+sur le droit de la mer. Ac.
+
 Art. 5
+
+0.747.305.151
 
 Procédure simplifiée
 
@@ -117,13 +127,6 @@ est réputé avoir établi son consentement à être lié par le présent Accord
 après la date de son adoption, à moins que cet Etat ou cette entité ne notifie par écrit
 au dépositaire avant cette date qu’il ne souhaite pas se prévaloir de la procédure
 simplifiée prévue par le présent article.
-2
-
-Application de la partie XI de la Conv. des Nations Unies
-sur le droit de la mer. Ac.
-
-0.747.305.151
-
 2. Si une telle notification est faite, le consentement à être lié par le présent Accord
 est établi conformément à l’art. 4, par. 3, let. b).
 Art. 6
@@ -168,20 +171,21 @@ les Etats qui adhèrent au présent Accord.
 
 2. Tous ces Etats et entités appliquent l’Accord à titre provisoire conformément à
 leurs lois et règlements nationaux ou internes à compter du 16 novembre 1994 ou de
-la date, si celle-ci est postérieure, de la signature, de la notification, du consentement
-ou de l’adhésion.
-3. L’application à titre provisoire du présent Accord cessera le jour où celui-ci
-entrera en vigueur. Dans tous les cas, l’application à titre provisoire prendra fin le
-16 novembre 1998 si à cette date la condition énoncée à l’art. 6, par. 1, selon laquelle au moins sept des Etats visés au par. 1, let. a) de la résolution II (dont au moins
-cinq doivent être des Etats développés) doivent avoir établi leur consentement à être
-liés par le présent Accord, n’est pas satisfaite.
 
 3
 
 0.747.305.151
-Art. 8
 
 Navigation
+
+la date, si celle-ci est postérieure, de la signature, de la notification, du consentement
+ou de l’adhésion.
+3. L’application à titre provisoire du présent Accord cessera le jour où celui-ci
+entrera en vigueur. Dans tous les cas, l’application à titre provisoire prendra fin le
+16 novembre 1998 si à cette date la condition énoncée à l’art. 6, par. 1, selon laquelle au moins sept des Etats visés au par. 1, let. a) de la résolution II (dont au
+moins cinq doivent être des Etats développés) doivent avoir établi leur consentement
+à être liés par le présent Accord, n’est pas satisfaite.
+Art. 8
 
 Etats Parties
 
@@ -283,8 +287,8 @@ f)
 adopter les règles, règlements et procédures nécessaires à la conduite des
 activités menées dans la Zone au fur et à mesure de leur avancement.
 Nonobstant les dispositions de l’art. 17, par. 2, let. b) et c) de l’annexe III de
-la Convention, ces règles, règlements et procédures tiennent compte des dispositions du présent Accord, des longs délais dans la production commerciale des minéraux marins et du rythme probable des activités menées dans la
-Zone;
+la Convention, ces règles, règlements et procédures tiennent compte des dispositions du présent Accord, des longs délais dans la production commerciale des minéraux marins et du rythme probable des activités menées dans
+la Zone;
 
 g)
 
@@ -354,18 +358,17 @@ droit dû pour la phase d’exploration conformément à la section 8, par. 3
 de la présente annexe. La section 3, par. 11 de la présente annexe est
 interprétée et appliquée en conséquence;
 iii) conformément au principe de non-discrimination, les contrats conclus
-avec les Etats ou entités, ou les composantes des entités, visés au sousal. i) de la let. a), doivent comprendre des dispositions similaires à celles convenues avec les investisseurs pionniers enregistrés visés au sousal. ii) de la let. a) et non moins favorables à celles-ci. Si des dispositions
-plus favorables sont accordées à un Etat ou une entité, ou à une composante d’une entité, visés au sous-al. i) de la let. a), le Conseil prend des
-dispositions similaires et non moins favorables en ce qui concerne les
-droits et obligations des investisseurs pionniers enregistrés visés au
-sous-al. ii) de la let. a), sous réserve que lesdites dispositions n’affectent
-pas les intérêts de l’Autorité ou ne leur soient pas préjudiciables;
+avec les Etats ou entités, ou les composantes des entités, visés au sousal. i) de la let. a), doivent comprendre des dispositions similaires à
+celles convenues avec les investisseurs pionniers enregistrés visés au
+sous-al. ii) de la let. a) et non moins favorables à celles-ci. Si des dispositions plus favorables sont accordées à un Etat ou une entité, ou à une
+composante d’une entité, visés au sous-al. i) de la let. a), le Conseil
+prend des dispositions similaires et non moins favorables en ce qui concerne les droits et obligations des investisseurs pionniers enregistrés visés au sous-al. ii) de la let. a), sous réserve que lesdites dispositions
+n’affectent pas les intérêts de l’Autorité ou ne leur soient pas préjudiciables;
 iv) l’Etat qui patronne une demande d’approbation d’un plan de travail
 conformément aux dispositions des sous-al. i) ou ii) de la let. a) peut
 être un Etat Partie, un Etat qui applique le présent Accord à titre provisoire en vertu de l’art. 7 ou un Etat qui est membre de l’Autorité à titre
 provisoire en vertu du par. 12;
 v) le par. 8, let. c) de la résolution II est interprété et appliqué conformément au sous-al. iv) de la let. a).
-
 7
 
 0.747.305.151
@@ -385,11 +388,8 @@ l’expiration d’un tel plan, le contractant doit, s’il ne l’a déjà fait
 pas été prorogé, présenter une demande d’approbation d’un plan de travail relatif à
 l’exploitation. Le contractant peut demander la prorogation d’un plan de travail
 relatif à l’exploitation pour des périodes ne dépassant pas cinq ans chacune. Ces
-prorogations sont accordées si le contractant s’est efforcé de bonne foi de se
-conformer aux stipulations du plan de travail mais n’a pas pu, pour des raisons
-indépendantes de sa volonté, mener à bien les travaux préparatoires nécessaires pour
-passer à la phase d’exploitation ou si les circonstances économiques du moment ne
-justifient pas le passage à la phase d’exploitation.
+prorogations sont accordées si le contractant s’est efforcé de bonne foi de se conformer aux stipulations du plan de travail mais n’a pas pu, pour des raisons indépendantes de sa volonté, mener à bien les travaux préparatoires nécessaires pour passer
+à la phase d’exploitation ou si les circonstances économiques du moment ne justifient pas le passage à la phase d’exploitation.
 10. Un secteur réservé à l’Autorité est désigné conformément à l’art. 8 de l’annexe
 III de la Convention lors de l’approbation d’un plan de travail relatif à l’exploration
 ou relatif à l’exploration et l’exploitation.
@@ -437,8 +437,7 @@ des let. a) ou b) appliquent les dispositions de la partie XI et du présent
 Accord conformément à leurs lois et règlements nationaux ou internes et à
 leurs allocations budgétaires annuelles et ont les mêmes droits et obligations
 que les autres membres, et notamment:
-i) l’obligation de contribuer au budget d’administration de l’Autorité
-conformément au barème convenu;
+i) l’obligation de contribuer au budget d’administration de l’Autorité conformément au barème convenu;
 ii) le droit de patronner des demandes d’approbation de plans de travail
 relatifs à l’exploration. Dans le cas d’entités dont les composantes sont
 des personnes physiques ou morales ayant la nationalité de plus d’un
@@ -467,9 +466,8 @@ imputées sur le budget de l’Organisation des Nations Unies. Par la suite, les
 versées par ses membres, y compris le cas échéant les membres à titre provisoire,
 conformément aux art. 171, let. a) et 173 de la Convention et au présent Accord,
 jusqu’à ce que l’Autorité dispose afin de faire face auxdites dépenses de recettes
-suffisantes provenant d’autres sources. L’Autorité n’exerce pas la capacité de
-contracter des emprunts que lui confère l’art. 174, par. 1 de la Convention pour
-financer son budget d’administration.
+suffisantes provenant d’autres sources. L’Autorité n’exerce pas la capacité de contracter des emprunts que lui confère l’art. 174, par. 1 de la Convention pour financer
+son budget d’administration.
 
 9
 
@@ -502,8 +500,7 @@ doit néanmoins examiner et approuver provisoirement ce plan de travail sur
 la base des dispositions de la Convention ainsi que des règles, règlements et
 procédures qu’il a pu adopter à titre provisoire, ou sur la base des normes
 énoncées dans la Convention ainsi que des conditions et principes figurant
-dans la présente annexe et du principe de la non-discrimination entre
-contractants.
+dans la présente annexe et du principe de la non-discrimination entre contractants.
 
 16. Les projets de règles, règlements et procédures ainsi que toutes recommandations concernant les dispositions de la partie XI qui figurent dans les rapports et les
 recommandations de la Commission préparatoire sont pris en considération par
@@ -587,8 +584,9 @@ conjointe en vue de l’exploration et de l’exploitation dudit secteur. Si, da
 quinze ans qui suivent la date à laquelle elle aura commencé à fonctionner indépendamment du Secrétariat de l’Autorité ou dans les quinze ans de la date à laquelle
 ledit secteur a été réservé à l’Autorité, si cette date est plus tardive, l’Entreprise ne
 présente pas de demande d’approbation d’un plan de travail en vue d’activités dans
-ce secteur réservé, le contractant ayant remis ledit secteur peut présenter une demande d’approbation d’un plan de travail pour ce secteur, à charge pour lui d’offrir de
-bonne foi d’associer l’Entreprise à ses activités dans le cadre d’une entreprise conjointe.
+ce secteur réservé, le contractant ayant remis ledit secteur peut présenter une demande d’approbation d’un plan de travail pour ce secteur, à charge pour lui d’offrir
+de bonne foi d’associer l’Entreprise à ses activités dans le cadre d’une entreprise
+conjointe.
 
 11
 
@@ -648,9 +646,7 @@ let. a) à d) du par. 15. Si un Etat répond aux critères d’appartenance de p
 d’un groupe, il ne peut être présenté que par un groupe pour les élections au
 Conseil et ne représente que ce groupe lors des votes au Conseil.
 
-10. Chacun des groupes d’Etats visés au par. 15, let. a) à d), est représenté au
-Conseil par les membres dont il a présenté la candidature. Chaque groupe ne peut
-présenter qu’autant de candidats qu’il doit pourvoir de sièges. En règle générale, le
+10. Chacun des groupes d’Etats visés au par. 15, let. a) à d), est représenté au Conseil par les membres dont il a présenté la candidature. Chaque groupe ne peut présenter qu’autant de candidats qu’il doit pourvoir de sièges. En règle générale, le
 principe de la rotation s’applique lorsque le nombre de candidats potentiels dans
 chacun des groupes visés au par. 15, let. a) à e) dépasse le nombre de sièges à pourvoir dans le même groupe. Les Etats appartenant à ces groupes déterminent comment ce principe s’applique dans leurs groupes respectifs.
 11. a) Le Conseil approuve toute recommandation de la Commission juridique et
@@ -755,15 +751,11 @@ modalités et à des conditions commerciales justes et raisonnables sur le march
 
 b)
 
-Si l’Entreprise ou les Etats en développement ne peuvent obtenir de techniques d’exploitation minière des fonds marins, l’Autorité peut prier les
-contractants, ainsi que l’Etat ou les Etats qui les ont patronnés, à coopérer
-avec elle pour permettre à l’Entreprise, à son entreprise conjointe ou à un ou
-plusieurs Etats en développement désireux d’acquérir ces techniques de les
-acquérir plus facilement selon des modalités et à des conditions commerciales justes et raisonnables, compatibles avec la protection effective des
-droits de propriété intellectuelle. Les Etats Parties s’engagent à coopérer
-pleinement et efficacement avec l’Autorité à cette fin et à faire en sorte que
-les contractants qu’ils patronnent coopèrent eux aussi pleinement avec
-l’Autorité.
+Si l’Entreprise ou les Etats en développement ne peuvent obtenir de techniques d’exploitation minière des fonds marins, l’Autorité peut prier les contractants, ainsi que l’Etat ou les Etats qui les ont patronnés, à coopérer avec
+elle pour permettre à l’Entreprise, à son entreprise conjointe ou à un ou plusieurs Etats en développement désireux d’acquérir ces techniques de les acquérir plus facilement selon des modalités et à des conditions commerciales
+justes et raisonnables, compatibles avec la protection effective des droits de
+propriété intellectuelle. Les Etats Parties s’engagent à coopérer pleinement
+et efficacement avec l’Autorité à cette fin et à faire en sorte que les contractants qu’ils patronnent coopèrent eux aussi pleinement avec l’Autorité.
 
 c)
 
@@ -985,8 +977,9 @@ que la représentation des intérêts spéciaux. Chacun des groupes d’Etats vi
 section 3, par. 15, let. a), b), c) et d) de la présente annexe est représenté à la Commission des finances par au moins un membre. Jusqu’à ce que l’Autorité dispose de
 ressources suffisantes provenant de sources autres que les contributions pour faire
 face à ses dépenses d’administration, la Commission doit comprendre un représentant de chacun des cinq Etats versant les contributions les plus importantes au budget
-d’administration de l’Autorité. Par la suite, l’élection d’un membre de chaque groupe se fait sur la base des candidatures présentées par les membres de ce groupe, sans
-préjudice de la possibilité que d’autres membres de chaque groupe soient élus.
+d’administration de l’Autorité. Par la suite, l’élection d’un membre de chaque
+groupe se fait sur la base des candidatures présentées par les membres de ce groupe,
+sans préjudice de la possibilité que d’autres membres de chaque groupe soient élus.
 4. Les membres de la Commission des finances sont élus pour cinq ans et sont
 rééligibles une fois.
 5. En cas de décès, d’empêchement ou de démission d’un membre de la Commission des finances avant l’expiration de son mandat, l’Assemblée élit pour achever le
@@ -1016,19 +1009,18 @@ d)
 
 le budget d’administration;
 
+e)
+
+les obligations financières découlant pour les Etats Parties de l’application
+du présent Accord et de la partie XI ainsi que les incidences administratives
 19
 
 0.747.305.151
 
 Navigation
 
-e)
-
-les obligations financières découlant pour les Etats Parties de l’application
-du présent Accord et de la partie XI ainsi que les incidences administratives
 et budgétaires des propositions et des recommandations entraînant des
 dépenses devant être financées au moyen des ressources de l’Autorité;
-
 f)
 
 les règles, règlements et procédures applicables au partage équitable des
@@ -1049,7 +1041,8 @@ section.
 Application de la partie XI de la Conv. des Nations Unies
 sur le droit de la mer. Ac.
 
-Champ d’application le 6 octobre 20113
+Champ d’application le 9 février 20163
+
 Etats parties
 
 Ratification
@@ -1081,7 +1074,7 @@ Brunéi
 Bulgarie
 Burkina Faso
 Cameroun
-Canada
+Canada*
 Cap-Vert
 Chili
 Chine
@@ -1093,8 +1086,7 @@ Côte d’Ivoire
 Croatie
 Cuba
 Danemark
-Espagne
-Estonie
+Equateur
 
 23 décembre
 23 juin
@@ -1132,8 +1124,7 @@ Estonie
 5 avril
 17 octobre
 16 novembre
-15 janvier
-26 août
+24 septembre
 
 3
 
@@ -1175,8 +1166,7 @@ Entrée en vigueur
 1995
 2002 A
 2004
-1997
-2005 A
+2012
 
 22 janvier
 23 juillet
@@ -1214,8 +1204,7 @@ Entrée en vigueur
 28 juillet
 16 novembre
 16 décembre
-14 février
-25 septembre
+24 octobre
 
 1998
 2003
@@ -1253,11 +1242,11 @@ Entrée en vigueur
 1996
 2002
 2004
-1997
-2005
+2012
 
-RO 2009 3430, 2011 5147. Une version du champ d’application mise à jour est publiée
-sur le site web du DFAE (www.dfae.admin.ch/traites).
+RO 2009 3430, 2011 5147, 2016 623.
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(www.dfae.admin.ch/traites).
 
 21
 
@@ -1272,6 +1261,8 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Espagne
+Estonie
 Fidji
 Finlande
 France
@@ -1313,9 +1304,9 @@ Malawi
 Maldives
 Malte
 Maroc
-Maurice
-Mauritanie
 
+15 janvier
+26 août
 28 juillet
 21 juin
 11 avril
@@ -1357,13 +1348,13 @@ Mauritanie
 7 septembre
 26 juin
 31 mai
-4 novembre
-17 juillet
 
 22
 
 Entrée en vigueur
 
+1997
+2005 A
 1995
 1996
 1996
@@ -1405,9 +1396,9 @@ Entrée en vigueur
 2000
 1996
 2007
-1994
-1996
 
+14 février
+25 septembre
 28 juillet
 28 juillet
 28 juillet
@@ -1449,9 +1440,9 @@ Entrée en vigueur
 7 octobre
 26 juillet
 30 juin
-28 juillet
-16 août
 
+1997
+2005
 1996
 1996
 1996
@@ -1493,8 +1484,6 @@ Entrée en vigueur
 2000
 1996
 2007
-1996
-1996
 
 0.747.305.151
 
@@ -1503,13 +1492,8 @@ sur le droit de la mer. Ac.
 
 Etats parties
 
-Ratification
-Adhésion (A)
-Déclaration de
-succession (S)
-
-Entrée en vigueur
-
+Maurice
+Mauritanie
 Mexique
 Micronésie
 Moldova
@@ -1522,6 +1506,7 @@ Namibie
 Nauru
 Népal
 Nicaragua
+Niger
 Nigéria
 Nioué
 Norvège
@@ -1529,10 +1514,12 @@ Nouvelle-Zélande
 Oman
 Ouganda
 Pakistan
+Palestine
 Panama
 Papouasie-Nouvelle-Guinée
 Paraguay
 Pays-Bas a
+Aruba
 Curaçao
 Partie caraïbe (Bonaire, Sint
 Eustatius et Saba)
@@ -1548,10 +1535,16 @@ Royaume-Uni
 Anguilla
 Bermudes
 Gibraltar
-Guernesey
-Ile de Man
-Iles Cayman
 
+Ratification
+Adhésion (A)
+Déclaration de
+succession (S)
+
+Entrée en vigueur
+
+4 novembre
+17 juillet
 10 avril
 6 septembre
 6 février
@@ -1564,6 +1557,7 @@ Iles Cayman
 23 janvier
 2 novembre
 3 mai
+7 août
 28 juillet
 11 octobre
 24 juin
@@ -1571,12 +1565,16 @@ Iles Cayman
 26 février
 28 juillet
 26 février
+2 janvier
 1er juillet
 14 janvier
 10 juillet
 28 juin
+23 juillet
 13 février
 
+1994
+1996
 2003 A
 1995
 2007
@@ -1589,6 +1587,7 @@ Iles Cayman
 1996
 1998
 2000
+2013
 1995
 2006
 1996 A
@@ -1596,12 +1595,16 @@ Iles Cayman
 1997 A
 1995
 1997
+2015
 1996 A
 1997
 1995
 1996
+2014
 2009
 
+28 juillet
+16 août
 10 mai
 28 juillet
 8 mars
@@ -1614,6 +1617,7 @@ Iles Cayman
 28 juillet
 2 décembre
 2 juin
+6 septembre
 28 juillet
 10 novembre
 28 juillet
@@ -1621,12 +1625,16 @@ Iles Cayman
 28 mars
 28 juillet
 28 mars
+1er février
 31 juillet
 13 février
 28 juillet
 28 juillet
+23 juillet
 13 février
 
+1996
+1996
 2003
 1996
 2007
@@ -1639,6 +1647,7 @@ Iles Cayman
 1996
 1998
 2000
+2013
 1996
 2006
 1996
@@ -1646,10 +1655,12 @@ Iles Cayman
 1997
 1996
 1997
+2015
 1996
 1997
 1996
 1996
+2014
 2009
 
 13 février
@@ -1661,9 +1672,6 @@ Iles Cayman
 10 juillet
 21 juin
 17 décembre
-25 juillet
-25 juillet
-25 juillet
 25 juillet
 25 juillet
 25 juillet
@@ -1682,9 +1690,6 @@ Iles Cayman
 1997
 1997
 1997
-1997
-1997
-1997
 
 13 février
 13 février
@@ -1695,9 +1700,6 @@ Iles Cayman
 10 août
 28 juillet
 16 janvier
-24 août
-24 août
-24 août
 24 août
 24 août
 24 août
@@ -1716,10 +1718,6 @@ Iles Cayman
 1997
 1997
 1997
-1997
-1997
-1997
-
 23
 
 0.747.305.151
@@ -1733,6 +1731,12 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Guernesey
+25 juillet
+Ile de Man
+25 juillet
+Iles Cayman
+25 juillet
 Iles Falkland et dépendances
 (Géorgie du Sud et îles
 Sandwich du Sud)
@@ -1782,12 +1786,16 @@ Suisse
 1er mai
 Suriname
 9 juillet
+Swaziland
+24 septembre
 Tanzanie
 25 juin
 Tchad
 14 août
 Thaïlande
 15 mai
+Timor-Leste
+8 janvier
 Togo
 28 juillet
 Tonga
@@ -1801,20 +1809,23 @@ Tuvalu
 Ukraine*
 26 juillet
 Union européenne
-(CE/UE/CEE)
 1er avril
-Uruguay
-7 août
-Vanuatu
-10 août
-Vietnam
-27 avril
-Zambie
-28 juillet
 
 24
 
 Entrée en vigueur
+
+1997
+1997
+1997
+
+24 août
+24 août
+24 août
+
+1997
+1997
+1997
 
 1997
 
@@ -1863,15 +1874,18 @@ Entrée en vigueur
 1996
 2009
 1998
+2012
 1998
 2009
 2011 A
+2013
 1995
 1995
 1995
 2002
 2002
 1999
+1998
 
 24 août
 11 avril
@@ -1887,15 +1901,18 @@ Entrée en vigueur
 28 juillet
 31 mai
 8 août
+24 octobre
 25 juillet
 13 septembre
 14 juin
+7 février
 28 juillet
 28 juillet
 28 juillet
 23 juin
 8 janvier
 25 août
+1er mai
 
 1997
 1997
@@ -1911,33 +1928,18 @@ Entrée en vigueur
 1996
 2009
 1998
+2012
 1998
 2009
 2011
+2013
 1996
 1996
 1996
 2002
 2003
 1999
-
 1998
-2007
-1999
-2006 A
-1995
-
-1er mai
-6 septembre
-9 septembre
-26 mai
-28 juillet
-
-1998
-2007
-1999
-2006
-1996
 
 0.747.305.151
 
@@ -1951,28 +1953,49 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Uruguay
+Vanuatu
+Vietnam
+Yémen
+Zambie
 Zimbabwe
 
+7 août
+10 août
+27 avril
+13 octobre
 28 juillet
-
-*
-
-a
+28 juillet
 
 Entrée en vigueur
 
+2007
+1999
+2006 A
+2014 A
+1995
 1995
 
+6 septembre
+9 septembre
+26 mai
+12 novembre
+28 juillet
 28 juillet
 
+2007
+1999
+2006
+2014
+1996
 1996
 
-Réserves et déclarations.
-Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en
-anglais pourront être consultés à l’adresse du site Internet des Nations Unies:
+* Réserves, déclarations et objection.
+Les réserves, déclarations et objection ne sont pas publiées au RO. Les textes en français et
+en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies:
 http://treaties.un.org/ ou obtenus à la Direction du droit international public (DDIP),
 Section des traités internationaux, 3003 Berne.
-Pour le Royaume en Europe.
+a Pour le Royaume en Europe.
 
 25
 
