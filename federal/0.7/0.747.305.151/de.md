@@ -4,8 +4,8 @@ sr: "0.747.305.151"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/417"
 title: "Übereinkommen vom 28. Juli 1994 zur Durchführung des Teiles XI des Seerechtsübereinkommens der Vereinten Nationen vom 10. Dezember 1982 (mit Anlage)"
 lang: "de"
-version: "2011-10-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/417/20111006/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-417-20111006-de-pdf-a.pdf"
+version: "2016-02-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/417/20160209/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-417-20160209-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Von der Bundesversammlung genehmigt am 19. Dezember 20082
 Schweizerische Ratifikationsurkunde hinterlegt am 1. Mai 2009
 In Kraft getreten für die Schweiz am 31. Mai 2009
 
-(Stand am 6. Oktober 2011)
+(Stand am 9. Februar 2016)
 
 Die Vertragsstaaten dieses Übereinkommens,
 in Anerkennung des bedeutenden Beitrags, den das Seerechtsübereinkommen der
@@ -93,13 +93,11 @@ sein.
 erklären, durch dieses Übereinkommen gebunden zu sein:
 a)
 
-indem er es ohne Vorbehalt der Ratifikation, der förmlichen Bestätigung
-oder des in Artikel 5 dargelegten Verfahrens unterzeichnet;
+indem er es ohne Vorbehalt der Ratifikation, der förmlichen Bestätigung oder des in Artikel 5 dargelegten Verfahrens unterzeichnet;
 
 b)
 
-indem er es vorbehaltlich der Ratifikation oder förmlichen Bestätigung
-unterzeichnet und später ratifiziert oder förmlich bestätigt;
+indem er es vorbehaltlich der Ratifikation oder förmlichen Bestätigung unterzeichnet und später ratifiziert oder förmlich bestätigt;
 
 c)
 
@@ -117,7 +115,8 @@ Beitrittsurkunden werden beim Generalsekretär der Vereinten Nationen hinterlegt
 
 2
 
-Durchführung des Teiles XI des Seerechtsübereinkommens. Übereink.
+Durchführung des Teiles XI des Seerechtsübereinkommens der
+der Vereinten Nationen. Übereink.
 
 Art. 5
 
@@ -171,7 +170,6 @@ schriftliche Notifikation an den Depositar zustimmen;
 d)
 
 von den Staaten, die dem Übereinkommen beitreten.
-
 3
 
 0.747.305.151
@@ -214,9 +212,11 @@ Geschehen zu New York am 28. Juli 1994.
 
 4
 
-Durchführung des Teiles XI des Seerechtsübereinkommens. Übereink.
+Durchführung des Teiles XI des Seerechtsübereinkommens der
+der Vereinten Nationen. Übereink.
 
 0.747.305.151
+
 Anlage
 
 Abschnitt 1:
@@ -267,17 +267,11 @@ Schifffahrt
 
 d)
 
-Beobachtung und Überprüfung von Tendenzen und Entwicklungen im
-Zusammenhang mit Tätigkeiten im Tiefseebergbau, einschliesslich der
-regelmässigen Analyse der Bedingungen der Weltmetallmärkte sowie der
-Metallpreise, -tendenzen und -aussichten;
+Beobachtung und Überprüfung von Tendenzen und Entwicklungen im Zusammenhang mit Tätigkeiten im Tiefseebergbau, einschliesslich der regelmässigen Analyse der Bedingungen der Weltmetallmärkte sowie der Metallpreise, -tendenzen und -aussichten;
 
 e)
 
-Untersuchung der möglichen Auswirkung der Mineralienproduktion im
-Gebiet auf die Wirtschaft der wahrscheinlich am schwersten betroffenen
-Entwicklungsstaaten mit Landproduktion dieser Mineralien, um ihre
-Schwierigkeiten auf ein Mindestmass zu beschränken und ihnen bei ihrer
+Untersuchung der möglichen Auswirkung der Mineralienproduktion im Gebiet auf die Wirtschaft der wahrscheinlich am schwersten betroffenen Entwicklungsstaaten mit Landproduktion dieser Mineralien, um ihre Schwierigkeiten auf ein Mindestmass zu beschränken und ihnen bei ihrer
 wirtschaftlichen Anpassung zu helfen; dabei soll die in diesem Zusammenhang von der Vorbereitungskommission geleistete Arbeit berücksichtigt
 werden;
 
@@ -317,14 +311,14 @@ der Meeresumwelt.
 6. a)
 
 Der Rat prüft einen Antrag auf Bestätigung eines Arbeitsplans für die Erforschung, nachdem er von der Rechts- und Fachkommission eine Empfehlung
-dazu erhalten hat. Die Bearbeitung eines Antrags auf Bestätigung eines
-Arbeitsplans für die Erforschung erfolgt in Übereinstimmung mit dem Seerechtsübereinkommen einschliesslich seiner Anlage III und dem vorliegenden Übereinkommen mit folgender Massgabe:
+dazu erhalten hat. Die Bearbeitung eines Antrags auf Bestätigung eines Arbeitsplans für die Erforschung erfolgt in Übereinstimmung mit dem Seerechtsübereinkommen einschliesslich seiner Anlage III und dem vorliegenden Übereinkommen mit folgender Massgabe:
 i) Ein Arbeitsplan für die Erforschung, der im Namen eines unter Nummer 1 Buchstabe a Ziffer ii oder iii der Resolution II bezeichneten Staates oder Rechtsträgers oder eines an einem solchen Rechtsträger Beteiligten, die keine eingetragenen Pionierinvestoren sind, vorgelegt wird,
 welcher bereits vor Inkrafttreten des Seerechtsübereinkommens erheb-
 
 6
 
-Durchführung des Teiles XI des Seerechtsübereinkommens. Übereink.
+Durchführung des Teiles XI des Seerechtsübereinkommens der
+der Vereinten Nationen. Übereink.
 
 0.747.305.151
 
@@ -337,46 +331,43 @@ und Verfahren, so wird er vom Rat in Form eines Vertrags bestätigt.
 Abschnitt 3 Absatz 11 dieser Anlage wird entsprechend ausgelegt und
 angewendet.
 ii) Ungeachtet der Nummer 8 Buchstabe a der Resolution II kann ein eingetragener Pionierinvestor die Bestätigung eines Arbeitsplans für die
-Erforschung innerhalb von 36 Monaten nach Inkrafttreten des Seerechtsübereinkommens beantragen. Dieser Arbeitsplan besteht aus
-Unterlagen, Berichten und sonstigen Daten, die der Vorbereitungskommission sowohl vor als auch nach der Eintragung vorgelegt wurden; er
+Erforschung innerhalb von 36 Monaten nach Inkrafttreten des Seerechtsübereinkommens beantragen. Dieser Arbeitsplan besteht aus Unterlagen, Berichten und sonstigen Daten, die der Vorbereitungskommission sowohl vor als auch nach der Eintragung vorgelegt wurden; er
 ist mit einer von der Vorbereitungskommission in Übereinstimmung
 mit Nummer 11 Buchstabe a der Resolution II ausgestellten Bescheinigung über die Einhaltung ihrer Bestimmungen zu versehen, welche
 aus einem Tatsachenbericht besteht, der den Stand der Einhaltung der
-Verpflichtungen auf Grund der Regelungen für Pionierinvestoren
-beschreibt. Ein derartiger Arbeitsplan gilt als bestätigt. Er erhält die
-Form eines zwischen der Behörde und dem eingetragenen Pionierinvestor nach Teil XI und dem vorliegenden Übereinkommen geschlossenen Vertrags. Die auf Grund der Nummer 7 Buchstabe a der Resolution II gezahlte Gebühr in Höhe von 250 000 US-Dollar gilt als
-Gebühr für die Erforschungsphase nach Abschnitt 8 Absatz 3 dieser
-Anlage. Abschnitt 3 Absatz 11 dieser Anlage wird entsprechend ausgelegt und angewendet.
+Verpflichtungen auf Grund der Regelungen für Pionierinvestoren beschreibt. Ein derartiger Arbeitsplan gilt als bestätigt. Er erhält die Form
+eines zwischen der Behörde und dem eingetragenen Pionierinvestor
+nach Teil XI und dem vorliegenden Übereinkommen geschlossenen
+Vertrags. Die auf Grund der Nummer 7 Buchstabe a der Resolution II
+gezahlte Gebühr in Höhe von 250 000 US-Dollar gilt als Gebühr für die
+Erforschungsphase nach Abschnitt 8 Absatz 3 dieser Anlage. Abschnitt
+3 Absatz 11 dieser Anlage wird entsprechend ausgelegt und angewendet.
 iii) Nach dem Grundsatz der Nichtdiskriminierung muss ein Vertrag mit
-einem unter Ziffer i bezeichneten Staat, Rechtsträger oder einem an
-einem solchen Rechtsträger Beteiligten Vereinbarungen enthalten, die
-den mit einem unter Ziffer ii bezeichneten Staat, Rechtsträger oder
-einem an einem solchen Rechtsträger Beteiligten getroffenen Vereinbarungen ähnlich und nicht weniger günstig sind als diese. Werden mit
+einem unter Ziffer i bezeichneten Staat, Rechtsträger oder einem an einem solchen Rechtsträger Beteiligten Vereinbarungen enthalten, die
+den mit einem unter Ziffer ii bezeichneten Staat, Rechtsträger oder einem an einem solchen Rechtsträger Beteiligten getroffenen Vereinbarungen ähnlich und nicht weniger günstig sind als diese. Werden mit
 einem der unter Ziffer i bezeichneten Staaten, Rechtsträger oder einem
 an einem solchen Rechtsträger Beteiligten günstigere Vereinbarungen
 getroffen, so trifft der Rat ähnliche und nicht weniger günstige Vereinbarungen hinsichtlich der von den unter Ziffer ii bezeichneten eingetragenen Pionierinvestoren übernommenen Rechte und Pflichten; diese
 Vereinbarungen dürfen jedoch die Interessen der Behörde weder berühren noch beeinträchtigen.
-iv) Ein Staat, der einen Antrag auf Bestätigung eines Arbeitsplans nach
-Ziffer i oder ii befürwortet, kann entweder ein Vertragsstaat oder ein
+
 7
 
 0.747.305.151
 
-v)
-b)
-
 Schifffahrt
 
+iv) Ein Staat, der einen Antrag auf Bestätigung eines Arbeitsplans nach
+Ziffer i oder ii befürwortet, kann entweder ein Vertragsstaat oder ein
 Staat sein, der dieses Übereinkommen nach Artikel 7 vorläufig anwendet, oder ein Staat, der nach Absatz 12 Mitglied der Behörde auf vorläufiger Grundlage ist.
-Nummer 8 Buchstabe c der Resolution II wird in Übereinstimmung mit
+v) Nummer 8 Buchstabe c der Resolution II wird in Übereinstimmung mit
 Ziffer iv ausgelegt und angewendet.
+b)
 
 Die Bestätigung eines Arbeitsplans für die Erforschung erfolgt nach Artikel 153 Absatz 3 des Seerechtsübereinkommens.
 
-7. Ein Antrag auf Bestätigung eines Arbeitsplans ist mit einer Einschätzung möglicher Folgen der vorgeschlagenen Tätigkeiten auf die Umwelt und mit einer
-Beschreibung eines Programms für ozeanographische und ökologische Bestandsuntersuchungen entsprechend den von der Behörde beschlossenen Regeln, Vorschriften und Verfahren zu versehen.
-8. Ein Antrag auf Bestätigung eines Arbeitsplans für die Erforschung wird vorbehaltlich des Absatzes 6 Buchstabe a Ziffer i oder ii nach den in Abschnitt 3
-Absatz 11 dieser Anlage dargelegten Verfahren bearbeitet.
+7. Ein Antrag auf Bestätigung eines Arbeitsplans ist mit einer Einschätzung möglicher Folgen der vorgeschlagenen Tätigkeiten auf die Umwelt und mit einer Beschreibung eines Programms für ozeanographische und ökologische Bestandsuntersuchungen entsprechend den von der Behörde beschlossenen Regeln, Vorschriften
+und Verfahren zu versehen.
+8. Ein Antrag auf Bestätigung eines Arbeitsplans für die Erforschung wird vorbehaltlich des Absatzes 6 Buchstabe a Ziffer i oder ii nach den in Abschnitt 3 Absatz 11 dieser Anlage dargelegten Verfahren bearbeitet.
 9. Ein Arbeitsplan für die Erforschung wird für einen Zeitraum von 15 Jahren
 bestätigt. Nach Ablauf eines Arbeitsplans für die Erforschung beantragt der Vertragsnehmer einen Arbeitsplan für die Ausbeutung, sofern er dies nicht bereits getan
 oder eine Verlängerung des Arbeitsplans für die Erforschung erhalten hat. Die
@@ -398,24 +389,25 @@ Absatz 12 noch Vertragsstaat geworden ist.
 Staaten und Rechtsträger, die das Übereinkommen nach Artikel 7 vorläufig angewandt haben und für die es nicht in Kraft ist, weiterhin in Übereinstimmung mit den
 Bestimmungen unter folgenden Buchstaben Mitglieder der Behörde auf vorläufiger
 Grundlage bleiben, bis es für sie in Kraft tritt:
-a)
 
 8
 
-Tritt dieses Übereinkommen vor dem 16. November 1996 in Kraft, so sind
-diese Staaten und Rechtsträger berechtigt, weiterhin auf vorläufiger Grundlage als Mitglieder der Behörde teilzunehmen, nachdem sie dem Depositar
-des Übereinkommens ihre Absicht der Teilnahme als Mitglied auf vorläufi-
-
-Durchführung des Teiles XI des Seerechtsübereinkommens. Übereink.
+Durchführung des Teiles XI des Seerechtsübereinkommens der
+der Vereinten Nationen. Übereink.
 
 0.747.305.151
 
-ger Grundlage notifiziert haben. Diese Mitgliedschaft endet am 16. November 1996 oder mit dem Inkrafttreten dieses Übereinkommens oder des Seerechtsübereinkommens für das betreffende Mitglied, sofern dieser Zeitpunkt
+a)
+
+Tritt dieses Übereinkommen vor dem 16. November 1996 in Kraft, so sind
+diese Staaten und Rechtsträger berechtigt, weiterhin auf vorläufiger Grundlage als Mitglieder der Behörde teilzunehmen, nachdem sie dem Depositar
+des Übereinkommens ihre Absicht der Teilnahme als Mitglied auf vorläufiger Grundlage notifiziert haben. Diese Mitgliedschaft endet am 16. November 1996 oder mit dem Inkrafttreten dieses Übereinkommens oder des Seerechtsübereinkommens für das betreffende Mitglied, sofern dieser Zeitpunkt
 früher liegt. Der Rat kann auf Ersuchen des betreffenden Staates oder
 Rechtsträgers diese Mitgliedschaft über den 16. November 1996 hinaus um
 einen oder mehrere weitere Zeiträume von insgesamt höchstens zwei Jahren
 verlängern, sofern er überzeugt ist, dass der betreffende Staat oder Rechtsträger sich redlich bemüht hat, Vertragspartei des Übereinkommens und des
 Seerechtsübereinkommens zu werden.
+
 b)
 
 Tritt dieses Übereinkommen nach dem 15. November 1996 in Kraft, so können diese Staaten und Rechtsträger den Rat ersuchen, ihnen die weitere Mitgliedschaft in der Behörde auf vorläufiger Grundlage für einen oder mehrere
@@ -425,14 +417,13 @@ redlich bemüht hat, Vertragspartei des Übereinkommens und des Seerechtsüberei
 
 c)
 
-Staaten und Rechtsträger, die nach Buchstabe a oder b Mitglieder der
-Behörde auf vorläufiger Grundlage sind, wenden Teil XI und dieses Übereinkommen im Einklang mit ihren innerstaatlichen oder internen Gesetzen,
+Staaten und Rechtsträger, die nach Buchstabe a oder b Mitglieder der Behörde auf vorläufiger Grundlage sind, wenden Teil XI und dieses Übereinkommen im Einklang mit ihren innerstaatlichen oder internen Gesetzen,
 sonstigen Vorschriften und jährlich bereitgestellten Haushaltsmitteln vorläufig an; sie haben die gleichen Rechte und Pflichten wie andere Mitglieder,
 darunter:
 i) die Verpflichtung, zum Verwaltungshaushalt der Behörde entsprechend
 dem vereinbarten Beitragsschlüssel beizutragen;
-ii) das Recht, einen Antrag auf Bestätigung eines Arbeitsplans für die
-Erforschung zu befürworten. Im Fall von Rechtsträgern, deren Beteiligte natürliche oder juristische Personen sind, welche die Staatsangehörigkeit von mehr als einem Staat besitzen, wird der Arbeitsplan für
+ii) das Recht, einen Antrag auf Bestätigung eines Arbeitsplans für die Erforschung zu befürworten. Im Fall von Rechtsträgern, deren Beteiligte
+natürliche oder juristische Personen sind, welche die Staatsangehörigkeit von mehr als einem Staat besitzen, wird der Arbeitsplan für
 die Erforschung nur bestätigt, wenn alle Staaten, aus deren natürlichen
 oder juristischen Personen diese Rechtsträger bestehen, Vertragsstaaten
 oder Mitglieder auf vorläufiger Grundlage sind.
@@ -451,17 +442,17 @@ Hat ein solches Mitglied seine berechneten Beiträge nicht bezahlt oder ist es
 sonst seinen Verpflichtungen aus diesem Absatz nicht nachgekommen, so
 wird seine Mitgliedschaft auf vorläufiger Grundlage beendet.
 
-13. Der Hinweis in Anlage III Artikel 10 des Seerechtsübereinkommens auf eine
-nicht zufriedenstellende Ausführung des Arbeitsplans wird in dem Sinne ausgelegt,
-dass der Vertragsnehmer die Anforderungen eines bestätigten Arbeitsplans trotz
-entsprechender ein- oder mehrfacher schriftlicher Ermahnung des Vertragsnehmers
-durch die Behörde nicht erfüllt hat.
 9
 
 0.747.305.151
 
 Schifffahrt
 
+13. Der Hinweis in Anlage III Artikel 10 des Seerechtsübereinkommens auf eine
+nicht zufriedenstellende Ausführung des Arbeitsplans wird in dem Sinne ausgelegt,
+dass der Vertragsnehmer die Anforderungen eines bestätigten Arbeitsplans trotz
+entsprechender ein- oder mehrfacher schriftlicher Ermahnung des Vertragsnehmers
+durch die Behörde nicht erfüllt hat.
 14. Die Behörde hat einen eigenen Haushalt. Bis zum Ende des Jahres, das auf das
 Jahr folgt, in dem dieses Übereinkommen in Kraft tritt, werden die Verwaltungskosten der Behörde aus dem Haushalt der Vereinten Nationen bestritten. Danach werden die Verwaltungskosten der Behörde so lange durch die berechneten Beiträge
 ihrer Mitglieder, einschliesslich etwaiger Mitglieder auf vorläufiger Grundlage, nach
@@ -474,6 +465,9 @@ aufzunehmen, nicht zur Finanzierung ihres Verwaltungshaushalts aus.
 und Verfahren, die auf den in den Abschnitten 2, 5, 6, 7 und 8 dieser Anlage enthaltenen Grundsätzen beruhen, sowie zusätzliche Regeln, Vorschriften und Verfahren,
 die zur Vereinfachung der Bestätigung von Arbeitsplänen zur Erforschung oder
 Ausbeutung notwendig sind, in Übereinstimmung mit den folgenden Bestimmungen:
+
+10
+
 a)
 
 Der Rat kann solche Regeln, Vorschriften und Verfahren jederzeit ausarbeiten, wenn er sie für die Durchführung von Tätigkeiten im Gebiet ganz oder
@@ -500,14 +494,15 @@ beschlossen hat, oder auf der Grundlage der im Seerechtsübereinkommen
 enthaltenen Normen und der in dieser Anlage enthaltenen Bedingungen und
 Grundsätze sowie des Grundsatzes der Nichtdiskriminierung zwischen Vertragsnehmern.
 
-16. Die Entwürfe der Regeln, Vorschriften und Verfahren sowie etwaige Empfehlungen zu Teil XI, die in den Berichten und Empfehlungen der Vorbereitungskommission enthalten sind, werden von der Behörde bei der Annahme von Regeln,
-Vorschriften und Verfahren nach Teil XI und diesem Übereinkommen berücksichtigt.
-17. Die einschlägigen Bestimmungen des Teiles XI Abschnitt 4 des Seerechtsübereinkommens werden im Einklang mit diesem Übereinkommen ausgelegt und angewendet.
-10
-
-Durchführung des Teiles XI des Seerechtsübereinkommens. Übereink.
+Durchführung des Teiles XI des Seerechtsübereinkommens der
+der Vereinten Nationen. Übereink.
 
 0.747.305.151
+
+16. Die Entwürfe der Regeln, Vorschriften und Verfahren sowie etwaige Empfehlungen zu Teil XI, die in den Berichten und Empfehlungen der Vorbereitungskommission enthalten sind, werden von der Behörde bei der Annahme von Regeln,
+Vorschriften und Verfahren nach Teil XI und diesem Übereinkommen berücksichtigt.
+17. Die einschlägigen Bestimmungen des Teiles XI Abschnitt 4 des Seerechtsübereinkommens werden im Einklang mit diesem Übereinkommen ausgelegt und
+angewendet.
 
 Abschnitt 2: Das Unternehmen
 1. Das Sekretariat der Behörde nimmt die Aufgaben des Unternehmens so lange
@@ -516,10 +511,7 @@ Behörde ernennt aus dem Personal der Behörde einen Generaldirektor ad interim,
 der die Wahrnehmung dieser Aufgaben durch das Personal des Sekretariats überwacht. Diese Aufgaben sind folgende:
 a)
 
-Beobachtung und Überprüfung von Tendenzen und Entwicklungen im
-Zusammenhang mit Tätigkeiten im Tiefseebergbau, einschliesslich der
-regelmässigen Analyse der Bedingungen der Weltmetallmärkte sowie der
-Metallpreise, -tendenzen und -aussichten;
+Beobachtung und Überprüfung von Tendenzen und Entwicklungen im Zusammenhang mit Tätigkeiten im Tiefseebergbau, einschliesslich der regelmässigen Analyse der Bedingungen der Weltmetallmärkte sowie der Metallpreise, -tendenzen und -aussichten;
 
 b)
 
@@ -555,21 +547,20 @@ verschiedenen Stadien seiner Tätigkeit.
 Rahmen gemeinschaftlicher Unternehmungen durch. Nachdem ein Arbeitsplan für
 die Ausbeutung für einen anderen Rechtsträger als das Unternehmen bestätigt wurde
 oder nachdem ein Antrag auf eine gemeinschaftliche Unternehmung mit dem Unternehmen beim Rat eingegangen ist, befasst sich der Rat mit der Frage des vom Sekretariat der Behörde unabhängigen Tätigwerdens des Unternehmens. Sind gemeinschaftliche Unternehmungen mit dem Unternehmen mit vernünftigen kommerziellen
-Grundsätzen vereinbar, so erlässt der Rat eine Richtlinie nach Artikel 170 Absatz 2
-des Seerechtsübereinkommens, die dieses unabhängige Tätigwerden vorsieht.
-3. Die in Anlage IV Artikel 11 Absatz 3 des Seerechtsübereinkommens vorgesehene Verpflichtung der Vertragsstaaten, eine Abbaustätte des Unternehmens zu
-finanzieren, gilt nicht, und die Vertragsstaaten sind nicht verpflichtet, irgendwelche
-Arbeiten an Abbaustätten des Unternehmens oder auf Grund von Vereinbarungen
-des Unternehmens über gemeinschaftliche Unternehmungen zu finanzieren.
-4. Die für die Vertragsnehmer geltenden Verpflichtungen gelten auch für das
-Unternehmen. Ungeachtet des Artikels 153 Absatz 3 und der Anlage III Artikel 3
-Absatz 5 des Seerechtsübereinkommens erhält ein Arbeitsplan für das Unternehmen
 11
 
 0.747.305.151
 
 Schifffahrt
 
+Grundsätzen vereinbar, so erlässt der Rat eine Richtlinie nach Artikel 170 Absatz 2
+des Seerechtsübereinkommens, die dieses unabhängige Tätigwerden vorsieht.
+3. Die in Anlage IV Artikel 11 Absatz 3 des Seerechtsübereinkommens vorgesehene Verpflichtung der Vertragsstaaten, eine Abbaustätte des Unternehmens zu
+finanzieren, gilt nicht, und die Vertragsstaaten sind nicht verpflichtet, irgendwelche
+Arbeiten an Abbaustätten des Unternehmens oder auf Grund von Vereinbarungen
+des Unternehmens über gemeinschaftliche Unternehmungen zu finanzieren.
+4. Die für die Vertragsnehmer geltenden Verpflichtungen gelten auch für das Unternehmen. Ungeachtet des Artikels 153 Absatz 3 und der Anlage III Artikel 3
+Absatz 5 des Seerechtsübereinkommens erhält ein Arbeitsplan für das Unternehmen
 nach seiner Bestätigung die Form eines zwischen der Behörde und dem Unternehmen geschlossenen Vertrags.
 5. Ein Vertragsnehmer, welcher der Behörde ein bestimmtes Feld als reserviertes
 Feld überlassen hat, hat Anrecht auf das erste Angebot, mit dem Unternehmen eine
@@ -599,19 +590,18 @@ zuständig ist, oder über jede Verwaltungs-, Haushalts- oder Finanzfrage stütz
 auf Empfehlungen des Rates. Nimmt die Versammlung die Empfehlung des Rates
 zu einer Angelegenheit nicht an, so verweist sie diese zur weiteren Prüfung an den
 Rat zurück. Der Rat prüft die Angelegenheit erneut im Licht der von der Versammlung geäusserten Ansichten.
-5. Sind alle Bemühungen, einen Beschluss durch Konsens zu fassen, erschöpft, so
-werden bei Abstimmungen im Rat Beschlüsse über Verfahrensfragen mit der Mehrheit der anwesenden und abstimmenden Mitglieder und Beschlüsse über Sachfragen,
-soweit das Seerechtsübereinkommen nicht Beschlüsse durch Konsens im Rat vorsieht, mit Zweidrittelmehrheit der anwesenden und abstimmenden Mitglieder
-gefasst, sofern solche Beschlüsse nicht von der Mehrheit in einer der in Absatz 9
-genannten Kammern abgelehnt werden. Bei seiner Beschlussfassung bemüht sich
-der Rat, den Interessen aller Mitglieder der Behörde gerecht zu werden.
-
 12
 
-Durchführung des Teiles XI des Seerechtsübereinkommens. Übereink.
+Durchführung des Teiles XI des Seerechtsübereinkommens der
+der Vereinten Nationen. Übereink.
 
 0.747.305.151
 
+5. Sind alle Bemühungen, einen Beschluss durch Konsens zu fassen, erschöpft, so
+werden bei Abstimmungen im Rat Beschlüsse über Verfahrensfragen mit der Mehrheit der anwesenden und abstimmenden Mitglieder und Beschlüsse über Sachfragen,
+soweit das Seerechtsübereinkommen nicht Beschlüsse durch Konsens im Rat vorsieht, mit Zweidrittelmehrheit der anwesenden und abstimmenden Mitglieder gefasst, sofern solche Beschlüsse nicht von der Mehrheit in einer der in Absatz 9
+genannten Kammern abgelehnt werden. Bei seiner Beschlussfassung bemüht sich
+der Rat, den Interessen aller Mitglieder der Behörde gerecht zu werden.
 6. Zur Erleichterung weiterer Verhandlungen kann der Rat eine Beschlussfassung
 vertagen, solange noch nicht alle Bemühungen um einen Konsens über eine Frage
 erschöpft zu sein scheinen.
@@ -622,9 +612,8 @@ keine Anwendung.
 9. a)
 
 Jede nach Absatz 15 Buchstaben a–c gewählte Staatengruppe wird für die
-Zwecke der Abstimmung im Rat als eine Kammer behandelt. Die nach
-Absatz 15 Buchstaben d und e gewählten Entwicklungsstaaten werden für
-die Zwecke der Abstimmung im Rat als eine einzige Kammer behandelt.
+Zwecke der Abstimmung im Rat als eine Kammer behandelt. Die nach Absatz 15 Buchstaben d und e gewählten Entwicklungsstaaten werden für die
+Zwecke der Abstimmung im Rat als eine einzige Kammer behandelt.
 
 b)
 
@@ -643,11 +632,18 @@ sind, bestimmen, wie dieses Prinzip in der jeweiligen Gruppe angewendet wird.
 11. a) Der Rat billigt eine Empfehlung der Rechts- und Fachkommission zur
 Bestätigung eines Arbeitsplans, sofern er nicht mit Zweidrittelmehrheit seiner anwesenden und abstimmenden Mitglieder, einschliesslich der Mehrheit
 der anwesenden und abstimmenden Mitglieder in jeder der Kammern des
-Rates, beschliesst, den Arbeitsplan abzulehnen. Unterlässt es der Rat, innerhalb einer vorgeschriebenen Frist über eine Empfehlung zur Bestätigung
-eines Arbeitsplans zu beschliessen, so gilt die Empfehlung nach Ablauf dieser Frist als vom Rat gebilligt. Die vorgeschriebene Frist beträgt üblicherweise 60 Tage, sofern der Rat nicht beschliesst, eine längere Frist vorzusehen. Empfiehlt die Kommission die Ablehnung eines Arbeitsplans oder gibt
-sie keine Empfehlung ab, so kann der Rat nach seiner Geschäftsordnung für
-die Beschlussfassung über Sachfragen den Arbeitsplan dennoch bestätigen.
+Rates, beschliesst, den Arbeitsplan abzulehnen. Unterlässt es der Rat, innerhalb einer vorgeschriebenen Frist über eine Empfehlung zur Bestätigung eines Arbeitsplans zu beschliessen, so gilt die Empfehlung nach Ablauf dieser
+Frist als vom Rat gebilligt. Die vorgeschriebene Frist beträgt üblicherweise
+60 Tage, sofern der Rat nicht beschliesst, eine längere Frist vorzusehen.
+Empfiehlt die Kommission die Ablehnung eines Arbeitsplans oder gibt sie
+keine Empfehlung ab, so kann der Rat nach seiner Geschäftsordnung für die
+Beschlussfassung über Sachfragen den Arbeitsplan dennoch bestätigen.
+13
+
+0.747.305.151
 b)
+
+Schifffahrt
 
 Artikel 162 Absatz 2 Buchstabe j des Seerechtsübereinkommens findet keine
 Anwendung.
@@ -656,27 +652,21 @@ Anwendung.
 dem im Seerechtsübereinkommen vorgesehenen Streitbeilegungsverfahren unterworfen.
 13. Beschlüsse durch Abstimmung in der Rechts- und Fachkommission werden mit
 der Mehrheit der anwesenden und abstimmenden Mitglieder gefasst.
-
-13
-
-0.747.305.151
-
-Schifffahrt
-
 14. Teil XI Abschnitt 4 Unterabschnitte B und C des Seerechtsübereinkommens
 wird in Übereinstimmung mit dem vorliegenden Abschnitt ausgelegt und angewendet.
 15. Der Rat besteht aus 36 Mitgliedern der Behörde, die von der Versammlung in
 folgender Reihenfolge gewählt werden:
+
+14
+
 a)
 
 vier Mitglieder aus den Vertragsstaaten, die während der letzten fünf Jahre,
-für die Statistiken vorliegen, entweder mehr als 2 Prozent des Wertes des
-gesamten Weltverbrauchs der Rohstoffe, die aus den aus dem Gebiet gewinnbaren Mineraliengruppen erzeugt werden, verbraucht oder Nettoeinfuhren von mehr als 2 Prozent des Wertes der gesamten Welteinfuhr dieser
-Rohstoffe vorgenommen haben; unter diesen vier Mitgliedern müssen sich
-ein Staat der osteuropäischen Region, der gemessen am Bruttosozialprodukt
-die grösste Wirtschaft in der Region aufweist, und der Staat befinden, der
-gemessen am Bruttosozialprodukt bei Inkrafttreten des Seerechtsübereinkommens die grösste Wirtschaft aufweist, sofern diese Staaten in dieser
-Gruppe vertreten sein wollen;
+für die Statistiken vorliegen, entweder mehr als 2 Prozent des Wertes des gesamten Weltverbrauchs der Rohstoffe, die aus den aus dem Gebiet gewinnbaren Mineraliengruppen erzeugt werden, verbraucht oder Nettoeinfuhren
+von mehr als 2 Prozent des Wertes der gesamten Welteinfuhr dieser Rohstoffe vorgenommen haben; unter diesen vier Mitgliedern müssen sich ein
+Staat der osteuropäischen Region, der gemessen am Bruttosozialprodukt die
+grösste Wirtschaft in der Region aufweist, und der Staat befinden, der gemessen am Bruttosozialprodukt bei Inkrafttreten des Seerechtsübereinkommens die grösste Wirtschaft aufweist, sofern diese Staaten in dieser Gruppe
+vertreten sein wollen;
 
 b)
 
@@ -700,24 +690,22 @@ die von Staaten mit grosser Bevölkerung, von Binnenstaaten oder geographisch be
 Importeure der aus dem Gebiet gewinnbaren Mineraliengruppen sind, von
 Staaten, die mögliche Erzeuger dieser Mineralien sind, und von am wenigsten entwickelten Staaten;
 
+Durchführung des Teiles XI des Seerechtsübereinkommens der
+der Vereinten Nationen. Übereink.
+
 e)
 
+0.747.305.151
+
 18 Mitglieder, die nach dem Grundsatz der gerechten geographischen Verteilung der Gesamtheit der Sitze im Rat gewählt werden; aus jeder geographischen Region muss mindestens ein Mitglied nach diesem Buchstaben
-gewählt werden. Zu diesem Zweck gelten als geographische Regionen:
-Afrika, Asien, Osteuropa, Lateinamerika und die Karibik sowie Westeuropa
+gewählt werden. Zu diesem Zweck gelten als geographische Regionen: Afrika, Asien, Osteuropa, Lateinamerika und die Karibik sowie Westeuropa
 und andere Staaten.
 
 16. Artikel 161 Absatz 1 des Seerechtsübereinkommens findet keine Anwendung.
 
 Abschnitt 4: Überprüfungskonferenz
 Die Bestimmungen in Artikel 155 Absätze 1, 3 und 4 des Seerechtsübereinkommens
-über die Überprüfungskonferenz finden keine Anwendung. Ungeachtet des Artikels 314 Absatz 2 des Seerechtsübereinkommens kann die Versammlung auf Emp14
-
-Durchführung des Teiles XI des Seerechtsübereinkommens. Übereink.
-
-0.747.305.151
-
-fehlung des Rates jederzeit eine Überprüfung der in Artikel 155 Absatz 1 des Seerechtsübereinkommens bezeichneten Angelegenheiten vornehmen. Änderungen, die
+über die Überprüfungskonferenz finden keine Anwendung. Ungeachtet des Artikels 314 Absatz 2 des Seerechtsübereinkommens kann die Versammlung auf Empfehlung des Rates jederzeit eine Überprüfung der in Artikel 155 Absatz 1 des Seerechtsübereinkommens bezeichneten Angelegenheiten vornehmen. Änderungen, die
 sich auf das vorliegende Übereinkommen und Teil XI beziehen, unterliegen den in
 den Artikeln 314, 315 und 316 des Seerechtsübereinkommens vorgesehenen Verfahren; allerdings müssen die Grundsätze, die Ordnung und die anderen Bedingungen,
 die in Artikel 155 Absatz 2 des Seerechtsübereinkommens genannt sind, beibehalten
@@ -738,13 +726,16 @@ Können das Unternehmen oder Entwicklungsstaaten Tiefseebergbautechnologie nicht
 und ihre jeweiligen befürwortenden Staaten auffordern, mit ihr zur Erleichterung des Erwerbs von Tiefseebergbautechnologie durch das Unternehmen
 oder seine gemeinschaftliche Unternehmung oder durch einen oder mehrere
 Entwicklungsstaaten, die sich um den Erwerb solcher Technologie zu angemessenen und annehmbaren kommerziellen Bedingungen im Einklang mit
-dem wirksamen Schutz der Rechte des geistigen Eigentums bemühen,
-zusammenzuarbeiten. Die Vertragsstaaten verpflichten sich, zu diesem
-Zweck uneingeschränkt und wirksam mit der Behörde zusammenzuarbeiten
-und dafür zu sorgen, dass die von ihnen befürworteten Vertragsnehmer
-ebenfalls uneingeschränkt mit der Behörde zusammenarbeiten.
+dem wirksamen Schutz der Rechte des geistigen Eigentums bemühen, zusammenzuarbeiten. Die Vertragsstaaten verpflichten sich, zu diesem Zweck
+uneingeschränkt und wirksam mit der Behörde zusammenzuarbeiten und dafür zu sorgen, dass die von ihnen befürworteten Vertragsnehmer ebenfalls
+uneingeschränkt mit der Behörde zusammenarbeiten.
 
+15
+
+0.747.305.151
 c)
+
+Schifffahrt
 
 In der Regel fördern die Vertragsstaaten die internationale technische und
 wissenschaftliche Zusammenarbeit in Bezug auf Tätigkeiten im Gebiet zwischen den jeweils Beteiligten oder durch Ausarbeitung von Programmen zur
@@ -756,6 +747,9 @@ Schutzes und der Bewahrung der Meeresumwelt.
 
 Abschnitt 6: Produktionspolitik
 1. Die Produktionspolitik der Behörde beruht auf folgenden Grundsätzen:
+
+16
+
 a)
 
 Die Erschliessung der Ressourcen des Gebiets erfolgt nach vernünftigen
@@ -765,17 +759,12 @@ b)
 
 Das Allgemeine Zoll- und Handelsabkommen, seine einschlägigen Kodizes
 und Folge- oder Ablöseübereinkünfte gelten für Tätigkeiten im Gebiet.
-15
-
-0.747.305.151
-
-Schifffahrt
 
 c)
 
-Insbesondere dürfen Tätigkeiten im Gebiet nicht subventioniert werden,
-sofern dies nicht im Rahmen der unter Buchstabe b genannten Übereinkünfte erlaubt ist. Subventionierungen für die Zwecke dieser Grundsätze
-sind im Rahmen der unter Buchstabe b bezeichneten Übereinkünfte definiert.
+Insbesondere dürfen Tätigkeiten im Gebiet nicht subventioniert werden, sofern dies nicht im Rahmen der unter Buchstabe b genannten Übereinkünfte
+erlaubt ist. Subventionierungen für die Zwecke dieser Grundsätze sind im
+Rahmen der unter Buchstabe b bezeichneten Übereinkünfte definiert.
 
 d)
 
@@ -799,7 +788,12 @@ Buchstabe b) genannten Übereinkünfte gilt Folgendes:
 i) Sind die Vertragsstaaten Vertragsparteien dieser Übereinkünfte, so nehmen sie die in diesen Übereinkünften vorgesehenen Streitbeilegungsverfahren in Anspruch;
 ii) sind einer oder mehrere der betreffenden Vertragsstaaten nicht Vertragsparteien dieser Übereinkünfte, so nehmen sie die im Seerechtsübereinkommen vorgesehenen Streitbeilegungsverfahren in Anspruch.
 
+Durchführung des Teiles XI des Seerechtsübereinkommens der
+der Vereinten Nationen. Übereink.
+
 g)
+
+0.747.305.151
 
 In Fällen, in denen auf Grund der unter Buchstabe b bezeichneten Übereinkünfte die Feststellung getroffen wird, dass ein Vertragsstaat eine Subventionierung vorgenommen hat, die verboten ist oder zu einer Schädigung der
 Interessen eines anderen Vertragsstaats geführt hat, und in denen von dem
@@ -811,13 +805,6 @@ in Absatz 1 Buchstabe b genannten Übereinkünften sowie aus einschlägigen Frei
 3. Die Entgegennahme durch einen Vertragsnehmer von anderen als auf Grund der
 in Absatz 1 Buchstabe b bezeichneten Übereinkünfte erlaubten Subventionen stellt
 eine Verletzung der grundlegenden Bedingungen des Vertrags dar, der den Arbeitsplan zur Durchführung von Tätigkeiten im Gebiet bildet.
-
-16
-
-Durchführung des Teiles XI des Seerechtsübereinkommens. Übereink.
-
-0.747.305.151
-
 4. Jeder Vertragsstaat, der Grund zu der Annahme hat, dass ein Verstoss gegen die
 Vorschriften des Absatzes 1 Buchstaben b–d oder des Absatzes 3 vorliegt, kann
 nach Absatz 1 Buchstabe f oder g Streitbeilegungsverfahren einleiten.
@@ -843,21 +830,23 @@ ihrer Mittel, die den zur Deckung ihrer Verwaltungskosten erforderlichen
 Betrag übersteigen. Der für diesen Zweck bereitgestellte Betrag wird auf
 Empfehlung des Finanzausschusses von Zeit zu Zeit vom Rat festgelegt. Für
 die Errichtung des Fonds für wirtschaftliche Hilfe werden lediglich Mittel
-aus Zahlungen von Vertragsnehmern einschliesslich des Unternehmens
-sowie freiwillige Beiträge verwendet.
+aus Zahlungen von Vertragsnehmern einschliesslich des Unternehmens sowie freiwillige Beiträge verwendet.
+
+17
+
+0.747.305.151
+
+Schifffahrt
 
 b)
 
 Entwicklungsstaaten mit Landproduktion, bei denen festgestellt wurde, dass
 ihre Wirtschaft durch den Abbau von Mineralien vom Tiefseeboden schwer
-betroffen ist, erhalten Hilfe aus dem Fonds für wirtschaftliche Hilfe der
-Behörde.
+betroffen ist, erhalten Hilfe aus dem Fonds für wirtschaftliche Hilfe der Behörde.
 
 c)
 
-Die Behörde stellt betroffenen Entwicklungsstaaten mit Landproduktion
-Hilfe aus dem Fonds zur Verfügung, gegebenenfalls in Zusammenarbeit mit
-bestehenden weltweiten oder regionalen Entwicklungseinrichtungen, welche
+Die Behörde stellt betroffenen Entwicklungsstaaten mit Landproduktion Hilfe aus dem Fonds zur Verfügung, gegebenenfalls in Zusammenarbeit mit bestehenden weltweiten oder regionalen Entwicklungseinrichtungen, welche
 über die zur Durchführung solcher Hilfsprogramme notwendige Infrastruktur und die erforderlichen Fachkenntnisse verfügen.
 
 d)
@@ -865,18 +854,14 @@ d)
 Umfang und Dauer der Hilfe werden in jedem Einzelfall festgelegt. Dabei
 werden Art und Tragweite der Probleme, denen die betroffenen Entwicklungsstaaten mit Landproduktion gegenüberstehen, angemessen berücksichtigt.
 
-2. Artikel 151 Absatz 10 des Seerechtsübereinkommens wird mit Hilfe der in
-Absatz 1 bezeichneten Massnahmen der wirtschaftlichen Hilfe durchgeführt. Artikel 160 Absatz 2 Buchstabe l, Artikel 162 Absatz 2 Buchstabe n, Artikel 164
-17
-
-0.747.305.151
-
-Schifffahrt
-
-Absatz 2 Buchstabe d, Artikel 171 Buchstabe f und Artikel 173 Absatz 2 Buchstabe c des Seerechtsübereinkommens werden entsprechend ausgelegt.
+2. Artikel 151 Absatz 10 des Seerechtsübereinkommens wird mit Hilfe der in Absatz 1 bezeichneten Massnahmen der wirtschaftlichen Hilfe durchgeführt. Artikel 160 Absatz 2 Buchstabe l, Artikel 162 Absatz 2 Buchstabe n, Artikel 164 Absatz 2 Buchstabe d, Artikel 171 Buchstabe f und Artikel 173 Absatz 2 Buchstabe c
+des Seerechtsübereinkommens werden entsprechend ausgelegt.
 
 Abschnitt 8: Finanzielle Bestimmungen der Verträge
 1. Folgende Grundsätze dienen als Grundlage zur Aufstellung von Regeln, Vorschriften und Verfahren für die finanziellen Bestimmungen der Verträge:
+
+18
+
 a)
 
 Das System der Zahlungen an die Behörde muss sowohl für den Vertragsnehmer als auch für die Behörde angemessen sein und ausreichende Mittel für die
@@ -895,8 +880,7 @@ Das System soll einfach sein und weder für die Behörde noch für den Vertragsn
 Systems von Förderabgaben oder eines kombinierten Systems aus Förderabgaben und Gewinnbeteiligung soll geprüft werden. Werden alternative
 Systeme beschlossen, so hat der Vertragsnehmer das Recht, das auf seinen
 Vertrag anwendbare System zu wählen. Jede spätere Änderung in der Wahl
-zwischen alternativen Systemen erfolgt einvernehmlich zwischen der
-Behörde und dem Vertragsnehmer.
+zwischen alternativen Systemen erfolgt einvernehmlich zwischen der Behörde und dem Vertragsnehmer.
 
 d)
 
@@ -904,6 +888,11 @@ Mit Aufnahme der kommerziellen Produktion ist eine feste Jahresgebühr zu
 zahlen. Diese Gebühr kann gegen andere fällige Zahlungen im Rahmen des
 nach Buchstabe c angenommenen Systems verrechnet werden. Die Höhe der
 Gebühr wird vom Rat festgelegt.
+
+Durchführung des Teiles XI des Seerechtsübereinkommens der
+der Vereinten Nationen. Übereink.
+
+0.747.305.151
 
 e)
 
@@ -920,12 +909,6 @@ Streitigkeiten über die Auslegung oder Anwendung der auf diesen Grundsätzen be
 Anwendung.
 3. Im Hinblick auf die Durchführung der Anlage III Artikel 13 Absatz 2 des Seerechtsübereinkommens beträgt die Gebühr für die Bearbeitung von Anträgen auf
 Bestätigung eines Arbeitsplans, der auf eine Phase beschränkt ist, nämlich die Erforschungs- oder die Abbauphase, 250 000 US-Dollar.
-
-18
-
-Durchführung des Teiles XI des Seerechtsübereinkommens. Übereink.
-
-0.747.305.151
 
 Abschnitt 9: Der Finanzausschuss
 1. Hiermit wird ein Finanzausschuss gebildet. Der Ausschuss besteht aus 15 Mitgliedern, die über geeignete Fähigkeiten in finanziellen Angelegenheiten verfügen.
@@ -946,10 +929,17 @@ Wiederwahl ist zulässig.
 5. Im Fall des Todes, der Arbeitsunfähigkeit oder des Rücktritts eines Mitglieds
 des Finanzausschusses vor Ablauf seiner Amtszeit wählt die Versammlung für den
 Rest der Amtszeit ein Mitglied aus derselben geographischen Region oder Staatengruppe.
+
+19
+
+0.747.305.151
+
+Schifffahrt
+
 6. Die Mitglieder des Finanzausschusses dürfen kein finanzielles Interesse an einer
-Tätigkeit in Angelegenheiten haben, über die der Ausschuss Empfehlungen
-abzugeben hat. Sie dürfen auch nach Beendigung ihrer Tätigkeit vertrauliche Informationen nicht preisgeben, die ihnen auf Grund ihrer Aufgaben für die Behörde zur
-Kenntnis gelangen.
+Tätigkeit in Angelegenheiten haben, über die der Ausschuss Empfehlungen abzugeben hat. Sie dürfen auch nach Beendigung ihrer Tätigkeit vertrauliche Informationen
+nicht preisgeben, die ihnen auf Grund ihrer Aufgaben für die Behörde zur Kenntnis
+gelangen.
 7. Beschlüsse der Versammlung und des Rates über folgende Themen stützen sich
 auf Empfehlungen des Finanzausschusses:
 a)
@@ -972,12 +962,6 @@ d)
 
 der Verwaltungshaushalt;
 
-19
-
-0.747.305.151
-
-Schifffahrt
-
 e)
 
 die finanziellen Verpflichtungen der Vertragsstaaten aus der Durchführung
@@ -986,8 +970,7 @@ Verwaltung und Haushalt von Vorschlägen und Empfehlungen, die Ausgaben aus den 
 
 f)
 
-die Regeln, Vorschriften und Verfahren über die gerechte Verteilung der
-finanziellen und der sonstigen wirtschaftlichen Vorteile, die aus Tätigkeiten
+die Regeln, Vorschriften und Verfahren über die gerechte Verteilung der finanziellen und der sonstigen wirtschaftlichen Vorteile, die aus Tätigkeiten
 im Gebiet stammen, und die darüber zu fassenden Beschlüsse.
 
 8. Die Beschlüsse des Finanzausschusses über Verfahrensfragen bedürfen der
@@ -997,17 +980,17 @@ diesem Abschnitt Genüge getan.
 
 20
 
-Durchführung des Teiles XI des Seerechtsübereinkommens. Übereink.
+Durchführung des Teiles XI des Seerechtsübereinkommens der
+der Vereinten Nationen. Übereink.
 
 0.747.305.151
 
-Geltungsbereich am 6. Oktober 20114
+Geltungsbereich am 9. Februar 20164
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
@@ -1039,6 +1022,7 @@ Côte d’Ivoire
 Dänemark
 Deutschland
 Dominikanische Republik
+Ecuador
 Estland
 Europäische Union
 Fidschi
@@ -1098,6 +1082,7 @@ Griechenland
 1994
 10. Juli
 2009
+24. September 2012
 26. August
 2005 B
 1. April
@@ -1166,6 +1151,8 @@ Griechenland
 1996
 10. August
 2008
+24. Oktober
+2012
 25. September 2005
 1. Mai
 1998
@@ -1186,8 +1173,7 @@ Griechenland
 
 4
 
-AS 2009 3431 und 2011 5147. Eine aktualisierte Fassung des Geltungsbereichs findet
-sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
+AS 2009 3411, 2011 5147 und 2016 623. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 21
 
@@ -1199,8 +1185,7 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
@@ -1216,9 +1201,10 @@ Island
 Italien
 Jamaika
 Japan
+Jemen
 Jordanien
 Kamerun
-Kanada
+Kanada*
 Kap Verde
 Katar
 Kenia
@@ -1245,7 +1231,6 @@ Mauretanien
 Mauritius
 Mazedonien
 Mexiko
-Mikronesien
 
 11. Februar
 1997
@@ -1270,6 +1255,8 @@ Mikronesien
 1995
 20. Juni
 1996
+13. Oktober
+2014 B
 27. November 1995
 28. August
 2002
@@ -1319,7 +1306,6 @@ Mikronesien
 1994
 10. April
 2003 B
-6. September 1995
 
 13. März
 1997
@@ -1345,6 +1331,7 @@ Mikronesien
 1996
 28. Juli
 1996
+12. November 2014
 28. Juli
 1996
 27. September 2002
@@ -1395,12 +1382,11 @@ Mikronesien
 1996
 10. Mai
 2003
-28. Juli
-1996
 
 22
 
-Durchführung des Teiles XI des Seerechtsübereinkommens. Übereink.
+Durchführung des Teiles XI des Seerechtsübereinkommens der
+der Vereinten Nationen. Übereink.
 
 0.747.305.151
 
@@ -1408,11 +1394,11 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Mikronesien
 Moldau
 Monaco
 Mongolei
@@ -1425,16 +1411,19 @@ Nepal
 Neuseeland
 Nicaragua
 Niederlandea
+Aruba
 Curaçao
 Karibische Gebiete (Bonaire,
 Sint Eustatius und Saba)
 Sint Maarten
+Niger
 Nigeria
 Niue
 Norwegen
 Oman
 Österreich*
 Pakistan
+Palästina
 Panama
 Papua-Neuguinea
 Paraguay
@@ -1452,9 +1441,8 @@ Schweiz
 Senegal
 Serbien
 Seychellen
-Sierra Leone
-Simbabwe
 
+6. September 1995
 6. Februar
 2007
 20. März
@@ -1478,9 +1466,13 @@ Simbabwe
 2000
 28. Juni
 1996
+23. Juli
+2014
 13. Februar
 2009
 
+28. Juli
+1996
 8. März
 2007
 28. Juli
@@ -1503,6 +1495,8 @@ Simbabwe
 2000
 28. Juli
 1996
+23. Juli
+2014
 13. Februar
 2009
 
@@ -1510,6 +1504,8 @@ Simbabwe
 2009
 13. Februar
 2009
+7. August
+2013
 28. Juli
 1995
 11. Oktober
@@ -1522,6 +1518,8 @@ Simbabwe
 1995
 26. Februar
 1997
+2. Januar
+2015
 1. Juli
 1996 B
 14. Januar
@@ -1552,14 +1550,12 @@ Simbabwe
 28. Juli
 1995
 15. Dezember 1994
-12. Dezember 1994
-28. Juli
-1995
 
 13. Februar
 2009
 13. Februar
 2009
+6. September 2013
 28. Juli
 1996
 10. November 2006
@@ -1571,6 +1567,8 @@ Simbabwe
 1996
 28. März
 1997
+1. Februar
+2015
 31. Juli
 1996
 13. Februar
@@ -1603,11 +1601,6 @@ Simbabwe
 1996
 28. Juli
 1996
-28. Juli
-1996
-28. Juli
-1996
-
 23
 
 0.747.305.151
@@ -1618,11 +1611,12 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Sierra Leone
+Simbabwe
 Singapur
 Slowakei
 Slowenien
@@ -1630,8 +1624,10 @@ Spanien
 Sri Lanka
 Südafrika
 Suriname
+Swasiland
 Tansania
 Thailand
+Timor-Leste
 Togo
 Tonga
 Trinidad und Tobago
@@ -1662,10 +1658,10 @@ Kaimaninseln
 Montserrat
 Pitcairn-Inseln (Ducie, Oeno,
 Henderson und Pitcairn)
-St. Helena und Nebengebiete
-(Ascension und Tristan da
-Cunha)
 
+12. Dezember 1994
+28. Juli
+1995
 17. November 1994
 8. Mai
 1996
@@ -1678,10 +1674,13 @@ Cunha)
 23. Dezember 1997
 9. Juli
 1998
+24. September 2012
 25. Juni
 1998
 15. Mai
 2011 B
+8. Januar
+2013
 28. Juli
 1995
 2. August
@@ -1722,6 +1721,10 @@ Cunha)
 1996
 28. Juli
 1996
+28. Juli
+1996
+28. Juli
+1996
 14. Februar
 1997
 28. Juli
@@ -1730,10 +1733,14 @@ Cunha)
 1998
 8. August
 1998
+24. Oktober
+2012
 25. Juli
 1998
 14. Juni
 2011
+7. Februar
+2013
 28. Juli
 1996
 28. Juli
@@ -1814,57 +1821,53 @@ Cunha)
 
 1997
 
-25. Juli
-
-1997
-
-24. August
-
-1997
-
 24
 
-Durchführung des Teiles XI des Seerechtsübereinkommens. Übereink.
+Durchführung des Teiles XI des Seerechtsübereinkommens der
+der Vereinten Nationen. Übereink.
 
 Vertragsstaaten
 
-Ratifikation
-Beitritt (B)
-Nachfolgeerklärung
-(N)
-
+St. Helena und Nebengebiete
+(Ascension und Tristan da
+Cunha)
 Turks- und Caicosinseln
 Vietnam
 Zypern
 
+Ratifikation
+Beitritt (B)
+Nachfolgeerklärung (N)
+
+25. Juli
 25. Juli
 27. April
 27. Juli
-
-*
-
-a
 
 0.747.305.151
 
 Inkrafttreten
 
 1997
+1997
 2006 B
 1995
 
+24. August
 24. August
 26. Mai
 28. Juli
 
 1997
+1997
 2006
 1996
 
-Vorbehalte und Erklärungen.
-Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen:
-http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.
-Für das Königreich in Europa.
+* Vorbehalte, Erklärungen und Einwendungen.
+Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht. Die
+französischen und englischen Texte können auf der Internetseite der Vereinten Nationen:
+http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+a Für das Königreich in Europa.
 
 25
 

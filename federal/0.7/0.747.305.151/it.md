@@ -4,8 +4,8 @@ sr: "0.747.305.151"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/417"
 title: "Accordo del 28 luglio 1994 relativo all'attuazione della Parte XI della Convenzione delle Nazioni Unite sul diritto del mare del 10 dicembre 1982 (con allegato)"
 lang: "it"
-version: "2011-10-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/417/20111006/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-417-20111006-it-pdf-a.pdf"
+version: "2016-02-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/417/20160209/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-417-20160209-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approvato dall’Assemblea federale il 19 dicembre 20082
 Strumento di ratifica depositato dalla Svizzera il 1° maggio 2009
 Entrato in vigore per la Svizzera il 31 maggio 2009
 
-(Stato 6 ottobre 2011)
+(Stato 9 febbraio 2016)
 
 Gli Stati contraenti del presente Accordo,
 riconoscendo l’importante contributo della Convenzione delle Nazioni Unite sul
@@ -42,17 +42,17 @@ desiderando agevolare la partecipazione universale alla Convenzione;
 ritenendo che un accordo in merito all’attuazione della Parte XI sarebbe il modo
 migliore di raggiungere questo obiettivo;
 hanno convenuto quanto segue:
+
 Art. 1
 
 Attuazione della Parte XI
 
 1. Gli Stati contraenti del presente Accordo si impegnano ad attuare la Parte XI
 conformemente al presente Accordo.
-2. L’allegato è parte integrante del presente Accordo.
+
 RU 2009 3411; FF 2008 3487
 1
-Traduzione dall’originale francese e inglese. Il testo originale francese è pubblicato sotto
-lo stesso numero nell’ediz. franc. della presente Raccolta.
+Dai testi originali francese ed inglese.
 2
 Art. 1 cpv. 1 del DF del 19 dic. 2008 (RU 2009 3207).
 3
@@ -61,9 +61,11 @@ RS 0.747.305.15
 1
 
 0.747.305.151
-Art. 2
 
-Navigazione marittima
+Navigazione
+
+2. L’allegato è parte integrante del presente Accordo.
+Art. 2
 
 Rapporti tra il presente Accordo e la Parte XI
 
@@ -118,16 +120,16 @@ Procedura semplificata
 1. Gli Stati o i soggetti che abbiano depositato uno strumento di ratifica, conferma
 formale o adesione relativo alla Convenzione prima della data di adozione del presente Accordo e che abbiano firmato il presente Accordo conformemente all’articolo 4 numero 3 lettera c), si riterrà che abbiano consentito ad essere obbligati dal
 presente Accordo 12 mesi dopo la data della sua adozione, a meno che tali Stati o
-soggetti non notifichino per scritto al depositario prima di quella data che non stanno
-utilizzando la procedura semplificata disposta nel presente articolo.
 
 2
 
-Diritto del mare. Acc. d'attuazione della parte XI della Conv.
-delle Nazioni Unite
+Attuazione della Parte XI della Convenzione delle Nazioni Unite
+sul diritto del mare. Acc.
 
 0.747.305.151
 
+soggetti non notifichino per scritto al depositario prima di quella data che non stanno
+utilizzando la procedura semplificata disposta nel presente articolo.
 2. Nel caso che venisse fatta tale notifica, il consenso ad essere obbligati dal presente Accordo è determinato conformemente all’articolo 4 numero 3 lettera b).
 Art. 6
 
@@ -181,13 +183,12 @@ a quella data non sarà stata soddisfatta la condizione di cui all’articolo 6 
 che richiede il consenso ad essere obbligati dal presente Accordo di almeno sette
 degli Stati di cui al numero 1 lettera a) della risoluzione II (dei quali almeno cinque
 devono essere Stati industrializzati).
-
 3
 
 0.747.305.151
 Art. 8
 
-Navigazione marittima
+Navigazione
 
 Stati contraenti
 
@@ -214,8 +215,8 @@ Fatto a New York, il ventotto luglio millenovecentonovantaquattro.
 
 4
 
-Diritto del mare. Acc. d'attuazione della parte XI della Conv.
-delle Nazioni Unite
+Attuazione della Parte XI della Convenzione delle Nazioni Unite
+sul diritto del mare. Acc.
 
 0.747.305.151
 
@@ -273,7 +274,7 @@ delle prospettive in materia;
 
 0.747.305.151
 
-Navigazione marittima
+Navigazione
 
 e)
 
@@ -335,8 +336,8 @@ dalle procedure adottati in sua applicazione, esso viene approvato dal
 
 6
 
-Diritto del mare. Acc. d'attuazione della parte XI della Conv.
-delle Nazioni Unite
+Attuazione della Parte XI della Convenzione delle Nazioni Unite
+sul diritto del mare. Acc.
 
 0.747.305.151
 
@@ -377,7 +378,7 @@ alle norme, regolamenti e procedure adottati dall’Autorità.
 
 0.747.305.151
 
-Navigazione marittima
+Navigazione
 
 8. Le domande di approvazione dei piani di lavoro di esplorazione, sottoposte al
 numero 6 lettera a) punti i) e ii) sono valutate secondo le procedure disposte nella
@@ -426,8 +427,8 @@ protraggano oltre il 16 novembre 1998. Il Consiglio consente tale partecipazione
 Stato o soggetto abbia fatto tentativi in buona fede di diventare parte
 dell’Accordo e della Convenzione.
 
-Diritto del mare. Acc. d'attuazione della parte XI della Conv.
-delle Nazioni Unite
+Attuazione della Parte XI della Convenzione delle Nazioni Unite
+sul diritto del mare. Acc.
 
 0.747.305.151
 
@@ -480,7 +481,7 @@ commerciale è imminente, o su richiesta di uno Stato i cui aventi la naziona9
 
 0.747.305.151
 
-Navigazione marittima
+Navigazione
 
 lità intendono presentare domanda per l’approvazione di un piano di lavoro
 di sfruttamento.
@@ -541,8 +542,8 @@ e)
 
 valutazione di informazioni e dati relativi alle aree riservate all’Autorità;
 
-Diritto del mare. Acc. d'attuazione della parte XI della Conv.
-delle Nazioni Unite
+Attuazione della Parte XI della Convenzione delle Nazioni Unite
+sul diritto del mare. Acc.
 
 0.747.305.151
 
@@ -592,7 +593,7 @@ sezione.
 
 0.747.305.151
 
-Navigazione marittima
+Navigazione
 
 Sezione 3: Fase decisionale
 1. Le politiche generali dell’Autorità sono decise dall’Assemblea di concerto con il
@@ -638,8 +639,8 @@ votazioni del Consiglio.
 
 12
 
-Diritto del mare. Acc. d'attuazione della parte XI della Conv.
-delle Nazioni Unite
+Attuazione della Parte XI della Convenzione delle Nazioni Unite
+sul diritto del mare. Acc.
 
 0.747.305.151
 
@@ -690,7 +691,7 @@ rappresentati in tale gruppo;
 
 0.747.305.151
 
-Navigazione marittima
+Navigazione
 
 b)
 
@@ -741,8 +742,8 @@ L’Impresa e gli Stati in via di sviluppo che desiderano ottenere la tecnologia
 mineraria dei fondi marini tentano di ottenerla a termini e condizioni commerciali giusti e ragionevoli sul libero mercato, o mediante accordi di azioni
 in compartecipazione.
 
-Diritto del mare. Acc. d'attuazione della parte XI della Conv.
-delle Nazioni Unite
+Attuazione della Parte XI della Convenzione delle Nazioni Unite
+sul diritto del mare. Acc.
 
 0.747.305.151
 
@@ -799,11 +800,12 @@ e)
 
 Il piano di lavoro per lo sfruttamento approvato dall’Autorità con riferimento a ciascuna zona mineraria, indica un programma preventivo di produzione
 che comprende la quantità massima stimata di minerali che verrebbe prodotta annualmente in base al piano di lavoro.
+
 15
 
 0.747.305.151
 
-Navigazione marittima
+Navigazione
 
 f)
 
@@ -848,8 +850,8 @@ riduzioni siano causate da attività condotte nell’Area, si basa sui seguenti 
 
 16
 
-Diritto del mare. Acc. d'attuazione della parte XI della Conv.
-delle Nazioni Unite
+Attuazione della Parte XI della Convenzione delle Nazioni Unite
+sul diritto del mare. Acc.
 
 0.747.305.151
 
@@ -909,7 +911,7 @@ al suo contratto. Ogni successivo cambiamento nella scelta tra sistemi alternati
 
 0.747.305.151
 
-Navigazione marittima
+Navigazione
 
 d)
 
@@ -956,8 +958,8 @@ Essi sono rieleggibili per un ulteriore analogo periodo.
 
 18
 
-Diritto del mare. Acc. d'attuazione della parte XI della Conv.
-delle Nazioni Unite
+Attuazione della Parte XI della Convenzione delle Nazioni Unite
+sul diritto del mare. Acc.
 
 0.747.305.151
 
@@ -1013,9 +1015,9 @@ sono adottate per consenso.
 
 0.747.305.151
 
-Navigazione marittima
+Navigazione
 
-Campo d’applicazione il 6 ottobre 20114
+Campo d’applicazione il 9 febbraio 20164
 Stati partecipanti
 
 Ratifica
@@ -1045,7 +1047,7 @@ Brunei
 Bulgaria
 Burkina Faso
 Camerun
-Canada
+Canada*
 Capo Verde
 Ceca, Repubblica
 Ciad
@@ -1059,6 +1061,8 @@ Côte d’Ivoire
 Croazia
 Cuba
 Danimarca
+Dominicana, Repubblica
+Ecuador
 
 23 giugno
 11 giugno
@@ -1096,6 +1100,8 @@ Danimarca
 5 aprile
 17 ottobre
 16 novembre
+10 luglio
+24 settembre
 
 4
 
@@ -1139,6 +1145,8 @@ Entrata in vigore
 1995
 2002 A
 2004
+2009
+2012
 
 23 luglio
 28 luglio
@@ -1176,8 +1184,10 @@ Entrata in vigore
 28 luglio
 16 novembre
 16 dicembre
+10 agosto
+24 ottobre
 
-RU 2009 3430 e 2011 5147
+RU 2009 3411, 2011 5147 e 2016 623.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
 DFAE (www.dfae.admin.ch/trattati).
 
@@ -1217,9 +1227,11 @@ DFAE (www.dfae.admin.ch/trattati).
 1996
 2002
 2004
+2008
+2012
 
-Diritto del mare. Acc. d'attuazione della parte XI della Conv.
-delle Nazioni Unite
+Attuazione della Parte XI della Convenzione delle Nazioni Unite
+sul diritto del mare. Acc.
 
 Stati partecipanti
 
@@ -1228,7 +1240,6 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
-Dominicana, Repubblica
 Estonia
 Figi
 Filippine
@@ -1269,8 +1280,10 @@ Madagascar
 Malawi
 Maldive
 Malesia
+Malta
+Marocco
+Mauritania
 
-10 luglio
 26 agosto
 28 luglio
 23 luglio
@@ -1311,12 +1324,14 @@ Malesia
 28 settembre
 7 settembre
 14 ottobre
+26 giugno
+31 maggio
+17 luglio
 
 0.747.305.151
 
 Entrata in vigore
 
-2009
 2005 A
 1995
 1997
@@ -1357,8 +1372,10 @@ Entrata in vigore
 2010
 2000
 1996
+1996
+2007
+1996
 
-10 agosto
 25 settembre
 28 luglio
 22 agosto
@@ -1399,8 +1416,10 @@ Entrata in vigore
 28 ottobre
 7 ottobre
 13 novembre
+26 luglio
+30 giugno
+16 agosto
 
-2008
 2005
 1996
 1997
@@ -1441,12 +1460,14 @@ Entrata in vigore
 2010
 2000
 1996
-
+1996
+2007
+1996
 21
 
 0.747.305.151
 
-Navigazione marittima
+Navigazione
 
 Stati partecipanti
 
@@ -1455,9 +1476,6 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
-Malta
-Marocco
-Mauritania
 Maurizio
 Messico
 Micronesia
@@ -1471,17 +1489,20 @@ Namibia
 Nauru
 Nepal
 Nicaragua
+Niger
 Nigeria
 Niue
 Norvegia
 Nuova Zelanda
 Oman
 Paesi Bassia
+Aruba
 Curaçao
 Parte caraibica (Bonaire,
 Sant’Eustachio e Saba)
 Sint Maarten
 Pakistan
+Palestina
 Panama
 Papua Nuova Guinea
 Paraguay
@@ -1494,11 +1515,11 @@ Bermuda
 Caimane, Isole
 Gibilterra
 Guernesey
-Isola di Man
+Isole Falkland e dipendenze
+(Georgia del Sud e isole
+Sandwich del Sud)
+Jersey
 
-26 giugno
-31 maggio
-17 luglio
 4 novembre
 10 aprile
 6 settembre
@@ -1512,17 +1533,16 @@ Isola di Man
 23 gennaio
 2 novembre
 3 maggio
+7 agosto
 28 luglio
 11 ottobre
 24 giugno
 19 luglio
 26 febbraio
 28 giugno
+23 luglio
 13 febbraio
 
-1996
-2007
-1996
 1994
 2003 A
 1995
@@ -1536,17 +1556,16 @@ Isola di Man
 1996
 1998
 2000
+2013
 1995
 2006
 1996 A
 1996
 1997 A
 1996
+2014
 2009
 
-26 luglio
-30 giugno
-16 agosto
 28 luglio
 10 maggio
 28 luglio
@@ -1560,17 +1579,16 @@ Isola di Man
 28 luglio
 2 dicembre
 2 giugno
+6 settembre
 28 luglio
 10 novembre
 28 luglio
 18 agosto
 28 marzo
 28 luglio
+23 luglio
 13 febbraio
 
-1996
-2007
-1996
 1996
 2003
 1996
@@ -1584,17 +1602,20 @@ Isola di Man
 1996
 1998
 2000
+2013
 1996
 2006
 1996
 1996
 1997
 1996
+2014
 2009
 
 13 febbraio
 13 febbraio
 26 febbraio
+2 gennaio
 1° luglio
 14 gennaio
 10 luglio
@@ -1607,11 +1628,11 @@ Isola di Man
 25 luglio
 25 luglio
 25 luglio
-25 luglio
 
 2009
 2009
 1997
+2015
 1996 A
 1997
 1995
@@ -1624,11 +1645,11 @@ Isola di Man
 1997
 1997
 1997
-1997
 
 13 febbraio
 13 febbraio
 28 marzo
+1° febbraio
 31 luglio
 13 febbraio
 28 luglio
@@ -1641,11 +1662,11 @@ Isola di Man
 24 agosto
 24 agosto
 24 agosto
-24 agosto
 
 2009
 2009
 1997
+2015
 1996
 1997
 1996
@@ -1658,14 +1679,25 @@ Isola di Man
 1997
 1997
 1997
+
+25 luglio
+25 luglio
+
+1997
+1997
+
+24 agosto
+24 agosto
+
+1997
 1997
 
 22
 
 Entrata in vigore
 
-Diritto del mare. Acc. d'attuazione della parte XI della Conv.
-delle Nazioni Unite
+Attuazione della Parte XI della Convenzione delle Nazioni Unite
+sul diritto del mare. Acc.
 
 Stati partecipanti
 
@@ -1674,21 +1706,15 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
-Isole Falkland e dipendenze
-(Georgia del Sud e isole
-Sandwich del Sud)
-25 luglio
-Jersey
-25 luglio
 Montserrat
 25 luglio
 Pitcairn, Isole (Ducie, Oeno,
 Henderson e Pitcairn)
 25 luglio
-Sant’Elena e dipendenze (Ascension e Tristan da Cunha)
-25 luglio
-Territorio Britannico
-dell’Oceano Indiano
+Sant’Elena e dipendenze
+(Ascension e Tristan da Cunha) 25 luglio
+Territorio Britannico dell’Oceano
+Indiano
 25 luglio
 TerritorioAntartico Britannico
 25 luglio
@@ -1730,10 +1756,14 @@ Svezia
 25 giugno
 Svizzera
 1° maggio
+Swaziland
+24 settembre
 Tanzania
 25 giugno
 Thailandia
 15 maggio
+Timor Est
+8 gennaio
 Togo
 28 luglio
 Tonga
@@ -1750,21 +1780,23 @@ Uganda
 28 luglio
 Ungheria
 5 febbraio
+Unione europea
+1° aprile
+Uruguay
+7 agosto
+Vanuatu
+10 agosto
+Vietnam
+27 aprile
 
 0.747.305.151
 
 Entrata in vigore
 
 1997
-1997
-1997
 
 24 agosto
-24 agosto
-24 agosto
 
-1997
-1997
 1997
 
 1997
@@ -1800,8 +1832,10 @@ Entrata in vigore
 1998
 1996
 2009
+2012
 1998
 2011 A
+2013
 1995
 1995
 1995
@@ -1810,6 +1844,10 @@ Entrata in vigore
 1999
 1995
 2002 A
+1998
+2007
+1999
+2006 A
 
 24 agosto
 24 agosto
@@ -1832,8 +1870,10 @@ Entrata in vigore
 8 agosto
 28 luglio
 31 maggio
+24 ottobre
 25 luglio
 14 giugno
+7 febbraio
 28 luglio
 28 luglio
 28 luglio
@@ -1842,6 +1882,10 @@ Entrata in vigore
 25 agosto
 28 luglio
 7 marzo
+1° maggio
+6 settembre
+9 settembre
+26 maggio
 
 1997
 1997
@@ -1864,8 +1908,10 @@ Entrata in vigore
 1998
 1996
 2009
+2012
 1998
 2011
+2013
 1996
 1996
 1996
@@ -1874,12 +1920,15 @@ Entrata in vigore
 1999
 1996
 2002
-
+1998
+2007
+1999
+2006
 23
 
 0.747.305.151
 
-Navigazione marittima
+Navigazione
 
 Stati partecipanti
 
@@ -1888,52 +1937,33 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
-Unione europea
-Uruguay
-Vanuatu
-Vietnam
+Yemen
 Zambia
 Zimbabwe
 
-1° aprile
-7 agosto
-10 agosto
-27 aprile
+13 ottobre
 28 luglio
 28 luglio
-
-*
-
-a
-
-24
 
 Entrata in vigore
 
-1998
-2007
-1999
-2006 A
+2014 A
 1995
 1995
 
-1° maggio
-6 settembre
-9 settembre
-26 maggio
+12 novembre
 28 luglio
 28 luglio
 
-1998
-2007
-1999
-2006
+2014
 1996
 1996
 
-Riserve e dichiarazioni.
-Le riserve, obiezioni e dichiarazioni non sono pubblicate nella RU. I testi in francese e in
-inglese possono essere consultati sul sito Internet delle Nazioni Unite:
-http://treaties.un.org/ oppure ottenuti presso la Direzione del diritto internazionale
-pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
-Per il Regno Unito in Europa.
+* Riserve e dichiarazioni.
+Le riserve, dichiarazioni e obiezioni non sono pubblicate nella RU. Il testo, in francese e
+inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite:
+http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto internazionale pubblico
+(DDIP), Sezione Trattati internazionali, 3003 Berna.
+a Per il Regno Unito in Europa.
+
+24
