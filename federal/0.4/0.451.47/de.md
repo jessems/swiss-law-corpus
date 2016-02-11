@@ -4,8 +4,8 @@ sr: "0.451.47"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/420"
 title: "Abkommen vom 15. August 1996 zur Erhaltung der afrikanisch-eurasischen wandernden Wasservögel (mit Anhängen)"
 lang: "de"
-version: "2013-04-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/420/20130424/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-420-20130424-de-pdf-a.pdf"
+version: "2016-02-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/420/20160212/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-420-20160212-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Abgeschlossen in Den Haag am 15. August 1996
 Von der Schweiz unterzeichnet am 15. Oktober 19962
 In Kraft getreten für die Schweiz am 1. November 1999
 
-(Stand am 24. April 2013)
+(Stand am 12. Februar 2016)
 
 Die Vertragsparteien –
 eingedenk dessen, dass das Übereinkommen zur Erhaltung der wandernden wildlebenden Tierarten von 19793 ermutigt, auf internationaler Ebene gemeinsame
@@ -75,6 +75,7 @@ Lebensräume und bei der Schaffung oder Verbesserung wissenschaftlicher und
 administrativer Einrichtungen zur Durchführung dieses Abkommens unterstützt
 werden müssen,
 sind wie folgt übereingekommen:
+
 Art. I
 
 Geltungsbereich, Begriffsbestimmungen und Auslegung
@@ -95,15 +96,15 @@ hervorgeht, die Vertragsparteien dieses Abkommens;
 (f) bedeutet «anwesende und abstimmende Vertragsparteien» die anwesenden
 Vertragsparteien, die eine Ja-Stimme oder Nein-Stimme abgegeben haben;
 bei der Bestimmung der Mehrheit werden die Stimmenthaltungen beim Auszählen der abgegebenen Stimmen nicht mitgezählt.
-
 2
 
-Erhaltung der afrikanisch-eurasischen wandernden Wasservögel
+Erhaltung der afrikanisch-eurasischen wandernden Wasservögel. Abk.
 
 0.451.47
 
 (g) Im Weiteren haben die in Artikel I Absatz 1 Buchstaben (a) bis (k) des
-Übereinkommens festgelegten Begriffe in diesem Abkommen mutatis mutandis dieselbe Bedeutung.
+Übereinkommens festgelegten Begriffe in diesem Abkommen mutatis
+mutandis dieselbe Bedeutung.
 3. Dieses Abkommen ist ein Abkommen im Sinne des Artikels IV Absatz 3 des
 Übereinkommens.
 4. Die Anhänge zu diesem Abkommen sind integrierender Bestandteil desselben.
@@ -186,7 +187,7 @@ welche die Vertragspartner in Bezug auf vorrangige Arten und Probleme in Überei
 
 4
 
-Erhaltung der afrikanisch-eurasischen wandernden Wasservögel
+Erhaltung der afrikanisch-eurasischen wandernden Wasservögel. Abk.
 
 0.451.47
 
@@ -262,7 +263,7 @@ Vertragsparteien vertreten sein, insofern sich nicht mindestens ein Drittel der 
 5. Nur die Vertragsparteien haben ein Stimmrecht. Jede Vertragspartei hat eine
 Stimme, aber Organisationen der regionalen Wirtschaftsintegration , die Vertragsparteien dieses Abkommens sind, üben in den in ihre Zuständigkeit fallenden Angelegenheiten ihr Stimmrecht mit einer Stimmenzahl aus, die der Anzahl ihrer Mitgliedstaaten entspricht, die Vertragsparteien des Abkommens sind. Die Organisa6
 
-Erhaltung der afrikanisch-eurasischen wandernden Wasservögel
+Erhaltung der afrikanisch-eurasischen wandernden Wasservögel. Abk.
 
 0.451.47
 
@@ -332,7 +333,7 @@ mindestens einhundertzwanzig Tage vor der betreffenden Tagung eingereicht und vo
 
 8
 
-Erhaltung der afrikanisch-eurasischen wandernden Wasservögel
+Erhaltung der afrikanisch-eurasischen wandernden Wasservögel. Abk.
 
 0.451.47
 
@@ -418,7 +419,7 @@ Tagung zugestellt. Das Sekretariat leitet den Vertragsparteien Kopien davon umge
 SR 0.453
 SR 0.455
 
-Erhaltung der afrikanisch-eurasischen wandernden Wasservögel
+Erhaltung der afrikanisch-eurasischen wandernden Wasservögel. Abk.
 
 0.451.47
 
@@ -440,8 +441,7 @@ durch die Versammlung der Vertragsparteien in Kraft.
 Tagen kann jede Vertragspartei durch schriftliche Notifikation an den Verwahrer
 einen Vorbehalt in Bezug auf einen weiteren Anhang oder eine Änderung eines
 Anhangs anbringen. Ein solcher Vorbehalt kann jederzeit durch schriftliche Notifikation an den Verwahrer zurückgezogen werden; der weitere Anhang oder die
-Änderung tritt dann am dreissigsten Tag nach Rückzug des Vorbehalts für die
-betreffende Vertragspartei in Kraft.
+Änderung tritt dann am dreissigsten Tag nach Rückzug des Vorbehalts für die betreffende Vertragspartei in Kraft.
 Art. XI
 
 Auswirkung dieses Abkommens auf internationale Übereinkommen
@@ -503,7 +503,7 @@ hinterlegt haben.
 
 12
 
-Erhaltung der afrikanisch-eurasischen wandernden Wasservögel
+Erhaltung der afrikanisch-eurasischen wandernden Wasservögel. Abk.
 
 Art. XV
 
@@ -567,7 +567,7 @@ Geschehen zu Den Haag am fünfzehnten August Neunzehnhundertsechsundneunzig.
 
 14
 
-Erhaltung der afrikanisch-eurasischen wandernden Wasservögel
+Erhaltung der afrikanisch-eurasischen wandernden Wasservögel. Abk.
 
 0.451.47
 Anhang 1
@@ -604,38 +604,150 @@ Natur- und Heimatschutz
 
 Anhang 210
 
-Vogelarten, auf die sich dieses Abkommen bezieht
-SPHENISCIDAE
-Spheniscus demersus
+Wasservogelarten, auf die sich dieses Abkommen bezieht11
+Familie ANATIDAE (Entenverwandte)
+Dendrocygna viduata
+Dendrocygna bicolor
+Thalassornis leuconotus
+Oxyura maccoa
+Oxyura leucocephala
+Cygnus olor
+Cygnus cygnus
+Cygnus columbianus
+Branta bernicla
+Branta leucopsis
+Branta ruficollis
+Anser anser
+Anser fabalis
+Anser brachyrhynchus
+Anser albifrons
+Anser erythropus
+Clangula hyemalis
+Somateria spectabilis
+Somateria mollissima
+Polysticta stelleri
+Melanitta fusca
+Melanitta nigra
+Bucephala clangula
+Mergellus albellus
+Mergus merganser
+Mergus serrator
+Alopochen aegyptiaca
+Tadorna tadorna
+Tadorna ferruginea
+Tadorna cana
+Plectropterus gambensis
+Sarkidiornis melanotos
+Nettapus auritus
+10
+11
 
-Brillenpinguin
+16
 
-GAVIIDAE
-Gavia stellata
-Gavia arctica
-Gavia immer
-Gavia adamsii
+Witwenpfeifgans
+Gelbbrustpfeifgans
+Weissrückenpfeifgans
+Weissrückenente
+Maccoaente
+Weisskopfruderente
+Höckerschwan
+Singschwan
+Zwergschwan
+Ringelgans
+Weisswangengans
+Rothalsgans
+Graugans
+Saatgans
+Kurzschnabelgans
+Blässgans
+Zwerggans
+Eisente
+Prachteiderente
+Eiderente
+Scheckente
+Samtente
+Trauerente
+Schellente
+Zwergsäger
+Gänsesäger
+Mittelsäger
+Nilgans
+Brandgans
+Rostgans
+Graukopfkasarka
+Sporengans
+Glanzente
+Afrikanische Zwergente
 
-Sterntaucher
-Eurasischer Prachttaucher
-Eistaucher
-Gelbschnabeltaucher
+Fassung gemäss Änd. vom 14. Nov. 2015, in Kraft seit 12. Febr. 2016 (AS 2017 2485).
+Mit Resolution 6.1 der MoP6 2015 wurde eine neue taxonomische Ordnung gestützt auf
+das «Handbook of the Birds of the World» (2014) übernommen. Dies führt zu weitreichenden Änderungen bei den wissenschaftlichen Bezeichnungen. Die Anhänge 2 und 3,
+sowie die Tabelle 1 werden entsprechend angepasst.
 
-PODICIPEDIDAE
+Erhaltung der afrikanisch-eurasischen wandernden Wasservögel. Abk.
+
+Marmaronetta angustirostris
+Netta rufina
+Netta erythrophthalma
+Aythya ferina
+Aythya nyroca
+Aythya fuligula
+Aythya marila
+Spatula querquedula
+Spatula hottentota
+Spatula clypeata
+Mareca strepera
+Mareca penelope
+Anas undulata
+Anas platyrhynchos
+Anas capensis
+Anas erythrorhyncha
+Anas acuta
+Anas crecca
+
+0.451.47
+
+Marmelente
+Kolbenente
+Rotaugenente
+Tafelente
+Moorente
+Reiherente
+Bergente
+Knäckente
+Hottentottenente
+Löffelente
+Schnatterente
+Pfeifente
+Gelbschnabelente
+Stockente
+Fahlente
+Rotschnabelente
+Spiessente
+Krickente
+
+Familie PODICIPEDIDAE (Lappentaucher)
 Tachybaptus ruficollis
-Podiceps cristatus
 Podiceps grisegena
+Podiceps cristatus
 Podiceps auritus
 Podiceps nigricollis
 
 Zwergtaucher
-Haubentaucher
 Rothalstaucher
+Haubentaucher
 Ohrentaucher
 Schwarzhalstaucher
 
-PHAETHONTIDAE
-Phaethon aetherus
+Familie PHOENICOPTERIDAE (Flamingos)
+Phoenicopterus roseus
+Phoeniconaias minor
+
+Rosaflamingo
+Zwergflamingo
+
+Familie PHAETHONTIDAE (Tropikvögel)
+Phaethon aethereus
 Phaethon rubricauda
 Phaethon lepturus
 
@@ -643,305 +755,42 @@ Rotschnabel-Tropikvogel
 Rotschwanz-Tropikvogel
 Weissschwanz-Tropikvogel
 
-PELECANIDAE
-Pelecanus onocrotalus
-Pelecanus rufescens
-Pelecanus crispus
-
-Rosapelikan
-Rötelpelikan
-Krauskopfpelikan
-
-SULIDAE
-Sula (Morus) bassana
-Sula (Morus) bassana
-Sula dactylatra
-
-Basstölpel
-Kaptölpel
-Maskentölpel
-
-PHALACROCORACIDAE
-Phalacrocorax coronatus
-Phalacrocorax pygmaeus
-Phalacrocorax neglectus
-Phalacrocorax carbo
-Phalacrocorax nigrogularis
-Phalacrocorax capensis
-10
-
-16
-
-Wahlberg-Scharbe
-Zwergscharbe
-Küstenscharbe
-Kormoran
-Sokotrakormoran (Sokotrascharbe)
-Kapkormoran
-
-Fassung gemäss Beschluss vom 18. Mai 2012, in Kraft seit 16. Aug. 2012
-(AS 2013 1389).
-
-Erhaltung der afrikanisch-eurasischen wandernden Wasservögel
-
-0.451.47
-
-FREGATIDAE
-Fregata minor
-Fregata ariel
-
-Bindenfregattvogel
-Arielfregattvogel
-
-ARDEIDAE
-Egretta ardesiaca
-Egretta vinaceigula
-Egretta garzetta
-Egretta gularis
-Egretta dimorpha
-Ardea cinerea
-Ardea melanocephala
-Ardea purpurea
-Casmerodius albus
-Mesophoyx intermedia
-Bubulcus ibis
-Ardeola ralloides
-Ardeola idae
-Ardeola rufiventris
-Nycticorax nycticorax
-Ixobrychus minutus
-Ixobrychus sturmii
-Botaurus stellaris
-
-Glockenreiher
-Braunkehlreiher
-Seidenreiher
-Küstenreiher
-Meerreiher
-Graureiher
-Schwarzhalsreiher
-Purpurreiher
-Silberreiher
-Mittelreiher
-Kuhreiher
-Rallenreiher
-Dickschnabelreiher
-Rotbauchreiher
-Nachtreiher
-Zwergdommel
-Graurückendommel/Schieferdommel
-Rohrdommel
-
-CICONIIDAE
-Mycteria ibis
-Anastomus lamelligerus
-Ciconia nigra
-Ciconia abdimii
-Ciconia episcopus
-Ciconia ciconia
-Leptoptilos crumeniferus
-
-Nimmersatt
-Mohrenklaffschnabel
-Schwarzstorch
-Abdim-Storch
-Afrikanischer Wollhalsstorch
-Weissstorch
-Marabu
-
-BALAENICIPITIDAE
-Balaeniceps rex
-
-Schuhschnabel
-
-THRESKIORNITHIDAE
-Plegadis falcinellus
-Geronticus eremita
-Threskiornis aethiopicus
-Platalea leucorodia
-Platalea alba
-
-Sichler
-Waldrapp
-Heiliger Ibis
-Löffler
-Afrikanischer
-Löffler/Rosenfusslöffler
-
-17
-
-0.451.47
-
-Natur- und Heimatschutz
-
-PHOENICOPTERIDAE
-Phoenicopterus ruber
-Phoeniconaias minor
-
-Rosaflamingo
-Zwergflamingo
-
-ANATIDAE
-Dendrocygna bicolor
-Dendrocygna viduata
-Thalassornis leuconotus
-Oxyura leucocephala
-Oxyura maccoa
-Cygnus olor
-Cygnus cygnus
-Cygnus columbianus
-Anser brachyrhynchus
-Anser fabalis
-Anser albifrons
-Anser erythropus
-Anser anser
-Branta leucopsis
-Branta bernicla
-Branta ruficollis
-Alopochen aegyptiacus
-Tadorna ferruginea
-Tadorna cana
-Tadorna tadorna
-Plectropterus gambensis
-Sarkidiornis melanotos
-Nettapus auritus
-Anas penelope
-Anas strepera
-Anas crecca
-Anas capensis
-Anas platyrhynchos
-Anas undulata
-Anas acuta
-Anas erythrorhyncha
-Anas hottentota
-Anas querquedula
-Anas clypeata
-Marmaronetta angustirostris
-Netta rufina
-Netta erythrophthalma
-Aythya ferina
-Aythya nyroca
-18
-
-Gelbbrust-Pfeifgans
-Witwenpfeifgans (-ente)
-Weissrücken-Pfeifgans
-Weissrückenente
-Weisskopf-Ruderente
-Maccoaente
-Höckerschwan
-Singschwan
-Zwergschwan
-Kurzschnabelgans
-Saatgans
-Blässgans
-Zwerggans
-Graugans
-Weisswangengans
-Ringelgans
-Rothalsgans
-Nilgans
-Rostgans
-Graukopfkasarka
-Brandgans
-Sporengans
-Glanzente
-Afrikanische Zwergente
-Rotbrustzzwerggans
-Pfeifente
-Schnatterente
-Krickente
-Fahlente
-Stockente
-Gelbschnabelente
-Spiessente
-Rotschnabelente
-Hottentottenente
-Knäckente
-Löffelente
-Marmelente
-Kolbenente
-Rotaugenente
-Tafelente
-Moorente
-
-Erhaltung der afrikanisch-eurasischen wandernden Wasservögel
-
-Aythya fuligula
-Aythya marila
-Somateria mollissima
-Somateria spectabilis
-Polysticta stelleri
-Clangula hyemalis
-Melanitta nigra
-Melanitta fusca
-Bucephala clangula
-Mergellus albellus
-Mergus serrator
-Mergus merganser
-
-0.451.47
-
-Reiherente
-Bergente
-Eiderente
-Prachteiderente
-Scheckente
-Eisente
-Trauerente
-Samtente
-Schellente
-Zwergsäger
-Mittelsäger
-Gänsesäger
-
-GRUIDAE
-Balearica pavonina
-Balearica regulorum
-Grus leucogeranus
-Grus virgo
-Grus paradisea
-Grus carunculatus
-Grus grus
-
-Kronenkranich
-Südafrikanischer Kronenkranich
-Schneekranich (Nonnenkranich)
-Jungfernkranich
-Paradieskranich
-Klunkerkranich
-Kranich/Graukranich
-
-RALLIDAE
+Familie RALLIDAE (Rallen)
 Sarothrura elegans
 Sarothrura boehmi
 Sarothrura ayresi
 Rallus aquaticus
 Rallus caerulescens
-Crecopsis egregia
+Crex egregia
 Crex crex
-Amaurornis flavirostris
-Porzana parva
-Porzana pusilla
 Porzana porzana
-Aenigmatolimnas marginalis
-Porphyrio alleni
-Gallinula chloropus
-Gallinula angulata
-Fulica cristata
-Fulica atra (Schwarzes Meer/Mittelmeer)
+Zapornia flavirostra
+Zapornia parva
+Zapornia pusilla
 
 Tropfenralle
-Böhm-Ralle
+Böhmralle
 Spiegelralle
 Wasserralle
 Kapralle
 Steppenralle
 Wachtelkönig
+Tüpfelsumpfhuhn
 Mohrenralle
 Kleines Sumpfhuhn
 Zwergsumpfhuhn
-Tüpfelsumpfhuhn
+17
+
+0.451.47
+Amaurornis marginalis
+Porphyrio alleni
+Gallinula chloropus
+Gallinula angulata
+Fulica cristata
+Fulica atra
+
+Natur- und Heimatschutz
+
 Graukehl-Sumpfhuhn
 Bronzesultanshuhn
 Teichhuhn
@@ -949,306 +798,456 @@ Zwergteichhuhn
 Kammblässhuhn
 Blässhuhn
 
-DROMADIDAE
-Dromas ardeola
+Familie GRUIDAE (Kraniche)
+Balearica regulorum
+Balearica pavonina
+Leucogeranus leucogeranus
+Bugeranus carunculatus
+Anthropoides paradiseus
+Anthropoides virgo
+Grus grus
 
-Reiherläufer
+Südafrikanischer Kronenkranich
+Kronenkranich
+Schneekranich
+Klunkerkranich
+Paradieskranich
+Jungfernkranich
+Kranich/Graukranich
 
-HAEMATOPODIDAE
-Haematopus ostralegus
-Haematopus moquini
+Familie GAVIIDAE (Seetaucher)
+Gavia stellata
+Gavia arctica
+Gavia immer
+Gavia adamsii
 
-Austernfischer
-Schwarzer Austernfischer
+Sterntaucher
+Prachttaucher
+Eistaucher
+Gelbschnabeltaucher
+
+Familie SPHENISCIDAE (Pinguine)
+Spheniscus demersus
+
+Brillenpinguin
+
+Familie CICONIIDAE (Störche)
+Leptoptilos crumenifer
+Mycteria ibis
+Anastomus lamelligerus
+Ciconia nigra
+Ciconia abdimii
+Ciconia microscelis
+Ciconia ciconia
+
+Marabu
+Nimmersatt
+Mohrenklaffschnabel
+Schwarzstorch
+Abdimstorch
+Afrikanischer Wollhalsstorch
+Weissstorch
+
+Familie THRESKIORNITHIDAE (Ibisse)
+Platalea alba
+Platalea leucorodia
+Threskiornis aethiopicus
+Geronticus eremita
+Plegadis falcinellus
+
+Afrikanischer Löffler/Rosenfusslöffler
+Löffler
+Heiliger Ibis
+Waldrapp
+Sichler
+
+Familie ARDEIDAE (Reiher)
+Botaurus stellaris
+Ixobrychus minutus
+Ixobrychus sturmii
+18
+
+Rohrdommel
+Zwergdommel
+Graurückendommel
+
+Erhaltung der afrikanisch-eurasischen wandernden Wasservögel. Abk.
+
+Nycticorax nycticorax
+Ardeola ralloides
+Ardeola idae
+Ardeola rufiventris
+Bubulcus ibis
+Ardea cinerea
+Ardea melanocephala
+Ardea purpurea
+Ardea alba
+Ardea brachyrhyncha
+Egretta ardesiaca
+Egretta vinaceigula
+Egretta garzetta
+Egretta gularis
+
+0.451.47
+
+Nachtreiher
+Rallenreiher
+Dickschnabelreiher
+Rotbauchreiher
+Kuhreiher
+Graureiher
+Schwarzhalsreiher
+Purpurreiher
+Silberreiher
+Afrikamittelreiher
+Glockenreiher
+Braunkehlreiher
+Seidenreiher
+Küstenreiher
+
+Familie BALAENICIPITIDAE (Schuhschnabel)
+Balaeniceps rex
+
+Schuhschnabel
+
+Familie PELECANIDAE (Pelikane)
+Pelecanus crispus
+Pelecanus rufescens
+Pelecanus onocrotalus
+
+Krauskopfpelikan
+Rötelpelikan
+Rosapelikan
+
+Familie FREGATIDAE (Fregattvögel)
+Fregata ariel
+Fregata minor
+
+Arielfregattvogel
+Bindenfregattvogel
+
+Familie SULIDAE (Tölpel)
+Morus bassanus
+Morus capensis
+Sula dactylatra
+
+Basstölpel
+Kaptölpel
+Maskentölpel
+
+Familie PHALACROCORACIDAE (Kormorane)
+Microcarbo coronatus
+Microcarbo pygmaeus
+Phalacrocorax carbo
+Phalacrocorax capensis
+Phalacrocorax nigrogularis
+Phalacrocorax neglectus
+
+Wahlbergscharbe
+Zwergscharbe
+Kormoran
+Kapkormoran
+Sokotrakormoran
+Küstenscharbe
+
+Familie BURHINIDAE (Triele)
+Burhinus senegalensis
+
+Senegaltriel
+
+Familie PLUVIANIDAE (Krokodilwächter)
+Pluvianus aegyptius
+
+Krokodilwächter
+
 19
 
 0.451.47
 
 Natur- und Heimatschutz
 
-RECURVIROSTRIDAE
-Himantopus himantopus
+Familie HAEMATOPODIDAE (Austernfischer)
+Haematopus moquini
+Haematopus ostralegus
+
+Schwarzer Austernfischer
+Austernfischer
+
+Familie RECURVIROSTRIDAE (Säbelschnäblerverwandte)
 Recurvirostra avosetta
+Himantopus himantopus
 
-Stelzenläufer
 Säbelschnäbler
+Stelzenläufer
 
-BURHINIDAE
-Burhinus senegalensis
+Familie CHARADRIIDAE (Regenpfeiferverwandte)
+Pluvialis squatarola
+Pluvialis apricaria
+Pluvialis fulva
+Eudromias morinellus
+Charadrius hiaticula
+Charadrius dubius
+Charadrius pecuarius
+Charadrius tricollaris
+Charadrius forbesi
+Charadrius marginatus
+Charadrius alexandrinus
+Charadrius pallidus
+Charadrius mongolus
+Charadrius leschenaultii
+Charadrius asiaticus
+Vanellus vanellus
+Vanellus spinosus
+Vanellus albiceps
+Vanellus lugubris
+Vanellus melanopterus
+Vanellus coronatus
+Vanellus senegallus
+Vanellus superciliosus
+Vanellus gregarius
+Vanellus leucurus
 
-Senegaltriel
+Kiebitzregenpfeifer
+Goldregenpfeifer
+Tundra-Goldregenpfeifer
+Mornellregenpfeifer
+Sandregenpfeifer
+Flussregenpfeifer
+Hirtenregenpfeifer
+Dreibandregenpfeifer
+Braunstirnregenpfeifer
+Weissstirnregenpfeifer
+Seeregenpfeifer
+Rotbandregenpfeifer
+Mongolenregenpfeifer
+Wüstenregenpfeifer
+Wermutregenpfeifer
+Kiebitz
+Spornkiebitz
+Langspornkiebitz/Weissscheitelkiebitz
+Trauerkiebitz
+Schwarzflügelkiebitz
+Kronenkiebitz
+Senegalkiebitz
+Rotbrustkiebitz
+Steppenkiebitz
+Weissschwanzkiebitz
 
-GLAREOLIDAE
-Pluvianus aegyptius
+Familie SCOLOPACIDAE (Schnepfenverwandte)
+Numenius phaeopus
+Numenius tenuirostris
+Numenius arquata
+Limosa lapponica
+Limosa limosa
+Arenaria interpres
+Calidris tenuirostris
+Calidris canutus
+Calidris pugnax
+20
+
+Regenbrachvogel
+Dünnschnabelbrachvogel
+Grosser Brachvogel
+Pfuhlschnepfe
+Uferschnepfe
+Steinwälzer
+Grosser Knutt
+Knutt
+Kampfläufer
+
+Erhaltung der afrikanisch-eurasischen wandernden Wasservögel. Abk.
+
+Calidris falcinellus
+Calidris ferruginea
+Calidris temminckii
+Calidris alba
+Calidris alpina
+Calidris maritima
+Calidris minuta
+Scolopax rusticola
+Gallinago stenura
+Gallinago media
+Gallinago gallinago
+Lymnocryptes minimus
+Phalaropus lobatus
+Phalaropus fulicarius
+Xenus cinereus
+Actitis hypoleucos
+Tringa ochropus
+Tringa erythropus
+Tringa nebularia
+Tringa totanus
+Tringa glareola
+Tringa stagnatilis
+
+0.451.47
+
+Sumpfläufer
+Sichelstrandläufer
+Temminckstrandläufer
+Sanderling
+Alpenstrandläufer
+Meerstrandläufer
+Zwergstrandläufer
+Waldschnepfe
+Stiftbekassine
+Doppelschnepfe
+Bekassine
+Zwergschnepfe
+Odinshühnchen
+Thorshühnchen
+Terekwasserläufer
+Flussuferläufer
+Waldwasserläufer
+Dunkler Wasserläufer
+Grünschenkel
+Rotschenkel
+Bruchwasserläufer
+Teichwasserläufer
+
+Familie DROMADIDAE (Reiherläufer)
+Dromas ardeola
+
+Reiherläufer
+
+Familie GLAREOLIDAE (Brachschwalbenverwandte)
 Glareola pratincola
 Glareola nordmanni
 Glareola ocularis
 Glareola nuchalis
 Glareola cinerea
 
-Krokodilwächter
-Rotflügel-Brachschwalbe
-Schwarzflügel-Brachschwalbe
+Rotflügelbrachschwalbe
+Schwarzflügelbrachschwalbe
 Madagaskarbrachschwalbe
-Halsband-Brachschwalbe
-Weissachsel-Brachschwalbe
+Halsbandbrachschwalbe
+Weissachselbrachschwalbe
 
-CHARADRIIDAE
-Pluvialis apricaria
-Pluvialis fulva
-Pluvialis squatarola
-Charadrius hiaticula
-Charadrius dubius
-Charadrius pecuarius
-Charadrius tricollaris
-Charadrius forbesi
-Charadrius pallidus
-Charadrius alexandrinus
-Charadrius marginatus
-Charadrius mongolus
-Charadrius leschenaultii
-Charadrius asiaticus
-Eudromias morinellus
-Vanellus vanellus
-Vanellus spinosus
-Vanellus albiceps
-Vanellus senegallus
-Vanellus lugubris
-Vanellus melanopterus
-Vanellus coronatus
-Vanellus superciliosus
-Vanellus gregarius
-Vanellus leucurus
-
-Goldregenpfeifer
-Pazifischer Goldregenpfeifer
-Kiebitzregenpfeifer
-Sandregenpfeifer
-Flussregenpfeifer
-Hirtenregenpfeifer
-Dreibandregenpfeifer
-Braunstirn-Regenpfeifer
-Rotband-Regenpfeifer
-Seeregenpfeifer
-Weissstirn-Regenpfeifer
-Mongolenregenpfeifer
-Wüstenregenpfeifer
-Wermutregenpfeifer
-Mornellregenpfeifer
-Kiebitz
-Spornkiebitz
-Langspornkiebitz/
-Weissscheitelkiebitz
-Senegalkiebitz
-Trauerkiebitz
-Schwarzflügelkiebitz
-Kronenkiebitz
-Rotbrustkiebitz
-Steppenkiebitz
-Weissschwanzkiebitz
-
-SCOLOPACIDAE
-Scolopax rusticola
-20
-
-Waldschnepfe
-
-Erhaltung der afrikanisch-eurasischen wandernden Wasservögel
-
-Gallinago stenura
-Gallinago media
-Gallinago gallinago
-Lymnocryptes minimus
-Limosa limosa
-Limosa lapponica
-Numenius phaeopus
-Numenius tenuirostris
-Numenius arquata
-Tringa erythropus
-Tringa totanus
-Tringa stagnatilis
-Tringa nebularia
-Tringa ochropus
-Tringa glareola
-Xenus cinereus
-Actitishypoleucos
-Arenaria interpres
-Calidris tenuirostris
-Calidris canutus
-Calidris alba
-Calidris minuta
-Calidris temminckii
-Calidris maritima
-Calidris alpina
-Calidris ferruginea
-Limicola falcinellus
-Philomachus pugnax
-Phalaropus lobatus
-Phalaropus fulicarius
-
-0.451.47
-
-Stiftbekassine
-Doppelschnepfe
-Bekassine
-Zwergschnepfe
-Uferschnepfe
-Pfuhlschnepfe
-Regenbrachvogel
-Dünnschnabel-Brachvogel
-Grosser Brachvogel
-Dunkler Wasserläufer
-Rotschenkel
-Teichwasserläufer
-Grünschenkel
-Waldwasserläufer
-Bruchwasserläufer
-Terekwasserläufer
-Flussuferläufer
-Steinwälzer
-Andyrknutt/Grosser Knutt
-Knutt
-Sanderling
-Zwergstrandläufer
-Temminckstrandläufer
-Meerstrandläufer
-Alpenstrandläufer
-Sichelstrandläufer
-Sumpfläufer
-Kampfläufer
-Odinshühnchen
-Thorswassertreter/Thorshühnchen
-
-STERCORARIIDAE
-Catharacta skua
-Stercorarius longicaudus
-
-Grosse Raubmöwe
-Kleine Raubmöwe
-
-LARIDAE
-Larus leucopthalmus
-Larus hemprichii
-Larus canus
-Larus audouinii
-Larus marinus
-Larus dominicanus
-Larus hyperboreus
-Larus glaucoides
-Larus argentatus
-Larus heuglini
-
-Weissaugenmöwe
-Hemprich-Möwe
-Sturmmöwe
-Korallenmöwe
-Mantelmöwe
-Dominikanermöwe
-Eismöwe
-Polarmöwe
-Silbermöwe
-Tundramöwe
-
-21
-
-0.451.47
-Larus armenicus
-Larus cachinnans
-Larus fuscus
-Larus ichthyaetus
-Larus cirrocephalus
-Larus genei
-Larus melanocephalus
-Larus minutus
+Familie LARIDAE (Möwen, Seeschwalben)
+Anous stolidus
+Anous tenuirostris
+Rynchops flavirostris
+Hydrocoloeus minutus
 Xema sabini
 Rissa tridactyla
+Larus genei
+Larus ridibundus
+Larus hartlaubii
+Larus cirrocephalus
+Larus ichthyaetus
+Larus melanocephalus
+Larus hemprichii
 
-Natur- und Heimatschutz
-
-Gelbfuss-Silbermöwe/
-Armeniermöwe
-Weisskopfmöwe
-Heringsmöwe
-Fischmöwe
-Graukopfmöwe
-Dünnschnabelmöwe
-Schwarzkopfmöwe
+Noddiseeschwalbe
+Schlankschnabelnoddi
+Afrikascherenschnabel
 Zwergmöwe
 Schwalbenmöwe
 Dreizehenmöwe
+Dünnschnabelmöwe
+Lachmöwe
+Hartlaubmöwe
+Graukopfmöwe
+Fischmöwe
+Schwarzkopfmöwe
+Hemprichmöwe
+21
 
-STERNIDAE
-Sterna nilotica
-Sterna caspia
-Sterna maxima
-Sterna bengalensis
-Sterna bergii
-Sterna sandvicensis
-Sterna dougallii
-Sterna vittata
-Sterna hirundo
-Sterna paradisaea
-Sterna albifrons
-Sterna saundersi
-Sterna balaenarum
-Sterna repressa
-Sterna anaethetus
-Sterna fuscata
-Chlidonias hybridus
+0.451.47
+Larus leucopthalmus
+Larus audouinii
+Larus canus
+Larus dominicanus
+Larus fuscus
+Larus argentatus
+Larus armenicus
+Larus michahellis
+Larus cachinnans
+Larus glaucoides
+Larus hyperboreus
+Larus marinus
+Onychoprion fuscatus
+Onychoprion anaethetus
+Sternula albifrons
+Sternula saundersi
+Sternula balaenarum
+Gelochelidon nilotica
+Hydroprogne caspia
+Chlidonias hybrida
 Chlidonias leucopterus
 Chlidonias niger
-Anous stolidus
-Anous tenuirostris
+Sterna dougallii
+Sterna hirundo
+Sterna repressa
+Sterna paradisaea
+Sterna vittata
+Thalasseus bengalensis
+Thalasseus sandvicensis
+Thalasseus maximus
+Thalasseus bergii
 
-Lachseeschwalbe
-Raubseeschwalbe
-Königsseeschwalbe
-Rüpell-Seeschwalbe
-Eilseeschwalbe
-Brandseeschwalbe
-Rosenseeschwalbe
-Antipodenseeschwalbe
-Flussseeschwalbe
-Küstenseeschwalbe
+Natur- und Heimatschutz
+
+Weissaugenmöwe
+Korallenmöwe
+Sturmmöwe
+Dominikanermöwe
+Heringsmöwe
+Silbermöwe
+Armenienmöwe
+Mittelmeermöwe
+Steppenmöwe
+Polarmöwe
+Eismöwe
+Mantelmöwe
+Russseeschwalbe
+Zügelseeschwalbe
 Zwergseeschwalbe
 Orientseeschwalbe
 Damaraseeschwalbe
-Weisswangenseeschwalbe
-Zügelseeschwalbe
-Russ-Seeschwalbe
+Lachseeschwalbe
+Raubseeschwalbe
 Weissbartseeschwalbe
-Weissflügel-Seeschwalbe
+Weissflügelseeschwalbe
 Trauerseeschwalbe
-Noddiseeschwalbe
-Kleine Noddiseeschwalbe/
-Schlankschnabelnoddi
+Rosenseeschwalbe
+Flussseeschwalbe
+Weisswangenseeschwalbe
+Küstenseeschwalbe
+Antipodenseeschwalbe
+Rüpellseeschwalbe
+Brandseeschwalbe
+Königsseeschwalbe
+Eilseeschwalbe
 
-RYNCHOPIDAE
-Rynchops flavirostris
+Familie STERCORARIIDAE (Raubmöwen)
+Stercorarius longicaudus
+Catharacta skua
 
-Afrikascherenschnabel
+Falkenraubmöwe
+Skua
 
-ALCIDAE
-Alle alle
-Uria aalge
-Uria lomvia
-Alca torda
-Cepphus grylle
+Familie ALCIDAE (Alken)
 Fratercula arctica
+Cepphus grylle
+Alca torda
+Alle alle
+Uria lomvia
+Uria aalge
 
 22
 
-Krabbentaucher
-Trottellumme
-Dickschnabellumme
-Tordalk
-Gryllteiste
 Papageitaucher
+Gryllteiste
+Tordalk
+Krabbentaucher
+Dickschnabellumme
+Trottellumme
 
-Erhaltung der afrikanisch-eurasischen wandernden Wasservögel
+Erhaltung der afrikanisch-eurasischen wandernden Wasservögel. Abk.
 
 0.451.47
-Anhang 311
+Anhang 312
 
 Aktionsplan
 1
@@ -1285,16 +1284,15 @@ Eiern, wenn diese in Zuwiderhandlung zum unter Buchstaben a festgehaltenen Verbo
 und Handel mit leicht identifizierbaren Teilen oder Produkten dieser
 Vögel und ihrer Eier verbieten.
 Ausnahmsweise kann für Bestände, die in den Kategorien 2 und 3 der Kolonne A aufgehführt und mit einem Sternchen versehen sind, sowie für die
-Bestände der Kategorie 4 der Kolonne A die Jagd auf nachhaltige Weise12
-weitergeführt werden. Die nachhaltige Nutzung wird im Rahmen eines internationalen Aktionsplans nach Art erfolgen, mit dessen Hilfe die Vertragsparteien danach streben, die Grundsätze einer adaptiven Entnahmebewirtschaftung umzusetzen13. Diese Nutzung unterliegt zumindest denselben rechtlichen Bestimmungen, die gemäss Absatz 2.1.2 dieses Anhangs
+Bestände der Kategorie 4 der Kolonne A die Jagd auf nachhaltige Weise13
+weitergeführt werden. Die nachhaltige Nutzung wird im Rahmen eines internationalen Aktionsplans nach Art erfolgen, mit dessen Hilfe die Vertragsparteien danach streben, die Grundsätze einer adaptiven Entnahmebewirtschaftung umzusetzen14. Diese Nutzung unterliegt zumindest denselben rechtlichen Bestimmungen, die gemäss Absatz 2.1.2 dieses Anhangs
 
-11
 12
-
 13
 
-Fassung gemäss Beschluss vom 18. Mai 2012, in Kraft seit 16. Aug. 2012
-(AS 2013 1389).
+14
+
+Fassung gemäss Änd. vom 14. Nov. 2015, in Kraft seit 12. Febr. 2016 (AS 2017 2485).
 «Nachhaltige Nutzung» bedeutet, dass Bestandteile der biologischen Vielfalt in einer
 Weise und in einem Ausmass genutzt werden, die nicht zum langfristigen Rückgang der
 biologischen Vielfalt führen, wodurch ihr Potenzial erhalten bleibt, die Bedürfnisse und
@@ -1346,12 +1344,12 @@ Vögel,
 – halbautomatische oder automatische Waffen, deren Magazin mehr
 als zwei Patronen aufnehmen kann,
 – Flugzeuge, Motorfahrzeuge oder Boote, die eine Geschwindigkeit
-von mehr als 5 km/h erreichen (18 km/h auf hoher See).
-Die Vertragsparteien können Ausnahmen von den in Absatz 2.1.2 (b)
+von mehr als 5 km/h erreichen (18 km/h auf hoher See),
+die Vertragsparteien können Ausnahmen von den in Absatz 2.1.2 (b)
 dieses Anhangs genannten Verboten gewähren, um die Nutzung zur
 Deckung des Nahrungsbedarfs erlauben, unter der Voraussetzung allerdings, dass diese Nutzung nachhaltig erfolgt;
 
-Erhaltung der afrikanisch-eurasischen wandernden Wasservögel
+Erhaltung der afrikanisch-eurasischen wandernden Wasservögel. Abk.
 
 c)
 d)
@@ -1363,7 +1361,8 @@ d)
 die Grenzen der Entnahme aus der Natur soweit angebracht festlegen
 und geeignete Kontrollen einsetzen, um sicherzustellen, dass diese
 Grenzen eingehalten werden; und
-Besitz und Nutzung von und Handel mit Vögeln der betreffenden Bestände und ihren Eiern verbieten, die unter Missachtung der in den Bestimmungen dieses Absatz festgelegten Verboten aus der Natur entnommen werden, sowie Besitz und Nutzung von und Handel mit Teilen
+Besitz und Nutzung von und Handel mit Vögeln der betreffenden Bestände und ihren Eiern verbieten, die unter Missachtung der in den
+Bestimmungen dieses Absatz festgelegten Verboten aus der Natur entnommen werden, sowie Besitz und Nutzung von und Handel mit Teilen
 dieser Vögel und ihrer Eier.
 
 Wenn es keine anderen zufrieden stellenden Lösungen gibt, können die
@@ -1378,10 +1377,8 @@ für die dafür notwendige Aufzucht;
 d) um unter strikter Kontrolle selektiv und in einem beschränkten Rahmen
 die Entnahme aus der Natur, den Besitz oder jegliche andere fachgemässe Nutzung gewisser Vögel in kleinen Mengen zu erlauben; und
 e) mit dem Ziel, die Verbreitung oder das Überleben der betreffenden Bestände zu verbessern.
-Diese Ausnahmen werden in ihrem Inhalt und ihren zeitlichen und räumlichen Grenzen genau festgelegt und dürfen den in Tabelle 1 aufgeführten
-Beständen keinen Schaden zufügen. Die Vertragsparteien informieren das
-Sekretariat des Abkommens so schnell wie möglich über jede Ausnahme,
-die sie aufgrund dieser Bestimmung zugelassen haben.
+Diese Ausnahmen werden in ihrem Inhalt und ihren zeitlichen und räumlichen Grenzen genau festgelegt und dürfen den in Tabelle 1 aufgeführten Beständen keinen Schaden zufügen. Die Vertragsparteien informieren das Sekretariat des Abkommens so schnell wie möglich über jede Ausnahme, die sie
+aufgrund dieser Bestimmung zugelassen haben.
 
 2.2
 
@@ -1406,7 +1403,6 @@ Identifizierung versehentlich töten, erwogen werden.
 25
 
 0.451.47
-
 2.3
 
 Natur- und Heimatschutz
@@ -1466,16 +1462,16 @@ Inventar der Habitate
 Die Vertragsparteien erstellen und veröffentlichen, falls angebracht in Verbindung mit den geeigneten internationalen Organisationen, nationale Inventare der auf ihrem Gebiet existierenden Habitate, die für die in Tabelle 1
 aufgeführten Bestände wichtig sind.
 
+26
+
+Erhaltung der afrikanisch-eurasischen wandernden Wasservögel. Abk.
+
+0.451.47
+
 3.1.2
 
 Die Vertragsparteien bemühen sich, vorrangig alle Stätten zu benennen, die
 für die in Tabelle 1 aufgeführten Beständen von internationaler oder nationaler Bedeutung sind.
-
-26
-
-Erhaltung der afrikanisch-eurasischen wandernden Wasservögel
-
-0.451.47
 
 3.2
 
@@ -1516,8 +1512,13 @@ Wenn immer es durchführbar und angebracht ist, bemühen sich die Vertragspartei
 in Tabelle 1 aufgeführten Bestände wichtig waren; dazu gehören Zonen, die
 beispielsweise durch Klimaveränderungen, hydrologische Veränderungen,
 die Landwirtschaft, die Verbreitung invasiver exotischer Wasservogelarten,
-natürliche Sukzession, unkontrollierte Brände, unnachhaltige Nutzung,
-Eutrophierung oder Verschmutzung beeinträchtigt wurden.
+natürliche Sukzession, unkontrollierte Brände, unnachhaltige Nutzung, Eutrophierung oder Verschmutzung beeinträchtigt wurden.
+
+27
+
+0.451.47
+
+Natur- und Heimatschutz
 
 4
 
@@ -1532,11 +1533,6 @@ Jagd
 Die Vertragsparteien arbeiten zusammen, damit ihre Jagdgesetze das Prinzip
 der nachhaltigen Nutzung umsetzen, wie dies im vorliegenden Aktionsplan
 vorgesehen ist, unter Berücksichtigung des gesamten geographischen Verbreitungsgebiets der betreffenden Wasservogelbestände und ihrer biologischen Eigenheiten.
-27
-
-0.451.47
-
-Natur- und Heimatschutz
 
 4.1.2
 
@@ -1545,19 +1541,16 @@ ihre jeweilige Gesetzgebung über die Jagd der in Tabelle 1 aufgeführten Bestä
 
 4.1.3
 
-Die Vertragsparteien arbeiten zusammen, um ein zuverlässiges und aufeinander abgestimmtes System für die Sammlung von Daten über die Entnahmen aus der Natur zu entwickeln, damit die jährliche Entnahme unter den in
-Tabelle 1 aufgeführten Beständen überprüft werden kann. Wenn die Information vorhanden ist, legen sie dem Sekretariat des Abkommens für jeden
-Bestand Schätzungen über die gesamten jährlichen Entnahmen vor.
+Die Vertragsparteien arbeiten zusammen, um ein zuverlässiges und aufeinander abgestimmtes System für die Sammlung von Daten über die Entnahmen aus der Natur zu entwickeln, damit die jährliche Entnahme unter
+den in Tabelle 1 aufgeführten Beständen überprüft werden kann. Wenn die
+Information vorhanden ist, legen sie dem Sekretariat des Abkommens für jeden Bestand Schätzungen über die gesamten jährlichen Entnahmen vor.
 
 4.1.4
 
 Die Vertragsparteien bemühen sich, den Gebrauch von Bleischrot für die
 Jagd in den Feuchtgebieten gemäss von ihnen selbst beschlossenen und veröffentlichen Zeitplänen so rasch als möglich zu unterbinden.
 
-4.1.5
-
-Die Vertragsparteien entwickeln und setzen Massnahmen ein, um die Verwendlung von vergifteten Ködern zu reduzieren und im Rahmen des Möglichen ganz abzuschaffen.
-
+4.1.515 .....
 4.1.6
 
 Die Vertragsparteien entwickeln und setzen Massnahmen ein, um die illegalen Entnahmen aus der Natur zu reduzieren und im Rahmen des Möglichen
@@ -1589,9 +1582,20 @@ Tabelle 1 aufgeführte Beständen konzentriert sind.
 
 Die Vertragsparteien bemühen sich, in Zusammenarbeit mit den geeigneten
 internationalen Organisationen Kosten, Vorteile und andere Konsequenzen
-zu prüfen, die aus dem Ökotourismus in den Feuchtgebieten entstehen können, in denen in Tabelle 1 aufgeführte und dafür ausgewählte Bestände konzentriert sind. Sie übermitteln das Resultat jeglicher so durchgeführten
-Überprüfung dem Sekretariat des Abkommens.
+zu prüfen, die aus dem Ökotourismus in den Feuchtgebieten entstehen können, in denen in Tabelle 1 aufgeführte und dafür ausgewählte Bestände kon-
 
+15
+
+28
+
+Fassung gemäss Beschluss vom 18. Mai 2012, in Kraft seit 16. Aug. 2012.
+
+Erhaltung der afrikanisch-eurasischen wandernden Wasservögel. Abk.
+
+0.451.47
+
+zentriert sind. Sie übermitteln das Resultat jeglicher so durchgeführten
+Überprüfung dem Sekretariat des Abkommens.
 4.3
 
 Sonstige menschliche Tätigkeiten
@@ -1601,12 +1605,6 @@ Sonstige menschliche Tätigkeiten
 Die Vertragsparteien prüfen die Verträglichkeit von Projekten, die zwischen
 den in Tabelle 1 aufgeführten Beständen, die sich in den in Absatz 3.2 erwähnten Gebieten befinden, und menschlichen Interessen Konflikte herbeiführen könnten, und sie sorgen dafür, dass die Resultate dieser Prüfungen
 der Öffentlichkeit zugänglich gemacht werden.
-
-28
-
-Erhaltung der afrikanisch-eurasischen wandernden Wasservögel
-
-0.451.47
 
 4.3.2
 
@@ -1646,19 +1644,6 @@ denen der Zutritt der Öffentlichkeit verboten ist.
 
 Die Vertragsparteien werden dringend aufgefordert, auf nationaler Ebene
 oder im Rahmen Regionaler Fischereiorganisationen (RFOs) und kompetenter internationaler Organisationen zweckdienliche Massnahmen zu ergreifen,
-um die Auswirkungen der Fischerei14 auf wandernde Wasservögel auf ein
-Minimum zu verringern, und nach Möglichkeit innerhalb dieser Gremien
-zusammenzuarbeiten, um die Sterblichkeit in Gebieten inner- wie ausserhalb
-ihrer nationalen Gerichtsbarkeit zu vermindern; insbesondere sind geeignete
-Massnahmen gegen versehentliche Tötung und gegen Beifang durch den
-Einsatz von Fischereigeräten einschliesslich Stellnetzen, Langleinen und
-Schleppnetzen zu ergreifen.
-
-14
-
-Der Begriff Fischerei schliesst die Aquakultur mit ein und bezieht sich sowohl auf
-Meeres- oder Süsswasserfische als auch auf Krustentiere und Weichtiere (z.B. Muscheln,
-Schnecken und Kopffüsser).
 
 29
 
@@ -1666,6 +1651,13 @@ Schnecken und Kopffüsser).
 
 Natur- und Heimatschutz
 
+um die Auswirkungen der Fischerei16 auf wandernde Wasservögel auf ein
+Minimum zu verringern, und nach Möglichkeit innerhalb dieser Gremien
+zusammenzuarbeiten, um die Sterblichkeit in Gebieten inner- wie ausserhalb
+ihrer nationalen Gerichtsbarkeit zu vermindern; insbesondere sind geeignete
+Massnahmen gegen versehentliche Tötung und gegen Beifang durch den
+Einsatz von Fischereigeräten einschliesslich Stellnetzen, Langleinen und
+Schleppnetzen zu ergreifen.
 4.3.8
 
 Die Vertragsparteien werden ferner dringend aufgefordert, auf nationaler
@@ -1693,9 +1685,19 @@ Aquakultur zu bewältigen, unter anderem durch Umweltverträglichkeitsprüfungen
 durch Rückstände von in der Aquakultur eingesetzten Arzneimitteln oder
 Überdüngung), Verlust von Habitaten, Verhedderungsgefahren sowie Einführungen nicht heimischer und potenziell invasiver Arten verbunden sind.
 4.3.12 Die Vertragsparteien, das Sekretariat des Abkommens und der Fachausschuss arbeiten gegebenenfalls zusammen, um zusätzliche Angaben zu beschaffen, die die Art und den Umfang der Auswirkungen von Angelblei auf
-Wasservögel illustrieren, und diese Angaben zu berücksichtigen, dies in Anbetracht der Tatsache, dass Blei generell eine Gefahr für die Umwelt darstellt und schädliche Auswirkungen auf die Wasservögel hat. Die Vertragsparteien suchen gegebenenfalls nach Alternativen für Angelblei und
-berücksichtigen dabei deren Auswirkungen auf die Wasservögel und die
-Wasserqualität.
+Wasservögel illustrieren, und diese Angaben zu berücksichtigen, dies in Anbetracht der Tatsache, dass Blei generell eine Gefahr für die Umwelt darstellt und schädliche Auswirkungen auf die Wasservögel hat. Die Vertrags16
+
+30
+
+Der Begriff Fischerei schliesst die Aquakultur mit ein und bezieht sich sowohl auf Meeres- oder Süsswasserfische als auch auf Krustentiere und Weichtiere (z.B. Muscheln,
+Schnecken und Kopffüsser).
+
+Erhaltung der afrikanisch-eurasischen wandernden Wasservögel. Abk.
+
+0.451.47
+
+parteien suchen gegebenenfalls nach Alternativen für Angelblei und berücksichtigen dabei deren Auswirkungen auf die Wasservögel und die Wasserqualität.
+
 5
 
 Forschung und Überwachung
@@ -1704,12 +1706,6 @@ Forschung und Überwachung
 
 Die Vertragsparteien bemühen sich, Feldforschungen in wenig bekannten
 Zonen durchzuführen, in denen es bedeutende Konzentrationen von in Tabelle 1 aufgeführten Beständen geben könnte. Die Resultate dieser Forschungen werden weit verbreitet.
-
-30
-
-Erhaltung der afrikanisch-eurasischen wandernden Wasservögel
-
-0.451.47
 
 5.2
 
@@ -1752,6 +1748,12 @@ Bedeutung dieser Nutzformen für die lokale und nationale Wirtschaft durchzufüh
 Die Vertragsparteien bemühen sich, mit den kompetenten internationalen
 Organisationen zusammenzuarbeiten und Forschungs- und Überwachungsprojekte zu unterstützen.
 
+31
+
+0.451.47
+
+Natur- und Heimatschutz
+
 6
 
 Bildung und Information
@@ -1772,15 +1774,9 @@ Die Vertragsparteien bemühen sich, Informationsprogramme, -Dokumentation und -M
 die Ziele, Bestimmungen und den Inhalt des Aktionsplans besser bewusst zu
 machen. Besondere Aufmerksamkeit soll in diesem Zusammenhang denen
 geschenkt werden, die inmitten von und rund um wichtige Feuchtgebiete
-
-31
-
-0.451.47
-
-Natur- und Heimatschutz
-
 wohnen, die diese Gebiete nutzen (Jäger, Fischer, Touristen, usw.), sowie
 den lokalen Behörden und andern Entscheidungsträgern.
+
 6.4
 
 Die Vertragsparteien bemühen sich, in der Öffentlichkeit spezielle Sensibilisierungskampagnen für die Erhaltung der in Tabelle 1 aufgeführten Bestände
@@ -1816,8 +1812,18 @@ Habitate;
 d) Jagdpraktiken;
 e) Handel mit wandernden Wasservögeln;
 f) Tourismus;
-g) Massnahmen zur Verringerung von Ernteschäden;
-h) ein Protokoll zur Überwachung der Wasservögel.
+
+32
+
+Erhaltung der afrikanisch-eurasischen wandernden Wasservögel. Abk.
+
+g)
+h)
+
+0.451.47
+
+Massnahmen zur Verringerung von Ernteschäden;
+ein Protokoll zur Überwachung der Wasservögel.
 
 7.4
 
@@ -1828,21 +1834,10 @@ b) die Informationslücken in den Feldstudien;
 c) die von jedem Bestand benutzten Netze von Gebieten, einbegriffen die
 Prüfung des Schutzzustands jedes Gebiets sowie die Managementmassnahmen, die in jedem Fall ergriffen werden;
 d) die Gesetzgebungen nach den im Anhang 2 dieses Abkommens aufgeführten Arten, die sich auf Jagd und Handel in jedem Land beziehen;
-
-32
-
-Erhaltung der afrikanisch-eurasischen wandernden Wasservögel
-
-e)
-f)
-g)
-
-0.451.47
-
-das Stadium der Vorbereitung und Verwirklichung der Aktionspläne
+e) das Stadium der Vorbereitung und Verwirklichung der Aktionspläne
 nach Art;
-die Wiedereinrichtungsprojekte;
-die Situation von eingebrachten nicht heimischen Wasservogelarten
+f) die Wiedereinrichtungsprojekte;
+g) die Situation von eingebrachten nicht heimischen Wasservogelarten
 und ihrer Hybriden.
 
 7.5
@@ -1874,7 +1869,7 @@ Versammlung der Vertragsparteien an jeder ordentlichen Tagung einen Bericht dazu
 
 Natur- und Heimatschutz
 
-Tabelle 115
+Tabelle 117
 
 Status der Populationen wandernder Wasservögel
 Erläuterungen zum Schlüssel
@@ -1898,8 +1893,7 @@ Kategorie 3:
 
 Bestände mit zwischen ungefähr 25 000 und ungefähr
 100 000 Vögeln, die als bedroht angesehen werden, wegen:
-(a) einer Konzentration auf eine kleine Zahl von Gebieten zu
-irgendeinem Zeitpunkt ihres Jahreszyklus,
+(a) einer Konzentration auf eine kleine Zahl von Gebieten zu irgendeinem Zeitpunkt ihres Jahreszyklus,
 (b) ihrer Abhängigkeit von einem Habitatstyp, der stark bedroht ist,
 (c) Anzeichen eines bedeutenden langfristigen Schwundes, oder
 (d) Anzeichen grosser Schwankungen in der Bedeutung oder der
@@ -1914,29 +1908,30 @@ für eine Einteilung in die obigen Kategorien 1, 2 oder 3 nicht erfüllen und f�
 
 Für die in obigen Kategorien 2, 3 und 4 aufgeführten Arten, siehe Absatz 2.1.1 des
 Aktionsplans gemäss Anhang 3 des Abkommens.
-Kolonne B
-Kategorie 1:
 
-15
+17
 
 34
+
+Die Tabelle 1 «Status der Populationen wandernder Wasservögel» ist Teil des Aktionsplans gemäss Anhang 3 dieses Abkommens.
+
+Erhaltung der afrikanisch-eurasischen wandernden Wasservögel. Abk.
+
+0.451.47
+
+Kolonne B
+Kategorie 1:
 
 Bestände mit zwischen ungefähr 25 000 und ungefähr
 100 000 Vögeln, die die Kriterien der Kolonne A nicht erfüllen.
 
-Die Tabelle 1 «Status der Populationen wandernder Wasservögel» ist Teil des Aktionsplans gemäss Anhang 3 dieses Abkommens.
-
-Erhaltung der afrikanisch-eurasischen wandernden Wasservögel
-
 Kategorie 2:
 
-0.451.47
-
-Bestände mit mehr als ungefähr 100 000 Vögeln und betrachtet als
-Bestände, die eine besondere Aufmerksamkeit erfordern, wegen:
-(a) einer Konzentration auf eine kleine Zahl von Gebieten zu
-irgendeinem Zeitpunkt ihres Jahreszyklus,
-(b) ihrer Abhängigkeit von einem Habitatstyp, der stark bedroht ist,
+Bestände mit mehr als ungefähr 100 000 Vögeln, die die Kriterien
+der Kolonne A nicht erfüllen und aus folgenden Gründen besondere
+Aufmerksamkeit erfordern:
+(a) eine Konzentration auf eine kleine Zahl von Gebieten zu irgendeinem Zeitpunkt ihres Jahreszyklus,
+(b) ihre Abhängigkeit von einem Habitatstyp, der stark bedroht ist,
 (c) Anzeichen eines bedeutenden langfristigen Schwundes, oder
 (d) Anzeichen grosser Schwankungen in der Bedeutung oder der
 Tendenz eines Bestandes.
@@ -1959,24 +1954,24 @@ In Bezug auf die Verbreitungsgebiete von Wasservögeln ist festzuhalten, dass di
 Gebiete nur biologische, aber keine politischen Abgrenzungen kennen und dass
 biologische und politische Abgrenzungen einander nur in sehr seltenen Fällen präzise entsprechen. Die verwendeten Beschreibungen der Verbreitungsgebiete haben
 keinerlei politische Bedeutung und sind lediglich als allgemeine Angabe zu verstehen. Konzise und kartografierte Angaben zu den Verbreitungsgebieten von Wasservögeln bietet das Portal des Netzwerks kritischer Gebiete (Critical Site Network,
-CSN) unter folgender Adresse: http://wow.wetlands.org/informationflyway/critical
-sitenetworktool/tabid/1349/language/en-US/Default.aspx.
-Nordafrika:
-
-Ägypten, Algerien, Lybien, Marokko, Tunesien.
-
-Westafrika:
-
-Benin, Burkina Faso, Côte d’Ivoire, Gambia, Ghana,
-Guinea, Guinea-Bissau, Kamerun, Kap Verde, Liberia,
-Mali, Mauretanien, Niger, Nigeria, Senegal, Sierra Leone,
-Togo, Tschad.
+CSN) unter folgender Adresse: http://wow.wetlands.org/informationflyway/
+criticalsitenetworktool/tabid/1349/language/en-US/Default.aspx.
 
 35
 
 0.451.47
 
 Natur- und Heimatschutz
+
+Nordafrika:
+
+Ägypten, Algerien, Lybien, Marokko, Tunesien.
+
+Westafrika:
+
+Benin, Burkina Faso, Côte d’Ivoire, Gambia, Ghana, Guinea, Guinea-Bissau, Kamerun, Kap Verde, Liberia, Mali,
+Mauretanien, Niger, Nigeria, Senegal, Sierra Leone, Togo,
+Tschad.
 
 Ostafrika:
 
@@ -2001,8 +1996,7 @@ Südafrika, Sambia, Simbabwe, Swasiland.
 Zentralafrika:
 
 Äquatorialguinea, Demokratische Republik Kongo, Gabun,
-Kamerun, Kongo, São Tomé und Principe,
-Zentralafrikanische Republik.
+Kamerun, Kongo, São Tomé und Principe, Zentralafrikanische Republik.
 
 Subsahara-Afrika:
 
@@ -2021,9 +2015,7 @@ Middle East and North Africa (Cramp & Simmons 1977).
 Nordwesteuropa:
 
 Belgien, Dänemark, Deutschland, Finnland, Frankreich,
-Irland, Island, Luxemburg, Niederlande, Norwegen,
-Schweden, Vereinigtes Königreich Grossbritannien und
-Nordirland.
+Irland, Island, Luxemburg, Niederlande, Norwegen, Schweden, Vereinigtes Königreich Grossbritannien und Nordirland.
 
 Westeuropa:
 
@@ -2036,8 +2028,7 @@ Urals.
 
 Nordeuropa:
 
-Nordwesteuropa und Nordosteuropa gemäss obiger
-Definition.
+Nordwesteuropa und Nordosteuropa gemäss obiger Definition.
 
 Osteuropa:
 
@@ -2051,8 +2042,14 @@ Republik, Ungarn.
 
 Südwesteuropa:
 
-Italien, Malta, mediterranes Frankreich, Portugal, San
-Marino, Spanien.
+Italien, Malta, mediterranes Frankreich, Portugal,
+San Marino, Spanien.
+
+36
+
+Erhaltung der afrikanisch-eurasischen wandernden Wasservögel. Abk.
+
+0.451.47
 
 Südosteuropa:
 
@@ -2064,12 +2061,6 @@ Serbien, Slowenien, Türkei, Zypern.
 Südeuropa:
 
 Südwesteuropa und Südosteuropa gemäss obiger Definition.
-
-36
-
-Erhaltung der afrikanisch-eurasischen wandernden Wasservögel
-
-0.451.47
 
 Nordatlantik:
 
@@ -2111,8 +2102,7 @@ Usbekistan.
 
 Südwestasien:
 
-Arabische Republik Syrien, Bahrain, Irak, Islamische
-Republik Iran, Israel, Jemen, Jordanien, Kasachstan, Katar,
+Arabische Republik Syrien, Bahrain, Irak, Islamische Republik Iran, Israel, Jemen, Jordanien, Kasachstan, Katar,
 Kuwait, Libanon, Oman, Osttürkei, Saudi-Arabien, Turkmenistan, Usbekistan, Vereinigte Arabische Emirate.
 
 Golf:
@@ -2187,18 +2177,16 @@ Südwest
 
 ():
 
-Erhaltungssituation des Bestandes nicht bekannt. Erhaltungssituation
-geschätzt
+Erhaltungssituation des Bestandes nicht bekannt. Erhaltungssituation geschätzt
 
 *:
 
 Ausnahmsweise und einzig für Bestände, die in den Kategorien 2 und 3 der
 Kolonne A aufgeführt und mit einem Sternchen versehen sind, kann die Jagd
 auf nachhaltiger Basis weitergeführt werden. Diese nachhaltige Nutzung
-muss im Rahmen der besonderen Bestimmungen eines internationalen
-Aktionsplans nach Art erfolgen, welcher die Umsetzung der Grundsätze
-einer adaptiven Entnahmebewirtschaftung (siehe Absatz 2.1.2 von Anhang 3
-des Abkommens).
+muss im Rahmen der besonderen Bestimmungen eines internationalen Aktionsplans nach Art erfolgen, welcher die Umsetzung der Grundsätze einer
+adaptiven Entnahmebewirtschaftung (siehe Absatz 2.1.2 von Anhang 3 des
+Abkommens).
 
 Bemerkungen
 1. Die zur Erstellung von Tabelle 1 benutzten Daten zu den Beständen entsprechen
@@ -2213,25 +2201,14 @@ Schrägstrich (/) getrennt.
 5. Sind die Bestände einer Art in Tabelle 1 unter mehreren Kategorien aufgeführt,
 so beziehen sich die Verpflichtungen aus dem Aktionsplan auf die aufgeführte
 Kategorie mit den strengsten Kriterien.
-A
-
-B
-
-1b
-
-2a/2c
-
-SPHENISCIDAE
-Spheniscus demersus
-– Südliches Afrika
 
 38
 
-C
-
 0.451.47
 
-Erhaltung der afrikanisch-eurasischen wandernden Wasservögel
+Erhaltung der afrikanisch-eurasischen wandernden Wasservögel. Abk.
+
+Bestände
 
 A
 
@@ -2239,594 +2216,34 @@ B
 
 C
 
-GAVIIDAE
-Gavia stellata
-– Nordwesteuropa (Wi)
-– Kaspisches Meer, Schwarzes Meer und östliches
-Mittelmeer (Wi)
-
-2c
-1c
-
-Gavia arctica arctica
-– Nordeuropa und Westsibirien/Europa
-
-2c
-
-Gavia arctica suschkini
-– Mittelsibirien/Kaspisches Meer
-
-(1)
-
-Gavia immer
-– Europa (Wi)
-
-1c
-
-Gavia adamsii
-– Nordeuropa (Wi)
-
-1c
-
-PODICIPEDIDAE
-Tachybaptus ruficollis ruficollis
-– Europa und Nordwestafrika
-
-1
-
-Podiceps cristatus cristatus
-– Nordwest- und Westeuropa
-– Schwarzes Meer und Mittelmeer (Wi)
-– Kaspisches Meer und Südwestasien (Wi)
-
-2
-
-Podiceps cristatus infuscatus
-– Ostafrika (Äthiopien bis N-Sambia)
-– Südliches Afrika
-
-1c
-1c
-
-Podiceps grisegena grisegena
-– Nordwesteuropa (Wi)
-– Schwarzes Meer und Mittelmeer (Wi)
-– Kaspisches Meer (Wi)
-
-3c
-3c
-2
-
-Podiceps auritus auritus
-– Nordwesteuropa (mit grossem Schnabel)
-– Nordosteuropa (mit kleinem Schnabel)
-– Kaspisches Meer und Südasien (Wi)
-
-1c
-2
-2
-
-2c
-2c
-
-Podiceps nigricollis nigricollis
-– Europa/Süd- und Westeuropa sowie Nordafrika
-– Westasien/Südwest- und Südasien
-Podiceps nigricollis gurneyi
-– Südliches Afrika
-
-2c
-1
-2
-
-39
-
-0.451.47
-
-Natur- und Heimatschutz
-
-A
-
-B
-
-C
-
-PHAETHONTIDAE
-Phaethon aetherusaetherus
-– Südatlantik
-
-1c
-
-Phaethon aetherus indicus
-– Persischer Golf, Golf von Aden, Rotes Meer
-
-1c
-
-Phaethon rubricauda rubricauda
-– Indischer Ozean
-
-2
-
-Phaethon lepturus lepturus
-– Westlicher Indischer Ozean
-
-2
-
-PELECANIDAE
-Pelecanus onocrotalus
-– Südliches Afrika
-– Westafrika
-– Ostafrika
-– Europa und Westasien (Br)
-
-1
-1
-1
-1a/3c
-
-Pelecanus rufescens
-– Tropisches Afrika und SW-Arabien
-Pelecanus crispus
-– Schwarzes Meer und Mittelmeer (Wi)
-– Südwestasien und Südasien (Wi)
-
-1
-1a/1b/1c
-1a/1b/1c
-
-SULIDAE
-Sula (Morus) bassana
-
-1
-
-Sula (Morus) capensis
-– Südliches Afrika
-
-1b
-
-Sula dactylatra melanops
-– Westlicher Indischer Ozean
-
-2
-
-2a/2c
-
-PHALACROCORACIDAE
-Phalacrocorax coronatus
-– Küste Südwestafrikas
-
-1c
-
-Phalacrocorax pygmeus
-– Schwarzes Meer und Mittelmeer
-– South-west Asia
-Phalacrocorax neglectus
-– Küste Südwestafrikas
-
-40
-
-1
-1
-1b/2
-
-0.451.47
-
-Erhaltung der afrikanisch-eurasischen wandernden Wasservögel
-
-A
-
-B
-
-C
-
-Phalacrocorax carbo carbo
-– Nordwesteuropa
-
-1
-
-Phalacrocorax carbo sinensis
-– Nord- und Mitteleuropa
-– Schwarzes Meer und Mittelmeer
-– West- und Südwestasien
-
-1
-1
-(1)
-
-Phalacrocorax carbo lucidus
-– Küste Westafrikas
-– Zentral- und Ostafrika
-– Küste des südlichen Afrikas
-
-2
-
-Phalacrocorax nigrogularis
-– Arabische Küste
-– Golf von Aden, Sokotra, Arabisches Meer
-
-1b
-1b
-
-Phalacrocorax capensis
-– Küste des südlichen Afrikas
-
-4
-
-1
-1
-
-2a/2c
-1
-
-FREGATIDAE
-Fregata minor aldabrensis
-– Westlicher Indischer Ozean
-
-2
-
-Fregata ariel iredalei
-– Westlicher Indischer Ozean
-
-2
-
-ARDEIDAE
-Egretta ardesiaca
-– Subsahara-Afrika
-Egretta vinaceigula
-– Südliches Zentralafrika
-
-1
-1b/1c
-
-Egretta garzetta garzetta
-– Subsahara-Afrika
-– Westeuropa, NW-Afrika
-– Mittel- und östliches Europa, Schwarzes Meer,
-östliches Mittelmeer
-– Westasien/SW-Asien, NO- und Ostafrika
-
-1
-(1)
-
-Egretta gularis gularis
-– Westafrika
-
-(1)
-
-Egretta gularis schistacea
-– Nordostafrika und Rotes Meer
-– Südwestasien und Südasien
-
-(1)
-1
-
-(1)
-2
-
-41
-
-0.451.47
-
-Natur- und Heimatschutz
-
-A
-
-Egretta dimorpha
-– Küste Ostafrikas
-
-B
-
-C
-
-2
-
-Ardea cinerea cinerea
-– Subsahara-Afrika
-– Nord- und Westeuropa
-– Mittel- und Osteuropa
-– West- und Südwestasien (Br)
-
-1
-1
-1
-(1)
-
-Ardea melanocephala
-– Subsahara-Afrika
-
-(1)
-
-Ardea purpurea purpurea
-– Tropisches Afrika
-– Westeuropa und westliches Mittelmeer/
-Westafrika
-– Osteuropa, Schwarzes Meer und westliches
-Mittelmeer/Subsahara-Afrika
-
-1
-2
-(2c)
-
-Casmerodius albus albus
-– W-, Mittel- und SO-Europa/Schwarzes Meer und
-Mittelmeer
-– Westasien/Südwestasien
-
-1
-(1)
-
-Casmerodius albus melanorhynchos
-– Subsahara-Afrika und Madagaskar
-
-(1)
-
-Mesophoyx intermedia brachyrhyncha
-– Subsahara-Afrika
-
-1
-
-Bubulcus ibis ibis
-– Südliches Afrika
-– Tropisches Afrika
-– Südwesteuropa
-– Nordwestafrika
-– Östliches Mittelmeer und Südwestasien
-Ardeola ralloides ralloides
-– SW-Europa, NW-Afrika (Br)
-– Mittel- und O-Europa, Schwarzes Meer und
-östliches Mittelmeer (Br)
-– West- und Südwestasien/Subsahara-Afrika
-
-1
-1
-1
-1
-1
-1c
-1
-(1)
-
-Ardeola ralloides paludivaga
-– Subsahara-Afrika und Madagaskar
-Ardeola idae
-– Madagaskar und Aldabra/Zentral- und Ostafrika
-Ardeola rufiventris
-– Zentralafrika, östliches und südliches Afrika
-
-42
-
-(1)
-1b/1c
-(1)
-
-0.451.47
-
-Erhaltung der afrikanisch-eurasischen wandernden Wasservögel
-
-A
-
-Nycticorax nycticorax nycticorax
-– Subsahara-Afrika und Madagaskar
-– W-Europa, NW-Afrika (Br)
-– Mittel- und O-Europa/Schwarzes Meer und
-östliches Mittelmeer (Br)
-– Westasien/SW-Asien und NO-Afrika
-Ixobrychus minutus minutus
-– W-Europa, NW-Afrika/Subsahara-Afrika
-– Mittel- und O-Europa, Schwarzes Meer und
-östliches Mittelmeer/Subsahara-Afrika
-– West- und Südwestasien/Subsahara-Afrika
-
-B
-
-1
-3c
-2c
-(1)
-2
-2c
-(1)
-
-Ixobrychus minutus payesii
-– Subsahara-Afrika
-
-(1)
-
-Ixobrychus sturmii
-– Subsahara-Afrika
-
-(1)
-
-Botaurus stellaris stellaris
-– W-Europa, NW-Afrika (Br)
-– Mittel- und O-Europa, Schwarzes Meer und
-östliches Mittelmeer (Br)
-– Südwestasien (Wi)
-Botaurus stellaris capensis
-– Südliches Afrika
-
-C
-
-1c
-2c
-1
-1c
-
-CICONIIDAE
-Mycteria ibis
-– Subsahara-Afrika (ohne Madagaskar)
-
-1
-
-Anastomus lamelligerus lamelligerus
-– Subsahara-Afrika
-Ciconia nigra
-– Südliches Afrika
-– Südwesteuropa/Westafrika
-– Mittel- und Osteuropa/Subsahara-Afrika
-
-1
-1c
-1c
-2
-
-Ciconia abdimii
-– Subsahara-Afrika und SW-Arabien
-
-(2c)
-
-Ciconia episcopus microscelis
-– Subsahara-Afrika
-
-(1)
-
-Ciconia ciconia ciconia
-– Südliches Afrika
-1c
-– Westliches Europaund Nordwestafrika/Subsahara- 3b
-Afrika
-43
-
-0.451.47
-
-Natur- und Heimatschutz
-
-A
-
-– Mittel- und Osteuropa/Subsahara-Afrika
-– Westasien/Südwestasien
-
-B
-
-C
-
-1
-2
-
-Leptoptilos crumeniferus
-– Subsahara-Afrika
-
-1
-
-BALAENICIPITIDAE
-Balaeniceps rex
-– Tropisches Zentralafrika
-
-1b/1c
-
-THRESKIORNITHIDAE
-Plegadis falcinellus falcinellus
-– Subsahara-Afrika (Br)
-– Schwarzes Meer und Mittelmeer/Westafrika
-– Südwestasien/Ostafrika
-
-1
-3c
-(1)
-
-Geronticus eremita
-– Marokko
-– Südwestasien
-
-1a/1b/1c
-1a/1b/1c
-
-Threskiornis aethiopicus aethiopicus
-– Subsahara-Afrika
-– Irak und Iran
-
-1c
-
-Platalea leucorodia leucorodia
-– Westeuropa/westliches Mittelmeer und
-Westafrika
-– Mittel- und SO-Europa/Mittelmeer und
-tropisches Afrika
-
-1
-
-2
-2
-
-Platalea leucorodia archeri
-– Rotes Meer und Somalia
-
-1c
-
-Platalea leucorodia balsaci
-– Küste Westafrikas (Mauretanien)
-
-1c
-
-Platalea leucorodia major
-– Westasien/Südwest- und Südasien
-
-2
-
-Platalea alba
-– Subsahara-Afrika
-
-1
-
-PHOENICOPTERIDAE
-Phoenicopterus roseus
-– Westafrika
-– Ostafrika
-– Südliches Afrika (bis Madagaskar)
-44
-
-3a
-3a
-3a
-
-0.451.47
-
-Erhaltung der afrikanisch-eurasischen wandernden Wasservögel
-
-A
-
-– Westliches Mittelmeer
-– Östliches Mittelmeer
-– Südwest- und Südasien
-Phoeniconaias minor
-– Westafrika
-– Ostafrika
-– Südliches Afrika (bis Madagaskar)
-
-B
-
-C
-
-2a
-3a
-2a
-2
-4
-3a
-
-ANATIDAE
-Dendrocygna bicolor
-– Westafrika (von Senegal bis Tschad)
-– Ostafrika und südliches Afrika
-
-2
-(1)
-
-Dendrocygna viduata
+Familie ANATIDAE (Entenverwandte)
+Dendrocygna viduata (Witwenpfeifgans (-ente))
 – Westafrika (von Senegal bis Tschad)
 – Ostafrika und südliches Afrika
 
 1
 1
 
-Thalassornis leuconotus leuconotus
-– Westafrika
+Dendrocygna bicolor (Gelbbrustpfeifgans)
+– Westafrika (von Senegal bis Tschad)
 – Ostafrika und südliches Afrika
 
+1
+(1)
+
+Thalassornis leuconotus leuconotus (Weissrückenpfeifgans/Weissrückenente)
+– Westafrika
 1c
+– Ostafrika und südliches Afrika
 2*
+Oxyura maccoa (Maccoaente)
+– Ostafrika
+– Südliches Afrika
 
-Oxyura leucocephala
+1c
+1c
+
+Oxyura leucocephala (Weisskopf-Ruderente)
 – Westliches Mittelmeer (Spanien und Marokko)
 – Algerien und Tunesien
 – Östliches Mittelmeer, Türkei und Südwestasien
@@ -2835,65 +2252,109 @@ Oxyura leucocephala
 1a/1b/1c
 1a/1b/1c
 
-Oxyura maccoa
-– Ostafrika
-– Südliches Afrika
-
-1c
-1c
-
-Cygnus olor
+Cygnus olor (Höckerschwan)
 – Nordwest-Kontinentaleuropa und Mitteleuropa
 – Schwarzes Meer
 – West- und Zentralasien/Kaspisches Meer
-Cygnus cygnus
-– Island/Britische Inseln
-– Nordwest-Kontinentaleuropa
-– N-Europa und W-Sibirien/Schwarzes Meer und
-östliches Mittelmeer
-– West- und Mittelsibirien/Kaspisches Meer
-Cygnus columbianus bewickii
-– Westsibirien und NO-Europa/Nordwesteuropa
-– Nordsibirien/Kaspisches Meer
-Anser brachyrhynchus
-– O-Grönland und Island/Grossbritannien
-– Spitzbergen/Nordwesteuropa
 
 1
 1
 2a/2d
+
+Cygnus cygnus (Singschwan)
+– Island/Grossbritannien und Irland
+– Nordwest-Kontinentaleuropa
+– N-Europa und W-Sibirien/Schwarzes Meer und
+östliches Mittelmeer
+– West- und Mittelsibirien/Kaspisches Meer
+
 2
-1
 2
-2
+
+Cygnus columbianus bewickii (Zwergschwan)
+– Westsibirien und NO-Europa/Nordwesteuropa
+– Nordsibirien/Kaspisches Meer
+
 2
 1c
-2a
+
 1
-45
+1
+
+Branta bernicla bernicla (Ringelgans)
+– Westsibirien/Westeuropa
+Branta bernicla hrota (Hellbäuchige Ringelgans)
+– Spitzbergen/Dänemark und Grossbritannien
+– Kanada und Grönland/Irland
+Branta leucopsis (Weisswangengans)
+– Ostgrönland/Schottland und Irland
+– Spitzbergen/Südwestschottland
+– Russland/Deutschland und Niederlande
+
+2b
+1c
+3a
+1
+3a
+1
+39
 
 0.451.47
 
 Natur- und Heimatschutz
 
+Bestände
+
 A
 
-Anser fabalis fabalis
-– Nordosteuropa/Nordwesteuropa
-– West- und Mittelsibirien/Turkmenistan bis
-W-China
+Branta ruficollis (Rothalsgans)
+– Nordsibirien/Schwarzes Meer und Kaspisches
+Meer
+
+1a/1b/3a/3c
+
+Anser anser anser (Graugans)
+– Island/Grossbritannien und Irland
+– NW-Europa/Südwesteuropa
+– Mitteleuropa/Nordafrika
 
 B
 
-3*
+1
+1
+1
+
+Anser anser rubrirostris (Graugans)
+– Schwarzes Meer und Türkei
+– Westsibirien/Kaspisches Meer und Irak
+
+1
+1
+
+Anser fabalis fabalis (Waldsaatgans)
+– Nordosteuropa/Nordwesteuropa
+
+3c*
+
+Anser fabalis johanseni (Saatgans)
+– West- und Mittelsibirien/Turkmenistan bis
+W-China
+
 1c
 
-Anser fabalis rossicus
+Anser fabalis rossicus (Tundrasaatgans)
 – West- und Mittelsibirien/NO- und SW-Europa
 
 (1)
 
-Anser albifrons albifrons
+Anser brachyrhynchus (Kurzschnabelgans)
+– O-Grönland und Island/Grossbritannien
+– Spitzbergen/Nordwesteuropa
+
+2a
+1
+
+Anser albifrons albifrons (Blässgans)
 – NW-Sibirien und NO-Europa/Nordwesteuropa
 – Westsibirien/Mitteleuropa
 – Westsibirien/Schwarzes Meer und Türkei
@@ -2901,358 +2362,116 @@ Anser albifrons albifrons
 
 2
 
-Anser albifrons flavirostris
-– Grönland/Britische Inseln
+Anser albifrons flavirostris (Grönländische Blässgans)
+– Grönland/Irland & Grossbritannien
 
 2*
 
-Anser erythropus
-– NO-Europa und W-Sibirien/Schwarzes Meer und
-Kaspisches Meer
+Anser erythropus (Zwerggans)
+– NO-Europa und W-Sibirien/Schwarzes Meer
+und Kaspisches Meer
 – Fennoskandien
 
 1a/1b/2
 1a/1b/1c
 
-1
-1
-1
+Clangula hyemalis (Eisente)
+– Island und Grönland (Br)18
+– Westsibirien/Nordeuropa (Br)
 
-Anser anser anser
-– Island/Britische Inseln
-– NW-Europa/Südwesteuropa
-– Mitteleuropa/Nordafrika
+1b
+1b
 
 1
 1
 1
 
-Anser anser rubrirostris
-– Schwarzes Meer und Türkei
-– Westsibirien/Kaspisches Meer und Irak
-Branta leucopsis
-– Ostgrönland/Schottland und Irland
-– Spitzbergen/Südwestschottland
-– Russland/Deutschland und Niederlande
+Somateria spectabilis (Prachteiderente)
+– Ostgrönland, NO-Europa und Westsibirien
 
-1
-1
-1
-3a
-1
+18
 
-Branta bernicla bernicla
-– Westsibirien/Westeuropa
-Branta bernicla hrota
-– Spitzbergen/Dänemark und Grossbritannien
-– Kanada und Grönland/Irland
-
-2b
-1c
-3a
-
-Branta ruficollis
-– Nordsibirien/Schwarzes Meer und Kaspisches
-Meer
-
-1a/1b/3a/3c
-
-Alopochen aegyptiacus
-– Westafrika
-– Ostafrika und südliches Afrika
-
-1c
-
-46
+40
 
 C
+
+Im Winter gibt es signifikante Überschneidungen zwischen den Beständen.
 
 1
 
 0.451.47
 
-Erhaltung der afrikanisch-eurasischen wandernden Wasservögel
+Erhaltung der afrikanisch-eurasischen wandernden Wasservögel. Abk.
+
+Bestände
 
 A
 
-Tadorna ferruginea
-– Nordwestafrika
-– Östliches Mittelmeer und Schwarzes
-Meer/Nordostafrika
-– Westasien und Kaspisches Meer/Iran und Irak
-Tadorna cana
-– Südliches Afrika
-
-2
-1
-3c
-2a
-1
-1
-
-Plectropterus gambensis gambensis
-– Westafrika
-– Ostafrika (Sudan bis Sambia)
-
-1
-1
-
-Plectropterus gambensis niger
-– Südliches Afrika
-
-1
-
-Sarkidiornis melanotos melanotos
-– Westafrika
-– Südliches Afrika und Ostafrika
-
-Anas capensis
-– Ostafrika (Rifttal)
-– Becken des Tschadsees2
-– Südliches Afrika (nördlich von Angola und
-Sambia)
-Anas strepera strepera
-– Nordwesteuropa
-– Nordosteuropa/Schwarzes Meer und Mittelmeer
-– Westsibirien/SW-Asien und NO-Afrika
-Anas penelope
-– Westsibirien und NO-Europa/NW-Europa
-– W-Sibirien und NO-Europa/Schwarzes Meer
-und Mittelmeer
-– Westsibirien/SW-Asien und NO-Afrika
-Anas platyrhynchos platyrhynchos
-– Nordwesteuropa
-– Nordeuropa/westliches Mittelmeer
-
-C
-
-1c
-
-Tadorna tadorna
-– Nordwesteuropa
-– Schwarzes Meer und Mittelmeer
-– Westasien/Kaspisches Meer und Mittlerer Osten
-
-Nettapus auritus
-– Westafrika
-– Südliches Afrika und Ostafrika
-
-B
-
-1
-1
-1c
-(1)
-1c
-1c
-1
-1
-1
-(1)
-1
-1
-2c
-1
-1
-
-47
-
-0.451.47
-
-Natur- und Heimatschutz
-
-A
-
-– Osteuropa/Schwarzes Meer und östliches Mittelmeer
-– Westsibirien/Südwestasien
-
-B
-
-2c
-(1)
-
-Anas undulata undulata
-– Südliches Afrika
-
-1
-
-Anas clypeata
-– Nordwest- und Mitteleuropa (Wi)
-– W-Sibirien, NO- und O-Europa/S-Europa und
-Westafrika
-– W-Sibirien/SW-Asien, NO- und Ostafrika
-Anas erythrorhyncha
-– Südliches Afrika
-– Ostafrika
-– Madagaskar
-
-1
-1
-2c
-1
-1
-2
-
-Anas acuta
-– Nordwesteuropa
-– W-Sibirien, NO- und O-Europa/S-Europa und
-Westafrika
-– Westsibirien/SW-Asien und Ostafrika
-
-1
-1
-(1)
-
-Anas querquedula
-– Westsibirien und Europa/Westafrika
-– Westsibirien/SW-Asien, NO- und Ostafrika
-
-2c
-(1)
-
-Anas crecca crecca
-– Nordwesteuropa
-– W-Sibirien und NO-Europa/Schwarzes Meer
-und Mittelmeer
-– Westsibirien/SW-Asien und NO-Afrika
-Anas hottentota
-– Becken des Tschadsees
-– Ostafrika (südlich von N-Sambia)
-– Südliches Afrika (nördlich von S-Sambia)
-Marmaronetta angustirostris
-– Westliches Mittelmeer/westl. Mittelmeer und
-Westafrika
-– Östliches Mittelmeer
-– Südwestasien
-Netta rufina
-– Südwest- und Mitteleuropa/westliches
-Mittelmeer
-– Schwarzes Meer und östliches Mittelmeer
-– West- und Zentralasien/Südwestasien
-
-48
-
-C
-
-1
-1
-2c
-1c
-1
-1
-
-1a/1b/1c
-1a/1b/1c
-1a/1b/2
-
-1
-3c
-1
-
-0.451.47
-
-Erhaltung der afrikanisch-eurasischen wandernden Wasservögel
-
-A
-
-Netta erythrophthalma brunnea
-– Südliches Afrika und Ostafrika
-
-2c
-2c
-2c
-1a/1c
-1a/3c
-1a/3c
-
-Aythya fuligula
-– Nordwesteuropa (Wi)
-– Mitteleuropa, Schwarzes Meer und Mittelmeer
-(Wi)
-– Westsibirien/SW-Asien und NO-Afrika
-
-1
-2c
-(1)
-
-Aythya marila marila
-– Nordeuropa/Westeuropa
-– Westsibirien/Schwarzes Meer und Kaspisches
-Meer
-
-2c
-1
-
-Somateria mollissima mollissima
+Somateria mollissima mollissima (Eiderente)
 – Baltikum, Dänemark und Niederlande
 – Norwegen und Russland
 
-2d
+1
 1
 
-Somateria mollissima borealis
-– Spitzbergen und Franz-Josef-Land (Br)
-
-1
-
-Somateria spectabilis
-– Ostgrönland, NO-Europa und Westsibirien
-Polysticta stelleri
+Polysticta stelleri (Scheckente)
 – Westsibirien/Nordosteuropa
 
-1
-1a/1b/2
+1a/1b
 
-Clangula hyemalis
-– Island und Grönland
-– Westsibirien/Nordeuropa
-
-1
-2c
-
-Melanitta nigra nigra
-– W-Sibirien und N-Europa/W-Europa und
-NW-Afrika
-Melanitta fusca fusca
+Melanitta fusca (Samtente)
 – Westsibirien und N-Europa/NW-Europa
 – Schwarzes Meer und Kaspisches Meer
-Bucephala clangula clangula
+
+1b
+1b/1c
+
+Melanitta nigra (Trauerente)
+– W-Sibirien und N-Europa/W-Europa und
+NW-Afrika
+
+2a
+
+Bucephala clangula clangula (Schellente)
 – Nordwest- und Mitteleuropa (Wi)
+– Nordosteuropa/Adria
+– Westsibirien und Nordosteuropa/Schwarzes Meer
+– Westsibirien/Kaspisches Meer
+
+Mergus merganser merganser (Gänsesäger)
+– Nordwest- und Mitteleuropa (Wi)
+– Nordosteuropa/Schwarzes Meer
+– Westsibirien/Kaspisches Meer
+
+1
+1
+1
+1
+3a
+2
+1
+1
+2
+2
+
+Mergus serrator (Mittelsäger)
+– Nordwest- und Mitteleuropa (Wi)
+3c
+– Nordosteuropa/Schwarzes Meer und Mittelmeer
+– Westsibirien/Südwest- und Zentralasien
+1c
+Alopochen aegyptiaca (Nilgans)
+– Westafrika
+– Östliches und südliches Afrika
 
 C
 
-1
+2c/2d
 
-Aythya ferina
-– Nordosteuropa/Nordwesteuropa
-– Mittel- und NO-Europa/Schwarzes Meer und
-Mittelmeer
-– Westsibirien/Südwestasien
-Aythya nyroca
-– Westliches Mittelmeer/Nord- und Westafrika
-– Osteuropa/östliches Mittelmeer und Sahelzone
-– Westasien/SW-Asien und NO-Afrika
+Somateria mollissima borealis (Eiderente)
+– Spitzbergen und Franz-Josef-Land (Br)
 
-B
-
-2a/2c
-
-2a/2c
-1c
-1
-49
-
-0.451.47
-
-Natur- und Heimatschutz
-
-A
-
-– Nordosteuropa/Adria
-– Westsibirien und Nordosteuropa/Schwarzes
-Meer
-– Westsibirien/Kaspisches Meer
-Mergellus albellus
+Mergellus albellus (Zwergsäger)
 – Nordwest- und Mitteleuropa (Wi)
 – Nordosteuropa/Schwarzes Meer und östliches
 Mittelmeer
@@ -3260,63 +2479,516 @@ Mittelmeer
 
 B
 
+1
+
+1c
+
+Tadorna tadorna (Brandgans)
+– Nordwesteuropa
+– Schwarzes Meer und Mittelmeer
+– Westasien/Kaspisches Meer und Mittlerer Osten 3c
+
+1
+2a
+1
+
+41
+
+0.451.47
+
+Bestände
+
+Tadorna ferruginea (Rostgans)
+– Nordwestafrika
+– Östliches Mittelmeer und Schwarzes
+Meer/Nordostafrika
+– Westasien und Kaspisches Meer/Iran und Irak
+Tadorna cana (Graukopfkasarka)
+– Südliches Afrika
+
+Natur- und Heimatschutz
+
+A
+
+Sarkidiornis melanotos (Glanzente)
+– Westafrika
+– Südliches Afrika und Ostafrika
+Nettapus auritus (Afrikanische Zwergente/Rotbrustzwerggans
+– Westafrika
+– Südliches Afrika und Ostafrika
+Marmaronetta angustirostris (Marmelente)
+– Westliches Mittelmeer/westl. Mittelmeer und
+Westafrika
+– Östliches Mittelmeer
+– Südwestasien
+Netta rufina (Kolbenente)
+– Südwest- und Mitteleuropa/westliches Mittelmeer
+– Schwarzes Meer und östliches Mittelmeer
+– West- und Zentralasien/Südwestasien
+Netta erythrophthalma brunnea (Rotaugenente)
+– Südliches Afrika und Ostafrika
+
+2
+3c
+3c
+1
+1
+3c
+3c
+1
+
+1c
+(1)
+
+1a/1b/1c
+1a/1b/1c
+1a/1b/3c
+
+1
+3c
+2c
+3c
+
+Aythya ferina (Tafelente)
+– Nordosteuropa/Nordwesteuropa
+– Mittel- und NO-Europa/Schwarzes Meer und
+Mittelmeer
+– Westsibirien/Südwestasien
+Aythya nyroca (Moorente)
+– Westliches Mittelmeer/Nord- und Westafrika
+– Osteuropa/östliches Mittelmeer und Sahelzone
+– Westasien/SW-Asien und NO-Afrika
+
+42
+
+C
+
+1c
+
+Plectropterus gambensis gambensis (Sporengans)
+– Westafrika
+– Ostafrika (Sudan bis Sambia)
+Plectropterus gambensis niger (Sporengans)
+– Südliches Afrika
+
+B
+
+2c
+2c
+2c
+1a/1c
+1a/4
+1a/3c
+
+0.451.47
+
+Erhaltung der afrikanisch-eurasischen wandernden Wasservögel. Abk.
+
+Bestände
+
+A
+
+Aythya fuligula (Reiherente)
+– Nordwesteuropa (Wi)
+– Mitteleuropa, Schwarzes Meer und Mittelmeer
+(Wi)
+– Westsibirien/SW-Asien und NO-Afrika
+
+B
+
+1
+2c
+2c
+
+Aythya marila marila (Bergente)
+– Nordeuropa/Westeuropa
+– Westsibirien/Schwarzes Meer und Kaspisches
+Meer
+
+2c
+1
+
+Spatula querquedula (Knäckente)
+– Westsibirien und Europa/Westafrika
+– Westsibirien/SW-Asien, NO- und Ostafrika
+Spatula hottentota (Hottentottenente)
+– Becken des Tschadsees
+– Ostafrika (südlich von N-Sambia)
+– Südliches Afrika (nördlich von S-Sambia)
+Spatula clypeata (Löffelente)
+– Nordwest- und Mitteleuropa (Wi)
+– W-Sibirien, NO- und O-Europa/S-Europa und
+Westafrika
+– W-Sibirien/SW-Asien, NO- und Ostafrika
+Mareca strepera strepera (Schnatterente)
+– Nordwesteuropa
+– Nordosteuropa/Schwarzes Meer und Mittelmeer
+– Westsibirien/SW-Asien und NO-Afrika
+Mareca penelope (Pfeifente)
+– Westsibirien und NO-Europa/NW-Europa
+– W-Sibirien und NO-Europa/Schwarzes Meer
+und Mittelmeer
+– Westsibirien/SW-Asien und NO-Afrika
+
+1
+(1)
+1c
+1
+1
+1
+1
+2c
+1
+1
+(2c)
+1
+1
+2c
+
+Anas undulata undulata (Gelbschnabelente)
+– Südliches Afrika
+Anas platyrhynchos platyrhynchos (Stockente)
+– Nordwesteuropa
+– Nordeuropa/westliches Mittelmeer
+– Osteuropa/Schwarzes Meer und östliches Mittelmeer
+– Westsibirien/Südwestasien
+
 C
 
 1
 1
 1
-3a
-1
-1
+2c
+2c
 
-Mergus serrator serrator
-– Nordwest- und Mitteleuropa (Wi)
-– Nordosteuropa/Schwarzes Meer und Mittelmeer
-– Westsibirien/Südwest- und Zentralasien
+43
+
+0.451.47
+
+Bestände
+
+Anas capensis (Fahlente)
+– Ostafrika (Rifttal)
+– Becken des Tschadsees2
+– Südliches Afrika (nördlich von Angola und
+Sambia)
+Anas erythrorhyncha (Rotschnabelente)
+– Südliches Afrika
+– Ostafrika
+– Madagaskar
+
+Natur- und Heimatschutz
+
+A
+
+B
+
+C
 
 1c
+1c
+1
+1
+1
+2
 
-Mergus merganser merganser
-– Nordwest- und Mitteleuropa (Wi)
-– Nordosteuropa/Schwarzes Meer
-– Westsibirien/Kaspisches Meer
+Anas acuta (Spiessente)
+– Nordwesteuropa
+– W-Sibirien, NO- und O-Europa/S-Europa und
+Westafrika
+– Westsibirien/SW-Asien und Ostafrika
+
+1
+1
+2c
+
+Anas crecca crecca (Krickente)
+– Nordwesteuropa
+– W-Sibirien und NO-Europa/Schwarzes Meer
+und Mittelmeer
+– Westsibirien/SW-Asien und NO-Afrika
+
+1
+1
+2c
+
+Familie PODICIPEDIDAE (Lappentaucher)
+Tachybaptus ruficollis ruficollis (Zwergtaucher)
+– Europa und Nordwestafrika
+Podiceps grisegena grisegena (Rothalstaucher)
+– Nordwesteuropa (Wi)
+– Schwarzes Meer und Mittelmeer (Wi)
+– Kaspisches Meer (Wi)
+
+1
+1
+3c
+2
+
+Podiceps cristatus cristatus (Haubentaucher)
+– Nordwest- und Westeuropa
+– Schwarzes Meer und Mittelmeer (Wi)
+– Kaspisches Meer und Südwestasien (Wi)
+
+3c
+
+Podiceps cristatus infuscatus (Haubentaucher)
+– Ostafrika (Äthiopien bis N-Sambia)
+– Südliches Afrika
+
+1c
+1c
+
+Podiceps auritus auritus (Ohrentaucher)
+– Nordwesteuropa (mit grossem Schnabel)
+– Nordosteuropa (mit kleinem Schnabel)
+– Kaspisches Meer und Südasien (Wi)
 
 1c
 2
+1c
+
+Podiceps nigricollis nigricollis (Schwarzhalstaucher)
+– Europa/Süd- und Westeuropa sowie Nordafrika
+– Westasien/Südwest- und Südasien
+44
 
 1
 1
 
 1
+1
 
-GRUIDAE
-Balearica pavonina pavonina
-– Westafrika (von Senegal bis Tschad)
+0.451.47
 
-1b/1c
+Erhaltung der afrikanisch-eurasischen wandernden Wasservögel. Abk.
 
-Balearica pavonina ceciliae
-– Ostafrika (von Sudan bis Uganda)
+Bestände
 
-1b/3c
+A
 
-Balearica regulorum regulorum
+Podiceps nigricollis gurneyi (Schwarzhalstaucher)
+– Südliches Afrika
+
+2
+
+B
+
+C
+
+Familie PHOENICOPTERIDAE (Flamingos)
+Phoenicopterus roseus (Rosaflamingo)
+– Westafrika
+– Ostafrika
+– Südliches Afrika (bis Madagaskar)
+– Westliches Mittelmeer
+– Östliches Mittelmeer
+– Südwest- und Südasien
+Phoeniconaias minor (Zwergflamingo)
+– Westafrika
+– Ostafrika
+– Südliches Afrika (bis Madagaskar)
+
+3a
+3a
+2a
+2a
+2a
+2a
+2
+4
+3a
+
+Familie PHAETHONTIDAE (Tropikvögel)
+Phaethon aethereus aethereus (RotschnabelTropikvogel)
+– Südatlantik
+
+1c
+
+Phaethon aethereus indicus (RotschnabelTropikvogel)
+– Persischer Golf, Golf von Aden, Rotes Meer
+
+1c
+
+Phaethon rubricauda rubricauda (RotschnabelTropikvogel)
+– Indischer Ozean
+
+1
+
+Phaethon lepturus lepturus (WeissschwanzTropikvogel)
+– Westlicher Indischer Ozean
+
+1
+
+Familie RALLIDAE (Rallen)
+Sarothrura elegans reichenovi (Tropfenralle)
+– S-Westafrika bis Zentralafrika
+
+(1)
+
+Sarothrura elegans elegans (Tropfenralle)
+– NO- und Ostafrika sowie südliches Afrika
+
+(1)
+
+Sarothrura boehmi (Böhm-Ralle)
+– Zentralafrika
+
+1c
+
+Sarothrura ayresi (Spiegelralle)
+– Äthiopien
+– Südliches Afrika
+
+1a/1b/1c
+1a/1b/1c
+45
+
+0.451.47
+
+Bestände
+
+Natur- und Heimatschutz
+
+A
+
+Rallus aquaticus aquaticus (Wasserralle)
+– Europa und Nordafrika
+
+B
+
+C
+
+2c
+
+Rallus aquaticus korejewi (Wasserralle)
+– Westsibirien/Südwestasien
+
+(1)
+
+Rallus caerulescens (Kapralle)
+– Südliches Afrika und Ostafrika
+
+(1)
+
+Crex egregia (Steppenralle)
+– Subsahara-Afrika
+
+(1)
+
+Crex crex (Wachtelkönig)
+– Europa und Westasien/Subsahara-Afrika
+
+1
+
+Porzana porzana (Tüfelsumpfhuhn)
+– Europa / Afrika
+
+2d
+
+Zapornia flavirostra (Mohrenralle)
+– Subsahara-Afrika
+
+1
+
+Zapornia parva (Kleines Sumpfhuhn)
+– West-Eurasien/Afrika
+
+2c
+
+Zapornia pusilla intermedia (Zwergsumpfhuhn)
+– Europa (Br)
+
+1c
+
+Amaurornis marginalis (Graukehl-Sumpfhuhn)
+– Subsahara-Afrika
+
+(2)
+
+Porphyrio alleni (Bronzesultanshuhn)
+– Subsahara-Afrika
+
+(1)
+
+Gallinula chloropus chloropus (Teichhuhn)
+– Europa und Nordafrika
+– West- und Südwestasien
+
+1
+(1)
+
+Gallinula angulata (Zwergteichhuhn)
+– Subsahara-Afrika
+
+(1)
+
+Fulica cristata (Kammblässhuhn)
+– Subsahara-Afrika
+– Spanien und Marokko
+Fulica atra atra (Blässhuhn)
+– Nordwesteuropa (Wi)
+– Schwarzes Meer und Mittelmeer (Wi)
+– Südwestasien (Wi)
+
+46
+
+1
+1c
+2c
+1
+(1)
+
+0.451.47
+
+Erhaltung der afrikanisch-eurasischen wandernden Wasservögel. Abk.
+
+Bestände
+
+A
+
+B
+
+C
+
+Familie GRUIDAE (Kraniche)
+Balearica regulorum regulorum (Südafrikanischer
+Kronenkranich)
 – Südliches Afrika (nördlich von Angola und
 S-Simbabwe)
 
 1b/1c
 
-Balearica regulorum gibbericeps
+Balearica regulorum gibbericeps (Südafrikanischer
+Kronenkranich)
 – Ostafrika (von Kenia bis Mosambik)
+1b/3c
+Balearica pavonina pavonina (Kronenkranich)
+– Westafrika (von Senegal bis Tschad)
+
+1b/1c
+
+Balearica pavonina ceciliae (Kronenkranich)
+– Ostafrika (von Sudan bis Uganda)
 
 1b/3c
 
-Grus leucogeranus
+Leucogeranus leucogeranus (Schneekranich)
 – Iran (Wi)
 
 1a/1b/1c
 
-Grus virgo
+Bugeranus carunculatus (Klunkerkranich)
+– Zentralafrika und südliches Afrika
+
+1b/1c
+
+Anthropoides paradiseus (Paradieskranich)
+– Südlichstes Afrika
+
+1b/3c
+
+Anthropoides virgo (Jungfernkranich)
 – Schwarzes Meer (Ukraine)/Nordostafrika
 – Türkei (Br)
 – Kalmückien/Nordostafrika
@@ -3325,121 +2997,405 @@ Grus virgo
 1c
 1
 
-Grus paradisea
-– Südlichstes Afrika
+Grus grus grus (Kranich/Graukranich)
+– Nordwesteuropa/Iberien und Marokko
+– Nordost- und Mitteleuropa/Nordafrika
+– Osteuropa/Türkei, Mittlerer Osten und
+NO-Afrika
+– Westsibirien/Südasien
+Grus grus archibaldi (Kranich)
+– Türkei und Georgien (Br)
+
+1
+1
+1
+(1)
+1c
+
+Familie GAVIIDAE (Seetaucher)
+Gavia stellata (Sterntaucher)
+– Nordwesteuropa (Wi)
+– Kaspisches Meer, Schwarzes Meer und östliches 1c
+Mittelmeer (Wi)
+Gavia arctica arctica (Prachttaucher)
+– Nordeuropa und Westsibirien/Europa
+– Mittelsibirien/Kaspisches Meer
+
+2c
+
+2c
+1c
+
+47
+
+0.451.47
+
+Natur- und Heimatschutz
+
+Bestände
+
+A
+
+Gavia immer (Eistaucher)
+– Europa (Wi)
+
+1c
+
+Gavia adamsii (Gelbschnabeltaucher)
+– Nordeuropa (Wi)
+
+1c
+
+B
+
+C
+
+Familie SPHENISCIDAE (Pinguine)
+Spheniscus demersus (Brillenpinguin)
+– Südliches Afrika
 
 1b
 
-Grus carunculatus
-– Zentralafrika und südliches Afrika
-
-1b/1c
-
-Grus grus
-– Nordwesteuropa/Iberien und Marokko
-50
+Familie CICONIIDAE (Störche)
+Leptoptilos crumenifer (Marabu)
+– Subsahara-Afrika
 
 1
+
+Mycteria ibis (Nimmersatt)
+– Subsahara-Afrika (ohne Madagaskar)
+
+1
+
+Anastomus lamelligerus lamelligerus (Mohrenklaffschnabel)
+– Subsahara-Afrika
+
+1
+
+Ciconia nigra (Schwarzstorch)
+– Südliches Afrika
+– Südwesteuropa/Westafrika
+– Mittel- und Osteuropa/Subsahara-Afrika
+
+1c
+1c
+1
+
+Ciconia abdimii (Abdim-Storch)
+– Subsahara-Afrika und SW-Arabien
+
+(2c)
+
+Ciconia microscelis (Afrikanischer Wollhalsstorch)
+– Subsahara-Afrika
+
+(1)
+
+Ciconia ciconia ciconia (Weissstorch)
+– Südliches Afrika
+– Westliches Europa und Nordwestafrika/Subsahara-Afrika
+– Mittel- und Osteuropa/Subsahara-Afrika
+– Westasien/Südwestasien
+
+1c
+2b
+1
+3c
+
+Familie THRESKIORNITHIDAE (Ibisse)
+Platalea alba (Afrikanischer Löffler/Rosenfusslöffler)
+Subsahara-Afrika
+Platalea leucorodia leucorodia (Löffler)
+– Westeuropa/westliches Mittelmeer und Westafrika
+2
+
+48
 
 1
 
 0.451.47
 
-Erhaltung der afrikanisch-eurasischen wandernden Wasservögel
+Erhaltung der afrikanisch-eurasischen wandernden Wasservögel. Abk.
+
+Bestände
 
 A
 
-– Nordost- und Mitteleuropa/Nordafrika
-– Osteuropa/Türkei, Mittlerer Osten und
-NO-Afrika
-– Türkei und Georgien (Br)
-– Westsibirien/Südasien
+– Mittel- und SO-Europa/Mittelmeer und tropisches Afrika
+– Westasien/Südwest- und Südasien
+
+2
+2
+
+Platalea leucorodia balsaci (Löffler)
+– Küste Westafrikas (Mauretanien)
+
+1c
+
+Platalea leucorodia archeri (Löffler)
+– Rotes Meer und Somalia
+
+1c
+
+Threskiornis aethiopicus (Heiliger Ibis)
+– Subsahara-Afrika
+– Irak und Iran
+
+1c
+
+Geronticus eremita (Waldrapp)
+– Marokko
+– Südwestasien
+
+1a/1b/1c
+1a/1b/1c
+
+Plegadis falcinellus (Sichler)
+– Subsahara-Afrika (Br)
+– Schwarzes Meer und Mittelmeer/Westafrika
+– Südwestasien/Ostafrika
 
 B
 
 C
 
 1
+
+1
 3c
-1c
 (1)
 
-RALLIDAE
-Sarothrura elegans elegans
-– NO- und Ostafrika sowie südliches Afrika
-
-(1)
-
-Sarothrura elegans reichenovi
-– S-Westafrika bis Zentralafrika
-
-(1)
-
-Sarothrura boehmi
-– Zentralafrika
-
-1c
-
-Sarothrura ayresi
-– Äthiopien
+Familie ARDEIDAE (Reiher)
+Botaurus stellaris stellaris (Rohrdommel)
+– W-Europa, NW-Afrika (Br)
+– Mittel- und O-Europa, Schwarzes Meer und
+östliches Mittelmeer (Br)
+– Südwestasien (Wi)
+Botaurus stellaris capensis (Rohrdommel)
 – Südliches Afrika
+Ixobrychus minutus minutus (Zwergdommel)
+– W-Europa, NW-Afrika/Subsahara-Afrika
+– Mittel- und O-Europa, Schwarzes Meer und
+östliches Mittelmeer/Subsahara-Afrika
+– West- und Südwestasien/Subsahara-Afrika
 
-1a/1b/1c
-1a/1b/1c
-
-Rallus aquaticus aquaticus
-– Europa und Nordafrika
-
-2c
-
-Rallus aquaticus korejewi
-– Westsibirien/Südwestasien
-
-(1)
-
-Rallus caerulescens
-– Südliches Afrika und Ostafrika
-
-(1)
-
-Crecopsis egregia
-– Subsahara-Afrika
-
-(1)
-
-Crex crex
-– Europa und Westasien/Subsahara-Afrika
-
-1
-
-Amaurornis flavirostris
-– Subsahara-Afrika
-
-1
-
-Porzana parva parva
-– West-Eurasien/Afrika
-Porzana pusilla intermedia
-– Europa (Br)
-
-2c
 1c
-
-Porzana porzana
-– Europa/Afrika
-Aenigmatolimnas marginalis
-– Subsahara-Afrika
-Porphyrio alleni
-– Subsahara-Afrika
-
-2d
-(2)
+2c
+1
+1c
+2
+2c
 (1)
+
+Ixobrychus minutus payesii (Zwergdommel)
+– Subsahara-Afrika
+
+(1)
+
+Ixobrychus sturmii (Graurückendommel)
+– Subsahara-Afrika
+
+(1)
+
+Nycticorax nycticorax nycticorax (Nachtreiher)
+– Subsahara-Afrika und Madagaskar
+– W-Europa, NW-Afrika (Br)
+– Mittel- und O-Europa/Schwarzes Meer und
+östliches Mittelmeer (Br)
+– Westasien/SW-Asien und NO-Afrika
+
+1
+3c
+1
+(1)
+49
+
+0.451.47
+
+Bestände
+
+Ardeola ralloides ralloides (Rallenreiher)
+– SW-Europa, NW-Afrika (Br)
+– Mittel- und O-Europa, Schwarzes Meer und
+östliches Mittelmeer (Br)
+– West- und Südwestasien/Subsahara-Afrika
+
+Natur- und Heimatschutz
+
+A
+
+B
+
+C
+
+1c
+3c
+(1)
+
+Ardeola ralloides paludivaga (Rallenreiher)
+– Subsahara-Afrika und Madagaskar
+
+(1)
+
+Ardeola idae (Dickschnabelreiher)
+– Madagaskar und Aldabra/Zentral- und Ostafrika 1a/1b/1c
+Ardeola rufiventris (Rotbauchreiher)
+– Zentralafrika, östliches und südliches Afrika
+
+(1)
+
+Bubulcus ibis ibis (Kuhreiher)
+– Südliches Afrika
+– Tropisches Afrika
+– Südwesteuropa
+– Nordwestafrika
+– Östliches Mittelmeer und Südwestasien
+
+1
+1
+1
+1
+1
+
+Ardea cinerea cinerea (Graureiher)
+– Subsahara-Afrika
+– Nord- und Westeuropa
+– Mittel- und Osteuropa
+– West- und Südwestasien (Br)
+
+1
+1
+1
+1
+
+Ardea melanocephala (Schwarzhalsreiher)
+– Subsahara-Afrika
+Ardea purpurea purpurea (Purpurreiher)
+– Tropisches Afrika
+– Westeuropa und westliches Mittelmeer/Westafrika
+– Osteuropa, Schwarzes Meer und westliches
+Mittelmeer/Subsahara-Afrika
+Ardea alba alba (Silberreiher)
+– W-, Mittel- und SO-Europa/Schwarzes Meer
+und Mittelmeer
+– Westasien/Südwestasien
+
+(1)
+1
+3c
+(2c)
+
+1
+3c
+
+Ardea alba melanorhynchos (Silberreiher)
+– Subsahara-Afrika und Madagaskar
+
+(1)
+
+Ardea brachyrhyncha (Afrikamittelreiher)
+– Subsahara-Afrika
+
+1
+
+Egretta ardesiaca (Glockenreiher)
+– Subsahara-Afrika
+
+1
+
+50
+
+0.451.47
+
+Erhaltung der afrikanisch-eurasischen wandernden Wasservögel. Abk.
+
+Bestände
+
+A
+
+Egretta vinaceigula (Braunkehlreiher)
+– Südliches Zentralafrika
+
+1b/1c
+
+Egretta garzetta garzetta (Seidenreiher)
+– Subsahara-Afrika
+– Westeuropa, NW-Afrika
+– Mittel- und östliches Europa, Schwarzes Meer,
+östliches Mittelmeer
+– Westasien/SW-Asien, NO- und Ostafrika
+
+B
+
+C
+
+(1)
+1
+1
+(1)
+
+Egretta gularis gularis (Küstenreiher)
+– Westafrika
+
+2
+
+Egretta gularis schistacea (Küstenreiher)
+– Nordostafrika und Rotes Meer
+– Südwestasien und Südasien
+
+2
+2
+
+Egretta gularis dimorpha (Küstenreiher)
+– Küste Ostafrikas
+
+2
+
+Familie BALAENICIPITIDAE (Schuhschnabel)
+Balaeniceps rex (Schuhschnabel)
+– Tropisches Zentralafrika
+
+1b/1c
+
+Familie PELECANIDAE (Pelikane)
+Pelecanus crispus (Krauskopfpelikan)
+– Schwarzes Meer und Mittelmeer (Wi)
+– Südwestasien und Südasien (Wi)
+
+1a/1b/1c
+1a/1b/1c
+
+Pelecanus rufescens (Rötelpelikan)
+– Tropisches Afrika und SW-Arabien
+Pelecanus onocrotalus (Rosapelikan)
+– Südliches Afrika
+– Westafrika
+– Ostafrika
+– Europa und Westasien (Br)
+
+1
+1
+1
+2c
+1a/3c
+
+Familie FREGATIDAE (Fregattvögel)
+Fregata ariel iredalei (Arielfregattvogel)
+– Westlicher Indischer Ozean
+
+2
+
+Fregata minor aldabrensis (Bindenfregattvogel)
+– Westlicher Indischer Ozean
+
+2
 
 51
 
 0.451.47
 
+Bestände
+
 Natur- und Heimatschutz
 
 A
@@ -3448,934 +3404,886 @@ B
 
 C
 
-Gallinula chloropus chloropus
-– Europa und Nordafrika
+Familie SULIDAE (Tölpel)
+Morus bassanus (Basstölpel)
+– Nordatlantik
+
+1
+
+Morus capensis (Kaptölpel)
+– Südliches Afrika
+
+1b
+
+Sula dactylatra melanops (Maskentölpel)
+– Westlicher Indischer Ozean
+
+3c
+
+Familie PHALACROCORACIDAE (Kormorane)
+Microcarbo coronatus (Wahlberg-Scharbe)
+– Küste Südwestafrikas
+
+1c
+
+Microcarbo pygmaeus (Zwergscharbe)
+– Schwarzes Meer und Mittelmeer
+– South-west Asia
+
+1
+1
+
+Phalacrocorax carbo carbo (Kormoran)
+– Nordwesteuropa
+
+1
+
+Phalacrocorax carbo sinensis (Kormoran)
+– Nord- und Mitteleuropa
+– Schwarzes Meer und Mittelmeer
 – West- und Südwestasien
 
 1
+1
 (1)
 
-Gallinula angulata
-– Subsahara-Afrika
+Phalacrocorax carbo lucidus (Kormoran)
+– Küste Westafrikas
+– Zentral- und Ostafrika
+– Küste des südlichen Afrikas
 
-(1)
+2
 
-Fulica cristata
-– Subsahara-Afrika
-– Spanien und Marokko
+Phalacrocorax capensis (Kapkormoran)
+– Küste des südlichen Afrikas
+
+1b
+
+Phalacrocorax nigrogularis (Sokotrakormoran)
+– Arabische Küste
+– Golf von Aden, Sokotra, Arabisches Meer
+
+1b
+1b
+
+Phalacrocorax neglectus (Küstenscharbe)
+– Küste Südwestafrikas
+
+1b/2
 
 1
+1
+
+Familie BURHINIDAE (Triele)
+Burhinus senegalensis (Senegaltriel)
+– Westafrika
+– Nordost- und Ostafrika
+
+52
+
+1
+1
+
+0.451.47
+
+Erhaltung der afrikanisch-eurasischen wandernden Wasservögel. Abk.
+
+Bestände
+
+A
+
+B
+
+C
+
+Familie PLUVIANIDAE (Krokodilwächter)
+Pluvianus aegyptius (Krokodilwächter)
+– Westafrika
+– Ostafrika
+– Unteres Kongobecken
+
+(1)
+1c
 1c
 
-Fulica atra atra
-– Nordwesteuropa (Wi)
-– Schwarzes Meer und Mittelmeer (Wi)
-– Südwestasien (Wi)
+Familie HAEMATOPODIDAE (Austernfischer)
+Haematopus moquini (Schwarzer Austernfischer)
+– Küste des südlichen Afrikas
 
-1
-1
-(1)
+1c
 
-DROMADIDAE
-Dromas ardeola
-– Nordwestlicher Indischer Ozean, Rotes Meer
-und Golf
-
-1
-
-HAEMATOPODIDAE
-Haematopus ostralegus ostralegus
+Haematopus ostralegus ostralegus (Austernfischer)
 – Europa/Süd- und Westeuropa sowie NW-Afrika
 
 2c
 
-Haematopus ostralegus longipes
+Haematopus ostralegus longipes (Austernfischer)
 – SO-Europa und W-Asien/SW-Asien und
 NO-Afrika
 
 2c
 
-Haematopus moquini
-– Küste des südlichen Afrikas
-
-1c
-
-RECURVIROSTRIDAE
-Himantopus himantopus himantopus
+Familie RECURVIROSTRIDAE (Säbelschnäblerverwandte)
+Recurvirostra avosetta (Säbelschnäbler)
+– Südliches Afrika
+2
+– Ostafrika
+– Westeuropa und Nordwestafrika (Br)
+– Südosteuropa, Schwarzes Meer und Türkei (Br)
+– West- und Südwestasien/Ostafrika
+2
+Himantopus himantopus himantopus (Stelzenläufer)
 – Subsahara-Afrika (ohne südlichen Teil)
-– Südliches Afrika («meridionalis»)
+– Südliches Afrika
+2
 – SW-Europa und Nordwestafrika/Westafrika
 – Mitteleuropa und östliches Mittelmeer/
 N-Zentralafrika
 – W-, Zentral- und SW-Asien/SW-Asien und
 NO-Afrika
-Recurvirostra avosetta
-– Südliches Afrika
-– Ostafrika
-– Westeuropa und Nordwestafrika (Br)
-52
 
 (1)
-2
+1
+1
+
+(1)
 1
 1
 (1)
 
-2
-(1)
-1
-
-0.451.47
-
-Erhaltung der afrikanisch-eurasischen wandernden Wasservögel
-
-A
-
-– Südosteuropa, Schwarzes Meer und Türkei (Br)
-– West- und Südwestasien/Ostafrika
-
-B
-
-C
-
-(3c)
-2
-
-BURHINIDAE
-Burhinus senegalensis senegalensis
-– Westafrika
-
-1
-
-Burhinus senegalensis inornatus
-– Nordost- und Ostafrika
-
-1
-
-GLAREOLIDAE
-Pluvianus aegyptius aegyptius
-– Westafrika
-– Ostafrika
-– Unteres Kongobecken
-Glareola pratincola pratincola
-– Westeuropa und NW-Afrika/Westafrika
-– Schwarzes Meer und O-Mittelmeer/östliche
-Sahelzone
-– SW-Asien/SW-Asien und NO-Afrika
-
-(1)
-(2)
-2
-2
-2
-(1)
-
-Glareola nordmanni
-– SO-Europa und Westasien/südliches Afrika
-
-4
-
-Glareola ocularis
-– Madagaskar/Ostafrika
-
-1c
-
-Glareola nuchalis nuchalis
-– Ost- und Zentralafrika
-
-(1)
-
-Glareola nuchalis liberiae
-– Westafrika
-Glareola cinerea cinerea
-– SO-Westafrika und Zentralafrika
-
-1
-(2)
-
-CHARADRIIDAE
-Pluvialis apricaria apricaria
-– Grossbritannien, Irland, Dänemark, Deutschland
-und Baltikum (Br)
-Pluvialis apricaria altifrons
-– Island und Färöer/Ostatlantikküste
-– Nordeuropa/Westeuropa und NW-Afrika
-– Nordsibirien/Kaspisches Meer und Kleinasien
-
-2c
-1
-1
-(1)
-
-53
-
-0.451.47
-
-Natur- und Heimatschutz
-
-A
-
-Pluvialis fulva
-– N-Mittelsibirien/S- und SW-Asien, NO-Afrika
-
-B
-
-C
-
-(1)
-
-Pluvialis squatarola
+Familie CHARADRIIDAE (Regenpfeiferverwandte)
+Pluvialis squatarola (Kiebitzregenpfeifer)
 – W-Sibirien und Kanada/W-Europa und W-Afrika
 – Mittel- und Ostsibirien/SW-Asien und südliches
 Afrika
 
 1
 
-Charadrius hiaticula hiaticula
+Pluvialis apricaria apricaria (Goldregenpfeifer)
+– Grossbritannien, Irland, Dänemark, Deutschland
+und Baltikum (Br)
+
+2c
+
+1
+
+53
+
+0.451.47
+
+Bestände
+
+Natur- und Heimatschutz
+
+A
+
+B
+
+Pluvialis apricaria altifrons (Goldregenpfeifer)
+– Island und Färöer/Ostatlantikküste
+– Nordeuropa/Westeuropa und NW-Afrika
+– Nordsibirien/Kaspisches Meer und Kleinasien
+
+(1)
+
+Pluvialis fulva (Pazifischer Goldregenpfeifer)
+– N-Mittelsibirien/S- und SW-Asien, NO-Afrika
+
+(1)
+
+Eudromias morinellus (Mornellregenpfeifer)
+– Europa/Nordwestafrika
+– Asien, Mittlerer Osten
+
+C
+
+1
+1
+
+3c
+(1)
+
+Charadrius hiaticula hiaticula (Sandregenpfeifer)
 – Nordeuropa/Europa und Nordafrika
 
 1
 
-Charadrius hiaticula psammodroma
+Charadrius hiaticula psammodromus (Sandregenpfeifer)
 – Kanada, Grönland und Island/W- und S-Afrika
 
-(2c)
+(1)
 
-1
-
-Charadrius hiaticula tundrae
+Charadrius hiaticula tundrae (Sandregenpfeifer)
 – NO-Europa und Sibirien/SW-Asien, Ost- und
 südliches Afrika
 
 (1)
 
-Charadrius dubius curonicus
+Charadrius dubius curonicus (Flussregenpfeifer)
 – Europa und Nordwestafrika/Westafrika
 – West- und Südwestasien/Ostafrika
 
 1
 (1)
 
-Charadrius pecuarius pecuarius
+Charadrius pecuarius (Hirtenregenpfeifer)
 – Südliches Afrika und Ostafrika
 – Westafrika
 
 (1)
 (1)
 
-Charadrius tricollaris tricollaris
+Charadrius tricollaris (Dreibandregenpfeifer)
 – Südliches Afrika und Ostafrika
 
 1
 
-Charadrius forbesi
+Charadrius forbesi (Braunstirn-Regenpfeifer)
 – West- und Zentralafrika
 
+2
+
+Charadrius marginatus hesperius (WeissstirnRegenpfeifer)
+– Westafrika
+
+2
+
+Charadrius marginatus mechowi (WeissstirnRegenpfeifer)
+– Inneres Ost- und Zentralafrika
+
+2
+
+Charadrius alexandrinus alexandrinus (Seeregenpfeifer)
+– Westeuropa und westliches Mittelmeer/Westafrika
+– Schwarzes Meer und östliches Mittelmeer/östliche Sahelzone
+3c
+– SW- und Zentralasien/SW-Asien und NO-Afrika
+54
+
+1
 (1)
 
-Charadrius pallidus pallidus
+0.451.47
+
+Erhaltung der afrikanisch-eurasischen wandernden Wasservögel. Abk.
+
+Bestände
+
+A
+
+Charadrius pallidus pallidus (RotbandRegenpfeifer)
 – Südliches Afrika
 
 2
 
-Charadrius pallidus venustus
+Charadrius pallidus venustus (RotbandRegenpfeifer)
 – Ostafrika
 
 1c
 
-Charadrius alexandrinus alexandrinus
-– Westeuropa und westliches Mittelmeer/
-Westafrika
-– Schwarzes Meer und östliches Mittelmeer/
-östliche Sahelzone
-– SW- und Zentralasien/SW-Asien und NO-Afrika
-Charadrius marginatus mechowi
-– mechowi/tenellus Inneres Ost- und Zentralafrika
-– Küste Ostafrikas
-– Westafrika
-Charadrius mongolus pamirensis
-– W-Zentralasien/SW-Asien und Ostafrika
-
-54
-
-3c
-3c
-(1)
-2
-2
-2
-1
-
-0.451.47
-
-Erhaltung der afrikanisch-eurasischen wandernden Wasservögel
-
-A
-
-Charadrius leschenaultii columbinus
-– Türkei und SW-Asien/östliches Mittelmeer und
-Rotes Meer
-
 B
 
-1c
+Charadrius mongolus pamirensis (Mongolenregenpfeifer)
+– W-Zentralasien/SW-Asien und Ostafrika
 
-Charadrius leschenaultii crassirostris
-– Kaspisches Meer und SW-Asien/Arabien und
-NO-Afrika
+C
 
-(1)
+1
 
-Charadrius leschenaultii leschenaultii
+Charadrius leschenaultii leschenaultii (Wüstenregenpfeifer)
 – Zentralasien/Ostafrika und südliches Afrika
 
 (1)
 
-Charadrius asiaticus
+Charadrius leschenaultii columbinus (Wüstenregenpfeifer)
+– Türkei und SW-Asien/östliches Mittelmeer und
+Rotes Meer
+1c
+Charadrius leschenaultii scythicus (Wüstenregenpfeifer)
+– Kaspisches Meer und SW-Asien/Arabien und
+NO-Afrika
+Charadrius asiaticus (Wermutregenpfeifer)
 – SO-Europa und Westasien/Ostafrika und SüdZentralafrika
-Eudromias morinellus
-– Europa/Nordwestafrika
-– Asien, Mittlerer Osten
 
-3c
-(3c)
 (1)
 
-Vanellus vanellus
-– Europa/W-Asien/Europa, N-Afrika und SW-Asien
+3c
+
+Vanellus vanellus (Kiebitz)
+– Europa/W-Asien/Europa, N-Afrika und
+SW-Asien
 
 1
 
-Vanellus spinosus
+Vanellus spinosus (Spornkiebitz)
 – Schwarzes Meer und Mittelmeer (Br)
 
 1
 
-Vanellus albiceps
+Vanellus albiceps (Langspornkiebitz/Weissscheitelkiebitz)
 – West- und Zentralafrika
 
 (1)
 
-Vanellus senegallus senegallus
-– Westafrika
-
-(1)
-
-Vanellus senegallus solitaneus
-– Südwestafrika
-
-(1)
-
-Vanellus senegallus lateralis
-– Ost- und Südostafrika
-
-1
-
-Vanellus lugubris
+Vanellus lugubris (Trauerkiebitz)
 – Südliches Westafrika
 – Zentral- und Ostafrika
 
 2
-3c
-
-Vanellus melanopterus minor
-– Südliches Afrika
-
-1c
-
-Vanellus coronatus coronatus
-– Ostafrika und südliches Afrika
-– Zentralafrika
-
-(2)
-
 1
 
-Vanellus coronatus xerophilus
+Vanellus melanopterus minor (Schwarzflügelkiebitz)
+– Südliches Afrika
+1c
+Vanellus coronatus coronatus (Kronenkiebitz)
+– Ostafrika und südliches Afrika
+– Zentralafrika
 – Südwestafrika
-Vanellus superciliosus
-– West- und Zentralafrika
 
-C
-
+1
+(1c)
 (1)
-(2)
-
 55
 
 0.451.47
+
+Bestände
 
 Natur- und Heimatschutz
 
 A
 
-Vanellus gregarius
-– SO-Europa und Westasien/Nordostafrika
-– Zentralasiatische Republiken/NW-Indien
-Vanellus leucurus
-– SW-Asien/SW-Asien und NO-Afrika
-– Zentralasiatische Republiken/Südasien
-
 B
 
-C
+Vanellus senegallus senegallus (Senegalkiebitz)
+– Westafrika
+
+(1)
+
+Vanellus senegallus lateralis (Senegalkiebitz)
+– Ost- und Südostafrika
+
+1
+
+Vanellus superciliosus (Rotbrustkiebitz)
+– West- und Zentralafrika
+
+(1c)
+
+Vanellus gregarius (Steppenkiebitz)
+– SO-Europa und Westasien/Nordostafrika
+– Zentralasiatische Republiken/NW-Indien
 
 1a/1b/2
 1a/1b/1c
+
+Vanellus leucurus (Weissschwanzkiebitz)
+– SW-Asien/SW-Asien und NO-Afrika
+– Zentralasiatische Republiken/Südasien
+
+C
+
 2
 (1)
 
-SCOLOPACIDAE
-Scolopax rusticola
-– Europa/Süd- und Westeuropa sowie Nordafrika
-– Westsibirien/Südwestasien (Kaspisches Meer)
-
-1
-(1)
-
-Gallinago stenura
-– Nordsibirien/Südasien und Ostafrika
-
-(1)
-
-Gallinago media
-– Skandinavien/wahrscheinlich Westafrika
-– Westsibirien und NO-Europa/Südwestafrika
-
-4
-4
-
-Gallinago gallinago gallinago
-– Europa/Süd- und Westeuropa sowie NW-Afrika
-– Westsibirien/Südwestasien und Afrika
-
-2c
-1
-
-Gallinago gallinago faeroeensis
-– Island, Färöer und Nordschottland/Irland
-
-1
-
-Lymnocryptes minimus
-– Nordeuropa/S- und W-Europa sowie Westafrika
-– Westsibirien/SW-Asien und NO-Afrika
-
-2b
-1
-
-Limosa limosa limosa
-– Westeuropa, NW- und Westafrika
-– Osteuropa/Zentral- und Ostafrika
-– W-Zentralasien/SW-Asien und Ostafrika
-
-4
-4
-4
-
-Limosa limosa islandica
-– Island/Westeuropa
-
-4
-
-Limosa lapponica lapponica
-– Nordeuropa/Westeuropa
-
-2a
-
-Limosa lapponica taymyrensis
-– Westsibirien/West- und Südwestafrika
-
-2a/2c
-
-Limosa lapponica menzbieri
-– Mittelsibirien/S- und SW-Asien sowie Ostafrika
-
-(1)
-
-Numenius phaeopus phaeopus
+Familie SCOLOPACIDAE (Schnepfenverwandte)
+Numenius phaeopus phaeopus (Regenbrachvogel)
 – Nordeuropa/Westafrika
 – Westsibirien/südliches Afrika und Ostafrika
 
 (1)
 (1)
 
+Numenius phaeopus islandicus (Regenbrachvogel)
+– Island, Färöer und Schottland/Westafrika
+
+1
+
+Numenius phaeopus alboaxillaris (Regenbrachvogel)
+– Südwestasien/Ostafrika
+1c
+Numenius tenuirostris (Dünnschnabelrachvogel)
+– Mittelsibirien/Mittelmeer und SW-Asien
+
+1a/1b/1c
+
+Numenius arquata arquata (Grosser Brachvogel)
+– Europa/Europa, Nord- und Westafrika
+
+4
+
+Numenius arquata suschkini (Grosser Brachvogel)
+– Südosteuropa und Südwestasien (Br)
+
+1c
+
+Numenius arquata orientalis (Grosser Brachvogel)
+– Westsibirien/SW-Asien, O-Afrika und südliches
+Afrika
+3c
+Limosa lapponica lapponica (Pfuhlschnepfe)
+– Nordeuropa/Westeuropa
+
+2a
+
+Limosa lapponica taymyrensis (Pfuhlschnepfe)
+– Westsibirien/West- und Südwestafrika
+– Mittelsibirien/S- und SW-Asien sowie Ostafrika
+Limosa limosa limosa (Uferschnepfe)
+– Westeuropa, NW- und Westafrika
+– Osteuropa/Zentral- und Ostafrika
+– W-Zentralasien/SW-Asien und Ostafrika
 56
+
+2a/2c
+(1)
+4
+3c
+4
 
 0.451.47
 
-Erhaltung der afrikanisch-eurasischen wandernden Wasservögel
+Erhaltung der afrikanisch-eurasischen wandernden Wasservögel. Abk.
+
+Bestände
+
+A
+
+Limosa limosa islandica (Uferschnepfe)
+– Island/Westeuropa
+
+4
+
+Arenaria interpres interpres (Steinwälzer)
+– NO-Kanada und Grönland/W-Europa und NWAfrika
+– Nordeuropa/Westafrika
+– West- und Mittelsibirien/SW-Asien, Ostafrika
+und südliches Afrika
+Calidris tenuirostris (Andyrknutt/Grosser Knutt)
+– Ostsibirien/SW-Asien und W-Südasien
+
+B
+
+1
+1
+(1)
+1a/1b/1c
+
+Calidris canutus canutus (Knutt)
+– Nordsibirien/Westafrika und südliches Afrika
+
+2a/2c
+
+Calidris canutus islandica (Knutt)
+– NO-Kanada und Grönland/Westeuropa
+
+2a
+
+Calidris pugnax (Kampfläufer)
+– Nordeuropa und Westsibirien/Westafrika
+– Nordsibirien/SW-Asien, O-Afrika und südliches
+Afrika
+
+2c
+1
+
+Calidris falcinellus falcinellus (Sumpfläufer)
+– Nordeuropa/SW-Asien und Afrika
+
+2c
+
+Calidris ferruginea (Sichelstrandläufer)
+– Westsibirien/Westafrika
+– Mittelsibirien/SW-Asien, O-Afrika und südliches
+Afrika
+
+2c
+2c
+
+Calidris temminckii (Temminckstrandläufer)
+– Fennoskandia/Nord- und Westafrika
+3c
+– NO-Europa und W-Sibirien/SW-Asien und Ostafrika
+Calidris alba alba (Sanderling)
+– Europäischer Ostatlantik, Westafrika und südliches Afrika (Wi)
+– Südwestasien, Ostafrika und südliches Afrika
+(Wi)
+
+(1)
+
+1
+1
+
+Calidris alpina alpina (Alpenstrandläufer)
+– NO-Europa und NW-Sibirien/W-Europa und
+NW-Afrika
+Calidris alpina arctica (Alpenstrandläufer)
+– NO-Grönland/Westafrika
+
+C
+
+1
+3a
+
+57
+
+0.451.47
+
+Bestände
+
+Calidris alpina schinzii (Alpenstrandläufer)
+– Island und Grönland/NW- und Westafrika
+– Grossbritannien und Irland/SW-Europa und
+NW-Afrika
+– Baltikum/SW-Europa und NW-Afrika
+
+Natur- und Heimatschutz
 
 A
 
 B
 
-Numenius phaeopus islandicus
-– Island, Färöer und Schottland/Westafrika
+1
+1
+1c
+
+Calidris alpina centralis (Alpenstrandläufer)
+– Mittelsibirien/SW-Asien und NO-Afrika
+Calidris maritima (Meerstrandläufer)
+– N-Europa und W-Sibirien (Br)
+– NO-Kanada und N-Grönland (Br)
 
 C
 
+(1)
 1
+2
 
-Numenius phaeopus alboaxillaris
-– Südwestasien/Ostafrika
+Calidris minuta (Zwergstrandläufer)
+– N-Europa/S-Europa, Nord- und Westafrika
+– Westsibirien/SW-Asien, O-Afrika und südliches
+Afrika
 
-1c
+(2c)
+(1)
 
-Numenius tenuirostris
-– Mittelsibirien/Mittelmeer und SW-Asien
+Scolopax rusticola (Waldschnepfe)
+– Europa/Süd- und Westeuropa sowie Nordafrika
+– Westsibirien/Südwestasien (Kaspisches Meer)
 
-1a/1b/1c
+1
+(1)
 
-Numenius arquata arquata
-– Europa/Europa, Nord- und Westafrika
+Gallinago stenura (Stiftbekassine)
+– Nordsibirien/Südasien und Ostafrika
 
+(1)
+
+Gallinago media (Doppelschnepfe)
+– Skandinavien/wahrscheinlich Westafrika
+– Westsibirien und NO-Europa/Südwestafrika
+
+2
 4
 
-Numenius arquata orientalis
-– Westsibirien/SW-Asien, O-Afrika und südliches
-Afrika
+Gallinago gallinago gallinago (Bekassine)
+– Europa/Süd- und Westeuropa sowie NW-Afrika
+– Westsibirien/Südwestasien und Afrika
 
-3c
+1
+1
 
-Numenius arquata suschkini
-– Südosteuropa und Südwestasien (Br)
+Gallinago gallinago faeroeensis (Bekassine)
+– Island, Färöer und Nordschottland/Irland
 
-1c
+1
 
-Tringa erythropus
-– N-Europa/S-Europa, Nord- und Westafrika
-– Westsibirien/SW-Asien, NO- und Ostafrika
+Lymnocryptes minimus (Zwergschnepfe)
+– Nordeuropa/S- und W-Europa sowie Westafrika
+– Westsibirien/SW-Asien und NO-Afrika
+– O-Europa und Westsibirien/Zentral-, Ost- und
+Südafrika
+
+2b
 
 (1)
 
-Tringa totanus totanus
-– Nordeuropa (Br)
-– Mittel- und Osteuropa (Br)
+Phalaropus lobatus (Odinshühnchen)
+– West-Eurasien/Arabisches Meer
+Phalaropus fulicarius (Thorswassertreter/Thorshühnchen)
+– Kanada und Grönland/afrikanische Atlantikküste
+Xenus cinereus (Terekwasserläufer)
+– NO-Europa und W-Sibirien/SW-Asien, Ostafrika
+und südliches Afrika
+58
+
+1
+1
+
+1
 
 2c
 
-Tringa totanus britannica
-– Grossbritannien und Irland/Grossbritannien,
-Irland und Frankreich
+1
+
+0.451.47
+
+Erhaltung der afrikanisch-eurasischen wandernden Wasservögel. Abk.
+
+Bestände
+
+A
+
+Actitis hypoleucos (Flussuferläufer)
+– West- und Zentraleuropa/Westafrika
+
+B
 
 2c
 
-(1)
-
-1
-
-Tringa totanus ussuriensis
-– Westasien/SW-Asien, NO- und Ostafrika
-
-(1)
-
-Tringa totanus robusta
-– Island und Färöer/Westeuropa
-
-1
-
-Tringa stagnatilis
-– Osteuropa/West- und Zentralafrika
-– Westasien/SW-Asien, Ostafrika und südliches
-Afrika
-Tringa nebularia
-– Nordeuropa/SW-Europa, NW-Afrika und
-Westafrika
-– Westsibirien/SW-Asien, O-Afrika und südliches
-Afrika
-
-(1)
-(1)
-
-1
-(1)
-
-Tringa ochropus
+Tringa ochropus (Waldwasserläufer)
 – Nordeuropa/S- und W-Europa sowie Westafrika
 – Westsibirien/SW-Asien, NO- und Ostafrika
 
 1
 (1)
 
-Tringa glareola
-– Nordwesteuropa/Westafrika
-
-1
-57
-
-0.451.47
-
-Natur- und Heimatschutz
-
-A
-
-B
-
-– NO-Europa und W-Sibirien/Ostafrika und
-südliches Afrika
-
-(1)
-
-Xenus cinereus
-– NO-Europa und W-Sibirien/SW-Asien, Ostafrika
-und südliches Afrika
-
-1
-
-Actitis hypoleucos
-– West- und Zentraleuropa/Westafrika
-– O-Europa und W-Sibirien/Zentral- und Ostafrika
-sowie südliches Afrika
-
-1
-(1)
-
-Arenaria interpres interpres
-– NO-Kanada und Grönland/W-Europa und NWAfrika
-– Nordeuropa/Westafrika
-– West- und Mittelsibirien/SW-Asien, Ostafrika
-und südliches Afrika
-Calidris tenuirostris
-– Ostsibirien/SW-Asien und W-Südasien
-
-1
-1
-(1)
-1b/1c
-
-Calidris canutus canutus
-– Nordsibirien/Westafrika und südliches Afrika
-
-2a/2c
-
-Calidris canutus islandica
-– NO-Kanada und Grönland/Westeuropa
-
-2a/
-
-Calidris alba
-– Europäischer Ostatlantik, Westafrika und
-südliches Afrika (Wi)
-– Südwestasien, Ostafrika und südliches
-Afrika (Wi)
-
-1
-1
-
-Calidris minuta
+Tringa erythropus (Dunkler Wasserläufer)
 – N-Europa/S-Europa, Nord- und Westafrika
+– Westsibirien/SW-Asien, NO- und Ostafrika
+
+(1)
+(1)
+
+Tringa nebularia (Grünschenkel)
+– Nordeuropa/SW-Europa, NW-Afrika und Westafrika
 – Westsibirien/SW-Asien, O-Afrika und südliches
 Afrika
-
-(2c)
-(1)
-
-Calidris temminckii
-– Fennoskandia/Nord- und Westafrika
-– NO-Europa und W-Sibirien/SW-Asien und
-Ostafrika
-Calidris maritima maritima
-– N-Europa und W-Sibirien (Br)
-– NO-Kanada und N-Grönland (Br)
-Calidris alpina alpina
-– NO-Europa und W-Sibirien/W-Europa und
-NW-Afrika
-
-58
-
-C
-
-(1)
-(1)
-1
-3c
-
-1
-
-0.451.47
-
-Erhaltung der afrikanisch-eurasischen wandernden Wasservögel
-
-A
-
-B
-
-Calidris alpina centralis
-– Mittelsibirien/SW-Asien und NO-Afrika
-
-(1)
-
-Calidris alpina schinzii
-– Island und Grönland/NW- und Westafrika
-– Grossbritannien und Irland/SW-Europa und
-NW-Afrika
-– Baltikum/SW-Europa und NW-Afrika
-
-2
-1c
-
-Calidris alpina arctica
-– NO-Grönland/Westafrika
-
-3a
-
-1
-
-Calidris ferruginea
-– Westsibirien/Westafrika
-– Mittelsibirien/SW-Asien, O-Afrika und südliches
-Afrika
-Limicola falcinellus falcinellus
-– Nordeuropa/SW-Asien und Afrika
+Tringa totanus totanus (Rotschenkel)
+– Nordeuropa (Br)
+– Mittel- und Osteuropa (Br)
+– Grossbritannien und Irland/Grossbritannien,
+Irland und Frankreich
 
 C
 
 1
+(1)
 1
-
+2c
 3c
 
-Philomachus pugnax
-– Nordeuropa und Westsibirien/Westafrika
-– Nordsibirien/SW-Asien, O-Afrika und südliches
+Tringa totanus robusta (Rotschenkel)
+– Island und Färöer/Westeuropa
+
+1
+
+Tringa totanus ussuriensis (Rotschenkel)
+– Westasien/SW-Asien, NO- und Ostafrika
+
+(1)
+
+Tringa glareola (Bruchwasserläufer)
+– Nordwesteuropa/Westafrika
+– NO-Europa und W-Sibirien/Ostafrika und südliches Afrika
+Tringa stagnatilis (Teichwasserläufer)
+– Osteuropa/West- und Zentralafrika
+– Westasien/SW-Asien, Ostafrika und südliches
 Afrika
 
-2c
-(2c)
+1
+(1)
+(1)
+3c
 
-Phalaropus lobatus
-– West-Eurasien/Arabisches Meer
+Familie DROMADIDAE (Reihenläufer)
+Dromas ardeola (Reiherläufer)
+– Nordwestlicher Indischer Ozean, Rotes Meer
+und Golf
 
 1
 
-Phalaropus fulicarius
-– Kanada und Grönland/afrikanische Atlantikküste
-
-2c
-
-STERCORARIIDAE
-Catharacta skua
-
-1
-
-Stercorarius longicaudus longicaudus
-
-1
-
-LARIDAE
-Larus leucophthalmus
-– Rotes Meer und benachbarte Küsten
-
-1a
-
-1
-
-Larus hemprichii
-– Rotes Meer, Golf, Arabien und Ostafrika
-Larus canus canus
-– NW- und Mitteleuropa/Atlantikküste und
-Mittelmeer
-Larus canus heinei
-– NO-Europa und W-Sibirien/Schwarzes Meer
-und Kaspisches Meer
-
-2c
-
-1
 59
 
 0.451.47
 
+Bestände
+
 Natur- und Heimatschutz
 
 A
 
-Larus audouinii
-– Mittelmeer/Nord- und Westküste Afrikas
-
 B
 
 C
 
-1a/3a
-
-Larus marinus
-– Nord- und Westeuropa
-
-1
-
-Larus dominicanus vetula
-– Küste des südlichen Afrikas
+Familie GLAREOLIDAE (Brachschwalbenverwandte)
+Glareola pratincola pratincola (Rotflügelbrachschwalbe)
+– Westeuropa und NW-Afrika/Westafrika
+– Schwarzes Meer und O-Mittelmeer/östliche
+Sahelzone
+– SW-Asien/SW-Asien und NO-Afrika
 
 1
-
-Larus hyperboreus hyperboreus
-– Spitzbergen und N-Russland (Br)
-
-(1)
-
-Larus hyperboreus leuceretes
-– Kanada, Grönland und Island (Br)
-
-(1)
-
-Larus glaucoides glaucoides
-– Grönland/Island und Nordwesteuropa
-
-1
-
-Larus argentatus argentatus
-– Nord- und Nordwesteuropa
-
-1
-
-Larus argentatus argenteus
-– Island und Westeuropa
-
-2c
-
-Larus heuglini
-– NO-Europa und W-Sibirien/SW-Asien und
-NO-Afrika
-
-(1)
-
-Larus (heuglini) barabensis
-– Südwestsibirien/Südwestasien
-
-(1)
-
-Larus armenicus
-– Armenien, Osttürkei und NW-Iran
-
-3a
-
-Larus cachinnans cachinnans
-– Schwarzes Meer und Westasien/SW-Asien,
-NO-Afrika
-
-1
-
-Larus cachinnans michahellis
-– Mittelmeer, Iberien und Marokko
-Larus fuscus fuscus
-– NO-Europa/Schwarzes Meer, SW-Asien und
-Ostafrika
-
-1
-3c
-
-Larus fuscus graellsii
-– Westeuropa/Mittelmeer und Westafrika
-
-1
-
-Larus fuscus intermedius
-– S-Skandinavien, Niederlande, Ebrodelta,
-Spanien
-
-1
-
-Larus ichthyaetus
-– Schwarzes Meer und Kaspisches
-Meer/Südwestasien
-60
-
-3a
-
-0.451.47
-
-Erhaltung der afrikanisch-eurasischen wandernden Wasservögel
-
-A
-
-Larus cirrocephalus poiocephalus
-– Westafrika
-– Zentral- und Ostafrika
-– Küste des südlichen Afrikas (ohne Madagaskar)
-
-B
-
-(1)
-(1)
-(1)
-
-Larus hartlaubii
-– Küste Südwestafrikas
-
-1
-
-Larus ridibundus
-– W-Europa/W-Europa, westliches Mittelmeer,
-Westafrika
-– Osteuropa/Schwarzes Meer und östliches
-Mittelmeer
-– Westasien/SW-Asien und NO-Afrika
-Larus genei
-– Westafrika (Br)
-– Schwarzes Meer und Mittelmeer (Br)
-– West-, Südwest- und Südasien (Br)
-
-C
-
-1
-1
-(1)
 2
-2a
+(1)
+
+Glareola nordmanni (Schwarzflügelbrachschwalbe)
+– SO-Europa und Westasien/südliches Afrika
+4
+Glareola ocularis (Madagaskarbrachschwalbe)
+– Madagaskar/Ostafrika
+
+1b/1c
+
+Glareola nuchalis nuchalis (Halsbandbrachschwalbe)
+– Ost- und Zentralafrika
+
+(1)
+
+Glareola nuchalis liberiae (Halsbandbrachschwalbe)
+– Westafrika
+Glareola cinerea (Weissachselbrachschwalbe)
+– SO-Westafrika und Zentralafrika
+
+1
+(2)
+
+Familie LARIDAE (Möwen, Seeschwalben)
+Anous stolidus plumbeigularis (Noddiseeschwalbe)
+– Rotes Meer und Golf von Aden
+
 1
 
-Larus melanocephalus
-– Westeuropa, Mittelmeer und NW-Afrika
-
-2a
-
-Larus minutus
+Anous tenuirostris tenuirostris (Kleine Nodiseeschwalbe/Schlankschnabelnoddi)
+– Von den Inseln des Indischen Ozeans bis Ostafrika
+Rynchops flavirostris (Afrikascherenschnabel)
+– Küste Westafrikas und Zentralafrika
+– Ostafrika und südliches Afrika
+Hydrocoloeus minutus (Zwergmöwe)
 – Mittel- und O-Europa/SW-Europa und westliches
 Mittelmeer
 – Westasien/östliches Mittelmeer, Schwarzes Meer
 und Kaspisches Meer
 
 1
+1c
+1c
+
+1
 (1)
 
-Xema sabini sabini
+Xema sabini sabini (Schwalbenmöwe)
 – Kanada und Grönland/SO-Atlantik
+Rissa tridactyla tridactyla (Dreizehenmöwe)
+
+60
 
 (1)
-
-Rissa tridactyla tridactyla
-
 2c
 
-STERNIDAE
-Sterna nilotica nilotica
-– Westeuropa/Westafrika
-– Schwarzes Meer und östliches Mittelmeer/
-Ostafrika
-– West- und Zentralasien/Südwestasien
-Sterna caspia caspia
-– Südliches Afrika (Br)
-– Westafrika (Br)
-– Baltikum (Br)
-– Schwarzes Meer (Br)
-– Kaspisches Meer (Br)
-Sterna maxima albidorsalis
-– Westafrika (Br)
+0.451.47
 
-2
-3c
-2
-1c
+Erhaltung der afrikanisch-eurasischen wandernden Wasservögel. Abk.
+
+Bestände
+
+A
+
+Larus genei (Dünnschnabelmöwe)
+– Westafrika (Br)
+– Schwarzes Meer und Mittelmeer (Br)
+– West-, Südwest- und Südasien (Br)
+
+B
+
+C
+
 1
-1c
-1c
-2
 2a
+1
+
+Larus ridibundus (Lachmöwe)
+– W-Europa/W-Europa, westliches Mittelmeer,
+Westafrika
+– Osteuropa/Schwarzes Meer und östliches Mittelmeer
+– Westasien/SW-Asien und NO-Afrika
+
+2c
+1
+(1)
+
+Larus hartlaubii (Hartlaubmöwe)
+– Küste Südwestafrikas
+
+1
+
+Larus cirrocephalus poiocephalus (Graukopfmöwe)
+– Westafrika
+– Zentral-, Ost- und Südafrika
+
+(1)
+(1)
+
+Larus ichthyaetus (Fischmöwe)
+– Schwarzes Meer und Kaspisches Meer/Südwestasien
+3a
+Larus melanocephalus (Schwarzkopfmöwe)
+– Westeuropa, Mittelmeer und NW-Afrika
+
+2a
+
+Larus hemprichii (Hemprich-Möwe)
+– Rotes Meer, Golf, Arabien und Ostafrika
+
+1
+
+Larus leucophthalmus (Weissaugenmöwe)
+– Rotes Meer und benachbarte Küsten
+
+1a
+
+Larus audouinii (Korallenmöwe)
+– Mittelmeer/Nord- und Westküste Afrikas
+
+1a/3a
+
+1
+
+Larus canus canus (Sturmmöwe)
+– NW- und Mitteleuropa/Atlantikküste und Mittelmeer
+
+1
+
+Larus canus heinei (Sturmmöwe)
+– NO-Europa und W-Sibirien/Schwarzes Meer
+und Kaspisches Meer
+
+1
+
+Larus dominicanus vetula (Dominikanermöwe)
+– Küste des südlichen Afrikas
+– Westküste Afrikas
+
+1c
+
+Larus fuscus fuscus (Heringsmöwe)
+– NO-Europa/Schwarzes Meer, SW-Asien und
+Ostafrika
+
+3c
+
+Larus fuscus graellsii (Heringsmöwe)
+– Westeuropa/Mittelmeer und Westafrika
+
+1
+
+1
 61
 
 0.451.47
+
+Bestände
 
 Natur- und Heimatschutz
 
@@ -4383,106 +4291,98 @@ A
 
 B
 
-Sterna bengalensis bengalensis
-– Golf/Südasien
-
 C
 
-1
-
-Sterna bengalensis par
-– Rotes Meer/Ostafrika
+Larus fuscus intermedius (Heringsmöwe)
+– S-Skandinavien, Niederlande, Ebrodelta, Spanien
 
 1
 
-Sterna bengalensis emigrata
-– Südliches Mittelmeer/Küste Nordwest- und
-Westafrikas
+Larus fuscus heuglini (Tundramöwe)
+– NO-Europa und W-Sibirien/SW-Asien und
+NO-Afrika
 
-1c
-
-Sterna bergii bergii
-– Südliches Afrika (von Angola bis Mosambik)
-
-2
-
-Sterna bergii enigma
-– Madagaskar und Mosambik/südliches Afrika
-
-1c
-
-Sterna bergii thalassina
-– Ostafrika und Seychellen
-
-1c
-
-Sterna bergii velox
-– Rotes Meer und Nordostafrika
-
-2
-
-Sterna sandvicensis sandvicensis
-– Westeuropa/Westafrika
-– Schwarzes Meer und Mittelmeer (Br)
-– West- und Zentralasien/Südwest- und Südasien
-
-1
-2a
-1
-
-Sterna dougallii dougallii
-– Südliches Afrika
-– Ostafrika
-– Europa (Br)
-
-1c
-3a
-1c
-
-Sterna dougallii arideensis
-– Madagaskar, Seychellen und Maskarenen
-
-2
-
-Sterna dougallii bangsi
-– Nördliches Arabisches Meer (Oman)
-
-1c
-
-Sterna vittata vittata
-– Prinz-Edward-Inseln, Marioninseln,
-Crozet-Inseln und Kerguelen/Südafrika
-
-1c
-
-Sterna vittata tristanensis
-– Tristan da Cunha und Gough-Insel/Südafrika
-
-1c
-
-Sterna hirundo hirundo
-– Süd- und Westeuropa (Br)
-– Nord- und Osteuropa (Br)
-– Westasien (Br)
-
-1
-1
 (1)
 
-Sterna paradisaea
-– West-Eurasien (Br)
+Larus fuscus barabensis (Heringsmöwe, Steppe
+Gull)
+– Südwestsibirien/Südwestasien
+
+(1)
+
+Larus argentatus argentatus (Silbermöwe)
+– Nord- und Nordwesteuropa
 
 1
+
+Larus argentatus argenteus (Silbermöwe)
+– Island und Westeuropa
+
+2c
+
+Larus armenicus (Gelbfuss-Silbermöwe/Armenienmöwe)
+– Armenien, Osttürkei und NW-Iran
+3a
+Larus michahellis (Mittelmeermöwe)
+– Mittelmeer, Iberien und Marokko
+
+1
+
+Larus cachinnans (Steppenmöwe)
+– Schwarzes Meer und Westasien/SW-Asien,
+NO-Afrika
+
+1
+
+Larus glaucoides glaucoides (Polarmöwe)
+– Grönland/Island und Nordwesteuropa
+
+1
+
+Larus hyperboreus hyperboreus (Eismöwe)
+– Spitzbergen und N-Russland (Br)
+
+(1)
+
+Larus hyperboreus leuceretes (Eismöwe)
+– Kanada, Grönland und Island (Br)
+
+(1)
+
+Larus marinus (Mantelmöwe)
+– Nord- und Westeuropa
+
+1
+
+Onychoprion fuscus nubilosa (Russseeschwalbe)
+– Rotes Meer, Golf von Aden, östlich des Pazifiks
+
+2a
+
+Onychoprion anaethetus melanopterus (Zügelseeschwalbe)
+– Westafrika
+
+1c
+
+Onychoprion anaethetus antarcticus (Zügelseeschwalbe)
+– Rotes Meer, O-Afrika, Persischer Golf, Arabisches Meer bis W-Indien
+– Westlicher Indischer Ozean
+
+2
 
 62
 
+1
+
 0.451.47
 
-Erhaltung der afrikanisch-eurasischen wandernden Wasservögel
+Erhaltung der afrikanisch-eurasischen wandernden Wasservögel. Abk.
+
+Bestände
 
 A
 
-Sterna albifrons albifrons
+Sternula albifrons albifrons (Zwergseeschwalbe)
 – Europa nördlich des Mittelmeers (Br)
 – W-Mittelmeer/W-Afrika (Br)
 – Schwarzes Meer und O-Mittelmeer (Br)
@@ -4493,226 +4393,310 @@ Sterna albifrons albifrons
 3b/3c
 2
 
-Sterna albifrons guineae
+Sternula albifrons guineae (Zwergseeschwalbe)
 – Westafrika (Br)
 
 1c
 
-Sterna saundersi
+Sternula saundersi (Orientseeschwalbe)
 – W-Südasien, Rotes Meer, Golf und Ostafrika
-Sterna balaenarum
-– Namibia und Südafrika/Atlantikküste bis Ghana
 
 2
-2c
-1c
-
-Sterna anaethetus fuligula
-– Rotes Meer, O-Afrika, Persischer Golf,
-Arabisches Meer bis W-Indien
-Sterna anaethetus antarctica
-– WestlicherIndischer Ozean
-
-1
-
-2
-
-Sterna fuscata nubilosa
-– Rotes Meer, Golf von Aden, östlich des
-Pazifiks
-
-2a
-
-Chlidonias hybridus hybridus
-– Westeuropa und Nordwestafrika (Br)
-– Schwarzes Meer und östliches Mittelmeer (Br)
-– Kaspisches Meer (Br)
-Chlidonias hybridus sclateri
-– Ostafrika (von Kenia bis Tansania)
-– Südliches Afrika (von Malawi und Sambia
-bis Südafrika)
-
-C
-
-(1)
-
-Sterna repressa
-– W-Südasien, Rotes Meer, Golf und Ostafrika
-Sterna anaethetus melanopterus
-– Westafrika
 
 B
 
+C
+
+Sternula balaenarum (Damaraseeschwalbe)
+– Namibia und Südafrika/Atlantikküste bis Ghana 1c
+Gelochelidon nilotica nilotica (Lachseeschwalbe)
+– Westeuropa/Westafrika
+– Schwarzes Meer und östliches Mittelmeer/Ostafrika
+– West- und Zentralasien/Südwestasien
+Hydroprogne caspia (Raubseeschwalbe)
+– Südliches Afrika (Br)
+– Westafrika (Br)
+– Baltikum (Br)
+– Schwarzes Meer (Br)
+– Kaspisches Meer (Br)
+
+1
+3c
+2
+1c
+1
+1c
+1c
+2
+
+Chlidonias hybrida hybrida (Weissbartseeschwalbe)
+– Westeuropa und Nordwestafrika (Br)
+– Schwarzes Meer und östliches Mittelmeer (Br)
+– Kaspisches Meer (Br)
+Chlidonias hybrida delalandii (Weissbartseeschwalbe)
+– Ostafrika (von Kenia bis Tansania)
+– Südliches Afrika (von Malawi und Sambia bis
+Südafrika)
+
 1
 (1)
 (1)
+
 2
 (2)
 
-Chlidonias leucopterus
+Chlidonias leucopterus (Weissflügel-Seeschwalbe)
 – Osteuropa und Westasien/Afrika
 
 (1)
 
-Chlidonias niger niger
-– Europa und Westasien/afrikanische
-Atlantikküste
+Chlidonias niger niger (Trauerseeschwalbe)
+– Europa und Westasien/afrikanische Atlantikküste
 
 2c
 
-Anous stolidus plumbeigularis
-– Rotes Meer und Golf von Aden
+Sterna dougallii dougallii (Rosenseeschwalbe)
+– Südliches Afrika
+– Ostafrika
+– Europa (Br)
 
-1
+1c
+2
+1c
 
+Sterna dougallii arideensis (Rosenseeschwalbe)
+– Madagaskar, Seychellen und Maskarenen
+
+2
 63
 
 0.451.47
 
 Natur- und Heimatschutz
 
+Bestände
+
+A
+
+Sterna dougallii bangsi (Rosenseeschwalbe)
+– Nördliches Arabisches Meer (Oman)
+
+1c
+
+B
+
+C
+
+Sterna hirundo hirundo (Flussseeschwalbe)
+– Süd- und Westeuropa (Br)
+– Nord- und Osteuropa (Br)
+– Westasien (Br)
+
+1
+1
+(1)
+
+Sterna repressa (Weisswangenseeschwalbe)
+– W-Südasien, Rotes Meer, Golf und Ostafrika
+
+1
+
+Sterna paradisaea (Küstenseeschwalbe)
+– West-Eurasien (Br)
+
+1
+
+Sterna vittata vittata (Antipodenseeschwalbe)
+– Prinz-Edward-Inseln, Marioninseln, Crozet-Inseln und Kerguelen/Südafrika
+
+1c
+
+Sterna vittata tristanensis (Antipodenseeschwalbe)
+– Tristan da Cunha und Gough-Insel/Südafrika
+1c
+Thalasseus bengalensis bengalensis (RüpellSeeschwalbe)
+– Golf/Südasien
+– Rotes Meer/Ostafrika
+Thalasseus bengalensis emigratus (RüpellSeeschwalbe)
+– Südliches Mittelmeer/Küste Nordwest- und
+Westafrikas
+
+1
+1
+
+1c
+
+Thalasseus sandvicensis sandvicensis (Brandseeschwalbe)
+– Westeuropa/Westafrika
+– Schwarzes Meer und Mittelmeer (Br)
+– West- und Zentralasien/Südwest- und Südasien
+
+1
+2a
+1
+
+Thalasseus maximus albidorsalis (Königsseeschwalbe)
+– Westafrika (Br)
+
+2a
+
+Thalasseus bergii bergii (Eilseeschwalbe)
+– Südliches Afrika (von Angola bis Mosambik)
+
+2
+
+Thalasseus bergii velox (Eilseeschwalbe)
+– Rotes Meer und Nordostafrika
+
+2
+
+Thalasseus bergii thalassinus (Eilseeschwalbe)
+– Ostafrika und Seychellen
+
+1c
+
+Thalasseus bergii enigma (Eilseeschwalbe)
+– Madagaskar und Mosambik/südliches Afrika
+
+1c
+
+64
+
+0.451.47
+
+Erhaltung der afrikanisch-eurasischen wandernden Wasservögel. Abk.
+
+Bestände
+
 A
 
 B
 
-Anous tenuirostris tenuirostris
-– Von den Inseln des Indischen Ozeans bis
-Ostafrika
-
 C
 
-1
-
-RYNCHOPIDAE
-Rynchops flavirostris
-– Küste Westafrikas und Zentralafrika
-– Ostafrika und südliches Afrika
-
-2
-2
-
-ALCIDAE
-Alle alle alle
-– Hohe Arktis, von Baffin-Insel bis Novaya
-Semlya
-Uria aalge aalge
-– O-Nordamerika, Grönland, Island, Färöer,
-Schottland, S-Norwegen, Baltikum
+Familie STERCORARIIDAE (Raubmöwen)
+Stercorarius longicaudus longicaudus (Kleine
+Raubmöwe)
 
 1
 
-2c
-
-Uria aalge albionis
-– Irland, S-Grossbritannien, Frankreich, Iberien,
-Helgoland
+Catharacta skua (Grosse Raubmöwe)
 
 1
 
-Uria aalge hyperborea
-– Spitzbergen, von N-Norwegen bis Nowaja
-Semlja
+Familie ALCIDAE (Alken)
+Fratercula arctica (Papageitaucher)
+– Von Hudson Bay und Maine ostwärts bis
+S-Grönland, Island, Bäreninsel, Norwegen bis
+S-Nowaja Semlja
+– NO-Kanada, N-Grönland bis Jan Mayen, Spitzbergen, N-Nowaja Semlja
+– Färöer, S-Norwegen und Schweden, Grossbritannien, Irland, NW-Frankreich
 
 1
-
-Uria lomvia lomvia
-– O-Nordamerika, Grönland, östlich von
-Severnaja Semlja
-
-2c
-
-Alca torda torda
-– O-Nordamerika, Grönland, östlich von Ostsee
-und Weissem Meer
-
+3a
 1
 
-Alca torda islandica
-– Island, Färöer, Grossbritannien, Irland,
-Helgoland, NW-Frankreich
-
-1
-
-Cepphus grylle grylle
+Cepphus grylle grylle (Gryllteiste)
 – Ostsee
 
 1
 
-Cepphus grylle mandtii
+Cepphus grylle mandtii (Gryllteiste)
 – Arktisches O-Nordamerika bis Grönland, Jan
 Mayen und Spitzbergen ostwärts über Sibirien
 bis Alaska
 
 1
 
-64
-
-0.451.47
-
-Erhaltung der afrikanisch-eurasischen wandernden Wasservögel
-
-A
-
-Cepphus grylle arcticus
-– N-Amerika, S-Grönland, Grossbritannien,
-Irland, Skandinavien, Weisses Meer
-3c
-
-Cepphus grylle faeroeensis
+Cepphus grylle arcticus (Gryllteiste)
+– N-Amerika, S-Grönland, Grossbritannien, Irland,
+Skandinavien, Weisses Meer
+Cepphus grylle islandicus (Gryllteiste)
+– Island
+Cepphus grylle faeroeensis (Gryllteiste)
 – Färöer
 
-1c
+1
+3c
+1
 
-Fratercula arctica arctica
-– Von Hudson Bay und Maine ostwärts bis
-S-Grönland, Island, Bäreninsel, Norwegen bis
-S-Nowaja Semlja
-
-Fratercula arctica grabae
-– Färöer, S-Norwegen und Schweden, Grossbritannien, Irland, NW-Frankreich
-
-C
+Alca torda torda (Tordalk)
+– O-Nordamerika, Grönland, östlich von Ostsee
+und Weissem Meer
 
 1
 
-Cepphus grylle islandicus
-– Island
-
-Fratercula arctica naumanni
-– NO-Kanada, N-Grönland bis Jan Mayen,
-Spitzbergen, N-Nowaja Semlja
-
-B
+Alca torda islandica (Tordalk)
+– Island, Färöer, Grossbritannien, Irland, Helgoland, NW-Frankreich
 
 1
 
-3a
+Alle alle alle (Krabbentaucher)
+– Hohe Arktis, von Baffin-Insel bis Novaya Semlya
 
 1
+
+Uria lomvia lomvia (Dickschnabellumme)
+– O-Nordamerika, Grönland, östlich von Severnaja
+Semlja
+
+2c
 
 65
 
 0.451.47
 
+Bestände
+
+Uria aalge aalge (Trottellumme)
+– O-Nordamerika, Grönland, Island, Färöer, Schottland, S-Norwegen, Baltikum
+
 Natur- und Heimatschutz
 
-Geltungsbereich am 24. April 201316
+A
+
+B
+
+C
+
+2c
+
+Uria aalge albionis (Trottellumme)
+– Irland, S-Grossbritannien, Frankreich, Iberien,
+Helgoland
+
+1
+
+Uria aalge hyperborea (Trottellumme)
+– Spitzbergen, von N-Norwegen bis Nowaja Semlja
+
+1
+
+66
+
+0.451.47
+
+Erhaltung der afrikanisch-eurasischen wandernden Wasservögel. Abk.
+
+Geltungsbereich am 5. April 201719
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
 Unterzeichnet ohne
-Ratifikationsvorbehalt
-(U)
+Ratifikationsvorbehalt (U)
 
 Ägypten
 Albanien
 Algerien
 Äquatorialguinea
 Äthiopien
+Belarus*
 Belgien
 Benin
 Bulgarien*
+Burkina Faso
+Burundi
 Côte d’Ivoire
 Dänemarka
 Deutschland
@@ -4735,20 +4719,19 @@ Jordanien
 Kenia
 Kongo (Brazzaville)
 Kroatien
-Lettland
-Libanon
-Libyen
-Litauen
-Luxemburg
+Lettland*
 
 4. März
 20. Juni
 4. Juli
 3. Oktober
 3. November
+15. Januar
 3. März
 26. Oktober
 23. November
+1. Juli
+25. Juli
 1. März
 29. Oktober
 9. Dezember
@@ -4772,14 +4755,8 @@ Luxemburg
 30. August
 26. Juni
 21. Oktober
-30. September
-31. März
-23. August
-12. September
 
-16
-
-66
+19
 
 Inkrafttreten
 
@@ -4788,9 +4765,12 @@ Inkrafttreten
 2006 B
 2002 B
 2009 B
+2016 B
 2006
 1999 U
 1999
+2013 B
+2014 B
 2013 B
 1999
 1998
@@ -4814,19 +4794,18 @@ Inkrafttreten
 1999
 2000 B
 2005 B
-2002 B
-2005 B
-2004 B
-2003
 
 1. November
 1. September
 1. Oktober
 1. Januar
 1. Februar
+1. April
 1. Juni
 1. Januar
 1. Februar
+1. Oktober
+1. Oktober
 1. Juni
 1. Januar
 1. November
@@ -4850,19 +4829,18 @@ Inkrafttreten
 1. November
 1. September
 1. Januar
-1. Dezember
-1. Juni
-1. November
-1. Dezember
 
 1999
 2001
 2006
 2003
 2010
+2016
 2006
 2000
 2000
+2013
+2014
 2013
 2000
 1999
@@ -4886,35 +4864,35 @@ Inkrafttreten
 1999
 2000
 2006
-2002
-2005
-2004
-2003
 
-AS 2004 3249, 2006 807 3335, 2009 1131, 2011 6329 und 2013 1389.
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (www.eda.admin.ch/vertraege).
+AS 2004 3249, 2006 807 3335, 2009 1131, 2011 6329, 2013 1389 und 2017 2485.
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite
+des EDA (www.eda.admin.ch/vertraege).
+
+67
 
 0.451.47
 
-Erhaltung der afrikanisch-eurasischen wandernden Wasservögel
+Natur- und Heimatschutz
 
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
 Unterzeichnet ohne
-Ratifikationsvorbehalt
-(U)
+Ratifikationsvorbehalt (U)
 
-Inkrafttreten
-
+Libanon
+Libyen
+Litauen
+Luxemburg
 Madagaskar
 Mali
 Marokko
+Mauretanien
 Mauritius
 Mazedonien
-Moldau
+Moldau*
 Monaco
 Montenegro
 Niederlande
@@ -4922,6 +4900,7 @@ Niger
 Nigeria
 Norwegen
 Portugal
+Ruanda
 Rumänien
 Schweden*
 Schweiz
@@ -4937,24 +4916,21 @@ Syrien
 Tansania
 Togo
 Tschad
-Tschechische Republik
+Tschechische Republik*
 Tunesien
 Uganda
 Ukraine
 Ungarn*
 Usbekistan
-Vereinigtes Königreich*
-Gibraltar
-Guernsey
-Insel Man
-Jersey
-St. Helena und Nebengebiete
-(Ascension und
-Tristan da Cunha)
 
+30. September
+31. März
+23. August
+12. September
 12. Oktober
 18. Oktober
 24. September
+25. Februar
 26. Oktober
 1. November
 17. Januar
@@ -4965,6 +4941,7 @@ Tristan da Cunha)
 13. April
 25. Juni
 11. Dezember
+11. Juni
 4. Juli
 5. Oktober
 15. Oktober
@@ -4986,15 +4963,19 @@ Tristan da Cunha)
 18. Oktober
 17. Dezember
 30. Januar
-22. Februar
-22. Februar
-22. Februar
-22. Februar
-22. Februar
 
+68
+
+Inkrafttreten
+
+2002 B
+2005 B
+2004 B
+2003
 2006 B
 1999
 2012
+2015 B
 2000 B
 1999 B
 2001 B
@@ -5005,6 +4986,7 @@ Tristan da Cunha)
 2004 B
 2008 B
 2003 B
+2014 B
 2000
 1998 U
 1996 U
@@ -5026,15 +5008,15 @@ Tristan da Cunha)
 2002
 2002 B
 2004 B
-1999
-1999
-1999
-1999
-1999
 
+1. Dezember
+1. Juni
+1. November
+1. Dezember
 1. Januar
 1. Januar
 1. Dezember
+1. Mai
 1. Januar
 1. Februar
 1. April
@@ -5045,6 +5027,7 @@ Tristan da Cunha)
 1. Juli
 1. September
 1. März
+1. September
 1. Oktober
 1. November
 1. November
@@ -5066,21 +5049,15 @@ Tristan da Cunha)
 1. Januar
 1. März
 1. April
-1. November
-1. November
-1. November
-1. November
-1. November
 
-22. Februar
-
-1999
-
-1. November 1999
-
+2002
+2005
+2004
+2003
 2007
 2000
 2012
+2015
 2001
 2000
 2001
@@ -5091,6 +5068,7 @@ Tristan da Cunha)
 2004
 2008
 2004
+2014
 2000
 1999
 1999
@@ -5112,44 +5090,73 @@ Tristan da Cunha)
 2003
 2003
 2004
-1999
-1999
-1999
-1999
-1999
-
-67
 
 0.451.47
 
-Natur- und Heimatschutz
+Erhaltung der afrikanisch-eurasischen wandernden Wasservögel. Abk.
+
+Inkrafttreten
 
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
 Unterzeichnet ohne
-Ratifikationsvorbehalt
-(U)
+Ratifikationsvorbehalt (U)
 
+Vereinigtes Königreich*
+Gibraltar
+Guernsey
+Insel Man
+Jersey
+St. Helena und Nebengebiete
+(Ascension und
+Tristan da Cunha)
 Zypern
 
+22. Februar
+22. Februar
+22. Februar
+22. Februar
+22. Februar
+
+1999
+1999
+1999
+1999
+1999
+
+1. November
+1. November
+1. November
+1. November
+1. November
+
+22. Februar
 19. Juni
 
-*
-
-a
-
-68
-
-Inkrafttreten
-
+1999
 2008 B
 
+1. November 1999
 1. September 2008
 
-Vorbehalte und Erklärungen.
+1999
+1999
+1999
+1999
+1999
+
+* Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die englischen
 Texte können auf der Internetseite des Aussenministeriums der Niederlande
-www.minbuza.nl eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern (in Französisch und Englisch) bezogen werden.
-Mit einem Vorbehalt betreffend Grönland.
+https://treatydatabase.overheid.nl/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern (in Französisch und Englisch) bezogen werden.
+a Mit einem Vorbehalt betreffend Grönland.
+
+69
+
+0.451.47
+
+70
+
+Natur- und Heimatschutz
