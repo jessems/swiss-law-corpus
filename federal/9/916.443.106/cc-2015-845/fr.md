@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/845"
 title: "Ordonnance du DFI du 18 novembre 2015 réglant les échanges d'importation, de transit et d'exportation d'animaux et de produits animaux avec les pays tiers (OITE-PT-DFI)"
 short: "OITE-PT-DFI"
 lang: "fr"
-version: "2016-02-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20160205/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20160205-fr-pdf-a.pdf"
+version: "2016-02-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20160213/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20160213-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ réglant les échanges d’importation, de transit et
 d’exportation d’animaux et de produits animaux
 avec les pays tiers
 (OITE-PT-DFI)
-du 18 novembre 2015 (Etat le 5 février 2016)
+du 18 novembre 2015 (Etat le 13 février 2016)
 
 Le Département fédéral de l’intérieur (DFI),
 vu les art. 5, al. 2 et 3, 8, al. 3, 13, al. 1, 15, al. 1, 20, al. 2, 21, al. 3, 30, al. 2,
@@ -272,8 +272,8 @@ modifiée en dernier lieu par la directive 2004/41/CE, JO L 195 du
 4
 
 Mise à jour selon le ch. I des O de l’OSAV du 21 déc. 2015 (RO 2015 5939), du
-14 janv. 2016 (RO 2016 55) et du 29 janv. 2016, en vigueur depuis le 5 fév. 2016
-(RO 2016 475).
+14 janv. 2016 (RO 2016 55), du 29 janv. 2016 (RO 2016 475) et du 11 fév. 2016, en
+vigueur depuis le 13 fév. 2016 (RO 2016 511).
 
 4
 
@@ -699,12 +699,12 @@ JO L 235 du 2.9.2008, p. 16
 49. Règlement (CE)
 no 798/2008
 
-Règlement (CE) no 798/2008 de la Commission du 8 août 2008
+Règlement (UE) no 798/2008 de la Commission du 8 août 2008
 établissant une liste des pays tiers, territoires, zones ou compartiments
 en provenance desquels les volailles et les produits de volailles peuvent être importés dans la Communauté et transiter par celle-ci ainsi
 que les règles en matière de certification vétérinaire, JO L 226 du
 23.8.2008, p. 1; modifié en dernier lieu par le règlement d’exécution
-(UE) 2016/57, JO L 13 du 20.1.2016, p. 49.
+(UE) 2016/148, JO L 30 du 5.2.2016, p. 17.
 
 9
 

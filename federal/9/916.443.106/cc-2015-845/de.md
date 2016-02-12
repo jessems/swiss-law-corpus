@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/845"
 title: "Verordnung des EDI vom 18. November 2015 über die Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr mit Drittstaaten (EDAV-DS-EDI)"
 short: "EDAV-DS-EDI"
 lang: "de"
-version: "2016-02-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20160205/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20160205-de-pdf-a.pdf"
+version: "2016-02-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20160213/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20160213-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung des EDI
 über die Ein-, Durch- und Ausfuhr von Tieren und
 Tierprodukten im Verkehr mit Drittstaaten
 (EDAV-DS-EDI)
-vom 18. November 2015 (Stand am 5. Februar 2016)
+vom 18. November 2015 (Stand am 13. Februar 2016)
 
 Das Eidgenössische Departement des Innern (EDI),
 gestützt auf die Artikel 5 Absätze 2 und 3, 8 Absatz 3, 13 Absatz 1, 15 Absatz 1,
@@ -262,8 +262,8 @@ Fassung gemäss ABl. L 195 vom 2.6.2004, S. 12.
 4
 
 Bereinigt gemäss Ziff. I der V des BLV vom 21. Dez. 2015 (AS 2015 5939), vom
-14. Jan. 2016 (AS 2016 55) und vom 29. Jan. 2016, in Kraft seit 5. Febr. 2016
-(AS 2016 475).
+14. Jan. 2016 (AS 2016 55), vom 29. Jan. 2016 (AS 2016 475) und vom 11. Febr. 2016,
+in Kraft seit 13. Febr. 2016 (AS 2016 511).
 
 4
 
@@ -694,8 +694,8 @@ zur Erstellung einer Liste von Drittländern, Gebieten, Zonen und
 Kompartimenten, aus denen die Einfuhr von Geflügel und Geflügelerzeugnissen in die Gemeinschaft und ihre Durchfuhr durch die
 Gemeinschaft zugelassen ist, und zur Festlegung der diesbezüglichen
 Veterinärbescheinigungen, ABl. L 226 vom 23.8.2008, S. 1; zuletzt
-geändert durch Durchführungsverordnung (EU) 2016/57, ABl. L 13
-vom 20.1.2016, S. 49.
+geändert durch Durchführungsverordnung (EU) 2016/148, ABl. L 30
+vom 5.2.2016, S. 17.
 
 9
 
