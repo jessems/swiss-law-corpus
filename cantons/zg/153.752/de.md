@@ -3,19 +3,17 @@ jurisdiction: "ZG"
 number: "153.752"
 title: "Verfügung über die Delegation der Befugnisse der Sicherheitsdirektion im Bereich des strafrechtlichen Justizvollzugs gegenüber Erwachsenen an den Vollzugs- und Bewährungsdienst (VBD)"
 lang: "de"
-version: "2015-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/153.752/versions/1397/show_as_json"
+version: "2016-02-13"
+source: "https://bgs.zg.ch/api/de/texts_of_law/153.752/versions/1532/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21087"
 format: "lexwork"
 ---
 
 153.752
 
-Verfügung über die Delegation der Befugnisse der Sicherheitsdirektion im Bereich des strafrechtlichen Justizvollzugs gegenüber Erwachsenen an den Vollzugs- und Bewährungsdienst
+Verfügung über die Delegation der Befugnisse der Sicherheitsdirektion im Bereich des strafrechtlichen Justizvollzugs gegenüber Erwachsenen an den Vollzugs- und Bewährungsdienst (VBD) \*
 
-(VBD)
-
-Vom 17. Dezember 2010 (Stand 1. Januar 2015)
+Vom 17. Dezember 2010 (Stand 13. Februar 2016)
 
 Die Sicherheitsdirektion des Kantons Zug,
 
@@ -108,6 +106,7 @@ verfügt:
 - 70. Entscheide bezüglich der Gewährung von Urlaub (Art. 90 Abs. 4 StGB i.V.m. Art. 84 Abs. 6 StGB);
 - 71. Entscheide bezüglich der Einweisung in offene Einrichtungen und Entscheide bezüglich der Bewilligung von Vollzugsöffnungen (Art. 90 Abs. 4<sup>bis</sup> StGB i.V.m. Art. 75a StGB);
 - 72. Entscheide über die Unterbrechung des Vollzugs (Art. 92 StGB);
+- 72a \* Entscheide über Gesuche von Opfern, Angehörigen und Dritten mit schutzwürdigem Interesse zu Informationen über den Straf- oder Massnahmenvollzug der verurteilten Person (Art. 92a StGB);
 - 73. Entscheide, Leistung und Vermittlung der erforderlichen Sozial- und Fachhilfe (Art. 93 Abs. 1 StGB);
 - 74. Entscheide und Durchführung der Weisungen (Art. 94 StGB);
 - 75. \* Einholung von Berichten vor dem Entscheid der Anordnung einer Bewährungshilfe oder von Weisungen bei der für die Bewährungshilfe, die Kontrolle der Weisungen oder dem Vollzug der Tätigkeits-, Kontakt- und Rayonverbote zuständigen Behörde (Art. 95 Abs. 1 StGB);
@@ -193,12 +192,15 @@ GS 30, 817
 | 18.12.2014 | 01.01.2015 | Ziff. 1 Abs. 1, 50i | eingefügt | GS 2014/074 |
 | 18.12.2014 | 01.01.2015 | Ziff. 1 Abs. 1, 75. | geändert | GS 2014/074 |
 | 18.12.2014 | 01.01.2015 | Ziff. 1 Abs. 1, 78a | eingefügt | GS 2014/074 |
+| 09.02.2016 | 13.02.2016 | Erlasstitel | geändert | GS 2016/005 |
+| 09.02.2016 | 13.02.2016 | Ziff. 1 Abs. 1, 72a | eingefügt | GS 2016/005 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 17.12.2010 | 01.01.2011 | Erstfassung | GS 30, 817 |
+| Erlasstitel | 09.02.2016 | 13.02.2016 | geändert | GS 2016/005 |
 | Ziff. 1 Abs. 1, 50a | 18.12.2014 | 01.01.2015 | eingefügt | GS 2014/074 |
 | Ziff. 1 Abs. 1, 50b | 18.12.2014 | 01.01.2015 | eingefügt | GS 2014/074 |
 | Ziff. 1 Abs. 1, 50c | 18.12.2014 | 01.01.2015 | eingefügt | GS 2014/074 |
@@ -208,6 +210,7 @@ GS 30, 817
 | Ziff. 1 Abs. 1, 50g | 18.12.2014 | 01.01.2015 | eingefügt | GS 2014/074 |
 | Ziff. 1 Abs. 1, 50h | 18.12.2014 | 01.01.2015 | eingefügt | GS 2014/074 |
 | Ziff. 1 Abs. 1, 50i | 18.12.2014 | 01.01.2015 | eingefügt | GS 2014/074 |
+| Ziff. 1 Abs. 1, 72a | 09.02.2016 | 13.02.2016 | eingefügt | GS 2016/005 |
 | Ziff. 1 Abs. 1, 75. | 18.12.2014 | 01.01.2015 | geändert | GS 2014/074 |
 | Ziff. 1 Abs. 1, 78a | 18.12.2014 | 01.01.2015 | eingefügt | GS 2014/074 |
 | Ziff. 3 Abs. 1, 3. | 25.04.2012 | 01.06.2012 | geändert | GS 31, 477 |
