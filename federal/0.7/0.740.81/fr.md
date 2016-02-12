@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/2838_2838_2838"
 title: "Accord européen du 1<sup>er</sup> février 1991 sur les grandes lignes de transport international combiné et les installations connexes (AGTC) (avec annexes)"
 short: "AGTC"
 lang: "fr"
-version: "2009-12-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2838_2838_2838/20091210/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2838_2838_2838-20091210-fr-pdf-a.pdf"
+version: "2016-02-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2838_2838_2838/20160213/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2838_2838_2838-20160213-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,16 +15,15 @@ format: "pdf"
 Texte original
 
 Accord européen
-sur les grandes lignes de transport international combiné
-et les installations connexes (AGTC)
+sur les grandes lignes de transport international combiné et
+les installations connexes
+(AGTC)
 Conclu à Genève le 1er février 1991
 Approuvé par l’Assemblée fédérale le 16 décembre 19921
 Instrument de ratification déposé par la Suisse le 11 février 1993
 Entré en vigueur pour la Suisse le 20 octobre 1993
 
-(Etat le 10
-
-décembre 2009)
+(Etat le 13 février 2016)
 
 Les Parties contractantes,
 désireuses de faciliter le transport international des marchandises,
@@ -41,7 +40,9 @@ sur la base de paramètres et de normes de performance convenus au plan internat
 sont convenues de ce qui suit:
 
 Chapitre I
+
 Généralités
+
 Art. 1
 
 Définitions Aux fins du présent Accord:
@@ -113,13 +114,11 @@ supplémentaires couvrant d’autres aspects du transport combiné pourront êtr
 
 2
 
-Grandes lignes de transport international combiné
-et installations connexes. Ac. européen
+Grandes lignes de transport international combiné. Ac. européen
 
 0.740.81
 
-Chapitre II
-Dispositions finales
+Chapitre II Dispositions finales
 Art. 6
 
 Désignation du dépositaire
@@ -213,11 +212,9 @@ votantes, l’amendement sera communiqué pour acceptation à toutes les Parties
 
 RS 0.120
 Nouvelle teneur selon l’Am. du 18 mars 2008 adopté lors de la 49e session du Groupe de
-travail du transport intermodal et de la logistique de la Commission économique des
-Nations Unies pour l’Europe, en vigueur depuis le 10 déc. 2009 (RO 2014 649).
+travail du transport intermodal et de la logistique de la Commission économique des Nations Unies pour l’Europe, en vigueur depuis le 10 déc. 2009 (RO 2014 649).
 
-Grandes lignes de transport international combiné
-et installations connexes. Ac. européen
+Grandes lignes de transport international combiné. Ac. européen
 
 0.740.81
 
@@ -249,12 +246,11 @@ suivant la date de sa communication par le dépositaire, aucune des Parties cont
 Secrétaire général de l’Organisation des Nations Unies.
 5. Tout amendement ainsi accepté sera communiqué par le Secrétaire général de
 l’Organisation des Nations Unies à toutes les Parties contractantes et entrera en vigueur trois mois après la date de sa communication par le dépositaire.
-
+6. Si une objection à l’amendement proposé a été notifiée conformément au paragraphe 4 du présent article, l’amendement sera réputé ne pas être accepté et n’aura absolument aucun effet.
 4
 
 Nouvelle teneur selon l’Am. du 18 mars 2008 adopté lors de la 49e session du Groupe de
-travail du transport intermodal et de la logistique de la Commission économique des
-Nations Unies pour l’Europe, en vigueur depuis le 10 déc. 2009 (RO 2014 649).
+travail du transport intermodal et de la logistique de la Commission économique des Nations Unies pour l’Europe, en vigueur depuis le 10 déc. 2009 (RO 2014 649).
 
 5
 
@@ -262,7 +258,6 @@ Nations Unies pour l’Europe, en vigueur depuis le 10 déc. 2009 (RO 2014 649).
 
 Réglementation générale et trafic combiné
 
-6. Si une objection à l’amendement proposé a été notifiée conformément au paragraphe 4 du présent article, l’amendement sera réputé ne pas être accepté et n’aura absolument aucun effet.
 7. Le dépositaire sera tenu rapidement informé par le secrétariat de la Commission
 économique pour l’Europe sur les Parties contractantes qui sont directement concernées par une proposition d’amendement.
 Art. 16
@@ -294,28 +289,25 @@ Clause de sauvegarde
 Les dispositions du présent Accord ne peuvent prévaloir contre celles que certains
 Etats sont amenés à prendre entre eux en application de certains traités multilatéraux
 tels que le Traité de Rome de 1957 instituant la Communauté économique européenne.
-
-5
-
-6
-
-Nouvelle teneur selon l’Am. du 18 mars 2008 adopté lors de la 49e session du Groupe de
-travail du transport intermodal et de la logistique de la Commission économique des
-Nations Unies pour l’Europe, en vigueur depuis le 10 déc. 2009 (RO 2014 649).
-
-Grandes lignes de transport international combiné
-et installations connexes. Ac. européen
-
 Art. 18
-
-0.740.81
 
 Dénonciation
 
 1. Toute Partie contractante pourra dénoncer le présent Accord par notification
 écrite adressée au Secrétaire général de l’Organisation des Nations Unies.
 2. La dénonciation prendra effet un an après la date de réception de ladite notification par le Secrétaire général.
+5
+
+6
+
+Nouvelle teneur selon l’Am. du 18 mars 2008 adopté lors de la 49e session du Groupe de
+travail du transport intermodal et de la logistique de la Commission économique des Nations Unies pour l’Europe, en vigueur depuis le 10 déc. 2009 (RO 2014 649).
+
+Grandes lignes de transport international combiné. Ac. européen
+
 Art. 19
+
+0.740.81
 
 Extinction
 
@@ -369,44 +361,36 @@ Avila
 = Autres itinéraires (notamment
 –Madrid
 Aranda de Duero)
-Partie d’une ligne AGC importante pour le transport international combiné
-= (concerne les lignes C–E seulement)
+Partie
+d’une
+ligne
+AGC
+importante
+pour
+le
+transport
+international combiné
+=
+(concerne les lignes C–E seulement)
 Partie d’une ligne importante pour le transport combiné, mais ne faisant pas
-= partie
-de la ligne AGC pertinente (concerne les lignes C-E seulement)
+= partie de la ligne AGC pertinente (concerne les lignes C-E seulement)
 
 (1) Portugal*
-C–E 05
-
-(Fuentes de Oñoro–) Vilar Formoso-Pampilhosa– Coimbra-Lisboa
+C–E 05 (Fuentes de Oñoro–) Vilar Formoso-Pampilhosa– Coimbra-Lisboa
 Porto
-
-C–E 90
-
-Lisboa–Entroncamento–Marvão(–Valencia de Alcântara)
+C–E 90 Lisboa–Entroncamento–Marvão(–Valencia de Alcântara)
 (2) Espagne*
-
-C–E 05
-
-(Hendaye–) Irún–Burgos–Medina del Campo-Fuentes de Oñoro
+C–E 05 (Hendaye–) Irún–Burgos–Medina del Campo-Fuentes de Oñoro
 (–Vilar Formoso)
-
-C–E 07
-
-(Hendaye–) Irún-Burgos–
+C–E 07 (Hendaye–) Irún-Burgos–
 
 Avila
 –Madrid
 Aranda de Duero
 
 C–E 053 Madrid–Córdoba–Bobadilla–Algeciras
-C–E 90
-
-(Marvão–) Valencia de Alcântara–Madrid-Barcelona–Port Bou (–Cerbère)
-
+C–E 90 (Marvão–) Valencia de Alcântara–Madrid-Barcelona–Port Bou (–Cerbère)
 C 90/1
-
-Valencia–Barcelona
 
 7
 
@@ -414,35 +398,33 @@ Valencia–Barcelona
 
 8
 
+Valencia–Barcelona
+
 Am. adoptés lors de la 32e, 34e, 38e, 41e, 43e et 49e session du Groupe de travail du
 transport intermodal et de la logistique de la Commission économique des Nations Unies
 pour l’Europe. Les am. sont entrés en vigueur pour les Parties contractantes le
 1er fév. 2001, le 18 déc. 2001, le 16 avril 2004, le 7 avril 2005, le 20 mai 2006 et le
-23 mai 2009 (RO 2008 4913, 2014 649).
+23 mai 2009 (RO 2008 4913, 2014 649, 2016 1749).
 Pour la note générale, l’explication des numéros d’ordre des lignes et les symboles
-utilisés, voir la note de la première page de l’annexe I
-
-Grandes lignes de transport international combiné
-et installations connexes. Ac. européen
+utilisés, voir la note de la première page de l’annexe I.
 
 0.740.81
 
+Grandes lignes de transport international combiné. Ac. européen
+
 (3) Irlande*
-C–E 03
-
-(Larne–Belfast)–Dublin
+C–E 03 (Larne–Belfast)–Dublin
 (4) Royaume-Uni*
-
-C–E 03
-
-Glasgow– Stranraer–Larne-Belfast (–Dublin)–Holyhead –Crewe–
+Stranraer–Larne-Belfast (–Dublin)–
+Holyhead
 Carlisle
 London–Folkstone–Dover (–Calais)
 
-C–E 16
+C–E 03 Glasgow–
 
-London–Harwich (–Hoek van Holland)
+–Crewe–
 
+C–E 16 London–Harwich (–Hoek van Holland)
 C 03/1
 
 London–Cardiff
@@ -457,40 +439,23 @@ C–E 05/
 C–E 07 Paris–Bordeaux–Hendaye (–Irùn)
 C–E 15
 
-(Quévy–) Feignies –Aulnoye–Paris– Dijon –Lyon–Avignon–
-(Erquelinnes–) Jeumont
+(Quévy–) Feignies –Aulnoye–Paris–
+Dijon –Lyon–Avignon–
 Le Creusot
+(Erquelinnes–) Jeumont
 Tarascon-Marseille
 
-C–E 23
-
-Dunkerque–Aulnoye–Thionville–Metz–Frouard–Toul–Culmont–
+C–E 23 Dunkerque–Aulnoye–Thionville–Metz–Frouard–Toul–Culmont–
 Chalindrey–Dijon (–Vallorbe)
-
-C–E 25
-
-(Bettembourg–) Thionville–Metz–Strasbourg–Mulhouse–
+C–E 25 (Bettembourg–) Thionville–Metz–Strasbourg–Mulhouse–
 (–Basel)
 Belfort–Besançon–Dijon
-
-C–E 40
-
-Le Havre–Paris–Lérouville–Onville–Metz–Rémilly–Forbach
+C–E 40 Le Havre–Paris–Lérouville–Onville–Metz–Rémilly–Forbach
 (–Saarbrücken)
-
-C–E 42
-
-Paris–Lérouville–Nancy–Sarrebourg–Réding–Strasbourg (–Kehl)
-
-C–E 70
-
-Paris–Mâcon–Ambérieu–Culoz–Modane (–Torino)
-
-C–E 90
-
-(Port Bou–) Cerbère–Narbonne–Tarascon–Marseille–Menton
+C–E 42 Paris–Lérouville–Nancy–Sarrebourg–Réding–Strasbourg (–Kehl)
+C–E 70 Paris–Mâcon–Ambérieu–Culoz–Modane (–Torino)
+C–E 90 (Port Bou–) Cerbère–Narbonne–Tarascon–Marseille–Menton
 (–Ventimiglia)
-
 C–E 700 Lyon–Ambérieu
 C 07
 
@@ -512,7 +477,7 @@ Rennes
 *
 
 Pour la note générale, l’explication des numéros d’ordre des lignes et les symboles
-utilisés, voir la note de la première page de l’annexe I
+utilisés, voir la note de la première page de l’annexe I.
 
 9
 
@@ -529,18 +494,9 @@ C 90/2
 Bordeaux–Toulouse–Narbonne
 (6) Pays-Bas*
 
-C–E 15
-
-Amsterdam–Den Haag–Rotterdam Roosendaal (–Antwerpen)
-
-C–E 16
-
-(Harwich–) Hoek van Holland–Rotterdam–Utrecht
-
-C–E 35
-
-Amsterdam–Utrecht–Arnhem (–Emmerich)
-
+C–E 15 Amsterdam–Den Haag–Rotterdam Roosendaal (–Antwerpen)
+C–E 16 (Harwich–) Hoek van Holland–Rotterdam–Utrecht
+C–E 35 Amsterdam–Utrecht–Arnhem (–Emmerich)
 C 10/1
 
 Utrecht–Amersfoort–Hengelo (–Bad Bentheim)
@@ -552,21 +508,13 @@ Rotterdam–Tilburg–Venlo (–Mönchengladbach)
 
 C–E 10/
 C–E 20 (Dover–) Oostende–Bruxelles–Liège (–Aachen)
-C–E 15
-
-(Roosendaal–) Antwerpen–Bruxelles–
-
-C–E 22
-
-(Harwich–) Zeebrugge–Brugge
+C–E 15 (Roosendaal–) Antwerpen–Bruxelles–
 
 Quévy (–Feignies)
 Charleroi–Erquelinnes (–Jeumont)
 
-C–E 25
-
-Bruxelles–Arlon–Sterpenich (–Kleinbettingen)
-
+C–E 22 (Harwich–) Zeebrugge–Brugge
+C–E 25 Bruxelles–Arlon–Sterpenich (–Kleinbettingen)
 C 15
 
 Charleroi–Namur–Liège
@@ -576,80 +524,44 @@ C 20
 (Tourcoing–) Mouscron–Liège–Montzen (–Aachen)
 (8) Luxembourg*
 
-C–E 25
-
-(Sterpenich–) Kleinbettingen–Luxembourg–Bettembourg (–Thionville)
+C–E 25 (Sterpenich–) Kleinbettingen–Luxembourg–Bettembourg (–Thionville)
 (9) Allemagne*
-
-C–E 10
-
-(Liège–) Aachen–Köln–Düsseldorf–Dortmund–Münster–Osnabrück–
+C–E 10 (Liège–) Aachen–Köln–Düsseldorf–Dortmund–Münster–Osnabrück–
 Bremen–Hamburg–Lübeck (–Hanko)
-
-C–E 18
-
-Hamburg–Büchen–Berlin/Seddin
-
-C–E 20
-
-(Liège–) Aachen–Köln–Duisburg–Dortmund–Hannover–Helmstedt–
+C–E 18 Hamburg–Büchen–Berlin/Seddin
+C–E 20 (Liège–) Aachen–Köln–Duisburg–Dortmund–Hannover–Helmstedt–
 Berlin/Seddin–Frankfurt (O) (–Kunowice)
-
-C–E 32
-
-Frankfurt (M)–Hanau–Erfurt–Leipzig–Dresden
-
-C–E 35
-
-(Arnhem–) Emmerich–Duisburg–
+C–E 32 Frankfurt (M)–Hanau–Erfurt–Leipzig–Dresden
+C–E 35 (Arnhem–) Emmerich–Duisburg–
 
 Düsseldorf
 –Köln–Mainz–
 Düsseldorf–Neuss
 
 Mannheim–Kalsruhe (–Basel)
-C–E 40
-
-(Forbach–) Saarbrücken–Ludwigshafen–Mannheim–Frankfurt (M)–
+C–E 40 (Forbach–) Saarbrücken–Ludwigshafen–Mannheim–Frankfurt (M)–
 Gemünden–Nürnberg–Schirnding (–Cheb)
-
-C–E 42
-
-(Strasbourg–) Kehl–Appenweier– Karlsruhe–Mühlacker–Stuttgart
+C–E 42 (Strasbourg–) Kehl–Appenweier– Karlsruhe–Mühlacker–Stuttgart
 Offenburg
-
 *
 
 10
 
 Pour la note générale, l’explication des numéros d’ordre des lignes et les symboles
-utilisés, voir la note de la première page de l’annexe I
+utilisés, voir la note de la première page de l’annexe I.
+
+Grandes lignes de transport international combiné. Ac. européen
 
 0.740.81
 
-Grandes lignes de transport international combiné
-et installations connexes. Ac. européen
-
-C–E 43
-
-Frankfurt (M)– Heidelberg –Bruchsal–Stuttgart–Ulm–Augsburg–
+C–E 43 Frankfurt (M)– Heidelberg –Bruchsal–Stuttgart–Ulm–Augsburg–
 Mannheim
 München–Freilassing (–Salzburg)
-
-C–E 45
-
-(Rødby–) Puttgarden–Hamburg–Hannover–Würzburg–Nürnberg–
+C–E 45 (Rødby–) Puttgarden–Hamburg–Hannover–Würzburg–Nürnberg–
 Ingolstadt–München (–Kufstein)
-
-C–E 46
-
-Mainz–Frankfurt (M)
-
-C–E 51
-
-(Gedser–) Rostock–Berlin– Halle –Erfurt–Nürnberg
+C–E 46 Mainz–Frankfurt (M)
+C–E 51 (Gedser–) Rostock–Berlin– Halle –Erfurt–Nürnberg
 Leipzig
-
 C–E 55/
 Pasewalk
 C–E 61 (Trelleborg–) Sassnitz Hafen–Stralsund–
@@ -686,52 +598,27 @@ C 45/3
 Travemünde–Lübeck
 (10) Suisse*
 
-C–E 23
-
-(Dijon–) Vallorbe–Lausanne–Brig
-
-C–E 25
-
-(Mulhouse–) Basel–Olten–Bern–Brig (–Domodossola)
-
-C–E 35
-
-(Karlsruhe–) Basel–Olten–Chiasso (–Milano)
-
-C–E 50
-
-(Culoz–) Genève–Lausanne–Bern–Zürich–Buchs (–Innsbruck)
-
-C 35
-
-(Karlsruhe–) Basel–Brugg–Immensee–Bellinzona–
-
+C–E 23 (Dijon–) Vallorbe–Lausanne–Brig
+C–E 25 (Mulhouse–) Basel–Olten–Bern–Brig (–Domodossola)
+C–E 35 (Karlsruhe–) Basel–Olten–Chiasso (–Milano)
+C–E 50 (Culoz–) Genève–Lausanne–Bern–Zürich–Buchs (–Innsbruck)
+(Karlsruhe–) Basel–Brugg–Immensee–
 (Luino)
+C 35
+Bellinzona–
 Chiasso (–Milano)
-
 (11) Italie*
-C–E 25
-
-(Brig–) Domodossola-Novara-Milano-Genova
-
-C–E 35
-
-(Chiasso–) Milano–Bologna–Firenze–Roma–Napoli–Salerno–
+C–E 25 (Brig–) Domodossola-Novara-Milano-Genova
+C–E 35 (Chiasso–) Milano–Bologna–Firenze–Roma–Napoli–Salerno–
 Villa S. Giovanni–Messina
-
-C–E 45
-
-(Innsbruck–) Brennero–Verona–Bologna–Ancona–Foggia–Bari–Brindisi
-
-C–E 55
-
-(Arnoldstein–) Tarvisio–Udine– Venezia–Bologna
+C–E 45 (Innsbruck–) Brennero–Verona–Bologna–Ancona–Foggia–Bari–Brindisi
+C–E 55 (Arnoldstein–) Tarvisio–Udine– Venezia–Bologna
 Trieste
 
 *
 
 Pour la note générale, l’explication des numéros d’ordre des lignes et les symboles
-utilisés, voir la note de la première page de l’annexe I
+utilisés, voir la note de la première page de l’annexe I.
 
 11
 
@@ -739,18 +626,9 @@ utilisés, voir la note de la première page de l’annexe I
 
 Réglementation générale et trafic combiné
 
-C–E 70
-
-(Modane–) Torino–Rho–Milano–Verona–Trieste–Villa Opicina (–Sezana)
-
-C–E 72
-
-Torino–Genova
-
-C–E 90
-
-(Menton–) Ventimiglia–Genova–Pisa–Livorno–Roma
-
+C–E 70 (Modane–) Torino–Rho–Milano–Verona–Trieste–Villa Opicina (–Sezana)
+C–E 72 Torino–Genova
+C–E 90 (Menton–) Ventimiglia–Genova–Pisa–Livorno–Roma
 C 35
 
 (Bellinzona–) Luino–Gallarate–Rho –Milano
@@ -765,10 +643,7 @@ C 90/4
 Livorno–Pisa–Firenze
 (12) Norvège*
 
-C–E 45
-
-Oslo (–Kornsjø)
-
+C–E 45 Oslo (–Kornsjø)
 C 47
 
 Narvik (–Vassijaure)
@@ -782,20 +657,11 @@ C 61
 Oslo (–Charlottenberg–Stockholm)
 (13) Suède*
 
-C–E 45
-
-(Kornsjø–) Göteborg–Helsingborg (–Helsingør)
-
-C–E 53
-
-Helsingborg–Hässleholm
-
+C–E 45 (Kornsjø–) Göteborg–Helsingborg (–Helsingør)
+C–E 53 Helsingborg–Hässleholm
 C–E 55/
 C–E 61 Stockholm–Hässleholm–Malmö–Trelleborg (–Sassnitz Hafen)
-C–E 59
-
-Malmö–Ystad (–Swinoujscie)
-
+C–E 59 Malmö–Ystad (–Swinoujscie)
 C 10/2
 
 Stockholm (–Turku)
@@ -825,10 +691,7 @@ C 61
 (Oslo–) Charlottenberg–Karlstad–Hallsberg–Stockholm
 (14) Danemark*
 
-C–E 45
-
-(Helsingborg–) Helsingør–København–Nykøbing–Rødby (–Puttgarden)
-
+C–E 45 (Helsingborg–) Helsingør–København–Nykøbing–Rødby (–Puttgarden)
 C–E 530 Nykøbing–Gedser (–Rostock)
 C 45/1
 
@@ -840,25 +703,16 @@ C 45/1
 København
 
 Pour la note générale, l’explication des numéros d’ordre des lignes et les symboles
-utilisés, voir la note de la première page de l’annexe I
+utilisés, voir la note de la première page de l’annexe I.
+
+Grandes lignes de transport international combiné. Ac. européen
 
 0.740.81
 
-Grandes lignes de transport international combiné
-et installations connexes. Ac. européen
-
 (15) Autriche*
-C–E 43
-
-(Freilassing–) Salzburg
-
-C–E 45
-
-(München–) Kufstein–Wörgl–Innsbruck (–Brennero)
-
-C–E 50
-
-(Buchs–) Innsbruck–Wörgl–Kufstein (–Rosenheim–Freilassing) –
+C–E 43 (Freilassing–) Salzburg
+C–E 45 (München–) Kufstein–Wörgl–Innsbruck (–Brennero)
+C–E 50 (Buchs–) Innsbruck–Wörgl–Kufstein (–Rosenheim–Freilassing) –
 Schwarzach St. Veit
 1
 Salzburg–Wels–Linz–Wien– (Hegyeshalom) 2
@@ -869,59 +723,27 @@ Ebenfurt (–Sopron)
 MAV.
 GYSEV/MAV.
 
-C–E 52
-
-Wien–Marchegg (–Devínska Nová Ves)
-
-C–E 55
-
-(Horni Dvoriste–) Summerau–Linz–Salzburg–Schwarzach St. Veit–
+C–E 52 Wien–Marchegg (–Devínska Nová Ves)
+C–E 55 (Horni Dvoriste–) Summerau–Linz–Salzburg–Schwarzach St. Veit–
 Villach–Arnoldstein (–Tarvisio)
-
-C–E 63
-
-(Bratislava–) Kittsee–Parndorf–Wien
-
-C–E 65
-
-(Breclav–) Bernhardsthal–Wien–Semmering–Bruck.a.d. Mur–Klagenfurt–
+C–E 63 (Bratislava–) Kittsee–Parndorf–Wien
+C–E 65 (Breclav–) Bernhardsthal–Wien–Semmering–Bruck.a.d. Mur–Klagenfurt–
 Villach–Rosenbach (–Jesenice)
-
-C–E 67
-
-Bruck a.d. Mur–Graz–Spielfeld Strass (–Sentilj)
-
+C–E 67 Bruck a.d. Mur–Graz–Spielfeld Strass (–Sentilj)
 C–E 451 (Passau–) Wels
 C–E 551 (Horni Dvoriste–) Summerau–Linz–Selzthal–St. Michael
 (16) Pologne*
-C–E 20
-
-(Frankfurt (O)–) Kunowice–Poznan-Lowicz–
-
-Warszawa .–Lukow–
+C–E 20 (Frankfurt (O)–) Kunowice–Poznan-Lowicz– Warszawa .–Lukow–
 Skierniewice
-
 Terespol (–Brest)
-C–E 30
-
-(Görlitz–) Zgorzelec–Wroclaw–Katowice–Kraków–Przemysl–Medyka
+C–E 30 (Görlitz–) Zgorzelec–Wroclaw–Katowice–Kraków–Przemysl–Medyka
 (–Mostiska)
-
-C–E 59
-
-(Ystad–) Swinoujscie–Szczecin–Kostrzyń–Zielona Góra–Wroclaw–
+C–E 59 (Ystad–) Swinoujscie–Szczecin–Kostrzyń–Zielona Góra–Wroclaw–
 Opole–Chalupki
-
-C–E 65
-
-Gdynía–Gdánsk–Tczew– Warszawa –Katowice–Zebrzydowice
+C–E 65 Gdynía–Gdánsk–Tczew– Warszawa –Katowice–Zebrzydowice
 Bydgoszcz
 (–Petrovice U. Karviné)
-
-C–E 75
-
-Warszawa–Bialystok–Sokólka–Suwalki–Trakiszki (–Mockava)
-
+C–E 75 Warszawa–Bialystok–Sokólka–Suwalki–Trakiszki (–Mockava)
 C 28
 
 Warszawa–Lublin–Dorohusk (–Izov)
@@ -941,7 +763,7 @@ Chalupki (–Bohumín)
 *
 
 Pour la note générale, l’explication des numéros d’ordre des lignes et les symboles
-utilisés, voir la note de la première page de l’annexe I
+utilisés, voir la note de la première page de l’annexe I.
 
 13
 
@@ -975,28 +797,21 @@ C 65/3
 Herby Nowe–Paczyna–Kedzierzyn Koźle Azoty
 (17) République tchèque*
 
-C–E 40
-
-(Schirnding–) Cheb–Plzeň–Praha–Kolín–Ústí nad Orlicí–Česká Třebová–
-Bohumín–Mosty u Jablunkova (–Čadca)
+C–E 40 (Schirnding–) Cheb–Plzeň–Praha–Kolín–Ústí nad Orlicí–Česká Třebová–
+Bohumín–Mosty u Jablunkova (–
+Čadca)
 Přerov–Hranice na Moravě–
 Horní Lideč (–Lúky pod Makytou)
+C–E 55 (Bad Schandau–) Děčín-Praha– Horní Dvořišté (–Summerau)
+C–E 61 (Bad Schandau–) Děčín–
 
-C–E 55
-
-(Bad Schandau–) Děčín-Praha– Horní Dvořišté (–Summerau)
-
-C–E 61
-
-(Bad Schandau–) Děčín– Praha–Kolín–Ústí nad Orlicí–Česká Třebová –
+Praha–Kolín–Ústí nad Orlicí–Česká
+Třebová
 Všetaty–Kolín–HavlKolíčkův Brod
 Brno–Břeclav–Lanžhot (–Kúty)
 
-C–E 65
-
-(Zebrzydovice–) Petrovice u Karviné– Bohumín–Hranice na Moravĕ–
+C–E 65 (Zebrzydovice–) Petrovice u Karviné– Bohumín–Hranice na Moravĕ–
 Přerov–Břeclav (–Bernhardsthal)
-
 C–E 551 Praha–Horní Dvořiště (–Summerau)
 C 59
 
@@ -1018,79 +833,54 @@ C–E 40
 (Horní Lideč-) Lúky pod Makytou-Púchov
 Košice–Čierna nad Tisou (–Chop)
 
-C–E 52
-
-(Marchegg–) Devinska Nova Ves–Bratislava–Nové Zámky–Štúrovo
+C–E 52 (Marchegg–) Devinska Nova Ves–Bratislava–Nové Zámky–Štúrovo
 (–Szob)
-
-C–E 61
-
-(Lanžhot–) Kúty–Bratislava– Komárno (–Komárom)
+C–E 61 (Lanžhot–) Kúty–Bratislava– Komárno (–Komárom)
 Rusovce (–Hegyeshalom)
-
-C–E 63
-
-(Zwardoń–) Skalite–Čadca–Žilina–Leopoldov– Bratislava - (Kittsee)
+C–E 63 (Zwardoń–) Skalite–Čadca–Žilina–Leopoldov– Bratislava- (Kittsee)
 Galanta
-
 C 30/1
-
-(Muszyna–) Plaveč–Prešov–Kysak–Košice–Čaňa (–Hidasnémeti)
 
 *
 
 14
 
-Pour la note générale, l’explication des numéros d’ordre des lignes et les symboles
-utilisés, voir la note de la première page de l’annexe I
+(Muszyna–) Plaveč–Prešov–Kysak–Košice–Čaňa (–Hidasnémeti)
 
-Grandes lignes de transport international combiné
-et installations connexes. Ac. européen
+Pour la note générale, l’explication des numéros d’ordre des lignes et les symboles
+utilisés, voir la note de la première page de l’annexe I.
+
+–
+
+Grandes lignes de transport international combiné. Ac. européen
 
 0.740.81
 
 (19) Hongrie*
-C–E 50
-
 Hegyeshalom1 .–Györ–Budapest–Miskolc–Nyiregyháza–
 (Ebenfurt–) Sopron2
 Záhony (–Chop)
 
-(Wien–)
+C–E 50 (Wien–)
 1
 2
 
 MAV.
 GYSEV/MAV.
 
-C–E 52
-
-(Štúrovo–) Szob–Budapest–Cegléd-Szolnok–Debrecen–Nyiregyháza
-
-C–E 56
-
-Budapest–Rákos–Ujszász–Szolnok–Lökösháza (–Curtici)
-
-C–E 61
-
-(Bratislava–Komarno–) Komarom–Budapest
+C–E 52 (Štúrovo–) Szob–Budapest–Cegléd-Szolnok–Debrecen–Nyiregyháza
+C–E 56 Budapest–Rákos–Ujszász–Szolnok–Lökösháza (–Curtici)
+C–E 61 (Bratislava–Komarno–) Komarom–Budapest
 Hegyeshalom
-
-C–E 69
-
-Budapest–Székesfehérvár–
+C–E 69 Budapest–Székesfehérvár–
+CE 71
 
 BobaHodoš
 Murakeresztú (Kotoriba)
 
-CE 71
-
 Budapest–Dombóvár–Gyékényes (–Botovo–Koprivnica)
 
-C–E 85
-
-Budapest-Kelebia (–Subotica)
-
+C–E 85 Budapest-Kelebia (–Subotica)
 C–E 691 Murakeresztúr–Gyékényes
 C 30/1
 
@@ -1105,47 +895,24 @@ C 773
 Budapest––Dombóvár–Pécs-Magyarbóly (–Beli Manastir)
 (20) Slovénie*
 
-C–E 65
-
-(Rosenbach–) Jesenice–Ljubljana–Ilirska Bistrica (–Šapjane)
-
-C–E 67
-
-(Spielfeld Strass–) Šentilj–Maribor–Zidani Most
-
-C–E 69
-
-Hodoš–Murska Sobota –Ormož–Pragersko–Zidani Most–Ljubljana–
+C–E 65 (Rosenbach–) Jesenice–Ljubljana–Ilirska Bistrica (–Šapjane)
+C–E 67 (Spielfeld Strass–) Šentilj–Maribor–Zidani Most
+C–E 69 Hodoš–Murska Sobota –Ormož–Pragersko–Zidani Most–Ljubljana–
 (Čakovec–) Središce
 Divača–Koper
-
-C–E 70
-
-(Villa Opicina–) Sežana–Ljubljana–Zidani Most–Dobova (–Savski Marof)
+C–E 70 (Villa Opicina–) Sežana–Ljubljana–Zidani Most–Dobova (–Savski Marof)
 (21) Croatie*
-
-C–E 65
-
-(Ilirska Bistrica–) Šapjane–Rijeka
-
-C–E 69
-
-(Murakeresztúr–) Kotoriba–Čakovec (–Središče)
-
-C–E 70
-
-(Dobova–) Savski Marof–Zagreb–Strizivojna Vrpolje–Vinkovci–Tovarnik
+C–E 65 (Ilirska Bistrica–) Šapjane–Rijeka
+C–E 69 (Murakeresztúr–) Kotoriba–Čakovec (–Središče)
+C–E 70 (Dobova–) Savski Marof–Zagreb–Strizivojna Vrpolje–Vinkovci–Tovarnik
 (–Šid)
-
-C–E 71
-
-(Gyékényes–) Botovo–Koprivnica–Zagreb–Karlovac–Oštarije–Rijeka
-
+C–E 71 (Gyékényes–) Botovo–Koprivnica–Zagreb–Karlovac–Oštarije–Rijeka
 C–E 702 (Središče–) Čakovec–Varaždin–Koprivnica–Osijek–Erdut (–Bogojevo)
+C–E 751 Zagreb–Sunja–Volinja (–Dobrljin–Bihać–Ripač–) Strmica–
 *
 
 Pour la note générale, l’explication des numéros d’ordre des lignes et les symboles
-utilisés, voir la note de la première page de l’annexe I
+utilisés, voir la note de la première page de l’annexe I.
 
 15
 
@@ -1153,10 +920,11 @@ utilisés, voir la note de la première page de l’annexe I
 
 Réglementation générale et trafic combiné
 
-C–E 751 Zagreb–Sunja–Volinja (–Dobrljin–Bihać–Ripač–) Strmica–
-Split
 Knin–
+
+Split
 Šibenik
+
 C–E 753 Zagreb–Karlovac–Oštarije–Gospić–Knin–Zadar
 C–E 771 (Bogojevo–) Erdut–Vinkovci–Strizivojna Vrpolje–Slavonski Šamac
 (–Bosanski Šamac–Sarajevo–Čapljina–) Metkovič–Ploće
@@ -1168,22 +936,14 @@ C 773
 C–E 751 (Volinja–) Dobrljin-Bihac–Ripać (–Strmica)
 C–E 771 (Slavonski Šamac–) Bosanski Šamac–Sarajevo–Čapljina (–Metković)
 (23) Serbie*
-C–E 66
+C–E 66 Beograd–Vršac (–Stamora Moraviţa)
+C–E 70 (Tovarnik–) Šid-Beograd–Niš–Dimitrovgrad (–Dragoman)
+C–E 79 Beograd–Bar
 
-Beograd–Vršac (–Stamora Moraviţa)
-
-C–E 70
-
-(Tovarnik–) Šid-Beograd–Niš–Dimitrovgrad (–Dragoman)
-
-C–E 79
-
-Beograd–Bar (–Ancona)
+(–Ancona)
 (–Bari)
 
-C–E 85
-
-(Kelebia–) Subotica–Beograd–
+C–E 85 (Kelebia–) Subotica–Beograd–
 
 Niš–Preševo (–Tabanovci)
 Kraljevo–Đeneral Janković (–Volkovo)
@@ -1197,10 +957,7 @@ C–E 85
 (Đeneral Janković–) Volkovo
 (25) Grèce*
 
-C–E 85
-
-(Gevgelia–) Idomeni–Thessaloniki–Athinai
-
+C–E 85 (Gevgelia–) Idomeni–Thessaloniki–Athinai
 C–E 853 Larissa–Volos [–Latakia (République arabe syrienne)]
 C–E 855 (Kulata–) Promachon–Thessaloniki
 (–Uzunköprü)
@@ -1228,32 +985,19 @@ Athinai–Patras
 16
 
 Pour la note générale, l’explication des numéros d’ordre des lignes et les symboles
-utilisés, voir la note de la première page de l’annexe I
+utilisés, voir la note de la première page de l’annexe I.
 
-Grandes lignes de transport international combiné
-et installations connexes. Ac. européen
+Grandes lignes de transport international combiné. Ac. européen
 
 0.740.81
 
 (26) Roumanie*
-C–E 54
-
-Arad–Deva–Teiuş–Vînători–Braşov–Bucureşti
-
-C–E 56
-
-(Lökösháza–) Curtici–Arad–Timişoara–Craiova–Bucureşti
-
-C–E 66
-
-Halmeu–Satu Mare–Carei–Oradea–Arad–Timişoara–Stamora Moraviţa
+C–E 54 Arad–Deva–Teiuş–Vînători–Braşov–Bucureşti
+C–E 56 (Lökösháza–) Curtici–Arad–Timişoara–Craiova–Bucureşti
+C–E 66 Halmeu–Satu Mare–Carei–Oradea–Arad–Timişoara–Stamora Moraviţa
 (–Vrsac)
-
-C–E 95
-
-(Ungheni–) Iaşi–Paşcani–Buzău–Ploieşti–Bucureşti–Videle–Giurgiu
+C–E 95 (Ungheni–) Iaşi–Paşcani–Buzău–Ploieşti–Bucureşti–Videle–Giurgiu
 (–Ruse)
-
 C–E 560 Buzău–Galaţi (–Giurgiuleşti)
 C–E 562 Bucureşti–Constanţa
 C–E 851 (Vadul Siret–) Vicşani–Suceava–Paşcani
@@ -1271,15 +1015,9 @@ C 95
 Craiova–Calafat (–Vidin)
 (27) Bulgarie*
 
-C–E 70
-
-(Dimitrovgrad–) Dragoman–Sofija–Plovdiv–Dimitrovgrad Sever–
+C–E 70 (Dimitrovgrad–) Dragoman–Sofija–Plovdiv–Dimitrovgrad Sever–
 Svilengrad (–Kapikule)
-
-C–E 95
-
-(Giurgiu–) Ruse–Gorna Oriahovitza–Dimitrovgrad
-
+C–E 95 (Giurgiu–) Ruse–Gorna Oriahovitza–Dimitrovgrad
 C–E 660 Ruse–Kaspichan
 C–E 680 Sofija–Mezdra–Gorna Oriahovitza–Kaspican–Sindel–Varna
 C–E 720 Plovdiv–Zimintza–Karnobat–Burgas
@@ -1294,63 +1032,45 @@ C 95
 (Calafat–) Vidin–Sofija
 (28) Finlande*
 
-C–E 10
-
-Hanko–Helsinki-Riihimäki–Kouvola–Vainikkala (–Buslovskaya)
-
+C–E 10 Hanko–Helsinki-Riihimäki–Kouvola–Vainikkala (–Buslovskaya)
 C 10/2
 
 (Stockholm–) Turku–Helsinki
 (29) Bélarus*
 
-C–E 20
-
-(Terespol–) Brest–Minsk–Orsha (–Krasnoye)
-
+C–E 20 (Terespol–) Brest–Minsk–Orsha (–Krasnoye)
 C 14
 
 (Indra–) Bigosovo–Polak–Vibesck
-
-*
-
-Pour la note générale, l’explication des numéros d’ordre des lignes et les symboles
-utilisés, voir la note de la première page de l’annexe I
-
-17
-
-0.740.81
-
-Réglementation générale et trafic combiné
 
 C 20/3
 
 (Kena–) Gudagai–Maladzečna–Minsk
 
+*
+
+Pour la note générale, l’explication des numéros d’ordre des lignes et les symboles
+utilisés, voir la note de la première page de l’annexe I.
+
+17
+
+0.740.81
+
 C–95/2
+
+Réglementation générale et trafic combiné
 
 (Lobok–) Ezjarysca–Vicebsk–Orsha –Žlobin–Slovechno (–Berezhest))
 Minsk
 (30) Ukraine*
 
-C–E 30
-
-(Medyka–) Mostiska 2–Lvov–Rovno–Berdichev–Kazatin–Kiev–Kharkiv–
+C–E 30 (Medyka–) Mostiska 2–Lvov–Rovno–Berdichev–Kazatin–Kiev–Kharkiv–
 Kupyansk–Topoli (–Valuiki)
-
-C–E 40
-
-(Čierna nad Tissou–) Čop–Lvov
-
-C–E 50
-
-(Záhony–) Chop–Lvov–Fastov–Dnipropetrovsk–Krasnoarmeisk–
+C–E 40 (Čierna nad Tissou–) Čop–Lvov
+C–E 50 (Záhony–) Chop–Lvov–Fastov–Dnipropetrovsk–Krasnoarmeisk–
 Yasinovataya–Debaltsevo–Krasnaya Mogila (–Gukovo)
-
-C–E 95
-
-(Novosavitskoe–) Kuchurgan–Razdelnaya–Kazatin-Kiev–
+C–E 95 (Novosavitskoe–) Kuchurgan–Razdelnaya–Kazatin-Kiev–
 Khutor Mikhailovsky–Zernovo (–Suzemka)
-
 C–E 391 Dnipropetrovsk–Lozovaya–Krasny Liman–Kharkov
 C–E 593 Yasinovataya–Kvashino (–Uspenskaya)
 C–E 851 Lvov–Vadul Siret (–Vicşani)
@@ -1367,36 +1087,26 @@ C 95/2
 Kazatin–Berdichev–Korosten–Berezhest (–Slovechno)
 (31) République de Moldova*
 
-C–E 95
-
-(Iaşi–) Ungheni–Chişinău–Bendery–Novosavytskoe (–Kuchurgan)
-
+C–E 95 (Iaşi–) Ungheni–Chişinău–Bendery–Novosavytskoe (–Kuchurgan)
 C–E 560 (Galaţi–) Giurgiulesti (–Reni–) Etulia–Greceni (–Bolgrad–) Taraclia–
 Basarabeasca (–Carabuteni–) Cimislia–Bendery
 (32) Fédération de Russie*
-C–E 10
-
-(Vainikkala–) Buslovskaya–St.-Petersburg–Moskva
-
-C–E 20
-
-(Orsha–) Krasnoye–Smolensk–Moskva–Nizhniy Novgorod–Ekaterinburg–
+C–E 10 (Vainikkala–) Buslovskaya–St.-Petersburg–Moskva
+C–E 20 (Orsha–) Krasnoye–Smolensk–Moskva–Nizhniy Novgorod–Ekaterinburg–
 Tyoumen
 Kourgan–Petoukhovo (–Mamlyoutka–Petropavlovsk–Kara-Gouga–) Isilkoul–
 Omsk–Novosibirsk–Krasnoyarsk–Taychet–Irkoutsk–
 Zaoudinsky–
 Karimskaya
-Oulan–Oude–
-–
-Naouchki (–Soukhe–Bator) Zabailkalsk (–Mandchoulia)
+Oulan–Oude– Naouchki (–Soukhe–
+– Zabailkalsk (–
+Bator)
+Mandchoulia)
 Baranovsky–
 –Khabarovsk–
 –Nakhodka–Vostotchnaya
 Hasan (–Toumangan)
-
-C–E 24
-
-Moskva–Ryazan–Rouzaevka–Samara–Oufa–Tchelyabinsk–Kourgan–
+C–E 24 Moskva–Ryazan–Rouzaevka–Samara–Oufa–Tchelyabinsk–Kourgan–
 Zaouralie (–Presnogorkovskaya)
 
 *
@@ -1404,31 +1114,22 @@ Zaouralie (–Presnogorkovskaya)
 18
 
 Pour la note générale, l’explication des numéros d’ordre des lignes et les symboles
-utilisés, voir la note de la première page de l’annexe I
+utilisés, voir la note de la première page de l’annexe I.
 
-Grandes lignes de transport international combiné
-et installations connexes. Ac. européen
-
-C–E 30
-
-(Topoli–) Valouiki–Liski–Rtichtevo–Sizran–Samara–Orenbourg
-(–Iletsk I)
-
-C–E 50
-
-(Krasnaya Mogila–) Goukovo–Likhaya–Volgograd–Astrakhan
-(–Aksaraiskaya II)
-
-C–E 95
-
-(Zernovo–) Suzemka–Bryansk–Moskva
-
-C–E 99
-
-Ryazan–Kochetovka I–Gryazi–Krasnodar– Veseloe (–Gantiadi)
-Novorossiysk
+Grandes lignes de transport international combiné. Ac. européen
 
 0.740.81
+
+C–E 30 (Topoli–) Valouiki–Liski–Rtichtevo–Sizran–Samara–Orenbourg
+(–Iletsk I)
+C–E 50 (Krasnaya Mogila–) Goukovo–Likhaya–Volgograd–Astrakhan
+(–Aksaraiskaya II)
+C–E 95 (Zernovo–) Suzemka–Bryansk–Moskva
+C–E 99 Ryazan–Kochetovka I–Gryazi–Krasnodar–
+
+Veseloe
+(–Gantiadi)
+Novorossiysk
 
 C–E 593 (Kvashin–) Uspenskaya–Rostov na Donu
 C 12
@@ -1456,12 +1157,9 @@ C 95/2
 Saint-Pétersbourg–Dno–Novosokol'niki–Lobok (–Ezjarysca)
 (33) Turquie*
 
-C–E 70
-
-(Svilengrad–) Kapikule–Istanbul–Haydarpasa–Ankara–Boğazköprü–
+C–E 70 (Svilengrad–) Kapikule–Istanbul–Haydarpasa–Ankara–Boğazköprü–
 Kalin–Malatya– Kapiköy [-Razi (Iran, République islamique d’)]
 Nusaybin [-Kamishli (République arabe syrienne)]
-
 C–E 74
 
 Bandirma –Balikesir–Kütahya–Alayunt– Afyon – Konya–Ulukisla
@@ -1469,13 +1167,10 @@ Izmir–Manisa
 Eskisehir
 Usak–Manisa
 
-C–E 97
-
-Samsun–Kalin– Boğazköprü–Ulukişla–Yenice– Adana –Toprakkale–
+C–E 97 Samsun–Kalin– Boğazköprü–Ulukişla–Yenice–Adana –Toprakkale–
 Mersin
 Fevzipaşa –Islahiye [-Meydan Ekbez (République arabe syrienne)]
 Iskenderun
-
 C–E 692 Cetinkaya–Erzerum–Kars– Dogu Kapi (–Akuryan)
 (–Akhalkalaki)
 C 70/2
@@ -1483,71 +1178,47 @@ C 70/2
 Pehlivanköy–Uzunköprü (–Pythion)
 (34) Lituanie*
 
-C–E 75
-
-(Trakiszki–) Mockava–Šeštokai–Kazlų Rũda–Kaunas–Radviliškis–
+C–E 75 (Trakiszki–) Mockava–Šeštokai–Kazlų Rũda–Kaunas–Radviliškis–
 Šiauliai–Joniškis (–Meitene)
-
 C 14
-
-Radviliskis–Panvezys–Rokiskis–Obeliai (–Eglaine)
-
-C 20/3
-
-(Nesterov–) Kybartai–Kazlų Rũda–Kaunas –Kaišiadorys–Vilnius–Kena
-(Mukran (Sassnitz) –) Draugyste
-(–Gudagai)
-(Klaipėda)-Šiauliai-Radviliškis
 
 *
 
+Radviliskis–Panvezys–Rokiskis–Obeliai (–Eglaine)
+
 Pour la note générale, l’explication des numéros d’ordre des lignes et les symboles
-utilisés, voir la note de la première page de l’annexe I
+utilisés, voir la note de la première page de l’annexe I.
 
 19
 
 0.740.81
 
+C 20/3
+
 Réglementation générale et trafic combiné
 
+(Nesterov–) Kybartai–Kazlų Rũda–Kaunas –Kaišiadorys–Vilnius–Kena
+(Mukran (Sassnitz) –) Draugyste
+(–Gudagai)
+(Klaipėda)-Šiauliai-Radviliškis
 (35) Arménie*
 (36) Azerbaïdjan*
-C–E 60
 
-(Gardabani–) Beyuk–Kyasik–Baku (–Turmenbashi)
+C–E 60 (Gardabani–) Beyuk–Kyasik–Baku (–Turmenbashi)
 (37) Géorgie*
 (38) Kazakhstan*
-
-C–E 20
-
-(Petukhovo–) Mamlyutka–Petropavlovsk–Kara Guga (–Isikul)
-
-C–E 24
-
-(Zauralie–) Presnogorkovskaya–Kökshetaú–Aqmola–Mointy–Druzhba (–
-Alashankou)
-
-C–E 30
-
-(Orenburg–) Iletsk I–Kandagachg
-
-C–E 50
-
-(Astrakhan–) Aksaraiskaya II–Atyrau–Makat–Kandagach–Arys–Almaty–
+C–E 20 (Petukhovo–) Mamlyutka–Petropavlovsk–Kara Guga (–Isikul)
+C–E 24 (Zauralie–) Presnogorkovskaya–Kökshetaú–Astana–Mointy–Dostyk
+(–Alashankou)
+C–E 30 (Orenburg–) Iletsk I–Kandyagash
+C–E 50 (Astrakhan–) Aksaraiskaya II–Atyrau–Makat–Kandyagash–Arys–Almaty–
 Aqtogay
-
-C–E 60
-
-(Salar–) Chengeldy–Arys
-
+C–E 60 (Salar–) Saryagash–Arys
 C–E 592 Beyneu–Shetpe–Aqtau
-C–E 597 Makat–Beyneu (–Kungrad)
+C–E 597 Makat–Beyneu–Oazis (–Kungrad)
 (39) Turkménistan*
 (40) Ouzbékistan*
-C–E 60
-
-(Chardzev–) Bukhara–Tashkent–-Salar (–Chengeldy)
-
+C–E 60 (Chardzev–) Bukhara–Tashkent–-Salar (–Chengeldy)
 C–E 597 (Beyneu–) Kungrad–Nukus (–Dashhowuz–) Urganch (–Chardzhev)
 C–E 695 Bukhara–Karshi–Termiz–Galaba (–Khairaton)
 C–E 696 Tashkent–Khavast–Andizhan (–Osh)
@@ -1558,49 +1229,38 @@ C 75/1
 
 Tapa–Narva (–Ivangorod)
 
-C–E 75
+C–E 75 Tallin–Tapa–Tartu–Valga (–Lugaži)
 
-Tallin–Tapa–Tartu–Valga (–Lugaži)
-(43) Lettonie*
-
-C–E 85
-
-Ventspils
-
-–Jelgava–Krustpils–Zilupe (–Raz. Posinj)
-
-Liepaja
-
-*
 *
 
 20
 
 Pour la note générale, l’explication des numéros d’ordre des lignes et les symboles
-utilisés, voir la note de la première page de l’annexe I
-Pour la note générale, l’explication des numéros d’ordre des lignes et les symboles
-utilisés, voir la note de la première page de l’annexe I
+utilisés, voir la note de la première page de l’annexe I.
 
-Grandes lignes de transport international combiné
-et installations connexes. Ac. européen
-
-C–E 85
-
-Riga–Krustpils
+Grandes lignes de transport international combiné. Ac. européen
 
 0.740.81
+
+(43) Lettonie*
+C–E 85 Ventspils
+
+–Jelgava–Krustpils–Zilupe (–Raz. Posinj)
+
+Liepaja
+C–E 85 Riga–Krustpils
 
 –Daugavpils–Indra (–Bigosovo)
 
 (Obeliai–) Eglaine
-C–E 75
-
-(Valga–) Lugazi–Rig–Jelgava–Meitene (–Sarkiai)
+C–E 75 (Valga–) Lugazi–Rig–Jelgava–Meitene (–Sarkiai)
 (44) Iran (République islamique d’)*
+C–E 70 (Kapiköy–) Razi–Tabriz–Tehran–Mashad–Sarakhs (–Serahs)
 
-C–E 70
+*
 
-(Kapiköy–) Razi–Tabriz–Tehran–Mashad–Sarakhs (–Serahs)
+Pour la note générale, l’explication des numéros d’ordre des lignes et les symboles
+utilisés, voir la note de la première page de l’annexe I.
 
 21
 
@@ -1636,7 +1296,6 @@ Muizen (Mechelen)
 Zeebrugge
 Bosnie et Herzégovine
 Sarajevo
-
 Bulgarie
 Burgas
 Dimitrovgrad Sever
@@ -1646,6 +1305,20 @@ Kaspichan
 Ruse
 Sofija
 Stara Zagora
+8
+
+22
+
+Am. adoptés lors de la 32e, 34e, 38e, 41e, 43e et 49e session du Groupe de travail du
+transport intermodal et de la logistique de la Commission économique des Nations Unies
+pour l’Europe. Les am. sont entrés en vigueur pour les Parties contractantes le
+1er fév. 2001, le 18 déc. 2001, le 16 avril 2004, le 7 avril 2005, le 20 mai 2006 et le
+23 mai 2009 (RO 2008 4913, 2014 649).
+
+Grandes lignes de transport international combiné. Ac. européen
+
+0.740.81
+
 Svilengrad
 Varna
 Croatie
@@ -1666,17 +1339,6 @@ København
 Padborg
 Finlande
 Helsinki-Pasila
-
-8
-
-22
-
-Am. adoptés lors de la 32e, 34e, 38e, 41e, 43e et 49e session du Groupe de travail du
-transport intermodal et de la logistique de la Commission économique des Nations Unies
-pour l’Europe. Les am. sont entrés en vigueur pour les Parties contractantes le
-1er fév. 2001, le 18 déc. 2001, le 16 avril 2004, le 7 avril 2005, le 20 mai 2006 et le
-23 mai 2009 (RO 2008 4913, 2014 649).
-
 France
 Avignon-Courtine
 Bordeaux-Bastide
@@ -1701,6 +1363,9 @@ Basel Bad GBF
 Berlin
 Bielefeld Ost
 Bochum-Langendreer
+23
+
+0.740.81
 Bremen-Grolland Rolland
 Bremerhaven-Nordhafen
 Dresden
@@ -1726,7 +1391,6 @@ Mannheim RBF
 München HBF
 Neuss
 Neu Ulm
-
 Nürnberg HGBF
 Offenburg
 Regensburg
@@ -1747,6 +1411,15 @@ Igoumenitsa
 Patras
 Thessaloniki
 Volos
+
+24
+
+Réglementation générale et trafic combiné
+
+Grandes lignes de transport international combiné. Ac. européen
+
+0.740.81
+
 Hongrie
 BILK Kombiterminál Budapest
 Budapest Kikötő
@@ -1773,9 +1446,6 @@ Novara
 Padova-Interporto
 Pescara-P.N.
 Pomezia-S.P.
-23
-
-0.740.81
 Rivalta Scrivia
 Torino-Orbassano
 Trieste
@@ -1794,6 +1464,9 @@ Riga
 Ventspils
 Liepaja
 Rezekne
+25
+
+0.740.81
 Daugavpils
 Lituanie
 Draugystė (Klaipėda)
@@ -1817,11 +1490,6 @@ Ede
 Rotterdam-Haven
 Rotterdam-Noord
 Venlo
-
-24
-
-Réglementation générale et trafic combiné
-
 Norvège
 Narvik
 Oslo-Alnabru
@@ -1840,6 +1508,15 @@ Swinoujscie
 Szczecin
 Warszawa
 Wroclaw
+
+26
+
+Réglementation générale et trafic combiné
+
+Grandes lignes de transport international combiné. Ac. européen
+
+0.740.81
+
 Portugal
 Alcântara (Lisboa)
 Leixões
@@ -1864,12 +1541,6 @@ Kostarikha (Nizhniy Novgorod)
 Kuntsevo II (Moskva)
 Kutum (Astrakhan)
 Mikhailo-Tchesnokovskaya (Belogorsk)
-
-0.740.81
-
-Grandes lignes de transport international combiné
-et installations connexes. Ac. européen
-
 Moskva-Kievskaya
 Moskva-Tovarnaya-Oktyabrskaya
 Moskva-Tovarnaya-Paveletskaya
@@ -1882,8 +1553,7 @@ Rostov-Tovarnyi (Rostov-na-Donu)
 Smolensk
 St. Petersbourg -Port
 St. Petersbourg-Tovarnyi-Vitebskiy
-Sverdlovsk-Passagirskiy
-(Ekaterinburg)
+Sverdlovsk-Passagirskiy (Ekaterinburg)
 Taltsay (oulan-Oude)
 Tchita I
 Voinovka (Tyoumen)
@@ -1891,6 +1561,10 @@ Volzhskiy (Volgograd)
 Serbie
 Beograd
 Bar
+
+27
+
+0.740.81
 Slovaquie
 Bratislava
 Čierna nad Tisou
@@ -1912,7 +1586,6 @@ Göteborg
 Helsingborg
 Malmö
 Stockholm-Årsta
-
 Suisse
 Aarau-Birrfeld
 Basel SBB
@@ -1923,8 +1596,7 @@ Lugano-Vedeggio
 Luzern
 Renens
 Zürich
-Ex-République yougoslave
-de Macédoine
+Ex-République yougoslave de Macédoine
 Skopje
 Turquie
 Bandirma
@@ -1934,6 +1606,15 @@ Istanbul
 Izmir
 Mersin
 Samsun
+
+28
+
+Réglementation générale et trafic combiné
+
+Grandes lignes de transport international combiné. Ac. européen
+
+0.740.81
+
 Ukraine
 Chop
 Dnepropetrovsk Gruzovoy
@@ -1956,21 +1637,17 @@ Holyhead
 Ipswich
 Leeds
 Liverpool-Garston
-25
-
-0.740.81
 London-Stratford
 London-Willesden
 Manchester-Trafford Park
 Southampton
 Tilbury
 
-26
+29
+
+0.740.81
 
 Réglementation générale et trafic combiné
-
-Réglementation générale et trafic0.740.81
-combiné
 
 B. Points de franchissement des frontières importants pour le trafic
 international combiné9
@@ -2004,24 +1681,24 @@ Sterpenich (SNCB)–Kleinbettingen (CFL)
 Basel (DB/SBB–CFF)
 Flensburg (DB)–Padborg (DSB)
 Puttgarden (DB)–Rodby (DSB)
-
 Passau (DB/ÖBB)
+Salzburg (DB/ÖBB)
+Kufstein (DB/ÖBB
+Buchs (SBB-CFF/ÖBB)
+
 9
+
+30
 
 Le nom de chaque point de franchissement d’une frontière est suivi entre parenthèses du
 sigle de la compagnie de chemin de fer exploitant la gare correspondante. Lorsque la liste
 ne mentionne qu’un seul point de franchissement, cela signifie que la gare est utilisée
 conjointement par deux compagnies de chemin de fer.
 
-27
+Grandes lignes de transport international combiné. Ac. européen
 
 0.740.81
 
-Réglementation générale et trafic combiné
-
-Salzburg (DB/ÖBB)
-Kufstein (DB/ÖBB
-Buchs (SBB-CFF/ÖBB)
 Luino (SBB-CFF/FS)
 Chiasso (SBB-CFF/FS)
 Brennero (FS/OBB)
@@ -2059,17 +1736,16 @@ Gdynía (PKP)–Ystad, Stockholm (SJ)/Helsinki (VR)
 Chalupki (PKP)–Bohumín (ČD)
 Zwardoń (PKP)–Skalite (ŽSR)
 Schirnding (DB)–Cheb (ČD)
-28
-
-Grandes lignes de transport international combiné
-et installations connexes. Ac. européen
-
-0.740.81
-
 Bad Schandau (DB)–Děčin (ČD)
 Bernhardsthal (ÖBB)–Břeclav (ČD)
 Summerau (ÖBB)–Horní Dvořištĕ (ČD)
 Bad Schandau (DB)–Děčin (ČD)
+31
+
+0.740.81
+
+Réglementation générale et trafic combiné
+
 Bernhardsthal (ÖBB) - Břeclav (ČD)
 Summerau (ÖBB) - Horní Dvořištĕ (ČD)
 Vainikkala (VR)–Buslovskaya (RZD)
@@ -2107,17 +1783,17 @@ Zebrzydovice (PKP)–Petrovice u Karviné (ČD)
 Zavidów (PKP)–Frýdlant v Čechách (ČD)
 Medzylesie (PKP)–Lichkov (ČD)
 Čadca (ŽSR)–Mosty u Jablunkova (ČD)
-29
-
-0.740.81
-
-Réglementation générale et trafic combiné
-
 Lúky pod Makytou (ŽSR)–Horní Lideč (ČD)
 Kúty (ŽSR)–Lanžhot (ČD)
 Čierna nad Tisou (ŽSR)–Chop (UZ)
 Komárno (ŽSR)–Komarom (MAV)
 Štúrovo (ŽSR)–Szob (MAV)
+32
+
+Grandes lignes de transport international combiné. Ac. européen
+
+0.740.81
+
 Rusovce (ŽSR)–Rajka (MAV)
 Čaňa (ŽSR)–Hidasnémeti (MAV)
 Plaveč (ŽSR)–Muszyna (PKP)
@@ -2152,18 +1828,17 @@ Rosenbach (ÖBB)–Jesenice (SZ)
 Spielfeld Strass (ÖBB)–Šentilj (SZ)
 Središće (SZ)–Žakovec (HZ)
 Hodoš (SZ/MAV)
-30
-
-Grandes lignes de transport international combiné
-et installations connexes. Ac. européen
-
-0.740.81
-
 Villa Opicina (FS)–Sežana (SZ)
 Savski Marof (HZ)–Dobova (SZ)
 Terespol (PKP)–Brest (BC)
 Medyka (PKP)–Mostiska (UZ)
 Záhony (MAV)–Chop (UZ)
+33
+
+0.740.81
+
+Réglementation générale et trafic combiné
+
 Ungeni (CFM)–Iaşi (CFR)
 Giurgiuleşti (CFM)–Galaţi (CFR)
 Novosavytskoe (CFM)–Kuchurgan (UZ)
@@ -2189,21 +1864,17 @@ Andizhan (UR)–Jalalabad (Chemin de fer du Kirghizistan)
 Razi (RAI)–Kapiköy (TCDD)
 Sarakhs (RAI)–Serahs (chemins de fer turkmènes)
 
-31
+34
 
 0.740.81
 
-Réglementation générale et trafic combiné
+Grandes lignes de transport international combiné. Ac. européen
 
 C. Points de changement d’écartement importants pour le transport
 international combiné*
-Gares situées entre des
-réseaux ferroviaires à
-écartements différents
-
+Gares situées entre des réseaux
 Pays intéressés
-
-Irun–Hendaye
+ferroviaires à écartements différents
 
 Technique de changement appliquée
 Changement
@@ -2215,6 +1886,8 @@ des unités de
 chargement par grue
 ou autre matériel de
 manutention
+
+Irun–Hendaye
 
 Espagne–France
 
@@ -2360,31 +2033,28 @@ X
 X
 X
 
-32
-
 X
+
+35
 
 0.740.81
 
-Grandes lignes de transport international combiné
-et installations connexes. Ac. européen
+Réglementation générale et trafic combiné
 
-Gares situées entre des
-réseaux ferroviaires à
-écartements différents
-
+Gares situées entre des réseaux
 Pays intéressés
+ferroviaires à écartements différents
 
 Hasan–
 Toumangan
-
-Fédération de Russie–
-République populaire
-démocratique de Corée
-Kazakhstan–Chine
-
 Druzba
 Alashankou
+*
+
+**
+
+***
+****
 
 Technique de changement appliquée
 Changement
@@ -2397,27 +2067,29 @@ chargement par grue
 ou autre matériel de
 manutention
 
-X
+Fédération de Russie–
+République populaire
+démocratique de Corée
 
 X
 
 X
 
-X
+Kazakhstan–Chine
+
 X
 
-*
+X
+X
 
 Si le changement d’essieu ou le transfert des unités de chargement sur des wagons ayant
 un écartement différent s’effectue dans une seule gare, celle-ci est soulignée. Dans le cas
-où les techniques de changement d’écartement et de transbordement sont utilisées
-simultanément dans certaines gares, ces dernières sont toutes les deux mentionnées.
-**
+où les techniques de changement d’écartement et de transbordement sont utilisées simultanément dans certaines gares, ces dernières sont toutes les deux mentionnées.
 Entre Halmeu et Chop (Ukraine) existe une ligne de chemin de fer d’environ 70 km
-comportant à la fois un écartement normal et un grand écartement. Il n’est donc pas
-nécessaire de changer les wagons ou les essieux/bogies.
-*** Point de transbordement sans franchissement de frontière
-**** Pas un point de franchissement des frontières
+comportant à la fois un écartement normal et un grand écartement. Il n’est donc pas nécessaire de changer les wagons ou les essieux/bogies.
+Point de transbordement sans franchissement de frontière
+Pas un point de franchissement des frontières
+
 Note: Les points de changement d’écartement sont aussi des points de franchissement des
 frontières.
 
@@ -2442,6 +2114,9 @@ Helsinki–Gdynía
 Helsinki–Stockholm
 Turku–Stockholm
 Samsun–Constanţa
+Mersin–Venezia
+Gdynía–Ystad
+36
 
 (Royaume-Uni–Irlande)
 (France–Royaume-Uni)
@@ -2462,11 +2137,11 @@ Samsun–Constanţa
 (Finlande–Suède)
 (Finlande–Suède)
 (Turquie–Roumanie)
-33
+(Turquie–Italie)
+(Pologne–Suède)
 
-0.740.81
-Mersin–Venezia
-Gdynía–Ystad
+Grandes lignes de transport international combiné. Ac. européen
+
 Gdynía–Stockholm
 Gdynía–Helsinki
 Patras/Igoumenitsa–Brindisi
@@ -2481,8 +2156,8 @@ Kaliningrad–Lübeck
 Baltyisk–Lübeck
 Nakhodka–Yokohama
 Vostotchnyi–Poussan
-Draugysté (Klaipeda)–Mukran
-(Sassnitz)
+Corée)
+Draugysté (Klaipeda)–Mukran (Sassnitz)
 Varna–Odessa
 Varna–Novorossiysk
 Varna–Poti/Batumi
@@ -2493,10 +2168,8 @@ Illichivsk
 Mariupol
 Baku–Turkmenbashi
 
-Réglementation générale et trafic combiné
+0.740.81
 
-(Turquie–Italie)
-(Pologne–Suède)
 (Pologne–Suède)
 (Pologne–Finlande)
 (Grèce–Italie)
@@ -2510,7 +2183,7 @@ Réglementation générale et trafic combiné
 (Fédération de Russie–Allemagne)
 (Fédération de Russie–Allemagne)
 (Fédération de Russie–Japon)
-(Fédération de Russie–République de Corée)
+(Fédération de Russie–République de
 (Lituanie–Allemagne)
 (Bulgarie–Ukraine)
 (Bulgarie–Fédération de Russie)
@@ -2525,17 +2198,16 @@ Réglementation générale et trafic combiné
 Note: A l’exception des liaisons Stanrear–Larne et Messina–Villa S. Giovanni, les liaisons par
 navires transbordeurs correspondent aussi à des points de franchissement des frontières.
 
-34
+37
 
 0.740.81
 
-Grandes lignes de transport international combiné
-et installations connexes. Ac. européen
+Réglementation générale et trafic combiné
 
 Annexe III10
 
-Caractéristiques techniques du réseau des grandes lignes
-de transport international combiné
+Caractéristiques techniques du réseau des grandes lignes de
+transport international combiné
 Remarques préliminaires
 Les paramètres sont résumés dans le tableau ci-après. Les valeurs indiquées dans la
 colonne A du tableau doivent être considérées comme des objectifs importants, à
@@ -2555,15 +2227,14 @@ ferroviaire.
 
 10
 
-Nouvelle teneur selon l’Am. du 18 mars 2008 adopté lors de la 49e session du Groupe de
-travail du transport intermodal et de la logistique de la Commission économique des
-Nations Unies pour l’Europe, en vigueur depuis le 10 déc. 2009 (RO 2014 649).
+38
 
-35
+Nouvelle teneur selon l’Am. du 18 mars 2008 adopté lors de la 49e session du Groupe de
+travail du transport intermodal et de la logistique de la Commission économique des Nations Unies pour l’Europe, en vigueur depuis le 10 déc. 2009 (RO 2014 649).
 
 0.740.81
 
-Réglementation générale et trafic combiné
+Grandes lignes de transport international combiné. Ac. européen
 
 Paramètres d’infrastructure du réseau des grandes lignes de transport
 international combiné
@@ -2571,13 +2242,11 @@ A
 
 B
 
-Lignes existantes
-répondant aux conditions
-d’infrastructure et lignes
-à améliorer ou à reconstruire
+Lignes existantes répondant aux
+conditions d’infrastructure et
+lignes à améliorer ou à reconstruire
 
-Lignes
-nouvelles
+Lignes nouvelles
 
 actuellement
 
@@ -2586,21 +2255,23 @@ actuellement
 3. Entraxe minimal des voies**
 4. Vitesse minimale de définition
 5. Masse autorisée par essieu:
-Wagons 100 km/h
-Wagons 120 km/h
+100 km/h
+Wagons
+120 km/h
 6. Déclivité maximale**
-7. Longueur utile minimale des voies
-d’évitement
+7. Longueur utile minimale des voies d’évitement
 
 objectif
 
 2
-(non spécifié)
 UIC B*
 UIC C*
 4,0 m
 4,2 m
-100 km/h*** 120 km/h*** 120 km/h***
+100 km/h***120 km/h*** 120 km/h***
+
+(non spécifié)
+
 (non spécifié)
 
 20 t
@@ -2609,18 +2280,15 @@ UIC C*
 22,5 t
 20 t
 
-(non spécifiée)
-
-(non spécifiée)
-
-22,5 t
-20 t
-12,5 mm/m
+(non spécifiée) (non spécifiée)
 
 600 m
 
 750 m
 
+22,5 t
+20 t
+12,5 mm/m
 750 m
 
 * UIC = Union internationale des chemins de fer.
@@ -2639,9 +2307,6 @@ Il s’agit du gabarit minimum sur les lignes de transport international combin�
 Sur les lignes nouvelles, l’adoption d’un gabarit important n’exige en général qu’un
 coût marginal d’investissement limité, ce qui permet de retenir le gabarit C de l’UIC.
 Le gabarit C permet notamment:
-
-36
-
 –
 
 le transport de véhicules et d’ensembles routiers utilitaires (camions et remorques, véhicules articulés, tracteurs et semi-remorques) au gabarit routier
@@ -2653,15 +2318,16 @@ de chargement se trouve à 60 cm au-dessus du niveau du rail;
 le transport de semi-remorques routières ordinaires d’une largeur de 2,50 m
 et d’une hauteur de 4 m sur des wagons-poches équipés de bogies courants;
 
-Grandes lignes de transport international combiné
-et installations connexes. Ac. européen
-
-0.740.81
-
 –
 
 le transport de conteneurs ISO d’une largeur de 2,44 m et d’une hauteur de
 2,90 m sur des wagons plats ordinaires;
+
+39
+
+0.740.81
+
+Réglementation générale et trafic combiné
 
 –
 
@@ -2719,28 +2385,28 @@ masse par essieu à 20 t pour 120 km/h correspondent à la réglementation de
 l’UIC.
 
 Les masses par essieu indiquées valent pour des diamètres de roue égaux ou supérieurs à 840 mm, conformément à la réglementation de l’UIC.
-37
+
+40
+
+Grandes lignes de transport international combiné. Ac. européen
+
+0.740.81
+
+7. Longueur utile minimale des voies d’évitement
+La longueur utile minimale des voies d’évitement des lignes de transport international combiné est importante pour les trains de transport combiné (voir annexe IV).
+
+41
 
 0.740.81
 
 Réglementation générale et trafic combiné
 
-7. Longueur utile minimale des voies d’évitement
-La longueur utile minimale des voies d’évitement des lignes de transport international combiné est importante pour les trains de transport combiné (voir annexe IV).
-
-38
-
-Grandes lignes de transport international combiné
-et installations connexes. Ac. européen
-
-0.740.81
-
 Annexe IV11
 
 Paramètres d’efficacité ferroviaire et normes minimales
 applicables aux infrastructures
-A. Conditions à remplir pour assurer l’efficacité des services
-de transport international combiné
+A. Conditions à remplir pour assurer l’efficacité des services de
+transport international combiné
 1. Pour garantir un écoulement efficace et rapide des transports exigés par les méthodes modernes de fabrication et de distribution des marchandises, les services internationaux de transport combiné devraient satisfaire en particulier aux conditions
 suivantes:
 a)
@@ -2766,10 +2432,13 @@ prévisible concernant les poids et les dimensions des unités de chargement.
 
 11
 
+42
+
 a)
 
 à une vitesse de transport élevée (mesurée du point de départ au lieu de destination, compte tenu de tous les arrêts), qui devrait être environ la même
-que celle du transport de bout en bout par la route ou même supérieure à celle-ci;
+que celle du transport de bout en bout par la route ou même supérieure à
+celle-ci;
 
 b)
 
@@ -2793,14 +2462,11 @@ aux mesures organisationnelles destinées à améliorer l’écoulement du trafi
 grâce aux systèmes de télécommunications modernes.
 
 Nouvelle teneur selon l’Am. du 18 mars 2008 adopté lors de la 49e session du Groupe de
-travail du transport intermodal et de la logistique de la Commission économique des
-Nations Unies pour l’Europe, en vigueur depuis le 10 déc. 2009 (RO 2014 649).
-
-39
+travail du transport intermodal et de la logistique de la Commission économique des Nations Unies pour l’Europe, en vigueur depuis le 10 déc. 2009 (RO 2014 649).
 
 0.740.81
 
-Réglementation générale et trafic combiné
+Grandes lignes de transport international combiné. Ac. européen
 
 3. Pour satisfaire aux conditions définies ci-dessus, les trains et les installations
 d’infrastructure devraient être suffisamment efficaces, c’est-à-dire qu’ils devraient
@@ -2832,12 +2498,11 @@ Charge par essieu (wagons)
 1500 t
 20 t
 (22,5 t à une
-vitesse
-de 100 km/h)
+vitesse de
+100 km/h)
 
-* Ces chiffres devraient être atteints approximativement d’ici l’an 2000.
-Ils n’excluent pas les normes plus élevées atteintes antérieurement, tant que ces normes
-n’entravent pas le développement international du transport combiné.
+* Ces chiffres devraient être atteints approximativement d’ici l’an 2000. Ils n’excluent pas les
+normes plus élevées atteintes antérieurement, tant que ces normes n’entravent pas le développement international du transport combiné.
 
 Faute de pouvoir constituer des trains directs, les trains devraient si possible être
 composés d’un nombre réduit de groupes de wagons dont toutes les unités auraient
@@ -2853,12 +2518,12 @@ de la clientèle, qui demande des services de transport fiables et réguliers.
 C. Normes minimales applicables aux lignes de chemin de fer
 8. Les lignes de chemin de fer destinées à servir au transport combiné devront présenter une capacité journalière suffisante pour éviter l’attente des trains de transport
 combiné. Ces trains ne devraient pas non plus être retardés par les heures de repos.
-40
 
-Grandes lignes de transport international combiné
-et installations connexes. Ac. européen
+43
 
 0.740.81
+
+Réglementation générale et trafic combiné
 
 9. Pour la modernisation des lignes de chemin de fer, les paramètres d’infrastructure
 indiqués dans l’annexe III seront applicables.
@@ -2896,6 +2561,9 @@ au transport combiné du fait de raisons techniques ou opérationnelles, par exe
 aux points d’échange de groupes de wagons ou de changement d’écartement, serviront en même temps pour effectuer des tâches qui exigeraient autrement d’autres
 arrêts (par exemple contrôles aux frontières, changement de locomotive). Les prescriptions auxquelles l’infrastructure de ces postes intermédiaires devra satisfaire sont
 les suivantes:
+
+44
+
 –
 
 Disposer d’une capacité journalière suffisante sur les lignes affluentes pour
@@ -2908,11 +2576,9 @@ de s’y infiltrer et d’en sortir sans perte de temps. Leur capacité devra ê
 suffisante pour éviter les retards des trains de transport combiné à l’arrivée
 et au départ.
 
-41
+Grandes lignes de transport international combiné. Ac. européen
 
 0.740.81
-
-Réglementation générale et trafic combiné
 
 –
 
@@ -2971,12 +2637,11 @@ c) Points de changement d’écartement
 15. Il faudra mettre au point des méthodes à la fois rapides et économiques pour
 répondre aux besoins dans ce domaine. Lors du transbordement d’unités de chargement sur des wagons d’un autre gabarit, il conviendra d’appliquer de la même façon
 les prescriptions énoncées ci-dessus pour les transbordements en gare. Les arrêts aux
-42
-
-Grandes lignes de transport international combiné
-et installations connexes. Ac. européen
+45
 
 0.740.81
+
+Réglementation générale et trafic combiné
 
 points de changement d’écartement devraient être aussi courts que possible. Les capacités disponibles pour effectuer ce changement d’écartement ou ce transbordement
 devront être suffisantes pour garantir la brièveté des arrêts.
@@ -2998,6 +2663,9 @@ formation des trains.
 
 17. Les navires transbordeurs utilisés pour le transport combiné devront satisfaire
 aux prescriptions ci-après:
+
+46
+
 –
 
 Navires de dimensions et de types appropriés comme l’exigent les unités de
@@ -3024,11 +2692,9 @@ wagons, le transport éventuel à effectuer par la route entre le port des navir
 transbordeurs et la gare ferroviaire devrait être caractérisé par des distances
 courtes et des bonnes liaisons routières.
 
-43
+Grandes lignes de transport international combiné. Ac. européen
 
 0.740.81
-
-Réglementation générale et trafic combiné
 
 Champ d’application le 19 août 200812
 Etats parties
@@ -3037,8 +2703,6 @@ Ratification
 Adhésion (A)
 Déclaration de
 succession (S)
-
-Entrée en vigueur
 
 Albanie
 Allemagne
@@ -3074,65 +2738,72 @@ Turquie
 Ukraine*
 
 21 mai
-2008 A
 30 juillet
-1992
 22 juillet
-1993
 5 mars
-1997 A
 6 août
-1999
 10 août
-1994
 24 juillet
-1995 A
 9 janvier
-1992
 28 mai
-1992
-30 novembre 1998 A
+30 novembre
 26 avril
-1995
 4 février
-1994
 12 janvier
-1996
 11 juillet
-2002 A
 1er mars
-2007 A
 8 février
-2008 A
 13 juillet
-1994
 10 octobre
-2002 A
 23 octobre
-2006 S
 30 avril
-1992
 13 mai
-1992
 22 mars
-2002
 5 janvier
-1996 A
 2 juin
-1993 S
 21 mai
-1993
 29 juin
-1994 A
 6 octobre
-2005 A
 16 août
-1994 S
-1er novembre 1994 A
+1er novembre
 11 février
+4 septembre
+23 décembre
+
+Entrée en vigueur
+
+2008 A
+1992
 1993
-4 septembre 1996
-23 décembre 2005 A
+1997 A
+1999
+1994
+1995 A
+1992
+1992
+1998 A
+1995
+1994
+1996
+2002 A
+2007 A
+2008 A
+1994
+2002 A
+2006 S
+1992
+1992
+2002
+1996 A
+1993 S
+1993
+1994 A
+2005 A
+1994 S
+1994 A
+1993
+1996
+2005 A
 
 19 août
 20 octobre
@@ -3167,14 +2838,6 @@ Ukraine*
 3 décembre
 23 mars
 
-*
-
-a
-
-12
-
-44
-
 2008
 1993
 1993
@@ -3208,12 +2871,21 @@ a
 1996
 2006
 
-Réserves et déclarations.
-Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en
-anglais peuvent être consultés à l’adresse du site Internet des Nations Unies:
-http://untreaty.un.org/ ou obtenus à la Direction du droit international public (DDIP),
-Section des traités internationaux, 3003 Berne.
-Pour le Royaume en Europe.
+* Réserves et déclarations.
+Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais
+peuvent être consultés à l’adresse du site Internet des Nations Unies: http://untreaty.un.org/
+ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.
+a Pour le Royaume en Europe.
+
+12
 
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
+
+47
+
+0.740.81
+
+48
+
+Réglementation générale et trafic combiné

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/2838_2838_2838"
 title: "Europäisches Übereinkommen vom 1. Februar 1991 über wichtige Linien des internationalen kombinierten Verkehrs und damit zusammenhängende Einrichtungen (AGTC) (mit Anlagen)"
 short: "AGTC"
 lang: "de"
-version: "2009-12-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2838_2838_2838/20091210/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2838_2838_2838-20091210-de-pdf-a.pdf"
+version: "2016-02-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2838_2838_2838/20160213/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2838_2838_2838-20160213-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -24,7 +24,7 @@ Von der Bundesversammlung genehmigt am 16. Dezember 19922
 Schweizerische Ratifikationsurkunde hinterlegt am 11. Februar 1993
 In Kraft getreten für die Schweiz am 20. Oktober 1993
 
-(Stand am 10. Dezember 2009)
+(Stand am 13. Februar 2016)
 
 Die Vertragsparteien,
 in dem Wunsch, den internationalen Güterverkehr zu erleichtern;
@@ -34,9 +34,9 @@ im Bewusstsein der nachteiligen Auswirkungen solcher Entwicklungen auf die
 Umwelt;
 unter Hinweis auf die grosse Bedeutung des kombinierten Verkehrs für die Entlastung des europäischen Strassennetzes, insbesondere im alpenquerenden Verkehr,
 und der Milderung von Umweltschäden;
-in der Überzeugung, dass es zur leistungsfähigeren und kundenfreundlicheren Gestaltung des grenzüberschreitenden kombinierten Verkehrs in Europa unerlässlich ist,
-gesetzliche Rahmenbedingungen zu schaffen, die einen koordinierten Plan für den
-Ausbau der Dienste des kombinierten Verkehrs und der für ihren Betrieb erforderlichen Infrastruktur festlegen, welcher sich auf international vereinbarte Leistungsparameter und -vorgaben stützt,
+in der Überzeugung, dass es zur leistungsfähigeren und kundenfreundlicheren Gestaltung des grenzüberschreitenden kombinierten Verkehrs in Europa unerlässlich
+ist, gesetzliche Rahmenbedingungen zu schaffen, die einen koordinierten Plan für
+den Ausbau der Dienste des kombinierten Verkehrs und der für ihren Betrieb erforderlichen Infrastruktur festlegen, welcher sich auf international vereinbarte Leistungsparameter und -vorgaben stützt,
 sind wie folgt übereingekommen:
 
 Kapitel I
@@ -366,11 +366,11 @@ werden beabsichtigen.
 Avila
 = Alternative Strecken (z. B.
 Aranda de Duero)
-= Abschnitt einer AGC-Linie, die für den internationalen kombinierten Verkehr
-von Bedeutung ist (betrifft nur C–E-Linien)
-einer Linie, die für den kombinierten Verkehr von Bedeutung, jedoch
+einer AGC-Linie, die für den internationalen kombinierten Verkehr
 = Abschnitt
-nicht Teil der entsprechenden AGC-Linie ist (betrifft nur C–E-Linien)
+von Bedeutung ist (betrifft nur C–E-Linien)
+Abschnitt einer Linie, die für den kombinierten Verkehr von Bedeutung, jedoch
+= nicht Teil der entsprechenden AGC-Linie ist (betrifft nur C–E-Linien)
 
 (1) Portugal*
 C–E 05
@@ -405,13 +405,6 @@ Avila
 Aranda de Duero
 
 C–E 053 Madrid–Córdoba–Bobadilla–Algeciras
-C–E 90
-
-(Marvão–) Valencia de Alcântara–Madrid-Barcelona–Port Bou (–Cerbère)
-
-C 90/1
-
-Valencia–Barcelona
 
 8
 
@@ -419,10 +412,11 @@ Valencia–Barcelona
 
 8
 
-Änderungen wurden anlässlich der 32., 34., 38., 41., 43. und 49. Sitzung der Arbeitsgruppe über den intermodalen Verkehr und die Logistik der Wirtschaftskommission für
-Europa der Vereinten Nationen angenommen. Sie sind für die Vertragsparteien am
-1. Febr. 2001, am 18. Dez. 2001, am 16. April 2004, am 7. April 2005, am 20. Mai 2006
-und am 23. Mai 2009 in Kraft getreten (siehe AS 2008 4913, 2014 649).
+Die Änderungen wurden anlässlich der 32., 34., 38., 41., 43., 49. und 54. Sitzung der
+Arbeitsgruppe über den intermodalen Verkehr und die Logistik der Wirtschaftskommission für Europa der Vereinten Nationen angenommen. Die Änderungen sind für
+die Vertragsparteien am 1. Februar und 18. Dezember 2001, am 16. April 2004, am
+7. April 2005, am 20. Mai 2006, am 23. Mai und 10. Dezember 2009, sowie am
+13. Februar 2016 in Kraft getreten (AS 2008 4913, 2014 649 und 2016 1749).
 Allgemeine Anmerkung und Erläuterung der Liniennummern und verwendeten Symbole
 siehe erste Seite der Anlage I.
 
@@ -431,7 +425,15 @@ damit zusammenhängende Einrichtungen. Europäisches Übereink.
 
 0.740.81
 
+C–E 90
+
+(Marvão–) Valencia de Alcântara–Madrid-Barcelona–Port Bou (–Cerbère)
+
+C 90/1
+
+Valencia–Barcelona
 (3) Irland*
+
 C–E 03
 
 (Larne–Belfast)–Dublin
@@ -508,11 +510,6 @@ C 25
 
 Thionville–Apach (–Perl)
 
-C 40
-
-Paris–Le Mans– Nantes
-Rennes
-
 *
 
 Allgemeine Anmerkung und Erläuterung der Liniennummern und verwendeten Symbole
@@ -523,6 +520,11 @@ siehe erste Seite der Anlage I.
 0.740.81
 
 Allgemeine Bestimmungen und kombinierter Verkehr
+
+C 40
+
+Paris–Le Mans– Nantes
+Rennes
 
 C 51
 
@@ -556,6 +558,9 @@ Rotterdam–Tilburg–Venlo (–Mönchengladbach)
 
 C–E 10/
 C–E 20 (Dover–) Oostende–Bruxelles–Liège (–Aachen)
+Quévy (–Feignies)
+Charleroi–Erquelinnes (–Jeumont)
+
 C–E 15
 
 (Roosendaal–) Antwerpen–Bruxelles–
@@ -563,9 +568,6 @@ C–E 15
 C–E 22
 
 (Harwich–) Zeebrugge–Brugge
-
-Quévy (–Feignies)
-Charleroi–Erquelinnes (–Jeumont)
 
 C–E 25
 
@@ -614,17 +616,12 @@ Düsseldorf–Neuss
 Mannheim–Kalsruhe (–Basel)
 C–E 40
 
-(Forbach–) Saarbrücken–Ludwigshafen–Mannheim–Frankfurt (M)–
-Gemünden–Nürnberg–Schirnding (–Cheb)
-
-C–E 42
-
-(Strasbourg–) Kehl–Appenweier– Karlsruhe–Mühlacker–Stuttgart
-Offenburg
-
 *
 
 10
+
+(Forbach–) Saarbrücken–Ludwigshafen–Mannheim–Frankfurt (M)–
+Gemünden–Nürnberg–Schirnding (–Cheb)
 
 Allgemeine Anmerkung und Erläuterung der Liniennummern und verwendeten Symbole
 siehe erste Seite der Anlage I.
@@ -634,10 +631,13 @@ siehe erste Seite der Anlage I.
 Wichtige Linien des internationalen kombinierten Verkehrs und
 damit zusammenhängende Einrichtungen. Europäisches Übereink.
 
+C–E 42
 C–E 43
 
-Frankfurt (M)– Heidelberg –Bruchsal–Stuttgart–Ulm–Augsburg–
-Mannheim
+(Strasbourg–) Kehl–Appenweier– Karlsruhe–Mühlacker–Stuttgart
+Offenburg
+Heidelberg
+Frankfurt (M)– Mannheim –Bruchsal–Stuttgart–Ulm–Augsburg–
 München–Freilassing (–Salzburg)
 
 C–E 45
@@ -727,11 +727,6 @@ C–E 45
 
 (Innsbruck–) Brennero–Verona–Bologna–Ancona–Foggia–Bari–Brindisi
 
-C–E 55
-
-(Arnoldstein–) Tarvisio–Udine– Venezia–Bologna
-Trieste
-
 *
 
 Allgemeine Anmerkung und Erläuterung der Liniennummern und verwendeten Symbole
@@ -741,7 +736,12 @@ siehe erste Seite der Anlage I.
 
 0.740.81
 
+C–E 55
+
 Allgemeine Bestimmungen und kombinierter Verkehr
+
+(Arnoldstein–) Tarvisio–Udine– Venezia–Bologna
+Trieste
 
 C–E 70
 
@@ -834,14 +834,10 @@ C–E 45
 (Helsingborg–) Helsingør–København–Nykøbing–Rødby (–Puttgarden)
 
 C–E 530 Nykøbing–Gedser (–Rostock)
-C 45/1
 
 *
 
 12
-
-(Göteborg–) Frederikshavn–Arhus –Fredericia (–Flensburg)
-København
 
 Allgemeine Anmerkung und Erläuterung der Liniennummern und verwendeten Symbole
 siehe erste Seite der Anlage I.
@@ -849,9 +845,14 @@ siehe erste Seite der Anlage I.
 Wichtige Linien des internationalen kombinierten Verkehrs und
 damit zusammenhängende Einrichtungen. Europäisches Übereink.
 
+C 45/1
+
 0.740.81
 
+(Göteborg–) Frederikshavn–Arhus –Fredericia (–Flensburg)
+København
 (15) Österreich*
+
 C–E 43
 
 (Freilassing–) Salzburg
@@ -934,14 +935,6 @@ C 30
 
 (Horka–) Węglieniec
 
-C 30/1
-
-Kraków–Nowy Sacz–Muszyna (–Plaveč)
-
-C 59
-
-Chalupki (–Bohumín)
-
 *
 
 Allgemeine Anmerkung und Erläuterung der Liniennummern und verwendeten Symbole
@@ -952,6 +945,14 @@ siehe erste Seite der Anlage I.
 0.740.81
 
 Allgemeine Bestimmungen und kombinierter Verkehr
+
+C 30/1
+
+Kraków–Nowy Sacz–Muszyna (–Plaveč)
+
+C 59
+
+Chalupki (–Bohumín)
 
 C 59/1
 
@@ -1037,10 +1038,6 @@ C–E 63
 (Zwardoń–) Skalite–Čadca–Žilina–Leopoldov– Bratislava -(Kittsee)
 Galanta
 
-C 30/1
-
-(Muszyna–) Plaveč–Prešov–Kysak–Košice–Čaňa (–Hidasnémeti)
-
 *
 
 14
@@ -1051,9 +1048,13 @@ siehe erste Seite der Anlage I.
 Wichtige Linien des internationalen kombinierten Verkehrs und
 damit zusammenhängende Einrichtungen. Europäisches Übereink.
 
+C 30/1
+
 0.740.81
 
+(Muszyna–) Plaveč–Prešov–Kysak–Košice–Čaňa (–Hidasnémeti)
 (19) Ungarn*
+
 C–E 50
 
 Hegyeshalom1 .–Györ–Budapest–Miskolc–Nyiregyháza–
@@ -1145,8 +1146,6 @@ C–E 71
 
 (Gyékényes–) Botovo–Koprivnica–Zagreb–Karlovac–Oštarije–Rijeka
 
-C–E 702 (Središče–) Čakovec–Varaždin–Koprivnica–Osijek–Erdut (–Bogojevo)
-
 *
 
 Allgemeine Anmerkung und Erläuterung der Liniennummern und verwendeten Symbole
@@ -1158,6 +1157,7 @@ siehe erste Seite der Anlage I.
 
 Allgemeine Bestimmungen und kombinierter Verkehr
 
+C–E 702 (Središče–) Čakovec–Varaždin–Koprivnica–Osijek–Erdut (–Bogojevo)
 C–E 751 Zagreb–Sunja–Volinja (–Dobrljin–Bihać–Ripač–) Strmica–
 Split
 Knin–
@@ -1168,7 +1168,7 @@ C–E 771 (Bogojevo–) Erdut–Vinkovci–Strizivojna Vrpolje–Slavonski Šama
 C 773
 
 (Magyarbóly–) Beli Manastir–Osijek–Strizivojna Vrpolje
-(22) Bosnien-Herzegowina*
+(22) Bosnien-Herzegowina
 
 C–E 751 (Volinja–) Dobrljin-Bihac–Ripać (–Strmica)
 C–E 771 (Slavonski Šamac–) Bosanski Šamac–Sarajevo–Čapljina (–Metković)
@@ -1469,9 +1469,9 @@ Nusaybin [–Kamishli (Arabische Republik Syrien)]
 C–E 74
 
 Bandirma –Balikesir–Kütahya–Alayunt– Afyon – Konya–Ulukisla
+Izmir–Manisa
 Eskisehir
 Usak–Manisa
-Izmir–Manisa
 
 C–E 97
 
@@ -1529,24 +1529,24 @@ C–E 20
 
 C–E 24
 
-(Zauralie–) Presnogorkovskaya–Kökshetaú–Aqmola–Mointy–Druzhba
+(Zauralie–) Presnogorkovskaya–Kökshetaú–Astana–Mointy–Dostyk
 (–Alashankou)
 
 C–E 30
 
-(Orenburg–) Iletsk I–Kandagachg
+(Orenburg–) Iletsk I–Kandyagash
 
 C–E 50
 
-(Astrakhan–) Aksaraiskaya II–Atyrau–Makat–Kandagach–Arys–Almaty–
-Aqtogay
+(Astrakhan–) Aksaraiskaya II–Atyrau–Makat–Kandyagash–Arys–
+Almaty–Aqtogay
 
 C–E 60
 
-(Salar–) Chengeldy–Arys
+(Salar–) Saryagash–Arys
 
 C–E 592 Beyneu–Shetpe–Aqtau
-C–E 597 Makat–Beyneu (–Kungrad)
+C–E 597 Makat–Beyneu–Oazis (–Kungrad)
 (39) Turkmenistan*
 (40) Usbekistan*
 C–E 60
@@ -1583,17 +1583,16 @@ damit zusammenhängende Einrichtungen. Europäisches Übereink.
 C–E 85
 
 Ventspils
+Liepaja
 
 –Jelgava–Krustpils–Zilupe (–Raz. Posinj)
 
-Liepaja
 C–E 85
 
-Riga–Krustpils
-
 –Daugavpils–Indra (–Bigosovo)
-
+Riga–Krustpils
 (Obeliai–) Eglaine
+
 C–E 75
 
 (Valga–) Lugazi–Rig–Jelgava–Meitene (–Sarkiai)
@@ -1619,19 +1618,6 @@ Anlage II9
 Einrichtungen, die für den internationalen kombinierten
 Verkehr von Bedeutung sind
 A. Wichtige Terminals im internationalen kombinierten Verkehr
-
-9
-
-22
-
-Änderungen wurden anlässlich der 32., 34., 38., 41., 43. und 49. Sitzung der Arbeitsgruppe über den intermodalen Verkehr und die Logistik der Wirtschaftskommission für
-Europa der Vereinten Nationen angenommen. Sie sind für die Vertragsparteien am
-1. Febr. 2001, am 18. Dez. 2001, am 16. April 2004, am 7. April 2005, am 20. Mai 2006
-und am 23. Mai 2009 in Kraft getreten (siehe AS 2008 4913, 2014 649).
-
-Wichtige Linien des internationalen kombinierten0.740.81
-Verkehrs
-
 Österreich
 Linz-Stadthafen
 Graz Süd/Werndorf
@@ -1655,6 +1641,7 @@ Muizen (Mechelen)
 Zeebrugge
 Bosnien und Herzegowina
 Sarajevo
+
 Bulgarien
 Burgas
 Dimitrovgrad Sever
@@ -1673,8 +1660,6 @@ Split
 Zagreb
 Tschechische Republik
 Brno
-23
-
 Lovosice
 Melnik
 Praha Uhříněves
@@ -1686,6 +1671,19 @@ København
 Padborg
 Finnland
 Helsinki-Pasila
+
+9
+
+22
+
+Änderungen wurden anlässlich der 32., 34., 38., 41., 43. und 49. Sitzung der Arbeitsgruppe über den intermodalen Verkehr und die Logistik der Wirtschaftskommission für
+Europa der Vereinten Nationen angenommen. Sie sind für die Vertragsparteien am
+1. Febr. 2001, am 18. Dez. 2001, am 16. April 2004, am 7. April 2005, am 20. Mai 2006
+und am 23. Mai 2009 in Kraft getreten (siehe AS 2008 4913, 2014 649).
+
+Wichtige Linien des internationalen kombinierten Verkehrs und
+damit zusammenhängende Einrichtungen. Europäisches Übereink.
+
 Frankreich
 Avignon-Courtine
 Bordeaux-Bastide
@@ -1720,8 +1718,6 @@ Freiburg (Breisgau) GBF
 Hagen HBF
 Hamburg-Rothenburgsort
 Hamburg-Süd
-
-0.740.81
 Hamburg-Waltershof
 Hamburg-Wilhelmsburg
 Hannover-Linden
@@ -1733,6 +1729,9 @@ Leipzig
 Lübeck HBF
 Ludwigsburg
 Mainz Gustavsburg
+
+0.740.81
+
 Mannheim RBF
 München HBF
 Neuss
@@ -1766,11 +1765,6 @@ Sopron
 Szeged-Kiskundorozsma
 Szolnok
 Záhony
-
-24
-
-Allgemeine Bestimmungen und kombinierter Verkehr
-
 Irland
 Dublin-North Wall
 Italien
@@ -1780,6 +1774,13 @@ Brindisi
 Busto Arsizio
 Livorno
 Milano Greco Pirelli
+
+23
+
+0.740.81
+
+Allgemeine Bestimmungen und kombinierter Verkehr
+
 Milano-Rogoredo
 Modena
 Napoli-Granili
@@ -1792,6 +1793,9 @@ Rivalta Scrivia
 Torino-Orbassano
 Trieste
 Verona-Q.E.
+
+Ulugbek
+
 Kasachstan
 Arys
 Karaganda
@@ -1799,44 +1803,7 @@ Semipalatinsk
 Tura-Tam
 Turkestan
 Zhezkazgan
-Kirgisistan
-Osh
-Lettland
-Riga
-Ventspils
-Liepaja
-Rezekne
-Daugavpils
-Litauen
-Draugystė (Klaipėda)
-Klaipèda
-Paneriai (Vilnius)
-Kaunas
-Šeštokai
 
-Wichtige Linien des internationalen kombinierten Verkehrs und
-damit zusammenhängende Einrichtungen. Europäisches Übereink.
-
-Luxemburg
-Bettembourg
-Usbekistan
-Andijan (North)
-Bukhara-2
-Chukursai
-Margilan
-Sergeli
-Tashkent
-Termez
-Ulugbek
-Niederlande
-Ede
-Rotterdam-Haven
-Rotterdam-Noord
-Venlo
-Norwegen
-Narvik
-Oslo-Alnabru
-Trondheim
 Polen
 Gdánsk
 Gdynía
@@ -1851,6 +1818,43 @@ Swinoujscie
 Szczecin
 Warszawa
 Wroclaw
+
+Kirgisistan
+Osh
+Lettland
+Riga
+Ventspils
+Liepaja
+Rezekne
+Daugavpils
+Litauen
+Draugystė (Klaipėda)
+Klaipèda
+Paneriai (Vilnius)
+Kaunas
+Šeštokai
+Luxemburg
+Bettembourg
+Usbekistan
+Andijan (North)
+Bukhara-2
+Chukursai
+Margilan
+Sergeli
+Tashkent
+Termez
+24
+
+Niederlande
+Ede
+Rotterdam-Haven
+Rotterdam-Noord
+Venlo
+Norwegen
+Narvik
+Oslo-Alnabru
+Trondheim
+
 Portugal
 Alcántara (Lisboa)
 Leixões
@@ -1858,9 +1862,6 @@ Lisboa-Bobadela
 Republik Moldau
 Ungeny
 Chişinău
-
-0.740.81
-
 Rumänien
 Bucuresti
 Constanta
@@ -1872,6 +1873,10 @@ Bazaikha (Krasnoyarsk)
 Blochnaya (Perm)
 Brjansk-Lgovskiy (Brjansk)
 Khabarovsk II
+
+Wichtige Linien des internationalen kombinierten Verkehrs und
+damit zusammenhängende Einrichtungen. Europäisches Übereink.
+
 Kirov-Kotlasskiy (Kirov)
 Kleschtchikha (Novosibirsk)
 Kostarikha (Nizhniy Novgorod)
@@ -1903,11 +1908,6 @@ Bratislava
 Čierna nad Tisou
 Košice
 Žilina
-
-25
-
-0.740.81
-
 Slowenien
 Koper
 Ljubljana
@@ -1918,6 +1918,9 @@ lrún
 Madrid
 Port-Bou
 Tarragona
+
+0.740.81
+
 Valencia (-Silla)
 Schweden
 Göteborg
@@ -1939,11 +1942,6 @@ Mazedonien
 Skopje
 Türkei
 Bandirma
-
-26
-
-Allgemeine Bestimmungen und kombinierter Verkehr
-
 Derince
 Iskenderun
 Istanbul
@@ -1965,6 +1963,9 @@ Birmingham
 Bristol
 Cardiff
 Cleveland
+25
+
+0.740.81
 Coatbridge (Glasgow)
 Glasgow
 Harwich
@@ -1972,6 +1973,11 @@ Holyhead
 Ipswich
 Leeds
 Liverpool-Garston
+
+26
+
+Allgemeine Bestimmungen und kombinierter Verkehr
+
 London-Stratford
 London-Willesden
 Manchester-Trafford Park
@@ -2390,10 +2396,8 @@ Hasan–
 Toumangan
 
 Russische Föderation–
-X
 Demokratische Volksrepublik Korea,
 Kasachstan–China
-X
 
 Druzba
 Alashankou
@@ -2409,6 +2413,11 @@ Kran oder anderem
 Umschlagmittel
 
 X
+
+X
+
+X
+
 X
 X
 
@@ -2539,6 +2548,7 @@ Anlage III11
 
 Technische Merkmale des Netzes wichtiger Linien
 des internationalen kombinierten Verkehrs
+
 Vorbemerkungen
 Die Ausbauwerte sind in der nachstehenden Tabelle zusammengefasst. Die in Spalte A genannten Werte gelten als wichtige Ziele, die im Rahmen der nationalen
 Entwicklungsprogramme für die Eisenbahnen zu erreichen sind. Jede Abweichung
@@ -2735,6 +2745,7 @@ Anlage IV12
 
 Leistungsparameter für Züge und Mindestvorgaben
 für die Infrastruktur
+
 A. Anforderungen für leistungsfähige Dienste des internationalen
 kombinierten Verkehrs
 (1) Um einen durch moderne Produktions- und Güterverteilungsmethoden notwendig werdenden leistungsfähigen und schnellen Verkehrsfluss zu gewährleisten,
@@ -2786,11 +2797,6 @@ d)
 wenn möglich, direkte Züge (d. h., die Unterwegsumstellung von Sendungen
 auf andere Züge ist zu vermeiden oder auf ein Mindestmass zu beschränken);
 
-e)
-
-organisatorische Massnahmen zur Verbesserung des Verkehrsflusses durch
-Einsatz moderner Telekommunikationssysteme.
-
 Änderung wurde anlässlich der 49. Sitzung der Arbeitsgruppe über den intermodalen
 Verkehr und die Logistik der Wirtschaftskommission für Europa der Vereinten Nationen
 angenommen. Sie ist für die Vertragsparteien am 23. Mai 2009 in Kraft getreten (siehe
@@ -2799,8 +2805,12 @@ AS 2014 649).
 39
 
 0.740.81
+e)
 
 Allgemeine Bestimmungen und kombinierter Verkehr
+
+organisatorische Massnahmen zur Verbesserung des Verkehrsflusses durch
+Einsatz moderner Telekommunikationssysteme.
 
 (3) Um die genannten Anforderungen zu erfüllen, sollen die Züge und Infrastruktureinrichtungen eine zufriedenstellende Leistungsfähigkeit besitzen, d. h., sie sollen
 bestimmte Mindestvorgaben erfüllen, die von allen in einer gegebenen Verkehrsverbindung betroffenen Behörden einzuhalten sind.
@@ -3040,7 +3050,7 @@ Litauen
 Luxemburg
 Moldau
 Montenegro*
-Niederlande1*
+Niederlande* a
 Norwegen
 Österreich
 Polen
@@ -3088,14 +3098,6 @@ Ungarn
 4. September
 23. Dezember
 4. Februar
-
-*
-
-a
-
-13
-
-44
 
 Inkrafttreten
 
@@ -3198,11 +3200,16 @@ Inkrafttreten
 2006
 1994
 
-Vorbehalte und Erklärungen.
+* Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
 und englischen Texte können auf der Internetseite der Vereinten Nationen:
 http://untreaty.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+a
 Für das Königreich Europa.
+
+13
+
+44
 
 Eine aktualisierte Fassung des Geltungsbereichs findet sich auf der Internetseite des EDA
 (http://www.eda.admin.ch/vertraege).
