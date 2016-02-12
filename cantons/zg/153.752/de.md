@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "153.752"
 title: "Verfügung über die Delegation der Befugnisse der Sicherheitsdirektion im Bereich des strafrechtlichen Justizvollzugs gegenüber Erwachsenen an den Vollzugs- und Bewährungsdienst (VBD)"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/114810/de"
+version: "2016-02-13"
+source: "https://www.lexfind.ch/tolv/114815/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21087"
 format: "pdf"
 ---
@@ -15,9 +15,8 @@ Kanton Zug
 
 Verfügung über die Delegation der Befugnisse der
 Sicherheitsdirektion im Bereich des strafrechtlichen
-Justizvollzugs gegenüber Erwachsenen an den Vollzugsund Bewährungsdienst
-(VBD)
-Vom 17. Dezember 2010 (Stand 1. Januar 2015)
+Justizvollzugs gegenüber Erwachsenen an den Vollzugsund Bewährungsdienst (VBD) *
+Vom 17. Dezember 2010 (Stand 13. Februar 2016)
 
 Die Sicherheitsdirektion des Kantons Zug,
 gestützt auf §§ 5 und 6 Abs. 2 des Gesetzes über die Organisation der
@@ -50,6 +49,7 @@ Entscheide Gemeinnützige Arbeit bezüglich der Vollzugsdauer
 StGB);
 Erlass der Mahnung sowie Antragstellung beim Gericht auf Umwandlung der Gemeinnützigen Arbeit, bzw. auf Vollstreckung der Busse
 (Art. 39 Abs. 1 StGB und Art. 107 Abs. 3 StGB);
+
 BGS 153.1
 BGS 161.1
 BGS 331.2
@@ -333,9 +333,10 @@ Entscheide bezüglich der Bewilligung von Vollzugsöffnungen
 Entscheide über die Unterbrechung des Vollzugs (Art. 92 StGB);
 
 153.752
-73.
-
-Entscheide, Leistung und Vermittlung der erforderlichen Sozial- und
+72a *Entscheide über Gesuche von Opfern, Angehörigen und Dritten mit
+schutzwürdigem Interesse zu Informationen über den Straf- oder
+Massnahmenvollzug der verurteilten Person (Art. 92a StGB);
+73. Entscheide, Leistung und Vermittlung der erforderlichen Sozial- und
 Fachhilfe (Art. 93 Abs. 1 StGB);
 74. Entscheide und Durchführung der Weisungen (Art. 94 StGB);
 75. * Einholung von Berichten vor dem Entscheid der Anordnung einer Bewährungshilfe oder von Weisungen bei der für die Bewährungshilfe,
@@ -362,19 +363,18 @@ und zum Militärstrafgesetz vom 19. September 2006 (V-StGBMStG)1)
 
 1.
 2.
-3.
 
 1)
 
 Vollzug von Gesamtstrafen und Bezahlung der Vollzugskosten bei Gesamtstrafen (Art. 2 V-StGB-MStG);
 Anteilsmässige Rechnungstellung der Vollzugskosten an die beteiligten Kantone (Art. 3 Abs. 4 V-StGB-MStG);
-Entscheide betreffend Vollzug bzw. Aufschub der Massnahme bei Zusammentreffen von ungleichen therapeutischen Massnahmen
-(Art. 6 Abs. 2 V-StGB-MStG);
 SR 311.01
 
 7
 
 153.752
+3.
+
 4.
 5.
 
@@ -393,6 +393,8 @@ SR 311.01
 
 13.
 
+Entscheide betreffend Vollzug bzw. Aufschub der Massnahme bei Zusammentreffen von ungleichen therapeutischen Massnahmen
+(Art. 6 Abs. 2 V-StGB-MStG);
 Entscheide betreffend Vollzug der Massnahme bei aufgeschobener
 Massnahme (Art. 6 Abs. 3 V-StGB-MStG);
 Entscheide betreffend Verwahrung bzw. Aufschub der Massnahme bei
@@ -427,20 +429,19 @@ Strafprozessordnung vom 5. Oktober 2007 (StPO)1)
 
 1.
 
-2.
-
 1)
 
 8
 
 Bestimmung der Haftanstalt, des Spitals oder der psychiatrischen Klinik im Falle der Anordnung von Sicherheitshaft (Art. 234 i.V.m.
 Art. 440 Abs. 1 StPO);
-Zustimmung zum vorzeitigen Massnahmenvollzug (Art. 236 Abs. 3
-StPO i.V.m. § 119 GOG);
-
 SR 312.0
 
 153.752
+2.
+
+Zustimmung zum vorzeitigen Massnahmenvollzug (Art. 236 Abs. 3
+StPO i.V.m. § 119 GOG);
 3. * Durchführung und Überwachung von Ersatzmassnahmen, welche das
 Gericht an Stelle der Untersuchungs- oder der Sicherheitshaft anordnet (Art. 237 Abs. 2 und 3 StPO);
 4.
@@ -464,7 +465,7 @@ StPO);
 Ziff. 4
 
 d) Befugnisse gestützt auf die Verordnung über das Strafregister
-vom 29. September 2006 (VOSTRA-Verordnung)1)
+vom 29. September 2006 (VOSTRA-Verordnung)2)
 
 1
 
@@ -472,7 +473,7 @@ vom 29. September 2006 (VOSTRA-Verordnung)1)
 2.
 3.
 
-1)
+2)
 
 Eintragungen von Vollzugsentscheiden (Art. 6 Bst. a. Ziffer 1 VOSTRA-Verordnung);
 Datenbearbeitungsrechte gemäss Anhänge 2 bzw. 3 (Art. 10 Abs. 2
@@ -536,77 +537,148 @@ GS 28, 955
 Beschluss
 17.12.2010
 25.04.2012
-18.12.2014
-18.12.2014
-18.12.2014
-18.12.2014
-18.12.2014
-18.12.2014
-18.12.2014
-18.12.2014
-18.12.2014
-18.12.2014
-18.12.2014
 
 Inkrafttreten
 01.01.2011
 01.06.2012
+
+18.12.2014
+
 01.01.2015
+
+18.12.2014
+
 01.01.2015
+
+18.12.2014
+
 01.01.2015
+
+18.12.2014
+
 01.01.2015
+
+18.12.2014
+
 01.01.2015
+
+18.12.2014
+
 01.01.2015
+
+18.12.2014
+
 01.01.2015
+
+18.12.2014
+
 01.01.2015
+
+18.12.2014
+
 01.01.2015
+
+18.12.2014
+
 01.01.2015
+
+18.12.2014
+
 01.01.2015
+
+09.02.2016
+09.02.2016
+
+13.02.2016
+13.02.2016
 
 Element
 Erlass
-Ziff. 3 Abs. 1, 3.
-Ziff. 1 Abs. 1, 50a
-Ziff. 1 Abs. 1, 50b
-Ziff. 1 Abs. 1, 50c
-Ziff. 1 Abs. 1, 50d
-Ziff. 1 Abs. 1, 50e
-Ziff. 1 Abs. 1, 50f
-Ziff. 1 Abs. 1, 50g
-Ziff. 1 Abs. 1, 50h
-Ziff. 1 Abs. 1, 50i
-Ziff. 1 Abs. 1, 75.
-Ziff. 1 Abs. 1, 78a
+Ziff. 3 Abs.
+1, 3.
+Ziff. 1 Abs.
+1, 50a
+Ziff. 1 Abs.
+1, 50b
+Ziff. 1 Abs.
+1, 50c
+Ziff. 1 Abs.
+1, 50d
+Ziff. 1 Abs.
+1, 50e
+Ziff. 1 Abs.
+1, 50f
+Ziff. 1 Abs.
+1, 50g
+Ziff. 1 Abs.
+1, 50h
+Ziff. 1 Abs.
+1, 50i
+Ziff. 1 Abs.
+1, 75.
+Ziff. 1 Abs.
+1, 78a
+Erlasstitel
+Ziff. 1 Abs.
+1, 72a
 
 Änderung
 Erstfassung
 geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-eingefügt
 
 GS Fundstelle
 GS 30, 817
 GS 31, 477
+
+eingefügt
+
 GS 2014/074
+
+eingefügt
+
 GS 2014/074
+
+eingefügt
+
 GS 2014/074
+
+eingefügt
+
 GS 2014/074
+
+eingefügt
+
 GS 2014/074
+
+eingefügt
+
 GS 2014/074
+
+eingefügt
+
 GS 2014/074
+
+eingefügt
+
 GS 2014/074
+
+eingefügt
+
 GS 2014/074
+
+geändert
+
 GS 2014/074
+
+eingefügt
+
 GS 2014/074
+
+geändert
+eingefügt
+
+GS 2016/005
+GS 2016/005
 
 11
 
@@ -615,6 +687,7 @@ GS 2014/074
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+Erlasstitel
 Ziff. 1 Abs. 1, 50a
 Ziff. 1 Abs. 1, 50b
 Ziff. 1 Abs. 1, 50c
@@ -624,6 +697,7 @@ Ziff. 1 Abs. 1, 50f
 Ziff. 1 Abs. 1, 50g
 Ziff. 1 Abs. 1, 50h
 Ziff. 1 Abs. 1, 50i
+Ziff. 1 Abs. 1, 72a
 Ziff. 1 Abs. 1, 75.
 Ziff. 1 Abs. 1, 78a
 Ziff. 3 Abs. 1, 3.
@@ -632,6 +706,7 @@ Ziff. 3 Abs. 1, 3.
 
 Beschluss
 17.12.2010
+09.02.2016
 18.12.2014
 18.12.2014
 18.12.2014
@@ -641,12 +716,14 @@ Beschluss
 18.12.2014
 18.12.2014
 18.12.2014
+09.02.2016
 18.12.2014
 18.12.2014
 25.04.2012
 
 Inkrafttreten
 01.01.2011
+13.02.2016
 01.01.2015
 01.01.2015
 01.01.2015
@@ -656,12 +733,15 @@ Inkrafttreten
 01.01.2015
 01.01.2015
 01.01.2015
+13.02.2016
 01.01.2015
 01.01.2015
 01.06.2012
 
 Änderung
 Erstfassung
+geändert
+eingefügt
 eingefügt
 eingefügt
 eingefügt
@@ -677,6 +757,7 @@ geändert
 
 GS Fundstelle
 GS 30, 817
+GS 2016/005
 GS 2014/074
 GS 2014/074
 GS 2014/074
@@ -686,6 +767,7 @@ GS 2014/074
 GS 2014/074
 GS 2014/074
 GS 2014/074
+GS 2016/005
 GS 2014/074
 GS 2014/074
 GS 31, 477
