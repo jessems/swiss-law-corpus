@@ -5,549 +5,339 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/150"
 title: "Verordnung vom 1. März 2006 über die militärische Schifffahrt (VMSch)"
 short: "VMSch"
 lang: "de"
-version: "2006-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/150/20060401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-150-20060401-de-pdf-a.pdf"
-format: "pdf"
+version: "2016-02-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/150/20160215/de/xml/fedlex-data-admin-ch-eli-cc-2006-150-20160215-de-xml-1.xml"
+format: "akn"
 ---
 
-Verordnung
-über die militärische Schifffahrt
-
 510.755
+
+Verordnung<br>über die militärische Schifffahrt
 
 (VMSch)
-vom 1. März 2006 (Stand am 21. März 2006)
+
+vom 1. März 2006 (Stand am 15. Februar 2016)
 
 Der Schweizerische Bundesrat,
-gestützt auf die Artikel 27 Absatz 4 und 56 Absatz 1 des Bundesgesetzes vom
-3. Oktober 19751 über die Binnenschifffahrt (BSG)
-und Artikel 150 Absatz 1 des Militärgesetzes vom 3. Februar 19952,
+
+gestützt auf die Artikel 27 Absatz 4 und 56 Absatz 1 des Bundesgesetzes vom <br>3. Oktober 1975[^1] über die Binnenschifffahrt (BSG) <br>und Artikel 150 Absatz 1 des Militärgesetzes vom 3. Februar 1995[^2],
+
 verordnet:
 
-1. Abschnitt: Allgemeine Bestimmungen
-Art. 1
+# 1. Abschnitt: Allgemeine Bestimmungen
 
-Gegenstand
+###### Art. 1 Gegenstand
 
-Diese Verordnung regelt für die militärische Schifffahrt die Ausnahmen von den
-zivilen Verkehrsregeln, insbesondere die Zulassung der Militärschiffe, die Ausbildung und Zulassung ihrer Führerinnen und Führer sowie die besonderen Verkehrsmassnahmen.
-Art. 2
+Diese Verordnung regelt für die militärische Schifffahrt die Ausnahmen von den zivilen Verkehrsregeln, insbesondere die Zulassung der Militärschiffe, die Ausbildung und Zulassung ihrer Führerinnen und Führer sowie die besonderen Verkehrsmassnahmen.
 
-Geltungsbereich
+###### Art. 2 Geltungsbereich
 
-1 Diese Verordnung gilt für den Einsatz von Militärschiffen, militärischen Amphi-
+<sup>1</sup> Diese Verordnung gilt für den Einsatz von Militärschiffen, militärischen Amphibienfahrzeugen und anderen schwimm- und tauchfähigen militärischen Mitteln im Rahmen von dienstlichen, vor- und ausserdienstlichen militärischen Tätigkeiten auf öffentlichen Gewässern innerhalb der Landesgrenzen oder des schweizerischen Vollzugsbereichs.
 
-bienfahrzeugen und anderen schwimm- und tauchfähigen militärischen Mitteln im
-Rahmen von dienstlichen, vor- und ausserdienstlichen militärischen Tätigkeiten auf
-öffentlichen Gewässern innerhalb der Landesgrenzen oder des schweizerischen
-Vollzugsbereichs.
-2 Im Übrigen gelten die Vorschriften über die zivile Schifffahrt.
+<sup>2</sup> Im Übrigen gelten die Vorschriften über die zivile Schifffahrt.
 
-Art. 3
-
-Begriffe
+###### Art. 3 Begriffe
 
 In dieser Verordnung gelten als:
-a.
 
-Militärschiffe: Schiffe, die für die Armee gekauft, gemietet oder requiriert
-werden;
+- a.[^3] Militärschiffe: Schiffe, die für die Armee gekauft, gemietet, geleast, geliehen oder requiriert werden;
+- b. Militärische Schiffsführer und -führerinnen: Personen, die im Besitz eines militärischen Schiffsführerausweises sind und diesen im Rahmen einer dienstlichen oder ausserdienstlichen militärischen Tätigkeit verwenden;
+- c.[^4] ziviler Schiffsführerausweis: der kantonale oder der eidgenössische Schiffsführerausweis.
 
-b.
+###### Art. 4 Zuständigkeit
 
-Militärische Schiffsführer und -führerinnen: Personen, die im Besitz eines
-militärischen Schiffsführerausweises sind und diesen im Rahmen einer
-dienstlichen oder ausserdienstlichen militärischen Tätigkeit verwenden.
+<sup>1</sup>
 
-AS 2006 857
-1
-SR 747.201
-2
-SR 510.10
+Das Strassenverkehrs- und Schifffahrtsamt der Armee (SVSAA) ist zuständig für:
 
-1
+- a. die Überwachung der Anwendung dieser Verordnung im Departement für Verteidigung Bevölkerungsschutz und Sport (VBS);
+- b. die Typengenehmigung, Zulassung und periodische Prüfung der Militärschiffe;
+- c.[^5] die Zulassung der militärischen Schiffsführer und Schiffsführerinnen sowie der militärischen Prüfungsexperten und Prüfungsexpertinnen;
+- d.[^6] die Erteilung und den Entzug der militärischen Schiffs-, Schiffsführer- und Prüfungsexpertenausweise;
+- e. die Vertretung des VBS als Schifffahrtsamt bei der Vereinigung der Schifffahrtsämter und beim Bundesamt für Verkehr (BAV);
+- f.[^7] die Ausstellung der amtlichen Radarpatente und Radarfahrberechtigungen.
 
-510.755
-Art. 4
+<sup>2</sup>
 
-Organisation und Verwaltung
+Der militärische Lehrverband Genie/Rettung ist zuständig für:[^8]
 
-Zuständigkeit
+- a. die Aus- und Weiterbildung der militärischen Schiffsführer und Schiffsführerinnen;
+- b.[^9] die Bereitstellung des für die Ausbildung und Prüfung erforderlichen Fachpersonals sowie der Prüfungsexperten und Prüfungsexpertinnen nach den Vorgaben des SVSAA;
+- c. die Fachberatung und Kontrolle im Rahmen der vor- und ausserdienstlichen militärischen Tätigkeiten.
 
-1 Das Strassenverkehrs- und Schifffahrtsamt der Armee (SVSAA) ist zuständig für:
+<sup>3</sup>
 
-a.
+Die Logistikbasis der Armee (LBA) ist zuständig für:
 
-die Überwachung der Anwendung dieser Verordnung im Departement für
-Verteidigung Bevölkerungsschutz und Sport (VBS);
+- a. die Einsatzbereitschaft und Betriebssicherheit der Militärschiffe;
+- b. die periodische Nachprüfung der Militärschiffe nach den Vorgaben des SVSAA.
 
-b.
+<sup>4</sup>
 
-die Typengenehmigung, Zulassung und periodische Prüfung der Militärschiffe;
+Die armasuisse ist zuständig für:
 
-c.
+- a. die Beschaffung der Militärschiffe;
+- b. die Beratung der militärischen Stellen in fachtechnischen Fragen.
 
-die Zulassung der militärischen Schiffsführer und Schiffsführerinnen sowie
-der militärischen Schiffsexperten und Schiffsexpertinnen;
+<sup>5</sup> Der verantwortliche Truppenkommandant stellt die Durchsetzung dieser Verordnung und der zivilen Vorschriften im Rahmen der dienstlichen militärischen Tätigkeiten sicher.
 
-d.
+<sup>5bis</sup> Der verantwortliche Verband stellt die Umsetzung dieser Verordnung und der zivilen Vorschriften im Rahmen der vor- und ausserdienstlichen militärischen Tätigkeiten sicher.[^10]
 
-die Erteilung und den Entzug der militärischen Schiffs-, Schiffsführer- und
-Schiffsexpertenausweise;
+<sup>6</sup>
 
-e.
+Die Militärpolizei sorgt für die Sicherheit in der militärischen Schifffahrt. Sie ist insbesondere zuständig für:
 
-die Vertretung des VBS als Schifffahrtsamt bei der Vereinigung der Schifffahrtsämter und beim Bundesamt für Verkehr (BAV).
+- a. die Durchführung von verkehrspolizeilichen Kontrollen;
+- b. die Tatbestandaufnahme bei Schiffsunfällen.
 
-2 Der militärische Lehrverband Genie und Rettung ist zuständig für:
+# 2. Abschnitt: Militärschiffe
 
-a.
+###### Art. 5 Typengenehmigung
 
-die Aus- und Weiterbildung der militärischen Schiffsführer und Schiffsführerinnen;
+Bau und Ausrüstung von Militärschiffen können von den zivilen Vorschriften abweichen, wenn die militärische Tätigkeit dies erfordert. In diesen Fällen erteilt das SVSAA die Typengenehmigung im Einvernehmen mit dem BAV.
 
-b.
+###### Art. 6 Immatrikulation
 
-die Bereitstellung des für die Ausbildung und Prüfung erforderlichen Fachpersonals sowie der Schiffsexperten und Schiffsexpertinnen nach den Vorgaben des SVSAA;
+<sup>1</sup> Das SVSAA immatrikuliert die Militärschiffe und stattet sie mit einem militärischen Schiffsausweis und militärischen Kontrollschildern aus.
 
-c.
+<sup>2</sup>
 
-die Fachberatung und Kontrolle im Rahmen der vor- und ausserdienstlichen
-militärischen Tätigkeiten.
+Nicht immatrikuliert werden müssen:
 
-3 Die Logistikbasis der Armee (LBA) ist zuständig für:
+- a. Fähren;
+- b. selbstfahrende Brückenteile;
+- c. Rammengeräte auf Schwimmplattformen;
+- d.[^11] durch einen Motor angetriebene Wasserfahrzeuge, die eine oder mehrere Personen, die mit Tauchgeräten ausgerüstet sind, unter der Wasseroberfläche nach sich ziehen (Tauchscooter).
 
-a.
+###### Art. 7 Ausweis
 
-die Einsatzbereitschaft und Betriebssicherheit der Militärschiffe;
+<sup>1</sup> Das SVSAA kann aus logistischen Gründen auf den Eintrag der Motorennummer im Schiffsausweis verzichten.
 
-b.
+<sup>1bis</sup> Übersetzboote werden ohne Schiffsausweise eingesetzt. Ihre Schiffsausweise werden im zuständigen Armeelogistikcenter aufbewahrt.[^12]
 
-die periodische Nachprüfung der Militärschiffe nach den Vorgaben des
-SVSAA.
+<sup>2</sup> Die zulässige Ladung der Militärschiffe wird als Ladegewicht oder Personenzahl festgelegt. Eine Person einschliesslich Ausrüstung wird einem Ladegewicht von 100 kg gleichgesetzt.
 
-4 Die armasuisse ist zuständig für:
+###### Art. 8 Lichterführung
 
-a.
+<sup>1</sup> Militärschiffe führen Steuer-, Markier- und Blinklichter, mindestens jedoch ein helles, von allen Seiten sichtbares Licht. Die Lichter müssen nicht fest angebracht sein.
 
-die Beschaffung der Militärschiffe;
+<sup>2</sup> Absatz 1 gilt auch für Fähren, selbstfahrende Brückenteile und ähnliche Schwimmobjekte.
 
-b.
+###### Art. 9 Verwendung
 
-die Beratung der militärischen Stellen in fachtechnischen Fragen.
+<sup>1</sup> Militärschiffe dürfen nicht für private Fahrten verwendet werden.
 
-5 Der verantwortliche Truppenkommandant stellt die Durchsetzung dieser Verord-
+<sup>2</sup>
 
-nung und der zivilen Vorschriften im Rahmen der dienstlichen militärischen Tätigkeiten sicher.
-6 Die Militärpolizei sorgt für die Sicherheit in der militärischen Schifffahrt. Sie ist
+In Militärschiffen dürfen keine Zivilpersonen mitgeführt werden. Ausgenommen sind Zivilpersonen, die:
 
-insbesondere zuständig für:
+- a. bei einer militärischen Übung, einer dienstlichen Verrichtung der Truppe oder bei ausserdienstlichen militärischen Veranstaltungen mitwirken;
+- b. als Besucher oder Besucherinnen bei militärischen Übungen, Besuchstagen, Fahnen- oder Standartenübergaben, Beförderungsfeiern oder ausserdienstlichen militärischen Veranstaltungen transportiert werden müssen;
+- c. an organisierten militärischen Führungen teilnehmen oder im Rahmen von bewilligten Truppeneinsätzen nach der Verordnung vom 21. August 2013[^13] über die Unterstützung ziviler oder ausserdienstlicher Tätigkeiten mit militärischen Mitteln transportiert werden müssen;
+- d. aus anderen dienstlichen oder militärischen Gründen mitfahren müssen;
+- e. in Notfällen oder zur Hilfeleistung mitgeführt werden.[^14]
 
-2
+# 3. Abschnitt: Führen von Militärschiffen
 
-a.
+###### Art. 10 Ausbildung
 
-die Durchführung von verkehrspolizeilichen Kontrollen;
+<sup>1</sup> Angehörige der Armee und Jungpontoniere, die zum Führen von Militärschiffen vorgesehen sind, werden in militärischen Schulen und Kursen beziehungsweise in Kursen der vordienstlichen militärischen Tätigkeit zum militärischen Schiffsführer oder zur militärischen Schiffsführerin ausgebildet.
 
-b.
+<sup>2</sup> Der Fahrunterricht wird von Fachpersonal erteilt. Er kann teilweise kollektiv erfolgen.
 
-die Tatbestandaufnahme bei Schiffsunfällen.
+###### Art. 11 Prüfung
 
-Militärische Schifffahrt
+<sup>1</sup> Die militärischen Führerprüfungen werden von militärischen Prüfungsexperten und Prüfungsexpertinnen abgenommen.[^15]
 
-510.755
+<sup>2</sup> Für die Prüfungen gilt die zivile Prüfungsordnung. Besondere technische Belange der Militärschiffe werden in die Prüfung einbezogen.
 
-2. Abschnitt: Militärschiffe
-Art. 5
+###### Art. 12[^16] Ausweis
 
-Typengenehmigung
+<sup>1</sup> Wer im Militärdienst oder während der ausserdienstlichen militärischen Tätigkeit Militärschiffe führt, benötigt einen militärischen Schiffsführerausweis.
 
-Bau und Ausrüstung von Militärschiffen können von den zivilen Vorschriften
-abweichen, wenn die militärische Tätigkeit dies erfordert. In diesen Fällen erteilt das
-SVSAA die Typengenehmigung im Einvernehmen mit dem BAV.
-Art. 6
+<sup>2</sup> Angehörige der Armee erhalten den militärischen Schiffsführerausweis, wenn sie die Prüfung bestanden haben und die körperlichen, geistigen und militärischen Voraussetzungen zum sicheren Führen eines Schiffes erfüllen.
 
-Immatrikulation
+<sup>3</sup> Keinen militärischen Schiffsführerausweis benötigen das militärische Personal sowie Fachlehrer und Fachlehrerinnen, wenn sie im Militärdienst oder während der ausserdienstlichen militärischen Tätigkeit Militärschiffe mit einem zivilen Schiffsführerausweis der entsprechenden Ausweiskategorie führen.
 
-1 Das SVSAA immatrikuliert die Militärschiffe und stattet sie mit einem militäri-
+<sup>4</sup> Personen, denen der zivile Schiffsführerausweis entzogen wurde, dürfen im Militärdienst oder während der ausserdienstlichen militärischen Tätigkeit keine Schiffe führen.
 
-schen Schiffsausweis und militärischen Kontrollschildern aus.
-2 Nicht immatrikuliert werden müssen:
+<sup>5</sup> Für Angehörige der Polizei genügt für ihre dienstliche Tätigkeit der kantonale Führerausweis der entsprechenden Kategorie. Die Fahrberechtigung wird nach Abschluss der ergänzenden Ausbildung durch das Kommando des Lehrverbandes Genie/Rettung auf eine Dauer von fünf Jahren erteilt.
 
-a.
+###### Art. 13 Kategorien
 
-Fähren;
+<sup>1</sup>
 
-b.
+Der militärische Schiffsführerausweis wird für folgende Kategorien ausgestellt:
 
-selbstfahrende Brückenteile;
+- a. Kategorie I: Schiffe mit Aussenbordmotoren;
+- b. Kategorie II: Schiffe bis 15 m Länge mit eingebauten Motoren;
+- c. Kategorie III: Schiffe über 15 m Länge mit eingebauten Motoren;
+- d. Kategorie IV: Geniefähren;
+- e. Kategorie V: Schiffe besonderer Bauart;
+- f.[^17] …
 
-c.
+<sup>1bis</sup> Das Führen von Schiffen unter Radarnavigation setzt ein amtliches Radarpatent voraus. Dieses wird als zusätzliche Ausweiskategorie VI ausgestellt.[^18]
 
-Rammengeräte auf Schwimmplattformen.
+<sup>2</sup> Das SVSAA kann die Kategorien unterteilen und die Fahrberechtigung auf bestimmte Schiffstypen erweitern oder einschränken.
 
-Art. 7
+###### Art. 14 Auflagen und Beschränkungen; Ausweisentzug
 
-Ausweis
+<sup>1</sup> Das SVSAA verfügt allfällige Auflagen und Beschränkungen.
 
-1 Das SVSAA kann aus logistischen Gründen auf den Eintrag der Motorennummer
+<sup>2</sup>
 
-im Schiffsausweis verzichten.
-2 Die zulässige Ladung der Militärschiffe wird als Ladegewicht oder Personenzahl
+Es entzieht dem oder der Angehörigen der Armee den militärischen Schiffsführerausweis, wenn:
 
-festgelegt. Eine Person einschliesslich Ausrüstung wird einem Ladegewicht von
-100 kg gleichgesetzt.
-Art. 8
+- a. ein Entzugsgrund nach den Artikeln 19–21 BSG vorliegt;
+- b. ihm oder ihr die militärische Fahrberechtigung nach Artikel 38 der Verordnung vom 11. Februar 2004[^19] über den militärischen Strassenverkehr entzogen wurde;
+- c. er oder sie den Anforderungen als militärischer Schiffsführer oder militärische Schiffsführerin nicht mehr genügt;
+- d. er oder sie die militärischen Vorschriften bezüglich Alkohol- oder Betäubungsmittelkonsum missachtet;
+- e. er oder sie die Anforderungen und Voraussetzungen zur Erteilung des zivilen oder des militärischen Schiffsführerausweises nicht mehr erfüllt;
+- f. er oder sie den medizinischen Anforderungen nicht mehr genügt.[^20]
 
-Lichterführung
+<sup>3</sup> Der militärische Schiffsführerausweis wird für alle Kategorien entzogen. Gegen den Entzug des militärischen Schiffsführerausweises kann Dienstbeschwerde geführt werden.[^21]
 
-1 Militärschiffe
+###### Art. 15 Kantonale Ausweise
 
-führen Steuer-, Markier- und Blinklichter, mindestens jedoch ein
-helles, von allen Seiten sichtbares Licht. Die Lichter müssen nicht fest angebracht sein.
-2 Absatz 1 gilt auch für Fähren, selbstfahrende Brückenteile und ähnliche Schwimm-
+<sup>1</sup> Auf Gesuch hin stellt der Wohnsitzkanton dem Inhaber oder der Inhaberin eines militärischen Schiffsführerausweises den entsprechenden kantonalen Ausweis aus, sofern alle Voraussetzungen erfüllt sind.
 
-objekte.
-Art. 9
+<sup>2</sup> Für die vor- und ausserdienstliche militärische Tätigkeit kann der Inhaber oder die Inhaberin eines kantonalen Schiffsführerausweises der Kategorie A das Gesuch um Erteilung eines entsprechenden militärischen Schiffsführerausweises an das Kommando des Lehrverbandes Genie/Rettung stellen. Dieses kann eine ergänzende Ausbildung anordnen.[^22]
 
-Verwendung
+###### Art. 16[^23] Prüfungsexperten und Prüfungsexpertinnen
 
-1 Militärschiffe dürfen nicht für private Fahrten verwendet werden.
-2 Zivilpersonen dürfen in Militärschiffen mitgeführt werden:
+<sup>1</sup> Voraussetzung für die Erteilung des militärischen Prüfungsexpertenausweises ist der Besitz eines eidgenössischen Schiffsführerausweises.
 
-3
+<sup>2</sup> Das SVSAA erlässt im Einvernehmen mit dem BAV Weisungen für die Aus- und Weiterbildung sowie die Prüfung der militärischen Prüfungsexperten und Prüfungsexpertinnen.
 
-a.
+# 4. Abschnitt: Verkehrsmassnahmen
 
-im Rahmen einer militärischen Tätigkeit, die ihre Mitwirkung erfordert;
+###### Art. 17 Ausnahmen von zivilen Vorschriften
 
-b.
+<sup>1</sup> Für militärische Zwecke kann das SVSAA im Einvernehmen mit der zuständigen Behörde und dem BAV Ausnahmen von zivilen Verboten und Beschränkungen verfügen.
 
-als Gäste bei militärischen Tätigkeiten;
+<sup>2</sup> Dauernde Ausnahmen von zivilen Fahrverboten und Verkehrseinschränkungen werden mit dem Zusatzsignal «Militärische Schifffahrt gestattet» gemäss Anhang signalisiert.
 
-c.
+<sup>3</sup> Wenn es die militärischen Bedürfnisse erfordern, kann der verantwortliche Truppenkommandant bei Übungen vorübergehende Ausnahmen von zivilen Vorschriften über die Lichterführung, die Höchstgeschwindigkeit und das Befahren der Uferzonen anordnen. Er holt vorgängig das Einverständnis der zuständigen Behörden ein.
 
-im Rahmen von Truppeneinsätzen, die gemäss der Verordnung vom 8. Dezember 19973 über den Einsatz militärischer Mittel für zivile und ausserdienstliche Tätigkeiten (VEMZ) bewilligt wurden;
+###### Art. 18 Sicherheitsmassnahmen
 
-d.
+Könnten bei militärischen Übungen auf dem Wasser oder in der Uferzone Unbeteiligte gefährdet werden, so informiert der verantwortliche Truppenkommandant die zuständige Behörde. Er erlässt die notwendigen Auflagen und Sicherheitsmassnahmen, insbesondere sperrt er den Gefahrenbereich und warnt die Unbeteiligten.
 
-in Notfällen oder zur Hilfeleistung.
+###### Art. 19 Signalisation
 
-SR 510.212
+<sup>1</sup> Die Signale sind nachts zu beleuchten, wenn zivile Schifffahrt nicht ausgeschlossen werden kann.
 
-3
+<sup>2</sup> Schiessübungen ab Schiff werden tags mit rot-weissen Flaggen oder Ballonen und nachts mit drei roten Lampen in Dreiecksform angezeigt.
 
-510.755
+###### Art. 20 Anordnung durch zivile Behörden
 
-Organisation und Verwaltung
+Sind Verkehrsmassnahmen erforderlich, für die eine zivile Behörde zuständig ist, so ist das Gesuch um Anordnung der Massnahmen auf dem Dienstweg über das SVSAA an diese Behörde zu richten.
 
-3. Abschnitt: Führen von Militärschiffen
-Art. 10
+###### Art. 21 Beschwerdeführung durch das VBS
 
-Ausbildung
+Soweit gegen kantonale Verfügungen über Verkehrsmassnahmen, welche militärische Interessen tangieren, die Beschwerde zulässig ist, ist das VBS für die Beschwerdeführung zuständig.
 
-1 Angehörige der Armee und Jungpontoniere, die zum Führen von Militärschiffen
+# 5. Abschnitt: Vor- und ausserdienstliche militärische Tätigkeit
 
-vorgesehen sind, werden in militärischen Schulen und Kursen beziehungsweise in
-Kursen der vordienstlichen militärischen Tätigkeit zum militärischen Schiffsführer
-oder zur militärischen Schiffsführerin ausgebildet.
-2 Der
+###### Art. 22
 
-Fahrunterricht wird von Fachpersonal erteilt. Er kann teilweise kollektiv
-erfolgen.
-Art. 11
+<sup>1</sup> Die Armee kann anerkannte Pontonier-, Wasserfahr- und nautische Vereine mit militärischem Material unterstützen, soweit dieses der vor- und ausserdienstlichen militärischen Tätigkeit dient.
 
-Prüfung
+<sup>2</sup> Die Abgabe des Materials erfolgt gemäss VEMZ. Militärschiffe bleiben militärisch immatrikuliert.
 
-1 Die militärischen Führerprüfungen werden von militärischen Schiffsexperten und
+<sup>3</sup> Die Benutzer haften für Schäden gemäss VEMZ und müssen für die ausserdienstliche Verwendung eine Haftpflichtversicherung abschliessen.
 
-Schiffsexpertinnen abgenommen.
-2 Für die Prüfungen gilt die zivile Prüfungsordnung. Besondere technische Belange
+<sup>4</sup> Es gelten die Vorschriften über die zivile Schifffahrt.
 
-der Militärschiffe werden in die Prüfung einbezogen.
-Art. 12
+<sup>5</sup> Für Wettkämpfe und Vorführungen, die den Charakter einer nautischen Veranstaltung haben, ist eine Bewilligung der zuständigen zivilen Behörde einzuholen.
 
-Ausweis
+# 6. Abschnitt: Miete und Requisition ziviler Schiffe
 
-1 Wer im Rahmen einer dienstlichen oder ausserdienstlichen militärischen Tätigkeit
+###### Art. 23 Miete ziviler Schiffe durch die Armee
 
-Militärschiffe führt, benötigt einen militärischen Schiffsführerausweis.
-2 Angehörige
+<sup>1</sup> Die LBA mietet die zivilen Schiffe.
 
-der Armee erhalten den militärischen Schiffsführerausweis nach
-bestandener Prüfung und bei Erfüllung der medizinischen und charakterlichen
-Voraussetzungen.
+<sup>2</sup> Die gemieteten zivilen Schiffe bleiben kantonal immatrikuliert und werden zusätzlich militärisch gekennzeichnet.
 
-3 Personen, denen der zivile Schiffsführerausweis entzogen wurde, dürfen im Mili-
+<sup>3</sup> Bezüglich Haftung, Gebrauch und Entschädigung gelten die Bestimmungen des Mietvertrags.
 
-tärdienst keine Schiffe führen.
-Art. 13
+###### Art. 24 Requisition ziviler Schiffe durch die Armee
 
-Kategorien
+<sup>1</sup> Die requirierten zivilen Schiffe bleiben kantonal immatrikuliert und werden zusätzlich militärisch gekennzeichnet.
 
-1 Der militärische Schiffsführerausweis wird für folgende Kategorien ausgestellt:
+<sup>2</sup> Übernahme, Einsatz, Rückgabe und Entschädigung richten sich nach der Requisitionsverfügung.
 
-a.
+<sup>3</sup> Der Führungsstab der Armee erteilt die Bewilligung zur Requisition. Die LBA erlässt die Requisitionsverfügung.
 
-Kategorie I:
+# 7. Abschnitt: Unfälle und Schadenfälle
 
-Schiffe mit Aussenbordmotoren;
+###### Art. 25
 
-b.
+<sup>1</sup> Der verantwortliche Truppenkommandant sorgt für die Meldung von Schiffsunfällen und Schadenfällen.
 
-Kategorie II:
+<sup>2</sup> Das Schadenzentrum VBS ist zuständig für die Schadenregulierung und den erstinstanzlichen Entscheid über Rückgriff und Schadensbeteiligungen. Im Übrigen gelten die Artikel 80, 81, 83, 85 und 87 der Verordnung vom 11. Februar 2004[^24] über den militärischen Strassenverkehr sinngemäss.[^25]
 
-Schiffe bis 15 m Länge mit eingebauten Motoren;
+# 8. Abschnitt: Straf- und Schlussbestimmungen
 
-c.
+###### Art. 26 Strafbestimmung
 
-Kategorie III:
+Es gelten die Strafbestimmungen des BSG oder des Militärstrafrechts. In leichten Fällen erfolgt eine Bestrafung gemäss der Disziplinarordnung des Militärstrafrechts.
 
-Schiffe über 15 m Länge mit eingebauten Motoren;
+###### Art. 27 Aufhebung bisherigen Rechts
 
-d.
+Die Verordnung vom 29. November 1995[^26] über den militärischen Schiffsverkehr wird aufgehoben.
 
-Kategorie IV:
+###### Art. 28 Übergangsbestimmungen
 
-Geniefähren;
+<sup>1</sup> Militärschlauchboote, die vor dem 1. Januar 2001 beschafft wurden, müssen nicht immatrikuliert sein.
 
-e.
+<sup>2</sup> Militärschiffe mit Aussenbordmotor, Fähren, selbstfahrende Brückenteile und ähnliche Schwimmobjekte, die vor dem 1. Januar 2004 beschafft wurden, müssen nicht mit den Sichtzeichen nach der Binnenschifffahrtsverordnung vom 8. November 1978[^27] ausgerüstet sein. Die Sicherheit und Sichtbarkeit wird mit den militärischen Ersatzlichtern sichergestellt.
 
-Kategorie V:
+###### Art. 28a[^28] Übergangsbestimmungen zur Änderung vom 13. Januar 2016
 
-Schiffe besonderer Bauart;
+<sup>1</sup> Den Schiffsführerinnen und Schiffsführern, die seit dem 1. Januar 1995 eine Radarausbildung erfolgreich abgeschlossen haben, stellt das SVSAA auf Gesuch hin ein amtliches Radarpatent aus.
 
-f.
+<sup>2</sup> Bei Schiffen der Armee, die im Radarbetrieb verkehren, kann der Radarist oder die Radaristin diese Schiffe bis zum 31. Dezember 2018 ohne amtliches Radarpatent oder amtliche Radarberechtigung führen.
 
-Kategorie VI:
-
-Schiffe mit Radarnavigation.
-
-2 Das
-
-SVSAA kann die Kategorien unterteilen und die Fahrberechtigung auf
-bestimmte Schiffstypen erweitern oder einschränken.
-
-4
-
-Militärische Schifffahrt
-
-Art. 14
-
-510.755
-
-Auflagen und Beschränkungen; Ausweisentzug
-
-1 Das SVSAA verfügt allfällige Auflagen und Beschränkungen.
-2 Es
-
-entzieht den militärischen Schiffsführerausweis aus den Entzugsgründen
-gemäss BSG.
-
-3 Der militärische Schiffsführerausweis wird dauernd entzogen. Eine Wiederertei-
-
-lung ist ausgeschlossen. Gegen den Entzug kann Dienstbeschwerde geführt werden.
-Art. 15
-
-Kantonale Ausweise
-
-1 Auf Gesuch hin stellt der Wohnsitzkanton dem Inhaber oder der Inhaberin eines
-
-militärischen Schiffsführerausweises den entsprechenden kantonalen Ausweis aus,
-sofern alle Voraussetzungen erfüllt sind.
-2 Für die vor- und ausserdienstliche militärische Tätigkeit kann der Inhaber oder die
-
-Inhaberin eines kantonalen Schiffsführerausweises der Kategorie A das Gesuch um
-Erteilung eines entsprechenden militärischen Schiffsführerausweises an das Kommando des Lehrverbandes Genie und Rettung stellen. Dieses kann eine ergänzende
-Ausbildung anordnen.
-Art. 16
-
-Schiffsexperten und Schiffsexpertinnen
-
-1 Voraussetzung für die Erteilung des militärischen Schiffsexpertenausweises ist der
-
-Besitz eines eidgenössischen Schiffsführerausweises.
-2 Das SVSAA erlässt im Einvernehmen mit dem BAV Weisungen für die Aus- und
-
-Weiterbildung sowie die Prüfung der militärischen Schiffsexperten und Schiffsexpertinnen.
-
-4. Abschnitt: Verkehrsmassnahmen
-Art. 17
-
-Ausnahmen von zivilen Vorschriften
-
-1 Für militärische Zwecke kann das SVSAA im Einvernehmen mit der zuständigen
-
-Behörde und dem BAV Ausnahmen von zivilen Verboten und Beschränkungen
-verfügen.
-2 Dauernde
-
-Ausnahmen von zivilen Fahrverboten und Verkehrseinschränkungen
-werden mit dem Zusatzsignal «Militärische Schifffahrt gestattet» gemäss Anhang
-signalisiert.
-
-3 Wenn es die militärischen Bedürfnisse erfordern, kann der verantwortliche Trup-
-
-penkommandant bei Übungen vorübergehende Ausnahmen von zivilen Vorschriften
-über die Lichterführung, die Höchstgeschwindigkeit und das Befahren der Uferzonen anordnen. Er holt vorgängig das Einverständnis der zuständigen Behörden
-ein.
-
-5
-
-510.755
-Art. 18
-
-Organisation und Verwaltung
-
-Sicherheitsmassnahmen
-
-Könnten bei militärischen Übungen auf dem Wasser oder in der Uferzone Unbeteiligte gefährdet werden, so informiert der verantwortliche Truppenkommandant die
-zuständige Behörde. Er erlässt die notwendigen Auflagen und Sicherheitsmassnahmen, insbesondere sperrt er den Gefahrenbereich und warnt die Unbeteiligten.
-Art. 19
-
-Signalisation
-
-1 Die Signale sind nachts zu beleuchten, wenn zivile Schifffahrt nicht ausgeschlos-
-
-sen werden kann.
-2 Schiessübungen ab Schiff werden tags mit rot-weissen Flaggen oder Ballonen und
-
-nachts mit drei roten Lampen in Dreiecksform angezeigt.
-Art. 20
-
-Anordnung durch zivile Behörden
-
-Sind Verkehrsmassnahmen erforderlich, für die eine zivile Behörde zuständig ist, so
-ist das Gesuch um Anordnung der Massnahmen auf dem Dienstweg über das
-SVSAA an diese Behörde zu richten.
-Art. 21
-
-Beschwerdeführung durch das VBS
-
-Soweit gegen kantonale Verfügungen über Verkehrsmassnahmen, welche militärische Interessen tangieren, die Beschwerde zulässig ist, ist das VBS für die
-Beschwerdeführung zuständig.
-
-5. Abschnitt: Vor- und ausserdienstliche militärische Tätigkeit
-Art. 22
-1 Die Armee kann anerkannte Pontonier-, Wasserfahr- und nautische Vereine mit
-
-militärischem Material unterstützen, soweit dieses der vor- und ausserdienstlichen
-militärischen Tätigkeit dient.
-2 Die Abgabe des Materials erfolgt gemäss VEMZ. Militärschiffe bleiben militärisch
-
-immatrikuliert.
-3 Die Benutzer haften für Schäden gemäss VEMZ und müssen für die ausserdienst-
-
-liche Verwendung eine Haftpflichtversicherung abschliessen.
-4 Es gelten die Vorschriften über die zivile Schifffahrt.
-5 Für Wettkämpfe und Vorführungen, die den Charakter einer nautischen Veranstal-
-
-tung haben, ist eine Bewilligung der zuständigen zivilen Behörde einzuholen.
-
-6
-
-Militärische Schifffahrt
-
-510.755
-
-6. Abschnitt: Miete und Requisition ziviler Schiffe
-Art. 23
-
-Miete ziviler Schiffe durch die Armee
-
-1 Die LBA mietet die zivilen Schiffe.
-2 Die gemieteten zivilen Schiffe bleiben kantonal immatrikuliert und werden zusätzlich militärisch gekennzeichnet.
-3 Bezüglich Haftung, Gebrauch und Entschädigung gelten die Bestimmungen des
-
-Mietvertrags.
-Art. 24
-
-Requisition ziviler Schiffe durch die Armee
-
-1 Die requirierten zivilen Schiffe bleiben kantonal immatrikuliert und werden zusätz-
-
-lich militärisch gekennzeichnet.
-2 Übernahme, Einsatz, Rückgabe und Entschädigung richten sich nach der Requisi-
-
-tionsverfügung.
-3 Der Führungsstab der Armee erteilt die Bewilligung zur Requisition. Die LBA
-
-erlässt die Requisitionsverfügung.
-
-7. Abschnitt: Unfälle und Schadenfälle
-Art. 25
-1 Der verantwortliche Truppenkommandant sorgt für die Meldung von Schiffsunfäl-
-
-len und Schadenfällen.
-2 Das Schadenzentrum VBS ist zuständig für die Schadenregulierung und den erstin-
-
-stanzlichen Entscheid über Rückgriff und Schadensbeteiligungen. Im Übrigen gelten
-die Artikel 80–87 der Verordnung vom 11. Februar 20044 über den militärischen
-Strassenverkehr sinngemäss.
-
-8. Abschnitt: Straf- und Schlussbestimmungen
-Art. 26
-
-Strafbestimmung
-
-Es gelten die Strafbestimmungen des BSG oder des Militärstrafrechts. In leichten
-Fällen erfolgt eine Bestrafung gemäss der Disziplinarordnung des Militärstrafrechts.
-Art. 27
-
-Aufhebung bisherigen Rechts
-
-Die Verordnung vom 29. November 19955 über den militärischen Schiffsverkehr
-wird aufgehoben.
-4
-5
-
-SR 510.710
-[AS 1996 233]
-
-7
-
-510.755
-Art. 28
-
-Organisation und Verwaltung
-
-Übergangsbestimmungen
-
-1 Militärschlauchboote, die vor dem 1. Januar 2001 beschafft wurden, müssen nicht
-
-immatrikuliert sein.
-2 Militärschiffe
-
-mit Aussenbordmotor, Fähren, selbstfahrende Brückenteile und
-ähnliche Schwimmobjekte, die vor dem 1. Januar 2004 beschafft wurden, müssen
-nicht mit den Sichtzeichen nach der Binnenschifffahrtsverordnung vom 8. November 19786 ausgerüstet sein. Die Sicherheit und Sichtbarkeit wird mit den militärischen Ersatzlichtern sichergestellt.
-Art. 29
-
-Inkrafttreten
+###### Art. 29 Inkrafttreten
 
 Diese Verordnung tritt am 1. April 2006 in Kraft.
 
-6
-
-8
-
-SR 747.201.1
-
-Militärische Schifffahrt
-
-510.755
 Anhang
+
 (Art. 17)
 
-1 Das Zusatzsignal «Militärische Schifffahrt gestattet» richtet sich ausschliesslich an
+<sup>1</sup> Das Zusatzsignal «Militärische Schifffahrt gestattet» richtet sich ausschliesslich an die militärischen Schiffsführer und Schiffsführerinnen. Es geht den zivilen Signalen vor.
 
-die militärischen Schiffsführer und Schiffsführerinnen. Es geht den zivilen Signalen
-vor.
-2 Das Signal hat einen gelben Grund, Rand und Symbol sind schwarz.
+<sup>2</sup> Das Signal hat einen gelben Grund, Rand und Symbol sind schwarz.
 
-9
+[Bild]
 
-510.755
-
-10
-
-Organisation und Verwaltung
+[^1]: SR 747.201
+[^2]: SR 510.10
+[^3]: Fassung gemäss Ziff. I der V vom 13. Jan. 2016, in Kraft seit 15. Febr. 2016 (AS 2016 393).
+[^4]: Eingefügt durch Ziff. I der V vom 13. Jan. 2016, in Kraft seit 15. Febr. 2016 (AS 2016 393).
+[^5]: Fassung gemäss Ziff. I der V vom 13. Jan. 2016, in Kraft seit 15. Febr. 2016 (AS 2016 393).
+[^6]: Fassung gemäss Ziff. I der V vom 13. Jan. 2016, in Kraft seit 15. Febr. 2016 (AS 2016 393).
+[^7]: Eingefügt durch Ziff. I der V vom 13. Jan. 2016, in Kraft seit 15. Febr. 2016 (AS 2016 393).
+[^8]: Fassung gemäss Ziff. I der V vom 13. Jan. 2016, in Kraft seit 15. Febr. 2016 (AS 2016 393).
+[^9]: Fassung gemäss Ziff. I der V vom 13. Jan. 2016, in Kraft seit 15. Febr. 2016 (AS 2016 393).
+[^10]: Eingefügt durch Ziff. I der V vom 13. Jan. 2016, in Kraft seit 15. Febr. 2016 (AS 2016 393).
+[^11]: Eingefügt durch Ziff. I der V vom 13. Jan. 2016, in Kraft seit 15. Febr. 2016 (AS 2016 393).
+[^12]: Eingefügt durch Ziff. I der V vom 13. Jan. 2016, in Kraft seit 15. Febr. 2016 (AS 2016 393).
+[^13]: SR 513.74
+[^14]: Fassung gemäss Ziff. I der V vom 13. Jan. 2016, in Kraft seit 15. Febr. 2016 (AS 2016 393).
+[^15]: Fassung gemäss Ziff. I der V vom 13. Jan. 2016, in Kraft seit 15. Febr. 2016 (AS 2016 393).
+[^16]: Fassung gemäss Ziff. I der V vom 13. Jan. 2016, in Kraft seit 15. Febr. 2016 (AS 2016 393).
+[^17]: Aufgehoben durch Ziff. I der V vom 13. Jan. 2016, mit Wirkung seit 15. Febr. 2016 (AS 2016 393).
+[^18]: Eingefügt durch Ziff. I der V vom 13. Jan. 2016, in Kraft seit 15. Febr. 2016 (AS 2016 393).
+[^19]: SR 510.710
+[^20]: Fassung gemäss Ziff. I der V vom 13. Jan. 2016, in Kraft seit 15. Febr. 2016 (AS 2016 393).
+[^21]: Fassung gemäss Ziff. I der V vom 13. Jan. 2016, in Kraft seit 15. Febr. 2016 (AS 2016 393).
+[^22]: Fassung gemäss Ziff. I der V vom 13. Jan. 2016, in Kraft seit 15. Febr. 2016 (AS 2016 393).
+[^23]: Fassung gemäss Ziff. I der V vom 13. Jan. 2016, in Kraft seit 15. Febr. 2016 (AS 2016 393).
+[^24]: SR 510.710
+[^25]: Fassung gemäss Ziff. I der V vom 13. Jan. 2016, in Kraft seit 15. Febr. 2016 (AS 2016 393).
+[^26]: [AS 1996 233]
+[^27]: SR 747.201.1
+[^28]: Eingefügt durch Ziff. I der V vom 13. Jan. 2016, in Kraft seit 15. Febr. 2016 (AS 2016 393).
