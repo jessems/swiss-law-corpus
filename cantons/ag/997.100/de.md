@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "997.100"
 title: "Einführungsgesetz zum Bundesgesetz über die Binnenschifffahrt"
 lang: "de"
-version: "1981-04-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/997.100/versions/793/show_as_json"
+version: "2016-02-15"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/997.100/versions/2167/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1115"
 format: "lexwork"
 ---
@@ -13,11 +13,11 @@ format: "lexwork"
 
 Einführungsgesetz zum Bundesgesetz über die Binnenschifffahrt
 
-Vom 07.05.1980 (Stand 01.04.1981)
+Vom 07.05.1980 (Stand 15.02.2016)
 
 Der Grosse Rat des Kantons Aargau,
 
-gestützt auf Art. 58 des Bundesgesetzes über die Binnenschifffahrt vom 3. Oktober 1975[^1] sowie die Art. 25, 77 Abs. 3 und 96 Abs. 1 der Staatsverfassung[^2],
+gestützt auf Art. 58 des Bundesgesetzes über die Binnenschifffahrt (BSG) vom 3. Oktober 1975[^1] sowie die §§ 45 und 117 Abs. 1 der Kantonsverfassung, \*
 
 beschliesst:
 
@@ -25,7 +25,7 @@ beschliesst:
 
 <sup>1</sup> Dieses Gesetz regelt den Vollzug des Bundesgesetzes über die Binnenschifffahrt, die Beschränkungen der Schifffahrt sowie die Besteuerung der Schiffe.
 
-<sup>2</sup> Für die Benutzung der öffentlichen Gewässer durch Schiffe, insbesondere für das Stationieren, sowie für die Erstellung und den Unterhalt von Anlagen für das Stationieren von Schiffen gelten das Gesetz über die Nutzung und den Schutz der öffentlichen Gewässer vom 22. März 1954[^3] sowie das Baugesetz vom 2. Februar 1971[^4].
+<sup>2</sup> Für die Benutzung der öffentlichen Gewässer durch Schiffe, insbesondere für das Stationieren, sowie für die Erstellung und den Unterhalt von Anlagen für das Stationieren von Schiffen gelten das Wassernutzungsgesetz (WNG) vom 11. März 2008[^2] sowie das Gesetz über Raumentwicklung und Bauwesen (Baugesetz, BauG) vom 19. Januar 1993[^3]. \*
 
 ###### § 2 Wassern und Anlegen
 
@@ -67,9 +67,9 @@ beschliesst:
 
 <sup>5</sup> Für die Erteilung der Bewilligung ist die Reihenfolge der Anmeldung massgebend. Die Gültigkeitsdauer der Zulassungsbewilligung für Schiffe ohne Standplatz beträgt in der Regel drei Monate. Der Regierungsrat regelt das Zulassungsverfahren.
 
-###### § 6 Fahren mit Wasserski
+###### § 6 Ausübung von Wassersportarten \*
 
-<sup>1</sup> Das Fahren mit Wasserski ist untersagt. Der Regierungsrat regelt die Ausnahmen.
+<sup>1</sup> Das Wakesurfen, das Wakeboarden, das Fahren mit Wasserski sowie mit geschleppten aufblasbaren oder ähnlichen Geräten von Zugschiffen aus und das Fahren mit Drachensegelbrettern (Kitesurfen) sind untersagt. Der Regierungsrat regelt die Ausnahmen durch Verordnung. \*
 
 ###### § 7 Verkehrsbeschränkungen auf dem Hallwilersee
 
@@ -167,12 +167,12 @@ beschliesst:
 
 <sup>1</sup> Es sind aufgehoben:
 
-- a) § 96 Abs. 2 des Baugesetzes vom 2. Februar 1971[^5],
-- b) das Dekret über die Schiffahrt auf den öffentlichen Gewässern des Kantons vom 16. Januar 1973[^6],
-- c) die Verordnung vom 30. April 1973 zum Dekret über die Schiffahrt auf den öffentlichen Gewässern des Kantons[^7],
-- d) die interkantonale Verordnung über die Kleinschiffahrt auf der Rheinstrecke Rheinfelden–Basel vom 8. Dezember 1969, 26. Februar und 24. März 1970[^8],
-- e) das Dekret über die Schiffahrt für die Rheinstrecke von Rheinfelden bis zur zürcherischen Kantonsgrenze vom 31. Oktober 1972[^9],
-- f) das Dekret über das Wasserskifahren unterhalb Rheinfelden vom 23. November 1977[^10].
+- a) § 96 Abs. 2 des Baugesetzes vom 2. Februar 1971[^4],
+- b) das Dekret über die Schiffahrt auf den öffentlichen Gewässern des Kantons vom 16. Januar 1973[^5],
+- c) die Verordnung vom 30. April 1973 zum Dekret über die Schiffahrt auf den öffentlichen Gewässern des Kantons[^6],
+- d) die interkantonale Verordnung über die Kleinschiffahrt auf der Rheinstrecke Rheinfelden–Basel vom 8. Dezember 1969, 26. Februar und 24. März 1970[^7],
+- e) das Dekret über die Schiffahrt für die Rheinstrecke von Rheinfelden bis zur zürcherischen Kantonsgrenze vom 31. Oktober 1972[^8],
+- f) das Dekret über das Wasserskifahren unterhalb Rheinfelden vom 23. November 1977[^9].
 
 ###### § 21 Übergangsrecht
 
@@ -194,7 +194,7 @@ Sieber
 
 *Angenommen in der Volksabstimmung vom 28. September 1980.*
 
-*Inkrafttreten: 1. April 1981*[^11]
+*Inkrafttreten: 1. April 1981*[^10]
 
 Bd. 10 S. 314
 
@@ -203,21 +203,28 @@ Bd. 10 S. 314
 | Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | 07.05.1980 | 01.04.1981 | Erlass | Erstfassung | Bd. 10 S. 314 |
+| 18.08.2015 | 15.02.2016 | Ingress | geändert | 2015/6-12 |
+| 18.08.2015 | 15.02.2016 | § 1 Abs. 2 | geändert | 2015/6-12 |
+| 18.08.2015 | 15.02.2016 | § 6 | Titel geändert | 2015/6-12 |
+| 18.08.2015 | 15.02.2016 | § 6 Abs. 1 | geändert | 2015/6-12 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 07.05.1980 | 01.04.1981 | Erstfassung | Bd. 10 S. 314 |
+| Ingress | 18.08.2015 | 15.02.2016 | geändert | 2015/6-12 |
+| § 1 Abs. 2 | 18.08.2015 | 15.02.2016 | geändert | 2015/6-12 |
+| § 6 | 18.08.2015 | 15.02.2016 | Titel geändert | 2015/6-12 |
+| § 6 Abs. 1 | 18.08.2015 | 15.02.2016 | geändert | 2015/6-12 |
 
 [^1]: SR 747.201
-[^2]: AGS Bd. 1 S. 1; denn genannten Bestimmungen entsprechen heute die §§ 45 und 117 Abs. 1 der Verfassung des Kantons Aargau vom 25. Juni 1980, in Kraft seit 1. Januar 1982 (SAR 110.000).
-[^3]: SAR 763.200
-[^4]: AGS Bd. 8 S. 125; heute: Gesetz über Raumentwicklung und Bauwesen (Baugesetz, BauG) vom 19. Januar 1993, in Kraft seit 1. April 1994 (SAR 713.100).
-[^5]: AGS Bd. 8 S. 125; aufgehoben (AGS Bd. 14 S. 365)
-[^6]: AGS Bd. 8 S. 545; Bd. 9 S. 112; Bd. 10 S. 135
-[^7]: AGS Bd. 8 S. 551
-[^8]: AGS Bd. 7 S. 416
-[^9]: AGS Bd. 8 S. 334
-[^10]: AGS Bd. 9 S. 464
-[^11]: RRB vom 26. Januar 1981 (AGS Bd. 10 S. 320).
+[^2]: SAR 764.100
+[^3]: SAR 713.100
+[^4]: AGS Bd. 8 S. 125; aufgehoben (AGS Bd. 14 S. 365)
+[^5]: AGS Bd. 8 S. 545; Bd. 9 S. 112; Bd. 10 S. 135
+[^6]: AGS Bd. 8 S. 551
+[^7]: AGS Bd. 7 S. 416
+[^8]: AGS Bd. 8 S. 334
+[^9]: AGS Bd. 9 S. 464
+[^10]: RRB vom 26. Januar 1981 (AGS Bd. 10 S. 320).
