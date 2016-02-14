@@ -5,293 +5,201 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/152"
 title: "Verordnung vom 1. März 2006 über die zivile Schifffahrt der Bundesverwaltung (VZSchB)"
 short: "VZSchB"
 lang: "de"
-version: "2006-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/152/20060401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-152-20060401-de-pdf-a.pdf"
-format: "pdf"
+version: "2016-02-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/152/20160215/de/xml/fedlex-data-admin-ch-eli-cc-2006-152-20160215-de-xml-1.xml"
+format: "akn"
 ---
 
-Verordnung
-über die zivile Schifffahrt der Bundesverwaltung
-
 747.201.2
+
+Verordnung<br>über die zivile Schifffahrt der Bundesverwaltung
 
 (VZSchB)
-vom 1. März 2006 (Stand am 21. März 2006)
+
+vom 1. März 2006 (Stand am 15. Februar 2016)
 
 Der Schweizerische Bundesrat,
-gestützt auf Artikel 56 Absatz 1 des Bundesgesetzes vom 3. Oktober 19751
-über die Binnenschifffahrt (BSG),
+
+gestützt auf Artikel 56 Absatz 1 des Bundesgesetzes vom 3. Oktober 1975[^1] <br>über die Binnenschifffahrt (BSG),
+
 verordnet:
 
-1. Abschnitt: Allgemeine Bestimmungen
-Art. 1
+# 1. Abschnitt: Allgemeine Bestimmungen
 
-Gegenstand und Geltungsbereich
+###### Art. 1 Gegenstand und Geltungsbereich
 
-1 Diese Verordnung enthält für die zivile Schifffahrt der Bundesverwaltung ausfüh-
+<sup>1</sup> Diese Verordnung enthält für die zivile Schifffahrt der Bundesverwaltung ausführende Bestimmungen zum BSG.
 
-rende Bestimmungen zum BSG.
-2 Sie
+<sup>2</sup> Sie gilt für Schiffe, die von der Bundesverwaltung für Aufgaben des Bundes gekauft, gemietet, geleast, geliehen oder requiriert werden (Verwaltungsschiffe), und für deren Führerinnen oder Führer auf öffentlichen Gewässern innerhalb der Landesgrenzen.[^2]
 
-gilt für Schiffe, die von der Bundesverwaltung für Aufgaben des Bundes
-gekauft, gemietet oder verwendet werden (Verwaltungsschiffe), und für deren Führerinnen und Führer auf öffentlichen Gewässern innerhalb der Landesgrenzen.
+<sup>3</sup> Soweit diese Verordnung oder internationale Vereinbarungen nichts anderes bestimmen, gilt die Verordnung vom 8. November 1978[^3] über die Schifffahrt auf schweizerischen Gewässern.
 
-3 Soweit
+###### Art. 1a[^4] Eidgenössischer Schiffsführerausweis
 
-diese Verordnung oder internationale Vereinbarungen nichts anderes
-bestimmen, gilt die Verordnung vom 8. November 19782 über die Schifffahrt auf
-schweizerischen Gewässern.
-Art. 2
+Als eidgenössischer Schiffsführerausweis gilt ein kantonaler Schiffsführerausweis mit dem amtlichen Bild- und Wortzeichen der Schweizerischen Eidgenossenschaft.
 
-Einsatzgrundsätze
+###### Art. 2 Einsatzgrundsätze
 
 Die zentralen und dezentralen Einheiten der Bundesverwaltung (Verwaltungseinheiten):
-a.
 
-tragen die Verantwortung für den Einsatz und das Material;
+- a. tragen die Verantwortung für den Einsatz und das Material;
+- b. setzen die Mittel nach wirtschaftlichen Kriterien ein.
 
-b.
+###### Art. 3 Zuständigkeit
 
-setzen die Mittel nach wirtschaftlichen Kriterien ein.
+<sup>1</sup>
 
-Art. 3
+Das Strassenverkehrs- und Schifffahrtsamt der Armee (SVSAA) ist zuständig für:
 
-Zuständigkeit
+- a. die Überwachung der Anwendung dieser Verordnung in der Bundesverwaltung;
+- b. die Typengenehmigung, Zulassung und periodische Prüfung der Verwaltungsschiffe;
+- c. die Zulassung der Schiffsführer und Schiffsführerinnen der Bundesverwaltung;
+- d.[^5] die Erteilung und den Entzug der eidgenössischen Schiffs-, Schiffsführer- und Prüfungsexpertenausweise;
+- e. die Vertretung des Bundes als Schifffahrtsamt bei der Vereinigung der Schifffahrtsämter und beim Bundesamt für Verkehr.
 
-1 Das Strassenverkehrs- und Schifffahrtsamt der Armee (SVSAA) ist zuständig für:
+<sup>2</sup>
 
-a.
+Der militärische Lehrverband Genie/Rettung ist zuständig für:[^6]
 
-die Überwachung der Anwendung dieser Verordnung in der Bundesverwaltung;
+- a. die Aus- und Weiterbildung der Schiffsführer und Schiffsführerinnen der Bundesverwaltung;
+- b.[^7] die Bereitstellung des für die Ausbildung und Prüfung erforderlichen Fachpersonals sowie der Prüfungsexperten und Prüfungsexpertinnen nach den Vorgaben des SVSAA.
 
-b.
+<sup>3</sup>
 
-die Typengenehmigung, Zulassung und periodische Prüfung der Verwaltungsschiffe;
+Die Logistikbasis der Armee (LBA) ist zuständig für:
 
-AS 2006 877
-1
-SR 747.201
-2
-SR 747.201.1
+- a. die Einsatzbereitschaft und Betriebssicherheit der Verwaltungsschiffe;
+- b. die periodische Nachprüfung der Verwaltungsschiffe nach den Vorgaben des SVSAA.
 
-1
+<sup>4</sup>
 
-747.201.2
+Die armasuisse ist zuständig für:
 
-Binnenschifffahrt
+- a. die Beschaffung der Verwaltungsschiffe;
+- b. die Beratung der Auftraggeber in fachtechnischen Fragen.
 
-c.
+# 2. Abschnitt: Verwaltungsschiffe
 
-die Zulassung der Schiffsführer und Schiffsführerinnen der Bundesverwaltung;
+###### Art. 4 Immatrikulation, Kennzeichen
 
-d.
+<sup>1</sup> Das SVSAA immatrikuliert die Verwaltungsschiffe und stattet sie mit einem eidgenössischen Schiffsausweis und bundeseigenen Kennzeichen aus. Über eine ausnahmsweise kantonale Immatrikulation entscheidet das zuständige Departement im Einvernehmen mit dem SVSAA.
 
-die Erteilung und den Entzug der eidgenössischen Schiffs-, Schiffsführerund Schiffsexpertenausweise;
+<sup>2</sup> In besonderen Fällen kann das SVSAA die Verwendung militärischer Kennzeichen bewilligen.
 
-e.
+<sup>3</sup> Bei Verwaltungsschiffen kann von zivilen Abgasvorschriften abgewichen werden, wenn es der Einsatz auf den Grenzgewässern erfordert.[^8]
 
-die Vertretung des Bundes als Schifffahrtsamt bei der Vereinigung der
-Schifffahrtsämter und beim Bundesamt für Verkehr.
+###### Art. 5 Verwendung
 
-2 Der militärische Lehrverband Genie und Rettung ist zuständig für:
+<sup>1</sup> Verwaltungsschiffe dürfen nur von Angestellten des Bundes geführt und benützt werden. Diese müssen über einen eidgenössischen Schiffsführerausweis der entsprechenden Kategorie verfügen.[^9]
 
-a.
+<sup>1bis</sup> Ziviles Personal von Werften darf Verwaltungsschiffe nur auf Überführungs- und Probefahrten führen. Dazu genügt ein kantonaler Schiffsführerausweis der entsprechenden Kategorie.[^10]
 
-die Aus- und Weiterbildung der Schiffsführer und Schiffsführerinnen der
-Bundesverwaltung;
+<sup>1ter</sup> Für Angehörige der Polizei genügt für ihre dienstliche Tätigkeit der kantonale Schiffsführerausweis der entsprechenden Kategorie. Die militärische Fahrberechtigung wird nach Abschluss der ergänzenden Ausbildung durch das Kommando des Lehrverbandes Genie/Rettung auf eine Dauer von fünf Jahren erteilt.[^11]
 
-b.
+<sup>2</sup> Verwaltungsschiffe dürfen nur für Dienstfahrten verwendet werden.
 
-die Bereitstellung des für die Ausbildung und Prüfung erforderlichen Fachpersonals sowie der Schiffsexperten und Schiffsexpertinnen nach den Vorgaben des SVSAA.
+<sup>3</sup> Wenn es der Zweck der Fahrt erfordert sowie in Notfällen oder zur Hilfeleistung dürfen ausnahmsweise Drittpersonen mitgeführt werden. Das Mitführen zu anderen Zwecken bedarf der Zustimmung des SVSAA.
 
-3 Die Logistikbasis der Armee (LBA) ist zuständig für:
+###### Art. 6 Vermietung
 
-a.
+<sup>1</sup>
 
-die Einsatzbereitschaft und Betriebssicherheit der Verwaltungsschiffe;
+Verwaltungsschiffe dürfen an Dritte vermietet werden, wenn:
 
-b.
+- a. ein sachlicher Zusammenhang mit der Aufgabenerfüllung des Bundes besteht;
+- b. die Schiffe und deren Einrichtungen den zivilen Vorschriften und technischen Anforderungen genügen; und
+- c. ein schriftlicher Vertrag vorliegt.[^12]
 
-die periodische Nachprüfung der Verwaltungsschiffe nach den Vorgaben des
-SVSAA.
+<sup>2</sup> Vermietete Verwaltungsschiffe müssen von Personen geführt werden, die den eidgenössischen oder kantonalen Schiffsführerausweis der entsprechenden Kategorie besitzen.
 
-4 Die armasuisse ist zuständig für:
+<sup>3</sup> Die Verwaltungseinheiten dürfen durch die Vermietung von Verwaltungsschiffen das private Gewerbe nicht übermässig konkurrenzieren.
 
-a.
+###### Art. 7 Instandhaltung
 
-die Beschaffung der Verwaltungsschiffe;
+Die Verwaltungseinheiten sind für die Instandhaltung ihrer Verwaltungsschiffe verantwortlich. Sie beauftragen für alle Instandhaltungsarbeiten das Fachgewerbe. Die Kredite sind im Voranschlag der zuständigen Verwaltungseinheiten einzustellen.
 
-b.
+###### Art. 8 Rettungsmittel[^13]
 
-die Beratung der Auftraggeber in fachtechnischen Fragen.
-
-2. Abschnitt: Verwaltungsschiffe
-Art. 4
-
-Immatrikulation, Kennzeichen
-
-1 Das
-
-SVSAA immatrikuliert die Verwaltungsschiffe und stattet sie mit einem
-eidgenössischen Schiffsausweis und bundeseigenen Kennzeichen aus. Über eine
-ausnahmsweise kantonale Immatrikulation entscheidet das zuständige Departement
-im Einvernehmen mit dem SVSAA.
-
-2 In besonderen Fällen kann das SVSAA die Verwendung militärischer Kennzeichen
-
-bewilligen.
-Art. 5
-
-Verwendung
-
-1 Verwaltungsschiffe dürfen nur von Angestellten des Bundes geführt und benützt
-
-werden. Diese müssen über einen eidgenössischen Schiffsführerausweis der entsprechenden Kategorie verfügen. Für das zivile Personal von Werften genügt auf Überführungs- und Probefahrten der kantonale Führerausweis.
-2 Verwaltungsschiffe dürfen nur für Dienstfahrten verwendet werden.
-3 Wenn es der Zweck der Fahrt erfordert sowie in Notfällen oder zur Hilfeleistung
-
-dürfen ausnahmsweise Drittpersonen mitgeführt werden. Das Mitführen zu anderen
-Zwecken bedarf der Zustimmung des SVSAA.
-2
-
-Zivile Schifffahrt der Bundesverwaltung
-
-Art. 6
-
-747.201.2
-
-Vermietung
-
-1 Verwaltungsschiffe dürfen an Dritte vermietet werden, wenn die Aufgabenerfül-
-
-lung der zuständigen Verwaltungseinheit nicht beeinträchtigt wird.
-2 Vermietete
-
-Verwaltungsschiffe müssen von Personen geführt werden, die den
-eidgenössischen oder kantonalen Schiffsführerausweis der entsprechenden Kategorie besitzen.
-
-3 Die Verwaltungseinheiten dürfen durch die Vermietung von Verwaltungsschiffen
-
-das private Gewerbe nicht übermässig konkurrenzieren.
-Art. 7
-
-Instandhaltung
-
-Die Verwaltungseinheiten sind für die Instandhaltung ihrer Verwaltungsschiffe
-verantwortlich. Sie beauftragen für alle Instandhaltungsarbeiten das Fachgewerbe.
-Die Kredite sind im Voranschlag der zuständigen Verwaltungseinheiten einzustellen.
-Art. 8
-
-Rettungswesten
+<sup>1</sup>
 
 Rettungswesten werden getragen auf:
-a.
 
-offenen Schiffen und Schwimmkörpern;
+- a. offenen Schiffen und Schwimmkörpern;
+- b. anderen Schiffen beim Aufenthalt und bei Arbeiten an Stellen, wo die Gefahr besteht, ins Wasser zu fallen.
 
-b.
+<sup>2</sup> Für die Rettungsmittel auf wettkampftauglichen Wassersportgeräten gelten die Artikel 134 und 134*a* der Binnenschifffahrtsverordnung vom 8. November 1978[^14].[^15]
 
-anderen Schiffen beim Aufenthalt und bei Arbeiten an Stellen, wo die
-Gefahr besteht, ins Wasser zu fallen.
+# 3. Abschnitt: Schiffsführer und Schiffsführerinnen
 
-3. Abschnitt: Schiffsführer und Schiffsführerinnen
-Art. 9
+###### Art. 9 Ausbildung
 
-Ausbildung
+<sup>1</sup> Angestellte des Bundes, die zum Führen von Verwaltungsschiffen vorgesehen sind, werden zivil oder in militärischen Schulen und Kursen ausgebildet.
 
-1 Angestellte
+<sup>2</sup> Die militärische Ausbildung hat Vorrang und wird der zivilen Ausbildung gleichgesetzt.
 
-des Bundes, die zum Führen von Verwaltungsschiffen vorgesehen
-sind, werden zivil oder in militärischen Schulen und Kursen ausgebildet.
+<sup>3</sup> Der Fahrunterricht muss von Fachpersonal erteilt werden. Er kann teilweise kollektiv erfolgen.
 
-2 Die militärische Ausbildung hat Vorrang und wird der zivilen Ausbildung gleich-
+<sup>4</sup> Der Bund kann mit der auszubildenden Person eine Beteiligung an den Ausbildungskosten vereinbaren.
 
-gesetzt.
-3 Der Fahrunterricht muss von Fachpersonal erteilt werden. Er kann teilweise kollek-
+###### Art. 10[^16] Prüfung
 
-tiv erfolgen.
-4 Der Bund kann mit der auszubildenden Person eine Beteiligung an den Ausbil-
+Die Führerprüfung wird von militärischen Prüfungsexperten und Prüfungsexpertinnen abgenommen.
 
-dungskosten vereinbaren.
-Art. 10
+###### Art. 11 Ausweis
 
-Prüfung
+<sup>1</sup> Das SVSAA erteilt Angestellten des Bundes den eidgenössischen Schiffsführerausweis, wenn sie die militärische oder zivile Ausbildung erfolgreich absolviert haben.
 
-Die Führerprüfung wird von militärischen Schiffsexperten und Schiffsexpertinnen
-abgenommen.
+<sup>2</sup> Besitzt der oder die Angestellte einen kantonalen Schiffsführerausweis, so schreibt das SVSAA diesen prüfungsfrei in den entsprechenden eidgenössischen Schiffsführerausweis um.
 
-3
+<sup>3</sup> Das SVSAA entzieht den Ausweis, wenn ein Entzugsgrund gemäss BSG vorliegt oder die medizinischen oder charakterlichen Voraussetzungen nicht mehr erfüllt sind.
 
-747.201.2
-Art. 11
+<sup>4</sup> Bei Beendigung des Arbeitsverhältnisses muss die angestellte Person den eidgenössischen Schiffsführerausweis dem SVSAA zurückzugeben. Der Ausweis kann auf Gesuch hin beim Wohnsitzkanton in den entsprechenden kantonalen Schiffsführerausweis umgeschrieben werden.[^17]
 
-Binnenschifffahrt
+# 4. Abschnitt: Ergänzende Bestimmungen
 
-Ausweis
+###### Art. 12 Miete ziviler Schiffe durch den Bund
 
-1 Das SVSAA erteilt Angestellten des Bundes den eidgenössischen Schiffsführer-
+<sup>1</sup> Die Miete ziviler Schiffe ist Sache der zuständigen Verwaltungseinheiten. Die Eidgenössische Finanzverwaltung erlässt die notwendigen Weisungen.
 
-ausweis, wenn sie die militärische oder zivile Ausbildung erfolgreich absolviert
-haben.
-2 Besitzt der oder die Angestellte einen kantonalen Schiffsführerausweis, so schreibt
-das SVSAA diesen prüfungsfrei in den entsprechenden eidgenössischen Schiffsführerausweis um.
-3 Das SVSAA entzieht den Ausweis, wenn ein Entzugsgrund gemäss BSG vorliegt
+<sup>2</sup> Die gemieteten Schiffe bleiben kantonal immatrikuliert.
 
-oder die medizinischen oder charakterlichen Voraussetzungen nicht mehr erfüllt
-sind.
-4 Bei Beendigung des Arbeitsverhältnisses wird der eidgenössische Schiffsführer-
+<sup>3</sup> Bezüglich Haftung, Gebrauch und Entschädigung gelten die Bestimmungen des Mietvertrags.
 
-ausweis ungültig. Auf Gesuch hin schreibt der Wohnsitzkanton ihn in den entsprechenden kantonalen Schiffsführerausweis um.
+###### Art. 13 Unfälle, Schadenfälle
 
-4. Abschnitt: Ergänzende Bestimmungen
-Art. 12
+Bei Unfällen und Schadenfällen ist das Schadenzentrum des Eidgenössischen Departements für Verteidigung, Bevölkerungsschutz und Sport zuständig für die Schadenregulierung und den erstinstanzlichen Entscheid über Rückgriff und Schadensbeteiligungen. Im Übrigen gelten die Artikel 19–22 der Verordnung vom 23. Februar 2005[^18] über die Fahrzeuge des Bundes und ihre Führer und Führerinnen sinngemäss.
 
-Miete ziviler Schiffe durch den Bund
+# 5. Abschnitt: Schlussbestimmungen
 
-1 Die Miete ziviler Schiffe ist Sache der zuständigen Verwaltungseinheiten. Die
+###### Art. 14 Aufhebung bisherigen Rechts
 
-Eidgenössische Finanzverwaltung erlässt die notwendigen Weisungen.
-2 Die gemieteten Schiffe bleiben kantonal immatrikuliert.
-3 Bezüglich Haftung, Gebrauch und Entschädigung gelten die Bestimmungen des
+Die Verordnung vom 6. Dezember 1982[^19] über die Schiffe der Bundesverwaltung und ihre Führer wird aufgehoben.
 
-Mietvertrags.
-Art. 13
+###### Art. 14a[^20] Übergangsbestimmung
 
-Unfälle, Schadenfälle
+Die Radarausbildungen werden rückwirkend bis zum 1. Januar 1995 anerkannt. Auf Antrag stellt das SVSAA ein Radarpatent aus.
 
-Bei Unfällen und Schadenfällen ist das Schadenzentrum des Eidgenössischen Departements für Verteidigung, Bevölkerungsschutz und Sport zuständig für die Schadenregulierung und den erstinstanzlichen Entscheid über Rückgriff und Schadensbeteiligungen. Im Übrigen gelten die Artikel 19–22 der Verordnung vom 23. Februar
-20053 über die Fahrzeuge des Bundes und ihre Führer und Führerinnen sinngemäss.
-
-5. Abschnitt: Schlussbestimmungen
-Art. 14
-
-Aufhebung bisherigen Rechts
-
-Die Verordnung vom 6. Dezember 19824 über die Schiffe der Bundesverwaltung
-und ihre Führer wird aufgehoben.
-
-3
-4
-
-4
-
-SR 514.31
-[AS 1982 2248]
-
-Zivile Schifffahrt der Bundesverwaltung
-
-Art. 15
-
-747.201.2
-
-Inkrafttreten
+###### Art. 15 Inkrafttreten
 
 Diese Verordnung tritt am 1. April 2006 in Kraft.
 
-5
-
-747.201.2
-
-6
-
-Binnenschifffahrt
+[^1]: SR 747.201
+[^2]: Fassung gemäss Ziff. I der V vom 13. Jan. 2016, in Kraft seit 15. Febr. 2016 (AS 2016 409).
+[^3]: SR 747.201.1
+[^4]: Eingefügt durch Ziff. I der V vom 13. Jan. 2016, in Kraft seit 15. Febr. 2016 (AS 2016 409).
+[^5]: Fassung gemäss Ziff. I der V vom 13. Jan. 2016, in Kraft seit 15. Febr. 2016 (AS 2016 409).
+[^6]: Fassung gemäss Ziff. I der V vom 13. Jan. 2016, in Kraft seit 15. Febr. 2016 (AS 2016 409).
+[^7]: Fassung gemäss Ziff. I der V vom 13. Jan. 2016, in Kraft seit 15. Febr. 2016 (AS 2016 409).
+[^8]: Eingefügt durch Ziff. I der V vom 13. Jan. 2016, in Kraft seit 15. Febr. 2016 (AS 2016 409).
+[^9]: Fassung gemäss Ziff. I der V vom 13. Jan. 2016, in Kraft seit 15. Febr. 2016 (AS 2016 409).
+[^10]: Eingefügt durch Ziff. I der V vom 13. Jan. 2016, in Kraft seit 15. Febr. 2016 (AS 2016 409).
+[^11]: Eingefügt durch Ziff. I der V vom 13. Jan. 2016, in Kraft seit 15. Febr. 2016 (AS 2016 409).
+[^12]: Fassung gemäss Ziff. I der V vom 13. Jan. 2016, in Kraft seit 15. Febr. 2016 (AS 2016 409).
+[^13]: Fassung gemäss Ziff. I der V vom 13. Jan. 2016, in Kraft seit 15. Febr. 2016 (AS 2016 409).
+[^14]: SR 747.201.1
+[^15]: Eingefügt durch Ziff. I der V vom 13. Jan. 2016, in Kraft seit 15. Febr. 2016 (AS 2016 409).
+[^16]: Fassung gemäss Ziff. I der V vom 13. Jan. 2016, in Kraft seit 15. Febr. 2016 (AS 2016 409).
+[^17]: Fassung gemäss Ziff. I der V vom 13. Jan. 2016, in Kraft seit 15. Febr. 2016 (AS 2016 409).
+[^18]: SR 514.31
+[^19]: [AS 1982 2248]
+[^20]: Eingefügt durch Ziff. I der V vom 13. Jan. 2016, in Kraft seit 15. Febr. 2016 (AS 2016 409).
