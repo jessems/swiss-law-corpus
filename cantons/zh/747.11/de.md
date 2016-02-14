@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "747.11"
 title: "Schifffahrtsverordnung"
 lang: "de"
-version: "2015-03-01"
-source: "https://www.lexfind.ch/tolv/120152/de"
+version: "2016-02-15"
+source: "https://www.lexfind.ch/tolv/120155/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21752"
 format: "pdf"
 ---
@@ -41,7 +41,7 @@ Wellenschlag geschützt werden müssen,
 h. die Festsetzung des Bestandes der Besatzung auf Güterschiffen,
 schwimmenden Geräten, Schleppern und Schubbooten,
 i. die Führung des Schiffsregisters.
-1. 4. 15 - 88
+1. 1. 16 - 91
 
 1
 
@@ -132,7 +132,7 @@ Signale und Anzeigen sind Sache der Kantonspolizei18, soweit dies Anzeigen
 nicht gemäss § 1 des Einführungsgesetzes zum Bundesgesetz über die
 Binnenschifffahrt5 den Ufergemeinden, den öffentlichen Schifffahrtsunternehmen oder anderen Interessierten obliegt.
 
-1. 4. 15 - 88
+1. 1. 16 - 91
 
 3
 
@@ -226,7 +226,7 @@ a. im unteren Seebecken (nördlich der Linie Schiffstation Wollishofen-Bahnhof b
 b. im Umkreis von 150 m um die Landungsanlagen der Kursschifffahrt sowie in der Nähe von öffentlichen Badeanlagen und Hafeneinfahrten,
 c. im Umkreis von 300 m um die Inseln Ufenau und Lützelau auf dem
 Gebiet des Kantons Zürich.
-1. 4. 15 - 88
+1. 1. 16 - 91
 
 5
 
@@ -245,9 +245,10 @@ Geschwindigkeit gegenüber dem Ufer massgebend.
 2 Von der Geschwindigkeitsbeschränkung ausgenommen sind die
 Schiffe der Polizei, des Rettungsdienstes und der staatlichen Fischereiaufseher, soweit es die dienstlichen Bedürfnisse erfordern.
 
-Wasserskifahren
+Verbotene
+Geräte
 
-§ 29. Das Fahren mit Wasserski oder ähnlichen Geräten ist verboten.
+§ 29.23 Das Fahren mit Wasserski, Drachensegelbrettern und ähnlichen Geräten ist verboten.
 
 Weitere
 Beschränkungen
@@ -320,7 +321,7 @@ b. Schiffsführerprüfungen
 Theorieprüfungen
 Praktische Prüfungen je nach Kategorie
 
-1. 4. 15 - 88
+1. 1. 16 - 91
 
 Fr. 30 bis Fr. 160
 Fr. 100 bis Fr. 500
@@ -428,7 +429,7 @@ LS 131.1.
 9 SR 747.201.1.
 2
 
-1. 4. 15 - 88
+1. 1. 16 - 91
 
 9
 
@@ -466,5 +467,7 @@ Kraft seit 1. Januar 2011.
 In Kraft seit 1. März 2015.
 22 Fassung gemäss RRB vom 19. November 2014 (OS 70, 12; ABl 2014-11-28).
 In Kraft seit 1. März 2015.
+23 Fassung gemäss RRB vom 19. November 2014 (OS 70, 12; ABl 2014-11-28).
+In Kraft seit 15. Februar 2016.
 
 10
