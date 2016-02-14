@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "747.11"
 title: "Schifffahrtsverordnung"
 lang: "de"
-version: "2015-03-01"
-source: "https://zh.odat.ch/cc/747.11-088.html"
+version: "2016-02-15"
+source: "https://zh.odat.ch/cc/747.11-091.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21752"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -185,9 +185,9 @@ Die Verwendung von Drachensegelbrettern (Kitesurfen) ist auf dem Zürichsee erla
 
 <sup>2</sup> Von der Geschwindigkeitsbeschränkung ausgenommen sind die Schiffe der Polizei, des Rettungsdienstes und der staatlichen Fischereiaufseher, soweit es die dienstlichen Bedürfnisse erfordern.
 
-###### § 29 Wasserskifahren
+###### § 29[^13] Verbotene Geräte
 
-Das Fahren mit Wasserski oder ähnlichen Geräten ist verboten.
+Das Fahren mit Wasserski, Drachensegelbrettern und ähnlichen Geräten ist verboten.
 
 ###### § 30[^1] Weitere Beschränkungen – a. Auf fliessenden Gewässern
 
@@ -195,17 +195,17 @@ Das Fahren mit Wasserski oder ähnlichen Geräten ist verboten.
 
 <sup>2</sup> Das Fahren mit Schiffen mit Maschinenantrieb bedarf auf den fliessenden Gewässern mit Ausnahme der Limmat oberhalb der Münsterbrücke in Zürich einer Bewilligung des ALN.
 
-<sup>3</sup> Das Stationieren von Schiffen richtet sich nach der Stationierungsverordnung vom 14. Oktober 1992[^13].
+<sup>3</sup> Das Stationieren von Schiffen richtet sich nach der Stationierungsverordnung vom 14. Oktober 1992[^14].
 
 ###### § 31[^1] b. Auf stehenden Gewässern
 
 <sup>1</sup> Wer stehende Gewässer, ausgenommen den Greifensee, den Pfäffikersee und den Türlersee, mit Schiffen oder Schwimmkörpern befahren will, bedarf einer Bewilligung des ALN.
 
-<sup>2</sup> Wer auf solchen Gewässern Schwimmkörper stationieren will, bedarf einer Bewilligung des AWEL. Das Stationieren von Schiffen richtet sich nach der Stationierungsverordnung vom 14. Oktober 1992[^13].
+<sup>2</sup> Wer auf solchen Gewässern Schwimmkörper stationieren will, bedarf einer Bewilligung des AWEL. Das Stationieren von Schiffen richtet sich nach der Stationierungsverordnung vom 14. Oktober 1992[^14].
 
 ###### § 32 Vorbehalt für Schutzgebiete
 
-Für die Gewässer in den Schutzgebieten[^14] bleiben die Sondervorschriften des Kantons und der Gemeinden vorbehalten.
+Für die Gewässer in den Schutzgebieten[^15] bleiben die Sondervorschriften des Kantons und der Gemeinden vorbehalten.
 
 ## 2. Besondere Beschränkungen für den Greifensee, den Pfäffikersee und den Türlersee
 
@@ -222,7 +222,7 @@ Für die Gewässer in den Schutzgebieten[^14] bleiben die Sondervorschriften des
 
 ###### § 34[^1] Schiffe mit Maschinenantrieb
 
-Das Fahren mit Schiffen mit Maschinenantrieb bedarf der Bewilligung des ALN. Das Stationieren von Schiffen richtet sich nach der Stationierungsverordnung vom 14. Oktober 1992[^13].
+Das Fahren mit Schiffen mit Maschinenantrieb bedarf der Bewilligung des ALN. Das Stationieren von Schiffen richtet sich nach der Stationierungsverordnung vom 14. Oktober 1992[^14].
 
 ###### § 35 Wassern
 
@@ -242,7 +242,7 @@ Wenn besondere Verhältnisse, namentlich öffentliche Interessen es rechtfertige
 
 *Gebührentarif*
 
-| § 39.<sup>[^15]</sup> <sup>1</sup>Es werden folgende Gebühren erhoben: |  |
+| § 39.<sup>[^16]</sup> <sup>1</sup>Es werden folgende Gebühren erhoben: |  |
 |---|---|
 | a. Führer- und Schiffsausweise |  |
 | Ausfertigung | Fr. 40 bis Fr. 70 |
@@ -264,11 +264,11 @@ Wenn besondere Verhältnisse, namentlich öffentliche Interessen es rechtfertige
 
 <sup>2</sup> Wer einem Aufgebot zur Schiffsführer- oder Schiffsprüfung auf den festgesetzten Termin nicht Folge leisten kann und dies der aufbietenden Amtsstelle nicht eine Woche zuvor mitteilt, hat die volle Gebühr zu entrichten.
 
-###### § 40[^15] Besondere Untersuchungen
+###### § 40[^16] Besondere Untersuchungen
 
 Für die Prüfung von Schiffen in der Werft oder an Land wird neben der ordentlichen Gebühr ein Zuschlag von Fr. 30 bis Fr. 80 je angebrochene halbe Stunde zusätzlichen Zeitaufwandes, einschliesslich Reisezeit sowie allfälliger Kosten, erhoben.
 
-###### § 41[^15] Andere Amtshandlungen
+###### § 41[^16] Andere Amtshandlungen
 
 Für weitere Amtshandlungen aufgrund der eidgenössischen, interkantonalen und kantonalen Schifffahrtsvorschriften können Gebühren bis Fr. 1500 erhoben werden.
 
@@ -282,9 +282,9 @@ Für weitere Amtshandlungen aufgrund der eidgenössischen, interkantonalen und k
 
 ###### § 43 Schleppangelfischerei
 
-Auf Schiffe, auf denen die Schleppangelfischerei ausgeübt wird, ist Art. 53 Abs. 1 lit. a der eidgenössischen Verordnung über die Schifffahrt auf schweizerischen Gewässern vom 8. November 1978[^16] nicht anwendbar.
+Auf Schiffe, auf denen die Schleppangelfischerei ausgeübt wird, ist Art. 53 Abs. 1 lit. a der eidgenössischen Verordnung über die Schifffahrt auf schweizerischen Gewässern vom 8. November 1978[^17] nicht anwendbar.
 
-###### § 44[^17] Ausländische Schiffe
+###### § 44[^18] Ausländische Schiffe
 
 Die Bewilligung zur Inbetriebnahme von Schiffen mit ausländischem Standort auf zürcherischen Gewässern mit Ausnahme des Rheins wird durch das Strassenverkehrsamt[^1] erteilt.
 
@@ -293,7 +293,7 @@ Die Bewilligung zur Inbetriebnahme von Schiffen mit ausländischem Standort auf 
 Zur Untersuchung und Beurteilung von Übertretungen der eidgenössischen, interkantonalen und kantonalen Vorschriften über die Schifffahrt auf zürcherischen Gewässern sind zuständig:
 
 - a. für das Gebiet der Stadt Zürich das Stadtrichteramt[^1] im Rahmen seiner Strafbefugnis,
-- b. [^18] in den übrigen Fällen die Statthalterämter.
+- b. [^19] in den übrigen Fällen die Statthalterämter.
 
 # X.[^12] Schlussbestimmungen
 
@@ -304,7 +304,7 @@ Die nachstehenden Verordnungen werden aufgehoben:
 - a. die Vollziehungsverordnung zur Interkantonalen Vereinbarung über die Schifffahrt auf dem Zürichsee und dem Walensee vom 22. Dezember 1966,
 - b. die Verordnung über die Schifffahrt auf dem Greifensee, dem Pfäffikersee, den Kleinseen und den fliessenden Gewässern vom 7. Dezember 1967.
 
-###### § 47[^19] Änderung bisherigen Rechts
+###### § 47[^20] Änderung bisherigen Rechts
 
 Die Verordnung über die Schifffahrt auf dem Rhein vom 10. Juni 1971 wird wie folgt geändert: . . .
 
@@ -326,13 +326,14 @@ Die Verordnung über die Schifffahrt auf dem Rhein vom 10. Juni 1971 wird wie fo
 [^10]: Aufgehoben durch RRB vom 5. März 1997 (OS 54, 87). In Kraft seit 1. April 1997.
 [^11]: Eingefügt durch RRB vom 19. November 2014 (OS 70, 12; ABl 2014-11-28). In Kraft seit 1. März 2015.
 [^12]: Fassung gemäss RRB vom 19. November 2014 (OS 70, 12; ABl 2014-11-28). In Kraft seit 1. März 2015.
-[^13]: LS 747.4.
-[^14]: In Schutzgebieten, die auf kantonalen Verordnungen beruhen, befinden sich zurzeit folgende Gewässer: Der Greifensee, der Türlersee, der Hüttnersee, der Pfäffikersee, die Katzenseen, das Neeracherried, die Altläufe der Limmat im Naturschutzreservat Dietikon, der Lützelsee, der Seeweidsee und das Uetzikerried, die Weiher im Eigental, die Altläufe der Glatt. Weitere Kleinseen und Weiher sind durch Gemeindebeschlüsse unter Schutz gestellt.
-[^15]: Fassung gemäss RRB vom 18. Dezember 2002 (OS 57, 399). In Kraft seit 1. April 2003.
-[^16]: SR 747.201.1.
-[^17]: Fassung gemäss RRB vom 21. März 2001 (OS 56, 515). In Kraft seit 1. April 2001.
-[^18]: Fassung gemäss RRB vom 3. November 2010 (OS 65, 817; ABl 2010, 2429). In Kraft seit 1. Januar 2011.
-[^19]: Gegenstandslos durch Aufhebung der Rheinschifffahrtsverordnung auf 18. September 1991 (OS 51, 804).
-[^20]: Obsolet.
-[^21]: Aufgehoben durch RRB vom 21. März 2001 (OS 56, 515). In Kraft seit 1. April 2001.
-[^22]: Fassung gemäss RRB vom 19. Juli 2006 (OS 61, 314; ABl 2006, 1062). In Kraft seit 15. Mai 2006.
+[^13]: Fassung gemäss RRB vom 19. November 2014 (OS 70, 12; ABl 2014-11-28). In Kraft seit 15. Februar 2016.
+[^14]: LS 747.4.
+[^15]: In Schutzgebieten, die auf kantonalen Verordnungen beruhen, befinden sich zurzeit folgende Gewässer: Der Greifensee, der Türlersee, der Hüttnersee, der Pfäffikersee, die Katzenseen, das Neeracherried, die Altläufe der Limmat im Naturschutzreservat Dietikon, der Lützelsee, der Seeweidsee und das Uetzikerried, die Weiher im Eigental, die Altläufe der Glatt. Weitere Kleinseen und Weiher sind durch Gemeindebeschlüsse unter Schutz gestellt.
+[^16]: Fassung gemäss RRB vom 18. Dezember 2002 (OS 57, 399). In Kraft seit 1. April 2003.
+[^17]: SR 747.201.1.
+[^18]: Fassung gemäss RRB vom 21. März 2001 (OS 56, 515). In Kraft seit 1. April 2001.
+[^19]: Fassung gemäss RRB vom 3. November 2010 (OS 65, 817; ABl 2010, 2429). In Kraft seit 1. Januar 2011.
+[^20]: Gegenstandslos durch Aufhebung der Rheinschifffahrtsverordnung auf 18. September 1991 (OS 51, 804).
+[^21]: Obsolet.
+[^22]: Aufgehoben durch RRB vom 21. März 2001 (OS 56, 515). In Kraft seit 1. April 2001.
+[^23]: Fassung gemäss RRB vom 19. Juli 2006 (OS 61, 314; ABl 2006, 1062). In Kraft seit 15. Mai 2006.
