@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 6 05.01"
 title: "Règlement d’application de la loi sur l’administration des communes"
 lang: "fr"
-version: "2015-12-09"
-source: "https://www.lexfind.ch/tolv/173979/fr"
+version: "2016-02-15"
+source: "https://www.lexfind.ch/tolv/173980/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31291"
 format: "pdf"
 ---
@@ -301,8 +301,7 @@ Art. 51(17)
 Section 6(2) Plan financier
 Art. 52(2) Présentation
 1 Un plan financier doit, en principe, être établi périodiquement et communiqué au conseil municipal à titre d’information.
-2 L’établissement d’un plan financier est obligatoire pour les communes qui présentent un budget comportant un excédent de charges, selon l’article 77 de la loi sur l’administration des
-communes. (4)
+2 L’établissement d’un plan financier est obligatoire pour les communes qui présentent un budget comportant un excédent de charges, selon l’article 98 (21) de la loi. (4)
 3 Dans ce cas, le plan financier est transmis pour approbation au département. (4)
 Art. 53(2) Plan financier
 Contenu
@@ -312,8 +311,8 @@ a) une vue d’ensemble sur les charges et les revenus du compte de fonctionneme
 b) une récapitulation des investissements;
 c) une estimation des besoins financiers et des possibilités de financement;
 d) une vue d’ensemble sur l’évolution du patrimoine et de l’endettement.
-2 Pour les communes qui présentent un budget comportant un excédent de charges, selon l’article 77 de la loi sur l’administration des communes, le plan financier doit en outre
-démontrer un retour à l’équilibre budgétaire dans un délai de 4 ans.(4)
+2 Pour les communes qui présentent un budget comportant un excédent de charges, selon l’article 98 (21) de la loi, le plan financier doit en outre démontrer un retour à l’équilibre
+budgétaire dans un délai de 4 ans.(4)
 3 Pour les communes visées à l’alinéa 2 du présent article et dont le budget de fonctionnement excède 500 millions de francs, le Conseil d’Etat peut proroger le délai de retour à
 l’équilibre budgétaire de 4 ans au plus.(6)
 
@@ -335,8 +334,8 @@ d) les comptes.
 3 La commission propose au conseil municipal l’approbation ou le refus des délibérations portant sur les objets mentionnés à l’alinéa 1.
 
 Section 3(2) Contrôle fiduciaire
-
 Art. 56(2) Organe de contrôle
+
 1 Le conseil administratif ou le maire désigne un organe de contrôle fiduciaire, soit :
 a) le service du contrôle financier de la Ville de Genève, pour les comptes de la Ville de Genève;
 b) les membres de l’un des groupes affiliés à la Chambre suisse des sociétés fiduciaires et des experts-comptables, ainsi que les membres de l’Association suisse des expertscomptables universitaires;
@@ -355,7 +354,7 @@ Art. 60(2) Opérations délictueuses
 Si l’organe de contrôle fiduciaire découvre des opérations délictueuses, au sens du droit pénal, il l’annonce immédiatement et simultanément au conseil administratif ou au maire et au
 département.
 Art. 61(2) Contrôle par le département
-Le contrôle effectué par le département, conformément à l’article 73, alinéa 4, de la loi, est facturé annuellement aux communes.
+Le contrôle effectué par le département, conformément à l’article 94 (21), alinéa 4, de la loi, est facturé annuellement aux communes.
 
 Section 4(2) Contrôles par le département
 Art. 62(2) Contenu du contrôle
@@ -430,6 +429,7 @@ vigueur
 15.05.2014
 20.08.2014
 02.12.2015
+15.02.2016
 
 03.12.2001
 06.03.2003
@@ -443,6 +443,7 @@ vigueur
 15.05.2014
 27.08.2014
 09.12.2015
+15.02.2016
 
 Modifications :
 1. n.t. : 21/2, 24, 30; a. : 22, 25-26, 29
@@ -470,3 +471,4 @@ n.t. : 34/1-3, 34/6, 34/7b
 18. n.t. : rectification selon 7C/1, B 2 05 (1/1)
 19. n.t. : 34/1, 34/9
 20. n. : 29A, 29B, 29C
+21. n.t. : rectification selon 7C/1, B 2 05 (52/2, 53/2, 61)
