@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "787"
 title: "Verordnung über die Schifffahrt"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/59240/de"
+version: "2016-02-15"
+source: "https://www.lexfind.ch/tolv/59241/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11210"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 Nr. 787
 Verordnung
 über die Schifffahrt
-vom 18. Februar 2011 (Stand 1. Januar 2014)
+vom 18. Februar 2011 (Stand 15. Februar 2016)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf Artikel 58 des Bundesgesetzes über die Binnenschifffahrt vom 3. Oktober
@@ -316,8 +316,7 @@ Nr. 787
 
 4
 
-Die Bewilligung gilt nur für Schiffe, die auf den Vermieter oder die Vermieterin eingelöst und im Schiffsausweis als Mietschiffe eingetragen sind. Die Bewilligung kann
-entzogen werden, wenn die Voraussetzungen für ihre Erteilung nicht mehr gegeben sind,
+Die Bewilligung gilt nur für Schiffe, die auf den Vermieter oder die Vermieterin eingelöst und im Schiffsausweis als Mietschiffe eingetragen sind. Die Bewilligung kann entzogen werden, wenn die Voraussetzungen für ihre Erteilung nicht mehr gegeben sind,
 die Vorschriften wiederholt und in grober Weise verletzt wurden oder die Auflagen missachtet werden.
 
 § 17
@@ -437,6 +436,11 @@ Hafen).
 2
 In der erweiterten Uferzone gelten die bundesrechtlichen Vorschriften über die äussere
 Uferzone.
+3
+
+Das Strassenverkehrsamt kann in der erweiterten Uferzone des Luzerner Seebeckens,
+nicht aber in der inneren und der äusseren Uferzone, im Rahmen von Schiffsprüfungen
+Probefahrten und Geräuschmessungen auch mit erhöhter Geschwindigkeit durchführen. *
 
 § 24
 
@@ -453,7 +457,7 @@ Die Verwendung von Segelbrettern ist in der erweiterten Uferzone der Luzerner Se
 
 2
 
-Die Verwendung von Drachensegelbrettern ist auf dem luzernischen Gebiet mit Ausnahme der erweiterten Uferzonen der Luzerner Seebucht und der Horwer Seebucht freigegeben.
+Die Verwendung von Drachensegelbrettern ist auf luzernischem Gebiet in der erweiterten Uferzone der Luzerner Seebucht und der Horwer Seebucht untersagt. *
 
 § 26
 
@@ -478,11 +482,6 @@ Schiffe mit Verbrennungsmotoren, welche die Emissionsgrenzwerte gemäss Ziffer
 7.2 der Verordnung über die Abgasemissionen von Schiffsmotoren auf schweizerischen Gewässern vom 13. Dezember 199310 nicht erfüllen,
 e.
 Schiffe mit Maschinenantrieb ohne Standplatz auf oder am Sempachersee,
-f.
-Wasserflugzeuge, Luftkissen-, Tragflügel- und Unterseeboote sowie ähnliche
-Schwimmkörper,
-g.
-bewegliche Flosse mit Aufbauten.
 1
 
 9
@@ -495,8 +494,13 @@ Nr. 787
 
 9
 
-2
+f.
 
+Wasserflugzeuge, Luftkissen-, Tragflügel- und Unterseeboote sowie ähnliche
+Schwimmkörper,
+g.
+bewegliche Flosse mit Aufbauten.
+2
 Die in Absatz 1a festgesetzte Höhe gilt nicht für Arbeitsschiffe sowie für Schiffe, die
 zur Ausübung der Berufsfischerei oder zum gewerbsmässigen Fahrschulunterricht verwendet werden.
 
@@ -552,13 +556,14 @@ Das Fahren mit Wasserski und mit entsprechenden aufblasbaren und ähnlichen Ger�
 ist nur innerhalb folgender Zone (Wasserskizone) gestattet:
 a.
 Begrenzungslinie seeabwärts: zwischen den Fixpunkten Kirche Nottwil (Koordinaten 653 100/220 400) und Kirche Eich (Koordinaten 655 400/222 700),
-b.
-Begrenzungslinie rund 1,2 km seeaufwärts: zwischen den Fixpunkten Seite Sempach Ferienhaus Felber (Koordinaten 656 200/221 650) und Seite Nottwil Einmündung des Meienbaches (Ufervorsprung, Koordinaten 654 700/219 900),
 
 10
 
 Nr. 787
 
+b.
+
+Begrenzungslinie rund 1,2 km seeaufwärts: zwischen den Fixpunkten Seite Sempach Ferienhaus Felber (Koordinaten 656 200/221 650) und Seite Nottwil Einmündung des Meienbaches (Ufervorsprung, Koordinaten 654 700/219 900),
 c.
 Begrenzungslinie gegen Eich und Nottwil: 300 m Uferabstand.
 3
@@ -579,6 +584,17 @@ verfügten und bis zum 31. März eine neue Bewilligung beantragen, haben bei der
 Die Bewilligung verfällt mit der Ausserverkehrsetzung des Schiffes. Sie kann entzogen
 werden bei Fahrten ausserhalb der erlaubten Zone oder bei Verletzung von Verkehrsregeln mit Gefährdung des Schiffsverkehrs.
 
+§ 32a *
+
+Drachensegelbretter
+Die Verwendung von Drachensegelbrettern ist nordwestlich der Begrenzungslinie zwischen den Fixpunkten Kirche Nottwil (Koordinaten 653 100/220 400) und Steganlage
+beim nördlichen Ortseingang Eich (Koordinaten 654 780/222 700) untersagt.
+1
+
+2
+
+Auf dem übrigen Seegebiet ist ein Abstand von mindestens 300 m zum Ufer einzuhalten. Diese Uferzone darf nur auf dem kürzesten Weg zum Starten und Landen an geeigneten Orten befahren werden. Vorbehalten bleiben die Einschränkungen gemäss der Verordnung zum Schutz des Sempachersees und seiner Ufer vom 14. Februar 2003 11.
+
 § 33
 
 Warteliste
@@ -592,6 +608,14 @@ werdender Plätze Vorrang.
 3
 
 Die Bewilligungszusicherung verfällt, wenn innert sechs Monaten kein Schiff immatrikuliert wird.
+
+11
+
+SRL Nr. 711c
+
+Nr. 787
+
+11
 
 § 34
 1
@@ -611,16 +635,11 @@ Wasserflugzeuge, Luftkissen-, Tragflügel- und Unterseeboote sowie ähnliche
 Schwimmkörper,
 c.
 bewegliche Flosse mit Aufbauten.
-1
-
-Nr. 787
-
-11
-
 2
-
 Die Höchstmasse gemäss Absatz 1a gelten nicht für Güterschiffe, Schiffe der öffentlichen Dienste und Schiffe für Forschungszwecke sowie für schwimmende Geräte für
 Arbeiten auf dem Wasser.
+1
+
 3
 
 Das Strassenverkehrsamt kann bei Vorliegen triftiger Gründe für die Berufsfischer
@@ -648,6 +667,10 @@ d.
 Ruderboote.
 1
 
+12
+
+Nr. 787
+
 § 37
 
 Zulassungsbewilligung
@@ -668,10 +691,6 @@ Wird ein Schiff ausser Verkehr gesetzt und nicht innerhalb eines Jahres durch ei
 4
 
 Wird ein Halterwechsel nicht gemeldet und dadurch die Zulassungsbewilligung missbräuchlich verwendet, ist diese zu entziehen.
-
-12
-
-Nr. 787
 
 § 38
 
@@ -702,12 +721,23 @@ Schiffe mit Verbrennungsmotoren dürfen bei Nacht nicht verkehren. Das Nachtfahr
 1
 
 2
+3
 
 Ausserhalb der Uferzone beträgt die zulässige Höchstgeschwindigkeit 20 km/h.
 
-3
+Das Fahren mit Wasserski und ähnlichen Geräten sowie mit Drachensegelbrettern ist
+untersagt. *
 
-Das Fahren mit Wasserski und ähnlichen Geräten ist untersagt.
+Nr. 787
+
+13
+
+2.4 Zugersee *
+§ 40a *
+1
+
+Bei der Verwendung von Drachensegelbrettern auf luzernischem Gebiet ist zum Seeufer ein Abstand von mindestens 150 m einzuhalten. Diese Uferzone darf nur zum Starten
+und Landen befahren werden.
 
 3 Schlussbestimmungen
 § 41
@@ -715,23 +745,14 @@ Das Fahren mit Wasserski und ähnlichen Geräten ist untersagt.
 Aufhebung bisherigen Rechts
 Folgende Erlasse werden aufgehoben:
 a.
-Verordnung über die Schiffahrt vom 11. Januar 198211,
+Verordnung über die Schiffahrt vom 11. Januar 198212,
 b.
-Interkantonale Verordnung über die Schiffahrt auf dem Zugersee vom 28. Dezember 195012.
+Interkantonale Verordnung über die Schiffahrt auf dem Zugersee vom 28. Dezember 195013.
 1
-
-11
-12
-
-G 1982 32 (SRL Nr. 787)
-V XIV 530 (SRL Nr. 795)
-
-Nr. 787
 
 § 42
 
-13
-Änderung eines Erlasses13
+Änderung eines Erlasses14
 
 § 43
 
@@ -748,20 +769,24 @@ b.
 mit Verbrennungsmotoren mit einer Antriebsleistung über 70 kW,
 c.
 deren Verbrennungsmotoren die Emissionsgrenzwerte gemäss Ziffer 7.2 der Verordnung über die Abgasemissionen von Schiffsmotoren auf schweizerischen
-Gewässern vom 13. Dezember 199314 nicht erfüllen,
+Gewässern vom 13. Dezember 199315 nicht erfüllen,
 können auf dem See bleiben. Bei einem künftigen Schiffs- oder Motorwechsel sind die
 Beschränkungen einzuhalten.
 
 § 44
 1
 
+12
 13
-
 14
+
+15
 
 Inkrafttreten
 Die Verordnung tritt am 1. März 2011 in Kraft. Sie ist zu veröffentlichen.
 
+G 1982 32 (SRL Nr. 787)
+V XIV 530 (SRL Nr. 795)
 Gemäss Sammelerlass LexWork XML vom 3. März 2015 (G 2015 91) wurde diese Bestimmung
 betreffend Fremdänderungen aus dem Erlass entfernt.
 SR 747.201.3
@@ -773,22 +798,52 @@ Nr. 787
 Änderungstabelle - nach Paragraf
 Element
 Erlass
+§ 23 Abs. 3
+§ 25 Abs. 2
+§ 32a
+§ 40 Abs. 3
+Titel 2.4
+§ 40a
 § 43 Abs. 2
 
 Beschlussdatum
 18.02.2011
+19.01.2016
+19.01.2016
+19.01.2016
+19.01.2016
+19.01.2016
+19.01.2016
 25.11.2011
 
 Inkrafttreten
 01.03.2011
+15.02.2016
+15.02.2016
+15.02.2016
+15.02.2016
+15.02.2016
+15.02.2016
 12.02.2012
 
 Änderung
 Erstfassung
+eingefügt
+geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
 geändert
 
 Fundstelle G
 G 2011 87
+G 2016 1
+G 2016 1
+G 2016 1
+G 2016 1
+G 2016 1
+G 2016 1
 G 2012 66
 
 Nr. 787
@@ -799,19 +854,49 @@ Nr. 787
 Beschlussdatum
 18.02.2011
 25.11.2011
+19.01.2016
+19.01.2016
+19.01.2016
+19.01.2016
+19.01.2016
+19.01.2016
 
 Inkrafttreten
 01.03.2011
 12.02.2012
+15.02.2016
+15.02.2016
+15.02.2016
+15.02.2016
+15.02.2016
+15.02.2016
 
 Element
 Erlass
 § 43 Abs. 2
+§ 23 Abs. 3
+§ 25 Abs. 2
+§ 32a
+§ 40 Abs. 3
+Titel 2.4
+§ 40a
 
 Änderung
 Erstfassung
 geändert
+eingefügt
+geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
 
 Fundstelle G
 G 2011 87
 G 2012 66
+G 2016 1
+G 2016 1
+G 2016 1
+G 2016 1
+G 2016 1
+G 2016 1
