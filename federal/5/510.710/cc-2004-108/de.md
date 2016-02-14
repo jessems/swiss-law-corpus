@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/108"
 title: "Verordnung vom 11. Februar 2004 über den militärischen Strassenverkehr (VMSV)"
 short: "VMSV"
 lang: "de"
-version: "2015-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/108/20150701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-108-20150701-de-pdf-a.pdf"
+version: "2016-02-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/108/20160215/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-108-20160215-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 510.710
 
 (VMSV)
-vom 11. Februar 2004 (Stand am 1. Juli 2015)
+vom 11. Februar 2004 (Stand am 15. Februar 2016)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 2, 8, 30 Absatz 4, 43, 55, 57, 106 des
@@ -109,10 +109,7 @@ c.
 
 Militärdienst ist der besoldete Truppendienst.
 
-d.
-
-... 9
-
+d.9 …
 e.
 
 Werkinterner Verkehr ist der Fahrverkehr auf militärischen Arealen oder
@@ -175,19 +172,23 @@ VBS
 für das Eidgenössische Departement für Verteidigung,
 Bevölkerungsschutz und Sport;
 
-d.10 LBA
+d.10
+
+LBA
 
 für die Logistikbasis der Armee und ihr unterstellten Logistikbetriebe der Armee;
 
-e.11 LVb Log
+e.11
+
+LVb Log
 
 für den Lehrverband Logistik;
 
 f.
 
-für das Strassenverkehrs- und Schifffahrtsamt Armee.
-
 SVSAA
+
+für das Strassenverkehrs- und Schifffahrtsamt Armee.
 
 2 Es werden folgende Abkürzungen für Erlasse verwendet:
 
@@ -254,10 +255,11 @@ h.
 
 VTS
 
-für die Verordnung vom 19. Juni 199519 über die technischen
-Anforderungen an Strassenfahrzeuge;
+für die Verordnung vom 19. Juni 199519 über die technischen Anforderungen an Strassenfahrzeuge;
 
-i.20 VFBF
+i.20
+
+VFBF
 
 für die Verordnung vom 23. Februar 200521 über die Fahrzeuge des Bundes und ihre Führer und Führerinnen.
 
@@ -573,8 +575,8 @@ oder Motorfahrzeugführerinnen bis zur Ausstellung der militärischen Fahrberech
 
 26
 
-Ausdruck gemäss Ziff. I der V vom 14. Juni 2013, in Kraft seit 1. Juli 2013 (AS 2013
-1801). Diese Änd. ist im ganzen Erlass berücksichtigt.
+Ausdruck gemäss Ziff. I der V vom 14. Juni 2013, in Kraft seit 1. Juli 2013
+(AS 2013 1801). Diese Änd. ist im ganzen Erlass berücksichtigt.
 
 7
 
@@ -587,12 +589,7 @@ Gesellschaftswagen; Kranwagen
 
 1 Die
 
-Fahrberechtigungskategorie
-930
-mit
-entsprechendem
-PISAAusbildungscode berechtigt zum Führen von Gesellschaftswagen, sofern die zu
-transportierenden Personen:
+Fahrberechtigungskategorie 930 mit entsprechendem PISA-Ausbildungscode berechtigt zum Führen von Gesellschaftswagen, sofern die zu transportierenden Personen:
 a.
 
 Militärdienst absolvieren; oder
@@ -652,8 +649,8 @@ Fassung gemäss Ziff. I der V vom 14. Juni 2013, in Kraft seit 1. Juli 2013
 SR 832.312.15
 Aufgehoben durch Ziff. I der V vom 14. Juni 2013, mit Wirkung seit 1. Juli 2013
 (AS 2013 1801).
-Ausdruck gemäss Ziff. I der V vom 14. Juni 2013, in Kraft seit 1. Juli 2013 (AS 2013
-1801). Diese Änd. ist im ganzen Erlass berücksichtigt.
+Ausdruck gemäss Ziff. I der V vom 14. Juni 2013, in Kraft seit 1. Juli 2013
+(AS 2013 1801). Diese Änd. ist im ganzen Erlass berücksichtigt.
 Fassung gemäss Ziff. I der V vom 12. Nov. 2008, in Kraft seit 1. Jan. 2009
 (AS 2008 5653).
 
@@ -798,7 +795,7 @@ Militärischer Strassenverkehr. V
 3 Zur Abnahme der Führerprüfung für nicht geländegängige Personenwagen sind
 
 bei Vorliegen der Führerausweiskategorie B auch die Verantwortlichen für Verkehr und Transport berechtigt.41
-4 ... 42
+4 …42
 
 4. Abschnitt:
 Erteilung der militärischen Fahrberechtigung und Nachkontrollen
@@ -946,9 +943,7 @@ er oder sie die Anforderungen und Voraussetzungen zur Erteilung des zivilen Füh
 erfüllt;
 
 e.49 er oder sie den medizinischen Anforderungen nicht mehr genügt.
-2 Die militärische Fahrberechtigung wird für immer und für alle Kategorien ent-
-
-zogen. Eine Wiedererteilung ist ausgeschlossen.50
+2 Die militärische Fahrberechtigung wird für alle Kategorien entzogen.50
 3 Gegen den Entzug der militärischen Fahrberechtigung kann Dienstbeschwerde
 
 geführt werden.
@@ -964,6 +959,7 @@ Grundsatz
 Das SVSAA kann in begründeten Einzelfällen mit Zustimmung des ASTRA für
 Militärfahrzeuge Ausnahmen von der VTS51 sowie von den Vorschriften über
 Masse und Gewichte der Fahrzeuge und deren Ladung anordnen.
+
 48
 49
 50
@@ -973,8 +969,8 @@ Fassung gemäss Ziff. I der V vom 12. Nov. 2008, in Kraft seit 1. Jan. 2009
 (AS 2008 5653).
 Fassung gemäss Ziff. I der V vom 14. Juni 2013, in Kraft seit 1. Juli 2013
 (AS 2013 1801).
-Fassung gemäss Ziff. I der V vom 14. Juni 2013, in Kraft seit 1. Juli 2013
-(AS 2013 1801).
+Fassung gemäss Ziff. II der V vom 13. Jan. 2016, in Kraft seit 15. Febr. 2016
+(AS 2016 393).
 SR 741.41
 
 13
@@ -1139,21 +1135,19 @@ b.
 als Besucher oder Besucherin bei militärischen Übungen, Besuchstagen,
 Fahnen- oder Standartenübergaben, Beförderungsfeiern oder ausserdienstlichen militärischen Veranstaltungen transportiert werden müssen;
 
-c.
-
-an organisierten militärischen Führungen teilnehmen oder im Rahmen von
-bewilligten Truppeneinsätzen nach der Verordnung vom 8. Dezember
-199762 über den Einsatz militärischer Mittel für zivile und ausserdienstliche Tätigkeiten transportiert werden müssen;
-
+c.62 an organisierten militärischen Führung teilnehmen oder im Rahmen von
+bewilligten Truppeneinsätzen nach der Verordnung vom 21. August
+201363 über die Unterstützung ziviler oder ausserdienstlicher Tätigkeiten
+mit militärischen Mitteln transportiert werden müssen;
 d.
 
 aus anderen dienstlichen oder militärischen Gründen mitfahren müssen;
 
 e.
 
-in Notfällen oder zur Hilfeleistung mitgeführt werden.63
+in Notfällen oder zur Hilfeleistung mitgeführt werden.64
 
-3 ... 64
+3 …65
 
 Art. 48
 
@@ -1168,18 +1162,20 @@ Dienstliche Verwendung ziviler Fahrzeuge
 1 In besonderen Fällen kann die vorübergehende dienstliche Verwendung ziviler
 
 Personenwagen bewilligt werden. Für diese gelten im Übrigen die Artikel 144 ff.
-VVA65.
-
+VVA66.
 61
 62
 63
 64
 65
+66
 
 16
 
 Eingefügt durch Ziff. I der V vom 14. Juni 2013, in Kraft seit 1. Juli 2013
 (AS 2013 1801).
+Fassung gemäss Ziff. II der V vom 13. Jan. 2016, in Kraft seit 15. Febr. 2016
+(AS 2016 393).
 SR 513.74
 Fassung gemäss Ziff. I der V vom 14. Juni 2013, in Kraft seit 1. Juli 2013
 (AS 2013 1801).
@@ -1207,17 +1203,17 @@ genügend Lüftung zu sorgen.
 
 2 Der Personentransport auf Ladebrücken von Militärfahrzeugen mit Hebebühnen
 
-oder Wechselabrollaufbauten ist verboten.66
+oder Wechselabrollaufbauten ist verboten.67
 3 Mitfahrende dürfen nicht durch mitgeführte Gegenstände oder Stoffe gefährdet
 
 werden.
-4 ... 67
+4 …68
 5 Das Mitführen von Personen auf dem Oberbau gepanzerter Rad- und Raupen-
 
 fahrzeuge ist verboten. Auf den übrigen Ausnahme- und Arbeitsfahrzeugen dürfen
 sich Mitfahrende nötigenfalls während der Fahrt ausserhalb der Führerkabine
 aufhalten. Sie müssen sich genügend festhalten können.
-6 ... 68
+6 …69
 7 Angehörige der Armee dürfen zum Abrollen und Einziehen von Feuerwehr-
 
 schläuchen auf dem Fahrzeug auch stehend mitfahren, sofern sie sich festhalten
@@ -1227,7 +1223,7 @@ können und nicht schneller als 30 km/h gefahren wird.
 Fahrzeugen, die mit aufgesetzter Schutzmaske, geschlossenen Luken,
 Nachtsichtgeräten oder Restlichtverstärkern geführt werden, dürfen Angehörige
 der Armee nur mitfahren, wenn die Sicherheitsmassnahmen nach Artikel 69
-ergriffen worden sind.69
+ergriffen worden sind.70
 
 Art. 51
 
@@ -1241,10 +1237,10 @@ montiert werden.
 2 Fährt der Leitungsbauwagen im Schritttempo, so darf mit der nötigen Vorsicht
 vom Trittbrett auf- und abgesprungen werden.
 3 Wird beim Leitungsbau nicht schneller als mit 30 km/h gefahren, gilt folgendes:
-66
 67
 68
 69
+70
 
 Fassung gemäss Ziff. I der V vom 12. Nov. 2008, in Kraft seit 1. Jan. 2009
 (AS 2008 5653).
@@ -1298,7 +1294,7 @@ Auffahren verhindert.
 Langlaufspur mitziehen.
 3 Die Skifahrer oder Skifahrerinnen müssen sich am Zugseil so festhalten, dass sie
 
-sich sofort loslösen können. Der Lenker oder die Lenkerin informiert die Skifahrer oder Skifahrerinnen vor der Fahrt, wie sie sich zu verhalten haben.70
+sich sofort loslösen können. Der Lenker oder die Lenkerin informiert die Skifahrer oder Skifahrerinnen vor der Fahrt, wie sie sich zu verhalten haben.71
 
 4. Abschnitt: Ausnahmefahrzeuge und Ausnahmetransporte
 Art. 54
@@ -1309,10 +1305,10 @@ Bewilligungspflicht
 
 sowie Ausnahmetransporte ausserhalb von Kasernenarealen, Übungsplätzen und
 dergleichen sind ohne Bewilligung gestattet, wenn folgende Masse und Gewichte
-nicht überschritten werden:71
+nicht überschritten werden:72
 
-70
 71
+72
 
 18
 
@@ -1345,8 +1341,8 @@ Militärischer Strassenverkehr. V
 
 510.710
 
-f.72 ein Betriebsgewicht von 44 t;
-g.73 eine Achsbelastung von 12 t bei Einzelachsen, von 20 t bei Doppelachsen
+f.73 ein Betriebsgewicht von 44 t;
+g.74 eine Achsbelastung von 12 t bei Einzelachsen, von 20 t bei Doppelachsen
 und von 30 t bei Dreifachachsen.
 2 Werden die Masse und Gewichte nach Absatz 1 überschritten, ist eine Bewilli-
 
@@ -1384,17 +1380,17 @@ Fahrten mit Raupenfahrzeugen der Hauptkategorie 950 ausserhalb von
 Kasernenarealen, Arealen der Logistikbetriebe der Armee und Übungsplätzen ist
 grundsätzlich eine Bewilligung der Militärpolizei erforderlich. Diese hört die
 zuständigen zivilen Behörden an und verfügt die notwendigen Auflagen und
-Sicherheitsmassnahmen.74
+Sicherheitsmassnahmen.75
 
 2 Ohne Bewilligung dürfen ausser auf Autostrassen und Autobahnen verkehren:
 
-a.75 Bergepanzer zur Hilfeleistung;
+a.76 Bergepanzer zur Hilfeleistung;
 b.
 
-72
 73
 74
 75
+76
 
 Schützenpanzer der Baureihe M 113;
 
@@ -1444,7 +1440,7 @@ Anhalten.
 5 Bei Fahrten auf öffentlichen Strassen ist an der Spitze der Kolonne oder des
 
 einzelnen Raupenfahrzeugs ein Begleitfahrzeug mit eingeschaltetem gelbem
-Gefahrenlicht einzusetzen. Auf Autostrassen und Autobahnen fährt das Begleitfahrzeug hinter der Kolonne oder dem Einzelfahrzeug.76
+Gefahrenlicht einzusetzen. Auf Autostrassen und Autobahnen fährt das Begleitfahrzeug hinter der Kolonne oder dem Einzelfahrzeug.77
 6 Ohne Begleitfahrzeuge dürfen ausser auf Autostrassen und Autobahnen verkeh-
 
 ren:
@@ -1454,7 +1450,7 @@ Schützenpanzer der Baureihe M 113;
 
 b.
 
-Raupentransportwagen M 548.77
+Raupentransportwagen M 548.78
 
 5. Kapitel: Gefahrguttransporte
 Art. 58
@@ -1467,17 +1463,17 @@ dieser Verordnung.
 2 Das VBS kann die Anhänge 1 und 2 dieser Verordnung mit Zustimmung des
 
 UVEK ändern.
-Art. 5978
+Art. 5979
 
-Ausbildung79
+Ausbildung80
 
 1 Wer Gefahrgut transportiert, muss eine entsprechende Ausbildung absolviert
 
 haben.
-76
 77
 78
 79
+80
 
 20
 
@@ -1496,8 +1492,8 @@ Militärischer Strassenverkehr. V
 
 2 Das SVSAA definiert die Ausbildungs- und Prüfungsvorgaben in Anlehnung an
 
-die Vorschriften des ADR80.
-3 ... 81
+die Vorschriften des ADR81.
+3 …82
 
 6. Kapitel: Regeln für den Fahrverkehr
 1. Abschnitt: Fahrfähigkeit
@@ -1511,36 +1507,36 @@ Tätigkeiten führt, ist dafür verantwortlich, dass er oder sie fahrfähig ist.
 sie muss der vorgesetzten Person die Umstände melden, die ihm oder ihr das
 Fahren erschweren oder verunmöglichen. Die Fahrunfähigkeit gilt in jedem Fall
 als erwiesen, wenn er oder sie gegen die Vorgaben in den Artikeln 60–63
-verstösst.82
+verstösst.83
 2 Grundsätzlich überwachen die Vorgesetzten die Fahrfähigkeit der Fahrzeugfüh-
 
 rer und Fahrzeugführerinnen.
 3 Militärisches Personal sowie Fachlehrer und Fachlehrerinnen, die in ihrer beruf-
 
 lichen Tätigkeit Militärfahrzeuge führen, unterstehen bezüglich Fahrfähigkeit der
-zivilen Strassenverkehrsgesetzgebung. Die Artikel 61–63 sind nicht anwendbar.83
-Art. 6184
+zivilen Strassenverkehrsgesetzgebung. Die Artikel 61–63 sind nicht anwendbar.84
+Art. 6185
 
 Ruhe- und Lenkzeit
 
 1 Wer ein Fahrzeug im Militärdienst führt, muss zu jedem Zeitpunkt dieser Tätig-
 
-keit innerhalb der vorangegangenen 24 Stunden eine zusammenhängende Ruhezeit von sechs Stunden einhalten.85
+keit innerhalb der vorangegangenen 24 Stunden eine zusammenhängende Ruhezeit von sechs Stunden einhalten.86
 2 Bei Übungen kann die Ruhezeit aufgeteilt werden. In diesem Fall muss sie
 
 mindestens 8 Stunden dauern. Möglich ist eine Aufteilung in Blöcke von einmal 4
 und zweimal 2 Stunden, einmal 5 und einmal 3 Stunden oder zweimal 4 Stunden.
 3 Als Ruhezeit gilt:
 
-a.86 die Zeit, in welcher der Lenker oder die Lenkerin frei von dienstlichen
+a.87 die Zeit, in welcher der Lenker oder die Lenkerin frei von dienstlichen
 Verrichtungen ist und Gelegenheit zum Schlafen hat;
-80
 81
 82
 83
 84
 85
 86
+87
 
 SR 0.741.621
 Aufgehoben durch Ziff. I der V vom 14. Juni 2013, mit Wirkung seit 1. Juli 2013
@@ -1569,20 +1565,20 @@ der allgemeine Urlaub (ohne Hin- und Rückweg).
 5 Die reine Lenkzeit darf innerhalb von 24 Stunden 10 Stunden nicht überschrei-
 
 ten.
-Art. 6287
+Art. 6288
 
 Einsatzzeitkontrolle
 
 Wer ein Fahrzeug im Militärdienst führt, muss eine Einsatzzeitkontrolle über die
 der Fahrt vorangegangenen 24 Stunden führen und diese stets auf sich tragen.
-Art. 6388
+Art. 6389
 
 Alkohol- und Betäubungsmittelkonsum
 
 1 Wer weiss oder nach den Umständen wissen kann, dass er oder sie im Militär-
 
 dienst oder für die ausserdienstlichen militärischen Tätigkeiten ein Motorfahrzeug
-führen muss, darf ab sechs Stunden vor Antritt der Fahrt keinen Alkohol trinken.89
+führen muss, darf ab sechs Stunden vor Antritt der Fahrt keinen Alkohol trinken.90
 2 Er oder sie darf kein Motorfahrzeug führen, wenn er oder sie eine Blutalkohol-
 
 konzentration von 0,10 Promille oder mehr aufweist oder eine Alkoholmenge im
@@ -1594,22 +1590,22 @@ konsumiert wurden.
 
 beeinträchtigen können, muss der Fahrzeugführer oder die Fahrzeugführerin dies
 dem Truppenarzt oder der Truppenärztin unverzüglich melden und den Vorgesetzten oder die Vorgesetzte über eine Einschränkung der Fahrfähigkeit informieren. In diesem Fall darf er oder sie als Fahrer oder Fahrerin nicht eingesetzt werden.
-Art. 63a90
+Art. 63a91
 
 Verfahren
 
 Für die Feststellung der Missachtung des Alkoholverbotes gelten für die zuständigen militärischen Behörden die Vorgaben der zivilen Strassenverkehrsgesetzgebung. Vorbehalten bleiben die Artikel 63b und 63c.
-Art. 63b91
+Art. 63b92
 
 Anerkennung des Ergebnisses der Atem-Alkoholprobe
 
 Die Missachtung des Alkoholverbotes gilt als festgestellt, wenn der tiefere Wert
 der beiden Atem-Alkoholmessungen einer Blutalkoholkonzentration von 0,10
-87
 88
 89
 90
 91
+92
 
 22
 
@@ -1630,7 +1626,7 @@ Militärischer Strassenverkehr. V
 
 Promille und mehr, aber weniger als 0,80 entspricht und der Fahrzeugführer oder
 die Fahrzeugführerin diesen Wert anerkennt.
-Art. 63c92
+Art. 63c93
 
 Blutuntersuchung
 
@@ -1649,7 +1645,7 @@ diese Verordnung keine Ausnahmen oder Ergänzungen vorsieht.
 
 werden, wenn militärische Bedürfnisse es erfordern und die nötigen Sicherheitsmassnahmen sowie Vorkehrungen im Interesse des übrigen Verkehrs getroffen
 worden sind. Dies ist jedoch ausgeschlossen auf Autostrassen und Autobahnen.
-Art. 6593
+Art. 6594
 
 Höchstgeschwindigkeiten
 
@@ -1679,8 +1675,8 @@ Autobahnen und Autostrassen
 
 verkehren:
 
-92
 93
+94
 
 Eingefügt durch Ziff. I der V vom 12. Nov. 2008, in Kraft seit 1. Jan. 2009
 (AS 2008 5653).
@@ -1701,7 +1697,7 @@ sich innerhalb einer Stunde folgen und zusammen mehr als 30 Motorwagen umfassen;
 b.
 
 gepanzerte Radfahrzeuge, Ausnahmefahrzeuge und Ausnahmetransporte,
-welche die Masse und Gewichte nach Artikel 54 überschreiten.94
+welche die Masse und Gewichte nach Artikel 54 überschreiten.95
 
 2 Gefechtsübungen,
 
@@ -1727,7 +1723,7 @@ Art. 68
 
 Beleuchtung
 
-1 Militärmotorfahrzeuge verkehren tagsüber mit Abblend- oder Tagfahrlicht.95
+1 Militärmotorfahrzeuge verkehren tagsüber mit Abblend- oder Tagfahrlicht.96
 2 Militärfahrzeuge
 
 dürfen nachts ohne Licht nur dort fahren, wo kein ziviler
@@ -1743,8 +1739,8 @@ Signalisation und Plantons sicherzustellen, dass keine zivilen Fahrzeuge oder
 Personen Zutritt haben. Für in die Übung einbezogene Truppen zu Fuss sind
 entsprechende Sperrzonen auszuscheiden, sofern sie selber über keine Restlichtverstärkbrillen verfügen.
 
-94
 95
+96
 
 24
 
@@ -1755,7 +1751,7 @@ Fassung gemäss Ziff. I der V vom 14. Juni 2013, in Kraft seit 1. Juli 2013
 
 Militärischer Strassenverkehr. V
 
-Art. 7096
+Art. 7097
 
 510.710
 
@@ -1767,7 +1763,7 @@ tragen.
 2 Von dieser Pflicht ausgenommen sind der Kommandant und der Rückwärtsbe-
 
 obachter von gepanzerten Raupenfahrzeugen.
-Art. 70a97
+Art. 70a98
 
 Helm und Schutzausrüstung
 
@@ -1815,8 +1811,8 @@ muss der Verkehr gemäss Artikel 9 geregelt werden.
 mindestens mit einer retroreflektierenden Leuchtweste und zwei reflektierenden
 Beinstulpen, Verkehrsregelungsorgane zusätzlich mit weissen Handschuhen mit
 Manschetten oder Armstulpen und nachts mit Stablampen ausgerüstet sein.
-96
 97
+98
 
 Fassung gemäss Ziff. I der V vom 14. Juni 2013, in Kraft seit 1. Juli 2013
 (AS 2013 1801).
@@ -1924,13 +1920,13 @@ Institut zur Analyse zugestellt wird.
 Sicherstellen von Beweismitteln; Beizug von Polizei und Militärjustiz
 Art. 79
 
-Datenaufzeichnungsgerät; Fahrtschreiber98
+Datenaufzeichnungsgerät; Fahrtschreiber99
 
 1 Bei
 
 jedem meldepflichtigen Verkehrsunfall muss, falls vorhanden, vor der
 Fahrzeugbergung oder -verschiebung der Datenträger oder das Einlageblatt des
-Fahrtschreibers auf der Unfallstelle ausgebaut bzw. sichergestellt werden.99
+Fahrtschreibers auf der Unfallstelle ausgebaut bzw. sichergestellt werden.100
 
 2 Für die Auswertung sind diese unverzüglich an das Schadenzentrum VBS zu
 
@@ -1938,7 +1934,7 @@ senden.
 3 Die Truppe ist verantwortlich, dass vor der Weiterverwendung des Fahrzeuges,
 
 spätestens jedoch nach 48 Stunden, ein neuer Datenträger eingebaut wird.
-Art. 80100
+Art. 80101
 
 Beizug des militärischen Untersuchungsrichters
 oder der militärischen Untersuchungsrichterin und der Polizei
@@ -1955,14 +1951,13 @@ b.
 die Schadensumme 50 000 Franken übersteigt.
 
 2 Die militärische oder die zivile Polizei ist beizuziehen, wenn:
-98
+99
 
 Fassung gemäss Ziff. I der V vom 12. Nov. 2008, in Kraft seit 1. Jan. 2009
 (AS 2008 5653).
-99
-Fassung gemäss Ziff. I der V vom 12. Nov. 2008, in Kraft seit 1. Jan. 2009
+100 Fassung gemäss Ziff. I der V vom 12. Nov. 2008, in Kraft seit 1. Jan. 2009
 (AS 2008 5653).
-100 Fassung gemäss Ziff. I der V vom 14. Juni 2013, in Kraft seit 1. Juli 2013
+101 Fassung gemäss Ziff. I der V vom 14. Juni 2013, in Kraft seit 1. Juli 2013
 (AS 2013 1801).
 
 27
@@ -1983,7 +1978,7 @@ c.
 
 der Sachverhalt unklar oder bestritten ist.
 
-2. Abschnitt:101 Schadenregulierung
+2. Abschnitt:102 Schadenregulierung
 Art. 81
 1 Die Schadenregulierung erfolgt durch das Schadenzentrum VBS. Bei der bewil-
 
@@ -2003,7 +1998,7 @@ Art. 82
 Aufgehoben
 
 3. Abschnitt: Meldewesen und Instandsetzung
-Art. 83102
+Art. 83103
 
 Unfall- und Schadenmeldungen
 
@@ -2038,11 +2033,11 @@ ein Schaden durch Dritte verursacht worden ist.
 leitet die Meldung mit dem Formular «Unfallmeldung/Schadenanzeige»
 innert fünf Tagen weiter:
 
-101
+102
 
 Fassung gemäss Ziff. I der V vom 14. Juni 2013, in Kraft seit 1. Juli 2013
 (AS 2013 1801).
-102 Fassung gemäss Ziff. I der V vom 14. Juni 2013, in Kraft seit 1. Juli 2013
+103 Fassung gemäss Ziff. I der V vom 14. Juni 2013, in Kraft seit 1. Juli 2013
 (AS 2013 1801).
 
 28
@@ -2069,7 +2064,7 @@ an die Militärversicherung, wenn Angehörige der Armee verletzt oder getötet w
 
 oder die Fahrzeugführerin zudem die eigene Motorfahrzeugversicherung zu
 informieren.
-Art. 84103
+Art. 84104
 Art. 85
 
 Schwere Unfälle; Benachrichtigung der Angehörigen
@@ -2084,8 +2079,8 @@ Formular umgehend zu bestätigen.
 
 unverzügliche Benachrichtigung der Angehörigen von verletzten oder getöteten
 Militärpersonen verantwortlich.
-Art. 86104
-Art. 87105
+Art. 86105
+Art. 87106
 
 Instandsetzung
 
@@ -2094,7 +2089,7 @@ von 14 Tagen repariert werden. Vorbehalten bleiben anderslautende Weisungen
 der Untersuchungsorgane, des SVSAA oder des Schadenzentrums VBS.
 
 9. Kapitel: Schlussbestimmungen
-Art. 88106
+Art. 88107
 
 Vollzug, Durchführung dieser Verordnung
 
@@ -2103,15 +2098,15 @@ Vollzug, Durchführung dieser Verordnung
 Wirken sich diese auf den zivilen Verkehr aus, so ist die Zustimmung des ASTRA
 einzuholen.
 
-103
+104
 
 Aufgehoben durch Ziff. I der V vom 14. Juni 2013, mit Wirkung seit 1. Juli 2013
 (AS 2013 1801).
-104 Aufgehoben durch Ziff. I der V vom 14. Juni 2013, mit Wirkung seit 1. Juli 2013
+105 Aufgehoben durch Ziff. I der V vom 14. Juni 2013, mit Wirkung seit 1. Juli 2013
 (AS 2013 1801).
-105 Fassung gemäss Ziff. I der V vom 14. Juni 2013, in Kraft seit 1. Juli 2013
+106 Fassung gemäss Ziff. I der V vom 14. Juni 2013, in Kraft seit 1. Juli 2013
 (AS 2013 1801).
-106 Fassung gemäss Ziff. I der V vom 12. Nov. 2008, in Kraft seit 1. Jan. 2009
+107 Fassung gemäss Ziff. I der V vom 12. Nov. 2008, in Kraft seit 1. Jan. 2009
 (AS 2008 5653).
 
 29
@@ -2127,20 +2122,20 @@ Art. 89
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 17. August 1994107 über den militärischen Strassenverkehr
+Die Verordnung vom 17. August 1994108 über den militärischen Strassenverkehr
 (VMSV) wird aufgehoben.
 Art. 90
 
 Änderung bisherigen Rechts
 
 Die nachstehenden Verordnungen werden wie folgt geändert:
-…108
+…109
 Art. 91
 
 Übergangsbestimmungen
 
 1 Der militärische eosinrote Führerausweis behält seine Gültigkeit.
-2–4 …109
+2–4 …110
 5 Vor dem 1. Januar 1995 im Verkehr gesetzte Militäranhänger werden nicht mit
 einem Unterlegkeil ausgerüstet.
 6 Militärfahrzeuge, die vor dem 1. Juli 1983 erstmals zum Verkehr zugelassen
@@ -2152,7 +2147,7 @@ Zulassungen behalten ihre Gültigkeit.
 nicht mitgeführt werden, sofern die zulässigen Zugfahrzeuge und die erlaubte
 Höchstgeschwindigkeit auf einer Tafel am Anhänger vermerkt sind. Der Ausweis
 wird bei der Abgabestelle des Anhängers hinterlegt.
-Art. 91a110
+Art. 91a111
 
 Übergangsbestimmungen zur Änderung vom 12. November 2008
 
@@ -2165,21 +2160,21 @@ Datenaufzeichnungsgerät oder Fahrtschreiber auszurüsten.
 2 Militärfahrzeuge, die vor dem 1. Januar 2000 in Verkehr gesetzt wurden, benöti-
 
 gen für Gefahrguttransporte im Stückgutverkehr keine Zulassungsbescheinigung
-gemäss ADR111.
-3 …112
+gemäss ADR112.
+3 …113
 
-107
 108
 109
+110
 
 [AS 1994 2211, 1996 158, 1997 2779 Ziff. II 29, 1998 1796 Art. 1 Ziff. 1]
 Die Änderungen können unter AS 2004 945 konsultiert werden.
 Aufgehoben durch Ziff. I der V vom 12. Nov. 2008, mit Wirkung seit 1. Jan. 2009
 (AS 2008 5653).
-110 Eingefügt durch Ziff. I der V vom 12. Nov. 2008, in Kraft seit 1. Jan. 2009
+111 Eingefügt durch Ziff. I der V vom 12. Nov. 2008, in Kraft seit 1. Jan. 2009
 (AS 2008 5653).
-111 SR 0.741.621
-112 Aufgehoben durch Ziff. I der V vom 27. Mai 2015, mit Wirkung seit 1. Juli 2015
+112 SR 0.741.621
+113 Aufgehoben durch Ziff. I der V vom 27. Mai 2015, mit Wirkung seit 1. Juli 2015
 (AS 2015 1695).
 
 30
@@ -2192,24 +2187,24 @@ Militärischer Strassenverkehr. V
 
 vor dem 1. März 2006 in Verkehr gesetzt wurden und mit quer zur Fahrtrichtung
 angeordneten Sitzbänken ausgerüstet sind, müssen nicht mit Beckengurten nachgerüstet werden.
-Art. 91b113
+Art. 91b114
 
 Übergangsbestimmung zur Änderung vom 27. Mai 2015
 
 Sofern nicht anders im Fahrzeugausweis spezifiziert, können Militärfahrzeuge mit
 Kompressionszündung über 3,5 Tonnen Gesamtgewicht, Wechselaufbauanhänger
-9,6 Tonnen zweiachsig Lanz+Marti mit C625-Aufbau sowie Sachentransportanhänger der Typen 85 und 87 allesamt mit Plane bis 31. Dezember 2022 als EX/IIBeförderungseinheiten gemäss ADR114 verwendet werden.
+9,6 Tonnen zweiachsig Lanz+Marti mit C625-Aufbau sowie Sachentransportanhänger der Typen 85 und 87 allesamt mit Plane bis 31. Dezember 2022 als EX/IIBeförderungseinheiten gemäss ADR115 verwendet werden.
 Art. 92
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. März 2004 in Kraft.
 
-113
+114
 
 Eingefügt durch Ziff. I der V vom 27. Mai 2015, in Kraft seit 1. Juli 2015
 (AS 2015 1695).
-114 SR 0.741.621
+115 SR 0.741.621
 
 31
 
@@ -2217,7 +2212,7 @@ Eingefügt durch Ziff. I der V vom 27. Mai 2015, in Kraft seit 1. Juli 2015
 
 Militärische Organisation und Verwaltung
 
-Anhang 1115
+Anhang 1116
 (Art. 41 Abs. 2 und 58)
 
 Vorschriften für die Beförderung gefährlicher Güter
@@ -2230,7 +2225,7 @@ Geltungsbereich und Anwendbarkeit
 1101
 
 Die Klassifizierung und die Beförderung gefährlicher Güter richten sich grundsätzlich nach der Verordnung vom 29. November
-2002116 über die Beförderung gefährlicher Güter auf der Strasse (SDR).
+2002117 über die Beförderung gefährlicher Güter auf der Strasse (SDR).
 
 1102
 
@@ -2238,15 +2233,15 @@ Die Anhänge 1 und 2 der vorliegenden Verordnung gelten für:
 
 1103
 
-115
 116
 117
+118
 
 32
 
 a.
 
-die Truppe im Militärdienst, wenn diese im Sinne von Kapitel 1.4 ADR117 als Absenderin, Beförderin, Empfängerin, Verladerin, Verpackerin oder Entladerin von gefährlichen Gütern beteiligt ist;
+die Truppe im Militärdienst, wenn diese im Sinne von Kapitel 1.4 ADR118 als Absenderin, Beförderin, Empfängerin, Verladerin, Verpackerin oder Entladerin von gefährlichen Gütern beteiligt ist;
 
 b.
 
@@ -2254,8 +2249,7 @@ militärisches Personal sowie Fachlehrer und Fachlehrerinnen, die in ihrer beruf
 
 c.
 
-ziviles Personal der Gruppe Verteidigung, das in Erfüllung seiner Aufgaben gefährliche Güter mit Bundesfahrzeugen
-befördert.
+ziviles Personal der Gruppe Verteidigung, das in Erfüllung seiner Aufgaben gefährliche Güter mit Bundesfahrzeugen befördert.
 
 Die Anhänge 1 und 2 gelten nicht:
 a.
@@ -2285,7 +2279,7 @@ wenn gefährliche Güter befördert werden, die in Anhang 2 nicht aufgeführt si
 
 e.
 
-für den Verkehr mit Abfällen, namentlich Sonder- und anderen kontrollpflichtigen Abfällen, zu zivilen Entsorgungsunternehmen im Sinne der Verordnung vom 22. Juni 2005118 über den Verkehr mit Abfällen.
+für den Verkehr mit Abfällen, namentlich Sonder- und anderen kontrollpflichtigen Abfällen, zu zivilen Entsorgungsunternehmen im Sinne der Verordnung vom 22. Juni 2005119 über den Verkehr mit Abfällen.
 
 1104
 
@@ -2300,8 +2294,7 @@ und Führerinnen solcher Fahrzeuge sind der SDR und dem ADR unterstellt.
 
 1106
 
-Das SVSAA kann mit Zustimmung des ASTRA Ausnahmen bewilligen, namentlich von den Vorschriften über die Art der Beförderung des Gutes, die zu verwendenden Fahrzeuge sowie die Kennzeichnung der Versandstücke, Container, Fahrzeuge und
-Aggregate.
+Das SVSAA kann mit Zustimmung des ASTRA Ausnahmen bewilligen, namentlich von den Vorschriften über die Art der Beförderung des Gutes, die zu verwendenden Fahrzeuge sowie die Kennzeichnung der Versandstücke, Container, Fahrzeuge und Aggregate.
 
 1200
 
@@ -2311,7 +2304,7 @@ Freistellungen in Zusammenhang mit der Art der Beförderungsdurchführung
 
 Die Vorschriften der Anhänge 1 und 2 gelten nicht für:
 
-118
+119
 
 33
 
@@ -2347,8 +2340,7 @@ Die Vorschriften der Anhänge 1 und 2 gelten nicht für Beförderungen von:
 a.
 
 Gasen der Gruppen A und O, wenn der Druck des Gases im Gefäss oder Tank bei einer Temperatur von 20 °C höchstens
-200 kPa (2 bar) beträgt und das Gas kein verflüssigtes oder tiefgekühlt verflüssigtes Gas ist; das schliesst jede Art von
-Gefäss oder Tank ein, z.B. auch Maschinen- und Apparateteile;
+200 kPa (2 bar) beträgt und das Gas kein verflüssigtes oder tiefgekühlt verflüssigtes Gas ist; das schliesst jede Art von Gefäss oder Tank ein, z.B. auch Maschinen- und Apparateteile;
 
 b.
 
@@ -2367,9 +2359,8 @@ Kraftstoff, der zum Antrieb des Fahrzeuges oder zum Betrieb seiner Einrichtungen
 
 b.
 
-Kraftstoff in Behältern von als Ladung beförderten Fahrzeugen, Baugeräten oder anderen Beförderungsmitteln (wie
-Boote), wenn er für den Antrieb oder zum Betrieb einer ihrer Einrichtungen dient, sowie entsprechender Reservekraftstoff
-in tragbaren Behältern wie Kanistern, die in dafür vorgesehenen Einrichtungen befestigt sind.
+Kraftstoff in Behältern von als Ladung beförderten Fahrzeugen, Baugeräten oder anderen Beförderungsmitteln (wie Boote), wenn er für den Antrieb oder zum Betrieb einer ihrer Einrichtungen dient, sowie entsprechender Reservekraftstoff in
+tragbaren Behältern wie Kanistern, die in dafür vorgesehenen Einrichtungen befestigt sind.
 
 1500
 
@@ -2432,8 +2423,8 @@ Beförderungseinschränkungen durch die zuständigen Behörden
 
 1601
 
-Fahrzeuge, die gefährliche Güter über der Freigrenze befördern, dürfen in den mit dem Signal «Tunnel» (Art. 45 Abs. 3 und
-Anhang 2 Ziff. 4.07 der Signalisationsverordnung vom 5. Sept. 1979119; SSV) bezeichneten Tunnels nur auf dem rechten Fahrstreifen verkehren.
+Fahrzeuge, die gefährliche Güter über der Freigrenze befördern, dürfen in den mit dem Signal «Tunnel» (Art. 45 Abs. 3 und Anhang 2 Ziff. 4.07 der Signalisationsverordnung vom 5. Sept. 1979120; SSV) bezeichneten Tunnels nur auf dem rechten Fahrstreifen
+verkehren.
 
 1602
 
@@ -2449,7 +2440,7 @@ Tunnels kann das SVSAA in begründeten Ausnahmefällen und im Einvernehmen mit d
 Einzelbewilligung für die Beförderung gefährlicher Güter erteilen. Dabei können besondere betriebliche Massnahmen angeordnet
 werden (u.a. Durchfahrt während bestimmten Uhrzeiten, Durchfahrt in Konvois mit Begleitfahrzeugen oder Verwendung besonderer Warnvorrichtungen).
 
-119
+120
 
 35
 
@@ -2466,7 +2457,7 @@ Beförderung von radioaktiven Stoffen
 1701
 
 Armeematerial mit radioaktiven Stoffen, welches gemäss SDR/ADR als freigestelltes Versandstück befördert werden kann, und
-Gegenstände, die nach Artikel 128 der Strahlenschutzverordnung vom 22. Juni 1994120 vom Bundesamt für Gesundheit (BAG)
+Gegenstände, die nach Artikel 128 der Strahlenschutzverordnung vom 22. Juni 1994121 vom Bundesamt für Gesundheit (BAG)
 zugelassen sind, unterliegen nicht den Transportvorschriften nach SDR/ADR, Klasse 7.
 
 1702
@@ -2486,7 +2477,7 @@ Behörde, die das Visum bzw. die Bewilligung erteilt
 Strassenverkehrs- und Schifffahrtsamt der Armee (SVSAA)
 CH-3003 Bern
 
-120
+121
 
 36
 
@@ -2688,13 +2679,13 @@ Teil 6
 Bau- und Prüfvorschriften für Verpackungen und Tanks
 6100
 
-121
+122
 
 40
 
 Die Bau- und Prüfvorschriften der SDR und des ADR für Verpackungen, Grosspackmittel (IBC), Grossverpackungen und Tanks
 gelten sinngemäss. Die armasuisse ist ermächtigt, Verpackungen zu prüfen. Sie kann mit Zustimmung einer nach Artikel 15 der
-Gefahrgutumschliessungsverordnung vom 31. Oktober 2012121 bezeichneten Konformitätsbewertungsstelle Ausnahmen von der
+Gefahrgutumschliessungsverordnung vom 31. Oktober 2012122 bezeichneten Konformitätsbewertungsstelle Ausnahmen von der
 SDR und vom ADR bewilligen.
 
 SR 930.111.4
@@ -2853,9 +2844,7 @@ Zusammenladung
 zugelassen
 
 Zusammenladung zugelassen, unter Einhaltung eines Sicherheitsabstandes von mindestens 1 m.
-Zusammenladung zugelassen. Ausnahme: Güter der Klasse 3 (entzündbare, flüssige Stoffe), Klasse 6.1 (giftige Stoffe), Klasse 6.2
-(ansteckungsgefährliche Stoffe) und Klasse 9 dürfen nicht zusammen mit Nahrungs-, Genuss- und Futtermitteln befördert werden, auch wenn
-die Gefahr als Nebengefahr gekennzeichnet ist.
+Zusammenladung zugelassen. Ausnahme: Güter der Klasse 3 (entzündbare, flüssige Stoffe), Klasse 6.1 (giftige Stoffe), Klasse 6.2 (ansteckungsgefährliche Stoffe) und Klasse 9 dürfen nicht zusammen mit Nahrungs-, Genuss- und Futtermitteln befördert werden, auch wenn die Gefahr als Nebengefahr gekennzeichnet ist.
 
 510.710
 
@@ -2924,9 +2913,8 @@ Für die Beschreibung von Fahrzeugen EX/II siehe Teil 9
 
 42
 
-Werden Stoffe und Gegenstände verschiedener Unterklassen der Klasse 1 in eine Beförderungseinheit verladen und sind die
-Zusammenladeverbote der Ziffern 7200–7202 berücksichtigt, so ist die gesamte Ladung so zu behandeln, als ob sie zur gefährlichsten Unterklasse gehörte (nach der Reihenfolge 1.1, 1.2, 1.3, 1.4). Jedoch wird die Nettomasse von explosiven Stoffen der
-Verträglichkeitsgruppe S bei der Begrenzung der beförderten Mengen nicht berücksichtigt.
+Werden Stoffe und Gegenstände verschiedener Unterklassen der Klasse 1 in eine Beförderungseinheit verladen und sind die Zusammenladeverbote der Ziffern 7200–7202 berücksichtigt, so ist die gesamte Ladung so zu behandeln, als ob sie zur gefährlichsten
+Unterklasse gehörte (nach der Reihenfolge 1.1, 1.2, 1.3, 1.4). Jedoch wird die Nettomasse von explosiven Stoffen der Verträglichkeitsgruppe S bei der Begrenzung der beförderten Mengen nicht berücksichtigt.
 
 Militärischer Strassenverkehr
 
@@ -3126,8 +3114,7 @@ von Kanisterfahrzeugen (rollenden Betriebstoffmagazinen) nach Ziffer 8111;
 
 b.
 
-mit Berechtigung nach Ziffer 8203 und technischer Ausbildung am Fahrzeug mit Kleinbetankungssystem. Diese sind
-berechtigt, die Tankmodule (IBC) zwecks Betankung zu öffnen.
+mit Berechtigung nach Ziffer 8203 und technischer Ausbildung am Fahrzeug mit Kleinbetankungssystem. Diese sind berechtigt, die Tankmodule (IBC) zwecks Betankung zu öffnen.
 
 8302
 
@@ -3171,9 +3158,7 @@ Verteidigung aufgeführten Sicherungsmassnahmen umzusetzen.
 
 8403
 
-Für Munition, welche aufgrund von Missbrauchs- und Diebstahlgefahr verschärften Sicherungsvorschriften unterliegt (in
-Anhang 2 Spalte 3 mit einem Stern versehen), gelten die in den entsprechenden Weisungen des Chefs der Armee festgelegten
-erhöhten Sicherungsvorschriften und -anordnungen. Zudem ist Ziffer 8110 zu berücksichtigen.
+Für Munition, welche aufgrund von Missbrauchs- und Diebstahlgefahr verschärften Sicherungsvorschriften unterliegt (in Anhang 2 Spalte 3 mit einem Stern versehen), gelten die in den entsprechenden Weisungen des Chefs der Armee festgelegten erhöhten Sicherungsvorschriften und -anordnungen. Zudem ist Ziffer 8110 zu berücksichtigen.
 
 8500
 
@@ -3351,8 +3336,7 @@ Pont du Val d’Arve2;
 Route du Bout du Monde (Länge 600 m)1, 2;
 Route du Bout du Monde (Strecke zwischen Brücke und Weiler Vessy, Länge 800 m)2;
 Uferweg links der Rhone vom «Barrage de Verbois» Richtung «Moulin-de-Vert» (Länge 1,5 km)2;
-Uferweg rechts der Rhone von der «Route de Verbois» zum Werk von Verbois und zum Kieswerk von Russin
-(Länge 1 km)1, 2;
+Uferweg rechts der Rhone von der «Route de Verbois» zum Werk von Verbois und zum Kieswerk von Russin (Länge 1 km)1, 2;
 Weg von der «Route de Peney» zur sog. «Maison Carrée» (Länge 1,2 km)1, 2.
 Kantonsstrasse 414, St-Martin–Sägewerk Debrot (Länge 1 km);
 
@@ -3402,7 +3386,7 @@ KS Lugano
 KS Crissier
 KS Martigny–Aosta
 
-Seelisberg122
+Seelisberg123
 St. Gotthard
 San Bernardino
 Kreisel Bahnhof Frauenfeld
@@ -3413,7 +3397,7 @@ Grosser St. Bernhard
 
 a
 
-122
+123
 
 Kantonsstrasse 2233, Strasse südlich von Boveresse bis nördlich von Môtiers, Bahnhofplatz (Länge 950 m)1;
 Grenchen, Grenchen–Romont, «Romontstrasse» (Länge 400 m);
@@ -3433,7 +3417,7 @@ E
 E
 E
 
-Die Beschränkungen gelten an Samstagen, Sonntagen und an den in Art. 91 Abs. 1 der Verkehrsregelnverordnung vom 13. Nov. 1962123
+Die Beschränkungen gelten an Samstagen, Sonntagen und an den in Art. 91 Abs. 1 der Verkehrsregelnverordnung vom 13. Nov. 1962124
 erwähnten Feiertagen ganztags. An den übrigen Tagen gelten sie von 17:00 Uhr bis 07:00 Uhr.
 
 Das VBS streicht den Seelisbergtunnel (N2 Stans–Flüelen) nach Abschluss der gegenwärtigen Sanierungsarbeiten aus der Liste in Anhang 1 Teil 10B
@@ -3443,7 +3427,7 @@ Das VBS streicht den Seelisbergtunnel (N2 Stans–Flüelen) nach Abschluss der g
 
 Militärische Organisation und Verwaltung
 
-Anhang 2124
+Anhang 2125
 (Art. 58)
 
 Liste der zugelassenen Güter und Mengen
@@ -3484,10 +3468,8 @@ in kg
 
 Tunnel–
 Fahrverbot
-beschränkungs- bei
-code
-geschützten
-Gewässern
+beschränkungs- bei geschützcode
+ten Gewässern
 
 (1)
 
@@ -3554,8 +3536,8 @@ E
 E
 E
 
-123
 124
+125
 
 52
 
@@ -3594,10 +3576,8 @@ in kg
 
 Tunnel–
 Fahrverbot
-beschränkungs- bei
-code
-geschützten
-Gewässern
+beschränkungs- bei geschützcode
+ten Gewässern
 
 (1)
 
@@ -3846,10 +3826,8 @@ in kg
 
 Tunnel–
 Fahrverbot
-beschränkungs- bei
-code
-geschützten
-Gewässern
+beschränkungs- bei geschützcode
+ten Gewässern
 
 (1)
 
@@ -4104,10 +4082,8 @@ in kg
 
 Tunnel–
 Fahrverbot
-beschränkungs- bei
-code
-geschützten
-Gewässern
+beschränkungs- bei geschützcode
+ten Gewässern
 
 (1)
 
@@ -4370,10 +4346,8 @@ in kg
 
 Tunnel–
 Fahrverbot
-beschränkungs- bei
-code
-geschützten
-Gewässern
+beschränkungs- bei geschützcode
+ten Gewässern
 
 (1)
 
@@ -4647,10 +4621,8 @@ in kg
 
 Tunnel–
 Fahrverbot
-beschränkungs- bei
-code
-geschützten
-Gewässern
+beschränkungs- bei geschützcode
+ten Gewässern
 
 (1)
 
@@ -4926,10 +4898,8 @@ in kg
 
 Tunnel–
 Fahrverbot
-beschränkungs- bei
-code
-geschützten
-Gewässern
+beschränkungs- bei geschützcode
+ten Gewässern
 
 (1)
 
@@ -5198,10 +5168,8 @@ in kg
 
 Tunnel–
 Fahrverbot
-beschränkungs- bei
-code
-geschützten
-Gewässern
+beschränkungs- bei geschützcode
+ten Gewässern
 
 (1)
 
@@ -5477,10 +5445,8 @@ in kg
 
 Tunnel–
 Fahrverbot
-beschränkungs- bei
-code
-geschützten
-Gewässern
+beschränkungs- bei geschützcode
+ten Gewässern
 
 (1)
 
@@ -5754,10 +5720,8 @@ in kg
 
 Tunnel–
 Fahrverbot
-beschränkungs- bei
-code
-geschützten
-Gewässern
+beschränkungs- bei geschützcode
+ten Gewässern
 
 (1)
 
@@ -6028,10 +5992,8 @@ in kg
 
 Tunnel–
 Fahrverbot
-beschränkungs- bei
-code
-geschützten
-Gewässern
+beschränkungs- bei geschützcode
+ten Gewässern
 
 (1)
 
@@ -6277,10 +6239,8 @@ in kg
 
 Tunnel–
 Fahrverbot
-beschränkungs- bei
-code
-geschützten
-Gewässern
+beschränkungs- bei geschützcode
+ten Gewässern
 
 (1)
 
@@ -6534,10 +6494,8 @@ in kg
 
 Tunnel–
 Fahrverbot
-beschränkungs- bei
-code
-geschützten
-Gewässern
+beschränkungs- bei geschützcode
+ten Gewässern
 
 (1)
 
@@ -6802,10 +6760,8 @@ in kg
 
 Tunnel–
 Fahrverbot
-beschränkungs- bei
-code
-geschützten
-Gewässern
+beschränkungs- bei geschützcode
+ten Gewässern
 
 (1)
 
@@ -7088,10 +7044,8 @@ in kg
 
 Tunnel–
 Fahrverbot
-beschränkungs- bei
-code
-geschützten
-Gewässern
+beschränkungs- bei geschützcode
+ten Gewässern
 
 (1)
 
@@ -7353,10 +7307,8 @@ in kg
 
 Tunnel–
 Fahrverbot
-beschränkungs- bei
-code
-geschützten
-Gewässern
+beschränkungs- bei geschützcode
+ten Gewässern
 
 (1)
 
@@ -7610,10 +7562,8 @@ in kg
 
 Tunnel–
 Fahrverbot
-beschränkungs- bei
-code
-geschützten
-Gewässern
+beschränkungs- bei geschützcode
+ten Gewässern
 
 (1)
 
@@ -7867,10 +7817,8 @@ in kg
 
 Tunnel–
 Fahrverbot
-beschränkungs- bei
-code
-geschützten
-Gewässern
+beschränkungs- bei geschützcode
+ten Gewässern
 
 (1)
 
@@ -8124,10 +8072,8 @@ in kg
 
 Tunnel–
 Fahrverbot
-beschränkungs- bei
-code
-geschützten
-Gewässern
+beschränkungs- bei geschützcode
+ten Gewässern
 
 (1)
 
@@ -8378,10 +8324,8 @@ in kg
 
 Tunnel–
 Fahrverbot
-beschränkungs- bei
-code
-geschützten
-Gewässern
+beschränkungs- bei geschützcode
+ten Gewässern
 
 (1)
 
@@ -8647,10 +8591,8 @@ in kg
 
 Tunnel–
 Fahrverbot
-beschränkungs- bei
-code
-geschützten
-Gewässern
+beschränkungs- bei geschützcode
+ten Gewässern
 
 (1)
 
@@ -8923,10 +8865,8 @@ in kg
 
 Tunnel–
 Fahrverbot
-beschränkungs- bei
-code
-geschützten
-Gewässern
+beschränkungs- bei geschützcode
+ten Gewässern
 
 (1)
 
@@ -9187,10 +9127,8 @@ in kg
 
 Tunnel–
 Fahrverbot
-beschränkungs- bei
-code
-geschützten
-Gewässern
+beschränkungs- bei geschützcode
+ten Gewässern
 
 (1)
 
@@ -9464,10 +9402,8 @@ in kg
 
 Tunnel–
 Fahrverbot
-beschränkungs- bei
-code
-geschützten
-Gewässern
+beschränkungs- bei geschützcode
+ten Gewässern
 
 (1)
 
@@ -9706,10 +9642,8 @@ in kg
 
 Tunnel–
 Fahrverbot
-beschränkungs- bei
-code
-geschützten
-Gewässern
+beschränkungs- bei geschützcode
+ten Gewässern
 
 (1)
 
@@ -9965,10 +9899,8 @@ in kg
 
 Tunnel–
 Fahrverbot
-beschränkungs- bei
-code
-geschützten
-Gewässern
+beschränkungs- bei geschützcode
+ten Gewässern
 
 (1)
 
@@ -10134,11 +10066,9 @@ bei Alleingut
 
 Multi- NEM pro
 TunnelFahrverbot
-plika- Schuss oder beschränkungs- bei
-tor
+plika- Schuss oder beschränkungs- bei geschütztor
 Stück in kg code
-geschützten
-Gewässern
+ten Gewässern
 
 (1)
 
@@ -10353,11 +10283,9 @@ bei Alleingut
 
 Multi- NEM pro
 TunnelFahrverbot
-plika- Schuss oder beschränkungs- bei
-tor
+plika- Schuss oder beschränkungs- bei geschütztor
 Stück in kg code
-geschützten
-Gewässern
+ten Gewässern
 
 (1)
 
@@ -10621,11 +10549,9 @@ bei Alleingut
 
 Multi- NEM pro
 TunnelFahrverbot
-plika- Schuss oder beschränkungs- bei
-tor
+plika- Schuss oder beschränkungs- bei geschütztor
 Stück in kg code
-geschützten
-Gewässern
+ten Gewässern
 
 (1)
 
@@ -10891,11 +10817,9 @@ bei Alleingut
 
 Multi- NEM pro
 TunnelFahrverbot
-plika- Schuss oder beschränkungs- bei
-tor
+plika- Schuss oder beschränkungs- bei geschütztor
 Stück in kg code
-geschützten
-Gewässern
+ten Gewässern
 
 (1)
 
@@ -10929,44 +10853,26 @@ III
 1903
 1944
 
-81
-
-(3)
-
-(9)
-
-(10)
-
-(11)
-
-0 Liter
-0 Liter
-0 Liter
-0 Liter
-0 Liter
-0 Liter
-0 Liter
-
 NATRIUMHYDROXIDLÖSUNG
+8
 SCHWEFELSÄURE
+8
 DÜSENKRAFTSTOFF
-TETRACHLORETHYLEN
-DESINFEKTIONSMITTEL, FLÜSSIG, ÄTZEND, N.A.G.
-DESINFEKTIONSMITTEL, FLÜSSIG, ÄTZEND, N.A.G.
-DESINFEKTIONSMITTEL, FLÜSSIG, ÄTZEND, N.A.G.
-SICHERHEITSZUENDHOELZER (Heftchen, Briefchen oder
-Schachteln)
-1950 DRUCKGASPACKUNGEN, erstickend
-1950 DRUCKGASPACKUNGEN, ätzend
-
-8
-8
 3
+TETRACHLORETHYLEN
 6.1
+DESINFEKTIONSMITTEL, FLÜSSIG, ÄTZEND, N.A.G.
 8
+DESINFEKTIONSMITTEL, FLÜSSIG, ÄTZEND, N.A.G.
 8
+DESINFEKTIONSMITTEL, FLÜSSIG, ÄTZEND, N.A.G.
 8
-4.1
+SICHERHEITSZUENDHOELZER (Heftchen, Briefchen oder Schach- 4.1
+teln)
+1950 DRUCKGASPACKUNGEN, erstickend
+2
+1950 DRUCKGASPACKUNGEN, ätzend
+2
 
 C5
 C1
@@ -10995,49 +10901,14 @@ F1
 1000 Liter
 unbegrenzt
 
-3
-3
-1
-3
-50
-3
-1
-
-E
-E
-D/E
-E
-E
-E
-E
-E
-
-2
-2
-
 5A
 5C
-
-1000 kg
-20 kg
-
-1
-50
-
-E
-E
 
 1950 DRUCKGASPACKUNGEN, ätzend, oxidierend
 
 2
 
 5CO
-
-20 kg
-
-50
-
-E
 
 1950 DRUCKGASPACKUNGEN, entzündbar
 1950 DRUCKGASPACKUNGEN, entzündbar, ätzend
@@ -11048,26 +10919,11 @@ E
 5F
 5FC
 
-333 kg
-20 kg
-
-3
-50
-
-D
-D
-
 1950 DRUCKGASPACKUNGEN, oxidierend
 
 2
 
 5O
-
-1000 kg
-
-1
-
-E
 
 1950 DRUCKGASPACKUNGEN, giftig
 
@@ -11088,6 +10944,71 @@ E
 + 5.1
 2.2
 + 6.1
+
+81
+
+(3)
+
+(9)
+
+(10)
+
+(11)
+
+3
+3
+1
+3
+50
+3
+1
+
+E
+E
+D/E
+E
+E
+E
+E
+E
+
+0 Liter
+0 Liter
+0 Liter
+0 Liter
+0 Liter
+0 Liter
+0 Liter
+
+1000 kg
+20 kg
+
+1
+50
+
+E
+E
+
+20 kg
+
+50
+
+E
+
+333 kg
+20 kg
+
+3
+50
+
+D
+D
+
+1000 kg
+
+1
+
+E
 
 20 kg
 
@@ -11118,11 +11039,9 @@ bei Alleingut
 
 Multi- NEM pro
 TunnelFahrverbot
-plika- Schuss oder beschränkungs- bei
-tor
+plika- Schuss oder beschränkungs- bei geschütztor
 Stück in kg code
-geschützten
-Gewässern
+ten Gewässern
 
 (1)
 
@@ -11313,11 +11232,9 @@ bei Alleingut
 
 Multi- NEM pro
 TunnelFahrverbot
-plika- Schuss oder beschränkungs- bei
-tor
+plika- Schuss oder beschränkungs- bei geschütztor
 Stück in kg code
-geschützten
-Gewässern
+ten Gewässern
 
 (1)
 
@@ -11556,11 +11473,9 @@ bei Alleingut
 
 Multi- NEM pro
 TunnelFahrverbot
-plika- Schuss oder beschränkungs- bei
-tor
+plika- Schuss oder beschränkungs- bei geschütztor
 Stück in kg code
-geschützten
-Gewässern
+ten Gewässern
 
 (1)
 
@@ -11661,8 +11576,7 @@ CT2
 FC
 
 2990 RETTUNGSMITTEL, SELBSTAUFBLASEND
-3072 RETTUNGSMITTEL, NICHT SELBSTAUFBLASEND,
-gefährliche Güter als Ausrüstung enthaltend
+3072 RETTUNGSMITTEL, NICHT SELBSTAUFBLASEND, gefährliche Güter als Ausrüstung enthaltend
 3077 UMWELTGEFÄHRDENDER STOFF, FEST, N.A.G.
 3082 UMWELTGEFÄHRDENDER STOFF, FLÜSSIG, N.A.G.
 3090 LITHIUM-METALL-BATTERIEN (einschliesslich Batterien aus
@@ -11787,11 +11701,9 @@ bei Alleingut
 
 Multi- NEM pro
 TunnelFahrverbot
-plika- Schuss oder beschränkungs- bei
-tor
+plika- Schuss oder beschränkungs- bei geschütztor
 Stück in kg code
-geschützten
-Gewässern
+ten Gewässern
 
 (1)
 
@@ -11959,11 +11871,9 @@ bei Alleingut
 
 Multi- NEM pro
 TunnelFahrverbot
-plika- Schuss oder beschränkungs- bei
-tor
+plika- Schuss oder beschränkungs- bei geschütztor
 Stück in kg code
-geschützten
-Gewässern
+ten Gewässern
 
 (1)
 
