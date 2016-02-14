@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "160.01"
 title: "LOI sur l'exercice des droits politiques"
 lang: "fr"
-version: "2013-07-01"
-source: "https://www.lexfind.ch/tolv/110061/fr"
+version: "2016-02-15"
+source: "https://www.lexfind.ch/tolv/110083/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20601"
 format: "pdf"
 ---
 
-Adopté le 16.05.1989, entrée en vigueur le 01.01.1990 - Etat au 01.07.2013 (en vigueur)
+Adopté le 16.05.1989, entrée en vigueur le 01.01.1990 - Etat au 15.02.2016 (en vigueur)
 
 LOI
 sur l'exercice des droits politiques
@@ -311,14 +311,14 @@ par la municipalité.
 4
 Le bureau est responsable de l'organisation et du bon déroulement du vote au local de vote et du vote des malades.
 Art. 19
-Délais d'expédition - usage du matériel 4
+Délais d'expédition - usage du matériel 4, 18
 1
 Le matériel de vote ou électoral officiel doit parvenir aux électeurs :
 – dans la quatrième semaine précédant le scrutin en cas de votation;
 – au plus tard 12 jours avant le jour du scrutin en cas d'élection (1er tour);
 – au plus tard 5 jours avant le jour du scrutin en cas de second tour.
 2
-En cas de simultanéité, le délai pour la votation s'applique aussi à l'élection.
+En cas de simultanéité, le délai pour la votation s'applique en principe aussi à l'élection. Il peut être dérogé à ce principe.
 3
 Il est interdit de joindre au matériel officiel du matériel de propagande ou étranger à l'objet des scrutins en cours.
 4
@@ -2225,7 +2225,7 @@ L'accord de la Confédération est en tous points réservé.
 Entrée en vigueur : 01.01.1990.
 
 en vigueur
-Etat au 01.07.2013
+Etat au 15.02.2016
 
 Tableau des modifications ( LEDP )
 
@@ -4136,15 +4136,36 @@ En vigueur le
 Alinéa(s)
 1
 
+Etat
+Modification
+
 160.01-14
 
 modif. en
 bloc le 06.05.2008
 
+(RA/FAO 20.05.2008)
+
+EMPL :
+Législature 2007-2012,
+TOME 4 Conseil d'Etat 217
+
+1er débat :
+TOME 4 Grand Conseil 497
+
+2ème débat :
+TOME 5 grand Conseil 17
+
+Art.
+37
+
+En vigueur le
+
 Etat
 Modification
 
-(RA/FAO 20.05.2008)
+Alinéa(s)
+3
 
 (RA/FAO 10.10.2006)
 
@@ -4155,30 +4176,26 @@ ev le 01.01.2009
 (RA/FAO 12.09.2008)
 Actes liés
 
-Art.
-37
-
-Alinéa(s)
-3
+historique
 
 160.01-15
-
-En vigueur le
 
 modif. en
 bloc le 27.05.2008
 
-Etat
-Modification
-
 (RA/FAO 10.06.2008)
-
-historique
 
 ev le 01.09.2008
 
-(RA/FAO 19.08.2008)
-Actes liés
+EMPL :
+Législature 2007-2012,
+TOME 5 Conseil d'Etat 345
+
+1er débat :
+TOME 5 Grand Conseil 279
+
+2ème débat :
+TOME 5 Grand Conseil 320
 
 Art.
 Alinéa(s)
@@ -4190,6 +4207,9 @@ Etat
 Introduction
 
 historique
+
+(RA/FAO 19.08.2008)
+Actes liés
 
 10
 
@@ -4207,11 +4227,14 @@ Modification
 
 historique
 
+26
+
+2
+
 Modification
 
 historique
 
-262
 26
 
 3
@@ -4224,6 +4247,8 @@ historique
 
 6
 
+52
+
 Introduction
 
 historique
@@ -4232,14 +4257,13 @@ Modification
 
 historique
 
-Modification
-
-historique
-
-52
 53
 
 2
+
+Modification
+
+historique
 
 84
 
@@ -4804,6 +4828,31 @@ historique
 
 1,2
 
+Modification
+
+historique
+
+160.01-18
+
+modif. en
+bloc le 08.12.2015
+
+(RA/FAO 11.12.2015)
+
+ev le 15.02.2016
+
+(RA/FAO 16.02.2016)
+Actes liés
+
+Art.
+19
+
+Alinéa(s)
+2
+
+En vigueur le
+
+Etat
 Modification
 
 historique
