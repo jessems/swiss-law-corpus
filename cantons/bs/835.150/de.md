@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "835.150"
 title: "Verordnung betreffend Zuständigkeit und Organisation beim Vollzug der Arbeitslosenversicherung im Kanton Basel-Stadt"
 lang: "de"
-version: "2014-11-02"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/835.150/versions/3131/show_as_json"
+version: "2016-02-17"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/835.150/versions/4025/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2959"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung betreffend Zuständigkeit und Organisation beim Vollzug der Arbeitslosenversicherung im Kanton Basel-Stadt[^1]
 
-Vom 15. November 2011 (Stand 2. November 2014)
+Vom 15. November 2011 (Stand 17. Februar 2016)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
@@ -35,7 +35,7 @@ beschliesst:
 
 <sup>3<sup>bis</sup></sup> Der Kanton richtet eine Logistikstelle für arbeitsmarktliche Massnahmen (LAM) gemäss Art. 85c AVIG ein. Die LAM ist eine Abteilung des AWA. Dieses ist zuständig für die Einrichtung und den Betrieb der LAM. \*
 
-<sup>4</sup> Der Kanton betreibt ein Arbeitsintegrationszentrum (AIZ). Dieses ist eine Abteilung des AWA und vollzieht für die RAV, die IV-Stelle sowie die Sozialhilfe Basel-Stadt die sich aus deren Spezialgesetzen ergebende Aufgabe zur Abklärung und Unterstützung versicherter bzw. leistungsbezugsberechtigter Personen in Bezug auf die Möglichkeit einer Arbeitsmarktintegration.
+<sup>4</sup> … \*
 
 ###### § 3 Übertragung von Aufgaben an das RAV
 
@@ -74,6 +74,7 @@ KB 07.07.2012
 | 09.09.2014 | 02.11.2014 | § 2 Abs. 3 | geändert | - |
 | 09.09.2014 | 02.11.2014 | § 2 Abs. 3<sup>bis</sup> | eingefügt | - |
 | 09.09.2014 | 02.11.2014 | § 4 | eingefügt | - |
+| 26.01.2016 | 17.02.2016 | § 2 Abs. 4 | aufgehoben | KB 30.01.2016 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -82,6 +83,7 @@ KB 07.07.2012
 | Erlass | 15.11.2011 | 24.04.2012 | Erstfassung | KB 07.07.2012 |
 | § 2 Abs. 3 | 09.09.2014 | 02.11.2014 | geändert | - |
 | § 2 Abs. 3<sup>bis</sup> | 09.09.2014 | 02.11.2014 | eingefügt | - |
+| § 2 Abs. 4 | 26.01.2016 | 17.02.2016 | aufgehoben | KB 30.01.2016 |
 | § 4 | 09.09.2014 | 02.11.2014 | eingefügt | - |
 
 [^1]: Vom Eidgenössischen Volkswirtschaftsdepartment genehmigt am 23. 4. 2012.
