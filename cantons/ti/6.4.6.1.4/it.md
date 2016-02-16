@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "6.4.6.1.4"
 title: "Decreti esecutivi in materia tariffale non inseriti nella Raccolta delle leggi"
 lang: "it"
-version: "2015-12-15"
-source: "https://www.lexfind.ch/tolv/123929/it"
+version: "2016-02-17"
+source: "https://www.lexfind.ch/tolv/123932/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22271"
 format: "pdf"
 ---
@@ -575,12 +575,27 @@ gruppo CSS Assicurazione - 25 novembre 2015 (BU 2016, 36).
 DE conc. la convenzione sottoscritta tra le levatrici rappresentate dalla Federazione svizzera delle
 levatrici, Sezione Ticino e tarifsuisse - 25 novembre 2015 (BU 2016, 37).
 DE conc. le convenzioni sottoscritte tra il Centro programma screening Ticino e gli assicuratori
-malattie per la remunerazione degli esami di screening mammografico secondo la LAMal 15 dicembre 2015 (BU 2016, 73).
+malattie per la remunerazione degli esami di screening mammografico secondo la LAMal - 15
+dicembre 2015
+(BU 2016, 73).
 DE conc. la convenzione sottoscritta tra l’Ente ospedaliero cantonale e tarifsuisse per la malattia
 occlusiva arteriosa periferica sintomatica, dallo stadio IIa secondo Fontaine, come previsto dal
 capitolo 11 «riabilitazione» dell’Ordinanza sulle prestazioni dell’assicurazione obbligatoria delle
 cure medico-sanitarie e dalle linee guida della Società svizzera di angiologia - 15 dicembre 2015
 (BU 2016, 74).
+DE conc. le convenzioni sottoscritte tra la Clinica psichiatrica cantonale dell’Organizzazione
+sociopsichiatrica cantonale, Mendrisio e gli assicuratori malattie, per la remunerazione delle
+prestazioni nell’ambito del progetto pilota Home Treatment - 3 febbraio 2016 (BU 2016, 189).
+DE conc. la convenzione e i relativi allegati sottoscritti tra l’Associazione Comunità familiare,
+Lugano e tarifsuisse, per la remunerazione delle prestazioni inerenti alla terapia sostitutiva per
+
+pazienti dipendenti dagli oppiacei tramite metadone e/o buprenorfina (subutex) - 17 febbraio 2016
+(BU 2016, 190).
+DE conc. la convenzione e i relativi allegati sottoscritti tra l’Ordine dei Medici del Cantone Ticino
+(OMCT) e la Cooperativa di acquisti Helsana-Sanitas-CPT (HSK), per quanto attiene al valore del
+punto TarMed per le prestazioni ambulatoriali dei medici liberi professionisti - del 17 febbraio 2016
+(BU 2016, 191).
+
 NB: I seguenti DE non sono inseriti nella Raccolta leggi, il testo completo può essere richiesto
 all’Ufficio della legislazione e delle pari opportunità e della trasparenza a Bellinzona - tel.
 091/814.30.10.
