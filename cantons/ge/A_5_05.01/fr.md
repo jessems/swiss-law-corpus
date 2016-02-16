@@ -3,34 +3,34 @@ jurisdiction: "GE"
 number: "A 5 05.01"
 title: "Règlement d’application de la loi sur l’exercice des droits politiques"
 lang: "fr"
-version: "2015-07-01"
-source: "https://www.lexfind.ch/tolv/172979/fr"
+version: "2016-02-17"
+source: "https://www.lexfind.ch/tolv/172982/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31194"
 format: "pdf"
 ---
 
-Règlement d’application de la loi sur
-l’exercice des droits politiques
+Règlement d’application de la loi sur l’exercice
+des droits politiques
 (REDP)
 
 A 5 05.01
 
 Tableau historique
 du 12 décembre 1994
-(Entrée en vigueur : 1er janvier 1995)
+(Entrée en vigueur : 1 er janvier 1995)
 
 Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu la loi fédérale sur les droits politiques, du 17 décembre 1976;
 vu l’ordonnance du Conseil fédéral sur les droits politiques, du 24 mai 1978;
 vu la loi fédérale sur les droits politiques des Suisses de l’étranger, du 19 décembre 1975;
-vu l’ordonnance du Conseil fédéral du 16 octobre 1991 sur les droits politiques des Suisses de l’étranger, ainsi que la circulaire y relative du Département fédéral
-des affaires étrangères, du 16 octobre 1991;
+vu l’ordonnance du Conseil fédéral du 16 octobre 1991 sur les droits politiques des Suisses de l’étranger, ainsi que la circulaire y relative du Département fédéral des affaires
+étrangères, du 16 octobre 1991;
 vu la loi sur l’exercice des droits politiques, du 15 octobre 1982 (ci-après : la loi),
 arrête :
 
 Chapitre I Autorité compétente
 Art. 1 Autorité compétente
-La chancellerie d'Etat (10) est chargée de l’application de la loi et du présent règlement.
+La chancellerie d'Etat(10) est chargée de l’application de la loi et du présent règlement.
 
 Chapitre II Rôles électoraux
 Art. 2 Inscription
@@ -38,83 +38,76 @@ Art. 2 Inscription
 Confirmation
 
 2 Ils reçoivent avant chaque opération électorale une confirmation de leur inscription sous la forme d’une carte de vote qui constitue le rôle électoral.
-Art. 3(12) Mise à jour
+Art. 3 (12) Mise à jour
 Rôles électoraux cantonaux et communaux
 
-1 Les rôles électoraux cantonaux et communaux sont constamment tenus à jour par l’office. Chaque commune reçoit tous les 3 mois un extrait du rôle électoral
-par ordre alphabétique.
+1 Les rôles électoraux cantonaux et communaux sont constamment tenus à jour par l’office. Chaque commune reçoit tous les 3 mois un extrait du rôle électoral par ordre alphabétique.
 Autres rôles et registres
 
-2 Le rôle électoral des Suisses de l’étranger et le registre des élus communaux sont tenus par le service des votations et élections (ci-après : service), qui en
-assure la mise à jour régulière.
+2 Le rôle électoral des Suisses de l’étranger et le registre des élus communaux sont tenus par le service des votations et élections (ci-après : service), qui en assure la mise à jour
+régulière.
 Transmission des renseignements
 
-3 Les maires, les officiers d’état civil et les greffiers des tribunaux transmettent chaque mois à l’office les renseignements de nature à entraîner une rectification
-des rôles électoraux.
+3 Les maires, les officiers d’état civil et les greffiers des tribunaux transmettent chaque mois à l’office les renseignements de nature à entraîner une rectification des rôles électoraux.
 Radiation d’office
 
 4 Sont radiés d’office des rôles électoraux les noms des électeurs qui n’ont plus de domicile connu dans le canton.
-Art. 3A(12) Compétences du service pour le contrôle des signatures (art. 84A de la loi)
+Art. 3A (12) Compétences du service pour le contrôle des signatures (art. 84A de la loi)
 La liste des communes ayant délégué le contrôle des signatures au service figure en annexe 4.
-Art. 3B(12) Communication à des tiers de données personnelles à des fins politiques
-1 Le service est autorisé à fournir aux partis politiques, aux groupements, aux associations ou particuliers démontrant qu'ils entendent en user dans le cadre
-d'une campagne de votation ou d'élection des listes de données personnelles contenant des informations sur le nom, le prénom, l'année de naissance et le
-domicile.(20)
+Art. 3B (12) Communication à des tiers de données personnelles à des fins politiques
+1 Le service est autorisé à fournir aux partis politiques, aux groupements, aux associations ou particuliers démontrant qu'ils entendent en user dans le cadre d'une campagne de
+votation ou d'élection des listes de données personnelles contenant des informations sur le nom, le prénom, l'année de naissance et le domicile. (20)
 2 La communication a lieu moyennant un émolument calculé en application de l’article 33, alinéa 1.
-Art. 3C(13) Nombre de signatures pour une initiative populaire ou un référendum
+Art. 3C (13) Nombre de signatures pour une initiative populaire ou un référendum
 1 Le nombre de signatures pour une initiative populaire ou un référendum figure en annexe 5.
-2 Lorsqu'une demande de référendum portant sur le même objet est déposée par plusieurs comités référendaires, toutes les signatures reconnues valables sont
-additionnées pour déterminer si le nombre de signatures exigées par la constitution de la République et canton de Genève, du 14 octobre 2012, est atteint.(23)
-Art. 3D(20) Mandataire d'un comité d'initiative ou référendaire
+2 Lorsqu'une demande de référendum portant sur le même objet est déposée par plusieurs comités référendaires, toutes les signatures reconnues valables sont additionnées pour
+déterminer si le nombre de signatures exigées par la constitution de la République et canton de Genève, du 14 octobre 2012, est atteint. (23)
+Art. 3D (20) Mandataire d'un comité d'initiative ou référendaire
 1 Seul le mandataire désigné conformément à l'article 86, alinéa 1, lettre b, de la loi peut agir au nom du comité d'initiative ou référendaire.
-2 En cas d'aboutissement du référendum déposé par plusieurs comités référendaires en application de l'article 3C, alinéa 2, ceux-ci doivent désigner un
-mandataire commun et en informer le service.(23)
-3 A défaut d'entente, le mandataire reconnu par le service est celui du comité référendaire ayant déposé le plus grand nombre de signatures valables à l'appui de
-la demande de référendum.(23)
+2 En cas d'aboutissement du référendum déposé par plusieurs comités référendaires en application de l'article 3C, alinéa 2, ceux-ci doivent désigner un mandataire commun et en
+informer le service.(23)
+3 A défaut d'entente, le mandataire reconnu par le service est celui du comité référendaire ayant déposé le plus grand nombre de signatures valables à l'appui de la demande de
+référendum.(23)
 
 Chapitre III(11) Dépôt des prises de position, des listes de candidats et des comptes
 Art. 4 Dispositions générales
-1 Le service des votations et élections (ci-après : service) fait publier dans la Feuille d'avis officielle les modalités pour le dépôt des prises de position pour les
-votations et des listes de candidats pour les élections.(9)
+1 Le service fait publier dans la Feuille d'avis officielle les modalités pour le dépôt des prises de position pour les votations et des listes de candidats pour les élections. (9)
 Formules
 
-2 Les partis politiques, autres associations ou groupements peuvent obtenir auprès du service les formules officielles sous forme d'un dossier de dépôt.
+2 Les partis politiques, autres associations ou groupements peuvent obtenir auprès du service les formules officielles sous forme d'un dossier de dépôt. (9)
 3 Les dépôts des prises de position et des listes de candidats doivent s’effectuer exclusivement sur les formules officielles.
 Mandataires
 
-4 Pour le premier tour d'une élection, les signataires de chaque liste de candidats désignent parmi eux un mandataire ainsi qu'un remplaçant, seuls
-interlocuteurs reconnus par les autorités.(20)
+4 Pour le premier tour d'une élection, les signataires de chaque liste de candidats désignent parmi eux un mandataire ainsi qu'un remplaçant, seuls interlocuteurs reconnus par les
+autorités.(20)
 5 Pour le second tour d'une élection au sens de l'article 100, alinéa 2, de la loi, les mandataires et leur remplaçant sont les suivants :
 a) ceux désignés lors du premier tour; (23)
 b) ceux désignés par l'ensemble des mandataires des listes du premier tour en cas de regroupement de celles-ci. (20)
 6 Le remplaçant du mandataire n'intervient qu'en cas d'indisponibilité du mandataire. (23)
-Art. 4A(11) Dépôt des comptes
-
-(9)
-
+Art. 4A (11) Dépôt des comptes
 Compétences (art. 29A, al. 1, 3, 5 et 7, de la loi)
 
-1 Les partis politiques, associations ou groupements soumis à l’obligation de déposer leurs comptes conformément à l’article 29A, alinéas 1 et 5, de la loi
-déposent les documents requis par la loi et le présent règlement auprès du service.
-2 Le service transmet les documents reçus à la direction du support et des opérations de vote de la chancellerie d’Etat (ci-après : la direction). La direction
-procède aux contrôles requis par la loi.
+1 Les partis politiques, associations ou groupements soumis à l’obligation de déposer leurs comptes conformément à l’article 29A, alinéas 1 et 5, de la loi déposent les documents
+requis par la loi et le présent règlement auprès du service.
+2 Le service transmet les documents reçus à la direction du support et des opérations de vote de la chancellerie d’Etat (ci-après : la direction). La direction procède aux contrôles requis
+par la loi.
 Procédure
 
-3 A l’issue du contrôle et lorsque ce dernier a un impact financier, la direction en informe, par voie de décision sujette à recours, le parti, l’association ou le
-groupement concerné.
-4 En vue de la mise en œuvre de l’article 47, alinéa 5, de la loi portant règlement du Grand Conseil, du 13 septembre 1985, une copie des décisions relatives aux
-partis politiques représentés au Grand Conseil est transmise au secrétariat général du Grand Conseil.
+3 A l’issue du contrôle et lorsque ce dernier a un impact financier, la direction en informe, par voie de décision sujette à recours, le parti, l’association ou le groupement concerné.
+4 En vue de la mise en œuvre de l’article 47, alinéa 5, de la loi portant règlement du Grand Conseil, du 13 septembre 1985, une copie des décisions relatives aux partis politiques
+représentés au Grand Conseil est transmise au secrétariat général du Grand Conseil.
 Consultation (art. 29A, al. 8, de la loi)
 
 5 La consultation des comptes et des listes de donateurs a lieu dans les locaux du service.
 Attestation de conformité (art. 29A, al. 10, de la loi)
 
-6 Le contrôle des comptes doit donner une assurance raisonnable que les comptes sont conformes aux articles 4C, alinéas 1 et 2, respectivement 4D, alinéa 1. La
-chancellerie d’Etat établit un modèle d’attestation de conformité.
-Art. 4B(11) Fiduciaires reconnues (art. 29A, al. 9, de la loi)
+6 Le contrôle des comptes doit donner une assurance raisonnable que les comptes sont conformes aux articles 4C, alinéas 1 et 2, respectivement 4D, alinéa 1. La chancellerie d’Etat
+établit un modèle d’attestation de conformité.
+
+Art. 4B (11) Fiduciaires reconnues (art. 29A, al. 9, de la loi)
 1 Est considéré comme fiduciaire reconnue par l’autorité compétente au sens de l’article 29A, alinéa 9, de la loi tout organe de contrôle :
-a) dont le réviseur effectuant le contrôle est un réviseur agréé au sens de l’article 5 de la loi fédérale sur l’agrément et la surveillance des réviseurs, du 16
-décembre 2005, par l’autorité fédérale de surveillance en matière de révision;
+a) dont le réviseur effectuant le contrôle est un réviseur agréé au sens de l’article 5 de la loi fédérale sur l’agrément et la surveillance des réviseurs, du 16 décembre 2005, par
+l’autorité fédérale de surveillance en matière de révision;
 b) pouvant former son appréciation en toute indépendance, conformément aux alinéas 2 et 3 du présent article;
 c) inscrit au registre du commerce.
 Indépendance
@@ -129,9 +122,9 @@ e) l’acceptation de cadeaux de valeur ou d’avantages particuliers.
 Attestation d’indépendance
 
 4 L’organe de contrôle atteste par écrit qu’il respecte la condition de l’indépendance.
-Art. 4C(11) Modèle de comptes des partis politiques (art. 29A, al. 3, de la loi)
-1 Les partis politiques, groupements et associations au sens de l’article 29A, alinéa 1, de la loi établissent leurs comptes selon les principes et méthodes
-comptables figurant à l’article 662a du code des obligations. Ils tiennent notamment compte des principes suivants :
+Art. 4C (11) Modèle de comptes des partis politiques (art. 29A, al. 3, de la loi)
+1 Les partis politiques, groupements et associations au sens de l’article 29A, alinéa 1, de la loi établissent leurs comptes selon les principes et méthodes comptables figurant à l’article
+662a du code des obligations. Ils tiennent notamment compte des principes suivants :
 a) l’intégralité des comptes annuels;
 b) la clarté et le caractère essentiel des informations;
 c) la prudence;
@@ -143,71 +136,60 @@ f) l’interdiction de compensation entre actifs et passifs ainsi qu’entre cha
 a) un bilan;
 b) un compte de fonctionnement;
 c) une liste exhaustive des donateurs.
-4 Le bilan comprend au minimum les rubriques figurant dans l’annexe 1. Le compte de fonctionnement comprend au minimum les rubriques figurant dans
-l’annexe 2. Les frais politiques comprennent toutes les charges directement imputables à une activité politique.
-5 Lorsque les dépenses annuelles des partis politiques, groupements et associations atteignent le seuil de matérialité prévu à l'article 29A, alinéa 1, de la loi, les
-documents remis par ces derniers comprennent également :
-a) une confirmation officielle que l’organe de contrôle est agréé par l’autorité fédérale de surveillance, au sens de l’article 4B, alinéa 1, lettre a, du présent
-règlement;
+4 Le bilan comprend au minimum les rubriques figurant dans l’annexe 1. Le compte de fonctionnement comprend au minimum les rubriques figurant dans l’annexe 2. Les frais politiques
+comprennent toutes les charges directement imputables à une activité politique.
+5 Lorsque les dépenses annuelles des partis politiques, groupements et associations atteignent le seuil de matérialité prévu à l'article 29A, alinéa 1, de la loi, les documents remis par
+ces derniers comprennent également :
+a) une confirmation officielle que l’organe de contrôle est agréé par l’autorité fédérale de surveillance, au sens de l’article 4B, alinéa 1, lettre a, du présent règlement;
 b) l’attestation d’indépendance de l’organe de contrôle, au sens de l’article 4B, alinéa 4, du présent règlement;
 c) l’attestation de conformité, établie par l’organe de contrôle. (23)
-Art. 4D(11) Modèle de comptes des groupements et associations (art. 29A, al. 7, de la loi)
+Art. 4D (11) Modèle de comptes des groupements et associations (art. 29A, al. 7, de la loi)
 1 Les groupements au sens de l’article 29A, alinéa 5, de la loi tiennent une comptabilité de caisse.
 2 Les documents remis par les groupements au service comprennent au minimum :
 a) un compte de fonctionnement;
 b) une liste exhaustive des donateurs.
-3 Le compte de fonctionnement comprend au minimum les rubriques figurant dans l’annexe 3. Les charges de campagne comprennent toutes les charges
-directement imputables à une activité politique.
-4 Lorsque les dépenses totales d'un groupement pour toutes les opérations électorales se tenant à une même date atteignent le seuil de matérialité prévu à
-l'article 29A, alinéa 5, de la loi, les documents remis par ce dernier comprennent également :
-a) une confirmation officielle que l’organe de contrôle est agréé par l’autorité fédérale de surveillance, au sens de l’article 4B, alinéa 1, lettre a, du présent
-règlement;
+3 Le compte de fonctionnement comprend au minimum les rubriques figurant dans l’annexe 3. Les charges de campagne comprennent toutes les charges directement imputables à une
+activité politique.
+4 Lorsque les dépenses totales d'un groupement pour toutes les opérations électorales se tenant à une même date atteignent le seuil de matérialité prévu à l'article 29A, alinéa 5, de la
+loi, les documents remis par ce dernier comprennent également :
+a) une confirmation officielle que l’organe de contrôle est agréé par l’autorité fédérale de surveillance, au sens de l’article 4B, alinéa 1, lettre a, du présent règlement;
 b) l’attestation d’indépendance de l’organe de contrôle, au sens de l’article 4B, alinéa 4, du présent règlement;
 c) l’attestation de conformité, établie par l’organe de contrôle. (23)
 
 Chapitre IV Locaux de vote, date des opérations électorales et heures de scrutin
 Art. 5 Locaux de vote
-1 Le service dispose des bâtiments publics, à l'exception des lieux de culte, pour désigner le local de vote adéquat dans chaque arrondissement électoral.
-
-(9)
-
+1 Le service dispose des bâtiments publics, à l'exception des lieux de culte, pour désigner le local de vote adéquat dans chaque arrondissement électoral. (9)
 2 Cette désignation s’effectue avec l’accord des autorités communales.
 Art. 6 Date des opérations électorales
 Le calendrier annuel probable des opérations électorales fédérales, cantonales et communales est communiqué aux communes.
 Art. 7 Scrutin anticipé
-1 Le scrutin est ouvert par anticipation au service dès l’expédition du matériel de vote (art. 53 et 54 de la loi), du lundi au vendredi, de 8 h à 12 h et de 14 h à
-16 h 30.(13)
+1 Le scrutin est ouvert par anticipation au service dès l’expédition du matériel de vote (art. 53 et 54 de la loi), du lundi au vendredi, de 8 h à 12 h et de 14 h à 16 h 30. (13)
 2 L'électeur peut également déposer son vote au service le samedi précédant le scrutin entre 8 h et 12 h. (20)
 Scrutin normal
 
 3 Le scrutin est ouvert dans tout le canton le dimanche de 10 h à 12 h. (20)
-
-Art. 8(12)
+Art. 8 (12)
 
 Chapitre IVA(6) Information aux électeurs par les autorités communales
-Art. 8A(6) Explications
-1 Pour les votations communales, les explications comportent un commentaire des autorités d’une part et des auteurs du référendum ou de l’initiative d’autre
-part.
+Art. 8A (6) Explications
+1 Pour les votations communales, les explications comportent un commentaire des autorités d’une part et des auteurs du référendum ou de l’initiative d’autre part.
 2 La notice explicative pour les élections communales comporte une brève description du système électoral.
-Art. 8B(6) Commentaire des autorités
+Art. 8B (6) Commentaire des autorités
 1 Le commentaire des autorités communales est rédigé par l’exécutif.
 2 Il exprime de façon objective le point de vue du Conseil municipal, et indique le résultat du vote en mentionnant, le cas échéant, l’avis d’importantes minorités.
-3 Il peut comporter des graphiques explicatifs et recourir à d’autres modes d’expression pour autant qu’ils n’induisent pas en erreur, restent discrets et ne
-remplacent pas le texte écrit.
-Art. 8C(6) Commentaire des auteurs du référendum ou de l'initiative
+3 Il peut comporter des graphiques explicatifs et recourir à d’autres modes d’expression pour autant qu’ils n’induisent pas en erreur, restent discrets et ne remplacent pas le texte écrit.
+Art. 8C (6) Commentaire des auteurs du référendum ou de l'initiative
 1 Le commentaire rédigé par les auteurs du référendum ou de l’initiative est soumis à l’approbation de l’exécutif.
-2 Il peut comporter des graphiques explicatifs et recourir à d’autres modes d’expression pour autant qu’ils n’induisent pas en erreur, restent discrets et ne
-remplacent pas le texte écrit.
+2 Il peut comporter des graphiques explicatifs et recourir à d’autres modes d’expression pour autant qu’ils n’induisent pas en erreur, restent discrets et ne remplacent pas le texte écrit.
 3 Il peut être modifié d’office lorsqu’il est trompeur, injurieux ou trop long. Les modifications doivent être communiquées aux auteurs.
-Art. 8D(6) Interdiction de propagande et informations supplémentaires
+Art. 8D (6) Interdiction de propagande et informations supplémentaires
 1 Toute propagande unilatérale, déloyale ou trompeuse est interdite, de même que le financement occulte ou disproportionné de la campagne.
-2 L’exécutif peut faire parvenir aux électeurs des informations supplémentaires et notamment des avis rectificatifs en cas de changement significatif des
-circonstances de droit ou de fait durant la campagne ou lorsque la liberté de vote risque d’être faussée par une information erronée ou tendancieuse provenant
-de tiers.
+2 L’exécutif peut faire parvenir aux électeurs des informations supplémentaires et notamment des avis rectificatifs en cas de changement significatif des circonstances de droit ou de fait
+durant la campagne ou lorsque la liberté de vote risque d’être faussée par une information erronée ou tendancieuse provenant de tiers.
 3 Pour les votations communales, les communes peuvent organiser des débats contradictoires ou y participer.
 Art. 8E(6) Autres interventions
-Lorsqu’une votation cantonale concerne spécifiquement une ou plusieurs communes dans l’exercice de leur puissance publique, l’exécutif peut faire parvenir aux
-électeurs de la commune une recommandation de vote, accompagnée d’une brève explication.
+Lorsqu’une votation cantonale concerne spécifiquement une ou plusieurs communes dans l’exercice de leur puissance publique, l’exécutif peut faire parvenir aux électeurs de la
+commune une recommandation de vote, accompagnée d’une brève explication.
 
 Chapitre V Publication et affichage
 Art. 9 Publication
@@ -220,25 +202,23 @@ a) les prises de position régulièrement déposées sur les sujets soumis à vo
 3° communaux, dans l’ordre fixé par l'autorité exécutive communale;
 Liste des candidats
 
-b) les listes des candidats régulièrement déposées avec leur numéro d'ordre, les noms, prénoms et communes de domicile des candidats au plus tard 8
-jours avant le dernier jour du scrutin.(8)
-Art. 10 Affichage récapitulatif(13)
+b) les listes des candidats régulièrement déposées avec leur numéro d'ordre, les noms, prénoms et communes de domicile des candidats au plus tard 8 jours avant le dernier jour
+du scrutin.(8)
+Art. 10 Affichage récapitulatif (13)
 Le service fait afficher sur la voie publique, dans les locaux de vote et dans les isoloirs : (9)
 Prises de position
 
 a) les prises de position régulièrement déposées, dans l’ordre suivant :
-1° celles des partis politiques siégeant au Grand Conseil (pour les votations fédérales et cantonales) et au Conseil municipal pour les votations
-communales, dans l’ordre du nombre de leurs sièges respectifs dans chacun de ces conseils. Lorsque 2 partis ont le même nombre de sièges, l’ordre
-alphabétique s’applique,
+1° celles des partis politiques siégeant au Grand Conseil (pour les votations fédérales et cantonales) et au Conseil municipal pour les votations communales, dans l’ordre du
+nombre de leurs sièges respectifs dans chacun de ces conseils. Lorsque 2 partis ont le même nombre de sièges, l’ordre alphabétique s’applique,
 2° celles des comités référendaire et d’initiative,
-3° celles des autres associations ou groupements par ordre alphabétique; celles d’autres partis politiques, de sections de partis politiques ou de
-groupements internes de partis politiques sont comprises dans cette rubrique;
+3° celles des autres associations ou groupements par ordre alphabétique; celles d’autres partis politiques, de sections de partis politiques ou de groupements internes de
+partis politiques sont comprises dans cette rubrique;
 Liste des candidats
 
 b) les listes des candidats régulièrement déposées avec leur numéro d'ordre, les noms, prénoms et communes de domicile des candidats. (8)
 Art. 10A(13) Affichage des partis politiques, autres associations ou groupements en votation (art. 30 de la loi)
-1 Les affiches mises à disposition des partis politiques, autres associations ou groupements lors des votations sont au format F4 (89,5 cm de largeur et 128 cm
-de hauteur).
+1 Les affiches mises à disposition des partis politiques, autres associations ou groupements lors des votations sont au format F4 (89,5 cm de largeur et 128 cm de hauteur).
 2 Le nombre minimal d’emplacements d’affichage par commune figure en annexe 6.
 Art. 10B(13) Affichage des partis politiques, autres associations ou groupements en élection (art. 30A de la loi)
 L’article 10A s’applique par analogie à l’affichage lors des élections.
@@ -250,30 +230,27 @@ Les présidents et vice-présidents reçoivent une indemnité de 100 F au minimu
 Art. 12 Jurés électoraux
 Convocation
 
-1 En règle générale, les jurés désignés, par citation du président, sont convoqués par le service au moins 11 jours avant la date à laquelle ils doivent se
-présenter.
+1 En règle générale, les jurés désignés, par citation du président, sont convoqués par le service au moins 11 jours avant la date à laquelle ils doivent se présenter.
 Exception
 
-2 En cas de nécessité, le service désigne et convoque directement et sans délai les jurés. Il peut leur demander de fonctionner plus d’une fois par année, qu’ils
-aient été convoqués par lui ou par un président.
+2 En cas de nécessité, le service désigne et convoque directement et sans délai les jurés. Il peut leur demander de fonctionner plus d’une fois par année, qu’ils aient été convoqués par
+lui ou par un président.
 Dispense sur demande
 
-3 Peuvent être dispensés de la fonction de juré, sur leur demande écrite, les électeurs qui justifient d’un empêchement majeur. Les dispenses sont accordées,
-selon les possibilités, par le président ou par le service.
-
+3 Peuvent être dispensés de la fonction de juré, sur leur demande écrite, les électeurs qui justifient d’un empêchement majeur. Les dispenses sont accordées, selon les possibilités, par
+le président ou par le service.
 Exemption d’office
 
-4 Sont exemptés d’office de la fonction de juré les électeurs âgés de plus de 65 ans, les députés aux Chambres fédérales, les membres du Grand Conseil, les
-conseillers d’Etat, les magistrats du pouvoir judiciaire, à l’exception des juges prud’hommes, les membres des Conseils administratifs, les maires, les adjoints et
-les ecclésiastiques, ainsi que les électeurs en service public à la date des opérations électorales.
+4 Sont exemptés d’office de la fonction de juré les électeurs âgés de plus de 65 ans, les députés aux Chambres fédérales, les membres du Grand Conseil, les conseillers d’Etat, les
+magistrats du pouvoir judiciaire, à l’exception des juges prud’hommes, les membres des Conseils administratifs, les maires, les adjoints et les ecclésiastiques, ainsi que les électeurs en
+service public à la date des opérations électorales.
 Art. 13 Délégués désignés par le service(9)
-1 Le service peut, dans des cas exceptionnels, désigner des délégués chargés de procéder aux opérations de dépouillement en collaboration avec le président et
-le vice-président du local de vote.
-2 Dans le cadre du dépouillement des votations ou élections spéciales et sur autorisation de la chancellerie d’Etat (10), des membres du service sont désignés
-pour fonctionner comme délégués auprès des institutions concernées pour procéder et diriger le dépouillement.
+1 Le service peut, dans des cas exceptionnels, désigner des délégués chargés de procéder aux opérations de dépouillement en collaboration avec le président et le vice-président du
+local de vote.
+2 Dans le cadre du dépouillement des votations ou élections spéciales et sur autorisation de la chancellerie d’Etat (10), des membres du service sont désignés pour fonctionner comme
+délégués auprès des institutions concernées pour procéder et diriger le dépouillement.
 Art. 14 Instructions
-Des instructions relatives à l’organisation et au dépouillement du scrutin sont adressées par le service aux responsables des locaux de vote, lors de chaque
-opération électorale.
+Des instructions relatives à l’organisation et au dépouillement du scrutin sont adressées par le service aux responsables des locaux de vote, lors de chaque opération électorale.
 
 Section 2(21) Vote électronique
 Art. 14A(21) Initialisation de l’opération
@@ -282,30 +259,27 @@ Art. 14B(12) Initialisation de l’urne électronique
 1 L’initialisation de l’urne électronique vise à garantir l’inviolabilité de l’urne.
 2 Une délégation de la commission électorale centrale y participe.
 3 L’initialisation comprend la génération des clés de chiffrement des votes qui sont établies au nom de ladite délégation. Cette dernière en contrôle l’usage.
-4 La chancellerie d’Etat s’assure par des mesures organisationnelles que les éléments assurant la sécurité de l’urne électronique sont répartis entre plusieurs
-entités.
+4 La chancellerie d’Etat s’assure par des mesures organisationnelles que les éléments assurant la sécurité de l’urne électronique sont répartis entre plusieurs entités.
 Art. 14C(12) Déroulement de la session de vote
 1 La session de vote ne peut commencer qu’après l’initialisation de l’urne électronique.
 2 La session de vote, l’enregistrement du vote et l’ensemble du processus sont conçus pour qu’à aucun moment il ne soit porté atteinte au secret du vote.
-3 Pendant la période de vote, une délégation de la commission électorale centrale enregistre et protocole un certain nombre de votes de contrôle qui sont
-affectés à un arrondissement électoral supplémentaire appelé « urne de contrôle ».
+3 Pendant la période de vote, une délégation de la commission électorale centrale enregistre et protocole un certain nombre de votes de contrôle qui sont affectés à un arrondissement
+électoral supplémentaire appelé « urne de contrôle ».
 4 Il est possible de voter par voie électronique jusqu’au samedi midi précédant immédiatement le scrutin.
 Art. 14D(12) Dépouillement de l’urne électronique
 1 Le dépouillement de l’urne électronique ne peut avoir lieu que le dimanche, après l’expiration du délai pour voter par la voie électronique.
 2 Le dépouillement de l’urne électronique est rendu impossible sans les clés de chiffrement.
 3 Une délégation de la commission électorale centrale assiste au dépouillement de l’urne électronique.
 4 La commission électorale centrale vérifie que le résultat obtenu dans l’urne de contrôle correspond à ce qui a été protocolé.
-5 Les membres de la commission électorale centrale et du personnel impliqué sont tenus de garder le secret sur toutes les opérations de dépouillement jusqu'à la
-fin du scrutin.
+5 Les membres de la commission électorale centrale et du personnel impliqué sont tenus de garder le secret sur toutes les opérations de dépouillement jusqu'à la fin du scrutin.
 
 Chapitre VII Aménagement des locaux de vote
 Art. 15 Personnel des locaux de vote
-1 Le personnel du local de vote est composé d’un président et d’un vice-président, ainsi que des jurés électoraux convoqués et des jurés électoraux
-volontaires.(5)
+1 Le personnel du local de vote est composé d’un président et d’un vice-président, ainsi que des jurés électoraux convoqués et des jurés électoraux volontaires. (5)
 Contrôle
 
-2 Pendant les heures de scrutin et de dépouillement, le service effectue une permanence électorale et peut en tout temps effectuer des contrôles du bon
-déroulement des opérations.
+2 Pendant les heures de scrutin et de dépouillement, le service effectue une permanence électorale et peut en tout temps effectuer des contrôles du bon déroulement des opérations.
+
 Art. 16(14) Transmission du matériel électoral
 1 Au plus tard le vendredi précédant le scrutin, le matériel électoral est livré aux communes.
 2 En accord avec le service, cette tâche peut être prise en charge par les autorités communales ou un prestataire privé.
@@ -319,10 +293,10 @@ Art. 17 Urnes rouges et jaunes
 Chapitre VIII Composition et impression des bulletins
 Art. 18(23)
 Art. 19(23) Bulletins électoraux
-1 Les bulletins électoraux des partis, associations ou groupements sont imprimés conformément aux directives relatives à l’impression des bulletins électoraux
-éditées par le service à chaque élection et figurant dans le dossier de dépôt des candidatures.
-2 Les bulletins doivent figurer sur un papier identique à celui du bulletin officiel, présenter la même composition graphique que celui-ci, une police et une taille
-de caractères uniformes et un format identique au bulletin officiel.
+1 Les bulletins électoraux des partis, associations ou groupements sont imprimés conformément aux directives relatives à l’impression des bulletins électoraux éditées par le service à
+chaque élection et figurant dans le dossier de dépôt des candidatures.
+2 Les bulletins doivent figurer sur un papier identique à celui du bulletin officiel, présenter la même composition graphique que celui-ci, une police et une taille de caractères uniformes et
+un format identique au bulletin officiel.
 
 Chapitre IX Exercice du droit de vote
 Section 1 Carte de vote
@@ -333,28 +307,22 @@ Obligatoire
 2 Nul ne peut exercer son droit de vote s’il n’est pas titulaire de sa carte de vote.
 Duplicata
 
-3 En cas de perte de sa carte de vote, l’électeur peut en obtenir un duplicata auprès du service pendant les heures de bureau et les heures de scrutin. Le
-duplicata permet à l’électeur de voter par correspondance ou au local de vote. (23)
+3 En cas de perte de sa carte de vote, l’électeur peut en obtenir un duplicata auprès du service pendant les heures de bureau et les heures de scrutin. Le duplicata permet à l’électeur
+de voter par correspondance ou au local de vote.(23)
 
 Section 2 Vote par correspondance
 Art. 21(20) Vote par correspondance
-1 L’électeur peut exercer son vote par correspondance dès réception du matériel électoral. Pour ce faire, il doit signer sa carte de vote et inscrire sa date de
-naissance complète, puis l’expédier au service accompagnée de son ou de ses enveloppes de vote fermées contenant le ou les bulletins.
+1 L’électeur peut exercer son vote par correspondance dès réception du matériel électoral. Pour ce faire, il doit signer sa carte de vote et inscrire sa date de naissance complète, puis
+l’expédier au service accompagnée de son ou de ses enveloppes de vote fermées contenant le ou les bulletins.
 Contrôle
 
-2 A la réception du vote par correspondance, le service vérifie la qualité d’électeur et enregistre l’électeur au moyen de sa carte de vote.
-3 Afin de garantir le secret du vote, les cartes de vote sont dissociées des votes, classées et conservées dans un local spécifique.
-
-(23)
-
-(23)
-
-4 Les votes sont introduits dans la ou les boîtes grises des arrondissements électoraux, qui sont entreposées dans des locaux sécurisés. Ces locaux sont scellés
-après chaque traitement des votes et un registre des scellés utilisés est tenu à jour.(23)
+2 A la réception du vote par correspondance, le service vérifie la qualité d’électeur et enregistre l’électeur au moyen de sa carte de vote. (23)
+3 Afin de garantir le secret du vote, les cartes de vote sont dissociées des votes, classées et conservées dans un local spécifique. (23)
+4 Les votes sont introduits dans la ou les boîtes grises des arrondissements électoraux, qui sont entreposées dans des locaux sécurisés. Ces locaux sont scellés après chaque
+traitement des votes et un registre des scellés utilisés est tenu à jour.(23)
 Art. 22(5) Vote des malades
-Les patients des hôpitaux qui n’ont pas accès à leur matériel électoral expédié à leur domicile peuvent obtenir un duplicata de la carte de vote et un nouveau
-matériel électoral auprès du service, sur demande écrite. Le service fait parvenir le duplicata et le nouveau matériel électoral aux patients, par l’intermédiaire des
-hôpitaux, jusqu’au jeudi qui précède le scrutin.
+Les patients des hôpitaux qui n’ont pas accès à leur matériel électoral expédié à leur domicile peuvent obtenir un duplicata de la carte de vote et un nouveau matériel électoral auprès du
+service, sur demande écrite. Le service fait parvenir le duplicata et le nouveau matériel électoral aux patients, par l’intermédiaire des hôpitaux, jusqu’au jeudi qui précède le scrutin.
 
 Section 3 Vote au local
 Art. 23 Handicapé
@@ -366,8 +334,8 @@ Isoloirs
 2 Des isoloirs sont à disposition des électeurs. (23)
 Carte de vote
 
-3 L'électeur n'obtient l'accès à l'urne pour y déposer son ou ses enveloppes de vote contenant son ou ses bulletins que contre remise de sa carte de vote dûment
-signée ou de son duplicata. (20)
+3 L'électeur n'obtient l'accès à l'urne pour y déposer son ou ses enveloppes de vote contenant son ou ses bulletins que contre remise de sa carte de vote dûment signée ou de son
+duplicata. (20)
 Contrôle de l’urne
 
 4 Un juré électoral contrôle que l'électeur ne dépose qu'une enveloppe par élection ou votation dans l'urne. (20)
@@ -380,27 +348,27 @@ Dépôt d'un vote par un tiers
 
 Section 4(21) Vote électronique
 Art. 24A(21) Procédure de vote
-1 L’électeur peut voter de manière électronique dès réception du matériel électoral prévu pour le vote électronique, à savoir sa carte de vote et sa liste de codes
-permettant de vérifier son suffrage (vérifiabilité individuelle).
-2 A l’issue du vote, le serveur envoie à l’électeur une confirmation de l’enregistrement de son vote. Le vote est dès lors irrévocable et exclut le vote par
-correspondance ou à l’urne.
+1 L’électeur peut voter de manière électronique dès réception du matériel électoral prévu pour le vote électronique, à savoir sa carte de vote et sa liste de codes permettant de vérifier
+son suffrage (vérifiabilité individuelle).
+2 A l’issue du vote, le serveur envoie à l’électeur une confirmation de l’enregistrement de son vote. Le vote est dès lors irrévocable et exclut le vote par correspondance ou à l’urne.
 
 Chapitre X Dépouillement
 Section 1 Dispositions générales
-Art. 25(12) Votes anticipés (art. 67 et 68 de la loi)(23)
+Art. 25(12) Votes anticipés (art. 67 et 68 de la loi) (23)
 1 Le dépouillement des votes par correspondance et des votes électroniques est effectué dès le dimanche matin à 0 h 01. (23)
 2 La commission électorale centrale vérifie le bon fonctionnement des lecteurs optiques en effectuant un dépouillement de contrôle avant le scrutin.
-3 Les membres de la commission électorale centrale et les personnes chargées du dépouillement sont tenus de garder le secret sur toutes les opérations de
-dépouillement jusqu'à la fin du scrutin.(23)
+3 Les membres de la commission électorale centrale et les personnes chargées du dépouillement sont tenus de garder le secret sur toutes les opérations de dépouillement jusqu'à la
+fin du scrutin.(23)
 4 Le service responsable du dépouillement prend toutes les mesures utiles pour empêcher l'accès aux données. (23)
 Art. 25A(23) Bulletins nuls (art. 64, al. 1, lettre h, de la loi)
 Si plusieurs bulletins ont été introduits dans une enveloppe de vote, un seul bulletin est comptabilisé dans les bulletins nuls.
 Art. 25B(23) Destruction du matériel de vote incomplet
-Toutes les enveloppes sans bulletin et tous les bulletins non introduits dans l’enveloppe, trouvés dans l’urne rouge et jaune lors du dépouillement, sont
-immédiatement détruits par la présidence du local de vote.
+Toutes les enveloppes sans bulletin et tous les bulletins non introduits dans l’enveloppe, trouvés dans l’urne rouge et jaune lors du dépouillement, sont immédiatement détruits par la
+présidence du local de vote.
+
 Art. 26 Procès-verbal
-1 Un procès-verbal du résultat de l’opération électorale doit être dressé en double exemplaire et signé par le président et le vice-président du local de vote. Un
-exemplaire est transmis au service et l’autre reste en main du président du local de vote jusqu’à la validation de l’opération électorale.
+1 Un procès-verbal du résultat de l’opération électorale doit être dressé en double exemplaire et signé par le président et le vice-président du local de vote. Un exemplaire est transmis
+au service et l’autre reste en main du président du local de vote jusqu’à la validation de l’opération électorale.
 Votations
 
 2 Le procès-verbal des votations indique :
@@ -418,24 +386,21 @@ b) le total des cartes de vote rentrées;
 c) le total des enveloppes de vote rentrées. (20)
 Art. 26A(12) Divergence sur un candidat
 1 En cas de divergence entre le nom et le prénom d’un candidat à une élection, le nom du candidat est seul pris en considération.
-
 2 Cette règle ne s’applique pas lorsque plusieurs candidats portent le même nom.
 3 Dans les cas d'homonymie, les suffrages peuvent être attribués uniquement s'il n'y a aucune ambiguïté sur la volonté de l'électeur. (20)
-Art. 26B(20) Jurés du dépouillement centralisé(23)
-1 La chancellerie d’Etat désigne les personnes chargées de diriger, de surveiller ou de participer à la préparation des opérations électorales et au dépouillement
-– à l'exception des jurés électoraux qui sont désignés conformément à la procédure prévue par l'article 37 de la loi – selon les catégories suivantes :
-a) les jurés de dépouillement, qui sont chargés principalement du dépouillement des bulletins de vote et exercent leurs droits politiques dans le canton de
-Genève;
+Art. 26B(20) Jurés du dépouillement centralisé (23)
+1 La chancellerie d’Etat désigne les personnes chargées de diriger, de surveiller ou de participer à la préparation des opérations électorales et au dépouillement – à l'exception des
+jurés électoraux qui sont désignés conformément à la procédure prévue par l'article 37 de la loi – selon les catégories suivantes :
+a) les jurés de dépouillement, qui sont chargés principalement du dépouillement des bulletins de vote et exercent leurs droits politiques dans le canton de Genève;
 b) les jurés professionnels, dont l'activité liée au dépouillement relève de leur cahier des charges au sein de l’administration cantonale;
-c) les jurés miliciens – qui exercent leurs droits politiques à Genève, dans un autre canton ou à l'étranger –, dont l'activité de préparation et d'aide au
-déroulement du dépouillement (support, organisation, etc.) s'exerce sans contact direct avec les bulletins de vote.
+c) les jurés miliciens – qui exercent leurs droits politiques à Genève, dans un autre canton ou à l'étranger –, dont l'activité de préparation et d'aide au déroulement du
+dépouillement (support, organisation, etc.) s'exerce sans contact direct avec les bulletins de vote.
 2 Les jurés doivent avoir entre 18 ans et 65 ans révolus. Font exception :
-a) les jurés de dépouillement et miliciens âgés de 65 ans révolus mais dont la présence est indispensable au bon fonctionnement du service (par exemple
-pour les fonctions techniques ou d'encadrement en cas d'absence d'un remplaçant formé);
-b) les jurés de dépouillement, professionnels et miliciens dont l'âge se situe entre 15 ans et 18 ans, s'ils sont indispensables au bon fonctionnement du
-service (par exemple des apprentis de l'Etat).
-3 Les départements et la chancellerie d'Etat sont tenus de mettre à disposition les collaborateurs dont la participation aux travaux de dépouillement est
-nécessaire.
+a) les jurés de dépouillement et miliciens âgés de 65 ans révolus mais dont la présence est indispensable au bon fonctionnement du service (par exemple pour les fonctions
+techniques ou d'encadrement en cas d'absence d'un remplaçant formé);
+b) les jurés de dépouillement, professionnels et miliciens dont l'âge se situe entre 15 ans et 18 ans, s'ils sont indispensables au bon fonctionnement du service (par exemple des
+apprentis de l'Etat).
+3 Les départements et la chancellerie d'Etat sont tenus de mettre à disposition les collaborateurs dont la participation aux travaux de dépouillement est nécessaire.
 4 L'activité des jurés lors des opérations électorales est soumise à la plus stricte confidentialité.
 Art. 26C(20) Indemnités
 1 La chancellerie d’Etat verse des indemnités aux jurés de dépouillement et aux jurés miliciens selon les montants fixés à l'alinéa 4.
@@ -468,9 +433,7 @@ e) indemnité pour un chef de service adjoint
 
 150 F
 
-f) indemnité pour un juré de dépouillement délégué par le service dans un local de vote
-
-100 F
+f) indemnité pour un juré de dépouillement délégué par le service dans un local de vote 100 F
 
 Section 2 Elections au système proportionnel
 Art. 27 Bulletins portant plus de noms que de sièges à pourvoir
@@ -486,10 +449,7 @@ puis les noms numérotés, dans l’ordre prévu à la lettre a.
 Art. 28(23)
 Art. 29 Divergence sur la dénomination
 1 En cas de divergence entre la dénomination de liste et le numéro d’ordre porté sur le bulletin, la dénomination est seule prise en considération.
-2 Pour les élections cantonales et communales, si plusieurs dénominations figurent sur le bulletin, celui-ci est considéré comme sans dénomination.
-
-(23)
-
+2 Pour les élections cantonales et communales, si plusieurs dénominations figurent sur le bulletin, celui-ci est considéré comme sans dénomination. (23)
 Art. 30(20)
 Art. 31 Décompte des bulletins
 Les bulletins doivent être comptés en tenant compte des catégories suivantes :
@@ -501,14 +461,13 @@ e) nuls.
 
 Chapitre XI Participation de l’Etat aux frais électoraux
 Art. 32(12) Montants
-1 La participation de l’Etat aux frais électoraux des partis politiques, autres associations ou groupements prenant part à une élection, dont les listes remplissent
-les conditions fixées par la loi, est fixée comme suit :
+1 La participation de l’Etat aux frais électoraux des partis politiques, autres associations ou groupements prenant part à une élection, dont les listes remplissent les conditions fixées par
+la loi, est fixée comme suit :
+
 a) élection du Grand Conseil
-
-10 000 F
-
 b) élections des magistrats du pouvoir judiciaire
 
+10 000 F
 1 000 F
 
 c) élections des juges prud’hommes des groupes employeurs et salariés :
@@ -547,7 +506,7 @@ e) élections des conseillers municipaux dans les autres communes :
 
 4° communes de plus de 5 000 électeurs
 
-400 F(23)
+400 F (23)
 
 Paiement
 
@@ -555,26 +514,24 @@ Paiement
 
 Chapitre XII Taxes
 Art. 33(12) Tarifs
-Listes de données personnelles (art. 3B)(15)
+Listes de données personnelles (art. 3B) (15)
 
 1 Le service fournit les listes de données personnelles exclusivement sous forme de fichier électronique et pour un montant de 100 F par fichier.
 Expédition (art. 62, al. 2, de la loi)
 
-2 Pour les votations et élections communales ou spéciales, le service ou les prestataires désignés par ce dernier facturent les frais de mise sous pli pour un
-montant de 250 F jusqu'à 500 électeurs, puis de 250 F par tranche supplémentaire de 500 électeurs. Les frais relatifs à l’acheminement postal et au retour des
-votes ne sont pas compris dans ce montant et sont facturés au prix coûtant directement par la poste.(20)
+2 Pour les votations et élections communales ou spéciales, le service ou les prestataires désignés par ce dernier facturent les frais de mise sous pli pour un montant de 250 F jusqu'à
+500 électeurs, puis de 250 F par tranche supplémentaire de 500 électeurs. Les frais relatifs à l’acheminement postal et au retour des votes ne sont pas compris dans ce montant et sont
+facturés au prix coûtant directement par la poste.(20)
 Impression et matériel électoral (art. 62, al. 2, de la loi)
 
-3 Pour les votations et élections communales ou spéciales, les frais d’impression ou de fourniture de matériel électoral sont facturés par le service au prix
-coûtant.
+3 Pour les votations et élections communales ou spéciales, les frais d’impression ou de fourniture de matériel électoral sont facturés par le service au prix coûtant.
 Caution pour frais d’impression (art. 81, al. 4, de la loi)
 
-4 Lorsque les bulletins électoraux sont imprimés par le service alors que les frais d'impression sont à la charge des partis politiques, autres associations ou
-groupements, le service peut exiger le dépôt d'une avance en espèces avant de procéder à l'enregistrement de la liste des candidats.
+4 Lorsque les bulletins électoraux sont imprimés par le service alors que les frais d'impression sont à la charge des partis politiques, autres associations ou groupements, le service
+peut exiger le dépôt d'une avance en espèces avant de procéder à l'enregistrement de la liste des candidats.
 Contrôle des initiatives et référendums fédéraux (art. 84A, al. 3, de la loi)
 
-5 Le service procède au contrôle des signatures à l’appui des initiatives et référendums fédéraux pour le compte des communes pour un tarif de 0,80 F par
-signature contrôlée.
+5 Le service procède au contrôle des signatures à l’appui des initiatives et référendums fédéraux pour le compte des communes pour un tarif de 0,80 F par signature contrôlée.
 Dépouillement et/ou organisation d'élections spéciales (art. 83A de la loi)
 
 6 Pour les dépouillements et/ou l'organisation d'élections spéciales effectués par le service pour le compte de tiers, les tarifs sont les suivants :
@@ -588,89 +545,87 @@ b) pour une élection au système proportionnel jusqu’à 500 électeurs inscri
 Chapitre XIII Dispositions finales et transitoires
 Art. 34 Clause abrogatoire
 Les règlements suivants sont abrogés :
-a) le règlement transitoire d’application de la loi fédérale, du 17 décembre 1976, sur les droits politiques et de la loi fédérale, du 22 mars 1991, sur les
-droits politiques des Suisses de l’étranger, du 4 mai 1992;
+a) le règlement transitoire d’application de la loi fédérale, du 17 décembre 1976, sur les droits politiques et de la loi fédérale, du 22 mars 1991, sur les droits politiques des
+Suisses de l’étranger, du 4 mai 1992;
 b) le règlement d’application de la loi sur l’exercice des droits politiques, du 29 juin 1983.
 Art. 35 Entrée en vigueur
 Le présent règlement entre en vigueur le 1 er janvier 1995.
 Art. 36(11) Dispositions transitoires
-1 Les partis politiques, associations ou groupements au sens de l’article 29A, alinéa 1, de la loi remplissent les exigences des articles 4A à 4C du présent
-règlement pour leurs comptes 2012, déposés jusqu’au 30 juin 2013.
-2 Les groupements au sens de l’article 29A, alinéa 5, de la loi remplissent les exigences des articles 4A, 4B et 4D du présent règlement à partir de la votation du
-11 mars 2012.
+1 Les partis politiques, associations ou groupements au sens de l’article 29A, alinéa 1, de la loi remplissent les exigences des articles 4A à 4C du présent règlement pour leurs comptes
+2012, déposés jusqu’au 30 juin 2013.
+2 Les groupements au sens de l’article 29A, alinéa 5, de la loi remplissent les exigences des articles 4A, 4B et 4D du présent règlement à partir de la votation du 11 mars 2012.
 
-ANNEXES(11)
-ANNEXE 1
+ANNEXES
+ANNEXE 1 (11)
 
 Modèle de bilan pour les partis politiques
 
-ANNEXE 2
+ANNEXE 2 (11)
 
 Modèle de compte de fonctionnement pour les partis politiques
 
-ANNEXE 3
+ANNEXE 3 (24)
 
 Modèle de compte de fonctionnement pour les groupements
 
-ANNEXE 4(19)
+ANNEXE 4(24)
 Liste des communes ayant délégué le contrôle des signatures au service des votations et élections
 Aire-la-Ville
 
-Hermance
+Gy
 
 Anières
 
-Jussy
+Hermance
 
 Avully
 
-Lancy
+Jussy
 
 Avusy
 
-Meinier
+Lancy
 
 Bardonnex
 
-Meyrin
+Meinier
 
 Bellevue
 
-Onex
+Meyrin
 
 Carouge
 
-Perly-Certoux
+Onex
 
 Céligny
 
-Plan-les-Ouates
+Perly-Certoux
 
-Chêne-Bougeries
-
-Pregny-Chambésy
+Chêne-Bougeries Plan-les-Ouates
 
 Chêne-Bourg
 
-Presinge
+Pregny-Chambésy
 
 Choulex
 
-Puplinge
+Presinge
 
 Collex-Bossy
 
-Satigny
+Puplinge
 
-Collonge-Bellerive
+Collonge-Bellerive Satigny
+Cologny
 
 Soral
 
-Cologny
+Confignon
 
 Thônex
 
-Confignon
+Corsier
 
 Troinex
 
@@ -686,69 +641,51 @@ Genthod
 
 Versoix
 
-Grand-Saconnex
+Grand-Saconnex Veyrier
 
-Veyrier
-
-Gy
-
-ANNEXE 5(22)
+ANNEXE 5(24)
 Nombre de signatures pour une initiative populaire ou un référendum (art. 3C)
 1. Initiative populaire constitutionnelle cantonale
 (art. 56, al. 1, de la constitution de la République et canton de Genève, du 14 octobre 2012)
-Le nombre des électeurs et électrices au 31 décembre 2014 et le nombre de signatures pour l'aboutissement d'une initiative populaire constitutionnelle sont les
-suivants :
-Nombre d’électeurs Pourcentage
-
-246 778
+Le nombre des électrices et électeurs au 31 décembre 2015 et le nombre de signatures pour l'aboutissement d'une initiative populaire constitutionnelle sont les suivants :
+Nombre d’électeurs Pourcentage Nombre de signatures
+250 826
 
 4%
 
-Nombre de
-signatures
-9 871
+10 033
 
 2. Initiative populaire législative cantonale
 (art. 57, al. 1, de la constitution de la République et canton de Genève, du 14 octobre 2012)
-Le nombre des électeurs et électrices au 31 décembre 2014 et le nombre de signatures pour l'aboutissement d'une initiative populaire législative sont les
-suivants :
-Nombre d’électeurs Pourcentage
-
-246 778
+Le nombre des électrices et électeurs au 31 décembre 2015 et le nombre de signatures pour l'aboutissement d'une initiative populaire législative sont les suivants :
+Nombre d’électeurs Pourcentage Nombre de signatures
+250 826
 
 3%
 
-Nombre de
-signatures
-7 403
+7 524
 
 3. Référendum cantonal
 (art. 67, al. 1, de la constitution de la République et canton de Genève, du 14 octobre 2012)
-Le nombre des électeurs et électrices au 31 décembre 2014 et le nombre de signatures pour l'aboutissement d'un référendum cantonal sont les suivants :
-Nombre d’électeurs Pourcentage
-
-246 778
+Le nombre des électrices et électeurs au 31 décembre 2015 et le nombre de signatures pour l'aboutissement d'un référendum cantonal sont les suivants :
+Nombre d’électeurs Pourcentage Nombre de signatures
+250 826
 
 3%
 
-Nombre de
-signatures
-7 403
+7 524
 
 4. Initiative populaire communale ou référendum communal
 (art. 71, al. 1, et art. 77, al. 1, de la constitution de la République et canton de Genève, du 14 octobre 2012)
-Le nombre des électeurs et électrices au 31 décembre 2014 et le nombre de signatures pour l'aboutissement d'une initiative populaire communale ou d'un
-référendum communal sont les suivants :
+Le nombre des électrices et électeurs au 31 décembre 2015 et le nombre de signatures pour l'aboutissement d'une initiative populaire communale ou d'un référendum communal sont
+les suivants :
 Communes
-Aire-la-Ville
 
 Nombre d’électeurs
 
-Pourcentage
+Aire-la-Ville
 
-Nombre de signatures
-
-802
+803
 
 20%
 
@@ -756,47 +693,47 @@ Nombre de signatures
 
 Anières
 
-1 508
+1 547
 
 20%
 
-302
+309
 
 Avully
 
-1 285
+1 299
 
 20%
 
-257
+259
 
 Avusy
 
-1 067
+1 059
 
 20%
 
-213
+211
 
 Bardonnex
 
-1 628
+1 649
 
 20%
 
-326
+329
 
 Bellevue
 
-1 878
+1 935
 
 20%
 
-376
+387
 
 Bernex
 
-7 157
+7 265
 
 10%, mais au minimum 1 000
 
@@ -804,59 +741,29 @@ Bernex
 
 Carouge
 
-14 214
+14 489
 
 10%, mais au minimum 1 000
 
-1 421
+1 448
 
 Cartigny
 
-624
+607
 
 20%
 
-125
+121
 
 Céligny
 
-440
+456
 
 20%
 
-88
+91
 
 Chancy
-
-979
-
-20%
-
-196
-
-Chêne-Bougeries
-
-7 478
-
-10%, mais au minimum 1 000
-
-1 000
-
-Chêne-Bourg
-
-5 670
-
-10%, mais au minimum 1 000
-
-1 000
-
-763
-
-20%
-
-153
-
-Collex-Bossy
 
 1 031
 
@@ -864,9 +771,39 @@ Collex-Bossy
 
 206
 
+Chêne-Bougeries
+
+7 552
+
+10%, mais au minimum 1 000
+
+1 000
+
+Chêne-Bourg
+
+5 836
+
+10%, mais au minimum 1 000
+
+1 000
+
+799
+
+20%
+
+159
+
+Collex-Bossy
+
+1 028
+
+20%
+
+205
+
 Collonge-Bellerive
 
-5 291
+5 447
 
 10%, mais au minimum 1 000
 
@@ -874,55 +811,59 @@ Collonge-Bellerive
 
 Cologny
 
-3 408
+3 643
 
 20%
 
-682
+728
 
 Confignon
 
-3 175
+3 216
 
 20%
 
-635
+643
 
 Corsier
 
-1 386
+1 415
 
 20%
 
-277
+283
+
+Choulex
+
+Pourcentage
+
+Nombre de signatures
 
 Dardagny
 
-1 040
-
-20%
-
-208
+1 038
 
 Genève
 
-118 802
+20%
 
-5%, mais au minimum 3 000 et au maximum 4 000
+207
+
+120 706 5%, mais au minimum 3 000 et au maximum 4 000
 
 4 000
 
 Genthod
 
-1 671
+1 689
 
 20%
 
-334
+337
 
 Grand-Saconnex
 
-6 757
+6 885
 
 10%, mais au minimum 1 000
 
@@ -930,81 +871,79 @@ Grand-Saconnex
 
 Gy
 
-334
+345
 
 20%
 
-67
+69
 
 Hermance
 
-653
+672
 
 20%
 
-131
+134
 
 Jussy
 
-898
+911
 
 20%
 
-180
+182
 
 Laconnex
 
-484
+501
 
 20%
 
-97
-
-Choulex
+100
 
 Lancy
 
-21 118
+21 379
 
 10%, mais au minimum 1 000
 
-2 112
+2 137
 
 Meinier
 
-1 485
+1 513
 
 20%
 
-297
+302
 
 Meyrin
 
-14 121
+14 328
 
 10%, mais au minimum 1 000
 
-1 412
+1 432
 
 Onex
 
-12 990
+13 109
 
 10%, mais au minimum 1 000
 
-1 299
+1 310
 
 Perly-Certoux
 
-2 215
+2 185
 
 20%
 
-443
+437
 
 Plan-les-Ouates
 
-7 070
+7 165
 
 10%, mais au minimum 1 000
 
@@ -1012,55 +951,55 @@ Plan-les-Ouates
 
 Pregny-Chambésy
 
-1 828
+1 870
 
 20%
 
-366
+374
 
 Presinge
 
-450
+473
 
 20%
 
-90
+94
 
 Puplinge
 
-1 531
+1 574
 
 20%
 
-306
+314
 
 Russin
 
-367
+390
 
 20%
 
-73
+78
 
 Satigny
 
-2 587
+2 682
 
 20%
 
-517
+536
 
 Soral
 
-528
+540
 
 20%
 
-106
+108
 
 Thônex
 
-9 882
+9 856
 
 10%, mais au minimum 1 000
 
@@ -1068,31 +1007,31 @@ Thônex
 
 Troinex
 
-1 644
+1 637
 
 20%
 
-329
+327
 
 Vandœuvres
 
-1 726
+1 733
 
 20%
 
-345
+346
 
 Vernier
 
-23 117
+23 210
 
 10%, mais au minimum 1 000
 
-2 312
+2 321
 
 Versoix
 
-7 867
+7 979
 
 10%, mais au minimum 1 000
 
@@ -1100,7 +1039,7 @@ Versoix
 
 Veyrier
 
-7 487
+7 716
 
 10%, mais au minimum 1 000
 
@@ -1109,12 +1048,7 @@ Veyrier
 ANNEXE 6(13)
 Nombre minimal d’emplacements d’affichage par commune (art. 10A)
 Le nombre minimal d’emplacements d’affichage par commune est le suivant :
-
-Affichages temporaires en
-grappes
-
-Affichages modulés sur emplacements fixes
-
+Affichages temporaires en grappes Affichages modulés sur emplacements fixes
 Communes
 
 Quantités
@@ -1585,194 +1519,142 @@ RSG
 
 Intitulé
 
+Date d'adoption Entrée en vigueur
+
 A 5 05.01
 
 R d’application de la loi sur l’exercice des droits politiques
-
-Date
-d'adoption
-
-Entrée en
-vigueur
 
 12.12.1994
 
 01.01.1995
 
-1. n.t. : 8
-
 18.01.1995
-
-26.01.1995
-
-2. n.t. : 7/1, 20/3, 21/1
-
 24.01.1996
-
-01.02.1996
-
-3. n.t. : 7/2
-
 30.10.1996
-
-01.01.1997
-
-4. n. : 33/4
-
 02.06.1997
-
-12.06.1997
-
-5. n.t. : 3/1, 15/1, 17/2-3, 22, 25/1
-
 23.06.1999
-
-01.10.1999
-
-6. n. : chap. IVA, 8A-8E
-
 27.09.2004
-
-05.10.2004
-
-7. n.t. : rectification selon 7C/1, B 2 05 (1/1, 4/1, 5/1, 9 phr. 1, 10 phr. 1, 11/1, 11/1b, 13 (note), 13/2, 16/2, 33/1, 33/4)
-
 20.02.2007
-
-20.02.2007
-
-8. n. : ( d. : 19/2 >> 19/3) 19/2;
-n.t. : 9/b, 10/b, 19/1
-
 09.01.2008
 
+26.01.1995
+01.02.1996
+01.01.1997
+12.06.1997
+01.10.1999
+05.10.2004
+20.02.2007
 17.01.2008
-
-9. n.t. : 2/1, 4/1, 4/2, 5/1, 7/1, 9 phr. 1,
-10 phr. 1, 11/1 phr. 1, 11/1b, 13 (note), 16/2, 20/3, 33/4;
-a. : 1/2
 
 13.05.2009
 
 21.05.2009
 
-10. n.t. : rectification selon 7C/1, B 2 05 (1, 13/2, 33/1)
-
 18.05.2010
-
-18.05.2010
-
-11. n. : 4A, 4B, 4C, 4D, 36, annexes;
-n.t. : chap. III
-
 12.10.2011
 
+18.05.2010
 20.10.2011
 
-d. : 25 >> 25A) 25, 26A, 21.12.2011
+21.12.2011
 
 29.12.2011
 
+24.04.2013
+
+01.06.2013
+
+24.04.2013
+09.07.2013
+24.07.2013
+12.02.2014
+15.05.2014
+11.06.2014
+03.09.2014
+
+01.06.2013
+09.07.2013
+01.09.2013
+15.02.2014
+15.05.2014
+01.09.2014
+06.09.2014
+
+17.12.2014
+04.02.2015
+24.06.2015
+
+24.12.2014
+11.02.2015
+01.07.2015
+
+10.02.2016
+
+17.02.2016
+
+Modifications :
+1. n.t. : 8
+2. n.t. : 7/1, 20/3, 21/1
+3. n.t. : 7/2
+4. n. : 33/4
+5. n.t. : 3/1, 15/1, 17/2-3, 22, 25/1
+6. n. : chap. IVA, 8A-8E
+7. n.t. : rectification selon 7C/1, B 2 05 (1/1, 4/1, 5/1, 9 phr. 1, 10 phr. 1, 11/1, 11/1b, 13 (note), 13/2, 16/2, 33/1, 33/4)
+8. n. : (d. : 19/2 >> 19/3) 19/2;
+n.t. : 9/b, 10/b, 19/1
+9. n.t. : 2/1, 4/1, 4/2, 5/1, 7/1, 9 phr. 1,
+10 phr. 1, 11/1 phr. 1, 11/1b, 13 (note), 16/2, 20/3, 33/4;
+a. : 1/2
+10. n.t. : rectification selon 7C/1, B 2 05 (1, 13/2, 33/1)
+11. n. : 4A, 4B, 4C, 4D, 36, annexes;
+n.t. : chap. III
+12. n. : 3A, 3B, section 1 du chap. VI, section 2 du chap. VI, 14A, 14B, 14C, 14D, section 4 du chap. IX, 24A, ( d. : 25 >> 25A) 25, 26A, 26B, annexe 4;
+n.t. : 3, 7/1, 11/1, 16, 19/1, 32, 33;
+a. : 8
 13. n. : 3C, 10A, 10B, annexe 5, annexe 6;
 n.t. : 7/1, 10 (note);
 a. : 10/c, 10/d, 10/e, 10/f
-
-24.04.2013
-
-01.06.2013
-
 14. n.t. : 16, 17/3
-
-24.04.2013
-
-01.06.2013
-
 15. n.t. : rectification selon 7C/1, B 2 05 (33/1 (sous-note))
-
-09.07.2013
-
-09.07.2013
-
 16. n.t. : annexe 4
-
-24.07.2013
-
-01.09.2013
-
 17. n.t. : annexe 5
-
-12.02.2014
-
-15.02.2014
-
 18. n.t. : rectification selon 7C/1, B 2 05 (2/1)
-
-15.05.2014
-
-15.05.2014
-
 19. n.t. : annexe 4
-
-11.06.2014
-
-01.09.2014
-
 20. n. : 3D, 4/4, 4/5, ( d. : 7/2 >> 7/3) 7/2, 24/6, 26/3, 26A/3, ( d. : 26B >> 26C) 26B, 29/2;
 n.t. : 3B/1, 19/3, 21, 24/3, 24/4, 26/2, 26C, 32/1f, 32/1g, 32/2, 33/2, 33/6;
 a. : 30
-
-03.09.2014
-
-06.09.2014
-
 21. n.t. : section 2 du chap. VI, 14A, section 4 du chap. IX, 24A
-
-17.12.2014
-
-24.12.2014
-
 22. n.t. : annexe 5
-
-04.02.2015
-
-11.02.2015
-
 23. n. : 3C/2, 3D/2, 3D/3, 4/6, 4C/5, 4D/4, 21/3, 21/4, 25B;
 n.t. : 4/5a, 11, 19, 20/3, 21/2, 24/2, 25 (note), 25/1, 25/3, 25/4, 25A, 26B (note), 29/2, 32/1;
 a. : 4C/3d, 4C/3e, 4C/3f, 4D/2c, 4D/2d, 4D/2e, 18, 28
-
-24.06.2015
-
-01.07.2015
-
-Modifications :
-
-12. n. : 3A, 3B, section 1 du chap. VI, section 2 du chap. VI, 14A, 14B, 14C, 14D, section 4 du chap. IX, 24A, (
-26B, annexe 4;
-n.t. : 3, 7/1, 11/1, 16, 19/1, 32, 33;
-a. : 8
+24. n.t. : annexe 3, annexe 4, annexe 5
 
 ANNEXE 1 : MODELE DE BILAN POUR LES PARTIS POLITIQUES
 
 ACTIF
+
+Exercice 2011 Exercice 2010
+
+PASSIF
+
 I. - Actif circulant
 Liquidités et titres
 Créances
 Stocks
 Comptes de régularisation actif
+
+I. - Fonds étrangers
+Dettes financières
+Autres dettes
+Comptes de régularisation passif
+
 II. - Actif immobilisé
 Immobilisations incorporelles
 Immobilisations corporelles
 Immobilisations financières
 Total de l'actif
-
-Exercice 2011 Exercice 2010
-
-PASSIF
-I. - Fonds étrangers
-Dettes financières
-Autres dettes
-Comptes de régularisation passif
 
 II. - Fonds propres
 Capital
@@ -1784,21 +1666,7 @@ Exercice 2011 Exercice 2010
 
 ANNEXE 2 : MODELE DE COMPTE DE FONCTIONNEMENT POUR LES PARTIS POLITIQUES
 CHARGES
-
-Exercice Exercice
-2011
-2010
-
 I. Frais politiques
-
-PRODUITS
-
-Exercice Exercice
-2011
-2010
-
-I. Financements reçus
-
 Propagande et communication
 - dont campagnes de votation
 - dont campagnes d'élection
@@ -1814,6 +1682,9 @@ Autres aides financières
 - dont versées à d’autres formations politiques
 - dont versées à d’autres organismes
 
+Exercice Exercice
+2011
+2010
 TOTAL
 TOTAL
 SS TOTAL SS TOTAL
@@ -1832,6 +1703,13 @@ TOTAL
 SS TOTAL SS TOTAL
 SS TOTAL SS TOTAL
 
+PRODUITS
+
+Exercice Exercice
+2011
+2010
+
+I. Financements reçus
 Cotisations des adhérents
 TOTAL
 TOTAL
@@ -1852,22 +1730,33 @@ SS TOTAL SS TOTAL
 - dont membres de commissions officielles (jetons) SS TOTAL SS TOTAL
 - dont autres contributions versées par les élus
 SS TOTAL SS TOTAL
+TOTAL
 Contributions reçues d’autres formations politiques TOTAL
+TOTAL
 TOTAL
 Contribution de l'Etat
 TOTAL
 TOTAL
 Dons et legs
-TOTAL
-TOTAL
 
 II. Frais généraux
 Charges externes
+- dont loyers
+- dont eau, électricité, gaz, téléphone, Internet
+- dont autres charges administratives
+Charges de personnel
+- dont salaires
+- dont charges sociales
+Dotations aux amortissements
+Dotations aux provisions
+Impôts et taxes
+Autres charges d’exploitation
+Charges financières
 
 TOTAL
 TOTAL II. Autres produits
-Produits de publication de journaux
 SS TOTAL SS TOTAL
+Produits de publication de journaux
 SS TOTAL SS TOTAL
 Produits de manifestations et colloques
 SS TOTAL SS TOTAL
@@ -1898,33 +1787,21 @@ Résultat d'ensemble (perte)
 Total
 Total
 
-- dont loyers
-- dont eau, électricité, gaz, téléphone, Internet
-- dont autres charges administratives
-Charges de personnel
-- dont salaires
-- dont charges sociales
-Dotations aux amortissements
-Dotations aux provisions
-Impôts et taxes
-Autres charges d’exploitation
-Charges financières
-
-TOTAL
-TOTAL
-TOTAL
-TOTAL
-TOTAL
-TOTAL
-
-TOTAL
-TOTAL
-TOTAL
-TOTAL
-TOTAL
-TOTAL
-
 Les rubriques constituent le minimum obligatoire; les états financiers peuvent être plus détaillés.
+
+TOTAL
+TOTAL
+TOTAL
+TOTAL
+TOTAL
+TOTAL
+
+TOTAL
+TOTAL
+TOTAL
+TOTAL
+TOTAL
+TOTAL
 
 ANNEXE 3 : MODELE DE COMPTE DE FONCTIONNEMENT POUR LES GROUPEMENTS
 CHARGES
@@ -1934,54 +1811,34 @@ Propagande et communication
 - dont frais d'affichage SGA
 - dont publication de journaux
 Organisation d'évènements
-
-Période
-
 - dont stands
 - dont manifestations
 - dont conférences
 - dont autres évènements
-
-TOTAL
-SS TOTAL
-SS TOTAL
-SS TOTAL
-TOTAL
-SS TOTAL
-SS TOTAL
-SS TOTAL
-SS TOTAL
-
+Autres aides financières
+- dont versés à d'autres formations politiques
+- dont versés à d'autres organismes
 II. Charges administratives
 - dont frais administratifs
 - dont matériel de campagne
 - dont mandats
 - dont autres charges administratives
 
+Période
+TOTAL
+SS TOTAL
+SS TOTAL
+SS TOTAL
 TOTAL
 SS TOTAL
 SS TOTAL
 SS TOTAL
 SS TOTAL
-
-III. Autres charges
-
-TOTAL
-
-Total des charges
-Résultat d'ensemble (excédent)
-Total
 
 PRODUITS
 I. Dons
 - dont dons individuels
 - dont dons d'associations
-
-Période
-TOTAL
-SS TOTAL
-SS TOTAL
-
 II. Subventions
 
 TOTAL
@@ -1993,6 +1850,26 @@ TOTAL
 IV. Autres recettes
 
 TOTAL
+
+TOTAL
+SS TOTAL
+SS TOTAL
+TOTAL
+SS TOTAL
+SS TOTAL
+SS TOTAL
+SS TOTAL
+TOTAL
+
+III. Autres charges
+Total des charges
+Résultat d'ensemble (excédent)
+Total
+
+Période
+TOTAL
+SS TOTAL
+SS TOTAL
 
 Total des produits
 Résultat d'ensemble (perte)
