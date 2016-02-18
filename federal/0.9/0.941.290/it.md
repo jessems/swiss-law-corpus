@@ -4,8 +4,8 @@ sr: "0.941.290"
 eli: "https://fedlex.data.admin.ch/eli/cc/1971/1145_1145_1145"
 title: "Convenzione del 12 ottobre 1955 istitutiva di un'Organizzazione internazionale di metrologia legale"
 lang: "it"
-version: "2010-09-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1971/1145_1145_1145/20100924/it/pdf-a/fedlex-data-admin-ch-eli-cc-1971-1145_1145_1145-20100924-it-pdf-a.pdf"
+version: "2016-02-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1971/1145_1145_1145/20160219/it/pdf-a/fedlex-data-admin-ch-eli-cc-1971-1145_1145_1145-20160219-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Strumento di ratificazione depositato dalla Svizzera il 9 ottobre 1956
 Entrata in vigore per la Svizzera il 28 maggio 1958
 Modificata con effetto a contare dal 18 gennaio 1968
 
-(Stato 24 settembre 2010)
+(Stato 19 febbraio 2016)
 
 Gli Stati partecipanti alla presente convenzione,
 animati dal desiderio di risolvere sul piano internazionale i problemi tecnici e amministrativi posti dall’uso degli strumenti di misura e
@@ -31,8 +31,7 @@ di tale scopo,
 hanno convenuto di istituire un’Organizzazione internazionale di metrologia legale
 definita come segue:
 
-Titolo primo
-Scopo dell’Organizzazione
+Titolo primo: Scopo dell’Organizzazione
 Art. I
 È istituita un’Organizzazione internazionale di metrologia legale.
 Detta Organizzazione ha lo scopo di:
@@ -43,17 +42,6 @@ formare un centro di documentazione e d’informazione:
 essere, sottoposti a una regolamentazione legale;
 – dall’altra parte, su detti strumenti di misura, dal punto di vista della loro
 concezione, della loro costruzione e del loro uso;
-
-RU 1971 1145
-1
-Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
-presente Raccolta.
-
-1
-
-0.941.290
-
-Commercio
 
 2.
 
@@ -69,6 +57,16 @@ determinare i principi generali della metrologia legale;
 
 studiare, con il fine di unificare i metodi e i regolamenti, i problemi di carattere legislativo e regolamentare di metrologia legale, la cui soluzione è
 d’interesse internazionale;
+
+RU 1971 1145
+1
+Dal testo originale francese.
+
+1
+
+0.941.290
+
+Moneta. Pesi e misure. Metalli preziosi
 
 5.
 
@@ -89,8 +87,7 @@ presentare gli strumenti di misura affinché siano approvati dagli Stati membri 
 favorire i rapporti fra i servizi dei pesi e delle misure, o altri servizi incaricati
 della metrologia legale, di ciascun Stato membro dell’Organizzazione.
 
-Titolo secondo
-Costituzione dell’Organizzazione
+Titolo secondo: Costituzione dell’Organizzazione
 Art. II
 Sono membri dell’Organizzazione gli Stati partecipanti alla presente convenzione.
 Art. III
@@ -110,9 +107,6 @@ un Ufficio internazionale di metrologia legale, di cui qui di seguito si tratta.
 Conferenza internazionale di metrologia legale
 Art. IV
 La Conferenza ha lo scopo di:
-
-2
-
 l.
 
 esaminare i problemi concernenti i fini dell’Organizzazione e prendere tutte
@@ -123,11 +117,7 @@ le decisioni relative,
 garantire la costituzione degli organi direttivi incaricati di eseguire i lavori
 dell’Organizzazione;
 
-Organizzazione internazionale di metrologia legale. Conv. istitutiva
-
 3.
-
-0.941.290
 
 esaminare e sanzionare i rapporti redatti, a conclusione dei loro lavori, dai
 diversi organi di metrologia legale istituiti conformemente alla presente convenzione.
@@ -135,6 +125,13 @@ diversi organi di metrologia legale istituiti conformemente alla presente conven
 I problemi concernenti la legislazione e l’amministrazione propri d’un singolo Stato
 non sono di pertinenza della Conferenza, salvo che quello Stato ne faccia espressa
 domanda.
+
+2
+
+Organizzazione internazionale di metrologia legale. Conv.
+
+0.941.290
+
 Art. V
 Gli Stati partecipanti alla presente convenzione fanno parte della Conferenza in
 qualità di membri, vi sono rappresentati come previsto nell’articolo VII e sono soggetti agli obblighi definiti dalla convenzione.
@@ -167,13 +164,6 @@ in casi eccezionali e per problemi ben determinati.
 Ciascun Stato sopperisce alle sue spese di rappresentanza in seno alla Conferenza.
 I membri del Comitato che non fossero delegati dal loro Governo hanno il diritto di
 partecipare alle riunioni con voto consultivo.
-
-3
-
-0.941.290
-
-Commercio
-
 Art. VIII
 La Conferenza decide le raccomandazioni per un’azione comune degli Stati membri
 nei settori definiti nell’articolo I.
@@ -182,6 +172,13 @@ presenti, è almeno uguale ai due terzi del numero totale degli Stati membri e s
 raccolgono almeno i quattro quinti dei voti espressi. Il numero dei voti espressi deve
 essere almeno uguale ai quattro quinti del numero degli Stati membri presenti.
 Non sono considerate voti espressi le astensioni e le schede bianche o nulle.
+
+3
+
+0.941.290
+
+Moneta. Pesi e misure. Metalli preziosi
+
 Le decisioni sono immediatamente comunicate per informazione, esame e raccomandazione agli Stati membri.
 Gli Stati membri s’impegnano moralmente ad applicare, in quanto possibile, dette
 decisioni.
@@ -203,18 +200,19 @@ La lingua ufficiale dell’Organizzazione è il francese.
 Tuttavia, la Conferenza può prevedere l’uso di una o di più altre lingue per i lavori e
 le discussioni.
 
-4
-
-Organizzazione internazionale di metrologia legale. Conv. istitutiva
-
-0.941.290
-
 Comitato internazionale di metrologia legale
 Art. XII
 I compiti previsti nell’articolo I sono assunti e adempiuti dal Comitato internazionale di metrologia legale, organo di lavoro della Conferenza.
 Art. XIII
 Il Comitato è composto di un rappresentante di ciascuno Stato membro dell’Organizzazione.
 I rappresentanti sono designati dal Governo del loro Paese.
+
+4
+
+Organizzazione internazionale di metrologia legale. Conv.
+
+0.941.290
+
 I rappresentanti devono essere funzionari, in attività, del servizio che si occupa degli
 strumenti di misura o personalità aventi funzioni ufficiali attive nel settore della
 metrologia legale.
@@ -240,12 +238,6 @@ nelle decisioni urgenti. Egli comunica dette decisioni ai membri del Comitato e 
 rende loro conto il più presto possibile.
 Se sorgono problemi d’interesse comune per il Comitato e per organizzazioni affini,
 il presidente rappresenta il Comitato presso dette organizzazioni.
-5
-
-0.941.290
-
-Commercio
-
 In caso d’assenza, d’impedimento, di cessazione di mandato, di dimissione o di
 decesso del presidente, l’interinato è assunto dal primo vicepresidente.
 Art. XVI
@@ -255,6 +247,13 @@ metà dei membri del Comitato.
 Salvo motivi particolari, le sessioni normali hanno luogo nel Paese sede dell’Ufficio.
 Tuttavia, riunioni d’informazione possono essere tenute nel territorio dei diversi
 Stati membri.
+
+5
+
+0.941.290
+
+Moneta. Pesi e misure. Metalli preziosi
+
 Art. XVII
 I membri del Comitato che sono impediti di assistere a una riunione possono delegare il loro voto a un collega che diventa così il loro rappresentante. In tal caso, uno
 stesso membro non può accumulare con il suo più di due altri voti.
@@ -282,11 +281,6 @@ di lavoro o a periti tecnici o giuridici che operano secondo modalità da esso s
 Se per l’adempimento di tali compiti sono necessarie retribuzioni o indennità, il
 Comitato ne stabilisce l’importo.
 Il direttore dell’Ufficio assume la segreteria di detti gruppi di lavoro o di periti.
-6
-
-Organizzazione internazionale di metrologia legale. Conv. istitutiva
-
-0.941.290
 
 Ufficio internazionale di metrologia legale
 Art. XIX
@@ -295,6 +289,13 @@ dei Comitato, provvede al funzionamento della Conferenza e del Comitato.
 L’Ufficio è incaricato di preparare le riunioni della Conferenza e del Comitato, di
 curare il collegamento fra i diversi membri di questi organi e di mantenere rapporti
 con gli Stati membri o con i Corrispondenti e i loro servizi interessati.
+
+6
+
+Organizzazione internazionale di metrologia legale. Conv.
+
+0.941.290
+
 Esso è pure incaricato di eseguire gli studi e i lavori definiti all’articolo I e di provvedere alla stesura dei verbali e all’edizione di un bollettino inviato gratuitamente
 agli Stati membri.
 Esso costituisce il centro di documentazione e d’informazione previsto all’articolo I.
@@ -318,13 +319,6 @@ Art. XXII
 Il direttore provvede al funzionamento dell’Ufficio sotto il controllo e secondo le
 direttive del Comitato, davanti al quale è responsabile e cui deve presentare, a ogni
 sessione ordinaria, un rapporto di gestione.
-
-7
-
-0.941.290
-
-Commercio
-
 Il direttore riscuote le entrate, prepara il bilancio, assume tutte le spese di personale e
 di materiale, emette i relativi mandati di pagamento e gestisce i fondi di tesoreria.
 Il direttore è, di diritto, segretario della Conferenza e del Comitato.
@@ -333,8 +327,13 @@ I Governi degli Stati membri dichiarano che l’Ufficio è riconosciuto di pubbl
 agevolazioni comunemente concessi dalla legislazione in vigore, in ciascuno degli
 Stati membri, agli istituti intergovernativi.
 
-Titolo terzo
-Disposizioni finanziarie
+7
+
+0.941.290
+
+Moneta. Pesi e misure. Metalli preziosi
+
+Titolo terzo: Disposizioni finanziarie
 Art. XXIV
 La Conferenza, per un periodo finanziario corrispondente all’intervallo fra le sue
 sessioni, decide:
@@ -367,12 +366,6 @@ dell’esercizio scaduto.
 Art. XXV
 Il direttore dell’Ufficio è autorizzato ad assumere e a pagare, di sua propria autorità,
 le spese d’esercizio dell’Organizzazione.
-8
-
-Organizzazione internazionale di metrologia legale. Conv. istitutiva
-
-0.941.290
-
 Egli può:
 –
 
@@ -386,6 +379,13 @@ del programma previsto nel bilancio, qualora le entrate fossero insufficienti,
 soltanto dopo aver ottenuto il consenso del presidente del Comitato.
 Le eccedenze di bilancio possono essere utilizzate durante tutto il periodo finanziario.
 La gestione di bilancio del direttore deve essere sottoposta al Comitato che la verifica in ciascuna delle sue sessioni.
+
+8
+
+Organizzazione internazionale di metrologia legale. Conv.
+
+0.941.290
+
 Alla scadenza del periodo finanziario, il Comitato sottopone al controllo della
 Conferenza un bilancio di gestione.
 La conferenza determina la destinazione delle eccedenze di bilancio. L’importo di
@@ -412,19 +412,12 @@ Seguendo le classi, le quote sono proporzionali a uno, due, quattro e otto.
 Per determinare il contributo annuo di uno Stato membro, la quota contributiva di detto Stato è suddivisa in parti uguali su tutti gli anni dei periodo
 finanziario.
 Allo scopo di costituire fin dall’inizio un margine di sicurezza destinato ad
-ammortire le fluttuazioni delle entrate, gli Stati membri forniscono anticipa-
-
-9
-
-0.941.290
-
-Commercio
-
-zioni sulle quote annue da pagare. L’importo di dette anticipazioni e la loro
+ammortire le fluttuazioni delle entrate, gli Stati membri forniscono anticipazioni sulle quote annue da pagare. L’importo di dette anticipazioni e la loro
 durata sono stabiliti dalla Conferenza.
 Se, alla scadenza del periodo finanziario, la Conferenza non si è riunita o
 non ha potuto deliberare validamente, i contributi annui sono prorogati allo
 stesso tasso fino a una sessione valida della Conferenza;
+
 2.
 
 il ricavo dalla vendita di pubblicazioni e dalle prestazioni di servizi ai Corrispondenti;
@@ -432,6 +425,12 @@ il ricavo dalla vendita di pubblicazioni e dalle prestazioni di servizi ai Corri
 3.
 
 i proventi da investimenti delle somme costituenti i fondi di tesoreria;
+
+9
+
+0.941.290
+
+Moneta. Pesi e misure. Metalli preziosi
 
 4.
 
@@ -466,19 +465,19 @@ che segue quello del deposito degli strumenti d’adesione o di ratificazione. I
 versamento per l’anno in corso è di tanti dodicesimi della sua quota quanti sono i
 mesi rimanenti. Detto versamento non modifica le quote previste nell’anno in corso
 per gli altri membri.
-
-10
-
-Organizzazione internazionale di metrologia legale. Conv. istitutiva
-
-0.941.290
-
 Art. XXIX
 Qualsiasi Stato membro che non ha pagato le sue quote durante tre anni consecutivi
 è, d’ufficio, considerato dimissionario e cancellato dall’elenco degli Stati membri.
 Tuttavia, la situazione di taluni Stati membri che si trovano in un periodo di difficoltà finanziarie e non possono momentaneamente adempire i loro obblighi, è esaminata dalla Conferenza che può, in determinati casi, concedere loro proroghe o
 condoni.
 L’insufficienza di entrate risultante dalla radiazione di uno Stato membro è compensata mediante prelevamento sui crediti di riserva costituiti conformemente all’articolo XXIV.
+
+10
+
+Organizzazione internazionale di metrologia legale. Conv.
+
+0.941.290
+
 Gli Stati membri volontariamente dimissionari e gli Stati membri dimissionari
 d’ufficio perdono qualsiasi diritto di comproprietà sul totale dei beni dell’Organizzazione.
 Art. XXX
@@ -495,25 +494,25 @@ potrebbe essere conchiuso fra gli Stati membri aventi regolarmente pagato le lor
 quote alla data dello scioglimento e i diritti contrattuali o acquisiti del personale in
 servizio o al beneficio della pensione.
 
-Titolo quarto
-Disposizioni generali
+Titolo quarto: Disposizioni generali
 Art. XXXII
 La presente convenzione rimane aperta alla firma fino al 31 dicembre 1955 presso il
 Ministero degli affari esteri della Repubblica francese.
 Essa sarà ratificata.
 Gli strumenti di ratificazione saranno depositati presso il Governo della Repubblica
 francese che notificherà la data del deposito a ciascuno Stato firmatario.
-11
-
-0.941.290
-
-Commercio
-
 Art. XXXIII
 Gli Stati che non avranno firmato la convenzione potranno aderirvi alla scadenza del
 termine previsto nell’articolo XXXII.
 Gli strumenti di adesione saranno depositati presso il Governo della Repubblica
 francese che notificherà la data di deposito a tutti i Governi firmatari e aderenti.
+
+11
+
+0.941.290
+
+Moneta. Pesi e misure. Metalli preziosi
+
 Art. XXXIV
 La presente convenzione entra in vigore 30 giorni dopo il deposito del sedicesimo
 strumento di ratificazione o di adesione.
@@ -541,17 +540,17 @@ Art. XXXVII
 L’organizzazione può essere sciolta mediante decisione della Conferenza, alla
 condizione che i delegati siano, al momento del voto, muniti dei pieni poteri a questo
 scopo.
-
-12
-
-Organizzazione internazionale di metrologia legale. Conv. istitutiva
-
-0.941.290
-
 Art. XXXVIII
 Se il numero degli Stati partecipanti alla presente convenzione si trova ridotto a
 meno di sedici, la Conferenza potrà consultare gli Stati membri per sapere se la
 convenzione debba essere considerata caduca.
+
+12
+
+Organizzazione internazionale di metrologia legale. Conv.
+
+0.941.290
+
 Art. XXXIX
 La Conferenza può raccomandare alle Parti contraenti emendamenti alla presente
 convenzione.
@@ -577,9 +576,9 @@ Fatto a Parigi, il 12 ottobre 1955.
 
 0.941.290
 
-Commercio
+Moneta. Pesi e misure. Metalli preziosi
 
-Campo d'applicazione il 24 settebre 20102
+Campo d’applicazione il 19 febbraio 20162
 Stati partecipanti
 
 Ratifica
@@ -598,6 +597,7 @@ Camerun
 Ceca, Repubblica
 Cina
 Cipro
+Colombia
 Corea (Nord)
 Corea (Sud)
 Cuba
@@ -606,7 +606,7 @@ Egitto
 Etiopia
 Finlandia
 Francia
-Territori d'oltre mare
+Territori d’oltre mare
 Germania
 Giappone
 Grecia
@@ -623,7 +623,6 @@ Macedonia
 Marocco
 Monaco
 Norvegia
-Nuova Zelanda
 
 15 novembre
 26 giugno
@@ -638,6 +637,7 @@ Nuova Zelanda
 13 gennaio
 26 marzo
 19 giugno
+6 dicembre
 9 maggio
 2 maggio
 30 ottobre
@@ -663,7 +663,6 @@ Nuova Zelanda
 18 settembre
 9 agosto
 28 aprile
-27 agosto
 
 2
 
@@ -684,6 +683,7 @@ Entrata in vigore
 1993 A
 1985 A
 1974 A
+2012 A
 1974 A
 1978 A
 1962
@@ -709,7 +709,6 @@ Entrata in vigore
 1958 A
 1956
 1958
-2003 A
 
 15 dicembre
 26 luglio
@@ -724,6 +723,7 @@ Entrata in vigore
 12 febbraio
 25 aprile
 19 luglio
+5 gennaio
 8 giugno
 1° giugno
 29 novembre
@@ -749,7 +749,6 @@ Entrata in vigore
 18 ottobre
 28 maggio
 28 maggio
-26 settembre
 
 2001
 1979
@@ -764,6 +763,7 @@ Entrata in vigore
 1993
 1985
 1974
+2013
 1974
 1978
 1962
@@ -789,15 +789,15 @@ Entrata in vigore
 1958
 1958
 1958
-2003
 
-RU 1971 1159, 1974 1018, 1979 788, 1982 1947, 1985 1283, 1987 1383, 1992 987, 2004
-295 e 2010 4477. Una versione aggiornata del campo d’applicazione è pubblicata sul sito
-Internet del DFAE (http://www.dfae.admin.ch/trattati).
+RU 1971 1145, 1974 1018, 1979 788, 1982 1947, 1985 1283, 1987 1383, 1992 987, 2004
+295, 2010 4477 e 2016 655.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (www.dfae.admin.ch/trattati).
 
 0.941.290
 
-Organizzazione internazionale di metrologia legale. Conv. istitutiva
+Organizzazione internazionale di metrologia legale. Conv.
 
 Stati partecipanti
 
@@ -806,6 +806,7 @@ Adesione (A)
 
 Entrata in vigore
 
+Nuova Zelanda
 Paesi Bassi
 Territori d’oltremare del Regno
 dei Paesi Bassi
@@ -829,17 +830,22 @@ Sudafrica
 Svezia
 Svizzera
 Tanzania
+Thailandia
 Turchia
 Ungheria
 Venezuela
 Vietnam
 
+27 agosto
 12 giugno
 
+2003 A
 1958
 
+26 settembre
 12 luglio
 
+2003
 1958
 
 12 giugno
@@ -863,6 +869,7 @@ Vietnam
 11 luglio
 9 ottobre
 29 agosto
+7 gennaio
 1° giugno
 19 settembre
 25 luglio
@@ -889,6 +896,7 @@ Vietnam
 1958
 1956
 1979 A
+2016 A
 2005 A
 1956
 1960 A
@@ -915,6 +923,7 @@ Vietnam
 10 agosto
 28 maggio
 28 settembre
+6 febbraio
 1° luglio
 28 maggio
 24 agosto
@@ -941,6 +950,7 @@ Vietnam
 1958
 1958
 1979
+2016
 2005
 1958
 1960
@@ -952,4 +962,4 @@ Vietnam
 
 16
 
-Commercio
+Moneta. Pesi e misure. Metalli preziosi
