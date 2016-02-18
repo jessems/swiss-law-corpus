@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "415.110"
 title: "Regolamento delle scuole professionali"
 lang: "it"
-version: "2015-08-01"
-source: "https://www.lexfind.ch/tolv/102199/it"
+version: "2016-02-19"
+source: "https://www.lexfind.ch/tolv/102203/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19834"
 format: "pdf"
 ---
@@ -70,8 +70,8 @@ postdiploma delle scuole specializzate superiori (SSS), dell’11 marzo 2005.
 
 Capitolo secondo
 Centri professionali e scuole
-Definizione e tipologia
 
+Definizione e tipologia
 1Le scuole professionali del Cantone sono di regola riunite in centri professionali.
 Art. 2
 2Ogni centro professionale costituisce un istituto scolastico giusta l’art. 24 della legge della scuola
@@ -80,18 +80,21 @@ del 1. febbraio 1990; ad esso fanno riferimento le relative scuole affiliate.
 sociosanitario.
 4Le scuole professionali che non sono affiliate ai centri professionali costituiscono un singolo
 istituto scolastico; sono tali:
-a) l’Istituto della transizione e del sostegno;
-b) la Scuola superiore alberghiera e del turismo;
-c) la Scuola superiore di economia;
-d) l’Istituto della formazione continua.
-
+a) l’Istituto della transizione e del sostegno (ITS);
+b) la Scuola specializzata superiore alberghiera e del turismo (SSSAT);
+c) la Scuola specializzata superiore di economia (SSSE);
+1
+d) l’Istituto della formazione continua (IFC).
 Sedi e contenuti dei centri professionali tecnici
 1I centri professionali tecnici (CPT) hanno sede a Mendrisio, Lugano-Trevano,
 Art. 3
 Bellinzona, Biasca, Locarno. Il CPT del settore tessile ha sede a Lugano-Viganello.
 2Ad essi sono affiliate le seguenti scuole:
-a) al CPT di Mendrisio la SPAI tecnica;
-b) al CPT di Lugano-Trevano la SPAI, la SAM e la SSS tecnica;
+2
+a) al CPT di Mendrisio la Scuola professionale artigianale e industriale (SPAI) tecnica;
+b) al CPT di Lugano-Trevano la SPAI, la Scuola d’arti e mestieri (SAM) e la Scuola specializzata
+3
+superiore (SSS) tecnica (SSST);
 c) al CPT di Bellinzona la SPAI, la SAM e la SSS tecnica;
 d) al CPT di Biasca la SPAI tecnica e la SAM della sartoria;
 e) al CPT di Locarno la SPAI tecnica;
@@ -99,28 +102,50 @@ f) al CPT del settore tessile di Lugano-Viganello la SAM della sartoria e la SSS
 e design della moda.
 Sedi e contenuti dei centri professionali agrario
 e artistico
+4
 1Il centro professionale agrario, denominato Centro professionale del verde (CPV), ha
 Art. 4
-sede a Balerna-Mezzana. Al CPV è affiliata la SPAI delle professioni della natura.
-2Il centro professionale artistico, denominato Centro scolastico industrie artistiche (CSIA), ha sede
-a Lugano. Allo CSIA sono affiliate la SPAI artistica, la SAA, la SS artistica e la SSS di arti
-applicate.
+sede a Coldrerio-Mezzana. Al CPV è affiliata la SPAI delle professioni della natura.
+2Il centro professionale artistico, denominato Centro scolastico per le industrie artistiche (CSIA),
+ha sede a Lugano. Al CSIA sono affiliate la SPAI artistica, la Scuola d’arte applicata (SAA), la
+Scuola cantonale d’arte (SCA) e la SSS di arti applicate (SSSAA).
 Sedi e contenuti dei centri professionali commerciali
 1I centri professionali commerciali (CPC) hanno sede a Bellinzona, Chiasso, Locarno,
 Art. 5
 Lugano e Tenero, quest’ultimo sotto la denominazione di Scuola professionale per sportivi d’élite
 (SPSE).
-2I CPC comprendono la SPC e la SMC. La SPSE offre i medesimi percorsi formativi delle SMC.
+2I CPC comprendono la Scuola professionale commerciale (SPC) e la Scuola media di commercio
+5
+(SMC). La SPSE offre i medesimi percorsi formativi delle SMC.
 Sedi e contenuti dei Centri professionali sociosanitari
 1I centri professionali sociosanitari (CPS) hanno sede a Bellinzona, Giubiasco,
 Art. 6
 Locarno, Lugano e Mendrisio.
 2Ad essi sono affiliate le seguenti scuole:
-a) al CPS infermieristico di Bellinzona/Lugano, la Scuola superiore in cure infermieristiche;
-b) al CPS di Giubiasco/Canobbio, la Scuola specializzata per le professioni sanitarie e sociali;
-c) al CPS medico-tecnico di Locarno, la scuola e la SSS medico-tecnica;
-d) al CPS medico-tecnico di Lugano, la scuola e la SSS medico-tecnica;
-e) al CPS di Mendrisio, la scuola per operatori sociosanitari e la SSS per educatori dell’infanzia.
+a) al CPS infermieristico di Bellinzona/Lugano, la Scuola specializzata superiore in cure
+infermieristiche (SSSCI);
+b) al CPS di Giubiasco/Canobbio, la Scuola specializzata per le professioni sanitarie e sociali
+(SSPSS);
+c) al CPS medico-tecnico di Locarno, la Scuola medico-tecnica (SMT) e la SSS medico-tecnica
+(SSSMT);
+d) al CPS medico-tecnico di Lugano, la SMT e la SSSMT;
+e) al CPS di Mendrisio, la Scuola per operatori sociosanitari (SCOS) e la SSS per educatori
+6
+dell’infanzia.
+1
+
+Cpv. modificato dal R 17.2.2016; in vigore dal 19.2.2016 - BU 2016, 88.
+Lett. modificata dal R 17.2.2016; in vigore dal 19.2.2016 - BU 2016, 88.
+3
+Lett. modificata dal R 17.2.2016; in vigore dal 19.2.2016 - BU 2016, 88.
+4
+Art. modificato dal R 17.2.2016; in vigore dal 19.2.2016 - BU 2016, 88.
+5
+Cpv. modificato dal R 17.2.2016; in vigore dal 19.2.2016 - BU 2016, 88.
+6
+Cpv. modificato dal R 17.2.2016; in vigore dal 19.2.2016 - BU 2016, 88.
+2
+
 Professioni insegnate e comprensori
 Art. 7
 Il Consiglio di Stato definisce con decreto esecutivo le professioni insegnate nei vari
@@ -134,13 +159,8 @@ Art. 8
 Sono istituiti i collegi dei direttori:
 a) delle scuole professionali del settore industriale, artigianale, agrario e artistico;
 b) delle scuole professionali commerciali;
-
-c)
-d)
-
-delle scuole professionali sanitarie e sociali;
-delle scuole specializzate superiori.
-
+c) delle scuole professionali sanitarie e sociali;
+d) delle scuole specializzate superiori.
 Compiti
 1I collegi dei direttori trattano gli aspetti generali dell’insegnamento del loro settore di
 Art. 9
@@ -183,6 +203,7 @@ dipendenza dei problemi posti dall’insegnamento. Un esperto può assumere l’
 istituti.
 2Gli esperti di materia sono di regola docenti di scuola universitaria professionale oppure operatori
 che svolgono la loro attività professionale in settori inerenti alla disciplina d’insegnamento.
+
 Funzioni e compiti
 Art. 15
 Gli esperti di materia, nell’ambito della disciplina di loro competenza, svolgono le
@@ -199,7 +220,6 @@ TITOLO II
 Delle persone in formazione
 Capitolo primo
 Diritti, doveri e frequenza delle scuole
-
 Diritti
 1Nello spirito e nelle forme istituzionali e organizzative previste dalle leggi e dai
 Art. 17
@@ -240,6 +260,7 @@ esami di idoneità o di graduatoria.
 6L’ufficio di formazione di riferimento, mediante decisione motivata, può escludere dall’ammissione
 i candidati che risultano inidonei alla formazione, segnatamente a seguito di una condanna penale
 non compatibile con la stessa.
+
 Obbligo di frequenza
 1La persona in formazione è tenuta a frequentare regolarmente le lezioni e le
 Art. 20
@@ -259,7 +280,6 @@ assenze arbitrarie con un abbassamento della nota di condotta.
 direttive del medico cantonale.
 3Per le assenze prevedibili deve essere richiesto il consenso preventivo alla direzione di istituto.
 Assenze ripetute o prolungate
-
 1Il docente di classe considera con la persona in formazione i problemi posti dalle
 Art. 22
 assenze ripetute o prolungate. Quando lo ritiene necessario egli informa il Consiglio di classe o
@@ -301,7 +321,9 @@ scuola e sulla pagella.
 prevista.
 5La persona in formazione esclusa da una scuola non può essere iscritta in nessun altro istituto
 scolastico cantonale senza il consenso del Dipartimento.
+
 6Ai casi di azioni illecite durante le procedure di qualificazione nelle scuole professionali di base è
+
 applicabile per analogia l’art. 61 del regolamento sulla formazione professionale e continua del 1°
 luglio 2014.
 
@@ -318,7 +340,6 @@ Durata dell’ora-lezione
 Art. 26
 La durata delle ore-lezione e la loro articolazione sono adattate alla specificità del
 singolo istituto o di gruppi di scuole affini e sono decise dalla Divisione.
-
 Composizione delle sezioni
 1Le sezioni sono di regola formate da un massimo di 24 persone in formazione per
 Art. 27
@@ -356,6 +377,7 @@ f) presentazione di un rapporto consuntivo.
 
 Capitolo secondo
 Attività didattica e valutazione
+
 Programmazione dell’insegnamento
 1Ogni docente ha l’obbligo di programmare il proprio insegnamento e di esporre il
 Art. 30
@@ -380,9 +402,7 @@ valutazione sia frutto della collaborazione di più persone, il docente deve ess
 accertare l’apporto individuale dei singoli partecipanti.
 3Le prove di verifica devono essere tali da garantire la fondatezza del giudizio relativo al periodo
 valutato, per il quale si tiene anche conto dei progressi della persona in formazione.
-
 4Ogni valutazione viene comunicata alla persona in formazione. In particolare essa deve essere
-
 espressa sotto forma di nota tra l’1 e il 6, dove la nota 6 rappresenta il meglio e la nota 4 la
 sufficienza; sono ammessi i quarti e i mezzi punti.
 5La persona in formazione deve conoscere i motivi della valutazione e ricevere indicazioni utili per
@@ -418,7 +438,9 @@ Art. 34
 presente regolamento sono definite in appositi regolamenti degli studi elaborati per singole scuole
 o gruppi di scuole approvati dal Dipartimento.
 2Esse sono conformi ai piani quadro e di formazione nazionali emanati dalla SEFRI.
+
 3Gli istituti scolastici si dotano di regolamenti interni di conduzione in conformità alla legge della
+
 scuola del 1° febbraio 1990.
 Commissioni di vigilanza
 1Per ciascuna formazione o gruppo di formazioni affini possono essere costituite
@@ -441,9 +463,7 @@ Proprietà dei lavori
 Art. 36
 didattico sviluppato dai docenti sono di proprietà dello Stato, riservate le norme sulla proprietà
 intellettuale.
-
 2Nelle scuole specializzate superiori le persone in formazione si impegnano a cedere all’istituto
-
 scolastico, a titolo esclusivo, i diritti d’autore e gli eventuali profitti derivanti da lavori semestrali o di
 diploma. Possono essere previste eccezioni nei casi in cui i lavori siano stati realizzati e finanziati
 dalle aziende o per evitare possibilità di spionaggio industriale.
@@ -474,6 +494,7 @@ regolamenti degli studi; in difetto della media qualificata le scuole possono pr
 integrativi e/o attitudinali anch’essi precisati nei regolamenti degli studi.
 6Gli esami di ammissione finalizzati ad allestire eventuali graduatorie sono organizzati, di regola,
 prima dell’inizio dell’anno scolastico.
+
 Ammissioni particolari e cambiamenti
 di percorso formativo
 1La Divisione, sulla base del preavviso della direzione di istituto, decide la riduzione
@@ -503,9 +524,7 @@ superato.
 2Una seconda ripetizione può essere consentita in casi eccezionali dalla direzione di istituto,
 sentito il Consiglio di classe.
 3La mancata ripetizione implica lo scioglimento del contratto di tirocinio.
-
 4Sono riservate le disposizioni federali e le norme del regolamento della maturità professionale del
-
 1° luglio 2015, quando dispongono altrimenti.
 Procedure di qualificazione
 1Le procedure di qualificazione previste al termine dei differenti percorsi professionali di
@@ -534,6 +553,7 @@ frequenza della formazione organizzata dalla scuola stessa.
 
 Capitolo terzo
 Scuole specializzate superiori
+
 Istituzione di cicli diformazione
 1Il Consiglio di Stato istituisce cicli di formazione di scuola specializzata superiore o
 Art. 44
@@ -564,25 +584,16 @@ Art. 47
 Sono abrogati:
 a) il regolamento delle Scuole d’arti e mestieri del 14 maggio 1997;
 b) il regolamento delle scuole sociosanitarie cantonali del 21 maggio 1997;
-
-c)
-d)
-e)
-f)
-g)
-h)
-i)
-
-il regolamento delle Scuole professionali agraria, artigianali e industriali del 22 febbraio 2000;
-il regolamento delle Scuole specializzate superiori di tecnica e artistica del 26 agosto 2009;
-il regolamento del Centro scolastico per le industrie artistiche di Lugano del 13 aprile 2010;
-il regolamento delle Scuole medie di commercio e delle Scuole professionali commerciali del
+c) il regolamento delle Scuole professionali agraria, artigianali e industriali del 22 febbraio 2000;
+d) il regolamento delle Scuole specializzate superiori di tecnica e artistica del 26 agosto 2009;
+e) il regolamento del Centro scolastico per le industrie artistiche di Lugano del 13 aprile 2010;
+f) il regolamento delle Scuole medie di commercio e delle Scuole professionali commerciali del
 13 luglio 2010;
-il regolamento della Scuola superiore di informatica di gestione del 31 maggio 2011;
-il regolamento della Scuola superiore di economia aziendale dell’8 maggio 2012;
+g) il regolamento della Scuola superiore di informatica di gestione del 31 maggio 2011;
+h) il regolamento della Scuola superiore di economia aziendale dell’8 maggio 2012;
+i)
 il regolamento della Scuola specializzata superiore alberghiera e sul turismo del 22 gennaio
 2014.
-
 Entrata in vigore
 1Il presente regolamento, unitamente al suo allegato di modifica di altri regolamenti è
 Art. 48
