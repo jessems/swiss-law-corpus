@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "941.110"
 title: "Regolamento della legge sul turismo"
 lang: "it"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/121398/it"
+version: "2016-02-19"
+source: "https://www.lexfind.ch/tolv/121401/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21945"
 format: "pdf"
 ---
@@ -18,6 +18,7 @@ DELLA REPUBBLICA E CANTONE TICINO
 richiamata la legge sul turismo del 25 giugno 2014 (LTur),
 Capitolo primo
 Competenze
+
 Competenze USE (art. 13 lett. d, f LTur)
 Art. 1
 I seguenti compiti sono delegati all’Ufficio per lo sviluppo economico (USE):
@@ -46,8 +47,9 @@ Competenze SF (art. 13 lett. j LTur)
 1La Sezione delle finanze (SF) è l’autorità competente per il riversamento all’ATT della
 Art. 4
 quota parte della tassa cantonale sulle case da gioco, pari allo 0.9% del prodotto lordo.
-2Il versamento è effettuato in due rate: la prima entro fine giugno e la seconda entro la fine
-dicembre di ogni anno.
+2Il versamento è effettuato quattro volte all’anno sulla base dei dati finanziari intimati al Cantone
+1
+dalla Commissione federale delle case da gioco.
 Competenze OTR (art. 36 LTur)
 Art. 5
 Le OTR sono le autorità competenti per l’istruzione delle procedure contravvenzionali
@@ -59,12 +61,16 @@ Art. 6
 Le tre associazioni di categoria che possono detenere azioni dell’ATT sono
 Hotelleriesuisse Ticino, GastroTicino (Federazione Esercenti Albergatori Ticino) e Associazione
 Campeggi Ticinesi.
+
+1
+
+Cpv. modificato dal R 17.2.2016; in vigore dal 19.2.2016 - BU 2016, 90.
+
 Consiglio d’amministrazione ATT (art. 10 cpv. 5 LTur)
 Art. 7
 Il Consiglio di Stato ha diritto di delegare quali suoi rappresentanti due persone nel
 consiglio d'amministrazione della società conformemente all'art. 762 CO.
 Fondo di funzionamento (art. 18 cpv. 3 LTur)
-
 Art. 8
 L’ATT si dota di uno specifico regolamento e di una speciale commissione consultiva
 per la gestione e l’utilizzo del fondo di funzionamento.
@@ -117,6 +123,7 @@ delle condizioni di cui all’art. 21 cpv. 5 LTur.
 sono tenuti a versare la tassa all’OTR entro il 30 aprile dell’anno di tassazione.
 3I proprietari di appartamenti o case di vacanza sono tenuti a permettere alle persone designate
 dalle OTR di procedere con eventuali controlli riguardanti il numero dei posti letto.
+
 Tassa di promozione (art. 14 cpv. 2 lett. l LTur)
 Art. 14
 Le OTR sono tenute a riversare almeno trimestralmente all’ATT il 20% della tassa di
@@ -125,9 +132,7 @@ Contributo comunale (art. 24 LTur)
 1I Comuni sono tenuti a versare il loro contributo entro il 30 aprile dell’anno di
 Art. 15
 tassazione, sulla base dei conteggi elaborati dall’OTR.
-
 2Le OTR applicano le aliquote sugli importi annuali fissi con criteri uniformi nel loro comprensorio o
-
 in zone particolari dello stesso.
 Capitolo quinto
 Assegnazione degli aiuti finanziari pubblici
