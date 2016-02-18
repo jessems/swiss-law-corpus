@@ -4,8 +4,8 @@ sr: "0.941.290"
 eli: "https://fedlex.data.admin.ch/eli/cc/1971/1145_1145_1145"
 title: "Übereinkommen vom 12. Oktober 1955 zur Errichtung einer internationalen Organisation für das gesetzliche Messwesen"
 lang: "de"
-version: "2010-09-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1971/1145_1145_1145/20100924/de/pdf-a/fedlex-data-admin-ch-eli-cc-1971-1145_1145_1145-20100924-de-pdf-a.pdf"
+version: "2016-02-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1971/1145_1145_1145/20160219/de/pdf-a/fedlex-data-admin-ch-eli-cc-1971-1145_1145_1145-20160219-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Schweizerische Ratifikationsurkunde hinterlegt am 9. Oktober 1956
 In Kraft getreten für die Schweiz am 28. Mai 1958
 Geändert mit Wirkung am 18. Januar 1968
 
-(Stand am 24. September 2010)
+(Stand am 19. Februar 2016)
 
 Die Vertragsstaaten dieses Übereinkommens –
 in dem Wunsch, die durch Verwendung von Messinstrumenten entstehenden technischen und verwaltungsmässigen Probleme auf internationaler Ebene zu lösen,
@@ -32,8 +32,7 @@ Bemühungen wichtig ist –
 haben vereinbart, eine internationale Organisation für das gesetzliche Messwesen
 nach Massgabe der folgenden Bestimmungen zu gründen:
 
-Teil I
-Zweck der Organisation
+Teil I Zweck der Organisation
 Art. I
 Es wird eine internationale Organisation für das gesetzliche Messwesen errichtet.
 Aufgabe der Organisation ist es,
@@ -41,8 +40,7 @@ Aufgabe der Organisation ist es,
 
 eine Zentralstelle zu schaffen für Dokumentation und Information
 – einerseits über die verschiedenen nationalen Stellen, die sich mit der
-Prüfung und Überwachung von Messinstrumenten befassen, welche
-gegenwärtig oder künftig einer gesetzlichen Regelung unterliegen;
+Prüfung und Überwachung von Messinstrumenten befassen, welche gegenwärtig oder künftig einer gesetzlichen Regelung unterliegen;
 – andererseits über die genannten Messinstrumente unter dem Gesichtspunkt ihres Entwurfs, ihres Baues und ihrer Verwendung;
 
 2.
@@ -53,20 +51,19 @@ Verständnis dieser Vorschriften erforderlichen, auf dem Verfassungs- und
 Verwaltungsrecht dieser Staaten beruhenden Erläuterungen zu übersetzen
 und herauszugeben;
 
+3.
+
+die allgemeinen Grundsätze des gesetzlichen Messwesens festzulegen;
+
 AS 1971 1145
 1
-Der Originaltext findet sich unter der gleichen Nummer in der französischen Ausgabe
-dieser Sammlung.
+Übersetzung des französischen Originaltextes.
 
 1
 
 0.941.290
 
-Handel
-
-3.
-
-die allgemeinen Grundsätze des gesetzlichen Messwesens festzulegen;
+Geld. Mass und Gewicht. Edelmetalle
 
 4.
 
@@ -92,12 +89,10 @@ empfohlen werden können;
 
 8.
 
-die Beziehungen zwischen den Eichbehörden oder den sonstigen für das
-gesetzliche Messwesen zuständigen Stellen der einzelnen Mitgliedstaaten
-der Organisation zu fördern.
+die Beziehungen zwischen den Eichbehörden oder den sonstigen für das gesetzliche Messwesen zuständigen Stellen der einzelnen Mitgliedstaaten der
+Organisation zu fördern.
 
-Teil II
-Aufbau der Organisation
+Teil II Aufbau der Organisation
 Art. II
 Mitglieder der Organisation sind die Vertragsstaaten dieses Übereinkommens.
 Art. III
@@ -115,6 +110,7 @@ einen internationalen Ausschuss für das gesetzliche Messwesen,
 ein internationales Büro für das gesetzliche Messwesen,
 
 die nachstehend behandelt sind.
+
 Die internationale Konferenz für das gesetzliche Messwesen
 Art. IV
 Aufgabe der Konferenz ist es,
@@ -130,14 +126,14 @@ die mit den Zielen der Organisation zusammenhängenden Fragen zu untersuchen und
 für die Einsetzung der leitenden Organe zu sorgen, deren Aufgabe es ist, die
 Arbeiten der Organisation auszuführen;
 
-Errichtung einer internationalen Organisation für das gesetzliche Messwesen
+Errichtung einer internationalen Organisation für das gesetzliche Messwesen.
+Übereink.
 
 3.
 
 0.941.290
 
-die Berichte zu prüfen und zu genehmigen, welche die verschiedenen
-gemäss diesem Übereinkommen geschaffenen Organe für das gesetzliche
+die Berichte zu prüfen und zu genehmigen, welche die verschiedenen gemäss diesem Übereinkommen geschaffenen Organe für das gesetzliche
 Messwesen als Ergebnis ihrer Arbeiten vorlegen.
 
 Alle Fragen, welche die innere Gesetzgebung und Verwaltung eines Einzelstaates
@@ -179,7 +175,7 @@ den Sitzungen mit beratender Stimme teilnehmen.
 
 0.941.290
 
-Handel
+Geld. Mass und Gewicht. Edelmetalle
 
 Art. VIII
 Die Konferenz beschliesst über die Empfehlungen, die hinsichtlich eines gemeinsamen Vorgehens der Mitgliedstaaten auf den in Artikel I genannten Gebieten zu
@@ -217,14 +213,14 @@ oder mehrerer anderer Sprachen vorsehen.
 
 4
 
-Errichtung einer internationalen Organisation für das gesetzliche Messwesen
+Errichtung einer internationalen Organisation für das gesetzliche Messwesen.
+Übereink.
 
 0.941.290
 
 Der internationale Ausschuss für das gesetzliche Messwesen
 Art. XII
-Die in Artikel I vorgesehenen Aufgaben werden von einem internationalen Ausschuss für das gesetzliche Messwesen als dem Arbeitsorgan der Konferenz in
-Angriff genommen und durchgeführt.
+Die in Artikel I vorgesehenen Aufgaben werden von einem internationalen Ausschuss für das gesetzliche Messwesen als dem Arbeitsorgan der Konferenz in Angriff genommen und durchgeführt.
 Art. XIII
 Der Ausschuss besteht aus einem Vertreter eines jeden Mitgliedstaates.
 Diese Vertreter werden von der Regierung ihres Landes bestimmt.
@@ -257,7 +253,7 @@ Der Ausschuss kann einzelne seiner Funktionen seinem Vorsitzenden übertragen.
 
 0.941.290
 
-Handel
+Geld. Mass und Gewicht. Edelmetalle
 
 Der Vorsitzende nimmt die ihm vom Ausschuss übertragenen Aufgaben wahr und
 vertritt diesen bei dringenden Entscheidungen. Er teilt diese Entscheidungen den
@@ -294,7 +290,8 @@ geantwortet, so gilt dies als Stimmenthaltung.
 
 6
 
-Errichtung einer internationalen Organisation für das gesetzliche Messwesen
+Errichtung einer internationalen Organisation für das gesetzliche Messwesen.
+Übereink.
 
 0.941.290
 
@@ -309,6 +306,7 @@ oder auch technischen oder juristischen Sachverständigen übertragen, die nach 
 von ihm festgesetzten Modalitäten arbeiten. Erfordern diese Aufgaben bestimmte
 Vergütungen oder Entschädigungen, so setzt der Ausschuss deren Betrag fest.
 Der Direktor des Büros stellt das Sekretariat dieser Arbeits- oder Sachverständigengruppen.
+
 Das internationale Büro für das gesetzliche Messwesen
 Art. XIX
 Für das Funktionieren der Konferenz und des Ausschusses sorgt das der Leitung und
@@ -331,7 +329,7 @@ Das Büro hat seinen Verwaltungssitz in Frankreich.
 
 0.941.290
 
-Handel
+Geld. Mass und Gewicht. Edelmetalle
 
 Art. XXI
 Das Personal des Büros besteht aus einem Direktor und vom Ausschuss ernannten
@@ -355,27 +353,30 @@ Einrichtung anerkannt, sowie juristische Person des bürgerlichen Rechts ist und
 allgemein die Vorrechte und Erleichterungen geniesst, die den zwischenstaatlichen
 Einrichtungen durch die in den einzelnen Mitgliedstaaten geltenden Rechtsvorschriften üblicherweise gewährt werden.
 
-Teil III
-Finanzbestimmungen
+Teil III Finanzbestimmungen
 Art. XXIV
 Die Konferenz beschliesst für eine der Zeit zwischen den Sitzungsperioden entsprechende Rechnungsperiode
-–
 
 8
 
-über den Gesamtbetrag der zur Deckung der Betriebsausgaben der Organisation erforderlichen Mittel;
+–
 
-Errichtung einer internationalen Organisation für das gesetzliche Messwesen
+über den Gesamtbetrag der zur Deckung der Betriebsausgaben der Organisation erforderlichen Mittel;
 
 –
 
+über den jährlichen Betrag der Haushaltmittel, die in Reserve zu stellen sind,
+um im Falle ungenügender Einnahmen die ausserordentlichen obligatori-
+
+Errichtung einer internationalen Organisation für das gesetzliche Messwesen.
+Übereink.
+
 0.941.290
 
-über den jährlichen Betrag der Haushaltmittel, die in Reserve zu stellen sind,
-um im Falle ungenügender Einnahmen die ausserordentlichen obligatorischen Ausgaben zu bestreiten und den Vollzug des Haushaltes sicherzustellen.
-
+schen Ausgaben zu bestreiten und den Vollzug des Haushaltes sicherzustellen.
 Die Haushaltmittel lauten auf Goldfranken. Die Parität zwischen dem Goldfranken
-und dem französischen Franken richtet sich nach den Angaben der Banque de France.
+und dem französischen Franken richtet sich nach den Angaben der Banque de
+France.
 Während der Rechnungsperiode kann der Ausschuss sich an die Mitgliedstaaten
 wenden, falls er der Auffassung ist, dass eine Erhöhung der Haushaltmittel erforderlich ist, um den Aufgaben der Organisation oder einer Änderung der wirtschaftlichen
 Verhältnisse gerecht zu werden.
@@ -414,7 +415,7 @@ Deren Betrag kann auf die Beiträge der Mitgliedstaaten angerechnet oder den Res
 
 0.941.290
 
-Handel
+Geld. Mass und Gewicht. Edelmetalle
 
 Art. XXVI
 Die Ausgaben der Organisation werden gedeckt:
@@ -429,11 +430,11 @@ Erklärung von ihnen vertretenen Hoheitsgebiete in vier Klassen eingeteilt:
 Klasse 1 – Bevölkerung bis einschliesslich 10 Millionen Einwohner;
 Klasse 2 – Bevölkerung über 10 Millionen bis einschliesslich 40 Millionen
 Einwohner;
-Klasse 3 – Bevölkerung über 40 Millionen bis einschliesslich 100 Millionen Einwohner;
+Klasse 3 – Bevölkerung über 40 Millionen bis einschliesslich 100 Millionen
+Einwohner;
 Klasse 4 – Bevölkerung über 100 Millionen Einwohner.
 Die Bevölkerungsziffer wird auf ganze Millionen nach unten abgerundet.
-Liegt in einem Staat der Grad der Verwendung von Messinstrumenten
-offenkundig unter dem Durchschnitt, so kann dieser Staat beantragen, in eine
+Liegt in einem Staat der Grad der Verwendung von Messinstrumenten offenkundig unter dem Durchschnitt, so kann dieser Staat beantragen, in eine
 niedrigere als die seiner Bevölkerungsziffer entsprechende Klasse eingestuft
 zu werden.
 Den Klassen entsprechen Anteile im Verhältnis von 1 zu 2 zu 4 zu 8.
@@ -464,7 +465,8 @@ Aufnahmegebühren wiederaufgenommener Mitgliedstaaten sowie durch die
 Beitragsrückstände von Mitgliedstaaten, die ihre Beitragszahlung nach einer
 Unterbrechung wieder aufnehmen;
 
-Errichtung einer internationalen Organisation für das gesetzliche Messwesen
+Errichtung einer internationalen Organisation für das gesetzliche Messwesen.
+Übereink.
 
 5.
 
@@ -502,12 +504,11 @@ Der Fehlbetrag, der sich aus der Streichung eines Mitgliedstaates ergibt, wird d
 Rückgriff auf die gemäss Artikel XXIV gebildeten Reservemittel ausgeglichen.
 Die freiwillig oder von Amts wegen ausscheidenden Mitgliedstaaten verlieren das
 Miteigentumsrecht an dem Gesamtvermögen der Organisation.
-
 11
 
 0.941.290
 
-Handel
+Geld. Mass und Gewicht. Edelmetalle
 
 Art. XXX
 Ein freiwillig ausgeschiedener Mitgliedstaat kann auf einfachen Antrag wiederaufgenommen werden. Er gilt in diesem Fall als neuer Mitgliedstaat, braucht jedoch
@@ -525,8 +526,7 @@ Vereinbarung zwischen den Mitgliedstaaten, die im Zeitpunkt der Auflösung ihrer
 Beitragspflicht genügt haben, und vorbehaltlich der vertraglichen oder wohlerworbenen Rechte des diensttuenden oder pensionierten Personals unter die Staaten
 im Verhältnis zum Gesamtbetrag ihrer früheren Beiträge aufgeteilt.
 
-Teil IV
-Allgemeine Bestimmungen
+Teil IV Allgemeine Bestimmungen
 Art. XXXII
 Dieses Übereinkommen liegt bis zum 31. Dezember 1955 im Ministerium für Auswärtige Angelegenheiten der französischen Republik zur Unterzeichnung auf.
 Es bedarf der Ratifizierung.
@@ -542,7 +542,8 @@ Ratifikations- oder Beitrittsurkunde in Kraft.
 
 12
 
-Errichtung einer internationalen Organisation für das gesetzliche Messwesen
+Errichtung einer internationalen Organisation für das gesetzliche Messwesen.
+Übereink.
 
 0.941.290
 
@@ -581,15 +582,14 @@ vorschlagen.
 
 0.941.290
 
-Handel
+Geld. Mass und Gewicht. Edelmetalle
 
 Jeder Vertragsstaat, der eine Änderung annimmt, notifiziert dies schriftlich der
 Regierung der Französischen Republik, die den anderen Vertragsstaaten den Eingang der Notifizierung der Annahme mitteilt.
 Eine Änderung tritt drei Monate nach Eingang der Annahme-Notifizierungen sämtlicher Vertragsstaaten bei der Regierung der Französischen Republik in Kraft. Ist
 eine Änderung in dieser Weise von allen Vertragsstaaten angenommen worden, so
 teilt die Regierung der Französischen Republik dies allen anderen Vertragsstaaten
-sowie den Unterzeichnerregierungen unter Bekanntgabe des Zeitpunktes ihres
-Inkrafttretens mit.
+sowie den Unterzeichnerregierungen unter Bekanntgabe des Zeitpunktes ihres Inkrafttretens mit.
 Nach Inkrafttreten einer Änderung kann eine Regierung dieses Übereinkommen
 weder ratifizieren noch ihm beitreten, ohne auch diese Änderung anzunehmen.
 Art. XL
@@ -603,13 +603,7 @@ unterzeichnet.
 Geschehen zu Paris am 12. Oktober 1955
 (Es folgen die Unterschriften)
 
-14
-
-Errichtung einer internationalen Organisation für das gesetzliche Messwesen
-
-0.941.290
-
-Geltungsbereich des Übereinkommens am 24. September 20102
+Geltungsbereich des Übereinkommens am 19. Februar 20162
 Vertragsstaaten
 
 Ratifikation
@@ -623,6 +617,65 @@ Australien
 Belarus
 Belgien
 Brasilien
+
+28. Juli
+15. November
+26. Juni
+8. Januar
+18. August
+30. Dezember
+10. November
+17. Januar
+
+2
+
+14
+
+Inkrafttreten
+
+1961 B
+2001 B
+1979 B
+1974 B
+1959 B
+1993 B
+1959
+1984 B
+
+27. August
+15. Dezember
+26. Juli
+7. Februar
+17. September
+29. Januar
+10. Dezember
+16. Februar
+
+1961
+2001
+1979
+1974
+1959
+1994
+1959
+1984
+
+AS 1971 1159, 1974 1018, 1979 788, 1982 1947, 1985 1283, 1987 1383, 1992 987,
+2004 295, 2010 4477 und 2016 655. Eine aktualisierte Fassung des Geltungsbereiches
+findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
+
+Errichtung einer internationalen Organisation für das gesetzliche Messwesen.
+Übereink.
+
+0.941.290
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+
+Inkrafttreten
+
 Bulgarien
 China
 Dänemark
@@ -641,6 +694,7 @@ Italien
 Japan
 Kamerun
 Kasachstan
+Kolumbien
 Korea (Nord-)
 Korea (Süd-)
 Kuba
@@ -650,16 +704,23 @@ Mazedonien
 Monaco
 Neuseeland
 Niederlande
-Überseegebiete des Niederländischen Königreichs
+Überseegebiete des Nieder
+ländischen Königreichs
+Norwegen
+Österreich
+Pakistan
+Polen
+Portugal
+Rumänien
+Russland
+Saudi-Arabien
+Schweden
+Schweiz
+Serbien
+Slowakei
+Slowenien
+Spanien
 
-28. Juli
-15. November
-26. Juni
-8. Januar
-18. August
-30. Dezember
-10. November
-17. Januar
 4. Juni
 26. März
 11. Februar
@@ -678,6 +739,7 @@ Niederlande
 16. Mai
 21. September
 14. Dezember
+6. Dezember
 9. Mai
 2. Mai
 30. Oktober
@@ -688,14 +750,6 @@ Niederlande
 27. August
 12. Juni
 
-1961 B
-2001 B
-1979 B
-1974 B
-1959 B
-1993 B
-1959
-1984 B
 1956 B
 1985 B
 1957
@@ -714,6 +768,7 @@ Niederlande
 1961 B
 1970 B
 1994 B
+2012 B
 1974 B
 1978 B
 1962
@@ -724,14 +779,6 @@ Niederlande
 2003 B
 1958
 
-27. August
-15. Dezember
-26. Juli
-7. Februar
-17. September
-29. Januar
-10. Dezember
-16. Februar
 28. Mai
 25. April
 28. Mai
@@ -750,6 +797,7 @@ Niederlande
 15. Juni
 21. Oktober
 13. Januar
+5. Januar
 8. Juni
 1. Juni
 29. November
@@ -760,14 +808,6 @@ Niederlande
 26. September
 12. Juli
 
-1961
-2001
-1979
-1974
-1959
-1994
-1959
-1984
 1958
 1985
 1958
@@ -786,6 +826,7 @@ Niederlande
 1961
 1970
 1995
+2013
 1974
 1978
 1962
@@ -797,71 +838,7 @@ Niederlande
 1958
 
 12. Juni
-
-1958 B
-
-12. Juli
-
-1958
-
-Norwegen
-
 28. April
-
-1958
-
-28. Mai
-
-1958
-
-2
-
-In-Kraft-Treten
-
-AS 1971 1159, 1974 1018, 1979 788, 1982 1947, 1985 1283, 1987 1383, 1992 987,
-2004 295 und 2010 4477. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf
-der Internetseite des EDA (http://www.eda.admin.ch/vertraege).
-
-15
-
-0.941.290
-
-Handel
-
-Vertragsstaaten
-
-Ratifikation
-Beitritt (B)
-
-Österreich
-Pakistan
-Polen
-Portugal
-Rumänien
-Russland
-Saudi-Arabien
-Schweden
-Schweiz
-Serbien
-Slowakei
-Slowenien
-Spanien
-Sri Lanka
-Südafrika
-Tansania
-Tschechische Republik
-Türkei
-Ungarn
-Venezuela
-Vereinigte Staaten
-Vereinigtes Königreich
-Britische Jungferninseln
-Gibraltar
-Montserrat
-Turks- und Caicosinseln
-Vietnam
-Zypern
-
 27. Juni
 12. Juli
 16. Juli
@@ -875,9 +852,86 @@ Zypern
 13. Januar
 22. Januar
 14. Mai
+
+1958 B
+1958
+1956
+1973 B
+1957
+1986 B
+1956
+1956
+1989 B
+1958
+1956
+1957
+1993 B
+1993 B
+1957
+
+12. Juli
+28. Mai
+28. Mai
+11. August
+28. Mai
+26. Dezember
+28. Mai
+28. Mai
+18. November
+10. August
+28. Mai
+28. Mai
+12. Februar
+21. Februar
+28. Mai
+
+1958
+1958
+1958
+1973
+1958
+1986
+1958
+1958
+1989
+1958
+1958
+1958
+1993
+1993
+1958
+15
+
+0.941.290
+
+Geld. Mass und Gewicht. Edelmetalle
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+
+Sri Lanka
+Südafrika
+Tansania
+Thailand
+Tschechische Republik
+Türkei
+Ungarn
+Venezuela
+Vereinigte Staaten
+Vereinigtes Königreich
+Britische Jungferninseln
+Gibraltar
+Montserrat
+Turks- und Caicosinseln
+Vietnam
+Zypern
+
 18. März
 11. August
 29. August
+7. Januar
 13. Januar
 1. Juni
 19. September
@@ -893,24 +947,12 @@ Zypern
 
 16
 
-In-Kraft-Treten
+Inkrafttreten
 
-1956
-1973 B
-1957
-1986 B
-1956
-1956
-1989 B
-1958
-1956
-1957
-1993 B
-1993 B
-1957
 1968 B
 1998 B
 1979 B
+2016 B
 1993 B
 2005 B
 1956
@@ -924,22 +966,10 @@ In-Kraft-Treten
 2003 B
 1974 B
 
-28. Mai
-11. August
-28. Mai
-26. Dezember
-28. Mai
-28. Mai
-18. November
-10. August
-28. Mai
-28. Mai
-12. Februar
-21. Februar
-28. Mai
 17. April
 10. September
 28. September
+6. Februar
 12. Februar
 1. Juli
 28. Mai
@@ -953,22 +983,10 @@ In-Kraft-Treten
 24. September
 19. Juli
 
-1958
-1973
-1958
-1986
-1958
-1958
-1989
-1958
-1958
-1958
-1993
-1993
-1958
 1968
 1998
 1979
+2016
 1993
 2005
 1958
