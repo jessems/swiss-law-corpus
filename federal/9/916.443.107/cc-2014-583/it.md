@@ -4,8 +4,8 @@ sr: "916.443.107"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/583"
 title: "Ordinanza delll'USAV del 21 ottobre 2014 che istituisce provvedimenti per prevenire l'introduzione della peste suina africana da taluni Stati membri dell'Unione europea"
 lang: "it"
-version: "2016-01-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/583/20160109/it/pdf-a/fedlex-data-admin-ch-eli-cc-2014-583-20160109-it-pdf-a.pdf"
+version: "2016-02-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/583/20160219/it/pdf-a/fedlex-data-admin-ch-eli-cc-2014-583-20160219-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordinanza dellʼUSAV
 che istituisce provvedimenti per prevenire lʼintroduzione
 della peste suina africana da taluni Stati membri
 dell’Unione europea
-del 21 ottobre 2014 (Stato 9 gennaio 2016)
+del 21 ottobre 2014 (Stato 19 febbraio 2016)
 
 L’Ufficio federale della sicurezza alimentare e di veterinaria (USAV),
 visto lʼarticolo 24 capoverso 3 lettera a della legge del 1° luglio 19661
@@ -61,10 +61,10 @@ Nuovo testo giusta il n. I dellʼO dellʼUSAV del 7 gen. 2016, in vigore dal 9 g
 Decisione di esecuzione 2014/709/UE della Commissione, del 9 ottobre 2014, recante
 misure di protezione contro la peste suina africana in taluni Stati membri e che abroga la
 decisione di esecuzione 2014/178/UE, GU L 295 dellʼ11.10.2014, pag. 63; modificata da
-ultimo dalla decisione di esecuzione (UE) 2015/2433, GU L 334 del 22.12.2015, pag. 46.
+ultimo dalla decisione di esecuzione (UE) 2016/180, GU L 35 dell’11.2.2016, pag. 12.
 5
-Nuovo testo giusta il n. I dellʼO dellʼUSAV del 7 gen. 2016, in vigore dal 9 gen. 2016
-(RU 2016 7).
+Nuovo testo giusta il n. I dellʼO dellʼUSAV del 17 feb. 2016, in vigore dal 19 feb. 2016
+(RU 2016 559).
 
 1
 
@@ -229,19 +229,11 @@ la contea (maakond) di Läänemaa;
 
 –
 
-la parte del comune (vald) di Kuusalu situata a nord della strada 1 (E20);
-
-–
-
-il comune (vald) di Are;
+la parte del comune (vald) di Kuusalu situata a nord della strada n. 1 (E20);
 
 –
 
 il comune (vald) di Audru;
-
-–
-
-il comune (vald) di Halinga;
 
 –
 
@@ -269,7 +261,7 @@ il comune (vald) di Kiili;
 
 –
 
-il comune (vald) di Koonga;
+la commune (vald) de Surju;
 
 –
 
@@ -285,16 +277,6 @@ il comune (vald) di Padise;
 
 –
 
-il comune (vald) di Paikuse;
-
-Nuovo testo giusta il n. II dellʼO dellʼUSAV del 7 gen. 2016, in vigore dal 9 gen. 2016
-(RU 2016 7).
-
-Provvedimenti per prevenire lʼintroduzione della peste suina africana
-da taluni Stati membri dell’UE. O dellʼUSAV
-
-–
-
 il comune (vald) di Raasiku;
 
 –
@@ -303,11 +285,13 @@ il comune (vald) di Rae;
 
 –
 
-il comune (vald) di Rägavere;
-
-–
-
 il comune (vald) di Saku;
+
+Nuovo testo giusta il n. II dellʼO dellʼUSAV del 17 feb. 2016, in vigore dal 19 feb. 2016
+(RU 2016 559).
+
+Provvedimenti per prevenire lʼintroduzione della peste suina africana
+da taluni Stati membri dell’UE. O dellʼUSAV
 
 –
 
@@ -320,18 +304,6 @@ il comune (vald) di Sauga;
 –
 
 il comune (vald) di Sindi;
-
-–
-
-il comune (vald) di Sõmeru;
-
-–
-
-il comune (vald) di Tootsi;
-
-–
-
-il comune (vald) di Tori;
 
 –
 
@@ -351,11 +323,7 @@ il comune (vald) di Vihula;
 
 –
 
-il comune (vald) di Viimsi;
-
-–
-
-il comune (vald) di Viru-Nigula.
+il comune (vald) di Viimsi.
 
 1.2
 
@@ -419,9 +387,7 @@ il comune (novads) di Ropažu;
 –
 
 il comune (novads) di Salas;
-5
 
-916.443.107
 –
 
 il comune (novads) di Siguldas;
@@ -436,36 +402,33 @@ il comune (novads) di Viesītes.
 
 1.3
 
-Produzione agricola
-
 Lituania
 
 Le seguenti zone in Lituania:
 –
 
-nel comune distrettuale (rajono savivaldybė) di Jurbarkas, le frazioni
-(seniūnija) di Raudonės, Veliuonos, Seredžiaus e Juodaičių;
+nel comune distrettuale (rajono savivaldybė) di Jurbarkas, le frazioni (seniūnijos) di Raudonės, Veliuonos, Seredžiaus e Juodaičių;
+5
+
+916.443.107
+
+Produzione agricola
 
 –
 
-nel comune distrettuale (rajono savivaldybė) di Pakruojis, le frazioni
-(seniūnija) di Klovainių, Rozalimo e Pakruojo;
+nel comune distrettuale (rajono savivaldybė) di Pakruojis, le frazioni (seniūnijos) di Klovainių, Rozalimo e Pakruojo;
 
 –
 
-nel comune distrettuale (rajono savivaldybė) di Panevežys, le frazioni
-(seniūnija) di Krekenavos, Upytės, Naujamiesčio e Smilgių;
+nel comune distrettuale (rajono savivaldybė) di Panevežys, la parte delle frazioni (seniūnijos) di Krekenavos situata a ovest del fiume Nevėžis;
 
 –
 
-nel comune distrettuale (rajono savivaldybė) di Raseiniai, le frazioni
-(seniūnija) di Ariogalos, Ariogalos miestas, Betygalos, Pagojukų e Šiluvos;
+nel comune distrettuale (rajono savivaldybė) di Raseiniai, le frazioni (seniūnijos) di Ariogalos, Ariogalos miestas, Betygalos, Pagojukų e Šiluvos;
 
 –
 
-nel comune distrettuale (rajono savivaldybė) di Šakiai, le frazioni (seniūnija)
-di Plokščių, Kriūkų, Lekėčių, Lukšių, Griškabūdžio, Barzdų, Žvirgždaičių,
-Sintautų, Kudirkos Naumiesčio, Slavikų, Šakių;
+nel comune distrettuale (rajono savivaldybė) di Šakiai, le frazioni (seniūnijos) di Plokščių, Kriūkų, Lekėčių, Lukšių, Griškabūdžio, Barzdų, Žvirgždaičių, Sintautų, Kudirkos Naumiesčio, Slavikų, Šakių;
 
 –
 
@@ -508,20 +471,12 @@ e Bargłów Kościelny nella provincia (powiat) di Augustów;
 –
 
 i comuni (gminy) di Choroszcz, Juchnowiec Kościelny, Suraż, Turośń
-Kościelna, Tykocin, Łapy, Poświętne, Zawady, Dobrzyniewo Duże e parte
-di Zabłudów (la parte sud-occidentale del comune delimitata dalla linea
-tracciata dalla strada n. 19 e prolungata dalla strada n. 685) nella provincia
-(powiat) di Białystok;
+Kościelna, Tykocin, Łapy, Poświętne, Zawady e Dobrzyniewo Duże nella
+provincia (powiat) di Białystok;
 
 –
 
-i comuni (gminy) di Czyże, Hajnówka con la città di Hajnówka, Dubicze
-Cerkiewne, Kleszczele e Czeremcha nella provincia (powiat) di Hajnówka;
-
-Provvedimenti per prevenire lʼintroduzione della peste suina africana
-da taluni Stati membri dell’UE. O dellʼUSAV
-
-916.443.107
+i comuni (gminy) di Dubicze Cerkiewne, Kleszczele e Czeremcha nella provincia (powiat) di Hajnówka;
 
 –
 
@@ -530,9 +485,7 @@ i comuni (gminy) di Grodzisk, Dziadkowice e Milejczyce nella provincia
 
 –
 
-i comuni (gminy) di Kobylin-Borzymy, Kulesze Kościelne, Sokoły,
-Wysokie Mazowieckie con la città di Wysokie Mazowieckie, Nowe Piekuty,
-Szepietowo, Klukowo e Ciechanowiec nella provincia (powiat) di Wysokie
+i comuni (gminy) di Kobylin-Borzymy, Kulesze Kościelne, Sokoły, Wysokie Mazowieckie con la città di Wysokie Mazowieckie, Nowe Piekuty, Szepietowo, Klukowo e Ciechanowiec nella provincia (powiat) di Wysokie
 Mazowieckie;
 
 –
@@ -545,12 +498,14 @@ i comuni (gminy) di Rutka-Tartak, Szypliszki, Suwałki, Raczki nella provincia (
 
 –
 
-il comune (gminy) di Rutki nella provincia (powiat) di Zambrów;
+il comune (gmina) di Rutki nella provincia (powiat) di Zambrów;
 
 –
 
-i comuni (gminy) di Suchowola e Korycin nella provincia (powiat) di
-Sokółka;
+i comuni (gminy) di Suchowola e Korycin nella provincia (powiat) di Sokółka;
+
+Provvedimenti per prevenire lʼintroduzione della peste suina africana
+da taluni Stati membri dell’UE. O dellʼUSAV
 
 –
 
@@ -570,6 +525,8 @@ la provincia (powiat) di Mońki.
 
 2
 2.1
+
+916.443.107
 
 Rischio riconducibile alla presenza del virus della peste suina
 africana nella popolazione di suini selvatici
@@ -598,7 +555,7 @@ la città (linn) di Viljandi;
 
 –
 
-la contea (maakond) di IDA-Virumaa;
+la contea (maakond) di Ida-Virumaa;
 
 –
 
@@ -610,7 +567,7 @@ la contea (maakond) di Raplamaa;
 
 –
 
-la parte del comune (vald) di Kuusalu situata a sud della strada 1 (E20);
+la parte del comune (vald) di Kuusalu situata a sud della strada n. 1 (E20);
 
 –
 
@@ -629,13 +586,6 @@ la parte del comune (vald) di Suure-Jaani situata a ovest della strada n. 49;
 
 la parte del comune (vald) di Tabivere situata a est della linea ferroviaria
 Tallinn–Tartu;
-7
-
-916.443.107
-
-8
-
-Produzione agricola
 
 –
 
@@ -643,14 +593,14 @@ la parte del comune (vald) di Tamsalu situata a nord-est della linea ferroviaria
 
 –
 
-la parte del comune (vald) di Tartu situata a est della linea ferroviaria
-Tallinn–Tartu;
+la parte del comune (vald) di Tartu situata a est della linea ferroviaria Tallinn–Tartu;
 
 –
 
-la parte del comune (vald) di Viiratsi situata a ovest della linea tracciata
-dalla parte occidentale della strada n. 92 fino all’incrocio con la strada
-n. 155; dalla strada n. 155 fino all’incrocio con la strada n. 24156; dalla strada n. 24156 fino all’attraversamento del fiume Verilaske e dal fiume Verilaske fino al confine meridionale del comune (vald);
+la parte del comune (vald) di Viiratsi situata a ovest della linea tracciata dalla parte occidentale della strada n. 92 fino all’incrocio con la strada n. 155;
+dalla strada n. 155 fino all’incrocio con la strada n. 24156; dalla strada
+n. 24156 fino all’attraversamento del fiume Verilaske e dal fiume Verilaske
+fino al confine meridionale del comune (vald);
 
 –
 
@@ -663,10 +613,19 @@ il comune (vald) di Aegviidu;
 –
 
 il comune (vald) di Alatskivi;
+7
+
+916.443.107
+
+8
 
 –
 
 il comune (vald) di Anija;
+
+–
+
+il comune (vald) di Are;
 
 –
 
@@ -675,6 +634,10 @@ il comune (vald) di Häädemeeste;
 –
 
 il comune (vald) di Haaslava;
+
+–
+
+il comune (vald) di Halinga;
 
 –
 
@@ -726,6 +689,10 @@ il comune (vald) di Meeksi;
 
 –
 
+il comune (vald) di Paikuse;
+
+–
+
 il comune (vald) di Pala;
 
 –
@@ -735,6 +702,10 @@ il comune (vald) di Peipsiääre;
 –
 
 il comune (vald) di Piirissaare;
+
+–
+
+il comune (vald) di Rägavere;
 
 –
 
@@ -750,6 +721,10 @@ il comune (vald) di Saare;
 
 –
 
+il comune (vald) di Sõmeru;
+
+–
+
 il comune (vald) di Surju;
 
 –
@@ -760,8 +735,13 @@ il comune (vald) di Tahkuranna;
 
 il comune (vald) di Tapa;
 
-Provvedimenti per prevenire lʼintroduzione della peste suina africana
-da taluni Stati membri dell’UE. O dellʼUSAV
+–
+
+il comune (vald) di Tootsi;
+
+–
+
+il comune (vald) di Tori;
 
 –
 
@@ -774,6 +754,15 @@ il comune (vald) di Vara;
 –
 
 il comune (vald) di Vinni;
+
+Produzione agricola
+
+Provvedimenti per prevenire lʼintroduzione della peste suina africana
+da taluni Stati membri dell’UE. O dellʼUSAV
+
+–
+
+il comune (vald) di Viru-Nigula;
 
 –
 
@@ -887,9 +876,7 @@ il comune (novads) di Lubānas;
 –
 
 il comune (novads) di Madonas;
-9
 
-916.443.107
 –
 
 il comune (novads) di Pārgaujas;
@@ -897,7 +884,9 @@ il comune (novads) di Pārgaujas;
 –
 
 il comune (novads) di Pļaviņu;
+9
 
+916.443.107
 –
 
 il comune (novads) di Raunas;
@@ -954,41 +943,33 @@ Le seguenti zone in Lituania:
 
 –
 
-nel comune distrettuale (rajono savivaldybė) di Anykščiai, le frazioni
-(seniūnija) di Andrioniškis, Anykščiai, Debeikiai, Kavarskas, Kurkliai,
-Skiemonys, Traupis, Troškūnai e la parte di Svėdasai situata a sud della
-strada n. 118;
+nel comune distrettuale (rajono savivaldybė) di Anykščiai, le frazioni (seniūnijos) di Andrioniškis, Anykščiai, Debeikiai, Kavarskas, Kurkliai, Skiemonys, Traupis, Troškūnai e la parte di Svėdasai situata a sud della strada
+n. 118;
 
 –
 
-nel comune distrettuale (rajono savivaldybė) di Jonava, le frazioni (seniūnija) di Šilų, Bukonių e nella frazione (seniūnija) di Žeimių, i villaggi (kaimas)
-di Biliuškiai, Drobiškiai, Normainiai II, Normainėliai, Juškonys, Pauliukai,
-Mitėniškiai, Zofijauka e Naujokai;
+nel comune distrettuale (rajono savivaldybė) di Jonava, le frazioni (seniūnijos) di Šilų, Bukonių e nella frazione (seniūnija) di Žeimių, i villaggi (kaimai) di Biliuškiai, Drobiškiai, Normainiai II, Normainėliai, Juškonys, Pauliukai, Mitėniškiai, Zofijauka e Naujokai;
 
 –
 
-nel comune distrettuale (rajono savivaldybė) di Kaišiadorys, le frazioni
-(seniūnija) di Kaišiadorių apylinkės, Kruonio, Nemaitonių, Paparčių, Žąslių,
+nel comune distrettuale (rajono savivaldybė) di Kaišiadorys, le frazioni (seniūnijos) di Kaišiadorių apylinkės, Kruonio, Nemaitonių, Paparčių, Žąslių,
 Žiežmarių, Žiežmarių apylinkės e la parte della frazione (seniūnija) di
 Rumšiškių situata a sud dell’autostrada A1;
 
 –
 
-nel comune distrettuale (rajono savivaldybė) di Kaunas, le frazioni (seniūnija) di Akademijos, Alšėnų, Babtų, Batniavos, Čekiškės, Domeikavos,
+nel comune distrettuale (rajono savivaldybė) di Kaunas, le frazioni (seniūnijos) di Akademijos, Alšėnų, Babtų, Batniavos, Čekiškės, Domeikavos,
 Ežerėlio, Garliavos, Garliavos apylinkių, Kačerginės, Kulautuvos, Linksmakalnio, Raudondvario, Ringaudų, Rokų, Samylų, Taurakiemio, Užliedžių,
 Vilkijos, Vilkijos apylinkių e Zapyškio;
 
 –
 
-nel comune distrettuale (rajono savivaldybė) di Kėdainiai, le frazioni di
-Josvainių, Pernaravos, Krakių, Dotnuvos, Gudžiūnų, Surviliškio, Vilainių,
-Truskavos, Šėtos e Kėdainių miesto;
+nel comune distrettuale (rajono savivaldybė) di Kėdainiai, le frazioni (seniūnijos) di Josvainių, Pernaravos, Krakių, Dotnuvos, Gudžiūnų, Surviliškio,
+Vilainių, Truskavos, Šėtos e Kėdainių miesto;
 
 –
 
-nel comune distrettuale (rajono savivaldybė) di Panevėžys, le frazioni
-(seniūnija) di Karsakiškio, Miežiškių, Paįstrio, Panevėžio, Ramygalos,
-Raguvos, Vadoklių e Velžio;
+nel comune distrettuale (rajono savivaldybė) di Panevėžys le frazioni (seniūnijos) di Karsakiškio, Naujamiesčio, Miežiškių, Paįstrio, Panevėžio, Ramygalos, Raguvos, Smilgių, Upytės, Vadoklių,Velžio e la parte della frazione (seniūnija) di Krekenavos situata a est del fiume Nevėžis;
 
 Provvedimenti per prevenire lʼintroduzione della peste suina africana
 da taluni Stati membri dell’UE. O dellʼUSAV
@@ -997,12 +978,11 @@ da taluni Stati membri dell’UE. O dellʼUSAV
 
 –
 
-nel comune distrettuale (rajono savivaldybė) di Šalčininkai, le frazioni
-(seniūnija) di Jašiūnų, Turgelių, Akmenynės, Šalčininkų, Gerviškių, Butrimonių, Eišiškių, Poškonių, Dieveniškių;
+nel comune distrettuale (rajono savivaldybė) di Šalčininkai, le frazioni (seniūnijos) di Jašiūnų, Turgelių, Akmenynės, Šalčininkų, Gerviškių, Butrimonių, Eišiškių, Poškonių, Dieveniškių;
 
 –
 
-nel comune distrettuale (rajono savivaldybė) di Varėna, le frazioni (seniūnija) di Kaniavos, Marcinkonių, Merkinės;
+nel comune distrettuale (rajono savivaldybė) di Varėna, le frazioni (seniūnijos) di Kaniavos, Marcinkonių, Merkinės;
 
 –
 
@@ -1038,7 +1018,15 @@ il comune distrettuale (rajono savivaldybė) di Druskininkai;
 
 –
 
+il comune distrettuale (rajono savivaldybė) di Ignalina;
+
+–
+
 il comune distrettuale (rajono savivaldybė) di Lazdijai;
+
+–
+
+il comune distrettuale (rajono savivaldybė) di Molėtai;
 
 –
 
@@ -1046,7 +1034,15 @@ il comune distrettuale (rajono savivaldybė) di Prienai;
 
 –
 
+il comune distrettuale (rajono savivaldybė) di Rokiškis;
+
+–
+
 il comune distrettuale (rajono savivaldybė) di Širvintos;
+
+–
+
+il comune distrettuale (rajono savivaldybė) di Švencionys;
 
 –
 
@@ -1054,7 +1050,15 @@ il comune distrettuale (rajono savivaldybė) di Ukmergė;
 
 –
 
+il comune distrettuale (rajono savivaldybė) di Utena;
+
+–
+
 il comune distrettuale (rajono savivaldybė) di Vilnius;
+
+–
+
+il comune distrettuale (rajono savivaldybė) di Zarasai;
 
 –
 
@@ -1064,6 +1068,10 @@ il comune (savivaldybė) di Birštonas;
 
 il comune (savivaldybė) di Elektrėnai.
 
+–
+
+il comune (savivaldybe) di Visaginas.
+
 2.4
 
 Polonia
@@ -1072,33 +1080,30 @@ Le seguenti zone in Polonia:
 Nel voivodato della Podlachia:
 –
 
-i comuni (gminy) di Czarna Białostocka, Supraśl, Wasilków e parte di
-Zabłudów (la parte nord-orientale del comune delimitata dalla linea tracciata
-dalla strada n. 19 e prolungata dalla strada n. 685) nella provincia (powiat) di
-Białystok;
+i comuni (gminy) di Czarna Białostocka, Supraśl, Wasilków e Zabłudów
+nella provincia (powiat) di Białystok;
 
 –
 
 i comuni (gminy) di Dąbrowa Białostocka, Janów, Nowy Dwór e Sidra nella
 provincia (powiat) di Sokółka;
-
-–
-
-il comune (gminy) di Lipsk nella provincia (powiat) di Augustów;
-
-–
-
-i comuni (gminy) di Narew, Narewka e Białowieża nella provincia (powiat)
-di Hajnówka.
-
 11
 
 916.443.107
 
+Produzione agricola
+
+–
+
+il comune (gmina) di Lipsk nella provincia (powiat) di Augustów;
+
+–
+
+i comuni (gminy) di Czyże, Białowieża, Hajnówka con la città di Hajnówka,
+Narew e Narewka nella provincia (powiat) di Hajnówka.
+
 3
 3.1
-
-Produzione agricola
 
 Rischio riconducibile alle aziende suinicole infette dal virus della
 peste suina africana e alla popolazione di suini selvatici infetta da
@@ -1195,6 +1200,9 @@ il comune (vald) di Laeva;
 
 il comune (vald) di Nõo;
 
+Provvedimenti per prevenire lʼintroduzione della peste suina africana
+da taluni Stati membri dell’UE. O dellʼUSAV
+
 –
 
 il comune (vald) di Paistu;
@@ -1210,9 +1218,6 @@ il comune (vald) di Põltsamaa;
 –
 
 il comune (vald) di Puhja;
-
-Provvedimenti per prevenire lʼintroduzione della peste suina africana
-da taluni Stati membri dell’UE. O dellʼUSAV
 
 –
 
@@ -1322,7 +1327,9 @@ il comune (novads) di Naukšēnu;
 –
 
 il comune (novads) di Preiļu;
+13
 
+916.443.107
 –
 
 il comune (novads) di Rēzeknes;
@@ -1338,9 +1345,7 @@ il comune (novads) di Rūjienas;
 –
 
 il comune (novads) di Strenču;
-13
 
-916.443.107
 –
 
 il comune (novads) di Valkas;
@@ -1377,41 +1382,35 @@ Le seguenti zone in Lituania:
 
 –
 
-nel comune distrettuale (rajono savivaldybė) di Anykščiai, la frazione
-(seniūnija) di Viešintos e la parte della frazione di Svėdasai situata a nord
-della strada n. 118;
+nel comune distrettuale (rajono savivaldybė) di Anykščiai, la frazione (seniūnija) di Viešintos e la parte della frazione di Svėdasai situata a nord della
+strada n. 118;
 
 –
 
-nel comune distrettuale (rajono savivaldybė) di Jonava le frazioni (seniūnija)
-di Upninkų, Ruklos, Dumsių, Užusalių, Kulvos e, nella frazione (seniūnija)
-di Žeimiai, i villaggi (kaimas) di Akliai, Akmeniai, Barsukinė, Blauzdžiai,
-Gireliai, Jagėlava, Juljanava, Kuigaliai, Liepkalniai, Martyniškiai, Milašiškiai, Mimaliai, Naujasodis, Normainiai I, Paduobiai, Palankesiai, Pamelnytėlė, Pėdžiai, Skrynės, Svalkeniai, Terespolis, Varpėnai, Žeimių gst.,
-Žieveliškiai e Žeimių miestelis;
+nel comune distrettuale (rajono savivaldybė) di Jonava le frazioni (seniūnijos) di Upninkų, Ruklos, Dumsių, Užusalių, Kulvos e, nella frazione (seniūnija) di Žeimiai, i villaggi (kaimai) di Akliai, Akmeniai, Barsukinė,
+Blauzdžiai, Gireliai, Jagėlava, Juljanava, Kuigaliai, Liepkalniai, Martyniškiai, Milašiškiai, Mimaliai, Naujasodis, Normainiai I, Paduobiai, Palankesiai, Pamelnytėlė, Pėdžiai, Skrynės, Svalkeniai, Terespolis, Varpėnai,
+Žeimių gst., Žieveliškiai e Žeimių miestelis;
 
 –
 
-nel comune distrettuale (rajono savivaldybė) di Kaišiadorys, le frazioni
-(seniūnija) di Palomenės, Pravieniškių e la parte della frazione (seniūnija) di
+nel comune distrettuale (rajono savivaldybė) di Kaišiadorys, le frazioni (seniūnijos) di Palomenės, Pravieniškių e la parte della frazione (seniūnija) di
 Rumšiškių situata a nord dell’autostrada A1;
 
 –
 
-nel comune distrettuale (rajono savivaldybė) di Kaunas, le frazioni (seniūnija) di Vandžiogalos, Lapių, Karmėlavos e Neveronių;
+nel comune distrettuale (rajono savivaldybė) di Kaunas, le frazioni (seniūnijos) di Vandžiogalos, Lapių, Karmėlavos e Neveronių;
 
 –
 
-nel comune distrettuale (rajono savivaldybė) di Kėdainiai, la frazione
-(seniūnija) di Pelėdnagių;
+nel comune distrettuale (rajono savivaldybė) di Kėdainiai, la frazione (seniūnija) di Pelėdnagių;
 
 –
 
-nel comune distrettuale (rajono savivaldybė) di Šalčininkai, le frazioni
-(seniūnija) di Baltosios Vokės, Pabarės, Dainavos, Kalesninkų;
+nel comune distrettuale (rajono savivaldybė) di Šalčininkai, le frazioni (seniūnijos) di Baltosios Vokės, Pabarės, Dainavos, Kalesninkų;
 
 –
 
-nel comune distrettuale (rajono savivaldybė) di Varėna, le frazioni (seniūnija) di Valkininkų, Jakėnų, Matuizų, Varėnos, Vydenių;
+nel comune distrettuale (rajono savivaldybė) di Varėna, le frazioni (seniūnijos) di Valkininkų, Jakėnų, Matuizų, Varėnos, Vydenių;
 
 –
 
@@ -1419,42 +1418,14 @@ il comune urbano (miesto savivaldybė) di Jonava;
 
 –
 
-il comune distrettuale (rajono savivaldybė) di Ignalina;
-
-–
-
 il comune distrettuale (rajono savivaldybė) di Kupiškis;
 
 –
 
-il comune distrettuale (rajono savivaldybė) di Moletai;
-
-–
-
-il comune distrettuale (rajono savivaldybė) di Rokiškis;
-
-–
-
-il comune distrettuale (rajono savivaldybė) di Švencionys;
-
-–
-
-il comune distrettuale (rajono savivaldybė) di Trakai;
-
-–
-
-il comune distrettuale (rajono savivaldybė) di Utena;
+il comune distrettuale (rajono savivaldybė) di Trakai.
 
 Provvedimenti per prevenire lʼintroduzione della peste suina africana
 da taluni Stati membri dell’UE. O dellʼUSAV
-
-–
-
-il comune distrettuale (rajono savivaldybė) di Zarasai;
-
-–
-
-il comune (savivaldybe) di Visaginas.
 
 3.4
 
