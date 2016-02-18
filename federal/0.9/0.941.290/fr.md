@@ -4,14 +4,14 @@ sr: "0.941.290"
 eli: "https://fedlex.data.admin.ch/eli/cc/1971/1145_1145_1145"
 title: "Convention du 12 octobre 1955 instituant une Organisation internationale de Métrologie légale"
 lang: "fr"
-version: "2010-09-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1971/1145_1145_1145/20100924/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1971-1145_1145_1145-20100924-fr-pdf-a.pdf"
+version: "2016-02-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1971/1145_1145_1145/20160219/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1971-1145_1145_1145-20160219-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
-Texte original
-
 0.941.290
+
+Texte original
 
 Convention
 instituant une Organisation internationale
@@ -22,9 +22,9 @@ Instrument de ratification déposé par la Suisse le 9 octobre 1956
 Entrée en vigueur pour la Suisse le 28 mai 1958
 Amendée avec effet au 18 janvier 1968
 
-(Etat le 24
+(Etat le 19
 
-septembre 2010)
+février 2016)
 
 Les Etats parties à la présente Convention,
 désireux de résoudre sur le plan international les problèmes techniques et administratifs posés par l’emploi des instruments de mesure et
@@ -32,8 +32,10 @@ conscients de l’importance d’une coordination de leurs efforts pour y parven
 sont convenus de créer une Organisation internationale de Métrologie légale définie
 ainsi qu’il suit:
 
-Titre premier:
+Titre I
+
 Objet de l’Organisation
+
 Art. I
 Il est institué une Organisation internationale de Métrologie légale.
 Cette organisation a pour objet:
@@ -67,7 +69,7 @@ RO 1971 1145
 
 0.941.290
 
-Commerce
+Monnaie. Poids et mesures. Métaux précieux
 
 5.
 
@@ -90,8 +92,10 @@ de favoriser les relations entre les services des Poids et Mesures ou autres
 services chargés de la métrologie légale de chacun des Etats membres de
 l’Organisation.
 
-Titre II:
+Titre II
+
 Constitution de l’Organisation
+
 Art. II
 Sont membres de l’Organisation les Etats parties à la présente Convention.
 Art. III
@@ -109,6 +113,7 @@ un Comité international de Métrologie légale;
 un Bureau international de Métrologie légale;
 
 dont il est traité ci-après.
+
 Conférence internationale de Métrologie légale
 Art. IV
 La Conférence a pour objet:
@@ -131,7 +136,7 @@ Etat particulier sont exclues du ressort de la Conférence, sauf demande express
 cet Etat.
 2
 
-Organisation internationale de Métrologie légale
+Organisation internationale de Métrologie légale. Conv.
 
 0.941.290
 
@@ -178,7 +183,7 @@ exprimés. Le nombre des suffrages exprimés doit être au moins égal aux quatr
 
 0.941.290
 
-Commerce
+Monnaie. Poids et mesures. Métaux précieux
 
 Ne sont pas considérés comme suffrages exprimés les abstentions et les votes blancs
 ou nuls.
@@ -202,6 +207,7 @@ donne délégation au Comité à cet effet.
 Art. XI
 La langue officielle de l’Organisation est la langue française.
 Toutefois, la Conférence pourra prévoir l’emploi d’une ou de plusieurs autres langues pour les travaux et les débats.
+
 Comité international de Métrologie légale
 Art. XII
 Les tâches prévues à l’article ler sont entreprises et poursuivies par un Comité international de Métrologie légale, organe de travail de la Conférence.
@@ -209,10 +215,9 @@ Art. XIII
 Le Comité se compose d’un représentant de chacun des Etats membres de
 l’Organisation.
 Ces Représentants sont désignés par le Gouvernement de leur Pays.
-
 4
 
-Organisation internationale de Métrologie légale
+Organisation internationale de Métrologie légale. Conv.
 
 0.941.290
 
@@ -228,8 +233,7 @@ voix consultative. Ils peuvent être l’un des délégués de leur Gouvernement
 Conférence.
 Le Président peut inviter aux réunions du Comité, avec voix consultative, toute personne dont le concours lui paraît utile.
 Art. XIV
-Les personnes physiques ayant joué un rôle dans la science ou l’industrie métrologiques ou les anciens membres du Comité peuvent, par décision de ce Comité, recevoir le titre de membre d’honneur. Ils peuvent assister aux réunions avec voix
-consultative.
+Les personnes physiques ayant joué un rôle dans la science ou l’industrie métrologiques ou les anciens membres du Comité peuvent, par décision de ce Comité, recevoir le titre de membre d’honneur. Ils peuvent assister aux réunions avec voix consultative.
 Art. XV
 Le Comité choisit dans son sein un Président, un premier et un deuxième Vice-Présidents qui sont élus pour une période de six ans et qui sont rééligibles. Toutefois, si
 leur mandat vient à échéance dans l’intervalle séparant deux sessions du Comité, il
@@ -249,7 +253,7 @@ demande émanant de la moitié au moins des membres du Comité.
 
 0.941.290
 
-Commerce
+Monnaie. Poids et mesures. Métaux précieux
 
 Sauf motif particulier, les sessions normales ont lieu dans le pays où siège le Bureau.
 Cependant, des réunions d’information peuvent être tenues sur le territoire des divers
@@ -284,7 +288,7 @@ groupes d’experts.
 
 6
 
-Organisation internationale de Métrologie légale
+Organisation internationale de Métrologie légale. Conv.
 
 0.941.290
 
@@ -320,7 +324,7 @@ du Comité devant lequel il est responsable et auquel il doit présenter, à cha
 
 0.941.290
 
-Commerce
+Monnaie. Poids et mesures. Métaux précieux
 
 Le Directeur perçoit les recettes, prépare le budget, engage et mandate toutes les dépenses de personnel et de matériel, gère les fonds de trésorerie.
 Le Directeur est, de droit, secrétaire de la Conférence et du Comité.
@@ -329,8 +333,10 @@ Les Gouvernements des Etats membres déclarent que le Bureau est reconnu d’uti
 publique, qu’il est doté de la personnalité civile et que, d’une manière générale, il
 bénéficie des privilèges et facilités communément accordés aux Institutions intergouvernementales par la législation en vigueur dans chacun des Etats membres.
 
-Titre III:
+Titre III
+
 Dispositions financières
+
 Art. XXIV
 La Conférence, pour une période financière égale à l’intervalle de ses sessions, décide:
 –
@@ -358,16 +364,15 @@ Si, à l’expiration de l’exercice budgétaire, le Comité ne s’est pas ré
 délibérer valablement, le Président et le Directeur du Bureau décident de la
 reconduction, jusqu’à la prochaine session valable, de tout ou partie du budget de
 l’exercice arrivé à échéance.
-
-8
-
-Organisation internationale de Métrologie légale
-
-0.941.290
-
 Art. XXV
 Le Directeur du Bureau est autorisé à engager et à régler de sa propre autorité les
 dépenses de fonctionnement de l’Organisation.
+8
+
+Organisation internationale de Métrologie légale. Conv.
+
+0.941.290
+
 Il ne peut:
 –
 
@@ -407,14 +412,16 @@ une classe inférieure à celle que lui assigne sa population.
 Suivant les classes, les parts sont proportionnelles à 1, 2, 4 et 8.
 La part contributive d’un Etat membre est répartie également sur toutes les
 années de la période financière pour déterminer sa contribution annuelle.
+Afin de constituer dès l’origine un volant de sécurité destiné à amortir les
+fluctuations des rentrées de recettes, les Etats membres consentent des avan-
+
 9
 
 0.941.290
 
-Commerce
+Monnaie. Poids et mesures. Métaux précieux
 
-Afin de constituer dès l’origine un volant de sécurité destiné à amortir les
-fluctuations des rentrées de recettes, les Etats membres consentent des avances sur leurs cotisations annuelles à venir. Le montant de ces avances et leur
+ces sur leurs cotisations annuelles à venir. Le montant de ces avances et leur
 durée sont fixés par la Conférence.
 Si, à l’expiration de la période financière, la Conférence ne s’est pas réunie
 ou n’a pu délibérer valablement, les contributions annuelles sont prorogées
@@ -459,7 +466,7 @@ en cours pour les autres membres.
 
 10
 
-Organisation internationale de Métrologie légale
+Organisation internationale de Métrologie légale. Conv.
 
 0.941.290
 
@@ -490,8 +497,10 @@ date de la dissolution et sous réserve des droits contractuels ou acquis du per
 en activité de service ou en retraite, réparti entre les Etats proportionnellement au
 total de leurs cotisations antérieures.
 
-Titre IV:
+Titre IV
+
 Dispositions générales
+
 Art. XXXII
 La présente Convention restera ouverte à la signature jusqu’au 31 décembre 1955 au
 Ministère des Affaires étrangères de la République française.
@@ -500,7 +509,7 @@ Ministère des Affaires étrangères de la République française.
 
 0.941.290
 
-Commerce
+Monnaie. Poids et mesures. Métaux précieux
 
 Elle sera ratifiée.
 Les instruments de ratification seront déposés auprès du Gouvernement de la République française qui notifiera la date de ce dépôt à chacun des Etats signataires.
@@ -514,8 +523,7 @@ La présente Convention entrera en vigueur trente jours après le dépôt du sei
 instrument de ratification ou d’adhésion.
 Elle entrera en vigueur, pour chaque Etat qui la ratifie ou y adhère après cette date,
 trente jours après le dépôt de son instrument de ratification ou d’adhésion.
-Le Gouvernement de la République française notifiera à chacune des Parties
-contractantes la date d’entrée en vigueur de la Convention.
+Le Gouvernement de la République française notifiera à chacune des Parties contractantes la date d’entrée en vigueur de la Convention.
 Art. XXXV
 Tout Etat peut, au moment de la signature, de la ratification ou à tout autre moment,
 déclarer, par notification adressée au Gouvernement de la République française, que
@@ -535,7 +543,7 @@ La dénonciation se fera par notification écrite adressée au Gouvernement de l
 
 12
 
-Organisation internationale de Métrologie légale
+Organisation internationale de Métrologie légale. Conv.
 
 0.941.290
 
@@ -569,9 +577,9 @@ Fait à Paris le 12 octobre 1955
 
 0.941.290
 
-Commerce
+Monnaie. Poids et mesures. Métaux précieux
 
-Champ d’application le 24 septembre 20101
+Champ d’application le 19 février 20161
 Etats parties
 
 Ratification
@@ -591,6 +599,7 @@ Bulgarie
 Cameroun
 Chine
 Chypre
+Colombie
 Corée (Nord)
 Corée (Sud)
 Cuba
@@ -630,6 +639,7 @@ Macédoine
 21 septembre
 26 mars
 19 juin
+6 décembre
 9 mai
 2 mai
 30 octobre
@@ -675,6 +685,7 @@ Entrée en vigueur
 1970 A
 1985 A
 1974 A
+2012 A
 1974 A
 1978 A
 1962
@@ -714,6 +725,7 @@ Entrée en vigueur
 21 octobre
 25 avril
 19 juillet
+5 janvier
 8 juin
 1er juin
 29 novembre
@@ -740,9 +752,9 @@ Entrée en vigueur
 10 septembre
 
 RO 1971 1159, 1974 1018, 1979 788, 1982 1947, 1985 1283, 1987 1383, 1992 987,
-2004 295 et 2010 4477.
+2004 295, 2010 4477, 2016 655.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.dfae.admin.ch/traites).
+(www.dfae.admin.ch/traites).
 
 1998
 2001
@@ -758,6 +770,7 @@ Une version du champ d’application mise à jour est publiée sur le site web d
 1970
 1985
 1974
+2013
 1974
 1978
 1962
@@ -785,7 +798,7 @@ Une version du champ d’application mise à jour est publiée sur le site web d
 
 0.941.290
 
-Organisation internationale de Métrologie légale
+Organisation internationale de Métrologie légale. Conv.
 
 Entrée en vigueur
 
@@ -819,6 +832,7 @@ Sri Lanka
 Suède
 Suisse
 Tanzanie
+Thaïlande
 Turquie
 Venezuela
 Vietnam
@@ -869,6 +883,7 @@ Vietnam
 11 juillet
 9 octobre
 29 août
+7 janvier
 1er juin
 25 juillet
 25 août
@@ -891,6 +906,7 @@ Vietnam
 1958
 1956
 1979 A
+2016 A
 2005 A
 1960 A
 2003 A
@@ -913,6 +929,7 @@ Vietnam
 10 août
 28 mai
 28 septembre
+6 février
 1er juillet
 24 août
 24 septembre
@@ -935,6 +952,7 @@ Vietnam
 1958
 1958
 1979
+2016
 2005
 1960
 2003
@@ -945,4 +963,4 @@ Vietnam
 
 16
 
-Commerce
+Monnaie. Poids et mesures. Métaux précieux
