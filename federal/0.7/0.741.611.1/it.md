@@ -4,8 +4,8 @@ sr: "0.741.611.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1983/1933_1933_1933"
 title: "Protocollo del 5 luglio 1978 alla Convenzione relativa al contratto di trasporto internazionale di merci su strada (CMR)"
 lang: "it"
-version: "2011-08-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1933_1933_1933/20110830/it/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1933_1933_1933-20110830-it-pdf-a.pdf"
+version: "2016-02-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1933_1933_1933/20160223/it/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1933_1933_1933-20160223-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,42 +19,42 @@ Conchiuso a Ginevra il 5 luglio 1978
 Adesione della Svizzera con strumento depositato il 10 ottobre 1983
 Entrato in vigore per la Svizzera l’8 gennaio 1984
 
-(Stato 30 agosto 2011)
+(Stato 23 febbraio 2016)
 
 Le Parti al presente protocollo,
 Essendo Parti alla Convenzione relativa al contratto di trasporto internazionale di
 merci su strada (CMR) adottata a Ginevra il 19 maggio 19562,
 hanno convenuto quanto segue:
+
 Art. 1
 Ai fini del presente protocollo, per «Convenzione» si intende la Convenzione relativa al contratto di trasporto internazionale di merci su strada (CMR)3.
 Art. 2
-L’articolo 23 della Convenzione viene modificato come segue:
+L’articolo 23 della Convenzione viene modificato come segue4:
 1)
 
 il paragrafo 3 viene sostituito con il seguente testo:
-…4
 
 2)
 
 alla fine di detto articolo, vengono aggiunti i seguenti paragrafi 7, 8 e 9:
-…5
+
+…
+…
 
 Disposizioni finali
 Art. 3
 1. Il presente Protocollo sarà aperto alla firma degli Stati firmatari della Convenzione o che vi hanno aderito e sono o membri della Commissione economica europea o
-
+vi sono ammessi a titolo consultivo in conformità al paragrafo 8 del mandato di detta
+Commissione.
 RU 1983 1933
 1
-Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
-presente Raccolta.
+Dal testo originale francese.
 2
 RS 0.741.611
 3
 RS 0.741.611
 4
-Testo inserito nella Conv. menzionata.
-5
-Testo inserito nella Conv. menzionata.
+Le mod. possono essere consultate alla RU 1983 1933.
 
 1
 
@@ -62,8 +62,6 @@ Testo inserito nella Conv. menzionata.
 
 Circolazione stadale
 
-vi sono ammessi a titolo consultivo in conformità al paragrafo 8 del mandato di detta
-Commissione.
 2. Il presente Protocollo resterà aperto all’adesione degli Stati di cui a 1 paragrafo 1
 del presente articolo e che sono Parti alla Convenzione.
 3. Gli Stati che possono prendere parte ad alcuni lavori della Commissione economica europea in applicazione del paragrafo 11 del mandato di detta Commissione e
@@ -98,15 +96,15 @@ Art. 6
 Qualora, dopo l’entrata in vigore del presente Protocollo, ed in seguito a denuncie, il
 numero delle Parti contraenti dovesse essere inferiore a 5, il presente Protocollo
 cesserà di essere in vigore alla data in cui l’ultima di dette denuncie avrà effetto.
+Cesserà altresì di essere in vigore dalla data in cui la Convenzione stessa cesserà di
+essere in vigore.
 
 2
 
-Contratto di trasporto internazionale (CMR). Prot.
+Contratto di trasporto internazionale. Prot.
 
 0.741.611.1
 
-Cesserà altresì di essere in vigore dalla data in cui la Convenzione stessa cesserà di
-essere in vigore.
 Art. 7
 1. Ogni Stato potrà, al momento del deposito del suo strumento di ratifica o di
 adesione o successivamente, dichiarare, inviandone notifica al Segretario generale
@@ -137,13 +135,14 @@ potrà chiedere la convocazione di una Conferenza per la revisione del presente
 Protocollo inviandone notifica al Segretario generale dell’ONU. Il Segretario generale notificherà detta richiesta a tutte le Parti contraenti e convocherà una Conferenza di revisione qualora, entro 4 mesi dalla data della notifica da lui inviata, almeno
 un quarto delle Parti contraenti gli notificheranno il loro consenso a tale richiesta.
 2. Qualora venga convocata una Conferenza in conformità al precedente paragrafo,
-il Segretario generale lo comunicherà a tutte le Parti contraenti e le inviterà a presen3
+il Segretario generale lo comunicherà a tutte le Parti contraenti e le inviterà a presentare, entro 3 mesi, le proposte che esse desiderano sottoporre all’esame della Conferenza. Il Segretario generale comunicherà a tutte le Parti contraenti l’ordine del
+
+3
 
 0.741.611.1
 
 Circolazione stadale
 
-tare, entro 3 mesi, le proposte che esse desiderano sottoporre all’esame della Conferenza. Il Segretario generale comunicherà a tutte le Parti contraenti l’ordine del
 giorno provvisorio della Conferenza, nonché il testo di detta proposta, almeno 3
 mesi prima dell’inizio della Conferenza.
 3. Il Segretario generale inviterà alle Conferenze convocate in conformità al presente articolo tutti gli Stati di cui ai paragrafi 1 e 2 dell’articolo 3, nonché gli Stati
@@ -195,9 +194,9 @@ In fede di che i sottoscritti, debitamente autorizzati, hanno firmato il present
 
 0.741.611.1
 
-Contratto di trasporto internazionale (CMR). Prot.
+Contratto di trasporto internazionale. Prot.
 
-Campo d’applicazione il 30 agosto 20116
+Campo d’applicazione il 23 febbraio 20165
 Stati partecipanti
 
 Ratifica
@@ -206,8 +205,8 @@ Adesione (A)
 Albania
 Armenia
 Austria
+Belarus
 Belgio
-Bielorussia
 Ceca, Repubblica
 Cipro
 Danimarca
@@ -238,15 +237,16 @@ Gibilterra
 Guernesey
 Isola di Man
 Romania*
+Russia
 Slovacchia
+Slovenia
 Spagna
-Svezia
 
 12 gennaio
 9 giugno
 19 febbraio
-6 giugno
 29 luglio
+6 giugno
 29 giugno
 2 luglio
 20 maggio
@@ -277,19 +277,20 @@ Svezia
 9 ottobre
 19 aprile
 4 maggio
+3 febbraio
 20 febbraio
+21 novembre
 11 ottobre
-30 aprile
 
-6
+5
 
 Entrata in vigore
 
 2007 A
 2006 A
 1981 A
-1983 A
 2008 A
+1983 A
 2006 A
 2003 A
 1980
@@ -320,15 +321,16 @@ Entrata in vigore
 1986
 1982
 1981
+2016 A
 2008 A
+2013 A
 1982 A
-1985 A
 
 12 aprile
 7 settembre
 20 maggio
-4 settembre
 27 ottobre
+4 settembre
 27 settembre
 30 settembre
 28 dicembre
@@ -359,15 +361,16 @@ Entrata in vigore
 7 gennaio
 18 luglio
 2 agosto
+3 maggio
 20 maggio
+19 febbraio
 9 gennaio
-29 luglio
 
 2007
 2006
 1981
-1983
 2008
+1983
 2006
 2003
 1980
@@ -398,14 +401,15 @@ Entrata in vigore
 1987
 1982
 1981
+2016
 2008
+2014
 1983
-1985
 
-RU 1983 1938, 1985 1617, 1987 1143, 1990 1771, 1991 2271, 2005 2191, 2008 1645 e
-2011 4319.
+RU 1983 1933, 1985 1617, 1987 1143, 1990 1771, 1991 2271, 2005 2191, 2008 1645,
+2011 4319 e 2016 735.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (http://www.dfae.admin.ch/trattati).
+DFAE (www.dfae.admin.ch/trattati).
 
 5
 
@@ -418,6 +422,7 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Svezia
 Svizzera*
 Tunisia
 Turchia*
@@ -425,6 +430,7 @@ Turkmenistan
 Ungheria
 Uzbekistan
 
+30 aprile
 10 ottobre
 24 gennaio
 2 agosto
@@ -434,6 +440,7 @@ Uzbekistan
 
 Entrata in vigore
 
+1985 A
 1983 A
 1994 A
 1995 A
@@ -441,6 +448,7 @@ Entrata in vigore
 1990 A
 1996 A
 
+29 luglio
 8 gennaio
 24 aprile
 31 ottobre
@@ -448,6 +456,7 @@ Entrata in vigore
 16 settembre
 25 febbraio
 
+1985
 1984
 1994
 1995
@@ -457,8 +466,7 @@ Entrata in vigore
 
 * Riserve e dichiarazioni.
 Le riserve e dichiarazioni, ad eccezione di quelle della Svizzera, non sono pubblicate nella
-RU. I testi francesi e inglesi si possono consultare sul Sito Internet dell’Organizzazione
-delle Nazioni Unite: http://untreaty.un.org/ od ottenere presso la Direzione del diritto internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna.
+RU. I testi francesi e inglesi si possono consultare sul Sito Internet dell’Organizzazione delle Nazioni Unite: http://untreaty.un.org/ od ottenere presso la Direzione del diritto internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna.
 a Al Regno in Europa.
 
 Riserve e dichiarazioni

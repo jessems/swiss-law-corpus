@@ -4,8 +4,8 @@ sr: "0.741.611.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1983/1933_1933_1933"
 title: "Protocole du 5 juillet 1978 à la Convention relative au contrat de transport international de marchandises par route (CMR)"
 lang: "fr"
-version: "2011-08-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1933_1933_1933/20110830/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1933_1933_1933-20110830-fr-pdf-a.pdf"
+version: "2016-02-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1933_1933_1933/20160223/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1933_1933_1933-20160223-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,13 +20,14 @@ Conclu à Genève le 5 juillet 1978
 Instrument d’adhésion déposé par la Suisse le 10 octobre 1983
 Entré en vigueur pour la Suisse le 8 janvier 1984
 
-(Etat le 30
+(Etat le 23
 
-août 2011)
+février 2016)
 
 Les Parties au présent Protocole,
 Etant Parties à la Convention relative au contrat de transport international de marchandises par route (CMR), en date, à Genève, du 19 mai 19561,
 sont convenues de ce qui suit:
+
 Art. 1
 Aux fins du présent Protocole, «Convention» signifie la Convention relative au
 contrat de transport international de marchandises par route (CMR).
@@ -53,7 +54,7 @@ RO 1983 1933
 1
 RS 0.741.611
 2
-Les modifications mentionnées ci-dessous sont insérées dans ladite convention.
+Les mod. peuvent être consultées au RO 1983 1933.
 
 1
 
@@ -94,7 +95,7 @@ cessera d’être en vigueur à partir de la date à laquelle la dernière de ce
 
 2
 
-Contrat de transport international de marchandises. prot.
+Contrat de transport international de marchandises. Prot.
 
 0.741.611.1
 
@@ -174,8 +175,8 @@ les notifications reçues conformément à l’art. 7,
 
 g)
 
-les déclarations et notifications reçues conformément aux par. 1 et 2 de l’art.
-9.
+les déclarations et notifications reçues conformément aux par. 1 et 2 de
+l’art. 9.
 
 Art. 12
 Après le 31 août 1979, l’original du présent Protocole sera déposé auprès du Secrétaire général de l’Organisation des Nations Unies, qui en transmettra des copies certifiées conformes à chacun des Etats visés aux par. 1, 2 et 3 de l’art. 3 du présent
@@ -189,9 +190,9 @@ En foi de quoi, les soussignés, à ce dûment autorisés, ont signé le présen
 
 0.741.611.1
 
-Contrat de transport international de marchandises. prot.
+Contrat de transport international de marchandises. Prot.
 
-Champ d'application le 30 août 20113
+Champ d’application le 23 février 20163
 Etats parties
 
 Ratification
@@ -396,8 +397,8 @@ Entrée en vigueur
 1987
 1982
 
-RO 1983 1938, 1985 1617, 1987 1143, 1990 1771, 1991 2271, 2005 2191, 2008 1645 et
-2011 4319.
+RO 1983 1933, 1985 1617, 1987 1143, 1990 1771, 1991 2271, 2005 2191, 2008 1645,
+2011 4319, 2016 735.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
@@ -412,53 +413,59 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Russie
 Slovaquie
+Slovénie
 Suède
 Suisse*
 Tunisie
 Turkménistan
 Turquie*
 
+3 février
 20 février
+21 novembre
 30 avril
 10 octobre
 24 janvier
 18 septembre
 2 août
 
-*
-
-a
-
 Entrée en vigueur
 
+2016 A
 2008 A
+2013 A
 1985 A
 1983 A
 1994 A
 1996 A
 1995 A
 
+3 mai
 20 mai
+19 février
 29 juillet
 8 janvier
 24 avril
 17 décembre
 31 octobre
 
+2016
 2008
+2014
 1985
 1984
 1994
 1996
 1995
 
-Réserves et déclarations.
+* Réserves et déclarations.
 Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au
 RO. Les textes en français et en anglais pourront être consultés à l’adresse du site Internet
 des Nations Unies: http://treaties.un.org/ ou obtenus à la Direction du droit international
 public (DDIP), Section des traités internationaux, 3003 Berne.
-Pour le Royaume en Europe
+a Pour le Royaume en Europe
 
 Réserves et déclarations
 Suisse
@@ -468,7 +475,6 @@ Droit de tirage spécial (DTS), de sa monnaie nationale de la manière suivante:
 La Banque nationale suisse (BNS) communique chaque jour au Fonds monétaire
 international (FMI) le cours moyen du dollar des Etats-Unis d’Amérique sur le marché des changes de Zurich. La contre-valeur en francs suisses d’un DTS est déterminée d’après ce cours du dollar et le cours en dollars du DTS, calculé par le FMI. Sur
 la base de ces valeurs, la BNS calcule un cours moyen du DTS qu’elle publie dans
-son bulletin mensu
-el.
+son bulletin mensuel.
 
 6
