@@ -4,8 +4,8 @@ sr: "0.741.611.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1983/1933_1933_1933"
 title: "Protokoll vom 5. Juli 1978 zum Übereinkommen über den Beförderungsvertrag im internationalen Strassengüterverkehr (CMR)"
 lang: "de"
-version: "2011-08-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1933_1933_1933/20110830/de/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1933_1933_1933-20110830-de-pdf-a.pdf"
+version: "2016-02-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1933_1933_1933/20160223/de/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1933_1933_1933-20160223-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,21 +20,22 @@ Abgeschlossen in Genf am 5. Juli 1978
 Schweizerische Beitrittsurkunde hinterlegt am 10. Oktober 1983
 In Kraft getreten für die Schweiz am 8. Januar 1984
 
-(Stand am 30. August 2011)
+(Stand am 23. Februar 2016)
 
 Die Vertragsparteien dieses Protokolls,
 als Vertragsparteien des am 19. Mai 19562 in Genf beschlossenen Übereinkommens
 über den Beförderungsvertrag im internationalen Strassengüterverkehr (CMR),
 sind wie folgt übereingekommen:
+
 Art. 1
 Im Sinn dieses Protokolls bedeutet «Übereinkommen» das Übereinkommen über
 den Beförderungsvertrag im internationalen Strassengüterverkehr (CMR).
 Art. 2
-Artikel 23 des Übereinkommens wird wie folgt geändert:
+Artikel 23 des Übereinkommens wird wie folgt geändert:3
 1) Absatz 3 wird durch folgenden Wortlaut ersetzt:
-…3
+…
 2) Am Schluss dieses Artikels werden die folgenden Absätze 7, 8 und 9 hinzugefügt:
-…4
+…
 
 Schlussbestimmungen
 Art. 3
@@ -47,9 +48,7 @@ Der französische Originaltext findet sich unter der gleichen Nummer in der ents
 2
 SR 0.741.611
 3
-Text eingefügt im genannten Übereink.
-4
-Text eingefügt im genannten Übereink.
+Die Änd. können unter AS 1983 1933 konsultiert werden.
 
 1
 
@@ -89,8 +88,7 @@ Kraft, an dem das Übereinkommen ausser Kraft tritt.
 
 2
 
-Beförderungsvertrag im internationalen Strassengüterverkehr
-(CMR). Prot.
+Beförderungsvertrag im internationalen Strassengüterverkehr. Prot.
 
 0.741.611.1
 
@@ -120,6 +118,7 @@ eine solche Konferenz ein, wenn binnen vier Monaten nach der von ihm vorgenommen
 2) Wird eine Konferenz nach Absatz 1 einberufen, so teilt der Generalsekretär dies
 allen Vertragsparteien mit und fordert sie auf, binnen drei Monaten die Vorschläge
 einzureichen, die sie durch die Konferenz prüfen lassen wollen. Der Generalsekretär
+
 3
 
 0.741.611.1
@@ -156,7 +155,7 @@ das Ausserkrafttreten dieses Protokolls nach Artikel 6;
 
 f)
 
-den Eingang der Notifikationen nach Artikel 7:
+den Eingang der Notifikationen nach Artikel 7;
 
 g)
 
@@ -164,8 +163,8 @@ den Eingang der Erklärungen und Notifikationen nach Artikel 9 Absätze 1
 und 2.
 
 Art. 12
-Nach dem 31. August 1979 wird die Urschrift dieses Protokolls beim Generalsekretär der Vereinten Nationen hinterlegt; dieser übermittelt allen in Artikel 3 Absätze 1,
-2 und 3 bezeichneten Staaten beglaubigte Abschriften.
+Nach dem 31. August 1979 wird die Urschrift dieses Protokolls beim Generalsekretär der Vereinten Nationen hinterlegt; dieser übermittelt allen in Artikel 3
+Absätze 1, 2 und 3 bezeichneten Staaten beglaubigte Abschriften.
 Geschehen zu Genf am 5. Juli 1978, in einer Urschrift in englischer und französischer Sprache, wobei jeder Wortlaut gleichermassen verbindlich ist.
 Zu Urkund dessen haben die hierzu gehörig befugten Unterzeichneten dieses Protokoll unterschrieben.
 (Es folgen die Unterschriften)
@@ -174,10 +173,9 @@ Zu Urkund dessen haben die hierzu gehörig befugten Unterzeichneten dieses Proto
 
 0.741.611.1
 
-Beförderungsvertrag im internationalen Strassengüterverkehr
-(CMR). Prot.
+Beförderungsvertrag im internationalen Strassengüterverkehr. Prot.
 
-Geltungsbereich am 30. August 20115
+Geltungsbereich am 23. Februar 20164
 Vertragsstaaten
 
 Ratifikation
@@ -214,9 +212,11 @@ Norwegen
 Polen
 Portugal
 Rumänien*
+Russland
 Schweden
 Schweiz*
 Slowakei
+Slowenien
 Spanien
 Tschechische Republik
 Tunesien
@@ -274,12 +274,15 @@ Türkei*
 1989 B
 4. Mai
 1981
+3. Februar
+2016 B
 30. April
 1985 B
 10. Oktober
 1983 B
 20. Februar
 2008 B
+21. November 2013 B
 11. Oktober
 1982 B
 29. Juni
@@ -336,12 +339,16 @@ Türkei*
 20. November 1989
 2. August
 1981
+3. Mai
+2016
 29. Juli
 1985
 8. Januar
 1984
 20. Mai
 2008
+19. Februar
+2014
 9. Januar
 1983
 27. September 2006
@@ -351,11 +358,11 @@ Türkei*
 31. Oktober
 1995
 
-5
+4
 
-AS 1983 1937, 1985 1617, 1987 1143, 1990 1771, 1991 2271, 2005 2191, 2008 1645
-und 2011 4319. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der
-Internetseite des EDA (http://www.eda.admin.ch/vertraege).
+AS 1983 1937, 1985 1617, 1987 1143, 1990 1771, 1991 2271, 2005 2191, 2008 1645,
+2011 4319 und 2016 735. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf
+der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 5
 
@@ -403,22 +410,20 @@ Zypern
 1982
 30. September 2003
 
+* Vorbehalte und Erklärungen.
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme
+jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite der
+Vereinten Nationen: http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.
 a
 
-*
-
 Das Protokoll findet Anwendung auf das Königreich in Europa.
-Vorbehalte und Erklärungen.
-Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme
-jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite
-der Vereinten Nationen: http://treaties.un.org/ eingesehen oder bei der Direktion für
-Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
 
 Vorbehalte und Erklärungen
 Schweiz
-Der Schweizerische Bundesrat erklärt, mit Bezug auf Artikel 23 neue Absätze 7 und
-9 der CMR, die aufgrund von Artikel 2 des Protokolls eingeführt worden sind, dass
-die Schweiz den in Sonderziehungsrechten (SZR) ausgedrückten Wert ihrer Landeswährung wie folgt berechnet:
+Der Schweizerische Bundesrat erklärt, mit Bezug auf Artikel 23 neue Absätze 7
+und 9 der CMR, die aufgrund von Artikel 2 des Protokolls eingeführt worden sind,
+dass die Schweiz den in Sonderziehungsrechten (SZR) ausgedrückten Wert ihrer
+Landeswährung wie folgt berechnet:
 Die Schweizerische Nationalbank (SNB) meldet täglich dem Internationalen Währungsfonds (IWF) den Mittelkurs des Dollars der Vereinigten Staaten von Amerika
 auf dem Devisenmarkt von Zürich. Der in Schweizerfranken ausgedrückte Gegenwert eines SZR bestimmt sich nach diesem Dollarkurs und dem vom IWF errechneten Kurs des Dollars zu den SZR. Basierend auf diesen Werten errechnet die SNB
 einen Mittelkurs des SZK den sie in ihrem Monatsbericht veröffentlicht.
