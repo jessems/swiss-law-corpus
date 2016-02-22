@@ -4,8 +4,8 @@ sr: "734.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1994/1185_1185_1185"
 title: "Ordonnance du 30 mars 1994 sur les installations électriques à courant faible (Ordonnance sur le courant faible)"
 lang: "fr"
-version: "2012-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1185_1185_1185/20120701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1994-1185_1185_1185-20120701-fr-pdf-a.pdf"
+version: "2016-02-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1185_1185_1185/20160223/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1994-1185_1185_1185-20160223-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sur les installations électriques à courant faible
 734.1
 
 (Ordonnance sur le courant faible)
-du 30 mars 1994 (Etat le 1er juillet 2012)
+du 30 mars 1994 (Etat le 23 février 2016)
 
 Le Conseil fédéral suisse,
 vu l’art. 3 de la loi du 24 juin 19021 sur les installations électriques (LIE),2
@@ -32,9 +32,9 @@ Champ d’application
 1 L’ordonnance s’applique à l’établissement, à l’exploitation et à l’entretien des
 
 installations électriques à courant faible.
-2 Les dispositions relatives à l’établissement s’appliquent aux installations existan-
+2 Les
 
-tes:
+dispositions relatives à l’établissement s’appliquent aux installations existantes:
 a.
 
 en cas de transformation complète;
@@ -70,22 +70,22 @@ RO 1994 1185
 1
 RS 734.0
 2
-Nouvelle teneur selon le ch. I de l’O du 8 déc. 1997 (RO 1998 54).
+Nouvelle teneur selon le ch. I de l’O du 8 déc. 1997, en vigueur depuis le 1er janv. 1998
+(RO 1998 54).
 3
 RS 742.141.1
 4
 Introduit par le ch. I de l’O du 8 déc. 1997 (RO 1998 54). Nouvelle teneur selon le ch. II 1
-de l’annexe 2 à l’O du 16 nov. 2011, en vigueur depuis le 1er juillet 2012
-(RO 2011 6233).
+de l’annexe 2 à l’O du 16 nov. 2011, en vigueur depuis le 1er juil. 2012 (RO 2011 6233).
 5
 La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
-l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
+l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937).
 
 1
 
 734.1
 
-Energie
+Installations électriques
 
 moindre importance, l’organe de contrôle compétent (art. 21 LIE) peut, sur demande
 motivée, consentir des dérogations.
@@ -114,7 +114,7 @@ e.
 l’ordonnance du 6 septembre 198912 sur les installations électriques à basse
 tension (OIBT).
 
-Art. 3
+Art. 313
 
 Définitions
 
@@ -139,10 +139,8 @@ etc.) d’une installation électrique (2);
 Installation à basse tension: installation électrique ayant une tension nominale de 1000 volts en courant alternatif ou de 1500 volts en courant continu
 (9);
 
-5.13 Installation à courant faible: selon l’art. 2, al. 1, LIE, installation électrique
+5.14 Installation à courant faible: selon l’art. 2, al. 1, LIE, installation électrique
 dans laquelle il ne se produit normalement aucun courant présentant un danger pour les personnes ou pour les choses. Les conducteurs à fibres optiques
-à gaine conductrice d’électricité sont considérés comme des installations à
-courant faible (10);
 6
 7
 8
@@ -152,26 +150,31 @@ courant faible (10);
 12
 
 13
+14
 
 2
 
 RS 734.2
 RS 734.31
 Nouvelle teneur selon le ch. II 1 de l’annexe 2 à l’O du 16 nov. 2011, en vigueur depuis le
-1er juillet 2012 (RO 2011 6233).
+1er juil. 2012 (RO 2011 6233).
 RS 742.141.1
-Nouvelle teneur selon le ch. 2 de l’annexe à l’O du 9 avril 1997 sur les matériels
-électriques à basse tension (RO 1997 1116).
+Nouvelle teneur selon le ch. 2 de l’annexe à l’O du 9 avr. 1997 sur les matériels
+électriques à basse tension, en vigueur depuis le 1er mai 1997 (RO 1997 1016).
 RS 734.26
 [RO 1989 1834, 1992 2499 art. 15 ch. 1, 1997 1008 annexe ch. 3, 1998 54 annexe ch. 4,
 1999 704 ch. II 20, 2000 762 ch. I 4. RO 2002 128 art. 43]. Voir actuellement l’O du
 7 nov. 2001 (RS 734.27).
-Nouvelle teneur selon le ch. I de l’O du 8 déc. 1997 (RO 1998 54).
+Erratum du 23 fév. 2016, ne concerne que les textes allemand et italien (RO 2016 625).
+Nouvelle teneur selon le ch. I de l’O du 8 déc. 1997, en vigueur depuis le 1er janv. 1998
+(RO 1998 54).
+
+O sur le courant faible
 
 734.1
 
-Courant faible
-
+à gaine conductrice d’électricité sont considérés comme des installations à
+courant faible (10);
 6.
 
 Installation à courant fort: selon l’art. 2, al. 2, LIE, installation électrique
@@ -211,30 +214,32 @@ présente ordonnance. Lorsque l’ordonnance ne prescrit rien, on s’en tiendra
 règles techniques reconnues.
 2 Sont réputées règles techniques reconnues en particulier les normes internationales
 
-harmonisées de la CEI14 et du CENELEC15. A défaut, on s’en tiendra aux normes
-suisses16.17
+harmonisées de la CEI15 et du CENELEC16. A défaut, on s’en tiendra aux normes
+suisses17.18
 3 S’il n’existe pas de normes techniques spécifiques, on utilisera les normes applicables par analogie ou d’éventuelles directives techniques émanant des organes de
-contrôle.18
+contrôle.19
 
-14
 15
 16
 17
 18
+19
 
 Commission Electrotechnique Internationale
 Comité Européen de Normalisation ELECtrotechnique
 La liste des normes ainsi que leurs textes s’obtiennent au Centre suisse d’information
 pour règles techniques (switec), Bürglistrasse 29, 8400 Winterthour, www.snv.ch.
-Nouvelle teneur selon le ch. I de l’O du 8 déc. 1997 (RO 1998 54).
-Nouvelle teneur selon le ch. I de l’O du 8 déc. 1997 (RO 1998 54).
+Nouvelle teneur selon le ch. I de l’O du 8 déc. 1997, en vigueur depuis le 1er janv. 1998
+(RO 1998 54).
+Nouvelle teneur selon le ch. I de l’O du 8 déc. 1997, en vigueur depuis le 1er janv. 1998
+(RO 1998 54).
 
 3
 
 734.1
 Art. 5
 
-Energie
+Installations électriques
 
 Prévention des perturbations
 
@@ -258,7 +263,7 @@ S’ils n’y parviennent pas, le département tranche. Il consulte au préalabl
 5 Pour
 
 la compatibilité électromagnétique, les dispositions de l’ordonnance du
-18 novembre 2009 sur la compatibilité électromagnétique19 sont applicables.20
+18 novembre 2009 sur la compatibilité électromagnétique20 sont applicables.21
 
 Art. 6
 
@@ -284,29 +289,30 @@ d.
 
 permettre la lutte efficace contre le feu.
 
-2 Les normes de l’Association des établissements cantonaux d’assurance incendie21
+2 Les normes de l’Association des établissements cantonaux d’assurance incendie22
 
 sont déterminantes.
 
-19
 20
-
 21
+
+22
 
 4
 
 RS 734.5
-Introduit par le ch. 1 de l’annexe à l’O du 9 avril 1997 sur la compatibilité électromagnétique (RO 1997 1008). Nouvelle teneur selon le ch. II 2 de l’annexe 3 à l’O du
-18 nov. 2009 sur la compatibilité électromagnétique, en vigueur depuis le 1er janv. 2010
-(RO 2009 6243).
+Introduit par le ch. 1 de l’annexe à l’O du 9 avr. 1997 sur la compatibilité
+électromagnétique (RO 1997 1008). Nouvelle teneur selon le ch. II 2 de l’annexe 3 à l’O
+du 18 nov. 2009 sur la compatibilité électromagnétique, en vigueur depuis le
+1er janv. 2010 (RO 2009 6243).
 Remises sur demande par l’Association des établissements cantonaux d’assurance
 incendie, Bundesgasse 20, 3001 Berne, www.vkf.ch.
 
+O sur le courant faible
+
+Art. 6a23
+
 734.1
-
-Courant faible
-
-Art. 6a22
 
 Protection contre la corrosion
 
@@ -323,8 +329,8 @@ ques à courant faible doivent se faire dans le respect des prescriptions sur la
 
 règles de la technique, en particulier les recommandations techniques de l’Union des
 centrales suisses d’électricité (UCS) concernant la protection des eaux lors de la
-construction et de l’exploitation d’installations électriques23, doivent être suivies.
-Art. 824
+construction et de l’exploitation d’installations électriques24, doivent être suivies.
+Art. 825
 
 Plans d’ensemble et obligation d’informer
 
@@ -344,7 +350,7 @@ s’applique également aux installations mises hors service.
 5 L’organe de contrôle émet des directives concernant l’établissement des plans
 
 d’ensemble.
-Art. 8a25
+Art. 8a26
 
 Approbation
 
@@ -353,27 +359,28 @@ Approbation
 l’approbation de l’organe de contrôle pour:
 a.
 
-22
 23
 24
 25
+26
 
 les installations à courant faible dans lesquelles les tensions admissibles
 selon l’art. 10 sont dépassées;
 
-Introduit par le ch. I de l’O du 8 déc. 1997 (RO 1998 54).
+Introduit par le ch. I de l’O du 8 déc. 1997, en vigueur depuis le 1er janv. 1998
+(RO 1998 54).
 Remises sur demande par l’Association des entreprises électriques suisses (AES),
 av. Ruchonnet 2, case postale 534, 1001 Lausanne, www.strom.ch.
 Nouvelle teneur selon le ch. I de l’O du 8 déc. 1997 (RO 1998 54). Voir aussi les disp.
 fin. de cette mod. à la fin du texte.
-Introduit par le ch. I de l’O du 8 déc. 1997 (RO 1998 54). Voir aussi les disp. fin. de cette
-mod. à la fin du texte.
+Introduit par le ch. I de l’O du 8 déc. 1997, en vigueur depuis le 1er janv. 1998
+(RO 1998 54). Voir aussi les disp. fin. de cette mod. à la fin du texte.
 
 5
 
 734.1
 
-Energie
+Installations électriques
 
 b.
 
@@ -394,9 +401,9 @@ e.
 
 les installations à courant faible posées en atmosphères explosibles;
 
-f.26 les installations à courant faible situées dans des aires de protection au sens
+f.27 les installations à courant faible situées dans des aires de protection au sens
 du droit fédéral ou du droit cantonal.
-2 La procédure d’approbation est régie par l’ordonnance du 26 juin 199127 sur la
+2 La procédure d’approbation est régie par l’ordonnance du 26 juin 199128 sur la
 
 procédure d’approbation des projets d’installations à courant fort.
 3 Les exploitants d’installations à courant fort sont tenus de fournir gratuitement les
@@ -417,8 +424,8 @@ Mesures particulières de protection
 Afin d’éviter tout danger ou dommage, des mesures particulières doivent être prises
 en particulier sur:
 
-26
 27
+28
 
 6
 
@@ -439,15 +446,15 @@ les lignes aériennes et les parties d’installation qui y sont raccordées, co
 les surtensions atmosphériques et contre les surintensités;
 
 Introduite par l’art. 19 ch. 1 de l’O du 2 fév. 2000 sur la procédure d’approbation des
-plans des installations électriques (RO 2000 734).
+plans des installations électriques, en vigueur depuis le 1er mars 2000 (RO 2000 734).
 [RO 1991 1476, 1992 638 2499 art. 15 ch. 2, 1997 1016 annexe ch. 4, 1998 54 annexe
 ch. 3, 1999 704 ch. II 19 754 annexe ch. 2. RO 2000 734 art. 18]. Voir actuellement l’O
 du 2 fév. 2000 sur la procédure d’approbation des plans des installations électriques
 (RS 734.25).
 
-734.1
+O sur le courant faible
 
-Courant faible
+734.1
 
 d.
 
@@ -470,7 +477,7 @@ Tensions perturbatrices admissibles
 
 1 Pour les parties d’une installation à courant faible exposées aux contacts corporels,
 
-les limites de tension fixées à l’art. 54 de l’ordonnance du 30 mars 199428 sur les
+les limites de tension fixées à l’art. 54 de l’ordonnance du 30 mars 199429 sur les
 installations à courant fort ne doivent pas être dépassées.
 2 Pour les parties d’une installation à courant faible protégées des contacts corporels,
 
@@ -491,8 +498,8 @@ au moins 1,3 fois la plus haute tension susceptible de se produire.
 2 Lorsque des installations à courant faible sont proches d’installations à basse ten-
 
 sion dans le bâtiment, la sécurité électrique est régie par les prescriptions techniques
-figurant à l’art. 5 de l’ordonnance du 6 septembre 198929 sur les installations à basse
-tension.30
+figurant à l’art. 5 de l’ordonnance du 6 septembre 198930 sur les installations à basse
+tension.31
 Art. 12
 
 Mesures à prendre à proximité d’installations à haute tension
@@ -502,9 +509,9 @@ Mesures à prendre à proximité d’installations à haute tension
 parties exposées doivent être isolées de leur environnement pour une tension d’essai
 de 1,3 fois la tension la plus élevée possible.
 
-28
 29
 30
+31
 
 RS 734.2
 RS 734.27
@@ -516,7 +523,7 @@ RS 734.27
 
 734.1
 
-Energie
+Installations électriques
 
 2 Si, en raison des caractéristiques des installations à courant faible (dimension, vue
 
@@ -558,22 +565,20 @@ Art. 14
 Principe
 
 Sauf dispositions contraires de la présente section, l’ordonnance du 19 décembre
-198331 sur la prévention des accidents et des maladies professionnelles est applicable.
+198332 sur la prévention des accidents et des maladies professionnelles est applicable.
 Art. 15
 
 Protection contre le contact corporel
 
 Si les installations à courant faible et les équipements électriques qui y sont raccordés sont accessibles au public ou à des personnes non instruites des dangers auxquels elles s’exposent, les exploitants veillent à ce que nul ne puisse toucher les éléments sous tension, même par inadvertance, que ce soit directement ou indirectement (p. ex. avec des outils, des engins d’usage courant, etc.).
 
-31
+32
 
 8
 
 RS 832.30
 
-734.1
-
-Courant faible
+O sur le courant faible
 
 Section 4
 
@@ -582,6 +587,8 @@ Prise de terre et liaison équipotentielle
 Art. 16
 
 Exigences d’ordre électrique
+
+734.1
 
 La mise à la terre doit être établie de manière que les courants dangereux soient
 écoulés de façon sûre et que les tensions de contact, de pas et d’induction dangereuses soient évitées.
@@ -637,14 +644,14 @@ Elles seront reliées au conducteur d’équipotentialité.
 
 734.1
 
-Energie
+Installations électriques
 
 2 A défaut d’électrodes de terre au sens de l’al. 1, on utilisera un ruban ou un fil rond
 
 d’une longueur de 10 à 15 m. Il devra être enfoui, tendu, à une profondeur d’au
 moins 70 cm et, si possible, dans un sol constamment humide, et être relié au conducteur d’équipotentialité. Au surplus, les recommandations de l’ASE concernant
-les installations de protection contre la foudre32 sont applicables.
-3 ...33
+les installations de protection contre la foudre33 sont applicables.
+3 ...34
 
 Art. 20
 
@@ -664,7 +671,7 @@ ment.
 rieure de protection des bâtiments contre la foudre. Elle peut cependant être reliée à
 des conducteurs (p. ex. des conduites d’eau ou de chauffage central), si ceux-ci sont
 branchés sur le conducteur d’équipotentialité du bâtiment.
-Art. 2134
+Art. 2135
 
 Section 5
 
@@ -680,9 +687,9 @@ faible, les nettoyer et les contrôler périodiquement ou faire faire ces travau
 tiers.
 2 Il contrôlera en particulier:
 
-32
 33
 34
+35
 
 10
 
@@ -706,17 +713,17 @@ ainsi que leur tenue à jour.
 
 Remises sur demande par l’Association suisse des électriciens (ASE), Luppmenstrasse 1,
 8320 Fehraltorf, www.electrosuisse.ch.
-Abrogé par le ch. I de l’O du 8 déc. 1997 (RO 1998 54).
-Abrogé par le ch. I de l’O du 8 déc. 1997 (RO 1998 54).
+Abrogé par le ch. I de l’O du 8 déc. 1997, avec effet au 1er janv. 1998 (RO 1998 54).
+Abrogé par le ch. I de l’O du 8 déc. 1997, avec effet au 1er janv. 1998 (RO 1998 54).
+
+O sur le courant faible
 
 734.1
-
-Courant faible
 
 3 Il supprimera les dommages et défauts en fonction des exigences de la situation.
 S’il y a un danger imminent d’accident, il prendra des mesures immédiates.
 
-Art. 22a35
+Art. 22a36
 
 Vérification
 
@@ -768,7 +775,18 @@ délais dont il dispose.
 
 présentés sur demande à l’organe de contrôle.
 
-Section 636
+36
+
+Introduit par le ch. I de l’O du 8 déc. 1997, en vigueur depuis le 1er janv. 1998
+(RO 1998 54).
+
+11
+
+734.1
+
+Installations électriques
+
+Section 637
 
 Emoluments
 
@@ -776,25 +794,12 @@ Art. 24a
 1 Les organes de contrôle prélèvent des émoluments pour l’approbation des installa-
 
 tions à courant faible ainsi que pour les activités liées à la vérification de telles installations.
-
-35
-36
-
-Introduit par le ch. I de l’O du 8 déc. 1997 (RO 1998 54).
-Introduite par le ch. I de l’O du 8 déc. 1997 (RO 1998 54).
-
-11
-
-734.1
-
-Energie
-
 2 Les émoluments sont fixés selon les dispositions de la section 2 de l’ordonnance du
 
-7 décembre 199237 sur l’Inspection fédérale des installations à courant fort et selon
-l’ordonnance du 1er juillet 198738 sur les émoluments de l’OFT.
+7 décembre 199238 sur l’Inspection fédérale des installations à courant fort et selon
+l’ordonnance du 1er juillet 198739 sur les émoluments de l’OFT.
 
-Section 739
+Section 740
 
 Dispositions finales
 
@@ -805,12 +810,11 @@ Abrogation du droit en vigueur
 Sont abrogées:
 a.
 
-l’ordonnance du 5 avril 197840 sur le courant faible;
+l’ordonnance du 5 avril 1978 sur le courant faible41;
 
 b.
 
-l’ordonnance du 1er mai 197941 sur la protection contre les perturbations
-électromagnétiques.
+l’ordonnance du 1er mai 1979 sur la protection contre les perturbations électromagnétiques42.
 
 Art. 26
 
@@ -818,18 +822,21 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er juin 1994.
 
-Dispositions finales de la modification du 8 décembre 199742
+Dispositions finales de la modification du 8 décembre 199743
 
 37
 38
-
 39
+
 40
 41
 42
+43
 
 12
 
+Introduite par le ch. I de l’O du 8 déc. 1997, en vigueur depuis le 1er janv. 1998
+(RO 1998 54).
 RS 734.24
 [RO 1987 1052, 1992 573 art. 25 al. 3, 1993 1375 art. 7 2599, 1996 146 ch. I 3 470
 art. 55 al. 3. RO 1999 754 annexe ch. 1]. Voir actuellement l’O du 25 nov. 1998
