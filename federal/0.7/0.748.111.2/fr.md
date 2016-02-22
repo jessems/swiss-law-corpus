@@ -4,8 +4,8 @@ sr: "0.748.111.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/63/1408_1408_1412"
 title: "Accord du 7 décembre 1944 relatif au transit des services aériens internationaux"
 lang: "fr"
-version: "2013-08-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/63/1408_1408_1412/20130813/fr/pdf-a/fedlex-data-admin-ch-eli-cc-63-1408_1408_1412-20130813-fr-pdf-a.pdf"
+version: "2016-02-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/63/1408_1408_1412/20160223/fr/pdf-a/fedlex-data-admin-ch-eli-cc-63-1408_1408_1412-20160223-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,11 +19,13 @@ Conclu à Chicago le 7 décembre 1944
 Signé et accepté par la Suisse le 6 juillet 1945
 Entré en vigueur pour la Suisse le 6 juillet 1945
 
-(Etat le 13 août 2013)
+(Etat le 23 février 2016)
 
 Les Etats qui, étant membres de l’Organisation Internationale de l’Aviation Civile,
-signent et acceptent le présent Accord sur le Transit des Services Aériens Internationaux
+signent et acceptent le présent Accord sur le Transit des Services Aériens
+Internationaux
 sont convenus de ce qui suit:
+
 Art. I
 Section 1
 Chaque Etat Contractant accorde aux autres Etats Contractants les libertés de l’air
@@ -42,10 +44,9 @@ Section 3
 Un Etat Contractant qui accorde aux entreprises de transports aériens d’un autre Etat
 Contractant le privilège de faire escale pour des raisons non commerciales pourra
 exiger que ces entreprises offrent un service commercial raisonnable aux points auxquels ces escales sont effectuées.
-
-RO 13 651
+RS 13 651
 1
-Traduction du texte original anglais.
+Texte original anglais.
 2
 RS 0.748.0
 
@@ -157,7 +158,7 @@ De telles traductions faisant également foi n’ont jamais été ouvertes à la
 
 Transit des services aériens internationaux
 
-Champ d’application le 13 août 20134
+Champ d’application le 23 février 20164
 Etats parties
 
 Ratification
@@ -182,7 +183,6 @@ Bangladesh
 Barbade
 Belgique
 Bénin
-Bhoutan
 Bolivie
 Bosnie et Herzégovine
 Brunéi
@@ -195,6 +195,7 @@ Chine*
 Hong Kong a
 Macao b
 Chypre
+Congo (Brazzaville)
 Corée (Nord)
 Corée (Sud)
 Costa Rica
@@ -220,7 +221,6 @@ Danemark
 10 juillet
 19 juillet
 23 avril
-17 mai
 4 avril
 3 mars
 4 décembre
@@ -247,7 +247,6 @@ Danemark
 1970
 1945
 1963
-1989 A
 1947
 1995 S
 1984 S
@@ -274,7 +273,6 @@ Danemark
 10 juillet
 19 juillet
 23 avril
-16 juin
 4 avril
 6 mars
 1er janvier
@@ -301,7 +299,6 @@ Danemark
 1970
 1945
 1963
-1989
 1947
 1992
 1984
@@ -314,6 +311,7 @@ Danemark
 3 juin
 6 octobre
 12 octobre
+26 août
 8 février
 22 juin
 1er mai
@@ -325,6 +323,7 @@ Danemark
 1997
 1999
 1961
+2013
 1995 A
 1960
 1958
@@ -336,6 +335,7 @@ Danemark
 1er juillet
 20 décembre
 12 octobre
+26 août
 8 février
 22 juin
 1er mai
@@ -347,6 +347,7 @@ Danemark
 1997
 1999
 1961
+2013
 1995
 1960
 1958
@@ -360,7 +361,7 @@ Danemark
 Entrée en vigueur
 
 1972 874, 1976 660, 1981 1576, 1985 695, 1988 124 783, 1990 1568, 2005 1319,
-2008 103 et 2013 2719.
+2008 103, 2013 2719, 2016 737.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
@@ -925,6 +926,6 @@ A partir du 1er juillet 1997, Hong Kong est devenue une Région administrative s
 (RAS) de la République populaire de Chine. En vertu de la déclaration chinoise du
 3 juin 1997, la Convention est également applicable à la RAS Hong Kong à partir du
 1er juillet 1997.
-A partir du 20 déc. 1999, Macao est devenue une Région administrative spéciale (RAS)
-de la République populaire de Chine. En vertu de la déclaration chinoise du 6 oct. 1999,
-la Convention est également applicable à la RAS Macao à partir du 20 déc. 1999.
+A partir du 20 déc. 1999, Macao est devenue une Région administrative spéciale (RAS) de
+la République populaire de Chine. En vertu de la déclaration chinoise du 6 oct. 1999, la
+Convention est également applicable à la RAS Macao à partir du 20 déc. 1999.

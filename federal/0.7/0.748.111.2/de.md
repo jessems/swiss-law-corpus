@@ -4,8 +4,8 @@ sr: "0.748.111.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/63/1408_1408_1412"
 title: "Vereinbarung vom 7. Dezember 1944 über den Transit internationaler Luftverkehrslinien"
 lang: "de"
-version: "2013-08-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/63/1408_1408_1412/20130813/de/pdf-a/fedlex-data-admin-ch-eli-cc-63-1408_1408_1412-20130813-de-pdf-a.pdf"
+version: "2016-02-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/63/1408_1408_1412/20160223/de/pdf-a/fedlex-data-admin-ch-eli-cc-63-1408_1408_1412-20160223-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,11 +19,12 @@ Abgeschlossen in Chicago am 7. Dezember 1944
 Unterzeichnet und angenommen von der Schweiz am 6. Juli 1945
 In Kraft getreten für die Schweiz am 6. Juli 1945
 
-(Stand am 13. August 2013)
+(Stand am 23. Februar 2016)
 
 Die Staaten, welche als Mitglieder der Internationalen Zivilluftfahrtsorganisation
 diese Vereinbarung über den Transit internationaler Luftverkehrslinien
 unterzeichnen und annehmen, erklären:
+
 Art. I
 1. Abschnitt
 Jeder Vertragsstaat gewährt den andern Vertragsstaaten die folgenden Luftfreiheiten
@@ -46,8 +47,7 @@ seinem Inkrafttreten, mit den Bestimmungen des Abkommens über die international
 3. Abschnitt
 Ein Vertragsstaat, welcher den Luftverkehrsunternehmungen eines andern Vertragsstaates das Vorrecht zu nichtkommerziellen Landungen gewährt, kann verlangen,
 dass diese Unternehmungen einen vernünftigen kommerziellen Dienst an den Punkten zur Verfügung stellen, an denen solche Landungen erfolgen.
-Eine solche Forderung soll keine unterschiedliche Behandlung zwischen den die
-gleiche Strecke befliegenden Unternehmungen bewirken, soll der Kapazität der
+
 BS 13 649
 1
 Übersetzung aus dem englischen Originaltext.
@@ -60,6 +60,8 @@ Siehe SR 0.748.0
 
 Luftfahrt
 
+Eine solche Forderung soll keine unterschiedliche Behandlung zwischen den die
+gleiche Strecke befliegenden Unternehmungen bewirken, soll der Kapazität der
 Luftfahrzeuge Rechnung tragen und soll in solcher Weise gestellt werden, dass der
 gewöhnliche Betrieb der betreffenden internationalen Luftverkehrslinien oder die
 Rechte und Pflichten der andern Vertragsstaaten nicht beeinträchtigt werden.
@@ -97,14 +99,14 @@ Wenn hierauf einer der betreffenden Vertragsstaaten es nach Dafürhalten des Rat
 ohne vernünftigen Grund unterlassen sollte, die gebotenen Massnahmen zu treffen,
 so kann der Rat der Versammlung der vorgenannten Organisation empfehlen, dass
 dieser Vertragsstaat in seinen durch diese Vereinbarung erhaltenen Rechten und
-Vorrechten eingestellt werde, bis er solche Massnahmen getroffen haben wird. Die
-Versammlung kann mit Zweidrittelsmehrheit die Einstellung dieses Vertragsstaates
 2
 
-Transit internationaler Luftverkehrslinien
+Transit internationaler Luftverkehrslinien. Vereinb.
 
 0.748.111.2
 
+Vorrechten eingestellt werde, bis er solche Massnahmen getroffen haben wird. Die
+Versammlung kann mit Zweidrittelsmehrheit die Einstellung dieses Vertragsstaates
 für die Zeitspanne beschliessen, die ihr richtig erscheint, oder bis zum Zeitpunkt, in
 dem der Rat feststellt, dass die betreffenden Massnahmen durch diesen Staat getroffen worden sind.
 2. Abschnitt
@@ -136,14 +138,13 @@ Staaten von Amerika zu dem frühest möglichen Zeitpunkt durch jede der Regierun
 werden soll, ob die Unterschrift in deren Namen eine Annahme der Vereinbarung
 durch diese Regierung und eine bindende Verpflichtung begründe.
 Jeder Mitgliedstaat der Internationalen Zivilluftfahrtsorganisation kann die vorliegende Vereinbarung als eine bindende Verpflichtung annehmen durch Mitteilung
-ihrer Annahme an die Regierung der Vereinigten Staaten, und diese Annahme soll
-
 3
 
 0.748.111.2
 
 Luftfahrt
 
+ihrer Annahme an die Regierung der Vereinigten Staaten, und diese Annahme soll
 rechtswirksam werden auf den Zeitpunkt des Empfangs dieser Mitteilung durch die
 vorgenannte Regierung.
 Diese Vereinbarung soll zwischen den Vertragsstaaten mit ihrer Annahme durch
@@ -170,11 +171,11 @@ oder sie annehmen, zu übermitteln.
 
 Solche in gleicher Weise gültige Übersetzungen wurden nie aufgelegt.
 
+Transit internationaler Luftverkehrslinien. Vereinb.
+
 0.748.111.2
 
-Transit internationaler Luftverkehrslinien
-
-Geltungsbereich am 13. August 20134
+Geltungsbereich am 23. Februar 20164
 Vertragsstaaten
 
 Ratifikation
@@ -199,7 +200,6 @@ Bangladesch
 Barbados
 Belgien
 Benin
-Bhutan
 Bolivien
 Bosnien und Herzegowina
 Brunei
@@ -221,6 +221,7 @@ Estland
 Fidschi
 Finnland
 Frankreich
+Gabun
 
 17. Mai
 1945
@@ -230,7 +231,7 @@ Frankreich
 1997 B
 16. April
 1964
-16. November 1988
+16. November 1988 N
 4. Juni
 1946
 29. Mai
@@ -242,7 +243,7 @@ Frankreich
 28. August
 1945
 27. Mai
-1975 B
+1975 N
 12. Oktober
 1971
 9. Februar
@@ -253,8 +254,6 @@ Frankreich
 1945
 23. April
 1963
-17. Mai
-1989 B
 4. April
 1947
 3. März
@@ -296,8 +295,6 @@ Frankreich
 1945
 23. April
 1963
-16. Juni
-1989
 4. April
 1947
 6. März
@@ -336,6 +333,8 @@ Frankreich
 1957
 24. Juni
 1948
+15. Januar
+1970
 
 1. Juli
 1997
@@ -361,12 +360,14 @@ Frankreich
 1957
 24. Juni
 1948
+15. Januar
+1970
 
 4
 
 AS 1972 862, 1976 660, 1981 1576, 1985 695, 1988 124 783, 1990 1568, 2005 1319,
-2008 103 und 2013 2719. Eine aktualisierte Fassung des Geltungsbereiches findet sich
-auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
+2008 103, 2013 2719 und 2016 737. Eine aktualisierte Fassung des Geltungsbereiches
+findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 5
 
@@ -382,7 +383,6 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
-Gabun
 Georgien
 Griechenland
 Guatemala
@@ -402,6 +402,7 @@ Jordanien
 Kamerun
 Kasachstan
 Katar
+Kongo (Brazzaville)
 Korea (Nord-)
 Korea (Süd-)
 Kroatien
@@ -425,9 +426,8 @@ Mexiko
 Moldau
 Monaco
 Mongolei
+Montenegro
 
-15. Januar
-1970
 8. Oktober
 2003
 21. September 1945
@@ -462,6 +462,8 @@ Mongolei
 2007 B
 25. Juni
 2008
+26. August
+2013
 8. Februar
 1995 B
 22. Juni
@@ -505,9 +507,9 @@ Mongolei
 1996 B
 15. April
 2004
+5. Oktober
+2007 B
 
-15. Januar
-1970
 8. Oktober 2003
 21. September 1945
 28. April
@@ -539,6 +541,8 @@ Mongolei
 2007
 25. Juni
 2008
+26. August
+2013
 8. Februar
 1995
 22. Juni
@@ -580,12 +584,13 @@ Mongolei
 1996
 15. April
 2004
+5. Oktober 2007
 
 6
 
-0.748.111.2
+Transit internationaler Luftverkehrslinien. Vereinb.
 
-Transit internationaler Luftverkehrslinien
+0.748.111.2
 
 Vertragsstaaten
 
@@ -595,7 +600,6 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
-Montenegro
 Nauru
 Nepal
 Neuseeland
@@ -638,9 +642,9 @@ Togo
 Trinidad und Tobago
 Tschechische Republik
 Tunesien
+Türkei
+Ukraine
 
-5. Oktober
-2007 B
 25. August
 1975 B
 23. November 1965
@@ -714,8 +718,11 @@ Tunesien
 13. Dezember 1994 N
 26. April
 1962
+6. Juni
+1945
+14. August
+1997 B
 
-5. Oktober 2007
 24. September 1975
 23. November 1965
 19. April
@@ -788,7 +795,10 @@ Tunesien
 1993
 26. April
 1962
-
+6. Juni
+1945
+14. August
+1997
 7
 
 0.748.111.2
@@ -801,8 +811,6 @@ Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
 
-Türkei
-Ukraine
 Ungarn
 Usbekistan
 Vanuatu
@@ -812,8 +820,6 @@ Vereinigte Staaten*
 Vereinigtes Königreich*
 Zypern
 
-6. Juni
-14. August
 15. Januar
 17. Februar
 14. Januar
@@ -833,8 +839,6 @@ b
 
 Inkrafttreten
 
-1945
-1997 B
 1973 B
 1997 B
 1988
@@ -844,8 +848,6 @@ Inkrafttreten
 1945
 1961
 
-6. Juni
-14. August
 15. Januar
 17. Februar
 14. Januar
@@ -855,8 +857,6 @@ Inkrafttreten
 31. März
 12. Oktober
 
-1945
-1997
 1973
 1997
 1988
@@ -867,15 +867,12 @@ Inkrafttreten
 1961
 
 Vorbehalte und Erklärungen.
-Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die englischen
-Texte können auf der Internetseite der Vereinigten Staaten von Amerika, Depositar für
-dieses Übereink.: www.state.gov/documents/organization/22698.rtf eingesehen oder bei
-der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die englischen Texte können auf der Internetseite der Vereinigten Staaten von Amerika, Depositar für dieses
+Übereink.: www.state.gov/documents/organization/22698.rtf eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
 Vom 31. Mai 1945 bis zum 30. Juni 1997 war das Übereink. auf Grund einer
 Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar. Seit dem
 1. Juli 1997 bildet Hongkong eine besondere Verwaltungsregion (SAR) der
-Volksrepublik China. Auf Grund der chinesischen Erklärung vom 3. Juni 1997 ist das
-Übereink. seit dem 1. Juli 1997 auch in der SAR Hongkong anwendbar.
+Volksrepublik China. Auf Grund der chinesischen Erklärung vom 3. Juni 1997 ist das Übereink. seit dem 1. Juli 1997 auch in der SAR Hongkong anwendbar.
 Vom 1. Sept. 1959 bis zum 19. Dez. 1999 war das Übereink. auf Grund einer
 Ausdehnungserklärung Portugals in Macau anwendbar. Seit dem 20. Dez. 1999 bildet
 Macau eine besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund der
