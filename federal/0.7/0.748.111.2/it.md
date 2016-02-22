@@ -4,8 +4,8 @@ sr: "0.748.111.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/63/1408_1408_1412"
 title: "Accordo del 7 dicembre 1944 concernente il transito dei servizi aerei internazionali"
 lang: "it"
-version: "2013-08-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/63/1408_1408_1412/20130813/it/pdf-a/fedlex-data-admin-ch-eli-cc-63-1408_1408_1412-20130813-it-pdf-a.pdf"
+version: "2016-02-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/63/1408_1408_1412/20160223/it/pdf-a/fedlex-data-admin-ch-eli-cc-63-1408_1408_1412-20160223-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,11 +20,13 @@ Conchiuso a Chicago il 7 dicembre 1944
 Firmato e accettato dalla Svizzera il 6 luglio 1945
 Entrato in vigore per la Svizzera il 6 luglio 1945
 
-(Stato 13 agosto 2013)
+(Stato 23 febbraio 2016)
 
 Gli Stati che, in quanto membri dell’Organizzazione internazionale dell’aviazione
-civile, firmano ed accettano il presente Accordo sul transito dei servizi aerei internazionali,
+civile, firmano ed accettano il presente Accordo sul transito dei servizi aerei
+internazionali,
 hanno convenuto quanto segue:
+
 Art. I.
 Sezione 1.
 Ogni Stato contraente concede agli altri Stati contraenti le seguenti libertà di sorvolo, per quanto concerne i servizi aerei internazionali regolari:
@@ -50,7 +52,6 @@ Uno Stato contraente che concede alle imprese di trasporti aerei di un altro Sta
 contraente il privilegio di fare scalo per ragioni non commerciali, potrà esigere che
 dette imprese offrano un servizio commerciale conveniente nei punti in cui sono fatti
 detti scali.
-
 CS 13 601
 1
 Dal tetso originale inglese.
@@ -59,7 +60,7 @@ Dal tetso originale inglese.
 
 0.748.111.2
 
-Aviazione civile internazionale
+Aviazione
 
 Tale esigenza non comporterà distinzione alcuna tra le imprese di trasporto aeree
 esercitate sulla stessa linea; essa terrà conto della capacità degli aeromobili e dovrà
@@ -104,7 +105,7 @@ provvedimenti correttivi sono stati presi da detto Stato.
 
 2
 
-Aviazione civile internazionale
+Tansito dei servizi aerei internazionali. Acc.
 
 0.748.111.2
 
@@ -147,7 +148,7 @@ che notificherà la sua accettazione al Governo degli Stati Uniti, a contare dal
 
 0.748.111.2
 
-Aviazione civile internazionale
+Aviazione
 
 del ricevimento di detta accettazione da parte di quest’ultimo Governo. Il Governo
 degli Stati Uniti parteciperà a tutti gli Stati che avranno firmato o accettato il presente Accordo, la data di ogni altra accettazione e la data alla quale l’Accordo entrerà in
@@ -170,9 +171,9 @@ Tali traduzioni, che fanno parimente fede, non sono mai state aperte alle firme.
 
 0.748.111.2
 
-Aviazione civile internazionale
+Tansito dei servizi aerei internazionali. Acc.
 
-Campo d’applicazione il 13 agosto 20133
+Campo d’applicazione il 23 febbraio 20163
 Stati partecipanti
 
 Ratifica
@@ -195,7 +196,6 @@ Bangladesh
 Barbados
 Belgio
 Benin
-Bhutan
 Bolivia
 Bosnia ed Erzegovina
 Brunei
@@ -209,6 +209,7 @@ Cina*
 Hong Konga
 Macaob
 Cipro
+Congo (Brazzaville)
 Corea (Nord)
 Corea (Sud)
 Costa Rica
@@ -233,7 +234,6 @@ Ecuador
 10 luglio
 19 luglio
 23 aprile
-17 maggio
 4 aprile
 3 marzo
 4 dicembre
@@ -253,13 +253,12 @@ Ecuador
 1945
 1958
 2000 A
-1975 A
+1975 S
 1971
 1979
 1970
 1945
 1963
-1989 A
 1947
 1995 S
 1984 S
@@ -285,7 +284,6 @@ Ecuador
 10 luglio
 19 luglio
 23 aprile
-16 giugno
 4 aprile
 6 marzo
 1° gennaio
@@ -311,7 +309,6 @@ Ecuador
 1970
 1945
 1963
-1989
 1947
 1992
 1984
@@ -325,6 +322,7 @@ Ecuador
 3 giugno
 6 ottobre
 12 ottobre
+26 agosto
 8 febbraio
 22 giugno
 1° maggio
@@ -337,6 +335,7 @@ Ecuador
 1997
 1999
 1961
+2013
 1995 A
 1960
 1958
@@ -349,6 +348,7 @@ Ecuador
 1° luglio
 20 dicembre
 12 ottobre
+26 agosto
 8 febbraio
 22 giugno
 1° maggio
@@ -361,6 +361,7 @@ Ecuador
 1997
 1999
 1961
+2013
 1995
 1960
 1958
@@ -375,15 +376,15 @@ Ecuador
 Entrata in vigore
 
 RU 1972 793, 1976 660, 1981 1576, 1985 695, 1988 124 783, 1990 1568, 2005 1319,
-2008 103 e 2013 2719.
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet
-del DFAE (www.dfae.admin.ch/trattati).
+2008 103, 2013 2719 e 2016 737.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (www.dfae.admin.ch/trattati).
 
 5
 
 0.748.111.2
 
-Aviazione civile internazionale
+Aviazione
 
 Stati partecipanti
 
@@ -623,7 +624,7 @@ Entrata in vigore
 
 0.748.111.2
 
-Aviazione civile internazionale
+Tansito dei servizi aerei internazionali. Acc.
 
 Stati partecipanti
 
@@ -862,7 +863,7 @@ Entrata in vigore
 
 0.748.111.2
 
-Aviazione civile internazionale
+Aviazione
 
 Stati partecipanti
 
@@ -890,8 +891,6 @@ Zimbabwe
 28 marzo
 13 ottobre
 29 febbraio
-
-*
 
 Entrata in vigore
 
@@ -925,19 +924,16 @@ Entrata in vigore
 1965
 2008
 
-Riserve e dichiarazioni.
-Le riserve, dichiarazioni e obiezioni non sono pubblicate nella RU. I testi inglesi possono
-essere consultati sul sito internet degli Stati Uniti d’America, depositario per questa Convenzione: www.state.gov/documents/organization/22698.rtf oppure ottenuti presso la
-Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003
-Berna.
+* Riserve e dichiarazioni.
+Le riserve e le dichiarazioni non sono pubblicate nella RU. I testi inglesi possono essere
+consultati sul sito internet degli Stati Uniti d’America, depositario per questa Convenzione:
+www.state.gov/documents/organization/22698.rtf oppure ottenuti presso la Direzione del
+diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
 a Dal 31 mag. 1945 al 30 giu. 1997 la Conv. era applicabile a Hong Kong in base a una
 dichiarazione d’estensione territoriale del Regno Unito. Il 1° lug. 1997 Hong Kong è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù
 della dichiarazione cinese del 3 giu. 1997 la Conv. è applicabile dal 1° lug. 1997 anche alla
 RAS Hong Kong.
-b Dal 1° set. 1959 al 19 dic. 1999 la Conv. era applicabile a Macao in base a una dichiarazione
-d’estensione territoriale del Portogallo. Il 20 dic. 1999 Macao è diventata una Regione
-amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della
-dichiarazione cinese del 6 ott. 1999 la Conv. è applicabile dal 20 dic. 1999 anche alla RAS
-Macao.
+b Dal 1° set. 1959 al 19 dic. 1999 la Conv. era applicabile a Macao in base a una dichiarazione d’estensione territoriale del Portogallo. Il 20 dic. 1999 Macao è diventata una Regione
+amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della dichiarazione cinese del 6 ott. 1999 la Conv. è applicabile dal 20 dic. 1999 anche alla RAS Macao.
 
 8
