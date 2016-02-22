@@ -4,8 +4,8 @@ sr: "734.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1994/1185_1185_1185"
 title: "Ordinanza del 30 marzo 1994 concernente gli impianti elettrici a corrente debole (Ordinanza sulla corrente debole)"
 lang: "it"
-version: "2012-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1185_1185_1185/20120701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1994-1185_1185_1185-20120701-it-pdf-a.pdf"
+version: "2016-02-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1185_1185_1185/20160223/it/pdf-a/fedlex-data-admin-ch-eli-cc-1994-1185_1185_1185-20160223-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ concernente gli impianti elettrici a corrente debole
 734.1
 
 (Ordinanza sulla corrente debole)
-del 30 marzo 1994 (Stato 1° luglio 2012)
+del 30 marzo 1994 (Stato 23 febbraio 2016)
 
 Il Consiglio federale svizzero,
 visto l’articolo 3 della legge del 24 giugno 19021 concernente gli impianti elettrici
@@ -64,26 +64,28 @@ zioni5 (Dipartimento) o, in casi di minore importanza, l’istanza di controllo 
 LIE) può, su richiesta motivata, autorizzare deroghe a singole disposizioni della
 presente ordinanza, che possono essere osservate solo con grande difficoltà oppure
 ostacolano lo sviluppo tecnico o la protezione dell’ambiente.
+
 RU 1994 1185
 1
 RS 734.0
 2
-Nuovo testo giusta il n. I dell’O dell’8 dic. 1997 (RU 1998 54).
+Nuovo testo giusta il n. I dell’O dell’8 dic. 1997, in vigore dal 1° gen. 1998 (RU 1998 54).
 3
 RS 742.141.1
 4
 Introdotto dal n. I dell’O dell’8 dic. 1997 (RU 1998 54). Nuovo testo giusta il n. II 1
-dell'annesso 2 all'O del 16 nov. 2011, in vigore dal 1° lug. 2012 (RU 2011 6233).
+dell’annesso 2 all’O del 16 nov. 2011, in vigore dal 1° lug. 2012 (RU 2011 6233).
 5
 La designazione dell’unità amministrativa è stata adattata in applicazione
-dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1).
+dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RU 2004 4937).
 
 1
 
 734.1
-Art. 2
 
-Energia
+Installazioni elettriche
+
+Art. 2
 
 Altre prescrizioni
 
@@ -106,33 +108,11 @@ tensione (OIBT);
 
 e.
 
-Art. 3
+Art. 313
 
 Definizioni
 
-1 Messa a terra d’impianto: la messa a terra di un impianto ad alta tensione.
-2 Detentore d’impianto: il detentore responsabile (proprietario, affittuario, locatario
-ecc.) di un impianto elettrico.
-3 Messa a terra d’esercizio: la messa a terra necessaria per l’esercizio di un impianto
-
-elettrico a corrente debole.
-4 Corto circuito verso terra: collegamento, dovuto a un difetto o a un arco, fra una
-
-parte d’impianto attiva del circuito elettrico d’esercizio e la terra o una parte messa a
-terra.
-5 Messa a terra: l’insieme degli elettrodi di terra e delle linee di messa a terra collegati tra di loro, comprese le condutture metalliche dell’acqua, le armature di fondazioni, le guaine metalliche di cavi, i conduttori di terra e altre condutture metalliche.
-6 Linea di messa a terra: la linea che stabilisce il collegamento diretto o indiretto tra
-
-le parti degli impianti da mettere a terra e gli elettrodi di terra.
-7 Impianto ad alta tensione: impianto elettrico la cui tensione nominale è superiore a
-
-1000 V tensione alternata o a 1500 V tensione continua.
-8 Zona d’alta tensione: la zona costituita dalla zona dell’officina e dalla zona di tran-
-
-sizione.
-9 Impianto a bassa tensione: impianto elettrico la cui tensione nominale non supera i
-
-1000 V tensione alternata o i 1500 V tensione continua.
+Le definizioni contenute nella presente ordinanza significano:
 
 6
 7
@@ -142,33 +122,77 @@ sizione.
 11
 12
 
+13
+
 2
+
+1.
+
+Messa a terra d’impianto: la messa a terra di un impianto ad alta tensione.
+
+2.
+
+Detentore d’impianto: il detentore responsabile (proprietario, affittuario, locatario ecc.) di un impianto elettrico.
+
+3.
+
+Messa a terra d’esercizio: la messa a terra necessaria per l’esercizio di un
+impianto elettrico a corrente debole.
+
+4.
+
+Terra di riferimento: parte del terreno situata a distanza tale della zona di influenza degli elettrodi di terra che tra due punti qualsiasi non possano prodursi tensioni significative dovute alle correnti di terra.
+
+5.
+
+Corto circuito verso terra: collegamento, dovuto a un difetto o a un arco, fra
+una parte d’impianto attiva del circuito elettrico d’esercizio e la terra o una
+parte messa a terra.
+
+6.
+
+Messa a terra: l’insieme degli elettrodi di terra e delle linee di messa a terra
+collegati tra di loro, comprese le condutture metalliche dell’acqua, le armature di fondazioni, le guaine metalliche di cavi, i conduttori di terra e altre condutture metalliche.
+
+7.
+
+Linea di messa a terra: la linea che stabilisce il collegamento diretto o indiretto tra le parti degli impianti da mettere a terra e gli elettrodi di terra.
+
+8.
+
+Impianto ad alta tensione: impianto elettrico la cui tensione nominale è
+superiore a 1000 V tensione alternata o a 1500 V tensione continua.
 
 RS 734.2
 RS 734.31
-Nuovo testo giusta il n. II 1 dell'annesso 2 all'O del 16 nov. 2011, in vigore dal
+Nuovo testo giusta il n. II 1 dell’annesso 2 all’O del 16 nov. 2011, in vigore dal
 1° lug. 2012 (RU 2011 6233).
 RS 742.141.1
 Nuovo testo giusta il n. 2 dell’all. all’O del 9 apr. 1997 sui prodotti elettrici a bassa
-tensione (RU 1997 1016).
+tensione, in vigore dal 1° mag. 1997 (RU 1997 1016).
 RS 734.26
 [RU 1989 1834, 1992 2499 art. 15 n. 1, 1997 1008 all. n.3, 1998 54 all. n. 4,
 1999 704 n. II 20, 2000 762 n. I 4. RU 2002 128 art. 43]. Vedi ora l’O del 7 nov. 2001
 concernente gli impianti elettrici a bassa tensione (RS 734.27).
+Correzione del 23 feb. 2016 (RU 2016 625).
+
+O sulla corrente debole
+
+9.
 
 734.1
 
-Corrente debole
+Zona d’alta tensione: la zona costituita dalla zona dell’officina e dalla zona
+di transizione.
 
-10 Impianto elettrico a corrente debole: impianto elettrico che, secondo l’articolo 2
-
-capoverso 1 della LIE, normalmente non produce correnti pericolose per le persone o
-per le cose. I cavi a fibre ottiche con guaine conduttrici di elettricità sono considerati
-impianti elettrici a corrente debole.13
-11 Impianto elettrico a corrente forte: impianto elettrico per la produzione, la trasformazione, la conversione, il trasporto, la distribuzione e l’utilizzazione dell’elettricità che, secondo l’articolo 2 capoverso 2 della LIE, è alimentato da correnti o nel
-quale si verificano, in caso di perturbazioni prevedibili, correnti che possono mettere
-in pericolo le persone o provocano danni alle cose.
-
+10. Impianto a bassa tensione: impianto elettrico la cui tensione nominale non
+supera i 1000 V tensione alternata o i 1500 V tensione continua.
+11. Impianto elettrico a corrente debole: impianto elettrico che, secondo l’articolo 2 capoverso 1 della LIE, normalmente non produce correnti pericolose
+per le persone o per le cose.
+12. Impianto elettrico a corrente forte: impianto elettrico per la produzione, la
+trasformazione, la conversione, il trasporto, la distribuzione e l’utilizzazione
+dell’elettricità che, secondo l’articolo 2 capoverso 2 della LIE, è alimentato
+da correnti o nel quale si verificano, in caso di perturbazioni prevedibili, correnti che possono mettere in pericolo le persone o provocano danni alle cose.
 Art. 4
 
 Sicurezza
@@ -201,10 +225,6 @@ richiede un onere eccessivo.
 3 Chi intende stabilire, esercitare o modificare impianti elettrici a corrente debole che
 
 potrebbero perturbare o mettere in pericolo altri impianti elettrici deve informare per
-tempo e per iscritto i detentori degli altri impianti, affinché possano essere adottate le
-misure di protezione necessarie.
-
-13
 14
 15
 16
@@ -212,21 +232,22 @@ misure di protezione necessarie.
 17
 18
 
-Nuovo testo giusta il n. I dell’O dell’8 dic. 1997 (RU 1998 54).
 Commissione elettrotecnica internazionale.
 Comitato europeo di normalizzazione elettrotecnica.
 L’elenco dei titoli delle norme e i relativi testi possono essere richiesti al Centro
 informativo svizzero per norme tecniche (switec), Bürglistrasse 29, 8400 Winterthur
 (www.snv.ch).
-Nuovo testo giusta il n. I dell’O dell’8 dic. 1997 (RU 1998 54).
-Nuovo testo giusta il n. I dell’O dell’8 dic. 1997 (RU 1998 54).
+Nuovo testo giusta il n. I dell’O dell’8 dic. 1997, in vigore dal 1° gen. 1998 (RU 1998 54).
+Nuovo testo giusta il n. I dell’O dell’8 dic. 1997, in vigore dal 1° gen. 1998 (RU 1998 54).
 
 3
 
 734.1
 
-Energia
+Installazioni elettriche
 
+tempo e per iscritto i detentori degli altri impianti, affinché possano essere adottate le
+misure di protezione necessarie.
 4 Se, nonostante l’osservanza delle regole riconosciute della tecnica, si verificano
 
 perturbazioni inammissibili che si possono eliminare solo con un onere elevato, gli
@@ -281,7 +302,6 @@ dell’ambiente e del paesaggio.
 devono osservare le regole della tecnica in particolare le raccomandazioni tecniche
 dell’Unione delle centrali svizzere di elettricità (UCS) sulla protezione delle acque
 durante la costruzione e l’esercizio di impianti elettrici23.
-
 19
 20
 
@@ -293,19 +313,19 @@ durante la costruzione e l’esercizio di impianti elettrici23.
 
 RS 734.5
 Introdotto dal n. 1 dell’all. all’O del 9 apr. 1997 sulla compatibilità elettromagnetica
-(RU 1997 1008). Nuovo testo giusta il n. II 2 dell'all. 3 all'O del 18 nov. 2009 sulla
+(RU 1997 1008). Nuovo testo giusta il n. II 2 dell’all. 3 all’O del 18 nov. 2009 sulla
 compatibilità elettromagnetica, in vigore dal 1° gen. 2010 (RU 2009 6243).
 Ottenibili presso: Associazione delle assicurazioni cantonali contro gli incendi,
 Bundesgasse 20, 3001 Berna (www.vkf.ch).
-Introdotto dal n. I dell’O dell’8 dic. 1997 (RU 1998 54).
+Introdotto dal n. I dell’O dell’8 dic. 1997, in vigore dal 1° gen. 1998 (RU 1998 54).
 Ottenibili presso: Unione delle centrali svizzere di elettricità (UCS), Hirschengraben 33,
 6002 Luzern (www.strom.ch).
 
-734.1
-
-Corrente debole
+O sulla corrente debole
 
 Art. 824
+
+734.1
 
 Piani generali e obbligo di informazione
 
@@ -366,12 +386,12 @@ procedura d’approvazione dei progetti d’impianti a corrente forte.
 26
 27
 
-Nuovo testo giusta il n. I dell’O dell’8 dic. 1997 (RU 1998 54). Vedi anche le disp. fin. di
-detta mod. alla fine del presente testo.
-Introdotto dal n. I dell’O dell’8 dic. 1997 (RU 1998 54). Vedi anche le disp. fin. di detta
-mod. alla fine del presente testo.
+Nuovo testo giusta il n. I dell’O dell’8 dic. 1997, in vigore dal 1° gen. 1998 (RU 1998 54).
+Vedi anche le disp. fin. di detta mod. alla fine del presente testo.
+Introdotto dal n. I dell’O dell’8 dic. 1997, in vigore dal 1° gen. 1998 (RU 1998 54). Vedi
+anche le disp. fin. di detta mod. alla fine del presente testo.
 Introdotta dall’art. 19 n. 1 dell’O del 2 feb. 2000 sulla procedura d’approvazione dei piani
-di impianti elettrici (RU 2000 734).
+di impianti elettrici, in vigore dal 1° mar. 2000 (RU 2000 734).
 [RU 1991 1476, 1992 2499 art. 15 n. 2, 1997 1016 all. n. 4, 1998 54 all. n. 3,
 1999 704 II 19 754 all. n. 2. RU 2000 734 art. 18]. Vedi ora l’O del 2 feb. 2000
 (RS 734.25).
@@ -380,7 +400,7 @@ di impianti elettrici (RU 2000 734).
 
 734.1
 
-Energia
+Installazioni elettriche
 
 3 I detentori di impianti a corrente forte sono obbligati a mettere gratuitamente a
 
@@ -451,11 +471,11 @@ batrici è di 60 V effettivi.
 
 RS 734.2
 
-734.1
-
-Corrente debole
+O sulla corrente debole
 
 Art. 11
+
+734.1
 
 Misure da adottare nella zona degli impianti a bassa tensione
 
@@ -511,13 +531,13 @@ rischi d’incendio siano nei limiti del possibile esclusi.
 [RU 1989 1834, 1992 2499 art. 15 n. 1, 1997 1008 all. n.3, 1998 54 all. n. 4,
 1999 704 n. II 20, 2000 762 n. I 4. RU 2002 128 art. 43]. Vedi ora l’O del 7 nov. 2001
 concernente gli impianti elettrici a bassa tensione (RS 734.27).
-Introdotto dal n. I dell’O dell’8 dic. 1997 (RU 1998 54).
+Introdotto dal n. I dell’O dell’8 dic. 1997, in vigore dal 1° gen. 1998 (RU 1998 54).
 
 7
 
 734.1
 
-Energia
+Installazioni elettriche
 
 Sezione 3: Prevenzione degli infortuni
 Art. 14
@@ -571,9 +591,9 @@ deve avere almeno una sezione di 6 mm2 di un conduttore di rame.
 
 RS 832.30
 
-734.1
+O sulla corrente debole
 
-Corrente debole
+734.1
 
 3 In caso di passaggio da linee aeree a cavi sotterranei si devono intercalare fra i
 
@@ -627,13 +647,13 @@ dell’acqua e del riscaldamento) se questi sono connessi al collegamento equipo
 
 Ottenibili presso: Associazione svizzera degli elettricisti (ASE), Hintere Bahnhofstrasse
 10, casella postale, 5001 Aarau (www.strom.ch).
-Abrogato dal n. I dell’O dell’8 dic. 1997 (RU 1998 54).
+Abrogato dal n. I dell’O dell’8 dic. 1997, con effetto dal 1° gen. 1998 (RU 1998 54).
 
 9
 
 734.1
 
-Energia
+Installazioni elettriche
 
 Art. 2134
 
@@ -711,12 +731,12 @@ gono conto delle condizioni esterne, del tipo d’impianto e della sollecitazion
 
 10
 
-Abrogato dal n. I dell’O dell’8 dic. 1997 (RU 1998 54).
-Introdotto dal n. I dell’O dell’8 dic. 1997 (RU 1998 54).
+Abrogato dal n. I dell’O dell’8 dic. 1997, con effetto dal 1° gen. 1998 (RU 1998 54).
+Introdotto dal n. I dell’O dell’8 dic. 1997, in vigore dal 1° gen. 1998 (RU 1998 54).
+
+O sulla corrente debole
 
 734.1
-
-Corrente debole
 
 2 I controlli non devono essere effettuati a intervalli di oltre 10 anni. Gli uffici di
 
@@ -769,7 +789,7 @@ b.
 
 l’ordinanza del 1° maggio 197941 relativa alla protezione contro le perturbazioni elettromagnetiche.
 
-Introdotta dal n. I dell’O dell’8 dic. 1997 (RU 1998 54).
+Introdotta dal n. I dell’O dell’8 dic. 1997, in vigore dal 1° gen. 1998 (RU 1998 54).
 RS 734.24
 [RU 1987 1052 1795, 1992 573 art. 25 cpv. 3, 1993 1375 art. 7 2599, 1996 146 I 3 470
 art. 55 cpv. 3. RU 1999 754 all. n. 1]. Vedi ora l’O del 25 nov. 1998 (RS 742.102).
@@ -782,7 +802,7 @@ Originaria Sezione 6.
 734.1
 Art. 26
 
-Energia
+Installazioni elettriche
 
 Entrata in vigore
 
