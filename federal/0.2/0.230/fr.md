@@ -4,8 +4,8 @@ sr: "0.230"
 eli: "https://fedlex.data.admin.ch/eli/cc/1970/602_603_603"
 title: "Convention du 14 juillet 1967 instituant l'Organisation Mondiale de la Propriété Intellectuelle"
 lang: "fr"
-version: "2012-03-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1970/602_603_603/20120305/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1970-602_603_603-20120305-fr-pdf-a.pdf"
+version: "2016-02-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1970/602_603_603/20160224/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1970-602_603_603-20160224-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,19 +21,20 @@ Approuvée par l’Assemblée fédérale le 2 décembre 19691
 Instrument de ratification déposé par la Suisse le 26 janvier 1970
 Entrée en vigueur pour la Suisse le 26 avril 1970
 
-(Etat le 5
+(Etat le 24
 
-mars 2012)
+février 2016)
 
 Les Parties contractantes,
-Animées du désir de contribuer à une meilleure compréhension et collaboration
-entre les Etats, pour leur profit mutuel et sur la base du respect de leur souveraineté
-et égalité,
-Désirant, afin d’encourager l’activité créatrice, promouvoir la protection de la propriété intellectuelle à travers le monde,
-Désirant moderniser et rendre plus efficace l’administration des Unions instituées
+animées du désir de contribuer à une meilleure compréhension et collaboration entre
+les Etats, pour leur profit mutuel et sur la base du respect de leur souveraineté et
+égalité,
+désirant, afin d’encourager l’activité créatrice, promouvoir la protection de la propriété intellectuelle à travers le monde,
+désirant moderniser et rendre plus efficace l’administration des Unions instituées
 dans les domaines de la protection de la propriété industrielle et de la protection des
 œuvres littéraires et artistiques, tout en respectant pleinement l’autonomie de chacune des Unions,
-Sont convenues de ce qui suit:
+sont convenues de ce qui suit:
+
 Art. 1
 
 Institution de l’Organisation
@@ -132,7 +133,7 @@ assure les services administratifs de l’Union de Paris, des Unions particuliè
 [RO 10 202, 16 586]
 RS 0.231.12/.15
 
-Organisation mondiale
+Organisation mondiale de la Propriété Intellectuelle. Conv.
 
 0.230
 
@@ -164,8 +165,7 @@ internationale de Justice6, ou
 
 ii)
 
-qu’il soit invité par l’Assemblée générale à devenir partie à la présente
-Convention.
+qu’il soit invité par l’Assemblée générale à devenir partie à la présente Convention.
 
 Art. 6
 
@@ -256,7 +256,7 @@ prend ses décisions à la majorité des deux tiers des votes exprimés.
 
 Nouvelle teneur, en vigueur depuis le 1er juin 1984 (RO 1984 823 1452).
 
-Organisation mondiale
+Organisation mondiale de la Propriété Intellectuelle. Conv.
 
 0.230
 
@@ -311,8 +311,7 @@ Conférence.
 
 1) a)
 
-Il est établi une Conférence comprenant les Etats parties à la présente
-Convention, qu’ils soient ou non membres de l’une des Unions.
+Il est établi une Conférence comprenant les Etats parties à la présente Convention, qu’ils soient ou non membres de l’une des Unions.
 
 b)
 
@@ -423,7 +422,7 @@ et d’experts.
 
 Nouvelle teneur, en vigueur depuis le 1er juin 1984 (RO 1984 823 1452).
 
-Organisation mondiale
+Organisation mondiale de la Propriété Intellectuelle. Conv.
 
 0.230
 
@@ -432,11 +431,9 @@ c)
 Lorsque le Comité de coordination examine soit des questions intéressant
 directement le programme ou le budget de la Conférence et son ordre du
 jour, soit des propositions de modifications de la présente Convention de
-nature à affecter les droits ou obligations des Etats parties à la présente
-Convention qui ne sont pas membres de l’une des Unions, un quart de ces
-Etats participent aux réunions du Comité de coordination avec les mêmes
-droits que les membres de ce Comité. La Conférence élit à chaque session
-ordinaire les Etats appelés à participer à de telles réunions.
+nature à affecter les droits ou obligations des Etats parties à la présente Convention qui ne sont pas membres de l’une des Unions, un quart de ces Etats
+participent aux réunions du Comité de coordination avec les mêmes droits
+que les membres de ce Comité. La Conférence élit à chaque session ordinaire les Etats appelés à participer à de telles réunions.
 
 d)
 
@@ -559,7 +556,7 @@ sans droit de vote, à toutes les réunions de l’Assemblée générale, de la 
 
 8
 
-Organisation mondiale
+Organisation mondiale de la Propriété Intellectuelle. Conv.
 
 0.230
 
@@ -597,7 +594,8 @@ dépenses présentant un intérêt pour plusieurs Unions.
 b)
 
 Ce budget est financé par les ressources suivantes:
-i) les contributions des Unions, étant entendu que le montant de la contribution de chaque Union est fixé par l’Assemblée de cette Union, compte tenu de la mesure dans laquelle les dépenses communes sont
+i) les contributions des Unions, étant entendu que le montant de la contribution de chaque Union est fixé par l’Assemblée de cette Union,
+compte tenu de la mesure dans laquelle les dépenses communes sont
 effectuées dans l’intérêt de ladite Union;
 ii) les taxes et sommes dues pour les services rendus par le Bureau international qui ne sont pas en rapport direct avec l’une des Unions ou qui
 ne sont pas perçues pour des services rendus par le Bureau international
@@ -674,7 +672,7 @@ et qui est en retard dans le paiement de ses contributions compte tenu des dispo
 est membre de l’une des Unions et qui est en retard dans le paiement de ses contributions au titre de cette Union, ne peut exercer son droit de vote dans aucun des
 10
 
-Organisation mondiale
+Organisation mondiale de la Propriété Intellectuelle. Conv.
 
 0.230
 
@@ -690,9 +688,7 @@ publiques ou privées, d’associations ou de particuliers.
 8) a)
 
 L’Organisation possède un fonds de roulement constitué par un versement
-unique effectué par les Unions et par chaque Etat partie à la présente
-Convention qui n’est pas membre de l’une des Unions. Si le fonds devient
-insuffisant, son augmentation est décidée.
+unique effectué par les Unions et par chaque Etat partie à la présente Convention qui n’est pas membre de l’une des Unions. Si le fonds devient insuffisant, son augmentation est décidée.
 
 b)
 
@@ -788,7 +784,7 @@ général.
 RS 0.232.04
 RS 0.231.14
 
-Organisation mondiale
+Organisation mondiale de la Propriété Intellectuelle. Conv.
 
 Art. 15
 
@@ -905,7 +901,7 @@ devenus parties à la présente Convention, peuvent, pendant cinq ans à compter
 droits que s’ils y étaient parties. Tout Etat qui désire exercer lesdits droits
 dépose à cette fin auprès du Directeur général une notification écrite qui
 
-Organisation mondiale
+Organisation mondiale de la Propriété Intellectuelle. Conv.
 
 0.230
 
@@ -957,7 +953,7 @@ Fait à Stockholm, le 14 juillet 1967.
 
 Propriété intellectuelle
 
-Champ d’application le 5 mars 201215
+Champ d’application le 24 février 201615
 Etats parties
 
 Ratification
@@ -1001,9 +997,6 @@ Brunéi
 Bulgarie
 Burkina Faso
 Burundi
-Cambodge
-Cameroun
-Canada
 
 13 septembre
 23 décembre
@@ -1036,9 +1029,6 @@ Canada
 19 février
 23 mai
 30 décembre
-25 avril
-3 août
-26 mars
 
 13 décembre
 23 mars
@@ -1071,9 +1061,6 @@ Canada
 19 mai
 23 août
 30 mars
-25 juillet
-3 novembre
-26 juin
 
 15
 
@@ -1110,9 +1097,6 @@ Canada
 1970
 1975 A
 1976 A
-1995 A
-1973
-1970 A
 
 2005
 1975
@@ -1145,19 +1129,17 @@ Canada
 1970
 1975
 1977
-1995
-1973
-1970
 
 La présente publication modifie et complète celles qui figurent au RO 1976 1847,
 1978 454, 1979 291, 1980 884, 1981 551, 1983 24, 1984 219, 1985 172, 1986 105,
-1987 498, 1988 1996, 1990 709, 1991 964, 1995 1084, 2003 4051, 2007 1327 et 2012
-1491). Une version du champ d’application mise à jour est publiée sur le site web du
-DFAE (www.dfae.admin.ch/traites).
+1987 498, 1988 1996, 1990 709, 1991 964, 1995 1084, 2003 4051, 2007 1327,
+2012 1491, 2016 769).
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(www.dfae.admin.ch/traites).
 
 0.230
 
-Organisation mondiale
+Organisation mondiale de la Propriété Intellectuelle. Conv.
 
 Etats parties
 
@@ -1171,6 +1153,9 @@ réserve de ratification
 
 Entrée en vigueur
 
+Cambodge
+Cameroun
+Canada
 Cap-Vert
 Chili
 Chine
@@ -1203,17 +1188,10 @@ France
 Gabon
 Gambie
 Géorgie
-Ghana
-Grèce
-Grenade
-Guatemala
-Guinée
-Guinée équatoriale
-Guinée-Bissau
-Guyana
-Haïti
-Honduras
 
+25 avril
+3 août
+26 mars
 7 avril
 25 mars
 3 mars
@@ -1246,17 +1224,10 @@ Honduras
 6 mars
 10 septembre
 18 janvier
-12 mars
-4 décembre
-22 juin
-31 janvier
-13 août
-26 mars
-28 mars
-25 juillet
-2 août
-15 août
 
+25 juillet
+3 novembre
+26 juin
 7 juillet
 25 juin
 3 juin
@@ -1289,17 +1260,10 @@ Honduras
 6 juin
 10 décembre
 25 décembre
-12 juin
-4 mars
-22 septembre
-30 avril
-13 novembre
-26 juin
-28 juin
-25 octobre
-2 novembre
-15 novembre
 
+1995 A
+1973
+1970 A
 1997 A
 1975 A
 1980 A
@@ -1332,17 +1296,10 @@ Honduras
 1975
 1980 A
 1994 S
-1976 A
-1975
-1998 A
-1983 A
-1980 A
-1997 A
-1988 A
-1994 A
-1983 A
-1983 A
 
+1995
+1973
+1970
 1997
 1975
 1980
@@ -1375,16 +1332,7 @@ Honduras
 1975
 1980
 1991
-1976
-1976
-1998
-1983
-1980
-1997
-1988
-1994
-1983
-1983
+
 17
 
 0.230
@@ -1403,6 +1351,16 @@ réserve de ratification
 
 Entrée en vigueur
 
+Ghana
+Grèce
+Grenade
+Guatemala
+Guinée
+Guinée équatoriale
+Guinée-Bissau
+Guyana
+Haïti
+Honduras
 Hongrie
 Inde
 Indonésie
@@ -1418,6 +1376,7 @@ Jordanie
 Kazakhstan
 Kenya
 Kirghizistan
+Kiribati
 Koweït
 Laos
 Lesotho
@@ -1427,6 +1386,169 @@ Libéria
 Libye
 Liechtenstein
 Lituanie
+
+12 mars
+4 décembre
+22 juin
+31 janvier
+13 août
+26 mars
+28 mars
+25 juillet
+2 août
+15 août
+18 décembre
+31 janvier
+18 septembre
+14 décembre
+21 octobre
+12 janvier
+13 juin
+30 juillet
+20 janvier
+25 septembre
+20 janvier
+12 avril
+16 février
+5 juillet
+14 février
+19 avril
+14 avril
+17 octobre
+18 août
+21 octobre
+30 septembre
+8 décembre
+28 juin
+21 février
+30 janvier
+
+12 juin
+4 mars
+22 septembre
+30 avril
+13 novembre
+26 juin
+28 juin
+25 octobre
+2 novembre
+15 novembre
+26 avril
+1er mai
+18 décembre
+14 mars
+21 janvier
+26 avril
+13 septembre
+26 avril
+20 avril
+25 décembre
+20 avril
+12 juillet
+25 décembre
+5 octobre
+25 décembre
+19 juillet
+14 juillet
+17 janvier
+18 novembre
+21 janvier
+30 décembre
+8 mars
+28 septembre
+21 mai
+30 avril
+
+18
+
+1976 A
+1975
+1998 A
+1983 A
+1980 A
+1997 A
+1988 A
+1994 A
+1983 A
+1983 A
+1969
+1975 A
+1979
+2001
+1975 A
+1968 Si
+1986
+1969
+1977
+1978 A
+1975
+1972 A
+1993 S
+1971
+1994 S
+2013 A
+1998 A
+1994 A
+1986 A
+1992 A
+1986 A
+1988 A
+1976 A
+1972
+1992 A
+
+1976
+1976
+1998
+1983
+1980
+1997
+1988
+1994
+1983
+1983
+1970
+1975
+1979
+2002
+1976
+1970
+1986
+1970
+1977
+1978
+1975
+1972
+1991
+1971
+1991
+2013
+1998
+1995
+1986
+1993
+1986
+1989
+1976
+1972
+1992
+
+0.230
+
+Organisation mondiale de la Propriété Intellectuelle. Conv.
+
+Etats parties
+
+Ratification
+Adhésion (A)
+Déclaration de
+succession (S)
+Signature sans
+réserve de ratification
+(Si)
+
+Entrée en vigueur
+
 Luxembourg
 Macédoine
 Madagascar
@@ -1445,31 +1567,25 @@ Mongolie
 Monténégro
 Mozambique
 Myanmar
+Namibie
+Népal
+Nicaragua
+Niger
+Nigéria
+Nioué
+Norvège
+Nouvelle-Zélande*
+Iles Cook
+Nioué
+Tokelau
+Oman
+Ouganda
+Ouzbékistan
+Pakistan
+Panama
+Papouasie-Nouvelle-Guinée
+Paraguay
 
-18 décembre
-31 janvier
-18 septembre
-14 décembre
-21 octobre
-12 janvier
-13 juin
-30 juillet
-20 janvier
-25 septembre
-20 janvier
-12 avril
-16 février
-5 juillet
-14 février
-14 avril
-17 octobre
-18 août
-21 octobre
-30 septembre
-8 décembre
-28 juin
-21 février
-30 janvier
 19 décembre
 23 juillet
 22 septembre
@@ -1488,31 +1604,25 @@ Myanmar
 4 décembre
 23 septembre
 15 février
-
-26 avril
-1er mai
-18 décembre
-14 mars
-21 janvier
-26 avril
-13 septembre
-26 avril
-20 avril
-25 décembre
-20 avril
-12 juillet
-25 décembre
-5 octobre
-25 décembre
-14 juillet
-17 janvier
-18 novembre
-21 janvier
-30 décembre
+23 septembre
+4 novembre
+5 février
+18 février
+9 janvier
+8 octobre
 8 mars
-28 septembre
-21 mai
-30 avril
+14 mars
+14 mars
+14 mars
+14 mars
+19 novembre
+18 juillet
+5 mai
+6 octobre
+17 juin
+10 avril
+20 mars
+
 19 mars
 8 septembre
 22 décembre
@@ -1531,33 +1641,25 @@ Myanmar
 3 juin
 23 décembre
 15 mai
+23 décembre
+4 février
+5 mai
+18 mai
+9 avril
+8 janvier
+8 juin
+20 juin
+20 juin
+20 juin
+20 juin
+19 février
+18 octobre
+25 décembre
+6 janvier
+17 septembre
+10 juillet
+20 juin
 
-18
-
-1969
-1975 A
-1979
-2001
-1975 A
-1968 Si
-1986
-1969
-1977
-1978 A
-1975
-1972 A
-1993 S
-1971
-1994 S
-1998 A
-1994 A
-1986 A
-1992 A
-1986 A
-1988 A
-1976 A
-1972
-1992 A
 1974
 1993 S
 1989
@@ -1576,31 +1678,25 @@ Myanmar
 2006 S
 1996 A
 2001 A
+1991 A
+1996 A
+1985 A
+1975
+1995 A
+2014 A
+1974
+1984 A
+1984
+1984
+1984
+1996 A
+1973 A
+1993 S
+1976 A
+1983 A
+1997 A
+1987 A
 
-1970
-1975
-1979
-2002
-1976
-1970
-1986
-1970
-1977
-1978
-1975
-1972
-1991
-1971
-1991
-1998
-1995
-1986
-1993
-1986
-1989
-1976
-1972
-1992
 1975
 1991
 1989
@@ -1619,10 +1715,30 @@ Myanmar
 2006
 1996
 2001
+1991
+1997
+1985
+1975
+1995
+2015
+1974
+1984
+1984
+1984
+1984
+1997
+1973
+1991
+1977
+1983
+1997
+1987
+
+19
 
 0.230
 
-Organisation mondiale
+Propriété intellectuelle
 
 Etats parties
 
@@ -1634,25 +1750,6 @@ Signature sans
 réserve de ratification
 (Si)
 
-Entrée en vigueur
-
-Namibie
-Népal
-Nicaragua
-Niger
-Nigéria
-Norvège
-Nouvelle-Zélande*
-Iles Cook
-Nioué
-Tokelau
-Oman
-Ouganda
-Ouzbékistan
-Pakistan
-Panama
-Papouasie-Nouvelle-Guinée
-Paraguay
 Pays-Bas*
 Aruba
 Curaçao
@@ -1678,87 +1775,36 @@ Saint-Siège
 Saint-Vincent-et-les Grenadines
 Samoa
 Sao Tomé-et-Principe
+Sénégal
+Serbie
+Seychelles
+Sierra Leone
+Singapour
+Slovaquie
+Slovénie
+Somalie
+Soudan
+Sri Lanka
+Suède
+Suisse
+Suriname
+Swaziland
+Syrie
+Tadjikistan
+Tanzanie
 
-23 septembre
-4 novembre
-5 février
-18 février
-9 janvier
-8 mars
-14 mars
-14 mars
-14 mars
-14 mars
-19 novembre
-18 juillet
-5 mai
-6 octobre
-17 juin
-10 avril
-20 mars
 9 octobre
 9 octobre
 9 octobre
 
-1991 A
-1996 A
-1985 A
-1975
-1995 A
-1974
-1984 A
-1984
-1984
-1984
-1996 A
-1973 A
-1993 S
-1976 A
-1983 A
-1997 A
-1987 A
 1974
 1974
 1974
 
-23 décembre
-4 février
-5 mai
-18 mai
-9 avril
-8 juin
-20 juin
-20 juin
-20 juin
-20 juin
-19 février
-18 octobre
-25 décembre
-6 janvier
-17 septembre
-10 juillet
-20 juin
 9 janvier
 9 janvier
 9 janvier
 
-1991
-1997
-1985
-1975
-1995
-1974
-1984
-1984
-1984
-1984
-1997
-1973
-1991
-1977
-1983
-1997
-1987
 1975
 1975
 1975
@@ -1784,6 +1830,23 @@ Sao Tomé-et-Principe
 29 mai
 11 juillet
 12 février
+19 septembre
+14 juin
+16 décembre
+18 février
+10 septembre
+30 décembre
+12 juin
+18 août
+15 novembre
+20 juin
+12 août
+26 janvier
+16 novembre
+18 mai
+18 août
+14 février
+30 septembre
 
 1974
 1974
@@ -1806,6 +1869,23 @@ Sao Tomé-et-Principe
 1995 A
 1997 A
 1998 A
+1968
+2001 S
+1999 A
+1986 A
+1990 A
+1992 S
+1992 S
+1982 A
+1973 A
+1978 A
+1969
+1970
+1976 S
+1988 A
+2004 A
+1994 S
+1983 A
 
 9 janvier
 9 janvier
@@ -1828,6 +1908,23 @@ Sao Tomé-et-Principe
 29 août
 11 octobre
 12 mai
+26 avril
+27 avril
+16 mars
+18 mai
+10 décembre
+1er janvier
+25 juin
+18 novembre
+15 février
+20 septembre
+26 avril
+26 avril
+25 novembre
+18 août
+18 novembre
+25 décembre
+30 décembre
 
 1975
 1975
@@ -1850,164 +1947,6 @@ Sao Tomé-et-Principe
 1995
 1997
 1998
-19
-
-0.230
-
-Propriété intellectuelle
-
-Etats parties
-
-Ratification
-Adhésion (A)
-Déclaration de
-succession (S)
-Signature sans
-réserve de ratification
-(Si)
-
-Entrée en vigueur
-
-Sénégal
-Serbie
-Seychelles
-Sierra Leone
-Singapour
-Slovaquie
-Slovénie
-Somalie
-Soudan
-Sri Lanka
-Suède
-Suisse
-Suriname
-Swaziland
-Syrie
-Tadjikistan
-Tanzanie
-Tchad
-Thaïlande
-Togo
-Tonga
-Trinité-et-Tobago
-Tunisie
-Turkménistan
-Turquie
-Ukraine
-Uruguay
-Vanuatu
-Venezuela
-Vietnam
-Yémena
-Zambie
-Zimbabwe
-
-19 septembre
-14 juin
-16 décembre
-18 février
-10 septembre
-30 décembre
-12 juin
-18 août
-15 novembre
-20 juin
-12 août
-26 janvier
-16 novembre
-18 mai
-18 août
-14 février
-30 septembre
-26 juin
-25 septembre
-28 janvier
-14 mars
-16 mai
-28 août
-1er mars
-12 février
-12 février
-21 septembre
-2 décembre
-23 août
-7 avril
-
-26 avril
-27 avril
-16 mars
-18 mai
-10 décembre
-1er janvier
-25 juin
-18 novembre
-15 février
-20 septembre
-26 avril
-26 avril
-25 novembre
-18 août
-18 novembre
-25 décembre
-30 décembre
-26 septembre
-25 décembre
-28 avril
-14 juin
-16 août
-28 novembre
-25 décembre
-12 mai
-26 avril
-21 décembre
-2 mars
-23 novembre
-2 juillet
-22 mai
-14 mai
-29 décembre
-
-*
-
-a
-
-20
-
-1968
-2001 S
-1999 A
-1986 A
-1990 A
-1992 S
-1992 S
-1982 A
-1973 A
-1978 A
-1969
-1970
-1976 S
-1988 A
-2004 A
-1994 S
-1983 A
-1970 A
-1989 A
-1975 A
-2001 A
-1988 A
-1975
-1995 S
-1976 A
-1969
-1979 A
-2011 A
-1984 A
-1981 S
-
-14 février
-1977 A
-29 septembre 1981 A
-
 1970
 1992
 2000
@@ -2025,6 +1964,97 @@ a
 2004
 1991
 1983
+
+20
+
+Entrée en vigueur
+
+0.230
+
+Organisation mondiale de la Propriété Intellectuelle. Conv.
+
+Etats parties
+
+Ratification
+Adhésion (A)
+Déclaration de
+succession (S)
+Signature sans
+réserve de ratification
+(Si)
+
+Entrée en vigueur
+
+Tchad
+Thaïlande
+Togo
+Tonga
+Trinité-et-Tobago
+Tunisie
+Turkménistan
+Turquie
+Tuvalu
+Ukraine
+Uruguay
+Vanuatu
+Venezuela
+Vietnam
+Yémen a
+Zambie
+Zimbabwe
+
+26 juin
+25 septembre
+28 janvier
+14 mars
+16 mai
+28 août
+1er mars
+12 février
+4 mars
+12 février
+21 septembre
+2 décembre
+23 août
+7 avril
+
+26 septembre
+25 décembre
+28 avril
+14 juin
+16 août
+28 novembre
+25 décembre
+12 mai
+4 juin
+26 avril
+21 décembre
+2 mars
+23 novembre
+2 juillet
+22 mai
+14 mai
+29 décembre
+
+1970 A
+1989 A
+1975 A
+2001 A
+1988 A
+1975
+1995 S
+1976 A
+2014 A
+1969
+1979 A
+2011 A
+1984 A
+1981 S
+
+14 février
+1977 A
+29 septembre 1981 A
+
 1970
 1989
 1975
@@ -2033,6 +2063,7 @@ a
 1975
 1991
 1976
+2014
 1970
 1979
 2012
@@ -2042,11 +2073,18 @@ a
 1977
 1981
 
-Réserves et déclarations.
-Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en
-anglais pourront être consultés à l’adresse du site Internet de l’Organisation
-mondiale de la propriété intellectuelle: www.wipo.int/treaties/fr ou obtenus à la Direction
-du droit international public (DDIP), Section des traités internationaux,
-3003 Berne.
-Yémen (Sanaa) avait adhéré à la conv. le 29 déc. 1978 et Yémen (Aden) le 27 sept. 1989.
+* Réserves et déclarations.
+Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais
+peuvent être consultés à l’adresse du site Internet de l’Organisation mondiale de la propriété
+intellectuelle: www.wipo.int/treaties/fr ou obtenus à la Direction du droit international
+public (DDIP), Section des traités internationaux, 3003 Berne.
+a Yémen (Sanaa) avait adhéré à la conv. le 29 déc. 1978 et Yémen (Aden) le 27 sept. 1989.
 Ces deux Etats ont fusionné le 22 mai 1990 en un seul Etat appelé «Yémen».
+
+21
+
+0.230
+
+22
+
+Propriété intellectuelle
