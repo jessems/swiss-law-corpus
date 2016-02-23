@@ -4,8 +4,8 @@ sr: "0.230"
 eli: "https://fedlex.data.admin.ch/eli/cc/1970/602_603_603"
 title: "Übereinkommen vom 14. Juli 1967 zur Errichtung der Weltorganisation für geistiges Eigentum"
 lang: "de"
-version: "2012-03-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1970/602_603_603/20120305/de/pdf-a/fedlex-data-admin-ch-eli-cc-1970-602_603_603-20120305-de-pdf-a.pdf"
+version: "2016-02-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1970/602_603_603/20160224/de/pdf-a/fedlex-data-admin-ch-eli-cc-1970-602_603_603-20160224-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 2. Dezember 19692
 Schweizerische Ratifikationsurkunde hinterlegt am 26. Januar 1970
 In Kraft getreten für die Schweiz am 26. April 1970
 
-(Stand am 5. März 2012)
+(Stand am 24. Februar 2016)
 
 Die Vertragsparteien –
 in dem Wunsch, zu einem besseren Verständnis und einer besseren Zusammenarbeit
@@ -33,6 +33,7 @@ des gewerblichen Eigentums und des Schutzes von Werken der Literatur und Kunst
 errichtet sind, zu modernisieren und wirksamer zu gestalten, unter voller Wahrung
 der Unabhängigkeit jedes Verbandes –
 haben folgendes vereinbart:
+
 Art. 1
 
 Errichtung der Organisation
@@ -121,9 +122,9 @@ ihre zuständigen Organe und vorbehaltlich der Zuständigkeit der einzelnen Verb
 [AS 10 219, 16 61]
 SR 0.231.12/.15
 
-0.230
+Errichtung der Weltorganisation für geistiges Eigentum. Übereink.
 
-Weltorganisation
+0.230
 
 i)
 
@@ -249,9 +250,9 @@ Stimmenthaltung bekanntzugeben. Entspricht nach Ablauf der Frist die Zahl
 
 Geänderte Fassung, in Kraft getreten am 1. Juni 1984 (AS 1984 823 1452).
 
-0.230
+Errichtung der Weltorganisation für geistiges Eigentum. Übereink.
 
-Weltorganisation
+0.230
 
 der Staaten, die auf diese Weise ihre Stimme oder Stimmenthaltung bekanntgegeben haben, mindestens der Zahl der Staaten, die für die Erreichung
 des Quorums während der Tagung gefehlt hatte, so werden die Beschlüsse
@@ -403,11 +404,11 @@ ausserordentlichen Tagung zusammen, wenn die Mehrheit der Mitgliedstaaten es ver
 Geänderte Fassung, in Kraft getreten am 1. Juni 1984 (AS 1984 823 1452).
 Geänderte Fassung, in Kraft getreten am 1. Juni 1984 (AS 1984 823 1452).
 
-0.230
-
-Weltorganisation
+Errichtung der Weltorganisation für geistiges Eigentum. Übereink.
 
 Art. 8
+
+0.230
 
 Koordinierungsausschuss
 
@@ -453,7 +454,7 @@ ii)
 bereitet den Entwurf der Tagesordnung der Generalversammlung vor;
 
 iii) bereitet die Entwürfe der Tagesordnung, des Programms und des Haushaltsplans der Konferenz vor;
-iv) …13
+iv)13 …
 v)
 
 13
@@ -514,11 +515,11 @@ Stimmrecht.
 
 8
 
-0.230
-
-Weltorganisation
+Errichtung der Weltorganisation für geistiges Eigentum. Übereink.
 
 Art. 9
+
+0.230
 
 Internationales Büro
 
@@ -614,7 +615,7 @@ für die unter Buchstabe a)bezeichneten Zwecke gewährt werden.
 
 10
 
-Weltorganisation
+Errichtung der Weltorganisation für geistiges Eigentum. Übereink.
 
 0.230
 
@@ -726,11 +727,11 @@ bezeichneten Übereinkünfte führen; nach Billigung durch den Koordinierungsaus
 
 12
 
-0.230
-
-Weltorganisation
+Errichtung der Weltorganisation für geistiges Eigentum. Übereink.
 
 Art. 13
+
+0.230
 
 Beziehungen zu anderen Organisationen
 
@@ -824,11 +825,11 @@ Notifikation beim Generaldirektor eingegangen ist.
 
 14
 
-0.230
-
-Weltorganisation
+Errichtung der Weltorganisation für geistiges Eigentum. Übereink.
 
 Art. 19
+
+0.230
 
 Notifikationen
 
@@ -851,7 +852,8 @@ Schlussbestimmungen
 1) a)
 
 Dieses Übereinkommen wird in einer Urschrift in englischer, französischer,
-russischer und spanischer Sprache unterzeichnet, wobei jeder Wortlaut gleichermassen verbindlich ist, und bei der schwedischen Regierung hinterlegt.
+russischer und spanischer Sprache unterzeichnet, wobei jeder Wortlaut
+gleichermassen verbindlich ist, und bei der schwedischen Regierung hinterlegt.
 
 b)
 
@@ -881,7 +883,6 @@ dieses Übereinkommens geworden sind, können, wenn sie dies wünschen,
 während eines Zeitraums von fünf Jahren, gerechnet vom Zeitpunkt des Inkrafttretens dieses Übereinkommens an, die gleichen Rechte ausüben, die sie
 als Vertragspartei dieses Übereinkommens hätten. Jeder Staat, der diese
 Rechte auszuüben wünscht, hinterlegt zu diesem Zweck beim Generaldirektor eine schriftliche Notifikation, die im Zeitpunkt ihres Eingangs wirksam
-
 15
 
 0.230
@@ -932,9 +933,9 @@ Geschehen zu Stockholm am 14. Juli 1967.
 
 0.230
 
-Weltorganisation
+Errichtung der Weltorganisation für geistiges Eigentum. Übereink.
 
-Geltungsbereich am 5. März 201216
+Geltungsbereich am 24. Februar 201616
 Vertragsstaaten
 
 Ratifikation
@@ -1111,8 +1112,9 @@ Côte d’Ivoire
 16
 
 AS 1976 1847, 1978 454, 1979 291, 1980 884, 1981 551, 1983 24, 1984 219, 1985 172,
-1986 105, 1987 498, 1988 1996, 1990 709, 1991 964, 1995 1084, 2003 4051, 2007 1327
-und 2012 1491. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
+1986 105, 1987 498, 1988 1996, 1990 709, 1991 964, 1995 1084, 2003 4051, 2007 1327,
+2012 1491 und 2016 769. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf
+der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 17
 
@@ -1165,11 +1167,13 @@ Israel
 Italien
 Jamaika
 Japan
-Jemena
+Jemen a
 Jordanien
 Kambodscha
 Kamerun
 Kanada
+Kap Verde
+Kasachstan
 
 26. Januar
 1970
@@ -1300,6 +1304,9 @@ Kanada
 3. November 1973
 26. Juni
 1970
+7. Juli
+1997
+25. Dezember 1991
 
 18
 
@@ -1307,15 +1314,19 @@ Kanada
 25. April
 3. August
 26. März
+7. April
+16. Februar
 
 1972 B
 1995 B
 1973
 1970 B
+1997 B
+1993 N
 
 0.230
 
-Weltorganisation
+Errichtung der Weltorganisation für geistiges Eigentum. Übereink.
 
 Vertragsstaaten
 
@@ -1327,10 +1338,9 @@ Ratifikationsvorbehalt (U)
 
 Inkrafttreten
 
-Kap Verde
-Kasachstan
 Katar
 Kenia
+Kiribati
 Kirgisistan
 Kolumbien
 Komoren
@@ -1368,15 +1378,14 @@ Montenegro
 Mosambik
 Myanmar
 Namibia
+Nepal
 
-7. April
-1997 B
-16. Februar
-1993 N
 3. Juni
 1976 B
 5. Juli
 1971
+19. April
+2013 B
 14. Februar
 1994 N
 4. Februar
@@ -1438,13 +1447,13 @@ Namibia
 15. Februar
 2001 B
 23. September 1991 B
+4. November 1996 B
 
-7. Juli
-1997
-25. Dezember 1991
 3. September 1976
 5. Oktober
 1971
+19. Juli
+2013
 25. Dezember 1991
 4. Mai
 1980
@@ -1506,6 +1515,8 @@ Namibia
 15. Mai
 2001
 23. Dezember 1991
+4. Februar
+1997
 
 19
 
@@ -1521,9 +1532,6 @@ Nachfolgeerklärung (N)
 Unterzeichnet ohne
 Ratifikationsvorbehalt (U)
 
-Inkrafttreten
-
-Nepal
 Neuseeland*
 Cook-Inseln
 Niue
@@ -1537,6 +1545,7 @@ Sint Eustatius und Saba)
 Sint Maarten
 Niger
 Nigeria
+Niue
 Norwegen
 Oman
 Österreich
@@ -1564,34 +1573,29 @@ Seychellen
 Sierra Leone
 Simbabwe
 Singapur
+Slowakei
 
-4. November 1996 B
 14. März
-1984 B
 14. März
-1984
 14. März
-1984
 14. März
-1984
 5. Februar
-1985 B
 9. Oktober
-1974
 9. Oktober
-1974
 9. Oktober
-1974
 
-4. Februar
-20. Juni
-20. Juni
-20. Juni
-20. Juni
-5. Mai
-9. Januar
-9. Januar
-9. Januar
+20
+
+Inkrafttreten
+
+1984 B
+1984
+1984
+1984
+1985 B
+1974
+1974
+1974
 
 9. Oktober
 1974
@@ -1601,6 +1605,8 @@ Singapur
 1975
 9. Januar
 1995 B
+8. Oktober
+2014 B
 8. März
 1974
 19. November 1996 B
@@ -1647,6 +1653,25 @@ Singapur
 1986 B
 29. September 1981 B
 10. September 1990 B
+30. Dezember 1992 N
+
+20. Juni
+20. Juni
+20. Juni
+20. Juni
+5. Mai
+9. Januar
+9. Januar
+9. Januar
+
+1984
+1984
+1984
+1984
+1985
+1975
+1975
+1975
 
 9. Januar
 1975
@@ -1656,6 +1681,8 @@ Singapur
 1975
 9. April
 1995
+8. Januar
+2015
 8. Juni
 1974
 19. Februar
@@ -1706,22 +1733,12 @@ Singapur
 1986
 29. Dezember 1981
 10. Dezember 1990
-
-20
-
-1997
-1984
-1984
-1984
-1984
-1985
-1975
-1975
-1975
+1. Januar
+1993
 
 0.230
 
-Weltorganisation
+Errichtung der Weltorganisation für geistiges Eigentum. Übereink.
 
 Vertragsstaaten
 
@@ -1733,7 +1750,6 @@ Ratifikationsvorbehalt (U)
 
 Inkrafttreten
 
-Slowakei
 Slowenien
 Somalia
 Spanien
@@ -1757,6 +1773,7 @@ Tschechische Republik
 Tunesien
 Türkei
 Turkmenistan
+Tuvalu
 Uganda
 Ukraine
 Ungarn
@@ -1769,7 +1786,6 @@ Vereinigte Staaten von Amerika
 Vereinigtes Königreich
 Vietnam
 
-30. Dezember 1992 N
 12. Juni
 1992 N
 18. August
@@ -1810,6 +1826,8 @@ Vietnam
 1976 B
 1. März
 1995 N
+4. März
+2014 B
 18. Juli
 1973 B
 12. Februar
@@ -1830,8 +1848,6 @@ Vietnam
 7. April
 1981 N
 
-1. Januar
-1993
 25. Juni
 1991
 18. November 1982
@@ -1867,6 +1883,8 @@ Vietnam
 12. Mai
 1976
 25. Dezember 1991
+4. Juni
+2014
 18. Oktober
 1973
 26. April
@@ -1906,12 +1924,6 @@ Zypern
 23. Mai
 26. Juli
 
-*
-
-a
-
-22
-
 Inkrafttreten
 
 1978
@@ -1923,10 +1935,12 @@ Inkrafttreten
 1978
 1984
 
-Vorbehalte und Erklärungen.
+* Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
-und englischen Texte können auf der Internet-Seite der Weltorganisation für geistiges
-Eigentum: http://www.wipo.int/treaties/fr eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
-Jemen (Sanaa) ist am 29. Dez. 1978 und Jemen (Aden) am 27. Sept. 1989 dem Übereink.
+und englischen Texte können auf der Internetseite der Weltorganisation für geistiges Eigentum: http://www.wipo.int/treaties/fr eingesehen oder bei der Direktion für Völkerrecht,
+Sektion Staatsverträge, 3003 Bern, bezogen werden.
+a Jemen (Sanaa) ist am 29. Dez. 1978 und Jemen (Aden) am 27. Sept. 1989 dem Übereink.
 beigetreten. Diese beiden Staaten haben sich am 22. Mai 1990 in einem einzigen Staat
 «Jemen» vereint.
+
+22

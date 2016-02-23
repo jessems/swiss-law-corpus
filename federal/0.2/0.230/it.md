@@ -4,8 +4,8 @@ sr: "0.230"
 eli: "https://fedlex.data.admin.ch/eli/cc/1970/602_603_603"
 title: "Convenzione del 14 luglio 1967 istitutiva dell'Organizzazione Mondiale della proprietà Intellettuale"
 lang: "it"
-version: "2012-03-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1970/602_603_603/20120305/it/pdf-a/fedlex-data-admin-ch-eli-cc-1970-602_603_603-20120305-it-pdf-a.pdf"
+version: "2016-02-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1970/602_603_603/20160224/it/pdf-a/fedlex-data-admin-ch-eli-cc-1970-602_603_603-20160224-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvata dall’Assemblea federale il 2 dicembre 19692
 Istrumento di ratificazione depositato dalla Svizzera il 26 gennaio 1970
 Entrata in vigore per la Svizzera il 26 aprile 1970
 
-(Stato 5 marzo 2012)
+(Stato 24 febbraio 2016)
 
 Le Parti Contraenti,
 animate dal desiderio di contribuire a una migliore comprensione e collaborazione
@@ -31,6 +31,7 @@ proprietà intellettuale nel mondo,
 desiderose d’ammodernare e rendere più funzionale l’amministrazione delle Unioni
 istituite nei campi della protezione industriale e della protezione delle opere letterarie e artistiche, pur rispettando pienamente l’autonomia di ciascuna di queste Unioni,
 hanno convenuto quanto segue:
+
 Art. 1
 
 Istituzione dell’organizzazione
@@ -53,11 +54,9 @@ ii)
 
 iii) «Convenzione di Parigi», la Convenzione per la protezione della proprietà
 industriale, firmata il 20 marzo 18833, compreso ciascuno dei suoi Atti riveduti4;
-
 RU 1970 603; FF 1968 II 905
 1
-Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
-presente Raccolta.
+Dal testo originale francese.
 2
 Art. 1 n. 1 del DF del 2 dic. 1969 (RU 1970 601).
 3
@@ -128,7 +127,7 @@ protezione della proprietà intellettuale nel mondo e ad armonizzare le legislaz
 [RU 10 219, 16 632]
 RS 0.231.12/.15
 
-Organizzazione mondiale
+Organizzazione mondiale della Proprietà Intellettuale. Conv. istitutiva
 
 ii)
 
@@ -252,9 +251,9 @@ con la maggioranza dei due terzi dei voti espressi.
 
 4
 
-Nuovo termine, in vigore dal 1° giu. 1984 (RU 1984 823 1452).
+Nuovo termine giusta la mod. in vigore dal 1° giu. 1984 (RU 1984 823 1452).
 
-Organizzazione mondiale
+Organizzazione mondiale della Proprietà Intellettuale. Conv. istitutiva
 
 0.230
 
@@ -336,8 +335,8 @@ ii)
 adotta il bilancio preventivo biennale11 della Conferenza;
 
 RS 0.120
-Nuovo termine, in vigore dal 1° giu. 1984 (RU 1984 823 1452).
-Nuovo termine, in vigore dal 1° giu. 1984 (RU 1984 823 1452).
+Nuovo termine giusta la mod., in vigore dal 1° giu. 1984 (RU 1984 823 1452).
+Nuovo termine giusta la mod., in vigore dal 1° giu. 1984 (RU 1984 823 1452).
 
 5
 
@@ -417,9 +416,9 @@ esperti.
 
 6
 
-Nuovo termine, in vigore dal 1° giu. 1984 (RU 1984 823 1452).
+Nuovo termine giusta la mod., in vigore dal 1° giu. 1984 (RU 1984 823 1452).
 
-Organizzazione mondiale
+Organizzazione mondiale della Proprietà Intellettuale. Conv. istitutiva
 
 0.230
 
@@ -476,7 +475,7 @@ presidente o di un quarto dei suoi membri.
 
 13
 
-Testo abrogato (RU 1984 823).
+Testo abrogato dalla la mod., con effetto dal 1° giu. 1984 (RU 1984 823).
 
 7
 
@@ -550,7 +549,7 @@ del Comitato di coordinamento e di qualsiasi altro comitato o gruppo di lavoro. 
 
 8
 
-Organizzazione mondiale
+Organizzazione mondiale della Proprietà Intellettuale. Conv. istitutiva
 
 0.230
 
@@ -632,12 +631,9 @@ Per determinare la loro quota contributiva al bilancio della Conferenza, gli
 Stati partecipi della presente Convenzione ma non membri di una delle
 Unioni, si ripartiscono in tre classi e pagano contributi annui in rapporto al
 seguente numero di unità:
-Classe A
-10
-Classe B
-3
-Classe C
-1
+Classe A 10
+Classe B 3
+Classe C 1
 
 b)
 
@@ -668,7 +664,7 @@ e membro di una delle Unioni, il quale sia in mora nel pagamento dei contributi
 come membro della medesima, non può esercitare il suo diritto di voto, in nessuno
 10
 
-Organizzazione mondiale
+Organizzazione mondiale della Proprietà Intellettuale. Conv. istitutiva
 
 0.230
 
@@ -781,7 +777,7 @@ sola limitazione prevista nell’articolo 28.1) b) i) di detto Atto.
 RS 0.232.04
 RS 0.231.14
 
-Organizzazione mondiale
+Organizzazione mondiale della Proprietà Intellettuale. Conv. istitutiva
 
 Art. 15
 
@@ -898,7 +894,7 @@ Gli Stati membri di una delle Unioni, ma non ancora partecipi della presente
 Convenzione, possono, durante cinque anni a contare dalla sua entrata in
 vigore, esercitare, se lo desiderano, i diritti di cui godrebbero se vi parteci-
 
-Organizzazione mondiale
+Organizzazione mondiale della Proprietà Intellettuale. Conv. istitutiva
 
 0.230
 
@@ -948,7 +944,7 @@ Fatto a Stoccolma, il 14 luglio 1967.
 
 Proprietà intellettuale
 
-Campo d’applicazione il 5 marzo 201216
+Campo d’applicazione il 24 febbraio 201616
 Stati partecipanti
 
 Ratifica
@@ -993,6 +989,7 @@ Canada
 Capo Verde
 Ceca, Repubblica
 Ciad
+Cile
 
 13 settembre
 31 marzo
@@ -1029,6 +1026,7 @@ Ciad
 7 aprile
 18 dicembre
 26 giugno
+25 marzo
 
 16
 
@@ -1071,6 +1069,7 @@ Entrata in vigore
 1997 A
 1992 S
 1970 A
+1975 A
 
 13 dicembre
 30 giugno
@@ -1107,6 +1106,7 @@ Entrata in vigore
 7 luglio
 1° gennaio
 26 settembre
+25 giugno
 
 2005
 1992
@@ -1143,16 +1143,17 @@ Entrata in vigore
 1997
 1993
 1970
+1975
 
 RU 1976 1847, 1978 454, 1979 291, 1980 884, 1981 551, 1983 24, 1984 219, 1985 172,
-1986 105, 1987 498, 1988 1996, 1990 709, 1991 964, 1995 1084, 2003 4051, 2007 1327
-e 2012 1491.
+1986 105, 1987 498, 1988 1996, 1990 709, 1991 964, 1995 1084, 2003 4051, 2007 1327,
+2012 1491 e 2016 769.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
 DFAE (www.dfae.admin.ch/trattati).
 
 0.230
 
-Organizzazione mondiale
+Organizzazione mondiale della Proprietà Intellettuale. Conv. istitutiva
 
 Stati partecipanti
 
@@ -1163,7 +1164,6 @@ successione (S)
 Firmato senza riserva
 di ratificazione (F)
 
-Cile
 Cina
 Cipro
 Colombia
@@ -1205,8 +1205,8 @@ Guatemala
 Guinea
 Guinea equatoriale
 Guinea-Bissau
+Guyana
 
-25 marzo
 3 marzo
 26 luglio
 4 febbraio
@@ -1248,10 +1248,10 @@ Guinea-Bissau
 13 agosto
 26 marzo
 28 marzo
+25 luglio
 
 Entrata in vigore
 
-1975 A
 1980 A
 1984 A
 1980 A
@@ -1293,8 +1293,8 @@ Entrata in vigore
 1980 A
 1997 A
 1988 A
+1994 A
 
-25 giugno
 3 giugno
 26 ottobre
 4 maggio
@@ -1336,8 +1336,8 @@ Entrata in vigore
 13 novembre
 26 giugno
 28 giugno
+25 ottobre
 
-1975
 1980
 1984
 1980
@@ -1379,6 +1379,7 @@ Entrata in vigore
 1980
 1997
 1988
+1994
 17
 
 0.230
@@ -1394,7 +1395,6 @@ successione (S)
 Firmato senza riserva
 di ratificazione (F)
 
-Guyana
 Haiti
 Honduras
 India
@@ -1408,6 +1408,7 @@ Italia
 Kazakstan
 Kenya
 Kirghizistan
+Kiribati
 Kuwait
 Laos
 Lesotho
@@ -1437,7 +1438,6 @@ Mozambico
 Myanmar
 Namibia
 
-25 luglio
 2 agosto
 15 agosto
 31 gennaio
@@ -1451,6 +1451,7 @@ Namibia
 16 febbraio
 5 luglio
 14 febbraio
+19 aprile
 14 aprile
 17 ottobre
 18 agosto
@@ -1484,7 +1485,6 @@ Namibia
 
 Entrata in vigore
 
-1994 A
 1983 A
 1983 A
 1975 A
@@ -1498,6 +1498,7 @@ Entrata in vigore
 1993 S
 1971
 1994 S
+2013 A
 1998 A
 1994 A
 1986 A
@@ -1527,7 +1528,6 @@ Entrata in vigore
 2001 A
 1991 A
 
-25 ottobre
 2 novembre
 15 novembre
 1° maggio
@@ -1541,6 +1541,7 @@ Entrata in vigore
 25 dicembre
 5 ottobre
 25 dicembre
+19 luglio
 14 luglio
 17 gennaio
 18 novembre
@@ -1570,7 +1571,6 @@ Entrata in vigore
 15 maggio
 23 dicembre
 
-1994
 1983
 1983
 1975
@@ -1584,6 +1584,7 @@ Entrata in vigore
 1991
 1971
 1991
+2013
 1998
 1995
 1986
@@ -1615,7 +1616,7 @@ Entrata in vigore
 
 0.230
 
-Organizzazione mondiale
+Organizzazione mondiale della Proprietà Intellettuale. Conv. istitutiva
 
 Stati partecipanti
 
@@ -1632,6 +1633,7 @@ Nepal
 Nicaragua
 Niger
 Nigeria
+Niue
 Norvegia
 Nuova Zelanda*
 Isole Cook
@@ -1669,12 +1671,12 @@ Senegal
 Serbia
 Sierra Leone
 Singapore
-Siria
 
 4 novembre
 5 febbraio
 18 febbraio
 9 gennaio
+8 ottobre
 8 marzo
 14 marzo
 14 marzo
@@ -1689,6 +1691,7 @@ Siria
 1985 A
 1975
 1995 A
+2014 A
 1974
 1984 A
 1984
@@ -1703,6 +1706,7 @@ Siria
 5 maggio
 18 maggio
 9 aprile
+8 gennaio
 8 giugno
 20 giugno
 20 giugno
@@ -1717,6 +1721,7 @@ Siria
 1985
 1975
 1995
+2015
 1974
 1984
 1984
@@ -1754,7 +1759,6 @@ Siria
 14 giugno
 18 febbraio
 10 settembre
-18 agosto
 
 1974
 1974
@@ -1783,7 +1787,6 @@ Siria
 2001 S
 1986 A
 1990 A
-2004 A
 
 9 gennaio
 9 gennaio
@@ -1812,7 +1815,6 @@ Siria
 27 aprile
 18 maggio
 10 dicembre
-18 novembre
 
 1975
 1975
@@ -1841,7 +1843,6 @@ Siria
 1992
 1986
 1990
-2004
 19
 
 0.230
@@ -1859,6 +1860,7 @@ di ratificazione (F)
 
 Entrata in vigore
 
+Siria
 Slovacchia
 Slovenia
 Somalia
@@ -1880,6 +1882,7 @@ Trinidad e Tobago
 Tunisia
 Turchia
 Turkmenistan
+Tuvalu
 Ucraina
 Uganda
 Ungheria
@@ -1892,6 +1895,7 @@ Yemena
 Zambia
 Zimbabwe
 
+18 agosto
 30 dicembre
 12 giugno
 18 agosto
@@ -1913,6 +1917,7 @@ Zimbabwe
 28 agosto
 12 febbraio
 1° marzo
+4 marzo
 12 febbraio
 18 luglio
 18 dicembre
@@ -1922,6 +1927,7 @@ Zimbabwe
 23 agosto
 7 aprile
 
+2004 A
 1992 S
 1992 S
 1982 A
@@ -1943,6 +1949,7 @@ Zimbabwe
 1975
 1976 A
 1995 S
+2014 A
 1969
 1973 A
 1969
@@ -1958,6 +1965,7 @@ Zimbabwe
 1977 A
 1981 A
 
+18 novembre
 1° gennaio
 25 giugno
 18 novembre
@@ -1979,6 +1987,7 @@ Zimbabwe
 28 novembre
 12 maggio
 25 dicembre
+4 giugno
 26 aprile
 18 ottobre
 26 aprile
@@ -1991,6 +2000,7 @@ Zimbabwe
 14 maggio
 29 dicembre
 
+2004
 1993
 1991
 1982
@@ -2012,6 +2022,7 @@ Zimbabwe
 1975
 1976
 1991
+2014
 1970
 1973
 1970
@@ -2024,13 +2035,12 @@ Zimbabwe
 1977
 1981
 
-Riserve e dichiarazioni.
+* Riserve e dichiarazioni.
 Le riserve e dichiarazioni non sono pubblicate nella RU. I testi francesi e inglesi si possono
 consultare sul sito Internet dell’Organizzazione mondiale della proprietà intellettuale:
 www.wipo.int/treaties/fr/ od ottenere presso la Direzione del diritto internazionale pubblico
 (DDIP), Sezione trattati internazionali, 3003 Berna.
-a Yemen(Sanaa) aveva aderito alla Conv. il 29 dic. 1978 e Yemen (Aden) il 27 set. 1989.
+a Yemen (Sanaa) aveva aderito alla Conv. il 29 dic. 1978 e Yemen (Aden) il 27 set. 1989.
 Questi due Stati si sono uniti, il 22 mag. 1990, in un solo Stato denominato: «Yemen».
-*
 
 20
