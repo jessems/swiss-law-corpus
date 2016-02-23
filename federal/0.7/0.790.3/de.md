@@ -4,8 +4,8 @@ sr: "0.790.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/1978/240_240_240"
 title: "Übereinkommen vom 12. November 1974 über die Registrierung von in den Weltraum gestarteten Gegenständen"
 lang: "de"
-version: "2012-10-31"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/240_240_240/20121031/de/pdf-a/fedlex-data-admin-ch-eli-cc-1978-240_240_240-20121031-de-pdf-a.pdf"
+version: "2016-02-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/240_240_240/20160224/de/pdf-a/fedlex-data-admin-ch-eli-cc-1978-240_240_240-20160224-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 5. Dezember 19772
 Schweizerische Ratifikationsurkunde hinterlegt am 15. Februar 1978
 In Kraft getreten für die Schweiz am 15. Februar 1978
 
-(Stand am 31. Oktober 2012)
+(Stand am 24. Februar 2016)
 
 Die Vertragsstaaten,
 In Anerkennung des gemeinsamen Interesses der gesamten Menschheit an der Förderung der Erforschung und Nutzung des Weltraums zu friedlichen Zwecken,
@@ -67,6 +67,7 @@ In der Überzeugung, dass ein obligatorisches System der Registrierung von in de
 Weltraum gestarteten Gegenständen insbesondere ihre Identifizierung erleichtern
 sowie zur Anwendung und Entwicklung des Völkerrechts auf dem Gebiet der Erforschung und Nutzung des Weltraums beitragen würde,
 Sind wie folgt übereingekommen:
+
 Art. I
 Im Sinne dieses Übereinkommens
 a)
@@ -105,7 +106,7 @@ den vom jeweiligen Registerstaat bestimmt.
 
 SR 0.790
 
-Registrierung von in den Weltraum gestarteten Gegenständen
+Registrierung von in den Weltraum gestarteten Gegenständen. Übereink.
 
 0.790.3
 
@@ -214,7 +215,7 @@ zeichnerstaaten und alle beitretenden Staaten über den Zeitpunkt jeder Unterzei
 
 SR 0.790
 
-Registrierung von in den Weltraum gestarteten Gegenständen
+Registrierung von in den Weltraum gestarteten Gegenständen. Übereink.
 
 0.790.3
 
@@ -245,7 +246,7 @@ Zu Urkund dessen haben die von ihren Regierungen hierzu gehörig befugten Unterz
 
 Weltraumrecht
 
-Geltungsbereich am 31. Oktober 20128
+Geltungsbereich am 24. Februar 20168
 Vertragsstaaten
 
 Ratifikation
@@ -264,11 +265,12 @@ Brasilien
 Bulgarien
 Chile
 China
-Hongkonga
+Hongkong a
 Costa Rica
 Dänemark
 Deutschland
 EUMETSAT
+Europäische FernmeldesatellitenOrganisation (EUTELSAT)
 Europäische WeltraumOrganisation (ESA)
 Frankreich
 Griechenland
@@ -279,16 +281,15 @@ Japan
 Kanada
 Kasachstan
 Katar
+Kolumbien
 Korea (Nord-)
 Korea (Süd-)
 Kuba
+Kuwait
 Libanon
 Libyen
 Liechtenstein
-Marokko
-Mexiko
-Mongolei
-Montenegro
+Litauen
 
 9. März
 2007 B
@@ -345,6 +346,16 @@ Montenegro
 10. Juli
 1997
 
+10. Juni
+
+10. Juni
+
+8
+
+6
+
+2014
+
 2. Januar
 1979
 17. Dezember 1975
@@ -363,25 +374,26 @@ Montenegro
 2001 B
 14. März
 2012 B
+10. Januar
+2014 B
 10. März
 2009 B
 14. Oktober
 1981 B
 10. April
 1978 B
+28. April
+2014 B
 12. April
 2006 B
 8. Januar
 2010 B
 26. Februar
 1999 B
-19. September 2012 B
-1. März
-1977
-10. April
-1985
-23. Oktober
-2006 N
+8. März
+2013 B
+
+2014
 
 2. Januar
 1979
@@ -400,41 +412,45 @@ Montenegro
 2001
 14. März
 2012
+10. Januar
+2014
 10. März
 2009
 14. Oktober
 1981
 10. April
 1978
+28. April
+2014
 12. April
 2006
 8. Januar
 2010
 26. Februar
 1999
-19. September 2012
-1. März
-1977
-10. April
-1985
-3. Juni
-2006
-
-8
-
-6
+8. März
+2013
 
 AS 1978 240, 1979 1565, 1982 1738, 1985 1694, 1987 1220, 1990 1997, 2004 4115,
-2007 5197, 2012 2027 6037. Eine aktualisierte Fassung des Geltungsbereiches findet sich
-auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
+2007 5197, 2012 2027 6037 und 2016 797. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
+
+Registrierung von in den Weltraum gestarteten Gegenständen. Übereink.
 
 0.790.3
 
-Registrierung von in den Weltraum gestarteten Gegenständen
-
 Vertragsstaaten
 
-Niederlandeb
+Ratifikation
+Beitritt (B)
+Nachfolgeerklärung (N)
+
+Inkrafttreten
+
+Marokko
+Mexiko
+Mongolei
+Montenegro
+Niederlande b
 Aruba
 Curaçao
 Karibische Gebiete (Bonaire,
@@ -470,20 +486,30 @@ Gebiete unter territorialer
 Souveränität des Vereinigten
 Königreichs
 
-Ratifikation
-Beitritt (B)
-Nachfolgeerklärung (N)
+19. September 2012 B
+1. März
+1977
+10. April
+1985
+23. Oktober
+2006 N
+
+19. September 2012
+1. März
+1977
+10. April
+1985
+3. Juni
+2006
 
 26. Januar
 26. Januar
 
-Inkrafttreten
+26. Januar
+26. Januar
 
 1981
 1981
-
-26. Januar
-26. Januar
 
 1981
 1981
@@ -611,15 +637,6 @@ Zypern**
 
 6. Juli
 
-*
-**
-
-a
-
-b
-
-8
-
 Inkrafttreten
 
 1978 B
@@ -628,12 +645,15 @@ Inkrafttreten
 
 1978
 
-Vorbehalte und Erklärungen
-Einwendungen
-Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht.
-Die Originaltexte können unter: http://treaties.un.org/ eingesehen oder bei der DV/EDA,
-Sektion Staatsverträge, 3003 Bern bezogen werden.
-Vom 30. März 1978 bis zum 30. Juni 1997 war das Übereinkommen auf Grund einer
+* Vorbehalte und Erklärungen
+** Einwendungen
+Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht. Die
+Originaltexte können unter: http://treaties.un.org/ eingesehen oder bei der DV/EDA, Sektion Staatsverträge, 3003 Bern bezogen werden.
+a Vom 30. März 1978 bis zum 30. Juni 1997 war das Übereinkommen auf Grund einer
 Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar. Seit dem
-1. Juli 1997 bildet Hongkong eine besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund der chinesischen Erklärung vom 6. Juni 1997 ist das Übereinkommen seit dem 1. Juli 1997 auch in der SAR Hongkong.
-Für das Königreich in Europa.
+1. Juli 1997 bildet Hongkong eine besondere Verwaltungsregion (SAR) der Volksrepublik
+China. Auf Grund der chinesischen Erklärung vom 6. Juni 1997 ist das Übereinkommen
+seit dem 1. Juli 1997 auch in der SAR Hongkong.
+b Für das Königreich in Europa.
+
+8
