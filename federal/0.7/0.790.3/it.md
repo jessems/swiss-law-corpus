@@ -4,8 +4,8 @@ sr: "0.790.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/1978/240_240_240"
 title: "Convenzione del 12 novembre 1974 sull'immatricolazione degli oggetti lanciati nello spazio extra-atmosferico"
 lang: "it"
-version: "2012-10-31"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/240_240_240/20121031/it/pdf-a/fedlex-data-admin-ch-eli-cc-1978-240_240_240-20121031-it-pdf-a.pdf"
+version: "2016-02-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/240_240_240/20160224/it/pdf-a/fedlex-data-admin-ch-eli-cc-1978-240_240_240-20160224-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,35 +21,35 @@ Approvata dall’Assemblea federale il 5 dicembre 19772
 Ratificata con strumento depositato dalla Svizzera il 15 febbraio 1978
 Entrata in vigore per la Svizzera il 15 febbraio 1978
 
-(Stato 31 ottobre 2012)
+(Stato 24 febbraio 2016)
 
 Gli Stati partecipi della presente Convenzione,
-Riconoscendo che è interesse comune dell’umanità favorire l’esplorazione e l’impiego dello spazio extra-atmosferico per scopi pacifici,
+Riconoscendo che è interesse comune dell’umanità favorire l’esplorazione e l’impiego dello spazio extra-atmosferico per scopi pacifici;
 Richiamando che il Trattato sulle norme d’esplorazione e utilizzazione dello spazio
 extra-atmosferico, compresi la Luna e gli altri corpi celesti, del 27 gennaio 19673,
 afferma che gli Stati assumono la responsabilità internazionale per le attività nazionali nello spazio extra-atmosferico e menziona lo Stato sul cui registro è iscritto un
-oggetto lanciato nello spazio,
+oggetto lanciato nello spazio;
 Richiamando parimente che l’Accordo sul salvataggio ed il ricupero dei cosmonauti
 nonché sulla restituzione degli oggetti lanciati nello spazio extra-atmosferico, del 22
 aprile 19684 prevede che l’autorità di lancio deve fornire, a domanda, i dati per
 l’identificazione, se vuole che un oggetto da essa lanciato nello spazio e trovato oltre
-i suoi limiti territoriali gli sia restituito.
+i suoi limiti territoriali gli sia restituito;
 Richiamando inoltre che la Convenzione sulla responsabilità internazionale per
 danni cagionati da oggetti spaziali, del 29 marzo 19725 stabilisce norme e procedure
 internazionali concernenti la responsabilità assunta dagli Stati di lancio per danni
-cagionati dai loro oggetti speziali,
+cagionati dai loro oggetti speziali;
 Desiderosi, tenuto conto del Trattato sulle norme d’esplorazione e utilizzazione dello
 spazio extra-atmosferico, compresi la Luna e gli altri corpi celesti, di predisporre
 l’immatricolazione nazionale, da parte degli Stati di lancio, degli oggetti spaziali
-lanciati,
+lanciati;
 Desiderosi inoltre di stabilire un registro centrale degli oggetti lanciati nello spazio
-extra-atmosferico, nel quale sia obbligatorio iscriverli e che venga tenuto dal Segretario generale dell’Organizzazione delle Nazioni Unite,
+extra-atmosferico, nel quale sia obbligatorio iscriverli e che venga tenuto dal Segretario generale dell’Organizzazione delle Nazioni Unite;
 Parimente desiderosi di fornire agli Stati partecipi mezzi e procedure suppletive per
-aiutarli ad identificare gli oggetti speziali,
+aiutarli ad identificare gli oggetti speziali;
+
 RU 1978 240; FF 1977 II 345
 1
-Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
-presente Raccolta.
+Dal testo originale francese.
 2
 RU 1978 239
 3
@@ -70,6 +70,7 @@ nello spazio extra-atmosferico faciliterebbe segnatamente l’identificazione de
 oggetti e contribuirebbe all’applicazione e allo sviluppo del diritto internazionale
 sull’esplorazione e l’utilizzazione dello spazio extra-atmosferico,
 hanno convenuto quanto segue:
+
 Art. I
 Ai fini della presente Convenzione:
 a)
@@ -113,7 +114,7 @@ IV.
 
 2
 
-Immatricolazione degli oggetti lanciati nello spazio extra-atmosferico
+Immatricolazione degli oggetti lanciati nello spazio extra-atmosferico. Conv.
 
 0.790.3
 
@@ -222,7 +223,7 @@ dell’Organizzazione delle Nazioni Unite, onde riscontrare, al lume delle esper
 fatte durante il periodo trascorso, se il testo richieda una revisione. Tuttavia, cinque
 4
 
-Immatricolazione degli oggetti lanciati nello spazio extra-atmosferico
+Immatricolazione degli oggetti lanciati nello spazio extra-atmosferico. Conv.
 
 0.790.3
 
@@ -249,7 +250,7 @@ hanno firmato la presente Convenzione, aperta alla firma in Nuova York il quatto
 
 Diritto spaziale
 
-Campo d'applicazione il 31 ottobre 20126
+Campo d’applicazione il 24 febbraio 20166
 Stati partecipanti
 
 Ratifica
@@ -276,6 +277,7 @@ Hong Konga
 Cipro**
 Corea (Sud)
 Corea (Nord)
+Colombia
 Costa Rica
 Cuba
 Danimarca
@@ -289,12 +291,8 @@ India
 Indonesia
 Italia
 Kazakstan
+Kuwait
 Libano
-Libia
-Liechtenstein
-Marocco
-Messico
-Mongolia
 
 2 gennaio
 9 marzo
@@ -315,6 +313,7 @@ Mongolia
 6 luglio
 14 ottobre
 10 marzo
+10 gennaio
 14 ottobre
 10 aprile
 1° aprile
@@ -328,12 +327,8 @@ Mongolia
 16 luglio
 8 dicembre
 11 gennaio
+28 aprile
 12 aprile
-8 gennaio
-26 febbraio
-19 settembre
-1° marzo
-10 aprile
 
 6
 
@@ -360,6 +355,7 @@ Entrata in vigore
 1978 A
 1981 A
 2009 A
+2014 A
 2010 A
 1978 A
 1977
@@ -373,12 +369,8 @@ Entrata in vigore
 1997 A
 2005 A
 2001 A
+2014 A
 2006 A
-2010 A
-1999 A
-2012 A
-1977
-1985
 
 2 gennaio
 1979
@@ -412,6 +404,8 @@ Entrata in vigore
 1981
 10 marzo
 2009
+10 gennaio
+2014
 14 ottobre
 2010
 10 aprile
@@ -435,26 +429,17 @@ Entrata in vigore
 8 dicembre 2005
 11 gennaio
 2001
+28 aprile
+2014
 12 aprile
 2006
-8 gennaio
-2010
-26 febbraio
-1999
-19 settembre 2012
-1° marzo
-1977
-10 aprile
-1985
 
 RU 1978 240, 1979 1565, 1982 1738, 1985 1694, 1987 1220, 1990 1997, 2004 4115,
-2007 5197, 2012 2027 e 6037.
+2007 5197, 2012 2027 6037 e 2016 797.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
 DFAE (www.dfae.admin.ch/trattati).
 
-0.790.3
-
-Immatricolazione degli oggetti lanciati nello spazio extra-atmosferico
+Immatricolazione degli oggetti lanciati nello spazio extra-atmosferico. Conv.
 
 Stati partecipanti
 
@@ -463,61 +448,122 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Libia
+8 gennaio
+Liechtenstein
+26 febbraio
+Lituania
+8 marzo
+Marocco
+19 settembre
+Messico
+1° marzo
+Mongolia
+10 aprile
 Montenegro
+23 ottobre
 Niger
+22 dicembre
 Nigeria
+6 luglio
 Norvegia
+28 giugno
+Organizzazione europea per le
+telecomunicazioni a mezzo satellite
+(EUTELSAT)
+10 giugno
 Paesi Bassib
 Aruba
+26 gennaio
 Curaçao
+26 gennaio
 Parte caraibica (Bonaire,
 Sant’Eustachio e Saba)
+26 gennaio
 Sint Maarten
+26 gennaio
 Pakistan
+27 febbraio
 Perù
+21 marzo
 Polonia
+22 novembre
 Qatar
+14 marzo
 Regno Unito
+30 marzo
 Anguilla
+30 marzo
 Territori sotto la sovranità
 territoriale del Regno Unito
+30 marzo
 Russia
+13 gennaio
 Saint Vincent e Grenadine
+27 aprile
 Seicelle
+28 dicembre
 Serbia
+12 marzo
 Slovacchia
+28 maggio
 Spagna
+20 dicembre
 Stati Uniti
+15 settembre
 Sudafrica
+27 gennaio
 Svezia
+9 giugno
 Svizzera
+15 febbraio
 Turchia*
+21 giugno
 Ucraina
-Ungheria
-Uruguay
+14 settembre
 
-23 ottobre
-22 dicembre
-6 luglio
-28 giugno
+0.790.3
 
+Entrata in vigore
+
+2010 A
+1999 A
+2013 A
+2012 A
+1977
+1985
 2006 S
 1976
 2009 A
 1995 A
 
+8 gennaio
+26 febbraio
+8 marzo
+19 settembre
+1° marzo
+10 aprile
 3 giugno
 22 dicembre
 6 luglio
 28 giugno
 
+2010
+1999
+2013
+2012
+1977
+1985
 2006
 1976
 2009
 1995
 
-26 gennaio
-26 gennaio
+2014
+
+10 giugno
+
+2014
 
 1981
 1981
@@ -527,15 +573,6 @@ Uruguay
 
 1981
 1981
-
-26 gennaio
-26 gennaio
-27 febbraio
-21 marzo
-22 novembre
-14 marzo
-30 marzo
-30 marzo
 
 1981
 1981
@@ -564,22 +601,6 @@ Uruguay
 1978
 1978
 
-30 marzo
-13 gennaio
-27 aprile
-28 dicembre
-12 marzo
-28 maggio
-20 dicembre
-15 settembre
-27 gennaio
-9 giugno
-15 febbraio
-21 giugno
-14 settembre
-26 ottobre
-18 agosto
-
 1978
 1978
 1999 S
@@ -593,8 +614,6 @@ Uruguay
 1978
 2006 A
 1977
-1977
-1977 A
 
 30 marzo
 13 gennaio
@@ -609,8 +628,6 @@ Uruguay
 15 febbraio
 21 giugno
 14 settembre
-26 ottobre
-18 agosto
 
 1978
 1978
@@ -625,34 +642,47 @@ Uruguay
 1978
 2006
 1977
-1977
-1977
-
-*
-**
-
-a
-
-b
-
-Entrata in vigore
-
-Riserve e dichiarazioni.
-Obiezioni.
-Le riserve, le dichiarazioni e le obiezioni non sono pubblicate nella RU. I testi originali
-possono essere consultati sul sito Internet dell’Organizzazione delle Nazioni Unite:
-http://treaties.un.org/ oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
-Dal 30 mar. 1978 al 30 giu. 1997, la Conv. era applicabile a Hong Kong in base a una
-dichiarazione d’estensione territoriale del Regno Unito. Dal 1° lug. 1997, Hong Kong è
-diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese.
-In virtù della dichiarazione cinese del 6 giu. 1997, la Conv. è applicabile anche alla RAS
-Hong Kong dal 1° lug. 1997.
-Per il Regno in Europa.
 
 7
 
 0.790.3
 
-8
-
 Diritto spaziale
+
+Stati partecipanti
+
+Ratifica
+Adesione (A)
+Dichiarazione di
+successione (S)
+
+Ungheria
+Uruguay
+
+26 ottobre
+18 agosto
+
+Entrata in vigore
+
+1977
+1977 A
+
+26 ottobre
+18 agosto
+
+1977
+1977
+
+* Riserve e dichiarazioni.
+** Obiezioni.
+Le riserve, dichiarazioni ed obiezioni, non sono pubblicate nella RU. I testi originali possono essere consultati sul sito Internet dell’Organizzazione delle Nazioni Unite:
+http://treaties.un.org/ oppure ottenuti presso la Direzione del diritto internazionale pubblico
+(DDIP), Sezione Trattati internazionali, 3003 Berna.
+a Dal 30 mar. 1978 al 30 giu. 1997, la Conv. era applicabile a Hong Kong in base a una
+dichiarazione d’estensione territoriale del Regno Unito. Dal 1° lug. 1997, Hong Kong è
+diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In
+virtù della dichiarazione cinese del 6 giu. 1997, la Conv. è applicabile anche alla RAS
+Hong Kong dal 1° lug. 1997.
+b Per il Regno in Europa.
+
+8
