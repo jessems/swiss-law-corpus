@@ -4,8 +4,8 @@ sr: "0.748.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/63/1377_1378_1381"
 title: "Übereinkommen vom 7. Dezember 1944 über die internationale Zivilluftfahrt"
 lang: "de"
-version: "2014-08-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/63/1377_1378_1381/20140812/de/pdf-a/fedlex-data-admin-ch-eli-cc-63-1377_1378_1381-20140812-de-pdf-a.pdf"
+version: "2016-02-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/63/1377_1378_1381/20160225/de/pdf-a/fedlex-data-admin-ch-eli-cc-63-1377_1378_1381-20160225-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 13. Dezember 1946
 Schweizerische Ratifikationsurkunde hinterlegt am 6. Februar 1947
 In Kraft getreten für die Schweiz am 4. April 1947
 
-(Stand am 12. August 2014)
+(Stand am 25. Februar 2016)
 
 Einleitung
 In der Erwägung, dass die künftige Entwicklung der internationalen Zivilluftfahrt in
@@ -47,7 +47,7 @@ Die Vertragsstaaten anerkennen, dass jeder Staat im Luftraum über seinem Hoheit
 
 AS 1971 1305; BBl 1946 III 608
 1
-Der Originaltext findet sich in der französischen Ausgabe der Gesetzessammlung.
+Übersetzung des französischen Originaltexts.
 2
 Die vorliegende deutsche Übersetzung des Übereinkommens ersetzt diejenige in BS 13 615.
 
@@ -100,8 +100,7 @@ a)
 
 Die Vertragsstaaten anerkennen, dass sich jeder Staat der Anwendung von
 Waffen gegen im Flug befindliche Zivilluftfahrzeuge enthalten muss und
-dass im Falle des Abfangens das Leben der Personen an Bord und die
-Sicherheit des Luftfahrzeuges nicht gefährdet werden dürfen. Diese Bestimmung ist nicht so auszulegen, als ändere sie in irgendeiner Weise die in der
+dass im Falle des Abfangens das Leben der Personen an Bord und die Sicherheit des Luftfahrzeuges nicht gefährdet werden dürfen. Diese Bestimmung ist nicht so auszulegen, als ändere sie in irgendeiner Weise die in der
 Charta der Vereinten Nationen4 niedergelegten Rechte und Pflichten der
 Staaten.
 
@@ -111,8 +110,7 @@ Die Vertragsstaaten anerkennen, dass jeder Staat in Ausübung seiner Souveränit
 überfliegt oder wenn ausreichende Gründe für die Schlussfolgerung vorliegen, dass es zu Zwecken benützt wird, die mit den Zielen dieses Übereinkommens unvereinbar sind; er kann einem solchen Luftfahrzeug auch alle
 sonstigen Anweisungen erteilen, um derartige Verletzungen zu beenden. Zu
 diesem Zweck können sich die Vertragsstaaten aller geeigneten Mittel bedienen, die im Einklang mit den einschlägigen Regeln des Völkerrechts stehen, einschliesslich der einschlägigen Bestimmungen dieses Übereinkommens, insbesondere mit Absatz a dieses Artikels. Jeder Vertragsstaat erklärt
-sich einverstanden, seine geltenden Vorschriften über das Abfangen von
-Zivilluftfahrzeugen zu veröffentlichen.
+sich einverstanden, seine geltenden Vorschriften über das Abfangen von Zivilluftfahrzeugen zu veröffentlichen.
 
 Eingefügt durch das Prot. vom 10. Mai 1984, von der BVers genehmigt am 2. Dez. 1985,
 für die Schweiz in Kraft seit 1. Okt. 1998 (AS 2004 4000 3997; BBl 1985 II 185).
@@ -124,8 +122,7 @@ Internationale Zivilluftfahrt. Übereink.
 
 c)
 
-Jedes Zivilluftfahrzeug hat eine in Übereinstimmung mit Absatz b dieses
-Artikels erteilte Anweisung zu befolgen. Zu diesem Zweck nimmt jeder Vertragsstaat alle erforderlichen Bestimmungen in seine nationalen Gesetze und
+Jedes Zivilluftfahrzeug hat eine in Übereinstimmung mit Absatz b dieses Artikels erteilte Anweisung zu befolgen. Zu diesem Zweck nimmt jeder Vertragsstaat alle erforderlichen Bestimmungen in seine nationalen Gesetze und
 Vorschriften auf, um eine derartige Befolgung für alle Zivilluftfahrzeuge
 verbindlich zu machen, die in diesem Staat eingetragen sind oder von einem
 Halter betrieben werden, der seinen Hauptgeschäftssitz oder seinen ständigen Aufenthalt in diesem Staat hat. Jeder Vertragsstaat unterwirft jegliche
@@ -449,6 +446,8 @@ ernennen, die der Untersuchung beiwohnen, und der die Untersuchung durchführend
 Angelegenheit mitzuteilen.
 Art. 27
 
+5
+
 Befreiung von Beschlagnahme wegen Patentverletzung
 
 a)
@@ -461,13 +460,11 @@ sich ziehen, dass Bauart, Mechanismus, Teile, Zubehör oder der Betrieb des
 Luftfahrzeuges ein in dem Staat, in dessen Hoheitsgebiet das Luftfahrzeug
 einfliegt, ordnungsgemäss erteiltes oder eingetragenes Patent, Muster oder
 Modell verletzen, wobei Einverständnis darüber besteht, dass in dem Staat,
-in den das Luftfahrzeug einfliegt, in keinem Falle die Hinterlegung einer
-Sicherheit in Zusammenhang mit der vorgenannten Befreiung von Beschlagnahme oder Zurückhaltung des Luftfahrzeuges verlangt werden darf.
+in den das Luftfahrzeug einfliegt, in keinem Falle die Hinterlegung einer Sicherheit in Zusammenhang mit der vorgenannten Befreiung von Beschlagnahme oder Zurückhaltung des Luftfahrzeuges verlangt werden darf.
 
 b)
 
-Die Bestimmungen des Absatzes a) dieses Artikels finden auch auf die
-Lagerung von Ersatzteilen und Ersatzausrüstung für das Luftfahrzeug sowie
+Die Bestimmungen des Absatzes a) dieses Artikels finden auch auf die Lagerung von Ersatzteilen und Ersatzausrüstung für das Luftfahrzeug sowie
 auf das Recht Anwendung, diese bei Instandsetzung eines Luftfahrzeuges
 eines Vertragsstaates im Hoheitsgebiet eines anderen Vertragsstaates zu
 verwenden und einzubauen, vorausgesetzt, dass dieser gelagerte patentierte
@@ -475,18 +472,22 @@ Teil oder Ausrüstungsgegenstand weder in dem Vertragsstaat, in den das
 Luftfahrzeug eingeflogen ist, verkauft oder abgegeben, noch aus diesem
 Staat zu gewerblichen Zwecken ausgeführt wird.
 
-9
-
-0.748.0
 c)
-
-Art. 28
-
-Luftfahrt
 
 Die Vergünstigungen dieses Artikels gelten nur für die Vertragsstaaten dieses Übereinkommens, die entweder 1) Parteien der internationalen Übereinkunft zum Schutze des gewerblichen Eigentums und deren Änderungen5
 sind, oder 2) Patentgesetze erlassen haben, welche die Erfindungen von
+
+SR 0.232.01/.02
+
+9
+
+0.748.0
+
+Luftfahrt
+
 Staatsangehörigen der anderen Vertragsstaaten dieses Übereinkommens anerkennen und ihnen angemessenen Schutz gewähren.
+Art. 28
+
 Luftfahrteinrichtungen und vereinheitlichte Systeme
 
 Jeder Vertragsstaat verpflichtet sich, soweit er es für durchführbar hält,
@@ -514,11 +515,6 @@ In Luftfahrzeugen mitzuführende Papiere
 Jedes in der internationalen Luftfahrt verwendete Luftfahrzeug eines Vertragsstaates
 hat gemäss den in diesem Übereinkommen vorgeschriebenen Bedingungen folgende
 Papiere mitzuführen:
-
-5
-
-10
-
 a)
 
 seinen Eintragungsschein;
@@ -549,33 +545,30 @@ g)
 wenn es Fracht befördert, ein Verzeichnis und ausführliche Erklärungen der
 Fracht.
 
-SR 0.232.01/.02
-
-Internationale Zivilluftfahrt. Übereink.
-
 Art. 30
-
-0.748.0
-
-Luftfahrzeugfunkausrüstung
-
 a)
 
+10
+
+Luftfahrzeugfunkausrüstung
 Die Luftfahrzeuge jedes Vertragsstaates dürfen in oder über dem Hoheitsgebiet anderer Vertragsstaaten Funksendegeräte nur mitführen, wenn von den
 zuständigen Behörden des Staates, in dem das Luftfahrzeug eingetragen ist,
 eine Bewilligung zum Einbau und Betrieb dieser Geräte ausgestellt worden
+
+Internationale Zivilluftfahrt. Übereink.
+
+0.748.0
+
 ist. Die Funksendegeräte sind im Hoheitsgebiet des überflogenen Staates
 gemäss den von diesem Staat festgelegten Vorschriften zu benutzen.
-
 b)
+
+Art. 31
 
 Funksendegeräte dürfen nur von den Mitgliedern der Flugbesatzung benutzt
 werden, die für diesen Zweck einen besonderen Ausweis besitzen, der von
 den zuständigen Behörden des Staates, in dem das Luftfahrzeug eingetragen
 ist, ausgestellt ist.
-
-Art. 31
-
 Lufttüchtigkeitszeugnisse
 
 Jedes in der internationalen Luftfahrt verwendete Luftfahrzeug muss mit einem
@@ -614,25 +607,25 @@ Für jedes in der internationalen Luftfahrt verwendete Luftfahrzeug ist ein Bord
 zu führen, in das nähere Angaben über das Luftfahrzeug, seine Besatzung und jede
 Flugreise in der auf Grund dieses Übereinkommens jeweils vorgeschriebenen Weise
 einzutragen sind.
-
-11
-
-0.748.0
 Art. 35
-
-Luftfahrt
-
-Frachtbeschränkungen
-
 a)
 
+Frachtbeschränkungen
 Kriegsmunition und Kriegsmaterial dürfen von den in der internationalen
 Luftfahrt verwendeten Luftfahrzeugen in oder über dem Hoheitsgebiet eines
 Staates nur mit Genehmigung dieses Staates befördert werden. Jeder Staat
 bestimmt durch Vorschriften, was im Sinne dieses Artikels als Kriegsmunition oder Kriegsmaterial gilt, wobei im Interesse der Einheitlichkeit auf die
-von der Internationalen Zivilluftfahrtorganisation jeweils verfassten Empfehlungen gebührend Bedacht zu nehmen ist.
 
+11
+
+0.748.0
+
+Luftfahrt
+
+von der Internationalen Zivilluftfahrtorganisation jeweils verfassten Empfehlungen gebührend Bedacht zu nehmen ist.
 b)
+
+Art. 36
 
 Jeder Vertragsstaat behält sich das Recht vor, aus Gründen der öffentlichen
 Ordnung und Sicherheit die Beförderung anderer als der in Absatz a) genannten Gegenstände in oder über seinem Hoheitsgebiet zu regeln oder zu
@@ -641,9 +634,6 @@ der internationalen Luftfahrt verwendeten Luftfahrzeugen und den in gleicher Wei
 welche die Beförderung und Verwendung von Geräten in Luftfahrzeugen
 beeinträchtigen könnte, die für den Betrieb oder die Navigation des Luftfahrzeuges oder die Sicherheit des Personals oder der Fluggäste notwendig
 sind.
-
-Art. 36
-
 Lichtbildgerät
 
 Jeder Vertragsstaat kann die Verwendung von Lichtbildgerät in Luftfahrzeugen über
@@ -681,8 +671,6 @@ d)
 
 Zulassung des Betriebs- und Wartungspersonals;
 
-Internationale Zivilluftfahrt. Übereink.
-
 e)
 
 Lufttüchtigkeit der Luftfahrzeuge;
@@ -702,6 +690,8 @@ Bordbücher;
 i)
 
 Luftfahrtkarten;
+
+Internationale Zivilluftfahrt. Übereink.
 
 j)
 
@@ -748,12 +738,7 @@ Der Inhaber eines Ausweises, der den Bedingungen, die in der internationalen Nor
 voll entspricht, hat als Vermerk in seinem Ausweis oder als dessen Anhang
 eine vollständige Aufzählung der Einzelheiten zu enthalten, in denen er diesen Bedingungen nicht entspricht.
 
-13
-
-0.748.0
 Art. 40
-
-Luftfahrt
 
 Gültigkeit der Zeugnisse und Ausweise mit Vermerken
 
@@ -763,7 +748,12 @@ des Staates oder der Staaten, in deren Hoheitsgebiet eingeflogen wird, teilnehme
 Die Eintragung oder Verwendung eines solchen Luftfahrzeuges oder zugelassenen
 Luftfahrzeugteiles in einem anderen Staat als demjenigen, in dem die ursprüngliche
 Zulassung erfolgte, bleibt dem Ermessen des Staates überlassen, in den das Luftfahrzeug oder Luftfahrzeugteil eingeführt wird.
+13
+
+0.748.0
 Art. 41
+
+Luftfahrt
 
 Anerkennung bestehender Lufttüchtigkeitsnormen
 
@@ -807,10 +797,6 @@ b)
 
 die Konstruktion und den Betrieb von Luftfahrzeugen zu friedlichen Zwecken zu fördern;
 
-Internationale Zivilluftfahrt. Übereink.
-
-0.748.0
-
 c)
 
 die Errichtung von Luftstrassen, Flughäfen und Luftfahrteinrichtungen für
@@ -829,6 +815,10 @@ f)
 
 zu gewährleisten, dass die Rechte der Vertragsstaaten voll geachtet werden
 und jeder Vertragsstaat eine gerechte Möglichkeit zum Betrieb internationaler Fluglinienunternehmen hat;
+
+Internationale Zivilluftfahrt. Übereink.
+
+0.748.0
 
 g)
 
@@ -868,10 +858,23 @@ Die Organisation geniesst im Hoheitsgebiet jedes Vertragsstaates die zur Ausübu
 ihrer Tätigkeiten notwendige rechtliche Stellung. Wo immer es mit der Verfassung
 und den Gesetzen des betreffenden Staates vereinbar ist, wird ihr volle Rechtspersönlichkeit zuerkannt.
 
+Kapitel VIII
+Die Versammlung
+Art. 48
+a)7
+
 6
+7
+
+Tagungen der Versammlung und Abstimmung
+Die Versammlung tritt mindestens einmal innerhalb von drei Jahren zusammen und ist vom Rat zu gegebener Zeit an einen geeigneten Ort einzuberufen. Sie kann auf Einberufung durch den Rat oder durch ein an das Generalsekretariat zu richtendes Gesuch einer Anzahl von Vertragsstaaten, welche
 
 Fassung gemäss Prot. vom 14. Juni 1954, genehmigt durch die BVers am 12. März 1956,
 für die Schweiz in Kraft seit 16. Mai 1958 (AS 1958 283; BBl 1955 II 495).
+Bereinigt durch das Prot. vom 14. Juni 1954, genehmigt durch die BVers am
+12. März 1956 (AS 1957 202; BBl 1955 II 495) und vom 15. Sept. 1962, genehmigt durch
+die BVers am 19. Juli 1963, für die Schweiz in Kraft seit 11. Sept. 1975 (AS 1976 496,
+BBl 1963 II 192).
 
 15
 
@@ -879,17 +882,7 @@ für die Schweiz in Kraft seit 16. Mai 1958 (AS 1958 283; BBl 1955 II 495).
 
 Luftfahrt
 
-Kapitel VIII
-Die Versammlung
-Art. 48
-
-Tagungen der Versammlung und Abstimmung
-
-a)7
-
-Die Versammlung tritt mindestens einmal innerhalb von drei Jahren zusammen und ist vom Rat zu gegebener Zeit an einen geeigneten Ort einzuberufen. Sie kann auf Einberufung durch den Rat oder durch ein an das Generalsekretariat zu richtendes Gesuch einer Anzahl von Vertragsstaaten, welche
 mindestens einem Fünftel der Gesamtzahl gleichkommt, jederzeit eine ausserordentliche Tagung abhalten.
-
 b)
 
 Alle Vertragsstaaten haben das gleiche Recht, bei den Tagungen der Versammlung vertreten zu sein, und jedem Vertragsstaat steht eine Stimme zu.
@@ -925,26 +918,14 @@ d)
 Bestimmung ihrer eigenen Geschäftsordnung und Bildung der Unterkommissionen, die ihr allenfalls notwendig oder wünschenswert erscheinen;
 
 e)8 Abstimmung über die jährlichen Haushaltpläne und Festlegung der Finanzgebarung der Organisation gemäss den Bestimmungen des Kapitels XII;
-f)
-
-7
 
 8
 
 16
 
+f)
+
 Überprüfung der Ausgaben und Genehmigung der Buchführung der Organisation;
-
-Bereinigt durch das Prot. vom 14. Juni 1954, genehmigt durch die BVers am
-12. März 1956 (AS 1957 202; BBl 1955 II 495) und vom 15. Sept. 1962, genehmigt durch
-die BVers am 19. Juli 1963, für die Schweiz in Kraft seit 11. Sept. 1975 (AS 1976 496,
-BBl 1963 II 192).
-Fassung gemäss Prot. vom 14. Juni 1954, genehmigt durch die BVers am 12. März 1956,
-für die Schweiz in Kraft seit 12. Dez. 1956 (AS 1957 202; BBl 1955 II 495).
-
-Internationale Zivilluftfahrt. Übereink.
-
-0.748.0
 
 g)
 
@@ -970,6 +951,13 @@ an die Vertragsstaaten gemäss den Bestimmungen des Kapitels XXI;
 k)
 
 Behandlung aller Angelegenheiten, die in den Aufgabenbereich der Organisation fallen und nicht ausdrücklich dem Rat zugewiesen sind.
+
+Fassung gemäss Prot. vom 14. Juni 1954, genehmigt durch die BVers am 12. März 1956,
+für die Schweiz in Kraft seit 12. Dez. 1956 (AS 1957 202; BBl 1955 II 495).
+
+Internationale Zivilluftfahrt. Übereink.
+
+0.748.0
 
 Kapitel IX
 Der Rat
@@ -1005,17 +993,6 @@ Der Rat wählt seinen Präsidenten für eine Amtsdauer von drei Jahren. Der Prä
 kann wiedergewählt werden. Er hat kein Stimmrecht. Der Rat wählt aus seinen
 Mitgliedern einen oder mehrere Vizepräsidenten, die ihr Stimmrecht behalten, wenn
 sie das Amt des Präsidenten ausüben. Der Präsident muss nicht aus den Vertretern
-9
-
-Fassung des zweiten Satzes gemäss Prot. vom 26. Okt. 1990, für die Schweiz in Kraft seit
-28. Nov. 2002 (AS 2004 4002).
-
-17
-
-0.748.0
-
-Luftfahrt
-
 der Mitglieder des Rates gewählt werden; falls aber ein Vertreter gewählt wird, gilt
 sein Sitz als frei und ist von dem Staat, den er vertreten hat, zu besetzen. Die Aufgaben des Präsidenten sind:
 a)
@@ -1035,7 +1012,20 @@ Art. 52
 Abstimmung im Rat
 
 Beschlüsse des Rates bedürfen der Zustimmung der Mehrheit seiner Mitglieder. Der
-Rat kann seine Vollmacht für jede bestimmte Angelegenheit einem aus Ratsmitgliedern bestehenden Ausschuss übertragen. Gegen die Beschlüsse eines Ausschusses des Rates kann jeder interessierte Vertragsstaat beim Rat Berufung einlegen.
+Rat kann seine Vollmacht für jede bestimmte Angelegenheit einem aus Ratsmitgliedern bestehenden Ausschuss übertragen. Gegen die Beschlüsse eines Aus-
+
+9
+
+Fassung des zweiten Satzes gemäss Prot. vom 26. Okt. 1990, für die Schweiz in Kraft seit
+28. Nov. 2002 (AS 2004 4002).
+
+17
+
+0.748.0
+
+Luftfahrt
+
+schusses des Rates kann jeder interessierte Vertragsstaat beim Rat Berufung einlegen.
 Art. 53
 
 Teilnahme ohne Stimmrecht
@@ -1091,14 +1081,9 @@ gemäss den Bestimmungen des Kapitels XI zu treffen;
 
 i)
 
-Informationen über den Fortschritt der Luftfahrt und den Betrieb von internationalen Fluglinien einschliesslich von Informationen über die Betriebs-
-
-Internationale Zivilluftfahrt. Übereink.
-
-0.748.0
-
-kosten und nähere Angaben über die den Fluglinienunternehmen aus öffentlichen Mitteln gewährte finanzielle Unterstützung einzuholen, zu sammeln,
+Informationen über den Fortschritt der Luftfahrt und den Betrieb von internationalen Fluglinien einschliesslich von Informationen über die Betriebskosten und nähere Angaben über die den Fluglinienunternehmen aus öffentlichen Mitteln gewährte finanzielle Unterstützung einzuholen, zu sammeln,
 zu prüfen und zu veröffentlichen;
+
 j)
 
 den Vertragsstaaten jede Verletzung dieses Übereinkommens sowie jede
@@ -1114,6 +1099,10 @@ l)
 
 gemäss den Bestimmungen des Kapitels VI dieses Übereinkommens internationale Normen und Empfehlungen anzunehmen, sie aus Zweckmässigkeitsgründen als Anhänge zu diesem Übereinkommen zu bezeichnen und
 allen Vertragsstaaten die getroffenen Massnahmen bekanntzugeben;
+
+Internationale Zivilluftfahrt. Übereink.
+
+0.748.0
 
 m) Empfehlungen der Luftfahrtkommission zur Änderung der Anhänge zu prüfen und gemäss den Bestimmungen des Kapitels XX Massnahmen zu treffen;
 n)
@@ -1154,12 +1143,6 @@ e)
 
 auf Ersuchen eines Vertragsstaates jede Sachlage untersuchen, die vermeidbare Hindernisse für die Entwicklung der internationalen Luftfahrt darzustellen scheint, und nach der Untersuchung die ihm wünschenswert erscheinenden Berichte herausgeben.
 
-19
-
-0.748.0
-
-Luftfahrt
-
 Kapitel X
 Die Luftfahrtkommission
 Art. 5610
@@ -1167,8 +1150,20 @@ Art. 5610
 Namhaftmachung und Ernennung der Kommissionsmitglieder
 
 Die Luftfahrtkommission setzt sich aus 19 Mitgliedern zusammen, die vom Rat aus
-den von Vertragsstaaten namhaft gemachten Personen ernannt werden. Diese Personen müssen über die entsprechende Befähigung und Erfahrung auf den wissenschaftlichen und praktischen Gebieten der Luftfahrt verfügen. Der Rat hat alle Vertragsstaaten zu ersuchen, Bewerber namhaft zu machen. Der Präsident der
-Luftfahrtkommission wird vom Rat ernannt.
+den von Vertragsstaaten namhaft gemachten Personen ernannt werden. Diese Personen müssen über die entsprechende Befähigung und Erfahrung auf den wissenschaftlichen und praktischen Gebieten der Luftfahrt verfügen. Der Rat hat alle Vertrags-
+
+10
+
+Fassung gemäss Prot. vom 6. Okt. 1989, für die Schweiz in Kraft seit 18. April 2005
+(AS 2005 3335).
+
+19
+
+0.748.0
+
+Luftfahrt
+
+staaten zu ersuchen, Bewerber namhaft zu machen. Der Präsident der Luftfahrtkommission wird vom Rat ernannt.
 Art. 57
 
 Aufgaben der Kommission
@@ -1206,18 +1201,6 @@ Internationaler Charakter des Personals
 Der Präsident des Rates, der Generalsekretär und das andere Personal dürfen bei der
 Erledigung ihrer Aufgaben von einer Stelle ausserhalb der Organisation keine Weisungen verlangen oder entgegennehmen. Jeder Vertragsstaat verpflichtet sich, den
 internationalen Charakter der Aufgaben des Personals voll zu achten und nicht zu
-
-10
-
-20
-
-Fassung gemäss Prot. vom 6. Okt. 1989, für die Schweiz in Kraft seit 18. April 2005
-(AS 2005 3335).
-
-Internationale Zivilluftfahrt. Übereink.
-
-0.748.0
-
 versuchen, einen seiner Staatsangehörigen bei der Erledigung seiner Aufgaben zu
 beeinflussen.
 Art. 60
@@ -1231,6 +1214,11 @@ dem anderen Personal der Organisation die Immunitäten und Privilegien zu gewäh
 dem Präsidenten, dem Generalsekretär und dem anderen Personal der Organisation
 die auf Grund dieses allgemeinen internationalen Übereinkommens gewährten
 Immunitäten und Privilegien einzuräumen.
+20
+
+Internationale Zivilluftfahrt. Übereink.
+
+0.748.0
 
 Kapitel XII
 Finanzen
@@ -1258,17 +1246,6 @@ in den Rat entsandten Personen und der von ihm vorgeschlagenen Beauftragten oder
 seiner Vertreter in Unterausschüssen oder Kommissionen der Organisation selbst
 aufzukommen.
 
-11
-
-Fassung gemäss Prot. vom 14. Juni 1954, genehmigt durch die BVers am 12. März 1956,
-für die Schweiz in Kraft seit 12. Dez. 1956 (AS 1957 202; BBl 1955 II 495).
-
-21
-
-0.748.0
-
-Luftfahrt
-
 Kapitel XIII
 Andere internationale Vereinbarungen
 Art. 64
@@ -1285,7 +1262,18 @@ Vereinbarungen mit anderen internationalen Körperschaften
 
 Der Rat kann im Namen der Organisation mit anderen internationalen Körperschaften Abkommen über die Unterhaltung gemeinsamer Dienste und über gemeinsame Vereinbarungen betreffend das Personal abschliessen und mit Zustimmung der Versammlung andere Vereinbarungen eingehen, welche die Arbeit der
 Organisation erleichtern.
+
+11
+
+Fassung gemäss Prot. vom 14. Juni 1954, genehmigt durch die BVers am 12. März 1956,
+für die Schweiz in Kraft seit 12. Dez. 1956 (AS 1957 202; BBl 1955 II 495).
+
+21
+
+0.748.0
 Art. 66
+
+Luftfahrt
 
 Tätigkeiten in Bezug auf andere Abkommen
 
@@ -1312,16 +1300,6 @@ Art. 67
 Jeder Vertragsstaat verpflichtet sich, dass seine internationalen Fluglinienunternehmen dem Rat gemäss den von ihm festgelegten Anforderungen Verkehrsberichte,
 Kostenstatistiken und finanzielle Aufstellungen übermitteln, aus denen unter anderem alle Einnahmen und deren Herkunft ersichtlich sind.
 
-12
-
-22
-
-SR 0.748.111.2
-
-Internationale Zivilluftfahrt. Übereink.
-
-0.748.0
-
 Kapitel XV
 Flughäfen und andere Luftfahrteinrichtungen
 Art. 68
@@ -1337,7 +1315,17 @@ Verbesserung von Luftfahrteinrichtungen
 
 Wenn der Rat der Ansicht ist, dass die Flughäfen oder andere Luftfahrteinrichtungen
 eines Vertragsstaates einschliesslich des Funk- und Wetterdienstes nicht in angemessener Weise für den sicheren, regelmässigen, leistungsfähigen und wirtschaftlichen Betrieb der bestehenden oder geplanten internationalen Fluglinien ausreichen,
-hat er sich mit dem unmittelbar betroffenen Staat und den anderen beteiligten Staaten zu beraten, um Wege zu finden, dem Zustand abzuhelfen, und kann zu diesem
+hat er sich mit dem unmittelbar betroffenen Staat und den anderen beteiligten Staa12
+
+22
+
+SR 0.748.111.2
+
+Internationale Zivilluftfahrt. Übereink.
+
+0.748.0
+
+ten zu beraten, um Wege zu finden, dem Zustand abzuhelfen, und kann zu diesem
 Zweck Empfehlungen erteilen. Ein Vertragsstaat macht sich keiner Verletzung
 dieses Übereinkommens schuldig, wenn er es unterlässt, diese Empfehlungen durchzuführen.
 Art. 70
@@ -1364,12 +1352,7 @@ Erwerb oder Benutzung von Grundstücken
 Wenn für Einrichtungen, die der Rat auf Ersuchen eines Vertragsstaates ganz oder
 teilweise finanziert, Grundstücke benötigt werden, hat dieser Staat entweder die
 Grundstücke, falls er es wünscht unter Vorbehalt des Rechtstitels, selbst zur Verfügung zu stellen oder die Benutzung der Grundstücke durch den Rat unter gerechten und angemessenen Bedingungen und gemäss seinen Gesetzen zu erleichtern.
-23
-
-0.748.0
 Art. 73
-
-Luftfahrt
 
 Ausgaben und Beiträge
 
@@ -1384,6 +1367,13 @@ Art. 74
 Technischer Beistand und Verwendung der Einnahmen
 
 Wenn der Rat auf Ersuchen eines Vertragsstaates Geldmittel vorstreckt oder Flughäfen oder andere Einrichtungen ganz oder teilweise bereitstellt, kann die Vereinbarung mit Zustimmung dieses Staates technischen Beistand bei der Aufsicht und beim
+
+23
+
+0.748.0
+
+Luftfahrt
+
 Betrieb der Flughäfen und anderen Einrichtungen sowie die Bezahlung der Betriebskosten der Flughäfen und der anderen Einrichtungen, der Zins- und Tilgungsaufwände aus den durch den Betrieb der Flughäfen und der anderen Einrichtungen
 erzielten Einnahmen vorsehen.
 Art. 75
@@ -1412,12 +1402,6 @@ Zulässige Betriebsgemeinschaften
 
 Keine Bestimmung dieses Übereinkommens hindert zwei oder mehrere Vertragsstaaten, Luftverkehrsbetriebsgemeinschaften oder internationale Betriebsstellen zu
 bilden und ihre Fluglinien auf beliebigen Strecken oder in beliebigen Gebieten im
-24
-
-Internationale Zivilluftfahrt. Übereink.
-
-0.748.0
-
 Pool zu betreiben; diese Betriebsgemeinschaften oder Betriebsstellen und der Poolverkehr unterliegen jedoch allen Bestimmungen dieses Übereinkommens, einschliesslich jener über die Registrierung von Abkommen beim Rat. Der Rat hat zu
 bestimmen, in welcher Weise die Bestimmungen dieses Übereinkommens über die
 Staatszugehörigkeit von Luftfahrzeugen auf Luftfahrzeuge anzuwenden sind, die
@@ -1428,7 +1412,14 @@ Tätigkeit des Rates
 
 Der Rat kann den in Betracht kommenden Vertragsstaaten nahe legen, Gemeinschaften für den Betrieb von Fluglinien auf beliebigen Strecken oder in beliebigen
 Gebieten zu bilden.
+
+24
+
+Internationale Zivilluftfahrt. Übereink.
+
 Art. 79
+
+0.748.0
 
 Beteiligung an Betriebsorganisationen
 
@@ -1455,13 +1446,6 @@ Registrierung bestehender Abkommen
 Alle Luftfahrtabkommen, die bei Inkrafttreten dieses Übereinkommens zwischen
 einem Vertragsstaat und einem anderen Vertragsstaat oder zwischen einem Fluglinienunternehmen eines Vertragsstaates und einem anderen Staat oder dem Fluglinienunternehmen eines anderen Staates bestehen, sind unverzüglich beim Rat zu
 registrieren.
-
-25
-
-0.748.0
-
-Luftfahrt
-
 Art. 82
 
 Aufhebung widersprechender Vereinbarungen
@@ -1477,6 +1461,13 @@ Verpflichtungen eingegangen ist, hat der Staat, dessen Staatszugehörigkeit es b
 sein Bestes zu tun, um die sofortige Beendigung der Verpflichtungen zu erlangen,
 und hat in jedem Fall deren Beendigung zu veranlassen, sobald es nach Inkrafttreten
 dieses Übereinkommens rechtlich möglich ist.
+
+25
+
+0.748.0
+
+Luftfahrt
+
 Art. 83
 
 Registrierung neuer Vereinbarungen
@@ -1484,10 +1475,6 @@ Registrierung neuer Vereinbarungen
 Vorbehaltlich der Bestimmungen des vorhergehenden Artikels kann jeder Vertragsstaat Vereinbarungen treffen, die nicht mit den Bestimmungen dieses Übereinkommens unvereinbar sind. Jede derartige Vereinbarung ist unverzüglich beim
 Rat zu registrieren, der sie so bald wie möglich zu veröffentlichen hat.
 Art. 83bis13
-
-13
-
-26
 
 Übertragung bestimmter Funktionen und Aufgaben
 
@@ -1511,13 +1498,6 @@ c)
 
 Die Bestimmungen der Absätze a und b gelten auch für Fälle nach Artikel 77.
 
-Eingefügt durch das Prot. vom 6. Okt. 1980, von der BVers genehmigt am 26. Nov. 1984,
-für die Schweiz in Kraft seit 20. Juni 1997 (AS 2004 3999 3995; BBl 1984 I 665).
-
-Internationale Zivilluftfahrt. Übereink.
-
-0.748.0
-
 Kapitel XVIII
 Streitigkeiten und Unterlassungen
 Art. 84
@@ -1530,7 +1510,21 @@ auf dem Verhandlungswege beigelegt werden kann, ist sie auf Ersuchen eines an de
 Meinungsverschiedenheit beteiligten Staates vom Rat zu entscheiden. Bei Prüfung
 eines Streitfalles durch den Rat darf ein daran beteiligtes Mitglied des Rates nicht
 abstimmen. Jeder Vertragsstaat kann vorbehaltlich des Artikels 85 gegen die Entscheidung des Rates bei einem zu diesem Zweck gebildeten Schiedsgericht, auf das
-sich die Parteien des Streitfalles geeinigt haben, oder bei dem Ständigen Internationalen Gerichtshof14 Berufung einlegen. Eine derartige Berufung ist dem Rat innerhalb von sechzig Tagen nach Eingang der Mitteilung über die Entscheidung des
+sich die Parteien des Streitfalles geeinigt haben, oder bei dem Ständigen Internationalen Gerichtshof14 Berufung einlegen. Eine derartige Berufung ist dem Rat inner13
+14
+
+26
+
+Eingefügt durch das Prot. vom 6. Okt. 1980, von der BVers genehmigt am 26. Nov. 1984,
+für die Schweiz in Kraft seit 20. Juni 1997 (AS 2004 3999 3995; BBl 1984 I 665).
+Heute: Internationaler Gerichtshof (Art. 37 des Statuts des Internationalen Gerichtshofs –
+SR 0.193.501).
+
+Internationale Zivilluftfahrt. Übereink.
+
+0.748.0
+
+halb von sechzig Tagen nach Eingang der Mitteilung über die Entscheidung des
 Rates anzuzeigen.
 Art. 85
 
@@ -1555,20 +1549,6 @@ Sofern der Rat nicht anders entscheidet, bleibt eine Entscheidung des Rates, ob 
 internationales Fluglinienunternehmen seinen Betrieb in Übereinstimmung mit den
 Bestimmungen dieses Übereinkommens durchführt, in Kraft, wenn sie nicht auf
 Grund einer Berufung aufgehoben wird. In jeder anderen Angelegenheit werden
-14
-15
-
-Heute: Internationaler Gerichtshof (Art. 37 des Statuts des Internationalen Gerichtshofs –
-SR 0.193.501).
-Heute: Internationaler Gerichtshof (Art. 37 des Statuts des Internationalen Gerichtshofs –
-SR 0.193.501).
-
-27
-
-0.748.0
-
-Luftfahrt
-
 Entscheidungen des Rates, gegen die Berufung eingelegt wurde, so lange aufgehoben, bis über die Berufung entschieden ist. Die Entscheidungen des Ständigen
 Internationalen Gerichtshofes und eines Schiedsgerichtes sind endgültig bindend.
 Art. 87
@@ -1584,6 +1564,16 @@ Art. 88
 Strafen bei Missachtung durch einen Staat
 
 Die Versammlung hat das Stimmrecht eines Staates, der nachweislich die Bestimmungen dieses Kapitels nicht befolgt, in der Versammlung und im Rat aufzuheben.
+15
+
+Heute: Internationaler Gerichtshof (Art. 37 des Statuts des Internationalen Gerichtshofs –
+SR 0.193.501).
+
+27
+
+0.748.0
+
+Luftfahrt
 
 Kapitel XIX
 Krieg
@@ -1596,15 +1586,13 @@ Handlungsfreiheit eines der betroffenen Vertragsstaaten, ob als Kriegführende o
 Neutrale. Der gleiche Grundsatz gilt für den Fall, dass ein Vertragsstaat den nationalen Notstand ausruft und diese Tatsache dem Rat bekanntgibt.
 
 Kapitel XX
-Anhänge16
+Anhänge
 Art. 90
-a)
-
-16
-
-28
 
 Annahme und Änderung von Anhängen
+
+a)
+
 Die Annahme der in Artikel 54 Absatz 1 genannten Anhänge durch den Rat
 bedarf der Stimmen von zwei Dritteln des Rates bei einer zu diesem Zweck
 einberufenen Sitzung, und die Anhänge sind sodann vom Rat jedem Vertragsstaat vorzulegen. Jeder Anhang oder jede Änderung eines Anhanges
@@ -1613,23 +1601,15 @@ oder nach Ablauf eines längeren vom Rat vorgeschriebenen Zeitraumes in
 Kraft, sofern nicht die Mehrheit der Vertragsstaaten in der Zwischenzeit dem
 Rat ihre Ablehnung mitgeteilt hat.
 
-Die Anhänge und ihre Änd. sind in der AS nicht veröffentlicht. Die Texte dieser Anhänge
-und der Änd. können beim Bundesamt für Zivilluftfahrt eingesehen oder bei der Internationalen Zivilluftfahrt-Organisation (Organisation de l’aviation civile internationale,
-Groupe de la vente des documents, 999, rue de l’Université Montréal, Québec, Canada
-H3C 5H7) bezogen werden (siehe AS 1999 2691 2692, 2002 2604 2726, 2006 87,
-2008 2941, 2011 3617).
-
-Internationale Zivilluftfahrt. Übereink.
-
 b)
-
-0.748.0
 
 Der Rat hat das Inkrafttreten eines Anhanges oder einer Änderung hiezu unverzüglich allen Vertragsstaaten bekanntzugeben.
 
 Kapitel XXI
 Ratifikationen, Beitritte, Änderungen und Kündigungen
 Art. 91
+
+28
 
 Ratifikation des Übereinkommens
 
@@ -1651,7 +1631,11 @@ c)
 Es obliegt der Regierung der Vereinigten Staaten von Amerika, der Regierung jedes Unterzeichnerstaates und beigetretenen Staates den Zeitpunkt, an
 dem dieses Übereinkommen in Kraft tritt, bekanntzugeben.
 
+Internationale Zivilluftfahrt. Übereink.
+
 Art. 92
+
+0.748.0
 
 Beitritt zum Übereinkommen
 
@@ -1676,13 +1660,7 @@ der Stimmen der Versammlung und unter den von der Versammlung vorgeschriebenen B
 werden, wobei jedoch in jedem Fall die Zustimmung aller Staaten erforderlich ist,
 die während des gegenwärtigen Krieges von dem um Zulassung ersuchenden Staat
 überfallen oder angegriffen wurden.
-
-29
-
-0.748.0
 Art. 94
-
-Luftfahrt
 
 Änderung des Übereinkommens
 
@@ -1715,13 +1693,16 @@ b)
 Die Kündigung wird ein Jahr nach Eingang der Mitteilung wirksam und gilt
 nur für den Staat, der die Kündigung vorgenommen hat.
 
+29
+
+0.748.0
+
+Luftfahrt
+
 Kapitel XXII
 Begriffsbestimmungen
 Art. 96
 Für die Zwecke dieses Übereinkommens bedeutet der Ausdruck
-
-30
-
 a)
 
 «Fluglinie» jede planmässige Luftverkehrsverbindung, die mit Luftfahrzeugen zur öffentlichen Beförderung von Fluggästen, Post oder Fracht durchgeführt wird;
@@ -1740,10 +1721,6 @@ d)
 «Nichtgewerbliche Landung» eine Landung zu jedem anderen Zweck als
 zum Aufnehmen oder Absetzen von Fluggästen, Fracht oder Post.
 
-Internationale Zivilluftfahrt. Übereink.
-
-0.748.0
-
 Unterzeichnung des Übereinkommens
 Zu Urkund dessen unterschreiben die unterzeichneten, hiezu gehörig befugten Bevollmächtigten dieses Übereinkommen im Namen ihrer Regierungen an den neben
 ihren Unterschriften stehenden Daten.
@@ -1754,19 +1731,204 @@ Diese Fassungen werden in den Archiven der Regierung der Vereinigten Staaten von
 Amerika hinterlegt, und beglaubigte Ausfertigungen sind von dieser Regierung den
 Regierungen aller Staaten zu übermitteln, die dieses Übereinkommen unterzeichnen
 oder ihm beitreten werden. Dieses Übereinkommen wird in Washington D.C. zur
-Unterzeichnung aufgelegt.17
+Unterzeichnung aufgelegt.16
 (Es folgen die Unterschriften)
 
-17
+16
+
+30
 
 Fassung gemäss Prot. vom 30. Sept. 1977, von der BVers genehmigt am 12. Dez. 1979,
 für die Schweiz in Kraft seit 17. Aug. 1999 (AS 2004 3999 3993; BBl 1979 II 1).
 
-31
+Internationale Zivilluftfahrt. Übereink.
 
 0.748.0
 
+Anhänge
+1. Nachfolgend aufgeführte Anhänge zum Abkommen über die internationale Zivilluftfahrt sind in Kraft:
+Anhang 1
+
+Lizenzierung von Luftfahrtpersonal
+
+Elfte Auflage, Juli 2011; anwendbar seit 17. November 2011
+Letzte Änderung: Nr. 172, 13. November 2014
+Anhang 2
+
+Verkehrsregeln
+
+Zehnte Auflage, Juli 2005; anwendbar seit 24. November 2005
+Letzte Änderung: Nr. 44, 13. November 2014
+Anhang 3
+
+Meteorologische Dienste
+
+Achtzehnte Auflage, Juli 2013; anwendbar seit 14. November 2013
+Letzte Änderung: Nr. 76, 14. November 2013
+Anhang 4
+
+Luftfahrtkarten
+
+Elfte Auflage, Juli 2009; anwendbar seit 19. November 2009
+Letzte Änderung: Nr. 58, 13. November 2014
+Anhang 5
+
+Masseinheiten zur Verwendung in der Luft- und Bodenoperationen
+
+Fünfte Auflage, Juli 2010; anwendbar seit 18. November 2010
+Letzte Änderung: Nr. 17, 18. November 2010
+Anhang 6
+
+Betrieb von Luftfahrzeugen
+
+Teil 1: Internationaler kommerzieller Lufttransport – Flugzeug
+Neunte Auflage, Juli 2010; anwendbar seit 18. November 2010
+Letzte Änderung: Nr. 38, 13. November 2014
+Teil 2: Internationale allgemeine Luftfahrt – Flugzeug
+Achte Auflage, Juli 2014; anwendbar seit 13. November 2014
+Letzte Änderung: Nr. 33, 13. November 2014
+Teil 3: Internationale Flüge von Helikoptern
+Siebte Auflage, Juli 2010; anwendbar seit 18. November 2010
+Letzte Änderung: Nr 19, 13. November 2014
+
+31
+
+0.748.0
+Anhang 7
+
 Luftfahrt
+
+Nationalitäts- und Registrierungskennzeichen von Luftfahrzeugen
+
+Sechste Auflage, Juli 2012; anwendbar seit 15. November 2012
+Letzte Änderung: Nr. 6, 15. November 2012
+Anhang 8
+
+Lufttüchtigkeit von Luftfahrzeugen
+
+Elfte Auflage, Juli 2010 ; anwendbar seit 18. November 2010
+Letzte Änderung: Nr. 104, 14. November 2013
+Anhang 9
+
+Erleichterungen der Luftfahrt (Facilitation)
+
+Vierzehnte Auflage, Oktober 2015; anwendbar seit 25. Februar 2016
+Letzte Änderung: Nr. 25, 25. Februar 2016
+Anhang 10
+
+Flugfunk
+
+Volume I: Radionavigationshilfen
+Sechste Auflage, Juli 2006; anwendbar seit 23. November 2006
+Letzte Änderung: Nr. 89, 13. November 2014
+Volume II: Kommunikationsverfahren, inkl. jener mit Eigenschaften der Flugsicherungsverfahren
+Sechste Auflage, Juli 2001; anwendbar seit 1. November 2001
+Letzte Änderung: Nr. 89, 13. November 2014
+Volume III: Kommunikationssysteme (Teil 1 – Kommunikationssysteme digitaler
+Daten; Teil 2 – Sprachgestützte Kommunikationssysteme)
+Zweite Auflage, Juli 2007; anwendbar seit 22. November 2007
+Letzte Änderung: Nr. 88-A, 13. November 2013
+Volume IV: Überwachungs- und Antikollisionssysteme
+Fünfte Auflage, Juli 2014; anwendbar seit 13. November 2014
+Letzte Änderung: Nr. 89, 13. November 2014
+Volume V: Anwendungsspektrum aeronautischer Frequenzen
+Dritte Auflage, Juli 2013; anwendbar seit 14. November 2013
+Letzte Änderung: Nr. 88-A, 13. November 2014
+Anhang 11
+
+Luftverkehrsdienste (ATC, Luftraumüberwachung)
+
+Dreizehnte Auflage, Juli 2001; anwendbar seit 1. November 2001
+Letzte Änderung: Nr. 49, 14. November 2013
+
+32
+
+Internationale Zivilluftfahrt. Übereink.
+
+Anhang 12
+
+0.748.0
+
+Suche und Rettung (SAR)
+
+Achte Auflage, Juli 2004; anwendbar seit 25. November 2004
+Letzte Änderung: Nr. 18, 22. November 2007
+Anhang 13
+
+Flugunfalluntersuchung
+
+Zehnte Auflage, Juli 2010; anwendbar seit 18. November 2010
+Letzte Änderung: Nr. 14, 14. November 2013
+Anhang 14
+
+Flugplätze
+
+Volume I: Konzeption und technischer Betrieb von Flugplätzen
+Sechste Auflage, Juli 2013; anwendbar seit 14. November 2013
+Letzte Änderung: Nr. 11-B, 13. November 2014
+Volume II: Helikopterlandeplätze
+Vierte Auflage, Juli 2013; anwendbar seit 14. November 2013
+Letzte Änderung: Nr. 6, 13. November 2014
+Anhang 15
+
+Flugverkehrsinformationsdienste
+
+Vierzehnte Auflage, Juli 2013; anwendbar seit 14. November 2013
+Letzte Änderung: Nr. 38, 13. November 2014
+Anhang 16
+
+Umweltschutz
+
+Volume I: Flugzeuglärm
+Siebte Auflage, Juli 2014; anwendbar seit 1. Januar 2015
+Letzte Änderung: Nr. 11, 1. Januar 2015
+Volume II: Triebwerk-Emissionen
+Dritte Auflage, Juli 2008; anwendbar seit 20. November 2008
+Letzte Änderung: Nr. 8, 1. Januar 2015
+Anhang 17
+
+Luftsicherheit
+
+Neunte Auflage, März 2011; anwendbar seit 1. Juli 2011
+Letzte Änderung: Nr. 14, 14. November 2014
+Anhang 18
+
+Lufttransport gefährlicher Güter
+
+Vierte Auflage, Juli 2011; anwendbar seit 17. November 2011
+Letzte Änderung: Nr. 12, 12. November 2015
+
+33
+
+0.748.0
+Anhang 19
+
+Luftfahrt
+
+Sicherheitsmanagement
+
+Erste Auflage, Juli 2013; anwendbar seit 14. November 2013
+Letzte Änderung: –
+2. Die Anhänge und ihre Änderungen werden nicht in der Amtlichen Sammlung des
+Bundesrechts veröffentlicht und werden nicht in die Landessprachen übersetzt. Eine
+Ausnahme bildet das Französische, welches eine offizielle Sprache der Internationalen Zivilluftfahrtorganisation (ICAO) ist.
+3. Die Anhänge werden auf der Website des Bundesamtes für Zivilluftfahrt (BAZL)
+publiziert. Sie können zudem bei der Internationalen Zivilluftfahrtorganisation
+(ICAO) kostenpflichtig bezogen werden. 17
+
+17
+
+34
+
+Die Anhänge sind in der AS nicht veröffentlicht (siehe AS 1999 2691 2692, 2002 2604
+2726, 2006 87, 2008 2941, 2011 3617, 2016 1325 3807). Die Texte dieser Anhänge und
+der Änd. werden auf der Webseite des BAZL, www.bazl.admin.ch, in französischer oder
+englischer Sprache publiziert oder können bei der ICAO (Organisation de l’aviation civile
+internationale, Groupe de la vente des documents, 999 Robert-Bourassa Boulevard, Montréal, Québec, Canada H3C 5H7, www.icao.int) kostenpflichtig bezogen werden
+
+0.748.0
+
+Internationale Zivilluftfahrt. Übereink.
 
 Geltungsbereich am 12. August 201418
 Vertragsstaaten
@@ -1808,11 +1970,13 @@ Burkina Faso
 Burundi
 Chile
 China*
-Hong-Konga *
-Macaub *
+Hong-Kong a *
+Macau b *
 Cook-Inseln
 Costa Rica
 Côte d’Ivoire
+Dänemark
+Deutschland
 
 4. April
 1947
@@ -1883,6 +2047,10 @@ Côte d’Ivoire
 1958
 31. Oktober
 1960 B
+28. Februar
+1947
+9. Mai
+1956 B
 
 4. Mai
 1947
@@ -1952,18 +2120,22 @@ Côte d’Ivoire
 31. Mai
 1958
 30. November 1960
+4. April
+1947
+8. Juni
+1956
 
 18
-
-32
 
 AS 1971 1305, 1973 1616, 1975 1552, 1976 496, 1977 1299, 1978 190, 1980 418,
 1981 1438, 1985 771, 1987 1073, 1989 859, 1990 1566, 2004 3999, 2008 1647 und
 2014 2613. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
+35
+
 0.748.0
 
-Internationale Zivilluftfahrt. Übereink.
+Luftfahrt
 
 Vertragsstaaten
 
@@ -1972,8 +2144,6 @@ Beitritt (B)
 
 Inkrafttreten
 
-Dänemark
-Deutschland
 Dominikanische Republik
 Dschibuti
 Ecuador
@@ -2015,11 +2185,11 @@ Kasachstan
 Katar
 Kenia
 Kirgisistan
+Kiribati
+Kolumbien
+Komoren
+Kongo (Brazzaville)
 
-28. Februar
-1947
-9. Mai
-1956 B
 25. Januar
 1946
 30. Juni
@@ -2098,11 +2268,15 @@ Kirgisistan
 1964 B
 25. Februar
 1993 B
-
-4. April
+14. April
+1981 B
+31. Oktober
 1947
-8. Juni
-1956
+15. Januar
+1985 B
+26. April
+1962 B
+
 4. April
 1947
 30. Juli
@@ -2180,12 +2354,19 @@ Kirgisistan
 1964
 27. März
 1993
+14. Mai
+1981
+30. November 1947
+14. Februar
+1985
+26. Mai
+1962
 
-33
+36
 
 0.748.0
 
-Luftfahrt
+Internationale Zivilluftfahrt. Übereink.
 
 Vertragsstaaten
 
@@ -2194,10 +2375,6 @@ Beitritt (B)
 
 Inkrafttreten
 
-Kiribati
-Kolumbien
-Komoren
-Kongo (Brazzaville)
 Kongo (Kinshasa)
 Korea (Nord-)
 Korea (Süd-)
@@ -2236,15 +2413,14 @@ Nauru
 Nepal
 Neuseeland*
 Nicaragua
+Niederlande
+Aruba
+Curaçao
+Karibische Gebiete (Bonaire,
+Sint Eustatius und Saba)
+Sint Maarten
+Niger
 
-14. April
-1981 B
-31. Oktober
-1947
-15. Januar
-1985 B
-26. April
-1962 B
 27. Juli
 1961 B
 16. August
@@ -2313,14 +2489,13 @@ Nicaragua
 7. März
 1947
 28. Dezember 1945
+26. März
+1947
+1. Januar
+1986
+1. Oktober
+2010
 
-14. Mai
-1981
-30. November 1947
-14. Februar
-1985
-26. Mai
-1962
 26. August
 1961
 15. September 1977
@@ -2392,25 +2567,41 @@ Nicaragua
 1947
 4. April
 1947
+25. April
+1947
+1. Januar
+1986
+1. Oktober
+2010
 
-34
+1. Oktober
+1. Oktober
+29. Mai
+
+1. Oktober
+1. Oktober
+28. Juni
+
+2010
+2010
+1961 B
+
+2010
+2010
+1961
+37
 
 0.748.0
 
-Internationale Zivilluftfahrt. Übereink.
+Luftfahrt
 
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
 
-Niederlande
-Aruba
-Curaçao
-Karibische Gebiete (Bonaire,
-Sint Eustatius und Saba)
-Sint Maarten
-Niger
+Inkrafttreten
+
 Nigeria
 Norwegen
 Oman
@@ -2448,23 +2639,15 @@ Slowakei
 Slowenien
 Somalia
 Spanien
+Sri Lanka
+Südafrika
+Sudan
+Südsudan
+Suriname
+Swasiland
+Syrien
+Tadschikistan
 
-26. März
-1. Januar
-1. Oktober
-
-Inkrafttreten
-
-1947
-1986
-2010
-
-1. Oktober
-2010
-1. Oktober
-2010
-29. Mai
-1961 B
 14. November 1960 B
 5. Mai
 1947
@@ -2529,21 +2712,21 @@ Inkrafttreten
 1964 B
 5. März
 1947
-
-25. April
-1. Januar
-1. Oktober
-
+1. Juni
+1948 B
+1. März
 1947
-1986
-2010
+29. Juni
+1956 B
+11. Oktober
+2011 B
+5. März
+1976 B
+14. Februar
+1973 B
+21. Dezember 1949
+3. September 1993 B
 
-1. Oktober
-2010
-1. Oktober
-2010
-28. Juni
-1961
 14. Dezember 1960
 4. Juni
 1947
@@ -2607,12 +2790,27 @@ Inkrafttreten
 1964
 4. April
 1947
+1. Juli
+1948
+4. April
+1947
+29. Juli
+1956
+10. November 2011
+4. April
+1976
+16. März
+1973
+20. Januar
+1950
+3. Oktober
+1993
 
-35
+38
 
 0.748.0
 
-Luftfahrt
+Internationale Zivilluftfahrt. Übereink.
 
 Vertragsstaaten
 
@@ -2621,14 +2819,6 @@ Beitritt (B)
 
 Inkrafttreten
 
-Sri Lanka
-Südafrika
-Sudan
-Südsudan
-Suriname
-Swasiland
-Syrien
-Tadschikistan
 Tansania
 Thailand
 Timor-Leste
@@ -2654,20 +2844,6 @@ Vietnam
 Zentralafrikanische Republik
 Zypern
 
-1. Juni
-1948 B
-1. März
-1947
-29. Juni
-1956 B
-11. Oktober
-2011 B
-5. März
-1976 B
-14. Februar
-1973 B
-21. Dezember 1949
-3. September 1993 B
 23. April
 1962 B
 4. April
@@ -2713,21 +2889,6 @@ Zypern
 17. Januar
 1961 B
 
-1. Juli
-1948
-4. April
-1947
-29. Juli
-1956
-10. November 2011
-4. April
-1976
-16. März
-1973
-20. Januar
-1950
-3. Oktober
-1993
 23. Mai
 1962
 4. Mai
@@ -2771,31 +2932,23 @@ Zypern
 16. Februar
 1961
 
-*
-
-a
-
-b
-
-36
-
-Vorbehalte und Erklärungen.
+* Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme
-jener der Schweiz. Die englischen Texte können auf der Internetseite der Vereinigten
-Staaten von Amerika, Depositar für dieses Übereink.: www.state.gov/s/l/c9841.htm
-eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern,
-bezogen werden.
-Vom 4. April 1947 bis zum 30. Juni 1997 war das Übereink. auf Grund der Zugehörigkeit
-zum Hoheitsgebiet des Vereinigten Königreichs in Hongkong anwendbar. Seit dem
-1. Juli 1997 bildet Hongkong eine Besondere Verwaltungsregion (SAR) der
-Volksrepublik China. Auf Grund der chinesischen Erklärung vom 3. Juni 1997 ist das
-Übereink. seit dem 1. Juli 1997 auch in der SAR Hongkong anwendbar.
-1. März 1947: Inkrafttreten. Auf Grund der chinesischen Erklärung vom 8. Dez. 1999 ist
+jener der Schweiz. Die englischen Texte können auf der Internetseite der Vereinigten Staaten von Amerika, Depositar für dieses Übereink.: www.state.gov/s/l/c9841.htm eingesehen
+oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.
+a Vom 4. April 1947 bis zum 30. Juni 1997 war das Übereink. auf Grund der Zugehörigkeit
+zum Hoheitsgebiet des Vereinigten Königreichs in Hongkong anwendbar. Seit dem 1. Juli
+1997 bildet Hongkong eine Besondere Verwaltungsregion (SAR) der Volksrepublik China.
+Auf Grund der chinesischen Erklärung vom 3. Juni 1997 ist das Übereink. seit dem 1. Juli
+1997 auch in der SAR Hongkong anwendbar.
+b 1. März 1947: Inkrafttreten. Auf Grund der chinesischen Erklärung vom 8. Dez. 1999 ist
 das Übereink. seit dem 20. Dez. 1999 auch in der SAR Macau anwendbar.
 
-Internationale Zivilluftfahrt. Übereink.
+39
 
 0.748.0
+
+Luftfahrt
 
 Vorbehalte und Erklärungen
 Schweiz
@@ -2808,12 +2961,6 @@ Liechtenstein an das schweizerische Zollgebiet in Kraft steht.
 
 19
 
+40
+
 SR 0.631.112.514
-
-37
-
-0.748.0
-
-38
-
-Luftfahrt

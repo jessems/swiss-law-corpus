@@ -4,8 +4,8 @@ sr: "0.748.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/63/1377_1378_1381"
 title: "Convenzione del 7 dicembre 1944 relativa all'aviazione civile internazionale"
 lang: "it"
-version: "2014-08-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/63/1377_1378_1381/20140812/it/pdf-a/fedlex-data-admin-ch-eli-cc-63-1377_1378_1381-20140812-it-pdf-a.pdf"
+version: "2016-02-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/63/1377_1378_1381/20160225/it/pdf-a/fedlex-data-admin-ch-eli-cc-63-1377_1378_1381-20160225-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,20 +20,20 @@ Approvata dall’Assemblea federale il 13 dicembre 1946
 Ratificazione depositata dalla Svizzera il 6 febbraio 1947
 Entrata in vigore per la Svizzera il 4 aprile 1947
 
-(Stato 12 agosto 2014)
+(Stato 25 febbraio 2016)
 
 Preambolo
 Considerato che lo sviluppo della navigazione aerea civile internazionale può validamente contribuire a suscitare e mantenere l’amicizia e la comprensione tra le
 nazioni ed i popoli e che, per contro, qualsiasi abuso può diventare un pericolo per la
-sicurezza generale,
+sicurezza generale;
 Considerato che è desiderabile evitare qualsiasi attrito e sviluppare, tra le nazioni ed
-i popoli, questa collaborazione da cui dipende la pace universale,
+i popoli, questa collaborazione da cui dipende la pace universale;
 Conseguentemente, i Governi sottoscritti, dopo aver convenuto determinati principi
 ed accordi affinché la navigazione aerea civile internazionale possa svilupparsi in
 modo sicuro ed ordinato ed i servizi internazionali di trasporti aerei possano essere
 organizzati su una base di possibilità eguali per tutti ed esercitati in modo sano ed
 economico,
-Hanno a questi fini conchiuso la presente Convenzione.
+hanno a questi fini conchiuso la presente Convenzione.
 
 Parte prima: Navigazione aerea
 Capo I: Norme generali e applicazione della Convenzione
@@ -52,8 +52,7 @@ terrestri e le acque territoriali adiacenti poste sotto la sovranità, la signor
 
 RU 1971 1299; FF 1946 III 583 ediz. franc.
 1
-Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
-presente Raccolta.
+Dal testo originale francese.
 2
 Il presente testo della Conv. è sostituito a quello in CS 13 569.
 
@@ -86,7 +85,7 @@ d)
 
 Nell’emanare le norme applicabili ai loro aeromobili di Stato, gli Stati contraenti s’impegnano a tener debitamente conto della sicurezza della navigazione degli aeromobili civili.
 
-Art. 3bis3
+Art. 3bis 3
 
 3
 4
@@ -410,9 +409,10 @@ b)
 
 Art. 25
 
-I pezzi di ricambio e il materiale importati sul territorio di uno Stato contraente, per essere montati o utilizzati su di un aeromobile di un altro Stato contraente adibito alla navigazione aerea internazionale, sono esenti da dazio,
-con riserva di quanto dispongono i regolamenti dello Stato interessato, i quali potranno prevedere che questi oggetti siano sottoposti alla vigilanza e al
-controllo doganale.
+I pezzi di ricambio e il materiale importati sul territorio di uno Stato contraente, per essere montati o utilizzati su di un aeromobile di un altro Stato
+contraente adibito alla navigazione aerea internazionale, sono esenti da dazio, con riserva di quanto dispongono i regolamenti dello Stato interessato, i
+quali potranno prevedere che questi oggetti siano sottoposti alla vigilanza e
+al controllo doganale.
 Aeromobili in pericolo
 
 Ogni Stato contraente si impegna a prendere i provvedimenti che giudicherà attuabili
@@ -612,9 +612,9 @@ a)
 
 Le munizioni da guerra e il materiale bellico non possono essere trasportati
 all’interno del territorio di uno Stato contraente, o sopra di esso, a bordo di
-un aeromobile adibito alla navigazione aerea internazionale, salvo il consenso di detto Stato. Per l’applicazione del presente articolo, ogni Stato contraente determina, mediante regolamento, ciò che deve essere considerato come
-munizione da guerra o materiale bellico, tenendo conto, per ragioni di uniformità, delle raccomandazioni che l’Organizzazione per l’Aviazione civile
-internazionale potrebbe fare all’occorrenza.
+un aeromobile adibito alla navigazione aerea internazionale, salvo il consenso di detto Stato. Per l’applicazione del presente articolo, ogni Stato contraente determina, mediante regolamento, ciò che deve essere considerato
+come munizione da guerra o materiale bellico, tenendo conto, per ragioni di
+uniformità, delle raccomandazioni che l’Organizzazione per l’Aviazione civile internazionale potrebbe fare all’occorrenza.
 
 b)
 
@@ -865,7 +865,7 @@ Art. 48
 
 Riunioni e votazioni
 
-a) 7 L’Assemblea si riunisce una volta almeno ogni tre anni ed è convocata dal
+a)7 L’Assemblea si riunisce una volta almeno ogni tre anni ed è convocata dal
 Consiglio in tempo e luogo utili. Essa può tenere una sessione straordinaria
 in qualsiasi momento su convocazione dei Consiglio o su richiesta indirizzata al Segretariato generale da un numero di Stati contraenti pari al quinto
 almeno del numero totale di detti Stati.
@@ -1464,7 +1464,7 @@ Aviazione civile internazionale. Conv.
 
 Convenzione. Tali accordi saranno immediatamente registrati presso il Consiglio,
 che li pubblicherà non appena possibile.
-Art. 83bis13
+Art. 83bis 13
 
 Trasferimento di funzioni e obblighi determinati
 
@@ -1481,8 +1481,9 @@ d’immatricolazione sarà liberato dalla sua responsabilità per quanto concern
 
 b)
 
-Il trasferimento non avrà ripercussioni nei confronti degli altri Stati contraenti prima che l’accordo di cui è oggetto sia stato registrato presso il Consiglio e reso pubblico conformemente all’articolo 83 o che l’esistenza e la portata dell’accordo siano state notificate direttamente alle autorità dello Stato o
-degli altri Stati contraenti interessati da uno Stato partecipante all’accordo.
+Il trasferimento non avrà ripercussioni nei confronti degli altri Stati contraenti prima che l’accordo di cui è oggetto sia stato registrato presso il Consiglio e reso pubblico conformemente all’articolo 83 o che l’esistenza e la
+portata dell’accordo siano state notificate direttamente alle autorità dello Stato o degli altri Stati contraenti interessati da uno Stato partecipante
+all’accordo.
 
 c)
 
@@ -1553,8 +1554,8 @@ l’esercizio di un’impresa di trasporti aerei appartenente ad uno Stato contr
 qualora il Consiglio giudichi che l’impresa di cui si tratta non si conformi a una decisione inappellabile presa conformemente alle disposizioni dell’articolo precedente.
 Art. 88
 
-Sanzioni contro uno Stato che non si conforma
-alle disposizioni previste
+Sanzioni contro uno Stato che non si conforma alle disposizioni
+previste
 
 L’Assemblea sospende dal diritto di voto in seno all’Assemblea stessa o al Consiglio
 qualsiasi Stato contraente che contravviene alle disposizioni del presente Capo.
@@ -1583,7 +1584,7 @@ libertà d’azione degli Stati contraenti, sia come belligeranti sia come neutr
 stesso principio è applicabile ad ogni Stato contraente che proclami uno stato di crisi
 nazionale e lo notifichi al Consiglio.
 
-Capo XX: Allegati17
+Capo XX: Allegati
 Art. 90
 
 Adozione ed emendamento degli Allegati
@@ -1604,8 +1605,6 @@ vigore di ogni Allegato o di ogni emendamento.
 Capo XXI: Ratificazioni, adesioni, emendamenti e denunce
 Art. 91
 
-17
-
 Ratificazione della Convenzione
 
 a)
@@ -1621,24 +1620,18 @@ Non appena la presente Convenzione avrà raccolto le ratificazioni o adesioni di
 ventisei Stati, essa entrerà in vigore tra questi Stati trenta giorni dopo il deposito del ventiseiesimo strumento. Per ogni Stato che la ratificherà successivamente, essa entrerà in vigore trenta giorni dopo il deposito dello strumento di
 ratificazione di detto Stato.
 
-Non pubblicati nella RU. Questi all. non figurano nella presente Raccolta. Il testo delle
-modifiche può essere consultato presso l’Ufficio federale dell’aviazione civile o ottenuto
-presso l’Organizzazione dell’aviazione civile internazionale: Organisation de l’aviation
-civile internationale Groupe de la vente des documents, 999, rue de l’Université
-Montréal, Québec, Canada H3C 5H7 (vedi RU 1999 2691 2692, 2002 2604 2726, 2006
-87, 2008 2941, 2011 3617).
+c)
+
+Spetterà al Governo degli Stati Uniti d’America di comunicare al Governo di
+ciascuno Stato firmatario e aderente la data dell’entrata in vigore della presente Convenzione.
 
 27
 
 0.748.0
-c)
-
 Art. 92
 
 Aviazione
 
-Spetterà al Governo degli Stati Uniti d’America di comunicare al Governo di
-ciascuno Stato firmatario e aderente la data dell’entrata in vigore della presente Convenzione.
 Adesione alla Convenzione
 
 a)
@@ -1732,10 +1725,10 @@ testi della presente Convenzione redatti nelle lingue francese, inglese, spagnol
 russa fanno parimenti fede. I testi saranno depositati presso gli archivi del Governo
 degli Stati Uniti d’America e copie certificate conformi saranno trasmesse da quel
 Governo ai Governi di tutti gli Stati che firmeranno la presente Convenzione o vi
-aderiranno. La presente Convenzione sarà aperta alla firma a Washington (D.C.).18
+aderiranno. La presente Convenzione sarà aperta alla firma a Washington (D.C.).17
 (Seguono le firme)
 
-18
+17
 
 Emendato dal Prot. del 30 set. 1977, approvato dall’AF il 12 dic. 1979 e in vigore per la
 Svizzera dal 17 ago. 1999 (RU 2004 3999 3993; FF 1979 II 1).
@@ -1746,7 +1739,196 @@ Svizzera dal 17 ago. 1999 (RU 2004 3999 3993; FF 1979 II 1).
 
 Aviazione
 
-Campo d’applicazione il 12 agosto 201419
+Allegati18
+1. Gli allegati alla Convenzione relativa all’aviazione civile internazionale in vigore
+sono i seguenti:
+Allegato 1
+
+Licenze del personale
+
+Undicesima edizione, luglio 2011; applicabile dal 17 novembre 2011
+Ultimo emendamento: n. 172, 13 novembre 2014
+Allegato 2
+
+Regole dell’aria
+
+Decima edizione, luglio 2005; applicabile dal 24 novembre 2005
+Ultimo emendamento: n. 44, 13 novembre 2014
+Allegato 3
+
+Servizi di meteorologia per la navigazione aerea internazionale
+
+Diciottesima edizione, luglio 2013; applicabile dal 14 novembre 2013
+Ultimo emendamento: n. 76, 14 novembre 2013
+Allegato 4
+
+Carte aeronautiche
+
+Undicesima edizione, luglio 2009; applicabile dal 19 novembre 2009
+Ultimo emendamento: n. 58, 13 novembre 2014
+Allegato 5
+
+Unità di misura per le operazioni in volo e a terra
+
+Quinta edizione, luglio 2010; applicabile dal 18 novembre 2010
+Ultimo emendamento: n. 17, 18 novembre 2010
+Allegato 6
+
+Esercizio degli aeromobili
+
+Parte 1: Trasporto aereo commerciale internazionale – Aeroplani
+(International Commercial Air Transport – Aeroplanes)
+Nona edizione, luglio 2010; applicabile dal 18 novembre 2010
+Ultimo emendamento: n. 38, 13 novembre 2014
+Parte 2: Aviazione generale internazionale – Aeroplani
+Ottava edizione, luglio 2014; applicabile dal 13 novembre 2014
+18
+
+30
+
+Non pubblicati nella RU (RU 1999 2691 2692, 2002 2604 2726, 2006 87, 2008 2941,
+2011 3617, 2016 1325 3807). Il testo degli all. è pubblicato in francese e in inglese sul sito Internet dell’UFAC; www.ufac.admin.ch. Possono inoltre essere acquistati presso
+l’OACI (Organisation de l’aviation civile internationale, Groupe de la vente des documents, 999 Robert-Bourassa Boulevard, Montréal, Québec, Canada H3C 5H7;
+www.icao.int).
+
+Aviazione civile internazionale. Conv.
+
+0.748.0
+
+Ultimo emendamento: n. 33, 13 novembre 2014
+Parte 3: Voli internazionali – Elicotteri
+Settima edizione, luglio 2010; applicabile dal 18 novembre 2010
+Ultimo emendamento: n. 19, 13 novembre 2014
+Allegato 7
+
+Marche di nazionalità e di immatricolazione degli aeromobili
+
+Sesta edizione, luglio 2012; applicabile dal 15 novembre 2012
+Ultimo emendamento: n. 6, 15 novembre 2012
+Allegato 8
+
+Aeronavigabilità degli aeromobili
+
+Undicesima edizione, luglio 2010; applicabile dal 18 novembre 2010
+Ultimo emendamento: n. 104, 14 novembre 2013
+Allegato 9
+
+Facilitazioni
+
+Quattordicesima edizione, ottobre 2015; applicabile dal 25 febbraio 2016
+Ultimo emendamento: n. 25, 25 febbraio 2016
+Allegato 10
+
+Telecomunicazioni aeronautiche
+
+Volume I: Aiuti di radionavigazione
+Sesta edizione, luglio 2006; applicabile dal 23 novembre 2006
+Ultimo emendamento: n. 89, 13 novembre 2014
+Volume II: Procedure di comunicazione
+Sesta edizione, luglio 2001; applicabile dal 1° novembre 2001
+Ultimo emendamento: n. 89, 13 novembre 2014
+Volume III: Sistemi di comunicazione tramite dati digitali e a voce
+Seconda edizione, luglio 2007; applicabile dal 22 novembre 2007
+Ultimo emendamento: n. 88-A, 13 novembre 2013
+Volume IV: Sistemi di sorveglianza e anticollisione
+Quinta edizione, luglio 2014; applicabile dal 13 novembre 2014
+Ultimo emendamento: n. 89, 13 novembre 2014
+Volume V: Impiego dello spettro delle radiofrequenze
+Terza edizione, luglio 2013; applicabile dal 14 novembre 2013
+Ultimo emendamento: n. 88-A, 13 novembre 2014
+
+31
+
+0.748.0
+Allegato 11
+
+Aviazione
+
+Servizi del traffico aereo
+
+Tredicesima edizione, luglio 2001; applicabile dal 1° novembre 2001
+Ultimo emendamento: n. 49, 14 novembre 2013
+Allegato 12
+
+Ricerca e soccorso
+
+Ottava edizione, luglio 2004; applicabile dal 25 novembre 2004
+Ultimo emendamento: n. 18, 22 novembre 2007
+Allegato 13
+
+Inchieste sugli incidenti aeronautici
+
+Decima edizione, luglio 2010; applicabile dal 18 novembre 2010
+Ultimo emendamento: n. 14, 14 novembre 2013
+Allegato 14
+
+Aerodromi
+
+Volume I: Pianificazione ed esercizio degli aerodromi
+Sesta edizione, luglio 2013; applicabile dal 14 novembre 2013
+Ultimo emendamento: n. 11-B, 13 novembre 2014
+Volume II: Eliporti
+Quarta edizione, luglio 2013; applicabile dal 14 novembre 2013
+Ultimo emendamento: n. 6, 13 novembre 2014
+Allegato 15
+
+Servizio di informazioni aeronautiche
+
+Quattordicesima edizione, luglio 2013; applicabile dal 14 novembre 2013
+Ultimo emendamento: n. 38, 13 novembre 2014
+Allegato 16
+
+Protezione dell’ambiente
+
+Volume I: Rumore degli aeromobili
+Settima edizione, luglio 2014; applicabile dal 1° gennaio 2015
+Ultimo emendamento: n. 11, 1° gennaio 2015
+Volume II: Emissioni dei motori degli aeromobili
+Terza edizione, luglio 2008; applicabile dal 20 novembre 2008
+Ultimo emendamento: n. 8, 1° gennaio 2015
+Allegato 17
+
+Misure di sicurezza contro gli atti di interferenza illecita
+
+Nona edizione, marzo 2011; applicabile dal 1° luglio 2011
+Ultimo emendamento: n. 14, 14 novembre 2014
+
+32
+
+Aviazione civile internazionale. Conv.
+
+Allegato 18
+
+0.748.0
+
+Misure di sicurezza per il trasporto aereo di merci pericolose
+
+Quarta edizione, luglio 2011; applicabile dal 17 novembre 2011
+Ultimo emendamento: n. 12, 12 novembre 2015
+Allegato 19
+
+Gestione della sicurezza
+
+Prima edizione, luglio 2013; applicabile dal 14 novembre 2013
+Ultimo emendamento: –
+2. Gli allegati e i loro emendamenti non sono né pubblicati nella Raccolta ufficiale
+delle leggi federali né tradotti nelle lingue nazionali svizzere, ad eccezione del
+francese che è una lingua ufficiale dell’Organizzazione per l’Aviazione civile internazionale (OACI).
+3. Il testo degli allegati e dei loro emendamenti è accessibile sul sito Internet
+dell’Ufficio federale dell’aviazione civile (UFAC)19. Può essere anche acquistato
+presso l’OACI.
+
+19
+
+www.bazl.admin.ch
+
+33
+
+0.748.0
+
+Aviazione
+
+Campo d’applicazione il 12 agosto 201420
 Stati partecipanti
 
 Ratifica
@@ -1788,6 +1970,9 @@ Capo Verde
 Ceca, Repubblica
 Ciad
 Cile
+Cina*
+Hong Kong a
+Macao b
 
 4 aprile
 28 marzo
@@ -1825,6 +2010,15 @@ Cile
 4 marzo
 3 luglio
 11 marzo
+20 febbraio
+3 giugno
+6 ottobre
+
+20
+
+34
+
+Entrata in vigore
 
 1947
 1991 A
@@ -1862,6 +2056,9 @@ Cile
 1993 A
 1962 A
 1947
+1946
+1997
+1999
 
 4 maggio
 27 aprile
@@ -1899,6 +2096,9 @@ Cile
 3 aprile
 2 agosto
 10 aprile
+4 aprile
+1° luglio
+20 dicembre
 
 1947
 1991
@@ -1936,22 +2136,9 @@ Cile
 1993
 1962
 1947
-
-Cina*
-
-20 febbraio
-
-1946
-
-4 aprile
-
 1947
-
-19
-
-30
-
-Entrata in vigore
+1997
+1999
 
 RU 1971 1299, 1973 1616, 1975 1551, 1976 496, 1977 1299, 1978 190, 1980 418, 1981
 1438, 1985 771, 1987 1073, 1989 859, 1990 1566, 2004 3999, 2008 1647 e 2014 2613.
@@ -1967,8 +2154,6 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
-Hong Konga
-Macaob
 Cipro
 Colombia
 Comore
@@ -2012,9 +2197,9 @@ Guyana
 Haiti
 Honduras
 India
+Indonesia
+Iran
 
-3 giugno
-6 ottobre
 17 gennaio
 31 ottobre
 15 gennaio
@@ -2058,11 +2243,11 @@ India
 25 marzo
 7 maggio
 1° marzo
+27 aprile
+19 aprile
 
 Entrata in vigore
 
-1997
-1999
 1961 A
 1947
 1985 A
@@ -2106,9 +2291,9 @@ Entrata in vigore
 1948
 1953
 1947
+1950 A
+1950
 
-1° luglio
-20 dicembre
 16 febbraio
 30 novembre
 14 febbraio
@@ -2152,9 +2337,9 @@ Entrata in vigore
 24 aprile
 6 giugno
 4 aprile
+27 maggio
+19 maggio
 
-1997
-1999
 1961
 1947
 1985
@@ -2198,7 +2383,9 @@ Entrata in vigore
 1948
 1953
 1947
-31
+1950
+1950
+35
 
 0.748.0
 
@@ -2209,8 +2396,6 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
-Indonesia
-Iran
 Iraq
 Irlanda
 Islanda
@@ -2254,9 +2439,9 @@ Nauru
 Nepal
 Nicaragua
 Niger
+Nigeria
+Norvegia
 
-27 aprile
-19 aprile
 2 giugno
 31 ottobre
 21 marzo
@@ -2300,13 +2485,13 @@ Niger
 29 giugno
 28 dicembre
 29 maggio
+14 novembre
+5 maggio
 
-32
+36
 
 Entrata in vigore
 
-1950 A
-1950
 1947
 1946
 1947
@@ -2350,9 +2535,9 @@ Entrata in vigore
 1960 A
 1945
 1961 A
+1960 A
+1947
 
-27 maggio
-19 maggio
 2 luglio
 4 aprile
 20 aprile
@@ -2396,9 +2581,9 @@ Entrata in vigore
 29 luglio
 4 aprile
 28 giugno
+14 dicembre
+4 giugno
 
-1950
-1950
 1947
 1947
 1947
@@ -2442,6 +2627,8 @@ Entrata in vigore
 1960
 1947
 1961
+1960
+1947
 
 0.748.0
 
@@ -2454,8 +2641,6 @@ Adesione (A)
 
 Entrata in vigore
 
-Nigeria
-Norvegia
 Nuova Zelanda*
 Oman
 Paesi Bassi
@@ -2499,33 +2684,27 @@ Sri Lanka
 Stati Uniti
 Sudafrica
 Sudan
+Sudan del Sud
+Suriname
 
-14 novembre
-5 maggio
 7 marzo
 24 gennaio
 26 marzo
 1° gennaio
 1° ottobre
 
-1960 A
-1947
 1947
 1973 A
 1947
 1986
 2010
 
-14 dicembre
-4 giugno
 6 aprile
 23 febbraio
 25 aprile
 1° gennaio
 1° ottobre
 
-1960
-1947
 1947
 1973
 1947
@@ -2569,6 +2748,8 @@ Sudan
 9 agosto
 1° marzo
 29 giugno
+11 ottobre
+5 marzo
 
 2010
 2010
@@ -2607,6 +2788,8 @@ Sudan
 1946
 1947
 1956 A
+2011 A
+1976 A
 
 1° ottobre
 1° ottobre
@@ -2645,6 +2828,8 @@ Sudan
 4 aprile
 4 aprile
 29 luglio
+10 novembre
+4 aprile
 
 2010
 2010
@@ -2683,7 +2868,9 @@ Sudan
 1947
 1947
 1956
-33
+2011
+1976
+37
 
 0.748.0
 
@@ -2694,8 +2881,6 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
-Sudan del Sud
-Suriname
 Svezia
 Svizzera*
 Swaziland
@@ -2721,8 +2906,6 @@ Yemen
 Zambia
 Zimbabwe
 
-11 ottobre
-5 marzo
 7 novembre
 6 febbraio
 14 febbraio
@@ -2754,12 +2937,10 @@ a
 
 b
 
-34
+38
 
 Entrata in vigore
 
-2011 A
-1976 A
 1946
 1947
 1973 A
@@ -2785,8 +2966,6 @@ Entrata in vigore
 1964 A
 1981 A
 
-10 novembre
-4 aprile
 4 aprile
 4 aprile
 16 marzo
@@ -2812,8 +2991,6 @@ Entrata in vigore
 29 novembre
 13 marzo
 
-2011
-1976
 1947
 1947
 1973
@@ -2846,10 +3023,9 @@ depositari di questa convenzione, www.state.gov/s/l/c9841.htm oppure ottenuto pr
 Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003
 Berna.
 Dal 4 apr. 1947 al 30 giu. 1997, la Conv. era applicabile a Hong Kong che faceva parte del
-territorio del Regno Unito. Dal 1° lug. 1997, Hong Kong è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della dichiarazione
-cinese del 3 giu. 1997, dal 1° lug. 1997 la Conv. è applicabile anche alla RAS Hong Kong.
-In base a una dichiarazione della Repubblica Popolare Cinese dell’8 dic. 1999, dal
-20 dic. 1999 la Conv. è applicabile alla Regione amministrativa speciale (RAS) di Macao.
+territorio del Regno Unito. Dal 1° lug. 1997, Hong Kong è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della dichiarazione cinese del 3 giu. 1997, dal 1° lug. 1997 la Conv. è applicabile anche alla RAS Hong Kong.
+In base a una dichiarazione della Repubblica Popolare Cinese dell’8 dic. 1999, dal 20 dic.
+1999 la Conv. è applicabile alla Regione amministrativa speciale (RAS) di Macao.
 
 Aviazione civile internazionale. Conv.
 
@@ -2862,16 +3038,16 @@ ha fatto la seguente dichiarazione:
 «Il mio Governo mi ha incaricato di notificarvi che le autorità svizzere hanno
 convenuto con le autorità del Principato del Liechtenstein che la convenzione
 s’applicherà parimenti a detto Principato fintanto che vigerà il trattato di unione
-doganale conchiuso il 29 marzo 192320 tra la Confederazione Svizzera e il Principato del Liechtenstein».
+doganale conchiuso il 29 marzo 192321 tra la Confederazione Svizzera e il Principato del Liechtenstein».
 
-20
+21
 
 RS 0.631.112.514
 
-35
+39
 
 0.748.0
 
-36
+40
 
 Aviazione

@@ -4,8 +4,8 @@ sr: "0.748.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/63/1377_1378_1381"
 title: "Convention du 7 décembre 1944 relative à l'aviation civile internationale"
 lang: "fr"
-version: "2014-08-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/63/1377_1378_1381/20140812/fr/pdf-a/fedlex-data-admin-ch-eli-cc-63-1377_1378_1381-20140812-fr-pdf-a.pdf"
+version: "2016-02-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/63/1377_1378_1381/20160225/fr/pdf-a/fedlex-data-admin-ch-eli-cc-63-1377_1378_1381-20160225-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,9 +20,9 @@ Approuvée par l’Assemblée fédérale le 13 décembre 19462
 Instruments de ratification déposés par la Suisse le 6 février 1947
 Entrée en vigueur pour la Suisse le 4 avril 1947
 
-(Etat le 12
+(Etat le 25
 
-août 2014)
+février 2016)
 
 Préambule
 Considérant que le développement futur de l’aviation civile internationale peut
@@ -109,9 +109,8 @@ souveraineté, est en droit d’exiger l’atterrissage, à un aéroport désign
 aéronef civil qui, sans titre, survole son territoire ou s’il y a des motifs raisonnables de conclure qu’il est utilisé à des fins incompatibles avec les buts
 de la présente Convention; il peut aussi donner à cet aéronef toutes autres
 instructions pour mettre fin à ces violations. A cet effet, les Etats contractant
-peuvent recourir à tous moyens appropriés compatibles avec les règles pertinentes du droit international, y compris les dispositions pertinentes de la présente Convention, spécifiquement l’al. a du présent article. Chaque Etat
-contractant convient de publier ses règlements en vigueur pour l’interception
-des aéronefs civils.
+peuvent recourir à tous moyens appropriés compatibles avec les règles pertinentes du droit international, y compris les dispositions pertinentes de la présente Convention, spécifiquement l’al. a du présent article. Chaque Etat contractant convient de publier ses règlements en vigueur pour l’interception des
+aéronefs civils.
 
 c)
 
@@ -935,7 +934,8 @@ a)
 
 Le Conseil est un organe permanent responsable devant l’Assemblée. Il se
 compose de trente-six Etats contractants élus par l’Assemblée.9 Il est procédé à une élection lors de la première session de l’Assemblée et ensuite
-tous les trois ans; les membres du Conseil ainsi élus restent en fonction jusqu’à l’élection suivante.
+tous les trois ans; les membres du Conseil ainsi élus restent en fonction
+jusqu’à l’élection suivante.
 
 b)
 
@@ -943,9 +943,8 @@ En élisant les membres du Conseil, l’Assemblée donne une représentation
 adéquate: 1) aux Etats d’importance majeure dans le transport aérien; 2) aux
 Etats, non inclus à un autre titre, qui contribuent le plus à fournir des installations et services pour la navigation aérienne civile internationale; 3) aux
 Etats, non inclus à un autre. titre, dont la désignation assure la représentation
-au Conseil de toutes les grandes régions géographiques du monde. L’Assemblée pourvoit aussitôt que possible à toute vacance au Conseil; tout Etat
-contractant ainsi élu au Conseil reste en fonction jusqu’à l’expiration du
-mandat de son prédécesseur.
+au Conseil de toutes les grandes régions géographiques du monde. L’Assemblée pourvoit aussitôt que possible à toute vacance au Conseil; tout Etat contractant ainsi élu au Conseil reste en fonction jusqu’à l’expiration du mandat
+de son prédécesseur.
 
 c)
 
@@ -1047,8 +1046,7 @@ de fonds publics;
 
 j)
 
-signaler aux Etats contractants toute infraction à la présente Convention, ainsi que tout cas de non-application de recommandations ou décisions du
-Conseil;
+signaler aux Etats contractants toute infraction à la présente Convention, ainsi que tout cas de non-application de recommandations ou décisions du Conseil;
 
 k)
 
@@ -1212,7 +1210,8 @@ Art. 64
 
 Arrangements en matière de sécurité
 
-Pour les questions aériennes de sa compétence qui concernent directement la sécurité mondiale, l’Organisation peut, par un vote de l’Assemblée, conclure des arrangements appropriés avec toute organisation générale établie par les nations du monde pour préserver la paix.
+Pour les questions aériennes de sa compétence qui concernent directement la sécurité mondiale, l’Organisation peut, par un vote de l’Assemblée, conclure des arrangements appropriés avec toute organisation générale établie par les nations du
+monde pour préserver la paix.
 11
 
 20
@@ -1532,7 +1531,7 @@ En cas de guerre, les dispositions de la présente Convention ne portent atteint
 liberté d’action d’aucun des Etats contractants concernés, qu’ils soient belligérants
 ou neutres. Le même principe s’applique dans le cas de tout Etat contractant qui proclame l’état de crise nationale et notifie ce fait au Conseil.
 
-Chapitre XX: Annexes17
+Chapitre XX: Annexes
 Art. 90
 
 Adoption et amendement des Annexes
@@ -1544,8 +1543,7 @@ les voix des deux tiers du Conseil lors d’une réunion convoquée à cette fin
 lesdites Annexes sont ensuite soumises par le Conseil à chaque Etat contractant. Toute Annexe ou tout amendement à une Annexe prend effet dans
 les trois mois qui suivent sa communication aux Etats contractants ou à la fin
 d’une période plus longue fixée par le Conseil, à moins qu’entre temps la
-majorité des Etats contractants n’ait fait connaître sa désapprobation au
-Conseil.
+majorité des Etats contractants n’ait fait connaître sa désapprobation au Conseil.
 
 b)
 
@@ -1571,25 +1569,17 @@ le dépôt du vingt-sixième instrument. Elle entrera en vigueur, à l’égard 
 chaque Etat qui la ratifiera par la suite, le trentième jour après le dépôt de
 son instrument de ratification.
 
-17
+c)
 
-Non publiées au RO, ces annexes et leurs modifications ne figurent pas dans le présent
-recueil. La teneur de ces annexes ainsi que leurs modifications peuvent être consultées
-auprès de l’Office fédéral de l’aviation civile ou obtenues auprès de l’Organisation de
-l’aviation civile internationale: Organisation de l’aviation civile internationale, Groupe de
-la vente des documents, 999, rue de l’Université, Montréal, Québec, Canada H3C 5H7
-(voir RO 1999 2691 2692, 2002 2604 2726, 2006 87, 2008 2941, 2011 3617).
+Il incombe au Gouvernement des Etats-Unis d’Amérique de notifier au Gouvernement de chacun des Etats signataires et adhérents la date d’entrée en vigueur de la présente Convention.
 
 27
 
 0.748.0
-c)
-
 Art. 92
 
 Aviation
 
-Il incombe au Gouvernement des Etats-Unis d’Amérique de notifier au Gouvernement de chacun des Etats signataires et adhérents la date d’entrée en vigueur de la présente Convention.
 Adhésion à la Convention
 
 a)
@@ -1609,16 +1599,11 @@ Admission d’autres Etats
 
 Les Etats autres que ceux auxquels s’appliquent les art. 91 et 92 a) peuvent, sous
 réserve de l’approbation de toute organisation internationale générale créée par les
-nations du monde pour préserver la paix, être admis à participer à la présente
-Convention par un vote des quatre cinquièmes de l’Assemblée dans les conditions
-que l’Assemblée pourra prescrire, étant entendu que dans chaque cas l’assentiment
-de tout Etat envahi ou attaqué au cours de la présente guerre par l’Etat qui demande
-son admission sera nécessaire.
+nations du monde pour préserver la paix, être admis à participer à la présente Convention par un vote des quatre cinquièmes de l’Assemblée dans les conditions que
+l’Assemblée pourra prescrire, étant entendu que dans chaque cas l’assentiment de
+tout Etat envahi ou attaqué au cours de la présente guerre par l’Etat qui demande son
+admission sera nécessaire.
 Art. 94
-
-Amendement de la Convention
-
-a)
 
 Toute proposition d’amendement à la présente Convention doit être approuvée par les deux tiers de l’Assemblée et entre alors en vigueur à l’égard des
 Etats qui ont ratifié cet amendement, après sa ratification par le nombre
@@ -1635,6 +1620,12 @@ de l’Organisation et partie à la Convention.
 
 Art. 95
 
+28
+
+Amendement de la Convention
+
+a)
+
 Dénonciation de la Convention
 
 a)
@@ -1646,8 +1637,6 @@ Etats contractants.
 b)
 
 La dénonciation prend effet un an après la date de réception de la notification et ne vaut qu’à l’égard de l’Etat qui a effectué la dénonciation.
-
-28
 
 Aviation civile internationale. Conv.
 
@@ -1685,10 +1674,10 @@ Convention au nom de leurs Gouvernements respectifs aux dates figurant en regard
 de leurs signatures.
 Fait à Chicago, le septième jour du mois de décembre 1944, en langue anglaise. Les
 textes de la présente Convention rédigés dans les langues française, anglaise, espagnole et russe font également foi. Ces textes seront déposés aux archives du Gouvernement des Etats-Unis d’Amérique et des copies certifiées conformes seront transmises par ce gouvernement aux gouvernements de tous les Etats qui signeront la
-présente Convention ou y adhéreront. La présente Convention sera ouverte à la signature à Washington (D.C.).18
+présente Convention ou y adhéreront. La présente Convention sera ouverte à la signature à Washington (D.C.).17
 (Suivent les signatures)
 
-18
+17
 
 Amendé par le prot. du 30 sept. 1977, approuvé par l’Ass. féd. le 12 déc. 1979 et en
 vigueur pour la Suisse depuis le 17 août 1999 (RO 2004 3999 3993; FF 1979 II 1).
@@ -1699,7 +1688,195 @@ vigueur pour la Suisse depuis le 17 août 1999 (RO 2004 3999 3993; FF 1979 II 1)
 
 Aviation
 
-Champ d’application le 14 mars 200819
+Annexes
+1. Les annexes à la Convention relative à l’aviation civile internationale en vigueur
+sont les éditions suivantes:
+Annexe 1
+
+Licences du personnel
+
+Onzième édition, juillet 2011; applicable depuis le 17 novembre 2011
+Dernier amendement: no 172, 13 novembre 2014
+Annexe 2
+
+Règles de l’air
+
+Dixième édition, juillet 2005; applicable depuis le 24 novembre 2005
+Dernier amendement: no 44, 13 novembre 2014
+Annexe 3
+
+Assistance météorologique à la navigation aérienne internationale
+
+Dix-huitième édition, juillet 2013; applicable depuis le 14 novembre 2013
+Dernier amendement: no 76, 14 novembre 2013
+Annexe 4
+
+Cartes aéronautiques
+
+Onzième édition, juillet 2009; applicable depuis le 19 novembre 2009
+Dernier amendement: no 58, 13 novembre 2014
+Annexe 5
+
+Unités de mesure à utiliser dans l’exploitation en vol et au sol
+
+Cinquième édition, juillet 2010; applicable depuis le 18 novembre 2010
+Dernier amendement: no 17, 18 novembre 2010
+Annexe 6
+
+Exploitation technique des aéronefs
+
+Partie 1: Aviation de transport commercial international – Avions
+Neuvième édition, juillet 2010; applicable depuis le 18 novembre 2010
+Dernier amendement: no 38, 13 novembre 2014
+Partie 2: Aviation générale international – Avions
+Huitième édition, juillet 2014; applicable depuis le 13 novembre 2014
+Dernier amendement: no 33, 13 novembre 2014
+Partie 3: Vols internationaux d’hélicoptères
+Septième édition, juillet 2010; applicable depuis le 18 novembre 2010
+Dernier amendement: no 19, 13 novembre 2014
+
+30
+
+Aviation civile internationale. Conv.
+
+Annexe 7
+
+0.748.0
+
+Marques de nationalité et d’immatriculation des aéronefs
+
+Sixième édition, juillet 2012; applicable depuis le 15 novembre 2012
+Dernier amendement: no 6, 15 novembre 2012
+Annexe 8
+
+Navigabilité des aéronefs
+
+Onzième édition, juillet 2010; applicable depuis le 18 novembre 2010
+Dernier amendement: no 104, 14 novembre 2013
+Annexe 9
+
+Facilitation
+
+Quatorzième édition, octobre 2015; applicable depuis le 25 février 2016
+Dernier amendement: no 25, 25 février 2016
+Annexe 10
+
+Télécommunications aéronautiques
+
+Volume I: Aides radio à la navigation
+Sixième édition, juillet 2006; applicable depuis le 23 novembre 2006
+Dernier amendement: no 89, 13 novembre 2014
+Volume II: Procédures de télécommunication, y compris celles qui ont le caractère
+de procédures pour les services de navigation aérienne
+Sixième édition, juillet 2001; applicable depuis le 1er novembre 2001
+Dernier amendement: no 89, 13 novembre 2014
+Volume III: Systèmes de télécommunication (Partie 1 – Systèmes de communication
+de données numériques; Partie 2 – Systèmes de communications vocales)
+Deuxième édition, juillet 2007; applicable depuis le 22 novembre 2007
+Dernier amendement: no 88-A, 13 novembre 2013
+Volume IV: Systèmes de surveillance et anticollision
+Cinquième édition, juillet 2014; applicable depuis le 13 novembre 2014
+Dernier amendement: no 89, 13 novembre 2014
+Volume V: Emploi du spectre des radiofréquences aéronautiques
+Troisième édition, juillet 2013; applicable depuis le 14 novembre 2013
+Dernier amendement: no 88-A, 13 novembre 2014
+Annexe 11
+
+Services de la circulation aérienne
+
+Treizième édition, juillet 2001; applicable depuis le 1er novembre 2001
+Dernier amendement: no 49, 14 novembre 2013
+
+31
+
+0.748.0
+Annexe 12
+
+Aviation
+
+Recherches et sauvetage
+
+Huitième édition, juillet 2004; applicable depuis le 25 novembre 2004
+Dernier amendement: no 18, 22 novembre 2007
+Annexe 13
+
+Enquêtes sur les accidents et incidents d’aviation
+
+Dixième édition, juillet 2010; applicable depuis le 18 novembre 2010
+Dernier amendement: no 14, 14 novembre 2013
+Annexe 14
+
+Aérodromes
+
+Volume I: Conception et exploitation technique des aérodromes
+Sixième édition, juillet 2013; applicable depuis le 14 novembre 2013
+Dernier amendement: no 11-B, 13 novembre 2014
+Volume II: Hélistations
+Quatrième édition, juillet 2013; applicable depuis le 14 novembre 2013
+Dernier amendement: no 6, 13 novembre 2014
+Annexe 15
+
+Services d’information aéronautique
+
+Quatorzième édition, juillet 2013; applicable depuis le 14 novembre 2013
+Dernier amendement: no 38, 13 novembre 2014
+Annexe 16
+
+Protection de l’environnement
+
+Volume I: Bruit des aéronefs
+Septième édition, juillet 2014; applicable depuis le 1er janvier 2015
+Dernier amendement: no 11, 1er janvier 2015
+Volume II: Emissions des moteurs d’aviation
+Troisième édition, juillet 2008; applicable depuis le 20 novembre 2008
+Dernier amendement: no 8, 1er janvier 2015
+Annexe 17
+
+Sûreté
+
+Neuvième édition, mars 2011; applicable depuis le 1er juillet 2011
+Dernier amendement: no 14, 14 novembre 2014
+Annexe 18
+
+Sécurité du transport aérien des marchandises dangereuses
+
+Quatrième édition, juillet 2011; applicable depuis le 17 novembre 2011
+Dernier amendement: no 12, 12 novembre 2015
+
+32
+
+Aviation civile internationale. Conv.
+
+Annexe 19
+
+0.748.0
+
+Gestion de la sécurité
+
+Première édition, juillet 2013; applicable depuis le 14 novembre 2013
+Dernier amendement: –
+2. Les annexes et leurs amendements ne sont pas publiés dans le Recueil officiel du
+droit fédéral ni traduits dans les langues nationales suisses, à l’exception du français
+qui est une langue officielle de l’Organisation de l’aviation civile internationale
+(OACI).
+3. Le texte des annexes et de leurs amendements est accessible sur le site web de
+l’office fédéral de l’aviation civile (OFAC). Il peut d’autre part être obtenu contre
+paiement auprès de l’OACI.18
+
+18
+
+Ces annexes ne sont pas publiées au RO (RO 1999 2691 2692, 2002 2604 2726, 2006 87,
+2008 2941, 2011 3617, 2016 1325 3807). Elles peuvent être consultées sur le site de
+l’OFAC, www.bazl.admin.ch, ou obtenues auprès de l’OACI, Groupe de la vente des documents, 999 Robert-Bourassa Boulevard, Montréal, Québec, Canada H3C 5H7,
+www.icao.int.
+
+33
+
+0.748.0
+
+Aviation
+
+Champ d’application le 12 août 201419
 Etats parties
 
 Ratification
@@ -1741,8 +1918,6 @@ Cameroun
 Canada
 Cap-Vert
 Chili
-Chine
-Hong Kong* a
 
 4 avril
 1er mars
@@ -1780,12 +1955,10 @@ Hong Kong* a
 13 février
 19 août
 11 mars
-20 février
-3 juin
 
 19
 
-30
+34
 
 Entrée en vigueur
 
@@ -1825,8 +1998,6 @@ Entrée en vigueur
 1946
 1976 A
 1947
-1946
-1997
 
 4 mai
 4 avril
@@ -1864,8 +2035,6 @@ Entrée en vigueur
 4 avril
 18 septembre
 10 avril
-4 avril
-1er juillet
 
 1947
 1947
@@ -1903,8 +2072,6 @@ Entrée en vigueur
 1947
 1976
 1947
-1947
-1997
 
 RO 1971 1300, 1973 1616, 1975 1551, 1976 496, 1977 1299, 1978 190, 1980 418,
 1981 1438, 1985 771, 1987 1073, 1989 859, 1990 1566, 2004 3999, 2008 1647,
@@ -1921,6 +2088,8 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Chine
+Hong Kong* a
 Macao* b
 Chypre
 Colombie
@@ -1964,9 +2133,9 @@ Hongrie
 Iles Cook
 Iles Marshall
 Inde
-Indonésie
-Iran
 
+20 février
+3 juin
 6 octobre
 17 janvier
 31 octobre
@@ -2010,11 +2179,11 @@ Iran
 29 août
 18 mars
 1er mars
-27 avril
-19 avril
 
 Entrée en vigueur
 
+1946
+1997
 1999
 1961 A
 1947
@@ -2058,9 +2227,9 @@ Entrée en vigueur
 2005 A
 1988 A
 1947
-1950 A
-1950
 
+4 avril
+1er juillet
 20 décembre
 16 février
 30 novembre
@@ -2104,9 +2273,9 @@ Entrée en vigueur
 28 septembre
 17 avril
 4 avril
-27 mai
-19 mai
 
+1947
+1997
 1999
 1961
 1947
@@ -2150,9 +2319,7 @@ Entrée en vigueur
 2005
 1988
 1947
-1950
-1950
-31
+35
 
 0.748.0
 
@@ -2163,6 +2330,8 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Indonésie
+Iran
 Iraq
 Irlande
 Islande
@@ -2206,9 +2375,9 @@ Namibie
 Nauru
 Népal
 Nicaragua
-Niger
-Nigéria
 
+27 avril
+19 avril
 2 juin
 31 octobre
 21 mars
@@ -2252,13 +2421,13 @@ Nigéria
 25 août
 29 juin
 28 décembre
-29 mai
-14 novembre
 
-32
+36
 
 Entrée en vigueur
 
+1950 A
+1950
 1947
 1946
 1947
@@ -2302,9 +2471,9 @@ Entrée en vigueur
 1975 A
 1960 A
 1945
-1961 A
-1960 A
 
+27 mai
+19 mai
 2 juillet
 4 avril
 20 avril
@@ -2348,9 +2517,9 @@ Entrée en vigueur
 24 septembre
 29 juillet
 4 avril
-28 juin
-14 décembre
 
+1950
+1950
 1947
 1947
 1947
@@ -2394,8 +2563,6 @@ Entrée en vigueur
 1975
 1960
 1947
-1961
-1960
 
 0.748.0
 
@@ -2408,6 +2575,8 @@ Adhésion (A)
 
 Entrée en vigueur
 
+Niger
+Nigéria
 Norvège
 Nouvelle-Zélande*
 Iles Cook
@@ -2451,9 +2620,9 @@ Sierra Leone
 Singapour
 Slovaquiec
 Slovénie
-Somalie
-Soudan
 
+29 mai
+14 novembre
 5 mai
 7 mars
 20 août
@@ -2469,6 +2638,8 @@ Soudan
 9 janvier
 1er octobre
 
+1961 A
+1960 A
 1947
 1947
 1986 A
@@ -2484,6 +2655,8 @@ Soudan
 1986
 2010
 
+28 juin
+14 décembre
 4 juin
 6 avril
 19 septembre
@@ -2499,6 +2672,8 @@ Soudan
 1er janvier
 1er octobre
 
+1961
+1960
 1947
 1947
 1986
@@ -2542,8 +2717,6 @@ Soudan
 20 mai
 15 mars
 9 avril
-2 mars
-29 juin
 
 2010
 2010
@@ -2573,8 +2746,6 @@ Soudan
 1966 A
 1993 A
 1992 A
-1964 A
-1956 A
 
 1er octobre
 1er octobre
@@ -2604,8 +2775,6 @@ Soudan
 19 juin
 14 avril
 9 mai
-1er avril
-29 juillet
 
 2010
 2010
@@ -2635,9 +2804,7 @@ Soudan
 1966
 1993
 1992
-1964
-1956
-33
+37
 
 0.748.0
 
@@ -2648,6 +2815,8 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Somalie
+Soudan
 Soudan du Sud
 Sri Lanka
 Suède
@@ -2675,6 +2844,8 @@ Yémen
 Zambie
 Zimbabwe
 
+2 mars
+29 juin
 11 octobre
 1er juin
 7 novembre
@@ -2708,10 +2879,12 @@ a
 
 b
 
-34
+38
 
 Entrée en vigueur
 
+1964 A
+1956 A
 2011 A
 1948 A
 1946
@@ -2739,6 +2912,8 @@ Entrée en vigueur
 1964 A
 1981 A
 
+1er avril
+29 juillet
 10 novembre
 1er juillet
 4 avril
@@ -2766,6 +2941,8 @@ Entrée en vigueur
 29 novembre
 13 mars
 
+1964
+1956
 2011
 1948
 1947
@@ -2796,16 +2973,15 @@ Entrée en vigueur
 Réserves et déclarations.
 Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au
 RO. Les textes en anglais peuvent être consultés à l’adresse du site Internet des Etats-Unis
-d’Amérique, dépositaire de cette convention: www.state.gov/s/l/c9841.htm ou obtenus à
-la Direction du droit international public (DDIP), Section des traités internationaux,
+d’Amérique, dépositaire de cette convention: www.state.gov/s/l/c9841.htm ou obtenus à la
+Direction du droit international public (DDIP), Section des traités internationaux,
 3003 Berne
 Du 4 avril 1947 au 30 juin 1997, la convention était applicable à Hong Kong dû à son
-appartenance au territoire du Royaume-Uni. A partir du 1er juillet 1997, Hong Kong est
-devenue une Région administrative spéciale (RAS) de la République populaire de Chine.
-En vertu de la déclaration chinoise du 3 juin 1997, la convention est également applicable
-à la RAS Hong Kong à partir du 1er juillet 1997.
-1er avril 1947: Entrée en vigueur. En vertu d’une déclaration de la République populaire
-de Chine du 8 déc. 1999, la Convention est applicable à la Région administrative spéciale
+appartenance au territoire du Royaume-Uni. A partir du 1er juillet 1997, Hong Kong est devenue une Région administrative spéciale (RAS) de la République populaire de Chine. En
+vertu de la déclaration chinoise du 3 juin 1997, la convention est également applicable à la
+RAS Hong Kong à partir du 1er juillet 1997.
+1er avril 1947: Entrée en vigueur. En vertu d’une déclaration de la République populaire de
+Chine du 8 déc. 1999, la Convention est applicable à la Région administrative spéciale
 (RAS) de Macao à partir du 20 déc. 1999.
 
 Aviation civile internationale. Conv.
@@ -2816,17 +2992,20 @@ Réserves et déclarations
 Suisse
 Lors du dépôt de son instrument de ratification, le 6 février 1947, la Suisse a fait la
 déclaration suivante:
-«Mon gouvernement m’a chargé de vous notifier que les autorités suisses ont convenu avec les autorités de la Principauté de Liechtenstein que la convention s’appliquera également à la Principauté de Liechtenstein aussi longtemps que le traité
-du 29 mars 1923 concernant la réunion de la Principauté de Liechtenstein au territoire douanier suisse20 sera en vigueur.»
+«Mon gouvernement m’a chargé de vous notifier que les autorités suisses ont
+convenu avec les autorités de la Principauté de Liechtenstein que la convention
+s’appliquera également à la Principauté de Liechtenstein aussi longtemps que le
+traité du 29 mars 1923 concernant la réunion de la Principauté de Liechtenstein au
+territoire douanier suisse20 sera en vigueur.»
 
 20
 
 RS 0.631.112.514
 
-35
+39
 
 0.748.0
 
-36
+40
 
 Aviation
