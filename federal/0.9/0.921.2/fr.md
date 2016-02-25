@@ -4,23 +4,23 @@ sr: "0.921.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/245"
 title: "Convention du 28 août 2003 sur l'Institut européen des forêts"
 lang: "fr"
-version: "2013-04-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/245/20130423/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-245-20130423-fr-pdf-a.pdf"
+version: "2016-02-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/245/20160226/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-245-20160226-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
-Texte authentifié1
+Texte authentifié
 
 0.921.2
 
 Convention
-sur l’Institut européen des forêts
+sur l’Institut européen des forêts1
 Conclue à Joensuu le 28 août 2003
 Approuvée par l’Assemblée fédérale le 1er octobre 20102
 Instrument de ratification déposé par la Suisse le 8 mars 2011
 Entrée en vigueur pour la Suisse le 7 mai 2011
 
-(Etat le 23 avril 2013)
+(Etat le 26 février 2016)
 
 Les Parties à la présente Convention,
 ci-après dénommées les Parties contractantes,
@@ -31,8 +31,7 @@ intergouvernemental sur les Forêts, le Programme de travail élargi sur la Dive
 biologique des forêts de la Convention sur la Diversité biologique ainsi que les
 résultats du Sommet mondial sur le Développement durable,
 reconnaissant les progrès et les résultats obtenus dans la mise en oeuvre des engagements des Conférences ministérielles sur la protection des forêts en Europe,
-conscientes de la nature changeante de la forêt européenne et des questions forestières ainsi que des inquiétudes de la société et de la nécessité de générer des données
-scientifiques pertinentes en vue d’une bonne prise de décisions,
+conscientes de la nature changeante de la forêt européenne et des questions forestières ainsi que des inquiétudes de la société et de la nécessité de générer des données scientifiques pertinentes en vue d’une bonne prise de décisions,
 considérant que l’Institut européen de la forêt a été créé sous la forme d’une association de droit finlandais en 1993 pour contribuer à l’étude de la sylviculture, des
 forêts et de la conservation des forêts au niveau européen,
 conscientes de l’intérêt que représente le fait d’inscrire la sylviculture et la recherche
@@ -49,9 +48,9 @@ L’Institut européen de la forêt (ci-après dénommé l’Institut) est étab
 Convention sous la forme d’une organisation internationale. Il a son siège à Joensuu,
 Finlande.
 
-RO 2013 1199; FF 2010 305
+RO 2011 1619; FF 2010 305
 1
-Ce texte remplace celui publié au RO 2011 1619.
+Nouvelle teneur de la Conv. selon l’erratum publié le 23 avr. 2013 (RO 2013 1199).
 2
 RO 2011 1617
 
@@ -120,7 +119,7 @@ et le Secrétariat avec à sa tête le Directeur.
 
 2
 
-Institut européen des forêts
+Institut européen des forêts. Conv.
 
 Art. 6
 
@@ -169,9 +168,8 @@ La Conférence
 
 1. La Conférence est composée de représentants des membres associés. Elle se
 réunit une fois par an en session plénière et prend ses décisions à la majorité simple.
-Les membres affiliés peuvent participer aux sessions plénières annuelles de la
-Conférence. Les institutions et les organisations régionales ou internationales qui ne
-sont pas membres associés ou affiliés de l’Institut peuvent être invitées à assister aux
+Les membres affiliés peuvent participer aux sessions plénières annuelles de la Conférence. Les institutions et les organisations régionales ou internationales qui ne sont
+pas membres associés ou affiliés de l’Institut peuvent être invitées à assister aux
 sessions plénières de la Conférence conformément aux règles fixées par le Conseil
 d’administration.
 2. La Conférence, entre autres attributions:
@@ -194,8 +192,7 @@ approuve l’état vérifié des comptes;
 
 e)
 
-approuve le programme de travail pour l’année suivante soumis par le
-Conseil d’administration;
+approuve le programme de travail pour l’année suivante soumis par le Conseil d’administration;
 
 f)
 
@@ -288,7 +285,7 @@ Conseil d’administration, le Directeur nomme le personnel complémentaire néc
 
 4
 
-Institut européen des forêts
+Institut européen des forêts. Conv.
 
 Art. 10
 
@@ -401,11 +398,11 @@ de retrait par le Dépositaire.
 
 6
 
-0.921.2
-
-Institut européen des forêts
+Institut européen des forêts. Conv.
 
 Art. 19
+
+0.921.2
 
 Extinction
 
@@ -416,7 +413,13 @@ ont signé la présente Convention.
 Fait en langue anglaise, à Joensuu, le 28 août 2003.
 (Suivent les signatures)
 
-Champ d’application le 28 mars 2011
+7
+
+0.921.2
+
+Forêts
+
+Champ d’application le 26 février 20163
 Etats parties
 
 Ratification
@@ -429,6 +432,7 @@ Croatie
 Danemark
 Espagne
 Finlande
+France
 Grèce
 Irlande
 Italie
@@ -441,6 +445,7 @@ Portugal
 République tchèque
 Roumanie
 Royaume-Uni
+Slovaquie
 Slovénie
 Suède
 Suisse
@@ -453,6 +458,7 @@ Turquie
 5 février
 1er juillet
 24 mai
+10 janvier
 1er avril
 20 juillet
 5 mai
@@ -465,10 +471,15 @@ Turquie
 18 juillet
 6 juillet
 16 novembre
+26 février
 5 avril
 19 janvier
 8 mars
 3 octobre
+
+3
+
+8
 
 Entrée en vigueur
 
@@ -479,6 +490,7 @@ Entrée en vigueur
 2004
 2005
 2004
+2013
 2009
 2010 A
 2009
@@ -491,6 +503,7 @@ Entrée en vigueur
 2007 A
 2005
 2007
+2013 A
 2006
 2005
 2011
@@ -503,6 +516,7 @@ Entrée en vigueur
 4 septembre
 4 septembre
 4 septembre
+11 mars
 31 mai
 18 septembre
 4 juillet
@@ -515,6 +529,7 @@ Entrée en vigueur
 16 septembre
 4 septembre
 15 janvier
+27 avril
 4 juin
 4 septembre
 7 mai
@@ -527,6 +542,7 @@ Entrée en vigueur
 2005
 2005
 2005
+2013
 2009
 2010
 2009
@@ -539,15 +555,12 @@ Entrée en vigueur
 2007
 2005
 2008
+2013
 2006
 2005
 2011
 2006
 
-7
-
-0.921.2
-
-8
-
-Forêts
+RO 2013 1199, 2016 915.
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(www.dfae.admin.ch/traites).
