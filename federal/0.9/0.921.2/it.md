@@ -4,8 +4,8 @@ sr: "0.921.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/245"
 title: "Convenzione del 28 agosto 2003 sull'Istituto forestale europeo"
 lang: "it"
-version: "2013-04-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/245/20130423/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-245-20130423-it-pdf-a.pdf"
+version: "2016-02-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/245/20160226/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-245-20160226-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvata dall’Assemblea federale il 1° ottobre 20102
 Strumento di ratifica depositato dalla Svizzera l’8 marzo 2011
 Entrata in vigore per la Svizzera il 7 maggio 2011
 
-(Stato 7 maggio 2011)
+(Stato 26 febbraio 2016)
 
 Le Parti della Convenzione, da qui in poi indicate come Parti contraenti,
 richiamando le decisioni sulle foreste adottate alla Conferenza delle Nazioni Unite
@@ -408,11 +408,11 @@ scritta trasmessa al depositario. Il recesso ha effetto a partire dall’anno su
 ricevimento della comunicazione da parte del depositario.
 6
 
+0.921.2
+
 Istituto forestale europeo. Conv.
 
 Art. 19
-
-0.921.2
 
 Estinzione
 
@@ -423,13 +423,7 @@ hanno sottoscritto la presente Convenzione.
 Fatta in lingua inglese a Joensuu, il 28 agosto 2003.
 (Seguono le firme)
 
-7
-
-0.921.2
-
-Foreste
-
-Campo d’applicazione il 28 marzo 2011
+Campo d’applicazione il 26 febbraio 20163
 Stati parte
 
 Ratifica
@@ -441,6 +435,7 @@ Ceca, Repubblica
 Croazia
 Danimarca
 Finlandia
+Francia
 Germania
 Grecia
 Irlanda
@@ -453,11 +448,11 @@ Polonia
 Portogallo
 Regno Unito
 Romania
+Slovacchia
 Slovenia
 Spagna
 Svezia
 Svizzera
-Turchia
 
 14 settembre
 12 dicembre
@@ -465,6 +460,7 @@ Turchia
 15 aprile
 5 febbraio
 24 maggio
+10 gennaio
 9 marzo
 1° aprile
 20 luglio
@@ -477,13 +473,13 @@ Turchia
 16 gennaio
 16 novembre
 6 luglio
+26 febbraio
 5 aprile
 1° luglio
 19 gennaio
 8 marzo
-3 ottobre
 
-8
+3
 
 Entrata in vigore
 
@@ -493,6 +489,7 @@ Entrata in vigore
 2004 A
 2004
 2004
+2013
 2005
 2009
 2010 A
@@ -505,11 +502,11 @@ Entrata in vigore
 2007
 2007
 2005
+2013 A
 2006
 2005
 2005
 2011
-2006
 
 13 novembre
 10 febbraio
@@ -517,6 +514,7 @@ Entrata in vigore
 4 settembre
 4 settembre
 4 settembre
+11 marzo
 4 settembre
 31 maggio
 18 settembre
@@ -529,11 +527,11 @@ Entrata in vigore
 17 marzo
 15 gennaio
 4 settembre
+27 aprile
 4 giugno
 4 settembre
 4 settembre
 7 maggio
-2 dicembre
 
 2005
 2006
@@ -541,6 +539,7 @@ Entrata in vigore
 2005
 2005
 2005
+2013
 2005
 2009
 2010
@@ -553,8 +552,37 @@ Entrata in vigore
 2007
 2008
 2005
+2013
 2006
 2005
 2005
 2011
+
+RU 2011 1619 e 2016 915.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (www.dfae.admin.ch/trattati).
+
+7
+
+0.921.2
+
+Foreste
+
+Stati parte
+
+Ratifica
+Adesione (A)
+
+Turchia
+
+3 ottobre
+
+8
+
+Entrata in vigore
+
+2006
+
+2 dicembre
+
 2006
