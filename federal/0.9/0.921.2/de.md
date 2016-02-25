@@ -4,23 +4,23 @@ sr: "0.921.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/245"
 title: "Übereinkommen vom 28. August 2003 über das Europäische Forstinstitut"
 lang: "de"
-version: "2013-04-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/245/20130423/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-245-20130423-de-pdf-a.pdf"
+version: "2016-02-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/245/20160226/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-245-20160226-de-pdf-a.pdf"
 format: "pdf"
 ---
 
-Authentifizierter Text
+Authentifizierter Text1
 
 0.921.2
 
 Übereinkommen
 über das Europäische Forstinstitut
 Abgeschlossen in Joensuu am 28. August 2003
-Von der Bundesversammlung genehmigt am 1. Oktober 20101
+Von der Bundesversammlung genehmigt am 1. Oktober 20102
 Schweizerische Ratifikationsurkunde hinterlegt am 8. März 2011
 In Kraft getreten für die Schweiz am 7. Mai 2011
 
-(Stand am 23. April 2013)
+(Stand am 26. Februar 2016)
 
 Die Vertragsparteien dieses Übereinkommens,
 im Folgenden als «Vertragsparteien» bezeichnet,
@@ -51,14 +51,17 @@ als internationale Organisation errichtet. Es hat seinen Sitz in Joensuu, Finnla
 
 AS 2011 1619; BBl 2010 333
 1
+Übersetzung des englischen Originaltexts.
+2
 AS 2011 1617
 
 1
 
 0.921.2
-Art. 2
 
 Forstwesen
+
+Art. 2
 
 Zweck und Aufgaben
 
@@ -109,21 +112,17 @@ des Instituts
 Organisationen und ähnlichen Einrichtungen aus europäischen Staaten (im Folgenden als «assoziierte Mitglieder» bezeichnet) offen. Die angeschlossene Mitgliedschaft steht ähnlichen Institutionen aus nichteuropäischen Staaten (im Folgenden als
 «angeschlossene Mitglieder» bezeichnet) offen. Angeschlossene Mitglieder nehmen
 nicht am Beschlussverfahren des Instituts teil.
-
-2
-
-Europäisches Forstinstitut. Übereink.
-
 Art. 5
-
-0.921.2
 
 Organe
 
 Die Organe des Instituts sind:
 –
+2
 
 ein Rat;
+
+Europäisches Forstinstitut. Übereink.
 
 –
 
@@ -138,6 +137,8 @@ ein Vorstand; und
 ein von einem Direktor geleitetes Sekretariat.
 
 Art. 6
+
+0.921.2
 
 Der Rat
 
@@ -193,11 +194,6 @@ zu ernennen;
 b)
 
 die Mitgliedsbeiträge für die assoziierten und die angeschlossenen Mitglieder festzulegen;
-3
-
-0.921.2
-
-Forstwesen
 
 c)
 
@@ -207,6 +203,12 @@ Instituts zu unterbreiten;
 d)
 
 die geprüften Finanzberichte zu genehmigen;
+
+3
+
+0.921.2
+
+Forstwesen
 
 e)
 
@@ -244,9 +246,6 @@ Schriftverfahren durch den Rat beziehungsweise die Konferenz.
 (3) Der Vorstand tritt mindestens einmal pro Jahr zusammen und fasst Beschlüsse
 mit einfacher Mehrheit.
 (4) Der Vorstand hat die Aufgabe:
-
-4
-
 a)
 
 innerhalb des vom Rat festgelegten politischen Rahmens das Verwaltungsund Forschungsprogramm des Instituts zu erstellen und fortlaufend zu überprüfen;
@@ -283,15 +282,18 @@ i)
 
 die in Artikel 7 Absatz 1 genannten Vorschriften festzulegen.
 
-Europäisches Forstinstitut. Übereink.
-
 Art. 9
-
-0.921.2
 
 Das Sekretariat
 
 (1) Das Sekretariat, das vom Direktor geleitet wird, besteht aus dem Institutspersonal.
+
+4
+
+Europäisches Forstinstitut. Übereink.
+
+0.921.2
+
 (2) Vorbehaltlich der allgemeinen Anweisungen des Rates, der Konferenz und des
 Vorstands stellt der Direktor entsprechend dem Bedarf für die Zwecke des Instituts
 sonstiges Personal zu Bedingungen und für Aufgaben ein, die er bestimmt.
@@ -343,6 +345,10 @@ Unterzeichnung und Zustimmung, gebunden zu sein
 (1) Dieses Übereinkommen liegt für europäische Staaten und europäische Organisationen der regionalen Wirtschaftsintegration am 28. August 2003 in Joensuu zur
 Unterzeichnung auf. Danach liegt es noch bis zum 28. November 2003 in Helsinki
 im finnischen Ministerium für auswärtige Angelegenheiten zur Unterzeichnung auf.
+(2) Dieses Übereinkommen bedarf der Ratifikation, Annahme oder Genehmigung
+durch die Staaten und die Organisationen der regionalen Wirtschaftsintegration, die
+es unterzeichnet haben. Die Ratifikations-, Annahme- oder Genehmigungsurkunden
+werden bei der Regierung von Finnland hinterlegt, die Verwahrer dieses Übereinkommens ist.
 
 5
 
@@ -350,10 +356,6 @@ im finnischen Ministerium für auswärtige Angelegenheiten zur Unterzeichnung au
 
 Forstwesen
 
-(2) Dieses Übereinkommen bedarf der Ratifikation, Annahme oder Genehmigung
-durch die Staaten und die Organisationen der regionalen Wirtschaftsintegration, die
-es unterzeichnet haben. Die Ratifikations-, Annahme- oder Genehmigungsurkunden
-werden bei der Regierung von Finnland hinterlegt, die Verwahrer dieses Übereinkommens ist.
 (3) Dieses Übereinkommen steht den europäischen Staaten und den europäischen
 Organisationen der regionalen Wirtschaftsintegration, die es nicht unterzeichnet
 haben, zum Beitritt offen. Die Beitrittsurkunden werden beim Verwahrer hinterlegt.
@@ -390,15 +392,16 @@ Art. 17
 werden. Änderungsvorschläge werden vom Verwahrer mindestens acht Wochen im
 Voraus verteilt. Bei einem schriftlichen Verfahren legt der Verwahrer die Frist für
 die Antworten fest.
+(2) Die Änderung tritt am sechzigsten Tag nach dem Zeitpunkt in Kraft, zu dem alle
+Vertragsparteien dem Verwahrer notifiziert haben, dass sie die nach ihren innerstaatlichen Rechtsvorschriften erforderlichen Förmlichkeiten in Bezug auf die Änderung
+erfüllt haben.
+
 6
 
 Europäisches Forstinstitut. Übereink.
 
 0.921.2
 
-(2) Die Änderung tritt am sechzigsten Tag nach dem Zeitpunkt in Kraft, zu dem alle
-Vertragsparteien dem Verwahrer notifiziert haben, dass sie die nach ihren innerstaatlichen Rechtsvorschriften erforderlichen Förmlichkeiten in Bezug auf die Änderung
-erfüllt haben.
 (3) Änderungen dürfen nicht die institutionelle Stellung von assoziierten oder
 angeschlossenen Mitgliedern berühren, es sei denn, dies wird von der Konferenz
 genehmigt.
@@ -424,7 +427,7 @@ Geschehen zu Joensuu am 28. August 2003 in englischer Sprache.
 
 Forstwesen
 
-Geltungsbereich am 28. März 20112
+Geltungsbereich am 26. Februar 20163
 Vertragsstaaten
 
 Ratifikation
@@ -436,6 +439,7 @@ Bulgarien
 Deutschland
 Dänemark
 Finnland
+Frankreich
 Griechenland
 Irland
 Italien
@@ -450,6 +454,7 @@ Portugal
 Rumänien
 Schweden
 Schweiz
+Slowakei
 Slowenien
 Spanien
 Tschechische Republik
@@ -463,6 +468,8 @@ Vereinigtes Königreich
 2004
 24. Mai
 2004
+10. Januar
+2013
 1. April
 2009
 20. Juli
@@ -488,6 +495,8 @@ Vereinigtes Königreich
 2005
 8. März
 2011
+26. Februar
+2013 B
 5. April
 2006
 1. Juli
@@ -503,6 +512,8 @@ Vereinigtes Königreich
 4. September 2005
 4. September 2005
 4. September 2005
+11. März
+2013
 31. Mai
 2009
 18. September 2010
@@ -525,6 +536,8 @@ Vereinigtes Königreich
 4. September 2005
 7. Mai
 2011
+27. April
+2013
 4. Juni
 2006
 4. September 2005
@@ -533,9 +546,9 @@ Vereinigtes Königreich
 15. Januar
 2008
 
-2
+3
 
 8
 
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (www.eda.admin.ch/vertraege).
+AS 2011 1619, 2016 915. Eine aktualisierte Fassung des Geltungsbereiches findet sich
+auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
