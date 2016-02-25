@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "421.110"
 title: "Regolamento della legge sull’Università della Svizzera italiana, sulla Scuola universitaria professionale della Svizzera italiana e sugli Istituti di ricerca"
 lang: "it"
-version: "2014-02-21"
-source: "https://www.lexfind.ch/tolv/124816/it"
+version: "2016-02-26"
+source: "https://www.lexfind.ch/tolv/124819/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22395"
 format: "pdf"
 ---
@@ -59,8 +59,8 @@ competenze e dell’autonomia dei rispettivi organi decisionali.
 segretariato.
 Capitolo terzo
 Protezione della denominazione
-Denominazioni tutelate
 
+Denominazioni tutelate
 Art. 4
 Le denominazioni tutelate che necessitano di autorizzazione, inclusi i casi di
 declinazioni al plurale o al femminile, di utilizzo dei termini in nomi composti, di uso di termini
@@ -71,7 +71,8 @@ c) ateneo;
 d) politecnico (sostantivo e aggettivo);
 e) alta scuola (o altre accezioni corrispondenti ai termini «Hochschule» oppure «haute école»);
 f) facoltà;
-g) campus, college.
+1
+g) …
 Effetti dell’autorizzazione
 1È vietato usare le denominazioni tutelate senza autorizzazione da parte delle scuole e
 Art. 5
@@ -120,19 +121,17 @@ Obbligo di informare
 Art. 9
 I titolari di un’autorizzazione provvisoria o definitiva sono responsabili della
 comunicazione tempestiva di tutte le modifiche del loro status alla DCSU.
+1
+
+Lett. abrogata dal R 24.2.2016; in vigore dal 26.2.2016 - BU 2016, 95.
+
 Sospensione e revoca dell’autorizzazione
 Art. 10
 In caso di violazione delle prescrizioni dell’art. 5 nonché di mancate comunicazioni o di
 comunicazioni ingannevoli il Consiglio di Stato, su proposta del Dipartimento, può:
-
-a)
-b)
-c)
-
-ammonire l’ente che incorre nella scorrettezza o nell’abuso;
-sospendere l’autorizzazione;
-revocare l’autorizzazione.
-
+a) ammonire l’ente che incorre nella scorrettezza o nell’abuso;
+b) sospendere l’autorizzazione;
+c) revocare l’autorizzazione.
 Elenco delle scuole e degli istituti
 1L’elenco aggiornato delle scuole e degli istituti accreditati o in via di accreditamento è
 Art. 11
@@ -186,8 +185,8 @@ di Stato in applicazione della legge e del regolamento, è dato ricorso al Tribu
 amministrativo.
 Capitolo sesto
 Norme finali
-Abrogazione
 
+Abrogazione
 Art. 17
 Il regolamento della legge sull’Università della Svizzera italiana, sulla Scuola
 universitaria professionale della Svizzera italiana e sugli Istituti di ricerca del 13 marzo 2007 è
@@ -195,11 +194,11 @@ abrogato.
 Entrata in vigore
 Art. 18
 Il presente regolamento è pubblicato nel Bollettino ufficiale delle leggi e degli atti
-1
+2
 esecutivi ed entra immediatamente in vigore.
 
 Pubblicato nel BU 2014, 109.
 
-1
+2
 
 Entrata in vigore: 21 febbraio 2014 - BU 2014, 109.
