@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "312.1"
 title: "Übertretungsstrafgesetz"
 lang: "de"
-version: "2013-10-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/312.1/versions/1263/show_as_json"
+version: "2016-02-27"
+source: "https://bgs.zg.ch/api/de/texts_of_law/312.1/versions/1535/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21551"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ format: "lexwork"
 
 (ÜStG)
 
-Vom 23. Mai 2013 (Stand 1. Oktober 2013)
+Vom 23. Mai 2013 (Stand 27. Februar 2016)
 
 Der Kantonsrat des Kantons Zug,
 
@@ -68,7 +68,8 @@ mit Busse bedroht ist.
 
 - a) in bewohntem, öffentlichem oder öffentlich zugänglichem Gebiet seine Notdurft ausserhalb sanitärer Einrichtungen verrichtet;
 - b) öffentliche oder öffentlich zugängliche Bauten oder Anlagen verunreinigt oder verunstaltet und sie dadurch in ihrem Aussehen oder bestimmungsgemässen Gebrauch beeinträchtigt;
-- c) unbefugt an öffentlichen oder öffentlich zugänglichen Bauten, Anlagen, Bäumen oder anderen Stellen Werbe- oder Informationsmaterial anbringt oder anbringen lässt.
+- c) \* unbefugt an öffentlichen oder öffentlich zugänglichen Bauten, Anlagen, Bäumen oder anderen Stellen Werbe- oder Informationsmaterial anbringt oder anbringen lässt;
+- d) \* Hundekot liegen lässt und nicht korrekt entsorgt.
 
 ###### § 7 Vermummungsverbot
 
@@ -156,7 +157,7 @@ trotz ordnungsgemässer Legitimation auf berechtigte Aufforderung hin Angaben ü
 <sup>2</sup> Folgende weitere Funktionsträgerinnen und -träger sind zur Erhebung von Ordnungsbussen ermächtigt:
 
 - a) Försterinnen und Förster des kantonalen Amts für Wald und Wild, der Korporationen und der Waldgenossenschaft Steinhausen im Bereich Wald, soweit dieser jeweils in ihrem Zuständigkeitsbereich liegt;
-- b) Wildhüterinnen und Wildhüter des kantonalen Amts für Wald und Wild im Bereich der Jagd auf dem ganzen Kantonsgebiet;
+- b) \* Wildhüterinnen und Wildhüter des kantonalen Amts für Wald und Wild im Bereich der Jagd auf dem ganzen Kantonsgebiet in ihrem Zuständigkeitsbereich;
 - c) Fischereiaufseherinnen und -aufseher des kantonalen Amts für Wald und Wild im Bereich der Fischerei auf dem ganzen Kantonsgebiet.
 
 Sie haben sich gegenüber der fehlbaren Person mit einem amtlichen Ausweis zu legitimieren.
@@ -277,12 +278,18 @@ GS 2013/052
 | Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | 23.05.2013 | 01.10.2013 | Erlass | Erstfassung | GS 2013/052 |
+| 10.12.2015 | 27.02.2016 | § 6 Abs. 1, c) | geändert | GS 2016/008 |
+| 10.12.2015 | 27.02.2016 | § 6 Abs. 1, d) | eingefügt | GS 2016/008 |
+| 10.12.2015 | 27.02.2016 | § 17 Abs. 2, b) | geändert | GS 2016/008 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 23.05.2013 | 01.10.2013 | Erstfassung | GS 2013/052 |
+| § 6 Abs. 1, c) | 10.12.2015 | 27.02.2016 | geändert | GS 2016/008 |
+| § 6 Abs. 1, d) | 10.12.2015 | 27.02.2016 | eingefügt | GS 2016/008 |
+| § 17 Abs. 2, b) | 10.12.2015 | 27.02.2016 | geändert | GS 2016/008 |
 
 [^1]: SR 311.0
 [^2]: BGS 111.1
