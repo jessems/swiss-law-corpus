@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "312.1-A1"
 title: "Übertretungsstrafgesetz (Anhang: Bussenkatalog gemäss § 15 ÜStG)"
 lang: "de"
-version: "2013-10-01"
-source: "https://www.lexfind.ch/tolv/118890/de"
+version: "2016-02-27"
+source: "https://www.lexfind.ch/tolv/118894/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21553"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Kanton Zug
 Übertretungsstrafgesetz (Anhang: Bussenkatalog gemäss
 § 15 ÜStG)
 (ÜStG)
-Vom 23. Mai 2013 (Stand 1. Oktober 2013)
+Vom 23. Mai 2013 (Stand 27. Februar 2016)
 
 Der Kantonsrat des Kantons Zug,
 gestützt auf Art. 335 des Schweizerischen Strafgesetzbuchs vom 21. Dezember 19371) (StGB) und auf § 41 Bst. b der Kantonsverfassung2),
@@ -68,6 +68,8 @@ Abs. 2 ÜStG, die dienstliche Funktionen verrichten (§ 10 Abs. 1 Bst. b
 1.13 Vorsätzlicher oder fahrlässiger Verstoss gegen die Pflicht, als Bewilligungsinhaber oder dessen Stellvertreter die Einhaltung des Spiel- und
 Zutrittsverbots für Jugendliche unter 18 Jahren zu kontrollieren (§ 19
 Abs. 3 in Verbindung mit § 29 Spielautomatengesetz2)): 300.–
+1.14 *Liegenlassen und nicht korrektes Entsorgen von Hundekot (§ 6 Abs. 1
+Bst. d ÜStG): 100.–
 Ziff. 2
 Übertretungen im Bereich Fischerei
 1
@@ -77,7 +79,6 @@ Fischnährtieren ohne Berechtigung (§ 22 Abs. 1 Bst. b Fischereigesetz3)): 100.
 2.2 Vorsätzliches oder fahrlässiges Missachten der zeitlichen oder örtlichen Fangeinschränkungen (§§ 3 und 4 Fischereiverordnung4) in Verbindung mit § 22 Fischereigesetz sowie §§ 5 und 6 Ausführungsbestimmungen zum Fischereikonkordat5)): 100.–
 2.3 Vorsätzliches oder fahrlässiges Missachten der Schonbestimmungen
 (§§ 5 bis 7 Fischereiverordnung in Verbindung mit § 22 Fischereigesetz sowie §§ 7 bis 9 Ausführungsbestimmungen zum Fischereikonkordat): 100.–
-
 1)
 2)
 3)
@@ -248,18 +249,24 @@ BGS 931.1
 Änderungstabelle - Nach Beschluss
 Beschluss
 23.05.2013
+10.12.2015
 
 Inkrafttreten
 01.10.2013
+27.02.2016
 
 Element
 Erlass
+Ziff. 1 Abs.
+1, 1.14
 
 Änderung
 Erstfassung
+eingefügt
 
 GS Fundstelle
 GS 2013/052
+GS 2016/008
 
 7
 
@@ -268,17 +275,23 @@ GS 2013/052
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+Ziff. 1 Abs.
+1, 1.14
 
 8
 
 Beschluss
 23.05.2013
+10.12.2015
 
 Inkrafttreten
 01.10.2013
+27.02.2016
 
 Änderung
 Erstfassung
+eingefügt
 
 GS Fundstelle
 GS 2013/052
+GS 2016/008
