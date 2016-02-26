@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "312.1"
 title: "Übertretungsstrafgesetz"
 lang: "de"
-version: "2013-10-01"
-source: "https://www.lexfind.ch/tolv/118863/de"
+version: "2016-02-27"
+source: "https://www.lexfind.ch/tolv/118870/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21551"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Kanton Zug
 
 Übertretungsstrafgesetz
 (ÜStG)
-Vom 23. Mai 2013 (Stand 1. Oktober 2013)
+Vom 23. Mai 2013 (Stand 27. Februar 2016)
 
 Der Kantonsrat des Kantons Zug,
 gestützt auf Art. 335 des Schweizerischen Strafgesetzbuchs vom 21. Dezember 19371) (StGB) und auf § 41 Bst. b der Kantonsverfassung2),
@@ -106,12 +106,10 @@ SR 311.1
 312.1
 b)
 
-c)
-
 öffentliche oder öffentlich zugängliche Bauten oder Anlagen verunreinigt oder verunstaltet und sie dadurch in ihrem Aussehen oder bestimmungsgemässen Gebrauch beeinträchtigt;
-unbefugt an öffentlichen oder öffentlich zugänglichen Bauten, Anlagen, Bäumen oder anderen Stellen Werbe- oder Informationsmaterial
-anbringt oder anbringen lässt.
-
+c) * unbefugt an öffentlichen oder öffentlich zugänglichen Bauten, Anlagen, Bäumen oder anderen Stellen Werbe- oder Informationsmaterial
+anbringt oder anbringen lässt;
+d) * Hundekot liegen lässt und nicht korrekt entsorgt.
 § 7
 Vermummungsverbot
 1
@@ -217,15 +215,12 @@ Ordnungsbussen ermächtigt:
 a) Försterinnen und Förster des kantonalen Amts für Wald und Wild, der
 Korporationen und der Waldgenossenschaft Steinhausen im Bereich
 Wald, soweit dieser jeweils in ihrem Zuständigkeitsbereich liegt;
-b) Wildhüterinnen und Wildhüter des kantonalen Amts für Wald und
-Wild im Bereich der Jagd auf dem ganzen Kantonsgebiet;
+b) * Wildhüterinnen und Wildhüter des kantonalen Amts für Wald und
+Wild im Bereich der Jagd auf dem ganzen Kantonsgebiet in ihrem Zuständigkeitsbereich;
 c) Fischereiaufseherinnen und -aufseher des kantonalen Amts für Wald
 und Wild im Bereich der Fischerei auf dem ganzen Kantonsgebiet.
 Sie haben sich gegenüber der fehlbaren Person mit einem amtlichen Ausweis zu legitimieren.
-§ 18
-Bussenhöhe
-1
-Der Höchstbetrag für eine Ordnungsbusse beträgt 600 Franken.
+
 1)
 2)
 
@@ -235,8 +230,11 @@ BGS 312.1-A1
 5
 
 312.1
+§ 18
+Bussenhöhe
+1
+Der Höchstbetrag für eine Ordnungsbusse beträgt 600 Franken.
 2
-
 Vorleben und persönliche Verhältnisse der fehlbaren Person werden bei der
 Bussenerhebung nicht berücksichtigt.
 § 19
@@ -270,14 +268,13 @@ Name der fehlbaren Person wird darin nicht genannt.
 3
 Bezahlt die fehlbare Person die Busse nicht sofort, erhält sie ein Bedenkfristformular mit Einzahlungsschein. Darauf werden zusätzlich zu den Angaben gemäss Absatz 2 der Name und Vorname der fehlbaren Person, ihr
 Heimatort, ihr Geburtsdatum sowie ihre Postadresse festgehalten. Die Polizei vernichtet das Bedenkfristformular, wenn die Busse innert 30 Tagen bezahlt wird.
-4
-Wird die Busse nicht innert 30 Tagen bezahlt, wird das ordentliche Verfahren eingeleitet.
-
 6
 
 312.1
-5
+4
 
+Wird die Busse nicht innert 30 Tagen bezahlt, wird das ordentliche Verfahren eingeleitet.
+5
 Kann die fehlbare Person, die über keinen schweizerischen Wohnsitz verfügt, die Ordnungsbusse nicht sofort bezahlen oder lehnt sie das Ordnungsbussenverfahren ab, stellt das Kontrollorgan nach den Bestimmungen der
 Schweizerischen Strafprozessordnung vom 5. Oktober 2007 (Strafprozessordnung, StPO)1) Gegenstände oder Vermögenswerte von ihr oder einer
 Drittperson vorläufig sicher.
@@ -305,7 +302,6 @@ Der Regierungsrat
 a) passt im Bussenkatalog die Verweisungen auf die gesetzlichen Bestimmungen nötigenfalls an;
 b) bezeichnet jene Tatbestände des Bussenkatalogs, für deren Durchsetzung die Gemeinden mit der Polizei Verwaltungsvereinbarungen über
 den Beizug von Sicherheitsassistentinnen und -assistenten abschliessen können.
-
 1)
 
 SR 312.0
@@ -437,7 +433,7 @@ BGS 943.11
 § 30
 Aufhebung bisherigen Rechts
 1
-Mit dem Inkrafttreten dieses Gesetzes werden alle widersprechenden Bestimmungen aufgehoben, insbesondere das Polizeistrafgesetz vom 26. Februar 19811).
+Mit dem Inkrafttreten dieses Gesetzes werden alle widersprechenden Bestimmungen aufgehoben, insbesondere das Polizeistrafgesetz vom 26. Februar 198114).
 § 31
 Hängige Verfahren
 1
@@ -447,12 +443,12 @@ findet dieses Gesetz Anwendung, sofern es sich als das mildere Recht erweist.
 Inkrafttreten
 1
 Dieses Gesetz untersteht dem fakultativen Referendum gemäss § 34 der
-Kantonsverfassung2). Es tritt nach unbenutztem Ablauf der Referendumsfrist
-oder nach der Annahme durch die Stimmberechtigten an dem vom Regierungsrat bestimmten Zeitpunkt in Kraft3).
+Kantonsverfassung4). Es tritt nach unbenutztem Ablauf der Referendumsfrist
+oder nach der Annahme durch die Stimmberechtigten an dem vom Regierungsrat bestimmten Zeitpunkt in Kraft5).
 
-1)
-2)
-3)
+14)
+4)
+5)
 
 10
 
@@ -465,18 +461,44 @@ Inkrafttreten am 1. Oktober 2013
 Änderungstabelle - Nach Beschluss
 Beschluss
 23.05.2013
+10.12.2015
 
 Inkrafttreten
 01.10.2013
+27.02.2016
+
+10.12.2015
+
+27.02.2016
+
+10.12.2015
+
+27.02.2016
 
 Element
 Erlass
+§ 6 Abs. 1,
+c)
+§ 6 Abs. 1,
+d)
+§ 17 Abs. 2,
+b)
 
 Änderung
 Erstfassung
+geändert
 
 GS Fundstelle
 GS 2013/052
+GS 2016/008
+
+eingefügt
+
+GS 2016/008
+
+geändert
+
+GS 2016/008
 
 11
 
@@ -485,17 +507,32 @@ GS 2013/052
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+§ 6 Abs. 1, c)
+§ 6 Abs. 1, d)
+§ 17 Abs. 2, b)
 
 12
 
 Beschluss
 23.05.2013
+10.12.2015
+10.12.2015
+10.12.2015
 
 Inkrafttreten
 01.10.2013
+27.02.2016
+27.02.2016
+27.02.2016
 
 Änderung
 Erstfassung
+geändert
+eingefügt
+geändert
 
 GS Fundstelle
 GS 2013/052
+GS 2016/008
+GS 2016/008
+GS 2016/008
