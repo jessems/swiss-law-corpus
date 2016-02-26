@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "312.1-A1"
 title: "Übertretungsstrafgesetz (Anhang: Bussenkatalog gemäss § 15 ÜStG)"
 lang: "de"
-version: "2013-10-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/312.1-A1/versions/1224/show_as_json"
+version: "2016-02-27"
+source: "https://bgs.zg.ch/api/de/texts_of_law/312.1-A1/versions/1536/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21553"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ format: "lexwork"
 
 (ÜStG)
 
-Vom 23. Mai 2013 (Stand 1. Oktober 2013)
+Vom 23. Mai 2013 (Stand 27. Februar 2016)
 
 Der Kantonsrat des Kantons Zug,
 
@@ -40,6 +40,7 @@ beschliesst:
 - 1.11 Vorsätzliches oder fahrlässiges Missachten des Feuerverbots im Freien (§ 9 Abs. 2 Bst. b in Verbindung mit § 61 Feuerschutzgesetz[^4]): 200.–
 - 1.12 Vorsätzliches oder fahrlässiges Missachten des Verbots zum Abbrennen von Feuerwerk (§ 9 Abs. 2 Bst. b in Verbindung mit § 61 Feuerschutzgesetz): 100.–
 - 1.13 Vorsätzlicher oder fahrlässiger Verstoss gegen die Pflicht, als Bewilligungsinhaber oder dessen Stellvertreter die Einhaltung des Spiel- und Zutrittsverbots für Jugendliche unter 18 Jahren zu kontrollieren (§ 19 Abs. 3 in Verbindung mit § 29 Spielautomatengesetz[^5]): 300.–
+- 1.14 \* Liegenlassen und nicht korrektes Entsorgen von Hundekot (§ 6 Abs. 1 Bst. d ÜStG): 100.–
 
 ###### Ziff. 2 Übertretungen im Bereich Fischerei
 
@@ -121,12 +122,14 @@ GS 2013/052
 | Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | 23.05.2013 | 01.10.2013 | Erlass | Erstfassung | GS 2013/052 |
+| 10.12.2015 | 27.02.2016 | Ziff. 1 Abs. 1, 1.14 | eingefügt | GS 2016/008 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 23.05.2013 | 01.10.2013 | Erstfassung | GS 2013/052 |
+| Ziff. 1 Abs. 1, 1.14 | 10.12.2015 | 27.02.2016 | eingefügt | GS 2016/008 |
 
 [^1]: SR 311.0
 [^2]: BGS 111.1
