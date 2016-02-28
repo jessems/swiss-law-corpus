@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "111.100"
 title: "Verfassung des Kantons Basel-Stadt"
 lang: "de"
-version: "2015-12-30"
-source: "https://www.lexfind.ch/tolv/13597/de"
+version: "2016-02-29"
+source: "https://www.lexfind.ch/tolv/13605/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3293"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verfassung
 
 Verfassung des Kantons Basel-Stadt 1)
-Vom 23. März 2005 (Stand 30. Dezember 2015)
+Vom 23. März 2005 (Stand 29. Februar 2016)
 In Verantwortung gegenüber der Schöpfung und im Wissen um die
 Grenzen menschlicher Macht, gibt sich das Volk des Kantons Basel-Stadt die folgende Verfassung:
 
@@ -1421,7 +1421,9 @@ Das Gesetz kann dem Grossen Rat weitere Befugnisse übertragen.
 9)
 § 91 Abs. 1 lit. f aufgehoben durch GRB vom 21. 9. 2011, angenommen in der
 Volksabstimmung vom 27. 11. 2011 (wirksam seit 1. 7. 2012; Geschäftsnr.
-08.2131). Die eidgenössische Gewährleistung liegt noch nicht vor.
+08.2131); eidgenössische Gewährleistung erteilt durch die Beschlüsse des
+Ständerats vom 29. 2. 2016 und des Nationalrats vom 3. 3. 2016 (publiziert am
+23. 4. 2016).
 8)
 
 20
@@ -1445,14 +1447,11 @@ Keiner Vorberatung bedürfen verfahrensleitende Beschlüsse des
 Grossen Rates und der Beschluss über die Ergreifung des Kantonsreferendums.
 1
 
-§ 93.
+§ 93. 10)
 
 Aufträge an den Regierungsrat
 
-Der Grosse Rat kann dem Regierungsrat Aufträge erteilen. Soweit
-der Gegenstand des Auftrages in die abschliessende Kompetenz des
-Regierungsrates fällt, hat dieser den Auftrag zu prüfen und dazu dem
-Grossen Rat zu berichten.
+Der Grosse Rat kann dem Regierungsrat Aufträge erteilen. Das Gesetz regelt die Einzelheiten, insbesondere die Instrumente, mit welchen der Grosse Rat auf den Zuständigkeitsbereich des Regierungsrates einwirken kann.
 1
 
 § 94.
@@ -1498,6 +1497,10 @@ Rat zu behandelnden in seine Zuständigkeit fallenden Geschäfts verlangen;
 b)
 auf eigenen Beschluss, um das Gemeinwesen betreffende Fragen zu beraten oder sich über solche unterrichten zu lassen.
 1
+
+10)
+
+§ 93 in der Fassung des GRB vom 9. 9. 2015, angenommen in der Volksab stimmung vom 28. 2. 2016 (wirksam seit 29. 2. 2016; Geschäftsnr. 15.5240).
 
 21
 
@@ -1682,7 +1685,7 @@ vorbehalten ist,
 c)
 die Wahlen, soweit sie nicht anderen Organen übertragen
 sind,
-d) 10) die Verleihung des Kantonsbürgerrechts,
+d) 11) die Verleihung des Kantonsbürgerrechts,
 e)
 die jährliche Rechenschaftsablage über alle Teile der kantonalen Verwaltung zuhanden des Grossen Rates,
 f)
@@ -1713,11 +1716,13 @@ werden.
 Das Gesetz regelt die Anstellung des Personals der kantonalen Verwaltung.
 1
 
-10)
+11)
 
 § 110 Abs. 1 lit. d in der Fassung des GRB vom 21. 9. 2011, angenommen in
 der Volksabstimmung vom 27. 11. 2011 (wirksam seit 1. 7. 2012; Geschäftsnr.
-08.2131). Die eidgenössische Gewährleistung liegt noch nicht vor.
+08.2131); eidgenössische Gewährleistung erteilt durch die Beschlüsse des
+Ständerats vom 29. 2. 2016 und des Nationalrats vom 3. 3. 2016 (publiziert am
+23. 4. 2016).
 
 24
 
@@ -2228,7 +2233,7 @@ Ausgabenbeschlüsse (§ 88 Abs. 2)
 Ausgabenbeschlüsse, die nach bisherigem Recht ohne Leistungsauftrag gefasst wurden, bleiben in Kraft, auch wenn das neue Recht solche Ausgaben an einen Leistungsauftrag bindet.
 1
 
-§ 150. 11)
+§ 150. 12)
 
 Änderung der Kantonsverfassung vom 3. Juni 2015
 
@@ -2238,7 +2243,7 @@ der Amtsdauer der nach neuem Recht zu wählenden Gerichtspräsidentinnen und Ger
 verlängert.
 1
 
-11)
+12)
 
 § 150 beigefügt durch GRB vom 3. 6. 2015, angenommen in der Volksabstimmung vom 15. 11. 2015 (wirksam seit 30. 12. 2015, Geschäftsnr. 14.0147). Die
 eidg. Gewährleistung liegt noch nicht vor.
