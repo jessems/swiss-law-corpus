@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "610.100"
 title: "Gesetz über den kantonalen Finanzhaushalt"
 lang: "de"
-version: "2013-04-28"
-source: "https://www.lexfind.ch/tolv/11716/de"
+version: "2016-02-29"
+source: "https://www.lexfind.ch/tolv/11717/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3007"
 format: "pdf"
 ---
@@ -15,10 +15,10 @@ Finanzhaushaltgesetz
 
 Gesetz über den kantonalen Finanzhaushalt
 (Finanzhaushaltgesetz)
-Vom 14. März 2012 (Stand 28. April 2013)
+Vom 14. März 2012 (Stand 29. Februar 2016)
 Der Grosse Rat des Kantons Basel-Stadt,
 nach Einsichtnahme in den Ratschlag des Regierungsrates Nr.
-11.1273.01 vom 20. September 2011 sowie in den Bericht der Finanz kommission Nr. 11.1273.02 vom 9. Februar 2012,
+11.1273.01 vom 20. September 2011 sowie in den Bericht der Finanzkommission Nr. 11.1273.02 vom 9. Februar 2012,
 beschliesst:
 
 I. Allgemeine Bestimmungen
@@ -27,8 +27,7 @@ I. Allgemeine Bestimmungen
 Gegenstand
 
 Dieses Gesetz regelt die Führung des kantonalen Finanzhaushaltes,
-insbesondere die finanzielle Steuerung, die Ausgabenkompetenzen
-sowie die Rechnungslegung.
+insbesondere die finanzielle Steuerung, die Ausgabenkompetenzen sowie die Rechnungslegung.
 1
 
 § 2.
@@ -72,8 +71,7 @@ gemäss Abs. 1, darf der Grosse Rat bei der Beschlussfassung zum
 Budget die Budgetvorgabe gemäss Abs. 2 nur mit einer Mehrheit von
 zwei Dritteln der Stimmen überschreiten. Wird diese Mehrheit nicht
 erreicht, legt der Regierungsrat bis zur nächsten Sitzung des Grossen
-Rates ein neues Budget vor, das die Budgetvorgabe gemäss Abs. 2
-einhält.
+Rates ein neues Budget vor, das die Budgetvorgabe gemäss Abs. 2 einhält.
 3
 
 § 5.
@@ -89,8 +87,8 @@ besten Verhältnis zwischen Kosten und Nutzen zu wählen.
 Verursacherfinanzierung und Vorteilsabgeltung
 
 Die Verursacher besonderer Vorkehren oder Aufwände und die
-Nutzniesser besonderer Leistungen des Staates haben in der Regel
-die zumutbaren Kosten zu tragen.
+Nutzniesser besonderer Leistungen des Staates haben in der Regel die
+zumutbaren Kosten zu tragen.
 2
 Für besondere wirtschaftliche Vorteile aus öffentlichen Einrichtungen oder Anordnungen sind zumutbare Beiträge zu erheben.
 1
@@ -100,8 +98,8 @@ Für besondere wirtschaftliche Vorteile aus öffentlichen Einrichtungen oder Ano
 Generelle Aufgabenüberprüfung
 
 Der Regierungsrat überprüft die kantonalen Tätigkeiten periodisch,
-mindestens ein Mal pro Legislaturperiode, auf ihre staatliche Notwendigkeit, ihre Wirksamkeit und die Effizienz ihrer Erbringung sowie
-auf die Tragbarkeit ihrer finanziellen Auswirkungen.
+mindestens ein Mal pro Legislaturperiode, auf ihre staatliche Notwendigkeit, ihre Wirksamkeit und die Effizienz ihrer Erbringung sowie auf
+die Tragbarkeit ihrer finanziellen Auswirkungen.
 2
 Er kann dabei Schwerpunkte vornehmen und orientiert sich an Vergleichsgrössen ausserhalb der kantonalen Verwaltung.
 3
@@ -113,9 +111,9 @@ Prüfung zur Kenntnisnahme und veranlasst gegebenenfalls das Erforderliche.
 
 Vorprüfung von Vorlagen auf finanzielle Auswirkungen
 
-Das zuständige Departement überprüft zuhanden des Regierungsrates die Vorlagen für Verfassungsänderungen, Gesetze, Beschlüsse
-und Verträge vor der Beschlussfassung durch den Regierungsrat oder
-den Grossen Rat auf ihre finanzielle und wirtschaftliche Tragweite.
+Das zuständige Departement überprüft zuhanden des Regierungsrates die Vorlagen für Verfassungsänderungen, Gesetze, Beschlüsse und
+Verträge vor der Beschlussfassung durch den Regierungsrat oder den
+Grossen Rat auf ihre finanzielle und wirtschaftliche Tragweite.
 2
 Es hat darauf zu achten, dass die Grundsätze der Haushaltführung
 eingehalten sind.
@@ -197,7 +195,8 @@ Budgetgenehmigung
 Der Grosse Rat genehmigt das Budget bis zum 31. Dezember des
 Vorjahres.
 2
-Genehmigt der Grosse Rat das Budget nicht fristgerecht, ist der Regierungsrat ermächtigt, die für die Verwaltungstätigkeit unerlässlichen Ausgaben zu tätigen.
+Genehmigt der Grosse Rat das Budget nicht fristgerecht, ist der Regierungsrat ermächtigt, die für die Verwaltungstätigkeit unerlässlichen
+Ausgaben zu tätigen.
 1
 
 3
@@ -307,8 +306,7 @@ die konsolidierte Rechnung
 g)
 den zusammenfassenden Bericht der Finanzkontrolle.
 3
-Der Regierungsrat leitet dem Grossen Rat den Jahresbericht zur
-Genehmigung weiter.
+Der Regierungsrat leitet dem Grossen Rat den Jahresbericht zur Genehmigung weiter.
 1
 
 § 20.
@@ -319,8 +317,8 @@ Interne Verrechnungen sind erfolgswirksame Gutschriften und Belastungen zwischen
 wenn sie für die Rechnungsstellung gegenüber Dritten, für die Vergleichbarkeit von Rechnungen oder als Anreiz für eine kostenbewusste Aufgabenerfüllung erforderlich sind.
 2
 Die übrigen Verrechnungen, welche zum ausschliesslichen Zweck
-der Kosten- und Leistungsabgrenzung vorgenommen werden, sind
-nur in der Kostenrechnung zu berücksichtigen.
+der Kosten- und Leistungsabgrenzung vorgenommen werden, sind nur
+in der Kostenrechnung zu berücksichtigen.
 1
 
 § 21.
@@ -418,8 +416,7 @@ Ausgaben durch Beschluss des Regierungsrates;
 c)
 bei dringlichen Vorhaben mit neuen Ausgaben über
 CHF 300'000 durch Beschluss der Finanzkommission, solange die Grenze für das fakultative Referendum gemäss § 29
-Abs. 1 nicht erreicht ist. Die Finanzkommission legt ihren
-Beschluss dem Grossen Rat an dessen nächster Sitzung zur
+Abs. 1 nicht erreicht ist. Die Finanzkommission legt ihren Beschluss dem Grossen Rat an dessen nächster Sitzung zur
 Kenntnis vor. Bei höheren Ausgaben ist das ordentliche Verfahren einzuhalten.
 
 6
@@ -462,7 +459,8 @@ Ausgaben zu Lasten von Fonds werden vom Regierungsrat bewilligt.
 
 Ausgabenreferendum
 
-Beschlüsse des Grossen Rates, welche die Bewilligung einer Ausgabe über CHF 1.5 Mio. enthalten, unterliegen dem fakultativen Referendum.
+Beschlüsse des Grossen Rates, welche die Bewilligung einer Ausgabe
+über CHF 1.5 Mio. enthalten, unterliegen dem fakultativen Referendum.
 2
 Beschlüsse des Grossen Rates betreffend Erwerb von Immobilien in
 das Verwaltungsvermögen unterliegen dem fakultativen Referendum
@@ -489,8 +487,8 @@ Der Regierungsrat beschliesst Ausgaben in seinem Kompetenzbereich auf Antrag ein
 Er kann die Bewilligung von Ausgaben an die Verwaltungseinheiten
 übertragen.
 3
-Er orientiert die Finanzkommission über die Ausgabenbeschlüsse
-für Aufwände und Investitionsvorhaben gemäss § 10 Abs. 3.
+Er orientiert die Finanzkommission über die Ausgabenbeschlüsse für
+Aufwände und Investitionsvorhaben gemäss § 10 Abs. 3.
 1
 
 7
@@ -514,8 +512,7 @@ dargestellt werden.
 Grundsätze
 
 Die Rechnungslegung folgt den Grundsätzen der Verständlichkeit,
-der Wesentlichkeit, der Zuverlässigkeit, der Vergleichbarkeit, der
-Fortführung und der Bruttoverbuchung (ordnungsgemässe Rechnungslegung).
+der Wesentlichkeit, der Zuverlässigkeit, der Vergleichbarkeit, der Fortführung und der Bruttoverbuchung (ordnungsgemässe Rechnungslegung).
 2
 Alle Aufwände und Erträge werden in der Periode ihrer Verursachung erfasst.
 1
@@ -572,7 +569,8 @@ Finanzhaushaltgesetz
 
 Investitionsrechnung
 
-Die Investitionsrechnung enthält jene Ausgaben und Einnahmen eines Rechnungsjahres, die Vermögenswerte des Verwaltungsvermögens mit mehrjähriger Nutzung schaffen.
+Die Investitionsrechnung enthält jene Ausgaben und Einnahmen eines Rechnungsjahres, die Vermögenswerte des Verwaltungsvermögens
+mit mehrjähriger Nutzung schaffen.
 2
 Die Investitionsrechnung weist die Brutto- und Nettoinvestition aus.
 1
@@ -596,7 +594,7 @@ die Finanzierungstätigkeit.
 
 Bilanz
 
-Die Bilanz enthält auf der Aktivseite das Umlauf- und das Anlagevermögen, auf der Passivseite das Fremd- und das Eigenkapital.
+Die Bilanz enthält auf der Aktivseite das Umlauf- und das Anlage vermögen, auf der Passivseite das Fremd- und das Eigenkapital.
 2
 Das Umlaufvermögen umfasst das kurzfristig realisierbare Finanzvermögen. Das Anlagevermögen ist in das nicht kurzfristig realisierbare Finanzvermögen und das Verwaltungsvermögen gegliedert.
 3
@@ -628,8 +626,7 @@ a)
 benennt die für die Rechnungslegung angewandten Normen
 und begründet Abweichungen;
 b)
-fasst die Rechnungslegungsgrundsätze, einschliesslich der wesentlichen Bilanzierungs- und Bewertungsgrundsätze,
-zusammen;
+fasst die Rechnungslegungsgrundsätze, einschliesslich der wesentlichen Bilanzierungs- und Bewertungsgrundsätze, zusammen;
 c)
 bezeichnet die von der Jahresrechnung erfassten Organisationseinheiten;
 d)
@@ -650,7 +647,8 @@ weist zusätzliche Angaben aus, die für die Beurteilung der
 Vermögens-, Finanz- und Ertragslage des Kantons von Bedeutung sind.
 Fonds
 
-Fonds sind ausgeschiedene Vermögen mit besonderer Zweckbindung und mit bestimmten Auflagen.
+Fonds sind ausgeschiedene Vermögen mit besonderer Zweckbindung
+und mit bestimmten Auflagen.
 2
 Fonds werden nach ihrem Charakter im Fremd- oder Eigenkapital
 ausgewiesen.
@@ -726,8 +724,8 @@ Konsolidierungskreis
 Die konsolidierte Rechnung umfasst den kantonalen Finanzhaushalt
 und die vom Kanton beherrschten Anstalten und weiteren Organisationen.
 2
-Eine Beherrschung liegt vor, wenn der Regierungsrat oder der Grosse Rat durch Stimmenmehrheit, Wahl der obersten Organe, Festlegung des Budgets oder anderweitig die Geschicke einer Organisation
-bestimmen und daraus Nutzen ziehen kann.
+Eine Beherrschung liegt vor, wenn der Regierungsrat oder der
+Grosse Rat durch Stimmenmehrheit, Wahl der obersten Organe, Festlegung des Budgets oder anderweitig die Geschicke einer Organisation bestimmen und daraus Nutzen ziehen kann.
 3
 Der Regierungsrat kann nach Anhörung der Finanzkommission begründete Ausnahmen von der Konsolidierungspflicht vornehmen.
 1
@@ -784,7 +782,7 @@ Finanzordnung
 Zuständigkeit des Regierungsrates im Bereich des Finanzvermögens
 
 Der Regierungsrat verwaltet das Finanzvermögen des Kantons und
-verfügt darüber.
+verfügt unter Vorbehalt von §§ 50a und 50b darüber. 2)
 2
 Er kann die Zuständigkeit im Bereich Finanzvermögen an das zuständige Departement delegieren. Für den Erwerb und die Veräusserung von Immobilien sowie die Begründung von neuen Baurechten ist
 jeweils die Zustimmung des Regierungsrates erforderlich.
@@ -799,6 +797,32 @@ Bei der Bewirtschaftung und Entwicklung des Finanzvermögens
 wird die wirtschaftliche, ökologische und gesellschaftliche Nachhaltigkeit berücksichtigt.
 1
 
+§ 50a. 3)
+
+Erwerb und Veräusserung von Immobilien im Finanzvermögen
+
+Der Regierungsrat betreibt eine aktive Bodenpolitik, fördert den Erwerb von Immobilien und gibt sie bei Bedarf bevorzugt im Baurecht
+ab.
+1
+
+§ 50b. 4)
+
+Veräusserungseinschränkung
+
+Immobilien, die im Kanton Basel-Stadt liegen, werden grundsätzlich
+nicht veräussert, können Dritten jedoch insbesondere im Baurecht zur
+Nutzung überlassen werden.
+2
+Zulässig ist eine Veräusserung von Immobilien, wenn die Nettoveränderung von vergleichbaren Immobilien jeweils über 5 Jahre ausgeglichen positiv ist.
+3
+Vergleichbar sind Immobilien innerhalb der Altstädte Gross- und
+Kleinbasel, Immobilien innerhalb der übrigen Bauzone und Immobilien ausserhalb der übrigen Bauzone.
+4
+Die Nettoveränderung berechnet sich aus der Grundstücksfläche von
+erworbenen abzüglich derjenigen von veräusserten Immobilien. Abgaben im Baurecht und Umwidmungen zwischen Finanzvermögen
+und Verwaltungsvermögen werden dabei nicht berücksichtigt.
+1
+
 § 51.
 
 Verkauf und Entwidmung von Verwaltungsvermögen
@@ -807,7 +831,24 @@ Bei Verkauf oder der Überführung von Teilen des Verwaltungsvermögens ins Fina
 Ausgaben; massgebend ist der Verkehrswert.
 1
 
+§ 50 Abs. 1 in der Fassung der Volksabstimmung vom 28. 2. 2016 (wirksam
+seit 29. 2. 2016).
+§ 50a eingefügt durch Volksabstimmung vom 28. 2. 2016 (wirksam seit 29. 2.
+2016).
+4)
+§ 50b eingefügt durch Volksabstimmung vom 28. 2. 2016 (wirksam seit 29. 2.
+2016).
+2)
+
+3)
+
+12
+
+Finanzhaushaltgesetz
+
 § 52.
+
+610.100
 
 Kapitalerhöhungen bei Beteiligungen
 
@@ -841,13 +882,7 @@ Prozessen befugt. Er kann sich dabei durch ein Departement vertreten lassen.
 Im Rahmen seiner spezifischen Verwaltungstätigkeit fällt die Prozessführung dem einzelnen Departement zu.
 1
 
-12
-
-Finanzhaushaltgesetz
-
 § 55.
-
-610.100
 
 Zentrales Forderungsinkasso
 
@@ -866,9 +901,15 @@ Interessenkollisionen
 
 Der Regierungsrat sorgt dafür, dass bei der Führung des Finanzhaushaltes, insbesondere im Bereich der Vermögensverwaltung, Interessenkollisionen vermieden werden.
 2
-Vermögenswerte des Verwaltungsvermögens, welche vorübergehend nicht öffentlichen Aufgaben dienen, werden durch die für das
-Finanzvermögen zuständigen Instanzen verwaltet.
+Vermögenswerte des Verwaltungsvermögens, welche vorübergehend
+nicht öffentlichen Aufgaben dienen, werden durch die für das Finanzvermögen zuständigen Instanzen verwaltet.
 1
+
+13
+
+610.100
+
+Finanzordnung
 
 VI. Schlussbestimmungen
 § 57.
@@ -880,38 +921,23 @@ Der Regierungsrat kann, auch wenn es nicht ausdrücklich vorgesehen ist, notwend
 
 § 58.
 
-Änderung und Aufhebung bisherigen Rechts 2)
+Änderung und Aufhebung bisherigen Rechts 5)
 
 1. Gesetz über die Geschäftsordnung des Grossen Rates
 Das Gesetz über die Geschäftsordnung des Grossen Rates (GO) vom
-29. Juni 2006 3) wird wie folgt geändert:
+29. Juni 2006 6) wird wie folgt geändert:
 2. Organisationsgesetz
 Das Gesetz betreffend die Organisation des Regierungsrates und der
 Verwaltung des Kantons Basel-Stadt (Organisationsgesetz, OG) vom
-22. April 1976 4) wird wie folgt geändert:
+22. April 1976 7) wird wie folgt geändert:
 3. Finanz- und Verwaltungskontrollgesetz
-Das Finanz- und Verwaltungskontrollgesetz (FVKG) vom 17. September 2003 5) wird wie folgt geändert:
+Das Finanz- und Verwaltungskontrollgesetz (FVKG) vom 17. September 2003 8) wird wie folgt geändert:
 4. Energiegesetz
-1
-
-§ 58: Die Änderungen werden hier nicht abgedruckt.
-SG 152.100.
-SG 153.100.
-5)
-SG 610.200.
-2)
-3)
-4)
-
-13
-
-610.100
-
-Finanzordnung
-
-Das Energiegesetz (EnG) vom 9. September 1998 6) wird wie folgt geändert:
+Das Energiegesetz (EnG) vom 9. September 1998 9) wird wie folgt geändert:
 5. Finanzhaushaltgesetz
 Das Gesetz über den kantonalen Finanzhaushalt (Finanzhaushaltgesetz) vom 16. April 1997 wird aufgehoben.
+1
+
 § 59.
 
 Übergangsbestimmung
@@ -925,8 +951,15 @@ Publikation und Wirksamkeit
 Dieses Gesetz ist zu publizieren; es unterliegt dem Referendum und
 wird nach Eintritt der Rechtskraft auf den 1. April 2012 wirksam.
 
-6)
-
+§ 58: Die Änderungen werden hier nicht abgedruckt.
+SG 152.100.
+SG 153.100.
+8)
+SG 610.200.
+9)
 SG 772.100.
+5)
+6)
+7)
 
 14
