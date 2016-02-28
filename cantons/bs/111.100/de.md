@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "111.100"
 title: "Verfassung des Kantons Basel-Stadt"
 lang: "de"
-version: "2015-12-30"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/111.100/versions/6358/show_as_json"
+version: "2016-02-29"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/111.100/versions/6359/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3293"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verfassung des Kantons Basel-Stadt
 
-Vom 23. März 2005 (Stand 30. Dezember 2015)
+Vom 23. März 2005 (Stand 29. Februar 2016)
 
 In Verantwortung gegenüber der Schöpfung und im Wissen um die Grenzen menschlicher Macht, gibt sich das Volk des Kantons Basel-Stadt die folgende Verfassung:
 
@@ -746,9 +746,9 @@ In Verantwortung gegenüber der Schöpfung und im Wissen um die Grenzen menschli
 
 <sup>2</sup> Keiner Vorberatung bedürfen verfahrensleitende Beschlüsse des Grossen Rates und der Beschluss über die Ergreifung des Kantonsreferendums.
 
-###### § 93 Aufträge an den Regierungsrat
+###### § 93 \* Aufträge an den Regierungsrat
 
-<sup>1</sup> Der Grosse Rat kann dem Regierungsrat Aufträge erteilen. Soweit der Gegenstand des Auftrages in die abschliessende Kompetenz des Regierungsrates fällt, hat dieser den Auftrag zu prüfen und dazu dem Grossen Rat zu berichten.
+<sup>1</sup> Der Grosse Rat kann dem Regierungsrat Aufträge erteilen. Das Gesetz regelt die Einzelheiten, insbesondere die Instrumente, mit welchen der Grosse Rat auf den Zuständigkeitsbereich des Regierungsrates einwirken kann.
 
 ###### § 94 Präsidium
 
@@ -1184,6 +1184,7 @@ KB 02.04.2005
 | 03.06.2015 | 30.12.2015 | § 46 Abs. 3 | geändert | - |
 | 03.06.2015 | 30.12.2015 | § 89 Abs. 1 | geändert | - |
 | 03.06.2015 | 30.12.2015 | § 150 | eingefügt | - |
+| 09.09.2015 | 29.02.2016 | § 93 | totalrevidiert | - |
 
 # Änderungstabelle - Nach Artikel
 
@@ -1197,6 +1198,7 @@ KB 02.04.2005
 | § 46 Abs. 3 | 03.06.2015 | 30.12.2015 | geändert | - |
 | § 89 Abs. 1 | 03.06.2015 | 30.12.2015 | geändert | - |
 | § 91 Abs. 1, lit. f) | 21.09.2011 | 01.07.2012 | aufgehoben | - |
+| § 93 | 09.09.2015 | 29.02.2016 | totalrevidiert | - |
 | § 110 Abs. 1, lit. d) | 21.09.2011 | 01.07.2012 | geändert | - |
 | § 150 | 03.06.2015 | 30.12.2015 | eingefügt | - |
 
