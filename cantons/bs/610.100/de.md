@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "610.100"
 title: "Gesetz über den kantonalen Finanzhaushalt"
 lang: "de"
-version: "2013-04-28"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/610.100/versions/2551/show_as_json"
+version: "2016-02-29"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/610.100/versions/3749/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3007"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über den kantonalen Finanzhaushalt
 
 (Finanzhaushaltgesetz)
 
-Vom 14. März 2012 (Stand 28. April 2013)
+Vom 14. März 2012 (Stand 29. Februar 2016)
 
 Der Grosse Rat des Kantons Basel-Stadt,
 
@@ -431,7 +431,7 @@ beschliesst:
 
 ###### § 50 Zuständigkeit des Regierungsrates im Bereich des Finanzvermögens
 
-<sup>1</sup> Der Regierungsrat verwaltet das Finanzvermögen des Kantons und verfügt darüber.
+<sup>1</sup> Der Regierungsrat verwaltet das Finanzvermögen des Kantons und verfügt unter Vorbehalt von §§ 50a und 50b darüber. \*
 
 <sup>2</sup> Er kann die Zuständigkeit im Bereich Finanzvermögen an das zuständige Departement delegieren. Für den Erwerb und die Veräusserung von Immobilien sowie die Begründung von neuen Baurechten ist jeweils die Zustimmung des Regierungsrates erforderlich.
 
@@ -441,6 +441,20 @@ beschliesst:
 - b) in der Jahresrechnung über den Bestand und die Veränderungen der Anlagen.
 
 <sup>4</sup> Bei der Bewirtschaftung und Entwicklung des Finanzvermögens wird die wirtschaftliche, ökologische und gesellschaftliche Nachhaltigkeit berücksichtigt.
+
+###### § 50a \* Erwerb und Veräusserung von Immobilien im Finanzvermögen
+
+<sup>1</sup> Der Regierungsrat betreibt eine aktive Bodenpolitik, fördert den Erwerb von Immobilien und gibt sie bei Bedarf bevorzugt im Baurecht ab.
+
+###### § 50b \* Veräusserungseinschränkung
+
+<sup>1</sup> Immobilien, die im Kanton Basel-Stadt liegen, werden grundsätzlich nicht veräussert, können Dritten jedoch insbesondere im Baurecht zur Nutzung überlassen werden.
+
+<sup>2</sup> Zulässig ist eine Veräusserung von Immobilien, wenn die Nettoveränderung von vergleichbaren Immobilien jeweils über 5 Jahre ausgeglichen positiv ist.
+
+<sup>3</sup> Vergleichbar sind Immobilien innerhalb der Altstädte Gross- und Kleinbasel, Immobilien innerhalb der übrigen Bauzone und Immobilien ausserhalb der übrigen Bauzone.
+
+<sup>4</sup> Die Nettoveränderung berechnet sich aus der Grundstücksfläche von erworbenen abzüglich derjenigen von veräusserten Immobilien. Abgaben im Baurecht und Umwidmungen zwischen Finanzvermögen und Verwaltungsvermögen werden dabei nicht berücksichtigt.
 
 ###### § 51 Verkauf und Entwidmung von Verwaltungsvermögen
 
@@ -522,6 +536,9 @@ KB 17.03.2012
 |---|---|---|---|---|
 | 14.03.2012 | 01.04.2012 | Erlass | Erstfassung | KB 17.03.2012 |
 | 13.03.2013 | 28.04.2013 | § 49 | Titel geändert | - |
+| 28.02.2016 | 29.02.2016 | § 50 Abs. 1 | geändert | - |
+| 28.02.2016 | 29.02.2016 | § 50a | eingefügt | - |
+| 28.02.2016 | 29.02.2016 | § 50b | eingefügt | - |
 
 # Änderungstabelle - Nach Artikel
 
@@ -529,6 +546,9 @@ KB 17.03.2012
 |---|---|---|---|---|
 | Erlass | 14.03.2012 | 01.04.2012 | Erstfassung | KB 17.03.2012 |
 | § 49 | 13.03.2013 | 28.04.2013 | Titel geändert | - |
+| § 50 Abs. 1 | 28.02.2016 | 29.02.2016 | geändert | - |
+| § 50a | 28.02.2016 | 29.02.2016 | eingefügt | - |
+| § 50b | 28.02.2016 | 29.02.2016 | eingefügt | - |
 
 [^1]: § 58: Die Änderungen werden hier nicht abgedruckt.
 [^2]: SG 152.100.
