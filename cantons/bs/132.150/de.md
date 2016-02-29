@@ -1,19 +1,19 @@
 ---
 jurisdiction: "BS"
 number: "132.150"
-title: "Verordnung über den Testbetrieb für die elektronische Stimmabgabe von Auslandschweizer Stimmberechtigten"
+title: "Verordnung über den Testbetrieb für die elektronische Stimmabgabe"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/132.150/versions/2783/show_as_json"
+version: "2016-03-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/132.150/versions/3735/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4697"
 format: "lexwork"
 ---
 
 132.150
 
-Verordnung über den Testbetrieb für die elektronische Stimmabgabe von Auslandschweizer Stimmberechtigten[^1]
+Verordnung über den Testbetrieb für die elektronische Stimmabgabe [^1] \*
 
-Vom 26. Mai 2009 (Stand 1. Januar 2014)
+Vom 26. Mai 2009 (Stand 1. März 2016)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
@@ -27,13 +27,17 @@ beschliesst:
 
 <sup>1</sup> Der Regierungsrat bestimmt im Rahmen eines unbefristeten Testbetriebs für jede Abstimmung oder Wahl, die für eine elektronische Stimmabgabe in Frage kommt, ob die Möglichkeit der elektronischen Stimmabgabe eingeräumt werden soll, und unterbreitet den zuständigen Bundesbehörden ein entsprechendes Gesuch. \*
 
-<sup>2</sup> Die Staatskanzlei berichtet dem Regierungsrat spätestens nach zwei Jahren seit der ersten elektronischen Abstimmung bzw. nach sechs Abstimmungen sowie einer Wahl mit elektronischer Stimmabgabe über die gemachten Erfahrungen und unterbreitet ihm Vorschläge für das weitere Vorgehen. \*
+<sup>2</sup> … \*
 
-###### § 2 Auslandschweizer Stimmberechtigte
+<sup>3</sup> Es besteht kein Anspruch auf Unterstellung einer Abstimmung oder einer Wahl unter die elektronische Stimmabgabe. \*
 
-<sup>1</sup> Der Testbetrieb besteht für Auslandschweizer Stimmberechtigte mit politischem Wohnsitz im Kanton Basel-Stadt, welche bis zum 55. Tag vor dem jeweiligen Urnengang im kantonalen basel-städtischen Stimmregister aufgenommen sind. \*
+###### § 2 Zur elektronischen Stimmabgabe zugelassene Stimmberechtigte \*
 
-<sup>2</sup> [^3]Es besteht kein Anspruch auf Unterstellung einer Abstimmung oder einer Wahl unter die elektronische Stimmabgabe.
+<sup>1</sup> Zur elektronischen Stimmabgabe zugelassen sind Auslandschweizer Stimmberechtigte mit politischem Wohnsitz im Kanton Basel-Stadt, welche bis zum 55. Tag vor dem jeweiligen Urnengang im kantonalen basel-städtischen Stimmregister aufgenommen sind. \*
+
+<sup>2</sup> Zugelassen sind zudem Stimmberechtigte mit einer Behinderung, die sich bei der zuständigen Wahlbehörde bis zum 55. Tag vor dem jeweiligen Urnengang anmelden und belegen, dass sie eine Rente der Invalidenversicherung (IV) beziehen oder ein ärztliches Attest vorweisen, welches bestätigt, dass sie die Stimme auf konventionellem Weg nicht ohne fremde Hilfe abgeben können. \*
+
+<sup>3</sup> Der Regierungsrat kann die elektronische Stimmabgabe auf weitere Stimmberechtigte ausdehnen. \*
 
 ###### § 3 Organisierende Behörde
 
@@ -41,7 +45,7 @@ beschliesst:
 
 ###### § 4 Beherbergender Kanton
 
-<sup>1</sup> Der Kanton Genf beherbergt die Auslandschweizer Stimmberechtigten des Kantons Basel-Stadt auf seinem Vote électronique-System.
+<sup>1</sup> Der Kanton Genf beherbergt die Stimmberechtigten des Kantons Basel-Stadt auf seinem Vote électronique-System. \*
 
 <sup>2</sup> Der beherbergende Kanton kontrolliert bei der Stimmabgabe die Stimmberechtigung aufgrund der von der organisierenden Behörde zur Verfügung gestellten Daten aus dem Stimmregister.
 
@@ -57,7 +61,7 @@ beschliesst:
 
 ###### § 6 Zustellung
 
-<sup>1</sup> Die Stimmberechtigten erhalten von der organisierenden Behörde die Abstimmungs- oder Wahlunterlagen, den Stimmrechtsausweis sowie die Informationen zum elektronischen Abstimmungs- oder Wahlverfahren in einer einzigen Sendung. \*
+<sup>1</sup> Die gemäss § 2 zur elektronischen Stimmabgabe zugelassenen Stimmberechtigten erhalten von der organisierenden Behörde die Abstimmungs- oder Wahlunterlagen, den Stimmrechtsausweis sowie die Informationen zum elektronischen Abstimmungs- oder Wahlverfahren in einer einzigen Sendung. \*
 
 <sup>2</sup> Der Versand erfolgt mittels eines Zweiwegkuverts. Der darin enthaltene Stimmrechtsausweis enthält die Zugangsdaten für die elektronische Stimmabgabe.
 
@@ -65,15 +69,15 @@ beschliesst:
 
 ###### § 7 Bestimmung der Art der Stimmabgabe
 
-<sup>1</sup> Die Auslandschweizer Stimmberechtigten können bei jedem Urnengang frei wählen zwischen brieflicher, elektronischer oder persönlicher Stimmabgabe.
+<sup>1</sup> Die gemäss § 2 zur elektronischen Stimmabgabe zugelassenen Stimmberechtigten können bei jedem Urnengang frei wählen zwischen brieflicher, elektronischer oder persönlicher Stimmabgabe. \*
 
 <sup>2</sup> Die Stimmberechtigten dürfen ihre Stimme nur einmal abgeben.
 
 ###### § 8 Elektronische Stimmabgabe
 
-<sup>1</sup> Bei der elektronischen Stimmabgabe üben die Auslandschweizer Stimmberechtigten ihr Stimmrecht im Internet auf einer speziellen Abstimmungsseite aus.
+<sup>1</sup> Bei der elektronischen Stimmabgabe üben die Stimmberechtigten ihr Stimmrecht auf einer Internetseite zur Stimmabgabe aus. \*
 
-<sup>2</sup> Die Kontrolle der Stimmberechtigung im Vote électronique-System erfolgt durch die Eingabe der auf dem Stimmrechtsausweis aufgedruckten Kontrollnummer und des persönlichen Geheimschlüssels, sowie ihres Geburtsdatums durch die Auslandschweizer Stimmberechtigten.
+<sup>2</sup> Die Kontrolle der Stimmberechtigung im Vote électronique-System wird sichergestellt, indem sich die Stimmberechtigten mittels persönlicher Geheimcodes authentifizieren. \*
 
 <sup>3</sup> Der Stimmrechtsausweis kann zusätzliche Sicherheitselemente beinhalten.
 
@@ -85,7 +89,7 @@ beschliesst:
 
 ###### § 10 Helpdesk
 
-<sup>1</sup> Die organisierende Behörde betreibt ein Helpdesk. Während der basel-städtischen Bürozeiten werden telephonisch oder via E-Mail die Fragen der Auslandschweizer Stimmberechtigten zu den politischen Rechten, zur elektronischen Stimmabgabe, zu Verfahrensfragen oder zu technischen Problemen beantwortet.
+<sup>1</sup> Die organisierende Behörde betreibt ein Helpdesk. Während der basel-städtischen Bürozeiten werden telephonisch oder via E-Mail die Fragen der Stimmberechtigten zu den politischen Rechten, zur elektronischen Stimmabgabe, zu Verfahrensfragen oder zu technischen Problemen beantwortet. \*
 
 # IV. Sicherheit und Datenschutz
 
@@ -113,7 +117,7 @@ beschliesst:
 
 ###### § 15 Schlussprotokoll
 
-<sup>1</sup> Die elektronisch abgegebenen Stimmen werden im Schlussprotokoll separat ausgewiesen.
+<sup>1</sup> Die elektronisch abgegebenen Stimmen werden im Schlussprotokoll separat ausgewiesen, sofern dadurch das Stimmgeheimnis nicht verletzt wird und keine Rückschlüsse auf das Stimmverhalten einer bestimmten Gruppe von Stimmberechtigten möglich sind. \*
 
 ###### § 16 Löschung der Daten
 
@@ -133,7 +137,7 @@ beschliesst:
 
 ###### § 19 Publikation und Wirksamkeit
 
-<sup>1</sup> Die Verordnung ist zu publizieren. Sie wird sofort wirksam.[^4]
+<sup>1</sup> Die Verordnung ist zu publizieren. Sie wird sofort wirksam.[^3]
 
 KB 20.06.2009
 
@@ -150,22 +154,49 @@ KB 20.06.2009
 | 26.11.2013 | 01.01.2014 | § 2 Abs. 1 | geändert | - |
 | 26.11.2013 | 01.01.2014 | § 9 Abs. 1 | geändert | - |
 | 26.11.2013 | 01.01.2014 | § 14 | totalrevidiert | - |
+| 23.02.2016 | 01.03.2016 | Erlasstitel | geändert | KB 27.02.2016 |
+| 23.02.2016 | 01.03.2016 | § 1 Abs. 2 | aufgehoben | KB 27.02.2016 |
+| 23.02.2016 | 01.03.2016 | § 1 Abs. 3 | eingefügt | KB 27.02.2016 |
+| 23.02.2016 | 01.03.2016 | § 2 | Titel geändert | KB 27.02.2016 |
+| 23.02.2016 | 01.03.2016 | § 2 Abs. 1 | geändert | KB 27.02.2016 |
+| 23.02.2016 | 01.03.2016 | § 2 Abs. 2 | geändert | KB 27.02.2016 |
+| 23.02.2016 | 01.03.2016 | § 2 Abs. 3 | eingefügt | KB 27.02.2016 |
+| 23.02.2016 | 01.03.2016 | § 4 Abs. 1 | geändert | KB 27.02.2016 |
+| 23.02.2016 | 01.03.2016 | § 6 Abs. 1 | geändert | KB 27.02.2016 |
+| 23.02.2016 | 01.03.2016 | § 7 Abs. 1 | geändert | KB 27.02.2016 |
+| 23.02.2016 | 01.03.2016 | § 8 Abs. 1 | geändert | KB 27.02.2016 |
+| 23.02.2016 | 01.03.2016 | § 8 Abs. 2 | geändert | KB 27.02.2016 |
+| 23.02.2016 | 01.03.2016 | § 10 Abs. 1 | geändert | KB 27.02.2016 |
+| 23.02.2016 | 01.03.2016 | § 15 Abs. 1 | geändert | KB 27.02.2016 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 26.05.2009 | 21.06.2009 | Erstfassung | KB 20.06.2009 |
+| Erlasstitel | 23.02.2016 | 01.03.2016 | geändert | KB 27.02.2016 |
 | § 1 Abs. 1 | 26.11.2013 | 01.01.2014 | geändert | - |
 | § 1 Abs. 2 | 01.03.2011 | 15.03.2011 | geändert | - |
+| § 1 Abs. 2 | 23.02.2016 | 01.03.2016 | aufgehoben | KB 27.02.2016 |
+| § 1 Abs. 3 | 23.02.2016 | 01.03.2016 | eingefügt | KB 27.02.2016 |
+| § 2 | 23.02.2016 | 01.03.2016 | Titel geändert | KB 27.02.2016 |
 | § 2 Abs. 1 | 26.11.2013 | 01.01.2014 | geändert | - |
+| § 2 Abs. 1 | 23.02.2016 | 01.03.2016 | geändert | KB 27.02.2016 |
+| § 2 Abs. 2 | 23.02.2016 | 01.03.2016 | geändert | KB 27.02.2016 |
+| § 2 Abs. 3 | 23.02.2016 | 01.03.2016 | eingefügt | KB 27.02.2016 |
+| § 4 Abs. 1 | 23.02.2016 | 01.03.2016 | geändert | KB 27.02.2016 |
 | Titel II. | 01.03.2011 | 15.03.2011 | geändert | - |
 | § 6 Abs. 1 | 01.03.2011 | 15.03.2011 | geändert | - |
+| § 6 Abs. 1 | 23.02.2016 | 01.03.2016 | geändert | KB 27.02.2016 |
+| § 7 Abs. 1 | 23.02.2016 | 01.03.2016 | geändert | KB 27.02.2016 |
+| § 8 Abs. 1 | 23.02.2016 | 01.03.2016 | geändert | KB 27.02.2016 |
+| § 8 Abs. 2 | 23.02.2016 | 01.03.2016 | geändert | KB 27.02.2016 |
 | § 9 Abs. 1 | 26.11.2013 | 01.01.2014 | geändert | - |
+| § 10 Abs. 1 | 23.02.2016 | 01.03.2016 | geändert | KB 27.02.2016 |
 | § 14 | 26.11.2013 | 01.01.2014 | totalrevidiert | - |
+| § 15 Abs. 1 | 23.02.2016 | 01.03.2016 | geändert | KB 27.02.2016 |
 | § 16 Abs. 1 | 01.03.2011 | 15.03.2011 | geändert | - |
 
 [^1]: Von der Bundeskanzlei genehmigt am 9. 6. 2009.
 [^2]: SG 132.100.
-[^3]: § 2 Abs. 2: Absatznummer redaktionel berichtigt.
-[^4]: Wirksam seit 21. 6. 2009.
+[^3]: Wirksam seit 21. 6. 2009.
