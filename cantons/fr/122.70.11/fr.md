@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.70.11"
 title: "Reglement über das Staatspersonal"
 lang: "fr"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/23112/fr"
+version: "2016-03-01"
+source: "https://www.lexfind.ch/tolv/23115/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5246"
 format: "pdf"
 ---
@@ -110,7 +110,7 @@ personnel engagé pour une durée inférieure à deux ans, effectuant de la
 saisie et du classement ;
 i) le chef ou la cheffe du Service archéologique pour le personnel engagé
 pour une durée inférieure à deux ans, rattaché aux travaux de fouilles ;
-j) les inspecteurs ou inspectrices scolaires, les directeurs et directrices
+j) les responsables d’établissement primaire, les directeurs et directrices
 d’écoles ainsi que les doyens et doyennes de la Haute Ecole
 pédagogique pour le personnel enseignant engagé pour une période
 inférieure à un an ;
