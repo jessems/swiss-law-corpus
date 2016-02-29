@@ -4,8 +4,8 @@ sr: "172.220.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/124"
 title: "Rahmenverordnung vom 20. Dezember 2000 zum Bundespersonalgesetz (Rahmenverordnung BPG)"
 lang: "de"
-version: "2013-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/124/20130701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-124-20130701-de-pdf-a.pdf"
+version: "2016-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/124/20160301/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-124-20160301-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,12 +15,13 @@ zum Bundespersonalgesetz
 172.220.11
 
 (Rahmenverordnung BPG)
-vom 20. Dezember 2000 (Stand am 1. Juli 2013)
+vom 20. Dezember 2000 (Stand am 1. März 2016)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 32e Absatz 3 und 37 des Bundespersonalgesetzes vom
 24. März 20001 (BPG),2
 verordnet:
+
 Art. 1
 
 Gegenstand und Geltungsbereich
@@ -34,8 +35,8 @@ führungsbestimmungen erlassen (Art. 37 BPG) oder Gesamtarbeitsverträge abschli
 sich nach den Inkraftsetzungsbestimmungen des Bundesrates zum BPG.4
 Art. 2
 
-Arbeitgeber ETH-Rat und EHB-Rat
-(Art. 3 Abs. 2 und 32e Abs. 3 BPG)5
+Arbeitgeber ETH-Rat5
+(Art. 3 Abs. 2 und 32e Abs. 3 BPG)6
 
 1 Zusätzlich zu den in Artikel 3 Absatz 1 BPG genannten Arbeitgebern ist auch der
 
@@ -45,7 +46,6 @@ ETH-Rat Arbeitgeber.
 und arbeitsrechtlichen Mindeststandards in Ausführungsbestimmungen. Er kann die
 Regelung von Einzelheiten den Leitungen der ETH und der Forschungsanstalten
 übertragen.
-3 …6
 
 AS 2001 912
 1
@@ -60,34 +60,34 @@ Datum des Inkrafttretens für die SBB: 1. Jan. 2001 (Art. 1 Abs. 1 der V vom
 20. Dez. 2000 – AS 2001 917), für die Bundesverwaltung, die dezentralisierten Verwaltungseinheiten, die eidgenössischen Rekurs- und Schiedskommissionen, das Bundesgericht und die Parlamentsdienste sowie die Post: 1. Jan. 2002 (Art. 1 Abs. 1 der V vom
 3. Juli 2001 – AS 2001 2197 – und vom 21. Nov. 2001 – AS 2001 3292).
 5
+Fassung gemäss Ziff. II der V vom 27. Jan. 2016, in Kraft seit 1. März 2016
+(AS 2016 575).
+6
 Fassung gemäss Ziff. I der V vom 19. Aug. 2009, in Kraft seit 1. Jan. 2010
 (AS 2009 4289).
-6
-Aufgehoben durch Ziff. I der V vom 1. Mai 2013, mit Wirkung seit 1. Juli 2013
-(AS 2013 1511).
 
 1
 
 172.220.11
 
-Bundespersonal
+Bundesrat und Bundesverwaltung
 
+3 …7
 4 Der
 
 ETH-Rat regelt die Zusammensetzung und das Wahlverfahren sowie die
 Organisation des paritätischen Organs für das Vorsorgewerk des ETH-Bereichs. Bei
-gemeinschaftlichen Vorsorgewerken legen die Arbeitgeber ihre Regelungen gemeinsam fest.7
+gemeinschaftlichen Vorsorgewerken legen die Arbeitgeber ihre Regelungen gemeinsam fest.8
 
 5 Zu Mitgliedern des paritätischen Organs dürfen nur fachkundige und zur Wahr-
 
-nehmung ihrer Führungsaufgabe geeignete Personen gewählt werden. Soweit möglich sollen die Geschlechter und Amtssprachen angemessen vertreten sein.8
+nehmung ihrer Führungsaufgabe geeignete Personen gewählt werden. Soweit möglich sollen die Geschlechter und Amtssprachen angemessen vertreten sein.9
 6 Die Entschädigungen an die Mitglieder des paritätischen Organs werden von der
 
-Kassenkommission von PUBLICA festgelegt.9
-7 Zusätzlich zu den in Artikel 3 Absatz 1 BPG genannten Arbeitgebern ist auch der
+Kassenkommission von PUBLICA festgelegt.10
+7 …11
 
-Rat des Eidgenössischen Hochschulinstituts für Berufsbildung (EHB-Rat) Arbeitgeber.10
-Art. 2a11
+Art. 2a12
 
 Arbeitgeberin PUBLICA
 (Art. 3 Abs. 2 und 32e Abs. 3 BPG)
@@ -98,7 +98,7 @@ Pensionskasse des Bundes PUBLICA Arbeitgeberin.
 2 Die Kassenkommission von PUBLICA erlässt die personalrechtlichen Ausfüh-
 
 rungsbestimmungen von PUBLICA. Sie kann die Regelung von Einzelheiten zu
-ihren Ausführungsbestimmungen der Direktion von PUBLICA übertragen.12
+ihren Ausführungsbestimmungen der Direktion von PUBLICA übertragen.13
 3 Die Kassenkommission regelt die Zusammensetzung und das Wahlverfahren sowie
 
 die Organisation des paritätischen Organs für das Vorsorgewerk von PUBLICA. Bei
@@ -111,16 +111,19 @@ nehmung ihrer Führungsaufgabe geeignete Personen gewählt werden. Soweit mögli
 Kassenkommission festgelegt.
 
 7
-
 8
+
 9
 10
-
 11
+
 12
+13
 
 2
 
+Aufgehoben durch Ziff. I der V vom 1. Mai 2013, mit Wirkung seit 1. Juli 2013
+(AS 2013 1511).
 Eingefügt durch Anhang Ziff. 2 der EHB-Verordnung vom 14. Sept. 2005
 (AS 2005 4607). Fassung gemäss Anhang Ziff. 3 der V vom 2. Mai 2007 über das
 paritätische Organ des Vorsorgewerks Bund, in Kraft seit 1. Mai 2007 (AS 2007 2235).
@@ -129,15 +132,15 @@ Vorsorgewerks Bund, in Kraft seit 1. Mai 2007 (AS 2007 2235).
 Eingefügt durch Anhang Ziff. 3 der V vom 2. Mai 2007 über das paritätische Organ des
 Vorsorgewerks Bund, in Kraft seit 1. Mai 2007 (AS 2007 2235).
 Eingefügt durch Anhang Ziff. 3 der V vom 2. Mai 2007 über das paritätische Organ des
-Vorsorgewerks Bund, in Kraft seit 1. Mai 2007 (AS 2007 2235). Fassung gemäss Ziff. I
-der V vom 19. Aug. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 4289).
+Vorsorgewerks Bund (AS 2007 2235). Aufgehoben durch Ziff. II der V vom
+27. Jan. 2016, mit Wirkung seit 1. März 2016 (AS 2016 575).
 Eingefügt durch Ziff. I der V vom 19. Aug. 2009, in Kraft seit 1. Jan. 2010
 (AS 2009 4289).
 Fassung gemäss Ziff. I der V vom 1. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1511).
 
-Rahmenverordnung
+Rahmenverordnung BPG
 
-Art. 2b13
+Art. 2b14
 
 172.220.11
 
@@ -204,7 +207,7 @@ die im Personalbereich geplanten und die tatsächlich eingetretenen Veränderung
 Eidgenössische Finanzdepartement (EFD) kann weitere personalpolitische
 Kenndaten verlangen.
 
-13
+14
 
 Eingefügt durch Ziff. I der V vom 30. Sept. 2009, in Kraft seit 1. Jan. 2010
 (AS 2009 5099).
@@ -213,24 +216,21 @@ Eingefügt durch Ziff. I der V vom 30. Sept. 2009, in Kraft seit 1. Jan. 2010
 
 172.220.11
 
-Bundespersonal
+Bundesrat und Bundesverwaltung
 
 4 Bericht erstatten:
 
-a.14 die Schweizerischen Bundesbahnen (SBB) dem Eidgenössischen Departement für Umwelt, Verkehr, Energie und Kommunikation (UVEK);
+a.15 die Schweizerischen Bundesbahnen (SBB) dem Eidgenössischen Departement für Umwelt, Verkehr, Energie und Kommunikation (UVEK);
 b.
 
 der ETH-Rat dem Eidgenössische Departement für Wirtschaft, Bildung und
-Forschung (WBF)15;
+Forschung (WBF)16;
 
 c.
 
 die Einheiten der zentralen und der dezentralen Bundesverwaltung dem Departement, dem sie zugeordnet sind, beziehungsweise der Bundeskanzlei;
 
-d.
-
-…16
-
+d.17 …
 5 Die Departemente und die Bundeskanzlei liefern dem Eidgenössischen Personal-
 
 amt die für das Reporting nötigen Angaben. Das Personalamt wertet die Angaben
@@ -240,7 +240,7 @@ strategieorientiert aus und schafft Bezüge zur Entwicklung in Wirtschaft und Ge
 nach Artikel 5 Absatz 1 BPG Bericht. Er integriert in diesen Bericht auch die mit
 den parlamentarischen Aufsichtskommissionen vereinbarten Angaben über den
 Personalbereich der eidgenössischen Gerichte, der Parlamentsdienste sowie der
-Bundesanwaltschaft und der Aufsichtsbehörde über die Bundesanwaltschaft.17
+Bundesanwaltschaft und der Aufsichtsbehörde über die Bundesanwaltschaft.18
 Art. 5
 
 Dem Obligationenrecht unterstelltes Personal
@@ -248,29 +248,29 @@ Dem Obligationenrecht unterstelltes Personal
 
 1 Die Arbeitgeber können ihr Aushilfspersonal, ihre Praktikantinnen und Praktikan-
 
-ten sowie ihre Heimarbeiterinnen und Heimarbeiter dem Obligationenrecht18 unterstellen.
-2 …19
+ten sowie ihre Heimarbeiterinnen und Heimarbeiter dem Obligationenrecht19 unterstellen.
+2 …20
 3 Die SBB vereinbaren die sozialen und arbeitsrechtlichen Mindeststandards für das
 
 dem Obligationenrecht unterstehende Personal mit den Personalverbänden. Ausgenommen ist das oberste Kader. Der ETH-Rat regelt diese Mindeststandards in seinen
 Ausführungsbestimmungen nach Artikel 2 Absätze 2 und 3. Das Reporting richtet
-sich nach Artikel 4.20
+sich nach Artikel 4.21
 
-14
 15
-
 16
+
 17
 18
 19
 20
+21
 
 4
 
 Fassung gemäss Anhang Ziff. 1 der Postorganisationsverordnung vom 24. Okt. 2012, in
 Kraft seit 1. Dez. 2012 (AS 2012 6089).
 Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
-Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst.
+Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2013 angepasst.
 Aufgehoben durch Ziff. I der V vom 1. Mai 2013, mit Wirkung seit 1. Juli 2013
 (AS 2013 1511).
 Fassung gemäss Ziff. I der V vom 1. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1511).
@@ -280,12 +280,12 @@ Aufgehoben durch Ziff. I der V vom 1. Mai 2013, mit Wirkung seit 1. Juli 2013
 Fassung gemäss Anhang Ziff. 1 der Postorganisationsverordnung vom 24. Okt. 2012, in
 Kraft seit 1. Dez. 2012 (AS 2012 6089).
 
-Rahmenverordnung
+Rahmenverordnung BPG
 
 172.220.11
 
 3bis Die SBB können insbesondere das folgende Personal dem Obligationenrecht
-unterstellen:21
+unterstellen:22
 
 a.
 
@@ -303,19 +303,28 @@ von der Führungs- und Fachverantwortung her gerechtfertigt ist;
 d.
 
 Personen, an die spezielle Anforderungen gestellt werden, namentlich in der
-Informatik und in Schlüsselbereichen.22
+Informatik und in Schlüsselbereichen.23
 
 3ter Sie regeln die Anstellungsbedingungen dieses Personals unter Berücksichtigung
 
-des Arbeitsmarktes. Sie beteiligen die Personalverbände, die Angestellte nach Absatz 3bis Buchstabe b, c oder d vertreten, an der Erarbeitung der Anstellungsbedingungen dieser Personalkategorien.23
-4 …24
+des Arbeitsmarktes. Sie beteiligen die Personalverbände, die Angestellte nach Absatz 3bis Buchstabe b, c oder d vertreten, an der Erarbeitung der Anstellungsbedingungen dieser Personalkategorien.24
+4 Das Eidgenössische Hochschulinstitut für Berufsbildung kann folgendes Personal
+
+dem Obligationenrecht unterstellen:
+a.
+
+Doktorandinnen und Doktoranden auf wissenschaftlichen Förderstellen;
+
+b.
+
+Postdoktorandinnen und Postdoktoranden auf drittmittelfinanzierten Stellen.25
 
 Art. 6
 
 Befristete Arbeitsverhältnisse
-(Art. 9 BPG)25
+(Art. 9 BPG)26
 
-1 Artikel 9 BPG über die Befristung der Arbeitsverhältnisse gilt nicht für:26
+1 Artikel 9 BPG über die Befristung der Arbeitsverhältnisse gilt nicht für:27
 
 a.
 
@@ -327,12 +336,9 @@ b.
 die Angestellten in Lehr- und Forschungsprojekten sowie für Personen in
 Projekten, die mit Drittmitteln finanziert werden;
 
-bbis.27 die Angestellten in Projekten, die mit zeitlich befristeten Mitteln finanziert
+bbis.28 die Angestellten in Projekten, die mit zeitlich befristeten Mitteln finanziert
 werden;
-c.28 die Angehörigen des Armee-Aufklärungsdetachements; das befristete Arbeitsverhältnis kann bis zu einer Maximaldauer von zehn Jahren verlängert werden;
-d.29 die Zeitmilitärs; das befristete Arbeitsverhältnis kann bis zu einer Maximaldauer von fünf Jahren verlängert werden;
 
-21
 22
 23
 24
@@ -340,7 +346,6 @@ d.29 die Zeitmilitärs; das befristete Arbeitsverhältnis kann bis zu einer Maxi
 26
 27
 28
-29
 
 Fassung gemäss Anhang Ziff. 1 der Postorganisationsverordnung vom 24. Okt. 2012, in
 Kraft seit 1. Dez. 2012 (AS 2012 6089).
@@ -348,27 +353,26 @@ Eingefügt durch Ziff. I der V vom 18. Dez. 2002 (AS 2003 240). Fassung gemäss 
 der V vom 12. Mai 2010, in Kraft seit 1. Juli 2010 (AS 2010 2209).
 Eingefügt durch Ziff. I der V vom 12. Mai 2010, in Kraft seit 1. Juli 2010
 (AS 2010 2209).
-Aufgehoben durch Ziff. I der V vom 1. Mai 2013, mit Wirkung seit 1. Juli 2013
-(AS 2013 1511).
+Fassung gemäss Ziff. II der V vom 27. Jan. 2016, in Kraft seit 1. März 2016
+(AS 2016 575).
 Fassung gemäss Ziff. I der V vom 1. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1511).
 Fassung gemäss Ziff. I der V vom 1. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1511).
-Eingefügt durch Ziff. I der V vom 1. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1511).
-Eingefügt durch Ziff. I der V vom 18. Juni 2010, in Kraft seit 1. Aug. 2010
-(AS 2010 2819).
 Eingefügt durch Ziff. I der V vom 1. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1511).
 
 5
 
 172.220.11
 
-Bundespersonal
+Bundesrat und Bundesverwaltung
 
-e.30 die Zeitmilitärs in der Funktion Spitzensportler oder Spitzensportlerin; das
+c.29 die Angehörigen des Armee-Aufklärungsdetachements; das befristete Arbeitsverhältnis kann bis zu einer Maximaldauer von zehn Jahren verlängert werden;
+d.30 die Zeitmilitärs; das befristete Arbeitsverhältnis kann bis zu einer Maximaldauer von fünf Jahren verlängert werden;
+e.31 die Zeitmilitärs in der Funktion Spitzensportler oder Spitzensportlerin; das
 befristete Arbeitsverhältnis kann bis zu einer Maximaldauer von zehn Jahren
 verlängert werden;
-f.31 das Personal, das für die Friedensförderung, die Stärkung der Menschenrechte, die humanitäre Hilfe und die Ausbildung von ausländischen Truppen
+f.32 das Personal, das für die Friedensförderung, die Stärkung der Menschenrechte, die humanitäre Hilfe und die Ausbildung von ausländischen Truppen
 im Ausland eingesetzt wird; das befristete Arbeitsverhältnis kann bis zu einer Maximaldauer von zehn Jahren verlängert werden;
-g.32 das im Ausland eingesetzte Personal des Eidgenössischen Departements für
+g.33 das im Ausland eingesetzte Personal des Eidgenössischen Departements für
 auswärtige Angelegenheiten (EDA); das befristete Arbeitsverhältnis kann
 bis zu einer Maximaldauer von fünf Jahren verlängert werden.
 2 Die Arbeitgeber führen über die Arbeitsverhältnisse nach Absatz 1 eine Liste. Sie
@@ -394,22 +398,14 @@ b.
 
 um höchstens 50 Prozent für die Angestellten während ihrer im Bundesdienst absolvierten Ausbildung.
 
-Art. 833
+Art. 834
 
 Ferien
 (Art. 17a BPG)
 
-Der Mindestanspruch auf Ferien richtet sich nach den Artikeln 329 ff. des Obligationenrechts34.
-Art. 935
+Der Mindestanspruch auf Ferien richtet sich nach den Artikeln 329 ff. des Obligationenrechts35.
 
-Elternurlaub36
-(Art. 17a Abs. 4 BPG)37
-
-1 Bei der Geburt eines Kindes erhält die Arbeitnehmerin einen bezahlten oder teil-
-
-weise bezahlten Urlaub von:
-a.
-
+29
 30
 31
 32
@@ -417,50 +413,56 @@ a.
 34
 35
 
-36
-37
-
 6
 
-mindestens 98 Tagen, wenn sie am Tag der Geburt das erste Dienstjahr noch
-nicht vollendet hat;
+Eingefügt durch Ziff. I der V vom 18. Juni 2010, in Kraft seit 1. Aug. 2010
+(AS 2010 2819).
+Eingefügt durch Ziff. I der V vom 1. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1511).
 Eingefügt durch Ziff. I der V vom 1. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1511).
 Eingefügt durch Ziff. I der V vom 1. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1511).
 Eingefügt durch Ziff. I der V vom 1. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1511).
 Fassung gemäss Ziff. I der V vom 1. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1511).
 SR 220
-Fassung gemäss Ziff. I 1 der V vom 10. Juni 2005 über die Einführung der
-Mutterschaftsentschädigung im Bundespersonalrecht, in Kraft seit 1. Juli 2005
-(AS 2005 2479).
-Fassung gemäss Ziff. I der V vom 1. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1511).
-Fassung gemäss Ziff. I der V vom 1. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1511).
 
-Rahmenverordnung
+Rahmenverordnung BPG
 
-b.
+Art. 936
 
 172.220.11
+
+Elternurlaub37
+(Art. 17a Abs. 4 BPG)38
+
+1 Bei der Geburt eines Kindes erhält die Arbeitnehmerin einen bezahlten oder teil-
+
+weise bezahlten Urlaub von:
+a.
+
+mindestens 98 Tagen, wenn sie am Tag der Geburt das erste Dienstjahr noch
+nicht vollendet hat;
+
+b.
 
 mindestens 4 Monaten bei mehr als einem Dienstjahr.
 
 2 Vorbehalten bleiben die Bestimmungen des Erwerbsersatzgesetzes vom 25. Sep-
 
-tember 195238 oder kantonaler Gesetze.
+tember 195239 oder kantonaler Gesetze.
 3 Bei der Geburt eines Kindes wird dem Vater ein bezahlter Urlaub von mindestens
 
-fünf Arbeitstagen gewährt.39
+fünf Arbeitstagen gewährt.40
 4 Bei Arbeitsaussetzung wegen Aufnahme von Kleinkindern zur Pflege und Erzie-
 
 hung zwecks späterer Adoption wird ein bezahlter Urlaub von mindestens fünf
-Arbeitstagen gewährt.40
-Art. 1041
+Arbeitstagen gewährt.41
+Art. 1042
 
 Familienzulagen und ergänzende Leistungen
 
 1 Der
 
 Arbeitgeber richtet der angestellten Person die Familienzulage nach dem
-Familienzulagengesetz vom 24. März 200642 (FamZG) aus.
+Familienzulagengesetz vom 24. März 200643 (FamZG) aus.
 
 2 Ist die Familienzulage tiefer als der massgebende Betrag nach Absatz 3, so richtet
 
@@ -485,19 +487,22 @@ c.
 4 Der Anspruch auf ergänzende Leistungen erlischt mit dem Anspruch auf die Fami-
 
 lienzulage.
-Art. 11
 
-Inkrafttreten
-(Art. 42 BPG)
+36
 
-Diese Verordnung tritt am 1. Januar 2001 in Kraft.
-
+37
 38
 39
 40
 41
 42
+43
 
+Fassung gemäss Ziff. I 1 der V vom 10. Juni 2005 über die Einführung der
+Mutterschaftsentschädigung im Bundespersonalrecht, in Kraft seit 1. Juli 2005
+(AS 2005 2479).
+Fassung gemäss Ziff. I der V vom 1. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1511).
+Fassung gemäss Ziff. I der V vom 1. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1511).
 SR 834.1
 Eingefügt durch Ziff. I der V vom 1. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1511).
 Eingefügt durch Ziff. I der V vom 1. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1511).
@@ -508,7 +513,13 @@ SR 836.2
 7
 
 172.220.11
+Art. 11
+
+Bundesrat und Bundesverwaltung
+
+Inkrafttreten
+(Art. 42 BPG)
+
+Diese Verordnung tritt am 1. Januar 2001 in Kraft.
 
 8
-
-Bundespersonal
