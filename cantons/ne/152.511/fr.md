@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.511"
 title: "Règlement général d'application de la loi sur le statut de la fonction publique"
 lang: "fr"
-version: "2012-06-01"
-source: "https://www.lexfind.ch/tolv/55302/fr"
+version: "2016-03-01"
+source: "https://www.lexfind.ch/tolv/55307/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10413"
 format: "pdf"
 ---
@@ -15,12 +15,12 @@ mars
 2005
 
 Règlement général
-d'application de la loi sur le statut
-de la fonction publique (RSt)
+d'application de la loi sur le statut de la fonction publique
+(RSt)
 
 Etat au
 er
-1 août 2013
+1 mars 2016
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur le statut de la fonction publique, du 28 juin 19951);
@@ -138,9 +138,8 @@ Art. 77) 1Le descriptif complet de l’offre publique d’emploi est diffusé su
 sites Intranet et Internet de l’Etat.
 2
 
-Les caractéristiques principales de l’offre publique d’emploi sont en outre
-publiées au moins une fois dans la Feuille officielle et dans les principaux
-quotidiens du canton.
+Les caractéristiques principales de l'offre publique d'emploi sont en outre
+publiées dans les principaux quotidiens du canton.
 3
 
 La publication peut s’étendre à des médias hors canton, notamment lors de la
@@ -162,8 +161,9 @@ dispositions légales contraires.
 Abrogé par A du 21 décembre 2005 (FO 2005 N° 100)
 Teneur selon A du 19 décembre 2007 (FO 2007 N° 97)
 Introduit par A du 19 décembre 2007 (FO 2007 N° 97)
-Teneur selon A du 21 décembre 2005 (FO 2005 N° 100) et A du 28 septembre 2009 (FO
-2009 N° 39)
+Teneur selon A du 21 décembre 2005 (FO 2005 N° 100), A du 28 septembre 2009 (FO 2009
+er
+N° 39) et A du 10 février 2016 (FO 2016 N° 6) avec effet au 1 mars 2016
 
 152.511
 2. Contenu
