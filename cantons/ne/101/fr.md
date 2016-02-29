@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "101"
 title: "Constitution de la République et Canton de Neuchâtel"
 lang: "fr"
-version: "2014-11-30"
-source: "https://www.lexfind.ch/tolv/53068/fr"
+version: "2016-03-01"
+source: "https://www.lexfind.ch/tolv/53070/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9978"
 format: "pdf"
 ---
@@ -18,7 +18,8 @@ Constitution
 de la République et Canton de Neuchâtel (Cst. NE)
 
 Etat au
-30 novembre 2014
+er
+1 mars 2016
 
 Le peuple du canton de Neuchâtel,
 conscient de ses responsabilités à l’égard de la personne humaine, de la
@@ -129,6 +130,32 @@ L'implantation d'éoliennes est autorisée dans un maximum de cinq
 
 La loi définit les sites et fixe le nombre maximum d'éoliennes par site.
 
+Transports
+
+Art. 5b3) 1L'entretien et le développement des infrastructures de transports
+sont dictés par une politique globale de mobilité planifiée sur le long terme.
+2
+
+Celle-ci favorise la complémentarité des modes de transports, la desserte de
+toutes les régions du canton ainsi que les connexions vers l'extérieur.
+3
+
+La loi définit les modalités de mise en œuvre de la politique globale de
+mobilité.
+
+2)
+
+3)
+
+2
+
+Introduit par D accepté en votation populaire du 18 mai 2014 (approbation du contre-projet
+l'initiative constitutionnelle populaire cantonale "Avenir des crêtes: au peuple de décider!");
+promulgué le 2 juillet 2014 (FO 2014 N° 27) avec effet au 1er juillet 2014
+Introduit par D accepté en votation populaire du 28 février 2016; promulgué le 25 avril 2016
+(FO 2016 N° 29) avec effet au rétroactif au 1er mars 2016
+
+101
 Responsabilité des Art. 6 1L'Etat et les communes répondent des dommages que leurs agents,
 collectivités
 dans l’exercice de leurs fonctions, causent sans droit à des tiers.
@@ -138,15 +165,6 @@ publiques
 La loi fixe les conditions auxquelles l’Etat et les communes répondent des
 dommages que leurs agents causent de manière licite.
 
-2)
-
-2
-
-Introduit par D accepté en votation populaire du 18 mai 2014 (approbation du contre-projet
-l'initiative constitutionnelle populaire cantonale "Avenir des crêtes: au peuple de décider!");
-promulgué le 2 juillet 2014 (FO 2014 N° 27) avec effet au 1er juillet 2014
-
-101
 TITRE II
 Droits fondamentaux, buts et mandats sociaux
 CHAPITRE PREMIER
@@ -223,10 +241,7 @@ correspondance et
 concernent.
 Elle peut consulter ces données et exiger la rectification de celles
 des
-qui
-sont
-inexactes
-et la destruction de celles qui sont inutiles.
+qui sont inexactes et la destruction de celles qui sont inutiles.
 télécommunications
 3
 
@@ -234,7 +249,6 @@ Les autorités ne peuvent traiter des données personnelles que s'il existe une
 base légale et pour autant que ces données soient nécessaires à
 l'accomplissement de leurs tâches. Elles s'assurent que ces données sont
 protégées contre un emploi abusif.
-1
 
 Droit au mariage,
 autres formes de
@@ -242,6 +256,17 @@ vie en commun
 
 Art. 12
 
+1
+
+Le droit au mariage est garanti.
+
+2
+
+La liberté de choisir une autre forme de vie en commun est reconnue.
+
+3
+
+101
 Droit à des
 conditions
 minimales
@@ -254,12 +279,6 @@ Droits de l'enfant
 
 Art. 14
 
-Le droit au mariage est garanti.
-
-2
-
-La liberté de choisir une autre forme de vie en commun est reconnue.
-
 1
 
 Tout enfant a le droit d'être protégé et assisté.
@@ -268,9 +287,6 @@ Tout enfant a le droit d'être protégé et assisté.
 
 Il a droit, dans le cadre de la scolarité publique et obligatoire, à une formation
 gratuite correspondant à ses aptitudes.
-3
-
-101
 Liberté
 d'établissement
 
@@ -349,6 +365,9 @@ langue
 
 Art. 24 La liberté de la langue est garantie.
 
+4
+
+101
 Propriété
 
 Art. 25
@@ -364,15 +383,12 @@ expropriation, une pleine indemnité est due.
 Liberté
 économique
 
-4
-
 Art. 26
 
 1
 
 La liberté économique est garantie.
 
-101
 2
 
 Sont en particulier garantis le libre choix de la profession et de l'emploi ainsi
@@ -443,6 +459,10 @@ privation de liberté dans une procédure judiciaire simple et rapide.
 
 Si la privation de liberté s'avère illégale ou injustifiée, l'Etat répare le préjudice
 subi.
+
+5
+
+101
 Garanties pénales
 
 Art. 31 1Toute personne est présumée innocente tant qu'elle n'a pas été
@@ -453,10 +473,6 @@ Nul ne peut être condamné pour une action ou une omission qui n'était pas
 punissable au moment où elle a eu lieu, ni être poursuivi ou puni en raison
 d'une infraction pour laquelle il a déjà été acquitté ou condamné en vertu d'un
 jugement entré en force.
-
-5
-
-101
 3
 
 Toute personne accusée a le droit d'être informée, dans le plus court délai, de
@@ -517,21 +533,12 @@ paternité et qui permettent notamment de concilier la vie familiale et la vie
 professionnelle.
 Salaire minimum
 
-Art. 34a3) L'Etat institue un salaire minimum cantonal dans tous les domaines
+Art. 34a4) L'Etat institue un salaire minimum cantonal dans tous les domaines
 d'activité économique, en tenant compte des secteurs économiques ainsi que
 des salaires fixés dans les conventions collectives, afin que toute personne
 exerçant une activité salariée puisse disposer d'un salaire lui garantissant des
 conditions de vie décentes.
-
-Réalisation de
-l'égalité entre les
-femmes et les
-hommes
-
-Art. 35 L'Etat et les communes prennent les mesures propres à promouvoir
-l'égalité de fait entre les femmes et les hommes.
-
-3)
+4)
 
 6
 
@@ -540,6 +547,14 @@ er
 2012 (FO 2011 N° 27) avec effet rétroactif au 1 janvier 2012
 
 101
+Réalisation de
+l'égalité entre les
+femmes et les
+hommes
+
+Art. 35 L'Etat et les communes prennent les mesures propres à promouvoir
+l'égalité de fait entre les femmes et les hommes.
+
 Intégration des
 personnes
 handicapées
@@ -578,7 +593,7 @@ députation au
 Conseil des Etats
 suisse
 
-Art. 394) 1Les électrices et les électeurs élisent la députation du canton au
+Art. 395) 1Les électrices et les électeurs élisent la députation du canton au
 Conseil des Etats suisse.
 2
 
@@ -595,7 +610,7 @@ La loi règle la procédure électorale.
 
 Initiative populaire
 
-Art. 405) 1L’initiative populaire appartient à 4500 électrices ou électeurs, dont
+Art. 406) 1L’initiative populaire appartient à 4500 électrices ou électeurs, dont
 les signatures doivent être réunies dans un délai de six mois.
 2
 
@@ -603,17 +618,10 @@ L’initiative s’adresse au Grand Conseil. Elle peut avoir pour objet l’adop
 modification ou l’abrogation d’un acte du Grand Conseil qui est lui-même
 exposé à un référendum populaire facultatif en vertu de l'article 42, alinéa 3,
 lettres a à c.
-3
-
-L'initiative revêt la forme d’un projet rédigé ou celle d’une proposition
-générale. Elle doit respecter le principe de l'unité de la matière.
-4
-
-Sont réservées les dispositions sur la révision de la Constitution.
-
-4)
 
 5)
+
+6)
 
 Modifié par D accepté en votation populaire le 26 septembre 2010, promulgué le 20 avril
 er
@@ -624,6 +632,14 @@ Modifié par D accepté en votation populaire le 17 juin 2007, promulgué le 15 
 7
 
 101
+3
+
+L'initiative revêt la forme d’un projet rédigé ou celle d’une proposition
+générale. Elle doit respecter le principe de l'unité de la matière.
+4
+
+Sont réservées les dispositions sur la révision de la Constitution.
+
 Motion populaire
 
 Art. 41 Cent électrices ou électeurs peuvent adresser une motion au Grand
@@ -633,7 +649,7 @@ ses membres.
 Référendum
 populaire facultatif
 
-Art. 426) 1La faculté de demander le vote populaire appartient à 4500
+Art. 427) 1La faculté de demander le vote populaire appartient à 4500
 électrices ou électeurs, dont les signatures doivent être réunies dans un délai
 de nonante jours à compter de la publication de l'acte attaqué.
 2
@@ -675,6 +691,15 @@ Si le vote populaire est demandé, la loi devient caduque un an après qu’elle
 est entrée en vigueur, à moins qu’elle n’ait été, dans l’intervalle, acceptée par
 le peuple. La loi caduque ne peut pas être renouvelée selon la procédure de
 l’urgence.
+
+7)
+
+8
+
+Modifié par D accepté en votation populaire le 17 juin 2007, promulgué le 15 août 2007
+(FO 2007 N° 60)
+
+101
 Référendum
 populaire
 obligatoire
@@ -690,14 +715,6 @@ leur opposer un contre-projet;
 b) les modifications du territoire cantonal;
 c) les décrets d'approbation des traités internationaux ou intercantonaux dont
 le contenu équivaut à une révision de la Constitution.
-6)
-
-8
-
-Modifié par D accepté en votation populaire le 17 juin 2007, promulgué le 15 août 2007
-(FO 2007 N° 60)
-
-101
 2
 
 Sont réservées les dispositions sur la révision de la Constitution.
@@ -754,9 +771,18 @@ La loi peut prévoir d’autres cas d’incompatibilité.
 
 Récusation
 
-Art. 497) 1Les membres des autorités cantonales, de même que le personnel
+Art. 498) 1Les membres des autorités cantonales, de même que le personnel
 de l’administration cantonale, doivent se récuser lorsque sont traitées des
 affaires qui les concernent personnellement.
+
+8)
+
+Introduit par D accepté en votation populaire du 30 novembre 2014; promulgué le 19 janvier
+2015 (FO 2014 N° 38) avec effet au 30 novembre 2014
+
+9
+
+101
 2
 
 Les cas de récusation dans les procédures judiciaires ou administratives sont
@@ -770,17 +796,9 @@ ses organes.
 
 La loi peut en outre prévoir des dispositions spéciales sur la poursuite pénale
 des membres du Conseil d'Etat et des tribunaux supérieurs.
-7)
-
-Introduit par D accepté en votation populaire du 30 novembre 2014; promulgué le 19 janvier
-2015 (FO 2014 N° 38) avec effet au 30 novembre 2014
-
-9
-
-101
 Destitution
 
-Art. 50a8) La loi peut prévoir la destitution des membres du Conseil d'Etat et
+Art. 50a9) La loi peut prévoir la destitution des membres du Conseil d'Etat et
 des autorités judiciaires, de même que la dissolution du Conseil d'Etat. Elle en
 règle la procédure et les conditions.
 
@@ -840,8 +858,16 @@ Il peut inviter le Conseil d'Etat à engager des négociations en vue de la
 conclusion d'un traité, ainsi qu'à dénoncer un traité existant.
 Finances
 
-Art. 579) 1Le Grand Conseil arrête le budget et approuve les comptes. Il
+Art. 5710) 1Le Grand Conseil arrête le budget et approuve les comptes. Il
 autorise le recours à l’emprunt et fixe la limite de l’endettement.
+9)
+
+10
+
+Introduit par D accepté en votation populaire le 30 novembre 2014; promulgué le 19 janvier
+2015 (FO 2015 N° 3) avec effet au 30 novembre 2014
+
+101
 2
 
 Il vote les dépenses et il autorise les acquisitions et les aliénations du
@@ -852,20 +878,6 @@ Conseil d’Etat.
 Doivent être votés à la majorité de trois cinquièmes des membres du Grand
 Conseil les lois et décrets qui entraînent de nouvelles dépenses importantes
 pour le canton, une diminution ou une augmentation importante de ses
-8)
-
-9)
-
-10
-
-Introduit par D accepté en votation populaire le 30 novembre 2014; promulgué le 19 janvier
-2015 (FO 2015 N° 3) avec effet au 30 novembre 2014
-er
-Modifié par D accepté en votation populaire le 5 juin 2005; promulgué le 1 juillet 2005 (FO
-2005 N° 34) et par contre-projet du D accepté en votation populaire le 17 juin 2012;
-promulgué le 24 mars 2014 (FO 2014 N° 13)
-
-101
 recettes fiscales. La loi définit les notions de dépense nouvelle importante, de
 diminution et d'augmentation importantes des recettes fiscales.
 3bis
@@ -887,7 +899,7 @@ lui attribue.
 
 Haute surveillance
 
-Art. 5910) 1Le Grand Conseil exerce la haute surveillance sur l’activité du
+Art. 5911) 1Le Grand Conseil exerce la haute surveillance sur l’activité du
 Conseil d’Etat et de l’administration.
 2
 
@@ -919,6 +931,21 @@ f) décrète l’amnistie et accorde la grâce;
 g) tranche les conflits de compétence qui surgissent entre les autorités
 cantonales;
 h) exerce les autres compétences que lui attribuent les lois.
+
+10)
+
+er
+
+Modifié par D accepté en votation populaire le 5 juin 2005; promulgué le 1 juillet 2005 (FO
+2005 N° 34) et par contre-projet du D accepté en votation populaire le 17 juin 2012;
+promulgué le 24 mars 2014 (FO 2014 N° 13)
+11)
+Modifié par D accepté en votation populaire le 17 juin 2007; promulgué le 14 novembre 2007
+(FO 2007 N° 86)
+
+11
+
+101
 2
 
 Il assume en outre les tâches qui incombent à l'Etat et qui ne sont pas
@@ -933,17 +960,9 @@ peut prévoir d’autres sessions.
 
 Le Grand Conseil se réunit également à la demande de trente-cinq de ses
 membres ou à l’invitation du Conseil d’Etat.
-10)
-
-Modifié par D accepté en votation populaire le 17 juin 2007; promulgué le 14 novembre 2007
-(FO 2007 N° 86)
-
-11
-
-101
 Organes
 
-Art. 6311) 1Le Grand Conseil élit chaque année sa présidente ou son
+Art. 6312) 1Le Grand Conseil élit chaque année sa présidente ou son
 président et forme un bureau.
 2
 
@@ -1000,6 +1019,14 @@ Gouvernement
 Art. 68 Le Conseil d’Etat conduit la politique du canton, sous la réserve des
 compétences du Grand Conseil et du peuple.
 
+12)
+
+12
+
+Modifié par D accepté en votation populaire du 3 mars 2013; promulgué le 25 mars 2013 (FO
+2013 N° 13)
+
+101
 Législation
 
 Art. 69
@@ -1020,15 +1047,6 @@ et les traités intercantonaux.
 
 L’approbation du Grand Conseil est réservée, à moins qu’une loi ou un traité
 approuvé par le Grand Conseil n’en dispose autrement.
-
-11)
-
-12
-
-Modifié par D accepté en votation populaire du 3 mars 2013; promulgué le 25 mars 2013 (FO
-2013 N° 13)
-
-101
 3
 
 Le Conseil d'Etat informe en temps utile le Grand Conseil de ses intentions en
@@ -1096,6 +1114,9 @@ Le Conseil d’Etat s’organise de manière autonome.
 
 Il élit chaque année sa présidente ou son président.
 
+13
+
+101
 Administration
 cantonale et
 système
@@ -1116,9 +1137,6 @@ Conseil d’Etat dirige un ou plusieurs départements.
 Le Conseil d’Etat nomme le personnel de l’administration, qui est soumis à
 ses instructions et à sa surveillance.
 
-13
-
-101
 La chancellerie d’Etat assiste le Conseil d’Etat dans l’exercice de ses
 compétences. Elle est dirigée par une chancelière ou un chancelier d’Etat,
 nommé par le Conseil d’Etat.
@@ -1168,13 +1186,22 @@ séances du Grand
 Conseil et de ses
 organes
 
-Art. 8212) 1Les membres du Conseil d'Etat peuvent participer aux séances du
+Art. 8213) 1Les membres du Conseil d'Etat peuvent participer aux séances du
 Grand Conseil, y prendre la parole et y faire des propositions dans la mesure
 prévue par la loi.
 2
 
 La participation des membres du Conseil d'Etat aux séances des organes du
 Grand Conseil ainsi que son étendue sont régies par la loi.
+
+13)
+
+14
+
+Modifié par D accepté en votation populaire du 3 mars 2013; promulgué le 25 mars 2013 (FO
+2013 N° 13)
+
+101
 CHAPITRE 5
 
 Les autorités judiciaires
@@ -1182,7 +1209,7 @@ Organisation
 judiciaire et
 tribunaux
 
-Art. 8313)
+Art. 8314)
 
 1
 
@@ -1201,17 +1228,6 @@ l’ordre judiciaire
 
 Art. 84 1Les magistrats de l’ordre judiciaire sont élus pour une période de six
 ans. Ils sont rééligibles.
-12)
-
-Modifié par D accepté en votation populaire du 3 mars 2013; promulgué le 25 mars 2013 (FO
-2013 N° 13)
-13)
-Modifié par D accepté en votation populaire le 17 juin 2007; promulgué le 14 novembre 2007
-(FO 2007 N° 86)
-
-14
-
-101
 2
 
 Dans l’exercice de leur charge, les juges doivent se comporter de manière
@@ -1281,6 +1297,14 @@ La loi fixe le nombre des communes et les énumère.
 
 Le territoire de chaque commune est défini conformément aux actes
 cadastraux.
+14)
+
+Modifié par D accepté en votation populaire le 17 juin 2007; promulgué le 14 novembre 2007
+(FO 2007 N° 86)
+
+15
+
+101
 Garantie de
 l’existence des
 communes
@@ -1313,9 +1337,6 @@ nécessaire à l'accomplissement des tâches des communes.
 
 Dans son fonctionnement, la collaboration intercommunale doit ménager les
 procédures démocratiques.
-15
-
-101
 1
 
 Pouvoir fiscal et
@@ -1334,7 +1355,7 @@ législation cantonale.
 
 Organisation
 
-Art. 9514) 1Chaque commune a un Conseil général, qui est l’autorité
+Art. 9515) 1Chaque commune a un Conseil général, qui est l’autorité
 législative, et un Conseil communal, qui est l’autorité exécutive.
 
 Le pouvoir fiscal des communes est déterminé par la loi.
@@ -1385,6 +1406,15 @@ communaux.
 
 L’Etat peut se substituer aux autorités communales qui, après y avoir été
 dûment invitées, ne prendraient pas les mesures que la législation leur impose.
+
+15)
+
+16
+
+Modifié par D accepté en votation populaire du 30 novembre 2014; promulgué le 19 janvier
+2015 (FO 2015 N° 3) avec effet au 30 novembre 2014
+
+101
 TITRE VI
 
 Etat, Eglises reconnues et autres communautés religieuses
@@ -1409,14 +1439,6 @@ institutions d'intérêt public représentant les traditions chrétiennes du pay
 
 L'Etat perçoit gratuitement la contribution ecclésiastique volontaire que les
 Eglises reconnues demandent à leurs membres.
-14)
-
-16
-
-Modifié par D accepté en votation populaire du 30 novembre 2014; promulgué le 19 janvier
-2015 (FO 2015 N° 3) avec effet au 30 novembre 2014
-
-101
 3
 
 Les services que les Eglises reconnues rendent à la collectivité donnent lieu à
@@ -1468,6 +1490,10 @@ Révision partielle
 Art. 102 1La révision partielle peut être proposée par le Grand Conseil ou
 demandée par 6000 électrices ou électeurs agissant par la voie de l’initiative
 populaire.
+
+17
+
+101
 2
 
 L’initiative populaire s’adresse au Grand Conseil. Elle revêt la forme d’un
@@ -1491,9 +1517,6 @@ Art. 103 Toute révision, totale ou partielle, de la Constitution fait l’objet
 deux délibérations suivies chacune d'un vote du Grand Conseil. Le second
 débat ne peut avoir lieu qu’un mois après le premier.
 
-17
-
-101
 Référendum final
 
 Art. 104 Dans tous les cas, la nouvelle Constitution ou la partie révisée de la
@@ -1507,11 +1530,11 @@ Abrogations
 
 Art. 105 Sont abrogés:
 a) la Constitution de la République et Canton de Neuchâtel, du 21 novembre
-185815);
-b) le décret concernant les couleurs cantonales, du 11 avril 184816);
+185816);
+b) le décret concernant les couleurs cantonales, du 11 avril 184817);
 c) le décret constitutionnel concernant l'application de la loi fédérale sur
 l'utilisation pacifique de l'énergie atomique et la protection contre les
-radiations, du 29 janvier 197917).
+radiations, du 29 janvier 197918).
 
 Adaptations
 formelles
@@ -1539,30 +1562,60 @@ La présente Constitution est soumise au vote du peuple.
 
 Le Grand Conseil fixe la date de son entrée en vigueur.
 
+16)
+
+RLN I 6
+RLN I 28
+18)
+RLN VII 224
+17)
+
+18
+
+101
 Constitution adoptée par le Grand Conseil le 25 avril 2000 et par le peuple les
 23 et 24 septembre 2000; garantie fédérale accordée les 17 et 20 septembre
 2001.
 Selon décret du Grand Conseil, du 19 juin 2001 (FO 2001 No 47), l'entrée en
 vigueur est fixée au 1er janvier 2002.
 
-Disposition transitoire à la modification du 26 janvier 201018)
+Disposition transitoire à la modification du 26 janvier 201019)
 L'élection de la députation du canton au Conseil des Etats suisse selon le
 système de la représentation proportionnelle a lieu en même temps que la
 prochaine élection au Conseil national suisse.
 
-15)
+Dispositions transitoires à la modification du 3 décembre 201520)
+1
 
-RLN I 6
-RLN I 28
-17)
-RLN VII 224
-18)
+Afin d'entreprendre sans délai la réalisation d'une liaison ferroviaire directe
+entre Neuchâtel et La Chaux-de-Fonds dans le cadre global du projet de RER
+neuchâtelois, en cas de décision favorable de la Confédération sur la prise en
+charge financière de cette infrastructure, l'Etat de Neuchâtel ou une société de
+financement mandatée par ses soins est autorisé à contracter un emprunt et à
+en assumer la charge d'intérêts passifs.
+2
+
+La loi définit les modalités de financement et les échéances s'y rapportant.
+
+3
+
+Les présentes dispositions transitoires sont applicables jusqu'à l'achèvement
+du paiement des intérêts passifs liés à la réalisation de la ligne directe.
+4
+
+Le Grand Conseil constate l'avènement de ce moment par décret, dont la
+promulgation entraîne l'abrogation de la présente disposition transitoire.
+
+19)
+
 Introduit par D accepté en votation populaire le 26 septembre 2010, promulgué le 20 avril
 er
 2011 (FO 2010 N° 5) avec effet au 1 mai 2011
-16)
+20)
+Introduit par D accepté en votation populaire du 28 février 2016; promulgué le 25 avril 2016
+(FO 2016 N° 29) avec effet au rétroactif au 1er mars 2016
 
-18
+19
 
 101
 TABLE DES MATIERES
@@ -1585,6 +1638,8 @@ Tâches de l'Etat et des communes .............................................
 5
 Energie éolienne ........................................................................
 5a
+Transports ..................................................................................
+5b
 Responsabilité des collectivités publiques ..................................
 6
 
@@ -1652,7 +1707,7 @@ Champ d'application des droits fondamentaux ...........................
 Restrictions aux droits fondamentaux .........................................
 33
 
-19
+20
 
 101
 CHAPITRE 2
@@ -1749,7 +1804,7 @@ Initiative .....................................................................
 Publicité des délibérations ..........................................................
 65
 
-20
+21
 
 101
 CHAPITRE 3
@@ -1843,7 +1898,7 @@ Garantie de l’autonomie des communes ....................................
 Organisation ...............................................................................
 95
 
-21
+22
 
 101
 Surveillance de l’Etat ..................................................................
@@ -1883,4 +1938,4 @@ Adaptations formelles ..........................................................
 Entrée en vigueur .......................................................................
 107
 
-22
+23
