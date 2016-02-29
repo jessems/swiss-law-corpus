@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "172.111"
 title: "Décret d'organisation du Gouvernement et de l'administration cantonale"
 lang: "fr"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/48771/fr"
+version: "2016-03-01"
+source: "https://www.lexfind.ch/tolv/48778/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9197"
 format: "pdf"
 ---
@@ -27,9 +27,7 @@ convocations
 
 Article premier 1 Le Gouvernement siège une fois par semaine. Il est
 convoqué par le président par l'intermédiaire du chancelier.
-2
-
-Il se réunit en outre :
+2 Il se réunit en outre :
 
 a) lorsque le président le juge nécessaire;
 b) sur décision du Gouvernement lui-même;
@@ -44,19 +42,16 @@ séances
 
 Art. 3 1 Le président prépare les séances du Gouvernement; il en arrête
 l'ordre du jour en collaboration avec les chefs de département et le chancelier.
-2
+2 Il dirige les délibérations du Gouvernement.
 
 Autres
 participants
 
-Il dirige les délibérations du Gouvernement.
-
 Art. 4 1 Le chancelier prend part, avec voix consultative, aux séances du
 Gouvernement. Il peut faire des propositions concernant les affaires de la
 Chancellerie.
-2
+2 Des employés de l’administration cantonale et des experts peuvent être, au
 
-Des employés de l’administration cantonale et des experts peuvent être, au
 besoin, invités à assister aux séances, avec voix consultative.83)
 
 1
@@ -78,42 +73,31 @@ présents le décide.
 
 Chaque membre du Gouvernement peut exiger le vote écrit pour les
 nominations.
-
-3
+3 Les membres absents ne peuvent pas voter.
 
 Majorité
-
-Procédures
-spéciales
-
-Les membres absents ne peuvent pas voter.
 
 Art. 7 1 Sous réserve de l'alinéa 3, le Gouvernement prend ses décisions à la
 majorité des voix, les abstentions n'étant pas comptées. Cependant, pour être
 valide, une décision doit réunir deux voix au moins.
-2
+2 Le président vote; en cas d'égalité des voix, il départage.
+3 Les nominations ont lieu à la majorité absolue des membres présents.
 
-Le président vote; en cas d'égalité des voix, il départage.
-
-3
-
-Les nominations ont lieu à la majorité absolue des membres présents.
+Procédures
+spéciales
 
 Art. 8 1 Si les circonstances le justifient, le Gouvernement peut traiter
 certaines affaires par voie de circulation ou suivant une autre procédure.
-2
+2 Est réservé le droit du président de prendre des décisions conformément à
 
-Est réservé le droit du président de prendre des décisions conformément à
 l'article 19 de la loi d'organisation du Gouvernement et de l'administration
 cantonale.
 Procès-verbal
 
 Art. 9 1 Les délibérations du Gouvernement sont consignées dans un procèsverbal, tenu par le chancelier ou son suppléant.
-2
+2 Chaque membre du Gouvernement peut faire mentionner au procès-verbal
 
-Chaque membre du Gouvernement peut faire mentionner au procès-verbal
 une opinion divergente.
-
 Signature
 
 Art. 10 1 Les ordonnances et les décisions qui émanent du Gouvernement
@@ -125,9 +109,8 @@ délibérations du Gouvernement.
 
 172.111
 
-2
+2 Les actes qui émanent des départements et de la Chancellerie d'Etat sont
 
-Les actes qui émanent des départements et de la Chancellerie d'Etat sont
 signés par les chefs de département, par le chancelier ou par leurs
 suppléants.
 3
@@ -146,7 +129,7 @@ Code de
 procédure
 administrative
 
-Art. 12 Les dispositions du Code de procédure administrative2) sont
+Art. 12 Les dispositions du Code de procédure administrative 2) sont
 réservées.
 
 CHAPITRE II : Organisation de l'administration cantonale
@@ -155,20 +138,16 @@ générale
 
 Art. 13 1 L'administration cantonale comprend cinq départements et la
 Chancellerie d'Etat.
-2
+2 Chaque département est composé de services regroupés en blocs fixes et
 
-Chaque département est composé de services regroupés en blocs fixes et
 de services mobiles.
-3
+3 Les services peuvent être subdivisés en sections et les offices en bureaux.
 
 Siège
 
-Les services peuvent être subdivisés en sections et les offices en bureaux.
-
 Art. 14 1 Les services ont leur siège à Delémont.
-2
+2 Les sièges des autres unités administratives sont fixés par les dispositions
 
-Les sièges des autres unités administratives sont fixés par les dispositions
 particulières du présent décret.
 Secrétariat
 
@@ -191,9 +170,8 @@ Art. 16 1 Les cinq départements sont les suivants :
 
 Département des Finances.
 
-2
+2 Le Gouvernement peut compléter l'appellation des départements en fonction
 
-Le Gouvernement peut compléter l'appellation des départements en fonction
 des services mobiles attribués. C'est en particulier le cas pour la "Justice" et
 la "Police".
 Délégués
@@ -202,19 +180,15 @@ Art. 16a91) 1 Un poste de délégué est créé dans les domaines suivants :
 a) affaires communales;
 b) égalité entre femmes et hommes;
 c) coopération et développement.
-2
+2 Sous réserve de la législation spéciale et de l'alinéa 3, le Gouvernement
 
-Sous réserve de la législation spéciale et de l'alinéa 3, le Gouvernement
 définit le rattachement du poste de délégué à un département, à la
 Chancellerie d'Etat, à un service ou à un office, les tâches découlant de la
 législation cantonale confiées à celui-ci ainsi que la mise à disposition de
 personnel.
+3 La personne déléguée à l'égalité entre femmes et hommes est rattachée à
 
-3
-
-La personne déléguée à l'égalité entre femmes et hommes est rattachée à
 un département ou à la Chancellerie d'Etat.
-
 CHAPITRE III : Département de la Santé et des Affaires sociales
 SECTION 1 : Dispositions générales
 Attributions du
@@ -309,9 +283,7 @@ psychiatriques
 
 Art. 243) 1 L'administrateur des unités de soins psychiatriques est rattaché au
 Service de la santé publique.69)
-2
-
-Il a les attributions suivantes :
+2 Il a les attributions suivantes :
 
 a) direction administrative des unités de soins psychiatriques adaptée à la
 direction médicale;
@@ -326,11 +298,9 @@ santé publique
 
 Art. 27 1 Le Conseil de la santé publique est à la disposition du Service de la
 santé publique.69)
-2
+2 Une loi en règle le caractère, la mission, la composition et le fonctionnement.
 
 Commission
-
-Une loi en règle le caractère, la mission, la composition et le fonctionnement.
 
 Art. 2869) La commission du service médical et dentaire scolaire est adjointe
 au Service de la santé publique.
@@ -361,9 +331,8 @@ maladies du bétail, à l'hygiène des viandes et au commerce du bétail;
 f) gestion de la Caisse des épizooties;
 g) collaboration avec la Fondation rurale interjurassienne;
 h) toute autre attribution conférée par la législation.
-2
+2 Il comprend le chimiste cantonal et le vétérinaire cantonal qui exercent, de
 
-Il comprend le chimiste cantonal et le vétérinaire cantonal qui exercent, de
 manière indépendante au sein du service, les attributions que leur confère la
 législation.
 
@@ -396,7 +365,9 @@ i)
 autorisations de collectes et de ventes de bienfaisance;
 j)
 aide sociale en faveur des détenus majeurs et des personnes libérées;
-k)52) exécution des mesures d'assistance de probation;
+52)
+k)
+exécution des mesures d'assistance de probation;
 l)
 encouragement de l'aide publique et privée en faveur des mineurs, en
 collaboration avec le Tribunal des mineurs;
@@ -482,9 +453,7 @@ b)
 …87)
 c)
 …45);
-44)
-d)
-le Service de l'économie rurale;
+d)44) le Service de l'économie rurale;
 e)
 …71).
 
@@ -710,21 +679,22 @@ Section de
 l'énergie
 
 Art. 53f81) La Section de l'énergie a les attributions suivantes :
+
+Commissions
+
+Art. 5480) Au Service du développement territorial sont adjointes :
+
 a) suivi de la mise en œuvre des objectifs de la politique énergétique
 cantonale;
 b) collaboration avec l'ensemble des acteurs de la politique énergétique;
 c) accompagnement des projets de production d'énergie indigène;
 d) toute autre attribution conférée par la législation.
 
-Commissions
-
-Art. 5480) Au Service du développement territorial sont adjointes :
 a) la commission consultative pour l'aménagement du territoire;
 b) la commission des paysages et des sites;
 c) la commission technique des transports;
 d) la conférence des transports.
 SECTION 3 : Office de l'environnement55)
-
 Attributions
 
 Art. 5555) L'Office de l'environnement a les attributions suivantes :
@@ -788,13 +758,12 @@ forestier
 
 Art. 5930)
 forestier.55)
-2
 
-1
+1 L'Office
 
-L'Office de l'environnement comprend un arrondissement
+de l'environnement comprend un arrondissement
 
-Ce dernier a les attributions suivantes55) :
+2 Ce dernier a les attributions suivantes55) :
 
 a)
 b)
@@ -804,10 +773,13 @@ orientation de la sylviculture et suivi des opérations sylvicoles;
 conseils techniques et de gestion aux propriétaires de forêts publiques;
 collaboration à la planification et à la surveillance des travaux
 forestiers;
-cbis)57) collaboration à la surveillance des mesures subventionnées;
+bis
+57)
+c ) collaboration à la surveillance des mesures subventionnées;
 d)
 participation à l'aménagement forestier;
-bis 57)
+bis
+57)
 d ) collaboration à l'exercice de la police forestière;
 e)
 surveillance des triages et coordination de leurs activités;
@@ -1057,8 +1029,8 @@ e)
 traitement des subventions à affecter aux écoles privées des niveaux
 secondaire II et tertiaire;
 69)74)92)
-coordination avec le Service de l'enseignement, le Centre jurassien
 f)
+coordination avec le Service de l'enseignement, le Centre jurassien
 d'enseignement et de formation, le Centre d'orientation scolaire et
 professionnelle et de psychologie scolaire, le Service de la santé
 publique, la personne déléguée à l'égalité entre femmes et hommes
@@ -1074,9 +1046,7 @@ bourses
 
 Art. 7244) 1 La Section des bourses est rattachée administrativement au
 Service de la formation des niveaux secondaire II et tertiaire.
-2
-
-Elle a les attributions suivantes :
+2 Elle a les attributions suivantes :
 
 a) application de la législation sur les bourses et les prêts d'études;
 b) toute autre attribution conférée par la législation.
@@ -1432,9 +1402,7 @@ extractions de données.
 
 Art. 94 1 Une "Recette et Administration de district" est organisée dans
 chaque district, avec siège au chef-lieu.
-2
-
-Elle a les attributions suivantes :
+2 Elle a les attributions suivantes :
 
 a)77)
 b)
@@ -1475,22 +1443,18 @@ matière de remise d'impôt;
 mter)78) consignation des loyers;
 n)
 toute autre attribution conférée par la législation.
-3
-
-Le Gouvernement édicte les dispositions d'application nécessaires.78)
+3 Le Gouvernement édicte les dispositions d'application nécessaires.78)
 
 SECTION 4 : Contrôle des finances
 Statut
 
 Art. 95 1 Le Contrôle des finances est un service autonome et indépendant,
 subordonné administrativement au Département des Finances.
-2
+2 Il est responsable devant le Parlement et rend compte de son travail devant
 
-Il est responsable devant le Parlement et rend compte de son travail devant
 la commission de gestion et des finances.
-3
+3 Il est organisé et exerce son activité conformément à la loi sur les finances
 
-Il est organisé et exerce son activité conformément à la loi sur les finances
 de la République et Canton du Jura et des communes11).
 Surveillance
 
@@ -1501,9 +1465,7 @@ Gouvernement, l'administration et les tribunaux;
 b) du Gouvernement et du Département pour les contrôles courants des
 services administratifs, ainsi que des établissements autonomes ou non
 autonomes, pour autant que la loi n'en décide pas autrement.
-2
-
-La surveillance du Contrôle des finances s'étend :
+2 La surveillance du Contrôle des finances s'étend :
 
 a) aux départements et subdivisions de l'administration, ainsi qu'aux
 tribunaux;
@@ -1570,9 +1532,8 @@ et du président
 
 Art. 99 1 Le Gouvernement exerce, par l'intermédiaire de son président, la
 surveillance sur les affaires de la Chancellerie d'Etat.
-2
+2 Il lui donne les instructions et les ordres nécessaires à l'accomplissement de
 
-Il lui donne les instructions et les ordres nécessaires à l'accomplissement de
 ses tâches.
 Unités
 administratives
@@ -1706,7 +1667,7 @@ a)
 b)
 
 c)
-d)
+d)96)
 
 e)
 f)
@@ -1734,8 +1695,8 @@ règlements, instructions, directives et autres actes publics émanant du
 Parlement, du Gouvernement et de l'administration cantonale;
 conseils juridiques à l'intention de l'administration cantonale;
 juridiction non contentieuse relative notamment aux successions
-provenant de l'étranger et aux demandes d'entraide judiciaire venant de
-l'étranger;
+provenant de l'étranger et aux demandes d'entraide judiciaire venant
+de l'étranger, sous réserve de dispositions légales particulières;
 préparation des décisions du Parlement dans le domaine des prises à
 partie;
 …75)
@@ -1776,18 +1737,14 @@ juridique ou administratif.
 
 Une convention en attribue la responsabilité et la gestion à l'Ordre des
 avocats jurassiens.
-3
-
-Le chef du Département de la Justice en assume la surveillance.
+3 Le chef du Département de la Justice en assume la surveillance.
 
 SECTION 2 : Autorité de protection de l'enfant et de l'adulte49)76)
 Art. 11149)76) 1 L'autorité de protection de l'enfant et de l'adulte est une
 autorité administrative rattachée au Département de la Justice.
-2
+2 Sa composition, ses attributions et son fonctionnement sont réglés par une
 
-Sa composition, ses attributions et son fonctionnement sont réglés par une
 loi spéciale.
-
 Art. 112 et 11349)
 SECTION 2 bis : Service du
 commerce13)
@@ -1809,11 +1766,9 @@ Art. 11412) 1 Le Service du registre foncier et du registre du commerce
 assume la tenue du registre foncier et du registre du commerce. Il est dirigé
 par le conservateur du registre foncier qui exerce aussi la fonction de préposé
 du registre du commerce.
-2
+2 Le territoire cantonal forme un seul arrondissement pour la tenue du registre
 
-Le territoire cantonal forme un seul arrondissement pour la tenue du registre
 foncier et du registre du commerce.
-
 Attributions
 
 Art. 11512) La législation fixe les attributions et le fonctionnement du registre
@@ -1830,14 +1785,8 @@ poursuites et
 faillites
 
 Art. 117 1 Un office des poursuites et faillites est tenu dans chaque district.
-2
-
-Chaque office est dirigé par un préposé.90)
-
-3
-
-Les offices ont leur siège à Delémont, à Porrentruy et à Saignelégier.
-
+2 Chaque office est dirigé par un préposé.90)
+3 Les offices ont leur siège à Delémont, à Porrentruy et à Saignelégier.
 4
 
 La législation fixe les attributions et le fonctionnement des offices des
@@ -1892,14 +1841,12 @@ m)65) toute autre attribution conférée par la législation.
 172.111
 
 Office de l'état
-59)
-civil du Jura
+civil du Jura59)
 
 Art. 12036) 1 L'Office de l'état civil du Jura est rattaché administrativement au
 Service de la population.59)
-2
+2 Il enregistre les données relatives à l'état civil dans la banque de données
 
-Il enregistre les données relatives à l'état civil dans la banque de données
 centrale Infostar et exécute toutes autres tâches que lui attribue la législation
 sur l'état civil ou exigées de l'autorité cantonale de surveillance en matière
 d'état civil.
@@ -1930,9 +1877,7 @@ Etat-major
 
 Art. 12442) 1 La police cantonale dispose d'un état-major, dont la composition
 est fixée par le Gouvernement.95)
-2
-
-L'état-major a les attributions suivantes :
+2 L'état-major a les attributions suivantes :
 
 a) conseil et aide au commandant de la police cantonale;
 b) coordination de l'activité au sein de la police cantonale;
@@ -1954,9 +1899,7 @@ la sécurité
 
 Art. 12943)61) 1 La Section de la protection de la population et de la sécurité
 est rattachée administrativement à la police cantonale.
-2
-
-Elle a les attributions suivantes :
+2 Elle a les attributions suivantes :
 
 1. protection de la population :
 a) maintien de l'état de préparation à l'alarme;
@@ -1981,9 +1924,7 @@ ressortissant à la répression des infractions;
 b) commandement d'arrondissement;
 c) administration de la taxe d'exemption de l'obligation de servir;
 d) toute autre attribution conférée par la législation.
-3
-
-Elle a son siège à Alle.
+3 Elle a son siège à Alle.
 
 SECTION 6 : Office des véhicules
 Attributions
@@ -2085,15 +2026,12 @@ Le Gouvernement, les chefs de département, le chancelier, les chefs de
 service et d'office peuvent édicter, sous la forme de circulaires, des
 prescriptions de détail portant en particulier sur l'organisation et la gestion
 administratives.
-
 Modification des
 appellations
 
 Art. 153 1 Les appellations des départements sont modifiées d'office dans
 l'ensemble de la législation en fonction de la nouvelle terminologie.
-2
-
-Les modifications se font comme il suit :
+2 Les modifications se font comme il suit :
 
 a) le Département de la Justice et de l'Intérieur devient le Département de la
 Santé et des Affaires sociales en tant que la désignation concerne le
@@ -2107,12 +2045,10 @@ Affaires sociales en tant que la désignation concerne les affaires sociales;
 d) le Département des Finances et de la Police devient le Département des
 Finances en tant que la désignation concerne les finances et les
 contributions.
-3
+3 Pour les renvois non réglés par le présent article, l'appellation se fera en
 
-Pour les renvois non réglés par le présent article, l'appellation se fera en
 fonction du rattachement départemental du domaine concerné.
 Art. 153a19)
-
 Abrogation du
 droit en vigueur
 
@@ -2141,49 +2077,34 @@ Le secrétaire : Jean-Claude Montavon
 
 RSJU 172.11
 RSJU 175.1
-3
-Nouvelle teneur selon le ch. III du décret du 20 mai 1992, en vigueur depuis le 1er juillet
+3 Nouvelle teneur selon le ch. III du décret du 20 mai 1992, en vigueur depuis le 1 er juillet
 1992
-4)
-Abrogés par le ch. III du décret du 20 mai 1992, en vigueur depuis le 1er juillet 1992
-5)
-Nouvelle teneur selon le ch. II de la loi du 21 octobre 1998 sur le tourisme, en vigueur
+4) Abrogés par le ch. III du décret du 20 mai 1992, en vigueur depuis le 1 er juillet 1992
+5) Nouvelle teneur selon le ch. II de la loi du 21 octobre 1998 sur le tourisme, en vigueur
 depuis le 1er janvier 1999
-6)
-Abrogé par l'art. 43, al. 2, de la loi du 19 décembre 1997 sur la formation professionnelle
-en agriculture et en économie familiale, en vigueur depuis le 1er janvier 1998 (RSJU
+6) Abrogé par l'art. 43, al. 2, de la loi du 19 décembre 1997 sur la formation professionnelle
+en agriculture et en économie familiale, en vigueur depuis le 1 er janvier 1998 (RSJU
 915.11)
-7)
-Nouvelle teneur selon l'art. 43, al. 2, de la loi du 19 décembre 1997 sur la formation
-professionnelle en agriculture et en économie familiale, en vigueur depuis le 1er janvier
+7) Nouvelle teneur selon l'art. 43, al. 2, de la loi du 19 décembre 1997 sur la formation
+professionnelle en agriculture et en économie familiale, en vigueur depuis le 1 er janvier
 1998 (RSJU 915.11)
-8)
-Nouvelle teneur selon l'art. 27 du décret du 20 mai 1998 sur les forêts, en vigueur depuis
+8) Nouvelle teneur selon l'art. 27 du décret du 20 mai 1998 sur les forêts, en vigueur depuis
 le 1er janvier 1999 (RSJU 921.111)
-9)
-Nouvelle teneur selon l'art. 158 de la loi scolaire du 20 décembre 1990, en vigueur depuis
+9) Nouvelle teneur selon l'art. 158 de la loi scolaire du 20 décembre 1990, en vigueur depuis
 le 1er août 1991 (RSJU 410.11)
-10)
-Abrogée par l'art. 7 du décret du 21 juin 2000 portant exécution de la loi fédérale sur les
+10) Abrogée par l'art. 7 du décret du 21 juin 2000 portant exécution de la loi fédérale sur les
 armes, en vigueur depuis le 1er septembre 2000
-11)
-RSJU 611
-12)
-Nouvelle teneur selon le ch. I du décret du 22 septembre 1999, en vigueur depuis le 1er
+11) RSJU 611
+12) Nouvelle teneur selon le ch. I du décret du 22 septembre 1999, en vigueur depuis le 1 er
 janvier 2000
-13)
-Titre introduit par le ch. I du décret du 22 septembre 1999, en vigueur depuis le 1er janvier
+13) Titre introduit par le ch. I du décret du 22 septembre 1999, en vigueur depuis le 1 er janvier
 2000
-14)
-Abrogé par le ch. I du décret du 22 septembre 1999, en vigueur depuis le 1er janvier 2000
-15)
-Nouvelle teneur selon le ch. II du décret sur le service de l'état civil du 13 décembre1995,
+14) Abrogé par le ch. I du décret du 22 septembre 1999, en vigueur depuis le 1er janvier 2000
+15) Nouvelle teneur selon le ch. II du décret sur le service de l'état civil du 13 décembre1995,
 en vigueur depuis le 1er janvier 1996
-16)
-Introduite par l'art. 7 du décret du 21 juin 2000 portant exécution de la loi fédérale sur les
+16) Introduite par l'art. 7 du décret du 21 juin 2000 portant exécution de la loi fédérale sur les
 armes, en vigueur depuis le 1er septembre 2000
-17)
-Nouvelle teneur selon le ch. I du décret du 20 novembre 1996, en vigueur depuis le 1er
+17) Nouvelle teneur selon le ch. I du décret du 20 novembre 1996, en vigueur depuis le 1 er
 janvier 1997
 2)
 
@@ -2191,244 +2112,174 @@ janvier 1997
 
 172.111
 
-18)
+18) RSJU 190.11
+19) Introduit par le ch. I du décret du 22 septembre 1999, en vigueur depuis le 1er janvier 2000.
 
-RSJU 190.11
-Introduit par le ch. I du décret du 22 septembre 1999, en vigueur depuis le 1er janvier 2000.
 Abrogé par le ch. l du décret du 16 mai 2001
-20)
-15 janvier 1991
-21)
-Nouvelle teneur selon le ch. l du décret du 16 mai 2001, en vigueur depuis le 1er juillet
+20) 15 janvier 1991
+21) Nouvelle teneur selon le ch. l du décret du 16 mai 2001, en vigueur depuis le 1 er juillet
+
 2001
-22)
-Abrogé par le ch. l du décret du 16 mai 2001, en vigueur depuis le 1er juillet 2001
-23)
-Nouvelle teneur selon le ch. l. du décret du 16 mai 2001, en vigueur depuis le 1er août
+22) Abrogé par le ch. l du décret du 16 mai 2001, en vigueur depuis le 1 er juillet 2001
+23) Nouvelle teneur selon le ch. l. du décret du 16 mai 2001, en vigueur depuis le 1 er août
+
 2001
-24)
-Nouvelle teneur selon l'art. 158 de la loi scolaire du 20 décembre 1990, en vigueur depuis
+24) Nouvelle teneur selon l'art. 158 de la loi scolaire du 20 décembre 1990, en vigueur depuis
+
 le 1er août 1991 (RSJU 410.11). Nouvelle teneur selon le ch. l du décret du 16 mai 2001,
 en vigueur depuis le 1er août 2001
-25)
-Introduit par le ch. l du décret du 16 mai 2001, en vigueur depuis le 1er décembre 2001
-26)
-Abrogé(e) par le ch. l du décret du 16 mai 2001, en vigueur depuis le 1er janvier 2002
-27)
-Introduit par le ch. l du décret du 16 mai 2001, en vigueur depuis le 1er janvier 2002
-28)
-Nouvelle teneur selon le ch. III du décret du 20 mai 1992, en vigueur depuis le 1er juillet
+25) Introduit par le ch. l du décret du 16 mai 2001, en vigueur depuis le 1 er décembre 2001
+26) Abrogé(e) par le ch. l du décret du 16 mai 2001, en vigueur depuis le 1 er janvier 2002
+27) Introduit par le ch. l du décret du 16 mai 2001, en vigueur depuis le 1 er janvier 2002
+28) Nouvelle teneur selon le ch. III du décret du 20 mai 1992, en vigueur depuis le 1 er juillet
 1992. Nouvelle teneur selon le ch. l du décret du 16 mai 2001, en vigueur depuis le 1er juin
 2002
-29)
-Nouvelle teneur selon le ch. l du décret du 16 mai 2001, en vigueur depuis le 1er juin 2002
-30)
-Nouvelle teneur selon le ch. l du décret du 16 mai 2001, en vigueur depuis le 1er septembre
+29) Nouvelle teneur selon le ch. l du décret du 16 mai 2001, en vigueur depuis le 1 er juin 2002
+30) Nouvelle teneur selon le ch. l du décret du 16 mai 2001, en vigueur depuis le 1 er septembre
 2002
-31)
-Nouvelle teneur selon l'art. 158 de la loi scolaire du 20 décembre 1990, en vigueur depuis
+31) Nouvelle teneur selon l'art. 158 de la loi scolaire du 20 décembre 1990, en vigueur depuis
 le 1er août 1991 (RSJU 410.11). Nouvelle teneur selon le ch. l du décret du 26 juin 2002,
 en vigueur depuis le 1er octobre 2002
-32)
-Introduit(e) par le ch. l du décret du 26 juin 2002, en vigueur depuis le 1er octobre 2002
-33)
-Abrogé par le ch. l du décret du 26 juin 2002, en vigueur depuis le 1er octobre 2002
-34)
-Nouvelle dénomination selon l'art. 23 du décret du 25 avril 2001 sur le service de l'état
+32) Introduit(e) par le ch. l du décret du 26 juin 2002, en vigueur depuis le 1 er octobre 2002
+33) Abrogé par le ch. l du décret du 26 juin 2002, en vigueur depuis le 1 er octobre 2002
+34) Nouvelle dénomination selon l'art. 23 du décret du 25 avril 2001 sur le service de l'état
 civil, en vigueur depuis le 1er janvier 2003
-35)
-Nouvelle teneur selon l'art. 23 du décret du 25 avril 2001 sur le service de l'état civil, en
+35) Nouvelle teneur selon l'art. 23 du décret du 25 avril 2001 sur le service de l'état civil, en
 vigueur depuis le 1er janvier 2003
-36)
-Nouvelle teneur selon le ch. II du décret sur le service de l'état civil du 13 décembre1995,
+36) Nouvelle teneur selon le ch. II du décret sur le service de l'état civil du 13 décembre1995,
 en vigueur depuis le 1er janvier 1996. Nouvelle teneur selon l'art. 23 du décret du 25 avril
-2001 sur le service de l'état civil, en vigueur depuis le 1er janvier 2003. Nouvelle teneur
-selon le ch. l du décret du 20 septembre 2006, en vigueur depuis le 1er janvier 2007
-37)
-Nouvelle teneur selon le ch. l du décret du 28 août 2002, en vigueur depuis le 1er janvier
+2001 sur le service de l'état civil, en vigueur depuis le 1 er janvier 2003. Nouvelle teneur
+selon le ch. l du décret du 20 septembre 2006, en vigueur depuis le 1 er janvier 2007
+37) Nouvelle teneur selon le ch. l du décret du 28 août 2002, en vigueur depuis le 1 er janvier
 2003
-38)
-Abrogé(e)s par le ch. l du décret du 28 août 2002, en vigueur depuis le 1er janvier 2003
-39)
-Nouvelle dénomination selon le ch. l du décret du 16 mai 2001, en vigueur depuis le
+38) Abrogé(e)s par le ch. l du décret du 28 août 2002, en vigueur depuis le 1 er janvier 2003
+39) Nouvelle dénomination selon le ch. l du décret du 16 mai 2001, en vigueur depuis le
 1er juillet 2003
-40)
-Nouvelle teneur selon le ch. l du décret du 16 mai 2001, en vigueur depuis le 1er juillet
+40) Nouvelle teneur selon le ch. l du décret du 16 mai 2001, en vigueur depuis le 1 er juillet
 2003
-41)
-Abrogé(e)s par l'article 26, alinéa 4, de la loi du 19 mai 2004 sur la formation
-professionnelle en agriculture et en économie familiale, en vigueur depuis le 1er août 2004
+41) Abrogé(e)s par l'article 26, alinéa 4, de la loi du 19 mai 2004 sur la formation
+professionnelle en agriculture et en économie familiale, en vigueur depuis le 1 er août 2004
 (RSJU 915.11)
-42)
-Nouvelle teneur selon le ch. l du décret du 4 décembre 2002, en vigueur depuis le
+42) Nouvelle teneur selon le ch. l du décret du 4 décembre 2002, en vigueur depuis le
 1er janvier 2005
-43)
-Abrogé par le ch. l du décret du 4 décembre 2002, en vigueur depuis le 1er janvier 2005
-44)
-Nouvelle teneur selon l'article 22 de la loi du 24 mai 2006 sur l'organisation de
+43) Abrogé par le ch. l du décret du 4 décembre 2002, en vigueur depuis le 1 er janvier 2005
+44) Nouvelle teneur selon l'article 22 de la loi du 24 mai 2006 sur l'organisation de
 l'enseignement et de la formation des niveaux secondaire ll et tertiaire, en vigueur depuis
 le 1er septembre 2006 (RSJU 412.01)
-45)
-Abrogé(e)(s) par l'article 22 de la loi du 24 mai 2006 sur l'organisation de l'enseignement et
-de la formation des niveaux secondaire ll et tertiaire, en vigueur depuis le 1er septembre
+45) Abrogé(e)(s) par l'article 22 de la loi du 24 mai 2006 sur l'organisation de l'enseignement et
+de la formation des niveaux secondaire ll et tertiaire, en vigueur depuis le 1 er septembre
 2006 (RSJU 412.01)
-19)
 
 38
 
 172.111
-46)
+46) Introduit(e) par l'article 22 de la loi du 24 mai 2006 sur l'organisation de l'enseignement et
 
-Introduit(e) par l'article 22 de la loi du 24 mai 2006 sur l'organisation de l'enseignement et
 de la formation des niveaux secondaire ll et tertiaire, en vigueur depuis le 1er septembre
 2006 (RSJU 412.01)
-47)
-Titre introduit par l'article 22 de la loi du 24 mai 2006 sur l'organisation de l'enseignement
-et de la formation des niveaux secondaire ll et tertiaire, en vigueur depuis le 1er septembre
+47) Titre introduit par l'article 22 de la loi du 24 mai 2006 sur l'organisation de l'enseignement
+et de la formation des niveaux secondaire ll et tertiaire, en vigueur depuis le 1 er septembre
 2006 (RSJU 412.01)
-48)
-Nouvelle teneur selon le ch. l du décret du 22 novembre 2006, en vigueur depuis le
+48) Nouvelle teneur selon le ch. l du décret du 22 novembre 2006, en vigueur depuis le
 1er janvier 2007
-49)
-Abrogé(e)s par le ch. l du décret du 22 novembre 2006, en vigueur depuis le 1er janvier
+49) Abrogé(e)s par le ch. l du décret du 22 novembre 2006, en vigueur depuis le 1er janvier
 2007
-50)
-Nouvelle teneur selon le ch. l du décret du 13 décembre 2006, en vigueur depuis le
+50) Nouvelle teneur selon le ch. l du décret du 13 décembre 2006, en vigueur depuis le
 1e janvier 2007
-51)
-Abrogé(e) par le ch. l du décret du 13 décembre 2006, en vigueur depuis le 1er janvier
+51) Abrogé(e) par le ch. l du décret du 13 décembre 2006, en vigueur depuis le 1 er janvier
 2007
-52)
-Nouvelle teneur selon le ch. lll de la loi du 22 novembre 2006 modifiant les actes législatifs
+52) Nouvelle teneur selon le ch. lll de la loi du 22 novembre 2006 modifiant les actes législatifs
 liés à la réforme du Code pénal suisse, en vigueur depuis le 1er janvier 2007
-53)
-Nouvelle dénomination selon l'art. 78 de la loi du 15 décembre 2000 sur l'action sociale
+53) Nouvelle dénomination selon l'art. 78 de la loi du 15 décembre 2000 sur l'action sociale
 (RSJU 850.1), en vigueur depuis le 1er janvier 2002
-54)
-Abrogé(e) par le ch. ll, alinéa 2, de la loi du 13 décembre 2006, en vigueur depuis le
+54) Abrogé(e) par le ch. ll, alinéa 2, de la loi du 13 décembre 2006, en vigueur depuis le
 1er mars 2007. Introduit(e) par le ch. II de la loi du 17 décembre 2014 modifiant les actes
 législatifs liés au rattachement administratif du Secrétariat du Parlement à la Chancellerie
 d'Etat, en vigueur depuis le 1er août 2015
-55)
-Nouvelle teneur selon le ch. I du décret du 20 juin 2007, en vigueur depuis le 1er janvier
+55) Nouvelle teneur selon le ch. I du décret du 20 juin 2007, en vigueur depuis le 1er janvier
 2008
-56)
-Abrogé(e) par le ch. I du décret du 20 juin 2007, en vigueur depuis le 1er janvier 2008
-57)
-Introduite par le ch. I du décret du 20 juin 2007, en vigueur depuis le 1er janvier 2008
-58)
-Titre abrogé par le ch. I du décret du 20 juin 2007, en vigueur depuis le 1er janvier 2008
-59)
-Nouvelle teneur selon le ch. I du décret du 21 novembre 2007, en vigueur depuis le
+56) Abrogé(e) par le ch. I du décret du 20 juin 2007, en vigueur depuis le 1er janvier 2008
+57) Introduite par le ch. I du décret du 20 juin 2007, en vigueur depuis le 1er janvier 2008
+58) Titre abrogé par le ch. I du décret du 20 juin 2007, en vigueur depuis le 1er janvier 2008
+59) Nouvelle teneur selon le ch. I du décret du 21 novembre 2007, en vigueur depuis le
 1er janvier 2008
-60)
-Nouvelle teneur selon le ch. I du décret du 21 mai 2008, en vigueur depuis le 1er août 2008
-61)
-Introduit(e) par le ch. I du décret du 19 décembre 2008, en vigueur depuis le 1er avril 2009
-62)
-Abrogé(e)s par le ch. I du décret du 19 décembre 2008, en vigueur depuis le 1er avril 2009
-63)
-Abrogée par le ch. I du décret du 18 février 2009, en vigueur depuis le 1er septembre 2009
-64)
-Nouvelle teneur selon le ch. I du décret du 18 février 2009, en vigueur depuis le
+60) Nouvelle teneur selon le ch. I du décret du 21 mai 2008, en vigueur depuis le 1 er août 2008
+61) Introduit(e) par le ch. I du décret du 19 décembre 2008, en vigueur depuis le 1er avril 2009
+62) Abrogé(e)s par le ch. I du décret du 19 décembre 2008, en vigueur depuis le 1 er avril 2009
+63) Abrogée par le ch. I du décret du 18 février 2009, en vigueur depuis le 1 er septembre 2009
+64) Nouvelle teneur selon le ch. I du décret du 18 février 2009, en vigueur depuis le
 1er septembre 2009
-65)
-Introduite par le ch. I du décret du 18 février 2009, en vigueur depuis le 1er septembre
+65) Introduite par le ch. I du décret du 18 février 2009, en vigueur depuis le 1 er septembre
 2009
-66)
-Abrogée par le ch. I du décret du 27 mai 2009, en vigueur depuis le 1er septembre 2009
-67)
-Nouvelle teneur selon le ch. I du décret du 27 mai 2009, en vigueur depuis le
+66) Abrogée par le ch. I du décret du 27 mai 2009, en vigueur depuis le 1 er septembre 2009
+67) Nouvelle teneur selon le ch. I du décret du 27 mai 2009, en vigueur depuis le
 1er septembre 2009
-68)
-Introduite par l'article 31 de la loi du 20 octobre 2010 sur l'archivage, en vigueur depuis le
+68) Introduite par l'article 31 de la loi du 20 octobre 2010 sur l'archivage, en vigueur depuis le
 1er janvier 2011 (RSJU 441.21)
-69)
-Nouvelle teneur selon le ch. I du décret du 27 avril 2011, en vigueur depuis le 1er août 2011
-70)
-Introduit(e) par le ch. I du décret du 27 avril 2011, en vigueur depuis le 1er août 2011
-71)
-Abrogé(e) par le ch. I du décret du 27 avril 2011, en vigueur depuis le 1er août 2011
-72)
-Nouvelle teneur selon le ch. I du décret du 22 juin 2011, en vigueur depuis le 1er janvier
+69) Nouvelle teneur selon le ch. I du décret du 27 avril 2011, en vigueur depuis le 1 er août 2011
+70) Introduit(e) par le ch. I du décret du 27 avril 2011, en vigueur depuis le 1 er août 2011
+71) Abrogé(e) par le ch. I du décret du 27 avril 2011, en vigueur depuis le 1 er août 2011
+72) Nouvelle teneur selon le ch. I du décret du 22 juin 2011, en vigueur depuis le 1 er janvier
 2012
-73)
-Nouvelle teneur selon le ch. II de la loi du 29 février 2012 portant adaptation du droit
+73) Nouvelle teneur selon le ch. II de la loi du 29 février 2012 portant adaptation du droit
 cantonal à la modification du Code civil suisse du 11 décembre 2009, en vigueur depuis le
 1er juin 2012
-74)
-Nouvelle teneur selon le ch. II de la modification du 1er février 2012 de la loi scolaire, en
+74) Nouvelle teneur selon le ch. II de la modification du 1 er février 2012 de la loi scolaire, en
 vigueur depuis le 1er août 2012
-75)
-Abrogée par le ch. I du décret du 23 mai 2012, en vigueur depuis le 1er janvier 2013
-76)
-Introduit(e) par le ch. I du décret du 23 mai 2012, en vigueur depuis le 1er janvier 2013
-77)
-Nouvelle teneur selon le ch. I du décret du 12 décembre 2012, en vigueur depuis le
+75) Abrogée par le ch. I du décret du 23 mai 2012, en vigueur depuis le 1 er janvier 2013
+76) Introduit(e) par le ch. I du décret du 23 mai 2012, en vigueur depuis le 1 er janvier 2013
+77) Nouvelle teneur selon le ch. I du décret du 12 décembre 2012, en vigueur depuis le
 1er janvier 2013
 
 39
 
 172.111
-78)
+78) Introduit(e) par le ch. I du décret du 12 décembre 2012, en vigueur depuis le 1 er janvier
 
-Introduit(e) par le ch. I du décret du 12 décembre 2012, en vigueur depuis le 1er janvier
 2013
-79)
-Abrogé(e) par le ch. I du décret du 12 décembre 2012, en vigueur depuis le 1er janvier
+79) Abrogé(e) par le ch. I du décret du 12 décembre 2012, en vigueur depuis le 1 er janvier
+
 2013
-80)
-Nouvelle teneur selon le ch. I du décret du 23 mai 2012, en vigueur depuis le 1er juillet
+80) Nouvelle teneur selon le ch. I du décret du 23 mai 2012, en vigueur depuis le 1 er juillet
+
 2013
-81)
-Introduit par le ch. I du décret du 23 mai 2012, en vigueur depuis le 1er juillet 2013
-82)
-Titre abrogé par le ch. I du décret du 23 mai 2012, en vigueur depuis le 1er juillet 2013
-83)
-Nouvelle teneur selon le ch. IV de la loi du 1er octobre 2014 portant modification des actes
+81) Introduit par le ch. I du décret du 23 mai 2012, en vigueur depuis le 1 er juillet 2013
+82) Titre abrogé par le ch. I du décret du 23 mai 2012, en vigueur depuis le 1 er juillet 2013
+83) Nouvelle teneur selon le ch. IV de la loi du 1 er octobre 2014 portant modification des actes
+
 législatifs liés au changement de statut des magistrats, fonctionnaires, employés de l’Etat
 et des enseignants, en vigueur depuis le 1er janvier 2015
-84)
-Abrogé par le ch. IV de la loi du 1er octobre 2014 portant modification des actes législatifs
+84) Abrogé par le ch. IV de la loi du 1 er octobre 2014 portant modification des actes législatifs
 liés au changement de statut des magistrats, fonctionnaires, employés de l’Etat et des
 enseignants, en vigueur depuis le 1er janvier 2015
-85)
-Nouvelle teneur du titre selon le ch. IV de la loi du 1er octobre 2014 portant modification
+85) Nouvelle teneur du titre selon le ch. IV de la loi du 1 er octobre 2014 portant modification
 des actes législatifs liés au changement de statut des magistrats, fonctionnaires, employés
-de l’Etat et des enseignants, en vigueur depuis le 1er janvier 2015
-86)
-Nouvelle teneur selon le ch. I du décret du 3 décembre 2014, en vigueur depuis le 1er juin
+de l’Etat et des enseignants, en vigueur depuis le 1 er janvier 2015
+86) Nouvelle teneur selon le ch. I du décret du 3 décembre 2014, en vigueur depuis le 1 er juin
 2015
-87)
-Abrogé(e)s le ch. I du décret du 3 décembre 2014, en vigueur depuis le 1er juin 2015
-88)
-Nouvelle teneur selon le ch. II de la loi du 17 décembre 2014 portant modification des
-actes législatifs liés à l'externalisation des forêts domaniales, en vigueur depuis le 1er août
+87) Abrogé(e)s le ch. I du décret du 3 décembre 2014, en vigueur depuis le 1 er juin 2015
+88) Nouvelle teneur selon le ch. II de la loi du 17 décembre 2014 portant modification des
+actes législatifs liés à l'externalisation des forêts domaniales, en vigueur depuis le 1 er août
 2015
-89)
-RSJU 921.11
-90
-Nouvelle teneur selon le ch. III de la loi du 30 septembre 2015 portant suppression du
+89) RSJU 921.11
+90 Nouvelle teneur selon le ch. III de la loi du 30 septembre 2015 portant suppression du
 statut de magistrat accordé aux préposés des Offices des poursuites et faillites, en vigueur
 depuis le 8 décembre 2015
-91)
-Introduit(e) par le ch. II de la loi du 17 décembre 2014 portant modification des actes
+91) Introduit(e) par le ch. II de la loi du 17 décembre 2014 portant modification des actes
 législatifs liés à la création de postes de délégués dans l'administration cantonale, en
 vigueur depuis le 1er janvier 2016
-92)
-Nouvelle teneur selon le ch. II de la loi du 17 décembre 2014 portant modification des
+92) Nouvelle teneur selon le ch. II de la loi du 17 décembre 2014 portant modification des
 actes législatifs liés à la création de postes de délégués dans l'administration cantonale, en
 vigueur depuis le 1er janvier 2016
-93)
-Abrogé(e)(s) par le ch. II de la loi du 17 décembre 2014 portant modification des actes
+93) Abrogé(e)(s) par le ch. II de la loi du 17 décembre 2014 portant modification des actes
 législatifs liés à la création de postes de délégués dans l'administration cantonale, en
 vigueur depuis le 1er janvier 2016
-94)
-Abrogé(s) par l'article 134 de la loi du 28 janvier 2015 sur la police cantonale, en vigueur
+94) Abrogé(s) par l'article 134 de la loi du 28 janvier 2015 sur la police cantonale, en vigueur
 depuis le 1er janvier 2016 (RSJU 551.1)
-95)
-Nouvelle teneur selon l'article 134 de la loi du 28 janvier 2015 sur la police cantonale, en
+95) Nouvelle teneur selon l'article 134 de la loi du 28 janvier 2015 sur la police cantonale, en
 vigueur depuis le 1er janvier 2016 (RSJU 551.1)
+96) Nouvelle teneur selon le ch. I du décret du 9 décembre 2015, en vigueur depuis le
+1er mars 2016
 
 40
 
@@ -2437,18 +2288,18 @@ vigueur depuis le 1er janvier 2016 (RSJU 551.1)
 TABLE DES MATIERES
 Article
 CHAPITRE PREMIER : Délibérations du Gouvernement
-Séances et convocations............................................................................................... 1
+Séances et convocations ............................................................................................... 1
 Publicité ......................................................................................................................... 2
-Préparation et présidence des séances......................................................................... 3
+Préparation et présidence des séances ......................................................................... 3
 Autres participants ......................................................................................................... 4
-Quorum.......................................................................................................................... 5
+Quorum .......................................................................................................................... 5
 Procédure de vote ......................................................................................................... 6
-Majorité.......................................................................................................................... 7
+Majorité .......................................................................................................................... 7
 Procédures spéciales .................................................................................................... 8
 Procès-verbal................................................................................................................. 9
 Signature ..................................................................................................................... 10
-Règlement du Gouvernement...................................................................................... 11
-Réserve du Code de procédure administrative............................................................ 12
+Règlement du Gouvernement ...................................................................................... 11
+Réserve du Code de procédure administrative ............................................................ 12
 CHAPITRE II : Organisation de l'administration cantonale
 Organisation générale ................................................................................................. 13
 Siège ........................................................................................................................... 14
@@ -2459,14 +2310,14 @@ CHAPITRE III : Département de la Santé et des Affaires sociales
 SECTION 1 : Dispositions générales
 Attributions du Gouvernement ..................................................................................... 17
 Attributions du chef du Département ........................................................................... 18
-Unités administratives.................................................................................................. 19
+Unités administratives .................................................................................................. 19
 SECTION 2 : Service de la santé
-Attributions................................................................................................................... 20
+Attributions ................................................................................................................... 20
 Médecin cantonal......................................................................................................... 21
 Pharmacien cantonal ................................................................................................... 22
 (article 23 abrogé)
 Administrateur des unités de soins psychiatriques ...................................................... 24
-Conseil de la santé publique........................................................................................ 27
+Conseil de la santé publique ........................................................................................ 27
 Commission ................................................................................................................. 28
 
 41
@@ -2480,12 +2331,12 @@ Attributions ...................................................................
 Commission ................................................................................................................. 30
 SECTION 4 : Office des assurances sociales
 Attributions ................................................................................................................... 31
-Siège............................................................................................................................ 32
+Siège ............................................................................................................................ 32
 Commissions......................................................................................................... ……33
 CHAPITRE IV : Département de l'Economie
 SECTION 1 : Dispositions générales
 Attributions du Gouvernement...................................................................................... 34
-Attributions du chef du Département............................................................................ 35
+Attributions du chef du Département ............................................................................ 35
 Unités administratives .................................................................................................. 36
 SECTION 2 : Service de l'économie et de l'emploi
 Attributions ................................................................................................................... 37
@@ -2511,26 +2362,26 @@ CHAPITRE V : Département de l'Environnement et de l'Equipement
 SECTION 1 : Dispositions générales
 Attributions du Gouvernement ..................................................................................... 50
 Attributions du chef du Département ........................................................................... 51
-Unités administratives.................................................................................................. 52
+Unités administratives .................................................................................................. 52
 SECTION 2 : Service du développement territorial
-Attributions................................................................................................................... 53
+Attributions ................................................................................................................... 53
 Subdivisions............................................................................................................... 53a
 Section de l'aménagement du territoire ..................................................................... 53b
-Section des permis de construire................................................................................53c
-Section du cadastre et de la géoinformation.............................................................. 53d
+Section des permis de construire................................................................................ 53c
+Section du cadastre et de la géoinformation .............................................................. 53d
 Section de la mobilité et des transports ..................................................................... 53e
 Section de l'énergie .................................................................................................... 53f
 Commissions ............................................................................................................... 54
 SECTION 3 : Office de l'environnement
-Attributions................................................................................................................... 55
+Attributions ................................................................................................................... 55
 (article 56 abrogé)
 Commissions ............................................................................................................... 57
 SECTION 4 : … (titre abrogé)
 (article 58 abrogé)
-Arrondissement forestier.............................................................................................. 59
-Sièges.......................................................................................................................... 60
+Arrondissement forestier .............................................................................................. 59
+Sièges .......................................................................................................................... 60
 SECTION 5 : Service des infrastructures
-Attributions................................................................................................................... 61
+Attributions ................................................................................................................... 61
 Subdivisions................................................................................................................. 62
 SECTION 6 : … (titre abrogé)
 Section des bâtiments et des domaines ...................................................................... 63
@@ -2543,24 +2394,24 @@ Section des constructions routières ...........................................
 Article
 SECTION 7 : … (titre abrogé)
 Section de l'entretien des routes .................................................................................. 65
-Section des équipements d'exploitation et de sécurité............................................... 65a
+Section des équipements d'exploitation et de sécurité ............................................... 65a
 CHAPITRE VI : Département de la Formation, de la Culture et des Sports
 SECTION 1 : Dispositions générales
 Attribution du Gouvernement ....................................................................................... 66
-Attributions du chef du Département............................................................................ 67
+Attributions du chef du Département ............................................................................ 67
 Unités administratives .................................................................................................. 68
-Conseil scolaire.......................................................................................................... 68a
+Conseil scolaire .......................................................................................................... 68a
 Conseil de la formation .............................................................................................. 68b
 SECTION 2 : Service de l'enseignement
 Attributions ................................................................................................................... 69
 Commissions................................................................................................................ 70
 SECTION 2BIS : Service de la formation des niveaux secondaire ll et tertiaire
 Attributions ................................................................................................................... 71
-Section des bourses..................................................................................................... 72
+Section des bourses ..................................................................................................... 72
 Commissions.............................................................................................................. 72a
 SECTION 2TER : Centre jurassien d'enseignement et de formation
 Attributions ................................................................................................................. 72b
-Siège.......................................................................................................................... 72c
+Siège .......................................................................................................................... 72c
 Commissions.............................................................................................................. 72d
 SECTION 3 : Centre d'orientation scolaire et professionnelle et de psychologie
 scolaire
@@ -2569,14 +2420,14 @@ Siège .........................................................................
 Commission .............................................................................................................. 73b
 SECTION 4 : Office de la culture
 Attributions ................................................................................................................... 74
-Siège............................................................................................................................ 75
+Siège ............................................................................................................................ 75
 Commissions................................................................................................................ 76
 44
 
 172.111
 Article
 SECTION 5 : Office des sports
-Attributions................................................................................................................... 77
+Attributions ................................................................................................................... 77
 Siège ........................................................................................................................... 78
 Commissions ............................................................................................................... 79
 SECTION 6 : Délégué aux affaires culturelles
@@ -2585,24 +2436,24 @@ CHAPITRE VII : Département des Finances
 SECTION 1 : Dispositions générales
 Attributions du Gouvernement ..................................................................................... 82
 Attributions du chef du Département ........................................................................... 83
-Unités administratives.................................................................................................. 84
+Unités administratives .................................................................................................. 84
 SECTION 2 : Trésorerie générale
-Attributions................................................................................................................... 85
+Attributions ................................................................................................................... 85
 SECTION 3 : Service des contributions
 Subdivisions................................................................................................................. 87
-Attributions................................................................................................................... 88
+Attributions ................................................................................................................... 88
 Commissions ............................................................................................................... 89
 Direction .................................................................................................................... 89a
 Section des personnes physiques ............................................................................... 90
-Bureau des personnes morales et des autres impôts.................................................. 91
+Bureau des personnes morales et des autres impôts .................................................. 91
 Siège ........................................................................................................................... 92
-Section de gestion et de coordination.......................................................................... 93
-Recettes et Administrations de district......................................................................... 94
+Section de gestion et de coordination .......................................................................... 93
+Recettes et Administrations de district ......................................................................... 94
 SECTION 4 : Contrôle des finances
 Statut ........................................................................................................................... 95
 Surveillance ................................................................................................................. 96
-Attributions................................................................................................................... 97
-Liaison avec la commission parlementaire de gestion et des finances........................ 98
+Attributions ................................................................................................................... 97
+Liaison avec la commission parlementaire de gestion et des finances ........................ 98
 CHAPITRE VIII : Chancellerie d'Etat
 SECTION 1 : Dispositions générales
 Attributions du Gouvernement et du président............................................................. 99
@@ -2614,7 +2465,7 @@ Article
 Unités administratives ................................................................................................ 100
 SECTION 2 : Chancellerie proprement dite
 Attributions ................................................................................................................. 101
-Conseil consultatif des Jurassiens de l'extérieur........................................................ 102
+Conseil consultatif des Jurassiens de l'extérieur ........................................................ 102
 SECTION 3 : Secrétariat du Parlement
 Attributions ................................................................................................................. 103
 SECTION 4 : Economat cantonal
@@ -2631,10 +2482,10 @@ Attributions ...................................................................
 Commission ............................................................................................................... 109
 Service de renseignements juridiques ....................................................................... 110
 SECTION 2 : Autorité de protection de l'enfant et de l'adulte
-Autorité de protection de l'enfant et de l'adulte .......................................................... 111
+Autorité de protection de l'enfant et de l'adulte........................................................... 111
 (articles 112 et 113 abrogés)
 SECTION 2 bis : Service du registre foncier et du registre du commerce
-Organisation............................................................................................................... 114
+Organisation ............................................................................................................... 114
 Attributions ................................................................................................................. 115
 
 46
@@ -2650,16 +2501,16 @@ Office de l'état civil du Jura ................................................
 SECTION 5 : Police cantonale
 Compétences du Gouvernement ............................................................................... 121
 Sections ..................................................................................................................... 122
-Attributions................................................................................................................. 123
+Attributions ................................................................................................................. 123
 Etat-major .................................................................................................................. 124
 Commandement ........................................................................................................ 125
-Police judiciaire.......................................................................................................... 126
-Gendarmerie territoriale............................................................................................. 127
-Section opérations-circulation.................................................................................... 128
-Section de la protection de la population et de la sécurité......................................... 129
+Police judiciaire .......................................................................................................... 126
+Gendarmerie territoriale ............................................................................................. 127
+Section opérations-circulation .................................................................................... 128
+Section de la protection de la population et de la sécurité ......................................... 129
 SECTION 6 : Office des véhicules
-Attributions................................................................................................................. 130
-Siège et rattachement................................................................................................ 131
+Attributions ................................................................................................................. 130
+Siège et rattachement ................................................................................................ 131
 SECTION 7 : Service de la sécurité et de la protection
 (articles 132 à 139 abrogés)
 SECTION 8 : … (titre abrogé)
@@ -2667,10 +2518,10 @@ SECTION 8 : … (titre abrogé)
 SECTION 9 : … (titre abrogé)
 (articles 143 à 145 abrogés)
 SECTION 10 : Service de l'informatique
-Attributions................................................................................................................. 146
+Attributions ................................................................................................................. 146
 SECTION 11 : Service du personnel
 ................................................................................................................................... 147
-Attributions................................................................................................................. 148
+Attributions ................................................................................................................. 148
 (article 149 abrogé)
 47
 
@@ -2679,9 +2530,9 @@ Article
 SECTION 12 : … (titre abrogé)
 (articles 150 et 151 abrogés)
 CHAPITRE X : Dispositions finales
-Pouvoir d'organisation du Gouvernement et de l'administration................................. 152
+Pouvoir d'organisation du Gouvernement et de l'administration ................................. 152
 Modification des appellations ..................................................................................... 153
 Abrogation du droit en vigueur ................................................................................... 154
-Entrée en vigueur....................................................................................................... 155
+Entrée en vigueur ....................................................................................................... 155
 
 48
