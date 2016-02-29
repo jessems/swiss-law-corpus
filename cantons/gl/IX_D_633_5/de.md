@@ -3,19 +3,19 @@ jurisdiction: "GL"
 number: "IX D/633/5"
 title: "Verordnung über die Viehsteuer"
 lang: "de"
-version: "2014-05-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/IX%20D/633/5/versions/1398/show_as_json"
+version: "2016-03-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/IX%20D/633/5/versions/1859/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7566"
 format: "lexwork"
 ---
 
 IX D/633/5
 
-Verordnung über die Viehsteuer
+Verordnung über die Viehsteuer \*
 
-(Viehsteuerverordnung)
+(Viehsteuerverordnung, ViehStv)
 
-Vom 22.04.2014 (Stand 01.05.2014)
+Vom 22.04.2014 (Stand 01.03.2016)
 
 Der Regierungsrat,
 
@@ -40,7 +40,7 @@ verordnet:
 
 ###### Art. 2 Einzug
 
-<sup>1</sup> Die Viehsteuern werden gleichzeitig mit den Entsorgungsbeiträgen (Art. 13 Abs. 3 Veterinärverordnung[^2]) vom kantonstierärztlichen Dienst in Rechnung gestellt. Für die Berechnung gelten als Stichtage die Viehzählung im Mai und für ausserkantonale Alptiere der Tag der Alpfahrt.
+<sup>1</sup> Die Viehsteuern werden dem Tierhalter oder der Tierhalterin gleichzeitig mit den Entsorgungsbeiträgen gemäss Artikel 13 Absatz 3 der Veterinärverordnung[^2] vom kantonstierärztlichen Dienst in Rechnung gestellt. Für die Berechnung gelten als Stichtage die Viehzählung gemäss landwirtschaftlicher Betriebsdatenerhebung und für ausserkantonale Alptiere der Tag der Alpfahrt. \*
 
 ###### Art. 3 Kostentragung im Schadenfall
 
@@ -59,12 +59,16 @@ SBE 2014 10
 | Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | 22.04.2014 | 01.05.2014 | Erlass | Erstfassung | SBE 2014 10 |
+| 26.01.2016 | 01.03.2016 | Erlasstitel | geändert | SBE 2016 04 |
+| 26.01.2016 | 01.03.2016 | Art. 2 Abs. 1 | geändert | SBE 2016 04 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | Erlass | 22.04.2014 | 01.05.2014 | Erstfassung | SBE 2014 10 |
+| Erlasstitel | 26.01.2016 | 01.03.2016 | geändert | SBE 2016 04 |
+| Art. 2 Abs. 1 | 26.01.2016 | 01.03.2016 | geändert | SBE 2016 04 |
 
 [^1]: GS IV G/3/2
 [^2]: GS IX D/633/2
