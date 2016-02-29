@@ -3,16 +3,16 @@ jurisdiction: "LU"
 number: "701"
 title: "Umweltschutzverordnung"
 lang: "de"
-version: "2014-10-01"
-source: "https://www.lexfind.ch/tolv/61129/de"
+version: "2016-03-01"
+source: "https://www.lexfind.ch/tolv/61131/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11558"
 format: "pdf"
 ---
 
 Nr. 701
 Umweltschutzverordnung
-(USV, USGVV)
-vom 15. Dezember 1998 (Stand 1. Oktober 2014)
+(USV)
+vom 15. Dezember 1998 (Stand 1. März 2016)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf § 2 des Einführungsgesetzes zum Bundesgesetz über den Umweltschutz
@@ -149,11 +149,9 @@ Technik entsprechen. Der Nachweis dafür kann durch eine Bestätigung der Schwei
 Zuständigkeiten
 Die Gemeinden sorgen nach den Vorgaben der LRV für Messung, Kontrolle und Sanierung *
 a.
-der Gas- und der Ölfeuerungsanlagen für Heizöl «extra leicht» mit einer
-Feuerungswärmeleistung bis 350 kW,
+der Gas- und der Ölfeuerungsanlagen für Heizöl «extra leicht» mit einer Feuerungswärmeleistung bis 350 kW,
 b.
-der Holzfeuerungsanlagen für ausschliesslich naturbelassenes Holz mit einer
-Feuerungswärmeleistung bis 70 kW.
+der Holzfeuerungsanlagen für ausschliesslich naturbelassenes Holz mit einer Feuerungswärmeleistung bis 70 kW.
 2
 Bei allen andern Feuerungsanlagen ist für Messung, Kontrolle und Sanierung die
 Dienststelle Umwelt und Energie zuständig.
@@ -188,7 +186,8 @@ Die Gemeinde erstattet der Dienststelle Umwelt und Energie jährlich summarisch 
 § 11
 
 Ausbildung und Ausrüstung
-Ausgebildete Fachleute sind Personen mit dem Fachausweis des Bundesamtes für Berufsbildung und Technologie (BBT) für Feuerungskontrolleurinnen und -kontrolleure.
+Ausgebildete Fachleute sind Personen mit dem Fachausweis des Bundesamtes für
+Berufsbildung und Technologie (BBT) für Feuerungskontrolleurinnen und -kontrolleure.
 1
 
 2
@@ -415,7 +414,8 @@ b.
 die Sonderabfälle, deren Abgeber oder Empfänger seine Entsorgungspflicht wegen Zahlungsunfähigkeit nicht erfüllen kann und seinen Wohn- oder Geschäftssitz
 im Kanton hat.
 3
-Die Dienststelle Lebensmittelkontrolle und Verbraucherschutz bezeichnet Annahmestellen für Kleinmengen von Haushaltchemikalien und sammelt und entsorgt die übergebenen Abfälle.
+Die Dienststelle Lebensmittelkontrolle und Verbraucherschutz bezeichnet Annahmestellen für Kleinmengen von Haushaltchemikalien und sammelt und entsorgt die übergebenen Abfälle für die Gemeinden. Diese tragen die Kosten der Entsorgung anteilmässig
+nach Massgabe ihrer Einwohnerzahl. Die Finanzierung erfolgt über die Gebühren gemäss § 30 EGUSG. *
 
 5.3 Spezielle Abfallanlagen
 § 26
@@ -447,14 +447,6 @@ Die bautechnische Ausführung der Verkehrswege und des Betriebsareals ist den ö
 
 Die zur weiteren Verwendung vorgesehenen Karosserien und Bestandteile sind in einem Gebäude zu lagern.
 
-§ 28
-
-Metallhaltige Abfallsperrgüter
-Metallhaltige Abfallsperrgüter dürfen im Freien nur auf bewilligten Lagerplätzen, in
-Aufbereitungsanlagen des Altmetallhandels oder in den Sammelstellen der Gemeinden
-gelagert werden.
-1
-
 13
 
 SR 814.600
@@ -462,6 +454,14 @@ SR 814.600
 Nr. 701
 
 9
+
+§ 28
+
+Metallhaltige Abfallsperrgüter
+Metallhaltige Abfallsperrgüter dürfen im Freien nur auf bewilligten Lagerplätzen, in
+Aufbereitungsanlagen des Altmetallhandels oder in den Sammelstellen der Gemeinden
+gelagert werden.
+1
 
 2
 
@@ -513,6 +513,10 @@ den Kosten für Untersuchung, Überwachung und Sanierung gemäss Artikel 32d bis
 Beiträge an die Sanierungskosten
 Über die Beiträge an die Sanierungskosten entscheidet der Regierungsrat.
 
+10
+
+Nr. 701
+
 2
 
 Das Gesuch um Kostenbeiträge ist bei der Dienststelle Umwelt und Energie einzureichen.
@@ -520,10 +524,7 @@ Das Gesuch um Kostenbeiträge ist bei der Dienststelle Umwelt und Energie einzur
 
 Der Bundesbeitrag wird vorgängig allfälliger Beitragsberechnungen abgezogen.
 
-10
 4
-
-Nr. 701
 
 Die anrechenbaren Sanierungskosten werden nach Bundesrecht bestimmt.
 
@@ -561,28 +562,27 @@ Gewachsener Boden kann auf geeigneten Standorten zwischengelagert werden.
 
 Die Dienststelle Umwelt und Energie berät Interessierte bei der Einrichtung von Bodenbörsen.
 
-7 Umweltgefährdende Stoffe
-§ 35
-
-Zuständigkeit der Dienststelle Lebensmittelkontrolle und Verbraucherschutz
-1
-Die Dienststelle Lebensmittelkontrolle und Verbraucherschutz vollzieht die Bestimmungen nach der eidgenössischen Verordnung über umweltgefährdende Stoffe (Stoffverordnung) vom 9. Juni 198615. Sie führt den Kataster der in Betrieb stehenden schadstoffhaltigen Kondensatoren und Transformatoren (PCB-Kataster).
 14
-
-15
 
 Gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003
 (G 2003 89), wurde in den §§ 33, 36 und 41 die Bezeichnung «Bau- und Verkehrsdepartement»
 durch «Bau-, Umwelt- und Wirtschaftsdepartement» ersetzt.
-SR 814.013. Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
 
 Nr. 701
 
 11
 
+7 Umweltgefährdende Stoffe
+§ 35
+
+Zuständigkeit der Dienststelle Lebensmittelkontrolle und Verbraucherschutz
+1
+Die Dienststelle Lebensmittelkontrolle und Verbraucherschutz vollzieht die Bestimmungen nach der Verordnung zur Reduktion von Risiken beim Umgang mit bestimmten
+besonders gefährlichen Stoffen, Zubereitungen und Gegenständen (Chemikalien-Risikoreduktions-Verordnung) vom 18. Mai 200515. *
 2
 
-Sie erteilt die Fachbewilligung Landwirtschaft für das Verwenden von Pflanzenbehandlungsmitteln.
+…*
+
 3
 
 Sie erteilt die Bewilligung zur Anwendung von Mitteln zum Schutz von Pflanzen vor
@@ -601,8 +601,8 @@ Die Strassenverwaltungsbehörde nimmt die Aufgaben im Zusammenhang mit der Verwe
 3
 
 Die Dienststelle Umwelt und Energie überwacht und vollzieht die Bestimmungen
-betreffend Lagerung und Verwendung von Dünger und gleichgestellten Erzeugnissen
-gemäss Anhang 4.5 der Stoffverordnung, soweit keine anderen Zuständigkeiten festgelegt sind.
+betreffend Lagerung und Verwendung von Dünger und gleichgestellten Erzeugnissen gemäss Anhang 2.6 der Chemikalien-Risikoreduktions-Verordnung, soweit keine anderen
+Zuständigkeiten festgelegt sind. *
 
 8 Schutz vor Schädigungen durch ausserordentliche
 Ereignisse
@@ -615,7 +615,14 @@ Katastrophenschutz (Art. 10 USG) wahr, soweit sie nicht in die Zuständigkeit an
 Dienststellen fallen und in dieser Verordnung keine anderslautenden Bestimmungen enthalten sind.
 1
 
+15
+
+SR 814.81. Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
+
+12
 2
+
+Nr. 701
 
 Es unterhält einen Pikettdienst für Öl- und Chemieunfälle.
 
@@ -625,10 +632,6 @@ Arbeitsgruppe Störfallverhütung
 Die Arbeitsgruppe Störfallverhütung koordiniert die Aufgaben des Katastrophenschutzes (Art. 10 USG), insbesondere die Vorsorge, unter den kantonalen Dienststellen und
 führt den Kataster für umweltgefährdende Stoffe (Risikokataster).
 1
-
-12
-
-Nr. 701
 
 2
 
@@ -663,6 +666,19 @@ Güter auf Strasse, Schiene und Gewässern (Gefahrengutbeauftragtenverordnung) v
 15. Juni 200117.
 1
 
+16
+
+17
+
+Gemäss Änderung vom 13. Februar 2004 der Verordnung über die Aufgaben der Departemente und
+der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. April
+2004 (G 2004 76), wurde die Bezeichnung «Amt für Industrie, Gewerbe und Handel» durch «Dienststelle Wirtschaft und Arbeit» ersetzt.
+SR 741.622
+
+Nr. 701
+
+13
+
 8.2 Öl-, Chemie- und Strahlenwehr
 § 42
 
@@ -677,20 +693,7 @@ die Feuerwehr von Luzern.
 Emmen, Hochdorf, Sursee, Wolhusen, Willisau, Schüpfheim.
 3
 
-16
-
-17
-
 Das kantonale Feuerwehrinspektorat teilt den Feuerwehren die Einsatzgebiete zu.
-
-Gemäss Änderung vom 13. Februar 2004 der Verordnung über die Aufgaben der Departemente und
-der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. April
-2004 (G 2004 76), wurde die Bezeichnung «Amt für Industrie, Gewerbe und Handel» durch «Dienststelle Wirtschaft und Arbeit» ersetzt.
-SR 741.622
-
-Nr. 701
-
-13
 
 Das Justiz- und Sicherheitsdepartement 18 kann mit ausserkantonalen Stützpunkten Absprachen über Gebietszuteilungen treffen. *
 4
@@ -736,14 +739,7 @@ Rechnungsführung
 Die Kosten für einen Einsatz der Orts- oder der Betriebsfeuerwehr stellen die Gemeinden direkt der Verursacherin oder dem Verursacher in Rechnung.
 1
 
-2
-
-Die Kosten für einen Einsatz des Stützpunkts stellt die Dienststelle Umwelt und Energie der Verursacherin oder dem Verursacher in Rechnung.
-3
-
 18
-
-Die Rechnung für die Stützpunkte führt die Dienststelle Umwelt und Energie.
 
 Gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003
 (G 2003 89), wurde in den §§ 42–44 die Bezeichnung «Sicherheitsdepartement» durch «Justiz- und
@@ -752,6 +748,13 @@ Sicherheitsdepartement» ersetzt.
 14
 
 Nr. 701
+
+2
+
+Die Kosten für einen Einsatz des Stützpunkts stellt die Dienststelle Umwelt und Energie der Verursacherin oder dem Verursacher in Rechnung.
+3
+
+Die Rechnung für die Stützpunkte führt die Dienststelle Umwelt und Energie.
 
 9 Umweltverträglichkeitsprüfung
 § 47
@@ -797,10 +800,6 @@ genannten Fristen.
 
 Bei der Ermittlung der Behandlungsdauer der einzelnen Fälle sind die für die Behebung von gerügten Mängeln des Gesuchs benötigten Arbeitstage und solche während
 Sistierungen nicht mitzurechnen.
-4
-
-Werden die in Absatz 1 vorgegebenen Erreichungsgrade unterschritten, sind organisatorische Massnahmen vorzusehen.
-
 19
 
 SRL Nr. 736
@@ -808,6 +807,10 @@ SRL Nr. 736
 Nr. 701
 
 15
+
+4
+
+Werden die in Absatz 1 vorgegebenen Erreichungsgrade unterschritten, sind organisatorische Massnahmen vorzusehen.
 
 11 Übergangs- und Schlussbestimmungen
 § 50
@@ -861,9 +864,13 @@ Erlass
 § 19a
 § 21
 § 23
+§ 25 Abs. 3
 § 29 Abs. 2
 § 31 Abs. 2
 § 31a
+§ 35 Abs. 1
+§ 35 Abs. 2
+§ 36 Abs. 3
 § 41a
 § 42 Abs. 4
 § 43 Abs. 2
@@ -888,9 +895,13 @@ Beschlussdatum
 17.11.2009
 23.03.2004
 23.03.2004
+29.01.2016
 16.09.2014
 23.03.2004
 16.09.2014
+29.01.2016
+29.01.2016
+29.01.2016
 28.01.2003
 17.11.2000
 17.11.2000
@@ -915,9 +926,13 @@ Inkrafttreten
 01.12.2009
 01.04.2004
 01.04.2004
+01.03.2016
 01.10.2014
 01.04.2004
 01.10.2014
+01.03.2016
+01.03.2016
+01.03.2016
 01.02.2003
 01.01.2001
 01.01.2001
@@ -942,9 +957,13 @@ Titel geändert
 eingefügt
 geändert
 geändert
+geändert
 eingefügt
 geändert
 eingefügt
+geändert
+aufgehoben
+geändert
 geändert
 geändert
 geändert
@@ -969,9 +988,13 @@ G 2009 380
 G 2009 380
 G 2004 166
 G 2004 166
+G 2016 3
 G 2014 352
 G 2004 166
 G 2014 352
+G 2016 3
+G 2016 3
+G 2016 3
 G 2003 8
 G 2000 346
 G 2000 346
@@ -1015,6 +1038,10 @@ Beschlussdatum
 29.10.2013
 16.09.2014
 16.09.2014
+29.01.2016
+29.01.2016
+29.01.2016
+29.01.2016
 
 Inkrafttreten
 01.01.1999
@@ -1042,6 +1069,10 @@ Inkrafttreten
 01.01.2014
 01.10.2014
 01.10.2014
+01.03.2016
+01.03.2016
+01.03.2016
+01.03.2016
 
 Element
 Erlass
@@ -1069,6 +1100,10 @@ Anhang 1
 Anhang 1
 § 29 Abs. 2
 § 31a
+§ 25 Abs. 3
+§ 35 Abs. 1
+§ 35 Abs. 2
+§ 36 Abs. 3
 
 Änderung
 Erstfassung
@@ -1096,6 +1131,10 @@ eingefügt
 Inhalt geändert
 eingefügt
 eingefügt
+geändert
+geändert
+aufgehoben
+geändert
 
 Fundstelle G
 G 1998 553
@@ -1123,6 +1162,10 @@ G 2009 380
 G 2013 523
 G 2014 352
 G 2014 352
+G 2016 3
+G 2016 3
+G 2016 3
+G 2016 3
 
 Nr. 701-A1
 
