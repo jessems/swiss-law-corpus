@@ -4,8 +4,8 @@ sr: "0.232.141.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/375"
 title: "Trattato del 1° giugno 2000 sul diritto dei brevetti"
 lang: "it"
-version: "2013-06-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/375/20130627/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-375-20130627-it-pdf-a.pdf"
+version: "2016-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/375/20160301/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-375-20160301-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,7 @@ Approvato dall’Assemblea federale il 22 giugno 20072
 Strumento di ratificazione depositato dalla Svizzera il 31 marzo 2008
 Entrato in vigore per la Svizzera il 1° luglio 2008
 
-(Stato 27 giugno 2013)
+(Stato 1° marzo 2016)
 
 Art. 1
 
@@ -62,8 +62,7 @@ con «mandatario» s’intende un mandatario giusta la legislazione in vigore;
 xi) con «firma» s’intende qualsiasi mezzo d’identificazione personale;
 RU 2008 2681; FF 2006 1
 1
-Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
-presente Raccolta.
+Dal testo originale francese.
 2
 Art. 1 cpv. 1 del DF del 22 giu. 2008 (RU 2008 2677).
 
@@ -251,8 +250,8 @@ soddisfatte.
 
 c)
 
-Se la parte mancante della descrizione o il disegno mancante depositato giusta il sottoparagrafo a) è ritirato entro un termine fissato dalla Parte contraente, la data di deposito è la data alla quale le condizioni previste dalla Parte
-contraente giusta i paragrafi 1) e 2) sono soddisfatte.
+Se la parte mancante della descrizione o il disegno mancante depositato giusta il sottoparagrafo a) è ritirato entro un termine fissato dalla Parte contraente, la data di deposito è la data alla quale le condizioni previste dalla
+Parte contraente giusta i paragrafi 1) e 2) sono soddisfatte.
 
 7. a)
 
@@ -282,7 +281,8 @@ Art. 6
 
 Domanda
 
-1. Fatta salva una disposizione contraria del presente trattato, nessuna Parte contraente può esigere che una domanda soddisfi, per forma e contenuto, condizioni differenti:
+1. Fatta salva una disposizione contraria del presente trattato, nessuna Parte contraente può esigere che una domanda soddisfi, per forma e contenuto, condizioni
+differenti:
 i)
 
 dalle condizioni relative alla forma o al contenuto che sono previste per
@@ -562,8 +562,8 @@ prevista al paragrafo 1) o 2).
 che sia data al richiedente o al titolare la possibilità di fare entro un termine ragionevole delle osservazioni sul rifiuto previsto.
 Art. 12
 
-Ripristino dei diritti dopo che l’ufficio ha costatato che si è agito
-con la dovuta diligenza o che l’inosservanza non era intenzionale
+Ripristino dei diritti dopo che l’ufficio ha costatato che si è agito con
+la dovuta diligenza o che l’inosservanza non era intenzionale
 
 1. Una Parte contraente deve prevedere che se un richiedente o un titolare non ha
 osservato un termine fissato per l’esecuzione di un atto in una procedura davanti
@@ -603,8 +603,8 @@ o in parte, senza che sia data al richiedente la possibilità di fare, entro un 
 ragionevole, osservazioni sul previsto rifiuto.
 Art. 13
 
-Correzione o aggiunta di una rivendicazione di priorità; ripristino
-del diritto di priorità
+Correzione o aggiunta di una rivendicazione di priorità; ripristino del
+diritto di priorità
 
 1. Salvo disposizione contraria del regolamento di esecuzione, una Parte contraente
 prevede la correzione di una rivendicazione di priorità o la sua aggiunta a una
@@ -740,8 +740,8 @@ godono i richiedenti e i titolari giusta la Convenzione di Parigi.
 
 Art. 16
 
-Effetto delle revisioni e modifiche del Trattato di cooperazione
-in materia di brevetti
+Effetto delle revisioni e modifiche del Trattato di cooperazione in
+materia di brevetti
 
 1. Fatto salvo il paragrafo 2), ogni revisione o modifica del Trattato di cooperazione
 in materia di brevetti posteriore al 2 giugno 2000, compatibile con gli articoli del
@@ -1004,8 +1004,8 @@ partire da una data ulteriore indicata in questo strumento, ma non più di sei
 mesi dopo la data di questo deposito.
 Art. 22
 
-Applicazione del trattato alle domande in giacenza e
-ai brevetti in vigore
+Applicazione del trattato alle domande in giacenza e ai brevetti in
+vigore
 
 1. Fatto salvo il paragrafo 2), una Parte contraente applica le disposizioni del presente trattato e del suo regolamento di esecuzione, fatti salvi gli articoli 5 e 6.1) e 2)
 e le corrispondenti regole, alle domande in giacenza e ai brevetti in vigore a partire
@@ -1092,7 +1092,7 @@ dell’Organizzazione delle Nazioni Unite.
 
 Proprietà industriale
 
-Campo d’applicazione il 27 giugno 20136
+Campo d’applicazione il 1° marzo 20166
 Stati partecipanti
 
 Ratifica
@@ -1100,6 +1100,7 @@ Adesione (A)
 
 Albania
 Arabia Saudita
+Armenia
 Australia
 Bahrein
 Bosnia ed Erzegovina
@@ -1131,14 +1132,15 @@ Russia
 Serbia
 Slovacchia
 Slovenia
+Spagna
+Stati Uniti
 Svezia
 Svizzera
 Ucraina
-Ungheria
-Uzbekistan
 
 17 febbraio
 3 maggio
+17 giugno
 16 dicembre
 15 settembre
 9 febbraio
@@ -1163,6 +1165,7 @@ Uzbekistan
 
 2010
 2013 A
+2013
 2008 A
 2005 A
 2012 A
@@ -1187,6 +1190,7 @@ Uzbekistan
 
 17 maggio
 3 agosto
+17 settembre
 16 marzo
 15 dicembre
 9 maggio
@@ -1210,6 +1214,7 @@ Uzbekistan
 27 dicembre
 
 2010
+2013
 2013
 2009
 2005
@@ -1242,11 +1247,11 @@ Uzbekistan
 20 maggio
 16 luglio
 8 maggio
+6 agosto
+18 settembre
 27 settembre
 31 marzo
 31 marzo
-12 dicembre
-19 aprile
 
 2010
 2010
@@ -1257,11 +1262,11 @@ Uzbekistan
 2010
 2002 A
 2002
+2014
+2013
 2007
 2008
 2003 A
-2007
-2006 A
 
 27 dicembre
 27 dicembre
@@ -1272,11 +1277,11 @@ Uzbekistan
 20 agosto
 28 aprile
 28 aprile
+6 novembre
+18 dicembre
 27 dicembre
 1° luglio
 28 aprile
-12 marzo
-19 luglio
 
 2010
 2010
@@ -1287,11 +1292,11 @@ Uzbekistan
 2010
 2005
 2005
+2013
+2013
 2007
 2008
 2005
-2008
-2006
 
 6
 
@@ -1299,6 +1304,40 @@ Uzbekistan
 
 Entrata in vigore
 
-RU 2008 2681, 2010 1521, 2012 99 e 2013 2293.
+RU 2008 2681, 2010 1521, 2012 99, 2013 2293 e 2016 775.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
 DFAE (www.dfae.admin.ch/trattati).
+
+0.232.141.2
+
+Diritto dei brevetti. Tratt.
+
+Stati partecipanti
+
+Ratifica
+Adesione (A)
+
+Ungheria
+Uzbekistan
+
+12 dicembre
+19 aprile
+
+Entrata in vigore
+
+2007
+2006 A
+
+12 marzo
+19 luglio
+
+2008
+2006
+
+21
+
+0.232.141.2
+
+22
+
+Proprietà industriale

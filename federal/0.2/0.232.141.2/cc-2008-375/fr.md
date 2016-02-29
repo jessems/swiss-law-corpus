@@ -4,8 +4,8 @@ sr: "0.232.141.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/375"
 title: "Traité du 1<sup>er</sup> juin 2000 sur le droit des brevets"
 lang: "fr"
-version: "2013-06-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/375/20130627/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-375-20130627-fr-pdf-a.pdf"
+version: "2016-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/375/20160301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-375-20160301-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,7 @@ Approuvé par l’Assemblée fédérale le 22 juin 20071
 Instrument de ratification déposé par la Suisse le 31 mars 2008
 Entré en vigueur pour la Suisse le 1er juillet 2008
 
-(Etat le 27 juin 2013)
+(Etat le 1er mars 2016)
 
 Art. 1
 
@@ -145,7 +145,8 @@ ii) en ce qui concerne toute procédure engagée à la date ou après la date à
 laquelle le traitement ou l’examen de la demande internationale peut
 commencer en vertu de l’art. 23 ou 40 dudit traité.
 
-2. Les dispositions du présent traité et de son règlement d’exécution sont applicables aux brevets d’invention nationaux ou régionaux et aux brevets d’addition nationaux ou régionaux qui ont été délivrés avec effet à l’égard d’une Partie contractante.
+2. Les dispositions du présent traité et de son règlement d’exécution sont applicables aux brevets d’invention nationaux ou régionaux et aux brevets d’addition
+nationaux ou régionaux qui ont été délivrés avec effet à l’égard d’une Partie contractante.
 Art. 4
 
 Exception concernant la sécurité
@@ -162,19 +163,19 @@ al. 2) à 8), une Partie contractante doit prévoir que la date de dépôt d’u
 demande est la date à laquelle son office a reçu tous les éléments suivants,
 déposés, au choix du déposant, sur papier ou par tout autre moyen autorisé
 par l’office aux fins de l’attribution de la date de dépôt:
-i) l’indication explicite ou implicite selon laquelle les éléments sont censés constituer une demande;
+
 3
 
 0.232.141.2
 
 Propriété industrielle
 
-ii)
+i)
 
-des indications permettant d’établir l’identité du déposant ou permettant
+l’indication explicite ou implicite selon laquelle les éléments sont censés constituer une demande;
+ii) des indications permettant d’établir l’identité du déposant ou permettant
 à l’office d’entrer en relation avec le déposant;
 iii) une partie qui, à première vue, semble constituer une description.
-
 b)
 
 Une Partie contractante peut, aux fins de l’attribution de la date de dépôt,
@@ -223,13 +224,13 @@ dessin qui ne semble pas y figurer, il le notifie au déposant à bref délai.
 
 Lorsqu’une partie manquante de la description ou un dessin manquant est
 déposé auprès de l’office dans le délai prescrit dans le règlement d’exécution, cette partie de la description ou ce dessin est incorporé à la demande
-et, sous réserve des sous-al. b) et c), la date de dépôt est soit la date à laquelle l’office a reçu cette partie de la description ou ce dessin, soit la date à laquelle toutes les conditions prévues par la Partie contractante en vertu des al.
-1) et 2) sont remplies, selon celle de ces deux dates qui est postérieure.
+et, sous réserve des sous-al. b) et c), la date de dépôt est soit la date à laquelle l’office a reçu cette partie de la description ou ce dessin, soit la date à
+laquelle toutes les conditions prévues par la Partie contractante en vertu des
+al. 1) et 2) sont remplies, selon celle de ces deux dates qui est postérieure.
 
 b)
 
-Lorsque la partie manquante de la description ou le dessin manquant est déposé en vertu du sous-al. a) de manière à remédier à son omission d’une demande qui, à la date à laquelle l’office a initialement reçu l’un au moins des
-éléments indiqués à l’al. 1)a), revendique la priorité d’une demande anté-
+Lorsque la partie manquante de la description ou le dessin manquant est déposé en vertu du sous-al. a) de manière à remédier à son omission d’une de-
 
 4
 
@@ -237,7 +238,8 @@ Droit des brevets. Tr.
 
 0.232.141.2
 
-rieure, la date de dépôt, sur requête du déposant présentée dans le délai prescrit dans le règlement d’exécution, et sous réserve des conditions prescrites
+mande qui, à la date à laquelle l’office a initialement reçu l’un au moins des
+éléments indiqués à l’al. 1)a), revendique la priorité d’une demande antérieure, la date de dépôt, sur requête du déposant présentée dans le délai prescrit dans le règlement d’exécution, et sous réserve des conditions prescrites
 dans ledit règlement, est la date à laquelle toutes les conditions prévues par
 la Partie contractante en vertu des al. 1) et 2) sont remplies.
 c)
@@ -296,24 +298,25 @@ des conditions qui s’y ajouteraient.
 
 Une Partie contractante peut exiger que le contenu d’une demande correspondant au contenu de la requête d’une demande internationale déposée en
 vertu du Traité de coopération en matière de brevets soit présenté sur un
-formulaire de requête prescrit par elle. Une Partie contractante peut aussi
-exiger que tout contenu supplémentaire autorisé en vertu de l’al. 1)ii) ou
 5
 
 0.232.141.2
 
 Propriété industrielle
 
+formulaire de requête prescrit par elle. Une Partie contractante peut aussi
+exiger que tout contenu supplémentaire autorisé en vertu de l’al. 1)ii) ou
 prescrit dans le règlement d’exécution en vertu de l’al. 1)iii) figure dans ce
 formulaire de requête.
 b)
 
-Nonobstant le sous-al. a), et sous réserve de l’art. 8.1), une Partie contractante accepte la présentation du contenu visé au sous-al. a) sur un formulaire de
-requête prévu dans le règlement d’exécution.
+Nonobstant le sous-al. a), et sous réserve de l’art. 8.1), une Partie contractante accepte la présentation du contenu visé au sous-al. a) sur un formulaire
+de requête prévu dans le règlement d’exécution.
 
 3. Une Partie contractante peut exiger une traduction de toute partie de la demande
-qui n’est pas rédigée dans une langue acceptée par son office. Une Partie contractante peut aussi exiger que les parties de la demande qui sont précisées dans le règlement d’exécution et rédigées dans une langue acceptée par l’office soient traduites
-dans toute autre langue acceptée par celui-ci.
+qui n’est pas rédigée dans une langue acceptée par son office. Une Partie contractante peut aussi exiger que les parties de la demande qui sont précisées dans le
+règlement d’exécution et rédigées dans une langue acceptée par l’office soient
+traduites dans toute autre langue acceptée par celui-ci.
 4. Une Partie contractante peut exiger que des taxes soient payées au titre de la
 demande. Une Partie contractante peut appliquer les dispositions du Traité de coopération en matière de brevets en ce qui concerne le paiement de taxes de dépôt.
 5. Lorsque la priorité d’une demande antérieure est revendiquée, une Partie contractante peut exiger qu’une copie de la demande antérieure, et une traduction lorsque la
@@ -340,23 +343,22 @@ l’al. 1), 5) ou 6) en ce qui concerne une revendication de priorité n’est p
 remplie dans le délai prescrit dans le règlement d’exécution, la revendication
 de priorité peut, sous réserve de l’art. 13, être réputée inexistante. Sous réserve de l’art. 5.7)b), aucune autre sanction ne peut être appliquée.
 
-Art. 7
-1. a)
-
 6
-
-Mandataire
-Une Partie contractante peut exiger qu’un mandataire constitué aux fins
-d’une procédure devant l’office:
-i) ait le droit, en vertu de la législation applicable, d’exercer auprès de celui-ci, en ce qui concerne les demandes et les brevets;
 
 Droit des brevets. Tr.
 
-ii)
+Art. 7
 
 0.232.141.2
 
-indique comme étant son adresse une adresse sur un territoire prescrit
+Mandataire
+
+1. a)
+
+Une Partie contractante peut exiger qu’un mandataire constitué aux fins
+d’une procédure devant l’office:
+i) ait le droit, en vertu de la législation applicable, d’exercer auprès de celui-ci, en ce qui concerne les demandes et les brevets;
+ii) indique comme étant son adresse une adresse sur un territoire prescrit
 par la Partie contractante.
 
 b)
@@ -400,21 +402,22 @@ le délai prescrit dans le règlement d’exécution.
 6. Lorsqu’une ou plusieurs des conditions prévues par la Partie contractante en
 vertu des al. 1) à 3) ne sont pas remplies dans le délai prescrit dans le règlement
 d’exécution, la Partie contractante peut appliquer la sanction prévue dans sa législation.
-Art. 8
-1. a)
-
-Communications; adresses
-Sauf pour l’attribution d’une date de dépôt en vertu de l’art. 5.1), et sous
-réserve de l’art. 6.1), le règlement d’exécution énonce, sous réserve des
-sous-al. b) à d), les conditions qu’une Partie contractante est autorisée à im-
 
 7
 
 0.232.141.2
+Art. 8
 
 Propriété industrielle
 
-poser en ce qui concerne la forme et le mode de transmission des communications.
+Communications; adresses
+
+1. a)
+
+Sauf pour l’attribution d’une date de dépôt en vertu de l’art. 5.1), et sous
+réserve de l’art. 6.1), le règlement d’exécution énonce, sous réserve des
+sous-al. b) à d), les conditions qu’une Partie contractante est autorisée à imposer en ce qui concerne la forme et le mode de transmission des communications.
+
 b)
 
 Aucune Partie contractante n’est tenue d’accepter le dépôt des communications autrement que sur papier.
@@ -465,16 +468,17 @@ iii) toute autre adresse prévue dans le règlement d’exécution.
 7. Lorsqu’une ou plusieurs des conditions requises par la Partie contractante en
 vertu des al. 1) à 6) ne sont pas remplies en ce qui concerne les communications,
 l’office le notifie au déposant, au titulaire ou à une autre personne intéressée, en lui
-donnant la possibilité de remplir cette ou ces conditions et de présenter des observations, dans le délai prescrit dans le règlement d’exécution.
-8. Lorsqu’une ou plusieurs des conditions prévues par la Partie contractante en
-vertu des al. 1) à 6) ne sont pas remplies dans le délai prescrit dans le règlement
-d’exécution, la Partie contractante peut, sous réserve des art. 5 et 10 et de toute
+
 8
 
 Droit des brevets. Tr.
 
 0.232.141.2
 
+donnant la possibilité de remplir cette ou ces conditions et de présenter des observations, dans le délai prescrit dans le règlement d’exécution.
+8. Lorsqu’une ou plusieurs des conditions prévues par la Partie contractante en
+vertu des al. 1) à 6) ne sont pas remplies dans le délai prescrit dans le règlement
+d’exécution, la Partie contractante peut, sous réserve des art. 5 et 10 et de toute
 exception prescrite dans le règlement d’exécution, appliquer la sanction prévue dans
 sa législation.
 Art. 9
@@ -491,8 +495,8 @@ règlement d’exécution.
 une Partie contractante à envoyer une notification au déposant, au titulaire ou à une
 autre personne intéressée si aucune indication permettant de joindre ceux ci n’a été
 fournie à l’office.
-3. Sous réserve de l’art. 10.1), lorsqu’un office ne notifie pas au déposant, au titulaire ou à une autre personne intéressée l’inobservation de conditions énoncées dans le
-présent traité ou dans son règlement d’exécution, cette absence de notification ne
+3. Sous réserve de l’art. 10.1), lorsqu’un office ne notifie pas au déposant, au titulaire ou à une autre personne intéressée l’inobservation de conditions énoncées dans
+le présent traité ou dans son règlement d’exécution, cette absence de notification ne
 libère pas le déposant, le titulaire ou l’autre personne intéressée de l’obligation de
 remplir ces conditions.
 Art. 10
@@ -518,6 +522,12 @@ Sursis en matière de délais
 le règlement d’exécution, d’un délai fixé par l’office pour l’accomplissement d’un
 acte dans une procédure devant lui à l’égard d’une demande ou d’un brevet, si une
 requête à cet effet est présentée à l’office conformément aux conditions prescrites
+9
+
+0.232.141.2
+
+Propriété industrielle
+
 dans le règlement d’exécution, et si cette requête est présentée, au choix de la Partie
 contractante:
 i)
@@ -527,11 +537,6 @@ avant l’expiration du délai considéré; ou
 ii)
 
 après l’expiration du délai considéré et dans le délai prescrit dans le règlement d’exécution.
-9
-
-0.232.141.2
-
-Propriété industrielle
 
 2. Lorsqu’un déposant ou un titulaire n’a pas observé un délai fixé par l’office
 d’une Partie contractante pour l’accomplissement d’un acte dans une procédure
@@ -564,15 +569,18 @@ soit donnée au déposant ou au titulaire la possibilité de présenter dans un 
 raisonnable des observations sur le refus envisagé.
 Art. 12
 
-Rétablissement des droits après que l’office a constaté
-que toute la diligence requise a été exercée ou que l’inobservation
-n’était pas intentionnelle
+Rétablissement des droits après que l’office a constaté que toute
+la diligence requise a été exercée ou que l’inobservation n’était
+pas intentionnelle
 
 1. Une Partie contractante doit prévoir que, lorsqu’un déposant ou un titulaire n’a
 pas observé un délai fixé pour l’accomplissement d’un acte dans une procédure
 devant l’office, et que cette inobservation a pour conséquence directe la perte des
 droits relatifs à la demande ou au brevet, l’office rétablit les droits du déposant ou du
 titulaire à l’égard de la demande ou du brevet, si:
+
+10
+
 i)
 
 une requête à cet effet lui est présentée conformément aux conditions prescrites dans le règlement d’exécution;
@@ -583,16 +591,13 @@ la requête est présentée, et toutes les conditions à l’égard desquelles l
 fixé pour l’accomplissement de l’acte en question s’applique sont remplies,
 dans le délai prescrit dans le règlement d’exécution;
 
-iii) la requête expose les raisons pour lesquelles le délai fixé n’a pas été observé;
-et
-iv) l’office constate que l’inobservation du délai est intervenue bien que la diligence requise en l’espèce ait été exercée ou, au choix de la Partie contractante, que le retard n’était pas intentionnel.
-
-10
-
 Droit des brevets. Tr.
 
 0.232.141.2
 
+iii) la requête expose les raisons pour lesquelles le délai fixé n’a pas été observé;
+et
+iv) l’office constate que l’inobservation du délai est intervenue bien que la diligence requise en l’espèce ait été exercée ou, au choix de la Partie contractante, que le retard n’était pas intentionnel.
 2. Aucune Partie contractante n’est tenue de prévoir le rétablissement des droits en
 vertu de l’al. 1) dans le cas des exceptions prescrites dans le règlement d’exécution.
 3. Une Partie contractante peut exiger qu’une taxe soit payée au titre de la requête
@@ -640,10 +645,6 @@ iii) la requête expose les raisons pour lesquelles le délai de priorité n’a
 observé; et
 iv) l’office constate que la demande ultérieure n’a pas été déposée dans le délai
 de priorité bien que la diligence requise en l’espèce ait été exercée ou, au
-choix de la Partie contractante, que l’inobservation du délai n’était pas intentionnelle.
-3. Une Partie contractante doit prévoir que, lorsqu’une copie d’une demande antérieure exigée en vertu de l’art. 6.5) n’est pas remise à l’office dans le délai prescrit
-dans le règlement d’exécution en application de l’art. 6, l’office rétablit le droit de
-priorité, si:
 
 11
 
@@ -651,6 +652,10 @@ priorité, si:
 
 Propriété industrielle
 
+choix de la Partie contractante, que l’inobservation du délai n’était pas intentionnelle.
+3. Une Partie contractante doit prévoir que, lorsqu’une copie d’une demande antérieure exigée en vertu de l’art. 6.5) n’est pas remise à l’office dans le délai prescrit
+dans le règlement d’exécution en application de l’art. 6, l’office rétablit le droit de
+priorité, si:
 i)
 
 une requête à cet effet lui est présentée conformément aux conditions prescrites dans le règlement d’exécution;
@@ -689,14 +694,19 @@ iii) aux conditions, questions ou procédures d’ordre administratif.
 b)
 
 Le règlement d’exécution contient aussi des règles concernant les conditions
-de forme qu’une Partie contractante est autorisée à appliquer en ce qui
-concerne les requêtes:
+de forme qu’une Partie contractante est autorisée à appliquer en ce qui concerne les requêtes:
 i) en inscription d’un changement de nom ou d’adresse;
 ii) en inscription d’un changement de déposant ou de titulaire;
 iii) en inscription d’une licence ou d’une sûreté réelle;
 iv) en rectification d’une erreur.
 
+12
+
+Droit des brevets. Tr.
+
 c)
+
+0.232.141.2
 
 Le règlement d’exécution prévoit en outre l’établissement par l’Assemblée,
 avec l’aide du Bureau international, de formulaires internationaux types et
@@ -706,13 +716,7 @@ d’un formulaire de requête aux fins de l’art. 6.2)b).
 trois quarts des votes exprimés.
 3. a)
 
-12
-
 Le règlement d’exécution peut indiquer les règles qui ne peuvent être modifiées qu’à l’unanimité.
-
-Droit des brevets. Tr.
-
-0.232.141.2
 
 b)
 
@@ -721,8 +725,7 @@ de supprimer des règles visées au sous-al. a) doit être adoptée à l’unani
 
 c)
 
-Pour déterminer s’il y a unanimité, seuls les votes exprimés sont pris en
-considération. L’abstention n’est pas considérée comme un vote.
+Pour déterminer s’il y a unanimité, seuls les votes exprimés sont pris en considération. L’abstention n’est pas considérée comme un vote.
 
 4. En cas de divergence entre les dispositions du présent traité et celles du règlement d’exécution, ce sont les dispositions du traité qui priment.
 Art. 15
@@ -756,9 +759,15 @@ d’un Etat partie audit traité, ou à l’égard de l’office d’un tel Etat
 agissant pour un tel Etat, tant qu’elle reste incompatible avec la législation nationale
 appliquée par cet Etat ou cet office n’est pas applicable aux fins du présent traité et
 de son règlement d’exécution.
+
+13
+
+0.232.141.2
 Art. 17
 1. a)
 b)
+
+Propriété industrielle
 
 Assemblée
 Les Parties contractantes ont une Assemblée.
@@ -778,12 +787,6 @@ ii)
 types et le formulaire de requête visé à l’art. 14.1)c);
 
 iii) modifie le règlement d’exécution;
-13
-
-0.232.141.2
-
-Propriété industrielle
-
 iv) fixe les conditions concernant la date à partir de laquelle chaque formulaire
 international type et le formulaire de requête visé au point ii), pourront être
 utilisés et la date de prise d’effet de chaque modification visée au point iii);
@@ -813,21 +816,25 @@ deviennent exécutoires, pourvu qu’en même temps la majorité nécessaire
 reste acquise.
 
 4. a)
-
-L’Assemblée s’efforce de prendre ses décisions par consensus.
-
 b)
 
+14
+
+L’Assemblée s’efforce de prendre ses décisions par consensus.
 Lorsqu’il n’est pas possible d’arriver à une décision par consensus, la décision sur la question à l’examen est mise aux voix. Dans ce cas:
 i) chaque Partie contractante qui est un Etat dispose d’une voix et vote
 uniquement en son propre nom; et
 ii) toute Partie contractante qui est une organisation intergouvernementale
 peut participer au vote à la place de ses Etats membres, avec un nombre
+
+Droit des brevets. Tr.
+
+0.232.141.2
+
 de voix égal au nombre de ses Etats membres qui sont parties au présent traité. Aucune organisation intergouvernementale ne participe au
 vote si l’un de ses Etats membres exerce son droit de vote et inversement. En outre, aucune organisation intergouvernementale ne participe
 au vote si l’un de ses Etats membres qui est partie au présent traité est
 membre d’une autre organisation intergouvernementale et si cette dernière participe au vote.
-
 5. a)
 
 Sous réserve des art. 14.2) et 3), 16.1) et 19.3), les décisions de l’Assemblée
@@ -837,12 +844,6 @@ b)
 
 Pour déterminer si la majorité requise est atteinte, seuls les votes exprimés
 sont pris en considération. L’abstention n’est pas considérée comme un vote.
-
-14
-
-Droit des brevets. Tr.
-
-0.232.141.2
 
 6. L’Assemblée se réunit en session ordinaire une fois tous les deux ans sur convocation du Directeur général.
 7. L’Assemblée établit son propre règlement intérieur, y compris en ce qui concerne
@@ -884,8 +885,7 @@ b)
 
 Le Bureau international peut consulter des Etats membres de l’Organisation,
 des organisations intergouvernementales ainsi que des organisations non
-gouvernementales internationales et nationales sur la préparation de ces
-conférences.
+gouvernementales internationales et nationales sur la préparation de ces conférences.
 
 c)
 
@@ -894,7 +894,13 @@ prennent part, sans droit de vote, aux délibérations des conférences de révi
 
 5. Le Bureau international exécute toutes les autres tâches qui lui sont assignées en
 relation avec le présent traité.
+
+15
+
+0.232.141.2
 Art. 19
+
+Propriété industrielle
 
 Révisions
 
@@ -907,15 +913,9 @@ l’Assemblée conformément aux dispositions de l’al. 3).
 
 Des propositions de modification de l’art. 17.2) et 6) par l’Assemblée peuvent être présentées par toute Partie contractante ou par le Directeur général.
 Ces propositions sont communiquées par le Directeur général aux Parties
-
-15
-
-0.232.141.2
-
-Propriété industrielle
-
 contractantes six mois au moins avant d’être soumises à l’examen de
 l’Assemblée.
+
 b)
 
 L’adoption de toute modification des dispositions visées au sous-al. a) requiert les trois quarts des votes exprimés.
@@ -924,7 +924,8 @@ c)
 
 Toute modification des dispositions visées au sous-al. a) entre en vigueur un
 mois après que le Directeur général a reçu, de la part des trois quarts des
-Parties contractantes qui étaient membres de l’Assemblée au moment où celle-ci a adopté la modification, des notifications écrites faisant état de
+Parties contractantes qui étaient membres de l’Assemblée au moment où
+celle-ci a adopté la modification, des notifications écrites faisant état de
 l’acceptation de cette modification conformément à leurs règles constitutionnelles respectives. Toute modification desdites dispositions ainsi acceptée lie toutes les Parties contractantes qui sont liées par le présent traité au
 moment où la modification entre en vigueur et les Etats ou organisations intergouvernementales qui le deviennent à une date ultérieure.
 
@@ -953,17 +954,19 @@ chargé un office régional de cette tâche.
 
 Sous réserve de l’al. 3), toute déclaration de ce type doit être faite au moment du
 dépôt de l’instrument de ratification ou d’adhésion.
+
+16
+
+Droit des brevets. Tr.
+
+0.232.141.2
+
 3. L'Organisation européenne des brevets, l’Organisation eurasienne des brevets et
 l’Organisation régionale africaine de la propriété industrielle, ayant fait la déclaration visée à l’al. 2)i) ou ii) lors de la conférence diplomatique qui a adopté le présent
 traité, peuvent devenir parties au présent traité en tant qu’organisations intergouvernementales, si elles déclarent, au moment du dépôt de leur instrument de ratification
 d’adhésion, qu’elles ont été dûment autorisées, conformément à leurs procédures
 internes, à devenir parties au présent traité.
 4. Tout Etat ou organisation intergouvernementale remplissant les conditions prévues à l’al. 1), 2) ou 3) peut déposer:
-
-16
-
-Droit des brevets. Tr.
-
 i)
 
 un instrument de ratification s’il a signé le présent traité; ou
@@ -973,8 +976,6 @@ ii)
 un instrument d’adhésion s’il n’a pas signé le présent traité.
 
 Art. 21
-
-0.232.141.2
 
 Entrée en vigueur; date de prise d’effet des ratifications
 et des adhésions
@@ -1006,7 +1007,13 @@ prévues pour devenir partie au présent traité, à l’expiration d’un déla
 trois mois suivant le dépôt de son instrument de ratification ou d’adhésion
 ou à partir d’une date ultérieure indiquée dans cet instrument mais pas plus
 de six mois après la date de ce dépôt.
+
+17
+
+0.232.141.2
 Art. 22
+
+Propriété industrielle
 
 Application du traité aux demandes en instance et aux brevets
 en vigueur
@@ -1019,13 +1026,7 @@ date à laquelle elle devient liée par le présent traité en vertu de l’art.
 traité et de son règlement d’exécution à une démarche s’inscrivant dans une procédure relative à une demande ou à un brevet visé à l’al. 1), si cette démarche a été
 engagée avant la date à laquelle la Partie contractante en question devient liée par le
 présent traité en vertu de l’art. 21.
-
-17
-
-0.232.141.2
 Art. 23
-
-Propriété industrielle
 
 Réserves
 
@@ -1060,6 +1061,12 @@ l’exclusion de tout autre.
 Aux fins du présent alinéa, on entend par «partie intéressée» tout Etat qui est partie
 au traité, ou qui remplit les conditions pour devenir partie au traité en vertu de
 l’art. 20.1), dont la langue officielle ou l’une des langues officielles est en cause,
+18
+
+Droit des brevets. Tr.
+
+0.232.141.2
+
 ainsi que l’Organisation européenne des brevets, l’Organisation eurasienne des
 brevets, l’Organisation régionale africaine de la propriété industrielle et toute autre
 organisation intergouvernementale qui est partie ou peut devenir partie au traité, si
@@ -1071,13 +1078,6 @@ Signature du traité
 Le présent traité reste ouvert à la signature au siège de l’Organisation pendant un an
 après son adoption et peut être signé par tout Etat remplissant les conditions pour
 devenir partie au traité en vertu de l’art. 20.1) et par l’Organisation européenne des
-
-18
-
-Droit des brevets. Tr.
-
-0.232.141.2
-
 brevets, l’Organisation eurasienne des brevets et l’Organisation régionale africaine
 de la propriété industrielle.
 Art. 27
@@ -1095,7 +1095,7 @@ l’Organisation des Nations Unies.
 
 Propriété industrielle
 
-Champ d’application le 27 juin 20135
+Champ d’application le 1er mars 20165
 Etats parties
 
 Ratification
@@ -1103,12 +1103,15 @@ Adhésion (A)
 
 Albanie
 Arabie Saoudite
+Arménie
 Australie
 Bahreïn
 Bosnie et Herzégovine
 Croatie
 Danemark
+Espagne
 Estonie
+Etats-Unis
 Finlande
 France
 Hongrie
@@ -1137,17 +1140,18 @@ Serbie
 Slovaquie
 Slovénie
 Suède
-Suisse
-Ukraine
 
 17 février
 3 mai
+17 juin
 16 décembre
 15 septembre
 9 février
 20 décembre
 16 mars
+6 août
 14 avril
+18 septembre
 6 décembre
 5 octobre
 12 décembre
@@ -1168,12 +1172,15 @@ Ukraine
 
 2010
 2013 A
+2013
 2008 A
 2005 A
 2012 A
 2004
 2004
+2014
 2003
+2013
 2005 A
 2009
 2007
@@ -1194,12 +1201,15 @@ Ukraine
 
 17 mai
 3 août
+17 septembre
 16 mars
 15 décembre
 9 mai
 28 avril
 28 avril
+6 novembre
 28 avril
+18 décembre
 6 mars
 5 janvier
 12 mars
@@ -1220,12 +1230,15 @@ Ukraine
 
 2010
 2013
+2013
 2009
 2005
 2012
 2005
 2005
+2013
 2005
+2013
 2006
 2010
 2008
@@ -1254,8 +1267,6 @@ Ukraine
 16 juillet
 8 mai
 27 septembre
-31 mars
-31 mars
 
 2010
 2010
@@ -1267,8 +1278,6 @@ Ukraine
 2002 A
 2002
 2007
-2008
-2003 A
 
 27 décembre
 27 décembre
@@ -1280,8 +1289,6 @@ Ukraine
 28 avril
 28 avril
 27 décembre
-1er juillet
-28 avril
 
 2010
 2010
@@ -1293,8 +1300,6 @@ Ukraine
 2005
 2005
 2007
-2008
-2005
 
 5
 
@@ -1302,5 +1307,40 @@ Ukraine
 
 Entrée en vigueur
 
-RO 2008 2700, 2010 1521, 2012 99, 2013 2293. Une version du champ d’application
-mise à jour est publiée sur le site web du DFAE (www.dfae.admin.ch/traites).
+RO 2008 2700, 2010 1521, 2012 99, 2013 2293, 2016 775.
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(www.dfae.admin.ch/traites).
+
+0.232.141.2
+
+Droit des brevets. Tr.
+
+Etats parties
+
+Ratification
+Adhésion (A)
+
+Suisse
+Ukraine
+
+31 mars
+31 mars
+
+Entrée en vigueur
+
+2008
+2003 A
+
+1er juillet
+28 avril
+
+2008
+2005
+
+21
+
+0.232.141.2
+
+22
+
+Propriété industrielle
