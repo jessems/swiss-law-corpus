@@ -4,8 +4,8 @@ sr: "412.106.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/600"
 title: "Verordnung vom 14. September 2005 über das Eidgenössische Hochschulinstitut für Berufsbildung (EHB-Verordnung)"
 lang: "en"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/600/20130101/en/pdf-a/fedlex-data-admin-ch-eli-cc-2005-600-20130101-en-pdf-a.pdf"
+version: "2016-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/600/20160301/en/pdf-a/fedlex-data-admin-ch-eli-cc-2005-600-20160301-en-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,16 +17,14 @@ Ordinance
 on the Swiss Federal Institute
 for Vocational Education and Training
 (SFIVET Ordinance)
-of 14 September 2005 (Status as of 1 January 2013)
-
-Please note: this translation does not yet include the amendments of 01.03.2016
+of 14 September 2005 (Status as of 1 March 2016)
 
 The Swiss Federal Council,
 on the basis of Article 48 paragraph 4 of the Vocational and Professional Education
 and Training Act of 13 December 20021 (VPETA),
 ordains:
 
-Chapter 1:
+Chapter 1
 
 General Provisions
 
@@ -36,17 +34,15 @@ Subject matter
 
 This Ordinance regulates the activities, structure and funding of the Swiss Federal
 Institute for Vocational Education and Training (SFIVET).
-Art. 2
+Art. 22
 
-Legal form
+SFIVET
 
-1 SFIVET is a public institution with its own legal personality and registered office
-
-in Bern.
-2 SFIVET is free to structure and manage itself as it sees fit and shall maintain its
-
-own accounting records.
-3 SFIVET shall be run according to business management principles.
+1 SFIVET is a public-law entity with its own legal personality.
+2 It is self-organising, unless otherwise specified in this Ordinance.
+3 It keeps its own accounting records.
+4 It is managed according to business principles.
+5 Its headquarters are in Bern and it is entered in the commercial register.
 
 Art. 3
 
@@ -55,11 +51,14 @@ Remit and general conditions
 1 SFIVET is the federal competence centre for teaching and research in vocational
 
 pedagogy, upper-secondary level vocational education and training (VET) and
-tertiary-level professional education and training (PET) as well as career development.
+tertiary-level professional education as well as the development of occupations.
 
 AS 2005 4607
 1
 SR 412.10
+2
+Amended by No I of the Ordinance of 27 Jan. 2016, in force since 1 March 2016
+(AS 2016 575).
 
 1
 
@@ -76,24 +75,10 @@ Art. 4
 Co-operation
 
 SFIVET shall work with universities in Switzerland and abroad, with the State
-Secretariat for Education, Research and Innovation2 and with other agencies, institutions and organisations that are active in the field of VET and/or PET.
-Art. 5
+Secretariat for Education, Research and Innovation3 and with other agencies, institutions and organisations that are active in the field of VET and/or professional education.
+Art. 54
 
-Secondary commercial activities
-
-1 SFIVET may provide services to third parties in exchange for remuneration at
-
-market rates, provided that these services are closely related to its remit and do not
-have a negative impact on fulfilment of the same.
-2 Accounting records must be maintained in such a manner as to enable a clear
-
-itemisation of expenditure and income for each service. Commercial activities may
-not be cross-subsidised.
-3 When carrying out its commercial activities, SFIVET shall be subject to the same
-
-competition law provisions as private sector providers.
-
-Chapter 2:
+Chapter 2
 
 Programmes and Courses
 
@@ -103,20 +88,23 @@ Degree programmes
 
 1 SFIVET shall offer degree programmes to students who have already obtained a
 
-tertiary-level type A qualification or who have already obtained a tertiary-level type
-B qualification upon completion of professional education and training described in
-Chapter 3 VPETA.
-2 Degree programmes shall comprise 60 ECTS credits based on the Bologna Guide-
+tertiary-level higher education qualification or a tertiary-level professional qualification within the meaning of Chapter 3 VPETA.
+2 A degree programme covers 1,800 study hours, which corresponds to 60 ECTS
 
-lines of 4 December 20033. Degrees awarded on completion of a SFIVET degree
-programme shall confer the following protected titles:
+credits under Article 2 of the Bologna Guidelines for UAS and UTEs of 28 May
+20155.6
+3 Depending on the degree programme completed, the awarded qualification authorises the holder to use the following title:
 a.
 
-SFIVET degree in VET school teaching;
+Certified vocational school teacher;
 
 b.
 
-SFIVET degree in PET college teaching.
+Certified vocational school teacher for FVB preparatory courses;
+
+c.
+
+Certified teacher at professional education institutions.7
 
 Art. 7
 
@@ -127,22 +115,33 @@ Master of Science programme
 already obtained a tertiary-level type A qualification.
 2 MSc programmes shall comprise 90–120 ECTS credits based on the Bologna
 
-Guidelines of 4 December 20034. Degrees awarded on completion of the MSc
-2
+Guidelines of 4 December 20038. Degrees awarded on completion of the MSc
+3
+4
+5
+6
+7
 3
 
 2
 
 The name of this administrative unit was amended in application of Art. 16 para. 3 of the
-Publications Ordinance of 17 Nov. 2004 (SR 170.512.1) on 1 Jan. 2013.
+Publications Ordinance of 17 Nov. 2004 (AS 2004 4937) on 1 Jan. 2013.
+Repealed by No I of the Ordinance of 27 Jan. 2016, with effect from 1 March 2016
+(AS 2016 575).
+SR 414.205.4
+Amended by No I of the Ordinance of 27 Jan. 2016, in force since 1 March 2016
+(AS 2016 575).
+Inserted by No I of the Ordinance of 27 Jan. 2016, in force since 1 March 2016
+(AS 2016 575).
 SR 414.205.1
 
 SFIVET Ordinance
 
 412.106.1
 
-programme shall confer the following protected title: “Master of Science in Vocational Education and Training”.
-3 SFIVET shall ensure that the MSc programme is accredited.
+programme shall confer the following protected title: «Master of Science in Vocational Education and Training».
+3 …9
 
 Art. 8
 
@@ -157,58 +156,49 @@ Regulations on programmes and courses
 The SFIVET Board shall decide on matters relating to programmes and courses,
 performance assessments and examinations.
 
-Chapter 3:
-
-Structure
-
-Art. 10
-
+Chapter 310 Organisation
+Section 1
 Bodies
-
-1 SFIVET5 shall have the following bodies:
-
+Art. 10
+SFIVET bodies comprise:
 a.
 
 the SFIVET Board;
 
 b.
 
-the Director;
+the SFIVET Executive Committee;
 
 c.
 
-the Auditor.
+the statutory auditors.
 
-2 The electoral authorities may dissolve a body or remove individual members at any
-
-time for good cause. 6
-Art. 117
+Section 2
 
 SFIVET Board
 
-1 The SFIVET Board shall comprise nine members with specialised expertise.
-2 The Federal Council shall elect these members for a four-year term. Members may
-be re-elected.
-3 The Federal Council shall appoint both the Chairperson and Vice Chairperson.
-4 The SFIVET Board shall safeguard SFIVET interests. If a member of the SFIVET
+Art. 11
 
-Board or someone close to a member of the SFIVET board has a personal interest in
-a given decision, then that member must not take part in the decision. Lasting conflicts of interest shall require the member to resign.
-3
-5
+Status, selection, withdrawal and contractual conditions
 
-6
-7
+1 The SFIVET Board is the highest management body.
+2 The SFIVET Board comprises seven to nine members with specialised expertise.
+3 The Federal Council appoints the members for a term of office not exceeding four
 
-SR 414.205.1
-Term according to No II 6 of the Ordinance of 21 May 2008 on amendments to federal
-legislation following the change from defined benefits to defined contributions in the
-Federal Pension Fund (PUBLICA), in force since 1 July 2008 (AS 2008 2181). This
-change applies throughout the entire Ordinance.
-Amended by No I of the Ordinance of 11 November 2009, in force since 1. Jan. 2010
-(AS 2009 5933).
-Amended by No I of the Ordinance of 11 November 2009, in force since 1 January 2010
-(AS 2009 5933).
+years. Members may remain in office for a total of twelve years. Each term of office
+expires at the end of the corresponding calendar year.
+4 The Federal Council appoints the Chairperson.
+5 When appointing members, the SFIVET Board decides on remuneration and other
+
+contractual conditions. Contracts signed with SFIVET are governed by public-law;
+
+9
+10
+
+Repealed by No I of the Ordinance of 27 Jan. 2016, with effect from 1 March 2016
+(AS 2016 575).
+Amended by No I of the Ordinance of 27 Jan. 2016, in force since 1 March 2016
+(AS 2016 575).
 
 3
 
@@ -216,260 +206,460 @@ Amended by No I of the Ordinance of 11 November 2009, in force since 1 January 2
 
 Specialised Training
 
-5 When appointing SFIVET members, the Federal Council shall indicate the basic
+the provisions of the Swiss Code of Obligations11 apply by analogy in a subsidiary
+capacity.
+6 The SFIVET Board may dismiss members at any time for good cause.
 
-remuneration, daily allowances and expenses.
-6 The SFIVET Board shall:
+Art. 11a
 
-a.
+Obligations
 
-determine SFIVET’s strategy in accordance with Federal Council directives;
+1 SFIVET Board members perform their tasks with due care and act in good faith to
 
-b.
+safeguard SFIVET interests.
+2 SFIVET Board members are required to maintain professional secrecy for the
 
-represent SFIVET in its dealings with the Federal Department of Economic
-Affairs, Education and Research (EAER)8 and other federal authorities;
+entire duration of their term of office as well as after their term has expired.
+Art. 11b
 
-c.
+Vested interests
 
-prepare strategic goals, draft a report on progress made towards achievement
-of strategic goals and prepare the Annual Accounts;
+1 Any person seeking to become a member of the SFIVET Board must disclose his
 
-d.
+or her vested interests to the Federal Council.
+2 SFIVET
 
-draft the Annual Accounts and Annual Report to be published once they
-have been approved by the Federal Council;
+Board members must immediately notify the SFIVET Board of any
+changes in their vested interests.
 
-e.
+3 The SFIVET Board shall take the necessary precautions to safeguard SFIVET’s
 
-establish the rules of internal procedure;
+interests and avoid conflicts of interest. Notifications received under paragraph 2
+above shall be mentioned in the annual report.
+4 If a given vested interest is incompatible with SFIVET Board membership and the
 
-f.
+member does not give up this vested interest, the Federal Department of Economic
+Affairs, Education and Research (EAER) shall request the dismissal of the member
+concerned.
+Art. 11c
 
-establish organisational rules on how SFIVET is to be structured as well as
-on the composition and remit of SFIVET management;
+Tasks
 
-g.
+1 The SFIVET Board has the following tasks:
 
-issue implementing provisions on accounting, which shall be subject to approval by the Federal Council;
-
-h.
-
-appoint the Director, subject to Federal Council approval;
-
-i.
-
-appoint remaining members of SFIVET management at the request of the
-Director;
-
-j.
-
-carry out other tasks in accordance with the rules of internal procedure.
-
-7 In addition, the SFIVET Board shall carry out the tasks described in Articles 9, 15,
-
-16, 21, 26, 33 and 34.
-Art. 12
-
-Director
-
-1 The Director shall report directly to the SFIVET Board and shall attend SFIVET
-
-Board meetings in an advisory capacity.
-1bis The Director shall safeguard SFIVET interests. If the Director or someone close
-
-to the Director has a personal interest in a given decision, then the Director must not
-take part in that decision.9
-2 The Director shall:
-
-a.
-
-organise and run SFIVET;
-
-b.
-
-hire employees, other than in cases falling under SFIVET Board responsibility.
-
-3 The Director shall be responsible for carrying out all tasks that have not been
-
-assigned to another body.
-8
-
-9
+11
 
 4
 
-The name of this administrative unit was amended in application of Art. 16 para. 3 of the
-Publications Ordinance of 17 Nov. 2004 (SR 170.512.1) on 1 Jan. 2013. The amendment
-has been made throughout the text.
-Inserted by No I of the Ordinance of 11 November 2009, in force since 1 January 2010
-(AS 2009 5933).
-
-SFIVET Ordinance
-
-Art. 1310
-
-412.106.1
-
-Auditor
-
-1 The Federal Council shall appoint the Auditor. The Federal Council may also
-
-remove the Auditor.
-2 The Auditor shall submit a report to the SFIVET Board and the Federal Council on
-
-the outcome of the auditing procedure
-3 The Federal Council may obtain clarifications from the Auditor regarding certain
-
-matters.
-4 Generally speaking, the following rules apply:
-
 a.
 
-in relation to the Auditor's duties and independence: the provisions of the
-Swiss Code of Obligations relating specifically to the normal auditing of
-companies limited by shares shall apply by analogy;
+The SFIVET Board implements the strategic objectives of the Federal
+Council and submits an annual progress report.
 
 b.
 
-in relation to the requirements to be fulfilled by the Auditor: the provisions
-of the Swiss Code of Obligations relating specifically to public limited companies shall apply by analogy.
-
-Chapter 4:
-Section 1:
-
-SFIVET Members and Responsibilities
-General Provisions
-
-Art. 14
-
-SFIVET member categories
-
-SFIVET member categories shall include the following:
-a.
-
-SFIVET management team;
-
-b.
-
-full-time teaching staff;
+The SFIVET Board issues its Organisational Rules and Rules of Procedure.
 
 c.
 
-part-time teaching staff;
+The SFIVET Board issues its Personnel Regulations following consultation
+with social partners as well as its Fees Regulation and submits these to the
+Federal Council for approval.
 
 d.
 
-research staff;
+The SFIVET Board shall represent SFIVET in its dealings with the EAER,
+the cantons and professional organisations.
 
 e.
 
-administrative and technical staff;
+The SFIVET Board may relieve members of the SFIVET Board, the
+SFIVET Executive Committee, personnel and mandated third parties of their
+professional secrecy obligations.
 
 f.
 
-students.
+The SFIVET Board manages the personnel information system.
 
-Art. 15
+SR 220
 
-SFIVET Assembly
+SFIVET Ordinance
 
-1 The SFIVET Assembly shall comprise a proportionate balance of representatives
+412.106.1
 
-of the aforementioned SFIVET member categories. Each member category shall
-elect its representatives. When doing so, there should be a proportionate representation of language regions and genders.
-2 The SFIVET Board shall consult the SFIVET Assembly before making any deci-
+g.
 
-sions that have a bearing on general SFIVET interests.
+The SFIVET Board shall sign an affiliation contract with the Federal Pension Fund (PUBLICA) and submit this contract to the Federal Council for
+approval.
 
-10
+h.
 
-Amended by No I of the Ordinance of 11 November 2009, in force since 1 January 2010
-(AS 2009 5933).
+The SFIVET Board shall decide on the composition, election procedure and
+structure of the joint body governing the pension fund.
+
+i.
+
+The SFIVET Board shall decide on the establishment, modification and termination of the employment contract signed with the head of the SFIVET
+Executive Committee; the establishment and termination of this employment
+contract requires approval by the Federal Council.
+
+j.
+
+The SFIVET Board shall decide, at the request of the head of the SFIVET
+Executive Committee, on the establishment, modification and termination of
+the employment contracts of other members of the SFIVET Executive
+Committee.
+
+k.
+
+The SFIVET Board shall vote on the SFIVET Executive Committee Director’s choice of Deputy Director.
+
+l.
+
+The SFIVET Board shall decide on the establishment, modification and termination of employment contract signed with members of the SFIVET
+Board secretariat.
+
+m. The SFIVET Board supervises the SFIVET Executive Committee.
+n.
+
+The SFIVET Board shall take steps to ensure that SFIVET has a suitable internal control system and risk management procedures.
+
+o.
+
+The SFIVET Board shall decide how best to use reserves in accordance with
+Federal Council directives.
+
+p.
+
+The SFIVET Board shall adopt the budget and submit its funding request by
+virtue of Article 24 paragraph 1 and Article 29 paragraph 1 letter a together
+with the Federal Council Dispatch on Education, Research and Innovation.
+
+q.
+
+The SFIVET Board shall prepare and adopt an annual report; it shall submit
+the revised annual report to the Federal Council for approval; at the same
+time, it shall ask the Federal Council to decide how any surplus funding
+shall be used; it shall publish this annual report after approval.
+
+r.
+
+The SFIVET Board shall prepare and sign a social plan with social partners
+under Article 31 paragraph 4 of the Federal Act of 24 March 200012 on the
+Personnel of the Swiss Confederation (FPA).
+
+s.
+
+The SFIVET Board shall perform other tasks pursuant to Articles 8, 9, 15b,
+16a and 34.
+
+2 In the Organisational Rules, the SFIVET Board may delegate the tasks of the
+
+SFIVET Executive Committee set out under Article 12a letters c, d, f, and g to the
+Director. The SFIVET Board may delegate other tasks of the SFIVET Executive
+Committee to the Director if this is necessary to establish SFIVET within the Swiss
+higher education sector.
+12
+
+SR 172.220.1
 
 5
 
 412.106.1
-Art. 16
 
 Specialised Training
 
-Employment contracts
+Section 3
 
-1 SFIVET employment contracts are governed by:
+SFIVET Executive Committee
 
+Art. 12
+
+Status, composition and chairmanship
+
+1 The SFIVET Executive Committee is the operative body.
+2 The SFIVET Executive Committee comprises the Director and national heads of
+
+the SFIVET Divisions.
+3 The Director shall chair the SFIVET Executive Committee and manage SFIVET.
+
+Art. 12a
+
+Tasks
+
+The SFIVET Executive Committee has the following tasks:
 a.
 
-the Federal Personnel Act of 24 March 200011 and
+It handles daily affairs.
 
 b.
 
-the implementing provisions of the Federal Personnel Act, unless otherwise
-established in this Ordinance and in SFIVET Board policies under paragraph
-2 below.
+It coordinates SFIVET activities and services in accordance with VPETA,
+the Strategy of the Federal Council for SFIVET and the instructions of the
+SFIVET Board.
 
-2 If necessary, the SFIVET Board shall issue additional implementing provisions,
+c.
 
-subject to Federal Council approval, concerning employment contracts governed by
-the Federal Personnel Act and the present Ordinance.
-3 Article 2 of the Federal Personnel Ordinance of 3 July 200112 establishes the
+It issues orders based on the Organisational Rules of the SFIVET Board.
 
-SFIVET Board as the authoritative body. It shall also be responsible for making pay
-scale-related decisions for each job position in accordance with Articles 52–54 of
-the Federal Personnel Ordinance as well as decisions regarding reimbursement of
-costs under the terms of Article 72 of the Federal Personnel Ordinance.
-4 Unless otherwise agreed, part-time teaching staff employment shall be formalised
+d.
 
-in an employment contract.
+It prepares the documents needed for SFIVET Board decisions.
+
+e.
+
+It reports to the SFIVET Board at regular intervals and in special circumstances without delay.
+
+f.
+
+It represents SFIVET in dealings with the outside world; the area of responsibility of the SFIVET Board set out in Article 11c paragraph 1 letter d shall
+remain reserved.
+
+g.
+
+It decides on the establishment, modification and termination of employment
+contracts signed with SFIVET personnel; the area of responsibility of the
+SFIVET Board set out in Article 11c paragraph 1 letters h-k shall remain reserved;
+
+h.
+
+It meets with social partners at least once per year; it consults social partners
+before making any decisions that may have an impact on human resources.
+
+i.
+
+It carries out all tasks that have not otherwise been assigned to other bodies.
+
+Section 4
+
+Statutory Auditors
+
+Art. 13
+1 The Federal Council shall appoint the statutory auditors.
+2 The statutory audit provisions set out in legislation on companies limited by shares
+
+apply analogously to the statutory auditors and audits.
+3 The statutory auditors shall review the annual accounts and the information con-
+
+tained in the status report on risk management and any contradictory information
+found in human resources reports.
+6
+
+SFIVET Ordinance
+
+412.106.1
+
+4 The statutory auditors shall submit a complete audit report to the SFIVET Board
+
+and the Federal Council.
+5 The Federal Council may request that the statutory auditors clarify certain matters.
+6 The Federal Council may dismiss the statutory auditors.
+
+Chapter 413 SFIVET Members
+Section 1
+Definition and Bodies
+Art. 14
+1 SFIVET members are:
+
+a.
+
+the members of the SFIVET Executive Committee;
+
+b.
+
+research staff;
+
+c.
+
+administrative and technical staff;
+
+d.
+
+students under Article 15c paragraph 1.
+
+2 The participation of SFIVET members in decision-making takes place in the em-
+
+ployee assembly and in regional student councils.
+
+Section 2
+
+Employee Assembly
+
+Art. 15
+
+Election
+
+1 The Employee Assembly comprises:
+
+a.
+
+one representative of the SFIVET Executive Committee;
+
+b.
+
+six representatives of research staff;
+
+c.
+
+two representative of administrative and technical staff.
+
+2 Each group elects its representative in accordance with paragraph 1.
+3 The groups together ensure that there is an adequate representation of linguistic
+
+regions and gender, job positions and gender.
+Art. 15a
+
+Organisational aspects
+
+1 The Employee Assembly shall hold a general meeting at least once a year.
+2 It establishes a personnel commission, which shall comprise five representatives of
+
+the Employee Assembly under Article 15 paragraph 1 letters b and c. The Employee
+Assembly shall ensure that there is an adequate representation of linguistic regions,
+job positions and gender within the personnel commission.
+13
+
+Amended by No I of the Ordinance of 27 Jan. 2016, in force since 1 March 2016
+(AS 2016 575).
+
+7
+
+412.106.1
+Art. 15b
+
+Specialised Training
+
+Right of consultation, prerogatives and obligations
+
+1 The Employee Assembly shall be consulted prior to important decisions of the
+
+SFIVET Executive Committee. It may also consulted prior to important decisions of
+the SFIVET Board.
+2 The Personnel Commission shall be consulted prior to important decisions of the
+
+SFIVET Board and the SFIVET Executive Committee that have an impact on personnel. For matters pertaining to personnel, the Personnel Commission is required to
+keep information strictly confidential.
+3 The Employee Assembly and the Personnel Commission shall submit their posi-
+
+tion papers in writing under paragraphs 1 and 2 within a period of two months.
+4 It may also submit position papers to the SFIVET Board or SFIVET Executive
+
+Committee on procedures, decisions or questions at any time if deemed important
+for SFIVET or have a bearing on personnel policy.
+
+Section 3
+
+Students and Student Councils
+
+Art. 15c
+1 SFIVET students are:
+
+a.
+
+Students enrolled in the MSc in VET programme;
+
+b.
+
+Students enrolled in degree programmes;
+
+c.
+
+Students enrolled in certification programmes;
+
+d.
+
+Students enrolled in CAS, DAS and MAS programmes.
+
+2 Each regional campus shall have one student council through which students may
+
+participate in co-decision-making processes.
+3 A student council shall comprise at least one delegate from each student group
+
+under paragraph 1. This person shall represent the student group on the regional
+campus. The person chosen may remain a member of the student council for no
+longer than two years after completion of studies.
+4 Each student group shall elect its delegates.
+5 The SFIVET Executive Committee shall consult student councils on matters of
+
+interest to students.
+
+8
+
+SFIVET Ordinance
+
+412.106.1
+
+Chapter 4a
+Employment Contracts, Occupational Pension,
+Intellectual property Rights14
+Art. 1615
+
+Federal Personnel Act
+
+1 The members of the SFIVET Executive Committee and other personnel are subject
+
+to the FPA16. SFIVET is the employer under Article 3 paragraph 2 FPA.
+2 The SFIVET Board decides in particular on salary and fringe benefits, working
+
+time and location as well as human resources development aspects in the Personnel
+Regulation.
+Art. 16a17
+
+Job positions and pay scales
+
+1 The SFIVET Board shall name the various job positions within SFIVET and
+
+decide pay scales within the framework of Article 36 of the Federal Ordinance of 3
+July 200118 on the Personnel of the Swiss Confederation (FPersO).
+2 It may delegate this responsibility for employees to the SFIVET Executive Com-
+
+mittee; responsibility for appointments and pay scales of the SFIVET Executive
+Committee and for professorships may not be delegated.
+3 The position of Director is set at pay scale 33 under Article 36 FPersO.
+
 Art. 17
 
 Mobility of research staff
 
 SFIVET shall encourage the mobility of research staff by means of suitable human
 resource and wage policies.
-Art. 1813
+Art. 1819
 
 Occupational pension plan
 
-SFIVET employees shall be registered with the Federal Pension Fund and insured
-under the terms of corresponding legislation. SFIVET shall act as the Employer
-under Article 3 letter c of the Federal Pension Fund Act of 23 June 200014.
-Art. 18a15
+1 Employees who have signed an employment contract with SFIVET are covered by
 
-Joint body of SFIVET employee pension fund
-
-1 The SFIVET Board shall decide the composition, voting procedures and structure
-
-of the joint body created for SFIVET’s employee pension fund. For collective employee pension funds for several affiliated employers, the employers themselves
-shall agree on the rules to be applied.
-2 Only individuals who have the necessary expertise and managerial skills may be
-
-appointed as members of the joint body. Where possible, membership of the joint
-body shall reflect gender and linguistic parity.
-11
-12
-13
+the PUBLICA occupational pension plan under the terms of Articles 32a–32m
+FPA20.
+2 SFIVET is the employer under Article 32b paragraph 2 FPA.
 
 14
 15
+16
+17
+18
+19
+20
 
-6
-
+Inserted by No I of the Ordinance of 27 Jan. 2016, in force since 1 March 2016
+(AS 2016 575).
+Amended by No I of the Ordinance of 27 Jan. 2016, in force since 1 March 2016
+(AS 2016 575).
 SR 172.220.1
+Inserted by No I of the Ordinance of 27 Jan. 2016, in force since 1 March 2016
+(AS 2016 575).
 SR 172.220.111.3
-Amended by No II 6 of the Ordinance of 21 May 2008 on amendments to federal legislation following the change from defined benefits to defined contributions in the Federal
-Pension Fund (PUBLICA), in force since 1 July 2008 (AS 2008 2181).
-SR 172.222.0
-Inserted by Annex No 4 of the Ordinance of 2 May 2007 on the joint bodies of employee
-pension funds established by PUBLICA (SR 172.220.141).
+Amended by No I of the Ordinance of 27 Jan. 2016, in force since 1 March 2016
+(AS 2016 575).
+SR 172.220.1
 
-SFIVET Ordinance
+9
 
 412.106.1
 
-3 PUBLICA’s Fund Commission shall decide the remuneration to be paid to mem-
+Specialised Training
 
-bers of the joint body.
+Art. 18a21
 Art. 19
 
 Intellectual property rights
@@ -487,187 +677,151 @@ holders for the transfer of rights falling under other copyright-related categor
 
 1 and 2 above shall be given an adequate share of profits derived from the use of
 such intellectual property.
+Art. 20–2322
 
-Section 2:
-
-Full-time Teaching Staff
-
-Art. 20
-
-Responsibilities of full-time teaching staff
-
-1 Full-time teaching staff shall train qualified and competent upper-secondary level
-
-VET professionals and tertiary-level PET professionals (VET/PET professionals).
-2 They shall develop their area of expertise through scientific research. They shall be
-
-responsible for disseminating and publishing research findings.
-Art. 21
-
-Activities outside SFIVET
-
-1 Full-time teaching staff may carry out other economic activities outside SFIVET in
-
-their own name, on their own behalf and under their own responsibility, namely as a
-specialist in their area of expertise.
-2 In order to carry out the activities referred to in paragraph 1, full-time teaching
-staff must first obtain prior approval from the SFIVET Board. Said approval shall be
-requested by the Director on their behalf and shall be granted if the activity in question does not run counter to SFIVET interests.
-3 If full-time teaching staff makes use of SFIVET resources such as personnel, IT
-
-equipment, library or secretariat to carry out their economic activities, they shall be
-required to pay SFIVET accordingly. The SFIVET Board shall establish the corresponding rules in this regard.
-Art. 22
-
-Prerequisites for employment
-
-1 In order to be hired as a member of the SFIVET’s full-time teaching staff, individ-
-
-uals must have obtained an undergraduate or graduate degree from a university and
-have vocational teaching skills.
-
-7
-
-412.106.1
-
-Specialised Training
-
-2 Individuals coming from other backgrounds may also be hired as full-time teaching
-
-staff, particularly individuals who have over five years of vocational teaching experience.
-
-Section 3:
-
-Research Staff
-
-Art. 23
-1 Research staff shall carry out research and development activities in support of
-
-full-time teaching staff activities. Research staff shall be involved in the provision of
-general services.
-2 They must have obtained a recognised university degree.
-
-Chapter 5:
+Chapter 5
 
 Safeguarding Federal Interests
 
-Art. 2416
+Art. 2423
 
 Supervision
 
 1 The Federal Council shall act as the supervisory body for SFIVET. SFIVET’s
 
-dealings with the Federal Council shall take place through the EAER.
+dealings with the Federal Council shall take place through the EAER24.
 2 The Federal Council’s supervisory and control activities shall include the follow-
 
 ing:
+
+21
+
+22
+23
+24
+
+10
+
 a.
 
-appointment of the members of the SFIVET Board and the SFIVET Board
-Chairperson;
+appointment and dismissal of SFIVET Board members and the SFIVET
+Board Chairperson;
 
 b.
 
-approval of the choice of Director;
+approval of the signature and termination of the employment contract of the
+SFIVET Director;
 
 c.
 
-appointment of the Auditor;
+appointment and dismissal of the Auditor;
 
 d.
 
-approval of the Annual Report and Annual Accounts;
+approval of the personnel regulation, the fees regulation and the affiliation
+contract with the Swiss federal pension fund PUBLICA;
 
 e.
 
-verification of achievement of strategic goals;
-
-f.
-
-exoneration of the SFIVET Board.
-
-Art. 2517
-
-Strategic goals
-
-1 The Federal Council shall set the SFIVET Board strategic performance and opera-
-
-tional goals that SFIVET must achieve while taking account of the general education
-policy conditions. For each strategic goal, the methods and criteria for monitoring
-progress shall also be established.
-3 The timeframe and content of strategic goals shall be based on Federal Administra-
-
-tion budgeting.
-16
-17
-
-8
-
+approval of the Annual Report and the decision on allocation of profits;
+Inserted by Annex No 4 of the Ordinance of 2 May 2007 on the Joint Committee of the
+Federal Pension Fund (AS 2007 2235). Repealed by No I of the Ordinance of 27 Jan.
+2016, with effect from 1 March 2016 (AS 2016 575).
+Repealed by No I of the Ordinance of 27 Jan. 2016, with effect from 1 March 2016
+(AS 2016 575).
 Amended by No I of the Ordinance of 11 November 2009, in force since 1 January 2010
 (AS 2009 5933).
-Amended by No I of the Ordinance of 11 November 2009, in force since 1 January 2010
-(AS 2009 5933).
+The name of this administrative unit was changed on 1 Jan. 2013 in application of Art. 16
+para. 3 of the Publications Ordinance of 17 Nov. 2004 (AS 2004 4937). The new name is
+used throughout the entire text.
 
 SFIVET Ordinance
 
-Art. 2618
-
 412.106.1
 
-Reports
+f.
 
-1 Within
+establishing strategic objectives and determining each year whether these
+objectives have been reached;
 
-the first six months following completion of the reporting year, the
-SFIVET Board shall provide the Federal Council with the following documents:
-a.
+g.
 
-an interim report on achievement of strategic goals;
+discharging the SFIVET Board.25
 
-b.
+3 It has the right to examine all SFIVET business records and request information
 
-the Annual Report;
+regarding business activities at all times.26
+Art. 2527
 
-c.
+Strategic objectives
 
-the Auditor’s Report;
+1 The Federal Council shall review SFIVET’s objectives and tasks to decide on the
 
-d.
+strategic objectives to be pursued over the next four-year period.
+2 The EAER shall consult SFIVET before submitting a proposal to the Federal
 
-a report by the Swiss Federal Audit Office, in the event that this body conducted an audit of SFIVET during the previous reporting year.
+Council.
+3 The Federal Council shall assess the content and timeframe of strategic objectives
 
-2 The content of the Annual Report shall be based on Art. 662–670 of the Swiss
+on the basis of available federal funding.
+Art. 2628
 
-Code of Obligations19 and the content of the Auditor’s Report shall be based on Art.
-728b of the Swiss Code of Obligations.
-3 In the final year of the budgetary period, the SFIVET Board shall provide the
+Annual Report
 
-Federal Council with a complete report on achievement of the strategic goals for the
-purpose of renewing these goals.
-4 The EAER shall provide the Federal Commission for Vocational and Professional
+1 The Annual Report shall contain the Annual Accounts and the Risk Management
 
-Education and Training (FC-VPET) with the aforementioned documents for information purposes. The FC-VPET shall then provide the Federal Council with a
-position paper.
+Report.
+2 The Annual Accounts (individual financial statement) shall be comprised of the
+
+Balance Sheet, the Income Statement and Annex.
+3 The Risk Management Report shall provide details concerning risk management
+
+and personnel development.
+Art. 26a29
+
+Federal Commission for Vocational and Professional Education and
+Training (EBBK)
+
+1 The EAER may provide the documents used to prepare SFIVET’s strategic objec-
+
+tives and SFIVET’s Annual Report to the Federal Commission for Vocational and
+Professional Education and Training (EBBK).
+2 The EBBK may provide the Federal Council with an opinion in reference to these
+
+documents.
+
+25
+26
+27
+28
+29
+
+Amended by No I of the Ordinance of 27 Jan. 2016, in force since 1 March 2016
+(AS 2016 575).
+Inserted by No I of the Ordinance of 27 Jan. 2016, in force since 1 March 2016
+(AS 2016 575).
+Amended by No I of the Ordinance of 27 Jan. 2016, in force since 1 March 2016
+(AS 2016 575).
+Amended by No I of the Ordinance of 27 Jan. 2016, in force since 1 March 2016
+(AS 2016 575).
+Inserted by No I of the Ordinance of 27 Jan. 2016, in force since 1 March 2016
+(AS 2016 575).
+
+11
+
+412.106.1
 Art. 27
+
+Specialised Training
 
 Statistics
 
 SFIVET shall provide the Federal Department of Economic Affairs, Education and
 Research (EAER) or another agency designated by the EAER with all documents
-and information needed to implement the Federal Act of 9 October 1992 on Federal
-Statistics.20
-Art. 28
+and information needed to implement the Federal Act of 9 October 199230 on Federal Statistics.
+Art. 2831
 
-Premises
-
-1 The Confederation may make suitable premises available to SFIVET for the pur-
-
-poses of fulfilling its mandate.
-2 The use of federally owned premises shall be regulated in a contract between the
-
-Confederation and SFIVET. Rents shall be sufficient to cover costs.
-
-Chapter 6:
+Chapter 6
 
 Funding and Fees
 
@@ -676,21 +830,6 @@ Art. 29
 Funding
 
 1 SFIVET funding shall come primarily from the following sources:
-
-18
-19
-20
-
-Amended by No I of the Ordinance of 11 November 2009, in force since 1 January 2010
-(AS 2009 5933).
-SR 220
-SR 431.01
-
-9
-
-412.106.1
-
-Specialised Training
 
 a.
 
@@ -726,7 +865,7 @@ Treasury
 solvability of SFIVET activities.
 2 SFIVET shall invest surplus funds with the Confederation. Any funds not received
 
-from the Confederation shall accrue interest at market rates.21
+from the Confederation shall accrue interest at market rates.32
 3 Specific details shall be set out in an agreement between SFIVET and the Federal
 
 Finance Administration.
@@ -737,35 +876,15 @@ Accounting
 1 SFIVET accounting shall present a comprehensive view of net assets, financial
 
 situation and results of operations.
-2 SFIVET accounting shall adhere to the general principles of materiality, clarity,
+30
+31
+32
 
-consistency and non-compensation and shall be based on the accounting standards
-set out in the Federal Budget Act of 6 October 1989.22
-Art. 3223
+12
 
-Profits and reserve fund
-
-1 Each year, as part of the procedure for the approval of the Annual Accounts, the
-
-Federal Council shall decide on how any profits shall be allocated.
-2 The Federal Council may allocate profits to the reserve fund.
-3 The reserve fund shall be used to compensate for losses as well as to provide the
-
-necessary capital for projects and planned investments.
-21
-22
-
-23
-
-10
-
-Amended by No I of the Ordinance of 11 November 2009, in force since 1 January 2010
-(AS 2009 5933).
-[AS 1990 985, 1995 836, 1996 3042, 1997 2022 Annex No 2 2465 Annex No11,
-1998 1202 Art. 7 No 3 2847 Annex No 5, 1999 3131, 2000 273 Annex No 7,
-2001 707 Art. 31 No 2, 2002 2471, 2003 535 3543 Annex No II 7 4265 5191,
-2004 1633 No I 6 1985 Annex No II 3 2143. AS 2006 1275 Art. 64]. See current version:
-Federal Act of 7 Oct. 2005 (SR 611.0).
+SR 431.01
+Repealed by No I of the Ordinance of 27 Jan. 2016, with effect from 1 March 2016
+(AS 2016 575).
 Amended by No I of the Ordinance of 11 November 2009, in force since 1 January 2010
 (AS 2009 5933).
 
@@ -773,19 +892,35 @@ SFIVET Ordinance
 
 412.106.1
 
-4 During the budgetary period, if the reserve fund reaches a level exceeding SFIVET
+2 SFIVET accounting shall adhere to the general principles of materiality, clarity,
 
-requirements or if there is no need to fund projects and planned investments, then
-the reserve fund shall be taken into account in the calculation of federal funding
-allotted to SFIVET.
+consistency and non-compensation and shall be based on the accounting standards
+set out in the Federal Budget Act of 6 October 198933.
+3 SFIVET shall design its management accounting system in such a way as to ensure
+
+that all expenses and income are itemised according to individual services. Crosssubsidising of commercial services is not permitted.34
+Art. 3235
+
+Profits and reserve fund
+
+SFIVET may establish reserves. It may allocate donations under Article 29 paragraph 1 letter d to reserves.
+
+1
+
+2 Reserves may not exceed 10 per cent of the given annual budget. This calculation
+
+excludes donations.
+3 Reserves shall be used to compensate for losses as well as to fund projects and
+
+planned capital expenditure.
 Art. 33
 
 Fees
 
 1 SFIVET shall charge fees for its services.
-2 The SFIVET Board may decide that certain basic and continuing training courses
+2 In its fee regulation, the SFIVET Board may provide for the waiving of fees for
 
-shall be offered free of charge if the courses:
+basic training and continuing training courses if said courses:36
 a.
 
 are needed to manage the VPET system;
@@ -807,16 +942,56 @@ establish in its schedule of fees the circumstances whereby cost-covering
 fees shall not be charged, subject to Federal Council approval; this pertains
 specifically to tuition for the degree programmes and the basic and continuing training courses mentioned in Articles 6 and 8.
 
-4 Moreover, the provisions established in the General Ordinance of 8 September on
+4 Moreover, the provisions established in the General Ordinance of 8 September
 
-Fees24 shall apply.
+200437 on Fees shall apply.
 
-Chapter 7:
+33
+
+34
+35
+36
+37
+
+[AS 1990 985, 1995 836, 1996 3042, 1997 2022 Annex No 2 2465 Annex No11,
+1998 1202 Art. 7 No 3 2847 Annex No 5, 1999 3131, 2000 273 Annex No 7,
+2001 707 Art. 31 No 2, 2002 2471, 2003 535 3543 Annex No II 7 4265 5191,
+2004 1633 No I 6 1985 Annex No II 3 2143. AS 2006 1275 Art. 64]. See current version:
+Federal Act of 7 Oct. 2005 (SR 611.0).
+Inserted by No I of the Ordinance of 27 Jan. 2016, in force since 1 March 2016
+(AS 2016 575).
+Amended by No I of the Ordinance of 27 Jan. 2016, in force since 1 March 2016
+(AS 2016 575).
+Amended by No I of the Ordinance of 27 Jan. 2016, in force since 1 March 2016
+(AS 2016 575).
+SR 172.041.1
+
+13
+
+412.106.1
+Art. 33a38
+
+Specialised Training
+
+Real estate
+
+1 The Confederation shall lease the building in Zollikofen to SFIVET in keeping
+
+with the existing occupancy arrangements.
+2 The Confederation shall retain ownership of this building. The Confederation shall
+
+handle building maintenance.
+3 The Confederation shall charge SFIVET a reasonable lease for this building.
+4 The justification and individual details of the lease shall be set out in a public-law
+
+lease agreement between the Confederation and SFIVET.
+
+Chapter 7
 
 Disciplinary Provisions
 
-Art. 34
-1 Disciplinary action shall include:
+Art. 3439
+1 Disciplinary action against students shall include:
 
 a.
 
@@ -831,40 +1006,15 @@ c.
 
 a decision to bar the individual from SFIVET events, courses or examinations.
 
-2 The Director shall issue initial warning letters. The Chairperson of the SFIVET
+2 The disciplinary measures under paragraph 1, letter a shall be decided by the
 
-Board shall issue follow-up warning letters stating that the individual may be barred
-from SFIVET events, courses or examinations. The SFIVET Board shall make the
-decision to bar the individual from SFIVET events, courses or examinations.
-3 The individual concerned shall have the following rights:
+SFIVET Executive Committee, those set forth under letter b shall be decided by the
+Chairman of the SFIVET Board and those set forth under letter c shall be decided by
+the SFIVET Board.
+3 The Federal Act of 20 December 196840 on Administrative Procedure shall apply.
 
-24
-
-a.
-
-to have access to the relevant case files;
-
-b.
-
-to be summoned and questioned;
-
-SR 172.041.1
-
-11
-
-412.106.1
-c.
-
-Specialised Training
-
-to defend his or her case either alone or with the help of a representative.
-
-4 The notice of the decision to take disciplinary action must be given in writing, and
-
-shall include the reasons for the decision and instructions on the right of appeal.
-
-Chapter 8:
-Section 1:
+Chapter 8
+Section 1
 
 Final Provisions
 Repeal and Amendment of Current Legislation
@@ -873,21 +1023,38 @@ Art. 35
 
 Repeal of current legislation
 
-The Federal Ordinance of 7 September 198325 on the Swiss Vocational Teaching
+The Federal Ordinance of 7 September 198341 on the Swiss Vocational Teaching
 Institute shall be repealed.
 Art. 36
 
 Amendment of current legislation
 
 The amendments of current legislation are set out in the Annex.
+38
+39
+40
+41
 
-Section 2:
+14
+
+Inserted by No I of the Ordinance of 27 Jan. 2016, in force since 1 March 2016
+(AS 2016 575).
+Amended by No I of the Ordinance of 27 Jan. 2016, in force since 1 March 2016
+(AS 2016 575).
+SR 172.021
+[AS 1983 1251, 1993 879 Annex 3 No 6, 1998 1822 Art. 24 para. 1 let. b, 2001 979]
+
+SFIVET Ordinance
+
+Section 2
 
 Transitional Provisions
 
 Art. 37
 
 Creation of SFIVET
+
+412.106.1
 
 1 SFIVET shall have a legal personality on commencement of the present Ordi-
 
@@ -901,12 +1068,12 @@ needed shall be free of taxation and fees.
 a.
 
 it shall approve the inventory of assets, liabilities, rights and obligations as
-well as any mandatory commitments, conditions and requirements.
+well as any mandatory commitments, conditions and requirements;
 
 b.
 
 it shall prepare the documents needed for Federal Council approval of
-SFIVET’s opening balance sheet.
+SFIVET’s opening balance sheet;
 
 c.
 
@@ -922,37 +1089,9 @@ of the present Ordinance. The appointment of the Director under Article 10 para.
 shall remain reserved.
 2 SFIVET shall cover any shortfalls in the SIBP pension fund.
 
-25
+Art. 39–4142
 
-12
-
-[AS 1983 1251, 1993 879 Annex 3 No 6, 1998 1822 Art. 24 para. 1 let. b, 2001 979]
-
-SFIVET Ordinance
-
-Art. 39
-
-412.106.1
-
-Further qualification of staff
-
-SIBP employees transferring to SFIVET who do not meet the prerequisites for
-employment set out in Article 22 of this Ordinance shall be required to obtain the
-necessary qualifications within five years of the transfer. The SFIVET Board shall
-establish the terms for further qualification.
-Art. 40
-
-Courses of study
-
-Students who already enrolled in a course of study prior to commencement of Chapter 2 of this Ordinance shall have until the end of 2009 to complete their studies
-under the conditions established in previous legislation.
-Art. 41
-
-Premises
-
-The Federal Administration shall allow SFIVET to use the same premises in Zollikofen, Lugano and Lausanne until 2011.
-
-Section 3:
+Section 3
 
 Commencement
 
@@ -968,7 +1107,12 @@ effect on 1 October 2006. SIBP shall make the necessary arrangements for all mat
 bodies shall be given the mandate and power to carry out the preparatory work for
 the creation of SFIVET.
 
-13
+42
+
+Repealed by No I of the Ordinance of 27 Jan. 2016, with effect from 1 March 2016
+(AS 2016 575).
+
+15
 
 412.106.1
 
@@ -978,10 +1122,16 @@ Annex
 (Art. 36)
 
 Amendment of Current Legislation
-…26
+…43
 
-26
+43
 
-14
+16
 
 The amendments may be consulted under AS 2005 4607.
+
+SFIVET Ordinance
+
+412.106.1
+
+17
