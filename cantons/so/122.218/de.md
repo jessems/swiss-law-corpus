@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "122.218"
 title: "Verordnung über die Delegation der Unterschriftsberechtigung in den Departementen"
 lang: "de"
-version: "2016-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/122.218/versions/4442/show_as_json"
+version: "2016-03-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/122.218/versions/4510/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15438"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über die Delegation der Unterschriftsberechtigung in den Departementen
 
-Vom 25.05.2004 (Stand 01.01.2016)
+Vom 25.05.2004 (Stand 01.03.2016)
 
 Der Regierungsrat des Kantons Solothurn
 
@@ -94,7 +94,7 @@ beschliesst:
 - b) vom Leiter oder von der Leiterin der Abteilung Pharmazeutischer Dienst:
   -  Verfügungen nach der Gesetzgebung über Heilmittel- und Betäubungsmittel.
 - c) vom Leiter oder von der Leiterin der Abteilung Kantonsärztlicher Dienst:
-  -  Verfügungen im Bereich Ausserkantonale Hospitalisationen;
+  -  Verfügungen im Bereich der Spitalaufenthalte nach der Gesetzgebung über die Krankenversicherung;
   -  Verfügungen nach der Epidemiengesetzgebung;
   -  Bewilligungen von Methadonprogrammen;
   -  Bewilligungen für ärztliche Verschreibung von Heroin;
@@ -102,8 +102,15 @@ beschliesst:
   -  Bewilligungen zur Behandlung betäubungsmittelabhängiger Personen mit Betäubungsmitteln.
 - d) vom Leiter oder von der Leiterin Rechtsdienst oder vom juristischen Sekretär oder von der juristischen Sekretärin:
   -  Entbindungen von der ärztlichen Schweigepflicht;
-  -  Bewilligungen zur Aussage vor Gericht;
+  -  …
   -  Beschwerdeentscheide nach der kantonalen Lebensmittelgesetzgebung.
+- d<sup>bis</sup>)\* vom Leiter oder von der Leiterin der Abteilung Lotterie- und Sportfonds:
+  -  Verfügungen und Anordnungen nach den Reglementen des Schläflifonds, des Winkelriedfonds, des Max-Müller-Fonds und des Olga-Ziegler-Fonds.
+- d<sup>ter</sup>)\* vom Departementssekretär oder von der Departementssekretärin oder vom Leiter oder von der Leiterin Rechtsdienst
+  -  Einspracheentscheide im Bereich der Gesetzgebung über die Krankenversicherung;
+  -  Beschwerdeentscheide nach den Gesetzgebungen im Bereich der Sozialhilfe;
+  -  Entscheide in Anwendung von § 6 Absatz 2 Buchstabe a des Justizvollzugsgesetzes[^7];
+  -  Bewilligungen zur Aussage vor Gericht; diese Verrichtungen können auch vom juristischen Sekretär oder der juristischen Sekretärin übernommen werden.
 - e)\* …
 - f)\* vom Chef oder der Chefin des Amtes für soziale Sicherheit
   -  die dem Departementssekretär oder der Departementssekretärin im Amtsbereich zugewiesenen Verrichtungen;
@@ -122,17 +129,16 @@ beschliesst:
   -  …
   -  …
   -  Opferhilfe;
-  -  Bestattungen.
+  -  …
 - g<sup>bis</sup>)\* vom Leiter oder von der Leiterin der Abteilung Sozialintegration und Prävention Verfügungen und Anordnungen nach der Gesetzgebung über
   -  die Prävention (insbesondere Sucht und Gewalt);
   -  die Integration.
-- h)\* vom Leiter oder von der Leiterin der Abteilung Lotteriefonds und Soziale Organisationen Verfügungen und Anordnungen nach der Gesetzgebung über
+- h)\* vom Leiter oder von der Leiterin der Abteilung Soziale Organisationen und Sozialversicherungen Verfügungen und Anordnungen nach der Gesetzgebung über
   -  Menschen mit Behinderungen;
   -  die interkantonale Vereinbarung über soziale Institutionen IVSE;
   -  die ambulante Pflege (Spitex);
   -  die Langzeitpflege (Alters- und Pflegeheime);
   -  …
-  -  Fonds und Sammlungen.
   -  …
   -  …
   -  …
@@ -140,9 +146,15 @@ beschliesst:
   -  …
   -  …
   -  …
+  -  …
+  -  stationäre Kinder- und Jugendbetreuung;
+  -  Krankenversicherung;
+  -  Einzelfallanerkennungen für Solothurner und Solothurnerinnen mit ausserkantonalem Heimaufenthalt;
+  -  Clearingstelle der Pflegefinanzierung;
+  -  Ergänzungsleistungen.
 - i)\* vom Leiter oder von der Leiterin der Abteilung Sozialleistungen und Existenzsicherung Verfügungen und Anordnungen nach der Gesetzgebung über
-  -  die Sozialversicherungen und Ergänzungshilfen, soweit nicht an Oberämter oder Ausgleichskasse delegiert;
-  -  die Krankenversicherung;
+  -  …
+  -  …
   -  die Sozialhilfe;
   -  Asyl und Flüchtlinge.
 - j)\* vom Vorsteher oder von der Vorsteherin des Oberamtes Verfügungen und Anordnungen nach der Gesetzgebung über
@@ -150,8 +162,8 @@ beschliesst:
   -  Miete und Pacht;
   -  …
   -  Vollstreckungen;
-  -  die Hundehaltung.
-- j<sup>bis</sup>)\* vom Leiter oder von der Leiterin Rechtsdienst des Amtes für Soziale Sicherheit Beschwerdeentscheide nach den Gesetzgebungen im Amtsbereich.
+  -  …
+- j<sup>bis</sup>)\* …
 - k)\* …
 - l)\* vom Chef oder von der Chefin des Migrationsamtes:
   -  die dem Departementssekretär oder der Departementssekretärin im Amtsbereich zugewiesenen Verrichtungen;
@@ -171,7 +183,7 @@ beschliesst:
 - o)\* …
 - p)\* vom Chef oder von der Chefin Amt für Justizvollzug
   -  die dem Departementssekretär oder der Departementssekretärin im Amtsbereich zugewiesenen Verrichtungen;
-  -  Verfügungen und Entscheide in Anwendung von § 6 Absatz 1 und Absatz 2 Buchstabe b - d des Justizvollzugsgesetzes[^7];
+  -  Verfügungen und Entscheide in Anwendung von § 6 Absatz 1 und Absatz 2 Buchstabe b - d des Justizvollzugsgesetzes[^8];
   -  die den einzelnen Leitern oder Leiterinnen der Abteilungen des Amtes zugewiesenen Verrichtungen.
 - q)\* von der Leitung der Justizvollzugsanstalt Solothurn, von der Leitung der Untersuchungsgefängnisse oder vom Abteilungleiter oder von der Abteilungsleiterin Bewährungshilfe:
   -  Strafanträge wegen Sachbeschädigung.
@@ -180,10 +192,7 @@ beschliesst:
 - s)\* vom Leiter oder von der Leiterin Rechtsdienst der Polizei Kanton Solothurn
   -  Bewilligungen für private Sicherheitsdienstleistungen.
 
-<sup>2</sup> Namens des Departementes werden unterzeichnet:\*
-
-- a vom Departementssekretär oder von der Departementssekretärin oder vom Leiter oder von der Leiterin Rechtsdienst:
-  -  Entscheide in Anwendung von § 6 Absatz 2 Buchstabe a des Justizvollzugsgesetzes[^8].
+<sup>2</sup> …\*
 
 ### 2.2.3. Geschäftskreis des Departementes für Bildung und Kultur
 
@@ -268,6 +277,7 @@ beschliesst:
   -  die Gemeinden;
   -  das Bürgerrecht; diese Verrichtungen können auch vom Leiter oder von der Leiterin Bürgerrecht unterzeichnet werden;
   -  den Zivilstand und das Zivilstandswesen; diese Verrichtungen können auch vom Leiter oder von der Leiterin Zivilstand unterzeichnet werden.
+  -  Bestattungswesen; diese Verrichtungen können auch vom Leiter oder der Leiterin Gemeindeorganisation unterzeichnet werden.
 
 ### 2.2.6. Geschäftskreis der Staatskanzlei\*
 
@@ -464,6 +474,24 @@ GS 99, 156
 | 22.09.2015 | 01.01.2016 | § 7 Abs. 1, a), 1. | aufgehoben | GS 2015, 48 |
 | 22.09.2015 | 01.01.2016 | § 7 Abs. 1, a), 6. | aufgehoben | GS 2015, 48 |
 | 22.09.2015 | 01.01.2016 | § 7 Abs. 1, a), 7. | aufgehoben | GS 2015, 48 |
+| 22.12.2015 | 01.03.2016 | § 4 Abs. 1, c), 1. | geändert | GS 2015, 61 |
+| 22.12.2015 | 01.03.2016 | § 4 Abs. 1, d), 2. | aufgehoben | GS 2015, 61 |
+| 22.12.2015 | 01.03.2016 | § 4 Abs. 1, d<sup>bis</sup>) | eingefügt | GS 2015, 61 |
+| 22.12.2015 | 01.03.2016 | § 4 Abs. 1, d<sup>ter</sup>) | eingefügt | GS 2015, 61 |
+| 22.12.2015 | 01.03.2016 | § 4 Abs. 1, g), 13. | aufgehoben | GS 2015, 61 |
+| 22.12.2015 | 01.03.2016 | § 4 Abs. 1, h) | geändert | GS 2015, 61 |
+| 22.12.2015 | 01.03.2016 | § 4 Abs. 1, h), 6. | aufgehoben | GS 2015, 61 |
+| 22.12.2015 | 01.03.2016 | § 4 Abs. 1, h), 14. | eingefügt | GS 2015, 61 |
+| 22.12.2015 | 01.03.2016 | § 4 Abs. 1, h), 15. | eingefügt | GS 2015, 61 |
+| 22.12.2015 | 01.03.2016 | § 4 Abs. 1, h), 16. | eingefügt | GS 2015, 61 |
+| 22.12.2015 | 01.03.2016 | § 4 Abs. 1, h), 17. | eingefügt | GS 2015, 61 |
+| 22.12.2015 | 01.03.2016 | § 4 Abs. 1, h), 18. | eingefügt | GS 2015, 61 |
+| 22.12.2015 | 01.03.2016 | § 4 Abs. 1, i), 1. | aufgehoben | GS 2015, 61 |
+| 22.12.2015 | 01.03.2016 | § 4 Abs. 1, i), 2. | aufgehoben | GS 2015, 61 |
+| 22.12.2015 | 01.03.2016 | § 4 Abs. 1, j), 5. | aufgehoben | GS 2015, 61 |
+| 22.12.2015 | 01.03.2016 | § 4 Abs. 1, j<sup>bis</sup>) | aufgehoben | GS 2015, 61 |
+| 22.12.2015 | 01.03.2016 | § 4 Abs. 2 | aufgehoben | GS 2015, 61 |
+| 22.12.2015 | 01.03.2016 | § 7 Abs. 1, g), 4. | eingefügt | GS 2015, 61 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -483,9 +511,13 @@ GS 99, 156
 | § 4 Abs. 1, a), 1. | 01.04.2008 | 01.08.2008 | geändert | - |
 | § 4 Abs. 1, a), 1<sup>bis</sup>. | 17.01.2012 | 01.04.2012 | eingefügt | GS 2012, 1 |
 | § 4 Abs. 1, a), 6. | 21.09.2010 | 01.01.2011 | eingefügt | - |
+| § 4 Abs. 1, c), 1. | 22.12.2015 | 01.03.2016 | geändert | GS 2015, 61 |
 | § 4 Abs. 1, c), 6. | 21.09.2010 | 01.01.2011 | eingefügt | - |
 | § 4 Abs. 1, d), 2. | 17.01.2012 | 01.04.2012 | eingefügt | GS 2012, 1 |
+| § 4 Abs. 1, d), 2. | 22.12.2015 | 01.03.2016 | aufgehoben | GS 2015, 61 |
 | § 4 Abs. 1, d), 3. | 17.01.2012 | 01.04.2012 | eingefügt | GS 2012, 1 |
+| § 4 Abs. 1, d<sup>bis</sup>) | 22.12.2015 | 01.03.2016 | eingefügt | GS 2015, 61 |
+| § 4 Abs. 1, d<sup>ter</sup>) | 22.12.2015 | 01.03.2016 | eingefügt | GS 2015, 61 |
 | § 4 Abs. 1, e) | 06.06.2006 | 01.08.2006 | aufgehoben | - |
 | § 4 Abs. 1, f) | 12.07.2005 | 01.08.2005 | geändert | - |
 | § 4 Abs. 1, f) | 21.03.2011 | 01.07.2011 | geändert | GS 2011,6 |
@@ -511,10 +543,12 @@ GS 99, 156
 | § 4 Abs. 1, g), 11. | 03.09.2012 | 01.01.2013 | aufgehoben | GS 2012, 55 |
 | § 4 Abs. 1, g), 12. | 19.08.2014 | 01.12.2014 | eingefügt | GS 2014, 30 |
 | § 4 Abs. 1, g), 13. | 19.08.2014 | 01.12.2014 | eingefügt | GS 2014, 30 |
+| § 4 Abs. 1, g), 13. | 22.12.2015 | 01.03.2016 | aufgehoben | GS 2015, 61 |
 | § 4 Abs. 1, g<sup>bis</sup>) | 19.08.2014 | 01.12.2014 | eingefügt | GS 2014, 30 |
 | § 4 Abs. 1, h) | 06.06.2006 | 01.08.2006 | geändert | - |
 | § 4 Abs. 1, h) | 21.03.2011 | 01.07.2011 | geändert | GS 2011,6 |
 | § 4 Abs. 1, h) | 19.08.2014 | 01.12.2014 | geändert | GS 2014, 30 |
+| § 4 Abs. 1, h) | 22.12.2015 | 01.03.2016 | geändert | GS 2015, 61 |
 | § 4 Abs. 1, h), 1. | 21.03.2011 | 01.07.2011 | geändert | GS 2011,6 |
 | § 4 Abs. 1, h), 2. | 21.03.2011 | 01.07.2011 | geändert | GS 2011,6 |
 | § 4 Abs. 1, h), 3. | 21.03.2011 | 01.07.2011 | geändert | GS 2011,6 |
@@ -523,6 +557,7 @@ GS 99, 156
 | § 4 Abs. 1, h), 5. | 19.08.2014 | 01.12.2014 | aufgehoben | GS 2014, 30 |
 | § 4 Abs. 1, h), 6. | 21.03.2011 | 01.07.2011 | geändert | GS 2011,6 |
 | § 4 Abs. 1, h), 6. | 19.08.2014 | 01.12.2014 | geändert | GS 2014, 30 |
+| § 4 Abs. 1, h), 6. | 22.12.2015 | 01.03.2016 | aufgehoben | GS 2015, 61 |
 | § 4 Abs. 1, h), 7. | 21.03.2011 | 01.07.2011 | geändert | GS 2011,6 |
 | § 4 Abs. 1, h), 7. | 19.08.2014 | 01.12.2014 | aufgehoben | GS 2014, 30 |
 | § 4 Abs. 1, h), 8. | 21.03.2011 | 01.07.2011 | aufgehoben | GS 2011,6 |
@@ -531,10 +566,17 @@ GS 99, 156
 | § 4 Abs. 1, h), 11. | 21.03.2011 | 01.07.2011 | aufgehoben | GS 2011,6 |
 | § 4 Abs. 1, h), 12. | 21.03.2011 | 01.07.2011 | aufgehoben | GS 2011,6 |
 | § 4 Abs. 1, h), 13. | 21.03.2011 | 01.07.2011 | aufgehoben | GS 2011,6 |
+| § 4 Abs. 1, h), 14. | 22.12.2015 | 01.03.2016 | eingefügt | GS 2015, 61 |
+| § 4 Abs. 1, h), 15. | 22.12.2015 | 01.03.2016 | eingefügt | GS 2015, 61 |
+| § 4 Abs. 1, h), 16. | 22.12.2015 | 01.03.2016 | eingefügt | GS 2015, 61 |
+| § 4 Abs. 1, h), 17. | 22.12.2015 | 01.03.2016 | eingefügt | GS 2015, 61 |
+| § 4 Abs. 1, h), 18. | 22.12.2015 | 01.03.2016 | eingefügt | GS 2015, 61 |
 | § 4 Abs. 1, i) | 06.06.2006 | 01.08.2006 | geändert | - |
 | § 4 Abs. 1, i) | 21.03.2011 | 01.07.2011 | geändert | GS 2011,6 |
 | § 4 Abs. 1, i), 1. | 21.03.2011 | 01.07.2011 | geändert | GS 2011,6 |
+| § 4 Abs. 1, i), 1. | 22.12.2015 | 01.03.2016 | aufgehoben | GS 2015, 61 |
 | § 4 Abs. 1, i), 2. | 21.03.2011 | 01.07.2011 | eingefügt | GS 2011,6 |
+| § 4 Abs. 1, i), 2. | 22.12.2015 | 01.03.2016 | aufgehoben | GS 2015, 61 |
 | § 4 Abs. 1, i), 3. | 21.03.2011 | 01.07.2011 | eingefügt | GS 2011,6 |
 | § 4 Abs. 1, i), 4. | 21.03.2011 | 01.07.2011 | eingefügt | GS 2011,6 |
 | § 4 Abs. 1, j) | 21.03.2011 | 01.07.2011 | geändert | GS 2011,6 |
@@ -544,7 +586,9 @@ GS 99, 156
 | § 4 Abs. 1, j), 3. | 03.09.2012 | 01.01.2013 | aufgehoben | GS 2012, 55 |
 | § 4 Abs. 1, j), 4. | 21.03.2011 | 01.07.2011 | eingefügt | GS 2011,6 |
 | § 4 Abs. 1, j), 5. | 21.03.2011 | 01.07.2011 | eingefügt | GS 2011,6 |
+| § 4 Abs. 1, j), 5. | 22.12.2015 | 01.03.2016 | aufgehoben | GS 2015, 61 |
 | § 4 Abs. 1, j<sup>bis</sup>) | 19.08.2014 | 01.12.2014 | eingefügt | GS 2014, 30 |
+| § 4 Abs. 1, j<sup>bis</sup>) | 22.12.2015 | 01.03.2016 | aufgehoben | GS 2015, 61 |
 | § 4 Abs. 1, k) | 21.03.2011 | 01.07.2011 | aufgehoben | GS 2011,6 |
 | § 4 Abs. 1, l) | 14.01.2014 | 01.04.2014 | geändert | GS 2014, 1 |
 | § 4 Abs. 1, l), 3. | 21.09.2010 | 01.01.2011 | eingefügt | - |
@@ -576,6 +620,7 @@ GS 99, 156
 | § 4 Abs. 1, r) | 21.03.2011 | 01.07.2011 | eingefügt | GS 2011,6 |
 | § 4 Abs. 1, s) | 14.01.2014 | 01.04.2014 | eingefügt | GS 2014, 1 |
 | § 4 Abs. 2 | 24.03.2014 | 01.07.2014 | eingefügt | GS 2014, 8 |
+| § 4 Abs. 2 | 22.12.2015 | 01.03.2016 | aufgehoben | GS 2015, 61 |
 | § 5 Abs. 1, a) | 01.04.2008 | 01.08.2008 | aufgehoben | - |
 | § 5 Abs. 1, a<sup>bis</sup>) | 18.12.2012 | 01.04.2013 | eingefügt | GS 2012, 87 |
 | § 5 Abs. 1, b) | 06.06.2006 | 01.08.2006 | geändert | - |
@@ -625,6 +670,7 @@ GS 99, 156
 | § 7 Abs. 1, e), 2. | 14.01.2014 | 01.04.2014 | aufgehoben | GS 2014, 1 |
 | § 7 Abs. 1, g), 2. | 06.06.2006 | 01.08.2006 | geändert | - |
 | § 7 Abs. 1, g), 3. | 06.06.2006 | 01.08.2006 | eingefügt | - |
+| § 7 Abs. 1, g), 4. | 22.12.2015 | 01.03.2016 | eingefügt | GS 2015, 61 |
 | Titel 2.2.6. | 28.09.2010 | 01.01.2011 | eingefügt | - |
 | § 7<sup>bis</sup> | 28.09.2010 | 01.01.2011 | eingefügt | - |
 | § 7<sup>bis</sup> Abs. 1, e) | 21.03.2011 | 01.01.2011 | eingefügt | GS 2011,11 |
@@ -636,7 +682,7 @@ GS 99, 156
 [^4]: BGS 733.11.
 [^5]: BGS 531.2.
 [^6]: BGS 733.11.
-[^7]: BGS 331.11.
-[^8]: BGS 331.12.
+[^7]: BGS 331.12.
+[^8]: BGS 331.11.
 [^9]: SR 211.412.11.
 [^10]: GS 93, 734 (BGS 122.218).
