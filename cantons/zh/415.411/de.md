@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "415.411"
 title: "Organisationsreglement der Rechtswissenschaftlichen Fakultät der Universität Zürich"
 lang: "de"
-version: "2006-01-01"
-source: "https://zh.odat.ch/cc/415.411-058.html"
+version: "2016-03-01"
+source: "https://zh.odat.ch/cc/415.411-092.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21911"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -20,34 +20,31 @@ Organisationsreglement der Rechtswissenschaftlichen Fakultät der Universität Z
 
 <sup>1</sup> Die Fakultätsversammlung stellt zuhanden der Universitätsleitung Antrag auf
 
-- 1. Schaffung, Umwandlung, Aufhebung und Umbenennung von Lehrstühlen, Instituten und anderen Organisationseinheiten,
-- 2. [^2] Entlassung von Professorinnen und Professoren,
-- 3. Genehmigung von Vereinbarungen über fakultätsübergreifende Zusammenschlüsse.
+| 1. | Schaffung, Umwandlung, Aufhebung und Umbenennung von Lehrstühlen, Instituten und anderen Organisationseinheiten, |
+|---|---|
+| 2.<sup>[^2]</sup> | Entlassung von Professorinnen und Professoren, |
+| 3. | Genehmigung von Vereinbarungen über fakultätsübergreifende Zusammenschlüsse. <sup>2</sup>Sie stellt zuhanden der Erweiterten Universitätsleitung Antrag auf |
+| 1. | Erlass der Promotions- und Prüfungsordnungen, |
+| 2. | Erteilung und Entzug der venia legendi, |
+| 3. | Verleihung und Entzug der Titularprofessur, |
+| 4. | Bewilligung zur Weiterführung des Titels einer Professorin oder eines Professors bei vorzeitigem Rücktritt, |
+| 5. | Genehmigung des Organisationsreglements der Fakultät. <sup>3</sup>Sie ist abschliessend zuständig für die |
+| 1.<sup>[^3]</sup> | Wahl der Dekanin oder des Dekans sowie der Prodekaninnen oder Prodekane, |
+| 2. | Verleihung akademischer Titel nach Massgabe der Promotions- und Prüfungsordnungen, |
+| 3. | Ausstellung besonderer Prüfungsausweise, insbesondere für den ersten Teil des Lizenziats und für Nachdiplomstudien, |
+| 4. | Bewilligung von Gastprofessuren, |
+| 5. | Einsetzung von Kommissionen und Wahl ihrer Mitglieder im Zuständigkeitsbereich der Fakultätsversammlung, |
+| 6. | Verabschiedung von Studienordnungen und Wegleitungen, |
+| 7. | Regelung der Weiterbildung, |
+| 8. | Verabschiedung des Stundenplans, |
+| 9. | Erteilung von Lehraufträgen, |
+| 10. | Entsendung von Mitgliedern in gesamt- und ausseruniversitäre Ämter und Kommissionen, |
 
-<sup>2</sup> Sie stellt zuhanden der Erweiterten Universitätsleitung Antrag auf
+10a.[^4]
 
-- 1. Erlass der Promotions- und Prüfungsordnungen,
-- 2. Erteilung und Entzug der venia legendi,
-- 3. Verleihung und Entzug der Titularprofessur,
-- 4. Bewilligung zur Weiterführung des Titels einer Professorin oder eines Professors bei vorzeitigem Rücktritt,
-- 5. Genehmigung des Organisationsreglements der Fakultät.
+Wahl der oder des Delegierten für Aussenbeziehungen,
 
-<sup>3</sup> Sie ist abschliessend zuständig für die
-
-- 1. [^3] Wahl der Dekanin oder des Dekans sowie der Prodekaninnen oder Prodekane,
-- 2. Verleihung akademischer Titel nach Massgabe der Promotions- und Prüfungsordnungen,
-- 3. Ausstellung besonderer Prüfungsausweise, insbesondere für den ersten Teil des Lizenziats und für Nachdiplomstudien,
-- 4. Bewilligung von Gastprofessuren,
-- 5. Einsetzung von Kommissionen und Wahl ihrer Mitglieder im Zuständigkeitsbereich der Fakultätsversammlung,
-- 6. Verabschiedung von Studienordnungen und Wegleitungen,
-- 7. Regelung der Weiterbildung,
-- 8. Verabschiedung des Stundenplans,
-- 9. Erteilung von Lehraufträgen,
-- 10. Entsendung von Mitgliedern in gesamt- und ausseruniversitäre Ämter und Kommissionen,
-
--
-
-  - 11. [^3] Wahl des Vorstands und der Geschäftsleiterin oder des Geschäftsleiters des Rechtswissenschaftlichen Instituts sowie der Leiterin oder des Leiters der Stabsstelle des Dekanats.
+- 11. [^3] Wahl des Vorstands und der Geschäftsleiterin oder des Geschäftsleiters des Rechtswissenschaftlichen Instituts sowie der Leiterin oder des Leiters der Stabsstelle des Dekanats.
 
 ###### § 2[^3] Delegation und Beizug weiterer Personen
 
@@ -73,13 +70,11 @@ Organisationsreglement der Rechtswissenschaftlichen Fakultät der Universität Z
 
 # C. Fakultätsvorstand[^2]
 
-###### § 3[^3] Zusammensetzung und Wahl
+###### § 3[^5] Zusammensetzung und Wahl
 
 <sup>1</sup> Der Fakultätsvorstand setzt sich zusammen aus der Dekanin oder dem Dekan sowie zwei Prodekaninnen oder Prodekanen.
 
-<sup>2</sup> Die Dekanin oder der Dekan sowie die Prodekanin oder der Prodekan Lehre werden von der Fakultätsversammlung auf eine Amtsdauer von zwei Jahren gewählt. Wiederwahl ist möglich. In der Regel wird die Prodekanin oder der Prodekan Lehre für die darauf folgende Amtsdauer als Dekanin oder Dekan zur Wahl vorgeschlagen.[^2]
-
-<sup>3</sup> Die Prodekanin oder der Prodekan Ressourcen wird von der Fakultätsversammlung auf eine Amtsdauer von vier Jahren gewählt. Wiederwahl ist möglich.[^2]
+<sup>2</sup> Die Mitglieder des Fakultätsvorstandes werden von der Fakultätsversammlung auf eine Amtsdauer von vier Jahren gewählt. Wiederwahl ist möglich.
 
 ###### § 4[^3] Aufgaben
 
@@ -102,7 +97,7 @@ Organisationsreglement der Rechtswissenschaftlichen Fakultät der Universität Z
 
 <sup>4</sup> Die Prodekaninnen oder Prodekane können für ihren Aufgabenbereich der Fakultätsversammlung Anträge stellen, sofern diese zuvor im Fakultätsvorstand abgelehnt worden sind.
 
-###### § 4a[^5] Dekanin oder Dekan
+###### § 4a[^6] Dekanin oder Dekan
 
 <sup>1</sup> Die Dekanin oder der Dekan leitet die Fakultät und vertritt sie gegen aussen.
 
@@ -112,23 +107,23 @@ Organisationsreglement der Rechtswissenschaftlichen Fakultät der Universität Z
 
 <sup>4</sup> Sie oder er ist für alle Angelegenheiten zuständig, die keinem anderen Organ übertragen sind.
 
-###### § 4b[^5] Prodekanin oder Prodekan Lehre
+###### § 4b[^6] Prodekanin oder Prodekan Lehre
 
 Die Prodekanin oder der Prodekan Lehre ist zuständig für Fragen des Studiums und für das Prüfungswesen.
 
-###### § 4c[^5] Prodekanin oder Prodekan Ressourcen
+###### § 4c[^6] Prodekanin oder Prodekan Ressourcen
 
 <sup>1</sup> Die Prodekanin oder der Prodekan Ressourcen ist zuständig für Personelles (ohne Professorenschaft), Räume, Finanzen, EDV und Bibliothek.
 
 <sup>2</sup> Sie oder er ist die Vorsteherin oder der Vorsteher des Rechtswissenschaftlichen Instituts und überwacht die Tätigkeit der Geschäftsleiterin oder des Geschäftsleiters des Instituts.
 
-<sup>3</sup> ...[^6]
+<sup>3</sup> ...[^7]
 
 ###### § 5[^3] Stellvertretung
 
 <sup>1</sup> Ist die Dekanin oder der Dekan an der Amtsausübung verhindert, so wird sie oder er durch die Prodekanin oder den Prodekan Lehre oder Ressourcen vertreten. Sind auch die Prodekaninnen oder Prodekane verhindert, so erfolgt die Vertretung durch die Altdekaninnen oder -dekane in rückwärts gerichteter Reihenfolge.
 
-<sup>2</sup> ...[^6]
+<sup>2</sup> ...[^7]
 
 ###### § 5a[^4] Delegation von Aufgaben
 
@@ -224,12 +219,13 @@ Anträge auf Behandlung eines Traktandums sind der Dekanin oder dem Dekan späte
 
 ###### § 14 Inkrafttreten
 
-Dieses Reglement tritt am Tag nach der Genehmigung durch die Erweiterte Universitätsleitung in Kraft[^7].
+Dieses Reglement tritt am Tag nach der Genehmigung durch die Erweiterte Universitätsleitung in Kraft[^8].
 
 [^1]: OS 56, 252.
 [^2]: Fassung gemäss B der Fakultätsversammlung vom 2. November 2005 (OS 61, 57). In Kraft seit 1. Januar 2006.
-[^3]: Fassung gemäss URB vom 2. Juli 2003 (OS 59, 63). In Kraft seit 1. März 2004.
+[^3]: Fassung gemäss B der Fakultätsversammlung vom 2. Juli 2003 (OS 59, 63). In Kraft seit 1. März 2004.
 [^4]: Eingefügt durch B der Fakultätsversammlung vom 2. November 2005 (OS 61, 57). In Kraft seit 1. Januar 2006.
-[^5]: Eingefügt durch URB vom 2. Juli 2003 (OS 59, 63). In Kraft seit 1. März 2004.
-[^6]: Aufgehoben durch B der Fakultätsversammlung vom 2. November 2005 (OS 61, 57). In Kraft seit 1. Januar 2006.
-[^7]: In Kraft seit 14. April 1999.
+[^5]: Fassung gemäss B der Erweiterten Universitätsleitung vom 1. Dezember 2015 (OS 71, 43; ABl 2015-12-18). In Kraft seit 1. März 2016.
+[^6]: Eingefügt durch B der Fakultätsversammlung vom 2. Juli 2003 (OS 59, 63). In Kraft seit 1. März 2004.
+[^7]: Aufgehoben durch B der Fakultätsversammlung vom 2. November 2005 (OS 61, 57). In Kraft seit 1. Januar 2006.
+[^8]: In Kraft seit 14. April 1999.
