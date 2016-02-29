@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.70.11"
 title: "Reglement über das Staatspersonal"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/23112/de"
+version: "2016-03-01"
+source: "https://www.lexfind.ch/tolv/23115/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5246"
 format: "pdf"
 ---
@@ -102,15 +102,18 @@ weniger als zwei Jahre angestellte Personal für die Datenerfassung und
 -ablage;
 i) die Chefin oder der Chef des Amtes für Archäologie für das für weniger
 als zwei Jahre angestellte Personal für Ausgrabungsarbeiten;
-j) die Schulinspektorinnen und Schulinspektoren, die Schuldirektorinnen
+j) die
+Primarschulleiterinnen
+und
+Primarschulleiter,
+die
+Schuldirektorinnen
 und
 Schuldirektoren
 sowie
 die
-Abteilungsleiterinnen
-und
-Abteilungsleiter der Pädagogischen Hochschule für das für weniger als
-ein Jahr angestellte Lehrpersonal;
+Abteilungsleiterinnen und Abteilungsleiter der Pädagogischen
+Hochschule für das für weniger als ein Jahr angestellte Lehrpersonal;
 k) die Dienstchefinnen und Dienstchefs, die aufgrund von Artikel 9 Abs. 3
 StPG Anstellungsbefugnis haben.
 2 Die Spezialgesetze bleiben im Übrigen vorbehalten.
