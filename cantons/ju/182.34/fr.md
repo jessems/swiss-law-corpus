@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "182.34"
 title: "Loi instituant le Conseil de prud’hommes"
 lang: "fr"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/47819/fr"
+version: "2016-03-01"
+source: "https://www.lexfind.ch/tolv/47821/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9003"
 format: "pdf"
 ---
@@ -37,13 +37,9 @@ a) Principe
 
 Art. 2 1 Le Conseil de prud’hommes juge les litiges entre employeurs et
 travailleurs qui découlent d’un contrat de travail de droit privé.5)26)
-2
+2 …6)
+3 Le Conseil de prud’hommes connaît en outre des contestations qu’une autre
 
-…6)
-
-3
-
-Le Conseil de prud’hommes connaît en outre des contestations qu’une autre
 loi ou règlement attribue à cette juridiction.
 Art. 2a7)27)
 b) Exceptions
@@ -64,18 +60,13 @@ Art. 410)
 Art. 56)
 Fonction
 
-Président et
-greffier
-
 Art. 6 1 Les membres du Conseil de prud’hommes sont nommés pour la
 législature.20)
-2
+2 Ils entrent en fonction en même temps que les magistrats.31)
+3 …10)
 
-Ils entrent en fonction en même temps que les magistrats.31)
-
-3
-
-…10)
+Président et
+greffier
 
 Art. 74) 1 Le Conseil de prud’hommes est présidé par un magistrat du
 Tribunal de première instance.
@@ -96,26 +87,20 @@ horticulture, élevage et toute autre branche s’y rapportant;
 chaussure, habillement, arts graphiques, services (hôtellerie, restauration,
 banques, assurances, etc.), professions libérales, hôpitaux et autres
 activités n’entrant pas dans les groupes 1 et 2.5)
-2
-
 Les contestations sur l’appartenance d’une entreprise à un groupe sont
 tranchées souverainement par le président du Tribunal cantonal.5)
+2
 
 2
 
 182.34
 
-3
+3 Chaque groupe se divise en une section des employeurs et une section des
 
-Chaque groupe se divise en une section des employeurs et une section des
 travailleurs.
-4
+4 Personne ne peut faire partie de deux groupes ou de deux sections.
+5 Sont aussi considérées comme employeurs les personnes qui engagent une
 
-Personne ne peut faire partie de deux groupes ou de deux sections.
-
-5
-
-Sont aussi considérées comme employeurs les personnes qui engagent une
 entreprise ou une société par leur signature individuelle ou collective, tels que
 directeurs, gérants ou fondés de pouvoir inscrits au registre du commerce.
 Art. 910)
@@ -124,9 +109,8 @@ a) Président seul
 
 Art. 105)26) 1 Le président du Conseil de prud’hommes juge seul les
 contestations dont la valeur est inférieure à 10 000 francs.
-2
+2 Il est en outre compétent dans les cas prévus à l'article 5, alinéas 2 et 3, de
 
-Il est en outre compétent dans les cas prévus à l'article 5, alinéas 2 et 3, de
 la loi d'introduction du Code de procédure civile suisse8), ainsi que pour
 connaître des requêtes d'exécution de jugements rendus par le Conseil de
 prud'hommes ou son président comme juge unique ou par la Cour civile sur
@@ -134,16 +118,15 @@ appel ou recours contre les jugements de ce dernier.
 b) Conseil de
 prud’hommes
 
-1
+1 Lorsque la valeur litigieuse est égale ou supérieure à
 Art. 115)
-Lorsque la valeur litigieuse est égale ou supérieure à
 10 000 francs, le Conseil de prud’hommes est composé, pour les débats et le
 jugement, du président et de deux assesseurs.4)26)
 
 Désignation des
 juges
 
-2
+2 Les juges sont désignés avant chaque audience par le président et choisis
 
 Tâches du
 greffier
@@ -152,7 +135,6 @@ Art. 12 1 Le greffier se tient à la disposition du public, aux heures fixées e
 publiées par le Conseil de prud’hommes. Il se déplace dans les chefs-lieux de
 district sur rendez-vous.4)
 
-Les juges sont désignés avant chaque audience par le président et choisis
 parmi les juges du groupe professionnel concerné, la moitié dans la section
 des employeurs et l’autre moitié dans la section des travailleurs; lorsque cela
 n’est pas possible, le président désigne un juge d’un autre groupe
@@ -161,29 +143,19 @@ puisse juger valablement, il faut que la majorité des juges aient pris part à
 toutes les opérations de procédure indispensables à la connaissance de la
 cause.
 
-2
+2 Le greffier donne gratuitement des renseignements sur toute question de la
 
-Le greffier donne gratuitement des renseignements sur toute question de la
 compétence du Conseil de prud’hommes.4)
 
 3
 
 182.34
-3 et 4
+3 et 4 …27)
+5 Il rédige le procès-verbal de la séance plénière et celui des débats; il est
 
-…27)
-
-5
-
-Il rédige le procès-verbal de la séance plénière et celui des débats; il est
 chargé de l’expédition et de la correspondance.5)
-6
-
-Il dirige le greffe et s’occupe de la comptabilité.
-
-7
-
-…10)
+6 Il dirige le greffe et s’occupe de la comptabilité.
+7 …10)
 
 Défaut d’un juge
 
@@ -195,61 +167,52 @@ ultérieurement une excuse valable, cette sanction pourra être annulée.
 Récusation
 
 Art. 144) 1 …27)
-2
+2 Il est statué sur une demande de récusation d’un membre ou du greffier du
 
-Il est statué sur une demande de récusation d’un membre ou du greffier du
 Conseil de prud’hommes, par le tribunal même, après que l’intéressé se sera
 retiré et aura été remplacé par son suppléant.
-3
+3 Si la récusation de tous les membres ou de la majorité des membres du
 
-Si la récusation de tous les membres ou de la majorité des membres du
 Conseil de prud’hommes est demandée, la Cour civile statue. Si elle déclare
 la récusation fondée, elle renvoie le jugement de l’affaire au Conseil de
 prud’hommes composé de membres non récusés; l’article 11, alinéa 2,
 s’applique.
-
 Locaux et
 personnel
 
 Art. 15 1 L’Etat met les locaux et le personnel nécessaires à la disposition du
 Conseil de prud’hommes.
-2
+2 Les séances du Conseil de prud’hommes ont lieu dans une salle de réunion,
 
-Les séances du Conseil de prud’hommes ont lieu dans une salle de réunion,
 à l’exclusion des salles d’audience.
 SECTION 2 : Nomination
 Principe
 
 Art. 16 1 Pour chaque section, trois assesseurs sont nommés selon les
 règles prescrites aux articles suivants.4)
-2
-
-Il ne peut être nommé qu’un juge par section dans la même entreprise.
+2 Il ne peut être nommé qu’un juge par section dans la même entreprise.
 
 4
 
 182.34
 
-3
+3 Pour les débats et le jugement, le Conseil de prud’hommes siège dans la
 
-Pour les débats et le jugement, le Conseil de prud’hommes siège dans la
 composition prévue aux articles 10 et 11.11)
 Eligibilité
 
 Art. 16a12) 1 Les assesseurs doivent avoir l'exercice des droits civils et des
 droits politiques en matière cantonale.24)
-2
+2 En outre, les candidats doivent être occupés depuis six mois au moins dans
 
-En outre, les candidats doivent être occupés depuis six mois au moins dans
 une entreprise du groupe concerné.
 Candidatures
 
 Art. 175) 1 Quatre mois avant le début de la fonction, le Tribunal cantonal
 procède, dans le Journal officiel, à un appel de candidatures en indiquant les
 formalités à remplir.
-2
+2 Les candidatures doivent parvenir au Tribunal cantonal dans les trente jours
 
-Les candidatures doivent parvenir au Tribunal cantonal dans les trente jours
 qui suivent la publication.
 3
 
@@ -267,20 +230,17 @@ Art. 185) 1 S’il y a plus de candidatures valables pour une section qu’il n�
 de postes à pourvoir, le Tribunal cantonal procède à la nomination en tenant
 compte équitablement des candidatures proposées par les organisations
 professionnelles.
-2
+2 Dans le cas contraire, les candidats sont nommés tacitement.
 
 Nomination
 complémentaire
-
-Dans le cas contraire, les candidats sont nommés tacitement.
 
 Art. 195) 1 S’il y a insuffisance de candidats dans une section, le Tribunal
 cantonal demande des propositions complémentaires aux organisations
 concernées; à défaut de propositions complémentaires valables, il suscite des
 candidatures par voie d’appel; il procède ensuite à la nomination.
-2
+2 Lorsqu’en cours de période se produit une vacance, le Tribunal cantonal
 
-Lorsqu’en cours de période se produit une vacance, le Tribunal cantonal
 procède à une nomination complémentaire, pour la fin de ladite période, sur la
 base des propositions des organisations professionnelles, selon l’alinéa 1 cidessus.
 
@@ -320,9 +280,8 @@ conciliation
 
 Art. 2226) 1 Le président du Conseil de prud'hommes ou, sur délégation de
 celui-ci, le greffier est autorité de conciliation.
-2
+2 Dans les litiges qui relèvent totalement ou partiellement de la loi fédérale du
 
-Dans les litiges qui relèvent totalement ou partiellement de la loi fédérale du
 24 mars 1995 sur l'égalité29), il est assisté de deux juges assesseurs
 représentant paritairement les employeurs et les travailleurs ainsi que les
 hommes et les femmes.
@@ -330,9 +289,7 @@ Art. 23 à 25a27)
 Représentation
 
 Art. 265)26) 1 Les parties peuvent se faire représenter par un mandataire.
-2
-
-Sont admis comme mandataires à titre professionnel :
+2 Sont admis comme mandataires à titre professionnel :
 
 a) les avocats au sens de l'article 68, alinéa 2, lettre a, du Code de procédure
 civile30);
@@ -342,9 +299,8 @@ travailleurs ou d'employeurs.
 6
 
 182.34
-3
+3 Les mandataires mentionnés à l'alinéa 2, lettre b, doivent se faire inscrire
 
-Les mandataires mentionnés à l'alinéa 2, lettre b, doivent se faire inscrire
 sur la liste tenue à cet effet par le Tribunal de première instance.
 Art. 27 à 3427)
 SECTION 2 : Voies de recours
@@ -355,15 +311,12 @@ SECTION 4 : Frais et dépens
 Frais
 
 Art. 395)21) 1 La procédure devant le Conseil de prud'hommes est gratuite
-dans les litiges dont la valeur litigieuse ne dépasse pas 30 000 francs. L'article
-343, alinéa 3, du Code des obligations est réservé.
-2
+dans les litiges dont la valeur litigieuse ne dépasse pas 30 000 francs.32)
+2 Lorsque la valeur litigieuse est supérieure, le décret fixant les émoluments
 
-Lorsque la valeur litigieuse est supérieure, le décret fixant les émoluments
 judiciaires23) s'applique.
-3
+3 La conciliation devant le président est exempte d'émoluments et de débours.
 
-La conciliation devant le président est exempte d'émoluments et de débours.
 Toutefois, dans les litiges dont la valeur litigieuse dépasse 30 000 francs, le
 président peut en percevoir conformément au décret fixant les émoluments
 judiciaires23), sans être tenu de prélever une avance :
@@ -371,9 +324,7 @@ a) si l'affaire nécessite un travail d'une importance particulière, notamment
 lorsqu'elle prend beaucoup de temps ou est complexe; ou
 b) si une partie viole des règles de procédure ou agit de manière téméraire
 ou abusive.
-4
-
-Le juge statue sur les dépens selon l'équité.
+4 …33)
 
 Art. 4022)
 Art. 416)
@@ -391,7 +342,7 @@ Abrogation
 Art. 44 Sous réserve de l'article 42, alinéa 3, de la présente loi, le décret du 6
 décembre 1978 sur les tribunaux du travail est abrogé.
 Art. 4527)
-Art. 46 La loi du 9 novembre 1978 sur la formation professionnelle16) est
+Art. 46 La loi du 9 novembre 1978 sur la formation professionnelle 16) est
 modifiée comme il suit :
 Article 83, alinéas 2 et 3
 …17)
@@ -425,17 +376,10 @@ Le secrétaire : Jean-Claude Montavon
 
 Dispositions transitoires et finales de la modification du 4 décembre
 1986
-1
+1 La présente modification est soumise au référendum facultatif.
+2 Le Gouvernement en fixe l'entrée en vigueur 19).
+3 Les procédures en cours sont liquidées conformément au droit qui était en
 
-La présente modification est soumise au référendum facultatif.
-
-2
-
-Le Gouvernement en fixe l'entrée en vigueur19).
-
-3
-
-Les procédures en cours sont liquidées conformément au droit qui était en
 vigueur au début de la litispendance.
 4
 
@@ -449,87 +393,62 @@ l'article 8, ancienne teneur.
 
 RS 220
 RSJU 101
-3)
-RSJU 181.1
-4)
-Nouvelle teneur selon le ch. IV de la loi du 13 septembre 2000 modifiant les actes
-législatifs liés à la réforme de la justice, en vigueur depuis le 1er janvier 2001
-5)
-Nouvelle teneur selon le ch. I de la loi du 4 décembre 1986, en vigueur depuis le 1er mars
+3) RSJU 181.1
+4) Nouvelle teneur selon le ch. IV de la loi du 13 septembre 2000 modifiant les actes
+législatifs liés à la réforme de la justice, en vigueur depuis le 1 er janvier 2001
+5) Nouvelle teneur selon le ch. I de la loi du 4 décembre 1986, en vigueur depuis le 1 er mars
 1987
-6)
-Abrogé par le ch. I de la loi du 4 décembre 1986, en vigueur depuis le 1er mars 1987
-7)
-Introduit(e) par le ch. I de la loi du 4 décembre 1986, en vigueur depuis le 1er mars 1987
-8)
-RSJU 271.1
-9)
-RS 279; RSJU 279.2
-10)
-Abrogé par le ch. IV de la loi du 13 septembre 2000 modifiant les actes législatifs liés à la
+6) Abrogé par le ch. I de la loi du 4 décembre 1986, en vigueur depuis le 1er mars 1987
+7) Introduit(e) par le ch. I de la loi du 4 décembre 1986, en vigueur depuis le 1 er mars 1987
+8) RSJU 271.1
+9) RS 279; RSJU 279.2
+10) Abrogé par le ch. IV de la loi du 13 septembre 2000 modifiant les actes législatifs liés à la
 réforme de la justice, en vigueur depuis le 1er janvier 2001
-11)
-Abrogé par le ch. I de la loi du 4 décembre 1986, en vigueur depuis le 1er mars 1987.
+11) Abrogé par le ch. I de la loi du 4 décembre 1986, en vigueur depuis le 1 er mars 1987.
 Nouvelle teneur selon le ch. IV de la loi du 13 septembre 2000 modifiant les actes
-législatifs liés à la réforme de la justice, en vigueur depuis le 1er janvier 2001
-12)
-Introduit par le ch. I de la loi du 4 décembre 1986, en vigueur depuis le 1er mars 1987.
+législatifs liés à la réforme de la justice, en vigueur depuis le 1 er janvier 2001
+12) Introduit par le ch. I de la loi du 4 décembre 1986, en vigueur depuis le 1 er mars 1987.
 Nouvelle teneur selon le ch. IV de la loi du 13 septembre 2000 modifiant les actes
-législatifs liés à la réforme de la justice, en vigueur depuis le 1er janvier 2001
-13)
-RSJU 188.11
-14)
-Nouvelle teneur selon la section 3 de la loi du 20 septembre 1995, en vigueur depuis le 1er
+législatifs liés à la réforme de la justice, en vigueur depuis le 1 er janvier 2001
+13) RSJU 188.11
+14) Nouvelle teneur selon la section 3 de la loi du 20 septembre 1995, en vigueur depuis le 1er
 janvier 1996
-15)
-Texte inséré dans ledit Code
-16)
-RSJU 413.11
-17)
-Texte inséré dans ladite loi
-18)
-Art. 7 à 9 et 16 à 19 : 15 septembre 1983. Autres dispositions : 1er janvier 1984
+15) Texte inséré dans ledit Code
+16) RSJU 413.11
+17) Texte inséré dans ladite loi
+18) Art. 7 à 9 et 16 à 19 : 15 septembre 1983. Autres dispositions : 1er janvier 1984
 2)
 
 9
 
 182.34
 
-19)
+19) 1er mars 1987
+20) Nouvelle
 
-1er mars 1987
-Nouvelle teneur selon le ch. IX de la loi du 1er septembre 2010 modifiant les actes
-législatifs liés à la prolongation de la législature, en vigueur depuis le 1er décembre 2010
-21)
-Nouvelle teneur selon le ch. IV de la loi du 24 mars 2010 modifiant des actes législatifs liés
-à la révision de la législation sur les émoluments, en vigueur depuis le 1er janvier 2011
-22)
-Abrogé par le ch. IV de la loi du 24 mars 2010 modifiant des actes législatifs liés à la
-révision de la législation sur les émoluments, en vigueur depuis le 1er janvier 2011
-23)
-RSJU 176.511
-24)
-Nouvelle teneur selon l'art. 74a, chiffre 3, de la loi d'organisation judiciaire (RSJU 181.1),
+teneur selon le ch. IX de la loi du 1 er septembre 2010 modifiant les actes
+législatifs liés à la prolongation de la législature, en vigueur depuis le 1 er décembre 2010
+21) Nouvelle teneur selon le ch. IV de la loi du 24 mars 2010 modifiant des actes législatifs liés
+à la révision de la législation sur les émoluments, en vigueur depuis le 1 er janvier 2011
+22) Abrogé par le ch. IV de la loi du 24 mars 2010 modifiant des actes législatifs liés à la
+révision de la législation sur les émoluments, en vigueur depuis le 1 er janvier 2011
+23) RSJU 176.511
+24) Nouvelle teneur selon l'art. 74a, chiffre 3, de la loi d'organisation judiciaire (RSJU 181.1),
 en vigueur depuis le 1er janvier 2011
-25)
-Introduit par l'art. 74a, chiffre 3, de la loi d'organisation judiciaire, en vigueur depuis le
+25) Introduit par l'art. 74a, chiffre 3, de la loi d'organisation judiciaire, en vigueur depuis le
 1er janvier 2011
-26)
-Nouvelle teneur selon l'art. 17, chiffre 2, de la loi d'introduction du Code de procédure civile
+26) Nouvelle teneur selon l'art. 17, chiffre 2, de la loi d'introduction du Code de procédure civile
 suisse du 16 juin 2010 (RSJU 271.1), en vigueur depuis le 1er janvier 2011
-27)
-Abrogé(s) par l'art. 17, chiffre 2, de la loi d'introduction du Code de procédure civile suisse
+27) Abrogé(s) par l'art. 17, chiffre 2, de la loi d'introduction du Code de procédure civile suisse
 du 16 juin 2010 (RSJU 271.1), en vigueur depuis le 1er janvier 2011
-28)
-RS 281.1
-29)
-RS 151.1
-30)
-RS 272
-31)
-Nouvelle teneur selon le ch. XI de la loi du 1er octobre 2014 portant modification des actes
+28) RS 281.1
+29) RS 151.1
+30) RS 272
+31) Nouvelle teneur selon le ch. XI de la loi du 1er octobre 2014 portant modification des actes
 législatifs liés au changement de statut des magistrats, fonctionnaires, employés de l’Etat
 et des enseignants, en vigueur depuis le 1er janvier 2015
-20)
+32) Nouvelle teneur selon le ch. I de la loi du 9 décembre 2015, en vigueur depuis le 1 er mars
+2016
+33) Abrogé par le ch. I de la loi du 9 décembre 2015, en vigueur depuis le 1 er mars 2016
 
 10
