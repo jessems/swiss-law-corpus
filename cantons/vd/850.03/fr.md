@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "850.03"
 title: "LOI sur l'harmonisation et la coordination de l'octroi des prestations sociales et d'aide à la formation et au logement cantonales vaudoises"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/136117/fr"
+version: "2016-03-01"
+source: "https://www.lexfind.ch/tolv/136120/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24295"
 format: "pdf"
 ---
 
-Adopté le 09.11.2010, entrée en vigueur le 01.01.2013 - Etat au 01.08.2013 (en vigueur)
+Adopté le 09.11.2010, entrée en vigueur le 01.01.2013 - Etat au 01.03.2016 (en vigueur)
 
 LOI
 850.03
@@ -51,13 +51,13 @@ a. prestations catégorielles :
 – aides aux études et à la formation professionnelle, à l'exception des frais d'étude, d'écolage et de matériel d'étude.
 b. prestations circonstancielles :
 – prestations d'aide et de maintien à domicile au sens de l'article 4a de la loi sur l'aide aux personnes recourant à
-l'action médico-socialeB ;
+l'action médico-sociale A;
 – allocation en faveur des familles s'occupant d'un mineur handicapé à domicile ;
 – allocations maternité cantonales ;
 – contributions aux coûts d'accompagnement de mineurs dans le milieu familial ou placés hors milieu familial ;
 – attribution d'un logement liée à l'aide à la pierre ;
 – aide individuelle à l'hébergement des personnes handicapées ou en grandes difficultés sociales ;
-– offre d'accueil de jour des enfants (en vigueur au 01.08.2018).
+– offre d'accueil de jour des enfants (en vigueur au 01.08.2018)B.
 Art. 3
 Terminologie
 1
@@ -94,16 +94,18 @@ Chapitre III
 Revenu déterminant unifié et unité économique de référence
 
 Art. 6
-Revenu déterminant unifié
+Revenu déterminant unifié1
 1
 Le revenu déterminant unifié sert de base pour le calcul du droit à une prestation au sens de la présente loi.
 2
 Il est constitué comme suit :
-a. du revenu net au sens de la loi sur les impôts directs cantonaux (ci-après : LI) A, majoré des montants affectés aux
-formes reconnues de prévoyance individuelle liée (3e pilier A), ainsi que du montant net dépassant les déductions
-forfaitaires pour frais d'entretien d'immeubles et investissements destinés à économiser l'énergie et à ménager
-l'environnement ;
-b. d'un quinzième de la fortune imposable au sens de la LI.
+a. du revenu net au sens de la loi sur les impôts directs cantonaux (ci-après : LIA) A, majoré des montants affectés aux
+formes reconnues de prévoyance individuelle liée (3e pilier A), du montant net dépassant les déductions forfaitaires
+pour frais d'entretien d'immeubles et investissements destinés à économiser l'énergie et à ménager l'environnement,
+des pertes commerciales de l'activité indépendante, des pertes commerciales non compensées ainsi que des pertes
+sur participations commerciales qualifiées ;
+b. d'un quinzième du montant composé de la fortune nette au sens de la LI, majorée de l'ensemble des dettes privées et
+d'exploitation, y compris celles garanties par gage immobilier. Les articles 7 et 7a demeurent réservés.
 3
 La législation spéciale peut tenir compte du fait que la personne titulaire du droit s'est dessaisie d'éléments de revenu ou
 de fortune sans contrepartie équitable ou qu'elle a renoncé à des éléments de revenu en ne mettant pas toute sa capacité de
@@ -115,11 +117,11 @@ charges non reconnues par la LI.
 Le Conseil d'Etat règle le calcul du revenu déterminant des personnes ne disposant pas de taxation fiscale, notamment les
 contribuables imposés à la source, ainsi que des personnes disposant d'une taxation non entrée en force ou taxées d'office.
 Art. 7
-Fortune immobilière
+Fortune immobilière1
 1
-Lorsque la personne titulaire du droit est propriétaire d'un immeuble qui lui sert de demeure permanente, seule la valeur
-fiscale de l'immeuble supérieure à une franchise fixée par le Conseil d'Etat entre en considération au titre de fortune au sens
-de l'article 6, alinéa 2, lettre b).
+Lorsqu'un membre de l'unité économique de référence est propriétaire d'un immeuble qui lui sert de demeure permanente,
+seule la valeur fiscale de l'immeuble supérieure à une franchise par unité économique fixée par le Conseil d'Etat entre en
+considération au titre de fortune au sens de l'article 6, alinéa 2, lettre b).
 Art. 8
 Période fiscale de référence
 1
@@ -164,16 +166,17 @@ déterminant de la prestation demandée et renseigne sur les prestations exigibl
 Elle répertorie les coordonnées personnelles des personnes faisant partie d'une unité économique de référence, les
 prestations financières relevant du revenu d'insertion, ainsi que sur les prestations complémentaires AVS/AI, sous réserve
 de l'article 12, alinéa 4.
-4
-Dans le cadre de l'échange des données, les autorités mentionnées à l'article 12 sont habilitées à utiliser systématiquement
-le numéro d'assuré au sens de l'article 50e de la loi fédérale sur l'assurance-vieillesse et survivants A.
 
 Politique et organisation sociale
 
 850.03
 
+4
+
+Dans le cadre de l'échange des données, les autorités mentionnées à l'article 12 sont habilitées à utiliser systématiquement
+le numéro d'assuré au sens de l'article 50e de la loi fédérale sur l'assurance-vieillesse et survivants A.
 Art. 12
-Traitement des données
+Traitement des données1
 1
 Les autorités chargées du traitement des demandes et de l'attribution des prestations énumérées à l'article 2 échangent, par
 l'intermédiaire de la base centralisée des données, les données mentionnées à l'article 11. A cette fin, elles communiquent
@@ -183,6 +186,10 @@ d'application de la loi sur la protection des mineurs Ane communiquent pas de do
 Les autorités d'application de la loi sur l'action sociale vaudoise B, de l'assistance judiciaire Cet des prestations
 complémentaires cantonales pour familles Dont également accès aux données nécessaires pour l'accomplissement de leurs
 tâches.
+2bis
+Le Conseil d'Etat peut autoriser les autorités cantonales ou communales chargées d'appliquer des règlementations
+renvoyant à la présente loi pour définir un revenu déterminant à traiter les données nécessaires à l'accomplissement de leurs
+tâches. Il fait figurer les autorités concernées dans une liste annexée au règlement d'application de la présente loi.
 3
 L'Administration cantonale des impôts, le Service cantonal en charge des relations avec la Confédération en matière de
 registres des habitants et autres registres de personnes au sens de l'article 9 de la loi fédérale sur l'harmonisation des
@@ -238,7 +245,7 @@ Art. 17
 Mise en application de la loi
 1
 Dès son entrée en vigueur, la présente loi est applicable aux demandes pendantes de prestations au sens de l'article 2.
-(Entrée en vigueur différée)A
+(Entrée en vigueur au 01.08.2016)A
 Art. 18
 Evaluation
 1
@@ -246,20 +253,21 @@ Les effets de la présente loi sont évalués deux ans après son entrée en vig
 extérieure désignée par le Conseil d'Etat.
 2
 Le Conseil d'Etat présente au Grand Conseil un rapport communiquant les résultats de cette évaluation.
+
+850.03
+
+L. sur l'harmonisation des prestations sociales
+
 Art. 19
 Entrée en vigueur
 1
 Le règlement des litiges qui pourraient survenir entre cantons signataires dans le cadre de l’application du présent accord
 intervient selon la procédure définie dans l’accord-cadre du 24 juin 2005 pour la collaboration intercantonale assortie d’une
 compensation des charges (accord-cadre, ACI)A.
-
-850.03
 Entrée en vigueur : 01.01.2013
 
-L. sur l'harmonisation des prestations sociales
-
 en vigueur
-Etat au 01.08.2013
+Etat au 01.03.2016
 
 Tableau des modifications ( LHPS )
 
@@ -354,7 +362,51 @@ historique
 
 17
 
-Inconnue
+01.08.2016
+
+850.03-01
+
+modif. diff. le 08.12.2015 (RA/FAO 15.12.2015)
+
+ev le 01.03.2016
+
+(RA/FAO 15.03.2016)
+Actes liés
+
+Art.
+6
+
+Alinéa(s)
+2
+
+7
+
+1
+
+7a
+12
+
+En vigueur le
+
+01.01.2017
+2bis
+
+Etat
+Modification
+
+historique
+
+Modification
+
+historique
+
+Introduction
+
+historique
+
+Introduction
+
+historique
 
 850.03
 
@@ -369,7 +421,8 @@ d'aide à la formation et au logement cantonales vaudoises (LHPS)
 du 09.11.2010
 
 Art. 2 lien vers article
-Comm. B : Loi du 11.12.1991 d'aide aux personnes recourant à l'action médico-social ( RSV 850.11)
+Comm. A : Loi du 11.12.1991 d'aide aux personnes recourant à l'action médico-social ( RSV 850.11)
+Comm. B : Voir arrêté de mise en vigueur du 30.05.2012 (RL 170.50)
 
 Art. 6 lien vers article
 Comm. A : Loi du 04.07.2000 sur les impôts directs cantonaux (RSV 642.11)
@@ -400,7 +453,7 @@ Comm. A : Loi du 25.05.1981 sur les ﬁchiers informatiques et la protection des
 172.65)
 
 Art. 17 lien vers article
-Comm. A : Voir arrêté de mise en vigueur du 30.05.2012, état au 31.03.2015 (RL 170.50)
+Comm. A : Voir arrêté de mise en vigueur du 30.05.2012 (RL 170.50)
 
 Art. 19 lien vers article
 Comm. A : Accord-cadre du 24.06.2005 pour la collaboration intercantonale assortie d'une compensation des
