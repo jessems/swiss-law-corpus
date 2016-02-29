@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/58"
 title: "Ordinanza del DATEC del 18 gennaio 2011 sulla contabilità delle imprese concessionarie (OCIC)"
 short: "OCIC"
 lang: "it"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/58/20110101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-58-20110101-it-pdf-a.pdf"
+version: "2016-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/58/20160301/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-58-20160301-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla contabilità delle imprese concessionarie
 742.221
 
 (OCIC)
-del 18 gennaio 2011 (Stato 1° gennaio 2011)
+del 18 gennaio 2011 (Stato 1° marzo 2016)
 
 Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia
 e delle comunicazioni (DATEC),
@@ -54,6 +54,9 @@ settore: tutte le offerte dello stesso genere di un’impresa; un singolo settor
 riunisce in particolare:
 1. le linee del traffico regionale viaggiatori,
 2. le tratte dell’infrastruttura ferroviaria,
+3. le altre offerte di trasporto ordinate quali il traffico locale o il carico di
+autoveicoli,
+4. le attività accessorie;
 
 RU 2011 351
 1
@@ -64,14 +67,8 @@ RS 742.101
 1
 
 742.221
-3.
-4.
 
 Ferrovie
-
-le altre offerte di trasporto ordinate quali il traffico locale o il carico di
-autoveicoli,
-le attività accessorie;
 
 c.
 
@@ -136,12 +133,6 @@ possono chiudere i loro conti secondo norme per la presentazione dei conti ricon
 
 2
 
-RS 220
-
-Contabilità delle imprese concessionarie
-
-742.221
-
 a.
 
 il rispetto di tali norme è confermato dall’organo di revisione nel suo giudizio di verifica; e
@@ -149,6 +140,12 @@ il rispetto di tali norme è confermato dall’organo di revisione nel suo giudi
 b.
 
 le eventuali deroghe alla presente ordinanza sono state approvate dall’UFT.
+
+RS 220
+
+Contabilità delle imprese concessionarie. O del DATEC
+
+742.221
 
 3 Le imprese che hanno ricevuto indennità, contributi o mutui dalla Confederazione
 
@@ -169,8 +166,6 @@ devono presentare all’UFT la bozza del conto annuale per la verifica dell’im
 conforme dei sussidi almeno 30 giorni prima della convocazione dell’assemblea
 generale.
 2 Alla bozza va allegata la documentazione concernente:
-
-4
 
 a.
 
@@ -213,6 +208,10 @@ la documentazione della provenienza e della destinazione dei fondi nonché i
 rapporti finali relativi agli investimenti nel settore dell’infrastruttura; l’UFT
 emana direttive in materia.
 
+3 L’UFT può esigere ulteriori documenti.
+
+4
+
 RS 742.101
 
 3
@@ -221,7 +220,6 @@ RS 742.101
 
 Ferrovie
 
-3 L’UFT può esigere ulteriori documenti.
 4 Le imprese devono presentare la versione definitiva dei documenti di cui al capo-
 
 verso 2 ai Cantoni dai quali hanno ricevuto indennità, contributi o mutui entro sei
@@ -259,8 +257,8 @@ cipi degli importi lordi e della valutazione singola. Deve contenere il conto de
 nell’allegato.
 Art. 9
 
-Delimitazione tra il conto economico e il conto degli impianti
-e degli ammortamenti
+Delimitazione tra il conto economico e il conto degli impianti e degli
+ammortamenti
 
 1 Le misure che servono a garantire la durata di utilizzazione espressa dal tasso di
 ammortamento devono essere registrate come interventi di manutenzione nel conto
@@ -277,9 +275,10 @@ Iscrizione all’attivo e storno di immobilizzazioni
 
 sto. Gli impianti prodotti dall’impresa stessa vanno iscritti all’attivo ai costi di
 produzione.
+
 4
 
-Contabilità delle imprese concessionarie
+Contabilità delle imprese concessionarie. O del DATEC
 
 742.221
 
@@ -308,19 +307,46 @@ Ammortamenti e rettificazioni del valore
 struttura va applicato un tasso compreso nei margini riportati nell’allegato. La durata
 di ammortamento inizia con l’avvio dell’esercizio commerciale e termina con la
 messa fuori servizio commerciale.
-2 L’UFT
+1bis Se prima del termine della durata di utilizzazione di un impianto ne sono sostituite o rinnovate singole parti, è possibile iscrivere all’attivo e ammortizzare
+l’impianto suddividendolo in impianto principale e sottoimpianti. Se nell’allegato
+figurano sottoimpianti, una suddivisione diversa è soggetta ad autorizzazione. La
+suddivisione dell’impianto deve risultare chiaramente nel conto degli impianti e
+degli ammortamenti.5
+2 Su domanda dell’impresa, l’UFT può autorizzare un tasso di ammortamento diver-
 
-può autorizzare su domanda un tasso di ammortamento diverso se
-l’impresa dimostra che sussistono particolari condizioni di costruzione e d’esercizio
-o che la probabile durata di utilizzazione non rientra nei corrispondenti margini
-definiti per la durata di ammortamento.
+so se l’impresa:
+a.
+
+dimostra che sussistono particolari condizioni di costruzione e d’esercizio;
+
+b.
+
+motiva il fatto che la probabile durata di utilizzazione non rientra nei corrispondenti margini definiti per la durata di ammortamento; oppure
+
+c.
+
+intende ammortizzare sottoimpianti diversi da quelli indicati nell’allegato.6
 
 3 I contributi a fondo perso degli enti pubblici e di terzi per investimenti iscrivibili
 
 all’attivo, in particolare per lavori di scavo di gallerie, devono essere registrati in
 modo tale che su questa parte degli investimenti non possano essere operate rettificazioni del valore che influiscono sul risultato. In questo caso il contributo a fondo
 perso non può essere compensato con il valore d’acquisto.
+
+5
+6
+
+Introdotto dal n. I dell’O del DATEC del 5 feb. 2016, in vigore dal 1° mar. 2016
+(RU 2016 597).
+Nuovo testo giusta il n. I dell’O del DATEC del 5 feb. 2016, in vigore dal 1° mar. 2016
+(RU 2016 597).
+
+5
+
+742.221
 Art. 12
+
+Ferrovie
 
 Modifica della durata di utilizzazione
 
@@ -341,12 +367,6 @@ risultati presumibili di alienazioni nel settore dell’infrastruttura direttame
 connesse con rinnovi, ampliamenti o sostituzioni previsti devono essere iscritti
 separatamente nel piano di investimento.
 
-5
-
-742.221
-
-Ferrovie
-
 Capitolo 3:
 Conto dei costi d’esercizio e delle prestazioni e conto di previsione
 Art. 13
@@ -365,7 +385,7 @@ d’esercizio e delle prestazioni per più di una persona giuridica.
 prestazioni sia tenuto solo su un settore parziale dell’impresa.
 4 Se l’impresa tiene una rubrica settoriale per l’infrastruttura nel conto dei costi
 
-d’esercizio e delle prestazioni, l’articolo 66 capoverso 3 Lferr5 è considerato rispettato.
+d’esercizio e delle prestazioni, l’articolo 66 capoverso 3 Lferr7 è considerato rispettato.
 Art. 14
 
 Conto di previsione
@@ -381,9 +401,19 @@ più tratte per le quali i committenti versano indennità secondo la stessa chia
 ripartizione intercantonale, si può rinunciare alla strutturazione per tratte.
 3 Per le linee del settore del traffico regionale viaggiatori, oltre al conto di previsione
 devono essere documentati per ogni linea anche i ricavi commerciali dettagliati, i
+
+7
+
+6
+
+RS 742.101
+
+Contabilità delle imprese concessionarie. O del DATEC
+
+742.221
+
 costi e le indennità indicati nell’offerta inoltrata per l’anno di orario in corso, nonché
 gli ultimi dati effettivi disponibili.
-
 Art. 15
 
 Conto di previsione e conto economico per linea
@@ -396,18 +426,7 @@ previsione deve essere identico a quello del conto economico per linea.
 conto dei costi d’esercizio e delle prestazioni devono essere documentati
 separatamente i totali dei ricavi commerciali, dei costi e delle indennità di tutte le
 offerte dello stesso settore.
-
-5
-
-6
-
-RS 742.101
-
-Contabilità delle imprese concessionarie
-
 Art. 16
-
-742.221
 
 Strutturazione minima dei ricavi commerciali
 
@@ -446,7 +465,7 @@ altri ricavi di trasporti.
 
 10 per cento per prestazioni a favore di terzi, i ricavi derivanti da queste non sono
 considerati ricavi accessori ai sensi dell’articolo 29 capoverso 8 dell’ordinanza
-dell’11 novembre 20096 sulle indennità per il traffico regionale viaggiatori. Tali
+dell’11 novembre 20098 sulle indennità per il traffico regionale viaggiatori. Tali
 prestazioni devono essere registrate come attività accessoria.
 4 Nel
 
@@ -469,7 +488,17 @@ ricavi accessori.
 5 L’UFT può esigere, nel singolo caso, la documentazione di altri tipi di ricavi o
 
 concedere agevolazioni.
+
+8
+
+RS 745.16
+
+7
+
+742.221
 Art. 17
+
+Ferrovie
 
 Strutturazione minima dei costi
 
@@ -477,9 +506,6 @@ Strutturazione minima dei costi
 
 mente per ogni linea almeno i costi, i volumi di prestazioni, le unità e i costi unitari
 per:
-
-6
-
 a.
 
 la conduzione dei veicoli;
@@ -494,13 +520,6 @@ i veicoli ferroviari, suddivisi per principali tipi di composizione e per:
 1. esercizio e manutenzione,
 2. ammortamenti,
 3. interessi;
-RS 745.16
-
-7
-
-742.221
-
-Ferrovie
 
 d.
 
@@ -527,7 +546,7 @@ la riduzione della deduzione dell’imposta precedente dovuta all’indennità.
 costi per:
 a.
 
-la manutenzione dell’infrastruttura ferroviaria secondo l’articolo 62 capoverso 1 Lferr7;
+la manutenzione dell’infrastruttura ferroviaria secondo l’articolo 62 capoverso 1 Lferr9;
 
 b.
 
@@ -549,21 +568,28 @@ beneficiari di indennità della Confederazione.
 concedere agevolazioni.
 5 Se una linea è stata trasferita interamente o in parte a terzi mediante contratto
 
-d’esercizio ai sensi dell’articolo 19 dell’ordinanza del 4 novembre 20098 sul trasporto di viaggiatori, i committenti possono esigere che nel conto di previsione i costi
-dell’intera prestazione vengano strutturati secondo il capoverso 1.
+d’esercizio ai sensi dell’articolo 19 dell’ordinanza del 4 novembre 200910 sul trasporto di viaggiatori, i committenti possono esigere che nel conto di previsione i
+costi dell’intera prestazione vengano strutturati secondo il capoverso 1.
+
+9
+10
+
+8
+
+RS 742.101
+RS 745.11
+
+Contabilità delle imprese concessionarie. O del DATEC
+
 Art. 18
+
+742.221
 
 Strutturazione minima delle indennità
 
 1 Nel settore del traffico regionale viaggiatori le indennità e gli eventuali utili da
 
 attività accessorie devono essere documentati per ogni linea almeno secondo i seguenti criteri:
-
-7
-8
-
-8
-
 a.
 
 indennità ai sensi dell’articolo 28 capoverso 1 LTV;
@@ -576,20 +602,13 @@ c.
 
 utili da attività accessorie accreditati al traffico regionale viaggiatori.
 
-RS 742.101
-RS 745.11
-
-Contabilità delle imprese concessionarie
-
-742.221
-
 2 Nel settore dell’infrastruttura le indennità e gli eventuali utili da attività accessorie
 
 accreditati all’infrastruttura devono essere documentati almeno secondo i seguenti
 criteri:
 a.
 
-indennità ai sensi dell’articolo 49 Lferr9;
+indennità ai sensi dell’articolo 49 Lferr11;
 
 b.
 
@@ -605,7 +624,7 @@ essere documentato il risultato senza considerare le indennità e gli eventuali 
 attività accessorie.
 2 Le delimitazioni rispetto alla contabilità finanziaria che influenzano il risultato
 
-determinante ai fini dell’impiego degli utili, ai sensi dell’articolo 36 LTV o dell’articolo 67 Lferr10, devono essere documentate almeno per ogni settore. Le delimitazioni rispetto alla contabilità finanziaria che influenzano i costi non coperti determinanti per le indennità devono essere documentate nel conto di previsione per ogni
+determinante ai fini dell’impiego degli utili, ai sensi dell’articolo 36 LTV o dell’articolo 67 Lferr12, devono essere documentate almeno per ogni settore. Le delimitazioni rispetto alla contabilità finanziaria che influenzano i costi non coperti determinanti per le indennità devono essere documentate nel conto di previsione per ogni
 linea o tratta.
 Art. 20
 
@@ -621,6 +640,18 @@ totali dei ricavi commerciali, dei costi, delle indennità e dei volumi di prest
 nonché i relativi cambiamenti. I volumi di prestazioni comprendono i chilometri
 produttivi, le ore di orario e i viaggiatori-chilometri.
 
+11
+12
+
+RS 742.101
+RS 742.101
+
+9
+
+742.221
+
+Ferrovie
+
 Capitolo 4: Disposizioni finali
 Art. 21
 
@@ -631,23 +662,9 @@ Art. 22
 
 Diritto previgente: abrogazione
 
-L’ordinanza del DATEC del 18 dicembre 199511 sulla contabilità delle imprese di
+L’ordinanza del DATEC del 18 dicembre 199513 sulla contabilità delle imprese di
 trasporto concessionarie è abrogata.
-
-9
-10
-11
-
-RS 742.101
-RS 742.101
-[RU 1996 458, 1999 1425]
-
-9
-
-742.221
 Art. 23
-
-Ferrovie
 
 Disposizione transitoria
 
@@ -665,167 +682,229 @@ Entrata in vigore
 
 La presente ordinanza entra retroattivamente in vigore il 1° gennaio 2011.
 
+13
+
 10
+
+[RU 1996 458, 1999 1425]
 
 742.221
 
-Contabilità delle imprese concessionarie
+Contabilità delle imprese concessionarie. O del DATEC
 
-Allegato
+Allegato14
 (art. 11)
 
 Margini per gli ammortamenti
+1
+
+Impianti senza suddivisione prescritta in sottoimpianti
+
 Impianti
 
 Ammortamenti
-Tasso in per cento
+Margine tassi in per cento Durata in anni
 
-Durata in anni
-
-min.
-
-max.
-
-max.
-
-min.
+1.1
+1.1.1
+1.1.2
 
 Terreni
 Spese per terreni
-Indennizzi iscritti all’attivo in relazione a terreni
+Indennizzi iscritti all’attivo in relazione
+a terreni
 
-0,0
-1,5
+1.2
 
-0,0
-2,0
-
-–
-67
-
-–
-50
-
-Edifici per l’esercizio, l’accesso, la vendita,
-la manutenzione e l’amministrazione
+Edifici per l’esercizio, l’accesso,
+la vendita, la manutenzione e
+l’amministrazione
 Edifici
 Costruzioni leggere (capannoni)
-Cisterne, impianti di lavaggio
+
+1.2.1
+1.2.2
+1.3
+1.3.1
+1.3.2
+
+min.
+
+max.
+
+max.
+
+min.
+
+0,0
+
+0,0
+
+–
+
+–
 
 1,5
-3,0
-5,0
 
 2,0
-5,0
-10,0
 
 67
-33
-20
 
 50
-20
-10
 
 1,25
 3,0
-6,0
 
-4,0
-4,0
-20,0
+2,0
+5,0
 
 80
 33
-17
 
-25
-25
+50
+20
+
+5,0
+
+10,0
+
+20
+
+10
+
+Impianti e installazioni
+Cisterne, impianti di lavaggio
+Installazioni meccaniche ed elettriche
+in edifici e all’aperto
+Installazioni coperte o all’aperto
+per impianti di manutenzione
+dell’infrastruttura
+
+3,0
+
+20,0
+
+33
+
 5
 
 3,0
 
-4,0
+10,0
 
 33
 
-25
+10
 
-4,0
+1.4
+1.4.1
+1.4.2
+1.4.3
+
+Manufatti
+Ponti
+Gallerie
+Altri manufatti
+
+1,25
+1,0
+1,25
+
+3,0
+2,0
 3,0
 
-10,0
-8,0
+80
+100
+80
 
-25
+33
+50
 33
 
-10
-13
+1.5
+1.5.1
+
+Sede ferroviaria / via di corsa
+Sovrastruttura ferroviaria (rotaie,
+traversine, massicciate)
+3,0
+Scambi, entrate a cremagliera
+4,0
+Corpo stradale / sottostruttura (senza
+manufatti)
+1,25
+Funi, rulliere di sostegno e di ritenuta
+nonché sospensioni di funicolari e funivie 6,0
+
+4,0
+20,0
+
+33
+25
+
+25
+5
 
 4,0
 
-5,0
+80
 
 25
 
-10
+20,0
 
-4,0
+17
 
-10,0
+5
 
-25
+1.3.3
 
-10
+1.5.2
+1.5.3
+1.5.4
 
-4,0
+14
 
-10,0
-
-25
-
-10
-
-Binari
-Sottostruttura
-Sovrastruttura
-Funi, rulliere di sostegno e di ritenuta nonché
-sospensioni di funicolari e funivie
-Impianti di fornitura e trasmissione
-dell’energia elettrica
-Linee di contatto, alimentazioni e circuiti
-di ritorno, equipaggiamenti delle sottocentrali
-e dei raddrizzatori
-Sezionatori e interruttori di protezione
-Argani e freni per le funicolari e le funivie
-(se non contenuti nei dispositivi meccanici
-ed elettrici)
-Impianti di sicurezza e di telecomunicazione
-Tecnica degli apparecchi centrali e dispositivi
-di protezione per il traffico stradale e pedonale,
-segnali indicatori
-Impianti di telecomunicazione, di sorveglianza
-e radio
-Dispositivi tecnici di comando delle funicolari
-e delle funivie (se non contenuti nei dispositivi
-elettrici)
+Nuovo testo giusta il n. II dell’O del DATEC del 5 feb. 2016, in vigore dal 1° mar. 2016
+(RU 2016 597).
 
 11
 
 742.221
 
-Impianti
-
 Ferrovie
 
+Impianti
+
 Ammortamenti
-Tasso in per cento
-
-Durata in anni
-
+Margine tassi in per cento Durata in anni
 min.
+
+1.6
+1.6.1
+1.6.2
+1.6.3
+1.6.4
+
+1.7
+1.7.1
+1.7.2
+1.7.3
+1.7.4
+1.7.5
+1.7.6
+
+1.8
+1.8.1
+1.8.2
+
+1.8.3
+1.8.4
+
+1.8.5
+
+12
 
 max.
 
@@ -833,196 +912,198 @@ max.
 
 min.
 
-10,0
-
-20,0
-
-10
-
-5
-
-1,5
-
-4,0
-
-67
-
-25
-
-1,5
-5,0
-
-5,0
-10,0
-
-67
-20
-
-20
-10
-
-1,5
-
-4,0
-
-67
-
-25
-
-1,5
-3,0
-3,0
-
-3,0
 4,0
 4,0
 
-67
-33
-33
-
-33
-25
-25
-
-4,0
-
-5,0
-
-25
-
-20
-
-4,0
-
-10,0
-
-25
-
-10
-
-Impianti per la manutenzione dell’infrastruttura
-Edifici, costruzioni leggere
-Impianti coperti da tettoie o all’aperto
-Veicoli da lavoro e di servizio per l’infrastruttura
-
-1,25
-3,0
-2,0
-
-5,0
-10,0
-20,0
-
-80
 33
 50
 
+25
+25
+
+10,0
+
+33
+
+10
+
+8,0
+
+33
+
+13
+
+4,0
+
+5,0
+
+25
+
 20
+
+4,0
+
+10,0
+
+25
+
+10
+
+4,0
+4,0
+4,0
+
+10,0
+20,0
+10,0
+
+25
+25
+25
+
 10
 5
+10
 
-Veicoli e cabine
-Veicoli motore su rotaie elettrici
-Veicoli motore su rotaie e treni a carburante
-Carrozze di ferrovie e funicolari
-Cabine di funivie
-Autobus, esclusi i minibus
-Minibus
-Filobus
-Battelli
-
-3,0
 4,0
+
+20,0
+
+25
+
+5
+
+10,0
+
+33
+
+10
+
+20,0
+20,0
+
+25
+25
+
+5
+5
+
+10,0
+
+25
+
+10
+
+20,0
+
+33
+
+5
+
+Impianti per l’alimentazione
+con corrente di trazione e argani
+Linee di contatto
 3,0
+Sottocentrali, raddrizzatori e trasformatori 2,0
+Posti di sezionamento e altri impianti per
+l'alimentazione con corrente di trazione
+3,0
+Argani e freni per le funicolari e le
+funivie (se non contenuti negli impianti
+di cui al n. 1.3.2)
+3,0
+Impianti di sicurezza
+Apparati centrali
+Installazioni per il controllo della marcia
+dei treni
+Dispositivi tecnici di controllo degli
+impianti di sicurezza
+Equipaggiamento degli scambi
+Passaggi a livello e altri impianti
+di sicurezza
+Dispositivi tecnici di comando delle
+funicolari e delle funivie (se non contenuti negli impianti di cui al n. 1.6.4)
+
+Impianti a bassa tensione e
+di telecomunicazione
+Sistemi di trasmissione (cavi, conduttori a
+fibre ottiche, conduttori in rame ecc.)
+3,0
+Comunicazione dati (reti di dati) e sistemi
+di comunicazione (GSM-R, sistemi
+d’informazione alla clientela, impianti
+radio, telefonia ecc.)
 4,0
-7,0
-12,0
-5,0
+Posto di dirigenza dell'esercizio
+4,0
+Fornitura di energia elettrica (alimentazione a bassa e bassissima tensione, combinazioni di apparecchi elettrici, impianti
+ausiliari e corrente di sostituzione)
+4,0
+Sicurezza e sorveglianza: impianti di
+rivelazione d’incendio, impianti anti
+intrusione e di chiusura, segnalazione
+della linea di contatto
 3,0
-
-5,0
-7,0
-5,0
-10,0
-10,0
-15,0
-10,0
-5,0
-
-33
-25
-33
-25
-14
-8
-20
-33
-
-20
-14
-20
-10
-10
-7
-10
-20
-
-Apparecchi e programmi per l’elaborazione
-elettronica dei dati
-Impianti destinati al pubblico e impianti
-all’aperto per l’accesso, l’esercizio
-e la manutenzione
-Genio civile: marciapiedi, sottopassaggi
-e cavalcavia, strade, sentieri, piazze
-Edilizia: edifici, sale d’attesa, tetti
-Impianti di approdo per i battelli
-Impianti pubblici
-Impianti di carico isolati, strade, sentieri, piazze
-Stazioni di smistamento
-Sottostruttura
-Sovrastruttura
-Linee di contatto, alimentazioni e circuiti
-di ritorno
-Tecnica degli apparecchi centrali e dispositivi
-di protezione per il traffico stradale e pedonale,
-segnali indicatori
-Impianti di telecomunicazione, di sorveglianza
-e radio
-
-12
 
 742.221
 
-Contabilità delle imprese concessionarie
+Contabilità delle imprese concessionarie. O del DATEC
 
 Impianti
 
-Veicoli da lavoro e di servizio
-Rimorchi per il trasporto di persone e cose
-Dispositivi per la vendita, per il controllo
-d’accesso e per il conteggio delle frequenze
-Apparecchi mobili e stazionari, compresi
-i sostegni e le linee di alimentazione di energia
-Beni mobili (arredamento, apparecchi,
-arnesi e utensili)
-Beni mobili, compreso l’hardware informatico
-Se assegnato al settore infrastruttura
-secondo l’articolo 62 capoverso 2 Lferr12
-(utilizzo su pigione commisurata ai costi)
-Impianti per la manutenzione giornaliera
-del materiale rotabile
-Centrali elettriche ed elettrodotti
-Installazioni di vendita
-Locali per servizi accessori, locali di servizio
-per imprese di trasporto ferroviarie
-
-12
-
 Ammortamenti
-Tasso in per cento
+Margine tassi in per cento Durata in anni
 
-Durata in anni
+1.8.6
+
+Altri impianti a bassa tensione e di telecomunicazione
+
+1.9
+
+Impianti destinati al pubblico e
+impianti all’aperto per l’accesso,
+l’esercizio e la manutenzione
+Impianti destinati al pubblico
+(marciapiedi, pensiline, sottopassaggi
+e cavalcavia, scale, rampe, arredo
+dei marciapiedi [incl. arredamento
+delle sale d’attesa, segnaletica ecc.])
+Ascensori, scale mobili
+Altri impianti destinati al pubblico
+Accesso al traffico merci
+Impianti di approdo per i battelli
+
+1.9.1
+
+1.9.2
+1.9.3
+1.9.4
+1.9.5
+1.10
+
+Stazioni di smistamento (impianti
+e ammortamenti come per la restante
+infrastruttura ferroviaria)
+
+1.11
+
+Veicoli su rotaie per la manutenzione
+dell'infrastruttura
+
+1.12
+1.12.1
+1.12.2
+
+Veicoli stradali e battelli
+Veicoli da lavoro e di servizio
+Rimorchi per il trasporto di persone e
+cose
+Battelli
+
+1.12.3
+1.13
+1.13.1
+1.13.2
 
 min.
 
@@ -1032,64 +1113,350 @@ max.
 
 min.
 
-10,0
-7,0
-
-20,0
-10,0
-
-10
-14
-
-5
-10
-
-10,0
+4,0
 
 20,0
 
-10
+25
 
 5
 
+1,5
+
+4,0
+
+67
+
+25
+
+1,5
 5,0
+1,5
+1,25
+5,0
+
+4,0
+20,0
+5,0
+4,0
+10,0
+
+67
+20
+67
+80
+20
+
+25
+5
+20
+25
+10
+
+2,0
+
+20,0
+
+50
+
+5
+
+10,0
+
+20,0
+
+10
+
+5
+
+7,0
+2,5
+
+10,0
+5,0
+
+14
+40
+
+10
+20
+
+20,0
+
+10
+
+5
 
 25,0
 
-20
+33
 
 4
 
+Dispositivi per la vendita e beni mobili
+(arredamento, apparecchi e utensili)
+Dispositivi per la vendita, parchimetri,
+dispositivi per il controllo d’accesso e per
+il conteggio delle frequenze
+10,0
+Beni mobili, hardware e software,
+inventario dei locali di vendita nonché
+strutture mobili dei veicoli
 3,0
-
-20,0
-
-33
-
-5
-
-3,0
-3,0
-3,0
-
-4,0
-4,0
-5,0
-
-33
-33
-33
-
-25
-25
-20
-
-RS 742.101
 
 13
 
 742.221
 
+Ferrovie
+
+Impianti
+
+Ammortamenti
+Margine tassi in per cento Durata in anni
+
+1.14
+
+1.14.1
+1.14.2
+1.14.3
+1.14.4
+
+2
+
+min.
+
+max.
+
+max.
+
+min.
+
+Se assegnati al settore infrastruttura
+secondo l’articolo 62 capoverso 2
+Lferr15 (utilizzo su pigione commisurata ai costi)
+Impianti per la manutenzione giornaliera
+del materiale rotabile
+3,0
+Centrali elettriche ed elettrodotti
+3,0
+Impianti di vendita (inventario dei locali
+di vendita)
+3,0
+Locali per servizi accessori, locali
+di servizio per imprese di trasporto
+ferroviarie
+2,0
+
+20,0
+4,0
+
+33
+33
+
+5
+25
+
+5,0
+
+33
+
+20
+
+5,0
+
+50
+
+20
+
+Impianti con suddivisione prescritta in sottoimpianti
+
+Impianti
+
+Sottoimpianti
+
+2.1 Veicoli su rotaie e
+cabine di funivie
+2.1.1 Veicoli motore su
+rotaie elettrici
+2.1.2 Veicoli motore su
+rotaie e treni a carburante
+2.1.3 Vagoni di ferrovie e
+funicolari
+2.1.4 Cabine di funivie
+Sottoimpianti degli
+impianti 2.1.1–2.1.4:
+Installazioni elettriche per
+la trazione e la sicurezza
+Installazioni per la
+clientela
+15
+
 14
+
+RS 742.101
+
+Ammortamenti
+Margine tassi in
+per cento
+
+Durata in anni
+
+min.
+in %
+
+max.
+in %
+
+max.
+
+min.
+
+2,5
+
+5,0
+
+40
+
+20
+
+4,0
+
+7,0
+
+25
+
+14
+
+2,5
+4,0
+
+5,0
+10,0
+
+40
+25
+
+20
+10
+
+5,0
+
+10,0
+
+20
+
+10
+
+5,0
+
+10,0
+
+20
+
+10
+
+742.221
+
+Contabilità delle imprese concessionarie. O del DATEC
+
+Impianti
+
+Sottoimpianti
+
+Ammortamenti
+Margine tassi in
+per cento
+
+Durata in anni
+
+min.
+in %
+
+max.
+in %
+
+max.
+
+min.
+
+20,0
+
+13
+
+5
+
+Sistemi d’informazione
+alla clientela/
+apparecchi di climatizzazione adeguati
+8,0
+Componenti (in particolare
+di carrelli e cerniere)
+10,0
+Motori per la trazione a
+carburante
+4,0
+
+20,0
+
+10
+
+5
+
+12,0
+
+25
+
+8
+
+7,0
+12,0
+5,0
+
+10,0
+15,0
+10,0
+
+14
+8
+20
+
+10
+7
+10
+
+5,0
+
+10,0
+
+20
+
+10
+
+8,0
+
+20,0
+
+13
+
+5
+
+2.2 Bus
+2.2.1 Autobus, esclusi i
+minibus
+2.2.2 Minibus
+2.2.3 Filobus
+Sottoimpianti degli
+impianti 2.2.1–2.2.3:
+Installazioni per la
+clientela
+Sistemi d’informazione
+alla clientela
+
+15
+
+742.221
+
+16
 
 Ferrovie
