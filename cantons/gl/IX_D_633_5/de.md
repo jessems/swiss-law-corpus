@@ -3,16 +3,16 @@ jurisdiction: "GL"
 number: "IX D/633/5"
 title: "Verordnung über die Viehsteuer"
 lang: "de"
-version: "2014-05-01"
-source: "https://www.lexfind.ch/tolv/38562/de"
+version: "2016-03-01"
+source: "https://www.lexfind.ch/tolv/38565/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7566"
 format: "pdf"
 ---
 
 IX D/633/5
-Verordnung über die Viehsteuer
-(Viehsteuerverordnung)
-Vom 22. April 2014 (Stand 1. Mai 2014)
+Verordnung über die Viehsteuer *
+(Viehsteuerverordnung, ViehStv)
+Vom 22. April 2014 (Stand 1. März 2016)
 
 Der Regierungsrat,
 gestützt auf Artikel 25 des Einführungsgesetzes zum Tierschutzgesetz und
@@ -59,10 +59,10 @@ Einzug
 
 1
 
-Die Viehsteuern werden gleichzeitig mit den Entsorgungsbeiträgen (Art. 13
-Abs. 3 Veterinärverordnung 2)) vom kantonstierärztlichen Dienst in Rechnung
-gestellt. Für die Berechnung gelten als Stichtage die Viehzählung im Mai
-und für ausserkantonale Alptiere der Tag der Alpfahrt.
+Die Viehsteuern werden dem Tierhalter oder der Tierhalterin gleichzeitig
+mit den Entsorgungsbeiträgen gemäss Artikel 13 Absatz 3 der Veterinärverordnung2) vom kantonstierärztlichen Dienst in Rechnung gestellt. Für die Berechnung gelten als Stichtage die Viehzählung gemäss landwirtschaftlicher
+Betriebsdatenerhebung und für ausserkantonale Alptiere der Tag der
+Alpfahrt. *
 Art. 3
 
 Kostentragung im Schadenfall
@@ -70,14 +70,6 @@ Kostentragung im Schadenfall
 1
 
 Im Schadenfall werden nur Tiere entschädigt, für welche die Viehsteuer bezahlt worden ist.
-Art. 4
-
-Rechtsschutz
-
-1
-
-Zur Erhebung der Viehsteuer werden die Rechnungen als Verfügungen
-ausgestaltet.
 
 1)
 2)
@@ -90,9 +82,85 @@ SBE 2014 10
 1
 
 IX D/633/5
-2
+Art. 4
+1
 
+Rechtsschutz
+
+Zur Erhebung der Viehsteuer werden die Rechnungen als Verfügungen
+ausgestaltet.
+2
 Gegen diese kann binnen 30 Tagen beim Kantonstierarzt oder bei der
 Kantonstierärztin Einsprache erhoben werden.
 
 2
+
+IX D/633/5
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+SBE Fundstelle
+
+26.01.2016
+
+01.03.2016
+
+Erlasstitel
+
+geändert
+
+SBE 2016 04
+
+26.01.2016
+
+01.03.2016
+
+Art. 2 Abs. 1
+
+geändert
+
+SBE 2016 04
+
+3
+
+IX D/633/5
+
+Änderungstabelle - Nach Artikel
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+SBE Fundstelle
+
+Erlasstitel
+
+26.01.2016
+
+01.03.2016
+
+geändert
+
+SBE 2016 04
+
+Art. 2 Abs. 1
+
+26.01.2016
+
+01.03.2016
+
+geändert
+
+SBE 2016 04
+
+4
