@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "122.112"
 title: "Verordnung über die Organisation des Regierungsrates und der Verwaltung"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/76356/de"
+version: "2016-03-01"
+source: "https://www.lexfind.ch/tolv/76357/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15276"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Verordnung über die Organisation des
 Regierungsrates und der Verwaltung
 (RVOV)
-Vom 11. April 2000 (Stand 1. Januar 2016)
+Vom 11. April 2000 (Stand 1. März 2016)
 
 Der Regierungsrat des Kantons Solothurn
 gestützt auf das Gesetz über die Organisation des Regierungsrates und der
@@ -317,12 +317,15 @@ bis
 
 18.08.2015
 18.08.2015
+10.11.2015
 
 01.01.2016
 01.01.2016
+01.03.2016
 
 § 18bis Abs. 2
 § 18ter
+Anhang 1
 
 6
 
@@ -351,6 +354,7 @@ Sachüberschrift
 geändert
 geändert
 aufgehoben
+Inhalt geändert
 
 GS Fundstelle
 GS 2011,12
@@ -358,6 +362,7 @@ GS 2014, 7
 GS 2015, 31
 GS 2015, 31
 GS 2015, 31
+GS 2015, 55
 
 122.112
 * Änderungstabelle - Nach Artikel
@@ -442,6 +447,12 @@ Anhang 1
 
 01.04.2014
 
+Anhang 1
+
+10.11.2015
+
+01.03.2016
+
 Änderung
 geändert
 aufgehoben
@@ -467,6 +478,7 @@ eingefügt
 eingefügt
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
 
 GS Fundstelle
 GS 2015, 31
@@ -474,6 +486,7 @@ GS 2015, 31
 GS 2015, 31
 GS 2011,12
 GS 2014, 7
+GS 2015, 55
 
 7
 
@@ -508,6 +521,7 @@ Staatsbedienstete gemäss Verantwortlichkeitsgesetz6)
 - Einkauf, Verkauf und Vertrieb von Druckerzeugnissen
 - Beschaffung von Lehrmitteln, Büchern und Büromaterial
 - Aufbewahrung und Pflege von Archivgut
+- Auskünfte aus der Kantonalen Einwohnerregisterplattform9)
 
 1)
 2)
@@ -517,6 +531,7 @@ Staatsbedienstete gemäss Verantwortlichkeitsgesetz6)
 6)
 7)
 8)
+9)
 
 STK Lemma 4 Fassung vom 21. Oktober 2003.
 STK Lemma 8 eingefügt am 28. September 2010.
@@ -526,6 +541,7 @@ STK Lemma 11 eingefügt am 28. September 2010.
 STK Lemma 12 eingefügt am 28. September 2010.
 STK Lemma 13 eingefügt am 28. September 2010.
 STK Lemma 14 eingefügt am 28. September 2010.
+STK Lemma 18 eingefügt am 10. November 2015.
 
 1
 
