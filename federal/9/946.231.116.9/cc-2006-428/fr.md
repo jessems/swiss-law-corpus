@@ -4,8 +4,8 @@ sr: "946.231.116.9"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/428"
 title: "Ordonnance du 28 juin 2006 instituant des mesures à l'encontre du Bélarus"
 lang: "fr"
-version: "2015-11-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/428/20151118/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-428-20151118-fr-pdf-a.pdf"
+version: "2016-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/428/20160301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-428-20160301-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ instituant des mesures à l’encontre du Bélarus
 
 946.231.116.9
 
-du 28 juin 2006 (Etat le 18 novembre 2015)
+du 28 juin 2006 (Etat le 1er mars 2016)
 
 Le Conseil fédéral suisse,
 vu l’art. 2 de la loi du 22 mars 2002 sur les embargos (LEmb)1,
@@ -136,7 +136,7 @@ avoirs et des ressources économiques gelés.
 Nouvelle teneur selon le ch. I 10 de l’O du 19 déc. 2012 modifiant la publication des
 annexes aux O relatives aux embargos, en vigueur depuis le 1er fév. 2013 (RO 2013 255).
 La désignation de l’unité administrative a été adaptée au 1er janv. 2015 en application de
-l’art. 16 al. 3 de l’O du 17 nov. 2014 sur les publications officielles (RS 170.512.1). Il a
+l’art. 16 al. 3 de l’O du 17 nov. 2014 sur les publications officielles (RO 2004 4937). Il a
 été tenu compte de cette mod. dans tout le texte.
 
 Mesures à l’encontre du Bélarus. O
@@ -204,15 +204,15 @@ par les sanctions financières
 4
 
 Anciennement annexe 1. Cette annexe n’est pas publiée au RO (RO 2013 255 2071 2447
-5495, 2014 795 2473 4419 4689, 2015 2725 4817). Elle peut être commandée au SECO,
-secteur Sanctions, Holzikofenweg 36, 3003 Berne ou consulté sur www.seco.admin.ch >
-Thèmes > Politique économique extérieure > Sanctions/Embargos.
+5495, 2014 795 2473 4419 4689, 2015 2725 4817, 2016 659). Elle peut être commandée
+au SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne ou consulté sur
+www.seco.admin.ch > Economie extérieure et Coopération économique > Contrôles à
+l’exportation et sanctions > Sanctions / Embargos.
 
 Mesures à l’encontre du Bélarus. O
 
 946.231.116.9
 Annexe 29
-(art. 3, al. 1)
 
 9
 
