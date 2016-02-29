@@ -4,8 +4,8 @@ sr: "631.09"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/259"
 title: "Verordnung vom 4. April 2007 über die Strafkompetenzen der Eidgenössischen Zollverwaltung"
 lang: "de"
-version: "2011-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/259/20111201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-259-20111201-de-pdf-a.pdf"
+version: "2016-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/259/20160301/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-259-20160301-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,13 +15,14 @@ Eidgenössischen Zollverwaltung
 
 631.09
 
-vom 4. April 2007 (Stand am 1. Dezember 2011)
+vom 4. April 2007 (Stand am 1. März 2016)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 47 Absatz 2 des Regierungs- und
 Verwaltungsorganisationsgesetzes vom 21. März 19971 und
 auf Artikel 130 Absatz 2 des Zollgesetzes vom 18. März 20052 (ZG),
 verordnet:
+
 Art. 1
 
 Allgemeine Zuständigkeiten
@@ -65,11 +66,6 @@ i.
 
 Artikel 14 Absatz 2 des CO2-Gesetzes vom 8. Oktober 199910;
 
-j.
-
-Artikel 22 Absatz 2 des Schwerverkehrsabgabegesetzes vom 19. Dezember
-199711;
-
 AS 2007 1793
 1
 SR 172.010
@@ -94,37 +90,41 @@ SR 641.51
 9
 SR 641.61
 10
-SR 641.71
-11
-SR 641.81
+[AS 2000 979, 2007 1411 Anhang Ziff. 10, 2009 5043 Art. 10, 2010 951, 2011 13,
+2012 351. AS 2012 6989 Art. 46]. Siehe heute: das CO2-Gesetz vom 23. Dez. 2011
+(SR 641.71).
 
 1
 
 631.09
-k.
 
 Zollordnung im Allgemeinen
 
-Artikel 56 der Alkoholverordnung vom 12. Mai 199912;
+j.11 Artikel 22 des Schwerverkehrsabgabegesetzes vom 19. Dezember 199712;
+k.
 
-l.13 Artikel 15 des Nationalstrassenabgabegesetzes vom 19. März 201014;
-m. Artikel 61a Absatz 3 des Umweltschutzgesetzes vom 7. Oktober 198315;
+Artikel 56 der Alkoholverordnung vom 12. Mai 199913;
+
+l.14
+
+Artikel 15 des Nationalstrassenabgabegesetzes vom 19. März 201015;
+
+m. Artikel 61a Absatz 3 des Umweltschutzgesetzes vom 7. Oktober 198316;
 n.
 
-Artikel 50 Absatz 2 des Lebensmittelgesetzes vom 9. Oktober 199216;
+Artikel 50 Absatz 2 des Lebensmittelgesetzes vom 9. Oktober 199217;
 
 o.
 
-Artikel 175 Absatz 2 des Landwirtschaftsgesetzes vom 29. April 199817;
+Artikel 175 Absatz 2 des Landwirtschaftsgesetzes vom 29. April 199818;
 
 p.
 
-Artikel 52 Absatz 2 des Tierseuchengesetzes vom 1. Juli 196618.
+Artikel 52 Absatz 2 des Tierseuchengesetzes vom 1. Juli 196619.
 
-2 Die
+2 Die Oberzolldirektion ist zuständig zum Erlass der Entscheide der EZV im Zu-
 
-Oberzolldirektion ist zuständig zum Erlass der Entscheide der EZV im
-Zusammenhang mit der Strafbeurteilung, soweit diese Verordnung sie nicht einer
+sammenhang mit der Strafbeurteilung, soweit diese Verordnung sie nicht einer
 anderen Stelle der EZV überträgt.
 Art. 2
 
@@ -133,6 +133,7 @@ Zuständigkeit im ordentlichen Verfahren
 Zum Erlass von Strafbescheiden und selbstständigen Einziehungsbescheiden sind
 die Zollkreisdirektionen zuständig:
 
+11
 12
 13
 14
@@ -140,6 +141,7 @@ die Zollkreisdirektionen zuständig:
 16
 17
 18
+19
 
 2
 
@@ -152,18 +154,17 @@ mehr als 0,001 Prozent bis zu einem hinterzogenen oder gefährdeten
 Abgabenbetrag von 4000 Franken,
 2. bei Bannbruch oder Zollpfandunterschlagung bis zu einem Inlandwert
 von 4000 Franken,
-3. in Fällen, die Grenzübertritte ausserhalb von Zollstrassen mit nicht veranlagten Fahrzeugen oder Inlandtransporte mit solchen Fahrzeugen
-oder irrtümlich nicht veranlagte Auslieferungen von Waren im gemeinsamen Versandverfahren betreffen;
+3. in Fällen, die Grenzübertritte ausserhalb von Zollstrassen mit nicht veranlagten Fahrzeugen oder Inlandtransporte mit solchen Fahrzeugen oder irrtümlich nicht veranlagte Auslieferungen von Waren im gemeinsamen Versandverfahren betreffen;
 
 b.
 
 bei Hinterziehung oder Gefährdung der Zollabgaben, der Mehrwertsteuer,
 der Tabaksteuer, der Biersteuer, der Automobilsteuer, der Mineralölsteuer,
 der Schwerverkehrsabgabe, der CO2-Abgabe, der Lenkungsabgabe auf
-flüchtigen organischen Verbindungen (VOC), auf «Heizöl Extraleicht» mit
-einem Schwefelgehalt von mehr als 0,1 Prozent sowie auf Benzin und
-Dieselöl mit einem Schwefelgehalt von mehr als 0,001 Prozent, die im Handelswarenverkehr von Personen, die gewerbsmässig Zollanmeldungen aus-
 
+Fassung gemäss Anhang Ziff. 1 der V vom 27. Jan. 2016, in Kraft seit 1. März 2016
+(AS 2016 513).
+SR 641.81
 SR 680.11
 Fassung gemäss Art. 11 Ziff. 1 der Nationalstrassenabgabeverordnung vom 24. Aug.
 2011, in Kraft seit 1. Dez. 2011 (AS 2011 4111).
@@ -173,23 +174,25 @@ SR 817.0
 SR 910.1
 SR 916.40
 
-Strafkompetenzen der Eidgenössischen Zollverwaltung
+Strafkompetenzen der Eidgenössischen Zollverwaltung. V
 
 631.09
 
-stellen, und von Berufschauffeuren begangen werden, bis zu einem hinterzogenen oder gefährdeten Abgabenbetrag von 20 000 Franken, sofern nicht
-gleichzeitig Bannbruch vorliegt und dieser schwerer wiegt;
+flüchtigen organischen Verbindungen (VOC), auf «Heizöl Extraleicht» mit
+einem Schwefelgehalt von mehr als 0,1 Prozent sowie auf Benzin und Dieselöl mit einem Schwefelgehalt von mehr als 0,001 Prozent, die im Handelswarenverkehr von Personen, die gewerbsmässig Zollanmeldungen ausstellen, und von Berufschauffeuren begangen werden, bis zu einem
+hinterzogenen oder gefährdeten Abgabenbetrag von 20 000 Franken, sofern
+nicht gleichzeitig Bannbruch vorliegt und dieser schwerer wiegt;
 c.
 
 bei Ordnungswidrigkeiten bis zu einem Bussenbetrag von 2000 Franken;
 
 d.
 
-bei Widerhandlungen gegen das Alkoholgesetz vom 21. Juni 193219 im
-Rahmen von Artikel 56 der Alkoholverordnung vom 12. Mai 199920;
+bei Widerhandlungen gegen das Alkoholgesetz vom 21. Juni 193220 im
+Rahmen von Artikel 56 der Alkoholverordnung vom 12. Mai 199921;
 
-e.21 bei Widerhandlungen
-19. März 201022;
+e.22 bei Widerhandlungen
+19. März 201023;
 
 gegen
 
@@ -201,15 +204,15 @@ vom
 
 f.
 
-bei Widerhandlungen gegen das Lebensmittelgesetz vom 9. Oktober 199223
+bei Widerhandlungen gegen das Lebensmittelgesetz vom 9. Oktober 199224
 bis zu einem Warenwert von 4000 Franken;
 
 g.
 
-bei Widerhandlungen gegen das Tierseuchengesetz vom 1. Juli 196624 durch
+bei Widerhandlungen gegen das Tierseuchengesetz vom 1. Juli 196625 durch
 Einfuhr von Fleisch und Fleischerzeugnissen (inkl. Fisch) in Mengen bis 100
 kg sowie Haushunden und Hauskatzen, sofern an diesen nicht gleichzeitig
-verbotene Handlungen im Sinne des Tierschutzgesetzes vom 9. März 197825
+verbotene Handlungen im Sinne des Tierschutzgesetzes vom 9. März 197826
 vorgenommen wurden.
 
 Art. 3
@@ -217,18 +220,18 @@ Art. 3
 Zuständigkeit im abgekürzten Verfahren
 
 Zum Erlass von Strafbescheiden im abgekürzten Verfahren nach Artikel 65 Absatz 1
-des Bundesgesetzes vom 22. März 197426 über das Verwaltungsstrafrecht (VStrR)
+des Bundesgesetzes vom 22. März 197427 über das Verwaltungsstrafrecht (VStrR)
 sind zuständig:
 
-19
 20
 21
 22
 23
 24
 25
-
 26
+
+27
 
 a.
 
@@ -244,14 +247,10 @@ Extraleicht» mit einem Schwefelgehalt von mehr als 0,1 Prozent sowie auf
 Benzin und Dieselöl mit einem Schwefelgehalt von mehr als 0,001 Prozent,
 die im Handelswarenverkehr von Personen, die gewerbsmässig Zollanmeldungen ausstellen, sowie von Berufschauffeuren begangen wird;
 
-c.
-
-die Zollstellen bei Übertretungen in den übrigen Fällen, sofern der vorgesehene Bussenbetrag 500 Franken nicht übersteigt.
-
 SR 680
 SR 680.11
-Fassung gemäss Art. 11 Ziff. 1 der Nationalstrassenabgabeverordnung vom 24. Aug.
-2011, in Kraft seit 1. Dez. 2011 (AS 2011 4111).
+Fassung gemäss Art. 11 Ziff. 1 der Nationalstrassenabgabeverordnung vom
+24. Aug. 2011, in Kraft seit 1. Dez. 2011 (AS 2011 4111).
 SR 741.71
 SR 817.0
 SR 916.40
@@ -263,10 +262,13 @@ SR 313.0
 3
 
 631.09
+c.
+
 Art. 4
 
 Zollordnung im Allgemeinen
 
+die Zollstellen bei Übertretungen in den übrigen Fällen, sofern der vorgesehene Bussenbetrag 500 Franken nicht übersteigt.
 Zuständigkeit zur Behandlung von Revisionsgesuchen
 
 Zur Behandlung von Revisionsgesuchen betreffend Strafbescheide der Zollstellen
