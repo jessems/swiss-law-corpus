@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "153.011.1"
 title: "Personalverordnung"
 lang: "fr"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/125955/fr"
+version: "2016-03-01"
+source: "https://www.lexfind.ch/tolv/125970/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22521"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance
 sur le personnel (OPers)
-du 18.05.2005 (état au 01.01.2016)
+du 18.05.2005 (état au 01.03.2016)
 
 Le Conseil-exécutif du canton de Berne,
 vu l’article 109, alinéa 1 de la loi du 16 septembre 2004 sur le personnel
@@ -53,9 +53,9 @@ Compétences
 
 2
 
-Toute compétence ressortissant ci-après aux chefs et cheffes d’office peut être
-déléguée aux fonctions dirigeantes équivalentes désignées comme telles par
-les Directions ou la Chancellerie d'Etat par voie d'ordonnance. *
+Toute compétence ressortissant ci-après aux chefs et cheffes d’office peut
+être déléguée aux fonctions dirigeantes équivalentes désignées comme telles
+par les Directions ou la Chancellerie d'Etat par voie d'ordonnance. *
 1)
 
 RSB 153.01
@@ -66,10 +66,11 @@ RSB 152.141
 05-42
 2)
 
-2
+153.011.1
 3
 
-153.011.1
+2
+
 S’agissant des autorités judiciaires et du Ministère public: *
 
 a
@@ -101,8 +102,9 @@ Haute école spécialisée bernoise désignées comme telles par le recteur ou l
 rectrice par voie de règlement.
 6
 
-S’agissant de la Haute Ecole Pédagogique: toute compétence ressortissant ciaprès aux Directions ou à la Chancellerie d'Etat ressortit aussi au recteur ou à
-la rectrice. Toute compétence ressortissant ci-après aux chefs et cheffes
+S’agissant de la Haute Ecole Pédagogique: toute compétence ressortissant
+ci-après aux Directions ou à la Chancellerie d'Etat ressortit aussi au recteur ou
+à la rectrice. Toute compétence ressortissant ci-après aux chefs et cheffes
 d’office ressortit aussi aux fonctions dirigeantes équivalentes de la Haute Ecole
 Pédagogique désignées comme telles par le recteur ou la rectrice par voie de
 règlement.
@@ -113,22 +115,23 @@ d’Etat ou aux chefs et cheffes d’office ressortit aussi au délégué ou à 
 déléguée à la protection des données, au chef ou à la cheffe du Contrôle des
 finances ainsi qu’au secrétaire général ou à la secrétaire générale du Grand
 Conseil. *
-Art. 3
-Egalité entre femmes et hommes
-1
-L’encouragement de la réalisation de l’égalité de fait entre femmes et hommes
-vise en particulier la répartition équilibrée des sexes à tous les échelons de la
-hiérarchie et dans toutes les fonctions de l’administration cantonale.
 
 3
 
 153.011.1
 
+Art. 3
+Egalité entre femmes et hommes
+1
+L’encouragement de la réalisation de l’égalité de fait entre femmes et
+hommes vise en particulier la répartition équilibrée des sexes à tous les
+échelons de la hiérarchie et dans toutes les fonctions de l’administration
+cantonale.
 2
 
-L’encouragement de la réalisation de l’égalité de fait entre femmes et hommes
-est une tâche de direction qui fait partie intégrante des travaux relatifs au
-personnel.
+L’encouragement de la réalisation de l’égalité de fait entre femmes et
+hommes est une tâche de direction qui fait partie intégrante des travaux relatifs
+au personnel.
 Art. 4
 Personnes handicapées *
 1
@@ -141,8 +144,8 @@ l'intégration de ces personnes. *
 Art. 5
 Harcèlement sexuel
 1
-Les Directions et la Chancellerie d’Etat protègent la dignité des femmes et des
-hommes sur les lieux de travail, ont une action préventive et prennent les
+Les Directions et la Chancellerie d’Etat protègent la dignité des femmes et
+des hommes sur les lieux de travail, ont une action préventive et prennent les
 mesures nécessaires de défense contre le harcèlement sexuel.
 2
 
@@ -154,8 +157,8 @@ vertu du sexe auquel elle appartient.
 L’Office du personnel désigne un service d’assistance externe qui se tient à la
 disposition de tous les agents et agentes de l’administration cantonale pour les
 conseiller et les assister en cas de harcèlement sexuel au poste de travail. Le
-bilinguisme est assuré. Les deux sexes sont représentés parmi les membres du
-service d’assistance externe. *
+bilinguisme est assuré. Les deux sexes sont représentés parmi les membres
+du service d’assistance externe. *
 4
 
 …*
@@ -171,20 +174,20 @@ homme. Le comité se constitue lui-même. *
 
 Les membres du service d’assistance externe et le comité spécial peuvent,
 d’entente avec la victime de harcèlement sexuel, mener des entretiens avec
-d’autres personnes concernées, notamment avec des supérieurs hiérarchiques.
-Ils sont tenus au secret de fonction. *
-
-4
+d’autres personnes concernées, notamment avec des supérieurs
+hiérarchiques. Ils sont tenus au secret de fonction. *
 
 153.011.1
+
+4
 
 7
 
 Les victimes de harcèlement sexuel peuvent déposer une dénonciation à
-l’autorité de surveillance conformément à l’article 106 LPers 1). Le comité spécial
-collabore à l’enquête qui doit être ouverte et soumet à l’autorité de surveillance
-compétente ses propositions relatives à l’admission ou au rejet de la
-dénonciation, ainsi qu’à d’éventuelles mesures et sanctions.
+l’autorité de surveillance conformément à l’article 106 LPers 1). Le comité
+spécial collabore à l’enquête qui doit être ouverte et soumet à l’autorité de
+surveillance compétente ses propositions relatives à l’admission ou au rejet de
+la dénonciation, ainsi qu’à d’éventuelles mesures et sanctions.
 Art. 6
 Données relatives au personnel
 1
@@ -209,7 +212,8 @@ Art. 7
 Surveillance au poste de travail
 1
 Les agents et agentes seront préalablement informés des mesures destinées
-à vérifier leur comportement et leurs prestations à l’aide de moyens techniques.
+à vérifier leur comportement et leurs prestations à l’aide de moyens
+techniques.
 2
 
 Les mesures adoptées dans le cadre d’une enquête de police judiciaire sont
@@ -228,7 +232,6 @@ L’Office du personnel édicte des directives sur le télétravail. Dans le cad
 ces directives, les agents et agentes concernés et leurs supérieurs
 hiérarchiques règlent le détail des prestations de télétravail dans une
 convention écrite. *
-
 1)
 2)
 
@@ -248,8 +251,8 @@ dons en nature dont la valeur marchande n’excède pas 200 francs.
 2
 
 Les agents et agentes participant à un processus d’achat ou de décision ont
-également l’interdiction d’accepter des cadeaux de courtoisie ou des avantages
-de faible importance
+également l’interdiction d’accepter des cadeaux de courtoisie ou des
+avantages de faible importance
 a
 
 si le cadeau de courtoisie ou l’avantage est offert par
@@ -292,9 +295,9 @@ d’achat ou de décision.
 En cas de doute, les agents et agentes examinent avec leurs supérieurs si
 l’invitation peut être acceptée ou non.
 
-6
-
 153.011.1
+
+6
 
 Art. 9
 Mise au concours des postes
@@ -319,8 +322,8 @@ rotation).
 Art. 9a *
 Directives et instructions de l’Office du personnel
 1
-L’Office du personnel édicte les directives et instructions nécessaires pour que
-l’exécution du droit du personnel soit uniforme et correcte.
+L’Office du personnel édicte les directives et instructions nécessaires pour
+que l’exécution du droit du personnel soit uniforme et correcte.
 
 2 Etat des postes
 Art. 10
@@ -340,16 +343,15 @@ Art. 11
 Création de postes
 1
 Les postes à durée indéterminée créés en supplément par rapport à l’année
-précédente doivent être motivés et approuvés au budget par le Conseil-exécutif
-dans le cadre de l’approbation des charges de personnel. Sont également
-soumis à autorisation les rapports de travail à durée déterminée se succédant
-sans interruption pendant plus de cinq ans (art. 16a, al. 2 LPers). *
+précédente doivent être motivés et approuvés au budget par le Conseilexécutif dans le cadre de l’approbation des charges de personnel. Sont
+également soumis à autorisation les rapports de travail à durée déterminée se
+succédant sans interruption pendant plus de cinq ans (art. 16a, al. 2 LPers). *
 2
 
 S’agissant des autorités judiciaires et du Ministère public, la Direction de la
-magistrature arrête la création de postes à durée indéterminée, pour autant qu’il
-ne s’agisse pas de nouveaux postes de juge, de procureur ou procureure ou de
-procureur ou procureure des mineurs. *
+magistrature arrête la création de postes à durée indéterminée, pour autant
+qu’il ne s’agisse pas de nouveaux postes de juge, de procureur ou procureure
+ou de procureur ou procureure des mineurs. *
 
 7
 
@@ -360,8 +362,8 @@ procureur ou procureure des mineurs. *
 En plus de l’état des postes qui a été approuvé, des postes supplémentaires
 ne peuvent être créés, dans le cadre des soldes des groupes de produits, que
 pour une durée déterminée. Cette durée ne peut dépasser de plus de douze
-mois la période pour laquelle le solde du groupe de produits a été approuvé par
-le Grand Conseil dans le budget. Le Conseil-exécutif peut restreindre la
+mois la période pour laquelle le solde du groupe de produits a été approuvé
+par le Grand Conseil dans le budget. Le Conseil-exécutif peut restreindre la
 création de postes à durée déterminée pour autant qu’elle ne concerne pas la
 Direction de la magistrature. *
 4
@@ -406,16 +408,17 @@ définitifs.
 4
 
 Si la période probatoire est écourtée en raison d’une absence au poste de
-travail, l’autorité d'engagement peut la prolonger en conséquence de deux mois
-au plus. *
+travail, l’autorité d'engagement peut la prolonger en conséquence de deux
+mois au plus. *
 5
 
-Toute prolongation de la période probatoire ou toute résiliation des rapports de
-travail intervenue durant cette période doit être signalée à l’Office du personnel.
-
-8
+Toute prolongation de la période probatoire ou toute résiliation des rapports
+de travail intervenue durant cette période doit être signalée à l’Office du
+personnel.
 
 153.011.1
+
+8
 
 Art. 14
 Compétence
@@ -436,8 +439,8 @@ administratif, des autres autorités de justice administrative indépendantes
 de l’administration et du Parquet général pour leur personnel et pour le
 personnel des autorités judiciaires et ministères publics placés sous leur
 surveillance respective, pour autant que cela ne concerne pas des
-membres d’autorités. La délégation de compétence de l’article 19, alinéa 3
-LPers est réservée;
+membres d’autorités. La délégation de compétence de l’article 19, alinéa
+3 LPers est réservée;
 d* …
 2
 S’agissant de l’Université, de la Haute école spécialisée bernoise et de la
@@ -483,8 +486,8 @@ Fin des rapports de travail par voie de résiliation
 1
 La résiliation des rapports de travail par l'employé ou l'employée intervient par
 écrit et doit être remise à l’autorité d'engagement ou à l’unité administrative
-désignée par celle-ci (art. 24 et 26 LPers 1)). La résiliation des rapports de travail
-est remise aux Directions ou à la Chancellerie d’Etat lorsque l’autorité
+désignée par celle-ci (art. 24 et 26 LPers 1)). La résiliation des rapports de
+travail est remise aux Directions ou à la Chancellerie d’Etat lorsque l’autorité
 d'engagement est le Conseil-exécutif. *
 2
 
@@ -498,10 +501,11 @@ l’Office du personnel de la fin des rapports de travail. *
 Art. 17
 Fin des rapports de travail pour d’autres motifs
 1
-Les rapports de travail prennent fin lorsque la limite d’âge prévue à l’article 14,
-alinéa 1 LPers est atteinte ou en cas de départ volontaire à la retraite anticipée.
-En outre, ils s’achèvent à concurrence du degré d’invalidité dès que l’institution
-de prévoyance compétente commence à verser une rente d’invalidité.
+Les rapports de travail prennent fin lorsque la limite d’âge prévue à l’article
+14, alinéa 1 LPers est atteinte ou en cas de départ volontaire à la retraite
+anticipée. En outre, ils s’achèvent à concurrence du degré d’invalidité dès que
+l’institution de prévoyance compétente commence à verser une rente
+d’invalidité.
 
 3.2 … *
 Art. 18
@@ -535,9 +539,9 @@ Art. 21 *
 
 RSB 153.01
 
-10
-
 153.011.1
+
+10
 
 3.3 Rapports de travail des membres d’autorité à titre principal *
 Art. 22
@@ -561,8 +565,8 @@ Une réélection ou une reconduction de la nomination est réservée.
 2
 
 Les membres d’autorité qui souhaitent démissionner au cours de leur période
-de fonction remettent leur démission à l’autorité de nomination en respectant un
-préavis de trois mois. L’autorité de nomination décide de l’acceptation de la
+de fonction remettent leur démission à l’autorité de nomination en respectant
+un préavis de trois mois. L’autorité de nomination décide de l’acceptation de la
 démission. *
 3
 
@@ -578,8 +582,8 @@ travail impliquant une modification fondamentale de la description du poste, un
 changement du lieu de travail ou de l’affectation dans l’organisation.
 2
 
-Elle peut être décidée à titre provisoire ou permanent. Les mesures de soutien
-prévues à l’article 27 sont réservées.
+Elle peut être décidée à titre provisoire ou permanent. Les mesures de
+soutien prévues à l’article 27 sont réservées.
 3
 
 La mutation n’a pas d’incidence sur le traitement.
@@ -621,8 +625,8 @@ Ces indemnités sont versées pendant deux ans au plus à compter de la date
 d'entrée en fonction au nouveau poste.
 3
 
-Les Directions et la Chancellerie d'Etat décident des indemnisations prévues à
-l’alinéa 1, après avoir reçu le corapport de l’Office du personnel.
+Les Directions et la Chancellerie d'Etat décident des indemnisations prévues
+à l’alinéa 1, après avoir reçu le corapport de l’Office du personnel.
 Art. 28
 Trajet
 1
@@ -648,9 +652,9 @@ Les éventuels soldes de vacances et autres soldes horaires sont considérés
 comme compensés s’ils n’excèdent pas au total la durée de la période de
 libération des fonctions.
 
-12
-
 153.011.1
+
+12
 
 Art. 30
 Revenus perçus au titre d’une autre activité professionnelle
@@ -720,15 +724,15 @@ Art. 30b * Contenu
 La convention de départ règle en particulier
 a
 
-la prolongation éventuelle, jusqu’à une année au maximum, de la durée de
-résiliation ordinaire prévue à l’article 25, alinéa 1 LPers ainsi que
+la prolongation éventuelle, jusqu’à une année au maximum, de la durée
+de résiliation ordinaire prévue à l’article 25, alinéa 1 LPers ainsi que
 b
 la contribution éventuelle aux coûts attestés d’un soutien externe à la
 réorientation professionnelle, jusqu’à concurrence de deux mois de
 traitement au maximum.
 2
-Le montant de l’indemnité de départ versée dans le cadre d’une convention de
-départ représente au maximum 13 mois de traitement.
+Le montant de l’indemnité de départ versée dans le cadre d’une convention
+de départ représente au maximum 13 mois de traitement.
 
 3.6.2 Résiliation des rapports de travail sans garantie de prestations
 conformément à l’article 27a de la loi sur le personnel *
@@ -747,8 +751,8 @@ Droit au traitement; règle de calcul
 1
 Le droit au traitement prend naissance le jour où commencent les rapports de
 travail et s’éteint le jour où ceux-ci prennent fin. Les dispositions relatives à la
-poursuite du versement du traitement aux membres de la famille (art. 67 LPers)
-sont réservées.
+poursuite du versement du traitement aux membres de la famille (art. 67
+LPers) sont réservées.
 2
 
 La valeur du traitement mensuel est calculée sur la base de 30 jours civils, et
@@ -761,9 +765,9 @@ Un treizième du traitement annuel est versé mensuellement. La treizième part
 est versée en deux fois, en juin et en décembre, à titre de 13 e mois de
 traitement.
 
-14
-
 153.011.1
+
+14
 
 2
 
@@ -862,25 +866,25 @@ Compétence
 Les Directions, la Chancellerie d’Etat ou les unités administratives par elles
 habilitées fixent le traitement de départ conformément aux principes fixés aux
 articles 39 et 40. En cas d’écart par rapport aux valeurs définies à l’annexe II,
-l’accord de l’Office du personnel est nécessaire. L’ordonnance du 13 septembre
-2006 concernant le traitement de départ et la progression du traitement après
-une formation professionnelle de base (ordonnance sur les échelons de départ,
-OED)1) est réservée. *
+l’accord de l’Office du personnel est nécessaire. L’ordonnance du 13
+septembre 2006 concernant le traitement de départ et la progression du
+traitement après une formation professionnelle de base (ordonnance sur les
+échelons de départ, OED)1) est réservée. *
 
 1)
 
 RSB 153.011.3
 
-16
-
 153.011.1
+
+16
 
 2
 
 Le traitement de départ des fonctions suivantes est fixé par la Direction de la
 magistrature en vertu des principes fixés aux articles 39 et 40. En cas d’écart
-par rapport aux valeurs déterminées à l’annexe II, l’Office du personnel doit être
-entendu: *
+par rapport aux valeurs déterminées à l’annexe II, l’Office du personnel doit
+être entendu: *
 a*
 b*
 
@@ -896,9 +900,9 @@ h * membres à titre principal des autorités de conciliation.
 3
 Le traitement de départ des préfets et des préfètes ainsi que des
 ecclésiastiques est fixé par la Direction de la justice, des affaires communales
-et des affaires ecclésiastiques en vertu des principes fixés aux articles 39 et 40.
-En cas d’écart par rapport aux valeurs déterminées à l’annexe II, l’accord de
-l’Office du personnel est nécessaire. *
+et des affaires ecclésiastiques en vertu des principes fixés aux articles 39 et
+40. En cas d’écart par rapport aux valeurs déterminées à l’annexe II, l’accord
+de l’Office du personnel est nécessaire. *
 4
 
 Le traitement de départ du délégué ou de la déléguée à la protection des
@@ -983,9 +987,9 @@ traitement de départ peut être fixé selon les principes des alinéas 1 à 6. 
 changements de postes qui sont nécessaires pour des raisons d’organisation
 ne donnent pas droit à l'octroi d'échelons de traitement supplémentaires.
 
-18
-
 153.011.1
+
+18
 
 Art. 41
 Affectation provisoire à un échelon de traitement inférieur
@@ -1007,9 +1011,9 @@ Art. 42
 Affectation à une classe de traitement supérieure
 1
 Si les exigences et les charges d’un poste ont nettement augmenté, celui-ci
-est affecté à une classe de traitement supérieure sur proposition de la Direction,
-de la Chancellerie d’Etat ou de la Direction de la magistrature, d’entente avec
-l’Office du personnel. *
+est affecté à une classe de traitement supérieure sur proposition de la
+Direction, de la Chancellerie d’Etat ou de la Direction de la magistrature,
+d’entente avec l’Office du personnel. *
 2
 
 L’échelon de traitement est déterminé conformément aux principes fixés à
@@ -1046,8 +1050,8 @@ prises en compte.
 
 4
 
-En cas de résiliation conformément à l’alinéa 3, l’ordonnance sur le placement
-du personnel (OPlac)1) est applicable.
+En cas de résiliation conformément à l’alinéa 3, l’ordonnance sur le
+placement du personnel (OPlac)1) est applicable.
 
 4.4 Progression individuelle du traitement
 Art. 44
@@ -1063,14 +1067,14 @@ performances et du comportement conformément à l’article 163. Elle peut
 intervenir comme suit dans la limite des moyens disponibles:
 a
 
-jusqu’à dix échelons de traitement par an pour d’excellentes performances
-(niveau d’appréciation A++),
+jusqu’à dix échelons de traitement par an pour d’excellentes
+performances (niveau d’appréciation A++),
 b
 jusqu’à six échelons de traitement par an pour de très bonnes
 performances (niveau d’appréciation A+),
 c
-jusqu’à trois échelons de traitement pour de bonnes performances (niveau
-d’appréciation A).
+jusqu’à trois échelons de traitement pour de bonnes performances
+(niveau d’appréciation A).
 3
 Aucun échelon de traitement ne peut être accordé pour des performances
 satisfaisantes (niveau d’appréciation B) ou insuffisantes (niveau d’appréciation
@@ -1100,9 +1104,9 @@ ni au sexe de la personne concernée.
 
 RSB 153.011.2
 
-20
-
 153.011.1
+
+20
 
 3
 
@@ -1219,8 +1223,8 @@ Art. 51
 Progression du traitement exceptionnelle dans des circonstances
 particulières
 1
-Le Conseil-exécutif peut, dans des circonstances particulières, accorder à une
-catégorie de personnel ou à une catégorie professionnelle une progression
+Le Conseil-exécutif peut, dans des circonstances particulières, accorder à
+une catégorie de personnel ou à une catégorie professionnelle une progression
 exceptionnelle du traitement dans les limites de la classe de traitement,
 notamment
 a
@@ -1236,9 +1240,9 @@ dans
 
 les
 
-22
-
 153.011.1
+
+22
 
 b*
 
@@ -1350,15 +1354,15 @@ La personne qui est en état d'accomplir à nouveau sans restriction ses
 activités antérieures ou des activités de même valeur bénéficie, le cas échéant,
 de l'intégralité des prestations des assurances sociales.
 
-24
-
 153.011.1
+
+24
 
 4
 
 Si les prestations de tiers versées au canton ne constituent pas un traitement
-déterminant au sens de la législation sur l’AVS, la cotisation AVS/AI/APG/AC/AA
-calculée en trop sur celles-ci n’est pas remboursée. *
+déterminant au sens de la législation sur l’AVS, la cotisation
+AVS/AI/APG/AC/AA calculée en trop sur celles-ci n’est pas remboursée. *
 Art. 57
 Obligation d’aviser; certificat médical
 1
@@ -1388,11 +1392,11 @@ se soumette à l’examen d’un médecin-conseil dans le but de clarifier la
 situation. *
 3
 
-Si l’absence se prolonge ou s’il est incertain que la personne puisse reprendre
-son travail, le service désigné par l’Office du personnel engage, d’entente avec
-le service désigné par le chef ou la cheffe d’office, le service du personnel
-décentralisé et la personne concernée, les clarifications nécessaires et les
-mesures appropriées pour appuyer la réintégration dans le processus de
+Si l’absence se prolonge ou s’il est incertain que la personne puisse
+reprendre son travail, le service désigné par l’Office du personnel engage,
+d’entente avec le service désigné par le chef ou la cheffe d’office, le service du
+personnel décentralisé et la personne concernée, les clarifications nécessaires
+et les mesures appropriées pour appuyer la réintégration dans le processus de
 travail. *
 4
 
@@ -1462,12 +1466,12 @@ Un congé payé de paternité de dix jours ouvrés est accordé aux membres du
 personnel masculins lors de la naissance de leur propre enfant.
 2
 
-Les agents et les agentes qui adoptent un enfant ont droit à un congé payé de
-dix jours ouvrés.
-
-26
+Les agents et les agentes qui adoptent un enfant ont droit à un congé payé
+de dix jours ouvrés.
 
 153.011.1
+
+26
 
 3
 
@@ -1551,8 +1555,8 @@ Le montant à restituer est compensé avec le dernier traitement.
 4
 
 Le traitement net déterminant correspond au traitement incluant les
-éventuelles allocations pour enfant et allocations d'entretien, déduction faite des
-cotisations à l’AVS/AI/APG/AC et des primes de l’assurance-accidents non
+éventuelles allocations pour enfant et allocations d'entretien, déduction faite
+des cotisations à l’AVS/AI/APG/AC et des primes de l’assurance-accidents non
 professionnels. Les autres déductions, notamment pour la caisse de pension,
 ne sont pas prises en considération.
 5
@@ -1578,9 +1582,9 @@ intégralement.
 Si la personne astreinte au service civil a accompli l’école de recrues, son
 traitement lui est versé intégralement pendant toute la durée du service civil.
 
-28
-
 153.011.1
+
+28
 
 Art. 67
 Service volontaire
@@ -1621,8 +1625,8 @@ tant que la personne astreinte au service touche la solde, le traitement lui
 est versé conformément à l’article 52;
 b
 dès que la personne astreinte au service ne touche plus de solde, le
-traitement est diminué des prestations qui lui sont allouées par l’assurance
-militaire.
+traitement est diminué des prestations qui lui sont allouées par
+l’assurance militaire.
 2
 Ces cas doivent être signalés immédiatement à l’Office du personnel.
 Art. 72
@@ -1630,8 +1634,8 @@ Remise de la carte d’avis de solde
 1
 Au terme de chaque période de service soldé, la carte d’avis de solde est
 remise au service compétent de la Direction ou de la Chancellerie d’Etat dans
-un délai d’un mois. Il en va de même lorsque le service a été accompli par jours
-isolés ou en dehors de l’horaire de travail ordinaire.
+un délai d’un mois. Il en va de même lorsque le service a été accompli par
+jours isolés ou en dehors de l’horaire de travail ordinaire.
 
 29
 
@@ -1671,11 +1675,11 @@ sont prises en compte dans le traitement.
 Art. 76
 Droit aux allocations, genres et montants des allocations *
 1
-Le droit aux allocations familiales est régi conformément aux dispositions de la
-loi fédérale du 24 mars 2006 sur les allocations familiales (loi sur les allocations
-familiales, LAFam)1), de l’ordonnance du 31 octobre 2007 sur les allocations
-familiales (ordonnance sur les allocations familiales, OAFam) 2) et de la loi
-cantonale du 11 juin 2008 sur les allocations familiales (LCAFam) 3). *
+Le droit aux allocations familiales est régi conformément aux dispositions de
+la loi fédérale du 24 mars 2006 sur les allocations familiales (loi sur les
+allocations familiales, LAFam)1), de l’ordonnance du 31 octobre 2007 sur les
+allocations familiales (ordonnance sur les allocations familiales, OAFam) 2) et de
+la loi cantonale du 11 juin 2008 sur les allocations familiales (LCAFam) 3). *
 1)
 2)
 3)
@@ -1684,10 +1688,10 @@ RS 836.2
 RS 836.21
 RSB 832.71
 
-30
+153.011.1
 2
 
-153.011.1
+30
 
 Les allocations familiales comprennent *
 
@@ -1742,8 +1746,8 @@ Art. 79
 Concours de droits *
 1
 Lorsque plusieurs personnes peuvent faire valoir un droit aux allocations
-familiales pour le même enfant en vertu du droit fédéral ou cantonal, le droit aux
-prestations est reconnu selon l’ordre de priorité suivant: *
+familiales pour le même enfant en vertu du droit fédéral ou cantonal, le droit
+aux prestations est reconnu selon l’ordre de priorité suivant: *
 a*
 
 à la personne qui exerce une activité lucrative;
@@ -1758,8 +1762,8 @@ b*
 majorité de l’enfant;
 c * à la personne chez qui l’enfant vit ou vivait la plupart du temps jusqu’à sa
 majorité;
-d * à la personne à laquelle est applicable le régime d’allocations familiales du
-canton de domicile de l’enfant;
+d * à la personne à laquelle est applicable le régime d’allocations familiales
+du canton de domicile de l’enfant;
 e * à la personne dont le revenu soumis à l’AVS d’une activité lucrative
 dépendante est le plus élevé;
 f * à la personne dont le revenu soumis à l’AVS d’une activité lucrative
@@ -1809,9 +1813,9 @@ adapte les allocations familiales au renchérissement.
 Cette adaptation intervient à hauteur de la compensation du renchérissement
 accordée pour les traitements de base.
 
-32
-
 153.011.1
+
+32
 
 5.1.2 Allocation de fonction
 Art. 80
@@ -1920,15 +1924,15 @@ fixés par le Conseil-exécutif.
 Art. 84b * 2 Allocations en cas d’empêchement de travailler
 1
 En cas d’empêchement de travailler, sans qu’il y ait faute de sa part, pour
-cause de maladie, d’accident ou de service civil ou de service militaire, l’agent a
-droit à la poursuite du versement des allocations pendant la durée de cet
-empêchement de travailler, pour autant qu’un montant total d’allocations de 500
-francs au minimum ait été exigible sur l’année de service avant le début de
+cause de maladie, d’accident ou de service civil ou de service militaire, l’agent
+a droit à la poursuite du versement des allocations pendant la durée de cet
+empêchement de travailler, pour autant qu’un montant total d’allocations de
+500 francs au minimum ait été exigible sur l’année de service avant le début de
 l’empêchement de travailler.
 
-34
-
 153.011.1
+
+34
 
 2
 
@@ -1948,10 +1952,10 @@ au cours des douze derniers mois.
 
 Le droit aux allocations durant l’empêchement de travailler prend naissance
 après un délai de carence de cinq jours ouvrés, sur présentation d’un certificat
-médical en cas de maladie ou d’accident. Le délai de carence ne s’applique pas
-si l’empêchement de travailler dure plus de cinq jours ouvrés et le droit prend
-naissance dès le premier jour. Le délai de carence s’applique à chaque cas
-fondant le droit aux allocations.
+médical en cas de maladie ou d’accident. Le délai de carence ne s’applique
+pas si l’empêchement de travailler dure plus de cinq jours ouvrés et le droit
+prend naissance dès le premier jour. Le délai de carence s’applique à chaque
+cas fondant le droit aux allocations.
 Art. 84c *
 
 Allocations pour service de garde
@@ -2039,9 +2043,9 @@ Le travail de fin de semaine donne néanmoins droit à l'allocation.
 
 RS 822.111
 
-36
-
 153.011.1
+
+36
 
 Art. 84h * 2 Obligation d’aviser
 1
@@ -2091,8 +2095,8 @@ une exécution de projet particulièrement réussie,
 une performance remarquable dans un domaine déterminé,
 une contribution déterminante dans le cadre d’un groupe,
 un engagement particulier au profit de l’unité administrative concernée,
-une intervention particulièrement efficace dans la résolution d’un problème
-ou l’exécution d’un mandat,
+une intervention particulièrement efficace dans la résolution d’un
+problème ou l’exécution d’un mandat,
 une contribution déterminante à une bonne ambiance de travail.
 
 Art. 87
@@ -2149,8 +2153,8 @@ avantages qu’elle procure.
 Art. 91
 Remise de la proposition
 1
-La proposition est en principe remise sous forme écrite, par la voie de service,
-au chef ou à la cheffe d’office.
+La proposition est en principe remise sous forme écrite, par la voie de
+service, au chef ou à la cheffe d’office.
 Art. 92
 Evaluation
 1
@@ -2161,9 +2165,9 @@ et les avantages.
 Les Directions et la Chancellerie d'Etat assurent l’uniformisation de
 l’évaluation et de l’attribution des primes dans leurs unités administratives.
 
-38
-
 153.011.1
+
+38
 
 Art. 93
 Attribution de la prime
@@ -2174,12 +2178,12 @@ de la prime octroyée sont communiqués à la Direction concernée ou à la
 Chancellerie d’Etat.
 2
 
-Le chef ou la cheffe d’office transmet à sa Direction ou à la Chancellerie d’Etat
-les propositions donnant à escompter des avantages supérieurs à la moyenne,
-en les accompagnant d’une demande d’indemnité de plus de 1000 francs. La
-Direction ou la Chancellerie d’Etat peut accorder, d’entente avec l’Office du
-personnel, une prime à la mesure des avantages et de la valeur de la
-proposition.
+Le chef ou la cheffe d’office transmet à sa Direction ou à la Chancellerie
+d’Etat les propositions donnant à escompter des avantages supérieurs à la
+moyenne, en les accompagnant d’une demande d’indemnité de plus de 1000
+francs. La Direction ou la Chancellerie d’Etat peut accorder, d’entente avec
+l’Office du personnel, une prime à la mesure des avantages et de la valeur de
+la proposition.
 Art. 94
 Aspects financiers
 1
@@ -2187,8 +2191,8 @@ La prime est imputée en tant que charge de personnel au débit de l’unité
 administrative concernée.
 2
 
-Le versement est effectué par l’Office du personnel conformément à l’annonce
-de l'unité administrative concernée.
+Le versement est effectué par l’Office du personnel conformément à
+l’annonce de l'unité administrative concernée.
 
 5.2.3 Prime de fidélité
 Art. 95
@@ -2247,9 +2251,10 @@ service.
 Art. 98
 Temps de service non déterminant ou partiellement déterminant
 1
-Le temps de service déterminant ne comprend pas la durée de la formation en
-tant qu’élève, étudiant ou étudiante, apprenti ou apprentie, stagiaire, juristestagiaire, ecclésiastique-stagiaire, assistant ou assistante auxiliaire, recrue de
-police, apprenti-infirmier ou apprentie-infirmière ou dans une fonction analogue.
+Le temps de service déterminant ne comprend pas la durée de la formation
+en tant qu’élève, étudiant ou étudiante, apprenti ou apprentie, stagiaire, juristestagiaire, ecclésiastique-stagiaire, assistant ou assistante auxiliaire, recrue de
+police, apprenti-infirmier ou apprentie-infirmière ou dans une fonction
+analogue.
 2
 
 Dans des cas particuliers, l’Office du personnel peut déclarer les activités
@@ -2271,9 +2276,9 @@ rémunération en fonction des besoins du service.
 Les décisions autorisant la conversion sont communiquées à l’Office du
 personnel.
 
-40
-
 153.011.1
+
+40
 
 5.3 Remboursement des frais
 5.3.1 Dispositions générales
@@ -2357,9 +2362,9 @@ Art. 107
 Réglementation spéciale
 1
 Si le montant des indemnités prévues à l’article 103 est insuffisant, la
-Direction, la Chancellerie d'Etat ou les unités administratives par elles habilitées
-peuvent exceptionnellement, dans des cas motivés, accorder des prestations
-plus élevées.
+Direction, la Chancellerie d'Etat ou les unités administratives par elles
+habilitées peuvent exceptionnellement, dans des cas motivés, accorder des
+prestations plus élevées.
 Art. 108
 Indemnité forfaitaire *
 1
@@ -2375,9 +2380,9 @@ Principe
 Les déplacements de service sont effectués en priorité au moyen des
 transports publics. *
 
-42
-
 153.011.1
+
+42
 
 2
 
@@ -2421,8 +2426,8 @@ Art. 112
 Pièces justificatives
 1
 Les frais occasionnés par des moyens de transport autres que les transports
-publics ne sont remboursés que sur présentation des pièces justificatives et des
-motifs.
+publics ne sont remboursés que sur présentation des pièces justificatives et
+des motifs.
 
 43
 
@@ -2436,8 +2441,8 @@ service incombe aux Directions, à la Chancellerie d'Etat et aux unités
 administratives par elles habilitées.
 2
 
-Le Conseil-exécutif fixe le montant de l’indemnité versée au kilomètre pour les
-déplacements de service effectués avec un véhicule automobile privé.
+Le Conseil-exécutif fixe le montant de l’indemnité versée au kilomètre pour
+les déplacements de service effectués avec un véhicule automobile privé.
 L’indemnité kilométrique couvre tous les frais d'utilisation et d’entretien du
 véhicule automobile privé.
 3
@@ -2460,9 +2465,9 @@ d'espèce.
 3
 
 Les dommages au véhicule seront annoncés sans délai à l’autorité qui a
-autorisé le déplacement de service, accompagnés du constat d’accident et d’un
-croquis de la situation. Si le montant des dommages est estimé à plus de 5000
-francs, il faut dans tous les cas faire appel à la police pour éclaircir les
+autorisé le déplacement de service, accompagnés du constat d’accident et
+d’un croquis de la situation. Si le montant des dommages est estimé à plus de
+5000 francs, il faut dans tous les cas faire appel à la police pour éclaircir les
 circonstances de l'accident.
 4
 
@@ -2479,9 +2484,9 @@ Directions et la Chancellerie d’Etat décident de la nécessité d’utiliser
 l’infrastructure privée et de l’ampleur de l’utilisation en fonction de l’intérêt du
 service.
 
-44
-
 153.011.1
+
+44
 
 2
 
@@ -2548,7 +2553,8 @@ personnel d’encadrement ainsi que collaborateurs et collaboratrices des
 institutions pédagogiques et socio-pédagogiques cantonales.
 2
 Les collaborateurs et collaboratrices ayant le statut de policier qui sont
-affectés aux classes de traitement 1 à 18 reçoivent un bonus-temps de 16 pourcent pour les interventions effectuées entre 20 h et 6 h. *
+affectés aux classes de traitement 1 à 18 reçoivent un bonus-temps de 16
+pour-cent pour les interventions effectuées entre 20 h et 6 h. *
 3
 
 Il est interdit d’indemniser le bonus-temps en argent liquide. *
@@ -2571,7 +2577,8 @@ Remboursement de frais
 Les requêtes d’avance ou de remboursement des frais de justice et d’avocat
 conformément à l’article 51 LPers doivent être adressées à la Direction
 compétente ou à la Chancellerie d’Etat. Après avoir requis l’avis de l’Office du
-personnel, celle-ci statue sur la requête et le cas échéant, verse les prestations.
+personnel, celle-ci statue sur la requête et le cas échéant, verse les
+prestations.
 
 5.7 Indemnité de départ
 Art. 123
@@ -2588,22 +2595,24 @@ selon l’âge et le nombre d’années de service complètes, au maximum toutef
 jusqu’à concurrence du nombre de mois restant jusqu’à la retraite ordinaire de
 la personne concernée. Le traitement mensuel brut est déterminé en tenant
 compte du degré d’occupation moyen pondéré des cinq années précédentes. *
-3
-
-Le 13e mois de traitement et les éventuelles allocations familiales et allocation
-d’entretien ne sont pas pris en compte dans le calcul de l’indemnité de départ. *
-
-46
 
 153.011.1
 
+46
+
+3
+
+Le 13e mois de traitement et les éventuelles allocations familiales et allocation
+d’entretien ne sont pas pris en compte dans le calcul de l’indemnité de
+départ. *
 4
 
 Sous réserve de l’alinéa 5, l’indemnité de départ est versée en mensualités.
 Une mensualité correspond au traitement mensuel brut calculé selon les
 alinéas 2 et 3, déduction faite des cotisations aux assurances sociales. Le
-versement des mensualités est suspendu dès que la personne concernée entre
-en fonction à un poste acceptable auprès du canton ou d’un autre employeur. *
+versement des mensualités est suspendu dès que la personne concernée
+entre en fonction à un poste acceptable auprès du canton ou d’un autre
+employeur. *
 5
 
 La mensualité est versée si la personne concernée déclare par écrit au
@@ -2637,8 +2646,13 @@ agentes concernés.
 Le travail est en principe effectué du lundi au vendredi. Il est aussi possible de
 travailler le samedi, le dimanche ou un jour férié d’un commun accord entre les
 supérieurs ou supérieures hiérarchiques et les agents ou agentes concernés. Il
-n’est, dans ce cas, pas versé d’allocation pour travail effectué en fin de semaine
-conformément à l’article 119, alinéa 1. *
+n’est, dans ce cas, pas versé d’allocation pour travail effectué en fin de
+semaine conformément à l’article 119, alinéa 1. *
+
+47
+
+153.011.1
+
 3
 
 Il y a lieu de veiller à ce que la durée du travail quotidien n’excède pas dix
@@ -2646,11 +2660,6 @@ heures et la durée hebdomadaire de travail 50 heures. Dans des cas
 exceptionnels, la durée du travail quotidien peut, d’un commun accord entre les
 supérieurs ou supérieures hiérarchiques et les agents ou agentes concernés,
 excéder douze heures. *
-
-47
-
-153.011.1
-
 4
 
 Les agents ou agentes dont la durée du travail quotidien excède sept heures
@@ -2683,8 +2692,13 @@ dans des circonstances particulières. Elles peuvent déléguer cette compétenc
 aux unités administratives fonctionnant 24 heures sur 24. *
 4
 
-Les dispositions particulières concernant certaines catégories professionnelles
-conformément à l’article 1, alinéa 3 sont réservées.
+Les
+dispositions
+particulières
+concernant
+certaines
+catégories
+professionnelles conformément à l’article 1, alinéa 3 sont réservées.
 Art. 127
 Pauses
 1
@@ -2695,6 +2709,11 @@ Horaire de travail annualisé
 1
 L’horaire de travail annualisé s’applique en principe dans l’administration
 cantonale.
+
+153.011.1
+
+48
+
 2
 
 Lorsque le mandat de l’unité administrative et l’accomplissement de ses
@@ -2703,11 +2722,6 @@ Directions, la Chancellerie d’Etat et les unités administratives par elles
 habilitées peuvent déclarer applicables d’autres types d’horaire de travail. Ce
 faisant, elles tiennent raisonnablement compte des intérêts des agents et des
 agentes.
-
-48
-
-153.011.1
-
 3
 
 Le Conseil-exécutif édicte un règlement concernant l’horaire de travail
@@ -2746,17 +2760,17 @@ Un solde négatif qui, à la fin de la période de décompte, dépasse le nombre
 maximal d’heures autorisé peut, d’entente entre l’agent ou l’agente et son
 supérieur ou sa supérieure hiérarchique, être compensé sous forme de
 déduction de salaire. *
+
+49
+
+153.011.1
+
 Art. 129a * Soldes d’heures de travail lors d’un changement de poste ou de la
 cessation des rapports de travail *
 1
 Tout solde d’heures de travail positif ou négatif doit, dans la mesure du
 possible, être compensé avant que l’agent ou l’agente concernée entre en
 fonction dans une autre unité administrative ou quitte le service du canton.
-
-49
-
-153.011.1
-
 2
 
 Un solde positif fait l’objet d’une indemnisation sur la base du traitement
@@ -2781,9 +2795,9 @@ heures. Le travail accompli jusqu’à 23 heures conformément à l’article 12
 alinéa 1 est réservé.
 2
 
-Est considéré comme travail de fin de semaine le travail accompli le dimanche
-et les jours fériés officiels entre 6 heures et 20 heures ainsi que le samedi entre
-12 heures et 20 heures. *
+Est considéré comme travail de fin de semaine le travail accompli le
+dimanche et les jours fériés officiels entre 6 heures et 20 heures ainsi que le
+samedi entre 12 heures et 20 heures. *
 Art. 131 * Femmes enceintes et mères qui allaitent
 1
 Il est interdit de prolonger la durée ordinaire convenue de la journée de travail
@@ -2799,16 +2813,16 @@ matin et l’après-midi. *
 
 Les activités exercées en station debout n’excèdent pas un total de quatre
 heures par jour à partir du sixième mois de grossesse.
+
+153.011.1
+
+50
+
 4
 
 Il est interdit de faire travailler une femme dans les huit semaines qui suivent
 son accouchement; par la suite, et jusqu’à la fin de la seizième semaine, cela
 n’est possible qu’avec son accord. *
-
-50
-
-153.011.1
-
 5
 
 Les mères qui allaitent peuvent disposer des temps nécessaires pour allaiter
@@ -2862,6 +2876,11 @@ Art. 138
 Modification du degré d’occupation
 1
 Il n’existe pas de droit à la modification du degré d’occupation.
+
+51
+
+153.011.1
+
 Art. 139
 Degré d’occupation maximal
 1
@@ -2869,10 +2888,6 @@ Les agents et agentes travaillant à temps partiel peuvent être engagés à tit
 d’appoint à des parties de postes vacantes. Les différents engagements ne
 peuvent en règle générale totaliser un degré d’occupation supérieur à 100 pour
 cent. *
-
-51
-
-153.011.1
 
 6.1.3 Partage de poste
 Art. 140
@@ -2893,8 +2908,8 @@ faire l’objet d’un partage de poste. *
 
 Cette décision se fonde sur les critères suivants: type de fonction en termes
 de processus et de contenus de travail, besoins en flux d’informations entre les
-personnes impliquées, possibilité d’assumer ensemble les responsabilités et les
-compétences, aptitude des postulants et postulantes.
+personnes impliquées, possibilité d’assumer ensemble les responsabilités et
+les compétences, aptitude des postulants et postulantes.
 Art. 142
 Rapports de travail indépendants
 1
@@ -2914,6 +2929,11 @@ Compétence
 1
 Les chefs ou cheffes d’office ou les supérieurs ou supérieures hiérarchiques
 qu’ils ont désignés sont compétents pour approuver les dates des vacances.
+
+153.011.1
+
+52
+
 Art. 144 * Durée
 1
 Les agents et agentes des classes de traitement 1 à 18 ont droit par année
@@ -2922,14 +2942,7 @@ a*
 
 25 jours ouvrés jusqu’à la fin de l’année civile au cours de laquelle ils
 atteignent l’âge de 49 ans;
-
-52
-
-153.011.1
-
-b*
-
-28 jours ouvrés à partir du début de l’année civile au cours de laquelle ils
+b * 28 jours ouvrés à partir du début de l’année civile au cours de laquelle ils
 atteignent l’âge de 50 ans, ainsi que jusqu’à la fin de l’année civile au
 cours de laquelle ils atteignent l’âge de 20 ans;
 c * 33 jours ouvrés à partir du début de l’année civile au cours de laquelle ils
@@ -2966,6 +2979,11 @@ L’agent ou l’agente qui interrompt son travail pendant plus de deux mois au
 cours d’une année civile a droit à des vacances d’une durée proportionnelle à
 son temps de travail durant cette même année civile. La durée des vacances
 ne peut en aucun cas être réduite de plus de la moitié.
+
+53
+
+153.011.1
+
 2
 
 En cas de service militaire, de service civil ou de service dans la protection
@@ -2977,15 +2995,10 @@ mois.
 Le congé payé de maternité, l’empêchement de travailler pour cause
 d’accident survenu pendant le service et la maladie professionnelle ne sont pas
 pris en compte pour la réduction des vacances. *
-
-53
-
-153.011.1
-
 4
 
-L’agent ou l’agente qui prend un congé non payé n’a pas droit à des vacances
-pendant la durée de celui-ci.
+L’agent ou l’agente qui prend un congé non payé n’a pas droit à des
+vacances pendant la durée de celui-ci.
 5
 
 Les vacances prises pendant une période d’incapacité de travail partielle sont
@@ -2993,8 +3006,8 @@ imputées intégralement.
 Art. 147
 Maladie survenant à la veille des vacances
 1
-L’agent ou l’agente qui est empêchée pour raison de maladie ou d’accident de
-prendre ses vacances à la date fixée a le droit de les reporter. Il ou elle
+L’agent ou l’agente qui est empêchée pour raison de maladie ou d’accident
+de prendre ses vacances à la date fixée a le droit de les reporter. Il ou elle
 présentera un certificat médical.
 Art. 148
 Maladie survenant pendant les vacances
@@ -3018,11 +3031,16 @@ repos. *
 
 Au moins 10 de ces 20 jours de repos doivent être pris chaque année civile
 sur le solde de vacances. *
+
+153.011.1
+
+54
+
 Art. 149a * Report sur le compte épargne-temps *
 1
 Tout solde de vacances restant en fin d’année civile est reporté sur le compte
-épargne-temps conformément à l’article 160b, alinéa 1, sous réserve de l’article
-149, alinéa 3. *
+épargne-temps conformément à l’article 160b, alinéa 1, sous réserve de
+l’article 149, alinéa 3. *
 2
 
 Les jours de repos non pris sur le minimum fixé à l’article 149, alinéa 2 sont
@@ -3032,11 +3050,6 @@ concernée. *
 
 Les jours de vacances non pris sur le minimum fixé à l’article 149, alinéa 3
 sont supprimés sans indemnisation à la fin de l’année civile concernée. *
-
-54
-
-153.011.1
-
 Art. 150
 Compensation des soldes de vacances *
 1
@@ -3074,6 +3087,11 @@ imposer la compensation.
 La veille de Vendredi saint et du jeudi de l'Ascension, la durée de travail
 obligatoire est réduite d'une heure. Il en va de même pour la veille du 1 er août
 lorsqu'elle ne tombe pas un samedi ou un dimanche.
+
+55
+
+153.011.1
+
 4
 
 Une demi-journée de congé est accordée aux agents et agentes qui prennent
@@ -3081,23 +3099,19 @@ part à la manifestation du 1er mai.
 5
 
 Si les jours fériés et les jours chômés indiqués à l’alinéa 1 tombent pendant
-une période de service militaire, de service civil ou de service dans la protection
-civile, de congés payés ou non payés, de maladie ou d’accident, ils ne sont pas
-compensés comme jours fériés. *
+une période de service militaire, de service civil ou de service dans la
+protection civile, de congés payés ou non payés, de maladie ou d’accident, ils
+ne sont pas compensés comme jours fériés. *
 6
-7
 
 …*
 
+7
+
 Les agents et agentes travaillant à temps partiel ont droit, quelle que soit la
-répartition de leur temps de travail, aux jours et demi-journées fériés ou chômés
-et à la réduction de la durée de travail obligatoire au prorata de leur degré
-d’occupation.
-
-55
-
-153.011.1
-
+répartition de leur temps de travail, aux jours et demi-journées fériés ou
+chômés et à la réduction de la durée de travail obligatoire au prorata de leur
+degré d’occupation.
 Art. 152
 Cas spéciaux
 1
@@ -3115,8 +3129,8 @@ ouvrés où sont célébrées des fêtes traditionnelles d'importance régionale
 Art. 154
 Interruption du travail pour raisons de service
 1
-Si des locaux doivent être fermés pendant les heures de travail ou qu’il ne soit
-pas possible de travailler pour d’autres raisons, notamment techniques, les
+Si des locaux doivent être fermés pendant les heures de travail ou qu’il ne
+soit pas possible de travailler pour d’autres raisons, notamment techniques, les
 heures non travaillées correspondantes sont enregistrées comme temps de
 travail. L’attribution de travaux de remplacement par les supérieurs
 hiérarchiques est réservée. *
@@ -3131,30 +3145,27 @@ Définition
 1
 Un congé est une absence autorisée sur demande pendant laquelle le
 traitement est ou n’est pas versé.
+
+153.011.1
+
+56
+
 Art. 156
 Congé payé de courte durée
 1
 Les chefs et cheffes d’office ou les services par eux habilités accordent, de
 cas en cas, les congés payés de courte durée suivants:
 a*
-b*
-c*
 
 quatre jours ouvrés au plus en cas de maladie subite ou de décès d’un
 proche,
-deux jours ouvrés au plus pour son propre mariage, en cas
+b * deux jours ouvrés au plus pour son propre mariage, en cas
 d’enregistrement d’un partenariat entre deux personnes de même sexe ou
 de déménagement,
-un jour ouvré au plus pour la journée d’information obligatoire destinée
+c * un jour ouvré au plus pour la journée d’information obligatoire destinée
 aux personnes astreintes au service militaire ou la restitution du matériel
 personnel lors de la libération des obligations militaires.
-
-56
-
-153.011.1
-
 2
-
 Le Conseil-exécutif peut, dans des cas spéciaux, en particulier en cas de
 catastrophe naturelle, accorder de manière générale à un ensemble de
 personnes bien défini des congés payés de courte durée à concurrence du
@@ -3195,6 +3206,10 @@ délégués d’associations du personnel de l’administration cantonale ou de
 ses institutions de prévoyance,
 l’utilisation du compte épargne-temps conformément à l’article 160c.
 
+57
+
+153.011.1
+
 Art. 157
 Congés non payés
 1
@@ -3202,17 +3217,13 @@ Les Directions, la Chancellerie d'Etat ou les unités administratives
 subordonnées par elles habilitées sont compétentes pour accorder des congés
 non payés.
 2
-3
 
 …*
 
+3
+
 Ni une maladie, ni un accident survenant pendant le congé non payé ne
 justifient l’interruption du congé et la reprise du versement du traitement.
-
-57
-
-153.011.1
-
 Art. 158
 Assurance pendant les congés non payés
 1
@@ -3226,8 +3237,8 @@ Art. 159 *
 Art. 160
 Communication à l’Office du personnel
 1
-L’Office du personnel est avisé immédiatement de la durée de tous les congés
-non payés qui sont accordés. *
+L’Office du personnel est avisé immédiatement de la durée de tous les
+congés non payés qui sont accordés. *
 
 6.5 Compte épargne-temps (CET) *
 Art. 160a * Objet et but
@@ -3254,6 +3265,11 @@ minimal de jours à prendre, demeurent réservées. *
 
 Si le solde maximal de 50 jours autorisé sur le CET est dépassé à la fin d’une
 année civile, l’avoir excédentaire est supprimé sans indemnisation. *
+
+153.011.1
+
+58
+
 Art. 160c * Formes d’utilisation du CET
 1
 D’entente avec le chef d’office ou la cheffe d’office ou le service habilité et à
@@ -3265,16 +3281,10 @@ b
 de congés payés,
 d’une réduction temporaire du degré d’occupation, le traitement restant
 par ailleurs inchangé, ou
-
-58
 c
-2
-
-153.011.1
-
 de congés de préretraite.
+2
 …*
-
 3
 
 Le solde disponible sur le CET fait l’objet d’une compensation financière
@@ -3303,6 +3313,10 @@ service, être sommés par leurs supérieurs hiérarchiques de réduire
 les besoins des collaborateurs et collaboratrices concernés sont pris en
 considération. L’instruction est accompagnée d’un délai de préavis approprié.
 
+59
+
+153.011.1
+
 7 Promotion des agents et des agentes
 7.1 Entretien d’évaluation périodique
 Art. 161
@@ -3315,11 +3329,6 @@ d’évaluation périodique.
 
 L’entretien d’évaluation périodique est un instrument de pilotage et de
 promotion de la qualité.
-
-59
-
-153.011.1
-
 3
 
 Il porte essentiellement sur la détermination des objectifs à atteindre, les
@@ -3334,10 +3343,10 @@ d'Etat les instruments destinés à la préparation et à la conduite de l’ent
 d’évaluation.
 2
 
-Les élément clefs des instruments de l’Office du personnel sont contraignants.
-Au surplus, les Directions et la Chancellerie d’Etat peuvent les modifier et les
-adapter aux besoins spécifiques de certains domaines ou fonctions, en
-respectant les consignes fixées aux articles 161, 163 et 164. *
+Les élément clefs des instruments de l’Office du personnel sont
+contraignants. Au surplus, les Directions et la Chancellerie d’Etat peuvent les
+modifier et les adapter aux besoins spécifiques de certains domaines ou
+fonctions, en respectant les consignes fixées aux articles 161, 163 et 164. *
 3
 
 Elles informent l’Office du personnel des adaptations auxquelles elles ont
@@ -3354,14 +3363,19 @@ tâches définies dans la description du poste.
 L’évaluation globale récapitulative et non chiffrée est réalisée selon le schéma
 suivant:
 a
+
+A++: les objectifs ou les exigences de prestations sont nettement
+dépassés dans tous les domaines essentiels (performances
+exceptionnelles);
+
+153.011.1
 b
 c
 d
 e
 
-A++: les objectifs ou les exigences de prestations sont nettement
-dépassés dans tous les domaines essentiels (performances
-exceptionnelles);
+60
+
 A+: les objectifs ou les exigences de prestations sont dépassés dans des
 domaines importants (très bonnes performances);
 A: les objectifs ou les exigences de prestations sont atteints (bonnes
@@ -3370,10 +3384,6 @@ B: les objectifs ou les exigences de prestations sont partiellement atteints
 (performances satisfaisantes);
 C: les objectifs ou les exigences de prestations ne sont pas atteints dans
 des domaines importants (performances insuffisantes).
-
-60
-
-153.011.1
 
 Art. 164
 Résultats
@@ -3397,8 +3407,9 @@ demander la révision. Cette révision est réalisée dans le cadre d’un entre
 dont le résultat est consigné par écrit.
 2
 
-S'il ou elle n'est pas d'accord avec le résultat de la révision, l'agent ou l'agente
-peut remettre une déclaration écrite en ce sens pour son dossier personnel.
+S'il ou elle n'est pas d'accord avec le résultat de la révision, l'agent ou
+l'agente peut remettre une déclaration écrite en ce sens pour son dossier
+personnel.
 Art. 166
 
 Séparation de l’entretien d’évaluation périodique et de l’évaluation
@@ -3407,6 +3418,15 @@ des performances et du comportement
 L’évaluation des performances et du comportement peut intervenir si
 nécessaire à une date différente de celle des autres aspects de l’entretien
 d’évaluation périodique.
+
+1)
+
+il faut lire: au supérieur ou à la supérieure de son supérieur ou de sa supérieure hiérarchique
+directe
+
+61
+
+153.011.1
 
 7.2 Formation et perfectionnement
 7.2.1 Généralités
@@ -3420,16 +3440,6 @@ Limitation ou exclusion du champ d’application
 1
 Pour le personnel travaillant à temps partiel, les prestations sont déterminées
 de manière appropriée en fonction du degré d’occupation.
-
-1)
-
-il faut lire: au supérieur ou à la supérieure de son supérieur ou de sa supérieure hiérarchique
-directe
-
-61
-
-153.011.1
-
 2
 
 Les agents et agentes dont les rapports de travail sont limités à moins d’un an
@@ -3466,9 +3476,14 @@ conformément à l’alinéa 3 aux agents concernés. *
 Art. 170
 Cours des Directions et de la Chancellerie d'Etat
 1
-Les Directions, la Chancellerie d'Etat, les offices et les établissements peuvent
-organiser des cours spécialisés destinés au personnel de l’ensemble de
-l’administration cantonale.
+Les Directions, la Chancellerie d'Etat, les offices et les établissements
+peuvent organiser des cours spécialisés destinés au personnel de l’ensemble
+de l’administration cantonale.
+
+153.011.1
+
+62
+
 Art. 171
 Prise en compte dans le temps de travail
 1
@@ -3480,10 +3495,6 @@ par l’employeur. *
 
 La participation à des cours de perfectionnement interne ne donne en règle
 générale pas lieu à une obligation de rembourser. *
-
-62
-
-153.011.1
 
 7.2.3 Perfectionnement externe
 Art. 172
@@ -3539,7 +3550,11 @@ Congé
 Un congé qui, selon l’intérêt du service, sera payé, partiellement payé ou non
 payé, peut être accordé pour la participation à un cours de perfectionnement
 externe. La durée du congé est fixée en jours ouvrés ou en heures.
+
+63
 2
+
+153.011.1
 
 L’autorisation du congé relève de la compétence
 
@@ -3554,18 +3569,14 @@ elles habilitées pour les congés d’une durée supérieure à dix jours par
 cours;
 …
 
-63
-
-153.011.1
-
 Art. 175a * Enregistrement des contributions à la formation et au
 perfectionnement
 1
 Les contributions à la formation et au perfectionnement externes sont
 directement versées aux agents et agentes via PERSISKA. Elles sont
 annoncées individuellement, conformément aux consignes déterminantes du
-droit fiscal, au service de l’Office du personnel compétent pour le traitement des
-salaires. *
+droit fiscal, au service de l’Office du personnel compétent pour le traitement
+des salaires. *
 2
 
 Les cours de perfectionnement interne proposés par l’Office du personnel ne
@@ -3595,6 +3606,11 @@ Préparation et remise de l’engagement
 L’unité administrative qui présente la demande établit le contrat portant sur
 l’octroi d’une contribution ou d’un congé ainsi que sur l’obligation de
 rembourser, et en remet une copie signée à l’Office du personnel.
+
+153.011.1
+
+64
+
 Art. 178
 Naissance de l’obligation de rembourser
 1
@@ -3605,15 +3621,11 @@ cours de sa formation ou dans un délai déterminé après celle-ci. *
 
 L’article 181 est réservé. *
 
-64
-
-153.011.1
-
 Art. 178a * Obligations de remboursement assumées par l’employeur
 1
-S’agissant des obligations de remboursement envers d’autres employeurs que
-le canton assume conformément à l’article 93, alinéa 4 LPers, l’obligation de
-rembourser naît dans les conditions suivantes:
+S’agissant des obligations de remboursement envers d’autres employeurs
+que le canton assume conformément à l’article 93, alinéa 4 LPers, l’obligation
+de rembourser naît dans les conditions suivantes:
 a
 
 lorsque les rapports de travail prennent fin au cours de la période d’essai,
@@ -3646,21 +3658,23 @@ Etendue de l’obligation de rembourser
 Le montant à rembourser en vertu de l’article 179 est le suivant: *
 a
 b
-c*
 
 100 pour cent du montant total des frais si le perfectionnement est
 interrompu avant la fin;
 100 pour cent du montant total des frais si la personne concernée quitte le
 service du canton pendant le cours de perfectionnement ou dans l'année
 qui suit la fin du cours;
-deux tiers du montant des frais si la personne concernée quitte le service
-du canton durant la deuxième année suivant la fin de la formation et un
-tiers de ce montant si elle quitte le service du canton durant la troisième
-année suivant la formation.
 
 65
 
 153.011.1
+
+c*
+
+deux tiers du montant des frais si la personne concernée quitte le service
+du canton durant la deuxième année suivant la fin de la formation et un
+tiers de ce montant si elle quitte le service du canton durant la troisième
+année suivant la formation.
 
 Art. 181
 Dispense de l’obligation de rembourser
@@ -3668,7 +3682,8 @@ Dispense de l’obligation de rembourser
 L’Office du personnel peut, d’entente avec l’autorité d’engagement, renoncer
 partiellement ou totalement au remboursement si l’obligation de rembourser
 constitue pour l’agent ou l’agente concernée une situation de rigueur
-particulière ou s’il est dans l’intérêt du canton de renoncer au remboursement. *
+particulière ou s’il est dans l’intérêt du canton de renoncer au
+remboursement. *
 2
 
 Sont notamment considérées comme des situations de rigueur particulière
@@ -3682,8 +3697,8 @@ l’unité administrative concernée.
 Art. 183
 Réglementation dérogatoire
 1
-Le Conseil-exécutif peut édicter, à l’intention de catégories de personnel ou de
-catégories professionnelles déterminées, des réglementations dérogatoires
+Le Conseil-exécutif peut édicter, à l’intention de catégories de personnel ou
+de catégories professionnelles déterminées, des réglementations dérogatoires
 quant aux compétences en matière d’autorisation et de remboursement.
 
 8 Autres aspects des rapports de travail
@@ -3700,6 +3715,11 @@ avec un assureur reconnu.
 
 Pour compléter l’assurance-accidents obligatoire, la Direction des finances
 conclut une assurance complémentaire LAA.
+
+153.011.1
+
+66
+
 Art. 185
 Financement des primes *
 1
@@ -3711,11 +3731,6 @@ professionnels et de l’assurance complémentaire LAA. *
 Les agents et agentes cantonaux prennent en charge l’autre moitié des
 primes de l’assurance-accidents non professionnels et de l’assurance
 complémentaire LAA. L’Office du personnel fixe à cet effet un tarif unique. *
-
-66
-
-153.011.1
-
 3
 
 Il prend en charge la totalité de la prime de l’assurance-accidents non
@@ -3758,15 +3773,16 @@ Adhésion
 1
 Tout agent ou agente est libre d'adhérer ou non à l'assurance-maladie
 complémentaire.
-Art. 191
-Administration et exécution
-1
-L'administration du contrat d’assurance-maladie complémentaire et l'exécution
-des mesures qui en découlent incombent à l'Office du personnel.
 
 67
 
 153.011.1
+
+Art. 191
+Administration et exécution
+1
+L'administration du contrat d’assurance-maladie complémentaire et
+l'exécution des mesures qui en découlent incombent à l'Office du personnel.
 
 8.1.3 Assurance collective pour indemnités journalières en cas de
 maladie *
@@ -3784,10 +3800,10 @@ inscrits dans le contrat de travail. Ils sont occupés pour la durée des rappor
 de travail et libérés lorsque ceux-ci prennent fin. *
 2
 
-Ils sont attribués par l'autorité d'engagement lorsque cela s'avère nécessaire à
-l'accomplissement des tâches inhérentes à la fonction. Un garage, une place de
-parking souterrain ou une place de stationnement est en outre attribuée avec le
-logement de service dans la mesure des disponibilités. *
+Ils sont attribués par l'autorité d'engagement lorsque cela s'avère nécessaire
+à l'accomplissement des tâches inhérentes à la fonction. Un garage, une place
+de parking souterrain ou une place de stationnement est en outre attribuée
+avec le logement de service dans la mesure des disponibilités. *
 3
 
 Après consultation de la Direction concernée ou de la Chancellerie d'Etat,
@@ -3807,6 +3823,10 @@ base d’un degré d’occupation complet. *
 
 La valeur du logement de service est déduite du traitement.
 
+153.011.1
+
+68
+
 Art. 194
 Modification de la valeur des logements de service
 1
@@ -3815,11 +3835,6 @@ périodiquement par l'adaptation du facteur de valeur locative. Elle est arrêt�
 par le Conseil-exécutif sur proposition de l’Office des immeubles et des
 constructions, après corapport auprès des Directions, de la Chancellerie d'Etat
 et des associations de personnel. *
-
-68
-
-153.011.1
-
 2
 
 Toute modification générale de la valeur d'un logement de service est
@@ -3859,6 +3874,10 @@ occupantes du logement de service en sont informés trois mois à l’avance.
 L’ajustement éventuel des mensualités en vertu de l’alinéa 2 prend effet à
 l’avenir. Il n’entraîne ni remboursement ni paiement d’arriérés.
 
+69
+
+153.011.1
+
 9 Commission d’évaluation et commissions des divisions
 administratives *
 9.1 Commission d’évaluation *
@@ -3871,10 +3890,6 @@ d’évaluation. *
 2
 
 La Direction des finances fournit en outre le président ou la présidente. *
-
-69
-
-153.011.1
 
 3
 
@@ -3912,9 +3927,15 @@ Art. 197
 Demandes de reclassement
 1
 L’agent ou l’agente qui estime, compte tenu des exigences de sa fonction et
-des charges inhérentes à celle-ci, ne pas être classée dans la fonction correcte,
-peut adresser par la voie de service une demande motivée de classement dans
-une autre fonction de l’annexe I à la commission d’évaluation. *
+des charges inhérentes à celle-ci, ne pas être classée dans la fonction
+correcte, peut adresser par la voie de service une demande motivée de
+classement dans une autre fonction de l’annexe I à la commission
+d’évaluation. *
+
+153.011.1
+
+70
+
 2
 
 La Direction compétente, la Chancellerie d’Etat ou la Direction de la
@@ -3942,10 +3963,6 @@ l’article 107, alinéa 2, lettre a LPers. *
 
 …*
 
-70
-
-153.011.1
-
 9.2 Commissions des divisions administratives
 Art. 198
 1
@@ -3957,8 +3974,8 @@ de personnel.
 3
 
 Le Conseil-exécutif édicte un règlement-type contenant notamment des
-dispositions sur la nomination des membres et la composition des commissions
-des divisions administratives.
+dispositions sur la nomination des membres et la composition des
+commissions des divisions administratives.
 
 10 Activités extérieures au service
 10.1 Exercice d’une charge publique
@@ -3973,6 +3990,11 @@ d'une commune, d'une paroisse ou d'une autre corporation de droit public.
 Est également considéré comme exercice d'une charge publique
 l'engagement ou l'instruction ordinaire dans un corps de sapeurs-pompiers au
 niveau local ou régional, y compris pour des cours de formation de cadre.
+
+71
+
+153.011.1
+
 Art. 200
 Réserve
 1
@@ -3991,11 +4013,6 @@ jours de travail par année civile. *
 Il ou elle peut refuser l’octroi du congé si les besoins du service l’exigent et
 pour autant que la personne concernée ne soit pas contrainte d’assumer cette
 charge. *
-
-71
-
-153.011.1
-
 Art. 202
 Réglementation spéciale
 1
@@ -4016,16 +4033,21 @@ L’exercice d’une activité annexe est interdit lorsque celle-ci porte préju
 l’accomplissement des devoirs de service. Tel est le cas lorsqu’il y a conflit
 d’intérêts ou que la capacité de travail de l’agent ou de l’agente concernée est
 mise à contribution durablement et considérablement. L’interdiction vaut
-également pour les activités annexes qui sont incompatibles avec la fonction de
-l’agent ou de l’agente concernée. *
+également pour les activités annexes qui sont incompatibles avec la fonction
+de l’agent ou de l’agente concernée. *
 2
 
 Les agents et agentes doivent aviser les chefs et cheffes d’office et les
 collaborateurs et collaboratrices directes d’un membre du Conseil-exécutif
-doivent aviser celui-ci de toutes les activités annexes rémunérées et de tous les
-faits pouvant nécessiter une autorisation. Les données particulièrement dignes
-de protection ou soumises au secret de fonction ne doivent pas être
+doivent aviser celui-ci de toutes les activités annexes rémunérées et de tous
+les faits pouvant nécessiter une autorisation. Les données particulièrement
+dignes de protection ou soumises au secret de fonction ne doivent pas être
 communiquées. *
+
+153.011.1
+
+72
+
 Art. 204
 Autorisation obligatoire *
 1
@@ -4042,21 +4064,15 @@ L'exercice des activités annexes suivantes est autorisé de manière générale
 et ne requiert pas d’annonce ni d'autorisation:
 a
 b
-c
 
 activités exercées au sein d'une association de personnel;
 activités exercées dans des associations, quel que soit leur but, y compris
 les fonctions assumées au sein d'un comité, pour autant qu'elles soient
 exercées à titre bénévole ou contre une faible rémunération;
+c
 activités exercées bénévolement dans des fondations, coopératives ou
 autres corporations à but similaire;
-
-72
-
-153.011.1
-
 d
-
 cours donnés dans des écoles cantonales et non cantonales ou dans
 d'autres institutions de formation; pendant le temps de travail, les
 personnes qui travaillent à plein temps peuvent donner au maximum deux
@@ -4064,8 +4080,8 @@ leçons par semaine dans leur domaine de spécialisation; deux leçons
 hebdomadaires supplémentaires peuvent être données en dehors du
 temps de travail;
 e
-exposés préparés et présentés par les personnes travaillant à plein temps,
-dans leur domaine de spécialisation, pendant le temps de travail.
+exposés préparés et présentés par les personnes travaillant à plein
+temps, dans leur domaine de spécialisation, pendant le temps de travail.
 4
 …*
 Art. 205
@@ -4089,6 +4105,10 @@ Les chefs et cheffes d’office établissent périodiquement le décompte des
 indemnités qui doivent être versées conformément à l'alinéa 1 et en assurent
 l’encaissement.
 
+73
+
+153.011.1
+
 11 Voie de service
 Art. 207
 Voie de service
@@ -4105,10 +4125,6 @@ Obligation d’aviser l’Office du personnel
 Lorsque la présente ordonnance prescrit l'obligation d'aviser l’Office du
 personnel, cela concerne uniquement les cas où celui-ci est compétent pour
 modifier les données relatives aux traitements.
-
-73
-
-153.011.1
 
 12 Voies de droit
 Art. 209
@@ -4145,11 +4161,16 @@ Dans les autres cas, notamment en cas de litige concernant la progression
 individuelle du traitement, une décision est rendue par l’autorité d’engagement
 ou l’unité administrative qui est pour le canton partie contractuelle aux rapports
 de travail. *
+
+153.011.1
+
+74
+
 Art. 210
 Litiges concernant la progression individuelle du traitement
 1
-S'il ou elle n’est pas d’accord avec la décision concernant la détermination des
-échelons de traitement qui lui sont octroyés conformément à l’article 45, un
+S'il ou elle n’est pas d’accord avec la décision concernant la détermination
+des échelons de traitement qui lui sont octroyés conformément à l’article 45, un
 agent ou une agente peut demander, dans les 30 jours suivant l’établissement
 du nouveau décompte de traitement, que l’autorité d'engagement rende une
 décision. *
@@ -4167,14 +4188,6 @@ Procédure de conciliation selon la loi sur l’égalité
 L'autorité d'engagement représente le canton en tant qu'employeur dans les
 procédures de conciliation selon la loi du 16 novembre 1998 portant
 introduction de la loi fédérale sur l'égalité entre femmes et hommes (LiLEg) 1). *
-1)
-
-RSB 152.072
-
-74
-
-153.011.1
-
 2
 
 Dans les cas d’élection par le peuple ou le Grand Conseil, les autorités
@@ -4203,6 +4216,15 @@ conciliation. *
 Le canton est représenté à l’audience de conciliation par l’autorité
 d'engagement ou par une personne désignée par elle. Le représentant ou la
 représentante peut s'y faire accompagner pour se faire conseiller. *
+
+1)
+
+RSB 152.072
+
+75
+
+153.011.1
+
 6
 
 L’autorité d’engagement concernée informe l’Office du personnel dès qu’elle a
@@ -4210,11 +4232,11 @@ connaissance du dépôt d’une requête de conciliation auprès de l’autorit�
 cantonale de conciliation. *
 7
 
-La signature d’un arrangement (art. 16, al. 2 LiLEg) requiert l’accord de l’Office
-du personnel ou, lorsqu’il est conclu par une Direction ou par la Chancellerie
-d’Etat, l’accord de la Direction des finances, à l’exception des arrangements
-signés par une autorité judiciaire, le Ministère public ou la Direction de la
-magistrature. *
+La signature d’un arrangement (art. 16, al. 2 LiLEg) requiert l’accord de
+l’Office du personnel ou, lorsqu’il est conclu par une Direction ou par la
+Chancellerie d’Etat, l’accord de la Direction des finances, à l’exception des
+arrangements signés par une autorité judiciaire, le Ministère public ou la
+Direction de la magistrature. *
 Art. 212
 Copie de la décision à l’Office du personnel
 1
@@ -4222,10 +4244,6 @@ L’autorité d'engagement informe l’Office du personnel par une copie des
 décisions rendues dans les litiges concernant la création initiale de rapports de
 travail d’employé ou d'employée, l’affectation à une classe de traitement et la
 modification ou la résiliation des rapports de travail. *
-
-75
-
-153.011.1
 
 13 Dispositions transitoires et dispositions finales
 Art. 213
@@ -4254,6 +4272,11 @@ annuel. *
 
 La prime de fidélité peut être convertie totalement ou partiellement en congé
 payé.
+
+153.011.1
+
+76
+
 Art. 215
 Maternité
 1
@@ -4265,8 +4288,8 @@ Allocation d'entretien
 1
 Un délai de six mois à compter de l'entrée en vigueur de la présente
 ordonnance est appliqué pour l'exécution du versement de l'allocation
-d'entretien selon l'article 86, alinéa 2 LPers concernant la coordination avec des
-allocations analogues versées par d'autres employeurs.
+d'entretien selon l'article 86, alinéa 2 LPers concernant la coordination avec
+des allocations analogues versées par d'autres employeurs.
 Art. 217
 Droit aux vacances pour les jours fériés et chômés
 1
@@ -4277,20 +4300,15 @@ alinéa 1 entre en vigueur le 1er janvier 2006.
 Les jours fériés et les jours chômés qui tombent en fin de semaine sont
 compensés jusqu’au 31 décembre 2005 selon une circulaire de l’Office du
 personnel.
-
-76
-
-153.011.1
-
 Art. 218
 Licenciement non fautif
 1
-Les agents et agentes qui sont menacés de licenciement et qui sont annoncés
-par écrit avant le 30 juin 2005 à l’Office du personnel en vue d’un replacement,
-ont droit en cas de licenciement non fautif aux prestations selon l'ancien droit
-prévues à l’article 51 du règlement n° 1, affiliation et prestations, de la Caisse
-de pension bernoise (version du 27 septembre 1993, révisée le 1 er juillet 2001)1)
-si l'ancien droit prévoit une réglementation plus favorable.
+Les agents et agentes qui sont menacés de licenciement et qui sont
+annoncés par écrit avant le 30 juin 2005 à l’Office du personnel en vue d’un
+replacement, ont droit en cas de licenciement non fautif aux prestations selon
+l'ancien droit prévues à l’article 51 du règlement n° 1, affiliation et prestations,
+de la Caisse de pension bernoise (version du 27 septembre 1993, révisée le 1 er
+juillet 2001)1) si l'ancien droit prévoit une réglementation plus favorable.
 2
 
 Le cumul des prestations selon l'ancien droit avec l’indemnité de départ
@@ -4301,6 +4319,15 @@ Personnel de nettoyage
 Les échelons de traitement octroyés avant le 1 er juillet 2005 qui dépassent la
 valeur de 40 échelons de traitement en vertu du nouveau droit restent acquis
 aux personnes concernées même après le 1er juillet 2005.
+
+1)
+
+RSB 153.411.101
+
+77
+
+153.011.1
+
 Art. 220
 Autorisations accordées en vertu de l’ancien droit
 1
@@ -4328,23 +4355,14 @@ Les directeurs et les directrices de la formation du personnel enseignant sont
 classés comme suit:
 a
 b
-1)
-
-classe de traitement 30:
-classe de traitement 27:
-RSB 153.411.101
-
-directeur/trice I
-directeur/trice II
-
-77
-
-153.011.1
-
 c
 d
 e
 
+classe de traitement 30:
+directeur/trice I
+classe de traitement 27:
+directeur/trice II
 classe de traitement 25:
 directeur/trice III
 classe de traitement 24:
@@ -4361,9 +4379,20 @@ Les actes législatifs suivants sont modifiés:
 1.
 2.
 
+1)
+2)
+
 Ordonnance du 27 mai 1998 sur l’Université (OUni): 1)
 Ordonnance du 22 mars 2000 sur les conditions d’engagement des
 médecins d’hôpitaux:2)
+
+Abrogée par O du 12.9.2012 sur l'Université (OUni); RSB 436.111.1
+Abrogée par O du 27.1.2010 sur les rapports de travail des médecins-assistants et médecinsassistantes ainsi que des chefs et cheffes de clinique dans les institutions psychiatriques
+cantonales (OTACP); RSB 811.123
+
+153.011.1
+
+78
 
 Art. 225
 Abrogation d’actes législatifs
@@ -4388,9 +4417,9 @@ T1 Dispositions transitoires de la modification du 13.09.2006 *
 Art. T1-1 *
 1
 Les soldes de vacances dépassant 25 jours et les soldes d'heures
-supplémentaires des agents et des agentes doivent tous être résorbés dans les
-trois ans par le biais d'une rémunération ou d'une compensation, ou transférés
-sur le compte épargne-temps.
+supplémentaires des agents et des agentes doivent tous être résorbés dans
+les trois ans par le biais d'une rémunération ou d'une compensation, ou
+transférés sur le compte épargne-temps.
 2
 
 Ces soldes sont représentés individuellement au 31 décembre 2006.
@@ -4400,18 +4429,6 @@ Ces soldes sont représentés individuellement au 31 décembre 2006.
 Les personnes concernées ont jusqu'au 31 mars 2007 pour communiquer
 définitivement à leur unité administrative la solution (al. 1) qu'elles ont choisie
 pour résorber leur solde.
-
-1)
-2)
-
-Abrogée par O du 12.9.2012 sur l'Université (OUni); RSB 436.111.1
-Abrogée par O du 27.1.2010 sur les rapports de travail des médecins-assistants et médecinsassistantes ainsi que des chefs et cheffes de clinique dans les institutions psychiatriques
-cantonales (OTACP); RSB 811.123
-
-78
-
-153.011.1
-
 4
 
 Les chefs et les cheffes d'office déterminent en dernier ressort, en tenant
@@ -4424,14 +4441,19 @@ Art. T2-1 *
 Les prétentions qui portent sur une différence de montants d'allocations
 découlant de la nouvelle réglementation des allocations familiales et des
 allocations d'entretien peuvent être présentées par écrit et dûment motivées
-lorsque la personne concernée quitte le service du canton ou lors de l'extinction
-complète du droit aux allocations, la période prise en compte étant de dix ans
-au maximum. Ces demandes doivent être adressées à l'Office du personnel
-jusqu'au 31 décembre 2018 au plus tard.
+lorsque la personne concernée quitte le service du canton ou lors de
+l'extinction complète du droit aux allocations, la période prise en compte étant
+de dix ans au maximum. Ces demandes doivent être adressées à l'Office du
+personnel jusqu'au 31 décembre 2018 au plus tard.
 2
 
 Les obligations de remboursement contractées avant le 31 décembre 2008
 sont à faire valoir conformément à l'ancien droit.
+
+79
+
+153.011.1
+
 3
 
 Les demandes de reclassement en attente à la commission du personnel le
@@ -4461,15 +4483,11 @@ indemnisation financière échelonnée.
 L'Office du personnel règle l'uniformité des aspects administratifs au moyen
 d'une directive.
 
-79
-
-153.011.1
-
 T4 Dispositions transitoires de la modification du 28.10.2015 *
 Art. T4-1 *
 1
-Les soldes horaires disponibles sur les CET qui excèdent 50 jours doivent être
-pris par compensation ou indemnisés financièrement d’ici au 31 décembre
+Les soldes horaires disponibles sur les CET qui excèdent 50 jours doivent
+être pris par compensation ou indemnisés financièrement d’ici au 31 décembre
 2019. La compensation de ces soldes ou leur indemnisation financière
 intervient d’entente avec le chef ou la cheffe d’office ou le service qu’il ou elle a
 habilité, et nécessite son approbation.
@@ -4483,6 +4501,11 @@ atteindre un solde minimal de 20 jours.
 
 Le paiement des soldes disponibles sur les CET peut être échelonné
 d’entente avec la personne concernée.
+
+153.011.1
+
+80
+
 4
 
 L’Office du personnel règle l’uniformité des aspects administratifs par voie
@@ -4494,7 +4517,7 @@ Au nom du Conseil-exécutif,
 la présidente: Egger-Jenzer
 le chancelier: Nuspliger
 
-80
+81
 
 153.011.1
 
@@ -4718,7 +4741,7 @@ modifié
 06-100
 06-100
 
-81
+153.011.1
 Décision
 13.09.2006
 13.09.2006
@@ -4765,7 +4788,7 @@ Décision
 13.09.2006
 13.09.2006
 
-153.011.1
+82
 Entrée en
 vigueur
 01.01.2007
@@ -4954,7 +4977,7 @@ modifié
 06-100
 06-100
 
-82
+83
 Décision
 13.09.2006
 13.09.2006
@@ -5190,7 +5213,7 @@ modifié
 08-114
 08-114
 
-83
+153.011.1
 Décision
 15.10.2008
 15.10.2008
@@ -5237,7 +5260,7 @@ Décision
 15.10.2008
 15.10.2008
 
-153.011.1
+84
 Entrée en
 vigueur
 01.01.2009
@@ -5426,7 +5449,7 @@ introduit
 08-114
 08-114
 
-84
+85
 Décision
 15.10.2008
 15.10.2008
@@ -5662,7 +5685,7 @@ modifié
 08-114
 08-114
 
-85
+153.011.1
 Décision
 15.10.2008
 15.10.2008
@@ -5709,7 +5732,7 @@ Décision
 15.10.2008
 29.10.2008
 
-153.011.1
+86
 Entrée en
 vigueur
 01.01.2009
@@ -5898,7 +5921,7 @@ Contenu modifié
 08-114
 08-125
 
-86
+87
 Décision
 08.04.2009
 12.05.2010
@@ -6134,7 +6157,7 @@ modifié
 10-65
 10-65
 
-87
+153.011.1
 Décision
 18.08.2010
 18.08.2010
@@ -6181,7 +6204,7 @@ Décision
 17.10.2012
 17.10.2012
 
-153.011.1
+88
 Entrée en
 vigueur
 01.01.2011
@@ -6370,7 +6393,7 @@ modifié
 12-93
 12-93
 
-88
+89
 Décision
 17.10.2012
 17.10.2012
@@ -6606,7 +6629,7 @@ modifié
 12-93
 12-93
 
-89
+153.011.1
 Décision
 17.10.2012
 17.10.2012
@@ -6653,7 +6676,7 @@ Décision
 22.10.2014
 22.10.2014
 
-153.011.1
+90
 Entrée en
 vigueur
 01.01.2013
@@ -6842,7 +6865,7 @@ introduit
 14-96
 14-96
 
-90
+91
 Décision
 22.10.2014
 22.10.2014
@@ -7078,7 +7101,7 @@ introduit
 14-96
 14-96
 
-91
+153.011.1
 Décision
 22.10.2014
 22.10.2014
@@ -7114,8 +7137,9 @@ Décision
 28.10.2015
 28.10.2015
 28.10.2015
+20.01.2016
 
-153.011.1
+92
 Entrée en
 vigueur
 01.01.2015
@@ -7152,6 +7176,7 @@ vigueur
 01.01.2016
 01.01.2016
 01.01.2016
+01.03.2016
 
 Elément
 
@@ -7193,6 +7218,7 @@ Art. 197 al. 3
 Titre T4
 Art. T4-1
 Annexe 1
+Annexe 1
 
 modifié
 modifié
@@ -7227,6 +7253,7 @@ modifié
 modifié
 introduit
 introduit
+Contenu modifié
 Contenu modifié
 
 14-96
@@ -7263,8 +7290,9 @@ Contenu modifié
 15-85
 15-85
 15-85
+16-007
 
-92
+93
 
 153.011.1
 
@@ -7489,9 +7517,9 @@ abrogé
 08-114
 08-114
 
-93
-
 153.011.1
+
+94
 
 Elément
 
@@ -7728,7 +7756,7 @@ introduit
 10-65
 10-65
 
-94
+95
 
 153.011.1
 
@@ -7967,9 +7995,9 @@ modifié
 08-114
 06-100
 
-95
-
 153.011.1
+
+96
 
 Elément
 
@@ -8206,7 +8234,7 @@ introduit
 08-114
 08-114
 
-96
+97
 
 153.011.1
 
@@ -8445,9 +8473,9 @@ introduit
 14-96
 14-96
 
-97
-
 153.011.1
+
+98
 
 Elément
 
@@ -8684,7 +8712,7 @@ introduit
 14-96
 06-100
 
-98
+99
 
 153.011.1
 
@@ -8923,9 +8951,9 @@ modifié
 12-93
 12-93
 
-99
-
 153.011.1
+
+100
 
 Elément
 
@@ -9162,7 +9190,7 @@ abrogé
 06-100
 14-96
 
-100
+101
 
 153.011.1
 
@@ -9401,9 +9429,9 @@ modifié
 08-114
 06-100
 
-101
-
 153.011.1
+
+102
 
 Elément
 
@@ -9640,7 +9668,7 @@ modifié
 14-96
 14-96
 
-102
+103
 
 153.011.1
 
@@ -9879,9 +9907,9 @@ modifié
 08-114
 08-114
 
-103
-
 153.011.1
+
+104
 
 Elément
 
@@ -9900,6 +9928,7 @@ Titre T3
 Art. T3-1
 Titre T4
 Art. T4-1
+Annexe 1
 Annexe 1
 Annexe 1
 Annexe 1
@@ -9952,6 +9981,7 @@ Annexe 4
 22.10.2014
 29.10.2014
 28.10.2015
+20.01.2016
 13.09.2006
 18.08.2010
 28.11.2007
@@ -9983,12 +10013,13 @@ vigueur
 01.08.2010
 01.01.2011
 01.01.2012
-01.01.2012
 01.01.2013
+01.01.2012
 01.06.2014
 01.01.2014
 01.01.2015
 01.01.2016
+01.03.2016
 01.01.2007
 01.01.2011
 01.03.2008
@@ -10011,6 +10042,7 @@ introduit
 introduit
 introduit
 introduit
+Contenu modifié
 Contenu modifié
 Contenu modifié
 Contenu modifié
@@ -10063,6 +10095,7 @@ Contenu modifié
 14-96
 14-100
 15-85
+16-007
 06-100
 10-65
 08-10
@@ -10073,7 +10106,7 @@ Contenu modifié
 153.011.1-A1
 
 Annexe 1: Classement des fonctions dans les classes de traitement
-(état au 28.10.2015)
+(état au 01.03.2016)
 
 Les fonctions repérées par un astérisque «*» sont suivies par la commission
 d’évaluation conformément à l’article 34a.
@@ -10255,10 +10288,9 @@ Chef(fe) de l’Office de l’information géographique
 Planificateur/trice des finances
 Délégué(e) à la protection des données
 Secrétaire général(e) de la Cour suprême/du Tribunal administratif
-Secrétaire général(e) de la Chancellerie d’Etat
+Chef(fe) d’état-major du Parquet général
 
 3
-27
 26
 26
 26
@@ -10290,6 +10322,7 @@ Secrétaire général(e) de la Chancellerie d’Etat
 25
 25
 25
+24
 24
 24
 24
@@ -10308,7 +10341,6 @@ Secrétaire général(e) de la Chancellerie d’Etat
 24
 
 153.011.1-A1
-Chef(fe) d’état-major du Parquet général
 Chef(fe) de projet IlI
 Chef(fe) de section I
 Chef(fe) de section I Police
@@ -10356,6 +10388,7 @@ Spécialiste ll
 Personne déléguée à la protection de l’enfant
 Chef(fe) des finances ll
 Chef(fe) des ressources humaines ll
+Chef(fe) de centre d’expertises et d’examens l
 
 4
 24
@@ -10363,7 +10396,6 @@ Chef(fe) des ressources humaines ll
 24
 24
 24
-24
 23
 23
 23
@@ -10397,6 +10429,7 @@ Chef(fe) des ressources humaines ll
 23
 23
 23
+22
 22
 22
 22
@@ -10408,7 +10441,6 @@ Chef(fe) des ressources humaines ll
 22
 
 153.011.1-A1
-Chef(fe) de centre d’expertises et d’examens l
 Enseignant(e) ll
 Réviseur/réviseuse en chef
 Chef(fe) du secrétariat juridique de la Commission des recours en matière fiscale
@@ -10456,6 +10488,7 @@ Préposé(e) aux poursuites et faillites II
 Chef(fe) d’une équipe d’expert(e)s fiscaux spécialisés
 Chef(fe) de l’économie de la pêche
 Chef(fe) de domaine spécialisé de protection de la nature II
+Maître-assistant(e)
 
 5
 22
@@ -10474,7 +10507,6 @@ Chef(fe) de domaine spécialisé de protection de la nature II
 22
 22
 22
-22
 21
 21
 21
@@ -10502,13 +10534,13 @@ Chef(fe) de domaine spécialisé de protection de la nature II
 21
 21
 21
+20
 20
 20
 20
 20
 
 153.011.1-A1
-Maître-assistant(e)
 Praticien formateur/praticienne formatrice avec mandat élargi II HEP
 Psychologue I
 Médecin chef(fe) d’unité de soins
@@ -10556,6 +10588,7 @@ Chef(fe) de section VII
 Architecte III / Ingénieur(e) III
 Assistant(e) I
 Médecin-assistant(e) II
+Chef(fe) de l’administration, Police
 
 6
 20
@@ -10585,7 +10618,7 @@ Médecin-assistant(e) II
 20
 20
 20
-20
+19
 19
 19
 19
@@ -10608,7 +10641,6 @@ Médecin-assistant(e) II
 19
 
 153.011.1-A1
-Chef(fe) de l’administration, Police
 Chef(fe) de service Formation et perfectionnement, Police
 Chef(fe) de service I
 Chef(fe) de service I d’établissement
@@ -10656,9 +10688,9 @@ Inspecteur/trice des routes suppléant(e) I
 Suppléant(e) de l’infirmier/ère chef(fe) de service
 Inspecteur/trice technique I
 Terminologue-traducteur/trice
+Traducteur/trice-terminologue II
 
 7
-19
 19
 19
 19
@@ -10706,9 +10738,9 @@ Terminologue-traducteur/trice
 18
 18
 17
+17
 
 153.011.1-A1
-Traducteur/trice-terminologue II
 Administrateur/trice d’école III
 Collaborateur/trice scientifique V HESB
 Chef(fe) de la comptabilité ll
@@ -10756,6 +10788,7 @@ Officier/officière de l’état civil I
 Enseignant(e)/Conseiller/ère dans un Inforama V
 Chef(fe) de service III d’établissement
 Chef(fe) d’atelier
+Chef(fe) d’exploitation agricole II
 
 8
 
@@ -10802,7 +10835,7 @@ Chef(fe) d’atelier
 17
 17
 17
-17
+16
 16
 16
 16
@@ -10810,7 +10843,6 @@ Chef(fe) d’atelier
 16
 16
 
-Chef(fe) d’exploitation agricole II
 Chef(fe) de service IV
 Chef(fe) de service V Police
 Chef(fe) de service V de la Police territoriale/Police mobile
@@ -10858,6 +10890,7 @@ Responsable de bibliothèque I
 Préparateur/trice en chef
 Chef(fe) de service V
 Infirmier/ère DN II, chef(fe) d’équipe
+Ergothérapeute II
 
 9
 16
@@ -10890,7 +10923,7 @@ Infirmier/ère DN II, chef(fe) d’équipe
 16
 16
 16
-16
+15
 15
 15
 15
@@ -10910,7 +10943,6 @@ Infirmier/ère DN II, chef(fe) d’équipe
 15
 
 153.011.1-A1
-Ergothérapeute II
 Surveillant(e) de la pêche II
 Chef(fe) de groupe de la Police territoriale/Police mobile
 Chef(fe) de cuisine II
@@ -10958,6 +10990,7 @@ Collaborateur/trice II Circulation, Police
 Collaborateur/trice de la Police territoriale/Police mobile
 Agent(e) de taxation I
 Collaborateur/trice spécialisé(e) Ib
+Responsable de secrétariat I
 
 10
 15
@@ -10972,7 +11005,6 @@ Collaborateur/trice spécialisé(e) Ib
 15
 15
 15
-15
 14
 14
 14
@@ -11001,6 +11033,7 @@ Collaborateur/trice spécialisé(e) Ib
 14
 14
 14
+13
 13
 13
 13
@@ -11010,7 +11043,6 @@ Collaborateur/trice spécialisé(e) Ib
 13
 
 153.011.1-A1
-Responsable de secrétariat I
 Educateur/trice spécialisé(e) V
 Inspecteur/trice technique III
 Assistant(e) technique en salle d’opération
@@ -11058,6 +11090,7 @@ Bibliothécaire
 Assistant(e) EEG II
 Chef(fe) d’équipe III
 Chef(fe) de conciergerie II
+Laborantin(e) II
 
 11
 13
@@ -11077,7 +11110,6 @@ Chef(fe) de conciergerie II
 13
 13
 13
-13
 12
 12
 12
@@ -11100,6 +11132,7 @@ Chef(fe) de conciergerie II
 12
 12
 12
+11
 11
 11
 11
@@ -11110,7 +11143,6 @@ Chef(fe) de conciergerie II
 11
 
 153.011.1-A1
-Laborantin(e) II
 Télé-opérateur/trice en chef Ia
 Surveillant(e) I
 Aide-éducateur/trice I
@@ -11158,6 +11190,7 @@ Télé-opérateur/trice en chef II
 Assistant(e) médical(e) II
 Aide-éducateur/trice III
 Pharmacien(ne)-assistant(e) II
+Collaborateur/trice spécialisé(e) IIa
 
 12
 11
@@ -11165,7 +11198,6 @@ Pharmacien(ne)-assistant(e) II
 11
 11
 11
-11
 10
 10
 10
@@ -11208,9 +11240,9 @@ Pharmacien(ne)-assistant(e) II
 5
 4
 4
+3
 
 153.011.1-A1
-Collaborateur/trice spécialisé(e) IIa
 Secrétaire II
 Cantonnier/ère II
 Collaborateur/trice technique spécialisé(e) IV
@@ -11258,9 +11290,9 @@ Coursier/ière II/Huissier/ière II
 Auxiliaire d’hôpital
 Collaborateur/trice artisan(e) IIIb
 Collaborateur/trice d’hôtellerie IIIb
+Employé(e) de bureau II
 
 13
-3
 3
 3
 3
@@ -11270,7 +11302,6 @@ Collaborateur/trice d’hôtellerie IIIb
 1
 
 153.011.1-A1
-Employé(e) de bureau II
 Dactylographe II
 Collaborateur/trice d’hôtellerie IIIc
 Coursier/ière III
