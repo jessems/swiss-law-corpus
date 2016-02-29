@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "155.612"
 title: "Reglement der Justizleitung über die Anzahl der übrigen Richterinnen und Richter (nebenamtliche Richterinnen und Richter an den Bezirksgerichten; Fachrichterinnen und Fachrichter des Kindes- und Erwachsenenschutzes; Mitglieder der Schlichtungsbehörden für Miete und Pacht; Mitglieder der Schlichtungsbehörde für Gleichstellungsfragen; Friedensrichterinnen und Friedensrichter nach Kreisen)"
 lang: "de"
-version: "2013-11-01"
-source: "https://www.lexfind.ch/tolv/6108/de"
+version: "2016-03-01"
+source: "https://www.lexfind.ch/tolv/6109/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1610"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ des Kindes- und Erwachsenenschutzes; Mitglieder der
 Schlichtungsbehörden für Miete und Pacht; Mitglieder der
 Schlichtungsbehörde für Gleichstellungsfragen;
 Friedensrichterinnen und Friedensrichter nach Kreisen)
-Vom 7. Juni 2012 (Stand 1. November 2013)
+Vom 7. Juni 2012 (Stand 1. März 2016)
 
 Die Justizleitung des Kantons Aargau,
 gestützt auf § 12 Abs. 4 des Gerichtsorganisationsgesetzes (GOG) vom 6. Dezember
@@ -46,8 +46,7 @@ Bezirksrichterinnen beziehungsweise Bezirksrichter. Die Stellvertretung erfolgt
 innerhalb des jeweiligen Bezirksgerichts.
 Bezirk
 
-Anzahl Bezirksrichterinnen
-beziehungsweise Bezirksrichter
+Anzahl Bezirksrichterinnen beziehungsweise Bezirksrichter
 
 Aarau
 
@@ -108,9 +107,7 @@ Die Anzahl Fachrichterinnen und Fachrichter verteilt sich auf die drei Regionen
 wie folgt:
 Region
 
-Anzahl Fachrichterinnen
-beziehungsweise Fachrichter
-Arbeitsgericht
+Anzahl Fachrichterinnen beziehungsweise Fachrichter Arbeitsgericht
 
 Aarau, Kulm, Lenzburg, Zofingen
 
@@ -146,11 +143,6 @@ Die Schlichtungsbehörden für Miete und Pacht verfügen über 7–13 Präsident
 beziehungsweise Präsidenten.
 2
 Die Stellvertretung erfolgt im ganzen Kanton.
-§ 5
-Weitere Mitglieder der Schlichtungsbehörden für Miete und Pacht
-Die Anzahl der weiteren Mitglieder besteht je zur Hälfte aus Mieter- und Vermietervetretungen und bestimmt sich gemäss nachfolgender Tabelle.
-
-1
 
 1)
 
@@ -160,6 +152,12 @@ der der Justizleitung zur Genehmigung vorgelegt wird.
 3
 
 155.612
+§ 5
+Weitere Mitglieder der Schlichtungsbehörden für Miete und Pacht
+Die Anzahl der weiteren Mitglieder besteht je zur Hälfte aus Mieter- und Vermietervetretungen und bestimmt sich gemäss nachfolgender Tabelle.
+
+1
+
 Bezirke
 
 Anzahl weitere Mitglieder
@@ -217,20 +215,19 @@ Die Schlichtungsstelle für Gleichstellungsfragen verfügt über 4–6 weitere M
 Die Stellvertretung der Präsidentin beziehungsweise des Präsidenten erfolgt durch
 ein Mitglied der Schlichtungsstelle.
 
-4
-
-155.612
-
 2.3. Friedensrichterinnen und Friedensrichter
 § 7
 Anzahl pro Kreis
-1
 Die Anzahl der Friedensrichterinnen beziehungsweise Friedensrichter bestimmt
 sich gemäss nachfolgender Tabelle.
+1
+
+4
+
+155.612
 Kreis
 
-Anzahl Friedensrichterinnen
-beziehungsweise Friedensrichter 1)
+Anzahl Friedensrichterinnen beziehungsweise Friedensrichter 1)
 
 Kreis I, Bezirk: Aarau
 
@@ -290,7 +287,7 @@ Kreis XIV, Bezirk: Rheinfelden
 
 Kreis XV, Bezirk: Zofingen
 
-3–4
+2–4 *
 
 Kreis XVI, Bezirk: Zofingen
 Kreis XVII, Bezirk: Zurzach
@@ -343,21 +340,19 @@ für Miete und Pacht sowie die Friedensrichterinnen und
 Friedensrichter
 § 11
 Übergangsrecht
-1
 Von den in den §§ 5 und 7 festgelegten Maximalbeständen kann vorübergehend
 während der kommenden zwei Amtsperioden (bis 31. Dezember 2020) abgewichen
 werden.
 2
 Die Justizleitung legt die Ausnahmen mit separaten Beschlüssen im Einzelfall fest.
+1
 
 6
 
 155.612
-
 5. Inkrafttreten
 § 12
 Inkrafttreten
-1
 Dieses Reglement tritt gestaffelt mit dem jeweiligen Beginn der neuen Amtsperioden in Kraft.
 2
 Für die ab 1. Januar 2013 ihre Amtsperiode beginnenden Richterinnen und Richter
@@ -365,6 +360,7 @@ tritt das Reglement per 1. Januar 2013 in Kraft.
 3
 Für die übrigen Richterinnen und Richter tritt das Reglement per 1. April 2013 in
 Kraft.
+1
 
 Aarau, 7. Juni 2012
 
@@ -383,6 +379,7 @@ Beschluss
 26.08.2013
 26.08.2013
 26.08.2013
+11.01.2016
 
 8
 
@@ -391,14 +388,22 @@ Inkrafttreten
 01.11.2013
 01.11.2013
 01.11.2013
+01.03.2016
 
 Element
 Ingress
 § 3 Abs. 1
 § 3 Abs. 2
 § 3 Abs. 3
+§ 7 Abs. 1, Tabelle,
+"Kreis XV, Bezirk:
+Zofingen" / "Anzahl
+Friedensrichterinnen
+beziehungsweise
+Friedensrichter"
 
 Änderung
+geändert
 geändert
 geändert
 geändert
@@ -409,6 +414,7 @@ AGS 2013/6-10
 AGS 2013/6-10
 AGS 2013/6-10
 AGS 2013/6-10
+AGS 2016/1-10
 
 155.612
 
@@ -418,20 +424,29 @@ Ingress
 § 3 Abs. 1
 § 3 Abs. 2
 § 3 Abs. 3
+§ 7 Abs. 1, Tabelle,
+"Kreis XV, Bezirk:
+Zofingen" / "Anzahl
+Friedensrichterinnen
+beziehungsweise
+Friedensrichter"
 
 Beschluss
 26.08.2013
 26.08.2013
 26.08.2013
 26.08.2013
+11.01.2016
 
 Inkrafttreten
 01.11.2013
 01.11.2013
 01.11.2013
 01.11.2013
+01.03.2016
 
 Änderung
+geändert
 geändert
 geändert
 geändert
@@ -442,5 +457,6 @@ AGS 2013/6-10
 AGS 2013/6-10
 AGS 2013/6-10
 AGS 2013/6-10
+AGS 2016/1-10
 
 9
