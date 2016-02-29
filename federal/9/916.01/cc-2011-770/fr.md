@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/770"
 title: "Ordonnance du 26 octobre 2011 sur l'importation de produits agricoles (Ordonnance sur les importations agricoles, OIAgr)"
 short: "OIAgr"
 lang: "fr"
-version: "2016-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20160201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20160201-fr-pdf-a.pdf"
+version: "2016-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20160301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20160301-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’importation de produits agricoles
 916.01
 
 (Ordonnance sur les importations agricoles, OIAgr)
-du 26 octobre 2011 (Etat le 1er février 2016)
+du 26 octobre 2011 (Etat le 1er mars 2016)
 
 Le Conseil fédéral suisse,
 vu les art. 20, al. 1 à 3, 21, al. 2 et 4, 24, al. 1, 177 et 185, al. 3, de la loi
@@ -7914,15 +7914,15 @@ douane par tarifaire
 
 4.70
 3.70
-7.00
-0.70
-6.00
-6.00
-0.60
-6.00
-6.00
-0.60
-7.00
+6.00 *
+0.60 *
+5.00 *
+5.00 *
+0.50 *
+5.00 *
+5.00 *
+0.50 *
+6.00 *
 0.00
 0.00
 0.70
@@ -7932,7 +7932,7 @@ douane par tarifaire
 1.10
 1.10
 1.10
-3.00
+2.75 *
 42.00
 0.00
 10.00
@@ -7997,16 +7997,16 @@ douane par tarifaire
 [1]
 
 4.70
-6.00
-0.70
-7.00
-6.00
-0.60
-6.00
-6.00
-0.60
-6.00
-7.00
+5.00 *
+0.60 *
+6.00 *
+5.00 *
+0.50 *
+5.00 *
+5.00 *
+0.50 *
+5.00 *
+6.00 *
 0.00
 0.00
 0.00
@@ -8082,15 +8082,15 @@ douane par tarifaire
 
 0.00
 10.00
-7.00
-6.00
-0.60
-6.00
-6.00
-0.60
-6.00
-7.00
-0.70
+6.00 *
+5.00 *
+0.50 *
+5.00 *
+5.00 *
+0.50 *
+5.00 *
+6.00 *
+0.60 *
 0.00
 0.00
 0.00
@@ -8099,8 +8099,8 @@ douane par tarifaire
 15.00
 15.00
 15.00
-6.50
-13.00
+6.00 *
+12.00 *
 15.00
 2.50
 15.00
@@ -8166,15 +8166,15 @@ douane par
 
 3.70
 10.00
-7.00
-0.60
-6.00
-6.00
-0.60
-6.00
-6.00
-0.70
-7.00
+6.00 *
+0.50 *
+5.00 *
+5.00 *
+0.50 *
+5.00 *
+5.00 *
+0.60 *
+6.00 *
 0.00
 0.00
 0.00
@@ -8183,8 +8183,8 @@ douane par
 11.00
 11.00
 11.00
-0.40
-1.95
+0.35 *
+1.80 *
 0.00
 15.00
 0.00
@@ -8201,10 +8201,10 @@ douane par
 25.00
 0.00
 18.00
-21.00
+20.00 *
 
-Nouvelle teneur selon le ch. I de l’O de l’OFAG du 18 janv. 2016, en vigueur depuis le
-1er fév. 2016 (RO 2016 355).
+Nouvelle teneur selon le ch. I de l’O de l’OFAG du 15 fév. 2016, en vigueur depuis le
+1er mars 2016 (RO 2016 611).
 
 59
 
@@ -8278,11 +8278,11 @@ douane par tarifaire
 (CHF)
 [1]
 
-24.30
+23.95 *
 7.00
-24.30
+23.95 *
 2.70
-9.70
+8.70 *
 2.70
 0.00
 3.70
@@ -8396,7 +8396,7 @@ douane par tarifaire
 
 22.00
 26.95
-21.00
+20.00 *
 0.00
 0.00
 3.70
@@ -8708,6 +8708,7 @@ tarifaire
 2309.9041
 3505.1010
 3823.1210
+[1]
 
 Droit de Numéro
 douane par tarifaire
@@ -8822,12 +8823,12 @@ douane par tarifaire
 0.00
 6.00
 0.00
-0.00
+2.00 *
 0.00
 0.00
 2.70
 3.00
-7.15 *
+6.95 *
 17.70
 
 1513.2991
@@ -8872,11 +8873,11 @@ douane par
 0.00
 4.00
 0.00
-7.15 *
-7.15 *
+6.95 *
+6.95 *
 0.00
 
-[1] Les droits de douane peuvent s’écarter du tarif général. Les droits de douane modifiés
+Les droits de douane peuvent s’écarter du tarif général. Les droits de douane modifiés
 sont signalés par un astérisque («*»).
 
 61
@@ -8966,8 +8967,7 @@ Contingent tarifaire
 62
 
 Mise à jour selon le ch. I de l’O du 23 mai 2012 (RO 2012 3437), le ch. I de l’O du
-20 mai 2015 (RO 2015 1759), le ch. I des O de l’OFAG du 7 déc. 2015 (RO 2015 5199)
-et du 15 janv. 2016, en vigueur depuis le 1er fév. 2016 (RO 2016 353).
+20 mai 2015 (RO 2015 1759), le ch. I des O de l’OFAG du 10 fév. 2016, en vigueur depuis le 1er mars 2016 (RO 2016 529).
 Applicable à partir du 1er juil. 2012.
 
 O sur les importations agricoles
@@ -9179,9 +9179,9 @@ l’importation et l’exportation de produits agricoles transformés; RS 632.11
 
 64
 
-O sur les importations agricoles
-
 916.01
+
+O sur les importations agricoles
 
 5. Marché des œufs et des produits à base d’œufs
 Numéro du contingent tarifaire
@@ -9236,7 +9236,8 @@ franches (RS 0.631.256.934.953) n’est pas imputée au contingent tarifaire à 
 [2] Le contingent tarifaire peut être dépassé.
 
 6. Marché des fleurs coupées
-Numéro du contingent tarifaire
+Numéro du
+contingent tarifaire
 
 Désignation de la marchandise
 
@@ -9250,63 +9251,67 @@ Contingent tarifaire
 4590
 [1]
 
+[1] Le contingent tarifaire peut être dépassé.
+
 7. Marché des pommes de terre, y compris pommes de terre de semence
 et produits à base de pommes de terre
-Numéro du contingent tarifaire
+Numéro du
+Désignation de la marchandise
+contingent tarifaire
 [1]
 
-Désignation de la marchandise
+[1]
 
 14
 
-Pommes de terre, y compris pommes de terre de semence et produits à base de pommes de terre, dont:
-Pommes de terre, plants inclus
-Augmentation temporaire du contingent tarifaire [2]
-pour les pommes de terre de transformation42
-Augmentation temporaire du contingent tarifaire [3]
-pour les pommes de terre de consommation43
+Pommes de terre, y compris pommes de terre de semence
+et produits à base de pommes de terre, dont:
+Pommes de terre, pommes de terre de semence inclues
+Augmentation temporaire du contingent tarifaire pour
+les pommes de terre destinées à la transformation [2]
+Augmentation temporaire du contingent tarifaire pour
+les pommes de terre destinées à la transformation [3]
+Augmentation temporaire du contingent tarifaire pour
 
 14.1
 14.1.1
 14.1.2
+14.1.3
 
-42
-43
-
-[1]
-
-Contingent tarifaire
+Contingent
+tarifaire
 (en tonnes)
 [1]
 
 22 250
 18 250
 20 000
+10 000
 15 000
-
-Applicable du 1er janv. au 30 juin 2016.
-Applicable du 1er fév. au 15 juin 2016.
 
 65
 
 916.01
 
-Numéro du contingent tarifaire
-[1]
-
-14.1.3
-14.2
-
 Production agricole
 
+Numéro du
 Désignation de la marchandise
+contingent tarifaire
 [1]
 
+14.1.4
+14.2
+
+[1]
+
+les pommes de terre de consommation [4]
 Augmentation temporaire du contingent tarifaire pour
-les pommes de terre de semence [4]
+les pommes de terre de semence [5]
 Produits à base de pommes de terre
 
-Contingent tarifaire
+Contingent
+tarifaire
 (en tonnes)
 [1]
 
@@ -9314,12 +9319,13 @@ Contingent tarifaire
 4 000
 
 [1] Les indications qui dérogent au tarif général sont imprimées en caractères gras.
-L’importation à partir de zones franches conformément au règlement du 22 déc. 1933
-concernant les importations en Suisse des produits des zones franches
+L’importation à partir de zones franches conformément au règlement du
+22 déc. 1933 concernant les importations en Suisse des produits des zones franches
 (RS 0.631.256.934.953) n’est pas imputée au contingent tarifaire à attribuer.
 [2] valable du 1er janvier 2016 au 30 juin 2016
-[3] valable du 1er février 2016 au 15 juin 2016
-[4] valable à partir du 1er février 2016
+[3] valable du 1er mars 2016 au 30 juin 2016
+[4] valable du 1er février 2016 au 15 juin 2016
+[5] valable à partir du 1er février 2016
 
 8. Marché des légumes frais
 Numéro du
@@ -9366,10 +9372,15 @@ Désignation de la marchandise
 
 Pommes, poires et coings, frais
 
+15 800
+[2]
+
 18
 
 Abricots, cerises, prunes et prunelles (y compris quetsches),
 frais
+
+16 340
 
 66
 
@@ -9377,26 +9388,22 @@ Contingent tarifaire
 (en tonnes)
 [1]
 
-15 800
-[2]
-16 340
-[2]
-
 O sur les importations agricoles
 
 Numéro du contingent tarifaire
 
 Désignation de la marchandise
 
-19
-
-Autres fruits, frais
-
 916.01
 
 Contingent tarifaire
 (en tonnes)
 [1]
+
+[2]
+19
+
+Autres fruits, frais
 
 13 360
 [2] [3]
@@ -9409,7 +9416,8 @@ franches (RS 0.631.256.934.953) n’est pas imputée au contingent tarifaire à 
 [3] Sans les produits destinés à une transformation industrielle
 
 11. Marché des fruits à cidre et des produits de fruits
-Numéro du contingent tarifaire
+Numéro du
+contingent tarifaire
 [1]
 
 Désignation de la marchandise
@@ -9483,13 +9491,22 @@ Contingent tarifaire
 L’importation à partir de zones franches conformément au règlement du
 22 décembre 1933 concernant les importations en Suisse des produits des zones
 franches (RS 0.631.256.934.953) n’est pas imputée au contingent tarifaire à attribuer.
-[2] Le contingent tarifaire peut être dépassé.
 
 67
 
 916.01
 
+Numéro du contingent tarifaire
+
 Production agricole
+
+Désignation de la marchandise
+
+Contingent tarifaire
+(en tonnes)
+[1]
+
+[2] Le contingent tarifaire peut être dépassé.
 
 13. Marché du vin, du jus de raisin et du moût de raisin
 Numéro du contingent tarifaire
@@ -9525,7 +9542,7 @@ franches (RS 0.631.256.934.953) n’est pas imputée au contingent tarifaire à 
 
 O sur les importations agricoles
 
-Annexe 444
+Annexe 442
 (art. 31, al. 2)
 
 Libération du contingent tarifaire de céréales panifiables
@@ -9543,7 +9560,7 @@ Périodes réservées à l’importation au taux du contingent
 4 juillet – 31 décembre
 3 octobre – 31 décembre
 
-44
+42
 
 Nouvelle teneur selon le ch. I de l’O de l’OFAG du 28 oct. 2015, en vigueur depuis le
 1er janv. 2016 (RO 2015 4547).
@@ -9554,10 +9571,10 @@ Nouvelle teneur selon le ch. I de l’O de l’OFAG du 28 oct. 2015, en vigueur 
 
 Production agricole
 
-Annexe 545
+Annexe 543
 (art. 47)
 
-45
+43
 
 70
 
@@ -9611,9 +9628,9 @@ Annexe 7
 (art. 53)
 
 Modification du droit en vigueur
-…46
+…44
 
-46
+44
 
 72
 

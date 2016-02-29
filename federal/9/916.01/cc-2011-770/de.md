@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/770"
 title: "Verordnung vom 26. Oktober 2011 über die Einfuhr von landwirtschaftlichen Erzeugnissen (Agrareinfuhrverordnung, AEV)"
 short: "AEV"
 lang: "de"
-version: "2016-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20160201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20160201-de-pdf-a.pdf"
+version: "2016-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20160301/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20160301-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über die Einfuhr von landwirtschaftlichen Erzeugnissen
 (Agrareinfuhrverordnung, AEV)
-vom 26. Oktober 2011 (Stand am 1. Februar 2016)
+vom 26. Oktober 2011 (Stand am 1. März 2016)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 20 Absätze 1–3, 21 Absätze 2 und 4, 24 Absatz 1, 177
@@ -8096,15 +8096,15 @@ brutto
 
 4.70
 3.70
-7.00
-0.70
-6.00
-6.00
-0.60
-6.00
-6.00
-0.60
-7.00
+6.00 *
+0.60 *
+5.00 *
+5.00 *
+0.50 *
+5.00 *
+5.00 *
+0.50 *
+6.00 *
 0.00
 0.00
 0.70
@@ -8114,7 +8114,7 @@ brutto
 1.10
 1.10
 1.10
-3.00
+2.75 *
 42.00
 0.00
 10.00
@@ -8132,20 +8132,20 @@ brutto
 17.00
 18.00
 14.70
-24.30
+23.95 *
 7.00
 
 4.70
-6.00
-0.70
-7.00
-6.00
-0.60
-6.00
-6.00
-0.60
-6.00
-7.00
+5.00 *
+0.60 *
+6.00 *
+5.00 *
+0.50 *
+5.00 *
+5.00 *
+0.50 *
+5.00 *
+6.00 *
 0.00
 0.00
 0.00
@@ -8178,15 +8178,15 @@ brutto
 
 0.00
 10.00
-7.00
-6.00
-0.60
-6.00
-6.00
-0.60
-6.00
-7.00
-0.70
+6.00 *
+5.00 *
+0.50 *
+5.00 *
+5.00 *
+0.50 *
+5.00 *
+6.00 *
+0.60 *
 0.00
 0.00
 0.00
@@ -8195,8 +8195,8 @@ brutto
 15.00
 15.00
 15.00
-6.50
-13.00
+6.00 *
+12.00 *
 15.00
 2.50
 15.00
@@ -8219,15 +8219,15 @@ brutto
 
 3.70
 10.00
-7.00
-0.60
-6.00
-6.00
-0.60
-6.00
-6.00
-0.70
-7.00
+6.00 *
+0.50 *
+5.00 *
+5.00 *
+0.50 *
+5.00 *
+5.00 *
+0.60 *
+6.00 *
 0.00
 0.00
 0.00
@@ -8236,8 +8236,8 @@ brutto
 11.00
 11.00
 11.00
-0.40
-1.95
+0.35 *
+1.80 *
 0.00
 15.00
 0.00
@@ -8254,12 +8254,12 @@ brutto
 25.00
 0.00
 18.00
-21.00
+20.00 *
 14.70
 0.70
 
-Fassung gemäss Ziff. I der V des BLW vom 18. Jan. 2016, in Kraft seit 1. Febr. 2016
-(AS 2016 355).
+Fassung gemäss Ziff. I der V des BLW vom 15. Febr. 2016, in Kraft seit 1. März 2016
+(AS 2016 611).
 
 57
 
@@ -8513,9 +8513,9 @@ brutto
 
 58
 
-24.30
+23.95 *
 2.70
-9.70
+8.70 *
 2.70
 0.00
 3.70
@@ -8568,7 +8568,7 @@ brutto
 0.00
 0.00
 
-21.00
+20.00 *
 0.00
 0.00
 3.70
@@ -8835,6 +8835,8 @@ brutto
 2309.9089
 3823.1110
 
+[1]
+
 0.00
 0.00
 0.00
@@ -8883,12 +8885,12 @@ brutto
 0.00
 6.00
 0.00
-0.00
+2.00 *
 0.00
 0.00
 2.70
 3.00
-7.15 *
+6.95 *
 17.70
 
 0.00
@@ -8905,11 +8907,11 @@ brutto
 0.00
 4.00
 0.00
-7.15 *
-7.15 *
+6.95 *
+6.95 *
 0.00
 
-[1] Die Zollansätze können vom Generaltarif abweichen. Neu festgelegte Zollansätze sind
+Die Zollansätze können vom Generaltarif abweichen. Neu festgelegte Zollansätze sind
 mit einem «*» gekennzeichnet.
 
 59
@@ -9016,9 +9018,9 @@ Umfang des Zollkontingents (Tonnen)
 22 500
 
 Bereinigt gemäss Ziff. I der V vom 23. Mai 2012 (AS 2012 3437), vom 20. Mai 2015
-(AS 2015 1759) und der V des BLW vom 7. Dez. 2015 (AS 2015 5199) und vom
-15. Jan. 2016, in Kraft seit 1. Febr. 2016 (AS 2016 353).
-gültig ab 1. Juli 2012
+(AS 2015 1759) und des BLW vom 10. Febr. 2016, in Kraft seit 1. März 2016
+(AS 2016 529).
+Gültig ab 1. Juli 2012.
 
 Agrareinfuhrverordnung
 
@@ -9304,32 +9306,35 @@ Schnittblumen
 sowie Kartoffelprodukte
 Nummer des
 Zollkontingents
-[1]
 
 Erzeugnis
+
+[1]
+
 [1]
 
 14
 
-Kartoffeln, inklusive Saatkartoffeln,
-sowie Kartoffelprodukte, davon:
+Kartoffeln, inklusive Saatkartoffeln, sowie Kartoffelprodukte, davon:
 Kartoffeln, inklusive Saatkartoffeln
-Vorübergehende Erhöhung des Zollkontingents [2]
-für Veredelungskartoffeln
-Vorübergehende Erhöhung des Zollkontingents [3]
-für Speisekartoffeln
+Vorübergehende Erhöhung des Zollkontingents für
+Veredelungskartoffeln [2]
+Vorübergehende Erhöhung des Zollkontingents für
+Veredlungskartoffeln [3]
 
 14.1
 14.1.1
 14.1.2
 
-Umfang des Zollkontingents (Tonnen)
+Umfang des
+Zollkontingents
+(Tonnen)
 [1]
 
 22 250
 18 250
 20 000
-15 000
+10 000
 
 63
 
@@ -9339,31 +9344,41 @@ Landwirtschaftliche Produktion
 
 Nummer des
 Zollkontingents
-[1]
 
 Erzeugnis
+
+[1]
+
 [1]
 
 14.1.3
 
-Vorübergehende Erhöhung des Zollkontingents
-für Saatkartoffeln [4]
+Vorübergehende Erhöhung des Zollkontingents für
+Speisekartoffeln [4]
+Vorübergehende Erhöhung des Zollkontingents für
+Saatkartoffeln [5]
 Kartoffelprodukte
 
+14.1.4
 14.2
 
-Umfang des Zollkontingents (Tonnen)
+Umfang des
+Zollkontingents
+(Tonnen)
 [1]
 
+15 000
 3 500
 4 000
 
-[1] Vom Generaltarif abweichende Angaben sind fett gedruckt. Einfuhren aus Freizonen nach dem Reglement vom 22. Dez. 1933 über die Einfuhr der Erzeugnisse der
-Freizonen in die Schweiz (SR 0.631.256.934.953) werden nicht an die zu verteilende
-Kontingentsmenge angerechnet.
+[1] Vom Generaltarif abweichende Angaben sind fett gedruckt. Einfuhren aus
+Freizonen nach dem Reglement vom 22. Dez. 1933 über die Einfuhr der
+Erzeugnisse der Freizonen in die Schweiz (SR 0.631.256.934.953) werden nicht
+an die zu verteilende Kontingentsmenge angerechnet.
 [2] gilt vom 1. Januar 2016 bis zum 30. Juni 2016
-[3] gilt vom 1. Februar 2016 bis zum 15. Juni 2016
-[4] gültig ab 1. Februar 2016
+[3] gilt vom 1. März 2016 bis zum 30. Juni 2016
+[4] gilt vom 1. Februar 2016 bis zum 15. Juni 2016
+[5] gültig ab 1. Februar 2016
 
 8. Marktordnung Frisches Gemüse
 Nummer des
@@ -9385,7 +9400,7 @@ Gemüse
 Freizonen nach dem Reglement vom 22. Dezember 1933 über die Einfuhr der
 Erzeugnisse der Freizonen in die Schweiz (SR 0.631.256.934.953) werden nicht
 an die zu verteilende Kontingentsmenge angerechnet.
-[2] Die Überschreitung der Zollkontingentsmenge ist möglich
+[2] Die Überschreitung der Zollkontingentsmenge ist möglich.
 
 9. Marktordnung Tiefkühlgemüse
 Nummer des
@@ -9411,19 +9426,12 @@ Erzeugnis
 
 Äpfel, Birnen und Quitten, frisch
 
-18
-
-Aprikosen, Kirschen, Pflaumen (einschliesslich
-Zwetschgen) und Schlehen, frisch
-
 64
 
 Umfang des Zollkontingents (Tonnen)
 [1]
 
 15 800
-[2]
-16 340
 [2]
 
 916.01
@@ -9435,6 +9443,11 @@ Zollkontingents
 
 Erzeugnis
 
+18
+
+Aprikosen, Kirschen, Pflaumen (einschliesslich
+Zwetschgen) und Schlehen, frisch
+
 19
 
 Andere Früchte, frisch
@@ -9442,6 +9455,8 @@ Andere Früchte, frisch
 Umfang des Zollkontingents (Tonnen)
 [1]
 
+16 340
+[2]
 13 360
 [2] [3]
 
