@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "850.03.1"
 title: "RÈGLEMENT d’application de la loi du 9 novembre 2010 sur l’harmonisation et la coordination de l’octroi des prestations sociales et d’aide à la formation et au logement cantonales vaudoises"
 lang: "fr"
-version: "2015-04-01"
-source: "https://www.lexfind.ch/tolv/136146/fr"
+version: "2016-03-01"
+source: "https://www.lexfind.ch/tolv/136149/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24296"
 format: "pdf"
 ---
 
-Adopté le 30.05.2012, entrée en vigueur le 01.01.2013 - Etat au 01.04.2015 (en vigueur)
+Adopté le 30.05.2012, entrée en vigueur le 01.01.2013 - Etat au 01.03.2016 (en vigueur)
 
 RÈGLEMENT
 850.03.1
@@ -370,7 +370,7 @@ l'année de formation en cours au moment de l'entrée en vigueur du présent rè
 conformément à la loi du 11 septembre 1973 sur l'aide aux études et à la formation professionnelleAet à son règlement
 d'application du 21 février 1975B.
 Art. 26
-Entrée en vigueur2, 3, 4
+Entrée en vigueur2, 3, 4, 5, 6
 1
 Le Département de la santé et de l'action sociale est chargé de l'exécution du présent règlement qui entre en vigueur le 1er
 janvier 2013, sauf en ce qui concerne les prestations catégorielles d'aides aux études et à la formation professionnelle au
@@ -378,7 +378,7 @@ sens de l'article 2, alinéa 1, lettre a) de la loi, pour lesquelles l'entrée e
 vigueur de la loi du 1 juillet 2014 sur l'aide aux études et à la formation professionnelle, sous réserve de l'entrée en vigueur
 pour ces prestations des articles 14 à 24 du présent règlement avec effet au 1er août 2013, ainsi que les prestations
 circonstancielles d'offre d'accueil de jour des enfants au sens de l'article 2, alinéa 1, lettre b) de la loi, pour lesquelles
-l'entrée en vigueur est fixée au 1er août 2016.
+l'entrée en vigueur est fixée au 1er août 2018.
 
 Accès des autorités et autres instances d'application aux données du SI RDU (art. 15, 1er al. du règlement RHPS)
 
@@ -867,7 +867,7 @@ O
 (1) et (2) en référence à l'article 14, alinéa 2 du règlement d'application LHPS
 
 en vigueur
-Etat au 01.04.2015
+Etat au 01.03.2016
 
 Tableau des modifications ( RLHPS )
 
@@ -1020,10 +1020,60 @@ Art.
 Alinéa(s)
 1
 
+850.03.1-06
+
 En vigueur le
+
+modif. en
+bloc le 17.02.2016
 
 Etat
 Modification
+
+(RA/FAO 08.03.2016)
+
+historique
+
+ev le 01.03.2016
+
+(RA/FAO 08.03.2016)
+Actes liés
+
+Art.
+26
+
+Alinéa(s)
+1
+
+850.03.1-07
+
+En vigueur le
+
+modif. en
+bloc le 05.10.2016
+
+Etat
+Modification
+
+(RA/FAO 14.10.2016)
+
+historique
+
+ev le 01.01.2017
+
+(RA/FAO 14.10.2016)
+
+Actes liés
+Art.
+4
+
+Alinéa(s)
+4
+
+En vigueur le
+
+Etat
+Introduction
 
 historique
 
@@ -1175,7 +1225,7 @@ lien vers article
 Comm. A : Loi du 01.07.2014 sur l'aide aux études et à la formation professionnelle (RSV 416.11)
 Comm. A : Loi du 09.11.2010 sur l'harmonisation et la coordination de l'octroi des prestations sociales et
 d'aide à la formation et au logement cantonales vaudoises (RSV 850.03)
-Comm. B : Règlement du 21.02.1975 d'application de la loi du 11.09.1973 sur l'aide aux études et à la
+Comm. B : Règlement du 11.11.2015 d'application de la loi du 01.07.2014 sur l'aide aux études et à la
 formation professionnelle (RSV 416.11.1)
 
 Accès des autorités et autres instances d'application aux données du SI RDU (art. 15, 1er al. du règlement RHPS)
