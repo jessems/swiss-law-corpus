@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Ordonnance du DFF du 4 avril 2007 sur les marchandises bénéficiant d'allégements douaniers selon leur emploi (Ordonnance sur les allégements douaniers, OADou)"
 short: "OADou"
 lang: "fr"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20160101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20160101-fr-pdf-a.pdf"
+version: "2016-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20160301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20160301-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ d’allégements douaniers selon leur emploi
 631.012
 
 (Ordonnance sur les allégements douaniers, OADou)
-du 4 avril 2007 (Etat le 1er janvier 2016)
+du 4 avril 2007 (Etat le 1er mars 2016)
 
 Le Département fédéral des finances (DFF),
 vu l’art. 14, al. 1, let. b, 2 et 5 de la loi du 18 mars 2005 sur les douanes (LD)1,
@@ -137,7 +137,7 @@ Nouvelle teneur selon le ch. 2 de l’annexe 7 à l’O du 26 oct. 2011 sur les 
 agricoles, en vigueur depuis le 1er janv. 2012 (RO 2011 5325).
 RS 916.01
 La désignation de l’unité administrative a été adaptée au 1er janv. 2014 en application de
-l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a
+l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a
 été tenu compte de cette mod. dans tout le texte.
 
 O sur les allégements douaniers
@@ -351,7 +351,7 @@ RS 916.01
 Nouvelle teneur selon le ch. I de l’O du DFF du 4 août 2010, en vigueur depuis le
 1er sept. 2010 (RO 2010 3503).
 La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de
-l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1)
+l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937).
 RS 916.112.231
 
 5
@@ -753,7 +753,8 @@ DFF du 19 janv. 2015 (RO 2015 309), de la DGD du 22 janv. 2015 (RO 2015 363),
 du 27 mars 2015 (RO 2015 995), du 23 avr. 2015 (RO 2015 1247), du 26 mai 2015, en
 (RO 2015 1641), du 25 juin 2015 (RO 2015 2257), du 19 août 2015 (RO 2015 2945), du
 24 sept. 2015 (RO 2015 3757), du 23 oct. 2015 (RO 2015 4247), du 20 nov. 2015
-(RO 2015 4931) et du 22 déc. 2015, en vigueur depuis le 1er janv. 2016 (RO 2016 35).
+(RO 2015 4931), du 22 déc. 2015 (RO 2016 35) et du 17 fév. 2016, en vigueur depuis le
+1er mars 2016 (RO 2016 595).
 
 11
 
@@ -1047,10 +1048,8 @@ Fruits, non cuits ou cuits à l’eau ou à
 20 90 de sucre ou d’autres édulcorants
 90 10 Remarque:
 90 29
-L’admission au taux réduit est
-subordonnée à la condition que les
-fruits subissent un processus de
-fabrication.
+L’admission au taux réduit est subordonnée à la condition que les fruits
+subissent un processus de fabrication.
 Un simple transvasement dans des
 récipients plus petits n’est pas réputé
 mise en œuvre au sens de
@@ -1467,10 +1466,10 @@ triticale
 1104.
 
 20 99 – – d’autres céréales
-Grains de céréales autrement
-travaillés (mondés, aplatis, en flocons, perlés, tranchés ou concassés,
-par exemple),à l’exception du riz du
-no 1006; germes de céréales, entiers,
+Grains de céréales autrement travaillés (mondés, aplatis, en flocons,
+perlés, tranchés ou concassés, par
+exemple),à l’exception du riz du no
+1006; germes de céréales, entiers,
 aplatis, en flocons ou moulus
 – grains aplatis ou en flocons
 12 90 – – d’avoine
@@ -1478,9 +1477,9 @@ aplatis, en flocons ou moulus
 19 29 – – – d’orge
 19 99 – – – d’autres céréales
 19 99 – – – flocons d’autres céréales
-– autres grains travaillés,
-(mondés, perlés, tranchés, ou
-concassés par exemple)
+– autres grains travaillés, (mondés,
+perlés, tranchés, ou concassés par
+exemple)
 22 20 – – d’avoine
 22 20 – – d’avoine
 
@@ -1664,7 +1663,7 @@ humaine sans résidus
 pour l’affouragement
 
 10.—
-12.60
+12.—
 
 10.—
 10.—
@@ -1787,8 +1786,7 @@ du numéro du tarif
 2103.9000
 pour la filature ou la
 fabrication de papier,
-d’explosifs, de
-collodion de coton, de
+d’explosifs, de collodion de coton, de
 celluloïd, d’acétate de
 cellulose ou de viscose
 
@@ -1902,8 +1900,7 @@ Graisses des animaux des espèces
 1503.
 Stéarine solaire, huile de saindoux,
 00 91 oléostéarine, oléomargarine et huile
-00 99 de suif, non émulsionnées, ni
-mélangées ni autrement préparées
+00 99 de suif, non émulsionnées, ni mélangées ni autrement préparées
 1504.
 Graisses et huiles et leurs fractions,
 10 98 de poissons ou de mammifères
@@ -1976,16 +1973,13 @@ la vente au détail ne suffit pas.
 
 Emploi
 
-pour raffinage
-subséquent et puis
-fabrication de graisses
-et huiles alimentaires
-(Par raffinage
-subséquent, on entend
-une ou plusieurs des
-étapes suivantes du
-raffinage: désacidification, décoloration,
-désodorisation)
+pour raffinage subséquent et puis fabrication de graisses et
+huiles alimentaires
+(Par raffinage subséquent, on entend une ou
+plusieurs des étapes
+suivantes du raffinage:
+désacidification,
+décoloration, désodorisation)
 pour raffinage subséquent et puis fabrication de graisses et
 huiles alimentaires
 (Par raffinage subséquent, on entend une ou
@@ -1994,15 +1988,14 @@ suivantes du raffinage:
 désacidification,
 décoloration, désodorisation.)
 pour raffinage subséquent et puis fabrication de graisses et
-huiles
-alimentaires
+huiles alimentaires
 (Par raffinage subséquent, on entend une ou
 plusieurs des étapes
 suivantes du raffinage:
 désacidification,
 décoloration, désodorisation.)
-pour la fabrication
-de graisses et d’huiles
+pour la fabrication de
+graisses et d’huiles
 alimentaires
 
 Taux du droit
@@ -2228,18 +2221,14 @@ Huile de palme, brute
 1511.
 
 Fractions de l’huile de palme, même
-90 18 raffinées, non chimiquement
-modifiées, ayant un point de fusion
-situé au-dessus de celui de l’huile de
-palme
+90 18 raffinées, non chimiquement modifiées, ayant un point de fusion situé
+au-dessus de celui de l’huile de palme
 
 1511.
 
 Fractions de l’huile de palme, même
-90 19 raffinées, non chimiquement
-modifiées, ayant un point de fusion
-situé au-dessus de celui de l’huile de
-palme
+90 19 raffinées, non chimiquement modifiées, ayant un point de fusion situé
+au-dessus de celui de l’huile de palme
 
 1511.
 
@@ -2278,8 +2267,7 @@ numéros de tarif
 2106.9050, 2106.9073
 ou 2106.9074
 pour raffinage subséquent et puis fabrication de graisses et
-huiles
-alimentaires
+huiles alimentaires
 (Par raffinage subséquent, on entend une ou
 plusieurs des étapes
 suivantes du raffinage:
@@ -2975,8 +2963,7 @@ Sucre brut, à l’état solide, non tra12 00 vaillé, sans addition d’aromati
 13 00 ou de colorants
 14 00
 1702.
-Glucose, à l’état solide,
-30 29 chimiquement pur ou non
+Glucose, à l’état solide, chimique30 29 ment pur ou non
 30 38
 1702.
 Sirop de glucose
@@ -3267,8 +3254,7 @@ acheminement direct à
 alcosuisse, centre de
 profits de la Régie
 fédérale des alcools,
-pour réserves
-obligatoires
+pour réserves obligatoires
 pour la dénaturation par
 alcosuisse, centre de
 profits de la Régie
@@ -3277,8 +3263,7 @@ acheminement direct à
 alcosuisse, centre de
 profits de la Régie
 fédérale des alcools,
-pour réserves
-obligatoires
+pour réserves obligatoires
 pour usages diététiques
 pour l’alimentation
 humaine
@@ -3425,8 +3410,7 @@ rectangulaires, imbibées d’eau
 3920.
 Autres plaques, feuilles et pellicules
 10 00/ en matières plastiques non alvéo73 00 laires, autres qu’en fibre vulcanisée,
-79 90/ non
-99 00 renforcées ni stratifiées ni pareillement associées à d’autres matières,
+79 90/ non renforcées ni stratifiées ni pareil99 00 lement associées à d’autres matières,
 sans support
 
 4104.
@@ -4353,9 +4337,8 @@ Autres étoffes de bonneterie de fibres
 
 6210.
 
-Vêtements en nontissés de
-10 00 polypropylène ou de polyéthylène, à
-usage unique
+Vêtements en nontissés de polypro10 00 pylène ou de polyéthylène, à usage
+unique
 6307.
 Autres articles confectionnés en
 90 99 nontissés de polypropylène ou de
@@ -4502,11 +4485,9 @@ construction de parties
 électriques de machines
 et d’appareils
 
-pour matriçage,
-laminage ou étirage
+pour matriçage, laminage ou étirage
 pour l’étirage et pour la
-mise en œuvre
-industrielle
+mise en œuvre industrielle
 pour le montage dans
 des chariots de transport à moteur pour
 l’agriculture de la
