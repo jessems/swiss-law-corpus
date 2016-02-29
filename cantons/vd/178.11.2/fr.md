@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "178.11.2"
 title: "TARIF des honoraires dus aux notaires pour des opérations ministérielles"
 lang: "fr"
-version: "2011-09-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/3e9fe193-db61-45fa-a8f9-3d0b84e9f508/html"
+version: "2016-03-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/178.11.2?id=26c09c57-9d81-4ec3-a442-e33bc904027b"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22851"
 format: "portal-html"
 ---
@@ -151,19 +151,19 @@ arrête
 
 ###### Art. 14 Actes à exécution immédiate. Barème de base[^5]
 
-<sup>1</sup> L'émolument des actes de transfert d'immeubles à exécution immédiate est calculé selon le barème de base suivant (selon le mode de calcul de l'article 7):
+<sup>1</sup> L'émolument des actes de transfert d'immeubles à exécution immédiate est calculé selon le barème de base suivant (selon le mode de calcul de l'article 7) :
 
-| Minimum |  |  | Fr. 100.- |
-|---|---|---|---|
-| de Fr. - | à | Fr. 100'000.- | 7 °/oo |
-| de Fr. 100'001.- | à | Fr. 300'000.- | 5 °/oo |
-| de Fr. 300'001.- | à | Fr. 500'000.- | 3 °/oo |
-| de Fr. 500'001.- | à | Fr. 750'000.- | 2,5 °/oo |
-| de Fr. 750'001.- | à | Fr. 1'000'000.- | 2 °/oo |
-| de Fr. 1'000'001.- | à | Fr. 2'500'000.- | 1,5 °/oo |
-| de Fr. 2'500'001.- | à | Fr. 10'000'000.- | 1 °/oo |
-| de Fr. 10'000'001.- | à | Fr. 20'000'000.- | 0,5 °/oo |
-| de Fr. 20'000'001.- | et plus |  | 0,25 °/oo |
+| Minimum |  |  |  |  |  |  |  |  |  |  |  |  | Fr. 300.- |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| de Fr. 0.- | à |  |  |  |  |  |  |  | Fr. 100'000.- |  |  |  | 7 ‰ |
+| de Fr. 100'001.- | à |  |  |  |  |  |  |  | Fr. 300'000.- |  |  |  | 4 ‰ |
+| de Fr. 300'001.- | à |  |  |  |  |  |  |  | Fr. 500'000.- |  |  |  | 2.5 ‰ |
+| de Fr. 500'001.- | à |  |  |  |  |  |  |  | Fr. 750'000.- |  |  |  | 2 ‰ |
+| de Fr. 750'001.- | à |  |  |  |  |  |  |  | Fr. 1'000'000.- |  |  |  | 1.5 ‰ |
+| de Fr. 1'000'001.- | à |  |  |  |  |  |  |  | Fr. 2'500'000.- |  |  |  | 1.5 ‰ |
+| de Fr. 2'500'001.- | à |  |  |  |  |  |  |  | Fr. 10'000'000.- |  |  |  | 1 ‰ |
+| de Fr. 10'000'001.- | à |  |  |  |  |  |  |  | Fr. 20'000'000.- |  |  |  | 0.5 ‰ |
+| de Fr. 20'000'001.- et plus |  |  |  |  |  |  |  |  |  |  |  |  | 0.25 ‰ |
 
 ###### Art. 15 Actes à exécution différée. Conclusion
 
@@ -344,7 +344,7 @@ arrête
 
 ###### Art. 34 Entrée en vigueur
 
-<sup>1</sup> Le Département de la justice, de la police et des affaires militaires est chargé de l'exécution du présent tarif qui abroge celui du 28 décembre 1979 et entre en vigueur le 1er janvier 1997.
+<sup>1</sup> Le Département de la justice, de la police et des affaires militaires[^9] est chargé de l'exécution du présent tarif qui abroge celui du 28 décembre 1979 et entre en vigueur le 1er janvier 1997.
 
 [^1]: Loi du 29.06.2004 sur le notariat (BLV 178.11)
 [^2]: Loi fédérale du 20.12.1985 concernant la surveillance des prix (RS 942.20)
@@ -352,7 +352,7 @@ arrête
 [^4]: Historique: Modif. 1 du 16.12.2004 (Modification Art. 8; entrée en vigueur au 01.01.2005)
 [^5]: Historique: Modif. 3 du 20.01.2016 (Modification Al. 1; entrée en vigueur au 01.03.2016)
 [^6]: Historique: Modif. 1 du 16.12.2004 (Modification Al. 1,3; entrée en vigueur au 01.01.2005)
-[^7]: Loi fédérale du 30.03.1911 complétant le code civil suisse (RS 220)
+[^7]: Code des obligations du 30 mars 1911, RS 220
 [^8]: Historique: Modif. 2 du 24.08.2011 (Introduction Art. 32a; entrée en vigueur au 01.09.2011)
 [^9]: Voir l'organigramme de l'Etat de Vaud
-[^10]: Code des obligations du 30 mars 1911, RS 220
+[^10]: Loi fédérale du 30.03.1911 complétant le code civil suisse (RS 220)
