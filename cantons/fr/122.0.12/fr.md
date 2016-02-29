@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.0.12"
 title: "Verordnung über die Zuständigkeitsbereiche der Direktionen des Staatsrats und der Staatskanzlei"
 lang: "fr"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/18758/fr"
+version: "2016-03-01"
+source: "https://www.lexfind.ch/tolv/18760/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4371"
 format: "pdf"
 ---
@@ -17,8 +17,10 @@ fixant les attributions des Directions du Conseil d’Etat et
 de la Chancellerie d’Etat (OADir)
 
 Le Conseil d’Etat du canton de Fribourg
-Vu les articles 46 et 48 al. 2 de la loi du 16 octobre 2001 sur l’organisation
-du Conseil d’Etat et de l’administration (LOCEA) ;
+Vu les articles 45, 46 et 48 al. 2 de la loi du 16 octobre 2001 sur
+l’organisation du Conseil d’Etat et de l’administration ;
+Vu l’article 87 du code du 23 mai 1991 de procédure et de juridiction
+administrative ;
 
 Arrête :
 1. Nom des Directions
@@ -34,18 +36,20 @@ g) la Direction de l’aménagement, de l’environnement et des constructions
 (DAEC).
 2. Attributions des Directions et de la Chancellerie d’Etat
 Art. 2
+
 Direction de l’instruction publique, de la culture et du sport
+
 La Direction de l’instruction publique, de la culture et du sport a dans ses
 attributions :
 a) l’enseignement obligatoire ;
-b) l’enseignement du degré secondaire 2 de formation générale ;
-c) …
 1
 
 Attributions des Directions et de la Chancellerie – O
 
 122.0.12
 
+b)
+c)
 d)
 e)
 f)
@@ -55,6 +59,8 @@ i)
 j)
 k)
 
+l’enseignement du degré secondaire 2 de formation générale ;
+…
 la formation professionnelle du personnel enseignant ;
 les affaires universitaires ;
 l’orientation scolaire et professionnelle ;
@@ -88,14 +94,13 @@ k) les relations avec le Pouvoir judiciaire ;
 kbis)la médiation en matière civile et pénale ;
 l) l’application et l’exécution des sanctions pénales ;
 lbis) la probation ;
-m) le barreau et le notariat ;
-
 2
 
 Attributions des Directions et de la Chancellerie – O
 
 122.0.12
 
+m) le barreau et le notariat ;
 n) la surveillance des institutions de prévoyance professionnelle et des
 fondations,
 o) l’intégration des migrants et des migrantes et la prévention du racisme ;
@@ -131,19 +136,20 @@ et les autres tâches placées dans sa compétence.
 Art. 5 Direction de l’économie et de l’emploi
 La Direction de l’économie et de l’emploi a dans ses attributions :
 a) le développement économique ;
-b) la politique de l’emploi et la lutte contre le chômage ;
 3
 
 Attributions des Directions et de la Chancellerie – O
 
 122.0.12
 
+b)
 c)
 d)
 e)
 f)
 g)
 
+la politique de l’emploi et la lutte contre le chômage ;
 les relations du travail ;
 la protection des travailleurs ;
 le registre du commerce ;
@@ -178,7 +184,6 @@ h) le contrôle des agents thérapeutiques non vétérinaires ;
 i) l’aide sociale ;
 j) les assurances sociales ;
 k) le bien-être des personnes âgées ;
-l) l’intégration sociale des personnes handicapées ;
 
 4
 
@@ -186,6 +191,7 @@ Attributions des Directions et de la Chancellerie – O
 
 122.0.12
 
+l) l’intégration sociale des personnes handicapées ;
 m) les pensions alimentaires ;
 n) la protection de la jeunesse et les structures d’accueil extrafamilial ;
 o) l’aide aux victimes d’infractions ;
@@ -278,17 +284,28 @@ j) le protocole et l’organisation des manifestations officielles ;
 k) le service des huissiers et le courrier interne ;
 l) la législation générale,
 et les autres tâches placées dans sa compétence.
+Art. 9a
+Instruction des recours au Conseil d’Etat
+Les recours de la compétence du Conseil d’Etat sont instruits par la
+Direction à laquelle ressortit l’objet du recours ou, le cas échéant, par la
+Direction suppléante, y compris en cas de recours pour défaut de décision.
 3. Dispositions finales
 Art. 10
+
 Abrogation
+
 L’arrêté du 11 décembre 2001 fixant à titre provisoire les attributions et le
 nom des Directions (RSF 122.0.12) est abrogé.
 Art. 11
+
 Exécution
+
 La Direction des finances, en collaboration avec la Conférence des
 secrétaires généraux, est chargée de l’exécution de la présente ordonnance.
 Art. 12
+
 Entrée en vigueur
+
 Cette ordonnance entre en vigueur le 1er janvier 2003.
 
 7
