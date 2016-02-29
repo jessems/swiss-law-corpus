@@ -4,8 +4,8 @@ sr: "0.232.141.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/375"
 title: "Patentrechtsvertrag vom 1. Juni 2000"
 lang: "de"
-version: "2013-06-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/375/20130627/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-375-20130627-de-pdf-a.pdf"
+version: "2016-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/375/20160301/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-375-20160301-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,7 @@ Von der Bundesversammlung genehmigt am 22. Juni 20072
 Schweizerische Ratifikationsurkunde hinterlegt am 31. März 2008
 In Kraft getreten für die Schweiz am 1. Juli 2008
 
-(Stand am 27. Juni 2013)
+(Stand am 1. März 2016)
 
 Art. 1
 
@@ -131,8 +131,8 @@ in Ziffer i sowie in Artikel 4G Absatz 1 oder 2 der Pariser Verbandsübereinkunf
 
 b)
 
-Vorbehaltlich der Bestimmungen des Zusammenarbeitsvertrags sind die Bestimmungen dieses Vertrags und der Ausführungsordnung auf internationale
-Anmeldungen für Erfindungs- oder Zusatzpatente nach dem Zusammenarbeitsvertrag anwendbar:
+Vorbehaltlich der Bestimmungen des Zusammenarbeitsvertrags sind die
+Bestimmungen dieses Vertrags und der Ausführungsordnung auf internationale Anmeldungen für Erfindungs- oder Zusatzpatente nach dem Zusammenarbeitsvertrag anwendbar:
 i) hinsichtlich der beim Amt einer Vertragspartei gemäss den Artikeln 22
 und 39 Absatz 1 des Zusammenarbeitsvertrags geltenden Fristen;
 ii) hinsichtlich aller Verfahren, die zum Zeitpunkt und nach dem Zeitpunkt
@@ -169,8 +169,7 @@ i)
 
 eine ausdrückliche oder stillschweigende Angabe, dass die Bestandteile
 eine Anmeldung begründen sollen;
-ii) Angaben, die es erlauben, die Identität des Anmelders festzustellen,
-oder die es dem Amt ermöglichen, mit dem Anmelder Kontakt aufzunehmen;
+ii) Angaben, die es erlauben, die Identität des Anmelders festzustellen, oder die es dem Amt ermöglichen, mit dem Anmelder Kontakt aufzunehmen;
 iii) ein Teil, der dem Aussehen nach als Beschreibung angesehen werden
 kann.
 b)
@@ -344,8 +343,7 @@ Sanktion anwenden.
 b)
 
 Ist ein von der Vertragspartei gemäss Absatz 1, 5 oder 6 in Bezug auf einen
-Prioritätsanspruch angewandtes Erfordernis innerhalb der in der Ausführungsordnung vorgeschriebenen Frist nicht erfüllt, so kann der Prioritätsanspruch vorbehaltlich des Artikels 13 als nicht vorhanden gelten. Vorbehaltlich des Artikels 5 Absatz 7 Buchstabe b darf keine weitere Sanktion
-angewendet werden.
+Prioritätsanspruch angewandtes Erfordernis innerhalb der in der Ausführungsordnung vorgeschriebenen Frist nicht erfüllt, so kann der Prioritätsanspruch vorbehaltlich des Artikels 13 als nicht vorhanden gelten. Vorbehaltlich des Artikels 5 Absatz 7 Buchstabe b darf keine weitere Sanktion angewendet werden.
 
 Art. 7
 
@@ -928,8 +926,7 @@ ii)
 dass sie für Fragen zuständig ist, die Gegenstand dieses Vertrags sind, ihre
 eigenes Recht in diesen Fragen für alle ihre Mitgliedstaaten verbindlich ist
 und sie in Übereinstimmung mit diesem Recht ein regionales Amt zum
-Zwecke der Erteilung von Patenten mit Wirkung für ihr Gebiet unterhält
-oder ein regionales Amt mit dieser Aufgabe betraut hat.
+Zwecke der Erteilung von Patenten mit Wirkung für ihr Gebiet unterhält oder ein regionales Amt mit dieser Aufgabe betraut hat.
 
 Vorbehaltlich des Absatzes 3 muss jede derartige Erklärung im Zeitpunkt der Hinterlegung der Ratifikations- oder Beitrittsurkunde erfolgen.
 3. Die Europäische und die Eurasische Patentorganisation sowie die Afrikanische
@@ -1062,7 +1059,7 @@ registrieren.
 
 Patentrechtsvertrag
 
-Geltungsbereich am 27. Juni 20136
+Geltungsbereich am 1. März 20166
 Vertragsstaaten
 
 Ratifikation
@@ -1071,6 +1068,7 @@ Beitritt (B)
 Inkrafttreten
 
 Albanien
+Armenien
 Australien
 Bahrain
 Bosnien und Herzegowina
@@ -1103,14 +1101,15 @@ Schweiz
 Serbien
 Slowakei
 Slowenien
+Spanien
 Ukraine
 Ungarn
 Usbekistan
-Vereinigtes Königreich
-Insel Man
 
 17. Februar
 2010
+17. Juni
+2013
 16. Dezember 2008 B
 15. September 2005 B
 9. Februar
@@ -1142,6 +1141,7 @@ Insel Man
 
 17. Mai
 2010
+17. September 2013
 16. März
 2009
 15. Dezember 2005
@@ -1197,13 +1197,13 @@ Insel Man
 2002 B
 8. Mai
 2002
+6. August
+2014
 31. März
 2003 B
 12. Dezember 2007
 19. April
 2006 B
-22. Dezember 2005
-22. Dezember 2005
 
 27. Dezember 2010
 27. Dezember 2010
@@ -1226,20 +1226,17 @@ Insel Man
 2005
 28. April
 2005
+6. November 2013
 28. April
 2005
 12. März
 2008
 19. Juli
 2006
-22. März
-2006
-22. März
-2006
 
 6
 
-AS 2008 2701, 2010 1521, 2012 99 und 2013 2293.
+AS 2008 2681, 2010 1521, 2012 99, 2013 2293 und 2016 775.
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
 EDA (www.eda.admin.ch/vertraege).
 
@@ -1247,6 +1244,27 @@ EDA (www.eda.admin.ch/vertraege).
 
 0.232.141.2
 
-22
-
 Gewerblicher Rechtsschutz
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+
+Inkrafttreten
+
+Vereinigtes Königreich
+Insel Man
+Vereinigte Staaten
+
+22. Dezember 2005
+22. Dezember 2005
+18. September 2013
+
+22. März
+2006
+22. März
+2006
+18. Dezember 2013
+
+22
