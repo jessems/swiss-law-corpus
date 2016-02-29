@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "IX D/633/2"
 title: "Verordnung zum kantonalen Tierschutz- und Tierseuchengesetz"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/34566/de"
+version: "2016-03-01"
+source: "https://www.lexfind.ch/tolv/34568/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6981"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ IX D/633/2
 Verordnung zum kantonalen Tierschutz- und
 Tierseuchengesetz *
 (Veterinärverordnung, VetV)
-Vom 17. September 2013 (Stand 1. Januar 2016)
+Vom 17. September 2013 (Stand 1. März 2016)
 
 Der Regierungsrat,
 gestützt auf die Artikel 5, 8, 13, 17, 19–23, 26–28, 33, 38 und 39 des Einführungsgesetzes zum Tierschutzgesetz und zum Tierseuchengesetz 1) und
@@ -80,8 +80,7 @@ Der kantonstierärztliche Dienst erfüllt die Funktionen der Fachstelle für
 Tierschutz und des Veterinärdienstes. Er wird vom Kantonstierarzt oder der
 Kantonstierärztin geführt.
 4
-Der Regierungsrat bezeichnet die Stellvertretung des Kantonstierarztes
-oder der Kantonstierärztin.
+…… *
 Art. 5
 
 Zuständigkeitsordnung
@@ -94,6 +93,14 @@ eidgenössischen und kantonalen Vorschriften und führt die hierzu erforderliche
 2
 Er oder sie kann Tierärztinnen oder Tierärzte respektive Hilfspersonal mit
 Leistungen beauftragen.
+Art. 5a *
+
+Kantonstierarzt oder Kantonstierärztin
+
+1
+
+Der Kantonstierarzt oder die Kantonstierärztin des Kantons Graubünden
+amtet als Kantonstierarzt oder Kantonstierärztin des Kantons Glarus. Anwendbares Recht ist das Glarner Recht.
 
 2. Tierschutz
 Art. 6
@@ -118,24 +125,27 @@ durchgesetzt.
 
 3. Tierseuchen
 Art. 8
+1
 
 Tierhaltungsregister
 
-1
-
 Die Abteilung Landwirtschaft führt nach Weisung des Kantonstierarztes
 oder der Kantonstierärztin die Register der Tierhaltungen gemäss der eidgenössischen Tierseuchenverordnung.
-Art. 9
-1
 
-Bieneninspektoren und Desinfektoren; Wasenmeister
-
-Das Departement ernennt die erforderlichen Bieneninspektoren und Desinfektoren.
-2
-Die Gemeinden melden dem Departement die von ihnen bezeichneten Wasenmeister und deren Stellvertretungen.
 2
 
 IX D/633/2
+Art. 9
+
+Bieneninspektoren und Desinfektoren; Wasenmeister
+
+1
+
+Der Kantonstierarzt oder die Kantonstierärztin ernennt die erforderlichen
+Bieneninspektoren und Desinfektoren. *
+2
+Die Gemeinden melden dem Kantonstierarzt oder der Kantonstierärztin die
+von ihnen bezeichneten Wasenmeister und deren Stellvertretungen. *
 Art. 10
 
 Hausierhandel
@@ -159,9 +169,9 @@ Lage sind.
 3
 Wer Tiere schlachtet oder Fleisch verarbeitet und die anfallenden tierischen Nebenprodukte durch Dritte entsorgen lässt, muss dem kantonstierärztlichen Dienst durch Vorlegen schriftlicher Vereinbarungen nachweisen, dass die vorschriftsgemässe Entsorgung für mindestens zwei Jahre gesichert ist.
 4
-Die Gemeinden melden dem Departement die Standorte der von ihnen
-ausgeschiedenen Wasenplätze. Diese müssen die Anforderungen von Anhang 7 der Verordnung über die Entsorgung von tierischen Nebenprodukten
-erfüllen.
+Die Gemeinden melden dem Kantonstierarzt oder der Kantonstierärztin die
+Standorte der von ihnen ausgeschiedenen Wasenplätze. Diese müssen die
+Anforderungen von Anhang 7 der Verordnung über die Entsorgung von tierischen Nebenprodukten erfüllen 1). *
 Art. 12
 
 Aufteilung der Entsorgungskosten
@@ -184,6 +194,14 @@ Der Beitrag des Kantons an die Entsorgungskosten beträgt 25 Prozent der
 dem Extraktionswerk gesamthaft zu bezahlenden Kosten. Er wird mittels einer Entnahme aus dem Tierseuchenfonds gedeckt.
 3
 Im Seuchenfall übernimmt der Kanton sämtliche Entsorgungskosten.
+
+1)
+
+Verordnung über die Entsorgung von tierischen Nebenprodukten, SR 916.441.22.
+
+3
+
+IX D/633/2
 Art. 13
 
 Entsorgungsgebühren und -beiträge
@@ -198,9 +216,6 @@ b. * Kalb (jünger als sechs Wochen)
 6.00 Franken;
 c. * Schwein
 3.00 Franken;
-3
-
-IX D/633/2
 d. * Schaf und Ziege
 2.00 Franken;
 e. * Zicklein, Milchlamm
@@ -235,7 +250,8 @@ Tierfutter für Fleischfresser; Lagerräume
 Die Abgabe von Tierkörpern, die Lagerung von tierischen Abfällen sowie
 die Herstellung von Tierfutter richten sich nach der Verordnung über die Entsorgung von tierischen Nebenprodukten.
 2
-Das Departement erlässt Weisungen über die Voraussetzungen für die Abgabe, Verarbeitung und Lagerung von Tierkörpern sowie tierischen Abfällen.
+Der Kantonstierarzt oder die Kantonstierärztin erlässt Weisungen über die
+Voraussetzungen für die Abgabe, Verarbeitung und Lagerung von Tierkörpern sowie tierischen Abfällen. *
 Art. 16
 1
 
@@ -245,7 +261,11 @@ Ein Tierarzt oder eine Tierärztin, dem oder der eine Seuche oder ein Seuchenver
 meldet ihn dem kantonstierärztlichen Dienst.
 2
 Er oder sie hat alles vorzukehren, um eine Seuchenverschleppung zu verhindern.
+4
+
+IX D/633/2
 3
+
 Ärzte oder Ärztinnen und Tierärzte oder Tierärztinnen, welche bei einem
 Patienten oder einer Patientin eine Zoonose diagnostizieren, melden dies
 unverzüglich dem Kantonsarzt oder der Kantonsärztin und dem kantonstierärztlichen Dienst.
@@ -254,9 +274,6 @@ Tierpfleger oder Tierpflegerinnen melden jeden Verdacht respektive Ausbruch eine
 oder der Betriebsinhaberin. Dieser oder diese veranlasst die Abklärung der
 Krankheitsursache. Im Falle einer Krankheit gemäss Artikel 11 des eidgenössischen Tierseuchengesetzes erstattet er oder sie Meldung beim
 kantonstierärztlichen Dienst.
-4
-
-IX D/633/2
 Art. 17
 
 Kosten bei Bekämpfungsmassnahmen; indirekte Kosten
@@ -312,6 +329,9 @@ Deutscher Schäferhund;
 l.
 Belgischer Schäferhund;
 m. Mischlinge dieser Rassen.
+5
+
+IX D/633/2
 Art. 20
 
 Mehrhundehaltung
@@ -319,12 +339,10 @@ Mehrhundehaltung
 1
 
 Mehrhundehaltung im Sinne von Artikel 27 Absatz 1 des Gesetzes liegt vor,
-wenn mehr als ein Hund in derselben Wohneinheit länger als zwei Monate
-gehalten wird. Das gilt auch für Hunde, die auf verschiedene Personen registriert sind.
-
-5
-
-IX D/633/2
+wenn mehr als ein Hund in derselben Wohneinheit länger als drei Monate
+gehalten wird. Das gilt auch für Hunde, die auf verschiedene Personen registriert sind. *
+2
+Für Arbeitshunde auf Alpen wird die Meldepflicht in den Sömmerungsvorschriften geregelt. *
 Art. 21
 
 Bewilligungsvoraussetzungen
@@ -370,7 +388,9 @@ a.
 Personenausweis;
 b.
 Sachkundenachweis 1, sofern benötigt;
-c.
+6
+
+IX D/633/2
 gültige Privathaftpflichtversicherung, die den Hund oder die Hunde in
 die versicherte Summe mit einschliesst.
 2
@@ -381,17 +401,14 @@ b.
 Auszug aus dem Betreibungsregister;
 c.
 Handlungsfähigkeitszeugnis.
-
-6
-
-IX D/633/2
 3
-
 Innert 14 Tagen nach Erhalt nachzureichen sind:
 a.
 Sachkundenachweis 2;
 b.
 Bestätigung der bestandenen Prüfung gemäss den Artikeln 24 und 25.
+c.
+
 Art. 24
 
 Anerkannte Prüfungen
@@ -429,6 +446,9 @@ eine Prüfung gemäss Artikel 24 bestanden haben oder über eine Halterbewilligu
 2
 Die entsprechenden Nachweise sind stets mitzuführen und auf Verlangen
 den zur Kontrolle befugten Personen vorzuweisen.
+7
+
+IX D/633/2
 Art. 26
 1
 2
@@ -438,9 +458,6 @@ Melde- und Registrierstelle; Vereinbarung
 Das Departement bezeichnet eine Melde- und Registrierstelle für Hunde. *
 Es schliesst mit ihr eine entsprechende Vereinbarung ab. *
 
-7
-
-IX D/633/2
 Art. 27
 
 Stammdaten; Datenerfassung und Datenzugriff der Gemeinden
@@ -497,7 +514,12 @@ Taxe beträgt 55 Franken pro Hund ab dem sechsten Lebensmonat.
 Personen, die Rennschlittenhunde zur eigenen Bestreitung von Rennen
 halten, und Züchter oder Züchterinnen von Rassehunden können anstelle
 der Einzeltaxe eine Gruppentaxe (Zwingerpauschale) entrichten.
+
+8
+
+IX D/633/2
 3
+
 Die Zwingerpauschale beträgt jährlich:
 a.
 für sechs bis elf Hunde
@@ -507,12 +529,7 @@ ab zwölf Hunden
 500 Franken.
 4
 Die Einwohnerämter besorgen den Einzug.
-
-8
-
-IX D/633/2
 5
-
 Die Gemeinden entscheiden nach Massgabe von Artikel 33 Absatz 2 des
 Gesetzes über die Erhebung des Gemeindezuschlages.
 Art. 32
@@ -561,7 +578,6 @@ j.
 ausgebildete Herdenschutzhunde.
 2
 Der Kantonstierarzt oder die Kantonstierärztin entscheidet über entsprechende Gesuche.
-
 9
 
 IX D/633/2
@@ -583,43 +599,15 @@ Entschädigung Dritter für Leistungen im Auftrag des Kantons
 
 1
 
-Für tierärztliche Leistungen im Auftrag des Kantonstierarztes oder der
-Kantonstierärztin, die nicht mit einer Pauschale gemäss den Absätzen 2 und
-3 entschädigt werden, gilt ein Stundenansatz von 95 Franken.
+Leistungen von beauftragten Tierärzten oder Tierärztinnen respektive deren Hilfspersonal werden gemäss dem Gebührentarif für Aufgaben im Bereich der Tiergesundheit des Kantons Graubünden 2) entschädigt. *
 2
-Für die nachfolgenden tierärztlichen Auftragsleistungen werden Pauschalen entrichtet:
-a.
-Sektion eines Grosstieres
-81 Franken;
-b.
-Sektion eines Kleintieres
-53 Franken;
-c.
-Grundtaxe Bestandesbesuch / -kontrolle
-33 Franken;
-d.
-Abortuntersuch gemäss eidgenössischer TSV
-78 Franken;
-e.
-Abortmeldung an kantonstierärztlichen Dienst
-17 Franken;
-f.
-Blut- / Milchprobenerhebung Rindvieh und Pferde / Probe 9 Franken;
-g.
-Tuberkulinisierung / Stück (inkl. Tuberkulin / exkl. Grundtaxe / inkl.
-Kontrolle)
-8 Franken;
-h.
-Blutprobenerhebung bei Ziege und Schaf / Probe
-8 Franken.
+…… *
 3
-Impfstoffe sowie Medikamente, die dem beauftragten Tierarzt oder der beauftragten Tierärztin nicht vom Kanton zur Verfügung gestellt werden, werden zum Selbstkostenpreis zuzüglich 10 Prozent entschädigt.
+…… *
 4
-Für nichttierärztliche Leistungen im Auftrag des kantonstierärztlichen
-Dienstes gilt ein Stundenansatz von 50 Franken.
+…… *
 5
-Für Leistungen gemäss den Absätzen 1 und 4 können zusätzlich Spesen
-von 80 Rappen pro gefahrenen Kilometer in Rechnung gestellt werden.
+…… *
 
 6. Rechtsschutz
 Art. 36
@@ -631,13 +619,7 @@ Verfügungen ausgestaltet.
 2
 Gegen diese Rechnungen kann binnen 30 Tagen beim Kantonstierarzt oder
 bei der Kantonstierärztin Einsprache erhoben werden.
-1)
 
-10
-
-GS III G/2
-
-IX D/633/2
 7. Übergangs- und Schlussbestimmungen
 Art. 37
 
@@ -649,7 +631,18 @@ Für bereits gehaltene Hunde mit erhöhtem Gefährdungspotenzial (Art. 19)
 und für bestehende Mehrhundehaltungen (Art. 20) muss innert drei Monaten
 seit Inkrafttreten dieser Verordnung ein Bewilligungsgesuch eingereicht werden. Die Anforderungen an die Gesuchsunterlagen richten sich sinngemäss
 nach Artikel 23.
+
+1)
+2)
+
+10
+
+GS III G/2
+Gebührentarif, BR 914.350.
+
+IX D/633/2
 2
+
 Für Hunde mit erhöhtem Gefährungspotenzial, die vor dem 1. Juli 2013 geboren sind, entfällt die Bewilligungsvoraussetzung des Bestehens einer anerkannten Prüfung gemäss den Artikeln 24 und 25. Die Bewilligung wird erteilt, wenn kein spezielles Risiko und keine Missachtung des Tierschutzes
 erkennbar sind.
 3
@@ -690,19 +683,6 @@ Hundehalterbrevet (HHB);
 Begleithund (BH);
 3.
 Vielseitigkeitsprüfung für Gebrauchshunde (VPG);
-1)
-2)
-3)
-4)
-
-GS IX D/633/2
-GS IX D/633/3
-GS VI C/4/6
-GS IX D/633/4
-
-11
-
-IX D/633/2
 4.
 Sanitätshunde (SanH);
 5.
@@ -720,14 +700,28 @@ Katastrophenhund (KH);
 Ebenso anerkannt sind:
 1.
 Jagdhunde mit erfüllter Anlageprüfung;
+1)
+2)
+3)
+4)
+
+GS IX D/633/2
+GS IX D/633/3
+GS VI C/4/6
+GS IX D/633/4
+
+11
+
+IX D/633/2
 2.
-Dienst- und Einsatzhunde von Polizei, Militär, REDOG, SAC und Zoll;
 3.
-Blindenführhunde;
 4.
-Therapie- und Assistenzhunde.
 
 12
+
+Dienst- und Einsatzhunde von Polizei, Militär, REDOG, SAC und Zoll;
+Blindenführhunde;
+Therapie- und Assistenzhunde.
 
 IX D/633/2
 
@@ -892,6 +886,136 @@ geändert
 
 SBE 2015 56
 
+26.01.2016
+
+01.03.2016
+
+Art. 4 Abs. 4
+
+aufgehoben
+
+SBE 2016 04
+
+26.01.2016
+
+01.03.2016
+
+Art. 5a
+
+eingefügt
+
+SBE 2016 04
+
+26.01.2016
+
+01.03.2016
+
+Art. 9 Abs. 1
+
+geändert
+
+SBE 2016 04
+
+26.01.2016
+
+01.03.2016
+
+Art. 9 Abs. 2
+
+geändert
+
+SBE 2016 04
+
+26.01.2016
+
+01.03.2016
+
+Art. 11 Abs. 4
+
+geändert
+
+SBE 2016 04
+
+26.01.2016
+
+01.03.2016
+
+Art. 15 Abs. 2
+
+geändert
+
+SBE 2016 04
+
+26.01.2016
+
+01.03.2016
+
+Art. 20 Abs. 1
+
+geändert
+
+SBE 2016 04
+
+26.01.2016
+
+01.03.2016
+
+Art. 20 Abs. 2
+
+eingefügt
+
+SBE 2016 04
+
+26.01.2016
+
+01.03.2016
+
+Art. 35 Abs. 1
+
+geändert
+
+SBE 2016 04
+
+26.01.2016
+
+01.03.2016
+
+Art. 35 Abs. 2
+
+aufgehoben
+
+SBE 2016 04
+
+26.01.2016
+
+01.03.2016
+
+Art. 35 Abs. 3
+
+aufgehoben
+
+SBE 2016 04
+
+26.01.2016
+
+01.03.2016
+
+Art. 35 Abs. 4
+
+aufgehoben
+
+SBE 2016 04
+
+26.01.2016
+
+01.03.2016
+
+Art. 35 Abs. 5
+
+aufgehoben
+
+SBE 2016 04
+
 13
 
 IX D/633/2
@@ -916,6 +1040,56 @@ Erlasstitel
 geändert
 
 SBE 2015 56
+
+Art. 4 Abs. 4
+
+26.01.2016
+
+01.03.2016
+
+aufgehoben
+
+SBE 2016 04
+
+Art. 5a
+
+26.01.2016
+
+01.03.2016
+
+eingefügt
+
+SBE 2016 04
+
+Art. 9 Abs. 1
+
+26.01.2016
+
+01.03.2016
+
+geändert
+
+SBE 2016 04
+
+Art. 9 Abs. 2
+
+26.01.2016
+
+01.03.2016
+
+geändert
+
+SBE 2016 04
+
+Art. 11 Abs. 4
+
+26.01.2016
+
+01.03.2016
+
+geändert
+
+SBE 2016 04
 
 Art. 13 Abs. 1, a.
 
@@ -987,6 +1161,36 @@ geändert
 
 SBE 2014 11
 
+Art. 15 Abs. 2
+
+26.01.2016
+
+01.03.2016
+
+geändert
+
+SBE 2016 04
+
+Art. 20 Abs. 1
+
+26.01.2016
+
+01.03.2016
+
+geändert
+
+SBE 2016 04
+
+Art. 20 Abs. 2
+
+26.01.2016
+
+01.03.2016
+
+eingefügt
+
+SBE 2016 04
+
 Art. 25a
 
 11.02.2014
@@ -1056,5 +1260,55 @@ Art. 30 Abs. 1
 geändert
 
 SBE 2015 56
+
+Art. 35 Abs. 1
+
+26.01.2016
+
+01.03.2016
+
+geändert
+
+SBE 2016 04
+
+Art. 35 Abs. 2
+
+26.01.2016
+
+01.03.2016
+
+aufgehoben
+
+SBE 2016 04
+
+Art. 35 Abs. 3
+
+26.01.2016
+
+01.03.2016
+
+aufgehoben
+
+SBE 2016 04
+
+Art. 35 Abs. 4
+
+26.01.2016
+
+01.03.2016
+
+aufgehoben
+
+SBE 2016 04
+
+Art. 35 Abs. 5
+
+26.01.2016
+
+01.03.2016
+
+aufgehoben
+
+SBE 2016 04
 
 14
