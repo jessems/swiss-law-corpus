@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "133.05"
 title: "LOI sur l'organisation policière vaudoise"
 lang: "fr"
-version: "2012-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/1821098f-a7ea-4ec6-9a53-7d9adb3093b8/html"
+version: "2016-03-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/b74b07c7-3e54-40c6-80d1-d4f2af9cd0cb/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24279"
 format: "portal-html"
 ---
@@ -64,7 +64,7 @@ décrète
 - a. la police cantonale ;
 - b. les polices communales et intercommunales (ci-après : les polices communales).
 
-<sup>2</sup> La police cantonale est un service de l'Etat rattaché au département en charge de la sécurité (ci-après : le département).
+<sup>2</sup> La police cantonale est un service de l'Etat rattaché au département en charge de la sécurité (ci-après : le département)[^1].
 
 <sup>3</sup> Une police communale est un corps de police communale ou intercommunale pour lequel la commune, l'association de communes, la fédération de communes ou l'agglomération bénéficie d'une accréditation.
 
@@ -86,7 +86,7 @@ décrète
 
 <sup>2</sup> Les polices accomplissent ces missions au service de la population et des autorités.
 
-###### Art. 7 Missions générales de police[^1]
+###### Art. 7 Missions générales de police[^2]
 
 <sup>1</sup> Les missions générales de police constituent l'ensemble des tâches et compétences communes à toutes les polices et à tous les policiers du canton.
 
@@ -94,7 +94,7 @@ décrète
 
 - a. assurer la protection des personnes et des biens ;
 - b. veiller au respect des institutions démocratiques, en particulier en assurant l'exécution et l'observation des lois et des règlements communaux ;
-- c. prévenir et réprimer les atteintes à la sécurité et à l'ordre publics, ainsi qu'à l'environnement ;
+- c. prévenir et réprimer les atteintes à la sécurité et à l'ordre publics, ainsi qu'à l'environnement, sous réserve des contraventions prévues à l'article 3, alinéa 2 de la loi sur les amendes d'ordre communales[^3] , qui peuvent aussi être infligées par des employés de services communaux ;
 - d. prendre les mesures d'urgence qui s'imposent et prêter assistance en cas de dangers graves, d'accidents ou de catastrophes ;
 - e. assurer la surveillance et la régulation de la circulation routière, sous réserve des missions spécifiques de l'Etat et des missions susceptibles d'être confiées aux assistants de sécurité publique ;
 - f. établir les constats de police et enregistrer les plaintes pénales pour autant que l'événement y relatif n'exige aucune mesure d'investigation formelle immédiate ;
@@ -115,7 +115,7 @@ décrète
 
 ###### Art. 9 Missions judiciaires
 
-<sup>1</sup> En matière de poursuite pénale, les missions judiciaires de la police sont régies par le Code de procédure pénale suisse[^2] , par la loi d'introduction du Code de procédure pénale suisse[^3] et par la loi sur la police judiciaire[^4] .
+<sup>1</sup> En matière de poursuite pénale, les missions judiciaires de la police sont régies par le Code de procédure pénale suisse[^4] , par la loi d'introduction du Code de procédure pénale suisse[^5] et par la loi sur la police judiciaire[^6] .
 
 <sup>2</sup> Les missions judiciaires consistent notamment à enquêter sur les infractions, rassembler les moyens de preuve et livrer au magistrat les personnes présumées avoir participé de quelconque façon à la commission d'infractions.
 
@@ -182,7 +182,7 @@ décrète
 
 ###### Art. 16 Autorités communales
 
-<sup>1</sup> Les autorités communales assurent l'ordre public ainsi que la sécurité des personnes et des biens dans les limites des compétences qui leur sont attribuées par la Constitution et la loi.
+<sup>1</sup> Les autorités communales assurent l'ordre public ainsi que la sécurité des personnes et des biens dans les limites des compétences qui leur sont attribuées par la Constitution[^7] et la loi.
 
 <sup>2</sup> Pour l'accomplissement des tâches incluses dans les missions générales de police, elles doivent soit :
 
@@ -328,7 +328,7 @@ décrète
 
 <sup>4</sup> Les missions confiées aux assistants de sécurité publique sont celles dont l'exécution est complémentaire aux missions générales de police, mais qui n'exige ni la formation et les prérogatives du policier, ni les moyens de la police, ni l'usage de la force publique.
 
-<sup>5</sup> Ils sont habilités à appliquer la procédure d'amendes d'ordre dans la mesure prévue par la loi vaudoise sur la circulation routière[^5] .
+<sup>5</sup> Ils sont habilités à appliquer la procédure d'amendes d'ordre dans la mesure prévue par la loi vaudoise sur la circulation routière[^8] .
 
 <sup>6</sup> Le Conseil d'Etat adopte les règles relatives aux compétences, à l'organisation et aux moyens des assistants de sécurité publique.
 
@@ -537,11 +537,11 @@ décrète
 
 <sup>2</sup> L'Etat finance toutes les autres missions des polices dans la mesure où elles ne sont pas déléguées à une police communale.
 
-###### Art. 45 Financement des prestations de la police cantonale pour les missions générales de police[^6]
+###### Art. 45 Financement des prestations de la police cantonale pour les missions générales de police[^9]
 
 <sup>1</sup> Le montant total des coûts pour l'exercice des missions générales de police par la police cantonale correspond au coût complet annuel des policiers affectés à ces missions.
 
-<sup>2</sup> La différence entre le montant défini à l'alinéa 1 et le total des montants facturés aux communes ne disposant pas d'une police communale est financée par toutes les communes selon le mécanisme de la péréquation indirecte prévu par l'article 6 de la loi du 15 juin 2010 sur les péréquations intercommunales[^7] .
+<sup>2</sup> La différence entre le montant défini à l'alinéa 1 et le total des montants facturés aux communes ne disposant pas d'une police communale est financée par toutes les communes selon le mécanisme de la péréquation indirecte prévu par l'article 6 de la loi du 15 juin 2010 sur les péréquations intercommunales[^10] .
 
 <sup>3</sup> La facturation aux communes des prestations de la police cantonale pour l'exercice des missions générales de police est faite selon les modalités prévues par l'article 13 de la loi du 15 juin 2010 sur les péréquations intercommunales.
 
@@ -559,7 +559,7 @@ décrète
 
 <sup>1</sup> Les émoluments prélevés pour les frais d'intervention de la police restent acquis à la corporation publique dont dépend l'intervenant.
 
-<sup>2</sup> Le produit des amendes d'ordre perçues sur place ou payées dans le délai de réflexion prévu par la loi fédérale sur les amendes d'ordre reste acquis à la corporation publique dont dépend l'intervenant qui a constaté l'infraction.
+<sup>2</sup> Le produit des amendes d'ordre perçues sur place ou payées dans le délai de réflexion prévu par la loi fédérale sur les amendes d'ordre[^11] reste acquis à la corporation publique dont dépend l'intervenant qui a constaté l'infraction.
 
 <sup>3</sup> En cas de dénonciation, le produit des amendes est acquis à la corporation publique dont relève l'autorité compétente pour la réprimer.
 
@@ -611,14 +611,14 @@ décrète
 
 <sup>1</sup> Le Conseil d'Etat est chargé de l'exécution de la présente loi. Il en publiera le texte conformément à l'article 84, alinéa 1, lettre a) de la Constitution cantonale et en fixera, par voie d'arrêté, la date d'entrée en vigueur.
 
-[^1]: Historique: Modif. 1 du 29.09.2015 (Modification Al. 2 c; entrée en vigueur au 01.03.2016)
-[^2]: Code de procédure pénale du 12.09.1967 (BLV 312.01)
-[^3]: Loi du 19.05.2009 d'introduction du Code de procédure pénale suisse ( BLV 312.01)
-[^4]: Loi du 03.12.1940 sur la police judiciaire (BLV 133.15)
-[^5]: Loi du 25.11.1974 sur la circulation routière (BLV 741.01)
-[^6]: Historique: Modif. 2 du 04.06.2024 (Introduction Art. 43a; entrée en vigueur au 01.01.2025; Modification Al. 1-2; entrée en vigueur au 01.01.2025; Introduction Al. 2, a-b; entrée en vigueur au 01.01.2025; Modification Al. 3; entrée en vigueur au 01.01.2025; Introduction Al. 3, a-b; entrée en vigueur au 01.01.2025; Modification Al. 4; entrée en vigueur au 01.01.2025; Introduction Al. 5; entrée en vigueur au 01.01.2025)
-[^7]: Loi du 15.06.2010 sur les péréquations intercommunales (BLV 175.51)
-[^8]: Loi du 29.09.2015 sur les amendes d'ordre communales (BLV 312.15)
-[^9]: Loi fédérale du 18.03.2016 sur les amendes d'ordre (RS 314.1)
-[^10]: Constitution du Canton de Vaud du 14.04.2003 (BLV 101.01)
-[^11]: Voir l'organigramme de l'Etat de Vaud
+[^1]: Voir l'organigramme de l'Etat de Vaud
+[^2]: Historique: Modif. 1 du 29.09.2015 (Modification Al. 2 c; entrée en vigueur au 01.03.2016)
+[^3]: Loi du 29.09.2015 sur les amendes d'ordre communales (BLV 312.15)
+[^4]: Code de procédure pénale du 12.09.1967 (BLV 312.01)
+[^5]: Loi du 19.05.2009 d'introduction du Code de procédure pénale suisse ( BLV 312.01)
+[^6]: Loi du 03.12.1940 sur la police judiciaire (BLV 133.15)
+[^7]: Constitution du Canton de Vaud du 14.04.2003 (BLV 101.01)
+[^8]: Loi du 25.11.1974 sur la circulation routière (BLV 741.01)
+[^9]: Historique: Modif. 2 du 04.06.2024 (Introduction Art. 43a; entrée en vigueur au 01.01.2025; Modification Al. 1-2; entrée en vigueur au 01.01.2025; Introduction Al. 2, a-b; entrée en vigueur au 01.01.2025; Modification Al. 3; entrée en vigueur au 01.01.2025; Introduction Al. 3, a-b; entrée en vigueur au 01.01.2025; Modification Al. 4; entrée en vigueur au 01.01.2025; Introduction Al. 5; entrée en vigueur au 01.01.2025)
+[^10]: Loi du 15.06.2010 sur les péréquations intercommunales (BLV 175.51)
+[^11]: Loi fédérale du 18.03.2016 sur les amendes d'ordre (RS 314.1)
