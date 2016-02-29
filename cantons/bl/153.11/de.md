@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "153.11"
 title: "Verordnung zur Arbeitszeit"
 lang: "de"
-version: "2015-03-01"
-source: "https://www.lexfind.ch/tolv/11945/de"
+version: "2016-03-01"
+source: "https://www.lexfind.ch/tolv/11946/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3044"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 zur Arbeitszeit
-Vom 4. Januar 2000 (Stand 1. März 2015)
+Vom 4. Januar 2000 (Stand 1. März 2016)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 39 Absatz 2 des Gesetzes über die Arbeitsverhältnisse der Mitarbeiterinnen und Mitarbeiter des Kantons Basel-Landschaft (Personalgesetz)
@@ -244,11 +244,11 @@ als Arbeitszeit angerechnet.
 § 13
 Nachtdienst
 1
-Mitarbeiterinnen und Mitarbeiter, die nicht ausschliesslich als Dauernachtdienstleistende beschäftigt werden, dürfen maximal zehn aufeinanderfolgende
+Mitarbeiterinnen und Mitarbeiter, die nicht ausschliesslich als Dauernachtdienstleistende beschäftigt werden, dürfen maximal 10 aufeinanderfolgende
 Nächte zur Arbeit zwischen 20.00 Uhr und 06.00 Uhr aufgeboten werden. *
 2
-Nachtdienstleistende haben grundsätzlich Anspruch auf eine tägliche Ruhezeit von mindestens zwölf Stunden Dauer. Diese darf nur in Ausnahmefällen
-bzw. Notfällen unterschritten werden.
+Nachtdienstleistende haben grundsätzlich Anspruch auf eine tägliche Ruhezeit von mindestens 12 Stunden Dauer. Diese darf nur in Ausnahmefällen bzw.
+Notfällen unterschritten werden.
 § 14
 Wöchentliche Höchstarbeitszeit
 1
@@ -362,8 +362,8 @@ Die Mitarbeiterinnen und Mitarbeiter haben den Arbeitsbeginn und das
 Arbeitsende unmittelbar vor Arbeitsbeginn bzw. Arbeitsende am Arbeitsplatz
 oder am Einsatzort persönlich zu erfassen.
 4
-Besteht zwischen dem Erfassen der Arbeitszeit und der tatsächlichen Arbeitsaufnahme eine Zeitdifferenz infolge Umkleidens, werden jeweils zehn Minuten
-in Abzug gebracht. Dasselbe gilt sinngemäss bei Arbeitsende.
+Besteht zwischen dem Erfassen der Arbeitszeit und der tatsächlichen Arbeitsaufnahme eine Zeitdifferenz infolge Umkleidens, werden jeweils 10 Minuten in
+Abzug gebracht. Dasselbe gilt sinngemäss bei Arbeitsende.
 5
 Die Anstellungsbehörde bestimmt, wer für die Kontrolle der Arbeitszeiterfassung zuständig ist.
 § 23
@@ -403,7 +403,8 @@ Definition
 Überzeit ist die in den Lohnklassen 8-28 über die Sollarbeitszeit hinaus im
 Voraus angeordnete oder nachträglich innert 1 Woche genehmigte Arbeitszeit. *
 2
-In den Lohnklassen 1-7 kann keine Überzeit angeordnet werden. *
+In den Lohnklassen 1-7 kann, mit Ausnahme der Verpflichtung zur Leistung
+von Pikettdienst, keine Überzeit angeordnet werden. *
 § 26 *
 Höchstdauer
 1
@@ -415,6 +416,8 @@ Anordnung von Überzeit
 genehmigen. *
 2
 …*
+2bis
+Gleitzeitguthaben können nachträglich nicht in Überzeit umgewandelt werden, es sei denn, die Überzeit wurde nachträglich innert 1 Woche genehmigt. *
 § 28
 Kompensation Überzeit *
 1
@@ -422,10 +425,6 @@ Die Kompensation erfolgt im Rahmen der betrieblichen Möglichkeiten und in
 Absprache mit der vorgesetzten Person. *
 2
 Die Überzeit ist in der Regel durch Freizeit innerhalb von 12 Monaten zu kompensieren. *
-3
-Solange der jährliche Ferienanspruch nicht vollständig bezogen oder geplant
-ist, darf pro Woche maximal ein Arbeitstag in Höhe der täglichen Sollarbeitszeit
-kompensiert werden. In derselben Woche darf Gleitzeit nur stundenweise kompensiert werden. *
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -434,11 +433,15 @@ GS 33.1033
 153.11
 
 9
+3
 
+Solange der jährliche Ferienanspruch nicht vollständig bezogen oder geplant
+ist, darf pro Woche maximal 1 Arbeitstag in Höhe der täglichen Sollarbeitszeit
+kompensiert werden. In derselben Woche darf Gleitzeit nur stundenweise kompensiert werden. *
 § 29
 Barvergütung
 1
-Die Barvergütung ist die Ausnahme.
+Die Barvergütung ist die Ausnahme und nur in den Lohnklassen 8-28 möglich. *
 2
 Die Ausrichtung einer Barvergütung ist von der oder dem Vorgesetzten
 schriftlich zu beantragen. Die Anstellungsbehörde entscheidet.
@@ -467,7 +470,7 @@ Die von der Anstellungsbehörde bezeichnete Stelle ordnet die Nacht-, Samstags-,
 § 33
 Zulage
 1
-Die Zulage für die in den Lohnklassen 28 bis und mit 11 eingereihten Mitarbeiterinnen und Mitarbeitern für angeordnete Nacht- Samstags- und Sonntagsarbeit beträgt je Stunde 10 Fr. *
+Die Zulage für die in den Lohnklassen 28 bis und mit 11 eingereihten Mitarbeiterinnen und Mitarbeitern für angeordnete Nacht- Samstags- und Sonntagsarbeit beträgt je Stunde CHF 10. *
 2
 Die Zulagen werden bezogen auf die Arbeitsdauer pro rata ausbezahlt. Die
 minimale Anrechnungszeit beträgt 15 Minuten pro Stunde.
@@ -476,11 +479,6 @@ Nacht-, Samstags- und Sonntagsarbeitszulagen können nicht kumuliert werden.
 4
 Eine Indexierung der Zulagen gemäss § 49 des Personaldekretes findet nicht
 statt. *
-5
-Für die Ausübung bestimmter Funktionen kann von der Ausrichtung der Zulage abgesehen oder diese durch eine pauschale Abgeltung pro Zeiteinheit ersetzt werden. Letztere darf die Höhe des in Absatz 1 erwähnten Ansatzes pro
-Einsatz nicht übertreffen.
-6
-Für dauerhaft und regelmässig bezogene Inkonvenienzzulagen besteht während der Ferien ein Anspruch ab dem 1. Tag. *
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -489,6 +487,13 @@ GS 33.1033
 10
 
 153.11
+
+5
+
+Für die Ausübung bestimmter Funktionen kann von der Ausrichtung der Zulage abgesehen oder diese durch eine pauschale Abgeltung pro Zeiteinheit ersetzt werden. Letztere darf die Höhe des in Absatz 1 erwähnten Ansatzes pro
+Einsatz nicht übertreffen.
+6
+Für dauerhaft und regelmässig bezogene Inkonvenienzzulagen besteht während der Ferien ein Anspruch ab dem 1. Tag. *
 
 7 Pikett- und Bereitschaftsdienst *
 § 34
@@ -516,20 +521,6 @@ Ist entsprechend dem Einsatzplan die Anwesenheit im Spital zwingend erforderlich
 2
 Falls die Anwesenheit im Spital aufgrund dienstfremder Gründe erfolgt, z.B.
 ferner Wohnort usw., gilt dies nicht als Arbeitszeit, sondern wird gleichbehandelt wie der Pikettdienst von zu Hause aus.
-§ 35
-Zuständigkeit
-1
-Die von der Anstellungsbehörde bezeichnete Stelle ordnet den Pikettdienst
-schriftlich an.
-§ 36
-Höhe der Zulage
-1
-Die Pikettentschädigung beträgt für Mitarbeiterinnen und Mitarbeiter in den
-Lohnklassen 28 bis und mit 11 pro Stunde 2 Fr. *
-2
-Sie ist für die Dauer des Pikettdienstes bis zu einem allfälligen Einsatz geschuldet.
-3
-... *
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -539,6 +530,30 @@ GS 33.1033
 
 153.11
 
+§ 34c *
+
+Begriff Pikettdienst bei der Staatsanwaltschaft, der Jugendanwaltschaft und der Polizei
+1
+Als Pikettdienst bei der Staatsanwaltschaft, der Jugendanwaltschaft und der
+Polizei gilt die angeordnete und auf die jederzeitige Abrufbereitschaft rund um
+die Uhr sichergestellte Einsatzbereitschaft.
+2
+Dieser Pikettdienst wird nur gemäss § 36 entschädigt, wenn nicht gleichzeitig
+Arbeitszeit erfasst wird.
+§ 35
+Zuständigkeit
+1
+Die von der Anstellungsbehörde bezeichnete Stelle ordnet den Pikettdienst
+schriftlich an.
+§ 36
+Höhe der Zulage
+1
+Die Pikettentschädigung beträgt für Mitarbeiterinnen und Mitarbeiter in den
+Lohnklassen 28 bis und mit 11 pro Stunde CHF 2. *
+2
+Sie ist für die Dauer des Pikettdienstes bis zu einem allfälligen Einsatz geschuldet.
+3
+... *
 § 37
 Auszahlung
 1
@@ -546,7 +561,7 @@ Die Abrechnung hat mindestens einmal jährlich zu erfolgen. Die Anstellungsbehö
 § 38 *
 Arbeitszeit während des Pikettdienstes
 1
-Die während eines Pikettdienstes geleistete Arbeitszeit im Falle eines Einsatzes ist dem Zeitkonto der Mitarbeiterin oder des Mitarbeiters gutzuschreiben.
+Die während eines Pikettdienstes geleistete Arbeitszeit im Falle eines Einsatzes ist während der täglichen Sollarbeitszeit dem Zeitkonto, im Falle eines Einsatzes ausserhalb der täglichen Sollarbeitszeit dem Überzeitkonto der Mitarbeiterin oder des Mitarbeiters gutzuschreiben. *
 2
 Ist der Arbeitseinsatz nicht am üblichen Arbeitsort zu leisten, wird der effektive Zeitaufwand für den Arbeitsweg als Arbeitszeit angerechnet.
 3
@@ -558,8 +573,17 @@ Arbeitszeit angerechnet.
 Übergangsbestimmungen
 1
 Die Verordnung ist bis spätestens 30. Juni 2000 umzusetzen.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.1033
+
+153.11
+
+12
 2
-Erfolgt die Umstellung ganz oder teilweise erst per 30. Juni 2000 gelten die
+
+Erfolgt die Umstellung ganz oder teilweise erst per 30. Juni 2000, gelten die
 bisherigen Bestimmungen sinngemäss bis zu diesem Zeitpunkt weiter. Entsprechende Zeitsaldi sind auf die Sollarbeitszeit anzurechnen.
 3
 Bis zum 31. Dezember 2001 ist die 170 Stunden übersteigende Arbeitszeit
@@ -578,29 +602,17 @@ a.
 Verordnung vom 22. Januar 19801) über die Einteilung der Arbeitszeit;
 b.
 Verordnung vom 21. Dezember 19732) über die Zulagen für unregelmässige Arbeitszeit;
-
-1) GS 27.360, SGS 153.11
-2) GS 25.348, SGS 157.91
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.1033
-
-12
-
-153.11
-
 c.
-
-Verordnung vom 27. Januar 1970 1) über die arbeitsfreien Tage des
+Verordnung vom 27. Januar 1970 3) über die arbeitsfreien Tage des
 Staatspersonals.
-
 § 41
 Inkrafttreten
 1
 Diese Verordnung tritt rückwirkend auf den 1. Januar 2000 in Kraft.
 
-1) GS 24.223, SGS 153.12
+1) GS 27.360, SGS 153.11
+2) GS 25.348, SGS 157.91
+3) GS 24.223, SGS 153.12
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -1318,6 +1330,56 @@ eingefügt
 
 GS 2015.002
 
+22.12.2015
+
+01.03.2016
+
+§ 25 Abs. 2
+
+geändert
+
+GS 2015.093
+
+22.12.2015
+
+01.03.2016
+
+§ 27 Abs. 2bis
+
+eingefügt
+
+GS 2015.093
+
+22.12.2015
+
+01.03.2016
+
+§ 29 Abs. 1
+
+geändert
+
+GS 2015.093
+
+22.12.2015
+
+01.03.2016
+
+§ 34c
+
+eingefügt
+
+GS 2015.093
+
+22.12.2015
+
+01.03.2016
+
+§ 38 Abs. 1
+
+geändert
+
+GS 2015.093
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.1033
@@ -1774,6 +1836,16 @@ eingefügt
 
 GS 2015.002
 
+§ 25 Abs. 2
+
+22.12.2015
+
+01.03.2016
+
+geändert
+
+GS 2015.093
+
 § 26
 
 18.09.2012
@@ -1824,6 +1896,16 @@ aufgehoben
 
 GS 2015.002
 
+§ 27 Abs. 2bis
+
+22.12.2015
+
+01.03.2016
+
+eingefügt
+
+GS 2015.093
+
 § 28
 
 27.01.2015
@@ -1863,6 +1945,16 @@ GS 2015.002
 eingefügt
 
 GS 2015.002
+
+§ 29 Abs. 1
+
+22.12.2015
+
+01.03.2016
+
+geändert
+
+GS 2015.093
 
 § 29 Abs. 3
 
@@ -1994,6 +2086,16 @@ eingefügt
 
 GS 37.1039
 
+§ 34c
+
+22.12.2015
+
+01.03.2016
+
+eingefügt
+
+GS 2015.093
+
 § 36 Abs. 1
 
 18.09.2012
@@ -2023,6 +2125,16 @@ GS 37.1039
 totalrevidiert
 
 GS 37.1039
+
+§ 38 Abs. 1
+
+22.12.2015
+
+01.03.2016
+
+geändert
+
+GS 2015.093
 
 § 39a
 
