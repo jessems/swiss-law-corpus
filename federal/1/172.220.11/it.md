@@ -4,8 +4,8 @@ sr: "172.220.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/124"
 title: "Ordinanza quadro del 20 dicembre 2000 relativa alla legge sul personale federale (Ordinanza quadro LPers)"
 lang: "it"
-version: "2013-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/124/20130701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-124-20130701-it-pdf-a.pdf"
+version: "2016-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/124/20160301/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-124-20160301-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,12 +15,13 @@ relativa alla legge sul personale federale
 172.220.11
 
 (Ordinanza quadro LPers)
-del 20 dicembre 2000 (Stato 1° luglio 2013)
+del 20 dicembre 2000 (Stato 1° marzo 2016)
 
 Il Consiglio federale svizzero,
 visti gli articoli 32e capoverso 3 e 37 della legge del 24 marzo 20001 sul personale
 federale (LPers),2
 ordina:
+
 Art. 1
 
 Oggetto e campo d’applicazione
@@ -34,8 +35,8 @@ riguardanti l’entrata in vigore della LPers.4
 
 Art. 2
 
-Datori di lavoro Consiglio dei PF e Consiglio dello IUFFP
-(art. 3 cpv. 2 e 32e cpv. 3 LPers)5
+Consiglio dei PF quale datore di lavoro5
+(art. 3 cpv. 2 e 32e cpv. 3 LPers)6
 
 1 Anche il Consiglio dei PF è datore di lavoro ai sensi dell’articolo 3 capoverso 1
 
@@ -45,8 +46,6 @@ LPers.
 cuzione che stabiliscono gli standard minimi necessari in materia sociale e di diritto
 del lavoro. Può delegare il disciplinamento delle questioni di dettaglio alle direzioni
 dei PF e alle stazioni di ricerche.
-3 ...6
-
 RU 2001 912
 1
 RS 172.220.1
@@ -64,34 +63,34 @@ le commissioni federali di ricorso e d’arbitraggio, il Tribunale federale, i S
 Parlamento e la Posta: 1° gen. 2002 (art. 1 cpv. 1 dell’O del 3 lug. 2001 – RU 2001 2197
 e del 21 nov. 2001 – RU 2001 3292).
 5
+Nuovo testo giusta il n. II dell’O del 27 gen. 2016, in vigore dal 1° mar. 2016
+(RU 2016 575).
+6
 Nuovo testo giusta il n. I dell’O del 19 ago. 2009, in vigore dal 1° gen. 2010
 (RU 2009 4289).
-6
-Abrogato dal n. I dell’O del 1° mag. 2013, con effetto dal 1° lug. 2013 (RU 2013 1511).
 
 1
 
 172.220.11
 
-Personale federale
+Consiglio federale e Amministrazione federale
 
+3 ...7
 4 Il Consiglio dei PF disciplina la composizione e la procedura di elezione nonché
 
 l’organizzazione dell’organo paritetico della cassa di previdenza del settore dei PF.
 Per le casse di previdenza comuni, i datori di lavoro fissano in comune le proprie
-regole.7
+regole.8
 5 Possono essere eletti membri dell’organo paritetico solo persone competenti e
 
 idonee a svolgere il loro compito dirigenziale. Nella misura del possibile i sessi e le
-lingue ufficiali devono essere rappresentati in modo adeguato.8
+lingue ufficiali devono essere rappresentati in modo adeguato.9
 6 Le indennità erogate ai membri dell’organo paritetico sono stabilite dalla Commis-
 
-sione della Cassa di PUBLICA.9
-7 Anche il Consiglio dell’Istituto universitario federale per la formazione professio-
+sione della Cassa di PUBLICA.10
+7 ...11
 
-nale (Consiglio dello IUFFP) è datore di lavoro ai sensi dell’articolo 3 capoverso 1
-LPers.10
-Art. 2a11
+Art. 2a12
 
 Datore di lavoro PUBLICA
 (art. 3 cpv. 2 e 32e cpv. 3 LPers)
@@ -103,7 +102,7 @@ capoverso 1 LPers.
 
 PUBLICA in materia di diritto del personale. Essa può delegare alla direzione di
 PUBLICA il disciplinamento di questioni di dettaglio delle sue disposizioni di
-esecuzione.12
+esecuzione.13
 3 La Commissione della Cassa disciplina la composizione e la procedura di elezione
 
 nonché l’organizzazione dell’organo paritetico per la cassa di previdenza PUBLICA.
@@ -118,16 +117,18 @@ lingue ufficiali devono essere rappresentati in modo adeguato.
 sione della Cassa.
 
 7
-
 8
+
 9
 10
-
 11
+
 12
+13
 
 2
 
+Abrogato dal n. I dell’O del 1° mag. 2013, con effetto dal 1° lug. 2013 (RU 2013 1511).
 Introdotto dal n. 2 dell’all. all’O del 14 set. 2005 sull’IUFFP (RU 2005 4607). Nuovo testo
 giusta il n. 3 dell’all. all’O del 2 mag. 2007 concernente l’organo paritetico della cassa di
 previdenza della Confederazione, in vigore dal 1° mag. 2007 (RU 2007 2235).
@@ -136,17 +137,17 @@ cassa di previdenza della Confederazione, in vigore dal 1° mag. 2007 (RU 2007 2
 Introdotto dal n. 3 dell’all. all’O del 2 mag. 2007 concernente l’organo paritetico della
 cassa di previdenza della Confederazione, in vigore dal 1° mag. 2007 (RU 2007 2235).
 Introdotto dal n. 3 dell’all. all’O del 2 mag. 2007 concernente l’organo paritetico della
-cassa di previdenza della Confederazione (RU 2007 2235). Nuovo testo giusta il n. I
-dell’O del 19 ago. 2009, in vigore dal 1° gen. 2010 (RU 2009 4289).
+cassa di previdenza della Confederazione (RU 2007 2235). Abrogato dall n. II dell’O del
+27 gen. 2016, con effetto dal 1° mar. 2016 (RU 2016 575).
 Introdotto dal n. I dell’O del 19 ago. 2009, in vigore dal 1° gen. 2010 (RU 2009 4289).
 Nuovo testo giusta il n. I dell’O del 1° mag. 2013, in vigore dal 1° lug. 2013
 (RU 2013 1511).
 
-Ordinanza quadro
-
-Art. 2b13
-
 172.220.11
+
+O quadro LPers
+
+Art. 2b14
 
 Datore di lavoro MNS
 (art. 3 cpv. 2 e 32e cpv. 3 LPers)
@@ -216,7 +217,7 @@ campo del personale.
 
 politica del personale.
 
-13
+14
 
 Introdotto dal n. I dell’O del 30 set. 2009, in vigore dal 1° gen. 2010 (RU 2009 5099).
 
@@ -224,23 +225,23 @@ Introdotto dal n. I dell’O del 30 set. 2009, in vigore dal 1° gen. 2010 (RU 2
 
 172.220.11
 
-Personale federale
+Consiglio federale e Amministrazione federale
 
 4 Fanno rapporto:
 
-a.14 le Ferrovie federali svizzere (FFS) al Dipartimento federale dell’ambiente, dei
+a.15 le Ferrovie federali svizzere (FFS) al Dipartimento federale dell’ambiente, dei
 trasporti, dell’energia e delle comunicazioni (DATEC);
 b.
 
 il Consiglio dei PF al Dipartimento federale dell’economia, della formazione e
-della ricerca15;
+della ricerca16;
 
 c.
 
 le unità centralizzate e decentralizzate dell’Amministrazione federale al
 dipartimento al quale sono aggregate o alla Cancelleria federale.
 
-d.16 ...
+d.17 ...
 5 I dipartimenti e la Cancelleria federale forniscono all’Ufficio federale del personale
 
 le indicazioni necessarie per il rendiconto. L’Ufficio valuta le indicazioni in funzione
@@ -252,7 +253,7 @@ personale.
 Consiglio federale fornisce un rapporto all’Assemblea federale nell’ambito
 dell’accordo previsto dall’articolo 5 capoverso 1 LPers. Integra pure nel suo rapporto
 le indicazioni convenute con le commissioni parlamentari di vigilanza concernenti il
-personale dei tribunali della Confederazione, dei Servizi del Parlamento, del Ministero pubblico della Confederazione e dell’autorità di vigilanza sul Ministero pubblico della Confederazione.17
+personale dei tribunali della Confederazione, dei Servizi del Parlamento, del Ministero pubblico della Confederazione e dell’autorità di vigilanza sul Ministero pubblico della Confederazione.18
 
 Art. 5
 
@@ -261,30 +262,30 @@ Personale sottoposto al diritto delle obbligazioni
 
 1 I datori di lavoro possono sottoporre il loro personale ausiliario, i loro stagisti non-
 
-ché i loro lavoratori a domicilio al Codice delle obbligazioni (CO)18.
-2 ...19
+ché i loro lavoratori a domicilio al Codice delle obbligazioni (CO)19.
+2 ...20
 3 Le FFS convengono con le associazioni del personale gli standard minimi in materia
 
 sociale e di diritto del lavoro per il personale sottoposto al CO. Ne sono esclusi i
 quadri superiori. Il Consiglio dei PF disciplina gli standard minimi nelle sue disposizioni di esecuzione conformemente all’articolo 2 capoversi 2 e 3. Il rendiconto è
-disciplinato nell’articolo 4.20
-3bis Le FFS possono sottoporre in particolare il personale seguente al CO:21
-14
+disciplinato nell’articolo 4.21
+3bis Le FFS possono sottoporre in particolare il personale seguente al CO:22
 15
-
 16
+
 17
 18
 19
 20
 21
+22
 
 4
 
 Nuovo testo giusta il n. 1 dell’all. all’O del 24 ott. 2012 sull’organizzazione della Posta
 Svizzera, in vigore dal 1° dic. 2012 (RU 2012 6089).
 La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16
-cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal
+cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal
 1° gen. 2013.
 Abrogata dal n. I dell’O del 1° mag. 2013, con effetto dal 1° lug. 2013 (RU 2013 1511).
 Nuovo testo giusta il n. I dell’O del 1° mag. 2013, in vigore dal 1° lug. 2013
@@ -296,9 +297,9 @@ Svizzera, in vigore dal 1° dic. 2012 (RU 2012 6089).
 Nuovo testo giusta il n. 1 dell’all. all’O del 24 ott. 2012 sull’organizzazione della Posta
 Svizzera, in vigore dal 1° dic. 2012 (RU 2012 6089).
 
-Ordinanza quadro
-
 172.220.11
+
+O quadro LPers
 
 a.
 
@@ -316,21 +317,30 @@ finanziario, dalla responsabilità gestionale e dalla responsabilità specialist
 d.
 
 le persone che devono soddisfare requisiti speciali, segnatamente nel campo
-dell’informatica e in settori chiave.22
+dell’informatica e in settori chiave.23
 
 3ter La Posta e le FFS disciplinano le condizioni di assunzione di tale personale
 
 tenendo conto del mercato del lavoro. Coinvolgono le associazioni del personale che
 rappresentano gli impiegati di cui al capoverso 3bis lettere b, c e d nell’elaborazione
-delle condizioni di assunzione di tali categorie di personale.23
-4 ...24
+delle condizioni di assunzione di tali categorie di personale.24
+4 L’Istituto universitario federale per la formazione professionale può sottoporre il
+
+personale seguente al CO:
+a.
+
+dottorandi che occupano un posto di promozione scientifica;
+
+b.
+
+postdottorandi che occupano un posto finanziato con fondi di terzi.25
 
 Art. 6
 
 Rapporti di lavoro di durata determinata
-(art. 9 LPers)25
+(art. 9 LPers)26
 
-1 L’articolo 9 LPers sui rapporti di lavoro di durata determinata non si applica:26
+1 L’articolo 9 LPers sui rapporti di lavoro di durata determinata non si applica:27
 
 a.
 
@@ -342,17 +352,13 @@ b.
 agli impiegati che lavorano in progetti d’insegnamento e di ricerca né a
 persone che collaborano a progetti finanziati da terzi;
 
-bbis.27 agli impiegati che lavorano in progetti il cui finanziamento è limitato nel
+bbis.28 agli impiegati che lavorano in progetti il cui finanziamento è limitato nel
 tempo;
-c.28 ai militari del distaccamento d’esplorazione dell’esercito; il rapporto di lavoro
+c.29 ai militari del distaccamento d’esplorazione dell’esercito; il rapporto di lavoro
 di durata determinata può essere prorogato fino ad un massimo di dieci anni;
-d.29 ai militari a contratto temporaneo; il rapporto di lavoro di durata determinata
+d.30 ai militari a contratto temporaneo; il rapporto di lavoro di durata determinata
 può essere prorogato fino ad un massimo di cinque anni;
-e.30 ai militari a contratto temporaneo nella funzione di sportivi di punta; il rapporto di lavoro di durata determinata può essere prorogato fino ad un massimo
-di dieci anni;
-f.31 al personale impiegato per la promozione civile della pace, il rafforzamento
-dei diritti dell’uomo, l’aiuto umanitario e l’istruzione di truppe straniere
-22
+
 23
 24
 25
@@ -361,12 +367,12 @@ dei diritti dell’uomo, l’aiuto umanitario e l’istruzione di truppe stranie
 28
 29
 30
-31
 
 Introdotto dal n. I dell’O del 18 dic. 2002 (RU 2003 240). Nuovo testo giusta il n. I dell’O
 del 12 mag. 2010, in vigore dal 1° lug. 2010 (RU 2010 2209).
 Introdotto dal n. I dell’O del 12 mag. 2010, in vigore dal 1° lug. 2010 (RU 2010 2209).
-Abrogato dal n. I dell’O del 1° mag. 2013, con effetto dal 1° lug. 2013 (RU 2013 1511).
+Nuovo testo giusta il n. II dell’O del 27 gen. 2016, in vigore dal 1° mar. 2016
+(RU 2016 575).
 Nuovo testo giusta il n. I dell’O del 1° mag. 2013, in vigore dal 1° lug. 2013
 (RU 2013 1511).
 Nuovo testo giusta il n. I dell’O del 1° mag. 2013, in vigore dal 1° lug. 2013
@@ -374,18 +380,20 @@ Nuovo testo giusta il n. I dell’O del 1° mag. 2013, in vigore dal 1° lug. 20
 Introdotta dal n. I dell’O del 1° mag. 2013, in vigore dal 1° lug. 2013 (RU 2013 1511).
 Introdotta dal n. I dell’O del 18 giu. 2010, in vigore dal 1° ago. 2010 (RU 2010 2819).
 Introdotta dal n. I dell’O del 1° mag. 2013, in vigore dal 1° lug. 2013 (RU 2013 1511).
-Introdotta dal n. I dell’O del 1° mag. 2013, in vigore dal 1° lug. 2013 (RU 2013 1511).
-Introdotta dal n. I dell’O del 1° mag. 2013, in vigore dal 1° lug. 2013 (RU 2013 1511).
 
 5
 
 172.220.11
 
-Personale federale
+Consiglio federale e Amministrazione federale
 
+e.31 ai militari a contratto temporaneo nella funzione di sportivi di punta; il rapporto di lavoro di durata determinata può essere prorogato fino ad un massimo
+di dieci anni;
+f.32 al personale impiegato per la promozione civile della pace, il rafforzamento
+dei diritti dell’uomo, l’aiuto umanitario e l’istruzione di truppe straniere
 all’estero; il rapporto di lavoro di durata determinata può essere prorogato
 fino ad un massimo di dieci anni;
-g.32 al personale del Dipartimento federale degli affari esteri (DFAE) impiegato
+g.33 al personale del Dipartimento federale degli affari esteri (DFAE) impiegato
 all’estero; il rapporto di lavoro di durata determinata può essere prorogato
 fino ad un massimo di cinque anni.
 2 I datori di lavoro tengono un elenco dei rapporti di lavoro secondo il capoverso 1.
@@ -409,15 +417,15 @@ b.
 del 50 per cento al massimo per gli impiegati che seguono la loro formazione
 presso la Confederazione.
 
-Art. 833
+Art. 834
 
 Vacanze
 (art. 17a LPers)
 
-La durata minima delle vacanze è disciplinata dagli articoli 329 e seguenti del CO34.
-Art. 935
+La durata minima delle vacanze è disciplinata dagli articoli 329 e seguenti del CO35.
+Art. 936
 
-Congedo parentale36
+Congedo parentale37
 (art. 17a cpv. 4 LPers)
 
 1 Alla nascita del figlio, l’impiegata beneficia di un congedo pagato o parzialmente
@@ -425,30 +433,22 @@ Congedo parentale36
 pagato di:
 a.
 
-almeno 98 giorni se il giorno del parto non ha ancora terminato il suo primo
-anno di servizio;
-
-b.
-
-almeno quattro mesi se ha al suo attivo più di un anno di servizio.
-
-2 Sono fatte salve le disposizioni della legge federale del 25 settembre 195237 sulle
-
-indennità di perdita di guadagno o delle leggi cantonali.
-3 Alla nascita del figlio, al padre è accordato un congedo pagato di almeno cinque
-
-giorni lavorativi.38
+31
 32
 33
 34
 35
-
 36
+
 37
-38
 
 6
 
+almeno 98 giorni se il giorno del parto non ha ancora terminato il suo primo
+anno di servizio;
+
+Introdotta dal n. I dell’O del 1° mag. 2013, in vigore dal 1° lug. 2013 (RU 2013 1511).
+Introdotta dal n. I dell’O del 1° mag. 2013, in vigore dal 1° lug. 2013 (RU 2013 1511).
 Introdotta dal n. I dell’O del 1° mag. 2013, in vigore dal 1° lug. 2013 (RU 2013 1511).
 Nuovo testo giusta il n. I dell’O del 1° mag. 2013, in vigore dal 1° lug. 2013
 (RU 2013 1511).
@@ -458,24 +458,32 @@ dell’indennità di maternità nella legislazione sul personale federale, in vi
 1° lug. 2005 (RU 2005 2479).
 Nuovo testo giusta il n. I dell’O del 1° mag. 2013, in vigore dal 1° lug. 2013
 (RU 2013 1511).
-RS 834.1
-Introdotto dal n. I dell’O del 1° mag. 2013, in vigore dal 1° lug. 2013 (RU 2013 1511).
-
-Ordinanza quadro
 
 172.220.11
 
+O quadro LPers
+
+b.
+
+almeno quattro mesi se ha al suo attivo più di un anno di servizio.
+
+2 Sono fatte salve le disposizioni della legge federale del 25 settembre 195238 sulle
+
+indennità di perdita di guadagno o delle leggi cantonali.
+3 Alla nascita del figlio, al padre è accordato un congedo pagato di almeno cinque
+
+giorni lavorativi.39
 4 In caso di interruzione del lavoro dovuta ad accoglimento di bambini in tenera età
 
 per curarli ed educarli in vista di un’adozione futura è accordato un congedo pagato di
-almeno cinque giorni lavorativi.39
-Art. 1040
+almeno cinque giorni lavorativi.40
+Art. 1041
 
 Assegni familiari e prestazioni integrative
 
 1 Il datore di lavoro versa all’impiegato l’assegno familiare previsto dalla legge del
 
-24 marzo 200641 sugli assegni familiari (LAFam).
+24 marzo 200642 sugli assegni familiari (LAFam).
 2 Se l’assegno familiare è inferiore agli importi di cui al capoverso 3, il datore di
 
 lavoro versa all’impiegato prestazioni integrative conformemente alle disposizioni
@@ -507,10 +515,14 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2001.
 
+38
 39
 40
 41
+42
 
+RS 834.1
+Introdotto dal n. I dell’O del 1° mag. 2013, in vigore dal 1° lug. 2013 (RU 2013 1511).
 Introdotto dal n. I dell’O del 1° mag. 2013, in vigore dal 1° lug. 2013 (RU 2013 1511).
 Nuovo testo giusta il n. 1 dell’all. all’O del 31 ott. 2007 sugli assegni familiari, in vigore
 dal 1° gen. 2009, in vigore dal 1° gen. 2009 (RU 2008 145).
@@ -522,4 +534,4 @@ RS 836.2
 
 8
 
-Personale federale
+Consiglio federale e Amministrazione federale
