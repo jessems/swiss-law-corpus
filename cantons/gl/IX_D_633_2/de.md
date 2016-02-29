@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "IX D/633/2"
 title: "Verordnung zum kantonalen Tierschutz- und Tierseuchengesetz"
 lang: "de"
-version: "2016-01-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/IX%20D/633/2/versions/1845/show_as_json"
+version: "2016-03-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/IX%20D/633/2/versions/1860/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6981"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung zum kantonalen Tierschutz- und Tierseuchengesetz \*
 
 (Veterinärverordnung, VetV)
 
-Vom 17.09.2013 (Stand 01.01.2016)
+Vom 17.09.2013 (Stand 01.03.2016)
 
 Der Regierungsrat,
 
@@ -49,13 +49,17 @@ verordnet:
 
 <sup>3</sup> Der kantonstierärztliche Dienst erfüllt die Funktionen der Fachstelle für Tierschutz und des Veterinärdienstes. Er wird vom Kantonstierarzt oder der Kantonstierärztin geführt.
 
-<sup>4</sup> Der Regierungsrat bezeichnet die Stellvertretung des Kantonstierarztes oder der Kantonstierärztin.
+<sup>4</sup> … \*
 
 ###### Art. 5 Zuständigkeitsordnung
 
 <sup>1</sup> Soweit eine Zuständigkeit nicht im Gesetz oder in dieser Verordnung einem andern Vollzugsorgan zugewiesen ist, obliegt der Vollzug dem Kantonstierarzt oder der Kantonstierärztin. Er oder sie überwacht die Einhaltung der eidgenössischen und kantonalen Vorschriften und führt die hierzu erforderlichen Kontrollen durch.
 
 <sup>2</sup> Er oder sie kann Tierärztinnen oder Tierärzte respektive Hilfspersonal mit Leistungen beauftragen.
+
+###### Art. 5a \* Kantonstierarzt oder Kantonstierärztin
+
+<sup>1</sup> Der Kantonstierarzt oder die Kantonstierärztin des Kantons Graubünden amtet als Kantonstierarzt oder Kantonstierärztin des Kantons Glarus. Anwendbares Recht ist das Glarner Recht.
 
 # 2. Tierschutz
 
@@ -77,9 +81,9 @@ verordnet:
 
 ###### Art. 9 Bieneninspektoren und Desinfektoren; Wasenmeister
 
-<sup>1</sup> Das Departement ernennt die erforderlichen Bieneninspektoren und Desinfektoren.
+<sup>1</sup> Der Kantonstierarzt oder die Kantonstierärztin ernennt die erforderlichen Bieneninspektoren und Desinfektoren. \*
 
-<sup>2</sup> Die Gemeinden melden dem Departement die von ihnen bezeichneten Wasenmeister und deren Stellvertretungen.
+<sup>2</sup> Die Gemeinden melden dem Kantonstierarzt oder der Kantonstierärztin die von ihnen bezeichneten Wasenmeister und deren Stellvertretungen. \*
 
 ###### Art. 10 Hausierhandel
 
@@ -93,7 +97,7 @@ verordnet:
 
 <sup>3</sup> Wer Tiere schlachtet oder Fleisch verarbeitet und die anfallenden tierischen Nebenprodukte durch Dritte entsorgen lässt, muss dem kantonstierärztlichen Dienst durch Vorlegen schriftlicher Vereinbarungen nachweisen, dass die vorschriftsgemässe Entsorgung für mindestens zwei Jahre gesichert ist.
 
-<sup>4</sup> Die Gemeinden melden dem Departement die Standorte der von ihnen ausgeschiedenen Wasenplätze. Diese müssen die Anforderungen von Anhang 7 der Verordnung über die Entsorgung von tierischen Nebenprodukten erfüllen.
+<sup>4</sup> Die Gemeinden melden dem Kantonstierarzt oder der Kantonstierärztin die Standorte der von ihnen ausgeschiedenen Wasenplätze. Diese müssen die Anforderungen von Anhang 7 der Verordnung über die Entsorgung von tierischen Nebenprodukten erfüllen[^3]. \*
 
 ###### Art. 12 Aufteilung der Entsorgungskosten
 
@@ -133,7 +137,7 @@ verordnet:
 
 <sup>1</sup> Die Abgabe von Tierkörpern, die Lagerung von tierischen Abfällen sowie die Herstellung von Tierfutter richten sich nach der Verordnung über die Entsorgung von tierischen Nebenprodukten.
 
-<sup>2</sup> Das Departement erlässt Weisungen über die Voraussetzungen für die Abgabe, Verarbeitung und Lagerung von Tierkörpern sowie tierischen Abfällen.
+<sup>2</sup> Der Kantonstierarzt oder die Kantonstierärztin erlässt Weisungen über die Voraussetzungen für die Abgabe, Verarbeitung und Lagerung von Tierkörpern sowie tierischen Abfällen. \*
 
 ###### Art. 16 Verhaltenspflichten
 
@@ -177,7 +181,9 @@ verordnet:
 
 ###### Art. 20 Mehrhundehaltung
 
-<sup>1</sup> Mehrhundehaltung im Sinne von Artikel 27 Absatz 1 des Gesetzes liegt vor, wenn mehr als ein Hund in derselben Wohneinheit länger als zwei Monate gehalten wird. Das gilt auch für Hunde, die auf verschiedene Personen registriert sind.
+<sup>1</sup> Mehrhundehaltung im Sinne von Artikel 27 Absatz 1 des Gesetzes liegt vor, wenn mehr als ein Hund in derselben Wohneinheit länger als drei Monate gehalten wird. Das gilt auch für Hunde, die auf verschiedene Personen registriert sind. \*
+
+<sup>2</sup> Für Arbeitshunde auf Alpen wird die Meldepflicht in den Sömmerungsvorschriften geregelt. \*
 
 ###### Art. 21 Bewilligungsvoraussetzungen
 
@@ -307,30 +313,15 @@ verordnet:
 
 ###### Art. 34 Gebühren
 
-<sup>1</sup> Die Gebühren für Verwaltungsentscheide richten sich nach der Verordnung über amtliche Kosten im Verwaltungsverfahren und in der Verwaltungsrechtspflege[^3].
+<sup>1</sup> Die Gebühren für Verwaltungsentscheide richten sich nach der Verordnung über amtliche Kosten im Verwaltungsverfahren und in der Verwaltungsrechtspflege[^4].
 
 <sup>2</sup> Die Gebühren für Dienstleistungen, die mit einem über die Amtstätigkeit hinausgehenden Aufwand verbunden sind, werden nach Personal-, Sach- und weiterem Aufwand erhoben.
 
 ###### Art. 35 Entschädigung Dritter für Leistungen im Auftrag des Kantons
 
-<sup>1</sup> Für tierärztliche Leistungen im Auftrag des Kantonstierarztes oder der Kantonstierärztin, die nicht mit einer Pauschale gemäss den Absätzen 2 und 3 entschädigt werden, gilt ein Stundenansatz von 95 Franken.
+<sup>1</sup> Leistungen von beauftragten Tierärzten oder Tierärztinnen respektive deren Hilfspersonal werden gemäss dem Gebührentarif für Aufgaben im Bereich der Tiergesundheit des Kantons Graubünden[^5] entschädigt. \*
 
-<sup>2</sup> Für die nachfolgenden tierärztlichen Auftragsleistungen werden Pauschalen entrichtet:
-
-- a. Sektion eines Grosstieres
-- b. Sektion eines Kleintieres
-- c. Grundtaxe Bestandesbesuch / -kontrolle
-- d. Abortuntersuch gemäss eidgenössischer TSV
-- e. Abortmeldung an kantonstierärztlichen Dienst
-- f. Blut- / Milchprobenerhebung Rindvieh und Pferde / Probe
-- g. Tuberkulinisierung / Stück (inkl. Tuberkulin / exkl. Grundtaxe / inkl. Kontrolle)
-- h. Blutprobenerhebung bei Ziege und Schaf / Probe
-
-<sup>3</sup> Impfstoffe sowie Medikamente, die dem beauftragten Tierarzt oder der beauftragten Tierärztin nicht vom Kanton zur Verfügung gestellt werden, werden zum Selbstkostenpreis zuzüglich 10 Prozent entschädigt.
-
-<sup>4</sup> Für nichttierärztliche Leistungen im Auftrag des kantonstierärztlichen Dienstes gilt ein Stundenansatz von 50 Franken.
-
-<sup>5</sup> Für Leistungen gemäss den Absätzen 1 und 4 können zusätzlich Spesen von 80 Rappen pro gefahrenen Kilometer in Rechnung gestellt werden.
+<sup>2–5</sup> … \*
 
 # 6. Rechtsschutz
 
@@ -354,10 +345,10 @@ verordnet:
 
 <sup>1</sup> Mit dem Inkrafttreten der vorliegenden Verordnung werden folgende Erlasse aufgehoben:
 
-- a. kantonale Verordnung zum eidgenössischen Tierseuchengesetz;[^4]
-- b. Verordnung über die Beseitigung von Tierkörpern;[^5]
-- c. Beschluss vom 18. November 1996 über die Hundetaxen;[^6]
-- d. Verordnung über die Bezeichnung und Nutzung des Hunderegisters (Hundedatenbank).[^7]
+- a. kantonale Verordnung zum eidgenössischen Tierseuchengesetz;[^6]
+- b. Verordnung über die Beseitigung von Tierkörpern;[^7]
+- c. Beschluss vom 18. November 1996 über die Hundetaxen;[^8]
+- d. Verordnung über die Bezeichnung und Nutzung des Hunderegisters (Hundedatenbank).[^9]
 
 ###### Art. 39 Inkrafttreten
 
@@ -409,6 +400,19 @@ SBE 2013 35
 | 15.12.2015 | 01.01.2016 | Art. 27 Abs. 2 | geändert | SBE 2015 56 |
 | 15.12.2015 | 01.01.2016 | Art. 29 Abs. 1 | geändert | SBE 2015 56 |
 | 15.12.2015 | 01.01.2016 | Art. 30 Abs. 1 | geändert | SBE 2015 56 |
+| 26.01.2016 | 01.03.2016 | Art. 4 Abs. 4 | aufgehoben | SBE 2016 04 |
+| 26.01.2016 | 01.03.2016 | Art. 5a | eingefügt | SBE 2016 04 |
+| 26.01.2016 | 01.03.2016 | Art. 9 Abs. 1 | geändert | SBE 2016 04 |
+| 26.01.2016 | 01.03.2016 | Art. 9 Abs. 2 | geändert | SBE 2016 04 |
+| 26.01.2016 | 01.03.2016 | Art. 11 Abs. 4 | geändert | SBE 2016 04 |
+| 26.01.2016 | 01.03.2016 | Art. 15 Abs. 2 | geändert | SBE 2016 04 |
+| 26.01.2016 | 01.03.2016 | Art. 20 Abs. 1 | geändert | SBE 2016 04 |
+| 26.01.2016 | 01.03.2016 | Art. 20 Abs. 2 | eingefügt | SBE 2016 04 |
+| 26.01.2016 | 01.03.2016 | Art. 35 Abs. 1 | geändert | SBE 2016 04 |
+| 26.01.2016 | 01.03.2016 | Art. 35 Abs. 2 | aufgehoben | SBE 2016 04 |
+| 26.01.2016 | 01.03.2016 | Art. 35 Abs. 3 | aufgehoben | SBE 2016 04 |
+| 26.01.2016 | 01.03.2016 | Art. 35 Abs. 4 | aufgehoben | SBE 2016 04 |
+| 26.01.2016 | 01.03.2016 | Art. 35 Abs. 5 | aufgehoben | SBE 2016 04 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -416,6 +420,11 @@ SBE 2013 35
 |---|---|---|---|---|
 | Erlass | 17.09.2013 | 01.01.2014 | Erstfassung | SBE 2013 35 |
 | Erlasstitel | 15.12.2015 | 01.01.2016 | geändert | SBE 2015 56 |
+| Art. 4 Abs. 4 | 26.01.2016 | 01.03.2016 | aufgehoben | SBE 2016 04 |
+| Art. 5a | 26.01.2016 | 01.03.2016 | eingefügt | SBE 2016 04 |
+| Art. 9 Abs. 1 | 26.01.2016 | 01.03.2016 | geändert | SBE 2016 04 |
+| Art. 9 Abs. 2 | 26.01.2016 | 01.03.2016 | geändert | SBE 2016 04 |
+| Art. 11 Abs. 4 | 26.01.2016 | 01.03.2016 | geändert | SBE 2016 04 |
 | Art. 13 Abs. 1, a. | 22.04.2014 | 01.01.2014 | geändert | SBE 2014 11 |
 | Art. 13 Abs. 1, b. | 22.04.2014 | 01.01.2014 | geändert | SBE 2014 11 |
 | Art. 13 Abs. 1, c. | 22.04.2014 | 01.01.2014 | geändert | SBE 2014 11 |
@@ -423,6 +432,9 @@ SBE 2013 35
 | Art. 13 Abs. 1, e. | 22.04.2014 | 01.01.2014 | geändert | SBE 2014 11 |
 | Art. 13 Abs. 1, f. | 22.04.2014 | 01.01.2014 | geändert | SBE 2014 11 |
 | Art. 13 Abs. 3 | 22.04.2014 | 01.01.2014 | geändert | SBE 2014 11 |
+| Art. 15 Abs. 2 | 26.01.2016 | 01.03.2016 | geändert | SBE 2016 04 |
+| Art. 20 Abs. 1 | 26.01.2016 | 01.03.2016 | geändert | SBE 2016 04 |
+| Art. 20 Abs. 2 | 26.01.2016 | 01.03.2016 | eingefügt | SBE 2016 04 |
 | Art. 25a | 11.02.2014 | 11.02.2014 | eingefügt | SBE 2014 04 |
 | Art. 26 Abs. 1 | 15.12.2015 | 01.01.2016 | geändert | SBE 2015 56 |
 | Art. 26 Abs. 2 | 15.12.2015 | 01.01.2016 | geändert | SBE 2015 56 |
@@ -430,11 +442,18 @@ SBE 2013 35
 | Art. 27 Abs. 2 | 15.12.2015 | 01.01.2016 | geändert | SBE 2015 56 |
 | Art. 29 Abs. 1 | 15.12.2015 | 01.01.2016 | geändert | SBE 2015 56 |
 | Art. 30 Abs. 1 | 15.12.2015 | 01.01.2016 | geändert | SBE 2015 56 |
+| Art. 35 Abs. 1 | 26.01.2016 | 01.03.2016 | geändert | SBE 2016 04 |
+| Art. 35 Abs. 2 | 26.01.2016 | 01.03.2016 | aufgehoben | SBE 2016 04 |
+| Art. 35 Abs. 3 | 26.01.2016 | 01.03.2016 | aufgehoben | SBE 2016 04 |
+| Art. 35 Abs. 4 | 26.01.2016 | 01.03.2016 | aufgehoben | SBE 2016 04 |
+| Art. 35 Abs. 5 | 26.01.2016 | 01.03.2016 | aufgehoben | SBE 2016 04 |
 
 [^1]: GS IV G/3/2
 [^2]: GS V G/1
-[^3]: GS III G/2
-[^4]: GS IX D/633/2
-[^5]: GS IX D/633/3
-[^6]: GS VI C/4/6
-[^7]: GS IX D/633/4
+[^3]: Verordnung über die Entsorgung von tierischen Nebenprodukten, SR 916.441.22.
+[^4]: GS III G/2
+[^5]: Gebührentarif, BR 914.350.
+[^6]: GS IX D/633/2
+[^7]: GS IX D/633/3
+[^8]: GS VI C/4/6
+[^9]: GS IX D/633/4
