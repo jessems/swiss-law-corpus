@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "155.612"
 title: "Reglement der Justizleitung über die Anzahl der übrigen Richterinnen und Richter (nebenamtliche Richterinnen und Richter an den Bezirksgerichten; Fachrichterinnen und Fachrichter des Kindes- und Erwachsenenschutzes; Mitglieder der Schlichtungsbehörden für Miete und Pacht; Mitglieder der Schlichtungsbehörde für Gleichstellungsfragen; Friedensrichterinnen und Friedensrichter nach Kreisen)"
 lang: "de"
-version: "2013-11-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/155.612/versions/1875/show_as_json"
+version: "2016-03-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/155.612/versions/2217/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1610"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Reglement<br>der Justizleitung über die Anzahl der übrigen Richterinnen und Ri
 
 (nebenamtliche Richterinnen und Richter an den Bezirksgerichten; Fachrichterinnen und Fachrichter des Kindes- und Erwachsenenschutzes; Mitglieder der Schlichtungsbehörden für Miete und Pacht; Mitglieder der Schlichtungsbehörde für Gleichstellungsfragen; Friedensrichterinnen und Friedensrichter nach Kreisen)
 
-Vom 07.06.2012 (Stand 01.11.2013)
+Vom 07.06.2012 (Stand 01.03.2016)
 
 Die Justizleitung des Kantons Aargau,
 
@@ -121,7 +121,7 @@ beschliesst:
 | Kreis XII, Bezirk: Lenzburg | 3 |
 | Kreis XIII, Bezirk: Muri | 3 |
 | Kreis XIV, Bezirk: Rheinfelden | 3–6 |
-| Kreis XV, Bezirk: Zofingen | 3–4 |
+| Kreis XV, Bezirk: Zofingen | 2–4 \* |
 | Kreis XVI, Bezirk: Zofingen | 3 |
 | Kreis XVII, Bezirk: Zurzach[^4] | 3–4 |
 
@@ -182,6 +182,7 @@ Urs Hodel
 | 26.08.2013 | 01.11.2013 | § 3 Abs. 1 | geändert | 2013/6-10 |
 | 26.08.2013 | 01.11.2013 | § 3 Abs. 2 | geändert | 2013/6-10 |
 | 26.08.2013 | 01.11.2013 | § 3 Abs. 3 | geändert | 2013/6-10 |
+| 11.01.2016 | 01.03.2016 | § 7 Abs. 1, Tabelle, "Kreis XV, Bezirk: Zofingen" / "Anzahl Friedensrichterinnen beziehungsweise Friedensrichter" | geändert | 2016/1-10 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -192,6 +193,7 @@ Urs Hodel
 | § 3 Abs. 1 | 26.08.2013 | 01.11.2013 | geändert | 2013/6-10 |
 | § 3 Abs. 2 | 26.08.2013 | 01.11.2013 | geändert | 2013/6-10 |
 | § 3 Abs. 3 | 26.08.2013 | 01.11.2013 | geändert | 2013/6-10 |
+| § 7 Abs. 1, Tabelle, "Kreis XV, Bezirk: Zofingen" / "Anzahl Friedensrichterinnen beziehungsweise Friedensrichter" | 11.01.2016 | 01.03.2016 | geändert | 2016/1-10 |
 
 [^1]: SAR 155.200
 [^2]: Die Zuständigkeit ausserhalb der normalen Arbeitszeit wird durch einen Pikettplan geregelt, der der Justizleitung zur Genehmigung vorgelegt wird.
