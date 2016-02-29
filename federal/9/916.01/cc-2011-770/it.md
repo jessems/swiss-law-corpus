@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/770"
 title: "Ordinanza del 26 ottobre 2011 concernente l'importazione di prodotti agricoli (Ordinanza sulle importazioni agricole, OIAgr)"
 short: "OIAgr"
 lang: "it"
-version: "2016-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20160201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20160201-it-pdf-a.pdf"
+version: "2016-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20160301/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20160301-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernente l’importazione di prodotti agricoli
 916.01
 
 (Ordinanza sulle importazioni agricole, OIAgr)
-del 26 ottobre 2011 (Stato 1° febbraio 2016)
+del 26 ottobre 2011 (Stato 1° marzo 2016)
 
 Il Consiglio federale svizzero,
 visti gli articoli 20 capoversi 1–3, 21 capoversi 2 e 4, 24 capoverso 1, 177 e 185
@@ -1071,8 +1071,7 @@ dichiarazioni doganali.
 [1]
 
 Sono elencate le aliquote di dazio che divergono dalla tariffa generale.
-Nella tariffa d’uso www.tares.ch possono essere consultate ulteriori
-aliquote di dazio applicabili.
+Nella tariffa d’uso www.tares.ch possono essere consultate ulteriori aliquote di dazio applicabili.
 
 Voce di tariffa
 
@@ -1126,10 +1125,18 @@ contingenti doganali sono contenute nell’OAlle.
 [1]
 
 Sono elencate le aliquote di dazio che divergono dalla tariffa generale.
-Nella tariffa d’uso www.tares.ch possono essere consultate ulteriori
-aliquote di dazio applicabili.
+Nella tariffa d’uso www.tares.ch possono essere consultate ulteriori aliquote di dazio applicabili.
 
 Voce di tariffa
+
+Aliquota di dazio
+[1] (CHF)
+
+Numero di capi/dosi senza obbligo Contingente doganale
+di PGI
+(parziale) (n.)
+
+per capo:
 
 0102.2110
 0102.2191
@@ -1149,10 +1156,6 @@ Voce di tariffa
 0104.1010
 0104.2010
 
-Aliquota di dazio
-[1] (CHF)
-per capo:
-
 2500.00
 1500.00
 
@@ -1163,10 +1166,6 @@ per capo:
 10.00
 5.00
 3.00
-
-Numero di capi/dosi senza obbligo Contingente doganale
-di PGI
-(parziale) (n.)
 
 0
 0
@@ -1233,33 +1232,48 @@ l’informazione complementare [3-4].
 [1]
 
 Sono elencate le aliquote di dazio che divergono dalla tariffa generale.
-Nella tariffa d’uso www.tares.ch possono essere consultate ulteriori
-aliquote di dazio applicabili.
+Nella tariffa d’uso www.tares.ch possono essere consultate ulteriori aliquote di dazio applicabili.
 
-[3-1]
-
-Il contingente doganale n. 06.3 è compreso nel contingente doganale preferenziale 301 secondo l’ordinanza 18 giungo 2008 sul libero scambio 1
+[3–1] Il contingente doganale n. 06.3 è compreso nel contingente doganale preferenziale 301 secondo l’ordinanza 18 giungo 2008 sul libero scambio 1
 (RS 632.421.0).
-
-[3-2]
-
-Il contingente doganale n. 05.1 è compreso nel contingente doganale preferenziale 102 secondo l’ordinanza del 18 giungo 2008 sul libero scambio 1.
-
-[3-3]
-
-Esclusi dall’obbligo di PGI e dal computo sul contingente doganale: alimenti
+[3–2] Il contingente doganale n. 05.1 è compreso nel contingente doganale preferenziale 102 secondo l’ordinanza del 18 giungo 2008 sul libero scambio 1.
+[3–3] Esclusi dall’obbligo di PGI e dal computo sul contingente doganale: alimenti
 dietetici e per bambini.
-
-[3-4]
-
-Esclusi dall’obbligo di PGI e dal computo sul contingente doganale: carne e
+[3–4] Esclusi dall’obbligo di PGI e dal computo sul contingente doganale: carne e
 prodotti carnei di cinghiale, nonché alimenti dietetici e per bambini.
-
-[3-5]
-
-Non rientra nel campo d’applicazione dell’OBM.
-
+[3–5] Non rientra nel campo d’applicazione dell’OBM.
 Voce di tariffa
+
+Aliquota di dazio
+[1] (CHF)
+
+Numero di capi/kg lordi
+senza obbligo di PGI
+
+Contingente doganale Informazioni
+(parziale) (n.)
+complementari
+
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+
+05.7
+
+per capo:
 
 0101.2911
 0101.2919
@@ -1287,39 +1301,9 @@ ex 0201.1011
 ex 0201.1091
 ex 0201.1091
 
-Aliquota di dazio
-[1] (CHF)
-per capo:
-
 per 100 kg lordi:
 
 69.00
-
-Numero di capi/kg lordi
-senza obbligo di PGI
-
-Contingente doganale Informazioni
-(parziale) (n.)
-complementari
-
-0
-0
-0
-0
-0
-0
-0
-0
-0
-0
-0
-0
-0
-0
-0
-0
-
-05.7
 
 0
 0
@@ -1409,6 +1393,7 @@ ex 0202.2091
 ex 0202.2091
 ex 0202.2091
 ex 0202.2091
+0202.2099
 
 20
 
@@ -1494,6 +1479,7 @@ complementari
 0
 0
 0
+20
 
 05.7
 05.712
@@ -1550,7 +1536,6 @@ O sulle importazioni agricole
 
 Voce di tariffa
 
-0202.2099
 0202.3011
 ex 0202.3011
 ex 0202.3011
@@ -1606,6 +1591,8 @@ ex 0204.2310
 0204.3010
 ex 0204.3010
 ex 0204.3010
+ex 0204.3010
+ex 0204.3010
 
 Aliquota di dazio
 [1] (CHF)
@@ -1617,66 +1604,67 @@ Aliquota di dazio
 Numero di capi/kg lordi
 senza obbligo di PGI
 
-20
-0
-0
-0
-0
-0
-20
-0
-0
-0
-0
-0
-0
-0
-20
-0
-20
-0
-20
-0
-20
-20
-0
-20
-0
-20
-0
-20
-20
-0
-0
-0
-0
-0
-20
-0
-0
-0
-0
-0
-20
-0
-0
-0
-0
-0
-20
-0
-0
-0
-0
-0
-20
-0
-0
-0
-
 Contingente doganale Informazioni
 (parziale) (n.)
 complementari
+
+0
+0
+0
+0
+0
+20
+0
+0
+0
+0
+0
+0
+0
+20
+0
+20
+0
+20
+0
+20
+20
+0
+20
+0
+20
+0
+20
+20
+0
+0
+0
+0
+0
+20
+0
+0
+0
+0
+0
+20
+0
+0
+0
+0
+0
+20
+0
+0
+0
+0
+0
+20
+0
+0
+0
+0
+0
 
 05
 05.3
@@ -1719,6 +1707,8 @@ complementari
 05
 05.4
 05.6
+05.7
+05.72
 
 21
 
@@ -1726,8 +1716,6 @@ complementari
 
 Voce di tariffa
 
-ex 0204.3010
-ex 0204.3010
 0204.3090
 0204.4110
 ex 0204.4110
@@ -1782,6 +1770,9 @@ ex 0206.2210
 ex 0206.2910
 ex 0206.2910
 ex 0206.2910
+0206.2990
+0206.3091
+0206.3099
 
 22
 
@@ -1799,69 +1790,68 @@ Aliquota di dazio
 Numero di capi/kg lordi
 senza obbligo di PGI
 
+20
+0
+0
+0
+0
+0
+20
+0
+0
+0
+0
+0
+20
+0
+0
+0
+0
+0
+20
+0
+20
+0
+20
+0
+0
+0
+0
+0
+20
+0
+0
+0
+0
+20
+0
+0
+0
+0
+20
+0
+0
+0
+0
+0
+20
+0
+0
+0
+0
+20
+0
+0
+0
+0
+20
+0
+20
+
 Contingente doganale Informazioni
 (parziale) (n.)
 complementari
 
-0
-0
-20
-0
-0
-0
-0
-0
-20
-0
-0
-0
-0
-0
-20
-0
-0
-0
-0
-0
-20
-0
-20
-0
-20
-0
-0
-0
-0
-0
-20
-0
-0
-0
-0
-20
-0
-0
-0
-0
-20
-0
-0
-0
-0
-0
-20
-0
-0
-0
-0
-20
-0
-0
-0
-0
-
-05.7
-05.72
 05
 05.4
 05.6
@@ -1905,6 +1895,7 @@ complementari
 05.3
 05.5
 05.7
+05.7
 
 916.01
 
@@ -1912,9 +1903,6 @@ O sulle importazioni agricole
 
 Voce di tariffa
 
-0206.2990
-0206.3091
-0206.3099
 0206.4191
 0206.4199
 0206.4991
@@ -1968,6 +1956,10 @@ ex 0206.9010
 0207.5190
 0207.5210
 0207.5290
+0207.5411
+0207.5419
+0207.5491
+0207.5499
 
 Aliquota di dazio
 [1] (CHF)
@@ -1996,13 +1988,16 @@ Aliquota di dazio
 30.00
 30.00
 30.00
+30.00
+30.00
 
 Numero di capi/kg lordi
 senza obbligo di PGI
 
-20
-0
-20
+Contingente doganale Informazioni
+(parziale) (n.)
+complementari
+
 0
 20
 0
@@ -2056,12 +2051,11 @@ PGI non necessario
 20
 0
 20
+0
+20
+0
+20
 
-Contingente doganale Informazioni
-(parziale) (n.)
-complementari
-
-05.7
 05.7
 05.7
 05
@@ -2094,6 +2088,8 @@ complementari
 
 06.4
 06.4
+06.4
+06.4
 
 23
 
@@ -2101,10 +2097,6 @@ complementari
 
 Voce di tariffa
 
-0207.5411
-0207.5419
-0207.5491
-0207.5499
 0207.5510
 0207.5591
 0207.5599
@@ -2157,6 +2149,11 @@ ex 0210.2010
 1601.0039
 1602.1010
 1602.2071
+1602.2079
+1602.3110
+1602.3190
+1602.3210
+1602.3290
 
 24
 
@@ -2168,74 +2165,67 @@ Aliquota di dazio
 Numero di capi/kg lordi
 senza obbligo di PGI
 
-Contingente doganale Informazioni
-(parziale) (n.)
-complementari
-
-30.00
-
-0
-20
-0
-20
-PGI non necessario
-0
-20
-0
-20
-0
-20
-0
-20
-0
-20
-0
-20
-0
-20
-0
-20
-0
-20
-0
-0
-0
-0
-20
-0
-0
-0
-20
-0
-0
-20
-0
-20
-0
-20
-0
-20
-0
-20
-0
-20
-0
-20
-PGI non necessario
-0
-20
-0
-20
-0
-20
-PGI non necessario
-0
-
-06.4
-
-30.00
 36.33
 30.00
+
+PGI non necessario
+0
+20
+0
+20
+0
+20
+0
+20
+0
+20
+0
+20
+0
+20
+0
+20
+0
+20
+0
+0
+0
+0
+20
+0
+0
+0
+20
+0
+0
+20
+0
+20
+0
+20
+0
+20
+0
+20
+0
+20
+0
+20
+PGI non necessario
+0
+20
+0
+20
+0
+20
+PGI non necessario
+0
+20
+0
+20
+0
+20
+
 30.00
 30.00
 30.00
@@ -2252,8 +2242,13 @@ PGI non necessario
 
 75.00
 85.00
+50.00
+50.00
 
-06.4
+Contingente doganale Informazioni
+(parziale) (n.)
+complementari
+
 06.4
 
 [3-5]
@@ -2301,17 +2296,21 @@ PGI non necessario
 
 [3-5]
 
+06.4
+
+[3-3]
+[3-3]
+[3-3]
+[3-3]
+
+06.4
+
 916.01
 
 O sulle importazioni agricole
 
 Voce di tariffa
 
-1602.2079
-1602.3110
-1602.3190
-1602.3210
-1602.3290
 1602.3910
 1602.3990
 1602.4111
@@ -2339,8 +2338,6 @@ Aliquota di dazio
 [1] (CHF)
 
 50.00
-50.00
-50.00
 115.00
 
 100.00
@@ -2350,40 +2347,33 @@ Aliquota di dazio
 Numero di capi/kg lordi
 senza obbligo di PGI
 
-20
-0
-20
-0
-20
-0
-20
-0
-20
-0
-20
-0
-0
-0
-20
-0
-0
-0
-20
-0
-20
-0
-0
-0
-20
-0
-20
-
 Contingente doganale Informazioni
 (parziale) (n.)
 complementari
 
-06.4
-06.4
+0
+20
+0
+20
+0
+20
+0
+0
+0
+20
+0
+0
+0
+20
+0
+20
+0
+0
+0
+20
+0
+20
+
 06.4
 06.2
 06.2
@@ -2399,10 +2389,6 @@ complementari
 05.7
 05.7
 
-[3-3]
-[3-3]
-[3-3]
-[3-3]
 [3-3]
 [3-3]
 [3-4]
@@ -2428,33 +2414,19 @@ contingenti doganali interi e parziali sono contenute negli articoli 34 a 36.
 [1]
 
 Sono elencate le aliquote di dazio che divergono dalla tariffa generale.
-Nella tariffa d’uso www.tares.ch possono essere consultate ulteriori
-aliquote di dazio applicabili.
+Nella tariffa d’uso www.tares.ch possono essere consultate ulteriori aliquote di dazio applicabili.
 
-[4-1]
-
-L’aliquota di dazio è stabilita nell’ordinanza del DEFR del 27 gennaio 2005
+[4–1] L’aliquota di dazio è stabilita nell’ordinanza del DEFR del 27 gennaio 2005
 concernente gli elementi mobili (em) applicabili all’importazione di prodotti
 agricoli trasformati (RS 632.111.722.1).
-
-[4-2]
-
-Importato nei limiti del contingente doganale speciale («contingente Fontal»): CHF 50.– per 100 kg lordi.
+[4–2] Importato nei limiti del contingente doganale speciale («contingente Fontal»): CHF 50.– per 100 kg lordi.
+[4–3] I prodotti importati nel quadro del contingente doganale parziale n. 07.3
+possono essere utilizzati esclusivamente per l’alimentazione umana.
+[4–4] Per i prodotti diversi dalla caseina acida non è necessario un PGI.
 
 25
 
 916.01
-
-Produzione agricola
-
-[4-3]
-
-I prodotti importati nel quadro del contingente doganale parziale n. 07.3
-possono essere utilizzati esclusivamente per l’alimentazione umana.
-
-[4-4]
-
-Per i prodotti diversi dalla caseina acida non è necessario un PGI.
 
 Voce di tariffa
 
@@ -2508,8 +2480,16 @@ Voce di tariffa
 0406.9011
 0406.9019
 0406.9021
+0406.9031
+0406.9039
+0406.9051
+ex 0406.9051
+ex 0406.9051
+0406.9059
 
 26
+
+Produzione agricola
 
 Aliquota di dazio
 per 100 kg lordi
@@ -2528,10 +2508,12 @@ per 100 kg lordi
 [4-1]
 [4-1]
 
-[4-1]
-
 18.00
 170.00
+
+[4-1]
+
+50.00
 
 Numero di kg lordi senza
 obbligo di PGI
@@ -2591,6 +2573,12 @@ PGI non necessario
 PGI non necessario
 PGI non necessario
 PGI non necessario
+PGI non necessario
+PGI non necessario
+PGI non necessario
+PGI non necessario
+PGI non necessario
+PGI non necessario
 
 07.1
 07.1
@@ -2642,6 +2630,12 @@ PGI non necessario
 07.6
 07.6
 07.6
+07.6
+07.6
+07
+07.5
+07.6
+07
 
 [4-3]
 [4-3]
@@ -2653,6 +2647,8 @@ PGI non necessario
 
 [4-3]
 [4-3]
+
+[4-2]
 
 916.01
 
@@ -2664,24 +2660,6 @@ Aliquota di dazio
 per 100 kg lordi
 [1] (CHF)
 
-0406.9031
-0406.9039
-0406.9051
-ex 0406.9051
-ex 0406.9051
-0406.9059
-ex 0406.9059
-ex 0406.9059
-0406.9060
-0406.9091
-0406.9099
-3501.1010
-3501.9011
-3501.9019
-
-50.00
-50.00
-
 Numero di kg lordi senza
 obbligo di PGI
 
@@ -2690,12 +2668,8 @@ Informazioni
 doganale (parziale) complemen(n.)
 tari
 
-PGI non necessario
-PGI non necessario
-PGI non necessario
-PGI non necessario
-PGI non necessario
-PGI non necessario
+50.00
+
 PGI non necessario
 PGI non necessario
 PGI non necessario
@@ -2705,12 +2679,6 @@ PGI non necessario
 PGI non necessario
 PGI non necessario
 
-07.6
-07.6
-07
-07.5
-07.6
-07
 07.5
 07.6
 07.6
@@ -2720,7 +2688,15 @@ PGI non necessario
 08
 08
 
-[4-2]
+ex 0406.9059
+ex 0406.9059
+0406.9060
+0406.9091
+0406.9099
+3501.1010
+3501.9011
+3501.9019
+
 [4-2]
 
 [4-4]
@@ -2731,19 +2707,10 @@ Le prescrizioni specifiche di disciplinamento del mercato come la ripartizione d
 contingenti doganali parziali sono contenute nell’ordinanza del 26 novembre 2003
 sulle uova (OU; RS 916.371).
 Non vi sono aliquote di dazio che divergono dalla tariffa generale.
-[5-1]
-
-I contingenti doganali parziali sono ripartiti in funzione dell’ordine di accettazione delle dichiarazioni doganali.
-
-[5-2]
-
-Ovoalbumina per usi diversi da quelli tecnici.
-
-[5-3]
-
-Nessun disciplinamento della ripartizione del contingente doganale, ogni
+[5–1] I contingenti doganali parziali sono ripartiti in funzione dell’ordine di accettazione delle dichiarazioni doganali.
+[5–2] Ovoalbumina per usi diversi da quelli tecnici.
+[5–3] Nessun disciplinamento della ripartizione del contingente doganale, ogni
 importazione è autorizzata all’ADC (art. 26 OIAgr; art. 3 OU).
-
 Voce di tariffa
 
 Contingente doganale (n.)
@@ -2768,6 +2735,10 @@ Informazioni complementari
 0408.9190
 0408.9910
 0408.9990
+3502.1110
+3502.1190
+3502.1910
+3502.1990
 
 09
 
@@ -2804,6 +2775,15 @@ Informazioni complementari
 11
 
 [5-3]
+
+10
+
+[5-2] [5-3]
+[5-2]
+[5-2] [5-3]
+[5-2]
+
+11
 
 27
 
@@ -2811,33 +2791,12 @@ Informazioni complementari
 
 Produzione agricola
 
-Voce di tariffa
-
-Contingente doganale (n.)
-
-Informazioni complementari
-
-3502.1110
-3502.1190
-3502.1910
-3502.1990
-
-10
-
-[5-2] [5-3]
-[5-2]
-[5-2] [5-3]
-[5-2]
-
-11
-
 6. Piante vive
 Per l’importazione dei prodotti di seguito elencati non è necessario un PGI.
 [1]
 
 Sono elencate le aliquote di dazio che divergono dalla tariffa generale.
-Nella tariffa d’uso www.tares.ch possono essere consultate ulteriori
-aliquote di dazio applicabili.
+Nella tariffa d’uso www.tares.ch possono essere consultate ulteriori aliquote di dazio applicabili.
 
 Voce di tariffa
 
@@ -2883,22 +2842,11 @@ RS 916.121.10).
 [1]
 
 Sono elencate le aliquote di dazio che divergono dalla tariffa generale.
-Nella tariffa d’uso www.tares.ch possono essere consultate ulteriori
-aliquote di dazio applicabili.
+Nella tariffa d’uso www.tares.ch possono essere consultate ulteriori aliquote di dazio applicabili.
 
-[7-1]
-
-60 000 pezzi possono essere importati all’aliquota di dazio zero nei limiti del
-contingente doganale n. 104 secondo l’ordinanza del 18 giugno 2008 sul
-libero scambio 1 (RS 632.421.0). Il contingente doganale preferenziale è
-liberato a scaglioni (art. 18a OIEVFF) e in funzione dell’ordine di accettazione delle dichiarazioni doganali.
-
-28
-
-916.01
-
-O sulle importazioni agricole
-
+[7–1] 60 000 pezzi possono essere importati all’aliquota di dazio zero nei limiti del
+contingente doganale n. 104 secondo l’ordinanza del 18 giugno 2008 sul libero scambio 1 (RS 632.421.0). Il contingente doganale preferenziale è liberato a scaglioni (art. 18a OIEVFF) e in funzione dell’ordine di accettazione
+delle dichiarazioni doganali.
 Voce di tariffa
 
 Aliquota di dazio per 100 kg lordi
@@ -2911,11 +2859,6 @@ Aliquota di dazio per 100 kg lordi
 0602.2031
 0602.2039
 0602.2041
-0602.2049
-0602.2071
-0602.2072
-0602.2081
-0602.2082
 
 450.00
 300.00
@@ -2924,6 +2867,43 @@ Aliquota di dazio per 100 kg lordi
 300.00
 300.00
 0.00
+
+28
+
+Numero di kg lordi senza obbligo Contingente
+di PGI
+doganale (n.)
+
+20
+20
+20
+20
+20
+20
+20
+
+[7-1]
+[7-1]
+[7-1]
+[7-1]
+[7-1]
+[7-1]
+
+916.01
+
+O sulle importazioni agricole
+
+Voce di tariffa
+
+Aliquota di dazio per 100 kg lordi
+[1] (CHF)
+
+0602.2049
+0602.2071
+0602.2072
+0602.2081
+0602.2082
+
 0.00
 170.00
 90.00
@@ -2939,20 +2919,7 @@ doganale (n.)
 20
 20
 20
-20
-20
-20
-20
-20
-20
-20
 
-[7-1]
-[7-1]
-[7-1]
-[7-1]
-[7-1]
-[7-1]
 [7-1]
 [7-1]
 [7-1]
@@ -2967,16 +2934,11 @@ contingenti doganali sono contenute nell’OIEVFF (RS 916.121.10).
 [1]
 
 Sono elencate le aliquote di dazio che divergono dalla tariffa generale.
-Nella tariffa d’uso www.tares.ch possono essere consultate ulteriori
-aliquote di dazio applicabili.
+Nella tariffa d’uso www.tares.ch possono essere consultate ulteriori aliquote di dazio applicabili.
 
-[8-1]
-
-Per lo scaglionamento temporale (art. 13 OIEVFF) e la ripartizione (art. 14
-OIEVFF), il contingente doganale n. 13 e il contingente doganale n. 105
-secondo l’allegato 2 dell’ordinanza del 18 giugno 2008 sul libero scambio 1
+[8–1] Per lo scaglionamento temporale (art. 13 OIEVFF) e la ripartizione (art. 14
+OIEVFF), il contingente doganale n. 13 e il contingente doganale n. 105 secondo l’allegato 2 dell’ordinanza del 18 giugno 2008 sul libero scambio 1
 (RS 632.421.0) vengono raggruppati.
-
 Voce di tariffa
 
 Aliquota di dazio
@@ -3000,6 +2962,9 @@ per 100 kg lordi
 0603.1310
 0603.1320
 
+0603.1410
+0603.1420
+
 301.00
 241.00
 193.00
@@ -3008,6 +2973,13 @@ per 100 kg lordi
 25.00
 552.00
 442.00
+354.00
+244.00
+134.00
+25.00
+552.00
+442.00
+354.00
 
 Numero di kg lordi
 senza obbligo di PGI
@@ -3033,6 +3005,16 @@ complementari
 0
 20
 20
+20
+20
+20
+20
+0
+20
+20
+20
+
+13
 
 13
 
@@ -3051,15 +3033,20 @@ dal 01.01.2015
 dal 01.01.2016
 dal 01.01.2017
 dal 01.01.2013
+dal 01.01.2014
+dal 01.01.2015
+dal 01.01.2016
+dal 01.01.2017
+dal 01.01.2013
+dal 01.01.2014
 
 29
 
 916.01
 
-Voce di tariffa
+Produzione agricola
 
-0603.1410
-0603.1420
+Voce di tariffa
 
 0603.1510
 0603.1520
@@ -3070,19 +3057,10 @@ Voce di tariffa
 
 0603.1928
 
-Produzione agricola
-
 Aliquota di dazio
 per 100 kg lordi
 [1] (CHF)
 
-354.00
-244.00
-134.00
-25.00
-552.00
-442.00
-354.00
 244.00
 134.00
 25.00
@@ -3108,14 +3086,6 @@ per 100 kg lordi
 Numero di kg lordi
 senza obbligo di PGI
 
-20
-20
-20
-20
-0
-20
-20
-20
 20
 20
 20
@@ -3148,16 +3118,8 @@ complementari
 13
 
 13
-
-13
 13
 
-dal 01.01.2014
-dal 01.01.2015
-dal 01.01.2016
-dal 01.01.2017
-dal 01.01.2013
-dal 01.01.2014
 dal 01.01.2015
 dal 01.01.2016
 dal 01.01.2017
@@ -3189,24 +3151,22 @@ Le prescrizioni specifiche di disciplinamento del mercato come la ripartizione d
 contingenti doganali parziali sono contenute negli articoli 37 a 43. Nella colonna
 categoria di merci è indicata la suddivisione dei contingenti doganali parziali n. 14.1
 e 14.2 secondo l’articolo 37.
-
-30
-
-916.01
-
-O sulle importazioni agricole
-
 [1]
 
 Sono elencate le aliquote di dazio che divergono dalla tariffa generale.
-Nella tariffa d’uso www.tares.ch possono essere consultate ulteriori
-aliquote di dazio applicabili.
+Nella tariffa d’uso www.tares.ch possono essere consultate ulteriori aliquote di dazio applicabili.
 
 [9-1]
 
 L’aliquota di dazio è stabilita nell’ordinanza del DEFR del 27 gennaio 2005
 concernente gli elementi mobili (em) applicabili all’importazione di prodotti
 agricoli trasformati (RS 632.111.722.1).
+
+30
+
+916.01
+
+O sulle importazioni agricole
 
 [9-2]
 
@@ -3339,41 +3299,40 @@ Le importazioni nel traffico turistico sono disciplinate all’articolo 47.
 Le prescrizioni specifiche di disciplinamento del mercato sono contenute
 nell’OIEVFF (RS 916.121.10). Le voci di tariffa senza obbligo di PGI non sono
 interessate dalle norme dell’OIEVFF [10-4].
+[1]
+
+Sono elencate le aliquote di dazio che divergono dalla tariffa generale.
+Nella tariffa d’uso www.tares.ch possono essere consultate ulteriori aliquote di dazio applicabili. Nel periodo d’approvvigionamento completo
+possono essere applicate le aliquote di dazio fuori contingente ridotte.
+Per la voce di tariffa 0709.3019 l’aliquota di dazio può essere applicata
+dal 4 luglio al 9 settembre.
+
+[10-1] Pomodori peretti per salsa, importati dal 20 agosto al 23 settembre.
+
 31
 
 916.01
 
 Produzione agricola
 
-[1]
-
-Sono elencate le aliquote di dazio che divergono dalla tariffa generale. Nella tariffa d’uso www.tares.ch possono essere consultate
-ulteriori aliquote di dazio applicabili. Nel periodo d’approvvigionamento completo possono essere applicate le aliquote di dazio fuori
-contingente ridotte. Per la voce di tariffa 0709.3019 l’aliquota di
-dazio può essere applicata dal 4 luglio al 9 settembre.
-
-[10-1]
-
-Pomodori peretti per salsa, importati dal 20 agosto al 23 settembre.
-
 Il gruppo delle voci di tariffa secondo l’articolo 4 OIEVFF è indicato nella colonna 5.
-[10-2.1]
+[10–2.1]
 
 1° gruppo (pomodori)
 
-[10-2.2]
+[10–2.2]
 
 2° gruppo (lollo)
 
-[10-2.3]
+[10–2.3]
 
 3° gruppo (fagioli)
 
-[10-2.4]
+[10–2.4]
 
 4° gruppo (sedano a coste)
 
-[10-3]
+[10–3]
 
 Prezzemolo radice
 
@@ -3405,6 +3364,16 @@ ex 0702.0021
 0703.1041
 0703.1049
 0703.1050
+0703.1051
+0703.1059
+0703.1060
+0703.1061
+0703.1069
+0703.1070
+0703.1071
+0703.1079
+0703.9010
+0703.9011
 
 32
 
@@ -3467,6 +3436,12 @@ PGI non necessario
 20
 0
 20
+
+15
+15
+
+100.00
+
 20
 0
 20
@@ -3474,14 +3449,20 @@ PGI non necessario
 0
 20
 20
+0
+20
+20
+0
+20
+20
+0
+20
+20
+0
 
 15
 15
 
-15
-15
-
-15
 15
 15
 
@@ -3502,22 +3483,25 @@ completo [10-2.1]
 periodo d’approvvigionamento
 completo
 
+15
+15
+15
+15
+
+15
+15
+15
+15
+
+periodo d’approvvigionamento
+completo
+
 916.01
 
 O sulle importazioni agricole
 
 Voce di tariffa
 
-0703.1051
-0703.1059
-0703.1060
-0703.1061
-0703.1069
-0703.1070
-0703.1071
-0703.1079
-0703.9010
-0703.9011
 0703.9019
 0703.9020
 0703.9021
@@ -3553,6 +3537,16 @@ Voce di tariffa
 0704.9060
 0704.9061
 0704.9062
+0704.9063
+0704.9064
+0704.9069
+0704.9070
+0704.9071
+0704.9079
+0704.9080
+0704.9081
+0704.9089
+0705.1111
 
 Aliquota di
 dazio per
@@ -3565,25 +3559,8 @@ obbligo di PGI
 doganale
 (n.)
 
-100.00
-
-0
-20
-
-15
-15
-15
-
 130.00
 
-20
-0
-20
-20
-0
-20
-20
-0
 20
 
 130.00
@@ -3660,12 +3637,22 @@ PGI non necessario
 
 15
 15
-
-periodo d’approvvigionamento
-completo
-
 15
 15
+
+150.00
+
+20
+0
+20
+20
+0
+20
+20
+0
+20
+20
+
 15
 15
 
@@ -3677,6 +3664,9 @@ completo
 
 15
 15
+15
+15
+
 15
 15
 
@@ -3700,22 +3690,17 @@ periodo d’auto- approvvigionamento
 periodo d’approvvigionamento
 completo
 
+periodo d’approvvigionamento
+completo
+
+15
+
 33
 
 916.01
 
 Voce di tariffa
 
-0704.9063
-0704.9064
-0704.9069
-0704.9070
-0704.9071
-0704.9079
-0704.9080
-0704.9081
-0704.9089
-0705.1111
 0705.1118
 0705.1119
 0705.1120
@@ -3750,6 +3735,15 @@ Voce di tariffa
 0705.2919
 0705.2920
 0705.2921
+0705.2929
+0705.2930
+0705.2931
+0705.2939
+0705.2940
+0705.2941
+0705.2949
+0705.2950
+0705.2951
 
 34
 
@@ -3766,29 +3760,12 @@ obbligo di PGI
 doganale
 (n.)
 
-15
-15
-
 150.00
 
-20
-0
-20
-20
 0
 20
 
 15
-15
-
-150.00
-
-20
-0
-20
-20
-0
-20
 
 150.00
 
@@ -3866,6 +3843,26 @@ doganale
 20
 0
 20
+
+250.00
+
+20
+0
+20
+
+15
+15
+15
+15
+
+250.00
+
+20
+0
+20
+20
+0
+20
 20
 0
 
@@ -3880,12 +3877,6 @@ doganale
 
 15
 15
-
-15
-15
-
-periodo d’approvvigionamento
-completo
 
 periodo d’approvvigionamento
 completo
@@ -3910,6 +3901,11 @@ periodo d’approvvigionamento
 completo
 
 periodo d’auto-a approvvigionamento
+periodo d’approvvigionamento
+completo
+
+periodo d’approvvigionamento
+completo
 
 916.01
 
@@ -3917,15 +3913,6 @@ O sulle importazioni agricole
 
 Voce di tariffa
 
-0705.2929
-0705.2930
-0705.2931
-0705.2939
-0705.2940
-0705.2941
-0705.2949
-0705.2950
-0705.2951
 0705.2959
 0705.2960
 0705.2961
@@ -3961,6 +3948,15 @@ Voce di tariffa
 0706.9061
 0706.9069
 0706.9090
+ex 0706.9090
+0707.0010
+0707.0011
+0707.0019
+0707.0020
+0707.0021
+0707.0029
+0707.0030
+0707.0031
 
 Aliquota di
 dazio per
@@ -3973,28 +3969,8 @@ obbligo di PGI
 doganale
 (n.)
 
-250.00
-
-20
-15
-15
-
-250.00
-
-20
-0
-20
-20
-0
-20
-
-15
-15
-
 100.00
 
-20
-0
 20
 20
 0
@@ -4071,16 +4047,32 @@ doganale
 15
 15
 
+100.00
+
 PGI non necessario
+PGI non necessario
+20
+0
+20
+
+15
+15
+15
+
+100.00
+
+20
+0
+20
 
 15
 15
 
-periodo d’approvvigionamento
-completo
+20
+0
 
-periodo d’approvvigionamento
-completo
+15
+15
 
 15
 15
@@ -4110,6 +4102,11 @@ completo
 periodo d’approvvigionamento
 completo
 [10-4]
+[10-3] [10-4]
+periodo d’approvvigionamento
+completo
+periodo d’approvvigionamento
+completo
 
 35
 
@@ -4117,15 +4114,6 @@ completo
 
 Voce di tariffa
 
-ex 0706.9090
-0707.0010
-0707.0011
-0707.0019
-0707.0020
-0707.0021
-0707.0029
-0707.0030
-0707.0031
 0707.0039
 0707.0040
 0707.0041
@@ -4146,56 +4134,7 @@ dazio per
 lordi [1]
 (CHF)
 
-100.00
-
-PGI non necessario
-20
-0
-20
-
-15
-15
-15
-
-100.00
-
-20
-0
-20
-
-15
-15
-15
-15
-
 200.00
-
-20
-0
-20
-20
-0
-20
-PGI non necessario
-20
-0
-20
-20
-0
-20
-PGI non necessario
-20
-0
-20
-20
-0
-20
-20
-0
-
-15
-15
-15
 
 0708.2010
 0708.2021
@@ -4223,6 +4162,16 @@ PGI non necessario
 0709.4010
 0709.4011
 0709.4019
+0709.4020
+0709.4021
+0709.4029
+0709.4090
+0709.4091
+0709.4099
+0709.6011
+0709.6012
+0709.6090
+0709.7010
 
 36
 
@@ -4231,23 +4180,38 @@ obbligo di PGI
 doganale
 (n.)
 
+20
+20
+0
+20
+PGI non necessario
+20
+0
+20
+20
+0
+20
+PGI non necessario
+20
+0
+20
+20
+0
+20
+20
+0
+
+15
+15
+15
+15
+15
 15
 15
 15
 15
 15
 
-periodo d’approvvigionamento
-completo
-
-[10-4]
-
-periodo d’approvvigionamento
-completo
-[10-4]
-
-15
-15
 15
 15
 
@@ -4281,6 +4245,13 @@ completo [10-2.3]
 20
 0
 20
+
+15
+15
+15
+
+200.00
+
 PGI non necessario
 20
 0
@@ -4289,14 +4260,31 @@ PGI non necessario
 0
 20
 
-15
+200.00
+
+20
+0
+20
+
 15
 15
 
-200.00
+20
+0
+20
+PGI non necessario
+PGI non necessario
+PGI non necessario
+20
+
+15
+15
+
+10.00
 
 periodo d’approvvigionamento
 completo
+[10-4]
 
 15
 15
@@ -4305,11 +4293,16 @@ completo
 
 150.00
 
-[10-3] [10-4]
+[10-4]
 
 15
 15
 
+15
+15
+
+15
+15
 15
 15
 
@@ -4321,6 +4314,14 @@ dal 4 luglio al 9 settembre
 [10-2.4]
 periodo d’approvvigionamento
 completo [10-2.4]
+[10-2.4]
+[10-2.4]
+periodo d’approvvigionamento
+completo [10-2.4]
+
+[10-4]
+[10-4]
+[10-4]
 
 916.01
 
@@ -4328,16 +4329,6 @@ O sulle importazioni agricole
 
 Voce di tariffa
 
-0709.4020
-0709.4021
-0709.4029
-0709.4090
-0709.4091
-0709.4099
-0709.6011
-0709.6012
-0709.6090
-0709.7010
 0709.7011
 0709.7019
 0709.7090
@@ -4381,27 +4372,15 @@ obbligo di PGI
 doganale
 (n.)
 
-20
-0
-20
-
-15
-15
-15
-15
-
 150.00
 
-20
-0
-20
-PGI non necessario
-PGI non necessario
-PGI non necessario
-20
 0
 20
 
+15
+15
+15
+15
 15
 15
 15
@@ -4473,30 +4452,9 @@ PGI non necessario
 15
 15
 
-200.00
-
-10.00
-
-15
-15
-15
-15
-15
-15
 15
 15
 
-15
-15
-
-[10-2.4]
-[10-2.4]
-periodo d’approvvigionamento
-completo [10-2.4]
-
-[10-4]
-[10-4]
-[10-4]
 periodo d’approvvigionamento
 completo
 [10-4]
@@ -4522,16 +4480,17 @@ completo
 11. Disciplinamento del mercato: ortaggi o legumi congelati
 Per l’importazione dei prodotti di seguito elencati è necessario un PGI. Le deroghe
 sono indicate nella colonna 2.
+Le importazioni nel traffico turistico sono disciplinate all’articolo 47.
+Non vi sono aliquote di dazio che divergono dalla tariffa generale. Le prescrizioni
+specifiche di disciplinamento del mercato sono contenute nell’OIEVFF
+(RS 916.121.10).
+
 37
 
 916.01
 
 Produzione agricola
 
-Le importazioni nel traffico turistico sono disciplinate all’articolo 47.
-Non vi sono aliquote di dazio che divergono dalla tariffa generale. Le prescrizioni
-specifiche di disciplinamento del mercato sono contenute nell’OIEVFF
-(RS 916.121.10).
 Voce di tariffa
 
 Numero di kg lordi senza obbligo Contingente doganale Informazioni complementari
@@ -4578,13 +4537,12 @@ interessate dalle norme dell’OIEVFF [12-3].
 [1]
 
 Sono elencate le aliquote di dazio che divergono dalla tariffa generale.
-Nella tariffa d’uso www.tares.ch possono essere consultate ulteriori
-aliquote di dazio applicabili. Nel periodo d’approvvigionamento completo possono essere applicate le aliquote di dazio fuori contingente
-ridotte.
+Nella tariffa d’uso www.tares.ch possono essere consultate ulteriori aliquote di dazio applicabili. Nel periodo d’approvvigionamento completo
+possono essere applicate le aliquote di dazio fuori contingente ridotte.
 
-[12-1] Per la frutta spappolata o schiacciata durante il trasporto non è necessario un
+[12–1] Per la frutta spappolata o schiacciata durante il trasporto non è necessario un
 PGI.
-[12-2] Contingente doganale n. 19: senza prodotti per ulteriore lavorazione industriale.
+[12–2] Contingente doganale n. 19: senza prodotti per ulteriore lavorazione industriale.
 Voce di tariffa
 
 Contingente doganale
@@ -4594,38 +4552,18 @@ lordi
 
 0808.1021
 0808.1022
-
-2.00
-2.00
-
-38
-
-Numero di kg lordi senza Contingente Informazioni complementari
-obbligo di PGI
-doganale (n.)
-
-20
-0
-
-17
-17
-
-916.01
-
-O sulle importazioni agricole
-
-Voce di tariffa
-
-Contingente doganale
-per 100 kg
-lordi
-[1] (CHF)
-
 0808.1029
 
+2.00
+2.00
 140.00
 
 20
+0
+20
+
+17
+17
 
 0808.1031
 0808.1032
@@ -4644,18 +4582,47 @@ lordi
 
 0808.3021
 0808.3022
-0808.3029
 
 2.00
 2.00
-120.00
 
 20
 0
-20
 
 17
 17
+
+38
+
+Numero di kg lordi senza Contingente Informazioni complementari
+obbligo di PGI
+doganale (n.)
+
+periodo d’approvvigionamento
+completo
+periodo d’approvvigionamento
+completo
+
+916.01
+
+O sulle importazioni agricole
+
+Voce di tariffa
+
+Contingente doganale
+per 100 kg
+lordi
+[1] (CHF)
+
+Numero di kg lordi senza Contingente Informazioni complementari
+obbligo di PGI
+doganale (n.)
+
+0808.3029
+
+120.00
+
+20
 
 0808.3031
 0808.3032
@@ -4781,54 +4748,73 @@ lordi
 3.00
 3.00
 
+450.00
+
+PGI non necessario
+PGI non necessario
+20
+0
+20
+PGI non necessario
+20
+0
+20
+PGI non necessario
+20
+0
+20
+
+400.00
+
+20
+0
+20
+
+19
+19
+
+0810.2020
+0810.2021
+0810.2029
+
+300.00
+
+20
+0
+20
+
+19
+19
+
+0810.2030
+0810.3012
+
+5.00
+
+PGI non necessario
+PGI non necessario
+
+19
+19
+
 0810.2010
 0810.2011
+0810.2019
 
 3.00
 10.00
 10.00
 10.00
-450.00
-
-Numero di kg lordi senza Contingente Informazioni complementari
-obbligo di PGI
-doganale (n.)
-
-PGI non necessario
-PGI non necessario
-20
-0
-20
-PGI non necessario
-20
-0
-20
-PGI non necessario
-20
-0
-20
 
 18
 18
 18
-
-20
-0
-
-19
-19
-
 18
 18
-
 18
 19
 19
 
-periodo d’approvvigionamento
-completo
-periodo d’approvvigionamento
-completo
 periodo d’approvvigionamento
 completo
 periodo d’approvvigionamento
@@ -4869,6 +4855,14 @@ periodo d’approvvigionamento
 completo
 [12-1] [12-2]
 [12-1] [12-2]
+periodo d’approvvigionamento
+completo
+[12-1] [12-2]
+[12-1] [12-2]
+periodo d’approvvigionamento
+completo
+[12-2] [12-3]
+[12-2] [12-3]
 
 39
 
@@ -4883,42 +4877,10 @@ per 100 kg
 lordi
 [1] (CHF)
 
-0810.2019
-
-400.00
-
-20
-
-300.00
-
-20
-0
-20
-
-19
-19
-
-PGI non necessario
-PGI non necessario
-20
-0
-20
-
-19
-19
-19
-19
-
-0810.2020
-0810.2021
-0810.2029
-0810.2030
-0810.3012
 0810.3021
 0810.3022
 0810.3029
 
-5.00
 5.00
 5.00
 
@@ -4926,14 +4888,13 @@ Numero di kg lordi senza Contingente Informazioni complementari
 obbligo di PGI
 doganale (n.)
 
-periodo d’approvvigionamento
-completo
-[12-1] [12-2]
-[12-1] [12-2]
-periodo d’approvvigionamento
-completo
-[12-2] [12-3]
-[12-2] [12-3]
+20
+0
+20
+
+19
+19
+
 [12-1] [12-2]
 [12-1] [12-2]
 [12-1]
@@ -4948,8 +4909,7 @@ norme dell’OIEVFF [13-1].
 [1]
 
 Sono elencate le aliquote di dazio che divergono dalla tariffa generale.
-Nella tariffa d’uso www.tares.ch possono essere consultate ulteriori
-aliquote di dazio applicabili.
+Nella tariffa d’uso www.tares.ch possono essere consultate ulteriori aliquote di dazio applicabili.
 
 Voce di tariffa
 
@@ -4983,6 +4943,14 @@ doganali (n.)
 2009.9011
 2009.9019
 2009.9031
+2009.9039
+2009.9041
+2009.9049
+2009.9051
+2009.9059
+2009.9071
+2009.9079
+2009.9081
 
 2.00
 
@@ -4991,6 +4959,14 @@ doganali (n.)
 0
 20
 PGI non necessario
+0
+20
+0
+20
+0
+20
+0
+20
 0
 20
 0
@@ -5027,6 +5003,10 @@ complementari
 21, 31
 21, 31
 21, 31
+21, 31
+21, 31
+21, 31
+21, 31
 
 [13-1]
 
@@ -5036,14 +5016,6 @@ O sulle importazioni agricole
 
 Voce di tariffa
 
-2009.9039
-2009.9041
-2009.9049
-2009.9051
-2009.9059
-2009.9071
-2009.9079
-2009.9081
 2009.9089
 2202.9021
 2202.9029
@@ -5070,14 +5042,6 @@ obbligo di PGI
 20
 0
 20
-0
-20
-0
-20
-0
-20
-0
-20
 
 Contingenti
 doganali (n.)
@@ -5085,10 +5049,6 @@ doganali (n.)
 Informazioni
 complementari
 
-21, 31
-21, 31
-21, 31
-21, 31
 21, 31
 21, 31
 21, 31
@@ -5113,6 +5073,7 @@ Gruppo 7
 Gruppo 8
 Gruppo 9
 Gruppo 10
+Gruppo 11
 
 0713.1011 (piselli in grani interi, non lavorati, per
 l’alimentazione di animali)
@@ -5129,6 +5090,8 @@ per l’alimentazione di animali)
 animali)
 2304.0010 (residui solidi di soia/panelli di soia, per
 l’alimentazione di animali)
+3505.1010 (destrina e altri amidi modificati, per
+l’alimentazione di animali)
 
 39.00
 78.00
@@ -5140,46 +5103,38 @@ l’alimentazione di animali)
 49.00
 59.00
 45.00
+41.00
+
+Se una voce di tariffa rientra in un gruppo di prodotti, essa è indicata nella colonna 2.
+[14–1.1–11] Le voci di tariffa il cui valore indicativo d’importazione coincide
+con il prezzo soglia sono in grassetto.
 
 41
 
 916.01
-Gruppo 11
 
 Produzione agricola
 
-3505.1010 (destrina e altri amidi modificati, per
-l’alimentazione di animali)
-
-41.00
-
-Se una voce di tariffa rientra in un gruppo di prodotti, essa è indicata nella colonna 2.
-[14-1.1-11]
-
-Le voci di tariffa il cui valore indicativo d’importazione coincide
-con il prezzo soglia sono in grassetto.
-
-[14-2]
+[14–2]
 
 Eccetto le faggiole.
 
-[14-3]
+[14–3]
 
 Da semina, con obbligo di PGI a partire da 20 chilogrammi lordi.
 
-[14-4]
+[14–4]
 
 Le aliquote di dazio sono calcolate in funzione di ricette standard
-stabilite nell’ordinanza del DEFR del 7 dicembre 1998 concernente
-le agevolazioni doganali, i valori di resa e le ricette standard
+stabilite nell’ordinanza del DEFR del 7 dicembre 1998 concernente le
+agevolazioni doganali, i valori di resa e le ricette standard
 (RS 916.112.231).
 
-[14-5]
+[14–5]
 
-Le aliquote di dazio di miscugli di cereali per l’alimentazione di
-animali sono stabilite secondo l’articolo 28 capoverso 5.
+Le aliquote di dazio di miscugli di cereali per l’alimentazione di animali sono stabilite secondo l’articolo 28 capoverso 5.
 
-[14-6]
+[14–6]
 
 Con obbligo di PGI a partire da 20 chilogrammi lordi secondo le
 disposizioni della LAP (RS 531).
@@ -5223,6 +5178,15 @@ Informazioni complementari
 0713.3412
 0713.3491
 0713.3511
+0713.3512
+0713.3591
+0713.3911
+0713.3912
+0713.3991
+0713.4011
+0713.4012
+0713.4091
+0713.5012
 
 Gruppo 9
 Gruppo 9
@@ -5233,6 +5197,15 @@ Gruppo 1
 Gruppo 3
 Gruppo 3
 39.00
+Gruppo 1
+Gruppo 1
+Gruppo 1
+Gruppo 1
+Gruppo 1
+Gruppo 1
+Gruppo 1
+Gruppo 1
+Gruppo 1
 Gruppo 1
 Gruppo 1
 Gruppo 1
@@ -5289,12 +5262,27 @@ PGI non necessario
 PGI non necessario
 [14-6]
 [14-6]
+PGI non necessario
+[14-6]
+[14-6]
+PGI non necessario
+[14-6]
+[14-6]
+PGI non necessario
+[14-6]
+[14-6]
 
 42
 
 39.00
 39.00
 39.00
+38.00
+38.00
+38.00
+38.00
+38.00
+38.00
 38.00
 38.00
 38.00
@@ -5313,15 +5301,6 @@ Voce di tariffa
 
 Prezzo soglia
 
-0713.3512
-0713.3591
-0713.3911
-0713.3912
-0713.3991
-0713.4011
-0713.4012
-0713.4091
-0713.5012
 0713.5013
 0713.5091
 0713.6011
@@ -5369,16 +5348,16 @@ Prezzo soglia
 1003.9051
 1003.9059
 1003.9060
+1004.1000
+1004.9031
+1004.9039
+1004.9040
+1005.1000
+1005.9031
+1005.9039
+1005.9040
+1006.1021
 
-Gruppo 1
-Gruppo 1
-Gruppo 1
-Gruppo 1
-Gruppo 1
-Gruppo 1
-Gruppo 1
-Gruppo 1
-Gruppo 1
 Gruppo 1
 Gruppo 1
 Gruppo 1
@@ -5426,16 +5405,19 @@ Gruppo 3
 Gruppo 3
 36.00
 Gruppo 3
+Gruppo 2
+Gruppo 3
+Gruppo 3
+Gruppo 3
+Gruppo 2
+Gruppo 3
+Gruppo 3
+Gruppo 3
+Gruppo 3
 
 Valore indicativo
 d’importazione
 
-38.00
-38.00
-38.00
-38.00
-38.00
-38.00
 38.00
 39.00
 39.00
@@ -5467,18 +5449,13 @@ d’importazione
 78.00
 
 36.00
+86.00
+32.00
+712.00
+38.00
 
 Informazioni complementari
 
-PGI non necessario
-[14-6]
-[14-6]
-PGI non necessario
-[14-6]
-[14-6]
-PGI non necessario
-[14-6]
-[14-6]
 PGI non necessario
 [14-6]
 [14-6]
@@ -5526,6 +5503,15 @@ PGI non necessario
 [14-5] [14-6]
 [14-1.3] [14-6]
 PGI non necessario
+[14-3]
+[14-5] [14-6]
+[14-6]
+PGI non necessario
+[14-3]
+[14-5] [14-6]
+[14-6]
+PGI non necessario
+[14-5] [14-6]
 
 43
 
@@ -5542,15 +5528,6 @@ d’importazione
 
 Informazioni complementari
 
-1004.1000
-1004.9031
-1004.9039
-1004.9040
-1005.1000
-1005.9031
-1005.9039
-1005.9040
-1006.1021
 1006.1029
 1006.2021
 1006.2029
@@ -5598,48 +5575,57 @@ Informazioni complementari
 1103.1922
 1103.1932
 1103.1993
+1103.2012
+1103.2022
+1103.2092
+1104.1220
+1104.1912
+1104.1922
+1104.1993
+1104.2230
+1104.2320
 
+Gruppo 3
+Gruppo 3
+Gruppo 3
+Gruppo 3
+Gruppo 3
+Gruppo 3
+Gruppo 3
+Gruppo 3
+Gruppo 3
+Gruppo 3
+Gruppo 3
+Gruppo 3
+Gruppo 3
+Gruppo 3
+Gruppo 3
+Gruppo 3
+Gruppo 3
+Gruppo 3
+Gruppo 3
+Gruppo 3
+Gruppo 3
+Gruppo 3
+Gruppo 3
+Gruppo 3
+Gruppo 3
 Gruppo 2
 Gruppo 3
 Gruppo 3
 Gruppo 3
-Gruppo 2
 Gruppo 3
 Gruppo 3
 Gruppo 3
-Gruppo 3
-Gruppo 3
-Gruppo 3
-Gruppo 3
-Gruppo 3
-Gruppo 3
-Gruppo 3
-Gruppo 3
-Gruppo 3
-Gruppo 3
-Gruppo 3
-Gruppo 3
-Gruppo 3
-Gruppo 3
-Gruppo 3
-Gruppo 3
-Gruppo 3
-Gruppo 3
-Gruppo 3
-Gruppo 3
-Gruppo 3
-Gruppo 3
-Gruppo 3
-Gruppo 3
-Gruppo 3
-Gruppo 3
-Gruppo 2
-Gruppo 3
-Gruppo 3
-Gruppo 3
-Gruppo 3
-Gruppo 3
-Gruppo 3
+Gruppo 11
+Gruppo 11
+Gruppo 11
+Gruppo 11
+Gruppo 11
+Gruppo 11
+Gruppo 11
+Gruppo 11
+Gruppo 11
 Gruppo 11
 Gruppo 11
 Gruppo 11
@@ -5656,17 +5642,8 @@ Gruppo 11
 Gruppo 11
 Gruppo 11
 
-86.00
+36.00
 
-[14-3]
-[14-5] [14-6]
-[14-6]
-PGI non necessario
-[14-3]
-[14-5] [14-6]
-[14-6]
-PGI non necessario
-[14-5] [14-6]
 [14-6]
 [14-5] [14-6]
 [14-6]
@@ -5699,6 +5676,15 @@ PGI non necessario
 [14-5] [14-6]
 [14-6]
 PGI non necessario
+[14-6]
+[14-6]
+[14-6]
+[14-6]
+[14-6]
+[14-6]
+[14-6]
+[14-6]
+[14-6]
 [14-6]
 [14-6]
 [14-6]
@@ -5717,10 +5703,6 @@ PGI non necessario
 
 44
 
-32.00
-712.00
-38.00
-36.00
 38.00
 40.00
 40.00
@@ -5748,6 +5730,15 @@ PGI non necessario
 45.00
 44.00
 45.00
+43.00
+42.00
+45.00
+48.00
+43.00
+44.00
+49.00
+48.00
+43.00
 
 916.01
 
@@ -5762,15 +5753,6 @@ d’importazione
 
 Informazioni complementari
 
-1103.2012
-1103.2022
-1103.2092
-1104.1220
-1104.1912
-1104.1922
-1104.1993
-1104.2230
-1104.2320
 1104.2912
 1104.2923
 1104.2933
@@ -5818,16 +5800,16 @@ Informazioni complementari
 1203.0023
 1203.0024
 1203.0026
+1203.0027
+1204.0010
+1204.0021
+1204.0023
+1204.0024
+1204.0026
+1204.0027
+1205.1010
+1205.1021
 
-Gruppo 11
-Gruppo 11
-Gruppo 11
-Gruppo 11
-Gruppo 11
-Gruppo 11
-Gruppo 11
-Gruppo 11
-Gruppo 11
 Gruppo 11
 Gruppo 11
 Gruppo 11
@@ -5875,16 +5857,16 @@ Gruppo 4
 Gruppo 4
 Gruppo 4
 Gruppo 4
+Gruppo 4
+Gruppo 4
+Gruppo 4
+Gruppo 4
+Gruppo 4
+Gruppo 4
+Gruppo 4
+Gruppo 4
+Gruppo 4
 
-43.00
-42.00
-45.00
-48.00
-43.00
-44.00
-49.00
-48.00
-43.00
 42.00
 38.00
 44.00
@@ -5933,15 +5915,6 @@ Gruppo 4
 [14-6]
 [14-6]
 [14-6]
-[14-6]
-[14-6]
-[14-6]
-[14-6]
-[14-6]
-[14-6]
-[14-6]
-[14-6]
-[14-6]
 [14-1.4] [14-6]
 [14-6]
 [14-6]
@@ -5966,12 +5939,25 @@ PGI non necessario
 [14-6]
 [14-6]
 [14-6]
+[14-6]
+[14-6]
+[14-6]
+[14-6]
+[14-6]
+[14-6]
+[14-6]
+[14-6]
+[14-6]
 
 50.00
 
 51.00
 
 48.00
+
+48.00
+
+43.00
 
 45
 
@@ -5983,15 +5969,6 @@ Voce di tariffa
 
 Prezzo soglia
 
-1203.0027
-1204.0010
-1204.0021
-1204.0023
-1204.0024
-1204.0026
-1204.0027
-1205.1010
-1205.1021
 1205.1023
 1205.1024
 1205.1026
@@ -6039,6 +6016,15 @@ Prezzo soglia
 1207.2926
 1207.2927
 1207.3010
+1207.3021
+1207.3023
+1207.3024
+1207.3026
+1207.3027
+1207.4010
+1207.4021
+1207.4023
+1207.4024
 
 Gruppo 4
 Gruppo 4
@@ -6102,10 +6088,6 @@ Gruppo 4
 Valore indicativo
 d’importazione
 
-48.00
-
-43.00
-
 43.00
 
 43.00
@@ -6121,6 +6103,8 @@ d’importazione
 48.00
 
 50.00
+
+48.00
 
 Informazioni complementari
 
@@ -6189,15 +6173,6 @@ Voce di tariffa
 
 Prezzo soglia
 
-1207.3021
-1207.3023
-1207.3024
-1207.3026
-1207.3027
-1207.4010
-1207.4021
-1207.4023
-1207.4024
 1207.4026
 1207.4027
 1207.5010
@@ -6245,6 +6220,15 @@ Prezzo soglia
 1209.9912
 1209.9991
 1212.2910
+1212.9110
+1212.9291
+1212.9310
+1212.9410
+1212.9920
+1213.0091
+1213.0099
+1214.1010
+1214.9011
 
 Gruppo 4
 Gruppo 4
@@ -6286,27 +6270,25 @@ Gruppo 4
 Gruppo 4
 Gruppo 4
 Gruppo 4
-Gruppo 4
-Gruppo 4
-Gruppo 4
-Gruppo 4
-Gruppo 4
-Gruppo 4
-Gruppo 4
-Gruppo 4
-Gruppo 4
 Gruppo 5
 Gruppo 5
 Gruppo 5
 Gruppo 5
 Gruppo 5
 Gruppo 5
+Gruppo 5
+Gruppo 5
+Gruppo 5
+Gruppo 5
+Gruppo 5
+Gruppo 5
+Gruppo 5
+Gruppo 5
+32.00
 Gruppo 5
 
 Valore indicativo
 d’importazione
-
-48.00
 
 46.00
 
@@ -6327,6 +6309,15 @@ d’importazione
 45.00
 46.00
 24.00
+35.00
+31.00
+40.00
+34.00
+40.00
+10.00
+14.00
+32.00
+25.00
 
 Informazioni complementari
 
@@ -6362,15 +6353,6 @@ Informazioni complementari
 [14-6]
 [14-6]
 [14-6]
-[14-6]
-[14-6]
-[14-6]
-[14-6]
-[14-6]
-[14-6]
-[14-6]
-[14-6]
-[14-6]
 [14-2] [14-6]
 [14-2] [14-6]
 [14-2] [14-6]
@@ -6386,6 +6368,15 @@ PGI non necessario
 PGI non necessario
 [14-6]
 [14-6]
+[14-6]
+[14-6]
+[14-6]
+[14-6]
+[14-6]
+PGI non necessario
+[14-6]
+[14-1.5] [14-6]
+PGI non necessario
 
 47
 
@@ -6402,15 +6393,6 @@ d’importazione
 
 Informazioni complementari
 
-1212.9110
-1212.9291
-1212.9310
-1212.9410
-1212.9920
-1213.0091
-1213.0099
-1214.1010
-1214.9011
 1214.9019
 1404.9010
 1501.1011
@@ -6458,16 +6440,16 @@ Informazioni complementari
 1513.2991
 1514.1110
 1514.1910
+1514.9110
+1514.9910
+1515.1110
+1515.1910
+1515.2110
+1515.2910
+1515.3010
+1515.5011
+1515.5020
 
-Gruppo 5
-Gruppo 5
-Gruppo 5
-Gruppo 5
-Gruppo 5
-Gruppo 5
-Gruppo 5
-32.00
-Gruppo 5
 Gruppo 5
 Gruppo 5
 60.00
@@ -6515,16 +6497,16 @@ Gruppo 6
 Gruppo 6
 Gruppo 6
 Gruppo 6
+Gruppo 6
+Gruppo 6
+Gruppo 6
+Gruppo 6
+Gruppo 6
+Gruppo 6
+Gruppo 6
+Gruppo 6
+Gruppo 6
 
-35.00
-31.00
-40.00
-34.00
-40.00
-10.00
-14.00
-32.00
-25.00
 33.00
 35.00
 60.00
@@ -6572,19 +6554,28 @@ Gruppo 6
 76.00
 60.00
 95.00
+60.00
+76.00
+60.00
+95.00
+60.00
+95.00
+95.00
+60.00
+95.00
 
 [14-6]
 [14-6]
-[14-6]
-[14-6]
-[14-6]
-PGI non necessario
-[14-6]
-[14-1.5] [14-6]
-PGI non necessario
-[14-6]
-[14-6]
 [14-1.6] [14-6]
+[14-6]
+[14-6]
+[14-6]
+[14-6]
+[14-6]
+[14-6]
+[14-6]
+[14-6]
+[14-6]
 [14-6]
 [14-6]
 [14-6]
@@ -6645,15 +6636,6 @@ d’importazione
 
 Informazioni complementari
 
-1514.9110
-1514.9910
-1515.1110
-1515.1910
-1515.2110
-1515.2910
-1515.3010
-1515.5011
-1515.5020
 1515.9011
 1515.9021
 1515.9031
@@ -6701,16 +6683,16 @@ Informazioni complementari
 2306.6010
 2306.9011
 2306.9021
+2308.0020
+2308.0030
+2308.0040
+2308.0050
+2308.0060
+2309.9011
+2309.9041
+2309.9081
+2309.9082
 
-Gruppo 6
-Gruppo 6
-Gruppo 6
-Gruppo 6
-Gruppo 6
-Gruppo 6
-Gruppo 6
-Gruppo 6
-Gruppo 6
 Gruppo 6
 Gruppo 6
 Gruppo 6
@@ -6758,16 +6740,16 @@ Gruppo 10
 Gruppo 10
 Gruppo 10
 Gruppo 10
+Gruppo 5
+Gruppo 5
+Gruppo 5
+Gruppo 5
+Gruppo 5
+[14-4]
+Gruppo 9
+[14-4]
+[14-4]
 
-60.00
-76.00
-60.00
-95.00
-60.00
-95.00
-95.00
-60.00
-95.00
 60.00
 95.00
 95.00
@@ -6815,16 +6797,12 @@ Gruppo 10
 29.00
 38.00
 38.00
+21.00
+29.00
+25.00
+34.00
+28.00
 
-[14-6]
-[14-6]
-[14-6]
-[14-6]
-[14-6]
-[14-6]
-[14-6]
-[14-6]
-[14-6]
 [14-6]
 [14-6]
 [14-6]
@@ -6872,6 +6850,17 @@ Gruppo 10
 [14-6]
 [14-6]
 [14-6]
+[14-6]
+[14-6]
+[14-6]
+[14-6]
+[14-6]
+[14-6]
+[14-6]
+[14-6]
+[14-6]
+
+55.00
 
 49
 
@@ -6883,20 +6872,6 @@ Voce di tariffa
 
 Prezzo soglia
 
-Valore indicativo
-d’importazione
-
-Informazioni complementari
-
-2308.0020
-2308.0030
-2308.0040
-2308.0050
-2308.0060
-2309.9011
-2309.9041
-2309.9081
-2309.9082
 2309.9089
 3505.1010
 3505.2010
@@ -6905,15 +6880,6 @@ Informazioni complementari
 3823.1210
 3823.1910
 
-Gruppo 5
-Gruppo 5
-Gruppo 5
-Gruppo 5
-Gruppo 5
-[14-4]
-Gruppo 9
-[14-4]
-[14-4]
 [14-4]
 41.00
 Gruppo 11
@@ -6922,30 +6888,8 @@ Gruppo 6
 Gruppo 6
 Gruppo 6
 
-21.00
-29.00
-25.00
-34.00
-28.00
-
-[14-6]
-[14-6]
-[14-6]
-[14-6]
-[14-6]
-[14-6]
-[14-6]
-[14-6]
-[14-6]
-[14-6]
-[14-1.11] [14-6]
-[14-6]
-[14-6]
-[14-6]
-[14-6]
-[14-6]
-
-55.00
+Valore indicativo
+d’importazione
 
 41.00
 51.00
@@ -6954,13 +6898,22 @@ Gruppo 6
 76.00
 60.00
 
+Informazioni complementari
+
+[14-6]
+[14-1.11] [14-6]
+[14-6]
+[14-6]
+[14-6]
+[14-6]
+[14-6]
+
 14a. Merci per la fabbricazione di malto da birra o birra
 Per l’importazione dei prodotti di seguito elencati non è necessario un PGI.
 [1]
 
 Sono elencate le aliquote di dazio che divergono dalla tariffa generale.
-Nella tariffa d’uso www.tares.ch possono essere consultate ulteriori
-aliquote di dazio applicabili.
+Nella tariffa d’uso www.tares.ch possono essere consultate ulteriori aliquote di dazio applicabili.
 
 Voce di tariffa
 
@@ -6994,6 +6947,15 @@ Aliquota di dazio per 100 kg lordi
 1001.1910
 1001.9910
 1002.9010
+1003.9010
+1004.9010
+1005.9010
+1006.1010
+1006.2010
+1006.3010
+1006.4010
+1007.9010
+1008.1010
 
 1.25
 4.85
@@ -7022,6 +6984,15 @@ Aliquota di dazio per 100 kg lordi
 3.35
 28.35
 28.35
+0.95
+0.95
+0.85
+0.95
+0.95
+3.35
+3.35
+0.95
+0.95
 
 50
 
@@ -7034,15 +7005,6 @@ Voce di tariffa
 Aliquota di dazio per 100 kg lordi
 [1] (CHF)
 
-1003.9010
-1004.9010
-1005.9010
-1006.1010
-1006.2010
-1006.3010
-1006.4010
-1007.9010
-1008.1010
 1008.2910
 1008.3010
 1008.4010
@@ -7076,15 +7038,6 @@ Aliquota di dazio per 100 kg lordi
 1108.1991
 1108.2010
 
-0.95
-0.95
-0.85
-0.95
-0.95
-3.35
-3.35
-0.95
-0.95
 0.95
 0.95
 0.95
@@ -7126,13 +7079,6 @@ franche secondo il regolamento del 22 dicembre 1933 concernente le importazioni 
 Svizzera dei prodotti delle zone franche (RS 0.631.256.934.953) non sottostanno
 all’obbligo di PGI. Ulteriori deroghe sono indicate nelle colonne 3 e 5.
 Le importazioni nel traffico turistico sono disciplinate dall’articolo 47.
-
-51
-
-916.01
-
-Produzione agricola
-
 Le prescrizioni specifiche di disciplinamento del mercato sono contenute negli
 articoli 28 a 33 per quanto concerne la ripartizione dei contingenti doganali e
 nell’articolo 4 o 6 per quanto concerne il calcolo delle aliquote di dazio delle voci di
@@ -7141,12 +7087,16 @@ sono prescrizioni specifiche.
 [1]
 
 Sono elencate le aliquote di dazio che divergono dalla tariffa generale.
-Nella tariffa d’uso www.tares.ch possono essere consultate ulteriori
-aliquote di dazio applicabili.
+Nella tariffa d’uso www.tares.ch possono essere consultate ulteriori aliquote di dazio applicabili.
+51
 
-[15-1] L’aliquota di dazio è stabilita secondo l’articolo 6.
-[15-2] Con obbligo di PGI a partire da 20 chilogrammi lordi secondo le disposizioni della LAP.
-[15-3] Il PGI è necessario soltanto per le sementi.
+916.01
+
+Produzione agricola
+
+[15–1] L’aliquota di dazio è stabilita secondo l’articolo 6.
+[15–2] Con obbligo di PGI a partire da 20 chilogrammi lordi secondo le disposizioni della LAP.
+[15–3] Il PGI è necessario soltanto per le sementi.
 Voce di tariffa
 
 Voce di tariffa
@@ -7191,6 +7141,17 @@ per 100 kg lordi
 1103.2019
 1103.2029
 1103.2099
+1104.1290
+1104.1919
+1104.1929
+1104.1992
+1104.1999
+1104.2220
+1104.2390
+1104.2913
+1104.2918
+1104.2922
+1104.2932
 
 1.00
 30.00
@@ -7230,6 +7191,17 @@ Allegato 2
 50.70
 50.70
 50.70
+Allegato 2
+50.70
+Allegato 2
+50.70
+50.70
+Allegato 2
+Allegato 2
+52.90
+50.70
+50.70
+Allegato 2
 
 52
 
@@ -7258,6 +7230,17 @@ PGI non necessario
 [15-2]
 PGI non necessario
 [15-2]
+PGI non necessario
+PGI non necessario
+PGI non necessario
+PGI non necessario
+PGI non necessario
+PGI non necessario
+PGI non necessario
+PGI non necessario
+PGI non necessario
+PGI non necessario
+PGI non necessario
 PGI non necessario
 PGI non necessario
 PGI non necessario
@@ -7332,6 +7315,17 @@ PGI non necessario
 [15-1]
 [15-1]
 [15-1]
+[15-1]
+[15-1]
+[15-1]
+[15-1]
+[15-1]
+[15-1]
+[15-1]
+[15-1]
+[15-1]
+[15-1]
+[15-1]
 
 916.01
 
@@ -7343,17 +7337,6 @@ Voce di tariffa
 per 100 kg lordi
 [1] (CHF)
 
-1104.1290
-1104.1919
-1104.1929
-1104.1992
-1104.1999
-1104.2220
-1104.2390
-1104.2913
-1104.2918
-1104.2922
-1104.2932
 1104.2992
 1104.2999
 1104.3089
@@ -7399,168 +7382,54 @@ per 100 kg lordi
 1207.9119
 1207.9927
 1207.9929
-
-Allegato 2
-50.70
-Allegato 2
-50.70
-50.70
-Allegato 2
-Allegato 2
-52.90
-50.70
-50.70
-Allegato 2
-50.70
-50.70
-50.70
-50.70
-50.70
-50.70
-50.70
-50.70
-50.70
-50.70
-0.10
-0.10
-0.10
-0.10
-0.10
-0.10
-0.10
-0.10
-0.10
-0.10
-0.10
-0.10
-0.10
-0.10
-0.10
-0.10
-0.10
-0.10
-0.10
-0.10
-0.10
-0.10
-0.10
-0.10
-0.10
-0.10
-0.10
-0.10
-0.10
-0.10
-0.10
-0.10
-0.10
-0.10
-0.10
-
-Numero di kg lordi senza obbligo Contingente dogana- Informazioni
-di PGI
-le (n.)
-complementari
-
-PGI non necessario
-PGI non necessario
-PGI non necessario
-PGI non necessario
-PGI non necessario
-PGI non necessario
-PGI non necessario
-PGI non necessario
-PGI non necessario
-PGI non necessario
-PGI non necessario
-PGI non necessario
-PGI non necessario
-PGI non necessario
-[15-2]
-PGI non necessario
-PGI non necessario
-[15-2]
-PGI non necessario
-PGI non necessario
-PGI non necessario
-PGI non necessario
-PGI non necessario
-PGI non necessario
-PGI non necessario
-PGI non necessario
-PGI non necessario
-20
-PGI non necessario
-20
-PGI non necessario
-20
-PGI non necessario
-20
-PGI non necessario
-PGI non necessario
-PGI non necessario
-PGI non necessario
-PGI non necessario
-PGI non necessario
-PGI non necessario
-PGI non necessario
-PGI non necessario
-PGI non necessario
-PGI non necessario
-PGI non necessario
-PGI non necessario
-PGI non necessario
-PGI non necessario
-PGI non necessario
-PGI non necessario
-PGI non necessario
-PGI non necessario
-PGI non necessario
-PGI non necessario
-PGI non necessario
-
-[15-1]
-[15-1]
-[15-1]
-[15-1]
-[15-1]
-[15-1]
-[15-1]
-[15-1]
-[15-1]
-[15-1]
-[15-1]
-[15-1]
-[15-1]
-[15-1]
-[15-1]
-[15-1]
-[15-1]
-[15-1]
-[15-1]
-[15-1]
-[15-1]
-
-[15-3]
-[15-3]
-[15-3]
-[15-3]
-
-53
-
-916.01
-
-Produzione agricola
-
-Voce di tariffa
-
-Voce di tariffa
-per 100 kg lordi
-[1] (CHF)
-
 1207.9988
 1207.9989
 
+50.70
+50.70
+50.70
+50.70
+50.70
+50.70
+50.70
+50.70
+50.70
+50.70
+0.10
+0.10
+0.10
+0.10
+0.10
+0.10
+0.10
+0.10
+0.10
+0.10
+0.10
+0.10
+0.10
+0.10
+0.10
+0.10
+0.10
+0.10
+0.10
+0.10
+0.10
+0.10
+0.10
+0.10
+0.10
+0.10
+0.10
+0.10
+0.10
+0.10
+0.10
+0.10
+0.10
+0.10
+0.10
 0.10
 0.10
 
@@ -7571,16 +7440,81 @@ complementari
 
 PGI non necessario
 PGI non necessario
+PGI non necessario
+[15-2]
+PGI non necessario
+PGI non necessario
+[15-2]
+PGI non necessario
+PGI non necessario
+PGI non necessario
+PGI non necessario
+PGI non necessario
+PGI non necessario
+PGI non necessario
+PGI non necessario
+PGI non necessario
+20
+PGI non necessario
+20
+PGI non necessario
+20
+PGI non necessario
+20
+PGI non necessario
+PGI non necessario
+PGI non necessario
+PGI non necessario
+PGI non necessario
+PGI non necessario
+PGI non necessario
+PGI non necessario
+PGI non necessario
+PGI non necessario
+PGI non necessario
+PGI non necessario
+PGI non necessario
+PGI non necessario
+PGI non necessario
+PGI non necessario
+PGI non necessario
+PGI non necessario
+PGI non necessario
+PGI non necessario
+PGI non necessario
+PGI non necessario
+PGI non necessario
+PGI non necessario
+
+[15-1]
+[15-1]
+[15-1]
+[15-1]
+[15-1]
+[15-1]
+[15-1]
+[15-1]
+[15-1]
+[15-1]
+
+[15-3]
+[15-3]
+[15-3]
+[15-3]
 
 16. Disciplinamento del mercato: oli e grassi alimentari
 Per l’importazione dei prodotti di seguito elencati è necessario un PGI secondo le
 disposizioni della LAP (RS 531), se sono utilizzati per l’alimentazione umana. Le
 deroghe sono indicate nella colonna 3.
+53
+
+916.01
 [1]
 
+Produzione agricola
+
 Sono elencate le aliquote di dazio che divergono dalla tariffa generale.
-Nella tariffa d’uso www.tares.ch possono essere consultate ulteriori
-aliquote di dazio applicabili.
+Nella tariffa d’uso www.tares.ch possono essere consultate ulteriori aliquote di dazio applicabili.
 
 Voce di tariffa
 
@@ -7625,6 +7559,20 @@ Aliquota di dazio per 100 kg lordi
 1509.1099
 1509.9091
 1509.9099
+1510.0091
+1510.0099
+1511.1090
+1511.9018
+1511.9019
+1511.9098
+1511.9099
+1512.1190
+1512.1918
+1512.1919
+1512.1998
+1512.1999
+1512.2190
+1512.2991
 
 83.00
 77.10
@@ -7664,6 +7612,20 @@ Aliquota di dazio per 100 kg lordi
 141.50
 97.00
 145.50
+134.05
+145.50
+122.30
+164.50
+175.95
+145.50
+156.95
+134.05
+164.50
+175.95
+145.50
+156.95
+134.05
+145.50
 
 54
 
@@ -7678,20 +7640,6 @@ Voce di tariffa
 Aliquota di dazio per 100 kg lordi
 [1] (CHF)
 
-1510.0091
-1510.0099
-1511.1090
-1511.9018
-1511.9019
-1511.9098
-1511.9099
-1512.1190
-1512.1918
-1512.1919
-1512.1998
-1512.1999
-1512.2190
-1512.2991
 1512.2999
 1513.1190
 1513.1918
@@ -7734,21 +7682,21 @@ Aliquota di dazio per 100 kg lordi
 1516.2092
 1516.2093
 1516.2097
+1516.2098
+1517.1063
+1517.1068
+1517.1073
+1517.1078
+1517.1083
+1517.1088
+1517.1093
+1517.1098
+1517.9020
+1517.9063
+1517.9068
+1517.9071
+1517.9079
 
-134.05
-145.50
-122.30
-164.50
-175.95
-145.50
-156.95
-134.05
-164.50
-175.95
-145.50
-156.95
-134.05
-145.50
 156.95
 128.15
 164.50
@@ -7791,42 +7739,6 @@ Aliquota di dazio per 100 kg lordi
 164.50
 164.50
 175.95
-
-Informazioni complementari
-
-PGI non necessario
-PGI non necessario
-
-55
-
-916.01
-
-Produzione agricola
-
-Voce di tariffa
-
-Aliquota di dazio per 100 kg lordi
-[1] (CHF)
-
-1516.2098
-1517.1063
-1517.1068
-1517.1073
-1517.1078
-1517.1083
-1517.1088
-1517.1093
-1517.1098
-1517.9020
-1517.9063
-1517.9068
-1517.9071
-1517.9079
-1517.9081
-1517.9089
-1517.9091
-1517.9099
-
 175.95
 155.00
 163.45
@@ -7841,14 +7753,36 @@ Aliquota di dazio per 100 kg lordi
 244.40
 225.50
 239.00
+
+Informazioni complementari
+
+PGI non necessario
+PGI non necessario
+
+PGI non necessario
+
+55
+
+916.01
+
+Produzione agricola
+
+Voce di tariffa
+
+Aliquota di dazio per 100 kg lordi
+[1] (CHF)
+
+1517.9081
+1517.9089
+1517.9091
+1517.9099
+
 204.20
 216.10
 181.25
 191.75
 
 Informazioni complementari
-
-PGI non necessario
 
 17. Disciplinamento del mercato: sementi
 Per l’importazione dei prodotti di seguito elencati è necessario un PGI. Le deroghe
@@ -7858,12 +7792,10 @@ nell’ordinanza del 7 dicembre 1998 sul materiale di moltiplicazione (RS 916.15
 [1]
 
 Sono elencate le aliquote di dazio che divergono dalla tariffa generale.
-Nella tariffa d’uso www.tares.ch possono essere consultate ulteriori
-aliquote di dazio applicabili.
+Nella tariffa d’uso www.tares.ch possono essere consultate ulteriori aliquote di dazio applicabili.
 
-[17-1] Il PGI è necessario soltanto per i semi di pomodoro e di cicoria del gruppo
-del tipo radicchio rosso della specie Cichorium intybus L. Partim. Conformemente all’articolo 44, l’obbligo di PGI si applica anche per quantità
-inferiori a 20 chilogrammi.
+[17–1] Il PGI è necessario soltanto per i semi di pomodoro e di cicoria del gruppo
+del tipo radicchio rosso della specie Cichorium intybus L. Partim. Conformemente all’articolo 44, l’obbligo di PGI si applica anche per quantità inferiori a 20 chilogrammi.
 Voce di tariffa
 
 0713.5015
@@ -7880,8 +7812,8 @@ Voce di tariffa
 1209.2919
 1209.2960
 1209.2970
-
-56
+1209.2980
+1209.9100
 
 Aliquota di dazio per
 100 kg lordi [1] (CHF)
@@ -7900,44 +7832,26 @@ Aliquota di dazio per
 0.00
 0.00
 0.50
-
-Numero di kg lordi senza obbligo di Informazioni
-PGI
-complementari
-
-PGI non necessario
-PGI non necessario
-20
-PGI non necessario
-20
-20
-PGI non necessario
-PGI non necessario
-PGI non necessario
-PGI non necessario
-PGI non necessario
-PGI non necessario
-PGI non necessario
-20
-
-916.01
-
-O sulle importazioni agricole
-
-Voce di tariffa
-
-1209.2980
-1209.9100
-
-Aliquota di dazio per
-100 kg lordi [1] (CHF)
-
-Numero di kg lordi senza obbligo di Informazioni
-PGI
-complementari
-
 0.00
 
+Numero di kg lordi senza obbligo di Informazioni
+PGI
+complementari
+
+PGI non necessario
+PGI non necessario
+20
+PGI non necessario
+20
+20
+PGI non necessario
+PGI non necessario
+PGI non necessario
+PGI non necessario
+PGI non necessario
+PGI non necessario
+PGI non necessario
+20
 PGI non necessario
 0
 
@@ -7947,13 +7861,19 @@ PGI non necessario
 Per l’importazione di alcuni dei prodotti di seguito elencati è necessario un PGI
 secondo le disposizioni della LAP (RS 531). Le aliquote di dazio sono stabilite
 secondo l’articolo 5.
+
+56
+
+916.01
+
+O sulle importazioni agricole
+
 [1]
 
 Sono elencate le aliquote di dazio che divergono dalla tariffa generale.
-Nella tariffa d’uso www.tares.ch possono essere consultate ulteriori
-aliquote di dazio applicabili.
+Nella tariffa d’uso www.tares.ch possono essere consultate ulteriori aliquote di dazio applicabili.
 
-[18-1] Con obbligo di PGI a partire da 20 chilogrammi lordi secondo le disposizioni della LAP.
+[18–1] Con obbligo di PGI a partire da 20 chilogrammi lordi secondo le disposizioni della LAP.
 Voce di tariffa
 
 Aliquota di dazio
@@ -8033,24 +7953,42 @@ Per l’importazione dei prodotti di seguito elencati è necessario un PGI. Le i
 le importazioni in Svizzera dei prodotti delle zone franche (RS 0.631.256.934.953)
 non sottostanno all’obbligo di PGI. Ulteriori deroghe sono indicate nella colonna 3.
 Le importazioni nel traffico turistico sono disciplinate all’articolo 47.
-57
-
-916.01
-
-Produzione agricola
-
 Le prescrizioni specifiche di disciplinamento del mercato sono contenute nell’ordinanza del 14 novembre 2007 sul vino (RS 916.140).
 [1]
 
 Sono elencate le aliquote di dazio che divergono dalla tariffa generale.
-Nella tariffa d’uso www.tares.ch possono essere consultate ulteriori
-aliquote di dazio applicabili.
+Nella tariffa d’uso www.tares.ch possono essere consultate ulteriori aliquote di dazio applicabili.
 
 Voce di tariffa
 
 0806.1021
 0806.1029
 2009.6111
+
+Aliquota di dazio
+per 100 litri
+[1] (CHF)
+
+Numero di kg lordi senza
+obbligo di PGI
+
+Contingenti doganali Informazioni
+(n.)
+complementari
+
+0
+20
+0
+
+22
+22
+
+57
+
+916.01
+
+Voce di tariffa
+
 2009.6119
 2009.6122
 2009.6129
@@ -8079,27 +8017,17 @@ Voce di tariffa
 2204.2942
 2204.3000
 
-58
+Produzione agricola
 
 Aliquota di dazio
 per 100 litri
 [1] (CHF)
 
-300.00
-
-108.00
-34.00
-
 Numero di kg lordi senza
 obbligo di PGI
 
-Contingenti doganali Informazioni
-(n.)
-complementari
+300.00
 
-0
-20
-0
 20
 0
 20
@@ -8128,8 +8056,13 @@ complementari
 20
 PGI non necessario
 
-22
-22
+108.00
+34.00
+
+Contingenti doganali Informazioni
+(n.)
+complementari
+
 22
 22
 
@@ -8142,10 +8075,6 @@ PGI non necessario
 23-25
 23-25
 23-25
-
-916.01
-
-O sulle importazioni agricole
 
 20. Altri prodotti agricoli soggetti all’obbligo del permesso generale
 d’importazione
@@ -8164,16 +8093,16 @@ obbligo di PGI
 20
 20
 
+58
+
 Informazioni complementari
 
 Per galli di peso superiore a 2000 g non è
 necessario un PGI
 
-59
-
 916.01
 
-Produzione agricola
+O sulle importazioni agricole
 
 Allegato 239
 (art. 4 e 28)
@@ -8182,8 +8111,27 @@ Aliquote di dazio dei disciplinamenti di mercato:
 cereali da semina, alimenti per animali, semi oleosi, merci dalla
 cui trasformazione si ottengono alimenti per animali nonché
 aliquote di dazio sui cereali grezzi per l’alimentazione umana
-Voce di
-tariffa
+Voce di tariffa Aliquota di Voce di tariffa Aliquota di Voce di tariffa Aliquota di Voce di tariffa Aliquota di
+dazio per
+dazio per
+dazio per
+dazio per
+100 kg
+100 kg
+100 kg
+100 kg
+lordi
+lordi
+lordi
+lordi
+(CHF)
+(CHF)
+(CHF)
+(CHF)
+[1]
+[1]
+[1]
+[1]
 
 0505.9011
 0511.9919
@@ -8226,26 +8174,17 @@ tariffa
 1104.1929
 39
 
-60
-
-Aliquota di Voce di
-dazio per tariffa
-100 kg
-lordi
-(CHF)
-[1]
-
 4.70
 3.70
-7.00
-0.70
-6.00
-6.00
-0.60
-6.00
-6.00
-0.60
-7.00
+6.00 *
+0.60 *
+5.00 *
+5.00 *
+0.50 *
+5.00 *
+5.00 *
+0.50 *
+6.00 *
 0.00
 0.00
 0.70
@@ -8255,7 +8194,7 @@ lordi
 1.10
 1.10
 1.10
-3.00
+2.75 *
 42.00
 0.00
 10.00
@@ -8273,7 +8212,7 @@ lordi
 17.00
 18.00
 14.70
-24.30
+23.95 *
 
 0508.0091
 0708.9010
@@ -8315,24 +8254,17 @@ lordi
 1104.1290
 1104.1993
 
-Aliquota di Voce di
-dazio per tariffa
-100 kg
-lordi
-(CHF)
-[1]
-
 4.70
-6.00
-0.70
-7.00
-6.00
-0.60
-6.00
-6.00
-0.60
-6.00
-7.00
+5.00 *
+0.60 *
+6.00 *
+5.00 *
+0.50 *
+5.00 *
+5.00 *
+0.50 *
+5.00 *
+6.00 *
 0.00
 0.00
 0.00
@@ -8402,24 +8334,17 @@ lordi
 1104.1912
 1104.2220
 
-Aliquota di Voce di
-dazio per tariffa
-100 kg
-lordi
-(CHF)
-[1]
-
 0.00
 10.00
-7.00
-6.00
-0.60
-6.00
-6.00
-0.60
-6.00
-7.00
-0.70
+6.00 *
+5.00 *
+0.50 *
+5.00 *
+5.00 *
+0.50 *
+5.00 *
+6.00 *
+0.60 *
 0.00
 0.00
 0.00
@@ -8428,8 +8353,8 @@ lordi
 15.00
 15.00
 15.00
-6.50
-13.00
+6.00 *
+12.00 *
 15.00
 2.50
 15.00
@@ -8489,24 +8414,17 @@ lordi
 1104.1922
 1104.2230
 
-Aliquota di
-dazio per
-100 kg
-lordi
-(CHF)
-[1]
-
 3.70
 10.00
-7.00
-0.60
-6.00
-6.00
-0.60
-6.00
-6.00
-0.70
-7.00
+6.00 *
+0.50 *
+5.00 *
+5.00 *
+0.50 *
+5.00 *
+5.00 *
+0.60 *
+6.00 *
 0.00
 0.00
 0.00
@@ -8515,8 +8433,8 @@ lordi
 11.00
 11.00
 11.00
-0.40
-1.95
+0.35 *
+1.80 *
 0.00
 15.00
 0.00
@@ -8533,18 +8451,39 @@ lordi
 25.00
 0.00
 18.00
-21.00
+20.00 *
 14.70
 
-Nuovo testo giusta il n. I dell’O dell’UFAG del 18 gen. 2016, in vigore dal 1° feb. 2016
-(RU 2016 355).
+Nuovo testo giusta il n. I dell’O dell’UFAG del 15 feb. 2016, in vigore dal 1° mar. 2016
+(RU 2016 611).
+
+59
 
 916.01
 
-O sulle importazioni agricole
+Produzione agricola
 
-Voce di
-tariffa
+Voce di tariffa Aliquota di Voce di tariffa Aliquota di Voce di tariffa Aliquota di Voce di tariffa Aliquota di
+dazio per
+dazio per
+dazio per
+dazio per
+100 kg
+100 kg
+100 kg
+100 kg
+lordi
+lordi
+lordi
+lordi
+(CHF)
+(CHF)
+(CHF)
+(CHF)
+[1]
+[1]
+[1]
+[1]
 
 1104.2320
 1104.2932
@@ -8600,17 +8539,12 @@ tariffa
 1511.9091
 1512.2110
 
-Aliquota di Voce di
-dazio per tariffa
-100 kg
-lordi
-(CHF)
-[1]
+60
 
 7.00
-24.30
+23.95 *
 2.70
-9.70
+8.70 *
 2.70
 0.00
 3.70
@@ -8715,15 +8649,8 @@ lordi
 1512.1110
 1512.2910
 
-Aliquota di Voce di
-dazio per tariffa
-100 kg
-lordi
-(CHF)
-[1]
-
 26.95
-21.00
+20.00 *
 0.00
 0.00
 3.70
@@ -8829,13 +8756,6 @@ lordi
 1511.1010
 1512.1911
 1513.1110
-
-Aliquota di Voce di
-dazio per tariffa
-100 kg
-lordi
-(CHF)
-[1]
 
 15.00
 21.00
@@ -8945,13 +8865,6 @@ lordi
 1512.1991
 1513.1911
 
-Aliquota di
-dazio per
-100 kg
-lordi
-(CHF)
-[1]
-
 0.70
 2.70
 10.70
@@ -9006,12 +8919,31 @@ lordi
 0.00
 0.00
 
-61
-
 916.01
 
-Voce di
-tariffa
+O sulle importazioni agricole
+
+Voce di tariffa Aliquota di Voce di tariffa Aliquota di Voce di tariffa Aliquota di Voce di tariffa Aliquota di
+dazio per
+dazio per
+dazio per
+dazio per
+100 kg
+100 kg
+100 kg
+100 kg
+lordi
+lordi
+lordi
+lordi
+(CHF)
+(CHF)
+(CHF)
+(CHF)
+[1]
+[1]
+[1]
+[1]
 
 1513.1991
 1514.1110
@@ -9033,15 +8965,6 @@ tariffa
 2309.9041
 3505.1010
 3823.1210
-
-Produzione agricola
-
-Aliquota di Voce di
-dazio per tariffa
-100 kg
-lordi
-(CHF)
-[1]
 
 0.00
 0.00
@@ -9085,13 +9008,6 @@ lordi
 3505.2010
 3823.1910
 
-Aliquota di Voce di
-dazio per tariffa
-100 kg
-lordi
-(CHF)
-[1]
-
 0.00
 0.00
 0.00
@@ -9133,13 +9049,6 @@ lordi
 2309.9082
 3809.1010
 
-Aliquota di Voce di
-dazio per tariffa
-100 kg
-lordi
-(CHF)
-[1]
-
 0.00
 0.00
 0.00
@@ -9152,12 +9061,12 @@ lordi
 0.00
 6.00
 0.00
-0.00
+2.00 *
 0.00
 0.00
 2.70
 3.00
-7.15 *
+6.95 *
 17.70
 
 1513.2991
@@ -9180,13 +9089,6 @@ lordi
 2309.9089
 3823.1110
 
-Aliquota di
-dazio per
-100 kg
-lordi
-(CHF)
-[1]
-
 0.00
 0.00
 0.00
@@ -9203,18 +9105,18 @@ lordi
 0.00
 4.00
 0.00
-7.15 *
-7.15 *
+6.95 *
+6.95 *
 0.00
 
 [1] Le aliquote di dazio possono divergere dalla tariffa generale. Le nuove aliquote di dazio
 sono contrassegnate con «*».
 
-62
+61
 
 916.01
 
-O sulle importazioni agricole
+Produzione agricola
 
 Allegato 340
 (art. 10)
@@ -9253,7 +9155,7 @@ Prodotto
 
 02
 
-Animali della specie bovina
+Volume del contingente doganale (capi)
 
 1200
 
@@ -9263,26 +9165,29 @@ Animali della specie suina
 
 100
 
+[1]
+
 04
-04.1
-04.2
 
 Contingente doganale n. 04 ripartito come segue:
-Animali della specie ovina
-Animali della specie caprina
 
-500
-100
+04.1
+
+Animali della specie ovina
+
+04.2
+
+Animali della specie caprina
 
 12
 
 Sperma di toro (dosi/unità di applicazione)
 
-[1]
-
 Volume del contingente doganale (capi)
 [1]
 
+500
+100
 800 000
 
 [1] In grassetto le indicazioni che divergono dalla tariffa generale.
@@ -9291,16 +9196,16 @@ Volume del contingente doganale (capi)
 
 41
 
-Aggiornato dai n. I delle O del 23 mag. 2012 (RU 2012 3437), del 20 mag. 2015
-(RU 2015 1759), dai n. I delle O dell’UFAG del 7 dic. 2015 (RU 2015 5199) e del
-15 gen. 2016, in vigore dal 1° feb. 2016 (RU 2016 353)
-con effetto dal 1° lug. 2012
+62
 
-63
+Aggiornato dai n. I delle O del 23 mag. 2012 (RU 2012 3437), del 20 mag. 2015
+(RU 2015 1759), dal n. I dell’O dell’UFAG del 10 feb. 2016, in vigore dal 1° mar. 2016
+(RU 2016 529).
+Con effetto dal 1° lug. 2012.
+
+O sulle importazioni agricole
 
 916.01
-
-Produzione agricola
 
 3. Disciplinamento del mercato: animali da macello, carni di animali
 delle specie bovina, equina, ovina, caprina e suina nonché pollame
@@ -9375,8 +9280,6 @@ Prosciutto in scatola e cotto
 
 06.2
 
-64
-
 Volume del contingente doganale
 (tonnellate)
 [1]
@@ -9406,9 +9309,11 @@ Volume del contingente doganale
 
 71
 
+63
+
 916.01
 
-O sulle importazioni agricole
+Produzione agricola
 
 Contingente dogana- Prodotto
 le n.
@@ -9420,8 +9325,8 @@ le n.
 
 Insaccati compresi coppa, prosciutto in vesciche e noce
 di prosciutto
-Compreso nel contingente doganale preferenziale n. 301
-di 3715 t nette secondo l’ordinanza del 18 giugno 2008 sul
+Compreso nel contingente doganale preferenziale n. 301 di
+3715 t nette secondo l’ordinanza del 18 giugno 2008 sul
 libero scambio 1
 Altra carne prodotta prevalentemente sulla base di
 foraggio concentrato:
@@ -9497,6 +9402,8 @@ Volume del contingente doganale
 [3]
 (tonnellate)
 
+64
+
 300
 200
 100
@@ -9504,11 +9411,7 @@ Volume del contingente doganale
 [4]
 [5]
 
-65
-
-916.01
-
-Produzione agricola
+O sulle importazioni agricole
 
 Contingente
 doganale n.
@@ -9522,6 +9425,8 @@ Prodotto
 08
 
 Caseina
+
+916.01
 
 Volume del contingente doganale
 (tonnellate)
@@ -9590,11 +9495,11 @@ zone franche secondo il regolamento del 22 dic. 1933 concernente le importazioni
 Svizzera dei prodotti delle zone franche (RS 0.631.256.934.953) non vengono computate sul contingente da ripartire.
 [2] È possibile superare la quantità prevista dal contingente doganale.
 
-66
-
-O sulle importazioni agricole
+65
 
 916.01
+
+Produzione agricola
 
 6. Disciplinamento del mercato: fiori recisi
 Contingente
@@ -9630,18 +9535,21 @@ Prodotto
 Patate, patate da semina comprese e prodotti a base
 di patate, di cui:
 Patate, patate da semina comprese
-Aumento temporaneo del contingente doganale [2]
-per le patate destinate alla valorizzazione
-Aumento temporaneo del contingente doganale [3]
-per le patate da tavola
-Aumento temporaneo del contingente doganale per le
-patate da semina [4]
+Aumento temporaneo del contingente doganale per
+le patate destinate alla valorizzazione [2]
+Aumento temporaneo del contingente doganale per
+le patate destinate alla valorizzazione [3]
+Aumento temporaneo del contingente doganale per
+le patate da tavola [4]
+Aumento temporaneo del contingente doganale per
+le patate da semina [5]
 Prodotti a base di patate
 
 14.1
 14.1.1
 14.1.2
 14.1.3
+14.1.4
 14.2
 
 Volume del
@@ -9652,23 +9560,24 @@ contingente doganale
 22 250
 18 250
 20 000
+10 000
 15 000
 3 500
 4 000
 
-[1] In grassetto le indicazioni che divergono dalla tariffa generale. Le importazioni
-dalle zone franche secondo il regolamento del 22 dic. 1933 concernente
-le importazioni in Svizzera dei prodotti delle zone franche (RS 0.631.256.934.953)
-non vengono computate sul contingente da ripartire.
-[2] applicabile dal 1° gennaio 2016 al 30 giugno 2016
-[3] applicabile dal 1° febbraio 2016 al 15 giugno 2016
-[4] 15 giugno 2016 valido dal 1° febbraio 2016
+[1] In grassetto le indicazioni che divergono dalla tariffa generale. Le importazioni dalle
+zone franche secondo il regolamento del 22 dicembre 1933 concernente le importazioni in Svizzera dei prodotti delle zone franche (RS 0.631.256.934.953) non vengono
+computate sul contingente da ripartire.
+[2] applicabile dal 1° gennaio 2016 al 30 giugno 2016.
+[3] applicabile dal 1° marzo 2016 al 30 giugno 2016.
+[4] applicabile dal 1° febbraio 2016 al 15 giugno 2016.
+[5] valido dal 1° febbraio 2016.
 
-67
+66
+
+O sulle importazioni agricole
 
 916.01
-
-Produzione agricola
 
 8. Disciplinamento del mercato: ortaggi o legumi freschi
 Contingente
@@ -9687,7 +9596,7 @@ Volume del contingente doganale
 166 076
 [2]
 
-[1] In grassetto le indicazioni che divergono dalla tariffa generale. Le importazioni dalle
+[1]In grassetto le indicazioni che divergono dalla tariffa generale. Le importazioni dalle
 zone franche secondo il regolamento del 22 dic. 1933 concernente le importazioni in
 Svizzera dei prodotti delle zone franche (RS 0.631.256.934.953) non vengono computate sul contingente da ripartire.
 [2] È possibile superare la quantità prevista dal contingente doganale.
@@ -9737,17 +9646,17 @@ Volume del contingente doganale
 13 360
 [2] [3]
 
-[1]In grassetto le indicazioni che divergono dalla tariffa generale. Le importazioni dalle
+[1] In grassetto le indicazioni che divergono dalla tariffa generale. Le importazioni dalle
 zone franche secondo il regolamento del 22 dic. 1933 concernente le importazioni in
 Svizzera dei prodotti delle zone franche (RS 0.631.256.934.953) non vengono computate sul contingente da ripartire.
 [2] È possibile superare la quantità prevista dal contingente doganale.
 [3] Esclusi i prodotti destinati alla trasformazione industriale.
 
-68
+67
 
 916.01
 
-O sulle importazioni agricole
+Produzione agricola
 
 11. Disciplinamento del mercato: frutta da sidro e prodotti di frutta
 Contingente
@@ -9826,11 +9735,11 @@ zone franche secondo il regolamento del 22 dic. 1933 concernente le importazioni
 Svizzera dei prodotti delle zone franche (RS 0.631.256.934.953) non vengono computate sul contingente da ripartire.
 [2] È possibile superare la quantità prevista dal contingente doganale.
 
-69
+68
 
 916.01
 
-Produzione agricola
+O sulle importazioni agricole
 
 13. Disciplinamento del mercato: vino, succo d’uva e mosto
 Contingente
@@ -9859,11 +9768,11 @@ zone franche secondo il regolamento del 22 dic. 1933 concernente le importazioni
 Svizzera dei prodotti delle zone franche (RS 0.631.256.934.953) non vengono computate sul contingente da ripartire.
 [2] È possibile superare la quantità prevista dal contingente doganale.
 
-70
+69
 
 916.01
 
-O sulle importazioni agricole
+Produzione agricola
 
 Allegato 442
 (art. 31 cpv. 2)
@@ -9886,26 +9795,25 @@ contingente
 
 42
 
+70
+
 Nuovo testo giusta il n. I dell’O dell’UFAG del 28 ott. 2015, in vigore dal 1° gen. 2016
 (RU 2015 4547).
+
+O sulle importazioni agricole
+
+916.01
+Allegato 543
+
+43
+
+Abrogato dall’all. all’O del 2 apr. 2014, con effetto dal 1° lug. 2014 (RU 2014 979).
 
 71
 
 916.01
 
 Produzione agricola
-
-Allegato 543
-
-43
-
-72
-
-Abrogato dall’all. all’O del 2 apr. 2014, con effetto dal 1° lug. 2014 (RU 2014 979).
-
-916.01
-
-O sulle importazioni agricole
 
 Allegato 6
 (art. 50)
@@ -9927,6 +9835,8 @@ Carni e frattaglie come pure insaccati e prodotti simili, comprese carne
 secca, conserve di carne ecc.
 h. Vino bianco e rosso, nonché succo d’uva
 
+72
+
 Tassa per lotto di
 merci soggetto a
 imposizione (CHF)
@@ -9941,12 +9851,9 @@ imposizione (CHF)
 5.–
 3.–
 
-73
+O sulle importazioni agricole
 
 916.01
-
-Produzione agricola
-
 Allegato 7
 (art. 53)
 
@@ -9956,6 +9863,12 @@ Le seguenti ordinanze sono modificate come segue:
 
 44
 
+Le mod. possono essere consultate alla RU 2011 5325.
+
+73
+
+916.01
+
 74
 
-Le mod. possono essere consultate alla RU 2011 5325.
+Produzione agricola
