@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.211"
 title: "Verordnung über die Organisation und die Aufgaben der Staatskanzlei"
 lang: "fr"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/127751/fr"
+version: "2016-03-01"
+source: "https://www.lexfind.ch/tolv/127757/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22778"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Ordonnance
 sur l'organisation et les tâches de la Chancellerie d'Etat (Ordonnance
 d'organisation CHA, OO CHA)
-du 18.10.1995 (état au 01.01.2015)
+du 18.10.1995 (état au 01.03.2016)
 
 Le Conseil-exécutif du canton de Berne,
 vu les articles 21, 25, 34 et 50, lettre b de la loi du 20 juin 1995 sur
@@ -49,8 +49,8 @@ elle coordonne la collaboration entre l'administration cantonale et la
 Députation, le Conseil du Jura bernois (CJB) et le Conseil des affaires
 francophones du district bilingue de Bienne (CAF);
 elle traite les questions touchant aux relations extérieures du canton et à
-l'intégration européenne, pour autant que d'autres Directions ne soient pas
-compétentes;
+l'intégration européenne, pour autant que d'autres Directions ne soient
+pas compétentes;
 elle assure l’information du public et du personnel de l’administration
 cantonale;
 elle planifie et coordonne les affaires interdirectionnelles, pour autant que
@@ -64,9 +64,9 @@ Ancienne lettre e
 95-83
 2)
 
-2
-
 152.211
+
+2
 
 h
 
@@ -90,9 +90,9 @@ règlement du Grand Conseil du 4 juin 2013 (RGC) 5).
 
 2 Structure
 Art. 2
-Secrétariat général, offices et Service du personnel *
+Secrétariat d’état-major, offices et Service du personnel *
 1
-La Chancellerie d’Etat comprend le Secrétariat général (SG CHA) et les
+La Chancellerie d’Etat comprend le Secrétariat d’état-major (SEM) et les
 offices suivants figurant en annexe: *
 a * l'Office des ressources et des droits politiques (ORDP),
 b
@@ -108,8 +108,8 @@ Le Service du personnel est directement subordonné au chancelier ou à la
 chancelière. *
 3
 
-Le Secrétariat général et les offices se subdivisent au besoin en autres unités
-administratives. *
+Le Secrétariat d’état-major et les offices se subdivisent au besoin en autres
+unités administratives. *
 Art. 3 *
 
 1)
@@ -137,9 +137,9 @@ La Fondation des Archives de l'ancien Evêché de Bâle déploie ses activités
 dans les domaines relevant de la Chancellerie d'Etat.
 2
 
-La Chancellerie d'Etat représente le canton envers cette fondation dans toutes
-les affaires. Elle veille à informer régulièrement le Conseil-exécutif de toutes les
-questions essentielles et présente les propositions nécessaires.
+La Chancellerie d'Etat représente le canton envers cette fondation dans
+toutes les affaires. Elle veille à informer régulièrement le Conseil-exécutif de
+toutes les questions essentielles et présente les propositions nécessaires.
 Art. 5 *
 
 Commissions
@@ -182,24 +182,25 @@ Art. 7
 Chancelier ou chancelière
 1. Fonctions de direction
 1
-Le chancelier ou la chancelière dirige la Chancellerie d’Etat et prend toutes les
-décisions du ressort de celle-ci pour autant que la compétence de décision n’ait
-pas été déléguée au Secrétariat général, à un office ou à une autre unité
-administrative par la législation ou le règlement de la Chancellerie d’Etat. *
-
-4
+Le chancelier ou la chancelière dirige la Chancellerie d’Etat et prend toutes
+les décisions du ressort de celle-ci pour autant que la compétence de décision
+n’ait pas été déléguée au Secrétariat d’état-major, à un office ou à une autre
+unité administrative par la législation ou le règlement de la Chancellerie
+d’Etat. *
 
 152.211
+
+4
 
 2
 
 Il ou elle édicte le règlement de la Chancellerie d’Etat et règle les détails de
 l’organisation de celle-ci, en particulier
-a * la structure du Secrétariat général et des offices,
+a * la structure du Secrétariat d’état-major et des offices,
 b * l’attribution des tâches aux unités administratives,
 c * les pouvoirs de représentation et le droit de signature,
 d * la suppléance,
-e * la collaboration entre le Secrétariat général et les offices,
+e * la collaboration entre le Secrétariat d’état-major et les offices,
 f * la communication interne et externe.
 g* …
 3
@@ -234,13 +235,14 @@ seconde le Conseil-exécutif et le président ou la présidente du
 gouvernement dans l'accomplissement de leurs tâches;
 conseille le Conseil-exécutif pour la planification générale au niveau
 gouvernemental;
-prépare le programme gouvernemental de législature et fournit au Conseilexécutif un rapport sur la mise en uvre dudit programme;
+prépare le programme gouvernemental de législature et fournit au
+Conseil-exécutif un rapport sur la mise en uvre dudit programme;
 assure la coordination des affaires devant être soumises au Conseilexécutif;
 seconde la présidence du Grand Conseil et celle du Conseil-exécutif dans
 la coordination de leurs activités;
 …
-assure la liaison entre le Conseil-exécutif et l'administration d'une part et le
-Grand Conseil d'autre part;
+assure la liaison entre le Conseil-exécutif et l'administration d'une part et
+le Grand Conseil d'autre part;
 …
 …
 préside la Conférence des secrétaires généraux et la Conférence
@@ -265,28 +267,18 @@ Les deux vice-chanceliers ou vice-chancelières suppléent le chancelier ou la
 chancelière.
 2
 
-Ils conseillent et secondent le
+Ils conseillent et secondent le chancelier ou la chancelière dans
 l’accomplissement de ses tâches. *
 3
-
-chancelier
-
-ou
-
-la
-
-chancelière
-
-dans
 
 Ils dirigent chacun ou chacune un office de la Chancellerie d'Etat. 1)
 
 Art. 10
 
-Secrétaire général ou secrétaire générale, chefs ou cheffes
+Chef ou cheffe du Secrétariat d’état-major, chefs ou cheffes
 d’office *
 1
-Le secrétaire général ou la secrétaire générale et les chefs ou cheffes d’office
+Le chef ou la cheffe du Secrétariat d’état-major et les chefs ou cheffes d’office
 veillent à l’accomplissement des tâches attribuées à leur unité administrative.
 Ils collaborent dans la mesure requise avec les autres unités administratives de
 la Chancellerie d’Etat et de l’administration ainsi qu’avec les services externes
@@ -302,19 +294,19 @@ complète dans la mesure requise celui de la Chancellerie d'Etat.
 Les présentes dispositions s’appliquent par analogie aux chefs et cheffes des
 autres unités administratives. *
 
-4 Tâches du Secrétariat général et des offices *
-Art. 10a * Secrétariat général (SG CHA) *
+4 Tâches du Secrétariat d’état-major et des offices *
+Art. 10a * Secrétariat d’état-major (SEM) *
 1
-Le Secrétariat général *
-a
+Le Secrétariat d’état-major *
+a*
 b
 c
 d*
 
 1)
 
-conseille et seconde le chancelier ou la chancelière dans
-l’accomplissement de ses tâches;
+seconde le chancelier ou la chancelière dans l'examen juridique des
+affaires du gouvernement;
 seconde le chancelier ou la chancelière dans le domaine de la
 planification politique générale;
 coordonne les rapports entre l’administration cantonale, le Conseilexécutif, le Grand Conseil et les organes de celui-ci;
@@ -324,35 +316,33 @@ domaines importants;
 
 Ancien alinéa 2
 
-6
-
 152.211
-
 e*
-f
-
-assure la préparation et le suivi des séances du Conseil-exécutif;
-examine toutes les propositions, toutes les affaires et tous les projets que
-les offices soumettent au chancelier ou à la chancelière, dans la mesure
-où le règlement n’en dispose pas autrement;1)
-coordonne le travail des offices et fixe les compétences pour toutes les
-affaires qui concernent plusieurs offices;2)
-traite toutes les affaires qui n’entrent pas dans la compétence exclusive
-des offices ou les attribue à un office;3)
-veille conjointement avec les offices compétents à ce que toutes les
-questions d’importance fondamentale pour la Chancellerie d’Etat soient
-traitées;4)
-veille, en collaboration avec les offices, à ce que les réponses aux
-interventions parlementaires soient préparées dans les délais et contrôle
-l’exécution des motions et des postulats adoptés par le Grand Conseil; 5)
-traite, en collaboration avec les offices, les procédures de corapport et de
-consultation.6)
-
-g
-h
+f*
+g*
+h*
 i
 k
-l
+l*
+
+6
+
+assure la préparation et le suivi des séances du Conseil-exécutif;
+…
+coordonne le travail des offices et fixe, après en avoir référé au chancelier
+ou à la chancelière, les compétences pour toutes les affaires qui
+concernent plusieurs offices;1)
+traite toutes les affaires qui n’entrent pas dans la compétence exclusive
+des offices ou les attribue, après en avoir référé au chancelier ou à la
+chancelière, à un office;2)
+veille conjointement avec les offices compétents à ce que toutes les
+questions d’importance fondamentale pour la Chancellerie d’Etat soient
+traitées;3)
+veille, en collaboration avec les offices, à ce que les réponses aux
+interventions parlementaires soient préparées dans les délais et contrôle
+l’exécution des motions et des postulats adoptés par le Grand Conseil; 4)
+traite, en collaboration avec les offices, les procédures de corapport et de
+consultation.5)
 
 Art. 11 *
 Office des ressources et des droits politiques (ORDP) *
@@ -367,13 +357,12 @@ f
 g
 h
 i*
-
+k*
 1)
 2)
 3)
 4)
 5)
-6)
 
 assure le déroulement des élections et des votations;
 participe à la préparation et au déroulement des sessions;
@@ -389,8 +378,9 @@ seconde les offices;
 gère l’achat de tous les imprimés cantonaux dans le respect des principes
 de l’économie, de la rentabilité et de la protection de l’environnement,
 veille à leur production et à leur expédition et contrôle la qualité;
+édicte des directives pour l’administration cantonale sur l’achat des
+imprimés et du papier;
 
-Les anciennes lettres d à i deviennent les lettres f à l
 Les anciennes lettres d à i deviennent les lettres f à l
 Les anciennes lettres d à i deviennent les lettres f à l
 Les anciennes lettres d à i deviennent les lettres f à l
@@ -401,10 +391,6 @@ Les anciennes lettres d à i deviennent les lettres f à l
 
 152.211
 
-k*
-
-édicte des directives pour l’administration cantonale sur l’achat des
-imprimés et du papier;
 l * gère la vente de certains imprimés cantonaux;
 m * assure la mise en application des règles de présentation et de l’image
 graphique des imprimés cantonaux;
@@ -431,13 +417,13 @@ c
 assure le service de la Délégation du Conseil-exécutif pour les affaires
 jurassiennes;
 d * assure le secrétariat de langue française de la Chancellerie d’Etat;
-e * coordonne l’interprétation simultanée pour les séances plénières du Grand
-Conseil;
+e * coordonne l’interprétation simultanée pour les séances plénières du
+Grand Conseil;
 f
 seconde le secrétariat de la Députation;
 g
-contrôle les textes édictés par le Grand Conseil et le Conseil-exécutif dans
-l’optique de la concordance des textes allemands et français et de la
+contrôle les textes édictés par le Grand Conseil et le Conseil-exécutif
+dans l’optique de la concordance des textes allemands et français et de la
 correction linguistique ainsi que les autres textes traduits dans les
 Directions, par sondage ou sur demande;
 h
@@ -451,19 +437,19 @@ l * est responsable du Service de législation, des affaires jurassiennes et du
 bilinguisme, à l’inclusion de la publication de la législation;
 m * prépare la législation de la Chancellerie d’Etat pour autant que cette
 activité ne relève pas du domaine d’un autre office;
+n * traite les questions juridiques et fournit des renseignements juridiques
+ressortissant aux domaines d’activité de la Chancellerie d’Etat;
 1)
 
 RSB 102.1
 
-8
-
 152.211
 
-n*
+8
 
-traite les questions juridiques et fournit des renseignements juridiques
-ressortissant aux domaines d’activité de la Chancellerie d’Etat;
-o * instruit les recours à l’intention du Conseil-exécutif et du chancelier ou de
+o*
+
+instruit les recours à l’intention du Conseil-exécutif et du chancelier ou de
 la chancelière;
 p * tient le secrétariat de la Commission de rédaction.
 2
@@ -509,23 +495,22 @@ concerne la présentation, l’architecture et le contenu des sites web de
 manière à ce qu’ils soient conformes à l’Image graphique du canton et
 édicte les instructions techniques nécessaires pour l’administration
 cantonale;
+o * conseille et soutient les Directions dans la mise en oeuvre de la Charte
+graphique du canton de Berne (identité visuelle);
 
 9
 
 152.211
 
-o*
+p*
 
-conseille et soutient les Directions dans la mise en oeuvre de la Charte
-graphique du canton de Berne (identité visuelle);
-définit l’identité visuelle à respecter à l’intérieur de la Chancellerie d’Etat et
-vérifie sa mise en œuvre;
+définit l’identité visuelle à respecter à l’intérieur de la Chancellerie d’Etat
+et vérifie sa mise en œuvre;
 traite les questions touchant aux relations extérieures du canton et
 coordonne la représentation des intérêts du canton de Berne auprès de la
 Confédération, des autres cantons et des organes intercantonaux, des
 pays voisins, de l’Union européenne et de la Berne internationale.
 
-p*
 q*
 
 Art. 14 *
@@ -554,16 +539,17 @@ c*
 d
 e*
 f
+g
 
 1)
 2)
 
 il développe des mesures et des projets destinés à l’instauration de
 l’égalité de fait entre les femmes et les hommes dans le canton de Berne;
-il agit pour l’inclusion de la perspective de l’égalité dans tous les domaines
-politiques de l’administration et soutient les services compétents dans la
-préparation et la mise en œuvre de mesures, projets et textes législatifs
-déterminants en matière d’égalité;
+il agit pour l’inclusion de la perspective de l’égalité dans tous les
+domaines politiques de l’administration et soutient les services
+compétents dans la préparation et la mise en œuvre de mesures, projets
+et textes législatifs déterminants en matière d’égalité;
 il peut contrôler la conformité des actes législatifs cantonaux et des
 mesures arrêtées par le canton avec l'article 8, alinéas 2 et 3 de la
 Constitution fédérale1) et avec l’article 10, alinéas 2 et 3 de la Constitution
@@ -574,19 +560,18 @@ l'égalité de fait entre hommes et femmes;
 …
 il peut rédiger et faire rédiger des expertises sur les questions touchant à
 l'égalité des sexes;
+il collabore avec les organisations et institutions qui s'occupent de
+questions concernant l'égalité des sexes;
 
 RS 101
 RSB 101.1
 
-10
-
 152.211
 
-g
+10
 
-il collabore avec les organisations et institutions qui s'occupent de
-questions concernant l'égalité des sexes;
 h
+
 il conseille les autorités, les organisations, les entreprises et les
 particuliers sur les questions touchant à l'égalité des sexes et leur soumet
 des recommandations ou des propositions de médiation;
@@ -606,12 +591,12 @@ a
 
 peut, dans le cadre de sa mission, requérir l'aide de tous les services de
 l'administration cantonale;
-b * est informé par les Directions, dès qu'elles les planifient, sur les affaires du
-Conseil-exécutif touchant à l'égalité des sexes, et peut demander à
+b * est informé par les Directions, dès qu'elles les planifient, sur les affaires
+du Conseil-exécutif touchant à l'égalité des sexes, et peut demander à
 participer plus amplement à la préparation desdites affaires;
 c
-participe de manière autonome à la procédure de corapport sur les affaires
-touchant à l'égalité des sexes;
+participe de manière autonome à la procédure de corapport sur les
+affaires touchant à l'égalité des sexes;
 d
 peut, sur mandat du Conseil-exécutif, consulter les dossiers internes de
 l'administration, lorsque des questions de principe concernent le statut de
@@ -640,21 +625,21 @@ Art. 18
 1
 La Chancellerie d'Etat dispose des postes de cadre suivants: *
 a
+b*
+c*
 
 deux vice-chanceliers ou vice-chancelières,
+le chef ou la cheffe du Secrétariat d’état-major,
+trois chefs ou cheffes d’office,
 
 11
 
 152.211
 
-b*
-c*
 d*
 e*
 f*
 
-le secrétaire général ou la secrétaire générale
-trois chefs ou cheffes d’office,
 …
 un délégué ou une déléguée aux relations extérieures,
 un chef ou une cheffe du Service de législation, des affaires jurassiennes
@@ -703,9 +688,9 @@ RSB 107.1
 RSB 107.111
 Abrogée par O du 4. 11. 2009 sur l'archivage (OArch); RSB 108.111
 
-12
-
 152.211
+
+12
 
 T1 Dispositions transitoires de la modification du 19.02.2014 *
 Art. T1-1 *
@@ -951,7 +936,7 @@ abrogé
 14-28
 14-28
 
-14
+152.211
 Décision
 19.02.2014
 19.02.2014
@@ -998,7 +983,7 @@ Décision
 19.02.2014
 19.02.2014
 
-152.211
+14
 Entrée en
 vigueur
 01.03.2014
@@ -1200,6 +1185,24 @@ Décision
 19.02.2014
 19.02.2014
 05.11.2014
+20.01.2016
+20.01.2016
+20.01.2016
+20.01.2016
+20.01.2016
+20.01.2016
+20.01.2016
+20.01.2016
+20.01.2016
+20.01.2016
+20.01.2016
+20.01.2016
+20.01.2016
+20.01.2016
+20.01.2016
+20.01.2016
+20.01.2016
+20.01.2016
 
 152.211
 Entrée en
@@ -1215,6 +1218,24 @@ vigueur
 01.03.2014
 01.06.2014
 01.01.2015
+01.03.2016
+01.03.2016
+01.03.2016
+01.03.2016
+01.03.2016
+01.03.2016
+01.03.2016
+01.03.2016
+01.03.2016
+01.03.2016
+01.03.2016
+01.03.2016
+01.03.2016
+01.03.2016
+01.03.2016
+01.03.2016
+01.03.2016
+01.03.2016
 
 Elément
 
@@ -1233,6 +1254,24 @@ Titre T1
 Art. T1-1
 Annexe 1
 Art. 1 al. 2, l
+Art. 2
+Art. 2 al. 1
+Art. 2 al. 3
+Art. 7 al. 1
+Art. 7 al. 2, a
+Art. 7 al. 2, e
+Art. 10
+Art. 10 al. 1
+Titre 4
+Art. 10a
+Art. 10a al. 1
+Art. 10a al. 1, a
+Art. 10a al. 1, f
+Art. 10a al. 1, g
+Art. 10a al. 1, h
+Art. 10a al. 1, l
+Art. 18 al. 1, b
+Annexe 1
 
 introduit
 modifié
@@ -1245,6 +1284,24 @@ introduit
 introduit
 Contenu modifié
 modifié
+titre modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+titre modifié
+modifié
+modifié
+titre modifié
+modifié
+modifié
+abrogé
+modifié
+modifié
+modifié
+modifié
+Contenu modifié
 
 14-28
 14-28
@@ -1257,10 +1314,28 @@ modifié
 14-28
 14-28
 14-109
-
-16
+16-007
+16-007
+16-007
+16-007
+16-007
+16-007
+16-007
+16-007
+16-007
+16-007
+16-007
+16-007
+16-007
+16-007
+16-007
+16-007
+16-007
+16-007
 
 152.211
+
+16
 
 Tableau des modifications par disposition
 Elément
@@ -1275,21 +1350,27 @@ Art. 1 al. 2, g
 Art. 1 al. 2, l
 Art. 1 al. 2, m
 Art. 2
+Art. 2
+Art. 2 al. 1
 Art. 2 al. 1
 Art. 2 al. 1, a
 Art. 2 al. 1, c
 Art. 2 al. 1, f
 Art. 2 al. 2
 Art. 2 al. 3
+Art. 2 al. 3
 Art. 3
 Art. 5
 Art. 6 al. 1
 Art. 6 al. 2
 Art. 7 al. 1
+Art. 7 al. 1
+Art. 7 al. 2, a
 Art. 7 al. 2, a
 Art. 7 al. 2, b
 Art. 7 al. 2, c
 Art. 7 al. 2, d
+Art. 7 al. 2, e
 Art. 7 al. 2, e
 Art. 7 al. 2, f
 Art. 7 al. 2, g
@@ -1301,13 +1382,7 @@ Art. 8 al. 1, k
 Art. 8 al. 1, n
 Art. 9 al. 2
 Art. 10
-Art. 10 al. 1
-Art. 10 al. 1
-Art. 10 al. 1
-Art. 10 al. 3
-Titre 4
-Art. 10a
-Art. 10a
+Art. 10
 
 18.10.1995
 19.02.2014
@@ -1317,22 +1392,28 @@ Art. 10a
 05.11.2014
 19.02.2014
 19.02.2014
+20.01.2016
 19.02.2014
+20.01.2016
 19.02.2014
 02.07.2008
 19.02.2014
 19.02.2014
 19.02.2014
+20.01.2016
 19.02.2014
 19.02.2014
 19.02.2014
 19.02.2014
 19.02.2014
+20.01.2016
 12.05.2010
+20.01.2016
 19.02.2014
 19.02.2014
 19.02.2014
 19.02.2014
+20.01.2016
 19.02.2014
 19.02.2014
 19.02.2014
@@ -1343,13 +1424,7 @@ Art. 10a
 19.02.2014
 15.11.2006
 19.02.2014
-15.11.2006
-12.05.2010
-19.02.2014
-19.02.2014
-12.05.2010
-15.11.2006
-12.05.2010
+20.01.2016
 
 Entrée en
 vigueur
@@ -1361,22 +1436,28 @@ vigueur
 01.01.2015
 01.06.2014
 01.03.2014
+01.03.2016
 01.03.2014
+01.03.2016
 01.03.2014
 01.08.2008
 01.03.2014
 01.03.2014
 01.03.2014
+01.03.2016
 01.06.2014
 01.06.2014
 01.06.2014
 01.06.2014
 01.03.2014
+01.03.2016
 01.08.2010
+01.03.2016
 01.03.2014
 01.03.2014
 01.03.2014
 01.03.2014
+01.03.2016
 01.03.2014
 01.03.2014
 01.03.2014
@@ -1387,13 +1468,7 @@ vigueur
 01.06.2014
 01.01.2007
 01.03.2014
-01.01.2007
-01.08.2010
-01.03.2014
-01.03.2014
-01.08.2010
-01.01.2007
-01.08.2010
+01.03.2016
 
 Modification
 
@@ -1407,13 +1482,19 @@ modifié
 modifié
 introduit
 titre modifié
+titre modifié
+modifié
 modifié
 modifié
 modifié
 abrogé
 modifié
 introduit
+modifié
 abrogé
+modifié
+modifié
+modifié
 modifié
 modifié
 modifié
@@ -1433,12 +1514,6 @@ abrogé
 introduit
 modifié
 titre modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-introduit
 titre modifié
 
 95-83
@@ -1449,22 +1524,28 @@ titre modifié
 14-109
 14-28
 14-28
+16-007
 14-28
+16-007
 14-28
 08-73
 14-28
 14-28
 14-28
+16-007
 14-28
 14-28
 14-28
 14-28
 14-28
+16-007
 10-41
+16-007
 14-28
 14-28
 14-28
 14-28
+16-007
 14-28
 14-28
 14-28
@@ -1475,13 +1556,7 @@ titre modifié
 14-28
 07-10
 14-28
-07-10
-10-41
-14-28
-14-28
-10-41
-07-10
-10-41
+16-007
 
 17
 
@@ -1491,9 +1566,25 @@ Elément
 
 Décision
 
+Art. 10 al. 1
+Art. 10 al. 1
+Art. 10 al. 1
+Art. 10 al. 1
+Art. 10 al. 3
+Titre 4
+Titre 4
+Art. 10a
+Art. 10a
+Art. 10a
 Art. 10a al. 1
+Art. 10a al. 1
+Art. 10a al. 1, a
 Art. 10a al. 1, d
 Art. 10a al. 1, e
+Art. 10a al. 1, f
+Art. 10a al. 1, g
+Art. 10a al. 1, h
+Art. 10a al. 1, l
 Art. 11
 Art. 11
 Art. 11 al. 1
@@ -1519,6 +1610,201 @@ Art. 12 al. 2
 Art. 13
 Art. 13 al. 1
 Art. 13 al. 1, g
+
+15.11.2006
+12.05.2010
+19.02.2014
+20.01.2016
+19.02.2014
+12.05.2010
+20.01.2016
+15.11.2006
+12.05.2010
+20.01.2016
+12.05.2010
+20.01.2016
+20.01.2016
+19.02.2014
+19.02.2014
+20.01.2016
+20.01.2016
+20.01.2016
+20.01.2016
+15.11.2006
+19.02.2014
+19.02.2014
+19.02.2014
+19.02.2014
+19.02.2014
+12.05.2010
+12.05.2010
+19.02.2014
+19.02.2014
+19.02.2014
+19.02.2014
+19.02.2014
+15.11.2006
+19.02.2014
+19.02.2014
+19.02.2014
+19.02.2014
+19.02.2014
+19.02.2014
+19.02.2014
+19.02.2014
+02.07.2008
+02.07.2008
+03.11.2004
+
+Entrée en
+vigueur
+01.01.2007
+01.08.2010
+01.03.2014
+01.03.2016
+01.03.2014
+01.08.2010
+01.03.2016
+01.01.2007
+01.08.2010
+01.03.2016
+01.08.2010
+01.03.2016
+01.03.2016
+01.03.2014
+01.03.2014
+01.03.2016
+01.03.2016
+01.03.2016
+01.03.2016
+01.01.2007
+01.03.2014
+01.03.2014
+01.03.2014
+01.03.2014
+01.03.2014
+01.08.2010
+01.08.2010
+01.03.2014
+01.03.2014
+01.03.2014
+01.03.2014
+01.03.2014
+01.01.2007
+01.06.2014
+01.06.2014
+01.03.2014
+01.03.2014
+01.03.2014
+01.03.2014
+01.03.2014
+01.03.2014
+01.08.2008
+01.08.2008
+01.01.2005
+
+Modification
+
+Référence ROB
+
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+titre modifié
+titre modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+abrogé
+modifié
+modifié
+modifié
+modifié
+titre modifié
+modifié
+modifié
+modifié
+abrogé
+modifié
+modifié
+modifié
+modifié
+introduit
+introduit
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+introduit
+modifié
+titre modifié
+modifié
+modifié
+
+07-10
+10-41
+14-28
+16-007
+14-28
+10-41
+16-007
+07-10
+10-41
+16-007
+10-41
+16-007
+16-007
+14-28
+14-28
+16-007
+16-007
+16-007
+16-007
+07-10
+14-28
+14-28
+14-28
+14-28
+14-28
+10-41
+10-41
+14-28
+14-28
+14-28
+14-28
+14-28
+07-10
+14-28
+14-28
+14-28
+14-28
+14-28
+14-28
+14-28
+14-28
+08-73
+08-73
+04-96
+
+152.211
+
+18
+
+Elément
+
+Décision
+
 Art. 13 al. 1, i
 Art. 13 al. 1, k
 Art. 13 al. 1, l
@@ -1535,35 +1821,20 @@ Art. 15 al. 2, e
 Art. 15 al. 2, i
 Art. 15 al. 2, k
 Art. 15 al. 4
+Art. 16 al. 1, b
+Art. 17
+Art. 18 al. 1
+Art. 18 al. 1, b
+Art. 18 al. 1, b
+Art. 18 al. 1, c
+Art. 18 al. 1, d
+Art. 18 al. 1, e
+Art. 18 al. 1, f
+Titre T1
+Art. T1-1
+Annexe 1
+Annexe 1
 
-12.05.2010
-19.02.2014
-19.02.2014
-15.11.2006
-19.02.2014
-19.02.2014
-19.02.2014
-19.02.2014
-19.02.2014
-12.05.2010
-12.05.2010
-19.02.2014
-19.02.2014
-19.02.2014
-19.02.2014
-19.02.2014
-15.11.2006
-19.02.2014
-19.02.2014
-19.02.2014
-19.02.2014
-19.02.2014
-19.02.2014
-19.02.2014
-19.02.2014
-02.07.2008
-02.07.2008
-03.11.2004
 03.11.2004
 12.05.2010
 12.05.2010
@@ -1580,37 +1851,22 @@ Art. 15 al. 4
 03.11.2004
 19.02.2014
 23.03.2011
+19.02.2014
+19.02.2014
+15.11.2006
+12.05.2010
+20.01.2016
+15.11.2006
+19.02.2014
+19.02.2014
+19.02.2014
+19.02.2014
+19.02.2014
+19.02.2014
+20.01.2016
 
 Entrée en
 vigueur
-01.08.2010
-01.03.2014
-01.03.2014
-01.01.2007
-01.03.2014
-01.03.2014
-01.03.2014
-01.03.2014
-01.03.2014
-01.08.2010
-01.08.2010
-01.03.2014
-01.03.2014
-01.03.2014
-01.03.2014
-01.03.2014
-01.01.2007
-01.06.2014
-01.06.2014
-01.03.2014
-01.03.2014
-01.03.2014
-01.03.2014
-01.03.2014
-01.03.2014
-01.08.2008
-01.08.2008
-01.01.2005
 01.01.2005
 01.08.2010
 01.08.2010
@@ -1627,39 +1883,24 @@ vigueur
 01.01.2005
 01.06.2014
 01.06.2011
+01.06.2014
+01.06.2014
+01.01.2007
+01.08.2010
+01.03.2016
+01.01.2007
+01.03.2014
+01.03.2014
+01.03.2014
+01.03.2014
+01.03.2014
+01.06.2014
+01.03.2016
 
 Modification
 
 Référence ROB
 
-modifié
-modifié
-modifié
-modifié
-titre modifié
-modifié
-modifié
-modifié
-abrogé
-modifié
-modifié
-modifié
-modifié
-introduit
-introduit
-introduit
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-introduit
-introduit
-modifié
-titre modifié
-modifié
-modifié
 introduit
 introduit
 introduit
@@ -1676,35 +1917,20 @@ abrogé
 abrogé
 modifié
 modifié
+modifié
+abrogé
+modifié
+modifié
+modifié
+modifié
+abrogé
+modifié
+modifié
+introduit
+introduit
+Contenu modifié
+Contenu modifié
 
-10-41
-14-28
-14-28
-07-10
-14-28
-14-28
-14-28
-14-28
-14-28
-10-41
-10-41
-14-28
-14-28
-14-28
-14-28
-14-28
-07-10
-14-28
-14-28
-14-28
-14-28
-14-28
-14-28
-14-28
-14-28
-08-73
-08-73
-04-96
 04-96
 10-41
 10-41
@@ -1721,73 +1947,11 @@ modifié
 04-96
 14-28
 11-33
-
-18
-
-152.211
-
-Elément
-
-Décision
-
-Art. 16 al. 1, b
-Art. 17
-Art. 18 al. 1
-Art. 18 al. 1, b
-Art. 18 al. 1, c
-Art. 18 al. 1, d
-Art. 18 al. 1, e
-Art. 18 al. 1, f
-Titre T1
-Art. T1-1
-Annexe 1
-
-19.02.2014
-19.02.2014
-15.11.2006
-12.05.2010
-15.11.2006
-19.02.2014
-19.02.2014
-19.02.2014
-19.02.2014
-19.02.2014
-19.02.2014
-
-Entrée en
-vigueur
-01.06.2014
-01.06.2014
-01.01.2007
-01.08.2010
-01.01.2007
-01.03.2014
-01.03.2014
-01.03.2014
-01.03.2014
-01.03.2014
-01.06.2014
-
-Modification
-
-Référence ROB
-
-modifié
-abrogé
-modifié
-modifié
-modifié
-abrogé
-modifié
-modifié
-introduit
-introduit
-Contenu modifié
-
 14-28
 14-28
 07-10
 10-41
+16-007
 07-10
 14-28
 14-28
@@ -1795,10 +1959,14 @@ Contenu modifié
 14-28
 14-28
 14-28
+16-007
 
 1
 
-Annexe 1 à l'article 2
-(état 01.06.2014)
-
 152.211-A1
+
+Annexe 1 à l'article 2
+(état 01.03.2016)
+
+Secrétariat
+d'état-major
