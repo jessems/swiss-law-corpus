@@ -4,8 +4,8 @@ sr: "631.09"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/259"
 title: "Ordinanza del 4 aprile 2007 sulle competenze penali dell'Amministrazione federale delle dogane"
 lang: "it"
-version: "2011-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/259/20111201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-259-20111201-it-pdf-a.pdf"
+version: "2016-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/259/20160301/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-259-20160301-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,13 +13,14 @@ format: "pdf"
 Ordinanza
 sulle competenze penali dell’Amministrazione federale
 delle dogane
-del 4 aprile 2007 (Stato 1° dicembre 2011)
+del 4 aprile 2007 (Stato 1° marzo 2016)
 
 Il Consiglio federale svizzero,
 visto l’articolo 47 capoverso 2 della legge del 21 marzo 19971 sull’organizzazione
 del Governo e dell’Amministrazione; visto l’articolo 130 capoverso 2 della legge del
 18 marzo 20052 sulle dogane (LD),
 ordina:
+
 Art. 1
 
 Competenza generale
@@ -92,38 +93,31 @@ RS 641.61
 
 631.09
 
-Ordinamento generale
-
-i.
+Ordinamento generale delle dogane
 
 l’articolo 14 capoverso 2 della legge dell’8 ottobre 199910 sul CO2;
 
-j.
+i.
 
-l’articolo 22 capoverso 2 della legge del 19 dicembre 199711 sul traffico
-pesante;
-
+j.11 l’articolo 22 della legge del 19 dicembre 199712 sul traffico pesante;
 k.
 
-l’articolo 56 dell’ordinanza del 12 maggio 199912 sull’alcool;
+l’articolo 56 dell’ordinanza del 12 maggio 199913 sull’alcool;
 
-l.13
-
-l’articolo 15 della legge del 19 marzo 201014 sul contrassegno stradale;
-
-m. l’articolo 61a capoverso 3 della legge del 7 ottobre 198315 sulla protezione
+l.14 l’articolo 15 della legge del 19 marzo 201015 sul contrassegno stradale;
+m. l’articolo 61a capoverso 3 della legge del 7 ottobre 198316 sulla protezione
 dell’ambiente;
 n.
 
-l’articolo 50 capoverso 2 della legge del 9 ottobre 199216 sulle derrate alimentari;
+l’articolo 50 capoverso 2 della legge del 9 ottobre 199217 sulle derrate alimentari;
 
 o.
 
-l’articolo 175 capoverso 2 della legge del 29 aprile 199817 sull’agricoltura;
+l’articolo 175 capoverso 2 della legge del 29 aprile 199818 sull’agricoltura;
 
 p.
 
-l’articolo 52 capoverso 2 della legge del 1° luglio 196618 sulle epizoozie.
+l’articolo 52 capoverso 2 della legge del 1° luglio 196619 sulle epizoozie.
 
 2 La Direzione generale delle dogane è competente a emanare le decisioni dell’AFD
 
@@ -146,6 +140,7 @@ a.
 16
 17
 18
+19
 
 2
 
@@ -160,10 +155,11 @@ superiore allo 0,001 per cento, in caso di messa in pericolo o sottrazione
 di importi sino a 4000 franchi,
 2. in caso di infrazione dei divieti o distrazione di pegno doganale sino a
 4000 franchi del valore sul mercato svizzero,
-3. nei casi del passaggio del confine fuori delle strade doganali con veicoli
-non imposti o di trasporti interni con tali veicoli oppure di forniture di
-merci nella procedura di transito comune erroneamente non imposte;
-RS 641.71
+
+[RU 2000 979, 2007 1411 all. n. 10, 2009 5043 art. 10, 2010 951, 2011 13,
+2012 351. RU 2012 6989 art. 46]. Vedi ora la LF del 23 dicembre 2011 (RS 641.71).
+Nuovo testo giusta il n. 1 dell’all. all’O del 27 gen. 2016, in vigore dal 1° mar. 2016
+(RU 2016 513).
 RS 641.81
 RS 680.11
 Nuovo testo giusta l’art. 11 n. 1 dell’O del 24 ago. 2011 sul contrassegno stradale, in
@@ -174,9 +170,15 @@ RS 817.0
 RS 910.1
 RS 916.40
 
-Competenze penali dell’AFD
+Competenze penali dell’AFD. O
+
+3.
 
 631.09
+
+nei casi del passaggio del confine fuori delle strade doganali con veicoli
+non imposti o di trasporti interni con tali veicoli oppure di forniture di
+merci nella procedura di transito comune erroneamente non imposte;
 
 b.
 
@@ -197,30 +199,30 @@ franchi;
 
 d.
 
-in caso di infrazioni alla legge del 21 giugno 193219 sull’alcool nei limiti
-dell’articolo 56 dell’ordinanza del 12 maggio 199920 sull’alcool;
+in caso di infrazioni alla legge del 21 giugno 193220 sull’alcool nei limiti
+dell’articolo 56 dell’ordinanza del 12 maggio 199921 sull’alcool;
 
-e.21 in caso di infrazioni alla legge del 19 marzo 201022 sul contrassegno stradale;
+e.22 in caso di infrazioni alla legge del 19 marzo 201023 sul contrassegno stradale;
 f.
 
-in caso di infrazioni alla legge del 9 ottobre 199223 sulle derrate alimentari
+in caso di infrazioni alla legge del 9 ottobre 199224 sulle derrate alimentari
 se il valore della merce non supera 4000 franchi;
 
 g.
 
-in caso di infrazioni alla legge del 1° luglio 196624 sulle epizoozie commesse all’atto dell’importazione di carne e di prodotti carnei (pesce incluso) sino
+in caso di infrazioni alla legge del 1° luglio 196625 sulle epizoozie commesse all’atto dell’importazione di carne e di prodotti carnei (pesce incluso) sino
 a concorrenza di 100 chilogrammi, nonché di cani e gatti domestici, purché
 non abbiano subito contemporaneamente delle pratiche vietate a tenore della
-legge del 9 marzo 197825 sulla protezione degli animali.
+legge del 9 marzo 197826 sulla protezione degli animali.
 
 Art. 3
 
 Competenza nella procedura abbreviata
 
 Sono competenti a emanare decreti penali nella procedura abbreviata giusta la legge
-federale del 22 marzo 197426 sul diritto penale amministrativo (art. 65 cpv. 1 DPA):
+federale del 22 marzo 197427 sul diritto penale amministrativo (art. 65 cpv. 1 DPA):
+a.
 
-19
 20
 21
 22
@@ -228,17 +230,10 @@ federale del 22 marzo 197426 sul diritto penale amministrativo (art. 65 cpv. 1 D
 24
 25
 26
-
-a.
+27
 
 la Direzione generale delle dogane e le direzioni di circondario per tutte le
 contravvenzioni che possono essere sbrigate nella procedura abbreviata;
-
-b.
-
-gli uffici doganali in caso di sottrazione o messa in pericolo dei tributi doganali, dell’imposta sul valore aggiunto, dell’imposta sul tabacco, dell’imposta
-sulla birra, dell’imposta sugli autoveicoli, dell’imposta sugli oli minerali,
-della tassa sul traffico pesante, della tassa sul CO2, della tassa d’incentiva-
 
 RS 680
 RS 680.11
@@ -255,17 +250,23 @@ RS 313.0
 
 631.09
 
-Ordinamento generale
+Ordinamento generale delle dogane
 
-zione sui composti organici volatili (COV), sull’olio da riscaldamento extraleggero con un tenore di zolfo superiore allo 0,1 per cento nonché sulla
+b.
+
+gli uffici doganali in caso di sottrazione o messa in pericolo dei tributi doganali, dell’imposta sul valore aggiunto, dell’imposta sul tabacco, dell’imposta
+sulla birra, dell’imposta sugli autoveicoli, dell’imposta sugli oli minerali,
+della tassa sul traffico pesante, della tassa sul CO2, della tassa d’incentivazione sui composti organici volatili (COV), sull’olio da riscaldamento extraleggero con un tenore di zolfo superiore allo 0,1 per cento nonché sulla
 benzina e sull’olio diesel con un tenore di zolfo superiore allo 0,001 per cento, commesse da persone che allestiscono professionalmente dichiarazioni
 doganali e conducenti professionali nel traffico delle merci commerciabili;
-c.
 
-Art. 4
+c.
 
 gli uffici doganali per le contravvenzioni relative agli altri casi, purché
 l’importo previsto della multa non superi 500 franchi.
+
+Art. 4
+
 Competenza in materia di trattamento delle domande di revisione
 
 Le direzioni di circondario sono competenti a trattare domande di revisione concernenti decreti penali emanati dagli uffici doganali.
