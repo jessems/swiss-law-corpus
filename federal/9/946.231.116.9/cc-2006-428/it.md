@@ -4,8 +4,8 @@ sr: "946.231.116.9"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/428"
 title: "Ordinanza del 28 giugno 2006 che istituisce provvedimenti nei confronti della Bielorussia"
 lang: "it"
-version: "2015-11-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/428/20151118/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-428-20151118-it-pdf-a.pdf"
+version: "2016-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/428/20160301/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-428-20160301-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ della Bielorussia
 
 946.231.116.9
 
-del 28 giugno 2006 (Stato 18 novembre 2015)
+del 28 giugno 2006 (Stato 1° marzo 2016)
 
 Il Consiglio federale svizzero,
 visto l’articolo 2 della legge del 22 marzo 20021 sugli embarghi (LEmb),
@@ -58,7 +58,7 @@ Nuovo testo giusta il n. I 10 dell’O del 19 dic. 2012 sulla modifica della pub
 degli allegati alle ordinanze sugli embarghi, in vigore dal 1° feb. 2013 (RU 2013 255).
 3
 La designazione dell’unità amministrativa è stata adattata in applicazione
-dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1).
+dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937).
 
 1
 
@@ -128,7 +128,7 @@ d’applicazione del blocco di cui all’articolo 1 capoverso 1, li dichiarano s
 Nuovo testo giusta il n. I 10 dell’O del 19 dic. 2012 sulla modifica della pubblicazione
 degli allegati alle ordinanze sugli embarghi, in vigore dal 1° feb. 2013 (RU 2013 255).
 La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv.
-3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1°
+3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal 1°
 gen. 2015. Di detta mod. è tenuto conto in tutto il presente testo.
 
 Provvedimenti nei confronti della Bielorussia. O
@@ -196,9 +196,11 @@ interessate dalle sanzioni finanziarie
 4
 
 Originario all. 1. L’all. non é pubblicato nella RU (RU 2013 255 2071 2447 5495, 2014
-795 2473 4419 4689, 2015 2725 e 4817). È possibile ordinare il contenuto dell’all. presso
-il settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna oppure consultarlo al seguente indirizzo Internet: www.seco.admin.ch > Temi > Politica economica esterna >
-Sanzioni / Embarghi
+795 2473 4419 4689, 2015 2725 4817 e 2016 659). È possibile ordinare il contenuto
+dell’all. presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna oppure
+consultarlo al seguente indirizzo Internet: www.seco.admin.ch > Politica economica
+esterna e cooperazione economica > Controlli all’esportazione e sanzioni > Sanzioni /
+Embarghi.
 
 Provvedimenti nei confronti della Bielorussia. O
 
