@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "126.511.31"
 title: "Verordnung über die Sitzungsgelder und die Sitzungspauschalen"
 lang: "de"
-version: "2015-05-01"
-source: "https://www.lexfind.ch/tolv/79627/de"
+version: "2016-03-01"
+source: "https://www.lexfind.ch/tolv/79630/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16058"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 126.511.31
 Verordnung über die Sitzungsgelder und
 die Sitzungspauschalen
-Vom 23. September 2002 (Stand 1. Mai 2015)
+Vom 23. September 2002 (Stand 1. März 2016)
 
 Der Regierungsrat des Kantons Solothurn
 gestützt auf § 45 Absatz 1 und 2 des Gesetzes über das Staatspersonal vom
@@ -293,6 +293,12 @@ Anhang 2
 
 Anhang 2
 
+15.12.2015
+
+01.03.2016
+
+Anhang 2
+
 Änderung
 geändert
 aufgehoben
@@ -304,6 +310,7 @@ Inhalt geändert
 Name und Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
 
 GS Fundstelle
 GS 2012, 32
@@ -313,6 +320,7 @@ GS 2012, 55
 GS 2013, 5
 GS 2013, 5
 GS 2015, 7
+GS 2015, 59
 
 5
 
@@ -369,6 +377,12 @@ Anhang 2
 
 01.05.2015
 
+Anhang 2
+
+15.12.2015
+
+01.03.2016
+
 6
 
 Änderung
@@ -382,6 +396,7 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
 
 GS Fundstelle
 GS 2012, 32
@@ -391,6 +406,7 @@ GS 2012, 32
 GS 2012, 55
 GS 2013, 5
 GS 2015, 7
+GS 2015, 59
 
 126.511.31
 Anhang 11)
@@ -718,7 +734,7 @@ Bezirksvertreter oder -vertreterinnen: für besondere Sitzungsvorbereitung, Paus
 
 100
 
-Anhang 2 Fassung vom 24. Februar 2015.
+Anhang 2 Fassung vom 15. Dezember 2015.
 Abschnitt Obergericht aufgehoben am 27. Januar 2009.
 Abschnitt Versicherungsgericht aufgehoben am 27. Januar 2009.
 Abschnitt Amtsgericht aufgehoben am 27. Januar 2009.
@@ -1041,25 +1057,36 @@ bis 700
 Jugendgericht
 Jugendrichter und Ersatzrichter: für das Aktenstudium; pro Sitzung,
 unabhängig von deren Dauer und der Anzahl Fälle
+
 Steuergericht
 Präsident oder Präsidentin: für Arbeiten ausserhalb der Sitzungen;
 jährlich
-Vizepräsident oder Vizepräsidentin: für Arbeiten ausserhalb der Sitzungen bei Übernahme des Vorsitzes bei Sitzungen, pauschal jährlich
+Mitglieder: für Arbeiten ausserhalb der Sitzungen pauschal jährlich
+Ersatzmitglieder: für Arbeiten ausserhalb der Sitzungen pauschal
+jährlich
 Vizepräsident oder Vizepräsidentin, Mitglieder, Ersatzrichter oder
 Ersatz-Richterin und Stellvertretungen des Sekretärs oder der Sekretärin: für das Aktenstudium; pro Sitzung, unabhängig von deren Dauer und der Anzahl Fälle
 
 1
 
 )
+)
+)
+
+2
+3
 
 6
 
 Abschnitt Arbeitsgerichte aufgehoben am 9. November 2010.
+Fassung vom 15. Dezember 2015.
+Fassung vom 15. Dezember 2015.
 
 200
 
 25‘000
-1‘000
+3‘6002)
+5403)
 
 130
 
