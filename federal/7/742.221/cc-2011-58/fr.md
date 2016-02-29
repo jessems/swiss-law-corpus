@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/58"
 title: "Ordonnance du DETEC du 18 janvier 2011 sur la comptabilité des entreprises concessionnaires (OCEC)"
 short: "OCEC"
 lang: "fr"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/58/20110101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-58-20110101-fr-pdf-a.pdf"
+version: "2016-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/58/20160301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-58-20160301-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur la comptabilité des entreprises concessionnaires
 742.221
 
 (OCEC)
-du 18 janvier 2011 (Etat le 1er janvier 2011)
+du 18 janvier 2011 (Etat le 1er mars 2016)
 
 Le Département fédéral de l’environnement, des transports, de l’énergie et
 de la communication (DETEC),
@@ -123,8 +123,7 @@ contient par ailleurs le compte des investissements pour le secteur Infrastructu
 bénéficient d’indemnités, de contributions ou de prêts des cantons remettent également le rapport de gestion à ces cantons dans le même délai.
 4 Au demeurant, les dispositions des art. 662 à 663d du code des obligations3 sur
 l’établissement du rapport de gestion de la société anonyme sont applicables aux
-entreprises qui perçoivent des indemnités, des contributions ou des prêts de la
-Confédération.
+entreprises qui perçoivent des indemnités, des contributions ou des prêts de la Confédération.
 
 Art. 4
 
@@ -147,7 +146,7 @@ l’organe de révision atteste dans son rapport que les comptes annuels ont ét
 établis selon les prescriptions de cette norme; et si
 RS 220
 
-Comptabilité des entreprises concessionnaires
+Comptabilité des entreprises concessionnaires. O du DETEC
 
 b.
 
@@ -271,8 +270,8 @@ des immobilisations corporelles tels qu’ils figurent dans le bilan.
 présente ordonnance.
 Art. 9
 
-Délimitation entre le compte de résultat et le compte
-des immobilisations et des amortissements
+Délimitation entre le compte de résultat et le compte des
+immobilisations et des amortissements
 
 1 Les mesures destinées à atteindre la durée d’utilisation exprimée à l’aide du taux
 
@@ -285,7 +284,7 @@ l’activation, ils doivent apparaître séparément dans le plan d’investisse
 
 4
 
-Comptabilité des entreprises concessionnaires
+Comptabilité des entreprises concessionnaires. O du DETEC
 
 Art. 10
 
@@ -325,12 +324,46 @@ taux d’amortissement indiquées dans l’annexe à la présente ordonnance. La
 d’amortissement commence avec la mise en service commerciale et s’achève avec la
 mise hors service commerciale.
 
-2 L’OFT peut autoriser des taux d’amortissement différents sur demande, en cas de
-conditions de construction et d’exploitation particulières attestées ou si la durée
-d’utilisation probable s’écarte de la fourchette standard pour des motifs justifiables.
+1bis L’activation et l’amortissement d’une installation dont certains éléments sont
+remplacés ou renouvelés avant l’expiration de la durée d’utilisation peuvent faire
+l’objet d’une subdivision de l’immobilisation en installation principale et installations secondaires. Les installations secondaires énumérées dans l’annexe ne peuvent
+être subdivisées sans autorisation. Toute subdivision de l’installation doit figurer
+dans le compte des immobilisations et des amortissements.5
+2A
+
+la demande de l’entreprise, l’OFT peut autoriser des taux d’amortissement
+différents si celle-ci:
+a.
+
+atteste de conditions de construction et d’exploitation particulières;
+
+b.
+
+justifie que la durée d’utilisation probable s’écarte de la fourchette standard,
+ou
+
+c.
+
+souhaite amortir des installations secondaires autres que celles qui sont
+énumérées à l’annexe.6
+
 3 Les contributions à fonds perdu des pouvoirs publics et de tiers à des investisse-
 
 ments pouvant être portés à l’actif, notamment pour les travaux de percement de
+5
+6
+
+Introduit par le ch. I de l’O du DETEC du 5 fév. 2016, en vigueur depuis le 1er mars 2016
+(RO 2016 597).
+Nouvelle teneur selon le ch. I de l’O du DETEC du 5 fév. 2016, en vigueur depuis le
+1er mars 2016 (RO 2016 597).
+
+5
+
+742.221
+
+Chemins de fer
+
 tunnels, sont comptabilisées de manière à ce qu’aucune correction de valeur avec
 incidence sur le compte de résultat ne puisse être effectuée sur cette partie de
 l’investissement. Les contributions à fonds perdu ne sont pas compensées avec la
@@ -349,13 +382,6 @@ duelle est amortie en fonction de la durée d’utilisation restante ainsi calcu
 
 dation d’immobilisations (résultats d’aliénations) sont comptabilisés dans le secteur
 qui a supporté les coûts de ces immobilisations.
-
-5
-
-742.221
-
-Chemins de fer
-
 4 Les résultats d’aliénations prévisibles du secteur Infrastructure déjà connus et se
 
 rapportant directement à une rénovation, à une extension ou un à remplacement
@@ -381,7 +407,7 @@ analytique pour plus d’une personne morale.
 une partie de l’entreprise.
 4 Lorsque la comptabilité analytique d’une entreprise comporte un secteur Infras-
 
-tructure, les exigences de l’art. 66, al. 3, LCdF5 sont considérées comme remplies.
+tructure, les exigences de l’art. 66, al. 3, LCdF7 sont considérées comme remplies.
 Art. 14
 
 Compte prévisionnel
@@ -395,6 +421,17 @@ secteurs déterminants pour l’offre.
 çons que la comptabilité analytique. Si les commanditaires indemnisent plusieurs
 tronçons selon la même clé de répartition intercantonale, il n’est pas nécessaire de
 procéder à une structuration par tronçons.
+
+7
+
+6
+
+RS 742.101
+
+Comptabilité des entreprises concessionnaires. O du DETEC
+
+742.221
+
 3 Pour chaque ligne du secteur Transport régional de voyageurs, il faut indiquer, en
 
 sus du compte prévisionnel, les produits commerciaux, les coûts et les indemnités de
@@ -411,18 +448,7 @@ prévisionnel et au compte de résultat par ligne présentent un degré de déta
 
 ciaux, des coûts et des indemnités liés à toutes les offres de prestations d’un même
 secteur.
-
-5
-
-6
-
-RS 742.101
-
-Comptabilité des entreprises concessionnaires
-
 Art. 16
-
-742.221
 
 Structure minimale des produits commerciaux
 
@@ -461,10 +487,13 @@ autres produits du transport.
 
 tiers d’une ressource dépassent de 10 % la prestation totale fournie par cette ressource, ces prestations fournies ne sont pas considérées comme recettes annexes
 selon l’art. 29, al. 8, de l’ordonnance du 11 novembre 2009 sur l’indemnisation du
-trafic régional des voyageurs6, mais sont comptabilisées comme activités annexes.
+trafic régional des voyageurs8, mais sont comptabilisées comme activités annexes.
 4 Dans le secteur Infrastructure, les produits commerciaux sont détaillés selon la
 
 structure suivante:
+
+8
+
 a.
 
 recettes issues de l’octroi d’accès au réseau, spécifiées selon les tronçons, y
@@ -479,9 +508,17 @@ c.
 
 recettes annexes.
 
-5 Dans des cas particuliers, l’OFT peut demander une structure plus détaillée ou
+RS 745.16
 
+7
+
+742.221
+
+Chemins de fer
+
+5 Dans des cas particuliers, l’OFT peut demander une structure plus détaillée ou
 allouer des allègements.
+
 Art. 17
 
 Structure minimale des coûts
@@ -490,9 +527,6 @@ Structure minimale des coûts
 
 d’œuvres, les types d’unités d’œuvres et leur coût unitaire sont détaillés pour chaque
 ligne au moins selon la structure suivante:
-
-6
-
 a.
 
 conduite des véhicules;
@@ -505,22 +539,11 @@ c.
 
 véhicules ferroviaires, subdivisés selon les principaux types de rames, selon
 la ventilation suivante:
+1. exploitation et entretien,
+2. amortissements,
+3. intérêts;
 
-RS 745.16
-
-7
-
-742.221
-1.
-2.
-3.
 d.
-
-Chemins de fer
-
-exploitation et entretien,
-amortissements,
-intérêts;
 
 véhicules routiers et bateaux par catégorie de véhicules;
 
@@ -545,7 +568,7 @@ réduction de la déduction de l’impôt préalable due à l’indemnité.
 vante:
 a.
 
-coûts d’entretien de l’infrastructure ferroviaire selon l’art. 62, al. 1, LCdF7;
+coûts d’entretien de l’infrastructure ferroviaire selon l’art. 62, al. 1, LCdF9;
 
 b.
 
@@ -570,9 +593,22 @@ détaillée ou allouer des allègements.
 5 Pour les lignes transférées entièrement ou en partie à des tiers par un contrat
 
 d’exploitation selon l’art. 19 de l’ordonnance du 4 novembre 2009 sur le transport
-de voyageurs8, les commanditaires peuvent exiger que les coûts de la prestation
+de voyageurs10, les commanditaires peuvent exiger que les coûts de la prestation
 complète soient structurés selon l’al. 1 dans le compte prévisionnel.
+
+9
+10
+
+8
+
+RS 742.101
+RS 745.11
+
+Comptabilité des entreprises concessionnaires. O du DETEC
+
 Art. 18
+
+742.221
 
 Structure minimale des indemnités
 
@@ -580,12 +616,6 @@ Structure minimale des indemnités
 
 bénéfices issus des activités annexes sont présentés séparément par ligne au moins
 selon la structure suivante:
-
-7
-8
-
-8
-
 a.
 
 indemnités selon l’art. 28, al. 1, LTV;
@@ -599,20 +629,13 @@ c.
 
 bénéfices issus des activités annexes imputés au trafic régional de voyageurs.
 
-RS 742.101
-RS 745.11
-
-Comptabilité des entreprises concessionnaires
-
-742.221
-
 2 Dans le secteur Infrastructure, les indemnités et les éventuels bénéfices imputés à
 
 l’infrastructure issus des activités annexes sont présentés séparément au moins selon
 la structure suivante:
 a.
 
-indemnités selon l’art. 49 LCdF9;
+indemnités selon l’art. 49 LCdF11;
 
 b.
 
@@ -628,7 +651,7 @@ Présentation des totaux et du résultat
 et dans les comptes de résultat par ligne.
 2 Les délimitations par rapport à la comptabilité financière qui influencent le résultat
 
-déterminant pour l’utilisation des bénéfices selon l’art. 36 LTV ou l’art. 67 LCdF10
+déterminant pour l’utilisation des bénéfices selon l’art. 36 LTV ou l’art. 67 LCdF12
 sont présentées au moins par secteur. Les délimitations par rapport à la comptabilité
 financière qui influencent les coûts non couverts déterminants pour l’indemnisation
 sont présentées par ligne ou tronçon dans le compte prévisionnel.
@@ -649,6 +672,18 @@ des produits commerciaux, des coûts, des indemnités et des quantités d’unit
 d’œuvres ainsi que les évolutions. Les quantités d’unités d’œuvres comprennent les
 kilomètres productifs, les heures de l’horaire et les voyageurs-kilomètres.
 
+11
+12
+
+RS 742.101
+RS 742.101
+
+9
+
+742.221
+
+Chemins de fer
+
 Section 4
 
 Dispositions finales
@@ -663,22 +698,8 @@ Art. 22
 Abrogation du droit en vigueur
 
 L’ordonnance du DETEC du 18 décembre 1995 concernant la comptabilité des
-entreprises concessionnaires11 est abrogée.
-
-9
-10
-11
-
-RS 742.101
-RS 742.101
-[RO 1996 458, 1999 1425]
-
-9
-
-742.221
+entreprises concessionnaires13 est abrogée.
 Art. 23
-
-Chemins de fer
 
 Dispositions transitoires
 
@@ -696,42 +717,46 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur avec effet rétroactif le 1er janvier 2011.
 
+13
+
 10
+
+[RO 1996 458, 1999 1425]
 
 742.221
 
-Comptabilité des entreprises concessionnaires
+Comptabilité des entreprises concessionnaires. O du DETEC
 
-Annexe
+Annexe14
 (art. 11)
 
 Fourchette des taux d’amortissement
+1
+
+Installations sans subdivision prescrite en installations
+secondaires
+
 Immobilisations
+
+1.1
+1.1.1
+1.1.2
+1.2
+1.2.1
+1.2.2
+1.3
+1.3.1
+1.3.2
 
 Biens-fonds
 Dépenses pour biens-fonds
 Dédommagements portés à l’actif en rapport
 avec des biens-fonds
 Constructions destinées à l’exploitation,
-à l’accès, à la vente, à l’entretien
-et à l’administration
+à l’accès, à la vente, à l’entretien et à
+l’administration
 Bâtiments
 Bâtiments en construction légère (hangars)
-Installations d’entreposage, de lavage
-Parcours
-Infrastructure
-Superstructure
-Câbles, poulies et galets de câble, suspensions
-de funiculaires et de téléphériques
-Installations motrices et d’alimentation
-en courant
-Caténaires, artères d’alimentation, retours,
-équipement des sous-stations et redresseurs
-de courant
-Installations de distribution et disjoncteurs
-Moteurs et freins des funiculaires et des
-téléphériques (si ces éléments ne sont pas compris
-dans les installations mécaniques et électriques)
 
 Amortissements
 Fourchette en %
@@ -747,96 +772,202 @@ max.
 min.
 
 0,0
-1,5
 
 0,0
-2,0
 
 –
-67
 
 –
-50
 
 1,5
-3,0
-5,0
 
 2,0
-5,0
-10,0
 
 67
-33
-20
 
 50
-20
-10
 
 1,25
 3,0
-6,0
 
-4,0
-4,0
-20,0
+2,0
+5,0
 
 80
 33
-17
 
-25
-25
+50
+20
+
+5,0
+
+10,0
+
+20
+
+10
+
+Installations et dispositifs
+Installations d’entreposage, de lavage
+Dispositifs mécaniques et électriques dans
+les bâtiments ou à ciel ouvert
+Dispositifs, couverts ou non, destinés aux
+installations d’entretien de l’infrastructure
+
+3,0
+
+20,0
+
+33
+
 5
 
 3,0
 
-4,0
+10,0
 
 33
 
-25
+10
 
-4,0
+1.4
+1.4.1
+1.4.2
+1.4.3
+
+Ouvrages d’art
+Ponts
+Tunnels
+Autres
+
+1,25
+1,0
+1,25
+
+3,0
+2,0
 3,0
 
-10,0
-8,0
+80
+100
+80
 
-25
+33
+50
 33
 
-10
-13
+1.5
+1.5.1
 
-5,0
+Voie ferrée
+Superstructure de la voie (rails, traverses,
+ballast)
+Branchements, entrées de crémaillère
+Infrastructure (sans ouvrages d’art)
+Câbles, poulies et galets de câble, suspensions
+de funiculaires et de téléphériques
+
+3,0
+4,0
+4,0 20,0
+1,25 4,0
+
+33
+25
+80
 
 25
-
-10
-
-10,0
-
+5
 25
 
-10
+6,0
 
-Installations de sécurité et de télécommunication
-Technique des postes d’enclenchement et
-4,0
-dispositifs de protection des trafics routier
-et piétonnier, signaux d’orientation et
-de réglementation
-Installations de transmission, de surveillance
-4,0
-et installations radio
+17
+
+5
+
+1.3.3
+
+1.5.2
+1.5.3
+1.5.4
+
+14
+
+20,0
+
+Nouvelle teneur selon le ch. II de l’O du DETEC du 5 fév. 2016, en vigueur depuis le
+1er mars 2016 (RO 2016 597).
 
 11
 
 742.221
 
 Immobilisations
+
+1.6
+1.6.1
+1.6.2
+1.6.3
+1.6.4
+
+1.7
+1.7.1
+1.7.2
+1.7.3
+1.7.4
+1.7.5
+1.7.6
+
+1.8
+1.8.1
+1.8.2
+
+1.8.3
+1.8.4
+1.8.5
+1.8.6
+
+12
+
+Installations du courant de traction et
+installations motrices
+Installations de la ligne de contact
+Sous-stations, redresseurs de courant et
+transformateurs
+Systèmes de commande et autres installations
+de courant de traction
+Moteurs et freins des funiculaires et des
+téléphériques (si ces éléments ne sont pas
+compris dans les installations selon ch. 1.3.2)
+Installations de sécurité
+Postes d’enclenchement
+Contrôle de la marche des trains
+Technique de conduction des installations
+de sécurité
+Equipement des branchements
+Installations de passage à niveau et autres
+installations de sécurité
+Electrotechnique des funiculaires et des
+téléphériques (si ces éléments ne sont pas
+compris dans les installations selon ch. 1.6.4)
+Installations à basse tension et de
+télécommunication
+Systèmes de transmission (câblages,
+connecteurs pour fibres optiques, conducteurs
+en cuivre, etc.)
+Communication de données (réseaux de données), systèmes de communication (GSM-R,
+systèmes d’information à la clientèle,
+installations de radio, téléphonie, etc.)
+Poste de régulation du trafic
+Alimentations électriques (alimentation en
+courant à basse et à très basse tension,
+installations de courant auxiliaire et de réserve)
+Sécurité et surveillance: installation d’alarme
+incendie, d’intrusion et de fermeture,
+signalisation de la ligne de contact
+Autres installations à basse tension et
+télécommunication
 
 Chemins de fer
 
@@ -853,174 +984,341 @@ max.
 
 min.
 
-4,0
-
-10,0
-
-25
-
-10
-
-10,0
-
-20,0
-
-10
-
-5
-
-1,5
-
-4,0
-
-67
-
-25
-
-1,5
-
-5,0
-
-67
-
-20
-
-5,0
-
-10,0
-
-20
-
-10
-
-1,5
-
-4,0
-
-67
-
-25
-
-1,5
 3,0
-3,0
-4,0
 
-3,0
 4,0
-4,0
-5,0
-
-67
-33
-33
-25
 
 33
-25
-25
-20
-
-4,0
-
-10,0
 
 25
 
-10
-
-Installations d’entretien de l’infrastructure
-Bâtiments, bâtiments en construction légère
-Equipements abrités ou à ciel ouvert
-Véhicules de travail et de service destinés
-à l’infrastructure
-
-1,25
-3,0
 2,0
 
-5,0
-10,0
-20,0
+4,0
 
-80
-33
 50
 
-20
-10
-5
-
-Véhicules et cabines
-Véhicules moteurs ferroviaires électriques
-Véhicules moteurs ferroviaires et trains
-automoteurs à combustion
+25
 
 3,0
+
+10,0
+
+33
+
+10
+
+3,0
+
+8,0
+
+33
+
+13
+
+4,0
 4,0
 
 5,0
-7,0
+10,0
 
-33
+25
 25
 
 20
-14
+10
 
-Electrotechnique des funiculaires et des
-téléphériques (si ces éléments ne sont pas
-compris dans les installations électriques)
-Appareils et programmes de traitement
-électronique des données
-Installations d’accueil et installations
-à ciel ouvert destinées à l’accès,
-à l’exploitation et à l’entretien
-Génie civil: quais, passages inférieurs et
-supérieurs, routes, chemins et places
-Constructions: bâtiments, salles d’attente
-et toitures
-Installations de débarquement pour la navigation
-Installations publiques
-Installations de transbordement à ciel ouvert,
-routes, chemins et places
-Gares de triage
-Infrastructure
-Superstructure
-Caténaires, artères d’alimentation, retours
-Technique des postes d’enclenchement et
-dispositifs de protection des trafics routier
-et piétonnier, signaux d’orientation et
-de réglementation
-Installations de transmission, de surveillance
-et installations radio
+4,0
+4,0
+4,0
 
-12
+10,0
+20,0
+10,0
+
+25
+25
+25
+
+10
+5
+10
+
+4,0
+
+20,0
+
+25
+
+5
+
+3,0
+
+10,0
+
+33
+
+10
+
+4,0
+4,0
+
+20,0
+20,0
+
+25
+25
+
+5
+5
+
+4,0
+
+10,0
+
+25
+
+10
+
+3,0
+
+20,0
+
+33
+
+5
+
+4,0
+
+20,0
+
+25
+
+5
 
 742.221
 
-Comptabilité des entreprises concessionnaires
+Comptabilité des entreprises concessionnaires. O du DETEC
 
 Immobilisations
 
-Voitures de chemins de fer et de funiculaires
-Cabines de téléphériques
-Autobus sauf les minibus
-Minibus
-Trolleybus
-Bateaux
-Véhicules de travail et de service
-Remorques destinées au transport de personnes
+1.9
+1.9.1
+
+1.9.2
+1.9.3
+1.9.4
+1.9.5
+
+Amortissements
+Fourchette en %
+
+Durée en années
+
+min.
+
+max.
+
+min.
+
+67
+
+25
+
+67
+20
+67
+80
+20
+
+25
+5
+20
+25
+10
+
+20,0
+
+50
+
+5
+
+20,0
+
+10
+
+5
+
+10,0
+5,0
+
+14
+40
+
+10
+20
+
+10,0
+
+20,0
+
+10
+
+5
+
+3,0
+
+25,0
+
+33
+
+4
+
+3,0
+3,0
+
+20,0
+4,0
+
+33
+33
+
+5
+25
+
+3,0
+
+5,0
+
+33
+
+20
+
+max.
+
+Installations d’accueil et installations
+à ciel ouvert destinées à l’accès, à
+l’exploitation et à l’entretien
+1,5
+4,0
+Installations d’accueil (quais, marquises,
+passages inférieurs et supérieurs, escaliers,
+rampes, ameublement des quais [y c. équipement des salles d’attente, signalétique, etc.])
+1,5
+4,0
+Ascenseurs, escaliers roulants
+5,0 20,0
+Autres installations d’accueil
+1,5
+5,0
+Accès du trafic marchandises
+1,25 4,0
+Installations de débarquement pour la navigation 5,0 10,0
+
+1.10
+
+Gares de triage (subdivision et fourchettes
+comme pour le reste de l’infrastructure
+ferroviaire)
+
+1.11
+
+Véhicules ferroviaires de travail et de service
+destinés à l’infrastructure
+2,0
+
+1.12 Véhicules routiers et bateaux
+1.12.1 Véhicules routiers de travail et de service
+10,0
+1.12.1 Remorques destinées au transport de personnes
 et d’objets
-Appareils de vente, de contrôle des accès
-et de comptage
-Appareils mobiles et stationnaires,
-y compris les supports de fixation et les artères
-d’alimentation en énergie
-Biens meubles (équipement des locaux,
-appareils et outils)
-Biens meubles y compris matériel informatique
-(hardware)
+7,0
+1.12.3 Bateaux
+2,5
+1.13
+
+Appareils de vente et biens meubles
+(équipement de locaux, appareils et outils)
+1.13.1 Appareils de vente, horodateurs, appareils
+de contrôle des accès et de comptage
+1.13.2 Biens meubles, matériel et logiciels informatiques, inventaire des locaux de vente et
+superstructures mobiles de véhicules
+1.14
+
+Si attribué à l’infrastructure selon
+l’art. 62, al. 2, LCdF15 (location fixée sur la
+base des coûts)
+1.14.1 Installations destinées à l’entretien quotidien
+du matériel roulant
+1.14.2 Usines électriques et lignes de transport
+1.14.3 Installations de vente (inventaire des locaux
+de vente)
+15
+
+RS 742.101
+
+13
+
+742.221
+
+Chemins de fer
+
+Immobilisations
+
+Amortissements
+
+1.14.4 Locaux pour exploitations annexes, locaux
+de service pour entreprises de transport
+ferroviaire
+
+2
+
+2.1.2
+
+2.1.3
+2.1.4
+
+Durée en années
+
+min.
+
+max.
+
+max.
+
+min.
+
+2,0
+
+5,0
+
+50
+
+20
+
+Installations avec subdivision prescrite en installations
+secondaires
+
+Immobilisations
+
+2.1
+2.1.1
+
+Fourchette en %
+
+Véhicules et cabines
+Véhicules moteurs
+ferroviaires électriques
+Véhicules moteurs
+ferroviaires et trains
+automoteurs à
+combustion
+Voitures de chemins de
+fer et de funiculaires
+Cabines de
+téléphériques
+
+Installations secondaires
 
 Amortissements
 Fourchette en %
@@ -1035,97 +1333,158 @@ max.
 
 min.
 
-3,0
-4,0
-7,0
-12,0
-5,0
-3,0
-10,0
-7,0
+2,5
 
 5,0
-10,0
-10,0
-15,0
-10,0
-5,0
-20,0
-10,0
 
-33
-25
-14
-8
+40
+
 20
-33
-10
+
+4,0
+
+7,0
+
+25
+
 14
 
+2,5
+
+5,0
+
+40
+
 20
-10
-10
-7
-10
-20
-5
-10
+
+4,0
 
 10,0
 
-20,0
+25
 
 10
 
-5
-
-5,0
-
-25,0
+10,0
+10,0
 
 20
+20
 
-4
+10
+10
 
 20,0
-
-33
-
-5
-
-4,0
-4,0
-5,0
-
-33
-33
-33
-
-25
-25
-20
-
-Si attribué à l’infrastructure selon l’art. 62, al. 2,
-LCdF12 (location fixée sur la base des coûts)
-Installations destinées à l’entretien quotidien
-3,0
-du matériel roulant
-Usines électriques et lignes de transport
-3,0
-Installations de vente
-3,0
-Locaux pour exploitations annexes, locaux de
-3,0
-service pour entreprises de transport ferroviaire
-
-12
-
-RS 742.101
 
 13
 
-742.221
+5
+
+20,0
+
+10
+
+5
+
+12,0
+
+25
+
+8
+
+Installations secondaires des installations
+2.1.1 à 2.1.4:
+Appareillage électrique
+destiné à la traction et à
+la sécurité
+5,0
+Installations de confort 5,0
+Systèmes d’information
+des passagers / climatiseurs post-installés
+8,0
+Eléments de construction (notamment de
+bogies et d’articulation) 10,0
+Moteurs de traction à
+combustion
+4,0
 
 14
+
+742.221
+
+Comptabilité des entreprises concessionnaires. O du DETEC
+
+Immobilisations
+
+2.2
+2.2.1
+2.2.2
+2.2.3
+
+Bus
+Autobus sauf les
+minibus
+Minibus
+Trolleybus
+
+Installations secondaires
+
+Amortissements
+Fourchette en %
+
+Durée en années
+
+min.
+
+max.
+
+max.
+
+min.
+
+7,0
+
+10,0
+
+14
+
+10
+
+12,0
+5,0
+
+15,0
+10,0
+
+8
+20
+
+7
+10
+
+10,0
+
+20
+
+10
+
+20,0
+
+13
+
+5
+
+Installations secondaires des installations
+2.2.1 à 2.2.3:
+Installations de confort 5,0
+Systèmes d’information
+des passagers
+8,0
+
+15
+
+742.221
+
+16
 
 Chemins de fer
