@@ -3,181 +3,175 @@ jurisdiction: "SH"
 number: "161.110"
 title: "Dekret über die Einteilung des Kantons Schaffhausen in Wahlkreise für die Wahl des Kantonsrates und die Zahl der in diesen Wahlkreisen zu wählenden Mitglieder"
 lang: "de"
-version: "2012-04-10"
-source: "https://www.lexfind.ch/tolv/73342/de"
+version: "2016-03-01"
+source: "https://www.lexfind.ch/tolv/73343/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14505"
 format: "pdf"
 ---
 
 161.110
+
 Dekret
 über die Einteilung des Kantons Schaffhausen
 in Wahlkreise für die Wahl des Kantonsrates
-und die Zahl der in diesen Wahlkreisen
-zu wählenden Mitglieder
-vom 24. November 2003
+und die Zahl der in diesen Wahlkreisen zu
+wählenden Mitglieder
+vom 26. Oktober 2015
 
 Der Kantonsrat Schaffhausen,
 gestützt auf Art. 25 Abs. 3 der Kantonsverfassung sowie aufgrund
-4)
-des Ergebnisses der eidgenössischen Volkszählung 2010,
+der vom Volkswirtschaftsdepartement herausgegebenen ständigen
+Bevölkerungszahl per 31. Dezember 2014,
 beschliesst als Dekret:
-§ 1
-Die Zahl der Vetreterinnen und Vertreter der einzelnen Wahlkreise
-wird im Verhältnis der durch die letzte eidgenössische Volkszählung ermittelten Einwohnerzahlen festgelegt.
-§ 2
-Der Kanton Schaffhausen wird für die Wahl des Kantonsrates in
-4)
+§1
+Die Zahl der Vertreterinnen und Vertreter der einzelnen Wahlkreise
+wird im Verhältnis der vom Volkswirtschaftsdepartement herausgegebenen ständigen Bevölkerungszahl per Ende des zweiten der
+Kantonsratswahl vorangehenden Jahres festgelegt.
+§2
+1 Der Kanton Schaffhausen wird für die Wahl des Kantonsrates in
 folgende sechs Wahlkreise eingeteilt:
-1
 
-1.
-
-Wahlkreis Schaffhausen
+1. Wahlkreis Schaffhausen
 umfassend die Stadt Schaffhausen
 
-2.
-
-Wahlkreis Klettgau
-umfassend die Gemeinden Hallau, Beggingen, Beringen, Gächlingen, Guntmadingen,
-Löhningen, Neunkirch, Oberhallau,
-Schleitheim, Siblingen, Trasadingen und
-Wilchingen
-Wahlkreis Neuhausen
-umfassend die Gemeinde Neuhausen am
-Rheinfall
-
-3.
-
 Einwohnerzahl
-34'943
-15'453
+35'977
 
-10'185
+2. Wahlkreis Klettgau
+umfassend die Gemeinden Hallau, Beggingen, Beringen, Gächlingen, Löhningen, Neunkirch, Oberhallau, Schleitheim, Siblingen, Trasadingen und Wilchingen
 
-Amtsblatt 2003, S. 1677.
+16'428
+
+Amtsblatt 2016, S. 331
 Schaffhauser Rechtsbuch 1997
 
-1/2013
+1/2017
 
 1
 
 161.110
 
-Wahlkreise für die Wahl des Kantonsrates
+Dekret Einteilung Wahlkreise für die Wahl des KR
 
-4.
+3. Wahlkreis Neuhausen
+umfassend die Gemeinde Neuhausen
+am Rheinfall
 
-Wahlkreis Reiat
+10'318
+
+4. Wahlkreis Reiat
 umfassend die Gemeinden Thayngen,
-Bargen, Büttenhardt, Dörflingen, Lohn,
-Merishausen und Stetten
-Wahlkreis Stein
-umfassend die Gemeinden Stein am Rhein,
-Buch, Hemishofen und Ramsen
-Wahlkreis Buchberg-Rüdlingen
-umfassend die Gemeinden Buchberg und
-Rüdlingen
+Bargen, Büttenhardt, Dörflingen,
+Lohn, Merishausen und Stetten
 
-5.
+9'765
 
-6.
+5. Wahlkreis Stein
+umfassend die Gemeinden Stein am
+Rhein, Buch, Hemishofen und Ramsen
+
+5'504
+
+6. Wahlkreis Buchberg-Rüdlingen
+umfassend die Gemeinden Buchberg
+und Rüdlingen
+
+1'587
 
 Total
 
-8'986
+79'579
 
-5'222
+2 Bei den aus mehreren Gemeinden bestehenden Wahlkreisen gilt
+die erstgenannte Gemeinde als Hauptort.
 
-1'567
+§3
+1 Die Zahl der Personen, die in einem Wahlkreis wohnhaft sind, wird
+durch den Zuteilungs-Divisor geteilt und zur nächstgelegenen ganzen Zahl gerundet. Das Ergebnis bezeichnet die Anzahl Sitze, die
+im betreffenden Wahlkreis zu vergeben sind.
+2 Der Zuteilungs-Divisor wird so festgelegt, dass beim Verfahren
+nach Abs. 1 genau 60 Sitze vergeben werden.
 
-76'356
-
-Bei den aus mehreren Gemeinden bestehenden Wahlkreisen gilt die erstgenannte Gemeinde als Hauptort.
-2
-
-§ 3
-
-4)
-
-Die 60 Sitze des Kantonsrates werden den sechs Wahlkreisen
-nach ihrer Einwohnerzahl zugeteilt. Bei Wahlkreisen mit den grössten Restzahlen wird auf die nächste ganze Zahl aufgerundet. Demnach ergibt sich folgende Sitzverteilung:
-Wohnbevölkerung 76'356 : 60 = 1272,6
-1.
-2.
-3.
-4.
-5.
-6.
-Total
+§4
+Die 60 Sitze des Kantonsrates werden gestützt auf das Verfahren
+gemäss § 3 wie folgt auf die Wahlkreise verteilt:
+Zuteilungs-Divisor: 1'312
 
 2
 
-Wahlkreis Schaffhausen
-34'943 : 1272,6
-Wahlkreis Klettgau
-15'453 : 1272,6
-Wahlkreis Neuhausen
-10'185 : 1272,6
-Wahlkreis Reiat
-8'986 : 1272,6
-Wahlkreis Stein
-5'222 : 1272,6
-Wahlkreis Buchberg-Rüdlingen
-1'567 : 1272,6
+Quotient
 
-= 27,4580
+Sitze
 
-28 Sitze
+1. Wahlkreis Schaffhausen
+Wohnbevölkerung: 35'977
 
-= 12,1429
+= 27,421
 
-12 Sitze
+27 Sitze
 
-= 8,0033
+2. Wahlkreis Klettgau
+Wohnbevölkerung: 16'428
+
+= 12,521
+
+13 Sitze
+
+Schaffhauser Rechtsbuch 1997
+
+Dekret Einteilung Wahlkreise für die Wahl des KR
+
+161.110
+
+3. Wahlkreis Neuhausen
+Wohnbevölkerung: 10'318
+
+= 7,864
 
 8 Sitze
 
-= 7,0611
+4. Wahlkreis Reiat
+Wohnbevölkerung:
+
+9'765
+
+= 7,443
 
 7 Sitze
 
-= 4,1034
+5. Wahlkreis Stein
+Wohnbevölkerung:
+
+5'504
+
+= 4,195
 
 4 Sitze
 
-= 1,2313
+= 1,210
 
 1 Sitz
+
+6. Wahlkreis Buchberg-Rüdlingen
+Wohnbevölkerung:
+1'587
+Total
+
 60 Sitze
 
-Schaffhauser Rechtsbuch 1997
-
-Wahlkreise für die Wahl des Kantonsrates
-
-161.110
-
-§ 4
-1 Dieses Dekret tritt mit der Veröffentlichung im Amtsblatt in Kraft 1)
-und findet erstmals Anwendung bei der Gesamterneuerung des
-Kantonsrates im Jahre 2004. Es ist in die kantonale Gesetzessammlung aufzunehmen.
-2 Es ersetzt das gleichnamige Dekret vom 15. Juni 1992.
+II.
+Dieses Dekret tritt am 1. März 2016 in Kraft.
+Es ersetzt das gleichnamige Dekret vom 24. November 2003.
+3
+Es ist im Amtsblatt zu veröffentlichen 1) und in die kantonale Gesetzessammlung aufzunehmen.
+1
+2
 
 Fussnoten:
-1) In Kraft getreten am 28. November 2003 (Amtsblatt 2003, S. 1677).
-4) Fassung gemäss KRB vom 2. April 2012, in Kraft getreten am
-10. April 2012 (Amtsblatt 2012, S. 503).
+1) Amtsblatt 2016, S. 331.
 
 Schaffhauser Rechtsbuch 1997
 
-1/2013
+1/2017
 
 3
-
-161.110
-
-4
-
-Wahlkreise für die Wahl des Kantonsrates
-
-Schaffhauser Rechtsbuch 1997
