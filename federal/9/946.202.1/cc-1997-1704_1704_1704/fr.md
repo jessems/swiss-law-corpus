@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/1704_1704_1704"
 title: "Ordonnance du 25 juin 1997 sur l'exportation, l'importation et le transit des biens utilisables à des fins civiles et militaires et des biens militaires spécifiques (Ordonnance sur le contrôle des biens, OCB)"
 short: "OCB"
 lang: "fr"
-version: "2015-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1704_1704_1704/20150101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1704_1704_1704-20150101-fr-pdf-a.pdf"
+version: "2016-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1704_1704_1704/20160301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1704_1704_1704-20160301-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ et des biens militaires spécifiques
 946.202.1
 
 (Ordonnance sur le contrôle des biens, OCB)
-du 25 juin 1997 (Etat le 1er janvier 2015)
+du 25 juin 1997 (Etat le 1er mars 2016)
 
 Le Conseil fédéral suisse,
 vu les art. 2, al. 2, 11 et 22, al. 1, de la loi du 13 décembre 1996 sur le contrôle
@@ -44,8 +44,7 @@ l’objet de mesures internationales de contrôle non obligatoires en droit inte
 
 biens utilisables à des fins civiles et militaires de la liste industrielle de
 l’Arrangement de Wassenaar (WA), du Régime de contrôle de la technologie des
-missiles (MTCR), de la liste des biens à double usage du Groupe des pays
-fournisseurs nucléaires (NSG) et du Groupe d’Australie (AG) sont mentionnés dans
+missiles (MTCR), de la liste des biens à double usage du Groupe des pays fournisseurs nucléaires (NSG) et du Groupe d’Australie (AG) sont mentionnés dans
 l’annexe 2.
 
 3 Les biens militaires spécifiques de la liste des munitions de l’Arrangement de Was-
@@ -54,8 +53,7 @@ senaar sont mentionnés dans l’annexe 3.
 4 L’ordonnance est applicable sur le territoire douanier suisse, dans les entrepôts
 
 douaniers ouverts suisses, dans les entrepôts suisses de marchandises de grande
-consommation, dans les dépôts francs sous douane suisses ainsi que dans les
-enclaves douanières suisses.5
+consommation, dans les dépôts francs sous douane suisses ainsi que dans les enclaves douanières suisses.5
 
 RO 1997 1704
 1
@@ -68,8 +66,8 @@ RS 510.10
 Nouvelle teneur selon le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er mars 2002
 (RO 2002 349).
 5
-Nouvelle teneur selon le ch. 63 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes,
-en vigueur depuis le 1er mai 2007 (RO 2007 1469).
+Nouvelle teneur selon le ch. 63 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes, en
+vigueur depuis le 1er mai 2007 (RO 2007 1469).
 
 1
 
@@ -88,8 +86,7 @@ développement: toutes les étapes préalables à la production en série, telle
 que la conception, la recherche, l’analyse, l’élaboration des concepts,
 l’assemblage et l’essai de prototypes, l’élaboration des plans de production
 pilotes et des données de conception, le processus de transformation des
-données de conception en un produit, la conception de configuration, la
-conception d’intégration, plans;
+données de conception en un produit, la conception de configuration, la conception d’intégration, plans;
 
 b.
 
@@ -185,10 +182,8 @@ lesquels sont prévus des allégements ou des exceptions au régime du permis.
 les biens destinés à l’exportation sont destinés, ou pourraient l’être, au développement, à la production ou à l’utilisation d’armes ABC ou de systèmes vecteurs
 destinés à l’engagement d’armes ABC ou à la construction d’installations pour
 armes ABC ou leurs systèmes vecteurs.
-4 Il prend sa décision dans un délai maximal de quatorze jours à compter de la
-
-déclaration de l’exportation. Ce délai peut être prolongé si nécessaire. L’exportation
-est interdite jusqu’à la décision du SECO.
+4 Il prend sa décision dans un délai maximal de quatorze jours à compter de la déclaration de l’exportation. Ce délai peut être prolongé si nécessaire. L’exportation est
+interdite jusqu’à la décision du SECO.
 5 Conformément
 
 à l’art. 15, al. 1, let. b, de la loi du 13 décembre 1996 sur le
@@ -251,9 +246,8 @@ déclarations de destination finale du destinataire;
 f.12 pour l’exportation d’armes à feu13, de leurs accessoires et composants, de
 munitions et composants de munitions: un certificat d’importation de l’Etat
 de destination si le destinataire n’est pas un gouvernement étranger ni une
-entreprise travaillant pour le compte de celui-ci; en lieu et place d’un
-certificat d’importation, il est possible de présenter la preuve que ledit
-certificat n’est pas nécessaire.
+entreprise travaillant pour le compte de celui-ci; en lieu et place d’un certificat d’importation, il est possible de présenter la preuve que ledit certificat
+n’est pas nécessaire.
 Art. 6
 
 Refus du permis individuel
@@ -297,8 +291,8 @@ Nouvelle teneur selon le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1e
 Introduite par le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er mars 2002
 (RO 2002 349).
 Nouvelle expression selon le ch. II 3 de l’annexe 4 à l’O du 2 juil. 2008 sur les armes, en
-vigueur depuis le 12 déc. 2008 (RO 2008 5525). Il a été tenu compte de cette
-mod. dans tout le texte.
+vigueur depuis le 12 déc. 2008 (RO 2008 5525). Il a été tenu compte de cette mod. dans
+tout le texte.
 Nouvelle teneur selon le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er mars 2002
 (RO 2002 349).
 
@@ -395,11 +389,9 @@ s’il subsiste un des motifs de refus selon l’art. 6; ou
 b.
 
 si la personne physique ou morale ou ses organes ont été condamnés, au
-cours des deux années ayant précédé la présentation de la demande, pour
-infraction:
+cours des deux années ayant précédé la présentation de la demande, pour infraction:
 1. à la loi du 13 décembre 1996 sur le contrôle des biens;
-2.20 aux dispositions concernant l’exportation, l’importation et le transit
-figurant dans la loi du 13 décembre 1996 sur le matériel de guerre21, de
+2.20 aux dispositions concernant l’exportation, l’importation et le transit figurant dans la loi du 13 décembre 1996 sur le matériel de guerre21, de
 la loi fédérale du 25 juin 1982 sur les mesures économiques extérieures22 ou de la loi du 21 mars 2003 sur l’énergie nucléaire23;
 3.24 ...
 
@@ -436,8 +428,7 @@ a.
 
 6
 
-les biens mentionnés dans l’annexe 2, partie 2, dont le numéro de liste
-répond au code 0-099, vers les Etats énumérés dans l’annexe 4;
+les biens mentionnés dans l’annexe 2, partie 2, dont le numéro de liste répond au code 0-099, vers les Etats énumérés dans l’annexe 4;
 
 Nouvelle teneur selon le ch. I de l’O du 25 août 1999, en vigueur depuis le 1er oct. 1999
 (RO 1999 2471).
@@ -458,8 +449,7 @@ O sur le contrôle des biens
 
 b.
 
-les biens mentionnés dans l’annexe 2, partie 2, dont le numéro de liste
-répond au code 0-099, si la valeur des biens expédiés ne dépasse pas
+les biens mentionnés dans l’annexe 2, partie 2, dont le numéro de liste répond au code 0-099, si la valeur des biens expédiés ne dépasse pas
 5000 francs;
 
 c.
@@ -531,9 +521,8 @@ des transports de valeurs ou des personnes
 
 Les agents de sécurité accompagnant des transports de valeurs ou des personnes
 n’ont besoin, pour exporter et réimporter des armes à feu et leurs munitions dans le
-cadre de leur activité d’agents de sécurité, que d’une autorisation par arme,
-munitions comprises. Cette autorisation, valable une année, permet des passages
-répétés de la frontière.
+cadre de leur activité d’agents de sécurité, que d’une autorisation par arme, munitions comprises. Cette autorisation, valable une année, permet des passages répétés
+de la frontière.
 Art. 1430
 
 Livraisons à des représentations diplomatiques ou consulaires
@@ -566,8 +555,7 @@ et de la communication après avoir consulté le Service de renseignement de la
 Confédération (SRC).32
 2 S’il n’est pas possible de parvenir à une entente, le Conseil fédéral tranche, sur
 
-proposition du Département fédéral de l’économie, de la formation et de la
-recherche33.
+proposition du Département fédéral de l’économie, de la formation et de la recherche33.
 
 29
 30
@@ -581,12 +569,12 @@ Introduit par le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er mars 2
 (RO 2002 349).
 Nouvelle teneur selon le ch. I de l’O du 25 août 1999, en vigueur depuis le 1er oct. 1999
 (RO 1999 2471).
-Nouvelle teneur selon le ch. 63 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes,
-en vigueur depuis le 1er mai 2007 (RO 2007 1469).
+Nouvelle teneur selon le ch. 63 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes, en
+vigueur depuis le 1er mai 2007 (RO 2007 1469).
 Nouvelle teneur selon le ch. II 22 de l’annexe 4 à l’O du 4 déc. 2009 sur le Service de
 renseignement de la Confédération, en vigueur depuis le 1er janv. 2010 (RO 2009 6937).
 La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de
-l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
+l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937).
 
 O sur le contrôle des biens
 
@@ -599,9 +587,8 @@ Recours à des experts aux fins d’expertises techniques
 1 Le
 
 SECO peut faire appel à d’autres autorités fédérales, à l’Association de
-l’industrie suisse des machines, des équipements électriques et des métaux
-(Swissmem), à la Société suisse des industries chimiques (SSIC), à d’autres
-organisations spécialisées ou à des experts pour des expertises techniques.34
+l’industrie suisse des machines, des équipements électriques et des métaux (Swissmem), à la Société suisse des industries chimiques (SSIC), à d’autres organisations
+spécialisées ou à des experts pour des expertises techniques.34
 
 2 Le personnel des organisations spécialisées et les experts sont tenus au secret de
 fonction au sens de l’art. 320 du code pénal suisse35.
@@ -641,7 +628,7 @@ soumis au régime du permis d’exportation selon l’art. 3, ou en sont exempt�
 termes de l’art. 13, est tenu de faire figurer la mention «exempt de permis» dans la
 déclaration d’exportation.37
 2 Sur demande du SECO, il doit pouvoir être prouvé à n’importe quel moment, par
-la présentation des documents idoines, que l’exportation sans permis a eu lieu
+la présentation des documents idoines, que l’exportation sans permis a eu lieu con-
 
 34
 35
@@ -661,7 +648,7 @@ Nouvelle teneur selon le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1e
 
 Commerce extérieur
 
-conformément au droit. L’obligation de fournir cette preuve expire cinq ans après le
+formément au droit. L’obligation de fournir cette preuve expire cinq ans après le
 placement sous régime douanier.38
 Art. 2139
 
@@ -717,16 +704,16 @@ constituent pas une taxation à l’importation.42
 
 10
 
-Nouvelle teneur selon le ch. 63 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes,
-en vigueur depuis le 1er mai 2007 (RO 2007 1469).
+Nouvelle teneur selon le ch. 63 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes, en
+vigueur depuis le 1er mai 2007 (RO 2007 1469).
 Nouvelle teneur selon le ch. 4 de l’appendice 2 à l’O du 21 nov. 2012, en vigueur depuis
 le 1er janv. 2013 (RO 2012 6781).
 Nouvelle teneur selon le ch. I de l’O du 25 août 1999, en vigueur depuis le 1er oct. 1999
 (RO 1999 2471).
 Nouvelle teneur selon le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er mars 2002
 (RO 2002 349).
-Nouvelle teneur selon le ch. 63 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes,
-en vigueur depuis le 1er mai 2007 (RO 2007 1469).
+Nouvelle teneur selon le ch. 63 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes, en
+vigueur depuis le 1er mai 2007 (RO 2007 1469).
 
 O sur le contrôle des biens
 
@@ -792,8 +779,8 @@ Nouvelle teneur selon le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1e
 (RO 2002 349).
 Nouvelle teneur de la phrase selon le ch. I de l’O du 25 août 1999, en vigueur depuis le
 1er oct. 1999 (RO 1999 2471).
-Nouvelle teneur selon le ch. 63 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes,
-en vigueur depuis le 1er mai 2007 (RO 2007 1469).
+Nouvelle teneur selon le ch. 63 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes, en
+vigueur depuis le 1er mai 2007 (RO 2007 1469).
 Introduit par le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er mars 2002
 (RO 2002 349).
 
@@ -871,9 +858,8 @@ des substances chimiques soumises à autorisation55;
 
 Introduit par le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er mars 2002
 (RO 2002 349).
-Introduit par le ch. I de l’O du 21 nov. 2001 (RO 2002 349). Nouvelle teneur selon le ch.
-II 22 de l’annexe 4 à l’O du 4 déc. 2009 sur le Service de renseignement de la
-Confédération, en vigueur depuis le 1er janv. 2010 (RO 2009 6937).
+Introduit par le ch. I de l’O du 21 nov. 2001 (RO 2002 349). Nouvelle teneur selon le
+ch. II 22 de l’annexe 4 à l’O du 4 déc. 2009 sur le Service de renseignement de la Confédération, en vigueur depuis le 1er janv. 2010 (RO 2009 6937).
 [RO 1992 409, 1994 1328 art. 13 ch. 2, 1995 5654, 1997 506]
 [RO 1983 358, 1991 32]
 [RO 1983 361, 1994 1328 art. 13 ch. 1, 1995 5650]
@@ -924,16 +910,18 @@ Annexe 359
 
 14
 
-Ces annexes et leurs mod. ne sont publiées ni au RO ni au RS (voir RO 2014 4553). Les
-annexes sont disponibles sur Internet à l’adresse www.seco.admin.ch > Thèmes >
-Politique économique extérieure > Contrôles à l’exportation > Produits industriels. Des
-tirés à part des annexes peuvent être obtenus au SECO, secteur contrôles à
-l’exportation/produits industriels. Le texte publié sur Internet fait foi.
-Cette annexes et ses mod. ne sont publiées ni au RO ni au RS (voir RO 2012 1773,
-2014 2507). Les annexes sont disponibles sur Internet à l’adresse www.seco.admin.ch >
-Thèmes > Politique économique extérieure > Contrôles à l’exportation > Produits
-industriels. Des tirés à part des annexes peuvent être obtenus au SECO, secteur contrôles
-à l’exportation/produits industriels. Le texte publié sur Internet fait foi.
+Ces annexes ne sont pas publiées au RO (RO 2014 4553, 2016 493). Elles peuvent être
+commandées au SECO, secteur contrôles à l’exportation/produits industriels,
+Holzikofenweg 36, 3003 Berne ou consultées sur Internet à l’adresse www.seco.admin.ch
+> Economie extérieure et Coopération économique > Contrôles à l’exportation et
+sanctions > Produits industriels et biens militaires spécifiques > Bases légales et listes des
+biens.
+Cette annexe n’est pas publiée au RO (RO 2012 1773, 2014 2507). Elle peut être
+commandée au SECO, secteur contrôles à l’exportation/produits industriels,
+Holzikofenweg 36, 3003 Berne ou consultées sur Internet à l’adresse www.seco.admin.ch
+> Economie extérieure et Coopération économique > Contrôles à l’exportation et
+sanctions > Produits industriels et biens militaires spécifiques > Bases légales et listes des
+biens.
 
 O sur le contrôle des biens
 
@@ -1012,9 +1000,7 @@ le matériel de guerre ni aux annexes 2 et 3 de la présente ordonnance.
 
 3.
 
-Les aéronefs, spécialement conçus ou modifiés pour l’entraînement
-militaire, ayant au maximum deux points d’emport, et les composants
-spécialement conçus.
+Les aéronefs, spécialement conçus ou modifiés pour l’entraînement militaire, ayant au maximum deux points d’emport, et les composants spécialement conçus.
 
 Introduite par le ch. II al. 3 de l’O du 21 nov. 2001, en vigueur depuis le 1er mars 2002
 (RO 2002 349).
@@ -1042,10 +1028,9 @@ Les accords d’association à Schengen comprennent les accords suivants:
 
 a.
 
-Accord du 26 octobre 2004 entre la Confédération suisse, l’Union
-européenne et la Communauté européenne sur l’association de la
-Confédération suisse à la mise en œuvre, à l’application et au
-développement de l’acquis de Schengen65;
+Accord du 26 octobre 2004 entre la Confédération suisse, l’Union européenne et la Communauté européenne sur l’association de la Confédération
+suisse à la mise en œuvre, à l’application et au développement de l’acquis de
+Schengen65;
 
 b.
 
@@ -1063,22 +1048,17 @@ d’asile introduite en Suisse, en Islande ou en Norvège67;
 
 d.
 
-Accord du 28 avril 2005 entre la Confédération suisse et le Royaume de
-Danemark sur la mise en œuvre, l’application et le développement des
-parties de l’acquis de Schengen basées sur les dispositions du Titre IV du
-Traité instituant la Communauté européenne68;
+Accord du 28 avril 2005 entre la Confédération suisse et le Royaume de Danemark sur la mise en œuvre, l’application et le développement des parties
+de l’acquis de Schengen basées sur les dispositions du Titre IV du Traité instituant la Communauté européenne68;
 
 e.
 
-Protocole du 28 février 2008 entre la Confédération suisse, l’Union
-européenne, la Communauté européenne et la Principauté de Liechtenstein
-sur l’adhésion de la Principauté de Liechtenstein à l’accord entre la
-Confédération suisse, l’Union européenne et la Communauté européenne sur
-l’association de la Confédération suisse à la mise en œuvre, à l’application et
-au développement de l’acquis de Schengen69.
+Protocole du 28 février 2008 entre la Confédération suisse, l’Union européenne, la Communauté européenne et la Principauté de Liechtenstein sur
+l’adhésion de la Principauté de Liechtenstein à l’accord entre la Confédération suisse, l’Union européenne et la Communauté européenne sur l’association de la Confédération suisse à la mise en œuvre, à l’application et au
+développement de l’acquis de Schengen69.
 
-Introduite par le ch. II 3 de l’annexe 4 à l’O du 2 juil. 2008 sur les armes,
-en vigueur depuis le 12 déc. 2008 (RO 2008 5525).
+Introduite par le ch. II 3 de l’annexe 4 à l’O du 2 juil. 2008 sur les armes, en vigueur
+depuis le 12 déc. 2008 (RO 2008 5525).
 RS 0.362.31
 RS 0.362.1
 RS 0.362.32

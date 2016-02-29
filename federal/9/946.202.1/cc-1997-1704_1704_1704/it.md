@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/1704_1704_1704"
 title: "Ordinanza del 25 giugno 1997 sull'esportazione, l'importazione e il transito dei beni utilizzabili a fini civili e militari e dei beni militari speciali (Ordinanza sul controllo dei beni a duplice impiego, OBDI)"
 short: "OBDI"
 lang: "it"
-version: "2015-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1704_1704_1704/20150101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1704_1704_1704-20150101-it-pdf-a.pdf"
+version: "2016-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1704_1704_1704/20160301/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1704_1704_1704-20160301-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ e dei beni militari speciali
 946.202.1
 
 (Ordinanza sul controllo dei beni a duplice impiego, OBDI)
-del 25 giugno 1997 (Stato 1° gennaio 2015)
+del 25 giugno 1997 (Stato 1° marzo 2016)
 
 Il Consiglio federale svizzero,
 visti gli articoli 2 capoverso 2, 11 e 22 capoverso 1 della legge del
@@ -137,7 +137,7 @@ destinazione, di un permesso d’esportazione della Segreteria di Stato dell’e
 [RU 1988 2047, 2000 611, 2007 1469 all. 4 n. 19, 2008 1833 all. n. 1.
 RU 2011 4731 art. 19]. Vedi ora l’O del 12 ott. 2011 (RS 632.14).
 La designazione dell’unità amministrativa è stata adattata in applicazione
-dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1), con
+dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con
 effetto dal 1° gen. 2013.
 Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002
 (RU 2002 349).
@@ -590,7 +590,7 @@ Nuovo testo giusta il n. 63 dell’all. 4 all’O del 1° nov. 2006 sulle dogane
 Nuovo testo giusta il n. II 22 dell’all. 4 all’O del 4 dic. 2009 sul Servizio delle attività
 informative della Confederazione, in vigore dal 1° gen. 2010 (RU 2009 6937).
 La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16
-cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto
+cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto
 dal 1° gen. 2013.
 Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002
 (RU 2002 349).
@@ -690,8 +690,7 @@ regime doganale dell’ammissione temporanea o le importazioni temporanee con
 carnet ATA o con carta di passo non costituiscono un’imposizione all’importazione.44
 Art. 24
 
-Certificati di importazione non reclamati o
-reclamati solo parzialmente
+Certificati di importazione non reclamati o reclamati solo parzialmente
 
 1 Se i beni per i quali è stato rilasciato un certificato di importazione non sono im-
 
@@ -856,14 +855,22 @@ O sul controllo dei beni a duplice impiego
 
 946.202.1
 Allegati 1 e 258
+Allegato 359
 
 58
 
-I testi di questi all. non sono pubblicati né nella RU né nella RS (vedi RU 2014 4553). Il
-testo degli all. 1 e 2 possono essere ottenuti gratuitamente presso la SECO, Controlli
-all’esportazione, Holzikofenweg 36, 3003 Berna, oppure consultati gratuitamente sul sito
-Internet della SECO: www.seco.admin.ch >Temi > Politica economica esterna > Controlli
-delle esportazioni > Prodotti industriali
+59
+
+I testi di questi all. non sono pubblicati nella RU (RU 2014 4553 e 2016 493). È possibile
+ordinarli presso la SECO, Controlli all’esportazione, Holzikofenweg 36, 3003 Berna,
+oppure consultarli al sito Internet: www.seco.admin.ch > Politica economica esterna e
+cooperazione economica > Controlli all’esportazione e sanzioni > Prodotti industriali e
+beni militari speciali > Legge e elenchi dei beni.
+Il testo di questo all. non è pubblicato nella RU (RU 2012 1773, 2014 2507). È possibile
+ordinarlo presso la SECO, Controlli all’esportazione, Holzikofenweg 36, 3003 Berna,
+oppure consultarlo al sito Internet www.seco.admin.ch > Politica economica esterna e
+cooperazione economica > Controlli all’esportazione e sanzioni > Prodotti industriali e
+beni militari speciali > Legge e elenchi dei beni.
 
 13
 
@@ -871,21 +878,6 @@ delle esportazioni > Prodotti industriali
 
 Commercio con l’estero
 
-Allegato 359
-
-59
-
-14
-
-Il testo di questo all. non é pubblicati né nella RU né nella RS (vedi RU 2012 1773,
-2014 2507). Il testo dell’all. 3 può essere ordinato presso la SECO, Controlli
-all’esportazione, Holzikofenweg 36, 3003 Berna, oppure consultato gratuitamente
-sul sito Internet della SECO: www.seco.admin.ch > Temi > Politica economica esterna >
-Controlli delle esportazioni > Prodotti industriali
-
-O sul controllo dei beni a duplice impiego
-
-946.202.1
 Allegato 460
 (art. 8 e 13)
 
@@ -922,26 +914,23 @@ Ungheria
 
 60
 
+14
+
 Nuovo testo giusta il n. I dell’O del DEFR del 1° lug. 2005, in vigore dal 1° ago. 2005
 (RU 2005 3537).
 
-15
+O sul controllo dei beni a duplice impiego
 
 946.202.1
-
-Commercio con l’estero
-
 Allegato 561
 (art. 3 cpv. 1)
 
-Beni non soggetti ai controlli delle esportazioni concordati
-a livello internazionale
+Beni non soggetti ai controlli delle esportazioni concordati a
+livello internazionale
 
 61
 62
 63
-
-16
 
 1.
 
@@ -968,9 +957,12 @@ Introdotto dal n. II cpv. 3 dell’O del 21 nov. 2001, in vigore dal 1° mar. 20
 all. 4 n. 11. RU 2008 5525 allegato n. I 1]. Vedi ora l’O del 12 lug. 2008 (RS 514.541).
 RS 941.41
 
-O sul controllo dei beni a duplice impiego
+15
 
 946.202.1
+
+Commercio con l’estero
+
 Allegato 664
 (art. 13 cpv. 4)
 
@@ -983,6 +975,8 @@ Gli accordi di associazione alla normativa di Schengen comprendono:
 67
 68
 69
+
+16
 
 a.
 
@@ -1024,11 +1018,3 @@ RS 0.362.1
 RS 0.362.32
 RS 0.362.33
 RS 0.362.311
-
-17
-
-946.202.1
-
-18
-
-Commercio con l’estero
