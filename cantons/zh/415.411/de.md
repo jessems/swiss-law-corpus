@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "415.411"
 title: "Organisationsreglement der Rechtswissenschaftlichen Fakultät der Universität Zürich"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/121103/de"
+version: "2016-03-01"
+source: "https://www.lexfind.ch/tolv/121106/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21911"
 format: "pdf"
 ---
@@ -52,8 +52,8 @@ oder Prodekane,
 2.
 Verleihung akademischer Titel nach Massgabe der Promotionsund Prüfungsordnungen,
 3.
-Ausstellung besonderer Prüfungsausweise, insbesondere für
-den ersten Teil des Lizenziats und für Nachdiplomstudien,
+Ausstellung besonderer Prüfungsausweise, insbesondere für den
+ersten Teil des Lizenziats und für Nachdiplomstudien,
 4.
 Bewilligung von Gastprofessuren,
 5.
@@ -70,34 +70,31 @@ Erteilung von Lehraufträgen,
 10.
 Entsendung von Mitgliedern in gesamt- und ausseruniversitäre
 Ämter und Kommissionen,
-10 a.5 Wahl der oder des Delegierten für Aussenbeziehungen,
 4
 
 1.
 
-1. 10. 07 - 58
+1. 4. 16 - 92
 
 1
 
 415.411
-11.4
-
-Delegation und
-Beizug weiterer
-Personen
 
 Rechtswissenschaftliche Fakultät, Organisationsreglement
 
-Wahl des Vorstands und der Geschäftsleiterin oder des Geschäftsleiters des Rechtswissenschaftlichen Instituts sowie der
-Leiterin oder des Leiters der Stabsstelle des Dekanats.
+10a.5 Wahl der oder des Delegierten für Aussenbeziehungen,
+11.4 Wahl des Vorstands und der Geschäftsleiterin oder des Geschäftsleiters des Rechtswissenschaftlichen Instituts sowie der Leiterin
+oder des Leiters der Stabsstelle des Dekanats.
+Delegation und
+Beizug weiterer
+Personen
 
 § 2.4 1 Die Fakultätsversammlung kann ihre Aufgaben im Einzelfall delegieren, soweit dies das übergeordnete Recht zulässt.
 2 An der Fakultätsversammlung nehmen die Leiterin oder der Leiter der Stabsstelle des Dekanats sowie die Geschäftsleiterin oder der
 Geschäftsleiter des Rechtswissenschaftlichen Instituts mit beratender
 Stimme teil.
 3 Die Fakultätsversammlung kann weitere Personen, die ihr nicht
-angehören, mit beratender Stimme an ihren Sitzungen teilnehmen
-lassen.
+angehören, mit beratender Stimme an ihren Sitzungen teilnehmen lassen.
 
 B. Fakultätsausschuss5
 Zusammensetzung
@@ -121,20 +118,15 @@ C. Fakultätsvorstand6
 Zusammensetzung
 und Wahl
 
-§ 3.4 1 Der Fakultätsvorstand setzt sich zusammen aus der Dekanin oder dem Dekan sowie zwei Prodekaninnen oder Prodekanen.
-2 Die Dekanin oder der Dekan sowie die Prodekanin oder der Prodekan Lehre werden von der Fakultätsversammlung auf eine Amtsdauer von zwei Jahren gewählt. Wiederwahl ist möglich. In der Regel
-wird die Prodekanin oder der Prodekan Lehre für die darauf folgende
-Amtsdauer als Dekanin oder Dekan zur Wahl vorgeschlagen.6
+§ 3.8 1 Der Fakultätsvorstand setzt sich zusammen aus der Dekanin oder dem Dekan sowie zwei Prodekaninnen oder Prodekanen.
+2 Die Mitglieder des Fakultätsvorstandes werden von der Fakultätsversammlung auf eine Amtsdauer von vier Jahren gewählt. Wiederwahl
+ist möglich.
 
 2
 
 Rechtswissenschaftliche Fakultät, Organisationsreglement
 
 415.411
-
-3 Die Prodekanin oder der Prodekan Ressourcen wird von der
-Fakultätsversammlung auf eine Amtsdauer von vier Jahren gewählt.
-Wiederwahl ist möglich.6
 
 § 4.4 1 Der Fakultätsvorstand erstellt zuhanden der Universitäts- Aufgaben6
 leitung
@@ -162,13 +154,14 @@ Prodekaninnen oder Prodekane sowie der Leiterin oder des Leiters
 der Stabsstelle des Dekanats.6
 3 Sie oder er ist überdies zuständig für Strategie und Planung, Professorenschaft, Berufungen, Habilitationen, Nachwuchsförderung und
 Forschung.
-4 Sie oder er ist für alle Angelegenheiten zuständig, die keinem anderen Organ übertragen sind.
+4 Sie oder er ist für alle Angelegenheiten zuständig, die keinem
+anderen Organ übertragen sind.
 § 4 b.3 Die Prodekanin oder der Prodekan Lehre ist zuständig für Prodekanin
 oder Prodekan
 Fragen des Studiums und für das Prüfungswesen.
 Lehre
 
-1. 10. 07 - 58
+1. 4. 16 - 92
 
 3
 
@@ -180,8 +173,8 @@ Prodekanin
 oder Prodekan
 Ressourcen
 
-§ 4 c.3 1 Die Prodekanin oder der Prodekan Ressourcen ist zuständig für Personelles (ohne Professorenschaft), Räume, Finanzen,
-EDV und Bibliothek.
+§ 4 c.3 1 Die Prodekanin oder der Prodekan Ressourcen ist zuständig für Personelles (ohne Professorenschaft), Räume, Finanzen, EDV
+und Bibliothek.
 2 Sie oder er ist die Vorsteherin oder der Vorsteher des Rechtswissenschaftlichen Instituts und überwacht die Tätigkeit der Geschäftsleiterin oder des Geschäftsleiters des Instituts.
 3 . . .7
 
@@ -195,8 +188,8 @@ Prodekane verhindert, so erfolgt die Vertretung durch die Altdekaninnen oder -de
 Delegation von
 Aufgaben
 
-§ 5 a.5 1 Die Fakultätsversammlung wählt auf eine Amtsdauer
-von vier Jahren eine Delegierte oder einen Delegierten für Aussenbeziehungen. Wiederwahl ist möglich.
+§ 5 a.5 1 Die Fakultätsversammlung wählt auf eine Amtsdauer von
+vier Jahren eine Delegierte oder einen Delegierten für Aussenbeziehungen. Wiederwahl ist möglich.
 2 Die Delegierte oder der Delegierte für Aussenbeziehungen knüpft
 und pflegt im Auftrag der Dekanin oder des Dekans Beziehungen zu
 schweizerischen und ausländischen Universitäten und überwacht insbesondere den Vollzug bestehender Kooperationsabkommen.
@@ -225,9 +218,9 @@ Rechtswissenschaftliche Fakultät, Organisationsreglement
 415.411
 
 E. Verfahrensvorschriften6
-§ 7. Einladungen und Traktandenlisten sind spätestens sechs Einberufung
+§ 7. Einladungen und Traktandenlisten sind spätestens sechs Tage Einberufung
 von Sitzungen
-Tage vor dem Sitzungsdatum zu versenden.
+vor dem Sitzungsdatum zu versenden.
 § 8. Anträge auf Behandlung eines Traktandums sind der Deka- Anträge von
 nin oder dem Dekan spätestens vierzehn Tage vor Sitzungsbeginn Mitgliedern
 der Fakultätsschriftlich einzureichen.
@@ -236,11 +229,10 @@ versammlung
 für die Mitglieder Amtspflicht.
 Anwesenheits2 Die Fakultätsversammlung und die übrigen Gremien sind bequorum
 schlussfähig, wenn mindestens die Hälfte der stimmberechtigten Mitglieder anwesend ist.
-3 Mit Ausnahme von Wahlgeschäften können ordnungsgemäss angekündigte Geschäfte von einer geringeren Zahl von Mitgliedern
-behandelt werden, wenn sie von mindestens vier Fünfteln der anwesenden Stimmberechtigten als dringlich erklärt werden.
-§ 10. 1 Beschlüsse werden unter Vorbehalt abweichender Rege- Abstimmungen
-lungen mit einfacher Mehrheit der abgegebenen Stimmen gefasst;
-Stimmenthaltungen fallen ausser Betracht.
+3 Mit Ausnahme von Wahlgeschäften können ordnungsgemäss angekündigte Geschäfte von einer geringeren Zahl von Mitgliedern behandelt werden, wenn sie von mindestens vier Fünfteln der anwesenden
+Stimmberechtigten als dringlich erklärt werden.
+§ 10. 1 Beschlüsse werden unter Vorbehalt abweichender Regelun- Abstimmungen
+gen mit einfacher Mehrheit der abgegebenen Stimmen gefasst; Stimmenthaltungen fallen ausser Betracht.
 2 Die Teilnahme an Abstimmungen ist wie folgt beschränkt:
 1. bei Prüfungsleistungen (einschliesslich Doktorat) auf Personen,
 welche die betreffende Prüfung abgelegt haben,
@@ -251,13 +243,12 @@ und Professoren sowie auf Assistenzprofessorinnen und -professoren
 beschränkt.
 4 Die oder der Vorsitzende stimmt mit; bei Stimmengleichheit zählt
 ihre oder seine Stimme doppelt.
-5 Abstimmungen erfolgen durch Handerheben, wenn nicht die
-Mehrheit der anwesenden Stimmberechtigten eine geheime Abstimmung verlangt.
+5 Abstimmungen erfolgen durch Handerheben, wenn nicht die Mehrheit der anwesenden Stimmberechtigten eine geheime Abstimmung verlangt.
 6 Abstimmungen über Anträge in Berufungs- und Beförderungsgeschäften sowie über Ehrenpromotionen sind geheim.
 § 11. 1 Eine Wahl bedarf des absoluten Mehrs der abgegebenen Wahlen
 Stimmen; Stimmenthaltungen fallen ausser Betracht.
 
-1. 10. 07 - 58
+1. 4. 16 - 92
 
 5
 
@@ -307,23 +298,27 @@ Rechtswissenschaftliche Fakultät, Organisationsreglement
 415.411
 
 G. Schlussbestimmungen6
-§ 14. Dieses Reglement tritt am Tag nach der Genehmigung Inkrafttreten
-durch die Erweiterte Universitätsleitung in Kraft2.
+§ 14. Dieses Reglement tritt am Tag nach der Genehmigung durch Inkrafttreten
+die Erweiterte Universitätsleitung in Kraft2.
 
 1
 
 OS 56, 252.
 In Kraft seit 14. April 1999.
-3 Eingefügt durch URB vom 2. Juli 2003 (OS 59, 63). In Kraft seit 1. März 2004.
-4 Fassung gemäss URB vom 2. Juli 2003 (OS 59, 63). In Kraft seit 1. März 2004.
+3 Eingefügt durch B der Fakultätsversammlung vom 2. Juli 2003 (OS 59, 63). In
+Kraft seit 1. März 2004.
+4 Fassung gemäss B der Fakultätsversammlung vom 2. Juli 2003 (OS 59, 63). In
+Kraft seit 1. März 2004.
 5 Eingefügt durch B der Fakultätsversammlung vom 2. November 2005 (OS 61,
 57). In Kraft seit 1. Januar 2006.
 6 Fassung gemäss B der Fakultätsversammlung vom 2. November 2005 (OS 61,
 57). In Kraft seit 1. Januar 2006.
 7 Aufgehoben durch B der Fakultätsversammlung vom 2. November 2005 (OS
 61, 57). In Kraft seit 1. Januar 2006.
+8 Fassung gemäss B der Erweiterten Universitätsleitung vom 1. Dezember 2015
+(OS 71, 43; ABl 2015-12-18). In Kraft seit 1. März 2016.
 2
 
-1. 10. 07 - 58
+1. 4. 16 - 92
 
 7
