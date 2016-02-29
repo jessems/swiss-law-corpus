@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/58"
 title: "Verordnung des UVEK vom 18. Januar 2011 über das Rechnungswesen der konzessionierten Unternehmen (RKV)"
 short: "RKV"
 lang: "de"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/58/20110101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-58-20110101-de-pdf-a.pdf"
+version: "2016-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/58/20160301/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-58-20160301-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ der konzessionierten Unternehmen
 742.221
 
 (RKV)
-vom 18. Januar 2011 (Stand am 1. Januar 2011)
+vom 18. Januar 2011 (Stand am 1. März 2016)
 
 Das Eidgenössische Departement für Umwelt, Verkehr, Energie und
 Kommunikation (UVEK),
@@ -147,7 +147,7 @@ das BAV allfällige Abweichungen von dieser Verordnung genehmigt hat.
 
 SR 220
 
-Rechnungswesen der konzessionierten Unternehmen
+Rechnungswesen der konzessionierten Unternehmen. V des UVEK
 
 742.221
 
@@ -278,15 +278,16 @@ lungskosten zu aktivieren.
 aktivieren, wenn die Aktivierungsuntergrenze überschritten ist. Die Nutzungsdauer
 und der Abschreibungssatz von erweiterten Anlagen sind mit deren Inbetriebnahme
 neu zu bestimmen.
-4 Effektive oder hochgerechnete Anlagenwerte und Wertberichtigungen von ersetz-
 
-ten Teilen oder ersetztem Material sind auszubuchen.
 4
 
-Rechnungswesen der konzessionierten Unternehmen
+Rechnungswesen der konzessionierten Unternehmen. V des UVEK
 
 742.221
 
+4 Effektive oder hochgerechnete Anlagenwerte und Wertberichtigungen von ersetz-
+
+ten Teilen oder ersetztem Material sind auszubuchen.
 5 Restbuchwerte von Anlagen sind über die Erfolgsrechnung zu verbuchen.
 6 Das Unternehmen muss eine Kostengrenze festlegen, unterhalb welcher die Anla-
 
@@ -298,10 +299,27 @@ Abschreibungen und Wertberichtigungen
 1 Abschreibungen für die Anlagen des regionalen Personenverkehrs und der Infra-
 
 struktur sind innerhalb der im Anhang festgelegten Bandbreiten der Abschreibungssätze vorzunehmen. Die Abschreibungsdauer beginnt mit der kommerziellen Inbetriebnahme und endet mit der kommerziellen Ausserbetriebnahme.
-2 Weist das Unternehmen besondere Bau- und Betriebsverhältnisse nach oder be-
+1bis Werden vor Ablauf der Nutzungsdauer einer Anlage einzelne Anlageteile ersetzt
+oder erneuert, so kann die Anlage aufgrund einer Unterteilung in eine Hauptanlage
+und Unteranlagen aktiviert und abgeschrieben werden. Sind im Anhang Unteranlagen aufgeführt, so bedarf eine davon abweichende Unterteilung einer Bewilligung.
+Die Unterteilung der Anlage muss in der Anlagen- und Abschreibungsrechnung
+ersichtlich sein.5
+2 Auf Gesuch des Unternehmens kann das BAV einen abweichenden Abschrei-
 
-gründet es eine Abweichung der wahrscheinlichen Nutzungsdauer von der Bandbreite der Abschreibungsdauer, so kann das BAV auf Gesuch einen abweichenden
-Abschreibungssatz bewilligen.
+bungssatz bewilligen, wenn das Unternehmen:
+a.
+
+besondere Bau- und Betriebsverhältnisse nachweist;
+
+b.
+
+eine Abweichung der wahrscheinlichen Nutzungsdauer von der Bandbreite
+der Abschreibungsdauer begründet; oder
+
+c.
+
+andere als die im Anhang aufgeführten Unteranlagen abschreiben möchte.6
+
 3 A-Fonds-perdu-Beiträge der öffentlichen Hand und von Dritten für aktivierbare
 
 Investitionen, insbesondere für Tunnel-Ausbrucharbeiten, sind so zu verbuchen, dass
@@ -321,6 +339,20 @@ mässig über die neu festgelegte verbleibende Nutzungsdauer abzuschreiben.
 
 (Veräusserungserfolge) sind in der Sparte zu verbuchen, die die Kosten der Anlage
 getragen hat.
+5
+6
+
+Eingefügt durch Ziff. I der V des UVEK vom 5. Febr. 2016, in Kraft seit 1. März 2016
+(AS 2016 597).
+Fassung gemäss Ziff. I der V des UVEK vom 5. Febr. 2016, in Kraft seit 1. März 2016
+(AS 2016 597).
+
+5
+
+742.221
+
+Eisenbahnen
+
 4 Im direkten Zusammenhang mit einer geplanten Erneuerung oder Erweiterung oder
 
 einem geplanten Ersatz vorhersehbare Veräusserungserfolge der Sparte Infrastruktur
@@ -338,19 +370,12 @@ sowie das Prinzip der Vollkostenrechnung sind einzuhalten.
 2 Unternehmen unter gemeinsamer Leitung können die Betriebskosten- und Leis-
 
 tungsrechnung über mehr als eine juristische Person führen.
-
-5
-
-742.221
-
-Eisenbahnen
-
 3 Auf Gesuch hin kann das BAV bewilligen, dass die Betriebskosten- und Leistungs-
 
 rechnung nur über einen Teilbereich des Unternehmens geführt wird.
 4 Führt ein Unternehmen in der Betriebskosten- und Leistungsrechnung eine Sparte
 
-Infrastruktur, so gilt Artikel 66 Absatz 3 EBG5 als erfüllt.
+Infrastruktur, so gilt Artikel 66 Absatz 3 EBG7 als erfüllt.
 Art. 14
 
 Planrechnung
@@ -378,7 +403,18 @@ der Markterlöse, der Kosten und der Abgeltungen identisch sein.
 2 In der Betriebskosten- und Leistungsrechnung sind die Summen der Markterlöse,
 
 der Kosten und der Abgeltungen aller Angebote derselben Sparte separat auszuweisen.
+
+7
+
+6
+
+SR 742.101
+
+Rechnungswesen der konzessionierten Unternehmen. V des UVEK
+
 Art. 16
+
+742.221
 
 Mindestgliederung der Markterlöse
 
@@ -416,17 +452,7 @@ d.
 
 source für Dritte mehr als 10 Prozent der gesamten Leistung dieser Ressource, so
 gelten die damit erzielten Erlöse nicht als Nebenerlöse nach Artikel 29 Absatz 8 der
-5
-
-6
-
-SR 742.101
-
-Rechnungswesen der konzessionierten Unternehmen
-
-742.221
-
-Verordnung vom 11. November 20096 über die Abgeltung des regionalen Personenverkehrs. Solche Leistungen sind als Nebengeschäft zu führen.
+Verordnung vom 11. November 20098 über die Abgeltung des regionalen Personenverkehrs. Solche Leistungen sind als Nebengeschäft zu führen.
 4 In der Sparte Infrastruktur sind die Markterlöse mindestens wie folgt separat aus-
 
 zuweisen:
@@ -452,6 +478,9 @@ Mindestgliederung der Kosten
 1 In der Sparte regionaler Personenverkehr sind die Kosten, die Leistungsmengen,
 
 die Einheiten und die Kostensätze pro Linie mindestens wie folgt separat auszuweisen:
+
+8
+
 a.
 
 für das Führen der Fahrzeuge;
@@ -470,6 +499,14 @@ für Eisenbahnfahrzeuge, unterteilt in die wesentlichen Typen von Zugskompositio
 d.
 
 für Strassenfahrzeuge oder Schiffe, unterteilt nach Fahrzeugkategorien;
+
+SR 745.16
+
+7
+
+742.221
+
+Eisenbahnen
 
 e.
 
@@ -490,14 +527,10 @@ für die Kürzung des Vorsteuerabzugs aufgrund der Abgeltung.
 2 In der Sparte Infrastruktur sind die Kosten mindestens wie folgt separat auszuwei-
 
 sen:
-
-6
-7
-
 a.
 
 für die Unterhaltskosten der Eisenbahninfrastruktur nach Artikel 62 Absatz 1
-EBG7;
+EBG9;
 
 b.
 
@@ -511,15 +544,6 @@ d.
 
 für die Kürzung des Vorsteuerabzugs aufgrund der Abgeltung.
 
-SR 745.16
-SR 742.101
-
-7
-
-742.221
-
-Eisenbahnen
-
 3 In den Linienerfolgsrechnungen der Sparten ohne Abgeltungen des Bundes sind
 
 die Kosten nach den Absätzen 1 und 2 separat auszuweisen, wenn sie von Kostenstellen stammen, die auch für Sparten mit Abgeltungen des Bundes Leistungen
@@ -529,7 +553,7 @@ erbringen.
 leichterungen gewähren.
 5 Wurden Linien mit einem Betriebsvertrag nach Artikel 19 der Verordnung vom
 
-4. November 20098 über die Personenbeförderung ganz oder teilweise auf eine
+4. November 200910 über die Personenbeförderung ganz oder teilweise auf eine
 Drittperson übertragen, so können die Besteller verlangen, dass in der Planrechnung
 die Kosten der gesamten Leistung nach Absatz 1 gegliedert werden.
 Art. 18
@@ -555,15 +579,30 @@ dem regionalen Personenverkehr gutgeschriebene Gewinne aus Nebengeschäften.
 2 In der Sparte Infrastruktur sind die Abgeltungen und allfällige der Infrastruktur
 
 gutgeschriebene Gewinne aus Nebengeschäften mindestens wie folgt separat auszuweisen:
+
+9
+10
+11
+
+8
+
 a.
 
-Abgeltungen nach Artikel 49 EBG9;
+Abgeltungen nach Artikel 49 EBG11;
 
 b.
 
 der Infrastruktur gutgeschriebene Gewinne aus Nebengeschäften.
 
+SR 742.101
+SR 745.11
+SR 742.101
+
+Rechnungswesen der konzessionierten Unternehmen. V des UVEK
+
 Art. 19
+
+742.221
 
 Ausweis der Summen und des Ergebnisses
 
@@ -576,26 +615,11 @@ Nebengeschäften auszuweisen.
 2 Abgrenzungen
 
 zur Finanzbuchhaltung, welche das für die Gewinnverwendung
-nach Artikel 36 PBG oder Artikel 67 EBG10 massgebende Ergebnis beeinflussen,
+nach Artikel 36 PBG oder Artikel 67 EBG12 massgebende Ergebnis beeinflussen,
 sind mindestens pro Sparte auszuweisen. Abgrenzungen zur Finanzbuchhaltung,
 welche die für die Abgeltung massgebenden ungedeckten Kosten beeinflussen, sind
 in der Planrechnung pro Linie oder Strecke auszuweisen.
-
-8
-9
-10
-
-8
-
-SR 745.11
-SR 742.101
-SR 742.101
-
-Rechnungswesen der konzessionierten Unternehmen
-
 Art. 20
-
-742.221
 
 Mittelfristplan
 
@@ -622,7 +646,7 @@ Art. 22
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung des UVEK vom 18. Dezember 199511 über das Rechnungswesen
+Die Verordnung des UVEK vom 18. Dezember 199513 über das Rechnungswesen
 der konzessionierten Transportunternehmungen wird aufgehoben.
 Art. 23
 
@@ -635,202 +659,53 @@ gilt das bisherige Recht sinngemäss.
 2 Die Aktivierung zu Herstellungskosten nach Artikel 10 Absätze 1–3 gilt spätestens
 
 für Anlagen, deren Realisierung im Jahr 2013 beginnt.
-Art. 24
 
-Inkrafttreten
+12
+13
 
-Diese Verordnung tritt rückwirkend auf den 1. Januar 2011 in Kraft.
-
-11
-
+SR 742.101
 [AS 1996 458, 1999 1425]
 
 9
 
 742.221
+Art. 24
 
 Eisenbahnen
 
-Anhang
-(Art. 11)
+Inkrafttreten
 
-Bandbreiten der Abschreibungssätze
-Anlagen
+Diese Verordnung tritt rückwirkend auf den 1. Januar 2011 in Kraft.
 
-Abschreibungen
-Bandbreite
-
-Grundstücke
-Aufwendungen für Grundstücke
-Aktivierte Entschädigungen im Zusammenhang
-mit Grundstücken
-Hochbau für Betrieb, Zugang, Verkauf,
-Unterhalt und Verwaltung
-Gebäude
-Gebäude in Leichtbauweise (Einstellhallen)
-Tankanlagen, Waschanlagen
-Fahrweg
-Unterbau
-Oberbau
-Seile, Seiltrag- und Druckrollen sowie Gehänge
-von Stand- und Luftseilbahnen
-Antriebs- und Stromversorgungsanlagen
-Fahr-, Speise- und Rückleitungen, Ausrüstung
-der Unterwerke und Gleichrichter
-Schaltanlagen und Schutzschalter
-Antriebe und Bremsen für Stand- und Luftseilbahnen (soweit nicht in den mechanischen und
-elektrischen Einrichtungen enthalten)
-Sicherungs- und Telekommunikationsanlagen
-Stellwerktechnik und Schutzvorrichtungen für den
-Strassen- und Fussgängerverkehr, Orientierungsund Ordnungszeichen
-Fernmelde-, Überwachungs- und Funkanlagen
-Steuerungstechnik für Stand- und Luftseilbahnen
-(soweit nicht in den elektrischen Einrichtungen
-enthalten)
-
-10
-
-Dauer in Jahren
-
-min.
-in Prozent
-
-max.
-in Prozent
-
-max.
-
-min.
-
-0,0
-1,5
-
-0,0
-2,0
-
-–
-67
-
-–
-50
-
-1,5
-3,0
-5,0
-
-2,0
-5,0
-10,0
-
-67
-33
-20
-
-50
-20
-10
-
-1,25
-3,0
-6,0
-
-4,0
-4,0
-20,0
-
-80
-33
-17
-
-25
-25
-5
-
-3,0
-
-4,0
-
-33
-
-25
-
-4,0
-3,0
-
-10,0
-8,0
-
-25
-33
-
-10
-13
-
-4,0
-
-5,0
-
-25
-
-10
-
-4,0
-4,0
-
-10,0
-10,0
-
-25
-25
-
-10
 10
 
 742.221
 
-Rechnungswesen der konzessionierten Unternehmen
+Rechnungswesen der konzessionierten Unternehmen. V des UVEK
+
+Anhang14
+(Art. 11)
+
+Bandbreiten der Abschreibungssätze
+1
+
+Anlagen ohne vorgegebene Unterteilung in Unteranlagen
 
 Anlagen
 
 Abschreibungen
 Bandbreite
 
-Geräte und Programme der elektronischen
-Datenverarbeitung
-Publikumsanlagen sowie Anlagen im Freien
-für Zugang, Betrieb und Unterhalt
-Tiefbau: Perrons, Unter- und Überführungen,
-Strassen, Wege und Plätze
-Hochbau: Gebäude, Wartehallen und
-Bedachungen
-Landungsanlagen für die Schifffahrt
-Öffentliche Anlagen
-Freistehende Verladeanlagen, Strassen,
-Wege und Plätze
-Rangierbahnhöfe
-Unterbau
-Oberbau
-Fahr-, Speise- und Rückleitungen
-Stellwerktechnik und Schutzvorrichtungen
-für den Strassen- und Fussgängerverkehr,
-Orientierungs- und Ordnungszeichen
-Fernmelde-, Überwachungs- und Funkanlagen
-Unterhaltsanlagen für die Infrastruktur
-Gebäude, Gebäude in Leichtbauweise
-Überdachte oder im Freien stehende
-Einrichtungen
-Arbeits- und Dienstfahrzeuge
-für die Infrastruktur
-Fahrzeuge und Kabinen
-Elektrische Schienentriebfahrzeuge
-Treibstoffbetriebene Schienentriebfahrzeuge
-und -züge
-Wagen von Eisenbahnen und Standseilbahnen
-Kabinen von Luftseilbahnen
-Autobusse, ausgenommen Kleinbusse
-Kleinbusse
-
-Dauer in Jahren
+1.1
+1.1.1
+1.1.2
+1.2
+1.2.1
+1.2.2
+1.3
+1.3.1
+1.3.2
+1.3.3
 
 min.
 in Prozent
@@ -842,125 +717,151 @@ max.
 
 min.
 
-10,0
+0,0
 
-20,0
+0,0
 
-10
+–
 
-5
-
-1,5
-
-4,0
-
-67
-
-25
+–
 
 1,5
 
-5,0
+2,0
 
 67
 
-20
+50
 
-5,0
-
-10,0
-
-20
-
-10
-
-1,5
-
-4,0
-
-67
-
-25
-
-1,5
-3,0
-3,0
-4,0
-
-3,0
-4,0
-4,0
-5,0
-
-67
-33
-33
-25
-
-33
-25
-25
-20
-
-4,0
-
-10,0
-
-25
-
-10
-
+Hochbau für Betrieb, Zugang, Verkauf,
+Unterhalt und Verwaltung
+Gebäude
 1,25
-3,0
+Gebäude in Leichtbauweise (Einstellhallen) 3,0
 
+2,0
 5,0
-10,0
 
 80
 33
 
+50
 20
-10
 
-2,0
+10,0
+
+20
+
+10
 
 20,0
 
+33
+
+5
+
+10,0
+
+33
+
+10
+
+1,25
+1,0
+1,25
+
+3,0
+2,0
+3,0
+
+80
+100
+80
+
+33
 50
+33
+
+3,0
+4,0
+1,25
+
+4,0
+20,0
+4,0
+
+33
+25
+80
+
+25
+5
+25
+
+6,0
+
+20,0
+
+17
 
 5
 
 3,0
+
 4,0
 
-5,0
-7,0
-
 33
+
 25
 
-20
-14
+Grundstücke
+Aufwendungen für Grundstücke
+Aktivierte Entschädigungen im Zusammenhang mit Grundstücken
 
+Anlagen und Einrichtungen
+Tankanlagen, Waschanlagen
+5,0
+Mechanische und elektrische Einrichtungen
+in Gebäuden und im Freien
 3,0
-4,0
-7,0
-12,0
+Überdachte oder im Freien stehende Einrichtungen für Unterhaltsanlagen der Infrastruktur
+3,0
 
-5,0
-10,0
-10,0
-15,0
+1.4
+1.4.1
+1.4.2
+1.4.3
 
-33
-25
+Kunstbauten
+Brücken
+Tunnel
+Übrige Kunstbauten
+
+1.5
+1.5.1
+
+Fahrbahn
+Gleisoberbau (Schienen, Schwellen,
+Schotter)
+Weichen, Zahnstangeneinfahrten
+Unterbau (ohne Kunstbauten)
+Seile, Seiltrag- und Druckrollen sowie
+Gehänge von Stand- und Luftseilbahnen
+
+1.5.2
+1.5.3
+1.5.4
+1.6
+1.6.1
 14
-8
 
-20
-10
-10
-7
+Dauer in Jahren
+
+Bahnstrom- und Antriebsanlagen
+Fahrleitungsanlagen
+
+Fassung gemäss Ziff. II der V des UVEK vom 5. Febr. 2016, in Kraft seit 1. März 2016
+(AS 2016 597).
 
 11
 
@@ -972,15 +873,33 @@ Eisenbahnen
 
 Abschreibungen
 Bandbreite
-
-Trolleybusse
-Schiffe
-Arbeits- und Dienstfahrzeuge
-Anhänger für den Personen- und
-Sachentransport
-
 min.
 in Prozent
+
+1.6.2
+1.6.3
+1.6.4
+
+1.7
+1.7.1
+1.7.2
+1.7.3
+1.7.4
+1.7.5
+1.7.6
+
+1.8
+1.8.1
+1.8.2
+
+1.8.3
+1.8.4
+1.8.5
+1.8.6
+1.9
+1.9.1
+
+12
 
 max.
 in Prozent
@@ -989,25 +908,225 @@ max.
 
 min.
 
-5,0
-3,0
-10,0
-7,0
-
-10,0
-5,0
-20,0
+4,0
 10,0
 
-20
+50
 33
+
+25
 10
-14
+
+8,0
+
+33
+
+13
+
+4,0
+4,0
+4,0
+4,0
+
+5,0
+10,0
+10,0
+20,0
+
+25
+25
+25
+25
+
+20
+10
+10
+5
+
+4,0
+
+10,0
+
+25
 
 10
-20
+
+4,0
+
+20,0
+
+25
+
 5
+
+10,0
+
+33
+
 10
+
+20,0
+20,0
+
+25
+25
+
+5
+5
+
+10,0
+
+25
+
+10
+
+20,0
+
+33
+
+5
+
+20,0
+
+25
+
+5
+
+1,5
+
+4,0
+
+67
+
+25
+
+1,5
+
+4,0
+
+67
+
+25
+
+Unterwerke, Gleichrichter und Transformatoren
+2,0
+Schaltposten und übrige Bahnstromanlagen 3,0
+Antriebe und Bremsen für Stand- und
+Luftseilbahnen (soweit nicht in Anlagen
+nach Ziff. 1.3.2 enthalten)
+3,0
+Sicherungsanlagen
+Stellwerke
+Zugbeeinflussung
+Leittechnik Sicherungsanlagen
+Weichenausrüstung
+Bahnübergangsanlagen und übrige
+Sicherungsanlagen
+Steuerungstechnik für Stand- und Luftseilbahnen (soweit nicht in Anlagen nach Ziff.
+1.6.4 enthalten)
+
+Niederspannungs- und Telekomanlagen
+Übertragungssysteme (Kabelanlagen,
+Lichtwellenleiter, Kupferleiter usw.)
+3,0
+Datenkommunikation (Datennetzwerke)
+und Kommunikationssysteme (GSM-R,
+Kundeninformationssysteme, Funkanlagen,
+Telefonie usw.)
+4,0
+Betriebsleitstelle
+4,0
+Stromversorgungen (Nieder- und Kleinspannungseinspeisung, Schaltgerätekombinationen, Hilfs- und Ersatzstromanlagen)
+4,0
+Sicherheit und Überwachung: Brandmel-de-, Intrusions- und Schliessanlagen, Fahrleitungssignalisation
+3,0
+Übrige Niederspannungs- und Telekomanlagen
+4,0
+Publikumsanlagen sowie Anlagen im
+Freien für Zugang, Betrieb und Unterhalt
+Publikumsanlagen (Perronkörper, Perrondächer, Unter- und Überführungen, Treppen, Rampen, Perron-Möblierung [inkl.
+
+Dauer in Jahren
+
+742.221
+
+Rechnungswesen der konzessionierten Unternehmen. V des UVEK
+
+Anlagen
+
+Abschreibungen
+Bandbreite
+
+1.9.2
+1.9.3
+1.9.4
+1.9.5
+
+Wartehallen-Ausrüstung, Signaletik usw.])
+Lifte, Rolltreppen
+Übrige Publikumsanlagen
+Güterverkehrszugang
+Landungsanlagen für die Schifffahrt
+
+1.10
+
+Rangierbahnhöfe
+(Anlagen und Abschreibungen wie bei
+der übrigen Eisenbahninfrastruktur)
+
+1.11
+
+Schienenfahrzeuge für die Instandhaltung der Infrastruktur
+Strassenfahrzeuge und Schiffe
+
+1.12
+
+1.12.1 Arbeits- und Dienststrassenfahrzeuge
+1.12.2 Anhänger für den Personen- und
+Sachentransport
+1.12.3 Schiffe
+
+Dauer in Jahren
+
+min.
+in Prozent
+
+max.
+in Prozent
+
+max.
+
+min.
+
+5,0
+1,5
+1,25
+5,0
+
+20,0
+5,0
+4,0
+10,0
+
+20
+67
+80
+20
+
+5
+20
+25
+10
+
+2.0
+
+20,0
+
+50
+
+5
+
+10,0
 
 20,0
 
@@ -1015,60 +1134,247 @@ min.
 
 5
 
+7,0
+2,5
+
+10,0
 5,0
+
+14
+40
+
+10
+20
+
+20,0
+
+10
+
+5
 
 25,0
 
-20
+33
 
 4
 
 3,0
+3,0
 
 20,0
+4,0
 
+33
 33
 
 5
+25
 
 3,0
-3,0
-3,0
 
-4,0
-4,0
 5,0
 
 33
-33
-33
 
-25
-25
 20
 
-Verkaufsgeräte, Geräte für die Zutrittskontrolle
-und die Frequenzzählung
-Mobile und stationäre Geräte, einschliesslich
-10,0
-Halterungen und Energiespeiseleitungen
-Mobilien (Raumausstattungen, Geräte und
-Werkzeuge)
-Mobilien, einschliesslich Informatik-Hardware
-Sofern nach Artikel 62 Absatz 2 EBG12
+2,0
+
+5,0
+
+50
+
+20
+
+1.13
+
+Verkaufsgeräte und Mobilien
+(Raumausstattungen, Geräte und Werkzeuge)
+1.13.1 Verkaufsgeräte, Parkuhren, Geräte für die
+Zutrittskontrolle und die Frequenzzählung 10,0
+1.13.2 Mobilien, Hard- und Software, Inventar
+von Verkaufsräumen und mobile An- und
+Aufbauten von Fahrzeugen
+3,0
+1.14
+
+Sofern nach Artikel 62 Absatz 2 EBG15
 der Infrastruktur zugeordnet
 (Benützung zur Kostenmiete)
-Anlagen für den Tagesunterhalt des
+1.14.1 Anlagen für den Tagesunterhalt des
 Rollmaterials
-Kraftwerke und Übertragungsleitungen
-Verkaufsanlagen
-Räume für Nebenbetriebe, Diensträume
-für Eisenbahnverkehrsunternehmen
+1.14.2 Kraftwerke und Übertragungsleitungen
+1.14.3 Verkaufsanlagen (Inventar von Verkaufsräumen)
+1.14.4 Räume für Nebenbetriebe, Diensträume für
+Eisenbahnverkehrsunternehmen
 
-12
-
-12
+15
 
 SR 742.101
 
+13
+
+742.221
+
+2
+
+Eisenbahnen
+
+Anlagen mit vorgegebener Unterteilung in Unteranlagen
+
+Anlagen
+
+Unteranlagen
+
+Abschreibungen
+Bandbreite
+
+2.1
+2.1.1
+2.1.2
+2.1.3
+2.1.4
+
+Bahnfahrzeuge
+und -kabinen
+Elektrische Schienentriebfahrzeuge
+Treibstoffbetriebene
+Schienentriebfahrzeuge und -züge
+Wagen von Eisenbahnen und Standseilbahnen
+Kabinen von
+Luftseilbahnen
+
+min.
+
+2,5
+
+5,0
+
+40
+
+20
+
+4,0
+
+7,0
+
+25
+
+14
+
+2,5
+
+5,0
+
+40
+
+20
+
+4,0
+
+10,0
+
+25
+
+10
+
+10,0
+10,0
+
+20
+20
+
+10
+10
+
+20,0
+
+13
+
+5
+
+20,0
+
+10
+
+5
+
+12,0
+
+25
+
+8
+
+7,0
+12,0
+5,0
+
+10,0
+15,0
+10,0
+
+14
+8
+20
+
+10
+7
+10
+
+5,0
+
+10,0
+
+20
+
+10
+
+8,0
+
+20,0
+
+13
+
+5
+
+Unteranlagen der
+Anlagen 2.1.1–2.1.4:
+Elektrik für Traktion
+und Sicherheit
+5,0
+Komforteinrichtungen
+5,0
+Fahrgastinformationssysteme, nachgerüstete
+Klimageräte
+8,0
+Bauteile (insbesondere
+von Drehgestellen
+und Gelenken)
+10,0
+Treibstoffbetriebene
+Traktionsmotoren
+4,0
+2.2
+2.2.1
+2.2.2
+2.2.3
+
+Busse
+Autobusse,
+ausgenommen
+Kleinbusse
+Kleinbusse
+Trolleybusse
+Unteranlagen der
+Anlagen 2.2.1–2.2.3:
+Komforteinrichtungen
+Fahrgastinformationssysteme
+
+14
+
 Dauer in Jahren
+
+min.
+max.
+max.
+in Prozent in Prozent
