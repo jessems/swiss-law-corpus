@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "154.21"
 title: "Verordnung über die Gebühren der Kantonsverwaltung"
 lang: "fr"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/125053/fr"
+version: "2016-03-01"
+source: "https://www.lexfind.ch/tolv/125060/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22344"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Ordonnance
 fixant les émoluments de l'administration cantonale (Ordonnance sur les
 émoluments; OEmo)
-du 22.02.1995 (état au 01.01.2016)
+du 22.02.1995 (état au 01.03.2016)
 
 Le Conseil-exécutif du canton de Berne,
 vu les articles 36 à 38 et 40 à 42c de la loi du 10 novembre 1987 sur les
@@ -1384,9 +1384,9 @@ vigueur
 01.02.2001
 01.01.2002
 01.01.2002
-01.01.2001
 01.08.2001
 01.01.2002
+01.01.2001
 01.01.2002
 01.01.2002
 01.01.2002
@@ -1700,8 +1700,8 @@ Contenu modifié
 Contenu modifié
 Contenu modifié
 Contenu modifié
-abrogé
 Contenu modifié
+abrogé
 Contenu modifié
 Contenu modifié
 Contenu modifié
@@ -2646,6 +2646,7 @@ Décision
 21.10.2015
 21.10.2015
 21.10.2015
+21.10.2015
 04.11.2015
 04.11.2015
 11.11.2015
@@ -2663,6 +2664,7 @@ vigueur
 01.02.2015
 01.02.2015
 01.01.2016
+01.03.2016
 01.01.2016
 01.01.2016
 01.01.2016
@@ -2690,6 +2692,7 @@ Annexe 08
 Annexe 05B
 Annexe 05C
 Annexe 06
+Annexe 02B
 Annexe 02B
 Annexe 02C
 Annexe 02E
@@ -2721,6 +2724,7 @@ Contenu modifié
 Contenu modifié
 Contenu modifié
 Contenu modifié
+Contenu modifié
 
 14-52
 14-77
@@ -2732,6 +2736,7 @@ Contenu modifié
 15-4
 15-4
 15-64
+15-81
 15-81
 15-81
 15-81
@@ -3380,6 +3385,7 @@ Annexe 02B
 Annexe 02B
 Annexe 02B
 Annexe 02B
+Annexe 02B
 Annexe 02C
 Annexe 02C
 Annexe 02C
@@ -3397,7 +3403,6 @@ Annexe 02D
 Annexe 02D
 Annexe 02D
 Annexe 02D
-Annexe 02E
 
 19.05.1999
 27.10.1999
@@ -3424,6 +3429,7 @@ Annexe 02E
 18.09.2013
 21.10.2015
 21.10.2015
+21.10.2015
 04.11.2015
 20.09.1995
 23.10.1996
@@ -3442,7 +3448,6 @@ Annexe 02E
 21.10.1998
 22.10.2003
 22.10.2003
-23.10.1996
 
 Entrée en
 vigueur
@@ -3450,9 +3455,9 @@ vigueur
 01.01.2000
 01.08.2000
 01.01.2001
-01.01.2001
-01.08.2001
 01.01.2002
+01.08.2001
+01.01.2001
 01.09.2002
 01.01.2003
 01.01.2004
@@ -3470,6 +3475,7 @@ vigueur
 01.01.2013
 01.01.2014
 01.01.2016
+01.03.2016
 01.01.2016
 01.01.2016
 01.01.1996
@@ -3489,7 +3495,6 @@ vigueur
 01.01.1999
 01.01.2004
 01.01.2004
-01.01.1997
 
 Modification
 
@@ -3534,10 +3539,10 @@ Contenu modifié
 Contenu modifié
 Contenu modifié
 Contenu modifié
+Contenu modifié
 introduit
 Contenu modifié
 abrogé
-Contenu modifié
 Contenu modifié
 
 99-53
@@ -3564,6 +3569,7 @@ Contenu modifié
 12-92
 13-73
 15-81
+15-81
 15-82
 15-91
 95-63
@@ -3583,7 +3589,6 @@ Contenu modifié
 98-75
 03-96
 03-96
-96-97
 
 31
 
@@ -3603,6 +3608,7 @@ Annexe 02E
 Annexe 02E
 Annexe 02E
 Annexe 02E
+Annexe 02E
 Annexe 02F
 Annexe 02F
 Annexe 02F
@@ -3627,7 +3633,6 @@ Annexe 03
 Annexe 03
 Annexe 03
 Annexe 03
-Annexe 04A
 Annexe 04A
 Annexe 04A
 Annexe 04A
@@ -3638,6 +3643,7 @@ Annexe 04A
 Annexe 04A
 Annexe 04A
 
+23.10.1996
 26.11.1997
 25.10.2000
 24.10.2001
@@ -3681,10 +3687,10 @@ Annexe 04A
 24.06.2009
 21.10.2009
 25.08.2010
-26.10.2011
 
 Entrée en
 vigueur
+01.01.1997
 01.02.1998
 01.01.2001
 01.01.2002
@@ -3728,7 +3734,6 @@ vigueur
 01.09.2009
 01.01.2010
 01.11.2010
-01.01.2012
 
 Modification
 
@@ -3779,6 +3784,7 @@ Contenu modifié
 Contenu modifié
 Contenu modifié
 
+96-97
 98-2
 00-114
 01-75
@@ -3822,7 +3828,6 @@ Contenu modifié
 09-71
 09-127
 10-68
-11-129
 
 32
 
@@ -3832,6 +3837,7 @@ Elément
 
 Décision
 
+Annexe 04A
 Annexe 04A
 Annexe 04B
 Annexe 04B
@@ -3875,8 +3881,8 @@ Annexe 05C
 Annexe 05C
 Annexe 05C
 Annexe 05C
-Annexe 05C
 
+26.10.2011
 09.11.2011
 29.08.2007
 14.10.2009
@@ -3920,10 +3926,10 @@ Annexe 05C
 23.03.2005
 17.10.2007
 29.04.2009
-23.12.2009
 
 Entrée en
 vigueur
+01.01.2012
 01.01.2012
 01.11.2007
 01.01.2010
@@ -3967,12 +3973,12 @@ vigueur
 01.06.2005
 01.01.2008
 01.07.2009
-01.03.2010
 
 Modification
 
 Référence ROB
 
+Contenu modifié
 Contenu modifié
 Contenu modifié
 Contenu modifié
@@ -4016,8 +4022,8 @@ Contenu modifié
 Contenu modifié
 Contenu modifié
 Contenu modifié
-Contenu modifié
 
+11-129
 11-134
 07-93
 09-119
@@ -4061,7 +4067,6 @@ Contenu modifié
 05-25
 07-108
 09-49
-10-10
 
 33
 
@@ -4073,6 +4078,7 @@ Décision
 
 Annexe 05C
 Annexe 05C
+Annexe 05C
 Annexe 06
 Annexe 06
 Annexe 06
@@ -4096,7 +4102,6 @@ Annexe 07
 Annexe 07
 Annexe 07
 Annexe 07
-Annexe 08
 Annexe 08
 Annexe 08
 Annexe 08
@@ -4116,6 +4121,7 @@ Annexe 08
 Annexe 08
 Annexe 08
 
+23.12.2009
 27.10.2010
 03.12.2014
 18.10.1995
@@ -4159,10 +4165,10 @@ Annexe 08
 24.11.2010
 04.05.2011
 26.10.2011
-09.11.2011
 
 Entrée en
 vigueur
+01.03.2010
 01.01.2011
 01.02.2015
 01.01.1996
@@ -4206,7 +4212,6 @@ vigueur
 01.02.2011
 01.08.2011
 01.01.2012
-01.01.2012
 
 Modification
 
@@ -4257,6 +4262,7 @@ Contenu modifié
 Contenu modifié
 Contenu modifié
 
+10-10
 10-108
 15-4
 95-86
@@ -4300,7 +4306,6 @@ Contenu modifié
 10-104
 11-44
 11-125
-11-134
 
 34
 
@@ -4310,6 +4315,7 @@ Elément
 
 Décision
 
+Annexe 08
 Annexe 08
 Annexe 08
 Annexe 08
@@ -4331,6 +4337,7 @@ Annexe 09
 Annexe 09
 Annexe 10
 
+09.11.2011
 25.01.2012
 17.10.2012
 04.09.2013
@@ -4354,6 +4361,7 @@ Annexe 10
 
 Entrée en
 vigueur
+01.01.2012
 01.04.2012
 01.01.2013
 01.01.2014
@@ -4388,6 +4396,7 @@ Contenu modifié
 Contenu modifié
 Contenu modifié
 Contenu modifié
+Contenu modifié
 abrogé
 introduit
 Contenu modifié
@@ -4400,6 +4409,7 @@ Contenu modifié
 Contenu modifié
 introduit
 
+11-134
 12-22
 12-86
 13-72
@@ -4713,7 +4723,7 @@ selon le temps requis
 154.21-A2B
 
 Annexe 2B: Emoluments de l'Office de l'agriculture et de la nature (OAN)
-(état au 01.01.2016)
+(état au 01.03.2016)
 
 Les émoluments suivants sont exprimés en points. Leur équivalent en francs
 est obtenu en multipliant le nombre de points par la valeur du point indiquée à
@@ -4808,6 +4818,7 @@ Points
 3.4.8
 
 3.4.9
+3.4.10
 3.5
 3.6
 
@@ -4838,6 +4849,8 @@ b Contrôles de surveillance des installations d’élimination
 Autorisation pour le commerce ou la publicité au moyen d'animaux, les
 foires d'animaux et les marchés selon la législation fédérale sur la
 protection des animaux et les épizooties
+Emolument pour la patente de marchand de bétail pour toutes les
+catégories, forfait annuel
 ...
 a Autorisations délivrées aux abattoirs
 b Contrôles complémentaires en cas de manquements dans un abattoir
@@ -4861,7 +4874,6 @@ h Autre bétail de boucherie
 i Volaille domestique, lapin domestique
 k Gibier d'élevage
 l Gibier à plumes, lièvres
-m Autre gibier
 
 RS 817.190
 
@@ -4876,6 +4888,7 @@ selon le temps requis
 200 à 500
 selon le temps requis
 100 à 400
+150
 
 selon le temps requis
 selon le temps requis
@@ -4896,12 +4909,8 @@ travail)
 0.10
 6
 0.10
-6
 
 3
-
-154.21-A2B
-Points
 
 3.7.3
 
@@ -4930,6 +4939,8 @@ Points
 3.15
 3.16
 
+154.21-A2B
+m Autre gibier
 Emolument de base par visite d'abattoir
 a du lundi au vendredi de 5h à 20h
 b en dehors de ces horaires
@@ -4944,6 +4955,8 @@ d'application de la législation fédérale sur les denrées alimentaires, il
 est perçu des émoluments dans le cadre autorisé par cette même
 législation.
 
+Points
+6
 20
 40
 
@@ -8706,7 +8719,7 @@ b Assurance immobilière
 
 135
 60
-en fonction du temps
+En fonction du temps
 requis
 
 en fonction du temps
@@ -8733,19 +8746,14 @@ La base de calcul est le nombre de membres (P) de la commune au 31 décembre de 
 L'émolument est au plus de
 L'accès est gratuit pour les syndicats de communes dans la mesure où toutes
 les communes affiliées disposent d'un accès payant à GRUDIS. Si certaines
-communes ne disposent pas d'un tel accès, le syndicat de communes doit s'acquitter de leurs émoluments.
+communes ne disposent pas d'un tel accès, le syndicat de communes doit
+s'acquitter de leurs émoluments.
 d Géomètres conservateurs et géomètres conservatrices
 La base de calcul est la somme du nombre d'habitants et d'habitantes (P) au 31
 décembre de l'année précédente de toutes les communes dont la mensuration
 officielle est exécutée par le géomètre conservateur ou la géomètre conservatrice. P correspond à la population résidente moyenne au sens de l'article 7
 LPFC.
 e Notaires inscrits au registre des notaires du canton de Berne
-Si plusieurs notaires exercent leur activité dans une étude commune, l'émolument est calculé en fonction du nombre de notaires inscrits au registre des
-notaires dans cette étude. Une part égale de l'émolument est facturée à chaque
-notaire requérant. Des notaires exercent leur activité dans une étude commune
-s'ils collaborent, utilisent au moins partiellement une infrastructure et des ressources communes, ou se présentent comme une entité unique vis-à-vis des
-tiers. Les notaires qui exercent leur activité également dans une autre étude ou
-une étude annexe ne paient l'émolument qu'une seule fois.
 f Centrales d'approvisionnement et centres d'élimination des déchets
 La base de calcul est le nombre de personnes approvisionnées (P).
 L'émolument se calcule selon la formule suivante:
@@ -8763,6 +8771,12 @@ Extrait électronique de données du registre foncier, communication et conduite
 des transactions par voie électronique. En cas d'utilisation d'eGRIS (Terravis) et
 de GRUDIS, un seul émolument est perçu.
 b Personnes appelées à authentifier
+Extrait électronique de données du registre foncier, communication et conduite
+des transactions par voie électronique. En cas d'utilisation d'eGRIS (Terravis) et
+de GRUDIS, un seul émolument est perçu
+Extrait électronique de données du registre foncier sans communication et
+conduite des transactions par voie électronique: émolument par extrait téléchargé, de
+c Avocats et avocates
 
 RSB 631.1
 
@@ -8783,6 +8797,10 @@ gratuit
 0,01 pour mille du
 volume hypothécaire
 
+1500
+
+8
+
 3
 
 154.21-A8
@@ -8791,12 +8809,6 @@ Points
 2.7
 2.8
 
-Extrait électronique de données du registre foncier, communication et conduite
-des transactions par voie électronique. En cas d'utilisation d'eGRIS (Terravis) et
-de GRUDIS, un seul émolument est perçu
-Extrait électronique de données du registre foncier sans communication et
-conduite des transactions par voie électronique: émolument par extrait téléchargé, de
-c Avocats et avocates
 Extrait électronique de données du registre foncier sans communication et
 conduite des transactions par voie électronique: émolument par extrait téléchargé, de
 d Autorités de la Confédération
@@ -8832,9 +8844,10 @@ b frais de traitement
 
 3.3.1
 
-1500
+3.3.2
+3.3.3
 
-8
+1
 
 8
 
@@ -8880,13 +8893,20 @@ selon le temps requis
 a en cas de charge de travail particulièrement importante, notamment lors du
 460 à 4590
 traitement et de l'admission d'oppositions nombreuses et complexes
+b traitement d'oppositions téméraires
+230 à 2290
+Approbation de zones de protection au sens de la LAEE
+gratuit
+Autorisations d'élaboration d'un projet au sens de l'article 17 LUE 1
+350 à 5730
+
+RSB 631.1
 
 4
 
 154.21-A8
+Points
 
-3.3.2
-3.3.3
 3.3.4
 3.3.5
 
@@ -8897,10 +8917,6 @@ traitement et de l'admission d'oppositions nombreuses et complexes
 3.4
 3.4.1
 
-b traitement d'oppositions téméraires
-Approbation de zones de protection au sens de la LAEE
-1
-Autorisations d'élaboration d'un projet au sens de l'article 17 LUE
 Octroi et modification de concessions et d'autorisations d'utilisation au sens de
 la LUE
 Permis de construire au sens de l'article 19 LUE: 1 pour mille des coûts de
@@ -8930,13 +8946,14 @@ Utilisation de matériel supplémentaire
 3.6
 3.7
 
-1
+3.8
 
 Utilisation du bateau faucardeur sur le lac de Wohlen, par heure d'exploitation
 Les utilisations de longue durée peuvent être facturées sur une base forfaitaire.
 Utilisation d'autres véhicules nautiques, par heure d'exploitation
 Les utilisations de longue durée peuvent être facturées sur une base forfaitaire.
-Utilisation de machines et d'engins, notamment de véhicules destinés à la correction des eaux du Jura, par heure d'exploitation
+Utilisation de machines et d'engins, notamment de véhicules destinés à la
+correction des eaux du Jura, par heure d'exploitation
 Actionnement des vannes sur demande spéciale
 a émolument forfaitaire de base
 b frais supplémentaires durant les heures de travail (8 h à 17 h), par heure
@@ -8948,13 +8965,13 @@ mines)
 a Autorisations en matière de protection des eaux
 b Contrôles effectués par sondages ne donnant lieu à aucune contestation et
 ne faisant pas l'objet d'une réglementation particulière ci-après :
+Des émoluments différents des tarifs indiqués ci-dessous peuvent être appliqués
+aux prestations fournies par des particuliers en permanence ou occasionnellement, dans le cadre des dispositions légales.
+Conseils et contrôles STEP: sont gratuits les contrôles périodiques des installations de plus de 100 EH et les contrôles effectués par sondages, sans avis
+préalable, des installations de moins de 100 EH. Les autres cas sont soumis aux
+émoluments suivants:
+a Petites STEP
 
-RSB 631.1
-
-Points
-230 à 2290
-gratuit
-350 à 5730
 350 à 5730
 120 à 22 920
 selon le temps requis
@@ -8983,12 +9000,11 @@ gratuit
 120 à 4590
 gratuit
 
+230 à 580
+
 5
 
 154.21-A8
-Points
-
-3.8
 
 3.9
 
@@ -9002,18 +9018,12 @@ Points
 1
 2
 
-Des émoluments différents des tarifs indiqués ci-dessous peuvent être appliqués
-aux prestations fournies par des particuliers en permanence ou occasionnellement, dans le cadre des dispositions légales.
-Conseils et contrôles STEP: sont gratuits les contrôles périodiques des installations de plus de 100 EH et les contrôles effectués par sondages, sans avis
-préalable, des installations de moins de 100 EH. Les autres cas sont soumis aux
-émoluments suivants:
-a Petites STEP
 b Autres STEP
 c Contrôles supplémentaires
 d Diagnostic et suppression des dérangements
-1
-a Autorisations de réceptionner des déchets selon l'OMoD
-b Autorisations au sens de l'article 19 de la loi sur les déchets 2
+a Autorisations de réceptionner des déchets selon l'OMoD 1
+2
+b Autorisations au sens de l'article 19 de la loi sur les déchets
 c Autorisations d'exploiter des décharges bioactives et des décharges pour
 résidus stabilisés
 d Autorisations d'exploiter des décharges de matériaux inertes
@@ -9024,9 +9034,10 @@ L'émolument est de 500 points au moins et de 20’000 points au plus
 Installations de citernes
 3
 a Autorisations de citerne: la valeur inférieure s'applique aux citernes de 2,9 m
-et moins, la valeur supérieure à celles de 2501 à 3000,9 m3. L'émolument augmente de 200 points par tranche supplémentaire de 500 m3 pour les citernes de
-3001 m3 et plus. A l'intérieur de la fourchette indiquée, il existe une gradation
-détaillée déterminée en fonction du contenu des citernes
+3
+et moins, la valeur supérieure à celles de 2501 à 3000,9 m . L'émolument
+augmente de 200 points par tranche supplémentaire de 500 m3 pour les citernes de 3001 m3 et plus. A l'intérieur de la fourchette indiquée, il existe une
+gradation détaillée déterminée en fonction du contenu des citernes
 b Décisions ordonnant l'exécution par substitution
 c Exécution par substitution
 d Décisions concernant des citernes (mise hors service)
@@ -9036,18 +9047,25 @@ f Extraits de registres et de répertoires électroniques, par adresse
 ...
 Laboratoire de la protection des eaux et du sol
 a L'émolument pour les analyses effectuées par le laboratoire de la protection
-des eaux et du sol est en principe fixé sur la base du tarif des laboratoires officiels de contrôle des denrées alimentaires en Suisse, en vigueur au moment où
-le mandat est donné.
+des eaux et du sol est en principe fixé sur la base du tarif des laboratoires
+officiels de contrôle des denrées alimentaires en Suisse, en vigueur au moment
+où le mandat est donné.
 b Lors de modifications des méthodes d'investigation servant de base au tarif, il
 convient d'adapter les taux par analogie.
 c Les émoluments perçus pour les nouvelles méthodes d'investigation et les
 explications supplémentaires des résultats quantitatifs sont fixés selon les frais
 occasionnés.
+d En cas d'analyse simultanée de plusieurs échantillons de même nature, un
+rabais de quantité est accordé si cette manière de procéder permet des économies de travail. La remise est de 10% à partir de 5 échantillons et de 20% à
+partir de 10 échantillons. Les prescriptions particulières de la Confédération sur
+les analyses qu'elle subventionne sont réservées.
+e Les travaux effectués à l'extérieur sont facturés selon le temps requis et les
+frais effectifs, en sus de l'émolument perçu pour les analyses.
 
 RS 814.610
 RSB 822.1
 
-230 à 580
+Points
 230 à 920
 350 à 920
 120 à 920
@@ -9070,17 +9088,18 @@ RSB 822.1
 
 154.21-A8
 Points
-d En cas d'analyse simultanée de plusieurs échantillons de même nature, un
-rabais de quantité est accordé si cette manière de procéder permet des économies de travail. La remise est de 10% à partir de 5 échantillons et de 20% à
-partir de 10 échantillons. Les prescriptions particulières de la Confédération sur
-les analyses qu'elle subventionne sont réservées.
-e Les travaux effectués à l'extérieur sont facturés selon le temps requis et les
-frais effectifs, en sus de l'émolument perçu pour les analyses.
 f Le remboursement des frais des expertises judiciaires doit être demandé au
-tribunal concerné, notamment lors d'analyses effectuées sur mandat de la police ou de la surveillance de la pêche et liées à des faits dénoncés au juge pénal.
+tribunal concerné, notamment lors d'analyses effectuées sur mandat de la
+police ou de la surveillance de la pêche et liées à des faits dénoncés au juge
+pénal.
 
 4. ...
 5.
+
+6.
+6.1
+6.2
+7.
 
 1
 2
@@ -9095,10 +9114,12 @@ b Autorisations de police des eaux
 – Emolument de traitement
 c Approbation de plans d'aménagement des eaux
 d Décisions concernant les contributions d'une commune au coût des eaux
-d'une autre commune au sens de l'article 37 LAE 1
+1
+d'une autre commune au sens de l'article 37 LAE
 – Emolument forfaitaire de base
 – Emolument de traitement
-e Décisions statuant sur la qualification des eaux au sens de l'article 38 OAE 2
+2
+e Décisions statuant sur la qualification des eaux au sens de l'article 38 OAE
 – Emolument forfaitaire de base
 – Emolument de traitement
 f Intervention souterraine sous une route pour des conduites, points par mètre
@@ -9114,6 +9135,12 @@ Direction des finances.
 Elaboration de la décision
 – Emolument forfaitaire de base
 – Emolument de traitement
+Emoluments de l'Office des transports publics et de la coordination des
+transports
+Autorisations annuelles, renouvellements, contrôles, approbations de plans
+Octroi, renouvellement, transfert, modification, révocation d'autorisations de
+transport de personnes
+Tarifs de l'Office des immeubles et des constructions
 
 RSB 751.11
 RSB 751.111.1
@@ -9137,33 +9164,23 @@ RSB 751.111.1
 120
 100 à 800
 
+30 à 1000
+selon le temps requis
+
 7
 
 154.21-A8
 Points
 
-6.
-6.1
-6.2
-7.
 7.1
 7.2
 7.2
 
-Emoluments de l'Office des transports publics et de la coordination des
-transports
-Autorisations annuelles, renouvellements, contrôles, approbations de plans
-Octroi, renouvellement, transfert, modification, révocation d'autorisations de
-transport de personnes
-Tarifs de l'Office des immeubles et des constructions
 Autorisation de poser une conduite d'eau ou une canalisation sur un bien-fonds
 appartenant au canton où les règlements des collectivités publiques interdisent
 expressément la perception d'une indemnité pour l'établissement d'une conduite
 Décisions concernant l'utilisation de voies d'eau publiques
 Décisions concernant l'utilisation de voies d'eau publiques
-
-30 à 1000
-selon le temps requis
 
 50 à 500
 200 à 2000
