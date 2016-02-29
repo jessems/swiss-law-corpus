@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "531.111"
 title: "Verordnung über den Dienst des Polizeikorps"
 lang: "de"
-version: "2011-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/531.111/versions/1339/show_as_json"
+version: "2016-03-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/531.111/versions/2218/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/83"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über den Dienst des Polizeikorps
 
 (Dienstreglement)
 
-Vom 11.10.1976 (Stand 01.01.2011)
+Vom 11.10.1976 (Stand 01.03.2016)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -194,7 +194,11 @@ beschliesst:
 
 ###### § 29a \* Pensionierung
 
-<sup>1</sup> Bei Pensionierung kann der Korpsangehörige die persönliche Uniform sowie die Dienstwaffe behalten.
+<sup>1</sup> Bei der Pensionierung kann der Korpsangehörige die persönliche Uniform behalten. Die Dienstwaffe kann ihm leihweise überlassen werden. \*
+
+<sup>2</sup> Es ist dem Korpsangehörigen untersagt, die Dienstwaffe Dritten zu überlassen. Überlässt er die Dienstwaffe einem Dritten, wird diese eingezogen. \*
+
+<sup>3</sup> Nach dem Tod des ehemaligen Korpsangehörigen haben dessen Erben die Dienstwaffe umgehend der Kantonspolizei zurückzugeben. \*
 
 # 9. Krankheit, Ruhetage, Stellvertretung
 
@@ -313,6 +317,9 @@ Bd. 9 S. 345
 | 21.05.2008 | 01.01.2009 | § 20 | totalrevidiert | 2008 S. 465 |
 | 23.06.2010 | 01.01.2011 | Ingress | geändert | 2010/5-12 |
 | 23.06.2010 | 01.01.2011 | § 16b | eingefügt | 2010/5-12 |
+| 20.01.2016 | 01.03.2016 | § 29a Abs. 1 | geändert | 2016/1-11 |
+| 20.01.2016 | 01.03.2016 | § 29a Abs. 2 | eingefügt | 2016/1-11 |
+| 20.01.2016 | 01.03.2016 | § 29a Abs. 3 | eingefügt | 2016/1-11 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -357,6 +364,9 @@ Bd. 9 S. 345
 | § 28 | 31.01.2001 | 01.04.2001 | aufgehoben | 2001 S. 29 |
 | § 29 Abs. 2 | 18.12.1989 | 01.01.1990 | aufgehoben | Bd. 13 S. 165 |
 | § 29a | 18.12.1989 | 01.01.1990 | eingefügt | Bd. 13 S. 165 |
+| § 29a Abs. 1 | 20.01.2016 | 01.03.2016 | geändert | 2016/1-11 |
+| § 29a Abs. 2 | 20.01.2016 | 01.03.2016 | eingefügt | 2016/1-11 |
+| § 29a Abs. 3 | 20.01.2016 | 01.03.2016 | eingefügt | 2016/1-11 |
 | § 30 | 31.01.2001 | 01.04.2001 | totalrevidiert | 2001 S. 29 |
 | § 31 | 31.01.2001 | 01.04.2001 | aufgehoben | 2001 S. 29 |
 | § 32 | 31.01.2001 | 01.04.2001 | totalrevidiert | 2001 S. 29 |
