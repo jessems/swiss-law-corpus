@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.0.12"
 title: "Verordnung über die Zuständigkeitsbereiche der Direktionen des Staatsrats und der Staatskanzlei"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/18758/de"
+version: "2016-03-01"
+source: "https://www.lexfind.ch/tolv/18760/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4371"
 format: "pdf"
 ---
@@ -17,8 +17,10 @@ vom 12. März 2002
 Staatsrats und der Staatskanzlei (ZDirV)
 
 Der Staatsrat des Kantons Freiburg
-gestützt auf die Artikel 46 und 48 Abs. 2 des Gesetzes vom 16. Oktober
-2001 über die Organisation des Staatsrates und der Verwaltung (SVOG);
+gestützt auf die Artikel 45, 46 und 48 Abs. 2 des Gesetzes vom 16. Oktober
+2001 über die Organisation des Staatsrates und der Verwaltung;
+gestützt auf Artikel 87 des Gesetzes vom 23. Mai 1991 über die
+Verwaltungsrechtspflege;
 
 beschliesst:
 1. Namen der Direktionen
@@ -34,18 +36,20 @@ f) die Finanzdirektion (FIND);
 g) die Raumplanungs-, Umwelt- und Baudirektion (RUBD).
 2. Zuständigkeitsbereiche der Direktionen und der Staatskanzlei
 Art. 2
+
 Direktion für Erziehung, Kultur und Sport
+
 Der Zuständigkeitsbereich der Direktion für Erziehung, Kultur und Sport
 umfasst:
 a) die obligatorische Schule;
-b) die Allgemeinbildung auf der Sekundarstufe 2;
-c) …
 1
 
 Zuständigkeitsbereiche der Direktionen und der Staatskanzlei – V
 
 122.0.12
 
+b)
+c)
 d)
 e)
 f)
@@ -55,6 +59,8 @@ i)
 j)
 k)
 
+die Allgemeinbildung auf der Sekundarstufe 2;
+…
 die Berufsausbildung der Lehrpersonen;
 die Angelegenheiten der Universität;
 die Schul- und Berufsberatung;
@@ -88,14 +94,13 @@ k) die Beziehungen zu den Gerichtsbehörden;
 kbis)die Mediation in Zivil- und Strafsachen;
 l) den Vollzug und die Vollstreckung der strafrechtlichen Sanktionen;
 lbis) die Bewährungshilfe;
-m) die Advokatur und das Notariat;
-
 2
 
 Zuständigkeitsbereiche der Direktionen und der Staatskanzlei – V
 
 122.0.12
 
+m) die Advokatur und das Notariat;
 n) die Aufsicht über die Einrichtungen der beruflichen Vorsorge und die
 Stiftungen;
 o) die Integration der Migrantinnen und Migranten und die
@@ -133,13 +138,13 @@ Art. 5
 Volkswirtschaftsdirektion
 
 Der Zuständigkeitsbereich der Volkswirtschaftsdirektion umfasst:
-a) die Wirtschaftsförderung;
 3
 
 Zuständigkeitsbereiche der Direktionen und der Staatskanzlei – V
 
 122.0.12
 
+a)
 b)
 c)
 d)
@@ -147,6 +152,7 @@ e)
 f)
 g)
 
+die Wirtschaftsförderung;
 die Beschäftigungspolitik und die Bekämpfung der Arbeitslosigkeit;
 die Arbeitsbeziehungen;
 den Arbeitnehmerschutz;
@@ -182,13 +188,13 @@ f) die Schulzahnpflege;
 g) die Schwangerschaftsberatung und die Sexualinformation;
 h) die nicht veterinärmedizinische Heilmittelkontrolle;
 i) die Sozialhilfe;
-j) die Sozialversicherungen;
 4
 
 Zuständigkeitsbereiche der Direktionen und der Staatskanzlei – V
 
 122.0.12
 
+j) die Sozialversicherungen;
 k) das Wohl betagter Personen;
 l) die Integration behinderter Personen;
 m) die Unterhaltsbeiträge;
@@ -231,7 +237,6 @@ Postund
 Telekommunikationsunternehmen;
 r) die humanitäre Hilfe,
 und die weiteren Aufgaben, die ihr zugewiesen werden.
-
 5
 
 Zuständigkeitsbereiche der Direktionen und der Staatskanzlei – V
@@ -291,6 +296,12 @@ j) das Protokoll und die Organisation von offiziellen Veranstaltungen;
 k) den Weibeldienst und den internen Postdienst;
 l) die allgemeine Gesetzgebung,
 und die weiteren Aufgaben, die ihr zugewiesen werden.
+Art. 9a
+Instruktion der Beschwerden an den Staatsrat
+Die Beschwerden, für die der Staatsrat zuständig ist, werden von der
+Direktion, zu deren Aufgabenbereich der Gegenstand der Beschwerde
+gehört, oder allenfalls von der Stellvertretenden Direktion instruiert, auch
+wenn es sich um eine Beschwerde wegen fehlenden Entscheids handelt.
 3. Schlussbestimmungen
 Art. 10
 Aufhebung bisherigen Rechts
@@ -298,17 +309,14 @@ Der Beschluss vom 11. Dezember 2001 über die provisorische Festlegung
 der Zuständigkeitsbereiche und Benennungen der Direktionen (SGF
 122.0.12) wird aufgehoben.
 Art. 11
-
 Vollzug
-
 Die Finanzdirektion wird zusammen mit der Konferenz
 Generalsekretäre mit dem Vollzug dieser Verordnung beauftragt.
-Art. 12
 
 der
 
+Art. 12
 Inkrafttreten
-
 Diese Verordnung tritt am 1. Januar 2003 in Kraft.
 
 7
