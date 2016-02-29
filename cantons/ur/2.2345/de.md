@@ -1,1365 +1,863 @@
 ---
 jurisdiction: "UR"
 number: "2.2345"
-title: "VERORDNUNG über die Verwaltungsrechtspflege"
+title: "Verordnung über die Verwaltungsrechtspflege"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/88960/de"
+version: "2016-03-01"
+source: "https://rechtsbuch.ur.ch/api/de/texts_of_law/2.2345/versions/641/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17984"
-format: "pdf"
+format: "lexwork"
 ---
 
 2.2345
-VERORDNUNG
-über die Verwaltungsrechtspflege (VRPV)
-(vom 23. März 1994 1 ; Stand am 1. Januar 2011)
+
+Verordnung<br>über die Verwaltungsrechtspflege
+
+(VRPV)
+
+Vom 23.03.1994 (Stand 01.03.2016)
 
 Der Landrat des Kantons Uri,
-gestützt auf Artikel 103 Absatz 2 der Kantonsverfassung 2 und auf Artikel 7
-und 60 Absatz 2 des Gesetzes vom 17. Mai 1992 über die Organisation der
-richterlichen Behörden (Gerichtsorganisationsgesetz, GOG) 3 ,
+
+gestützt auf Artikel 103 Absatz 2 der Kantonsverfassung (RB 1.1101) und auf Artikel 7 und 60 Absatz 2 des Gesetzes über die Organisation der richterlichen Behörden (Gerichtsorganisationsgesetz, GOG, RB 2.3221),
+
 beschliesst:
-1. Kapitel:
 
-GELTUNGSBEREICH UND BEGRIFFE
+# 1 Geltungsbereich und Begriffe
 
-1. Abschnitt:
+## 1.1 Geltungsbereich
 
-Geltungsbereich
+###### Artikel 1
 
-Artikel 1
-1 Diese Verordnung regelt:
+<sup>1</sup> Diese Verordnung regelt:
 
-a) das Verfahren vor den Verwaltungsbehörden des Kantons, der Gemeinden, der Korporationen, der übrigen öffentlich-rechtlichen Körperschaften und der öffentlich-rechtlichen Anstalten;
-b) das Verfahren vor Kommissionen, Privatpersonen und privaten Organisationen, soweit diese Verfügungen treffen;
-c) das Verfahren vor dem Obergericht als Verwaltungsgericht.
-2 Vorbehalten bleiben abweichende Vorschriften des Bundes und des Kantons.
-2. Abschnitt:
+- a) das Verfahren vor den Verwaltungsbehörden des Kantons, der Gemeinden, der Korporationen, der übrigen öffentlich-rechtlichen Körperschaften und der öffentlich-rechtlichen Anstalten
+- b) das Verfahren vor Kommissionen, Privatpersonen und privaten Organisationen, soweit diese Verfügungen treffen
+- c) das Verfahren vor dem Obergericht als Verwaltungsgericht
 
-Begriffe
+<sup>2</sup> Vorbehalten bleiben abweichende Vorschriften des Bundes und des Kantons.
 
-Artikel 2
+## 1.2 Begriffe
 
-Behörde
+###### Artikel 2 Behörde
 
-1 Alle Organe nach Artikel 1, die berechtigt sind, Verfügungen zu treffen,
+<sup>1</sup> Alle Organe nach Artikel 1, die berechtigt sind, Verfügungen zu treffen, gelten als Behörde im Sinne dieser Verordnung.
 
-gelten als Behörde im Sinne dieser Verordnung.
-diese Verordnung für Personen die männliche Form wählt, gilt sie
-auch für weibliche Personen.
-___________
-2 Wo
+<sup>2</sup> Wo diese Verordnung für Personen die männliche Form wählt, gilt sie auch für weibliche Personen.
 
-1
-2
-3
+###### Artikel 3 Verfügung
 
-AB vom 8. April 1994
-RB 1.1101
-RB 2.3221
+<sup>1</sup> Als Verfügung gelten instanzabschliessende, hoheitliche Anordnungen der Behörden im Einzelfall, die sich auf öffentliches Recht des Bundes, des Kantons, der Gemeinden, der Korporationen, der übrigen öffentlich-rechtlichen Körperschaften oder der öffentlich-rechtlichen Anstalten stützen und die:
 
-1
+- a) Rechte und Pflichten bestimmter Personen begründen, ändern oder aufheben
+- b) die rechtlichen Verhältnisse bestimmter Personen feststellen
+- c) Begehren um Begründung, Änderung, Aufhebung oder Feststellung von Rechten und Pflichten bestimmter Personen abweisen, nicht darauf eintreten oder sie als durch Rückzug, Vergleich, Anerkennung oder Gegenstandslosigkeit erledigt erklären
 
-2.2345
-Artikel 3
+<sup>2</sup> Als Verfügung gelten auch Vollstreckungs- und Zwischenverfügungen sowie das unrechtmässige Verweigern oder Verzögern einer Verfügung.
 
-Verfügung
+<sup>3</sup> Entscheide und Urteile, die das Obergericht als Verwaltungsgericht fällt, sind den Verfügungen gleichgestellt.
 
-1 Als Verfügung gelten instanzabschliessende, hoheitliche Anordnungen der
+# 2 Allgemeine Verfahrensbestimmungen
 
-Behörden im Einzelfall, die sich auf öffentliches Recht des Bundes, des
-Kantons, der Gemeinden, der Korporationen, der übrigen öffentlich-rechtlichen Körperschaften oder der öffentlich-rechtlichen Anstalten stützen und
-die:
-a) Rechte und Pflichten bestimmter Personen begründen, ändern oder aufheben;
-b) die rechtlichen Verhältnisse bestimmter Personen feststellen;
-c) Begehren um Begründung, Änderung, Aufhebung oder Feststellung von
-Rechten und Pflichten bestimmter Personen abweisen, nicht darauf eintreten oder sie als durch Rückzug, Vergleich, Anerkennung oder Gegenstandslosigkeit erledigt erklären.
-2 Als Verfügung gelten auch Vollstreckungs- und Zwischenverfügungen sowie das unrechtmässige Verweigern oder Verzögern einer Verfügung.
-3 Entscheide und Urteile, die das Obergericht als Verwaltungsgericht fällt,
-sind den Verfügungen gleichgestellt.
-2. Kapitel:
+## 2.1 Zuständigkeit
 
-ALLGEMEINE VERFAHRENSBESTIMMUNGEN
+###### Artikel 4 Zuständigkeitsordnung
 
-1. Abschnitt:
+<sup>1</sup> Die Zuständigkeit der Behörden richtet sich nach der Gesetzgebung.
 
-Zuständigkeit
+<sup>2</sup> Abweichende Vereinbarungen zwischen Behörden und Beteiligten sind nichtig. Vorbehalten bleiben Schiedsgerichtsklauseln in öffentlich-rechtlichen Verträgen.
 
-Artikel 4
+###### Artikel 5 Prüfung und Weiterleitung
 
-Zuständigkeitsordnung
+<sup>1</sup> Die Behörden prüfen ihre Zuständigkeit von Amtes wegen.
 
-1 Die Zuständigkeit der Behörden richtet sich nach der Gesetzgebung.
-2 Abweichende
+<sup>2</sup> Eingaben an eine unzuständige Behörde sind, unter Mitteilung an den Absender, von Amtes wegen an die zuständige Behörde weiterzuleiten.
 
-Vereinbarungen zwischen Behörden und Beteiligten sind
-nichtig. Vorbehalten bleiben Schiedsgerichtsklauseln in öffentlich-rechtlichen Verträgen.
+<sup>3</sup> Für die Einhaltung von Fristen ist in jedem Fall der Zeitpunkt der Einreichung massgebend, selbst wenn diese bei der unzuständigen Behörde erfolgte.
 
-Artikel 5
+###### Artikel 6 Bestrittene Zuständigkeit
 
-Prüfung und Weiterleitung
+<sup>1</sup> Eine Behörde kann ihre Zuständigkeit oder Unzuständigkeit durch einen Zwischenentscheid feststellen.
 
-1 Die Behörden prüfen ihre Zuständigkeit von Amtes wegen.
-2 Eingaben an eine unzuständige Behörde sind, unter Mitteilung an den Ab-
+<sup>2</sup> Zuständigkeitskonflikte zwischen Behörden sind in gegenseitigem Einvernehmen zu lösen. Kann keine Einigung erzielt werden, entscheidet die gemeinsame Aufsichtsbehörde.
 
-sender, von Amtes wegen an die zuständige Behörde weiterzuleiten.
-3 Für die Einhaltung von Fristen ist in jedem Fall der Zeitpunkt der Einrei-
+## 2.2 Ausstand
 
-chung massgebend, selbst wenn diese bei der unzuständigen Behörde erfolgte.
-Artikel 6
+###### Artikel 7
 
-Bestrittene Zuständigkeit
+<sup>1</sup> Das Gesetz über den Ausstand (RB 2.2321) bestimmt, wann ein Mitglied einer Behörde den Ausstand zu wahren hat.
 
-1 Eine Behörde kann ihre Zuständigkeit oder Unzuständigkeit durch einen
+<sup>2</sup> Die Bestimmungen über den Ausstand gelten auch für den Gerichtsschreiber und den Sekretär einer Behörde.
 
-Zwischenentscheid feststellen.
-2
+## 2.3 Verfahrensbeteiligte
 
-2.2345
-2 Zuständigkeitskonflikte zwischen Behörden sind in gegenseitigem Einver-
+###### Artikel 8 Beteiligte
 
-nehmen zu lösen. Kann keine Einigung erzielt werden, entscheidet die gemeinsame Aufsichtsbehörde.
-2. Abschnitt:
+<sup>1</sup> Am Verwaltungsverfahren und am Verwaltungsgerichtsverfahren können natürliche und juristische Personen sowie Personenverbindungen beteiligt sein, die durch die Verfügung berührt sind.
 
-Ausstand
+###### Artikel 9 Beiladung
 
-Artikel 7
-1 Das Gesetz über den Ausstand 4 bestimmt, wann ein Mitglied einer Behör-
+<sup>1</sup> Berührt eine Verwaltungssache voraussichtlich Rechte und Pflichten Dritter, kann die Behörde diesen von Amtes wegen oder auf deren Antrag Gelegenheit bieten, sich am Verfahren zu beteiligen.
 
-de den Ausstand zu wahren hat.
-2 Die Bestimmungen über den Ausstand gelten auch für den Gerichtsschreiber und den Sekretär einer Behörde.
-3. Abschnitt:
+<sup>2</sup> Nimmt ein Beigeladener am Verfahren teil, stehen ihm die gleichen Rechte und Pflichten zu wie den Hauptbeteiligten.
 
-Verfahrensbeteiligte
+###### Artikel 10 Vertretung
 
-Artikel 8
+<sup>1</sup> Die Beteiligten können sich vertreten lassen, soweit persönliches Handeln oder Erscheinen nicht erforderlich ist.
 
-Beteiligte
+<sup>2</sup> Im Verfahren vor Obergericht richtet sich die berufsmässige Parteivertretung nach der Anwaltsverordnung (RB 9.2321). \*
 
-Am Verwaltungsverfahren und am Verwaltungsgerichtsverfahren können
-natürliche und juristische Personen sowie Personenverbindungen beteiligt
-sein, die durch die Verfügung berührt sind.
-Artikel 9
+<sup>2a</sup> Zudem ist zur berufsmässigen Vertretung in Steuer- und Sozialversicherungssachen berechtigt, wer sich über besondere Kenntnisse im betreffenden Sachgebiet, über die erforderlichen Kenntnisse des Prozessrechts und darüber ausweist, dass er oder sie die persönlichen Voraussetzungen nach Artikel 8 des Bundesgesetzes über die Freizügigkeit der Anwältinnen und Anwälte (SR 935.61) sinngemäss erfüllt. Das Obergericht bestimmt das Nähere in einem Reglement (RB 2.2347). \*
 
-Beiladung
+<sup>3</sup> Auf Verlangen der Behörde hat sich der Vertreter durch eine schriftliche Vollmacht auszuweisen. Die Anwälte gelten als Inhaber einer Vollmacht der Partei, für die sie handeln.
 
-1 Berührt eine Verwaltungssache voraussichtlich Rechte und Pflichten Drit-
+## 2.4 Verfahrensgrundsätze
 
-ter, kann die Behörde diesen von Amtes wegen oder auf deren Antrag Gelegenheit bieten, sich am Verfahren zu beteiligen.
-2 Nimmt ein Beigeladener am Verfahren teil, stehen ihm die gleichen Rechte
-und Pflichten zu wie den Hauptbeteiligten.
-Artikel 10
+### 2.4.1 Im Allgemeinen
 
-Vertretung
+###### Artikel 11 Handeln von Amtes wegen
 
-1 Die Beteiligten können sich vertreten lassen, soweit persönliches Handeln
+<sup>1</sup> Die Behörde handelt von Amtes wegen, es sei denn, eine besondere Vorschrift setze einen Antrag oder eine andere Handlung eines Beteiligten voraus.
 
-oder Erscheinen nicht erforderlich ist.
-2 Im Verfahren vor Obergericht richtet sich die berufsmässige Parteivertre-
+###### Artikel 12 Begehren
 
-tung nach der Anwaltsverordnung 5 . 6
-2a Zudem ist zur berufsmässigen Vertretung in Steuer- und Sozialversicherungssachen berechtigt, wer sich über besondere Kenntnisse im betreffenden Sachgebiet, über die erforderlichen Kenntnisse des Prozessrechts und
-darüber ausweist, dass er oder sie die persönlichen Voraussetzungen nach
-Artikel 8 des Bundesgesetzes über die Freizügigkeit der Anwältinnen und
-___________
-4
+<sup>1</sup> Begehren sind in der Regel schriftlich, mit einem Antrag und einer kurzen Begründung bei der zuständigen Behörde einzureichen.
 
-RB 2.2321
-RB 9.2321
-6
-Fassung gemäss LRB vom 13. Juni 2001, in Kraft gesetzt auf den 1. Juni 2002
-(AB vom 22. Juni 2001).
-5
+<sup>2</sup> Beweismittel sind zu bezeichnen und soweit möglich beizulegen.
 
-3
+###### Artikel 13 Vorsorgliche Massnahmen und verfahrensleitende Anordnungen
 
-2.2345
-Anwälte 7 sinngemäss erfüllt. Das Obergericht bestimmt das Nähere in einem Reglement 8 . 9
-3 Auf Verlangen der Behörde hat sich der Vertreter durch eine schriftliche
-Vollmacht auszuweisen. Die Anwälte gelten als Inhaber einer Vollmacht der
-Partei, für die sie handeln.
-4. Abschnitt:
+<sup>1</sup> Die Behörde kann zur Erhaltung des Zustandes oder zur Sicherung bedrohter rechtlicher Interessen vorsorgliche Massnahmen treffen. Bei Kollegialbehörden ist in dringenden Fällen der Vorsitzende hiezu ermächtigt.
 
-Verfahrensgrundsätze
+<sup>2</sup> Zu diesem Zweck und aus Gründen eines rationellen Verwaltungsablaufs kann sie auch verfahrensleitende Anordnungen treffen, wie Sistierung, Trennung und Vereinigung von Verfahren.
 
-1. Unterabschnitt:
-Artikel 11
+###### Artikel 14 Ermittlung des Sachverhalts
 
-Im allgemeinen
+<sup>1</sup> Die Behörde ermittelt den Sachverhalt und erhebt die Beweise von Amtes wegen, soweit das für die Beurteilung wesentlich ist.
 
-Handeln von Amtes wegen
+<sup>2</sup> Zu diesem Zweck kann die Behörde die Beteiligten und Auskunftspersonen befragen, Urkunden beiziehen, Amtsberichte und Gutachten von Sachverständigen verlangen, Augenscheine durchführen, Zeugen einvernehmen oder andere geeignete Massnahmen treffen. Werden Zeugen einvernommen oder Dritten Mitwirkungs- oder Duldungspflichten auferlegt, sind die entsprechenden Bestimmungen der Zivilprozessordnung sinngemäss anzuwenden.
 
-Die Behörde handelt von Amtes wegen, es sei denn, eine besondere Vorschrift setze einen Antrag oder eine andere Handlung eines Beteiligten voraus.
-Artikel 12
+<sup>3</sup> Die Beteiligten sind verpflichtet, bei der Feststellung des Sachverhaltes mitzuwirken. Weigern sie sich, braucht die Behörde auf die Begehren dieser Beteiligten nicht einzutreten.
 
-Begehren
+<sup>4</sup> Bei kostenaufwendigen Beweismassnahmen sind die Beteiligten vorher anzuhören.
 
-1 Begehren sind in der Regel schriftlich, mit einem Antrag und einer kurzen
+<sup>5</sup> Die Behörde kann die Ermittlung des Sachverhalts einer Amtsstelle übertragen.
 
-Begründung bei der zuständigen Behörde einzureichen.
-2 Beweismittel sind zu bezeichnen und soweit möglich beizulegen.
+###### Artikel 15 Rechtliches Gehör
 
-Artikel 13
+<sup>1</sup> Die Behörden beachten bei jedem Verfahren, das zu einer Verfügung führt, die Grundsätze des rechtlichen Gehörs.
 
-Vorsorgliche Massnahmen
-und verfahrensleitende Anordnungen
+<sup>2</sup> In dringenden Fällen kann sie vor der Anhörung einstweilige Verfügungen treffen.
 
-1 Die Behörde kann zur Erhaltung des Zustandes oder zur Sicherung be-
+<sup>3</sup> Die Behörde braucht die Beteiligten nicht anzuhören:
 
-drohter rechtlicher Interessen vorsorgliche Massnahmen treffen. Bei Kollegialbehörden ist in dringenden Fällen der Vorsitzende hiezu ermächtigt.
-2 Zu diesem Zweck und aus Gründen eines rationellen Verwaltungsablaufs
-kann sie auch verfahrensleitende Anordnungen treffen, wie Sistierung,
-Trennung und Vereinigung von Verfahren.
-Artikel 14
+- a) bei Zwischenentscheiden, die nicht selbständig anfechtbar sind
+- b) wenn die Behörde den Begehren der Parteien voll entspricht
 
-Ermittlung des Sachverhalts
+###### Artikel 16 Akteneinsicht
 
-1 Die Behörde ermittelt den Sachverhalt und erhebt die Beweise von Amtes
+<sup>1</sup> Die Beteiligten können beanspruchen, die Akten einzusehen, soweit nicht überwiegende öffentliche oder private Interessen entgegenstehen.
 
-wegen, soweit das für die Beurteilung wesentlich ist.
-2 Zu diesem Zweck kann die Behörde die Beteiligten und Auskunftsperso-
+<sup>2</sup> Verweigert die Behörde die Einsichtnahme, muss sie das in den Akten vermerken. Der wesentliche Inhalt des Aktenstücks, in das die Einsicht verweigert wird, muss soweit mitgeteilt werden, als das ohne Verletzung der zu schützenden Interessen möglich ist.
 
-nen befragen, Urkunden beiziehen, Amtsberichte und Gutachten von Sachverständigen verlangen, Augenscheine durchführen, Zeugen einvernehmen
-oder andere geeignete Massnahmen treffen. Werden Zeugen einvernom___________
-7
+###### Artikel 17 Neue Vorbringen
 
-SR 935.61
-RB 2.2347
-9
-Eingefügt durch LRB vom 13. Juni 2001, in Kraft gesetzt auf den 1. Juni 2002
-(AB vom 22. Juni 2001).
-8
+<sup>1</sup> Die Beteiligten können vor jeder Instanz bis zu deren Verfügung neue Begehren stellen und sich auf neue Tatsachen und Beweismittel berufen, soweit nicht besondere Vorschriften entgegenstehen.
 
-4
+###### Artikel 18 Entscheidgrundlagen
 
-2.2345
-men oder Dritten Mitwirkungs- oder Duldungspflichten auferlegt, sind die
-entsprechenden Bestimmungen der Zivilprozessordnung sinngemäss anzuwenden.
-3 Die Beteiligten sind verpflichtet, bei der Feststellung des Sachverhaltes
-mitzuwirken. Weigern sie sich, braucht die Behörde auf die Begehren dieser
-Beteiligten nicht einzutreten.
-4 Bei kostenaufwendigen Beweismassnahmen sind die Beteiligten vorher
-anzuhören.
-5 Die Behörde kann die Ermittlung des Sachverhalts einer Amtsstelle übertragen.
-Artikel 15
+<sup>1</sup> Die Behörde verfügt aufgrund des Sachverhalts in freier Würdigung der Beweise. Soweit nichts anderes bestimmt ist, ist sie an die Begehren der Beteiligten nicht gebunden. Sie wendet das Recht von Amtes wegen an.
 
-Rechtliches Gehör
+###### Artikel 19 Inhalt
 
-1 Die
+<sup>1</sup> Die Verfügung muss enthalten:
 
-Behörden beachten bei jedem Verfahren, das zu einer Verfügung
-führt, die Grundsätze des rechtlichen Gehörs.
-2 In dringenden Fällen kann sie vor der Anhörung einstweilige Verfügungen
-treffen.
-3 Die Behörde braucht die Beteiligten nicht anzuhören:
-a) bei Zwischenentscheiden, die nicht selbständig anfechtbar sind;
-b) wenn die Behörde den Begehren der Parteien voll entspricht.
-Artikel 16
+- a) die Tatsachen, die Rechtssätze und die Gründe, auf die sie sich stützt
+- b) das Erkenntnis
+- c) die Kostenregelung
+- d) den Hinweis auf das zulässige ordentliche Rechtsmittel (Art, Frist und Instanz)
+- e) die Adressaten der Verfügung
+- f) das Versanddatum und die erforderlichen Unterschriften
 
-Akteneinsicht
+<sup>2</sup> Schriftliche Verfügungen sind als solche zu bezeichnen und mit dem vorgeschriebenen Inhalt zu versehen, auch wenn sie in Briefform gekleidet werden.
 
-1 Die Beteiligten können beanspruchen, die Akten einzusehen, soweit nicht
+###### Artikel 20 Verzicht auf Begründung
 
-überwiegende öffentliche oder private Interessen entgegenstehen.
-die Behörde die Einsichtnahme, muss sie das in den Akten
-vermerken. Der wesentliche Inhalt des Aktenstücks, in das die Einsicht verweigert wird, muss soweit mitgeteilt werden, als das ohne Verletzung der zu
-schützenden Interessen möglich ist.
+<sup>1</sup> Soweit nichts anderes bestimmt ist, kann die Behörde ihre Verfügung ohne Begründung eröffnen, soweit:
 
-2 Verweigert
+- a) den Begehren voll entsprochen wird und weder die Parteien noch betroffene Dritte eine Begründung verlangen
+- b) es sich um einen nicht selbständig anfechtbaren Zwischenentscheid handelt
 
-Artikel 17
+###### Artikel 21 Eröffnung: Grundsatz
 
-Neue Vorbringen
+<sup>1</sup> Die Verfügung ist den Beteiligten und den betroffenen Dritten schriftlich zu eröffnen.
 
-Die Beteiligten können vor jeder Instanz bis zu deren Verfügung neue Begehren stellen und sich auf neue Tatsachen und Beweismittel berufen, soweit nicht besondere Vorschriften entgegenstehen.
-Artikel 18
+<sup>2</sup> In dringlichen Fällen kann sie mündlich eröffnet werden. Sie ist unverzüglich schriftlich zu bestätigen.
 
-Entscheidgrundlagen
+<sup>3</sup> Die Rechtsmittelfrist läuft in jedem Fall von der schriftlichen Zustellung an.
 
-Die Behörde verfügt aufgrund des Sachverhalts in freier Würdigung der Beweise. Soweit nichts anderes bestimmt ist, ist sie an die Begehren der Beteiligten nicht gebunden. Sie wendet das Recht von Amtes wegen an.
-Artikel 19
+<sup>4</sup> Eine Verfügung gilt auch dann als schriftlich zugestellt, wenn der Adressat die Zustellung verhindert.
 
-Inhalt
+<sup>5</sup> Hat die Partei einen berufsmässigen Vertreter, muss die Verfügung diesem eröffnet werden.
 
-1 Die Verfügung muss enthalten:
+<sup>6</sup> Kann die Verfügung nicht zugestellt werden oder richtet sie sich an einen unbestimmten Personenkreis, wird sie durch Veröffentlichung im Amtsblatt eröffnet.
 
-5
+###### Artikel 22 Eröffnung: Einschränkung
 
-2.2345
-a) die Tatsachen, die Rechtssätze und die Gründe, auf die sie sich stützt;
-b) das Erkenntnis;
-c) die Kostenregelung;
-d) den Hinweis auf das zulässige ordentliche Rechtsmittel (Art, Frist und
-Instanz);
-e) die Adressaten der Verfügung;
-f) das Versanddatum und die erforderlichen Unterschriften.
-2 Schriftliche Verfügungen sind als solche zu bezeichnen und mit dem vorgeschriebenen Inhalt zu versehen, auch wenn sie in Briefform gekleidet
-werden.
-Artikel 20
+<sup>1</sup> Verfügungen, die eine Rechtsmittelfrist auslösen, sollen nicht eröffnet werden:
 
-Verzicht auf Begründung
+- a) während acht Tagen vor und nach dem Ostersonntag
+- b) während der Zeit vom 18. Dezember bis und mit 6. Januar
 
-Soweit nichts anderes bestimmt ist, kann die Behörde ihre Verfügung ohne
-Begründung eröffnen, soweit:
-a) den Begehren voll entsprochen wird und weder die Parteien noch betroffene Dritte eine Begründung verlangen;
-b) es sich um einen nicht selbständig anfechtbaren Zwischenentscheid
-handelt.
-Artikel 21
+###### Artikel 23 Ordnungsbusse
 
-Eröffnung
-a) Grundsatz
+<sup>1</sup> Wer ein Verfahren mutwillig einleitet oder im Verfahren Sitte und Anstand verletzt, kann mit einer Ordnungsbusse bis zu 1'000 Franken bestraft werden. Zuständig ist die Behörde, bei der das Verfahren hängig ist.
 
-1 Die Verfügung ist den Beteiligten und den betroffenen Dritten schriftlich zu
+###### Artikel 23a \* Amtssprache
 
-eröffnen.
-2 In dringlichen Fällen kann sie mündlich eröffnet werden. Sie ist unverzüg-
+<sup>1</sup> Die Amtssprache ist Deutsch. Eingaben, Vernehmlassungen, Beweismittel und dergleichen sind in Deutsch oder deutsch übersetzt einzureichen.
 
-lich schriftlich zu bestätigen.
-3 Die Rechtsmittelfrist läuft in jedem Fall von der schriftlichen Zustellung an.
-4 Eine Verfügung gilt auch dann als schriftlich zugestellt, wenn der Adressat
+### 2.4.2 Koordinationspflicht
 
-die Zustellung verhindert.
-5 Hat die Partei einen berufsmässigen Vertreter, muss die Verfügung die-
+###### Artikel 24 \* Grundsatz
 
-sem eröffnet werden.
-6 Kann die Verfügung nicht zugestellt werden oder richtet sie sich an einen
+<sup>1</sup> Die Grundsätze der Koordinationspflicht richten sich sinngemäss nach Artikel 25a des Bundesgesetzes über die Raumplanung (SR 700).
 
-unbestimmten Personenkreis, wird sie durch Veröffentlichung im Amtsblatt
-eröffnet.
-Artikel 22
+###### Artikel 25 Leitverfahren
 
-b) Einschränkung
+<sup>1</sup> Soweit weder das Bundesrecht noch das kantonale Recht ausdrücklich etwas anderes bestimmt, gilt jenes Verfahren als Leitverfahren, das eine frühzeitige und umfassende Prüfung des Vorhabens ermöglicht.
 
-Verfügungen, die eine Rechtsmittelfrist auslösen, sollen nicht eröffnet werden:
-a) während acht Tagen vor und nach dem Ostersonntag;
-b) während der Zeit vom 18. Dezember bis und mit 6. Januar.
+<sup>2</sup> Der Regierungsrat bestimmt in einem Reglement das Leitverfahren für die verschiedenen Vorhaben.
 
-6
+<sup>3</sup> Enthält das Reglement des Regierungsrates keine Bestimmung und einigen sich die betroffenen Behörden nicht, welches Verfahren als Leitverfahren gilt, entscheidet der Regierungsrat als einzige Instanz.
 
-2.2345
-Artikel 23
+### 2.4.3 Realakte \*
 
-Ordnungsbusse
+###### Artikel 25a \* Verfügung über Realakte
 
-Wer ein Verfahren mutwillig einleitet oder im Verfahren Sitte und Anstand
-verletzt, kann mit einer Ordnungsbusse bis zu 1 000 Franken bestraft werden. Zuständig ist die Behörde, bei der das Verfahren hängig ist.
-Artikel 23a 10 Amtssprache
-Die Amtssprache ist Deutsch. Eingaben, Vernehmlassungen, Beweismittel
-und dergleichen sind in Deutsch oder deutsch übersetzt einzureichen.
-2. Unterabschnitt:
-Artikel 24
+<sup>1</sup> Wer ein schutzwürdiges Interesse hat, kann von der Behörde, die für Handlungen zuständig ist, die sich auf öffentliches Recht stützen und Rechte oder Pflichten berühren, verlangen, dass sie:
 
-Koordinationspflicht
+- a) widerrechtliche Handlungen unterlässt, einstellt oder widerruft
+- b) die Widerrechtlichkeit von Handlungen feststellt
+- c) die Folgen widerrechtlicher Handlungen beseitigt
 
-Grundsatz
+<sup>2</sup> Die Behörde entscheidet durch Verfügung.
 
-1 Hat
+### 2.4.4 Elektronische Übermittlung \*
 
-die Behörde bei ihrem Entscheid verschiedene materiellrechtliche
-Vorschriften mit einem engen Sachzusammenhang zu beachten, muss sie
-diese Bestimmungen inhaltlich und verfahrensmässig widerspruchsfrei anwenden.
-2 Sind für die Verwirklichung eines Vorhabens Verfügungen (wie Bewilligungen, Zustimmungen, Genehmigungen, Konzessionen, Beitragszusicherungen) anderer Behörden erforderlich, die untereinander einen engen Sachzusammenhang aufweisen, sorgt die im Leitverfahren zuständige Behörde
-dafür, dass diese Verfügungen inhaltlich und verfahrensmässig koordiniert
-werden. Insbesondere hat sie:
-a) alle Verfahren und Verfügungen, die koordiniert und publiziert werden
-müssen, gemeinsam im Amtsblatt zu veröffentlichen;
-b) alle Verfügungen widerspruchsfrei zu koordinieren und gleichzeitig zu
-eröffnen.
-3 Kann eine Verfügung der anderen Behörden nach Absatz 2 erst in einem
-späteren Verfahrensabschnitt getroffen werden, oder verunmöglicht das
-Bundesrecht eine Koordination im Sinne des Absatzes 2, holt die im Leitverfahren zuständige Behörde eine Stellungnahme darüber ein, ob und gegebenenfalls unter welchen Auflagen und Bedingungen diese Verfügung getroffen werden kann. Die Stellungnahme kantonaler Behörden ist verbindlich, sofern sich die Voraussetzungen für die Beurteilung in der Zwischenzeit
-nicht geändert haben.
-Artikel 25
+###### Artikel 25b \* Allgemeines
 
-Leitverfahren
+<sup>1</sup> Wo die Schriftform vorgeschrieben ist, kann der Verkehr mit den Behörden nach den Vorschriften dieses Unterabschnitts auch elektronisch erfolgen.
 
-1 Soweit
+<sup>2</sup> Eine elektronische Übermittlung hat über eine anerkannte Plattform für die sichere Zustellung zu erfolgen und ist mit einer anerkannten elektronischen Signatur zu versehen.
 
-weder das Bundesrecht noch das kantonale Recht ausdrücklich
-etwas anderes bestimmt, gilt jenes Verfahren als Leitverfahren, das eine
-frühzeitige und umfassende Prüfung des Vorhabens ermöglicht.
+<sup>3</sup> Soweit diese Verordnung nicht ausdrücklich etwas anderes bestimmt, sind die Vorschriften der Verordnung über die elektronische Übermittlung im Rahmen eines Verwaltungsverfahrens (SR 172.021.2) sinngemäss anwendbar.
 
-___________
-10
+###### Artikel 25c \* Zustellplattform
 
-Eingefügt durch LRB vom 31. März 2004, in Kraft gesetzt auf den 1. Juli 2004
-(AB vom 16. April 2004).
+<sup>1</sup> Als anerkannte Plattform für die sichere Zustellung gilt eine vom Bund, gestützt auf die Verordnung über die elektronische Übermittlung im Rahmen von Zivil- und Strafprozessen sowie von Schuldbetreibungs- und Konkursverfahren (SR 272.1) anerkannte Plattform.
 
-7
+<sup>2</sup> Der Regierungsrat kann weitere Zustellplattformen anerkennen.
 
-2.2345
-2 Der Regierungsrat bestimmt in einem Reglement das Leitverfahren für die
+###### Artikel 25d \* Elektronische Signatur
 
-verschiedenen Vorhaben.
-3 Enthält das Reglement des Regierungsrates keine Bestimmung und eini-
+<sup>1</sup> Als anerkannte elektronische Signatur gilt eine qualifizierte Signatur, die auf einem qualifizierten Zertifikat einer anerkannten Anbieterin von Zertifizierungsdiensten gemäss dem Bundesgesetz über die elektronische Signatur (SR 943.03) beruht.
 
-gen sich die betroffenen Behörden nicht, welches Verfahren als Leitverfahren gilt, entscheidet der Regierungsrat als einzige Instanz.
-3. Unterabschnitt:
-Artikel 25a
+###### Artikel 25e \* Eingaben an eine Behörde
 
-R e a l a k t e 11
+<sup>1</sup> Eingaben und deren Beilagen können elektronisch eingereicht werden, wenn die Behörde diese Form zugelassen hat.
 
-Verfügung über Realakte
+<sup>2</sup> Die Behörde veröffentlicht ihre Adresse für elektronische Eingaben und das für die Übermittlung zulässige Format im Internet.
 
-1 Wer
+###### Artikel 25f \* Eröffnung von Entscheiden
 
-ein schutzwürdiges Interesse hat, kann von der Behörde, die für
-Handlungen zuständig ist, die sich auf öffentliches Recht stützen und Rechte oder Pflichten berühren, verlangen, dass sie:
-a) widerrechtliche Handlungen unterlässt, einstellt oder widerruft;
-b) die Widerrechtlichkeit von Handlungen feststellt;
-c) die Folgen widerrechtlicher Handlungen beseitigt.
-2 Die Behörde entscheidet durch Verfügung.
-5. Abschnitt:
+<sup>1</sup> Eine Behörde kann einer Partei eine Verfügung auf elektronischem Weg eröffnen, sofern die Partei dieser Zustellungsart ausdrücklich durch schriftliche Erklärung zugestimmt hat.
 
-Überprüfung durch die verfügende Behörde
+<sup>2</sup> Die Zustimmung kann jederzeit widerrufen werden.
 
-Artikel 26
+## 2.5 Überprüfung durch die verfügende Behörde
 
-Wiedererwägung
+###### Artikel 26 Wiedererwägung
 
-1 Die Beteiligten können die Behörde ersuchen, ihre Verfügung wiederzuer-
+<sup>1</sup> Die Beteiligten können die Behörde ersuchen, ihre Verfügung wiederzuerwägen.
 
-wägen.
-2 Die Behörde ist nicht verpflichtet, auf das Wiedererwägungsgesuch einzu-
+<sup>2</sup> Die Behörde ist nicht verpflichtet, auf das Wiedererwägungsgesuch einzutreten, ausser:
 
-treten, ausser:
-a) wenn der Gesuchsteller erhebliche Tatsachen oder Beweismittel vorbringt, die ihm in früheren Verfahren nicht bekannt waren oder die er
-trotz der erforderlichen Sorgfalt nicht kannte;
-b) wenn der Gesuchsteller in früheren Verfahren keine Veranlassung hatte,
-damals bekannte Tatsachen oder Beweismittel vorzubringen; oder
-c) wenn sich die Umstände seit der ersten Verfügung wesentlich geändert
-haben.
-Artikel 27
+- a) wenn der Gesuchsteller erhebliche Tatsachen oder Beweismittel vorbringt, die ihm in früheren Verfahren nicht bekannt waren oder die er trotz der erforderlichen Sorgfalt nicht kannte
+- b) wenn der Gesuchsteller in früheren Verfahren keine Veranlassung hatte, damals bekannte Tatsachen oder Beweismittel vorzubringen oder
+- c) wenn sich die Umstände seit der ersten Verfügung wesentlich geändert haben
 
-Änderung und Widerruf
+###### Artikel 27 Änderung und Widerruf
 
-1 Die Behörde kann eine Verfügung, die sie getroffen hat, jederzeit ändern
+<sup>1</sup> Die Behörde kann eine Verfügung, die sie getroffen hat, jederzeit ändern oder widerrufen:
 
-oder widerrufen:
-a) wenn ein Beteiligter sie durch eine strafbare Handlung erwirkt hat;
-b) wenn überwiegende öffentliche Interessen es erfordern, oder
-___________
-11
+- a) wenn ein Beteiligter sie durch eine strafbare Handlung erwirkt hat
+- b) wenn überwiegende öffentliche Interessen es erfordern oder
+- c) wenn sich die Verhältnisse wesentlich geändert haben. Vorbehalten bleiben Verfügungen, die gemäss ausdrücklicher Vorschrift oder nach der Natur der Sache nicht geändert oder widerrufen werden können
 
-Eingefügt durch LRB vom 20. Februar 2008, in Kraft gesetzt auf den 1. September 2008
-(AB vom 7. März 2008).
+<sup>2</sup> Ist eine Verfügung durch ein ordentliches Rechtsmittel angefochten, kann die verfügende Behörde diese in jedem Fall ändern oder widerrufen, bis die Rechtsmittelinstanz ihren Entscheid eröffnet hat.
 
-8
+###### Artikel 28 Erläuterung und Berichtigung
 
-2.2345
-c) wenn sich die Verhältnisse wesentlich geändert haben. Vorbehalten
-bleiben Verfügungen, die gemäss ausdrücklicher Vorschrift oder nach
-der Natur der Sache nicht geändert oder widerrufen werden können.
-2 Ist eine Verfügung durch ein ordentliches Rechtsmittel angefochten, kann
-die verfügende Behörde diese in jedem Fall ändern oder widerrufen, bis die
-Rechtsmittelinstanz ihren Entscheid eröffnet hat.
-Artikel 28
+<sup>1</sup> Die Behörde erläutert oder ergänzt auf Begehren eines Beteiligten die Verfügung, wenn diese unvollständig oder unklar ist oder wenn sie Widersprüche enthält.
 
-Erläuterung und Berichtigung
+<sup>2</sup> Wird die Verfügung geändert oder ergänzt, beginnt eine allfällige Rechtsmittelfrist neu zu laufen.
 
-1 Die Behörde erläutert oder ergänzt auf Begehren eines Beteiligten die Ver-
+<sup>3</sup> Das Begehren um Erläuterung oder Berichtigung ist innert der Rechtsmittelfrist zu stellen.
 
-fügung, wenn diese unvollständig oder unklar ist oder wenn sie Widersprüche enthält.
-2 Wird die Verfügung geändert oder ergänzt, beginnt eine allfällige Rechtsmittelfrist neu zu laufen.
-3 Das Begehren um Erläuterung oder Berichtigung ist innert der Rechtsmittelfrist zu stellen.
-4 Die Behörde kann jederzeit Schreib- und Rechnungsfehler in einer Verfügung berichtigen. Sie hat das den Beteiligten sofort mitzuteilen.
-6. Abschnitt:
+<sup>4</sup> Die Behörde kann jederzeit Schreib- und Rechnungsfehler in einer Verfügung berichtigen. Sie hat das den Beteiligten sofort mitzuteilen.
 
-Fristen
+## 2.6 Fristen
 
-Artikel 29
+###### Artikel 29 Berechnung und Fristwahrung
 
-Berechnung und Fristwahrung
+<sup>1</sup> Die Frist läuft vom gesetzlich festgelegten Zeitpunkt oder vom Datum der schriftlichen Zustellung an.
 
-1 Die Frist läuft vom gesetzlich festgelegten Zeitpunkt oder vom Datum der
+<sup>2</sup> Der Tag, an dem die Verfügung eröffnet wird, zählt für die Fristberechnung nicht.
 
-schriftlichen Zustellung an.
-2 Der Tag, an dem die Verfügung eröffnet wird, zählt für die Fristberechnung
+<sup>3</sup> Fällt der letzte Tag der Frist auf einen Samstag, Sonntag oder staatlich anerkannten Feiertag, endigt die Frist am nächsten Werktag.
 
-nicht.
-3 Fällt der letzte Tag der Frist auf einen Samstag, Sonntag oder staatlich
+<sup>4</sup> Wird die Verfügung ohne Begründung eröffnet und wird eine solche innert zehn Tagen verlangt, läuft die Frist erst ab dem Zeitpunkt, in dem die begründete Verfügung eröffnet wird.
 
-anerkannten Feiertag, endigt die Frist am nächsten Werktag.
-4 Wird die Verfügung ohne Begründung eröffnet und wird eine solche innert
+<sup>5</sup> Schriftliche Eingaben müssen spätestens am letzten Tag bei der Behörde eintreffen oder zu deren Handen der schweizerischen Post übergeben sein.
 
-zehn Tagen verlangt, läuft die Frist erst ab dem Zeitpunkt, in dem die begründete Verfügung eröffnet wird.
-5 Schriftliche Eingaben müssen spätestens am letzten Tag bei der Behörde
-eintreffen oder zu deren Handen der schweizerischen Post übergeben sein.
-Artikel 30
+###### Artikel 30 Fristerstreckung
 
-Fristerstreckung
+<sup>1</sup> Gesetzlich bestimmte Fristen können nicht erstreckt werden.
 
-1 Gesetzlich bestimmte Fristen können nicht erstreckt werden.
-2 Behördlich
+<sup>2</sup> Behördlich bestimmte Fristen können auf Begehren aus zureichenden Gründen erstreckt werden, wenn vor Ablauf der Frist darum nachgesucht wird.
 
-bestimmte Fristen können auf Begehren aus zureichenden
-Gründen erstreckt werden, wenn vor Ablauf der Frist darum nachgesucht
-wird.
+###### Artikel 31 Wiederherstellung
 
-9
+<sup>1</sup> Eine versäumte Frist kann wiederhergestellt werden, wenn der Gesuchsteller oder sein Vertreter unverschuldet abgehalten wurde, innert der Frist zu handeln, und wenn er innert zehn Tagen, seitdem das Hindernis weggefallen ist, ein begründetes Gesuch um Wiederherstellung einreicht.
 
-2.2345
-Artikel 31
+## 2.7 Kosten und Parteientschädigung
 
-Wiederherstellung
+###### Artikel 32 Begriffe
 
-Eine versäumte Frist kann wiederhergestellt werden, wenn der Gesuchsteller oder sein Vertreter unverschuldet abgehalten wurde, innert der Frist zu
-handeln, und wenn er innert zehn Tagen, seitdem das Hindernis weggefallen ist, ein begründetes Gesuch um Wiederherstellung einreicht.
-7. Abschnitt:
+<sup>1</sup> Die Verfahrenskosten bestehen aus den amtlichen Kosten und den Parteientschädigungen.
 
-Kosten und Parteientschädigung
+<sup>2</sup> Die amtlichen Kosten bestehen aus den Gebühren für die behördliche Tätigkeit (wie Spruchgebühren, Schreibgebühren), den Kosten für das Beweisverfahren und anderen Barauslagen der Behörde.
 
-Artikel 32
+<sup>3</sup> Die Parteientschädigung ist eine Vergütung für die Kosten der berufsmässigen Parteivertretung und für das notwendige Erscheinen der Beteiligten vor Behörden und Sachverständigen.
 
-Begriffe
+###### Artikel 33 Amtliche Kosten: Grundsatz
 
-1 Die Verfahrenskosten bestehen aus den amtlichen Kosten und den Par-
+<sup>1</sup> Für Amtshandlungen der Behörden sind die vorgeschriebenen amtlichen Kosten zu ersetzen.
 
-teientschädigungen.
-2 Die amtlichen Kosten bestehen aus den Gebühren für die behördliche Tä-
+###### Artikel 34 Amtliche Kosten: Kostenpflicht
 
-tigkeit (wie Spruchgebühren, Schreibgebühren), den Kosten für das Beweisverfahren und anderen Barauslagen der Behörde.
-3 Die Parteientschädigung ist eine Vergütung für die Kosten der berufsmässigen Parteivertretung und für das notwendige Erscheinen der Beteiligten
-vor Behörden und Sachverständigen.
-Artikel 33
+<sup>1</sup> Die amtlichen Kosten trägt:
 
-Amtliche Kosten
-a) Grundsatz
+- a) im erstinstanzlichen Verwaltungsverfahren der Beteiligte, der die Amtshandlung beantragt oder der sie durch sein Verhalten veranlasst hat
+- b) im Rechtsmittel- und im Klageverfahren der Beteiligte, der unterliegt oder auf dessen Rechtsmittel nicht eingetreten wird. Unterliegt er nur teilweise, wird ihm nur der entsprechende Teil der Kosten auferlegt
 
-Für Amtshandlungen der Behörden sind die vorgeschriebenen amtlichen
-Kosten zu ersetzen.
-Artikel 34
+<sup>2</sup> Mehrere Beteiligte tragen die ihnen gemeinsam auferlegten amtlichen Kosten zu gleichen Teilen solidarisch, sofern die Verfügung nichts anderes bestimmt.
 
-b) Kostenpflicht
+<sup>3</sup> Unterliegenden Instanzen werden in der Regel keine amtlichen Kosten auferlegt.
 
-1 Die amtlichen Kosten trägt:
+<sup>4</sup> Sofern es die Umstände rechtfertigen, kann die Behörde darauf verzichten, den Beteiligten die amtlichen Kosten aufzuerlegen.
 
-a) im erstinstanzlichen Verwaltungsverfahren der Beteiligte, der die Amtshandlung beantragt oder der sie durch sein Verhalten veranlasst hat;
-b) im Rechtsmittel- und im Klageverfahren der Beteiligte, der unterliegt oder
-auf dessen Rechtsmittel nicht eingetreten wird. Unterliegt er nur teilweise, wird ihm nur der entsprechende Teil der Kosten auferlegt.
-2 Mehrere Beteiligte tragen die ihnen gemeinsam auferlegten amtlichen
-Kosten zu gleichen Teilen solidarisch, sofern die Verfügung nichts anderes
-bestimmt.
-3 Unterliegenden Instanzen werden in der Regel keine amtlichen Kosten
-auferlegt.
-4 Sofern es die Umstände rechtfertigen, kann die Behörde darauf verzichten, den Beteiligten die amtlichen Kosten aufzuerlegen.
+###### Artikel 35 Amtliche Kosten: Kostenvorschuss
 
-10
+<sup>1</sup> Die Behörde kann von demjenigen, der eine Amtshandlung beantragt oder ein Verfahren einleitet, einen angemessenen Kostenvorschuss verlangen. Im verwaltungsinternen Verfahren darf ein Kostenvorschuss jedoch nur verlangt werden, wenn ein erheblicher Verwaltungsaufwand zu erwarten ist und die Bezahlung der amtlichen Kosten als gefährdet erscheint.
 
-2.2345
-Artikel 35
+<sup>2</sup> Wird der verlangte Vorschuss trotz Androhung der Folgen innert der angesetzten Frist nicht geleistet, kann die Amtshandlung unterbleiben bzw. das Verfahren abgeschrieben werden.
 
-c) Kostenvorschuss
+###### Artikel 36 Unentgeltliche Rechtspflege
 
-1 Die Behörde kann von demjenigen, der eine Amtshandlung beantragt oder
+<sup>1</sup> Die Behörde kann einem bedürftigen Beteiligten auf Antrag die unentgeltliche Rechtspflege bewilligen, sofern das Verfahren nicht aussichtslos oder mutwillig erscheint. Diese Bewilligung entbindet davon, die amtlichen Kosten zu tragen und einen Kostenvorschuss zu leisten.
 
-ein Verfahren einleitet, einen angemessenen Kostenvorschuss verlangen.
-Im verwaltungsinternen Verfahren darf ein Kostenvorschuss jedoch nur verlangt werden, wenn ein erheblicher Verwaltungsaufwand zu erwarten ist und
-die Bezahlung der amtlichen Kosten als gefährdet erscheint.
-2 Wird der verlangte Vorschuss trotz Androhung der Folgen innert der angesetzten Frist nicht geleistet, kann die Amtshandlung unterbleiben bzw. das
-Verfahren abgeschrieben werden.
-Artikel 36
+<sup>2</sup> Sofern die Umstände es erfordern, kann die Behörde einem Beteiligten einen für ihn unentgeltlichen, im Kanton praktizierenden Anwalt beigeben.
 
-Unentgeltliche Rechtspflege
+<sup>3</sup> Gelangt die ehemals bedürftige Partei nachträglich in günstige wirtschaftliche Verhältnisse, hat sie die erlassenen amtlichen Kosten und die für sie übernommenen Anwaltskosten nachzuzahlen. Zuständig zur Nachforderung ist die Instanz, welche die unentgeltliche Rechtspflege bewilligt hat.
 
-1 Die Behörde kann einem bedürftigen Beteiligten auf Antrag die unentgeltli-
+<sup>4</sup> Behörden und Amtsstellen sind verpflichtet, solche Änderungen der Vermögensverhältnisse, die sie kraft ihres Amtes erfahren, der für die Nachforderung zuständigen Instanz mitzuteilen. Diese hat den in Betracht fallenden Behörden und Amtsstellen mitzuteilen, welchen Personen zu welchem Zeitpunkt die unentgeltliche Rechtspflege gewährt worden ist.
 
-che Rechtspflege bewilligen, sofern das Verfahren nicht aussichtslos oder
-mutwillig erscheint. Diese Bewilligung entbindet davon, die amtlichen Kosten zu tragen und einen Kostenvorschuss zu leisten.
-2 Sofern die Umstände es erfordern, kann die Behörde einem Beteiligten
-einen für ihn unentgeltlichen, im Kanton praktizierenden Anwalt beigeben.
-3 Gelangt die ehemals bedürftige Partei nachträglich in günstige wirtschaftliche Verhältnisse, hat sie die erlassenen amtlichen Kosten und die für sie
-übernommenen Anwaltskosten nachzuzahlen. Zuständig zur Nachforderung
-ist die Instanz, welche die unentgeltliche Rechtspflege bewilligt hat.
-4 Behörden und Amtsstellen sind verpflichtet, solche Änderungen der Vermögensverhältnisse, die sie kraft ihres Amtes erfahren, der für die Nachforderung zuständigen Instanz mitzuteilen. Diese hat den in Betracht fallenden
-Behörden und Amtsstellen mitzuteilen, welchen Personen zu welchem Zeitpunkt die unentgeltliche Rechtspflege gewährt worden ist.
-5 Der Anspruch und die Pflicht auf Nachzahlung erlöschen zehn Jahre nach
-der rechtskräftigen Erledigung des Verfahrens.
-Artikel 37
+<sup>5</sup> Der Anspruch und die Pflicht auf Nachzahlung erlöschen zehn Jahre nach der rechtskräftigen Erledigung des Verfahrens.
 
-Parteientschädigung
+###### Artikel 37 Parteientschädigung
 
-1 Im Verfahren vor den erstinstanzlichen Behörden werden keine Parteient-
+<sup>1</sup> Im Verfahren vor den erstinstanzlichen Behörden werden keine Parteientschädigungen zugesprochen.
 
-schädigungen zugesprochen.
-2 Im Rechtsmittelverfahren, bei Rechtsverweigerungs- und Rechtsverzöge-
+<sup>2</sup> Im Rechtsmittelverfahren, bei Rechtsverweigerungs- und Rechtsverzögerungsbeschwerden sowie im verwaltungsrechtlichen Klageverfahren hat die Behörde dem ganz oder teilweise obsiegenden Beteiligten auf dessen Begehren eine angemessene Parteientschädigung zuzusprechen, wenn ihm im Verfahren notwendige und verhältnismässig hohe Kosten entstanden sind.
 
-rungsbeschwerden sowie im verwaltungsrechtlichen Klageverfahren hat die
-Behörde dem ganz oder teilweise obsiegenden Beteiligten auf dessen Begehren eine angemessene Parteientschädigung zuzusprechen, wenn ihm
-im Verfahren notwendige und verhältnismässig hohe Kosten entstanden
-sind.
-3 Die Parteientschädigung geht zu Lasten des unterliegenden Privaten oder,
-sofern kein unterliegender Privater am Verfahren beteiligt ist, zu Lasten der
-Vorinstanz.
+<sup>3</sup> Die Parteientschädigung geht zu Lasten des unterliegenden Privaten oder, sofern kein unterliegender Privater am Verfahren beteiligt ist, zu Lasten der Vorinstanz.
 
-11
+###### Artikel 38 Ergänzende Vorschriften
 
-2.2345
-Artikel 38
+<sup>1</sup> Im Übrigen gelten, namentlich für die Höhe der amtlichen Kosten und der Parteientschädigung, die Gebührenverordnung (RB 3.2512) und, sofern sich so nicht alle Rechtsfragen beantworten lassen, die Verordnung über die Gebühren und Entschädigungen vor Gerichtsbehörden (RB 2.3231).
 
-Ergänzende Vorschriften
+## 2.8 Anzeigepflicht \*
 
-Im übrigen gelten, namentlich für die Höhe der amtlichen Kosten und der
-Parteientschädigung, die Gebührenverordnung 12 und, sofern sich so nicht
-alle Rechtsfragen beantworten lassen, die Verordnung über die Gebühren
-und Entschädigungen vor Gerichtsbehörden 13 .
-8. Abschnitt:
+###### Artikel 38a \* Anzeigepflicht für Behördenmitglieder
 
-Anzeigepflicht 14
+<sup>1</sup> Behördenmitglieder und Angestellte, denen im Amt ein Verbrechen bekannt wird, sind zur Anzeige verpflichtet.
 
-Artikel 38a
+<sup>2</sup> Die Anzeigepflicht entfällt, wenn dem Pflichtigen ein Zeugnis- oder Aussageverweigerungsrecht zusteht.
 
-Anzeigepflicht für Behördenmitglieder
+# 3 Rechtsmittelverfahren
 
-1 Behördenmitglieder
+## 3.1 Einsprache
 
-und Angestellte, denen im Amt ein Verbrechen bekannt wird, sind zur Anzeige verpflichtet.
-2 Die Anzeigepflicht entfällt, wenn dem Pflichtigen ein Zeugnis- oder Aussageverweigerungsrecht zusteht.
-3. Kapitel:
+###### Artikel 39 Begriff
 
-RECHTSMITTELVERFAHREN
+<sup>1</sup> Die Einsprache verpflichtet die erstinstanzliche Behörde, ihre angefochtene Verfügung zu überprüfen und nochmals über die Sache zu entscheiden.
 
-1. Abschnitt:
+###### Artikel 40 Zulässigkeit
 
-Einsprache
+<sup>1</sup> Die Einsprache ist zulässig, wo die Rechtsordnung das vorsieht.
 
-Artikel 39
+###### Artikel 41 Einspracheverfahren
 
-Begriff
+<sup>1</sup> Soweit die Gesetzgebung nichts anderes bestimmt, beträgt die Einsprachefrist zwanzig Tage.
 
-Die Einsprache verpflichtet die erstinstanzliche Behörde, ihre angefochtene
-Verfügung zu überprüfen und nochmals über die Sache zu entscheiden.
-Artikel 40
+<sup>2</sup> Die Prüfungsbefugnis der Einspracheinstanz ist nicht beschränkt. Diese kann die angefochtene Verfügung zugunsten oder zuungunsten des Einsprechers ändern. Beabsichtigt sie, die angefochtene Verfügung zum Nachteil des Einsprechers zu ändern, bringt sie ihm das zur Kenntnis, und sie ermöglicht ihm, sich dazu zu äussern.
 
-Zulässigkeit
+###### Artikel 42 Ergänzende Vorschriften
 
-Die Einsprache ist zulässig, wo die Rechtsordnung das vorsieht.
-Artikel 41
+<sup>1</sup> Im Übrigen gelten die Bestimmungen über die Verwaltungsbeschwerde und die allgemeinen Verfahrensbestimmungen.
 
-Einspracheverfahren
+## 3.2 Verwaltungsbeschwerde
 
-1 Soweit die Gesetzgebung nichts anderes bestimmt, beträgt die Einspra-
+###### Artikel 43 Begriff und Zulässigkeit
 
-chefrist zwanzig Tage.
-Prüfungsbefugnis der Einspracheinstanz ist nicht beschränkt. Diese
-kann die angefochtene Verfügung zugunsten oder zuungunsten des Einsprechers ändern. Beabsichtigt sie, die angefochtene Verfügung zum Nachteil des Einsprechers zu ändern, bringt sie ihm das zur Kenntnis, und sie
-ermöglicht ihm, sich dazu zu äussern.
+<sup>1</sup> Mit der Verwaltungsbeschwerde können alle Verfügungen unterer Behörden bei der Beschwerdeinstanz angefochten werden, sofern die Weiterzugsmöglichkeit nicht durch besondere Vorschrift ausdrücklich ausgeschlossen oder anders geregelt ist.
 
-2 Die
+<sup>2</sup> Zwischenentscheide sind nur anfechtbar, wenn sie dem Betroffenen einen nicht wieder gutzumachenden Nachteil zufügen.
 
-___________
-12
+###### Artikel 44 Beschwerdeinstanz: im Allgemeinen
 
-RB 3.2512
-RB 2.3231
-14
-Eingefügt durch LRB vom 30. Juni 2010, in Kraft gesetzt auf den 1. Januar 2011
-(AB vom 16. Juli 2010).
-13
+<sup>1</sup> Beschwerden gegen Verfügungen letztinstanzlicher Gemeinde- und Korporationsbehörden sowie Beschwerden gegen Verfügungen anderer Behörden, die dem Regierungsrat mittelbar oder unmittelbar unterstellt sind, sind an den Regierungsrat zu richten.
 
-12
+<sup>2</sup> Verfügungen der Korporationsbürgergemeinden unterliegen vorgängig dem korporationsinternen Beschwerdeweg.
 
-2.2345
-Artikel 42
+<sup>3</sup> Vorbehalten bleiben abweichende Vorschriften des eidgenössischen und des kantonalen Rechts.
 
-Ergänzende Vorschriften
+###### Artikel 45 \* Beschwerdeinstanz: bei koordinierten Verfügungen
 
-Im übrigen gelten die Bestimmungen über die Verwaltungsbeschwerde und
-die allgemeinen Verfahrensbestimmungen.
-2. Abschnitt:
+<sup>1</sup> Eine Verfügung gilt als koordiniert, wenn sie den Grundsätzen der Koordination gemäss Artikel 24 entspricht.
 
-Verwaltungsbeschwerde
+<sup>2</sup> Koordinierte Verfügungen sind direkt beim Regierungsrat anfechtbar. Er sorgt seinerseits für eine koordinierte Behandlung der angefochtenen Verfügungen.
 
-Artikel 43
+###### Artikel 46 Beschwerdebefugnis
 
-Begriff und Zulässigkeit
+<sup>1</sup> Zur Verwaltungsbeschwerde ist berechtigt:
 
-1 Mit der Verwaltungsbeschwerde können alle Verfügungen unterer Behör-
+- a) wer durch die angefochtene Verfügung berührt ist und ein schutzwürdiges Interesse an deren Aufhebung oder Änderung hat
+- b) jede andere Person, Organisation oder Behörde, die das eidgenössische oder kantonale Recht zur Beschwerde berechtigt
 
-den bei der Beschwerdeinstanz angefochten werden, sofern die Weiterzugsmöglichkeit nicht durch besondere Vorschrift ausdrücklich ausgeschlossen oder anders geregelt ist.
-2 Zwischenentscheide sind nur anfechtbar, wenn sie dem Betroffenen einen
-nicht wieder gutzumachenden Nachteil zufügen.
-Artikel 44
+<sup>2</sup> Bei koordinierten Verfügungen ist zur gesamtheitlichen Beschwerde befugt, wer die Voraussetzungen nach Absatz 1 auch bloss für eine oder einzelne der koordinierten Verfügungen erfüllt.
 
-Beschwerdeinstanz
-a) im allgemeinen
+###### Artikel 47 Beschwerdegründe und neue Vorbringen
 
-1 Beschwerden gegen Verfügungen letztinstanzlicher Gemeinde- und Kor-
+<sup>1</sup> Mit der Verwaltungsbeschwerde können alle Mängel des Verfahrens und der angefochtenen Verfügung gerügt werden, soweit die Gesetzgebung nichts anderes bestimmt.
 
-porationsbehörden sowie Beschwerden gegen Verfügungen anderer Behörden, die dem Regierungsrat mittelbar oder unmittelbar unterstellt sind, sind
-an den Regierungsrat zu richten.
-2 Verfügungen der Korporationsbürgergemeinden unterliegen vorgängig
-dem korporationsinternen Beschwerdeweg.
-3 Vorbehalten bleiben abweichende Vorschriften des eidgenössischen und
-des kantonalen Rechts.
-Artikel 45
+<sup>2</sup> Neue Begehren sind nicht zulässig. Hingegen sind neue tatsächliche Behauptungen und die Bezeichnung neuer Beweismittel erlaubt, wenn sie mit dem Streitgegenstand zusammenhangen.
 
-b) bei koordinierten Verfügungen
+###### Artikel 48 Beschwerdefrist
 
-1 Eine Verfügung, die mit dem Entscheid im Leitverfahren koordiniert und
+<sup>1</sup> Soweit das eidgenössische oder das kantonale Recht keine andere Frist vorschreibt, ist die Verwaltungsbeschwerde innert zwanzig Tagen seit der Eröffnung der angefochtenen Verfügung bei der Beschwerdeinstanz schriftlich einzureichen.
 
-gleichzeitig mit diesem eröffnet worden ist, kann nur zusammen mit dem
-Entscheid im Leitverfahren angefochten werden.
-2 Sofern die besondere Gesetzgebung nichts anderes bestimmt, ist
-Rechtsmittelbehörde:
-a) der Einwohnergemeinderat, wenn eine untergeordnete Gemeindeinstanz
-verfügte und dabei ausschliesslich gemeindliches Recht anzuwenden
-hatte;
-b) der Regierungsrat in allen übrigen Fällen.
-3 Die Rechtsmittelbehörde sorgt für eine koordinierte Behandlung der angefochtenen Verfügungen. Sie eröffnet die Rechtsmittelentscheide gleichzeitig
-und gesamthaft.
+<sup>2</sup> Wird eine koordinierte Verfügung angefochten, gilt die längste Beschwerdefrist einer Verfügung auch für alle anderen koordinierten Verfügungen.
 
-13
+###### Artikel 49 Inhalt der Beschwerdeschrift
 
-2.2345
-Artikel 46
+<sup>1</sup> Die Beschwerdeschrift muss einen Antrag und eine Begründung enthalten. Der angefochtene Entscheid ist beizufügen oder, wenn das nicht möglich ist, genau zu bezeichnen.
 
-Beschwerdebefugnis
+<sup>2</sup> Beweismittel, auf die sich der Beschwerdeführer beruft, sind zu bezeichnen und soweit als möglich beizufügen.
 
-1 Zur Verwaltungsbeschwerde ist berechtigt:
+<sup>3</sup> Genügt die Beschwerdeschrift diesen Anforderungen nicht, setzt die Rechtsmittelbehörde dem Beschwerdeführer eine kurze Frist an, innert welcher er den Mangel beheben muss. Damit verbindet sie die Androhung, dass sonst auf die Beschwerde nicht eingetreten werde.
 
-a) wer durch die angefochtene Verfügung berührt ist und ein schutzwürdiges Interesse an deren Aufhebung oder Änderung hat;
-b) jede andere Person, Organisation oder Behörde, die das eidgenössische
-oder kantonale Recht zur Beschwerde berechtigt.
-2 Bei koordinierten Verfügungen ist zur gesamtheitlichen Beschwerde befugt, wer die Voraussetzungen nach Absatz 1 auch bloss für eine oder einzelne der koordinierten Verfügungen erfüllt.
-Artikel 47
+###### Artikel 50 Aufschiebende Wirkung
 
-Beschwerdegründe und neue Vorbringen
+<sup>1</sup> Die Verwaltungsbeschwerde hat aufschiebende Wirkung, wenn die Vorinstanz nicht aus wichtigen Gründen etwas anderes anordnet.
 
-1 Mit der Verwaltungsbeschwerde können alle Mängel des Verfahrens und
+<sup>2</sup> Die Beschwerdeinstanz kann eine gegenteilige Verfügung treffen. Bei Kollegialbehörden ist in dringenden Fällen der Vorsitzende dazu ermächtigt.
 
-der angefochtenen Verfügung gerügt werden, soweit die Gesetzgebung
-nichts anderes bestimmt.
-2 Neue Begehren sind nicht zulässig. Hingegen sind neue tatsächliche Behauptungen und die Bezeichnung neuer Beweismittel erlaubt, wenn sie mit
-dem Streitgegenstand zusammenhangen.
-Artikel 48
+###### Artikel 51 Beschwerdeverfahren
 
-Beschwerdefrist
+<sup>1</sup> Die zuständige Direktion[^1] leitet das Beschwerdeverfahren. Sie kann dem zuständigen Amt[^2] die Verfahrensleitung übertragen.
 
-1 Soweit das eidgenössische oder das kantonale Recht keine andere Frist
+<sup>2</sup> Ist auf die Verwaltungsbeschwerde einzutreten und erweist sie sich nicht als offensichtlich unbegründet, werden die Akten der Vorinstanz beigezogen.
 
-vorschreibt, ist die Verwaltungsbeschwerde innert zwanzig Tagen seit der
-Eröffnung der angefochtenen Verfügung bei der Beschwerdeinstanz schriftlich einzureichen.
-2 Wird eine koordinierte Verfügung angefochten, gilt die längste Beschwerdefrist einer Verfügung auch für alle anderen koordinierten Verfügungen.
-Artikel 49
+<sup>3</sup> Die Vorinstanz und weitere Beteiligte erhalten Gelegenheit, sich zur Beschwerde zu äussern.
 
-Inhalt der Beschwerdeschrift
+<sup>4</sup> Die Verfahrensleitung kann einen weiteren Schriftenwechsel anordnen. Sie kann die Beteiligten zu einer mündlichen Verhandlung vorladen und weitere Beweishandlungen vornehmen.
 
-1 Die Beschwerdeschrift muss einen Antrag und eine Begründung enthalten.
+<sup>5</sup> Die Verfahrensleitung strebt in geeigneten Fällen eine gütliche Einigung an.
 
-Der angefochtene Entscheid ist beizufügen oder, wenn das nicht möglich
-ist, genau zu bezeichnen.
-2 Beweismittel, auf die sich der Beschwerdeführer beruft, sind zu bezeichnen und soweit als möglich beizufügen.
-3 Genügt die Beschwerdeschrift diesen Anforderungen nicht, setzt die
-Rechtsmittelbehörde dem Beschwerdeführer eine kurze Frist an, innert welcher er den Mangel beheben muss. Damit verbindet sie die Androhung,
-dass sonst auf die Beschwerde nicht eingetreten werde.
-Artikel 50
+###### Artikel 52 Entscheid
 
-Aufschiebende Wirkung
+<sup>1</sup> Die Beschwerdeinstanz prüft die Beschwerde, ohne an die Anträge der Beteiligten gebunden zu sein. Sie kann den angefochtenen Entscheid zu gunsten oder zuungunsten einer Partei ändern. Beabsichtigt sie, die Verfügung zum Nachteil des Beschwerdeführers zu ändern, bringt sie ihm das zur Kenntnis, und sie ermöglicht ihm, sich vorgängig dazu zu äussern.
 
-1 Die Verwaltungsbeschwerde hat aufschiebende Wirkung, wenn die Vorin-
+<sup>2</sup> Soweit sich aus der Natur der Streitsache nichts anderes ergibt, sind die tatsächlichen und rechtlichen Verhältnisse im Zeitpunkt des Beschwerdeentscheides massgebend.
 
-stanz nicht aus wichtigen Gründen etwas anderes anordnet.
-14
+<sup>3</sup> Der Beschwerdeentscheid ist – unter Vorbehalt von Artikel 20 – zu begründen und dem Beschwerdeführer sowie weiteren betroffenen Beteiligten und der Vorinstanz schriftlich zu eröffnen.
 
-2.2345
-2 Die Beschwerdeinstanz kann eine gegenteilige Verfügung treffen. Bei Kol-
+###### Artikel 53 Ergänzende Vorschriften
 
-legialbehörden ist in dringenden Fällen der Vorsitzende dazu ermächtigt.
-Artikel 51
+<sup>1</sup> Im Übrigen gelten die allgemeinen Verfahrensbestimmungen.
 
-Beschwerdeverfahren
+## 3.3 Verwaltungsgerichtsbeschwerde
 
-1 Die zuständige Direktion 15 leitet das Beschwerdeverfahren. Sie kann dem
+###### Artikel 54 Begriff und Zulässigkeit
 
-zuständigen Amt 16 die Verfahrensleitung übertragen.
-2 Ist auf die Verwaltungsbeschwerde einzutreten und erweist sie sich nicht
-als offensichtlich unbegründet, werden die Akten der Vorinstanz beigezogen.
-3 Die Vorinstanz und weitere Beteiligte erhalten Gelegenheit, sich zur Beschwerde zu äussern.
-4 Die Verfahrensleitung kann einen weiteren Schriftenwechsel anordnen.
-Sie kann die Beteiligten zu einer mündlichen Verhandlung vorladen und
-weitere Beweishandlungen vornehmen.
-5 Die Verfahrensleitung strebt in geeigneten Fällen eine gütliche Einigung
-an.
-Artikel 52
+<sup>1</sup> Die Verwaltungsgerichtsbeschwerde ist die Beschwerde an das Obergericht gegen eine letztinstanzliche Verfügung einer Verwaltungsbehörde.
 
-Entscheid
+<sup>2</sup> Sie ist zulässig:
 
-1 Die Beschwerdeinstanz prüft die Beschwerde, ohne an die Anträge der
+- a) gegen Verfügungen des Regierungsrates, soweit die Gesetzgebung den Weiterzug nicht ausschliesst oder anders regelt
+- b) gegen Verfügungen anderer Behörden, soweit die Gesetzgebung den Weiterzug an das Obergericht ausdrücklich vorsieht
 
-Beteiligten gebunden zu sein. Sie kann den angefochtenen Entscheid zu
-gunsten oder zuungunsten einer Partei ändern. Beabsichtigt sie, die Verfügung zum Nachteil des Beschwerdeführers zu ändern, bringt sie ihm das
-zur Kenntnis, und sie ermöglicht ihm, sich vorgängig dazu zu äussern.
-2 Soweit sich aus der Natur der Streitsache nichts anderes ergibt, sind die
-tatsächlichen und rechtlichen Verhältnisse im Zeitpunkt des Beschwerdeentscheides massgebend.
-3 Der Beschwerdeentscheid ist - unter Vorbehalt von Artikel 20 - zu begründen und dem Beschwerdeführer sowie weiteren betroffenen Beteiligten und
-der Vorinstanz schriftlich zu eröffnen.
-Artikel 53
+###### Artikel 55 \* Unzulässigkeit
 
-Ergänzende Vorschriften
+<sup>1</sup> Die Verwaltungsgerichtsbeschwerde ist unzulässig gegen:
 
-Im übrigen gelten die allgemeinen Verfahrensbestimmungen.
+- a) Entscheide, die beim Bundesverwaltungsgericht angefochten werden können
+- b) Entscheide in eidgenössischen Stimmrechtsangelegenheiten
+- c) Akte des Regierungsrats in kantonalen Stimmrechtsangelegenheiten
+- d) den Erlass und die Genehmigung von nicht grundeigentümerverbindlichen Plänen
+- e) die Erteilung, Verweigerung oder Übertragung von Konzessionen, auf die die Rechtsordnung keinen Anspruch einräumt
+- f) die Erledigung von Aufsichtsbeschwerden
+- g) den Entscheid über Begnadigungsgesuche
+- h) Verfügungen, die die Gesetzgebung als endgültig erklärt
 
-___________
-15
-16
+<sup>2</sup> Ist die Verwaltungsgerichtsbeschwerde in der Hauptsache unzulässig, so ist sie es auch gegen Zwischenentscheide sowie gegen damit verbundene Verfahrenskosten, Entschädigungen und Vollstreckungsverfügungen, soweit sich deren Rechtsbeeinträchtigung mit jener der Hauptsache deckt.
 
-Justizdirektion; siehe Organisationsreglement (RB 2.3322).
-Beschwerdedienst; siehe Organisationsreglement (RB 2.3322).
+###### Artikel 55a \* Übergeordnetes Recht
 
-15
+<sup>1</sup> Die Verwaltungsgerichtsbeschwerde ist hingegen in jedem Fall zulässig, wenn übergeordnetes Recht eine gerichtliche Beurteilung durch eine kantonale Gerichtsinstanz verlangt.
 
-2.2345
-3. Abschnitt:
+###### Artikel 56 Beschwerdeinstanz
 
-Verwaltungsgerichtsbeschwerde
+<sup>1</sup> Die Verwaltungsgerichtsbeschwerde ist direkt beim Obergericht einzureichen.
 
-Artikel 54
+###### Artikel 57 Beschwerdegründe
 
-Begriff und Zulässigkeit
+<sup>1</sup> Mit der Verwaltungsgerichtsbeschwerde kann jede Rechtsverletzung gerügt werden, die für die Beurteilung einer Streitsache wesentlich ist.
 
-1 Die Verwaltungsgerichtsbeschwerde ist die Beschwerde an das Oberge-
+<sup>2</sup> Als Rechtsverletzungen gelten insbesondere:
 
-richt gegen eine letztinstanzliche Verfügung einer Verwaltungsbehörde.
-2 Sie ist zulässig:
+- a) die unrichtige Anwendung und die Nichtanwendung eines Rechtssatzes oder eines allgemein anerkannten Rechtsgrundsatzes
+- b) die unrichtige rechtliche Beurteilung einer Tatsache
+- c) der Missbrauch oder die Überschreitung des Ermessens
+- d) die Verletzung wesentlicher Form- und Verfahrensvorschriften
 
-a) gegen Verfügungen des Regierungsrates, soweit die Gesetzgebung den
-Weiterzug nicht ausschliesst oder anders regelt;
-b) gegen Verfügungen anderer Behörden, soweit die Gesetzgebung den
-Weiterzug an das Obergericht ausdrücklich vorsieht.
-Artikel 55 17
+<sup>3</sup> Mit der Verwaltungsgerichtsbeschwerde kann überdies jede unrichtige oder ungenügende Feststellung des rechtserheblichen Sachverhaltes angefochten werden.
 
-Unzulässigkeit
+<sup>4</sup> Wegen blosser Unangemessenheit der Verfügung kann die Verwaltungsgerichtsbeschwerde nicht erhoben werden, es sei denn, das Obergericht handle als erste Rechtsmittelinstanz oder sein Urteil könne mit unbeschränkter Überprüfungsbefugnis an eine Bundesinstanz weitergezogen werden.
 
-1 Die Verwaltungsgerichtsbeschwerde ist unzulässig gegen:
+###### Artikel 58 Neue Vorbringen
 
-a) Entscheide, die beim Bundesverwaltungsgericht angefochten werden
-können;
-b) Entscheide in eidgenössischen Stimmrechtsangelegenheiten;
-c) Akte des Regierungsrats in kantonalen Stimmrechtsangelegenheiten;
-d) den Erlass und die Genehmigung von nicht grundeigentümerverbindlichen Plänen;
-e) die Erteilung, Verweigerung oder Übertragung von Konzessionen, auf
-die die Rechtsordnung keinen Anspruch einräumt;
-f) die Erledigung von Aufsichtsbeschwerden;
-g) den Entscheid über Begnadigungsgesuche;
-h) Verfügungen, die die Gesetzgebung als endgültig erklärt.
-2 Ist die Verwaltungsgerichtsbeschwerde in der Hauptsache unzulässig, so
-ist sie es auch gegen Zwischenentscheide sowie gegen damit verbundene
-Verfahrenskosten, Entschädigungen und Vollstreckungsverfügungen, soweit
-sich deren Rechtsbeeinträchtigung mit jener der Hauptsache deckt.
-Artikel 55a 18 Übergeordnetes Recht
-Die Verwaltungsgerichtsbeschwerde ist hingegen in jedem Fall zulässig,
-wenn übergeordnetes Recht eine gerichtliche Beurteilung durch eine kantonale Gerichtsinstanz verlangt.
+<sup>1</sup> Neue Begehren sind nicht zulässig. Hingegen können die Beteiligten neue tatsächliche Behauptungen vorbringen und neue Beweismittel vorlegen, wenn sie mit dem Streitgegenstand zusammenhangen und durch die angefochtene Verfügung notwendig geworden sind.
 
-___________
-17
+###### Artikel 59 Beschwerdefrist
 
-Fassung gemäss LRB vom 20. Februar 2008, in Kraft gesetzt auf den
-1. September 2008 (AB vom 7. März 2008).
-18
-Eingefügt durch LRB vom 20. Februar 2008, in Kraft gesetzt auf den 1. September 2008
-(AB vom 7. März 2008).
+<sup>1</sup> Die Verwaltungsgerichtsbeschwerde ist innert zwanzig Tagen seit der Eröffnung der angefochtenen Verfügung beim Obergericht einzureichen.
 
-16
+<sup>2</sup> Bundesrechtliche Fristen bleiben vorbehalten.
 
-2.2345
-Artikel 56
+###### Artikel 60 Beweisverfahren
 
-Beschwerdeinstanz
+<sup>1</sup> Sind zur Abklärung des Sachverhaltes zusätzliche Beweise erforderlich, werden sie von Amtes wegen erhoben. Die Durchführung des Beweisverfahrens kann ganz oder teilweise einer Abordnung des Gerichts oder dem Gerichtspräsidenten übertragen werden.
 
-Die Verwaltungsgerichtsbeschwerde ist direkt beim Obergericht einzureichen.
-Artikel 57
+<sup>2</sup> Den Beteiligten ist Gelegenheit zu geben, sich zum Ergebnis des Beweisverfahrens zu äussern.
 
-Beschwerdegründe
+<sup>3</sup> Alle Behörden und deren Verwaltungsstellen sind gegenüber dem Obergericht auskunftspflichtig.
 
-1 Mit der Verwaltungsgerichtsbeschwerde kann jede Rechtsverletzung ge-
+###### Artikel 61 Schlussverhandlung
 
-rügt werden, die für die Beurteilung einer Streitsache wesentlich ist.
-2 Als Rechtsverletzungen gelten insbesondere:
+<sup>1</sup> Das Obergericht oder der Vorsitzende kann, auch wenn es gesetzlich nicht vorgeschrieben ist oder die Parteien darauf verzichten, eine mündliche Schlussverhandlung anordnen.
 
-a) die unrichtige Anwendung und die Nichtanwendung eines Rechtssatzes
-oder eines allgemein anerkannten Rechtsgrundsatzes;
-b) die unrichtige rechtliche Beurteilung einer Tatsache;
-c) der Missbrauch oder die Überschreitung des Ermessens;
-d) die Verletzung wesentlicher Form- und Verfahrensvorschriften.
-3 Mit der Verwaltungsgerichtsbeschwerde kann überdies jede unrichtige
-oder ungenügende Feststellung des rechtserheblichen Sachverhaltes angefochten werden.
-4 Wegen blosser Unangemessenheit der Verfügung kann die Verwaltungsgerichtsbeschwerde nicht erhoben werden, es sei denn, das Obergericht
-handle als erste Rechtsmittelinstanz oder sein Urteil könne mit unbeschränkter Überprüfungsbefugnis an eine Bundesinstanz weitergezogen
-werden.
-Artikel 58
+<sup>2</sup> Mündliche Schlussverhandlungen sind öffentlich, sofern das Gericht nicht aus überwiegenden öffentlichen Interessen oder schutzwürdigen Privatinteressen die Öffentlichkeit ausschliesst.
 
-Neue Vorbringen
+###### Artikel 62 Entscheid
 
-Neue Begehren sind nicht zulässig. Hingegen können die Beteiligten neue
-tatsächliche Behauptungen vorbringen und neue Beweismittel vorlegen,
-wenn sie mit dem Streitgegenstand zusammenhangen und durch die angefochtene Verfügung notwendig geworden sind.
-Artikel 59
+<sup>1</sup> Das Obergericht darf über die Begehren des Beschwerdeführers nicht hinausgehen und die angefochtene Verfügung nicht zu dessen Nachteil ändern.
 
-Beschwerdefrist
+<sup>2</sup> Heisst das Gericht die Beschwerde gut, urteilt es selbst in der Sache, oder es weist diese zur neuen Beurteilung an die Vorinstanz zurück. Das Gericht kann die Angelegenheit insbesondere zurückweisen, wenn die Vorinstanz auf die Sache nicht eingetreten ist oder wenn sie den Sachverhalt ungenügend festgestellt hat.
 
-1 Die Verwaltungsgerichtsbeschwerde ist innert zwanzig Tagen seit der Er-
+<sup>3</sup> Das Urteil ist zu begründen und den Beteiligten schriftlich mitzuteilen. Wenn möglich soll es vorher im Dispositiv zugestellt werden.
 
-öffnung der angefochtenen Verfügung beim Obergericht einzureichen.
-2 Bundesrechtliche Fristen bleiben vorbehalten.
+<sup>4</sup> Soweit das gesetzlich vorgeschrieben ist oder ein öffentliches Interesse daran besteht, wird der Entscheid der Öffentlichkeit zugänglich gemacht.
 
-Artikel 60
+<sup>5</sup> Bei Entscheiden, die der Beschwerde an das Bundesgericht unterliegen, bestimmt sich der erforderliche Inhalt nach Artikel 112 Absatz 1 des Bundesgerichtsgesetzes (SR 173.110). \*
 
-Beweisverfahren
+###### Artikel 63 Gerichtsferien
 
-1 Sind zur Abklärung des Sachverhaltes zusätzliche Beweise erforderlich,
+<sup>1</sup> Für das Verwaltungsgericht sind die Bestimmungen der Zivilprozessordnung über die Gerichtsferien sinngemäss anzuwenden.
 
-werden sie von Amtes wegen erhoben. Die Durchführung des Beweisverfahrens kann ganz oder teilweise einer Abordnung des Gerichts oder dem
-Gerichtspräsidenten übertragen werden.
-2 Den Beteiligten ist Gelegenheit zu geben, sich zum Ergebnis des Beweisverfahrens zu äussern.
-17
+###### Artikel 64 Ergänzende Vorschriften
 
-2.2345
-3 Alle Behörden und deren Verwaltungsstellen sind gegenüber dem Oberge-
+<sup>1</sup> Im Übrigen gelten die Bestimmungen über die Verwaltungsbeschwerde und die allgemeinen Verfahrensbestimmungen.
 
-richt auskunftspflichtig.
-Artikel 61
+###### Artikel 65 Verwaltungsgerichtsbeschwerde an das Gesamtgericht
 
-Schlussverhandlung
+<sup>1</sup> Gebietet höherrangiges Recht, dass ein Entscheid des Obergerichts als Verwaltungsgericht durch einen kantonalen Richter überprüft werden kann, ist das Obergericht als Gesamtgericht hiefür zuständig.
 
-1 Das
+<sup>2</sup> Die Bestimmungen über die Verwaltungsgerichtsbeschwerde sind anzuwenden.
 
-Obergericht oder der Vorsitzende kann, auch wenn es gesetzlich
-nicht vorgeschrieben ist oder die Parteien darauf verzichten, eine mündliche
-Schlussverhandlung anordnen.
-2 Mündliche Schlussverhandlungen sind öffentlich, sofern das Gericht nicht
-aus überwiegenden öffentlichen Interessen oder schutzwürdigen Privatinteressen die Öffentlichkeit ausschliesst.
-Artikel 62
+# 4 Verwaltungsrechtliche Klage
 
-Entscheid
+###### Artikel 66 Zulässigkeit
 
-1 Das
+<sup>1</sup> Das Obergericht beurteilt als einzige Instanz folgende verwaltungsrechtliche Klagen:
 
-Obergericht darf über die Begehren des Beschwerdeführers nicht
-hinausgehen und die angefochtene Verfügung nicht zu dessen Nachteil ändern.
-2 Heisst das Gericht die Beschwerde gut, urteilt es selbst in der Sache, oder
-es weist diese zur neuen Beurteilung an die Vorinstanz zurück. Das Gericht
-kann die Angelegenheit insbesondere zurückweisen, wenn die Vorinstanz
-auf die Sache nicht eingetreten ist oder wenn sie den Sachverhalt ungenügend festgestellt hat.
-3 Das Urteil ist zu begründen und den Beteiligten schriftlich mitzuteilen.
-Wenn möglich soll es vorher im Dispositiv zugestellt werden.
-4 Soweit das gesetzlich vorgeschrieben ist oder ein öffentliches Interesse
-daran besteht, wird der Entscheid der Öffentlichkeit zugänglich gemacht.
-5 Bei Entscheiden, die der Beschwerde an das Bundesgericht unterliegen,
-bestimmt sich der erforderliche Inhalt nach Artikel 112 Absatz 1 des Bundesgerichtsgesetzes 19 . 20
-Artikel 63
+- a) Streitigkeiten aus öffentlich-rechtlichen Verträgen
+- b) Streitigkeiten aus Konzessionen, namentlich solche zwischen der Konzessionsbehörde und dem Konzessionär, zwischen Konzessionären untereinander sowie zwischen Konzessionären und anderen Nutzungsberechtigten
+- c) vermögensrechtliche Streitigkeiten zwischen Privaten und Gemeinwesen oder zwischen Gemeinwesen unter sich, soweit sie sich auf öffentliches Recht stützen und die Gesetzgebung nicht eine andere Behörde als erste Instanz bezeichnet. Als Gemeinwesen gelten dabei alle Institutionen, die durch Behörden im Sinne dieser Verordnung vertreten sind
+- d) vermögensrechtliche Streitigkeiten aus einem dem öffentlichen Recht unterstellten Dienstverhältnis, einschliesslich Streitigkeiten über Ansprüche gegen eine öffentliche Personalversicherungskasse
+- e) Streitigkeiten aus dem Bundesrecht, namentlich aus dem Sozialversicherungsrecht, soweit für sie nach dem eidgenössischen oder kantonalen Recht der Klageweg vorgesehen ist
+- f) andere Streitigkeiten, für die die Gesetzgebung die verwaltungsrechtliche Klage vorsieht
 
-Gerichtsferien
+###### Artikel 67 Unzulässigkeit
 
-Für das Verwaltungsgericht sind die Bestimmungen der Zivilprozessordnung
-über die Gerichtsferien sinngemäss anzuwenden.
-Artikel 64
+<sup>1</sup> Die Klage ist unzulässig, sofern die Einsprache, die Verwaltungsbeschwerde oder die Verwaltungsgerichtsbeschwerde nach dieser Verordnung zulässig ist.
 
-Ergänzende Vorschriften
+###### Artikel 68 Prozessleitung
 
-Im übrigen gelten die Bestimmungen über die Verwaltungsbeschwerde und
-die allgemeinen Verfahrensbestimmungen.
+<sup>1</sup> Der Gerichtspräsident leitet den Prozess.
 
-___________
-19
+###### Artikel 69 Klageschrift
 
-SR 173.110
-Eingefügt durch LRB vom 20. Februar 2008, in Kraft gesetzt auf den 1. September 2008
-(AB vom 7. März 2008).
-20
+<sup>1</sup> Die Klageschrift ist direkt in zweifacher Ausfertigung beim Obergericht einzureichen. Sie muss einen Antrag und eine Begründung enthalten. Genügt die Klageschrift diesen Anforderungen nicht, setzt der Obergerichtspräsident dem Kläger eine kurze Frist zur Behebung des Mangels an, unter der Androhung, dass sonst auf die Klage nicht eingetreten werde.
 
-18
+<sup>2</sup> Die Beweismittel, auf die sich der Kläger beruft, sind zu bezeichnen und soweit als möglich der Klageschrift beizufügen.
 
-2.2345
-Artikel 65
+###### Artikel 70 Beiladung
 
-Verwaltungsgerichtsbeschwerde an das Gesamtgericht
+<sup>1</sup> Wer nach Artikel 9 dieser Verordnung Gelegenheit erhält, sich am Verfahren zu beteiligen, hat innert angesetzter Frist schriftlich zu erklären, ob er am Verfahren teilnehmen will.
 
-1 Gebietet höherrangiges Recht, dass ein Entscheid des Obergerichts als
+<sup>2</sup> Nimmt ein Beigeladener am Verfahren teil, stehen ihm die gleichen Rechte und Pflichten zu wie den Hauptbeteiligten. Insbesondere kann er Rechtsmittel ergreifen, und es können ihm Verfahrenskosten auferlegt werden. Durch die Beiladung wird das Urteil auch für den Beigeladenen verbindlich.
 
-Verwaltungsgericht durch einen kantonalen Richter überprüft werden kann,
-ist das Obergericht als Gesamtgericht hiefür zuständig.
-2 Die Bestimmungen über die Verwaltungsgerichtsbeschwerde sind anzuwenden.
-4. Kapitel:
+###### Artikel 71 Schriftenwechsel, mündliche Verhandlung und Vergleich
 
-VERWALTUNGSRECHTLICHE KLAGE
+<sup>1</sup> Der Beklagte und der Beigeladene erhalten Gelegenheit, die Klage schriftlich zu beantworten. Diese Klageantwort ist in zweifacher Ausfertigung einzureichen. Die Beweismittel sind zu bezeichnen und soweit als möglich beizufügen.
 
-Artikel 66
+<sup>2</sup> Der Gerichtspräsident kann einen weiteren Schriftenwechsel anordnen oder zu einer mündlichen Verhandlung vorladen. Er kann den Beteiligten einen schriftlichen Vergleichsvorschlag unterbreiten.
 
-Zulässigkeit
+###### Artikel 72 Überprüfungsbefugnis
 
-Das Obergericht beurteilt als einzige Instanz folgende verwaltungsrechtliche
-Klagen:
-a) Streitigkeiten aus öffentlich-rechtlichen Verträgen;
-b) Streitigkeiten aus Konzessionen, namentlich solche zwischen der Konzessionsbehörde und dem Konzessionär, zwischen Konzessionären untereinander sowie zwischen Konzessionären und anderen Nutzungsberechtigten;
-c) vermögensrechtliche Streitigkeiten zwischen Privaten und Gemeinwesen
-oder zwischen Gemeinwesen unter sich, soweit sie sich auf öffentliches
-Recht stützen und die Gesetzgebung nicht eine andere Behörde als erste Instanz bezeichnet. Als Gemeinwesen gelten dabei alle Institutionen,
-die durch Behörden im Sinne dieser Verordnung vertreten sind;
-d) vermögensrechtliche Streitigkeiten aus einem dem öffentlichen Recht
-unterstellten Dienstverhältnis, einschliesslich Streitigkeiten über Ansprüche gegen eine öffentliche Personalversicherungskasse;
-e) Streitigkeiten aus dem Bundesrecht, namentlich aus dem Sozialversicherungsrecht, soweit für sie nach dem eidgenössischen oder kantonalen
-Recht der Klageweg vorgesehen ist;
-f) andere Streitigkeiten, für die die Gesetzgebung die verwaltungsrechtliche Klage vorsieht.
-Artikel 67
+<sup>1</sup> Das Obergericht würdigt die Anträge der Beteiligten in tatsächlicher und rechtlicher Hinsicht frei.
 
-Unzulässigkeit
+<sup>2</sup> Das Gericht darf dem Kläger weder mehr noch anderes zusprechen, als er selbst verlangt, noch weniger, als der Beklagte anerkannt hat. Vorbehalten bleiben abweichende Bestimmungen des Bundesrechts und des kantonalen Rechts.
 
-Die Klage ist unzulässig, sofern die Einsprache, die Verwaltungsbeschwerde oder die Verwaltungsgerichtsbeschwerde nach dieser Verordnung zulässig ist.
-Artikel 68
+###### Artikel 73 Schlussverhandlung
 
-Prozessleitung
+<sup>1</sup> Das Obergericht oder der Vorsitzende kann, auch wenn es gesetzlich nicht vorgeschrieben ist oder die Parteien darauf verzichten, eine mündliche Schlussverhandlung anordnen.
 
-Der Gerichtspräsident leitet den Prozess.
+<sup>2</sup> Mündliche Schlussverhandlungen sind öffentlich, sofern das Gericht nicht aus überwiegenden öffentlichen Interessen oder schutzwürdigen Privatinteressen die Öffentlichkeit ausschliesst.
 
-19
+###### Artikel 74 Ergänzende Vorschriften
 
-2.2345
-Artikel 69
+<sup>1</sup> Im Übrigen gelten die Vorschriften über die Verwaltungsgerichtsbeschwerde und die allgemeinen Verfahrensbestimmungen sinngemäss.
 
-Klageschrift
+# 5 Besondere Rechtsmittel und Rechtsbehelfe
 
-1 Die
+## 5.1 Revision
 
-Klageschrift ist direkt in zweifacher Ausfertigung beim Obergericht
-einzureichen. Sie muss einen Antrag und eine Begründung enthalten. Genügt die Klageschrift diesen Anforderungen nicht, setzt der Obergerichtspräsident dem Kläger eine kurze Frist zur Behebung des Mangels an, unter
-der Androhung, dass sonst auf die Klage nicht eingetreten werde.
-2 Die Beweismittel, auf die sich der Kläger beruft, sind zu bezeichnen und
-soweit als möglich der Klageschrift beizufügen.
-Artikel 70
+###### Artikel 75 Begriff
 
-Beiladung
+<sup>1</sup> Die Revision bezweckt, einen formell rechtskräftigen Rechtsmittelentscheid aufzuheben und die Durchführung eines neuen Verwaltungsverfahrens zu veranlassen.
 
-1 Wer nach Artikel 9 dieser Verordnung Gelegenheit erhält, sich am Verfah-
+###### Artikel 76 Revisionsgründe: strafbare Handlung
 
-ren zu beteiligen, hat innert angesetzter Frist schriftlich zu erklären, ob er
-am Verfahren teilnehmen will.
-2 Nimmt ein Beigeladener am Verfahren teil, stehen ihm die gleichen Rechte
-und Pflichten zu wie den Hauptbeteiligten. Insbesondere kann er Rechtsmittel ergreifen, und es können ihm Verfahrenskosten auferlegt werden. Durch
-die Beiladung wird das Urteil auch für den Beigeladenen verbindlich.
-Artikel 71
+<sup>1</sup> Die Behörde zieht ihren rechtskräftigen Rechtsmittelentscheid auf Gesuch hin in Revision, wenn sich aus einem Strafverfahren ergibt, dass ein Verbrechen oder Vergehen den Entscheid beeinflusst hat.
 
-Schriftenwechsel, mündliche Verhandlung und Vergleich
+<sup>2</sup> Die Verurteilung des Täters ist zum Nachweis des Revisionsgrundes nicht erforderlich. Ist ein Strafverfahren nicht möglich, kann der Revisionsgrund auch anderweitig nachgewiesen werden.
 
-1 Der Beklagte und der Beigeladene erhalten Gelegenheit, die Klage schrift-
+###### Artikel 77 Revisionsgründe: neue Tatsachen und Beweismittel
 
-lich zu beantworten. Diese Klageantwort ist in zweifacher Ausfertigung einzureichen. Die Beweismittel sind zu bezeichnen und soweit als möglich beizufügen.
-2 Der Gerichtspräsident kann einen weiteren Schriftenwechsel anordnen
-oder zu einer mündlichen Verhandlung vorladen. Er kann den Beteiligten
-einen schriftlichen Vergleichsvorschlag unterbreiten.
-Artikel 72
+<sup>1</sup> Die Behörde zieht ihren rechtskräftigen Rechtsmittelentscheid auf Gesuch hin in Revision, wenn nachträglich neue erhebliche Tatsachen oder Beweismittel vorgebracht werden.
 
-Überprüfungsbefugnis
+<sup>2</sup> Der Gesuchsteller hat glaubhaft zu machen, dass er trotz zumutbarer Sorgfalt nicht in der Lage war, die neuen Tatsachen oder Beweismittel im früheren Verfahren oder durch ein Rechtsmittel geltend zu machen, oder dass er dies aus entschuldbaren Gründen unterlassen hat.
 
-1 Das Obergericht würdigt die Anträge der Beteiligten in tatsächlicher und
+###### Artikel 78 Revisionsgesuch
 
-rechtlicher Hinsicht frei.
-2 Das Gericht darf dem Kläger weder mehr noch anderes zusprechen, als er
+<sup>1</sup> Die Beteiligten sind berechtigt, ein Revisionsgesuch einzureichen.
 
-selbst verlangt, noch weniger, als der Beklagte anerkannt hat. Vorbehalten
-bleiben abweichende Bestimmungen des Bundesrechts und des kantonalen
-Rechts.
-Artikel 73
-1 Das
+<sup>2</sup> Das Revisionsgesuch muss namentlich den Revisionsgrund und die rechtzeitige Einreichung dartun sowie Anträge enthalten für den Fall, dass ein neuer Sachentscheid getroffen wird.
 
-Schlussverhandlung
+###### Artikel 79 Zuständige Instanz
 
-Obergericht oder der Vorsitzende kann, auch wenn es gesetzlich
-nicht vorgeschrieben ist oder die Parteien darauf verzichten, eine mündliche
-Schlussverhandlung anordnen.
-2 Mündliche Schlussverhandlungen sind öffentlich, sofern das Gericht nicht
-aus überwiegenden öffentlichen Interessen oder schutzwürdigen Privatinteressen die Öffentlichkeit ausschliesst.
-20
+<sup>1</sup> Über Revisionsbegehren entscheidet die Rechtsmittelbehörde, welche den angefochtenen Entscheid getroffen hat.
 
-2.2345
-Artikel 74
+###### Artikel 80 Frist
 
-Ergänzende Vorschriften
+<sup>1</sup> Das Revisionsgesuch ist innert neunzig Tagen seit der Entdeckung des Revisionsgrundes schriftlich einzureichen. Nach Ablauf von zehn Jahren seit der Eröffnung des angefochtenen Rechtsmittelentscheides kann die Revision nur noch verlangt werden, wenn eine strafbare Handlung als Revisionsgrund geltend gemacht wird.
 
-Im übrigen gelten die Vorschriften über die Verwaltungsgerichtsbeschwerde
-und die allgemeinen Verfahrensbestimmungen sinngemäss.
-5. Kapitel:
+###### Artikel 81 Einstellung oder Aufschub des Vollzugs
 
-BESONDERE RECHTSMITTEL UND RECHTSBEHELFE
+<sup>1</sup> Die Revisionsbehörde kann den Vollzug der angefochtenen Verfügung einstellen oder aufschieben oder weitere vorsorgliche Massnahmen treffen. Das kann sie von einer Sicherheitsleistung des Gesuchstellers abhängig machen.
 
-1. Abschnitt:
+###### Artikel 82 Entscheid
 
-Revision
+<sup>1</sup> Wenn die Voraussetzungen für eine Revision erfüllt sind, hebt die Revisionsbehörde den angefochtenen Entscheid auf und entscheidet neu über die Sache.
 
-Artikel 75
+<sup>2</sup> Sie kann die Sache zur neuen Verfügung an die Vorinstanz zurückweisen.
 
-Begriff
+## 5.2 Rechtsverweigerungs- und Rechtsverzögerungsbeschwerde
 
-Die Revision bezweckt, einen formell rechtskräftigen Rechtsmittelentscheid
-aufzuheben und die Durchführung eines neuen Verwaltungsverfahrens zu
-veranlassen.
-Artikel 76
+###### Artikel 83
 
-Revisionsgründe
-a) strafbare Handlung
+<sup>1</sup> Wird der Erlass einer Verfügung unrechtmässig verweigert oder verzögert, kann bei der vorgesetzten Behörde jederzeit Beschwerde geführt werden.
 
-1 Die Behörde zieht ihren rechtskräftigen Rechtsmittelentscheid auf Gesuch
+<sup>2</sup> Die Vorschriften über die Verwaltungsbeschwerde und die allgemeinen Verfahrensbestimmungen sind sinngemäss anzuwenden.
 
-hin in Revision, wenn sich aus einem Strafverfahren ergibt, dass ein
-Verbrechen oder Vergehen den Entscheid beeinflusst hat.
-2 Die Verurteilung des Täters ist zum Nachweis des Revisionsgrundes nicht
-erforderlich. Ist ein Strafverfahren nicht möglich, kann der Revisionsgrund
-auch anderweitig nachgewiesen werden.
-Artikel 77
+## 5.3 Aufsichtsbeschwerde
 
-b) neue Tatsachen und Beweismittel
+###### Artikel 84
 
-1 Die Behörde zieht ihren rechtskräftigen Rechtsmittelentscheid auf Gesuch
+<sup>1</sup> Jede Person kann Tatsachen, die es aus öffentlichem Interesse gebieten, dass gegen eine Behörde von Amtes wegen eingeschritten wird, der Aufsichtsbehörde anzeigen.
 
-hin in Revision, wenn nachträglich neue erhebliche Tatsachen oder Beweismittel vorgebracht werden.
-2 Der Gesuchsteller hat glaubhaft zu machen, dass er trotz zumutbarer
-Sorgfalt nicht in der Lage war, die neuen Tatsachen oder Beweismittel im
-früheren Verfahren oder durch ein Rechtsmittel geltend zu machen, oder
-dass er dies aus entschuldbaren Gründen unterlassen hat.
-Artikel 78
+<sup>2</sup> Der Anzeiger hat nicht die Rechte eines Beteiligten. Er hat jedoch Anspruch darauf, dass ihm die Art der Erledigung mitgeteilt wird, sofern die Anzeige nicht haltlos oder mutwillig ist.
 
-Revisionsgesuch
+<sup>3</sup> Der Vollzug der angefochtenen Verfügung oder Amtshandlung wird durch die Aufsichtsbeschwerde nur gehemmt, wenn die Aufsichtsbehörde oder ihr Vorsitzender das anordnet.
 
-1 Die Beteiligten sind berechtigt, ein Revisionsgesuch einzureichen.
-2 Das Revisionsgesuch muss namentlich den Revisionsgrund und die recht-
+<sup>4</sup> Ist die Aufsichtsbeschwerde begründet, ergreift die Aufsichtsinstanz die erforderlichen Massnahmen.
 
-zeitige Einreichung dartun sowie Anträge enthalten für den Fall, dass ein
-neuer Sachentscheid getroffen wird.
+## 5.4 Staatsrechtliche Klage
 
-21
+###### Artikel 85
 
-2.2345
-Artikel 79
+<sup>1</sup> Nicht vermögensrechtliche Streitigkeiten zwischen Gemeinwesen, die dem Kanton untergeordnet sind, beurteilt der Regierungsrat, sofern sich die Streitigkeit auf öffentliches Recht stützt und nicht durch Verfügung erledigt werden kann.
 
-Zuständige Instanz
+<sup>2</sup> Ist der Kanton an einem derartigen Streit beteiligt, entscheidet das Obergericht.
 
-Über Revisionsbegehren entscheidet die Rechtsmittelbehörde, welche den
-angefochtenen Entscheid getroffen hat.
-Artikel 80
+<sup>3</sup> Das Verfahren richtet sich sinngemäss nach den Bestimmungen über die verwaltungsrechtliche Klage.
 
-Frist
+# 6 Vollstreckung und Verwaltungszwang
 
-Das Revisionsgesuch ist innert neunzig Tagen seit der Entdeckung des Revisionsgrundes schriftlich einzureichen. Nach Ablauf von zehn Jahren seit
-der Eröffnung des angefochtenen Rechtsmittelentscheides kann die Revision nur noch verlangt werden, wenn eine strafbare Handlung als Revisionsgrund geltend gemacht wird.
-Artikel 81
+## 6.1 Vollstreckung
 
-Einstellung oder Aufschub des Vollzugs
+###### Artikel 86 Voraussetzungen
 
-Die Revisionsbehörde kann den Vollzug der angefochtenen Verfügung einstellen oder aufschieben oder weitere vorsorgliche Massnahmen treffen.
-Das kann sie von einer Sicherheitsleistung des Gesuchstellers abhängig
-machen.
-Artikel 82
+<sup>1</sup> Verfügungen sind vollstreckbar, sobald kein ordentliches Rechtsmittel mehr zulässig ist oder wenn dem Rechtsmittel keine aufschiebende Wirkung zukommt oder wenn diese ihm entzogen ist.
 
-Entscheid
+###### Artikel 87 Zuständigkeit
 
-1 Wenn die Voraussetzungen für eine Revision erfüllt sind, hebt die Revisi-
+<sup>1</sup> Die Vollstreckung einer Verfügung obliegt der Behörde, die erstinstanzlich befunden hat.
 
-onsbehörde den angefochtenen Entscheid auf und entscheidet neu über die
-Sache.
-2 Sie kann die Sache zur neuen Verfügung an die Vorinstanz zurückweisen.
-2. Abschnitt:
+<sup>2</sup> Die amtlichen Kosten eines Rechtsmittelverfahrens werden durch die betreffende Rechtsmittelinstanz erhoben.
 
-Rechtsverweigerungs- und
-Rechtsverzögerungsbeschwerde
+###### Artikel 88 Geldzahlungen, Sicherheitsleistungen
 
-Artikel 83
-1 Wird der Erlass einer Verfügung unrechtmässig verweigert oder verzögert,
+<sup>1</sup> Verfügungen, die zu einer Geldzahlung oder Sicherheitsleistung verpflichten, sind vollstreckbaren gerichtlichen Urteilen im Sinne des Bundesgesetzes über Schuldbetreibung und Konkurs (SR 281.1) gleichgestellt.
 
-kann bei der vorgesetzten Behörde jederzeit Beschwerde geführt werden.
-Vorschriften über die Verwaltungsbeschwerde und die allgemeinen
-Verfahrensbestimmungen sind sinngemäss anzuwenden.
+###### Artikel 89 Urteile über verwaltungsrechtliche Klagen
 
-2 Die
+<sup>1</sup> Urteile, die das Obergericht im verwaltungsrechtlichen Klageverfahren gefällt hat, werden nach den Bestimmungen der Zivilprozessordnung vollstreckt.
 
-3. Abschnitt:
+## 6.2 Verwaltungszwang
 
-Aufsichtsbeschwerde
+###### Artikel 90 Mittel und Vorgehen
 
-Artikel 84
-1 Jede Person kann Tatsachen, die es aus öffentlichem Interesse gebieten,
+<sup>1</sup> Verpflichtet die Verfügung, eine Handlung vorzunehmen, etwas zu dulden oder zu unterlassen, und ist nicht Gefahr in Verzug, muss die Zwangsvollstreckung mit einer angemessenen Frist zur Erfüllung zunächst angedroht werden. Die Androhung ist nicht anfechtbar.
 
-dass gegen eine Behörde von Amtes wegen eingeschritten wird, der Aufsichtsbehörde anzeigen.
+<sup>2</sup> Bleibt die Frist unbenützt, erfolgt die Zwangsvollstreckung entweder durch die Ersatzvornahme oder durch unmittelbaren Zwang. Die Behörde kann einen Dritten mit der Ersatzvornahme beauftragen. Wenn nötig, kann sie polizeiliche Hilfe beanspruchen.
 
-22
+<sup>3</sup> Ist die Ersatzvornahme auf Kosten des Pflichtigen angeordnet worden, sind die Kostenentscheide einer vollstreckbaren Verfügung gleichgestellt.
 
-2.2345
-2 Der
+###### Artikel 91 Strafe: Grundsatz
 
-Anzeiger hat nicht die Rechte eines Beteiligten. Er hat jedoch Anspruch darauf, dass ihm die Art der Erledigung mitgeteilt wird, sofern die
-Anzeige nicht haltlos oder mutwillig ist.
-3 Der Vollzug der angefochtenen Verfügung oder Amtshandlung wird durch
-die Aufsichtsbeschwerde nur gehemmt, wenn die Aufsichtsbehörde oder ihr
-Vorsitzender das anordnet.
-4 Ist die Aufsichtsbeschwerde begründet, ergreift die Aufsichtsinstanz die
-erforderlichen Massnahmen.
-4. Abschnitt:
+<sup>1</sup> Neben der Ersatzvornahme und dem unmittelbaren Zwang kann die Behörde nach vorheriger Androhung die Strafe ausfällen, die der anzuwendende Erlass für den Fall des Ungehorsams vorsieht.
 
-Staatsrechtliche Klage
+<sup>2</sup> Enthält der angewendete Erlass keine Strafbestimmung, kann die Bestrafung mit Busse nach Artikel 292 des Schweizerischen Strafgesetzbuches (SR 311.0) angedroht werden. \*
 
-Artikel 85
-1 Nicht vermögensrechtliche Streitigkeiten zwischen Gemeinwesen, die dem
+<sup>3</sup> Bussen fallen demjenigen Gemeinwesen zu, dessen Organe die Strafverfügung getroffen haben. Wird die Strafverfügung angefochten und im Strafbefehls- oder im ordentlichen Strafverfahren ganz oder teilweise bestätigt, fällt die Busse dem Kanton zu.
 
-Kanton untergeordnet sind, beurteilt der Regierungsrat, sofern sich die
-Streitigkeit auf öffentliches Recht stützt und nicht durch Verfügung erledigt
-werden kann.
-2 Ist der Kanton an einem derartigen Streit beteiligt, entscheidet das Obergericht.
-3 Das Verfahren richtet sich sinngemäss nach den Bestimmungen über die
-verwaltungsrechtliche Klage.
-6. Kapitel:
+###### Artikel 92 \* Strafe: Weiterzug
 
-VOLLSTRECKUNG UND VERWALTUNGSZWANG
+<sup>1</sup> Strafverfügungen der Verwaltungsbehörden können innert zehn Tagen seit der Eröffnung schriftlich und begründet bei der Staatsanwaltschaft angefochten werden, soweit die Gesetzgebung nichts anderes bestimmt.
 
-1. Abschnitt:
+<sup>2</sup> Die Staatsanwaltschaft entscheidet, ob sie das Verfahren einstellt, einen eigenen Strafbefehl erlässt oder Anklage beim erstinstanzlichen Gericht erhebt. Das Verfahren richtet sich sinngemäss nach den Vorschriften über das Strafbefehlsverfahren.
 
-Vollstreckung
+<sup>3</sup> Die Staatsanwaltschaft und die Gerichte bedienen die erstinstanzliche Verwaltungsbehörde mit einer Ausfertigung des rechtskräftigen Endentscheids.
 
-Artikel 86
+<sup>4</sup> Alle Strafverfügungen von Verwaltungsbehörden, die nicht im Ordnungsbussenverfahren erledigt werden, sind auch der Staatsanwaltschaft zuzustellen. Diese kann anstelle der Strafverfügung einen Strafbefehl erlassen oder das ordentliche Strafverfahren einleiten. Beabsichtigt sie, das zu tun, hat sie diese Absicht der Verwaltungsbehörde, welche die Strafverfügung erlassen hat, und dem Betroffenen innert zehn Tagen mitzuteilen. Andernfalls erwächst die Strafverfügung in Rechtskraft.
 
-Voraussetzungen
+<sup>5</sup> Für die Umwandlung von Bussen, die von Verwaltungsbehörden ausgesprochen wurden, in eine Ersatzfreiheitsstrafe oder in gemeinnützige Arbeit ist die Staatsanwaltschaft zuständig.
 
-Verfügungen sind vollstreckbar, sobald kein ordentliches Rechtsmittel mehr
-zulässig ist oder wenn dem Rechtsmittel keine aufschiebende Wirkung zukommt oder wenn diese ihm entzogen ist.
-Artikel 87
+# 7 Schluss- und Übergangsbestimmungen
 
-Zuständigkeit
+###### Artikel 93 Übergangsbestimmungen
 
-1 Die Vollstreckung einer Verfügung obliegt der Behörde, die erstinstanzlich
+<sup>1</sup> Jede Behörde beendet die Verfahren, die beim Inkrafttreten dieser Verordnung bei ihr hängig sind, nach den bisher geltenden Vorschriften.
 
-befunden hat.
-amtlichen Kosten eines Rechtsmittelverfahrens werden durch die
-betreffende Rechtsmittelinstanz erhoben.
+<sup>2</sup> Alle weiteren Verfahren in Verwaltungssachen sowie ein anschliessendes Rechtsmittelverfahren und die Vollstreckung richten sich nach dieser Verordnung.
 
-2 Die
+###### Artikel 94 Aufhebung bisherigen Rechts
 
-23
+<sup>1</sup> Folgende Erlasse werden aufgehoben:
 
-2.2345
-Artikel 88
+- 1. Gesetz vom 4. Mai 1851 über die Öffentlichkeit der Landrats- und Gerichtsverhandlungen
+- 2. Verordnung vom 27. Februar 1964 betreffend Fristenlauf an Samstagen
+- 3. Reglement vom 15. März 1993 zum Vollzug der Konvention zum Schutz der Menschenrechte und Grundfreiheiten (EMRK)
 
-Geldzahlungen, Sicherheitsleistungen
+###### Artikel 95 Änderung bisherigen Rechts
 
-Verfügungen, die zu einer Geldzahlung oder Sicherheitsleistung verpflichten, sind vollstreckbaren gerichtlichen Urteilen im Sinne des Bundesgesetzes über Schuldbetreibung und Konkurs 21 gleichgestellt.
-Artikel 89
+<sup>1</sup> Die Änderungen und Ergänzungen weiterer Erlasse finden sich im Anhang, der Bestandteil dieser Verordnung ist[^3].
 
-Urteile über verwaltungsrechtliche Klagen
+###### Artikel 96 Inkrafttreten
 
-Urteile, die das Obergericht im verwaltungsrechtlichen Klageverfahren gefällt hat, werden nach den Bestimmungen der Zivilprozessordnung vollstreckt.
-2. Abschnitt:
+<sup>1</sup> Diese Verordnung untersteht dem fakultativen Referendum. Der Regierungsrat bestimmt, wann sie in Kraft tritt[^4]. Er kann sie schrittweise in Kraft setzen.
 
-Verwaltungszwang
+AB 08.04.1994
 
-Artikel 90
+# Änderungstabelle - Nach Beschluss
 
-Mittel und Vorgehen
+| Beschluss | Inkrafttreten | Element | Änderung | CRS Fundstelle |
+|---|---|---|---|---|
+| 23.03.1994 | 01.06.1995 | Erlass | Erstfassung | AB 08.04.1994 |
+| 13.06.2001 | 01.06.2002 | Artikel 10 Abs. 2 | geändert | AB 22.06.2001 |
+| 13.06.2001 | 01.06.2002 | Artikel 10 Abs. 2a | eingefügt | AB 22.06.2001 |
+| 31.03.2004 | 01.07.2004 | Artikel 23a | eingefügt | AB 16.04.2004 |
+| 14.06.2006 | 01.01.2007 | Artikel 91 Abs. 2 | geändert | AB 07.07.2006 |
+| 20.02.2008 | 01.09.2008 | Titel 2.4.3 | eingefügt | AB 07.03.2008 |
+| 20.02.2008 | 01.09.2008 | Artikel 25a | eingefügt | AB 07.03.2008 |
+| 20.02.2008 | 01.09.2008 | Artikel 55 | totalrevidiert | AB 07.03.2008 |
+| 20.02.2008 | 01.09.2008 | Artikel 55a | eingefügt | AB 07.03.2008 |
+| 20.02.2008 | 01.09.2008 | Artikel 62 Abs. 5 | eingefügt | AB 07.03.2008 |
+| 30.06.2010 | 01.01.2011 | Titel 2.8 | eingefügt | AB 16.07.2010 |
+| 30.06.2010 | 01.01.2011 | Artikel 38a | eingefügt | AB 16.07.2010 |
+| 30.06.2010 | 01.01.2011 | Artikel 92 | totalrevidiert | AB 16.07.2010 |
+| 30.09.2015 | 01.03.2016 | Artikel 24 | totalrevidiert | AB 09.10.2015 |
+| 30.09.2015 | 01.03.2016 | Titel 2.4.4 | eingefügt | AB 09.10.2015 |
+| 30.09.2015 | 01.03.2016 | Artikel 25b | eingefügt | AB 09.10.2015 |
+| 30.09.2015 | 01.03.2016 | Artikel 25c | eingefügt | AB 09.10.2015 |
+| 30.09.2015 | 01.03.2016 | Artikel 25d | eingefügt | AB 09.10.2015 |
+| 30.09.2015 | 01.03.2016 | Artikel 25e | eingefügt | AB 09.10.2015 |
+| 30.09.2015 | 01.03.2016 | Artikel 25f | eingefügt | AB 09.10.2015 |
+| 30.09.2015 | 01.03.2016 | Artikel 45 | totalrevidiert | AB 09.10.2015 |
 
-1 Verpflichtet die Verfügung, eine Handlung vorzunehmen, etwas zu dulden
+# Änderungstabelle - Nach Artikel
 
-oder zu unterlassen, und ist nicht Gefahr in Verzug, muss die Zwangsvollstreckung mit einer angemessenen Frist zur Erfüllung zunächst angedroht
-werden. Die Androhung ist nicht anfechtbar.
-2 Bleibt die Frist unbenützt, erfolgt die Zwangsvollstreckung entweder durch
-die Ersatzvornahme oder durch unmittelbaren Zwang. Die Behörde kann
-einen Dritten mit der Ersatzvornahme beauftragen. Wenn nötig, kann sie
-polizeiliche Hilfe beanspruchen.
-3 Ist die Ersatzvornahme auf Kosten des Pflichtigen angeordnet worden,
-sind die Kostenentscheide einer vollstreckbaren Verfügung gleichgestellt.
-Artikel 91
+| Element | Beschluss | Inkrafttreten | Änderung | CRS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 23.03.1994 | 01.06.1995 | Erstfassung | AB 08.04.1994 |
+| Artikel 10 Abs. 2 | 13.06.2001 | 01.06.2002 | geändert | AB 22.06.2001 |
+| Artikel 10 Abs. 2a | 13.06.2001 | 01.06.2002 | eingefügt | AB 22.06.2001 |
+| Artikel 23a | 31.03.2004 | 01.07.2004 | eingefügt | AB 16.04.2004 |
+| Artikel 24 | 30.09.2015 | 01.03.2016 | totalrevidiert | AB 09.10.2015 |
+| Titel 2.4.3 | 20.02.2008 | 01.09.2008 | eingefügt | AB 07.03.2008 |
+| Artikel 25a | 20.02.2008 | 01.09.2008 | eingefügt | AB 07.03.2008 |
+| Titel 2.4.4 | 30.09.2015 | 01.03.2016 | eingefügt | AB 09.10.2015 |
+| Artikel 25b | 30.09.2015 | 01.03.2016 | eingefügt | AB 09.10.2015 |
+| Artikel 25c | 30.09.2015 | 01.03.2016 | eingefügt | AB 09.10.2015 |
+| Artikel 25d | 30.09.2015 | 01.03.2016 | eingefügt | AB 09.10.2015 |
+| Artikel 25e | 30.09.2015 | 01.03.2016 | eingefügt | AB 09.10.2015 |
+| Artikel 25f | 30.09.2015 | 01.03.2016 | eingefügt | AB 09.10.2015 |
+| Titel 2.8 | 30.06.2010 | 01.01.2011 | eingefügt | AB 16.07.2010 |
+| Artikel 38a | 30.06.2010 | 01.01.2011 | eingefügt | AB 16.07.2010 |
+| Artikel 45 | 30.09.2015 | 01.03.2016 | totalrevidiert | AB 09.10.2015 |
+| Artikel 55 | 20.02.2008 | 01.09.2008 | totalrevidiert | AB 07.03.2008 |
+| Artikel 55a | 20.02.2008 | 01.09.2008 | eingefügt | AB 07.03.2008 |
+| Artikel 62 Abs. 5 | 20.02.2008 | 01.09.2008 | eingefügt | AB 07.03.2008 |
+| Artikel 91 Abs. 2 | 14.06.2006 | 01.01.2007 | geändert | AB 07.07.2006 |
+| Artikel 92 | 30.06.2010 | 01.01.2011 | totalrevidiert | AB 16.07.2010 |
 
-Strafe
-a) Grundsatz
-
-1 Neben der Ersatzvornahme und dem unmittelbaren Zwang kann die Be-
-
-hörde nach vorheriger Androhung die Strafe ausfällen, die der anzuwendende Erlass für den Fall des Ungehorsams vorsieht.
-2 Enthält der angewendete Erlass keine Strafbestimmung, kann die Bestrafung mit Busse 22 nach Artikel 292 des Schweizerischen Strafgesetzbuches 23 angedroht werden.
-3 Bussen fallen demjenigen Gemeinwesen zu, dessen Organe die Strafverfügung getroffen haben. Wird die Strafverfügung angefochten und im Strafbefehls- oder im ordentlichen Strafverfahren ganz oder teilweise bestätigt,
-fällt die Busse dem Kanton zu.
-___________
-21
-
-SR 281.1
-Fassung gemäss LRB vom 14. Juni 1006, in Kraft gesetzt auf den 1. Januar 2007
-(AB vom 7. Juli 2006).
-23
-SR 311.0
-22
-
-24
-
-2.2345
-Artikel 92
-
-b) Weiterzug
-
-1 Strafverfügungen
-
-der Verwaltungsbehörden können innert zehn Tagen
-seit der Eröffnung schriftlich und begründet bei der Staatsanwaltschaft angefochten werden, soweit die Gesetzgebung nichts anderes bestimmt.
-2 Die Staatsanwaltschaft entscheidet, ob sie das Verfahren einstellt, einen
-eigenen Strafbefehl erlässt oder Anklage beim erstinstanzlichen Gericht
-erhebt. Das Verfahren richtet sich sinngemäss nach den Vorschriften über
-das Strafbefehlsverfahren.
-3 Die Staatsanwaltschaft und die Gerichte bedienen die erstinstanzliche
-Verwaltungsbehörde mit einer Ausfertigung des rechtskräftigen Endentscheids.
-4 Alle Strafverfügungen von Verwaltungsbehörden, die nicht im Ordnungsbussenverfahren erledigt werden, sind auch der Staatsanwaltschaft zuzustellen. Diese kann anstelle der Strafverfügung einen Strafbefehl erlassen
-oder das ordentliche Strafverfahren einleiten. Beabsichtigt sie, das zu tun,
-hat sie diese Absicht der Verwaltungsbehörde, welche die Strafverfügung
-erlassen hat, und dem Betroffenen innert zehn Tagen mitzuteilen. Andernfalls erwächst die Strafverfügung in Rechtskraft.
-5 Für die Umwandlung von Bussen, die von Verwaltungsbehörden ausgesprochen wurden, in eine Ersatzfreiheitsstrafe oder in gemeinnützige Arbeit
-ist die Staatsanwaltschaft zuständig. 24
-7. Kapitel:
-
-SCHLUSS- UND ÜBERGANGSBESTIMMUNGEN
-
-Artikel 93
-
-Übergangsbestimmungen
-
-1 Jede Behörde beendet die Verfahren, die beim Inkrafttreten dieser Ver-
-
-ordnung bei ihr hängig sind, nach den bisher geltenden Vorschriften.
-2 Alle weiteren Verfahren in Verwaltungssachen sowie ein anschliessendes
-
-Rechtsmittelverfahren und die Vollstreckung richten sich nach dieser Verordnung.
-Artikel 94
-
-Aufhebung bisherigen Rechts
-
-Folgende Erlasse werden aufgehoben:
-1. Gesetz vom 4. Mai 1851 über die Öffentlichkeit der Landrats- und Gerichtsverhandlungen,
-2. Verordnung vom 27. Februar 1964 betreffend Fristenlauf an Samstagen,
-3. Reglement vom 15. März 1993 zum Vollzug der Konvention zum Schutz
-der Menschenrechte und Grundfreiheiten (EMRK).
-___________
-24
-
-Fassung gemäss LRB vom 30. Juni 2010, in Kraft gesetzt auf den 1. Januar 2011
-(AB vom 16. Juli 2010).
-
-25
-
-2.2345
-Artikel 95
-
-Änderung bisherigen Rechts
-
-Die Änderungen und Ergänzungen weiterer Erlasse finden sich im Anhang,
-der Bestandteil dieser Verordnung ist. 25
-Artikel 96
-
-Inkrafttreten
-
-Diese Verordnung untersteht dem fakultativen Referendum. Der Regierungsrat bestimmt, wann sie in Kraft tritt 26 . Er kann sie schrittweise in Kraft
-setzen.
-
-Im Namen des Landrates
-Der Präsident: Otto Tresch
-Der Kanzleidirektor: Dr. Peter Huber
-
-___________
-25
-26
-
-Die Änderungen wurden in die entsprechenden Erlasse eingefügt.
-Vom Regierungsrat in Kraft gesetzt auf den 1. Juni 1995 (AB vom 12. Mai 1995).
-
-26
+[^1]: Justizdirektion; siehe Organisationsreglement (RB 2.3322).
+[^2]: Beschwerdedienst; siehe Organisationsreglement (RB 2.3322).
+[^3]: Die Änderungen wurden in die entsprechenden Erlasse eingefügt.
+[^4]: Vom Regierungsrat in Kraft gesetzt auf den 1. Juni 1995 (AB vom 12. Mai 1995).
